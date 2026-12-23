@@ -1,7 +1,7 @@
 ---
 title: "Các đầu của một dây"
 source: content/N9-partial-differential-equations/06-wave-equation/03-pwv-reflection.md
-source_hash: "780238ce"
+source_hash: "8528f42f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một dây trên nửa đường thẳng $x \ge 0$ có một đầu cố định tại $x = 0$. Khi $x \ge ct$, công thức d'Alembert dùng dữ kiện trên $[x - ct, x + ct] \subseteq [0, \infty)$ và cho nghiệm. Khi $x < ct$, công thức đòi giá trị của $g$ và $h$ tại các điểm âm, nơi không có dây. Ta thác triển dữ kiện sao cho đầu dây đứng yên nhờ tính đối xứng. Một hàm $\varphi$ trên $\mathbb{R}$ với $\varphi(-x) = -\varphi(x)$ là hàm lẻ, và nghiệm ứng với dữ kiện lẻ là lẻ theo $x$. Vậy nghiệm bằng $0$ tại $x = 0$.
 
-::: proposition prop:pwv-reflection (Các đầu cố định)
+::: proposition prop:pwv-reflection (Các đầu cố định) {lean="none: needs the uniqueness of the solution of the wave equation with fixed ends, which Mathlib does not have"}
 Cho $c > 0$.
 
 1. Cho $g$ lớp $C^2$ và $h$ lớp $C^1$ trên $[0, \infty)$. Bài toán

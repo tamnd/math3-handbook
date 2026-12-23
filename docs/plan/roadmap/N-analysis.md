@@ -16,7 +16,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N8 | Fourier Analysis | undergraduate | 4 | N5, N7 | 400 |
 | N9 | Partial Differential Equations | undergraduate | 4 | N4, N8 | 450 |
 | N10 | Dynamical Systems | undergraduate | 3 | N4, G1 | 400 |
-| N11 | Elliptic Equations | graduate | | N9 | 450 |
+| N11 | Elliptic Equations | graduate | | N9 | 500 |
 | N12 | Spectral Theory | graduate | | N8 | 400 |
 | N13 | Harmonic Analysis | graduate | | N8 | 450 |
 | N14 | Operator Algebras | graduate | | N12 | 450 |

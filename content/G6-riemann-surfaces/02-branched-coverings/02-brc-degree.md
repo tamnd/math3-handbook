@@ -23,7 +23,7 @@ In the normal form $w = z^k$, the derivative $k z^{k-1}$ is not $0$ for $z \ne 0
 
 ## The degree
 
-::: theorem thm:brc-degree (The degree)
+::: theorem thm:brc-degree (The degree) {lean="none: Mathlib has no local normal form of a holomorphic map between Riemann surfaces and no degree of such a map"}
 Let $X$ and $Y$ be compact Riemann surfaces and let $f \colon X \to Y$ be a nonconstant holomorphic map.
 
 1. For each $q \in Y$ the fibre $f^{-1}(q)$ is finite, and the number
@@ -55,7 +55,7 @@ A map of degree $3$, drawn with $X$ above $Y$. Over most points of $Y$ the fibre
 
 The maps of Section 2.1 have the degrees $n$, $2$, $2$ and $d$, and the ramification points found there.
 
-::: corollary cor:brc-simple-pole (One simple pole)
+::: corollary cor:brc-simple-pole (One simple pole) {lean="none: the statement is about a map to the Riemann sphere, which Mathlib does not make a complex manifold"}
 Let $X$ be a compact Riemann surface with a meromorphic function $f$ that has exactly one pole, of order $1$. Then $f \colon X \to \mathbb{P}^1$ is a biholomorphic map.
 :::
 
@@ -69,7 +69,7 @@ So a compact surface of genus $g \ge 1$ has no meromorphic function with one sim
 
 By @prop:rsurf-sphere-functions, the meromorphic functions on $\mathbb{P}^1$ are the rational functions. We write $f = p/q$ with polynomials $p$ and $q$ without a common root, $q \ne 0$.
 
-::: proposition prop:brc-rational-degree (Degree of a rational function)
+::: proposition prop:brc-rational-degree (Degree of a rational function) {lean="none: a rational function is a map of the Riemann sphere to itself, and Mathlib does not make the sphere a complex manifold"}
 Let $f = p/q$ be a nonconstant rational function in lowest terms. Then $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ has degree $\max(\deg p, \deg q)$.
 :::
 

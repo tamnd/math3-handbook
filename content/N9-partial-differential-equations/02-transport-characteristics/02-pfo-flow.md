@@ -14,7 +14,7 @@ A **characteristic curve** of @eq:pfo-transport is a curve $t \mapsto (x(t), t)$
 
 Let $\varphi_t$ be the [[ode-flow|flow]] of $b$, so that $\varphi_t(\xi)$ is the place at the time $t$ of the particle that starts at $\xi$.
 
-::: theorem thm:pfo-transport (Transport by a flow)
+::: theorem thm:pfo-transport (Transport by a flow) {lean="none: Mathlib has no transport along the flow of a time-dependent vector field with the Jacobian of the flow"}
 Let $b \colon \mathbb{R}^n \to \mathbb{R}^n$ be of class $C^1$, and suppose that every maximal solution of $x' = b(x)$ exists for all $t \in \mathbb{R}$. Let $g \in C^1(\mathbb{R}^n)$. Then @eq:pfo-transport has exactly one solution $u$ of class $C^1$ on $\mathbb{R}^n \times [0, \infty)$ with $u(x, 0) = g(x)$, namely
 $$ u(x, t) = g\big( \varphi_{-t}(x) \big) . $$ {#eq:pfo-flow-solution}
 :::

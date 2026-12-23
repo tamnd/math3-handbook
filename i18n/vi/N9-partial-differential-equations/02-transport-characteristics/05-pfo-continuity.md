@@ -1,7 +1,7 @@
 ---
 title: "Các đại lượng bảo toàn"
 source: content/N9-partial-differential-equations/02-transport-characteristics/05-pfo-continuity.md
-source_hash: "47c207c3"
+source_hash: "3decfefd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một dòng tỏa ra làm mật độ nhỏ đi.
 [[liouville-formula|Công thức Liouville]] cho nghiệm một dạng hình học. Cho $J_t(\xi) = \det D\varphi_t(\xi)$ là định thức Jacobi của dòng. Nó cho biết một thể tích nhỏ tại $\xi$ đã tăng lên bao nhiêu vào thời điểm $t$, và
 $$ J_t(\xi) = \exp \int_0^t (\operatorname{div} b)(\varphi_s(\xi)) \, ds > 0 . $$ {#eq:pfo-jacobian}
 
-::: proposition prop:pfo-continuity (Mật độ được một dòng mang đi)
+::: proposition prop:pfo-continuity (Mật độ được một dòng mang đi) {lean="none: needs the Liouville formula for the Jacobian of a flow, which Mathlib does not have"}
 Cho $b \colon \mathbb{R}^n \to \mathbb{R}^n$ thuộc lớp $C^2$, cho mọi nghiệm cực đại của $x' = b(x)$ tồn tại với mọi thời gian, và cho $\rho_0 \in C^1(\mathbb{R}^n)$. Khi đó @eq:pfo-continuity có đúng một nghiệm $\rho$ lớp $C^1$ trên $\mathbb{R}^n \times [0, \infty)$ với $\rho(x, 0) = \rho_0(x)$, cụ thể là
 $$ \rho(x, t) = \rho_0\big( \varphi_{-t}(x) \big) \, J_{-t}(x) , \qquad J_{-t}(x) = \det D\varphi_{-t}(x) . $$ {#eq:pfo-density}
 Nếu $A \subseteq \mathbb{R}^n$ đo được và $\rho_0$ khả tích trên $A$ thì

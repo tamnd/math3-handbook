@@ -34,7 +34,7 @@ Section 10.8 glued a dodecahedron and got a closed hyperbolic manifold of dimens
 
 ## G12 Lie Groups
 
-The groups with a bi-invariant metric and the symmetric pairs of Chapter 11 ask for a list of all compact Lie groups. G12 gives it by root systems, with the character formula of Weyl for their representations. The rank of Section 11.8 becomes the dimension of a maximal torus. G12 needs G4 and A9 Lie Algebras.
+The groups with a bi-invariant metric and the symmetric pairs of Chapter 11 ask for a list of all compact Lie groups. G12 gives it by root systems, with the character formula of Weyl for their representations. The rank of Section 11.8 becomes the dimension of a maximal torus. G12 needs G4, G5, A9 Lie Algebras and N7 Functional Analysis.
 
 ## G15 Complex Geometry
 

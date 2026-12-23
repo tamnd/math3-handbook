@@ -6,7 +6,7 @@ The Riemann-Roch theorem has two unknown terms. In many cases one of them is kno
 
 ## Canonical divisors and large degree
 
-::: proposition prop:rroc-canonical (The canonical divisor)
+::: proposition prop:rroc-canonical (The canonical divisor) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Let $K$ be a canonical divisor on $X$. Then $l(K) = g$ and $\deg K = 2g - 2$. If $g \geq 1$, then $|K|$ is base point free. So for each $p \in X$ there is a holomorphic differential that is not $0$ at $p$.
 :::
 
@@ -14,7 +14,7 @@ Let $K$ be a canonical divisor on $X$. Then $l(K) = g$ and $\deg K = 2g - 2$. If
 The first statement collects the two checks after @thm:rroc-riemann-roch. Let $g \geq 1$ and $p \in X$. A nonconstant function in $L(p)$ would have exactly one pole, of order $1$, and then $X$ would be $\mathbb{P}^1$ by @cor:brc-simple-pole. So $l(p) = 1$. The theorem for $D = p$ gives $1 - l(K - p) = 2 - g$, so $l(K - p) = g - 1 = l(K) - 1$. This is @eq:divl-base-point-free. By @eq:rroc-omega-dimension it says that $\Omega(p) \neq \Omega(0)$.
 :::
 
-::: proposition prop:rroc-large-degree (Large degree)
+::: proposition prop:rroc-large-degree (Large degree) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Let $D$ be a divisor on $X$.
 
 1. If $\deg D > 2g - 2$, then $l(D) = \deg D + 1 - g$.
@@ -32,7 +32,7 @@ So the sequence $l(np) - (n + 1 - g)$ of Section 6.2 is $0$ for $n \geq 2g - 1$,
 
 ## Genus 0
 
-::: theorem thm:rroc-genus-zero (Surfaces of genus 0)
+::: theorem thm:rroc-genus-zero (Surfaces of genus 0) {lean="none: the proof uses the Riemann-Roch theorem and the Riemann sphere as a complex manifold, which Mathlib does not have"}
 For a compact Riemann surface $X$ these statements are equivalent.
 
 1. $X$ has genus $0$.
@@ -51,7 +51,7 @@ So the sphere has only one complex structure up to biholomorphic maps. This was 
 
 On a surface of genus $1$, part 1 of @prop:rroc-large-degree says that $l(D) = \deg D$ for $\deg D \geq 1$, as on a torus. This is enough to find a cubic equation, with no lattice and no $\wp$-function.
 
-::: proposition prop:rroc-genus-one-cubic (Genus 1 and plane cubics)
+::: proposition prop:rroc-genus-one-cubic (Genus 1 and plane cubics) {lean="none: the proof uses the Riemann-Roch theorem and the map of a linear system to projective space, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $1$ and $p \in X$. There are $x \in L(2p)$ and $y \in L(3p)$, with poles of order $2$ and $3$ at $p$, and numbers $A, B \in \mathbb{C}$ with
 $$ y^2 = x^3 + A x + B , $$ {#eq:rroc-cubic}
 where the polynomial on the right has distinct roots. The functions $x, y, 1$ form a basis of $L(3p)$, and $\varphi = (x : y : 1)$ is an embedding of $X$ into $\mathbb{P}^2$. Its image is the smooth projective plane curve $C$ with the equation $Y^2 Z = X^3 + A X Z^2 + B Z^3$, and $\varphi \colon X \to C$ is biholomorphic.
@@ -81,7 +81,7 @@ The map $\varphi$ of @prop:rroc-genus-one-cubic for the square torus, with $p = 
 
 ## Plane curves
 
-::: proposition prop:rroc-cubic-genus (Plane cubics are not the sphere)
+::: proposition prop:rroc-cubic-genus (Plane cubics are not the sphere) {lean="none: the proof uses the description of the surfaces of genus 0, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 Each smooth projective plane cubic has genus $1$. Let $C$ be a smooth projective plane curve of degree $d \geq 3$. Then $C$ is not biholomorphic to $\mathbb{P}^1$, and each holomorphic map $\mathbb{P}^1 \to C$ is constant.
 :::
 
@@ -89,7 +89,7 @@ Each smooth projective plane cubic has genus $1$. Let $C$ be a smooth projective
 By @prop:brc-plane-curve-genus the genus of $C$ is $g = (d - 1)(d - 2)/2$. For $d = 3$ it is $1$, and for $d \geq 3$ it is at least $1$. Suppose that $f \colon \mathbb{P}^1 \to C$ is holomorphic and not constant, of degree $n \geq 1$. The Riemann-Hurwitz formula @eq:brc-riemann-hurwitz says that $-2 = n(2g - 2) + b$ with $b \geq 0$. The right side is at least $0$, a contradiction. A biholomorphic map would be such an $f$.
 :::
 
-::: proposition prop:rroc-plane-differentials (All differentials on a plane curve)
+::: proposition prop:rroc-plane-differentials (All differentials on a plane curve) {lean="none: the proof uses the differentials on a smooth plane curve and the Riemann-Roch theorem, which Mathlib does not have"}
 Let $C$ be a smooth projective plane curve of degree $d \geq 3$, with the affine equation $f(x, y) = 0$. Each holomorphic differential on $C$ is $P \, dx/f_y$ for exactly one polynomial $P(x, y)$ of degree at most $d - 3$.
 :::
 
@@ -101,7 +101,7 @@ By @thm:sdf-plane-curve-differentials these differentials form a space of dimens
 
 In the range $0 \leq \deg D \leq 2g - 2$ both terms $l(D)$ and $l(K - D)$ can be positive. The theorem gives only their difference. A bound for each of them comes from products of functions.
 
-::: lemma lem:rroc-products (Products)
+::: lemma lem:rroc-products (Products) {lean="none: the proof needs that l(D) is finite, which rests on the degree of a holomorphic map that Mathlib does not have"}
 Let $A$ and $B$ be divisors on $X$ with $l(A) > 0$ and $l(B) > 0$. Then $l(A) + l(B) \leq l(A + B) + 1$.
 :::
 
@@ -111,7 +111,7 @@ $$ a_1 + b_1 < a_1 + b_2 < \dots < a_1 + b_t < a_2 + b_t < \dots < a_s + b_t , $
 which are $s + t - 1$ different numbers. Functions of different orders are independent, so $l(A + B) \geq s + t - 1$.
 :::
 
-::: proposition prop:rroc-clifford (Clifford's theorem)
+::: proposition prop:rroc-clifford (Clifford's theorem) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 Let $D$ be a divisor on $X$ with $l(D) > 0$ and $l(K - D) > 0$. Then
 $$ 2 (l(D) - 1) \leq \deg D . $$ {#eq:rroc-clifford}
 :::

@@ -8,7 +8,7 @@ This section divides a compact Riemann surface $X$ by a finite group of automorp
 
 Let $G$ be a finite group of automorphisms of a compact Riemann surface $X$, and for $p \in X$ let $G_p$ be the stabilizer of $p$. We write $hk$ for $h \circ k$.
 
-::: lemma lem:brc-stabilizer-cyclic (Stabilizers are cyclic)
+::: lemma lem:brc-stabilizer-cyclic (Stabilizers are cyclic) {lean="none: the proof needs a chart that the stabilizer keeps, made by an average over the stabilizer, and Mathlib has no such construction"}
 Let $p \in X$ and $m = |G_p|$. There is a chart $w$ at $p$, with $w(p) = 0$, whose domain is a disc $|w| < \varepsilon$ mapped onto itself by $G_p$, and a generator $h_0$ of $G_p$ with $w \circ h_0 = e^{2 \pi i / m} w$. In particular $G_p$ is cyclic, and a point $p$ with $G_p \ne 1$ is an isolated fixed point of each $h \in G_p$, $h \ne 1$.
 :::
 
@@ -22,7 +22,7 @@ So the points with a nontrivial stabilizer form a discrete subset of the compact
 
 ## The quotient surface
 
-::: theorem thm:brc-quotient (Quotient by a finite group)
+::: theorem thm:brc-quotient (Quotient by a finite group) {lean="none: Mathlib has no complex structure on the quotient of a surface by a finite group with fixed points, and no Riemann-Hurwitz formula"}
 Let $X$ be a compact Riemann surface of genus $g$, let $G$ be a finite group of automorphisms of $X$, and let $q \colon X \to Y = X / G$ be the map to the orbit space (@def:spq-orbit-space). Then $Y$ is a compact Riemann surface, $q$ is holomorphic of degree $|G|$, and $e_p = |G_p|$ for each $p \in X$. If $Y$ has genus $h$, and $y_1, \dots, y_r$ are the branch points of $q$, with $m_i = |G_p|$ for $p$ over $y_i$, then
 $$ 2g - 2 = |G| \Big( 2h - 2 + \sum_{i=1}^{r} \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:brc-quotient-rh}
 :::
@@ -49,7 +49,7 @@ The quotient of a torus by $z \mapsto -z$. On the left, the period parallelogram
 
 ## Hurwitz's bound
 
-::: theorem thm:brc-hurwitz-bound (Hurwitz's automorphism theorem)
+::: theorem thm:brc-hurwitz-bound (Hurwitz's automorphism theorem) {lean="none: the proof needs quotients of surfaces by finite groups and the Riemann-Hurwitz formula, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \ge 2$, and $G$ a finite group of automorphisms of $X$. Then $|G| \le 84 (g - 1)$. Equality holds exactly when $X / G$ has genus $0$ and the signature is $(0; 2, 3, 7)$.
 :::
 

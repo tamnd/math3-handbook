@@ -1,0 +1,21 @@
+code: T5
+title: Local Fields
+slug: local-fields
+level: graduate
+year: 5
+budget: 510
+prerequisites: [T2, G1]
+lean_lib: T5
+chapters:
+  - 01-absolute-values
+  - 02-completions
+  - 03-hensels-lemma
+  - 04-complete-dvrs
+  - 05-extensions
+  - 06-unramified-ramified
+  - 07-ramification-groups
+  - 08-different-discriminant
+  - 09-witt-vectors
+  - 10-positive-characteristic
+  - 11-hilbert-symbol
+  - 12-hasse-minkowski

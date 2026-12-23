@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N13-harmonic-analysis/03-hilbert-transform/solutions.md
-source_hash: "d62a3506"
+source_hash: "448785e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -191,7 +191,7 @@ Các chuẩn ở gần $1.2$, thấp hơn cận rất nhiều. Điều này phù
 ```lean
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 example (x y z : ℝ) (h1 : x ≠ y) (h2 : y ≠ z) (h3 : z ≠ x) :
     1 / ((x - y) * (y - z)) + 1 / ((y - z) * (z - x)) + 1 / ((z - x) * (x - y)) = 0 := by

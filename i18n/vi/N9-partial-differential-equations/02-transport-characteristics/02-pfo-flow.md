@@ -1,7 +1,7 @@
 ---
 title: "Vận tốc biến thiên"
 source: content/N9-partial-differential-equations/02-transport-characteristics/02-pfo-flow.md
-source_hash: "e4640273"
+source_hash: "6297d03d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **đường cong đặc trưng** của @eq:pfo-transport là một đườ
 
 Cho $\varphi_t$ là [[ode-flow|dòng]] của $b$, tức là $\varphi_t(\xi)$ là vị trí vào thời điểm $t$ của hạt xuất phát tại $\xi$.
 
-::: theorem thm:pfo-transport (Vận chuyển bởi một dòng)
+::: theorem thm:pfo-transport (Vận chuyển bởi một dòng) {lean="none: Mathlib has no transport along the flow of a time-dependent vector field with the Jacobian of the flow"}
 Cho $b \colon \mathbb{R}^n \to \mathbb{R}^n$ thuộc lớp $C^1$, và giả sử mọi nghiệm cực đại của $x' = b(x)$ tồn tại với mọi $t \in \mathbb{R}$. Cho $g \in C^1(\mathbb{R}^n)$. Khi đó @eq:pfo-transport có đúng một nghiệm $u$ lớp $C^1$ trên $\mathbb{R}^n \times [0, \infty)$ với $u(x, 0) = g(x)$, cụ thể là
 $$ u(x, t) = g\big( \varphi_{-t}(x) \big) . $$ {#eq:pfo-flow-solution}
 :::

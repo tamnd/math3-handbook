@@ -1,14 +1,14 @@
 ---
 title: "Bổ đề Weyl"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/04-hodg-weyl.md
-source_hash: "39ac4f30"
+source_hash: "b2a86fcc"
 translator: agent
 reviewed_by: ""
 ---
 
 Một phần tử $\xi$ của $L^2(X)$ không có giá trị, nhưng nó có một phép ghép cặp $\langle \xi, \varphi \rangle$ với mỗi $\varphi \in A^1_c(X)$. Nếu $\varphi$ là một dạng bướu gần một điểm thì phép ghép cặp là một trung bình có trọng số của $\xi$ gần điểm này. Ta chỉ ra rằng với $\xi \in \mathcal{H}(X)$, các trung bình này tạo thành một vi phân điều hòa, và vi phân này chính là $\xi$.
 
-::: theorem thm:hodg-weyl (Bổ đề Weyl)
+::: theorem thm:hodg-weyl (Bổ đề Weyl) {lean="none: Mathlib không có bổ đề Weyl rằng một hàm điều hòa yếu là trơn"}
 Cho $X$ là một mặt Riemann, $U \subseteq X$ là tập mở, và $\xi \in L^2(X)$ thỏa
 
 $$ \langle \xi, df \rangle = 0 \quad \text{và} \quad \langle \xi, \star df \rangle = 0 \qquad \text{với mọi } f \in C^\infty_c(U) . $$ {#eq:hodg-weak}
@@ -69,7 +69,7 @@ Vậy $\mathcal{H}(X)$ là không gian các vi phân điều hòa có chuẩn h�
 
 Các hình chiếu của một dạng trơn lên $E$ và $E^\star$ cũng trơn. Để chứng minh điều này, ta giải phương trình $\Delta u = \kappa$ trong một bản đồ, trong đó $\Delta u = u_{xx} + u_{yy}$.
 
-::: lemma lem:hodg-poisson (Thế vị lôgarit)
+::: lemma lem:hodg-poisson (Thế vị lôgarit) {lean="none: Mathlib không có định lý về toán tử Laplace của thế vị lôgarit, cũng không có đồng nhất thức Green trong mặt phẳng"}
 Cho $\kappa \colon \mathbb{C} \to \mathbb{C}$ là một hàm trơn có giá compact. Khi đó
 
 $$ u(z) = \frac{1}{2 \pi} \int_{\mathbb{C}} \log |w| \; \kappa(z + w) \, dA(w) $$ {#eq:hodg-log-potential}
@@ -85,7 +85,7 @@ $$ \Delta u(z) = \int_0^\infty \log s \; (s m'(s))' \, ds = \Big[ s \log s \; m'
 Ở đây $m$ bằng $0$ với $s$ lớn, và $m'$ bị chặn gần $0$.
 :::
 
-::: proposition prop:hodg-smooth-parts (Các phần của một dạng trơn)
+::: proposition prop:hodg-smooth-parts (Các phần của một dạng trơn) {lean="none: chứng minh cần bổ đề Weyl và các dạng bình phương khả tích trên một mặt, mà Mathlib không có"}
 Cho $\xi \in L^2(X)$ có các phần $e \in E$, $e^\star \in E^\star$ và $h \in \mathcal{H}(X)$. Nếu $\xi$ là một dạng trơn $\omega$ trên một tập mở $U$ thì $e$ và $e^\star$ trơn trên $U$. Trên đó ta có $de = 0$, $d \star e^\star = 0$, $d \star e = d \star \omega$ và $d e^\star = d\omega$.
 :::
 

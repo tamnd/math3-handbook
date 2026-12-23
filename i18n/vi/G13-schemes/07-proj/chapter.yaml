@@ -1,0 +1,9 @@
+title: "Proj và các cấu xạ xạ ảnh"
+budget: 36
+concepts: [proj-of-graded-ring, irrelevant-ideal, weighted-projective-space, saturation-of-ideal, projective-morphism, quasi-projective-morphism, blow-up-of-subscheme, exceptional-divisor-scheme, chow-lemma]
+figures: [g13-prj-opening, g13-prj-homogeneous, g13-prj-saturation, g13-prj-weighted, g13-prj-conic-over-z, g13-prj-proper, g13-prj-factor, g13-prj-blow-up, g13-prj-hironaka]
+sources: [serre1955, chow1957, grothendieck1961a, hironaka1962, hartshorne1977, eisenbudharris2000, gortzwedhorn2010, vakil2025, stacksproject2026, mathlib2026]
+source: content/G13-schemes/07-proj/chapter.yaml
+source_hash: "26a3fcfb"
+translator: agent
+reviewed_by: ""

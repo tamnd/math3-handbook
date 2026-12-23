@@ -18,7 +18,7 @@ Let $D = m_1 p_1 + \dots + m_r p_r$ with different points $p_i$ and $m_i \geq 1$
 $$ P_i(T) = \prod_{k=1}^{m_i} \big( T - z_i(x_k) \big) = T^{m_i} - s_{i1} T^{m_i - 1} + \dots + (-1)^{m_i} s_{i m_i} . $$ {#eq:ajac-symmetric-chart}
 The numbers $s_{i1}, \dots, s_{i m_i}$ are the elementary symmetric functions of the coordinates. For all $i$ together these are $d$ numbers.
 
-::: proposition prop:ajac-symmetric-power (The symmetric power is a manifold)
+::: proposition prop:ajac-symmetric-power (The symmetric power is a manifold) {lean="none: Mathlib has no manifold structure on the quotient of a manifold by a finite group with fixed points"}
 1. $\operatorname{Sym}^d X$ is a compact, connected Hausdorff space. The maps $E \mapsto (s_{ik})$ of the sets $\mathcal{U}$ are charts that make it a complex manifold of dimension $d$. The quotient map $X^d \to \operatorname{Sym}^d X$ is holomorphic.
 2. The map $A_d \colon \operatorname{Sym}^d X \to \operatorname{Jac} X$, $A_d(p_1 + \dots + p_d) = A(p_1) + \dots + A(p_d)$, is holomorphic.
 :::
@@ -43,7 +43,7 @@ The symmetric square. (a) The product of a curve with itself, drawn as a square 
 
 ## The theorem
 
-::: theorem thm:ajac-inversion (Jacobi inversion theorem)
+::: theorem thm:ajac-inversion (Jacobi inversion theorem) {lean="none: the proof uses the symmetric power as a manifold and the theorem of Abel, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \geq 1$. The map $A_g \colon \operatorname{Sym}^g X \to \operatorname{Jac} X$ is onto. So for each $x \in \operatorname{Jac} X$ there are points $p_1, \dots, p_g \in X$ with
 $$ A(p_1) + \dots + A(p_g) = x . $$ {#eq:ajac-inversion}
 :::
@@ -58,7 +58,7 @@ This is the **Jacobi inversion theorem**.
 *Step 3. All points.* Let $x \in \operatorname{Jac} X$ be the class of $v \in \mathbb{C}^g$. For a large integer $N$ the point $A_g(D_0) + (v/N \bmod \Lambda)$ lies in $W$. So it is $A_g(D_1)$ for an effective divisor $D_1$ of degree $g$. The divisor $E = N (D_1 - D_0) + g \, p_0$ has degree $g$, and $A(E) = N \cdot (v/N \bmod \Lambda) = x$, since $A(p_0) = 0$. By @thm:rroc-riemann-roch, $l(E) \geq g + 1 - g = 1$. A nonzero $f \in L(E)$ gives the effective divisor $D = E + \operatorname{div} f$ of degree $g$. By @thm:ajac-abel, $A(\operatorname{div} f) = 0$, so $A_g(D) = A(E) = x$.
 :::
 
-::: proposition prop:ajac-classes (Divisor classes and the Jacobian)
+::: proposition prop:ajac-classes (Divisor classes and the Jacobian) {lean="none: the proof uses the theorem of Abel and the Jacobi inversion theorem, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface. The map $A$ induces an isomorphism of groups $\operatorname{Cl}^0(X) \cong \operatorname{Jac} X$. For $g \geq 1$ and an effective divisor $D$ of degree $g$, the fibre of $A_g$ through $D$ is the linear system $|D|$. It has more than one point if and only if some nonzero $\omega \in \Omega(X)$ vanishes on $D$, that is, $\operatorname{div} \omega \geq D$.
 :::
 
@@ -70,7 +70,7 @@ The map $A_g$ need not be injective. For $g = 2$ the effective canonical divisor
 
 ## Genus 1
 
-::: theorem thm:ajac-genus-one (Surfaces of genus 1 are tori)
+::: theorem thm:ajac-genus-one (Surfaces of genus 1 are tori) {lean="none: the proof uses the theorem of Abel and the Jacobi inversion theorem, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $1$ with a nonzero $\omega \in \Omega(X)$ and its lattice $\Lambda$ of periods. The Abel-Jacobi map $A \colon X \to \mathbb{C}/\Lambda$ is biholomorphic.
 :::
 

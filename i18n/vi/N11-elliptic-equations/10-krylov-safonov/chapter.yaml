@@ -1,0 +1,9 @@
+title: "Phương trình dạng không divergence và định lý Krylov-Safonov"
+budget: 38
+concepts: [upper-contact-set, alexandrov-maximum-principle, measure-estimate-elliptic, krylov-safonov-theorem, fully-nonlinear-elliptic-equation, monotone-difference-scheme]
+figures: [n11-eks-opening, n11-eks-exponent, n11-eks-contact, n11-eks-slopes, n11-eks-barrier, n11-eks-covering, n11-eks-decay, n11-eks-stencil, n11-eks-walk]
+sources: [aleksandrov1963, bakelman1961, caffarellicabre1995, cordes1956, evans1982, gilbargtrudinger2001, hanlin2011, kim2026, krylov1983, krylovsafonov1979, krylovsafonov1980, mathlib2026, motzkinwasow1952, nadirashvili1997, nadirashvilivladut2013, nirenberg1953b, pucci1966]
+source: content/N11-elliptic-equations/10-krylov-safonov/chapter.yaml
+source_hash: "06aeeaa8"
+translator: agent
+reviewed_by: ""

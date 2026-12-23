@@ -4,7 +4,7 @@ title: Envelopes
 
 For a linear equation we add known solutions to build new ones. For a nonlinear equation sums are of no use, but there is another way. The equation @eq:phj-general contains only the value and the slope of $u$ at a point. Take a family of solutions. A function that has at each point the same value and the same slope as some member of the family is a solution too.
 
-::: proposition prop:phj-envelope (An envelope of solutions is a solution)
+::: proposition prop:phj-envelope (An envelope of solutions is a solution) {lean="none: needs the chain rule with the condition on the derivative in the parameter, a computation not done here"}
 Let $N \subseteq \mathbb{R}^n$ and $A \subseteq \mathbb{R}^m$ be open, and let $u(x; a)$ be of class $C^1$ on $N \times A$. For each $a \in A$ let $u(\cdot; a)$ solve $F(\nabla u, u, x) = 0$ on $N$. Let $\phi \colon N \to A$ be of class $C^1$ with
 $$ \frac{\partial u}{\partial a_k}(x; \phi(x)) = 0 \qquad (x \in N, \; 1 \le k \le m) . $$ {#eq:phj-envelope}
 Then $v(x) = u(x; \phi(x))$ is a $C^1$ solution of the same equation. At each point $x$, $v$ has the same value and the same gradient as $u(\cdot; a)$ with $a = \phi(x)$.

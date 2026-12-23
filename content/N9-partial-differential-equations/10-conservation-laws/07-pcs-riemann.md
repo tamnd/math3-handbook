@@ -6,7 +6,7 @@ The problem @eq:pcs-law with the data
 $$ g(x) = u_- \ \text{ for } x < 0 , \qquad g(x) = u_+ \ \text{ for } x > 0 $$ {#eq:pcs-riemann-data}
 with two numbers $u_-$ and $u_+$ is the **Riemann problem**. The data look the same at every scale, so the solution depends only on $\frac xt$. It is the building block of longer solutions and of the numerical method in @sec:pcs-godunov.
 
-::: theorem thm:pcs-riemann (The Riemann problem)
+::: theorem thm:pcs-riemann (The Riemann problem) {lean="none: needs the entropy solution theory with jumps and fans, which Mathlib does not have"}
 Let $f \in C^1(\mathbb{R})$ be strictly convex. The entropy solution with the data @eq:pcs-riemann-data is
 
 1. the constant, if $u_- = u_+$;
@@ -64,7 +64,7 @@ For $t > 1$ this has exactly one solution $z \in (0, \pi)$, because $\frac{z}{\s
 
 In @ex:pcs-box the height falls like $\frac{1}{\sqrt t}$. This is a general fact.
 
-::: proposition prop:pcs-decay (Decay)
+::: proposition prop:pcs-decay (Decay) {lean="none: needs the Lax-Oleinik formula, which Mathlib does not have"}
 Let $f \in C^2(\mathbb{R})$ with $f'' \ge \theta > 0$, let $g$ be bounded and integrable, and let $u$ be the solution @eq:pcs-lax-oleinik. Then for all $t > 0$ and $x \notin N_t$
 $$ |u(x, t)| \le \Big( \frac{2}{\theta t} \int_{-\infty}^\infty |g(y)| \, dy \Big)^{1/2} . $$ {#eq:pcs-decay}
 :::

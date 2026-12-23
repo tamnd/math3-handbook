@@ -52,7 +52,7 @@ So $a, b, c, d$ are coordinates on the set $p_{01} \ne 0$, and every point of $\
 The charts $p_{01} \ne 0$ and $p_{13} \ne 0$ of $\mathrm{Gr}(2, 4)$. The shaded columns hold the unit matrix, and the four other entries are free. A line whose two minors $p_{01}$ and $p_{13}$ are not $0$ has a matrix of each form.
 :::
 
-::: proposition prop:grsm-charts (Charts of the Grassmannian)
+::: proposition prop:grsm-charts (Charts of the Grassmannian) {lean="none: Mathlib has no Grassmannian as a projective variety with its charts, so the isomorphism of G_I with affine space has no statement there"}
 Let $0 < r < n$. For a set $I \subset \{ 0, \dots, n - 1 \}$ with $r$ elements let $G_I$ be the set of all $W \in \mathrm{Gr}(r, n)$ with $p_I(W) \ne 0$.
 
 1. The sets $G_I$ are open and cover $\mathrm{Gr}(r, n)$, and each $G_I$ is isomorphic to $\mathbb{A}^{r(n - r)}$.

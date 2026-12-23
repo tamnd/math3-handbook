@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Harnack"
 source: content/N9-partial-differential-equations/03-laplace-equation/06-plp-harnack.md
-source_hash: "f98753e2"
+source_hash: "27d00710"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một hàm điều hòa với các giá trị $u \ge 0$ không thể lớn tại một điểm và nhỏ tại một điểm ở gần đó. Lý do là một hình cầu quanh điểm thứ hai chứa một hình cầu quanh điểm thứ nhất.
 
-::: lemma lem:plp-harnack-step (Một bước)
+::: lemma lem:plp-harnack-step (Một bước) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Cho $u \ge 0$ điều hòa trên $U$. Cho $|x - y| \le r$ và $\bar B(x, 2r) \subseteq U$. Khi đó $u(y) \le 2^n u(x)$.
 :::
 
@@ -21,7 +21,7 @@ $$ u(y) = \frac{1}{\omega_n r^n} \int_{B(y, r)} u \, d\xi \le \frac{1}{\omega_n 
 
 ## Tập compact
 
-::: theorem thm:plp-harnack (Bất đẳng thức Harnack)
+::: theorem thm:plp-harnack (Bất đẳng thức Harnack) {lean="none: Mathlib has no Harnack inequality"}
 Cho $U$ mở và liên thông, và cho $K \subset U$ compact và khác rỗng. Có một hằng số $C$, chỉ phụ thuộc vào $n$, $U$ và $K$, sao cho
 $$ \max_K u \le C \min_K u $$ {#eq:plp-harnack}
 với mỗi hàm điều hòa $u$ trên $U$ có $u \ge 0$.
@@ -63,7 +63,7 @@ Trong mặt phẳng, các chặn là $\frac{R - \rho}{R + \rho}$ và $\frac{R + 
 
 ## Dãy đơn điệu
 
-::: corollary cor:plp-harnack-principle (Nguyên lý Harnack)
+::: corollary cor:plp-harnack-principle (Nguyên lý Harnack) {lean="none: Mathlib has no Harnack inequality and no Harnack principle"}
 Cho $U$ mở và liên thông, và cho $u_1 \le u_2 \le \dots$ là các hàm điều hòa trên $U$. Nếu các số $u_k(x_0)$ bị chặn tại một điểm $x_0 \in U$ thì $u_k$ hội tụ đều trên mỗi tập con compact của $U$ tới một hàm điều hòa. Trong trường hợp ngược lại, $u_k \to \infty$ đều trên mỗi tập con compact của $U$.
 :::
 

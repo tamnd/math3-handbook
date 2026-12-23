@@ -1,7 +1,7 @@
 ---
 title: "Hình chữ nhật"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/02-psv-rectangles.md
-source_hash: "fe381422"
+source_hash: "fad96fb0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $Q = (0, a_1) \times \dots \times (0, a_n)$ là một hộp trong $\mathbb{R
 $$ s_m(x) = \prod_{i=1}^n \sin \frac{m_i \pi x_i}{a_i} , \qquad \lambda_m = \pi^2 \sum_{i=1}^n \frac{m_i^2}{a_i^2} . $$ {#eq:psv-box}
 Chúng có đủ nhiều không? @sec:psv-weyl cũng cần các hàm côsin, nên ta chứng minh nhiều hơn một chút. Với mỗi biến, ta chọn một trong hai danh sách: tất cả các $\sin \frac{m_i \pi x_i}{a_i}$ với $m_i \ge 1$, hoặc tất cả các $\cos \frac{m_i \pi x_i}{a_i}$ với $m_i \ge 0$.
 
-::: proposition prop:psv-rectangle (Các tích trên một hộp)
+::: proposition prop:psv-rectangle (Các tích trên một hộp) {lean="none: Mathlib has no completeness of products of sine functions in L2 of a box"}
 Chọn một trong hai danh sách cho mỗi biến $x_i$. Các tích gồm một hàm từ mỗi danh sách trực giao với nhau trong $L^2(Q)$, và không tích nào bằng $0$. Nếu $f \in L^2(Q)$ trực giao với tất cả các tích đó thì $f = 0$ hầu khắp nơi. Vậy sau khi chia cho chuẩn của chúng, các tích này lập thành một hệ trực chuẩn đầy đủ của $L^2(Q)$. Mỗi tích thỏa mãn $-\Delta u = \lambda_m u$ với $\lambda_m$ của @eq:psv-box.
 :::
 

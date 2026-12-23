@@ -1,7 +1,7 @@
 ---
 title: "Tiêu điểm và sự suy giảm"
 source: content/N9-partial-differential-equations/06-wave-equation/07-pwv-focus.md
-source_hash: "b2457735"
+source_hash: "4bcc0e58"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ u(x, t) = \frac{(r + t) \gamma(r + t) + (r - t) \gamma(r - t)}{2r} + \frac{1}
 
 Ở xa gốc tọa độ, đây là tổng của hai sóng với thừa số $\frac1r$. Sóng chạy về tâm lớn lên như $\frac1r$.
 
-::: proposition prop:pwv-focus (Mất một đạo hàm tại tiêu điểm)
+::: proposition prop:pwv-focus (Mất một đạo hàm tại tiêu điểm) {lean="none: needs Kirchhoff's formula with radial data, which Mathlib does not have"}
 Xét $u_{tt} = \Delta u$ trong $\mathbb{R}^3$ với dữ kiện xuyên tâm.
 
 1. Nếu $g(x) = \gamma(|x|)$ thuộc lớp $C^3$ và $h(x) = \eta(|x|)$ thuộc lớp $C^2$ thì $u(0, t) = \gamma(t) + t \gamma'(t) + t \eta(t)$ với $t \ge 0$.
@@ -49,7 +49,7 @@ Sóng xuyên tâm của @ex:pwv-focus theo khoảng cách $r$ đến tâm, (a) t
 
 Sau tiêu điểm, sóng trải ra trên những mặt cầu ngày càng lớn. Năng lượng của nó là tích phân của $\frac12 (u_t^2 + |\nabla u|^2)$, và Chương 8 chỉ ra rằng năng lượng này không thay đổi. Năng lượng nằm trong một vỏ cầu có bề dày cố định và diện tích xấp xỉ $4\pi t^2$. Vậy ta chờ đợi rằng $u$ giảm như $\frac1t$. Công thức Kirchhoff chứng minh điều đó, kèm theo một hằng số.
 
-::: proposition prop:pwv-decay (Sự suy giảm trong ba chiều)
+::: proposition prop:pwv-decay (Sự suy giảm trong ba chiều) {lean="none: needs Kirchhoff's formula and surface integrals on spheres, which Mathlib does not have"}
 Cho $g \in C^3(\mathbb{R}^3)$ và $h \in C^2(\mathbb{R}^3)$ bằng $0$ bên ngoài hình cầu $B(0, a)$. Cho $|g| \le A$, $|\nabla g| \le A_1$ và $|h| \le B$ trên $\mathbb{R}^3$. Khi đó với mọi $x \in \mathbb{R}^3$ và $t > 0$
 $$ |u(x, t)| \le \frac at \big( A + aA_1 + aB \big) . $$ {#eq:pwv-decay}
 Lũy thừa của $t$ là tốt nhất: nếu $g = 0$ và $h(x) = \eta(|x|) \ge 0$ không đồng nhất bằng $0$ thì $u(x, t) = \frac{1}{2t} \int_0^a s \, \eta(s) \, ds > 0$ khi $|x| = t \ge \frac a2$.

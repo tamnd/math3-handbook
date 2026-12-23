@@ -28,7 +28,7 @@ The total mass of the kernel is $1$. To see it, put $y = x' + x_n w$ with $x' = 
 $$ \int_{\mathbb{R}^{n-1}} P(x, y) \, dy = \frac{2}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{dw}{(1 + |w|^2)^{n/2}} = \frac{2 (n - 1) \omega_{n-1}}{n \omega_n} \int_0^{\pi/2} \sin^{n-2}\theta \, d\theta . $$ {#eq:pgn-half-space-mass}
 Let $W_m = \int_0^{\pi/2} \sin^m \theta \, d\theta$. The slices of the unit ball give $\omega_n = 2\omega_{n-1} W_n$, and an integration by parts gives $n W_n = (n - 1) W_{n-2}$. So $n \omega_n = 2 (n - 1) \omega_{n-1} W_{n-2}$, and the mass is $1$.
 
-::: proposition prop:pgn-half-space (Poisson's formula for the half-space)
+::: proposition prop:pgn-half-space (Poisson's formula for the half-space) {lean="none: Mathlib has no Poisson kernel of the half-space and no boundary limits of its integral"}
 Let $g$ be bounded and continuous on $\mathbb{R}^{n-1}$, and let
 $$ u(x) = \int_{\mathbb{R}^{n-1}} P(x, y) \, g(y) \, dy = \frac{2 x_n}{n\omega_n} \int_{\mathbb{R}^{n-1}} \frac{g(y)}{|x - y|^n} \, dy , \qquad x_n > 0 . $$ {#eq:pgn-half-space-formula}
 Then $u$ is harmonic on $\mathbb{R}^n_+$, $|u| \le \sup |g|$, and $u(x) \to g(y_0)$ as $x \to (y_0, 0)$, for each $y_0 \in \mathbb{R}^{n-1}$. Among the bounded functions this is the only harmonic function on $\mathbb{R}^n_+$ with these boundary values.

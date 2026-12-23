@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Weyl"
 source: content/N9-partial-differential-equations/03-laplace-equation/07-plp-weyl.md
-source_hash: "7b1e7086"
+source_hash: "36ac00fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Không có số hạng biên nào, vì $\varphi$ bằng $0$ ở gần $\partial 
 
 Vế phải không cần đạo hàm nào của $u$. Nó có nghĩa với mỗi [[locally-integrable-function|hàm khả tích địa phương]] $u$. Một hàm có bước nhảy hay có chỗ gãy có thể thỏa mãn đẳng thức này không? Với các phương trình khác, điều này xảy ra. Với phương trình sóng $u_{tt} = u_{xx}$, hàm $F(x - t)$ thỏa mãn đẳng thức tương ứng với mỗi hàm khả tích địa phương $F$. Với phương trình Laplace không có nghiệm như vậy.
 
-::: theorem thm:plp-weyl (Bổ đề Weyl cho toán tử Laplace)
+::: theorem thm:plp-weyl (Bổ đề Weyl cho toán tử Laplace) {lean="none: Mathlib has no Weyl lemma for weakly harmonic functions or distributions"}
 Cho $u$ khả tích địa phương trên tập mở $U \subseteq \mathbb{R}^n$, và cho
 $$ \int_U u \, \Delta \varphi \, dx = 0 \qquad \text{với mọi } \varphi \in C_c^\infty(U) . $$ {#eq:plp-weyl}
 Khi đó có đúng một hàm điều hòa $v$ trên $U$ với $u = v$ hầu khắp nơi.

@@ -1,7 +1,7 @@
 ---
 title: "Nguồn"
 source: content/N9-partial-differential-equations/06-wave-equation/08-pwv-sources.md
-source_hash: "4a71aef3"
+source_hash: "fb9fcd36"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một chiếc loa tác động lên không khí trong một khoảng thời gian. Đó là một nguồn $f(x, t)$ ở vế phải của phương trình. Theo nguyên lý Duhamel (@def:pht-duhamel), nghiệm là tổng của các sóng không có nguồn, mỗi sóng ứng với một thời điểm $s$. Với một phương trình chứa $u_{tt}$, một cú đẩy có độ mạnh $f(\cdot, s)$ trong một khoảng thời gian ngắn $ds$ làm vận tốc thay đổi một lượng $f(\cdot, s) \, ds$. Vậy sóng bắt đầu tại thời điểm $s$ có giá trị ban đầu $0$ và vận tốc ban đầu $f(\cdot, s)$. Trong $\mathbb{R}^3$, theo công thức Kirchhoff, sóng đó là $(t - s) M_{f(\cdot, s)}(x, t - s)$.
 
-::: theorem thm:pwv-retarded (Sóng có nguồn)
+::: theorem thm:pwv-retarded (Sóng có nguồn) {lean="none: Mathlib has no Duhamel principle for the wave equation and no retarded potentials"}
 Cho $f$ lớp $C^2$ trên $\mathbb{R}^3 \times [0, \infty)$. Với $x \in \mathbb{R}^3$ và $t \ge 0$, đặt
 $$ u(x, t) = \int_0^t (t - s) \, M_{f(\cdot, s)}(x, t - s) \, ds . $$ {#eq:pwv-duhamel}
 

@@ -6,7 +6,7 @@ The embeddings so far depend on a divisor. The holomorphic differentials of a su
 
 ## The canonical map
 
-::: definition def:acrv-canonical-map (Canonical map)
+::: definition def:acrv-canonical-map (Canonical map) {lean="none: the definition needs that the canonical system has no base points, which rests on the Riemann-Roch theorem, and maps to projective space, and Mathlib has neither"}
 Let $X$ be a compact Riemann surface of genus $g \geq 2$, and let $\omega_1, \dots, \omega_g$ be a basis of $\Omega(X)$. The **canonical map of a Riemann surface** $X$ is the holomorphic map
 $$ \varphi_K \colon X \to \mathbb{P}^{g - 1} , \qquad \varphi_K(p) = (\omega_1(p) : \dots : \omega_g(p)) , $$ {#eq:acrv-canonical-map}
 where in a chart $z$ near $p$ the differential $\omega_j = F_j \, dz$ is replaced by $F_j$. If $\varphi_K$ is an embedding, its image is a *canonical curve*.
@@ -14,7 +14,7 @@ where in a chart $z$ near $p$ the differential $\omega_j = F_j \, dz$ is replace
 
 Another chart multiplies all $F_j$ by the same factor, and by @prop:rroc-canonical the $F_j$ have no common zero. Let $K = \operatorname{div} \omega$ for a nonzero $\omega \in \Omega(X)$. Then $f \mapsto f \omega$ is an isomorphism from $L(K)$ to $\Omega(X)$, so $\varphi_K$ is the map of the system $|K|$ in the sense of Section 5.6. The system is base point free. Another basis changes $\varphi_K$ by a linear map.
 
-::: theorem thm:acrv-canonical (The canonical map)
+::: theorem thm:acrv-canonical (The canonical map) {lean="none: the proof uses the canonical map and the Riemann-Roch theorem, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \geq 2$. The canonical map is an embedding if and only if $X$ is not hyperelliptic.
 :::
 
@@ -22,7 +22,7 @@ Let $X$ be a compact Riemann surface of genus $g \geq 2$. The canonical map is a
 Since $|K|$ is base point free, $\varphi_K$ is an embedding if and only if $l(K - p - q) = g - 2$ for all $p, q \in X$ (@prop:acrv-separate). By @thm:rroc-riemann-roch, $l(p + q) - l(K - p - q) = 3 - g$. So the condition says $l(p + q) = 1$ for all $p, q$. If it fails, there is a function $f$ that is not constant in $L(p + q)$. Its degree is $1$ or $2$, and it is not $1$ by @cor:brc-simple-pole, since $g \neq 0$. So $X$ is hyperelliptic. Conversely, if $f$ has degree $2$ and the poles $p, q$, then $1, f \in L(p + q)$ and $l(p + q) \geq 2$.
 :::
 
-::: proposition prop:acrv-hyperelliptic-canonical (The hyperelliptic case)
+::: proposition prop:acrv-hyperelliptic-canonical (The hyperelliptic case) {lean="none: the proof uses the theorem on the canonical map, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 Let $X$ be hyperelliptic of genus $g \geq 2$, and let $f$ be a function of degree $2$ on $X$. In a suitable basis of $\Omega(X)$,
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
 So $\varphi_K$ is $f$ followed by the embedding of $\mathbb{P}^1$ as the rational normal curve of degree $g - 1$. Every other function of degree $2$ on $X$ is $(af + b)/(cf + e)$ with $ae - bc \neq 0$.
@@ -40,7 +40,7 @@ For $g = 2$ the target is $\mathbb{P}^1$, and $\varphi_K$ is a function of degre
 The canonical map of $y^2 = - (x^2 - 1)(x^2 - 4)(x^2 - 9)(x^2 - 16)$, of genus $3$, drawn for real points. Above, the real curve with its four ovals; the $y$-axis is compressed. Below, the image $(1 : x : x^2)$, a conic. The two points with the same $x$ go to one point of the conic. The thick arcs are the images of the ovals.
 :::
 
-::: proposition prop:acrv-genus-three (Genus 3)
+::: proposition prop:acrv-genus-three (Genus 3) {lean="none: the proof uses the theorem on the canonical map, which rests on the Riemann-Roch theorem that Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $3$ that is not hyperelliptic. Its canonical map is a biholomorphic map onto a smooth projective plane curve of degree $4$.
 :::
 
@@ -52,7 +52,7 @@ By @thm:acrv-canonical, $\varphi_K \colon X \to \mathbb{P}^2$ is an embedding. L
 
 Chapter 2 found the genus of a smooth plane curve by counting branch points. The canonical divisor gives a second view. Let $C$ be a smooth projective plane curve $F = 0$ of degree $d$ with homogeneous coordinates $(x : y : z)$. Let $L = 0$ be a line, with $L$ not $0$ on all of $C$. Its divisor $H$ on $C$ has at each point the order of the zero of $L/L'$, where $L'$ is a linear form that is not $0$ there.
 
-::: proposition prop:acrv-plane-genus (The canonical divisor of a plane curve)
+::: proposition prop:acrv-plane-genus (The canonical divisor of a plane curve) {lean="none: the proof uses the differentials on a plane curve and the normalization of a plane curve, which Mathlib does not have"}
 Let $C$ be a smooth projective plane curve of degree $d$, and let $H$ be the divisor of a line. Then $\deg H = d$, and $(d - 3) H$ is a canonical divisor. So the genus $g$ of $C$ satisfies $2g - 2 = d(d - 3)$, that is,
 $$ g = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:acrv-plane-genus}
 :::
@@ -67,7 +67,7 @@ The divisors of two lines differ by the divisor of $L_1/L_2$, so we may take any
 
 This is the **genus formula for plane curves**. The values for $d = 1, 2, 3, 4, 5, 6$ are $0, 0, 1, 3, 6, 10$.
 
-::: proposition prop:acrv-not-plane (Genus 2 is not plane)
+::: proposition prop:acrv-not-plane (Genus 2 is not plane) {lean="none: the proof uses the genus of a smooth plane curve, which Mathlib does not have"}
 No compact Riemann surface of genus $2$ is biholomorphic to a smooth projective plane curve.
 :::
 
@@ -85,7 +85,7 @@ For $f = x^3 y + y^3 + x$ the holomorphic differentials are $P \, dx/f_y$ with $
 
 Let $F$ be an irreducible homogeneous polynomial in $x, y, z$ of degree $d$, and let $C$ be its zero set in $\mathbb{P}^2$. A point of $C$ is singular if $\nabla F = 0$ there. We suppose that $f(x, y) = F(x, y, 1)$ has positive degree in $y$; this holds after a linear change of coordinates. Let $X$ be the compact surface of $f$ from @thm:brc-algebraic-function, and let $\nu = (x : y : 1) \colon X \to \mathbb{P}^2$. The pair of $X$ and $\nu$ is the *normalization* of $C$.
 
-::: lemma lem:acrv-normalization (Normalization)
+::: lemma lem:acrv-normalization (Normalization) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve, which Mathlib does not have"}
 The image of $\nu$ is $C$, and $\nu$ is injective outside a finite set. Over a point $q \in C$ that is not singular there is one point of $X$, and $\nu$ maps a neighbourhood of it biholomorphically onto a neighbourhood of $q$ in $C$.
 :::
 
@@ -97,14 +97,14 @@ Near a point $q$ that is not singular, $C$ is a Riemann surface by @thm:rsurf-af
 
 The field $\mathcal{M}(X)$ is generated by the quotients of the coordinates, so other coordinates give a biholomorphic surface by @thm:acrv-equivalence. The closure of a curve $y^2 = h(x)$ shows that singular points can lower the genus below $(d - 1)(d - 2)/2$. To measure the loss we compare two rings of functions near a singular point.
 
-::: definition def:acrv-delta (The number δ of a point)
+::: definition def:acrv-delta (The number δ of a point) {lean="none: the definition counts the points of the normalization over a singular point, and Mathlib has no normalization of a plane curve as a Riemann surface"}
 Let $q \in C$, let $p_1, \dots, p_r$ be the points of $X$ over $q$, and let $a, b$ be affine coordinates of $\mathbb{P}^2$ centred at $q$. Let $\tilde{\mathcal{O}}$ be the ring of the $r$-tuples $(h_1, \dots, h_r)$, where $h_i$ is a germ at $p_i$ of a holomorphic function on $X$. Let $\mathcal{O} \subseteq \tilde{\mathcal{O}}$ be the subring of the tuples of germs of $H(a, b) \circ \nu$ at the $p_i$, for all convergent power series $H$ in two variables. Then
 $$ \delta_q = \dim_{\mathbb{C}} \tilde{\mathcal{O}}/\mathcal{O} . $$ {#eq:acrv-delta}
 :::
 
 At a point that is not singular, $a$ or $b$ is a chart at the one point $p_1$, so $\delta_q = 0$. A *node* is a point $q$ with two points $p_1, p_2$ of $X$ over it, such that $\nu$ is an immersion at both and the two tangent lines are different.
 
-::: proposition prop:acrv-nodes (Nodes)
+::: proposition prop:acrv-nodes (Nodes) {lean="none: the proof uses the number delta of a point and the genus of a plane curve, which Mathlib does not have"}
 A node has $\delta_q = 1$. If all singular points of $C$ are nodes, and there are $k$ of them, then $X$ has the genus $(d - 1)(d - 2)/2 - k$.
 :::
 

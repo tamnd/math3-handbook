@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Laplace và Helmholtz"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/04-pfs-helmholtz.md
-source_hash: "b1ed2531"
+source_hash: "e3c07e7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một nguồn phát ra một đơn vị nhiệt trong mỗi đơn vị thời gian dẫn đến một nhiệt độ dừng nếu nhiệt có thể thoát đi. Ta cộng các tác động $K_{t-s}$ của mọi chớp nhiệt từ quá khứ.
 
-::: proposition prop:pfs-laplace (Toán tử Laplace trong ba chiều trở lên)
+::: proposition prop:pfs-laplace (Toán tử Laplace trong ba chiều trở lên) {lean="none: Mathlib has no fundamental solution of the Laplacian as a distribution and no time integral of the heat kernel"}
 Cho $n \ge 3$.
 
 1. Với $x \ne 0$, tích phân của nhân nhiệt theo thời gian là hàm $\Phi$ của @def:pgn-phi:
@@ -45,7 +45,7 @@ Với thừa số $e^{-ikt}$, hàm thứ nhất là $\frac{e^{ik(|x| - t)}}{4\pi
 Sóng đi ra với $k = 2\pi$, nên bước sóng là $1$. (a) Các giá trị $r \operatorname{Re} \big( E_k e^{-ikt} \big) = \frac{1}{4\pi} \cos k(r - t)$ tại các thời điểm $0$, $\frac18$ và $\frac14$: các đỉnh sóng đi ra ngoài. (b) Các giá trị $r|\partial_r u - iku|$ với $u = E_k$ và với $u = \overline{E_k}$. Giá trị thứ nhất là $\frac{1}{4\pi r}$ và dần tới $0$. Giá trị thứ hai dần tới $\frac{2k}{4\pi} = 1$.
 :::
 
-::: proposition prop:pfs-helmholtz (Nghiệm đi ra)
+::: proposition prop:pfs-helmholtz (Nghiệm đi ra) {lean="none: Mathlib has no fundamental solution of the Helmholtz operator and no Green identity on balls for the radiation condition"}
 Cho $k > 0$.
 
 1. Ta có $-\Delta E_k - k^2 E_k = \delta$ trên $\mathbb{R}^3$.

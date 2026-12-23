@@ -18,7 +18,7 @@ Let $\zeta = e^{2 \pi i / 5}$. A value $x_0 \in \mathbb{C}$ with $x_0^5 \ne 1$ h
 
 Let $\Lambda = \mathbb{Z} \omega_1 + \mathbb{Z} \omega_2$ be a lattice (@def:ell-lattice), and let $\wp$ be its Weierstrass function (@def:ell-wp). It is elliptic, so it gives a function on the torus $\mathbb{C}/\Lambda$ (@def:ell-torus). Its only poles are the points of $\Lambda$, where it has the principal part $1/z^2$. So it is a holomorphic map $\wp \colon \mathbb{C}/\Lambda \to \mathbb{P}^1$, with $\wp(0) = \infty$.
 
-::: proposition prop:brc-wp-degree (The function $\wp$ on the torus)
+::: proposition prop:brc-wp-degree (The function $\wp$ on the torus) {lean="none: Mathlib has no theorem that an elliptic function has as many zeros as poles"}
 Each value $c \in \mathbb{P}^1$ is taken by $\wp$ at two points of $\mathbb{C}/\Lambda$, counted with multiplicity. The preimages of $\wp(z)$ are $z$ and $-z$. They coincide exactly at the four points with $2z \in \Lambda$, which are
 $$ 0 , \quad \tfrac{1}{2} \omega_1 , \quad \tfrac{1}{2} \omega_2 , \quad \tfrac{1}{2} (\omega_1 + \omega_2) , $$ {#eq:brc-half-periods}
 with the values $\infty$, $e_1$, $e_3$ and $e_2$ of @prop:ell-distinct-roots, each taken with multiplicity $2$.

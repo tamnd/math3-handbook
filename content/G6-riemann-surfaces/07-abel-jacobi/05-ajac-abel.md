@@ -12,7 +12,7 @@ Let $f$ be a nonconstant meromorphic function on $X$ of degree $d$, that is, a h
 The divisors $f^*[t]$ for the function $f = \wp'$ of degree $3$ on a square torus. (a) The values $t$ run on a path in the plane, from the dot to the arrow. (b) The three points of $f^*[t]$ move on the torus, along one curve each. The dashed curve leaves the square on the right and comes back on the left. Their sum in the group of the torus is $0$ at each time.
 :::
 
-::: proposition prop:ajac-trace (The sum over a fibre is constant)
+::: proposition prop:ajac-trace (The sum over a fibre is constant) {lean="none: the proof uses the Abel-Jacobi map and the degree of a holomorphic map, which Mathlib does not have"}
 For a nonconstant meromorphic function $f$ on $X$ the point $A(f^*[t]) \in \operatorname{Jac} X$ is the same for all $t \in \mathbb{P}^1$.
 :::
 
@@ -32,7 +32,7 @@ So $A(\operatorname{div} f) = A(f^*[0]) - A(f^*[\infty]) = 0$. In the language o
 
 For the other direction we first build a smooth function with the right zeros and poles, and then we correct it. This is the way of Forster [@forster1981].
 
-::: lemma lem:ajac-weak-solution (A smooth function for a path)
+::: lemma lem:ajac-weak-solution (A smooth function for a path) {lean="none: the proof builds a smooth function with given logarithmic jumps along a path from cutoff functions in charts, and Mathlib has no such construction"}
 Let $\gamma$ be a path on $X$ from $q$ to $p$. There is a smooth function $\psi \colon X \setminus \{p, q\} \to \mathbb{C} \setminus \{0\}$ with these properties.
 
 1. If $p \neq q$ and $z$ is a chart at $p$ or at $q$ with the value $0$ there, then $\psi = z u$ near $p$ and $\psi = z^{-1} u$ near $q$, where $u$ is smooth and not $0$. If $p = q$, then $\psi$ extends to a smooth function without zeros on $X$.
@@ -52,7 +52,7 @@ Let $\omega = dF$ on $U$, with $F$ holomorphic. The form $\partial\psi/\psi \wed
 
 ## The theorem
 
-::: theorem thm:ajac-abel (Abel's theorem)
+::: theorem thm:ajac-abel (Abel's theorem) {lean="none: the proof needs the Abel-Jacobi map and the Hodge decomposition, which Mathlib does not have"}
 Let $D$ be a divisor of degree $0$ on a compact Riemann surface $X$. There is a meromorphic function $f$ on $X$ with $\operatorname{div} f = D$ if and only if $A(D) = 0$ in $\operatorname{Jac} X$.
 :::
 
@@ -81,7 +81,7 @@ The lattice enters in Step 1: the path $\gamma_0$ changes $\psi$ without a chang
 
 ## The embedding
 
-::: theorem thm:ajac-embedding (The Abel-Jacobi embedding)
+::: theorem thm:ajac-embedding (The Abel-Jacobi embedding) {lean="none: the proof uses the theorem of Abel on compact surfaces, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g \geq 1$. The Abel-Jacobi map $A \colon X \to \operatorname{Jac} X$ is an injective holomorphic immersion, and it is a homeomorphism onto its image.
 :::
 

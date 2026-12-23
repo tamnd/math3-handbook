@@ -1,7 +1,7 @@
 ---
 title: "Một quần thể có cấu trúc tuổi"
 source: content/N9-partial-differential-equations/02-transport-characteristics/06-pfo-population.md
-source_hash: "251c1b7b"
+source_hash: "f21720c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ là tỉ lệ cá thể mới sinh sống đến tuổi $a$.
 Các đường đời trong mặt phẳng $(a, t)$. Dưới đường chéo $a = t$, chúng xuất phát từ quần thể ban đầu tại $t = 0$. Trên đường chéo, chúng xuất phát từ các lượt sinh tại $a = 0$. Mỗi đường là tập các cá thể có cùng một thời điểm sinh $t - a$.
 :::
 
-::: proposition prop:pfo-population (Tuổi và tăng trưởng)
+::: proposition prop:pfo-population (Tuổi và tăng trưởng) {lean="none: Mathlib has no solution of the age-structured population model with the renewal equation"}
 Cho $\mu, \beta \colon [0, \infty) \to [0, \infty)$, với $\mu$ liên tục. Cho $\beta$ bị chặn và liên tục từng khúc, bằng không ngoài một đoạn $[0, A]$ nào đó, với $\int \beta > 0$.
 
 1. Cho $u$ là một nghiệm $C^1$ của @eq:pfo-age trên $[0, \infty) \times [0, \infty)$ với $u(a, 0) = g(a)$, và đặt $B(t) = u(0, t)$. Khi đó

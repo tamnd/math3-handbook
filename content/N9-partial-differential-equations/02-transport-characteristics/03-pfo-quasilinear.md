@@ -48,7 +48,7 @@ So the first $n - 1$ columns span the tangent space of the surface, and the dire
 The characteristic lines of $u_x + \frac12 u_y = 0$. (a) The thick curve crosses each line that it meets once, and in a direction different from the line. So its values determine $u$ on these lines. (b) The thick curve is one of the lines. Its values must be constant, and they say nothing about $u$ on the other lines.
 :::
 
-::: theorem thm:pfo-local (Local existence and uniqueness)
+::: theorem thm:pfo-local (Local existence and uniqueness) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation"}
 Let $n \ge 2$, let $a$ and $c$ be of class $C^1$ on the open set $W \subseteq \mathbb{R}^n \times \mathbb{R}$, and let $\gamma \colon V \to \mathbb{R}^n$ and $g \colon V \to \mathbb{R}$ be of class $C^1$ on the open set $V \subseteq \mathbb{R}^{n-1}$, with $(\gamma(y), g(y)) \in W$ for $y \in V$. Let the data be noncharacteristic at $y_0 \in V$. Then there are an open set $V_0 \subseteq V$ with $y_0 \in V_0$ and an open set $N \subseteq \mathbb{R}^n$ with $\gamma(V_0) \subseteq N$ such that exactly one $C^1$ function $u \colon N \to \mathbb{R}$ satisfies @eq:pfo-quasilinear in $N$, with $(x, u(x)) \in W$, and $u(\gamma(y)) = g(y)$ for all $y \in V_0$.
 :::
 

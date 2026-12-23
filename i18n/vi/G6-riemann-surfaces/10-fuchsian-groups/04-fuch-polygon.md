@@ -1,7 +1,7 @@
 ---
 title: "Định lý đa giác Poincaré"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/04-fuch-polygon.md
-source_hash: "b176efaa"
+source_hash: "5fe03f57"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Khi đó $h_k v_k = v_0$. Các đa giác $h_k P$ và $h_{k+1} P$ có chung cạn
 
 ## Định lý
 
-::: theorem thm:fuch-poincare-polygon (Định lý đa giác Poincaré, trường hợp compact)
+::: theorem thm:fuch-poincare-polygon (Định lý đa giác Poincaré, trường hợp compact) {lean="none: chứng minh cần một lập luận phủ cho phép lát bởi các ảnh của đa giác, mà Mathlib không có"}
 Cho $P$ là một đa giác trắc địa compact với một phép ghép cạnh $s \mapsto g_s$. Giả sử với mỗi chu trình đỉnh, tổng các góc bằng $\frac{2 \pi}{m}$ với một số nguyên $m \geq 1$. Cho $\Gamma$ là nhóm sinh bởi các $g_s$.
 1. Nhóm $\Gamma$ là một nhóm Fuchs, $P$ là một miền cơ bản của nó, và $H/\Gamma$ là không gian thu được từ $P$ bằng cách dán $s$ với $s'$ qua $g_s$ với mỗi $s$.
 2. Nhóm con ổn định $\Gamma_v$ của một đỉnh $v$ có $m$ phần tử, trong đó $\frac{2 \pi}{m}$ là tổng các góc của chu trình của nó. Mỗi điểm của $P$ không phải là đỉnh có nhóm con ổn định tầm thường.
@@ -57,7 +57,7 @@ Tương tự, đa giác đều có $4g$ cạnh và các góc $\frac{2 \pi}{4g}$ 
 
 ## Nhóm tam giác
 
-::: proposition prop:fuch-triangle-groups (Nhóm tam giác)
+::: proposition prop:fuch-triangle-groups (Nhóm tam giác) {lean="none: chứng minh dùng định lý đa giác Poincaré và diện tích hyperbolic, mà Mathlib không có"}
 Cho $p, q, r \geq 2$ là các số nguyên với $\frac{1}{p} + \frac{1}{q} + \frac{1}{r} < 1$. Có một tam giác trắc địa $ABC$ với các góc $\frac{\pi}{p}$, $\frac{\pi}{q}$, $\frac{\pi}{r}$ tại $A$, $B$, $C$. Cho $x$ và $y$ là các phép quay quanh $A$ và $B$ các góc $\frac{2 \pi}{p}$ và $\frac{2 \pi}{q}$, cả hai đều ngược chiều kim đồng hồ. Nhóm $\Delta(p, q, r)$ sinh bởi $x$ và $y$ là một nhóm Fuchs, với các quan hệ $x^p = y^q = (xy)^r = 1$, và mọi quan hệ khác đều suy ra từ chúng. Tam giác cùng với ảnh đối xứng của nó qua $AB$ tạo thành một miền cơ bản có diện tích $2 \pi \big( 1 - \frac{1}{p} - \frac{1}{q} - \frac{1}{r} \big)$.
 :::
 

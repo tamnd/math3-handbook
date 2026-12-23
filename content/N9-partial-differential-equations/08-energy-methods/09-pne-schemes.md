@@ -12,7 +12,7 @@ $$ \langle AV, W \rangle = -\langle DV, DW \rangle . $$ {#eq:pne-sum-parts}
 Let $\mu = \frac{\tau}{\delta^2}$. The explicit scheme takes the second difference at the old time and the implicit scheme at the new time (@alg:pht-schemes). The **Crank-Nicolson scheme** takes the mean of both [@cranknicolson1947]:
 $$ U^{k+1} - U^k = \frac\mu2 \big( A U^{k+1} + A U^k \big) . $$ {#eq:pne-crank}
 
-::: proposition prop:pne-crank (The norm falls for every step)
+::: proposition prop:pne-crank (The norm falls for every step) {lean="none: needs the invertibility of the Crank-Nicolson matrix and Taylor bounds for the scheme, a long computation not done here"}
 1. For every $\mu > 0$ and every row $U^k$ equation @eq:pne-crank has exactly one solution $U^{k+1}$. It satisfies
 $$ \lVert U^{k+1} \rVert^2 = \lVert U^k \rVert^2 - \frac\mu2 \, \lVert D (U^{k+1} + U^k) \rVert^2 , $$ {#eq:pne-crank-energy}
 and $\lVert U^{k+1} \rVert < \lVert U^k \rVert$ if $U^k \ne 0$.
@@ -57,7 +57,7 @@ Two steps with $N = 20$ and $\mu = 10$, for the start $1$ at the three grid poin
 For $u_{tt} = c^2 u_{xx}$ the leapfrog scheme @eq:pwv-leapfrog reads $U^{k+1} - 2U^k + U^{k-1} = \lambda^2 A U^k$ with the Courant number $\lambda = \frac{c\tau}{\delta}$. Its energy belongs to two rows at a time:
 $$ E^{k+1/2} = \frac12 \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \, \langle D U^{k+1} , D U^k \rangle . $$ {#eq:pne-leapfrog-energy}
 
-::: proposition prop:pne-leapfrog (Leapfrog keeps an energy)
+::: proposition prop:pne-leapfrog (Leapfrog keeps an energy) {lean="none: needs the summation by parts for the leapfrog scheme with the boundary values, a long computation not done here"}
 1. For each $\lambda > 0$ the energy $E^{k+1/2}$ of a solution of the leapfrog scheme does not depend on $k$.
 2. With the mean $M^k = \frac12 (U^{k+1} + U^k)$
 $$ E^{k+1/2} \ge \frac{1 - \lambda^2}{2} \Big\lVert \frac{U^{k+1} - U^k}{\tau} \Big\rVert^2 + \frac{c^2}{2\delta^2} \lVert D M^k \rVert^2 . $$ {#eq:pne-leapfrog-positive}

@@ -14,7 +14,7 @@ Here $\nu$ is the outward normal, so $\mathbf{F} \cdot \nu > 0$ means a loss (@f
 The balance in a box from $x$ to $x + h$, for a flux $F$ along the $x$-axis. $F(x)$ goes in on the left, $F(x + h)$ goes out on the right, and the source adds $f$.
 :::
 
-::: proposition prop:pcl-balance (The differential form of a balance law)
+::: proposition prop:pcl-balance (The differential form of a balance law) {lean="none: Mathlib has the divergence theorem only for boxes in Fin n to R, not for a vector field F(x, t) with a time derivative under the integral over all boxes"}
 Let $J$ be an open interval. Let $u$ and $u_t$ be continuous on $U \times J$, let $f$ be continuous, and let $\mathbf{F}(\cdot, t)$ be of class $C^1$ on $U$ with $\operatorname{div} \mathbf{F}$ continuous on $U \times J$. Then @eq:pcl-balance holds for all closed boxes $Q \subseteq U$ and all $t \in J$ if and only if
 $$ u_t + \operatorname{div} \mathbf{F} = f \qquad \text{on } U \times J . $$ {#eq:pcl-balance-pde}
 :::

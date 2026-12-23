@@ -1,14 +1,14 @@
 ---
 title: "Nhiệt mất năng lượng"
 source: content/N9-partial-differential-equations/08-energy-methods/06-pne-heat.md
-source_hash: "5e1acae8"
+source_hash: "a0541f1b"
 translator: agent
 reviewed_by: ""
 ---
 
 Với nhiệt, ta dùng $\frac12 \int u^2 \, dx$. Đây không phải là nhiệt lượng, vốn bằng $\int u \, dx$. Cùng với bất đẳng thức Poincaré, đại lượng này cho một tốc độ suy giảm.
 
-::: proposition prop:pne-heat-decay (Suy giảm và làm trơn)
+::: proposition prop:pne-heat-decay (Suy giảm và làm trơn) {lean="none: needs the energy identity for the heat equation on a bounded domain with the Poincare inequality, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, và cho $\lambda_1$ là trị riêng Dirichlet thứ nhất của nó. Cho $u$ liên tục trên $\bar U \times [0, T]$ và thuộc lớp $C^2$ trên $\bar U \times (0, T]$, với $u_t = \Delta u$ trong $U \times (0, T]$, $u = 0$ trên $\partial U \times [0, T]$ và $u = g$ tại $t = 0$. Khi đó với $0 < t \le T$
 $$ \lVert u(\cdot, t) \rVert \le e^{-\lambda_1 t} \lVert g \rVert , \qquad \int_U |\nabla u(x, t)|^2 \, dx \le \frac{\lVert g \rVert^2}{2t} . $$ {#eq:pne-heat-bounds}
 :::

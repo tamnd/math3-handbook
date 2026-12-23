@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G8-riemannian-geometry/99-back/02-g8-where-next.md
-source_hash: "a285fe66"
+source_hash: "407ff50f"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể tính độ cong của một đa tạp Riemann, và bạn biết nhiều cách mà độ cong kiểm soát toàn bộ không gian. Bạn biết độ cong Ricci dương làm gì với nhóm cơ bản, và độ cong thiết diện không dương làm gì với phủ phổ dụng. Bạn có thể so sánh một tam giác với một tam giác trong một không gian mô hình, và liệt kê các không gian có độ cong không đổi. Bạn đã thấy ba phương pháp để đi từ nhỏ đến lớn: các trường Jacobi, biến phân bậc hai và công thức Bochner. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể tính độ cong của một đa tạp Riemann, và bạn biết nhiều cách mà độ cong kiểm soát toàn bộ không gian. Bạn biết độ cong Ricci dương làm gì với nhóm cơ bản, và độ cong thiết diện không dương làm gì với phủ phổ dụng. Bạn có thể so sánh một tam giác với một tam giác trong một không gian mô hình, và liệt kê các không gian có độ cong hằng. Bạn đã thấy ba phương pháp để đi từ nhỏ đến lớn: các trường Jacobi, biến phân bậc hai và công thức Bochner. Các kỹ năng này mở ra nhiều con đường.
 
 ## G11 Các lớp đặc trưng
 
@@ -38,7 +38,7 @@ Mục 10.8 dán một khối mười hai mặt và được một đa tạp hype
 
 ## G12 Nhóm Lie
 
-Các nhóm có một mêtric song bất biến và các cặp đối xứng của Chương 11 đòi hỏi một danh sách mọi nhóm Lie compact. G12 đưa ra danh sách đó bằng các hệ nghiệm, cùng với công thức đặc trưng của Weyl cho các biểu diễn của chúng. Hạng trong Mục 11.8 trở thành số chiều của một hình xuyến tối đại. G12 cần G4 và A9 Đại số Lie.
+Các nhóm có một mêtric song bất biến và các cặp đối xứng của Chương 11 đòi hỏi một danh sách mọi nhóm Lie compact. G12 đưa ra danh sách đó bằng các hệ nghiệm, cùng với công thức đặc trưng của Weyl cho các biểu diễn của chúng. Hạng trong Mục 11.8 trở thành số chiều của một hình xuyến tối đại. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G15 Hình học phức
 

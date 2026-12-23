@@ -1,0 +1,12 @@
+key: fefferman1971
+type: article
+authors: [Charles Fefferman]
+title: The multiplier problem for the ball
+journal: Annals of Mathematics
+volume: 94
+number: 2
+year: 1971
+pages: 330-336
+doi: 10.2307/1970864
+open: false
+note: Proves that the indicator function of the ball in R^n, n at least 2, is a multiplier of L^p only for p = 2.

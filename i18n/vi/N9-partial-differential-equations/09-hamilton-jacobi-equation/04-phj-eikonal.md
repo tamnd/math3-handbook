@@ -1,7 +1,7 @@
 ---
 title: "Phương trình eikonal"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/04-phj-eikonal.md
-source_hash: "307236e7"
+source_hash: "9b3b0dea"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Theo @eq:phj-admissible, độ dốc trên đường cong vuông góc với đư
 $$ X(y, s) = \gamma(y) + s\nu(y) , \qquad Z = s , \qquad P = \nu(y) . $$ {#eq:phj-normals}
 Vậy các đường đặc trưng là các pháp tuyến thẳng của đường cong, và giá trị $s$ là độ dài đo dọc theo pháp tuyến.
 
-::: proposition prop:phj-eikonal (Khoảng cách tới một đường cong và tiêu điểm đầu tiên)
+::: proposition prop:phj-eikonal (Khoảng cách tới một đường cong và tiêu điểm đầu tiên) {lean="none: Mathlib has no distance to a curve with the first focal point and no smoothness of the distance function"}
 Cho $\gamma$, $\nu$ và $\kappa$ như trên.
 
 1. Mỗi $y_0 \in I$ có một khoảng $V_0 \ni y_0$ và một tập mở $N \supseteq \gamma(V_0)$ sao cho có đúng một nghiệm $C^2$ $u$ của $|\nabla u| = 1$ trên $N$ với $u = 0$ trên $\gamma(V_0)$ và $\nabla u(\gamma(y_0)) = \nu(y_0)$. Nghiệm đó được cho bởi $u(\gamma(y) + s\nu(y)) = s$.

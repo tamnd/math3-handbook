@@ -1,0 +1,5 @@
+title: "Adjoints, self-adjointness and deficiency indices"
+budget: 30
+concepts: [adjoint-unbounded, symmetric-operator, essentially-self-adjoint-operator, deficiency-indices, cayley-transform-symmetric, self-adjoint-extension, von-neumann-extension-theorem, limit-point-case, limit-circle-case]
+figures: [n12-sadj-opening, n12-sadj-graph, n12-sadj-criterion, n12-sadj-deficiency, n12-sadj-cayley, n12-sadj-robin, n12-sadj-weyl-circles, n12-sadj-escape, n12-sadj-inverse-square]
+sources: [vonneumann1930, weyl1910b, stone1932, hellingertoeplitz1910, reedsimon1972, reedsimon1975, schmudgen2012, teschl2014, mathlib2026]

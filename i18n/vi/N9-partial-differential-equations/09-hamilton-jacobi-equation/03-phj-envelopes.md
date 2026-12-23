@@ -1,14 +1,14 @@
 ---
 title: "Bao hình"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/03-phj-envelopes.md
-source_hash: "52112ec3"
+source_hash: "88944615"
 translator: agent
 reviewed_by: ""
 ---
 
 Với một phương trình tuyến tính, ta cộng các nghiệm đã biết để dựng nghiệm mới. Với một phương trình phi tuyến, tổng không dùng được, nhưng có một cách khác. Phương trình @eq:phj-general chỉ chứa giá trị và độ dốc của $u$ tại một điểm. Hãy lấy một họ nghiệm. Một hàm mà tại mỗi điểm có cùng giá trị và cùng độ dốc với một thành viên nào đó của họ cũng là một nghiệm.
 
-::: proposition prop:phj-envelope (Bao hình của nghiệm là một nghiệm)
+::: proposition prop:phj-envelope (Bao hình của nghiệm là một nghiệm) {lean="none: needs the chain rule with the condition on the derivative in the parameter, a computation not done here"}
 Cho $N \subseteq \mathbb{R}^n$ và $A \subseteq \mathbb{R}^m$ là các tập mở, và cho $u(x; a)$ thuộc lớp $C^1$ trên $N \times A$. Với mỗi $a \in A$, giả sử $u(\cdot; a)$ giải $F(\nabla u, u, x) = 0$ trên $N$. Cho $\phi \colon N \to A$ thuộc lớp $C^1$ với
 $$ \frac{\partial u}{\partial a_k}(x; \phi(x)) = 0 \qquad (x \in N, \; 1 \le k \le m) . $$ {#eq:phj-envelope}
 Khi đó $v(x) = u(x; \phi(x))$ là một nghiệm $C^1$ của cùng phương trình. Tại mỗi điểm $x$, hàm $v$ có cùng giá trị và cùng gradient với $u(\cdot; a)$, trong đó $a = \phi(x)$.

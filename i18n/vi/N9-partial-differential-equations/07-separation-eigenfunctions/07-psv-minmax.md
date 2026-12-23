@@ -1,7 +1,7 @@
 ---
 title: "Min-max và so sánh"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/07-psv-minmax.md
-source_hash: "b73a4dfd"
+source_hash: "ecc4a69f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Số $\frac{D(u, u)}{\lVert u \rVert^2}$ là [[rayleigh-quotient|thương Rayleigh]] của $u \in V(U)$, $u \ne 0$. Giá trị nhỏ nhất của nó là $\lambda_1$ (@sec:psv-general). Các trị riêng khác có một công thức tương tự, không nhắc đến hàm riêng nào. Cho $U$ bị chặn, mở và khác rỗng.
 
-::: theorem thm:psv-minmax (Công thức min-max của Courant)
+::: theorem thm:psv-minmax (Công thức min-max của Courant) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 Với mỗi $k \ge 1$
 $$ \lambda_k = \min_{\dim E = k} \ \max_{u \in E, \, u \ne 0} \frac{D(u, u)}{\lVert u \rVert^2} , $$ {#eq:psv-minmax}
 trong đó $E$ chạy trên các không gian con có số chiều $k$ của $V(U)$. Giá trị nhỏ nhất đạt được tại không gian sinh bởi $\varphi_1, \dots, \varphi_k$.
@@ -26,7 +26,7 @@ Cho $N(\lambda)$, hay $N_U(\lambda)$, là số các $\lambda_k$ không vượt q
 
 ## Tập lớn hơn có âm trầm hơn
 
-::: corollary cor:psv-monotone (Tính đơn điệu theo miền)
+::: corollary cor:psv-monotone (Tính đơn điệu theo miền) {lean="none: needs the min-max formula for the Dirichlet eigenvalues, which Mathlib does not have"}
 Cho $U$ và $U'$ bị chặn, mở và khác rỗng.
 
 1. Nếu $U \subseteq U'$ thì $\lambda_k(U') \le \lambda_k(U)$ với mọi $k$.

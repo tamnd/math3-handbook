@@ -1,0 +1,9 @@
+title: "Biến phân bậc hai và định lý Bonnet-Myers"
+budget: 31
+concepts: [second-variation-energy, index-form, geodesic-index, cut-point-geodesic, cut-locus, bonnet-myers-theorem, synge-theorem, frankel-theorem]
+figures: [g8-svar-opening, g8-svar-corner, g8-svar-index, g8-svar-cut-torus, g8-svar-field, g8-svar-diameters, g8-svar-paraboloid, g8-svar-synge, g8-svar-cut-ellipsoid]
+sources: [synge1926, synge1936, myers1935, myers1941, frankel1961, weinstein1968, cheng1975, petersen2003, ziller2014, itohkiyohara2004, milnor1963, cheegerebin1975, docarmo1992, lee2018, mathlib2026]
+source: content/G8-riemannian-geometry/07-second-variation/chapter.yaml
+source_hash: "4f45dbd0"
+translator: agent
+reviewed_by: ""

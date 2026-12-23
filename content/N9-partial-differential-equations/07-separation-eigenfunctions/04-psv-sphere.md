@@ -12,7 +12,7 @@ A **spherical harmonic** of degree $l$ is the restriction to $S$ of a polynomial
 
 Since $p(x) = r^l p(x/r)$, the polynomial and its restriction determine each other. For $l = 2$ there are five independent ones (@ex:plp-degree-two).
 
-::: proposition prop:psv-dimension (Dimension, eigenvalue, orthogonality)
+::: proposition prop:psv-dimension (Dimension, eigenvalue, orthogonality) {lean="none: Mathlib has no spaces of spherical harmonics with their dimension and the eigenvalue of the Laplacian on the sphere"}
 Let $l \ge 0$ be an integer, and let $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$.
 
 1. Each $p \in \mathcal{P}_l$ has exactly one form $p = q + r^2 s$ with $q \in \mathcal{H}_l$ and $s \in \mathcal{P}_{l-2}$. The dimension of $\mathcal{H}_l$ is $2l + 1$.
@@ -22,7 +22,7 @@ Let $l \ge 0$ be an integer, and let $\mathcal{P}_{-1} = \mathcal{P}_{-2} = 0$.
 
 @exr:psv-dimension asks for the proof.
 
-::: theorem thm:psv-spherical-harmonics (Completeness on the sphere)
+::: theorem thm:psv-spherical-harmonics (Completeness on the sphere) {lean="none: Mathlib has no completeness of spherical harmonics in L2 of the sphere"}
 1. For each continuous $g$ on $S$ and each $\varepsilon > 0$ there is a finite sum $Y$ of spherical harmonics with $|g - Y| < \varepsilon$ on $S$.
 2. Choose an orthonormal basis of the spherical harmonics of each degree $l = 0, 1, 2, \dots$. All these functions together form a complete orthonormal system of $L^2(S)$.
 :::
@@ -41,7 +41,7 @@ Which spherical harmonics depend only on the height? Let $c = x_3/r$ be the cosi
 $$ \Delta u = u_{rr} + \frac2r u_r + \frac{1}{r^2} \big( (1 - c^2) u_c \big)_c . $$ {#eq:psv-axial}
 The product $u = r^l P(c)$ is harmonic if and only if $\big( (1 - c^2) P' \big)' + l(l+1) P = 0$. This is Legendre's equation @eq:frob-legendre with $\lambda = l(l+1)$. Its polynomial solution with the value $1$ at $c = 1$ is the Legendre polynomial $P_l$ (@def:frob-legendre-poly).
 
-::: lemma lem:psv-legendre (Expansion of the potential)
+::: lemma lem:psv-legendre (Expansion of the potential) {lean="none: Mathlib has no Legendre polynomials as coefficients of the generating function of the potential"}
 Let $y \in S$, $0 < r = |x| < 1$ and $c = \frac{x \cdot y}{r}$. Then $|P_l(c)| \le 1$ for all $l$, and
 $$ \frac{1}{|x - y|} = \sum_{l=0}^\infty r^l P_l(c) , \qquad \frac{1 - r^2}{|x - y|^3} = \sum_{l=0}^\infty (2l + 1) \, r^l P_l(c) . $$ {#eq:psv-generating}
 For fixed $y$ the function $r^l P_l(c)$ of $x$ is a polynomial in $\mathcal{H}_l$.
@@ -63,7 +63,7 @@ The spherical harmonics $P_l^{(m)}(x_3) \, \mathrm{Re} \, (x_1 + i x_2)^m$ for $
 
 ## Laplace's series
 
-::: proposition prop:psv-laplace-series (Laplace's series)
+::: proposition prop:psv-laplace-series (Laplace's series) {lean="none: needs the completeness of spherical harmonics on the sphere, which Mathlib does not have"}
 Let $g$ be bounded and measurable on $S$, and let $u$ be its Poisson integral @eq:pgn-poisson-general on the unit ball. Then
 $$ u(r\omega) = \sum_{l=0}^\infty r^l Y_l(\omega) , \qquad Y_l(\omega) = \frac{2l+1}{4\pi} \int_S P_l(\omega \cdot y) \, g(y) \, dS(y) \qquad (\omega \in S, \ r < 1) , $$ {#eq:psv-laplace-series}
 and the convergence is uniform for $r \le \rho$, for each $\rho < 1$. Here $Y_l$ is the orthogonal projection of $g$ to the spherical harmonics of degree $l$. If $g(y) = G(y_3)$ depends only on the height, then $Y_l(\omega) = a_l P_l(\omega_3)$ with $a_l = \frac{2l+1}{2} \int_{-1}^1 G P_l \, dt$.

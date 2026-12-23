@@ -1,7 +1,7 @@
 ---
 title: Bản đồ và cấu trúc phức
 source: content/G6-riemann-surfaces/01-riemann-surfaces/02-rsurf-charts.md
-source_hash: "ffc9b917"
+source_hash: "de759e46"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mặt phẳng $\mathbb{C}$ với tập bản đồ $\{ \mathrm{id} \}$ là một
 
 Điều kiện Hausdorff không tự động thỏa. Lấy hai bản sao của $\mathbb{C}$ và dán chúng bằng ánh xạ đồng nhất trên $\mathbb{C} \setminus \{ 0 \}$. Không gian thương có hai gốc tọa độ không có lân cận rời nhau, và hai bản sao của $\mathbb{C}$ cho một tập bản đồ chỉnh hình. Tính liên thông là vấn đề quy ước. Một không gian có cấu trúc phức là hợp của các thành phần liên thông mở, và mỗi thành phần là một mặt Riemann nếu nó Hausdorff và có cơ sở đếm được.
 
-::: proposition prop:rsurf-orientable (Mặt Riemann là mặt định hướng được)
+::: proposition prop:rsurf-orientable (Mặt Riemann là mặt định hướng được) {lean="none: Mathlib chỉ có hướng của không gian vectơ, không có hướng của đa tạp"}
 Cho $X$ là một mặt Riemann. Xem mỗi bản đồ phức như một ánh xạ vào $\mathbb{R}^2$. Khi đó các bản đồ của $X$ tạo thành một tập bản đồ trơn, nên $X$ là một $2$-đa tạp trơn. Mỗi ánh xạ chuyển có định thức Jacobi dương, nên tập bản đồ đó là một [[oriented-atlas|tập bản đồ định hướng]] và $X$ định hướng được.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Sóng"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/03-pfs-wave.md
-source_hash: "45b8f65b"
+source_hash: "378855d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \langle W, \varphi \rangle = \int_0^\infty \int_{\mathbb{R}^n} \varphi(x, t) 
 Các nhân $W_1$ trong số chiều $1$, $2$ và $3$, theo khoảng cách đến gốc tọa độ. Khi $n = 1$, mật độ là $\frac12$. Khi $n = 2$, mật độ bằng $\frac{1}{2\pi} = 0.159$ tại gốc tọa độ và vô hạn ở mép. Khi $n = 3$ không có mật độ: khối lượng $1$ nằm trên mặt cầu đơn vị, và mũi tên biểu diễn nó. Cả ba nhân có khối lượng toàn phần $1$.
 :::
 
-::: theorem thm:pfs-wave (Các nhân sóng trong một, hai và ba chiều)
+::: theorem thm:pfs-wave (Các nhân sóng trong một, hai và ba chiều) {lean="none: Mathlib has no wave kernels as distributions and no surface measures on spheres with their Fourier transform"}
 Cho $n \in \{ 1, 2, 3 \}$.
 
 1. Với $t > 0$, độ đo $W_t$ có khối lượng toàn phần $t$, và $\int e^{-2\pi i x \cdot \xi} \, dW_t(x) = S_t(\xi)$ với mọi $\xi \in \mathbb{R}^n$.
@@ -69,7 +69,7 @@ một *thế trễ*. Nếu $f = 0$ khi $t < 0$ thì đây là @eq:pwv-retarded. 
 
 ## Không có nghiệm nào khác mà không có quá khứ
 
-::: proposition prop:pfs-forward (Tính duy nhất của nghiệm tiến)
+::: proposition prop:pfs-forward (Tính duy nhất của nghiệm tiến) {lean="none: needs the uniqueness for the wave equation for distributions, which Mathlib does not have"}
 Cho $n \in \{ 1, 2, 3 \}$.
 
 1. Nếu $D \in \mathcal{D}'(\mathbb{R}^n \times \mathbb{R})$ thỏa mãn $\Box D = 0$, và $D = 0$ trên tập mở $\{ t < 0 \}$, thì $D = 0$.

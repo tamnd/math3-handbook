@@ -22,7 +22,7 @@ We integrate the equation as in the last sections. If $U_x = u$ and $U_t + \frac
 $$ u = -2\varepsilon \frac{\phi_x}{\phi} . $$ {#eq:pcs-cole-hopf}
 This is the **Cole-Hopf transformation**, found by Hopf [@hopf1950] and Cole [@cole1951].
 
-::: proposition prop:pcs-cole-hopf (Burgers' equation with viscosity)
+::: proposition prop:pcs-cole-hopf (Burgers' equation with viscosity) {lean="none: Mathlib has no Cole-Hopf transform and no differentiation under the integral for this heat convolution"}
 Let $\varepsilon > 0$, let $g$ be measurable with $|g| \le B$, and let $G(x) = \int_0^x g(y) \, dy$. Let $A(y; x, t) = \frac{(x - y)^2}{2t} + G(y)$ and
 $$ u^\varepsilon(x, t) = \frac{\int_{-\infty}^\infty \frac{x - y}{t} \, e^{-A(y; x, t)/(2\varepsilon)} \, dy}{\int_{-\infty}^\infty e^{-A(y; x, t)/(2\varepsilon)} \, dy} \qquad (t > 0) . $$ {#eq:pcs-cole-hopf-solution}
 Then $u^\varepsilon$ has continuous derivatives of all orders for $t > 0$, solves @eq:pcs-viscous-burgers there, and satisfies $|u^\varepsilon| \le B$. If $g$ is continuous at $x_0$, then $u^\varepsilon(x, t) \to g(x_0)$ as $(x, t) \to (x_0, 0)$.
@@ -34,7 +34,7 @@ For the proof one takes the solution $\phi$ of the heat equation with the data $
 
 The function $A$ in the exponent is the function @eq:pcs-action of the Lax-Oleinik formula, since $L(q) = \frac12 q^2$. This is the reason for the next theorem. The number $u^\varepsilon(x, t)$ is the mean of $\frac{x - y}{t}$ with a weight that is largest where $A$ is smallest. For small $\varepsilon$ all weight is near the minimum point.
 
-::: theorem thm:pcs-vanishing (Small viscosity)
+::: theorem thm:pcs-vanishing (Small viscosity) {lean="none: needs the Laplace method for the integrals of the Cole-Hopf formula and the Lax-Oleinik formula, which Mathlib does not have"}
 Let $g$ be bounded and measurable, let $u^\varepsilon$ be the function @eq:pcs-cole-hopf-solution, and let $u$ be the entropy solution of Burgers' equation @eq:pcs-burgers with the data $g$, given by @eq:pcs-lax-oleinik. Then
 $$ u^\varepsilon(x, t) \to u(x, t) \qquad \text{as } \varepsilon \to 0 $$ {#eq:pcs-vanishing}
 at each point $(x, t)$ with $t > 0$ and $x \notin N_t$, that is, where $A(\cdot; x, t)$ has exactly one minimum point. For each $t$ these are all $x$ except countably many, so they are almost all points. Also $\int_{-R}^R |u^\varepsilon(x, t) - u(x, t)| \, dx \to 0$ for all $t > 0$ and $R > 0$.

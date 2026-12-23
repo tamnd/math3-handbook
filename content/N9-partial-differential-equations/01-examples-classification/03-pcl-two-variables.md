@@ -66,7 +66,7 @@ The solutions of this ordinary equation are called the characteristics of @eq:pc
 The equation for $y'$ has $-2b$. For $u_{xx} + 2 u_{xy} - 3 u_{yy} = 0$ the slopes solve $y'^2 - 2y' - 3 = 0$, so they are $3$ and $-1$, not $-3$ and $1$. To check, $\varphi = y - 3x$ has $\nabla \varphi = (-3, 1)$ and $Q(-3, 1) = 9 - 6 - 3 = 0$.
 :::
 
-::: lemma lem:pcl-first-integral (A function that is constant on the solution curves)
+::: lemma lem:pcl-first-integral (A function that is constant on the solution curves) {lean="none: Mathlib has no solution curves of a first-order linear equation in two variables and no first integrals"}
 Let $\lambda$ be a real function of class $C^\infty$ near $(x_0, y_0)$. Then there is a function $\varphi$ of class $C^\infty$ near $(x_0, y_0)$ with $\varphi_x + \lambda \varphi_y = 0$ and $\varphi_y \ne 0$.
 :::
 
@@ -78,7 +78,7 @@ Let $Y(x; s)$ be the solution of $y' = \lambda(x, y)$ with $y(x_0) = s$. By @thm
 
 A real function is real analytic near a point if it is the sum of a power series in $x - x_0$ and $y - y_0$ that converges near the point. In the next theorem "lower terms" means a function of $\xi$, $\eta$, $v$, $v_\xi$ and $v_\eta$.
 
-::: theorem thm:pcl-canonical (Canonical forms)
+::: theorem thm:pcl-canonical (Canonical forms) {lean="none: needs local characteristic coordinates from the inverse function theorem and the change of variables in a second-order operator, which Mathlib does not have"}
 Let $a$, $b$, $c$ be of class $C^\infty$ near a point $P$ with $(a, b, c) \ne (0, 0, 0)$ at $P$. Suppose that @eq:pcl-second-order has the same type at all points near $P$. Then there is a change of variables of class $C^\infty$ near $P$ such that, after a division by a function without zeros, the equation becomes:
 
 1. $v_{\xi\eta} + \text{lower terms} = 0$ in the hyperbolic case;

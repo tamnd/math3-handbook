@@ -6,7 +6,7 @@ title: The equations of Laplace and Helmholtz
 
 A source that gives one unit of heat in each unit of time leads to a steady temperature if the heat can escape. We add up the effects $K_{t-s}$ of all flashes from the past.
 
-::: proposition prop:pfs-laplace (The Laplacian in three or more dimensions)
+::: proposition prop:pfs-laplace (The Laplacian in three or more dimensions) {lean="none: Mathlib has no fundamental solution of the Laplacian as a distribution and no time integral of the heat kernel"}
 Let $n \ge 3$.
 
 1. For $x \ne 0$ the integral of the heat kernel over the time is the function $\Phi$ of @def:pgn-phi:
@@ -41,7 +41,7 @@ With the factor $e^{-ikt}$ the first is $\frac{e^{ik(|x| - t)}}{4\pi|x|}$. Its c
 The outgoing wave for $k = 2\pi$, so that the wave length is $1$. (a) The values $r \operatorname{Re} \big( E_k e^{-ikt} \big) = \frac{1}{4\pi} \cos k(r - t)$ at the times $0$, $\frac18$ and $\frac14$: the crests move out. (b) The values $r|\partial_r u - iku|$ for $u = E_k$ and for $u = \overline{E_k}$. The first is $\frac{1}{4\pi r}$ and tends to $0$. The second tends to $\frac{2k}{4\pi} = 1$.
 :::
 
-::: proposition prop:pfs-helmholtz (The outgoing solution)
+::: proposition prop:pfs-helmholtz (The outgoing solution) {lean="none: Mathlib has no fundamental solution of the Helmholtz operator and no Green identity on balls for the radiation condition"}
 Let $k > 0$.
 
 1. $-\Delta E_k - k^2 E_k = \delta$ on $\mathbb{R}^3$.

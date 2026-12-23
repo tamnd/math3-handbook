@@ -15,7 +15,7 @@ In one dimension the second identity is $\int_a^b (v u'' - u v'') \, dx = [v u' 
 
 We put $v(y) = \Phi(y - x)$ into the second identity. This $v$ is harmonic except at $y = x$. So we remove a small ball around $x$, as in @fig:pgn-excised. The boundary of the ball gives the value $u(x)$.
 
-::: theorem thm:pgn-representation (Representation formula)
+::: theorem thm:pgn-representation (Representation formula) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Let $U$ be a bounded open set in $\mathbb{R}^n$ with a smooth boundary, and let $u$ be of class $C^2$ on an open set that contains $\bar U$. Then for each $x \in U$
 $$ u(x) = \int_U \Phi(y - x) \big( {-\Delta u}(y) \big) \, dy + \int_{\partial U} \Big( \Phi(y - x) \, \partial_\nu u(y) - u(y) \, \partial_\nu \Phi(y - x) \Big) \, dS(y) . $$ {#eq:pgn-representation}
 Here $\partial_\nu \Phi(y - x)$ is the normal derivative with respect to $y$.
@@ -66,7 +66,7 @@ $$ u(x) = \int_U G(x, y) f(y) \, dy - \int_{\partial U} g(y) \, \partial_\nu G(x
 
 This formula says what $u$ must be, if there is a solution $u$ that is of class $C^2$ on an open set around $\bar U$. It does not prove that there is one. For a ball and $f = 0$ we shall prove that the second integral is a solution for each continuous $g$.
 
-::: proposition prop:pgn-symmetry (Properties of the Green's function)
+::: proposition prop:pgn-symmetry (Properties of the Green's function) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Let $U$ be a bounded open set that has a Green's function $G$.
 
 1. There is only one Green's function for $U$.

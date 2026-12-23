@@ -1,7 +1,7 @@
 ---
 title: "Tích"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/04-mrat-products.md
-source_hash: "986b91f3"
+source_hash: "c648b568"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tích của hai đa tạp afin nằm trong $\mathbb{A}^n \times \mathbb{A}^m = \
 
 Một vectơ cột $a \ne 0$ có độ dài $n + 1$ và một vectơ hàng $b \ne 0$ có độ dài $m + 1$ có một tích, là ma trận $(a_ib_j)$ hạng $1$. Các phần tử của nó dùng cả hai điểm, và không có gì bị mất.
 
-::: proposition prop:mrat-segre (Phép nhúng Segre)
+::: proposition prop:mrat-segre (Phép nhúng Segre) {lean="none: Mathlib has no Segre map of projective spaces, and its image with the equations z_ij z_kl = z_il z_kj needs a computation that Mathlib does not give"}
 Cho $N = (n + 1)(m + 1) - 1$, và cho $z_{ij}$ với $0 \le i \le n$ và $0 \le j \le m$ là các tọa độ của $\mathbb{P}^N$. Ánh xạ
 $$ \sigma : \mathbb{P}^n \times \mathbb{P}^m \to \mathbb{P}^N , \qquad \sigma([a], [b]) = [a_ib_j]_{i, j} $$ {#eq:mrat-segre}
 là đơn ánh. Ảnh của nó là đa tạp xạ ảnh $\Sigma_{n, m}$ với các phương trình $z_{ij}z_{kl} = z_{il}z_{kj}$.
@@ -24,7 +24,7 @@ là đơn ánh. Ảnh của nó là đa tạp xạ ảnh $\Sigma_{n, m}$ với c
 
 Ánh xạ $\sigma$ là **phép nhúng Segre**. Ta dùng nó để làm cho $\mathbb{P}^n \times \mathbb{P}^m$ thành một đa tạp xạ ảnh: các tập đóng và các hàm chính quy của nó là các tập đóng và các hàm chính quy của $\Sigma_{n, m}$. Mệnh đề tiếp theo nói điều này có nghĩa gì trong các tọa độ của hai nhân tử. Ta gọi một đa thức $F$ theo $x_0, \dots, x_n, y_0, \dots, y_m$ là *song thuần nhất* bậc $(d, e)$ nếu mỗi đơn thức của nó có bậc $d$ theo các $x_i$ và bậc $e$ theo các $y_j$. Khi đó phương trình $F = 0$ có nghĩa tại các điểm của $\mathbb{P}^n \times \mathbb{P}^m$.
 
-::: proposition prop:mrat-product (Tích của các không gian xạ ảnh)
+::: proposition prop:mrat-product (Tích của các không gian xạ ảnh) {lean="none: Mathlib has no product of projective varieties with its Zariski topology and its bihomogeneous equations"}
 1. Các tập con đóng của $\mathbb{P}^n \times \mathbb{P}^m$ là các tập không điểm chung của các đa thức song thuần nhất.
 2. Tập mở $U_i \times U_j$ đẳng cấu với $\mathbb{A}^n \times \mathbb{A}^m = \mathbb{A}^{n + m}$.
 3. Hai phép chiếu là các cấu xạ. Một ánh xạ $\varphi$ từ một đa tạp tựa xạ ảnh $Z$ đến $\mathbb{P}^n \times \mathbb{P}^m$ là một cấu xạ khi và chỉ khi cả hai thành phần của nó $Z \to \mathbb{P}^n$ và $Z \to \mathbb{P}^m$ là các cấu xạ.
@@ -54,7 +54,7 @@ Một mặt bậc hai hạng $4$, được vẽ là $x^2 + y^2 = z^2 + 1$ trong 
 
 Trong tôpô một không gian là Hausdorff khi và chỉ khi đường chéo của nó là đóng trong tích. Tôpô Zariski gần như không bao giờ là Hausdorff. Nhưng tôpô của $X \times X$ mịn hơn tôpô tích, và rốt cuộc đường chéo vẫn đóng.
 
-::: proposition prop:mrat-graph (Đường chéo và đồ thị)
+::: proposition prop:mrat-graph (Đường chéo và đồ thị) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which is not the product topology, so the diagonal and the graph have no statement there"}
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh và $\varphi, \psi : X \to Y$ là các cấu xạ.
 
 1. Đường chéo $\Delta_Y = \{ (q, q) : q \in Y \}$ là đóng trong $Y \times Y$.

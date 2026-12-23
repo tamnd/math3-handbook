@@ -1,7 +1,7 @@
 ---
 title: "Bậc trong không gian xạ ảnh"
 source: content/G7-algebraic-varieties/07-bezout-theorem/07-bzt-degree.md
-source_hash: "22d8bae4"
+source_hash: "999c0cf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $S = k[x_0, \dots, x_n]$, và cho $X \subseteq \mathbb{P}^n$ là một đa t
 Đa thức $P_X$ là **đa thức Hilbert của đa tạp xạ ảnh** $X \subseteq \mathbb{P}^n$.
 :::
 
-::: proposition prop:bzt-hilbert-dimension (Số chiều và hệ số cao nhất)
+::: proposition prop:bzt-hilbert-dimension (Số chiều và hệ số cao nhất) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh khác rỗng có số chiều $r$. Khi đó $P_X$ có bậc $r$, và hệ số cao nhất của nó là $\delta/r!$ với một số nguyên $\delta \ge 1$.
 :::
 
@@ -52,7 +52,7 @@ Nếu ta cắt $X$ bằng một siêu mặt thì một thành phần $Z$ của t
 
 Đây là một trường hợp nhỏ. Trong $\mathbb{P}^3$ với các tọa độ $x, y, z, w$ ta cắt mặt nón $xy = z^2$ bằng mặt phẳng $x = 0$. Vành của thiết diện là $S/(x, z^2)$, và tập không điểm của nó là đường thẳng với iđêan $P = (x, z)$. Lớp của $z$ sinh ra một môđun con đẳng cấu với $(S/P)(-1)$, và thương theo nó là $S/P$. Vậy có hai mảnh, và đường thẳng được đếm hai lần.
 
-::: lemma lem:bzt-filtration (Một xích các môđun con phân bậc)
+::: lemma lem:bzt-filtration (Một xích các môđun con phân bậc) {lean="none: Mathlib has no filtrations of graded modules with quotients (S/P)(-a) by homogeneous prime ideals"}
 Cho $I \subset S$ là một iđêan thuần nhất với $Y = V(I) \ne \emptyset$ trong $\mathbb{P}^n$ và $r = \dim Y$. Với một thành phần $Z$ của $Y$ cho $\mu_Z$ là độ dài của địa phương hóa $(S/I)_{I(Z)}$ trên $S_{I(Z)}$.
 
 1. Có các môđun con phân bậc $0 = M_0 \subset M_1 \subset \dots \subset M_l = S/I$ với $M_i/M_{i - 1} \cong (S/P_i)(-a_i)$, trong đó $P_i \supseteq I$ là một iđêan nguyên tố thuần nhất.
@@ -80,7 +80,7 @@ trong đó $\mathfrak{m}$ là iđêan tối đại của $\mathcal{O}_{\mathbb{P
 
 Trong mặt phẳng cho $X = V(F_1)$ với $F_1$ bất khả quy, và $Z = \{ p \}$. Trong $S_{I(p)}$ các dạng $F_1$ và $G$ chỉ sai khác các lũy thừa của phần tử khả nghịch $L$ so với các hàm ở gần $p$, và các hàm này sinh ra $(F_1, G)_p$. Vành $\mathcal{O}_p/(F_1, G)_p$ có một xích các iđêan với $i_p(F_1, G)$ thương đẳng cấu với $k$. Vì $\mathcal{O}_p[L]$ tự do trên $\mathcal{O}_p$, mỗi thương đó trở thành $k[L]$ trong $\mathcal{O}_p[L]/(F_1, G)_p$. Không đa thức khác không nào với hệ số trong $k$ nằm trong iđêan nguyên tố. Vậy tất cả chúng trở thành khả nghịch, và mỗi thương trở thành trường $k(L)$, có độ dài $1$. Do đó $i_Z(X, G) = i_p(F_1, G)$, và số mới mở rộng số cũ.
 
-::: theorem thm:bzt-hypersurface (Cắt bằng một siêu mặt)
+::: theorem thm:bzt-hypersurface (Cắt bằng một siêu mặt) {lean="none: Mathlib has no Hilbert polynomial of a projective variety with its degree, so the degree of a hypersurface section has no statement there"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy có số chiều $r \ge 1$, và cho $F$ là một dạng bậc $e \ge 1$ không bằng $0$ trên $X$. Khi đó mọi thành phần $Z$ của $X \cap V(F)$ có số chiều $r - 1$, và
 $$ \sum_Z i_Z(X, F) \deg Z = e \cdot \deg X . $$
 :::
@@ -99,7 +99,7 @@ Với một đường cong bất khả quy $X$ trong $\mathbb{P}^2$ đây là @t
 
 Một tính chất đúng với các dạng tuyến tính *tổng quát* $L_1, \dots, L_r$ nếu nó đúng với mọi điểm $(L_1, \dots, L_r)$ của một tập con mở khác rỗng của không gian afin $W = (k^{n + 1})^r$.
 
-::: proposition prop:bzt-linear-section (Các thiết diện tuyến tính tổng quát)
+::: proposition prop:bzt-linear-section (Các thiết diện tuyến tính tổng quát) {lean="none: Mathlib has no degree of a projective variety and no general linear sections, so this statement is not there"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy có số chiều $r \ge 1$. Với các dạng tuyến tính tổng quát $L_1, \dots, L_r$ tập $X \cap V(L_1, \dots, L_r)$ gồm đúng $\deg X$ điểm. Điều này đúng trong mọi đặc số.
 :::
 

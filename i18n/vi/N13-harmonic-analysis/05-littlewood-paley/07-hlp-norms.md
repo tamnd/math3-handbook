@@ -1,7 +1,7 @@
 ---
 title: "Đọc các chuẩn từ các mảnh"
 source: content/N13-harmonic-analysis/05-littlewood-paley/07-hlp-norms.md
-source_hash: "d68e1bf0"
+source_hash: "19bf2349"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ \lVert f \rVert_q \le C R^{n (\frac1p - \frac1q)} \lVert f \rVert_p , \qquad 
 Đặt $\frac1r = 1 - \frac1p + \frac1q$. Theo @cor:hip-young $\lVert f * \Phi_t \rVert_q \le \lVert \Phi_t \rVert_r \lVert f \rVert_p$, và $\lVert \Phi_t \rVert_r = t^{-n(1 - 1/r)} \lVert \Phi \rVert_r = (2R)^{n(1/p - 1/q)} \lVert \Phi \rVert_r$. Các chuẩn $\lVert \Phi \rVert_r$ không quá $\lVert \Phi \rVert_1 + \lVert \Phi \rVert_\infty$. Với các đạo hàm, $\partial^\beta (f * \Phi_t) = f * \partial^\beta \Phi_t$ và $\lVert \partial^\beta \Phi_t \rVert_1 = (2R)^{|\beta|} \lVert \partial^\beta \Phi \rVert_1$.
 :::
 
-Mệnh đề áp dụng được cho $\Delta_j f$ và $\Delta_{<j} f$ với $R = 2^{j+1}$ và $R = 2^j$. Vậy với mảnh $\Delta_j f$ một đạo hàm cấp $1$ tốn nhiều nhất một thừa số $C 2^j$. Với $0 < \gamma < 1$ đặt
+Mệnh đề áp dụng được cho $\Delta_j f$ và $\Delta_{<j} f$ với $R = 2^{j+1}$ và $R = 2^j$. Vậy với mảnh $\Delta_j f$ một đạo hàm cấp $1$ tốn nhiều nhất một thừa số $C 2^j$. Với $\gamma > 0$ đặt
 $$ [f]_\gamma = \sup_{x \ne y} \frac{|f(x) - f(y)|}{|x - y|^\gamma} , $$ {#eq:hlp-holder-seminorm}
 và gọi $C^{0,\gamma}$ là không gian các hàm bị chặn có $[f]_\gamma < \infty$, với chuẩn $\lVert f \rVert_\infty + [f]_\gamma$.
 

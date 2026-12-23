@@ -21,7 +21,7 @@ The graph of $H(p) = \frac12 p^2 + \frac18 p^4$ and the line of slope $q = \frac
 Let $H(p) = \frac{|p|^a}{a}$ with $a > 1$, and let $b$ be the number with $\frac1a + \frac1b = 1$. For fixed $|p| = r$ the product $p \cdot q$ is at most $r|q|$, with equality if $p$ points in the direction of $q$. The function $r|q| - \frac{r^a}{a}$ is largest at $r^{a - 1} = |q|$. This gives $L(q) = r^a \big( 1 - \frac1a \big) = \frac{|q|^b}{b}$, since $r^a = |q|^{a/(a - 1)} = |q|^b$. So @eq:phj-young is Young's inequality. For $a = 2$ we have $L = H$.
 :::
 
-::: proposition prop:phj-duality (L determines H)
+::: proposition prop:phj-duality (L determines H) {lean="none: Mathlib has no Legendre transform of a convex superlinear function with the duality H = L*"}
 Let $H \colon \mathbb{R}^n \to \mathbb{R}$ be convex and superlinear.
 
 1. The maximum in @eq:phj-lagrangian exists for each $q$, and $L$ is convex and superlinear.

@@ -8,4 +8,4 @@ year: 2012
 isbn: 978-94-007-4752-4
 doi: 10.1007/978-94-007-4753-1
 open: false
-note: A graduate text. Chapters 1 and 2 treat closed and closable operators, adjoints and the spectrum; later chapters treat the spectral theorem, self-adjoint extensions, quadratic forms and perturbations.
+note: A graduate text. Chapters 1 and 2 treat closed and closable operators, adjoints and the spectrum, Chapter 3 symmetric and self-adjoint operators, Chapter 13 the self-adjoint extensions by the Cayley transform, and Chapter 15 Sturm-Liouville operators and Weyl's alternative; other chapters treat the spectral theorem, quadratic forms and perturbations.

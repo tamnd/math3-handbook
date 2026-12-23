@@ -1,7 +1,7 @@
 ---
 title: "Một tập mở bị chặn bất kỳ"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/05-psv-general.md
-source_hash: "0886458e"
+source_hash: "7a8eefc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Vế phải chỉ chứa $u$, và các hàm thử trù mật trong $L^2(U)$ (@th
 
 Các hàm của $V(U)$ là giới hạn của những hàm triệt tiêu gần $\partial U$. Đó là nghĩa mà ta gán cho giá trị $0$ trên biên. Nghĩa này không cần giá trị tại bất kỳ điểm biên riêng lẻ nào. N11 nghiên cứu không gian này dưới tên $H_0^1(U)$.
 
-::: proposition prop:psv-poincare (Bất đẳng thức Poincaré với giá trị biên bằng không)
+::: proposition prop:psv-poincare (Bất đẳng thức Poincaré với giá trị biên bằng không) {lean="none: Mathlib has no Poincare inequality for functions with zero boundary values"}
 Cho $U$ nằm giữa hai mặt phẳng song song cách nhau một khoảng $d$. Khi đó
 $$ \int_U u^2 \, dx \le \Big( \frac d\pi \Big)^2 D(u, u) \qquad \text{với mọi } u \in V(U) , $$ {#eq:psv-poincare}
 và $V(U)$ với tích trong $D$ là một không gian Hilbert.
@@ -36,7 +36,7 @@ Một $u$ như vậy là một hàm riêng ứng với $\lambda$.
 
 Chọn $v = u$ ta được $\lambda > 0$. Nếu $u$ và $v$ là các hàm riêng ứng với $\lambda \ne \mu$ thì $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$, nên chúng trực giao trong $L^2(U)$.
 
-::: proposition prop:psv-classical (Các hàm riêng cổ điển)
+::: proposition prop:psv-classical (Các hàm riêng cổ điển) {lean="none: needs the Green identity on a bounded domain and elliptic regularity, which Mathlib does not have"}
 Cho $u$ liên tục trên $\overline U$ và thuộc lớp $C^2$ trong $U$, với $u = 0$ trên $\partial U$ và $\int_U |\nabla u|^2 \, dx < \infty$. Khi đó $u \in V(U)$, với gradient thông thường. Nếu thêm nữa $-\Delta u = \lambda u$ trong $U$ và $u \ne 0$ thì $u$ là một hàm riêng ứng với trị riêng Dirichlet $\lambda$.
 :::
 
@@ -50,7 +50,7 @@ Vậy các tích của sin trong @prop:psv-rectangle và các tích trong @thm:p
 
 ## Sự tồn tại
 
-::: theorem thm:psv-eigenfunctions (Các hàm riêng của một tập mở bị chặn)
+::: theorem thm:psv-eigenfunctions (Các hàm riêng của một tập mở bị chặn) {lean="none: Mathlib has no Sobolev space H^1_0 of a bounded open set and no Rellich compactness theorem"}
 Cho $U \subset \mathbb{R}^n$ bị chặn, mở và khác rỗng.
 
 1. Các trị riêng Dirichlet lập thành một dãy $0 < \lambda_1 \le \lambda_2 \le \cdots$ với $\lambda_k \to \infty$, trong đó mỗi trị riêng xuất hiện số lần bằng số chiều hữu hạn của không gian riêng của nó. Có các hàm riêng $\varphi_k$ ứng với $\lambda_k$ lập thành một hệ trực chuẩn đầy đủ của $L^2(U)$.
@@ -93,7 +93,7 @@ Từ đây trở đi, $\varphi_k$ là hàm trơn của phần 2. Ta không khẳ
 
 Theo phần 3, $D(u, u) = \sum \lambda_k c_k^2 \ge \lambda_1 \sum c_k^2 = \lambda_1 \lVert u \rVert^2$ với $u \in V(U)$. Dấu bằng chỉ xảy ra với các hàm riêng ứng với $\lambda_1$ và với $u = 0$. Vậy $\frac{1}{\lambda_1}$ là hằng số tốt nhất trong bất đẳng thức Poincaré.
 
-::: proposition prop:psv-first (Hàm riêng thứ nhất)
+::: proposition prop:psv-first (Hàm riêng thứ nhất) {lean="none: needs the Dirichlet eigenfunctions and the Harnack inequality, which Mathlib does not have"}
 Cho $U$ thêm nữa là liên thông. Khi đó trị riêng $\lambda_1$ là đơn, tức là $\lambda_1 < \lambda_2$, và $\varphi_1$ không có không điểm nào trong $U$. Mỗi hàm riêng ứng với một trị riêng khác đều nhận cả hai dấu.
 :::
 

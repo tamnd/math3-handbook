@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thức song tuyến"
 source: content/G6-riemann-surfaces/07-abel-jacobi/03-ajac-bilinear.md
-source_hash: "912d7f82"
+source_hash: "45841a09"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này tính $\int_X \theta \wedge \eta$ từ các chu kỳ của $\theta$ v
 
 Cho $X$ là một mặt Riemann compact giống $g$ với một cơ sở đồng điều chính tắc $a_1, b_1, \dots, a_g, b_g$. Với một $1$-dạng đóng $\theta$, viết $A_i(\theta) = \int_{a_i} \theta$ và $B_i(\theta) = \int_{b_i} \theta$. Đây là các *A-chu kỳ* và các *B-chu kỳ* của $\theta$.
 
-::: theorem thm:ajac-bilinear (Các hệ thức song tuyến Riemann)
+::: theorem thm:ajac-bilinear (Các hệ thức song tuyến Riemann) {lean="none: chứng minh lấy tích phân các vi phân trên một cơ sở chính tắc và dùng định lý Stokes trên mặt đã cắt, và Mathlib không có dạng vi phân trên đa tạp"}
 1. Với các $1$-dạng phức đóng $\theta$ và $\eta$ trên $X$,
 $$ \int_X \theta \wedge \eta = \sum_{i=1}^g \big( A_i(\theta) B_i(\eta) - B_i(\theta) A_i(\eta) \big) . $$ {#eq:ajac-bilinear}
 2. Với $\omega, \omega' \in \Omega(X)$, tổng $\sum_i \big( A_i(\omega) B_i(\omega') - B_i(\omega) A_i(\omega') \big)$ bằng $0$.
@@ -46,7 +46,7 @@ Một phần biên của mặt bị cắt $P$, với các cạnh $a_i$, $b_i$, $
 
 ## Ma trận chu kỳ
 
-::: proposition prop:ajac-normalized (Cơ sở chuẩn hóa)
+::: proposition prop:ajac-normalized (Cơ sở chuẩn hóa) {lean="none: chứng minh dùng các hệ thức song tuyến Riemann, mà Mathlib không có"}
 Ánh xạ $\Omega(X) \to \mathbb{C}^g$, $\omega \mapsto (A_1(\omega), \dots, A_g(\omega))$, là một đẳng cấu. Vậy $\Omega(X)$ có đúng một cơ sở $\omega_1, \dots, \omega_g$ với
 $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 :::
@@ -55,13 +55,13 @@ $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 Nếu mọi $A_i(\omega)$ bằng $0$ thì vế trái của @eq:ajac-positivity bằng $0$, nên $\omega = 0$. Do đó ánh xạ là đơn ánh, và cả hai không gian đều có số chiều $g$ (@thm:hodg-dimension).
 :::
 
-::: definition def:ajac-period-matrix (Ma trận chu kỳ)
+::: definition def:ajac-period-matrix (Ma trận chu kỳ) {lean="none: định nghĩa dùng các chu kỳ của các vi phân chỉnh hình trên một cơ sở chính tắc, mà Mathlib không có"}
 Cho $\omega_1, \dots, \omega_g$ là cơ sở chuẩn hóa @eq:ajac-normalized ứng với một cơ sở đồng điều chính tắc của $X$. **Ma trận chu kỳ** của $X$ ứng với cơ sở đồng điều này là ma trận $Z$ cỡ $g \times g$ với các phần tử $Z_{kj} = B_k(\omega_j) = \int_{b_k} \omega_j$.
 :::
 
 Chỉ số thứ nhất là chu trình, và chỉ số thứ hai là vi phân. Trong thực hành, ta bắt đầu với một cơ sở bất kỳ $\omega'_1, \dots, \omega'_g$ của $\Omega(X)$ và tính các ma trận $\mathcal{A} = (A_k(\omega'_j))$ và $\mathcal{B} = (B_k(\omega'_j))$. Nếu $\omega_j = \sum_i \omega'_i M_{ij}$ là cơ sở chuẩn hóa thì $\mathcal{A} M = I$, nên $M = \mathcal{A}^{-1}$ và $Z = \mathcal{B} \mathcal{A}^{-1}$.
 
-::: proposition prop:ajac-symmetric (Tính đối xứng)
+::: proposition prop:ajac-symmetric (Tính đối xứng) {lean="none: chứng minh dùng các hệ thức song tuyến Riemann, mà Mathlib không có"}
 Ma trận chu kỳ là đối xứng, $Z_{kj} = Z_{jk}$.
 :::
 
@@ -69,7 +69,7 @@ Ma trận chu kỳ là đối xứng, $Z_{kj} = Z_{jk}$.
 Phần 2 của @thm:ajac-bilinear cho $\omega_k$ và $\omega_j$ nói rằng $0 = \sum_i (\delta_{ik} Z_{ij} - Z_{ik} \delta_{ij}) = Z_{kj} - Z_{jk}$.
 :::
 
-::: proposition prop:ajac-positive (Phần ảo dương)
+::: proposition prop:ajac-positive (Phần ảo dương) {lean="none: chứng minh dùng các hệ thức song tuyến Riemann, mà Mathlib không có"}
 Ma trận đối xứng thực $\operatorname{Im} Z$ là xác định dương.
 :::
 
@@ -95,7 +95,7 @@ Trên đường cong $c_k$ của @eq:ajac-circle ta có $dx = - r_k \sin \varphi
 $$ \int_{c_k} \frac{x^{j-1} \, dx}{y} = i \int_0^{2\pi} \frac{x^{j-1}}{s_k(x)} \, d\varphi , \qquad x = m_k + r_k \cos \varphi . $$ {#eq:ajac-circle-period}
 Hàm dưới dấu tích phân là một hàm chỉnh hình của $w = e^{i \varphi}$ trong một vành quanh đường tròn đơn vị. Với những hàm như vậy, công thức hình thang với $n$ bước bằng nhau có sai số giảm theo cấp số nhân theo $n$.
 
-::: algorithm alg:ajac-periods (Ma trận chu kỳ của $y^2 = h(x)$)
+::: algorithm alg:ajac-periods (Ma trận chu kỳ của $y^2 = h(x)$) {lean="none: chứng minh rằng phương pháp đúng cần các cận sai số cho phép cầu phương dọc các chu trình, mà Mathlib không có"}
 Đầu vào: các nghiệm phân biệt $e_1, \dots, e_N$ của $h$, với $N = 2g + 1$ hoặc $2g + 2$, được đánh số như trong Mục 7.2, và một số chẵn $n$ các nút. Số này đủ lớn để cách chọn trong bước 1 đi theo căn liên tục $s_k$.
 
 Đầu ra: các ma trận $\mathcal{A}$ và $\mathcal{B}$ cho các vi phân $x^{j-1} dx/y$, và $Z$.

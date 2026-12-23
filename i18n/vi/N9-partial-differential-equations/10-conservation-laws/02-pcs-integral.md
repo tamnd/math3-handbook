@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm tích phân"
 source: content/N9-partial-differential-equations/10-conservation-laws/02-pcs-integral.md
-source_hash: "89e33809"
+source_hash: "c19e6953"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Nhiều sách gọi đây là *nghiệm yếu*. Định nghĩa bỏ qua những 
 
 Trong thực hành, ta kiểm tra riêng phương trình với $t > 0$ và riêng dữ kiện. Với một hàm $w(t)$, ta viết $w(t) \to c$ khi $t \to 0$ *với hầu hết $t$* nếu có một tập $N \subset (0, \infty)$ có độ đo $0$ sao cho $w(t) \to c$ khi $t \to 0$ với $t \notin N$.
 
-::: lemma lem:pcs-start (Dữ kiện)
+::: lemma lem:pcs-start (Dữ kiện) {lean="none: needs a cutoff in time with integrals of the data over bounded intervals, a computation not done here"}
 Cho $u$ bị chặn và đo được, cho $\iint (u\psi_t + f(u)\psi_x) \, dx \, dt = 0$ với mọi hàm thử $\psi$ trên $\mathbb{R} \times (0, \infty)$, và cho
 $$ \int_{-R}^R |u(x, t) - g(x)| \, dx \to 0 \quad \text{khi } t \to 0 \text{ với hầu hết } t , \text{ với mỗi } R > 0 . $$ {#eq:pcs-data}
 Khi đó $u$ là một nghiệm tích phân của @eq:pcs-law.
@@ -43,7 +43,7 @@ Bước nhảy có thể bằng $0$: ta cho phép $u_- = u_+$. Với một đạ
 Một đường cong $x = \sigma(t)$ trong mặt phẳng $(x, t)$, với giới hạn $u_-$ ở bên trái và $u_+$ ở bên phải. Vectơ $(1, -\sigma'(t))$ vuông góc với đường cong. Hình tròn là giá của một hàm thử.
 :::
 
-::: theorem thm:pcs-rankine-hugoniot (Tốc độ của một bước nhảy)
+::: theorem thm:pcs-rankine-hugoniot (Tốc độ của một bước nhảy) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Cho $f \in C^1(\mathbb{R})$ và cho $u$ có một bước nhảy dọc theo đường cong $x = \sigma(t)$ trong $D$. Khi đó
 $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt = \int_I \big( \sigma'(t) \, [u] - [f(u)] \big) \, \psi(\sigma(t), t) \, dt $$ {#eq:pcs-jump-integral}
 với mọi hàm thử $\psi$ trên $D$. Vậy vế trái bằng $0$ với mọi hàm $\psi$ như vậy khi và chỉ khi

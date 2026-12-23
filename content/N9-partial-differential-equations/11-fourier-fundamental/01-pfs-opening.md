@@ -37,7 +37,7 @@ $E$ is the motion of an oscillator that rests until a unit push at the time $0$.
 
 The operator $P(-\partial) = \sum a_\alpha (-1)^{|\alpha|} \partial^\alpha$ is the transpose of $P(\partial)$: we have $\langle P(\partial)u, \varphi \rangle = \langle u, P(-\partial)\varphi \rangle$. The *support* of $u$ is the complement of the largest open set on which $u$ is $0$.
 
-::: lemma lem:pfs-testing (Testing with a shifted function)
+::: lemma lem:pfs-testing (Testing with a shifted function) {lean="none: Mathlib has distributions but no smoothness of a distribution tested against translates of a test function"}
 Let $F \in \mathcal{D}'(\mathbb{R}^n)$ and $\varphi \in C_c^\infty(\mathbb{R}^n)$, and put $\psi(y) = \langle F, \varphi(y + \cdot) \rangle$ for $y \in \mathbb{R}^n$.
 
 1. The function $\psi$ is smooth, and $P(-\partial)\psi(y) = \langle P(\partial)F, \varphi(y + \cdot) \rangle$. If $P(\partial)F = \delta$, then $P(-\partial)\psi = \varphi$.

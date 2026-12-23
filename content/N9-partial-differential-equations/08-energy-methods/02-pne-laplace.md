@@ -11,7 +11,7 @@ $$ D(v) = \int_U |\nabla v|^2 \, dx \in [0, \infty] . $$ {#eq:pne-dirichlet-inte
 
 Let $u$ be the temperature in a body $U$ in equilibrium, with a heat source $f$. We can fix the temperature of the surface (Dirichlet), or the heat that flows in through it (Neumann). Or the surface loses heat to the air, more where it is hotter. With a coefficient $a \ge 0$ for this loss we get the condition of Robin.
 
-::: proposition prop:pne-elliptic (Uniqueness for Dirichlet, Neumann and Robin)
+::: proposition prop:pne-elliptic (Uniqueness for Dirichlet, Neumann and Robin) {lean="none: needs the Green identity with the normal derivative on a bounded domain, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, and let $u_1$ and $u_2$ be of class $C^2$ on $\bar U$ with $-\Delta u_1 = -\Delta u_2$ in $U$.
 
 1. (Dirichlet) If $u_1 = u_2$ on $\partial U$, then $u_1 = u_2$.
@@ -31,7 +31,7 @@ The condition $a \ge 0$ is needed. On $(-1, 1)$ the function $w = x$ has $w'' = 
 
 **Dirichlet's principle for the Laplace equation** says: among all functions with given boundary values, the harmonic one has the least Dirichlet integral.
 
-::: theorem thm:pne-dirichlet (Dirichlet's principle)
+::: theorem thm:pne-dirichlet (Dirichlet's principle) {lean="none: needs the Green identity on a bounded domain and the solution of the Dirichlet problem, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, and let $u$ be of class $C^2$ on $\bar U$. Let $\mathcal{A}$ be the set of all $v$ of class $C^1$ on $\bar U$ with $v = u$ on $\partial U$.
 
 1. If $\Delta u = 0$ in $U$, then for all $v \in \mathcal{A}$

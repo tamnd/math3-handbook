@@ -1,7 +1,7 @@
 ---
 title: "Tính làm trơn và chiều của thời gian"
 source: content/N9-partial-differential-equations/05-heat-equation/08-pht-smoothing.md
-source_hash: "25670ece"
+source_hash: "b4d45711"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Theo @thm:pht-cauchy, nghiệm $K_t * g$ trơn khi $t > 0$, ngay cả khi $g$ có bước nhảy. Còn hơn thế: mọi nghiệm trong một miền nhỏ của không gian và thời gian đều trơn, bất kể điều gì xảy ra bên ngoài.
 
-::: definition def:pht-smoothing (Hiệu ứng làm trơn)
+::: definition def:pht-smoothing (Hiệu ứng làm trơn) {lean="none: an informal name for the smoothness of solutions for t > 0, not a definition to state"}
 Một phương trình tiến hóa có **hiệu ứng làm trơn** nếu các nghiệm của nó có đạo hàm mọi cấp tại mỗi thời điểm $t > 0$. Điều này đúng kể cả khi dữ kiện của chúng tại $t = 0$ không trơn.
 :::
 
 Phương trình vận chuyển không có hiệu ứng như vậy: nó di chuyển một điểm gãy và giữ lại điểm gãy đó.
 
-::: proposition prop:pht-interior (Tính trơn bên trong)
+::: proposition prop:pht-interior (Tính trơn bên trong) {lean="none: Mathlib has no interior regularity for the heat equation with a cutoff and a heat kernel representation"}
 Cho $U \subset \mathbb{R}^n$ mở, và cho $u$ có các đạo hàm liên tục $u_t$, $u_{x_i}$, $u_{x_i x_j}$ trên $U \times (0, T]$ với $u_t = \Delta u$ ở đó.
 
 1. Hàm $u$ có các đạo hàm riêng liên tục mọi cấp trên $U \times (0, T]$.

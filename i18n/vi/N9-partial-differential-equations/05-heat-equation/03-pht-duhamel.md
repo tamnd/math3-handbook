@@ -1,7 +1,7 @@
 ---
 title: "Các nguồn"
 source: content/N9-partial-differential-equations/05-heat-equation/03-pht-duhamel.md
-source_hash: "3b164216"
+source_hash: "1015b30f"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ $$ u_t = \Delta u + f \ \text{ với } t > 0 , \qquad u(x, 0) = 0 . $$ {#eq:pht-
 Trong khoảng thời gian ngắn từ $s$ đến $s + ds$, nguồn thêm nhiệt độ $f(y, s) \, ds$ tại điểm $y$. Lượng này lan ra như thể nó là một giá trị ban đầu tại thời điểm $s$. Ta cộng lại theo mọi $y$ và $s$:
 $$ u(x, t) = \int_0^t \int_{\mathbb{R}^n} K_{t-s}(x - y) f(y, s) \, dy \, ds . $$ {#eq:pht-duhamel}
 
-::: definition def:pht-duhamel (Nguyên lý Duhamel)
+::: definition def:pht-duhamel (Nguyên lý Duhamel) {lean="none: an informal description of a method, not a definition to state"}
 **Nguyên lý Duhamel** áp dụng cho một phương trình tiến hóa tuyến tính có nguồn $f$ và giá trị ban đầu $0$. Nguyên lý nói rằng nghiệm là tích phân theo $s$ của các nghiệm không có nguồn, xuất phát tại thời điểm $s$ với dữ kiện $f(\cdot, s)$.
 :::
 
@@ -35,7 +35,7 @@ Ta có $\int |\partial_t K_r(z)| \, dz = \frac{c}{r}$ với một hằng số $c
 $$ \int_{\mathbb{R}^n} |\partial_{z_i} K_r(z)| \, dz = \frac{1}{2r} \int_{\mathbb{R}^n} |z_i| K_r(z) \, dz = \frac{1}{\sqrt{\pi r}} . $$ {#eq:pht-kernel-gradient}
 Thật vậy, sau khi lấy tích phân theo các biến còn lại, tích phân cuối bằng $2 \int_0^\infty \frac{z}{\sqrt{4\pi r}} e^{-z^2/(4r)} \, dz = \frac{4r}{\sqrt{4\pi r}}$.
 
-::: theorem thm:pht-duhamel (Công thức Duhamel)
+::: theorem thm:pht-duhamel (Công thức Duhamel) {lean="none: Mathlib has no Duhamel formula and no differentiation of the parameter integral of a heat convolution"}
 Cho $f$ liên tục và bị chặn trên $\mathbb{R}^n \times [0, \infty)$, với các đạo hàm riêng $f_{x_1}, \dots, f_{x_n}$ liên tục và bị chặn trên tập đó. Cho $u$ xác định bởi @eq:pht-duhamel khi $t > 0$, và cho $u(x, 0) = 0$.
 
 1. Hàm $u$ liên tục trên $\mathbb{R}^n \times [0, \infty)$, và $|u(x, t)| \le t \sup |f|$.

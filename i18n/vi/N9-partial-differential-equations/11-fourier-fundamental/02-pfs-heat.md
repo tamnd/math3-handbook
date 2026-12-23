@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/02-pfs-heat.md
-source_hash: "23421b71"
+source_hash: "b7f7e217"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giả sử vật thể $\mathbb{R}^n$ lạnh cho đến khi một đơn vị nhi
 $$ E(x, t) = K_t(x) \ \text{ với } t > 0 , \qquad E(x, t) = 0 \ \text{ với } t \le 0 . $$ {#eq:pfs-heat}
 Vì $\int K_t \, dx = 1$ với mỗi $t > 0$, tích phân của $E$ trên $\mathbb{R}^n \times (-T, T)$ bằng $T$. Vậy $E$ khả tích địa phương và xác định một phân bố ôn hòa.
 
-::: proposition prop:pfs-heat (Nghiệm cơ bản của toán tử nhiệt)
+::: proposition prop:pfs-heat (Nghiệm cơ bản của toán tử nhiệt) {lean="none: Mathlib has no fundamental solution of the heat operator as a distribution"}
 1. Hàm $E$ của @eq:pfs-heat thỏa mãn $(\partial_t - \Delta)E = \delta$ trên $\mathbb{R}^n \times \mathbb{R}$.
 2. Với $f \in C_c^\infty(\mathbb{R}^n \times \mathbb{R})$, hàm
 $$ (E * f)(x, t) = \int_{-\infty}^t \int_{\mathbb{R}^n} K_{t-s}(x - y) \, f(y, s) \, dy \, ds $$ {#eq:pfs-heat-source}
@@ -31,7 +31,7 @@ Ta tìm $E$ từ phép chia, với các biến đối ngẫu $(\xi, \tau)$ của
 
 ## Có phải chỉ có một?
 
-::: definition def:pfs-forward (Nghiệm cơ bản tiến)
+::: definition def:pfs-forward (Nghiệm cơ bản tiến) {lean="none: Mathlib has distributions but no differential operator P(D) with constant coefficients from a polynomial acting on them"}
 Cho $L$ là một toán tử vi phân với hệ số hằng trên $\mathbb{R}^n \times \mathbb{R}$. Một **nghiệm cơ bản tiến** của $L$ là một phân bố $E$ với $LE = \delta$ và với giá nằm trong nửa không gian $\{ (x, t) : t \ge 0 \}$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hàm điều hòa dưới"
 source: content/N9-partial-differential-equations/03-laplace-equation/08-plp-subharmonic.md
-source_hash: "fad830ab"
+source_hash: "cf455acc"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hàm $v$ là điều hòa trên nếu $-v$ là điều hòa dưới.
 
 Một hàm điều hòa vừa là điều hòa dưới vừa là điều hòa trên. Trong một chiều, bất đẳng thức này mô tả các hàm lồi, tức là các hàm nằm dưới các dây cung của chúng. Trong $\mathbb{R}^n$, một hàm điều hòa dưới nằm dưới các hàm điều hòa, như ta sẽ chứng tỏ ngay sau đây.
 
-::: proposition prop:plp-subharmonic-rules (Các quy tắc cho hàm điều hòa dưới)
+::: proposition prop:plp-subharmonic-rules (Các quy tắc cho hàm điều hòa dưới) {lean="none: needs the spherical mean of a subharmonic function in R^n and the maximum principle, which Mathlib does not have"}
 Cho $v$ và $w$ điều hòa dưới trên $U$.
 
 1. Các hàm $\max(v, w)$ và $av + bw$ với $a, b \ge 0$ là điều hòa dưới trên $U$.
@@ -50,7 +50,7 @@ Phần 4 giải thích tên gọi: một hàm điều hòa dưới nằm dưới
 
 Cho $v$ điều hòa dưới, và thay $v$ bên trong một hình cầu bằng hàm điều hòa có cùng các giá trị trên mặt cầu. Hàm mới lớn hơn hay bằng hàm cũ, nó vẫn là điều hòa dưới, và nó điều hòa trong hình cầu.
 
-::: proposition prop:plp-lift (Nâng điều hòa)
+::: proposition prop:plp-lift (Nâng điều hòa) {lean="none: needs the Poisson integral for a ball in R^n, which Mathlib does not have"}
 Cho $v$ điều hòa dưới trên $U$ và cho $B$ là một hình cầu mở với $\bar B \subset U$. Giả sử có một hàm $h$, liên tục trên $\bar B$ và điều hòa trên $B$, với $h = v$ trên $\partial B$. Đặt
 $$ V = h \ \text{ trên } B , \qquad V = v \ \text{ trên } U \setminus B . $$ {#eq:plp-lift}
 

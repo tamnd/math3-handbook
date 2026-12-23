@@ -6,7 +6,7 @@ Take Burgers' equation with the data $0$ for $x < 0$ and $1$ for $x > 0$. The ju
 
 We do this for every *strictly convex* flux. Here this means that $f \in C^1(\mathbb{R})$ and $f'$ is strictly increasing. Then each speed belongs to at most one value.
 
-::: proposition prop:pcs-fan (A fan)
+::: proposition prop:pcs-fan (A fan) {lean="none: needs the inverse of f' and integration by parts on a fan in the plane, which Mathlib does not have"}
 Let $f$ be strictly convex and $u_- < u_+$. Let $\varphi(\xi)$ be $u_-$ for $\xi \le f'(u_-)$, $u_+$ for $\xi \ge f'(u_+)$, and the number $p$ with $f'(p) = \xi$ in between. Then $u(x, t) = \varphi\big( \frac xt \big)$ is continuous for $t > 0$, and it is an integral solution of @eq:pcs-law with the data $u_-$ for $x < 0$ and $u_+$ for $x > 0$.
 :::
 

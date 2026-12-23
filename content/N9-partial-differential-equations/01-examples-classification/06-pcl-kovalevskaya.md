@@ -25,7 +25,7 @@ with $\zeta$ in the place $j$. The integrand is continuous in $(\zeta, x)$ and h
 Let $R > 0$. Let $A_1, \dots, A_n$ and $B$ be $N \times N$ matrices whose entries are bounded holomorphic functions on $P_R$. Let
 $$ Lv = \sum_{j=1}^{n} A_j(x) v_{x_j} + B(x) v . $$ {#eq:pcl-operator}
 
-::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, linear systems)
+::: theorem thm:pcl-kovalevskaya (Cauchy-Kovalevskaya, linear systems) {lean="none: Mathlib has no Cauchy-Kovalevskaya theorem and no majorant method for power series in several variables"}
 Let $u_0 \colon P_R \to \mathbb{C}^N$ be holomorphic and bounded, let $0 < \delta < R$, and let
 $$ C = \sum_{j=1}^{n} \lVert A_j \rVert_R + \delta \lVert B \rVert_R , \qquad T = \frac{\delta}{eC} \quad (T = \infty \text{ if } C = 0) . $$
 
@@ -76,7 +76,7 @@ $$ W_t = -W_s + \sum_j A_j(s, x) W_{x_j} + B(s, x) W , \qquad W(0, s, x) = u_0(x
 Its coefficients do not contain $t$. Then $u(t, x) = W(t, t, x)$ satisfies $u_t = W_t + W_s = \sum_j A_j(t, x) u_{x_j} + B(t, x) u$ and $u(0, x) = u_0(x)$. A right side $f(t, x)$ needs one more unknown: write it as $f \cdot u_{N+1}$, with the equation $\partial_t u_{N+1} = 0$ and the data $u_{N+1} = 1$.
 :::
 
-::: corollary cor:pcl-second-order (Second-order equations)
+::: corollary cor:pcl-second-order (Second-order equations) {lean="none: follows from the Cauchy-Kovalevskaya theorem, which Mathlib does not have"}
 Let $a_{ij}$, $b_i$, $e_i$, $d$, $g$ be bounded holomorphic functions on $P_R$, and let $u_0$, $u_1$ be holomorphic on $P_R$ with $u_0$, $\nabla u_0$ and $u_1$ bounded. Then for each $r < R$ there is a $T > 0$ such that the problem
 $$ u_{tt} = \sum_{i,j} a_{ij} u_{x_i x_j} + \sum_i e_i u_{t x_i} + \sum_i b_i u_{x_i} + d u_t + g u , \qquad u(0, x) = u_0 , \ u_t(0, x) = u_1 $$ {#eq:pcl-ck-second}
 has exactly one holomorphic solution for $|t| < T$, $x \in P_r$.

@@ -3,7 +3,7 @@ title: "Giải tích điều hòa"
 slug: harmonic-analysis
 level: graduate
 year: 5
-budget: 450
+budget: 475
 prerequisites: [N8]
 lean_lib: N13
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-restriction
   - 12-kakeya
 source: content/N13-harmonic-analysis/volume.yaml
-source_hash: "642388e8"
+source_hash: "71f56bf3"
 translator: agent
 reviewed_by: ""

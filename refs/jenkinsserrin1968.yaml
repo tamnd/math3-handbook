@@ -1,0 +1,11 @@
+key: jenkinsserrin1968
+type: article
+authors: [Howard Jenkins, James Serrin]
+title: "The Dirichlet problem for the minimal surface equation in higher dimensions"
+journal: "Journal für die reine und angewandte Mathematik"
+volume: 229
+year: 1968
+pages: 170-187
+doi: 10.1515/crll.1968.229.170
+open: false
+note: Proves that the problem is solvable for all smooth boundary values if and only if the mean curvature of the boundary is nowhere negative.

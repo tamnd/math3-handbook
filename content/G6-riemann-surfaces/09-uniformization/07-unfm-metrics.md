@@ -25,7 +25,7 @@ The curvature is the same in each chart, and $F^* m$ has the curvature $K \circ 
 
 ## The metrics of the models
 
-::: proposition prop:unfm-hyperbolic-metric (The hyperbolic metric)
+::: proposition prop:unfm-hyperbolic-metric (The hyperbolic metric) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no curvature of a conformal metric"}
 Let $m_{\mathbb{D}} = \frac{2 |dz|}{1 - |z|^2}$ on $\mathbb{D}$ and $m_H = \frac{|dz|}{\operatorname{Im} z}$ on $H$.
 1. The map $C(z) = \frac{z - i}{z + i}$ from $H$ to $\mathbb{D}$ satisfies $C^* m_{\mathbb{D}} = m_H$. Both metrics have the curvature $-1$.
 2. The automorphisms of $\mathbb{D}$ and $H$ are isometries of these metrics. For each holomorphic $f \colon \mathbb{D} \to \mathbb{D}$ and each path $\gamma$, the length of $f \circ \gamma$ is at most that of $\gamma$.
@@ -68,7 +68,7 @@ For example, $d(i, 2i) = \log 2$. For $i$ and $3 + i$ formula @eq:unfm-cosh give
 The Schwarz-Pick lemma for $f(z) = z^2$. (a) The points $z = 0.2 + 0.3i$ and $w = -0.5 + 0.4i$ and the geodesic between them, with $d(z, w) = 1.744$. (b) The images, with $d(f(z), f(w)) = 1.130$. The solid curve is the geodesic between the images. The dashed curve is the image of the geodesic of (a). Its length is also at most $1.744$.
 :::
 
-::: proposition prop:unfm-area (Hyperbolic area)
+::: proposition prop:unfm-area (Hyperbolic area) {lean="none: Mathlib has the hyperbolic distance on the upper half-plane but no hyperbolic area measure"}
 The area elements of $m_{\mathbb{D}}$ and $m_H$ are
 $$ \frac{4 \, dx \, dy}{(1 - x^2 - y^2)^2} \quad \text{and} \quad \frac{dx \, dy}{y^2} . $$ {#eq:unfm-area}
 The automorphisms of $\mathbb{D}$ and of $H$ keep the area of each set. A disc of hyperbolic radius $R$ has the area $2 \pi (\cosh R - 1)$.
@@ -83,7 +83,7 @@ In the plane the area is $\pi R^2$. The hyperbolic area is larger, and it grows 
 
 ## A metric on each surface
 
-::: theorem thm:unfm-curvature-metric (Metrics of constant curvature)
+::: theorem thm:unfm-curvature-metric (Metrics of constant curvature) {lean="none: the proof uses the uniformization theorem and the curvature of the hyperbolic metric, which Mathlib does not have"}
 Let $X$ be a Riemann surface and $\pi \colon M \to X$ its covering by a model.
 1. $X$ has a conformal metric of constant curvature $K$, with $K = 1$ if $M = \mathbb{P}^1$, $K = 0$ if $M = \mathbb{C}$, and $K = -1$ if $M = \mathbb{D}$.
 2. If $X$ is hyperbolic, there is exactly one conformal metric $m$ on $X$ with $\pi^* m = m_{\mathbb{D}}$. It does not depend on the choice of $\pi$, and each automorphism of $X$ is an isometry of it.
@@ -100,7 +100,7 @@ The metric of part 2 is the *hyperbolic metric* of $X$. So a compact surface of 
 
 ## Picard's theorem
 
-::: theorem thm:unfm-picard (Picard's little theorem)
+::: theorem thm:unfm-picard (Picard's little theorem) {lean="none: Mathlib has no little theorem of Picard, and the proof in the book uses the uniformization theorem"}
 Let $f \colon \mathbb{C} \to \mathbb{C}$ be an entire function, and let $a \neq b$ be two numbers that $f$ does not take. Then $f$ is constant.
 :::
 

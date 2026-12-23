@@ -7,7 +7,7 @@ A path from the point $y$ at the time $0$ to the point $x$ at the time $t$ with 
 In this section $H$ is convex and superlinear, $L$ is its Lagrangian @eq:phj-lagrangian, and $g$ is Lipschitz with the constant $K$. The **Hopf-Lax formula** is
 $$ u(x, t) = \min_{y \in \mathbb{R}^n} \Big\{ tL\Big( \frac{x - y}{t} \Big) + g(y) \Big\} \quad (t > 0) , \qquad u(x, 0) = g(x) . $$ {#eq:phj-hopf-lax}
 
-::: theorem thm:phj-hopf-lax (The Hopf-Lax formula)
+::: theorem thm:phj-hopf-lax (The Hopf-Lax formula) {lean="none: Mathlib has no Hopf-Lax formula and no Legendre transform"}
 Let $H \colon \mathbb{R}^n \to \mathbb{R}$ be convex and superlinear, let $g$ be Lipschitz with the constant $K$, and let $u$ be defined by @eq:phj-hopf-lax.
 
 1. There is a number $R$ that depends only on $H$ and $K$ such that the minimum exists and every minimum point $y$ satisfies $|x - y| \le Rt$.

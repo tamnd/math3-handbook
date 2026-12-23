@@ -1,7 +1,7 @@
 ---
 title: "Sự tắt dần và hai nửa của năng lượng"
 source: content/N9-partial-differential-equations/08-energy-methods/08-pne-damping.md
-source_hash: "918b7845"
+source_hash: "f58ee5ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Dây thật thì dừng lại. Mô hình đơn giản nhất thêm vào một l�
 $$ u_{tt} + a \, u_t = \Delta u \ \text{ trong } U \times [0, \infty) , \qquad u = 0 \ \text{ trên } \partial U \times [0, \infty) , $$ {#eq:pne-damped}
 với một hằng số $a > 0$. Như trong @eq:pne-wave-energy, ta được $E' = -a \int_U u_t^2 \, dx \le 0$. Nhưng $E$ giảm nhanh đến mức nào? Tại một thời điểm mà $u_t = 0$, nó hoàn toàn không giảm. Cách khắc phục là thay đổi năng lượng một chút.
 
-::: proposition prop:pne-damped (Suy giảm theo hàm mũ)
+::: proposition prop:pne-damped (Suy giảm theo hàm mũ) {lean="none: needs the energy identity for the damped wave equation on a bounded domain, which Mathlib does not have"}
 Cho $U$ bị chặn với biên trơn, cho $\lambda_1$ là trị riêng Dirichlet thứ nhất của nó, và cho $u$ là một nghiệm của @eq:pne-damped thuộc lớp $C^2$ trên $\bar U \times [0, \infty)$. Cho $0 < \beta \le \frac a2$ và $\gamma = \beta (a - \beta) < \lambda_1$. Khi đó
 $$ E(t) \le \frac{6 \lambda_1}{\lambda_1 - \gamma} \, e^{-2\beta t} \, E(0) \qquad (t \ge 0) . $$ {#eq:pne-damped-decay}
 :::
@@ -49,7 +49,7 @@ $$ E = \sum_{k=1}^\infty \frac{k^2 \pi^2 b_k^2}{4} = \frac{256}{9\pi^2} \sum_{k=
 
 Trên cả đường thẳng, sóng chạy ra xa, và khi đó sự cân bằng là chính xác.
 
-::: proposition prop:pne-equipartition (Hai nửa bằng nhau)
+::: proposition prop:pne-equipartition (Hai nửa bằng nhau) {lean="none: needs the Fourier transform solution of the wave equation in R^n with the Riemann-Lebesgue lemma for the energies, a long computation not done here"}
 Cho $g \in C^2(\mathbb{R})$ và $h \in C^1(\mathbb{R})$ bằng $0$ khi $|x| \ge R$, và cho $u$ là nghiệm của $u_{tt} = u_{xx}$ với các dữ kiện này. Khi đó với mọi $t \ge R$
 $$ \frac12 \int_{\mathbb{R}} u_t^2 \, dx = \frac12 \int_{\mathbb{R}} u_x^2 \, dx = \frac E2 . $$ {#eq:pne-equipartition}
 :::

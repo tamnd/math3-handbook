@@ -12,7 +12,7 @@ Let $F \in \mathbb{C}[x, y]$ be a polynomial that is not constant, and let $C = 
 
 The parabola $y = x^2$ and the circle $x^2 + y^2 = 1$ are smooth. The curve $y^2 = x^3$ has a singular point at $(0, 0)$, a cusp, and $y^2 = x^2 (x + 1)$ has one at $(0, 0)$, a node. A curve is not empty: if $F$ has degree $m \ge 1$ in $y$, then for most values of $x$ the polynomial $F(x, y)$ has a root $y$. If $m = 0$, exchange $x$ and $y$.
 
-::: theorem thm:rsurf-affine-curve (Components of smooth affine curves are Riemann surfaces)
+::: theorem thm:rsurf-affine-curve (Components of smooth affine curves are Riemann surfaces) {lean="none: Mathlib has no complex manifold structure on a smooth affine plane curve, and its charts by the implicit function theorem are a long construction"}
 Let $C$ be a smooth affine plane curve, given by $F$, and let $(a, b) \in C$.
 
 1. If $F_y(a, b) \neq 0$, there are a disc $D$ about $a$, a neighbourhood $W$ of $(a, b)$ in $\mathbb{C}^2$ and a holomorphic $g \colon D \to \mathbb{C}$ such that $C \cap W$ is the graph of $g$, and $g' = -F_x / F_y$ on the graph. The map $(x, y) \mapsto x$ is a complex chart on $C \cap W$.
@@ -36,7 +36,7 @@ No smooth affine plane curve is compact. Indeed, a compact component $K$ would c
 
 Let $h$ be a polynomial of degree $n \ge 1$ with distinct roots $a_1, \dots, a_n$, and let $C$ be the curve $y^2 = h(x)$. Over a point $x$ that is not a root, $C$ has the two points $(x, \pm y)$, the two values of $\sqrt{h(x)}$. Over a root $a_j$ it has the one point $(a_j, 0)$.
 
-::: proposition prop:rsurf-hyperelliptic-chart (The charts of y² = h(x))
+::: proposition prop:rsurf-hyperelliptic-chart (The charts of y² = h(x)) {lean="none: the charts are those of a smooth affine plane curve, and Mathlib has no complex manifold structure on such a curve"}
 The curve $C$ is a smooth affine plane curve and a Riemann surface. Near a point with $y \neq 0$, the function $x$ is a chart. Near $(a_j, 0)$, the function $y$ is a chart, in which
 $$ x = a_j + \frac{y^2}{h'(a_j)} + O(y^4) . $$ {#eq:rsurf-branch-chart}
 So the map $(x, y) \mapsto x$ has multiplicity $2$ at $(a_j, 0)$ and multiplicity $1$ elsewhere.
@@ -58,7 +58,7 @@ The running example is $y^2 = x^5 - 1$, whose roots are the five fifth roots of 
 
 The values of $y$ over a path in the $x$-plane can be followed numerically. The idea is to move $x$ in small steps and to correct $y$ at each step by Newton's method in $y$, starting from a prediction made with the derivative $g' = -F_x/F_y$. The step must be small compared with the distance from $y$ to the other roots of $F(x, \cdot)$. So the path must stay away from the points where two roots meet, the zeros of $F_y$ on $C$.
 
-::: algorithm alg:rsurf-continue (Continuation of a root along a path)
+::: algorithm alg:rsurf-continue (Continuation of a root along a path) {lean="none: the proof that the method is correct needs error bounds for Newton steps along a path, which Mathlib does not have"}
 1. input: a polynomial $F(x, y)$, a path $x(t)$ for $0 \le t \le 1$, a root $y_0$ of $F(x(0), y)$ with $F_y(x(0), y_0) \ne 0$, a first step $h$ and a tolerance $\tau$.
 2. Put $t = 0$ and $y = y_0$.
 3. While $t < 1$, put $s = \min(t + h, 1)$. A step from $(t, y)$ to $s$ predicts $Y = y - (F_x/F_y)(x(t), y) \, (x(s) - x(t))$, and then replaces $Y$ by $Y - F(x(s), Y)/F_y(x(s), Y)$ at most $20$ times, until $|F(x(s), Y)| < \tau$.

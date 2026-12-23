@@ -1,12 +1,12 @@
 ---
 title: "Định lý"
 source: content/G6-riemann-surfaces/09-uniformization/05-unfm-theorem.md
-source_hash: "a9053f2e"
+source_hash: "fb66fedc"
 translator: agent
 reviewed_by: ""
 ---
 
-::: theorem thm:unfm-uniformization (Định lý đơn trị hóa)
+::: theorem thm:unfm-uniformization (Định lý đơn trị hóa) {lean="none: Mathlib không có định lý đơn trị hóa và không xem mặt cầu Riemann là một đa tạp phức"}
 Mỗi mặt Riemann đơn liên $X$ song chỉnh hình với đúng một trong ba mặt $\mathbb{P}^1$, $\mathbb{C}$ và $\mathbb{D}$. Nó song chỉnh hình với $\mathbb{P}^1$ khi và chỉ khi nó compact, và với $\mathbb{D}$ khi và chỉ khi nó có hàm Green.
 :::
 
@@ -48,7 +48,7 @@ Tức là $f_p(x) = f_p(q)$ chỉ khi $x = q$. Điều này đúng với mỗi $
 
 Bây giờ lưỡng cực thay cho điện tích điểm.
 
-::: proposition prop:unfm-dipole (Hàm lưỡng cực)
+::: proposition prop:unfm-dipole (Hàm lưỡng cực) {lean="none: chứng minh dùng phương pháp Perron và các vi phân có kỳ dị cho trước, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann đơn liên, $p \in X$, và $z$ là một bản đồ với $z(p) = 0$.
 1. Có một hàm phân hình $f_p$ trên $X$ có cực điểm duy nhất là $p$, sao cho $f_p - \frac{1}{z}$ chỉnh hình gần $p$ và $df_p$ có chuẩn hữu hạn bên ngoài mỗi lân cận của $p$.
 2. Nếu $X$ có các hàm cắt nhỏ thì $f_p$ bị chặn bên ngoài mỗi lân cận của $p$.

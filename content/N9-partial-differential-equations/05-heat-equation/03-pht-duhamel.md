@@ -9,7 +9,7 @@ $$ u_t = \Delta u + f \ \text{ for } t > 0 , \qquad u(x, 0) = 0 . $$ {#eq:pht-so
 In the short time from $s$ to $s + ds$ the source adds the temperature $f(y, s) \, ds$ at the point $y$. This amount spreads as if it were a start at the time $s$. We add over all $y$ and $s$:
 $$ u(x, t) = \int_0^t \int_{\mathbb{R}^n} K_{t-s}(x - y) f(y, s) \, dy \, ds . $$ {#eq:pht-duhamel}
 
-::: definition def:pht-duhamel (Duhamel's principle)
+::: definition def:pht-duhamel (Duhamel's principle) {lean="none: an informal description of a method, not a definition to state"}
 **Duhamel's principle** treats a linear equation of evolution with a source $f$ and the start $0$. It says that the solution is the integral over $s$ of the solutions without a source that start at the time $s$ with the data $f(\cdot, s)$.
 :::
 
@@ -31,7 +31,7 @@ We have $\int |\partial_t K_r(z)| \, dz = \frac{c}{r}$ with a constant $c > 0$, 
 $$ \int_{\mathbb{R}^n} |\partial_{z_i} K_r(z)| \, dz = \frac{1}{2r} \int_{\mathbb{R}^n} |z_i| K_r(z) \, dz = \frac{1}{\sqrt{\pi r}} . $$ {#eq:pht-kernel-gradient}
 Indeed, after the integration over the other variables the last integral is $2 \int_0^\infty \frac{z}{\sqrt{4\pi r}} e^{-z^2/(4r)} \, dz = \frac{4r}{\sqrt{4\pi r}}$.
 
-::: theorem thm:pht-duhamel (Duhamel's formula)
+::: theorem thm:pht-duhamel (Duhamel's formula) {lean="none: Mathlib has no Duhamel formula and no differentiation of the parameter integral of a heat convolution"}
 Let $f$ be continuous and bounded on $\mathbb{R}^n \times [0, \infty)$, with partial derivatives $f_{x_1}, \dots, f_{x_n}$ that are continuous and bounded there. Let $u$ be given by @eq:pht-duhamel for $t > 0$, and let $u(x, 0) = 0$.
 
 1. $u$ is continuous on $\mathbb{R}^n \times [0, \infty)$, and $|u(x, t)| \le t \sup |f|$.

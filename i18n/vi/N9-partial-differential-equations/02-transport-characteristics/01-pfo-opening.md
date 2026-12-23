@@ -1,7 +1,7 @@
 ---
 title: "Một đám mây trong gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/01-pfo-opening.md
-source_hash: "faa25105"
+source_hash: "5a639be3"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $$ u_t + b \cdot \nabla u + cu = f(x, t) . $$ {#eq:pfo-source}
 Dọc theo đường thẳng $x = \xi + bt$, hàm $z(t) = u(\xi + bt, t)$ thỏa mãn phương trình tuyến tính $z' = -cz + f(\xi + bt, t)$. Nghiệm của nó là
 $$ z(t) = e^{-ct} g(\xi) + \int_0^t e^{-c(t - s)} f(\xi + bs, s) \, ds . $$
 
-::: proposition prop:pfo-source (Nguồn và tắt dần)
+::: proposition prop:pfo-source (Nguồn và tắt dần) {lean="none: Mathlib has no uniqueness for the transport equation with a source along the lines x + bt, and no differentiation of the parameter integral with the moving argument"}
 Cho $b \in \mathbb{R}^n$, $c \in \mathbb{R}$ và $g \in C^1(\mathbb{R}^n)$. Cho $f$ liên tục trên $\mathbb{R}^n \times [0, \infty)$, với các đạo hàm $\partial f/\partial x_i$ liên tục ở đó. Khi đó @eq:pfo-source có đúng một nghiệm lớp $C^1$ trên $\mathbb{R}^n \times [0, \infty)$ với $u(x, 0) = g(x)$:
 $$ u(x, t) = e^{-ct} g(x - bt) + \int_0^t e^{-c(t - s)} f\big( x - b(t - s), s \big) \, ds . $$ {#eq:pfo-source-solution}
 :::

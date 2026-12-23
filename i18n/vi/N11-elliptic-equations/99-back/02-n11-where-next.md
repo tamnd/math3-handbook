@@ -18,7 +18,7 @@ Hãy thêm một đạo hàm theo thời gian, và phương trình $Lu = f$ tr�
 
 ## N13 Giải tích điều hòa
 
-Chương 7 đã nghiên cứu một họ tích phân kỳ dị, các đạo hàm cấp hai của thế vị Newton. N13 xét tất cả chúng, với không gian các hàm có dao động trung bình bị chặn và với các định lý nội suy đầy đủ. Cột mốc của nó là định lý Calderón-Zygmund nói rằng các toán tử như vậy bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. N13 chỉ cần N8, nên bạn có thể đọc nó ngay bây giờ.
+Chương 7 đã nghiên cứu một họ tích phân kỳ dị, các đạo hàm cấp hai của thế vị Newton. N13 xét tất cả chúng, với không gian các hàm có dao độ trung bình bị chặn và với các định lý nội suy đầy đủ. Cột mốc của nó là định lý Calderón-Zygmund nói rằng các toán tử như vậy bị chặn trên $L^p(\mathbb{R}^n)$ với $1 < p < \infty$. N13 chỉ cần N8, nên bạn có thể đọc nó ngay bây giờ.
 
 ## N12 Lý thuyết phổ
 

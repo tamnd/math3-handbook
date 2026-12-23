@@ -6,13 +6,13 @@ title: Smoothing, and the direction of time
 
 By @thm:pht-cauchy the solution $K_t * g$ is smooth for $t > 0$, even when $g$ has jumps. More is true: every solution in a small piece of space and time is smooth, whatever happens outside.
 
-::: definition def:pht-smoothing (Smoothing effect)
+::: definition def:pht-smoothing (Smoothing effect) {lean="none: an informal name for the smoothness of solutions for t > 0, not a definition to state"}
 An equation of evolution has a **smoothing effect** if its solutions have derivatives of all orders at each time $t > 0$, also when their data at $t = 0$ are not smooth.
 :::
 
 The transport equation has no such effect: it moves a corner and keeps it.
 
-::: proposition prop:pht-interior (Smoothness inside)
+::: proposition prop:pht-interior (Smoothness inside) {lean="none: Mathlib has no interior regularity for the heat equation with a cutoff and a heat kernel representation"}
 Let $U \subset \mathbb{R}^n$ be open, and let $u$ have continuous derivatives $u_t$, $u_{x_i}$, $u_{x_i x_j}$ on $U \times (0, T]$ with $u_t = \Delta u$ there.
 
 1. $u$ has continuous partial derivatives of all orders on $U \times (0, T]$.

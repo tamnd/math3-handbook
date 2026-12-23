@@ -4,7 +4,7 @@ title: The strong maximum principle
 
 ## Connected sets
 
-::: theorem thm:plp-strong-maximum (Strong maximum principle for harmonic functions)
+::: theorem thm:plp-strong-maximum (Strong maximum principle for harmonic functions) {lean="none: Mathlib has the maximum principle only for complex differentiable functions, not for harmonic functions on R^n"}
 Let $U$ be open and let $u$ be harmonic on $U$.
 
 1. Let $U$ be connected. If there is a point $x_0 \in U$ with $u(x_0) \ge u(x)$ for all $x \in U$, then $u$ is constant on $U$.
@@ -45,7 +45,7 @@ On the half space $x_n > 0$ the function $u = x_n$ is harmonic and $0$ on the bo
 Let $U$ be bounded. The [[dirichlet-problem]] with a source is to find $u$ of class $C^2$ on $U$ and continuous on $\bar U$ with
 $$ -\Delta u = f \ \text{ on } U , \qquad u = g \ \text{ on } \partial U . $$ {#eq:plp-dirichlet}
 
-::: corollary cor:plp-uniqueness (Uniqueness and dependence on the data)
+::: corollary cor:plp-uniqueness (Uniqueness and dependence on the data) {lean="none: needs the maximum principle for harmonic functions on R^n, which Mathlib does not have"}
 Let $U$ be bounded, open and not empty. Let $u_1$ and $u_2$ be of class $C^2$ on $U$ and continuous on $\bar U$. Let them solve @eq:plp-dirichlet with the same function $f$ on $U$ and with the boundary values $g_1$ and $g_2$. Then
 $$ \max_{\bar U} |u_1 - u_2| = \max_{\partial U} |g_1 - g_2| . $$ {#eq:plp-dependence}
 In particular, @eq:plp-dirichlet has at most one solution.
@@ -71,7 +71,7 @@ If $w - \varepsilon q$ had a positive value on $Q$, it would have a positive max
 
 For $\Delta w \ge 0$ the maximum also lies on the boundary. We prove this directly, since later sections need it.
 
-::: lemma lem:plp-weak-maximum (Weak maximum principle)
+::: lemma lem:plp-weak-maximum (Weak maximum principle) {lean="none: Mathlib has no weak maximum principle for functions with a nonnegative Laplacian on R^n"}
 Let $U$ be bounded, open and not empty. Let $w$ be of class $C^2$ on $U$ and continuous on $\bar U$, with $\Delta w \ge 0$ on $U$. Then $\max_{\bar U} w = \max_{\partial U} w$.
 :::
 
@@ -81,7 +81,7 @@ $$ w(x) \le w_\varepsilon(x) \le \max_{\partial U} w_\varepsilon \le \max_{\part
 Let $\varepsilon \to 0$.
 :::
 
-::: proposition prop:plp-bound (Comparison, and a bound by a quadratic function)
+::: proposition prop:plp-bound (Comparison, and a bound by a quadratic function) {lean="none: needs the weak maximum principle for the Laplacian on R^n, which Mathlib does not have"}
 Let $U$ be bounded, open and not empty. Let $u$ and $v$ be of class $C^2$ on $U$ and continuous on $\bar U$.
 
 1. If $-\Delta u \le -\Delta v$ on $U$ and $u \le v$ on $\partial U$, then $u \le v$ on $U$.

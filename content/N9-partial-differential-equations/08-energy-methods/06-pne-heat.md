@@ -4,7 +4,7 @@ title: Heat loses energy
 
 For heat we use $\frac12 \int u^2 \, dx$. It is not the heat content, which is $\int u \, dx$. With Poincaré's inequality it gives a rate.
 
-::: proposition prop:pne-heat-decay (Decay and smoothing)
+::: proposition prop:pne-heat-decay (Decay and smoothing) {lean="none: needs the energy identity for the heat equation on a bounded domain with the Poincare inequality, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, and let $\lambda_1$ be its first Dirichlet eigenvalue. Let $u$ be continuous on $\bar U \times [0, T]$ and of class $C^2$ on $\bar U \times (0, T]$, with $u_t = \Delta u$ in $U \times (0, T]$, $u = 0$ on $\partial U \times [0, T]$ and $u = g$ at $t = 0$. Then for $0 < t \le T$
 $$ \lVert u(\cdot, t) \rVert \le e^{-\lambda_1 t} \lVert g \rVert , \qquad \int_U |\nabla u(x, t)|^2 \, dx \le \frac{\lVert g \rVert^2}{2t} . $$ {#eq:pne-heat-bounds}
 :::

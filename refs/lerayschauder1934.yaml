@@ -1,0 +1,11 @@
+key: lerayschauder1934
+type: article
+authors: [Jean Leray, Juliusz Schauder]
+title: "Topologie et équations fonctionnelles"
+journal: "Annales scientifiques de l'École Normale Supérieure, série 3"
+volume: 51
+year: 1934
+pages: 45-78
+doi: 10.24033/asens.836
+open: true
+note: In French. Defines the degree of a map of the form identity minus a compact map, and shows that a bound for all solutions of a family of equations gives a solution. Applications to quasilinear elliptic equations in the plane.

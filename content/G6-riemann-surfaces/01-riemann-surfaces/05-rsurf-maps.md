@@ -52,7 +52,7 @@ The image $F(X)$ is open by @thm:rsurf-open-mapping. It is compact, so it is clo
 
 The proposition gives @thm:rsurf-compact-constant again, since $\mathbb{C}$ is not compact. It also shows that a nonconstant holomorphic map from $\mathbb{P}^1$ or a torus can only go to a compact surface.
 
-::: proposition prop:rsurf-meromorphic-maps (Meromorphic functions are maps to the sphere)
+::: proposition prop:rsurf-meromorphic-maps (Meromorphic functions are maps to the sphere) {lean="none: the statement is about maps to the Riemann sphere, which Mathlib does not make a complex manifold"}
 Let $X$ be a Riemann surface. Setting $F(p) = \infty$ at the poles of $f$ gives a bijection from the meromorphic functions $f$ on $X$ to the holomorphic maps $F \colon X \to \mathbb{P}^1$ that are not the constant $\infty$.
 :::
 
@@ -64,7 +64,7 @@ So a meromorphic function on a compact surface $X$ takes every value in $\mathbb
 
 ## Automorphisms
 
-::: theorem thm:rsurf-automorphisms (Automorphisms of the simplest surfaces)
+::: theorem thm:rsurf-automorphisms (Automorphisms of the simplest surfaces) {lean="none: part 1 needs the Riemann sphere as a complex manifold, which Mathlib does not have, and Mathlib does not describe all the automorphisms of the plane and of the disc"}
 1. The automorphisms of $\mathbb{P}^1$ are the [[mobius-transformation|Möbius maps]] $z \mapsto (az + b)/(cz + d)$ with $ad - bc \neq 0$.
 2. The automorphisms of $\mathbb{C}$ are the maps $z \mapsto az + b$ with $a \neq 0$.
 3. The automorphisms of $\mathbb{D}$ are the maps $e^{i \theta} (z - a)/(1 - \bar{a} z)$ with $a \in \mathbb{D}$ and $\theta \in \mathbb{R}$, and those of $H$ are the maps $(az + b)/(cz + d)$ with real $a, b, c, d$ and $ad - bc = 1$.

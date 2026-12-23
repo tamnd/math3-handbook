@@ -1,7 +1,7 @@
 ---
 title: Các phương trình mẫu
 source: content/N9-partial-differential-equations/01-examples-classification/02-pcl-models.md
-source_hash: "e73f322e"
+source_hash: "58ef610b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \frac{d}{dt} \int_Q u \, dx = - \int_{\partial Q} \mathbf{F} \cdot \nu \, dS 
 Sự cân bằng trong một hộp từ $x$ đến $x + h$, với thông lượng $F$ dọc theo trục $x$. Lượng $F(x)$ đi vào ở bên trái, $F(x + h)$ đi ra ở bên phải, và nguồn thêm vào $f$.
 :::
 
-::: proposition prop:pcl-balance (Dạng vi phân của một định luật cân bằng)
+::: proposition prop:pcl-balance (Dạng vi phân của một định luật cân bằng) {lean="none: Mathlib has the divergence theorem only for boxes in Fin n to R, not for a vector field F(x, t) with a time derivative under the integral over all boxes"}
 Cho $J$ là một khoảng mở. Cho $u$ và $u_t$ liên tục trên $U \times J$, cho $f$ liên tục, và cho $\mathbf{F}(\cdot, t)$ thuộc lớp $C^1$ trên $U$ với $\operatorname{div} \mathbf{F}$ liên tục trên $U \times J$. Khi đó @eq:pcl-balance đúng với mọi hộp đóng $Q \subseteq U$ và mọi $t \in J$ khi và chỉ khi
 $$ u_t + \operatorname{div} \mathbf{F} = f \qquad \text{trên } U \times J . $$ {#eq:pcl-balance-pde}
 :::

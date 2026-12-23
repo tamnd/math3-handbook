@@ -8,7 +8,7 @@ This section shows that the period vectors form a lattice, and it maps the surfa
 
 Let $X$ be a compact Riemann surface of genus $g$ and $\omega_1, \dots, \omega_g$ a basis of $\Omega(X)$. For a class $c \in H_1(X, \mathbb{Z})$ let $\Pi(c) = \big( \int_c \omega_1, \dots, \int_c \omega_g \big) \in \mathbb{C}^g$. The set $\Lambda = \{ \Pi(c) : c \in H_1(X, \mathbb{Z}) \}$ is a subgroup of $\mathbb{C}^g$. A *lattice* in $\mathbb{C}^g$ is a subgroup $\mathbb{Z} v_1 + \dots + \mathbb{Z} v_{2g}$, where $v_1, \dots, v_{2g}$ are linearly independent over $\mathbb{R}$.
 
-::: theorem thm:ajac-lattice (The period lattice)
+::: theorem thm:ajac-lattice (The period lattice) {lean="none: the proof uses the period matrix and the bilinear relations of Riemann, which Mathlib does not have"}
 The set $\Lambda$ is a lattice in $\mathbb{C}^g$, and $\Pi \colon H_1(X, \mathbb{Z}) \to \Lambda$ is an isomorphism. If $\omega_1, \dots, \omega_g$ is the normalized basis of a canonical homology basis with the period matrix $Z$, then $\Lambda = \mathbb{Z}^g + Z \mathbb{Z}^g$.
 :::
 
@@ -20,13 +20,13 @@ In the normalized basis $\Pi(a_k) = (\delta_{k1}, \dots, \delta_{kg})$ is a unit
 
 ## The Jacobian and the map into it
 
-::: definition def:ajac-jacobian (Jacobian)
+::: definition def:ajac-jacobian (Jacobian) {lean="none: the definition uses the lattice of the periods of holomorphic differentials, which Mathlib does not have"}
 The **Jacobian of a compact Riemann surface** $X$ is the quotient group $\operatorname{Jac} X = \mathbb{C}^g / \Lambda$. It is also called the Jacobian variety of $X$.
 :::
 
 As a real Lie group, $\operatorname{Jac} X \cong \mathbb{R}^{2g}/\mathbb{Z}^{2g}$ is compact and connected. Small balls in $\mathbb{C}^g$ map injectively to $\operatorname{Jac} X$, and their inverse maps are charts whose changes are translations by elements of $\Lambda$. So $\operatorname{Jac} X$ is a complex manifold of dimension $g$, and the group operations are holomorphic. The quotient map $\mathbb{C}^g \to \operatorname{Jac} X$ is a covering map. Another basis of $\Omega(X)$ changes $\mathbb{C}^g$ by an invertible linear map that takes the old lattice to the new one, so the Jacobians for the two bases are isomorphic as complex Lie groups. For $g = 0$ the Jacobian is one point.
 
-::: definition def:ajac-abel-jacobi (Abel-Jacobi map)
+::: definition def:ajac-abel-jacobi (Abel-Jacobi map) {lean="none: the definition integrates holomorphic differentials along paths on the surface, and Mathlib has no differential forms on a manifold"}
 Let $p_0 \in X$. The **Abel-Jacobi map of a Riemann surface** $X$ with the base point $p_0$ is
 $$ A \colon X \to \operatorname{Jac} X , \qquad A(p) = \Big( \int_{p_0}^p \omega_1 , \dots , \int_{p_0}^p \omega_g \Big) \bmod \Lambda , $$ {#eq:ajac-abel-jacobi}
 where all $g$ integrals use the same path. For a divisor $D = \sum_p n_p \, p$ on $X$ put $A(D) = \sum_p n_p A(p)$.
@@ -41,7 +41,7 @@ In a chart $z$ on a disc around $p$ let $\omega_j = h_j(z) \, dz$, and let $H_j$
 $$ \big( h_1(p), \dots, h_g(p) \big) . $$ {#eq:ajac-derivative}
 If $g \geq 1$, some holomorphic differential is not $0$ at $p$ (@prop:rroc-canonical), so this vector is not $0$. A holomorphic map from a Riemann surface to a complex manifold is an *immersion* if its derivative is nowhere $0$. So for $g \geq 1$ the Abel-Jacobi map is an immersion.
 
-::: proposition prop:ajac-torus-period (The torus)
+::: proposition prop:ajac-torus-period (The torus) {lean="none: the statement uses a canonical homology basis and the Abel-Jacobi map, which Mathlib does not have"}
 Let $\operatorname{Im} \tau > 0$, let $X = \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$ and let $a$ and $b$ be the classes of the paths $t \mapsto [t]$ and $t \mapsto [t\tau]$, $0 \leq t \leq 1$. Then $a, b$ is a canonical homology basis, $dz$ is the normalized basis of $\Omega(X)$, and $Z = (\tau)$. The Jacobian of $X$ is $X$, and $A(p) = p - p_0$.
 :::
 

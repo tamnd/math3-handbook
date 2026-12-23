@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ chỉnh hình
 source: content/G6-riemann-surfaces/01-riemann-surfaces/05-rsurf-maps.md
-source_hash: "dce78fd7"
+source_hash: "4c6fe07c"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cho $X$ compact, và cho $F \colon X \to Y$ chỉnh hình và khác hằng. Khi 
 
 Mệnh đề này cho lại @thm:rsurf-compact-constant, vì $\mathbb{C}$ không compact. Nó cũng cho thấy một ánh xạ chỉnh hình khác hằng từ $\mathbb{P}^1$ hay từ một hình xuyến chỉ có thể đi vào một mặt compact.
 
-::: proposition prop:rsurf-meromorphic-maps (Hàm phân hình là ánh xạ vào mặt cầu)
+::: proposition prop:rsurf-meromorphic-maps (Hàm phân hình là ánh xạ vào mặt cầu) {lean="none: phát biểu nói về các ánh xạ vào mặt cầu Riemann, mà Mathlib không xem là một đa tạp phức"}
 Cho $X$ là một mặt Riemann. Việc đặt $F(p) = \infty$ tại các cực điểm của $f$ cho một song ánh từ tập các hàm phân hình $f$ trên $X$ lên tập các ánh xạ chỉnh hình $F \colon X \to \mathbb{P}^1$ khác hằng $\infty$.
 :::
 
@@ -68,7 +68,7 @@ Vậy một hàm phân hình trên một mặt compact $X$ nhận mọi giá tr�
 
 ## Tự đẳng cấu
 
-::: theorem thm:rsurf-automorphisms (Tự đẳng cấu của các mặt đơn giản nhất)
+::: theorem thm:rsurf-automorphisms (Tự đẳng cấu của các mặt đơn giản nhất) {lean="none: phần 1 cần mặt cầu Riemann như một đa tạp phức, mà Mathlib không có, và Mathlib không mô tả mọi tự đẳng cấu của mặt phẳng và của đĩa"}
 1. Các tự đẳng cấu của $\mathbb{P}^1$ là các [[mobius-transformation|ánh xạ Möbius]] $z \mapsto (az + b)/(cz + d)$ với $ad - bc \neq 0$.
 2. Các tự đẳng cấu của $\mathbb{C}$ là các ánh xạ $z \mapsto az + b$ với $a \neq 0$.
 3. Các tự đẳng cấu của $\mathbb{D}$ là các ánh xạ $e^{i \theta} (z - a)/(1 - \bar{a} z)$ với $a \in \mathbb{D}$ và $\theta \in \mathbb{R}$, và các tự đẳng cấu của $H$ là các ánh xạ $(az + b)/(cz + d)$ với $a, b, c, d$ thực và $ad - bc = 1$.

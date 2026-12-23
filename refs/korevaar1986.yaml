@@ -1,0 +1,11 @@
+key: korevaar1986
+type: article
+authors: [Nicholas J. Korevaar]
+title: "An easy proof of the interior gradient bound for solutions to the prescribed mean curvature equation"
+journal: "Proceedings of Symposia in Pure Mathematics"
+volume: 45
+year: 1986
+pages: 81-89
+doi: 10.1090/pspum/045.2/843597
+open: false
+note: Part 2 of the volume. Bounds the slope at the center of a ball with the maximum principle for the slope times a cutoff function that depends on the solution.

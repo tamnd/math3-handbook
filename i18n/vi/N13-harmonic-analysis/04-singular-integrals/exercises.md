@@ -87,4 +87,4 @@ Cho một bảng các số hữu tỉ $a_j \ge 0$. Viết trong Lean một hàm 
 - Giải thích cho một người bạn vì sao một phần xấu có tích phân $0$ thì dễ xử lý với $T$ hơn là giá trị tuyệt đối của nó.
 - Thảo luận: mỗi điều kiện trong ba điều kiện trên $K$ được dùng ở đâu, và điều gì sai nếu thiếu nó?
 - Dạy phương pháp quay bằng một hình vẽ các đường thẳng trong mặt phẳng. Vì sao nó cần một nhân lẻ?
-- Dự án: sửa chương trình của Mục 4.9 để nó giải $\Delta u = f$ trên xuyến, và vẽ $u$ cùng các đạo hàm cấp hai của nó với một hàm $f$ có bước nhảy.
+- Dự án: sửa chương trình của Mục 4.9 để nó giải $\Delta u = f$ trên hình xuyến, và vẽ $u$ cùng các đạo hàm cấp hai của nó với một hàm $f$ có bước nhảy.

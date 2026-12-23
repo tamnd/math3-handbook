@@ -6,7 +6,7 @@ A compact surface of genus $g \geq 1$ is not determined by $g$. This section ask
 
 ## The tori
 
-::: proposition prop:fuch-moduli-tori (The space of tori)
+::: proposition prop:fuch-moduli-tori (The space of tori) {lean="none: the proof lifts a biholomorphic map between tori to an affine map of the plane, and Mathlib has no such lifting"}
 The map $\tau \mapsto \mathbb{C}/\Lambda_\tau$ gives a bijection from $H/\operatorname{PSL}(2, \mathbb{Z})$ onto the set of tori up to biholomorphic maps. So $j$ gives a bijection from this set onto $\mathbb{C}$.
 :::
 
@@ -20,7 +20,7 @@ So the tori depend on one complex parameter. The square torus and the hexagonal 
 
 Let $\mathcal{M}_g$ be the set of compact Riemann surfaces of genus $g$ up to biholomorphic maps, the **moduli space of Riemann surfaces** of genus $g$. Riemann found that a surface of genus $g \geq 2$ depends on $3g - 3$ complex parameters. This number also comes from Riemann-Roch. A *holomorphic quadratic differential* is locally $f(z) \, dz^2$ with $f$ holomorphic. After division by $\omega^2$, for a holomorphic differential $\omega \neq 0$ with $K = (\omega)$, these are the functions in $L(2K)$.
 
-::: proposition prop:fuch-moduli-count (Quadratic differentials)
+::: proposition prop:fuch-moduli-count (Quadratic differentials) {lean="none: the proof uses the Riemann-Roch theorem, which Mathlib does not have"}
 On a compact Riemann surface of genus $g \geq 2$ the holomorphic quadratic differentials form a vector space of dimension $l(2K) = 3g - 3$.
 :::
 

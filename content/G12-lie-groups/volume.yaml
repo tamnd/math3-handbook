@@ -1,0 +1,21 @@
+code: G12
+title: Lie Groups
+slug: lie-groups
+level: graduate
+year: 5
+budget: 450
+prerequisites: [G4, G5, A9, N7]
+lean_lib: G12
+chapters:
+  - 01-lie-groups-and-algebras
+  - 02-exponential-map
+  - 03-closed-subgroups
+  - 04-lie-correspondence
+  - 05-haar-measure
+  - 06-representations-su2
+  - 07-peter-weyl-theorem
+  - 08-maximal-tori
+  - 09-weyl-formulas
+  - 10-classification
+  - 11-noncompact-groups
+  - 12-lattices

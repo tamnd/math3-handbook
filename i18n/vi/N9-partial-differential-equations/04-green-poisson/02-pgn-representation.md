@@ -1,7 +1,7 @@
 ---
 title: "Các đồng nhất thức Green và hàm Green"
 source: content/N9-partial-differential-equations/04-green-poisson/02-pgn-representation.md
-source_hash: "bb08da00"
+source_hash: "0c5f95bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong một chiều, đồng nhất thức thứ hai là $\int_a^b (v u'' - u v'
 
 Ta đặt $v(y) = \Phi(y - x)$ vào đồng nhất thức thứ hai. Hàm $v$ này điều hòa trừ tại $y = x$. Vì vậy ta bỏ đi một hình cầu nhỏ quanh $x$, như trong @fig:pgn-excised. Biên của hình cầu này cho giá trị $u(x)$.
 
-::: theorem thm:pgn-representation (Công thức biểu diễn)
+::: theorem thm:pgn-representation (Công thức biểu diễn) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn trong $\mathbb{R}^n$ có biên trơn, và cho $u$ thuộc lớp $C^2$ trên một tập mở chứa $\bar U$. Khi đó với mỗi $x \in U$
 $$ u(x) = \int_U \Phi(y - x) \big( {-\Delta u}(y) \big) \, dy + \int_{\partial U} \Big( \Phi(y - x) \, \partial_\nu u(y) - u(y) \, \partial_\nu \Phi(y - x) \Big) \, dS(y) . $$ {#eq:pgn-representation}
 Ở đây $\partial_\nu \Phi(y - x)$ là đạo hàm theo pháp tuyến đối với biến $y$.
@@ -70,7 +70,7 @@ $$ u(x) = \int_U G(x, y) f(y) \, dy - \int_{\partial U} g(y) \, \partial_\nu G(x
 
 Công thức này cho biết $u$ phải bằng gì, nếu có một nghiệm $u$ thuộc lớp $C^2$ trên một tập mở quanh $\bar U$. Nó không chứng minh rằng nghiệm đó tồn tại. Với một hình cầu và $f = 0$, ta sẽ chứng minh rằng tích phân thứ hai là một nghiệm với mỗi $g$ liên tục.
 
-::: proposition prop:pgn-symmetry (Các tính chất của hàm Green)
+::: proposition prop:pgn-symmetry (Các tính chất của hàm Green) {lean="none: needs the Green identities on a bounded domain with a C1 boundary, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn có hàm Green $G$.
 
 1. Tập $U$ chỉ có một hàm Green.

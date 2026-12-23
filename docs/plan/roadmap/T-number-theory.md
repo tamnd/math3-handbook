@@ -142,7 +142,7 @@ level: graduate
 prereqs: [T2, G1]
 pages: 400
 msc: [11S, 12J]
-status: planned
+status: writing
 ```
 
 **Why read it.** To solve an equation in integers, first solve it modulo every power of every prime. The p-adic numbers collect that information into one field, where analysis works and Hensel's lemma lifts solutions. This volume studies the fields $\mathbb{Q}_p$ and their extensions, and proves the first local-global principle.

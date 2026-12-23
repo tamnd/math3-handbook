@@ -10,7 +10,7 @@ The left side does not depend on $x$ and the right side does not depend on $t$, 
 $$ \lambda = \Big( \frac{k\pi}{L} \Big)^2 , \qquad X(x) = \sin \frac{k\pi x}{L} , \qquad k = 1, 2, 3, \dots , $$ {#eq:psv-rod-modes}
 up to a constant factor, and $T = e^{-\lambda t}$.
 
-::: definition def:psv-separation (Separation of variables)
+::: definition def:psv-separation (Separation of variables) {lean="none: an informal description of a method, not a definition to state"}
 The method of **separation of variables** for a linear equation with homogeneous boundary conditions has two parts. First find all solutions that are products of functions of fewer variables. Then write a general solution as a sum, finite or infinite, of these products.
 :::
 
@@ -29,7 +29,7 @@ The sine coefficients of $g$ and the series of products are
 $$ b_k = \frac2L \int_0^L g(x) \sin \frac{k\pi x}{L} \, dx , \qquad u(x, t) = \sum_{k=1}^\infty b_k \, e^{-(k\pi/L)^2 t} \sin \frac{k\pi x}{L} \quad (t > 0) . $$ {#eq:psv-rod-series}
 There is a difficulty at $t = 0$. The series $\sum_k b_k \sin \frac{k\pi x}{L}$ of a continuous function need not converge at every point. So we cannot put $t = 0$ in the formula. The maximum principle helps.
 
-::: theorem thm:psv-rod (Heat in a rod)
+::: theorem thm:psv-rod (Heat in a rod) {lean="none: Mathlib has no solution of the heat equation on an interval by a Fourier sine series with differentiation term by term"}
 Let $g$ be continuous on $[0, L]$ with $g(0) = g(L) = 0$, and let $u$ be given by @eq:psv-rod-series for $t > 0$ and by $u(x, 0) = g(x)$.
 
 1. The function $u$ has continuous derivatives of all orders on $[0, L] \times (0, \infty)$. They may be taken term by term, and $u_t = u_{xx}$. Also $u = 0$ for $x = 0$ and $x = L$.
@@ -65,7 +65,7 @@ A string of length $L$ is fixed at both ends. It starts with the displacement $g
 $$ u_{tt} = c^2 u_{xx} , \qquad u(0, t) = u(L, t) = 0 , \qquad u(x, 0) = g(x) , \quad u_t(x, 0) = h(x) . $$ {#eq:psv-string}
 Here no factor makes the terms small for large $k$, so the smoothness must come from the data.
 
-::: proposition prop:psv-string (The string with smooth data)
+::: proposition prop:psv-string (The string with smooth data) {lean="none: Mathlib has no solution of the wave equation on an interval by a Fourier sine series with differentiation term by term"}
 Let $g$ be of class $C^2$ and $h$ of class $C^1$ on $[0, L]$, with the corner conditions $g = g'' = h = 0$ at $x = 0$ and $x = L$. Let $a_k$ and $b_k$ be the sine coefficients of $g$ and $h$, and $\omega_k = \frac{ck\pi}{L}$. Then
 $$ u(x, t) = \sum_{k=1}^\infty \Big( a_k \cos \omega_k t + \frac{b_k}{\omega_k} \sin \omega_k t \Big) \sin \frac{k\pi x}{L} $$ {#eq:psv-string-series}
 converges absolutely and uniformly on $[0, L] \times \mathbb{R}$, is of class $C^2$ there, and solves @eq:psv-string.

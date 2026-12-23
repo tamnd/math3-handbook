@@ -1,0 +1,13 @@
+key: ford2002
+type: article
+authors: [Kevin Ford]
+title: Vinogradov's Integral and Bounds for the Riemann Zeta Function
+journal: Proceedings of the London Mathematical Society
+volume: 85
+number: 3
+year: 2002
+pages: 565-633
+doi: 10.1112/S0024611502013655
+url: https://arxiv.org/abs/1910.08209
+open: true
+note: Gives explicit constants in the bound for ζ(s) near the line Re s = 1 that comes from Vinogradov's integral.

@@ -1,0 +1,11 @@
+key: sverakyan2002
+type: article
+authors: [Vladimír Šverák, Xiaodong Yan]
+title: Non-Lipschitz minimizers of smooth uniformly convex functionals
+journal: Proceedings of the National Academy of Sciences
+volume: 99
+year: 2002
+pages: 15269-15276
+doi: 10.1073/pnas.222494699
+open: true
+note: Finds minimizers of smooth uniformly convex integrals of the gradient of a vector function that are not Lipschitz continuous.

@@ -48,7 +48,7 @@ func (c Convex) Step(u []float64, mu float64) []float64 {
 }
 ```
 
-::: proposition prop:pcs-godunov (Properties of the Godunov scheme)
+::: proposition prop:pcs-godunov (Properties of the Godunov scheme) {lean="none: needs the monotonicity of the Godunov flux with the CFL condition and a total variation bound, a long computation not done here"}
 Let $f$ be strictly convex, let $|U_j^0| \le B$ for all $j$, let $M$ be the number @eq:pcs-speed-bound, and let $\frac\tau h M \le 1$.
 
 1. The scheme is monotone: if $V_j^0$ is a second set of data with $|V_j^0| \le B$ and $U_j^0 \le V_j^0$ for all $j$, then $U_j^k \le V_j^k$ for all $j$ and $k$. In particular all values stay between $\inf_j U_j^0$ and $\sup_j U_j^0$.

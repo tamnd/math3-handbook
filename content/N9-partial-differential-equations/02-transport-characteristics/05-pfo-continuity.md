@@ -13,7 +13,7 @@ A flow that spreads makes the density smaller.
 [[liouville-formula|Liouville's formula]] gives the solution a geometric form. Let $J_t(\xi) = \det D\varphi_t(\xi)$ be the Jacobian determinant of the flow. It tells how much a small volume at $\xi$ has grown at the time $t$, and
 $$ J_t(\xi) = \exp \int_0^t (\operatorname{div} b)(\varphi_s(\xi)) \, ds > 0 . $$ {#eq:pfo-jacobian}
 
-::: proposition prop:pfo-continuity (The density carried by a flow)
+::: proposition prop:pfo-continuity (The density carried by a flow) {lean="none: needs the Liouville formula for the Jacobian of a flow, which Mathlib does not have"}
 Let $b \colon \mathbb{R}^n \to \mathbb{R}^n$ be of class $C^2$, let every maximal solution of $x' = b(x)$ exist for all time, and let $\rho_0 \in C^1(\mathbb{R}^n)$. Then @eq:pfo-continuity has exactly one solution $\rho$ of class $C^1$ on $\mathbb{R}^n \times [0, \infty)$ with $\rho(x, 0) = \rho_0(x)$, namely
 $$ \rho(x, t) = \rho_0\big( \varphi_{-t}(x) \big) \, J_{-t}(x) , \qquad J_{-t}(x) = \det D\varphi_{-t}(x) . $$ {#eq:pfo-density}
 If $A \subseteq \mathbb{R}^n$ is measurable and $\rho_0$ is integrable on $A$, then

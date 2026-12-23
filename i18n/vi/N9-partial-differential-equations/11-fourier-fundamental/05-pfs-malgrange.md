@@ -1,7 +1,7 @@
 ---
 title: "Mọi phương trình với hệ số hằng"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/05-pfs-malgrange.md
-source_hash: "482a3048"
+source_hash: "ff027c5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $Q$ là một đa thức bậc không quá $m$. Khi đó $Q(\lambda) = \sum_
 
 ## Định lý
 
-::: theorem thm:pfs-malgrange (Định lý Malgrange-Ehrenpreis)
+::: theorem thm:pfs-malgrange (Định lý Malgrange-Ehrenpreis) {lean="none: Mathlib has no Malgrange-Ehrenpreis theorem and no operator P(D) on distributions"}
 Cho $P$ là một đa thức $n$ biến với hệ số phức, khác đa thức không. Khi đó $P(\partial)$ có một nghiệm cơ bản $E \in \mathcal{D}'(\mathbb{R}^n)$.
 
 Gọi $m$ là bậc của $P$ và $P_m = \sum_{|\alpha| = m} a_\alpha z^\alpha$. Chọn $\eta \in \mathbb{R}^n$ với $P_m(\eta) \ne 0$, các số thực khác nhau $\lambda_0, \dots, \lambda_m$, và các trọng số $a_j$ của @lem:pfs-weights. Khi đó

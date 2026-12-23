@@ -6,7 +6,7 @@ A Riemann surface that is not simply connected has a simply connected covering s
 
 ## The covering by a model
 
-::: lemma lem:unfm-cover (Coverings of Riemann surfaces)
+::: lemma lem:unfm-cover (Coverings of Riemann surfaces) {lean="none: Mathlib has covering maps but does not lift a complex manifold structure along them"}
 Let $X$ be a Riemann surface and $\pi \colon Y \to X$ a covering map with $Y$ connected. Then $Y$ has exactly one complex structure for which $\pi$ is holomorphic. With it $Y$ is a Riemann surface, $\pi$ is locally biholomorphic, and each continuous lift to $Y$ of a holomorphic map to $X$ is holomorphic.
 :::
 
@@ -16,7 +16,7 @@ Let $U_1, U_2, \dots$ be countably many evenly covered coordinate discs that cov
 Two points of $Y$ with different images have disjoint neighbourhoods, since $X$ is Hausdorff, and two points with the same image lie in disjoint sheets. It remains to find a countable base. Each sheet has one, so it is enough that there are only countably many sheets. A given sheet $V$ meets at most countably many sheets over $U_m$, since they cut disjoint open sets out of $V$. So the sheets that can be reached from one sheet by a finite chain, in which neighbours meet, are countably many. Their union is open, and so is the union of the other sheets. Since $Y$ is connected, there are no others.
 :::
 
-::: theorem thm:unfm-quotients (Riemann surfaces as quotients)
+::: theorem thm:unfm-quotients (Riemann surfaces as quotients) {lean="none: the proof uses the uniformization theorem and the lifted structure on a covering, which Mathlib does not have"}
 Let $X$ be a Riemann surface.
 1. There is a holomorphic covering map $\pi \colon M \to X$, where $M$ is one of $\mathbb{P}^1$, $\mathbb{C}$ and $\mathbb{D}$. The model $M$ is determined by $X$.
 2. Let $\Gamma$ be the group of the automorphisms $g$ of $M$ with $\pi \circ g = \pi$. It acts by a covering space action, so no $g \neq 1$ in $\Gamma$ has a fixed point. The map $\pi$ gives a homeomorphism $M/\Gamma \to X$, and $\Gamma \cong \pi_1(X)$.
@@ -35,7 +35,7 @@ A **hyperbolic Riemann surface** is a Riemann surface whose simply connected cov
 
 ## The list
 
-::: proposition prop:unfm-list (The list of Riemann surfaces)
+::: proposition prop:unfm-list (The list of Riemann surfaces) {lean="none: the proof uses that each Riemann surface is a quotient of its universal cover, which rests on the uniformization theorem that Mathlib does not have"}
 Let $X$ be a Riemann surface.
 1. If $X$ is not hyperbolic, then it is biholomorphic to $\mathbb{P}^1$, to $\mathbb{C}$, to $\mathbb{C} \setminus \{ 0 \}$ or to a torus $\mathbb{C}/\Lambda$.
 2. If $X$ is hyperbolic and $\pi_1(X)$ is abelian, then $\pi_1(X)$ is trivial or infinite cyclic.

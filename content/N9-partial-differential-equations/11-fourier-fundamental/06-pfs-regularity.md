@@ -6,11 +6,11 @@ title: Smooth solutions
 
 Weyl's lemma (@thm:plp-weyl) says that a locally integrable function that solves $\Delta u = 0$ in the weak sense is smooth. The wave equation $u_{tt} = u_{xx}$ has the weak solution $F(x - t)$ for each locally integrable $F$, with all its jumps. The fundamental solution shows the difference.
 
-::: definition def:pfs-hypoelliptic (Hypoelliptic operator)
+::: definition def:pfs-hypoelliptic (Hypoelliptic operator) {lean="none: Mathlib has distributions but no operator P(D) on distributions with constant coefficients and no notion of a smooth distribution"}
 The operator $P(\partial)$ on $\mathbb{R}^n$ is a **hypoelliptic operator** if the following holds. Let $U \subseteq \mathbb{R}^n$ be open and $u \in \mathcal{D}'(U)$. If $P(\partial)u$ is a smooth function on $U$, then $u$ is a smooth function on $U$.
 :::
 
-::: theorem thm:pfs-hypoelliptic (A smooth fundamental solution makes all solutions smooth)
+::: theorem thm:pfs-hypoelliptic (A smooth fundamental solution makes all solutions smooth) {lean="none: Mathlib has no hypoelliptic operators and no convolution of distributions"}
 Suppose that $P(\partial)$ has a fundamental solution $E$ that is a smooth function on $\mathbb{R}^n \setminus \{ 0 \}$. Then $P(\partial)$ is hypoelliptic.
 
 Conversely, if $P(\partial)$ is hypoelliptic, then each of its fundamental solutions is smooth on $\mathbb{R}^n \setminus \{ 0 \}$.

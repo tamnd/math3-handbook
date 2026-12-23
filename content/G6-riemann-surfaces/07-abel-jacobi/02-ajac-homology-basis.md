@@ -16,7 +16,7 @@ Let $\eta_c$ be a closed real form in the class of $\xi_c$ in $H^1(X; \mathbb{R}
 $$ \int_c \theta = \int_X \eta_c \wedge \theta , \qquad \text{so} \qquad a \cdot b = \int_X \eta_a \wedge \eta_b = \int_a \eta_b . $$ {#eq:ajac-dual-form}
 The first formula fixes $\eta_c$ up to an exact form, by @prop:drc-poincare-duality. It also holds for complex closed $\theta$, by linearity.
 
-::: proposition prop:ajac-intersection (Intersection numbers)
+::: proposition prop:ajac-intersection (Intersection numbers) {lean="none: Mathlib has singular homology but no intersection pairing on the first homology of a surface"}
 Let $X$ be a compact Riemann surface of genus $g \geq 1$.
 
 1. The number $a \cdot b$ is bilinear in $a, b \in H_1(X, \mathbb{Z})$, and $b \cdot a = - a \cdot b$.
@@ -34,7 +34,7 @@ If $\varphi_*[X] = - [M_g]$, the same holds after $a_i$ and $b_i$ are exchanged 
 3. Let $\alpha_i, \beta_i \in H^1(X; \mathbb{Z})$ be dual to the classes $a_i, b_i$. Suppose first that $\varphi_*[X] = [M_g]$. By @prop:cup-surfaces, $\langle \alpha_i \smile \beta_j, [X] \rangle = \delta_{ij} = - \langle \beta_j \smile \alpha_i, [X] \rangle$, and the products of two $\alpha$ or of two $\beta$ are $0$. So $\langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$ and $\langle - \beta_i \smile \beta_j, [X] \rangle = 0$. This says that $\alpha_j$ and $\beta_j$ have the values $\delta_{ij}$ and $0$ on $- \beta_i \frown [X]$, so this class is $a_i$ and $\xi_{a_i} = - \beta_i$. In the same way $\xi_{b_i} = \alpha_i$. Now $a_i \cdot b_j = \langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$, and the other products are $0$. If $\varphi_*[X] = - [M_g]$, all numbers change their sign, so $b_i \cdot a_j = \delta_{ij}$, and the exchange gives the table.
 :::
 
-::: definition def:ajac-canonical-basis (Canonical homology basis)
+::: definition def:ajac-canonical-basis (Canonical homology basis) {lean="none: the definition uses the intersection pairing and the genus of a surface, which Mathlib does not have"}
 A **canonical homology basis** of a compact Riemann surface $X$ of genus $g$ is a basis $a_1, b_1, \dots, a_g, b_g$ of $H_1(X, \mathbb{Z})$ with the intersection numbers @eq:ajac-canonical-table.
 :::
 
@@ -52,7 +52,7 @@ Curves for a canonical basis on a surface of genus $2$ in space. The curve $a_i$
 
 Intersection numbers count crossings. We need only the simplest case. Let $\psi \colon \{ 1/R < |w| < R \} \to N$ be an orientation preserving diffeomorphism of an annulus onto an open set $N \subset X$, and let $c$ be the closed path $\psi(e^{i \varphi})$ with $0 \leq \varphi \leq 2 \pi$. The part $|w| < 1$ of $N$ is on the left of $c$, and the part $|w| > 1$ is on the right.
 
-::: lemma lem:ajac-crossing (One crossing)
+::: lemma lem:ajac-crossing (One crossing) {lean="none: Mathlib has singular homology but no intersection pairing on the first homology of a surface"}
 Let $c'$ be a closed path on $X$. If $c'$ does not meet $c$, then $c' \cdot c = 0$. If $c'$ meets $c$ exactly once and goes there from the left side of $c$ to the right side, then $c' \cdot c = 1$.
 :::
 
@@ -72,7 +72,7 @@ Put $m_k = \frac{1}{2}(e_k + e_{k+1})$, $r_k = \frac{1}{2}(e_{k+1} - e_k)$ and $
 $$ c_k \colon \quad x = m_k + r_k \cos \varphi , \qquad y = i \, r_k \sin \varphi \; s_k(x) , \qquad 0 \leq \varphi \leq 2 \pi . $$ {#eq:ajac-circle}
 It lies on $X$, since $(x - e_k)(x - e_{k+1}) = r_k^2 (\cos^2 \varphi - 1)$. It goes over the segment from $e_{k+1}$ to $e_k$ on one sheet and returns on the other.
 
-::: proposition prop:ajac-hyperelliptic-basis (A canonical basis on $y^2 = h(x)$)
+::: proposition prop:ajac-hyperelliptic-basis (A canonical basis on $y^2 = h(x)$) {lean="none: the statement uses a canonical homology basis and the charts of y² = h(x), which Mathlib does not have"}
 The signs of the roots $s_1, \dots, s_{2g}$ can be chosen so that $c_k \cdot c_{k+1} = 1$ for $1 \leq k < 2g$. Then the classes $a_j = c_1 + c_3 + \dots + c_{2j - 1}$ and $b_j = c_{2j}$ with $1 \leq j \leq g$ form a canonical homology basis of $X$.
 :::
 

@@ -148,7 +148,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [A19](A-algebra.md#a19-quiver-representations) | Quiver Representations | A9, A10 | 400 |
 | [A20](A-algebra.md#a20-kac-moody-algebras) | Kac-Moody Algebras | A9 | 400 |
 | [A21](A-algebra.md#a21-representations-of-p-adic-groups) | Representations of p-adic Groups | A11, T5 | 450 |
-| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 450 |
+| [N11](N-analysis.md#n11-elliptic-equations) | Elliptic Equations | N9 | 500 |
 | [N12](N-analysis.md#n12-spectral-theory) | Spectral Theory | N8 | 400 |
 | [N13](N-analysis.md#n13-harmonic-analysis) | Harmonic Analysis | N8 | 450 |
 | [N14](N-analysis.md#n14-operator-algebras) | Operator Algebras | N12 | 450 |
@@ -169,7 +169,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 400 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
 | [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G5, G8 | 400 |
-| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, A9 | 450 |
+| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 500 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
 | [G15](G-geometry.md#g15-complex-geometry) | Complex Geometry | G6, G11, N11 | 450 |

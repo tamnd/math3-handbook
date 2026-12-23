@@ -1,0 +1,78 @@
+---
+title: The paraproduct
+---
+
+A function $b \in \mathrm{BMO}$ need not be bounded, so $f \mapsto b f$ need not map $L^2$ to $L^2$. We cut $b$ and $f$ into the Littlewood-Paley pieces of Chapter 5. Only the part where $b$ has lower frequencies than $f$ is responsible. All the rest has a bound with $\lVert b \rVert_{\mathrm{BMO}}$.
+
+For $b \in \mathrm{BMO}(\mathbb{R}^n)$ we define $\Delta_j b = b * \psi_{2^{-j}}$ as in @eq:hlp-pieces. The integral converges by @eq:hbm-growth. As $\int \psi \, dx = 0$, the pieces of a constant are $0$, so $\Delta_j b$ depends only on the class of $b$. Let $Q$ be the cube with the center $x$ and the side $2^{-j}$. We have $|\psi_{2^{-j}}(w)| \le C 2^{jn}$ and $|\psi_{2^{-j}}(w)| \le C 2^{-j} |w|^{-n-1}$. The first bound on $Q$, and the second with @lem:hbm-tail outside $Q$, give
+$$ |\Delta_j b(x)| = \Big| \int \psi_{2^{-j}}(x - y) \, (b(y) - b_Q) \, dy \Big| \le C \, \lVert b \rVert_{\mathrm{BMO}} . $$ {#eq:hbm-piece-bound}
+So each piece is bounded. The next lemma is @thm:hbm-bmo-carleson for the scales $t = 2^{-j}$.
+
+::: lemma lem:hbm-discrete-carleson (Pieces and Carleson measures) {lean="none: new; Mathlib has neither BMO nor Littlewood-Paley pieces"}
+For $b \in \mathrm{BMO}(\mathbb{R}^n)$ let $\mu_b$ be the measure on the half-space that has the density $|\Delta_j b(x)|^2$ on each plane $t = 2^{-j}$ and lives on these planes. So $\int F \, d\mu_b = \sum_{j \in \mathbb{Z}} \int F(x, 2^{-j}) \, |\Delta_j b(x)|^2 \, dx$ for $F \ge 0$. Then $\mu_b$ is a Carleson measure with the constant $C \lVert b \rVert_{\mathrm{BMO}}^2$, where $C$ depends only on $n$.
+:::
+
+::: proof
+Let $B = B_r(x_0)$, and let $Q$, $f_1$ and $f_2$ be as in the proof of @thm:hbm-bmo-carleson. Then $\Delta_j b = \Delta_j f_1 + \Delta_j f_2$. By @eq:hlp-l2 and @cor:hbm-lp-norms the part of $f_1$ is at most $\lVert f_1 \rVert_2^2 \le C |B| \, \lVert b \rVert_{\mathrm{BMO}}^2$. For $x \in B$ and $z \notin Q$ we have $|x - z| \ge \frac12 |z - x_0|$. So the second bound of $\psi_{2^{-j}}$ and @lem:hbm-tail give $|\Delta_j f_2(x)| \le C 2^{-j} r^{-1} \lVert b \rVert_{\mathrm{BMO}}$. The tent over $B$ contains only points with $2^{-j} \le r$, and
+$$ \sum_{2^{-j} \le r} \int_B |\Delta_j f_2|^2 \, dx \le C^2 |B| \, \lVert b \rVert_{\mathrm{BMO}}^2 \sum_{2^{-j} \le r} \frac{2^{-2j}}{r^2} \le \frac{4 C^2}{3} \, |B| \, \lVert b \rVert_{\mathrm{BMO}}^2 . $$
+:::
+
+::: definition def:hbm-paraproduct (Paraproduct) {lean="none: Mathlib has no paraproducts"}
+Let $b \in \mathrm{BMO}(\mathbb{R}^n)$. The **paraproduct** with $b$ is the operator
+$$ \Pi_b f = \sum_{j \in \mathbb{Z}} \Delta_j b \cdot \Delta_{<j-2} f \qquad (f \in L^2(\mathbb{R}^n)) . $$ {#eq:hbm-paraproduct}
+:::
+
+::: theorem thm:hbm-paraproduct (Bound of the paraproduct) {lean="none: new; Mathlib has no paraproducts"}
+Let $b \in \mathrm{BMO}(\mathbb{R}^n)$ and $f \in L^2(\mathbb{R}^n)$. The sum in @eq:hbm-paraproduct converges in $L^2$, in every order. There is $C$ that depends only on $n$ with
+$$ \lVert \Pi_b f \rVert_2 \le C \, \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_2 . $$ {#eq:hbm-paraproduct-bound}
+:::
+
+The idea has two halves. Each term has its frequencies in one annulus, so the terms are almost orthogonal. The sum of the squares of their norms is an integral against the Carleson measure $\mu_b$.
+
+::: proof
+Let $h_j = \Delta_j b \cdot \Delta_{<j-2} f$. By @eq:hbm-piece-bound $h_j \in L^2$.
+
+*Frequencies.* We show that $\hat h_j(\xi) = 0$ for almost every $\xi$ outside the annulus $G_j = \{ 2^{j-2} \le |\xi| \le 2^{j+2} \}$. Let first $b \in L^2$ and let $f$ be a Schwartz function. The transform of $\Delta_j b$ lives in $2^{j-1} \le |\xi| \le 2^{j+1}$ and that of $\Delta_{<j-2} f$ in $|\xi| \le 2^{j-2}$. By @prop:plch-product $\hat h_j$ is the convolution of the two. So it lives in $2^{j-1} - 2^{j-2} \le |\xi| \le 2^{j+1} + 2^{j-2}$, which is inside $G_j$.
+
+Now let $b \in \mathrm{BMO}$, and let $b_R = b \, 1_{B_R(0)}$. This is in $L^2$ by @cor:hbm-lp-norms. By dominated convergence $\Delta_j b_R \to \Delta_j b$ at each point for $R \to \infty$. Also $|\Delta_j b_R(x)| \le \int |\psi_{2^{-j}}(x - y)| \, |b(y)| \, dy \le C_{j, b} \, (1 + |x|)^{n+1}$, because $(1 + |x - y|)^{-n-1} \le (1 + |x|)^{n+1} (1 + |y|)^{-n-1}$. The function $\Delta_{<j-2} f$ is a Schwartz function. So the products converge in $L^2$, and the claim holds for the limit. For $f \in L^2$ take Schwartz functions $f_i \to f$ in $L^2$ (@prop:ftr-schwartz-dense). As $\Delta_j b$ is bounded, the products converge in $L^2$ again.
+
+*Almost orthogonal terms.* A point $\xi \ne 0$ lies in at most $5$ of the annuli $G_j$. For a finite set $J$ of indices Plancherel's theorem and the Cauchy-Schwarz inequality give
+$$ \Big\lVert \sum_{j \in J} h_j \Big\rVert_2^2 = \int \Big| \sum_{j \in J} \hat h_j \Big|^2 d\xi \le 5 \sum_{j \in J} \lVert h_j \rVert_2^2 . $$ {#eq:hbm-almost-orthogonal}
+
+*The Carleson measure.* Let $F(y, t) = \Delta_{<j-2} f(y)$ for $t = 2^{-j}$, and $F = 0$ for the other $t$. Then $\sum_j \lVert h_j \rVert_2^2 = \int |F|^2 \, d\mu_b$. We have $\Delta_{<j-2} f = f * \Phi_{8t}$ with $t = 2^{-j}$, and $|\Phi| \le c P_1$. For $|y - x| < t$ we have $|y - x| < 8t$, so $|F(y, t)| \le 2^{n+1} c \, Mf(x)$ by @eq:hmx-cone-maximal. Hence $NF \le C Mf$. With @thm:hbm-carleson and @lem:hbm-discrete-carleson
+$$ \sum_j \lVert h_j \rVert_2^2 \le C \, \lVert b \rVert_{\mathrm{BMO}}^2 \int (Mf)^2 \, dx \le C' \, \lVert b \rVert_{\mathrm{BMO}}^2 \lVert f \rVert_2^2 . $$
+The series on the left converges. So by @eq:hbm-almost-orthogonal the partial sums of $\sum_j h_j$ are a Cauchy sequence in every order, and the limit satisfies @eq:hbm-paraproduct-bound.
+:::
+
+## A product in three parts
+
+We multiply the two decompositions $b = \sum_j \Delta_j b$ and $f = \sum_k \Delta_k f$. The pairs $(j, k)$ with $k \le j - 3$ give $\Pi_b f$, those with $j \le k - 3$ give $\Pi_f b$, and the others are near the diagonal (@fig:hbm-paraproduct).
+
+::: figure fig:hbm-paraproduct {fig=n13-hbm-paraproduct width=0.95}
+Left: the pairs $(j, k)$ of the three parts. Light: $\Pi_b f$. Dark: $\Pi_f b$. Between them: the diagonal part $R(b, f)$. Right: the frequencies that two terms can have for $n = 2$ and $j = 0$. The annulus belongs to $\Delta_0 b \cdot \Delta_{<-2} f$ and stays away from $0$. The disc belongs to $\Delta_0 b \cdot \Delta_0 f$.
+:::
+
+::: proposition prop:hbm-product (Three parts of a product) {lean="none: new; Mathlib has no paraproducts"}
+Let $R(b, f) = \sum_{|j - k| \le 2} \Delta_j b \cdot \Delta_k f$.
+
+1. For $b \in \mathrm{BMO}(\mathbb{R}^n)$ and $f \in L^2(\mathbb{R}^n)$ the sum for $R(b, f)$ converges in $L^2$, and $\lVert R(b, f) \rVert_2 \le C \lVert b \rVert_{\mathrm{BMO}} \lVert f \rVert_2$ with $C$ that depends only on $n$.
+2. If $b$ and $f$ are Schwartz functions, then $b f = \Pi_b f + \Pi_f b + R(b, f)$.
+:::
+
+::: proof
+*Part 1.* Fix $i$ with $|i| \le 2$, and let $J$ be a finite set of indices. The frequencies of $\Delta_j b \cdot \Delta_{j+i} f$ lie in $|\xi| \le 2^{j+1} + 2^{j+3} \le 2^{j+4}$, by the argument of the last proof. There the symbol of $\Delta_{<j+5}$ is $1$. So for $g \in L^2$ the integral of $\Delta_j b \cdot \Delta_{j+i} f \cdot g$ does not change if we replace $g$ by $\Delta_{<j+5} g$, and
+$$ \Big| \int \sum_{j \in J} \Delta_j b \cdot \Delta_{j+i} f \cdot g \, dx \Big| \le \Big( \sum_{j \in J} \lVert \Delta_{j+i} f \rVert_2^2 \Big)^{1/2} \Big( \sum_j \lVert \Delta_j b \cdot \Delta_{<j+5} g \rVert_2^2 \Big)^{1/2} . $$
+As before the last factor is at most $C \lVert b \rVert_{\mathrm{BMO}} \lVert g \rVert_2$. Only the constant in @eq:hmx-cone-maximal changes, because now $|y - x| < 2^{-j} = 16 \cdot 2^{-4-j}$. So the norm of the sum over $J$ is at most $C \lVert b \rVert_{\mathrm{BMO}} (\sum_{j \in J} \lVert \Delta_{j+i} f \rVert_2^2)^{1/2}$. By @eq:hlp-l2 this gives the convergence and the bound.
+
+*Part 2.* As $\int \psi \, dx = 0$, we have $|\Delta_j b(x)| = \big| \int \psi_{2^{-j}}(y) (b(x - y) - b(x)) \, dy \big| \le C 2^{-j} \sup |\nabla b|$. Also $|\Delta_j b| \le \lVert \psi_{2^{-j}} \rVert_\infty \lVert b \rVert_1 = C 2^{jn}$. So $\sum_j \sup |\Delta_j b| < \infty$. In the same way $\lVert \Delta_k f \rVert_2$ is at most $C 2^{-k} \lVert \nabla f \rVert_2$ and at most $\lVert \psi_{2^{-k}} \rVert_2 \lVert f \rVert_1 = C 2^{kn/2}$, so $\sum_k \lVert \Delta_k f \rVert_2 < \infty$. By @prop:hlp-decomposition the sums of the pieces are $b$ and $f$. So the double sum of all $\Delta_j b \cdot \Delta_k f$ converges absolutely in $L^2$ to $bf$, and we may collect the pairs $(j, k)$ in the three groups.
+:::
+
+So only the part $\Pi_f b$ needs that $b$ is bounded. For $f \in L^2$ and bounded $b$ we define it by the same sum $\sum_k \Delta_k f \cdot \Delta_{<k-2} b$. The argument with $b \, 1_{B_R(0)}$ shows again that the terms have their frequencies in the annuli $G_k$. As $|\Delta_{<k-2} b| \le C \lVert b \rVert_\infty$, @eq:hbm-almost-orthogonal and @eq:hlp-l2 give the convergence in $L^2$ and the bound $\lVert \Pi_f b \rVert_2 \le C \lVert b \rVert_\infty \lVert f \rVert_2$.
+
+For $f = 1$ we have $\Delta_{<j-2} f = 1$. So formally $\Pi_b 1 = \sum_j \Delta_j b$, which is $b$ up to a constant. For this reason one subtracts paraproducts with $T1$ and $T'1$ from $T$ in the proof of the T1 theorem of @rem:hcz-t1.
+
+::: check chk:hbm-paraproduct
+1. Which hypothesis on $\psi$ makes $\Delta_j b$ independent of the constant in $b$?
+2. The terms of $R(b, f)$ are not almost orthogonal in the sense of @eq:hbm-almost-orthogonal. Why?
+3. Let $n = 1$, $f \in L^2$ and $b = \operatorname{sgn}$. Is $\Pi_b f \in L^2$? Is $\Pi_f b \in L^2$?
+:::

@@ -10,7 +10,7 @@ There are no boundary terms, because $\varphi$ is $0$ near $\partial U$. (Extend
 
 The right side needs no derivatives of $u$. It makes sense for each [[locally-integrable-function]] $u$. Could a function with jumps or kinks satisfy the identity? For other equations this happens. For the wave equation $u_{tt} = u_{xx}$ the function $F(x - t)$ satisfies the matching identity for each locally integrable $F$. For the Laplace equation there are no such solutions.
 
-::: theorem thm:plp-weyl (Weyl's lemma for the Laplacian)
+::: theorem thm:plp-weyl (Weyl's lemma for the Laplacian) {lean="none: Mathlib has no Weyl lemma for weakly harmonic functions or distributions"}
 Let $u$ be locally integrable on the open set $U \subseteq \mathbb{R}^n$, and let
 $$ \int_U u \, \Delta \varphi \, dx = 0 \qquad \text{for all } \varphi \in C_c^\infty(U) . $$ {#eq:plp-weyl}
 Then there is exactly one harmonic function $v$ on $U$ with $u = v$ almost everywhere.

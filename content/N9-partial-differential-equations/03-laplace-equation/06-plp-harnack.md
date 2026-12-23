@@ -6,7 +6,7 @@ title: Harnack's inequality
 
 A harmonic function with values $u \ge 0$ cannot be large at one point and small at a point nearby. The reason is that a ball around the second point contains a ball around the first one.
 
-::: lemma lem:plp-harnack-step (One step)
+::: lemma lem:plp-harnack-step (One step) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Let $u \ge 0$ be harmonic on $U$. Let $|x - y| \le r$ and $\bar B(x, 2r) \subseteq U$. Then $u(y) \le 2^n u(x)$.
 :::
 
@@ -17,7 +17,7 @@ $$ u(y) = \frac{1}{\omega_n r^n} \int_{B(y, r)} u \, d\xi \le \frac{1}{\omega_n 
 
 ## Compact sets
 
-::: theorem thm:plp-harnack (Harnack's inequality)
+::: theorem thm:plp-harnack (Harnack's inequality) {lean="none: Mathlib has no Harnack inequality"}
 Let $U$ be open and connected, and let $K \subset U$ be compact and not empty. There is a constant $C$, which depends only on $n$, $U$ and $K$, with
 $$ \max_K u \le C \min_K u $$ {#eq:plp-harnack}
 for each harmonic function $u$ on $U$ with $u \ge 0$.
@@ -59,7 +59,7 @@ In the plane the bounds are $\frac{R - \rho}{R + \rho}$ and $\frac{R + \rho}{R -
 
 ## Monotone sequences
 
-::: corollary cor:plp-harnack-principle (Harnack's principle)
+::: corollary cor:plp-harnack-principle (Harnack's principle) {lean="none: Mathlib has no Harnack inequality and no Harnack principle"}
 Let $U$ be open and connected, and let $u_1 \le u_2 \le \dots$ be harmonic functions on $U$. If the numbers $u_k(x_0)$ are bounded for one point $x_0 \in U$, then $u_k$ converges uniformly on each compact subset of $U$ to a harmonic function. Otherwise $u_k \to \infty$ uniformly on each compact subset of $U$.
 :::
 

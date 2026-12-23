@@ -3,7 +3,7 @@ title: Phương trình eliptic
 slug: elliptic-equations
 level: graduate
 year: 5
-budget: 450
+budget: 500
 prerequisites: [N9]
 lean_lib: N11
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-quasilinear-equations
   - 12-elliptic-systems
 source: content/N11-elliptic-equations/volume.yaml
-source_hash: "7a62eeca"
+source_hash: "2619d433"
 translator: agent
 reviewed_by: ""

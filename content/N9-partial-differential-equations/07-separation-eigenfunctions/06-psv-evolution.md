@@ -6,7 +6,7 @@ Let $U$ be bounded, open and not empty, with the $\lambda_k$ and $\varphi_k$ of 
 $$ u(x, t) = \sum_{k=1}^\infty c_k \, e^{-\lambda_k t} \varphi_k(x) , \qquad c_k = \langle g, \varphi_k \rangle . $$ {#eq:psv-heat-series}
 We need a bound for the derivatives of the $\varphi_k$ inside $U$. The step into $U \times \mathbb{R}$ gives it.
 
-::: lemma lem:psv-interior (Interior bound)
+::: lemma lem:psv-interior (Interior bound) {lean="none: Mathlib has no interior elliptic regularity for weak eigenfunctions"}
 Let $K \subset U$ be compact, $0 < \varepsilon < \mathrm{dist}(K, \partial U)$, and let $\partial^\alpha$ be a derivative in $x$. There is a constant $C$ such that for every finite sum $f = \sum b_k \varphi_k$
 $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\lambda_k}} \Big)^{1/2} . $$
 :::
@@ -15,7 +15,7 @@ $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\la
 The function $h(x, s) = \sum b_k e^{\sqrt{\lambda_k} s} \varphi_k(x)$ is harmonic in $U \times \mathbb{R}$, and $h(x, 0) = f(x)$. Let $\rho_\varepsilon$ be a radial mollifier on $\mathbb{R}^{n+1}$ that is $0$ outside the ball of radius $\varepsilon$. For $x$ near $K$ we have $f(x) = \int h(y, s) \rho_\varepsilon(x - y, -s) \, dy \, ds$ by @eq:plp-mollified. The derivative $\partial^\alpha$ falls on $\rho_\varepsilon$. By the Cauchy-Schwarz inequality, $|\partial^\alpha f(x)|^2$ is at most a constant times $\int_{-\varepsilon}^{\varepsilon} \int_U h^2 \, dy \, ds$. The inner integral is $\sum b_k^2 e^{2\sqrt{\lambda_k} s} \le \sum b_k^2 e^{2\varepsilon\sqrt{\lambda_k}}$.
 :::
 
-::: proposition prop:psv-heat-general (Heat on a bounded open set)
+::: proposition prop:psv-heat-general (Heat on a bounded open set) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 Let $g \in L^2(U)$.
 
 1. The series @eq:psv-heat-series and all its derived series converge uniformly on compact subsets of $U \times (0, \infty)$. So $u$ is of class $C^\infty$ there, and $u_t = \Delta u$.

@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo Jacobi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/06-ajac-inversion.md
-source_hash: "76320cf5"
+source_hash: "d62b1b21"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $D = m_1 p_1 + \dots + m_r p_r$ với các điểm $p_i$ khác nhau và $m_i
 $$ P_i(T) = \prod_{k=1}^{m_i} \big( T - z_i(x_k) \big) = T^{m_i} - s_{i1} T^{m_i - 1} + \dots + (-1)^{m_i} s_{i m_i} . $$ {#eq:ajac-symmetric-chart}
 Các số $s_{i1}, \dots, s_{i m_i}$ là các hàm đối xứng sơ cấp của các tọa độ. Gộp tất cả các $i$ lại, ta có $d$ số.
 
-::: proposition prop:ajac-symmetric-power (Lũy thừa đối xứng là một đa tạp)
+::: proposition prop:ajac-symmetric-power (Lũy thừa đối xứng là một đa tạp) {lean="none: Mathlib không có cấu trúc đa tạp trên thương của một đa tạp theo một nhóm hữu hạn có điểm bất động"}
 1. Không gian $\operatorname{Sym}^d X$ là một không gian Hausdorff compact, liên thông. Các ánh xạ $E \mapsto (s_{ik})$ trên các tập $\mathcal{U}$ là các bản đồ biến nó thành một đa tạp phức số chiều $d$. Ánh xạ thương $X^d \to \operatorname{Sym}^d X$ là chỉnh hình.
 2. Ánh xạ $A_d \colon \operatorname{Sym}^d X \to \operatorname{Jac} X$, $A_d(p_1 + \dots + p_d) = A(p_1) + \dots + A(p_d)$, là chỉnh hình.
 :::
@@ -47,7 +47,7 @@ Bình phương đối xứng. (a) Tích của một đường cong với chính 
 
 ## Định lý
 
-::: theorem thm:ajac-inversion (Định lý nghịch đảo Jacobi)
+::: theorem thm:ajac-inversion (Định lý nghịch đảo Jacobi) {lean="none: chứng minh dùng lũy thừa đối xứng như một đa tạp và định lý Abel, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g \geq 1$. Ánh xạ $A_g \colon \operatorname{Sym}^g X \to \operatorname{Jac} X$ là toàn ánh. Vậy với mỗi $x \in \operatorname{Jac} X$ có các điểm $p_1, \dots, p_g \in X$ với
 $$ A(p_1) + \dots + A(p_g) = x . $$ {#eq:ajac-inversion}
 :::
@@ -62,7 +62,7 @@ $$ A(p_1) + \dots + A(p_g) = x . $$ {#eq:ajac-inversion}
 *Bước 3. Mọi điểm.* Cho $x \in \operatorname{Jac} X$ là lớp của $v \in \mathbb{C}^g$. Với một số nguyên $N$ đủ lớn, điểm $A_g(D_0) + (v/N \bmod \Lambda)$ nằm trong $W$. Vậy nó bằng $A_g(D_1)$ với một ước hữu hiệu $D_1$ bậc $g$. Ước $E = N (D_1 - D_0) + g \, p_0$ có bậc $g$, và $A(E) = N \cdot (v/N \bmod \Lambda) = x$, vì $A(p_0) = 0$. Theo @thm:rroc-riemann-roch, $l(E) \geq g + 1 - g = 1$. Một $f \in L(E)$ khác không cho ước hữu hiệu $D = E + \operatorname{div} f$ bậc $g$. Theo @thm:ajac-abel, $A(\operatorname{div} f) = 0$, nên $A_g(D) = A(E) = x$.
 :::
 
-::: proposition prop:ajac-classes (Các lớp ước và đa tạp Jacobi)
+::: proposition prop:ajac-classes (Các lớp ước và đa tạp Jacobi) {lean="none: chứng minh dùng định lý Abel và định lý nghịch đảo Jacobi, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact. Ánh xạ $A$ cảm sinh một đẳng cấu nhóm $\operatorname{Cl}^0(X) \cong \operatorname{Jac} X$. Với $g \geq 1$ và một ước hữu hiệu $D$ bậc $g$, thớ của $A_g$ đi qua $D$ là hệ tuyến tính $|D|$. Nó có nhiều hơn một điểm khi và chỉ khi có một $\omega \in \Omega(X)$ khác không triệt tiêu trên $D$, tức là $\operatorname{div} \omega \geq D$.
 :::
 
@@ -74,7 +74,7 @@ Theo @thm:ajac-abel, $A$ được định nghĩa tốt và đơn ánh trên $\op
 
 ## Giống 1
 
-::: theorem thm:ajac-genus-one (Các mặt giống 1 là xuyến)
+::: theorem thm:ajac-genus-one (Các mặt giống 1 là xuyến) {lean="none: chứng minh dùng định lý Abel và định lý nghịch đảo Jacobi, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $1$ với một $\omega \in \Omega(X)$ khác không và lưới chu kỳ $\Lambda$ của nó. Ánh xạ Abel-Jacobi $A \colon X \to \mathbb{C}/\Lambda$ là song chỉnh hình.
 :::
 

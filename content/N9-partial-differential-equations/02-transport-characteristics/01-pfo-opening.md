@@ -31,7 +31,7 @@ $$ u_t + b \cdot \nabla u + cu = f(x, t) . $$ {#eq:pfo-source}
 Along the line $x = \xi + bt$ the function $z(t) = u(\xi + bt, t)$ satisfies the linear equation $z' = -cz + f(\xi + bt, t)$. Its solution is
 $$ z(t) = e^{-ct} g(\xi) + \int_0^t e^{-c(t - s)} f(\xi + bs, s) \, ds . $$
 
-::: proposition prop:pfo-source (Source and damping)
+::: proposition prop:pfo-source (Source and damping) {lean="none: Mathlib has no uniqueness for the transport equation with a source along the lines x + bt, and no differentiation of the parameter integral with the moving argument"}
 Let $b \in \mathbb{R}^n$, $c \in \mathbb{R}$ and $g \in C^1(\mathbb{R}^n)$. Let $f$ be continuous on $\mathbb{R}^n \times [0, \infty)$, with derivatives $\partial f/\partial x_i$ that are continuous there. Then @eq:pfo-source has exactly one solution of class $C^1$ on $\mathbb{R}^n \times [0, \infty)$ with $u(x, 0) = g(x)$:
 $$ u(x, t) = e^{-ct} g(x - bt) + \int_0^t e^{-c(t - s)} f\big( x - b(t - s), s \big) \, ds . $$ {#eq:pfo-source-solution}
 :::

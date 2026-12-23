@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng xạ ảnh trơn
 source: content/G6-riemann-surfaces/01-riemann-surfaces/07-rsurf-projective-curves.md
-source_hash: "be4147de"
+source_hash: "b4c02682"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $F(x, y, z)$ là một đa thức thuần nhất bậc $d \ge 1$, và cho $C
 
 Theo @eq:rsurf-euler, một không điểm chung của ba đạo hàm riêng là một không điểm của $F$. Vậy điều kiện nói rằng $C$ không có điểm kỳ dị.
 
-::: theorem thm:rsurf-projective-curve (Các thành phần của đường cong xạ ảnh trơn là mặt Riemann compact)
+::: theorem thm:rsurf-projective-curve (Các thành phần của đường cong xạ ảnh trơn là mặt Riemann compact) {lean="none: Mathlib không có cấu trúc đa tạp phức trên không gian xạ ảnh hay trên một đường cong trơn trong đó"}
 Cho $C$ là một đường cong phẳng xạ ảnh trơn cho bởi $F$ bậc $d$.
 
 1. Trong các tọa độ afin $(x, y)$ của $U_z$, tập $C \cap U_z$ là tập không điểm của $f(x, y) = F(x, y, 1)$. Đó là một đường cong phẳng afin trơn, hoặc là tập rỗng nếu $f$ là hằng. Điều tương tự đúng với $U_x$ và $U_y$.

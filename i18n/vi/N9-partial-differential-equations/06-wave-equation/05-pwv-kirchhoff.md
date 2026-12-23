@@ -1,7 +1,7 @@
 ---
 title: "Công thức Kirchhoff"
 source: content/N9-partial-differential-equations/06-wave-equation/05-pwv-kirchhoff.md
-source_hash: "4db309aa"
+source_hash: "cdd42300"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $n = 3$ và $c = 1$. Theo @cor:pwv-string, hàm $v = rM_u$ chuyển động như một dây với dữ kiện $rM_g$ và $rM_h$. Công thức d'Alembert cho $v$, và $v_r(0, t)$ chính là $u(x, t)$. Điều này cho ta biết $u$ phải là gì. Định lý nói rằng kết quả là một nghiệm. N8 phát biểu công thức này (@eq:fpde-kirchhoff) và chỉ chứng minh nó cho các hàm Schwartz, trong một bài tập.
 
-::: theorem thm:pwv-kirchhoff (Công thức Kirchhoff)
+::: theorem thm:pwv-kirchhoff (Công thức Kirchhoff) {lean="none: Mathlib has no spherical means and no surface integrals on spheres in R^3 with derivatives in the radius"}
 Cho $g \in C^3(\mathbb{R}^3)$ và $h \in C^2(\mathbb{R}^3)$. Với $x \in \mathbb{R}^3$ và $t \ge 0$, đặt
 $$ u(x, t) = \frac{\partial}{\partial t} \big( t \, M_g(x, t) \big) + t \, M_h(x, t) . $$ {#eq:pwv-kirchhoff}
 

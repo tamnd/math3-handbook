@@ -3,7 +3,7 @@ title: Elliptic Equations
 slug: elliptic-equations
 level: graduate
 year: 5
-budget: 450
+budget: 500
 prerequisites: [N9]
 lean_lib: N11
 chapters:

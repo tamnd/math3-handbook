@@ -4,7 +4,7 @@ title: Weyl's law
 
 How many eigenvalues of $U$ are at most $\lambda$? For a string of length $L$ there are about $\frac{L\sqrt\lambda}{\pi}$ (@eq:strm-weyl). In higher dimensions no formula for the $\lambda_k$ exists in general, but the count has a simple limit. It sees the volume of $U$ and nothing else. We begin with a cube, where the count is a count of lattice points.
 
-::: lemma lem:psv-cube (Counting on a cube)
+::: lemma lem:psv-cube (Counting on a cube) {lean="none: Mathlib has no comparison of the number of lattice points in a ball with its volume"}
 Let $a, \lambda > 0$ and $R = \frac{a\sqrt\lambda}{\pi}$. Let $N_0$ be the number of the $m \in \mathbb{Z}^n$ with all $m_i \ge 1$ and $|m| \le R$, and $N_1$ the number with all $m_i \ge 0$ and $|m| \le R$. Then $N_0$ is the function $N(\lambda)$ of an open cube of side $a$, and
 $$ \frac{\omega_n}{2^n} \max(R - \sqrt n, 0)^n \le N_0 \le \frac{\omega_n}{2^n} R^n \le N_1 \le \frac{\omega_n}{2^n} (R + \sqrt n)^n . $$ {#eq:psv-cube}
 :::
@@ -15,7 +15,7 @@ The eigenvalues of the cube are $\frac{\pi^2}{a^2} |m|^2$ with $m_i \ge 1$ (@eq:
 For $N_0$ attach to $m$ the unit cube with $m$ as its corner farthest from $0$. These cubes do not overlap, and they lie in $O$ and in the ball of radius $R$. They cover each $y \in O$ with $|y| \le R - \sqrt n$ and all $y_i > 0$, since rounding up moves $y$ by at most $\sqrt n$. For $N_1$ attach to $m$ the unit cube with $m$ as its corner nearest to $0$. These cubes cover the part of the ball of radius $R$ in $O$, by rounding down. They lie in $O$ and in the ball of radius $R + \sqrt n$.
 :::
 
-::: theorem thm:psv-weyl (Weyl's law)
+::: theorem thm:psv-weyl (Weyl's law) {lean="none: Mathlib has no Weyl law for the Dirichlet eigenvalues"}
 Let $U \subset \mathbb{R}^n$ be bounded, open and not empty, and let $\partial U$ be a null set. Then
 $$ \lim_{\lambda \to \infty} \frac{N(\lambda)}{\lambda^{n/2}} = \frac{\omega_n |U|}{(2\pi)^n} . $$ {#eq:psv-weyl}
 :::

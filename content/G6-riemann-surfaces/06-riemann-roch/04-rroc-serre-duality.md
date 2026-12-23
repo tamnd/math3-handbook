@@ -33,7 +33,7 @@ The numbers $\operatorname{Res}_\infty(v^{-n} \omega)$ on $y^2 = x^5 - 1$ for $D
 
 ## Serre duality
 
-::: theorem thm:rroc-serre-duality (Serre duality)
+::: theorem thm:rroc-serre-duality (Serre duality) {lean="none: the proof needs the residue theorem on a compact surface for the residue pairing, which Mathlib does not have"}
 Let $D$ be a divisor on a compact Riemann surface $X$. The residue pairing gives an isomorphism from $\Omega(D)$ to the dual space of $H^1(D)$. In particular
 $$ h^1(D) = l(K - D) . $$ {#eq:rroc-serre-dimension}
 :::
@@ -42,7 +42,7 @@ This is **Serre duality** for divisors on a compact Riemann surface. For the pro
 $$ (f \varphi)(r) = \varphi(f r) , \qquad r \in \mathcal{R} . $$
 If $f \in L(A)$ and $r \in \mathcal{R}(D - A)$, then $f r \in \mathcal{R}(D)$, since $-A(p) - (D(p) - A(p)) = -D(p)$. So $f \varphi$ is $0$ on $\mathcal{R}(D - A)$ and on $\mathcal{M}(X)$: it is a functional on $H^1(D - A)$. For the functional $\varphi_\omega(r) = \langle r, \omega \rangle$ of a differential, $f \varphi_\omega = \varphi_{f \omega}$.
 
-::: lemma lem:rroc-functionals (Two functionals differ by a function)
+::: lemma lem:rroc-functionals (Two functionals differ by a function) {lean="none: the proof uses the first form of the Riemann-Roch theorem, which Mathlib does not have"}
 Let $\varphi_1$ and $\varphi_2$ be nonzero functionals on $H^1(D)$. There are nonzero $f_1, f_2 \in \mathcal{M}(X)$ with $f_1 \varphi_1 = f_2 \varphi_2$.
 :::
 
@@ -71,7 +71,7 @@ Step 1 is the easy half. It gives $l(K - D) \leq h^1(D)$. The other half says th
 
 ## The theorem
 
-::: theorem thm:rroc-riemann-roch (Riemann-Roch theorem)
+::: theorem thm:rroc-riemann-roch (Riemann-Roch theorem) {lean="none: Mathlib has no Riemann-Roch theorem for compact Riemann surfaces"}
 Let $D$ be a divisor and $K$ a canonical divisor on a compact Riemann surface $X$ of genus $g$. Then
 $$ l(D) - l(K - D) = \deg D + 1 - g . $$ {#eq:rroc-riemann-roch}
 :::

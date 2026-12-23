@@ -1,7 +1,7 @@
 ---
 title: "Các dạng kiểu (1, 0) và (0, 1)"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/02-sdf-forms.md
-source_hash: "4103d517"
+source_hash: "1b2299e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $w$ là một bản đồ khác. Trên phần giao, $w$ là một hàm chỉ
 $$ dw = w' \, dz , \qquad d\bar{w} = \overline{w'} \, d\bar{z} , \qquad dw \wedge d\bar{w} = |w'|^2 \, dz \wedge d\bar{z} . $$ {#eq:sdf-chart-change}
 Vậy một bội của $dz$ là một bội của $dw$, và một bội của $d\bar{z}$ là một bội của $d\bar{w}$.
 
-::: definition def:sdf-type (Kiểu của một 1-dạng)
+::: definition def:sdf-type (Kiểu của một 1-dạng) {lean="none: Mathlib không có dạng vi phân trên đa tạp, nên không có các dạng kiểu (1, 0) và (0, 1)"}
 Một $1$-dạng $\omega$ trên $X$ là một **dạng kiểu (1, 0)** nếu trong mỗi bản đồ nó bằng $f \, dz$ với một hàm trơn $f$. Nó là một **dạng kiểu (0, 1)** nếu trong mỗi bản đồ nó bằng $f \, d\bar{z}$. Ta cũng nói $\omega$ có kiểu $(1, 0)$ hay $(0, 1)$. Theo @eq:sdf-chart-change, chỉ cần kiểm tra các bản đồ của một tập bản đồ.
 :::
 
@@ -38,7 +38,7 @@ Có thể đọc ra kiểu mà không cần bản đồ. Trong một bản đồ
 Cho $f$ là một hàm trơn trên $X$. Trong một bản đồ, hai phần của $df$ được cho bởi các [[wirtinger-derivatives|đạo hàm Wirtinger]] (@def:hol-wirtinger): với $P = f_x$ và $Q = f_y$, đẳng thức @eq:sdf-type-split trở thành
 $$ df = \frac{\partial f}{\partial z} \, dz + \frac{\partial f}{\partial \bar{z}} \, d\bar{z} . $$ {#eq:sdf-df-split}
 
-::: definition def:sdf-dolbeault (Các toán tử $\partial$ và $\bar{\partial}$)
+::: definition def:sdf-dolbeault (Các toán tử $\partial$ và $\bar{\partial}$) {lean="none: Mathlib không có dạng vi phân trên đa tạp và không có đạo hàm ngoài của các dạng đó"}
 Với một hàm $f$ trên $X$, $\partial f$ là phần kiểu $(1, 0)$ của $df$, và $\bar{\partial} f$ là phần kiểu $(0, 1)$. Với một $1$-dạng $\omega$, đặt
 $$ \partial \omega = d(\omega^{0,1}) , \qquad \bar{\partial} \omega = d(\omega^{1,0}) . $$ {#eq:sdf-dolbeault}
 Toán tử $\bar{\partial}$ là **toán tử Dolbeault** của $X$.
@@ -48,7 +48,7 @@ Vậy $d = \partial + \bar{\partial}$ trên các hàm và trên các $1$-dạng.
 $$ \partial \bar{\partial} f = \frac{\partial^2 f}{\partial z \, \partial \bar{z}} \, dz \wedge d\bar{z} = - \frac{i}{2} \Big( \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} \Big) \, dx \wedge dy , $$ {#eq:sdf-laplace}
 vì $4 \, \partial^2 f/\partial z \, \partial \bar{z}$ là toán tử Laplace $\Delta f = f_{xx} + f_{yy}$. Hàm $\Delta f$ phụ thuộc vào bản đồ, nhưng dạng $\partial \bar{\partial} f$ thì không. Vì vậy ta có thể nói đến các hàm điều hòa trên một mặt Riemann.
 
-::: proposition prop:sdf-holomorphic-dbar (Hàm chỉnh hình)
+::: proposition prop:sdf-holomorphic-dbar (Hàm chỉnh hình) {lean="none: phát biểu dùng các toán tử Dolbeault trên các dạng trên một mặt, mà Mathlib không có"}
 Cho $f$ là một hàm trơn trên một mặt Riemann $X$. Khi đó $f$ chỉnh hình khi và chỉ khi $\bar{\partial} f = 0$, và trong trường hợp đó $df = \partial f$.
 :::
 

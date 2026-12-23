@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm"
 source: content/N9-partial-differential-equations/03-laplace-equation/05-plp-derivatives.md
-source_hash: "7d8675e8"
+source_hash: "5ff3c295"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một hàm điều hòa là trung bình các giá trị của chính nó. Nếu ta dời hình cầu đi một chút thì trung bình chỉ thay đổi một chút. Điều này chặn các đạo hàm bằng độ lớn của hàm.
 
-::: proposition prop:plp-gradient (Chặn cho các đạo hàm)
+::: proposition prop:plp-gradient (Chặn cho các đạo hàm) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Cho $u$ điều hòa trên $U$ và cho $\bar B(x, r) \subseteq U$.
 
 1. $\displaystyle |\nabla u(x)| \le \frac{2 \omega_{n-1}}{\omega_n r} \max_{\partial B(x, r)} |u| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$.
@@ -74,7 +74,7 @@ Cho $|u| \le M$. Theo @prop:plp-gradient, $|\nabla u(x)| \le \frac{nM}{r}$ với
 
 ## Giới hạn
 
-::: proposition prop:plp-limits (Giới hạn của các hàm điều hòa)
+::: proposition prop:plp-limits (Giới hạn của các hàm điều hòa) {lean="none: Mathlib has no theorem that a locally uniform limit of harmonic functions on R^n is harmonic"}
 Cho $u_1, u_2, \dots$ điều hòa trên $U$, và cho $u_k \to u$ đều trên mỗi tập con compact của $U$. Khi đó $u$ điều hòa trên $U$, và $D^\alpha u_k \to D^\alpha u$ đều trên mỗi tập con compact của $U$, với mỗi $\alpha$.
 :::
 

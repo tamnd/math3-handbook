@@ -9,7 +9,7 @@ A lamp flashes at a distance of $300$ meters. For a microsecond nobody here can 
 Let $x_0 \in \mathbb{R}^n$ and $t_0 > 0$. The *backward cone* with the tip $(x_0, t_0)$ is the set of all $(x, t)$ with $0 \le t \le t_0$ and $|x - x_0| \le t_0 - t$. We write $B_r$ for the open ball with the center $x_0$ and the radius $r$. The energy of $u$ in the slice at the time $t$ is
 $$ e(t) = \frac12 \int_{B_{t_0 - t}} \big( u_t^2 + |\nabla u|^2 \big) \, dx , \qquad 0 \le t \le t_0 . $$ {#eq:pne-cone-energy}
 
-::: theorem thm:pne-cone (Finite speed by energy)
+::: theorem thm:pne-cone (Finite speed by energy) {lean="none: needs the divergence theorem on a truncated cone for the energy identity, which Mathlib does not have"}
 Let $n \ge 1$, let $\Omega \subseteq \mathbb{R}^n$ be open with $\bar B_{t_0} \subset \Omega$, and let $u$ be of class $C^2$ on $\Omega \times [0, t_0]$. Let $u_{tt} = \Delta u$ hold in the backward cone.
 
 1. The function $e$ does not increase. For $0 < t < t_0$
@@ -37,7 +37,7 @@ So $e' \le 0$ on $(0, t_0)$. The derivatives of $u$ are continuous up to $t = 0$
 (a) The backward cone for $n = 1$, with the tip $(0, 1)$. The slices shrink with the speed $1$, and energy can leave through the edge but not enter. (b) The energy $e(t)$ in the slices for $u = \frac12 (g(x + t) + g(x - t))$ with $g(x) = e^{-10x^2}$, divided by $e(0)$. For comparison, the energy in the fixed interval $(-1, 1)$, on the same scale.
 :::
 
-::: definition def:pne-finite-speed (Finite speed of propagation)
+::: definition def:pne-finite-speed (Finite speed of propagation) {lean="none: an informal name for the property that waves move with at most a speed, not a definition to state"}
 An equation of evolution has **finite speed of propagation** if there is a number $c$ with this property. For all $x_0$ and $t_0 > 0$, two solutions with the same data in the ball $|x - x_0| \le c \, t_0$ have the same value at $(x_0, t_0)$.
 :::
 
@@ -47,7 +47,7 @@ The difference of two $C^2$ solutions of $u_{tt} = \Delta u$ satisfies part 2 of
 Two solutions of $u_{tt} = u_{xx}$ that start at rest, at the times $t = 0$, $0.4$ and $0.8$. The first starts with $g(x) = e^{-8x^2}$ and the second with $g(x) + 0.7 \, \beta(x)$. Here $\beta(x) = \big( 1 - 4 (x - \frac32)^2 \big)^3$ for $1 < x < 2$ and $\beta = 0$ elsewhere. The data agree for $|x| \le 1$, and the solutions agree for $|x| \le 1 - t$, the shaded part.
 :::
 
-::: corollary cor:pne-support (Waves with compact support)
+::: corollary cor:pne-support (Waves with compact support) {lean="none: needs the energy inequality on cones for the wave equation, which Mathlib does not have"}
 Let $u$ be a $C^2$ solution of $u_{tt} = \Delta u$ on $\mathbb{R}^n \times [0, T]$, and let $u = u_t = 0$ for $|x| > R$ at $t = 0$. Then $u(x, t) = 0$ for $|x| > R + t$, and the energy $E(t)$ over $\mathbb{R}^n$ is finite and constant.
 :::
 
@@ -57,7 +57,7 @@ If $|x| > R + t$, the closed ball with the center $x$ and the radius $t$ contain
 
 ## The Cauchy problem in three dimensions
 
-::: corollary cor:pne-wave-r3 (The Cauchy problem for the wave equation in $\mathbb{R}^3$)
+::: corollary cor:pne-wave-r3 (The Cauchy problem for the wave equation in $\mathbb{R}^3$) {lean="none: needs Kirchhoff's formula and the energy inequality on cones, which Mathlib does not have"}
 Let $T > 0$. Let $X$ be the set of all pairs $(g, h)$ with $g \in C^3(\mathbb{R}^3)$, $h \in C^2(\mathbb{R}^3)$ and $g$, $\nabla g$, $h$ bounded, with the distance
 $$ \sup |g - \tilde g| + \sup |\nabla g - \nabla\tilde g| + \sup |h - \tilde h| . $$ {#eq:pne-distance}
 Let $Y$ be the set of the bounded functions of class $C^2$ on $\mathbb{R}^3 \times [0, T]$, with the distance $\sup |u - \tilde u|$. Then the problem $u_{tt} = \Delta u$, $u(\cdot, 0) = g$, $u_t(\cdot, 0) = h$ is well posed in the sense of @def:pcl-well-posed. Its solution is Kirchhoff's formula, and the distance of two solutions in $Y$ is at most $\max(1, T)$ times the distance of their data.

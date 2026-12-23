@@ -1,0 +1,11 @@
+key: aronszajnsmith1961
+type: article
+authors: [N. Aronszajn, K. T. Smith]
+title: Theory of Bessel potentials. I
+journal: Annales de l'Institut Fourier
+volume: 11
+year: 1961
+pages: 385-475
+doi: 10.5802/aif.116
+open: true
+note: Introduces the kernels of the fractional powers of I minus the Laplacian and studies the potentials of functions in L^2.

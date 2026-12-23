@@ -6,7 +6,8 @@ publisher: American Mathematical Society
 series: Graduate Studies in Mathematics 157
 edition: 2
 year: 2014
+isbn: 978-1-4704-1704-8
 doi: 10.1090/gsm/157
 url: https://www.mat.univie.ac.at/~gerald/ftp/book-schroe/
 open: true
-note: A graduate text. Chapter 2 treats self-adjoint operators, closed operators and the spectrum; later chapters treat the spectral theorem and Schrödinger operators. The author gives a free version on his web page.
+note: A graduate text. Chapter 2 treats self-adjoint operators, closed operators, the spectrum and self-adjoint extensions; later chapters treat the spectral theorem and Schrödinger operators, with one-dimensional Schrödinger operators and Weyl's alternative in Chapter 9. The author gives a free version on his web page.

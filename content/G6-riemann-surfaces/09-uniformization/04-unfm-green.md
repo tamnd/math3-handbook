@@ -14,7 +14,7 @@ The **Green's function of a Riemann surface** $X$ with the pole $p$ is the least
 
 There is at most one such function, and there may be none. By definition a biholomorphic map $F \colon X \to Y$ carries one Green's function to the other, $G_{F(p)} \circ F = G_p$.
 
-::: proposition prop:unfm-green-disc (Green's function of the disc)
+::: proposition prop:unfm-green-disc (Green's function of the disc) {lean="none: Mathlib has no Green function of a domain or of a Riemann surface"}
 Let $a \in \mathbb{D}$. The Green's function of $\mathbb{D}$ with the pole $a$ is
 $$ G_a(z) = - \log \left| \frac{z - a}{1 - \bar{a} z} \right| . $$ {#eq:unfm-green-disc}
 :::
@@ -35,7 +35,7 @@ To see whether $G_p$ exists, we try to switch a function off at a low cost. For 
 
 Fix a smooth increasing function $\beta \colon \mathbb{R} \to [0, 1]$ with $\beta(t) = 0$ for $t \leq \frac{1}{8}$ and $\beta(t) = 1$ for $t \geq \frac{1}{2}$ (@lem:pou-step), and let $c$ be the maximum of $\beta'$.
 
-::: proposition prop:unfm-compact-no-green (Compact surfaces with finitely many points removed)
+::: proposition prop:unfm-compact-no-green (Compact surfaces with finitely many points removed) {lean="none: the proof needs cutoff functions with small Dirichlet energy around each removed point, and Mathlib has no Dirichlet energy on a surface"}
 Let $Y$ be a compact Riemann surface and $E \subset Y$ a finite set, possibly empty. Then $Y \setminus E$ has small cutoffs.
 :::
 
@@ -49,7 +49,7 @@ which tends to $0$ as $\delta \to 0$.
 
 So $\mathbb{P}^1$, $\mathbb{C}$, $\mathbb{C} \setminus \{ 0, 1 \}$ and each torus have small cutoffs.
 
-::: lemma lem:unfm-liouville (Bounded functions are constant)
+::: lemma lem:unfm-liouville (Bounded functions are constant) {lean="none: the proof integrates by parts with cutoff functions on the surface, and Mathlib has no integration by parts on a manifold"}
 Let $X$ have small cutoffs. Let $S$ be a bounded smooth real function on $X$ with $\Delta S \geq 0$ in each chart. Then $S$ is constant. In particular, each bounded holomorphic function on $X$ is constant.
 :::
 
@@ -63,7 +63,7 @@ Let $K$ be compact. With $\chi = 1$ on $K$ and $\| d\chi \| < \varepsilon$ we ge
 
 ## The theorem
 
-::: theorem thm:unfm-green (Existence of Green's function)
+::: theorem thm:unfm-green (Existence of Green's function) {lean="none: the proof uses the method of Perron, the potentials of discs and the lemma that bounded harmonic functions are constant, which Mathlib does not have"}
 Let $X$ be a Riemann surface and $p \in X$. Then $X$ has a Green's function with the pole $p$ if and only if $X$ does not have small cutoffs. So if Green's function exists for one pole, it exists for each pole. Let $\mathcal{F}_p$ be the set of all subharmonic functions $v \geq 0$ on $X \setminus \{ p \}$ that are $0$ outside a compact subset of $X$ and for which $v + \log |z|$ is bounded above near $p$. It is a Perron family, and if $G_p$ exists, it is the envelope of $\mathcal{F}_p$.
 :::
 

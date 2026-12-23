@@ -8,7 +8,7 @@ The Cauchy-Kovalevskaya theorem needs a surface that is not characteristic, and 
 
 The line $t = 0$ is characteristic for the heat equation. The equation $u_t = u_{xx}$ gives all derivatives of $u$ in $t$ at $t = 0$, since $\partial_t^k u = \partial_x^{2k} u$. So there is one formal power series in $t$. Kovalevskaya showed that it can diverge [@kovalevskaya1875].
 
-::: proposition prop:pcl-heat-diverges (A divergent series for the heat equation)
+::: proposition prop:pcl-heat-diverges (A divergent series for the heat equation) {lean="none: needs the radius of convergence of a power series in two variables built from the heat equation; Mathlib has no such formal solution"}
 Let $u_0(x) = \frac{1}{1 + x^2}$. The series
 $$ \sum_{k=0}^{\infty} \frac{t^k}{k!} u_0^{(2k)}(x) $$ {#eq:pcl-heat-series}
 diverges for each real $x$ and each $t \ne 0$. So there is no function $u$ that is real analytic near a point $(x, 0)$ and satisfies $u_t = u_{xx}$ there with $u(x, 0) = u_0(x)$.

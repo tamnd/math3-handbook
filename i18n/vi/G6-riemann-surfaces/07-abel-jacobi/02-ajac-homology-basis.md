@@ -1,7 +1,7 @@
 ---
 title: "Một cơ sở đồng điều chính tắc"
 source: content/G6-riemann-surfaces/07-abel-jacobi/02-ajac-homology-basis.md
-source_hash: "7f2f0005"
+source_hash: "d21fdbd9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $\eta_c$ là một dạng thực đóng thuộc lớp của $\xi_c$ trong $H
 $$ \int_c \theta = \int_X \eta_c \wedge \theta , \qquad \text{nên} \qquad a \cdot b = \int_X \eta_a \wedge \eta_b = \int_a \eta_b . $$ {#eq:ajac-dual-form}
 Theo @prop:drc-poincare-duality, công thức thứ nhất xác định $\eta_c$ sai khác một dạng khớp. Nhờ tính tuyến tính, công thức này cũng đúng với các dạng đóng phức $\theta$.
 
-::: proposition prop:ajac-intersection (Số giao)
+::: proposition prop:ajac-intersection (Số giao) {lean="none: Mathlib có đồng điều kỳ dị nhưng không có dạng giao trên đồng điều thứ nhất của một mặt"}
 Cho $X$ là một mặt Riemann compact giống $g \geq 1$.
 
 1. Số $a \cdot b$ song tuyến tính theo $a, b \in H_1(X, \mathbb{Z})$, và $b \cdot a = - a \cdot b$.
@@ -38,7 +38,7 @@ Nếu $\varphi_*[X] = - [M_g]$ thì điều tương tự đúng sau khi đổi c
 3. Cho $\alpha_i, \beta_i \in H^1(X; \mathbb{Z})$ là đối ngẫu của các lớp $a_i, b_i$. Trước hết giả sử $\varphi_*[X] = [M_g]$. Theo @prop:cup-surfaces, $\langle \alpha_i \smile \beta_j, [X] \rangle = \delta_{ij} = - \langle \beta_j \smile \alpha_i, [X] \rangle$, và tích của hai $\alpha$ hay của hai $\beta$ bằng $0$. Vậy $\langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$ và $\langle - \beta_i \smile \beta_j, [X] \rangle = 0$. Điều này nói rằng $\alpha_j$ và $\beta_j$ nhận các giá trị $\delta_{ij}$ và $0$ trên $- \beta_i \frown [X]$, nên lớp này là $a_i$ và $\xi_{a_i} = - \beta_i$. Tương tự, $\xi_{b_i} = \alpha_i$. Khi đó $a_i \cdot b_j = \langle - \beta_i \smile \alpha_j , [X] \rangle = \delta_{ij}$, và các tích khác bằng $0$. Nếu $\varphi_*[X] = - [M_g]$ thì mọi số đều đổi dấu, nên $b_i \cdot a_j = \delta_{ij}$, và phép đổi chỗ cho bảng trên.
 :::
 
-::: definition def:ajac-canonical-basis (Cơ sở đồng điều chính tắc)
+::: definition def:ajac-canonical-basis (Cơ sở đồng điều chính tắc) {lean="none: định nghĩa dùng dạng giao và giống của một mặt, mà Mathlib không có"}
 Một **cơ sở đồng điều chính tắc** của một mặt Riemann compact $X$ giống $g$ là một cơ sở $a_1, b_1, \dots, a_g, b_g$ của $H_1(X, \mathbb{Z})$ có các số giao @eq:ajac-canonical-table.
 :::
 
@@ -56,7 +56,7 @@ Các đường cong cho một cơ sở chính tắc trên một mặt giống $2
 
 Số giao đếm các giao điểm. Ta chỉ cần trường hợp đơn giản nhất. Cho $\psi \colon \{ 1/R < |w| < R \} \to N$ là một vi phôi bảo toàn định hướng từ một hình vành khăn lên một tập mở $N \subset X$, và cho $c$ là đường đi kín $\psi(e^{i \varphi})$ với $0 \leq \varphi \leq 2 \pi$. Phần $|w| < 1$ của $N$ nằm bên trái $c$, và phần $|w| > 1$ nằm bên phải.
 
-::: lemma lem:ajac-crossing (Một giao điểm)
+::: lemma lem:ajac-crossing (Một giao điểm) {lean="none: Mathlib có đồng điều kỳ dị nhưng không có dạng giao trên đồng điều thứ nhất của một mặt"}
 Cho $c'$ là một đường đi kín trên $X$. Nếu $c'$ không gặp $c$ thì $c' \cdot c = 0$. Nếu $c'$ gặp $c$ đúng một lần và tại đó đi từ bên trái $c$ sang bên phải thì $c' \cdot c = 1$.
 :::
 
@@ -76,7 +76,7 @@ Cho $h$ là một đa thức monic có các nghiệm phân biệt và có bậc 
 $$ c_k \colon \quad x = m_k + r_k \cos \varphi , \qquad y = i \, r_k \sin \varphi \; s_k(x) , \qquad 0 \leq \varphi \leq 2 \pi . $$ {#eq:ajac-circle}
 Nó nằm trên $X$, vì $(x - e_k)(x - e_{k+1}) = r_k^2 (\cos^2 \varphi - 1)$. Nó đi trên đoạn thẳng từ $e_{k+1}$ đến $e_k$ trên một lá và quay về trên lá kia.
 
-::: proposition prop:ajac-hyperelliptic-basis (Một cơ sở chính tắc trên $y^2 = h(x)$)
+::: proposition prop:ajac-hyperelliptic-basis (Một cơ sở chính tắc trên $y^2 = h(x)$) {lean="none: phát biểu dùng một cơ sở đồng điều chính tắc và các bản đồ của y² = h(x), mà Mathlib không có"}
 Có thể chọn dấu của các căn $s_1, \dots, s_{2g}$ sao cho $c_k \cdot c_{k+1} = 1$ với $1 \leq k < 2g$. Khi đó các lớp $a_j = c_1 + c_3 + \dots + c_{2j - 1}$ và $b_j = c_{2j}$ với $1 \leq j \leq g$ lập thành một cơ sở đồng điều chính tắc của $X$.
 :::
 

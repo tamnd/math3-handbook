@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt và sóng trên một tập mở bị chặn bất kỳ"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/06-psv-evolution.md
-source_hash: "71c68786"
+source_hash: "c2ab9b23"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $U$ bị chặn, mở và khác rỗng, với các $\lambda_k$ và $\varphi_
 $$ u(x, t) = \sum_{k=1}^\infty c_k \, e^{-\lambda_k t} \varphi_k(x) , \qquad c_k = \langle g, \varphi_k \rangle . $$ {#eq:psv-heat-series}
 Ta cần một chặn cho các đạo hàm của các $\varphi_k$ bên trong $U$. Bước chuyển sang $U \times \mathbb{R}$ cho ta chặn đó.
 
-::: lemma lem:psv-interior (Chặn bên trong)
+::: lemma lem:psv-interior (Chặn bên trong) {lean="none: Mathlib has no interior elliptic regularity for weak eigenfunctions"}
 Cho $K \subset U$ compact, $0 < \varepsilon < \mathrm{dist}(K, \partial U)$, và cho $\partial^\alpha$ là một đạo hàm theo $x$. Có một hằng số $C$ sao cho với mọi tổng hữu hạn $f = \sum b_k \varphi_k$
 $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\lambda_k}} \Big)^{1/2} . $$
 :::
@@ -19,7 +19,7 @@ $$ \max_K |\partial^\alpha f| \le C \Big( \sum b_k^2 \, e^{2\varepsilon\sqrt{\la
 Hàm $h(x, s) = \sum b_k e^{\sqrt{\lambda_k} s} \varphi_k(x)$ điều hòa trong $U \times \mathbb{R}$, và $h(x, 0) = f(x)$. Cho $\rho_\varepsilon$ là một hàm làm trơn xuyên tâm trên $\mathbb{R}^{n+1}$, bằng $0$ ngoài hình cầu bán kính $\varepsilon$. Với $x$ gần $K$ ta có $f(x) = \int h(y, s) \rho_\varepsilon(x - y, -s) \, dy \, ds$ theo @eq:plp-mollified. Đạo hàm $\partial^\alpha$ rơi vào $\rho_\varepsilon$. Theo bất đẳng thức Cauchy-Schwarz, $|\partial^\alpha f(x)|^2$ không vượt quá một hằng số nhân với $\int_{-\varepsilon}^{\varepsilon} \int_U h^2 \, dy \, ds$. Tích phân bên trong bằng $\sum b_k^2 e^{2\sqrt{\lambda_k} s} \le \sum b_k^2 e^{2\varepsilon\sqrt{\lambda_k}}$.
 :::
 
-::: proposition prop:psv-heat-general (Nhiệt trên một tập mở bị chặn)
+::: proposition prop:psv-heat-general (Nhiệt trên một tập mở bị chặn) {lean="none: needs the Dirichlet eigenfunctions of a bounded open set, which Mathlib does not have"}
 Cho $g \in L^2(U)$.
 
 1. Chuỗi @eq:psv-heat-series và mọi chuỗi đạo hàm của nó hội tụ đều trên các tập con compact của $U \times (0, \infty)$. Vậy $u$ thuộc lớp $C^\infty$ ở đó, và $u_t = \Delta u$.

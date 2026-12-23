@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Perron"
 source: content/N9-partial-differential-equations/04-green-poisson/06-pgn-perron.md
-source_hash: "c0f0a7b3"
+source_hash: "faae3075"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Theo phép so sánh với hằng số $M$, mỗi $v \in S_g$ thỏa mãn $v \le 
 
 Ba tính chất của họ này làm cho chứng minh chạy được. Nếu $v_1, v_2 \in S_g$ thì $\max(v_1, v_2) \in S_g$. Nếu $v \in S_g$ và $\bar B \subset U$ là một hình cầu đóng thì nâng điều hòa $V$ của $v$ trên $B$ thuộc $S_g$ và $v \le V$. Nâng điều hòa tồn tại theo @thm:pgn-dirichlet-ball, và nó không làm thay đổi $v$ trên $\partial U$. Cuối cùng, một dãy tăng các hàm điều hòa có một chặn trên thì có giới hạn điều hòa (@cor:plp-harnack-principle).
 
-::: theorem thm:pgn-perron (Nghiệm Perron là điều hòa)
+::: theorem thm:pgn-perron (Nghiệm Perron là điều hòa) {lean="none: needs the Harnack principle and the harmonic lift on balls of R^n, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn và cho $g$ liên tục trên $\partial U$. Khi đó $u_g$ điều hòa trên $U$. Nếu bài toán Dirichlet cho $U$ và $g$ có một nghiệm thì $u_g$ chính là nghiệm này trên $U$.
 :::
 
@@ -54,7 +54,7 @@ Cho $U$ là một tập mở bị chặn. Một điểm $x_0 \in \partial U$ là
 
 Có một phép thử tính chính quy chỉ dùng một hàm so sánh. Một *hàm chắn* tại $x_0$ là một hàm $\beta$ liên tục trên $\bar U$ và điều hòa trên trên $U$, với $\beta(x_0) = 0$ và $\beta > 0$ trên $\bar U \setminus \{x_0\}$.
 
-::: lemma lem:pgn-barrier (Hàm chắn)
+::: lemma lem:pgn-barrier (Hàm chắn) {lean="none: needs the Perron method and the maximum principle for subharmonic functions on R^n, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn và $x_0 \in \partial U$.
 
 1. Nếu có một hàm chắn tại $x_0$ thì $x_0$ chính quy.
@@ -75,7 +75,7 @@ Tập $U$ có một hình cầu ngoài tại $x_0 \in \partial U$ nếu có mộ
 (a) Một miền có một hình cầu ngoài tại $x_0$. Hình cầu nhỏ hơn chỉ gặp bao đóng của miền tại $x_0$. (b) Hàm chắn $\beta(x) = \frac{1}{R} - \frac{1}{|x - a|}$ trong $\mathbb{R}^3$ trên đường thẳng từ $a$ qua $x_0$, với $R = 1$.
 :::
 
-::: theorem thm:pgn-regular (Bài toán Dirichlet trên một tập bị chặn)
+::: theorem thm:pgn-regular (Bài toán Dirichlet trên một tập bị chặn) {lean="none: needs the Perron method with barriers, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn trong $\mathbb{R}^n$, $n \ge 2$.
 
 1. Nếu $U$ có một hình cầu ngoài tại $x_0 \in \partial U$ thì $x_0$ là một điểm biên chính quy.
@@ -98,7 +98,7 @@ Ngược lại, giả sử có nghiệm với mọi $g$. Theo @thm:pgn-perron, n
 
 Một tập lồi có một hình cầu ngoài với bán kính tùy ý tại mỗi điểm biên, nằm ở phía bên kia của một mặt phẳng tựa. Vậy bài toán Dirichlet giải được trên các hình lập phương, các khối đa diện lồi và mọi tập mở lồi bị chặn khác. Giả sử biên, một cách địa phương, là đồ thị của một hàm lớp $C^2$, với $U$ chỉ nằm ở một phía. Khi đó $U$ có một hình cầu ngoài tại mỗi điểm, vì các đạo hàm cấp hai chặn độ cong. Một góc chĩa vào trong miền thì không có hình cầu ngoài. Với $n = 2$, @exr:pgn-exterior-cone chứng minh rằng một nón ngoài là đủ.
 
-::: corollary cor:pgn-green-exists (Sự tồn tại của hàm Green)
+::: corollary cor:pgn-green-exists (Sự tồn tại của hàm Green) {lean="none: needs the solution of the Dirichlet problem on a bounded open set, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn mà mọi điểm biên đều chính quy. Khi đó $U$ có một hàm Green. Cho $f$ thuộc lớp $C^1$ trên $\mathbb{R}^n$ và bằng $0$ ngoài một hình cầu. Khi đó với mỗi $g$ liên tục, bài toán $-\Delta u = f$ trên $U$ với $u = g$ trên $\partial U$ có đúng một nghiệm liên tục trên $\bar U$.
 :::
 

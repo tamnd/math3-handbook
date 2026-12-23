@@ -1,0 +1,9 @@
+title: "BMO và bất đẳng thức John-Nirenberg"
+budget: 33
+concepts: [bmo-space, john-nirenberg-inequality, sharp-maximal-function, good-lambda-inequality, carleson-measure, paraproduct, commutator-with-function, vmo-space]
+figures: [n13-hbm-opening, n13-hbm-chain, n13-hbm-cut, n13-hbm-john-nirenberg, n13-hbm-decay, n13-hbm-tent, n13-hbm-paraproduct, n13-hbm-spaces]
+sources: [stein1993, duoandikoetxea2001, grafakos2014b, johnnirenberg1961, carleson1962, fefferman1971b, feffermanstein1972, coifmanrochbergweiss1976, sarason1975, uchiyama1978, garnettjones1978, davidjourne1984, mathlib2026]
+source: content/N13-harmonic-analysis/07-bmo/chapter.yaml
+source_hash: "83f5e638"
+translator: agent
+reviewed_by: ""

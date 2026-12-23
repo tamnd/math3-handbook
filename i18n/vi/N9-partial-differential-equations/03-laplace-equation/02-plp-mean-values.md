@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "535e2e5e"
+source_hash: "a905a19d"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Nếu $u$ xác định tại $x$, ta đặt $M_u(x, 0) = u(x)$.
 
 Nếu $u$ liên tục trên $\bar B(x, R)$ thì $M_u(x, r)$ là một hàm liên tục của $r \in [0, R]$. Thật vậy, $u$ liên tục đều trên hình cầu compact này. Vậy khi $r$ thay đổi ít hơn một số $\delta$ nào đó, $u(x + r\xi)$ thay đổi ít hơn $\varepsilon$, đồng thời với mọi $\xi$.
 
-::: lemma lem:plp-mean-derivative (Đạo hàm của trung bình)
+::: lemma lem:plp-mean-derivative (Đạo hàm của trung bình) {lean="none: Mathlib has no derivative of the spherical mean in the radius and no Gauss divergence theorem on a ball"}
 Cho $u$ lớp $C^2$ trên một tập mở chứa $\bar B(x, R)$. Với $0 < r < R$,
 $$ \frac{\partial}{\partial r} M_u(x, r) = \frac{1}{n \omega_n r^{n-1}} \int_{B(x, r)} \Delta u \, dy . $$ {#eq:plp-mean-derivative}
 :::
@@ -82,7 +82,7 @@ Trung bình của $1/|x - a|$ trên mặt cầu $|x| = r$ trong $\mathbb{R}^3$, 
 
 Phần 2 của định lý giả thiết rằng $u$ có các đạo hàm cấp hai. Bây giờ ta bỏ giả thiết này.
 
-::: theorem thm:plp-converse (Đảo của tính chất giá trị trung bình)
+::: theorem thm:plp-converse (Đảo của tính chất giá trị trung bình) {lean="none: Mathlib has no converse of the mean value property in R^n"}
 Cho $u$ liên tục trên $U$, và cho $u(x) = M_u(x, r)$ với mỗi hình cầu đóng $\bar B(x, r) \subseteq U$. Khi đó $u$ có các đạo hàm liên tục mọi cấp trên $U$, và $u$ điều hòa.
 :::
 

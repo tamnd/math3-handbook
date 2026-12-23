@@ -1,0 +1,12 @@
+key: grothendieck1964
+type: article
+authors: [Alexander Grothendieck]
+title: "Éléments de géométrie algébrique IV : Étude locale des schémas et des morphismes de schémas, première partie"
+journal: Publications Mathématiques de l'IHÉS
+volume: 20
+year: 1964
+pages: 5-259
+doi: 10.1007/BF02684747
+url: https://www.numdam.org/item/PMIHES_1964__20__5_0/
+open: true
+note: In French, written with the collaboration of Jean Dieudonné. Section 1 treats morphisms of finite presentation, and Theorem 1.8.4 is Chevalley's theorem on constructible images without a Noetherian condition.

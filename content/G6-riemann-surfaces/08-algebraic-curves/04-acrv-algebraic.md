@@ -17,7 +17,7 @@ Let $n \geq 1$. A **smooth projective algebraic curve** in $\mathbb{P}^n$ is a c
 
 For $n = 1$ the second condition is empty, and $C = \mathbb{P}^1$ is the only case. A smooth projective plane curve of @def:rsurf-projective-curve is an example with $n = 2$, since it is connected by @prop:brc-plane-curve-genus.
 
-::: lemma lem:acrv-curve-surface (A smooth curve is a surface)
+::: lemma lem:acrv-curve-surface (A smooth curve is a surface) {lean="none: the proof needs charts on a smooth projective curve by the implicit function theorem, and Mathlib has no complex manifold structure on projective space"}
 A smooth projective algebraic curve $C$ is a compact Riemann surface, on which near each point some quotient $X_j/X_k$ of coordinates is a chart. The inclusion $C \to \mathbb{P}^n$ is an embedding.
 :::
 
@@ -31,7 +31,7 @@ By @thm:implicit-function, used as in the proof of @thm:rsurf-affine-curve, the 
 
 Let $\varphi \colon X \to \mathbb{P}^n$ be holomorphic and not constant, let $C = \varphi(X)$, and let $L_0, L_1$ be two linear forms in the $X_j$. If $L_0$ does not vanish on all of $C$, the quotient $L_1/L_0$ gives a meromorphic function $f = (L_1/L_0) \circ \varphi$ on $X$. It is the projection of $C$ to $\mathbb{P}^1$ from the subspace $L_0 = L_1 = 0$. If $C$ does not meet this subspace, the projection satisfies an equation of the best possible degree.
 
-::: lemma lem:acrv-projection (The equation of a projection)
+::: lemma lem:acrv-projection (The equation of a projection) {lean="none: the proof uses the degree of a holomorphic map and the symmetric functions of a fibre, which Mathlib does not have"}
 Let $\varphi$, $C$, $L_0$, $L_1$ be as above, and suppose that $L_0$ is not $0$ on all of $C$, and that $L_0$ and $L_1$ have no common zero on $C$. Then $f$ is not constant. Let $d$ be its degree. For each linear form $M$ there is a homogeneous polynomial
 $$ G = M^d + c_1(L_0, L_1) \, M^{d - 1} + \dots + c_d(L_0, L_1) , $$ {#eq:acrv-projection}
 with $c_j$ homogeneous of degree $j$ in two variables, that vanishes on $C$. If $L_0(q) \neq 0$ for a point $q \in \mathbb{P}^n$, and $p_1, \dots, p_d$ are the points of the fibre $f^{-1}(t)$ over $t = (L_1/L_0)(q)$, repeated by multiplicity, then
@@ -52,7 +52,7 @@ A projection can create singular points. (a) The twisted cubic $(s, s^2, s^3)$ f
 
 ## The theorem
 
-::: theorem thm:acrv-algebraic (Compact Riemann surfaces are algebraic curves)
+::: theorem thm:acrv-algebraic (Compact Riemann surfaces are algebraic curves) {lean="none: the proof uses embeddings into projective space by very ample divisors, which rest on the Riemann-Roch theorem that Mathlib does not have"}
 Let $X$ be a compact Riemann surface.
 
 1. For each holomorphic map $\varphi \colon X \to \mathbb{P}^n$ that is not constant, $\varphi(X)$ is the set of the common zeros of the homogeneous polynomials that vanish on it.
@@ -82,7 +82,7 @@ By @lem:acrv-curve-surface, $C$ is a Riemann surface with quotients of coordinat
 
 The proof takes no closure of an affine zero set. It also works when $C$ lies in a hyperplane. For $n = 1$ there is nothing to choose in part 2.
 
-::: corollary cor:acrv-rational-functions (Functions on the curve)
+::: corollary cor:acrv-rational-functions (Functions on the curve) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve, which Mathlib does not have"}
 Let $X$ be embedded in $\mathbb{P}^n$ as $C$. Every meromorphic function on $C$ is the restriction of a quotient $R/S$ of two homogeneous polynomials of the same degree, where $S$ is not $0$ on all of $C$.
 :::
 
@@ -92,7 +92,7 @@ Let $L_0$, $L_1$, $f$ and $d$ be as in the proof of part 2 for some point. Choos
 
 For $n = 2$ the equation can be made explicit.
 
-::: lemma lem:acrv-plane-image (Embeddings in the plane)
+::: lemma lem:acrv-plane-image (Embeddings in the plane) {lean="none: the proof uses the theorem that a compact Riemann surface is an algebraic curve and the equation of a projection, which Mathlib does not have"}
 Let $\varphi \colon X \to \mathbb{P}^2$ be an embedding of a compact Riemann surface, and let $L_0, L_1$ and $d$ be as in @lem:acrv-projection. Then $\varphi(X)$ is a smooth projective plane curve of degree $d$.
 :::
 

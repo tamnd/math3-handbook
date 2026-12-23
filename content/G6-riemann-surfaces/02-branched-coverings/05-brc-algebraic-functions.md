@@ -22,7 +22,7 @@ Over a small punctured disc round a point of $S$ or round $\infty$, the covering
 
 The punctured disc $D^\ast = \{ 0 < |w| < \delta \}$ has the fundamental group $\mathbb{Z}$, and $\mathbb{Z}$ has one subgroup of index $k$, namely $k \mathbb{Z}$. The map $t \mapsto t^k$ from $\{ 0 < |t| < \delta^{1/k} \}$ to $D^\ast$ is a connected covering with $k$ sheets, as in @ex:covr-sheets-examples. By @thm:covr-classification, each connected covering of $D^\ast$ with $k$ sheets is isomorphic to it. If the covering is a holomorphic local homeomorphism, the isomorphism $t$ is holomorphic, since locally $t$ is a branch of $w^{1/k}$ composed with the covering map.
 
-::: theorem thm:brc-algebraic-function (The surface of an algebraic function)
+::: theorem thm:brc-algebraic-function (The surface of an algebraic function) {lean="none: Mathlib does not build a compact Riemann surface by gluing discs over the branch points and over infinity"}
 Let $F$ be as in @eq:brc-algebraic, irreducible. There is a compact Riemann surface $X$ that contains $X_0$ as an open set with a finite complement, such that $x$ and $y$ extend to meromorphic functions on $X$ with $F(x, y) = 0$. The function $x \colon X \to \mathbb{P}^1$ has degree $n$, and its branch points lie in $S \cup \{ \infty \}$.
 :::
 
@@ -36,7 +36,7 @@ Let $F$ be as in @eq:brc-algebraic, irreducible. There is a compact Riemann surf
 *The functions.* In the chart $t$ at a new point, $x = s + t^{k_i}$, or $x = t^{-k_i}$ if $s = \infty$, so $x$ is meromorphic with $e = k_i$. The bound on the roots gives $|y| \le C |t|^{-M}$ near $t = 0$ for some $C$ and $M$, so $t^M y$ is bounded and $y$ has at most a pole at $t = 0$ (@thm:laur-riemann-removable). The meromorphic function $F(x, y)$ vanishes on the dense set $X_0$, so it is $0$. Over $\mathbb{C} \setminus S$ the fibres of $x$ have $n$ points with $e = 1$, so $\deg x = n$.
 :::
 
-::: definition def:brc-algebraic-function (Riemann surface of an algebraic function)
+::: definition def:brc-algebraic-function (Riemann surface of an algebraic function) {lean="none: the definition uses the surface that the theorem on algebraic functions builds, which Mathlib does not have"}
 The surface $X$ of @thm:brc-algebraic-function, with the functions $x$ and $y$, is the **Riemann surface of an algebraic function** $y$ of $x$ defined by $F(x, y) = 0$.
 :::
 
@@ -58,7 +58,7 @@ The three branches of $y = x^{2/3}$ over the circle $|x| = 1$: the imaginary par
 
 ## Plane curves
 
-::: proposition prop:brc-plane-curve-genus (Genus of a plane curve)
+::: proposition prop:brc-plane-curve-genus (Genus of a plane curve) {lean="none: the proof needs the Riemann-Hurwitz formula and the genus of a compact surface, which Mathlib does not have"}
 A smooth plane curve $C \subset \mathbb{P}^2$ of degree $d \ge 1$ is connected, and it has genus $(d - 1)(d - 2)/2$.
 :::
 

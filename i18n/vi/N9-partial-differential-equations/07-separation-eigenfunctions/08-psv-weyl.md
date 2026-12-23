@@ -1,14 +1,14 @@
 ---
 title: "Luật Weyl"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/08-psv-weyl.md
-source_hash: "757acf19"
+source_hash: "35439c89"
 translator: agent
 reviewed_by: ""
 ---
 
 Có bao nhiêu trị riêng của $U$ không vượt quá $\lambda$? Với một dây có độ dài $L$, có khoảng $\frac{L\sqrt\lambda}{\pi}$ trị riêng như vậy (@eq:strm-weyl). Trong số chiều cao hơn, nói chung không có công thức nào cho các $\lambda_k$, nhưng số đếm có một giới hạn đơn giản. Giới hạn đó chỉ thấy thể tích của $U$ và không thấy gì khác. Ta bắt đầu với một hình lập phương, ở đó việc đếm trị riêng là việc đếm điểm nguyên.
 
-::: lemma lem:psv-cube (Đếm trên một hình lập phương)
+::: lemma lem:psv-cube (Đếm trên một hình lập phương) {lean="none: Mathlib has no comparison of the number of lattice points in a ball with its volume"}
 Cho $a, \lambda > 0$ và $R = \frac{a\sqrt\lambda}{\pi}$. Cho $N_0$ là số các $m \in \mathbb{Z}^n$ với mọi $m_i \ge 1$ và $|m| \le R$, và $N_1$ là số tương ứng với mọi $m_i \ge 0$ và $|m| \le R$. Khi đó $N_0$ là hàm $N(\lambda)$ của một hình lập phương mở cạnh $a$, và
 $$ \frac{\omega_n}{2^n} \max(R - \sqrt n, 0)^n \le N_0 \le \frac{\omega_n}{2^n} R^n \le N_1 \le \frac{\omega_n}{2^n} (R + \sqrt n)^n . $$ {#eq:psv-cube}
 :::
@@ -19,7 +19,7 @@ Các trị riêng của hình lập phương là $\frac{\pi^2}{a^2} |m|^2$ với
 Với $N_0$, gắn cho $m$ hình lập phương đơn vị nhận $m$ làm đỉnh xa $0$ nhất. Các hình lập phương này không chồng lên nhau, và chúng nằm trong $O$ và trong hình cầu bán kính $R$. Chúng phủ mọi $y \in O$ với $|y| \le R - \sqrt n$ và mọi $y_i > 0$, vì phép làm tròn lên dịch chuyển $y$ không quá $\sqrt n$. Với $N_1$, gắn cho $m$ hình lập phương đơn vị nhận $m$ làm đỉnh gần $0$ nhất. Nhờ phép làm tròn xuống, các hình lập phương này phủ phần của hình cầu bán kính $R$ nằm trong $O$. Chúng nằm trong $O$ và trong hình cầu bán kính $R + \sqrt n$.
 :::
 
-::: theorem thm:psv-weyl (Luật Weyl)
+::: theorem thm:psv-weyl (Luật Weyl) {lean="none: Mathlib has no Weyl law for the Dirichlet eigenvalues"}
 Cho $U \subset \mathbb{R}^n$ bị chặn, mở và khác rỗng, và cho $\partial U$ là một tập có độ đo không. Khi đó
 $$ \lim_{\lambda \to \infty} \frac{N(\lambda)}{\lambda^{n/2}} = \frac{\omega_n |U|}{(2\pi)^n} . $$ {#eq:psv-weyl}
 :::

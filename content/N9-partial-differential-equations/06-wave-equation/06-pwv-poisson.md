@@ -6,7 +6,7 @@ title: Two dimensions
 
 A function on $\mathbb{R}^2$ is also a function on $\mathbb{R}^3$ that does not depend on the third variable. The same holds for solutions of the wave equation. Hadamard called the passage from a formula in $n + 1$ dimensions to one in $n$ dimensions the **method of descent** [@hadamard1923]. We apply it to Kirchhoff's formula. The sphere $\partial B(x, t)$ in $\mathbb{R}^3$ then lies over the disc $B(x, t)$ in $\mathbb{R}^2$, as in @fig:pwv-descent, and an integral over the sphere becomes one over the disc.
 
-::: theorem thm:pwv-poisson (Poisson's formula in two dimensions)
+::: theorem thm:pwv-poisson (Poisson's formula in two dimensions) {lean="none: needs Kirchhoff's formula and the method of descent, which Mathlib does not have"}
 Let $g \in C^3(\mathbb{R}^2)$ and $h \in C^2(\mathbb{R}^2)$. There is exactly one function $u$ of class $C^2$ on $\mathbb{R}^2 \times [0, \infty)$ with $u_{tt} = \Delta u$, $u(x, 0) = g(x)$ and $u_t(x, 0) = h(x)$. For $t > 0$ it is
 $$ u(x, t) = \frac{1}{2\pi} \frac{\partial}{\partial t} \int_{B(x, t)} \frac{g(y)}{\sqrt{t^2 - |y - x|^2}} \, dy + \frac{1}{2\pi} \int_{B(x, t)} \frac{h(y)}{\sqrt{t^2 - |y - x|^2}} \, dy . $$ {#eq:pwv-poisson}
 Another form, without the derivative in $t$, is
@@ -35,7 +35,7 @@ The disc $B(x, t)$ in the plane and the upper half of the sphere above it. The s
 
 The two formulas differ in one point. In $\mathbb{R}^3$ the integral is over a sphere, and in $\mathbb{R}^2$ it is over the whole disc. **Huygens' principle** is the statement that $u(x, t)$ depends only on the values of $g$, $\nabla g$ and $h$ at the points at distance exactly $ct$ from $x$.
 
-::: proposition prop:pwv-huygens (Huygens' principle and finite speed)
+::: proposition prop:pwv-huygens (Huygens' principle and finite speed) {lean="none: needs Kirchhoff's and Poisson's formulas for the wave equation, which Mathlib does not have"}
 Let $c = 1$, and let $u$ be the solution of class $C^2$ for the data $g$ of class $C^3$ and $h$ of class $C^2$.
 
 1. In $\mathbb{R}^3$ let $t > 0$. If $g$ and $h$ are $0$ in an open set that contains the sphere $\partial B(x, t)$, then $u(x, t) = 0$. In particular, if $g$ and $h$ are $0$ outside $B(0, a)$, then $u(x, t) = 0$ for $t \ge |x| + a$ and for $0 \le t \le |x| - a$.

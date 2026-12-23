@@ -8,7 +8,7 @@ One way out is to test the equation instead of differentiating $u$. Let $\psi$ b
 $$ \int_0^\infty \int_{\mathbb{R}^n} u \, (\psi_t + b \cdot \nabla \psi) \, dx \, dt + \int_{\mathbb{R}^n} g(x) \psi(x, 0) \, dx = 0 . $$ {#eq:pfo-integrated}
 All derivatives are now on $\psi$. The equation makes sense when $u$ and $g$ are [[locally-integrable-function|locally integrable]]. We say that $u$ solves the transport equation in the integrated sense, with the initial value $g$, if @eq:pfo-integrated holds for every such $\psi$.
 
-::: proposition prop:pfo-integrated (Rough initial values)
+::: proposition prop:pfo-integrated (Rough initial values) {lean="none: Mathlib has no weak solutions of the transport equation tested against C1 functions with compact support"}
 Let $b \in \mathbb{R}^n$, and let $g$ be locally integrable on $\mathbb{R}^n$. Then $u(x, t) = g(x - bt)$ solves @eq:pfo-integrated for every $C^1$ function $\psi$ on $\mathbb{R}^n \times [0, \infty)$ with compact support. Conversely, if $u$ is locally integrable on $\mathbb{R}^n \times [0, \infty)$ and solves @eq:pfo-integrated for all these $\psi$, then $u(x, t) = g(x - bt)$ for almost every $(x, t)$.
 :::
 

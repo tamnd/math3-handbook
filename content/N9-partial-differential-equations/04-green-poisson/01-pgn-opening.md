@@ -40,7 +40,7 @@ $$ u(x) = \int_{\mathbb{R}^n} \Phi(x - y) f(y) \, dy = \int_{\mathbb{R}^n} \Phi(
 
 The integrals converge, since $\Phi$ is locally integrable and $f$ is bounded and vanishes far away. The equation $-\Delta u = f$ is **Poisson's equation**.
 
-::: theorem thm:pgn-newtonian (The Newtonian potential solves Poisson's equation)
+::: theorem thm:pgn-newtonian (The Newtonian potential solves Poisson's equation) {lean="none: Mathlib has no Newtonian potential and no derivative of a convolution with a singular kernel"}
 Let $f$ be of class $C^1$ on $\mathbb{R}^n$, with $f = 0$ outside a ball $B(0, R)$. Then its Newtonian potential $u$ is of class $C^2$ on $\mathbb{R}^n$, and $-\Delta u = f$. For all $i$ and $j$,
 $$ \partial_i u(x) = \int \partial_i \Phi(z) \, f(x - z) \, dz , \qquad \partial_j \partial_i u(x) = \int \partial_i \Phi(z) \, \partial_j f(x - z) \, dz . $$ {#eq:pgn-derivatives}
 :::

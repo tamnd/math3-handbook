@@ -6,7 +6,7 @@ title: Sources
 
 A loudspeaker acts on the air for some time. This is a source $f(x, t)$ on the right side of the equation. By Duhamel's principle (@def:pht-duhamel) the solution is a sum of waves without a source, one for each time $s$. For an equation with $u_{tt}$ a push of the strength $f(\cdot, s)$ during a short time $ds$ changes the speed by $f(\cdot, s) \, ds$. So the wave that starts at the time $s$ has the initial value $0$ and the initial speed $f(\cdot, s)$. In $\mathbb{R}^3$ it is $(t - s) M_{f(\cdot, s)}(x, t - s)$ by Kirchhoff's formula.
 
-::: theorem thm:pwv-retarded (Waves with a source)
+::: theorem thm:pwv-retarded (Waves with a source) {lean="none: Mathlib has no Duhamel principle for the wave equation and no retarded potentials"}
 Let $f$ be of class $C^2$ on $\mathbb{R}^3 \times [0, \infty)$. For $x \in \mathbb{R}^3$ and $t \ge 0$ put
 $$ u(x, t) = \int_0^t (t - s) \, M_{f(\cdot, s)}(x, t - s) \, ds . $$ {#eq:pwv-duhamel}
 

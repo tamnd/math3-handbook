@@ -36,7 +36,7 @@ In particular $Q$ is symmetric. If $|u|, |k| \le B$, then $|Q(u, k)| \le M|u - k
 
 ## Which jumps are entropy solutions
 
-::: proposition prop:pcs-entropy-jump (Jumps in an entropy solution)
+::: proposition prop:pcs-entropy-jump (Jumps in an entropy solution) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Let $f \in C^1(\mathbb{R})$, and let $u$ have a jump along the curve $x = \sigma(t)$ in $D$. Then @eq:pcs-entropy holds for all $k$ and all test functions $\psi \ge 0$ on $D$ if and only if two conditions hold at each point of the curve in $D$. The first one is the Rankine-Hugoniot condition. The second one is, for every $k$ between $u_-$ and $u_+$,
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ if } u_- < u_+ . $$ {#eq:pcs-chord}
 :::

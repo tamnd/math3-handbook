@@ -10234,6 +10234,84 @@
     vi: bất đẳng thức Trudinger
   home: N11/02-sobolev-embeddings/07-esm-limit
   prerequisites: [riesz-potential]
+
+# N12 Spectral Theory, Chapter 2: Adjoints, self-adjointness and deficiency indices.
+- id: adjoint-unbounded
+  term:
+    en: adjoint of a densely defined operator
+    vi: toán tử liên hợp của toán tử có miền xác định trù mật
+  forms:
+    en: [adjoint of an unbounded operator, adjoints of densely defined operators]
+  home: N12/02-self-adjointness/02-sadj-adjoint
+  prerequisites: [adjoint-operator, closed-operator, hilbert-space]
+  mathlib: LinearPMap.adjoint
+- id: symmetric-operator
+  term:
+    en: symmetric operator
+    vi: toán tử đối xứng
+  forms:
+    en: [symmetric operators]
+    vi: [các toán tử đối xứng]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [adjoint-unbounded]
+  mathlib: LinearPMap.IsFormalAdjoint
+- id: essentially-self-adjoint-operator
+  term:
+    en: essentially self-adjoint operator
+    vi: toán tử tự liên hợp cốt yếu
+  forms:
+    en: [essentially self-adjoint, essentially self-adjoint operators]
+    vi: [tự liên hợp cốt yếu]
+  home: N12/02-self-adjointness/03-sadj-symmetric
+  prerequisites: [symmetric-operator, self-adjoint-operator, closed-operator]
+  mathlib: none
+- id: deficiency-indices
+  term:
+    en: deficiency indices
+    vi: chỉ số khuyết
+  forms:
+    en: [deficiency index, deficiency subspace, deficiency subspaces]
+    vi: [không gian con khuyết]
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, adjoint-unbounded]
+  mathlib: none
+- id: cayley-transform-symmetric
+  term:
+    en: Cayley transform of a symmetric operator
+    vi: phép biến đổi Cayley của toán tử đối xứng
+  home: N12/02-self-adjointness/05-sadj-deficiency
+  prerequisites: [symmetric-operator, cayley-transform, isometry]
+  mathlib: none
+- id: self-adjoint-extension
+  term:
+    en: self-adjoint extension
+    vi: mở rộng tự liên hợp
+  forms:
+    en: [self-adjoint extensions]
+    vi: [các mở rộng tự liên hợp]
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [symmetric-operator, self-adjoint-operator]
+  mathlib: none
+- id: von-neumann-extension-theorem
+  term:
+    en: von Neumann's extension theorem
+    vi: định lý mở rộng von Neumann
+  home: N12/02-self-adjointness/06-sadj-extensions
+  prerequisites: [self-adjoint-extension, deficiency-indices, unitary-operator]
+  mathlib: none
+- id: limit-point-case
+  term:
+    en: limit point case
+    vi: trường hợp điểm giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, essentially-self-adjoint-operator]
+  mathlib: none
+- id: limit-circle-case
+  term:
+    en: limit circle case
+    vi: trường hợp đường tròn giới hạn
+  home: N12/02-self-adjointness/08-sadj-weyl
+  prerequisites: [sturm-liouville-problem, deficiency-indices]
   mathlib: none
 - id: unbounded-operator
   term:
@@ -10661,7 +10739,7 @@
 - id: courant-nodal-theorem
   term:
     en: Courant's nodal domain theorem
-    vi: định lý miền nút Courant
+    vi: định lý Courant về miền nút
   home: N11/08-eigenvalue-problems/05-eei-nodal
   prerequisites: [nodal-domain, dirichlet-eigenvalue]
   mathlib: none
@@ -10712,6 +10790,259 @@
     vi: [các nghiệm ổn định]
   home: N11/08-eigenvalue-problems/08-eei-stable
   prerequisites: [allen-cahn-equation]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 9
+- id: de-giorgi-iteration
+  term:
+    en: De Giorgi iteration
+    vi: phép lặp De Giorgi
+  forms:
+    en: ["De Giorgi's iteration"]
+    vi: [phép lặp của De Giorgi]
+  home: N11/09-de-giorgi-nash-moser/02-edg-bounded
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality, elliptic-subsolution]
+  mathlib: none
+- id: de-giorgi-nash-moser-theorem
+  term:
+    en: De Giorgi-Nash-Moser theorem
+    vi: định lý De Giorgi-Nash-Moser
+  forms:
+    en: [theorem of De Giorgi, Nash and Moser]
+    vi: ["định lý De Giorgi, Nash và Moser"]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration, uniformly-elliptic-operator, holder-continuous]
+  mathlib: none
+- id: oscillation-decay
+  term:
+    en: decay of oscillation
+    vi: sự giảm dao độ
+  forms:
+    en: [oscillation decay]
+    vi: [dao động giảm]
+  home: N11/09-de-giorgi-nash-moser/03-edg-oscillation
+  prerequisites: [de-giorgi-iteration]
+  mathlib: none
+- id: moser-iteration
+  term:
+    en: Moser iteration
+    vi: phép lặp Moser
+  forms:
+    en: ["Moser's iteration"]
+    vi: [phép lặp của Moser]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [caccioppoli-inequality, gagliardo-nirenberg-sobolev-inequality]
+  mathlib: none
+- id: weak-harnack-inequality
+  term:
+    en: weak Harnack inequality
+    vi: bất đẳng thức Harnack yếu
+  forms:
+    en: [weak Harnack inequalities]
+    vi: [các bất đẳng thức Harnack yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [moser-iteration, elliptic-subsolution]
+  mathlib: none
+- id: harnack-inequality-weak
+  term:
+    en: "Harnack's inequality for weak solutions"
+    vi: bất đẳng thức Harnack cho nghiệm yếu
+  forms:
+    en: [Harnack inequality for weak solutions]
+    vi: [bất đẳng thức Harnack của nghiệm yếu]
+  home: N11/09-de-giorgi-nash-moser/04-edg-harnack
+  prerequisites: [weak-harnack-inequality, harnack-inequality]
+  mathlib: none
+- id: periodic-homogenization
+  term:
+    en: periodic homogenization
+    vi: thuần nhất hóa tuần hoàn
+  forms:
+    en: [homogenization of periodic coefficients]
+    vi: [thuần nhất hóa hệ số tuần hoàn]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [weak-solution-elliptic, weak-convergence-normed]
+  mathlib: none
+- id: homogenized-coefficient
+  term:
+    en: homogenized coefficient
+    vi: hệ số thuần nhất hóa
+  forms:
+    en: [homogenized coefficients, homogenized matrix]
+    vi: [các hệ số thuần nhất hóa, ma trận thuần nhất hóa]
+  home: N11/09-de-giorgi-nash-moser/08-edg-homogenization
+  prerequisites: [periodic-homogenization]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 10
+- id: upper-contact-set
+  term:
+    en: upper contact set
+    vi: tập tiếp xúc trên
+  forms:
+    en: [upper contact sets]
+    vi: [các tập tiếp xúc trên]
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [concave-function]
+  mathlib: none
+- id: alexandrov-maximum-principle
+  term:
+    en: Alexandrov maximum principle
+    vi: nguyên lý cực đại Alexandrov
+  home: N11/10-krylov-safonov/02-eks-abp
+  prerequisites: [upper-contact-set, maximum-principle-elliptic, nondivergence-form-operator]
+  mathlib: none
+- id: measure-estimate-elliptic
+  term:
+    en: measure estimate
+    vi: ước lượng độ đo
+  forms:
+    en: [measure estimates]
+    vi: [các ước lượng độ đo]
+  home: N11/10-krylov-safonov/04-eks-measure
+  prerequisites: [alexandrov-maximum-principle, elliptic-supersolution]
+  mathlib: none
+- id: krylov-safonov-theorem
+  term:
+    en: Krylov-Safonov theorem
+    vi: định lý Krylov-Safonov
+  home: N11/10-krylov-safonov/06-eks-harnack
+  prerequisites: [measure-estimate-elliptic, stopping-cubes, strong-solution-elliptic, oscillation]
+  mathlib: none
+- id: fully-nonlinear-elliptic-equation
+  term:
+    en: fully nonlinear elliptic equation
+    vi: phương trình eliptic phi tuyến hoàn toàn
+  forms:
+    en: [fully nonlinear elliptic equations]
+    vi: [các phương trình eliptic phi tuyến hoàn toàn]
+  home: N11/10-krylov-safonov/07-eks-nonlinear
+  prerequisites: [nondivergence-form-operator, uniformly-elliptic-operator]
+  mathlib: none
+- id: monotone-difference-scheme
+  term:
+    en: monotone scheme
+    vi: lược đồ đơn điệu
+  forms:
+    en: [monotone schemes]
+    vi: [các lược đồ đơn điệu]
+  home: N11/10-krylov-safonov/08-eks-computing
+  prerequisites: [nondivergence-form-operator, maximum-principle-elliptic]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 11
+- id: quasilinear-elliptic-equation
+  term:
+    en: quasilinear elliptic equation
+    vi: phương trình eliptic tựa tuyến tính
+  forms:
+    en: [quasilinear elliptic equations]
+    vi: [các phương trình eliptic tựa tuyến tính]
+  home: N11/11-quasilinear-equations/02-eql-comparison
+  prerequisites: [quasilinear-pde, elliptic-pde]
+  mathlib: none
+- id: leray-schauder-theorem
+  term:
+    en: Leray-Schauder theorem
+    vi: định lý Leray-Schauder
+  forms:
+    en: ["theorem of Leray and Schauder"]
+    vi: [định lý của Leray và Schauder]
+  home: N11/11-quasilinear-equations/03-eql-leray-schauder
+  prerequisites: [schauder-fixed-point-theorem, a-priori-estimate]
+  mathlib: none
+- id: bounded-slope-condition
+  term:
+    en: bounded slope condition
+    vi: điều kiện độ dốc bị chặn
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [gradient]
+  mathlib: none
+- id: boundary-gradient-estimate
+  term:
+    en: boundary gradient estimate
+    vi: ước lượng gradient tại biên
+  forms:
+    en: [boundary gradient estimates]
+    vi: [các ước lượng gradient tại biên]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [bounded-slope-condition, quasilinear-elliptic-equation]
+  mathlib: none
+- id: uniformly-convex-domain
+  term:
+    en: uniformly convex domain
+    vi: miền lồi đều
+  forms:
+    en: [uniformly convex domains]
+    vi: [các miền lồi đều]
+  home: N11/11-quasilinear-equations/04-eql-boundary-gradient
+  prerequisites: [convex-set]
+  mathlib: none
+# N11 Elliptic Equations, Chapter 12
+- id: elliptic-system
+  term:
+    en: elliptic system
+    vi: hệ eliptic
+  forms:
+    en: [elliptic systems]
+    vi: [các hệ eliptic]
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [uniformly-elliptic-operator, weak-solution-elliptic]
+  mathlib: none
+- id: linear-elasticity-system
+  term:
+    en: linear elasticity
+    vi: đàn hồi tuyến tính
+  home: N11/12-elliptic-systems/01-esy-opening
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-condition
+  term:
+    en: Legendre condition
+    vi: điều kiện Legendre
+  forms:
+    en: [condition of Legendre]
+    vi: [các điều kiện Legendre]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [elliptic-system]
+  mathlib: none
+- id: legendre-hadamard-condition
+  term:
+    en: Legendre-Hadamard condition
+    vi: điều kiện Legendre-Hadamard
+  forms:
+    en: [condition of Legendre and Hadamard]
+    vi: [các điều kiện Legendre-Hadamard]
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-condition]
+  mathlib: none
+- id: garding-inequality
+  term:
+    en: Gårding's inequality
+    vi: bất đẳng thức Gårding
+  home: N11/12-elliptic-systems/02-esy-ellipticity
+  prerequisites: [legendre-hadamard-condition, coercive-bilinear-form]
+  mathlib: none
+- id: korn-inequality
+  term:
+    en: Korn's inequality
+    vi: bất đẳng thức Korn
+  home: N11/12-elliptic-systems/03-esy-elasticity
+  prerequisites: [linear-elasticity-system]
+  mathlib: none
+- id: partial-regularity
+  term:
+    en: partial regularity
+    vi: tính chính quy từng phần
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [elliptic-system, reverse-holder-inequality, hausdorff-measure]
+  mathlib: none
+- id: singular-set-elliptic
+  term:
+    en: singular set
+    vi: tập kỳ dị
+  forms:
+    en: [singular sets]
+    vi: [các tập kỳ dị]
+  home: N11/12-elliptic-systems/07-esy-partial
+  prerequisites: [partial-regularity]
   mathlib: none
 - id: dyadic-cube
   term:
@@ -11248,4 +11579,1049 @@
     vi: [các mở rộng Krein]
   home: N12/06-quadratic-forms/07-qfrm-extensions
   prerequisites: [friedrichs-extension, semibounded-operator]
+- id: measure-preserving-map
+  term:
+    en: measure-preserving map
+    vi: ánh xạ bảo toàn độ đo
+  forms:
+    en: [measure-preserving maps, measure-preserving transformation]
+    vi: [phép biến đổi bảo toàn độ đo, các ánh xạ bảo toàn độ đo]
+  home: N16/01-measure-preserving/02-mps-systems
+  prerequisites: [image-measure]
+  mathlib: MeasureTheory.MeasurePreserving
+- id: measure-preserving-system
+  term:
+    en: measure-preserving system
+    vi: hệ bảo toàn độ đo
+  forms:
+    en: [measure-preserving systems]
+    vi: [các hệ bảo toàn độ đo]
+  home: N16/01-measure-preserving/02-mps-systems
+  prerequisites: [measure-preserving-map]
+  mathlib: MeasureTheory.MeasurePreserving
+- id: standard-probability-space
+  term:
+    en: standard probability space
+    vi: không gian xác suất chuẩn
+  forms:
+    en: [standard probability spaces, Lebesgue-Rokhlin space]
+    vi: [không gian Lebesgue-Rokhlin]
+  home: N16/01-measure-preserving/02-mps-systems
+  prerequisites: [borel-set, radon-measure]
+  mathlib: none
+- id: toral-endomorphism
+  term:
+    en: toral endomorphism
+    vi: tự đồng cấu của xuyến
+  forms:
+    en: [toral endomorphisms]
+    vi: [các tự đồng cấu của xuyến]
+  home: N16/01-measure-preserving/03-mps-torus
+  prerequisites: [measure-preserving-map]
+  mathlib: none
+- id: bernoulli-shift
+  term:
+    en: Bernoulli shift
+    vi: phép dịch Bernoulli
+  forms:
+    en: [Bernoulli shifts]
+    vi: [các phép dịch Bernoulli]
+  home: N16/01-measure-preserving/04-mps-shifts
+  prerequisites: [shift-map, cylinder-set, measure-preserving-system]
+  mathlib: none
+- id: markov-shift
+  term:
+    en: Markov shift
+    vi: phép dịch Markov
+  forms:
+    en: [Markov shifts]
+    vi: [các phép dịch Markov]
+  home: N16/01-measure-preserving/04-mps-shifts
+  prerequisites: [bernoulli-shift, stationary-distribution]
+  mathlib: none
+- id: transfer-operator
+  term:
+    en: transfer operator
+    vi: toán tử chuyển
+  forms:
+    en: [transfer operators, Perron-Frobenius operator, Ruelle operator]
+    vi: [các toán tử chuyển, toán tử Perron-Frobenius, toán tử Ruelle]
+  home: N16/01-measure-preserving/05-mps-density
+  prerequisites: [measure-preserving-map]
+  mathlib: none
+- id: skew-product
+  term:
+    en: skew product
+    vi: tích lệch
+  forms:
+    en: [skew products]
+    vi: [các tích lệch]
+  home: N16/01-measure-preserving/06-mps-constructions
+  prerequisites: [measure-preserving-system, product-measure]
+  mathlib: none
+- id: factor-of-system
+  term:
+    en: factor of a system
+    vi: nhân tử của một hệ
+  forms:
+    en: [factors of a system]
+    vi: [các nhân tử của một hệ]
+  home: N16/01-measure-preserving/06-mps-constructions
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: natural-extension
+  term:
+    en: natural extension
+    vi: mở rộng tự nhiên
+  forms:
+    en: [natural extensions]
+    vi: [các mở rộng tự nhiên]
+  home: N16/01-measure-preserving/06-mps-constructions
+  prerequisites: [factor-of-system, standard-probability-space]
+  mathlib: none
+- id: koopman-operator
+  term:
+    en: Koopman operator
+    vi: toán tử Koopman
+  forms:
+    en: [Koopman operators]
+    vi: [các toán tử Koopman]
+  home: N16/01-measure-preserving/07-mps-koopman
+  prerequisites: [measure-preserving-system, unitary-operator]
+  mathlib: MeasureTheory.Lp.compMeasurePreserving
+- id: ergodic-system
+  term:
+    en: ergodic system
+    vi: hệ ergodic
+  forms:
+    en: [ergodic systems, ergodic transformation]
+    vi: [các hệ ergodic, phép biến đổi ergodic]
+  home: N16/01-measure-preserving/08-mps-ergodic
+  prerequisites: [measure-preserving-system, invariant-set]
+  mathlib: Ergodic
+- id: ulam-method
+  term:
+    en: Ulam's method
+    vi: phương pháp Ulam
+  forms:
+    en: [method of Ulam]
+    vi: [phương pháp của Ulam]
+  home: N16/01-measure-preserving/09-mps-computing
+  prerequisites: [transfer-operator, stochastic-matrix]
+  mathlib: none
+- id: return-time-to-set
+  term:
+    en: return time to a set
+    vi: thời gian quay lại một tập
+  forms:
+    en: [return times to a set]
+    vi: [các thời gian quay lại một tập]
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [sigma-algebra]
+  mathlib: none
+- id: induced-transformation
+  term:
+    en: induced transformation
+    vi: phép biến đổi cảm sinh
+  forms:
+    en: [induced transformations]
+    vi: [các phép biến đổi cảm sinh]
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: kac-return-theorem
+  term:
+    en: Kac's return time theorem
+    vi: định lý Kac về thời gian quay lại
+  home: N16/02-recurrence/03-prc-return
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: rokhlin-tower
+  term:
+    en: Rokhlin tower
+    vi: tháp Rokhlin
+  forms:
+    en: [Rokhlin towers]
+    vi: [các tháp Rokhlin]
+  home: N16/02-recurrence/04-prc-towers
+  prerequisites: [return-time-to-set]
+  mathlib: none
+- id: syndetic-set
+  term:
+    en: syndetic set
+    vi: tập syndetic
+  forms:
+    en: [syndetic sets]
+    vi: [các tập syndetic]
+  home: N16/02-recurrence/05-prc-return-bounds
+  prerequisites: []
+  mathlib: none
+- id: van-der-waerden-number
+  term:
+    en: van der Waerden number
+    vi: số van der Waerden
+  forms:
+    en: [van der Waerden numbers]
+    vi: [các số van der Waerden]
+  home: N16/02-recurrence/06-prc-vdw
+  prerequisites: []
+  mathlib: none
+- id: wandering-set
+  term:
+    en: wandering set
+    vi: tập lang thang
+  forms:
+    en: [wandering sets]
+    vi: [các tập lang thang]
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [sigma-algebra]
+  mathlib: none
+- id: conservative-map
+  term:
+    en: conservative map
+    vi: ánh xạ không tiêu tán
+  forms:
+    en: [conservative maps]
+    vi: [các ánh xạ không tiêu tán]
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [wandering-set]
+  mathlib: MeasureTheory.Conservative
+- id: hopf-decomposition
+  term:
+    en: Hopf decomposition
+    vi: phân tích Hopf
+  home: N16/02-recurrence/07-prc-infinite
+  prerequisites: [conservative-map]
+  mathlib: none
+- id: lp-multiplier
+  term:
+    en: $L^p$ multiplier
+    vi: nhân tử $L^p$
+  forms:
+    en: [$L^p$ multipliers, $L^p$ Fourier multiplier]
+    vi: [các nhân tử $L^p$, nhân tử Fourier trên $L^p$]
+  home: N13/06-multipliers/02-hml-rules
+  prerequisites: [fourier-multiplier, lp-space]
+  mathlib: none
+- id: marcinkiewicz-multiplier-theorem
+  term:
+    en: Marcinkiewicz multiplier theorem
+    vi: định lý nhân tử Marcinkiewicz
+  forms:
+    en: [multiplier theorem of Marcinkiewicz]
+    vi: [định lý nhân tử của Marcinkiewicz]
+  home: N13/06-multipliers/04-hml-marcinkiewicz
+  prerequisites: [lp-multiplier, bounded-variation]
+  mathlib: none
+- id: mikhlin-multiplier-theorem
+  term:
+    en: Mikhlin multiplier theorem
+    vi: định lý nhân tử Mikhlin
+  forms:
+    en: [theorem of Mikhlin and Hörmander, Mikhlin's condition]
+    vi: [định lý Mikhlin-Hörmander, điều kiện Mikhlin]
+  home: N13/06-multipliers/05-hml-mikhlin
+  prerequisites: [lp-multiplier, hormander-condition]
+  mathlib: none
+- id: bessel-potential-space
+  term:
+    en: Bessel potential space
+    vi: không gian thế vị Bessel
+  forms:
+    en: [Bessel potential spaces]
+    vi: [các không gian thế vị Bessel]
+  home: N13/06-multipliers/06-hml-derivatives
+  prerequisites: [tempered-distribution, mikhlin-multiplier-theorem]
+  mathlib: none
+- id: transference-multipliers
+  term:
+    en: transference of multipliers
+    vi: chuyển nhân tử sang hình xuyến
+  forms:
+    en: [transference theorem of de Leeuw]
+    vi: [định lý chuyển nhân tử của de Leeuw]
+  home: N13/06-multipliers/08-hml-transference
+  prerequisites: [lp-multiplier, fourier-series]
+  mathlib: none
+- id: bmo-space
+  term:
+    en: bounded mean oscillation
+    vi: dao độ trung bình bị chặn
+  forms:
+    en: [BMO, functions of bounded mean oscillation]
+    vi: [BMO, hàm có dao độ trung bình bị chặn]
+  home: N13/07-bmo/02-hbm-space
+  prerequisites: [locally-integrable-function]
+  mathlib: none
+- id: john-nirenberg-inequality
+  term:
+    en: John-Nirenberg inequality
+    vi: bất đẳng thức John-Nirenberg
+  forms:
+    en: []
+    vi: []
+  home: N13/07-bmo/03-hbm-john-nirenberg
+  prerequisites: [bmo-space, dyadic-cube]
+  mathlib: none
+- id: sharp-maximal-function
+  term:
+    en: sharp maximal function
+    vi: hàm cực đại sharp
+  forms:
+    en: [sharp maximal functions]
+    vi: [các hàm cực đại sharp]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [bmo-space, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: good-lambda-inequality
+  term:
+    en: good lambda inequality
+    vi: bất đẳng thức lambda tốt
+  forms:
+    en: [good lambda inequalities]
+    vi: [các bất đẳng thức lambda tốt]
+  home: N13/07-bmo/05-hbm-sharp
+  prerequisites: [dyadic-maximal-function]
+  mathlib: none
+- id: carleson-measure
+  term:
+    en: Carleson measure
+    vi: độ đo Carleson
+  forms:
+    en: [Carleson measures]
+    vi: [các độ đo Carleson]
+  home: N13/07-bmo/06-hbm-carleson
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: paraproduct
+  term:
+    en: paraproduct
+    vi: tích para
+  forms:
+    en: [paraproducts]
+    vi: [các tích para]
+  home: N13/07-bmo/07-hbm-paraproduct
+  prerequisites: [littlewood-paley-decomposition, carleson-measure]
+  mathlib: none
+- id: commutator-with-function
+  term:
+    en: commutator with the function
+    vi: giao hoán tử với hàm
+  forms:
+    en: [commutator with a function, commutators with a function]
+    vi: [các giao hoán tử với hàm]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [calderon-zygmund-operator, bmo-space]
+  mathlib: none
+- id: vmo-space
+  term:
+    en: vanishing mean oscillation
+    vi: dao độ trung bình triệt tiêu
+  forms:
+    en: [VMO, functions of vanishing mean oscillation]
+    vi: [VMO, hàm có dao độ trung bình triệt tiêu]
+  home: N13/07-bmo/08-hbm-commutator
+  prerequisites: [bmo-space]
+  mathlib: none
+- id: spectral-measure
+  term:
+    en: spectral measure
+    vi: độ đo phổ
+  forms:
+    en: [spectral measures]
+    vi: [các độ đo phổ]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [self-adjoint-operator, continuous-functional-calculus, riesz-markov-kakutani-theorem, radon-measure]
+  mathlib: none
+- id: borel-functional-calculus
+  term:
+    en: Borel functional calculus
+    vi: phép tính hàm Borel
+  forms:
+    en: [Borel calculus]
+    vi: [phép tính Borel]
+  home: N12/03-bounded-spectral-theorem/02-spbd-borel
+  prerequisites: [spectral-measure, borel-measurable-function, continuous-functional-calculus]
+  mathlib: none
+- id: projection-valued-measure
+  term:
+    en: projection-valued measure
+    vi: độ đo giá trị phép chiếu
+  forms:
+    en: [projection-valued measures, resolution of the identity]
+    vi: [các độ đo giá trị phép chiếu, phân tích đơn vị]
+  home: N12/03-bounded-spectral-theorem/03-spbd-pvm
+  prerequisites: [orthogonal-projection, borel-set]
+  mathlib: none
+# bounded-spectral-theorem generalizes compact-spectral-theorem (N7); the schema has no generalizes field, so compact-spectral-theorem is a prerequisite.
+- id: bounded-spectral-theorem
+  term:
+    en: spectral theorem for bounded self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp bị chặn
+  forms:
+    en: [spectral theorem for bounded operators]
+    vi: [định lý phổ cho toán tử bị chặn]
+  home: N12/03-bounded-spectral-theorem/04-spbd-theorem
+  prerequisites: [projection-valued-measure, borel-functional-calculus, compact-spectral-theorem, spectrum-of-operator]
+  mathlib: none
+- id: cyclic-vector-operator
+  term:
+    en: cyclic vector
+    vi: vectơ cyclic
+  forms:
+    en: [cyclic vectors]
+    vi: [các vectơ cyclic]
+  home: N12/03-bounded-spectral-theorem/05-spbd-multiplication
+  prerequisites: [cyclic-subspace, self-adjoint-operator, dense-subset]
+  mathlib: none
+- id: pure-point-spectrum
+  term:
+    en: pure point spectrum
+    vi: phổ điểm thuần túy
+  forms:
+    en: [pure point spectra]
+    vi: [các phổ điểm thuần túy]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, point-spectrum]
+  mathlib: none
+- id: absolutely-continuous-spectrum
+  term:
+    en: absolutely continuous spectrum
+    vi: phổ liên tục tuyệt đối
+  forms:
+    en: [absolutely continuous spectra]
+    vi: [các phổ liên tục tuyệt đối]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, absolutely-continuous-measure]
+  mathlib: none
+- id: singular-continuous-spectrum
+  term:
+    en: singular continuous spectrum
+    vi: phổ kỳ dị liên tục
+  forms:
+    en: [singular continuous spectra]
+    vi: [các phổ kỳ dị liên tục]
+  home: N12/03-bounded-spectral-theorem/06-spbd-types
+  prerequisites: [spectral-measure, lebesgue-decomposition, singular-continuous-measure]
+  mathlib: none
+# unbounded-spectral-theorem generalizes compact-spectral-theorem (N7) and bounded-spectral-theorem (N12, Chapter 3); the schema has no generalizes field, so both are prerequisites.
+- id: unbounded-spectral-theorem
+  term:
+    en: spectral theorem for unbounded self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp không bị chặn
+  forms:
+    en: [spectral theorem for self-adjoint operators]
+    vi: [định lý phổ cho toán tử tự liên hợp]
+  home: N12/04-unbounded-spectral-theorem/03-spub-theorem
+  prerequisites: [bounded-spectral-theorem, compact-spectral-theorem, self-adjoint-operator, cayley-transform-symmetric, projection-valued-measure, unbounded-operator]
+  mathlib: none
+- id: functional-calculus-self-adjoint
+  term:
+    en: functional calculus of a self-adjoint operator
+    vi: phép tính hàm của toán tử tự liên hợp
+  forms:
+    en: [functional calculus of self-adjoint operators]
+    vi: [phép tính hàm của các toán tử tự liên hợp]
+  home: N12/04-unbounded-spectral-theorem/04-spub-multiplication
+  prerequisites: [unbounded-spectral-theorem, borel-functional-calculus, borel-measurable-function]
+  mathlib: none
+- id: strongly-commuting-operators
+  term:
+    en: strongly commuting operators
+    vi: các toán tử giao hoán mạnh
+  forms:
+    en: [commute strongly, strongly commuting]
+    vi: [giao hoán mạnh]
+  home: N12/04-unbounded-spectral-theorem/05-spub-commuting
+  prerequisites: [unbounded-spectral-theorem, projection-valued-measure]
+  mathlib: none
+- id: joint-spectral-measure
+  term:
+    en: joint spectral measure
+    vi: độ đo phổ đồng thời
+  forms:
+    en: [joint spectral measures, joint projection-valued measure]
+    vi: [các độ đo phổ đồng thời, độ đo giá trị phép chiếu đồng thời]
+  home: N12/04-unbounded-spectral-theorem/05-spub-commuting
+  prerequisites: [strongly-commuting-operators, projection-valued-measure]
+  mathlib: none
+- id: compact-resolvent
+  term:
+    en: compact resolvent
+    vi: giải thức compact
+  forms:
+    en: [compact resolvents]
+    vi: [các giải thức compact]
+  home: N12/04-unbounded-spectral-theorem/07-spub-compact-resolvent
+  prerequisites: [compact-operator, resolvent-set, unbounded-spectral-theorem, compact-spectral-theorem]
+  mathlib: none
+- id: h1-atom
+  term:
+    en: $H^1$ atom
+    vi: nguyên tử $H^1$
+  forms:
+    en: [$H^1$ atoms]
+    vi: [các nguyên tử $H^1$]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [lp-space]
+  mathlib: none
+- id: real-hardy-space
+  term:
+    en: real Hardy space
+    vi: không gian Hardy thực
+  forms:
+    en: [real Hardy spaces]
+    vi: [các không gian Hardy thực]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: atomic-decomposition
+  term:
+    en: atomic decomposition
+    vi: phân tích nguyên tử
+  forms:
+    en: [atomic decompositions]
+    vi: [các phân tích nguyên tử]
+  home: N13/08-hardy-spaces/02-hhs-atoms
+  prerequisites: [h1-atom]
+  mathlib: none
+- id: grand-maximal-function
+  term:
+    en: grand maximal function
+    vi: hàm cực đại lớn
+  forms:
+    en: [grand maximal functions]
+    vi: [các hàm cực đại lớn]
+  home: N13/08-hardy-spaces/04-hhs-maximal
+  prerequisites: [hardy-littlewood-maximal-function]
+  mathlib: none
+- id: h1-bmo-duality
+  term:
+    en: duality of $H^1$ and BMO
+    vi: tính đối ngẫu của $H^1$ và BMO
+  forms:
+    en: [duality between $H^1$ and BMO]
+    vi: [tính đối ngẫu giữa $H^1$ và BMO]
+  home: N13/08-hardy-spaces/06-hhs-duality
+  prerequisites: [real-hardy-space, bmo-space]
+  mathlib: none
+- id: div-curl-hardy
+  term:
+    en: div-curl theorem in $H^1$
+    vi: định lý div-curl trong $H^1$
+  forms:
+    en: [div-curl theorem]
+    vi: [định lý div-curl]
+  home: N13/08-hardy-spaces/07-hhs-div-curl
+  prerequisites: [real-hardy-space]
+  mathlib: none
+- id: weight-function
+  term:
+    en: weight function
+    vi: hàm trọng
+  forms:
+    en: [weight functions]
+    vi: [các hàm trọng]
+  home: N13/09-weights/01-hwt-opening
+  prerequisites: [locally-integrable-function]
+  mathlib: none
+- id: muckenhoupt-weight
+  term:
+    en: Muckenhoupt weight
+    vi: trọng Muckenhoupt
+  forms:
+    en: ['$A_p$ weight', '$A_p$ weights', Muckenhoupt weights]
+    vi: ['trọng $A_p$', các trọng Muckenhoupt]
+  home: N13/09-weights/02-hwt-condition
+  prerequisites: [weight-function]
+  mathlib: none
+- id: a1-weight
+  term:
+    en: '$A_1$ weight'
+    vi: 'trọng $A_1$'
+  forms:
+    en: ['$A_1$ weights']
+    vi: ['các trọng $A_1$']
+  home: N13/09-weights/02-hwt-condition
+  prerequisites: [muckenhoupt-weight, hardy-littlewood-maximal-function]
+  mathlib: none
+- id: reverse-holder-weight
+  term:
+    en: reverse Hölder property of weights
+    vi: tính chất Hölder ngược của trọng
+  forms:
+    en: [reverse Hölder property]
+    vi: [tính chất Hölder ngược]
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [muckenhoupt-weight, dyadic-cube]
+  mathlib: none
+- id: a-infinity-weight
+  term:
+    en: '$A_\infty$ weight'
+    vi: 'trọng $A_\infty$'
+  forms:
+    en: ['$A_\infty$ weights']
+    vi: ['các trọng $A_\infty$']
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [muckenhoupt-weight, reverse-holder-weight]
+  mathlib: none
+- id: doubling-measure
+  term:
+    en: doubling measure
+    vi: độ đo nhân đôi
+  forms:
+    en: [doubling measures]
+    vi: [các độ đo nhân đôi]
+  home: N13/09-weights/04-hwt-reverse-holder
+  prerequisites: [radon-measure]
+  mathlib: IsUnifLocDoublingMeasure
+- id: rubio-de-francia-algorithm
+  term:
+    en: Rubio de Francia algorithm
+    vi: thuật toán Rubio de Francia
+  forms:
+    en: []
+    vi: []
+  home: N13/09-weights/05-hwt-factors
+  prerequisites: [a1-weight]
+  mathlib: none
+- id: jones-factorization
+  term:
+    en: Jones factorization
+    vi: phân tích Jones
+  forms:
+    en: []
+    vi: []
+  home: N13/09-weights/05-hwt-factors
+  prerequisites: [a1-weight, rubio-de-francia-algorithm]
+  mathlib: none
+- id: extrapolation-theorem-weights
+  term:
+    en: extrapolation theorem for weights
+    vi: định lý ngoại suy cho trọng
+  forms:
+    en: [extrapolation theorem]
+    vi: [định lý ngoại suy]
+  home: N13/09-weights/07-hwt-extrapolation
+  prerequisites: [muckenhoupt-weight, rubio-de-francia-algorithm]
+  mathlib: none
+- id: sparse-family
+  term:
+    en: sparse family
+    vi: họ thưa
+  forms:
+    en: [sparse families]
+    vi: [các họ thưa]
+  home: N13/09-weights/08-hwt-sharp
+  prerequisites: [dyadic-cube]
+  mathlib: none
+- id: invariant-sigma-algebra
+  term:
+    en: invariant σ-algebra
+    vi: σ-đại số bất biến
+  forms:
+    en: [invariant σ-algebras]
+    vi: [các σ-đại số bất biến]
+  home: N16/03-ergodic-theorems/01-bkh-opening
+  prerequisites: [measure-preserving-system, sigma-algebra]
+  mathlib: none
+- id: mean-ergodic-theorem
+  term:
+    en: mean ergodic theorem
+    vi: định lý ergodic trung bình
+  forms:
+    en: [mean ergodic theorems]
+    vi: [các định lý ergodic trung bình]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [birkhoff-average, koopman-operator]
+  mathlib: ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection
+- id: dynamical-coboundary
+  term:
+    en: coboundary of a system
+    vi: đối bờ của hệ
+  forms:
+    en: [coboundary, coboundaries]
+    vi: [đối bờ, các đối bờ]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: maximal-ergodic-theorem
+  term:
+    en: maximal ergodic theorem
+    vi: định lý ergodic cực đại
+  forms:
+    en: [maximal ergodic theorems]
+    vi: [các định lý ergodic cực đại]
+  home: N16/03-ergodic-theorems/04-bkh-maximal
+  prerequisites: [birkhoff-average]
+  mathlib: setIntegral_support_birkhoffMax_nonneg
+- id: pointwise-ergodic-theorem
+  term:
+    en: pointwise ergodic theorem
+    vi: định lý ergodic từng điểm
+  forms:
+    en: [Birkhoff's ergodic theorem, pointwise ergodic theorems]
+    vi: [định lý ergodic của Birkhoff]
+  home: N16/03-ergodic-theorems/05-bkh-pointwise
+  prerequisites: [birkhoff-average, invariant-sigma-algebra, maximal-ergodic-theorem]
+  mathlib: none
+- id: normal-number
+  term:
+    en: normal number
+    vi: số chuẩn tắc
+  forms:
+    en: [normal, normal numbers]
+    vi: [chuẩn tắc, các số chuẩn tắc]
+  home: N16/03-ergodic-theorems/06-bkh-ergodic
+  prerequisites: [pointwise-ergodic-theorem, ergodic-system]
+  mathlib: none
+- id: subadditive-sequence
+  term:
+    en: subadditive sequence
+    vi: dãy dưới cộng tính
+  forms:
+    en: [subadditive sequences]
+    vi: [các dãy dưới cộng tính]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: []
+  mathlib: Subadditive
+- id: subadditive-ergodic-theorem
+  term:
+    en: subadditive ergodic theorem
+    vi: định lý ergodic dưới cộng tính
+  forms:
+    en: [Kingman's subadditive ergodic theorem]
+    vi: [định lý ergodic dưới cộng tính của Kingman]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [subadditive-sequence, pointwise-ergodic-theorem]
+  mathlib: none
+- id: top-lyapunov-exponent
+  term:
+    en: top Lyapunov exponent
+    vi: số mũ Lyapunov lớn nhất
+  forms:
+    en: [top Lyapunov exponents]
+    vi: [các số mũ Lyapunov lớn nhất]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [lyapunov-exponent, subadditive-ergodic-theorem]
+  mathlib: none
+- id: mixing-system
+  term:
+    en: mixing system
+    vi: hệ trộn
+  forms:
+    en: [mixing systems, strongly mixing]
+    vi: [các hệ trộn, trộn mạnh]
+  home: N16/04-mixing/03-wmx-mixing
+  prerequisites: [ergodic-system, koopman-operator]
+  mathlib: none
+- id: convergence-in-density
+  term:
+    en: convergence in density
+    vi: hội tụ theo mật độ
+  forms:
+    en: [converge in density, converges in density]
+    vi: [sự hội tụ theo mật độ]
+  home: N16/04-mixing/04-wmx-weak
+  prerequisites: []
+  mathlib: none
+- id: weakly-mixing-system
+  term:
+    en: weakly mixing system
+    vi: hệ trộn yếu
+  forms:
+    en: [weakly mixing systems, weakly mixing, weak mixing]
+    vi: [các hệ trộn yếu, trộn yếu]
+  home: N16/04-mixing/04-wmx-weak
+  prerequisites: [ergodic-system, mixing-system, convergence-in-density]
+  mathlib: none
+- id: eigenfunction-of-system
+  term:
+    en: eigenfunction of a system
+    vi: hàm riêng của hệ
+  forms:
+    en: [eigenfunctions of a system]
+    vi: [các hàm riêng của hệ]
+  home: N16/04-mixing/05-wmx-eigenfunctions
+  prerequisites: [koopman-operator, weakly-mixing-system]
+  mathlib: none
+- id: van-der-corput-difference
+  term:
+    en: van der Corput difference lemma
+    vi: bổ đề sai phân van der Corput
+  forms:
+    en: [the difference lemma of van der Corput]
+    vi: [bổ đề sai phân của van der Corput]
+  home: N16/04-mixing/06-wmx-orders
+  prerequisites: []
+  mathlib: none
+- id: mixing-of-order-k
+  term:
+    en: mixing of order k
+    vi: trộn bậc k
+  forms:
+    en: [mixing of each order, mixing of higher order]
+    vi: [trộn mọi bậc, trộn bậc cao]
+  home: N16/04-mixing/06-wmx-orders
+  prerequisites: [mixing-system]
+  mathlib: none
+- id: cutting-and-stacking
+  term:
+    en: cutting and stacking
+    vi: cắt và xếp chồng
+  forms:
+    en: [cut and stacked]
+    vi: [phép cắt và xếp chồng]
+  home: N16/04-mixing/07-wmx-chacon
+  prerequisites: [measure-preserving-map]
+  mathlib: none
+- id: chacon-map
+  term:
+    en: Chacon's map
+    vi: phép biến đổi Chacon
+  forms:
+    en: [the map of Chacon]
+    vi: [phép biến đổi của Chacon]
+  home: N16/04-mixing/07-wmx-chacon
+  prerequisites: [cutting-and-stacking, weakly-mixing-system, mixing-system]
+  mathlib: none
+- id: oscillatory-integral
+  term:
+    en: oscillatory integral
+    vi: tích phân dao động
+  forms:
+    en: [oscillatory integrals]
+    vi: [các tích phân dao động]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [critical-point]
+  mathlib: none
+- id: nonstationary-phase
+  term:
+    en: nonstationary phase
+    vi: phương pháp pha không dừng
+  forms:
+    en: [method of nonstationary phase]
+    vi: [pha không dừng]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: van-der-corput-lemma
+  term:
+    en: van der Corput lemma
+    vi: bổ đề van der Corput
+  forms:
+    en: [van der Corput's lemma]
+    vi: []
+  home: N13/10-oscillatory-integrals/03-hos-van-der-corput
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: stationary-phase
+  term:
+    en: stationary phase
+    vi: phương pháp pha dừng
+  forms:
+    en: [method of stationary phase]
+    vi: [pha dừng]
+  home: N13/10-oscillatory-integrals/04-hos-stationary-phase
+  prerequisites: [oscillatory-integral, nonstationary-phase]
+  mathlib: none
+- id: spherical-maximal-function
+  term:
+    en: spherical maximal function
+    vi: hàm cực đại mặt cầu
+  forms:
+    en: [spherical maximal functions]
+    vi: [các hàm cực đại mặt cầu]
+  home: N13/10-oscillatory-integrals/09-hos-spherical
+  prerequisites: [hardy-littlewood-maximal-function, surface-measure]
+  mathlib: none
+- id: restriction-problem-fourier
+  term:
+    en: restriction problem for the Fourier transform
+    vi: bài toán hạn chế biến đổi Fourier
+  forms:
+    en: [restriction problem]
+    vi: [bài toán hạn chế]
+  home: N13/11-restriction/01-hrs-opening
+  prerequisites: [lp-space]
+  mathlib: none
+- id: extension-operator-fourier
+  term:
+    en: extension operator of a surface
+    vi: toán tử thác triển của một mặt
+  forms:
+    en: [extension operators of surfaces]
+    vi: [các toán tử thác triển của các mặt]
+  home: N13/11-restriction/02-hrs-tt-star
+  prerequisites: [surface-measure, restriction-problem-fourier]
+  mathlib: none
+- id: tt-star-method
+  term:
+    en: $TT^*$ method
+    vi: phương pháp $TT^*$
+  forms:
+    en: [$TT^*$ methods]
+    vi: [các phương pháp $TT^*$]
+  home: N13/11-restriction/02-hrs-tt-star
+  prerequisites: [extension-operator-fourier, adjoint-operator]
+  mathlib: none
+- id: knapp-example
+  term:
+    en: Knapp example
+    vi: ví dụ Knapp
+  forms:
+    en: [Knapp examples]
+    vi: [các ví dụ Knapp]
+  home: N13/11-restriction/03-hrs-necessary
+  prerequisites: [extension-operator-fourier]
+  mathlib: none
+- id: stein-tomas-theorem
+  term:
+    en: Stein-Tomas theorem
+    vi: định lý Stein-Tomas
+  forms:
+    en: [theorem of Stein and Tomas]
+    vi: [định lý của Stein và Tomas]
+  home: N13/11-restriction/04-hrs-stein-tomas
+  prerequisites: [tt-star-method, hardy-littlewood-sobolev-inequality]
+  mathlib: none
+- id: bochner-riesz-mean
+  term:
+    en: Bochner-Riesz mean
+    vi: trung bình Bochner-Riesz
+  forms:
+    en: [Bochner-Riesz means]
+    vi: [các trung bình Bochner-Riesz]
+  home: N13/11-restriction/07-hrs-bochner-riesz
+  prerequisites: [fourier-multiplier]
+  mathlib: none
+- id: kakeya-needle-problem
+  term:
+    en: Kakeya needle problem
+    vi: bài toán cây kim Kakeya
+  forms:
+    en: [needle problem of Kakeya]
+    vi: [bài toán cây kim]
+  home: N13/12-kakeya/01-hkk-opening
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: besicovitch-set
+  term:
+    en: Besicovitch set
+    vi: tập Besicovitch
+  forms:
+    en: [Besicovitch sets]
+    vi: [các tập Besicovitch]
+  home: N13/12-kakeya/01-hkk-opening
+  prerequisites: [null-set-of-measure]
+  mathlib: none
+- id: perron-tree
+  term:
+    en: Perron tree
+    vi: cây Perron
+  forms:
+    en: [Perron trees]
+    vi: [các cây Perron]
+  home: N13/12-kakeya/02-hkk-perron
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: nikodym-set
+  term:
+    en: Nikodym set
+    vi: tập Nikodym
+  forms:
+    en: [Nikodym sets]
+    vi: [các tập Nikodym]
+  home: N13/12-kakeya/04-hkk-rectangles
+  prerequisites: [lebesgue-measure]
+  mathlib: none
+- id: kakeya-maximal-function
+  term:
+    en: Kakeya maximal function
+    vi: hàm cực đại Kakeya
+  forms:
+    en: [Kakeya maximal functions]
+    vi: [các hàm cực đại Kakeya]
+  home: N13/12-kakeya/05-hkk-maximal
+  prerequisites: [hardy-littlewood-maximal-function, surface-measure]
+  mathlib: none
+- id: ball-multiplier-theorem
+  term:
+    en: ball multiplier theorem
+    vi: định lý nhân tử hình cầu
+  forms:
+    en: [Fefferman's ball multiplier theorem]
+    vi: [định lý Fefferman về nhân tử hình cầu]
+  home: N13/12-kakeya/07-hkk-ball
+  prerequisites: [lp-multiplier, perron-tree]
+  mathlib: none
+- id: kakeya-set-conjecture
+  term:
+    en: Kakeya set conjecture
+    vi: giả thuyết tập Kakeya
+  forms:
+    en: [Kakeya conjecture]
+    vi: [giả thuyết Kakeya]
+  home: N13/12-kakeya/08-hkk-higher
+  prerequisites: [besicovitch-set, hausdorff-dimension]
+  mathlib: none
+- id: strongly-continuous-unitary-group
+  term:
+    en: strongly continuous unitary group
+    vi: nhóm unita liên tục mạnh
+  forms:
+    en: [strongly continuous unitary groups, one-parameter unitary group, one-parameter unitary groups]
+    vi: [các nhóm unita liên tục mạnh, nhóm unita một tham số]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [unitary-operator]
+  mathlib: none
+- id: unitary-group-generator
+  term:
+    en: generator of a unitary group
+    vi: toán tử sinh của nhóm unita
+  forms:
+    en: [generators of unitary groups]
+    vi: [toán tử sinh]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [strongly-continuous-unitary-group, self-adjoint-operator]
+  mathlib: none
+- id: stone-theorem
+  term:
+    en: Stone's theorem
+    vi: định lý Stone
+  forms:
+    en: [Stone theorem]
+    vi: []
+  home: N12/05-stone-theorem/04-ston-stone
+  prerequisites: [strongly-continuous-unitary-group, unitary-group-generator, self-adjoint-operator]
+  mathlib: none
+- id: wiener-theorem-atoms
+  term:
+    en: Wiener's theorem on atoms
+    vi: định lý Wiener về các nguyên tử
+  forms:
+    en: [Wiener's theorem]
+    vi: [định lý Wiener]
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [finite-measure, fourier-transform, point-spectrum]
+  mathlib: none
+- id: rage-theorem
+  term:
+    en: RAGE theorem
+    vi: định lý RAGE
+  forms:
+    en: []
+    vi: []
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [wiener-theorem-atoms, compact-operator, continuous-spectrum]
+  mathlib: none
+- id: trotter-product-self-adjoint
+  term:
+    en: Trotter product formula for self-adjoint operators
+    vi: công thức tích Trotter cho toán tử tự liên hợp
+  forms:
+    en: [Trotter product formula, Trotter formula]
+    vi: [công thức tích Trotter, công thức Trotter]
+  home: N12/05-stone-theorem/07-ston-trotter
+  prerequisites: [stone-theorem, self-adjoint-operator]
   mathlib: none

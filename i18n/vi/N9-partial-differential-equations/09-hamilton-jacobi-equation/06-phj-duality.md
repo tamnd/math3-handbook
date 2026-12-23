@@ -1,7 +1,7 @@
 ---
 title: "Từ H đến L"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/06-phj-duality.md
-source_hash: "d1fd4a56"
+source_hash: "1dffb283"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Khi $n = 1$ và $q$ cố định, $p \cdot q - H(p)$ là độ cao của đườ
 Cho $H(p) = \frac{|p|^a}{a}$ với $a > 1$, và cho $b$ là số thỏa mãn $\frac1a + \frac1b = 1$. Với $|p| = r$ cố định, tích $p \cdot q$ không vượt quá $r|q|$, với dấu bằng nếu $p$ cùng hướng với $q$. Hàm $r|q| - \frac{r^a}{a}$ lớn nhất tại $r^{a - 1} = |q|$. Điều này cho $L(q) = r^a \big( 1 - \frac1a \big) = \frac{|q|^b}{b}$, vì $r^a = |q|^{a/(a - 1)} = |q|^b$. Vậy @eq:phj-young là bất đẳng thức Young. Với $a = 2$ ta có $L = H$.
 :::
 
-::: proposition prop:phj-duality (L xác định H)
+::: proposition prop:phj-duality (L xác định H) {lean="none: Mathlib has no Legendre transform of a convex superlinear function with the duality H = L*"}
 Cho $H \colon \mathbb{R}^n \to \mathbb{R}$ lồi và siêu tuyến tính.
 
 1. Cực đại trong @eq:phj-lagrangian tồn tại với mỗi $q$, và $L$ lồi và siêu tuyến tính.

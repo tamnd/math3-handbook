@@ -1,0 +1,10 @@
+key: polya1918
+type: article
+authors: [Georg Pólya]
+title: Über die Verteilung der quadratischen Reste und Nichtreste
+journal: Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse
+year: 1918
+pages: 21-29
+url: https://eudml.org/doc/59009
+open: true
+note: In German. Bounds the sums of a primitive character modulo k by a constant times the square root of k times log k, with the Fourier series of the sums.

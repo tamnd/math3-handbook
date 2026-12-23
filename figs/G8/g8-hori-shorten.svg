@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="197.61pt" viewBox="0 0 378.1 197.61">
 <!-- figure g8-hori-shorten from figs/G8/g8-hori-shorten.py, function picture; fig:hori-shorten -->
-<metadata id="m3-figure">{"name": "g8-hori-shorten", "source": "figs/G8/g8-hori-shorten.py", "function": "picture", "labels": ["fig:hori-shorten"], "sha256": "0d28e586ba193afaad35f49284050b6207cbd492a02a4d2705c945f2d664d8f6", "alt": "Two pictures of a hilly square pattern with level lines around the tops. On the left five wavy lines from the lower left to the upper right become smoother. On the right a smooth line runs between two tops, and a dashed straight line runs over a top."}</metadata>
+<metadata id="m3-figure">{"name": "g8-hori-shorten", "source": "figs/G8/g8-hori-shorten.py", "function": "picture", "labels": ["fig:hori-shorten"], "sha256": "209027c67601e3ba09d8633e9c412018cac866b83b7bedd1f0d6fe06e980311b", "alt": "Two pictures of a hilly square pattern with level lines around the tops. On the left five wavy lines from the lower left to the upper right become smoother. On the right a smooth line runs between two tops, and a dashed straight line runs over a top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

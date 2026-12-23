@@ -1,7 +1,7 @@
 ---
 title: "Một phép thử cho tính bất khả quy"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/06-vdim-irreducible.md
-source_hash: "3dd134c4"
+source_hash: "cd0418dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ I = \{ (x, a) \in \mathbb{P}^n \times \mathbb{P}^n : a_0x_0 + \dots + a_nx_n 
 Thớ của phép chiếu thứ hai trên $a$ là chính siêu phẳng đó, một $\mathbb{P}^{n - 1}$. Vậy ta chờ đợi rằng $I$ bất khả quy có số chiều $n + (n - 1) = 2n - 1$. Với $n = 1$ điều này đúng: $I$ là đồ thị của $[a_0 : a_1] \mapsto [-a_1 : a_0]$, một đường cong đẳng cấu với $\mathbb{P}^1$.
 :::
 
-::: theorem thm:vdim-irreducible (Bất khả quy nhờ các thớ)
+::: theorem thm:vdim-irreducible (Bất khả quy nhờ các thớ) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so this criterion for irreducibility has no statement there"}
 Cho $\varphi : X \to Y$ là một cấu xạ toàn ánh của các đa tạp tựa xạ ảnh chuyển các tập đóng thành các tập đóng, chẳng hạn với $X$ xạ ảnh (@cor:mrat-image). Giả sử rằng $Y$ bất khả quy và mọi thớ của $\varphi$ bất khả quy và có cùng số chiều $e$. Khi đó $X$ bất khả quy, và $\dim X = \dim Y + e$.
 :::
 
@@ -48,7 +48,7 @@ Một ma trận có hạng $1$ và cỡ $2 \times 3$ có bao nhiêu tham số? N
 Các ma trận $2 \times 3$ theo hạng, vẽ phác. Ma trận không là một điểm, các ma trận có hạng nhiều nhất là $1$ lập thành một đa tạp có số chiều $4$, và tất cả các ma trận lập thành $\mathbb{A}^6$.
 :::
 
-::: proposition prop:vdim-determinantal (Số chiều của các đa tạp định thức)
+::: proposition prop:vdim-determinantal (Số chiều của các đa tạp định thức) {lean="none: Mathlib has the variety of matrices of rank at most r only as a set, without its irreducibility and the dimension r(m + n - r)"}
 Cho $0 \le r \le \min(m, n)$. Đa tạp $M_r \subseteq \mathbb{A}^{mn}$ bất khả quy, và
 $$ \dim M_r = r(m + n - r) , \qquad mn - \dim M_r = (m - r)(n - r) . $$ {#eq:vdim-determinantal}
 :::

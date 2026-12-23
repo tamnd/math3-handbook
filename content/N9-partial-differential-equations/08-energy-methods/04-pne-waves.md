@@ -13,7 +13,7 @@ The first part is the *kinetic energy* and the second part is the *potential ene
 We put $c = 1$, since $v(x, s) = u(x, \frac sc)$ has the speed $1$ (@eq:pwv-scale). Let $T > 0$. The problem is
 $$ u_{tt} - \Delta u = f \ \text{ in } U \times (0, T] , \qquad u = b \ \text{ on } \partial U \times [0, T] , \qquad u = g , \ u_t = h \ \text{ at } t = 0 . $$ {#eq:pne-wave-problem}
 
-::: theorem thm:pne-wave-uniqueness (Waves on a bounded set)
+::: theorem thm:pne-wave-uniqueness (Waves on a bounded set) {lean="none: needs the divergence theorem on a bounded domain for the energy identity, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, and let $u$ be of class $C^2$ on $\bar U \times [0, T]$.
 
 1. Let $u_{tt} = \Delta u$. If $u_t = 0$ on $\partial U \times [0, T]$, or $\partial_\nu u = 0$ there, then $E$ is constant.

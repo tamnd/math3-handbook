@@ -6,7 +6,7 @@ title: The boundary point
 
 Let $u$ be harmonic on $U$ and not constant, and let it have its maximum over $\bar U$ at a boundary point $z$. When we move from $z$ into $U$, the function decreases. So its derivative in the direction of $\nu$ is at least $0$. Hopf's lemma says more: it is positive.
 
-::: theorem thm:plp-hopf (Hopf's boundary point lemma)
+::: theorem thm:plp-hopf (Hopf's boundary point lemma) {lean="none: Mathlib has no Hopf boundary point lemma and no interior ball condition"}
 Let $B = B(c, R)$, let $z \in \partial B$ and $\nu = (z - c)/R$. Let $u$ be of class $C^2$ on $B$ and continuous on $B \cup \{z\}$, with $\Delta u \ge 0$ on $B$ and
 $$ u(x) < u(z) \quad \text{for all } x \in B . $$
 Then
@@ -54,7 +54,7 @@ For a steady temperature, $h = 0$ means a boundary that lets no heat through. If
 
 We say that $U$ has an interior ball at $z \in \partial U$ if there is a ball $B \subseteq U$ with $z \in \partial B$. If $\partial U$ is of class $C^1$, the tangent planes of $\partial B$ and $\partial U$ at $z$ agree. So the outward normals of $B$ and $U$ at $z$ agree too. A boundary of class $C^2$ has an interior ball at each point [@gilbargtrudinger2001, Section 3.2].
 
-::: corollary cor:plp-neumann (Uniqueness up to a constant)
+::: corollary cor:plp-neumann (Uniqueness up to a constant) {lean="none: needs the Green identities on a domain with a normal derivative, which Mathlib does not have"}
 Let $U$ be bounded, open and connected, with a boundary of class $C^1$ and an interior ball at each boundary point. Let $u_1$ and $u_2$ solve the Neumann problem @eq:plp-neumann with the same data $f$ and $h$. Then $u_1 - u_2$ is constant.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Điểm biên"
 source: content/N9-partial-differential-equations/03-laplace-equation/04-plp-hopf.md
-source_hash: "ec2c9c84"
+source_hash: "1b628a13"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $u$ điều hòa trên $U$ và không là hằng, và cho hàm này đạt cực đại trên $\bar U$ tại một điểm biên $z$. Khi ta đi từ $z$ vào trong $U$, hàm giảm. Vậy đạo hàm của nó theo hướng $\nu$ lớn hơn hay bằng $0$. Bổ đề Hopf nói nhiều hơn: đạo hàm đó dương.
 
-::: theorem thm:plp-hopf (Bổ đề điểm biên của Hopf)
+::: theorem thm:plp-hopf (Bổ đề điểm biên của Hopf) {lean="none: Mathlib has no Hopf boundary point lemma and no interior ball condition"}
 Cho $B = B(c, R)$, cho $z \in \partial B$ và $\nu = (z - c)/R$. Cho $u$ lớp $C^2$ trên $B$ và liên tục trên $B \cup \{z\}$, với $\Delta u \ge 0$ trên $B$ và
 $$ u(x) < u(z) \quad \text{với mọi } x \in B . $$
 Khi đó
@@ -58,7 +58,7 @@ Với một nhiệt độ dừng, $h = 0$ có nghĩa là biên không cho nhiệ
 
 Ta nói $U$ có một hình cầu trong tại $z \in \partial U$ nếu có một hình cầu $B \subseteq U$ với $z \in \partial B$. Nếu $\partial U$ thuộc lớp $C^1$ thì các mặt phẳng tiếp xúc của $\partial B$ và $\partial U$ tại $z$ trùng nhau. Vậy các pháp tuyến ngoài của $B$ và $U$ tại $z$ cũng trùng nhau. Một biên lớp $C^2$ có một hình cầu trong tại mỗi điểm [@gilbargtrudinger2001, Section 3.2].
 
-::: corollary cor:plp-neumann (Tính duy nhất sai khác một hằng số)
+::: corollary cor:plp-neumann (Tính duy nhất sai khác một hằng số) {lean="none: needs the Green identities on a domain with a normal derivative, which Mathlib does not have"}
 Cho $U$ bị chặn, mở và liên thông, với biên lớp $C^1$ và một hình cầu trong tại mỗi điểm biên. Cho $u_1$ và $u_2$ là nghiệm của bài toán Neumann @eq:plp-neumann với cùng dữ kiện $f$ và $h$. Khi đó $u_1 - u_2$ là hằng.
 :::
 

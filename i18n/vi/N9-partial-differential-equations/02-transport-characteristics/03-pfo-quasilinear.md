@@ -1,7 +1,7 @@
 ---
 title: "Phương trình tựa tuyến tính"
 source: content/N9-partial-differential-equations/02-transport-characteristics/03-pfo-quasilinear.md
-source_hash: "9ca69fbd"
+source_hash: "e4633d2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Như vậy $n - 1$ cột đầu sinh ra không gian tiếp xúc của mặt, và
 Các đường thẳng đặc trưng của $u_x + \frac12 u_y = 0$. (a) Đường cong đậm cắt mỗi đường thẳng mà nó gặp đúng một lần, theo một hướng khác với hướng của đường thẳng. Vậy các giá trị của nó xác định $u$ trên các đường thẳng này. (b) Đường cong đậm là một trong các đường thẳng. Các giá trị của nó phải là hằng, và chúng không nói gì về $u$ trên các đường thẳng khác.
 :::
 
-::: theorem thm:pfo-local (Sự tồn tại và tính duy nhất địa phương)
+::: theorem thm:pfo-local (Sự tồn tại và tính duy nhất địa phương) {lean="none: Mathlib has no method of characteristics for a quasilinear first-order equation"}
 Cho $n \ge 2$, cho $a$ và $c$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n \times \mathbb{R}$, và cho $\gamma \colon V \to \mathbb{R}^n$ và $g \colon V \to \mathbb{R}$ thuộc lớp $C^1$ trên tập mở $V \subseteq \mathbb{R}^{n-1}$, với $(\gamma(y), g(y)) \in W$ khi $y \in V$. Cho dữ kiện không đặc trưng tại $y_0 \in V$. Khi đó có một tập mở $V_0 \subseteq V$ với $y_0 \in V_0$ và một tập mở $N \subseteq \mathbb{R}^n$ với $\gamma(V_0) \subseteq N$ có tính chất sau. Có đúng một hàm $C^1$ $u \colon N \to \mathbb{R}$ thỏa mãn @eq:pfo-quasilinear trong $N$, với $(x, u(x)) \in W$, và $u(\gamma(y)) = g(y)$ với mọi $y \in V_0$.
 :::
 
