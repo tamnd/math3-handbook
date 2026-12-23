@@ -1,0 +1,11 @@
+key: grothendieck1967
+type: article
+authors: [Alexander Grothendieck]
+title: "Éléments de géométrie algébrique IV : Étude locale des schémas et des morphismes de schémas, quatrième partie"
+journal: Publications Mathématiques de l'IHÉS
+volume: 32
+year: 1967
+pages: 5-361
+doi: 10.1007/bf02732123
+open: true
+note: In French, written with the collaboration of Jean Dieudonné. Section 16 has the sheaf of differentials, Section 17 smooth, unramified and étale morphisms, with the definition by infinitesimal lifting in 17.3.1.

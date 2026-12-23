@@ -2657,6 +2657,8 @@ symbols:
         meaning: the completion of a number field K at a prime p of K, a finite extension of Q_p
       - scope: N12/02-self-adjointness
         meaning: the deficiency subspaces K_+ = ker(A* - i) and K_- = ker(A* + i) of a symmetric operator A
+      - scope: G13/10-smooth-morphisms
+        meaning: 'a canonical divisor K_X of a smooth scheme over a field'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3620,6 +3622,8 @@ symbols:
         meaning: the harmonic function on Omega \ D with the value 1 on the boundary of the disc D and 0 on the boundary of Omega, as \omega_\Omega
       - scope: C6/04-filters
         meaning: 'the end omega_p of the passband, the start omega_s of the stopband, and the cutoff omega_c'
+      - scope: G13/10-smooth-morphisms
+        meaning: 'the canonical sheaf \omega_{X/S} of a smooth morphism, or \omega_X over a field'
   # N2 Multivariable Calculus, Chapter 12
   - latex: 'ds'
     meaning: the arc length element of a curve, the speed times dt
@@ -8479,6 +8483,8 @@ symbols:
     local:
       - scope: C6/05-z-transform
         meaning: 'the edge Omega_c of a filter in continuous time'
+      - scope: G13/10-smooth-morphisms
+        meaning: 'the module of Kähler differentials \Omega_{B/A} of an algebra, or the sheaf of differentials \Omega_{X/S} of a morphism of schemes'
   # F5 Computability, Chapter 13
   - latex: 'x_{.}(.)'
     meaning: the Pell sequence x_n(a), with x_n(a) + y_n(a) sqrt(a^2 - 1) = (a + sqrt(a^2 - 1))^n
@@ -10677,6 +10683,8 @@ symbols:
         meaning: the degree of the checks in a Tanner graph, or a bound for it, and the degree of a regular graph
       - scope: A10
         meaning: 'the differential of a complex'
+      - scope: G13/10-smooth-morphisms
+        meaning: 'the universal derivation B -> \Omega_{B/A}'
   # P4 Stochastic Processes, Chapter 3, symbol tables
   - latex: 'h_N'
     meaning: the hitting probability on the state space cut at the state N
@@ -12691,6 +12699,11 @@ symbols:
   - latex: 'A[I/f]'
     meaning: the subring of A_f that A and the fractions a/f with a in I generate
     concept: blow-up-of-subscheme
+    volume: G13
+  # G13 Schemes, Chapter 10
+  - latex: '\mathcal{I}/\mathcal{I}^2'
+    meaning: the conormal sheaf of a closed immersion with the sheaf of ideals I
+    concept: conormal-sheaf
     volume: G13
   # N13 Harmonic Analysis, Chapter 2
   - latex: 'L^{p,q}(\mu)'
