@@ -340,6 +340,8 @@ symbols:
         meaning: the binary code of a Tanner graph G, as C(G)
       - scope: G7/02-projective-varieties
         meaning: the affine cone over a projective variety X, as C(X)
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the constant of the theorem of Siegel, which the proof does not compute'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -733,6 +735,8 @@ symbols:
         meaning: the resolvent (z - A)^{-1}
       - scope: N13/07-bmo
         meaning: the diagonal part R(b, f) of a product, the sum of the products of the pieces with nearly equal frequencies
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the number of representations of n as a prime plus a squarefree number, as R(n)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -5125,6 +5129,8 @@ symbols:
         meaning: the class number of the quadratic field with discriminant d
       - scope: P4/12-continuous-martingales
         meaning: 'the joint density of the maximum and the end value, or the radial function of the recurrence proof'
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the class number of a discriminant D, as h(D)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -5621,6 +5627,8 @@ symbols:
         meaning: the prime element 1 - zeta over p, where zeta is a primitive p-th root of unity
       - scope: N11/12-elliptic-systems
         meaning: the first constant of Lamé, the factor of the divergence in the stress
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the residue at 1 of a product of L-functions'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5728,6 +5736,8 @@ symbols:
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
       - scope: N9/10-conservation-laws
         meaning: the flux between two cells with the values a and b
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the product of four L-functions'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -6388,6 +6398,8 @@ symbols:
         meaning: the quadratic Cremona transformation of the projective plane
       - scope: G12
         meaning: 'the Killing form of a Lie algebra, tr(ad X ad Y)'
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -8799,6 +8811,8 @@ symbols:
     volume: C4
     local:
       - scope: T3/06-zero-free-regions
+        meaning: 'the exceptional zero'
+      - scope: T3/08-siegel-walfisz
         meaning: 'the exceptional zero'
   - latex: '\beta_2'
     meaning: the weight of the mean of the squares of the gradients in Adam
@@ -13257,3 +13271,8 @@ symbols:
   - latex: '\mathcal{I}\mathcal{O}_T'
     meaning: the ideal sheaf of the inverse image of a closed subscheme under a morphism from T
     volume: G13
+  # T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
+  - latex: 'b(.)'
+    meaning: the coefficients of a product of four L-functions, as b(n)
+    concept: siegel-theorem-l-functions
+    volume: T3
