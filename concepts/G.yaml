@@ -10357,6 +10357,56 @@
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
   mathlib: none
+- id: continuous-representation
+  term:
+    en: continuous representation
+    vi: biểu diễn liên tục
+  forms:
+    en: [continuous representations]
+    vi: [các biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [lie-group, continuous-map, vector-space]
+  mathlib: none
+- id: character-of-compact-group
+  term:
+    en: character of a continuous representation
+    vi: đặc trưng của biểu diễn liên tục
+  forms:
+    en: [characters of continuous representations]
+    vi: [các đặc trưng của biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [continuous-representation, trace]
+  mathlib: FDRep.character
+- id: harmonic-polynomial
+  term:
+    en: harmonic polynomial
+    vi: đa thức điều hòa
+  forms:
+    en: [harmonic polynomials]
+    vi: [các đa thức điều hòa]
+  home: G12/06-representations-su2/06-sutw-harmonics
+  prerequisites: [laplacian, harmonic-function]
+  mathlib: none
+- id: wigner-matrix
+  term:
+    en: Wigner matrix
+    vi: ma trận Wigner
+  forms:
+    en: [Wigner matrices]
+    vi: [các ma trận Wigner]
+  home: G12/06-representations-su2/07-sutw-wigner
+  prerequisites: [continuous-representation, matrix-of-map]
+  mathlib: none
+- id: self-dual-type
+  term:
+    en: type of a self-dual representation
+    vi: kiểu của biểu diễn tự đối ngẫu
+  forms:
+    en: [types of self-dual representations]
+    vi: [các kiểu của biểu diễn tự đối ngẫu]
+  home: G12/06-representations-su2/08-sutw-types
+  prerequisites: [continuous-representation, bilinear-form, dual-space]
+  mathlib: none
 - id: functor-of-points
   term:
     en: functor of points
