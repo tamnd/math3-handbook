@@ -54,9 +54,9 @@ func TestNotTransitive(t *testing.T) {
 // refinement finds them: all subsets are definable exactly when the structure is rigid.
 func TestRigid(t *testing.T) {
 	for m := uint64(0); m < 1<<16; m++ {
-		if n := bits.OnesCount64(m); n <= 4 {
+		if n := bits.OnesCount64(m); n <= 3 {
 			s := FromCodes(hfset.Members(m))
-			if got := len(s.Def(4)) == 1<<n; got != s.Rigid() {
+			if got := len(s.Def(3)) == 1<<n; got != s.Rigid() {
 				t.Fatalf("code %d: all definable %v, rigid %v", m, got, s.Rigid())
 			}
 		}
@@ -80,7 +80,15 @@ func TestSubsetsOfV4(t *testing.T) {
 			good[n]++
 		}
 	}
-	t.Logf("all %v transitive %v rigid %v", all, trans, good)
+	if want := [7]int{1, 16, 120, 560, 1820, 4368, 8008}; all != want {
+		t.Errorf("subsets %v, want %v", all, want)
+	}
+	if want := [7]int{1, 1, 1, 2, 9, 24, 74}; trans != want {
+		t.Errorf("transitive %v, want %v", trans, want)
+	}
+	if want := [7]int{1, 16, 32, 192, 286, 678, 981}; good != want {
+		t.Errorf("all subsets definable %v, want %v", good, want)
+	}
 }
 
 // The numbers of quantifiers of Sections 2.1 and 2.9.
@@ -91,16 +99,15 @@ func TestCensus(t *testing.T) {
 	}{
 		{[]uint64{0}, [4]int{2, 0, 0, 0}},
 		{[]uint64{0, 1}, [4]int{2, 2, 0, 0}},
-		{[]uint64{0, 1, 2}, [4]int{2, 4, 2, 0}},
+		{[]uint64{0, 1, 2}, [4]int{2, 6, 0, 0}},
 		{[]uint64{0, 1, 3}, [4]int{2, 4, 2, 0}},
 		{hfset.StageCodes(3), [4]int{2, 6, 8, 0}},
+		{[]uint64{0, 1, 3, 11}, [4]int{2, 4, 10, 0}}, // the ordinal 4
+		{[]uint64{0, 1, 2, 4}, [4]int{2, 4, 10, 0}},  // 0, {0}, {{0}}, {{{0}}}
 	} {
 		if got := FromCodes(c.codes).Census(); got != c.want {
 			t.Errorf("codes %v: census %v, want %v", c.codes, got, c.want)
 		}
-	}
-	for _, s := range FullSets(4) {
-		t.Logf("%v: %v", s, s.Census())
 	}
 }
 

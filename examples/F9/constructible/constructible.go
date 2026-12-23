@@ -291,8 +291,8 @@ func StageSizes(n int) []int {
 	// region stages
 	size := []int{0} // L_0 is the empty set
 	for k := 0; k < n; k++ {
-		stage := FromCodes(hfset.StageCodes(k))  // the elements of L_k, which is V_k
-		size = append(size, len(stage.Def(2)))   // L_(k+1) is Def(L_k), and two variables are enough
+		stage := FromCodes(hfset.StageCodes(k)) // the elements of L_k, which is V_k
+		size = append(size, len(stage.Def(2)))  // L_(k+1) is Def(L_k), and two variables are enough
 	}
 	// endregion
 	return size

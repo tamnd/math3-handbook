@@ -1,7 +1,5 @@
 package constructible
 
-import "sort"
-
 // This file finds the least number of quantifiers in a formula φ(x) without parameters that defines a given subset
 // of a structure with at most four elements. All quantifiers count, also those that stand side by side.
 
@@ -83,10 +81,11 @@ func (s Structure) Quantifiers() map[uint64]int {
 		}
 		pairs = append(pairs, set)
 	}
+	types2 := s.types(2)
 	for r := range unions(pairs) { // r is the set of the (x, y) with "there is z with θ(x, y, z)"
 		// The formula after "there is y" is r, its negation, true or false on each type of (x, y).
 		choice := [][]uint64{}
-		for _, c := range s.types(2) {
+		for _, c := range types2 {
 			var in, out uint64 // the x with a y of type c such that (x, y) is in r, or outside r
 			for _, p := range c {
 				if r>>(p[0]*n+p[1])&1 == 1 {
@@ -97,7 +96,7 @@ func (s Structure) Quantifiers() map[uint64]int {
 			}
 			choice = append(choice, []uint64{0, in, out, in | out})
 		}
-		for x := range sums(choice) {
+		for _, x := range sums(choice) {
 			put(x, 2)
 		}
 	}
@@ -106,13 +105,17 @@ func (s Structure) Quantifiers() map[uint64]int {
 }
 
 // sums returns the unions that take one set from each list.
-func sums(choice [][]uint64) map[uint64]bool {
-	all := map[uint64]bool{0: true}
+func sums(choice [][]uint64) []uint64 {
+	all := []uint64{0}
 	for _, list := range choice {
-		next := map[uint64]bool{}
-		for x := range all {
+		var seen [16]bool // a structure with at most four elements has at most 16 subsets
+		var next []uint64
+		for _, x := range all {
 			for _, y := range list {
-				next[x|y] = true
+				if !seen[x|y] {
+					seen[x|y] = true
+					next = append(next, x|y)
+				}
 			}
 		}
 		all = next
@@ -142,13 +145,13 @@ type Formula struct {
 }
 
 // In, Eq, Not, And, Or, Ex and All build formulas. All is "not exists not", so it counts as one quantifier.
-func In(i, j int) Formula           { return Formula{Op: "in", I: i, J: j} }
-func Eq(i, j int) Formula           { return Formula{Op: "eq", I: i, J: j} }
-func Not(f Formula) Formula         { return Formula{Op: "not", Sub: []Formula{f}} }
-func And(fs ...Formula) Formula     { return Formula{Op: "and", Sub: fs} }
-func Or(fs ...Formula) Formula      { return Formula{Op: "or", Sub: fs} }
-func Ex(i int, f Formula) Formula   { return Formula{Op: "exists", I: i, Sub: []Formula{f}} }
-func All(i int, f Formula) Formula  { return Not(Ex(i, Not(f))) }
+func In(i, j int) Formula          { return Formula{Op: "in", I: i, J: j} }
+func Eq(i, j int) Formula          { return Formula{Op: "eq", I: i, J: j} }
+func Not(f Formula) Formula        { return Formula{Op: "not", Sub: []Formula{f}} }
+func And(fs ...Formula) Formula    { return Formula{Op: "and", Sub: fs} }
+func Or(fs ...Formula) Formula     { return Formula{Op: "or", Sub: fs} }
+func Ex(i int, f Formula) Formula  { return Formula{Op: "exists", I: i, Sub: []Formula{f}} }
+func All(i int, f Formula) Formula { return Not(Ex(i, Not(f))) }
 
 // Iff is true when f and g have the same truth value.
 func Iff(f, g Formula) Formula { return Formula{Op: "iff", Sub: []Formula{f, g}} }
@@ -219,12 +222,12 @@ func Count(f Formula) int {
 // the Ackermann code of the subset: bit 0 stands for 0, bit 1 for 1, bit 2 for {1} and bit 3 for 2.
 func ShortFormulas() map[uint64]Formula {
 	const x, y, z = 0, 1, 2
-	nonempty := Ex(y, In(y, x))                            // x has an element
-	member := Ex(y, In(x, y))                              // x is an element of a set
-	all := All(y, Or(In(y, x), Eq(y, x), In(x, y)))        // each other set is an element of x or contains x
-	empty := Ex(y, And(In(y, x), Not(Ex(z, In(z, y)))))    // x has an empty element: 0 is in x
-	pair := Ex(y, Ex(z, And(In(y, z), In(y, x), In(z, x)))) // x has two elements, one inside the other
-	one := Ex(y, All(z, Iff(In(z, x), Eq(z, y))))          // x has exactly one element
+	nonempty := Ex(y, In(y, x))                                    // x has an element
+	member := Ex(y, In(x, y))                                      // x is an element of a set
+	all := All(y, Or(In(y, x), Eq(y, x), In(x, y)))                // each other set is an element of x or contains x
+	empty := Ex(y, And(In(y, x), Not(Ex(z, In(z, y)))))            // x has an empty element: 0 is in x
+	pair := Ex(y, Ex(z, And(In(y, z), In(y, x), In(z, x))))        // x has two elements, one inside the other
+	one := Ex(y, All(z, Iff(In(z, x), Eq(z, y))))                  // x has exactly one element
 	single := Ex(y, Ex(z, And(In(z, y), In(y, x), Not(In(z, x))))) // x is not transitive
 	return map[uint64]Formula{
 		0: Not(Eq(x, x)), 15: Eq(x, x),
@@ -236,16 +239,6 @@ func ShortFormulas() map[uint64]Formula {
 		10: empty, 5: Not(empty),
 		6: one, 9: Not(one),
 	}
-}
-
-// Sorted returns the keys of a map of subsets in increasing order.
-func Sorted(m map[uint64]int) []uint64 {
-	var ks []uint64
-	for k := range m {
-		ks = append(ks, k)
-	}
-	sort.Slice(ks, func(i, j int) bool { return ks[i] < ks[j] })
-	return ks
 }
 
 // Delta returns the formula δ_a(v) of prop:cstr-def-finite, which is true only for the element a of the transitive
