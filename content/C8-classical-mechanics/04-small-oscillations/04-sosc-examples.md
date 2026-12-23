@@ -51,6 +51,9 @@ $$ \nu_j = 2\sqrt{\frac{k}{m}}\,\sin\frac{j\pi}{2(n + 1)} , \qquad j = 1, \dots,
 and the shape of the mode $j$ has the entries $\sin\frac{ij\pi}{n + 1}$, $i = 1, \dots, n$.
 :::
 
+::: lean prop:sosc-chain
+:::
+
 You prove this in @exr:sosc-chain. The shapes are sine waves, sampled at the masses. All frequencies lie below $2\sqrt{k/m}$. For fixed $j$ and large $n$ they are close to $\sqrt{k/m}\,j\pi/(n + 1)$, as for a string.
 
 ::: example ex:sosc-chain-five (Five masses)

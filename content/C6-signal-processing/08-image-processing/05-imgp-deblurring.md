@@ -13,6 +13,9 @@ $$ g = h * f + w , \qquad (h * f)[i, j] = \sum_{k=0}^{M-1} \sum_{l=0}^{N-1} h[k,
 where $f$ is the sharp image, $h$ is a known real mask, the *blur*, and $w$ is the noise. The indices wrap around.
 :::
 
+::: lean def:imgp-blur
+:::
+
 The convolution theorem (@thm:tgi-convolution), used in both indices, turns this into $\hat g = \hat h \hat f + \hat w$, one equation for each frequency. **Deconvolution** is the task to find $f$ from $g$ and $h$. The first idea is to divide by $\hat h$. The result is $\hat f + \hat w / \hat h$. For white noise with standard deviation $\sigma$ the mean of its squared error is
 $$ \sigma^2 \cdot \frac{1}{MN} \sum_{k, l} \frac{1}{|\hat h[k, l]|^2} $$ {#eq:imgp-plain-error}
 per pixel, if no $\hat h[k, l]$ is $0$.

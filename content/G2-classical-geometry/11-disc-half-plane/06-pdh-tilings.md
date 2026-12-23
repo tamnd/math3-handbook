@@ -30,6 +30,9 @@ Horocycles with the centre $1$ (circles that touch the unit circle at $1$) and e
 An **ideal triangle** has three ideal points as its vertices and the three lines that join them as its sides. @fig:pdh-ideal shows one in $\mathbb{U}$.
 :::
 
+::: lean def:pdh-ideal-triangle
+:::
+
 ::: proposition prop:pdh-ideal-area (Ideal triangles) {lean="none: the proof needs the area of a triangle as its defect, which this library has not stated yet"}
 All ideal triangles are congruent, and each has the area $\pi$.
 :::

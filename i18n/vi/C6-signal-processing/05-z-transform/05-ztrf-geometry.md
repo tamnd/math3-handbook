@@ -1,7 +1,7 @@
 ---
 title: "Cực điểm, không điểm và hình dạng độ lợi"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "3d5fd0c9"
+source_hash: "b8a8b025"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Cho $0 < \omega_0 < \pi$ và $0 < r < 1$. **Bộ lọc chặn dải hẹp** tạ
 $$ H(z) = \frac{1 - 2\cos\omega_0\, z^{-1} + z^{-2}}{1 - 2r\cos\omega_0\, z^{-1} + r^2 z^{-2}} . $$ {#eq:ztrf-notch}
 :::
 
+::: lean def:ztrf-notch
+:::
+
 Hệ số đầu tiên của bộ lọc là $1$, nên độ lợi ở xa $\omega_0$ chỉ gần bằng $1$.
 
 ::: example ex:ztrf-notch (Bộ lọc chặn dải hẹp tại 50 Hz)
@@ -60,6 +63,9 @@ Bộ lọc chặn dải hẹp tại 50 Hz với 8000 mẫu mỗi giây. (a) Đ�
 Một **bộ lọc toàn thông** là một bộ lọc ổn định với $|\hat h(\omega)| = 1$ với mọi $\omega$.
 :::
 
+::: lean def:ztrf-all-pass
+:::
+
 Phép làm trễ $z^{-1}$ là một bộ lọc như vậy. Các bộ lọc khác ghép một cực điểm $p$ với một không điểm tại $1/\bar p$, ảnh đối xứng của $p$ qua đường tròn đơn vị.
 
 ::: proposition prop:ztrf-all-pass (Các bộ lọc toàn thông)
@@ -70,6 +76,9 @@ là một bộ lọc toàn thông nhân quả. Cực điểm của nó là $p$, 
 (b) $|H_p(z)| < 1$ khi $|z| > 1$, và $|H_p(z)| > 1$ khi $|z| < 1$ với $z \ne 0, p$.
 
 (c) Trễ nhóm của $H_p$ là $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$.
+:::
+
+::: lean prop:ztrf-all-pass
 :::
 
 Chứng minh là @exr:ztrf-all-pass. Trên đường tròn $\bar z = z^{-1}$, nên $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. Theo @eq:ltis-inversion, một bộ lọc toàn thông giữ nguyên năng lượng của mọi tín hiệu trong $\ell^2$. Với $p = 0.5$ độ trễ là $3$ mẫu tại tần số $0$ và $\frac13$ mẫu tại $\pi$, nên các sóng chậm đến muộn hơn các sóng nhanh.

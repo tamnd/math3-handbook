@@ -67,6 +67,9 @@ func FitTwoLevel(x []float64, a, b float64) TwoLevel {
 ```
 :::
 
+::: lean alg:ppp-changepoint
+:::
+
 ::: example ex:ppp-coal (When did the coal mines become safer?)
 Take the window from the start of $1851$ to the end of $1962$, which is $112$ years. The constant rate that fits best is $191/112 = 1.705$ disasters a year. The two-level fit has its change directly after the disaster of $10$ March $1890$. Its rates are $125/39.19 = 3.190$ a year before and $66/72.81 = 0.906$ a year after. So the rate falls by a factor of about $3.5$ (@fig:ppp-coal).
 

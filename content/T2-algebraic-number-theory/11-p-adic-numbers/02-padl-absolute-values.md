@@ -16,6 +16,9 @@ Let $F$ be a field. An **absolute value on a field** $F$ is a function that give
 It is *trivial* if $\lvert x \rvert = 1$ for all $x \neq 0$. It is a **nonarchimedean absolute value** if it satisfies the stronger rule $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. Otherwise it is *archimedean*.
 :::
 
+::: lean def:padl-absolute-value
+:::
+
 Rule 2 gives $\lvert 1 \rvert = 1$ and $\lvert {-1} \rvert = 1$, so $\lvert x - y \rvert$ is a distance on $F$. For a nonarchimedean absolute value this distance is an [[ultrametric]]. We use one fact about it all the time (N3, @prop:ms-p-adic-rules):
 $$ \lvert x + y \rvert = \max(\lvert x \rvert, \lvert y \rvert) \quad \text{if } \lvert x \rvert \neq \lvert y \rvert . $$ {#eq:padl-isosceles}
 Indeed let $\lvert x \rvert > \lvert y \rvert$. Then $\lvert x \rvert = \lvert (x + y) - y \rvert \leq \max(\lvert x + y \rvert, \lvert y \rvert)$, and the maximum cannot be $\lvert y \rvert$. So in every triangle the two longest sides are equal, as in @fig:padl-triangles. In a sum with exactly one largest term, this term decides the size.
@@ -42,6 +45,9 @@ If $\lvert x \rvert$ is an absolute value and $0 < s \leq 1$, then $\lvert x \rv
 Two absolute values on $F$ are *equivalent* if there is $s > 0$ with $\lvert x \rvert_1 = \lvert x \rvert_2^s$ for all $x \in F$. Let $K$ be a number field. A **place of a number field** $K$ is a class of equivalent nontrivial absolute values on $K$.
 :::
 
+::: lean def:padl-place
+:::
+
 ::: pitfall pit:padl-square
 Not every power of an absolute value is an absolute value. The square of the usual one fails rule 3, since $\lvert 1 + 1 \rvert^2 = 4 > 1 + 1$. We will meet this square in @sec:padl-places.
 :::
@@ -52,6 +58,9 @@ For two nontrivial absolute values $\lvert x \rvert_1$ and $\lvert x \rvert_2$ o
 1. they are equivalent;
 2. a sequence in $F$ converges to $0$ for the first exactly when it converges to $0$ for the second;
 3. for every $x \in F$ with $\lvert x \rvert_1 < 1$ we have $\lvert x \rvert_2 < 1$.
+:::
+
+::: lean prop:padl-equivalent
 :::
 
 The step from 1 to 2 follows from the definition. The step from 2 to 3 uses the sequence $x, x^2, x^3, \dots$. The step from 3 to 1 is @exr:padl-equivalent.
@@ -65,6 +74,9 @@ Let $\lvert x \rvert$ be a nontrivial absolute value on $\mathbb{Q}$. Then exact
 2. there are one prime $p$ and one $s > 0$ with $\lvert x \rvert = \lvert x \rvert_p^s$ for all $x \in \mathbb{Q}$.
 
 So the places of $\mathbb{Q}$ are $\infty$ and the primes.
+:::
+
+::: lean thm:padl-ostrowski
 :::
 
 This is **Ostrowski's theorem**. By rule 2 it is enough to find $\lvert n \rvert$ for the positive integers $n$. The proof has two cases, which @prop:padl-nonarchimedean separates.
@@ -94,6 +106,9 @@ The number $\frac{12}{35}$ at the places of $\mathbb{Q}$, on a logarithmic scale
 ::: proposition prop:padl-product (Product formula)
 Let $x$ be a nonzero rational number. Then $\lvert x \rvert_p = 1$ for all primes $p$ but finitely many, and
 $$ \lvert x \rvert_\infty \cdot \prod_p \lvert x \rvert_p = 1 . $$ {#eq:padl-product}
+:::
+
+::: lean prop:padl-product
 :::
 
 This is the **product formula**. It is the unique factorization of $x$ in another form (@exr:padl-product). It says that a rational number cannot be small at all places. This is the reason for the exact powers $\lvert p \rvert_p = p^{-1}$: if we keep the usual absolute value at $\infty$, then every other choice of the exponents $s$ breaks the formula.

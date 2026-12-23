@@ -34,6 +34,9 @@ is total and not computable. So the set $D = \{ e : \varphi_e(e) \downarrow \tex
 2. The function $d$ is total, since each case gives a value. Let $e$ be any number. If $\varphi_e(e)$ is defined and equal to $0$, then $d(e) = 1 \neq \varphi_e(e)$. Otherwise $d(e) = 0$, while $\varphi_e(e)$ is undefined or different from $0$. In both cases $d$ and $\varphi_e$ differ at $e$, so $d \neq \varphi_e$. Since $e$ was any number, $d$ is not computable.
 :::
 
+::: lean thm:rgm-uncomputable-exists
+:::
+
 The proof of part 2 is Cantor's diagonal argument of F1, run on the list $\varphi_0, \varphi_1, \varphi_2, \dots$ of the computable functions. @fig:rgm-counting shows its first rows. The value $d(e)$ is read off the diagonal cell of row $e$ and changed, so that $d$ differs from row $e$ in column $e$.
 
 ::: figure fig:rgm-counting {fig=f5-rgm-counting width=1.0}

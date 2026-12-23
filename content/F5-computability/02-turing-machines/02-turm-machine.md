@@ -16,6 +16,9 @@ A **Turing machine** $M$ is given by
 The input alphabet is a set $\Sigma \subseteq \Gamma \setminus \{ \sqcup \}$. The machine has a tape of cells numbered by the integers, each holding a symbol of $\Gamma$, and a head over one cell. If $\delta(q, a) = (b, D, p)$, then in the state $q$ with $a$ under the head, the machine writes $b$ in that cell, moves the head one cell left ($D = \mathrm{L}$) or right ($D = \mathrm{R}$), and enters the state $p$. Where $\delta(q, a)$ is undefined, the machine halts.
 :::
 
+::: lean def:turm-machine
+:::
+
 We write a transition $\delta(q, a) = (b, D, p)$ as a row $q, a \mapsto b, D, p$, and the table of a machine is the list of its rows. Most machines have a state $h$ with no rows at all. Entering $h$ halts the machine, whatever the symbol under the head, so $h$ serves as the halting state. A machine with $n$ states and $m$ symbols has at most $nm$ rows, so a machine is a finite object, like a register program.
 
 The tape has no end in either direction, but at every moment only finitely many cells hold a symbol other than $\sqcup$. This is the unbounded memory that a register machine has in its registers. Here the memory is a row of cells with symbols from a fixed finite set, not a few cells with numbers of any size.
@@ -30,6 +33,9 @@ Let $M$ be a Turing machine.
 1. A **configuration of a Turing machine** is a triple $(q, \tau, i)$: the state $q$, the tape $\tau$ and the cell $i$ under the head.
 2. The configuration is *halting* if $\delta(q, \tau(i))$ is undefined. Otherwise, with $\delta(q, \tau(i)) = (b, D, p)$, one *step* leads to $(p, \tau', i \pm 1)$, where $\tau'$ is $\tau$ with $b$ in the cell $i$, and the sign is $-$ for $\mathrm{L}$ and $+$ for $\mathrm{R}$.
 3. The *run* of $M$ on the word $w = a_0 a_1 \cdots a_{n - 1}$ over $\Sigma \cup \{ \sqcup \}$ starts from $(q_0, \tau_w, 0)$, where $\tau_w(j) = a_j$ for $0 \le j < n$ and $\tau_w(j) = \sqcup$ elsewhere. It takes steps as long as it can, and it halts after $t$ steps if the configuration after $t$ steps is halting. The list of its configurations is its trace.
+:::
+
+::: lean def:turm-configuration
 :::
 
 A configuration is written as a word $u\,q\,v$. Here $q$ is the state, and $v$ is the content of the tape from the head to the last cell that is not blank. The word $u$ is the content from the first cell that is not blank to the cell left of the head. So the start on $1011$ is $q_0\,1011$, and $10\,q\,11$ says that the head is on the third symbol. The word $v$ starts with the symbol under the head, even when that symbol is blank. A configuration is fixed by its word up to a shift of the tape, which changes nothing in the run.
@@ -75,6 +81,9 @@ Let $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ be a partial function. A 
 2. then halts with $1^{f(x_1, \dots, x_k)}$ on the tape from the head to the first blank on its right, and with every other cell blank.
 
 The function $f$ is **Turing computable** if some Turing machine computes it. In the same way $M$ computes a partial function $g \colon \Sigma^* \rightharpoonup \Sigma^*$ if its run on $w$ halts exactly when $g(w) \downarrow$, and then with $g(w)$ from the head to the first blank and every other cell blank.
+:::
+
+::: lean def:turm-computable
 :::
 
 So Add computes the function $(x, y) \mapsto x + y$, and it is Turing computable. The condition that every other cell be blank keeps a machine from leaving scratch work beside its answer. It makes the machines easier to combine: a machine that computes $g$ can be started on the output of a machine that computes $f$, and the two together compute $g \circ f$. The condition costs little, since a machine can mark the cells it has used and erase them before it halts. The package checks it in the function `Output`.

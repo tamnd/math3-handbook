@@ -74,6 +74,9 @@ func Passage(rng *rand.Rand, a, h float64, n int, bridge bool) int {
 ```
 :::
 
+::: lean alg:ctm-passage
+:::
+
 With $10^5$ paths and seed $3$, the fraction with $M_1 \ge 1$ is $0.3163$ for $50$ steps. Without the bridge step it is $0.2821$. For a single step it is $0.3157$ with the bridge step and $0.1598$ without it.
 
 ## Passage times
@@ -141,6 +144,9 @@ func LastZero(rng *rand.Rand, n int) (last int) {
     return last
 }
 ```
+:::
+
+::: lean alg:ctm-last-zero
 :::
 
 ::: check chk:ctm-reflection

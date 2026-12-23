@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hoán vị
 source: content/P2-statistics/08-rank-permutation-tests/05-perm-permutation.md
-source_hash: "6529af0b"
+source_hash: "f339194f"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Nếu $Z$ hoán đổi được dưới $H_0$, thì $P_{H_0}(p(Z) \le \alpha) \l
 Cho $\Sigma$ là một hoán vị ngẫu nhiên đều, độc lập với $Z$. Với mọi biến cố $A$, tính hoán đổi được cho $P(Z \circ \Sigma \in A) = \frac{1}{N!} \sum_\sigma P(Z \circ \sigma \in A) = P(Z \in A)$, nên $Z \circ \Sigma$ có phân phối của $Z$. Do đó
 $$ P(p(Z) \le \alpha) = P(p(Z \circ \Sigma) \le \alpha) . $$
 Cố định một giá trị $z$ của $Z$ và viết $t_\sigma = T(z \circ \sigma)$. Khi $\pi$ chạy qua mọi hoán vị, $\sigma \circ \pi$ cũng vậy, nên $p(z \circ \sigma) = \frac{1}{N!} \#\{\pi : t_\pi \ge t_\sigma\}$. Theo @lem:perm-count với $M = N!$, có nhiều nhất $\alpha N!$ hoán vị $\sigma$ có $p(z \circ \sigma) \le \alpha$, và $\Sigma$ rơi vào một trong số chúng với xác suất không vượt quá $\alpha$. Lấy trung bình theo phân phối của $Z$ cho khẳng định.
+:::
+
+::: lean thm:perm-exact-level
 :::
 
 Các giá trị $T$ được phép bằng nhau, và không có mô hình nào của dữ liệu tham gia vào chứng minh. Cái giá là giả thuyết: tính hoán đổi được của cả $N$ giá trị dưới $H_0$.
@@ -88,6 +91,9 @@ Cho $\Sigma$ là một hoán vị đều khác, độc lập với phần còn l
 Bây giờ $\hat p = \frac{1}{B+1} \#\{k : T_k \ge T_0\}$, với $k$ từ 0 đến $B$. Viết $q_k$ cho cùng tỉ lệ đó với $T_k$ thay cho $T_0$. Theo tính hoán đổi được, $P(q_0 \le \alpha) = P(q_k \le \alpha)$ với mỗi $k$, nên
 $$ P(\hat p \le \alpha) = \frac{1}{B+1} E \, \#\{k : q_k \le \alpha\} \le \alpha $$
 theo @lem:perm-count với $M = B + 1$.
+:::
+
+::: lean prop:perm-monte-carlo-valid
 :::
 
 Chương 9 đã chứng minh cùng cận này cho các bản lặp hoán đổi được không có giá trị bằng nhau (@prop:boot-test-level). Ở đây các giá trị bằng nhau được cho phép, và các bản lặp đến từ các hoán vị của dữ liệu. Với thời gian chờ xe buýt, $B = 999$ cách chia ngẫu nhiên (bộ sinh của numpy, hạt giống 80) cho 67 giá trị có $T_b \ge 0.949$ và $\hat p = \frac{68}{1000} = 0.068$. @fig:perm-mc-pvalue cho thấy $\hat p$ ổn định gần giá trị chính xác 0.075 khi $B$ tăng.

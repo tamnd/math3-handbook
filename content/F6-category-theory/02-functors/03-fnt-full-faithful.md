@@ -67,6 +67,9 @@ For finite categories, the definition is a test on each pair of objects: collect
 4. | if $I$ has fewer elements than $\mathcal{D}(F(x), F(y))$, $F$ is not full
 :::
 
+::: lean alg:fnt-full-faithful
+:::
+
 ```go file=examples/F6/functors/functors.go region=faithful
 for x := 0; x < C.Objects; x++ {
     for y := 0; y < C.Objects; y++ {

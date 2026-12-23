@@ -1,7 +1,7 @@
 ---
 title: Trường góc và số vòng quấn
 source: content/N2-multivariable-calculus/12-line-integrals/06-li-winding.md
-source_hash: "272d7257"
+source_hash: "81311701"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Trường góc $\mathbf{A}$ là một trường đóng trên $\mathbb{R}^2 \setm
 
 ::: proof
 Ở trên ta đã chứng tỏ rằng $\mathbf{A}$ đóng. Nếu $\mathbf{A}$ bảo toàn, thì tích phân đường của nó dọc theo mỗi đường cong đóng sẽ bằng 0 theo @thm:gradient-theorem. Theo @eq:li-angle-circle, tích phân đường của nó dọc theo đường tròn đơn vị bằng $2\pi$.
+:::
+
+::: lean prop:angle-form-not-exact
 :::
 
 Vậy @thm:poincare-lemma không đúng trên $\mathbb{R}^2 \setminus \{\mathbf{0}\}$. Trên một tập không có lỗ đó, trường có một hàm thế, là góc của tọa độ cực, và điều này giải thích tên gọi của trường.

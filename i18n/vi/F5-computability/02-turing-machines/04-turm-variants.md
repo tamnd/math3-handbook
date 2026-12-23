@@ -1,7 +1,7 @@
 ---
 title: Các biến thể
 source: content/F5-computability/02-turing-machines/04-turm-variants.md
-source_hash: "c6e8eae7"
+source_hash: "8dee05c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Các đầu vào và đầu ra đơn phân chỉ dùng $1$ và $\sqcup$, nên v�
 Một **máy Turing nhiều băng** với $k \ge 1$ băng có $k$ băng, mỗi băng có đầu đọc riêng, và một hàm chuyển
 $$ \delta \colon Q \times \Gamma^k \rightharpoonup \Gamma^k \times \{ \mathrm{L}, \mathrm{R}, \mathrm{S} \}^k \times Q . $$
 Trong một bước, nó đọc $k$ ký hiệu dưới các đầu đọc, viết một ký hiệu dưới mỗi đầu đọc, dịch mỗi đầu đọc sang trái, sang phải hoặc không dịch ($\mathrm{S}$, đứng yên), và đổi trạng thái. Đầu vào nằm trên băng $1$ với các băng khác trống, đầu ra được đọc trên băng $1$ như trong @def:turm-computable, và các băng khác có thể chứa bất cứ gì khi dừng.
+:::
+
+::: lean def:turm-multitape
 :::
 
 Máy Pal2 với hai băng quyết định các xâu đối xứng trong một số tuyến tính các bước. Nó sao chép đầu vào sang băng $2$, đưa đầu đọc của băng $1$ về đầu, rồi đọc băng $1$ theo chiều xuôi trong khi đọc băng $2$ theo chiều ngược, xóa băng $1$ trong lúc đi. Trên một xâu đối xứng độ dài $n$, nó mất $3n + 4$ bước. Với một băng, Pal mất $\frac{(n + 1)(n + 2)}{2} + 1$ bước, và nửa bên trái của @fig:turm-slowdown so sánh hai máy.

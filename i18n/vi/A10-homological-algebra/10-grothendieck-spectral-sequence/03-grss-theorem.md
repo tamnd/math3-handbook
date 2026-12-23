@@ -1,14 +1,14 @@
 ---
 title: "Các hàm tử dẫn xuất của một hợp thành"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/03-grss-theorem.md
-source_hash: "297fdfbb"
+source_hash: "16362786"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Định lý
 
-::: theorem thm:grss-grothendieck (Dãy phổ Grothendieck)
+::: theorem thm:grss-grothendieck (Dãy phổ Grothendieck) {lean="none: Mathlib không có dãy phổ Grothendieck"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ và $G\colon \mathcal{B} \to \mathcal{C}$ là các hàm tử khớp trái giữa các phạm trù abel, và cho $\mathcal{A}$ và $\mathcal{B}$ có đủ vật nội xạ. Giả sử $F$ gửi các vật nội xạ đến các vật $G$-acyclic. Với mỗi vật $A$ của $\mathcal{A}$ có một dãy phổ ở góc phần tư thứ nhất
 $$ E_2^{p,q} = (R^pG)(R^qF(A)) \Rightarrow R^{p+q}(GF)(A) , $$ {#eq:grss-grothendieck}
 và nó tự nhiên theo $A$ từ trang $2$ trở đi.
@@ -36,7 +36,7 @@ Nếu $F$ là khớp, thì chỉ có hàng $q = 0$, và $R^n(GF)(A) \cong (R^nG)
 
 ## Các cạnh và năm số hạng
 
-::: proposition prop:grss-edges (Góc thấp)
+::: proposition prop:grss-edges (Góc thấp) {lean="none: phát biểu dùng dãy phổ Grothendieck, mà Mathlib không có"}
 Trong tình huống của @thm:grss-grothendieck, cho $F$ gửi các vật nội xạ đến các vật nội xạ.
 
 1. Cấu xạ cạnh $R^n(GF)(A) \to G(R^nF(A))$ là ánh xạ $H^n(GF(I)) \to G(H^n(F(I)))$ gửi lớp của một đối chu trình $z \in G(Z^n(F(I)))$ đến ảnh của nó qua $Z^n(F(I)) \to H^n(F(I))$.

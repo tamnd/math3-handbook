@@ -1,7 +1,7 @@
 ---
 title: Các chương trình tự in chính mình
 source: content/F5-computability/08-computably-enumerable/06-cenum-quines.md
-source_hash: "e833eadc"
+source_hash: "45f26dca"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Có một $e$ với $\varphi_e(x) = e$ với mọi $x$.
 
 ::: proof
 Cho $P_b$ trên $(z, x)$ xuất ra $z$, và cho $f(z) = s^1_1(b, z)$. Khi đó $\varphi_{f(z)}$ là hàm hằng $z$, và $f$ toàn phần và tính được. Theo @thm:cenum-recursion, $f$ có một điểm bất động $e$, và $\varphi_e = \varphi_{f(e)}$ là hàm hằng $e$.
+:::
+
+::: lean prop:cenum-quine
 :::
 
 Một chương trình in ra chính văn bản của nó, không cần đầu vào, là một **quine**, cái tên mà Hofstadter đặt theo nhà triết học W. V. O. Quine [@hofstadter1979]. Chương trình $P_e$ của @prop:cenum-quine là một quine cho các chương trình thanh ghi, với văn bản được thay bằng số hiệu. Ta không in nó ra. Chương trình Add của Chương 1 đã có một số hiệu $99$ chữ số, và $P_e$ phải viết $e$ ở hệ đơn phân vào $R_0$, việc này cần ít nhất $e$ bước.

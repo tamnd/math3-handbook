@@ -1,7 +1,7 @@
 ---
 title: "Các quan hệ Sigma-n và Pi-n"
 source: content/F5-computability/10-arithmetical-hierarchy/01-ahier-classes.md
-source_hash: "7ba22fce"
+source_hash: "e0ccf4d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một tập c.e. có dạng $\{ x : \exists y \, R(x, y) \}$ với $R$ quyết �
 Cho $n \ge 1$. Một quan hệ $R \subseteq \mathbb{N}^k$ là một **quan hệ $\Sigma_n$** nếu có một quan hệ quyết định được $D \subseteq \mathbb{N}^{k + n}$ với
 $$ R(x) \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_n \; D(x, y_1, \dots, y_n) $$
 với mọi $x \in \mathbb{N}^k$. Ở đây $n$ lượng từ luân phiên nhau, và $\mathsf{Q}$ là $\exists$ khi $n$ lẻ và là $\forall$ khi $n$ chẵn. Một **quan hệ $\Pi_n$** là một quan hệ có cùng dạng nhưng các lượng từ bắt đầu bằng $\forall$. Một **quan hệ $\Delta_n$** là một quan hệ vừa là $\Sigma_n$ vừa là $\Pi_n$. Một tập $A \subseteq \mathbb{N}$ là một **tập số học** nếu nó là $\Sigma_n$ với một $n$ nào đó.
+:::
+
+::: lean def:ahier-sigma-n
 :::
 
 Các lớp $\Sigma_n$, $\Pi_n$ và $\Delta_n$ tạo thành **phân cấp số học** (@fig:ahier-opening). Đẩy $\neg$ qua các lượng từ cho thấy phần bù của các quan hệ $\Sigma_n$ là $\Pi_n$. Một lượng từ trên một biến mới, đặt ở cuối hoặc ở đầu, cho thấy $\Sigma_n \cup \Pi_n \subseteq \Delta_{n + 1}$.
@@ -31,6 +34,9 @@ Phần 1: $(y, z)$ chạy khắp $\mathbb{N}^2$ khi và chỉ khi $w = \pi(y, z)
 Phần 2, từ phải sang trái: một công thức bị chặn định nghĩa một quan hệ quyết định được (@alg:pa-delta-zero), và phần 1 gộp mỗi khối lại. Từ trái sang phải: cho $R(x) \iff \exists y_1 \cdots \mathsf{Q} y_n \, D(x, y)$ với $D$ quyết định được. Khi đó $D$ và $\neg D$ là c.e., nên theo @thm:ginc-ce-sigma-one có các công thức bị chặn $\theta$ và $\theta'$ cùng các khối $u = (u_1, \dots, u_m)$ và $v = (v_1, \dots, v_l)$ với
 $$ D(x, y) \iff \mathfrak{N} \models \exists u_1 \cdots \exists u_m \, \theta(x, y, u) \iff \mathfrak{N} \models \forall v_1 \cdots \forall v_l \, \neg \theta'(x, y, v). $$
 Nếu $\mathsf{Q}$ là $\exists$, hãy đặt khối $\exists u$ cùng $\theta$ vào chỗ của $D$; nếu $\mathsf{Q}$ là $\forall$, hãy đặt khối $\forall v$ cùng $\neg \theta'$. Khối mới nhập vào khối cuối cùng, và công thức có $n$ khối. Với $\Pi_n$, chứng minh hoàn toàn tương tự.
+:::
+
+::: lean prop:ahier-contraction
 :::
 
 Bên trong một công thức, công thức bị chặn $z + z = (x + y) \cdot S(x + y) + (y + y)$ nói rằng $z = \pi(x, y)$, và nó thu gọn một khối (@fig:ahier-prefixes).
@@ -82,6 +88,9 @@ $$ \forall y < z \, \exists v \, P(x, y, v) \iff \exists s \, \forall y < z \, P
 Từ trái sang phải, mã hóa các nhân chứng $v_0, \dots, v_{z - 1}$ thành một dãy $s$ (@thm:rgm-sequence-coding). Quan hệ $P(x, y, \operatorname{entry}(s, y + 1))$ là $\Pi_{n - 1}$ theo phần 1 và tính chất của phần bù (trực tiếp khi $n = 1$), và $\forall y < z$ của nó cũng vậy theo giả thiết quy nạp. Ngoài ra $\exists y < z \, \exists v \, P \iff \exists v \, \exists y < z \, P$, là $\Sigma_n$ theo giả thiết quy nạp cho $\Pi_{n - 1}$. Trường hợp $\Pi_n$ là trường hợp đối ngẫu, qua phần bù.
 
 Phần 3 suy ra từ phần 2 qua phần bù.
+:::
+
+::: lean thm:ahier-closure
 :::
 
 ::: check chk:ahier-classes

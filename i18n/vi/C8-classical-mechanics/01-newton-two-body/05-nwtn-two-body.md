@@ -1,7 +1,7 @@
 ---
 title: "Bài toán hai vật"
 source: content/C8-classical-mechanics/01-newton-two-body/05-nwtn-two-body.md
-source_hash: "52d8a056"
+source_hash: "ab851b01"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Các lực bằng nhau về độ lớn và ngược chiều, như định luậ
 
 ::: definition def:nwtn-reduced-mass (Khối lượng rút gọn)
 Với hai điểm có các khối lượng $m_1$ và $m_2$, ta gọi $\mu = m_1 m_2/(m_1 + m_2)$ là **khối lượng rút gọn** của chúng, sao cho $1/\mu = 1/m_1 + 1/m_2$.
+:::
+
+::: lean def:nwtn-reduced-mass
 :::
 
 Khối lượng rút gọn nhỏ hơn cả hai khối lượng. Với một hành tinh và mặt trời, $\mu$ gần bằng khối lượng của hành tinh.
@@ -30,6 +33,9 @@ và năng lượng là $E = \frac12 m \lvert \mathbf{X}' \rvert^2 + \frac12 \mu 
 Một phép tính trực tiếp kiểm tra @eq:nwtn-bodies. Đặt $\mathbf{G} = -U'(r)\mathbf{x}/r$, sao cho @eq:nwtn-two-body nói rằng $m_1\mathbf{x}_1'' = \mathbf{G}$ và $m_2\mathbf{x}_2'' = -\mathbf{G}$. Nếu các đẳng thức này đúng, thì $m\mathbf{X}'' = \mathbf{G} - \mathbf{G} = \mathbf{0}$ và $\mathbf{x}'' = \mathbf{G}/m_1 + \mathbf{G}/m_2 = \mathbf{G}/\mu$. Ngược lại, nếu @eq:nwtn-relative đúng, thì theo @eq:nwtn-bodies, $m_1\mathbf{x}_1'' = (m_1 m_2/m) \mathbf{x}'' = \mathbf{G}$ và $m_2\mathbf{x}_2'' = -\mu\mathbf{x}'' = -\mathbf{G}$.
 
 Với năng lượng, hãy thay @eq:nwtn-bodies vào $\frac12 m_1\lvert\mathbf{x}_1'\rvert^2 + \frac12 m_2\lvert\mathbf{x}_2'\rvert^2$. Các số hạng chéo $\pm (m_1 m_2/m) \mathbf{X}' \cdot \mathbf{x}'$ triệt tiêu nhau, và $(m_1 m_2^2 + m_2 m_1^2)/m^2 = \mu$.
+:::
+
+::: lean thm:nwtn-two-body
 :::
 
 Trong hệ quy chiếu của khối tâm, $\mathbf{X} = \mathbf{0}$, và hai vật chạy trên các bản sao của quỹ đạo tương đối, co giãn theo $m_2/m$ và theo $-m_1/m$. Vậy các kết quả của @sec:nwtn-central đúng cho $\mathbf{x}$, với $\mu$ thay cho $m$.

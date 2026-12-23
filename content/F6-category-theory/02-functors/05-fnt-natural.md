@@ -128,6 +128,9 @@ Between functors of finite categories, the natural transformations can be listed
 2. | if $G(f) \circ a_x = a_y \circ F(f)$ for each $f \colon x \to y$, output $(a_x)$
 :::
 
+::: lean alg:fnt-natural
+:::
+
 ```go file=examples/F6/functors/functors.go region=natural
 var out [][]int
 a := make([]int, C.Objects)

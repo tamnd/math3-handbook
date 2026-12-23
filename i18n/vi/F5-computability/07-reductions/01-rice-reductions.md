@@ -1,7 +1,7 @@
 ---
 title: Phép quy dẫn nhiều-một
 source: content/F5-computability/07-reductions/01-rice-reductions.md
-source_hash: "450170cb"
+source_hash: "ed8f28fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $A, B \subseteq \mathbb{N}$.
 
 1. Một **phép quy dẫn nhiều-một** từ $A$ đến $B$ là một hàm toàn phần tính được $f \colon \mathbb{N} \to \mathbb{N}$ với $x \in A \iff f(x) \in B$ với mọi $x$. Nếu có một hàm như vậy thì $A$ *quy dẫn nhiều-một được* về $B$, và ta viết $A \le_m B$.
 2. Một **phép quy dẫn một-một** là một phép quy dẫn nhiều-một có tính đơn ánh. Nếu có một phép như vậy, ta viết $A \le_1 B$.
+:::
+
+::: lean def:rice-many-one
 :::
 
 Chữ nhiều-một nói rằng $f$ có thể gửi nhiều câu hỏi về một câu hỏi. Một phép quy dẫn một-một cũng là một phép quy dẫn nhiều-một, nên $A \le_1 B$ kéo theo $A \le_m B$. @fig:rice-reduction vẽ một phép quy dẫn thành hai hộp: ánh xạ $f$ đi trước, và một bộ quyết định cho $B$ đi sau. Các tập từ hoặc tập cặp được quy dẫn theo cùng cách, qua mã của chúng.
@@ -35,12 +38,18 @@ Với mọi tập $A$, $B$ và $C$:
 2. $x \in A \iff f(x) \in B$ nói cùng một điều với $x \notin A \iff f(x) \notin B$, nên cùng một $f$ dùng được.
 :::
 
+::: lean prop:rice-transitive
+:::
+
 ::: proposition prop:rice-down (Tính quyết định được đi xuống)
 Cho $A \le_m B$. Nếu $B$ quyết định được thì $A$ cũng vậy. Do đó nếu $A$ không quyết định được thì $B$ cũng không.
 :::
 
 ::: proof
 Cho $f$ quy dẫn $A$ về $B$. Khi đó $\chi_A = \chi_B \circ f$, một hợp thành của các hàm toàn phần tính được (@def:rgm-decidable).
+:::
+
+::: lean prop:rice-down
 :::
 
 Câu thứ hai của @prop:rice-down là cách phần còn lại của chương dùng các phép quy dẫn. Để chứng minh rằng $B$ không quyết định được, ta quy dẫn một tập đã biết là không quyết định được, thường là $K$, *về* $B$. Chiều của phép quy dẫn là quan trọng. Một phép quy dẫn $B$ về $K$ chỉ nói rằng $B$ không khó hơn $K$, và mọi tập quyết định được đều có một phép như vậy (@exr:rice-decidable-reduces).
@@ -57,6 +66,9 @@ $K \le_1 K_0$ và $K_0 \le_1 K$.
 Điều thứ nhất đã được chứng minh ở trên. Với điều thứ hai, cho $P_c$ là chương trình hai đầu vào mà, trên $(z, y)$, bỏ qua $y$, tính $e$ và $x$ với $z = \pi(e, x)$ và chạy $\Phi(e, x)$. Đây là một chương trình theo @thm:halt-universal và @thm:rgm-pairing-computable. Đặt $f(z) = s^1_1(c, z)$. Với mọi đầu vào $y$, $P_{f(z)}$ trên $y$ làm điều mà $P_c$ làm trên $(z, y)$. Vậy
 $$ f(z) \in K \iff \varphi_{f(z)}(f(z)) \downarrow \iff \Phi(e, x) \downarrow \iff z \in K_0. $$
 Hàm $f$ đệ quy nguyên thủy theo @thm:halt-smn, và là đơn ánh theo @exr:halt-smn-length.
+:::
+
+::: lean prop:rice-k-k0
 :::
 
 Chứng minh này cho thấy khuôn mẫu lặp lại trong chương. Để tạo các câu hỏi về một tập $B$ từ $K$, ta dựng từ $e$ một chương trình mà hành vi phụ thuộc vào việc $P_e$ có dừng trên $e$ hay không, và để định lý s-m-n tính số của nó. Chương trình $P_{f(z)}$ không cần đầu vào của chính nó, và chỉ riêng việc nó dừng hay không mang câu trả lời.

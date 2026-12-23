@@ -1,7 +1,7 @@
 ---
 title: "Hai nhân tố"
 source: content/P2-statistics/11-analysis-of-variance/05-anova-two-way.md
-source_hash: "e2142ad0"
+source_hash: "da02a62b"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Trong một thiết kế cân bằng, $\operatorname{SST} = \operatorname{SSA} +
 Viết $Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ với $r_i = \overline{Y}_{i\cdot\cdot} - \overline{Y}$, $c_j = \overline{Y}_{\cdot j\cdot} - \overline{Y}$, $g_{ij} = \overline{Y}_{ij\cdot} - \overline{Y}_{i\cdot\cdot} - \overline{Y}_{\cdot j\cdot} + \overline{Y}$ và $e_{ijl} = Y_{ijl} - \overline{Y}_{ij\cdot}$. Xem như các vectơ của $\mathbb{R}^{abn}$, bốn phần này trực giao với nhau. Chẳng hạn, $\sum_{i,j,l} r_ic_j = n(\sum_i r_i)(\sum_j c_j) = 0$, vì thiết kế cân bằng và $\sum_i r_i = 0$. Ngoài ra $\sum_{i,j,l} r_ig_{ij} = n\sum_i r_i\sum_j g_{ij} = 0$, vì mỗi hàng của $g$ có tổng bằng 0. Phần $e$ có tổng bằng 0 trong mỗi ô, và ba phần còn lại không đổi trên các ô. Bình phương các độ dài là bốn tổng bình phương, và định lý Pythagore cho tổng.
 
 Bốn phần là các hình chiếu của $\mathbf{Y}$ lên bốn không gian con trực giao. Số chiều của chúng là $a - 1$, $b - 1$, $(a - 1)(b - 1)$ và $ab(n - 1)$, tính từ số giá trị tự do dưới các điều kiện về tổng. Nếu mọi $\alpha_i = 0$, vectơ kỳ vọng có hình chiếu bằng không lên không gian hàng. Khi đó @thm:sdist-projection-chi-squared, áp dụng cho $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$, cho thấy $\frac{\operatorname{SSA}}{\sigma^2}$ và $\frac{\operatorname{SSE}}{\sigma^2}$ độc lập, có phân phối $\chi^2(a - 1)$ và $\chi^2(ab(n - 1))$. Tỉ số có phân phối của @def:sdist-f. Các trường hợp của $B$ và của tương tác cũng như vậy.
+:::
+
+::: lean thm:anova-two-way-decomposition
 :::
 
 ::: algorithm alg:anova-two-way (Bảng hai nhân tố)

@@ -1,7 +1,7 @@
 ---
 title: "Phép dịch chuyển và phép cắt cụt"
 source: content/A10-homological-algebra/01-chain-complexes/06-chcx-shift.md
-source_hash: "c32b40c6"
+source_hash: "8b03af46"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu không có dấu, ta được một phức $C'$ đẳng cấu với $C[1]$
 
 Ta cắt một phức ở bậc $n$, và ta muốn giữ đối đồng điều của nó ở một phía. Vì thế số hạng ở chỗ cắt phải thay đổi.
 
-::: definition def:chcx-truncation (Phép cắt cụt)
+::: definition def:chcx-truncation (Phép cắt cụt) {lean="none: Mathlib không có các phép cắt cụt của một phức"}
 Cho $C$ là một phức trong một phạm trù abel và $n \in \mathbb{Z}$. **Phép cắt cụt phức** $C$ tại $n$ có hai dạng:
 $$ \tau^{\le n} C\colon \ \cdots \to C^{n-2} \to C^{n-1} \to Z^n(C) \to 0 \to \cdots $$
 $$ \tau^{\ge n} C\colon \ \cdots \to 0 \to C^n/B^n(C) \to C^{n+1} \to C^{n+2} \to \cdots $$
@@ -40,7 +40,7 @@ Có các cấu xạ chính tắc $\tau^{\le n}C \to C \to \tau^{\ge n}C$. Cấu 
 Một phức và các phức cắt cụt của nó tại $n = 1$. Các chấm có màu đánh dấu các bậc mà ở đó đối đồng điều có thể khác không. Trong $\tau^{\le 1}C$ số hạng cuối là $Z^1$, và trong $\tau^{\ge 1}C$ số hạng đầu là $C^1/B^1$. Cả hai đều giữ $H^1$.
 :::
 
-::: proposition prop:chcx-truncation (Các phép cắt cụt và phức thương)
+::: proposition prop:chcx-truncation (Các phép cắt cụt và phức thương) {lean="none: phát biểu dùng các phép cắt cụt của một phức, mà Mathlib không có"}
 Cho $C$ là một phức trong một phạm trù abel.
 
 1. Dãy $0 \to \tau^{\le n}C \to C \to C/\tau^{\le n}C \to 0$ là khớp, và cấu xạ chính tắc $C/\tau^{\le n}C \to \tau^{\ge n+1}C$ là một tựa đẳng cấu.

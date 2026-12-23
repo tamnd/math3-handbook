@@ -12,6 +12,9 @@ The supports of the 759 words of weight 8 of $\mathcal{G}_{24}$ form a Steiner s
 By @thm:hgol-golay24 the code is self-dual with $d = 8$, and its nonzero weights are $8, 12, 16$ and 24. Let $t = 5$. The weights that are at most $24 - 5 = 19$ are $8, 12, 16$. So $s = 3 = d - t$ (@fig:asm-golay), and @thm:asm-assmus-mattson gives 5-designs. There are 759 words of each of the weights 8 and 16 (@prop:macw-golay-weights). By @eq:asm-lambda-s with $s = 0$, $\lambda = b \binom{w}{5} / \binom{24}{5}$. This is $759 \cdot 56/42504 = 1$ for $w = 8$, and $759 \cdot 4368/42504 = 78$ for $w = 16$.
 :::
 
+::: lean thm:asm-s5824
+:::
+
 ::: figure fig:asm-golay {fig=d5-asm-golay width=0.95}
 The weights of the self-dual code $\mathcal{G}_{24}$ with the number of words of each weight, and the test for $t = 5$. Three nonzero weights are at most $n - t = 19$, and $d - t = 3$.
 :::
@@ -48,6 +51,9 @@ The supports of the words of weight 7 of $\mathcal{G}_{23}$ form a Steiner syste
 The code has $d = 7$. Let $x \in \mathcal{G}_{23}^{\perp}$. Then $(x, 0)$ is orthogonal to $\mathcal{G}_{24}$, so $(x, 0) \in \mathcal{G}_{24}$, and the nonzero weights of $\mathcal{G}_{23}^{\perp}$ are among $8, 12, 16$. For $t = 4$ we get $s \le 3 = d - t$, so the theorem applies. The words of weight 7 come from the octads that contain position 24, and there are $\lambda_1 = 253$. The other $759 - 253 = 506$ octads give the words of weight 8. So $\lambda = 253 \cdot 35/8855 = 1$ and $\lambda = 506 \cdot 70/8855 = 4$.
 :::
 
+::: lean prop:asm-s4723
+:::
+
 More generally, take the blocks of an $S(t, k, v)$ with $t \ge 1$ that contain a point $p$, and remove $p$ from them. The result is an $S(t - 1, k - 1, v - 1)$. So we also get an $S(3, 6, 22)$, with $\lambda_2 = 77$ blocks.
 
 ::: proposition prop:asm-s5612 (The Steiner system S(5, 6, 12))
@@ -56,6 +62,9 @@ The supports of the words of weight 6 of the ternary code $\mathcal{G}_{12}$ for
 
 ::: proof
 The code is self-dual with $d = 6$ and the nonzero weights $6, 9, 12$ (@prop:macw-golay-weights). For $t = 5$ only the weight 6 is at most $12 - 5 = 7$. So $s = 1 = d - t$. In @eq:asm-v0 with $q = 3$ the left side is $w - \lfloor (w + 1)/2 \rfloor = \lfloor w/2 \rfloor$, which is less than 6 for $w \le 11$. So $v_0 = 11$, and @prop:asm-qary gives a 5-design from the weight 6. Each support belongs to two words, so $b = 264/2 = 132$ and $\lambda = 132 \cdot 6 / \binom{12}{5} = 1$.
+:::
+
+::: lean prop:asm-s5612
 :::
 
 The weight 9 gives $440/2 = 220 = \binom{12}{9}$ blocks, which are all sets of nine positions. The weight 12 is above $v_0$, and its 24 words have one support. If we remove the last point from $S(5, 6, 12)$, we get an $S(4, 5, 11)$ with 66 blocks. They are the supports of the words of weight 5 of $\mathcal{G}_{11}$, since $\mathcal{G}_{12}$ has no word of weight 5, so that the added letter of such a word is not 0.

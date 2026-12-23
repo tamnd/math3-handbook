@@ -10,6 +10,9 @@ A computer stores a sample with finitely many bits. With $16$ bits there are $2^
 Let $\Delta > 0$. The **uniform quantizer** with the step $\Delta$ is the function $Q(x) = \Delta \lfloor \frac x\Delta + \frac12 \rfloor$, which sends $x$ to the nearest multiple of $\Delta$. The **quantization error** of $x$ is $Q(x) - x$. A quantizer with $B$ bits has $2^B$ values, so it covers a range of the length $2^B \Delta$.
 :::
 
+::: lean def:smpl-quantizer
+:::
+
 By the definition of the floor, $-\frac\Delta2 < Q(x) - x \le \frac\Delta2$. A value half way between two multiples goes up. We always assume that the input stays inside the range of the $2^B$ values. @fig:smpl-quantizer shows the staircase and the error.
 
 ::: figure fig:smpl-quantizer {fig=c6-smpl-quantizer width=0.9}
@@ -28,6 +31,9 @@ with both numbers rounded to two decimals.
 The mean square of a sine with the amplitude $A$ is $\frac{A^2}{2}$, here $\frac{4^{B-1} \Delta^2}{2} = \frac{4^B \Delta^2}{8}$. The mean square of the error is $\frac1\Delta \int_{-\Delta/2}^{\Delta/2} e^2 \, de = \frac{\Delta^2}{12}$. The quotient is $\frac{12}{8} \cdot 4^B$. Finally $10 \log_{10} 4 = 6.0206$ and $10 \log_{10} \frac32 = 1.7609$.
 :::
 
+::: lean prop:smpl-quantization-snr
+:::
+
 The ratio in @eq:smpl-snr is the signal-to-noise ratio. One more bit halves the step and adds $6.02$ dB. With $16$ bits the ratio is $98.09$ dB. With $8$ bits it is $49.93$ dB, and our program measured $50.02$ dB.
 
 ::: example ex:smpl-quiet-tone (A quiet tone)
@@ -40,6 +46,9 @@ The repair is a surprise: add noise before the rounding.
 
 ::: definition def:smpl-dither (Dither)
 Let $D$ be a random number that is uniform on $[-\frac\Delta2, \frac\Delta2)$ and independent of the input $X$. The quantizer with subtracted **dither** has the output $Y = Q(X + D) - D$.
+:::
+
+::: lean def:smpl-dither
 :::
 
 In practice $D$ comes from a random number generator, and the receiver runs the same generator with the same seed.

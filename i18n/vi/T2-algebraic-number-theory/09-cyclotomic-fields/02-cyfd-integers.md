@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên của một trường chia đường tròn"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/02-cyfd-integers.md
-source_hash: "5674ec4f"
+source_hash: "dacdbf55"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \frac{1 - \zeta_q^a}{1 - \zeta_q} = 1 + \zeta_q + \dots + \zeta_q^{a-1} , \qq
 Vậy thương và nghịch đảo của nó đều là các số nguyên, và thương là một đơn vị. Do đó $p$ là một đơn vị nhân $\lambda^m$, và $(p) = (\lambda)^m$. Bậc là $m$, nên $\sum e_i f_i = m$ (@thm:ramk-fundamental) chỉ để lại một nguyên tố với $e = m$ và $f = 1$.
 :::
 
+::: lean lem:cyfd-lambda
+:::
+
 ::: proposition prop:cyfd-prime-power (Các số nguyên cho một lũy thừa của số nguyên tố)
 Vành các số nguyên của $\mathbb{Q}(\zeta_q)$ là $\mathbb{Z}[\zeta_q]$, và biệt thức là $\pm$ một lũy thừa của $p$.
 :::
@@ -35,6 +38,9 @@ Vành các số nguyên của $\mathbb{Q}(\zeta_q)$ là $\mathbb{Z}[\zeta_q]$, v
 Trước hết, ta xét biệt thức $D$ của $1, \zeta_q, \dots, \zeta_q^{m-1}$. Theo @prop:nrmd-power-basis, nó là $\pm\operatorname{N}(\Phi_q'(\zeta_q))$. Ta lấy đạo hàm $x^q - 1 = \Phi_q(x)h(x)$, trong đó $h(x) = x^{q/p} - 1$, rồi đặt $x = \zeta_q$. Điều này cho $q\zeta_q^{q-1} = \Phi_q'(\zeta_q)h(\zeta_q)$. Cả ba nhân tử là các số nguyên, nên $\operatorname{N}(\Phi_q'(\zeta_q))$ chia hết $\operatorname{N}(q) = q^m$. Vậy $D$ là $\pm$ một lũy thừa của $p$. Theo @thm:nrmd-index, chỉ số của $\mathbb{Z}[\zeta_q]$ trong vành các số nguyên có bình phương chia hết $D$, nên chỉ số là một lũy thừa của $p$.
 
 Bây giờ ta chứng tỏ rằng $p$ không chia hết chỉ số. Vành $\mathbb{Z}[\zeta_q]$ cũng là $\mathbb{Z}[\zeta_q - 1]$, và đa thức tối tiểu của $\zeta_q - 1$ là $g(x) = \Phi_q(x + 1)$. Modulo $p$ ta có $\Phi_q(x) \cdot (x - 1)^{q/p} = (x - 1)^q$, nên $\Phi_q(x) \equiv (x - 1)^m$ và $g(x) \equiv x^m$. Hệ số tự do là $g(0) = \Phi_q(1) = p$. Vậy $g$ là một đa thức Eisenstein tại $p$, và theo @lem:nrmd-eisenstein, $p$ không chia hết chỉ số. Chỉ số là $1$.
+:::
+
+::: lean prop:cyfd-prime-power
 :::
 
 ## Trường hợp tổng quát
@@ -51,12 +57,18 @@ Ta dùng quy nạp theo số các số nguyên tố chia hết $n$. Với $n = 1
 Theo A5, @prop:cycl-compositum, trường hợp thành $KL$ là $\mathbb{Q}(\zeta_n)$. Bậc của nó là $\varphi(n) = \varphi(q)\varphi(s)$, tích của các bậc. Biệt thức của $K$ là $\pm$ một lũy thừa của $p$ hoặc $1$, và theo quy nạp biệt thức của $L$ chỉ có các ước nguyên tố của $s$. Vậy hai biệt thức nguyên tố cùng nhau. Theo @thm:nrmd-composite, các tích $\zeta_q^i\zeta_s^j$ là một cơ sở nguyên của $\mathbb{Q}(\zeta_n)$, và biệt thức là $d_K^{\varphi(s)}d_L^{\varphi(q)}$. Các ước nguyên tố của nó chia hết $n$. Mỗi tích $\zeta_q^i\zeta_s^j$ là một lũy thừa của $\zeta_n$, nên vành các số nguyên nằm trong $\mathbb{Z}[\zeta_n]$. Bao hàm kia rõ ràng, vì $\zeta_n$ là một số nguyên. Các lũy thừa $\zeta_n^i$ với $i < \varphi(n)$ sinh ra nhóm $\mathbb{Z}[\zeta_n]$, vì $\Phi_n$ là đa thức monic, và chúng độc lập tuyến tính.
 :::
 
+::: lean thm:cyfd-integers
+:::
+
 Vậy $\mathbb{Q}(\zeta_n)$ có một cơ sở nguyên lũy thừa với mọi $n$. Chứng minh này cũng cho một công thức cho biệt thức.
 
 ::: proposition prop:cyfd-discriminant (Biệt thức của một trường chia đường tròn)
 Với $n \geq 3$, biệt thức của $\mathbb{Q}(\zeta_n)$ là
 $$ d = (-1)^{\varphi(n)/2} \, \frac{n^{\varphi(n)}}{\prod_{p \mid n} p^{\varphi(n)/(p-1)}} , $$ {#eq:cyfd-discriminant}
 trong đó tích lấy trên các số nguyên tố chia hết $n$.
+:::
+
+::: lean prop:cyfd-discriminant
 :::
 
 @exr:cyfd-discriminant yêu cầu chứng minh này. Về dấu, lưu ý rằng $\mathbb{Q}(\zeta_n)$ không có phép nhúng thực nào với $n \geq 3$, nên $r_2 = \varphi(n)/2$, và @prop:nrmd-sign cho dấu. Với $n = 1$ và $n = 2$, biệt thức là $1$.
@@ -79,6 +91,9 @@ Cho $n \not\equiv 2 \pmod 4$. Một số nguyên tố $p$ phân nhánh trong $\m
 
 ::: proof
 Nếu $p \nmid n$ thì $p$ không phân nhánh theo @thm:ramk-cyclotomic. Cho $p \mid n$, và cho $q$ là lũy thừa lớn nhất của $p$ chia hết $n$. Theo giả thiết $q > 2$, nên $\varphi(q) > 1$. Số nguyên tố $p$ phân nhánh hoàn toàn trong $\mathbb{Q}(\zeta_q)$, nên theo @eq:ramk-tower-ef nó phân nhánh trong $\mathbb{Q}(\zeta_n)$.
+:::
+
+::: lean cor:cyfd-ramified
 :::
 
 Trong phần còn lại của chương, đôi khi một cơ sở nguyên khác với $1, \zeta, \dots, \zeta^{p-2}$ thì tốt hơn. Với $\zeta = \zeta_p$ và $p$ lẻ, hệ thức duy nhất giữa $p$ lũy thừa của $\zeta$ là $1 + \zeta + \dots + \zeta^{p-1} = 0$, sai khác một nhân tử.

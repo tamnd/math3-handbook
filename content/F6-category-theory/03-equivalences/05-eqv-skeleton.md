@@ -61,6 +61,9 @@ For a finite category, @thm:eqv-skeleton is an algorithm. The function `Classes`
 5. the composite of two kept morphisms is the new number of their composite in $\mathcal{C}$
 :::
 
+::: lean alg:eqv-skeleton
+:::
+
 ```go file=examples/F6/equiv/equiv.go region=skeleton
 var reps []int // the chosen object of each class
 for _, cl := range Classes(c) {

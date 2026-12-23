@@ -1,7 +1,7 @@
 ---
 title: Các chuyến đi
 source: content/P4-stochastic-processes/02-countable-chains/03-cmc-excursions.md
-source_hash: "db6ec345"
+source_hash: "528687f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một xích hồi quy xuất phát tại $x$ quay lại $x$ hết lần này đ�
 Cho $x$ là một trạng thái hồi quy của một xích trên $S$, và cho $0 = \tau_x^{(0)} < \tau_x^{(1)} < \cdots$ là các thời điểm thăm $x$ dưới $\mathbb{P}_x$ (@def:cmc-return-time). Với $k \ge 1$, **chuyến đi của xích** thứ $k$ từ $x$ là dãy hữu hạn
 $$ E_k = \big(X_{\tau_x^{(k-1)}}, X_{\tau_x^{(k-1)} + 1}, \ldots, X_{\tau_x^{(k)} - 1}\big) , $$ {#eq:cmc-excursion}
 và $L_k = \tau_x^{(k)} - \tau_x^{(k-1)}$ là độ dài của nó.
+:::
+
+::: lean def:cmc-excursion
 :::
 
 Mỗi chuyến đi bắt đầu tại $x$ và không thăm lại $x$. Nó nhận giá trị trong tập $W$ các dãy hữu hạn trạng thái, một tập đếm được. Vậy mỗi $E_k$ là một phần tử ngẫu nhiên của một tập đếm được, và phân phối của nó là một danh sách các xác suất. Vì $x$ hồi quy, mọi thời điểm $\tau_x^{(k)}$ đều hữu hạn với xác suất $1$ (@prop:markov-returns-geometric), nên mọi chuyến đi đều được xác định. @fig:cmc-excursions cắt một quỹ đạo của bước ngẫu nhiên phản xạ thành các chuyến đi của nó từ $0$.

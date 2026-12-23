@@ -1,7 +1,7 @@
 ---
 title: "Vành đa thức và dạng vi phân"
 source: content/A10-homological-algebra/07-lie-hochschild/08-lieh-forms.md
-source_hash: "094b211c"
+source_hash: "675f9d81"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với $n = 1$, đây là $m \otimes a \mapsto ma - am$. Vậy $HH_0(A) = A/[A, A
 
 ## Vành đa thức
 
-::: theorem thm:lieh-polynomial (Vành đa thức)
+::: theorem thm:lieh-polynomial (Vành đa thức) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Cho $S = k[x_1, \dots, x_n]$. Khi đó $HH_q(S)$ và $HH^q(S)$ đẳng cấu với $S \otimes_k \Lambda^q(k^n)$ với mọi $q$. Vậy chúng là các $S$-môđun tự do có hạng $\binom{n}{q}$.
 :::
 
@@ -32,7 +32,7 @@ Giải thức Koszul của $S = k[x_1, x_2]$ trên $S \otimes_k S$, với $u_i =
 
 Điều tương tự đúng khi các không điểm của các phương trình lập thành một đa tạp trơn. Cho $A = k[x_1, \dots, x_n]/(f_1, \dots, f_c)$, và giả sử các định thức con cỡ $c$ của ma trận $(\partial f_i/\partial x_j)$ sinh ra iđêan $A$. Cho $\Omega^1_A$ là $A$-môđun với các phần tử sinh $dx_1, \dots, dx_n$ và các hệ thức $\sum_j (\partial f_i/\partial x_j)\,dx_j = 0$. Với $a \in A$, cho $da = \sum_j (\partial a/\partial x_j)\,dx_j$.
 
-::: theorem thm:lieh-hkr (Hochschild, Kostant và Rosenberg)
+::: theorem thm:lieh-hkr (Hochschild, Kostant và Rosenberg) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Với $A$ như trên, ánh xạ
 $$ a_0\,da_1 \wedge \dots \wedge da_q \mapsto \sum_{\pi} \operatorname{sgn}(\pi)\, a_0 \otimes a_{\pi(1)} \otimes \dots \otimes a_{\pi(q)} , $$ {#eq:lieh-hkr}
 với tổng trên mọi hoán vị $\pi$ của $1, \dots, q$, cho một đẳng cấu $\Lambda^q_A(\Omega^1_A) \to HH_q(A)$ với mỗi $q \geq 0$.
@@ -44,7 +44,7 @@ Ta không chứng minh định lý này. Chứng minh đầu tiên ở trong [@h
 
 Đại số $A = k[x]/(x^2)$ không thỏa điều kiện về các đạo hàm, vì $2x$ không sinh ra $A$.
 
-::: proposition prop:lieh-dual-numbers (Các số đối ngẫu)
+::: proposition prop:lieh-dual-numbers (Các số đối ngẫu) {lean="none: phát biểu dùng đối đồng điều Hochschild, mà Mathlib không có"}
 Cho $A = k[x]/(x^2)$. Nếu $2 \neq 0$ trong $k$, thì các số chiều của $HH^0(A), HH^1(A), HH^2(A), \dots$ là $2, 1, 1, 1, \dots$. Nếu $2 = 0$ trong $k$, thì chúng là $2, 2, 2, 2, \dots$. Các nhóm $HH_n(A)$ có cùng các số chiều.
 :::
 

@@ -8,6 +8,9 @@ Chapter 8 showed that $\mathrm{Tot}$, $\overline{\mathrm{Tot}}$ and $\mathrm{Fin
 Let $\Gamma$ be $\Sigma_n$ or $\Pi_n$. A set $A$ in $\Gamma$ is **$\Gamma$-complete** if $B \le_m A$ for every $B$ in $\Gamma$.
 :::
 
+::: lean def:ahier-complete
+:::
+
 By @exr:rice-k-complete, $K$ is $\Sigma_1$-complete, so $\overline{K}$ is $\Pi_1$-complete. With $\mathrm{Cof} = \{ e : W_e \text{ is cofinite} \}$,
 $$ \begin{aligned} e \in \mathrm{Tot} &\iff \forall x \, \exists s \, T(e, x, s), \\ e \in \mathrm{Fin} &\iff \exists n \, \forall x \, \forall s \, (x < n \vee \neg T(e, x, s)), \\ e \in \mathrm{Cof} &\iff \exists n \, \forall x \, \exists s \, (x < n \vee T(e, x, s)). \end{aligned} $$
 So $\mathrm{Tot}$ is $\Pi_2$, $\mathrm{Fin}$ is $\Sigma_2$ after contraction, and $\mathrm{Cof}$ is $\Sigma_3$.

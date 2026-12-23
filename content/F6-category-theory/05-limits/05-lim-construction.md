@@ -127,6 +127,9 @@ The category of fields has no product of $\mathbb{F}_2$ and $\mathbb{F}_3$, no c
 A product $P$ of $\mathbb{F}_2$ and $\mathbb{F}_3$ has morphisms $P \to \mathbb{F}_2$ and $P \to \mathbb{F}_3$. So the characteristic of $P$ is $2$ and is $3$, which is impossible. A coproduct needs morphisms from $\mathbb{F}_2$ and $\mathbb{F}_3$ to it, and fails in the same way. An initial object has a morphism to $\mathbb{F}_2$ and one to $\mathbb{F}_3$, and a terminal object has a morphism from each of them, which fails again.
 :::
 
+::: lean prop:lim-fields
+:::
+
 The category of fields of one characteristic $p$ has an initial object, the prime field $\mathbb{F}_p$ (or $\mathbb{Q}$ for $p = 0$). It still has few products: @exr:lim-fields-square shows that $\mathbb{F}_4$ and $\mathbb{F}_4$ have no product. The trouble is that a field has no proper quotients, and a product of two fields is not a field. The category $\mathsf{CRing}$, which contains the fields as a full subcategory, has all limits, and the product $\mathbb{F}_2 \times \mathbb{F}_3$ there is the ring $\mathbb{Z}/6$, which is not a field.
 
 ::: check chk:lim-construction

@@ -12,6 +12,9 @@ $$ S(\gamma) = \int_a^b L(\gamma(t), \gamma'(t), t) \, dt , $$ {#eq:varp-action}
 its action. A variation of $\gamma$ with fixed ends is a smooth map $(-\varepsilon, \varepsilon) \times [a, b] \to Q$, $(s, t) \mapsto \gamma_s(t)$, with $\gamma_0 = \gamma$, $\gamma_s(a) = \gamma(a)$ and $\gamma_s(b) = \gamma(b)$. The curve $\gamma$ is stationary for $S$ if $S(\gamma_s)$ has the derivative $0$ at $s = 0$ for each of them.
 :::
 
+::: lean def:varp-action
+:::
+
 For a natural system $L = T - U$. The action is the integral of the kinetic energy minus the potential energy, not of the total energy. The ends and the times $a$, $b$ stay fixed, and the varied curves need not have the energy of $\gamma$.
 
 ::: theorem thm:varp-hamilton-principle (Hamilton's principle)
@@ -32,6 +35,9 @@ Let $h$ run through the $C^1$ functions on $[0, T]$ with $h(0) = h(T) = 0$.
 1. If $T < \pi$, then $I(h) \ge (1 - T^2/\pi^2)\int_0^T h'^2 \, dt$, and $I(h) > 0$ for $h \ne 0$. The motion is the only curve with the least action.
 2. If $T = \pi$, then $I(h) \ge 0$, with equality exactly for $h = c\sin t$.
 3. If $T > \pi$, then $I$ takes negative and positive values. The motion makes the action neither least nor greatest.
+:::
+
+::: lean prop:varp-short-minimum
 :::
 
 The proof is @exr:varp-short-minimum. The case $T = \pi$ is special in one more way. All motions with $x(0) = 0$ have $x(\pi) = 0$. So infinitely many motions join $0$ to $0$ in the time $\pi$, and no motion joins $0$ to $1$.

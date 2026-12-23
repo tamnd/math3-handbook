@@ -99,6 +99,9 @@ A finite category can be given by a table. Number the objects $0, \dots, n - 1$ 
 6. for each composable triple $(h, g, f)$, check $h \circ (g \circ f) = (h \circ g) \circ f$
 :::
 
+::: lean alg:cat-check
+:::
+
 ```go file=examples/F6/fincat/fincat.go region=check
 for _, f := range append(append([]int{}, c.Src...), c.Tgt...) {
     if f < 0 || f >= c.Objects {

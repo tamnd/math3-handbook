@@ -16,6 +16,9 @@ and the number with size exactly $k$ is $r_{k-1}(\lambda) - 2 r_k(\lambda) + r_{
 The matrix $(J - \lambda I)^k$ is block diagonal, with the blocks $J_{k_j}(\mu_j - \lambda)^k$. Its rank is the sum of their ranks. If $\mu_j \neq \lambda$, the block is invertible, and its rank is $k_j$ for each $k$. If $\mu_j = \lambda$, the block is $N_{k_j}^k$, which sends $e_i$ to $e_{i-k}$ for $i > k$ and to $0$ for $i \leq k$. So its rank is $\max(k_j - k, 0)$. In the difference $r_{k-1}(\lambda) - r_k(\lambda)$, the invertible blocks cancel. A block with $\mu_j = \lambda$ adds $\max(k_j - k + 1, 0) - \max(k_j - k, 0)$, which is $1$ if $k_j \geq k$ and $0$ if not. This proves the first formula. The second is the first for $k$ minus the first for $k + 1$.
 :::
 
+::: lean thm:jor-uniqueness
+:::
+
 For a nilpotent $N$ the theorem says again what @prop:jor-dot-rows says: row $k$ of the dot diagram has $r_{k-1} - r_k$ dots. The rank sequence $r_0(\lambda), r_1(\lambda), \dots$ decreases, and it stops at $n - a_\lambda$, where $a_\lambda$ is the algebraic multiplicity of $\lambda$. Its differences decrease too, since the number of blocks of size at least $k$ decreases with $k$.
 
 ::: example ex:jor-uniqueness (The opening matrices)

@@ -1,7 +1,7 @@
 ---
 title: "Nhóm bất biến và các hàm tử dẫn xuất của nó"
 source: content/A10-homological-algebra/06-group-cohomology/02-grco-definition.md
-source_hash: "18701615"
+source_hash: "4c67407b"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Một đối chu trình bậc $1$ là một hàm $f\colon G \to A$ với
 $$ f(gh) = f(g) + gf(h) . $$ {#eq:grco-crossed}
 Nó được gọi là một **đồng cấu chéo**. Các đối bờ $g \mapsto ga - a$ là các đồng cấu chéo *chính*. Nếu tác động của $G$ lên $A$ là tầm thường, thì một đồng cấu chéo là một đồng cấu, các đồng cấu chéo chính bằng $0$, và $H^1(G, A) = \operatorname{Hom}(G, A)$.
 
-::: lemma lem:grco-crossed (Đồng cấu chéo và iđêan bổ sung)
+::: lemma lem:grco-crossed (Đồng cấu chéo và iđêan bổ sung) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Công thức $f(g) = \varphi(g - 1)$ cho một song ánh giữa các đồng cấu $\varphi\colon I_G \to A$ của các $G$-môđun và các đồng cấu chéo $f\colon G \to A$.
 :::
 

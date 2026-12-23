@@ -1,0 +1,11 @@
+# The labels of figs/N16/n16-flr-definitions.py in Vietnamese.
+'1 Følner sequence': '1 Dãy Følner'
+'3 Invariant mean': '3 Trung bình bất biến'
+'4 Reiter''s condition': '4 Điều kiện Reiter'
+'2 Finite sets': '2 Tập hữu hạn'
+'$\|s \cdot p - p\|_1 \le \varepsilon$ for $s \in K$': '$\|s \cdot p - p\|_1 \le \varepsilon$ với $s \in K$'
+'$|sF \triangle F| \le \varepsilon |F|$ for $s \in K$': '$|sF \triangle F| \le \varepsilon |F|$ với $s \in K$'
+'Banach limit': 'giới hạn Banach'
+'separation': 'định lý tách'
+'the sets $\{p > t\}$': 'các tập $\{p > t\}$'
+'larger and larger $K$': '$K$ ngày càng lớn'

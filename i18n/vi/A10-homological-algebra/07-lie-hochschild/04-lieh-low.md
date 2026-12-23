@@ -1,7 +1,7 @@
 ---
 title: "Các bậc thấp"
 source: content/A10-homological-algebra/07-lie-hochschild/04-lieh-low.md
-source_hash: "74843524"
+source_hash: "383d92e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 $$ f([x, y]) = x f(y) - y f(x) . $$ {#eq:lieh-derivation}
 Đây là một *phép suy dẫn* của $\mathfrak{g}$ vào $M$. Các đối bờ là các phép suy dẫn *trong* $x \mapsto xm$. Với $M = \mathfrak{g}$, điều kiện là $f([x, y]) = [x, f(y)] + [f(x), y]$, quy tắc cho đạo hàm của một tích, và $m \in \mathfrak{g}$ cho $x \mapsto [x, m]$.
 
-::: proposition prop:lieh-h1 (Đối đồng điều thứ nhất)
+::: proposition prop:lieh-h1 (Đối đồng điều thứ nhất) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 $H^1(\mathfrak{g}, M)$ là không gian các phép suy dẫn của $\mathfrak{g}$ vào $M$ modulo các phép suy dẫn trong. Cho $[\mathfrak{g}, \mathfrak{g}]$ là không gian sinh bởi mọi móc. Khi đó $H^1(\mathfrak{g}, k) = \operatorname{Hom}_k(\mathfrak{g}/[\mathfrak{g}, \mathfrak{g}], k)$.
 :::
 

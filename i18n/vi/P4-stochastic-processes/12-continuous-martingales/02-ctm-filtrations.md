@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc và thời điểm dừng"
 source: content/P4-stochastic-processes/12-continuous-martingales/02-ctm-filtrations.md
-source_hash: "45cdfb3b"
+source_hash: "91eff96d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,16 +14,25 @@ Cố định một không gian xác suất $(\Omega, \mathcal{F}, \mathbb{P})$. 
 Đặt $\mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s$. Bộ lọc là một **bộ lọc liên tục phải** nếu $\mathcal{F}_{t+} = \mathcal{F}_t$ với mọi $t \ge 0$.
 :::
 
+::: lean def:ctm-right-continuous
+:::
+
 Họ $(\mathcal{F}_{t+})$ luôn liên tục phải, vì $\bigcap_{s > t} \mathcal{F}_{s+} = \mathcal{F}_{t+}$. Bộ lọc tự nhiên $\mathcal{F}_t = \sigma(B_u : u \le t)$ của một chuyển động Brown thì không. Trên không gian các quỹ đạo liên tục, xét biến cố rằng trong mỗi khoảng $(t, t + \varepsilon)$ có một thời điểm mà $B$ ở trên $B_t$. Biến cố này thuộc $\mathcal{F}_{t+}$, nhưng quỹ đạo cho đến $t$ không quyết định được nó. Chương 11 trình bày các chi tiết.
 
 ::: definition def:ctm-usual-conditions (Các điều kiện thông thường)
 Cho $\mathcal{F}$ là đầy đủ. Bộ lọc thỏa mãn **các điều kiện thông thường** nếu nó liên tục phải và $\mathcal{F}_0$ chứa mọi tập con của mọi biến cố có xác suất $0$.
 :::
 
+::: lean def:ctm-usual-conditions
+:::
+
 Mỗi bộ lọc có thể được mở rộng thành một bộ lọc thỏa mãn các điều kiện thông thường. Làm đầy đủ $\mathcal{F}$, và gọi $\bar{\mathcal{F}}_t$ là lớp các tập sai khác một tập của $\mathcal{F}_{t+}$ một tập có độ đo không. Nếu $A \in \bar{\mathcal{F}}_{t + 1/n}$ với mọi $n$, hãy chọn $A_n \in \mathcal{F}_{(t + 1/n)+}$ sai khác $A$ một tập có độ đo không. Khi đó $A$ sai khác $\limsup_n A_n$ một tập có độ đo không, và tập giới hạn này thuộc $\mathcal{F}_{t+}$. Vậy $\bar{\mathcal{F}}$ liên tục phải.
 
 ::: definition def:ctm-stopping-time (Thời điểm dừng trong thời gian liên tục)
 Một ánh xạ $\tau \colon \Omega \to [0, \infty]$ là một thời điểm dừng đối với $(\mathcal{F}_t)$ nếu $\{\tau \le t\} \in \mathcal{F}_t$ với mọi $t \ge 0$. Quá khứ $\mathcal{F}_\tau$ của nó là σ-đại số gồm các $A \in \mathcal{F}$ thỏa mãn $A \cap \{\tau \le t\} \in \mathcal{F}_t$ với mọi $t \ge 0$. Nếu $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$, thì quá khứ của nó trong bộ lọc lớn hơn này được viết là $\mathcal{F}_{\tau+}$.
+:::
+
+::: lean def:ctm-stopping-time
 :::
 
 Mỗi thời điểm dừng đối với $(\mathcal{F}_t)$ cũng là thời điểm dừng đối với $(\mathcal{F}_{t+})$. Lớp lớn hơn có một phép thử đơn giản: $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$ khi và chỉ khi $\{\tau < t\} \in \mathcal{F}_t$ với mọi $t > 0$. Một chiều là $\{\tau < t\} = \bigcup_n \{\tau \le t - \frac1n\}$, và chiều kia là $\{\tau \le t\} = \bigcap_{n \ge m} \{\tau < t + \frac1n\}$ với mỗi $m$. Tương tự, $A \in \mathcal{F}_{\tau+}$ khi và chỉ khi $A \cap \{\tau < t\} \in \mathcal{F}_t$ với mọi $t > 0$. Như trong thời gian rời rạc, $\sigma \wedge \tau$ là một thời điểm dừng, và $\sigma \le \tau$ kéo theo $\mathcal{F}_\sigma \subseteq \mathcal{F}_\tau$ và $\mathcal{F}_{\sigma+} \subseteq \mathcal{F}_{\tau+}$.
@@ -54,6 +63,9 @@ Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$. Đ
 Đặt $k = \lfloor 2^n t \rfloor$ và $r = k 2^{-n} \le t$. Khi đó $\{\tau_n \le t\} = \{\tau < r\} \in \mathcal{F}_r$. Với $A \in \mathcal{F}_{\tau+}$ ta cũng có $A \cap \{\tau_n \le t\} = A \cap \{\tau < r\} \in \mathcal{F}_r$, nên $A \in \mathcal{F}_{\tau_n}$. Các cận là rõ ràng, và một lưới mịn hơn cho $\tau_n$ nhỏ hơn. Nếu $A$ thuộc mọi $\mathcal{F}_{\tau_n}$, thì $A \cap \{\tau < t\} = \bigcup_n (A \cap \{\tau_n < t\}) \in \mathcal{F}_t$, nên $A \in \mathcal{F}_{\tau+}$.
 :::
 
+::: lean lem:ctm-dyadic
+:::
+
 ::: figure fig:ctm-dyadic {fig=p4-ctm-dyadic width=1.0}
 Một quỹ đạo mô phỏng từ hạt giống numpy $89$, với thời điểm $\tau$ chạm mức $\frac12$ lần đầu tiên và các thời điểm lưới $\tau_1 > \tau_2 > \tau_3 > \tau_4$ sau nó. Tại $\tau_n$ ta biết rằng $\tau$ đã qua. Muốn biết thời điểm lưới cuối cùng trước $\tau$ thì phải biết trước tương lai.
 :::
@@ -64,10 +76,16 @@ Nếu $X$ thích nghi, mọi quỹ đạo của nó liên tục phải và $\tau
 Một quá trình thích nghi $(M_t)_{t \ge 0}$ gồm các biến khả tích là một **martingale thời gian liên tục** nếu $\mathbb{E}[M_t \mid \mathcal{F}_s] = M_s$ hầu chắc chắn với mọi $s < t$. Với $\ge$ thay cho $=$, nó là một martingale dưới, và với $\le$, nó là một martingale trên.
 :::
 
+::: lean def:ctm-martingale
+:::
+
 Đối với bộ lọc tự nhiên của $B$, các quá trình $B_t$, $B_t^2 - t$ và $e^{\theta B_t - \theta^2 t/2}$ là các martingale theo @prop:brown-martingales. Gọi $N_t$ là số điểm của một quá trình Poisson cường độ $\lambda$ trong $[0, t]$. Khi đó $N_t - \lambda t$ là một martingale đối với bộ lọc tự nhiên của nó, vì các số gia độc lập và có trung bình $0$. Các quỹ đạo của nó có bước nhảy.
 
 ::: definition def:ctm-cadlag (Quỹ đạo càdlàg)
 Một hàm trên $[0, \infty)$ là một **quỹ đạo càdlàg** nếu nó liên tục phải tại mỗi $t \ge 0$ và có giới hạn bên trái hữu hạn tại mỗi $t > 0$.
+:::
+
+::: lean def:ctm-cadlag
 :::
 
 Từ này viết tắt cụm từ tiếng Pháp “continue à droite, limite à gauche”, nghĩa là liên tục phải, có giới hạn bên trái. Định nghĩa của martingale không nói gì về các quỹ đạo, và đây là một điểm quan trọng.

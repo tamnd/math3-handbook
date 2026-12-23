@@ -8,6 +8,9 @@ A reduction compares two sets. Sets that reduce to each other are equally hard, 
 Sets $A, B \subseteq \mathbb{N}$ are *m-equivalent*, written $A \equiv_m B$, if $A \le_m B$ and $B \le_m A$. The **m-degree** of $A$ is the class $\deg_m(A) = \{ B : B \equiv_m A \}$. We write $\deg_m(A) \le \deg_m(B)$ if $A \le_m B$. In the same way $\le_1$ gives $A \equiv_1 B$ and the $1$-degrees.
 :::
 
+::: lean def:tdeg-m-degree
+:::
+
 By @prop:rice-transitive, $\equiv_m$ is reflexive and transitive, and it is symmetric by its form. So it is an equivalence relation. The order is well defined: if $A \equiv_m A'$, $B \equiv_m B'$ and $A \le_m B$, then $A' \le_m A \le_m B \le_m B'$. For example, $K \equiv_1 K_0$ by @prop:rice-k-k0, so $\deg_m(K) = \deg_m(K_0)$.
 
 The *join* of $A$ and $B$ is $A \oplus B = \{ 2x : x \in A \} \cup \{ 2x + 1 : x \in B \}$. It holds a copy of $A$ on the even numbers and a copy of $B$ on the odd numbers.
@@ -24,6 +27,9 @@ The *join* of $A$ and $B$ is $A \oplus B = \{ 2x : x \in A \} \cup \{ 2x + 1 : x
 2. The maps $x \mapsto 2x$ and $x \mapsto 2x + 1$ reduce $A$ and $B$ to $A \oplus B$. Let $f$ reduce $A$ to $C$ and $g$ reduce $B$ to $C$. Set $h(2x) = f(x)$ and $h(2x + 1) = g(x)$. Then $h$ is total and computable, and $h$ reduces $A \oplus B$ to $C$.
 3. If $f$ reduces $B$ to $\emptyset$, then $x \in B \iff f(x) \in \emptyset$, so $B = \emptyset$. The case of $\mathbb{N}$ is the same. Now let $b \in B$ and $c \notin B$. The map $f(x) = b$ for $x \in A$ and $f(x) = c$ for $x \notin A$ is computable, since $A$ is decidable, and it reduces $A$ to $B$.
 4. The first claim is @prop:cenum-union. Every c.e. set is $\le_1 K$ by @exr:rice-k-complete, and $K$ is c.e. (@prop:cenum-k-ce).
+:::
+
+::: lean prop:tdeg-m-order
 :::
 
 So the m-degrees of the decidable sets are $\{ \emptyset \}$, $\{ \mathbb{N} \}$ and one degree for all the others, which lies below every degree except the first two. @fig:tdeg-m-degrees draws some degrees of the volume. $K$ and $\overline{K}$ are incomparable. If $K \le_m \overline{K}$, then $\overline{K} \le_m K$ by @prop:rice-transitive, so $\overline{K}$ would be c.e. by @prop:cenum-union, against @prop:cenum-k-ce. The case $\overline{K} \le_m K$ is the same.

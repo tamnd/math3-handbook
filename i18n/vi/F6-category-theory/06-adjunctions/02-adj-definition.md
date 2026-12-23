@@ -1,7 +1,7 @@
 ---
 title: Phép liên hợp
 source: content/F6-category-theory/06-adjunctions/02-adj-definition.md
-source_hash: "ec52322f"
+source_hash: "07df01ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,6 +109,9 @@ Với các phạm trù hữu hạn, @thm:adj-unit-counit biến câu hỏi “đ
 5. | kiểm tra rằng $\varepsilon_{F(x)} \circ F(\eta_x) = 1_{F(x)}$
 6. với mỗi vật $y$ của $\mathcal{D}$
 7. | kiểm tra rằng $G(\varepsilon_y) \circ \eta_{G(y)} = 1_{G(y)}$
+:::
+
+::: lean alg:adj-triangles
 :::
 
 Hai vòng lặp cuối là các dòng sau của gói.

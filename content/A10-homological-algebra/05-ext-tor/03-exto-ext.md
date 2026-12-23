@@ -19,7 +19,7 @@ $$ 0 \to \operatorname{Hom}(M'', N) \to \operatorname{Hom}(M, N) \to \operatorna
 
 ## Balance and the sign
 
-::: theorem thm:exto-ext-balance (Balance of Ext)
+::: theorem thm:exto-ext-balance (Balance of Ext) {lean="none: the proof is long and is left to a later pass"}
 Let $N \to I$ be an injective resolution, and let $P \to M$ be a projective resolution. Then
 $$ \operatorname{Hom}(M, I) \to \operatorname{Hom}^\bullet(P, I) \leftarrow \operatorname{Hom}^\bullet(P, N) $$ {#eq:exto-ext-balance}
 are quasi-isomorphisms. So $\operatorname{Ext}^i(M, N) \cong H^i(\operatorname{Hom}^\bullet(P, N)) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, N[i])$ for all $i$, naturally in $M$ and $N$, and the isomorphisms commute with both morphisms $\delta$.
@@ -93,7 +93,7 @@ A projective resolution of $M$ of length at most $n$ gives $\operatorname{Ext}_R
 Part 2 is the dual statement, with an injective resolution of $N$.
 :::
 
-::: corollary cor:exto-pid (Ext over a principal ideal domain)
+::: corollary cor:exto-pid (Ext over a principal ideal domain) {lean="none: the proof is long and is left to a later pass"}
 Let $R$ be a principal ideal domain. Then $\operatorname{Ext}_R^i(M, N) = 0$ for all $i \geq 2$ and all modules, and every submodule of a projective module is projective.
 :::
 
@@ -105,7 +105,7 @@ Embed $N$ in an injective module $I^0$. This module is divisible, so its quotien
 
 For a finitely generated group $A$ the group $\operatorname{Ext}^1(A, \mathbb{Z})$ is finite. For $\mathbb{Q}$ it is huge.
 
-::: proposition prop:exto-ext-q-z (Ext of the rationals by the integers)
+::: proposition prop:exto-ext-q-z (Ext of the rationals by the integers) {lean="none: the proof is long and is left to a later pass"}
 There is an exact sequence $0 \to \mathbb{Q} \to \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z}) \to \operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z}) \to 0$. The group $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ is a vector space over $\mathbb{Q}$ with the cardinality of the continuum. So it is isomorphic to the group $\mathbb{R}$.
 :::
 

@@ -8,6 +8,9 @@ Two disjoint c.e. sets $A$ and $B$ give two programs, one that confirms membersh
 A decidable set $C$ *separates* disjoint sets $A, B \subseteq \mathbb{N}$ if $A \subseteq C$ and $B \cap C = \emptyset$. The sets $A$ and $B$ are **recursively inseparable** if no decidable set separates them.
 :::
 
+::: lean def:cenum-inseparable
+:::
+
 If $A$ is not decidable, then $A$ and $\overline{A}$ are recursively inseparable, since the only set that separates them is $A$. The interesting case is that of two c.e. sets whose union leaves out infinitely many numbers.
 
 ::: theorem thm:cenum-inseparable (Recursively inseparable c.e. sets)
@@ -18,6 +21,9 @@ are c.e., disjoint and recursively inseparable.
 
 ::: proof
 $A$ is the domain of the function that runs $P_e$ on $e$ and halts if the output is $0$, and loops otherwise. So $A$ is c.e., and $B$ is c.e. in the same way. They are disjoint, since $\varphi_e(e)$ has at most one value. Suppose a decidable $C$ separates them. The function $\chi_C$ is total and computable; let $c$ be an index of it. If $c \in C$, then $\varphi_c(c) = 1$, so $c \in B$, which is disjoint from $C$. If $c \notin C$, then $\varphi_c(c) = 0$, so $c \in A \subseteq C$. Both cases are impossible.
+:::
+
+::: lean thm:cenum-inseparable
 :::
 
 The proof is the diagonal argument of @thm:halt-halting with a twist. The program $c$ is asked about itself, and the separating set predicts the opposite of what $c$ does. @fig:cenum-inseparable draws it. Neither $A$ nor $B$ is decidable: a decidable $A$ would separate them, and so would the complement of a decidable $B$.

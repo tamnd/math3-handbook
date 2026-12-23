@@ -1,7 +1,7 @@
 ---
 title: Phép đẳng cự
 source: content/G2-classical-geometry/02-plane-isometries/01-ipl-isometries.md
-source_hash: "c1931b79"
+source_hash: "9e31fed8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong chương này, mặt phẳng là $\mathbb{R}^2$. Các điểm của nó l�
 
 ::: definition def:ipl-isometry (Phép đẳng cự)
 Một **phép đẳng cự của mặt phẳng** là một ánh xạ $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ sao cho $|f(P) f(Q)| = |PQ|$ với mọi điểm $P$ và $Q$.
+:::
+
+::: lean def:ipl-isometry
 :::
 
 [Phép tịnh tiến]{.idx} theo một vectơ $\mathbf{v}$ là ánh xạ $\tau_{\mathbf{v}}(x) = x + \mathbf{v}$. Nó là một phép đẳng cự, vì $\tau_{\mathbf{v}}(Q) - \tau_{\mathbf{v}}(P) = Q - P$. [Phép quay]{.idx} quanh gốc tọa độ một góc $\theta$ là $x \mapsto R_\theta x$, với
@@ -34,6 +37,9 @@ Cho $f$ là một phép đẳng cự của mặt phẳng.
 (3) Cho $\ell$ là đường thẳng đi qua $A$ và $B$, với $A \ne B$. Khi đó $f(A) \ne f(B)$, vì $|f(A) f(B)| = |AB| > 0$. Theo (2), mỗi điểm của $\ell$ đi tới đường thẳng qua $f(A)$ và $f(B)$.
 :::
 
+::: lean lem:ipl-lines-to-lines
+:::
+
 Công cụ thứ hai là đường trung trực.
 
 ::: lemma lem:ipl-bisector (Đường trung trực)
@@ -42,6 +48,9 @@ Cho $P \ne Q$. Các điểm $X$ với $|XP| = |XQ|$ tạo thành một đường
 
 ::: proof
 Phương trình $\lVert X - P \rVert^2 = \lVert X - Q \rVert^2$ khai triển thành $2 X \cdot (Q - P) = \lVert Q \rVert^2 - \lVert P \rVert^2$. Vì $Q - P \ne 0$, đây là phương trình của một đường thẳng có vectơ pháp tuyến $Q - P$. Trung điểm $(P + Q)/2$ thỏa mãn nó.
+:::
+
+::: lean lem:ipl-bisector
 :::
 
 Đường thẳng này là [đường trung trực]{.idx} của $PQ$. Bây giờ ta chứng tỏ rằng ảnh của ba điểm xác định một phép đẳng cự.
@@ -55,6 +64,9 @@ Cho $A$, $B$, $C$ là ba điểm không nằm trên một đường thẳng.
 
 ::: proof
 Ta chứng minh (2); phần (1) là trường hợp $g = \mathrm{id}$. Cho $X$ là một điểm, và giả sử $f(X) \ne g(X)$. Các khoảng cách từ $f(X)$ đến $f(A)$, $f(B)$, $f(C)$ là $|XA|$, $|XB|$, $|XC|$, và các khoảng cách từ $g(X)$ đến $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$ cũng vậy. Vậy mỗi điểm $f(A)$, $f(B)$, $f(C)$ cách đều $f(X)$ và $g(X)$. Theo @lem:ipl-bisector, chúng đều nằm trên đường trung trực của $f(X)$ và $g(X)$. Điều này mâu thuẫn với @lem:ipl-lines-to-lines (2), vì $A$, $B$, $C$ không nằm trên một đường thẳng.
+:::
+
+::: lean thm:ipl-three-point
 :::
 
 @fig:ipl-three-point cho thấy lập luận này. Ảnh của một điểm thứ tư $X$ nằm trên ba đường tròn, có tâm $f(A)$, $f(B)$, $f(C)$. Hai đường tròn gặp nhau tại nhiều nhất hai điểm, đối xứng với nhau qua đường thẳng nối hai tâm, và đường tròn thứ ba chọn ra một trong hai điểm đó.

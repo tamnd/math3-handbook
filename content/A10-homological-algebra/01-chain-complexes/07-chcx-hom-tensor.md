@@ -14,7 +14,7 @@ $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i,
 The sign makes $d^2 = 0$: in $d(d(f))$ the two terms $d_B f d_A$ have opposite signs (@exr:chcx-signs). It follows the *rule of signs*: when a symbol of degree $p$ moves past a symbol of degree $q$, the sign $(-1)^{pq}$ appears. The differential has degree $1$. In terms of elements, @eq:chcx-hom-complex says
 $$ d(f(a)) = (df)(a) + (-1)^n f(da) . $$ {#eq:chcx-leibniz-hom}
 
-::: theorem thm:chcx-hom-cohomology (Cohomology of the Hom complex)
+::: theorem thm:chcx-hom-cohomology (Cohomology of the Hom complex) {lean="none: Mathlib has the Hom complex, but not the identification of its cohomology with morphisms in the homotopy category in this form"}
 For all complexes $A$ and $B$ in an additive category and every $n$,
 $$ Z^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B[n]), \qquad H^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B[n]) . $$
 :::
@@ -35,14 +35,14 @@ For an object $M$ in degree $0$, the complex $\operatorname{Hom}^\bullet(M, B)$ 
 
 ## The tensor product
 
-::: definition def:chcx-tensor-complex (Tensor product of complexes)
+::: definition def:chcx-tensor-complex (Tensor product of complexes) {lean="none: Mathlib has no the tensor product of complexes"}
 Let $R$ be a ring, $A$ a complex of right $R$-modules and $B$ a complex of left $R$-modules. The **tensor product of complexes** $A \otimes_R B$ is the complex of abelian groups with
 $$ (A \otimes_R B)^n = \bigoplus_{i + j = n} A^i \otimes_R B^j, \qquad d(a \otimes b) = da \otimes b + (-1)^i a \otimes db \ \text{ for } a \in A^i . $$ {#eq:chcx-tensor}
 :::
 
 The differential passes $a$ to reach $b$, so the sign is $(-1)^i$. If $A$ is a complex of $(S, R)$-bimodules, then $A \otimes_R B$ is a complex of left $S$-modules. The same holds on the right for $B$. For commutative $R$ the two orders agree up to a sign: $a \otimes b \mapsto (-1)^{ij} b \otimes a$ is an isomorphism $A \otimes_R B \cong B \otimes_R A$ (@exr:chcx-swap).
 
-::: theorem thm:chcx-adjunction (Tensor-Hom adjunction for complexes)
+::: theorem thm:chcx-adjunction (Tensor-Hom adjunction for complexes) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 Let $R$ and $S$ be rings.
 
 1. Let $A$ be a complex of right $R$-modules, $B$ a complex of $(R, S)$-bimodules and $C$ a complex of right $S$-modules. Then
@@ -64,7 +64,7 @@ Part 1 has no sign, since the order of $f$, $a$ and $b$ is the same on both side
 
 ## Shifts in both constructions
 
-::: proposition prop:chcx-shift-signs (Shifts of the Hom complex and the tensor product)
+::: proposition prop:chcx-shift-signs (Shifts of the Hom complex and the tensor product) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 There are natural isomorphisms of complexes
 
 1. $\operatorname{Hom}^\bullet(A, B[1]) = \operatorname{Hom}^\bullet(A, B)[1]$, without a sign;

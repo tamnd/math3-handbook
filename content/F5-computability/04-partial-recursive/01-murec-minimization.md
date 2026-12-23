@@ -10,6 +10,9 @@ $$ x \mapsto \mu y \, [\, f(x, y) = 0 \,], $$ {#eq:murec-mu}
 whose value at $x = (x_1, \dots, x_k)$ is the number $y$ such that $f(x, y) = 0$ and $f(x, z)$ is defined and nonzero for every $z < y$. If there is no such $y$, the value is undefined. For a relation $P \subseteq \mathbb{N}^{k + 1}$ we write $\mu y \, [\, P(x, y) \,]$ for $\mu y \, [\, \overline{\operatorname{sg}}(\chi_P(x, y)) = 0 \,]$, the least $y$ with $P(x, y)$.
 :::
 
+::: lean def:murec-minimization
+:::
+
 The operator $\mu$ is also called the μ operator, or unbounded search. The value is found by the obvious algorithm: compute $f(x, 0)$, $f(x, 1)$, $f(x, 2)$, and so on in turn, and stop at the first value $0$. The definition says exactly what this algorithm returns. Its value is undefined in two cases, drawn in @fig:murec-search:
 
 1. every $f(x, y)$ is defined and none is $0$, so the search never stops;

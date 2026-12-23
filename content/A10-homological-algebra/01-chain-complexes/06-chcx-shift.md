@@ -24,7 +24,7 @@ Without the sign we would get a complex $C'$ that is isomorphic to $C[1]$, by $(
 
 We cut a complex at the degree $n$, and we want to keep its cohomology on one side. So the term at the cut must change.
 
-::: definition def:chcx-truncation (Truncation)
+::: definition def:chcx-truncation (Truncation) {lean="none: Mathlib has no the truncations of a complex"}
 Let $C$ be a complex in an abelian category and $n \in \mathbb{Z}$. The **truncation of a complex** $C$ at $n$ has two forms:
 $$ \tau^{\le n} C\colon \ \cdots \to C^{n-2} \to C^{n-1} \to Z^n(C) \to 0 \to \cdots $$
 $$ \tau^{\ge n} C\colon \ \cdots \to 0 \to C^n/B^n(C) \to C^{n+1} \to C^{n+2} \to \cdots $$
@@ -36,7 +36,7 @@ There are canonical morphisms $\tau^{\le n}C \to C \to \tau^{\ge n}C$. The first
 A complex and its truncations at $n = 1$. The colored dots mark the degrees in which the cohomology may be nonzero. In $\tau^{\le 1}C$ the last term is $Z^1$, and in $\tau^{\ge 1}C$ the first term is $C^1/B^1$. Both keep $H^1$.
 :::
 
-::: proposition prop:chcx-truncation (Truncations and the quotient)
+::: proposition prop:chcx-truncation (Truncations and the quotient) {lean="none: the statement uses the truncations of a complex, which Mathlib does not have"}
 Let $C$ be a complex in an abelian category.
 
 1. The sequence $0 \to \tau^{\le n}C \to C \to C/\tau^{\le n}C \to 0$ is exact, and the canonical morphism $C/\tau^{\le n}C \to \tau^{\ge n+1}C$ is a quasi-isomorphism.

@@ -1,7 +1,7 @@
 ---
 title: "Một bộ lọc biết học"
 source: content/C6-signal-processing/04-filters/08-fltr-lms.md
-source_hash: "682b47a4"
+source_hash: "f4c92f43"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bộ lọc Wiener cần các hiệp phương sai. Trong một điện thoại c�
 ::: definition def:fltr-lms (Thuật toán bình phương trung bình nhỏ nhất)
 Cho $\mu > 0$ là bước, và cho $h_0 \in \mathbb{R}^L$. **Thuật toán bình phương trung bình nhỏ nhất**, hay thuật toán LMS, tính với $n = 0, 1, 2, \dots$
 $$ e[n] = d[n] - h_n^{\mathsf T} x_n , \qquad h_{n+1} = h_n + \mu\, e[n]\, x_n . $$ {#eq:fltr-lms}
+:::
+
+::: lean def:fltr-lms
 :::
 
 ::: algorithm alg:fltr-lms (Bộ lọc biết học)

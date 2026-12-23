@@ -12,6 +12,9 @@ Let $C$ be a cyclic code and $c \in C$. By @eq:cycc-shift, $xc \in C$, and so $x
 Conversely, an ideal is closed under sums and under multiplication by the constants in $\mathbb{F}_q$, so it is a subspace. It is closed under multiplication by $x$, which is the shift.
 :::
 
+::: lean thm:cycc-ideals
+:::
+
 ## One polynomial for each code
 
 The ring $\mathbb{F}_q[x]$ is a [[principal-ideal-domain|principal ideal domain]] (@thm:ufd-euclidean-pid). Its quotient $R_n$ is in general not a domain.
@@ -48,6 +51,9 @@ Let $C$ be a cyclic code of length $n$ with the generator polynomial $g = g_0 + 
 1. Let $J$ be as in the last proof. The word $c$ lies in $C$ exactly when $c(x) \in J = (g)$.
 2. By part 1, $c(x) = m(x) g(x)$ in $\mathbb{F}_q[x]$, and $m$ is unique. For $c \ne 0$ we have $\deg m = \deg c - r < n - r$. Conversely, each such $m$ gives a polynomial of degree less than $n$. There are $n - r$ free coefficients in $m$.
 3. If $C \ne \{0\}$, then $r < n$ and $g$ is a codeword. By part 1 a nonzero codeword has degree at least $r$. If it has degree $r$ and is monic, it is $g$.
+:::
+
+::: lean thm:cycc-generator
 :::
 
 The full space has $g = 1$. The zero code has $g = x^n - 1$, which is 0 in $R_n$, and part 3 leaves it out.

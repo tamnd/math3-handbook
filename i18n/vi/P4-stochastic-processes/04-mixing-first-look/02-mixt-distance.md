@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách đến trạng thái dừng
 source: content/P4-stochastic-processes/04-mixing-first-look/02-mixt-distance.md
-source_hash: "7ca04a9b"
+source_hash: "2b20b677"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ d_{TV}(\mu P^t, \nu P^t) \le d_{TV}(\mu, \nu) \, \bar d(t) . $$ {#eq:mixt-con
 3. Lấy $\mu = P^s(x, \cdot)$ và $\nu = \pi$ trong @eq:mixt-contraction. Vì $\pi P^t = \pi$, ta được $d(s + t) \le d(s) \, \bar d(t)$. Trường hợp một bước, với $\bar d(1) \le 1$, là khẳng định thứ nhất.
 :::
 
+::: lean prop:mixt-submultiplicative
+:::
+
 Phần 2 là lý do khiến một con số mô tả được tốc độ của một xích. Nếu $\bar d(s) \le e^{-1}$ với một $s$ nào đó thì $\bar d(ks) \le e^{-k}$ với mỗi $k$. Vậy sau thời điểm $s$, cứ sau mỗi đoạn $s$ bước, khoảng cách giảm ít nhất theo thừa số $e$.
 
 ## Thời gian trộn
@@ -43,6 +46,9 @@ Phần 2 là lý do khiến một con số mô tả được tốc độ của m
 ::: definition def:mixt-mixing-time (Thời gian trộn)
 Cho $0 < \varepsilon < 1$. **Thời gian trộn** của xích ở mức $\varepsilon$ là
 $$ t_{\mathrm{mix}}(\varepsilon) = \min \{ t \ge 0 : d(t) \le \varepsilon \} . $$
+:::
+
+::: lean def:mixt-mixing-time
 :::
 
 Với một xích không tuần hoàn, định lý hội tụ cho $d(t) \to 0$, nên $t_{\mathrm{mix}}(\varepsilon)$ hữu hạn. Vì $d$ không tăng nên $d(t) \le \varepsilon$ với mọi $t \ge t_{\mathrm{mix}}(\varepsilon)$. Mức thường dùng là $\varepsilon = \frac14$. Cách chọn mức không quan trọng lắm, vì mọi mức dưới $\frac12$ kiểm soát tất cả các mức khác:
@@ -111,12 +117,18 @@ func MixingTime(d []float64, eps float64) int {
 ```
 :::
 
+::: lean alg:mixt-tv
+:::
+
 ## Các xích lười
 
 Bước đi trên chu trình luôn di chuyển không bao giờ đến gần phân phối đều nếu số trạng thái $n$ là chẵn. Ở các thời điểm chẵn, nó nằm trên các trạng thái chẵn, nên $d(t) \ge \frac12$ với mỗi $t$. Đây là tính tuần hoàn của Chương 2, và nó có một cách chữa đơn giản.
 
 ::: definition def:mixt-lazy (Xích lười)
 Một xích là một **xích lười** nếu $P(x, x) \ge \frac12$ với mỗi trạng thái $x$. Phiên bản lười của một ma trận chuyển $P$ là $\frac12 (P + I)$.
+:::
+
+::: lean def:mixt-lazy
 :::
 
 Phiên bản lười tung một đồng xu cân đối trước mỗi bước và đứng yên nếu đồng xu ra mặt ngửa. P1 và @exr:cmc-lazy đã chứng tỏ rằng nó tối giản và không tuần hoàn nếu $P$ tối giản, và nó có cùng phân phối dừng. Ngược lại, mỗi xích lười là phiên bản lười của xích có ma trận $2P - I$, ma trận này có các phần tử không âm. Cái giá phải trả là một thừa số 2 về thời gian, vì phiên bản lười chỉ di chuyển khoảng $t/2$ lần trong $t$ bước. Bù lại, nó không có tính tuần hoàn, và Mục 4.6 cho thấy một lợi ích thứ hai: các trị riêng của nó không âm.

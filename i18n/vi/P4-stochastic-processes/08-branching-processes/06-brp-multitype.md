@@ -1,7 +1,7 @@
 ---
 title: Nhiều loại
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "8ee34325"
+source_hash: "d2ed4d1a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Thường thì không phải mọi cá thể đều giống nhau. Một đứa t
 
 ::: definition def:brp-multitype (Quá trình phân nhánh nhiều loại)
 Một **quá trình phân nhánh nhiều loại** với các loại $1, \ldots, d$ có, với mỗi loại $i$, một phân phối của một vectơ ngẫu nhiên $\xi^{(i)} = (\xi^{(i)}_1, \ldots, \xi^{(i)}_d)$ gồm các số nguyên không âm. Một cá thể loại $i$ có $\xi^{(i)}_j$ con loại $j$, độc lập với mọi cá thể khác. Vectơ hàng $Z_n \in \{0, 1, \ldots\}^d$ đếm số thành viên của mỗi loại trong thế hệ $n$. Ma trận trung bình $M$ có các phần tử $M_{ij} = \mathbb{E}[\xi^{(i)}_j]$, mà ta giả sử là hữu hạn.
+:::
+
+::: lean def:brp-multitype
 :::
 
 Khi biết $Z_n = z$, trung bình của $Z_{n+1}$ là $zM$, nên $\mathbb{E}[Z_n] = Z_0 M^n$ với một điểm xuất phát cố định. Gọi $q_i$ là xác suất tuyệt chủng xuất phát từ một cá thể loại $i$, và

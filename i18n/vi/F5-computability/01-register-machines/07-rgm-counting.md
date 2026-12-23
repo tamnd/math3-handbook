@@ -1,7 +1,7 @@
 ---
 title: Nhiều hàm hơn chương trình
 source: content/F5-computability/01-register-machines/07-rgm-counting.md
-source_hash: "99bc8be3"
+source_hash: "4a132614"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ là toàn phần và không tính được. Vậy tập $D = \{ e : \varphi_e(e)
 ::: proof
 1. Mọi hàm tính được một đối số đều là $\varphi_e$ với một $e$ nào đó, nên $e \mapsto \varphi_e$ ánh xạ $\mathbb{N}$ lên các hàm tính được, và do đó các hàm này đếm được. Các hàm $\mathbb{N} \to \{ 0, 1 \}$ là các hàm chỉ thị của các tập con của $\mathbb{N}$, và theo @thm:cantor-diagonal có không đếm được hàm như vậy. Một tập đếm được không thể chứa một tập không đếm được, nên có những hàm trong số này không tính được.
 2. Hàm $d$ là toàn phần, vì mỗi trường hợp cho một giá trị. Cho $e$ là một số bất kỳ. Nếu $\varphi_e(e)$ xác định và bằng $0$ thì $d(e) = 1 \neq \varphi_e(e)$. Ngược lại $d(e) = 0$, trong khi $\varphi_e(e)$ không xác định hoặc khác $0$. Trong cả hai trường hợp, $d$ và $\varphi_e$ khác nhau tại $e$, nên $d \neq \varphi_e$. Vì $e$ là một số bất kỳ, $d$ không tính được.
+:::
+
+::: lean thm:rgm-uncomputable-exists
 :::
 
 Chứng minh của phần 2 là lập luận đường chéo của Cantor trong F1, chạy trên danh sách $\varphi_0, \varphi_1, \varphi_2, \dots$ các hàm tính được. @fig:rgm-counting cho thấy các hàng đầu tiên của nó. Giá trị $d(e)$ được đọc từ ô đường chéo của hàng $e$ rồi được thay đổi, để $d$ khác hàng $e$ ở cột $e$.

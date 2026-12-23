@@ -45,6 +45,9 @@ $$ v(F_\eta) = v(\Phi_\eta(W)) = \int_W \pi^{r_2}nR_K\rho^{n-1} = \pi^{r_2}R_K .
 There are $2^{r_1}$ choices of the signs.
 :::
 
+::: lean lem:dzet-cone
+:::
+
 The set $F_1$ comes close to $0$, where the logarithm is not a Lipschitz map. The coordinate $\rho$ avoids it, since $\Phi_\eta$ is smooth also at $\rho = 0$.
 
 ::: example ex:dzet-cones (Three cones)
@@ -61,6 +64,9 @@ The cone $F$ for $\mathbb{Q}(\sqrt2)$ and the lattice $j_K(\mathbb{Z}[\sqrt2])$.
 
 ::: definition def:dzet-counting-function (Ideal counting function)
 For a number field $K$ and a real number $X > 0$ let $I_K(X)$ be the number of nonzero ideals $\mathfrak{a}$ of $\mathcal{O}_K$ with $\operatorname{N}\mathfrak{a} \leq X$. The function $I_K$ is the **ideal counting function** of $K$. For an ideal class $C$ let $I_C(X)$ be the number of those that lie in $C$.
+:::
+
+::: lean def:dzet-counting-function
 :::
 
 These numbers are finite by @prop:idfn-finite. We put
@@ -80,6 +86,9 @@ $$ w_K\,I_C(X) = \#\{ \alpha \in \mathfrak{b} : j_K(\alpha) \in F \text{ and } \
 Let $t = (X\operatorname{N}\mathfrak{b})^{1/n}$. Then $t \geq 1$. Since $\mathcal{N}(tx) = t^n\mathcal{N}(x)$ and $tF = F$, the set on the right is $j_K(\mathfrak{b}) \cap tF_1$. Now @thm:dzet-lattice-count applies to $F_1$ and to the lattice $j_K(\mathfrak{b})$, whose covolume is $2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}$ (@thm:geon-covolume). The main term is
 $$ \frac{2^{r_1}\pi^{r_2}R_K}{2^{-r_2}\sqrt{\lvert d_K\rvert}\operatorname{N}\mathfrak{b}} \cdot X\operatorname{N}\mathfrak{b} = w_K\kappa_KX . $$
 The error is at most a constant times $t^{n-1} = (X\operatorname{N}\mathfrak{b})^{1-1/n}$. We divide by $w_K$. There are finitely many classes (@thm:fcls-finite), so one constant $A$ is enough for all of them. The last statement is the sum over the $h_K$ classes.
+:::
+
+::: lean thm:dzet-ideal-count
 :::
 
 The main term does not depend on the class. So in the limit each of the $h_K$ classes contains the same share of the ideals.

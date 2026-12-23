@@ -1,7 +1,7 @@
 ---
 title: "Phức Chevalley-Eilenberg"
 source: content/A10-homological-algebra/07-lie-hochschild/03-lieh-complex.md
-source_hash: "cf7a7c90"
+source_hash: "98467883"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $\mathfrak{g}$ là một đại số Lie có số chiều hữu hạn $n$, v
 $$ M^{\mathfrak{g}} = \{m \in M : xm = 0 \text{ với mọi } x \in \mathfrak{g}\} = \operatorname{Hom}_{U(\mathfrak{g})}(k, M) . $$ {#eq:lieh-invariants}
 Hàm tử $M \mapsto M^{\mathfrak{g}}$ là khớp trái.
 
-::: definition def:lieh-cohomology (Đối đồng điều của đại số Lie)
+::: definition def:lieh-cohomology (Đối đồng điều của đại số Lie) {lean="none: Mathlib có các đối xích Chevalley Eilenberg ở các bậc thấp, nhưng không có đối đồng điều đại số Lie ở mọi bậc như Ext"}
 **Đối đồng điều của đại số Lie** $\mathfrak{g}$ với giá trị trong $M$ là $H^q(\mathfrak{g}, M) = \operatorname{Ext}^q_{U(\mathfrak{g})}(k, M)$ với $q \geq 0$, tức các hàm tử dẫn xuất phải của hàm tử lấy phần tử bất biến.
 :::
 
@@ -24,7 +24,7 @@ Dấu mũ có nghĩa là nhân tử được bỏ đi. Nếu hai nhân tử kề
 Phức của một đại số Lie với cơ sở $x, y, z$. Mỗi mũi tên lấy một nhân tử ra khỏi tích ngoài và đặt nó vào $U$. Mũi tên nét đứt là phần hiệu chỉnh bởi móc $[x, y] = z$. Các móc khác là $0$.
 :::
 
-::: lemma lem:lieh-homotopy (Hai toán tử)
+::: lemma lem:lieh-homotopy (Hai toán tử) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 Với $y \in \mathfrak{g}$, cho $e_y(u \otimes \omega) = u \otimes y \wedge \omega$ và $L_y(u \otimes \omega) = uy \otimes \omega - u \otimes \operatorname{ad}_y\omega$, trong đó $\operatorname{ad}_y(x_1 \wedge \dots \wedge x_q) = \sum_j x_1 \wedge \dots \wedge [y, x_j] \wedge \dots \wedge x_q$. Khi đó
 $$ de_y + e_yd = L_y, \qquad dL_y = L_yd, \qquad d^2 = 0 . $$ {#eq:lieh-cartan}
 :::
@@ -41,7 +41,7 @@ $$ d^2e_y = d(L_y - e_yd) = L_yd - (L_y - e_yd)d = e_yd^2 , $$
 và $d^2 = 0$ suy ra bằng cùng phép quy nạp, vì $d^2 = 0$ trên $V_0$.
 :::
 
-::: theorem thm:lieh-resolution (Giải thức Chevalley-Eilenberg)
+::: theorem thm:lieh-resolution (Giải thức Chevalley-Eilenberg) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 Phức $0 \to V_n \xrightarrow{d} \cdots \xrightarrow{d} V_1 \xrightarrow{d} V_0 \xrightarrow{\varepsilon} k \to 0$ là khớp. Vậy $V$ là một giải thức của $k$ gồm các $U(\mathfrak{g})$-môđun tự do có hạng hữu hạn.
 :::
 
@@ -56,7 +56,7 @@ $$ \begin{aligned} (df)(x_1, \dots, x_{q+1}) = {} & \sum_{i} (-1)^{i+1} x_i f(\d
 Đây là **phức Chevalley-Eilenberg** $C^\bullet(\mathfrak{g}, M)$, và đối đồng điều của nó là $H^\bullet(\mathfrak{g}, M)$. Như với các nhóm, ta dùng các đối xích không có dấu. Ánh xạ $f \mapsto \varepsilon_qf$ của @eq:exto-epsilon so sánh chúng với các đối xích của Chương 5. Ở các bậc thấp, với $m \in M$ và các ánh xạ $f$ của một và hai biến:
 $$ \begin{aligned} (dm)(x) &= xm, \\ (df)(x, y) &= x f(y) - y f(x) - f([x, y]), \\ (df)(x, y, z) &= x f(y, z) - y f(x, z) + z f(x, y) \\ &\quad - f([x, y], z) + f([x, z], y) - f([y, z], x) . \end{aligned} $$ {#eq:lieh-low}
 
-::: corollary cor:lieh-vanishing (Triệt tiêu phía trên số chiều)
+::: corollary cor:lieh-vanishing (Triệt tiêu phía trên số chiều) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 $H^q(\mathfrak{g}, M) = 0$ với $q > \dim \mathfrak{g}$. Nếu $\dim M$ hữu hạn, thì $\dim C^q(\mathfrak{g}, M) = \binom{n}{q}\dim M$.
 :::
 

@@ -13,7 +13,7 @@ and let $H(\theta)$ be the Hermitian $p \times p$ matrix with $v(0), \ldots, v(p
 2. Each $E_k$ is continuous, and $\sigma(H) = \sigma_{ess}(H) = \bigcup_{k=1}^p B_k$ with the closed intervals $B_k = E_k([0, 2\pi])$.
 :::
 
-The map $U$ is the **Floquet-Bloch decomposition**, and the intervals $B_k$ are the **spectral bands** of $H$. Two bands can overlap or touch, so the spectrum is a union of at most $p$ intervals; the open intervals between them are the gaps.
+The map $U$ is the **Floquet-Bloch decomposition**, and the intervals $B_k$ are the **spectral bands** of $H$. Two bands can touch but not overlap, so the spectrum is a union of at most $p$ intervals; the open intervals between them are the gaps.
 
 ::: proof
 *Part 1.* $\ell^2(\mathbb{Z})$ is the orthogonal sum of the spaces of sequences supported on the classes $j + p\mathbb{Z}$. On each class, $m \mapsto u(j + mp)$ goes to its Fourier series $\sum_m u(j + mp) e^{-im\theta}$, which is unitary from $\ell^2(\mathbb{Z})$ onto $L^2([0, 2\pi], \frac{d\theta}{2\pi})$ by @thm:ltwo-riesz-fischer. So $U$ is unitary. For $u$ of finite support and $0 \le j < p - 1$, the term $u(j + 1 + mp)$ of $(Hu)(j + mp)$ gives $(U u)_{j+1}$. For $j = p - 1$ it is $u(0 + (m + 1)p)$, and $\sum_m u((m + 1)p) e^{-im\theta} = e^{i\theta} (U u)_0$. In the same way $u(j - 1 + mp)$ gives $(U u)_{j-1}$ for $j > 0$ and $e^{-i\theta} (U u)_{p-1}$ for $j = 0$. So $U H u = H(\theta) U u$ on a dense set, and so everywhere, as both sides are bounded.

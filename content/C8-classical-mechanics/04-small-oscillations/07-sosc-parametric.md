@@ -32,10 +32,16 @@ The system for $(q, q')$ has a matrix with the trace $0$, so $\det M = 1$ by Abe
 3. For $\varepsilon = 0$ the solutions $\cos\nu t$ and $\sin(\nu t)/\nu$ give $\operatorname{tr}M = 2\cos\nu\tau$. This lies strictly between $-2$ and $2$, since $\nu\tau$ is not a multiple of $\pi$. The trace depends continuously on $\varepsilon$ (@thm:dep-continuous).
 :::
 
+::: lean prop:sosc-trace
+:::
+
 This is the test @thm:lvar-hill of N4. The case $\lvert\operatorname{tr}M\rvert = 2$ is not decided. For $c = 0$ the trace is $2$ and $q = t$ is unbounded. For $c = 1$ and $\tau = 2\pi$ the trace is also $2$ and every solution is bounded.
 
 ::: definition def:sosc-parametric-resonance (Parametric resonance)
 An oscillator $q'' = -\nu^2(1 + \varepsilon p(t))q$ with $\nu > 0$ and a periodic function $p$ is in **parametric resonance** if it has an unbounded solution.
+:::
+
+::: lean def:sosc-parametric-resonance
 :::
 
 By part 3, a weak change of the coefficient can do this only if $\nu$ is close to $j\pi/\tau$ for some $j = 1, 2, \dots$. With the rate $\Omega = 2\pi/\tau$ this is $\Omega \approx 2\nu/j$. For $p = \cos\Omega t$ and small $\varepsilon$ the strongest case is $j = 1$: change the coefficient at twice the frequency of the swing. A force resonates at $\Omega = \nu$, and the motion grows like $t$. Here the motion needs a start different from $0$, and then grows by the factor $\lvert\rho\rvert$ in each period.
@@ -96,6 +102,9 @@ For $f = F$ constant the trace is $2\cosh(2\pi\sqrt{F})$, so $I_n$ is then $J_nF
 The first term is $I_1 = 2\pi\int_0^{2\pi}f\,ds = 4\pi^2\beta$. In $I_2$ the factor $h(s_2 - s_1)$ with $h(x) = x(2\pi - x)$ is an even function of $s_2 - s_1$ when we continue $h$ with the period $2\pi$. So $I_2$ is half the integral over the whole square. The part with $\beta^2$ is $O(\alpha^4)$, and the part with $\alpha\beta$ is $0$, since the integral of $\cos$ over a period is $0$. The part with $\alpha^2$ is
 $$ \frac{\alpha^2}{2}\int_0^{2\pi}h(x)\int_0^{2\pi}\cos s\cos(s + x)\,ds\,dx = \frac{\pi\alpha^2}{2}\int_0^{2\pi}x(2\pi - x)\cos x\,dx = -2\pi^2\alpha^2 . $$
 The sum is @eq:sosc-kapitza-trace. For $\kappa < \frac12$ and small $\alpha$ the trace is a little below $2$, and for $\kappa > \frac12$ a little above. Now use @prop:sosc-trace.
+:::
+
+::: lean prop:sosc-kapitza
 :::
 
 ::: example ex:sosc-kapitza (A pivot that moves by a tenth of the length)

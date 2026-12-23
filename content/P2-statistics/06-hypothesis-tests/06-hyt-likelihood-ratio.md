@@ -33,6 +33,9 @@ $$ \Lambda_n^{-2/n} = 1 + \frac{n (\bar x - \mu_0)^2}{(n - 1) s^2} = 1 + \frac{T
 Since $\Lambda_n$ decreases in $|T|$, rejecting for small $\Lambda_n$ is rejecting for large $|T|$.
 :::
 
+::: lean prop:hyt-t-test-lrt
+:::
+
 So the t test, which Student found from the law of his statistic, also comes out of a general rule. The two-sample t test and the F test of @sec:hyt-t-tests are likelihood ratio tests in the same way (@exr:hyt-t-lrt).
 
 ## Wilks's theorem

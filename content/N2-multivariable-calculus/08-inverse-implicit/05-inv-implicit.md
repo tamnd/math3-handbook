@@ -20,6 +20,9 @@ $$ D\boldsymbol{\varphi}(\mathbf{u}) = -B\big(\mathbf{u}, \boldsymbol{\varphi}(\
 If $\mathbf{F}$ is of class $C^k$, then $\boldsymbol{\varphi}$ is of class $C^k$.
 :::
 
+::: lean thm:implicit-function
+:::
+
 The idea of the proof is to add $n - m$ equations to the system, so that it has as many equations as unknowns, and then to use the inverse function theorem. The added equations say that $\mathbf{u}$ stays as it is.
 
 ::: proof

@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên tố chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "4d10c250"
+source_hash: "55815636"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Hai iđêan thuộc cùng một lớp nếu iđêan này là một bội của i
 Ta gọi một số nguyên tố lẻ $p$ là một **số nguyên tố chính quy** nếu nhóm lớp iđêan của $\mathbb{Q}(\zeta_p)$ không có phần tử nào cấp $p$. Nếu không, nó là một số nguyên tố không chính quy.
 :::
 
+::: lean def:cyfd-regular
+:::
+
 ::: lemma lem:cyfd-regular
 Cho $p$ chính quy, và cho $\mathfrak{a}$ là một iđêan khác không của $\mathbb{Z}[\zeta]$ sao cho $\mathfrak{a}^p$ là iđêan chính. Khi đó $\mathfrak{a}$ là iđêan chính.
 :::
 
 ::: proof
 Ta có $[\mathfrak{a}]^p = 1$, nên cấp của $[\mathfrak{a}]$ chia hết số nguyên tố $p$. Cấp $p$ không xuất hiện, nên $[\mathfrak{a}] = 1$.
+:::
+
+::: lean lem:cyfd-regular
 :::
 
 ::: remark rem:cyfd-class-number
@@ -38,6 +44,9 @@ Vậy $\mathbb{Z}[\zeta_p]$ là một miền Euclid, mọi iđêan của nó là
 
 ::: proof
 Chuẩn có tính nhân. Vậy chỉ cần tìm cho mỗi $x \in \mathbb{Q}(\zeta_p)$ một phần tử $\kappa$ của $\mathbb{Z}[\zeta_p]$ với $\lvert\operatorname{N}(x - \kappa)\rvert < 1$, rồi dùng nó cho $x = \alpha/\beta$. Với $p = 3$, chuẩn của $x$ là $\lvert x \rvert^2$. Các số của $\mathbb{Z}[\zeta_3]$ là các đỉnh của những tam giác đều cạnh $1$ phủ mặt phẳng (@fig:cyfd-hexagonal). Điểm của một tam giác xa các đỉnh nhất là tâm, ở khoảng cách $\frac{1}{\sqrt3}$. Vậy có $\kappa$ với $\operatorname{N}(x - \kappa) \leq \frac13$. Với $p = 5$, vành này không phải một dàn trong mặt phẳng, và ta làm việc với tổng các bình phương $\lvert\sigma(x)\rvert^2$ trên mọi liên hợp. @exr:cyfd-euclidean-five yêu cầu chứng minh này. Một miền Euclid là một miền iđêan chính (A4, @thm:ufd-euclidean-pid), nên chỉ có một lớp iđêan.
+:::
+
+::: lean prop:cyfd-euclidean
 :::
 
 ::: figure fig:cyfd-hexagonal {fig=t2-cyfd-hexagonal width=0.8}

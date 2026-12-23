@@ -1,0 +1,9 @@
+title: Bất đẳng thức log-Sobolev và phương pháp entropy của Herbst
+budget: 29
+concepts: [efron-stein-inequality, gaussian-poincare-inequality, entropy-functional, pinsker-inequality, log-sobolev-inequality, herbst-argument, entropy-method, self-bounding-function, transportation-cost-inequality]
+figures: [p8-lsi-maximum, p8-lsi-opening, p8-lsi-entropy, p8-lsi-dual, p8-lsi-two-points, p8-lsi-clt, p8-lsi-herbst, p8-lsi-self-bounding, p8-lsi-coupling]
+sources: [boucheron2013, ledoux2001, bakrygentilledoux2014, efronstein1981, steele1986, gross1975, bonami1970, daviessimon1984, ledoux1997, marton1986, marton1996, bobkovgotze1999, ottovillani2000, talagrand1996c, bousquet2002, talagrand1994, chatterjee2014, mathlib2026]
+source: content/P8-high-dimensional-probability/05-entropy-method/chapter.yaml
+source_hash: "23bd707c"
+translator: agent
+reviewed_by: ""

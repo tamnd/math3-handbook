@@ -18,6 +18,9 @@ $$ \frac{\varphi(x)}{x} = \int_x^\infty \varphi(u) \Big(1 + \frac{1}{u^2}\Big) \
 which is the lower bound. For $x \ge 1$ use $1 + x^2 \le 2x^2$ and $2 / \sqrt{2\pi} < 1$.
 :::
 
+::: lean lem:bpth-tails
+:::
+
 The answer to the first question of @sec:bpth-opening is **Lévy's modulus of continuity theorem**.
 
 ::: theorem thm:bpth-levy-modulus (Lévy's modulus of continuity) {lean="none: Lévy's modulus needs a long dyadic argument on top of the Gaussian tail bounds, which is not in Lean yet"}

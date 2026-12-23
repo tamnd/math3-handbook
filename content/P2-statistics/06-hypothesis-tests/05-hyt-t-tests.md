@@ -16,6 +16,9 @@ The test that rejects $H_0 : \mu = \mu_0$ when $|T| > t_{n-1, \alpha/2}$ has the
 Under $\mu = \mu_0$, $T$ has the law $t(n-1)$ for every $\sigma$ (@cor:sdist-t-normal-sample), so $P(|T| > t_{n-1, \alpha/2}) = \alpha$. For the one-sided test and $\mu < \mu_0$, write $T = T_0 + \frac{\sqrt n (\mu - \mu_0)}{S_n}$, where $T_0 = \frac{\sqrt n (\bar X_n - \mu)}{S_n}$ has the law $t(n-1)$. The second term is negative, so $P_\mu(T > t_{n-1,\alpha}) \le P(T_0 > t_{n-1,\alpha}) = \alpha$, with equality at $\mu = \mu_0$.
 :::
 
+::: lean prop:hyt-t-test
+:::
+
 This is the **t test**. Its p-value for the two-sided test is $2 P(t(n-1) \ge |t|)$, for the observed value $t$. The function `OneSampleT` of `examples/P2/hypothesis` returns $t$, the degrees of freedom and this p-value.
 
 ::: example ex:hyt-sleep-t (The sleep data)
@@ -38,6 +41,9 @@ has the law $t(m+n-2)$. The test that rejects when $|T| > t_{m+n-2, \alpha/2}$ h
 
 ::: proof
 The proof of @thm:cint-two-sample-t shows that $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sqrt{1/m + 1/n}}$ has the law $t(m+n-2)$ for all $\mu_1$, $\mu_2$ and $\sigma$. Under $H_0$ the term $\mu_1 - \mu_2$ is 0.
+:::
+
+::: lean prop:hyt-two-sample
 :::
 
 This is the **two-sample t test**. For Ana's batteries (@ex:cint-batteries), the means are 19.825 and 17.580 hours, and $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$. So

@@ -1,7 +1,7 @@
 ---
 title: Diện tích
 source: content/G2-classical-geometry/07-spherical-geometry/04-sph-area.md
-source_hash: "5db815d2"
+source_hash: "d7071fd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Hai đường tròn lớn đi qua một điểm $x$ cũng gặp nhau tại $-x$,
 
 ::: definition def:sph-lune (Múi cầu)
 Một **múi cầu** là miền nằm giữa hai nửa đường tròn lớn đi từ một điểm $x$ đến điểm xuyên tâm đối $-x$ của nó. Góc của nó là góc $\theta$ giữa hai nửa đường tròn tại $x$, với $0 < \theta < 2\pi$.
+:::
+
+::: lean def:sph-lune
 :::
 
 ::: figure fig:sph-lune {fig=g2-sph-lune width=0.38}
@@ -46,6 +49,9 @@ Diện tích của tam giác là diện tích của $T$.
 
 ::: definition def:sph-excess (Số dư cầu)
 **Số dư cầu** của một tam giác có các góc $A$, $B$, $C$ là $A + B + C - \pi$.
+:::
+
+::: lean def:sph-excess
 :::
 
 ::: theorem thm:sph-girard (Định lý Girard) {lean="none: chứng minh cần diện tích của một múi cầu, mà thư viện này chưa phát biểu"}

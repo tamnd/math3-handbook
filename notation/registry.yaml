@@ -1823,6 +1823,8 @@ symbols:
         meaning: the Fejér kernel of order n, the mean of D_0, ..., D_n
       - scope: P4/13-donsker
         meaning: 'the empirical distribution function of n points on [0, 1]'
+      - scope: N16/12-amenable-groups
+        meaning: 'the sets of a Følner sequence, finite subsets of a group with small borders'
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -2576,6 +2578,8 @@ symbols:
         meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
       - scope: C6/01-lti-systems
         meaning: 'the p-norm of a signal, named by its subscript, with the supremum for \infty'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the norm of L^2 for the conditional measure \mu_x, as \lVert f \rVert_x'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -2853,6 +2857,8 @@ symbols:
         meaning: the part Q_E of the configuration space where U < E
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center 0 and side l, as Q_l
+      - scope: N16/12-amenable-groups
+        meaning: 'the cube [0, n)^d in Z^d, as Q_n'
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -3030,6 +3036,8 @@ symbols:
         meaning: the root system of rank n of so(2n + 1)
       - scope: N16/04-mixing
         meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
+      - scope: N16/12-amenable-groups
+        meaning: 'the ball of radius n of a group with a list of generators, the products of at most n generators'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -3108,6 +3116,8 @@ symbols:
         meaning: 'the operator that sends h to k * h on the square integrable functions on a compact group, as T_k'
       - scope: G17/02-quasi-isometries
         meaning: the regular tree in which each vertex has the valence k, as T_k
+      - scope: N16/12-amenable-groups
+        meaning: 'the map of the group element g in an action, as T_g'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3205,6 +3215,14 @@ symbols:
     meaning: the variance of the random variable X; with a bar, as \operatorname{Var}(Y \mid X), the conditional variance of Y given X (Chapter 8)
     concept: variance
     volume: P1
+  - latex: '\operatorname{Ent}(.)'
+    meaning: 'the entropy functional of a nonnegative random variable Y, E[Y log Y] - EY log EY'
+    concept: entropy-functional
+    volume: P8
+  - latex: '\operatorname{Ent}_{.}(.)'
+    meaning: 'the entropy functional of a function h under a probability measure \mu'
+    concept: entropy-functional
+    volume: P8
   - latex: '\sigma'
     meaning: the standard deviation of a random variable, the square root of its variance
     concept: standard-deviation
@@ -3439,6 +3457,8 @@ symbols:
         meaning: the Poisson kernel of the half-space, as P(x, y)
       - scope: N9/11-fourier-fundamental
         meaning: the differential operator with the constant coefficients of the polynomial P
+      - scope: N20
+        meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -3529,6 +3549,8 @@ symbols:
         meaning: 'the pullbacks of a descent datum \varphi to the triple tensor product, as \varphi_{12}, \varphi_{23} and \varphi_{13}'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the matrix coefficient g to <v, gw> of a representation, as varphi_{v,w}'
+      - scope: N16/12-amenable-groups
+        meaning: 'the sum modulo 2 of the bits x_u with u in S, as \varphi_S'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -3998,6 +4020,8 @@ symbols:
         meaning: the index of a subgroup H in G, the number of its left cosets
       - scope: T2/02-norm-trace-discriminant
         meaning: the degree of an extension of number fields, or the index of a subgroup of the ring of integers
+      - scope: G9/06-morse-theory
+        meaning: the coefficient of the cell tau in the cellular boundary of the cell sigma
   - latex: '.[x]'
     meaning: the polynomials in x with coefficients in a field
     concept: polynomial
@@ -4054,6 +4078,9 @@ symbols:
     meaning: the tensor of matrix multiplication, as \langle m, n, p \rangle for an m by n times an n by p matrix
     concept: tensor-rank
     volume: A2
+    local:
+      - scope: N20
+        meaning: 'the slice of a current T by a Lipschitz function f at the value r, as \langle T, f, r \rangle'
   # A2 Advanced Linear Algebra, Chapter 2
   - latex: 'V/W'
     meaning: the quotient of a vector space by a subspace
@@ -5111,6 +5138,8 @@ symbols:
         meaning: 'the basis vector of the weight m - 2j of V_m, as p_j'
       - scope: G13/12-functor-of-points
         meaning: the Plücker coordinate of an index set I, as p_I
+      - scope: N16/12-amenable-groups
+        meaning: 'the sum in F_2(a) of the values a^i(1 + a)^j of the places (i, j) in S, as p_S'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -5147,6 +5176,8 @@ symbols:
         meaning: the Mellin transform of a weight w
       - scope: T5/09-witt-vectors
         meaning: the ring of Witt vectors over a ring A, as W(A)
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the van der Waerden number for r colors and progressions of k terms, as W(r, k)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -6029,6 +6060,8 @@ symbols:
         meaning: 'the residue at 1 of a product of L-functions'
       - scope: N16/08-entropy
         meaning: 'the eigenvalue of largest absolute value of an integer matrix, or of a matrix of 0s and 1s'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the relatively independent joining of a system with itself over \mathcal{Y}'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6279,6 +6312,8 @@ symbols:
         meaning: the integral of the product of the gradients of u and v, as D(u, v)
       - scope: N12
         meaning: the domain of an operator A
+      - scope: G9
+        meaning: the double of a manifold X with boundary, as D(X)
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -6758,6 +6793,10 @@ symbols:
         meaning: 'the translation of functions on a group, (L_a h)(g) = h(a^{-1} g)'
       - scope: G17
         meaning: 'the lamplighter group L_2'
+      - scope: G9/06-morse-theory
+        meaning: the squared distance L_p(z) = |z - p|^2 from a point p
+      - scope: N16/12-amenable-groups
+        meaning: 'the left shift of a function on a group, (L_s\varphi)(g) = \varphi(sg)'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -7774,10 +7813,15 @@ symbols:
         meaning: 'the presheaf of the groups H^q(V, F) of a sheaf F'
       - scope: G8/12-bochner-method
         meaning: the space H^k(M) of the harmonic k-forms of a Riemannian manifold M
+      - scope: N20
+        meaning: 'the Hausdorff measure with the constant \omega_s 2^{-s} in front of the sum of the (diam U_j)^s, so that \mathcal{H}^n is Lebesgue measure on R^n'
   - latex: '\mathcal{H}^{.}_{.}'
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: N20
+        meaning: 'the Hausdorff sums with the constant \omega_s 2^{-s}, as \mathcal{H}^s_\delta'
   - latex: '\alpha_n'
     meaning: the volume pi^(n/2)/Gamma(n/2 + 1) of the unit ball of the Euclidean space R^n
     concept: hausdorff-measure
@@ -8225,6 +8269,8 @@ symbols:
         meaning: 'the space of the homogeneous polynomials of degree m in z_1, z_2, a representation of SU(2) of dimension m + 1, as V_m'
       - scope: G12/09-weyl-formulas
         meaning: 'the space of the weight \mu in a representation V of a compact group, as V_\mu'
+      - scope: N16/12-amenable-groups
+        meaning: 'the operator f -> f \circ T_g of an action, as V_g'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -9191,6 +9237,9 @@ symbols:
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
     volume: C4
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the upper Banach density of a set E of integers, as d^*(E)'
   - latex: 'p^*(., .)'
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
@@ -9514,6 +9563,8 @@ symbols:
     local:
       - scope: G13/07-proj
         meaning: 'the graded ring with the part of degree nd of S in degree n, as S_\bullet^{(d)}'
+      - scope: N20
+        meaning: 'the set of the points where a set E has the density t, as E^{(t)}'
   # T4 Elliptic Curves, Chapter 12
   - latex: 'N'
     meaning: the conductor of an elliptic curve over Q
@@ -10269,6 +10320,8 @@ symbols:
         meaning: a Fourier multiplier, a function on R^n
       - scope: N11/07-lp-estimates
         meaning: the multiplier of T, a function of the direction of the frequency
+      - scope: N16/12-amenable-groups
+        meaning: 'an invariant mean on a group'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -10349,6 +10402,9 @@ symbols:
     meaning: the zero set of a Brownian motion
     concept: brownian-zero-set
     volume: P4
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'an invariant σ-algebra that contains \mathcal{Y}, often a compact extension of \mathcal{Y}'
   - latex: '\tau'
     meaning: a stopping time
     volume: P3
@@ -10365,6 +10421,8 @@ symbols:
         meaning: the differential expression -u'' + q u of a Sturm-Liouville operator
       - scope: N16/05-invariant-measures
         meaning: 'the odometer in base k, which adds 1 with carries to a sequence of digits'
+      - scope: G9/05-tubular-neighbourhoods
+        meaning: the reach of a submanifold of a Euclidean space
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -10552,6 +10610,9 @@ symbols:
     meaning: the connected sum of two closed surfaces
     concept: connected-sum
     volume: G5
+    local:
+      - scope: G9
+        meaning: the connected sum of two connected oriented manifolds of the same dimension
   # A8 Representations of Finite Groups, Chapter 1
   - latex: '\mathrm{GL}(.)'
     meaning: the group of the invertible linear maps of a vector space V
@@ -10610,6 +10671,8 @@ symbols:
         meaning: 'the σ-algebra of the Kronecker factor of a system'
       - scope: N16/09-ornstein-theorem
         meaning: 'the σ-algebra in the definition of a Kolmogorov automorphism'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the σ-algebra of the Kronecker factor of a system'
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -10739,6 +10802,8 @@ symbols:
     concept: dolbeault-operator
     volume: G6
     local:
+      - scope: N20
+        meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
       - scope: G17/04-hyperbolic-groups
         meaning: 'the Gromov boundary of a hyperbolic space X or a hyperbolic group, as \partial X; for a quasi-isometry f, its map of the boundaries'
   - latex: '\bar{\partial} .'
@@ -10972,6 +11037,9 @@ symbols:
   - latex: 'r_{.}(.)'
     meaning: the sum of the k-th powers of the primitive n-th roots of unity, as r_n(k)
     volume: A8
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the largest size of a subset of {1, ..., N} with no arithmetic progression of k terms, as r_k(N)'
   - latex: '\mathbb{Z}[\alpha]'
     meaning: the ring of the numbers f(alpha) with f a polynomial with integer coefficients
     concept: algebraic-integer
@@ -11075,6 +11143,9 @@ symbols:
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
     concept: singular-value-thresholding
     volume: C5
+    local:
+      - scope: N20
+        meaning: 'the space of the currents of dimension m on an open set U, as \mathcal{D}_m(U)'
   # C5 Data Analysis, Chapter 4
   - latex: '\operatorname{df}(.)'
     meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
@@ -11820,6 +11891,8 @@ symbols:
     local:
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
+      - scope: N16/12-amenable-groups
+        meaning: 'a countable group that acts on a probability space'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -12046,6 +12119,9 @@ symbols:
     meaning: the number of elements of Inv(w) for an element w of the Weyl group, equal to the length of w, as n(w)
     concept: weyl-group-length
     volume: A9
+    local:
+      - scope: G9/06-morse-theory
+        meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
   - latex: 'w_0'
     meaning: the longest element of the Weyl group
     concept: longest-element
@@ -13202,6 +13278,9 @@ symbols:
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
     volume: G8
+    local:
+      - scope: N20
+        meaning: 'the generalized mean curvature vector of a varifold, the density of its first variation with the sign changed'
   # G8 Riemannian Geometry, Chapter 5
   - latex: 'R_\gamma'
     meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
@@ -14395,6 +14474,9 @@ symbols:
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
     volume: G12
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the set of all SZ σ-algebras of a system, ordered by inclusion'
   - latex: 'A'
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
@@ -14411,6 +14493,9 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+    local:
+      - scope: G9/06-morse-theory
+        meaning: the number c_\lambda of critical points of index \lambda of a Morse function
   # D7 Extremal Combinatorics
   # Chapter 1 Stability and the removal of edges
   - latex: 'k_{.}(.)'
@@ -14554,6 +14639,112 @@ symbols:
     meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
     concept: set-ultrafilter
     volume: G17
+  # G9 Differential Topology, Chapter 5
+  - latex: '\overline{D}_c\nu_S'
+    meaning: the set of the vectors of length at most c in the normal bundle of a submanifold S
+    volume: G9
+  - latex: '. \cup_\varphi .'
+    meaning: the space glued from two manifolds along parts of their boundaries by a diffeomorphism \varphi
+    concept: gluing-along-boundary
+    volume: G9
+  - latex: '\varrho(x, y)'
+    meaning: the radius of the circle through y that touches the tangent space of a submanifold at x
+    concept: reach-of-submanifold
+    volume: G9
+  # N16 Ergodic Theory, Chapter 11
+  - latex: '\overline{d}(.)'
+    meaning: 'the upper density of a set E of integers, as \overline{d}(E), the upper limit of the share of E in {1, ..., N}'
+    concept: upper-density
+    volume: N16
+  # G9 Differential Topology, Chapter 6
+  - latex: '\operatorname{Hess}_p f'
+    meaning: the Hessian of a smooth function f at a critical point p, a symmetric bilinear form on the tangent space
+    concept: nondegenerate-critical-point
+    volume: G9
+  - latex: 'X_a'
+    meaning: the set of the points of a manifold X where a function f is at most a
+    concept: sublevel-set-of-morse-function
+    volume: G9
+  - latex: 'D_-(p)'
+    meaning: the descending disc of a critical point p of a Morse function
+    concept: descending-disc
+    volume: G9
+  - latex: 'D_+(p)'
+    meaning: the ascending disc of a critical point p of a Morse function
+    concept: ascending-disc
+    volume: G9
+  - latex: 'S_-(p)'
+    meaning: the boundary sphere of the descending disc of a critical point p
+    concept: descending-disc
+    volume: G9
+  - latex: 'S_+(p)'
+    meaning: the boundary sphere of the ascending disc of a critical point p
+    concept: ascending-disc
+    volume: G9
+  # N16 Ergodic Theory, Chapter 12
+  - latex: '\mathcal{I}_\Gamma'
+    meaning: 'the σ-algebra of the sets that each element of an acting group \Gamma keeps'
+    concept: measure-preserving-action
+    volume: N16
+  - latex: 'A_F f'
+    meaning: 'the average of f(T_g x) over the elements g of a finite set F of a group'
+    concept: measure-preserving-action
+    volume: N16
+  - latex: '. \triangle .'
+    meaning: 'the symmetric difference of two sets, the points in exactly one of them'
+    volume: N16
+  # N20 Geometric Measure Theory, the letters of the whole volume
+  - latex: '\mathcal{S}^{.}'
+    meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
+    volume: N20
+  - latex: '. \llcorner .'
+    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
+    volume: N20
+  - latex: '\Theta^{.}(., .)'
+    meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
+    volume: N20
+  - latex: '\Theta^{*.}(., .)'
+    meaning: 'the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x)'
+    volume: N20
+  - latex: '\Theta_*^{.}(., .)'
+    meaning: 'the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x)'
+    volume: N20
+  - latex: '\eta_{x,r}'
+    meaning: 'the map y -> (y - x)/r, which blows up a neighborhood of the point x'
+    volume: N20
+  - latex: 'D_\mu\nu'
+    meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
+    volume: N20
+  - latex: '\partial^* .'
+    meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
+    volume: N20
+  - latex: '\partial^e .'
+    meaning: 'the essential boundary of a set E, the points where E has neither the density 0 nor the density 1, as \partial^e E'
+    volume: N20
+  - latex: '\nu_E'
+    meaning: 'the outer unit normal of a set E of locally finite perimeter'
+    volume: N20
+  - latex: '\mathcal{D}^{.}(.)'
+    meaning: 'the smooth m-forms with compact support in an open set U, as \mathcal{D}^m(U)'
+    volume: N20
+  - latex: '\mathbf{M}(.)'
+    meaning: 'the mass of a current T, as \mathbf{M}(T)'
+    volume: N20
+  - latex: '\mathbf{F}(.)'
+    meaning: 'the flat norm of a current T, as \mathbf{F}(T)'
+    volume: N20
+  - latex: '[\![.]\!]'
+    meaning: 'the current of integration over an oriented surface or a set E, as [\![E]\!]'
+    volume: N20
+  - latex: '\mathbf{G}(., .)'
+    meaning: 'the space of the m-dimensional linear subspaces of R^n, as \mathbf{G}(n, m)'
+    volume: N20
+  - latex: '\lVert V \rVert'
+    meaning: 'the weight of a varifold V, a Radon measure'
+    volume: N20
+  - latex: '\delta V'
+    meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
+    volume: N20
   # G17 Geometric Group Theory, Chapter 4
   - latex: '(. \mid .)_.'
     meaning: the Gromov product of the points y and z of a metric space at the point o, as (y \mid z)_o

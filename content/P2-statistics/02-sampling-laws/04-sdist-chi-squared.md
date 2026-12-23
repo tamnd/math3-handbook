@@ -19,6 +19,9 @@ $$ M_V(t) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \int_0^\infty x^{k/2 - 1} e^{-(1/2 
 The derivatives at 0 are $M_V'(0) = k$ and $M_V''(0) = k(k + 2)$. So $\mathbb{E}[V] = k$ and $\operatorname{Var}(V) = k(k + 2) - k^2 = 2k$. This agrees with the mean $\frac{a}{\lambda}$ and the variance $\frac{a}{\lambda^2}$ of the gamma law (@thm:gamma-mean-variance) for $a = \frac{k}{2}$ and $\lambda = \frac12$.
 :::
 
+::: lean prop:sdist-chi-squared-mgf
+:::
+
 ::: proposition prop:sdist-chi-squared-additive (Sums of chi-squared variables)
 1. If $U \sim \chi^2(k)$ and $V \sim \chi^2(m)$ are independent, then $U + V \sim \chi^2(k + m)$.
 2. If $Z_1, \ldots, Z_k$ are independent and standard normal, then $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$.
@@ -30,6 +33,9 @@ For part 1, the mgf of a sum of independent variables is the product of their mg
 For part 2 with $k = 1$, let $Z$ be standard normal, with the density $\varphi$ and the distribution function $\Phi$. For $x > 0$,
 $$ \mathbb{P}(Z^2 \le x) = \mathbb{P}(-\sqrt x \le Z \le \sqrt x) = 2\Phi(\sqrt x) - 1 . $$
 The derivative is $2\varphi(\sqrt x) \cdot \frac{1}{2\sqrt x} = \frac{1}{\sqrt{2\pi}} x^{-1/2} e^{-x/2}$. Since $\Gamma(\frac12) = \sqrt\pi$, this is $f_1(x)$ of @eq:sdist-chi-squared-density, so $Z^2 \sim \chi^2(1)$. The squares $Z_1^2, \ldots, Z_k^2$ are independent, as functions of independent variables (@prop:jd-functions-independent), and part 1 with induction on $k$ gives the general case.
+:::
+
+::: lean prop:sdist-chi-squared-additive
 :::
 
 So $\chi^2(k)$ is the law of the squared length $\lVert \mathbf{Z} \rVert^2$ of a standard normal vector in $\mathbb{R}^k$. The number $k$ is the degrees of freedom: the number of independent squares in the sum. @fig:sdist-chi-squared shows the densities. For $k = 1$ the density is infinite at 0, for $k = 2$ it is the exponential density $\frac12 e^{-x/2}$, and for $k \ge 3$ it rises from 0 to a peak at $x = k - 2$.
@@ -62,6 +68,9 @@ The $\mathbf{u}_i$ are orthonormal, so $\lVert P\mathbf{Z} \rVert^2 = W_1^2 + \c
 The vector $P\mathbf{Z}$ is a function of $(W_1, \ldots, W_r)$ and $(I - P)\mathbf{Z}$ is a function of $(W_{r+1}, \ldots, W_n)$. These two groups of independent variables have no common member, so the two functions are independent (@prop:jd-functions-independent). This is part 2.
 
 For part 3, the rank of $P$ is the dimension $r$ of its image $L$ (@def:rank). In the basis $\mathbf{u}_1, \ldots, \mathbf{u}_n$, $P$ is diagonal with $r$ entries 1 and $n - r$ entries 0, and similar matrices have the same trace (@prop:similar-trace). So $\operatorname{tr} P = r$.
+:::
+
+::: lean thm:sdist-projection-chi-squared
 :::
 
 ## Computing the distribution function

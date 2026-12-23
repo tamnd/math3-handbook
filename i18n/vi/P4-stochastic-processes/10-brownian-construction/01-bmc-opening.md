@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo trên các lưới mịn dần
 source: content/P4-stochastic-processes/10-brownian-construction/01-bmc-opening.md
-source_hash: "5d4c022c"
+source_hash: "139aabd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ func WalkPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-random-walk
 :::
 
 Chương trình này không mắc sai số nào tại các thời điểm lưới, nhưng nó không nói gì về các thời điểm ở giữa. Vậy ta hỏi: một quá trình có các phân phối hữu hạn chiều của chuyển động Brown thì có quỹ đạo liên tục không?

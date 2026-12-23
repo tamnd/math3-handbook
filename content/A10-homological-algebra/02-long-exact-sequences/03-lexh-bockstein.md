@@ -8,7 +8,7 @@ Let $C$ be a complex of torsion-free abelian groups and $n \geq 1$. Multiplicati
 $$ 0 \to C \xrightarrow{\ n\ } C \to C/nC \to 0 $$ {#eq:lexh-n}
 is a short exact sequence of complexes. For an abelian group $M$ we write ${}_nM = \{x \in M : nx = 0\}$ for its *$n$-torsion*.
 
-::: proposition prop:lexh-bockstein (Bockstein sequence)
+::: proposition prop:lexh-bockstein (Bockstein sequence) {lean="none: the proof is long and is left to a later pass"}
 Let $C$ be a complex of torsion-free abelian groups and $n \geq 1$.
 
 1. For each $i$ there is a natural short exact sequence

@@ -1,7 +1,7 @@
 ---
 title: Ước lượng hợp lý cực đại
 source: content/P2-statistics/04-maximum-likelihood/02-mle-estimators.md
-source_hash: "e1a68c00"
+source_hash: "5caebe9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,6 +88,9 @@ tức là khi trung bình của $T$ dưới $\hat\eta$ bằng trung bình mẫu 
 
 ::: proof
 Sai khác một hằng số, $\ell_n(\eta) = \eta \sum_i T(x_i) - n A(\eta)$. Theo @prop:pest-expfam-moments, $A''(\eta) = \operatorname{Var}_\eta T \ge 0$, nên $\ell_n'' = -nA'' \le 0$ và $\ell_n$ lõm. Một hàm lõm khả vi trên một khoảng mở đạt cực đại tại $\hat\eta$ đúng khi đạo hàm của nó bằng 0 tại đó, và $\ell_n'(\eta) = \sum_i T(x_i) - nA'(\eta)$. Lại theo @prop:pest-expfam-moments, $A'(\eta) = E_\eta T$.
+:::
+
+::: lean prop:mle-expfam
 :::
 
 Phương trình $E_{\hat\eta} T = \bar T$ là phương trình của [[method-of-moments|phương pháp mômen]] cho thống kê $T$. Vậy trong một họ mũ, MLE và ước lượng mômen dựa trên $T$ trùng nhau. Với phân phối Poisson, $T(x) = x$ và phương trình là $\lambda = \bar x$. Phương trình có thể không có nghiệm, như cạm bẫy sau cho thấy.

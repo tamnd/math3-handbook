@@ -1,7 +1,7 @@
 ---
 title: Đường đối cực và các định lý Pascal và Brianchon
 source: content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md
-source_hash: "bd4ec704"
+source_hash: "5f528089"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một cônic cho một ánh xạ từ điểm đến đường thẳng. Nhờ n�
 
 ::: definition def:pmap-polar (Đường đối cực)
 **Đường đối cực** của điểm $P = [p]$ đối với $C_S$ là đường thẳng có tọa độ $[Sp]$. Nó là tập các điểm $[x]$ với $p^{\mathsf T} S x = 0$.
+:::
+
+::: lean def:pmap-polar
 :::
 
 Vì $S$ khả nghịch, mọi đường thẳng là đường đối cực của đúng một điểm: đường thẳng $[l]$ là đường đối cực của $[S^{-1} l]$.

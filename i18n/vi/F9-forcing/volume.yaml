@@ -1,0 +1,25 @@
+code: F9
+title: Phương pháp forcing
+slug: forcing
+level: graduate
+year: 5
+budget: 510
+prerequisites: [F2, G1]
+lean_lib: F9
+chapters:
+  - 01-models-absoluteness
+  - 02-constructible-universe
+  - 03-choice-gch-in-l
+  - 04-forcing-posets
+  - 05-forcing-theorem
+  - 06-independence-of-ch
+  - 07-chain-conditions
+  - 08-easton
+  - 09-martins-axiom
+  - 10-measurable-cardinals
+  - 11-descriptive-determinacy
+  - 12-forcing-proof-assistant
+source: content/F9-forcing/volume.yaml
+source_hash: "d9192e5b"
+translator: agent
+reviewed_by: ""

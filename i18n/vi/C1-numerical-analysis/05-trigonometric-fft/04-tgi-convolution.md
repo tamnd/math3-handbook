@@ -1,7 +1,7 @@
 ---
 title: Tích chập
 source: content/C1-numerical-analysis/05-trigonometric-fft/04-tgi-convolution.md
-source_hash: "67c024c5"
+source_hash: "3a4c74da"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,6 +57,9 @@ Cho $a$ có độ dài $L$ và $b$ có độ dài $M$, và cho $N \ge L + M - 1$
 
 ::: proof
 Cố định $j$ với $0 \le j \le N - 1$. Một số hạng $a_m b_{(j - m) \bmod N}$ với $m \ge L$ bằng không. Với $m < L$ và $m > j$, chỉ số $(j - m) \bmod N = N + j - m$ ít nhất là $N - L + 1 \ge M$, nên $b$ đã đệm bằng không ở đó. Các số hạng còn lại có $0 \le j - m$, không có quay vòng, và chúng là các số hạng của tích chập tuyến tính. Với $j \ge L + M - 1$, mỗi số hạng đó có $j - m \ge M$, nên tất cả đều triệt tiêu.
+:::
+
+::: lean prop:tgi-zero-padding
 :::
 
 Hàm Go đệm đến lũy thừa nhỏ nhất của 2 mà ít nhất bằng $L + M - 1$ rồi gọi tích chập vòng:

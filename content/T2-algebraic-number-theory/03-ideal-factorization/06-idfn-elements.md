@@ -26,6 +26,9 @@ In $\mathbb{Z}[\sqrt{-5}]$ the numbers $6$ and $2\alpha = 2 + 2\sqrt{-5}$ have t
 A **half-factorial domain** is a domain with two properties. Every nonzero element that is not a unit is a product of irreducible elements. Any two such factorizations of one element have the same number of factors.
 :::
 
+::: lean def:idfn-half-factorial
+:::
+
 Units are not counted as factors. Every unique factorization domain is half-factorial. The number of factors is the length of the factorization.
 
 ::: theorem thm:idfn-carlitz (At most two classes) {lean="none: the theorem of Carlitz needs a full count of the irreducible factors through the class group, which Mathlib does not have"}

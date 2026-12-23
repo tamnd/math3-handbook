@@ -1,7 +1,7 @@
 ---
 title: "Theo đuổi cơ sở"
 source: content/C6-signal-processing/09-sparse-representations/08-sprs-basis-pursuit.md
-source_hash: "4b28e47c"
+source_hash: "cfb1fb7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Các quả cầu nhỏ nhất của chuẩn 1, chuẩn Euclid và chuẩn max ch
 ::: definition def:sprs-basis-pursuit (Theo đuổi cơ sở)
 Cho $A$ là một từ điển và $y \in \mathbb{K}^m$. **Theo đuổi cơ sở** là bài toán
 $$ \text{cực tiểu hóa } \lVert x \rVert_1 \quad \text{với ràng buộc} \quad Ax = y . $$ {#eq:sprs-basis-pursuit}
+:::
+
+::: lean def:sprs-basis-pursuit
 :::
 
 Nó có nghiệm với mọi $y$: có một biểu diễn $z$ nào đó, và có thể giới hạn việc tìm vào tập compact các $x$ với $Ax = y$ và $\lVert x \rVert_1 \le \lVert z \rVert_1$. Với $\mathbb{K} = \mathbb{R}$, nó là một quy hoạch tuyến tính. Viết $x = u - v$ với $u, v \ge 0$ và giải

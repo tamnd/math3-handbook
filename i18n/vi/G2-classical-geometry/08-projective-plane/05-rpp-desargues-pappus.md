@@ -1,7 +1,7 @@
 ---
 title: Desargues và Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "762b159c"
+source_hash: "5ff1c7de"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Một tam giác là ba đường thẳng không đi qua một điểm, cùng v�
 Một mặt phẳng xạ ảnh là một **mặt phẳng Desargues** nếu phát biểu của @thm:rpp-desargues đúng trong nó với mọi cặp tam giác.
 :::
 
+::: lean def:rpp-desarguesian
+:::
+
 Ta cũng gọi phát biểu của @thm:rpp-desargues là **định lý Desargues** khi ta hỏi nó có đúng trong một mặt phẳng khác hay không. Mặt phẳng Moulton của @ex:rpp-moulton-plane cho thấy nó không suy ra được từ các tiên đề.
 
 ::: theorem thm:rpp-moulton (Mặt phẳng Moulton không phải là mặt phẳng Desargues) {lean="none: phát biểu dùng mặt phẳng Moulton, mà thư viện này chưa định nghĩa"}
@@ -96,6 +99,9 @@ Phép tính đã dùng $s_i t_j = t_j s_i$, ở giữa đẳng thức hiển th�
 
 ::: definition def:rpp-pappian (Mặt phẳng Pappus)
 Một mặt phẳng xạ ảnh là mặt phẳng Pappus nếu phát biểu của @thm:rpp-pappus đúng trong nó với mọi đường thẳng $\ell \ne m$ và mọi điểm như vậy.
+:::
+
+::: lean def:rpp-pappian
 :::
 
 ::: theorem thm:rpp-hessenberg (Định lý Hessenberg) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

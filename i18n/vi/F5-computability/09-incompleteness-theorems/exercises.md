@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/09-incompleteness-theorems/exercises.md
-source_hash: "001ac526"
+source_hash: "e8c7bd39"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,4 +85,7 @@ Dùng gói Go `examples/F5/arith`.
 
 ::: exercise exr:ginc-lean-beta {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh `Nat.beta (Nat.unbeta [2, 7, 1]) 1 = 7` từ `Nat.beta_unbeta_coe`. `Nat.unbeta` thực hiện bước nào của @alg:ginc-witness?
+:::
+
+::: lean exr:ginc-lean-beta
 :::

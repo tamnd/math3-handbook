@@ -1,7 +1,7 @@
 ---
 title: Bảy nhóm diềm
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "ecbadcd7"
+source_hash: "e27a0165"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Bảy nhóm diềm. Mỗi hàng là quỹ đạo của một lá cờ dưới t�
 
 ::: definition def:wpg-frieze-group (Nhóm diềm)
 Một **nhóm diềm** là một nhóm rời rạc các phép đẳng cự $G$ có tập các vectơ tịnh tiến là $\Lambda = \mathbb{Z}\mathbf{u}$ với một vectơ $\mathbf{u} \ne 0$.
+:::
+
+::: lean def:wpg-frieze-group
 :::
 
 Nhóm của hàng trên cùng trong @fig:wpg-friezes được sinh bởi $\tau_{(1, 0)}$. Nó là một nhóm diềm. Nhóm của bàn cờ trong @ex:wpg-chessboard không phải là một nhóm diềm, vì nó có hai phép tịnh tiến độc lập. Các nhóm hữu hạn của @thm:ipl-leonardo cũng không phải là nhóm diềm.

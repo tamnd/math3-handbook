@@ -1,7 +1,7 @@
 ---
 title: "Các bậc Turing"
 source: content/F5-computability/11-turing-degrees/05-tdeg-degrees.md
-source_hash: "dbd27a20"
+source_hash: "1e042cb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tính khả quy Turing là một tiền thứ tự (@prop:ahier-preorder), nên 
 
 ::: definition def:tdeg-turing-degree (Bậc Turing)
 **Bậc Turing** của một tập $A$ là $\deg(A) = \{ B : B \equiv_T A \}$. Ta viết $\deg(A) \le \deg(B)$ nếu $A \le_T B$, và $\deg(A) < \deg(B)$ nếu $A <_T B$. Đặt $\mathbf{0} = \deg(\emptyset)$ và $\mathbf{0}' = \deg(\emptyset')$. Một bậc là *c.e.* nếu nó chứa một tập c.e.
+:::
+
+::: lean def:tdeg-turing-degree
 :::
 
 Các chữ in đậm $\mathbf{a}, \mathbf{b}, \dots$ ký hiệu các bậc. Thứ tự được định nghĩa tốt và là một thứ tự bộ phận, như với các bậc m. $\mathbf{0}$ là tập các tập quyết định được, và nó là bậc nhỏ nhất, vì một tập quyết định được là $\le_T$ mọi tập. $\mathbf{0}' = \deg(K)$ theo @prop:ahier-empty-jump. Phép nối $\deg(A) \vee \deg(B) = \deg(A \oplus B)$ là cận trên nhỏ nhất (@exr:tdeg-join-lub). Bước nhảy $\deg(A)' = \deg(A')$ được định nghĩa tốt theo @prop:ahier-jump-monotone, và $\mathbf{a} < \mathbf{a}'$ theo @thm:ahier-jump. Mọi tập c.e. là $\le_1 \emptyset'$ theo cùng định lý đó, nên mọi bậc c.e. nằm trong khoảng từ $\mathbf{0}$ tới $\mathbf{0}'$. @fig:tdeg-degrees vẽ các sự kiện này.

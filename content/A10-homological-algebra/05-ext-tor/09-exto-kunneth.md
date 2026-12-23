@@ -6,7 +6,7 @@ title: Universal coefficients and Künneth
 
 Let $R$ be a principal ideal domain, and let $C$ and $D$ be complexes of $R$-modules. Do $H(C)$ and $H(D)$ determine $H(C \otimes_R D)$? If $R$ is a field, then $H^n(C \otimes D) \cong \bigoplus_{p+q=n} H^p(C) \otimes H^q(D)$. In general Tor gives a second term, and nothing more, because $\operatorname{Tor}_i$ is $0$ for $i \geq 2$.
 
-::: theorem thm:exto-kunneth (Künneth theorem for complexes)
+::: theorem thm:exto-kunneth (Künneth theorem for complexes) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 Let $C$ be a complex of flat modules over a principal ideal domain $R$, and $D$ a complex of $R$-modules. For each $n$ there is a natural exact sequence
 $$ 0 \to \bigoplus_{p+q=n} H^p(C) \otimes_R H^q(D) \to H^n(C \otimes_R D) \to \bigoplus_{p+q=n+1} \operatorname{Tor}_1^R(H^p(C), H^q(D)) \to 0 . $$ {#eq:exto-kunneth}
 It splits when all modules $C^p$ and $D^q$ are projective. This is the **Künneth theorem for complexes**.
@@ -38,7 +38,7 @@ The tensor product of $H(C)$ with itself does not see $H_3$.
 
 ## Universal coefficients
 
-::: theorem thm:exto-universal-coefficients (Universal coefficients)
+::: theorem thm:exto-universal-coefficients (Universal coefficients) {lean="none: the statement uses the tensor product of complexes, which Mathlib does not have"}
 Let $R$ be a principal ideal domain, $M$ an $R$-module and $C$ a complex of projective $R$-modules. For each $n$ there are exact sequences, natural in $C$ and $M$,
 $$ 0 \to H_n(C) \otimes_R M \to H_n(C \otimes_R M) \to \operatorname{Tor}_1^R(H_{n-1}(C), M) \to 0 , $$ {#eq:exto-uct-homology}
 $$ 0 \to \operatorname{Ext}_R^1(H_{n-1}(C), M) \to H^n(\operatorname{Hom}^\bullet(C, M)) \to \operatorname{Hom}_R(H_n(C), M) \to 0 . $$ {#eq:exto-uct-cohomology}

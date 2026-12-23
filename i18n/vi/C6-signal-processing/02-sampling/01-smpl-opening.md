@@ -1,7 +1,7 @@
 ---
 title: "Âm nghe sai"
 source: content/C6-signal-processing/02-sampling/01-smpl-opening.md
-source_hash: "e313214b"
+source_hash: "ff5e3b82"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $F > 0$ và cho $\nu$ là một số thực. Đặt $r = \nu - F \lfloor \nu
 2. Có đúng một số trong $[0, \frac F2]$ có dạng $|\nu - jF|$ với $j$ nguyên. Đó là $\nu_0$.
 3. Với mọi số nguyên $n$, $\sin(2\pi \nu \frac nF) = s \sin(2\pi \nu_0 \frac nF)$. Nếu $\nu_0$ là $0$ hoặc $\frac F2$ thì tất cả các số này bằng $0$.
 4. Hai tần số khác nhau trong $[0, \frac F2]$ có các côsin với những mẫu khác nhau.
+:::
+
+::: lean prop:smpl-folding
 :::
 
 Phần 1 chính là phép tính ở trên. Với phần 2, các điểm $jF$ chia đường thẳng thành các đoạn, và mỗi số cách điểm gần nó nhất một khoảng không quá $\frac F2$. @exr:smpl-folding yêu cầu viết ra các chi tiết. Với $\nu = \frac F2$, cả $j = 0$ và $j = 1$ đều cho giá trị $\frac F2$, nhưng giá trị đó vẫn là duy nhất.

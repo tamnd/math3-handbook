@@ -38,6 +38,9 @@ Let $0 < m < \infty$. The **size-biased law** of the offspring distribution $(p_
 $$ \hat p_k = \frac{k p_k}{m} , \qquad k = 1, 2, \ldots $$
 :::
 
+::: lean def:brp-size-biased
+:::
+
 For Lotka's law $\hat p_1 = 0.184$ and $\hat p_2 = 0.222$. The mean of the size-biased law is $\mathbb{E}[\xi^2]/m = 3.37$. So if you pick a son at random from all sons, his father has on average $3.37$ sons, and not $1.15$.
 
 ## The tree with a spine

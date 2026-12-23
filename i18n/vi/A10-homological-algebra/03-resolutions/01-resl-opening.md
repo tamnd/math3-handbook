@@ -1,7 +1,7 @@
 ---
 title: "Một môđun, ba vành"
 source: content/A10-homological-algebra/03-resolutions/01-resl-opening.md
-source_hash: "16f82f56"
+source_hash: "a44827f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \cdots \to \mathbb{Z}/4 \xrightarrow{\ 2\ } \mathbb{Z}/4 \xrightarrow{\ 2\ } 
 $$ d_1(a, b) = 2a + (1 - g)b, \qquad d_n(a, b) = \bigl(-(1 \mp g)a,\ 2a + (1 \pm g)b\bigr) \quad (n \geq 2) . $$ {#eq:resl-over-zc2}
 Các dấu trên dùng cho $n$ chẵn và các dấu dưới dùng cho $n$ lẻ. Khi đó $d_1d_2 = 0$ và $d_{n}d_{n+1} = 0$, vì $(1 - g)(1 + g) = 1 - g^2 = 0$.
 
-::: proposition prop:resl-three-rings (Hàng thứ ba là khớp)
+::: proposition prop:resl-three-rings (Hàng thứ ba là khớp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Dãy $\cdots \to P_2 \to P_1 \to P_0 \to \mathbb{Z}/2 \to 0$ với các ánh xạ @eq:resl-over-zc2 là khớp.
 :::
 

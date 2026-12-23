@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Hamilton"
 source: content/C8-classical-mechanics/03-variational-principles/04-varp-hamilton.md
-source_hash: "e332652b"
+source_hash: "5fda990b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $(Q, L)$ là một hệ Lagrange của Chương 2, với $L$ trơn trên $TQ
 Một **phiếm hàm tác dụng** của $(Q, L)$ cho mỗi đường cong trơn $\gamma \colon [a, b] \to Q$ số
 $$ S(\gamma) = \int_a^b L(\gamma(t), \gamma'(t), t) \, dt , $$ {#eq:varp-action}
 là tác dụng của nó. Một biến phân của $\gamma$ với hai đầu cố định là một ánh xạ trơn $(-\varepsilon, \varepsilon) \times [a, b] \to Q$, $(s, t) \mapsto \gamma_s(t)$, với $\gamma_0 = \gamma$, $\gamma_s(a) = \gamma(a)$ và $\gamma_s(b) = \gamma(b)$. Đường cong $\gamma$ là dừng đối với $S$ nếu $S(\gamma_s)$ có đạo hàm $0$ tại $s = 0$ với mỗi biến phân ấy.
+:::
+
+::: lean def:varp-action
 :::
 
 Với một hệ tự nhiên, $L = T - U$. Tác dụng là tích phân của động năng trừ thế năng, không phải của năng lượng toàn phần. Hai đầu và các thời điểm $a$, $b$ được giữ cố định, và các đường cong được biến đổi không cần có năng lượng của $\gamma$.
@@ -36,6 +39,9 @@ Cho $h$ chạy qua các hàm $C^1$ trên $[0, T]$ có $h(0) = h(T) = 0$.
 1. Nếu $T < \pi$, thì $I(h) \ge (1 - T^2/\pi^2)\int_0^T h'^2 \, dt$, và $I(h) > 0$ với $h \ne 0$. Chuyển động là đường cong duy nhất có tác dụng nhỏ nhất.
 2. Nếu $T = \pi$, thì $I(h) \ge 0$, với đẳng thức khi và chỉ khi $h = c\sin t$.
 3. Nếu $T > \pi$, thì $I$ nhận cả giá trị âm và giá trị dương. Chuyển động không làm cho tác dụng nhỏ nhất, cũng không làm cho nó lớn nhất.
+:::
+
+::: lean prop:varp-short-minimum
 :::
 
 Chứng minh là @exr:varp-short-minimum. Trường hợp $T = \pi$ còn đặc biệt theo một cách nữa. Mọi chuyển động có $x(0) = 0$ đều có $x(\pi) = 0$. Vậy có vô số chuyển động nối $0$ với $0$ trong thời gian $\pi$, và không chuyển động nào nối $0$ với $1$.

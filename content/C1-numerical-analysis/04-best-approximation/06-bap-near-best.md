@@ -19,6 +19,9 @@ $$ \lVert f - p_n \rVert_\infty \le \Bigl( 2 + \frac{2}{\pi} \log(n + 1) \Bigr) 
 By Lebesgue's inequality (@thm:itp-lebesgue), applied with the minimax approximation $p^*$, $\lVert f - p_n \rVert_\infty \le (1 + \Lambda_n) E_n(f)$. For the Chebyshev points $\Lambda_n \le \frac{2}{\pi} \log(n + 1) + 1$, the bound quoted in @sec:itp-runge from [@trefethen2019, Chapter 15].
 :::
 
+::: lean prop:bap-near-best
+:::
+
 The factor is $4.9$ for $n = 100$, $6.4$ for $n = 1000$ and less than $10$ for $n \le 10^{5}$. So Chebyshev interpolation loses less than one decimal digit against the best polynomial of the same degree, for every continuous $f$. In practice the loss is smaller still. The Go example of the package prints $E_n(e^{x})$, the error of the interpolant and their ratio:
 
 ```text

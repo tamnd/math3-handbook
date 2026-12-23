@@ -1,7 +1,7 @@
 ---
 title: "Các vị từ đệ quy nguyên thủy"
 source: content/F5-computability/03-primitive-recursion/03-prec-predicates.md
-source_hash: "4f598432"
+source_hash: "af1d6c44"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một vị từ $P \subseteq \mathbb{N}^k$ là một **vị từ đệ quy nguy�
 Với một vị từ $P \subseteq \mathbb{N}^{k + 1}$, **cực tiểu hóa bị chặn** của $P$ là hàm
 $$ \mu y \le z \, [P(x, y)] = \begin{cases} \text{số nhỏ nhất } y \le z \text{ với } P(x, y) & \text{nếu có,} \\ z + 1 & \text{trong trường hợp ngược lại,} \end{cases} $$
 của $k + 1$ đối số $x$ và $z$.
+:::
+
+::: lean def:prec-bounded-minimization
 :::
 
 Cực tiểu hóa bị chặn là một phép tìm kiếm dừng muộn nhất tại $z$, nên nó luôn có một giá trị. Giá trị $z + 1$ báo rằng phép tìm kiếm đã thất bại. Chương 4 bỏ cận đi, và khi đó một phép tìm kiếm có thể chạy mãi mãi.

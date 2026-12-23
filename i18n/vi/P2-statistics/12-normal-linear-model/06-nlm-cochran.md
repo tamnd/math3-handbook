@@ -1,7 +1,7 @@
 ---
 title: "Định lý Cochran"
 source: content/P2-statistics/12-normal-linear-model/06-nlm-cochran.md
-source_hash: "d8339edd"
+source_hash: "577adc0a"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Cố định $j$ và một vectơ $\mathbf{x} \in L_j$. Một phân tích của 
 Theo phần 1, mỗi $A_i$ là một ma trận đối xứng với $A_i^2 = A_i$, nên $Q_i \sim \chi^2(r_i)$ theo @thm:nlm-idempotent-chi-squared. Nó cũng là ma trận chiếu lên $L_i$ (@prop:orth-projection-matrix), và $A_iA_j = 0$ làm $L_j$ trực giao với $L_i$, như trong chứng minh của @prop:nlm-craig. Khi đó các vectơ $A_1\mathbf{Z}, \dots, A_k\mathbf{Z}$ độc lập theo @cor:sdist-independent-projections, và các độ dài bình phương $Q_i = \lVert A_i\mathbf{Z}\rVert^2$ cũng vậy. Điều này chứng minh phần 2.
 
 Với chiều ngược lại, hạng của một ma trận chiếu bằng [[trace|vết]] của nó (@thm:sdist-projection-chi-squared). Vậy $\sum_i r_i = \sum_i \operatorname{tr}A_i = \operatorname{tr}I_n = n$.
+:::
+
+::: lean thm:nlm-cochran
 :::
 
 Chứng minh chỉ dùng đại số tuyến tính cho đến bước cuối. Tính cộng tính của hạng buộc các phần nằm trong các không gian con đôi một trực giao, và rồi phân phối chuẩn làm các phần trực giao trở nên độc lập. @fig:nlm-cochran vẽ phép tách này.

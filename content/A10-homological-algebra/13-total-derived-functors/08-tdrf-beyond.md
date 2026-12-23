@@ -26,13 +26,13 @@ On each arc $\varepsilon$ is $0$ for a reason, namely a homotopy, and the derive
 
 The information is still there in the complexes $\operatorname{Hom}^\bullet(A, B)$. A *dg category* $\mathcal{C}$ has objects, a complex $\operatorname{Hom}_{\mathcal{C}}(A, B)$ for each two objects, and associative compositions that are morphisms of complexes $\operatorname{Hom}_{\mathcal{C}}(B, C) \otimes \operatorname{Hom}_{\mathcal{C}}(A, B) \to \operatorname{Hom}_{\mathcal{C}}(A, C)$, with identities. Its homotopy category $H^0(\mathcal{C})$ has the same objects and the groups $H^0(\operatorname{Hom}_{\mathcal{C}}(A, B))$ as morphisms. If $\mathcal{C}$ has shifts and cones, then $H^0(\mathcal{C})$ is a triangulated category.
 
-::: definition def:tdrf-enhancement (Enhancement)
+::: definition def:tdrf-enhancement (Enhancement) {lean="none: Mathlib has no dg categories and their enhancements"}
 A **dg enhancement** of a triangulated category $\mathcal{T}$ is a dg category $\mathcal{C}$ with shifts and cones, together with an equivalence $H^0(\mathcal{C}) \simeq \mathcal{T}$ of triangulated categories.
 :::
 
 For example, take the K-injective complexes of $R$-modules, with the complexes $\operatorname{Hom}^\bullet_R$ between them. By @thm:dcat-unbounded they are an enhancement of $\mathsf{D}(R)$. In an enhancement the cone is a functor on closed morphisms of degree $0$, and gluing works when we keep the homotopies [@keller2006].
 
-::: theorem thm:tdrf-lunts-orlov (Lunts and Orlov)
+::: theorem thm:tdrf-lunts-orlov (Lunts and Orlov) {lean="none: the statement uses dg categories and their enhancements, which Mathlib does not have"}
 Let $k$ be a field. The derived category $\mathsf{D}(A)$ of a $k$-algebra $A$ has a $k$-linear enhancement, and it is unique up to quasi-equivalence. For a quasi-projective scheme $X$ over $k$ the same holds for the derived category of quasi-coherent sheaves, for its perfect complexes, and for the bounded derived category of coherent sheaves.
 :::
 

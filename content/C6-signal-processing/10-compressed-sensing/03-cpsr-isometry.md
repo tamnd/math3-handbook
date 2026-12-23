@@ -10,6 +10,9 @@ $$ (1 - \delta) \lVert x \rVert^2 \le \lVert Ax \rVert^2 \le (1 + \delta) \lVert
 We say that $A$ has the **restricted isometry property** of order $k$ when $\delta_k$ is less than a bound that the context gives.
 :::
 
+::: lean def:cpsr-isometry
+:::
+
 A linear map with $\delta = 0$ in @eq:cpsr-isometry for all $x$ is an isometry. It has a null space $\{0\}$, so this is impossible for $m < N$. The condition is only for sparse $x$, hence the word *restricted*. The constants do not fall when the order grows: $\delta_1 \le \delta_2 \le \dots \le \delta_N$. The first one, $\delta_1$, compares the squared norms of the columns with $1$. If $\delta_{2k} < 1$, then two different $k$-sparse vectors never have the same data (@exr:cpsr-injective).
 
 For a set $S$ of $k$ indices let $A_S$ hold the columns with indices in $S$. For nonzero vectors $x$ with support in $S$ the quotient $\frac{\lVert A x \rVert^2}{\lVert x \rVert^2}$ is the Rayleigh quotient of the matrix $A_S^* A_S$. So it runs from the smallest to the largest eigenvalue of this matrix (@thm:rayleigh for real matrices, and @eq:man-rayleigh-average for complex ones). Therefore $\delta_k$ is the largest distance from $1$ of an eigenvalue of the matrices $A_S^* A_S$ with $|S| = k$.

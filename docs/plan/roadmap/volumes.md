@@ -156,7 +156,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N16](N-analysis.md#n16-ergodic-theory) | Ergodic Theory | N10, N7, P3 | 400 |
 | [N17](N-analysis.md#n17-calculus-of-variations) | Calculus of Variations | N11, C8 | 400 |
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
-| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N7, G4 | 400 |
+| [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 400 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
 | [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 450 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 400 |

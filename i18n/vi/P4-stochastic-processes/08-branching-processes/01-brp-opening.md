@@ -1,7 +1,7 @@
 ---
 title: Các dòng họ
 source: content/P4-stochastic-processes/08-branching-processes/01-brp-opening.md
-source_hash: "2d363617"
+source_hash: "768511ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ func Generations(draw func() int, n, limit int) []int {
     return z
 }
 ```
+:::
+
+::: lean alg:brp-simulate
 :::
 
 Bảng và hình vẽ đặt ra các câu hỏi của chương này. Xác suất để một dòng tuyệt chủng là bao nhiêu, và việc đó mất bao lâu? Một dòng sống sót lớn đến đâu, và $1.1451^n$ có phải là thước đo đúng cho nó không? Nếu một dòng tuyệt chủng thì tổng cộng nó có bao nhiêu người đàn ông? Ở cuối chương, các cá thể là những người bị nhiễm bệnh, con của họ là những người mà họ lây nhiễm, và sự tuyệt chủng là tin tốt.

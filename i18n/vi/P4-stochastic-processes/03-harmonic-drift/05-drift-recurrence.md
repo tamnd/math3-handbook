@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy qua độ trôi
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "639b3d0f"
+source_hash: "4da0c0c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một hàm thử bị chặn nhỏ hơn ở xa chứng minh tính tạm thời. 
 ::: definition def:drift-drift (Độ trôi của hàm)
 Cho $V : S \to [0, \infty)$ và $x \in S$ với $PV(x) < \infty$. **Độ trôi của hàm** $V$ tại $x$ là
 $$ PV(x) - V(x) = \mathbb{E}_x\big[ V(X_1) - V(X_0) \big] . $$ {#eq:drift-def}
+:::
+
+::: lean def:drift-drift
 :::
 
 Một hàm $V \ge 0$ siêu điều hòa trên $D$ khi và chỉ khi độ trôi của nó không vượt quá $0$ trên $D$. Thuật toán tiếp theo tính một độ trôi từ hàng của $P$ tại một trạng thái, cho một xích trên một tập $S$ bất kỳ.
@@ -33,6 +36,9 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
     return d
 }
 ```
+:::
+
+::: lean alg:drift-check
 :::
 
 Ta nói rằng $V$ tiến ra vô cùng trên $S$ nếu tập $\{x : V(x) \le M\}$ hữu hạn với mỗi số $M$.

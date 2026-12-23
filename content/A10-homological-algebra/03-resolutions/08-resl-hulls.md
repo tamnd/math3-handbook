@@ -6,11 +6,11 @@ title: Injective hulls
 
 We look for the smallest injective module that contains a given module $M$. Let $R$ be a ring. All modules are left $R$-modules.
 
-::: definition def:resl-essential (Essential extension, injective hull)
+::: definition def:resl-essential (Essential extension, injective hull) {lean="none: Mathlib has no injective hulls of modules"}
 Let $M$ be a submodule of $E$. The module $E$ is an **essential extension** of $M$ when $X \cap M \neq 0$ for every submodule $X \neq 0$ of $E$. An **injective hull** of $M$ is an essential extension of $M$ that is an injective module.
 :::
 
-::: lemma lem:resl-essential (Three forms)
+::: lemma lem:resl-essential (Three forms) {lean="none: the proof is long and is left to a later pass"}
 Let $M \subseteq E$ be modules. The following are equivalent.
 
 1. $E$ is an essential extension of $M$.
@@ -28,7 +28,7 @@ For example, $\mathbb{Q}$ is an essential extension of $\mathbb{Z}$, since $b \c
 
 ## The hull
 
-::: theorem thm:resl-hull (Existence and uniqueness of the injective hull)
+::: theorem thm:resl-hull (Existence and uniqueness of the injective hull) {lean="none: the proof needs injective hulls of modules, which Mathlib does not have"}
 Let $M$ be a module.
 
 1. $M$ has an injective hull.
@@ -64,7 +64,7 @@ The injective hull of $\mathbb{Z}/2$ as a chain of cyclic groups. The dots of $H
 
 An injective resolution $I$ of $M$ is a *minimal injective resolution* when $I^0$ is an injective hull of $M$ and each $I^n$ with $n \geq 1$ is an injective hull of the image of $I^{n-1} \to I^n$. We get one by $I^0 = E(M)$, $I^1 = E(I^0/M)$, and so on.
 
-::: proposition prop:resl-minimal-injective (Every resolution contains the minimal one)
+::: proposition prop:resl-minimal-injective (Every resolution contains the minimal one) {lean="none: the statement uses injective hulls of modules, which Mathlib does not have"}
 Let $I$ be a minimal injective resolution of $M$, and let $J$ be any injective resolution of $M$. Then $J \cong I \oplus T$ with a contractible complex $T$ of injective modules. In particular two minimal injective resolutions of $M$ are isomorphic, and the length of $I$ is $\operatorname{id} M$.
 :::
 

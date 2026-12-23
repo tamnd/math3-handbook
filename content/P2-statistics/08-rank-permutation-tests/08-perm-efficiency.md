@@ -44,6 +44,9 @@ $$ \int f^2 \ge 2 \int f g - \int h^2 = 2a(5 - 1) - \int h^2 = \frac{6}{5\sqrt5}
 A direct integration gives $\int h^2 = a^2 \int_{-\sqrt5}^{\sqrt5} (5 - x^2)^2 \, dx = a^2 \cdot \frac{80\sqrt5}{3} = \frac{3}{5\sqrt5}$. So $\int f^2 \ge \frac{3}{5\sqrt5}$, and $12 (\int f^2)^2 \ge 12 \cdot \frac{9}{125} = \frac{108}{125}$. For $f = h$ every step is an equality, and $h$ has the variance 1.
 :::
 
+::: lean thm:perm-hodges-lehmann-bound
+:::
+
 Hodges and Lehmann proved this bound in 1956 [@hodges1956]. In the worst case the Wilcoxon test needs $\frac{125}{108} = 1.16$ times as many observations as the $t$ test, and for heavy tails it can need far fewer. The sign test has no such floor: for the uniform law, $4 \sigma^2 f(0)^2 = \frac13$.
 
 ## Power by simulation

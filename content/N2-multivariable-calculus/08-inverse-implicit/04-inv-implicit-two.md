@@ -17,6 +17,9 @@ The derivative of $\varphi$ is
 $$ \varphi'(x) = -\frac{F_x\big(x, \varphi(x)\big)}{F_y\big(x, \varphi(x)\big)} \quad \text{for all } x \in I . $$ {#eq:inv-implicit-derivative}
 :::
 
+::: lean thm:implicit-function-two-variables
+:::
+
 ::: figure fig:inv-implicit-curve {fig=n2-implicit-curve width=0.95}
 (a) The unit circle. In a small box around $(0.6, 0.8)$ or $(0.6, -0.8)$, the circle is the graph of a function of $x$. In each box around $(1, 0)$ it is not, since the arc turns back. (b) The proof of @thm:implicit-function-two-variables. On the box, $F_y > 0$, so $F$ increases on each vertical segment. It is negative on the bottom side and positive on the top side, so it is zero at exactly one point of each vertical segment.
 :::

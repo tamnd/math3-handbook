@@ -1,7 +1,7 @@
 ---
 title: "Các hàm ban đầu và phép hợp"
 source: content/F5-computability/03-primitive-recursion/01-prec-initial.md
-source_hash: "2daa2df4"
+source_hash: "7711cddf"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Trong chương này mọi hàm đều toàn phần, với các đối số và g
 
 Cho $l, k \ge 1$, cho $g \colon \mathbb{N}^l \to \mathbb{N}$, và cho $f_1, \dots, f_l \colon \mathbb{N}^k \to \mathbb{N}$. [[composition|Hàm hợp]] $g \circ (f_1, \dots, f_l)$ là hàm $h \colon \mathbb{N}^k \to \mathbb{N}$ với
 $$ h(x) = g(f_1(x), \dots, f_l(x)). $$
+:::
+
+::: lean def:prec-initial
 :::
 
 Với $l = 1$ đây là hàm hợp $g \circ f_1$ của F1. Mỗi hàm ban đầu được tính bởi một chương trình thanh ghi vài dòng, và @prop:rgm-macro hợp các chương trình. Vậy mọi hàm được xây dựng từ các hàm ban đầu bằng phép hợp đều tính được.

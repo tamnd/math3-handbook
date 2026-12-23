@@ -9,6 +9,9 @@ Let $V : S \to [0, \infty)$ and $x \in S$ with $PV(x) < \infty$. The **drift of 
 $$ PV(x) - V(x) = \mathbb{E}_x\big[ V(X_1) - V(X_0) \big] . $$ {#eq:drift-def}
 :::
 
+::: lean def:drift-drift
+:::
+
 A function $V \ge 0$ is superharmonic on $D$ exactly when its drift is at most $0$ on $D$. The next algorithm computes a drift from the row of $P$ at one state, for a chain on any set $S$.
 
 ::: algorithm alg:drift-check (The drift of a test function)
@@ -29,6 +32,9 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
     return d
 }
 ```
+:::
+
+::: lean alg:drift-check
 :::
 
 We say that $V$ tends to infinity on $S$ if the set $\{x : V(x) \le M\}$ is finite for each number $M$.

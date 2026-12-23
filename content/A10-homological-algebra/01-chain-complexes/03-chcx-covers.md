@@ -32,7 +32,7 @@ Let $j\colon K \to B$ be a kernel of $g$, and write $f = je$ with $e\colon A \to
 
 A chase also has to define morphisms.
 
-::: lemma lem:chcx-descent (Descent along a cover)
+::: lemma lem:chcx-descent (Descent along a cover) {lean="none: the proof is long and is left to a later pass"}
 Let $p\colon Y \to X$ be a cover and $y\colon Y \to T$ a morphism. There is an $x\colon X \to T$ with $y = xp$ exactly when $yu = 0$ for every $u\colon U \to Y$ with $pu = 0$. This $x$ is unique.
 :::
 
@@ -100,7 +100,7 @@ If $f$ is mono, then so is its restriction to $\ker a$, and the statement on $g'
 
 The rule @eq:chcx-snake-rule is the recipe of A6 (@thm:exsq-snake): lift, apply $b$, pull back, take the class. There is no sign in it.
 
-::: lemma lem:chcx-three-by-three (Three by three lemma)
+::: lemma lem:chcx-three-by-three (Three by three lemma) {lean="none: the proof is long and is left to a later pass"}
 Let the diagram
 $$ \begin{array}{ccccccccc} 0 & \to & A_1 & \xrightarrow{u_1} & A_2 & \xrightarrow{u_2} & A_3 & \to & 0 \\ & & \downarrow \alpha_1 & & \downarrow \alpha_2 & & \downarrow \alpha_3 & & \\ 0 & \to & B_1 & \xrightarrow{v_1} & B_2 & \xrightarrow{v_2} & B_3 & \to & 0 \\ & & \downarrow \gamma_1 & & \downarrow \gamma_2 & & \downarrow \gamma_3 & & \\ 0 & \to & C_1 & \xrightarrow{w_1} & C_2 & \xrightarrow{w_2} & C_3 & \to & 0 \end{array} $$
 in an abelian category commute, and let the columns $0 \to A_j \to B_j \to C_j \to 0$ be exact.
