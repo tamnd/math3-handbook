@@ -8,7 +8,7 @@ title: Families closed under unions
 A family $\mathcal{F}$ is a **union-closed family** if $A \cup B \in \mathcal{F}$ for all $A, B \in \mathcal{F}$. The *frequency* of a point $i$ in a finite nonempty family $\mathcal{F}$ is the share of the members of $\mathcal{F}$ that contain $i$.
 :::
 
-The [[power-set]] $\mathcal{P}([n])$ is union-closed, and every point has the frequency $\frac 12$. The family $\emptyset$, $\{1\}$, $\{1, 2\}$ is union-closed too. There the point 1 has the frequency $\frac 23$, and the point 2 has the frequency $\frac 13$. Each finite list of sets generates a union-closed family: take all unions of one or more of them. @fig:sunf-union-closed shows an example.
+The power set $\mathcal{P}([n])$ is union-closed, and every point has the frequency $\frac 12$. The family $\emptyset$, $\{1\}$, $\{1, 2\}$ is union-closed too. There the point 1 has the frequency $\frac 23$, and the point 2 has the frequency $\frac 13$. Each finite list of sets generates a union-closed family: take all unions of one or more of them. @fig:sunf-union-closed shows an example.
 
 ::: figure fig:sunf-union-closed {fig=d7-sunf-union-closed width=1}
 The family of $\emptyset$ and all unions of the sets $12$, $23$ and $34$. It has seven members. A line goes from a set up to the next larger ones. The numbers on the right are the frequencies: the points 2 and 3 lie in five of the seven members.
