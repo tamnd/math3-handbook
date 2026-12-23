@@ -16,7 +16,7 @@ We also say that $A$ *is a cap*. The definition has another form, which we use a
 $$ A \text{ is a cap} \iff \text{for all } x, y, z \in A \text{ with } x + y + z = 0 \text{ we have } x = y = z . $$ {#eq:capm-all-equal}
 Suppose that $A$ is a cap and $x + y + z = 0$. Then two of the three points are equal, say $x = y$. So $z = -2x = x$, because $-2 = 1$ in $\mathbb{F}_3$, and all three are equal. The other direction is clear.
 
- A translation $x \mapsto x + v$ and an invertible linear map send lines to lines, so they send caps to caps.
+A translation $x \mapsto x + v$ and an invertible linear map send lines to lines, so they send caps to caps.
 
 On a line, two points are a cap and three are not. So $c(1) = 2$.
 

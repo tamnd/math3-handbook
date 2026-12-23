@@ -117,7 +117,7 @@ Show that a cap in $\mathbb{F}_3^4$ has at most 20 points. Suppose that $A$ is a
 ::: exercise exr:capm-compute-m {level=2 compute=true}
 Write a program for $M(n)$ with exact whole numbers.
 
-1. Compute $M(100)$ and $M(100)^{1/100}$.
+1. Find all digits of $M(100)$, and check its root in the table of @sec:capm-computing.
 2. For which $n$ with $2 \le n \le 100$ is $M(n)^{1/n}$ smaller than $M(n-1)^{1/(n-1)}$? Explain the pattern.
 3. What is the largest $n$ for which $3M(n)$ is more than one percent of $3^n$?
 :::
