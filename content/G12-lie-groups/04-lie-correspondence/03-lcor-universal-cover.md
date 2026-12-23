@@ -31,7 +31,7 @@ Let $G$ be a connected Lie group. As a manifold it is path-connected, locally pa
 ::: theorem thm:lcor-universal-cover-group (The universal covering group)
 Let $G$ be a connected Lie group, $p \colon \widetilde G \to G$ its universal cover, and $\tilde e$ a point of $\widetilde G$ with $p(\tilde e) = e$.
 
-1. $\widetilde G$ has exactly one structure of a Lie group with the neutral element $\tilde e$ for which $p$ is a homomorphism and a local diffeomorphism. So $dp_{\tilde e}$ is an isomorphism of Lie algebras.
+1. The topological space $\widetilde G$ has exactly one structure of a Lie group with the neutral element $\tilde e$ for which $p$ is a homomorphism and a local diffeomorphism. So $dp_{\tilde e}$ is an isomorphism of Lie algebras.
 2. The kernel of $p$ is a discrete subgroup of the center of $\widetilde G$.
 3. For a loop $\gamma$ in $G$ at $e$ let $\tilde\gamma$ be its lift that starts at $\tilde e$. Then $[\gamma] \mapsto \tilde\gamma(1)$ is an isomorphism from $\pi_1(G, e)$ to $\ker p$.
 4. If $p' \colon G' \to G$ is a homomorphism of Lie groups with $G'$ simply connected and $dp'$ bijective, then there is exactly one isomorphism $f \colon \widetilde G \to G'$ with $p' \circ f = p$.

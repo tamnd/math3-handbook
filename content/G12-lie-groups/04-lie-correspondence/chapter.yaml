@@ -2,4 +2,4 @@ title: The Lie correspondence
 budget: 34
 concepts: [universal-covering-group, lie-correspondence, lie-third-theorem, integration-of-homomorphism, spin-group]
 figures: [g12-lcor-opening, g12-lcor-leaf, g12-lcor-cover, g12-lcor-graph, g12-lcor-groups, g12-lcor-low-rank, g12-lcor-sl2, g12-lcor-lorentz, g12-lcor-winding]
-sources: [lie1888, schreier1925, weyl1925, cartan1930, birkhoff1936, malcev1945, chevalley1946, jacobson1962, lee2013, hall2015, knapp2023, mathlib2026]
+sources: [lie1888, schreier1925, weyl1925, cartan1930, birkhoff1936, chevalley1946, jacobson1962, witte2001, lee2013, hall2015, knapp2023, mathlib2026]

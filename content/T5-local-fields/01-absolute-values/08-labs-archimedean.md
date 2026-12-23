@@ -7,7 +7,7 @@ title: Complete fields with an archimedean absolute value
 How much of the triangle inequality do we need? The next lemma has the answer.
 
 ::: lemma lem:labs-factor-two (The factor two)
-Let $K$ be a field, and let $x \mapsto \lvert x \rvert$ be a function from $K$ to the real numbers $\geq 0$ with $\lvert x \rvert = 0$ only for $x = 0$, with $\lvert xy \rvert = \lvert x \rvert \lvert y \rvert$, and with
+Let $K$ be a field, and let $x \mapsto \lvert x \rvert$ be a function from $K$ to the real numbers $\geq 0$ with $\lvert x \rvert = 0$ exactly for $x = 0$, with $\lvert xy \rvert = \lvert x \rvert \lvert y \rvert$, and with
 $$ \lvert x + y \rvert \leq 2\max(\lvert x \rvert, \lvert y \rvert) $$ {#eq:labs-factor-two}
 for all $x, y \in K$. Then $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$ for all $x, y$. So the function is an absolute value.
 :::

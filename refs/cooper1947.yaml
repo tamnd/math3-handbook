@@ -1,0 +1,12 @@
+key: cooper1947
+type: article
+authors: [J. L. B. Cooper]
+title: One-Parameter Semigroups of Isometric Operators in Hilbert Space
+journal: Annals of Mathematics
+volume: 48
+number: 4
+year: 1947
+pages: 827-842
+doi: 10.2307/1969382
+open: false
+note: Shows that a strongly continuous semigroup of isometries of a Hilbert space is the sum of a unitary group and copies of the shift semigroup on the half-line.

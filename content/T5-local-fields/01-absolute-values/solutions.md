@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:labs-gauss-norm
 1. The terms have the sizes $\frac{r^3}{2}$, $r$ and $\frac14$. For $r = \frac14$ the norm is $\frac14$, for $r = 1$ it is $1$, and for $r = 4$ it is $32$.
 2. For $r = \frac14$, where $x$ and $4$ are equal, and for $r = \sqrt 2$, where $\frac{r^3}{2} = r$.
-3. The strong triangle inequality fails: in a sum with one largest term the size of the sum is not the size of this term. For $g = h = x + 1$ we have $gh = x^2 + 2x + 1$ with the largest coefficient $2$, but the product of the norms is $1$.
+3. The strong triangle inequality fails: the size of a sum need not be at most the largest size of its terms. For $g = h = x + 1$ we have $gh = x^2 + 2x + 1$ with the largest coefficient $2$, but the product of the norms is $1$.
 :::
 
 ::: answer chk:labs-archimedean

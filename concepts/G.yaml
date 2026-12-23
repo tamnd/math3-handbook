@@ -10012,7 +10012,6 @@
     vi: [các đại số Lie compact]
   home: G12/05-haar-measure/06-lhaa-averaging
   prerequisites: [lie-algebra, killing-form, inner-product]
-  mathlib: none
 - id: invertible-sheaf
   term:
     en: invertible sheaf
@@ -10257,4 +10256,104 @@
     vi: [công thức liên hợp]
   home: G13/10-smooth-morphisms/10-smo-canonical
   prerequisites: [canonical-sheaf, conormal-sheaf]
+  mathlib: none
+- id: flat-morphism
+  term:
+    en: flat morphism
+    vi: cấu xạ phẳng
+  forms:
+    en: [flat morphisms]
+    vi: [các cấu xạ phẳng]
+  home: G13/11-flat-morphisms/02-flm-flat
+  prerequisites: [flat-ring-homomorphism, scheme]
+  mathlib: AlgebraicGeometry.Flat
+- id: flat-family
+  term:
+    en: flat family
+    vi: họ phẳng
+  forms:
+    en: [flat families]
+    vi: [các họ phẳng]
+  home: G13/11-flat-morphisms/02-flm-flat
+  prerequisites: [flat-morphism]
+  mathlib: none
+- id: faithfully-flat-morphism
+  term:
+    en: faithfully flat morphism
+    vi: cấu xạ phẳng trung thành
+  forms:
+    en: [faithfully flat morphisms]
+    vi: [các cấu xạ phẳng trung thành]
+  home: G13/11-flat-morphisms/02-flm-flat
+  prerequisites: [flat-morphism, faithfully-flat-module]
+  mathlib: none
+- id: generic-freeness
+  term:
+    en: generic freeness
+    vi: tính tự do tổng quát
+  forms:
+    en: []
+    vi: []
+  home: G13/11-flat-morphisms/04-flm-generic
+  prerequisites: [flat-module]
+  mathlib: none
+- id: flat-limit
+  term:
+    en: flat limit
+    vi: giới hạn phẳng
+  forms:
+    en: [flat limits]
+    vi: [các giới hạn phẳng]
+  home: G13/11-flat-morphisms/06-flm-limits
+  prerequisites: [flat-family]
+  mathlib: none
+- id: amitsur-complex
+  term:
+    en: Amitsur complex
+    vi: phức Amitsur
+  forms:
+    en: [Amitsur complexes]
+    vi: [các phức Amitsur]
+  home: G13/11-flat-morphisms/08-flm-descent
+  prerequisites: [faithfully-flat-module]
+  mathlib: none
+- id: descent-datum
+  term:
+    en: descent datum
+    vi: dữ liệu hạ xuống
+  forms:
+    en: [descent data]
+    vi: [các dữ liệu hạ xuống]
+  home: G13/11-flat-morphisms/08-flm-descent
+  prerequisites: [faithfully-flat-module]
+  mathlib: CategoryTheory.Pseudofunctor.DescentData
+- id: faithfully-flat-descent
+  term:
+    en: faithfully flat descent
+    vi: phép hạ xuống phẳng trung thành
+  forms:
+    en: []
+    vi: []
+  home: G13/11-flat-morphisms/08-flm-descent
+  prerequisites: [descent-datum, amitsur-complex]
+  mathlib: none
+- id: galois-descent
+  term:
+    en: Galois descent
+    vi: phép hạ xuống Galois
+  forms:
+    en: []
+    vi: []
+  home: G13/11-flat-morphisms/09-flm-galois
+  prerequisites: [faithfully-flat-descent, galois-group]
+  mathlib: none
+- id: form-of-scheme
+  term:
+    en: form of a scheme over a field extension
+    vi: dạng của một lược đồ trên một mở rộng trường
+  forms:
+    en: [form of a scheme, forms of a scheme]
+    vi: [dạng của một lược đồ, các dạng của một lược đồ]
+  home: G13/11-flat-morphisms/09-flm-galois
+  prerequisites: [galois-descent, fibre-product-of-schemes]
   mathlib: none
