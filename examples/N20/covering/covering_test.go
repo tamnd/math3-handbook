@@ -137,3 +137,63 @@ func TestAreas(t *testing.T) {
 	}
 	near(t, "many balls", 2/math.Sqrt(3), 1.1547, 4)
 }
+
+// TestExerciseRandom checks the table in the solution on random discs with radii between 0 and 0.1.
+func TestExerciseRandom(t *testing.T) {
+	for _, c := range []struct{ m, families, discs int }{{100, 3, 49}, {1000, 6, 76}, {10000, 6, 74}} {
+		d := Random(c.m, 1, 0, 0.1)
+		f := Greedy(d)
+		check(t, d, f)
+		if len(f) != c.families || chosen(f) != c.discs {
+			t.Errorf("m = %d: %d families with %d discs", c.m, len(f), chosen(f))
+		}
+	}
+	for start := int64(1); start <= 5; start++ {
+		if k := len(Greedy(Random(100, start, 0, 0.1))); k < 3 || k > 4 {
+			t.Errorf("start %d, m = 100: %d families", start, k)
+		}
+		for _, m := range []int{1000, 10000} {
+			if k := len(Greedy(Random(m, start, 0, 0.1))); k < 5 || k > 6 {
+				t.Errorf("start %d, m = %d: %d families", start, m, k)
+			}
+		}
+	}
+}
+
+// TestExerciseOrder compares the two orders for the discs with radius 3^-j around (3^-j, 0).
+func TestExerciseOrder(t *testing.T) {
+	const m = 20
+	var d []Disc
+	for j := 1; j <= m; j++ {
+		r := math.Pow(3, -float64(j))
+		d = append(d, Disc{r, 0, r})
+	}
+	if f := Greedy(d); len(f) != 1 || chosen(f) != 1 {
+		t.Errorf("largest first: %v", f)
+	}
+	for j := range d {
+		for i := j + 1; i < m; i++ { // the disc i is smaller, so it comes before j
+			if dist(d[i], d[j]) <= d[i].R {
+				t.Errorf("the disc %d covers the center %d", i, j)
+			}
+			if !meets(d, j, []int{i}) {
+				t.Errorf("the discs %d and %d do not meet", i, j)
+			}
+		}
+	}
+}
+
+// TestSolutionNumbers checks single numbers of the solutions.
+func TestSolutionNumbers(t *testing.T) {
+	s := math.Log(2) / math.Log(3)
+	near(t, "Reuleaux", 2-2*math.Sqrt(3)/math.Pi, 0.8973, 4)
+	near(t, "omega 3", Omega(3), 4.189, 3)
+	near(t, "omega 4", Omega(4), 4.935, 3)
+	near(t, "omega 5", Omega(5), 5.264, 3)
+	near(t, "2^-s", math.Pow(2, -s), 0.6458, 4)
+	near(t, "(9/7)^s", math.Pow(9.0/7, s), 1.172, 3)
+	near(t, "(3/4)^s", math.Pow(0.75, s), 0.8340, 4)
+	near(t, "(3/2)^s", math.Pow(1.5, s), 1.2915, 4)
+	near(t, "2/sqrt 3", 2/math.Sqrt(3), 1.155, 3)
+	near(t, "2/sqrt pi", 2/math.Sqrt(math.Pi), 1.128, 3)
+}

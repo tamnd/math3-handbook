@@ -13,7 +13,7 @@ Input: finitely many closed balls $\overline{B}(x_i, r_i)$. Output: families of 
 3. Otherwise choose it, and put it into the first family that has no ball that meets it. If there is no such family, begin a new one.
 :::
 
-For $m$ balls this takes at most $m^2$ tests of distance.
+For $m$ balls this takes at most $m^2$ tests of distance. The function `meets` tells if a disc meets a family.
 
 ```go file=examples/N20/covering/covering.go region=greedy
 // Disc is the closed disc with the center (X, Y) and the radius R.
@@ -48,16 +48,6 @@ next:
     }
     return families
 }
-
-// meets says if the disc i has a common point with a disc of the family f.
-func meets(d []Disc, i int, f []int) bool {
-    for _, k := range f {
-        if dist(d[i], d[k]) <= d[i].R+d[k].R {
-            return true
-        }
-    }
-    return false
-}
 ```
 
 ::: example ex:hcov-random-discs (Random discs)
@@ -80,9 +70,9 @@ The second part of the program counts the squares and the hexagons of a grid tha
 | squares | $2.4000$ | $2.0464$ | $2.0045$ | $2$ |
 | hexagons | $2.2000$ | $1.5940$ | $1.5448$ | $1.5396$ |
 
-The error is about proportional to $h$, because it comes from the pieces that meet the circle. By @thm:hcov-lebesgue no cover by small sets of any shape has a limit below $\frac4\pi = 1.2732$. Disjoint discs reach it only as a limit of infinitely many sizes.
+The error comes from the pieces that meet the circle. By @thm:hcov-lebesgue no cover by small sets of any shape has a limit below $\frac4\pi = 1.2732$.
 
 ::: check chk:hcov-computing
 1. Why does step 2 of @alg:hcov-greedy never leave a center uncovered?
-2. Change step 1 so that the smallest radius comes first. Which part of the proof breaks? Test it with the discs of radius $\frac1j$ around the points $\frac1j + \frac{1}{j^2}$ of the line, $j = 1, \dots, m$.
+2. Change step 1 so that the smallest radius comes first. Which of the two inequalities in @eq:hcov-choice breaks?
 :::

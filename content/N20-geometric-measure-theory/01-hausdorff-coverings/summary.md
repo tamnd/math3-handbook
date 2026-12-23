@@ -3,13 +3,12 @@ title: Summary
 ---
 
 - The measure $\mathcal{H}^s$ of this book is the measure of N6 times $\omega_s 2^{-s}$ (@def:hcov-hausdorff). Covers by balls give at most the factor $2^s$ more (@prop:hcov-spherical).
-- Steiner symmetrization keeps the volume and does not increase the diameter (@lem:hcov-steiner). So a ball has the largest volume among all sets of its diameter (@thm:hcov-isodiametric).
-- On $\mathbb{R}^n$ we have $\mathcal{H}^n = \mathcal{S}^n = |\cdot|$ for all sets (@thm:hcov-lebesgue).
+- Steiner symmetrization keeps the volume and does not increase the diameter (@lem:hcov-steiner). So a ball has the largest volume among all sets of its diameter (@thm:hcov-isodiametric). So $\mathcal{H}^n(A) = \mathcal{S}^n(A) = |A|$ on $\mathbb{R}^n$ (@thm:hcov-lebesgue).
 - Closed balls with bounded radii and with centers in a bounded set $A$ contain $9^n$ families of disjoint balls that together cover $A$ (@thm:hcov-besicovitch). So small disjoint balls fill any set up to a null set of a Radon measure (@thm:hcov-fill-radon).
 - The derivative $D_\mu \nu$ exists $\mu$-almost everywhere, and it is the density of the absolutely continuous part of $\nu$ (@thm:hcov-differentiation). Almost every point is a Lebesgue point (@cor:hcov-lebesgue-points).
 - Upper density $\ge t$ on $A$ gives $\mu(A) \ge t \, \mathcal{H}^s(A)$, and upper density $\le t$ gives $\mu(A) \le 2^s t \, \mathcal{H}^s(A)$ (@thm:hcov-density-comparison).
 - A set of locally finite measure has upper density between $2^{-s}$ and $1$ at almost all of its points (@cor:hcov-density-bounds). For the content the lower bound holds for every set (@prop:hcov-content-density).
-- A vector Radon measure is a unit vector field times its total variation (@prop:hcov-polar), and it is the same thing as a locally bounded functional on $C_c(\Omega; \mathbb{R}^N)$ (@thm:hcov-vector-riesz).
+- A vector Radon measure is a unit vector field times its total variation (@prop:hcov-polar). It is the same thing as a locally bounded functional on $C_c(\Omega; \mathbb{R}^N)$ (@thm:hcov-vector-riesz).
 - Local bounds give a weak-star convergent subsequence (@thm:hcov-weak-compactness). In the limit variation can get lost, but it cannot appear (@prop:hcov-weak-limits).
 
 ## Symbols

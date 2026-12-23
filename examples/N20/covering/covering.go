@@ -42,6 +42,8 @@ next:
 	return families
 }
 
+// endregion
+
 // meets says if the disc i has a common point with a disc of the family f.
 func meets(d []Disc, i int, f []int) bool {
 	for _, k := range f {
@@ -51,8 +53,6 @@ func meets(d []Disc, i int, f []int) bool {
 	}
 	return false
 }
-
-// endregion
 
 // Random gives m discs with centers in the unit square and radii between a and
 // b, from the generator x -> 48271 x mod 2^31 - 1 with the given start.

@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-$\mathcal{H}^s$ has the constant of @def:hcov-hausdorff, and $C$ is the middle thirds Cantor set with $s = \log 2 / \log 3$ where the letter $s$ has no other value.
+$C$ is the middle thirds Cantor set, and in the exercises on $C$ we have $s = \log 2 / \log 3$.
 
 ::: exercise exr:hcov-omega {level=1}
 Compute $\omega_n$ for $n = 1, \dots, 5$ from @eq:hcov-omega, with $\Gamma(\frac12) = \sqrt\pi$ and $\Gamma(x + 1) = x \Gamma(x)$. Show that $\omega_{n+2} = \frac{2\pi}{n+2} \, \omega_n$.
@@ -37,7 +37,7 @@ Let $A = \{ 1, 2, 3, \dots \}$, and let $\mathcal{F}$ be the family of the inter
 :::
 
 ::: exercise exr:hcov-jung {level=2}
-Let $A \subset \mathbb{R}^n$ be a set of diameter $1$, for example a convex one. We show that $A$ lies in a closed ball of radius $\sqrt{n / (2n + 2)}$. Let $K$ be the closure of $A$.
+Let $A \subset \mathbb{R}^n$ be a set of diameter $1$, convex or not. We show that $A$ lies in a closed ball of radius $\sqrt{n / (2n + 2)}$. Let $K$ be the closure of $A$.
 
 1. Show that there is a closed ball of least radius $\varrho$ that contains $K$. Shift its center to $0$.
 2. Show that $0$ is a convex combination $\sum_{i=1}^m \lambda_i x_i$ of points $x_i \in K$ with $|x_i| = \varrho$ and $m \le n + 1$.
@@ -61,7 +61,7 @@ Let $L \subset \mathbb{R}^2$ be a line and $\mu = \mathcal{H}^1 \llcorner L$.
 :::
 
 ::: exercise exr:hcov-different-densities {level=2}
-Let $\mu = \mathcal{H}^s \llcorner C$. Show that $\Theta^s_*(\mu, x) < \Theta^{*s}(\mu, x)$ for every $x \in C$. Consider first the end points of the intervals of the construction, then the other points.
+Let $\mu = \mathcal{H}^s \llcorner C$. Show that $\Theta^s_*(\mu, x) < \Theta^{*s}(\mu, x)$ for every $x \in C$. Consider first the end points of the intervals of the construction.
 :::
 
 ::: exercise exr:hcov-spherical-segment {level=2}

@@ -2,7 +2,7 @@
 title: The isodiametric inequality
 ---
 
-N6 stated the exact constant between Hausdorff measure and volume and did not prove it. The missing step is a theorem about one set. We prove it with a construction that makes a set rounder step by step.
+N6 stated the exact constant between Hausdorff measure and volume without a proof. The missing step is a theorem about one set. The proof makes the set rounder step by step.
 
 ## A set of diameter d is not in a ball of diameter d
 
@@ -26,7 +26,7 @@ Now symmetrize the kite in the direction $(1, 0)$. Its chord at the height $y$ h
 :::
 
 ::: figure fig:hcov-steiner {fig=n20-hcov-steiner width=0.95}
-Steiner symmetrization in the vertical direction. The chord of the triangle over $x = 2$ has the length $2$. It moves down along its line until its midpoint is on the horizontal axis. All chords together form the kite. The longest side of the triangle, $4.243$, is longer than the longest distance in the kite, $4$.
+Steiner symmetrization in the vertical direction. The chord of the triangle over $x = 2$ has the length $2$. It moves along its line until its midpoint is on the horizontal axis. The diameter falls from $4.243$ to $4$.
 :::
 
 ::: lemma lem:hcov-steiner (Volume and diameter)
@@ -44,9 +44,7 @@ Now let $x_k + t_k e \in A^s$ converge to $x + te$. Then $x \in P$ and $|t| = \l
 
 *Part 2.* Let $x + te$ and $y + ue$ be points of $A^s$. Let $a$ and $b$ be the least and the greatest number in $A_x$, and let $c$ and $d$ be those of $A_y$. Then $|t| \le \frac12 (b - a)$ and $|u| \le \frac12 (d - c)$, so
 $$ |t - u| \le \tfrac12 \big( (b - a) + (d - c) \big) = \tfrac12 \big( (b - c) + (d - a) \big) \le \max(b - c, d - a) . $$ {#eq:hcov-chords}
-Suppose that the maximum is $b - c$. The points $x + be$ and $y + ce$ belong to $A$, so
-$$ |x - y|^2 + (t - u)^2 \le |x - y|^2 + (b - c)^2 \le (\operatorname{diam} A)^2 . $$
-If the maximum is $d - a$, use $x + ae$ and $y + de$.
+Suppose that the maximum is $b - c$. The points $x + be$ and $y + ce$ belong to $A$, so $|x - y|^2 + (t - u)^2 \le |x - y|^2 + (b - c)^2 \le (\operatorname{diam} A)^2$. If the maximum is $d - a$, use $x + ae$ and $y + de$.
 
 *Part 3.* The first statement follows from @eq:hcov-steiner. Let $R$ be the reflection in $v^\perp$. It maps $e^\perp$ to itself and keeps $e$. If $R(A) = A$, then $A_{Rx} = A_x$ for all $x \in e^\perp$, and so $R(A^s) = A^s$.
 :::
@@ -63,19 +61,17 @@ where $|A|$ is the outer Lebesgue measure and $\operatorname{diam} \varnothing =
 For the empty set and for an unbounded set there is nothing to show. Otherwise the closure $K$ of $A$ is compact, it has the same diameter, and $|A| \le |K|$. Symmetrize $K$ in the direction $e_1$, the result in the direction $e_2$, and so on up to $e_n$. By @lem:hcov-steiner the last set $K'$ is compact with $|K'| = |K|$ and $\operatorname{diam} K' \le \operatorname{diam} K$. Each step keeps the symmetries of the steps before it, so $K'$ is symmetric for all $n$ reflections $x_i \mapsto -x_i$. Together they give $K' = -K'$. So $2|x| \le \operatorname{diam} K'$ for every $x \in K'$, and $K'$ lies in the ball with the radius $\frac12 \operatorname{diam} K$ around $0$. Hence $|A| \le |K'| \le \omega_n (\frac12 \operatorname{diam} A)^n$.
 :::
 
-This is the **isodiametric inequality**: among all sets with a given diameter the ball has the largest volume. The volume alone does not decide the shape of the set, since we can remove a null set from the ball. Among compact convex sets only balls give equality (@exr:hcov-isodiametric-equality).
+This is the **isodiametric inequality**: among all sets with a given diameter the ball has the largest volume. Among compact convex sets only balls give equality (@exr:hcov-isodiametric-equality).
 
 ::: example ex:hcov-reuleaux (The triangle of Reuleaux)
-Draw an equilateral triangle with side $1$, and around each corner the disc with radius $1$. The intersection of the three discs is the *triangle of Reuleaux*. It consists of the triangle and three caps. Each disc sector with the angle $\frac\pi3$ has the area $\frac\pi6$, so each cap has the area $\frac\pi6 - \frac{\sqrt3}4$, and the total area is
-$$ \frac{\sqrt3}4 + 3 \Big( \frac\pi6 - \frac{\sqrt3}4 \Big) = \frac{\pi - \sqrt3}2 = 0.7048 . $$ {#eq:hcov-reuleaux}
-Its diameter is $1$, and between two parallel lines that touch it the distance is always $1$. The disc has the same two properties and the area $\frac\pi4 = 0.7854$. In the count of @ex:hcov-four-numbers the triangle of Reuleaux gives $1/0.7048 = 1.419$.
+Draw an equilateral triangle with side $1$, and around each corner the disc with radius $1$. The intersection of the three discs is the *triangle of Reuleaux*. It consists of the triangle and three caps. Each disc sector with the angle $\frac\pi3$ has the area $\frac\pi6$, so each cap has the area $\frac\pi6 - \frac{\sqrt3}4$, and the total area is $\frac{\sqrt3}4 + 3 ( \frac\pi6 - \frac{\sqrt3}4 ) = \frac{\pi - \sqrt3}2 = 0.7048$. Its diameter is $1$, and between two parallel lines that touch it the distance is always $1$. The disc has the same two properties and the area $\frac\pi4 = 0.7854$. Its number $d^2/a$ in @ex:hcov-four-numbers would be $1/0.7048 = 1.419$.
 :::
 
 ::: figure fig:hcov-isodiametric {fig=n20-hcov-isodiametric width=0.95}
-Six sets of diameter $1$ with their areas. The square has less area than the regular pentagon, and the regular pentagon has more than the regular hexagon. The triangle of Reuleaux has the diameter $1$ in every direction, but only $90$ percent of the area of the disc.
+Six sets of diameter $1$ with their areas. The triangle of Reuleaux has the diameter $1$ in every direction, but only $90$ percent of the area of the disc.
 :::
 
-@fig:hcov-isodiametric compares six sets. More corners do not always help. The hexagon has three pairs of corners at the distance $1$, and the pentagon has five.
+@fig:hcov-isodiametric compares six sets. More corners do not always help: the regular pentagon has more area than the regular hexagon.
 
 ::: check chk:hcov-isodiametric
 1. Symmetrize the segment from $(0, 0)$ to $(1, 1)$ in the direction $(0, 1)$. What are the length and the diameter before and after?
