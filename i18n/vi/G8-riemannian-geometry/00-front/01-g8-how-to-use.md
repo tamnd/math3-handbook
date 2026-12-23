@@ -22,7 +22,7 @@ Mười hai chương của cuốn sách này, với tên gọi ngắn, trong cá
 
 Một mêtric Riemann cho mỗi không gian tiếp xúc của một đa tạp một tích trong, và nhờ đó nó đo độ dài và góc. Mọi thứ khác trong cuốn sách này đến từ nó: đường thẳng, khoảng cách, thể tích và độ cong. Thuyết tương đối rộng dùng cùng những ý tưởng này cho không gian và thời gian. Một cánh tay robot, một tập ảnh hay một họ phân phối xác suất cũng thường là một không gian cong. Để tìm một trung bình hay một đường ngắn nhất trong đó, ta cần các công cụ của cuốn sách này.
 
-Câu hỏi chính của cuốn sách đi từ nhỏ đến lớn. Độ cong là một con số mà bạn có thể tính ở gần một điểm. Nó nói gì về toàn bộ không gian? Độ cong dương khép không gian lại. Độ cong không bao giờ dương tháo cuộn không gian ra, nên phủ phổ dụng của nó là một bản sao của $\mathbb{R}^n$. Độ cong nằm giữa hai cận làm cho các tam giác mảnh hơn hoặc béo hơn các tam giác của một không gian đã biết. Độ cong không đổi chỉ để lại một danh sách các thương của ba mô hình.
+Câu hỏi chính của cuốn sách đi từ nhỏ đến lớn. Độ cong là một con số mà bạn có thể tính ở gần một điểm. Nó nói gì về toàn bộ không gian? Độ cong dương khép không gian lại. Độ cong không bao giờ dương tháo cuộn không gian ra, nên phủ phổ dụng của nó là một bản sao của $\mathbb{R}^n$. Độ cong nằm giữa hai cận làm cho các tam giác mảnh hơn hoặc béo hơn các tam giác của một không gian đã biết. Độ cong hằng chỉ để lại một danh sách các thương của ba mô hình.
 
 Khi học xong cuốn sách, bạn có thể:
 
