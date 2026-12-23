@@ -1,0 +1,5 @@
+title: Absolute values and Ostrowski's theorem
+budget: 33
+concepts: [valued-field, place-of-field, residue-field-valued, weak-approximation-theorem, gauss-norm, ostrowski-complete-fields]
+figures: [t5-labs-opening, t5-labs-discs, t5-labs-triangles, t5-labs-tree, t5-labs-same-ring, t5-labs-approximation, t5-labs-places, t5-labs-gauss-norm, t5-labs-archimedean]
+sources: [cassels1986, neukirch1999, gouvea1997, kurschak1913, ostrowski1913, ostrowski1916, artinwhaples1945, dedekindweber1882, krull1932, mathlib2026]
