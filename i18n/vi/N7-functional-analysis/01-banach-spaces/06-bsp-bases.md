@@ -1,7 +1,7 @@
 ---
 title: Tính khả li và cơ sở
 source: content/N7-functional-analysis/01-banach-spaces/06-bsp-bases.md
-source_hash: "6a0bd751"
+source_hash: "1e8da29c"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,10 +28,16 @@ Các không gian $\ell^\infty$ và $L^\infty[0, 1]$ không khả li.
 Trường hợp $\ell^\infty$ là @thm:mtop-linf-not-separable. Trong $L^\infty[0, 1]$, lấy các hàm $f_t = \mathbf{1}_{[0, t]}$ với $0 < t \le 1$. Với $s < t$, $|f_t - f_s| = 1$ trên khoảng $(s, t]$ có độ đo dương, nên $\lVert f_t - f_s \rVert_\infty = 1$. Vậy các hình cầu mở bán kính $\frac12$ quanh các $f_t$ là rời nhau. Một tập trù mật có một điểm trong mỗi hình cầu trong số không đếm được các hình cầu này, nên nó không đếm được.
 :::
 
+::: lean prop:bsp-ellinfty-nonseparable
+:::
+
 ## Cơ sở Schauder
 
 ::: definition def:bsp-schauder-basis (Cơ sở Schauder)
 Một dãy $(e_n)_{n \ge 1}$ trong một không gian Banach $X$ là một **cơ sở Schauder** nếu mỗi $x \in X$ có đúng một khai triển $x = \sum_{n = 1}^\infty a_n e_n$ với các $a_n$ thực, trong đó chuỗi hội tụ theo chuẩn.
+:::
+
+::: lean def:bsp-schauder-basis
 :::
 
 Thứ tự các số hạng là quan trọng, vì chuỗi không nhất thiết hội tụ tuyệt đối. Các vectơ đơn vị $e_n$ tạo thành một cơ sở Schauder của $\ell^p$ với $p < \infty$ và của $c_0$. Tổng riêng $\sum_{n \le N} x_n e_n$ sai khác $x$ một phần đuôi của $x$, mà phần đuôi này dần về $0$. Các hệ số là duy nhất, vì số hạng thứ $k$ của một tổng $\sum a_n e_n$ hội tụ theo chuẩn là $a_k$. Trong $\ell^\infty$ các vectơ đơn vị không phải là một cơ sở: mỗi tổ hợp hữu hạn của chúng có khoảng cách ít nhất là $1$ đến $\mathbf{1} = (1, 1, \ldots)$.
@@ -70,6 +76,9 @@ Hệ Faber-Schauder là một cơ sở Schauder của $C[0, 1]$. Các hệ số 
 3. Với tính duy nhất, cho một chuỗi $b_0 + b_1 x + \sum b_{j,k} h_{j,k}$ theo thứ tự của hệ hội tụ đều về $0$. Mọi hàm lều đều triệt tiêu tại $0$ và $1$, nên $b_0 = 0$ và $b_0 + b_1 = 0$. Tại trung điểm $t = (2k + 1) 2^{-j-1}$ của $h_{j,k}$, mỗi hàm lều đứng sau đều triệt tiêu. Một hàm lều $h_{j,k'}$ với $k' > k$ bằng $0$ ngoài $[k' 2^{-j}, (k' + 1) 2^{-j}]$, khoảng không chứa $t$. Một hàm lều ở mức $j' > j$ bằng $0$ tại $t$, vì $t$ là một bội của $2^{-j'}$. Vậy giá trị của chuỗi tại $t$ là $b_{j,k}$ cộng các số hạng đứng trước. Bằng quy nạp theo thứ tự, mọi hệ số đều bằng $0$. Áp dụng điều này cho hiệu của hai khai triển của $f$.
 :::
 
+::: lean thm:bsp-faber-schauder
+:::
+
 Thuật toán tính các hệ số của các mức dưới $n$ từ $2^n + 1$ giá trị $f(m/2^n)$.
 
 ::: algorithm alg:bsp-faber (Các hệ số Faber-Schauder)
@@ -106,6 +115,9 @@ Một không gian Banach có một cơ sở Schauder thì khả li.
 
 ::: proof
 Cho $(e_n)$ là một cơ sở Schauder của $X$. Các tổng hữu hạn $\sum_{n \le N} q_n e_n$ với các $q_n$ hữu tỉ tạo thành một tập đếm được $D$. Cho $x = \sum a_n e_n$ và $\varepsilon > 0$, lấy $N$ với $\lVert x - \sum_{n \le N} a_n e_n \rVert < \varepsilon/2$. Rồi lấy các số hữu tỉ $q_n$ với $|a_n - q_n| \, \lVert e_n \rVert < \varepsilon/(2N)$ với $n \le N$. Bất đẳng thức tam giác cho $\lVert x - \sum_{n \le N} q_n e_n \rVert < \varepsilon$, nên $D$ trù mật.
+:::
+
+::: lean thm:bsp-basis-separable
 :::
 
 Vậy $\ell^\infty$ và $L^\infty[0, 1]$ không có cơ sở Schauder. Trong cuốn sách năm 1932 của mình, Banach hỏi liệu mỗi không gian Banach khả li có một cơ sở Schauder hay không [@banach1932]. Năm 1973, Enflo trả lời là không [@enflo1973]. Ông dựng một không gian Banach khả li không có tính chất yếu hơn sau đây. Một không gian Banach $X$ có **tính chất xấp xỉ** nếu nó có tính chất sau với mỗi tập compact $K \subseteq X$ và mỗi $\varepsilon > 0$. Có một toán tử bị chặn $T$ trên $X$ có ảnh hữu hạn chiều và $\lVert T x - x \rVert < \varepsilon$ với mọi $x \in K$. Một không gian có cơ sở Schauder thì có tính chất xấp xỉ. Chứng minh chặn các ánh xạ tổng riêng bằng định lý ánh xạ mở và nguyên lý bị chặn đều của Chương 5, và ở đây ta chỉ phát biểu kết quả.

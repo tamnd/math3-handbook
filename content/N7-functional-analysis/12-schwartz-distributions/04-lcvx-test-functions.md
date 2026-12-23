@@ -21,6 +21,9 @@ Part 1. Let $P_0 = 1$ and $P_{k+1}(s) = s^2 \big( P_k(s) - P_k'(s) \big)$. With 
 Part 2 follows from the chain rule, and from $h(t) > 0$ exactly for $t > 0$.
 :::
 
+::: lean prop:lcvx-bump
+:::
+
 On $\mathbb{R}$, $\psi(x) = e^{-1/(1 - x^2)}$ for $|x| < 1$. Near $0$, $\psi(x) = e^{-1} e^{-x^2 - x^4 - \cdots}$, so $\psi'(0) = 0$ and $\psi''(0) = -2/e$. @fig:lcvx-bump shows $\psi$ and its first two derivatives.
 
 ::: figure fig:lcvx-bump {fig=n7-lcvx-bump width=0.95}
@@ -37,6 +40,9 @@ The support $\operatorname{supp} f$ of a continuous function $f$ on $\Omega$ is 
 A **smooth function with compact support** on $\Omega$ is a function $\varphi \in C^\infty(\Omega)$ whose support is a compact subset of $\Omega$. These functions form the space $C_c^\infty(\Omega)$. For a compact set $K \subseteq \Omega$, $\mathcal{D}_K$ is the subspace of the $\varphi$ with $\operatorname{supp} \varphi \subseteq K$, with the norms
 $$ p_m(\varphi) = \max_{|\alpha| \le m} \sup_{x \in \Omega} |\partial^\alpha \varphi(x)| \qquad (m = 0, 1, 2, \ldots) . $$ {#eq:lcvx-pm}
 The **space of test functions** $\mathcal{D}(\Omega)$ is $C_c^\infty(\Omega)$ with the following convergence. A sequence $\varphi_j \to \varphi$ in $\mathcal{D}(\Omega)$ if there is one compact set $K \subseteq \Omega$ with $\operatorname{supp} \varphi_j \subseteq K$ for all $j$, and $\partial^\alpha \varphi_j \to \partial^\alpha \varphi$ uniformly for each multi-index $\alpha$.
+:::
+
+::: lean def:lcvx-test-function
 :::
 
 So $\varphi_j \to \varphi$ in $\mathcal{D}(\Omega)$ exactly when all $\varphi_j$ and $\varphi$ lie in one $\mathcal{D}_K$ and converge in its topology. Each $\mathcal{D}_K$ is a Fréchet space, by the proof of @exr:lcvx-smooth-complete with partial derivatives.
@@ -69,6 +75,9 @@ $$ |\varphi * \rho_\varepsilon(x) - \varphi(x)| \le \int |\varphi(x - y) - \varp
 which tends to $0$ because $\varphi$ is uniformly continuous. For smooth $\varphi$, differentiating $\int \varphi(x - y) \, \rho_\varepsilon(y) \, dy$ gives $\partial^\alpha (\varphi * \rho_\varepsilon) = (\partial^\alpha \varphi) * \rho_\varepsilon \to \partial^\alpha \varphi$ uniformly. For $\varepsilon \le 1$ all supports lie in $(\operatorname{supp} \varphi)_1$.
 
 Part 3. N6 proved the density for $\Omega = \mathbb{R}^n$ with @thm:lsp-dense. For general $\Omega$, let $K_j$ be the set of the $x \in \Omega$ with $|x| \le j$ and distance at least $1/j$ from $\mathbb{R}^n \setminus \Omega$; for $\Omega = \mathbb{R}^n$, $K_j$ is the ball $|x| \le j$. The $K_j$ are compact, they increase, and their union is $\Omega$. Let $f \in L^p(\Omega)$ and $\eta > 0$. By dominated convergence, $g = f \mathbf{1}_{K_j}$ has $\lVert f - g \rVert_p < \eta$ for some $j$. By part 1 and @prop:lsp-mollify, for small $\varepsilon < 1/(2 j)$ the function $g * \rho_\varepsilon$ is smooth with support in $(K_j)_\varepsilon \subseteq \Omega$, and $\lVert g * \rho_\varepsilon - g \rVert_p < \eta$. For continuous $\varphi$ with compact support $K \subseteq \Omega$, take $\varepsilon$ less than half the distance from $K$ to $\mathbb{R}^n \setminus \Omega$ (any $\varepsilon$ if $\Omega = \mathbb{R}^n$), and use part 2.
+:::
+
+::: lean thm:lcvx-mollifier-density
 :::
 
 @fig:lcvx-mollifier shows part 1 for a step function with three jumps. Each mollified function differs from the step function only within $\varepsilon$ of the jumps.

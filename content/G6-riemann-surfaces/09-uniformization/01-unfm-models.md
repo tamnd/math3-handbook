@@ -18,6 +18,9 @@ The sphere $\mathbb{P}^1$, the plane $\mathbb{C}$ and the unit disc $\mathbb{D}$
 3. We use @thm:rsurf-automorphisms. An automorphism of $\mathbb{P}^1$ is a Möbius map $\frac{az + b}{cz + d}$. If $c = 0$, it fixes $\infty$. If $c \neq 0$, the equation $c z^2 + (d - a) z - b = 0$ has a root in $\mathbb{C}$, and the root is a fixed point. An automorphism of $\mathbb{C}$ is $az + b$ with $a \neq 0$. If $a \neq 1$, it fixes $\frac{b}{1 - a}$.
 :::
 
+::: lean prop:unfm-models
+:::
+
 The plane and the disc are homeomorphic, for example by $z \mapsto z/(1 + |z|)$ from $\mathbb{C}$ onto $\mathbb{D}$. So topology does not tell them apart, but the complex structure does. The disc has bounded holomorphic functions that are not constant, and the plane has none. The automorphisms show the same difference. Those of $\mathbb{P}^1$, of $\mathbb{C}$ and of $H$ are given by $3$ complex numbers, $2$ complex numbers and $3$ real numbers.
 
 ## The plan of the proof

@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/N2-multivariable-calculus/16-differential-forms/05-df-pullback.md
-source_hash: "e16a76f0"
+source_hash: "a7a9fbbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $U \subseteq \mathbb{R}^m$ và $V \subseteq \mathbb{R}^n$ là các tập m�
 **Kéo lùi** của một $k$-dạng $\omega = \sum_I a_I \, dy_I$ trên $V$ bởi $\boldsymbol{\varphi}$ là $k$-dạng trên $U$
 $$ \boldsymbol{\varphi}^{*} \omega = \sum_I (a_I \circ \boldsymbol{\varphi}) \; d\varphi_{i_1} \wedge \dots \wedge d\varphi_{i_k} , \qquad d\varphi_i = \sum_{j=1}^{m} \frac{\partial \varphi_i}{\partial x_j} \, dx_j . $$ {#eq:df-pullback}
 Với một hàm $f$ trên $V$, $\boldsymbol{\varphi}^{*} f = f \circ \boldsymbol{\varphi}$.
+:::
+
+::: lean def:pullback-form
 :::
 
 Vậy ta thế $\mathbf{y} = \boldsymbol{\varphi}(\mathbf{x})$ vào các hệ số và thay $dy_i$ bởi $d\varphi_i$. Giá trị của $d\varphi_i$ trên một vectơ $\mathbf{v}$ là tọa độ thứ $i$ của $D\boldsymbol{\varphi}(\mathbf{x}) \, \mathbf{v}$. Cùng với phần 3 của @prop:df-wedge-rules, điều này cho ý nghĩa của phép kéo lùi:

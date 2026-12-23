@@ -1,7 +1,7 @@
 ---
 title: Đường cong phẳng afin trơn
 source: content/G6-riemann-surfaces/01-riemann-surfaces/06-rsurf-affine-curves.md
-source_hash: "944265a5"
+source_hash: "87d518c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mặt của $\sqrt{z}$ là tập $w^2 = z$ trong $\mathbb{C}^2$. Còn nhiều m�
 
 ::: definition def:rsurf-affine-curve (Đường cong phẳng afin trơn)
 Cho $F \in \mathbb{C}[x, y]$ là một đa thức khác hằng, và cho $C = \{ (x, y) \in \mathbb{C}^2 : F(x, y) = 0 \}$. Một điểm của $C$ là điểm kỳ dị nếu cả $F_x$ và $F_y$ đều triệt tiêu tại đó. Tập $C$ là một **đường cong phẳng afin trơn** nếu nó không có điểm kỳ dị, nghĩa là nếu $F$, $F_x$ và $F_y$ không có không điểm chung trong $\mathbb{C}^2$.
+:::
+
+::: lean def:rsurf-affine-curve
 :::
 
 Parabol $y = x^2$ và đường tròn $x^2 + y^2 = 1$ là trơn. Đường cong $y^2 = x^3$ có một điểm kỳ dị tại $(0, 0)$, một điểm lùi, và $y^2 = x^2 (x + 1)$ có một điểm kỳ dị tại $(0, 0)$, một điểm nút. Một đường cong không rỗng: nếu $F$ có bậc $m \ge 1$ theo $y$ thì với hầu hết các giá trị của $x$, đa thức $F(x, y)$ có một nghiệm $y$. Nếu $m = 0$, hãy đổi chỗ $x$ và $y$.

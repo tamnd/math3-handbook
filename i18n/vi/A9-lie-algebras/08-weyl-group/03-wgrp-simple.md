@@ -1,7 +1,7 @@
 ---
 title: "Các phép phản xạ đơn"
 source: content/A9-lie-algebras/08-weyl-group/03-wgrp-simple.md
-source_hash: "3c6ac25e"
+source_hash: "d02a0394"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Nhóm $W$ được định nghĩa bằng mọi phép phản xạ. Một cơ sở
 Cho $\Delta = \{\alpha_1, \dots, \alpha_\ell\}$ là một cơ sở nghiệm của $\Phi$. Mỗi **phép phản xạ đơn** của $\Delta$ là một $s_i = s_{\alpha_i}$ với $1 \leq i \leq \ell$.
 :::
 
+::: lean def:wgrp-simple-reflection
+:::
+
 ## Một phép phản xạ đơn chỉ đưa một nghiệm dương ra ngoài
 
 ::: lemma lem:wgrp-simple-permutes (Một phép phản xạ đơn và các nghiệm dương)
@@ -20,6 +23,9 @@ Phép phản xạ đơn $s_i$ gửi $\alpha_i$ đến $-\alpha_i$, và nó hoán
 
 ::: proof
 Cho $\beta = \sum_j k_j\alpha_j$ là một nghiệm dương với $\beta \neq \alpha_i$. Theo (R2), $\beta$ không phải là một bội của $\alpha_i$. Vậy có $j \neq i$ với $k_j > 0$. Nghiệm $s_i(\beta) = \beta - \langle\beta, \alpha_i\rangle\alpha_i$ có cùng hệ số $k_j > 0$ tại $\alpha_j$. Theo (B2) nó là một nghiệm dương. Nó không phải là $\alpha_i$, vì $k_j \neq 0$. Vậy $s_i$ đưa tập hữu hạn $\Phi^+ \setminus \{\alpha_i\}$ vào chính nó, và nó là đơn ánh.
+:::
+
+::: lean lem:wgrp-simple-permutes
 :::
 
 Với các buồng điều này có nghĩa như sau. Cho $\gamma \in C$. Với một nghiệm dương $\beta \neq \alpha_i$ ta có $(s_i\gamma, \beta) = (\gamma, s_i\beta) > 0$, và $(s_i\gamma, \alpha_i) < 0$. Vậy $C$ và $s_iC$ nằm cùng phía của mọi gương trừ gương của $\alpha_i$. @exr:wgrp-simple-permutes đi theo chiều ngược lại và chứng minh bổ đề từ hình vẽ các buồng.

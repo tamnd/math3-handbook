@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm toàn phần
 source: content/N2-multivariable-calculus/04-total-derivative/03-tot-derivative.md
-source_hash: "66de6a9d"
+source_hash: "bef4e80d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ theo @prop:linear-approximation. Ánh xạ $h \mapsto f'(a)h$ là tuyến tính,
 Cho $\mathbf{f} \colon U \to \mathbb{R}^m$ và $\mathbf{a} \in U$. Ánh xạ $\mathbf{f}$ khả vi tại $\mathbf{a}$ nếu có một ánh xạ tuyến tính $T \colon \mathbb{R}^n \to \mathbb{R}^m$ sao cho
 $$ \lim_{\mathbf{h} \to \mathbf{0}} \frac{\lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h} \rVert}{\lVert \mathbf{h} \rVert} = 0 . $$ {#eq:tot-derivative}
 Khi đó $T$ là **đạo hàm toàn phần** của $\mathbf{f}$ tại $\mathbf{a}$, và ta viết $D\mathbf{f}(\mathbf{a}) = T$. Ánh xạ $\mathbf{f}$ khả vi trên $U$ nếu nó khả vi tại mọi điểm của $U$.
+:::
+
+::: lean def:total-derivative
 :::
 
 Giới hạn này là giới hạn của một hàm của $\mathbf{h}$ theo nghĩa của @def:top-function-limit. Nó được lấy trên các $\mathbf{h} \ne \mathbf{0}$ với $\mathbf{a} + \mathbf{h} \in U$, và các $\mathbf{h}$ này lấp đầy một hình cầu nhỏ quanh $\mathbf{0}$ đã bỏ tâm. Giống như trong N1, @eq:tot-derivative nói rằng
@@ -63,6 +66,9 @@ $$ \Big\lVert \frac{\mathbf{f}(\mathbf{a} + t\mathbf{u}) - \mathbf{f}(\mathbf{a}
 Khi $t \to 0$ ta có $\mathbf{h} \to \mathbf{0}$, và vế phải dần tới 0 theo @eq:tot-derivative.
 :::
 
+::: lean prop:tot-directional-linear
+:::
+
 Bây giờ các ví dụ của @sec:tot-not-enough đã được giải quyết. Hàm $f$ của @ex:tot-bad-function không khả vi tại gốc tọa độ, vì phần lớn các đạo hàm theo hướng của nó không tồn tại tại đó. Hàm $g$ của @ex:tot-all-directions cũng không khả vi tại gốc tọa độ, vì $\mathbf{u} \mapsto D_{\mathbf{u}} g(0, 0)$ không tuyến tính. Kết quả tiếp theo cho một lý do thứ ba cho cả hai.
 
 ::: proposition prop:differentiable-continuous-rn (Ánh xạ khả vi thì liên tục)
@@ -73,6 +79,9 @@ Nếu $\mathbf{f}$ khả vi tại $\mathbf{a}$, thì $\mathbf{f}$ liên tục t�
 Theo @eq:tot-remainder và chuẩn toán tử của @def:operator-norm,
 $$ \lVert \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) \rVert \le \lVert D\mathbf{f}(\mathbf{a})\mathbf{h} \rVert + \lVert \mathbf{h} \rVert \, \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \le \big( \lVert D\mathbf{f}(\mathbf{a}) \rVert + \lVert \boldsymbol{\varepsilon}(\mathbf{h}) \rVert \big) \lVert \mathbf{h} \rVert , $$
 và vế phải dần tới 0 khi $\mathbf{h} \to \mathbf{0}$.
+:::
+
+::: lean prop:differentiable-continuous-rn
 :::
 
 ## Các quy tắc
@@ -87,6 +96,9 @@ $$ D(\mathbf{f} + \mathbf{g})(\mathbf{a}) = D\mathbf{f}(\mathbf{a}) + D\mathbf{g
 
 ::: proof
 Một ánh xạ tuyến tính $T \colon \mathbb{R}^n \to \mathbb{R}^m$ có các tọa độ tuyến tính $T_1, \dots, T_m$, và mỗi danh sách các ánh xạ tuyến tính $T_i \colon \mathbb{R}^n \to \mathbb{R}$ cho một $T$ như vậy. Với một vectơ $\mathbf{y} \in \mathbb{R}^m$ ta có $|y_i| \le \lVert \mathbf{y} \rVert \le |y_1| + \dots + |y_m|$. Ta áp dụng điều này cho $\mathbf{y} = \mathbf{f}(\mathbf{a} + \mathbf{h}) - \mathbf{f}(\mathbf{a}) - T\mathbf{h}$, với các tọa độ $y_i = f_i(\mathbf{a} + \mathbf{h}) - f_i(\mathbf{a}) - T_i\mathbf{h}$. Vậy thương trong @eq:tot-derivative dần tới 0 khi và chỉ khi cùng thương đó cho mỗi tọa độ dần tới 0.
+:::
+
+::: lean prop:tot-coordinates
 :::
 
 ::: remark rem:tot-names (Các tên gọi khác)

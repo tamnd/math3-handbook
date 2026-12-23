@@ -12,6 +12,9 @@ We write $[x : y : z]$ for the points of $\mathbb{P}^2$ and $S = k[x, y, z]$. Th
 Let $d \ge 1$. An **algebraic plane curve** of degree $d$ is a nonzero form $F \in S_d$ up to a constant factor: $F$ and $cF$ with $c \ne 0$ in $k$ are the same curve. Its *points* are the points of $V(F) \subseteq \mathbb{P}^2$. Let $F = cF_1^{e_1} \cdots F_r^{e_r}$ with irreducible forms $F_i$, no two of them proportional. The curves $F_i$ are the *components* of the curve, and $e_i$ is the *multiplicity of the component* $F_i$. If $e_i \ge 2$, we call $F_i$ a *repeated component* and also a repeated factor.
 :::
 
+::: lean def:pcrv-curve
+:::
+
 We say "the curve $F$" or "the curve $y^2z = x^3$". An affine equation $f(x, y) = 0$ with $f$ not constant stands for the curve given by the homogenization $f^{\mathrm{h}}$. In the other direction $f(x, y) = F(x, y, 1)$ is the dehomogenization. It loses only the factors $z$ of $F$ (@lem:pvar-homogenization). A curve of degree $1$, $2$, $3$, $4$ is a line, a conic, a cubic, a quartic.
 
 When does the set $V(F)$ determine the curve? By @prop:avar-hypersurface, applied in $\mathbb{A}^3$ to the affine cone, the ideal of $V(F)$ is

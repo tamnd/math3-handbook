@@ -1,7 +1,7 @@
 ---
 title: "Đa thức Bernoulli và các giá trị zeta tại số chẵn"
 source: content/N8-fourier-analysis/03-l2-theory/07-ltwo-sums.md
-source_hash: "ec4b6c7e"
+source_hash: "6efd68d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ hội tụ tuyệt đối và đều.
 Đổi biến $\theta = 2\pi x$, ta được $\hat g_k(n) = \int_0^1 B_k(x) e^{-2\pi i n x} \, dx$, và $\hat g_k(0) = 0$ theo @eq:ltwo-bernoulli-polynomials. Cho $n \ne 0$ và lấy tích phân từng phần:
 $$ \hat g_k(n) = \Big[ \frac{B_k(x) e^{-2\pi i n x}}{-2\pi i n} \Big]_0^1 + \frac{k}{2\pi i n} \, \hat g_{k-1}(n) . $$
 Với $k = 1$, biểu thức trong ngoặc vuông bằng $\frac{-1}{2\pi i n}$ và $\hat g_0(n) = 0$, nên $\hat g_1(n) = -\frac{1}{2\pi i n}$. Với $k \ge 2$, biểu thức trong ngoặc vuông bằng không vì $B_k(1) = B_k(0)$, và $\hat g_k(n) = \frac{k}{2\pi i n} \hat g_{k-1}(n)$. Quy nạp cho công thức. Với $k \ge 2$, $g_k$ liên tục và $\sum_n |\hat g_k(n)| < \infty$, nên @thm:fser-absolute-convergence cho @eq:ltwo-bernoulli-series.
+:::
+
+::: lean prop:ltwo-bernoulli
 :::
 
 Đặt $x = 0$ trong @eq:ltwo-bernoulli-series. Với $k \ge 3$ lẻ, các số hạng $n$ và $-n$ triệt tiêu nhau, nên $B_k = 0$, như trong phần 3 của @prop:laur-bernoulli. Với $k = 2m$, $(2\pi i n)^{2m} = (-1)^m (2\pi n)^{2m}$, và các số hạng $\pm n$ bằng nhau. Vậy

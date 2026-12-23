@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/02-tspc-tangent.md
-source_hash: "713aaa24"
+source_hash: "1a46a1bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Công thức thứ hai đúng trong mọi đặc số. Chỉ cần kiểm tra n�
 ::: definition def:tspc-tangent (Không gian tiếp xúc)
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin và $p \in X$. Ta gọi **không gian tiếp xúc Zariski** của $X$ tại $p$ là không gian vectơ
 $$ T_pX = \{ v \in k^n : d_pf(v) = 0 \text{ với mọi } f \in I(X) \} . $$
+:::
+
+::: lean def:tspc-tangent
 :::
 
 Vậy $v \in T_pX$ nói rằng mọi phương trình của $X$ có ít nhất một không điểm kép tại $t = 0$ trên đường thẳng $p + tv$. Ta vẽ $T_pX$ như không gian con afin $p + T_pX$, nhưng nó là một không gian vectơ với gốc tại $p$. Ta nói gọn là *không gian tiếp xúc*.

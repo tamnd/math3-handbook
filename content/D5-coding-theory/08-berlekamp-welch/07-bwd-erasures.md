@@ -12,10 +12,16 @@ Let a codeword of $\operatorname{RS}_q[n, k]$ be sent, let $s$ letters be erased
 Without the erased positions the sent word is a codeword of $\operatorname{RS}_q[n - s, k]$ with the remaining points. We have $n - s \ge k + 2e \ge k$, so this is a Reed-Solomon code. The $n - s$ letters contain $e \le (n - s - k)/2$ errors, and @thm:bwd-welch applies.
 :::
 
+::: lean prop:bwd-erasures
+:::
+
 ::: algorithm alg:bwd-erasures (Errors and erasures)
 1. input: points, $k$, a word $y$ and the set of the erased positions
 2. delete the erased positions from the points and from $y$; if fewer than $k$ letters are left, report a failure
 3. run @alg:bwd-welch on the rest, and compute the $n$ values of the polynomial that it returns
+:::
+
+::: lean alg:bwd-erasures
 :::
 
 This agrees with the count for any code (@prop:chan-erasures). For $s = n - k$ no error is allowed, and the algorithm is interpolation through $k$ letters (@fig:bwd-erasures).

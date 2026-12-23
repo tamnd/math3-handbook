@@ -18,6 +18,9 @@ Let $T \in B(H)$ be compact and self-adjoint, and suppose that $T$ has a positiv
 Let $x \ne 0$. By @eq:cst-expansion, $\langle x, T x \rangle = \sum_n \mu_n |\langle e_n, x \rangle|^2$. Drop the terms with $\mu_n < 0$, and bound each $\mu_n > 0$ by $\mu_1^+$. Then Bessel's inequality gives $\langle x, T x \rangle \le \mu_1^+ \sum_n |\langle e_n, x \rangle|^2 \le \mu_1^+ \lVert x \rVert^2$. For $T x = \mu_1^+ x$ the quotient is $\mu_1^+$.
 :::
 
+::: lean prop:cst-rayleigh-bound
+:::
+
 So each test vector gives a lower bound for $\mu_1^+$. For $K$ take $f(x) = x (1 - x)$. Then $K f$ solves $-u'' = x - x^2$ with $u(0) = u(1) = 0$, so
 $$ K f(x) = \frac{x - 2 x^3 + x^4}{12} , \qquad \langle f, f \rangle = \frac{1}{30} , \qquad \langle f, K f \rangle = \frac{17}{5040} . $$
 Thus $R_K(f) = 17/168 = 0.1011905$, while $\mu_1 = 1/\pi^2 = 0.1013212$. The bound is low by $0.13$ percent, since $f$ lies close to the eigenvector $e_1 = \sqrt2 \sin(\pi x)$. @fig:cst-rayleigh compares the two functions.
@@ -34,6 +37,9 @@ The second eigenvalue is the maximum of $R_T$ on the vectors orthogonal to $e_1^
 Let $T \in B(H)$ be compact and self-adjoint, let $n \ge 1$, and suppose that $T$ has at least $n$ positive eigenvalues, counted with multiplicity. Then
 $$ \mu_n^+ = \max_{\dim E = n} \; \min_{x \in E, \, x \ne 0} R_T(x) , $$ {#eq:cst-min-max}
 where $E$ runs over the subspaces of $H$ of dimension $n$. The maximum is attained at the span of $e_1^+, \dots, e_n^+$.
+:::
+
+::: lean thm:cst-min-max
 :::
 
 @exr:cst-min-max-proof gives the proof, along the lines of @thm:man-courant-fischer, with @eq:cst-expansion in place of the eigenvector basis of $\mathbb{C}^n$. The theorem is the **min-max principle for compact operators**. For $-T$ it gives the negative eigenvalues in the same way.

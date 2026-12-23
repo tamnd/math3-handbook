@@ -42,6 +42,9 @@ For the residual conics, $\Delta$ is a function of the plane. By the degrees of 
 A **tritangent plane** of a smooth cubic surface $S$ is a plane that cuts $S$ in three lines.
 :::
 
+::: lean def:cubs-tritangent
+:::
+
 If the three lines do not pass through one point, then the plane is the tangent plane at the three points where two of them meet. This is the reason for the name.
 
 ::: theorem thm:cubs-five-planes (Five planes through a line) {lean="none: Mathlib has no tritangent planes of a smooth cubic surface with their parameters as zeros of a quintic, so this theorem has no statement there"}

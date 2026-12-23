@@ -1,7 +1,7 @@
 ---
 title: Lưới phẳng và giới hạn tinh thể học
 source: content/G2-classical-geometry/04-wallpaper-groups/03-wpg-lattices.md
-source_hash: "27775962"
+source_hash: "ae3ad8c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các vectơ của các phép tịnh tiến của bàn cờ trong @ex:wpg-chessbo
 Một **lưới phẳng** là một tập vectơ $\Lambda = \mathbb{Z}\mathbf{u} + \mathbb{Z}\mathbf{v}$, trong đó $\mathbf{u}$ và $\mathbf{v}$ độc lập tuyến tính. Cặp $\mathbf{u}, \mathbf{v}$ là một cơ sở của $\Lambda$, và hình bình hành có các đỉnh $0$, $\mathbf{u}$, $\mathbf{u} + \mathbf{v}$ và $\mathbf{v}$ là một [ô]{.idx} của $\Lambda$.
 :::
 
+::: lean def:wpg-lattice
+:::
+
 Vậy $\mathbb{Z}^2$ là một lưới phẳng, và theo @lem:wpg-discrete-translations, tập $\Lambda$ của mỗi nhóm rời rạc có hai phép tịnh tiến độc lập cũng vậy. Tập $\mathbb{Z}(1, 0) + \mathbb{Z}(\sqrt{2}, 0)$ không phải là một lưới phẳng: các vectơ của nó nằm trên một đường thẳng và đến gần $0$ tùy ý. Là một nhóm trừu tượng, một lưới phẳng là nhóm abel tự do hạng $2$ (@def:fab-free-abelian).
 
 Nếu $\mathbf{u}', \mathbf{v}'$ là một cơ sở khác thì $\mathbf{u}' = a\mathbf{u} + b\mathbf{v}$ và $\mathbf{v}' = c\mathbf{u} + d\mathbf{v}$ với các số nguyên $a, b, c, d$, và chiều ngược lại cũng thế. Hai ma trận số nguyên này là nghịch đảo của nhau, nên định thức của chúng là các số nguyên có tích bằng $1$, tức là $ad - bc = \pm 1$. Do đó diện tích $|\det(\mathbf{u}, \mathbf{v})|$ của một ô không phụ thuộc vào cơ sở. Nó là [diện tích của lưới]{.idx}.
@@ -20,6 +23,9 @@ Nhóm của một lưới là $H(\Lambda) = \{A \in O(2) : A\Lambda = \Lambda\}$
 
 ::: definition def:wpg-reduced-basis (Cơ sở rút gọn)
 Một **cơ sở rút gọn** của một lưới phẳng là một cơ sở $\mathbf{u}, \mathbf{v}$ với $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ và $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$.
+:::
+
+::: lean def:wpg-reduced-basis
 :::
 
 Cơ sở $(1, 1)$, $(1, -1)$ của lưới bàn cờ là rút gọn. Cơ sở $(1, 0)$, $(1, 1)$ của $\mathbb{Z}^2$ thì không, vì $2 (1, 0) \cdot (1, 1) = 2 > 1$.

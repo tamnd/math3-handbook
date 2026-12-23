@@ -1,7 +1,7 @@
 ---
 title: "Vành định giá rời rạc"
 source: content/A7-commutative-algebra/10-valuations-dedekind/03-dede-dvr.md
-source_hash: "4e0dd03d"
+source_hash: "e355e831"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,8 +12,14 @@ Khi nhóm giá trị là $\mathbb{Z}$, một phần tử của vành định gi�
 Một **vành định giá rời rạc**, hay **DVR**, là vành định giá $V = \{\alpha \in K : v(\alpha) \ge 0\}$ của một định giá rời rạc $v$ trên một trường $K$.
 :::
 
+::: lean def:dede-dvr
+:::
+
 ::: definition def:dede-uniformizer (Phần tử đơn trị hóa)
 Cho $V$ là một DVR với định giá rời rạc $v$. Một **phần tử đơn trị hóa** của $V$, còn gọi là một **tham số đơn trị hóa**, là một phần tử $\pi \in V$ với $v(\pi) = 1$.
+:::
+
+::: lean def:dede-uniformizer
 :::
 
 Theo phần 3 của @prop:dede-value-group, vành $V$ xác định $v$, vì tự đẳng cấu duy nhất của nhóm sắp thứ tự $\mathbb{Z}$ là ánh xạ đồng nhất. Một trường không phải là một DVR. Nhóm giá trị là $\mathbb{Z}$ chứ không phải $0$, nên $v$ nhận giá trị $-1$. Vậy $V \ne K$, trong khi $K$ là trường các thương của $V$.
@@ -44,6 +50,9 @@ Bây giờ cho $n$ là số nguyên lớn nhất với $a \in \mathfrak{m}^n$, v
 Cũng như với một DVR, một iđêan khác không là $(\pi^n)$, trong đó $n$ là số mũ nhỏ nhất của các phần tử khác không của nó. Các iđêan này khác nhau, vì $\pi^n \in (\pi^m)$ chỉ xảy ra khi $n \ge m$.
 :::
 
+::: lean lem:dede-powers
+:::
+
 ::: figure fig:dede-dvr {fig=a7-dede-dvr width=0.8}
 Các iđêan của $k[[x]]$. Chúng tạo thành một xích, $(1) \supset (x) \supset (x^2) \supset (x^3) \supset \cdots \supset 0$, và mỗi thương của hai lũy thừa liên tiếp có số chiều $1$ trên $k$. Vành này có hai iđêan nguyên tố, là iđêan tối đại $(x)$ và $0$, được vẽ với một vòng tròn quanh điểm.
 :::
@@ -71,6 +80,9 @@ Vậy $\beta\mathfrak{m}$ là một iđêan của $A$. Giả sử $\beta\mathfra
 *Từ 3 suy ra 4.* Đây là @lem:dede-powers.
 
 *Từ 4 suy ra 1.* Nếu $\mathfrak{m} = \mathfrak{m}^2$, thì $\mathfrak{m} = 0$ theo bổ đề Nakayama (A6, @thm:jrad-nakayama), điều này sai. Lấy $\pi \in \mathfrak{m}$ với $\pi \notin \mathfrak{m}^2$. Theo 4, ta có $(\pi) = \mathfrak{m}^n$ với một $n$ nào đó. Vì $\pi$ không khả nghịch, $n \ge 1$, còn $n \ge 2$ bị loại do cách chọn $\pi$. Vậy $\mathfrak{m} = (\pi)$, và @lem:dede-powers áp dụng được. Với $a = u\pi^n$ khác không trong $A$, đặt $v(a) = n$. Khi đó $v(ab) = v(a) + v(b)$, và $a, b \in (\pi^n)$ cho $a + b \in (\pi^n)$. Vậy $v(a/b) = v(a) - v(b)$ được xác định tốt và là một định giá trên $K$, với $v(\pi) = 1$. Một phần tử $u\pi^n$ của $K$ với $u \in A^\times$ và $n \in \mathbb{Z}$ nằm trong $A$ đúng khi $n \ge 0$. Thật vậy, nếu $n < 0$ và $u\pi^n \in A$, thì $\pi^{-1} = u^{-1}\pi^{-n-1} \cdot u\pi^n \in A$, điều này sai, vì $\pi$ không khả nghịch. Vậy $A$ là vành của $v$.
+:::
+
+::: lean thm:dede-dvr
 :::
 
 Các bước từ 3 đến 1 chỉ dùng việc $\mathfrak{m}$ là iđêan chính và khác không. Vì vậy một vành định giá Noether $V$ không phải là trường thì là một DVR: iđêan tối đại của nó hữu hạn sinh, nên nó là iđêan chính theo @prop:dede-valuation-local.

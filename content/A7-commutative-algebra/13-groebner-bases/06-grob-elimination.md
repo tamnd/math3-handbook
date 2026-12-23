@@ -8,6 +8,9 @@ The basis @eq:grob-cubic-lex contains $y^3 - z^2$, an equation without $x$. We s
 Let $I$ be an ideal of $P = k[x_1, \dots, x_n]$, and let $0 \le l < n$. The $l$-th **elimination ideal** of $I$ is $I_l = I \cap k[x_{l + 1}, \dots, x_n]$. It is an ideal of $k[x_{l + 1}, \dots, x_n]$, and $I_0 = I$.
 :::
 
+::: lean def:grob-elimination-ideal
+:::
+
 ::: theorem thm:grob-elimination (Elimination)
 Let $G$ be a Gröbner basis of $I$ in lex with $x_1 > x_2 > \dots > x_n$, and let $0 \le l < n$. Then $G_l = G \cap k[x_{l + 1}, \dots, x_n]$ is a Gröbner basis of $I_l$ in lex with $x_{l + 1} > \dots > x_n$. If $G$ is reduced, then $G_l$ is reduced.
 :::
@@ -16,6 +19,9 @@ Let $G$ be a Gröbner basis of $I$ in lex with $x_1 > x_2 > \dots > x_n$, and le
 Call $x_{l + 1}, \dots, x_n$ the late variables. In lex, a monomial that contains one of $x_1, \dots, x_l$ is larger than every monomial in the late variables. So if $\mathrm{LM}(g)$ has only late variables, then all terms of $g$ have only late variables, and $g \in k[x_{l + 1}, \dots, x_n]$.
 
 The set $G_l$ is finite and consists of nonzero elements of $I_l$. Let $f \in I_l$ be nonzero. Since $f \in I$, some $\mathrm{LM}(g)$ with $g \in G$ divides $\mathrm{LM}(f)$. So $\mathrm{LM}(g)$ has only late variables, and $g \in G_l$. This shows that $G_l$ is a Gröbner basis of $I_l$. The conditions of @def:grob-reduced hold for $G$, so they hold for the subset $G_l$.
+:::
+
+::: lean thm:grob-elimination
 :::
 
 The proof uses only one property of lex, and @exr:grob-elimination studies other orders with it. A graded order does not have it in general.

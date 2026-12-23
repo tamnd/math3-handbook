@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Sudan"
 source: content/D5-coding-theory/13-list-decoding/04-ldec-sudan.md
-source_hash: "e7c083e4"
+source_hash: "a18b4ad1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta cần bậc của $Q(x, f(x))$. Nếu $\deg f < k$ thì đơn thức $x^i y^j
 
 ::: definition def:ldec-weighted-degree (Bậc có trọng số)
 Cho $k \ge 2$. **Bậc có trọng số** $(1, k - 1)$ của đơn thức $x^i y^j$ là $i + (k - 1)j$. Bậc có trọng số $(1, k - 1)$ của một đa thức $Q(x, y) \ne 0$ là bậc có trọng số lớn nhất của một đơn thức trong $Q$. Ta viết $N_k(D)$ cho số các đơn thức có bậc có trọng số không quá $D$.
+:::
+
+::: lean def:ldec-weighted-degree
 :::
 
 ::: figure fig:ldec-monomials {fig=d5-ldec-monomials width=0.72}
@@ -40,6 +43,9 @@ Cho $k \ge 2$, và cho $Q \ne 0$ có bậc có trọng số không quá $D$ và 
 Đa thức $g(x) = Q(x, f(x))$ có bậc không quá $D$, hoặc bằng 0. Với mỗi chỉ số mà $f(\alpha_i) = y_i$, ta có $g(\alpha_i) = Q(\alpha_i, y_i) = 0$. Vậy $g$ có hơn $D$ nghiệm phân biệt. Theo @thm:pring-roots, $g = 0$.
 
 Xem $Q$ là một đa thức theo $y$ với hệ số trong vành $\mathbb{F}_q[x]$. Đa thức $y - f$ là monic theo $y$, nên @thm:pring-division cho $Q = (y - f)P + g_0$ với $g_0 \in \mathbb{F}_q[x]$. Thay $y = f(x)$. Khi đó $g_0 = Q(x, f(x)) = 0$.
+:::
+
+::: lean prop:ldec-divides
 :::
 
 ::: definition def:ldec-sudan (Thuật toán Sudan)

@@ -16,12 +16,18 @@ where $f_j$ is $0$ or a form of degree $j$. The number $m_p(f) = m$ is the **mul
 Let $F$ be a nonzero form in $k[x, y, z]$ and $p \in \mathbb{P}^2$. Then $m_p(F)$ and the tangent lines of $F$ at $p$ are those of a dehomogenization of $F$ in an affine part that contains $p$.
 :::
 
+::: lean def:pcrv-multiplicity
+:::
+
 The factorization of $f_m$ exists because $k$ is algebraically closed (@prop:pvar-line-hypersurface). The definition holds for every nonzero $f$, also with repeated factors. We have $m_p(f) = 0$ exactly when $f(p) \ne 0$. The second part needs a proof, since $p$ lies in more than one affine part (@prop:pcrv-invariant).
 
 A point with $m_p(F) = 1$, $2$, $3$ is called a *simple*, a *double*, a *triple* point. A simple point has one tangent line.
 
 ::: definition def:pcrv-ordinary (Ordinary multiple point)
 Let $m \ge 2$. A point $p$ with $m_p(F) = m$ is an **ordinary multiple point** of $F$ if $F$ has $m$ different tangent lines at $p$. An ordinary double point is also called a *node*.
+:::
+
+::: lean def:pcrv-ordinary
 :::
 
 ::: example ex:pcrv-lemniscate (The lemniscate)

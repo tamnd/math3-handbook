@@ -12,6 +12,9 @@ $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
 We use the same definition when $p$ is an essential singularity.
 :::
 
+::: lean def:sdf-residue
+:::
+
 ::: proposition prop:sdf-residue-chart (The residue does not depend on the chart) {lean="none: Mathlib has no rule for the change of Laurent coefficients under a holomorphic change of coordinate"}
 For each small $\rho > 0$, $\operatorname{Res}_p \omega = \frac{1}{2 \pi i} \int_{|z| = \rho} \omega$, where the circle runs counterclockwise. The number $\operatorname{Res}_p \omega$ is the same for each chart centred at $p$.
 :::

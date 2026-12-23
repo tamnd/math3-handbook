@@ -32,6 +32,9 @@ Products of three reflections give one new type.
 A **glide reflection** is a map $\tau_{\mathbf{v}} \sigma_\ell$, where $\ell$ is a line and $\mathbf{v} \ne 0$ is a vector parallel to $\ell$. The line $\ell$ is its [axis]{.idx sub="of a glide reflection"}.
 :::
 
+::: lean def:ipl-glide
+:::
+
 The reflection and the translation commute, since $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ when $\mathbf{v}$ is parallel to $\ell$. A glide reflection has no fixed point, because it moves each point of $\ell$ by $\mathbf{v}$ and each other point across $\ell$. Its square is the translation $\tau_{2\mathbf{v}}$. A trail of footprints in the sand is the pattern of a glide reflection, as in @fig:ipl-glide.
 
 ::: figure fig:ipl-glide {fig=g2-ipl-glide width=0.85}

@@ -16,10 +16,16 @@ $$\lVert g(x) - g(y) \rVert^2 = \lVert g(x) \rVert^2 - 2\, g(x) \cdot g(y) + \lV
 and the same equation without $g$, we get $g(x) \cdot g(y) = x \cdot y$. Let $\mathbf{e}_1 = (1, 0)$ and $\mathbf{e}_2 = (0, 1)$. The vectors $g(\mathbf{e}_1)$ and $g(\mathbf{e}_2)$ are orthonormal, so the matrix $A$ with these columns is orthogonal. The coordinates of $g(x)$ in this basis are $g(x) \cdot g(\mathbf{e}_i) = x \cdot \mathbf{e}_i = x_i$. So $g(x) = x_1 g(\mathbf{e}_1) + x_2 g(\mathbf{e}_2) = Ax$, and $f(x) = Ax + b$. The formulas for $b$ and the columns show that the pair is unique.
 :::
 
+::: lean thm:ipl-affine
+:::
+
 In the proof the dot product did the work. Stanisław Mazur and Stanisław Ulam proved in 1932 that an isometry of one real normed space onto another is affine, with no dot product at all [@mazurulam1932].
 
 ::: definition def:ipl-orthogonal-group (Orthogonal groups)
 The **orthogonal group** $O(2)$ is the set of the orthogonal $2 \times 2$ matrices, with the product of matrices. The **special orthogonal group** $SO(2)$ is its subgroup of the matrices with determinant $1$.
+:::
+
+::: lean def:ipl-orthogonal-group
 :::
 
 These are groups: the product of two orthogonal matrices is orthogonal, and the inverse of $A$ is $A^{\mathsf{T}}$. Since $\det(A^{\mathsf{T}} A) = 1$, the determinant of an orthogonal matrix is $1$ or $-1$. For an angle $\varphi$ let
@@ -33,8 +39,14 @@ Each element of $SO(2)$ is a rotation matrix $R_\theta$. Each element of $O(2)$ 
 The first column of an orthogonal matrix $A$ is a unit vector $(\cos\theta, \sin\theta)$. The second column is a unit vector perpendicular to it, so it is $(-\sin\theta, \cos\theta)$ or $(\sin\theta, -\cos\theta)$. In the first case $A = R_\theta$ and $\det A = 1$. In the second case $\det A = -1$ and $A = S_\varphi$ with $\varphi = \theta/2$. Let $\mathbf{u} = (\cos\varphi, \sin\varphi)$ and $\mathbf{n} = (-\sin\varphi, \cos\varphi)$. The double angle formulas give $S_\varphi \mathbf{u} = \mathbf{u}$ and $S_\varphi \mathbf{n} = -\mathbf{n}$. The reflection in the line through $O$ with the direction $\mathbf{u}$ does the same to $\mathbf{u}$ and $\mathbf{n}$, so the two linear maps agree.
 :::
 
+::: lean prop:ipl-o2
+:::
+
 ::: definition def:ipl-euclidean-group (Euclidean group)
 The **Euclidean group** $E(2)$ is the set of the isometries of the plane, with composition as the product.
+:::
+
+::: lean def:ipl-euclidean-group
 :::
 
 By @thm:ipl-three-reflections each isometry has an inverse that is an isometry, so $E(2)$ is a group. With @thm:ipl-affine we write an element of $E(2)$ as a pair $(A, b)$. The composite of $x \mapsto A'x + b'$ and then $x \mapsto Ax + b$ is $x \mapsto AA'x + (Ab' + b)$, so
@@ -53,6 +65,9 @@ The determinant of $A$ splits the isometries into two kinds.
 
 ::: definition def:ipl-direct (Direct and opposite isometries)
 An isometry $x \mapsto Ax + b$ is a **direct isometry** when $\det A = 1$, and an **opposite isometry** when $\det A = -1$.
+:::
+
+::: lean def:ipl-direct
 :::
 
 A translation and a rotation are direct. A reflection is opposite: in the proof of @prop:ipl-reflection-facts its linear part is a Householder matrix $I - 2\mathbf{n}\mathbf{n}^{\mathsf{T}}$, with determinant $-1$. A direct isometry keeps the orientation of each triangle, and an opposite isometry reverses it, as in @fig:ipl-opening.

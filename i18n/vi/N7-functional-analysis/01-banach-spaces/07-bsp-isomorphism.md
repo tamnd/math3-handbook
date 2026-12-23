@@ -1,7 +1,7 @@
 ---
 title: Các đẳng cấu
 source: content/N7-functional-analysis/01-banach-spaces/07-bsp-isomorphism.md
-source_hash: "d1e5e3c8"
+source_hash: "09a90b91"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Khi nào hai không gian định chuẩn là như nhau? Có hai câu trả lời
 Một **đẳng cấu không gian định chuẩn** là một song ánh tuyến tính $T \colon X \to Y$ cùng với các hằng số $0 < a \le b$ sao cho
 $$ a \lVert x \rVert \le \lVert T x \rVert \le b \lVert x \rVert \quad \text{với mọi } x \in X . $$
 Nếu có một $T$ như vậy thì $X$ và $Y$ đẳng cấu. Nếu $T$ bảo toàn chuẩn, $\lVert T x \rVert = \lVert x \rVert$, thì nó là một đẳng cấu đẳng cự và hai không gian là đẳng cự.
+:::
+
+::: lean def:bsp-isomorphism
 :::
 
 Theo @thm:nsp-bounded-continuous, bất đẳng thức bên phải nói rằng $T$ liên tục, và bất đẳng thức bên trái nói rằng $T^{-1}$ liên tục với $\lVert T^{-1} \rVert \le 1/a$. Vậy một đẳng cấu là một song ánh tuyến tính liên tục theo cả hai chiều. Trên một không gian hữu hạn chiều, hai chuẩn bất kỳ đều tương đương (@prop:nsp-norms-equivalent), nên mỗi song ánh tuyến tính giữa hai không gian định chuẩn có số chiều $n$ là một đẳng cấu (@cor:nsp-finite-dim). Một đẳng cấu bảo toàn tính đầy đủ, tính khả li và tính chất có một cơ sở Schauder. Một đẳng cấu đẳng cự còn bảo toàn cả hình dạng của hình cầu đơn vị, chẳng hạn tính lồi ngặt.
@@ -26,6 +29,9 @@ Không gian $c$ các dãy hội tụ đẳng cấu với $c_0$, qua một đẳn
 Với $x \in c$ có giới hạn $L$, đặt $T x = (L, x_1 - L, x_2 - L, \ldots)$. Ánh xạ này tuyến tính, và $T x \in c_0$. Mỗi số hạng có giá trị tuyệt đối không quá $2 \lVert x \rVert_\infty$, vì $|L| \le \lVert x \rVert_\infty$. Với $y \in c_0$, dãy $S y$ với các số hạng $(S y)_n = y_{n+1} + y_1$ hội tụ về $y_1$, và $T S y = y$, $S T x = x$. Ngoài ra $\lVert S y \rVert_\infty \le 2 \lVert y \rVert_\infty$. Vậy $T$ là một đẳng cấu với $T^{-1} = S$.
 
 Một điểm $u$ của một tập lồi $K$ là một điểm cực biên của $K$ nếu nó không là trung điểm của hai điểm khác nhau của $K$; Mục 7.7 nghiên cứu các điểm này. Một đẳng cấu đẳng cự biến hình cầu đơn vị lên hình cầu đơn vị và bảo toàn trung điểm, nên nó biến điểm cực biên thành điểm cực biên. Điểm $\mathbf{1} = (1, 1, \ldots)$ là một điểm cực biên của hình cầu đơn vị của $c$. Thật vậy, nếu $\mathbf{1} = \frac12 (y + z)$ với $|y_n|, |z_n| \le 1$ thì $y_n = z_n = 1$ với mỗi $n$. Hình cầu đơn vị của $c_0$ không có điểm cực biên nào. Với $x$ thuộc hình cầu đó, $x_n \to 0$, nên có một $N$ với $|x_N| < \frac12$. Khi đó $x \pm \frac12 e_N$ là hai điểm khác nhau của hình cầu có trung điểm $x$.
+:::
+
+::: lean prop:bsp-c-c0
 :::
 
 Phân tích đứng sau $T$ là $x = (x - L \mathbf{1}) + L \mathbf{1}$, phân tích này viết $c$ thành $c_0$ cộng với đường thẳng đi qua $\mathbf{1}$, như trong @sec:bsp-quotient. Khi đó $T$ đặt tọa độ theo $\mathbf{1}$ lên trước dãy dần về 0. Trong cơ sở $\mathbf{1}, e_1, e_2, \ldots$ của $c$ (@exr:bsp-basis-c), $T$ liệt kê các hệ số của $x$.

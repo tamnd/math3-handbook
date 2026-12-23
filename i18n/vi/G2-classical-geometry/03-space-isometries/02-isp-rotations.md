@@ -1,7 +1,7 @@
 ---
 title: Các phép quay của không gian
 source: content/G2-classical-geometry/03-space-isometries/02-isp-rotations.md
-source_hash: "fc06f71e"
+source_hash: "a3d725d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Nếu $A \ne I$ thì $\theta \ne 0$, nên $R_\theta - I$ khả nghịch và $A$ 
 Với $A \ne I$ thuộc $SO(3)$, đường thẳng $\mathbb{R}\mathbf{u}$ của @thm:isp-euler là **trục quay** của $A$, và $\theta$ là góc của nó.
 :::
 
+::: lean def:isp-axis
+:::
+
 @fig:isp-euler cho thấy một phép quay như vậy. Chứng minh còn có một hệ quả thứ hai. Trong số chiều lẻ, cùng mẹo định thức đó tìm ra trị riêng $1$, nên một phép quay của $\mathbb{R}^3$ luôn giữ cố định một đường thẳng. Trong $\mathbb{R}^2$ và $\mathbb{R}^4$ nó có thể chỉ giữ cố định $0$.
 
 ::: figure fig:isp-euler {fig=g2-isp-euler width=0.55}
@@ -49,6 +52,9 @@ $$K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pm
 và các phần tử dưới đường chéo cho công thức.
 :::
 
+::: lean prop:isp-trace-angle
+:::
+
 Khi $0 < \theta < \pi$, công thức cuối cho $\mathbf{u}$ cùng với dấu của nó. Khi $\theta = \pi$ nó cho $0$, nhưng khi đó $A = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$, và mỗi cột khác không của $A + I$ là một bội của $\mathbf{u}$.
 
 ::: example ex:isp-cyclic
@@ -67,6 +73,9 @@ Dưới dạng ma trận, $R_{\mathbf{u}, \theta} = I + \sin\theta \, K + (1 - \
 
 ::: proof
 Viết $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ với $x_\perp$ thuộc $\mathbf{u}^\perp$. Phép quay giữ cố định phần thứ nhất. Trong mặt phẳng $\mathbf{u}^\perp$, vectơ $\mathbf{u} \times x_\perp$ là $x_\perp$ quay một góc $\pi/2$ theo chiều dương, vì $\mathbf{u} \times \mathbf{v} = \mathbf{w}$ và $\mathbf{u} \times \mathbf{w} = -\mathbf{v}$. Vậy phép quay biến $x_\perp$ thành $\cos\theta \, x_\perp + \sin\theta \, (\mathbf{u} \times x_\perp)$. Bây giờ dùng $x_\perp = x - (\mathbf{u} \cdot x)\mathbf{u}$ và $\mathbf{u} \times x_\perp = \mathbf{u} \times x$. Với dạng ma trận, $K^2 x = \mathbf{u} \times (\mathbf{u} \times x) = (\mathbf{u} \cdot x)\mathbf{u} - x$.
+:::
+
+::: lean thm:isp-rodrigues
 :::
 
 ## Phép quay từ các phép phản xạ

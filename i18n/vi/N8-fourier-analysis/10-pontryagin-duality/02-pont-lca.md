@@ -1,7 +1,7 @@
 ---
 title: "Nhóm abel compact địa phương"
 source: content/N8-fourier-analysis/10-pontryagin-duality/02-pont-lca.md
-source_hash: "6750dc8f"
+source_hash: "baa00824"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một [[topological-group|nhóm tôpô]] là một nhóm với một tôpô mà 
 
 ::: definition def:pont-lca (Nhóm LCA)
 Một **nhóm abel compact địa phương**, hay nhóm LCA, là một nhóm tôpô abel có tôpô Hausdorff và compact địa phương.
+:::
+
+::: lean def:pont-lca
 :::
 
 Ta viết $G$ theo lối cộng, với phần tử trung hòa $0$. Tịnh tiến của một hàm $f$ trên $G$ bởi $h \in G$ là $\tau_h f(x) = f(x - h)$.

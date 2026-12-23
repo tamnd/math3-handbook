@@ -27,6 +27,9 @@ $$ \frac{d}{ds} F(p, z, x) = D_pF \cdot (-D_xF - pF_z) + F_z \, p \cdot D_pF + D
 A solution $(x(s), z(s), p(s))$ of @eq:phj-system with $F(p(s), z(s), x(s)) = 0$ is a **characteristic strip** of the equation @eq:phj-general.
 :::
 
+::: lean def:phj-strip
+:::
+
 The point $(x(s), z(s))$ runs along a curve in $\mathbb{R}^{n+1}$, and $p(s)$ is the slope of a small piece of a plane through this point. The equation $z' = p \cdot x'$ says that the curve is tangent to these planes. So the pieces fit together to a narrow strip of a surface, as in @fig:phj-strip.
 
 ::: figure fig:phj-strip {fig=n9-phj-strip width=0.8}

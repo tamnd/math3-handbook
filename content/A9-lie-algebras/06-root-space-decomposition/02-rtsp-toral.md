@@ -10,6 +10,9 @@ The diagonal matrices in $\mathfrak{sl}_3$ commute, and each of them acts on $\m
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$. A **toral subalgebra** of $L$ is a subalgebra $T$ such that every element of $T$ is a [[semisimple-element-lie|semisimple element]] of $L$. A maximal toral subalgebra is a toral subalgebra that lies in no larger toral subalgebra.
 :::
 
+::: lean def:rtsp-toral
+:::
+
 So $\operatorname{ad} x : L \to L$ is diagonalizable for every $x \in T$. The name comes from groups of matrices, where the invertible diagonal matrices are called a torus.
 
 ::: proposition prop:rtsp-toral-abelian (Toral subalgebras are abelian) {lean="none: Mathlib has no toral subalgebras; it works with Cartan subalgebras instead"}

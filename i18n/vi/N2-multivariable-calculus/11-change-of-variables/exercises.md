@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/11-change-of-variables/exercises.md
-source_hash: "185586dc"
+source_hash: "d3ab1946"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,6 +97,9 @@ $$ \int_{\mathbb{R}^n} e^{-\mathbf{x} \cdot A\mathbf{x} + \mathbf{b} \cdot \math
 
 ::: exercise exr:cov-disc-lean {level=2 lean=true}
 Trong Mathlib, `polarCoord` là ánh xạ tọa độ cực dưới dạng một đồng phôi bộ phận của `ℝ × ℝ`, và `integral_comp_polarCoord_symm` là @thm:polar-integral cho tích phân Lebesgue trên toàn mặt phẳng, `∫ p in polarCoord.target, p.1 • f (polarCoord.symm p) = ∫ p, f p`. Tập đích là `Set.Ioi 0 ×ˢ Set.Ioo (-π) π`. Hãy chứng minh trong Lean rằng tích phân trên `ℝ × ℝ` của hàm bằng 1 trên tập `{p | p.1 ^ 2 + p.2 ^ 2 < 1}` và bằng 0 ở những chỗ khác là `π`. Lưu ý rằng chuẩn trên `ℝ × ℝ` trong Mathlib là chuẩn max, nên quả cầu bán kính 1 ở đó là một hình vuông, và ta phải viết hình tròn bằng phương trình của nó.
+:::
+
+::: lean exr:cov-disc-lean
 :::
 
 ::: exercise exr:cov-full-proof {level=4 source=schwartz1954}

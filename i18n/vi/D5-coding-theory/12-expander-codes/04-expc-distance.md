@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách từ độ giãn nở"
 source: content/D5-coding-theory/12-expander-codes/04-expc-distance.md
-source_hash: "a396b338"
+source_hash: "85f7afb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Cho $H$ là một ma trận trên $\mathbb{F}_q$ có đồ thị Tanner là mộ
 Cho $x \in C$ khác không, và gọi $S$ là tập các vị trí có $x_i \ne 0$. Giả sử $|S| \le \gamma n$. Theo @thm:expc-unique, tập $S$ có một láng giềng duy nhất $j$, chỉ được nối với $i \in S$. Trong tổng $\sum_k h_{jk} x_k = 0$, chỉ có số hạng $h_{ji} x_i$ khác 0. Đây là một mâu thuẫn. Khẳng định về $d(C)$ suy ra từ @thm:lcod-min-weight.
 :::
 
+::: lean thm:expc-distance
+:::
+
 Chứng minh không nhìn vào các phần tử của $H$. Bất kỳ số khác không nào trên các cạnh cũng cho cùng một cận.
 
 ::: definition def:expc-expander-code (Mã giãn nở)
 Cho $G$ là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ với $\alpha \ge 1/2$ và các phép kiểm tra có bậc nhiều nhất là $d$. Mã nhị phân $C(G)$ là một **mã giãn nở** của $G$.
+:::
+
+::: lean def:expc-expander-code
 :::
 
 Cận $d$ có ý nghĩa với bộ giải mã: nó giới hạn khối lượng công việc tại một phép kiểm tra. Với khoảng cách, nó không đóng vai trò gì.
@@ -32,7 +38,7 @@ Cận $d$ có ý nghĩa với bộ giải mã: nó giới hạn khối lượng 
 
 Trong đồ thị ngẫu nhiên của @thm:expc-random, một phép kiểm tra có thể có bậc lớn. Ta tách các phép kiểm tra như vậy.
 
-::: proposition prop:expc-good (Mã giãn nở là tốt tiệm cận) {lean="none: rests on thm:expc-random"}
+::: proposition prop:expc-good (Mã giãn nở là tốt tiệm cận) {lean="none: dựa trên thm:expc-random"}
 Cho $0 < R < 1$. Tồn tại $\gamma > 0$ và $d$ có tính chất sau. Với mọi $n$ đủ lớn, có một đồ thị giãn nở hai phía $(5, \gamma, 3/4)$, gọi là $G$, với $n$ vị trí và các phép kiểm tra bậc nhiều nhất là $d$. Mã $C(G)$ của nó có tốc độ ít nhất là $R$. Các mã này tạo thành một họ mã tốt tiệm cận.
 :::
 

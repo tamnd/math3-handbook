@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên trường hữu hạn"
 source: content/D5-coding-theory/05-finite-fields-coding/05-ffc-fourier.md
-source_hash: "fca3f5dc"
+source_hash: "72a02115"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trong mục này $F = \mathbb{F}_{q^m}$, độ dài $n$ chia hết $q^m - 1$, v�
 ::: definition def:ffc-fourier (Biến đổi Fourier trên trường hữu hạn)
 Cho $v = (v_0, \dots, v_{n-1}) \in F^n$. **Biến đổi Fourier trên trường hữu hạn** của nó là từ $V = (V_0, \dots, V_{n-1})$ với
 $$ V_j = \sum_{i=0}^{n-1} v_i \alpha^{ij} . $$
+:::
+
+::: lean def:ffc-fourier
 :::
 
 Với $v(x) = v_0 + v_1 x + \dots + v_{n-1} x^{n-1}$, định nghĩa này nói rằng $V_j = v(\alpha^j)$. Vì $\alpha^n = 1$, ta có thể đọc chỉ số $j$ modulo $n$.
@@ -27,12 +30,18 @@ Vậy phép biến đổi là một song ánh từ $F^n$ vào $F^n$.
 Tổng theo $j$ bằng $\sum_k v_k \sum_j \alpha^{(k-i)j}$. Với $k = i$, tổng bên trong bằng $n$. Với $k \ne i$, đặt $\beta = \alpha^{k-i}$. Khi đó $\beta \ne 1$ và $\beta^n = 1$, nên tổng bên trong là $(\beta^n - 1)/(\beta - 1) = 0$. Vậy tổng kép bằng $n v_i$. Công thức cho thấy phép biến đổi là đơn ánh, và $F^n$ hữu hạn.
 :::
 
+::: lean thm:ffc-fourier-inverse
+:::
+
 [[discrete-fourier-transform|Biến đổi Fourier rời rạc]] của A2 có $e^{-2\pi i/N}$ thay cho $\alpha$ và có thừa số $1/\sqrt{N}$ ở cả hai phía (@def:cip-dft). Cách chọn đó làm cho phép biến đổi là unita. Trên một trường hữu hạn, toàn bộ thừa số được đưa vào phép biến đổi ngược, và không có sai số làm tròn.
 
 ::: algorithm alg:ffc-fourier (Biến đổi Fourier trên trường hữu hạn)
 1. đầu vào: $v \in F^n$ và $\alpha \in F$ có cấp $n$
 2. với $j = 0, \dots, n - 1$: $V_j \leftarrow v(\alpha^j)$, theo quy tắc Horner
 3. trả về $V$
+:::
+
+::: lean alg:ffc-fourier
 :::
 
 Thuật toán này tốn khoảng $n^2$ phép nhân và $n^2$ phép cộng trong $F$.
@@ -49,6 +58,9 @@ Cho $U$, $V$ và $W$ là biến đổi của $u$, $v$ và $w = u * v$. Khi đó 
 Vì $\alpha^n = 1$, số $\alpha^{kj}$ chỉ phụ thuộc vào $k$ modulo $n$. Vậy $W_j$ là tổng của $u_i v_l \alpha^{(i + l)j}$ trên mọi cặp $i, l$, và tổng này bằng $U_j V_j$.
 :::
 
+::: lean prop:ffc-convolution
+:::
+
 ## Các từ trên trường nhỏ
 
 Các từ của một mã trên $\mathbb{F}_q$ có biến đổi trên trường lớn hơn $F$.
@@ -59,6 +71,9 @@ Cho $V$ là biến đổi của $v \in F^n$. Mọi chữ cái của $v$ nằm tr
 
 ::: proof
 Ánh xạ $a \mapsto a^q$ có tính cộng, nên $V_j^q = \sum_i v_i^q \alpha^{qij}$. Đây là biến đổi của từ $v' = (v_0^q, \dots, v_{n-1}^q)$ tại chỉ số $qj$. Nếu mọi $v_i$ nằm trong $\mathbb{F}_q$ thì $v' = v$ và $V_j^q = V_{qj}$. Ngược lại, giả sử $V_j^q = V_{qj}$ với mọi $j$. Vì $\gcd(q, n) = 1$, chỉ số $qj$ chạy qua mọi thặng dư. Vậy $v'$ và $v$ có cùng biến đổi, và $v' = v$ theo @thm:ffc-fourier-inverse. Do đó $v_i^q = v_i$, và $v_i \in \mathbb{F}_q$.
+:::
+
+::: lean prop:ffc-conjugate-spectrum
 :::
 
 Vậy với một từ trên $\mathbb{F}_q$, giá trị tại một chỉ số xác định các giá trị trên cả lớp kề chia đường tròn chứa nó. Nếu $V_s = 0$ thì $V$ bằng 0 trên toàn bộ $K_s$.
@@ -73,7 +88,7 @@ Một từ trên $\mathbb{F}_2$ độ dài 15 (trên) và biến đổi của n�
 
 Phép biến đổi còn đo được trọng số. Hãy kéo dài $V$ thành một dãy tuần hoàn với $V_{j+n} = V_j$ với mọi số nguyên $j$. Độ phức tạp tuyến tính của dãy là số $L \ge 0$ nhỏ nhất sao cho có các hằng số $c_1, \dots, c_L \in F$ với $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ với mọi số nguyên $j$.
 
-::: proposition prop:ffc-blahut (Định lý Blahut) {lean="none: needs the theory of the shortest register of a periodic sequence, which the module does not have; the proof is long"}
+::: proposition prop:ffc-blahut (Định lý Blahut) {lean="none: chứng minh cần lý thuyết về thanh ghi ngắn nhất của một dãy tuần hoàn, mà môđun không có; chứng minh dài"}
 Cho $V$ là biến đổi của $v \in F^n$. Trọng số $\operatorname{wt}(v)$ bằng độ phức tạp tuyến tính của dãy tuần hoàn $V$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Độ đo và dãy xác định dương"
 source: content/N8-fourier-analysis/03-l2-theory/06-ltwo-measures.md
-source_hash: "884db162"
+source_hash: "7a585f84"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Theo @thm:rmk-dual, áp dụng cho phần thực và phần ảo, các phiếm h
 ::: definition def:ltwo-positive-definite (Dãy xác định dương)
 Một dãy $(c_n)_{n \in \mathbb{Z}}$ các số phức được gọi là một **dãy xác định dương** nếu
 $$ \sum_{j, k = 0}^{N} c_{j-k} \, z_j \, \overline{z_k} \ge 0 \qquad \text{với mọi } N \ge 0 \text{ và mọi } z_0, \dots, z_N \in \mathbb{C} . $$
+:::
+
+::: lean def:ltwo-positive-definite
 :::
 
 Vậy mỗi ma trận Toeplitz $(c_{j-k})_{j,k=0}^{N}$ là nửa xác định dương. Với $N = 0$, ta được $c_0 \ge 0$. Vì dạng này nhận giá trị thực, các ma trận là Hermite, nên $c_{-m} = \overline{c_m}$. Ma trận $2 \times 2$ ứng với các chỉ số $0$ và $m$ có định thức $c_0^2 - |c_m|^2 \ge 0$, nên $|c_m| \le c_0$.

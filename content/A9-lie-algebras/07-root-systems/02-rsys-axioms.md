@@ -21,10 +21,16 @@ A **root system** in a Euclidean space $E$ is a subset $\Phi$ of $E$ with the fo
 - (R4) If $\alpha, \beta \in \Phi$, then $\langle\beta, \alpha\rangle \in \mathbb{Z}$.
 :::
 
+::: lean def:rsys-root-system
+:::
+
 By (R3), $-\alpha = s_\alpha(\alpha)$ is a root when $\alpha$ is one. So the multiples of $\alpha$ in $\Phi$ are exactly $\alpha$ and $-\alpha$. For (R3) it is enough to check $s_\alpha(\Phi) \subseteq \Phi$, since $s_\alpha$ is injective and $\Phi$ is finite.
 
 ::: definition def:rsys-rank (Rank)
 The **rank of a root system** $\Phi$ in $E$ is the dimension of $E$.
+:::
+
+::: lean def:rsys-rank
 :::
 
 In rank $1$ a root system is $\{\alpha, -\alpha\}$ for some $\alpha \neq 0$, by (R2), and each such set is a root system. It has the name $A_1$.
@@ -57,6 +63,9 @@ The root system $B_2$. The four short roots point to the middles of the sides of
 Let $\Phi$ and $\Phi'$ be root systems in $E$ and $E'$. An isomorphism from $\Phi$ to $\Phi'$ is a linear isomorphism $f \colon E \to E'$ with $f(\Phi) = \Phi'$ and $\langle f(\beta), f(\alpha) \rangle = \langle\beta, \alpha\rangle$ for all $\alpha, \beta \in \Phi$.
 :::
 
+::: lean def:rsys-isomorphism
+:::
+
 The map $f$ keeps the integers, and it need not keep lengths. For example, $v \mapsto 2v$ is an isomorphism from $\Phi$ to $2\Phi$. In $A_1 \times A_1$ we can even scale the two lines by different numbers. An isomorphism respects the reflections: $f(s_\alpha(\beta)) = f(\beta) - \langle\beta, \alpha\rangle f(\alpha) = s_{f(\alpha)}(f(\beta))$ for roots $\beta$, and so $f \circ s_\alpha = s_{f(\alpha)} \circ f$ on $E$, since the roots span $E$.
 
 ## The roots of a Lie algebra
@@ -69,12 +78,18 @@ Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ with a maximal toral subal
 The set $\Phi$ is finite, since $L$ has finite dimension. It is not empty, since otherwise $L = H$ would be abelian, and a semisimple algebra is not abelian. It does not contain $0$ by the definition of a root (@def:rtsp-root), and it spans $E$ by the definition of $E$. This is (R1). For (R2), @thm:rtsp-dim-one says that $c\alpha \in \Phi$ with $c \in \mathbb{C}$ is possible only for $c = \pm1$. Part 3 of @thm:rtsp-euclidean says that $\langle\beta, \alpha\rangle \in \mathbb{Z}$ and $s_\alpha(\beta) \in \Phi$ for all $\alpha, \beta \in \Phi$. This is (R4) and (R3). By part 1 of the same theorem, $\dim_{\mathbb{R}} E = \dim_{\mathbb{C}} H$.
 :::
 
+::: lean thm:rsys-from-lie
+:::
+
 By @eq:rtsp-cartan-integer the integer $\langle\beta, \alpha\rangle$ is $\beta(h_\alpha)$. The subalgebra $H$ is not unique. By @thm:rtsp-conjugacy, which we stated without proof, an automorphism of $L$ carries one choice of $H$ to any other. An automorphism keeps the Killing form, so the root systems of two choices are isomorphic. We do not use this fact.
 
 ## The dual root system
 
 ::: definition def:rsys-dual (Dual root system)
 Let $\Phi$ be a root system. The coroot of $\alpha \in \Phi$ is the vector $\alpha^\vee = 2\alpha/(\alpha, \alpha)$. The set $\Phi^\vee = \{\alpha^\vee : \alpha \in \Phi\}$ is the **dual root system** of $\Phi$.
+:::
+
+::: lean def:rsys-dual
 :::
 
 So $\langle v, \alpha\rangle = (v, \alpha^\vee)$. In the case of a Lie algebra, the coroot in Chapter 6 was the element $h_\alpha = 2t_\alpha/(\alpha, \alpha)$ of $H$. The isomorphism $\lambda \mapsto t_\lambda$ from $H^*$ to $H$ sends $\alpha^\vee$ to $h_\alpha$, so the two meanings agree.
@@ -91,6 +106,9 @@ $$ s_\alpha(\beta^\vee) = \frac{2s_\alpha(\beta)}{(\beta, \beta)} = \frac{2s_\al
 and (R3) holds. From $(\alpha^\vee, \alpha^\vee) = 4/(\alpha, \alpha)$ we get
 $$ \langle\beta^\vee, \alpha^\vee\rangle = \frac{2(\beta^\vee, \alpha^\vee)}{(\alpha^\vee, \alpha^\vee)} = 2 \cdot \frac{4(\beta, \alpha)}{(\beta, \beta)(\alpha, \alpha)} \cdot \frac{(\alpha, \alpha)}{4} = \frac{2(\alpha, \beta)}{(\beta, \beta)} = \langle\alpha, \beta\rangle, $$
 which is an integer. Finally $(\alpha^\vee)^\vee = \tfrac{(\alpha, \alpha)}{4} \cdot 2\alpha^\vee = \alpha$.
+:::
+
+::: lean prop:rsys-dual
 :::
 
 A long root has a short coroot. For $B_2$ the coroots are $\pm2\varepsilon_i$ and $\pm\varepsilon_1 \pm \varepsilon_2$, so the four roots on the axes are now the long ones. These are the roots of $\mathfrak{sp}_4$ (@ex:rtsp-sp4). The map $\alpha \mapsto \alpha^\vee$ is not linear: $\varepsilon_1 + \varepsilon_2$ is the sum of $\varepsilon_1$ and $\varepsilon_2$, and its coroot is not the sum of theirs.

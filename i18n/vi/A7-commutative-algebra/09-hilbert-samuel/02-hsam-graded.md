@@ -1,7 +1,7 @@
 ---
 title: "Vành và môđun phân bậc"
 source: content/A7-commutative-algebra/09-hilbert-samuel/02-hsam-graded.md
-source_hash: "fa3a4acd"
+source_hash: "b3ba64bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một đa thức là tổng các phần bậc $0, 1, 2, \dots$ của nó, và c�
 
 ::: definition def:hsam-graded-ring (Vành phân bậc)
 Một **vành phân bậc** là một vành $S$ cùng với các nhóm con cộng $S_0, S_1, S_2, \dots$ sao cho $S = \bigoplus_{n \ge 0} S_n$ và $S_m S_n \subseteq S_{m + n}$ với mọi $m, n \ge 0$. Các phần tử của $S_n$ là thuần nhất bậc $n$. Vành $S$ được sinh trong bậc $1$ khi mọi phần tử của $S$ là một đa thức theo các phần tử của $S_1$ với hệ số trong $S_0$.
+:::
+
+::: lean def:hsam-graded-ring
 :::
 
 Đơn vị $1$ nằm trong $S_0$. Thật vậy, viết $1 = \sum_i e_i$ với $e_i \in S_i$. Với $s \in S_n$, so sánh các phần bậc $n$ trong $s = \sum_i s e_i$ cho $s = se_0$. Vậy $e_0$ là một phần tử đơn vị của $S$, và $e_0 = 1$. Do đó $S_0$ là một vành, $S$ là một $S_0$-đại số, và mỗi $S_n$ là một $S_0$-môđun. Tập $S_+ = \bigoplus_{n \ge 1} S_n$ là một iđêan với $S/S_+ \cong S_0$.
@@ -24,10 +27,16 @@ Các đơn thức $x^a y^b$ của $k[x, y]$ vẽ thành các điểm $(a, b)$ c�
 Cho $S$ là một vành phân bậc. Một **môđun phân bậc** trên $S$ là một $S$-môđun $M$ cùng với các nhóm con cộng $M_0, M_1, \dots$ sao cho $M = \bigoplus_{n \ge 0} M_n$ và $S_m M_n \subseteq M_{m + n}$ với mọi $m, n \ge 0$. Một môđun con $N$ là phân bậc khi $N = \bigoplus_n (N \cap M_n)$.
 :::
 
+::: lean def:hsam-graded-module
+:::
+
 Mỗi $M_n$ là một $S_0$-môđun. Với một môđun con phân bậc $N$, thương $M/N$ là phân bậc, với các thành phần $M_n/(N \cap M_n)$. Một phần tử khác không $x \in S_1$ cho một ánh xạ $M \to M$ gửi $M_n$ vào $M_{n + 1}$, và hạt nhân cùng ảnh của nó là các môđun con phân bậc.
 
 ::: definition def:hsam-homogeneous (Iđêan thuần nhất)
 Một **iđêan thuần nhất** của một vành phân bậc $S$ là một iđêan $I$ chứa các phần thuần nhất của mỗi phần tử của nó, tức là $I = \bigoplus_n (I \cap S_n)$.
+:::
+
+::: lean def:hsam-homogeneous
 :::
 
 Một iđêan là thuần nhất đúng khi nó được sinh bởi các phần tử thuần nhất. Nếu $I$ thuần nhất, thì các phần của những phần tử sinh bất kỳ sinh ra nó. Ngược lại, cho các phần tử thuần nhất $f_i$ sinh ra $I$, và cho $g = \sum_i h_i f_i$. Phần bậc $n$ của $g$ là $\sum_i h_i' f_i$, trong đó $h_i'$ là phần bậc $n - \deg f_i$ của $h_i$. Vậy nó nằm trong $I$.
@@ -46,6 +55,9 @@ Cho $S$ là một vành phân bậc.
 2. Lấy $s_1, \dots, s_r$ như trong phần 1, và các phần tử sinh thuần nhất $u_1, \dots, u_l$ của $M$. Khi đó $M_n$ được sinh trên $S_0$ bởi các tích $s_1^{a_1} \cdots s_r^{a_r} u_j$ có bậc toàn phần $n$. Chỉ có hữu hạn tích như vậy, vì mỗi $c_i \ge 1$.
 :::
 
+::: lean prop:hsam-graded-noetherian
+:::
+
 ## Vành phân bậc liên kết
 
 Một vành địa phương như $k[x, y]_{(x, y)}/(y^2 - x^3)$ không có phép phân bậc nào hữu ích, vì phương trình của nó không thuần nhất. Nhưng các lũy thừa của một iđêan lọc vành này, và các tầng của bộ lọc tạo thành một vành phân bậc.
@@ -56,6 +68,9 @@ $$ \operatorname{gr}_I(A) = \bigoplus_{n \ge 0} I^n/I^{n + 1}, \qquad (a + I^{m 
 với $a \in I^m$ và $b \in I^n$, trong đó $I^0 = A$. Với một $A$-môđun $M$, đặt $\operatorname{gr}_I(M) = \bigoplus_{n \ge 0} I^nM/I^{n + 1}M$, một môđun phân bậc trên $\operatorname{gr}_I(A)$ theo cùng quy tắc.
 :::
 
+::: lean def:hsam-associated-graded
+:::
+
 Tích này được xác định tốt. Nếu $a$ thay đổi một phần tử của $I^{m + 1}$, thì $ab$ thay đổi một phần tử của $I^{m + n + 1}$, và điều tương tự đúng với $b$.
 
 ::: lemma lem:hsam-associated-graded (Tính hữu hạn của vành phân bậc liên kết)
@@ -64,6 +79,9 @@ Cho $A$ là một vành Noether, $I = (a_1, \dots, a_r)$ là một iđêan và $
 
 ::: proof
 Iđêan $I^n$ được sinh bởi các đơn thức bậc $n$ theo $a_1, \dots, a_r$, nên các lớp của chúng sinh ra $I^n/I^{n + 1}$ trên $A/I$. Các lớp này là tích của các lớp của những $a_i$ trong $I/I^2$. Bây giờ phần 1 của @prop:hsam-graded-noetherian áp dụng được, vì $A/I$ là Noether. Thành phần $I^nM/I^{n + 1}M$ là tích của $I^n/I^{n + 1}$ và $M/IM$. Vậy các lớp trong $M/IM$ của các phần tử sinh của $M$ sinh ra $\operatorname{gr}_I(M)$.
+:::
+
+::: lean lem:hsam-associated-graded
 :::
 
 ## Nón tiếp xúc
@@ -79,6 +97,9 @@ Cho $f \in k[x_1, \dots, x_r]$ khác không với $f(0) = 0$. Cho $f_s$ là dạ
 Ánh xạ $\mathfrak{M}^n/\mathfrak{M}^{n + 1} \to \mathfrak{m}^n/\mathfrak{m}^{n + 1}$ là toàn ánh. Hạt nhân của nó gồm các lớp của các phần tử thuộc $\mathfrak{M}^n \cap (fR + \mathfrak{M}^{n + 1})$, tức là các lớp của những tích $fh$ có cấp ít nhất $n$. Theo @eq:hsam-gr-regular, lớp của một tích $fh$ như vậy bằng không, hoặc là tích của $f_s$ và dạng bậc thấp nhất của $h$. Ngược lại, mọi $f_s p$ với $p$ là một dạng bậc $n - s$ là lớp của $fp$. Vậy hạt nhân là phần bậc $n$ của $(f_s)$.
 :::
 
+::: lean lem:hsam-lowest-form
+:::
+
 Đường cong nút $y^2 = x^2 + x^3$ có dạng bậc thấp nhất $y^2 - x^2$, và đường cong lùi $y^2 = x^3$ có dạng bậc thấp nhất $y^2$. Đường cong $f_s = 0$ là nón tiếp xúc tại gốc tọa độ, vẽ trong @fig:hsam-tangent-cone. Với đường cong nút trên một trường có $2 \ne 0$, nó gồm hai tiếp tuyến $y = \pm x$. Với đường cong lùi, nó là đường thẳng $y = 0$, được đếm hai lần, và $\operatorname{gr}_{\mathfrak{m}}(A) \cong k[x, y]/(y^2)$ có các phần tử lũy linh dù $A$ là một miền nguyên. Với mặt nón $xz = y^2$, phương trình là dạng bậc thấp nhất của chính nó.
 
 Điều tương tự đúng với mọi nón. Bổ đề tiếp theo nói rằng vành địa phương tại đỉnh nhớ được vành phân bậc.
@@ -89,6 +110,9 @@ Cho $S$ là một vành phân bậc với $S_0 = k$ là một trường, đượ
 
 ::: proof
 Iđêan $S_+$ là tối đại vì $S/S_+ \cong k$. Một phần tử $s \in S$ nằm ngoài $S_+$ có dạng $b + s'$ với $b \in k$ khác không và $s' \in S_+$. Lớp của $s'$ trong $S/S_+^n$ là lũy linh, nên lớp của $s$ khả nghịch ở đó. Do đó việc địa phương hóa tại $S_+$ không làm thay đổi $S/S_+^n$. Địa phương hóa giao hoán với phép lấy thương (@prop:lclz-operations), nên $A/\mathfrak{m}^n \cong S/S_+^n$, và cũng có $\mathfrak{m}^n/\mathfrak{m}^{n + 1} \cong S_+^n/S_+^{n + 1}$. Vì $S_1$ sinh ra $S$ trên $k$, ta có $S_+^n = \bigoplus_{i \ge n} S_i$. Vậy tầng thứ $n$ là $S_n$, với tích của $S$.
+:::
+
+::: lean lem:hsam-vertex
 :::
 
 ::: figure fig:hsam-tangent-cone {fig=a7-hsam-tangent-cone width=0.85}

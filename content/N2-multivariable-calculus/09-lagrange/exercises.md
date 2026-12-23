@@ -78,6 +78,9 @@ Let $f(x, y) = x^2 + y^2$ and $g(x, y) = (x - 1)^3 - y^2$.
 Mathlib states the rule of Lagrange in the weak form of @exr:lag-degenerate. For one constraint it is `IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt_1d`. Suppose that `f` has a local extremum at `a` on the set `{x | g x = g a}`, and that `f` and `g` have the derivatives `f'` and `g'` at `a`. Then there are numbers `μ` and `ν`, not both 0, with `μ • g' + ν • f' = 0`. Here `f'` and `g'` are linear maps from the space `E` to `ℝ`, not gradients, and `HasStrictFDerivAt` is a strong form of differentiability that each $C^1$ function has. Prove in Lean the form of @thm:lagrange-one-constraint: if moreover `g' ≠ 0`, then `f' = c • g'` for some real number `c`.
 :::
 
+::: lean exr:lag-lean
+:::
+
 ::: exercise exr:lag-second-order {level=3}
 Let $f$ and $g$ be of class $C^2$ on an open set of $\mathbb{R}^n$, let $\mathbf{a}$ be a point with $g(\mathbf{a}) = c$ and $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$, and let $L = f - \lambda (g - c)$.
 

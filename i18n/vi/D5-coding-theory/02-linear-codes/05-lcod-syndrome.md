@@ -1,7 +1,7 @@
 ---
 title: "Hội chứng và lớp kề"
 source: content/D5-coding-theory/02-linear-codes/05-lcod-syndrome.md
-source_hash: "3d6aaa36"
+source_hash: "9a42cbcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một từ mã $c$ được gửi, và $y = c + e$ đến nơi. Bên nhận bi�
 
 ::: definition def:lcod-syndrome (Hội chứng)
 Cho $H$ là một ma trận kiểm tra chẵn lẻ của một mã $[n, k]_q$ $C$. **Hội chứng** của một từ $y \in \mathbb{F}_q^n$ là cột $s(y) = H y^{\mathsf T}$ trong $\mathbb{F}_q^{n-k}$.
+:::
+
+::: lean def:lcod-syndrome
 :::
 
 Trong văn bản, ta viết một hội chứng thành một hàng, đọc từ trên xuống dưới. Với $y = c + e$ và $c \in C$,
@@ -28,6 +31,9 @@ Giải mã theo từ mã gần nhất chọn một lỗi có trọng số nhỏ 
 
 ::: definition def:lcod-coset-leader (Đại diện lớp kề)
 Một **đại diện lớp kề** của một lớp kề của $C$ là một từ có trọng số nhỏ nhất trong lớp kề đó. Khi một lớp kề có nhiều từ có trọng số nhỏ nhất, ta chọn một từ trong đó và giữ cố định cách chọn. Đại diện của chính $C$ là $0$.
+:::
+
+::: lean def:lcod-coset-leader
 :::
 
 **Bảng chuẩn** của $C$ là bảng có một hàng cho mỗi lớp kề. Hàng đầu tiên liệt kê các từ mã, với $0$ đứng đầu. Mỗi hàng khác bắt đầu bằng đại diện $e$ của lớp kề tương ứng, và có phần tử $e + c$ ở cột của từ mã $c$. Mỗi từ của $\mathbb{F}_q^n$ xuất hiện đúng một lần. Để giải mã $y$, tìm nó trong bảng rồi đi lên từ mã ở đầu cột của nó: $y = e + c$ được giải mã thành $c$.
@@ -60,6 +66,9 @@ Với phần 2, hội chứng của $c + e$ là $s(e)$ theo @eq:lcod-syndrome-er
 Với phần 3, cho $\operatorname{wt}(e) \le t$, và cho $e' \neq e$ thuộc lớp kề của $e$. Khi đó $e - e'$ là một từ mã khác không, nên $d \le \operatorname{wt}(e - e') \le \operatorname{wt}(e) + \operatorname{wt}(e')$. Vậy $\operatorname{wt}(e') \ge d - t \ge t + 1 > \operatorname{wt}(e)$, và $e$ là từ duy nhất có trọng số nhỏ nhất. Phần 2 kết thúc chứng minh.
 :::
 
+::: lean thm:lcod-syndrome-decoding
+:::
+
 ::: algorithm alg:lcod-syndrome-table (Bảng các đại diện)
 Đầu vào: một ma trận kiểm tra chẵn lẻ $H$ của một mã $[n, k]_q$. Đầu ra: một đại diện $e(s)$ cho mỗi hội chứng $s$.
 
@@ -69,6 +78,9 @@ Với phần 3, cho $\operatorname{wt}(e) \le t$, và cho $e' \neq e$ thuộc l�
 4. | | tính $s = H e^{\mathsf T}$
 5. | | nếu $s$ trống, đặt $e(s) \leftarrow e$ và đánh dấu $s$ là đã điền
 6. trả về bảng
+:::
+
+::: lean alg:lcod-syndrome-table
 :::
 
 Các từ được xét theo thứ tự trọng số, nên từ đầu tiên có hội chứng $s$ có trọng số nhỏ nhất trong lớp kề của nó. Trong `examples/D5/linear`, đây là hàm `SyndromeTable`.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý Lie"
 source: content/A9-lie-algebras/03-nilpotent-solvable/05-nsol-lie.md
-source_hash: "eb4f4269"
+source_hash: "aee1a823"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,6 +48,9 @@ Cho $V \ne 0$ là một không gian vectơ hữu hạn chiều trên $\mathbb{C}
 
 ::: proof
 Quy nạp theo $\dim L$. Nếu $L = 0$, mọi $v \ne 0$ đều được với $\lambda = 0$. Cho $\dim L \ge 1$ và giả sử định lý đúng với các số chiều nhỏ hơn. Vì $L$ giải được, $[L, L] \ne L$; nếu không thì $L^{(i)} = L \ne 0$ với mọi $i$. Chọn một không gian con $K$ có đối chiều $1$ trong $L$ chứa $[L, L]$. Khi đó $K$ là một iđêan, vì $[L, K] \subseteq [L, L] \subseteq K$. Nó giải được theo @prop:nsol-solvable-closed. Bằng quy nạp $K$ có một vectơ riêng chung $w$, với $aw = \lambda(a) w$ cho $a \in K$. Theo @lem:nsol-invariance, không gian $W$ gồm các vectơ mà trên đó mỗi $a \in K$ tác động như $\lambda(a)$ là bất biến dưới $L$, và $w \in W$. Chọn $z \in L$ ngoài $K$, để $L = K + \mathbb{C}z$. Vì $W \ne 0$ và $\mathbb{C}$ đóng đại số, $z|_W$ có một vectơ riêng $v \in W$, với $zv = cv$. Khi đó $(a + sz)v = (\lambda(a) + sc)v$ với $a \in K$ và $s \in \mathbb{C}$.
+:::
+
+::: lean thm:nsol-lie
 :::
 
 Chứng minh đã dùng hai điều về $\mathbb{C}$: đặc số của nó là $0$, trong bổ đề, và nó đóng đại số, cho vectơ riêng của $z$. Vậy chứng minh đúng trên mọi trường đóng đại số có đặc số $0$. @fig:nsol-lie-eigenvector vẽ bước cuối cùng.

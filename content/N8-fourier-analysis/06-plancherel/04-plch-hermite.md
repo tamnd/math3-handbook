@@ -23,6 +23,9 @@ For $n \ge 0$, the $n$th **Hermite function** is
 $$ h_n(x) = H_n(\sqrt{2\pi} \, x) \, e^{-\pi x^2} . $$
 :::
 
+::: lean def:plch-hermite
+:::
+
 Each $h_n$ is a polynomial times a Gaussian, so it lies in $\mathcal{S}(\mathbb{R})$. With $y = \sqrt{2\pi} \, x$ we have $\pi x^2 = \frac{y^2}{2}$, so $h_n(x) = H_n(y) e^{-y^2/2}$, and $h_0(x) = e^{-\pi x^2}$.
 
 ## Orthogonality and the transform

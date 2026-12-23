@@ -16,6 +16,9 @@ $$ \hat \psi(x) = \int \overline{\hat f(\xi)} \, e^{-2\pi i x \cdot \xi} \, d\xi
 by Fourier inversion on $\mathcal{S}(\mathbb{R}^n)$. Both $g$ and $\psi$ are integrable, so the multiplication formula gives $\int \hat g \, \psi = \int g \, \hat \psi$. This is @eq:plch-schwartz. For $g = f$ it reads $\lVert \hat f \rVert_2^2 = \lVert f \rVert_2^2$.
 :::
 
+::: lean thm:plch-schwartz
+:::
+
 The inverse transform keeps norms too, since $\check g(x) = \hat g(-x)$ and the reflection $x \mapsto -x$ keeps integrals. The proof used inversion, and the proof of @thm:ftr-inversion rests on the Gaussian.
 
 ## Two examples

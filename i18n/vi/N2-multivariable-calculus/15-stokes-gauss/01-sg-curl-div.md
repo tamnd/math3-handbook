@@ -1,7 +1,7 @@
 ---
 title: Rot và độ phân kỳ
 source: content/N2-multivariable-calculus/15-stokes-gauss/01-sg-curl-div.md
-source_hash: "5f9fd5c0"
+source_hash: "73231e98"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \operatorname{curl} \mathbf{F} = \Big( \frac{\partial R}{\partial y} - \frac{
 Cho $\mathbf{F} = (F_1, \dots, F_n)$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U \subseteq \mathbb{R}^n$. [Độ phân kỳ]{.idx} của $\mathbf{F}$ là hàm
 $$ \operatorname{div} \mathbf{F} = \frac{\partial F_1}{\partial x_1} + \dots + \frac{\partial F_n}{\partial x_n} \quad \text{trên } U . $$
 Với $\mathbf{F} = (P, Q, R)$ trong không gian, nó bằng $P_x + Q_y + R_z$.
+:::
+
+::: lean def:divergence
 :::
 
 Với $n = 2$, đây là độ phân kỳ của @def:divergence-plane. Tọa độ thứ ba của rot là rot vô hướng của @def:scalar-curl. Nói riêng, một trường phẳng $(P(x, y), Q(x, y))$, mở rộng thành trường $(P, Q, 0)$ trong không gian, có rot $(0, 0, Q_x - P_y)$: nó chỉ xoay quanh các trục thẳng đứng.

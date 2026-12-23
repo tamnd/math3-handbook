@@ -8,6 +8,9 @@ In this section $\gcd(n, q) = 1$, and $\alpha$ is an element of order $n$ in the
 Let $C$ be a cyclic code of length $n$ over $\mathbb{F}_q$ with the generator polynomial $g$. The **defining set of a cyclic code** $C$ with respect to $\alpha$ is $T = \{ i \in \mathbb{Z}/n\mathbb{Z} : g(\alpha^i) = 0 \}$.
 :::
 
+::: lean def:cycc-defining-set
+:::
+
 The elements $\alpha^i$ with $i \in T$ are called the zeros of $C$.
 
 ::: theorem thm:cycc-zeros (Codes from their zeros) {lean="none: rests on prop:ffc-coset-degree"}

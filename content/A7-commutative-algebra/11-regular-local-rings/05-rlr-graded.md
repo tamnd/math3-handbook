@@ -25,6 +25,9 @@ $$ \ell(A/\mathfrak{m}^n) \le \binom{n+d-1}{d} - \binom{n-s+d-1}{d} . $$ {#eq:rl
 Both binomials are polynomials in $n$ with the leading term $n^d/d!$, so the right side is a polynomial of degree at most $d - 1$. Hence the degree $d(A)$ of the Hilbert-Samuel polynomial of $A$ (Chapter 9) is at most $d - 1$, against $d(A) = \dim A = d$ (@thm:hsam-dimension). So $\varphi$ is an isomorphism.
 :::
 
+::: lean thm:rlr-graded
+:::
+
 The proof does not use @thm:rlr-domain. In fact it leads to a second proof of that theorem, since leading forms multiply in a polynomial ring (@exr:rlr-domain).
 
 ::: corollary cor:rlr-lengths (Lengths in a regular local ring)
@@ -33,6 +36,9 @@ Let $(A, \mathfrak{m}, k)$ be a regular local ring of dimension $d$. Then $\ell(
 
 ::: proof
 The layer $\mathfrak{m}^i/\mathfrak{m}^{i+1}$ has the dimension $\binom{i+d-1}{d-1}$ of the forms of degree $i$. Summing over $i < n$ gives the length, with the leading term $n^d/d!$. For $d = 0$ the length is $1$.
+:::
+
+::: lean cor:rlr-lengths
 :::
 
 So the lengths see a regular local ring of dimension $d$ as affine space of dimension $d$, whatever the ring is. For $\mathbb{Z}[x]_{(p, x)}$ and $\mathbb{F}_p[x, y]_{(x, y)}$ they agree. The converse of the second statement fails. The local ring of $k[x, y]/(x^2, xy)$ has multiplicity $1$ and is not regular.

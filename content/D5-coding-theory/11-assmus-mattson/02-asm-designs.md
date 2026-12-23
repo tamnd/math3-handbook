@@ -6,10 +6,16 @@ title: Designs
 Let $0 \le t \le k \le v$ and $\lambda \ge 1$ be integers, and let $X$ be a set of $v$ elements, called points. A set of $k$-subsets of $X$, called blocks, is a $t$-$(v, k, \lambda)$ design when each $t$-subset of $X$ lies in exactly $\lambda$ blocks. We also call it a **t-design**.
 :::
 
+::: lean def:asm-design
+:::
+
 The blocks form a set, so no block is repeated. The letter $b$ denotes the number of blocks. For a code, $X$ is the set of the $n$ positions.
 
 ::: definition def:asm-steiner (Steiner system)
 A **Steiner system** $S(t, k, v)$ is a $t$-$(v, k, 1)$ design.
+:::
+
+::: lean def:asm-steiner
 :::
 
 ::: example ex:asm-first (First designs)
@@ -32,6 +38,9 @@ $$ m \binom{k - s}{t - s} = \lambda \binom{v - s}{t - s} . $$ {#eq:asm-double}
 Since $s \le t \le k$, the binomial coefficient on the left is not 0. So $m = \lambda_s$, for every $S$.
 :::
 
+::: lean thm:asm-lambda-s
+:::
+
 In particular $b = \lambda_0$, and each point lies in $\lambda_1 = bk/v$ blocks. The proof does not use that the blocks are different. So the theorem also holds for a list of $k$-subsets with repeated members, and for $\lambda = 0$. We need this in Section 11.4.
 
 ::: example ex:asm-octad-numbers (The numbers of S(5, 8, 24))
@@ -48,6 +57,9 @@ If a $t$-$(v, k, \lambda)$ design exists, then $\binom{k-s}{t-s}$ divides $\lamb
 
 ::: proof
 By @thm:asm-lambda-s the quotient is $\lambda_s$, which counts blocks, so it is an integer.
+:::
+
+::: lean prop:asm-divisibility
 :::
 
 For an $S(2, 3, v)$ with $v \ge 3$ the numbers $\lambda_1 = (v - 1)/2$ and $b = v(v - 1)/6$ must be integers. So $v$ is odd. If $v$ had the remainder 5 modulo 6, then 3 would not divide $v(v - 1)$. So $v$ leaves the remainder 1 or 3. T. P. Kirkman proved in 1847 that these conditions are also sufficient [@havlicek2001]. In general they are not, as Section 11.7 shows.
@@ -92,6 +104,9 @@ Both terms are at least 0 and $\lambda_1 - \lambda > 0$, so $x = 0$. So the line
 1. input: a set of $k$-subsets of $\{1, \dots, v\}$, and $t \le k$
 2. for each $t$-subset $T$: count the blocks that contain $T$
 3. if all counts are the same number $\lambda \ge 1$, output $\lambda$; if not, report that the blocks do not form a $t$-design
+:::
+
+::: lean alg:asm-check-design
 :::
 
 ```go file=examples/D5/designs/designs.go region=lambda

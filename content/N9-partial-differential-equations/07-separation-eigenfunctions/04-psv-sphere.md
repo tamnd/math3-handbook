@@ -10,6 +10,9 @@ Let $S$ be the unit sphere in $\mathbb{R}^3$ and $r = |x|$. In the plane the fun
 A **spherical harmonic** of degree $l$ is the restriction to $S$ of a polynomial $p \in \mathcal{H}_l$.
 :::
 
+::: lean def:psv-spherical-harmonic
+:::
+
 Since $p(x) = r^l p(x/r)$, the polynomial and its restriction determine each other. For $l = 2$ there are five independent ones (@ex:plp-degree-two).
 
 ::: proposition prop:psv-dimension (Dimension, eigenvalue, orthogonality) {lean="none: Mathlib has no spaces of spherical harmonics with their dimension and the eigenvalue of the Laplacian on the sphere"}

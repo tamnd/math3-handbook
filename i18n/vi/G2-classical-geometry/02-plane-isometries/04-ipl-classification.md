@@ -1,7 +1,7 @@
 ---
 title: Sự phân loại
 source: content/G2-classical-geometry/02-plane-isometries/04-ipl-classification.md
-source_hash: "5410bb16"
+source_hash: "6f45e9b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Các tích của ba phép phản xạ cho một loại mới.
 
 ::: definition def:ipl-glide (Phép đối xứng trượt)
 Một **phép đối xứng trượt** là một ánh xạ $\tau_{\mathbf{v}} \sigma_\ell$, trong đó $\ell$ là một đường thẳng và $\mathbf{v} \ne 0$ là một vectơ song song với $\ell$. Đường thẳng $\ell$ là [trục]{.idx sub="của một phép đối xứng trượt"} của nó.
+:::
+
+::: lean def:ipl-glide
 :::
 
 Phép phản xạ và phép tịnh tiến giao hoán, vì $\sigma_\ell(x + \mathbf{v}) = \sigma_\ell(x) + \mathbf{v}$ khi $\mathbf{v}$ song song với $\ell$. Một phép đối xứng trượt không có điểm bất động, vì nó dời mỗi điểm của $\ell$ theo $\mathbf{v}$ và đưa mỗi điểm khác sang phía bên kia của $\ell$. Bình phương của nó là phép tịnh tiến $\tau_{2\mathbf{v}}$. Một chuỗi dấu chân trên cát là hoa văn của một phép đối xứng trượt, như trong @fig:ipl-glide.

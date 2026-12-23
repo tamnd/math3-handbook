@@ -58,6 +58,9 @@ Let $G$ be a uniformly random $k \times n$ matrix over $\mathbb{F}_q$, and let $
 Let $m_i \ne 0$. Fix all rows of $G$ except row $i$ in any way, and call their part of the sum $z = \sum_{l \ne i} m_l g_l$. Then $mG = x$ holds exactly when $g_i = m_i^{-1}(x - z)$. So for each choice of the other rows exactly one of the $q^n$ values of $g_i$ works. The number of matrices with $mG = x$ is $q^{(k-1)n}$, out of $q^{kn}$.
 :::
 
+::: lean prop:lcod-random-generator
+:::
+
 The two models are close. The random matrix has rank $k$ with probability
 $$ \frac{N(n, k)}{q^{kn}} = \prod_{i=0}^{k-1} \bigl( 1 - q^{i-n} \bigr) , $$ {#eq:lcod-full-rank}
 with the number $N(n, k)$ from the proof of @thm:lcod-count. For $k = 50$, $n = 100$ and $q = 2$ this is more than $1 - 2^{-50}$. Given that the rank is $k$, the code is a uniform $[n, k]_q$ code, since each code has $N(k, k)$ generator matrices. For $k = n$ the product is the probability that a square matrix is invertible. For $q = 2$ it decreases from $1/2$ to $0.2888$ as $n$ grows.

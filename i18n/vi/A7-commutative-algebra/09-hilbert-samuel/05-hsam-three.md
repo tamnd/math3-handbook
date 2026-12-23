@@ -1,7 +1,7 @@
 ---
 title: "Ba con số"
 source: content/A7-commutative-algebra/09-hilbert-samuel/05-hsam-three.md
-source_hash: "6359bfd9"
+source_hash: "1add63f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Với một vành địa phương Noether $A$, ta có $d(A) \le \delta(A)$.
 Cho $\mathfrak{q}$ là một iđêan định nghĩa với $r = \delta(A)$ phần tử sinh. Theo @thm:hsam-samuel, bậc của $\chi_{\mathfrak{q}, A}$ nhiều nhất là $r$, và bậc này là $d(A)$.
 :::
 
+::: lean prop:hsam-d-le-delta
+:::
+
 ## Sự tăng trưởng trong các dãy khớp
 
 Với bất đẳng thức thứ hai, mỗi lần ta chia cho một phần tử, và ta phải thấy rằng sự tăng trưởng giảm xuống. Cho $N \subseteq M$ là các môđun hữu hạn sinh và $\mathfrak{q}$ là một iđêan định nghĩa. Hạt nhân của $M/\mathfrak{q}^nM \to (M/N)/\mathfrak{q}^n(M/N)$ là $N/(N \cap \mathfrak{q}^nM)$, chứ không phải $N/\mathfrak{q}^nN$. Bổ đề Artin-Rees (@thm:acmp-artin-rees) nói rằng hai bộ lọc của $N$ gần nhau. Có một số nguyên $c \ge 0$ sao cho
@@ -45,12 +48,18 @@ $$ \mathfrak{q}^nN \subseteq N \cap \mathfrak{q}^nM \subseteq \mathfrak{q}^{n - 
 với $n$ đủ lớn. Hai đa thức ở ngoài có cùng bậc và cùng hệ số cao nhất. Vậy $\lambda$ cũng có bậc và hệ số cao nhất đó, và $\rho = \chi_{\mathfrak{q}, N} - \lambda$ có bậc nhỏ hơn $d(N)$. Từ đó suy ra khẳng định cuối, vì mọi hệ số cao nhất đều dương và không thể triệt tiêu nhau.
 :::
 
+::: lean lem:hsam-additive
+:::
+
 ::: corollary cor:hsam-drop (Chia cho một phần tử không là ước của không)
 Cho $M \ne 0$ là một $A$-môđun hữu hạn sinh, và cho $x \in \mathfrak{m}$ sao cho $xu = 0$ với $u \in M$ kéo theo $u = 0$. Khi đó $d(M/xM) \le d(M) - 1$.
 :::
 
 ::: proof
 Phép nhân với $x$ là một đẳng cấu từ $M$ lên $N = xM$, nên $\chi_{\mathfrak{q}, N} = \chi_{\mathfrak{q}, M}$. Trong @lem:hsam-additive với $L = M/xM$, hai hạng tử này triệt tiêu nhau, và $\chi_{\mathfrak{q}, L} = \rho$ có bậc nhỏ hơn $d(M)$.
+:::
+
+::: lean cor:hsam-drop
 :::
 
 ## Các xích bị chặn bởi sự tăng trưởng
@@ -67,6 +76,9 @@ Ta dùng quy nạp theo $d(A) \ge 0$. Nếu $d(A) = 0$, thì $\ell(A/\mathfrak{m
 Cho $d(A) \ge 1$, và cho $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_l$ là một xích các iđêan nguyên tố. Ta phải chỉ ra rằng $l \le d(A)$, và ta có thể giả sử $l \ge 1$. Miền nguyên $B = A/\mathfrak{p}_0$ là một vành địa phương Noether. Iđêan tối đại của $B$ là ảnh của $\mathfrak{m}$, nên $B/\mathfrak{m}^nB$ là một thương của $A/\mathfrak{m}^n$. Do đó $d(B) \le d(A)$.
 
 Chọn $x \in \mathfrak{p}_1$ nằm ngoài $\mathfrak{p}_0$. Ảnh của nó trong miền nguyên $B$ khác không, nên đó là một phần tử không là ước của không, và nó không khả nghịch. Đặt $C = B/xB$, một vành địa phương Noether khác không. Theo @cor:hsam-drop, $d(C) \le d(B) - 1 \le d(A) - 1$. Theo giả thiết quy nạp, $\dim C \le d(C)$. Các iđêan nguyên tố $\mathfrak{p}_1, \dots, \mathfrak{p}_l$ đều chứa $\mathfrak{p}_0$ và $x$, nên chúng cho một xích có độ dài $l - 1$ trong $C$. Vậy $l - 1 \le \dim C \le d(A) - 1$.
+:::
+
+::: lean prop:hsam-dim-le-d
 :::
 
 ::: check chk:hsam-three

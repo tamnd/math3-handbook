@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay nhị phân"
 source: content/D5-coding-theory/03-hamming-golay/05-hgol-golay.md
-source_hash: "8166002a"
+source_hash: "0069a748"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Gọi $B$ là ma trận cỡ $12 \times 12$ trên $\mathbb{F}_2$ có các hàng 
 **Mã Golay mở rộng** $\mathcal{G}_{24}$ là mã nhị phân có ma trận sinh $[\, I_{12} \mid B \,]$. **Mã Golay nhị phân** $\mathcal{G}_{23}$ là mã thu được từ $\mathcal{G}_{24}$ bằng cách đục lỗ tại vị trí 24.
 :::
 
+::: lean def:hgol-golay
+:::
+
 Các hàng $1, \dots, 11$ của $B$, khi bỏ cột đầu tiên, là các dịch chuyển của một hàng, nên phần này của $B$ là một ma trận tuần hoàn (@fig:hgol-golay-matrix).
 
 ::: figure fig:hgol-golay-matrix {fig=d5-hgol-golay-matrix width=1}
@@ -38,6 +41,9 @@ Ma trận sinh $[\, I_{12} \mid B \,]$ của $\mathcal{G}_{24}$. Một ô tô đ
 4. | với $j = 0, \dots, 11$
 5. | | nếu đúng một trong hai số $i$, $j$ bằng 0, đặt một chữ số 1 tại vị trí $13 + j$ của $g_i$
 6. | | nếu $i, j \ge 1$ và $j - i$ modulo 11 đã được đánh dấu, đặt một chữ số 1 tại vị trí $13 + j$ của $g_i$
+:::
+
+::: lean alg:hgol-golay
 :::
 
 ```go file=examples/D5/golay/golay.go region=golay
@@ -77,6 +83,9 @@ Số chữ số 1 chung của hai hàng trong ma trận tuần hoàn phụ thu�
 - Cho $i \ne i'$ với $i, i' \ge 1$. Hai hàng có chung chữ số 1 ở cột 0. Một cột $j \ge 1$ có chữ số 1 ở cả hai hàng khi cả $x = j - i$ và $y = j - i'$ đều thuộc $D$, và khi đó $x - y \equiv i' - i$. Theo phần 1, có 3 cột như vậy. Vậy hai hàng có chung $1 + 3 = 4$ vị trí, và phần tử tương ứng bằng 0.
 
 *Phần 3.* Ma trận $G = [\, I \mid B \,]$ có hạng 12 và $G G^{\mathsf T} = I + B B^{\mathsf T} = I + I = 0$. Vậy mã là tự trực giao với $k = 12 = 24/2$, và nó tự đối ngẫu. Hàng 0 của $G$ có trọng số $1 + 11 = 12$, còn các hàng khác có trọng số $1 + 7 = 8$. Các số này chia hết cho 4, nên mọi trọng số đều chia hết cho 4, theo @prop:lcod-even-weights.
+:::
+
+::: lean prop:hgol-golay-self-dual
 :::
 
 ## Không có từ trọng số 4

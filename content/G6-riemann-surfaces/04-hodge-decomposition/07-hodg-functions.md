@@ -54,6 +54,9 @@ So a compact Riemann surface has as many meromorphic functions as a curve given 
 Let $u$ be a smooth real function on $\bar{\mathbb{D}}$, that is, the restriction of a smooth function on a larger disc. Its *energy* is $E(u) = \int_{\mathbb{D}} (u_x^2 + u_y^2) \, dx \, dy = \int_{\mathbb{D}} du \wedge \star du$.
 :::
 
+::: lean def:hodg-energy
+:::
+
 The energy does not change under a biholomorphic change of coordinates, since $\star$ does not. The number $E(u)$ is not to be confused with the space $E$.
 
 ::: proposition prop:hodg-dirichlet-principle (Dirichlet's principle in the disc) {lean="none: the proof needs the formula of Green on the disc, and Mathlib has the divergence theorem only on rectangular boxes"}

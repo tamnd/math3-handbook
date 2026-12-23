@@ -1,7 +1,7 @@
 ---
 title: "Peterson, Gorenstein và Zierler"
 source: content/D5-coding-theory/08-berlekamp-welch/04-bwd-pgz.md
-source_hash: "55d39785"
+source_hash: "807a9373"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với $1 \le \nu \le t$, gọi $H_\nu$ là ma trận cỡ $\nu \times \nu$ có p
 $$ H_w \, (\Lambda_w, \dots, \Lambda_1)^{\mathsf T} = -(S_{w+1}, \dots, S_{2w})^{\mathsf T} . $$ {#eq:bwd-pgz}
 Ta không biết $w$, nhưng các ma trận cho ta biết.
 
-::: theorem thm:bwd-pgz (Số lỗi) {lean="none: needs the factorization of the Hankel matrix of the syndromes by Vandermonde matrices; the proof is long"}
+::: theorem thm:bwd-pgz (Số lỗi) {lean="none: chứng minh cần phân tích ma trận Hankel của các hội chứng thành tích các ma trận Vandermonde; chứng minh dài"}
 Cho $w \le t$. Nếu $w \ge 1$ thì $H_w$ khả nghịch. Với $w < \nu \le t$, ma trận $H_\nu$ suy biến.
 :::
 
@@ -50,6 +50,9 @@ $$ Y_l = - \frac{\Omega(X_l^{-1})}{\Lambda'(X_l^{-1})} . $$ {#eq:bwd-forney}
 Quy tắc tích (@prop:sepn-derivative-rules) cho $\Lambda' = -\sum_r X_r \prod_{m \ne r} (1 - X_m x)$. Tại $x = X_l^{-1}$ chỉ còn lại số hạng với $r = l$, nên $\Lambda'(X_l^{-1}) = -X_l \prod_{m \ne l} (1 - X_m X_l^{-1})$. Giá trị này khác 0, và thương của @eq:bwd-omega-value cho nó là $-Y_l$.
 :::
 
+::: lean thm:bwd-forney
+:::
+
 Một nhân tử hằng chung của $\Lambda$ và $\Omega$ không ảnh hưởng gì. Trong @ex:bwd-key, ta có $\Lambda' = 10x = 3x$. Với $X_1 = 3$, nghịch đảo là 5, và $Y_1 = -\Omega(5)/\Lambda'(5) = -6/1 = 1$. Với $X_2 = 4$, nghịch đảo là 2, và $Y_2 = -3/6 = 3$.
 
 ::: algorithm alg:bwd-forney (Sửa lỗi bằng tìm kiếm Chien và công thức Forney)
@@ -59,6 +62,9 @@ Một nhân tử hằng chung của $\Lambda$ và $\Omega$ không ảnh hưởng
 4. nếu tìm được ít hơn $\deg \Lambda$ không điểm, hoặc nếu có một $\Lambda'(\alpha^{-i})$ bằng 0: báo thất bại
 5. tính $n - k$ hội chứng của từ mới; nếu có một hội chứng khác 0, báo thất bại
 6. trả về từ mới
+:::
+
+::: lean alg:bwd-forney
 :::
 
 Từ mới khác $y$ ở nhiều nhất $\deg \Lambda \le t$ vị trí. Vậy một từ vượt qua bước 5 chính là từ mã ở khoảng cách không quá $t$.

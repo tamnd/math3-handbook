@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Cartan cho tính giải được"
 source: content/A9-lie-algebras/04-killing-form/04-kill-solvability.md
-source_hash: "3a01276e"
+source_hash: "888850f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Cho $L$ là một đại số Lie trên $k \subseteq \mathbb{C}$. Nếu $\kappa(
 
 ::: proof
 Đại số $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$ có đại số dẫn xuất $\operatorname{ad} [L, L]$, và $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) = \kappa(x, y)$. Vậy $\operatorname{ad} L$ giải được theo @thm:kill-cartan-solvable. Hạt nhân của $\operatorname{ad}$ là $Z(L)$, một đại số abel, và $L/Z(L) \cong \operatorname{ad} L$. Vậy $L$ giải được theo @prop:nsol-solvable-closed.
+:::
+
+::: lean cor:kill-solvable-killing
 :::
 
 Chiều ngược lại là chỗ định lý Lie được dùng. Nó đúng cho mọi môđun.

@@ -1,7 +1,7 @@
 ---
 title: "Miền Dedekind"
 source: content/A7-commutative-algebra/10-valuations-dedekind/04-dede-dedekind.md
-source_hash: "b7df5475"
+source_hash: "6e2f046c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Vành tọa độ của một đường cong afin không có điểm kỳ dị v
 
 ::: definition def:dede-dedekind (Miền Dedekind)
 Một **miền Dedekind** là một miền nguyên Noether đóng nguyên có số chiều không quá $1$.
+:::
+
+::: lean def:dede-dedekind
 :::
 
 Số chiều không quá $1$ nghĩa là mọi iđêan nguyên tố khác không đều tối đại. Một trường là một miền Dedekind có số chiều $0$. Một số sách loại các trường ra, và Chương 5 nghĩ đến trường hợp số chiều $1$ khi nó gọi tên các vành này. Ta nhận cả các trường, để các địa phương hóa và các trường hợp tầm thường không cần thêm lời nào. Khi một phát biểu cần một iđêan nguyên tố khác không, ta sẽ nói rõ.
@@ -30,6 +33,9 @@ Cho $A$ là miền Dedekind và $\mathfrak{p} \ne 0$ là một iđêan nguyên t
 Ngược lại, cho mọi $A_{\mathfrak{p}}$ như vậy là một DVR. Một trường thỏa định nghĩa, nên cho $A$ không phải là trường. Một DVR có số chiều $1$ (@sec:dede-dvr). Theo @prop:lclz-height, mọi iđêan nguyên tố khác không của $A$ có độ cao $1$, nên $\dim A = 1$. Mọi iđêan tối đại $\mathfrak{m}$ đều khác không, nên $A_{\mathfrak{m}}$ là một DVR và đóng nguyên. Theo @prop:intx-normal-local, $A$ đóng nguyên.
 :::
 
+::: lean prop:dede-local
+:::
+
 Với một trường, điều kiện này là rỗng, và cả hai vế đều đúng. Cho $A$ là một miền Dedekind có trường các thương $K$. Khi đó mỗi iđêan nguyên tố khác không $\mathfrak{p}$ cho một định giá rời rạc $v_{\mathfrak{p}}$ trên $K$, là định giá có vành $A_{\mathfrak{p}}$ (@fig:dede-local). Với $A = \mathbb{Z}$, đó là $v_p$, còn với $A = k[x]$ và $\mathfrak{p} = (x - c)$, đó là cấp triệt tiêu tại $c$. Các số mũ của @sec:dede-opening là $v_P$, $v_Q$ và $v_{Q'}$. Một phần tử $\alpha \in K$ nằm trong $A$ đúng khi $v_{\mathfrak{p}}(\alpha) \ge 0$ với mọi iđêan nguyên tố khác không $\mathfrak{p}$. Thật vậy, giả sử $\alpha \in A_{\mathfrak{m}}$ với mọi iđêan tối đại $\mathfrak{m}$. Khi đó iđêan $\{s \in A : s\alpha \in A\}$ không nằm trong iđêan tối đại nào, nên nó chứa $1$.
 
 ::: figure fig:dede-local {fig=a7-dede-local width=0.95}
@@ -46,6 +52,9 @@ Cho $A$ là một miền Dedekind có trường các thương $K$, cho $L/K$ là
 
 ::: proof
 Theo @thm:intx-finite-closure, $B$ là một $A$-môđun hữu hạn sinh và là một vành Noether. Theo @lem:intx-denominators, mỗi $y \in L$ có dạng $b/a$ với $b \in B$ và $a \in A$ khác không, nên $L$ là trường các thương của $B$. Một phần tử của $L$ nguyên trên $B$ thì nguyên trên $A$ theo phần 4 của @prop:intx-tower, nên nó nằm trong $B$. Do đó $B$ đóng nguyên. Theo @cor:intx-dimension, $\dim B = \dim A \le 1$.
+:::
+
+::: lean prop:dede-closure
 :::
 
 Với $A = \mathbb{Z}$, điều này chứng minh điều Chương 5 đã báo trước: vành các số nguyên $\mathcal{O}_L$ của mọi trường số $L$ là một miền Dedekind. Với $A = k[x]$, nó cho vành tọa độ của nhiều đường cong (@exr:dede-hyperelliptic).

@@ -1,7 +1,7 @@
 ---
 title: Phương trình cấp hai hai biến
 source: content/N9-partial-differential-equations/01-examples-classification/03-pcl-two-variables.md
-source_hash: "ccce82bc"
+source_hash: "12b4a109"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Tại một điểm của $U$, phương trình @eq:pcl-second-order là
 3. một **phương trình eliptic** nếu $b^2 - ac < 0$.
 
 Phương trình có một loại trên $U$ nếu nó có loại đó tại mỗi điểm của $U$.
+:::
+
+::: lean def:pcl-types
 :::
 
 Với $y = t$, phương trình sóng $c^2 u_{xx} - u_{tt} = 0$ có $b^2 - ac = c^2 > 0$: nó là hyperbolic. Phương trình truyền nhiệt $k u_{xx} - u_t = 0$ có $b = c = 0$: nó là parabolic. Phương trình Laplace có $b^2 - ac = -1$: nó là eliptic.
@@ -44,6 +47,9 @@ Với @eq:pcl-new-coefficients, ta có $B^2 - AC = (\det J)^2 (b^2 - ac)$. Vậy
 
 ::: proof
 Gọi $M$ là ma trận của $Q$ trong @eq:pcl-form. Các hàng của $J$ là $\nabla \xi$ và $\nabla \eta$, nên @eq:pcl-new-coefficients nói rằng ma trận mới là $J M J^{\mathsf T}$. Định thức của nó là $AC - B^2 = (\det J)^2 (ac - b^2)$, và $(\det J)^2 > 0$.
+:::
+
+::: lean prop:pcl-invariant
 :::
 
 @exr:pcl-invariant yêu cầu một chứng minh thứ hai, không dùng ma trận.

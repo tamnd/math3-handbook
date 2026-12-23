@@ -1,7 +1,7 @@
 ---
 title: "Phương trình truyền nhiệt trên cả không gian"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/02-fpde-heat.md
-source_hash: "5aafafe3"
+source_hash: "687c8af0"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Ta gọi là **nhân nhiệt** trên $\mathbb{R}^n$ họ các hàm
 $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad \text{với } \hat K_t(\xi) = e^{-4\pi^2 t |\xi|^2} . $$ {#eq:fpde-heat-kernel}
 :::
 
+::: lean def:fpde-heat-kernel
+:::
+
 ::: proposition prop:fpde-heat-good-kernel (Nhân nhiệt là một nhân tốt)
 1. $K_t > 0$ và $\int_{\mathbb{R}^n} K_t = 1$ với mỗi $t > 0$.
 2. Với mỗi $\delta > 0$, $\int_{|x| \ge \delta} K_t(x) \, dx \to 0$ khi $t \to 0$.
@@ -22,6 +25,9 @@ $$ K_t(x) = \frac{1}{(4\pi t)^{n/2}} \, e^{-|x|^2/(4t)} , \qquad t > 0 , \qquad 
 
 ::: proof
 Tích phân là $\hat K_t(0) = 1$. Trong phần 2 phép đổi biến $x = \sqrt t \, z$ cho $\int_{|z| \ge \delta/\sqrt t} K_1(z) \, dz$, đuôi của một hàm khả tích. Với phần 3, cả hai vế có biến đổi $e^{-4\pi^2 (s + t) |\xi|^2}$ theo @thm:ftr-convolution, và cả hai vế liên tục, nên @cor:ftr-injective cho đẳng thức ở mọi nơi. Với phần 4, $\partial_j^2 K_t = \big( \frac{x_j^2}{4t^2} - \frac{1}{2t} \big) K_t$, và tổng theo $j$ là $\big( \frac{|x|^2}{4t^2} - \frac{n}{2t} \big) K_t = \partial_t K_t$.
+:::
+
+::: lean prop:fpde-heat-good-kernel
 :::
 
 @fig:fpde-heat cho thấy nhân trên đường thẳng. Độ rộng tăng như $\sqrt t$.

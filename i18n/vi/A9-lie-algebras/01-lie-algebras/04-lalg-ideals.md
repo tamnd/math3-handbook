@@ -1,7 +1,7 @@
 ---
 title: "Đại số con và iđêan"
 source: content/A9-lie-algebras/01-lie-algebras/04-lalg-ideals.md
-source_hash: "5c5c5427"
+source_hash: "9aca46b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Một **đại số Lie con** của một đại số Lie $L$ là một không gian con $K$ của $L$ với $[x, y] \in K$ với mọi $x, y \in K$.
 :::
 
+::: lean def:lalg-subalgebra
+:::
+
 Các đại số của Mục 1.3 là các đại số Lie con của $\mathfrak{gl}_n$ hoặc $\mathfrak{gl}_{2n}$, và mọi đường thẳng $kx$ cũng là một đại số Lie con. Với các không gian con $I$ và $J$ của $L$, ta viết $[I, J]$ cho không gian sinh bởi các móc $[x, y]$ với $x \in I$ và $y \in J$.
 
 ::: definition def:lalg-ideal (Iđêan Lie)
 Một **iđêan Lie** của một đại số Lie $L$ là một không gian con $I$ của $L$ với $[x, y] \in I$ với mọi $x \in L$ và $y \in I$, tức là với $[L, I] \subseteq I$.
+:::
+
+::: lean def:lalg-ideal
 :::
 
 Ta nói gọn là iđêan. Vì $[y, x] = -[x, y]$, iđêan trái và iđêan phải là một. Mọi móc trong $\mathfrak{gl}_n$ có vết $0$, nên $\mathfrak{sl}_n$ là một iđêan của $\mathfrak{gl}_n$. Mục 1.3 đã chỉ ra rằng $[\mathfrak{b}_n, \mathfrak{b}_n] \subseteq \mathfrak{n}_n$, nên $\mathfrak{n}_n$ là một iđêan của $\mathfrak{b}_n$. Nhưng $\mathfrak{b}_n$ không là iđêan của $\mathfrak{gl}_n$ với $n \ge 2$, vì $[E_{21}, E_{11}] = E_{21}$.
@@ -26,6 +32,9 @@ Tổng và giao của các iđêan là iđêan, và $[I, J]$ cũng vậy với c
 Cho $I$ là một iđêan của một đại số Lie $L$. Khi đó **đại số Lie thương** $L/I$ là không gian thương của @def:quo-quotient-space với móc $[x + I, y + I] = [x, y] + I$.
 :::
 
+::: lean def:lalg-quotient
+:::
+
 Móc này xác định tốt: với $x' = x + a$ và $y' = y + b$ trong đó $a, b \in I$, $[x', y'] = [x, y] + [x, b] + [a, y] + [a, b]$, và ba số hạng cuối nằm trong $I$. Các quy tắc của @def:lalg-lie-algebra đúng trong $L/I$ vì chúng đúng trong $L$, và ánh xạ thương giữ nguyên móc. Một đại số con thì không đủ. Với $K = kx$ trong đại số có $[x, y] = y$, các phần tử $0$ và $x$ có cùng lớp, nhưng $[0, y] = 0$ và $[x, y] = y$ thì không.
 
 ## Tâm và đại số dẫn xuất
@@ -34,8 +43,14 @@ Móc này xác định tốt: với $x' = x + a$ và $y' = y + b$ trong đó $a,
 Theo định nghĩa, **tâm của đại số Lie** $L$ là $Z(L) = \{ z \in L : [z, x] = 0 \text{ với mọi } x \in L \}$.
 :::
 
+::: lean def:lalg-center
+:::
+
 ::: definition def:lalg-derived-algebra (Đại số dẫn xuất)
 Theo định nghĩa, **đại số dẫn xuất** của một đại số Lie $L$ là không gian con $[L, L]$, không gian sinh bởi mọi móc $[x, y]$.
+:::
+
+::: lean def:lalg-derived-algebra
 :::
 
 Cả hai đều là iđêan, vì $[x, z] = 0 \in Z(L)$ và mọi móc nằm trong $[L, L]$. $L$ là abel khi và chỉ khi $Z(L) = L$, và khi và chỉ khi $[L, L] = 0$. Với một iđêan $I$, thương $L/I$ là abel khi và chỉ khi $[L, L] \subseteq I$. Vậy $[L, L]$ là iđêan nhỏ nhất có thương abel, như nhóm con hoán tử đối với nhóm.
@@ -58,6 +73,9 @@ Khi đặc số của $k$ không chia hết $n$, $\mathfrak{gl}_n = \mathfrak{sl
 
 ::: definition def:lalg-simple (Đại số Lie đơn)
 Một đại số Lie $L$ là một **đại số Lie đơn** nếu nó không abel và các iđêan duy nhất của nó là $0$ và $L$.
+:::
+
+::: lean def:lalg-simple
 :::
 
 Một đại số đơn có $Z(L) = 0$ và $[L, L] = L$, vì cả hai đều là iđêan và khả năng kia sẽ làm cho $L$ abel. Điều kiện “không abel” loại bỏ đại số có số chiều $1$.

@@ -1,7 +1,7 @@
 ---
 title: "Diện tích và ký hiệu"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "f1863219"
+source_hash: "695da11c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các góc của một đa giác cơ bản được xác định bởi các đi�
 
 ::: definition def:fuch-cusp (Điểm nhọn)
 Một **điểm nhọn của nhóm Fuchs** $\Gamma$ là một điểm của $\mathbb{R} \cup \{ \infty \}$ là điểm bất động của một phần tử parabolic của $\Gamma$.
+:::
+
+::: lean def:fuch-cusp
 :::
 
 Một *đa giác cơ bản* của $\Gamma$ là một đa giác trắc địa $P$, có thể có các đỉnh ở vô cực, đồng thời là một miền cơ bản. Ngoài ra, đa giác đó phải có một phép ghép cạnh bằng các phần tử của $\Gamma$. Chẳng hạn, một miền Dirichlet compact là một đa giác cơ bản, theo @thm:fuch-dirichlet. Miền modula $F$ là một đa giác cơ bản, với một đỉnh ở vô cực, là điểm nhọn $\infty$.

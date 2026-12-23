@@ -32,6 +32,9 @@ Since $[C, C] \subseteq C$, step 3 gives $[C, C] = 0$.
 So for each $x \in C$ we have $x = x_s$, and $x_s \in H$ by step 2.
 :::
 
+::: lean thm:rtsp-centralizer
+:::
+
 ::: corollary cor:rtsp-form-on-h (The form on $H$)
 Let $H$ be a maximal toral subalgebra of $L$. The restriction of $\kappa$ to $H$ is nondegenerate. So for each $\lambda \in H^*$ there is exactly one $t_\lambda \in H$ with
 $$ \lambda(h) = \kappa(t_\lambda, h) \qquad \text{for all } h \in H, $$ {#eq:rtsp-t-lambda}
@@ -40,6 +43,9 @@ and $\lambda \mapsto t_\lambda$ is an isomorphism $H^* \to H$ of vector spaces.
 
 ::: proof
 By @thm:rtsp-centralizer, $H = L_0$, and $\kappa$ is nondegenerate on $L_0$ (@prop:rtsp-orthogonality). So the linear map $H \to H^*$, $t \mapsto \kappa(t, \,\cdot\,)$, is injective. Both spaces have the same dimension, so it is an isomorphism. Its inverse is $\lambda \mapsto t_\lambda$.
+:::
+
+::: lean cor:rtsp-form-on-h
 :::
 
 ::: example ex:rtsp-t-sl3 (The elements $t_\lambda$ in $\mathfrak{sl}_3$)
@@ -54,6 +60,9 @@ It is a subalgebra that contains $K$, and $K$ is an ideal of it.
 
 ::: definition def:rtsp-cartan (Cartan subalgebras)
 Let $L$ be a Lie algebra of finite dimension over $\mathbb{C}$. A **Cartan subalgebra** of $L$ is a [[nilpotent-lie-algebra|nilpotent]] subalgebra $K$ with $N_L(K) = K$.
+:::
+
+::: lean def:rtsp-cartan
 :::
 
 ::: proposition prop:rtsp-toral-cartan (Maximal toral subalgebras are Cartan subalgebras) {lean="none: needs toral subalgebras, which Mathlib does not have"}

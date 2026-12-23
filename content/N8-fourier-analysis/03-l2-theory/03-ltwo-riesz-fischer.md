@@ -14,6 +14,9 @@ Let $P_N = \sum_{|n| \le N} c_n e_n$. For $M > N$, orthonormality gives $\lVert 
 The map $f \mapsto \hat f$ is linear. It preserves norms by @thm:ltwo-parseval-fejer and inner products by @prop:ltwo-polarized, and it is onto by the first part. So it is unitary.
 :::
 
+::: lean thm:ltwo-riesz-fischer
+:::
+
 This is the **Riesz-Fischer theorem for the circle** [@riesz1907a; @fischer1907]. The name of @thm:lsp-riesz-fischer comes from it: the completeness of $L^2$ is the step that produces $f$. With @thm:hilb-parseval, it says that $L^2(\mathbb{T})$ and $\ell^2(\mathbb{Z})$ are two forms of one Hilbert space. A computation in one space can be done in the other, as @fig:ltwo-isometry shows.
 
 ::: figure fig:ltwo-isometry {fig=n8-ltwo-isometry width=0.95}
@@ -30,6 +33,9 @@ $$ \zeta(4) = \sum_{n \ge 1} \frac{1}{n^4} = \frac{\pi^4}{90} \approx 1.0823232 
 
 ::: proof
 With these coefficients, @eq:ltwo-parseval for $\theta^2$ is the computation of @exr:hilb-basel-four: $\frac{\pi^4}{5} = \frac{\pi^4}{9} + 8 \zeta(4)$.
+:::
+
+::: lean cor:ltwo-zeta-four
 :::
 
 Section 3.7 finds all the values $\zeta(2k)$ at once.

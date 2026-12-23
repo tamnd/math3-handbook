@@ -12,6 +12,9 @@ Let $X$ be a Riemann surface, $p \in X$, and $z$ a chart with $z(p) = 0$. A harm
 The **Green's function of a Riemann surface** $X$ with the pole $p$ is the least positive harmonic function $G_p$ on $X \setminus \{ p \}$ with a logarithmic pole at $p$. That is, $G_p > 0$, and $G_p \leq h$ for each positive harmonic function $h$ on $X \setminus \{ p \}$ with a logarithmic pole at $p$.
 :::
 
+::: lean def:unfm-green
+:::
+
 There is at most one such function, and there may be none. By definition a biholomorphic map $F \colon X \to Y$ carries one Green's function to the other, $G_{F(p)} \circ F = G_p$.
 
 ::: proposition prop:unfm-green-disc (Green's function of the disc) {lean="none: Mathlib has no Green function of a domain or of a Riemann surface"}

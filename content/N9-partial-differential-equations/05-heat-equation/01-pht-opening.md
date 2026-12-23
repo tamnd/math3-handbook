@@ -18,6 +18,9 @@ $$ u(x, t) = t^{-\alpha} \, v\Big( \frac{x}{\sqrt t} \Big) , \qquad t > 0 , $$ {
 with a number $\alpha$ and a function $v$ on $\mathbb{R}^n$, the profile.
 :::
 
+::: lean def:pht-similarity
+:::
+
 At all times its graph is the same curve, up to a stretching of the two axes. Let $\alpha = \frac n2$, and look for a profile that depends only on the distance, $v(y) = w(|y|)$. With $r = \frac{|x|}{\sqrt t}$ we get
 $$ u_t = -t^{-n/2 - 1} \Big( \frac n2 w + \frac r2 w' \Big) , \qquad \Delta u = t^{-n/2 - 1} \Big( w'' + \frac{n-1}{r} w' \Big) , $$
 where the second formula follows from the chain rule, used twice for $r = |x| t^{-1/2}$ (the same computation gives @eq:plp-radial-laplacian). So $u$ solves @eq:pht-heat for $x \ne 0$ if and only if $w'' + \frac{n-1}{r} w' + \frac r2 w' + \frac n2 w = 0$. Multiply by $r^{n-1}$, and the left side is a derivative:
@@ -49,6 +52,9 @@ Part 2. The substitution $x = \sqrt{4t} \, z$ gives $\int K_t \, dx = \pi^{-n/2}
 Part 3. On $|x| > \delta$ we have $1 \le \frac{|x|^2}{\delta^2}$, so the integral is at most $\frac{2nt}{\delta^2}$ by part 2.
 
 Part 4. By @thm:ftr-gaussian and the rule for a change of scale (@prop:ftr-rules), the Fourier transform of $K_t$ is $e^{-4\pi^2 t |\xi|^2}$. The transform turns convolutions into products (@thm:ftr-convolution), so both sides have the transform $e^{-4\pi^2 (s + t) |\xi|^2}$. By @cor:ftr-injective they are equal almost everywhere, and both are continuous. @exr:pht-semigroup gives a proof without the transform.
+:::
+
+::: lean prop:pht-kernel
 :::
 
 By part 4, a drop that spreads for the time $s$ and then for the time $t$ has spread for the time $s + t$. By part 3 nearly all of the ink is near $0$ at small times. So $K_t$ is the similarity solution of the drop.

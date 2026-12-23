@@ -24,6 +24,9 @@ If $A \ne I$ then $\theta \ne 0$, so $R_\theta - I$ is invertible and $A$ fixes 
 For $A \ne I$ in $SO(3)$, the line $\mathbb{R}\mathbf{u}$ of @thm:isp-euler is the **axis of rotation** of $A$, and $\theta$ is its angle.
 :::
 
+::: lean def:isp-axis
+:::
+
 @fig:isp-euler shows a rotation of this kind. The proof has a second consequence. In odd dimension the same determinant trick finds the eigenvalue $1$, so a rotation of $\mathbb{R}^3$ always fixes a line. In $\mathbb{R}^2$ and $\mathbb{R}^4$ it can fix only $0$.
 
 ::: figure fig:isp-euler {fig=g2-isp-euler width=0.55}
@@ -45,6 +48,9 @@ $$K = \begin{pmatrix} 0 & -u_3 & u_2 \\ u_3 & 0 & -u_1 \\ -u_2 & u_1 & 0 \end{pm
 and the entries below the diagonal give the formula.
 :::
 
+::: lean prop:isp-trace-angle
+:::
+
 When $0 < \theta < \pi$ the last formula gives $\mathbf{u}$ with its sign. When $\theta = \pi$ it gives $0$, but then $A = 2\mathbf{u}\mathbf{u}^{\mathsf{T}} - I$, and each nonzero column of $A + I$ is a multiple of $\mathbf{u}$.
 
 ::: example ex:isp-cyclic
@@ -63,6 +69,9 @@ As a matrix, $R_{\mathbf{u}, \theta} = I + \sin\theta \, K + (1 - \cos\theta) K^
 
 ::: proof
 Write $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ with $x_\perp$ in $\mathbf{u}^\perp$. The rotation fixes the first part. In the plane $\mathbf{u}^\perp$ the vector $\mathbf{u} \times x_\perp$ is $x_\perp$ turned by $\pi/2$ in the positive sense, since $\mathbf{u} \times \mathbf{v} = \mathbf{w}$ and $\mathbf{u} \times \mathbf{w} = -\mathbf{v}$. So the rotation maps $x_\perp$ to $\cos\theta \, x_\perp + \sin\theta \, (\mathbf{u} \times x_\perp)$. Now use $x_\perp = x - (\mathbf{u} \cdot x)\mathbf{u}$ and $\mathbf{u} \times x_\perp = \mathbf{u} \times x$. For the matrix form, $K^2 x = \mathbf{u} \times (\mathbf{u} \times x) = (\mathbf{u} \cdot x)\mathbf{u} - x$.
+:::
+
+::: lean thm:isp-rodrigues
 :::
 
 ## Rotations from reflections

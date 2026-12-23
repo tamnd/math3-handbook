@@ -1,7 +1,7 @@
 ---
 title: "Mã con trên trường con và vết"
 source: content/D5-coding-theory/07-reed-solomon-bch/05-rsb-subfield.md
-source_hash: "7a7f0207"
+source_hash: "5135a6bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,9 +15,12 @@ Cho $C$ là một mã tuyến tính độ dài $n$ trên $\mathbb{F}_{q^m}$. **M
 $$ C|_{\mathbb{F}_q} = C \cap \mathbb{F}_q^n . $$
 :::
 
+::: lean def:rsb-subfield-subcode
+:::
+
 Đây là một mã tuyến tính trên $\mathbb{F}_q$. Nếu nó khác $\{0\}$ thì khoảng cách tối thiểu của nó ít nhất bằng khoảng cách tối thiểu của $C$. Mã này lớn đến đâu?
 
-::: proposition prop:rsb-subfield-dimension (Số chiều của một mã con trên trường con) {lean="none: needs a check matrix that is expanded over the subfield and a rank bound over two fields; the proof is long"}
+::: proposition prop:rsb-subfield-dimension (Số chiều của một mã con trên trường con) {lean="none: chứng minh cần một ma trận kiểm tra được khai triển trên trường con, và một cận của hạng trên hai trường; chứng minh dài"}
 Cho $C$ là một mã $[n, k]$ trên $\mathbb{F}_{q^m}$. Khi đó
 $$ n - m(n - k) \le \dim_{\mathbb{F}_q} C|_{\mathbb{F}_q} \le k . $$ {#eq:rsb-subfield-dimension}
 :::
@@ -28,7 +31,7 @@ Cho $H$ là một ma trận kiểm tra của $C$ với $n - k$ hàng, và cho $\
 Với cận trên, hãy lấy các từ trong $\mathbb{F}_q^n$ độc lập trên $\mathbb{F}_q$. Ma trận có các từ đó làm hàng có một ma trận con vuông cỡ đầy đủ với định thức khác không, và định thức này không đổi trong trường lớn hơn. Vậy các từ đó độc lập trong $C$, và có nhiều nhất $k$ từ như vậy.
 :::
 
-::: proposition prop:rsb-bch-subfield (Mã BCH nằm trong mã Reed-Solomon) {lean="none: rests on thm:rsb-cyclic-rs"}
+::: proposition prop:rsb-bch-subfield (Mã BCH nằm trong mã Reed-Solomon) {lean="none: dựa trên thm:rsb-cyclic-rs"}
 Cho $n = q^m - 1 \ge 2$, cho $\alpha$ sinh ra $\mathbb{F}_{q^m}^\times$, và cho $2 \le \delta \le n$. Mã BCH độ dài $n$ trên $\mathbb{F}_q$ với khoảng cách thiết kế $\delta$ là mã con trên trường con của $\operatorname{RS}_{q^m}[n, n - \delta + 1]$ với các điểm $1, \alpha, \dots, \alpha^{n-1}$.
 :::
 
@@ -48,7 +51,7 @@ Với $k = 11$, ta có $\delta = 5$, và mã con nhị phân là mã $[15, 7, 5]
 
 Với một từ $y = (y_1, \dots, y_n)$ trên $\mathbb{F}_{q^m}$, đặt $\operatorname{Tr}(y) = (\operatorname{Tr}(y_1), \dots, \operatorname{Tr}(y_n))$, với vết từ $\mathbb{F}_{q^m}$ xuống $\mathbb{F}_q$ của @eq:ffc-trace. Với một mã tuyến tính $D$ trên $\mathbb{F}_{q^m}$, tập $\operatorname{Tr}(D) = \{\operatorname{Tr}(y) : y \in D\}$ là một mã tuyến tính trên $\mathbb{F}_q$.
 
-::: theorem thm:rsb-delsarte (Định lý Delsarte) {lean="none: needs the trace form between the two fields and a dual space argument over both fields; the proof is long"}
+::: theorem thm:rsb-delsarte (Định lý Delsarte) {lean="none: chứng minh cần dạng vết giữa hai trường và một lập luận với không gian đối ngẫu trên cả hai trường; chứng minh dài"}
 Cho $C$ là một mã tuyến tính độ dài $n$ trên $\mathbb{F}_{q^m}$. Khi đó
 $$ \bigl( C|_{\mathbb{F}_q} \bigr)^{\perp} = \operatorname{Tr}(C^{\perp}) . $$ {#eq:rsb-delsarte}
 Mã đối ngẫu ở vế trái được lấy trong $\mathbb{F}_q^n$, còn mã đối ngẫu ở vế phải được lấy trong $\mathbb{F}_{q^m}^n$.

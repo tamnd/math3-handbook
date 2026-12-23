@@ -8,6 +8,9 @@ The duals of Section 3.4 were found up to a linear bijection that keeps norms. S
 Let $X$ and $Y$ be normed spaces. An **isometric isomorphism** is a linear bijection $U \colon X \to Y$ with $\lVert U x \rVert = \lVert x \rVert$ for all $x \in X$. If one exists, $X$ and $Y$ are isometrically isomorphic, and we write $X \cong Y$.
 :::
 
+::: lean def:bop-isometric-iso
+:::
+
 An isometric isomorphism is an isomorphism of normed spaces with the constants $a = b = 1$ (@def:bsp-isomorphism). It is also an isometry of metric spaces (@def:ms-isometry), since $\lVert U x - U x' \rVert = \lVert x - x' \rVert$. Both $U$ and $U^{-1}$ have the norm $1$ when $X \ne \{0\}$. So far we have
 $$ c_0^* \cong \ell^1 , \qquad (\ell^1)^* \cong \ell^\infty , \qquad (\ell^p)^* \cong \ell^q \ \ (1 < p < \infty) , $$
 and $C(K)^*$ is isometrically isomorphic to the space of signed Radon measures on $K$.
@@ -38,6 +41,9 @@ A linear map that keeps norms is one to one, but it need not be onto. N3 calls s
 ::: proof
 1. If $T x = 0$, then $\lVert x \rVert = 0$, so $T$ is one to one. By the rank-nullity theorem, $T$ is onto.
 2. Section 3.1 showed that $S$ keeps norms, and $e_1$ is not in its range. Also $S^* S x = x$. The map $P = S S^*$ replaces $x_1$ by $0$, so $P^2 = P$, its range is $\{ x : x_1 = 0 \}$, and $x - P x = x_1 e_1$ is orthogonal to that range.
+:::
+
+::: lean prop:bop-shift-isometry
 :::
 
 So the step from finite dimension to infinite dimension breaks the rule that one to one means onto, even for maps that keep norms. The same happens in $L^2[0, 1]$. The map $(W f)(x) = \sqrt2 f(2x)$ for $x \le \frac12$, and $(W f)(x) = 0$ for $x > \frac12$, keeps norms, since $\int_0^{1/2} 2 f(2x)^2 \, dx = \int_0^1 f(t)^2 \, dt$. Its range is the subspace of the functions that are $0$ on $(\frac12, 1]$.

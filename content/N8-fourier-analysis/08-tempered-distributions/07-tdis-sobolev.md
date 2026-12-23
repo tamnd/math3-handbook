@@ -9,6 +9,9 @@ Let $s \in \mathbb{R}$. The **Sobolev space** $H^s(\mathbb{R}^n)$ is the set of 
 $$ \lVert T \rVert_{H^s}^2 = \int_{\mathbb{R}^n} (1 + |\xi|^2)^s \, |\hat T(\xi)|^2 \, d\xi < \infty . $$ {#eq:tdis-sobolev}
 :::
 
+::: lean def:tdis-sobolev
+:::
+
 By @thm:tdis-l2-restriction, $H^0(\mathbb{R}^n) = L^2(\mathbb{R}^n)$ with the same norm. The weight grows with $s$, so $H^t \subset H^s$ for $t > s$ (@fig:tdis-sobolev). For $s \ge 0$ the elements are functions in $L^2$. For $s < 0$ they need not be functions, but their transforms always are. The definition is that of $H^s(\mathbb{T})$ (@def:ltwo-sobolev), with the integral over the frequencies $\xi \in \mathbb{R}^n$ in place of the sum over $n \in \mathbb{Z}$, and with negative $s$ allowed.
 
 The multiplier $(1 + |\xi|^2)^{s/2}$ is of temperate growth. So $J_s T$, the inverse transform of $(1 + |\xi|^2)^{s/2} \hat T$, is defined for each $T \in \mathcal{S}'(\mathbb{R}^n)$, and $J_s$ is a bijection of $\mathcal{S}'(\mathbb{R}^n)$ with the inverse $J_{-s}$. The operators $J_{-s}$ with $s > 0$ are the Bessel potentials. By definition $J_s$ maps $H^s(\mathbb{R}^n)$ onto $L^2(\mathbb{R}^n)$ and keeps the norm. So $H^s(\mathbb{R}^n)$ is a Hilbert space.

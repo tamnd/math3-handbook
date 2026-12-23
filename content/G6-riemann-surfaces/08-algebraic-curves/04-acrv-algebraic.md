@@ -15,6 +15,9 @@ Let $n \geq 1$. A **smooth projective algebraic curve** in $\mathbb{P}^n$ is a c
 2. for each $q \in C$ there are $n - 1$ homogeneous polynomials that vanish on $C$ and have linearly independent gradients at $q$.
 :::
 
+::: lean def:acrv-projective-curve
+:::
+
 For $n = 1$ the second condition is empty, and $C = \mathbb{P}^1$ is the only case. A smooth projective plane curve of @def:rsurf-projective-curve is an example with $n = 2$, since it is connected by @prop:brc-plane-curve-genus.
 
 ::: lemma lem:acrv-curve-surface (A smooth curve is a surface) {lean="none: the proof needs charts on a smooth projective curve by the implicit function theorem, and Mathlib has no complex manifold structure on projective space"}

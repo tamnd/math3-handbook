@@ -16,6 +16,9 @@ Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$.
 2. The range $R$ is a closed subspace of $Y$, so it is a Banach space. Part 1 applies to $T \colon X \to R$, and $\lVert x \rVert \le \lVert T^{-1} \rVert \, \lVert T x \rVert$.
 :::
 
+::: lean thm:omap-bounded-inverse
+:::
+
 Part 1 is the **bounded inverse theorem**, and part 2 is the converse of @thm:bop-closed-range promised in Chapter 3. Together they say that a one to one operator between Banach spaces has a closed range exactly when it is bounded below. When $T$ has a kernel, part 2 of @thm:omap-open-mapping chooses a good solution in each class $x + \ker T$. In the example of Section 5.3 the kernel of $D$ is the constants, and the best constant $\frac32$ comes from the best choice in each class $V g + C$.
 
 For example, let $\varphi \in C[0, 1]$, and let $(M_\varphi f)(x) = \varphi(x) f(x)$ on $L^2[0, 1]$. If the zeros of $\varphi$ form a null set, then $M_\varphi$ is one to one. If $|\varphi| \ge c > 0$ on $[0, 1]$, then $\lVert M_\varphi f \rVert \ge c \lVert f \rVert$, and the range is closed. Now let the zeros of $\varphi$ form a null set, and let $\varphi(x_0) = 0$. Then for each $\varepsilon > 0$ there is an interval $I$ about $x_0$ with $|\varphi| < \varepsilon$ on $I$. The function $f = \mathbb{1}_I / \sqrt{|I|}$ has $\lVert f \rVert = 1$ and $\lVert M_\varphi f \rVert \le \varepsilon$. So $M_\varphi$ is not bounded below, and by part 2 its range is not closed. The operator $M$ of Chapter 3 is the case $\varphi(x) = x$.
@@ -30,6 +33,9 @@ Let $\lVert \cdot \rVert_a$ and $\lVert \cdot \rVert_b$ be norms on a vector spa
 
 ::: proof
 The identity from $(X, \lVert \cdot \rVert_a)$ to $(X, \lVert \cdot \rVert_b)$ is a bounded bijection between Banach spaces. Its inverse is bounded by @thm:omap-bounded-inverse, so $\lVert x \rVert_a \le C' \lVert x \rVert_b$.
+:::
+
+::: lean prop:omap-equivalent-norms
 :::
 
 On $C[0, 1]$ we have $\lVert f \rVert_1 \le \lVert f \rVert_\infty$, and the max norm is complete. So the proposition can decide the completeness of $\lVert \cdot \rVert_1$ on $C[0, 1]$, as @exr:omap-l1-incomplete asks you to check.
@@ -50,6 +56,9 @@ The map $F$ is a one to one operator from $L^1[-\pi, \pi]$ into $c_0$, and it is
 *Not onto.* If $F$ were onto $c_0$, then @thm:omap-bounded-inverse would give a constant $C$ with $\lVert f \rVert_1 \le C \lVert F f \rVert_\infty$ for all $f$. The Dirichlet kernel $D_n = 1 + 2 \sum_{k=1}^n \cos k t$ of @eq:baire-dirichlet-kernel has $a_k = 2$ for $0 \le k \le n$ and all other coefficients $0$. So $\lVert F D_n \rVert_\infty = 2$, while $\lVert D_n \rVert_1 = 2 \pi L_n \to \infty$ by @eq:baire-lebesgue-constants.
 :::
 
+::: lean prop:omap-fourier-not-onto
+:::
+
 The first part is the Riemann-Lebesgue lemma. The proof that $F$ is not onto finds no particular null sequence outside the range of $F$. The coefficients of functions in $L^1$ tend to $0$ at many rates, as @fig:omap-fourier shows.
 
 ::: figure fig:omap-fourier {fig=n7-omap-fourier width=0.7}
@@ -66,6 +75,9 @@ Let $X \ne \{0\}$ be a separable Banach space. There is a closed subspace $M$ of
 The unit sphere of $X$ is separable, as a subset of a separable metric space. Let $(x_k)$ be dense in it, and let $T a = \sum_k a_k x_k$ for $a \in \ell^1$. The series converges absolutely, and $\lVert T a \rVert \le \lVert a \rVert_1$. Let $y \in B_X$ with $y \ne 0$, and let $\varepsilon > 0$. Choose $k$ with $\lVert x_k - y / \lVert y \rVert \rVert < \varepsilon$. Then $a = \lVert y \rVert e_k$ lies in the unit ball of $\ell^1$, and $\lVert T a - y \rVert < \varepsilon$. So the closure of $T(B_{\ell^1})$ contains $B_X$, and step 2 of the proof of @thm:omap-open-mapping, with $\delta = 1$, shows that $T$ is onto.
 
 Let $M$ be the kernel of $T$, a closed subspace. The map $\tilde T [a] = T a$ is well defined on $\ell^1 / M$, linear and bijective. It is bounded, since $\lVert T a \rVert = \lVert T (a - m) \rVert \le \lVert a - m \rVert_1$ for each $m \in M$. The space $\ell^1 / M$ is a Banach space by @thm:bsp-ellp-complete and @thm:bsp-quotient-banach. By @thm:omap-bounded-inverse, $\tilde T$ is an isomorphism (@def:bsp-isomorphism).
+:::
+
+::: lean prop:omap-quotient-ell1
 :::
 
 In fact $\tilde T$ keeps the norm (@exr:omap-quotient-isometric).

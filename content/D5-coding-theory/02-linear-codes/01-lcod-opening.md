@@ -14,6 +14,9 @@ In this volume $q$ is a power of a prime, and $\mathbb{F}_q$ is the [[finite-fie
 A **linear code** of length $n$ over $\mathbb{F}_q$ is a subspace $C$ of $\mathbb{F}_q^n$. If $C$ has [[dimension]] $k$, we call it an $[n, k]_q$ code. If $C \ne \{0\}$ has the minimum distance $d$, it is an $[n, k, d]_q$ code. For $q = 2$ we omit the index and write $[n, k]$ and $[n, k, d]$.
 :::
 
+::: lean def:lcod-linear-code
+:::
+
 So $C$ contains the zero word, the sum of two codewords, and each multiple of a codeword. For $q = 2$ the only multiples are $0$ and $c$, so a nonempty set of binary words is a linear code exactly when it is closed under sums.
 
 An $[n, k]_q$ code has $q^k$ codewords. Take a [[basis]] $g_1, \dots, g_k$ of $C$. Each codeword is $m_1 g_1 + \dots + m_k g_k$ for exactly one choice of the $k$ coefficients in $\mathbb{F}_q$ (@prop:unique-combination), and there are $q^k$ choices. So the rate of the code is $(\log_q q^k)/n = k/n$. In the notation of Chapter 1, an $[n, k, d]_q$ code is an $(n, q^k, d)_q$ code.
@@ -38,6 +41,9 @@ $$ d(C) = \min \{ \operatorname{wt}(c) : c \in C, \ c \ne 0 \} . $$ {#eq:lcod-mi
 
 ::: proof
 Let $w$ be the minimum on the right. Let $c \ne c'$ be codewords. The difference $c - c'$ is a nonzero codeword, since $C$ is a subspace. By @prop:chan-weight-distance, $d(c, c') = \operatorname{wt}(c - c') \ge w$. So $d(C) \ge w$. On the other hand, let $c$ be a nonzero codeword of weight $w$. The zero word is a codeword too, and $d(c, 0) = \operatorname{wt}(c) = w$. So $d(C) \le w$.
+:::
+
+::: lean thm:lcod-min-weight
 :::
 
 ::: example ex:lcod-weights (Weights of the Hamming code and the tetracode)

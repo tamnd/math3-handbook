@@ -51,6 +51,9 @@ Follow part 2 for the map $(x, y) \mapsto (x, xy)$. Here $A = k[u, v]$ and $B = 
 A subset $C$ of a quasi-projective variety $X$ is a **constructible set** if it is a finite union of sets $U \cap Z$ with $U$ open and $Z$ closed in $X$.
 :::
 
+::: lean def:vdim-constructible
+:::
+
 The image in @ex:vdim-crush is constructible: it is the union of the open set $a \ne 0$ and the closed set $\{ (0, 0) \}$. The next result says that no image can be worse.
 
 ::: proposition prop:vdim-image (Images are constructible) {lean="none: Mathlib has Chevalley's theorem for finitely presented morphisms of schemes, not for morphisms of quasi-projective varieties as sets of points"}

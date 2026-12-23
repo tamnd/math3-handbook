@@ -8,6 +8,9 @@ A convex polygon is the convex hull of its vertices, and a disc is the convex hu
 Let $A$ be a convex subset of a vector space. The **extreme points of a convex set** $A$ are the points $u \in A$ with this property: if $u = (1 - t) y + t z$ with $y, z \in A$ and $0 < t < 1$, then $y = z = u$. We write $\operatorname{ext} A$ for the set of the extreme points of $A$.
 :::
 
+::: lean def:wtop-extreme
+:::
+
 It is enough to test $t = \frac12$, as in @sec:bsp-isomorphism. If $u = (1 - t) y + t z$ with $y \ne z$ and $t \le \frac12$, then $u$ is the midpoint of $y$ and $y + 2t (z - y)$, which lie in the segment from $y$ to $z$. The case $t > \frac12$ is the same with $y$ and $z$ exchanged.
 
 @fig:wtop-extreme shows three sets. The extreme points of a convex polygon are its vertices. Those of a closed disc are the points of its boundary circle. For the closed half disc $\{ x^2 + y^2 \le 1, \ y \ge 0 \}$ they are the points of the upper half circle, including the two ends $(\pm 1, 0)$. The other points of the diameter are midpoints of two points of the diameter.
@@ -68,6 +71,9 @@ Step 2. Order the faces by inclusion. The intersection of a chain of faces is no
 Step 3. Let $A_0$ be the closure of $\operatorname{conv}(\operatorname{ext} A)$ in $E$. It is convex, and $A_0 \subseteq A$, since $A$ is convex and closed in the Hausdorff space $E$ (@thm:tcpt-compact-closed). Suppose that $p \in A \setminus A_0$, and take $\psi \in \Lambda$ with $\psi(p) > \sup_{A_0} \psi$. The face $A_\psi$ of step 1 is compact and convex. Step 2, applied to $A_\psi$ in place of $A$, gives an extreme point $u$ of $A_\psi$. It is an extreme point of $A$: if $u = (1 - t) y + t z$ with $y, z \in A$, then $y, z \in A_\psi$, since $A_\psi$ is a face of $A$, so $y = z = u$. Thus $u \in A_0$. But $\psi(u) = \max_A \psi \ge \psi(p) > \sup_{A_0} \psi$, which is false. So $A_0 = A$.
 :::
 
+::: lean thm:wtop-krein-milman
+:::
+
 @fig:wtop-krein-milman shows the steps for a set in the plane. With the Banach-Alaoglu theorem, the theorem applies to $\overline{B}_{X^*}$ for each normed space $X$. In a reflexive space it applies to $\overline{B}_X$ by @thm:wtop-reflexive-ball.
 
 ::: figure fig:wtop-krein-milman {fig=n7-wtop-krein-milman width=0.95}
@@ -88,6 +94,9 @@ $$ \mu = a \, \frac{\mu_U}{a} + (1 - a) \, \frac{\mu_{K \setminus U}}{1 - a} , $
 and the two measures on the right have norm $1$ and are different. So each open set has $|\mu|(U) \in \{ 0, 1 \}$. If each point of $K$ had an open neighbourhood $U$ with $|\mu|(U) = 0$, finitely many of them would cover $K$, and $|\mu|(K) = 0$. So some $t$ has $|\mu|(U) = 1$ for each open $U \ni t$. The measure $|\mu|$ is outer regular (@def:rmk-radon), so $|\mu|(\{t\}) = 1$ and $|\mu|(K \setminus \{t\}) = 0$. Hence $\mu = \mu(\{t\}) \, \delta_t$ with $|\mu(\{t\})| = 1$.
 :::
 
+::: lean prop:wtop-extreme-ck
+:::
+
 For complex scalars the same proof shows that the extreme points are the measures $a \, \delta_t$ with $t \in K$, $a \in \mathbb{C}$ and $|a| = 1$. In the first part, $1$ is an extreme point of the closed unit disc of $\mathbb{C}$, so again $\mu(\{t\}) = \nu(\{t\}) = 1$.
 
 By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the weak-star closure of the combinations $\sum_i b_i \delta_{t_i}$ with $\sum_i |b_i| \le 1$. So each signed measure of total variation at most $1$ is a weak-star limit of a net of measures with finitely many atoms, as the Riemann sums of Section 7.4 are for Lebesgue measure.
@@ -102,6 +111,9 @@ By @thm:wtop-alaoglu and @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ is the 
 Part 1 follows from @thm:wtop-alaoglu and @thm:wtop-krein-milman. For $c_0$, part 2 is proved in @sec:bsp-isomorphism, and @fig:wtop-ball-c0 recalls the argument. In $L^1[0, 1]$, let $\lVert f \rVert_1 < 1$. Then $f$ is the midpoint of the functions $f + \varepsilon$ and $f - \varepsilon$, with the constant $\varepsilon = 1 - \lVert f \rVert_1$. Let $\lVert f \rVert_1 = 1$. The function $I(s) = \int_0^s |f|$ is continuous, with $I(0) = 0$ and $I(1) = 1$, so $I(s) = \frac12$ for some $s$. Let $f_1 = 2 f \mathbb{1}_{[0, s]}$ and $f_2 = 2 f \mathbb{1}_{(s, 1]}$, with the indicator functions of the two intervals. Then $\lVert f_1 \rVert_1 = \lVert f_2 \rVert_1 = 1$, $f_1 \ne f_2$, and $f = \frac12 (f_1 + f_2)$.
 
 For part 3, an isometric isomorphism $V$ of $Z$ onto $Y^*$ maps $\overline{B}_Z$ onto $\overline{B}_{Y^*}$ and keeps convex combinations. So it maps extreme points to extreme points, and parts 1 and 2 show that $Z$ is neither $c_0$ nor $L^1[0, 1]$.
+:::
+
+::: lean prop:wtop-c0-not-dual
 :::
 
 ::: figure fig:wtop-ball-c0 {fig=n7-wtop-ball-c0 width=0.95}
@@ -122,6 +134,9 @@ Let $W$ be the set of the $\mu \in \overline{B}_{C(K)^*}$ with $\int g \, d\mu =
 Let $h \in \mathcal{A}$ with $\lVert h \rVert_\infty \le 1$, and let $g = \frac14 (h + 2)$, so $g \in \mathcal{A}$ and $\frac14 \le g \le \frac34$. Let $a = \int g \, d|\mu|$, so $\frac14 \le a \le \frac34$. The measures $\mu_1 = g \mu / a$ and $\mu_2 = (1 - g) \mu / (1 - a)$ have norm $1$, by @prop:radn-density-parts. They lie in $W$, since $\int v g \, d\mu = 0$ for $v \in \mathcal{A}$, as $v g \in \mathcal{A}$. And $\mu = a \mu_1 + (1 - a) \mu_2$. Since $\mu$ is extreme, $\mu_1 = \mu$, so $(g - a) \mu = 0$ and $\int |g - a| \, d|\mu| = 0$. Thus $|\mu|$ is $0$ on the open set $\{ g \ne a \}$, where $h$ differs from the constant $4 a - 2$.
 
 For each such $h$, let $r_h = 4 a - 2$, and let $P$ be the set of the points $t$ with $h(t) = r_h$ for each such $h$. The complement of $P$ is a union of open sets of $|\mu|$-measure $0$. Each compact subset of the complement lies in the union of finitely many of them, so it has measure $0$, and $|\mu|(K \setminus P) = 0$ by inner regularity (@def:rmk-radon). So $P$ is not empty. Each $h$ is constant on $P$, and $\mathcal{A}$ separates points, so $P = \{ t \}$ for one point $t$. Then $|\mu| = \delta_t$, and $\mu = \pm \delta_t$. But $1 \in \mathcal{A}$ and $\int 1 \, d\mu = \pm 1 \ne 0$. This contradiction shows that $\mathcal{A}$ is dense.
+:::
+
+::: lean thm:wtop-de-branges
 :::
 
 The proof finds no approximation. It shows that a functional that vanishes on $\mathcal{A}$ vanishes on $C(K)$, and the extreme points make the measure simple enough to see this. N3 needed a compact metric space, and this proof works on each compact Hausdorff space.

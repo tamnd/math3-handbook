@@ -10,6 +10,9 @@ An [isometry of space]{.idx} is a map $f \colon \mathbb{R}^3 \to \mathbb{R}^3$ w
 $O(3)$ is the group of the orthogonal $3 \times 3$ matrices, and $SO(3)$ is its subgroup of the matrices with determinant $1$. $E(3)$ is the group of the isometries of space.
 :::
 
+::: lean def:isp-orthogonal
+:::
+
 An orthogonal matrix $A$ has $A^{\mathsf{T}} A = I$, so $(\det A)^2 = 1$ and $\det A = \pm 1$.
 
 ::: proposition prop:isp-affine (Isometries of space are affine)
@@ -22,6 +25,9 @@ A map $x \mapsto Ax + b$ with $A$ orthogonal keeps distances, since $\lVert Ax -
 Conversely, let $f$ be an isometry, let $b = f(0)$ and $g(x) = f(x) - b$. Then $g$ is an isometry with $g(0) = 0$, so $\lVert g(x) \rVert = \lVert x \rVert$ for each $x$. From
 $$\lVert x - y \rVert^2 = \lVert x \rVert^2 - 2\, x \cdot y + \lVert y \rVert^2$$
 and the same identity for $g(x)$ and $g(y)$ we get $g(x) \cdot g(y) = x \cdot y$. So $g(\mathbf{e}_1)$, $g(\mathbf{e}_2)$, $g(\mathbf{e}_3)$ are orthonormal. Let $A$ be the orthogonal matrix with these columns, and let $h = A^{\mathsf{T}} g$. Then $h$ keeps dot products and fixes each $\mathbf{e}_i$, so $h(x) \cdot \mathbf{e}_i = h(x) \cdot h(\mathbf{e}_i) = x \cdot \mathbf{e}_i$ for each $i$. The coordinates of $h(x)$ and $x$ agree, so $h(x) = x$ and $f(x) = Ax + b$. The vector $b$ is $f(0)$, and the columns of $A$ are $f(\mathbf{e}_i) - b$, so the pair is unique.
+:::
+
+::: lean prop:isp-affine
 :::
 
 So the rule $(A, b)(A', b') = (AA', Ab' + b)$ of Chapter 2 holds in space too, and $E(3)$ is the semidirect product of the translations and $O(3)$. An isometry is direct when $\det A = 1$ and opposite when $\det A = -1$, as in @def:ipl-direct.
@@ -58,8 +64,14 @@ This matrix is orthogonal with determinant $1$, and we also write $R_{\mathbf{u}
 A **screw motion** is a rotation about a line $\ell$ by an angle $\theta \ne 0$, followed by a translation by a vector $\mathbf{t} \ne 0$ parallel to $\ell$. The line $\ell$ is its axis.
 :::
 
+::: lean def:isp-screw
+:::
+
 ::: definition def:isp-rotary-reflection (Rotary reflection)
 A **rotary reflection** is a rotation about a line $\ell$ by an angle $\theta \ne 0$, followed by the reflection in a plane $\Pi$ perpendicular to $\ell$. The rotary reflection with $\theta = \pi$ is the **point reflection** in the point $C$ where $\ell$ meets $\Pi$, the map $x \mapsto 2C - x$.
+:::
+
+::: lean def:isp-rotary-reflection
 :::
 
 In the second definition the two maps commute, and so do the rotation and the translation in the first. For the point reflection, take $C = 0$ and $\ell$ the $z$-axis: the rotation by $\pi$ is $(x, y, z) \mapsto (-x, -y, z)$, and then the reflection in the $xy$-plane gives $(-x, -y, -z)$.

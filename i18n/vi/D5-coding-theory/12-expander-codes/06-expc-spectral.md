@@ -1,7 +1,7 @@
 ---
 title: "Độ giãn nở từ các trị riêng"
 source: content/D5-coding-theory/12-expander-codes/06-expc-spectral.md
-source_hash: "2393d592"
+source_hash: "1b73135b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $G$ là một đồ thị $d$-chính quy trên $N \ge 2$ đỉnh, không có
 $$ \lambda = \max(|\lambda_2|, |\lambda_N|) . $$ {#eq:expc-lambda}
 Với các tập đỉnh $S$ và $T$, gọi $e(S, T)$ là số cặp $(s, t)$ với $s \in S$, $t \in T$ sao cho $st$ là một cạnh. Như vậy $e(S, S)$ bằng hai lần số cạnh nằm trong $S$.
 
-::: lemma lem:expc-mixing (Các cạnh giữa hai tập) {lean="none: needs an orthonormal basis of eigenvectors of the adjacency matrix and the second largest absolute eigenvalue; the proof is long"}
+::: lemma lem:expc-mixing (Các cạnh giữa hai tập) {lean="none: chứng minh cần một cơ sở trực chuẩn gồm các vectơ riêng của ma trận kề và trị tuyệt đối lớn thứ hai của các giá trị riêng; chứng minh dài"}
 Cho $G$ là một đồ thị $d$-chính quy trên $N \ge 2$ đỉnh, và $\lambda$ như trong @eq:expc-lambda. Với mọi tập đỉnh $S$ và $T$,
 $$ \Bigl| \, e(S, T) - \frac{d|S||T|}{N} \, \Bigr| \le \lambda \sqrt{|S||T|} . $$ {#eq:expc-mixing}
 :::
@@ -44,6 +44,9 @@ Cho $G$ là một đồ thị $d$-chính quy trên $N$ đỉnh, và đánh số 
 4. đầu ra: ma trận gồm $N(d - k_0)$ hàng
 :::
 
+::: lean alg:expc-tanner
+:::
+
 ```go file=examples/D5/expander/expander.go region=tanner
 var at []int // the edges at v
 for e, uv := range edges {
@@ -60,7 +63,7 @@ for _, check := range inner {
 }
 ```
 
-::: theorem thm:expc-tanner-distance (Tốc độ và khoảng cách của một mã trên các cạnh) {lean="none: rests on lem:expc-mixing"}
+::: theorem thm:expc-tanner-distance (Tốc độ và khoảng cách của một mã trên các cạnh) {lean="none: dựa trên lem:expc-mixing"}
 Cho $G$ là một đồ thị $d$-chính quy trên $N \ge 2$ đỉnh với $d \ge 1$ và $\lambda$ như trong @eq:expc-lambda. Cho mã trong có tốc độ $r_0 = k_0/d$ và khoảng cách tương đối $\delta_0 = d_0/d$, và đặt $n = Nd/2$. Khi đó mã Tanner có tốc độ ít nhất là $2r_0 - 1$, và mỗi từ mã khác không có trọng số ít nhất là
 $$ n \, \delta_0 \Bigl( \delta_0 - \frac{\lambda}{d} \Bigr) . $$ {#eq:expc-tanner-distance}
 :::
@@ -89,7 +92,7 @@ Một đồ thị $d$-chính quy được gọi là một đồ thị Ramanujan 
 
 G. Zémor đã cải tiến bộ giải mã cho các mã này. Ông lấy một đồ thị hai phía, để các cạnh tại các đỉnh bên trái rời nhau, và các cạnh tại các đỉnh bên phải cũng vậy. Một vòng giải mã mã trong tại mọi đỉnh bên trái, vòng tiếp theo tại mọi đỉnh bên phải, và cứ thế.
 
-::: proposition prop:expc-zemor (Bộ giải mã của Zémor, chỉ phát biểu) {lean="none: the decoder of Zemor is not in Mathlib; the book gives no proof"}
+::: proposition prop:expc-zemor (Bộ giải mã của Zémor, chỉ phát biểu) {lean="none: Mathlib không có bộ giải mã của Zemor; sách không chứng minh kết quả này"}
 Cho $G$ là một đồ thị hai phía $d$-chính quy với $N$ đỉnh ở mỗi phía, và $\lambda$ là trị riêng lớn thứ hai của nó. Cho mã trong là mã nhị phân có khoảng cách tối thiểu $d_0 = \delta_0 d > 3\lambda$, và cho $0 < \beta < 1$ cố định. Khi đó bộ giải mã với các vòng luân phiên sửa được mọi mẫu gồm nhiều nhất
 $$ \beta \, \frac{\delta_0}{2} \Bigl( \frac{\delta_0}{2} - \frac{\lambda}{d} \Bigr) n $$
 lỗi, trong đó $n = Nd$, sau $O(\log n)$ vòng. Với $d$ cố định, mọi vòng cộng lại có thể thực hiện bằng $O(n)$ phép toán.

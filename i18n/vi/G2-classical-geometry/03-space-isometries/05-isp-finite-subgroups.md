@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hữu hạn gồm các phép quay
 source: content/G2-classical-geometry/03-space-isometries/05-isp-finite-subgroups.md
-source_hash: "048feedf"
+source_hash: "1aee5d1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chứng minh đếm các điểm mà các phép quay giữ cố định trên m�
 
 ::: definition def:isp-pole (Cực)
 Cho $G$ là một nhóm con hữu hạn của $SO(3)$. Một **cực** của $G$ là một vectơ đơn vị $p$ với $gp = p$ cho một $g \ne I$ nào đó thuộc $G$.
+:::
+
+::: lean def:isp-pole
 :::
 
 Theo @thm:isp-euler, mỗi $g \ne I$ thuộc $G$ có đúng hai cực, là hai vectơ đơn vị trên trục của nó. Với một cực $p$, nhóm con ổn định $G_p$ gồm các phép quay thuộc $G$ quanh trục đi qua $p$, cùng với $I$. Nó tác động trung thành lên mặt phẳng $p^\perp$ bằng các phép quay, nên nó là nhóm cyclic theo @thm:ipl-leonardo. Đặt $n_p = |G_p| \ge 2$. Một phép quay $g$ thuộc $G$ biến cực thành cực: nếu $hp = p$ thì $(ghg^{-1})(gp) = gp$. Vậy $G$ tác động lên tập các cực, và $n_p$ như nhau với các cực trong cùng một quỹ đạo.

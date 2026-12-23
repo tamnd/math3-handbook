@@ -1,7 +1,7 @@
 ---
 title: "Bao đóng xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/05-pvar-closure.md
-source_hash: "20a3996b"
+source_hash: "7520f633"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một đa tạp afin trong $\mathbb{A}^n \cong U_0$ có một bao đóng trong $
 Cho $f \in k[x_1, \dots, x_n]$ khác không có bậc $d$. Phép **thuần nhất hóa** cho từ $f$ dạng
 $$ f^{\mathrm{h}} = x_0^d \, f\!\left( \frac{x_1}{x_0}, \dots, \frac{x_n}{x_0} \right) \in S_d . $$
 Phép **khử thuần nhất hóa** cho từ một dạng $F \in S$ đa thức $F(1, x_1, \dots, x_n)$.
+:::
+
+::: lean def:pvar-homogenization
 :::
 
 Trong thực hành mỗi đơn thức của $f$ nhận lũy thừa của $x_0$ nâng bậc của nó lên $d$. Với $f = x_2 - x_1^2$ ta được $f^{\mathrm{h}} = x_0x_2 - x_1^2$. Trong mặt phẳng với các chữ $x, y, z$ biến thêm vào là $z$, và thuần nhất hóa của $y^2 - x^3 + x$ là $y^2z - x^3 + xz^2$.
@@ -37,6 +40,9 @@ Cho $f$ và $g$ là các đa thức khác không trong $k[x_1, \dots, x_n]$, và
 
 ::: definition def:pvar-closure (Bao đóng xạ ảnh)
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin. Với $\mathbb{A}^n = U_0 \subseteq \mathbb{P}^n$, ta gọi là **bao đóng xạ ảnh** $\overline{X}$ của $X$ bao đóng của $X$ trong $\mathbb{P}^n$. Các điểm của $\overline{X}$ với $x_0 = 0$ là *các điểm ở vô cực* của $X$.
+:::
+
+::: lean def:pvar-closure
 :::
 
 ::: theorem thm:pvar-closure (Các phương trình của bao đóng) {lean="none: Mathlib has no projective closure of an affine variety and no homogenization of an ideal, so the equations of the closure have no statement there"}

@@ -8,11 +8,17 @@ A code that only detects errors makes one kind of mistake: the channel turns the
 Let $C$ be a linear code of length $n$ over $\mathbb{F}_q$, and let $A_i$ be the number of codewords of Hamming weight $i$. The list $(A_0, A_1, \dots, A_n)$ is the **weight distribution** of $C$.
 :::
 
+::: lean def:macw-weight-distribution
+:::
+
 So $A_0 = 1$ and $\sum_i A_i = |C|$. If $C \ne \{0\}$ has minimum distance $d$, then $A_i = 0$ for $0 < i < d$, and $A_d > 0$.
 
 ::: definition def:macw-weight-enumerator (Weight enumerator)
 The **weight enumerator** of $C$ is the polynomial
 $$ W_C(x, y) = \sum_{c \in C} x^{n - \operatorname{wt}(c)} y^{\operatorname{wt}(c)} = \sum_{i=0}^{n} A_i \, x^{n-i} y^i . $$ {#eq:macw-enumerator}
+:::
+
+::: lean def:macw-weight-enumerator
 :::
 
 Each zero letter contributes a factor $x$, and each nonzero letter a factor $y$. The code $\{0\}$ has the weight enumerator $x^n$. The whole space $\mathbb{F}_q^n$ has $(x + (q - 1)y)^n$, since each letter is 0 or one of $q - 1$ others. The binary repetition code has $x^n + y^n$, and the $[7, 4]$ Hamming code has $x^7 + 7x^4y^3 + 7x^3y^4 + y^7$.
@@ -24,6 +30,9 @@ $$ P_{\mathrm{ud}}(C, p) = \sum_{i=1}^{n} A_i \, p^i (1 - p)^{n-i} = W_C(1 - p, 
 
 ::: proof
 Let $c \in C$ be sent, and let $c + z$ arrive (@def:chan-bsc). Since $C$ is linear, $c + z \in C$ exactly when $z \in C$. So the error is undetected exactly when $z$ is a nonzero codeword. A fixed word $z$ of weight $i$ occurs with probability $p^i (1 - p)^{n-i}$, and there are $A_i$ codewords of weight $i$.
+:::
+
+::: lean prop:macw-undetected
 :::
 
 ::: example ex:macw-hamming-undetected (The Hamming code of length 7)

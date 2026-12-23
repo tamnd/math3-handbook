@@ -1,7 +1,7 @@
 ---
 title: "Định lý Paley-Wiener"
 source: content/N8-fourier-analysis/11-uncertainty/05-uncp-paley-wiener.md
-source_hash: "0effc65e"
+source_hash: "e94e6e3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Theo @prop:uncp-compact-support giá compact ở một bên cho một hàm nguy�
 ::: definition def:uncp-exponential-type (Kiểu mũ)
 Cho $\tau \ge 0$. Một **hàm nguyên kiểu mũ** $\tau$ là một hàm nguyên $F$ sao cho với mọi $\varepsilon > 0$ có một hằng số $K_\varepsilon$ với
 $$ |F(z)| \le K_\varepsilon \, e^{(\tau + \varepsilon)|z|} \qquad (z \in \mathbb{C}) . $$ {#eq:uncp-type}
+:::
+
+::: lean def:uncp-exponential-type
 :::
 
 Vậy kiểu $\tau$ có nghĩa là kiểu nhiều nhất là $\tau$. Các hàm $e^{i\tau z}$, $\sin \tau z$ và $\cos \tau z$ có kiểu $\tau$, các đa thức có kiểu $0$, và $e^{z^2}$ không có kiểu nào.

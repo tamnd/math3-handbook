@@ -8,6 +8,9 @@ Each element of $A$ now becomes a continuous function on the compact space $\Del
 The **Gelfand transform** of $a \in A$ is the function $\hat{a} \colon \Delta(A) \to \mathbb{C}$, $\hat{a}(\varphi) = \varphi(a)$.
 :::
 
+::: lean def:gelf-transform
+:::
+
 For $A = C(K)$, identify $\Delta(A)$ with $K$ by @prop:gelf-ck-characters. Then $\hat{f}(\delta_s) = f(s)$, so the transform of $f$ is $f$ itself.
 
 ::: theorem thm:gelf-transform (Properties of the Gelfand transform)
@@ -25,6 +28,9 @@ For part 2, $\hat{a}(\varphi) = \varphi(a) \in \sigma(a)$ by @lem:gelf-character
 Part 3 follows from part 2 and @prop:gelf-radius, and part 4 is part 2 with $z = 0$.
 :::
 
+::: lean thm:gelf-transform
+:::
+
 So the transform turns the question "is $a$ invertible?" into the question "does $\hat{a}$ vanish?". The transform need not be one to one. The norm of $\hat{a}$ can be smaller than $\lVert a \rVert$. We now compute the transform for the algebras of Section 11.2.
 
 ## The algebra of the circle
@@ -37,6 +43,9 @@ For $w \in \mathbb{T}$, the map $\varphi_w(x) = \sum_{n \in \mathbb{Z}} x_n w^n$
 For $|w| = 1$ the series converges absolutely, and $\varphi_w(x * y) = \varphi_w(x) \varphi_w(y)$ by the grouping of Section 11.1, with $w$ in place of $e^{i t}$. So $\varphi_w$ is a character. Let $\varphi$ be a character, and $w = \varphi(e_1)$. Then $|w| \le \lVert e_1 \rVert_1 = 1$ by @lem:gelf-character-norm. Also $e_1 * e_{-1} = e_0$, so $\varphi(e_{-1}) = 1/w$, and $|1/w| \le 1$. Hence $|w| = 1$, and $\varphi(e_n) = w^n$ for each $n \in \mathbb{Z}$. Each $x \in \ell^1(\mathbb{Z})$ is the sum $\sum_n x_n e_n$, convergent in $\ell^1(\mathbb{Z})$, and $\varphi$ is continuous. So $\varphi(x) = \sum_n x_n w^n = \varphi_w(x)$.
 
 The map $w \mapsto \varphi_w$ is one to one, since $\varphi_w(e_1) = w$. It is continuous for the weak-star topology, since each $w \mapsto \varphi_w(x)$ is a uniform limit of polynomials in $w$ and $1/w$ on $\mathbb{T}$. A continuous bijection of the compact space $\mathbb{T}$ onto the Hausdorff space $\Delta(\ell^1(\mathbb{Z}))$ is a homeomorphism (@thm:tcpt-homeomorphism).
+:::
+
+::: lean prop:gelf-l1-characters
 :::
 
 @fig:gelf-circle shows a character as a point $w$ of the circle. The values $\varphi(e_n) = w^n$ fix all the other values.
@@ -61,6 +70,9 @@ Let $f(t) = \sum_n c_n e^{i n t}$ with $\sum_n |c_n| < \infty$, and suppose that
 
 ::: proof
 Let $x = (c_n) \in \ell^1(\mathbb{Z})$. By @prop:gelf-l1-characters, each character is $\varphi_{e^{i t}}$ for some $t$, and $\hat{x}(\varphi_{e^{i t}}) = f(t) \ne 0$. By part 4 of @thm:gelf-transform, $x$ has an inverse $y = (d_n)$ in $\ell^1(\mathbb{Z})$. Let $g(t) = \sum_n d_n e^{i n t}$. By @eq:gelf-product, $f g$ is the series of $x * y = e_0$, so $f g = 1$ and $g = 1/f$.
+:::
+
+::: lean thm:gelf-wiener
 :::
 
 The proof never estimated a coefficient of $1/f$. All the work is in Gelfand-Mazur, in Zorn's lemma, and in the description of the characters.
@@ -133,6 +145,9 @@ On the subalgebra $\ell^1(\mathbb{N})$ there are more characters, since $e_1$ ha
 For part 1, the series converges absolutely for $|w| \le 1$, and $\varphi_w$ is multiplicative as in @prop:gelf-l1-characters. Let $\varphi$ be a character, and $w = \varphi(e_1)$. Then $|w| \le 1$, $\varphi(e_n) = w^n$ for $n \ge 0$, and $\varphi = \varphi_w$ by continuity. The rest is as in @prop:gelf-l1-characters, with $\overline{\mathbb{D}}$ in place of $\mathbb{T}$.
 
 For part 2, an evaluation at $w \in \overline{\mathbb{D}}$ is a character. Let $\varphi$ be a character, and $w = \varphi(u)$ for the function $u(z) = z$. Then $|w| \le \lVert u \rVert_\infty = 1$, and $\varphi(p) = p(w)$ for each polynomial $p$. Each $f \in \mathcal{A}(\mathbb{D})$ is a uniform limit of polynomials $p_k$, and $\varphi$ is continuous, so $\varphi(f) = \lim p_k(w) = f(w)$. The map is one to one, since the value at $u$ is $w$. It is continuous by @prop:wtop-dirac for $K = \overline{\mathbb{D}}$, since the restriction to $\mathcal{A}(\mathbb{D})$ keeps weak-star convergence. Apply @thm:tcpt-homeomorphism.
+:::
+
+::: lean prop:gelf-disc
 :::
 
 So $e_1$ has the spectrum $\mathbb{T}$ in $\ell^1(\mathbb{Z})$ and $\overline{\mathbb{D}}$ in $\ell^1(\mathbb{N})$. In general, for $x \in \ell^1(\mathbb{N})$ the transform is the power series $\hat{x}(w) = \sum_n x_n w^n$ on the closed disc. Its range is the spectrum of $x$ in $\ell^1(\mathbb{N})$. In $\ell^1(\mathbb{Z})$ only the values on the circle count. @fig:gelf-disc shows an element whose spectrum changes in this way.

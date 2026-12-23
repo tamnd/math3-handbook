@@ -18,6 +18,9 @@ We count twice. First, there are $q^{n + 1} - 1$ nonzero vectors in $\mathbb{F}_
 Second, as in @eq:pvar-cells, projective space is the disjoint union of affine spaces of the dimensions $n, n - 1, \dots, 0$. The points of the piece of dimension $m$ are $[0 : \dots : 0 : 1 : a_1 : \dots : a_m]$ with $a_i$ in $\mathbb{F}_q$, and there are $q^m$ of them. This gives the sum on the left.
 :::
 
+::: lean prop:pvar-count-space
+:::
+
 For $q = 2$ the plane has $7$ points. It also has $7$ lines, because a line is given by the coefficients $[a : b : c]$ of its equation, up to a factor. Each line has $3$ points, and three lines pass through each point (@fig:pvar-fano).
 
 ::: figure fig:pvar-fano {fig=g7-pvar-fano width=0.5}

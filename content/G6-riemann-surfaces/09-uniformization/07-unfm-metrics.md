@@ -12,6 +12,9 @@ $$ \lambda_z = \lambda_{w} \left| \frac{dw}{dz} \right| . $$ {#eq:unfm-metric-ch
 We write $m = \lambda_z \, |dz|$. The *length* of a piecewise smooth path $\gamma$ is $\int_\gamma \lambda_z \, |dz|$, and the *area* of a set $A$ is $\int_A \lambda_z^2 \, dx \, dy$.
 :::
 
+::: lean def:unfm-conformal-metric
+:::
+
 By @eq:unfm-metric-change and the formula for a change of variables, whose Jacobian is $|dw/dz|^2$, length and area do not depend on the charts. A conformal metric is the same as a Riemannian metric $\lambda_z^2 (dx^2 + dy^2)$, for which each chart keeps angles.
 
 A locally biholomorphic map $F \colon Y \to X$ pulls $m = \lambda_w |dw|$ back to the metric $F^* m = (\lambda_w \circ F) \left| \frac{dF}{dz} \right| |dz|$ on $Y$. A biholomorphic map $F \colon X \to X$ is an *isometry* of $m$ if $F^* m = m$.
@@ -19,6 +22,9 @@ A locally biholomorphic map $F \colon Y \to X$ pulls $m = \lambda_w |dw|$ back t
 ::: definition def:unfm-curvature (Curvature)
 The *curvature* of the conformal metric $m = \lambda |dz|$ is the function
 $$ K = - \frac{\Delta \log \lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} . $$ {#eq:unfm-curvature}
+:::
+
+::: lean def:unfm-curvature
 :::
 
 The curvature is the same in each chart, and $F^* m$ has the curvature $K \circ F$. Indeed, for a locally biholomorphic $F$ let $\mu = (\lambda \circ F) |F'|$. The function $\log |F'|$ is harmonic, and $\Delta (u \circ F) = |F'|^2 (\Delta u) \circ F$ for each smooth $u$. So $\Delta \log \mu = |F'|^2 (\Delta \log \lambda) \circ F$, and we divide by $\mu^2 = |F'|^2 \, \lambda^2 \circ F$. For a change of charts this is the first claim.
@@ -51,6 +57,9 @@ Geodesics. (a) In $\mathbb{D}$ they are diameters and arcs that meet the unit ci
 Input: points $z$ and $w$ of $H$. Output: $d(z, w)$.
 1. Compute $\rho = |z - w| / |z - \bar{w}|$.
 2. Return $2 \operatorname{artanh} \rho$.
+:::
+
+::: lean alg:unfm-hyperbolic-distance
 :::
 
 ```go file=examples/G6/uniformize/uniformize.go region=distance

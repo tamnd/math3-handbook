@@ -1,7 +1,7 @@
 ---
 title: "Đồng cấu"
 source: content/A9-lie-algebras/01-lie-algebras/05-lalg-homomorphisms.md
-source_hash: "50fe728d"
+source_hash: "d814ad98"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lalg-homomorphism (Đồng cấu đại số Lie)
 Cho $L$ và $L'$ là các đại số Lie trên $k$. Một **đồng cấu đại số Lie** là một ánh xạ tuyến tính $\varphi : L \to L'$ với $\varphi([x, y]) = [\varphi(x), \varphi(y)]$ với mọi $x, y \in L$. Một đẳng cấu đại số Lie là một đồng cấu song ánh.
+:::
+
+::: lean def:lalg-homomorphism
 :::
 
 Ta viết $L \cong L'$ khi có một đẳng cấu. Các phép nhúng của đại số con và các ánh xạ thương là các đồng cấu. Vết $\mathfrak{gl}_n \to k$, với $k$ abel, cũng vậy, vì $\operatorname{tr}[x, y] = 0$. Theo @prop:lalg-so3-cross, $\mathbf{v} \mapsto \hat{\mathbf{v}}$ là một đẳng cấu từ $\mathbb{R}^3$ với tích có hướng lên $\mathfrak{so}_3$.
@@ -37,6 +40,9 @@ Với phần 2, $x + I \mapsto x + J$ là một đồng cấu xác định tốt
 Với phần 3, lấy $a, b \in I$ và $x, y \in K$. Khi đó $[a + x, b + y] = ([a, b] + [a, y] + [x, b]) + [x, y]$, trong đó ba số hạng đầu nằm trong $I$ và số hạng cuối nằm trong $K$. Vậy $I + K$ là một đại số Lie con. Đồng cấu $K \to (I + K)/I$, $x \mapsto x + I$, là toàn ánh với hạt nhân $I \cap K$, và phần 1 hoàn tất chứng minh.
 
 Với phần 4, cho $q : L \to L/I$ là ánh xạ thương. Theo @thm:quo-correspondence, $J \mapsto q(J) = J/I$ và $S \mapsto q^{-1}(S)$ là hai song ánh ngược nhau giữa các không gian con của $L$ chứa $I$ và các không gian con của $L/I$, và chúng giữ quan hệ bao hàm. Vì $q([x, y]) = [q(x), q(y)]$ và $q$ là toàn ánh, chúng đưa iđêan đến iđêan.
+:::
+
+::: lean thm:lalg-isomorphism
 :::
 
 ::: example ex:lalg-gl-mod-sl

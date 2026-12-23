@@ -1,7 +1,7 @@
 ---
 title: "Từ hệ nghiệm đến đại số Lie"
 source: content/A9-lie-algebras/09-dynkin-classification/07-dynk-isomorphism.md
-source_hash: "c2a00b73"
+source_hash: "0236f966"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $C = (c_{ij})$ là ma trận Cartan của một cơ sở nghiệm có $n$ ph
 - (S4) $(\operatorname{ad} e_i)^{1 - c_{ji}}(e_j) = 0$ và $(\operatorname{ad} f_i)^{1 - c_{ji}}(f_j) = 0$ với $i \neq j$.
 
 Ta viết $L(C)$ cho đại số Lie trên $\mathbb{C}$ với các phần tử sinh $e_i, f_i, h_i$ và các hệ thức này (@def:pbw-relations).
+:::
+
+::: lean def:dynk-serre-relations
 :::
 
 Ở đây $c_{ji} = \langle\alpha_j, \alpha_i\rangle \leq 0$ với $i \neq j$, nên số mũ $1 - c_{ji}$ là $1$, $2$, $3$ hoặc $4$. Với $c_{ji} = 0$ hệ thức (S4) nói rằng $[e_i, e_j] = 0$. Tổng quát, nó nói rằng dây của $\alpha_j$ dọc theo $\alpha_i$ kết thúc ở $\alpha_j - c_{ji}\alpha_i$.

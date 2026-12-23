@@ -1,7 +1,7 @@
 ---
 title: Song đối ngẫu
 source: content/N7-functional-analysis/04-hahn-banach/04-hahn-bidual.md
-source_hash: "1623de66"
+source_hash: "4a402d8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:hahn-bidual (Song đối ngẫu và phép nhúng chính tắc)
 Cho $X$ là một không gian định chuẩn. **Song đối ngẫu** của $X$ là đối ngẫu $X^{**} = (X^*)^*$ của đối ngẫu của nó. **Phép nhúng chính tắc** của $X$ vào $X^{**}$ là ánh xạ $J \colon X \to X^{**}$ với
 $$ (J x)(f) = f(x) \qquad \text{với } f \in X^* . $$
+:::
+
+::: lean def:hahn-bidual
 :::
 
 ## Phép nhúng bảo toàn chuẩn
@@ -23,6 +26,9 @@ Cho $X$ là một không gian định chuẩn. Ánh xạ $J$ tuyến tính, và 
 Với một $x$ cố định, ánh xạ $f \mapsto f(x)$ tuyến tính trên $X^*$, và $|f(x)| \le \lVert f \rVert \lVert x \rVert$. Vậy $J x \in X^{**}$ với $\lVert J x \rVert \le \lVert x \rVert$. Ánh xạ $J$ tuyến tính, vì mỗi $f$ tuyến tính. Theo @cor:hahn-separates-points,
 $$ \lVert x \rVert = \max \{ |f(x)| : \lVert f \rVert \le 1 \} = \lVert J x \rVert . $$
 Nếu $X$ đầy đủ, thì $J(X)$ đầy đủ, vì $J$ bảo toàn khoảng cách. Một không gian con đầy đủ của một không gian mêtric thì đóng.
+:::
+
+::: lean prop:hahn-bidual-isometry
 :::
 
 ## Phép nhúng có là toàn ánh không?

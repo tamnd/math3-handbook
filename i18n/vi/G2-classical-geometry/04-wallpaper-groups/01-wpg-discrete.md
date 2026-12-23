@@ -1,7 +1,7 @@
 ---
 title: Các nhóm rời rạc các phép đẳng cự
 source: content/G2-classical-geometry/04-wallpaper-groups/01-wpg-discrete.md
-source_hash: "40acab66"
+source_hash: "8b7f3ea9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,16 +16,25 @@ cho thấy phần tuyến tính của $gg'$ là $AA'$.
 Một nhóm con $G$ của $E(2)$ là một **nhóm rời rạc các phép đẳng cự** nếu với mỗi điểm $P$ và mỗi hình tròn $D$, chỉ có hữu hạn điểm $g(P)$ với $g \in G$ nằm trong $D$.
 :::
 
+::: lean def:wpg-discrete
+:::
+
 Các nhóm hữu hạn của @thm:ipl-leonardo là rời rạc. Nhóm của bàn cờ là rời rạc. Gọi $X$ là một viên gạch chứa $P$. Mỗi $g$ trong nhóm biến $X$ thành một viên gạch, và chỉ có hữu hạn viên gạch cắt một hình tròn $D$. Có nhiều nhất tám phép đẳng cự biến $X$ thành một viên gạch cho trước: một phép đối xứng của hình vuông, rồi một ánh xạ giữa hai viên gạch. Vậy chỉ có hữu hạn điểm $g(P)$ nằm trong $D$. Một phản ví dụ là nhóm mọi phép quay quanh $O$. Các ảnh của $(1, 0)$ phủ kín đường tròn đơn vị. Một phản ví dụ khác là nhóm sinh bởi $\tau_{(1, 0)}$ và $\tau_{(\sqrt{2}, 0)}$: các số $m + n\sqrt{2}$ với $m, n$ thuộc $\mathbb{Z}$ đến gần $0$ tùy ý. Vậy hình tròn bán kính $1$ tâm $O$ chứa vô hạn ảnh của $O$.
 
 ::: definition def:wpg-translation-subgroup (Nhóm con tịnh tiến)
 Cho $G$ là một nhóm con của $E(2)$. **Nhóm con tịnh tiến** của $G$ là tập $T$ các phép tịnh tiến thuộc $G$. Các vectơ của các phép tịnh tiến này tạo thành tập $\Lambda = \{\mathbf{v} : \tau_{\mathbf{v}} \in G\}$.
 :::
 
+::: lean def:wpg-translation-subgroup
+:::
+
 Vì $\tau_{\mathbf{v}} \tau_{\mathbf{w}} = \tau_{\mathbf{v} + \mathbf{w}}$, ánh xạ $\mathbf{v} \mapsto \tau_{\mathbf{v}}$ là một đẳng cấu từ nhóm cộng $\Lambda$ lên $T$. Với bàn cờ, $\Lambda$ là tập các $(m, n)$ thuộc $\mathbb{Z}^2$ với $m + n$ chẵn.
 
 ::: definition def:wpg-point-group (Nhóm điểm)
 Cho $G$ là một nhóm con của $E(2)$. **Nhóm điểm** của $G$ là tập $G_0$ các phần tuyến tính của các phần tử của $G$.
+:::
+
+::: lean def:wpg-point-group
 :::
 
 ::: proposition prop:wpg-exact-sequence (Nhóm điểm là một nhóm thương)
@@ -36,6 +45,9 @@ Cho $G$ là một nhóm con của $E(2)$. Ánh xạ $p \colon G \to O(2)$ gửi 
 Quy tắc $p(gg') = AA' = p(g)p(g')$ ở trên nói rằng $p$ là một đồng cấu. Ảnh của nó là $G_0$ theo định nghĩa. Một phép đẳng cự $x \mapsto Ax + b$ có phần tuyến tính $I$ khi và chỉ khi nó là một phép tịnh tiến, nên hạt nhân là $T$. Hạt nhân của một đồng cấu là một nhóm con chuẩn tắc, ảnh là một nhóm con, và định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism) cho $G/T \cong G_0$.
 :::
 
+::: lean prop:wpg-exact-sequence
+:::
+
 Vậy $G$ là hợp của các lớp kề $gT$, mỗi lớp ứng với một ma trận $A$ thuộc $G_0$. Mỗi lớp kề là tập mọi $x \mapsto Ax + b + \mathbf{v}$ với $\mathbf{v}$ thuộc $\Lambda$, với một $b$ cố định. Nếu $G_0$ hữu hạn thì $G$ được sinh bởi $T$ và, với mỗi ma trận của $G_0$, một phần tử có ma trận đó.
 
 ::: proposition prop:wpg-point-group-acts (Nhóm điểm giữ nguyên các phép tịnh tiến)
@@ -44,6 +56,9 @@ Cho $G$ là một nhóm con của $E(2)$. Nếu $A \in G_0$ và $\mathbf{v} \in 
 
 ::: proof
 Cho $g$ thuộc $G$ có phần tuyến tính $A$. Theo @prop:ipl-conjugation, $g \tau_{\mathbf{v}} g^{-1} = \tau_{A\mathbf{v}}$, và phần tử này thuộc $G$. Vậy $A\mathbf{v} \in \Lambda$. Khi đó $A \Lambda \subseteq \Lambda$ và $A^{-1}\Lambda \subseteq \Lambda$, vì $A^{-1}$ cũng thuộc $G_0$, nên $A\Lambda = \Lambda$.
+:::
+
+::: lean prop:wpg-point-group-acts
 :::
 
 Bây giờ ta dùng điều kiện của @def:wpg-discrete. Các ảnh của $O$ qua $T$ là các điểm của $\Lambda$, nên với một nhóm $G$ rời rạc, mỗi hình tròn chỉ chứa hữu hạn vectơ của $\Lambda$.

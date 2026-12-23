@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie giải được"
 source: content/A9-lie-algebras/03-nilpotent-solvable/02-nsol-solvable.md
-source_hash: "25a13539"
+source_hash: "1ee979e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với các không gian con $A$ và $B$ của một đại số Lie $L$, $[A, B]$
 Cho $L$ là một đại số Lie. Đặt $L^{(0)} = L$ và $L^{(i+1)} = [L^{(i)}, L^{(i)}]$ với $i \ge 0$. Dãy $L = L^{(0)} \supseteq L^{(1)} \supseteq L^{(2)} \supseteq \dots$ là **dãy dẫn xuất của đại số Lie** $L$.
 :::
 
+::: lean def:nsol-derived-series
+:::
+
 Theo nhận xét trên và quy nạp theo $i$, mỗi $L^{(i)}$ là một iđêan của $L$. Dãy này giảm, vì $L^{(1)} \subseteq L$, và nếu $L^{(i)} \subseteq L^{(i-1)}$ thì $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L^{(i-1)}, L^{(i-1)}] = L^{(i)}$. Ngoài ra $(L^{(i)})^{(j)} = L^{(i + j)}$ với mọi $i$ và $j$, bằng quy nạp theo $j$. Nó chép lại dãy dẫn xuất của một nhóm trong A3 (@def:solv-derived-series). @fig:nsol-derived-b3 vẽ dãy của $\mathfrak{b}_3$ từ @ex:nsol-b3-derived, cùng các móc tạo ra mỗi số hạng.
 
 ::: figure fig:nsol-derived-b3 {fig=a9-nsol-derived-b3 width=0.9}
@@ -20,6 +23,9 @@ Dãy dẫn xuất của $\mathfrak{b}_3$, với các số chiều $6$, $3$, $1$ 
 
 ::: definition def:nsol-solvable (Đại số Lie giải được)
 Một đại số Lie $L$ là một **đại số Lie giải được** khi $L^{(n)} = 0$ với một $n \ge 0$ nào đó.
+:::
+
+::: lean def:nsol-solvable
 :::
 
 Trong A3 một nhóm là giải được khi nó có một dãy á chuẩn tắc với các nhân tử abel (@def:solv-solvable), và @prop:solv-derived-criterion nối điều này với dãy dẫn xuất. Ở đây cũng vậy: $L$ giải được khi và chỉ khi nó có một dãy đại số con $L = L_0 \supseteq \dots \supseteq L_n = 0$, mỗi đại số là một iđêan của đại số đứng trước, với $[L_i, L_i] \subseteq L_{i+1}$. Thật vậy $L^{(i)} \subseteq L_i$ bằng quy nạp, và dãy dẫn xuất là một dãy như thế.
@@ -77,6 +83,9 @@ Cho $L$ là một đại số Lie.
 4. Tổng $I + J$ là một iđêan, vì $[x, a + b] = [x, a] + [x, b]$. Theo các định lý đẳng cấu của Chương 1, $(I + J)/J$ đẳng cấu với $I/(I \cap J)$, đại số này giải được theo phần 2. Ngoài ra $J$ là một iđêan giải được của $I + J$. Vậy $I + J$ giải được theo phần 3.
 :::
 
+::: lean prop:nsol-solvable-closed
+:::
+
 ::: pitfall
 Phần 4 cần các iđêan. Trong $\mathfrak{sl}_2$ các đường thẳng $k e$ và $k f$ là các đại số con abel, nên cả hai đều giải được. Nhưng một đại số con chứa $e$ và $f$ thì chứa $h = [e, f]$, nên đại số con nhỏ nhất chứa cả hai đường thẳng là $\mathfrak{sl}_2$, không giải được.
 :::
@@ -89,8 +98,14 @@ Cho $L$ là một đại số Lie hữu hạn chiều. Khi đó $L$ có một i�
 Iđêan $0$ giải được, nên có các iđêan giải được. Vì $L$ hữu hạn chiều, ta chọn được một iđêan giải được $R$ có số chiều lớn nhất. Cho $S$ là một iđêan giải được bất kỳ. Theo @prop:nsol-solvable-closed, phần 4, $R + S$ là một iđêan giải được. Nó chứa $R$ và có số chiều nhiều nhất $\dim R$, nên $R + S = R$ và $S \subseteq R$. Nếu $R'$ có cùng tính chất, thì $R \subseteq R'$ và $R' \subseteq R$.
 :::
 
+::: lean prop:nsol-radical
+:::
+
 ::: definition def:nsol-radical (Căn của đại số Lie)
 Iđêan của @prop:nsol-radical là **căn của đại số Lie** $L$, ký hiệu $\operatorname{Rad} L$.
+:::
+
+::: lean def:nsol-radical
 :::
 
 Nếu $L$ giải được, thì $\operatorname{Rad} L = L$, như với $\mathfrak{b}_n$. Cho $k$ có đặc số khác $2$. Chương 1 chỉ ra rằng các iđêan duy nhất của $\mathfrak{sl}_2$ là $0$ và $\mathfrak{sl}_2$. Iđêan thứ hai không giải được, nên $\operatorname{Rad} \mathfrak{sl}_2 = 0$.

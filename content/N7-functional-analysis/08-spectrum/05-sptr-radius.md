@@ -23,6 +23,9 @@ and the factors commute. If no $z_j$ lies in $\sigma(T)$, each factor has a boun
 Now let $z_j \in \sigma(T)$ for some $j$, and suppose that $p(T) - w$ has a bounded inverse $B$. Write $p(T) - w = (T - z_j) C = C (T - z_j)$, where $C$ is $c$ times the product of the other factors. Then $(T - z_j)(C B) = I$ and $(B C)(T - z_j) = I$. So $T - z_j$ has a left and a right inverse. They are equal, and $T - z_j$ has the bounded inverse $C B$, against $z_j \in \sigma(T)$. So $w \in \sigma(p(T))$ exactly when $p(z_j) = w$ for some $z_j \in \sigma(T)$.
 :::
 
+::: lean prop:sptr-polynomial-mapping
+:::
+
 This is the **spectral mapping theorem** for polynomials. For example, $\sigma(T^n) = \{ z^n : z \in \sigma(T) \}$. Since $\sigma(T^n)$ lies in the disc of radius $\lVert T^n \rVert$, each $z \in \sigma(T)$ has $|z|^n \le \lVert T^n \rVert$.
 
 ## Gelfand's formula
@@ -44,6 +47,9 @@ $$ |f(T^n x)| \le \rho^{n+1} \max_{|z| = \rho} |f(R(z) x)| \le C_\rho \, \rho^{n
 Take the largest value over the $f$ with $\lVert f \rVert \le 1$. By the complex form of @cor:hahn-separates-points (@exr:hahn-complex-real) it is $\lVert T^n x \rVert$, so $\lVert T^n \rVert \le C_\rho \rho^{n+1}$. Then $\lVert T^n \rVert^{1/n} \le (C_\rho \rho)^{1/n} \rho \to \rho$.
 :::
 
+::: lean thm:sptr-gelfand
+:::
+
 This is the **spectral radius formula** of Gelfand. For a matrix it is @thm:man-gelfand, and this keeps the promise of A2, Section 14.6.
 
 ## The shift and the Volterra operator
@@ -56,6 +62,9 @@ The Volterra operator $V$ on $L^2[0, 1]$ has no eigenvalues, and $\sigma(V) = \s
 
 ::: proof
 By @prop:bop-volterra-powers, $\lVert V^n \rVert \le 1/n!$, and $(1/n!)^{1/n} \to 0$. By @thm:sptr-gelfand, $r(V) = 0$, so $\sigma(V) \subseteq \{0\}$. By @thm:sptr-nonempty, $\sigma(V) = \{0\}$. @ex:sptr-volterra-no-eigenvalue shows that $V$ has no eigenvalue. Its range is dense and not all of $L^2[0, 1]$, by @prop:bop-volterra-range. So $0 \in \sigma_c(V)$.
+:::
+
+::: lean prop:sptr-volterra
 :::
 
 This keeps the promise of Chapter 3: the limit of $\lVert V^n \rVert^{1/n}$ is the spectral radius of $V$, and the spectrum of $V$ is $\{0\}$. @fig:sptr-gelfand compares the estimates $\lVert V^n \rVert^{1/n}$ with $\lVert S^n \rVert^{1/n} = 1$. Each $z \ne 0$ is in the resolvent set of $V$. So the equation $(z - V) f = g$ has exactly one solution $f \in L^2[0, 1]$ for each $g$, as @thm:bop-volterra-inverse found with $z = 1/\lambda$.

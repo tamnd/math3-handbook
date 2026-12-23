@@ -1,7 +1,7 @@
 ---
 title: "Các tham số địa phương và chuỗi lũy thừa"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/05-tspc-parameters.md
-source_hash: "1f4307a1"
+source_hash: "e5cd3268"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Tại một điểm trơn một đa tạp phải có số tọa độ bằng s�
 
 ::: definition def:tspc-parameters (Các tham số địa phương)
 Cho $p$ là một điểm trơn của $X$ và $r = \dim_p X$. Các hàm $u_1, \dots, u_r \in \mathfrak{m}_p$ là **các tham số địa phương tại một điểm** $p$ nếu các lớp của chúng lập thành một cơ sở của $\mathfrak{m}_p/\mathfrak{m}_p^2$.
+:::
+
+::: lean def:tspc-parameters
 :::
 
 Đó là một [[regular-system-of-parameters|hệ tham số chính quy]] của vành $\mathcal{O}_{X,p}$ (A7, @def:rlr-regular-parameters). Theo @thm:tspc-cotangent điều này cũng có nghĩa là các vi phân $d_pu_1, \dots, d_pu_r$ là một cơ sở của $(T_pX)^*$. Vậy với $X \subseteq \mathbb{A}^n$ ta luôn có thể chọn $r$ trong số các hàm $x_i - p_i$. Theo bổ đề Nakayama các tham số địa phương sinh ra iđêan $\mathfrak{m}_p$.
@@ -51,6 +54,9 @@ Theo A7, @exr:rlr-completion, vành $k[[U_1, \dots, U_r]]$ là bổ sung đầy 
 
 ::: definition def:tspc-transversal (Giao hoành)
 Cho $X$ và $Y$ là các tập con đóng của những tập con mở của $\mathbb{A}^n$ hoặc của $\mathbb{P}^n$, và $p \in X \cap Y$. Các đa tạp $X$ và $Y$ *cắt nhau hoành* tại $p$ nếu $p$ là một điểm trơn của $X$ và của $Y$, và $T_pX + T_pY$ là toàn bộ không gian tiếp xúc $T_p\mathbb{A}^n$ hoặc $T_p\mathbb{P}^n$. Ta gọi một giao là một **giao hoành của các đa tạp** nếu nó hoành tại mỗi điểm chung.
+:::
+
+::: lean def:tspc-transversal
 :::
 
 ::: proposition prop:tspc-transversal (Các giao hoành là trơn) {lean="none: Mathlib has no dimension of a variety at a point that would bound the tangent space of an intersection from below"}

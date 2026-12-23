@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hữu hạn gồm các phép đẳng cự
 source: content/G2-classical-geometry/03-space-isometries/06-isp-finite-o3.md
-source_hash: "bb1c38bc"
+source_hash: "61e43077"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $G$ là một nhóm con của $O(3)$, và đặt $H = G \cap SO(3)$. Khi đ�
 
 ::: proof
 Định thức là một đồng cấu $G \to \{1, -1\}$ với hạt nhân $H$. Ảnh của nó có một hoặc hai phần tử, nên $[G : H]$ bằng $1$ hoặc $2$.
+:::
+
+::: lean lem:isp-index-two
 :::
 
 Phép đối xứng tâm $-I$ giao hoán với mọi ma trận và có định thức $-1$. Nó quyết định cấu trúc của $G$.

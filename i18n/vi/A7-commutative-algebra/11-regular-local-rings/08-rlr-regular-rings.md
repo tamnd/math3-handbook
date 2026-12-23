@@ -2,7 +2,7 @@
 title: "Vành chính quy"
 label: sec:rlr-regular-rings
 source: content/A7-commutative-algebra/11-regular-local-rings/08-rlr-regular-rings.md
-source_hash: "23a87587"
+source_hash: "b55b7f55"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 
 ::: definition def:rlr-regular-ring (Vành chính quy)
 Một vành Noether $A$ là một **vành chính quy** nếu $A_{\mathfrak{p}}$ là một vành địa phương chính quy với mọi iđêan nguyên tố $\mathfrak{p}$ của $A$.
+:::
+
+::: lean def:rlr-regular-ring
 :::
 
 Định nghĩa này hỏi về mọi iđêan nguyên tố chứ không chỉ về các iđêan tối đại. Với một vành có chiều $1$, khác biệt này nhỏ. Cho $A$ là một miền nguyên Noether có chiều $1$. Địa phương hóa của nó tại $0$ là một trường, và trường thì chính quy. Theo @prop:rlr-dimension-one, các địa phương hóa tại các iđêan tối đại chính quy đúng khi chúng là vành định giá rời rạc. Vậy $A$ chính quy đúng khi mọi địa phương hóa ấy là vành định giá rời rạc. Mục 10.4 gọi một vành như vậy là miền Dedekind (@prop:dede-local), và không chứng minh nào trong chương này dùng điều đó. Vành $\mathbb{Z}[\sqrt{-5}]$ chính quy, dù nó không có phân tích duy nhất. Vành $\mathbb{Z}[\sqrt{-3}]$ không chính quy.
@@ -29,6 +32,9 @@ Vành $A[x]/\mathfrak{p}A[x] = \kappa[x]$ là một miền iđêan chính, và �
 *Ảnh là $(\bar h)$ với $\bar h \ne 0$.* Khi đó $\mathfrak{q} = \mathfrak{p}A[x] + (h)$, với $h$ là một phần tử nâng của $\bar h$ trong $\mathfrak{q}$, và $\mathfrak{q}$ có $d + 1$ phần tử sinh. Xích ở trên cùng với bước $\mathfrak{p}A[x] \subset \mathfrak{q}$ cho $\dim A[x]_{\mathfrak{q}} \ge d + 1$.
 
 Trong cả hai trường hợp, iđêan tối đại của $A[x]_{\mathfrak{q}}$ không có nhiều phần tử sinh hơn chiều. Vậy vành địa phương này chính quy. Các trường và $\mathbb{Z}$ là các vành chính quy, và quy nạp theo $n$ cho khẳng định cuối cùng.
+:::
+
+::: lean prop:rlr-polynomial
 :::
 
 Với $k[x_1, \dots, x_n]$, điều này cho lại rằng các vành địa phương trong @prop:rlr-polynomial-local là chính quy, và nó bao gồm cả các iđêan nguyên tố không tối đại. Chứng minh dùng việc $A_{\mathfrak{p}}$ chính quy với mỗi iđêan nguyên tố $\mathfrak{p}$, và đây chính là định nghĩa.

@@ -1,7 +1,7 @@
 ---
 title: Phép đồng dạng
 source: content/G2-classical-geometry/02-plane-isometries/06-ipl-similarities.md
-source_hash: "9562439c"
+source_hash: "ef410f6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ Một bức ảnh và bản phóng to của nó có cùng hình dạng và khác
 Cho $k > 0$. Một **phép đồng dạng** với tỉ số $k$ là một ánh xạ $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ sao cho $|f(P) f(Q)| = k |PQ|$ với mọi điểm $P$ và $Q$.
 :::
 
+::: lean def:ipl-similarity
+:::
+
 Các phép đẳng cự là các phép đồng dạng với tỉ số $1$. Các phép đồng dạng đơn giản nhất không phải là phép đẳng cự co giãn mặt phẳng từ một điểm.
 
 ::: definition def:ipl-dilation (Phép vị tự)
 Cho $C$ là một điểm và $k \ne 0$ là một số. **Phép vị tự** tâm $C$ hệ số $k$ là ánh xạ $\delta_{C, k}(x) = C + k(x - C)$.
+:::
+
+::: lean def:ipl-dilation
 :::
 
 Phép vị tự $\delta_{C, k}$ là một phép đồng dạng với tỉ số $|k|$. Nó giữ nguyên $C$, và nó biến mỗi đường thẳng thành một đường thẳng song song. Hệ số $k = -1$ cho phép quay $\rho_{C, \pi}$, phép quay nửa vòng quanh $C$.
@@ -28,6 +34,9 @@ Một ánh xạ $f$ là một phép đồng dạng với tỉ số $k$ khi và c
 Nếu $f$ là một phép đồng dạng với tỉ số $k$ thì $g = \delta_{O, 1/k} f$ là một phép đẳng cự, nên $g(x) = Ax + b'$ theo @thm:ipl-affine. Khi đó $f = \delta_{O, k} g$, và $f(x) = kAx + kb'$. Chiều ngược lại là một phép tính trực tiếp.
 :::
 
+::: lean prop:ipl-similarity-form
+:::
+
 Vậy một phép đồng dạng là thuận hoặc nghịch, theo dấu của $\det A$, và nó giữ nguyên góc. Một phép đồng dạng với tỉ số $k \ne 1$ có một tâm.
 
 ::: theorem thm:ipl-similarity-fixed-point (Tâm của một phép đồng dạng)
@@ -36,6 +45,9 @@ Một phép đồng dạng $f$ với tỉ số $k \ne 1$ có đúng một điể
 
 ::: proof
 Viết $f(x) = kAx + b$. Một điểm bất động là một nghiệm của $(I - kA)x = b$. Nếu $(I - kA)x = 0$ thì $\lVert x \rVert = k \lVert Ax \rVert = k \lVert x \rVert$, nên $x = 0$. Vậy $I - kA$ khả nghịch, và nghiệm tồn tại và duy nhất.
+:::
+
+::: lean thm:ipl-similarity-fixed-point
 :::
 
 Cho $f$ là một phép đồng dạng thuận với tỉ số $k \ne 1$ và điểm bất động $c$. Khi đó $A = R_\theta$, và $f(x) = c + kR_\theta(x - c)$. Vậy $f = \delta_{c, k} \rho_{c, \theta}$, một phép quay và một phép vị tự có cùng tâm, và chúng giao hoán. Một ánh xạ như vậy là một **phép đồng dạng xoắn** với tâm $c$, góc $\theta$ và tỉ số $k$. @fig:ipl-spiral cho thấy cách nó dời một tam giác và một dãy điểm.

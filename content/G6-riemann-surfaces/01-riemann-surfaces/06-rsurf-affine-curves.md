@@ -10,6 +10,9 @@ The surface of $\sqrt{z}$ was the set $w^2 = z$ in $\mathbb{C}^2$. Many more sur
 Let $F \in \mathbb{C}[x, y]$ be a polynomial that is not constant, and let $C = \{ (x, y) \in \mathbb{C}^2 : F(x, y) = 0 \}$. A point of $C$ is singular if $F_x$ and $F_y$ both vanish there. The set $C$ is a **smooth affine plane curve** if it has no singular point, that is, if $F$, $F_x$ and $F_y$ have no common zero in $\mathbb{C}^2$.
 :::
 
+::: lean def:rsurf-affine-curve
+:::
+
 The parabola $y = x^2$ and the circle $x^2 + y^2 = 1$ are smooth. The curve $y^2 = x^3$ has a singular point at $(0, 0)$, a cusp, and $y^2 = x^2 (x + 1)$ has one at $(0, 0)$, a node. A curve is not empty: if $F$ has degree $m \ge 1$ in $y$, then for most values of $x$ the polynomial $F(x, y)$ has a root $y$. If $m = 0$, exchange $x$ and $y$.
 
 ::: theorem thm:rsurf-affine-curve (Components of smooth affine curves are Riemann surfaces) {lean="none: Mathlib has no complex manifold structure on a smooth affine plane curve, and its charts by the implicit function theorem are a long construction"}

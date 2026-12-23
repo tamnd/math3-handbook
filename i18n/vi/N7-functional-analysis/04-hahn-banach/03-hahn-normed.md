@@ -1,7 +1,7 @@
 ---
 title: Các hệ quả trong không gian định chuẩn
 source: content/N7-functional-analysis/04-hahn-banach/03-hahn-normed.md
-source_hash: "4da9e5e3"
+source_hash: "a68ffa89"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $X$ là một không gian định chuẩn.
 ::: proof
 1. Đặt $p(x) = \lVert f \rVert \lVert x \rVert$. Khi đó $p$ dưới tuyến tính, và $f(m) \le |f(m)| \le p(m)$ với $m \in M$. Theo @thm:hahn-dominated, có một phiếm hàm tuyến tính $F$ trên $X$ với $F = f$ trên $M$ và $F \le p$. Khi đó $-p(-x) \le F(x) \le p(x)$, nên $|F(x)| \le \lVert f \rVert \lVert x \rVert$. Vậy $F$ bị chặn, với $\lVert F \rVert \le \lVert f \rVert$. Ngoài ra $\lVert F \rVert \ge \lVert f \rVert$, vì $F$ mở rộng $f$.
 2. Đặt $M = \mathbb{R} x_0$ và $g(t x_0) = t \lVert x_0 \rVert$. Khi đó $|g(t x_0)| = \lVert t x_0 \rVert$, nên $\lVert g \rVert = 1$. Phần 1 mở rộng $g$ thành một $f \in X^*$ với $\lVert f \rVert = 1$, và $f(x_0) = g(x_0) = \lVert x_0 \rVert$.
+:::
+
+::: lean thm:hahn-norming
 :::
 
 Một phiếm hàm $f$ như trong phần 2 là một phiếm hàm đạt chuẩn cho $x_0$. Về mặt hình học, siêu phẳng $f = \lVert x_0 \rVert$ tiếp xúc với hình cầu đóng bán kính $\lVert x_0 \rVert$ tâm $0$ tại $x_0$, và hình cầu nằm trong nửa không gian $f \le \lVert x_0 \rVert$. @fig:hahn-supporting minh họa một trường hợp trong $\mathbb{R}^2$.
@@ -48,6 +51,9 @@ và giá trị lớn nhất đạt được.
 Với phần 2, áp dụng @thm:hahn-norming cho $x_0 = x - y \ne 0$. Phiếm hàm $f$ thỏa $f(x) - f(y) = \lVert x - y \rVert \ne 0$. Phần 1 suy ra từ phần 2, vì $X$ có hai điểm khác nhau. Với phần 3, mỗi $f$ với $\lVert f \rVert \le 1$ thỏa $|f(x)| \le \lVert x \rVert$. Với $x \ne 0$, phiếm hàm đạt chuẩn của @thm:hahn-norming đạt cận này, và với $x = 0$, phiếm hàm $0$ đạt nó.
 :::
 
+::: lean cor:hahn-separates-points
+:::
+
 Phần 1 hoàn tất một lập luận của Chương 3. Ở đó ta cần một phiếm hàm $\varphi \ne 0$ trên $X$ để chứng minh rằng $B(X, Y)$ đầy đủ chỉ khi $Y$ đầy đủ. Phần 1 cho một phiếm hàm như vậy trên mỗi không gian định chuẩn $X \ne \{0\}$. Vậy với $X \ne \{0\}$, $B(X, Y)$ là một không gian Banach khi và chỉ khi $Y$ là một không gian Banach.
 
 ## Khoảng cách tới một không gian con
@@ -66,6 +72,9 @@ và giá trị lớn nhất đạt được.
 Nếu $d = 0$, thì $f = 0$ đạt giá trị $d$. Giả sử $d > 0$. Khi đó $x_0 \notin M$, nên mỗi vectơ của $N = M + \mathbb{R} x_0$ viết được duy nhất dưới dạng $m + t x_0$. Đặt $g(m + t x_0) = t d$ trên $N$. Với $t \ne 0$ ta có $-m/t \in M$, nên
 $$ |g(m + t x_0)| = |t| \, d \le |t| \, \lVert x_0 + m/t \rVert = \lVert m + t x_0 \rVert . $$
 Với $t = 0$, cận $|g(m)| \le \lVert m \rVert$ cũng đúng. Vậy $\lVert g \rVert \le 1$. Theo @thm:hahn-norming, $g$ có một mở rộng $f \in X^*$ với $\lVert f \rVert \le 1$. Khi đó $f = 0$ trên $M$ và $f(x_0) = d$.
+:::
+
+::: lean prop:hahn-distance
 :::
 
 Hai hệ quả sau hay được dùng. Một vectơ $x_0$ nằm trong bao đóng $\overline{M}$ khi và chỉ khi mỗi $f \in M^0$ thỏa $f(x_0) = 0$, vì cả hai đều nói rằng $\operatorname{dist}(x_0, M) = 0$. Đặc biệt $M$ trù mật trong $X$ khi và chỉ khi $M^0 = \{0\}$.
@@ -88,6 +97,9 @@ Mỗi $m \in M$ viết được duy nhất dưới dạng $m = \sum_j t_j e_j$. 
 Ánh xạ $P$ tuyến tính, và $\lVert P x \rVert \le \big( \sum_i \lVert f_i \rVert \lVert e_i \rVert \big) \lVert x \rVert$. Ảnh của nó nằm trong $M$, và $P e_j = e_j$ với mỗi $j$, nên $P m = m$ với $m \in M$. Do đó $P^2 = P$ với ảnh $M$. Hạt nhân $N = \{ x : P x = 0 \}$ đóng, $M$ đóng theo @cor:nsp-finite-dim, và $x = P x + (x - P x)$ với $P x \in M$ và $x - P x \in N$. Nếu $x \in M \cap N$, thì $x = P x = 0$. Vậy $M$ bù được khi $X$ là một không gian Banach.
 :::
 
+::: lean prop:hahn-finite-complemented
+:::
+
 Chẳng hạn, cho $M$ là đường thẳng các hàm hằng trong $C[0, 1]$, với cơ sở $e_1 = \mathbf{1}$. Phiếm hàm $f_1(u) = u(0)$ thỏa $f_1(\mathbf{1}) = 1$, và $P u = u(0) \mathbf{1}$ là một phép chiếu có chuẩn $1$. Hạt nhân của nó là không gian con đóng gồm các $u$ với $u(0) = 0$.
 
 ## Đối ngẫu khả li
@@ -102,6 +114,9 @@ Ta có thể giả sử $X \ne \{0\}$. Mặt cầu đơn vị $S$ của $X^*$ l�
 Giả sử $M \ne X$, và cho $x_0 \in X$ với $x_0 \notin M$. Khi đó $\operatorname{dist}(x_0, M) > 0$, vì $M$ đóng. Theo @prop:hahn-distance, có một $f \in M^0$ với $f(x_0) > 0$, nên $f \ne 0$, và $f/\lVert f \rVert$ nằm trong $S \cap M^0$. Vậy ta có thể giả sử $f \in S$. Chọn $n$ với $\lVert f - f_n \rVert < \frac12$. Khi đó $f(x_n) = 0$, và
 $$ \tfrac12 \le f_n(x_n) = (f_n - f)(x_n) \le \lVert f_n - f \rVert \lVert x_n \rVert < \tfrac12 . $$
 Điều này vô lý, nên $M = X$, và $X$ khả li.
+:::
+
+::: lean prop:hahn-dual-separable
 :::
 
 Điều ngược lại sai. Không gian $\ell^1$ khả li, nhưng đối ngẫu $\ell^\infty$ (@thm:bop-dual-ell1) của nó không khả li (@prop:bsp-ellinfty-nonseparable).

@@ -8,6 +8,9 @@ The coordinate ring of an affine curve without singular points and a ring of alg
 A **Dedekind domain** is a Noetherian integrally closed domain of dimension at most $1$.
 :::
 
+::: lean def:dede-dedekind
+:::
+
 Dimension at most $1$ means that every nonzero prime ideal is maximal. A field is a Dedekind domain, of dimension $0$. Some books exclude fields, and Chapter 5 had the case of dimension $1$ in mind when it named these rings. We include fields so that localizations and trivial cases need no extra words. When a statement needs a nonzero prime, we say so.
 
 ::: example ex:dede-dedekind (Rings that are and are not Dedekind)
@@ -26,6 +29,9 @@ Let $A$ be Dedekind and $\mathfrak{p} \ne 0$ a prime. The ring $A_{\mathfrak{p}}
 Conversely, let every such $A_{\mathfrak{p}}$ be a DVR. A field satisfies the definition, so let $A$ be no field. A DVR has dimension $1$ (@sec:dede-dvr). By @prop:lclz-height every nonzero prime of $A$ has height $1$, so $\dim A = 1$. Every maximal ideal $\mathfrak{m}$ is nonzero, so $A_{\mathfrak{m}}$ is a DVR and is integrally closed. By @prop:intx-normal-local, $A$ is integrally closed.
 :::
 
+::: lean prop:dede-local
+:::
+
 For a field the condition is empty, and both sides hold. For a Dedekind domain $A$ with field of fractions $K$, each nonzero prime $\mathfrak{p}$ gives a discrete valuation $v_{\mathfrak{p}}$ on $K$, the one with ring $A_{\mathfrak{p}}$ (@fig:dede-local). For $A = \mathbb{Z}$ it is $v_p$, and for $A = k[x]$ and $\mathfrak{p} = (x - c)$ it is the order of vanishing at $c$. The exponents of @sec:dede-opening are $v_P$, $v_Q$ and $v_{Q'}$. An element $\alpha \in K$ lies in $A$ exactly when $v_{\mathfrak{p}}(\alpha) \ge 0$ for all nonzero primes $\mathfrak{p}$. Indeed, suppose that $\alpha \in A_{\mathfrak{m}}$ for every maximal ideal $\mathfrak{m}$. Then the ideal $\{s \in A : s\alpha \in A\}$ lies in no maximal ideal, so it contains $1$.
 
 ::: figure fig:dede-local {fig=a7-dede-local width=0.95}
@@ -42,6 +48,9 @@ Let $A$ be a Dedekind domain with field of fractions $K$, let $L/K$ be a finite 
 
 ::: proof
 By @thm:intx-finite-closure, $B$ is a finitely generated $A$-module and a Noetherian ring. By @lem:intx-denominators, each $y \in L$ has the form $b/a$ with $b \in B$ and nonzero $a \in A$, so $L$ is the field of fractions of $B$. An element of $L$ that is integral over $B$ is integral over $A$ by part 4 of @prop:intx-tower, so it lies in $B$. Hence $B$ is integrally closed. By @cor:intx-dimension, $\dim B = \dim A \le 1$.
+:::
+
+::: lean prop:dede-closure
 :::
 
 For $A = \mathbb{Z}$ this proves what Chapter 5 announced: the ring of integers $\mathcal{O}_L$ of every number field $L$ is a Dedekind domain. For $A = k[x]$ it gives the coordinate rings of many curves (@exr:dede-hyperelliptic).

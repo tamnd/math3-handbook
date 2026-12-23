@@ -14,6 +14,9 @@ A permutation $g \in G$ moves the letters of a word to other positions and does 
 Let $g(T) = T'$. A set $B \in \mathcal{S}$ contains $T$ exactly when $g(B)$ contains $T'$. So $T$ and $T'$ lie in the same number $\lambda$ of members of $\mathcal{S}$. Since $\mathcal{S}$ is not empty and $w \ge t$, some $t$-subset lies in a member of $\mathcal{S}$. So $\lambda \ge 1$.
 :::
 
+::: lean thm:asm-transitive
+:::
+
 In the words of A3, the group $G$ acts on the $t$-subsets, and the hypothesis says that they form one [[orbit]]. The order of the points in $T$ plays no role, as the next example shows.
 
 Consider the cyclic form of the $[7, 4]$ code from @ex:cycc-seven, with the positions $0, 1, \dots, 6$ modulo 7. By @prop:cycc-multiplier the shift $i \mapsto i + 1$ and the doubling $i \mapsto 2i$ map it onto itself, and together they generate a group of $7 \cdot 3 = 21$ permutations.
@@ -27,6 +30,9 @@ Consider the cyclic form of the $[7, 4]$ code from @ex:cycc-seven, with the posi
 1. The difference of two positions $x \ne y$ is one of $\pm 1, \pm 2, \pm 3$, where the sign depends on the order of $x$ and $y$. Doubling maps pairs with the difference $\pm 1$ to pairs with $\pm 2$, and these to pairs with $\pm 4 = \mp 3$. So some map $i \mapsto ai$ sends $\{x, y\}$ to a pair $\{z, z + 1\}$, and a shift sends this pair to $\{0, 1\}$. If $g$ maps one pair to $\{0, 1\}$ and $h$ does this for another pair, then $h^{-1} g$ maps the first pair to the second.
 
 2. By @thm:asm-transitive the supports form 2-designs. The code is equivalent to the Hamming code, so there are $7, 7, 1$ words of weight $3, 4, 7$. By @eq:asm-lambda-s with $s = 0$ and $t = 2$ we have $\lambda = b \binom{w}{2} / \binom{7}{2}$. This is $7 \cdot 3/21$, $7 \cdot 6/21$ and $21/21$.
+:::
+
+::: lean prop:asm-hamming-designs
 :::
 
 The shifts are not enough here: they have three orbits on the pairs, one for each of the differences $\pm 1, \pm 2, \pm 3$. And the 21 maps cannot move each of the 42 ordered pairs to each other one.

@@ -1,7 +1,7 @@
 ---
 title: "Hàm điều hòa dưới"
 source: content/G6-riemann-surfaces/09-uniformization/02-unfm-subharmonic.md
-source_hash: "8038f2a8"
+source_hash: "b7dc8b4d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ trong đó $u(\rho e^{it})$ là giá trị tại điểm có $z = \rho e^{it}$.
 
 ::: definition def:unfm-subharmonic (Hàm điều hòa dưới trên một mặt Riemann)
 Cho $W \subseteq X$ là một tập mở. Một **hàm điều hòa dưới trên một mặt Riemann** là một hàm liên tục $u \colon W \to \mathbb{R}$ thỏa mãn $u \leq u_B$ trên $B$ với mỗi đĩa tọa độ đóng $B \subset W$.
+:::
+
+::: lean def:unfm-subharmonic
 :::
 
 Một hàm điều hòa $u$ thỏa mãn $u_B = u$, nên nó điều hòa dưới, và một hàm $u$ điều hòa đúng khi cả $u$ lẫn $-u$ đều điều hòa dưới. Định nghĩa không nhắc tới một bản đồ cụ thể nào. Kết quả tiếp theo chứng tỏ rằng chỉ cần kiểm tra với một bản đồ tại mỗi điểm.
@@ -47,6 +50,9 @@ Cho $u$ và $v$ là các hàm điều hòa dưới trên $W$, cho $h$ là một 
 
 ::: proof
 Ta dùng phép thử địa phương. Cho $p \in W$, chẳng hạn với $\max(u, v)(p) = u(p)$. Khi đó $u(p)$ không lớn hơn trung bình của $u$ trên một đường tròn nhỏ, và trung bình này không lớn hơn trung bình của $\max(u, v)$. Các trường hợp còn lại suy ra từ tính tuyến tính của phép lấy trung bình.
+:::
+
+::: lean prop:unfm-max-subharmonic
 :::
 
 Vậy $\max(x, -x) = |x|$ điều hòa dưới trên $\mathbb{C}$, và hàm $\max(0, \log(R/|z|))$ trên $\mathbb{C} \setminus \{ 0 \}$ cũng vậy. Cực tiểu của hai hàm điều hòa dưới không nhất thiết điều hòa dưới: hàm $\min(x, -x) = - |x|$ có giá trị $0$ tại $0$ và có trung bình âm trên mỗi đường tròn quanh $0$.

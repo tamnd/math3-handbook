@@ -1,7 +1,7 @@
 ---
 title: "Đếm điểm"
 source: content/G7-algebraic-varieties/02-projective-varieties/08-pvar-computing.md
-source_hash: "cf65c92d"
+source_hash: "ed3fdf42"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ 1 + q + q^2 + \dots + q^n = \frac{q^{n + 1} - 1}{q - 1} $$ {#eq:pvar-count-sp
 Ta đếm hai lần. Thứ nhất, có $q^{n + 1} - 1$ vectơ khác không trong $\mathbb{F}_q^{n + 1}$. Mỗi điểm $[a]$ có $q - 1$ vectơ tọa độ $\lambda a$ với $\lambda \ne 0$. Điều này cho thương ở vế phải.
 
 Thứ hai, như trong @eq:pvar-cells, không gian xạ ảnh là hợp rời của các không gian afin có các số chiều $n, n - 1, \dots, 0$. Các điểm của mảnh có số chiều $m$ là $[0 : \dots : 0 : 1 : a_1 : \dots : a_m]$ với $a_i$ trong $\mathbb{F}_q$, và có $q^m$ điểm như vậy. Điều này cho tổng ở vế trái.
+:::
+
+::: lean prop:pvar-count-space
 :::
 
 Với $q = 2$ mặt phẳng có $7$ điểm. Nó cũng có $7$ đường thẳng, vì một đường thẳng được cho bởi các hệ số $[a : b : c]$ của phương trình của nó, sai khác một thừa số. Mỗi đường thẳng có $3$ điểm, và ba đường thẳng đi qua mỗi điểm (@fig:pvar-fano).

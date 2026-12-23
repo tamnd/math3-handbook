@@ -1,7 +1,7 @@
 ---
 title: Một phương trình, nhiều nghiệm
 source: content/N9-partial-differential-equations/01-examples-classification/01-pcl-opening.md
-source_hash: "c749e8a5"
+source_hash: "709babf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ cho một hàm chưa biết $u$ trên $U$, với một hàm $F$ cho trước. **
 2. Nó là nửa tuyến tính nếu nó có dạng $\sum_{|\alpha| = m} a_\alpha(x) D^\alpha u + H(x, u, \dots, D^{m-1} u) = 0$.
 3. Nó là một **phương trình tựa tuyến tính** nếu nó tuyến tính theo các đạo hàm cấp $m$. Khi đó các đạo hàm này có hệ số $a_\alpha(x, u, \dots, D^{m-1} u)$, và các số hạng còn lại chỉ chứa đạo hàm cấp không quá $m - 1$.
 4. Nó là phi tuyến hoàn toàn nếu nó không tựa tuyến tính.
+:::
+
+::: lean def:pcl-order-linear
 :::
 
 Một phương trình tuyến tính là nửa tuyến tính, và một phương trình nửa tuyến tính là tựa tuyến tính.

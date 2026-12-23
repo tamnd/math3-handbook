@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm ngoài
 source: content/N2-multivariable-calculus/16-differential-forms/04-df-exterior-derivative.md
-source_hash: "59f8e2e6"
+source_hash: "bcc2db55"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Vi phân $df$ của @eq:df-differential biến một hàm thành một 1-dạng.
 Cho $\omega = \sum_I a_I \, dx_I$ là một $k$-dạng thuộc lớp $C^1$ trên $U$. **Đạo hàm ngoài** của nó là $(k + 1)$-dạng
 $$ d\omega = \sum_I da_I \wedge dx_I = \sum_I \sum_{j=1}^{n} \frac{\partial a_I}{\partial x_j} \, dx_j \wedge dx_I . $$ {#eq:df-d}
 Với $k = 0$, đây là vi phân $df$.
+:::
+
+::: lean def:exterior-derivative
 :::
 
 Vậy ta lấy đạo hàm các hệ số và giữ nguyên mỗi $dx_I$. Quy tắc này vẫn đúng khi các thừa số của $dx_I$ không theo thứ tự tăng, vì việc sắp xếp chúng làm $dx_I$ và $d(a_I \, dx_I)$ đổi cùng một dấu. Để các phát biểu ngắn gọn, từ đây trở đi các dạng và các ánh xạ của chương này là trơn, thuộc lớp $C^\infty$, khi ta không nêu tên lớp.
@@ -62,8 +65,14 @@ Với @eq:df-grad-curl-div, định lý này áp dụng cho một hàm trong $\m
 Một $k$-dạng $\omega$ trên $U$ là một **dạng đóng** nếu $d\omega = 0$.
 :::
 
+::: lean def:closed-form
+:::
+
 ::: definition def:exact-form (Dạng khớp)
 Cho $k \ge 1$. Một $k$-dạng $\omega$ trên $U$ là một **dạng khớp** nếu có một $(k - 1)$-dạng $\eta$ trên $U$ với $d\eta = \omega$.
+:::
+
+::: lean def:exact-form
 :::
 
 Theo @thm:d-squared-zero, mỗi dạng khớp đều đóng: nếu $\omega = d\eta$, thì $d\omega = d(d\eta) = 0$. Với một 1-dạng $\omega = \sum_i a_i \, dx_i$, @eq:df-d cho

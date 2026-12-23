@@ -1,7 +1,7 @@
 ---
 title: "Năm mặt phẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/03-cubs-planes.md
-source_hash: "41ecbb87"
+source_hash: "ffc48d97"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Nhìn vào @fig:cubs-five-planes ta thấy điều sắp được chứng minh.
 
 ::: definition def:cubs-tritangent (Mặt phẳng tiếp xúc tại ba điểm)
 Một **mặt phẳng tiếp xúc tại ba điểm** của một mặt bậc ba trơn $S$ là một mặt phẳng cắt $S$ theo ba đường thẳng.
+:::
+
+::: lean def:cubs-tritangent
 :::
 
 Nếu ba đường thẳng không cùng đi qua một điểm, thì mặt phẳng này là mặt phẳng tiếp xúc tại ba điểm mà ở đó hai trong ba đường cắt nhau. Đây là lý do của tên gọi.

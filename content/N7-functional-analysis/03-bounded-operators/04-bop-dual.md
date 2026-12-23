@@ -9,6 +9,9 @@ Let $X$ be a normed space. The **dual of a normed space** $X$ is the space $X^* 
 $$ \lVert f \rVert = \sup \{ |f(x)| : x \in X, \ \lVert x \rVert \le 1 \} . $$
 :::
 
+::: lean def:bop-dual
+:::
+
 In finite dimension each linear functional is bounded, so $X^*$ is the dual space of A2 with a norm. In infinite dimension the two spaces differ. On $c_{00}$ with the sup norm, the functional $f(x) = \sum_k k \, x_k$ is linear, since each sum is finite. It is not bounded, since $f(e_k) = k$ while $\lVert e_k \rVert_\infty = 1$. A Hamel basis gives such a functional on each normed space of infinite dimension (@exr:bop-unbounded-functional).
 
 ::: proposition prop:bop-dual-complete (The dual is complete)
@@ -17,6 +20,9 @@ For each normed space $X$, the dual $X^*$ with the norm of a functional is a Ban
 
 ::: proof
 The space $\mathbb{R}$ is complete, so this is part 1 of @thm:bop-complete with $Y = \mathbb{R}$.
+:::
+
+::: lean prop:bop-dual-complete
 :::
 
 The space $X$ need not be complete. For example, $c_{00}$ with the sup norm is not complete, but its dual is a Banach space. Below we find that this dual is $\ell^1$.
@@ -51,6 +57,9 @@ For $b \in \ell^\infty$ and $x \in \ell^1$, $|\varphi_b(x)| \le \sum_k |b_k| |x_
 Let $\varphi \in (\ell^1)^*$, and let $b_k = \varphi(e_k)$. Then $|b_k| \le \lVert \varphi \rVert$, so $b \in \ell^\infty$. The functionals $\varphi$ and $\varphi_b$ agree on each $e_k$, so on $c_{00}$. The space $c_{00}$ is dense in $\ell^1$, since the tails of a summable series tend to $0$. Two bounded functionals that agree on a dense set agree everywhere, so $\varphi = \varphi_b$.
 :::
 
+::: lean thm:bop-dual-ell1
+:::
+
 ::: theorem thm:bop-dual-ellp (The dual of $\ell^p$)
 Let $1 < p < \infty$, and let $q$ satisfy $1/p + 1/q = 1$. The map $b \mapsto \varphi_b$ is a linear bijection of $\ell^q$ onto $(\ell^p)^*$, and $\lVert \varphi_b \rVert = \lVert b \rVert_q$.
 :::
@@ -63,6 +72,9 @@ $$ \varphi(x) = \sum_{k \le N} |b_k|^q = s_N , \qquad \lVert x \rVert_p = \Big( 
 The bound $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ gives $s_N \le \lVert \varphi \rVert s_N^{1/p}$. If $s_N > 0$, divide by $s_N^{1/p}$ to get $s_N^{1/q} \le \lVert \varphi \rVert$. Let $N \to \infty$: $b \in \ell^q$ and $\lVert b \rVert_q \le \lVert \varphi \rVert$. As in the proof of @thm:bop-dual-ell1, $\varphi$ and $\varphi_b$ agree on $c_{00}$, which is dense in $\ell^p$ for $p < \infty$. So $\varphi = \varphi_b$.
 
 For $\varphi = \varphi_b$ with any $b \in \ell^q$ this gives $\lVert b \rVert_q \le \lVert \varphi_b \rVert$. With the first paragraph, $\lVert \varphi_b \rVert = \lVert b \rVert_q$, so the map is one to one.
+:::
+
+::: lean thm:bop-dual-ellp
 :::
 
 The test vector $x$ in the proof is the case of equality in Hölder's inequality. For $p = 2$ it is $b$ itself, and the theorem says that each functional on $\ell^2$ is $x \mapsto \langle x, b \rangle$. This is the Riesz-Fréchet theorem for $\ell^2$ (@thm:hilb-riesz-frechet), and N6 proved it for $L^2(\mu)$ (@prop:lsp-l2-functional).

@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/N9-partial-differential-equations/03-laplace-equation/02-plp-mean-values.md
-source_hash: "a905a19d"
+source_hash: "ce4c959e"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với $f = 1$, diện tích bằng $n \omega_n r^{n-1}$.
 Cho $u$ liên tục trên mặt cầu $\partial B(x, r)$ với $r > 0$. **Trung bình cầu** của $u$ trên mặt cầu đó là
 $$ M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} u(x + r\xi) \, d\sigma(\xi) = \frac{1}{n \omega_n r^{n-1}} \int_{\partial B(x, r)} u \, dS . $$ {#eq:plp-spherical-mean}
 Nếu $u$ xác định tại $x$, ta đặt $M_u(x, 0) = u(x)$.
+:::
+
+::: lean def:plp-spherical-mean
 :::
 
 Nếu $u$ liên tục trên $\bar B(x, R)$ thì $M_u(x, r)$ là một hàm liên tục của $r \in [0, R]$. Thật vậy, $u$ liên tục đều trên hình cầu compact này. Vậy khi $r$ thay đổi ít hơn một số $\delta$ nào đó, $u(x + r\xi)$ thay đổi ít hơn $\varepsilon$, đồng thời với mọi $\xi$.
@@ -54,6 +57,9 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *Khẳng định cuối.* Với $0 < s < r$, phần 1 áp dụng cho tập mở $B(x, r)$ cho $M_u(x, s) = u(x)$. Cho $s \to r$. Trung bình liên tục theo $s \in [0, r]$, nên $M_u(x, r) = u(x)$. Khi đó @eq:plp-ball-from-spheres đúng như trước.
 
 *Phần 2.* Giả sử $\Delta u(x) > 0$ tại một điểm $x \in U$ nào đó. Do tính liên tục, $\Delta u > 0$ trên một hình cầu $B(x, R)$ với $\bar B(x, R) \subseteq U$. Theo @lem:plp-mean-derivative, trung bình $M_u(x, r)$ tăng ngặt khi $0 < r < R$. Nhưng theo giả thiết nó có giá trị hằng $u(x)$. Đây là một mâu thuẫn. Nếu $\Delta u(x) < 0$, ta dùng $-u$.
+:::
+
+::: lean thm:plp-mean-value
 :::
 
 Trong mặt phẳng, công thức thứ nhất là @thm:harm-mean-value. @fig:plp-mean-value cho thấy một ví dụ.
@@ -104,6 +110,9 @@ Một hàm điều hòa trên $U$ có các đạo hàm liên tục mọi cấp t
 
 ::: proof
 Theo phần 1 của @thm:plp-mean-value, một hàm điều hòa thỏa mãn giả thiết của @thm:plp-converse. Các đạo hàm riêng giao hoán với nhau (@thm:schwarz), nên $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
+:::
+
+::: lean cor:plp-smooth
 :::
 
 Với phương trình sóng, điều này sai: hàm $u(x, t) = F(x - ct)$ không trơn hơn $F$.

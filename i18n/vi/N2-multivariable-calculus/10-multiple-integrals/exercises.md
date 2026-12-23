@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/10-multiple-integrals/exercises.md
-source_hash: "52f604dc"
+source_hash: "67d37ee5"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Dùng các hàm `Product`, `MidpointRule` và `MonteCarlo` của `examples/N2/cu
 
 ::: exercise exr:mult-fubini-lean {level=2 lean=true}
 Trong Mathlib, tích phân là tích phân Lebesgue (@rem:mult-lebesgue), và hình chữ nhật $[a, b] \times [c, d]$ là `Set.Icc a b ×ˢ Set.Icc c d`. Cho `f : ℝ × ℝ → ℝ` liên tục. Hãy chứng minh trong Lean rằng tích phân của `f` trên hình chữ nhật bằng tích phân lặp, bằng `MeasureTheory.setIntegral_prod`. Sau đó chứng minh rằng hai tích phân lặp bằng nhau, bằng `MeasureTheory.integral_integral_swap`. Trong cả hai trường hợp, trước hết hãy chứng minh rằng `f` khả tích trên hình chữ nhật, vì nó liên tục trên một tập compact.
+:::
+
+::: lean exr:mult-fubini-lean
 :::
 
 ::: exercise exr:mult-basel {level=4 source=beukers1993}

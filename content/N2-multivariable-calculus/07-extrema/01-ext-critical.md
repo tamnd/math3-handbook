@@ -30,6 +30,9 @@ The theorem gives a short list of candidates for the local extrema. We give its 
 Let $U \subseteq \mathbb{R}^n$ be open, and let $f \colon U \to \mathbb{R}$ be differentiable at $\mathbf{a} \in U$. The point $\mathbf{a}$ is a **critical point** of $f$ when $\nabla f(\mathbf{a}) = \mathbf{0}$. The value $f(\mathbf{a})$ is then a critical value of $f$.
 :::
 
+::: lean def:critical-point
+:::
+
 To find the critical points, you solve the system of $n$ equations $\partial_1 f = 0, \dots, \partial_n f = 0$ in $n$ unknowns. The system is often not linear, and there is no general method. Factor where you can, and use one equation to remove one unknown from the others.
 
 ::: example ex:ext-four-critical (Four critical points)

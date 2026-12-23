@@ -1,7 +1,7 @@
 ---
 title: "Một phép thử cho tính bất khả quy"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/06-vdim-irreducible.md
-source_hash: "cd0418dd"
+source_hash: "bb6d0391"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Cho $X = V(xy - 1) \cup \{ (0, 0) \}$ và cho $\varphi : X \to \mathbb{A}^1$ là
 
 ::: definition def:vdim-determinantal (Đa tạp định thức)
 Với $0 \le r \le \min(m, n)$ **đa tạp định thức** $M_r = M_r(m, n) \subseteq \mathbb{A}^{mn}$ là tập các ma trận $m \times n$ có hạng nhiều nhất là $r$.
+:::
+
+::: lean def:vdim-determinantal
 :::
 
 Một ma trận có hạng $1$ và cỡ $2 \times 3$ có bao nhiêu tham số? Nó là một tích $BC$ của một cột $B \in k^2$ và một hàng $C \in k^3$. Đó là $5$ tham số. Nhưng $(gB)(g^{-1}C)$ là cùng một ma trận với mọi $g \ne 0$. Vậy mất đi một tham số, và ta chờ đợi số chiều $4$ (@fig:vdim-ranks). Chứng minh tổng quát cũng như vậy.

@@ -10,6 +10,9 @@ Section 1.2 found the product rule $(fg)' = f'g + fg'$ for the map $z \mapsto [x
 A **derivation of a Lie algebra** $L$ is a linear map $D : L \to L$ with $D[x, y] = [Dx, y] + [x, Dy]$ for all $x, y \in L$. We write $\operatorname{Der} L$ for the set of derivations of $L$.
 :::
 
+::: lean def:lalg-derivation
+:::
+
 $\operatorname{Der} L$ is a subspace of $\mathfrak{gl}(L)$. It is not closed under composition, as $(fg)'' = f''g + 2f'g' + fg''$ shows, but the bracket removes the extra term.
 
 ::: proposition prop:lalg-der-subalgebra (Derivations form a Lie algebra)
@@ -22,10 +25,16 @@ $$ DD'[x, y] = D([D'x, y] + [x, D'y]) = [DD'x, y] + [D'x, Dy] + [Dx, D'y] + [x, 
 Swap $D$ and $D'$ and subtract. The two middle terms appear in both expansions and cancel, which leaves $(DD' - D'D)[x, y] = [(DD' - D'D)x, y] + [x, (DD' - D'D)y]$. So $[D, D'] = DD' - D'D$ is a derivation.
 :::
 
+::: lean prop:lalg-der-subalgebra
+:::
+
 For $x \in L$ we write $\operatorname{ad} x$ for the linear map $L \to L$, $y \mapsto [x, y]$. The form @eq:lalg-jacobi-leibniz of the Jacobi identity says $\operatorname{ad} x \, [y, z] = [\operatorname{ad} x \, y, z] + [y, \operatorname{ad} x \, z]$. So $\operatorname{ad} x$ is a derivation.
 
 ::: definition def:lalg-inner-derivation (Inner derivation)
 A derivation of $L$ is an **inner derivation** if it equals $\operatorname{ad} x$ for some $x \in L$.
+:::
+
+::: lean def:lalg-inner-derivation
 :::
 
 The inner derivations form the image of $\operatorname{ad} : L \to \operatorname{Der} L$, whose kernel is the center $Z(L)$. So they have dimension $\dim L - \dim Z(L)$. They form an ideal of $\operatorname{Der} L$. For $D \in \operatorname{Der} L$ and $x, y \in L$, $[D, \operatorname{ad} x](y) = D[x, y] - [x, Dy] = [Dx, y] = (\operatorname{ad} Dx)(y)$, so $[D, \operatorname{ad} x] = \operatorname{ad}(Dx)$ is inner again.

@@ -10,6 +10,9 @@ By @eq:tspc-dim-bound the tangent space at $p$ has at least the dimension of $X$
 Let $X$ be a quasi-projective variety. A point $p \in X$ is a **smooth point of a variety** $X$ if $\dim T_pX = \dim_p X$. Otherwise $p$ is *singular*. The set of the singular points is the **singular locus** $\operatorname{Sing} X$. If it is empty, $X$ is a **smooth variety**.
 :::
 
+::: lean def:tspc-smooth
+:::
+
 Here $\dim_p X$ is the largest dimension of a component through $p$. For a plane together with a line that does not meet it, the points of the line are smooth, since $\dim_p X = 1$ there.
 
 By @thm:tspc-cotangent, $p$ is smooth exactly when $\operatorname{edim} \mathcal{O}_{X,p} = \dim \mathcal{O}_{X,p}$. This says that $\mathcal{O}_{X,p}$ is a [[regular-local-ring|regular local ring]] (A7, @def:rlr-regular-local). For $X \subseteq \mathbb{A}^n$ and generators $f_1, \dots, f_m$ of $I(X)$, @eq:tspc-kernel gives the Jacobian criterion again:

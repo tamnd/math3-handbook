@@ -31,6 +31,9 @@ $$ \operatorname{div} \operatorname{curl} \mathbf{F} = (R_{yx} - Q_{zx}) + (P_{z
 By Schwarz's theorem the six terms cancel in pairs.
 :::
 
+::: lean prop:div-curl-zero
+:::
+
 The two identities fit the integral theorems. If $\mathbf{F} = \nabla f$, then the circulation of $\mathbf{F}$ around each closed curve is 0 by the gradient theorem (@thm:gradient-theorem). Stokes's theorem then says that the flux of $\operatorname{curl} \mathbf{F}$ through each small disc is 0, and so $\operatorname{curl} \mathbf{F} = \mathbf{0}$ by @prop:sg-curl-circulation. In the same way, @eq:sg-closed-curl says that the flux of a curl out of each closed surface is 0, and then @eq:sg-div-limit gives $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.
 
 ## The converse questions

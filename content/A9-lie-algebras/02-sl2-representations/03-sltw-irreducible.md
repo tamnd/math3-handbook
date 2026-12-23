@@ -36,6 +36,9 @@ The coefficient is not $0$, since $N \le m$. So $v_0 \in W$. Then $v_i = f^iv_0/
 For part 3, $x^m$ is a primitive vector of weight $m$ in $V(m)$, and the vectors that part 1 builds from it are the standard basis @eq:sltw-standard-basis. They span $V(m)$, so $V(m)$ is irreducible by part 2. Let $V$ be any irreducible module of dimension $m + 1$. By @prop:sltw-primitive-exists it has a primitive vector $v_0$, and by part 2 its weight is an integer $n \ge 0$ and $v_0, \dots, v_n$ span an irreducible submodule. Since $V$ is irreducible, this submodule is $V$. So $n = m$. The linear map $V \to V(m)$ that takes $v_i$ to the $i$-th standard basis vector is bijective, and it commutes with $e$, $h$ and $f$, since both sides follow @eq:sltw-action with $\lambda = m$. So it is an isomorphism.
 :::
 
+::: lean thm:sltw-classification
+:::
+
 So any primitive vector of weight $m$ in any module of finite dimension generates a copy of $V(m)$. The weights of that copy are $m, m - 2, \dots, -m$, each with a weight space of dimension $1$. The submodule that $v_0$ generates is called the [string]{.idx} of $v_0$.
 
 ::: example ex:sltw-v2-v4 (Matrices for V(2) and V(4))

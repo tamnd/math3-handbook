@@ -16,6 +16,9 @@ Let $I = (f_1, \dots, f_s)$ be an ideal of $P$, let $f \in P$, and let $t$ be a 
 By the trick of Rabinowitsch (@lem:nlst-rabinowitsch), $f \in \operatorname{rad}(I)$ exactly when $1$ lies in the ideal $(f_1, \dots, f_s, 1 - tf)$ of $P[t]$. An ideal is the whole ring exactly when its reduced Gröbner basis is $\{1\}$.
 :::
 
+::: lean prop:grob-radical-membership
+:::
+
 The proposition holds over every field. It decides whether $f$ vanishes on all common zeros of $f_1, \dots, f_s$ over $\overline{k}$.
 
 *Certificates.* If the basis is $\{1\}$, there are $g_i$ with $1 = \sum_i g_i f_i$. To find them, record for each new element how it is made from the generators. Take $f_1 = x^2$ and $f_2 = 1 - xy$ in lex. The first two steps are
@@ -34,6 +37,9 @@ Let $I = (f_1, \dots, f_s)$ and $J = (h_1, \dots, h_m)$ be ideals of $P$, and le
 Let $f \in I \cap J$. Then $tf$ and $(1 - t)f$ lie in $U$, and so does their sum $f$.
 
 Conversely, let $f \in U \cap P$, so $f = \sum_i a_i t f_i + \sum_j b_j (1 - t) h_j$ with $a_i, b_j \in P[t]$. Since $f$ does not contain $t$, we may substitute any value for $t$. For $t = 1$ we get $f = \sum_i a_i(1) f_i \in I$, and for $t = 0$ we get $f = \sum_j b_j(0) h_j \in J$.
+:::
+
+::: lean prop:grob-intersection
 :::
 
 So a lex Gröbner basis of $U$ with $t$ as the largest variable gives a Gröbner basis of $I \cap J$, by @thm:grob-elimination. For $I = (x)$ and $J = (x^2, y)$ in $k[x, y]$, the reduced basis of $U = (tx, (1 - t)x^2, (1 - t)y)$ in lex with $t > x > y$ is

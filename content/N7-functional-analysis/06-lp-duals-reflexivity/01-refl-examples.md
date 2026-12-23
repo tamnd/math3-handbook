@@ -16,6 +16,9 @@ $$ u_f = \frac{|f|^{p - 1} \operatorname{sgn} f}{\lVert f \rVert_p^{p - 1}} , $$
 where $\operatorname{sgn} f$ is $1$, $0$ or $-1$ at the points where $f$ is positive, zero or negative.
 :::
 
+::: lean def:refl-norming
+:::
+
 Since $(p - 1) q = p$, we have $|u_f|^q = |f|^p / \lVert f \rVert_p^p$ and $f u_f = |f|^p / \lVert f \rVert_p^{p - 1}$. We integrate and get
 $$ \lVert u_f \rVert_q = 1 , \qquad \varphi_{u_f}(f) = \int f u_f \, d\mu = \lVert f \rVert_p . $$
 So $\varphi_{u_f}$ is a norming functional of $f$ in the sense of @thm:hahn-norming, and here it has a formula. For $p = 2$ the norming function is the unit vector $f / \lVert f \rVert_2$, as in the Riesz-Fréchet theorem (@thm:hilb-riesz-frechet). The definition also applies to $g \in L^q$ with $p$ and $q$ exchanged, and then $u_g \in L^p$.
@@ -40,6 +43,9 @@ Let $1 < p < \infty$. Then $\lVert u_g \rVert_p = 1$ and $\varphi_g(u_g) = \lVer
 Let $p = \infty$ and $q = 1$. Then $f = \operatorname{sgn} g$ has $\lVert f \rVert_\infty \le 1$ and $\varphi_g(f) = \int |g| \, d\mu = \lVert g \rVert_1$.
 
 Let $p = 1$, $q = \infty$, and $0 < c < \lVert g \rVert_\infty$. The set $A = \{ |g| > c \}$ has $\mu(A) > 0$. Since $\mu$ is $\sigma$-finite, $A$ has a subset $B$ with $0 < \mu(B) < \infty$. Let $f = \mu(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$. Then $\lVert f \rVert_1 = 1$ and $\varphi_g(f) = \mu(B)^{-1} \int_B |g| \, d\mu \ge c$. So $\lVert \varphi_g \rVert \ge c$ for each $c < \lVert g \rVert_\infty$.
+:::
+
+::: lean prop:refl-holder-norm
 :::
 
 So $g \mapsto \varphi_g$ keeps norms, and it is one to one. For $p = 1$ the hypothesis on $\mu$ is needed, and the norm need not be attained (@exr:refl-l1-not-attained).

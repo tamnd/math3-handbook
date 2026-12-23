@@ -17,6 +17,9 @@ $$ \hat f(\xi) = \int_{\mathbb{R}^n} f(x) \, e^{-2\pi i x \cdot \xi} \, dx , \qq
 where $x \cdot \xi = x_1 \xi_1 + \dots + x_n \xi_n$.
 :::
 
+::: lean def:ftr-fourier-transform
+:::
+
 The integral converges absolutely for every $\xi$, since $|e^{-2\pi i x \cdot \xi}| = 1$. The variable $\xi$ is the frequency, and $\hat f(\xi)$ measures how much of the wave $e^{2\pi i x \cdot \xi}$ the function $f$ holds. Functions equal almost everywhere have the same transform. We write $\mathbf{1}_A$ for the indicator of a set $A$.
 
 ::: example ex:ftr-four (Four transforms)

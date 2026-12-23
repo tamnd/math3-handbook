@@ -8,6 +8,9 @@ N3 proved that $L^1[a, b]$ is complete (@thm:leb-l1-complete), and N6 extended t
 Let $\mu$ be a measure, and let $1 < p < \infty$. For each $\varphi \in L^p(\mu)^*$ there is exactly one $g \in L^q(\mu)$ with $\varphi = \varphi_g$, and $\lVert g \rVert_q = \lVert \varphi \rVert$. So $g \mapsto \varphi_g$ is an isometric isomorphism of $L^q(\mu)$ onto $L^p(\mu)^*$.
 :::
 
+::: lean thm:refl-lp-dual
+:::
+
 The idea is to evaluate $\varphi$ on indicators. The set function $\nu(A) = \varphi(\mathbf{1}_A)$ is a signed measure, and its density with respect to $\mu$ is the function $g$. @ex:refl-volterra-density follows these steps for one functional.
 
 ::: proof

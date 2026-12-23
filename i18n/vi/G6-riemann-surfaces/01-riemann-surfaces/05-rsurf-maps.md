@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ chỉnh hình
 source: content/G6-riemann-surfaces/01-riemann-surfaces/05-rsurf-maps.md
-source_hash: "4c6fe07c"
+source_hash: "dd8fb6a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ánh xạ giữa hai mặt Riemann là chỉnh hình khi nó chỉnh hình
 
 ::: definition def:rsurf-holomorphic-map (Ánh xạ chỉnh hình)
 Cho $X$ và $Y$ là các mặt Riemann. Một ánh xạ liên tục $F \colon X \to Y$ là một **ánh xạ chỉnh hình** nếu $\psi \circ F \circ \varphi^{-1}$ chỉnh hình trên $\varphi(U \cap F^{-1}(U'))$ với mỗi bản đồ $\varphi \colon U \to V$ của $X$ và mỗi bản đồ $\psi \colon U' \to V'$ của $Y$. Một **ánh xạ song chỉnh hình** là một ánh xạ chỉnh hình song ánh có ánh xạ ngược chỉnh hình. Một tự đẳng cấu của $X$ là một ánh xạ song chỉnh hình từ $X$ lên chính nó, và các tự đẳng cấu lập thành một nhóm $\operatorname{Aut}(X)$ với phép hợp thành.
+:::
+
+::: lean def:rsurf-holomorphic-map
 :::
 
 Cũng như với hàm, chỉ cần kiểm tra một tập bản đồ của $X$ và một tập bản đồ của $Y$. Một hàm chỉnh hình trên $X$ là một ánh xạ chỉnh hình vào $\mathbb{C}$, và hợp thành của các ánh xạ chỉnh hình là chỉnh hình. Các bản đồ của $X$ là các ánh xạ song chỉnh hình lên các tập mở của $\mathbb{C}$. Ánh xạ thương $\pi \colon \mathbb{C} \to \mathbb{C}/\Lambda$ chỉnh hình, và ánh xạ $E$ của @ex:rsurf-cylinder cũng vậy, hơn nữa nó song chỉnh hình.
@@ -26,6 +29,9 @@ Mỗi điểm gần $F(p)$, khác $F(p)$, có đúng $k$ nghịch ảnh gần $p
 
 ::: proof
 Lấy các bản đồ $\varphi$ có tâm tại $p$ và $w$ có tâm tại $F(p)$, và đặt $g = w \circ F \circ \varphi^{-1}$ gần $0$. Khi đó $g(0) = 0$, và theo đoạn văn ở trên, $g$ không là hằng gần $0$. Vậy $g$ có một không điểm cấp $k \ge 1$ nào đó tại $0$. Theo @thm:argp-local-form, $g = h^k$ trên một đĩa quanh $0$, với $h(0) = 0$ và $h'(0) \ne 0$. Vậy $h$ đơn diệp trên một đĩa nhỏ hơn, có ánh xạ ngược chỉnh hình theo @thm:argp-inverse, và $z = h \circ \varphi$ là một bản đồ có tâm tại $p$. Nếu $u = \varphi(x)$ và $z = h(u)$ thì $w(F(x)) = g(u) = h(u)^k = z^k$, tức là @eq:rsurf-normal-form. Một điểm $w_0 \neq 0$ gần $0$ có đúng $k$ nghịch ảnh là các $z$ thỏa $z^k = w_0$, tất cả đều gần $0$. Số đếm này như nhau với mọi bản đồ, nên $k$ là duy nhất.
+:::
+
+::: lean thm:rsurf-local-normal-form
 :::
 
 @fig:rsurf-local-form vẽ trường hợp $k = 3$.
@@ -46,12 +52,18 @@ Một ánh xạ chỉnh hình khác hằng $F \colon X \to Y$ là ánh xạ mở
 Cho $W \subseteq X$ mở và $p \in W$. Trong các bản đồ của @thm:rsurf-local-normal-form, với đĩa $|z| < r$ nằm trong $W$, ảnh của đĩa này là đĩa $|w| < r^k$. Vậy $F(W)$ chứa một lân cận của $F(p)$.
 :::
 
+::: lean thm:rsurf-open-mapping
+:::
+
 ::: proposition prop:rsurf-onto (Ánh xạ từ một mặt compact)
 Cho $X$ compact, và cho $F \colon X \to Y$ chỉnh hình và khác hằng. Khi đó $F$ là toàn ánh, và $Y$ compact.
 :::
 
 ::: proof
 Ảnh $F(X)$ là tập mở theo @thm:rsurf-open-mapping. Nó compact, nên nó đóng trong không gian Hausdorff $Y$. Nó khác rỗng và $Y$ liên thông, nên $F(X) = Y$, và $Y$ compact vì là ảnh liên tục của $X$.
+:::
+
+::: lean prop:rsurf-onto
 :::
 
 Mệnh đề này cho lại @thm:rsurf-compact-constant, vì $\mathbb{C}$ không compact. Nó cũng cho thấy một ánh xạ chỉnh hình khác hằng từ $\mathbb{P}^1$ hay từ một hình xuyến chỉ có thể đi vào một mặt compact.

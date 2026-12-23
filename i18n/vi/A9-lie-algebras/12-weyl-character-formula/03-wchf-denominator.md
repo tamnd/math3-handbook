@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Weyl và mẫu thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/03-wchf-denominator.md
-source_hash: "b90ac226"
+source_hash: "ce57aec5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Với $\mathfrak{sl}_2$ mẫu thức là $x - x^{-1}$ với $x = e^{\alpha/2}$, 
 ::: definition def:wchf-weyl-vector (Vectơ Weyl)
 Theo định nghĩa, **vectơ Weyl** của $\Phi$ và $\Delta$ là một nửa tổng của các nghiệm dương:
 $$ \rho = \tfrac12\sum_{\alpha \in \Phi^+} \alpha . $$
+:::
+
+::: lean def:wchf-weyl-vector
 :::
 
 Ta đã gặp nó trong @eq:hwm-rho. Một nửa của một tổng các nghiệm không nhất thiết là một trọng, nên khẳng định tiếp theo không hiển nhiên.
@@ -60,6 +63,9 @@ Giả sử $(\nu, \alpha) = 0$ với một nghiệm $\alpha$ nào đó. Khi đó
 ::: definition def:wchf-denominator (Mẫu thức Weyl)
 Theo định nghĩa, **mẫu thức Weyl** của $\Phi$ và $\Delta$ là
 $$ D = e^\rho\prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) \in \mathbb{Z}[\Lambda] . $$ {#eq:wchf-denominator}
+:::
+
+::: lean def:wchf-denominator
 :::
 
 Ta có thể viết nó dưới một dạng đối xứng hơn. Các vectơ $\tfrac12\alpha$ không nhất thiết thuộc $\Lambda$: với $\mathfrak{sl}_3$, $\langle\tfrac12\alpha_1, \alpha_2\rangle = -\tfrac12$. Nhưng chúng thuộc dàn $\tfrac12\Lambda$. Vành $\mathbb{Z}[\tfrac12\Lambda]$, được định nghĩa theo cùng cách, chứa $\mathbb{Z}[\Lambda]$, và $W$ tác động lên nó. Trong đó

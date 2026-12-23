@@ -10,6 +10,9 @@ $$ \mathbf{P}(r, \theta) = (r \cos\theta, \ r \sin\theta) . $$
 The numbers $r$ and $\theta$ with $(x, y) = \mathbf{P}(r, \theta)$ are **polar coordinates** of the point $(x, y)$.
 :::
 
+::: lean def:polar-map
+:::
+
 Each point other than the origin has the polar coordinates $r = \sqrt{x^2 + y^2}$ and an angle $\theta$, unique up to a multiple of $2\pi$. On the strip $(0, \infty) \times (-\pi, \pi)$ the map $\mathbf{P}$ is a bijection onto the plane without the half line $\{(x, 0) : x \le 0\}$. Its Jacobian matrix and its determinant are
 $$ J_{\mathbf{P}}(r, \theta) = \begin{bmatrix} \cos\theta & -r \sin\theta \\ \sin\theta & r \cos\theta \end{bmatrix}, \qquad \det J_{\mathbf{P}}(r, \theta) = r \cos^2\theta + r \sin^2\theta = r . $$ {#eq:chain-polar-jacobian}
 The columns are the velocities of the coordinate curves: the first column, $(\cos\theta, \sin\theta)$, is the unit vector along the ray, and the second, $r(-\sin\theta, \cos\theta)$, is the velocity along the circle of radius $r$. The two columns are orthogonal, of lengths 1 and $r$. So $\mathbf{P}$ maps a small rectangle with sides $\Delta r$ and $\Delta\theta$ to a curved piece of a ring that is close to a rectangle with sides $\Delta r$ and $r \, \Delta\theta$. Its area is about $r \, \Delta r \, \Delta\theta$, as @fig:chain-polar-grid shows. Chapter 11 builds the change of variables in double integrals on this factor $r$.
@@ -44,6 +47,9 @@ A point of the Earth is given by its latitude and longitude. In mathematics we m
 The spherical map is $\mathbf{S} \colon (0, \infty) \times (0, \pi) \times \mathbb{R} \to \mathbb{R}^3$,
 $$ \mathbf{S}(\rho, \varphi, \theta) = (\rho \sin\varphi \cos\theta, \ \rho \sin\varphi \sin\theta, \ \rho \cos\varphi) . $$
 The numbers $(\rho, \varphi, \theta)$ are **spherical coordinates** of the point $\mathbf{S}(\rho, \varphi, \theta)$: $\rho$ is its distance from the origin and $\varphi$ is its angle from the positive $z$-axis. The angle $\theta$ is the polar angle of its shadow in the $(x, y)$ plane.
+:::
+
+::: lean def:spherical-map
 :::
 
 @fig:chain-spherical-coordinates shows the three coordinates. Physics books often swap the names $\varphi$ and $\theta$, so check the convention of each book. The Jacobian matrix of $\mathbf{S}$ is

@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân bố đều của Weyl"
 source: content/N8-fourier-analysis/04-series-at-work/04-fwrk-weyl.md
-source_hash: "bdb2468d"
+source_hash: "0b44c86a"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Mục này biến các phép đếm của Mục 4.1 thành một định lý. C�
 ::: definition def:fwrk-uniform-distribution (Phân bố đều modulo 1)
 Một dãy số thực $x_1, x_2, \dots$ được gọi là phân bố đều modulo $1$ nếu với mọi $0 \le a < b \le 1$,
 $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \rfloor \in [a, b) \} = b - a . $$
+:::
+
+::: lean def:fwrk-uniform-distribution
 :::
 
 Mỗi khoảng nhận được phần các số hạng mà độ dài của nó dự đoán.

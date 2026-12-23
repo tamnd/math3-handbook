@@ -10,6 +10,9 @@ The proof counts the points that the rotations fix on the unit sphere $S^2$.
 Let $G$ be a finite subgroup of $SO(3)$. A **pole** of $G$ is a unit vector $p$ with $gp = p$ for some $g \ne I$ in $G$.
 :::
 
+::: lean def:isp-pole
+:::
+
 By @thm:isp-euler, each $g \ne I$ in $G$ has exactly two poles, the two unit vectors on its axis. For a pole $p$, the stabilizer $G_p$ consists of the rotations in $G$ about the axis through $p$, with $I$. It acts faithfully on the plane $p^\perp$ by rotations, so it is cyclic by @thm:ipl-leonardo. Let $n_p = |G_p| \ge 2$. A rotation $g$ in $G$ maps poles to poles: if $hp = p$ then $(ghg^{-1})(gp) = gp$. So $G$ acts on the set of poles, and $n_p$ is the same for the poles in one orbit.
 
 ::: proposition prop:isp-pole-counting (The pole equation)

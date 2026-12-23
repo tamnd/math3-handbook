@@ -22,6 +22,9 @@ Take $z = 1$, and put $N = \ker(I - T)$.
 3. By the binomial formula, $(I - T)^k = I - T_k$ with $T_k = - \sum_{j=1}^{k} \binom{k}{j} (-T)^j$. Each power $T^j$ is compact by @prop:fred-ideal, and so is $T_k$.
 :::
 
+::: lean thm:fred-riesz
+:::
+
 The theorem fails for $z = 0$. The operator $T$ itself can have a range that is not closed. For example, the range of $D$ on $\ell^2$ contains each finite sequence, so it is dense. It does not contain $(1, \frac12, \frac13, \ldots)$, since the only sequence that $D$ maps to it is $(1, 1, 1, \ldots) \notin \ell^2$.
 
 ## The chains of kernels and ranges
@@ -50,6 +53,9 @@ $$ T x_k - T x_j = x_k - \big( (I - T) x_k + x_j - (I - T) x_j \big) . $$
 The vector in parentheses lies in $N_k$: $(I - T) x_k \in N_k$, $x_j \in N_{j+1} \subseteq N_k$ and $(I - T) x_j \in N_j \subseteq N_k$. So $\lVert T x_k - T x_j \rVert \ge \frac12$, and $(T x_k)$ has no convergent subsequence. This contradicts the compactness of $T$.
 
 For the ranges, $R_k = R_{k+1}$ gives $R_{k+1} = (I - T) R_k = (I - T) R_{k+1} = R_{k+2}$. Each $R_k$ is closed by @thm:fred-riesz. If $R_k \ne R_{k+1}$ for each $k$, take $x_k \in R_k$ with $\lVert x_k \rVert = 1$ and a distance at least $\frac12$ from $R_{k+1}$. For $j > k$ the same identity holds, and now the vector in parentheses lies in $R_{k+1}$. Again $\lVert T x_k - T x_j \rVert \ge \frac12$, a contradiction.
+:::
+
+::: lean prop:fred-chains
 :::
 
 The notes of N3 Chapter 7 announced the compact operators of Riesz. @thm:fred-riesz and @prop:fred-chains are the core of the **Riesz-Schauder theory**, and Section 9.5 adds Schauder's part, the adjoint. @exr:fred-riesz1918 shows that the two chains stop at the same index $p$, and that $X = N_p \oplus R_p$.

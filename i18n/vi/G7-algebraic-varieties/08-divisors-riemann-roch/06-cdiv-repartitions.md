@@ -1,7 +1,7 @@
 ---
 title: "Phân bố"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/06-cdiv-repartitions.md
-source_hash: "55c40026"
+source_hash: "73c322c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,12 +23,18 @@ Một **phân bố trên đường cong** $C$ là một họ $r = (r_p)_{p \in C
 $$ \mathcal{R}(D) = \{ r \in \mathcal{R} : \operatorname{ord}_p r_p \ge -n_p(D) \ \text{với mọi } p \in C \} . $$ {#eq:cdiv-repartition-space}
 :::
 
+::: lean def:cdiv-repartition
+:::
+
 Ta cộng và nhân các phân bố theo từng điểm. Một hàm $f \in k(C)$ chỉ có hữu hạn cực điểm, nên họ hằng $r_p = f$ là một phân bố. Theo cách này $k(C) \subseteq \mathcal{R}$, và $\mathcal{R}$ là một không gian vectơ trên $k(C)$. Ta có $\mathcal{R}(D) \cap k(C) = L(D)$.
 
 Lấy $D = 0$. Hai phân bố có cùng các phần chính nếu chúng sai khác một phần tử của $\mathcal{R}(0)$. Vậy các phần chính của $r$ là của một hàm khi và chỉ khi $r \in \mathcal{R}(0) + k(C)$. Không gian thương $\mathcal{R}/(\mathcal{R}(0) + k(C))$ đo xem câu trả lời cho câu hỏi của ta cách “có” bao xa.
 
 ::: definition def:cdiv-index (Chỉ số đặc biệt)
 Cho $C$ có giống $g$. **Chỉ số đặc biệt của ước** $D$ là $i(D) = l(D) - \deg D - 1 + g$.
+:::
+
+::: lean def:cdiv-index
 :::
 
 Theo định lý Riemann, $i(D) \ge 0$ với mọi $D$, và $i(D) = 0$ nếu $\deg D$ đủ lớn. Một ước với $i(D) > 0$ được gọi là *đặc biệt*.

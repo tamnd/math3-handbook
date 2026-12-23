@@ -1,7 +1,7 @@
 ---
 title: Hình học trung tính
 source: content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md
-source_hash: "64ac4591"
+source_hash: "0a00a5b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 
 ::: definition def:hax-archimedes (Tiên đề Archimedes)
 **Tiên đề Archimedes** phát biểu: với mỗi hai đoạn thẳng $AB$ và $CD$, có một số tự nhiên $n$ có tính chất sau. Đặt liên tiếp $n$ đoạn thẳng bằng $CD$ nối tiếp nhau trên tia từ $A$ qua $B$; khi đó đầu mút cuối cùng nằm xa hơn $B$.
+:::
+
+::: lean def:hax-archimedes
 :::
 
 Với các góc, ta cố định một số đo bằng độ. Một số đo độ trên một mặt phẳng Hilbert cho mỗi góc một số thực trong $(0, 180)$ sao cho:
@@ -51,6 +54,9 @@ Giả sử một tam giác có tổng các góc $180 + \varepsilon$ với $\vare
 
 ::: definition def:hax-saccheri (Tứ giác Saccheri)
 Một **tứ giác Saccheri** $ABCD$ được tạo bởi bốn điểm sao cho $\angle DAB$ và $\angle ABC$ là các góc vuông, $AD \cong BC$, và $C$ và $D$ ở cùng phía đối với đường thẳng $AB$. Đoạn thẳng $AB$ là đáy của nó, $CD$ là cạnh trên của nó, và các góc tại $C$ và $D$ là các góc trên của nó.
+:::
+
+::: lean def:hax-saccheri
 :::
 
 Girolamo Saccheri nghiên cứu các hình này năm 1733 [@saccheri1733]. Các góc trên bằng nhau (@exr:hax-summit-angles). Saccheri đặt tên cho ba giả thuyết: các góc trên là vuông, tù hoặc nhọn. @fig:hax-saccheri cho thấy ba trường hợp. Trong hình học trung tính, trường hợp tù không thể xảy ra (@exr:hax-summit-obtuse), và hai trường hợp còn lại dẫn đến mặt phẳng của Euclid và mặt phẳng hyperbolic.

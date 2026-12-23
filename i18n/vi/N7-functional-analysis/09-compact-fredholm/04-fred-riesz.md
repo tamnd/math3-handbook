@@ -1,7 +1,7 @@
 ---
 title: Lý thuyết Riesz
 source: content/N7-functional-analysis/09-compact-fredholm/04-fred-riesz.md
-source_hash: "910ffdf1"
+source_hash: "7585ad1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Lấy $z = 1$, và đặt $N = \ker(I - T)$.
 1. Trên $N$ ta có $T x = x$. Vậy hình cầu đơn vị đóng của $N$ bằng ảnh của nó qua $T$, và nó compact. Theo @cor:nsp-compact-ball, $N$ hữu hạn chiều.
 2. Theo @prop:hahn-finite-complemented, $X = N \oplus W$ với một không gian con đóng $W$. Ta khẳng định rằng có một $c > 0$ với $\lVert (I - T) w \rVert \ge c \lVert w \rVert$ với $w \in W$. Nếu không, có các $w_n \in W$ với $\lVert w_n \rVert = 1$ và $(I - T) w_n \to 0$. Một dãy con có $T w_{n_k} \to y$. Khi đó $w_{n_k} = (I - T) w_{n_k} + T w_{n_k} \to y$. Vậy $y \in W$, vì $W$ đóng, và $\lVert y \rVert = 1$. Ngoài ra $(I - T) y = \lim (I - T) w_{n_k} = 0$, nên $y \in N \cap W = \{ 0 \}$, mâu thuẫn. Ảnh của $I - T$ là $(I - T)(W)$, vì $I - T$ bằng $0$ trên $N$. Ảnh này đóng theo @thm:bop-closed-range, áp dụng cho $I - T$ trên không gian Banach $W$.
 3. Theo công thức nhị thức, $(I - T)^k = I - T_k$ với $T_k = - \sum_{j=1}^{k} \binom{k}{j} (-T)^j$. Mỗi lũy thừa $T^j$ compact theo @prop:fred-ideal, và $T_k$ cũng vậy.
+:::
+
+::: lean thm:fred-riesz
 :::
 
 Định lý sai với $z = 0$. Chính toán tử $T$ có thể có ảnh không đóng. Chẳng hạn, ảnh của $D$ trên $\ell^2$ chứa mọi dãy hữu hạn, nên nó trù mật. Nó không chứa $(1, \frac12, \frac13, \ldots)$, vì dãy duy nhất được $D$ biến thành dãy này là $(1, 1, 1, \ldots) \notin \ell^2$.
@@ -54,6 +57,9 @@ $$ T x_k - T x_j = x_k - \big( (I - T) x_k + x_j - (I - T) x_j \big) . $$
 Vectơ trong ngoặc nằm trong $N_k$: $(I - T) x_k \in N_k$, $x_j \in N_{j+1} \subseteq N_k$ và $(I - T) x_j \in N_j \subseteq N_k$. Vậy $\lVert T x_k - T x_j \rVert \ge \frac12$, và $(T x_k)$ không có dãy con hội tụ nào. Điều này mâu thuẫn với tính compact của $T$.
 
 Với các ảnh, $R_k = R_{k+1}$ cho $R_{k+1} = (I - T) R_k = (I - T) R_{k+1} = R_{k+2}$. Mỗi $R_k$ đóng theo @thm:fred-riesz. Nếu $R_k \ne R_{k+1}$ với mọi $k$, lấy $x_k \in R_k$ với $\lVert x_k \rVert = 1$ và khoảng cách tới $R_{k+1}$ ít nhất là $\frac12$. Với $j > k$, cùng đẳng thức đó vẫn đúng, và giờ vectơ trong ngoặc nằm trong $R_{k+1}$. Một lần nữa $\lVert T x_k - T x_j \rVert \ge \frac12$, mâu thuẫn.
+:::
+
+::: lean prop:fred-chains
 :::
 
 Phần ghi chú của Chương 7 trong N3 đã báo trước các toán tử compact của Riesz. @thm:fred-riesz và @prop:fred-chains là cốt lõi của **lý thuyết Riesz-Schauder**, và Mục 9.5 bổ sung phần của Schauder, tức toán tử liên hợp. @exr:fred-riesz1918 chỉ ra rằng hai xích dừng tại cùng một chỉ số $p$, và $X = N_p \oplus R_p$.

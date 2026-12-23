@@ -71,6 +71,9 @@ $$ D(fg)(\mathbf{a})\mathbf{h} = f(\mathbf{a}) \, Dg(\mathbf{a})\mathbf{h} + g(\
 In Mathlib, `HasFDerivAt f f' p` says that `f` has the total derivative `f'` at `p`, where `f'` is a continuous linear map. Take the plane as the product type `ℝ × ℝ`, with the projections `ContinuousLinearMap.fst ℝ ℝ ℝ` and `ContinuousLinearMap.snd ℝ ℝ ℝ`. Prove in Lean that $f(x, y) = xy$ has at $\mathbf{p} = (p_1, p_2)$ the derivative $p_1 \, \mathrm{snd} + p_2 \, \mathrm{fst}$. Then prove that this map sends $(h, k)$ to $p_1 k + p_2 h$, as in @ex:tot-derivative-examples.
 :::
 
+::: lean exr:tot-product-lean
+:::
+
 ::: exercise exr:tot-weaker-c1 {level=3}
 Let $f \colon U \to \mathbb{R}$ with $U \subseteq \mathbb{R}^2$ open, and let $\mathbf{a} \in U$. Suppose that $f_x$ exists at $\mathbf{a}$, and that $f_y$ exists in a ball around $\mathbf{a}$ and is continuous at $\mathbf{a}$. Show that $f$ is differentiable at $\mathbf{a}$. So one partial derivative needs no continuity at all.
 :::
