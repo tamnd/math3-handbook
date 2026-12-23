@@ -26,7 +26,7 @@ def seal(c):
     c.polygon([(4.2, -0.15), (4.8, -0.15), (8.7, TOP), (0.4, TOP)], fill=tint("accent", 0.9), color=None, width=0)
     c.segment((0.2, TOP), (8.9, TOP), color="muted", width=0.7)
     c.label((8.9, TOP), r"T_\alpha", pos="right", size="footnotesize", gap=4)
-    c.label((8.35, 1.6), r"T \restriction \alpha", pos="right", size="footnotesize", gap=4)
+    c.text((9.05, 1.6), "the tree so far", pos="center", size="footnotesize")
     for p, q in (((2.9, 0.6), (3.2, 1.2)), ((2.1, 1.2), (2.7, 1.8)), ((4.7, 1.1), (5.4, 1.6)), ((4.4, 0.6), (3.8, 1.2)),
                  ((7.0, 1.2), (6.4, 1.75)), ((6.2, 0.6), (5.9, 1.2))):
         c.segment(p, q, color="muted", width=0.6)
