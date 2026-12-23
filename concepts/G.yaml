@@ -11485,6 +11485,106 @@
   home: G17/02-quasi-isometries/07-qiso-cones
   prerequisites: [set-ultrafilter, quasi-isometry]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 3: Growth and Gromov's polynomial growth theorem.
+- id: growth-function-group
+  term:
+    en: growth function of a group
+    vi: hàm tăng trưởng của một nhóm
+  forms:
+    en: [growth functions of groups, growth function]
+    vi: [các hàm tăng trưởng của các nhóm, hàm tăng trưởng]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [word-metric]
+  mathlib: none
+- id: polynomial-growth-group
+  term:
+    en: group of polynomial growth
+    vi: nhóm có tăng trưởng đa thức
+  forms:
+    en: [groups of polynomial growth, polynomial growth]
+    vi: [các nhóm có tăng trưởng đa thức, tăng trưởng đa thức]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: exponential-growth-group
+  term:
+    en: group of exponential growth
+    vi: nhóm có tăng trưởng theo hàm mũ
+  forms:
+    en: [groups of exponential growth]
+    vi: [các nhóm có tăng trưởng theo hàm mũ]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: virtually-nilpotent-group
+  term:
+    en: virtually nilpotent group
+    vi: nhóm lũy linh ảo
+  forms:
+    en: [virtually nilpotent groups, virtually nilpotent]
+    vi: [các nhóm lũy linh ảo, lũy linh ảo]
+  home: G17/03-growth/03-grow-nilpotent
+  prerequisites: [nilpotent-group, group-index]
+  mathlib: Group.IsVirtuallyNilpotent
+- id: polycyclic-group
+  term:
+    en: polycyclic group
+    vi: nhóm đa cyclic
+  forms:
+    en: [polycyclic groups, polycyclic]
+    vi: [các nhóm đa cyclic, đa cyclic]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [solvable-group]
+  mathlib: none
+- id: milnor-wolf-theorem
+  term:
+    en: Milnor-Wolf theorem
+    vi: định lý Milnor-Wolf
+  forms:
+    en: [theorem of Milnor and Wolf]
+    vi: [định lý của Milnor và Wolf]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [polycyclic-group, virtually-nilpotent-group, exponential-growth-group]
+  mathlib: none
+- id: harmonic-function-group
+  term:
+    en: harmonic function on a group
+    vi: hàm điều hòa trên một nhóm
+  forms:
+    en: [harmonic functions on a group, harmonic functions on groups]
+    vi: [các hàm điều hòa trên một nhóm, các hàm điều hòa trên các nhóm]
+  home: G17/03-growth/05-grow-harmonic
+  prerequisites: [cayley-graph]
+  mathlib: none
+- id: gromov-polynomial-growth-theorem
+  term:
+    en: "Gromov's polynomial growth theorem"
+    vi: định lý Gromov về tăng trưởng đa thức
+  forms:
+    en: ["Gromov's theorem on polynomial growth"]
+    vi: [định lý Gromov về các nhóm có tăng trưởng đa thức]
+  home: G17/03-growth/08-grow-gromov
+  prerequisites: [polynomial-growth-group, virtually-nilpotent-group]
+  mathlib: none
+- id: intermediate-growth
+  term:
+    en: intermediate growth
+    vi: tăng trưởng trung gian
+  forms:
+    en: [group of intermediate growth, groups of intermediate growth]
+    vi: [nhóm có tăng trưởng trung gian, các nhóm có tăng trưởng trung gian]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [polynomial-growth-group, exponential-growth-group]
+  mathlib: none
+- id: grigorchuk-group
+  term:
+    en: "Grigorchuk's group"
+    vi: nhóm Grigorchuk
+  forms:
+    en: [Grigorchuk group]
+    vi: [nhóm của Grigorchuk]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [finitely-generated-group]
 - id: isotopy-of-embeddings
   term:
     en: isotopy of embeddings
