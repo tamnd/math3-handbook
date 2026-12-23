@@ -73,7 +73,6 @@ Draw an equilateral triangle with side $1$, and around each corner the disc with
 Six sets of diameter $1$ with their areas. The triangle of Reuleaux has the width $1$ in every direction, but only $90$ percent of the area of the disc.
 :::
 
-
 ::: check chk:hcov-isodiametric
 1. Symmetrize the segment from $(0, 0)$ to $(1, 1)$ in the direction $(0, 1)$. What are the length and the diameter before and after?
 2. Why does the proof of @thm:hcov-isodiametric pass to the closure first?
