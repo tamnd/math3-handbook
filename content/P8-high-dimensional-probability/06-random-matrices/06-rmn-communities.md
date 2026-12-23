@@ -34,7 +34,7 @@ The gap is necessary. For $\gamma = 0$ the eigenvector $x$ itself is not determi
 :::
 
 ::: theorem thm:rmn-communities (Finding two groups) {lean="none: rests on thm:rmn-upper"}
-Let $A$ be the table of @def:rmn-block-model, and let $\mu = \min(q, p - q)$. Let $w$ be a unit eigenvector of $A$ for the second largest eigenvalue. With a probability of at least $1 - 2e^{-n}$ the following holds for one of the two signs $s$: the number of people $i$ for which $s w_i$ does not have the sign of $v_i$ is at most $C / \mu^2$. The constant $C = 1{,}152$ is enough.
+Let $A$ be the table of @def:rmn-block-model, and let $\mu = \min(q, p - q)$. Let $w$ be a unit eigenvector of $A$ for the second largest eigenvalue. For a sign $s \in \{-1, 1\}$ count the people $i$ for which $s w_i$ does not have the sign of $v_i$. With a probability of at least $1 - 2e^{-n}$ this number is at most $C / \mu^2$ for one of the two signs. The constant $C = 1{,}152$ is enough.
 :::
 
 ::: proof
