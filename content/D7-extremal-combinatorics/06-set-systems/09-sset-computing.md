@@ -73,7 +73,7 @@ The induction of @thm:sset-symmetric-chains is a loop over the elements. For $n 
 
 ## All intersecting families
 
-For small $n$ a computer can find every maximal intersecting family of $k$-sets. Here *maximal* means that no other $k$-set can be added. Join two $k$-sets if they meet. Then we need all maximal complete subgraphs of this graph. The function `MaximalIntersecting` uses the algorithm of Bron and Kerbosch for this task: it extends a list of chosen sets, and it keeps the sets that can still be added and the sets that were already tried. The next table shows, for each $n$ and $k$, the largest size of an intersecting family of $k$-sets in $[n]$.
+For small $n$ a computer can find every maximal intersecting family of $k$-sets. Here *maximal* means that no other $k$-set can be added. Join two $k$-sets if they meet. Then we need all maximal complete subgraphs of this graph. The function `MaximalIntersecting` uses the algorithm of Bron and Kerbosch for this task. It extends a list of chosen sets. It keeps the sets that can still be added and the sets that were already tried. The next table shows, for each $n$ and $k$, the largest size of an intersecting family of $k$-sets in $[n]$.
 
 | $n$ | $k$ | largest size | number of families of this size | stars among them |
 |---|---|---|---|---|

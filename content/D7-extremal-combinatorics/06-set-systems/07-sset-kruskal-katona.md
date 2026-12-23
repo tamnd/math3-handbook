@@ -86,11 +86,11 @@ We use the same induction, on $k$ and then on $m = \binom{x}{k}$. For $k = 1$ th
 Let $k = 3$ and $m = 7$. The cascade is $7 = \binom{4}{3} + \binom{3}{2}$, so the shadow has at least $\binom{4}{2} + \binom{3}{1} = 9$ pairs. In the form of Lovász we solve $\binom{x}{3} = 7$ and get $x \approx 4.572$. Then $\binom{x}{2} \approx 8.17$, and since the shadow has an integer number of pairs, the bound is again 9. For $m = 5$ the exact bound is 8. Here $x \approx 4.214$ and $\binom{x}{2} \approx 6.77$, so the form of Lovász gives only 7.
 :::
 
+@fig:sset-kruskal-katona compares the two bounds for all $m \le 35$.
+
 ::: figure fig:sset-kruskal-katona {fig=d7-sset-kruskal-katona width=1}
 The smallest shadow of $m$ triples, for $0 \le m \le 35$. The points are the exact values $\partial_3(m)$. The curve is the bound of Lovász, $\binom{x}{2}$ with $m = \binom{x}{3}$. It meets the points at $m = 1, 4, 10, 20, 35$, where $x$ is an integer. At $m = 4, 10, 20, 35$ a flat step ends, and the next triple needs a new element.
 :::
-
-@fig:sset-kruskal-katona compares the two bounds.
 
 ## A second proof for intersecting families
 

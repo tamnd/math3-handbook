@@ -28,11 +28,13 @@ Let $A \in \mathcal{G}$. We number the places such that $A$ has the places $1, \
 Now let $n > 2k$ and $\lvert \mathcal{G} \rvert = k$. Then exactly one of $L_i$ and $R_i$ is in $\mathcal{G}$, for each $i$. The arcs $L_i$ and $R_{i+1}$ lie in the $2k + 1 \le n$ places from $i - k + 1$ to $i + k + 1$ and are disjoint. So $L_i \in \mathcal{G}$ gives $R_{i+1} \notin \mathcal{G}$, and then $L_{i+1} \in \mathcal{G}$. So there is a number $p$ with $1 \le p \le k$ such that $R_i \in \mathcal{G}$ for $i < p$ and $L_i \in \mathcal{G}$ for $i \ge p$. The first places of these arcs are $2, \dots, p$ and $p - k + 1, \dots, 0$. Together with $A$ we get all arcs whose first place is between $p - k + 1$ and $p$. These are the arcs that contain $p$.
 :::
 
+@fig:sset-circle shows the pairs of the proof for $n = 8$ and $k = 3$.
+
 ::: figure fig:sset-circle {fig=d7-sset-circle width=1}
 The circle with $n = 8$ places and arcs with $k = 3$ places, drawn as thick lines outside the circle. (a) The arc $A$ with the places 1, 2, 3 and the four arcs that meet it. They form the pairs $L_1, R_1$ and $L_2, R_2$ of disjoint arcs, so at most $1 + 2 = 3$ arcs meet each other. (b) Three arcs that reach the bound. They are all the arcs that contain the place 3.
 :::
 
-@fig:sset-circle shows the pairs of the proof. For $n = 2k$ the second statement is false: the arcs $L_i$ and $R_i$ are complements, and any choice of one arc from each pair of complements works.
+For $n = 2k$ the second statement is false: the arcs $L_i$ and $R_i$ are complements, and any choice of one arc from each pair of complements works.
 
 ## The proof of the theorem
 

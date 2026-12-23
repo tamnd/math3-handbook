@@ -218,5 +218,6 @@ with the sum 1024. The two types with 6 families are the stars and the families 
 In Mathlib the theorem says that the size is at most $\binom{c}{\lfloor c/2 \rfloor}$, where $c$ is the size of the type. For the type `Fin 4` this is $\binom{4}{2} = 6$. For Part 2 we take all sets with two elements. If $A \subseteq B$ and both have two elements, then $A = B$.
 
 LEANCODE
+
 The code was checked with Lean 4.36.0 and Mathlib.
 :::

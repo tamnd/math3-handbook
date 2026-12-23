@@ -65,7 +65,7 @@ The plan: we split $\mathcal{P}([n])$ into $\binom{n}{\lfloor n/2 \rfloor}$ clas
 ::: proof
 Call a class $\{S_1, \dots, S_s\}$ of different subsets of $[n]$ *spread* if $\lvert v_{S_i} - v_{S_j} \rvert \ge 1$ for all $i \ne j$. A class with one set is spread.
 
-*The induction.* We claim that for each $n \ge 0$ the family $\mathcal{P}([n])$ has a partition into spread classes, and that the list of the sizes of these classes is the same as the list of the lengths of the chains in @thm:sset-symmetric-chains. For $n = 0$ there is one class with one set. Assume that the claim holds for $n$, let $x = n + 1$, and let $w = v_{n+1}$. Take a class with $s$ sets. Number its sets such that $S_s$ has the largest scalar product $\langle v_{S_i}, w \rangle$ among $i = 1, \dots, s$. We make the two classes
+*The induction.* We claim that for each $n \ge 0$ the family $\mathcal{P}([n])$ has a partition into spread classes. We also claim that the list of the sizes of these classes is the list of the lengths of the chains in @thm:sset-symmetric-chains. For $n = 0$ there is one class with one set. Assume that the claim holds for $n$, let $x = n + 1$, and let $w = v_{n+1}$. Take a class with $s$ sets. Number its sets such that $S_s$ has the largest scalar product $\langle v_{S_i}, w \rangle$ among $i = 1, \dots, s$. We make the two classes
 $$ \{ S_1, \dots, S_s, \; S_s \cup \{x\} \} \quad \text{and} \quad \{ S_1 \cup \{x\}, \dots, S_{s-1} \cup \{x\} \} . $$
 For $s = 1$ the second class is empty, and we leave it out. As in the proof for chains, each subset of $[n+1]$ is in exactly one new class. A class of size $s$ gives classes of the sizes $s + 1$ and $s - 1$, exactly as a chain of length $s$ does. So the lists of sizes stay equal.
 
