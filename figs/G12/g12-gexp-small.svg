@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.14pt" height="194.14pt" viewBox="0 0 194.14 194.14">
 <!-- figure g12-gexp-small from figs/G12/g12-gexp-small.py, function picture; fig:gexp-small -->
-<metadata id="m3-figure">{"name": "g12-gexp-small", "source": "figs/G12/g12-gexp-small.py", "function": "picture", "labels": ["fig:gexp-small"], "sha256": "70bc876a031f6f01c9ff49624c0f1227f327ca67289325ce0e5c2cf183336eb0", "alt": "Two circles around the point 0, the inner disc shaded. Along three rays points lie at distances that double each time, and the last point of each ray is in the ring between the circles."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gexp-small", "source": "figs/G12/g12-gexp-small.py", "function": "picture", "labels": ["fig:gexp-small"], "sha256": "5d7122a6c11dc226f040257a63b0ced50d4b44a46d6e60ac076b8c8414777e6e", "alt": "Two circles around the point 0, the inner disc shaded. Along three rays points lie at distances that double each time, and the last point of each ray is in the ring between the circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,13 +33,13 @@
 <path clip-rule="nonzero" d="M 0 0 L 193.29 0 L 193.29 193.29 L 0 193.29 Z M 0 0 "/>
 </clipPath>
 </defs>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 204.49 -72.65 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 91.79 -50.86 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 116.79 -169.4 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 238.68 -94.68 C 238.68 -42.39 196.29 0 144 0 C 91.71 0 49.33 -42.39 49.33 -94.68 C 49.33 -146.97 91.71 -189.36 144 -189.36 C 196.29 -189.36 238.68 -146.97 238.68 -94.68 Z M 238.68 -94.68 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
 </g>
 <path fill="#eef2e6" stroke-width="1.196" stroke="#6e962c" stroke-miterlimit="10" d="M 191.34 -94.68 C 191.34 -68.54 170.15 -47.34 144 -47.34 C 117.86 -47.34 96.66 -68.54 96.66 -94.68 C 96.66 -120.82 117.86 -142.02 144 -142.02 C 170.15 -142.02 191.34 -120.82 191.34 -94.68 Z M 191.34 -94.68 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 204.49 -72.65 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 91.79 -50.86 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 144 -94.68 L 116.79 -169.4 " transform="matrix(0.996, 0, 0, -0.996, -46.725, 2.384)"/>
 <path fill="#1f2328" d="M 98.33 96.64 C 98.33 95.71 97.57 94.96 96.64 94.96 C 95.71 94.96 94.96 95.71 94.96 96.64 C 94.96 97.58 95.71 98.33 96.64 98.33 C 97.57 98.33 98.33 97.58 98.33 96.64 Z M 98.33 96.64 "/>
 <path fill="#1f2328" d="M 106.06 93.91 C 106.06 92.87 105.22 92.02 104.18 92.02 C 103.14 92.02 102.29 92.87 102.29 93.91 C 102.29 94.95 103.14 95.79 104.18 95.79 C 105.22 95.79 106.06 94.95 106.06 93.91 Z M 106.06 93.91 "/>
 <path fill="#1f2328" d="M 113.6 91.17 C 113.6 90.13 112.75 89.29 111.71 89.29 C 110.67 89.29 109.83 90.13 109.83 91.17 C 109.83 92.21 110.67 93.05 111.71 93.05 C 112.75 93.05 113.6 92.21 113.6 91.17 Z M 113.6 91.17 "/>
@@ -53,7 +53,7 @@
 <path fill="#6b7280" d="M 84.98 133.84 C 84.98 132.8 84.14 131.96 83.09 131.96 C 82.05 131.96 81.21 132.8 81.21 133.84 C 81.21 134.88 82.05 135.73 83.09 135.73 C 84.14 135.73 84.98 134.88 84.98 133.84 Z M 84.98 133.84 "/>
 <path fill="#6b7280" d="M 71.43 171.04 C 71.43 170 70.59 169.15 69.55 169.15 C 68.51 169.15 67.66 170 67.66 171.04 C 67.66 172.08 68.51 172.92 69.55 172.92 C 70.59 172.92 71.43 172.08 71.43 171.04 Z M 71.43 171.04 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="94.566" y="107.05"/>
+<use xlink:href="#glyph-0-0" x="100.642" y="106.091"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="115.487" y="100.078"/>

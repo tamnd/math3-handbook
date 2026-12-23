@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.73pt" height="175.07pt" viewBox="0 0 293.73 175.07">
 <!-- figure g12-gexp-discrete from figs/G12/g12-gexp-discrete.py, function picture; fig:gexp-discrete -->
-<metadata id="m3-figure">{"name": "g12-gexp-discrete", "source": "figs/G12/g12-gexp-discrete.py", "function": "picture", "labels": ["fig:gexp-discrete"], "sha256": "bc94471927050ae03e8c56a98e9ea424d8a7a62a8c21b8f627b892fff435a0d6", "alt": "Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow v1, and no point is inside it. A second arrow v2 leads from 0 to a point of the next line."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gexp-discrete", "source": "figs/G12/g12-gexp-discrete.py", "function": "picture", "labels": ["fig:gexp-discrete"], "sha256": "4cc0b9a18b76eac9512ba1f5c564f9ef370eabaec52491667d473fa57ece7e2e", "alt": "Points of a lattice on four parallel lines. A circle around the point 0 passes through the end of the arrow v1, and no point is inside it. A second arrow v2 leads from 0 to a point of the next line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,7 +33,7 @@
 </g>
 </g>
 </defs>
-<path fill="#f5f5f5" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 174.56 -111.8 C 174.56 -83.73 151.8 -60.98 123.73 -60.98 C 95.66 -60.98 72.91 -83.73 72.91 -111.8 C 72.91 -139.87 95.66 -162.63 123.73 -162.63 C 151.8 -162.63 174.56 -139.87 174.56 -111.8 Z M 174.56 -111.8 " transform="matrix(0.995, 0, 0, -0.995, -1.315, 3.667)"/>
+<path fill="#f6f6f6" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 174.56 -111.8 C 174.56 -83.73 151.8 -60.98 123.73 -60.98 C 95.66 -60.98 72.91 -83.73 72.91 -111.8 C 72.91 -139.87 95.66 -162.63 123.73 -162.63 C 151.8 -162.63 174.56 -139.87 174.56 -111.8 Z M 174.56 -111.8 " transform="matrix(0.995, 0, 0, -0.995, -1.315, 3.667)"/>
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -167.7 L 253.33 -167.7 " transform="matrix(0.995, 0, 0, -0.995, -1.315, 3.667)"/>
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -111.8 L 253.33 -111.8 " transform="matrix(0.995, 0, 0, -0.995, -1.315, 3.667)"/>
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 4.31 -55.9 L 253.33 -55.9 " transform="matrix(0.995, 0, 0, -0.995, -1.315, 3.667)"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.89pt" height="118.93pt" viewBox="0 0 377.89 118.93">
 <!-- figure g12-gexp-abelian from figs/G12/g12-gexp-abelian.py, function picture; fig:gexp-abelian -->
-<metadata id="m3-figure">{"name": "g12-gexp-abelian", "source": "figs/G12/g12-gexp-abelian.py", "function": "picture", "labels": ["fig:gexp-abelian"], "sha256": "33ab409617fae26fbc410b8309f2889ea0996f6beeaf6ed21a21cf5c86880803", "alt": "Four pictures in a row: a circle, a square piece of a plane with a grid, a cylinder with circles and vertical lines, and a torus with two families of circles."}</metadata>
+<metadata id="m3-figure">{"name": "g12-gexp-abelian", "source": "figs/G12/g12-gexp-abelian.py", "function": "picture", "labels": ["fig:gexp-abelian"], "sha256": "7d05e2ae086847ad1f81b82c92c0c1ad7fea2141b483eaddcf74693c4076096f", "alt": "Four pictures in a row: a circle, a square piece of a plane with a grid, a cylinder with circles and vertical lines, and a torus with two families of circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -194,7 +194,7 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="39.392" y="108.363"/>
 </g>
-<path fill="#f5f5f5" d="M 89.66 82.12 L 152.75 82.12 L 152.75 19.03 L 89.66 19.03 Z"/>
+<path fill="#f6f6f6" d="M 89.66 82.12 L 152.75 82.12 L 152.75 19.03 L 89.66 19.03 Z"/>
 <g fill="none" stroke-miterlimit="10" transform="matrix(0.999, 0, 0, -0.999, -1.59, 2.341)">
 <path stroke-width="0.697" stroke="#6e962c" d="M 91.3 -82.97 L 91.3 -13.52 "/>
 <path stroke-width="0.498" stroke="#1f2328" d="M 88.13 -79.82 L 157.61 -79.82 "/>
