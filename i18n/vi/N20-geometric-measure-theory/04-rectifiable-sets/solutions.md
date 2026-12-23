@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:rcfb-continua
 1. Một ví dụ là bao đóng $E$ của đồ thị hàm $\sin \frac1x$ trên $(0, 1]$. Nó compact và liên thông. Trong ảnh của $[0, 1]$ dưới một ánh xạ liên tục, hai điểm bất kỳ được nối bằng một đường nằm trong ảnh. Nhưng không đường nào trong $E$ nối hai điểm $(0, 0)$ và $(1, \sin 1)$. Tập này có độ dài vô hạn theo @thm:rcfb-continua.
-2. Trong @lem:rcfb-growth, để có cận dưới của độ dài trong các hình cầu nhỏ. Rồi trong Bước 3, ở đó một phần nằm giữa hai điểm còn thiếu sẽ tách $E_j$. Và @lem:rcfb-blaschke cần điều này để chứng tỏ rằng $E$ liên thông.
+2. Trong @lem:rcfb-growth, để có cận dưới của độ dài trong các hình cầu nhỏ. Rồi trong bước 3, ở đó phần của $E_j$ nằm giữa hai điểm còn thiếu sẽ tách khỏi phần còn lại. Và @lem:rcfb-blaschke cần điều này để chứng tỏ rằng $E$ liên thông.
 3. Có. Giả sử với mọi $j$ lớn, các phần là $A_j$ và $B_j$. Xét một dãy con mà dọc theo nó $\mathcal{H}^1(E_j)$ tiến tới giới hạn dưới của nó. Theo @lem:rcfb-blaschke, với một dãy con nữa ta có $A_j \to A$ và $B_j \to B$, với $E = A \cup B$. Khi đó $\mathcal{H}^1(E) \le \mathcal{H}^1(A) + \mathcal{H}^1(B) \le \liminf_j (\mathcal{H}^1(A_j) + \mathcal{H}^1(B_j))$. Nếu $E_j$ liên thông với vô số $j$ của dãy con, hãy dùng định lý cho các $j$ này.
 :::
 
@@ -73,7 +73,7 @@ Cho $E = \bigcup_j E_j$, và cho các ánh xạ $f_{j,i}$ phủ $E_j$, sai khác
 :::
 
 ::: solution exr:rcfb-circle-tangent
-Cho $x = (\cos \alpha, \sin \alpha)$. Ở gần $x$, đường tròn là đồ thị của một hàm lớp $C^1$ trên đường thẳng $T = \{ v : v \cdot x = 0 \}$, và đạo hàm tại điểm nằm dưới $x$ bằng $0$. Nửa còn lại của đường tròn cách $x$ một khoảng dương, nên nó không ảnh hưởng đến giới hạn. Theo Bước 1 trong chứng minh của @thm:rcfb-tangent, đường thẳng tiếp xúc xấp xỉ tồn tại tại mọi $x \in E$. Nó là $T_xE = T$, tập các vectơ trực giao với $x$.
+Cho $x = (\cos \alpha, \sin \alpha)$. Ở gần $x$, đường tròn là đồ thị của một hàm lớp $C^1$ trên đường thẳng $T = \{ v : v \cdot x = 0 \}$, và đạo hàm tại điểm nằm dưới $x$ bằng $0$. Nửa còn lại của đường tròn cách $x$ một khoảng dương, nên nó không ảnh hưởng đến giới hạn. Theo bước 1 trong chứng minh của @thm:rcfb-tangent, đường thẳng tiếp xúc xấp xỉ tồn tại tại mọi $x \in E$. Nó là $T_xE = T$, tập các vectơ trực giao với $x$.
 
 Nếu $x \notin E$ thì có một hình cầu $B(x, \delta)$ không gặp $E$. Nếu $\varphi = 0$ ở ngoài $B(0, R)$ thì tích phân trong @eq:rcfb-tangent bằng $0$ với $Rr < \delta$. Giới hạn là $0$, và không có đường thẳng nào mà tích phân trên nó bằng giới hạn này với mỗi $\varphi$. Vậy không có đường thẳng tiếp xúc xấp xỉ nào.
 :::
@@ -202,7 +202,7 @@ theorem dim_image_le {K : ℝ≥0} {f : X → Y} (hf : LipschitzWith K f) (s : S
   exact ENNReal.zero_ne_top h3
 ```
 
-Trong định lý thứ nhất, `h0` nói rằng `s` có độ đo `0` trong số chiều `d`. Định lý `hausdorffMeasure_image_le` của thư viện là @prop:haus-lipschitz: độ đo của ảnh không quá `K ^ d` lần độ đo của `s`. Trong định lý thứ hai, ta giả sử số chiều của ảnh lớn hơn. Khi đó có một số `d` nằm hẳn giữa hai số chiều. Ảnh có độ đo vô hạn trong số chiều `d`, vì `d` nhỏ hơn số chiều của nó, và có độ đo `0` theo định lý thứ nhất.
+Trong định lý thứ nhất, `h0` nói rằng `s` có độ đo `0` theo số chiều `d`. Định lý `hausdorffMeasure_image_le` của thư viện là @prop:haus-lipschitz: độ đo của ảnh không quá `K ^ d` lần độ đo của `s`. Trong định lý thứ hai, ta giả sử số chiều của ảnh lớn hơn. Khi đó có một số `d` nằm hẳn giữa hai số chiều. Ảnh có độ đo vô hạn theo số chiều `d`, vì `d` nhỏ hơn số chiều của nó, và có độ đo `0` theo định lý thứ nhất.
 
 Độ đo của thư viện là độ đo của N6, không có nhân tử $\omega_s 2^{-s}$. Nhân tử này không ảnh hưởng đến việc một độ đo bằng $0$ hay vô hạn.
 :::

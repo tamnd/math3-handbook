@@ -31,7 +31,7 @@ Các chuẩn của $v$ và $w$ so sánh được với nhau. Vậy $f$ khả vi 
 ::: theorem thm:rcfb-area (Công thức diện tích trên các tập khả trường)
 Cho $E \subset \mathbb{R}^n$ là $m$-khả trường có độ đo hữu hạn trên các tập compact, cho $f \colon \mathbb{R}^n \to \mathbb{R}^N$ là Lipschitz với $N \ge m$, và cho $h \ge 0$ là một hàm đo được trên $E$. Khi đó
 $$ \int_E h \, J^E f \, d\mathcal{H}^m = \int_{\mathbb{R}^N} \sum_{x \in E, \, f(x) = y} h(x) \, d\mathcal{H}^m(y) . $$ {#eq:rcfb-area}
-Với $h = 1$, hàm dưới dấu tích phân ở vế phải là số điểm của $E$ mà $f$ gửi đến $y$.
+Với $h = 1$, hàm dưới dấu tích phân ở vế phải là số điểm của $E$ mà $f$ biến thành $y$.
 :::
 
 ::: proof
@@ -43,7 +43,7 @@ Tổng cuối chạy trên các điểm $x = g(u) \in K$ với $f(x) = y$.
 :::
 
 ::: example ex:rcfb-shadow (Bóng của một tập khả trường)
-Cho $E \subset \mathbb{R}^2$ là $1$-khả trường với $0 < \mathcal{H}^1(E) < \infty$, và đặt $p_\theta(x) = x \cdot (\cos \theta, \sin \theta)$. Nếu $T_xE$ có góc $\alpha(x)$ thì $J^E p_\theta(x) = |\cos(\theta - \alpha(x))|$. Nếu hình chiếu $p_\theta(E)$ là một tập có độ đo không thì vế phải của @eq:rcfb-area bằng $0$. Vậy $T_xE$ vuông góc với hướng $\theta$ tại hầu hết mọi $x \in E$. Điều này không thể đúng với hai hướng khác nhau. Vậy $p_\theta(E)$ có độ dài dương với mọi $\theta \in [0, \pi)$, có thể trừ ra nhiều nhất một ngoại lệ.
+Cho $E \subset \mathbb{R}^2$ là $1$-khả trường với $0 < \mathcal{H}^1(E) < \infty$, và đặt $p_\theta(x) = x \cdot (\cos \theta, \sin \theta)$. Nếu $T_xE$ có góc $\alpha(x)$ thì $J^E p_\theta(x) = |\cos(\theta - \alpha(x))|$. Nếu hình chiếu $p_\theta(E)$ là một tập có độ đo không thì vế phải của @eq:rcfb-area bằng $0$. Vậy $T_xE$ vuông góc với hướng $\theta$ tại hầu hết mọi $x \in E$. Điều này không thể đúng với hai hướng khác nhau. Vậy $p_\theta(E)$ có độ dài dương với mọi $\theta \in [0, \pi)$, trừ không quá một ngoại lệ.
 :::
 
 ## Các lát cắt
@@ -100,7 +100,7 @@ Với $h = (1 - x_3^2)^{-1/2}$, vế trái trở thành diện tích của mặt
 
 Các chương sau làm việc trong một tập mở $\Omega \subset \mathbb{R}^n$. Cho $E \subset \Omega$ là $m$-khả trường có độ đo hữu hạn trên mỗi tập con compact của $\Omega$. Cho $f$ là một ánh xạ trên $\Omega$, là Lipschitz trên mỗi tập con compact của $\Omega$. Khi đó @thm:rcfb-tangent, @lem:rcfb-tangential, @thm:rcfb-area và @thm:rcfb-coarea đúng với $E$ và $f$, trong đó các lát cắt có độ đo hữu hạn trên các tập con compact của $\Omega$.
 
-Thật vậy, $\Omega$ là hợp của đếm được hình cầu mở $B_1, B_2, \dots$ có bao đóng nằm trong $\Omega$. Tập $E \cap B_j$ có độ đo hữu hạn, và theo @thm:lipf-kirszbraun có một ánh xạ Lipschitz $f_j$ trên $\mathbb{R}^n$ với $f_j = f$ trên $B_j$. Với $x \in B_j$, mặt phẳng tiếp xúc của $E$ tại $x$ và đạo hàm tiếp tuyến chỉ phụ thuộc vào $E \cap B_j$ và $f_j$. Vậy hai kết quả đầu đúng trong mỗi hình cầu. Với các công thức, ta dùng các phần rời nhau $E \cap B_j \setminus (B_1 \cup \dots \cup B_{j-1})$, vốn có cùng các mặt phẳng tiếp xúc theo @cor:rcfb-locality, rồi cộng lại. Lát cắt trong $B_j$ là một lát cắt của $E \cap B_j$ theo $f_j$. Một tập con compact của $\Omega$ nằm trong hữu hạn hình cầu.
+Thật vậy, $\Omega$ là hợp của một số đếm được các hình cầu mở $B_1, B_2, \dots$ có bao đóng nằm trong $\Omega$. Tập $E \cap B_j$ có độ đo hữu hạn, và theo @thm:lipf-kirszbraun có một ánh xạ Lipschitz $f_j$ trên $\mathbb{R}^n$ với $f_j = f$ trên $B_j$. Với $x \in B_j$, mặt phẳng tiếp xúc của $E$ tại $x$ và đạo hàm tiếp tuyến chỉ phụ thuộc vào $E \cap B_j$ và $f_j$. Vậy hai kết quả đầu đúng trong mỗi hình cầu. Với các công thức, ta dùng các phần rời nhau $E \cap B_j \setminus (B_1 \cup \dots \cup B_{j-1})$, vốn có cùng các mặt phẳng tiếp xúc theo @cor:rcfb-locality, rồi cộng lại. Lát cắt trong $B_j$ là một lát cắt của $E \cap B_j$ theo $f_j$. Một tập con compact của $\Omega$ nằm trong hữu hạn hình cầu.
 
 Tương tự, @thm:rcfb-measure ở mục tiếp theo đúng với một độ đo Radon $\mu$ trên $\Omega$. Ta áp dụng nó cho các độ đo $\mu \llcorner B_j$, và lấy $E$ là hợp của các tập mà nó cho, mỗi tập được cắt với $B_j$. Trên các phần chung, các hàm bằng nhau hầu khắp nơi, vì chúng đều bằng $\Theta^m(\mu, x)$.
 

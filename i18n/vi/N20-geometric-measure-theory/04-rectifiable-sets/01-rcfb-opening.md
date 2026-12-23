@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một tập dài bao nhiêu? Độ đo Hausdorff cho câu trả lời với mọi tập con của mặt phẳng. Nhưng hai tập có cùng độ dài có thể trông khác nhau ở các tỉ lệ nhỏ. Chương này xét các tập có độ dài hữu hạn, và các tập có diện tích hữu hạn trong số chiều $m$. Ta tìm những tập trông giống một đường thẳng hoặc một mặt phẳng tại hầu hết mọi điểm của chúng.
+Một tập dài bao nhiêu? Độ đo Hausdorff cho câu trả lời với mọi tập con của mặt phẳng. Nhưng hai tập có cùng độ dài có thể trông khác nhau ở các tỉ lệ nhỏ. Chương này xét các tập có độ dài hữu hạn, và các tập có diện tích hữu hạn theo số chiều $m$. Ta tìm những tập trông giống một đường thẳng hoặc một mặt phẳng tại hầu hết mọi điểm của chúng.
 
 Hãy bắt đầu với một đường cong. Đường cong Koch là tập hút của bốn phép đồng dạng với tỉ số $\frac13$. Bước thứ $k$ của nó là một đường gấp khúc gồm $4^k$ đoạn thẳng, có độ dài $(\frac43)^k$. Đường cong này có số chiều $\log 4/\log 3 = 1.2619$ theo @thm:haus-self-similar, và mọi cung của nó chứa một bản sao nhỏ của cả đường cong. Vậy mọi cung có độ dài vô hạn theo @thm:haus-jump. Một đường cong không nhất thiết có độ dài, và không phần nhỏ nào của đường cong này có độ dài.
 

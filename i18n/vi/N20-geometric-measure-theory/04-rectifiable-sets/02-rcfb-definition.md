@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong cả chương, $m$ và $n$ là các số nguyên với $1 \le m \le n$. Một tập là đo được nếu nó $\mathcal{H}^m$-đo được.
+Trong cả chương, $m$ và $n$ là các số nguyên với $1 \le m \le n$. Một tập là đo được nếu nó là $\mathcal{H}^m$-đo được.
 
 ::: definition def:rcfb-rectifiable (Tập khả trường)
 Một tập đo được $E \subset \mathbb{R}^n$ là một **tập $m$-khả trường** (từ này không chỉ nói về độ dài) nếu có một số đếm được các ánh xạ Lipschitz $f_i \colon \mathbb{R}^m \to \mathbb{R}^n$ với
@@ -66,5 +66,5 @@ Vậy, sai khác một tập có độ đo không, một tập khả trường g
 ::: check chk:rcfb-definition
 1. Tập $\mathbb{Q}^2$ có phải là một tập con $1$-khả trường của mặt phẳng không? Bản thân mặt phẳng có $1$-khả trường không?
 2. Những tập đo được nào của $\mathbb{R}^n$ là $n$-khả trường?
-3. Chứng minh của @thm:rcfb-c1 dùng việc $f$ là Lipschitz chứ không chỉ liên tục ở đâu?
+3. Chứng minh của @thm:rcfb-c1 dùng ở đâu việc $f$ là Lipschitz, chứ không chỉ liên tục?
 :::

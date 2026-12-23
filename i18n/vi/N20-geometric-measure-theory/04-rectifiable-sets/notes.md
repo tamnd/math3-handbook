@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Besicovitch nghiên cứu các tập phẳng có độ dài hữu hạn trong ba bài báo năm 1928, 1938 và 1939 [@besicovitch1928a; @besicovitch1938; @besicovitch1939]. Trong đó có việc tách thành hai phần có tính chất khác nhau, các tiếp tuyến và các hình chiếu. Federer đưa lý thuyết này sang mọi số chiều vào năm 1947 [@federer1947], và định lý phép chiếu mang tên cả hai ông.
+Besicovitch nghiên cứu các tập phẳng có độ dài hữu hạn trong ba bài báo năm 1928, 1938 và 1939 [@besicovitch1928a; @besicovitch1938; @besicovitch1939]. Trong đó có việc tách thành hai phần có tính chất khác nhau, cùng với các tiếp tuyến và các hình chiếu. Federer đưa lý thuyết này sang mọi số chiều vào năm 1947 [@federer1947], và định lý phép chiếu mang tên cả hai ông.
 
 Gołąb công bố định lý của mình về độ dài của các giới hạn vào năm 1929 [@golab1929]. Eilenberg và Harrold nghiên cứu các continuum có độ dài hữu hạn vào năm 1943 [@eilenbergharrold1943]. Chứng minh trong @sec:rcfb-continua dùng các đường thẳng tiếp xúc và các mật độ của chương này.
 

@@ -26,7 +26,7 @@ Vậy các độ đo $\mathcal{H}^m \llcorner \eta_{x,r}(E)$ hội tụ yếu-sa
 ::: example ex:rcfb-corner (Một điểm góc)
 Cho $E \subset \mathbb{R}^2$ gồm hai tia xuất phát từ $0$ theo hai hướng khác nhau và không đối nhau. Khi đó $\eta_{0,r}(E) = E$ với mọi $r$, nên giới hạn trong @eq:rcfb-tangent là tích phân trên $E$. Không đường thẳng nào cho cùng các tích phân đó. Vậy $E$ không có đường thẳng tiếp xúc xấp xỉ tại $0$, mặc dù mật độ ở đó là $1$. Tại một điểm riêng lẻ, chiều ngược lại của nhận xét thứ ba là sai.
 
-Xét một đường cong có một điểm góc, tức là hai cung lớp $C^1$ kết thúc tại $x$ với các tia tiếp tuyến khác nhau. Khi đó giới hạn là tích phân trên hai tia tiếp tuyến. Điều này suy ra từ Bước 1 của chứng minh tiếp theo, áp dụng cho mỗi cung. Tại mọi điểm khác của đường cong, tiếp tuyến tồn tại.
+Xét một đường cong có một điểm góc, tức là hai cung lớp $C^1$ kết thúc tại $x$ với các tia tiếp tuyến khác nhau. Khi đó giới hạn là tích phân trên hai tia tiếp tuyến. Điều này suy ra từ bước 1 của chứng minh tiếp theo, áp dụng cho mỗi cung. Tại mọi điểm khác của đường cong, tiếp tuyến tồn tại.
 :::
 
 ::: theorem thm:rcfb-tangent (Mặt phẳng tiếp xúc tồn tại hầu khắp nơi)
@@ -42,7 +42,7 @@ $$ r^{-m} \int_G \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m(y) = \int_{\fra
 Nếu $\psi = 0$ ở ngoài $B(0, R)$ thì hàm dưới dấu tích phân bằng $0$ với $|v| \ge R$, vì $|g(u) - g(u')| \ge |u - u'|$. Trên $B(0, R)$ nó hội tụ đều. Vậy khi $r \to 0$ ta được
 $$ r^{-m} \int_G \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m(y) \to \int_T \psi \big( Dg(u_0) v \big) Jg(u_0) \, dv = \int_{T_xG} \psi \, d\mathcal{H}^m . $$ {#eq:rcfb-smooth-blow-up}
 
-*Bước 2: từ mặt tới tập.* Cho $M$ là một đa tạp con lớp $C^1$. Nó được phủ bằng một số đếm được các đồ thị $G$ của Bước 1 có độ đo hữu hạn và mở tương đối trong $M$. Theo @cor:hcov-density-bounds, các tập $E \setminus G$ và $G \setminus E$ có mật độ $0$ tại hầu hết mọi điểm của $E \cap G$. Tại một điểm $x$ như vậy, với $\psi$ có giá trong $B(0, R)$, ta có
+*Bước 2: từ mặt tới tập.* Cho $M$ là một đa tạp con lớp $C^1$. Nó được phủ bằng một số đếm được các đồ thị $G$ của bước 1 có độ đo hữu hạn và mở tương đối trong $M$. Theo @cor:hcov-density-bounds, các tập $E \setminus G$ và $G \setminus E$ có mật độ $0$ tại hầu hết mọi điểm của $E \cap G$. Tại một điểm $x$ như vậy, với $\psi$ có giá trong $B(0, R)$, ta có
 $$ r^{-m} \Big| \int_E \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m - \int_G \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m \Big| \le \sup |\psi| \; r^{-m} \mathcal{H}^m \big( (E \mathbin{\triangle} G) \cap B(x, Rr) \big) \to 0 . $$
 Vậy $E$ có mặt phẳng tiếp xúc xấp xỉ $T_xG = T_xM$ tại $x$. Đây là phần 2. Phần 1 suy ra từ đó, vì hầu hết mọi điểm của $E$ nằm trong một trong số đếm được các $M_i$ của @thm:rcfb-c1.
 :::
@@ -61,7 +61,7 @@ Hầu hết mọi điểm của $E \cap E'$ nằm trong một trong các đa t�
 Một đường cong và nhiều đoạn thẳng nhỏ, nhìn trong hình tròn $B(x, r)$ với ba bán kính $r$. Mỗi hình tròn được phóng to tới cùng một kích thước. Đường cong tiến gần tới tiếp tuyến của nó, và các đoạn thẳng chiếm một tỉ phần ngày càng nhỏ của độ dài.
 :::
 
-Định lý cần độ đo hữu hạn trên các tập compact. Thật vậy, mặt phẳng $\mathbb{R}^2$ chứa một tập $1$-khả trường có độ dài vô hạn trong mọi hình cầu, và khi đó @eq:rcfb-tangent không có nghĩa tại điểm nào (@exr:rcfb-infinite). Ngoài ra, một đường thẳng tiếp xúc xấp xỉ yếu hơn một tiếp tuyến. Có thể có các điểm của $E$ ở gần $x$ theo hướng pháp tuyến, tại hầu hết mọi $x \in E$ (@exr:rcfb-normal-cone).
+Định lý cần độ đo hữu hạn trên các tập compact. Thật vậy, mặt phẳng $\mathbb{R}^2$ chứa một tập $1$-khả trường có độ dài vô hạn trong mọi hình cầu, và khi đó @eq:rcfb-tangent không có nghĩa tại bất kỳ điểm nào (@exr:rcfb-infinite). Ngoài ra, một đường thẳng tiếp xúc xấp xỉ yếu hơn một tiếp tuyến. Có thể có các điểm của $E$ ở gần $x$ theo hướng pháp tuyến, tại hầu hết mọi $x \in E$ (@exr:rcfb-normal-cone).
 
 ::: check chk:rcfb-tangent
 1. Cho $E$ là một đường thẳng trong mặt phẳng bỏ đi một điểm $x$ của nó. Khi đó $T_xE$ là gì?

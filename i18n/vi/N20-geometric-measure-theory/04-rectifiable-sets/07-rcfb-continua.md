@@ -23,7 +23,7 @@ Cho $E$ là một continuum với $0 < L = \mathcal{H}^1(E) < \infty$. Khi đó 
 :::
 
 ::: proof
-Theo @lem:rcfb-growth, $\operatorname{diam} E \le L < \infty$, và $E$ có nhiều hơn một điểm. Cho $0 < \varepsilon < \operatorname{diam} E$. Chọn nhiều nhất có thể các điểm $x_1, \dots, x_N \in E$ đôi một cách nhau ít nhất $\varepsilon$. Khi đó mọi điểm của $E$ cách một $x_i$ nào đó một khoảng nhỏ hơn $\varepsilon$. Không hình cầu $B(x_i, r)$ nào với $r < \frac\varepsilon2$ chứa $E$. Theo @lem:rcfb-growth, cho $r \to \frac\varepsilon2$, mỗi hình cầu trong các hình cầu rời nhau $B(x_i, \frac\varepsilon2)$ chứa một phần của $E$ có độ dài $\ge \frac\varepsilon2$. Vậy $N \le \frac{2L}{\varepsilon}$.
+Theo @lem:rcfb-growth, $\operatorname{diam} E \le L < \infty$, và $E$ có nhiều hơn một điểm. Cho $0 < \varepsilon < \operatorname{diam} E$. Chọn các điểm $x_1, \dots, x_N \in E$ đôi một cách nhau ít nhất $\varepsilon$, với số điểm nhiều nhất có thể. Khi đó mọi điểm của $E$ cách một $x_i$ nào đó một khoảng nhỏ hơn $\varepsilon$. Không hình cầu $B(x_i, r)$ nào với $r < \frac\varepsilon2$ chứa $E$. Theo @lem:rcfb-growth, cho $r \to \frac\varepsilon2$, mỗi hình cầu trong các hình cầu rời nhau $B(x_i, \frac\varepsilon2)$ chứa một phần của $E$ có độ dài $\ge \frac\varepsilon2$. Vậy $N \le \frac{2L}{\varepsilon}$.
 
 Nối $x_i$ và $x_j$ bằng một cạnh nếu $|x_i - x_j| < 2\varepsilon$. Đồ thị này liên thông. Nếu không, hãy chia các chỉ số thành hai lớp khác rỗng không có cạnh nào giữa chúng. Hợp của các tập $E \cap B(x_i, \varepsilon)$ trên lớp thứ nhất và hợp tương tự trên lớp thứ hai là mở trong $E$, rời nhau và phủ $E$. Điều này không thể xảy ra.
 
@@ -39,9 +39,9 @@ Cho $E$ là một continuum với $\mathcal{H}^1(E) < \infty$ và cho $x \ne y$ 
 :::
 
 ::: proof
-Theo @lem:rcfb-first-path có một ánh xạ như vậy: lấy một phần của đường cong ở đó. Theo @thm:asc-arzela-ascoli, cận dưới đúng $\ell$ của các hằng số đạt được tại một ánh xạ $\gamma$, và $\ell > 0$. Giả sử $\gamma(s) = \gamma(t)$ với $s < t$ nào đó. Bỏ đi khoảng $(s, t)$ và kéo giãn phần còn lại thành $[0, 1]$. Ánh xạ mới có hằng số $\ell (1 - t + s) < \ell$, mâu thuẫn. Vậy $\gamma$ đơn ánh.
+Theo @lem:rcfb-first-path có một ánh xạ như vậy: lấy một phần của đường cong ở đó. Theo @thm:asc-arzela-ascoli, cận dưới đúng $\ell$ của các hằng số đạt được tại một ánh xạ $\gamma$, và $\ell > 0$. Giả sử $\gamma(s) = \gamma(t)$ với một cặp $s < t$ nào đó. Bỏ đi khoảng $(s, t)$ và kéo giãn phần còn lại thành $[0, 1]$. Ánh xạ mới có hằng số $\ell (1 - t + s) < \ell$, mâu thuẫn. Vậy $\gamma$ đơn ánh.
 
-Độ dài của đường cong $\gamma$ không quá $\ell$. Nếu độ dài nhỏ hơn thì tham số hóa của nó với tốc độ không đổi sẽ có hằng số nhỏ hơn. Vậy độ dài của nó là $\ell$. Độ dài của $\gamma$ trên một khoảng $I$ không quá $\ell |I|$, và các độ dài cộng lại với nhau. Vậy ta có đẳng thức với mỗi $I$. Theo phần 1 của @prop:arco-surfaces, độ dài của một đường cong Lipschitz đơn ánh là độ đo $\mathcal{H}^1$ của ảnh của nó.
+Độ dài của đường cong $\gamma$ không quá $\ell$. Nếu độ dài nhỏ hơn thì tham số hóa của đường cong này với tốc độ không đổi sẽ có hằng số nhỏ hơn. Vậy độ dài của nó là $\ell$. Độ dài của $\gamma$ trên một khoảng $I$ không quá $\ell |I|$, và các độ dài cộng lại với nhau. Vậy ta có đẳng thức với mỗi $I$. Theo phần 1 của @prop:arco-surfaces, độ dài của một đường cong Lipschitz đơn ánh là độ đo $\mathcal{H}^1$ của ảnh của nó.
 :::
 
 ::: theorem thm:rcfb-continua (Các continuum có độ dài hữu hạn)
@@ -92,7 +92,7 @@ Giả sử có $r_i \to 0$ và các điểm $y_i \in E \cap \overline{B}(x, 2r_i
 
 Ngoài ra, với mọi $r$ nhỏ và mọi số nguyên $i$ có $|i\varepsilon| \le 1 - \varepsilon$, tập $E$ gặp hình cầu mở $B(x + i\varepsilon r e, \varepsilon r)$. Thật vậy, các độ đo $\mathcal{H}^1 \llcorner \eta_{x,r}(E)$ hội tụ tới $\mathcal{H}^1 \llcorner T$, và $T$ có độ dài dương trong mỗi hình cầu $B(i\varepsilon e, \varepsilon)$.
 
-*Bước 3: các tập $E_j$ đi ngang qua hình cầu.* Cố định một $r < \frac14 \operatorname{diam} E$ như vậy. Với $j$ lớn, các điều sau đúng. Tập $E_j$ không nằm trong $\overline{B}(x, r)$. Nó gặp hữu hạn hình cầu $B(x + i\varepsilon r e, \varepsilon r)$. Và mỗi $y \in E_j \cap \overline{B}(x, r)$ có $|P_{T^\perp}(y - x)| \le 2\varepsilon r$, vì có một điểm của $E$ cách $y$ không quá $\varepsilon r$.
+*Bước 3: các tập $E_j$ đi ngang qua hình cầu.* Cố định một $r < \frac14 \operatorname{diam} E$ như vậy. Với $j$ lớn, các điều sau đúng. Tập $E_j$ không nằm trong $\overline{B}(x, r)$. Nó gặp mỗi hình cầu trong số hữu hạn hình cầu $B(x + i\varepsilon r e, \varepsilon r)$. Và mỗi $y \in E_j \cap \overline{B}(x, r)$ có $|P_{T^\perp}(y - x)| \le 2\varepsilon r$, vì có một điểm của $E$ cách $y$ không quá $\varepsilon r$.
 
 Đặt $p(y) = (y - x) \cdot e$, đặt $A = p(E_j \cap \overline{B}(x, r))$, một tập compact, và đặt $\rho = \sqrt{1 - 4\varepsilon^2} \, r$. Ta khẳng định rằng $(-\rho, \rho) \setminus A$ là rỗng hoặc là một khoảng. Giả sử $s < a < t$ với $a \in A$ và với $s, t \in (-\rho, \rho) \setminus A$. Xét tập
 $$ S = \{ y \in E_j \cap \overline{B}(x, r) : s \le p(y) \le t \} = \{ y \in E_j \cap \overline{B}(x, r) : s < p(y) < t \} . $$
@@ -121,6 +121,6 @@ Tại mỗi điểm nối, ba đoạn thẳng gặp nhau với các góc $120$ �
 
 ::: check chk:rcfb-continua
 1. Continuum nào có độ dài vô hạn không phải là ảnh của $[0, 1]$ dưới bất kỳ ánh xạ liên tục nào?
-2. Chứng minh của @thm:rcfb-golab dùng việc các $E_j$ liên thông ở đâu?
+2. Chứng minh của @thm:rcfb-golab dùng ở đâu việc các $E_j$ liên thông?
 3. Cho mỗi $E_j$ có không quá hai phần liên thông. Khi đó @eq:rcfb-golab còn đúng không?
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Tính các số beta và các hình chiếu"
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/09-rcfb-computing.md
-source_hash: "7d63730b"
+source_hash: "df942f12"
 translator: agent
 reviewed_by: ""
 ---

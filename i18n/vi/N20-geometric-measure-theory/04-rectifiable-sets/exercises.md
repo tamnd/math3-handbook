@@ -29,7 +29,7 @@ Cho $E \subset \mathbb{R}^n$ là $m$-khả trường. Chứng minh rằng $E \ti
 :::
 
 ::: exercise exr:rcfb-image {level=2}
-Cho $E \subset \mathbb{R}^n$ là $m$-khả trường và $f \colon \mathbb{R}^n \to \mathbb{R}^N$ Lipschitz với $N \ge m$. Chứng minh rằng $f(E)$ là $m$-khả trường. Ảnh của một tập thuần túy không $m$-khả trường có luôn thuần túy không $m$-khả trường hay không?
+Cho $E \subset \mathbb{R}^n$ là $m$-khả trường và $f \colon \mathbb{R}^n \to \mathbb{R}^N$ Lipschitz với $N \ge m$. Chứng minh rằng $f(E)$ là $m$-khả trường. Ảnh của một tập thuần túy không $m$-khả trường có luôn là tập thuần túy không $m$-khả trường hay không?
 :::
 
 ::: exercise exr:rcfb-infinite {level=2}
