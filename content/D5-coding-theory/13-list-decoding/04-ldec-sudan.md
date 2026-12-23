@@ -10,6 +10,9 @@ We need the degree of $Q(x, f(x))$. If $\deg f < k$, the monomial $x^i y^j$ beco
 Let $k \ge 2$. The $(1, k - 1)$-**weighted degree** of the monomial $x^i y^j$ is $i + (k - 1)j$. The $(1, k - 1)$-weighted degree of a polynomial $Q(x, y) \ne 0$ is the largest weighted degree of a monomial in $Q$. We write $N_k(D)$ for the number of monomials of weighted degree at most $D$.
 :::
 
+::: lean def:ldec-weighted-degree
+:::
+
 ::: figure fig:ldec-monomials {fig=d5-ldec-monomials width=0.72}
 The monomials $x^i y^j$ with $i + 3j \le 12$, for $k = 4$. There are $N_4(12) = 35$ of them. This is more than 32, so a polynomial $Q$ with these monomials exists for $\operatorname{RS}_{32}[32, 4]$.
 :::
@@ -36,6 +39,9 @@ Let $k \ge 2$, and let $Q \ne 0$ have weighted degree at most $D$ and $Q(\alpha_
 The polynomial $g(x) = Q(x, f(x))$ has degree at most $D$, or it is 0. For each index with $f(\alpha_i) = y_i$ we have $g(\alpha_i) = Q(\alpha_i, y_i) = 0$. So $g$ has more than $D$ distinct roots. By @thm:pring-roots, $g = 0$.
 
 View $Q$ as a polynomial in $y$ with coefficients in the ring $\mathbb{F}_q[x]$. The polynomial $y - f$ is monic in $y$, so @thm:pring-division gives $Q = (y - f)P + g_0$ with $g_0 \in \mathbb{F}_q[x]$. Put $y = f(x)$. Then $g_0 = Q(x, f(x)) = 0$.
+:::
+
+::: lean prop:ldec-divides
 :::
 
 ::: definition def:ldec-sudan (Sudan's algorithm)

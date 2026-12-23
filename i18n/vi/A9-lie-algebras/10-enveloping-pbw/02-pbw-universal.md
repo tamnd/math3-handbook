@@ -1,7 +1,7 @@
 ---
 title: "Tính chất phổ dụng"
 source: content/A9-lie-algebras/10-enveloping-pbw/02-pbw-universal.md
-source_hash: "4c47a511"
+source_hash: "1386bb9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ U(L) = T(L)/J . $$
 Ánh xạ $\iota \colon L \to U(L)$ đưa $x$ đến lớp của $x$.
 :::
 
+::: lean def:pbw-enveloping
+:::
+
 Ánh xạ $\iota$ là tuyến tính, và theo cách chọn $J$
 $$ \iota([x, y]) = \iota(x)\iota(y) - \iota(y)\iota(x) . $$ {#eq:pbw-iota}
 Vậy $\iota$ là một đồng cấu từ $L$ đến đại số Lie $U(L)$ với hoán tử làm móc. Các phần tử $\iota(x)$ sinh ra đại số $U(L)$, vì $L$ sinh ra $T(L)$. Ta chưa biết rằng $\iota$ là đơn ánh.
@@ -24,6 +27,9 @@ Cho $A$ là một đại số, và cho $f \colon L \to A$ là một ánh xạ tu
 
 ::: proof
 Theo @thm:talg-universal có một đồng cấu đại số $\tilde f \colon T(L) \to A$ trùng với $f$ trên $L$. Nó đưa $x \otimes y - y \otimes x - [x, y]$ đến $f(x)f(y) - f(y)f(x) - f([x, y]) = 0$. Hạt nhân của $\tilde f$ là một iđêan hai phía, nên nó chứa $J$. Vậy $\tilde f$ cho một đồng cấu $F \colon U(L) \to A$ với $F(\iota(x)) = f(x)$. Nó là đồng cấu duy nhất, vì các phần tử $\iota(x)$ sinh ra $U(L)$.
+:::
+
+::: lean thm:pbw-universal
 :::
 
 @fig:pbw-universal cho thấy tam giác của định lý. Như với mọi tính chất phổ dụng, cặp $(U(L), \iota)$ được xác định sai khác một đẳng cấu duy nhất.
@@ -50,6 +56,9 @@ Cho $V$ là một không gian vectơ.
 ::: proof
 1. Một cấu trúc $U(L)$-môđun trái trên không gian vectơ $V$ (@def:lmod-left-module) là một đồng cấu đại số $U(L) \to \operatorname{End}(V)$. Một cấu trúc $L$-môđun là một ánh xạ tuyến tính $\rho \colon L \to \operatorname{End}(V)$ với quy tắc @eq:pbw-rule. Theo @thm:pbw-universal với $A = \operatorname{End}(V)$, phép hợp với $\iota$ là một song ánh từ loại thứ nhất đến loại thứ hai.
 2. Các phần tử $\iota(x)$ sinh ra $U(L)$. Vậy một không gian con $W$ với $xW \subseteq W$ với mọi $x \in L$ thỏa mãn $uW \subseteq W$ với mọi $u \in U(L)$. Tương tự, một ánh xạ tuyến tính $T$ với $T(xv) = xT(v)$ với mọi $x \in L$ thỏa mãn $T(uv) = uT(v)$ với mọi $u \in U(L)$. Các chiều ngược lại có được khi lấy $u = \iota(x)$.
+:::
+
+::: lean prop:pbw-modules
 :::
 
 Vậy lý thuyết môđun trên $L$ là một phần của lý thuyết môđun trên vành. Nói riêng, chính $U(L)$ là một môđun của $L$, trên đó $x$ tác động bằng phép nhân trái với $\iota(x)$. Với $v$ trong một môđun $V$, ánh xạ $u \mapsto uv$ là một đồng cấu $U(L) \to V$. Nếu $V$ bất khả quy và $v \neq 0$, thì nó là toàn ánh. Vậy mọi môđun bất khả quy của $L$ là một thương $U(L)/I$ theo một iđêan trái $I$. Chương 11 bắt đầu từ nhận xét này.

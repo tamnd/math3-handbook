@@ -27,7 +27,7 @@ The proof first makes the pieces small, then puts finitely many of them together
 The two steps. Left: the property goes down from the sets $U_i$ to small sets that are basic in some $U_i$ and in $V$. Right: finitely many small sets cover $V$, and the property goes up to $V$.
 :::
 
-::: lemma lem:schm-examples (Three properties)
+::: lemma lem:schm-examples (Three properties) {lean="none: the proof is long and is left to a later pass"}
 The conditions of @lem:schm-communication hold for these properties of a ring $A$:
 
 1. $A$ is Noetherian;

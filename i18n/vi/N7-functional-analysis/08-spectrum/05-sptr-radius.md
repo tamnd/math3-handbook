@@ -1,7 +1,7 @@
 ---
 title: Bán kính phổ
 source: content/N7-functional-analysis/08-spectrum/05-sptr-radius.md
-source_hash: "1bb7a3fa"
+source_hash: "6af0268f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ và các nhân tử giao hoán với nhau. Nếu không có $z_j$ nào nằm tro
 Bây giờ cho $z_j \in \sigma(T)$ với một $j$ nào đó, và giả sử $p(T) - w$ có nghịch đảo bị chặn $B$. Viết $p(T) - w = (T - z_j) C = C (T - z_j)$, trong đó $C$ là $c$ nhân với tích của các nhân tử còn lại. Khi đó $(T - z_j)(C B) = I$ và $(B C)(T - z_j) = I$. Vậy $T - z_j$ có một nghịch đảo trái và một nghịch đảo phải. Hai nghịch đảo này bằng nhau, và $T - z_j$ có nghịch đảo bị chặn $C B$, trái với $z_j \in \sigma(T)$. Vậy $w \in \sigma(p(T))$ khi và chỉ khi $p(z_j) = w$ với một $z_j \in \sigma(T)$ nào đó.
 :::
 
+::: lean prop:sptr-polynomial-mapping
+:::
+
 Đây là **định lý ánh xạ phổ** cho đa thức. Chẳng hạn, $\sigma(T^n) = \{ z^n : z \in \sigma(T) \}$. Vì $\sigma(T^n)$ nằm trong đĩa bán kính $\lVert T^n \rVert$, mỗi $z \in \sigma(T)$ thỏa $|z|^n \le \lVert T^n \rVert$.
 
 ## Công thức Gelfand
@@ -48,6 +51,9 @@ $$ |f(T^n x)| \le \rho^{n+1} \max_{|z| = \rho} |f(R(z) x)| \le C_\rho \, \rho^{n
 Lấy giá trị lớn nhất theo các $f$ với $\lVert f \rVert \le 1$. Theo dạng phức của @cor:hahn-separates-points (@exr:hahn-complex-real), giá trị đó là $\lVert T^n x \rVert$, nên $\lVert T^n \rVert \le C_\rho \rho^{n+1}$. Khi đó $\lVert T^n \rVert^{1/n} \le (C_\rho \rho)^{1/n} \rho \to \rho$.
 :::
 
+::: lean thm:sptr-gelfand
+:::
+
 Đây là **công thức bán kính phổ** của Gelfand. Với ma trận, nó là @thm:man-gelfand, và như vậy điều A2, Mục 14.6 đã hứa được thực hiện.
 
 ## Phép dịch và toán tử Volterra
@@ -60,6 +66,9 @@ Toán tử Volterra $V$ trên $L^2[0, 1]$ không có trị riêng, và $\sigma(V
 
 ::: proof
 Theo @prop:bop-volterra-powers, $\lVert V^n \rVert \le 1/n!$, và $(1/n!)^{1/n} \to 0$. Theo @thm:sptr-gelfand, $r(V) = 0$, nên $\sigma(V) \subseteq \{0\}$. Theo @thm:sptr-nonempty, $\sigma(V) = \{0\}$. @ex:sptr-volterra-no-eigenvalue chỉ ra rằng $V$ không có trị riêng. Ảnh của nó trù mật và không phải là toàn bộ $L^2[0, 1]$, theo @prop:bop-volterra-range. Vậy $0 \in \sigma_c(V)$.
+:::
+
+::: lean prop:sptr-volterra
 :::
 
 Như vậy điều Chương 3 đã hứa được thực hiện: giới hạn của $\lVert V^n \rVert^{1/n}$ là bán kính phổ của $V$, và phổ của $V$ là $\{0\}$. @fig:sptr-gelfand so sánh các ước lượng $\lVert V^n \rVert^{1/n}$ với $\lVert S^n \rVert^{1/n} = 1$. Mỗi $z \ne 0$ thuộc tập giải của $V$. Vậy phương trình $(z - V) f = g$ có đúng một nghiệm $f \in L^2[0, 1]$ với mỗi $g$, như @thm:bop-volterra-inverse đã tìm ra với $z = 1/\lambda$.

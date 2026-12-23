@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ chuẩn tắc và phép chuẩn hóa"
 source: content/G13-schemes/05-properties-of-morphisms/08-mph-normal.md
-source_hash: "df8eb890"
+source_hash: "26f0c924"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trên đường cong có điểm lùi $y^2 = x^3$ trên một trường $k$, th�
 Một lược đồ $X$ là một **lược đồ chuẩn tắc** nếu vành địa phương $\mathcal{O}_{X,x}$ là một miền đóng nguyên với mỗi $x \in X$.
 :::
 
-::: proposition prop:mph-normal-affine (Lược đồ chuẩn tắc trên các mảnh afin)
+::: proposition prop:mph-normal-affine (Lược đồ chuẩn tắc trên các mảnh afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Lược đồ $\operatorname{Spec} A$ của một miền nguyên $A$ là chuẩn tắc khi và chỉ khi $A$ là đóng nguyên.
 2. Một lược đồ nguyên $X$ là chuẩn tắc khi và chỉ khi $\mathcal{O}_X(U)$ là đóng nguyên với mọi phần tử $U$ của một phủ gồm các tập mở afin khác rỗng. Khi đó $\mathcal{O}_X(U)$ là đóng nguyên với mỗi tập mở khác rỗng $U$.
 :::
@@ -31,7 +31,7 @@ Ta muốn thêm vào các hàm còn thiếu. Trên một tập mở afin ta lấ
 
 Ta bắt đầu với câu hỏi thứ hai. Định lý về các bao đóng nguyên hữu hạn, @thm:intx-finite-closure, đòi hỏi một mở rộng tách được, và trên một trường không hoàn chỉnh điều này có thể không đúng. Với các vành đa thức, có một cách để tránh khó khăn này.
 
-::: lemma lem:mph-finite-closure (Bao đóng hữu hạn của một vành đa thức)
+::: lemma lem:mph-finite-closure (Bao đóng hữu hạn của một vành đa thức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một trường, $P = k[y_1, \dots, y_d]$ là một vành đa thức với trường các thương $F$, và $L$ là một mở rộng hữu hạn của $F$. Bao đóng nguyên của $P$ trong $L$ là một $P$-môđun hữu hạn.
 :::
 
@@ -47,7 +47,7 @@ và cho $E$ là trường các thương của nó. Các phần tử $y_i^{1/q}$ 
 *Kết luận.* Vành $P'$ là Noether và đóng nguyên. Theo @thm:intx-finite-closure, bao đóng nguyên $C'$ của $P'$ trong $L'$ là một $P'$-môđun hữu hạn, nên nó là một $P$-môđun hữu hạn. Bao đóng nguyên của $P$ trong $L$ là một $P$-môđun con của $C'$. Vành $P$ là Noether, nên môđun con này là hữu hạn sinh.
 :::
 
-::: theorem thm:mph-normalization (Phép chuẩn hóa)
+::: theorem thm:mph-normalization (Phép chuẩn hóa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ nguyên với trường hàm $K$, và cho $L$ là một trường mở rộng đại số của $K$.
 
 1. Có một lược đồ nguyên $X'$ với trường hàm $L$ và một cấu xạ nguyên $\nu : X' \to X$ với tính chất sau. Với mỗi tập mở afin khác rỗng $U$ của $X$, lược đồ $\nu^{-1}(U)$ là phổ của bao đóng nguyên của $\mathcal{O}_X(U)$ trong $L$. Lược đồ $X'$ là chuẩn tắc, và $\nu$ là toàn ánh.

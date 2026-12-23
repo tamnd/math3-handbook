@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Riemann-Lebesgue"
 source: content/N8-fourier-analysis/01-fourier-series/05-fser-riemann-lebesgue.md
-source_hash: "9558a196"
+source_hash: "80ea20a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Do tính tuyến tính, $\hat s(n) \to 0$ với mỗi hàm bậc thang $s = \sum
 Bây giờ cho $f \in L^1(\mathbb{T})$ và $\varepsilon > 0$. Thác triển $f|_{[-\pi, \pi]}$ bằng $0$ thành một hàm của $L^1(\mathbb{R})$. Theo @thm:lsp-dense, có một hàm bậc thang $s$ trên $\mathbb{R}$ với $\int_{\mathbb{R}} |f - s| < \varepsilon$. Hạn chế của nó trên $[-\pi, \pi]$ là một hàm bậc thang trên đó, và $\lVert f - s \rVert_1 < \varepsilon / 2\pi$ trong $L^1(\mathbb{T})$. Theo @eq:fser-coefficient-bound,
 $$ |\hat f(n)| \le |\widehat{(f - s)}(n)| + |\hat s(n)| \le \lVert f - s \rVert_1 + |\hat s(n)| < \varepsilon $$
 với mọi $|n|$ đủ lớn.
+:::
+
+::: lean thm:fser-riemann-lebesgue
 :::
 
 N1 đã chứng minh cùng khẳng định đó cho tích phân $\int_a^b f(x) \sin \lambda x \, dx$ của một hàm $f$ khả tích Riemann, với $\lambda \to \infty$ chạy qua các số thực (@exr:ftc-riemann-lebesgue). @exr:fser-riemann-lebesgue-translation cho một chứng minh thứ hai, từ tính liên tục của phép tịnh tiến.

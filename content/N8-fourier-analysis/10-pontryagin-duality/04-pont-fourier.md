@@ -7,6 +7,9 @@ Let $G$ be an LCA group with the Haar measure $dx$, and let $f \in L^1(G)$. The 
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
 :::
 
+::: lean def:pont-fourier
+:::
+
 With the coordinates of @thm:pont-dual-examples this is the last column of the table in Section 10.1. We write $\hat f(\xi)$ or $\hat f(n)$ for the value at the character with that coordinate. By @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. So $f \mapsto \hat f$ is the [[gelfand-transform|Gelfand transform]] of $L^1(G)$ (@def:gelf-transform), and its algebraic properties hold for every group:
 $$ \widehat{f * g} = \hat f \, \hat g , \qquad \widehat{\tau_h f}(\chi) = \overline{\chi(h)} \, \hat f(\chi) , \qquad \widehat{\psi f}(\chi) = \hat f(\chi \overline{\psi}) , \qquad \widehat{f^*} = \overline{\hat f} , $$ {#eq:pont-rules}
 where $\psi \in \hat G$ and $f^*(x) = \overline{f(-x)}$. The first is @eq:pont-multiplicative, and the others follow from the definition and the invariance of the measure.
@@ -17,6 +20,9 @@ Let $f \in L^1(G)$. Then $\hat f$ is continuous on $\hat G$ with $|\hat f| \le \
 
 ::: proof
 The bound holds since $|\chi| = 1$, and continuity is part 2 of @prop:pont-gelfand. Let $D = \hat G \cup \{0\}$ be the weak-star compact set in the proof of part 3. On it $\varphi \mapsto \varphi(f)$ is continuous, with the value $0$ at $\varphi = 0$. So $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ is closed in $D$, hence compact, and it lies in $\hat G$.
+:::
+
+::: lean prop:pont-riemann-lebesgue
 :::
 
 On $\mathbb{R}^n$ and on $\mathbb{T}$ this is the lemma of Chapters 5 and 1, proved here without smooth functions. On $\mathbb{Z}$ it says only that $\hat f$ is continuous, since $\hat{\mathbb{Z}}$ is compact.
@@ -35,6 +41,9 @@ Let $G$ be an LCA group.
 ::: proof
 1. Take $K = G$ and $\varepsilon = 1$ in @eq:pont-neighbourhood. For $\chi \in W(G, 1)$ the image $\chi(G)$ is a subgroup of the circle in the half plane $\operatorname{Re} z > \frac12$. If it contained some $e^{i\alpha} \ne 1$ with $0 < |\alpha| < \frac{\pi}{3}$, a power $e^{im\alpha}$ would have $\frac{\pi}{3} \le |m\alpha| \le \frac{2\pi}{3}$, outside this half plane. So $W(G, 1) = \{1\}$. Hence $1$ is an open point of $\hat G$, and by translation every point is open.
 2. The compact subsets of a discrete group are finite, so $\hat G$ has the topology of pointwise convergence. It is the subspace of the maps $\chi$ in the product $\mathbb{T}^G$ with $\chi(x + y) = \chi(x) \chi(y)$ for all $x, y$. These conditions are closed, and $\mathbb{T}^G$ is compact by Tychonoff's theorem (@thm:tych-tychonoff).
+:::
+
+::: lean thm:pont-compact-discrete
 :::
 
 On a compact group the characters are orthogonal. Let the Haar measure have total mass $1$. If $\chi \ne 1$, choose $h$ with $\chi(h) \ne 1$. By invariance $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$, so

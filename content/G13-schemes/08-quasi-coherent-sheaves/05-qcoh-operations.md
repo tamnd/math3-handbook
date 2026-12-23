@@ -4,7 +4,7 @@ title: What stays quasi-coherent
 
 ## Operations on one scheme
 
-::: proposition prop:qcoh-operations (Operations with quasi-coherent sheaves)
+::: proposition prop:qcoh-operations (Operations with quasi-coherent sheaves) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme.
 
 1. The kernel, the image and the cokernel of a morphism of quasi-coherent sheaves are quasi-coherent. So are direct sums and the tensor product of two quasi-coherent sheaves.
@@ -22,7 +22,7 @@ The sheaf $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ needs a condition on $\mathc
 
 For the direct image we have to compute sections over open sets that are not affine.
 
-::: theorem thm:qcoh-direct-image (Direct images)
+::: theorem thm:qcoh-direct-image (Direct images) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be a quasi-compact and quasi-separated morphism, and $\mathcal{F}$ a quasi-coherent sheaf on $X$. Then $f_\ast\mathcal{F}$ is quasi-coherent. For an affine open set $V$ of $Y$ the sheaf $(f_\ast\mathcal{F})|_V$ is associated with the $\mathcal{O}_Y(V)$-module $\Gamma(f^{-1}(V), \mathcal{F})$.
 :::
 
@@ -50,11 +50,11 @@ A sheaf of rank $1$ on a double cover $X$ of a line, and its direct image. The s
 
 ## Coherent sheaves
 
-::: definition def:qcoh-finite-type (Sheaf of finite type)
+::: definition def:qcoh-finite-type (Sheaf of finite type) {lean="none: the definition is left to a later pass, with the results that use it"}
 An $\mathcal{O}_X$-module $\mathcal{F}$ is *of finite type* if each point has an open neighbourhood $U$ with an onto morphism $\mathcal{O}_U^n \to \mathcal{F}|_U$ for some finite $n$. It is *of finite presentation* if each point has a $U$ with an exact sequence $\mathcal{O}_U^m \to \mathcal{O}_U^n \to \mathcal{F}|_U \to 0$ with finite $m$ and $n$.
 :::
 
-::: proposition prop:qcoh-finite-type (Finite type on affine sets)
+::: proposition prop:qcoh-finite-type (Finite type on affine sets) {lean="none: the statement uses sheaves of finite type, which this library has not stated yet"}
 A quasi-coherent sheaf $\mathcal{F}$ on a scheme $X$ is of finite type exactly when the $\mathcal{O}_X(U)$-module $\Gamma(U, \mathcal{F})$ is finitely generated for each affine open set $U$.
 :::
 
@@ -64,7 +64,7 @@ If the modules are finitely generated, then $\mathcal{F}$ is of finite type by @
 Now let $\mathcal{F}$ be of finite type. Each point has an affine neighbourhood $U$ with an onto morphism $\mathcal{O}_U^n \to \mathcal{F}|_U$. By @cor:qcoh-sections-exact its sections over $U$ are onto. So the sets $U$ satisfy the condition, and they cover $X$.
 :::
 
-::: definition def:qcoh-coherent (Coherent sheaf)
+::: definition def:qcoh-coherent (Coherent sheaf) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $X$ be a locally Noetherian scheme. A **coherent sheaf** on $X$ is a quasi-coherent sheaf of finite type.
 :::
 
@@ -82,7 +82,7 @@ The direct image of a coherent sheaf need not be coherent. For $\mathbb{A}^1_k \
 
 Let $\mathcal{L}$ be locally free of rank $1$ on a scheme $X$, and $f \in \Gamma(X, \mathcal{L})$. Let $X_f$ be the set of the points $x$ at which the germ $f_x$ generates $\mathcal{L}_x$. If $\mathcal{L}|_U = \mathcal{O}_U e$ and $f = f_0 e$, then $X_f \cap U = U_{f_0}$. So $X_f$ is open. We write $\mathcal{L}^n$ for the tensor product of $n$ copies of $\mathcal{L}$, and $f^n \in \Gamma(X, \mathcal{L}^n)$ for the product of $n$ factors $f$.
 
-::: lemma lem:qcoh-extend (Extension of sections)
+::: lemma lem:qcoh-extend (Extension of sections) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme, $\mathcal{L}$ locally free of rank $1$ on $X$, $f \in \Gamma(X, \mathcal{L})$, and $\mathcal{F}$ quasi-coherent on $X$.
 
 1. Let $X$ be quasi-compact, and let $s \in \Gamma(X, \mathcal{F})$ with $s|_{X_f} = 0$. Then $s \otimes f^n = 0$ in $\Gamma(X, \mathcal{F} \otimes \mathcal{L}^n)$ for some $n$.
@@ -100,7 +100,7 @@ Cover $X$ by finitely many affine open sets $U_i$ such that $\mathcal{L}|_{U_i}$
 
 On an affine scheme each module is the union of its finitely generated submodules. For schemes we assume the Noetherian condition.
 
-::: proposition prop:qcoh-extend-coherent (Extension of coherent sheaves)
+::: proposition prop:qcoh-extend-coherent (Extension of coherent sheaves) {lean="none: the statement uses coherent sheaves, which this library has not stated yet"}
 Let $X$ be a Noetherian scheme and $U$ an open subscheme.
 
 1. Let $\mathcal{G}$ be quasi-coherent on $X$ and $\mathcal{E} \subseteq \mathcal{G}|_U$ a coherent submodule. Then there is a coherent submodule $\mathcal{F} \subseteq \mathcal{G}$ with $\mathcal{F}|_U = \mathcal{E}$.

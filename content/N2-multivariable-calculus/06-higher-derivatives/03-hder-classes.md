@@ -8,6 +8,9 @@ In N1 a function of one variable is of class $C^k$ when it has $k$ derivatives a
 Let $U \subseteq \mathbb{R}^n$ be open and let $k \ge 0$ be an integer. A function $f \colon U \to \mathbb{R}$ is of class $C^k$ on $U$ when all its partial derivatives of order at most $k$ exist and are continuous on $U$. It is of class $C^\infty$, or smooth, when it is of class $C^k$ for each $k$. A map $\mathbf{f} \colon U \to \mathbb{R}^m$ is of class $C^k$ when each of its components is. We write $C^k(U)$ for the set of these functions.
 :::
 
+::: lean def:class-ck-rn
+:::
+
 For $k = 0$ the class consists of the continuous functions, and for $k = 1$ it is the class of @def:class-c1-rn. Each function of class $C^1$ is differentiable (@thm:c1-implies-differentiable), and a differentiable function is continuous. Applied to the partial derivatives of order $k - 1$, this shows that the classes form a ladder, as in one variable:
 $$ C^\infty(U) \subseteq \dots \subseteq C^2(U) \subseteq C^1(U) \subseteq C^0(U) . $$
 

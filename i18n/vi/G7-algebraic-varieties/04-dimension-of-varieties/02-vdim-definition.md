@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của một đa tạp"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/02-vdim-definition.md
-source_hash: "abaeedad"
+source_hash: "dfdd91d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong một không gian vectơ có số chiều $n$ một xích dài nhất các
 Cho $X$ là một đa tạp khác rỗng, afin, xạ ảnh hoặc tựa xạ ảnh. Khi đó **số chiều của đa tạp** $X$ là số $r$ lớn nhất sao cho có một xích
 $$ Z_0 \subsetneq Z_1 \subsetneq \dots \subsetneq Z_r $$ {#eq:vdim-chain}
 gồm các tập con đóng bất khả quy của $X$. Ta viết $\dim X = r$, và đặt $\dim \emptyset = -1$. Nếu mọi thành phần bất khả quy của $X$ có cùng số chiều $r$ thì $X$ có **số chiều thuần** $r$.
+:::
+
+::: lean def:vdim-dimension
 :::
 
 Một đa tạp có số chiều thuần $1$ là một *đường cong*, và một đa tạp có số chiều thuần $2$ là một *mặt*. Với một tập con đóng $Y$ của một đa tạp bất khả quy $X$ số $\dim X - \dim Y$ là *đối chiều* của $Y$ trong $X$.

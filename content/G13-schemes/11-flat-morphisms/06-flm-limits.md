@@ -14,7 +14,7 @@ Flatness tells us what to do. By @prop:flm-curve we must divide the equations by
 
 ## Existence and uniqueness
 
-::: theorem thm:flm-limit (Flat limits exist and are unique)
+::: theorem thm:flm-limit (Flat limits exist and are unique) {lean="none: the proof is long and is left to a later pass"}
 Let $C$ be an integral Noetherian scheme that is regular of dimension $1$, $o \in C$ a closed point and $C^\ast = C \setminus \{o\}$. Let $X$ be a scheme over $C$ and $Z^\ast$ a closed subscheme of $X^\ast = X \times_C C^\ast$ that is flat over $C^\ast$. Then there is exactly one closed subscheme $Z$ of $X$ that is flat over $C$ and has $Z \cap X^\ast = Z^\ast$.
 :::
 
@@ -30,13 +30,13 @@ The ring $A$ is a Dedekind domain, so flat means torsion-free (@prop:flt-dedekin
 
 By @eq:flm-closure-ideal a function is in the ideal of $Z$ when it is $0$ on $Z^\ast$. The morphism $Z^\ast \to X$ is quasi-compact, because $C^\ast \to C$ is. So $Z$ is its scheme-theoretic image (@prop:fpr-image), and the set of points of $Z$ is the closure of $Z^\ast$ in $X$.
 
-::: definition def:flm-limit (Flat limit)
+::: definition def:flm-limit (Flat limit) {lean="none: the definition is left to a later pass, with the results that use it"}
 In the situation of the theorem, the fibre $Z_o \subseteq X_o$ of $Z$ over $o$ is the **flat limit** of $Z^\ast$ at $o$.
 :::
 
 The ideal of the flat limit is the image of $J^{\mathrm{c}}$ in $R/\pi R$. For projective space we can work with homogeneous ideals.
 
-::: corollary cor:flm-limit-ideal (The ideal of a limit in projective space)
+::: corollary cor:flm-limit-ideal (The ideal of a limit in projective space) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $C = \operatorname{Spec} A$, let $o$ be given by the ideal $(\pi)$, and let $Z^\ast \subseteq \mathbb{P}^n_{A_\pi}$ be flat over $A_\pi$ and defined by a homogeneous ideal $I$ of $A[x_0, \dots, x_n]$. Put
 $$ J = (I : \pi^\infty) = \{ F \in A[x_0, \dots, x_n] : \pi^NF \in I \text{ for some } N \ge 0 \} . $$ {#eq:flm-saturation}
 Then $J$ defines the closed subscheme $Z$ of $\mathbb{P}^n_A$ in the theorem. The flat limit is defined by the image $J_o$ of $J$ in $\kappa(o)[x_0, \dots, x_n]$.

@@ -10,6 +10,9 @@ There are $256^{223}$ codewords, too many to compare them all with $y$. We can a
 Let $C$ be a code with minimum distance $d$, and let $t \ge 0$ with $2t + 1 \le d$. **Bounded distance decoding** with the radius $t$ maps a word $y$ to the codeword at distance at most $t$ from $y$ if there is one. Otherwise it reports a failure. The largest possible radius, $\lfloor (d - 1)/2 \rfloor$, is the **unique decoding radius** of $C$.
 :::
 
+::: lean def:bwd-bounded-distance
+:::
+
 Two codewords at distance at most $t$ from $y$ would have distance at most $2t < d$, so there is at most one. For a Reed-Solomon code $d = n - k + 1$. From now on $t = \lfloor (n - k)/2 \rfloor$ is its unique decoding radius, and $w = d(y, c)$ is the number of errors. We do not know $w$, but we assume $w \le t$ in the theorems.
 
 Nearest codeword decoding (@def:chan-nearest) is different. It looks for a nearest codeword at any distance. Bounded distance decoding gives up when $y$ lies in no ball of radius $t$ around a codeword.

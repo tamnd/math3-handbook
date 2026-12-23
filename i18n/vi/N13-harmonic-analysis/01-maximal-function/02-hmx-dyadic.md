@@ -1,7 +1,7 @@
 ---
 title: "Các hình lập phương nhị phân"
 source: content/N13-harmonic-analysis/01-maximal-function/02-hmx-dyadic.md
-source_hash: "0a9a1b50"
+source_hash: "998999dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Cố định một độ cao $\alpha$. Các hình lập phương nhị phân l�
 Với tích phân của một lũy thừa ta dùng công thức bánh nhiều tầng. Cho $\mu$ là σ-hữu hạn, $g \ge 0$ đo được và $0 < p < \infty$. Trong $\int g^p \, d\mu = \int_0^\infty \mu\{g^p > t\} \, dt$ (@prop:fub-layer-cake) đặt $t = \alpha^p$. Điều này cho
 $$ \int g^p \, d\mu = p \int_0^\infty \alpha^{p-1} \mu\{g > \alpha\} \, d\alpha . $$ {#eq:hmx-layer-cake}
 
-::: theorem thm:hmx-dyadic (Định lý cực đại nhị phân)
+::: theorem thm:hmx-dyadic (Định lý cực đại nhị phân) {lean="none: thư viện này có hàm cực đại nhị phân, nhưng không có các cận của nó"}
 Cho $\mu$ là một độ đo Radon trên $\mathbb{R}^n$.
 
 1. Với $f \in L^1_{\mathrm{loc}}(\mu)$ và $\alpha > 0$,

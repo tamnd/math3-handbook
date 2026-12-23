@@ -1,7 +1,7 @@
 ---
 title: "Vectơ trọng cao nhất"
 source: content/A9-lie-algebras/11-highest-weight-modules/03-hwm-highest.md
-source_hash: "709090cb"
+source_hash: "e991fcc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Hai điều về các nghiệm dương là đủ. Theo @def:rsys-base mỗi nghi
 Cho $\Phi^+$ là tập các nghiệm dương đối với $\Delta$. Đặt
 $$ \mathfrak{n}^+ = \bigoplus_{\alpha \in \Phi^+} L_\alpha, \qquad \mathfrak{n}^- = \bigoplus_{\alpha \in \Phi^+} L_{-\alpha}, \qquad \mathfrak{b} = H \oplus \mathfrak{n}^+ . $$
 Không gian $\mathfrak{b}$ là đại số con Borel của $\mathfrak{g}$ đối với $H$ và $\Delta$.
+:::
+
+::: lean def:hwm-borel
 :::
 
 Mọi nghiệm đều dương hoặc âm, nên phân tích không gian nghiệm @eq:rtsp-decomposition trở thành
@@ -59,10 +62,16 @@ Nó bằng $1$ tại $c_i$ và bằng $0$ tại các $c_j$ khác. Toán tử $P_
 Cho $V$ là một $\mathfrak{g}$-môđun và $\lambda \in H^*$. Một **vectơ trọng cao nhất** có trọng $\lambda$ trong $V$ là một vectơ khác không $v \in V_\lambda$ sao cho $xv = 0$ với mọi $x \in \mathfrak{n}^+$. Nó còn được gọi là vectơ tối đại.
 :::
 
+::: lean def:hwm-maximal-vector
+:::
+
 Với $\mathfrak{sl}_2$ có $\Delta = \{\alpha\}$ và $\mathfrak{n}^+ = \mathbb{C}e$ đây là các vectơ nguyên thủy của @def:sltw-primitive.
 
 ::: definition def:hwm-highest-weight-module (Môđun trọng cao nhất)
 Một $\mathfrak{g}$-môđun $V$ là một **môđun trọng cao nhất** với trọng cao nhất $\lambda$ nếu nó chứa một vectơ trọng cao nhất $v$ có trọng $\lambda$ với $V = U(\mathfrak{g})v$.
+:::
+
+::: lean def:hwm-highest-weight-module
 :::
 
 Theo @exr:pbw-modules, $U(\mathfrak{g})v$ là môđun con nhỏ nhất chứa $v$. Vậy $v$ sinh ra $V$.

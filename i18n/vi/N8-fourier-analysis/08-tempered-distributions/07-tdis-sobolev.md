@@ -1,7 +1,7 @@
 ---
 title: Không gian Sobolev trên $\mathbb{R}^n$
 source: content/N8-fourier-analysis/08-tempered-distributions/07-tdis-sobolev.md
-source_hash: "8efd4775"
+source_hash: "7b8a26aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Theo @prop:tdis-rules, một đạo hàm của $T$ nhân $\hat T$ với một l�
 ::: definition def:tdis-sobolev (Không gian Sobolev)
 Cho $s \in \mathbb{R}$. Ta gọi **không gian Sobolev** $H^s(\mathbb{R}^n)$ là tập các $T \in \mathcal{S}'(\mathbb{R}^n)$ mà $\hat T$ là một hàm đo được với
 $$ \lVert T \rVert_{H^s}^2 = \int_{\mathbb{R}^n} (1 + |\xi|^2)^s \, |\hat T(\xi)|^2 \, d\xi < \infty . $$ {#eq:tdis-sobolev}
+:::
+
+::: lean def:tdis-sobolev
 :::
 
 Theo @thm:tdis-l2-restriction, $H^0(\mathbb{R}^n) = L^2(\mathbb{R}^n)$ với cùng chuẩn. Trọng số tăng theo $s$, nên $H^t \subset H^s$ với $t > s$ (@fig:tdis-sobolev). Với $s \ge 0$ các phần tử là các hàm trong $L^2$. Với $s < 0$ chúng không nhất thiết là hàm, nhưng biến đổi của chúng thì luôn là hàm. Định nghĩa này là định nghĩa của $H^s(\mathbb{T})$ (@def:ltwo-sobolev), với tích phân trên các tần số $\xi \in \mathbb{R}^n$ thay cho tổng trên $n \in \mathbb{Z}$, và cho phép $s$ âm.

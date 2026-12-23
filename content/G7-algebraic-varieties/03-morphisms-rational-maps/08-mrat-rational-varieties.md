@@ -75,6 +75,9 @@ If $xyz \ne 0$, then $\kappa([x : y : z]) = [\tfrac1x : \tfrac1y : \tfrac1z]$. S
 Suppose that $\kappa$ is defined at $[0 : 0 : 1]$. Near this point it is given by three forms $F_0, F_1, F_2$ of one degree, not all $0$ at the point. Both formulas give the same map, so $F_0 \cdot xz = F_1 \cdot yz$ and $F_0 \cdot xy = F_2 \cdot yz$ as forms. Hence $xF_0 = yF_1$ and $xF_0 = zF_2$. So $F_0$ is divisible by $y$ and by $z$, $F_1$ by $x$, and $F_2$ by $x$. All three are $0$ at $[0 : 0 : 1]$, a contradiction. The other corners follow by symmetry.
 :::
 
+::: lean prop:mrat-cremona
+:::
+
 The map $\kappa$ is the **quadratic Cremona transformation**. It sends each side of the triangle $xyz = 0$, without its corners, to the opposite corner. A line $ax + by + cz = 0$ with $abc \ne 0$ goes to the conic $ayz + bxz + cxy = 0$ through the three corners (@fig:mrat-cremona). For a line through a corner this conic splits, and only a part of it is the image (@exr:mrat-cremona-line).
 
 ::: figure fig:mrat-cremona {fig=g7-mrat-cremona width=0.95}

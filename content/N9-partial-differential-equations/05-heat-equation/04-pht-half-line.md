@@ -51,6 +51,9 @@ is bounded on $[0, \infty) \times \mathbb{R}$, solves $u_t = k u_{xx}$ and has t
 Look for a solution $e^{i\omega t - \mu x}$ with a complex number $\mu$. The equation holds if and only if $i\omega = k\mu^2$. Since $(1 + i)^2 = 2i$, the root with a positive real part is $\mu = (1 + i)\beta$. The equation is linear with real coefficients, so the real part of $B e^{i\omega t - (1 + i)\beta x}$ is a solution too, and it is @eq:pht-cellar.
 :::
 
+::: lean prop:pht-cellar
+:::
+
 At the depth $x$ the swing is smaller by the factor $e^{-\beta x}$, and it comes later by the time $\frac{\beta x}{\omega}$.
 
 ::: example ex:pht-cellar (The yearly wave)

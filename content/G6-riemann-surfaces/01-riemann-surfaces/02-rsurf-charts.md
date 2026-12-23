@@ -12,6 +12,9 @@ $$ \varphi_{2} \circ \varphi_1^{-1} \colon \varphi_1(U_1 \cap U_2) \to \varphi_2
 is holomorphic.
 :::
 
+::: lean def:rsurf-complex-chart
+:::
+
 The transition map is a bijection between open sets of $\mathbb{C}$. If it is holomorphic, it is univalent, so its inverse $\varphi_1 \circ \varphi_2^{-1}$ is holomorphic by @thm:argp-inverse. So compatibility is symmetric, and the transition maps of compatible charts are biholomorphic with nonzero derivative. @fig:rsurf-charts shows two compatible charts.
 
 ::: figure fig:rsurf-charts {fig=g6-rsurf-charts width=0.85}
@@ -22,6 +25,9 @@ Two charts $\varphi_1$ and $\varphi_2$ on a surface $X$, with overlapping domain
 A **holomorphic atlas** on $X$ is a family of complex charts on $X$ whose domains cover $X$ and which are compatible in pairs. A holomorphic atlas is maximal when it is not contained in a larger holomorphic atlas. A **complex structure** on $X$ is a maximal holomorphic atlas.
 :::
 
+::: lean def:rsurf-holomorphic-atlas
+:::
+
 Each holomorphic atlas $\mathcal{A}$ lies in exactly one maximal atlas. It consists of all complex charts that are compatible with each chart of $\mathcal{A}$. Two atlases give the same complex structure exactly when their union is a holomorphic atlas. These are the statements of @thm:smf-maximal-atlas, and its proof carries over with "holomorphic" in place of "smooth". The only point to check is that the new charts are compatible with each other. Let $\psi_1$ and $\psi_2$ be compatible with all charts of $\mathcal{A}$, and let $x$ lie in both domains. Take a chart $\varphi$ of $\mathcal{A}$ at $x$. Near $\psi_1(x)$ we have $\psi_2 \circ \psi_1^{-1} = (\psi_2 \circ \varphi^{-1}) \circ (\varphi \circ \psi_1^{-1})$, a composite of holomorphic maps. Holomorphy is a local property, so $\psi_2 \circ \psi_1^{-1}$ is holomorphic.
 
 So a complex structure is given in practice by one atlas, often with two or three charts, and we name the structure by that atlas. A chart of the structure is a local coordinate. A chart $\varphi$ with $\varphi(p) = 0$ is centred at $p$, and we often write $z$ for $\varphi$ and for its values.
@@ -30,6 +36,9 @@ So a complex structure is given in practice by one atlas, often with two or thre
 
 ::: definition def:rsurf-riemann-surface (Riemann surface)
 A **Riemann surface** is a connected [[hausdorff-space]] $X$ with a countable base, together with a complex structure on $X$.
+:::
+
+::: lean def:rsurf-riemann-surface
 :::
 
 The plane $\mathbb{C}$ with the atlas $\{ \mathrm{id} \}$ is a Riemann surface. So is each connected open set of $\mathbb{C}$, with the one chart given by inclusion. The atlas $\{ \bar{z} \}$ on the set $\mathbb{C}$ gives a second complex structure, since $\bar{z}$ is not a holomorphic function of $z$. But the conjugation $z \mapsto \bar z$ carries one structure to the other, so the two surfaces are the same up to a renaming of points. Section 1.5 makes this precise.

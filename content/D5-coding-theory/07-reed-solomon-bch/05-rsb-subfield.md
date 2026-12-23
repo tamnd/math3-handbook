@@ -11,6 +11,9 @@ Let $C$ be a linear code of length $n$ over $\mathbb{F}_{q^m}$. Its **subfield s
 $$ C|_{\mathbb{F}_q} = C \cap \mathbb{F}_q^n . $$
 :::
 
+::: lean def:rsb-subfield-subcode
+:::
+
 This is a linear code over $\mathbb{F}_q$. If it is not $\{0\}$, its minimum distance is at least that of $C$. How large is it?
 
 ::: proposition prop:rsb-subfield-dimension (The dimension of a subfield subcode) {lean="none: needs a check matrix that is expanded over the subfield and a rank bound over two fields; the proof is long"}

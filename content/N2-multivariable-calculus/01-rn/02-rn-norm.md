@@ -9,6 +9,9 @@ The **Euclidean norm** of a vector $\mathbf{x}$ in $\mathbb{R}^n$ is the number
 $$ \lVert \mathbf{x} \rVert = \sqrt{\mathbf{x} \cdot \mathbf{x}} = \sqrt{x_1^2 + x_2^2 + \dots + x_n^2} . $$
 :::
 
+::: lean def:euclidean-norm
+:::
+
 This is the length of A1 (@def:length) under a second name. We use the word norm because @sec:rn-other-norms meets other norms, and the Euclidean norm is the one that comes from the dot product. For $n = 1$ it is $\sqrt{x^2} = |x|$, the absolute value of N1. By @prop:length-rules, $\lVert \mathbf{x} \rVert \ge 0$ with equality only for $\mathbf{x} = \mathbf{0}$, and $\lVert c\mathbf{x} \rVert = |c| \, \lVert \mathbf{x} \rVert$ for each number $c$.
 
 ## The Cauchy-Schwarz inequality
@@ -52,6 +55,9 @@ The **distance** between two points $\mathbf{x}$ and $\mathbf{y}$ of $\mathbb{R}
 $$ d(\mathbf{x}, \mathbf{y}) = \lVert \mathbf{x} - \mathbf{y} \rVert = \sqrt{(x_1 - y_1)^2 + \dots + (x_n - y_n)^2} . $$
 :::
 
+::: lean def:distance-rn
+:::
+
 For $n = 1$ this is $|x - y|$, the distance of N1. For the points $(1, 2, 3, 4)$ and $(2, 0, 3, 6)$ of $\mathbb{R}^4$ the distance is $\sqrt{1 + 4 + 0 + 4} = 3$.
 
 ::: proposition prop:rn-distance-rules (Rules of distance)
@@ -64,6 +70,9 @@ For all points $\mathbf{x}$, $\mathbf{y}$ and $\mathbf{z}$ of $\mathbb{R}^n$:
 
 ::: proof
 Parts 1 and 2 follow from the rules of the norm, with $\lVert -\mathbf{v} \rVert = \lVert \mathbf{v} \rVert$. For part 3, apply the triangle inequality to $\mathbf{x} - \mathbf{z} = (\mathbf{x} - \mathbf{y}) + (\mathbf{y} - \mathbf{z})$.
+:::
+
+::: lean prop:rn-distance-rules
 :::
 
 Part 3 is also called the triangle inequality: a detour through $\mathbf{y}$ is never shorter than the direct way. A function on pairs of points with the three properties of @prop:rn-distance-rules is a [metric]{.idx}. Later volumes study spaces with a metric, and much of Chapter 2 holds in each of them.

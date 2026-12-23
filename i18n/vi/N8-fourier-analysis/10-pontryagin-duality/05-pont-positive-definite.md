@@ -1,7 +1,7 @@
 ---
 title: "Hàm xác định dương"
 source: content/N8-fourier-analysis/10-pontryagin-duality/05-pont-positive-definite.md
-source_hash: "a1426c07"
+source_hash: "d4abb9c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Trong @ex:pont-decay các biến đổi là dương, nên $f$ là một tổng h
 ::: definition def:pont-positive-definite (Hàm xác định dương)
 Cho $G$ là một nhóm abel. Một hàm $\varphi \colon G \to \mathbb{C}$ là một **hàm xác định dương** nếu
 $$ \sum_{j, k = 1}^{m} \varphi(x_j - x_k) \, z_j \, \overline{z_k} \ge 0 \qquad \text{với mọi } m \ge 1 , \; x_1, \dots, x_m \in G , \; z_1, \dots, z_m \in \mathbb{C} . $$ {#eq:pont-positive-definite}
+:::
+
+::: lean def:pont-positive-definite
 :::
 
 Với $m = 1$ điều này cho $\varphi(0) \ge 0$. Các ma trận ứng với các điểm $x, 0$ là Hermite với định thức ít nhất là $0$, nên

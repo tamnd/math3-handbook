@@ -8,6 +8,9 @@ The number of edges of a Tanner graph is the number of nonzero entries of the ma
 Let $c \ge 1$ and $d \ge 1$. A Tanner graph is $(c, d)$-regular if each position has degree $c$ and each check has degree $d$. The binary code of a $(c, d)$-regular graph is a **low-density parity-check code**, or LDPC code.
 :::
 
+::: lean def:expc-ldpc
+:::
+
 The name refers to a family with fixed $c$ and $d$ and growing $n$. The matrix has $cn$ ones among $mn$ entries, so the density of ones is $c/m$ and tends to 0. The name is also used when the degrees differ but stay bounded.
 
 ::: proposition prop:expc-ldpc-rate (The rate from the degrees)
@@ -22,6 +25,9 @@ Let $G$ be a Tanner graph with $n$ positions and $m$ checks.
 1. The code is the null space of a matrix with $m$ rows. Its rank is at most $m$, so the dimension is at least $n - m$ (@thm:rank-nullity-maps).
 2. Count the edges from both sides (@prop:graph-bipartite-sides): $cn = dm$.
 3. Each column of $H$ has $c$ ones, and $c = 0$ in $\mathbb{F}_2$. So the sum of all rows is 0, and the rank is at most $m - 1$.
+:::
+
+::: lean prop:expc-ldpc-rate
 :::
 
 So a $(3, 6)$-regular graph always gives rate at least $1/2$. The bound can be far from the truth, since many rows may be dependent.

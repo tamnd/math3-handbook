@@ -24,7 +24,7 @@ The two chords of @fig:chad-triangle show the size of the effect.
 (a) A triangle in $\mathbb{H}^2$ with the sides $d(x, y) = 3$, $d(x, z) = 2.8$ and $d(y, z) = 3.2$. The point $a$ is the middle of $xy$, and $b$ is at $\frac{3}{5}$ of the way from $x$ to $z$. The chord has $d(a, b) = 1.175$. (b) The comparison triangle, where the chord has the length $1.759$. The angle sums are $74.6°$ and $180°$.
 :::
 
-Statement 2 speaks only of distances, not of tensors or derivatives. So it makes sense in spaces that are not manifolds, and @sec:chad-g17-link comes back to this. On the sphere the inequality fails. In a triangle with three right angles all sides are $\frac{\pi}{2}$. The distance from a corner to the middle of the opposite side is $\frac{\pi}{2}$, and the comparison value is $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$.
+Statement 2 speaks only of distances, not of tensors or derivatives. So it makes sense in spaces that are not manifolds, and the last section of this chapter comes back to this. On the sphere the inequality fails. In a triangle with three right angles all sides are $\frac{\pi}{2}$. The distance from a corner to the middle of the opposite side is $\frac{\pi}{2}$, and the comparison value is $\frac{\sqrt{3}}{2} \cdot \frac{\pi}{2}$.
 
 ## The nearest point of a convex set
 

@@ -1,7 +1,7 @@
 ---
 title: "Phần tử sinh và hệ thức"
 source: content/A9-lie-algebras/10-enveloping-pbw/07-pbw-relations.md
-source_hash: "050ca3e7"
+source_hash: "1b088571"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một phép trình bày của một nhóm là một thương của một nhóm t
 Cho $X$ là một tập hợp và $R$ là một tập con của $\mathcal{L}(X)$. Đại số Lie với các phần tử sinh $X$ và các hệ thức $R$ là
 $$ \langle X \mid R \rangle = \mathcal{L}(X)/I , $$
 trong đó $I$ là iđêan nhỏ nhất của $\mathcal{L}(X)$ chứa $R$. Ta cũng viết một hệ thức dưới dạng một phương trình: $u = v$ thay cho phần tử $u - v$.
+:::
+
+::: lean def:pbw-relations
 :::
 
 Theo @prop:pbw-free-universal, một đồng cấu $\langle X \mid R \rangle \to M$ cũng chính là một ánh xạ $g \colon X \to M$ sao cho các phần tử $g(x)$ thỏa mãn các hệ thức trong $M$. Mọi đại số Lie có một phép trình bày: lấy một cơ sở $(x_i)$ làm các phần tử sinh và mọi phương trình $[x_i, x_j] = \sum_l c_{ij}^l x_l$ làm các hệ thức. Với $\mathfrak{sl}_2$ điều này nói như sau.

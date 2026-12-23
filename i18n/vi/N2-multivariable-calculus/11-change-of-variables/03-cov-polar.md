@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực
 source: content/N2-multivariable-calculus/11-change-of-variables/03-cov-polar.md
-source_hash: "c1b4d0dc"
+source_hash: "3ac67c06"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ $$ \int_{-\infty}^{\infty} e^{-x^2} \, dx = \sqrt{\pi} . $$
 Đặt $I(a) = \int_{-a}^a e^{-x^2} \, dx$. Theo @ex:mult-product, tích phân của $e^{-x^2 - y^2} = e^{-x^2} e^{-y^2}$ trên hình vuông $Q_a = [-a, a]^2$ bằng $I(a)^2$. Hình tròn $D_a$ nằm trong $Q_a$, và $Q_a$ nằm trong $D_{a\sqrt2}$. Hàm dưới dấu tích phân dương, nên @eq:cov-gauss-disc cho
 $$ \pi \big( 1 - e^{-a^2} \big) \le I(a)^2 \le \pi \big( 1 - e^{-2a^2} \big) . $$
 Cả hai cận đều dần tới $\pi$ khi $a \to \infty$. Vậy $I(a)^2 \to \pi$, và vì $I(a) > 0$ nên $I(a) \to \sqrt\pi$. Tích phân của $e^{-x^2}$ trên $[0, \infty)$ tồn tại như một tích phân suy rộng vì hàm dưới dấu tích phân dương và các tích phân trên $[0, a]$ bị chặn bởi $\sqrt\pi / 2$. Vậy tích phân suy rộng là giới hạn của $I(a)$, tức là $\sqrt\pi$.
+:::
+
+::: lean prop:gaussian-integral-polar
 :::
 
 @fig:cov-gaussian-polar cho thấy mặt hình chuông $z = e^{-x^2 - y^2}$. Nó là một mặt tròn xoay, nên cắt vật thể bên dưới nó thành các vành mỏng quanh trục $z$ là cách tự nhiên. Vành ở bán kính $r$ có diện tích xấp xỉ $2\pi r \, \Delta r$ và chiều cao $e^{-r^2}$, và thừa số $r$ chính là thứ làm cho $r e^{-r^2}$ dễ lấy tích phân.

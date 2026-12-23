@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn phương trình"
 source: content/A7-commutative-algebra/12-flatness/03-flt-equational.md
-source_hash: "567587b6"
+source_hash: "6838407f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Trong @sec:flt-opening, một hệ thức mới $x \cdot u + xu \cdot (-1) = 0$ 
 ::: definition def:flt-trivial-relation (Hệ thức tầm thường)
 Cho $M$ là một $A$-môđun, $a_1, \dots, a_n \in A$ và $x_1, \dots, x_n \in M$ với $\sum_i a_i x_i = 0$. Hệ thức này là một **hệ thức tầm thường** khi có $y_1, \dots, y_q \in M$ và $b_{ij} \in A$ sao cho
 $$ x_i = \sum_{j = 1}^{q} b_{ij} y_j \ \text{ với mọi } i, \qquad \sum_{i = 1}^{n} a_i b_{ij} = 0 \ \text{ với mọi } j . $$ {#eq:flt-trivial}
+:::
+
+::: lean def:flt-trivial-relation
 :::
 
 Nhóm phương trình thứ hai diễn ra trong $A$ và không liên quan gì đến $M$. Nó buộc $\sum_i a_i x_i = \sum_j \bigl(\sum_i a_i b_{ij}\bigr) y_j = 0$. Dưới dạng ma trận, với hàng $a = (a_i)$ và các cột $x = (x_i)$, $y = (y_j)$, hệ thức $ax = 0$ là tầm thường khi $x = By$ với $aB = 0$ (@fig:flt-equational). Trong $M = A$ mọi hệ thức đều tầm thường, với $q = 1$, $y_1 = 1$ và $b_{i1} = x_i$. Trong $M = \mathbb{Z}/2$ trên $\mathbb{Z}$, hệ thức $2 \cdot \bar 1 = 0$ thì không. Nếu nó tầm thường thì cần có $b_{1j} \in \mathbb{Z}$ với $2 b_{1j} = 0$ và $\bar 1 = \sum_j b_{1j} y_j$, nên mọi $b_{1j} = 0$ và $\bar 1 = 0$.
@@ -39,6 +42,9 @@ $$ z = \sum_i a_i \otimes \sum_j b_{ij} y_j = \sum_j \Bigl(\sum_i a_i b_{ij}\Big
 vì các $b_{ij}$ nằm trong $A$ và chuyển được qua dấu tensor.
 :::
 
+::: lean thm:flt-equational
+:::
+
 Đây là **tiêu chuẩn phương trình cho tính phẳng**. Nó biến tính phẳng thành một tính chất của các hệ hữu hạn phương trình tuyến tính: mọi nghiệm trong $M$ là một tổ hợp của các nghiệm trong $A$. Phần 3 cũng có thể được suy ra trực tiếp từ phần 2, không cần tích tensor (@exr:flt-equational).
 
 ## Xây dựng các môđun phẳng
@@ -53,6 +59,9 @@ Các tổng trực tiếp của các môđun phẳng và các hạng tử trực
 ::: proof
 1. Cho $\sum_i a_i x_i = 0$ trong giới hạn thuận $M$, với hữu hạn các $x_i$. Chúng đến từ các phần tử $x_i'$ của cùng một $M_j$. Phần tử $\sum_i a_i x_i'$ đi đến $0$ trong $M$, nên sau khi chuyển sang một chỉ số lớn hơn nó bằng $0$ trong $M_j$. Hệ thức này là tầm thường, vì $M_j$ phẳng. Các ảnh trong $M$ của các phần tử $y$ trong @eq:flt-trivial, với cùng các $b_{ij}$, cho thấy rằng $\sum_i a_i x_i = 0$ là tầm thường.
 2. Cho $\sum_i a_i (x_i/s) = 0$ trong $S^{-1}M$, với một mẫu số chung. Khi đó $\sum_i a_i (u x_i) = 0$ trong $M$ với một $u \in S$ nào đó. Hệ thức này là tầm thường, nên $u x_i = \sum_j b_{ij} y_j$ với $\sum_i a_i b_{ij} = 0$. Do đó $x_i/s = \sum_j b_{ij}\, y_j/(us)$, và hệ thức trong $S^{-1}M$ là tầm thường.
+:::
+
+::: lean prop:flt-limits
 :::
 
 Chẳng hạn, $\mathbb{Q}$ là hợp của các nhóm tự do $\frac{1}{n!}\mathbb{Z}$, nên nó phẳng trên $\mathbb{Z}$, mặc dù nó không xạ ảnh (A6, @prop:injf-q-not-projective). Lazard đã chứng minh một mệnh đề đảo của phần 1: mọi môđun phẳng là một giới hạn thuận của các môđun tự do hữu hạn sinh [@lazard1969]. Ta không dùng kết quả đó.

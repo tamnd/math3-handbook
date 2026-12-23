@@ -1,7 +1,7 @@
 ---
 title: "Bó cấu trúc"
 source: content/G13-schemes/02-spectrum-of-a-ring/03-aff-structure-sheaf.md
-source_hash: "9ca2502d"
+source_hash: "137196bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ là tập các phần tử không có không điểm trên $U$. Nó chứa $1$, 
 $$ \mathcal{O}(U) = S(U)^{-1}A , \qquad M(U) = S(U)^{-1}M . $$ {#eq:aff-values}
 Với $U' \subseteq U$, một phân thức $m/g$ với $g \in S(U)$ cũng là một phân thức với $g \in S(U')$. Điều này cho các ánh xạ thu hẹp, và hợp thành của hai thu hẹp là một thu hẹp. Trong định nghĩa này không có sự lựa chọn nào.
 
-::: lemma lem:aff-canonical (Các giá trị là các vành phân thức)
+::: lemma lem:aff-canonical (Các giá trị là các vành phân thức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $U = D(f)$. Khi đó $a/f^n \mapsto a/f^n$ là một đẳng cấu vành $A_f \to \mathcal{O}(U)$, và $m/f^n \mapsto m/f^n$ là một đẳng cấu nhóm $M_f \to M(U)$ với mỗi $A$-môđun $M$. Vậy nếu $D(f) = D(g)$ thì có một đẳng cấu $A_f \to A_g$. Đó là đẳng cấu duy nhất tương thích với các đồng cấu từ $A$.
 :::
 
@@ -66,7 +66,7 @@ Vậy $b$ là một số nguyên, và hệ thức tính được nó từ các t
 Một phân hoạch đơn vị trên $\operatorname{Spec}\mathbb{Z}$. Mỗi hàng cho thấy các giá trị của một hạng tử của $1 = 6 + 10 - 15$ tại các số nguyên tố đầu tiên. Một hạng tử bằng không tại các số nguyên tố nằm ngoài tập mở cơ bản của nó. Tại mỗi số nguyên tố có ít nhất một hạng tử khác không, và các giá trị trong một cột có tổng bằng $1$.
 :::
 
-::: theorem thm:aff-exact (Các phân thức trùng nhau trên các phần giao thì dán được)
+::: theorem thm:aff-exact (Các phân thức trùng nhau trên các phần giao thì dán được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một vành, cho $f_1, \dots, f_n \in A$ sinh ra iđêan đơn vị, và cho $M$ là một $A$-môđun. Khi đó dãy
 $$ 0 \to M \xrightarrow{\ \alpha\ } \prod_{i = 1}^n M_{f_i} \xrightarrow{\ \beta\ } \prod_{i, j = 1}^n M_{f_i f_j} $$ {#eq:aff-exact}
 là khớp. Ở đây $\alpha(m) = (m/1)_i$, và $\beta$ gửi $(m_i)_i$ đến họ các hiệu $m_i - m_j$ trong $M_{f_i f_j}$.

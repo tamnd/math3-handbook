@@ -26,6 +26,9 @@ Put $y = \overline{f(z)} \, z / \lVert z \rVert^2$. The inner product is conjuga
 For the norm, Cauchy-Schwarz gives $|f(x)| \le \lVert y \rVert \lVert x \rVert$, so $\lVert f \rVert \le \lVert y \rVert$. And $f(y) = \langle y, y \rangle = \lVert y \rVert^2$, so $\lVert f \rVert \ge \lVert y \rVert$ when $y \ne 0$.
 :::
 
+::: lean thm:hilb-riesz-frechet
+:::
+
 This is the **Riesz-Fréchet theorem**. We call $y$ the vector of $f$. In the plane, the kernel of $3 x_1 + 4 x_2$ is the line spanned by $(4, -3)$, the vector $z = (3, 4)$ is orthogonal to it, and $f(z) = 25 = \lVert z \rVert^2$, so $y = z$.
 
 The vector $y$ in the theorem sits in the first slot, where the inner product is conjugate linear. On $\mathbb{C}^2$, the functional $f(z) = i z_1 + z_2$ has the vector $y = (-i, 1)$, since $\langle y, z \rangle = \overline{-i} \, z_1 + z_2 = i z_1 + z_2$.
@@ -36,6 +39,9 @@ Let $H$ be a Hilbert space, and let $J$ map $y \in H$ to the functional $J y = \
 
 ::: proof
 $J$ is onto and one to one by the theorem, and it keeps norms by the theorem. Conjugate linearity is the conjugate linearity of the inner product in the first slot.
+:::
+
+::: lean cor:hilb-dual
 :::
 
 Chapter 3 calls this space of functionals the dual of $H$. So the dual of a Hilbert space is a copy of the space, with conjugated scalars when $\mathbb{K} = \mathbb{C}$.
@@ -50,6 +56,9 @@ Let $M$ be a closed subspace of a Hilbert space $H$, and let $g$ be a bounded li
 
 ::: proof
 $M$ is closed in a complete space, so it is a Hilbert space. Let $y \in M$ be the vector of $g$ in $M$. Then $F(x) = \langle y, x \rangle$ agrees with $g$ on $M$, and $\lVert F \rVert = \lVert y \rVert = \lVert g \rVert$. Since $y \in M$, we have $\langle y, x \rangle = \langle y, P_M x \rangle$, so $F = g \circ P_M$. Let $F'$ be another extension with the same norm, and $w$ its vector in $H$. Then $\langle w - y, m \rangle = 0$ for all $m \in M$, so $w - y \in M^\perp$. By @thm:hilb-decomposition, $\lVert w \rVert^2 = \lVert y \rVert^2 + \lVert w - y \rVert^2$. Since $\lVert w \rVert = \lVert y \rVert$, we get $w = y$.
+:::
+
+::: lean prop:hilb-extension
 :::
 
 For example, let $M$ be the line spanned by $(1, 1)$ in $\mathbb{R}^2$, and $g(t, t) = t$. The vector of $g$ in $M$ is $y = (\frac12, \frac12)$, since $\langle y, (t, t) \rangle = t$. So $\lVert g \rVert = \frac{1}{\sqrt 2}$, and the extension is $F(x) = \frac12 (x_1 + x_2)$. The extension $x \mapsto x_1$ also agrees with $g$ on $M$, but its norm is $1$.

@@ -1,7 +1,7 @@
 ---
 title: Vectơ pháp tuyến và mặt phẳng tiếp xúc
 source: content/N2-multivariable-calculus/14-surfaces/02-surf-normal.md
-source_hash: "615e6f7e"
+source_hash: "724d75c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,11 +28,17 @@ Một phép tham số hóa có thể có $\mathbf{N} = \mathbf{0}$ tại một s
 Một mặt tham số hóa $\mathbf{r}$ với miền tham số $D$ là một **mảnh mặt chính quy** nếu $\mathbf{r}$ là đơn ánh trên phần trong của $D$ và $\mathbf{N}(u, v) \ne \mathbf{0}$ với mỗi $(u, v)$ thuộc phần trong của $D$.
 :::
 
+::: lean def:regular-surface-patch
+:::
+
 Biên của $D$ có thể tích không, nên nó không làm thay đổi các tích phân của các mục tiếp theo. Đó là lý do ta cho phép các điểm xấu ở đó.
 
 ::: definition def:surf-tangent-plane (Mặt phẳng tiếp xúc của một mảnh)
 Cho $\mathbf{r}$ là một mảnh mặt chính quy, cho $(u_0, v_0)$ là một điểm trong của $D$, và cho $\mathbf{p} = \mathbf{r}(u_0, v_0)$ và $\mathbf{N} = \mathbf{N}(u_0, v_0)$. [Mặt phẳng tiếp xúc của mảnh]{.idx} tại $\mathbf{p}$ là mặt phẳng đi qua $\mathbf{p}$ sinh bởi $\mathbf{r}_u(u_0, v_0)$ và $\mathbf{r}_v(u_0, v_0)$. Phương trình của nó là
 $$ \mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0 . $$
+:::
+
+::: lean def:surf-tangent-plane
 :::
 
 Hai cách mô tả cho cùng một mặt phẳng. Cả hai vectơ $\mathbf{r}_u$ và $\mathbf{r}_v$ đều trực giao với $\mathbf{N}$, nên các điểm $\mathbf{p} + s\mathbf{r}_u + t\mathbf{r}_v$ thỏa phương trình. Ngược lại, mặt phẳng $\mathbf{N} \cdot (\mathbf{x} - \mathbf{p}) = 0$ có hai chiều, và nó chứa mặt phẳng sinh bởi $\mathbf{r}_u$ và $\mathbf{r}_v$, mặt phẳng này có hai chiều vì $\mathbf{N} \ne \mathbf{0}$.

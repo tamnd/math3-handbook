@@ -14,6 +14,9 @@ $$ \Phi_i \circ \Phi_j^{-1}(p, v) = (p, g_{ij}(p) \, v) , \qquad p \in U_i \cap 
 with holomorphic functions $g_{ij} \colon U_i \cap U_j \to \mathbb{C} \setminus \{ 0 \}$, the transition functions.
 :::
 
+::: lean def:divl-line-bundle
+:::
+
 This is the convention of @def:vbd-transition: $g_{ij}$ goes from the coordinate over $U_j$ to the coordinate over $U_i$ (@fig:divl-transition). The transition functions satisfy
 $$ g_{ii} = 1 , \qquad g_{ij} \, g_{jk} = g_{ik} \quad \text{on } U_i \cap U_j \cap U_k . $$ {#eq:divl-cocycle}
 Conversely, holomorphic functions $g_{ij}$ without zeros and with @eq:divl-cocycle define a line bundle, by gluing the sets $U_i \times \mathbb{C}$ as in the proof of @thm:vbd-cocycle. With $\mathbb{C} = \mathbb{R}^2$ a holomorphic line bundle is also a smooth real vector bundle of rank $2$.

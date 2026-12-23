@@ -11,6 +11,9 @@ A sequence $x_1, x_2, \dots$ of real numbers is uniformly distributed modulo $1$
 $$ \lim_{N \to \infty} \frac{1}{N} \, \# \{ 1 \le n \le N : x_n - \lfloor x_n \rfloor \in [a, b) \} = b - a . $$
 :::
 
+::: lean def:fwrk-uniform-distribution
+:::
+
 Each interval gets the share of the terms that its length predicts.
 
 ::: theorem thm:fwrk-weyl-criterion (Weyl's criterion) {lean="none: Mathlib has no uniform distribution modulo 1 and no Weyl criterion"}

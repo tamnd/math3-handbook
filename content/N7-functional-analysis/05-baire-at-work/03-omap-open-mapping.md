@@ -11,6 +11,9 @@ Let $X$ and $Y$ be Banach spaces, and let $T \in B(X, Y)$ be onto.
 2. There is a constant $c$ such that each $y \in Y$ is $T x$ for some $x$ with $\lVert x \rVert \le c \lVert y \rVert$.
 :::
 
+::: lean thm:omap-open-mapping
+:::
+
 This is the **open mapping theorem for Banach spaces**. The proof has three steps. The first step uses the completeness of $Y$ and the theorem of Baire. The second step uses the completeness of $X$.
 
 ::: proof

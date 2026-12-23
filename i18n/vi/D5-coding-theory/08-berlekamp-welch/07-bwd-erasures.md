@@ -1,7 +1,7 @@
 ---
 title: "Lỗi xóa và giới hạn của giải mã duy nhất"
 source: content/D5-coding-theory/08-berlekamp-welch/07-bwd-erasures.md
-source_hash: "ea7d79ac"
+source_hash: "7e4b2a0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ Cho một từ mã của $\operatorname{RS}_q[n, k]$ được gửi đi, cho $s$
 Khi bỏ các vị trí bị xóa đi, từ được gửi là một từ mã của $\operatorname{RS}_q[n - s, k]$ với các điểm còn lại. Ta có $n - s \ge k + 2e \ge k$, nên đây là một mã Reed-Solomon. Trong $n - s$ chữ cái này có $e \le (n - s - k)/2$ lỗi, và @thm:bwd-welch áp dụng được.
 :::
 
+::: lean prop:bwd-erasures
+:::
+
 ::: algorithm alg:bwd-erasures (Lỗi và lỗi xóa)
 1. đầu vào: các điểm, $k$, một từ $y$ và tập các vị trí bị xóa
 2. bỏ các vị trí bị xóa khỏi tập điểm và khỏi $y$; nếu còn lại ít hơn $k$ chữ cái, báo thất bại
 3. chạy @alg:bwd-welch trên phần còn lại, và tính $n$ giá trị của đa thức mà nó trả về
+:::
+
+::: lean alg:bwd-erasures
 :::
 
 Điều này khớp với phép đếm cho một mã bất kỳ (@prop:chan-erasures). Với $s = n - k$, không lỗi nào được phép xảy ra, và thuật toán là phép nội suy qua $k$ chữ cái (@fig:bwd-erasures).
@@ -34,7 +40,7 @@ Mã ngắn hơn nói chung không phải là mã cyclic. Để giữ lại các 
 
 Các không điểm của một mã BCH trên $\mathbb{F}_q$ nằm trong một trường mở rộng, và các hội chứng của nó cũng vậy.
 
-::: proposition prop:bwd-bch-decode (Giải mã mã BCH) {lean="none: rests on thm:bwd-pgz, thm:bwd-sugiyama and thm:bwd-massey"}
+::: proposition prop:bwd-bch-decode (Giải mã mã BCH) {lean="none: dựa trên thm:bwd-pgz, thm:bwd-sugiyama và thm:bwd-massey"}
 Cho $C$ là mã BCH độ dài $n$ trên $\mathbb{F}_q$ với khoảng cách thiết kế $\delta \ge 3$ và số mũ đầu $b = 1$. Cho $\alpha$ là phần tử cấp $n$ trong định nghĩa của nó, và đặt $t = \lfloor (\delta - 1)/2 \rfloor$. Nếu $y = c + e$ với $c \in C$ và $\operatorname{wt}(e) \le t$ thì các bộ giải mã của các Mục 8.4 đến 8.6 tìm được $e$ từ $S_j = y(\alpha^j)$, $1 \le j \le 2t$.
 :::
 

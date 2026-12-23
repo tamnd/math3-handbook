@@ -1,7 +1,7 @@
 ---
 title: Tham số hóa lại theo độ dài cung
 source: content/N2-multivariable-calculus/03-curves/03-cur-arc-parameter.md
-source_hash: "21ea9ab1"
+source_hash: "5f2b0a78"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một con đường có hình dạng không phụ thuộc vào việc ta lái xe
 
 ::: definition def:reparametrization (Tham số hóa lại)
 Cho $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ là một đường cong lớp $C^1$ và cho $\varphi \colon J \to I$ là một song ánh giữa các khoảng, lớp $C^1$, với $\varphi'(u) \ne 0$ với mỗi $u \in J$. Đường cong $\boldsymbol{\delta} = \boldsymbol{\gamma} \circ \varphi \colon J \to \mathbb{R}^n$ là một **tham số hóa lại** của $\boldsymbol{\gamma}$. Nó giữ hướng nếu $\varphi' > 0$ và đảo hướng nếu $\varphi' < 0$.
+:::
+
+::: lean def:reparametrization
 :::
 
 Hai đường cong có cùng vết. Theo quy tắc dây chuyền vận tốc của $\boldsymbol{\delta}$ là $\boldsymbol{\delta}'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$, một bội của vận tốc của $\boldsymbol{\gamma}$ tại cùng điểm. Vậy tiếp tuyến không đổi, và một tham số hóa lại của một đường cong chính quy là chính quy. Vì $\varphi'$ liên tục và không bao giờ bằng 0, nó có một dấu trên $J$ theo định lý giá trị trung gian.
@@ -35,6 +38,9 @@ Theo @thm:arc-length-integral, $s(t)$ là độ dài của $\boldsymbol{\gamma}$
 
 ::: definition def:unit-speed (Tốc độ đơn vị)
 Một đường cong $\boldsymbol{\beta}$ lớp $C^1$ có **tốc độ đơn vị**, hay được tham số hóa theo độ dài cung, nếu $\lVert \boldsymbol{\beta}'(s) \rVert = 1$ với mỗi $s$.
+:::
+
+::: lean def:unit-speed
 :::
 
 Với một đường cong tốc độ đơn vị trên $[0, L]$, độ dài của mảnh từ $s_0$ tới $s_1$ là $\int_{s_0}^{s_1} 1 \, ds = s_1 - s_0$. Khi đó tham số là quãng đường dọc theo đường cong, như các cột cây số dọc một con đường.

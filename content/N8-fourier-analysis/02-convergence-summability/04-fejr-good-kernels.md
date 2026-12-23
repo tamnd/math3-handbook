@@ -14,6 +14,9 @@ A sequence $(K_n)_{n \ge 0}$ of integrable functions on the circle is an **appro
 The same words apply to a family $(K_r)_{0 \le r < 1}$, with $r \to 1$ in place of $n \to \infty$.
 :::
 
+::: lean def:fejr-good-kernel
+:::
+
 If every $K_n \ge 0$, property 2 follows from property 1 with $A = 1$.
 
 N5 Section 8.3 met such a family, the Poisson kernels $P_r$ (@prop:harm-kernel-properties), and Section 8.4 promised that the pattern returns for Fourier series. N6 proved it on $\mathbb{R}^n$ for dilations (@prop:ldiff-approximate-identity). The next theorem is the form on the circle.

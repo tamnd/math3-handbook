@@ -1,7 +1,7 @@
 ---
 title: "Điểm kép"
 source: content/G7-algebraic-varieties/06-plane-curves/05-pcrv-double.md
-source_hash: "d726cd10"
+source_hash: "8d7514c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ reviewed_by: ""
 
 ::: definition def:pcrv-equivalent (Tương đương hình thức)
 Cho $f$ và $g$ là các đa thức khác không với $f(p) = 0$ và $g(q) = 0$. Dời $p$ và $q$ về gốc tọa độ. Các điểm $p$ của $f$ và $q$ của $g$ là **các kỳ dị tương đương hình thức** nếu có một phép đổi tọa độ hình thức $\varphi$ và một phần tử khả nghịch $u \in k[[x, y]]$ với $\varphi(f) = ug$.
+:::
+
+::: lean def:pcrv-equivalent
 :::
 
 Đây là một quan hệ tương đương, vì các phép đổi tọa độ hình thức có thể được hợp thành và lấy nghịch đảo. Theo @prop:pcrv-invariant các điểm tương đương hình thức có cùng bội, và các phần thấp nhất sai khác một phép đổi tuyến tính và một nhân tử hằng. Vậy chúng có số tiếp tuyến bằng nhau.
@@ -44,6 +47,9 @@ Cho $\operatorname{char} k \ne 2$, cho $f \in k[x, y]$ khác không, và cho $p$
 
 ::: definition def:pcrv-type (Các kiểu $A_n$)
 Trong trường hợp thứ nhất của định lý $p$ là một **điểm kép kiểu $A_n$**, hay một điểm $A_n$ của $f$. Một điểm kiểu $A_2$ được gọi là một *điểm lùi*, và một điểm kiểu $A_3$ là một *điểm tự tiếp xúc*.
+:::
+
+::: lean def:pcrv-type
 :::
 
 @fig:pcrv-double cho thấy bốn kiểu đầu tiên.

@@ -34,6 +34,9 @@ At points $q$ other than the $q_i$ the map $T \to U$ is an isomorphism with the 
 We say that six different points of $\mathbb{P}^2$ are six **points in general position for cubics** if no three of them lie on a line and not all six lie on a conic.
 :::
 
+::: lean def:cubs-general
+:::
+
 @fig:cubs-six-points shows an example. The cubic forms in $u_0, u_1, u_2$ have $10$ coefficients. Each point gives one linear condition.
 
 ::: lemma lem:cubs-dimension (Cubics through six points) {lean="none: Mathlib does not count the conditions that six points in general position put on cubic forms, which needs the linear algebra of the space of cubic forms in three variables"}

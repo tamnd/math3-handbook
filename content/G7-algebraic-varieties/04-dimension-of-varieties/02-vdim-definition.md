@@ -12,6 +12,9 @@ $$ Z_0 \subsetneq Z_1 \subsetneq \dots \subsetneq Z_r $$ {#eq:vdim-chain}
 of irreducible closed subsets of $X$. We write $\dim X = r$, and we put $\dim \emptyset = -1$. If all irreducible components of $X$ have the same dimension $r$, then $X$ has **pure dimension** $r$.
 :::
 
+::: lean def:vdim-dimension
+:::
+
 A variety of pure dimension $1$ is a *curve*, and one of pure dimension $2$ is a *surface*. For a closed subset $Y$ of an irreducible variety $X$ the number $\dim X - \dim Y$ is the *codimension* of $Y$ in $X$.
 
 ::: figure fig:vdim-chain {fig=g7-vdim-chain width=0.75}

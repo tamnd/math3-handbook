@@ -12,6 +12,9 @@ so again $u$ is constant along the path of each particle.
 A **characteristic curve** of @eq:pfo-transport is a curve $t \mapsto (x(t), t)$ in $\mathbb{R}^n \times \mathbb{R}$ with $x'(t) = b(x(t))$. To solve an equation of the first order by an ordinary differential equation along such curves is the **method of characteristics**.
 :::
 
+::: lean def:pfo-characteristic
+:::
+
 Let $\varphi_t$ be the [[ode-flow|flow]] of $b$, so that $\varphi_t(\xi)$ is the place at the time $t$ of the particle that starts at $\xi$.
 
 ::: theorem thm:pfo-transport (Transport by a flow) {lean="none: Mathlib has no transport along the flow of a time-dependent vector field with the Jacobian of the flow"}

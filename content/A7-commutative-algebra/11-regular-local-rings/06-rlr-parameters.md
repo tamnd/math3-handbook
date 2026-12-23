@@ -9,6 +9,9 @@ label: sec:rlr-parameters
 Let $(A, \mathfrak{m}, k)$ be a regular local ring of dimension $d$. A **regular system of parameters** of $A$ is a sequence of $d$ elements $x_1, \dots, x_d$ that generate $\mathfrak{m}$.
 :::
 
+::: lean def:rlr-regular-parameters
+:::
+
 It is a [[system-of-parameters|system of parameters]], and the definition asks for more. In $k[x, y]_{(x, y)}$ the sequence $x, y^2$ is a system of parameters and not a regular one. By @prop:rlr-dim-edim, $d$ elements of $\mathfrak{m}$ are a regular system of parameters exactly when their classes form a basis of $\mathfrak{m}/\mathfrak{m}^2$. For a DVR it is one element, a uniformizer.
 
 ::: proposition prop:rlr-quotient (Regular quotients)
@@ -23,12 +26,18 @@ Let $(A, \mathfrak{m}, k)$ be a regular local ring of dimension $d$.
 2. Let $W$ be the image of $I$ in $\mathfrak{m}/\mathfrak{m}^2$ and $i = \dim_k W$. By @lem:rlr-cut, $\dim A/I = \operatorname{edim} A/I = d - i$. Choose $x_1, \dots, x_i \in I$ whose classes are a basis of $W$. By part 1, $B = A/(x_1, \dots, x_i)$ is regular of dimension $d - i$, so it is a domain by @thm:rlr-domain. Let $J = I/(x_1, \dots, x_i)$, an ideal of $B$ with $B/J = A/I$. If $J \neq 0$, take a chain of primes of $B$ that contain $J$, of length $\dim B/J$. The prime $0$ of $B$ does not contain $J$, so it makes the chain longer, and $\dim B > \dim B/J = d - i$, which is false. So $J = 0$ and $I = (x_1, \dots, x_i)$.
 :::
 
+::: lean prop:rlr-quotient
+:::
+
 ::: corollary cor:rlr-hypersurface (Dividing by one element)
 Let $A$ be a regular local ring and $f \in \mathfrak{m}$ nonzero. Then $A/(f)$ is regular if and only if $f \notin \mathfrak{m}^2$.
 :::
 
 ::: proof
 As $A$ is a domain, $\dim A/(f) = \dim A - 1$ (@prop:hsam-hypersurface). By @lem:rlr-cut, $\operatorname{edim} A/(f)$ is $\dim A - 1$ for $f \notin \mathfrak{m}^2$ and $\dim A$ for $f \in \mathfrak{m}^2$.
+:::
+
+::: lean cor:rlr-hypersurface
 :::
 
 With @prop:rlr-polynomial-local this settles hypersurfaces over every field. Let $P = k[x_1, \dots, x_n]$, and let $f \ne 0$ lie in a maximal ideal $\mathfrak{n}$ of $P$. The local ring of $P/(f)$ at $\mathfrak{n}$ is regular exactly when $f$ is not in $\mathfrak{n}^2P_{\mathfrak{n}}$.
@@ -49,6 +58,9 @@ Let $(A, \mathfrak{m}, k)$ be a Noetherian local ring with $\mathfrak{m}$-adic c
 
 ::: proof
 By @thm:acmp-noetherian and @prop:acmp-local, $\hat A$ is a Noetherian local ring with the maximal ideal $\hat{\mathfrak{m}} = \mathfrak{m}\hat A$ and the residue field $k$. By @prop:acmp-complete, $\hat A/\hat{\mathfrak{m}}^2 \cong A/\mathfrak{m}^2$. The maximal ideals of these two rings correspond, so $\hat{\mathfrak{m}}/\hat{\mathfrak{m}}^2 \cong \mathfrak{m}/\mathfrak{m}^2$, and $\operatorname{edim} \hat A = \operatorname{edim} A$. Also $\dim \hat A = \dim A$ (@cor:hsam-completion). This proves the first claim. If $x_1, \dots, x_d$ generate $\mathfrak{m}$, they generate $\mathfrak{m}\hat A$.
+:::
+
+::: lean prop:rlr-completion
 :::
 
 So the completion of a regular local ring is again a domain (@thm:rlr-domain). This says more than the same statement for $A$. The local ring of the node in @ex:rlr-two-branches is a domain, but for $\operatorname{char} k \ne 2$ its completion is not. In this sense only one branch passes through a regular point.

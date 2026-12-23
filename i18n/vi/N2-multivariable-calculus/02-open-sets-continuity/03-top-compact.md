@@ -1,7 +1,7 @@
 ---
 title: Tập compact
 source: content/N2-multivariable-calculus/02-open-sets-continuity/03-top-compact.md
-source_hash: "d970995a"
+source_hash: "924b474e"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Có một chứng minh thứ hai, chỉ dùng định lý của N1. Các tọa �
 Một tập $K \subseteq \mathbb{R}^n$ là **compact** nếu mỗi dãy các điểm của $K$ có một dãy con hội tụ tới một điểm của $K$.
 :::
 
+::: lean def:compact-rn
+:::
+
 ::: theorem thm:heine-borel (Định lý Heine-Borel)
 Một tập $K \subseteq \mathbb{R}^n$ là compact khi và chỉ khi nó đóng và bị chặn.
 :::
@@ -43,6 +46,9 @@ Một tập $K \subseteq \mathbb{R}^n$ là compact khi và chỉ khi nó đóng 
 Cho $K$ đóng và bị chặn, và cho $(\mathbf{x}_k)$ là một dãy trong $K$. Dãy bị chặn, nên theo @thm:bolzano-weierstrass-rn nó có một dãy con hội tụ tới một $\mathbf{a}$ nào đó. Các số hạng nằm trong tập đóng $K$, nên $\mathbf{a} \in K$ theo @prop:top-closed-sequences. Do đó $K$ là compact.
 
 Ngược lại, cho $K$ compact. Nếu $K$ không bị chặn, sẽ có các điểm $\mathbf{x}_k \in K$ với $\lVert \mathbf{x}_k \rVert > k$. Khi đó mỗi dãy con không bị chặn, nhưng một dãy hội tụ thì bị chặn (chứng minh của @prop:convergent-bounded vẫn đúng với chuẩn). Vậy không dãy con nào hội tụ, mâu thuẫn. Nếu $K$ không đóng, sẽ có một dãy trong $K$ hội tụ tới một điểm $\mathbf{a} \notin K$, theo @prop:top-closed-sequences. Mỗi dãy con của nó cũng hội tụ tới $\mathbf{a}$, nên không dãy con nào hội tụ tới một điểm của $K$, lại mâu thuẫn.
+:::
+
+::: lean thm:heine-borel
 :::
 
 ::: example ex:top-compact-sets (Các tập compact và các tập không compact)

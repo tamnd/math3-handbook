@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần"
 source: content/G7-algebraic-varieties/01-affine-varieties/04-avar-components.md
-source_hash: "62951c18"
+source_hash: "29084128"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ Iđêan của $X$ là $(z) \cap (x, y)$ theo @eq:avar-components-ideal. Cho $f =
 
 ::: definition def:avar-hypersurface (Siêu mặt afin)
 Một **siêu mặt afin** trong $\mathbb{A}^n$ là một đa tạp $V(f)$ với một đa thức $f \in k[x_1, \dots, x_n]$ khác hằng số. Với $n = 2$ nó được gọi là một đường cong phẳng afin, và với $n = 3$ là một mặt trong $\mathbb{A}^3$.
+:::
+
+::: lean def:avar-hypersurface
 :::
 
 Vành $k[x_1, \dots, x_n]$ là một miền phân tích duy nhất (A4, @cor:pring-z-ufd). Vậy $f = c\,f_1^{e_1} \cdots f_r^{e_r}$ với một hằng số $c \neq 0$, các số mũ $e_i \geq 1$, và các đa thức bất khả quy $f_i$, trong đó không có hai đa thức nào chỉ khác nhau một thừa số hằng số.

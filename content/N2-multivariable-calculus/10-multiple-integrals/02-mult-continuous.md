@@ -41,6 +41,9 @@ $$ L(f, P') = \sum_R L(f, P'_R) , \qquad U(f, P') = \sum_R U(f, P'_R) . $$
 Each term $U(f, P'_R) - L(f, P'_R)$ is at least 0 and the sum of these terms is less than $\varepsilon$, so each term is less than $\varepsilon$, and $f$ is integrable on $R$. The numbers $\int_Q f$ and $\sum_R \int_R f$ both lie between $L(f, P')$ and $U(f, P')$, so they differ by less than $\varepsilon$. Since $\varepsilon$ is arbitrary, they are equal.
 :::
 
+::: lean thm:mult-integral-properties
+:::
+
 ::: pitfall pit:mult-bounded-needed
 A function must be bounded for the sums of @eq:mult-sums to be numbers, and boundedness is not enough for integrability. Let $f(x, y) = 1$ when $x$ and $y$ are both rational and $f(x, y) = 0$ otherwise, on $Q = [0, 1]^2$. Each sub-box contains points of both kinds, so $L(f, P) = 0$ and $U(f, P) = 1$ for each partition, and $f$ is not integrable. This is the function of @prop:ri-dirichlet in two variables.
 :::

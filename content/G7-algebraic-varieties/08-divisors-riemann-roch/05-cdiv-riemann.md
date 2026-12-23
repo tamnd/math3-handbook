@@ -43,6 +43,9 @@ The right side does not depend on $m$. We call it $c$. By rule 3, $s(mP) \le c$ 
 The number $g$ in @thm:cdiv-riemann is the **genus of a smooth projective curve** $C$. We also write $g(C)$.
 :::
 
+::: lean def:cdiv-genus
+:::
+
 So the genus is the number of dimensions that the curve loses against the line, for divisors of large degree. It is defined by the field $k(C)$ over $k$, since the points and the orders are (@prop:cdiv-points). Isomorphic curves have the same genus. No coordinates and no topology are used.
 
 ## Computing the genus

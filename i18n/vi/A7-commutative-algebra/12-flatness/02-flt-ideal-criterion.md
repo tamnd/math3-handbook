@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn iđêan"
 source: content/A7-commutative-algebra/12-flatness/02-flt-ideal-criterion.md
-source_hash: "d6b1b792"
+source_hash: "104d93ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ \chi : I \otimes_A M \to \mathbb{Q}/\mathbb{Z}, \qquad \chi(a \otimes m) = f(
 Vế phải cộng tính theo $a$ và theo $m$, và $f(ra)(m) = (rf(a))(m) = f(a)(rm)$, nên $\chi$ tồn tại theo A6, @thm:tnsm-universal. Vì $\mu_I$ là đơn ánh nên $\mu_I^+ : M^+ \to (I \otimes_A M)^+$ là toàn ánh (A6, @prop:injf-character). Vậy có $\psi \in M^+$ với $\chi = \psi \mu_I$, tức là $f(a)(m) = \psi(am) = (a\psi)(m)$. Do đó $f(a) = a\psi$ với mọi $a \in I$, và $r \mapsto r\psi$ mở rộng $f$ lên $A$.
 :::
 
+::: lean thm:flt-ideal-criterion
+:::
+
 ::: figure fig:flt-ideal-criterion {fig=a7-flt-ideal-criterion width=0.85}
 Tiêu chuẩn cho một iđêan. Ánh xạ $\mu_I$ là $I \otimes_A M \to A \otimes_A M$ hợp với một đẳng cấu. Tính phẳng làm cho hạt nhân ở bên trái bằng không. Bên dưới là trường hợp $A = \mathbb{Z}$, $I = (2)$, $M = \mathbb{Z}/2$: hạt nhân là toàn bộ $I \otimes_A M \cong \mathbb{Z}/2$.
 :::
@@ -42,6 +45,9 @@ Trên một miền Dedekind, tức là một miền nguyên Noether đóng nguy�
 
 ::: proposition prop:flt-dedekind (Trên một miền Dedekind, phẳng nghĩa là không xoắn)
 Cho $A$ là một miền Dedekind. Một $A$-môđun $M$ là phẳng đúng khi nó không có phần tử xoắn nào ngoài $0$.
+:::
+
+::: lean prop:flt-dedekind
 :::
 
 Chứng minh là @exr:flt-dedekind. Các vành địa phương $A_{\mathfrak{m}}$ là trường hoặc vành định giá rời rạc (@prop:dede-local), nên chúng là các miền iđêan chính. Trên chúng các môđun không xoắn là phẳng, và có thể kiểm tra tính phẳng tại các iđêan tối đại (@prop:flt-local, mà chứng minh không dùng mệnh đề này). Nói riêng, mọi iđêan của $\mathbb{Z}[\sqrt{-5}]$ đều phẳng, kể cả iđêan $(2, 1 + \sqrt{-5})$, vốn không tự do.

@@ -65,6 +65,9 @@ $$ \nabla(f + g)(\mathbf{a}) = \nabla f(\mathbf{a}) + \nabla g(\mathbf{a}), \qqu
 The map $\mathbf{F} = (f, g) \colon U \to \mathbb{R}^2$ is differentiable at $\mathbf{a}$, since its components are, and its Jacobian matrix has the rows $\nabla f(\mathbf{a})^{\mathsf T}$ and $\nabla g(\mathbf{a})^{\mathsf T}$. Now $f + g = s \circ \mathbf{F}$ and $fg = p \circ \mathbf{F}$, and @thm:chain-rule-rn gives the two formulas: the row of $s$ is $(1, 1)$ and the row of $p$ at $(f(\mathbf{a}), g(\mathbf{a}))$ is $(g(\mathbf{a}), f(\mathbf{a}))$.
 :::
 
+::: lean prop:chain-sum-product
+:::
+
 ::: check chk:chain-rule
 1. Let $\boldsymbol{\gamma}(t) = (t, t^2)$ and $g(x, y) = xy$. Compute $(g \circ \boldsymbol{\gamma})'(1)$ from $g(\boldsymbol{\gamma}(t)) = t^3$, and then with @thm:chain-rule-rn.
 2. In the proof of @thm:chain-rule-rn, why does the bound $\lVert \mathbf{s}(\mathbf{k}) \rVert \le \varepsilon \lVert \mathbf{k} \rVert$ hold at $\mathbf{k} = \mathbf{0}$?

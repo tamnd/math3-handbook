@@ -10,7 +10,7 @@ In A7 a graded module has degrees $n \ge 0$ (@def:hsam-graded-module). Here we a
 
 For a homogeneous element $f \in S$ of degree $e \geq 1$ the module $M_f$ is graded over $S_f$: the fraction $m/f^r$ with $m \in M_d$ has the degree $d - re$. We write $M_{(f)}$ for its part of degree $0$. So $S_{(x_i)} = A_i$, and $M_{(x_i)}$ is a module over $A_i$.
 
-::: lemma lem:qcoh-graded-pieces (The overlap)
+::: lemma lem:qcoh-graded-pieces (The overlap) {lean="none: the proof is long and is left to a later pass"}
 Let $M$ be a graded $S$-module. The module $M_{(x_ix_j)}$ is the localization of the $A_i$-module $M_{(x_i)}$ at the element $x_j/x_i$ of $A_i$.
 :::
 
@@ -20,7 +20,7 @@ In $S_{x_i}$ the elements $x_j$ and $x_j/x_i$ differ by a unit. So $M_{x_ix_j}$ 
 
 On the overlap $U_i \cap U_j$, the open set $D(x_j/x_i)$ of $U_i$, the sheaf of $M_{(x_i)}$ is the sheaf of $M_{(x_ix_j)}$. The sheaf of $M_{(x_j)}$ restricts to the same sheaf. So the sheaves on the $U_i$ glue, with the identity of $M_{(x_ix_j)}$ as gluing maps. The cocycle condition on $U_i \cap U_j \cap U_l$ holds, since all maps there are the identity of $M_{(x_ix_jx_l)}$. By @thm:lrs-glue-sheaves we get one sheaf.
 
-::: definition def:qcoh-graded (Sheaf of a graded module)
+::: definition def:qcoh-graded (Sheaf of a graded module) {lean="none: the definition is left to a later pass, with the results that use it"}
 The *sheaf of a graded module* $M$ is the quasi-coherent sheaf $\widetilde{M}$ on $\mathbb{P}^n_A$ with $\Gamma(U_i, \widetilde{M}) = M_{(x_i)}$ and the gluing above. The **twisting sheaf** is $\mathcal{O}(1) = \widetilde{S(1)}$, and we put $\mathcal{O}(d) = \widetilde{S(d)}$ for each $d \in \mathbb{Z}$. For an $\mathcal{O}_{\mathbb{P}}$-module $\mathcal{F}$ we write $\mathcal{F}(d) = \mathcal{F} \otimes \mathcal{O}(d)$.
 :::
 
@@ -32,7 +32,7 @@ and $\mathcal{O}(d)$ is locally free of rank $1$ with the basis $x_i^d$ on $U_i$
 
 If a section is $s_i x_i^d$ on $U_i$ and $s_j x_j^d$ on $U_j$, then $s_i = (x_j/x_i)^d s_j$. Over a field these are the transition functions of the line bundle $\mathcal{O}(d)$ of G7 (@def:vspc-twist, @eq:vspc-section).
 
-::: proposition prop:qcoh-twist (Twists)
+::: proposition prop:qcoh-twist (Twists) {lean="none: the statement uses the sheaf on Proj of a graded module, which this library has not stated yet"}
 For a graded $S$-module $M$ and $d \in \mathbb{Z}$ we have $\widetilde{M} \otimes \mathcal{O}(d) \cong \widetilde{M(d)}$. In particular $\mathcal{O}(d) \otimes \mathcal{O}(e) \cong \mathcal{O}(d + e)$, and $\mathcal{F}(d)(e) \cong \mathcal{F}(d + e)$ for each $\mathcal{O}_{\mathbb{P}}$-module $\mathcal{F}$.
 :::
 
@@ -42,7 +42,7 @@ On $U_i$ the map $M_{(x_i)} \otimes_{A_i} x_i^d A_i \to M(d)_{(x_i)}$, $m \otime
 
 ## The sections are the forms
 
-::: theorem thm:qcoh-sections (Sections of $\mathcal{O}(d)$)
+::: theorem thm:qcoh-sections (Sections of $\mathcal{O}(d)$) {lean="none: the statement uses the twisting sheaves on Proj, which this library has not stated yet"}
 Let $A$ be a ring, $n \ge 1$ and $d \in \mathbb{Z}$. The map
 $$ S_d \to \Gamma(\mathbb{P}^n_A, \mathcal{O}(d)) , $$ {#eq:qcoh-sections}
 that sends a form $F$ to the section with the value $F \in x_i^d A_i$ on each $U_i$, is an isomorphism of $A$-modules. For $d < 0$ both sides are $0$.
@@ -76,7 +76,7 @@ One module of global sections is not enough to know a sheaf. All twists together
 $$ \Gamma_\ast(\mathcal{F}) = \bigoplus_{d \in \mathbb{Z}} \Gamma(\mathbb{P}^n_A, \mathcal{F}(d)) . $$ {#eq:qcoh-gamma-star}
 A form $F \in S_e$ is a section of $\mathcal{O}(e)$, and $s \mapsto s \otimes F$ maps $\Gamma(\mathbb{P}, \mathcal{F}(d))$ to $\Gamma(\mathbb{P}, \mathcal{F}(d + e))$. So $\Gamma_\ast(\mathcal{F})$ is a graded $S$-module. By @thm:qcoh-sections $\Gamma_\ast(\mathcal{O}) = S$ for $n \ge 1$.
 
-::: theorem thm:qcoh-gamma-star (Each quasi-coherent sheaf is graded)
+::: theorem thm:qcoh-gamma-star (Each quasi-coherent sheaf is graded) {lean="none: the statement uses the sheaf on Proj of a graded module, which this library has not stated yet"}
 Let $\mathcal{F}$ be a quasi-coherent sheaf on $\mathbb{P}^n_A$, for any ring $A$ and $n \ge 0$. The sheaf of the graded module $\Gamma_\ast(\mathcal{F})$ is isomorphic to $\mathcal{F}$.
 :::
 

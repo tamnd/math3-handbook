@@ -10,6 +10,9 @@ We now have all parts: the list of diagrams, a root system for each of them, and
 An **exceptional Lie algebra** is a simple Lie algebra over $\mathbb{C}$ of finite dimension whose root system has the type $E_6$, $E_7$, $E_8$, $F_4$ or $G_2$. For these types we write $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ and $\mathfrak{g}_2$ for the algebra $L(C)$ of the Cartan matrix $C$.
 :::
 
+::: lean def:dynk-exceptional
+:::
+
 By @thm:dynk-serre the five algebras $L(C)$ are semisimple with the given irreducible root system. By @thm:rsys-simple-irreducible they are simple. So exceptional Lie algebras exist, and in this book their existence rests on Serre's theorem.
 
 ## The theorem

@@ -1,7 +1,7 @@
 ---
 title: Diện tích mặt
 source: content/N2-multivariable-calculus/14-surfaces/03-surf-area.md
-source_hash: "3a5955c4"
+source_hash: "9b4d3c19"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vậy ảnh của hình chữ nhật nhỏ có diện tích gần với $\lVert 
 Cho $\mathbf{r}$ là một mảnh mặt chính quy với miền tham số $D$, và cho $S = \mathbf{r}(D)$. **Diện tích mặt** của $S$ là
 $$ \operatorname{area}(S) = \iint_D \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, dA . $$ {#eq:surf-area}
 Ta viết $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, du \, dv$ cho [phần tử diện tích]{.idx}. Diện tích của một mặt gồm hữu hạn mảnh có các ảnh chỉ gặp nhau dọc theo các cạnh của chúng là tổng diện tích của các mảnh.
+:::
+
+::: lean def:surface-area
 :::
 
 Hàm dưới dấu tích phân liên tục trên miền đóng và bị chặn $D$, nên tích phân tồn tại theo Chương 10. Trong @sec:surf-reparametrization, ta chứng minh rằng diện tích không phụ thuộc vào mảnh chính quy mà ta dùng cho $S$. Với một mảnh phẳng $\mathbf{r}(u, v) = (u, v, 0)$, ta được $\mathbf{N} = (0, 0, 1)$ và diện tích của $D$, đúng như phải thế.
@@ -43,6 +46,9 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 
 ::: proof
 Theo @eq:surf-graph-normal, đồ thị có $\mathbf{N} = (-f_x, -f_y, 1)$, với độ dài $\sqrt{f_x^2 + f_y^2 + 1}$.
+:::
+
+::: lean prop:graph-surface-area
 :::
 
 Thừa số $\sqrt{1 + f_x^2 + f_y^2}$ ít nhất bằng 1, và nó bằng 1 tại nơi mặt phẳng tiếp xúc nằm ngang. Nó bằng $1 / \cos\alpha$, trong đó $\alpha$ là góc giữa pháp tuyến $\mathbf{N}$ và trục $z$, vì $\mathbf{N} \cdot \mathbf{e}_3 = 1$. Một mảnh nhỏ của một mặt phẳng nghiêng lớn hơn bóng của nó trên mặt phẳng $xy$ theo thừa số này.

@@ -24,6 +24,9 @@ The fixed points are the solutions of $cz^2 + (d - a) z - b = 0$, with $z = \inf
 In the first case let $w = \frac{z - p}{z - \bar{p}}$. Then $T$ becomes an automorphism of $\mathbb{D}$ that fixes $0$, so it is a rotation (@thm:conf-disc-automorphisms). In the second case an element of $\operatorname{PSL}(2, \mathbb{R})$ moves the fixed point to $\infty$. Then $T(z) = \lambda z + b$, and $\lambda = 1$, since $\infty$ is the only fixed point. A map $z \mapsto \mu z$ with $\mu > 0$ makes $b = \pm 1$. In the third case we move the fixed points to $0$ and $\infty$, exchanged by $- 1/z$ if necessary. Then $T(z) = \lambda z$ with $\lambda > 1$, and its matrix has the entries $\sqrt{\lambda}$ and $1/\sqrt{\lambda}$.
 :::
 
+::: lean prop:fuch-trace-types
+:::
+
 For example, $z \mapsto 2z$ is hyperbolic, $z \mapsto z + 1$ is parabolic and $z \mapsto - 1/z$ is elliptic with the fixed point $i$ and $\theta = \pi$. @fig:fuch-types shows how the points move.
 
 ::: figure fig:fuch-types {fig=g6-fuch-types width=1.0}
@@ -34,6 +37,9 @@ The points $T^n(z)$ for one point $z$ in $H$. (a) Elliptic: the points are on a 
 
 ::: definition def:fuch-fuchsian (Fuchsian group)
 A **Fuchsian group** is a subgroup $\Gamma$ of $\operatorname{PSL}(2, \mathbb{R})$ that is discrete: there is a neighbourhood $W$ of $\{ I, - I \}$ in $\operatorname{SL}(2, \mathbb{R}) \subset \mathbb{R}^4$ such that no $\pm M \neq 1$ in $\Gamma$ has a matrix in $W$. The fixed point in $H$ of an elliptic element of $\Gamma$ is an **elliptic point of the Fuchsian group** $\Gamma$. The number of elements of its stabilizer $\Gamma_p$ is its *order*.
+:::
+
+::: lean def:fuch-fuchsian
 :::
 
 By $C(z) = \frac{z - i}{z + i}$ the same words apply to groups of automorphisms of $\mathbb{D}$.
@@ -53,6 +59,9 @@ Let $\Gamma$ satisfy the condition on compact sets. If $\Gamma$ is not discrete,
 
 1. With $K = \{ p \}$ we see that $\Gamma_p$ is finite. In a disc coordinate $w$ at $p$ it is a finite group of rotations $w \mapsto \zeta w$. If it has $m$ elements, the numbers $\zeta$ are the $m$th roots of unity.
 2. Let $K$ be a closed hyperbolic disc round $p$. Only finitely many $g \notin \Gamma_p$ satisfy $gK \cap K \neq \varnothing$. Take a radius $r$ below that of $K$ with $2r < d(p, gp)$ for these $g$. The open disc $U$ with this radius satisfies $gU \cap U = \varnothing$ for all $g \notin \Gamma_p$, and $\Gamma_p$ keeps it.
+:::
+
+::: lean thm:fuch-discrete
 :::
 
 So the elliptic points have no limit point in $H$, and each orbit is a closed set without limit points in $H$. The orbits need not be discrete at infinity. If $\Gamma$ has no elliptic elements, then part 2 says that $\Gamma$ acts by a covering space action (@def:covr-action). Conversely, let $\Gamma$ act on $H$ by a covering space action, and let $V$ be a neighbourhood of $i$ whose images are disjoint. If $\Gamma$ were not discrete, then $g_n i \in V$ for some $g_n \neq 1$. So by @thm:unfm-quotients each hyperbolic Riemann surface is a quotient $H/\Gamma$ by a Fuchsian group without elliptic elements. Section 10.6 shows that each such quotient is a Riemann surface.

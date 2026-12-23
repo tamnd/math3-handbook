@@ -1,7 +1,7 @@
 ---
 title: Đẳng thức hình bình hành
 source: content/N7-functional-analysis/02-hilbert-spaces/02-hilb-parallelogram.md
-source_hash: "8d781c88"
+source_hash: "b1353b11"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Hình bình hành với các cạnh $x = (2, 0)$ và $y = (1, \frac32)$, và cá
 ::: definition def:hilb-parallelogram-law (Đẳng thức hình bình hành)
 Cho $X$ là một không gian định chuẩn trên $\mathbb{K}$. Chuẩn của nó thỏa mãn **đẳng thức hình bình hành** nếu
 $$ \lVert x + y \rVert^2 + \lVert x - y \rVert^2 = 2 \lVert x \rVert^2 + 2 \lVert y \rVert^2 \qquad \text{với mọi } x, y \in X . $$
+:::
+
+::: lean def:hilb-parallelogram-law
 :::
 
 Nếu chuẩn đến từ một tích trong, thì $\lVert x \pm y \rVert^2 = \lVert x \rVert^2 \pm 2 \operatorname{Re} \langle x, y \rangle + \lVert y \rVert^2$. Cộng hai trường hợp dấu lại, các số hạng chứa $\operatorname{Re} \langle x, y \rangle$ triệt tiêu. Vậy chuẩn của mọi không gian tích trong đều thỏa mãn đẳng thức này, với vô hướng thực hay phức. Trong tam giác có các đỉnh $0$, $x$ và $y$, đẳng thức cho độ dài đường trung tuyến kẻ từ $0$:
@@ -45,6 +48,9 @@ Cho $X$ là một không gian định chuẩn trên $\mathbb{K}$. Có một tíc
 Cho $\mathbb{K} = \mathbb{C}$. Nếu chỉ dùng vô hướng thực, $X$ là một không gian định chuẩn thực có chuẩn thỏa mãn đẳng thức này, nên trường hợp thực cho ta dạng $s$. Vì $\lVert i z \rVert = \lVert z \rVert$, công thức của $s$ cho $s(i x, i y) = s(x, y)$. Khi đó $s(x, i y) = s(i (-i x), i y) = s(-i x, y) = -s(i x, y)$, và $s(i x, x) = -s(x, i x) = -s(i x, x)$, nên $s(i x, x) = 0$. Đặt
 $$ \langle x, y \rangle = s(x, y) + i \, s(i x, y) . $$
 Biểu thức này cộng tính và tuyến tính thực theo $y$, vì $s$ có các tính chất đó. Ngoài ra $\langle x, i y \rangle = -s(i x, y) + i \, s(x, y) = i \langle x, y \rangle$, nên nó tuyến tính phức theo $y$. Tiếp theo, $\langle y, x \rangle = s(x, y) + i \, s(x, i y) = s(x, y) - i \, s(i x, y) = \overline{\langle x, y \rangle}$, nên nó tuyến tính liên hợp theo $x$. Cuối cùng $\langle x, x \rangle = s(x, x) = \lVert x \rVert^2$, và số này dương khi $x \ne 0$.
+:::
+
+::: lean thm:hilb-jordan-von-neumann
 :::
 
 Định lý này có một hình ảnh. Trên một mặt phẳng thực, chuẩn của một tích trong có mặt cầu đơn vị là một elip. Vậy một không gian định chuẩn thực là một không gian tích trong đúng khi mặt cầu đơn vị của mọi mặt phẳng qua $0$ là một elip.

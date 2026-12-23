@@ -1,7 +1,7 @@
 ---
 title: "Điểm hình học"
 source: content/G13-schemes/04-fibre-products/08-fpr-geometric.md
-source_hash: "7806b362"
+source_hash: "cb99a978"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $X$ là một lược đồ trên một trường $k$. Nó là một **lư�
 
 Trường $k$ là một phần của định nghĩa. Lược đồ $\operatorname{Spec}\mathbb{C}$ là bất khả quy hình học trên $\mathbb{C}$ nhưng không bất khả quy hình học trên $\mathbb{R}$. Định nghĩa đòi hỏi điều kiện với mọi trường $K$. Ta chứng tỏ rằng $K = \overline{k}$ là đủ. Phần đại số lấy từ G7.
 
-::: lemma lem:fpr-domain (Các miền nguyên trên một trường đóng đại số)
+::: lemma lem:fpr-domain (Các miền nguyên trên một trường đóng đại số) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số, và cho $A$ và $B$ là các $k$-đại số đều là miền nguyên. Khi đó $A \otimes_k B$ là một miền nguyên.
 :::
 
@@ -38,7 +38,7 @@ Cho $k$ là một trường đóng đại số, và cho $A$ và $B$ là các $k$
 Cho $uv = 0$ trong $A \otimes_k B$. Chỉ có hữu hạn phần tử của $A$ và $B$ xuất hiện trong $u$ và $v$. Chúng sinh ra các đại số con $A_0$ và $B_0$, và $A_0 \otimes_k B_0 \to A \otimes_k B$ là đơn ánh, vì các môđun trên một trường là phẳng (@prop:injf-projective-flat). Vậy $uv = 0$ trong $A_0 \otimes_k B_0$. Vành này là một miền nguyên theo @cor:avar-tensor-domain. Do đó $u = 0$ hoặc $v = 0$.
 :::
 
-::: proposition prop:fpr-geometric-test (Bao đóng đại số là đủ)
+::: proposition prop:fpr-geometric-test (Bao đóng đại số là đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ trên một trường $k$. Nếu $X_{\overline{k}}$ là bất khả quy thì $X$ là bất khả quy hình học.
 :::
 
@@ -54,7 +54,7 @@ Cho $X$ là một lược đồ trên một trường $k$. Nếu $X_{\overline{k
 
 ## Rút gọn trên một trường hoàn chỉnh
 
-::: proposition prop:fpr-perfect (Các lược đồ rút gọn trên một trường hoàn chỉnh)
+::: proposition prop:fpr-perfect (Các lược đồ rút gọn trên một trường hoàn chỉnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ trên một trường $k$.
 
 1. Nếu $k$ là hoàn chỉnh và $X$ là rút gọn thì $X$ là rút gọn hình học.

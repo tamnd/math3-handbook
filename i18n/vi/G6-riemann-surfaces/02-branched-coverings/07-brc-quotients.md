@@ -1,7 +1,7 @@
 ---
 title: Thương theo các nhóm hữu hạn
 source: content/G6-riemann-surfaces/02-branched-coverings/07-brc-quotients.md
-source_hash: "fae88570"
+source_hash: "e13aa94b"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,6 +89,9 @@ là các tự đẳng cấu của $K$ cấp $7$ và $3$, với $\beta \alpha \be
 Qua $\alpha$, ba đơn thức của $F$ được nhân với $\zeta^{3 + 4}$, $\zeta^{12 + 2}$ và $\zeta^{6 + 1}$, tất cả đều bằng $1$. Qua $\beta$, chúng được hoán vị vòng quanh. Vậy cả hai ánh xạ đều bảo toàn $K$, và chúng là các tự đẳng cấu của $\mathbb{P}^2$ có thu hẹp là các tự đẳng cấu của $K$. Lũy thừa $\alpha^k$ nhân các tọa độ với $\zeta^k$, $\zeta^{4k}$ và $\zeta^{2k}$. Với $k \not\equiv 0 \pmod 7$, đây là ba số phân biệt, nên $\alpha^k \ne 1$, và các điểm bất động của nó trong $\mathbb{P}^2$ là các đường thẳng riêng $(1 : 0 : 0)$, $(0 : 1 : 0)$ và $(0 : 0 : 1)$, đều nằm trên $K$. Tiếp theo, $\beta \alpha \beta^{-1} (x : y : z) = \beta (\zeta z : \zeta^4 x : \zeta^2 y) = (\zeta^4 x : \zeta^2 y : \zeta z)$, và đây là $\alpha^4$, vì $\zeta^{16} = \zeta^2$ và $\zeta^8 = \zeta$. Vậy $\langle \alpha \rangle$ là nhóm con chuẩn tắc trong $\langle \alpha, \beta \rangle$, nhóm này có cấp $7 \cdot 3 = 21$.
 
 Ba điểm bất động của $\alpha$ có nhóm con ổn định $\langle \alpha \rangle$, cấp $7$, và các điểm khác có nhóm con ổn định tầm thường. Vậy @eq:brc-quotient-rh trở thành $4 = 7 (2h - 2 + 3 \cdot \frac{6}{7}) = 14 h + 4$, và $h = 0$. Các điểm bất động của $\beta$ là các điểm với $(y, z, x) = \lambda (x, y, z)$, tức là $(1 : \lambda : \lambda^2)$ với $\lambda^3 = 1$. Vì $F(1, \lambda, \lambda^2) = \lambda + \lambda^5 + \lambda^6$, bằng $3$ khi $\lambda = 1$ và bằng $0$ khi $\lambda = e^{\pm 2 \pi i / 3}$, có hai điểm trong số đó nằm trên $K$. Vậy $4 = 3 (2h - 2 + 2 \cdot \frac{2}{3}) = 6 h - 2$, và $h = 1$.
+:::
+
+::: lean prop:brc-klein-automorphisms
 :::
 
 Nhóm cấp $21$ là một nhóm con của toàn bộ nhóm tự đẳng cấu của $K$. Klein đã chứng tỏ rằng nhóm này có cấp $168$ và đẳng cấu với $\operatorname{PSL}(2, \mathbb{F}_7)$ [@klein1879; @elkies1999], điều mà ta phát biểu không chứng minh. Vì $168 = 84 (3 - 1)$, đường bậc bốn Klein đạt cận Hurwitz, và theo @thm:brc-hurwitz-bound, thương của nó là $\mathbb{P}^1$ với ký hiệu $(0; 2, 3, 7)$.

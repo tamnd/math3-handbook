@@ -1,7 +1,7 @@
 ---
 title: "Nhân nhiệt trên đường tròn"
 source: content/N8-fourier-analysis/04-series-at-work/06-fwrk-heat-kernel.md
-source_hash: "c4a0ea4c"
+source_hash: "ed7d1412"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Nghiệm @eq:fwrk-heat-series nhân các hệ số của $f$ với $e^{-n^2 t}$.
 ::: definition def:fwrk-heat-kernel (Nhân nhiệt trên đường tròn)
 Với $t > 0$, ta gọi hàm sau là **nhân nhiệt trên đường tròn**:
 $$ H_t(\theta) = \sum_{n \in \mathbb{Z}} e^{-n^2 t} e^{in\theta} = 1 + 2 \sum_{n=1}^{\infty} e^{-n^2 t} \cos n\theta . $$ {#eq:fwrk-heat-kernel}
+:::
+
+::: lean def:fwrk-heat-kernel
 :::
 
 Chuỗi hội tụ đều, với các cận $e^{-n^2 t}$, nên $H_t$ liên tục, thực và chẵn. Tích phân từng số hạng cho $\hat H_t(n) = e^{-n^2 t}$. Với $f \in L^1(\mathbb{T})$, sự hội tụ đều cũng cho phép ta tích phân từng số hạng trong

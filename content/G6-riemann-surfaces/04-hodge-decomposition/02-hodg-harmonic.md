@@ -36,6 +36,9 @@ A harmonic function on a compact Riemann surface is constant.
 The real and imaginary parts are harmonic, so let $u$ be real. Since $X$ is compact, $u$ attains its maximum $M$. The set $\{ u = M \}$ is closed and not empty. It is open too: if $u(p) = M$, then the maximum principle (@thm:harm-maximum) in a chart disc at $p$ shows that $u = M$ on this disc. Since $X$ is connected, $u = M$ on $X$.
 :::
 
+::: lean lem:hodg-harmonic-constant
+:::
+
 So on a compact surface a harmonic differential that is $df$ for a global function $f$ is $0$. The harmonic differentials of a compact surface are found through their periods, not through functions.
 
 ## Holomorphic and antiholomorphic parts

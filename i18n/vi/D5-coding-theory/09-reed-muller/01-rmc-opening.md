@@ -1,7 +1,7 @@
 ---
 title: "Ảnh từ Sao Hỏa"
 source: content/D5-coding-theory/09-reed-muller/01-rmc-opening.md
-source_hash: "b9c2e22b"
+source_hash: "f5f528d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ c(x) = \sum_{S} a_S x_S \quad \text{với mọi } x \in \mathbb{F}_2^m . $$ {
 Cho $b \in \mathbb{F}_2^m$. Tích $\prod_{i=1}^{m} (x_i + b_i + 1)$ bằng 1 tại $x = b$ và bằng 0 tại mọi điểm khác. Khai triển tích này, ta được một tổng các đơn thức $x_S$. Mỗi $c$ là tổng của các tích này lấy trên các điểm $b$ có $c(b) = 1$, nên mọi $c$ đều có dạng @eq:rmc-polynomial.
 
 Có $2^m$ tập $S$, nên có $2^{2^m}$ cách chọn các hệ số. Cũng có $2^{2^m}$ hàm. Mỗi hàm đến từ ít nhất một cách chọn, nên nó đến từ đúng một cách chọn.
+:::
+
+::: lean prop:rmc-polynomials
 :::
 
 Vế phải của @eq:rmc-polynomial là một [[multivariate-polynomial-ring|đa thức theo $m$ biến]] có bậc nhiều nhất là 1 theo mỗi biến. Trong chương này, ta gọi một đa thức như vậy là đa thức rút gọn. Như vậy một từ độ dài $2^m$ có một bậc, là bậc của đa thức rút gọn của nó. Chẳng hạn, từ $00011110$ là $x_3 + x_1 x_2$, có bậc 2.

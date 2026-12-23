@@ -8,6 +8,9 @@ title: The dual group
 A character of an LCA group $G$ is a continuous homomorphism $\chi \colon G \to \mathbb{T}$. As a function with complex values it is continuous and satisfies @eq:pont-wave.
 :::
 
+::: lean def:pont-character
+:::
+
 On a finite group every homomorphism is continuous, and these are the characters of A5 and of @def:fagr-character. The group $\mathbb{R}$ also has homomorphisms into $\mathbb{T}$ that are not continuous (@exr:pont-dual-examples).
 
 The product $(\chi \psi)(x) = \chi(x) \psi(x)$ of two characters is a character. The constant function $1$ is the neutral element, and the inverse of $\chi$ is $\overline{\chi}$. So the characters form an abelian group, and we give it a topology. For a compact set $K \subseteq G$ and $\varepsilon > 0$ let
@@ -15,6 +18,9 @@ $$ W(K, \varepsilon) = \{ \chi : |\chi(x) - 1| < \varepsilon \text{ for all } x 
 
 ::: definition def:pont-dual (Dual group)
 The **Pontryagin dual** $\hat G$ of an LCA group $G$ is the group of its characters with the [[compact-open-topology|compact-open topology]] (@def:fsp-compact-open).
+:::
+
+::: lean def:pont-dual
 :::
 
 By @thm:fsp-compact-open-metric this is the topology of uniform convergence on compact sets. The sets $\chi \, W(K, \varepsilon)$ form a base of neighbourhoods of $\chi$, since $|\chi \psi - \chi| = |\psi - 1|$. The group operations are continuous, because $|\chi \psi - \chi' \psi'| \le |\chi - \chi'| + |\psi - \psi'|$ and $|\overline{\chi} - \overline{\chi'}| = |\chi - \chi'|$. So $\hat G$ is a topological group, and it is Hausdorff by @prop:fsp-hausdorff.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý lấy mẫu"
 source: content/N8-fourier-analysis/07-poisson-summation/06-psum-sampling.md
-source_hash: "13a49d26"
+source_hash: "83cba95f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trong mục này $f \in L^2(\mathbb{R})$, và $\hat f$ là biến đổi $\mathc
 
 ::: definition def:psum-band-limited (Hàm có băng tần giới hạn)
 Cho $W > 0$. Một hàm $f \in L^2(\mathbb{R})$ là **hàm có băng tần giới hạn** trong $[-\frac W2, \frac W2]$ nếu $\hat f(\xi) = 0$ với hầu hết mọi $\xi$ có $|\xi| > \frac W2$. Tốc độ gọi là **tốc độ Nyquist** của $f$ là số $W \ge 0$ nhỏ nhất có tính chất này.
+:::
+
+::: lean def:psum-band-limited
 :::
 
 Tốc độ Nyquist bằng hai lần tần số cao nhất trong $f$, và nó đếm số mẫu trên một đơn vị thời gian. Ta dùng cùng từ này cho một tổng hữu hạn các sóng $\cos 2\pi\nu x$ và $\sin 2\pi\nu x$. Một tổng như vậy không nằm trong $L^2(\mathbb{R})$, nhưng có thể đọc ra các tần số của nó, và tốc độ Nyquist của nó bằng hai lần tần số lớn nhất.

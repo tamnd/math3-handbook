@@ -1,7 +1,7 @@
 ---
 title: "Mọi phương trình với hệ số hằng"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/05-pfs-malgrange.md
-source_hash: "ff027c5f"
+source_hash: "157b3842"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\lambda_0, \dots, \lambda_m$ là các số thực khác nhau và $a_j = \pr
 
 ::: proof
 Cho $Q$ là một đa thức bậc không quá $m$. Khi đó $Q(\lambda) = \sum_j Q(\lambda_j) \prod_{l \ne j} \frac{\lambda - \lambda_l}{\lambda_j - \lambda_l}$, vì cả hai vế có bậc không quá $m$ và bằng nhau tại $m + 1$ điểm. Hệ số của $\lambda^m$ ở vế phải là $\sum_j a_j Q(\lambda_j)$. Lấy $Q(\lambda) = \lambda^q$.
+:::
+
+::: lean lem:pfs-weights
 :::
 
 ## Định lý

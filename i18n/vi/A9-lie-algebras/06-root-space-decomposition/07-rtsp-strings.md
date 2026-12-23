@@ -1,7 +1,7 @@
 ---
 title: "Dây nghiệm"
 source: content/A9-lie-algebras/06-root-space-decomposition/07-rtsp-strings.md
-source_hash: "4bcfacfb"
+source_hash: "eb9edc76"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Chứng minh cuối cùng dùng các bội của một nghiệm $\alpha$. Bây g
 
 ::: definition def:rtsp-string (Dây nghiệm)
 Cho $\alpha, \beta \in \Phi$ với $\beta \neq \pm\alpha$. **Dây nghiệm** của $\beta$ dọc theo $\alpha$ là tập các nghiệm có dạng $\beta + i\alpha$ với $i \in \mathbb{Z}$.
+:::
+
+::: lean def:rtsp-string
 :::
 
 Theo @thm:rtsp-dim-one không có $\beta + i\alpha$ nào bằng $0$, vì $\beta$ không phải là một bội của $\alpha$.
@@ -34,6 +37,9 @@ Cho $K$ là tổng của các không gian $L_{\beta + i\alpha}$ với $i \in \ma
 3. Lấy một trị riêng của $h$ trên $V(m)$ khác $m$. Theo @eq:sltw-action phần tử $e$ đưa không gian riêng của nó lên toàn bộ không gian riêng của trị riêng lớn hơn kế tiếp, vì thừa số ở đó khác $0$. Nếu $\alpha + \beta$ là một nghiệm, thì trị riêng của $L_\beta$ không phải là trị riêng lớn nhất. Vậy $\operatorname{ad} e_\alpha$ đưa $L_\beta$ lên toàn bộ $L_{\alpha + \beta}$.
 :::
 
+::: lean prop:rtsp-string
+:::
+
 Số các nghiệm trong dây là $r + q + 1 = m + 1$. Với $\mathfrak{sl}_3$, $\alpha = \varepsilon_1 - \varepsilon_2$ và $\beta = \varepsilon_2 - \varepsilon_3$, dây là $\beta, \alpha + \beta$. Vậy $r = 0$, $q = 1$ và $\beta(h_\alpha) = -1$, đây là giá trị của $h_2 - h_3$ tại $\operatorname{diag}(1, -1, 0)$.
 
 @fig:rtsp-string cho thấy một dây dài hơn. Nó xuất hiện trong một đại số Lie có số chiều $14$, gọi là $G_2$. Trong hình các nghiệm của nó có hai nghiệm $\alpha_1$ và $\alpha_2$ sao cho dây của $\alpha_2$ dọc theo $\alpha_1$ có bốn nghiệm.
@@ -48,6 +54,9 @@ Cho $\alpha, \beta \in \Phi$. Khi đó $\beta(h_\alpha) \in \mathbb{Z}$, và $\b
 
 ::: proof
 Với $\beta = \pm\alpha$ số này là $\pm2$, và $\beta - \beta(h_\alpha)\alpha = -\beta$ là một nghiệm. Với $\beta \neq \pm\alpha$ số này là $r - q$, và $\beta - (r - q)\alpha$ nằm trong dây, vì $-r \leq q - r \leq q$.
+:::
+
+::: lean cor:rtsp-reflection-closed
 :::
 
 Trong dây, nghiệm $\beta + i\alpha$ đi đến $\beta + (q - r - i)\alpha$. Vậy ánh xạ $\gamma \mapsto \gamma - \gamma(h_\alpha)\alpha$ đảo ngược mỗi dây. Trong $V(m)$ đây là tính đối xứng giữa các trị riêng $k$ và $-k$.

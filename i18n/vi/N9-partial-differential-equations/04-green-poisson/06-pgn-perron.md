@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Perron"
 source: content/N9-partial-differential-equations/04-green-poisson/06-pgn-perron.md
-source_hash: "faae3075"
+source_hash: "d579b83b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Họ này khác rỗng, vì hằng số $m$ thuộc về nó. Nếu bài toán D
 Nghiệm Perron ứng với dữ kiện $g$ là hàm
 $$ u_g(x) = \sup \{ v(x) : v \in S_g \} , \qquad x \in U . $$ {#eq:pgn-perron}
 Việc dựng một hàm điều hòa dưới dạng một cận trên đúng như vậy là **phương pháp Perron**.
+:::
+
+::: lean def:pgn-perron
 :::
 
 Theo phép so sánh với hằng số $M$, mỗi $v \in S_g$ thỏa mãn $v \le M$. Vậy cận trên đúng là hữu hạn, và $m \le u_g \le M$.
@@ -50,6 +53,9 @@ Các giới hạn của $u_g$ tại biên có thể sai, như mục sau cho th�
 
 ::: definition def:pgn-regular (Điểm biên chính quy)
 Cho $U$ là một tập mở bị chặn. Một điểm $x_0 \in \partial U$ là một **điểm biên chính quy** nếu $u_g(x) \to g(x_0)$ khi $x \to x_0$, $x \in U$, với mọi $g$ liên tục trên $\partial U$.
+:::
+
+::: lean def:pgn-regular
 :::
 
 Có một phép thử tính chính quy chỉ dùng một hàm so sánh. Một *hàm chắn* tại $x_0$ là một hàm $\beta$ liên tục trên $\bar U$ và điều hòa trên trên $U$, với $\beta(x_0) = 0$ và $\beta > 0$ trên $\bar U \setminus \{x_0\}$.

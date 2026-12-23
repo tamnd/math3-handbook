@@ -12,6 +12,9 @@ $$ L(D) = \{ f : f \text{ is a nonzero meromorphic function on } X \text{ with }
 Its dimension as a complex vector space is written $l(D)$.
 :::
 
+::: lean def:divl-space
+:::
+
 Let $D = \sum_p n_p \, p$. A function $f \neq 0$ lies in $L(D)$ if $\operatorname{ord}_p f \geq - n_p$ for each $p$. Where $n_p > 0$, a pole of order at most $n_p$ is allowed. Where $n_p < 0$, a zero of order at least $- n_p$ is required. At all other points $f$ must be holomorphic. Since $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ when $f$, $g$ and $f + g$ are not $0$, $L(D)$ is a vector space. If $D \leq E$, then $L(D) \subseteq L(E)$. For $D = 0$ it consists of the holomorphic functions, so $L(0) = \mathbb{C}$ and $l(0) = 1$.
 
 ::: theorem thm:divl-dimension-bound (First bounds for l(D)) {lean="none: the proof needs that a principal divisor has degree 0, which rests on the degree of a holomorphic map that Mathlib does not have"}
@@ -97,6 +100,9 @@ Output: the pairs $(i, j)$ for which the functions $x^i y^j$ form a basis of $L(
 2. If $m$ is odd and $m \geq 2g + 1$, output $((m - 2g - 1)/2, 1)$.
 :::
 
+::: lean alg:divl-basis
+:::
+
 In step 2 no pair is output for the odd $m < 2g + 1$. These are the $g$ numbers $1, 3, \dots, 2g - 1$, the gaps in the list of pole orders. The function `Basis` of the Go package `divisors` carries this out.
 
 ```go file=examples/G6/divisors/divisors.go region=basis
@@ -135,6 +141,9 @@ Output: the divisor, as a list of points with orders.
 3. For each root $r$ of $G$ of multiplicity $m$: if $h(r) \neq 0$, add $m$ to the orders at both points $(r, \pm \sqrt{h(r)})$. If $h(r) = 0$, add $2m$ to the order at $(r, 0)$.
 4. For each root $r$ of $N_1 = a_1^2 - b_1^2 h$ of multiplicity $k$: add $k$ to the order at $(r, - a_1(r)/b_1(r))$.
 5. Output the points of steps 3 and 4 with their orders, and $\infty$ with the order $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, where a zero polynomial is left out of the maximum.
+:::
+
+::: lean alg:divl-divisor
 :::
 
 The program computes the greatest common divisors and the multiplicities exactly, and only the roots numerically. For example, $f = x - 1 + y$ on $y^2 = x^5 - 1$ has the norm

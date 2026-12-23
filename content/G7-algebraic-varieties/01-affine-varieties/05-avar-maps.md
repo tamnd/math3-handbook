@@ -12,6 +12,9 @@ $$ \varphi(p) = (f_1(p), \dots, f_m(p)) , \qquad f_1, \dots, f_m \in k[X] , $$
 such that $\varphi(p) \in Y$ for all $p \in X$. For $g \in k[Y]$ the function $\varphi^*g = g \circ \varphi$ on $X$ is the **pullback of functions** along $\varphi$. A polynomial map is an isomorphism if it has an inverse map that is a polynomial map too.
 :::
 
+::: lean def:avar-polynomial-map
+:::
+
 The function $\varphi^*g$ is $p \mapsto g(f_1(p), \dots, f_m(p))$, a polynomial in the $f_i$, so it lies in $k[X]$. The map $\varphi^* : k[Y] \to k[X]$ is a homomorphism of $k$-algebras, since sums and products of functions are formed at each point. It goes in the other direction (@fig:avar-pullback): the map $\varphi$ carries points from $X$ to $Y$, and $\varphi^*$ carries functions from $Y$ to $X$. The coordinate functions $y_1, \dots, y_m$ of $Y$ have the pullbacks $\varphi^*y_i = f_i$. For a second polynomial map $\psi : Y \to Z$,
 $$ (\psi \circ \varphi)^* = \varphi^* \circ \psi^* . $$ {#eq:avar-composition}
 

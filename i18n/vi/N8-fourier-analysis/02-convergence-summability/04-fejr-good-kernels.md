@@ -1,7 +1,7 @@
 ---
 title: "Nhân tốt"
 source: content/N8-fourier-analysis/02-convergence-summability/04-fejr-good-kernels.md
-source_hash: "c584143c"
+source_hash: "4564e238"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một dãy $(K_n)_{n \ge 0}$ các hàm khả tích trên đường tròn là m�
 3. với mọi $\delta \in (0, \pi)$, $\int_{\delta \le |t| \le \pi} |K_n(t)| \, dt \to 0$ khi $n \to \infty$.
 
 Các từ này cũng áp dụng cho một họ $(K_r)_{0 \le r < 1}$, với $r \to 1$ thay cho $n \to \infty$.
+:::
+
+::: lean def:fejr-good-kernel
 :::
 
 Nếu mọi $K_n \ge 0$ thì tính chất 2 suy ra từ tính chất 1 với $A = 1$.

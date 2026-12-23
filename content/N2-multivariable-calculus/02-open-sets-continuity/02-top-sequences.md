@@ -8,6 +8,9 @@ A sequence $(\mathbf{x}_k)$ of points of $\mathbb{R}^n$ gives a point $\mathbf{x
 A sequence $(\mathbf{x}_k)$ of points of $\mathbb{R}^n$ converges to $\mathbf{a} \in \mathbb{R}^n$, and we write $\mathbf{x}_k \to \mathbf{a}$, if for each $\varepsilon > 0$ there is an $N$ such that $\lVert \mathbf{x}_k - \mathbf{a} \rVert < \varepsilon$ for all $k \ge N$.
 :::
 
+::: lean def:top-sequence-limit
+:::
+
 In words, the distance $\lVert \mathbf{x}_k - \mathbf{a} \rVert$ tends to 0, and the points are eventually inside each ball $B(\mathbf{a}, \varepsilon)$. The proof of N1 (@thm:limit-unique) shows that the limit is unique: two limits $\mathbf{a}$ and $\mathbf{b}$ give $\lVert \mathbf{a} - \mathbf{b} \rVert \le \lVert \mathbf{a} - \mathbf{x}_k \rVert + \lVert \mathbf{x}_k - \mathbf{b} \rVert \to 0$. By @thm:norms-equivalent, the max norm or the 1-norm gives the same convergent sequences and the same limits.
 
 ::: proposition prop:coordinatewise-convergence (Convergence coordinate by coordinate)
@@ -45,6 +48,9 @@ Let $A \subseteq \mathbb{R}^n$.
 2. By part 1, the limits of convergent sequences of $A$ are the points of $\overline{A}$. They all lie in $A$ exactly when $\overline{A} \subseteq A$, that is, when $A = \overline{A}$. By @prop:top-interior-closure this means that $A$ is closed.
 :::
 
+::: lean prop:top-closed-sequences
+:::
+
 For example, the unit sphere $\{\mathbf{x} : \lVert \mathbf{x} \rVert = 1\}$ is closed. If $\lVert \mathbf{x}_k \rVert = 1$ and $\mathbf{x}_k \to \mathbf{a}$, then $\lVert \mathbf{x}_k \rVert \to \lVert \mathbf{a} \rVert$ by the reverse triangle inequality (@exr:rn-reverse-triangle), so $\lVert \mathbf{a} \rVert = 1$. In the same way each set $\{\mathbf{x} : \mathbf{a} \cdot \mathbf{x} = b\}$ is closed, so hyperplanes are closed. The set $\{(x, y) : 0 < x \le 1\}$ is not closed: the points $(1/k, 0)$ lie in it, and their limit $(0, 0)$ does not.
 
 ## Cauchy sequences
@@ -57,6 +63,9 @@ Each Cauchy sequence in $\mathbb{R}^n$ converges.
 
 ::: proof
 By @eq:rn-coordinate-bound, $|x_{k,i} - x_{l,i}| \le \lVert \mathbf{x}_k - \mathbf{x}_l \rVert$, so each coordinate sequence $(x_{k,i})_k$ is a Cauchy sequence of numbers. By the Cauchy criterion of N1 (@thm:cauchy-criterion) it converges to some $a_i$. By @prop:coordinatewise-convergence, $\mathbf{x}_k \to (a_1, \dots, a_n)$.
+:::
+
+::: lean prop:top-cauchy-complete
 :::
 
 Chapter 8 uses this proposition to find the inverse of a map as the limit of a sequence of approximations, without knowing the limit in advance.

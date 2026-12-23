@@ -1,7 +1,7 @@
 ---
 title: Cực trị trên một đường cong
 source: content/N2-multivariable-calculus/09-lagrange/01-lag-curve.md
-source_hash: "40b31682"
+source_hash: "aea8a36b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Chương 7 đã tìm giá trị lớn nhất và nhỏ nhất của một hàm t
 
 ::: definition def:constrained-extremum (Cực trị có điều kiện)
 Cho $S$ là một tập con của $\mathbb{R}^n$, $f$ là một hàm thực xác định trên một tập chứa $S$, và $\mathbf{a}$ là một điểm của $S$. Khi đó $f$ có cực đại địa phương trên $S$ tại $\mathbf{a}$ nếu tồn tại $r > 0$ sao cho $f(\mathbf{x}) \le f(\mathbf{a})$ với mọi $\mathbf{x}$ thuộc $S \cap B(\mathbf{a}, r)$. Một cực tiểu địa phương trên $S$ thì có $f(\mathbf{x}) \ge f(\mathbf{a})$ thay vào đó. Cả hai đều là **cực trị có điều kiện**. Khi $S$ là tập $\{\mathbf{x} : g(\mathbf{x}) = c\}$, ta gọi $g(\mathbf{x}) = c$ là ràng buộc.
+:::
+
+::: lean def:constrained-extremum
 :::
 
 Các từ địa phương và toàn cục giữ nguyên nghĩa của chúng từ Chương 7. Một cực đại toàn cục trên $S$ có $f(\mathbf{x}) \le f(\mathbf{a})$ với mọi $\mathbf{x}$ thuộc $S$, và nó cũng là một cực đại địa phương trên $S$.

@@ -1,7 +1,7 @@
 ---
 title: Toán tử Fredholm và chỉ số
 source: content/N7-functional-analysis/09-compact-fredholm/07-fred-index.md
-source_hash: "095dfaf1"
+source_hash: "04d4c478"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,9 +18,15 @@ Trái: phép dịch phải $S$ biến $e_n$ thành $e_{n+1}$. Hạt nhân của 
 Cho $X$ và $Y$ là các không gian Banach. Một toán tử $F \in B(X, Y)$ là một **toán tử Fredholm** nếu hạt nhân $\ker F$ của nó hữu hạn chiều và ảnh $\operatorname{ran} F$ của nó có đối chiều hữu hạn trong $Y$.
 :::
 
+::: lean def:fred-operator
+:::
+
 ::: definition def:fred-index (Chỉ số)
 Đối hạt nhân của $F \in B(X, Y)$ là không gian thương $\operatorname{coker} F = Y / \operatorname{ran} F$. **Chỉ số của toán tử Fredholm** $F$ là
 $$ \operatorname{ind} F = \dim \ker F - \dim \operatorname{coker} F . $$
+:::
+
+::: lean def:fred-index
 :::
 
 Đối chiều trong định nghĩa là số chiều của đối hạt nhân như một không gian vectơ, không kèm tôpô nào. Bổ đề sau chỉ ra rằng khi đó ảnh là đóng.
@@ -31,6 +37,9 @@ Cho $X$ và $Y$ là các không gian Banach, và cho $F \in B(X, Y)$ có ảnh v
 
 ::: proof
 Lấy $y_1, \dots, y_c \in Y$ mà các lớp của chúng tạo thành một cơ sở của $Y / \operatorname{ran} F$. Hạt nhân của $F$ đóng, nên $X / \ker F$ là một không gian Banach (@thm:bsp-quotient-banach), và $F$ cảm sinh trên nó một toán tử bị chặn đơn ánh $\tilde F$, với $\tilde F(x + \ker F) = F x$. Định nghĩa $\Phi \colon (X / \ker F) \times \mathbb{K}^c \to Y$ bởi $\Phi(\xi, a) = \tilde F \xi + \sum_i a_i y_i$, với chuẩn $\lVert \xi \rVert + \sum_i |a_i|$ trên tích. Ánh xạ $\Phi$ bị chặn, tuyến tính và song ánh. Theo @thm:omap-bounded-inverse, nghịch đảo của nó bị chặn. Vậy $\operatorname{ran} F = \Phi \big( (X / \ker F) \times \{0\} \big)$ là nghịch ảnh của một tập đóng qua ánh xạ bị chặn $\Phi^{-1}$, và nó đóng.
+:::
+
+::: lean lem:fred-closed-range
 :::
 
 Vậy đối hạt nhân của một toán tử Fredholm là một không gian định chuẩn hữu hạn chiều. Sau đây là các ví dụ đầu tiên.
@@ -47,6 +56,9 @@ Trên $\ell^p$, với $1 \le p \le \infty$, phép dịch phải $S$ là một to
 Toán tử $S$ là đơn ánh, và ảnh của nó là tập các $x$ với $x_1 = 0$. Ảnh này là hạt nhân của $x \mapsto x_1$, nên nó có đối chiều $1$. Toán tử $S^*$ là toàn ánh, vì $S^* S = I$, và hạt nhân của nó là tập các $x$ với $x_k = 0$ khi $k \ge 2$, được sinh bởi $e_1$.
 :::
 
+::: lean prop:fred-shift-index
+:::
+
 ## Tích và các thay đổi nhỏ
 
 ::: proposition prop:fred-index-product (Chỉ số của một tích)
@@ -59,12 +71,18 @@ $$ \dim \operatorname{coker} (G F) = \dim \operatorname{coker} G + \dim \operato
 Cả hai số chiều đều hữu hạn, và hiệu của chúng là $\operatorname{ind} F + \operatorname{ind} G$.
 :::
 
+::: lean prop:fred-index-product
+:::
+
 ::: proposition prop:fred-open (Các toán tử Fredholm tạo thành một tập mở)
 Cho $X$ và $Y$ là các không gian Banach, và cho $F \in B(X, Y)$ là một toán tử Fredholm. Có một $\delta > 0$ sao cho mỗi $G \in B(X, Y)$ với $\lVert G - F \rVert < \delta$ là một toán tử Fredholm với $\operatorname{ind} G = \operatorname{ind} F$.
 :::
 
 ::: proof
 Viết $X = \ker F \oplus X_1$ với $X_1$ đóng (@prop:hahn-finite-complemented), và $Y = \operatorname{ran} F \oplus Y_1$ với $\dim Y_1 = \dim \operatorname{coker} F$. Với $G \in B(X, Y)$, định nghĩa $\Phi_G \colon X_1 \times Y_1 \to Y$ bởi $\Phi_G(x, y) = G x + y$. Ánh xạ $\Phi_F$ bị chặn và song ánh, nên nó có nghịch đảo bị chặn theo @thm:omap-bounded-inverse. Ngoài ra $\lVert \Phi_G - \Phi_F \rVert \le \lVert G - F \rVert$. Như trong chứng minh của @cor:cmap-invertible-open, $\Phi_G = \Phi_F \big( I - \Phi_F^{-1} (\Phi_F - \Phi_G) \big)$ khả nghịch nếu $\lVert G - F \rVert < \delta = 1 / \lVert \Phi_F^{-1} \rVert$. Cố định một $G$ như vậy, và cho $\iota$ là phép bao hàm từ $X_1$ vào $X$. Khi đó $G \iota$ là đơn ánh, và ảnh $G(X_1) = \Phi_G(X_1 \times \{0\})$ của nó có phần bù $Y_1$. Vậy $G \iota$ là Fredholm với chỉ số $-\dim Y_1 = -\dim \operatorname{coker} F$. Ảnh của $G$ chứa $G(X_1)$, nên nó có đối chiều hữu hạn. Hạt nhân của $G$ chỉ giao $X_1$ tại $0$, nên $\dim \ker G \le \dim \ker F$. Do đó $G$ là Fredholm. Theo ví dụ 3 ở trên, $\iota$ có chỉ số $-\dim \ker F$. Theo @prop:fred-index-product, $\operatorname{ind} G = \operatorname{ind} (G \iota) - \operatorname{ind} \iota = \operatorname{ind} F$.
+:::
+
+::: lean prop:fred-open
 :::
 
 ::: theorem thm:fred-index-stable (Nhiễu compact không làm đổi chỉ số)
@@ -77,6 +95,9 @@ $$ G F = I - P_1 , \qquad F G = I - P_2 , $$
 trong đó $P_1$ là phép chiếu từ $X$ lên $\ker F$ dọc theo $X_1$, và $P_2 = I - Q$. Cả hai đều có hạng hữu hạn. Vậy $G (F + T) = I - T_1$ và $(F + T) G = I - T_2$ với $T_1 = P_1 - G T$ và $T_2 = P_2 - T G$ compact (@prop:fred-ideal). Bây giờ $\ker (F + T) \subseteq \ker (I - T_1)$, một không gian hữu hạn chiều theo @thm:fred-riesz. Và $\operatorname{ran} (F + T) \supseteq \operatorname{ran} (I - T_2)$, một không gian con có đối chiều hữu hạn theo @prop:fred-solvability. Vậy $F + T$ là Fredholm.
 
 Điều này cũng đúng với $F + t T$ khi $0 \le t \le 1$. Hàm $t \mapsto \operatorname{ind} (F + t T)$ là hằng địa phương trên $[0, 1]$, theo @prop:fred-open, vì $\lVert (F + s T) - (F + t T) \rVert = |s - t| \lVert T \rVert$. Khi đó tập các $t$ mà tại đó hàm nhận giá trị $\operatorname{ind} F$ vừa mở vừa đóng trong $[0, 1]$, và nó chứa $0$. Vì $[0, 1]$ liên thông, tập này là toàn bộ $[0, 1]$.
+:::
+
+::: lean thm:fred-index-stable
 :::
 
 Chứng minh chứa cả hai nửa của định lý Atkinson: một toán tử $F \in B(X, Y)$ là Fredholm khi và chỉ khi có một $G \in B(Y, X)$ sao cho $G F - I$ và $F G - I$ compact. Đoạn đầu dựng $G$ cho một toán tử Fredholm $F$, rồi chỉ ra, với $T = 0$, rằng một $G$ như vậy buộc $F$ là Fredholm. Với $F = I$, định lý lại cho ta biết $I - T$ có chỉ số $0$.

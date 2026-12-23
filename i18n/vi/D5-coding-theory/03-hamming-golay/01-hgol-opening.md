@@ -1,7 +1,7 @@
 ---
 title: "Các quả cầu lấp đầy không gian"
 source: content/D5-coding-theory/03-hamming-golay/01-hgol-opening.md
-source_hash: "f2802497"
+source_hash: "f7199d76"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một mã sửa được $t$ lỗi có các quả cầu bán kính $t$ quanh cá
 
 ::: definition def:hgol-perfect (Mã hoàn hảo)
 Cho $A$ là một bảng chữ cái có $q$ chữ cái và cho $0 \le t \le n$. Một mã khối $C \subseteq A^n$ là một **mã hoàn hảo** bán kính $t$ khi mọi từ của $A^n$ nằm trong quả cầu $B(c, t)$ của đúng một từ mã $c$.
+:::
+
+::: lean def:hgol-perfect
 :::
 
 Mã $[7, 4, 3]$ của A1 có tính chất này với $t = 1$. Mười sáu quả cầu của nó không giao nhau, vì $d = 3$. Mỗi quả cầu có $1 + 7 = 8$ từ, và $16 \cdot 8 = 128 = 2^7$, nên không từ nào bị bỏ sót (@fig:hgol-tiling).

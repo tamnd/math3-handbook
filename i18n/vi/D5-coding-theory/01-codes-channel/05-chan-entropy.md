@@ -1,7 +1,7 @@
 ---
 title: "Hàm entropy và thể tích của một quả cầu"
 source: content/D5-coding-theory/01-codes-channel/05-chan-entropy.md
-source_hash: "57815352"
+source_hash: "2bc9a775"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Trên kênh nhị phân đối xứng, nhiễu $z$ có khoảng $pn$ chữ số 
 $$ h(x) = -x \log_2 x - (1 - x) \log_2 (1 - x) \quad (0 \le x \le 1) , $$
 với $0 \log_2 0 = 0$. Với một số nguyên $q \ge 2$, **hàm entropy q-phân** là
 $$ h_q(x) = x \log_q (q - 1) - x \log_q x - (1 - x) \log_q (1 - x) \quad (0 \le x \le 1) . $$
+:::
+
+::: lean def:chan-entropy
 :::
 
 Vậy $h_2 = h$, với $h(0.01) = 0.0808$, $h(0.1) = 0.4690$ và $h(1/2) = 1$. Mathlib dùng lôgarit tự nhiên: `Real.binEntropy` là $h \ln 2$ và `Real.qaryEntropy q` là $h_q \ln q$.
@@ -27,6 +30,9 @@ $$ h_q'(x) = \log_q \frac{(q - 1)(1 - x)}{x} . $$
 Đạo hàm này dương khi $(q - 1)(1 - x) > x$, tức là khi $x < 1 - 1/q$.
 :::
 
+::: lean prop:chan-entropy-increasing
+:::
+
 @fig:chan-entropy vẽ $h_q$ với $q = 2, 3, 4$.
 
 ::: figure fig:chan-entropy {fig=d5-chan-entropy width=1}
@@ -35,7 +41,7 @@ Các hàm entropy $h_2 = h$, $h_3$ và $h_4$ trên $[0, 1]$. Mỗi hàm tăng đ
 
 ## Thể tích của một quả cầu
 
-::: theorem thm:chan-ball-entropy (Quả cầu và entropy) {lean="none: Mathlib has no estimate of the sums of binomial coefficients by the entropy function; the proof is long"}
+::: theorem thm:chan-ball-entropy (Quả cầu và entropy) {lean="none: Mathlib không có ước lượng cho tổng các hệ số nhị thức bằng hàm entropy; chứng minh dài"}
 Cho $q \ge 2$ và $n \ge 1$, và cho $r$ là một số nguyên với $0 \le r \le (1 - 1/q) n$. Đặt $x = r/n$. Khi đó
 $$ \frac{1}{n + 1} \, q^{h_q(x) n} \le V_q(n, r) \le q^{h_q(x) n} . $$ {#eq:chan-ball-entropy}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Hình chữ nhật"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/02-psv-rectangles.md
-source_hash: "fad96fb0"
+source_hash: "5b360aa2"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Hai thừa số đầu dương ở bên trong. Vậy màng đứng yên tại n�
 
 ::: definition def:psv-nodal (Tập nút)
 **Tập nút** của một hàm liên tục $u$ trên một tập mở $U$ là tập các điểm $x \in U$ có $u(x) = 0$.
+:::
+
+::: lean def:psv-nodal
 :::
 
 @fig:psv-square-modes cho thấy bốn thành viên của họ này. Tất cả chúng phát ra cùng một âm, nên âm không xác định tập nút. Cát trên một tấm đang rung tụ lại trên những đường như vậy.

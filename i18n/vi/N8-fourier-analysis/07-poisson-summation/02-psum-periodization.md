@@ -1,7 +1,7 @@
 ---
 title: "Tuần hoàn hóa"
 source: content/N8-fourier-analysis/07-poisson-summation/02-psum-periodization.md
-source_hash: "9256ebef"
+source_hash: "a784d3b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ và trung bình trên đường tròn là $\int_0^1 F$. Với phép đổi biế
 Cho $f \in L^1(\mathbb{R})$. Hàm gọi là **tuần hoàn hóa** của $f$ là hàm có chu kỳ $1$
 $$ f_{\mathrm{per}}(x) = \sum_{n \in \mathbb{Z}} f(x + n) , $$ {#eq:psum-periodization}
 xác định tại mọi $x$ mà chuỗi hội tụ tuyệt đối.
+:::
+
+::: lean def:psum-periodization
 :::
 
 Hàm hộp $f = \mathbf{1}_{[0, 1)}$ có $f_{\mathrm{per}} = 1$ khắp nơi: mỗi $x$ có đúng một $n$ với $x + n \in [0, 1)$. Hàm tam giác $\Lambda(x) = \max(1 - |x|, 0)$ cũng có $\Lambda_{\mathrm{per}} = 1$, vì với $0 \le x < 1$ hai số hạng khác không là $1 - x$ và $x$. Vậy các hàm khác nhau có thể có cùng tuần hoàn hóa.

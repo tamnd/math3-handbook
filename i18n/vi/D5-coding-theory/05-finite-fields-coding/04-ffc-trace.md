@@ -1,7 +1,7 @@
 ---
 title: "Vết"
 source: content/D5-coding-theory/05-finite-fields-coding/04-ffc-trace.md
-source_hash: "c51a70a9"
+source_hash: "ccb63db6"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Vết $\operatorname{Tr} \colon F \to \mathbb{F}_q$ là $\mathbb{F}_q$-tuyến t
 Vết của một ánh xạ tuyến tính phụ thuộc tuyến tính vào ánh xạ đó, và ánh xạ từ $a$ tới phép nhân với $a$ cũng tuyến tính. Vì $a^{q^m} = a$, việc thay $a$ bởi $a^q$ chỉ hoán vị các số hạng của @eq:ffc-trace. Tổng đó là một đa thức bậc $q^{m-1} < q^m$ theo $a$, nên nó không bằng không tại mọi $a$. Một ánh xạ tuyến tính khác không vào một không gian một chiều là toàn ánh. Hạt nhân của nó có số chiều $m - 1$, và mỗi giá trị được nhận trên một lớp kề của hạt nhân.
 :::
 
+::: lean prop:ffc-trace-onto
+:::
+
 Phần tử 1 không nhất thiết có vết khác không. Ta có $\operatorname{Tr}(1) = m$ trong $\mathbb{F}_q$, và số này bằng 0 khi đặc số chia hết $m$, như với $\mathbb{F}_{16}$ trên $\mathbb{F}_2$ (@fig:ffc-trace).
 
 ::: figure fig:ffc-trace {fig=d5-ffc-trace width=0.75}
@@ -37,8 +40,14 @@ Với mọi ánh xạ $\mathbb{F}_q$-tuyến tính $\lambda \colon F \to \mathbb
 Với $a \in F$, đặt $\lambda_a(x) = \operatorname{Tr}(ax)$. Ánh xạ $a \mapsto \lambda_a$ đi từ $F$ vào [[dual-space|không gian đối ngẫu]] của nó trên $\mathbb{F}_q$, và nó tuyến tính. Nếu $a \ne 0$ thì $ax$ chạy qua toàn bộ $F$, nên theo @prop:ffc-trace-onto có một giá trị $\lambda_a(x)$ khác 0. Vậy ánh xạ là đơn ánh. Hai không gian đều có số chiều $m$, nên nó là một song ánh.
 :::
 
+::: lean thm:ffc-trace-functionals
+:::
+
 ::: definition def:ffc-trace-dual (Cơ sở đối ngẫu theo vết)
 Cho $\beta_1, \dots, \beta_m$ là một cơ sở của $F$ trên $\mathbb{F}_q$. Một **cơ sở đối ngẫu theo vết** của nó là một danh sách $\gamma_1, \dots, \gamma_m$ trong $F$ sao cho $\operatorname{Tr}(\gamma_i \beta_j)$ bằng 1 khi $i = j$ và bằng 0 khi $i \ne j$.
+:::
+
+::: lean def:ffc-trace-dual
 :::
 
 ::: proposition prop:ffc-trace-dual (Cơ sở đối ngẫu theo vết tồn tại và duy nhất)
@@ -48,6 +57,9 @@ $$ x = \operatorname{Tr}(\gamma_1 x)\, \beta_1 + \dots + \operatorname{Tr}(\gamm
 
 ::: proof
 Điều kiện nói rằng phiếm hàm $x \mapsto \operatorname{Tr}(\gamma_i x)$ nhận giá trị 1 tại $\beta_i$ và 0 tại các $\beta_j$ khác. Có đúng một phiếm hàm như vậy, là phần tử thứ $i$ của [[dual-basis|cơ sở đối ngẫu]] trong không gian đối ngẫu (@thm:dual-basis). Theo @thm:ffc-trace-functionals, nó đến từ đúng một $\gamma_i$. Song ánh $a \mapsto \lambda_a$ tuyến tính, nên các $\gamma_i$ tạo thành một cơ sở. Giá trị của phiếm hàm đối ngẫu thứ $i$ tại $x$ là tọa độ thứ $i$ của $x$, và đó chính là @eq:ffc-trace-coordinates.
+:::
+
+::: lean prop:ffc-trace-dual
 :::
 
 ::: example ex:ffc-dual-f4 (Cơ sở đối ngẫu theo vết của trường có bốn phần tử)

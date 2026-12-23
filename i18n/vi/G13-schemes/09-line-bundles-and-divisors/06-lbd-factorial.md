@@ -1,7 +1,7 @@
 ---
 title: "Khi hai loại khớp nhau"
 source: content/G13-schemes/09-line-bundles-and-divisors/06-lbd-factorial.md
-source_hash: "9363c0e0"
+source_hash: "32c86f96"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ [D] = \sum_Y v_Y(D)\,Y $$ {#eq:lbd-associated-weil}
 Một **lược đồ phân tích duy nhất địa phương** là một lược đồ có mọi vành địa phương $\mathcal{O}_{X, x}$ là miền phân tích duy nhất.
 :::
 
-::: theorem thm:lbd-factorial (Ước Weil và ước Cartier)
+::: theorem thm:lbd-factorial (Ước Weil và ước Cartier) {lean="none: phát biểu dùng các ước Cartier, mà Mathlib không có"}
 Cho $X$ là một lược đồ Noether nguyên chuẩn tắc.
 
 1. Ánh xạ $D \mapsto [D]$ từ các ước Cartier đến các ước Weil là đơn ánh, và $\operatorname{Pic}(X) \to \operatorname{Cl}(X)$ cũng vậy. Ước $D$ là hữu hiệu khi và chỉ khi $[D]$ là hữu hiệu.
@@ -35,7 +35,7 @@ Nếu $\operatorname{Pic}(X) \to \operatorname{Cl}(X)$ là toàn ánh thì mỗi
 
 Mỗi [[regular-local-ring|vành địa phương chính quy]] là một miền phân tích duy nhất. Đây là một định lý của Auslander và Buchsbaum [@auslanderbuchsbaum1959], và ta không chứng minh nó ở đây. Vậy các ước Weil và các ước Cartier khớp nhau trên mỗi lược đồ Noether nguyên có các vành địa phương chính quy. Với $\mathbb{P}^n$ trên một trường, ta cần ít hơn, vì các $A_i$ là các vành đa thức và một địa phương hóa của một miền phân tích duy nhất cũng là một miền như vậy.
 
-::: corollary cor:lbd-pic-pn (Các phân thớ đường trên không gian xạ ảnh)
+::: corollary cor:lbd-pic-pn (Các phân thớ đường trên không gian xạ ảnh) {lean="none: phát biểu dùng nhóm Picard của một lược đồ, mà Mathlib không có"}
 Cho $k$ là một trường và $n \geq 1$. Khi đó $\operatorname{Pic}(\mathbb{P}^n_k) \cong \mathbb{Z}$, và nhóm này được sinh bởi $\mathcal{O}(1)$.
 :::
 
@@ -47,7 +47,7 @@ Theo @thm:lbd-factorial và @thm:lbd-class-pn, nhóm này là $\mathbb{Z}$ với
 
 Nón bậc hai là ví dụ nhỏ nhất mà hai nhóm khác nhau (@fig:lbd-cone).
 
-::: proposition prop:lbd-cone (Nón bậc hai)
+::: proposition prop:lbd-cone (Nón bậc hai) {lean="none: phát biểu dùng nhóm lớp của một lược đồ, mà thư viện này chưa phát biểu"}
 Cho $k$ là một trường có đặc số bất kỳ, $A = k[u, v, w]/(uv - w^2)$ và $X = \operatorname{Spec} A$. Khi đó $X$ là chuẩn tắc. Đường thẳng $L = V(u, w)$ là một ước nguyên tố với $\operatorname{div} u = 2L$. Lớp của nó sinh ra $\operatorname{Cl}(X) \cong \mathbb{Z}/2$. Nhưng $\operatorname{Pic}(X) = 0$.
 :::
 

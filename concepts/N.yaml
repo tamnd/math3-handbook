@@ -13166,3 +13166,83 @@
   home: N16/10-ergodic-decomposition/08-edc-module
   prerequisites: [conditional-expectation, factor-of-system]
   mathlib: none
+- id: discrete-spectrum
+  term:
+    en: discrete spectrum
+    vi: phổ rời rạc
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/02-essp-parts
+  prerequisites: [spectrum-closed-operator, self-adjoint-operator, eigenvalue]
+  mathlib: none
+- id: essential-spectrum
+  term:
+    en: essential spectrum
+    vi: phổ cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/02-essp-parts
+  prerequisites: [discrete-spectrum, projection-valued-measure]
+  mathlib: none
+- id: weyl-sequence
+  term:
+    en: Weyl sequence
+    vi: dãy Weyl
+  forms:
+    en: [singular Weyl sequence, Weyl sequences]
+    vi: [dãy Weyl kỳ dị]
+  home: N12/08-essential-spectrum/03-essp-weyl-sequences
+  prerequisites: [essential-spectrum, orthonormal]
+  mathlib: none
+- id: relatively-compact-perturbation
+  term:
+    en: relatively compact perturbation
+    vi: nhiễu loạn compact tương đối
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/04-essp-weyl
+  prerequisites: [compact-operator, relatively-bounded-operator]
+  mathlib: none
+- id: weyl-essential-spectrum-theorem
+  term:
+    en: Weyl's theorem on the essential spectrum
+    vi: định lý Weyl về phổ cốt yếu
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/04-essp-weyl
+  prerequisites: [essential-spectrum, relatively-compact-perturbation, weyl-sequence]
+  mathlib: none
+- id: floquet-bloch-decomposition
+  term:
+    en: Floquet-Bloch decomposition
+    vi: phân tích Floquet-Bloch
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/08-essp-periodic
+  prerequisites: [unitary-operator, fourier-series, self-adjoint-operator]
+  mathlib: none
+- id: spectral-band
+  term:
+    en: spectral band
+    vi: dải phổ
+  forms:
+    en: [band, bands, spectral bands]
+    vi: [dải]
+  home: N12/08-essential-spectrum/08-essp-periodic
+  prerequisites: [floquet-bloch-decomposition, spectrum-closed-operator]
+  mathlib: none
+- id: kronig-penney-model
+  term:
+    en: Kronig-Penney model
+    vi: mô hình Kronig-Penney
+  forms:
+    en: []
+    vi: []
+  home: N12/08-essential-spectrum/08-essp-periodic
+  prerequisites: [spectral-band, transfer-matrix]
+  mathlib: none

@@ -14,9 +14,15 @@ Left: the right shift $S$ sends $e_n$ to $e_{n+1}$. Its kernel is $\{0\}$, and i
 Let $X$ and $Y$ be Banach spaces. An operator $F \in B(X, Y)$ is a **Fredholm operator** if its kernel $\ker F$ has finite dimension and its range $\operatorname{ran} F$ has finite codimension in $Y$.
 :::
 
+::: lean def:fred-operator
+:::
+
 ::: definition def:fred-index (Index)
 The cokernel of $F \in B(X, Y)$ is the quotient space $\operatorname{coker} F = Y / \operatorname{ran} F$. The **index of a Fredholm operator** $F$ is
 $$ \operatorname{ind} F = \dim \ker F - \dim \operatorname{coker} F . $$
+:::
+
+::: lean def:fred-index
 :::
 
 The codimension in the definition is the dimension of the cokernel as a vector space, with no topology. The next lemma shows that the range is then closed.
@@ -27,6 +33,9 @@ Let $X$ and $Y$ be Banach spaces, and let $F \in B(X, Y)$ have a range of finite
 
 ::: proof
 Take $y_1, \dots, y_c \in Y$ whose classes form a basis of $Y / \operatorname{ran} F$. The kernel of $F$ is closed, so $X / \ker F$ is a Banach space (@thm:bsp-quotient-banach), and $F$ induces an injective bounded operator $\tilde F$ on it, with $\tilde F(x + \ker F) = F x$. Define $\Phi \colon (X / \ker F) \times \mathbb{K}^c \to Y$ by $\Phi(\xi, a) = \tilde F \xi + \sum_i a_i y_i$, with the norm $\lVert \xi \rVert + \sum_i |a_i|$ on the product. $\Phi$ is bounded, linear and bijective. By @thm:omap-bounded-inverse its inverse is bounded. So $\operatorname{ran} F = \Phi \big( (X / \ker F) \times \{0\} \big)$ is the preimage of a closed set under the bounded map $\Phi^{-1}$, and it is closed.
+:::
+
+::: lean lem:fred-closed-range
 :::
 
 So the cokernel of a Fredholm operator is a normed space of finite dimension. Here are the first examples.
@@ -43,6 +52,9 @@ On $\ell^p$, with $1 \le p \le \infty$, the right shift $S$ is a Fredholm operat
 $S$ is injective, and its range is the set of the $x$ with $x_1 = 0$. This range is the kernel of $x \mapsto x_1$, so it has codimension $1$. $S^*$ is onto, since $S^* S = I$, and its kernel is the set of the $x$ with $x_k = 0$ for $k \ge 2$, spanned by $e_1$.
 :::
 
+::: lean prop:fred-shift-index
+:::
+
 ## The product and small changes
 
 ::: proposition prop:fred-index-product (Index of a product)
@@ -55,12 +67,18 @@ $$ \dim \operatorname{coker} (G F) = \dim \operatorname{coker} G + \dim \operato
 Both dimensions are finite, and the difference is $\operatorname{ind} F + \operatorname{ind} G$.
 :::
 
+::: lean prop:fred-index-product
+:::
+
 ::: proposition prop:fred-open (The Fredholm operators form an open set)
 Let $X$ and $Y$ be Banach spaces, and let $F \in B(X, Y)$ be a Fredholm operator. There is a $\delta > 0$ such that each $G \in B(X, Y)$ with $\lVert G - F \rVert < \delta$ is a Fredholm operator with $\operatorname{ind} G = \operatorname{ind} F$.
 :::
 
 ::: proof
 Write $X = \ker F \oplus X_1$ with $X_1$ closed (@prop:hahn-finite-complemented), and $Y = \operatorname{ran} F \oplus Y_1$ with $\dim Y_1 = \dim \operatorname{coker} F$. For $G \in B(X, Y)$ define $\Phi_G \colon X_1 \times Y_1 \to Y$ by $\Phi_G(x, y) = G x + y$. The map $\Phi_F$ is bounded and bijective, so it has a bounded inverse by @thm:omap-bounded-inverse. Also $\lVert \Phi_G - \Phi_F \rVert \le \lVert G - F \rVert$. As in the proof of @cor:cmap-invertible-open, $\Phi_G = \Phi_F \big( I - \Phi_F^{-1} (\Phi_F - \Phi_G) \big)$ is invertible if $\lVert G - F \rVert < \delta = 1 / \lVert \Phi_F^{-1} \rVert$. Fix such a $G$, and let $\iota$ be the inclusion of $X_1$ into $X$. Then $G \iota$ is injective, and its range $G(X_1) = \Phi_G(X_1 \times \{0\})$ has the complement $Y_1$. So $G \iota$ is Fredholm with index $-\dim Y_1 = -\dim \operatorname{coker} F$. The range of $G$ contains $G(X_1)$, so it has finite codimension. The kernel of $G$ meets $X_1$ only in $0$, so $\dim \ker G \le \dim \ker F$. Thus $G$ is Fredholm. By item 3 above, $\iota$ has the index $-\dim \ker F$. By @prop:fred-index-product, $\operatorname{ind} G = \operatorname{ind} (G \iota) - \operatorname{ind} \iota = \operatorname{ind} F$.
+:::
+
+::: lean prop:fred-open
 :::
 
 ::: theorem thm:fred-index-stable (Compact perturbations keep the index)
@@ -73,6 +91,9 @@ $$ G F = I - P_1 , \qquad F G = I - P_2 , $$
 where $P_1$ is the projection of $X$ onto $\ker F$ along $X_1$, and $P_2 = I - Q$. Both have finite rank. So $G (F + T) = I - T_1$ and $(F + T) G = I - T_2$ with $T_1 = P_1 - G T$ and $T_2 = P_2 - T G$ compact (@prop:fred-ideal). Now $\ker (F + T) \subseteq \ker (I - T_1)$, which has finite dimension by @thm:fred-riesz. And $\operatorname{ran} (F + T) \supseteq \operatorname{ran} (I - T_2)$, which has finite codimension by @prop:fred-solvability. So $F + T$ is Fredholm.
 
 The same holds for $F + t T$ with $0 \le t \le 1$. The function $t \mapsto \operatorname{ind} (F + t T)$ is locally constant on $[0, 1]$, by @prop:fred-open, since $\lVert (F + s T) - (F + t T) \rVert = |s - t| \lVert T \rVert$. The set of the $t$ where it takes the value $\operatorname{ind} F$ is then open and closed in $[0, 1]$, and it contains $0$. Since $[0, 1]$ is connected, it is all of $[0, 1]$.
+:::
+
+::: lean thm:fred-index-stable
 :::
 
 The proof contains both halves of Atkinson's theorem: an operator $F \in B(X, Y)$ is Fredholm if and only if there is a $G \in B(Y, X)$ such that $G F - I$ and $F G - I$ are compact. The first paragraph constructs $G$ for a Fredholm operator $F$, and then shows, with $T = 0$, that such a $G$ forces $F$ to be Fredholm. With $F = I$, the theorem gives again that $I - T$ has the index $0$.

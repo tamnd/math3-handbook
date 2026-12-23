@@ -1,7 +1,7 @@
 ---
 title: Các phiếm hàm cho bởi các hàm
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/01-refl-examples.md
-source_hash: "b998f9b0"
+source_hash: "c38dbeb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Theo @thm:lsp-holder, tích $f g$ khả tích, và $|\varphi_g(f)| \le \lVert g 
 Cho $1 < p < \infty$, và cho $f \in L^p(\mu)$ với $f \ne 0$. Hàm chuẩn hóa của $f$ là
 $$ u_f = \frac{|f|^{p - 1} \operatorname{sgn} f}{\lVert f \rVert_p^{p - 1}} , $$
 trong đó $\operatorname{sgn} f$ bằng $1$, $0$ hoặc $-1$ tại các điểm mà $f$ dương, bằng không hoặc âm.
+:::
+
+::: lean def:refl-norming
 :::
 
 Vì $(p - 1) q = p$, ta có $|u_f|^q = |f|^p / \lVert f \rVert_p^p$ và $f u_f = |f|^p / \lVert f \rVert_p^{p - 1}$. Lấy tích phân, ta được
@@ -44,6 +47,9 @@ Cho $1 < p < \infty$. Khi đó $\lVert u_g \rVert_p = 1$ và $\varphi_g(u_g) = \
 Cho $p = \infty$ và $q = 1$. Khi đó $f = \operatorname{sgn} g$ có $\lVert f \rVert_\infty \le 1$ và $\varphi_g(f) = \int |g| \, d\mu = \lVert g \rVert_1$.
 
 Cho $p = 1$, $q = \infty$, và $0 < c < \lVert g \rVert_\infty$. Tập $A = \{ |g| > c \}$ có $\mu(A) > 0$. Vì $\mu$ là $\sigma$-hữu hạn, $A$ có một tập con $B$ với $0 < \mu(B) < \infty$. Đặt $f = \mu(B)^{-1} \mathbf{1}_B \operatorname{sgn} g$. Khi đó $\lVert f \rVert_1 = 1$ và $\varphi_g(f) = \mu(B)^{-1} \int_B |g| \, d\mu \ge c$. Vậy $\lVert \varphi_g \rVert \ge c$ với mỗi $c < \lVert g \rVert_\infty$.
+:::
+
+::: lean prop:refl-holder-norm
 :::
 
 Vậy $g \mapsto \varphi_g$ bảo toàn chuẩn, và nó là đơn ánh. Với $p = 1$, giả thiết về $\mu$ là cần thiết, và chuẩn không nhất thiết đạt được (@exr:refl-l1-not-attained).

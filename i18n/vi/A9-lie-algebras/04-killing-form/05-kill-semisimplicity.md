@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Cartan cho tính nửa đơn"
 source: content/A9-lie-algebras/04-killing-form/05-kill-semisimplicity.md
-source_hash: "f3f810eb"
+source_hash: "b3e6d726"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $L$ là một đại số Lie trên một trường bất kỳ, và cho $I$ 
 Cho $x \in I$ và $y \in L$, và đặt $\varphi = \operatorname{ad} x \operatorname{ad} y$. Vì $I$ là một iđêan, $\varphi(L) \subseteq I$ và $\operatorname{ad} y(I) \subseteq I$. Vì $I$ là abel, $\operatorname{ad} x(I) = 0$. Vậy $\varphi^2(L) \subseteq \varphi(I) \subseteq \operatorname{ad} x(I) = 0$. Một ánh xạ lũy linh có vết $0$, nên $\kappa(x, y) = 0$.
 :::
 
+::: lean lem:kill-abelian-ideal
+:::
+
 ::: lemma lem:kill-rad-solvable (Căn của dạng Killing giải được)
 Cho $L$ là một đại số Lie trên $k \subseteq \mathbb{C}$. Khi đó $\operatorname{rad} \kappa$ là một iđêan giải được, nên $\operatorname{rad} \kappa \subseteq \operatorname{Rad} L$.
 :::
@@ -26,12 +29,18 @@ Cho $L$ là một đại số Lie trên $k \subseteq \mathbb{C}$. Khi đó $\ope
 Đặt $S = \operatorname{rad} \kappa$. Nó là một iđêan theo @prop:kill-perp-ideal. Theo @prop:kill-ideal-restriction, $\kappa_S$ là thu hẹp của $\kappa$ lên $S$, và thu hẹp này bằng $0$. Vậy $S$ giải được theo @cor:kill-solvable-killing. Theo định nghĩa của $\operatorname{Rad} L$ nó nằm trong $\operatorname{Rad} L$.
 :::
 
+::: lean lem:kill-rad-solvable
+:::
+
 Với $\mathfrak{b}_2$ các số chiều là $2$ và $3$. Nhưng không gian này bằng $0$ khi và chỉ khi không gian kia cũng vậy, và đó là tiêu chuẩn.
 
 ## Tiêu chuẩn
 
 ::: theorem thm:kill-cartan-semisimple (Tiêu chuẩn Cartan cho tính nửa đơn)
 Cho $L \neq 0$ là một đại số Lie trên $k \subseteq \mathbb{C}$. Khi đó $L$ nửa đơn khi và chỉ khi dạng Killing của nó không suy biến (@def:form-nondegenerate).
+:::
+
+::: lean thm:kill-cartan-semisimple
 :::
 
 Định lý này là **tiêu chuẩn Cartan cho tính nửa đơn**.

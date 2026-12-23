@@ -16,6 +16,9 @@ $$ \lVert T \rVert_{\mathrm{HS}}^2 = \sum_n \lVert T u_n \rVert^2 < \infty . $$
 The number $\lVert T \rVert_{\mathrm{HS}} \ge 0$ is the Hilbert-Schmidt norm of $T$.
 :::
 
+::: lean def:cst-hilbert-schmidt
+:::
+
 The sum does not depend on the system $(u_n)$. Let $(v_m)$ be a countable complete orthonormal system of $H_2$. By @thm:hilb-parseval, applied twice, and since a double series of terms $\ge 0$ can be summed in either order,
 $$ \sum_n \lVert T u_n \rVert^2 = \sum_n \sum_m |\langle v_m, T u_n \rangle|^2 = \sum_m \sum_n |\langle T^* v_m, u_n \rangle|^2 = \sum_m \lVert T^* v_m \rVert^2 . $$
 The right side does not depend on $(u_n)$, and $\lVert T^* \rVert_{\mathrm{HS}} = \lVert T \rVert_{\mathrm{HS}}$.
@@ -34,6 +37,9 @@ For part 1, let $x = \sum_n c_n u_n$ with $c_n = \langle u_n, x \rangle$. By con
 For part 2, let $P_N$ be the orthogonal projection onto the span of $u_1, \dots, u_N$. Then $T P_N$ has finite rank. The operator $T - T P_N$ maps $u_n$ to $0$ for $n \le N$ and to $T u_n$ for $n > N$. By part 1, $\lVert T - T P_N \rVert^2 \le \sum_{n > N} \lVert T u_n \rVert^2 \to 0$. So $T$ is compact by @prop:fred-ideal.
 
 For part 3, $T$ is compact, so take the eigenvectors $e_n$ of $T^* T$ from @thm:cst-schmidt, together with a countable complete orthonormal system of $\ker T$. This is a complete orthonormal system of $H_1$. Then $\lVert T e_n \rVert^2 = s_n^2$, and $T$ is $0$ on $\ker T$. If $T$ is self-adjoint, then $s_n(T) = |\mu_n|$.
+:::
+
+::: lean prop:cst-hs-compact
 :::
 
 Conversely, a compact $T$ with $\sum_n s_n^2 < \infty$ is a Hilbert-Schmidt operator, by the same basis.

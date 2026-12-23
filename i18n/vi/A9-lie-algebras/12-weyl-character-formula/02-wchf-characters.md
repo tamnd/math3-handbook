@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng hình thức"
 source: content/A9-lie-algebras/12-weyl-character-formula/02-wchf-characters.md
-source_hash: "46a454c7"
+source_hash: "b24435f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ e^\mu e^\nu = e^{\mu + \nu} . $$
 Với tích này $\mathbb{Z}[\Lambda]$ là một vành giao hoán với $1 = e^0$, vành nhóm của $\Lambda$.
 :::
 
+::: lean def:wchf-group-ring
+:::
+
 Ở đây $e^\mu$ là một ký hiệu, không phải là một giá trị của hàm mũ. Cho $x_i = e^{\omega_i}$. Các trọng cơ bản là một cơ sở của $\Lambda$ (@prop:hwm-lattice-basis). Vậy $e^\mu$ với $\mu = \sum p_i\omega_i$ là đơn thức $x_1^{p_1} \cdots x_\ell^{p_\ell}$. Do đó $\mathbb{Z}[\Lambda]$ là vành các đa thức theo $x_1, \dots, x_\ell$ và các nghịch đảo của chúng. Nó nằm trong trường các hàm hữu tỉ, nên nó là một miền nguyên.
 
 Nhóm Weyl tác động lên vành này bởi $w(e^\mu) = e^{w\mu}$. Mỗi $w$ là một tự đẳng cấu của vành, vì $w(\mu + \nu) = w\mu + w\nu$.
@@ -26,6 +29,9 @@ Nhóm Weyl tác động lên vành này bởi $w(e^\mu) = e^{w\mu}$. Mỗi $w$ l
 Cho $V$ là một $\mathfrak{g}$-môđun hữu hạn chiều. Khi đó **đặc trưng hình thức** của nó là
 $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb{Z}[\Lambda] . $$
 Với $\lambda \in \Lambda^+$ và $\mu \in \Lambda$ ta viết $m_\lambda(\mu) = \dim L(\lambda)_\mu$.
+:::
+
+::: lean def:wchf-formal-character
 :::
 
 Theo @prop:hwm-weights-integral mọi trọng của $V$ đều thuộc $\Lambda$, nên không trọng nào bị mất. Tổng các hệ số của $\operatorname{ch} V$ là $\dim V$.

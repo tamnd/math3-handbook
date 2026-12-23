@@ -1,7 +1,7 @@
 ---
 title: "Phần tử dài nhất"
 source: content/A9-lie-algebras/08-weyl-group/06-wgrp-longest.md
-source_hash: "86a30c88"
+source_hash: "0a0d07b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Theo công thức độ dài không phần tử nào của $W$ dài hơn $N = \l
 
 ::: definition def:wgrp-longest (Phần tử dài nhất)
 Theo định nghĩa, **phần tử dài nhất của nhóm Weyl** đối với $\Delta$ là phần tử $w_0$ của @prop:wgrp-longest.
+:::
+
+::: lean def:wgrp-longest
 :::
 
 Nó gửi buồng cơ bản $C$ đến buồng đối diện $-C$. Vậy cả $N$ gương ngăn cách $C$ với $w_0C$, và một hành lang của một từ ngắn nhất của $w_0$ vượt qua mỗi gương một lần.

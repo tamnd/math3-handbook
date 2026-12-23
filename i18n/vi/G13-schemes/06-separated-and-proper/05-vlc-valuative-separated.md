@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn của tính tách"
 source: content/G13-schemes/06-separated-and-proper/05-vlc-valuative-separated.md
-source_hash: "e41350e8"
+source_hash: "88452dcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một biểu đồ định giá dưới dạng một hình vuông, và ý nghĩa
 
 Nếu $R = K$ thì $j$ là cấu xạ đồng nhất, và $c = a$ là phép nâng duy nhất. Trong trường hợp tổng quát ta đếm các phép nâng. Bổ đề tiếp theo nói rằng số các phép nâng không thay đổi khi ta đổi cơ sở.
 
-::: lemma lem:vlc-lifts (Phép nâng và phép đổi cơ sở)
+::: lemma lem:vlc-lifts (Phép nâng và phép đổi cơ sở) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f' : X' \to S'$ là phép đổi cơ sở của $f : X \to S$ dọc theo $g : S' \to S$, và cho $p : X' \to X$ là phép chiếu. Cho $(a', b')$ là một biểu đồ định giá cho $f'$. Khi đó $(p \circ a', g \circ b')$ là một biểu đồ định giá cho $f$, và $c' \mapsto p \circ c'$ là một song ánh từ các phép nâng của biểu đồ thứ nhất đến các phép nâng của biểu đồ thứ hai.
 :::
 

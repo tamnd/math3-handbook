@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Hermite"
 source: content/N8-fourier-analysis/06-plancherel/04-plch-hermite.md
-source_hash: "013ce67d"
+source_hash: "39a72c4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ H_{n+1}(y) = 2y H_n(y) - 2n H_{n-1}(y) . $$ {#eq:plch-hermite-recurrence}
 ::: definition def:plch-hermite (Các hàm Hermite)
 Với $n \ge 0$, **hàm Hermite** thứ $n$ là
 $$ h_n(x) = H_n(\sqrt{2\pi} \, x) \, e^{-\pi x^2} . $$
+:::
+
+::: lean def:plch-hermite
 :::
 
 Mỗi $h_n$ là một đa thức nhân với một hàm Gauss, nên nó nằm trong $\mathcal{S}(\mathbb{R})$. Với $y = \sqrt{2\pi} \, x$ ta có $\pi x^2 = \frac{y^2}{2}$, nên $h_n(x) = H_n(y) e^{-y^2/2}$, và $h_0(x) = e^{-\pi x^2}$.

@@ -41,6 +41,9 @@ A continuous function $\mathbf{f} \colon K \to \mathbb{R}^m$ on a compact set $K
 Suppose not. Then there is an $\varepsilon > 0$ such that for each $k$ there are points $\mathbf{x}_k, \mathbf{y}_k \in K$ with $\lVert \mathbf{x}_k - \mathbf{y}_k \rVert < 1/k$ and $\lVert \mathbf{f}(\mathbf{x}_k) - \mathbf{f}(\mathbf{y}_k) \rVert \ge \varepsilon$. A subsequence $\mathbf{x}_{k_j}$ converges to some $\mathbf{a} \in K$. Then $\mathbf{y}_{k_j} \to \mathbf{a}$ too, since $\lVert \mathbf{y}_{k_j} - \mathbf{a} \rVert \le 1/k_j + \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$. By continuity at $\mathbf{a}$, both $\mathbf{f}(\mathbf{x}_{k_j})$ and $\mathbf{f}(\mathbf{y}_{k_j})$ tend to $\mathbf{f}(\mathbf{a})$, so their distance tends to 0. This contradicts the bound $\ge \varepsilon$.
 :::
 
+::: lean thm:uniform-continuity-rn
+:::
+
 This is the same proof as for @thm:heine-cantor in N1. The theorem is used in Chapter 10 to prove that continuous functions on a closed box are integrable.
 
 ::: example ex:top-xy-not-uniform (A continuous function that is not uniformly continuous)

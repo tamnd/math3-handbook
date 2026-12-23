@@ -1,7 +1,7 @@
 ---
 title: "Mã từ các đồ thị thưa"
 source: content/D5-coding-theory/12-expander-codes/01-expc-opening.md
-source_hash: "a57e0450"
+source_hash: "87e2a522"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Chương này trả lời là có. Cả khoảng cách lẫn bộ giải mã đ�
 
 ::: definition def:expc-tanner (Đồ thị Tanner)
 Cho $H = (h_{ji})$ là một ma trận cỡ $m \times n$ trên $\mathbb{F}_q$, và $C = \{x \in \mathbb{F}_q^n : Hx^{\mathsf T} = 0\}$. **Đồ thị Tanner** của $H$ là [[bipartite-graph|đồ thị hai phía]] có $n$ vị trí ở bên trái và $m$ hàng của $H$, gọi là các phép kiểm tra, ở bên phải. Vị trí $i$ và phép kiểm tra $j$ được nối với nhau khi và chỉ khi $h_{ji} \ne 0$. Ta cũng gọi nó là một đồ thị Tanner của mã $C$.
+:::
+
+::: lean def:expc-tanner
 :::
 
 Ở đây các hàng của $H$ có thể phụ thuộc tuyến tính, nên $H$ không nhất thiết là một ma trận kiểm tra như trong @def:lcod-parity-check. Với $q = 2$, đồ thị xác định $H$, và do đó xác định mã. Ta viết $C(G)$ cho mã nhị phân của đồ thị $G$. Một từ thuộc $C(G)$ khi và chỉ khi tại mỗi phép kiểm tra, các chữ cái ở những vị trí được nối với nó có tổng bằng 0. Với $q > 2$, ta còn phải ghi phần tử $h_{ji}$ lên mỗi cạnh.

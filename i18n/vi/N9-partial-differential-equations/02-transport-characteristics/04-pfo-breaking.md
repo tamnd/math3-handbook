@@ -1,7 +1,7 @@
 ---
 title: "Khi nghiệm bị vỡ"
 source: content/N9-partial-differential-equations/02-transport-characteristics/04-pfo-breaking.md
-source_hash: "d5fb175f"
+source_hash: "06b2dd18"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ Với $a(u) = u$, phần 3 nói rằng độ dốc âm nhất của $u$ là $-\f
 
 ::: definition def:pfo-catastrophe (Thảm họa gradient)
 Cho $u$ là một nghiệm $C^1$ trên $\mathbb{R} \times [0, T)$ với $T < \infty$. Nghiệm này có một **thảm họa gradient** tại thời điểm $T$ nếu $u$ bị chặn, và $u_x$ không bị chặn trên $\mathbb{R} \times [t_0, T)$ với mọi $t_0 < T$.
+:::
+
+::: lean def:pfo-catastrophe
 :::
 
 Nếu $T$ hữu hạn và dương và $g$ bị chặn, nghiệm của @thm:pfo-breaking có một thảm họa gradient tại $T$. Thật vậy, $\frac{\partial}{\partial x} a(u) = a'(u)u_x$, và $a'$ bị chặn trên miền giá trị bị chặn của $g$. Vậy $u_x$ không bị chặn, theo @eq:pfo-slope.

@@ -1,7 +1,7 @@
 ---
 title: Các dãy bị chặn không có dãy con hội tụ
 source: content/N7-functional-analysis/07-weak-topologies/01-wtop-examples.md
-source_hash: "6a620b60"
+source_hash: "a022c97d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $(e_n)$ là một dãy trực chuẩn trong một không gian Hilbert $H$.
 
 ::: proof
 Với $n \ne m$, $\lVert e_n - e_m \rVert^2 = \lVert e_n \rVert^2 + \lVert e_m \rVert^2 = 2$ theo định lý Pythagoras. Một dãy con hội tụ sẽ là một dãy Cauchy, nhưng các số hạng của nó cách nhau một khoảng $\sqrt2$. Theo bất đẳng thức Bessel (@prop:hilb-bessel), $\sum_n |\langle e_n, y \rangle|^2 \le \lVert y \rVert^2$. Các số hạng của một chuỗi hội tụ dần tới $0$, nên $\langle e_n, y \rangle \to 0$. Mỗi $f \in H^*$ có dạng $f(x) = \langle y, x \rangle$ với một $y \in H$ nào đó (@thm:hilb-riesz-frechet).
+:::
+
+::: lean prop:wtop-orthonormal
 :::
 
 Các số $\langle e_n, y \rangle$ là các hệ số của $y$ theo hệ trực chuẩn. Phần 2 nói rằng các hệ số của một vectơ của $H$ dần tới $0$, và tốc độ phụ thuộc vào $y$. Với $y_k = 1/k$ trong $\ell^2$, $\langle e_n, y \rangle = 1/n$, như trong @fig:wtop-opening. Với $y_k = 1/(\sqrt{k} \log(k + 1))$, sự suy giảm chậm hơn, và không có một tốc độ duy nhất nào đúng với mọi $y$.
