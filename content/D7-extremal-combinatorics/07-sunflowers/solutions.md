@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:sunf-lower
-1. The best way to write 5 is $2 + 3$, with $6 \cdot 20 = 120$ members. The other ways give at most $2 \cdot 6 \cdot 6 = 72$.
+1. The best way to write 5 is $2 + 3$, with $6 \cdot 20 = 120$ members. The other ways give at most $2 \cdot 2 \cdot 20 = 80$.
 2. If two members of one copy are disjoint, the kernel can be empty, and the other members of the sunflower may lie in other copies. Let $r = 3$ and $\mathcal{F} = \{12, 34\}$. It has only two members, so it has no sunflower with three petals. Two copies are four pairwise disjoint pairs, and three of them are a sunflower.
 3. Yes, since already the parts in the first triangle meet. The product has $9$ members, and two copies of it have 18. This is less than the 36 of @ex:sunf-thirty-six.
 :::

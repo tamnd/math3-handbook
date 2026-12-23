@@ -4449,6 +4449,8 @@ Words of the running text:
 | sum of squares; rounding (to rational numbers) | tổng bình phương; làm tròn |
 | sampling; sample | việc lấy mẫu; mẫu |
 | sum-free set; entropy; martingale | tập không chứa tổng, as in D1; entropy; martingale |
+| delta-system; block family; spread parameter | hệ delta; họ khối; tham số trải |
+| conditional entropy of $X$ given $Y$; chain rule (of entropy) | entropy có điều kiện của $X$ khi biết $Y$; quy tắc dây chuyền, as in N16 |
 
 ### 5.35 Geometric measure theory (N20)
 
