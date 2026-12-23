@@ -130,7 +130,7 @@ An open subgroup contains some $U_K^{(n)}$. The finite group $U_K^{(1)}/U_K^{(n)
 $$ \log_\lambda(x) = \frac{n(q - 1)\lambda + \log(x^Mp^{-n(q - 1)})}M . $$
 This formula defines a homomorphism, because $x \mapsto n$ is one and $\log$ is one. For $x \in U_K^{(1)}$ it gives $\frac1M\log(x^M) = \log x$. For $x = p$ we have $n = e_K$ and $u = p^Mp^{-M} = 1$, and the value is $\lambda$.
 
-2. $\log_0(x) = 0$ means that $u$ is a root of unity. So some power of $x$ is a power of $p$. Conversely $x^s = p^r$ with $s \geq 1$ gives $s\log_0(x) = r\log_0(p) = 0$. So the kernel consists of the $x$ for which a positive power is in $p^{\mathbb{Z}}$.
+2. $\log_0(x) = 0$ means that $u$ is a root of unity. So some positive power of $x$ is a power of $p$. Conversely $x^s = p^r$ with $s \geq 1$ gives $s\log_0(x) = r\log_0(p) = 0$. So the kernel consists of the $x$ for which a positive power is in $p^{\mathbb{Z}}$.
 
 3. $\log_0(10) = \log_0(2) = \frac14\log 16$. With $x = 15$ we have $\log 16 \equiv 15 - \frac{225}2 \pmod{125}$, since the third term $\frac{15^3}3 = 1125$ and all later ones are divisible by $125$. Modulo $25$ this is $15$. So $\log_0(10) \equiv \frac{15}4 \equiv 15 \cdot 19 = 285 \equiv 10 \pmod{25}$.
 :::
@@ -171,7 +171,7 @@ The $\mathbb{Z}_2$-module $U_K$ is separated, since $u^{2^n} \to 1$ uniformly. B
 :::
 
 ::: solution exr:lcdv-compute-index
-We need $p$, the characteristic of $K$, and for characteristic $0$ also $d$, $q$ and the order $p^r$ of the group of roots of unity of $p$-power order. Then $\lvert \mu_m(K) \rvert = \gcd(m, (q - 1)p^r)$, and the index is $m\lvert \mu_m(K) \rvert p^{dv_p(m)}$. For $\mathbb{Q}_2(i)$ we have $q = 2$ and $2^r = 4$. For $\mathbb{Q}_2(\sqrt5)$ we have $q = 4$ and $2^r = 2$. For $\mathbb{Q}_3(\sqrt{-3})$ and $\mathbb{Q}_3(\sqrt3)$ we have $q = 3$, and $3^r$ is $3$ and $1$.
+We need $p$ and the characteristic of $K$, and for characteristic $0$ also $d$, $q$ and the order $p^r$ of the group of roots of unity of $p$-power order. Then $\lvert \mu_m(K) \rvert = \gcd(m, (q - 1)p^r)$, and the index is $m\lvert \mu_m(K) \rvert p^{dv_p(m)}$. For $\mathbb{Q}_2(i)$ we have $q = 2$ and $2^r = 4$. For $\mathbb{Q}_2(\sqrt5)$ we have $q = 4$ and $2^r = 2$. For $\mathbb{Q}_3(\sqrt{-3})$ and $\mathbb{Q}_3(\sqrt3)$ we have $q = 3$, and $3^r$ is $3$ and $1$.
 
 | $K$ | $m = 2$ | $3$ | $4$ | $5$ | $6$ |
 | --- | --- | --- | --- | --- | --- |

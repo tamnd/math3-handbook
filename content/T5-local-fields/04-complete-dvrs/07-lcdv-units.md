@@ -37,11 +37,11 @@ The elements of $T$ are the $u \in U_K^{(1)}$ with $u^{p^N} = 1$ for some $N$. B
 :::
 
 ::: corollary cor:lcdv-units-qp (Units of $\mathbb{Q}_p$)
-For odd $p$ we have $\mathbb{Q}_p^\times \cong \mathbb{Z} \times \mathbb{Z}/(p - 1) \times \mathbb{Z}_p$, and each unit is $\zeta(1 + p)^a$ with one $\zeta \in \mu_{p - 1}$ and one $a \in \mathbb{Z}_p$. For $p = 2$ we have $\mathbb{Q}_2^\times \cong \mathbb{Z} \times \mathbb{Z}/2 \times \mathbb{Z}_2$, and each unit is $\pm 5^a$ with one sign and one $a \in \mathbb{Z}_2$.
+For odd $p$ we have $\mathbb{Q}_p^\times \cong \mathbb{Z} \times \mathbb{Z}/(p - 1) \times \mathbb{Z}_p$, and each unit is $\zeta(1 + p)^a$ with exactly one $\zeta \in \mu_{p - 1}$ and exactly one $a \in \mathbb{Z}_p$. For $p = 2$ we have $\mathbb{Q}_2^\times \cong \mathbb{Z} \times \mathbb{Z}/2 \times \mathbb{Z}_2$, and each unit is $\pm 5^a$ with exactly one sign and exactly one $a \in \mathbb{Z}_2$.
 :::
 
 ::: proof
-For odd $p$ we saw above that $1 + p$ generates $U_K^{(1)}$. For $p = 2$ the logarithm maps $1 + 4\mathbb{Z}_2$ onto $4\mathbb{Z}_2$, and $\log 5$ has valuation $2$. So $1 + 4\mathbb{Z}_2$ is the group of the $5^a$. Each unit of $\mathbb{Z}_2$ is $1$ or $-1$ modulo $4$, so it is $\pm 1$ times an element of $1 + 4\mathbb{Z}_2$ in one way.
+For odd $p$ we saw above that $1 + p$ generates $U_K^{(1)}$. For $p = 2$ the logarithm maps $1 + 4\mathbb{Z}_2$ onto $4\mathbb{Z}_2$, and $\log 5$ has valuation $2$. So $1 + 4\mathbb{Z}_2$ is the group of the $5^a$. Each unit of $\mathbb{Z}_2$ is $1$ or $-1$ modulo $4$, so it is $\pm 1$ times an element of $1 + 4\mathbb{Z}_2$ in exactly one way.
 :::
 
 @fig:lcdv-units draws the three parts for $p = 5$: an integer, a root of unity and a $5$-adic integer.
