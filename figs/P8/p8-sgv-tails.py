@@ -42,7 +42,7 @@ ALT = ("Three falling curves on a logarithmic scale. The Gaussian tail bends dow
 
 @figure("p8-sgv-tails", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def tails(c):
-    c.axes(0, 6, LO, 0, xlabel="t", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[-6, -4, -2, 0],
+    c.axes(0, 6.3, LO, 0.5, xlabel="t", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[-6, -4, -2, 0],
            yticklabels=["10^{-6}", "10^{-4}", "0.01", "1"], origin=(0, LO), over=0.0, zero="")
     c.curve([(t, math.log10(gauss(t))) for t in T if gauss(t) > 10 ** LO], color="series1")
     c.curve([(t, math.log10(math.exp(-t))) for t in T], color="series2")
@@ -51,7 +51,7 @@ def tails(c):
             color="series1", width=0.8, dash="dashed")
     c.label((3.6, math.log10(gauss(3.6))), "Gaussian", pos="below left", math=False, size="footnotesize",
             color="series1")
-    c.label((5.1, math.log10(bound(5.1))), r"2e^{-3t^2/8}", pos="right", size="footnotesize", color="series1", gap=4)
+    c.label((5.1, math.log10(bound(5.1))), r"2e^{-3t^2/8}", pos="above right", size="footnotesize", color="series1", gap=4)
     c.label((5.3, math.log10(math.exp(-5.3))), r"e^{-t}", pos="below", size="footnotesize", color="series2", gap=4)
     c.label((4.4, math.log10(student(4.4))), "Student", pos="above", math=False, size="footnotesize", color="series3",
             gap=4)

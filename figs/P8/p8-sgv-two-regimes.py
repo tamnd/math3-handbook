@@ -36,7 +36,7 @@ ALT = ("Two panels. (a) A parabola that goes over into a straight line at t = 2;
 
 @figure("p8-sgv-two-regimes", size=(FULL, 2.2), panels=2, share=False, aspect="auto", alt=ALT)
 def regimes(a, b):
-    a.axes(0, 5, 0, 3, xlabel="t", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[1, 2, 3], origin=(0, 0), over=0.0,
+    a.axes(0, 5.3, 0, 3.3, xlabel="t", ylabel="", xticks=[1, 2, 3, 4, 5], yticks=[1, 2, 3], origin=(0, 0), over=0.0,
            zero="0")
     end = math.sqrt(12)
     a.curve([(0, 0), (2, 1)], color="series2", width=0.8, dash="dashed")
@@ -44,10 +44,10 @@ def regimes(a, b):
             dash="dashed")
     a.curve([(i / 20, (i / 20) ** 2 / 4) for i in range(41)] + [(5, 2.5)], color="series1")
     a.point((2, 1), color="series1", r=1.7)
-    a.label((3, 2.25), r"\frac{t^2}{4V}", pos="left", size="footnotesize", color="series3", gap=4)
-    a.label((4, 2), r"\frac{t}{2M}", pos="below right", size="footnotesize", color="series2")
+    a.label((3, 2.25), r"t^2/(4V)", pos="left", size="footnotesize", color="series3", gap=4)
+    a.label((4, 2), r"t/(2M)", pos="below right", size="footnotesize", color="series2")
     a.caption = r"the exponent for $V = M = 1$"
-    b.axes(0, 150, LO, 0, xlabel="t", ylabel="", xticks=[50, 100, 150], yticks=[-15, -10, -5, 0],
+    b.axes(0, 158, LO, 1.2, xlabel="t", ylabel="", xticks=[50, 100, 150], yticks=[-15, -10, -5, 0],
            yticklabels=["10^{-15}", "10^{-10}", "10^{-5}", "1"], origin=(0, LO), over=0.0, zero="")
     b.curve([(t, -exponent(t) / math.log(10)) for t in range(0, 151, 2)], color="series1")
     b.curve([(t, math.log10(gauss(t))) for t in range(0, 151) if gauss(t) > 10 ** LO], color="series2", width=0.9,
@@ -55,6 +55,6 @@ def regimes(a, b):
     for t in range(0, 151, 10):
         b.point((t, math.log10(tail(t))), color="series3", r=1.5)
     b.label((90, math.log10(gauss(90))), "Gaussian", pos="below left", math=False, size="footnotesize", color="series2")
-    b.label((110, -exponent(110) / math.log(10)), "bound", pos="above", math=False, size="footnotesize",
+    b.label((108, -exponent(108) / math.log(10)), "bound", pos="above right", math=False, size="footnotesize",
             color="series1", gap=4)
     b.caption = r"the tail $\mathbb{P}(Y \ge 100 + t)$"

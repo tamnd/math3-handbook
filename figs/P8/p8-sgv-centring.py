@@ -42,7 +42,7 @@ ALT = ("Two panels. (a) Three curves with the value 1 at 0: the solid curve of a
 def centring(a, b):
     def cut(f, xs, top):
         return [(x, f(x)) for x in xs if f(x) <= top]
-    a.axes(-2, 2, 0, TOPA, xlabel=r"\lambda", ylabel="", xticks=[-2, -1, 1, 2], yticks=[1, 2, 3, 4], origin=(0, 0),
+    a.axes(-2.2, 2.2, 0, TOPA + 0.4, xlabel=r"\lambda", ylabel="", xticks=[-2, -1, 0, 1, 2], yticks=[0, 1, 2, 3, 4, 5], origin=(-2.2, 0),
            over=0.0, zero="")
     a.curve(cut(lambda x: math.exp(KA * x * x), GRID, TOPA), color="series3", width=1.0, dash="dotted")
     a.curve(cut(lambda x: math.exp(x * x / 2), GRID, TOPA), color="series2", width=1.0, dash="dashed")
@@ -50,13 +50,13 @@ def centring(a, b):
     a.label((1.75, math.cosh(1.75)), r"\cosh\lambda", pos="below right", size="footnotesize", color="series1")
     a.caption = r"a random sign, mean $0$"
     fine = [-0.4 + i / 400 for i in range(400)]
-    b.axes(-0.4, 0.5, 0.6, TOPB, xlabel=r"\lambda", ylabel="", xticks=[-0.4, -0.2, 0, 0.2, 0.4], yticks=[1, 1.5, 2],
+    b.axes(-0.4, 0.54, 0.6, TOPB + 0.1, xlabel=r"\lambda", ylabel="", xticks=[-0.4, -0.2, 0, 0.2, 0.4], yticks=[1, 1.5, 2],
            origin=(-0.4, 0.6), over=0.0, zero="")
     b.curve(cut(bound, fine, TOPB), color="series3", width=1.0, dash="dotted")
     b.curve(cut(shifted, fine, TOPB), color="series1")
     b.point((CROSS, bound(CROSS)), color="ink", r=1.6)
     b.label((CROSS, bound(CROSS)), r"\lambda = 0.317", pos="below right", size="footnotesize")
     b.label((-0.36, bound(-0.36)), r"e^{K^2\lambda^2}", pos="right", size="footnotesize", color="series3", gap=4)
-    b.label((-0.3, shifted(-0.3)), r"\frac{1}{2}(1 + e^{2\lambda})", pos="below right", size="footnotesize",
+    b.label((-0.06, shifted(-0.06)), r"\frac{1}{2}(1 + e^{2\lambda})", pos="below right", size="footnotesize",
             color="series1")
     b.caption = r"the sign plus $1$, mean $1$"

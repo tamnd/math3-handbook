@@ -45,13 +45,13 @@ def opening(a, b):
     a.segment((600, 0), (600, 0.011), color="series2", width=0.8, dash="dashed")
     a.label((600, 0.011), r"k = 600", pos="above", size="footnotesize", color="series2")
     a.caption = r"the law: $\mathbb{P}(H = k)$"
-    b.axes(0, 120, LO, 0, xlabel="t", ylabel="", xticks=[20, 40, 60, 80, 100, 120], yticks=[-15, -10, -5, 0],
+    b.axes(0, 127, LO, 1.2, xlabel="t", ylabel="", xticks=[20, 40, 60, 80, 100, 120], yticks=[-15, -10, -5, 0],
            yticklabels=["10^{-15}", "10^{-10}", "10^{-5}", "1"], origin=(0, LO), over=0.0, zero="")
     b.curve([(t, math.log10(hoeffding(t))) for t in range(0, 121, 2)], color="series2", width=0.9)
     b.curve([(S0 + (120 - S0) * i / 80, math.log10(chebyshev(S0 + (120 - S0) * i / 80))) for i in range(81)],
             color="series3", width=0.9, dash="dashed")
     for t, p in TAIL.items():
         b.point((t, math.log10(p)), color="series1", r=1.4)
-    b.label((70, math.log10(hoeffding(70))), r"e^{-t^2/500}", pos="above right", size="footnotesize", color="series2")
-    b.label((90, math.log10(chebyshev(90))), r"250/t^2", pos="below", size="footnotesize", color="series3", gap=3)
+    b.label((90, math.log10(hoeffding(90))), r"e^{-t^2/500}", pos="above right", size="footnotesize", color="series2")
+    b.label((90, math.log10(chebyshev(90))), r"250/t^2", pos="above", size="footnotesize", color="series3", gap=3)
     b.caption = r"the tail: $\mathbb{P}(H \ge 500 + t)$"

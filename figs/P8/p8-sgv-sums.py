@@ -39,7 +39,7 @@ ALT = ("Dots for sums of 10 and of 100 random signs against the root of p. The u
 
 @figure("p8-sgv-sums", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def sums(c):
-    c.axes(0.8, END, 0, 6, xlabel=r"\sqrt{p}", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[0, 1, 2, 3, 4, 5, 6],
+    c.axes(0.8, END + 0.25, 0, 6.4, xlabel=r"\sqrt{p}", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[0, 1, 2, 3, 4, 5, 6],
            origin=(0.8, 0), over=0.0, zero="")
     c.curve([(1, 1), (END, END)], color="series3", width=0.9, dash="dashed")
     c.curve([(1 + i / 20, gauss((1 + i / 20) ** 2)) for i in range(101)], color="series2")

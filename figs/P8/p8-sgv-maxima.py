@@ -46,7 +46,7 @@ ALT = ("Dots for the mean of the largest of N Gaussian variables rise slowly fro
 
 @figure("p8-sgv-maxima", size=(WIDE, 2.5), aspect="auto", alt=ALT)
 def maxima(c):
-    c.axes(-0.4, 6.2, -2, 6, xlabel="N", ylabel="", xticks=[0, 1, 2, 3, 4, 5, 6],
+    c.axes(-0.4, 6.5, -2, 6.4, xlabel="N", ylabel="", xticks=[0, 1, 2, 3, 4, 5, 6],
            xticklabels=["1", "10", "10^2", "10^3", "10^4", "10^5", "10^6"], yticks=[-2, 0, 2, 4, 6], origin=(-0.4, -2),
            over=0.0, zero="")
     c.curve([(6.2 * (i / 120) ** 2, math.sqrt(2 * 6.2 * (i / 120) ** 2 * math.log(10))) for i in range(121)],

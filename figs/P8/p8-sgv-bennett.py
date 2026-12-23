@@ -37,7 +37,6 @@ assert all(tail(m, k) <= bennett(m, k) <= bernstein(m, k) for m, top in ((100, 2
            for k in range(m, top + 1))
 LOA, LOB = -20, -16
 
-
 ALT = ("Two panels on a logarithmic scale. (a) For the mean 100 the two bounds are close together above the dots of the "
        "exact tail, and the dotted Gaussian tail falls below the dots. (b) For the mean 1 the solid curve of Bennett "
        "follows the dots, and the dashed curve of Bernstein is far above on the right.")
@@ -45,9 +44,9 @@ ALT = ("Two panels on a logarithmic scale. (a) For the mean 100 the two bounds a
 
 @figure("p8-sgv-bennett", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def rare(a, b):
-    a.axes(100, 200, LOA, 0, xlabel="k", ylabel="", xticks=[100, 125, 150, 175, 200], yticks=[-20, -15, -10, -5, 0],
+    a.axes(100, 206, LOA, 1.5, xlabel="k", ylabel="", xticks=[100, 125, 150, 175, 200], yticks=[-20, -15, -10, -5, 0],
            yticklabels=["10^{-20}", "10^{-15}", "10^{-10}", "10^{-5}", "1"], origin=(100, LOA), over=0.0, zero="")
-    b.axes(1, 16, LOB, 0, xlabel="k", ylabel="", xticks=[1, 4, 8, 12, 16], yticks=[-15, -10, -5, 0],
+    b.axes(1, 16.9, LOB, 1.2, xlabel="k", ylabel="", xticks=[1, 4, 8, 12, 16], yticks=[-15, -10, -5, 0],
            yticklabels=["10^{-15}", "10^{-10}", "10^{-5}", "1"], origin=(1, LOB), over=0.0, zero="")
     for c, m, top, step in ((a, 100, 200, 5), (b, 1, 16, 1)):
         ks = [m + (top - m) * i / 100 for i in range(101)]
