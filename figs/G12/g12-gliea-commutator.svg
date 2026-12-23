@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.18pt" height="169.71pt" viewBox="0 0 316.18 169.71">
 <!-- figure g12-gliea-commutator from figs/G12/g12-gliea-commutator.py, function commutator; fig:gliea-commutator -->
-<metadata id="m3-figure">{"name": "g12-gliea-commutator", "source": "figs/G12/g12-gliea-commutator.py", "function": "commutator", "labels": ["fig:gliea-commutator"], "sha256": "1c60fea72ce7b336e41a03c892d3912e6468fd6615ebb3cfacbc95fe7e4e12f2"}</metadata>
+<metadata id="m3-figure">{"name": "g12-gliea-commutator", "source": "figs/G12/g12-gliea-commutator.py", "function": "commutator", "labels": ["fig:gliea-commutator"], "sha256": "1c60fea72ce7b336e41a03c892d3912e6468fd6615ebb3cfacbc95fe7e4e12f2", "alt": "Two curves that start at 0 with a horizontal tangent. They agree up to about 40 degrees. Then the dashed parabola is above the solid curve. At 90 degrees the values are 120 and 141.4 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

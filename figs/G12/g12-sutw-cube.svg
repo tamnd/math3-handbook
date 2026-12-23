@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.24pt" height="153.54pt" viewBox="0 0 320.24 153.54">
 <!-- figure g12-sutw-cube from figs/G12/g12-sutw-cube.py, function picture; fig:sutw-cube -->
-<metadata id="m3-figure">{"name": "g12-sutw-cube", "source": "figs/G12/g12-sutw-cube.py", "function": "picture", "labels": ["fig:sutw-cube"], "sha256": "b5b4279000862d7992c0eb1bacd33de7b91c3c495631597c0927e37f98861ff9"}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-cube", "source": "figs/G12/g12-sutw-cube.py", "function": "picture", "labels": ["fig:sutw-cube"], "sha256": "b5b4279000862d7992c0eb1bacd33de7b91c3c495631597c0927e37f98861ff9", "alt": "Left: a sphere with a shaded round region about each of the three visible axis directions. Right: a rounded body with six bumps in the same directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

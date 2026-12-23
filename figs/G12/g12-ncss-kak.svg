@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.56pt" height="183.56pt" viewBox="0 0 183.56 183.56">
 <!-- figure g12-ncss-kak from figs/G12/g12-ncss-kak.py, function picture; fig:ncss-kak -->
-<metadata id="m3-figure">{"name": "g12-ncss-kak", "source": "figs/G12/g12-ncss-kak.py", "function": "picture", "labels": ["fig:ncss-kak"], "sha256": "e27bf8165e801ceaeeca07e1d1b0cf8789e7625c1a80643568b96f8f8fc93b28"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ncss-kak", "source": "figs/G12/g12-ncss-kak.py", "function": "picture", "labels": ["fig:ncss-kak"], "sha256": "e27bf8165e801ceaeeca07e1d1b0cf8789e7625c1a80643568b96f8f8fc93b28", "alt": "A disk with rays from the center and with circles round it. The circles come closer and closer together near the edge of the disk."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0 0 L 183.12 0 L 183.12 183.12 L 0 183.12 Z M 0 0 "/>

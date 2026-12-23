@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.26pt" height="169.53pt" viewBox="0 0 355.26 169.53">
 <!-- figure g12-lcor-leaf from figs/G12/g12-lcor-leaf.py, function leaf; fig:lcor-leaf -->
-<metadata id="m3-figure">{"name": "g12-lcor-leaf", "source": "figs/G12/g12-lcor-leaf.py", "function": "leaf", "labels": ["fig:lcor-leaf"], "sha256": "4b577cd0313f0706be2da36bc7462c7630df2f5f892fdc88b0515a1faa8ad0e1"}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-leaf", "source": "figs/G12/g12-lcor-leaf.py", "function": "leaf", "labels": ["fig:lcor-leaf"], "sha256": "4b577cd0313f0706be2da36bc7462c7630df2f5f892fdc88b0515a1faa8ad0e1", "alt": "On the left a square with nine horizontal lines at different heights. A thick arrow runs along one line. On the right a figure eight. A dashed arrow passes the crossing on one branch. Below is a line from -pi to pi. On it the dashed path leaves on the right side and comes back on the left side, and the point 0 is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.96pt" height="99.36pt" viewBox="0 0 378.96 99.36">
 <!-- figure g12-ccls-dual from figs/G12/g12-ccls-dual.py, function picture; fig:ccls-dual -->
-<metadata id="m3-figure">{"name": "g12-ccls-dual", "source": "figs/G12/g12-ccls-dual.py", "function": "picture", "labels": ["fig:ccls-dual"], "sha256": "d15b19804ba0c082c21131ed89d331a37b59f8e2e04dc32024c0c815585e145d"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ccls-dual", "source": "figs/G12/g12-ccls-dual.py", "function": "picture", "labels": ["fig:ccls-dual"], "sha256": "d15b19804ba0c082c21131ed89d331a37b59f8e2e04dc32024c0c815585e145d", "alt": "Four sets of eight arrows on a grid of points. In the first and the fourth the arrows along the axes have length 1, in the second and the third they have length 2. The diagonal arrows are the same in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

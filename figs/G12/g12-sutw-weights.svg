@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.28pt" height="81.3pt" viewBox="0 0 339.28 81.3">
 <!-- figure g12-sutw-weights from figs/G12/g12-sutw-weights.py, function picture; fig:sutw-weights -->
-<metadata id="m3-figure">{"name": "g12-sutw-weights", "source": "figs/G12/g12-sutw-weights.py", "function": "picture", "labels": ["fig:sutw-weights"], "sha256": "8bc25426f135e602f1b6b68725c3ee9b6b9f56145cd3046e11c3e8c136fda9db"}</metadata>
+<metadata id="m3-figure">{"name": "g12-sutw-weights", "source": "figs/G12/g12-sutw-weights.py", "function": "picture", "labels": ["fig:sutw-weights"], "sha256": "8bc25426f135e602f1b6b68725c3ee9b6b9f56145cd3046e11c3e8c136fda9db", "alt": "Five dots on a line at -4, -2, 0, 2 and 4. Arrows above lead from each dot to the next one on the right, and arrows below lead back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
