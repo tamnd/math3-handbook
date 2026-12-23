@@ -41,7 +41,7 @@ By @eq:mtor-character $e^\lambda(t) = 1$ means that $m_1x_1 + \dots + m_rx_r$ is
 *Part 2.* Let $\lambda \ne 0$. The map $e^\lambda \colon T \to U(1)$ is onto, because its image is connected and contains more than one point. For $k = 1, 2, 3, \dots$ choose $c_k$ with $e^\lambda(c_k) = e^{2\pi i/k}$. The cosets $c_k\ker e^\lambda$ are disjoint, and they have the same measure, because the measure of $T$ is invariant. The total mass is $1$, so $\ker e^\lambda$ has the measure $0$. The set $X^*(T)$ is countable. By part 1 the set in question is the union of the countably many sets $\ker e^\lambda$ with $\lambda \ne 0$. A nonempty open set has a positive measure (@thm:lhaa-haar), so it contains a topological generator.
 :::
 
-For $r = 1$ this is a fact about the circle: the powers of $e^{2\pi ix}$ are dense exactly if $x$ is irrational. For $r = 2$ @prop:sie-dense-line has a line in the place of the powers. @fig:mtor-kronecker shows what a hidden relation does.
+For $r = 1$ this is a fact about the circle: the powers of $e^{2\pi ix}$ are dense exactly if $x$ is irrational. @fig:mtor-kronecker shows what a hidden relation does.
 
 ::: figure fig:mtor-kronecker {fig=g12-mtor-kronecker width=1.0}
 The first $200$ powers of $t$ in the torus $U(1)^2$, drawn as a square whose opposite sides are glued. Left: $x = (\sqrt2, \sqrt3)$, a topological generator. Right: $x = (\sqrt2, \sqrt2 + \frac12)$. Here $2x_1 - 2x_2$ is an integer, so the powers stay on two closed curves.
@@ -88,7 +88,7 @@ Three maximal tori of $SO(3)$. A turn by $\theta$ about the unit vector $u$ is d
 :::
 
 ::: pitfall pit:mtor-four-group (A commutative group can lie in no torus)
-The four matrices $\operatorname{diag}(\pm1, \pm1, \pm1)$ with determinant $1$ form an abelian subgroup of $SO(3)$. The three of them that are not $I$ are the turns by $180^\circ$ about the three coordinate axes. A maximal torus of $SO(3)$ contains one turn by $180^\circ$ and no other. So no torus contains this group. So the theorems below fail for subgroups that are commutative and not connected.
+The four matrices $\operatorname{diag}(\pm1, \pm1, \pm1)$ with determinant $1$ form an abelian subgroup of $SO(3)$. The three of them that are not $I$ are the turns by $180^\circ$ about the three coordinate axes. A maximal torus of $SO(3)$ contains one turn by $180^\circ$ and no other. So no torus contains this group, and the theorems below fail for commutative subgroups that are not connected.
 :::
 
 ::: check chk:mtor-tori

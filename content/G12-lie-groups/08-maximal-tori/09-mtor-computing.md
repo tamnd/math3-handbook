@@ -98,7 +98,7 @@ Input: an orthonormal basis of $\mathfrak{g}$ for an invariant scalar product. O
     }
 ```
 
-The numbers $a_j$ depend on the random $X$, because the basis of $\mathfrak{t}$ does. The numbers $\beta(\alpha^\vee) = 2(\beta, \alpha)/(\alpha, \alpha)$ do not, and in the tests they are integers up to $10^{-8}$. The reflections $s_\alpha$ permute the finite set $\Phi$. An element of $W$ is determined by its permutation, because $W$ keeps each point of $i\mathfrak{z}$. So the program finds $|W|$ by a search: it starts with the identity and multiplies by reflections until nothing new appears. The results agree with @prop:mtor-classical.
+The numbers $a_j$ depend on the random $X$. The numbers $\beta(\alpha^\vee) = 2(\beta, \alpha)/(\alpha, \alpha)$ do not, and in the tests they are integers up to $10^{-8}$. The reflections $s_\alpha$ permute the finite set $\Phi$. An element of $W$ is determined by its permutation, because $W$ keeps each point of $i\mathfrak{z}$. So the program finds $|W|$ by a search: it starts with the identity and multiplies by reflections until nothing new appears. The results agree with @prop:mtor-classical.
 
 | $\mathfrak{g}$ | $\dim\mathfrak{g}$ | Rank | $\lvert\Phi\rvert$ | $\lvert W\rvert$ |
 | --- | --- | --- | --- | --- |
