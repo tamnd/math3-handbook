@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G8-riemannian-geometry/12-bochner-method/summary.md
-source_hash: "335aa8c9"
+source_hash: "77cc96e6"
 translator: agent
 reviewed_by: ""
 ---

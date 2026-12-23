@@ -1,7 +1,7 @@
 ---
 title: "Định lý triệt tiêu Bochner"
 source: content/G8-riemannian-geometry/12-bochner-method/04-boch-bochner.md
-source_hash: "8b44f9a2"
+source_hash: "95079f17"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/12-bochner-method/solutions.md
-source_hash: "7d64d6da"
+source_hash: "cc0027da"
 translator: agent
 reviewed_by: ""
 ---

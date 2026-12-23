@@ -1,7 +1,7 @@
 ---
 title: "Các trường Killing"
 source: content/G8-riemannian-geometry/12-bochner-method/05-boch-killing.md
-source_hash: "8fcd6264"
+source_hash: "0f9963c7"
 translator: agent
 reviewed_by: ""
 ---

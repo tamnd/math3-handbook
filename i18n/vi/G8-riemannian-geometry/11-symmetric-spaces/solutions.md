@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G8-riemannian-geometry/11-symmetric-spaces/solutions.md
-source_hash: "f4a32d24"
+source_hash: "f25033be"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G8-riemannian-geometry/12-bochner-method/exercises.md
-source_hash: "180eea93"
+source_hash: "fa5effe9"
 translator: agent
 reviewed_by: ""
 ---
