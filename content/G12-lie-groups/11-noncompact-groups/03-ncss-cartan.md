@@ -63,11 +63,11 @@ The second derivative $\sum_j S'_{jj}y_j^2e^{-ty_j}$ is positive, because $\oper
 *Maximal subgroups.* Let $Z(G)$ be finite, so $K$ is compact. If $C \supseteq K$ is compact, then $K \subseteq C \subseteq gKg^{-1}$ for some $g$. The connected groups $K$ and $gKg^{-1}$ have the same dimension, so they are equal, and $C = K$. So $K$ and its conjugates are maximal. Conversely, a maximal compact subgroup $C$ lies in some $gKg^{-1}$, which is compact, so it is equal to it.
 :::
 
+For a finite group @fig:ncss-convex shows the function (@exr:ncss-order-three). In $\widetilde{SL}(2, \mathbb{R})$ the theorem says that a compact subgroup is conjugate to a compact subgroup of $\mathbb{R}$. So it is trivial.
+
 ::: figure fig:ncss-convex {fig=g12-ncss-convex width=0.66}
 The function $p \mapsto \operatorname{tr}(Sp^{-1})$ on the positive matrices of determinant $1$ for a group of order $3$ in $SL(2, \mathbb{R})$, drawn on a disk. The dots are the matrices $cc^T$. The curves are level sets, and the cross marks the minimum.
 :::
-
-For a finite group @fig:ncss-convex shows the function (@exr:ncss-order-three). In $\widetilde{SL}(2, \mathbb{R})$ the theorem says that a compact subgroup is conjugate to a compact subgroup of $\mathbb{R}$. So it is trivial.
 
 ::: remark rem:ncss-stay-in-p (Why the function lives on $P$)
 On the space of all positive definite $m \times m$ matrices of determinant $1$ the function $\operatorname{tr}(Sp^{-1})$ has the minimum $S/(\det S)^{1/m}$. This matrix can lie outside $P$, and then it tells us nothing about $G$.
