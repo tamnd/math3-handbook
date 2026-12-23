@@ -100,7 +100,24 @@ Let $\ell = \log \int e^f d\mu$ and $T = f - \ell$. Then $T$ is bounded and $\in
 The integral for the law of a sign is half the sum of two values. Then the claim is an identity for two real numbers.
 
 ```lean
-LEANPROOF
+open MeasureTheory
+
+example (f : ℝ → ℝ) (hf : Measurable f) :
+    ProbabilityTheory.variance f
+        ((1 / 2 : ENNReal) • Measure.dirac 1 + (1 / 2 : ENNReal) • Measure.dirac (-1))
+      = (f 1 - f (-1)) ^ 2 / 4 := by
+  have h : ∀ (u : ℝ → ℝ) (a : ℝ), Integrable u ((1 / 2 : ENNReal) • Measure.dirac a) :=
+    fun u a => (integrable_dirac (by simp)).smul_measure (by simp)
+  have key : ∀ u : ℝ → ℝ, ∫ x, u x
+        ∂((1 / 2 : ENNReal) • Measure.dirac 1 + (1 / 2 : ENNReal) • Measure.dirac (-1))
+      = (u 1 + u (-1)) / 2 := by
+    intro u
+    rw [integral_add_measure (h u 1) (h u (-1)), integral_smul_measure,
+      integral_smul_measure, integral_dirac, integral_dirac]
+    simp
+    ring
+  rw [ProbabilityTheory.variance_eq_integral hf.aemeasurable, key, key]
+  ring
 ```
 :::
 
