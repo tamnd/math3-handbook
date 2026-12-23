@@ -8,15 +8,13 @@ How do we show that two groups are not quasi-isometric? We need a property that 
 A property $P$ of finitely generated groups is a **quasi-isometry invariant** if each group that is quasi-isometric to a group with $P$ also has $P$.
 :::
 
-To be finite is such a property: a group is finite exactly if its metric is bounded. By @prop:qiso-first an invariant also passes between a group and its subgroups of finite index. So "abelian" and "free" are not invariants. The first interesting invariant concerns loops. The relation $\preceq$ compares Dehn functions up to a constant (@def:wmet-dehn-function).
+To be finite is such a property: a group is finite exactly if its metric is bounded. By @prop:qiso-first an invariant also passes between a group and its subgroups of finite index. So "abelian" and "free" are not invariants. The first interesting invariant concerns loops. To prove it, we carry a loop from one group to the other, fill it there, and carry the filling back. The relation $\preceq$ compares Dehn functions up to a constant (@def:wmet-dehn-function).
 
 ::: theorem thm:qiso-finitely-presented (Finite presentations and Dehn functions)
 Let $G$ and $H$ be finitely generated groups that are quasi-isometric. If $H$ is finitely presented, then so is $G$. The Dehn functions of any two finite presentations of $G$ and of $H$ satisfy $\delta_G \preceq \delta_H$ and $\delta_H \preceq \delta_G$.
 :::
 
 ::: proof
-The idea: carry a loop from $G$ to $H$, fill it there, and carry the filling back.
-
 Let $S$ be a finite generating set of $G$, and let $\langle T \mid Q \rangle$ be a finite presentation of $H$. Let $f \colon G \to H$ be a quasi-isometry with the quasi-inverse $h$. There is an integer $K \geq 1$ such that $f$ and $h$ map neighbours in the Cayley graphs to points at a distance of at most $K$, and $d(h(f(x)), x) \leq K$ for all $x \in G$. For each edge from $x$ to $y$ in $\operatorname{Cay}(G, S)$ choose a shortest path from $f(x)$ to $f(y)$, and take its reverse for the edge from $y$ to $x$. So $f$ carries each path of length $n$ to a path $f_*$ of length at most $Kn$. In the same way $h$ carries paths in $\operatorname{Cay}(H, T)$ to paths in $\operatorname{Cay}(G, S)$. A step back and forth goes to a path back and forth.
 
 Let $\rho \geq 1$ be at least the length of each word in $Q$, and let $M = \max(K\rho, K^2 + 2K + 1)$. Let $R$ be the finite set of all words in $S$ of length at most $M$ that are $1$ in $G$. We claim: a word $w$ in $S$ of length $n$ with $w = 1$ in $G$ is, in the free group on $S$, a product of at most $\delta_H(Kn) + n$ conjugates of elements of $R$ and their inverses.
@@ -34,7 +32,7 @@ So $\langle S \mid R \rangle$ is a finite presentation of $G$ with $\delta_G(n) 
 The free group $F_2 = \langle a, b \mid \varnothing \rangle$ has the Dehn function $0$. The group $\mathbb{Z}^2$ has $\delta(4n) \geq n^2$ by @prop:wmet-area-square, and this is not $\preceq 0$. So $\mathbb{Z}^2$ is not quasi-isometric to $F_2$, and in the same way not to $\mathbb{Z}$.
 :::
 
-These are the invariants of this book, each with two groups that it tells apart.
+The table lists invariants of this book, each with two groups that it tells apart.
 
 | Invariant | Two groups | Proof |
 | --- | --- | --- |
@@ -50,19 +48,19 @@ These are the invariants of this book, each with two groups that it tells apart.
 
 Commensurable groups are quasi-isometric. The converse is false. For a finite group $F$ let $F \wr \mathbb{Z}$ be the set of the pairs $(\varphi, p)$, where $p \in \mathbb{Z}$ and $\varphi \colon \mathbb{Z} \to F$ has $\varphi(m) \neq 1$ for only finitely many $m$. The product is
 $$ (\varphi, p)(\psi, q) = (\varphi \cdot \psi_p, \; p + q) \qquad \text{with } \psi_p(m) = \psi(m - p) . $$ {#eq:qiso-wreath}
-This is the [[wreath-product|wreath product]]. For $F = \mathbb{Z}/2$ it is the lamplighter group (@def:wmet-lamplighter). Now each lamp has $|F|$ states. The step $t = (1, 1)$ and the elements $(\varphi, 0)$ with $\varphi(m) = 1$ for all $m \neq 0$ generate the group.
+This is the [[wreath-product|wreath product]]. For $F = \mathbb{Z}/2$ it is the lamplighter group (@def:wmet-lamplighter). The step $t = (1, 1)$ and the elements $(\varphi, 0)$ with $\varphi(m) = 1$ for all $m \neq 0$ generate the group.
 
 ::: proposition prop:qiso-wreath (Two groups with one Cayley graph)
 The groups $\mathbb{Z}/60 \wr \mathbb{Z}$ and $A_5 \wr \mathbb{Z}$ are quasi-isometric, but not commensurable.
 :::
 
 ::: proof
-In $F \wr \mathbb{Z}$, right multiplication by $t^{\pm 1}$ changes $p$ to $p \pm 1$. Right multiplication by the other generators changes the value $\varphi(p)$ into each other element of $F$. This description does not use the product of $F$. Both $\mathbb{Z}/60$ and $A_5$ have $60$ elements. A bijection $\beta$ between them with $\beta(1) = 1$ gives the bijection $(\varphi, p) \mapsto (\beta \circ \varphi, p)$, which keeps neighbours in both directions. So it is an isometry of the word metrics.
+In $F \wr \mathbb{Z}$, right multiplication by $t^{\pm 1}$ changes $p$ to $p \pm 1$. Right multiplication by the other generators changes the value $\varphi(p)$ into each other element of $F$. This does not use the product of $F$. Both $\mathbb{Z}/60$ and $A_5$ have $60$ elements. A bijection $\beta$ between them with $\beta(1) = 1$ gives the bijection $(\varphi, p) \mapsto (\beta \circ \varphi, p)$, which keeps neighbours in both directions. So it is an isometry of the word metrics.
 
 $\mathbb{Z}/60 \wr \mathbb{Z}$ has the abelian normal subgroup of all $(\varphi, 0)$ with the quotient $\mathbb{Z}$, so it is solvable, and so are its subgroups. We show that each subgroup $K$ of finite index in $G = A_5 \wr \mathbb{Z}$ contains a copy of $A_5$, which is not solvable. By making $K$ smaller we may assume that $K$ is normal. Let $A_m \cong A_5$ be the subgroup of all $(\varphi, 0)$ with $\varphi = 1$ outside $m$. Since $A_5$ is simple (@thm:alt-a5-simple), $A_m \cap K$ is $1$ or $A_m$. Suppose that it is $1$ for each $m$. Then $G \to G/K$ is injective on each $A_m$. The finite group $G/K$ has only finitely many subgroups, so $A_m$ and $A_l$ have the same image for some $m \neq l$. Elements of $A_m$ and $A_l$ commute, so this image is abelian, a contradiction.
 :::
 
-So a group can be quasi-isometric to a solvable group and have no solvable subgroup of finite index. This example is due to Dyubina [@dyubina2000].
+So "to have a solvable subgroup of finite index" is not an invariant [@dyubina2000].
 
 ::: check chk:qiso-invariants
 1. Is "to have an element of order $2$" a quasi-isometry invariant?

@@ -2,7 +2,7 @@
 title: Rigidity
 ---
 
-A quasi-isometry forgets the product of a group. How much of the group can we still find from its large shape? For some groups the answer is: all of it, up to finite groups. This is called quasi-isometric rigidity. We state some results and prove none of them. In the table, $G$ is a finitely generated group.
+How much of a group can we find from its large shape? For some groups the answer is: all of it, up to finite groups. This is called quasi-isometric rigidity. We state some results without proof. In the table, $G$ is a finitely generated group.
 
 | $G$ is quasi-isometric to | Then | Sources |
 | --- | --- | --- |

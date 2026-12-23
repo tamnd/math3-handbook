@@ -2,7 +2,7 @@
 title: Asymptotic cones
 ---
 
-In @fig:qiso-opening we went away from $\mathbb{Z}^2$, and it began to look like a plane. We now construct the space that is seen from infinitely far away. For a metric space $(X, d)$ the space $(X, \frac1n d)$ is $X$ seen at the scale $n$. We need a limit of these spaces, and the numbers $\frac1n d(x_n, y_n)$ need not converge. An ultrafilter chooses a limit for each bounded sequence.
+For a metric space $(X, d)$ the space $(X, \frac1n d)$ is $X$ seen from the distance $n$, as in @fig:qiso-opening. We want a limit of these spaces, but the numbers $\frac1n d(x_n, y_n)$ need not converge. An ultrafilter chooses a limit for each bounded sequence.
 
 Let $\omega$ be an [[ultrafilter|ultrafilter]] on $\{1, 2, 3, \dots\}$ that contains all sets with finite complement. By @thm:club-ultrafilter-exists there is one. Let $(a_n)$ be a bounded sequence of real numbers. Then there is exactly one $a \in \mathbb{R}$ with $\{ n : |a_n - a| < \epsilon \} \in \omega$ for all $\epsilon > 0$. We write $a = \lim_\omega a_n$. To find $a$, cut an interval that contains all $a_n$ into halves. For one half the set of the $n$ with $a_n$ in this half is in $\omega$. Go on with this half. The intervals shrink to a point $a$. There is only one $a$, since two disjoint sets are not both in $\omega$. The set $\omega$ is closed under finite intersections, so the usual rules hold for sums, multiples and $\leq$. If $a_n$ converges, then $\lim_\omega a_n$ is the usual limit.
 
@@ -26,7 +26,7 @@ $$ \frac1L \frac{d(x_n, y_n)}{n} - \frac{C}{n} \leq \frac{d(f(x_n), f(y_n))}{n} 
 With $y_n = p$ this shows that $(f(x_n))$ is one of the sequences for $Y$ and the base point $f(p)$. The limit $\lim_\omega$ gives @eq:qiso-cone-map, since $\frac{C}{n} \to 0$. So $\hat f$ is well defined, continuous and injective, and its inverse on the image is continuous. If $f$ is a quasi-isometry, let $g$ be a quasi-inverse, and let $[y_n] \in \operatorname{Cone}_\omega(Y)$. Then $x_n = g(y_n)$ gives a point of $\operatorname{Cone}_\omega(X)$, and $d(f(x_n), y_n) \leq C$. So $\hat f[x_n] = [y_n]$.
 :::
 
-The error $C$ is gone, and only the factor $L$ is left. In a cone, a quasi-isometry has become a map that we can study by topology.
+The error $C$ is gone, and only the factor $L$ is left.
 
 ::: figure fig:qiso-cone {fig=g17-qiso-cone width=1.0}
 The ball of radius $n$ around $0$ in $\mathbb{Z}^2$ for the word metric, drawn at the scale $\frac1n$. (a) $n = 1$ with $5$ points. (b) $n = 4$ with $41$ points. (c) $n = 16$ with $545$ points. The line is the unit sphere $|u_1| + |u_2| = 1$ in the cone.

@@ -63,5 +63,4 @@ Prove in Lean the upper estimate of @exr:qiso-composite: if $d(f_1(x), f_1(x')) 
 ## Talk about it
 
 1. Explain to a friend who knows only the Euclidean plane why $\mathbb{Z}^2$ and $\mathbb{R}^2$ have the same shape, and why a tree with three edges at each vertex has a different one. Use no formula.
-2. Which properties of a city map stay if you see the city from the moon? Which of them are quasi-isometry invariants?
-3. A small project: draw the tiling of $\mathbb{Z}^2$ by copies of a shape with $5$ squares, one copy for each element of a subgroup of index $5$. Which map from $\mathbb{Z}^2$ to the subgroup sends each square to its copy? Find its constants, and compare different shapes.
+2. A small project: draw the tiling of $\mathbb{Z}^2$ by copies of a shape with $5$ squares, one copy for each element of a subgroup of index $5$. Which map from $\mathbb{Z}^2$ to the subgroup sends each square to its copy? Find its constants, and compare different shapes.
