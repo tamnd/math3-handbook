@@ -169,6 +169,27 @@ All of them are $0$ or $1$ modulo $4$, as Stickelberger's theorem says. The squa
 :::
 
 ::: solution exr:ldif-lean-gaussian
-@@lean@@
+```lean
+import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.NumberTheory.NumberField.Basic
+import Mathlib.Tactic.LinearCombination
+
+open Polynomial NumberField
+
+theorem two_mem_different (L : Type*) [Field L] [NumberField L] (x : 𝓞 L)
+    (hx : Algebra.adjoin ℚ {(x : L)} = ⊤) (hm : minpoly ℤ x = X ^ 2 + 1) :
+    (2 : 𝓞 L) ∈ differentIdeal ℤ (𝓞 L) := by
+  have h := aeval_derivative_mem_differentIdeal ℤ ℚ L x hx
+  have hr : x ^ 2 + 1 = 0 := by
+    have := minpoly.aeval ℤ x
+    rw [hm] at this
+    simpa using this
+  have hd : derivative (X ^ 2 + 1 : ℤ[X]) = X + X := by simp [two_mul]
+  rw [hm, hd, map_add, aeval_X, ← two_mul] at h
+  have h3 := Ideal.mul_mem_left _ (-x) h
+  have h4 : -x * (2 * x) = 2 := by linear_combination (-2) * hr
+  rwa [h4] at h3
+```
+
 The derivative of $X^2 + 1$ is $2X$, so the theorem of Mathlib gives that $2x$ is in the different. An ideal contains all multiples of its elements, and $-x \cdot 2x = 2$ because $x^2 = -1$.
 :::
