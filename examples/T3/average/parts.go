@@ -18,9 +18,13 @@ func Parts(x, Q, U, V int) (sizes [5]float64) {
 			classes[i] = make([]float64, q)
 		}
 		for i, part := range split {
-			for n, v := range part {
-				classes[i][n%q] += v
-				classes[4][n%q] += v
+			a := 0 // a is n mod q
+			for _, v := range part {
+				classes[i][a] += v
+				classes[4][a] += v
+				if a++; a == q {
+					a = 0
+				}
 			}
 		}
 		weight := float64(q) / float64(characters.Phi(q))
