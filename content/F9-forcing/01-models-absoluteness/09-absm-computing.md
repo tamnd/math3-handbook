@@ -73,7 +73,8 @@ The line for `ExistsIn` shows @thm:absm-delta-zero at work. If `m` is transitive
 ::: example ex:absm-evaluate (Which of the 16 sets are ordered pairs?)
 We evaluate "$z$ is an ordered pair" for each of the 16 elements of $V_4$. The answer is true for the codes 2, 4, 10 and 12. They are
 $$ (0, 0) = \{1\}, \quad (1, 1) = \{\{1\}\}, \quad (0, 1) = \{1, 2\}, \quad (1, 0) = \{\{1\}, 2\} . $$
-The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The bounded formula of @prop:absm-basic-notions looks at 1251 atomic formulas in the 16 cases together. The formula $\exists x\, \exists y\ (z = (x, y))$, in which $x$ and $y$ run over all of $V_4$, looks at 8850.:::
+The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The bounded formula of @prop:absm-basic-notions looks at 1251 atomic formulas in the 16 cases together. The formula $\exists x\, \exists y\ (z = (x, y))$, in which $x$ and $y$ run over all of $V_4$, looks at 8850.
+:::
 
 ## The axioms in finite sets
 

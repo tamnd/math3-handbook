@@ -24,8 +24,9 @@ UPY, LOWY = 1.6, 0.0
 
 ALT = ("Two horizontal lines. The upper one shows the ordinals of H(omega_3), with marks at 0, delta_X, omega_1, "
        "omega_2 and omega_3. The ordinals of X are thick: all from 0 to delta_X, none from there to omega_1, then a "
-       "thick part that starts at omega_1, two dots, a thick part that starts at omega_2, and a dot. The lower line shows "
-       "the ordinals of M without gaps. Dashed arrows take omega_1 down to delta_X, and omega_2 down to its image.")
+       "thick part that starts at omega_1, two dots, a thick part that starts at omega_2, and a dot. The lower line "
+       "shows the ordinals of M without gaps. Dashed arrows take omega_1 down to delta_X, and omega_2 down to its "
+       "image.")
 
 
 @figure("f9-absm-collapse", size=(FULL * 0.95, 1.9), alt=ALT)
