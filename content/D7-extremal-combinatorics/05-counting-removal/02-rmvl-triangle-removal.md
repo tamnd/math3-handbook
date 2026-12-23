@@ -74,8 +74,6 @@ triangles. This is a contradiction, so $G'$ has no triangle.
 
 The converse is easy: an edge is in fewer than $n$ triangles. So a graph that becomes triangle-free after the deletion of $\varepsilon n^2$ edges has at most $\varepsilon n^3$ triangles.
 
-We often use the theorem in this form: if more than $\varepsilon n^2$ edges must be deleted from a graph to destroy all its triangles, then it has more than $\delta n^3$ triangles.
-
 ::: example ex:rmvl-few (What "few" means)
 A graph with $n = 10^6$ vertices has fewer than $5 \cdot 10^{11}$ edges, and it can have more than $10^{17}$ triangles. Let it have $10^{12}$ triangles. This is only the part $10^{-6}$ of $n^3$, but it is still more triangles than edges. The deletion of one edge from each triangle can therefore not explain the theorem. An edge that is deleted must destroy many triangles, and the partition shows which edges do this.
 :::

@@ -95,8 +95,6 @@ $$ e(G_{m-1}) - t_r(m-1) \ge e(G_m) - (\delta_m - 1) - t_r(m) + \delta_m = e(G_m
 So $e(G_m) \ge t_r(m) + (n - m)$ for each graph in the sequence. If the sequence reached $m = n_1$, then $G_{n_1}$ would have at least $n - n_1 \ge n_1^2 - n_1 > \binom{n_1}{2}$ edges, which is impossible. So it stops at some $m > n_1$ with $\delta(G_m) \ge \delta_m$. By @lem:rmvl-critical-degree $G_m = T_r(m)$, so $e(G_m) = t_r(m)$. This gives $n - m \le 0$. So $m = n$, and $G = T_r(n)$.
 :::
 
-The sequence of deletions reduces the statement to graphs with a large smallest degree. The extra edges that we collect on the way exclude long sequences.
-
 ::: example ex:rmvl-pentagon (The pentagon)
 The cycle $C_5$ has a critical edge and $r = 2$, so $\operatorname{ex}(n, C_5) = \lfloor \frac{n^2}{4} \rfloor$ for all large $n$. For small $n$ this is false. On 4 vertices no graph contains $C_5$, so $\operatorname{ex}(4, C_5) = 6 > 4$. On 5 vertices, $K_4$ and one more vertex with one edge have 7 edges, and $\lfloor \frac{25}{4} \rfloor = 6$. On 7 vertices, two copies of $K_4$ with one common vertex have $12 = \lfloor \frac{49}{4} \rfloor$ edges. So $T_2(7)$ is not the only graph with this number of edges and without $C_5$.
 :::

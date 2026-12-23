@@ -32,7 +32,7 @@ The sets $V_i$ may be equal, for example for two vertices of $H$ that are not ad
 
 ## Counting copies
 
-The embedding lemma gives one copy. The next theorem gives their number, from above and from below. Its proof is short, since it uses regularity through one inequality.
+The embedding lemma gives one copy. The next theorem gives their number, from above and from below.
 
 ::: theorem thm:rmvl-counting (Counting lemma)
 Let $H$ be a graph with the vertices $1, \dots, h$, let $\varepsilon > 0$, and let $V_1, \dots, V_h$ be nonempty sets of vertices of a graph $G$, not necessarily different. For each edge $ij$ of $H$ let the pair $(V_i, V_j)$ be $\varepsilon$-regular with the density $d_{ij}$. Let $N$ be the number of the $h$-tuples $(x_1, \dots, x_h) \in V_1 \times \dots \times V_h$ such that $x_i x_j$ is an edge of $G$ for each edge $ij$ of $H$. Then
