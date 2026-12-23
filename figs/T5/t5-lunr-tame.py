@@ -45,7 +45,7 @@ def plot(c):
                 u, w = (x1 - x0) / d, (y1 - y0) / d
                 c.arrow((s + x0 + 0.1 * u, y0 + 0.1 * w), (s + x1 - 0.1 * u, y1 - 0.1 * w), color="accent", width=1.1)
             else:
-                c.arc((s + x0, y0 - 0.17), 0.17, 1.75 * pi, 3.25 * pi, color="accent", width=1.1)
+                c.arc((s + x0, y0 - 0.17), 0.17, 125, 415, color="accent", width=1.1)
         for j, (x, y) in enumerate(AT):
             c.point((s + x, y), color="ink", r=2.2)
             c.label((s + 1.24 * x, 1.24 * y), str(j), pos="center", size="footnotesize", gap=0)
