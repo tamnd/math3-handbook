@@ -5965,18 +5965,3 @@
     vi: định lý Kruskal-Katona
   home: D7/06-set-systems/07-sset-kruskal-katona
   prerequisites: [shadow-set-family, colexicographic-order, compression-set-family]
-- id: shattered-set
-  term:
-    en: shattered set
-    vi: tập bị tách hoàn toàn
-  forms:
-    en: [shattered sets]
-    vi: [các tập bị tách hoàn toàn]
-  home: D7/06-set-systems/08-sset-traces
-  prerequisites: [power-set]
-- id: sauer-shelah-lemma
-  term:
-    en: Sauer-Shelah lemma
-    vi: bổ đề Sauer-Shelah
-  home: D7/06-set-systems/08-sset-traces
-  prerequisites: [shattered-set, down-set]

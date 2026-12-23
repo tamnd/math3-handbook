@@ -16,7 +16,7 @@ The theorem on shattered sets was found three times about 1970: by N. Sauer [@sa
 
 ## Where it goes
 
-Chapter 7 studies sunflowers, and uses them for families in which every two members have at least $t$ common elements. Chapter 8 bounds families whose intersections have given sizes, with vector spaces and polynomials. The study of families of sets with one order, the inclusion, is a part of the theory of ordered sets, which D2 treats. Shattered sets are a basic notion of learning theory: a class of functions can be learned from examples if its dimension in the sense of @sec:sset-traces is finite.
+Chapter 7 studies sunflowers, and uses them for families in which every two members have at least $t$ common elements. Chapter 8 bounds families whose intersections have given sizes, with vector spaces and polynomials. The study of families of sets with one order, the inclusion, is a part of the theory of ordered sets, which D2 treats. Shattered sets are a basic notion of probability and learning theory. P8 Chapter 9 gives another proof of the lemma of Sauer and Shelah and uses it for uniform laws of large numbers. In learning theory a class of functions can be learned from examples if its dimension in the sense of @sec:sset-traces is finite.
 
 ## Other books
 

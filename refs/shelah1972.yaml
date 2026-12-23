@@ -1,12 +1,12 @@
 key: shelah1972
 type: article
 authors: [Saharon Shelah]
-title: "A combinatorial problem; stability and order for models and theories in infinitary languages"
+title: A combinatorial problem; stability and order for models and theories in infinitary languages
 journal: Pacific Journal of Mathematics
 volume: 41
 number: 1
 year: 1972
 pages: 247-261
 doi: 10.2140/pjm.1972.41.247
-open: false
-note: One of the sources of the Sauer-Shelah lemma.
+open: true
+note: Proves the bound on families of sets without a large shattered set, for use in model theory.

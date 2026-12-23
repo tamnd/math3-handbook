@@ -1,0 +1,12 @@
+key: thomassenwoess1993
+type: article
+authors: [Carsten Thomassen, Wolfgang Woess]
+title: Vertex-transitive graphs and accessibility
+journal: Journal of Combinatorial Theory, Series B
+volume: 58
+number: 2
+year: 1993
+pages: 248-268
+doi: 10.1006/jctb.1993.1042
+open: false
+note: Defines accessible graphs by cuts of bounded size, and shows that a finitely generated group is accessible exactly if its Cayley graphs are.

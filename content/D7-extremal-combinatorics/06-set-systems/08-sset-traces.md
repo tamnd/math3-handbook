@@ -9,7 +9,7 @@ The shifts $S_{ij}$ keep the size of each member. In this section we use a simpl
 The *trace* of a family $\mathcal{F}$ on a set $T$ is the family $\{ F \cap T : F \in \mathcal{F} \}$. It shows how much of $\mathcal{F}$ you can see through the window $T$.
 
 ::: definition def:sset-shattered (Shattered set)
-A family $\mathcal{F}$ *shatters* a finite set $T$ if its trace on $T$ consists of all $2^{\lvert T \rvert}$ subsets of $T$. Then $T$ is a **shattered set** of $\mathcal{F}$.
+A family $\mathcal{F}$ *shatters* a finite set $T$ if its trace on $T$ consists of all $2^{\lvert T \rvert}$ subsets of $T$. Then $T$ is a *shattered set* of $\mathcal{F}$.
 :::
 
 Every nonempty family shatters $\emptyset$. If $\mathcal{F}$ shatters $T$, it shatters each subset of $T$. A family with fewer than $2^d$ members shatters no set with $d$ elements. How many members force a shattered set of this size?
@@ -48,7 +48,7 @@ Let $\mathcal{D}$ be the final family of the down-shifts. It has $\lvert \mathca
 The sum in @eq:sset-sauer is the number of subsets of $[n]$ with fewer than $d$ elements. So one of the shattered sets has at least $d$ elements, and its subsets with $d$ elements are shattered. The family of all sets with fewer than $d$ elements shatters no set $T$ with $d$ elements, since $T$ is not in the trace on $T$. So the bound cannot be smaller.
 :::
 
-This is the **Sauer-Shelah lemma**. The largest size of a shattered set is called the *Vapnik-Chervonenkis dimension* of the family.
+This is the lemma of Sauer and Shelah. The largest size of a shattered set is called the *Vapnik-Chervonenkis dimension* of the family.
 
 ::: example ex:sset-twelve (Twelve subsets of a set with four elements)
 Take any 12 subsets of $[4]$. Since $1 + 4 = 5 < 12$, some pair is shattered. Since $1 + 4 + 6 = 11 < 12$, some triple is shattered: three elements such that all 8 subsets occur as traces. With 11 subsets this can fail, for the family of all sets with at most two elements. No family of fewer than 16 sets shatters $[4]$.
