@@ -27,8 +27,8 @@ ALT = ("Two panels over x from -0.25 to 1.25. A thin black sawtooth rises from -
 @figure("t3-anex-sawtooth", size=(FULL, 2.1), panels=2, aspect="auto", alt=ALT)
 def sawtooth(a, b):
     for c, D in ((a, 5), (b, 20)):
-        c.axes(-0.25, 1.25, -0.95, 0.95, xlabel="x", ylabel="", xticks=[0, 1], yticks=[-0.5, 0.5],
-               yticklabels=[r"-\frac12", r"\frac12"], over=0.08, zero="", bare=("x0",))
+        c.axes(-0.33, 1.25, -0.95, 0.95, xlabel="x", ylabel="", xticks=[0, 1], yticks=[-0.5, 0.5],
+               yticklabels=[r"-\frac12", r"\frac12"], over=0.08, zero="", origin=(-0.33, -0.95))
         for s in SAW:
             c.curve(s, color="ink", width=0.7)
         c.curve(list(zip(X, F[D][1])), color="series1", width=1.0)

@@ -22,7 +22,7 @@ def types(a, b):
         a.segment((1, d), (r, d), color="light", width=0.5)
         for m in range(1, r + 1):
             a.point((m, d), r=0.8)
-    a.label((12, 7), "md = 60", pos="center", size="footnotesize")
+    a.label((24, 6.5), "md = 60", pos="center", size="footnotesize")
     for m0, m1, k in ((U, 2 * U, 0.88), (2 * U, N / V, 0.72)):
         b.region([(m0 + 0.5, V + 0.5)] + [p for p in curve(m0 + 0.5, min(m1 + 0.5, N / (V + 0.5)))] +
                  [(min(m1 + 0.5, N / (V + 0.5)), V + 0.5)], k=k)

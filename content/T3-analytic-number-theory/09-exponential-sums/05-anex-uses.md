@@ -107,7 +107,7 @@ Here the first integral is the area of a sector and a triangle, and the second i
 For $x = 10^{10}$ the divisor error is 622.6 and the circle error is $-1078.9$, while $x^{1/3} = 2154.4$ and $x^{1/4} = 316.2$. @fig:anex-divisor-error shows smaller $x$.
 
 ::: figure fig:anex-divisor-error {fig=t3-anex-divisor-error width=0.95}
-The error $\Delta(x) = \sum_{n \le x} \tau(n) - x \log x - (2\gamma - 1) x$ for $x \le 10^5$, with the curves $\pm x^{1/3}$ (dashed) and $\pm x^{1/4}$.
+The error $\Delta(x) = \sum_{n \le x} \tau(n) - x \log x - (2\gamma - 1) x$ for $x \le 10^5$, with the curves $\pm x^{1/3}$ (dashed) and $\pm x^{1/4}$. The highest peaks are at numbers with many divisors.
 :::
 
 One expects the bound $O_\varepsilon(x^{1/4 + \varepsilon})$ in both problems, and no exponent below $\frac14$ is possible. Huxley proved the exponent $\frac{131}{416} = 0.3149$ with a power of $\log x$ [@huxley2003].

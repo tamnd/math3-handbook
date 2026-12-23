@@ -2,7 +2,7 @@
 title: "Link: equidistribution"
 ---
 
-This section is for the readers of N10. The later chapters do not depend on it.
+This section is for the readers of N10, and no later chapter needs it.
 
 ## Weyl sums and ergodic theorems {#sec:anex-n10-link link=N10}
 

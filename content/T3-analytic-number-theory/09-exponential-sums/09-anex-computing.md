@@ -8,7 +8,7 @@ How many digits of a sum of a million terms $e(n^2\alpha)$ are right?
 
 A `float64` has 53 binary digits. For $n = 10^6$ the number $n^2\alpha$ is about $10^{12}$, so 40 digits are used for the integer part, and only 13 digits remain for the phase. So we reduce modulo 1 before we round. We store $\alpha$ modulo 1 as an integer $A$ with $\frac{A}{2^{64}} \le \alpha < \frac{A + 1}{2^{64}}$. A product of unsigned 64-bit integers is computed modulo $2^{64}$, and this is the reduction modulo 1. So $n^2 A$ has no rounding error, only the error of $A$ times $n^2$. This is at most $n^2 \cdot 2^{-64}$, which is less than $6 \cdot 10^{-8}$ for $n \le 10^6$. For the primes $p \le 10^6$ the error of $p\alpha$ is less than $6 \cdot 10^{-14}$.
 
-The second error comes from the addition. Each of the $N$ additions can lose half a unit in the last place of the partial sum. The program keeps the lost part and adds it at the end.
+The second error comes from the additions. Each can lose half a unit in the last place of the partial sum. The program keeps the lost part and adds it at the end.
 
 ```go file=examples/T3/exponential/sums.go region=sum
 func twoSum(a, b, lost float64) (sum, newLost float64) {
