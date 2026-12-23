@@ -91,6 +91,6 @@ You can read the book in order. The paths below are shorter, and each one leads 
 - The core, for every reader: Chapters 1 to 4.
 - The path to the milestone: Chapters 1, 3 and 4, Sections 8.1 and 8.2, and Chapter 12.
 - The path to random graphs (D18): Chapters 1 to 4, 7, 8 and 9.
-- The path to extremal combinatorics (D7): Chapters 1, 2, 5 and 6, and Sections 12.6 and 12.7.
+- The path to extremal combinatorics (D7): Chapters 1, 2, 3, 4, 6, 7 and 12, and Sections 8.1 and 8.2.
 - The path to algorithms (D14 and D15): Chapters 1, 5, 10 and 11.
 - A course of one semester: Chapters 1 to 5, 7, 8 and 9.

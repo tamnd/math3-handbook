@@ -10,7 +10,7 @@ In general a set is a mixture. The lemma of this section, due to A. P. Morse, se
 
 Let $B \subseteq \mathbb{R}^d$ be a compact ball of positive radius and $U \subseteq \mathbb{R}^m$ open. A $C^1$ embedding of $B$ into $U$ is a map $\psi \colon B \to U$ that extends to an injective map of class $C^1$ on a neighbourhood of $B$, with injective derivatives.
 
-::: lemma lem:msrd-flat (Morse's decomposition lemma)
+::: lemma lem:msrd-flat (Morse's decomposition lemma) {lean="none: Mathlib has no decomposition lemma of this kind"}
 Let $m, k \geq 0$ be integers, let $U \subseteq \mathbb{R}^m$ be open and $A \subseteq U$ any subset. Then there are a countable set $A_0$ and at most countably many sets $A_1, A_2, \dots$ with $A = A_0 \cup A_1 \cup A_2 \cup \cdots$. For each $i \geq 1$ there is a $C^1$ embedding $\psi_i \colon B_i \to U$ of a compact ball $B_i$ of dimension $m_i$ with $1 \leq m_i \leq m$ and $A_i \subseteq \psi_i(B_i)$. They have this property. Let $f \colon U \to \mathbb{R}$ be of class $C^k$ and $f = 0$ on $A$. Then for each $i$ and each $\varepsilon > 0$ there is a $\delta > 0$ such that
 $$ |f(\psi_i(x))| \leq \varepsilon |x - y|^k \qquad \text{for all } x, y \in B_i \text{ with } \psi_i(y) \in A_i \text{ and } |x - y| < \delta . $$ {#eq:msrd-flat}
 :::

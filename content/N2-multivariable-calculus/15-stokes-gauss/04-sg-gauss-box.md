@@ -53,7 +53,7 @@ Boxes, tetrahedra, balls and solid cylinders are elementary solids. For the ball
 A solid between the graph of $\varphi$ below and the graph of $\psi$ above, over a disc $D$ of the $xy$-plane. The outward normal points up on the top, down on the bottom, and sideways on the vertical side wall. A vertical segment enters the solid through the bottom and leaves through the top.
 :::
 
-::: theorem thm:gauss-elementary (Gauss's theorem for an elementary solid)
+::: theorem thm:gauss-elementary (Gauss's theorem for an elementary solid) {lean="none: the proof needs flux integrals over the curved faces of an elementary solid, and it is long"}
 Let $E$ be an elementary solid, and let $\mathbf{F}$ be a vector field of class $C^1$ on an open set that contains $E$. Then
 $$ \iint_{\partial E} \mathbf{F} \cdot d\mathbf{S} = \iiint_E \operatorname{div} \mathbf{F} \, dV , $$ {#eq:sg-gauss}
 where $\partial E$ has the outward normal.

@@ -4,7 +4,7 @@ title: The general theorems and their hypotheses
 
 We proved Gauss's theorem for elementary solids. Most solids that we meet can be cut into finitely many elementary solids, as in Chapter 13 we cut plane regions into elementary regions (@prop:green-pieces). Then the theorem holds for the whole solid. Each inner face belongs to two pieces, and the two outward normals there are opposite, so the fluxes through the inner faces cancel. What remains is the flux through the boundary of the whole solid.
 
-::: theorem thm:gauss-general (Gauss's theorem, or the divergence theorem)
+::: theorem thm:gauss-general (Gauss's theorem, or the divergence theorem) {lean="none: the statement uses closed surfaces made of several patches with the outward normal, which this library has not defined yet"}
 Let $E \subseteq \mathbb{R}^3$ be a compact set whose boundary $\partial E$ is a union of finitely many closed surfaces, each made of finitely many regular surface patches, and let $\partial E$ have the outward normal $\mathbf{n}$. Let $\mathbf{F}$ be a vector field of class $C^1$ on an open set that contains $E$. Then
 $$ \iint_{\partial E} \mathbf{F} \cdot \mathbf{n} \, dS = \iiint_E \operatorname{div} \mathbf{F} \, dV . $$ {#eq:sg-gauss-general}
 :::
