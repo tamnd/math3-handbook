@@ -25,7 +25,7 @@ $$ \exists y\, \Bigl( y \in M \wedge \forall z\, \bigl( z \in M \to ( z \in y \l
 
 ::: answer chk:absm-delta-zero
 1. "$z = x \cap y$" is $\forall u \in z\ (u \in x \wedge u \in y) \wedge \forall u \in x\ (u \in y \to u \in z)$. "$x$ is a singleton" is $\exists y \in x\ \forall u \in x\ (u = y)$.
-2. The statement "there is a bijection $f$ from $x$ onto $y$" is $\Sigma_1$, as "$f$ is a bijection from $x$ onto $y$" is $\Delta_0$. So it is upward absolute. It is not absolute, so by @cor:absm-sigma-one it is not equivalent to a $\Pi_1$ formula in ZFC, if there is a countable transitive model of ZFC: a countable transitive model $M$ contains infinite sets that are equinumerous in $\mathbf{V}$ and not in $M$, as $\omega$ and $\omega_1^M$.
+2. The statement "there is a bijection $f$ from $x$ onto $y$" is $\Sigma_1$, as "$f$ is a bijection from $x$ onto $y$" is $\Delta_0$. So it is upward absolute. Suppose that there is a countable transitive model $M$ of ZFC. Then the statement is not absolute for $M$, so by @cor:absm-sigma-one it is not equivalent to a $\Pi_1$ formula in ZFC. For $M$ contains infinite sets that are equinumerous in $\mathbf{V}$ and not in $M$, as $\omega$ and $\omega_1^M$.
 3. Yes. "$\alpha$ is a cardinal" is $\Pi_1$. If a function $f \in M$ maps an element of $\alpha$ onto $\alpha$, then $f \in N$, and it does the same there. So the statement goes down from $N$ to $M$.
 :::
 

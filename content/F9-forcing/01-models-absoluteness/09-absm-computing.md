@@ -36,7 +36,7 @@ Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$, about on
 ## An evaluator for formulas
 
 ::: algorithm alg:absm-evaluate (Truth of a formula in a finite set)
-Input: a finite transitive set $M$, a formula $\varphi$ in which no variable is bound twice or is both free and bound, and a table $a$ with a value in $M$ for each free variable of $\varphi$. Output: the truth value of $\varphi^M$ at $a$.
+Input: a finite transitive set $M$, a formula $\varphi$, and a table $a$ with a value in $M$ for each free variable of $\varphi$. No variable of $\varphi$ is bound twice or is both free and bound. Output: the truth value of $\varphi^M$ at $a$.
 
 1. If $\varphi$ is $x \in y$ or $x = y$: look up $a(x)$ and $a(y)$, and compare.
 2. If $\varphi$ is $\neg \psi$ or $\psi \wedge \chi$: evaluate the parts and combine the results.

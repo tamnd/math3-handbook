@@ -124,7 +124,7 @@ Let the axiom be true in $H(\kappa)$, and let $\mu < \kappa$ be a cardinal. Then
 
 Conversely, let $\kappa$ be inaccessible, and let $A \in H(\kappa)$. Each subset of $A$ is in $H(\kappa)$, and there are $2^{|A|} < \kappa$ of them. So $\mathcal{P}(A) \in H(\kappa)$ by part 3 of @lem:absm-h-kappa.
 
-It remains to show that $V_\kappa \subseteq H(\kappa)$ for an inaccessible $\kappa$. If $x \in V_\kappa$, then $x \in V_\alpha$ for some $\alpha < \kappa$, and $\operatorname{TC}(x) \subseteq V_\alpha$, since $V_\alpha$ is transitive. In F3 we saw, just before @thm:cum-inaccessible-model, that $|V_\alpha| < \kappa$. So $x \in H(\kappa)$.
+It remains to show that $V_\kappa \subseteq H(\kappa)$ for an inaccessible $\kappa$. If $x \in V_\kappa$, then $x \in V_\alpha$ for some $\alpha < \kappa$, and $\operatorname{TC}(x) \subseteq V_\alpha$, since $V_\alpha$ is transitive. The text of F3 before @thm:cum-inaccessible-model shows that $|V_\alpha| < \kappa$. So $x \in H(\kappa)$.
 :::
 
 For singular $\kappa$ the last sentence can be false. If some stage $V_\alpha$ is a model of ZFC, then the least such $\alpha$ is a cardinal $\kappa$ of cofinality $\omega$ (@exr:absm-least-model), and $H(\kappa) = V_\kappa$, since $|V_\beta| < \kappa$ for each $\beta < \kappa$.
