@@ -12,6 +12,9 @@ $$ c_\beta = \sum_{i=1}^{d} (x_i)_W(y_i)_W . $$
 For a semisimple $L$ over $\mathbb{C}$ and a faithful module $V$, we write $c_V$ for the Casimir element of the trace form $\beta_V$.
 :::
 
+::: lean def:ssla-casimir
+:::
+
 The operator does not depend on the basis. Let $x'_i = \sum_j P_{ij}x_j$ be another basis, with the dual basis $y'_i = \sum_l R_{il}y_l$. Then $\delta_{ij} = \beta(x'_i, y'_j) = \sum_l P_{il}R_{jl}$, so $PR^T = I$, and then $P^TR = I$. So
 $$ \sum_i x'_iy'_i = \sum_{j,l}\left(\sum_i P_{ij}R_{il}\right)x_jy_l = \sum_j x_jy_j . $$
 It does depend on the form: for $t \neq 0$ the dual basis under $t\beta$ is $t^{-1}y_i$, so $c_{t\beta} = t^{-1}c_\beta$. The products $x_iy_i$ are products of operators on $W$. They are not brackets, and $c_\beta$ is in general not the action of an element of $L$.

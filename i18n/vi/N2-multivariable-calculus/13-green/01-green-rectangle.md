@@ -1,7 +1,7 @@
 ---
 title: Định lý Green cho hình chữ nhật
 source: content/N2-multivariable-calculus/13-green/01-green-rectangle.md
-source_hash: "e797133c"
+source_hash: "67d7a582"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Theo @thm:line-integral-reparametrization, số này không đổi qua một ph�
 
 ::: definition def:positively-oriented-boundary (Biên định hướng dương)
 Cho $D \subseteq \mathbb{R}^2$ là một tập đóng và bị chặn có biên là hợp của hữu hạn đường cong đóng $C^1$ từng khúc không cắt nhau. Một chiều trên mỗi đường cong này là một **biên định hướng dương** của $D$ nếu $D$ nằm bên trái của mỗi đường cong. Nghĩa là, tại mỗi điểm $\mathbf{p}$ của một đường cong mà tại đó vận tốc $\mathbf{v}$ của nó tồn tại và khác $\mathbf{0}$, các điểm $\mathbf{p} + s(-v_2, v_1)$ nằm trong $D$ với mọi $s > 0$ đủ nhỏ. Ta viết $\partial D$ cho biên với chiều này, và $\int_{\partial D}$ cho tổng các tích phân đường trên các đường cong của nó.
+:::
+
+::: lean def:positively-oriented-boundary
 :::
 
 Vectơ $(-v_2, v_1)$ là $\mathbf{v}$ quay một phần tư vòng ngược chiều kim đồng hồ. Vậy nếu bạn đi dọc theo một biên định hướng dương, miền nằm ở phía tay trái của bạn. Với một hình tròn, điều này nghĩa là đường tròn chạy ngược chiều kim đồng hồ. Với một hình vành khăn, đường tròn ngoài chạy ngược chiều kim đồng hồ và đường tròn trong chạy theo chiều kim đồng hồ, như ta thấy trong @sec:green-pieces.
@@ -30,6 +33,9 @@ Với hình chữ nhật $R = [a, b] \times [c, d]$, biên định hướng dư�
 ::: definition def:scalar-curl (Rot vô hướng)
 Cho $\mathbf{F} = (P, Q)$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U \subseteq \mathbb{R}^2$. **Rot vô hướng** của $\mathbf{F}$ là hàm
 $$ \operatorname{curl} \mathbf{F} = \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \quad \text{trên } U . $$
+:::
+
+::: lean def:scalar-curl
 :::
 
 Với $\mathbf{F} = (-y, x)$, ta được $\operatorname{curl} \mathbf{F} = 1 - (-1) = 2$. Với một trường gradient $\mathbf{F} = \nabla f$ với $f$ thuộc lớp $C^2$, ta được $\operatorname{curl} \mathbf{F} = f_{yx} - f_{xy} = 0$ theo tính đối xứng của các đạo hàm cấp hai. Trong @sec:green-flux, ta thấy rằng rot vô hướng đo mức độ trường quay quanh mỗi điểm.

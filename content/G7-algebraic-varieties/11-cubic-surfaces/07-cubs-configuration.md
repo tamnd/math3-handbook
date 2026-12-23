@@ -20,6 +20,9 @@ $$ a_i = (0; -e_i) , \qquad b_j = (2; e - e_j) , \qquad c_{ij} = (1; e_i + e_j) 
 where $e_1, \dots, e_6$ is the standard basis of $\mathbb{Z}^6$ and $e$ is its sum. The product @eq:blw-form gives $a_i \cdot a_j = 0$, and $a_i \cdot b_j$ is the entry of $e - e_j$ at the place $i$. In the same way $a_i \cdot c_{jk}$ is the entry of $e_j + e_k$ at the place $i$. For $i \ne j$ we have $b_i \cdot b_j = 4 - 4 = 0$. Finally $b_i \cdot c_{jk}$ is $2 - 2 = 0$ if $i \notin \{j, k\}$, and else $2 - 1 = 1$. And $c_{ij} \cdot c_{kl} = 1 - |\{i, j\} \cap \{k, l\}|$. Two lines meet exactly when the product is $1$.
 :::
 
+::: lean prop:cubs-meeting
+:::
+
 ::: figure fig:cubs-incidence {fig=g7-cubs-incidence width=0.72}
 The table of the $27$ lines. A cell is filled if the lines of its row and its column meet. Each row has ten filled cells. The table is the same for all smooth cubic surfaces.
 :::
@@ -32,6 +35,9 @@ A smooth cubic surface has $45$ tritangent planes and $216$ pairs of skew lines.
 
 ::: proof
 Each line is in $5$ tritangent planes, and each of these planes contains $3$ lines. So there are $27 \cdot 5/3 = 45$ planes. Each line is skew to $16$ others, so there are $27 \cdot 16/2 = 216$ pairs. The number $72$ is a part of the proof of @thm:cubs-group.
+:::
+
+::: lean prop:cubs-numbers
 :::
 
 A *six* is a set of six lines of $S$ that are skew to each other. The lines $a_1, \dots, a_6$ are one example, and $b_1, \dots, b_6$ are another one.
@@ -69,6 +75,9 @@ $$ 27 \cdot 16 \cdot 10 \cdot 6 \cdot 2 = 51840 . $$ {#eq:cubs-order}
 By part 2 this is the number of symmetries. Each six has $6! = 720$ orders, and $51840/720 = 72$.
 :::
 
+::: lean thm:cubs-group
+:::
+
 By the proof the permutations of the numbers and $s$ generate the whole group. In A9 this group appears again as the Weyl group of the root system $E_6$. The map $s$ has a geometric meaning: it comes from the quadratic map of @prop:mrat-cremona with the points $p_1, p_2, p_3$.
 
 Each ordered six also comes from geometry: it consists of the lines $a_1, \dots, a_6$ for a suitable map as in @thm:cubs-six-points (part 1 of @exr:cubs-monodromy). So for each six there is a morphism $S \to \mathbb{P}^2$ that contracts its lines.
@@ -79,6 +88,9 @@ By part 2 of the theorem, what is true for the six $a_1, \dots, a_6$ is true for
 
 ::: definition def:cubs-double-six (Double-six)
 A **double-six** is a pair of sixes $\{l_1, \dots, l_6\}$, $\{l_1', \dots, l_6'\}$ such that $l_i$ meets $l_j'$ exactly for $i \ne j$.
+:::
+
+::: lean def:cubs-double-six
 :::
 
 Each six belongs to exactly one double-six. So there are $72/2 = 36$ double-sixes (@fig:cubs-double-six).

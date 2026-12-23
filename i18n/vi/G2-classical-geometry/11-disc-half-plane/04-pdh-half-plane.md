@@ -1,7 +1,7 @@
 ---
 title: Nửa mặt phẳng
 source: content/G2-classical-geometry/11-disc-half-plane/04-pdh-half-plane.md
-source_hash: "c0a3cb22"
+source_hash: "599829cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một ánh xạ Möbius biến đường tròn đơn vị thành một đường
 
 Ta gọi $\psi$ là ánh xạ Cayley. Các điểm lý tưởng của $\mathbb{U}$ là các số thực và điểm $\infty$.
 
-::: proposition prop:pdh-cayley-map (Ánh xạ Cayley)
+::: proposition prop:pdh-cayley-map (Ánh xạ Cayley) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ánh xạ $\psi$ là một ánh xạ Möbius, và với $z$ và $w$ thuộc $\mathbb{C} \setminus \{ 1 \}$
 $$\operatorname{Im} \psi(z) = \frac{1 - |z|^2}{|1 - z|^2}, \qquad \psi(z) - \psi(w) = \frac{2 i (z - w)}{(1 - z)(1 - w)}.$$
 Vậy $\psi$ biến $\mathbb{D}$ lên $\mathbb{U}$ và biến đường tròn đơn vị lên đường thẳng thực cùng với $\infty$. Nó biến $0$, $1$, $-1$ thành $i$, $\infty$, $0$.
@@ -47,7 +47,7 @@ Bên trái: các đường thẳng của $\mathbb{D}$, với đường kính t�
 
 ## Các phép đẳng cự
 
-::: theorem thm:pdh-half-plane-isometries (Các phép đẳng cự của nửa mặt phẳng)
+::: theorem thm:pdh-half-plane-isometries (Các phép đẳng cự của nửa mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các phép đẳng cự của $\mathbb{U}$ là các ánh xạ
 $$z \mapsto \frac{a z + b}{c z + d} \quad (ad - bc > 0) \qquad \text{và} \qquad z \mapsto \frac{a \overline{z} + b}{c \overline{z} + d} \quad (ad - bc < 0),$$
 với $a$, $b$, $c$, $d$ thực. Các ánh xạ loại thứ nhất giữ nguyên định hướng, và chúng lập thành một nhóm đẳng cấu với $\mathrm{PSL}_2(\mathbb{R}) = \mathrm{SL}_2(\mathbb{R}) / \{ \pm I \}$.
@@ -69,7 +69,7 @@ Ba loại của @thm:hyb-classification dễ thấy trong $\mathbb{U}$. Ánh x�
 
 ## Khoảng cách từ tỉ số kép
 
-::: proposition prop:pdh-distance-cross-ratio (Khoảng cách và tỉ số kép)
+::: proposition prop:pdh-distance-cross-ratio (Khoảng cách và tỉ số kép) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $z \ne w$ thuộc $\mathbb{U}$, và cho $p$ và $q$ là các đầu mút của đường thẳng qua chúng. Khi đó
 $$d(z, w) = \big| \ln (z, w; p, q) \big|,$$
 với tỉ số kép của @def:pmap-cross-ratio cho các số phức.

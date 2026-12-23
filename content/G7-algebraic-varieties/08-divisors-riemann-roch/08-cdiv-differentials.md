@@ -22,6 +22,9 @@ Conversely, for $a \in k(x)[Y]$ put $\delta(a(x, y)) = a_x(x, y) - a_Y(x, y) \, 
 A **rational differential** on $C$ is a $k(C)$-linear map from the space of the derivations of $k(C)$ to $k(C)$. For $f \in k(C)$ the differential $df$ is the map $\delta \mapsto \delta(f)$.
 :::
 
+::: lean def:cdiv-differential
+:::
+
 By the lemma the rational differentials form a vector space of dimension $1$ over $k(C)$. We have $d(fg) = f \, dg + g \, df$, and $dc = 0$ for $c \in k$. If $dx \ne 0$, then every rational differential is $f \, dx$ with exactly one $f \in k(C)$. In characteristic $0$, $dx \ne 0$ for every $x$ that is not constant, since $k(C)$ is separable over $k(x)$. In characteristic $p > 0$, $d(x^p) = px^{p - 1}dx = 0$.
 
 ::: lemma lem:cdiv-uniformizer-differential (Differentials at a point) {lean="none: Mathlib has no Taylor series in a uniformizer at a point of a curve, so the differential of f in terms of dt has no statement there"}
@@ -53,6 +56,9 @@ Let $\omega = h \, dt$ at $p$. If $h$ has a pole of order $N$ at $p$, then $t^Nh
 
 ::: definition def:cdiv-residue (Residue)
 Let $\operatorname{char} k = 0$. The **residue of a rational differential** $\omega = h \, dt$ at $p$ is $\operatorname{Res}_p\omega = a_{-1}$, the coefficient of $t^{-1}$ in the Laurent series of $h$ in a uniformizer $t$ at $p$.
+:::
+
+::: lean def:cdiv-residue
 :::
 
 ::: lemma lem:cdiv-residue (The residue does not depend on $t$) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}

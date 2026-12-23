@@ -1,7 +1,7 @@
 ---
 title: "Các điểm đóng"
 source: content/G13-schemes/05-properties-of-morphisms/05-mph-closed-points.md
-source_hash: "c0304ce1"
+source_hash: "3cb23593"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Trong một lược đồ tổng quát, các điểm đóng có thể hiếm. L�
 
 ## Nhận ra các điểm đóng qua trường thặng dư
 
-::: proposition prop:mph-closed-points (Điểm đóng và trường thặng dư)
+::: proposition prop:mph-closed-points (Điểm đóng và trường thặng dư) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S$ là $\operatorname{Spec} k$ với một trường $k$, hoặc là $\operatorname{Spec}\mathbb{Z}$. Cho $X$ là một lược đồ có kiểu hữu hạn địa phương trên $S$.
 
 1. Với $S = \operatorname{Spec} k$, một điểm $x \in X$ là đóng khi và chỉ khi $\kappa(x)$ là một mở rộng hữu hạn của $k$. Với $S = \operatorname{Spec}\mathbb{Z}$, một điểm $x$ là đóng khi và chỉ khi $\kappa(x)$ là một trường hữu hạn.
@@ -47,7 +47,7 @@ Với một trường đóng đại số $k$, phần 1 cho $\kappa(x) = k$, và 
 
 Cho $k$ là một trường và $X$ có kiểu hữu hạn địa phương trên $k$. *Bậc* của một điểm đóng $x$ là $[\kappa(x) : k]$. Với $k = \mathbb{F}_q$, gọi $N_d$ là số các điểm đóng bậc $d$ của $X$.
 
-::: proposition prop:mph-count (Điểm có giá trị và điểm đóng)
+::: proposition prop:mph-count (Điểm có giá trị và điểm đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ kiểu hữu hạn trên $\mathbb{F}_q$. Khi đó mỗi $N_d$ là hữu hạn, và với số các điểm có giá trị trong $\mathbb{F}_{q^n}$ ta có
 $$ |X(\mathbb{F}_{q^n})| = \sum_{d \mid n} d\,N_d . $$ {#eq:mph-count}
 Ở đây $X(\mathbb{F}_{q^n})$ là tập các $\mathbb{F}_q$-cấu xạ $\operatorname{Spec}\mathbb{F}_{q^n} \to X$.

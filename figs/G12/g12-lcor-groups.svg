@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="171.72pt" viewBox="0 0 377.47 171.72">
 <!-- figure g12-lcor-groups from figs/G12/g12-lcor-groups.py, function groups; fig:lcor-groups -->
-<metadata id="m3-figure">{"name": "g12-lcor-groups", "source": "figs/G12/g12-lcor-groups.py", "function": "groups", "labels": ["fig:lcor-groups"], "sha256": "12dad370287984ef96b43719f44f54b5e2b7fd4d21e56218c7e444967d1e8721"}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-groups", "source": "figs/G12/g12-lcor-groups.py", "function": "groups", "labels": ["fig:lcor-groups"], "sha256": "12dad370287984ef96b43719f44f54b5e2b7fd4d21e56218c7e444967d1e8721", "alt": "SU(2) x SU(2) at the top, with lines down to SO(3) x SU(2), SU(2) x SO(3) and SO(4). These have lines down to SO(3) x SO(3). A dashed line joins SO(3) x SU(2) and SU(2) x SO(3). Under each group is the subgroup of the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

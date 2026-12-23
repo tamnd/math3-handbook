@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ đến không gian xạ ảnh"
 source: content/G13-schemes/03-schemes-and-gluing/05-schm-projective-points.md
-source_hash: "58af861c"
+source_hash: "e155f0b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một điểm của $\mathbb{P}^n$ trên một trường là một vectơ khác 
 
 Một vectơ $a = (a_0, \dots, a_n) \in B^{n+1}$ trên một vành $B$ là *unimodular* nếu iđêan $(a_0, \dots, a_n)$ là $B$. Một cách tương đương, với mỗi iđêan nguyên tố $\mathfrak{p}$ của $B$, có một $a_i$ nào đó không nằm trong $\mathfrak{p}$. Vậy $a$ là unimodular khi và chỉ khi $\operatorname{Spec} B = D(a_0) \cup \dots \cup D(a_n)$.
 
-::: lemma lem:schm-vector-map (Cấu xạ của một vectơ unimodular)
+::: lemma lem:schm-vector-map (Cấu xạ của một vectơ unimodular) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $B$ là một vành.
 
 1. Với một vectơ unimodular $a \in B^{n+1}$, có đúng một cấu xạ $[a] : \operatorname{Spec} B \to \mathbb{P}^n_{\mathbb{Z}}$ gửi $D(a_i)$ vào $U_i$ bằng đồng cấu $x_j/x_i \mapsto a_j/a_i$, với mọi $i$. Nghịch ảnh của $U_i$ là $D(a_i)$.
@@ -28,7 +28,7 @@ Cho $B$ là một vành.
 
 ## Các điểm với giá trị trong một vành địa phương
 
-::: theorem thm:schm-local-points (Các điểm của không gian xạ ảnh trên một vành địa phương)
+::: theorem thm:schm-local-points (Các điểm của không gian xạ ảnh trên một vành địa phương) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $R$ là một vành địa phương. Ánh xạ $a \mapsto [a]$ cảm sinh một song ánh
 $$ \{ \text{các vectơ unimodular trong } R^{n+1} \} / R^\times \ \longrightarrow \ \mathbb{P}^n_{\mathbb{Z}}(R) , $$ {#eq:schm-local-points}
 và một vectơ là unimodular khi và chỉ khi ít nhất một thành phần của nó khả nghịch. Cho $B = R_1 \times \dots \times R_m$ là một tích hữu hạn của các vành địa phương. Khi đó ánh xạ từ các vectơ unimodular trong $B^{n+1}$, sai khác các phần tử khả nghịch, đến $\mathbb{P}^n_{\mathbb{Z}}(B)$ cũng là một song ánh, và
@@ -55,7 +55,7 @@ Vậy mỗi điểm hữu tỉ của $\mathbb{P}^n$ là một đường đi trê
 
 ## Đếm trên các vành hữu hạn
 
-::: proposition prop:schm-counts (Các điểm trên một vành hữu hạn)
+::: proposition prop:schm-counts (Các điểm trên một vành hữu hạn) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Với một số nguyên tố $p$ và $e \ge 1$,
 $$ |\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/p^e)| = p^{(e-1)n} (1 + p + \dots + p^n) . $$ {#eq:schm-count}
 Với $m \ge 1$, số $|\mathbb{P}^n_{\mathbb{Z}}(\mathbb{Z}/m)|$ là tích của các số này trên các lũy thừa nguyên tố trong phân tích của $m$.

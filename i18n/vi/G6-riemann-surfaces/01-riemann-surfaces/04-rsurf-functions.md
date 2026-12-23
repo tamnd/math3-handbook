@@ -1,7 +1,7 @@
 ---
 title: Hàm trên một mặt Riemann
 source: content/G6-riemann-surfaces/01-riemann-surfaces/04-rsurf-functions.md
-source_hash: "1841abce"
+source_hash: "e798a091"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một bản đồ biến một hàm trên một mảnh của mặt Riemann thàn
 
 ::: definition def:rsurf-meromorphic (Hàm chỉnh hình và hàm phân hình)
 Cho $X$ là một mặt Riemann và $W \subseteq X$ là một tập mở. Một hàm $f \colon W \to \mathbb{C}$ là *chỉnh hình* nếu $f \circ \varphi^{-1}$ chỉnh hình trên $\varphi(U \cap W)$ với mỗi bản đồ $\varphi \colon U \to V$ của $X$. Cho $P \subseteq X$ là một tập không có điểm giới hạn trong $X$. Một **hàm phân hình trên mặt Riemann** $X$ là một hàm chỉnh hình $f$ trên $X \setminus P$ sao cho $f \circ \varphi^{-1}$ có một cực điểm tại $\varphi(p)$ với mỗi $p \in P$ và mỗi bản đồ $\varphi$ tại $p$. Các điểm của $P$ là các cực điểm của $f$.
+:::
+
+::: lean def:rsurf-meromorphic
 :::
 
 Chỉ cần kiểm tra các bản đồ của một tập bản đồ. Nếu $\psi$ là một bản đồ khác thì $f \circ \psi^{-1} = (f \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1})$ gần mỗi điểm, và ánh xạ chuyển là chỉnh hình. Cũng vì lý do đó, một cực điểm trong một bản đồ là cực điểm trong mọi bản đồ. Một hàm $f$ là phân hình khi và chỉ khi mỗi điểm có một bản đồ trong đó $f$ là một [[meromorphic-function|hàm phân hình]] theo nghĩa của N5 (@def:laur-meromorphic). Cực điểm là một điểm mà tại đó $|f(x)| \to \infty$ khi $x \to p$, theo @thm:laur-pole-order.
@@ -30,6 +33,9 @@ Cho $X$ là một mặt Riemann, và cho $f$ và $g$ chỉnh hình trên $X$. N�
 Gọi $A$ là tập các điểm $x \in X$ sao cho $f = g$ trên một lân cận của $x$. Theo định nghĩa, tập này mở. Cho $a$ là một điểm giới hạn của $E$, và lấy một bản đồ $\varphi \colon U \to D$ tại $a$ lên một đĩa. Các hàm $f \circ \varphi^{-1}$ và $g \circ \varphi^{-1}$ trùng nhau trên $\varphi(E \cap U)$, tập này có điểm giới hạn $\varphi(a)$. Vậy theo @thm:cif-identity chúng trùng nhau trên $D$, và $a \in A$. Cho $x$ nằm trong bao đóng của $A$, và lấy một bản đồ $\psi \colon U' \to D'$ tại $x$ lên một đĩa. Tập $A \cap U'$ mở và khác rỗng, nên hai hàm trùng nhau trên một tập mở của $D'$, và chúng trùng nhau trên toàn $D'$ theo @thm:cif-identity. Vậy $x \in A$, và $A$ đóng. Vì $X$ liên thông và $A$ khác rỗng nên $A = X$.
 :::
 
+::: lean prop:rsurf-identity
+:::
+
 Vậy các không điểm của một hàm chỉnh hình khác $0$ không có điểm giới hạn trong $X$. Điều đó cũng đúng cho một hàm phân hình, khi áp dụng trên $X$ bỏ đi các cực điểm, một tập liên thông vì các cực điểm là cô lập. Vậy nếu $f$ phân hình và khác $0$ thì $1/f$ phân hình, với các cực điểm tại các không điểm của $f$. Các hàm phân hình trên $X$ lập thành một trường, chứa các hàm chỉnh hình.
 
 ::: theorem thm:rsurf-compact-constant (Hàm chỉnh hình trên một mặt compact)
@@ -38,6 +44,9 @@ Cho $X$ là một mặt Riemann compact. Mỗi hàm chỉnh hình trên $X$ đ�
 
 ::: proof
 Cho $f$ chỉnh hình trên $X$. Hàm liên tục $|f|$ đạt cực đại trên không gian compact $X$, tại một điểm $p$. Lấy một bản đồ $\varphi \colon U \to D$ tại $p$ lên một đĩa. Khi đó $|f \circ \varphi^{-1}|$ đạt cực đại tại $\varphi(p)$, nên theo [[maximum-modulus-principle|nguyên lý môđun cực đại]] (@thm:cif-maximum-modulus) hàm $f \circ \varphi^{-1}$ là hằng trên $D$. Vậy $f = f(p)$ trên tập mở $U$, và $f = f(p)$ trên $X$ theo @prop:rsurf-identity.
+:::
+
+::: lean thm:rsurf-compact-constant
 :::
 
 Một hàm phân hình trên một mặt compact $X$ chỉ có hữu hạn cực điểm, vì một tập không có điểm giới hạn trong một không gian compact là hữu hạn. Theo @thm:rsurf-compact-constant, một hàm phân hình không có cực điểm là hằng. Vậy hai hàm phân hình có cùng các cực điểm và cùng các phần chính trong những bản đồ nào đó thì sai khác nhau một hằng số. Câu hỏi liệu một mặt compact có hàm phân hình khác hằng nào hay không là một câu hỏi khó. Phần II trả lời câu hỏi đó.

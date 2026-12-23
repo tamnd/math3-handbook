@@ -1,0 +1,5 @@
+title: Oriented intersection theory and the Poincaré-Hopf theorem
+budget: 50
+concepts: [preimage-orientation, oriented-intersection-number, hopf-degree-theorem, index-of-zero, thom-form, poincare-dual-form, euler-number-of-bundle, lefschetz-fixed-point-formula, poincare-hopf-theorem-manifolds, linking-number, gauss-linking-integral]
+figures: [g9-oint-opening, g9-oint-orientation, g9-oint-cancel, g9-oint-hopf, g9-oint-indices, g9-oint-thom-form, g9-oint-flow, g9-oint-linking, g9-oint-crossings]
+sources: [guillemin1974, milnor1965, bott1982, poincare1885, brouwer1911, hopf1927, hopf1927c, lefschetz1926, gauss1867, fuller1971, calugareanu1961, mathlib2026]

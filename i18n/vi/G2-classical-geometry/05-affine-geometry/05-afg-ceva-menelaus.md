@@ -1,7 +1,7 @@
 ---
 title: Ceva và Menelaus
 source: content/G2-classical-geometry/05-affine-geometry/05-afg-ceva-menelaus.md
-source_hash: "ba848048"
+source_hash: "cf7fa775"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Ta viết $(x : y : z)$ cho điểm có tọa độ trọng tâm $(x, y, z)/(x +
 $$ \frac{\overline{BP}}{\overline{PC}} = \frac{p_3}{p_2} . $$ {#eq:afg-side-ratio}
 Mỗi giá trị $\lambda \ne -1$ đều xuất hiện, tại $P = (0 : 1 : \lambda)$.
 
-::: lemma lem:afg-collinear-det (Các điểm thẳng hàng)
+::: lemma lem:afg-collinear-det (Các điểm thẳng hàng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ba điểm có tọa độ trọng tâm $(x_i : y_i : z_i)$, $i = 1, 2, 3$, nằm trên một đường thẳng khi và chỉ khi
 $$ \det \begin{bmatrix} x_1 & y_1 & z_1 \\ x_2 & y_2 & z_2 \\ x_3 & y_3 & z_3 \end{bmatrix} = 0 . $$
 :::
@@ -33,7 +33,7 @@ với cả sáu số đều khác không. Theo @eq:afg-side-ratio,
 $$ \frac{\overline{BP}}{\overline{PC}} \cdot \frac{\overline{CQ}}{\overline{QA}} \cdot \frac{\overline{AR}}{\overline{RB}} = \frac{p_3}{p_2} \cdot \frac{q_1}{q_3} \cdot \frac{r_2}{r_1} . $$ {#eq:afg-ratio-product}
 Một đường thẳng qua một đỉnh và một điểm của đường thẳng chứa cạnh đối diện, chẳng hạn $AP$ trong @fig:afg-ceva, là một [đường Ceva]{.idx}.
 
-::: theorem thm:afg-ceva (Định lý Ceva)
+::: theorem thm:afg-ceva (Định lý Ceva) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các đường Ceva $AP$, $BQ$, $CR$ đi qua một điểm hoặc song song khi và chỉ khi tích @eq:afg-ratio-product bằng $1$.
 :::
 
@@ -51,7 +51,7 @@ Ngược lại, cho các đường Ceva gặp nhau tại $X = (x : y : z)$, ho�
 
 Định lý thứ hai nói về một đường thẳng gặp ba đường thẳng chứa cạnh, như trong @fig:afg-menelaus.
 
-::: theorem thm:afg-menelaus (Định lý Menelaus)
+::: theorem thm:afg-menelaus (Định lý Menelaus) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các điểm $P$, $Q$, $R$ nằm trên một đường thẳng khi và chỉ khi tích @eq:afg-ratio-product bằng $-1$.
 :::
 

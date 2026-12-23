@@ -4,7 +4,7 @@ title: Rotations of space
 
 Hold a ball with its centre fixed, turn it about one direction, and then about a second direction. The ball ends up turned about a single third direction. The composite of two rotations about lines through $0$ is a rotation about a line through $0$, and in this section we prove it. The tool is an eigenvector of an orthogonal matrix.
 
-::: theorem thm:isp-euler (Euler's rotation theorem)
+::: theorem thm:isp-euler (Euler's rotation theorem) {lean="none: the proof is long and is left to a later pass"}
 Each matrix $A$ in $SO(3)$ is a rotation $R_{\mathbf{u}, \theta}$ about a line through $0$, with a unit vector $\mathbf{u}$ and an angle $\theta$ with $0 \le \theta \le \pi$. If $A \ne I$, the vectors that $A$ fixes are exactly the multiples of $\mathbf{u}$.
 :::
 
@@ -67,7 +67,7 @@ Write $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ with $x_\perp$ in $\mathbf{
 
 ## Rotations from reflections
 
-::: proposition prop:isp-two-reflections (Two reflections in planes)
+::: proposition prop:isp-two-reflections (Two reflections in planes) {lean="none: the proof is long and is left to a later pass"}
 Let $\Pi_1$ and $\Pi_2$ be planes. If they meet in a line $\ell$ at the angle $\varphi$, then $\sigma_{\Pi_2} \sigma_{\Pi_1}$ is the rotation about $\ell$ by $2\varphi$. If they are parallel, it is the translation by twice the vector from $\Pi_1$ to $\Pi_2$.
 :::
 
@@ -79,7 +79,7 @@ So each rotation is a product of two reflections, in any two planes through its 
 
 ## The classification
 
-::: theorem thm:isp-classification (Classification of isometries of space)
+::: theorem thm:isp-classification (Classification of isometries of space) {lean="none: the proof is long and is left to a later pass"}
 Each direct isometry of space is the identity, a translation, a rotation about a line or a screw motion. Each opposite isometry is a reflection in a plane, a glide reflection or a rotary reflection.
 :::
 

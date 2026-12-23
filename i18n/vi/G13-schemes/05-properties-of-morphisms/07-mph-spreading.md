@@ -1,7 +1,7 @@
 ---
 title: "Phép trải rộng"
 source: content/G13-schemes/05-properties-of-morphisms/07-mph-spreading.md
-source_hash: "4c6e0f1a"
+source_hash: "40f71f4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một phát biểu về thớ tổng quát dùng hữu hạn đa thức thì đ�
 
 Cho $S$ là một lược đồ nguyên với điểm tổng quát $\eta$ và trường hàm $K = \kappa(\eta)$. Với một $S$-lược đồ $X$ và một tập mở $V \subseteq S$, gọi $X_V$ là nghịch ảnh của $V$. Với một $S$-cấu xạ $f : X \to Y$ ta viết $f_\eta : X_\eta \to Y_\eta$ và $f_V : X_V \to Y_V$.
 
-::: proposition prop:mph-spreading (Phép trải rộng)
+::: proposition prop:mph-spreading (Phép trải rộng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S$ là một lược đồ Noether nguyên, cho $X$ và $Y$ là các lược đồ kiểu hữu hạn trên $S$, và cho $f : X \to Y$ là một $S$-cấu xạ. Nếu $f_\eta$ có một trong các tính chất sau thì có một tập mở khác rỗng $V \subseteq S$ sao cho $f_V$ có cùng tính chất đó:
 
 1. toàn ánh;

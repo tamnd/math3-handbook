@@ -1,7 +1,7 @@
 ---
 title: Đường tròn lớn và khoảng cách
 source: content/G2-classical-geometry/07-spherical-geometry/01-sph-great-circles.md
-source_hash: "40a336ec"
+source_hash: "fb669acb"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các điểm $x$ và $-x$ của $S^2$ là các **điểm xuyên tâm đối**. �
 
 Nếu $x$ nằm trên một đường tròn lớn, thì $-x$ cũng nằm trên nó, vì $\langle n, -x \rangle = -\langle n, x \rangle$. Vậy mỗi đường tròn lớn là một hợp của các cặp điểm xuyên tâm đối.
 
-::: proposition prop:sph-great-circles-meet (Đường tròn lớn và điểm)
+::: proposition prop:sph-great-circles-meet (Đường tròn lớn và điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Hai đường tròn lớn phân biệt gặp nhau tại đúng hai điểm, và hai điểm này xuyên tâm đối.
 2. Hai điểm $x$ và $y$ của $S^2$ với $y \ne \pm x$ nằm trên đúng một đường tròn lớn. Cực của nó là $(x \times y) / |x \times y|$.
 3. Hai điểm xuyên tâm đối nằm trên vô hạn đường tròn lớn.

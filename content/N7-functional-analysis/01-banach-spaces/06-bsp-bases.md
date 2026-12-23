@@ -24,10 +24,16 @@ The spaces $\ell^\infty$ and $L^\infty[0, 1]$ are not separable.
 The case of $\ell^\infty$ is @thm:mtop-linf-not-separable. In $L^\infty[0, 1]$, take the functions $f_t = \mathbf{1}_{[0, t]}$ for $0 < t \le 1$. For $s < t$, $|f_t - f_s| = 1$ on the interval $(s, t]$ of positive measure, so $\lVert f_t - f_s \rVert_\infty = 1$. So the open balls of radius $\frac12$ about the $f_t$ are disjoint. A dense set has a point in each of these uncountably many balls, so it is not countable.
 :::
 
+::: lean prop:bsp-ellinfty-nonseparable
+:::
+
 ## Schauder bases
 
 ::: definition def:bsp-schauder-basis (Schauder basis)
 A sequence $(e_n)_{n \ge 1}$ in a Banach space $X$ is a **Schauder basis** if each $x \in X$ has exactly one expansion $x = \sum_{n = 1}^\infty a_n e_n$ with real $a_n$, where the series converges in norm.
+:::
+
+::: lean def:bsp-schauder-basis
 :::
 
 The order of the terms matters, since the series need not converge absolutely. The unit vectors $e_n$ form a Schauder basis of $\ell^p$ for $p < \infty$ and of $c_0$. The partial sum $\sum_{n \le N} x_n e_n$ differs from $x$ by the tail of $x$, which tends to $0$. The coefficients are unique, since the $k$-th term of a sum $\sum a_n e_n$ that converges in norm is $a_k$. In $\ell^\infty$ the unit vectors are not a basis: each finite combination of them is at distance at least $1$ from $\mathbf{1} = (1, 1, \ldots)$.
@@ -66,6 +72,9 @@ The Faber-Schauder system is a Schauder basis of $C[0, 1]$. The coefficients of 
 3. For uniqueness, let a series $b_0 + b_1 x + \sum b_{j,k} h_{j,k}$ in the order of the system converge uniformly to $0$. All hats vanish at $0$ and $1$, so $b_0 = 0$ and $b_0 + b_1 = 0$. At the midpoint $t = (2k + 1) 2^{-j-1}$ of $h_{j,k}$, each later hat vanishes. A hat $h_{j,k'}$ with $k' > k$ is $0$ outside $[k' 2^{-j}, (k' + 1) 2^{-j}]$, which does not contain $t$. A hat of level $j' > j$ is $0$ at $t$, since $t$ is a multiple of $2^{-j'}$. So the value of the series at $t$ is $b_{j,k}$ plus earlier terms. By induction along the order, every coefficient is $0$. Apply this to the difference of two expansions of $f$.
 :::
 
+::: lean thm:bsp-faber-schauder
+:::
+
 The algorithm computes the coefficients of the levels below $n$ from the $2^n + 1$ values $f(m/2^n)$.
 
 ::: algorithm alg:bsp-faber (The Faber-Schauder coefficients)
@@ -102,6 +111,9 @@ A Banach space with a Schauder basis is separable.
 
 ::: proof
 Let $(e_n)$ be a Schauder basis of $X$. The finite sums $\sum_{n \le N} q_n e_n$ with rational $q_n$ form a countable set $D$. Given $x = \sum a_n e_n$ and $\varepsilon > 0$, take $N$ with $\lVert x - \sum_{n \le N} a_n e_n \rVert < \varepsilon/2$. Then take rationals $q_n$ with $|a_n - q_n| \, \lVert e_n \rVert < \varepsilon/(2N)$ for $n \le N$. The triangle inequality gives $\lVert x - \sum_{n \le N} q_n e_n \rVert < \varepsilon$, so $D$ is dense.
+:::
+
+::: lean thm:bsp-basis-separable
 :::
 
 So $\ell^\infty$ and $L^\infty[0, 1]$ have no Schauder basis. Banach asked in his book of 1932 whether each separable Banach space has a Schauder basis [@banach1932]. Enflo answered no in 1973 [@enflo1973]. He built a separable Banach space without the following weaker property. A Banach space $X$ has the **approximation property** if it has the following property for each compact set $K \subseteq X$ and each $\varepsilon > 0$. There is a bounded operator $T$ on $X$ with a range of finite dimension and $\lVert T x - x \rVert < \varepsilon$ for all $x \in K$. A space with a Schauder basis has the approximation property. The proof bounds the partial sum maps by the open mapping theorem and the uniform boundedness principle of Chapter 5, and we only state the result here.

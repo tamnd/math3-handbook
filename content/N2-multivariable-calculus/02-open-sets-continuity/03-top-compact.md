@@ -31,6 +31,9 @@ There is a second proof, with the theorem of N1 only. The first coordinates $x_{
 A set $K \subseteq \mathbb{R}^n$ is **compact** if each sequence of points of $K$ has a subsequence that converges to a point of $K$.
 :::
 
+::: lean def:compact-rn
+:::
+
 ::: theorem thm:heine-borel (Heine-Borel theorem)
 A set $K \subseteq \mathbb{R}^n$ is compact if and only if it is closed and bounded.
 :::
@@ -39,6 +42,9 @@ A set $K \subseteq \mathbb{R}^n$ is compact if and only if it is closed and boun
 Let $K$ be closed and bounded, and let $(\mathbf{x}_k)$ be a sequence in $K$. It is bounded, so by @thm:bolzano-weierstrass-rn it has a subsequence that converges to some $\mathbf{a}$. The terms lie in the closed set $K$, so $\mathbf{a} \in K$ by @prop:top-closed-sequences. Thus $K$ is compact.
 
 Conversely, let $K$ be compact. If $K$ were not bounded, there would be points $\mathbf{x}_k \in K$ with $\lVert \mathbf{x}_k \rVert > k$. Each subsequence is then unbounded, but a convergent sequence is bounded (the proof of @prop:convergent-bounded works with the norm). So no subsequence converges, a contradiction. If $K$ were not closed, there would be a sequence in $K$ that converges to a point $\mathbf{a} \notin K$, by @prop:top-closed-sequences. Each of its subsequences converges to $\mathbf{a}$ too, so none converges to a point of $K$, a contradiction again.
+:::
+
+::: lean thm:heine-borel
 :::
 
 ::: example ex:top-compact-sets (Compact sets and sets that are not compact)

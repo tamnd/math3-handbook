@@ -1,0 +1,9 @@
+title: "Phổ rời rạc, phổ cốt yếu và định lý Weyl"
+budget: 26
+concepts: [discrete-spectrum, essential-spectrum, weyl-sequence, relatively-compact-perturbation, weyl-essential-spectrum-theorem, floquet-bloch-decomposition, spectral-band, kronig-penney-model]
+figures: [n12-essp-opening, n12-essp-parts, n12-essp-weyl-sequence, n12-essp-weyl, n12-essp-coulomb, n12-essp-confining, n12-essp-bands, n12-essp-kronig-penney, n12-essp-box]
+sources: [weyl1909, kronigpenney1931, simon1983, floquet1883, reedsimon1978, teschl2014, hislopsigal1996, kuchment2016, mathlib2026]
+source: content/N12-spectral-theory/08-essential-spectrum/chapter.yaml
+source_hash: "b659122e"
+translator: agent
+reviewed_by: ""

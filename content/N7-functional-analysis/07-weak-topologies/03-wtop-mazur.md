@@ -8,6 +8,9 @@ A weakly closed set is closed in norm, since the weak topology is coarser. The c
 Let $A$ be a subset of a normed space $X$. The convex hull $\operatorname{conv} A$ is the set of the convex combinations $\sum_{i=1}^n t_i a_i$ with $a_i \in A$, $t_i \ge 0$ and $\sum_i t_i = 1$. The **closed convex hull** $\overline{\operatorname{conv}}\, A$ is the closure of $\operatorname{conv} A$ in norm.
 :::
 
+::: lean def:wtop-closed-convex-hull
+:::
+
 The closure of a convex set is convex: if $y_k \to y$ and $z_k \to z$ with $y_k, z_k$ in the set, then $(1 - t) y_k + t z_k \to (1 - t) y + t z$. So $\overline{\operatorname{conv}}\, A$ is a closed convex set that contains $A$. Each closed convex set that contains $A$ contains $\operatorname{conv} A$ and its closure. So $\overline{\operatorname{conv}}\, A$ is the smallest closed convex set that contains $A$.
 
 ::: theorem thm:wtop-mazur (Mazur's theorem)
@@ -19,6 +22,9 @@ Let $X$ be a normed space.
 
 ::: proof
 For part 1, let $A$ be convex and closed in norm, and let $x_0 \notin A$. By @cor:hahn-closed-convex there is an $f \in X^*$ with $c = \sup_A f < f(x_0)$. The set $\{ x : f(x) > c \}$ is weakly open, contains $x_0$ and misses $A$. So the complement of $A$ is weakly open. The converse holds for each set. @exr:wtop-mazur asks you to deduce part 2 from part 1.
+:::
+
+::: lean thm:wtop-mazur
 :::
 
 Part 2 is **Mazur's lemma**. A weak limit is a limit in norm of averages of the sequence. For $e_n \rightharpoonup 0$ in $\ell^2$, the averages $y_n = \frac1n (e_1 + \dots + e_n)$ have $\lVert y_n \rVert = 1/\sqrt{n} \to 0$. @fig:wtop-mazur shows them. In $c_0$ the averages of $e_1, \dots, e_n$ have the norm $1/n$.
@@ -63,6 +69,9 @@ In particular, if $x_n \rightharpoonup x$, then $\lVert x \rVert \le \liminf_n \
 
 ::: proof
 The set in part 1 is convex, since $\varphi$ is convex, and it is closed in norm, since $\varphi$ is continuous and $A$ is closed. So it is weakly closed by @thm:wtop-mazur. For part 2, $A$ is weakly closed, so $x \in A$. Let $L = \liminf_n \varphi(x_n)$ and suppose $\varphi(x) > L$. Choose $c$ with $L < c < \varphi(x)$. Infinitely many $x_n$ lie in the weakly closed set $\{ \varphi \le c \}$, and these $x_n$ form a subsequence that tends weakly to $x$. So $\varphi(x) \le c$, which is false. The norm is convex and continuous on $A = X$.
+:::
+
+::: lean cor:wtop-lower-semicontinuous
 :::
 
 The inequality can be strict: $e_n \rightharpoonup 0$ in $\ell^2$, and $\lVert 0 \rVert = 0 < 1$. A weak limit can lose norm, and it cannot gain any. In a Hilbert space the loss decides convergence in norm: if $x_n \rightharpoonup x$ and $\lVert x_n \rVert \to \lVert x \rVert$, then $\lVert x_n - x \rVert \to 0$. @exr:wtop-norms proves this, and shows that it fails in $c_0$.

@@ -114,6 +114,9 @@ theorem gradient_theorem (f : ℝ × ℝ → ℝ) (γ : ℝ → ℝ × ℝ) (hf 
 The integrand `fderiv ℝ f (γ t) (deriv γ t)` is $\nabla f(\boldsymbol{\gamma}(t)) \cdot \boldsymbol{\gamma}'(t)$.
 :::
 
+::: lean exr:li-gradient-lean
+:::
+
 ::: exercise exr:li-fta {level=4 source=gauss1799}
 This exercise proves the fundamental theorem of algebra with winding numbers. Gauss gave the first proof of this theorem that was accepted for a long time, in his doctoral thesis of 1799 [@gauss1799]. He followed the two curves in the plane on which the real part and the imaginary part of the polynomial are 0, and showed that they must meet. The proof below uses the same idea of a curve that goes around a point, in the language of this chapter.
 

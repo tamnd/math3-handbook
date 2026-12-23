@@ -1,7 +1,7 @@
 ---
 title: "Tính duy nhất và sự hội tụ tuyệt đối"
 source: content/N8-fourier-analysis/01-fourier-series/07-fser-partial-sums.md
-source_hash: "62403ce4"
+source_hash: "3497552d"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ \hat g(m) = \lim_{N \to \infty} \frac{1}{2\pi} \int_{-\pi}^{\pi} S_N f(\theta
 Theo @thm:fser-uniqueness, $f = g$ hầu khắp nơi. Nếu $f$ liên tục thì $f - g$ liên tục và bằng $0$ hầu khắp nơi, nên $f = g$ tại mọi điểm.
 :::
 
+::: lean thm:fser-absolute-convergence
+:::
+
 ::: corollary cor:fser-c2-convergence (Sự hội tụ cho một hàm trơn) {lean="none: a rate of uniform convergence of partial sums; Mathlib has no such bound"}
 Cho $f \in C^1(\mathbb{T})$ với $f'$ thuộc lớp $C^1$ từng khúc. Khi đó với $N \ge 1$
 $$ \sup_{\theta} |f(\theta) - S_N f(\theta)| \le \frac{2 \lVert f'' \rVert_1}{N} . $$
@@ -56,6 +59,9 @@ $$ \sum_{k \text{ odd}} \frac{1}{k^2} = \frac{\pi^2}{8} , \qquad \sum_{n = 1}^{\
 
 ::: proof
 Đặt $\theta = 0$ trong @eq:fser-triangle-sum: $0 = \frac{\pi}{2} - \frac{4}{\pi} \sum_{k \text{ odd}} k^{-2}$. Với tổng thứ hai, các số hạng chẵn là $\sum_m (2m)^{-2} = \frac14 \sum_n n^{-2}$. Vậy $\frac34 \sum_n n^{-2} = \pi^2/8$.
+:::
+
+::: lean cor:fser-odd-squares
 :::
 
 N7 đã tìm ra tổng thứ hai từ đẳng thức Parseval cho sóng răng cưa (@prop:hilb-basel). Ở đây nó đến từ sự hội tụ tại một điểm. Sai số của tổng riêng là
@@ -95,6 +101,9 @@ $$ \sum_{k = 1}^{\infty} \frac{\cos k x}{k^2} = \frac{\pi^2}{6} - \frac{\pi x}{2
 $$ \hat g(n) = \frac{\widehat{g'}(n)}{i n} = \frac{1}{2 n^2} \qquad (n \ne 0) . $$
 Ngoài ra $2\pi \hat g(0) = \int_0^{2\pi} g = \frac{\pi^3}{3} - \pi^3 + \frac{2\pi^3}{3} = 0$. Các hệ số khả tổng và $g$ liên tục, nên theo @thm:fser-absolute-convergence, với mọi $x$,
 $$ g(x) = \sum_{n \ne 0} \frac{e^{i n x}}{2 n^2} = \sum_{k = 1}^{\infty} \frac{\cos k x}{k^2} . $$
+:::
+
+::: lean prop:fser-cosine-series
 :::
 
 @fig:fser-cosine-series cho thấy dạng đóng cùng với dải của N3.

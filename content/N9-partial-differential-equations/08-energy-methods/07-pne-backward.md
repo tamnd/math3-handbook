@@ -8,6 +8,9 @@ You find a body with the temperature $0$ everywhere. Its surface was always kept
 A problem of evolution has **backward uniqueness** if two of its solutions on $[0, T]$ that agree at the time $T$ agree at all times $0 \le t \le T$.
 :::
 
+::: lean def:pne-backward
+:::
+
 ::: theorem thm:pne-backward (Backward uniqueness for heat) {lean="none: needs the log-convexity of the L2 norm along the heat flow on a bounded domain with the Green identity, which Mathlib does not have"}
 Let $U$ be bounded with a smooth boundary, let $T > 0$, and let $u_1$ and $u_2$ be of class $C^2$ on $\bar U \times [0, T]$. Let $\partial_t u_1 - \Delta u_1 = \partial_t u_2 - \Delta u_2$ in $U \times [0, T]$ and $u_1 = u_2$ on $\partial U \times [0, T]$. If $u_1 = u_2$ at $t = T$, then $u_1 = u_2$ on $\bar U \times [0, T]$.
 :::

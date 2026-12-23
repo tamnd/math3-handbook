@@ -51,6 +51,9 @@ Let $0 < \delta \le \theta$. Then $\delta/2 < J_q(\delta) \le \delta$, and $J_q(
 Put $s = \delta/\theta$, so $0 < s \le 1$. From $1 - s < (1 - s/2)^2$ we get $\sqrt{1 - s} < 1 - s/2$. Since $0 \le 1 - s < 1$, we have $\sqrt{1 - s} \ge 1 - s$, with equality only for $s = 1$. So $s/2 < 1 - \sqrt{1 - s} \le s$. Multiply by $\theta$.
 :::
 
+::: lean prop:ldec-johnson-range
+:::
+
 So a list of at most $qdn$ codewords always covers more errors than half the distance (@fig:ldec-johnson).
 
 ::: figure fig:ldec-johnson {fig=d5-ldec-johnson width=0.62}

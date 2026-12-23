@@ -41,6 +41,9 @@ Now let $f$ have no repeated factors. Let $g_1, \dots, g_s$ be its irreducible f
 Let $\mathcal{O}$ be the local ring at $p$ of a plane curve without repeated factors. We set $\delta(p) = \dim_k \mathcal{O}'/\mathcal{O}$.
 :::
 
+::: lean def:blw-delta
+:::
+
 The number depends only on the ring $\mathcal{O}$. If $p$ is a smooth point, then $\mathcal{O}$ is a discrete valuation ring (@thm:pcrv-dvr), and $\delta(p) = 0$.
 
 ::: lemma lem:blw-delta-finite (The number is finite) {lean="none: Mathlib has the finiteness of the integral closure only for some classes of rings, not for the local ring of a plane curve at a point"}

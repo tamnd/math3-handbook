@@ -4,7 +4,7 @@ title: The hierarchy of plane geometries
 
 The groups of the first four rows of the table in @sec:erl-program contain each other. Klein's second idea is that this order of groups is an order of geometries, in which theorems move in one direction.
 
-::: theorem thm:erl-hierarchy (The chain of groups)
+::: theorem thm:erl-hierarchy (The chain of groups) {lean="none: the proof is long and is left to a later pass"}
 Identify $\mathbb{R}^2$ with the affine chart $z \ne 0$ of $\mathbb{RP}^2$ (@def:rpp-affine-chart), and an affine map $x \mapsto Mx + t$ with the class of the block matrix with the rows $(M, t)$ and $(0, 1)$. Then
 $$\mathrm{E}(2) \subset \mathrm{Sim}(2) \subset \mathrm{AGL}_2(\mathbb{R}) \subset \mathrm{PGL}_3(\mathbb{R}),$$
 each inclusion is strict, and $\mathrm{AGL}_2(\mathbb{R})$ is the subgroup of the projective transformations that map the line $z = 0$ onto itself. Each invariant of a larger group, on figures of the chart, is an invariant of each smaller group.

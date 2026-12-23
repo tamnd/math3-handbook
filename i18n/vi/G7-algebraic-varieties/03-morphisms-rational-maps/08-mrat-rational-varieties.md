@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp hữu tỉ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/08-mrat-rational-varieties.md
-source_hash: "59ffe803"
+source_hash: "157ba0c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ thỏa mãn $\kappa \circ \kappa = \mathrm{id}$, nên nó là song hữu tỉ. M
 Nếu $xyz \ne 0$ thì $\kappa([x : y : z]) = [\tfrac1x : \tfrac1y : \tfrac1z]$. Vậy $\kappa$ là nghịch đảo của chính nó trên tập này. Các dạng $yz, xz, xy$ chỉ có ba đỉnh làm không điểm chung, nên $\kappa$ xác định tại mọi điểm khác.
 
 Giả sử $\kappa$ xác định tại $[0 : 0 : 1]$. Gần điểm này nó được cho bởi ba dạng $F_0, F_1, F_2$ cùng bậc, không cùng bằng $0$ tại điểm đó. Cả hai công thức cho cùng một ánh xạ, nên $F_0 \cdot xz = F_1 \cdot yz$ và $F_0 \cdot xy = F_2 \cdot yz$ với tư cách các dạng. Do đó $xF_0 = yF_1$ và $xF_0 = zF_2$. Vậy $F_0$ chia hết cho $y$ và cho $z$, $F_1$ cho $x$, và $F_2$ cho $x$. Cả ba bằng $0$ tại $[0 : 0 : 1]$, mâu thuẫn. Các đỉnh khác suy ra theo tính đối xứng.
+:::
+
+::: lean prop:mrat-cremona
 :::
 
 Ánh xạ $\kappa$ là **phép biến đổi Cremona bậc hai**. Nó chuyển mỗi cạnh của tam giác $xyz = 0$, bỏ đi các đỉnh của cạnh, thành đỉnh đối diện. Một đường thẳng $ax + by + cz = 0$ với $abc \ne 0$ được chuyển thành đường conic $ayz + bxz + cxy = 0$ đi qua ba đỉnh (@fig:mrat-cremona). Với một đường thẳng đi qua một đỉnh thì đường conic này tách ra, và chỉ một phần của nó là ảnh (@exr:mrat-cremona-line).

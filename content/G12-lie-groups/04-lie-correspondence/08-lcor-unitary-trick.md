@@ -18,7 +18,7 @@ Four representations that belong together have the same invariant subspaces. Eac
 :::
 
 ::: proof
-*The algebras.* By @eq:gliea-skew-hermitian each $Z \in \mathfrak{sl}(n, \mathbb{C})$ is $X + iY$ with unique $X, Y \in \mathfrak{su}(n)$. So a real linear representation $\varphi$ of $\mathfrak{su}(n)$ has exactly one complex linear extension $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$, and this is a representation of $\mathfrak{sl}(n, \mathbb{C})$, as in the proof of @thm:lcor-not-matrix.
+*The algebras.* By @eq:gliea-skew-hermitian each $Z \in \mathfrak{sl}(n, \mathbb{C})$ is $X + iY$ with unique $X, Y \in \mathfrak{su}(n)$. So a real linear representation $\varphi$ of $\mathfrak{su}(n)$ has exactly one complex linear extension $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$. It keeps brackets, since both sides of $\varphi_{\mathbb{C}}([Z, Z']) = [\varphi_{\mathbb{C}}(Z), \varphi_{\mathbb{C}}(Z')]$ are complex bilinear and agree for $Z, Z' \in \mathfrak{su}(n)$. So it is a representation of $\mathfrak{sl}(n, \mathbb{C})$.
 
 *The groups.* The group $SU(n)$ is simply connected (@thm:gsub-pi1-classical). So the differential is a bijection from the smooth representations of $SU(n)$ to those of $\mathfrak{su}(n)$ (@thm:lcor-integrate), and each continuous one is smooth (@thm:gexp-continuous-smooth). By @thm:gsub-polar, $SL(n, \mathbb{C})$ is diffeomorphic to the product of $SU(n)$ and a real vector space. So it is simply connected too. Hence each $\varphi_{\mathbb{C}}$ integrates to a representation $\Phi$ of $SL(n, \mathbb{C})$, which is holomorphic since $\varphi_{\mathbb{C}}$ is complex linear. The restriction of $\Phi$ to $SU(n)$ has the differential $\varphi$. So the four sets are in bijection.
 

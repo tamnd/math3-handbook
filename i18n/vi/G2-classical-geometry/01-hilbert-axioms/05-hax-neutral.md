@@ -1,7 +1,7 @@
 ---
 title: Hình học trung tính
 source: content/G2-classical-geometry/01-hilbert-axioms/05-hax-neutral.md
-source_hash: "64ac4591"
+source_hash: "0ae1b7b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Ta viết số đo của một góc bằng cùng tên với góc. Mặt phẳng 
 
 ## Định lý Saccheri-Legendre
 
-::: lemma lem:hax-legendre-halving (Chia đôi một góc của tam giác)
+::: lemma lem:hax-legendre-halving (Chia đôi một góc của tam giác) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi tam giác $ABC$, có một tam giác có cùng tổng các góc, và có một góc nhiều nhất bằng một nửa góc tại $A$.
 :::
 
@@ -37,7 +37,7 @@ Cho $M$ là trung điểm của $BC$, và cho $E$ là điểm với $M$ nằm gi
 Bây giờ so sánh các góc của tam giác $AEC$ với các góc của $ABC$. Góc tại $A$ của nó là $\angle CAM$, và góc tại $E$ của nó bằng $\angle BAM$; hai góc này có tổng bằng góc $A$ của $ABC$. Góc tại $C$ của nó là $\angle ACM + \angle MCE$, vì $M$ nằm trong miền trong của $\angle ACE$, và góc này bằng $C + B$. Vậy $AEC$ có cùng tổng các góc với $ABC$. Trong hai phần $\angle CAM$ và $\angle BAM$ của góc $A$, có một phần nhiều nhất bằng một nửa góc đó.
 :::
 
-::: theorem thm:hax-saccheri-legendre (Định lý Saccheri-Legendre)
+::: theorem thm:hax-saccheri-legendre (Định lý Saccheri-Legendre) {lean="none: phát biểu dùng một số đo độ, mà thư viện này chưa định nghĩa"}
 Trong một mặt phẳng Hilbert có một số đo độ, tổng các góc của mỗi tam giác nhiều nhất là $180$.
 :::
 
@@ -63,7 +63,7 @@ Các tứ giác Saccheri. (a) Trong mặt phẳng, một hình chữ nhật: cá
 
 Hai tam giác đồng dạng khi ba cặp góc của chúng bằng nhau. Một hình chữ nhật là một tứ giác có bốn góc vuông. Định lý tiếp theo dùng một sự kiện của hình học trung tính mà ta không chứng minh: nếu một tam giác có tổng các góc $180$, thì mọi tam giác đều có tổng các góc $180$ [@hartshorne2000, Chapter 7].
 
-::: theorem thm:hax-parallel-equivalents (Các phát biểu tương đương với tiên đề Playfair)
+::: theorem thm:hax-parallel-equivalents (Các phát biểu tương đương với tiên đề Playfair) {lean="none: phát biểu dùng một số đo độ, mà thư viện này chưa định nghĩa"}
 Trong một mặt phẳng Hilbert có một số đo độ, các phát biểu sau là tương đương.
 
 1. Tiên đề Playfair đúng.

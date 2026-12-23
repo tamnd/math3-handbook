@@ -12,8 +12,14 @@ $$ V_\mu = \{v \in V : h v = \mu(h)v \ \text{ for all } h \in H\} . $$
 The function $\mu$ is a **weight of the module** $V$ with respect to $H$ when $V_\mu \neq 0$.
 :::
 
+::: lean def:rtsp-weight
+:::
+
 ::: definition def:rtsp-weight-space (Weight spaces)
 If $\mu$ is a weight of $V$ with respect to $H$, then $V_\mu$ is the **weight space** of $\mu$. The number $\dim V_\mu$ is the multiplicity of the weight $\mu$.
+:::
+
+::: lean def:rtsp-weight-space
 :::
 
 So a weight records the eigenvalues of all $h \in H$ on one common eigenvector. For $L = \mathfrak{sl}_2$ and $H = \mathbb{C}h$, a function $\mu$ is known from the number $\mu(h)$, and $V_\mu$ is the eigenspace of $h$ for this number. This is the weight space of @def:sltw-weight.
@@ -61,6 +67,9 @@ If $\alpha \neq 0$ and $x \in L_\alpha$, then $x$ acts on $V$ as a nilpotent ope
 Let $x \in L_\alpha$, $v \in V_\mu$ and $h \in H$. Then $h(xv) = [h, x]v + x(hv) = \alpha(h)xv + \mu(h)xv = (\mu + \alpha)(h)\,xv$. So $xv \in V_{\mu + \alpha}$. The second inclusion is the first one for the adjoint module.
 
 Let $\alpha \neq 0$. By induction $x^kV_\mu \subseteq V_{\mu + k\alpha}$. The functions $\mu, \mu + \alpha, \mu + 2\alpha, \dots$ are all different, and $V$ has finitely many weights. So $x^kV_\mu = 0$ for large $k$. One $k$ works for all weights $\mu$, and $V$ is the sum of its weight spaces. So $x^k = 0$ on $V$.
+:::
+
+::: lean prop:rtsp-additive
 :::
 
 @fig:rtsp-additivity shows the first inclusion for $\alpha = \varepsilon_1 - \varepsilon_2$ on $\mathbb{C}^3 \otimes \mathbb{C}^3$. The space $L_\alpha$ is the line of $E_{12}$, and $E_{12}$ maps $e_2 \otimes e_2$ to $e_1 \otimes e_2 + e_2 \otimes e_1$, of weight $2\varepsilon_2 + \alpha = \varepsilon_1 + \varepsilon_2$.
@@ -133,6 +142,9 @@ So $(\alpha + \beta)(h)\,\kappa(x, y) = 0$, and $\kappa(x, y) = 0$.
 2. Let $x \in L_\alpha$ with $\kappa(x, y) = 0$ for all $y \in L_{-\alpha}$. By part 1, $\kappa(x, L_\beta) = 0$ for all $\beta \neq -\alpha$. Since $L$ is the sum of its weight spaces, $\kappa(x, L) = 0$. The Killing form of a semisimple algebra is nondegenerate (@thm:kill-cartan-semisimple), so $x = 0$. This shows that $x \mapsto \kappa(x, \,\cdot\,)$ is an injective map $L_\alpha \to (L_{-\alpha})^*$, and $\dim L_\alpha \leq \dim L_{-\alpha}$. The same argument for $-\alpha$ gives the other inequality.
 
 3. This is part 2 for $\alpha = 0$.
+:::
+
+::: lean prop:rtsp-orthogonality
 :::
 
 ::: check chk:rtsp-weights

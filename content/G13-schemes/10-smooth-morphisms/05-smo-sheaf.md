@@ -6,19 +6,19 @@ title: The sheaf of differentials
 
 On a scheme we use the second construction, by the diagonal. It needs no gluing. First we give a name to the quotient $J/J^2$.
 
-::: definition def:smo-conormal (Conormal sheaf)
+::: definition def:smo-conormal (Conormal sheaf) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $i : Y \to X$ be an immersion of schemes. So $i$ is a closed immersion into an open subscheme $O$ of $X$. Let $\mathcal{I} \subseteq \mathcal{O}_O$ be its quasi-coherent sheaf of ideals (@thm:qcoh-closed). The **conormal sheaf** of $Y$ in $X$ is the quasi-coherent sheaf $i^\ast\mathcal{I}$ on $Y$. We write it $\mathcal{I}/\mathcal{I}^2$, because it is the module $J/J^2$ on $\operatorname{Spec} B/J \subseteq \operatorname{Spec} B$.
 :::
 
 A smaller open set $O'$ with $i(Y) \subseteq O'$ gives the same sheaf, since the pullback uses only the stalks at points of $Y$. So for two choices of $O$ we compare on their intersection. For a morphism $X \to S$ the diagonal $\Delta : X \to X \times_S X$ is an immersion (@prop:vlc-diagonal).
 
-::: definition def:smo-sheaf (Sheaf of differentials)
+::: definition def:smo-sheaf (Sheaf of differentials) {lean="none: Mathlib has no the sheaf of differentials of a morphism of schemes"}
 Let $X \to S$ be a morphism of schemes. The **sheaf of differentials** $\Omega_{X/S}$ is the conormal sheaf of the diagonal $\Delta : X \to X \times_S X$. For a function $b \in \mathcal{O}_X(U)$ let $db \in \Omega_{X/S}(U)$ be the class of $q^\flat(b) - p^\flat(b)$, where $p$ and $q$ are the two projections of $X \times_S X$.
 :::
 
 For $S = \operatorname{Spec} A$ we write $\Omega_{X/A}$. The next proposition says that the sheaf is glued from the modules of Section 10.2. So a definition by gluing gives the same sheaf.
 
-::: proposition prop:smo-affine-sheaf (Differentials on affine sets)
+::: proposition prop:smo-affine-sheaf (Differentials on affine sets) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 Let $f : X \to S$ be a morphism, and let $U = \operatorname{Spec} B \subseteq X$ and $V = \operatorname{Spec} A \subseteq S$ be affine open sets with $f(U) \subseteq V$. Then $\Omega_{X/S}|_U$ is the sheaf of the $B$-module $\Omega_{B/A}$, and $d$ is the universal derivation. For smaller affine sets $U' \subseteq U$ and $V' \subseteq V$ with $f(U') \subseteq V'$ the restriction $\Omega_{B/A} \to \Omega_{B'/A'}$ sends $db$ to $d(b|_{U'})$.
 :::
 
@@ -26,7 +26,7 @@ Let $f : X \to S$ be a morphism, and let $U = \operatorname{Spec} B \subseteq X$
 The fibre product $U \times_V U = \operatorname{Spec}(B \otimes_A B)$ is an open subscheme of $X \times_S X$ (@lem:fpr-open), and $\Delta^{-1}(U \times_V U) = U$ (@prop:vlc-diagonal). Over it, $\Delta$ is the closed immersion of the multiplication $B \otimes_A B \to B$. So $\Omega_{X/S}|_U$ is the sheaf of $I/I^2$. Now use @prop:smo-diagonal. The class of $q^\flat(b) - p^\flat(b)$ is the class of $1 \otimes b - b \otimes 1$. This description of $db$ does not depend on $U$ and $V$, which gives the last claim.
 :::
 
-::: proposition prop:smo-sheaf-rules (Rules for the sheaf of differentials)
+::: proposition prop:smo-sheaf-rules (Rules for the sheaf of differentials) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 Let $f : X \to Y$ be a morphism of schemes over $S$.
 
 1. The sequence $f^\ast\Omega_{Y/S} \to \Omega_{X/S} \to \Omega_{X/Y} \to 0$ is exact, where $db \mapsto d(f^\flat(b))$ in the first map.
@@ -49,7 +49,7 @@ In higher dimension there is no single power of a coordinate. Lift a function fr
 The plane without the origin over the projective line. The lines through the origin are the fibres. The vector $(x_0, x_1)$ at a point is the direction along the fibre, and a differential that comes from $\mathbb{P}^1$ is $0$ on it.
 :::
 
-::: theorem thm:smo-euler (Euler sequence)
+::: theorem thm:smo-euler (Euler sequence) {lean="none: the statement uses the sheaf of differentials of a morphism of schemes, which Mathlib does not have"}
 Let $A$ be a ring, $n \ge 0$ and $P = \mathbb{P}^n_A$. There is an exact sequence of $\mathcal{O}_P$-modules
 $$ 0 \to \Omega_{P/A} \xrightarrow{\ \theta\ } \mathcal{O}(-1)^{n + 1} \xrightarrow{\ \varphi\ } \mathcal{O} \to 0, \qquad \varphi(g_0, \dots, g_n) = \sum_j x_jg_j, \qquad \theta(dg) = \Bigl(\frac{\partial g}{\partial x_0}, \dots, \frac{\partial g}{\partial x_n}\Bigr) , $$ {#eq:smo-euler}
 the **Euler sequence**. On each $U_i = D_+(x_i)$ all three terms are free, and the sequence splits.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.6pt" height="127.65pt" viewBox="0 0 343.6 127.65">
 <!-- figure g12-mtor-roots from figs/G12/g12-mtor-roots.py, function picture; fig:mtor-roots -->
-<metadata id="m3-figure">{"name": "g12-mtor-roots", "source": "figs/G12/g12-mtor-roots.py", "function": "picture", "labels": ["fig:mtor-roots"], "sha256": "a92c4341c5d08e071b3fe48aaff2b2d87a2ab42e0cec3d92242c44f12ac671ba"}</metadata>
+<metadata id="m3-figure">{"name": "g12-mtor-roots", "source": "figs/G12/g12-mtor-roots.py", "function": "picture", "labels": ["fig:mtor-roots"], "sha256": "a92c4341c5d08e071b3fe48aaff2b2d87a2ab42e0cec3d92242c44f12ac671ba", "alt": "Three sets of arrows from one point. The first has six arrows of one length, the second eight arrows of two lengths, the third four arrows at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

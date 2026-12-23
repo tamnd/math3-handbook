@@ -1,14 +1,14 @@
 ---
 title: Các phép quay của không gian
 source: content/G2-classical-geometry/03-space-isometries/02-isp-rotations.md
-source_hash: "fc06f71e"
+source_hash: "b80bb598"
 translator: agent
 reviewed_by: ""
 ---
 
 Hãy giữ một quả bóng với tâm cố định, xoay nó quanh một phương, rồi xoay quanh một phương thứ hai. Cuối cùng quả bóng được xoay quanh một phương thứ ba duy nhất. Hợp của hai phép quay quanh các đường thẳng đi qua $0$ là một phép quay quanh một đường thẳng đi qua $0$, và trong mục này ta chứng minh điều đó. Công cụ là một vectơ riêng của một ma trận trực giao.
 
-::: theorem thm:isp-euler (Định lý quay của Euler)
+::: theorem thm:isp-euler (Định lý quay của Euler) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi ma trận $A$ thuộc $SO(3)$ là một phép quay $R_{\mathbf{u}, \theta}$ quanh một đường thẳng đi qua $0$, với một vectơ đơn vị $\mathbf{u}$ và một góc $\theta$ thỏa $0 \le \theta \le \pi$. Nếu $A \ne I$, các vectơ mà $A$ giữ cố định là đúng các bội của $\mathbf{u}$.
 :::
 
@@ -71,7 +71,7 @@ Viết $x = (\mathbf{u} \cdot x)\mathbf{u} + x_\perp$ với $x_\perp$ thuộc $\
 
 ## Phép quay từ các phép phản xạ
 
-::: proposition prop:isp-two-reflections (Hai phép phản xạ qua mặt phẳng)
+::: proposition prop:isp-two-reflections (Hai phép phản xạ qua mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\Pi_1$ và $\Pi_2$ là các mặt phẳng. Nếu chúng cắt nhau theo một đường thẳng $\ell$ dưới góc $\varphi$, thì $\sigma_{\Pi_2} \sigma_{\Pi_1}$ là phép quay quanh $\ell$ một góc $2\varphi$. Nếu chúng song song, nó là phép tịnh tiến theo hai lần vectơ từ $\Pi_1$ đến $\Pi_2$.
 :::
 
@@ -83,7 +83,7 @@ Vậy mỗi phép quay là tích của hai phép phản xạ, qua hai mặt ph�
 
 ## Phân loại
 
-::: theorem thm:isp-classification (Phân loại các phép đẳng cự của không gian)
+::: theorem thm:isp-classification (Phân loại các phép đẳng cự của không gian) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự thuận của không gian là ánh xạ đồng nhất, một phép tịnh tiến, một phép quay quanh một đường thẳng hoặc một phép xoắn vít. Mỗi phép đẳng cự nghịch là một phép phản xạ qua một mặt phẳng, một phép đối xứng trượt hoặc một phép quay phản xạ.
 :::
 

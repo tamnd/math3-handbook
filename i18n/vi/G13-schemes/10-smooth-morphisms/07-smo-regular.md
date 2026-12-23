@@ -1,7 +1,7 @@
 ---
 title: "Trơn và chính quy"
 source: content/G13-schemes/10-smooth-morphisms/07-smo-regular.md
-source_hash: "425aeb2b"
+source_hash: "9f85dab2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy $\operatorname{Spec} A$ là chính quy khi và chỉ khi $A$ là một và
 
 Các lược đồ $\operatorname{Spec}\mathbb{Z}$, $\mathbb{A}^n_{\mathbb{Z}}$ và $\mathbb{A}^n_k$ là chính quy (@prop:rlr-polynomial). Chính quy là một tính chất của lược đồ $X$. Trơn là một tính chất của một cấu xạ $X \to S$. Trên một trường, ta có thể so sánh chúng, bằng số $\operatorname{rk}_x\Omega_{X/k} = \dim_{\kappa(x)}\Omega_{X/k} \otimes \kappa(x)$.
 
-::: theorem thm:smo-regular (Trơn và chính quy trên một trường)
+::: theorem thm:smo-regular (Trơn và chính quy trên một trường) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ có kiểu hữu hạn địa phương trên một trường $k$, và cho $x \in X$.
 
 1. Ta có

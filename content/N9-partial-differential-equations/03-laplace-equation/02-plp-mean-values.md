@@ -20,6 +20,9 @@ $$ M_u(x, r) = \frac{1}{n \omega_n} \int_{S^{n-1}} u(x + r\xi) \, d\sigma(\xi) =
 If $u$ is defined at $x$, we put $M_u(x, 0) = u(x)$.
 :::
 
+::: lean def:plp-spherical-mean
+:::
+
 If $u$ is continuous on $\bar B(x, R)$, then $M_u(x, r)$ is a continuous function of $r \in [0, R]$. Indeed $u$ is uniformly continuous on this compact ball. So $u(x + r\xi)$ changes by less than $\varepsilon$ for all $\xi$ at once, when $r$ changes by less than some $\delta$.
 
 ::: lemma lem:plp-mean-derivative (The derivative of the mean) {lean="none: Mathlib has no derivative of the spherical mean in the radius and no Gauss divergence theorem on a ball"}
@@ -50,6 +53,9 @@ $$ \int_{B(x, r)} u \, dy = \int_0^r n \omega_n s^{n-1} M_u(x, s) \, ds = u(x) \
 *The last claim.* For $0 < s < r$, part 1 in the open set $B(x, r)$ gives $M_u(x, s) = u(x)$. Let $s \to r$. The mean is continuous in $s \in [0, r]$, so $M_u(x, r) = u(x)$. Then @eq:plp-ball-from-spheres holds as before.
 
 *Part 2.* Suppose that $\Delta u(x) > 0$ for some $x \in U$. By continuity $\Delta u > 0$ on a ball $B(x, R)$ with $\bar B(x, R) \subseteq U$. By @lem:plp-mean-derivative the mean $M_u(x, r)$ increases strictly for $0 < r < R$. But by hypothesis it has the constant value $u(x)$. This is a contradiction. If $\Delta u(x) < 0$, use $-u$.
+:::
+
+::: lean thm:plp-mean-value
 :::
 
 In the plane the first formula is @thm:harm-mean-value. @fig:plp-mean-value shows an example.
@@ -100,6 +106,9 @@ A harmonic function on $U$ has continuous derivatives of all orders on $U$, and 
 
 ::: proof
 By part 1 of @thm:plp-mean-value a harmonic function satisfies the hypothesis of @thm:plp-converse. The partial derivatives commute (@thm:schwarz), so $\Delta (D^\alpha u) = D^\alpha (\Delta u) = 0$.
+:::
+
+::: lean cor:plp-smooth
 :::
 
 For the wave equation this is false: $u(x, t) = F(x - ct)$ is no smoother than $F$.

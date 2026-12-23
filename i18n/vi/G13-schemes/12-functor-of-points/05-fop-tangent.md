@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc"
 source: content/G13-schemes/12-functor-of-points/05-fop-tangent.md
-source_hash: "327f1ad7"
+source_hash: "1e91a23d"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ T_xF = \{ v \in F(k[\varepsilon]) : v \mapsto x \text{ khi } \varepsilon \map
 
 Cấu trúc không gian vectơ đến từ đâu? Với $c \in k$, đồng cấu $\varepsilon \mapsto c\varepsilon$ cho một ánh xạ $T_xF \to T_xF$, đó là phép nhân với $c$. Để định nghĩa tổng, ta cần vành $D = k[\varepsilon_1, \varepsilon_2]$ với $\varepsilon_1^2 = \varepsilon_1\varepsilon_2 = \varepsilon_2^2 = 0$. Giả sử mọi cặp vectơ $v, w \in T_xF$ đều đến từ đúng một phần tử của $F(D)$, với $v$ ứng với $\varepsilon_2 \mapsto 0$ và $w$ ứng với $\varepsilon_1 \mapsto 0$. Khi đó $v + w$ là ảnh của phần tử này qua $\varepsilon_1, \varepsilon_2 \mapsto \varepsilon$. Với các lược đồ, điều kiện này đúng.
 
-::: proposition prop:fop-tangent (Không gian tiếp xúc của một lược đồ)
+::: proposition prop:fop-tangent (Không gian tiếp xúc của một lược đồ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một $k$-lược đồ, $x \in X(k)$ và $\mathfrak{m}$ là iđêan tối đại của $\mathcal{O}_{X,x}$. Khi đó $T_xX$ là một không gian vectơ với các phép toán ở trên, và nó đẳng cấu tự nhiên với $\operatorname{Hom}_k(\mathfrak{m}/\mathfrak{m}^2, k)$.
 :::
 
@@ -49,7 +49,7 @@ Một vectơ tiếp xúc của lược đồ Grassmann là gì? Đó là một k
 Một mặt phẳng $W$ trong không gian và một mặt phẳng ở gần. Chuyển động gửi mỗi $w \in W$ đến $w + \varepsilon v$, và $w \mapsto v$ modulo $W$ là một ánh xạ tuyến tính $\varphi : W \to V/W$.
 :::
 
-::: proposition prop:fop-tangent-grassmannian (Các vectơ tiếp xúc của lược đồ Grassmann)
+::: proposition prop:fop-tangent-grassmannian (Các vectơ tiếp xúc của lược đồ Grassmann) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $V = k^n$ và $W \in \operatorname{Gr}(r, n)(k)$. Có một đẳng cấu tự nhiên của các không gian vectơ
 $$ T_W\operatorname{Gr}(r, n) \cong \operatorname{Hom}_k(W, V/W) . $$ {#eq:fop-tangent-grassmannian}
 Ánh xạ $\varphi : W \to V/W$ ứng với môđun con $\widetilde{W}_\varphi = \{ w + \varepsilon v : w \in W,\ v + W = \varphi(w) \}$ của $V \otimes_k k[\varepsilon]$.

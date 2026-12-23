@@ -1,7 +1,7 @@
 ---
 title: "Ước và các lớp ước"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/02-divl-divisors.md
-source_hash: "a8ff0956"
+source_hash: "c023b26e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,16 @@ $$ D = \sum_{p \in X} n_p \, p , \qquad n_p = D(p) . $$
 Các ước được cộng theo từng điểm, và chúng lập thành một nhóm abel $\operatorname{Div}(X)$. Ước $D$ là một **ước hữu hiệu**, viết là $D \geq 0$, nếu mọi $n_p \geq 0$. Ta viết $D \geq E$ nếu $D - E \geq 0$.
 :::
 
+::: lean def:divl-divisor
+:::
+
 Vậy một ước là một tổ hợp hữu hạn các điểm với hệ số nguyên, và bản thân một điểm $p$ là một ước, với $n_p = 1$. Nhóm $\operatorname{Div}(X)$ là nhóm abel tự do trên tập $X$. Khác với các nhóm của @def:fab-free-abelian, cơ sở của nó vô hạn, nhưng mỗi phần tử chỉ dùng hữu hạn phần tử cơ sở.
 
 ::: definition def:divl-degree (Bậc của một ước)
 Số $\deg D = \sum_p n_p$ là **bậc của ước** $D = \sum_p n_p \, p$.
+:::
+
+::: lean def:divl-degree
 :::
 
 Bậc là một đồng cấu $\operatorname{Div}(X) \to \mathbb{Z}$. Một ước hữu hiệu bậc $d$ là một danh sách gồm $d$ điểm, có thể lặp lại và không kể thứ tự.
@@ -28,6 +34,9 @@ Bậc là một đồng cấu $\operatorname{Div}(X) \to \mathbb{Z}$. Một ư�
 Với một hàm phân hình khác không $f$ trên $X$, ước của $f$ là
 $$ \operatorname{div} f = \sum_{p \in X} (\operatorname{ord}_p f) \, p . $$ {#eq:divl-div}
 Một ước có dạng này là một **ước chính**.
+:::
+
+::: lean def:divl-principal
 :::
 
 Tổng này hữu hạn, vì theo @prop:rsurf-identity các không điểm và cực điểm của $f$ không có điểm giới hạn, và $X$ compact. Từ $\operatorname{ord}_p(fg) = \operatorname{ord}_p f + \operatorname{ord}_p g$ ta được
@@ -56,10 +65,16 @@ $$ \operatorname{Cl}(X) = \operatorname{Div}(X) / \{ \operatorname{div} f \} $$ 
 gồm các lớp là **nhóm lớp ước** của $X$.
 :::
 
+::: lean def:divl-linear-equivalence
+:::
+
 Theo @thm:divl-principal-degree, các ước tương đương có cùng bậc. Vậy bậc là một đồng cấu $\operatorname{Cl}(X) \to \mathbb{Z}$, và nó là toàn ánh vì một điểm có bậc $1$. Hạt nhân của nó là nhóm $\operatorname{Cl}^0(X)$ gồm các lớp bậc $0$. Biết những ước nào là ước chính cũng là biết $\operatorname{Cl}^0(X)$. Nhóm $\operatorname{Cl}(X)$ còn được gọi là nhóm Picard của $X$, vì một lý do mà Mục 5.4 sẽ nêu.
 
 ::: definition def:divl-canonical (Ước chính tắc)
 Ước của một vi phân phân hình khác không $\omega$ trên $X$ là $\operatorname{div} \omega = \sum_p (\operatorname{ord}_p \omega) \, p$. Một ước có dạng này là một **ước chính tắc**. Ta viết $K$ cho một ước chính tắc.
+:::
+
+::: lean def:divl-canonical
 :::
 
 Theo @thm:hodg-functions-exist, có một hàm phân hình khác hằng $f$ trên $X$, và khi đó $df$ là một vi phân phân hình khác không. Vậy ước chính tắc tồn tại. Nếu $\omega$ và $\eta$ là các vi phân phân hình khác không thì $\omega = \varphi \eta$ với một hàm phân hình $\varphi$, và $\operatorname{div} \omega = \operatorname{div} \varphi + \operatorname{div} \eta$ (@prop:sdf-quotient). Ngược lại, $\operatorname{div} \varphi + \operatorname{div} \eta$ là ước của $\varphi \eta$. Vậy các ước chính tắc lập thành đúng một lớp trong $\operatorname{Cl}(X)$. Bậc của lớp này là $2g - 2$ theo @thm:sdf-degree, trong đó $g$ là giống của $X$. Trên $\mathbb{P}^1$, vi phân $dz$ cho $K = - 2 \infty$ theo @eq:sdf-sphere-dz. Trên $\mathbb{C}/\Lambda$, vi phân $dz$ cho $K = 0$. Trên $y^2 = x^5 - 1$, ta có thể lấy $K = 2 \infty$ theo @eq:divl-dx.

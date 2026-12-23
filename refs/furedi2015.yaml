@@ -1,0 +1,11 @@
+key: furedi2015
+type: article
+authors: [Zoltán Füredi]
+title: "A proof of the stability of extremal graphs, Simonovits' stability from Szemerédi's regularity"
+journal: Journal of Combinatorial Theory, Series B
+volume: 115
+year: 2015
+pages: 66-71
+doi: 10.1016/j.jctb.2015.05.001
+open: false
+note: Proves that a graph with no K_{r+1} and t_r(n) - t edges becomes r-partite after the deletion of at most t edges, and derives the stability theorem for all forbidden graphs with the regularity lemma.

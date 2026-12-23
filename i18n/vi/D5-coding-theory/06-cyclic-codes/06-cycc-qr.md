@@ -1,7 +1,7 @@
 ---
 title: "Mã thặng dư bậc hai"
 source: content/D5-coding-theory/06-cyclic-codes/06-cycc-qr.md
-source_hash: "f21cbfb4"
+source_hash: "ae944ce5"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,10 @@ Với một mã nhị phân, ta cần $2 \in Q$. Khi nào điều này đúng? C
 Cho $p \equiv \pm 1 \pmod 8$ là một số nguyên tố, và cho $\alpha$ có cấp $p$ trong một mở rộng của $\mathbb{F}_2$. Một **mã thặng dư bậc hai** nhị phân độ dài $p$ là một mã cyclic nhị phân độ dài $p$ với tập xác định $Q$ hoặc $N$ đối với $\alpha$.
 :::
 
-::: proposition prop:cycc-qr-dimension (Số chiều và tính tương đương) {lean="none: rests on thm:cycc-zeros"}
+::: lean def:cycc-qr
+:::
+
+::: proposition prop:cycc-qr-dimension (Số chiều và tính tương đương) {lean="none: dựa trên thm:cycc-zeros"}
 Cho $p \equiv \pm 1 \pmod 8$ là một số nguyên tố. Các tập $Q$ và $N$ là hợp của các lớp kề chia đường tròn của 2 modulo $p$. Hai mã thặng dư bậc hai độ dài $p$ có số chiều $(p + 1)/2$, tương đương với nhau, và chứa từ $11 \dots 1$. Một cách chọn $\alpha$ khác cho cùng hai mã đó.
 :::
 
@@ -48,7 +51,7 @@ Các thặng dư modulo 23 trên một đường tròn. Các điểm tô đậm 
 
 Cả hai mã đều có từ trọng số lẻ, vì $11 \dots 1$ có trọng số $p$.
 
-::: theorem thm:cycc-square-root (Cận căn bậc hai) {lean="none: rests on prop:cycc-qr-dimension"}
+::: theorem thm:cycc-square-root (Cận căn bậc hai) {lean="none: dựa trên prop:cycc-qr-dimension"}
 Cho $C$ là một mã thặng dư bậc hai nhị phân có độ dài nguyên tố $p$, và gọi $d$ là trọng số lẻ nhỏ nhất của một từ mã. Khi đó $d^2 \ge p$. Nếu $p \equiv 3 \pmod 4$ thì ta còn có $d^2 - d + 1 \ge p$.
 :::
 

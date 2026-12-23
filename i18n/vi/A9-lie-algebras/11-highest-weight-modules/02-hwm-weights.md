@@ -1,7 +1,7 @@
 ---
 title: "Dàn trọng"
 source: content/A9-lie-algebras/11-highest-weight-modules/02-hwm-weights.md
-source_hash: "e99e0e3f"
+source_hash: "07f2cb94"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Với $\lambda \in H^*$ và $\alpha \in \Phi$ ta viết $\langle\lambda, \alpha\
 Theo định nghĩa, **dàn trọng** của $\Phi$ là $\Lambda = \{\lambda \in H^* : \langle\lambda, \alpha\rangle \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi\}$.
 :::
 
+::: lean def:hwm-weight-lattice
+:::
+
 $\Lambda$ là một nhóm con của $H^*$. Nó chứa [[root-lattice|dàn nghiệm]] $Q$ (@thm:rtsp-euclidean).
 
 Các đối nghiệm $h_{\alpha_1}, \dots, h_{\alpha_\ell}$ của các nghiệm đơn tạo thành một cơ sở của $H$. Thật vậy, đẳng cấu $H \cong H^*$ của dạng Killing đưa $h_{\alpha_i}$ đến $2\alpha_i/(\alpha_i, \alpha_i)$, và $\Delta$ là một cơ sở của $H^*$. Vậy cơ sở đối ngẫu tồn tại.
 
 ::: definition def:hwm-fundamental-weight (Trọng cơ bản)
 Theo định nghĩa, các **trọng cơ bản** $\omega_1, \dots, \omega_\ell \in H^*$ là các phần tử thỏa mãn $\langle\omega_i, \alpha_j\rangle = \delta_{ij}$ với $1 \leq i, j \leq \ell$.
+:::
+
+::: lean def:hwm-fundamental-weight
 :::
 
 ::: proposition prop:hwm-lattice-basis (Một cơ sở của dàn trọng) {lean="none: needs the existence of the fundamental weights, which Mathlib does not give"}
@@ -78,6 +84,9 @@ Theo @prop:sltw-symmetric, $m$ là một số nguyên, và điều này chứng 
 
 ::: definition def:hwm-dominant (Trọng trội)
 Một **trọng trội**, còn gọi là trọng nguyên trội, là một $\lambda \in \Lambda$ thỏa mãn $\langle\lambda, \alpha_i\rangle \geq 0$ với $1 \leq i \leq \ell$. Tập các trọng trội là $\Lambda^+$.
+:::
+
+::: lean def:hwm-dominant
 :::
 
 Vậy các trọng trội là các điểm của $\Lambda$ nằm trong [[weyl-chamber|buồng cơ bản]] đóng $\overline{C}$ của @eq:wgrp-closed-chamber.

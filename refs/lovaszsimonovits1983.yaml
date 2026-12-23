@@ -1,0 +1,11 @@
+key: lovaszsimonovits1983
+type: incollection
+authors: [L. Lovász, M. Simonovits]
+title: On the number of complete subgraphs of a graph II
+booktitle: Studies in Pure Mathematics
+publisher: Birkhäuser
+year: 1983
+pages: 459-495
+doi: 10.1007/978-3-0348-5438-2_41
+open: false
+note: Finds the least number of complete subgraphs on p vertices for graphs with a few more edges than the Turán graph.

@@ -8,7 +8,7 @@ Let $A$ be a ring and $X$ a scheme over $A$. A vector of functions $(a_0, \dots,
 
 Let $\mathcal{L}$ be invertible on $X$ with sections $s_0, \dots, s_n$ that generate it. As in Chapter 8, $X_{s_i}$ is the open set of the points where $s_i$ generates the stalk. So the sets $X_{s_i}$ cover $X$. Two families $(\mathcal{L}, s_0, \dots, s_n)$ and $(\mathcal{L}', s_0', \dots, s_n')$ are *isomorphic* if there is an isomorphism $\mathcal{L} \to \mathcal{L}'$ with $s_i \mapsto s_i'$ for all $i$. On $X_{s_i}$ we write $s_j/s_i$ for the function $a$ with $s_j = as_i$.
 
-::: theorem thm:lbd-maps (Morphisms to projective space)
+::: theorem thm:lbd-maps (Morphisms to projective space) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $X$ be a scheme over a ring $A$ and $n \geq 0$. The rule
 $$ \varphi \mapsto (\varphi^\ast\mathcal{O}(1), \varphi^\ast x_0, \dots, \varphi^\ast x_n) $$ {#eq:lbd-maps}
 is a bijection from the $A$-morphisms $\varphi : X \to \mathbb{P}^n_A$ to the isomorphism classes of families $(\mathcal{L}, s_0, \dots, s_n)$ of an invertible sheaf on $X$ and $n + 1$ sections that generate it. For $s_i = \varphi^\ast x_i$ we have $\varphi^{-1}(U_i) = X_{s_i}$, and there $\varphi$ is given by $x_j/x_i \mapsto s_j/s_i$.
@@ -42,7 +42,7 @@ Three sections $s_0, s_1, s_2$ of $\mathcal{O}(2)$ on the line and the morphism 
 
 ## Automorphisms
 
-::: corollary cor:lbd-automorphisms (Automorphisms of projective space)
+::: corollary cor:lbd-automorphisms (Automorphisms of projective space) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $k$ be a field and $n \geq 1$. Each automorphism of $\mathbb{P}^n_k$ over $k$ is $(x_0 : \dots : x_n) \mapsto (\sum_j g_{0j}x_j : \dots : \sum_j g_{nj}x_j)$ for an invertible matrix $g$ over $k$, and $g$ is unique up to a factor in $k^\times$. So the group of the automorphisms is $\operatorname{GL}_{n + 1}(k)/k^\times = \mathrm{PGL}_{n + 1}(k)$.
 :::
 
@@ -54,7 +54,7 @@ Conversely, for an invertible $g$ the forms $\sum_j g_{ij}x_j$ generate $\mathca
 
 ## Linear systems
 
-::: definition def:lbd-linear-system (Linear system)
+::: definition def:lbd-linear-system (Linear system) {lean="none: the definition uses invertible sheaves, which this library has not stated yet"}
 Let $X$ be a scheme over a field $k$. A **linear system on a scheme** $X$ is a pair $(\mathcal{L}, V)$ of an invertible sheaf and a $k$-subspace $V \subseteq \Gamma(X, \mathcal{L})$ of finite dimension. A point $x$ is a *base point* if no $s \in V$ generates $\mathcal{L}_x$.
 :::
 

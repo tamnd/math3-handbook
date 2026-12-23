@@ -6,7 +6,7 @@ title: Blowing up a closed subscheme
 
 To blow up the origin of the plane, G7 takes the closure of the graph of $(x, y) \mapsto (x : y)$. For an ideal $I = (f_0, \dots, f_r)$ of a ring $A$ we want in the same way the closure of the graph of $q \mapsto (f_0(q) : \dots : f_r(q))$. The homogeneous relations between the $f_i$ with coefficients in $A$ are the relations between the elements $f_it$ of the [[rees-algebra|Rees algebra]] $A[It] = \bigoplus_{n \ge 0} I^nt^n$ (@def:acmp-rees-algebra). So the Rees algebra is the coordinate ring of the closure. It depends only on $I$, and $I$ may have infinitely many generators.
 
-::: definition def:prj-blow-up (Blow-up of a closed subscheme)
+::: definition def:prj-blow-up (Blow-up of a closed subscheme) {lean="none: Mathlib has no blow-ups"}
 Let $X = \operatorname{Spec} A$, and let $Z = \operatorname{Spec} A/I$ be a closed subscheme. The **blow-up of a closed subscheme** $Z$ of $X$ is the morphism
 $$ b : \operatorname{Bl}_Z X = \operatorname{Proj} A[It] \to X . $$ {#eq:prj-blow-up}
 The closed subscheme $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ is the **exceptional divisor of a blow-up**.
@@ -14,7 +14,7 @@ The closed subscheme $E = b^{-1}(Z) = Z \times_X \operatorname{Bl}_Z X$ is the *
 
 For $f \in I$ let $A[I/f]$ be the subring of $A_f$ that the image of $A$ and the fractions $a/f$ with $a \in I$ generate.
 
-::: proposition prop:prj-blow-up-pieces (The pieces of a blow-up)
+::: proposition prop:prj-blow-up-pieces (The pieces of a blow-up) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 1. The sets $D_+(ft)$ cover $\operatorname{Bl}_Z X$ if $f$ runs through generators of $I$, and $D_+(ft) = \operatorname{Spec} A[I/f]$.
 2. In $A[I/f]$ the element $f$ is not a zero divisor, and $I \cdot A[I/f] = f \cdot A[I/f]$. So $E$ is given on $D_+(ft)$ by the one equation $f = 0$.
 3. The morphism $b$ is an isomorphism over $X \setminus Z$, and $b^{-1}(X \setminus Z)$ is dense in $\operatorname{Bl}_Z X$.
@@ -36,7 +36,7 @@ The name of the ideal matters less than you may expect. The Rees algebra of $I^d
 
 ## Strict transforms and the blow-up of G7
 
-::: proposition prop:prj-strict (The strict transform)
+::: proposition prop:prj-strict (The strict transform) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 Let $Y = \operatorname{Spec} A/J$ be a closed subscheme of $X = \operatorname{Spec} A$. Then $\operatorname{Bl}_{Y \cap Z} Y$ is a closed subscheme of $\operatorname{Bl}_Z X$. On $D_+(ft)$ its ideal is the kernel of $A[I/f] \to (A/J)_f$. It is the smallest closed subscheme of $\operatorname{Bl}_Z X$ that contains $b^{-1}(Y \setminus Z)$.
 :::
 
@@ -46,7 +46,7 @@ Let $\bar{I} = (I + J)/J$, the ideal of $Y \cap Z = Y \times_X Z$ in $A/J$. The 
 
 This closed subscheme is the *strict transform* of $Y$. For a closed subscheme $Y$ of any scheme $X$ the strict transforms over the affine open sets of $X$ glue, as the blow-ups do. The strict transform is not $b^{-1}(Y)$, which contains the whole fibre over each point of $Y \cap Z$. For a curve $C$ through a smooth point $p$ of a surface and $Z = \{p\}$ it is the strict transform of @def:blw-transforms, by the next proposition.
 
-::: proposition prop:prj-blow-up-g7 (Agreement with G7)
+::: proposition prop:prj-blow-up-g7 (Agreement with G7) {lean="none: the statement uses blow-ups, which Mathlib does not have"}
 Let $k$ be algebraically closed, let $X \subseteq \mathbb{P}^n$ be a quasi-projective variety with the scheme $W$ of @thm:schm-varieties, and let $p \in X$. Then $\operatorname{Bl}_{\{p\}} W$, with the reduced point $\{p\}$, is the scheme of the variety that @def:blw-variety calls the blow-up of $X$ at $p$. The projections to $X$ agree.
 :::
 

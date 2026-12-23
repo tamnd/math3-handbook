@@ -12,6 +12,9 @@ A word is a finite sequence $(i_1, \dots, i_k)$ of indices from $1$ to $\ell$. I
 The **length in the Weyl group** of $w \in W$ is the smallest $k$ such that $w$ is a product of $k$ simple reflections. We write $\ell(w)$. A shortest word of $w$ is a word with $\ell(w)$ letters and the product $w$.
 :::
 
+::: lean def:wgrp-length
+:::
+
 The length depends on the base. We have $\ell(w) = 0$ only for $w = e$, and $\ell(w) = 1$ exactly for the simple reflections. The word in the opposite order gives $w^{-1}$, so $\ell(w^{-1}) = \ell(w)$.
 
 Each reflection has the determinant $-1$. So $\det w = (-1)^k$ for every word of $w$ with $k$ letters, and the lengths of all words of $w$ have the same parity. Multiplication by one simple reflection changes $\ell$ by at most $1$ and changes the parity. So $\ell(ws_i)$ is $\ell(w) + 1$ or $\ell(w) - 1$.

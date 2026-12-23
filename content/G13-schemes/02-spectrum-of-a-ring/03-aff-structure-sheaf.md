@@ -30,7 +30,7 @@ be the set of the elements without a zero on $U$. It contains $1$, and it is clo
 $$ \mathcal{O}(U) = S(U)^{-1}A , \qquad M(U) = S(U)^{-1}M . $$ {#eq:aff-values}
 For $U' \subseteq U$ a fraction $m/g$ with $g \in S(U)$ is also a fraction with $g \in S(U')$. This gives restriction maps, and restrictions compose. No choice occurs in this definition.
 
-::: lemma lem:aff-canonical (The values are the rings of fractions)
+::: lemma lem:aff-canonical (The values are the rings of fractions) {lean="none: the proof is long and is left to a later pass"}
 Let $U = D(f)$. Then $a/f^n \mapsto a/f^n$ is an isomorphism of rings $A_f \to \mathcal{O}(U)$, and $m/f^n \mapsto m/f^n$ is an isomorphism of groups $M_f \to M(U)$ for each $A$-module $M$. So if $D(f) = D(g)$, then there is an isomorphism $A_f \to A_g$. It is the only one that respects the homomorphisms from $A$.
 :::
 
@@ -62,7 +62,7 @@ So $b$ is an integer, and the relation computes it from the numerators. For $42/
 A partition of unity on $\operatorname{Spec}\mathbb{Z}$. Each row shows the values of one term of $1 = 6 + 10 - 15$ at the first primes. A term is zero at the primes outside its basic open set. At each prime at least one term is not zero, and the values in a column have the sum $1$.
 :::
 
-::: theorem thm:aff-exact (Fractions that agree on overlaps glue)
+::: theorem thm:aff-exact (Fractions that agree on overlaps glue) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be a ring, let $f_1, \dots, f_n \in A$ generate the unit ideal, and let $M$ be an $A$-module. Then the sequence
 $$ 0 \to M \xrightarrow{\ \alpha\ } \prod_{i = 1}^n M_{f_i} \xrightarrow{\ \beta\ } \prod_{i, j = 1}^n M_{f_i f_j} $$ {#eq:aff-exact}
 is exact. Here $\alpha(m) = (m/1)_i$, and $\beta$ sends $(m_i)_i$ to the family of the differences $m_i - m_j$ in $M_{f_i f_j}$.

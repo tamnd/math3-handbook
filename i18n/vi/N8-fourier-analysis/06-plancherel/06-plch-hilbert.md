@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Hilbert"
 source: content/N8-fourier-analysis/06-plancherel/06-plch-hilbert.md
-source_hash: "5cebc44a"
+source_hash: "0dc55212"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Trên đường tròn, hàm liên hợp của $f$ nhân hệ số $\hat f(n)$ v�
 ::: definition def:plch-hilbert (Biến đổi Hilbert)
 Với $f \in L^2(\mathbb{R})$, **biến đổi Hilbert** của $f$ là
 $$ H f = \mathcal{F}^{-1} \big( m \, \mathcal{F} f \big) , \qquad m(\xi) = -i \operatorname{sgn}(\xi) . $$
+:::
+
+::: lean def:plch-hilbert
 :::
 
 ::: theorem thm:plch-hilbert-unitary (Biến đổi Hilbert trên $L^2$) {lean="none: Mathlib has no Hilbert transform"}

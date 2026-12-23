@@ -4,7 +4,7 @@ title: The Euclidean classification
 
 In @ex:sym-ellipse of A1, a rotation turns $5x^2 + 4xy + 2y^2 = 6$ into an ellipse with no $xy$ term. There the conic had its centre at $0$. Now we allow linear terms. An isometry of the plane is $x \mapsto R x + t$ with an orthogonal matrix $R$ (@thm:ipl-affine). It changes the matrices of a conic by @eq:cnq-change with $M = R$.
 
-::: theorem thm:cnq-euclidean-normal-form (Euclidean normal form)
+::: theorem thm:cnq-euclidean-normal-form (Euclidean normal form) {lean="none: the proof needs the spectral theorem for symmetric matrices, and it is long"}
 For each conic $q$ there is an isometry that, after a nonzero factor, moves $q$ to one of the following conics, with $a \ge b > 0$ and $p > 0$.
 
 | Normal form | Name | Normal form | Name |
@@ -44,7 +44,7 @@ The Euclidean normal form. (a) The ellipse $5x^2 + 4xy + 8y^2 - 18x - 36y + 9 = 
 
 The normal form of a conic is unique. To prove this, we look for numbers that an isometry does not change.
 
-::: proposition prop:cnq-invariants (Invariants of a conic)
+::: proposition prop:cnq-invariants (Invariants of a conic) {lean="none: the proof needs the Euclidean normal form, which this library has not stated yet"}
 Under an isometry, the numbers $\operatorname{tr} A$, $\det A$ and $\det \hat A$ do not change. Under $q \mapsto \lambda q$ they are multiplied by $\lambda$, $\lambda^2$ and $\lambda^3$. In particular:
 
 1. If $\det A \ne 0$, the normal form is $\lambda_1 x^2 + \lambda_2 y^2 + k$, where $\lambda_1$, $\lambda_2$ are the roots of $\lambda^2 - (\operatorname{tr} A) \lambda + \det A$ and $k = \det \hat A / \det A$.

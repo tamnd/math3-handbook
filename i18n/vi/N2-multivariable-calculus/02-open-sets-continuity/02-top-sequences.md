@@ -1,7 +1,7 @@
 ---
 title: Dãy trong $\mathbb{R}^n$
 source: content/N2-multivariable-calculus/02-open-sets-continuity/02-top-sequences.md
-source_hash: "a41df1da"
+source_hash: "57bc7323"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một dãy $(\mathbf{x}_k)$ các điểm của $\mathbb{R}^n$ cho một điểm 
 
 ::: definition def:top-sequence-limit (Giới hạn của một dãy trong $\mathbb{R}^n$)
 Một dãy $(\mathbf{x}_k)$ các điểm của $\mathbb{R}^n$ hội tụ tới $\mathbf{a} \in \mathbb{R}^n$, và ta viết $\mathbf{x}_k \to \mathbf{a}$, nếu với mỗi $\varepsilon > 0$ có một $N$ sao cho $\lVert \mathbf{x}_k - \mathbf{a} \rVert < \varepsilon$ với mọi $k \ge N$.
+:::
+
+::: lean def:top-sequence-limit
 :::
 
 Nói bằng lời, khoảng cách $\lVert \mathbf{x}_k - \mathbf{a} \rVert$ dần tới 0, và từ một lúc nào đó các điểm nằm trong mỗi hình cầu $B(\mathbf{a}, \varepsilon)$. Chứng minh của N1 (@thm:limit-unique) cho thấy giới hạn là duy nhất: hai giới hạn $\mathbf{a}$ và $\mathbf{b}$ cho $\lVert \mathbf{a} - \mathbf{b} \rVert \le \lVert \mathbf{a} - \mathbf{x}_k \rVert + \lVert \mathbf{x}_k - \mathbf{b} \rVert \to 0$. Theo @thm:norms-equivalent, chuẩn max hoặc chuẩn 1 cho cùng các dãy hội tụ và cùng các giới hạn.
@@ -49,6 +52,9 @@ Cho $A \subseteq \mathbb{R}^n$.
 2. Theo phần 1, các giới hạn của các dãy hội tụ trong $A$ là các điểm của $\overline{A}$. Tất cả chúng nằm trong $A$ khi và chỉ khi $\overline{A} \subseteq A$, tức là khi $A = \overline{A}$. Theo @prop:top-interior-closure điều này có nghĩa là $A$ đóng.
 :::
 
+::: lean prop:top-closed-sequences
+:::
+
 Chẳng hạn, mặt cầu đơn vị $\{\mathbf{x} : \lVert \mathbf{x} \rVert = 1\}$ là đóng. Nếu $\lVert \mathbf{x}_k \rVert = 1$ và $\mathbf{x}_k \to \mathbf{a}$, thì $\lVert \mathbf{x}_k \rVert \to \lVert \mathbf{a} \rVert$ theo bất đẳng thức tam giác đảo (@exr:rn-reverse-triangle), nên $\lVert \mathbf{a} \rVert = 1$. Theo cùng cách mỗi tập $\{\mathbf{x} : \mathbf{a} \cdot \mathbf{x} = b\}$ là đóng, nên các siêu phẳng là đóng. Tập $\{(x, y) : 0 < x \le 1\}$ không đóng: các điểm $(1/k, 0)$ nằm trong nó, còn giới hạn $(0, 0)$ của chúng thì không.
 
 ## Dãy Cauchy
@@ -61,6 +67,9 @@ Mỗi dãy Cauchy trong $\mathbb{R}^n$ đều hội tụ.
 
 ::: proof
 Theo @eq:rn-coordinate-bound, $|x_{k,i} - x_{l,i}| \le \lVert \mathbf{x}_k - \mathbf{x}_l \rVert$, nên mỗi dãy tọa độ $(x_{k,i})_k$ là một dãy số Cauchy. Theo tiêu chuẩn Cauchy của N1 (@thm:cauchy-criterion) nó hội tụ tới một $a_i$ nào đó. Theo @prop:coordinatewise-convergence, $\mathbf{x}_k \to (a_1, \dots, a_n)$.
+:::
+
+::: lean prop:top-cauchy-complete
 :::
 
 Chương 8 dùng mệnh đề này để tìm ánh xạ ngược của một ánh xạ như giới hạn của một dãy các xấp xỉ, mà không cần biết trước giới hạn.

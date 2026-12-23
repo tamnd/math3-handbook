@@ -1,7 +1,7 @@
 ---
 title: "Lớp kề chia đường tròn và các nhân tử của x^n - 1"
 source: content/D5-coding-theory/05-finite-fields-coding/03-ffc-cyclotomic.md
-source_hash: "ff19a6f2"
+source_hash: "e0cc1cf4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $\gcd(n, q) = 1$. **Lớp kề chia đường tròn** của $q$ modulo $n$ c
 $$ K_s = \{ s, qs, q^2 s, \dots \} \subseteq \mathbb{Z}/n\mathbb{Z} . $$
 :::
 
+::: lean def:ffc-cyclotomic-coset
+:::
+
 Nhiều sách viết $C_s$, nhưng trong cuốn sách này $C$ là một mã. Phép nhân với $q$ là một hoán vị của $\mathbb{Z}/n\mathbb{Z}$, và các lớp kề là các chu trình của nó. Vậy chúng tạo thành một phân hoạch của $\mathbb{Z}/n\mathbb{Z}$. Chúng không phải là các lớp kề của một nhóm con.
 
 ::: algorithm alg:ffc-cosets (Các lớp kề chia đường tròn)
@@ -25,6 +28,9 @@ Nhiều sách viết $C_s$, nhưng trong cuốn sách này $C$ là một mã. Ph
 3. | $i \leftarrow s$, $K \leftarrow$ danh sách rỗng
 4. | trong khi $i$ chưa được đánh dấu: đánh dấu $i$, thêm $i$ vào cuối $K$, $i \leftarrow q i \bmod n$
 5. | xuất $K$
+:::
+
+::: lean alg:ffc-cosets
 :::
 
 ::: example ex:ffc-cosets (Các lớp kề của 2 modulo 15 và modulo 23)
@@ -39,7 +45,7 @@ Các thặng dư modulo 15 (trái) và modulo 23 (phải) trên một đường 
 
 Cấp của $q$ modulo $n$ là số $m \ge 1$ nhỏ nhất với $q^m \equiv 1 \pmod n$. Với $n = 1$, cấp này bằng 1.
 
-::: proposition prop:ffc-xn-splits (Đa thức phân rã ở đâu) {lean="none: needs an element of order n in the extension field and the subfields of a finite field for the order of q modulo n; the proof is long"}
+::: proposition prop:ffc-xn-splits (Đa thức phân rã ở đâu) {lean="none: chứng minh cần một phần tử cấp n trong trường mở rộng, và các trường con của một trường hữu hạn cho cấp của q modulo n; chứng minh dài"}
 Cho $\gcd(n, q) = 1$, và gọi $m$ là cấp của $q$ modulo $n$. Với $k \ge 1$, đa thức $x^n - 1$ là tích của các nhân tử tuyến tính trên $\mathbb{F}_{q^k}$ đúng khi $m$ chia hết $k$. Khi đó $\mathbb{F}_{q^k}$ có một phần tử $\alpha$ cấp $n$, và
 $$ x^n - 1 = \prod_{i=0}^{n-1} (x - \alpha^i) . $$ {#eq:ffc-xn-linear}
 :::
@@ -54,7 +60,7 @@ Ngược lại, giả sử $x^n - 1$ phân rã trên $\mathbb{F}_{q^k}$. Đạo 
 
 Cố định một phần tử $\alpha$ cấp $n$ trong $\mathbb{F}_{q^m}$, và gọi $M_s$ là đa thức tối tiểu của $\alpha^s$ trên $\mathbb{F}_q$.
 
-::: proposition prop:ffc-coset-degree (Bậc bằng kích thước của lớp kề) {lean="none: needs the minimal polynomials of the powers of an element of order n and their conjugates under the Frobenius map; the proof is long"}
+::: proposition prop:ffc-coset-degree (Bậc bằng kích thước của lớp kề) {lean="none: chứng minh cần đa thức tối tiểu của các lũy thừa của một phần tử cấp n và các liên hợp của chúng qua ánh xạ Frobenius; chứng minh dài"}
 Các nghiệm của $M_s$ là các $\alpha^i$ với $i \in K_s$, mỗi nghiệm xuất hiện một lần. Vậy $\deg M_s = |K_s|$. Số này là cấp của $q$ modulo $n/\gcd(n, s)$, và nó chia hết $m$.
 :::
 
@@ -62,7 +68,7 @@ Các nghiệm của $M_s$ là các $\alpha^i$ với $i \in K_s$, mỗi nghiệm 
 Các liên hợp của $\alpha^s$ trên $\mathbb{F}_q$ là $\alpha^{s}, \alpha^{qs}, \alpha^{q^2 s}, \dots$. Vì $\alpha$ có cấp $n$, hai liên hợp bằng nhau đúng khi các số mũ bằng nhau modulo $n$. Vậy khẳng định thứ nhất là @eq:ffc-minpoly. Kích thước của $K_s$ là số $d \ge 1$ nhỏ nhất với $s(q^d - 1) \equiv 0 \pmod n$. Đồng dư thức này nói rằng $n/\gcd(n, s)$ chia hết $q^d - 1$. Nó đúng với $d = m$, nên số $d$ nhỏ nhất chia hết $m$.
 :::
 
-::: theorem thm:ffc-xn-factor (Phân tích x^n - 1 thành nhân tử) {lean="none: rests on prop:ffc-coset-degree"}
+::: theorem thm:ffc-xn-factor (Phân tích x^n - 1 thành nhân tử) {lean="none: dựa trên prop:ffc-coset-degree"}
 Cho $S$ chứa một phần tử của mỗi lớp kề chia đường tròn của $q$ modulo $n$. Khi đó
 $$ x^n - 1 = \prod_{s \in S} M_s , $$
 và các $M_s$ là các đa thức monic bất khả quy phân biệt trên $\mathbb{F}_q$. Vậy số nhân tử bất khả quy bằng số lớp kề.

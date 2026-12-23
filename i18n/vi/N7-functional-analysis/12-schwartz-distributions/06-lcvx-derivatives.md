@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm và sự hội tụ"
 source: content/N7-functional-analysis/12-schwartz-distributions/06-lcvx-derivatives.md
-source_hash: "a1844f29"
+source_hash: "8617103d"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Tích phân từng phần chuyển một đạo hàm sang hàm thử, kèm theo 
 ::: definition def:lcvx-derivative (Đạo hàm của một phân bố)
 Cho $u \in \mathcal{D}'(\Omega)$, và cho $\alpha$ là một đa chỉ số. Khi đó **đạo hàm của phân bố** $u$ cấp $\alpha$ là
 $$ \langle \partial^\alpha u , \varphi \rangle = (-1)^{|\alpha|} \langle u , \partial^\alpha \varphi \rangle \qquad (\varphi \in C_c^\infty(\Omega)) . $$ {#eq:lcvx-derivative}
+:::
+
+::: lean def:lcvx-derivative
 :::
 
 Nếu $|\langle u, \varphi \rangle| \le C p_m(\varphi)$ trên $\mathcal{D}_K$ thì $|\langle \partial^\alpha u, \varphi \rangle| \le C p_{m + |\alpha|}(\varphi)$ ở đó. Vậy mỗi phân bố có đạo hàm mọi cấp, và $\partial^\alpha \partial^\beta u = \partial^{\alpha + \beta} u$. Nếu $g \in C^k(\Omega)$ và $|\alpha| \le k$ thì $\partial^\alpha u_g = u_{\partial^\alpha g}$, theo tích phân từng phần và định lý Fubini.
@@ -39,6 +42,9 @@ $$ \langle (\log |x|)', \varphi \rangle = - \int \log |x| \, \varphi'(x) \, dx =
 Tích phân từng phần trên $[\varepsilon, \infty)$ và trên $(-\infty, -\varepsilon]$ cho
 $$ - \int_{|x| \ge \varepsilon} \log |x| \, \varphi'(x) \, dx = \log \varepsilon \, \big( \varphi(\varepsilon) - \varphi(-\varepsilon) \big) + \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx . $$
 Số hạng thứ nhất không vượt quá $2 \varepsilon |\log \varepsilon| \sup |\varphi'|$, và đại lượng này tiến tới $0$. Số hạng thứ hai tiến tới $\langle \operatorname{pv} \frac1x, \varphi \rangle$.
+:::
+
+::: lean prop:lcvx-heaviside
 :::
 
 Phần 2 lại là @eq:lcvx-corner. Đạo hàm thấy một bước nhảy như một delta, và thấy một điểm gãy như một bước nhảy của đạo hàm (@exr:lcvx-jump).
@@ -75,6 +81,9 @@ và nó tiến tới $0$.
 Phần 2. Vì $n \int_0^{1/n} dx = 1$,
 $$ \Big| n \int_0^{1/n} \varphi(x) \, dx - \varphi(0) \Big| \le n \int_0^{1/n} |\varphi(x) - \varphi(0)| \, dx \le \sup_{0 \le x \le 1/n} |\varphi(x) - \varphi(0)| , $$
 và nó tiến tới $0$ vì $\varphi$ liên tục.
+:::
+
+::: lean prop:lcvx-limits
 :::
 
 @fig:lcvx-delta minh họa phần 2 và các hàm Gauss có độ rộng co lại (@exr:lcvx-approx-identity). @fig:lcvx-sin minh họa phần 1: $\sin(n x)$ chỉ hội tụ tại các bội của $\pi$, vậy mà các giá trị ghép cặp tiến tới $0$.

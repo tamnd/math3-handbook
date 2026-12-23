@@ -8,6 +8,9 @@ The dual $X^*$ of a normed space is a normed space, so it has its own weak topol
 Let $X$ be a normed space. The **weak-star topology** of $X^*$ is the initial topology of the maps $f \mapsto f(x)$, for $x \in X$. A net $(f_\alpha)$ in $X^*$ converges weak-star to $f$ if $f_\alpha(x) \to f(x)$ for each $x \in X$.
 :::
 
+::: lean def:wtop-weak-star
+:::
+
 As in Section 7.2, the sets
 $$ V(f_0; x_1, \dots, x_n; \varepsilon) = \{ f \in X^* : |f(x_i) - f_0(x_i)| < \varepsilon \text{ for } i = 1, \dots, n \} $$ {#eq:wtop-basic-star}
 with $x_1, \dots, x_n \in X$ and $\varepsilon > 0$ form a basis of the weak-star neighbourhoods of $f_0$. The convergence of a net is the convergence of a net of functions at each point of $X$. So the weak-star topology is the topology of pointwise convergence on $X$, restricted to $X^*$. Addition and multiplication by scalars are continuous for it, since they are continuous at each point $x$.
@@ -35,6 +38,9 @@ Let $t_\alpha \to t$ be a convergent net in $K$. For each $u \in C(K)$, $\delta_
 For part 2, $|u(s) - u(t)| \le 2 \lVert u \rVert_\infty$, so $\lVert \delta_s - \delta_t \rVert \le 2$. Urysohn's lemma (@thm:ury-urysohn) gives a continuous $u \colon K \to [-1, 1]$ with $u(s) = 1$ and $u(t) = -1$. Then $(\delta_s - \delta_t)(u) = 2$.
 :::
 
+::: lean prop:wtop-dirac
+:::
+
 In $C[0, 1]^*$ the point masses $\delta_{1/n}$ thus tend weak-star to $\delta_0$, while $\lVert \delta_{1/n} - \delta_0 \rVert = 2$ for each $n$. @fig:wtop-dirac shows a function $u$ and the values $u(1/n)$.
 
 ::: figure fig:wtop-dirac {fig=n7-wtop-dirac width=0.95}
@@ -46,6 +52,9 @@ A continuous function $u$ on $[0, 1]$, and the point masses $\delta_{1/n}$ for $
 ::: definition def:wtop-polar (Polar set)
 Let $A$ be a subset of a normed space $X$. The **polar set** of $A$ is
 $$ A^\circ = \{ f \in X^* : |f(x)| \le 1 \text{ for each } x \in A \} . $$
+:::
+
+::: lean def:wtop-polar
 :::
 
 The polar is the intersection of the sets $\{ f : |f(x)| \le 1 \}$ for $x \in A$. Each of them is weak-star closed and convex, so $A^\circ$ is weak-star closed and convex. A larger set has a smaller polar. The polar of the closed unit ball is $\overline{B}_X^\circ = \overline{B}_{X^*}$, by the definition of the norm of $X^*$. The polar of the ball $\{ \lVert x \rVert \le r \}$ is the ball $\{ \lVert f \rVert \le 1/r \}$.

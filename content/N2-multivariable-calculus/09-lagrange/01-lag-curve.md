@@ -8,6 +8,9 @@ Chapter 7 found the largest and smallest values of a function on an open set. Th
 Let $S$ be a subset of $\mathbb{R}^n$, let $f$ be a real function defined on a set that contains $S$, and let $\mathbf{a}$ be a point of $S$. Then $f$ has a local maximum on $S$ at $\mathbf{a}$ if there is an $r > 0$ such that $f(\mathbf{x}) \le f(\mathbf{a})$ for all $\mathbf{x}$ in $S \cap B(\mathbf{a}, r)$. A local minimum on $S$ has $f(\mathbf{x}) \ge f(\mathbf{a})$ instead. Both are **constrained extrema**. When $S$ is the set $\{\mathbf{x} : g(\mathbf{x}) = c\}$, we call $g(\mathbf{x}) = c$ the constraint.
 :::
 
+::: lean def:constrained-extremum
+:::
+
 The words local and global keep their meaning from Chapter 7. A global maximum on $S$ has $f(\mathbf{x}) \le f(\mathbf{a})$ for all $\mathbf{x}$ in $S$, and it is a local maximum on $S$ too.
 
 ## When the curve has a parametrization

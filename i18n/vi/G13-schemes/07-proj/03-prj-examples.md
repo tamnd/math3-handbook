@@ -1,7 +1,7 @@
 ---
 title: "Các trọng số và các lược đồ con đóng"
 source: content/G13-schemes/07-proj/03-prj-examples.md
-source_hash: "312723ed"
+source_hash: "e2b17156"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $A$ là một vành và cho $a_0, \dots, a_n \ge 1$ là các số nguyên. *
 
 Để so sánh các không gian như vậy, ta thay đổi phân bậc. Với $d \ge 1$, gọi $S_\bullet^{(d)}$ là vành phân bậc có $S_{nd}$ ở bậc $n$. Xem như một vành, nó là phần của $S_\bullet$ ở các bậc là bội của $d$.
 
-::: proposition prop:prj-veronese (Các bội của một bậc)
+::: proposition prop:prj-veronese (Các bội của một bậc) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi vành phân bậc $S_\bullet$ và mỗi $d \ge 1$, ánh xạ $\mathfrak{p} \mapsto \mathfrak{p} \cap S_\bullet^{(d)}$ là một đẳng cấu $\operatorname{Proj} S_\bullet \cong \operatorname{Proj} S_\bullet^{(d)}$ của các lược đồ trên $S_0$. Nó biến $D_+(f)$ thành $D_+(f^d)$.
 :::
 
@@ -34,7 +34,7 @@ Với mỗi vành phân bậc $S_\bullet$ và mỗi $d \ge 1$, ánh xạ $\mathf
 Cho $f \in S_\bullet$ là thuần nhất bậc $e \ge 1$. Khi đó $D_+(f) = D_+(f^d)$ và $S_f = S_{f^d}$, nên $S_{(f)} = S_{(f^d)}$. Một phần tử của $S_{(f^d)}$ là $a/f^{dm}$ với $a \in S_{dem}$, và $a$ cùng $f^d$ nằm trong $S_\bullet^{(d)}$. Vậy $S_{(f^d)}$ cũng là vành của $D_+(f^d) \subseteq \operatorname{Proj} S_\bullet^{(d)}$. Với $\mathfrak{p} \in D_+(f)$, phân thức $a/f^{dm}$ nằm trong $\mathfrak{p}S_f$ đúng khi $a \in \mathfrak{p} \cap S_\bullet^{(d)}$, nên trên các điểm đẳng cấu là $\mathfrak{p} \mapsto \mathfrak{p} \cap S_\bullet^{(d)}$. Các đẳng thức này tương thích với các phân thức, và $f^dg^d = (fg)^d$, nên chúng dán thành một đẳng cấu lên hợp của các tập $D_+(f^d)$. Hợp này là toàn bộ $\operatorname{Proj} S_\bullet^{(d)}$, vì $D_+(g) = D_+(g^d)$ với mỗi phần tử thuần nhất $g \in S_\bullet^{(d)}$.
 :::
 
-::: proposition prop:prj-weighted (Một mặt phẳng có trọng số là một mặt nón)
+::: proposition prop:prj-weighted (Một mặt phẳng có trọng số là một mặt nón) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một vành. Không gian xạ ảnh có trọng số $\mathbb{P}_A(1, 1, 2)$ đẳng cấu trên $A$ với lược đồ con đóng của $\mathbb{P}^3_A$ được xác định bởi $xz - y^2$, trong đó $x, y, z, w$ là các tọa độ.
 :::
 
@@ -64,7 +64,7 @@ Nó là một iđêan với $I \subseteq I^{\mathrm{sat}}$. Nó là thuần nh�
 $$ a \in I^{\mathrm{sat}} \iff \text{với mỗi } i \text{ có một } N \text{ sao cho } x_i^Na \in I . $$ {#eq:prj-saturation-charts}
 Chiều từ trái sang phải đúng theo định nghĩa. Ngược lại, lấy một $N$ chung cho cả $n + 1$ chỉ số. Iđêan $S_+^{(n + 1)N}$ được sinh bởi các đơn thức bậc $(n + 1)N$ theo các $x_i$, và mỗi đơn thức đó chia hết cho một $x_i^N$ nào đó.
 
-::: theorem thm:prj-saturation (Các lược đồ con đóng và các iđêan bão hòa)
+::: theorem thm:prj-saturation (Các lược đồ con đóng và các iđêan bão hòa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S_\bullet$ được sinh trên $S_0$ bởi hữu hạn phần tử $x_0, \dots, x_n$ bậc $1$.
 
 1. Mỗi lược đồ con đóng của $\operatorname{Proj} S_\bullet$ được xác định bởi một iđêan thuần nhất.

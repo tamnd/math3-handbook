@@ -16,7 +16,7 @@ The stalk $\mathcal{F}_x$ consists of the germs at $x$ (@def:shv-stalk), and we 
 
 In Chapter 2 we will know the functions on some open sets of the spectrum of a ring $A$: on $D(f)$ they are the fractions $a/f^n$. For other open sets there is no such formula. The sets $D(f)$ form a basis, and $D(f) \cap D(g) = D(fg)$.
 
-::: definition def:lrs-basis-sheaf (Sheaf on a basis)
+::: definition def:lrs-basis-sheaf (Sheaf on a basis) {lean="none: the definition uses sheaves on a basis together with their extension to all open sets, which this library has not stated yet"}
 Let $\mathcal{B}$ be a [[topological-space|basis]] of the topology of $X$ that is closed under finite intersections: if $U, V \in \mathcal{B}$, then $U \cap V \in \mathcal{B}$. A **sheaf on a basis** $\mathcal{B}$ gives a set $\mathcal{F}(U)$ to each $U \in \mathcal{B}$ and a restriction map $\mathcal{F}(U) \to \mathcal{F}(V)$ to each inclusion $V \subseteq U$ of members of $\mathcal{B}$. The restriction to $U$ itself is the identity, restrictions compose, and the following holds.
 
 For each cover $U = \bigcup_i U_i$ with $U, U_i \in \mathcal{B}$ and each family $s_i \in \mathcal{F}(U_i)$ with $s_i|_{U_i \cap U_j} = s_j|_{U_i \cap U_j}$ for all $i, j$, there is exactly one $s \in \mathcal{F}(U)$ with $s|_{U_i} = s_i$ for all $i$.
@@ -40,7 +40,7 @@ A section on $W$ will be a family of sections on basic sets inside $W$ that fit 
 An open set $W$ that is a union of three basic sets. A section over $W$ is a family of sections $s_i$ over the basic sets. On each intersection, which is a basic set again, the restrictions are equal.
 :::
 
-::: theorem thm:lrs-basis (A sheaf on a basis extends to one sheaf)
+::: theorem thm:lrs-basis (A sheaf on a basis extends to one sheaf) {lean="none: the statement uses sheaves on a basis, which this library has not stated yet"}
 Let $\mathcal{F}$ be a sheaf of sets, of abelian groups or of rings on a basis $\mathcal{B}$ of $X$ that is closed under finite intersections.
 
 1. There are a sheaf $\mathcal{F}'$ on $X$ and isomorphisms $\iota_U : \mathcal{F}(U) \to \mathcal{F}'(U)$ for $U \in \mathcal{B}$ that commute with the restriction maps.
@@ -81,7 +81,7 @@ Take a [[discrete-valuation-ring|discrete valuation ring]] $R$ with field of fra
 
 In Chapter 2 each cover of a basic set $D(f)$ has a finite subcover (@exr:prsp-basic-open).
 
-::: proposition prop:lrs-finite-covers (Finite covers are enough)
+::: proposition prop:lrs-finite-covers (Finite covers are enough) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{B}$ be a basis closed under finite intersections. Assume that each cover of a member of $\mathcal{B}$ by members of $\mathcal{B}$ has a finite subcover. If a rule $\mathcal{F}$ with restriction maps satisfies the condition of @def:lrs-basis-sheaf for all finite covers, then it is a sheaf on $\mathcal{B}$.
 :::
 

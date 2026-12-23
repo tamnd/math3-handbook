@@ -1,7 +1,7 @@
 ---
 title: "Riêng mà không xạ ảnh"
 source: content/G13-schemes/07-proj/08-prj-chow.md
-source_hash: "48036111"
+source_hash: "624bc1ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Một lược đồ afin kiểu hữu hạn trên một trường nói chung không phải là xạ ảnh, nhưng nó là một phần mở của một lược đồ xạ ảnh.
 
-::: definition def:prj-quasi-projective (Cấu xạ tựa xạ ảnh)
+::: definition def:prj-quasi-projective (Cấu xạ tựa xạ ảnh) {lean="none: định nghĩa dùng các cấu xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Một cấu xạ $X \to S$ là một **cấu xạ tựa xạ ảnh** nếu với một $n \ge 0$ nào đó, nó là hợp thành của một phép nhúng tựa compact $X \to \mathbb{P}^n_S$ và phép chiếu.
 :::
 
 Nếu $S$ là Noether địa phương thì $\mathbb{P}^n_S$ cũng vậy, và mọi phép nhúng vào nó đều tựa compact. Trong trường hợp tổng quát, điều kiện này là cần: nhờ nó, một cấu xạ tựa xạ ảnh là tách và có kiểu hữu hạn. Một lược đồ $\operatorname{Spec} A[t_1, \dots, t_n]/J$ là tựa xạ ảnh trên $A$, nhờ $\mathbb{A}^n_A = D_+(x_0) \subseteq \mathbb{P}^n_A$.
 
-::: proposition prop:prj-quasi-proper (Tựa xạ ảnh và riêng)
+::: proposition prop:prj-quasi-proper (Tựa xạ ảnh và riêng) {lean="none: phát biểu dùng các cấu xạ tựa xạ ảnh, mà thư viện này chưa phát biểu"}
 Một cấu xạ $X \to S$ là xạ ảnh khi và chỉ khi nó là tựa xạ ảnh và riêng.
 :::
 

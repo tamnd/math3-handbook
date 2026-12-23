@@ -12,7 +12,7 @@ We write $(x : y : z)$ for the point with the barycentric coordinates $(x, y, z)
 $$ \frac{\overline{BP}}{\overline{PC}} = \frac{p_3}{p_2} . $$ {#eq:afg-side-ratio}
 Each value $\lambda \ne -1$ occurs, at $P = (0 : 1 : \lambda)$.
 
-::: lemma lem:afg-collinear-det (Collinear points)
+::: lemma lem:afg-collinear-det (Collinear points) {lean="none: this library has not stated it yet"}
 Three points with the barycentric coordinates $(x_i : y_i : z_i)$, $i = 1, 2, 3$, are on one line exactly when
 $$ \det \begin{bmatrix} x_1 & y_1 & z_1 \\ x_2 & y_2 & z_2 \\ x_3 & y_3 & z_3 \end{bmatrix} = 0 . $$
 :::
@@ -29,7 +29,7 @@ with all six numbers nonzero. By @eq:afg-side-ratio,
 $$ \frac{\overline{BP}}{\overline{PC}} \cdot \frac{\overline{CQ}}{\overline{QA}} \cdot \frac{\overline{AR}}{\overline{RB}} = \frac{p_3}{p_2} \cdot \frac{q_1}{q_3} \cdot \frac{r_2}{r_1} . $$ {#eq:afg-ratio-product}
 A line through a corner and a point of the opposite side line, such as $AP$ in @fig:afg-ceva, is a [cevian]{.idx}.
 
-::: theorem thm:afg-ceva (Ceva's theorem)
+::: theorem thm:afg-ceva (Ceva's theorem) {lean="none: the proof is long and is left to a later pass"}
 The cevians $AP$, $BQ$, $CR$ pass through one point or are parallel exactly when the product @eq:afg-ratio-product is $1$.
 :::
 
@@ -47,7 +47,7 @@ Ceva's theorem for the point $X = (0.25 : 0.35 : 0.4)$. The three ratios are $0.
 
 The second theorem is about a line that meets the three side lines, as in @fig:afg-menelaus.
 
-::: theorem thm:afg-menelaus (Menelaus's theorem)
+::: theorem thm:afg-menelaus (Menelaus's theorem) {lean="none: the proof is long and is left to a later pass"}
 The points $P$, $Q$, $R$ lie on one line exactly when the product @eq:afg-ratio-product is $-1$.
 :::
 

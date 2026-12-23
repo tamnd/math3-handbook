@@ -62,6 +62,9 @@ Let $L$ be a Lie algebra over $k \subseteq \mathbb{C}$. If $\kappa(x, y) = 0$ fo
 The algebra $\operatorname{ad} L \subseteq \mathfrak{gl}(L)$ has the derived algebra $\operatorname{ad} [L, L]$, and $\operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) = \kappa(x, y)$. So $\operatorname{ad} L$ is solvable by @thm:kill-cartan-solvable. The kernel of $\operatorname{ad}$ is $Z(L)$, which is abelian, and $L/Z(L) \cong \operatorname{ad} L$. So $L$ is solvable by @prop:nsol-solvable-closed.
 :::
 
+::: lean cor:kill-solvable-killing
+:::
+
 The converse is where Lie's theorem enters. It holds for every module.
 
 ::: proposition prop:kill-solvable-converse (Trace forms of a solvable algebra) {lean="none: needs Lie's theorem in flag form, which Mathlib does not state"}

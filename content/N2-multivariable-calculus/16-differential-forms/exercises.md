@@ -109,6 +109,9 @@ In Mathlib a $k$-form on a real normed space $E$ is a map `ω : E → E [⋀^Fin
 2. For $E = \mathbb{R}^3$, which identity of Chapter 15 is this statement?
 :::
 
+::: lean exr:df-lean
+:::
+
 ::: exercise exr:df-poincare-k {level=4 source=spivak1965}
 Prove @eq:df-homotopy-formula. Let $U$ be open and star-shaped with respect to $\mathbf{0}$, and let $\omega = a \, dx_I$ with $I = (i_1, \dots, i_k)$.
 

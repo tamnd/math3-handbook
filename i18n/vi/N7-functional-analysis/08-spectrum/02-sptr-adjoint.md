@@ -1,7 +1,7 @@
 ---
 title: Toán tử liên hợp
 source: content/N7-functional-analysis/08-spectrum/02-sptr-adjoint.md
-source_hash: "c8e8165b"
+source_hash: "4dac7a55"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $T \in B(H_1, H_2)$ và $y \in H_2$. Phiếm hàm $x \mapsto \langle y, T x 
 Cho $T \in B(H_1, H_2)$. Với mỗi $y \in H_2$, gọi $T^* y$ là vectơ duy nhất của $H_1$ thỏa mãn
 $$ \langle T^* y, x \rangle = \langle y, T x \rangle \quad \text{với mọi } x \in H_1 , $$ {#eq:sptr-adjoint}
 vectơ này tồn tại theo @thm:hilb-riesz-frechet. Ánh xạ $T^* \colon H_2 \to H_1$ là **toán tử liên hợp trong không gian Hilbert** của $T$.
+:::
+
+::: lean def:sptr-hilbert-adjoint
 :::
 
 Lấy liên hợp phức hai vế của @eq:sptr-adjoint, ta được cùng quy tắc đó với hai vị trí đổi chỗ cho nhau, $\langle x, T^* y \rangle = \langle T x, y \rangle$. Do tính duy nhất của $T^* y$, một toán tử thỏa mãn @eq:sptr-adjoint ở vị trí của $T^*$ thì bằng $T^*$.
@@ -40,6 +43,9 @@ Vậy $\lVert T^* y \rVert \le \lVert T \rVert \lVert y \rVert$, và $\lVert T^*
 Với phần 4, $\lVert T^* T \rVert \le \lVert T^* \rVert \lVert T \rVert = \lVert T \rVert^2$. Ngược lại, với mỗi $x \in H_1$,
 $$ \lVert T x \rVert^2 = \langle T x, T x \rangle = \langle T^* T x, x \rangle \le \lVert T^* T \rVert \lVert x \rVert^2 , $$
 nên $\lVert T \rVert^2 \le \lVert T^* T \rVert$. Với phần 5, phần 3 cho $T^* (T^{-1})^* = (T^{-1} T)^* = I$ và $(T^{-1})^* T^* = (T T^{-1})^* = I$.
+:::
+
+::: lean thm:sptr-adjoint
 :::
 
 Phần 4 liên hệ chuẩn với tích và toán tử liên hợp. Mục 8.6 dùng nó để tìm bán kính phổ của một toán tử chuẩn tắc.
@@ -74,6 +80,9 @@ $$ \ker T^* = T(H_1)^\perp , \qquad \overline{T(H_1)} = (\ker T^*)^\perp . $$
 Một vectơ $y \in H_2$ thuộc $\ker T^*$ khi và chỉ khi $\langle T^* y, x \rangle = 0$ với mọi $x \in H_1$. Theo @eq:sptr-adjoint, điều này nghĩa là $\langle y, T x \rangle = 0$ với mọi $x$, tức là $y \in T(H_1)^\perp$. Lấy phần bù trực giao của hai vế. Theo @prop:hilb-perp-perp, $(T(H_1)^\perp)^\perp$ là bao đóng của $T(H_1)$. Hai công thức cuối suy ra bằng cách áp dụng hai công thức đầu cho $T^*$, vì $T^{**} = T$.
 :::
 
+::: lean prop:sptr-kernel-range
+:::
+
 Vậy $T$ có ảnh trù mật khi và chỉ khi $T^*$ là đơn ánh. Với phép dịch phải, $\ker S^*$ gồm các dãy $(x_1, 0, 0, \ldots)$, và quả thật ảnh của $S$ là không gian con đóng $\{ x : x_1 = 0 \}$, có phần bù được sinh bởi $e_1$. Với $V$, $V^* g = 0$ cho $\int_y^1 g = 0$ với mọi $y$, nên $g = 0$. Do đó $V$ có ảnh trù mật, như @prop:bop-volterra-range đã tìm ra bằng phép xấp xỉ.
 
 ## Toán tử liên hợp trong không gian Banach
@@ -82,6 +91,9 @@ Một không gian Banach không có tích trong, nhưng nó có đối ngẫu. �
 
 ::: definition def:sptr-banach-adjoint (Toán tử liên hợp trong không gian Banach)
 Cho $X$ và $Y$ là các không gian Banach, và cho $T \in B(X, Y)$. **Toán tử liên hợp trong không gian Banach** của $T$ là ánh xạ $T' \colon Y^* \to X^*$ với $T' g = g \circ T$, tức là $(T' g)(x) = g(T x)$.
+:::
+
+::: lean def:sptr-banach-adjoint
 :::
 
 Phiếm hàm $g \circ T$ tuyến tính và bị chặn, với $\lVert g \circ T \rVert \le \lVert g \rVert \lVert T \rVert$. Vậy $T'$ là một toán tử bị chặn, và $\lVert T' \rVert \le \lVert T \rVert$. Thực ra $\lVert T' \rVert = \lVert T \rVert$. Cho $x \in X$ với $T x \ne 0$. Các phiếm hàm đạt chuẩn của Mục 4.3, ở dạng phức (@exr:hahn-complex-real), cho một $g \in Y^*$ với $\lVert g \rVert = 1$ và $g(T x) = \lVert T x \rVert$. Khi đó $\lVert T x \rVert = |(T' g)(x)| \le \lVert T' \rVert \lVert x \rVert$.

@@ -43,7 +43,7 @@ The triple $(A, B, C)$ is fixed by the set up to a real factor other than $0$. I
 $$\Big| z + \frac{B}{A} \Big|^2 = \frac{|B|^2 - AC}{A^2},$$
 the circle with the centre $-B/A$ and the radius $\sqrt{|B|^2 - AC} / |A|$. If $A = 0$, then $B \ne 0$ and the equation is $2 \operatorname{Re}(\overline{B} z) + C = 0$, a line with the normal $B$. Conversely the circle $|z - c| = r$ is the triple $(1, -c, |c|^2 - r^2)$ (@prop:plane-circle), and each line has a triple with $A = 0$. The circles through $0$ are the triples with $C = 0$.
 
-::: theorem thm:pdh-inversion-circles (Inversion maps circles to circles)
+::: theorem thm:pdh-inversion-circles (Inversion maps circles to circles) {lean="none: Mathlib has the image of a sphere through the centre of an inversion, but not the image of each generalized circle"}
 An inversion maps each generalized circle onto a generalized circle. For the unit circle, the image of the triple $(A, B, C)$ is the triple $(C, B, A)$.
 :::
 
@@ -69,7 +69,7 @@ is the inversion in the triple $(A, B, C)$ when $A \ne 0$, and the reflection in
 
 ## Angles
 
-::: theorem thm:pdh-inversion-angles (Inversion keeps angles)
+::: theorem thm:pdh-inversion-angles (Inversion keeps angles) {lean="none: Mathlib has the derivative of an inversion, but not the fact that it keeps angles"}
 If two curves meet at a point $P \ne O$ at the angle $\theta$, their images under an inversion meet at $\iota(P)$ at the angle $\theta$. The inversion reverses the orientation.
 :::
 
@@ -87,7 +87,7 @@ The proof also shows how much the inversion stretches. Near $x$ it multiplies sh
 Two circles that meet at a point $P$ are **orthogonal circles** if their tangents at $P$ are perpendicular. A line and a circle are orthogonal if the line passes through the centre of the circle.
 :::
 
-::: lemma lem:pdh-power-of-point (Orthogonal circles and the power of a point)
+::: lemma lem:pdh-power-of-point (Orthogonal circles and the power of a point) {lean="none: this library has not stated it yet"}
 Let the circles $C_1$ and $C_2$ have the centres $O_1$, $O_2$ and the radii $r_1$, $r_2$. The following are equivalent.
 
 1. $C_1$ and $C_2$ are orthogonal.
@@ -103,7 +103,7 @@ Let $C_1$ and $C_2$ meet at $P$. The tangent to $C_2$ at $P$ is perpendicular to
 
 The unit circle is the triple $(1, 0, -1)$. A generalized circle $(A, B, C)$ is orthogonal to it exactly when $0 = -A + C$, that is when $A = C$. These are the circles of the next theorem, drawn in @fig:pdh-orthogonal.
 
-::: theorem thm:pdh-orthogonal-fixed (Orthogonal circles are fixed)
+::: theorem thm:pdh-orthogonal-fixed (Orthogonal circles are fixed) {lean="none: this library has not stated it yet"}
 Let $C$ be a circle with the centre $O$.
 
 1. The inversion $\iota_C$ maps each circle orthogonal to $C$ onto itself.

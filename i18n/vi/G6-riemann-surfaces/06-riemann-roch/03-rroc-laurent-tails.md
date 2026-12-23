@@ -1,7 +1,7 @@
 ---
 title: "Đuôi Laurent và dạng thứ nhất"
 source: content/G6-riemann-surfaces/06-riemann-roch/03-rroc-laurent-tails.md
-source_hash: "7f0fb791"
+source_hash: "6f346cd6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Khi đó $\mathcal{R}(D) \cap \mathcal{M}(X) = L(D)$. Không gian lớn hơn $\m
 Cho $D$ là một ước trên $X$. Một **ước đuôi Laurent** cho $D$ là một phần tử của không gian thương $\mathcal{T}(D) = \mathcal{R}/\mathcal{R}(D)$.
 :::
 
+::: lean def:rroc-laurent-tail
+:::
+
 Chọn một bản đồ $z_p$ có tâm tại mỗi $p$. Bỏ đi các số hạng cấp ít nhất $-D(p)$ khỏi mầm $r_p$ không làm thay đổi lớp của $r$. Vậy mỗi phần tử của $\mathcal{T}(D)$ được cho bởi đúng một họ các tổng hữu hạn
 $$ \sum_{j < - D(p)} c_{p, j} \, z_p^{\, j} , $$ {#eq:rroc-tail}
 trong đó mọi tổng trừ hữu hạn tổng đều bằng $0$ (@fig:rroc-tails). Với $D = 0$, đó là các phần chính của các $r_p$. Với $D(p) > 0$, các số hạng đầu tiên của một cực điểm không được ghi lại, còn với $D(p) < 0$, một số số hạng của phần chính quy cũng được ghi lại.
@@ -36,6 +39,9 @@ Một hàm phân hình $f$ có các đuôi của các mầm của nó. Ta hỏi 
 **Đối đồng điều thứ nhất của ước** $D$ trên $X$ là không gian thương
 $$ H^1(D) = \mathcal{R}/(\mathcal{R}(D) + \mathcal{M}(X)) , $$ {#eq:rroc-h1}
 tức là $\mathcal{T}(D)$ modulo các đuôi của các hàm phân hình. Số chiều của nó, mà thoạt đầu có thể vô hạn, được ký hiệu là $h^1(D)$.
+:::
+
+::: lean def:rroc-h1
 :::
 
 Lớp của $r$ trong $H^1(D)$ bằng $0$ khi và chỉ khi có $f \in \mathcal{M}(X)$ với $\operatorname{ord}_p(r_p - f) \geq - D(p)$ với mỗi $p$.

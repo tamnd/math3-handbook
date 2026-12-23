@@ -11155,3 +11155,411 @@
     vi: định lý tách cho siêu mặt
   home: G9/03-intersection-mod-2/05-mint-separation
   prerequisites: [mod-2-intersection-number, jordan-brouwer-separation, simply-connected-space]
+# G9 Differential Topology, Chapter 4: oriented intersection theory and the Poincaré-Hopf theorem.
+- id: preimage-orientation
+  term:
+    en: preimage orientation
+    vi: định hướng nghịch ảnh
+  forms:
+    en: [preimage orientations]
+    vi: [các định hướng nghịch ảnh]
+  home: G9/04-oriented-intersection/02-oint-orientation
+  prerequisites: [transverse-maps, orientation-of-manifold, boundary-orientation]
+- id: oriented-intersection-number
+  term:
+    en: oriented intersection number
+    vi: số giao định hướng
+  forms:
+    en: [oriented intersection numbers]
+    vi: [các số giao định hướng]
+  home: G9/04-oriented-intersection/03-oint-number
+  prerequisites: [preimage-orientation, smooth-homotopy, degree-of-smooth-map]
+- id: hopf-degree-theorem
+  term:
+    en: Hopf degree theorem
+    vi: định lý Hopf về bậc
+  home: G9/04-oriented-intersection/04-oint-hopf
+  prerequisites: [oriented-intersection-number, degree-of-smooth-map]
+- id: index-of-zero
+  term:
+    en: index of an isolated zero
+    vi: chỉ số của không điểm cô lập
+  forms:
+    en: [indices of the isolated zeros, index of a zero of a vector field, indices of the zeros of a vector field]
+    vi: [chỉ số của không điểm của trường vectơ, chỉ số của các không điểm của trường vectơ]
+  home: G9/04-oriented-intersection/05-oint-index
+  prerequisites: [vector-field-on-manifold, degree-of-smooth-map, index-of-vector-field]
+- id: thom-form
+  term:
+    en: Thom form
+    vi: dạng Thom
+  forms:
+    en: [Thom forms]
+    vi: [các dạng Thom]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [vector-bundle, differential-form-on-manifold, de-rham-cohomology]
+- id: poincare-dual-form
+  term:
+    en: dual form of a submanifold
+    vi: dạng đối ngẫu của đa tạp con
+  forms:
+    en: [dual forms of submanifolds]
+    vi: [các dạng đối ngẫu của đa tạp con]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [thom-form, tubular-neighbourhood, poincare-duality]
+- id: euler-number-of-bundle
+  term:
+    en: Euler number of a vector bundle
+    vi: số Euler của phân thớ vectơ
+  forms:
+    en: [Euler numbers of vector bundles]
+    vi: [các số Euler của phân thớ vectơ]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [oriented-intersection-number, vector-bundle]
+- id: lefschetz-fixed-point-formula
+  term:
+    en: Lefschetz fixed point formula
+    vi: công thức điểm bất động Lefschetz
+  home: G9/04-oriented-intersection/07-oint-poincare-hopf
+  prerequisites: [poincare-dual-form, lefschetz-number]
+- id: poincare-hopf-theorem-manifolds
+  term:
+    en: Poincaré-Hopf theorem for manifolds
+    vi: định lý Poincaré-Hopf cho đa tạp
+  home: G9/04-oriented-intersection/07-oint-poincare-hopf
+  prerequisites: [index-of-zero, lefschetz-fixed-point-formula, poincare-hopf-theorem, orientation-double-cover]
+- id: linking-number
+  term:
+    en: linking number
+    vi: số móc nối
+  forms:
+    en: [linking numbers]
+    vi: [các số móc nối]
+  home: G9/04-oriented-intersection/08-oint-linking
+  prerequisites: [oriented-intersection-number, degree-of-smooth-map]
+- id: gauss-linking-integral
+  term:
+    en: Gauss linking integral
+    vi: tích phân móc nối Gauss
+  forms:
+    en: [Gauss linking integrals]
+    vi: [các tích phân móc nối Gauss]
+  home: G9/04-oriented-intersection/08-oint-linking
+  prerequisites: [linking-number, integral-of-form]
+# G17 Geometric Group Theory, Chapter 1: Cayley graphs and the word metric.
+- id: word-length
+  term:
+    en: word length
+    vi: độ dài từ
+  forms:
+    en: [word lengths]
+  home: G17/01-cayley-graphs/02-wmet-length
+  prerequisites: [subgroup-generated, group-presentation]
+  mathlib: Group.Generators.wordLength
+- id: word-metric
+  term:
+    en: word metric
+    vi: mêtric từ
+  forms:
+    en: [word metrics]
+    vi: [các mêtric từ]
+  home: G17/01-cayley-graphs/02-wmet-length
+  prerequisites: [word-length, metric-space]
+  mathlib: Group.Generators.normedGroup
+- id: geodesic-metric-space
+  term:
+    en: geodesic metric space
+    vi: không gian mêtric trắc địa
+  forms:
+    en: [geodesic metric spaces, geodesic space, geodesic spaces]
+    vi: [không gian trắc địa]
+  home: G17/01-cayley-graphs/03-wmet-graph
+  prerequisites: [metric-space, isometry]
+  mathlib: none
+- id: cayley-complex
+  term:
+    en: Cayley complex
+    vi: phức Cayley
+  forms:
+    en: [Cayley complexes]
+    vi: [các phức Cayley]
+  home: G17/01-cayley-graphs/04-wmet-loops
+  prerequisites: [cayley-graph, group-presentation, universal-cover]
+  mathlib: none
+- id: finitely-presented-group
+  term:
+    en: finitely presented group
+    vi: nhóm có trình bày hữu hạn
+  forms:
+    en: [finitely presented groups, finitely presented]
+    vi: [có trình bày hữu hạn]
+  home: G17/01-cayley-graphs/04-wmet-loops
+  prerequisites: [group-presentation]
+  mathlib: Group.IsFinitelyPresented
+- id: area-of-word
+  term:
+    en: area of a word
+    vi: diện tích của một từ
+  forms:
+    en: [areas of words]
+    vi: [diện tích của từ]
+  home: G17/01-cayley-graphs/05-wmet-dehn
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: dehn-function
+  term:
+    en: Dehn function
+    vi: hàm Dehn
+  forms:
+    en: [Dehn functions]
+    vi: [các hàm Dehn]
+  home: G17/01-cayley-graphs/05-wmet-dehn
+  prerequisites: [area-of-word, finitely-presented-group]
+  mathlib: none
+- id: commensurable-groups
+  term:
+    en: commensurable groups
+    vi: nhóm thông ước với nhau
+  forms:
+    en: [commensurable group, commensurable]
+    vi: [thông ước với nhau]
+  home: G17/01-cayley-graphs/06-wmet-index
+  prerequisites: [group-index]
+  mathlib: none
+- id: virtual-property
+  term:
+    en: virtually
+    vi: tính chất ảo
+  forms:
+    en: [virtually free, virtually abelian, virtually nilpotent]
+  home: G17/01-cayley-graphs/06-wmet-index
+  prerequisites: [group-index]
+  mathlib: none
+- id: integer-heisenberg-group
+  term:
+    en: integer Heisenberg group
+    vi: nhóm Heisenberg nguyên
+  forms:
+    en: [integer Heisenberg groups]
+  home: G17/01-cayley-graphs/07-wmet-gallery
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: lamplighter-group
+  term:
+    en: lamplighter group
+    vi: nhóm người thắp đèn
+  forms:
+    en: [lamplighter groups]
+    vi: [các nhóm người thắp đèn]
+  home: G17/01-cayley-graphs/07-wmet-gallery
+  prerequisites: [semidirect-product, wreath-product]
+  mathlib: none
+- id: baumslag-solitar-group
+  term:
+    en: Baumslag-Solitar group
+    vi: nhóm Baumslag-Solitar
+  forms:
+    en: [Baumslag-Solitar groups]
+    vi: [các nhóm Baumslag-Solitar]
+  home: G17/01-cayley-graphs/07-wmet-gallery
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: distortion-of-subgroup
+  term:
+    en: distortion of a subgroup
+    vi: độ méo của một nhóm con
+  forms:
+    en: [distorted subgroup, distorted subgroups, undistorted subgroup, undistorted subgroups]
+    vi: [nhóm con bị méo]
+  home: G17/01-cayley-graphs/07-wmet-gallery
+  prerequisites: [word-length]
+  mathlib: none
+- id: residually-finite-group
+  term:
+    en: residually finite group
+    vi: nhóm hữu hạn thặng dư
+  forms:
+    en: [residually finite groups, residually finite]
+    vi: [hữu hạn thặng dư]
+  home: G17/01-cayley-graphs/08-wmet-residual
+  prerequisites: [group-index, quotient-group]
+  mathlib: Group.ResiduallyFinite
+- id: hopfian-group
+  term:
+    en: Hopfian group
+    vi: nhóm Hopfian
+  forms:
+    en: [Hopfian groups, Hopfian]
+    vi: [các nhóm Hopfian]
+  home: G17/01-cayley-graphs/08-wmet-residual
+  prerequisites: [quotient-group]
+  mathlib: none
+# G17 Geometric Group Theory, Chapter 2: Quasi-isometries and the Švarc-Milnor lemma.
+- id: quasi-isometric-embedding
+  term:
+    en: quasi-isometric embedding
+    vi: phép nhúng tựa đẳng cự
+  forms:
+    en: [quasi-isometric embeddings]
+    vi: [các phép nhúng tựa đẳng cự]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [metric-space]
+  mathlib: none
+- id: quasi-isometry
+  term:
+    en: quasi-isometry
+    vi: tựa đẳng cự
+  forms:
+    en: [quasi-isometries, quasi-isometric]
+    vi: [các tựa đẳng cự, phép tựa đẳng cự]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [quasi-isometric-embedding]
+  mathlib: none
+- id: quasi-inverse
+  term:
+    en: quasi-inverse
+    vi: tựa nghịch đảo
+  forms:
+    en: [quasi-inverses]
+    vi: [các tựa nghịch đảo]
+  home: G17/02-quasi-isometries/02-qiso-definition
+  prerequisites: [quasi-isometry]
+  mathlib: none
+- id: proper-metric-space
+  term:
+    en: proper metric space
+    vi: không gian mêtric riêng
+  forms:
+    en: [proper metric spaces]
+    vi: [các không gian mêtric riêng]
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [metric-space, top-compact-space]
+  mathlib: ProperSpace
+- id: geometric-action
+  term:
+    en: geometric action
+    vi: tác động hình học
+  forms:
+    en: [geometric actions, acts geometrically]
+    vi: [các tác động hình học, tác động một cách hình học]
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [group-action, isometry, proper-metric-space]
+  mathlib: none
+- id: svarc-milnor-lemma
+  term:
+    en: Švarc-Milnor lemma
+    vi: bổ đề Švarc-Milnor
+  forms:
+    en: []
+    vi: []
+  home: G17/02-quasi-isometries/03-qiso-svarc-milnor
+  prerequisites: [geometric-action, quasi-isometry, finitely-generated-group]
+  mathlib: none
+- id: quasi-isometry-invariant
+  term:
+    en: quasi-isometry invariant
+    vi: bất biến tựa đẳng cự
+  forms:
+    en: [quasi-isometry invariants]
+    vi: [các bất biến tựa đẳng cự]
+  home: G17/02-quasi-isometries/05-qiso-invariants
+  prerequisites: [quasi-isometry, finitely-generated-group]
+  mathlib: none
+- id: quasi-geodesic
+  term:
+    en: quasi-geodesic
+    vi: đường tựa trắc địa
+  forms:
+    en: [quasi-geodesics]
+    vi: [các đường tựa trắc địa]
+  home: G17/02-quasi-isometries/06-qiso-quasigeodesics
+  prerequisites: [quasi-isometric-embedding]
+  mathlib: none
+- id: asymptotic-cone
+  term:
+    en: asymptotic cone
+    vi: nón tiệm cận
+  forms:
+    en: [asymptotic cones]
+    vi: [các nón tiệm cận]
+  home: G17/02-quasi-isometries/07-qiso-cones
+  prerequisites: [set-ultrafilter, quasi-isometry]
+  mathlib: none
+- id: isotopy-of-embeddings
+  term:
+    en: isotopy of embeddings
+    vi: phép đẳng luân của các phép nhúng
+  forms:
+    en: [isotopies of embeddings]
+    vi: [các phép đẳng luân của các phép nhúng]
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [smooth-embedding, smooth-homotopy]
+- id: ambient-isotopy
+  term:
+    en: ambient isotopy
+    vi: phép đẳng luân của không gian bao quanh
+  forms:
+    en: [ambient isotopies]
+    vi: [các phép đẳng luân của không gian bao quanh]
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [isotopy-of-embeddings]
+- id: isotopy-extension-theorem
+  term:
+    en: isotopy extension theorem
+    vi: định lý mở rộng đẳng luân
+  home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
+  prerequisites: [ambient-isotopy, flow-of-vector-field, smooth-partition-of-unity]
+- id: collar-of-boundary
+  term:
+    en: collar of the boundary
+    vi: vành cổ của biên
+  forms:
+    en: [collars of the boundary]
+    vi: [các vành cổ của biên, vành cổ]
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [manifold-with-boundary, flow-of-vector-field]
+- id: gluing-along-boundary
+  term:
+    en: gluing along the boundary
+    vi: phép dán theo biên
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [collar-of-boundary]
+- id: double-of-manifold
+  term:
+    en: double of a manifold
+    vi: đa tạp nhân đôi
+  forms:
+    en: [doubles of manifolds]
+    vi: [các đa tạp nhân đôi]
+  home: G9/05-tubular-neighbourhoods/05-tubn-gluing
+  prerequisites: [gluing-along-boundary]
+- id: disc-theorem-of-palais
+  term:
+    en: disc theorem
+    vi: định lý đĩa
+  home: G9/05-tubular-neighbourhoods/06-tubn-discs
+  prerequisites: [isotopy-extension-theorem, orientation-of-manifold]
+- id: smooth-connected-sum
+  term:
+    en: connected sum of smooth manifolds
+    vi: tổng liên thông của các đa tạp trơn
+  forms:
+    en: [connected sums of smooth manifolds]
+    vi: [các tổng liên thông của các đa tạp trơn]
+  home: G9/05-tubular-neighbourhoods/06-tubn-discs
+  prerequisites: [connected-sum, disc-theorem-of-palais, gluing-along-boundary]
+- id: ehresmann-fibration-theorem
+  term:
+    en: Ehresmann's fibration theorem
+    vi: định lý phân thớ Ehresmann
+  home: G9/05-tubular-neighbourhoods/08-tubn-ehresmann
+  prerequisites: [submersion, proper-map, flow-of-vector-field]
+- id: reach-of-submanifold
+  term:
+    en: reach of a submanifold
+    vi: tầm với của đa tạp con
+  forms:
+    en: [reaches of submanifolds]
+    vi: [tầm với của các đa tạp con, tầm với]
+  home: G9/05-tubular-neighbourhoods/09-tubn-computing
+  prerequisites: [normal-bundle, tubular-neighbourhood]

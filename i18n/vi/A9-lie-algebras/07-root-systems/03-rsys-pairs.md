@@ -1,7 +1,7 @@
 ---
 title: "Các cặp nghiệm"
 source: content/A9-lie-algebras/07-root-systems/03-rsys-pairs.md
-source_hash: "15f4cb25"
+source_hash: "8cc3bf48"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ $$ \frac{\langle\beta, \alpha\rangle}{\langle\alpha, \beta\rangle} = \frac{(\bet
 Vậy $\langle\alpha, \beta\rangle$ là thừa số có giá trị tuyệt đối nhỏ hơn hoặc bằng. Tích là $p \in \{1, 2, 3\}$. Các số này chỉ có một cách phân tích $1 \cdot p$ thành các số nguyên dương. Vậy $\langle\alpha, \beta\rangle = \pm1$ và $\langle\beta, \alpha\rangle = \pm p$ với cùng một dấu, và tỉ số là $p$. Từ $\cos\theta = \pm\tfrac12\sqrt p$ ta được các góc $60^\circ$, $45^\circ$, $30^\circ$ cho dấu $+$ và $120^\circ$, $135^\circ$, $150^\circ$ cho dấu $-$.
 :::
 
+::: lean prop:rsys-pairs
+:::
+
 @fig:rsys-angles vẽ bảy hàng này. Với các nghiệm trực giao, mỗi tỉ số độ dài cần được xem xét riêng. Trong $A_1 \times A_1$ nó có thể là số dương bất kỳ. Trong $B_2$ hai nghiệm trực giao có độ dài bằng nhau. Bây giờ lấy hệ nghiệm của $\mathfrak{so}_7$, với các nghiệm $\pm\varepsilon_i$ và $\pm\varepsilon_i \pm \varepsilon_j$ trong $\mathbb{R}^3$ (được gọi là $B_3$ trong Mục 7.9). Ở đó các nghiệm $\varepsilon_1$ và $\varepsilon_2 + \varepsilon_3$ trực giao với tỉ số độ dài $\sqrt2$.
 
 ::: figure fig:rsys-angles {fig=a9-rsys-angles width=1}
@@ -58,6 +61,9 @@ Cho $\alpha, \beta \in \Phi$ với $\beta \neq \pm\alpha$.
 2. Áp dụng phần 1 cho $\alpha$ và $-\beta$.
 :::
 
+::: lean cor:rsys-difference
+:::
+
 Chiều ngược lại của phần 1 không đúng. Trong $B_2$ các nghiệm $\varepsilon_1$ và $\varepsilon_2$ trực giao, và cả $\varepsilon_1 - \varepsilon_2$ lẫn $\varepsilon_1 + \varepsilon_2$ là nghiệm.
 
 Trong Chương 6 các biểu diễn của $\mathfrak{sl}_2$ cho thấy các dây nghiệm không có chỗ trống. Bây giờ ta có được điều này từ các tiên đề.
@@ -70,6 +76,9 @@ Cho $\alpha, \beta \in \Phi$ với $\beta \neq \pm\alpha$. Các số nguyên $i$
 Không vectơ $\beta + i\alpha$ nào là một bội của $\alpha$. Cho $q$ và $-r$ là số $i$ lớn nhất và nhỏ nhất có $\beta + i\alpha \in \Phi$. Chúng tồn tại vì $\Phi$ hữu hạn, và $-r \leq 0 \leq q$ vì $\beta$ là một nghiệm. Giả sử thiếu một số nào đó ở giữa chúng. Khi đó có các số nguyên $a < b$ với $\beta + a\alpha$ và $\beta + b\alpha$ thuộc $\Phi$, và với $\beta + (a + 1)\alpha$ và $\beta + (b - 1)\alpha$ không thuộc $\Phi$. Theo @cor:rsys-difference, $(\beta + a\alpha, \alpha) \geq 0$ và $(\beta + b\alpha, \alpha) \leq 0$. Nhưng $(\beta + b\alpha, \alpha) - (\beta + a\alpha, \alpha) = (b - a)(\alpha, \alpha) > 0$, mâu thuẫn.
 
 Phép phản xạ $s_\alpha$ đưa $\beta + i\alpha$ đến $\beta - (\langle\beta, \alpha\rangle + i)\alpha$. Nó đưa dây đến chính nó và đảo ngược thứ tự, nên nó đưa đầu mút $i = q$ đến đầu mút $i = -r$. Điều này cho $\langle\beta, \alpha\rangle + q = r$. Về độ dài của dây, cho $\gamma = \beta - r\alpha$ là nghiệm đầu tiên của dây. Dây của $\gamma$ là cùng tập đó và bắt đầu từ $\gamma$, nên $\langle\gamma, \alpha\rangle = 0 - (r + q)$. Theo @prop:rsys-pairs số nguyên này ít nhất là $-3$.
+:::
+
+::: lean prop:rsys-strings
 :::
 
 Giá trị $3$ xuất hiện trong $G_2$, và @fig:rtsp-g2-strings cho thấy một dây gồm bốn nghiệm.

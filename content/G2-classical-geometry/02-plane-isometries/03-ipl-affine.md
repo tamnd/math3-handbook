@@ -41,7 +41,7 @@ By @thm:ipl-three-reflections each isometry has an inverse that is an isometry, 
 $$(A, b)(A', b') = (AA', Ab' + b).$$
 This is the rule of the [[semidirect-product]] of A3.
 
-::: proposition prop:ipl-semidirect (E(2) as a semidirect product)
+::: proposition prop:ipl-semidirect (E(2) as a semidirect product) {lean="none: this library has not stated it yet"}
 The translations form a normal subgroup $T$ of $E(2)$, isomorphic to $\mathbb{R}^2$. The isometries that fix $O$ form a subgroup isomorphic to $O(2)$. The group $E(2)$ is the semidirect product $\mathbb{R}^2 \rtimes O(2)$, in which $A$ acts on $\mathbb{R}^2$ by $\mathbf{v} \mapsto A\mathbf{v}$.
 :::
 
@@ -57,7 +57,7 @@ An isometry $x \mapsto Ax + b$ is a **direct isometry** when $\det A = 1$, and a
 
 A translation and a rotation are direct. A reflection is opposite: in the proof of @prop:ipl-reflection-facts its linear part is a Householder matrix $I - 2\mathbf{n}\mathbf{n}^{\mathsf{T}}$, with determinant $-1$. A direct isometry keeps the orientation of each triangle, and an opposite isometry reverses it, as in @fig:ipl-opening.
 
-::: corollary cor:ipl-orientation (Counting reflections)
+::: corollary cor:ipl-orientation (Counting reflections) {lean="none: this library has not stated it yet"}
 A product of $k$ reflections is direct when $k$ is even and opposite when $k$ is odd. So no isometry is both a product of an even and of an odd number of reflections.
 :::
 

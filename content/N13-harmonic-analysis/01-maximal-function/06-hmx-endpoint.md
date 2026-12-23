@@ -10,7 +10,7 @@ Let $f(x) = \frac{1}{x \log^2 x}$ on $(0, \frac12)$ and $f = 0$ elsewhere. A pri
 
 Write $\log^+ t = \max(\log t, 0)$ for $t > 0$, and $0 \cdot \log^+ 0 = 0$.
 
-::: theorem thm:hmx-llogl ($L \log L$ and the maximal function)
+::: theorem thm:hmx-llogl ($L \log L$ and the maximal function) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 Let $f \in L^1(\mathbb{R}^n)$ be $0$ outside a ball $B$. Then $Mf$ is integrable on $B$ if and only if $|f| \log^+ |f|$ is integrable.
 :::
 
@@ -42,7 +42,7 @@ In the last step we put $\alpha = c\beta$ and used @eq:hmx-inside-outside. The r
 
 A weight is a function $w \ge 0$ in $L^1_{\mathrm{loc}}(\mathbb{R}^n)$. We write $w(E) = \int_E w \, dx$. Chapter 9 finds the weights for which $M$ is bounded on $L^p$ of the measure $w \, dx$. If a different weight is allowed on the right side, no condition on $w$ is needed.
 
-::: theorem thm:hmx-weighted (Fefferman-Stein inequality)
+::: theorem thm:hmx-weighted (Fefferman-Stein inequality) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 There is a constant $C$ that depends only on $n$ such that for each weight $w$, each measurable $f$ and each $\alpha > 0$
 $$ w(\{Mf > \alpha\}) \le \frac{C}{\alpha} \int |f| \, Mw \, dx , $$ {#eq:hmx-weighted-weak}
 and for $1 < p < \infty$

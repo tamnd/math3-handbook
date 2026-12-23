@@ -1,7 +1,7 @@
 ---
 title: "Phép nâng"
 source: content/G13-schemes/10-smooth-morphisms/09-smo-lifting.md
-source_hash: "2d5b740d"
+source_hash: "9f13519d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phương trình $x^2 = 2$ có nghiệm $3$ modulo $7$, nghiệm $10$ modulo $49$
 
 Cho $A \to B$ và $A \to R$ là các đồng cấu vành, cho $I \subseteq R$ là một iđêan với $I^2 = 0$, và cho $\varphi : B \to R/I$ là một đồng cấu của các $A$-đại số. Một *phép nâng* của $\varphi$ là một đồng cấu của các $A$-đại số $\psi : B \to R$ cho $\varphi$ modulo $I$. Iđêan $I$ là một môđun trên $R/I$, và trên $B$ thông qua $\varphi$.
 
-::: lemma lem:smo-lifts (Hai phép nâng khác nhau một phép suy dẫn)
+::: lemma lem:smo-lifts (Hai phép nâng khác nhau một phép suy dẫn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu $\psi$ là một phép nâng của $\varphi$ thì $\psi' \mapsto \psi' - \psi$ là một song ánh từ tập tất cả các phép nâng của $\varphi$ đến $\operatorname{Der}_A(B, I) = \operatorname{Hom}_B(\Omega_{B/A}, I)$.
 :::
 
@@ -32,7 +32,7 @@ Trong ngôn ngữ của các lược đồ, $T = \operatorname{Spec} R$ là mộ
 Một hình vuông thử. Điểm $T_0$ đi đến $X$, và phép làm dày $T$ của nó đi đến $S$. Một phép nâng là mũi tên chéo: nó cho vectơ nhỏ trên $T$ biết phải đi đến đâu trong $X$.
 :::
 
-::: theorem thm:smo-lifting (Tiêu chuẩn nâng vô cùng bé)
+::: theorem thm:smo-lifting (Tiêu chuẩn nâng vô cùng bé) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to S$ trình bày hữu hạn địa phương.
 
 1. Cấu xạ $f$ là trơn khi và chỉ khi, với mỗi hình vuông thử, mọi điểm của $T$ có một lân cận mở $T'$ trong $T$ sao cho $u|_{T_0 \cap T'}$ có một phép nâng $T' \to X$.
@@ -70,7 +70,7 @@ Tiêu chuẩn này chỉ nói về các cấu xạ chứ không nói về các p
 
 ## Bổ đề Hensel
 
-::: corollary cor:smo-hensel (Bổ đề Hensel cho các lược đồ trơn)
+::: corollary cor:smo-hensel (Bổ đề Hensel cho các lược đồ trơn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $R$ là một vành địa phương đầy đủ với iđêan tối đại $\mathfrak{m}$ và trường thặng dư $\kappa$ (@def:acmp-complete-local). Cho $X \to \operatorname{Spec} R$ là trơn. Khi đó mỗi $R$-cấu xạ $x_0 : \operatorname{Spec}\kappa \to X$ mở rộng được thành một $R$-cấu xạ $\operatorname{Spec} R \to X$. Nếu $X$ là étale trên $R$ thì mở rộng này là duy nhất.
 :::
 

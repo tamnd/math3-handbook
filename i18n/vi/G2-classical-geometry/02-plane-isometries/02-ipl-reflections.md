@@ -1,7 +1,7 @@
 ---
 title: Các phép phản xạ sinh ra mọi phép đẳng cự
 source: content/G2-classical-geometry/02-plane-isometries/02-ipl-reflections.md
-source_hash: "296956ef"
+source_hash: "712ef024"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$\lVert u - 2 (u \cdot \mathbf{n}) \mathbf{n} \rVert^2 = \lVert u \rVert^2 - 4 
 
 Các phép phản xạ là những viên gạch xây nên mọi phép đẳng cự. Ta viết một tích các ánh xạ từ phải sang trái: $\sigma_m \sigma_\ell$ áp dụng $\sigma_\ell$ trước.
 
-::: theorem thm:ipl-three-reflections (Định lý ba phép phản xạ)
+::: theorem thm:ipl-three-reflections (Định lý ba phép phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự của mặt phẳng là một tích của nhiều nhất ba phép phản xạ. Đặc biệt, mỗi phép đẳng cự là một song ánh, và nghịch đảo của nó là một phép đẳng cự.
 :::
 
@@ -58,7 +58,7 @@ Theo @thm:ipl-three-point, $g$ là ánh xạ đồng nhất. Nhân bên trái $r
 Ba phép phản xạ dời tam giác $ABC$ lên tam giác bằng nó $A'B'C'$. Gương thứ nhất $m_1$ là đường trung trực của $AA'$. Gương thứ hai $m_2$ đi qua $A'$ và dời ảnh của $B$ đến $B'$. Gương thứ ba $m_3$ là đường thẳng $A'B'$, và nó dời ảnh của $C$ đến $C'$.
 :::
 
-::: corollary cor:ipl-triangles (Các tam giác bằng nhau)
+::: corollary cor:ipl-triangles (Các tam giác bằng nhau) {lean="none: chứng minh cần định lý ba phép phản xạ, mà thư viện này chưa phát biểu"}
 Cho $ABC$ và $A'B'C'$ là các tam giác với $|AB| = |A'B'|$, $|BC| = |B'C'|$ và $|CA| = |C'A'|$. Khi đó có đúng một phép đẳng cự $f$ với $f(A) = A'$, $f(B) = B'$ và $f(C) = C'$.
 :::
 

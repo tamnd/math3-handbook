@@ -1,7 +1,7 @@
 ---
 title: "Trọng và vectơ nguyên thủy"
 source: content/A9-lie-algebras/02-sl2-representations/02-sltw-weights.md
-source_hash: "37068edc"
+source_hash: "cf85c105"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ V_\lambda = \{ v \in V : hv = \lambda v \} . $$
 Nếu $V_\lambda \ne 0$, thì $\lambda$ là một [trọng]{.idx} của $V$, và $V_\lambda$ là không gian trọng của nó.
 :::
 
+::: lean def:sltw-weight
+:::
+
 Vậy một trọng là một [[eigenvalue|trị riêng]] của $h$, và một không gian trọng là một không gian riêng. Ta dùng từ trọng vì Chương 6 thay $h$ bằng cả một đại số con gồm các phần tử giao hoán với nhau, và ở đó một trọng là một hàm tuyến tính trên đại số con này.
 
 ::: proposition prop:sltw-raise-lower (Nâng và hạ)
@@ -26,12 +29,18 @@ Cho $V$ là một môđun trên $\mathfrak{sl}_2$ và $\lambda \in \mathbb{C}$. 
 Cho $hv = \lambda v$. Theo quy tắc môđun $h(ev) - e(hv) = [h, e]v = 2ev$, nên $h(ev) = \lambda ev + 2ev = (\lambda + 2)ev$. Tương tự, $h(fv) = f(hv) + [h, f]v = (\lambda - 2)fv$.
 :::
 
+::: lean prop:sltw-raise-lower
+:::
+
 Chứng minh chỉ dùng các móc, nên mệnh đề đúng cho các môđun có số chiều bất kỳ, trên một trường bất kỳ. Vectơ $ev$ có thể bằng $0$. Mệnh đề không nói rằng $\lambda + 2$ là một trọng.
 
 ## Các vectơ bị e triệt tiêu
 
 ::: definition def:sltw-primitive (Vectơ nguyên thủy)
 Một **vectơ nguyên thủy** có trọng $\lambda$ trong một môđun $V$ trên $\mathfrak{sl}_2$ là một $v \in V$ khác không với $hv = \lambda v$ và $ev = 0$.
+:::
+
+::: lean def:sltw-primitive
 :::
 
 Trong môđun các đa thức bậc $m$, đơn thức $x^m$ là một vectơ nguyên thủy có trọng $m$. Nhiều sách gọi nó là vectơ trọng cao nhất hoặc vectơ cực đại.
@@ -42,6 +51,9 @@ Mọi môđun khác không $V$ hữu hạn chiều trên $\mathfrak{sl}_2(\mathb
 
 ::: proof
 Vì $\mathbb{C}$ đóng đại số, $h$ có một vectơ riêng $v$, với $hv = \lambda v$. Theo @prop:sltw-raise-lower các vectơ $v, ev, e^2v, \dots$ lần lượt nằm trong $V_\lambda, V_{\lambda+2}, V_{\lambda+4}, \dots$. Các số $\lambda + 2j$ đôi một khác nhau. Các vectơ riêng ứng với các trị riêng khác nhau thì độc lập tuyến tính, nên có không quá $\dim V$ vectơ $e^jv$ khác $0$. Gọi $j$ là chỉ số lớn nhất với $e^jv \ne 0$. Khi đó $e^jv$ là một vectơ nguyên thủy có trọng $\lambda + 2j$.
+:::
+
+::: lean prop:sltw-primitive-exists
 :::
 
 ::: example ex:sltw-primitive-adjoint (Các vectơ nguyên thủy trong hai môđun)
@@ -63,6 +75,9 @@ Cả hai quy tắc dùng đồng nhất thức $[a, bc] = [a, b]c + b[a, c]$ cho
 Giả sử chúng đúng với $k$. Với quy tắc thứ nhất, $[h, f^{k+1}] = [h, f^k]f + f^k[h, f] = -2kf^{k+1} - 2f^{k+1} = -2(k+1)f^{k+1}$. Với quy tắc thứ hai,
 $$ [e, f^{k+1}] = [e, f^k]f + f^k[e, f] = kf^{k-1}(h - k + 1)f + f^kh . $$
 Vì $hf = fh - 2f = f(h - 2)$, số hạng thứ nhất là $kf^k(h - 2 - k + 1) = kf^k(h - k - 1)$. Tổng là $f^k(kh - k(k + 1) + h) = (k + 1)f^k(h - k)$, tức quy tắc cho $k + 1$.
+:::
+
+::: lean lem:sltw-commutation
 :::
 
 Chứng minh không dùng phép chia, nên bổ đề đúng trên mọi trường. Trên một vectơ nguyên thủy $v$ có trọng $\lambda$ số hạng $f^kev$ bằng $0$, và quy tắc thứ hai trở thành

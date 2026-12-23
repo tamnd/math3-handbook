@@ -1,7 +1,7 @@
 ---
 title: "Đối chiều một"
 source: content/G13-schemes/09-line-bundles-and-divisors/03-lbd-height-one.md
-source_hash: "70e52595"
+source_hash: "ee689821"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong mặt phẳng, một hàm chính quy bên ngoài một điểm thì chính quy tại điểm ấy (@prop:aff-punctured). Một cực điểm của một hàm hữu tỉ hai biến lấp đầy cả một đường cong. Bây giờ ta chứng minh điều này cho mỗi vành Noether đóng nguyên. Mệnh đề nói về các iđêan nguyên tố có độ cao một, tức là các điểm tổng quát của các tập con đóng có đối chiều một.
 
-::: lemma lem:lbd-associated (Các iđêan nguyên tố liên kết của một iđêan chính)
+::: lemma lem:lbd-associated (Các iđêan nguyên tố liên kết của một iđêan chính) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một miền nguyên Noether đóng nguyên và $a \in A$, $a \neq 0$. Mỗi iđêan nguyên tố liên kết $\mathfrak{p}$ của môđun $A/aA$ có độ cao $1$, và $A_{\mathfrak{p}}$ là một vành định giá rời rạc.
 :::
 
@@ -22,7 +22,7 @@ Giả sử $\beta\mathfrak{m} \subseteq \mathfrak{m}$. Phép nhân với $\beta$
 Do đó $\beta\mathfrak{m} = B$, và $\mathfrak{m} = \beta^{-1}B$ là iđêan chính. Theo @thm:kpit-principal, độ cao của $\mathfrak{p}$ nhiều nhất là $1$, và nó không phải là $0$. Vậy $B$ là một miền nguyên địa phương Noether có số chiều $1$ với iđêan tối đại là iđêan chính. Theo @thm:dede-dvr, nó là một vành định giá rời rạc.
 :::
 
-::: theorem thm:lbd-intersection (Chính quy ở đối chiều một)
+::: theorem thm:lbd-intersection (Chính quy ở đối chiều một) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một miền nguyên Noether đóng nguyên với trường các thương $K$. Khi đó
 $$ A = \bigcap_{\operatorname{ht}\mathfrak{p} = 1} A_{\mathfrak{p}} $$ {#eq:lbd-intersection}
 trong $K$. Nếu $A$ là một trường thì không có iđêan nguyên tố nào có độ cao $1$, và giao rỗng là $K$.
@@ -40,7 +40,7 @@ Cho $A = k[x^2, x^3, y, xy]$, vành các đa thức trong đó đơn thức $x$ 
 
 Cho $X$ là một lược đồ nguyên. Ta dùng trường hàm $K(X)$ của @prop:schm-function-field. Đó là vành địa phương tại điểm tổng quát, và các vành lát cắt cùng các vành địa phương là các vành con của nó. Ta nói rằng $f \in K(X)$ là *chính quy* tại $x$ nếu $f \in \mathcal{O}_{X, x}$. Với một điểm $x$, số $\dim\mathcal{O}_{X, x}$ là đối chiều của bao đóng của $x$ (@prop:mph-dimension-local). Ta gọi $x$ là một *điểm có đối chiều một* nếu số này là $1$.
 
-::: corollary cor:lbd-codim-one (Hàm và lát cắt)
+::: corollary cor:lbd-codim-one (Hàm và lát cắt) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ Noether nguyên chuẩn tắc.
 
 1. Nếu $f \in K(X)$ chính quy tại mọi điểm có đối chiều một thì $f \in \Gamma(X, \mathcal{O}_X)$. Nếu $f$ còn là phần tử khả nghịch trong các vành địa phương tại các điểm này thì $f \in \Gamma(X, \mathcal{O}_X)^\times$.

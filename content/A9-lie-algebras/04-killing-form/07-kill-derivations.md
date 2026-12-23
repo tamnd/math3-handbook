@@ -24,6 +24,9 @@ Let $A^{\perp}$ be the orthogonal space of $A$ in $D$ for $\kappa_D$. It is the 
 Both $A$ and $A^{\perp}$ are ideals of $D$, the second by @prop:kill-perp-ideal. So $[A^{\perp}, A] \subseteq A \cap A^{\perp} = 0$. Let $\delta \in A^{\perp}$. By @eq:kill-der-ad, $\operatorname{ad}(\delta x) = [\delta, \operatorname{ad} x] = 0$ for every $x \in L$. Since $\operatorname{ad}$ is injective, $\delta x = 0$ for every $x$, and $\delta = 0$. So $A^{\perp} = 0$ and $D = A$. So each derivation is $\operatorname{ad} x$ for some $x$, and $x$ is unique, since $\operatorname{ad}$ is injective.
 :::
 
+::: lean thm:kill-derivations-inner
+:::
+
 @fig:kill-derivations shows the two ideals of the proof, and @exr:kill-derivations-inner gives a second proof.
 
 ::: figure fig:kill-derivations {fig=a9-kill-derivations width=0.95}

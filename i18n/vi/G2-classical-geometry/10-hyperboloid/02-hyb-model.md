@@ -1,7 +1,7 @@
 ---
 title: Mô hình hyperboloid
 source: content/G2-classical-geometry/10-hyperboloid/02-hyb-model.md
-source_hash: "0375eea9"
+source_hash: "49cab0d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Một **đường thẳng hyperbolic** là một tập khác rỗng $\mathbf{H}^
 
 Một mặt phẳng qua $0$ là $\{ x : a \cdot x = 0 \}$ với một $a \ne 0$ nào đó. Với $n = J a$, nó là $n^{\perp}$, và ta gọi $n$ là một pháp vectơ của đường thẳng $\mathbf{H}^2 \cap n^{\perp}$.
 
-::: proposition prop:hyb-line-normal (Pháp vectơ của đường thẳng)
+::: proposition prop:hyb-line-normal (Pháp vectơ của đường thẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $n \ne 0$. Mặt phẳng $n^{\perp}$ gặp $\mathbf{H}^2$ khi và chỉ khi $n$ có kiểu không gian.
 :::
 
@@ -61,7 +61,7 @@ Cho $p$ nằm trên $L_n$. Đường thẳng $n^{\perp} \cap p^{\perp}$ chứa m
 $$L_n = \{ \gamma(t) = \cosh t \, p + \sinh t \, u : t \in \mathbb{R} \},$$
 và như trong @ex:hyb-distance, $d(\gamma(s), \gamma(t)) = |t - s|$. Mỗi đường thẳng là một bản sao của $\mathbb{R}$.
 
-::: proposition prop:hyb-unique-line (Đường thẳng qua hai điểm)
+::: proposition prop:hyb-unique-line (Đường thẳng qua hai điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Qua hai điểm phân biệt $x$ và $y$ của $\mathbf{H}^2$ có đúng một đường thẳng hyperbolic. Một pháp vectơ của nó là $J(x \times y)$, chuẩn hóa để $\langle n, n \rangle = 1$.
 :::
 
@@ -79,7 +79,7 @@ với một vectơ đơn vị $u$ của $y^{\perp}$, là hướng từ $y$ tới
 Cho $x$ và $z$ là các điểm khác $y$, với các hướng $u$ và $v$ từ $y$. Góc tại $y$ giữa các đoạn thẳng tới $x$ và tới $z$ là số $\theta$ trong $[0, \pi]$ với $\cos \theta = \langle u, v \rangle$.
 :::
 
-::: theorem thm:hyb-triangle-inequality (Bất đẳng thức tam giác)
+::: theorem thm:hyb-triangle-inequality (Bất đẳng thức tam giác) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với các điểm $x$, $y$, $z$ của $\mathbf{H}^2$, với $a = d(y, x)$, $b = d(y, z)$ và góc $\theta$ tại $y$,
 $$\cosh d(x, z) = \cosh a \cosh b - \sinh a \sinh b \cos \theta.$$
 Vậy $d(x, z) \le d(x, y) + d(y, z)$, với dấu bằng khi và chỉ khi $y$ nằm trên đường thẳng qua $x$ và $z$, ở giữa chúng.

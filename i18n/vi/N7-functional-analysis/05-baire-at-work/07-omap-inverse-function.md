@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm ngược
 source: content/N7-functional-analysis/05-baire-at-work/07-omap-inverse-function.md
-source_hash: "bcf0d1a2"
+source_hash: "c397cf6c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $X$ và $Y$ là các không gian Banach, cho $U \subseteq X$ mở, cho $f \c
 
 ::: proof
 $D f(a)$ là một song ánh bị chặn giữa các không gian Banach, nên nghịch đảo của nó bị chặn theo @thm:omap-bounded-inverse. Vậy $D f(a)$ khả nghịch, và áp dụng được @thm:bder-inverse-function.
+:::
+
+::: lean cor:omap-inverse-function
 :::
 
 Tương tự, phương pháp Newton (@thm:bder-newton) hội tụ gần một không điểm $p$ của $f$ mà tại đó $D f(p)$ là một song ánh và $D f$ liên tục Lipschitz.

@@ -20,6 +20,9 @@ The first bound makes $f$ integrable. By @prop:psum-periodization-coefficients t
 If $f \in \mathcal{S}(\mathbb{R})$, then $\hat f \in \mathcal{S}(\mathbb{R})$ by @thm:ftr-schwartz-invariant, and both functions satisfy @eq:psum-decay with $\delta = 1$.
 :::
 
+::: lean thm:psum-poisson
+:::
+
 The identity @eq:psum-poisson is the **Poisson summation formula**. The Gaussian case is the fact that N5 stated for its theta function, and Section 7.4 returns to it.
 
 ::: proposition prop:psum-coth (A sum of Section 3.4) {lean="none: Mathlib has the series of the cotangent but not this sum in terms of coth"}
@@ -56,6 +59,9 @@ For an invertible real $n \times n$ matrix $A$ the set $L = A\mathbb{Z}^n$ of th
 ::: definition def:psum-lattice-dual (Dual lattice)
 Let $L$ be a lattice in $\mathbb{R}^n$. The **dual lattice** of $L$ is
 $$ L^* = \{ w \in \mathbb{R}^n : w \cdot v \in \mathbb{Z} \text{ for all } v \in L \} . $$ {#eq:psum-lattice-dual}
+:::
+
+::: lean def:psum-lattice-dual
 :::
 
 For $L = A\mathbb{Z}^n$ the condition on $w$ is $w \cdot Am = (A^{\mathsf T} w) \cdot m \in \mathbb{Z}$ for all $m \in \mathbb{Z}^n$. This says that $A^{\mathsf T} w \in \mathbb{Z}^n$. So

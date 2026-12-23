@@ -1,7 +1,7 @@
 ---
 title: "Phép chia nhiều biến"
 source: content/A7-commutative-algebra/13-groebner-bases/03-grob-division.md
-source_hash: "a7293d3d"
+source_hash: "4f2f0f56"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Lúc đầu $p = f$ và các đa thức khác bằng $0$. Chừng nào $p \ne 0$
 Cả hai loại bước đều bảo toàn @eq:grob-invariant. Trong loại thứ nhất, $\mathrm{LT}(t f_i) = \mathrm{LT}(p)$, nên các hạng tử cao nhất triệt tiêu nhau. Vậy trong cả hai trường hợp, $p$ mới bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn. Theo @prop:grob-well-ordered, dãy giảm này dừng, và nó chỉ dừng khi $p = 0$. Điều này cho @eq:grob-division.
 
 Tính chất 1 đúng vì mọi hạng tử được đưa vào $r$ đã qua phép kiểm tra. Với tính chất 2, ta luôn có $\mathrm{LM}(p) \le \mathrm{LM}(f)$. Vậy mọi hạng tử của $r$ có đơn thức không vượt quá $\mathrm{LM}(f)$. Ngoài ra, $q_i f_i$ là một tổng các đa thức $t f_i$ với $\mathrm{LM}(t f_i) = \mathrm{LM}(p) \le \mathrm{LM}(f)$, trong đó $p$ là đa thức ở bước ấy.
+:::
+
+::: lean thm:grob-division
 :::
 
 Thủ tục trong chứng minh là **thuật toán chia nhiều biến**. Ta gọi $q_1, \dots, q_s$ là các thương và $r$ là *phần dư* của phép chia cho danh sách $f_1, \dots, f_s$. Nếu $f = 0$, không có bước nào, và mọi thương cùng phần dư đều bằng $0$. Với $n = 1$ và $s = 1$, đây là phép chia thông thường.

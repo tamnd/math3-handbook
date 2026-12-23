@@ -8,6 +8,9 @@ The group $W$ is defined with all reflections. A base gives us a smaller set of 
 Let $\Delta = \{\alpha_1, \dots, \alpha_\ell\}$ be a base of $\Phi$. The **simple reflections** of $\Delta$ are $s_i = s_{\alpha_i}$ for $1 \leq i \leq \ell$.
 :::
 
+::: lean def:wgrp-simple-reflection
+:::
+
 ## One simple reflection moves one positive root away
 
 ::: lemma lem:wgrp-simple-permutes (A simple reflection and the positive roots)
@@ -16,6 +19,9 @@ The simple reflection $s_i$ sends $\alpha_i$ to $-\alpha_i$, and it permutes the
 
 ::: proof
 Let $\beta = \sum_j k_j\alpha_j$ be a positive root with $\beta \neq \alpha_i$. By (R2), $\beta$ is not a multiple of $\alpha_i$. So there is $j \neq i$ with $k_j > 0$. The root $s_i(\beta) = \beta - \langle\beta, \alpha_i\rangle\alpha_i$ has the same coefficient $k_j > 0$ at $\alpha_j$. By (B2) it is a positive root. It is not $\alpha_i$, since $k_j \neq 0$. So $s_i$ maps the finite set $\Phi^+ \setminus \{\alpha_i\}$ into itself, and it is injective.
+:::
+
+::: lean lem:wgrp-simple-permutes
 :::
 
 For the chambers this means the following. Let $\gamma \in C$. For a positive root $\beta \neq \alpha_i$ we have $(s_i\gamma, \beta) = (\gamma, s_i\beta) > 0$, and $(s_i\gamma, \alpha_i) < 0$. So $C$ and $s_iC$ are on the same side of every mirror except the mirror of $\alpha_i$. @exr:wgrp-simple-permutes goes the other way and proves the lemma from the picture of the chambers.

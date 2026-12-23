@@ -16,6 +16,9 @@ Choose $c_0 \in C$. The claim for $C - c_0$ and $x_0 - c_0$ gives the claim for 
 Now $x_0 \ne 0$, since $0 \in C$. Let $M = \mathbb{R} x_0$ and $g(t x_0) = t$. Since $x_0 \notin C$, $p(x_0) \ge 1$. For $t > 0$ this gives $g(t x_0) = t \le t \, p(x_0) = p(t x_0)$. For $t \le 0$ we have $g(t x_0) = t \le 0 \le p(t x_0)$. So $g \le p$ on $M$. By @thm:hahn-dominated there is a linear $f$ on $X$ with $f = g$ on $M$ and $f \le p$. Then $f(x) \le \lVert x \rVert/r$ and $-f(x) = f(-x) \le \lVert x \rVert/r$, so $f \in X^*$. For $x \in C$ we get $f(x) \le p(x) < 1 = f(x_0)$.
 :::
 
+::: lean lem:hahn-point-open
+:::
+
 ## Two convex sets
 
 ::: theorem thm:hahn-separation-open (Separation, one set open)
@@ -27,6 +30,9 @@ $$ f(a) < c \le f(b) \qquad \text{for all } a \in A , \ b \in B . $$
 Let $C = A - B = \{ a - b : a \in A, \ b \in B \}$. It is convex, since $A$ and $B$ are convex. It is open, since it is the union of the open sets $A - b$ over $b \in B$. It is nonempty, and $0 \notin C$, since $A \cap B = \emptyset$. By @lem:hahn-point-open with $x_0 = 0$ there is an $f \in X^*$ with $f(a - b) < 0$, that is, $f(a) < f(b)$, for all $a \in A$ and $b \in B$.
 
 Let $c = \sup_A f$. Then $c$ is finite, and $f(a) \le c \le f(b)$. Also $f \ne 0$, so $f(z) = 1$ for some $z$. For $a \in A$ the point $a + s z$ lies in $A$ for some $s > 0$, since $A$ is open. So $f(a) < f(a) + s = f(a + s z) \le c$.
+:::
+
+::: lean thm:hahn-separation-open
 :::
 
 @thm:hahn-separation-open is the **Hahn-Banach separation theorem**. @fig:hahn-separation shows it in the plane.
@@ -49,6 +55,9 @@ The function $d(x) = \operatorname{dist}(x, A)$ has $|d(x) - d(y)| \le \lVert x 
 Let $U = A + B(0, \delta)$ be the set of the points $a + u$ with $a \in A$ and $\lVert u \rVert < \delta$. It is open, as a union of open balls. It is convex, as a sum of two convex sets. It is disjoint from $B$, since each point of $U$ has the distance $< \delta$ from $A$. By @thm:hahn-separation-open there are $f \in X^*$ and $c$ with $f(a) + f(u) < c \le f(b)$ for all $a \in A$, $\lVert u \rVert < \delta$ and $b \in B$. As in that proof, $f \ne 0$. The supremum of $f(u)$ over $\lVert u \rVert < \delta$ is $\delta \lVert f \rVert$. So $\sup_A f \le c - \delta \lVert f \rVert < c \le \inf_B f$.
 :::
 
+::: lean thm:hahn-separation-strict
+:::
+
 Both conditions of the theorem matter. @fig:hahn-strict shows a case where they hold, and a case of two closed sets where no line separates strictly.
 
 ::: figure fig:hahn-strict {fig=n7-hahn-strict width=0.95}
@@ -63,6 +72,9 @@ Let $A$ be a nonempty closed convex subset of a normed space $X$, and let $x_0 \
 
 ::: proof
 Apply @thm:hahn-separation-strict to $A$ and the compact set $B = \{ x_0 \}$. Each closed half-space that contains $A$ contains the intersection. Conversely, a point $x_0 \notin A$ lies outside the half-space $\{ f \le \sup_A f \}$, which contains $A$.
+:::
+
+::: lean cor:hahn-closed-convex
 :::
 
 ## When separation fails

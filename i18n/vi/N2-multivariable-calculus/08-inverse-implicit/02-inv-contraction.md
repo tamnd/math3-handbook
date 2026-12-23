@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý ánh xạ co trong $\mathbb{R}^n$
 source: content/N2-multivariable-calculus/08-inverse-implicit/02-inv-contraction.md
-source_hash: "0dcc4398"
+source_hash: "3387fe21"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Khi đó $\mathbf{g}$ biến $\bar B$ vào $\bar B$ và là một ánh xạ co c
 Với $\mathbf{x}, \mathbf{y}$ thuộc $\bar B$, đoạn thẳng $[\mathbf{x}, \mathbf{y}]$ nằm trong $\bar B$, vì hình cầu là tập lồi. Bất đẳng thức giá trị trung bình cho $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$. Với $\mathbf{x}$ thuộc $\bar B$,
 $$ \lVert \mathbf{g}(\mathbf{x}) - \mathbf{c} \rVert \le \lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{c}) \rVert + \lVert \mathbf{g}(\mathbf{c}) - \mathbf{c} \rVert \le L r + (1 - L) r = r . $$
 Vậy $\mathbf{g}(\mathbf{x})$ nằm trong $\bar B$. Một hình cầu đóng là một tập đóng, và @thm:contraction-rn cho điểm bất động.
+:::
+
+::: lean prop:inv-derivative-contraction
 :::
 
 Điều kiện thứ hai nói rằng tâm không bị dời đi quá xa. Nếu $\mathbf{g}$ dời tâm đi một đoạn lớn hơn $(1 - L)r$, hình cầu có thể quá nhỏ để chứa điểm bất động.

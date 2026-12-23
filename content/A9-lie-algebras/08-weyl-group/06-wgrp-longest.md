@@ -23,6 +23,9 @@ By the length formula no element of $W$ is longer than $N = \lvert\Phi^+\rvert$.
 The **longest element of the Weyl group** with respect to $\Delta$ is the element $w_0$ of @prop:wgrp-longest.
 :::
 
+::: lean def:wgrp-longest
+:::
+
 It sends the fundamental chamber $C$ to the opposite chamber $-C$. So all $N$ mirrors separate $C$ from $w_0C$, and a gallery of a shortest word of $w_0$ crosses each mirror once.
 
 ## Is it $-1$?

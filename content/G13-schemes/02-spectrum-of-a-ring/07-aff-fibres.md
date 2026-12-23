@@ -37,7 +37,7 @@ The rings are different, but all four have dimension $2$ over the residue field 
 The spectrum of $\mathbb{Z}[i]$ over the spectrum of $\mathbb{Z}$, for the primes up to $29$. The program finds the factors of $x^2 + 1$ modulo $p$. Two dots: $p$ is a product of two Gaussian primes that are not associated, with one of them given. One hollow dot: $p$ is a Gaussian prime, with a residue field of $p^2$ elements. The ringed dot over $2$ is a double point.
 :::
 
-::: proposition prop:aff-fibre-degree (Points counted with their degrees)
+::: proposition prop:aff-fibre-degree (Points counted with their degrees) {lean="none: the proof is long and is left to a later pass"}
 Let $B$ be an $A$-algebra that is a free $A$-module of rank $n$, and let $y \in \operatorname{Spec} A$. The fibre over $y$ has finitely many points $x_1, \dots, x_r$. Its ring is the product of its local rings $F_1, \dots, F_r$ at these points, and
 $$ \sum_{i = 1}^r e_i \, [\kappa(x_i) : \kappa(y)] = n , $$ {#eq:aff-degree}
 where $e_i \ge 1$ is the length of the ring $F_i$ as a module over itself.

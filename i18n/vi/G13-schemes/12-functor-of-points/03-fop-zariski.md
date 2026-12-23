@@ -1,7 +1,7 @@
 ---
 title: "Bó Zariski"
 source: content/G13-schemes/12-functor-of-points/03-fop-zariski.md
-source_hash: "3617cc91"
+source_hash: "8306f248"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Với một lược đồ $T$, xét các cặp $(a, b)$ trong $\Gamma(T, \mathca
 
 Điều kiện thứ hai nói rằng $F$ được phủ bởi các hàm tử của các lược đồ. Muốn vậy ta cần các hàm tử con mở, mà không cần biết trước một không gian nào.
 
-::: definition def:fop-open-subfunctor (Hàm tử con mở)
+::: definition def:fop-open-subfunctor (Hàm tử con mở) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một *hàm tử con* $F' \subseteq F$ cho một tập con $F'(T) \subseteq F(T)$ với mỗi $T$, sao cho $g^\ast$ gửi $F'(T)$ vào $F'(T')$ với mỗi $g : T' \to T$. Nó là một **hàm tử con mở** nếu với mỗi $T$ và mỗi $\xi \in F(T)$ có một tập mở $T_\xi \subseteq T$ với tính chất sau: với mỗi $S$-cấu xạ $g : T' \to T$
 $$ g^\ast\xi \in F'(T') \iff g(T') \subseteq T_\xi . $$ {#eq:fop-open-subfunctor}
 Các hàm tử con mở $F_i$ *phủ* $F$ nếu với mỗi $T$ và $\xi \in F(T)$, các tập mở ứng với các $F_i$ phủ $T$.
@@ -50,7 +50,7 @@ Các hàm tử con mở $F_i$ *phủ* $F$ nếu với mỗi $T$ và $\xi \in F(T
 
 Vậy $T_\xi$ là tập mở lớn nhất mà trên đó $\xi$ nằm trong $F'$, và nó cũng là phép thử cho mọi cấu xạ đến $T$. Với $F = h_X$ và một lược đồ con mở $U \subseteq X$, hàm tử $h_U$ là một hàm tử con mở. Ở đây $\xi$ là một cấu xạ $T \to X$, và $T_\xi = \xi^{-1}(U)$.
 
-::: lemma lem:fop-field-test (Các trường kiểm tra một phủ)
+::: lemma lem:fop-field-test (Các trường kiểm tra một phủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho các $F_i$ là các hàm tử con mở của $F$. Chúng phủ $F$ khi và chỉ khi $F(K) = \bigcup_i F_i(K)$ với mỗi trường $K$ có một cấu xạ $\operatorname{Spec} K \to S$.
 :::
 
@@ -90,7 +90,7 @@ Các phần tử $g_i^\ast\xi_i$ trùng nhau trên các phần giao. Ở đó $g
 
 Tính chất bó chỉ xuất hiện trong những dòng cuối. Không có nó, ta vẫn được một lược đồ $X$ và một ánh xạ $\Psi$. Với hàm tử $P$ của @ex:fop-not-sheaf, các điều kiện “$a$ khả nghịch” và “$b$ khả nghịch” cho hai hàm tử con mở phủ $P$. Mỗi hàm tử con được biểu diễn bởi $\mathbb{A}^1$, với tọa độ $b/a$ hoặc $a/b$. Lược đồ thu được khi dán là $\mathbb{P}^1$, nhưng $\Psi : P(\operatorname{Spec} B) \to \mathbb{P}^1(B)$ không phải là toàn ánh.
 
-::: corollary cor:fop-local-base (Biểu diễn được trên các mảnh của đáy)
+::: corollary cor:fop-local-base (Biểu diễn được trên các mảnh của đáy) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F$ là một bó Zariski trên các $S$-lược đồ và $S = \bigcup_i S_i$ là một phủ mở. Nếu thu hẹp của $F$ lên các $S_i$-lược đồ là biểu diễn được với mỗi $i$ thì $F$ là biểu diễn được.
 :::
 

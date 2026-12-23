@@ -1,7 +1,7 @@
 ---
 title: "Toán tử Hilbert-Schmidt"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/05-cst-hilbert-schmidt.md
-source_hash: "5f0c4aaa"
+source_hash: "4f375cf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Trong mục này $H_1$ và $H_2$ là các không gian Hilbert khả li, nên ch�
 Cho $T \in B(H_1, H_2)$, và cho $(u_n)$ là một hệ trực chuẩn đầy đủ đếm được của $H_1$. Khi đó $T$ được gọi là một **toán tử Hilbert-Schmidt** nếu
 $$ \lVert T \rVert_{\mathrm{HS}}^2 = \sum_n \lVert T u_n \rVert^2 < \infty . $$
 Số $\lVert T \rVert_{\mathrm{HS}} \ge 0$ là chuẩn Hilbert-Schmidt của $T$.
+:::
+
+::: lean def:cst-hilbert-schmidt
 :::
 
 Tổng này không phụ thuộc vào hệ $(u_n)$. Cho $(v_m)$ là một hệ trực chuẩn đầy đủ đếm được của $H_2$. Theo @thm:hilb-parseval, áp dụng hai lần, và vì một chuỗi kép các số hạng $\ge 0$ có thể lấy tổng theo thứ tự nào cũng được,
@@ -38,6 +41,9 @@ Với phần 1, cho $x = \sum_n c_n u_n$ với $c_n = \langle u_n, x \rangle$. D
 Với phần 2, cho $P_N$ là phép chiếu trực giao lên bao tuyến tính của $u_1, \dots, u_N$. Khi đó $T P_N$ có hạng hữu hạn. Toán tử $T - T P_N$ biến $u_n$ thành $0$ khi $n \le N$ và thành $T u_n$ khi $n > N$. Theo phần 1, $\lVert T - T P_N \rVert^2 \le \sum_{n > N} \lVert T u_n \rVert^2 \to 0$. Vậy $T$ compact theo @prop:fred-ideal.
 
 Với phần 3, $T$ compact, nên ta lấy các vectơ riêng $e_n$ của $T^* T$ từ @thm:cst-schmidt, cùng với một hệ trực chuẩn đầy đủ đếm được của $\ker T$. Đây là một hệ trực chuẩn đầy đủ của $H_1$. Khi đó $\lVert T e_n \rVert^2 = s_n^2$, và $T$ bằng $0$ trên $\ker T$. Nếu $T$ tự liên hợp thì $s_n(T) = |\mu_n|$.
+:::
+
+::: lean prop:cst-hs-compact
 :::
 
 Ngược lại, một toán tử compact $T$ với $\sum_n s_n^2 < \infty$ là một toán tử Hilbert-Schmidt, nhờ cùng cơ sở đó.

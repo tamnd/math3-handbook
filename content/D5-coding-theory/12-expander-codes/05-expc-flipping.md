@@ -8,6 +8,9 @@ A binary word $y$ arrives. A check is unsatisfied if the letters of its position
 Let $G$ be a Tanner graph and let $y$ be a binary word. The **bit flipping algorithm** repeats one step: choose a position that has more unsatisfied than satisfied checks, and change its letter in $y$. It stops when no position has this property.
 :::
 
+::: lean def:expc-flipping
+:::
+
 We call a position with more unsatisfied than satisfied checks ready. The definition does not say which ready position to choose. The program keeps a queue.
 
 ::: algorithm alg:expc-flip (Bit flipping with a queue)

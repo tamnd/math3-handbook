@@ -8,10 +8,16 @@ title: Subalgebras and ideals
 A **Lie subalgebra** of a Lie algebra $L$ is a subspace $K$ of $L$ with $[x, y] \in K$ for all $x, y \in K$.
 :::
 
+::: lean def:lalg-subalgebra
+:::
+
 The algebras of Section 1.3 are Lie subalgebras of $\mathfrak{gl}_n$ or $\mathfrak{gl}_{2n}$, and every line $kx$ is one. For subspaces $I$ and $J$ of $L$, we write $[I, J]$ for the span of the brackets $[x, y]$ with $x \in I$ and $y \in J$.
 
 ::: definition def:lalg-ideal (Lie ideal)
 A **Lie ideal** of a Lie algebra $L$ is a subspace $I$ of $L$ with $[x, y] \in I$ for all $x \in L$ and $y \in I$, that is, with $[L, I] \subseteq I$.
+:::
+
+::: lean def:lalg-ideal
 :::
 
 We say ideal for short. Since $[y, x] = -[x, y]$, left and right ideals are the same. Every bracket in $\mathfrak{gl}_n$ has trace $0$, so $\mathfrak{sl}_n$ is an ideal of $\mathfrak{gl}_n$. Section 1.3 showed that $[\mathfrak{b}_n, \mathfrak{b}_n] \subseteq \mathfrak{n}_n$, so $\mathfrak{n}_n$ is an ideal of $\mathfrak{b}_n$. But $\mathfrak{b}_n$ is not an ideal of $\mathfrak{gl}_n$ for $n \ge 2$, since $[E_{21}, E_{11}] = E_{21}$.
@@ -22,6 +28,9 @@ Sums and intersections of ideals are ideals, and so is $[I, J]$ for ideals $I$ a
 Let $I$ be an ideal of a Lie algebra $L$. The **quotient Lie algebra** $L/I$ is the quotient space of @def:quo-quotient-space with the bracket $[x + I, y + I] = [x, y] + I$.
 :::
 
+::: lean def:lalg-quotient
+:::
+
 The bracket is well defined: for $x' = x + a$ and $y' = y + b$ with $a, b \in I$, $[x', y'] = [x, y] + [x, b] + [a, y] + [a, b]$, and the last three terms lie in $I$. The rules of @def:lalg-lie-algebra hold in $L/I$ because they hold in $L$, and the quotient map keeps brackets. A subalgebra is not enough. For $K = kx$ in the algebra with $[x, y] = y$, the elements $0$ and $x$ have the same class, but $[0, y] = 0$ and $[x, y] = y$ do not.
 
 ## The center and the derived algebra
@@ -30,8 +39,14 @@ The bracket is well defined: for $x' = x + a$ and $y' = y + b$ with $a, b \in I$
 The **center of a Lie algebra** $L$ is $Z(L) = \{ z \in L : [z, x] = 0 \text{ for all } x \in L \}$.
 :::
 
+::: lean def:lalg-center
+:::
+
 ::: definition def:lalg-derived-algebra (Derived algebra)
 The **derived algebra** of a Lie algebra $L$ is the subspace $[L, L]$, the span of all brackets $[x, y]$.
+:::
+
+::: lean def:lalg-derived-algebra
 :::
 
 Both are ideals, since $[x, z] = 0 \in Z(L)$ and every bracket lies in $[L, L]$. $L$ is abelian exactly when $Z(L) = L$, and exactly when $[L, L] = 0$. For an ideal $I$, the quotient $L/I$ is abelian exactly when $[L, L] \subseteq I$. So $[L, L]$ is the smallest ideal with an abelian quotient, as the commutator subgroup is for groups.
@@ -54,6 +69,9 @@ When the characteristic of $k$ does not divide $n$, $\mathfrak{gl}_n = \mathfrak
 
 ::: definition def:lalg-simple (Simple Lie algebra)
 A Lie algebra $L$ is a **simple Lie algebra** if it is not abelian and its only ideals are $0$ and $L$.
+:::
+
+::: lean def:lalg-simple
 :::
 
 A simple algebra has $Z(L) = 0$ and $[L, L] = L$, since both are ideals and the other choice would make $L$ abelian. The condition "not abelian" leaves out the algebra of dimension $1$.

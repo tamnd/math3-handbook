@@ -1,7 +1,7 @@
 ---
 title: "Đường cong chính tắc và đường cong phẳng"
 source: content/G6-riemann-surfaces/08-algebraic-curves/06-acrv-canonical.md
-source_hash: "c79db1cc"
+source_hash: "ea5f490f"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,6 +142,9 @@ tức mọi số nguyên $m \geq 0$ trừ $1, 2, 4, 7$. Gọi $\tilde{\mathcal{O
 *Số chiều.* Không gian $\tilde{\mathcal{O}}/\tilde{\mathcal{O}}_8$ có số chiều $8$. Ảnh của $\mathcal{O}$ trong đó được sinh bởi các đơn thức có cấp nhỏ hơn $8$, tức là $1, a, b, a^2$. Các cấp $0, 3, 5, 6$ của chúng khác nhau, nên chúng độc lập. Vậy $\delta_q = 8 - 4 = 4$.
 :::
 
+::: lean prop:acrv-hyperelliptic-closure
+:::
+
 Bậc là $5$, và @eq:acrv-delta-genus cho $6 - 4 = 2$, giống đã biết của $X$. Ở đây $\delta$ là số các *khoảng trống* $1, 2, 4, 7$ trong @eq:acrv-semigroup. Phương trình gần $q$ là $b^3 = a^5 - b^5$, và điểm lùi $b^3 = a^5$ có cùng $\delta$ (@exr:acrv-cusp).
 
 ::: algorithm alg:acrv-genus (Giống của một đường cong phẳng)
@@ -152,6 +155,9 @@ Bậc là $5$, và @eq:acrv-delta-genus cho $6 - 4 = 2$, giống đã biết c�
 1. Đặt $g = (d - 1)(d - 2)/2$.
 2. Với mỗi điểm kỳ dị $q$, trừ $\delta_q$ khỏi $g$.
 3. Nếu $g < 0$, báo lỗi: không có đường cong bất khả quy nào có các dữ liệu này. Nếu không, xuất $g$.
+:::
+
+::: lean alg:acrv-genus
 :::
 
 *Tính đúng đắn.* Đây là @eq:acrv-delta-genus, được chứng minh ở đây cho các đường cong mà mọi điểm kỳ dị đều là điểm nút, và được trích dẫn trong trường hợp tổng quát. Hàm `Genus` trong gói `curves` thực hiện thuật toán này.

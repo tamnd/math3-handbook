@@ -1,7 +1,7 @@
 ---
 title: "Bậc trong không gian xạ ảnh"
 source: content/G7-algebraic-varieties/07-bezout-theorem/07-bzt-degree.md
-source_hash: "999c0cf1"
+source_hash: "6df15bdb"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $S = k[x_0, \dots, x_n]$, và cho $X \subseteq \mathbb{P}^n$ là một đa t
 
 ::: definition def:bzt-hilbert-polynomial (Đa thức Hilbert)
 Đa thức $P_X$ là **đa thức Hilbert của đa tạp xạ ảnh** $X \subseteq \mathbb{P}^n$.
+:::
+
+::: lean def:bzt-hilbert-polynomial
 :::
 
 ::: proposition prop:bzt-hilbert-dimension (Số chiều và hệ số cao nhất) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
@@ -33,6 +36,9 @@ và hạng tử cao nhất là $\delta m^r/r!$. Với $r = 0$ số hạng cuối
 
 ::: definition def:bzt-degree (Bậc)
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh khác rỗng có số chiều $r$. Khi đó **bậc của đa tạp xạ ảnh** $X$ là $\deg X = r!$ nhân với hệ số cao nhất của $P_X$.
+:::
+
+::: lean def:bzt-degree
 :::
 
 ::: example ex:bzt-degrees (Một vài bậc)
@@ -72,6 +78,9 @@ Với $I = I(X)$ mọi $\mu_Z$ là $1$, vì trong địa phương hóa tại m�
 
 ::: definition def:bzt-component-multiplicity (Bội của một thành phần)
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy với $\dim X \ge 1$, và $F$ là một dạng bậc ít nhất $1$ không bằng $0$ trên $X$. Với một thành phần $Z$ của $X \cap V(F)$ cho $i_Z(X, F)$ là độ dài của địa phương hóa của $S/(I(X) + (F))$ tại $I(Z)$.
+:::
+
+::: lean def:bzt-component-multiplicity
 :::
 
 Theo bổ đề nó là một số hữu hạn $\ge 1$. Để tính nó, chọn một điểm $p \in Z$ và một dạng tuyến tính $L$ với $L(p) \ne 0$. Một dạng $H$ bậc $h$ là $(H/L^h)L^h$, và $H/L^h$ là một hàm ở gần $p$. Vậy

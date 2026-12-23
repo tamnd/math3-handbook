@@ -1,7 +1,7 @@
 ---
 title: Diện tích, thể tích và khối lượng
 source: content/N2-multivariable-calculus/10-multiple-integrals/06-mult-mass.md
-source_hash: "7164d4a8"
+source_hash: "fab94364"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Một vật quay quanh một trục chống lại sự thay đổi tốc độ q
 ::: definition def:moment-of-inertia (Mômen quán tính)
 Cho $D$ và $\rho$ như trong @def:centre-of-mass, và cho $r(\mathbf{x})$ là khoảng cách từ $\mathbf{x}$ tới một đường thẳng cố định, gọi là trục. **Mômen quán tính** của $D$ đối với trục là
 $$ I = \int_D r(\mathbf{x})^2 \, \rho(\mathbf{x}) \, d\mathbf{x} . $$
+:::
+
+::: lean def:moment-of-inertia
 :::
 
 Với một tấm trong mặt phẳng $xy$ và trục đi qua gốc tọa độ vuông góc với tấm, $r^2 = x^2 + y^2$.

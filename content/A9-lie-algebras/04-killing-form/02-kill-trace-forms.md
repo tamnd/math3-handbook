@@ -11,6 +11,9 @@ Let $V$ be a module over a Lie algebra $L$. The **trace form** of $V$ is the bil
 $$ \beta_V(x, y) = \operatorname{tr}(x_V y_V) . $$
 :::
 
+::: lean def:kill-trace-form
+:::
+
 It is symmetric, since $\operatorname{tr}(ab) = \operatorname{tr}(ba)$. For an algebra of matrices $L \subseteq \mathfrak{gl}_n$ and the natural module $k^n$, it is $\operatorname{tr}(xy)$.
 
 ::: definition def:kill-killing-form (Killing form)
@@ -19,11 +22,17 @@ $$ \kappa(x, y) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) \qq
 We write $\kappa_L$ when more than one Lie algebra is in play.
 :::
 
+::: lean def:kill-killing-form
+:::
+
 ## Invariance
 
 ::: definition def:kill-invariant (Invariant bilinear form)
 A bilinear form $(\ ,\ )$ on a Lie algebra $L$ is an **invariant bilinear form** when
 $$ ([x, y], z) = (x, [y, z]) \qquad \text{for all } x, y, z \in L . $$
+:::
+
+::: lean def:kill-invariant
 :::
 
 Write $[x, y] = -[y, x]$ on the left side. Then the rule reads
@@ -38,6 +47,9 @@ For every module $V$ over $L$, the trace form $\beta_V$ is a symmetric invariant
 Write $a = x_V$, $b = y_V$ and $c = z_V$. Since $\rho$ is a homomorphism, $[x, y]_V = ab - ba$ and $[y, z]_V = bc - cb$. So
 $$ \beta_V([x, y], z) = \operatorname{tr}(abc) - \operatorname{tr}(bac), \qquad \beta_V(x, [y, z]) = \operatorname{tr}(abc) - \operatorname{tr}(acb) . $$
 Move the factor $b$ from the front of $bac$ to the end: $\operatorname{tr}(bac) = \operatorname{tr}(acb)$. So the two sides are equal. The symmetry was shown above.
+:::
+
+::: lean prop:kill-invariant
 :::
 
 Invariance finds values of $\kappa$ without traces. On $\mathfrak{sl}_2$ in characteristic $0$, @eq:kill-skew with $y = h$ gives $4\kappa(e, e) = 0$. Also $\kappa(h, h) = \kappa([e, f], h) = \kappa(e, [f, h]) = 2\kappa(e, f)$. @exr:kill-invariant finds every invariant form on $\mathfrak{sl}_2$ in this way.
@@ -56,6 +68,9 @@ Let $(\ ,\ )$ be a symmetric invariant bilinear form on $L$, and let $I$ be an i
 Let $x \in I^{\perp}$, $y \in L$ and $u \in I$. Then $([x, y], u) = (x, [y, u]) = 0$, since $[y, u] \in I$. So $[x, y] \in I^{\perp}$. For $I = L$ this is the claim on the radical.
 :::
 
+::: lean prop:kill-perp-ideal
+:::
+
 An ideal can meet its orthogonal space: for $\kappa$ on $\mathfrak{b}_2$, the ideal $I = \operatorname{rad} \kappa$ has $I^{\perp} = \mathfrak{b}_2$. @fig:kill-perp shows an ideal of $\mathfrak{gl}_2$ that does not meet its orthogonal space.
 
 ::: figure fig:kill-perp {fig=a9-kill-perp width=0.5}
@@ -70,6 +85,9 @@ Let $I$ be an ideal of $L$. Then $\kappa_I(x, y) = \kappa_L(x, y)$ for all $x, y
 
 ::: proof
 Take a basis of $I$ and extend it to a basis of $L$. For $x, y \in I$, the map $\varphi = \operatorname{ad}_L x \operatorname{ad}_L y$ sends $L$ into $I$, since $[x, L] \subseteq I$. So the matrix of $\varphi$ has zero rows below the rows of $I$, and its trace is the trace of the restriction $\varphi|_I$. That restriction is $\operatorname{ad}_I x \operatorname{ad}_I y$, whose trace is $\kappa_I(x, y)$.
+:::
+
+::: lean prop:kill-ideal-restriction
 :::
 
 ::: pitfall

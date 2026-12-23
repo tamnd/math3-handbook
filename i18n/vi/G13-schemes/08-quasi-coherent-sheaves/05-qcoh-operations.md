@@ -1,14 +1,14 @@
 ---
 title: "Những gì vẫn tựa mạch lạc"
 source: content/G13-schemes/08-quasi-coherent-sheaves/05-qcoh-operations.md
-source_hash: "136a2ba7"
+source_hash: "c07282bf"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các phép toán trên một lược đồ
 
-::: proposition prop:qcoh-operations (Các phép toán với các bó tựa mạch lạc)
+::: proposition prop:qcoh-operations (Các phép toán với các bó tựa mạch lạc) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ.
 
 1. Hạt nhân, ảnh và đối hạt nhân của một cấu xạ các bó tựa mạch lạc là tựa mạch lạc. Các tổng trực tiếp và tích tensor của hai bó tựa mạch lạc cũng vậy.
@@ -26,7 +26,7 @@ Bó $\mathcal{H}om(\mathcal{F}, \mathcal{G})$ cần một điều kiện trên $
 
 Với ảnh trực tiếp, ta phải tính các lát cắt trên các tập mở không afin.
 
-::: theorem thm:qcoh-direct-image (Ảnh trực tiếp)
+::: theorem thm:qcoh-direct-image (Ảnh trực tiếp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to Y$ là một cấu xạ tựa compact và tựa tách, và $\mathcal{F}$ là một bó tựa mạch lạc trên $X$. Khi đó $f_\ast\mathcal{F}$ là tựa mạch lạc. Với một tập mở afin $V$ của $Y$, bó $(f_\ast\mathcal{F})|_V$ liên kết với $\mathcal{O}_Y(V)$-môđun $\Gamma(f^{-1}(V), \mathcal{F})$.
 :::
 
@@ -54,11 +54,11 @@ Một bó hạng $1$ trên một phủ kép $X$ của một đường thẳng, v
 
 ## Các bó mạch lạc
 
-::: definition def:qcoh-finite-type (Bó kiểu hữu hạn)
+::: definition def:qcoh-finite-type (Bó kiểu hữu hạn) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một $\mathcal{O}_X$-môđun $\mathcal{F}$ là *kiểu hữu hạn* nếu mỗi điểm có một lân cận mở $U$ với một cấu xạ toàn ánh $\mathcal{O}_U^n \to \mathcal{F}|_U$ với một $n$ hữu hạn nào đó. Nó là *trình bày hữu hạn* nếu mỗi điểm có một $U$ với một dãy khớp $\mathcal{O}_U^m \to \mathcal{O}_U^n \to \mathcal{F}|_U \to 0$ với $m$ và $n$ hữu hạn.
 :::
 
-::: proposition prop:qcoh-finite-type (Kiểu hữu hạn trên các tập afin)
+::: proposition prop:qcoh-finite-type (Kiểu hữu hạn trên các tập afin) {lean="none: phát biểu dùng các bó kiểu hữu hạn, mà thư viện này chưa phát biểu"}
 Một bó tựa mạch lạc $\mathcal{F}$ trên một lược đồ $X$ là kiểu hữu hạn đúng khi $\mathcal{O}_X(U)$-môđun $\Gamma(U, \mathcal{F})$ là hữu hạn sinh với mỗi tập mở afin $U$.
 :::
 
@@ -68,7 +68,7 @@ Nếu các môđun là hữu hạn sinh thì $\mathcal{F}$ là kiểu hữu hạ
 Bây giờ cho $\mathcal{F}$ là kiểu hữu hạn. Mỗi điểm có một lân cận afin $U$ với một cấu xạ toàn ánh $\mathcal{O}_U^n \to \mathcal{F}|_U$. Theo @cor:qcoh-sections-exact, ánh xạ trên các lát cắt trên $U$ là toàn ánh. Vậy các tập $U$ thỏa mãn điều kiện, và chúng phủ $X$.
 :::
 
-::: definition def:qcoh-coherent (Bó mạch lạc)
+::: definition def:qcoh-coherent (Bó mạch lạc) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $X$ là một lược đồ Noether địa phương. Một **bó mạch lạc** trên $X$ là một bó tựa mạch lạc kiểu hữu hạn.
 :::
 
@@ -86,7 +86,7 @@ Với các lược đồ không afin, @lem:qcoh-affine-extension cũng có một
 
 Cho $\mathcal{L}$ là tự do địa phương hạng $1$ trên một lược đồ $X$, và $f \in \Gamma(X, \mathcal{L})$. Gọi $X_f$ là tập các điểm $x$ mà tại đó mầm $f_x$ sinh ra $\mathcal{L}_x$. Nếu $\mathcal{L}|_U = \mathcal{O}_U e$ và $f = f_0 e$ thì $X_f \cap U = U_{f_0}$. Vậy $X_f$ là mở. Ta viết $\mathcal{L}^n$ cho tích tensor của $n$ bản sao của $\mathcal{L}$, và $f^n \in \Gamma(X, \mathcal{L}^n)$ cho tích của $n$ nhân tử $f$.
 
-::: lemma lem:qcoh-extend (Mở rộng các lát cắt)
+::: lemma lem:qcoh-extend (Mở rộng các lát cắt) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ, $\mathcal{L}$ là tự do địa phương hạng $1$ trên $X$, $f \in \Gamma(X, \mathcal{L})$, và $\mathcal{F}$ là tựa mạch lạc trên $X$.
 
 1. Cho $X$ là tựa compact, và cho $s \in \Gamma(X, \mathcal{F})$ với $s|_{X_f} = 0$. Khi đó $s \otimes f^n = 0$ trong $\Gamma(X, \mathcal{F} \otimes \mathcal{L}^n)$ với một $n$ nào đó.
@@ -104,7 +104,7 @@ Phủ $X$ bởi hữu hạn tập mở afin $U_i$ sao cho $\mathcal{L}|_{U_i}$ c
 
 Trên một lược đồ afin, mỗi môđun là hợp của các môđun con hữu hạn sinh của nó. Với các lược đồ, ta giả thiết điều kiện Noether.
 
-::: proposition prop:qcoh-extend-coherent (Mở rộng các bó mạch lạc)
+::: proposition prop:qcoh-extend-coherent (Mở rộng các bó mạch lạc) {lean="none: phát biểu dùng các bó nhất quán, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ Noether và $U$ là một lược đồ con mở.
 
 1. Cho $\mathcal{G}$ là tựa mạch lạc trên $X$ và $\mathcal{E} \subseteq \mathcal{G}|_U$ là một môđun con mạch lạc. Khi đó có một môđun con mạch lạc $\mathcal{F} \subseteq \mathcal{G}$ với $\mathcal{F}|_U = \mathcal{E}$.

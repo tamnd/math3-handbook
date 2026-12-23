@@ -1,7 +1,7 @@
 ---
 title: "$C^*$-đại số"
 source: content/N7-functional-analysis/11-banach-algebras/05-gelf-c-star.md
-source_hash: "099c2e3e"
+source_hash: "d4db8398"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một phép đối hợp trên một đại số Banach có đơn vị $A$ là m
 $$ (a + b)^* = a^* + b^* , \quad (z a)^* = \overline{z} \, a^* , \quad (a b)^* = b^* a^* , \quad a^{**} = a $$
 với mọi $a, b \in A$ và $z \in \mathbb{C}$. Một đại số Banach có đơn vị cùng một phép đối hợp thỏa mãn $\lVert a^* \rVert = \lVert a \rVert$ với mỗi $a$ được gọi là một **đại số Banach có phép đối hợp**. Một đại số Banach có phép đối hợp được gọi là một **C*-đại số** nếu trong nó
 $$ \lVert a^* a \rVert = \lVert a \rVert^2 \qquad (a \in A) . $$ {#eq:gelf-c-star}
+:::
+
+::: lean def:gelf-c-star
 :::
 
 Một phần tử $a$ được gọi là tự liên hợp nếu $a^* = a$, chuẩn tắc nếu $a^* a = a a^*$, và unita nếu $a^* a = a a^* = 1$. Phần tử đơn vị là tự liên hợp, vì $1^*$ cũng là một phần tử đơn vị: $1^* a = (a^* 1)^* = a$, và theo cùng cách đó $a 1^* = a$. Mỗi $a$ có dạng $a = h + i k$ với các phần tử tự liên hợp
@@ -49,6 +52,9 @@ $$ \lVert a^{2^k} \rVert^2 = \lVert (a^* a)^{2^k} \rVert = \lVert a^* a \rVert^{
 Dọc theo $n = 2^k$, @prop:gelf-radius cho $r(a) = \lVert a \rVert$.
 :::
 
+::: lean prop:gelf-self-adjoint-real
+:::
+
 Phần 2 cho thấy chuẩn của một C*-đại số được xác định bởi cấu trúc đại số của nó: $\lVert a \rVert^2 = \lVert a^* a \rVert = r(a^* a)$, và bán kính phổ chỉ dùng các tích và các nghịch đảo.
 
 ## Định lý Stone-Weierstrass cho hàm phức
@@ -61,6 +67,9 @@ Cho $K$ là một không gian Hausdorff compact, và cho $\mathcal{B}$ là một
 
 ::: proof
 Cho $\mathcal{B}_{\mathbb{R}}$ là tập các hàm thực trong $\mathcal{B}$. Nó là một đại số con thực của $C(K)$ thực, và nó chứa các hằng số thực. Với $f \in \mathcal{B}$, các hàm $\operatorname{Re} f = \frac12 (f + \overline{f})$ và $\operatorname{Im} f = \operatorname{Re}(- i f)$ nằm trong $\mathcal{B}_{\mathbb{R}}$. Nếu $f(s) \ne f(t)$, thì $\operatorname{Re} f$ hoặc $\operatorname{Im} f$ nhận các giá trị khác nhau tại $s$ và $t$. Vậy $\mathcal{B}_{\mathbb{R}}$ tách điểm, và nó trù mật trong $C(K)$ thực theo @thm:wtop-de-branges. Cho $g \in C(K)$ và $\varepsilon > 0$. Lấy $u, v \in \mathcal{B}_{\mathbb{R}}$ với $\lVert \operatorname{Re} g - u \rVert_\infty < \varepsilon$ và $\lVert \operatorname{Im} g - v \rVert_\infty < \varepsilon$. Khi đó $u + i v \in \mathcal{B}$ và $\lVert g - (u + i v) \rVert_\infty < 2 \varepsilon$.
+:::
+
+::: lean lem:gelf-complex-sw
 :::
 
 Bổ đề sai nếu bỏ tính tự liên hợp. Đại số đĩa chứa các hàm hằng và tách các điểm của $\overline{\mathbb{D}}$, vì nó chứa $u(z) = z$. Nó đóng, và nó không phải là toàn bộ $C(\overline{\mathbb{D}})$ (theo cùng phương pháp như trong @exr:gelf-not-dense).
@@ -77,6 +86,9 @@ Cho $A$ là một C*-đại số giao hoán có đơn vị. Khi đó biến đ�
 Trước hết, $\varphi(a^*) = \overline{\varphi(a)}$ với mỗi đặc trưng $\varphi$. Viết $a = h + i k$ với $h, k$ tự liên hợp. Theo @lem:gelf-character-norm và phần 1 của @prop:gelf-self-adjoint-real, $\varphi(h) \in \sigma(h) \subseteq \mathbb{R}$, và $\varphi(k)$ cũng thực. Vậy $\varphi(a^*) = \varphi(h - i k) = \varphi(h) - i \varphi(k) = \overline{\varphi(a)}$. Đây chính là $\widehat{a^*} = \overline{\hat{a}}$.
 
 Mỗi phần tử của $A$ đều chuẩn tắc, vì $A$ giao hoán. Theo phần 3 của @thm:gelf-transform và phần 2 của @prop:gelf-self-adjoint-real, $\lVert \hat{a} \rVert_\infty = r(a) = \lVert a \rVert$. Vậy biến đổi bảo toàn chuẩn, và nó là đơn ánh. Ảnh $\mathcal{B}$ của nó đầy đủ, nên nó đóng trong $C(\Delta(A))$. Theo phần 1 của @thm:gelf-transform và bước thứ nhất, $\mathcal{B}$ là một đại số con tự liên hợp chứa các hàm hằng. Nó tách điểm: nếu $\varphi \ne \psi$, thì $\hat{a}(\varphi) = \varphi(a) \ne \psi(a) = \hat{a}(\psi)$ với một $a$ nào đó. Theo @lem:gelf-complex-sw, $\mathcal{B}$ trù mật, nên $\mathcal{B} = C(\Delta(A))$.
+:::
+
+::: lean thm:gelf-naimark
 :::
 
 Định lý cho chiều ngược lại của ví dụ 3. Mỗi C*-đại số giao hoán có đơn vị là $C(K)$ với một không gian Hausdorff compact $K$, và $K = \Delta(A)$ được xác định bởi đại số, theo @prop:gelf-ck-characters.

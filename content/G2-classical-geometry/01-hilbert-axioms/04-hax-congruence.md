@@ -41,7 +41,7 @@ Apply SAS to the triangle $ABC$ and the same triangle read as $ACB$. We have $AB
 
 Euclid's proof of this theorem, Proposition I.5, needs extra lines and more triangles. The proof above compares the triangle with itself.
 
-::: theorem thm:hax-asa (ASA)
+::: theorem thm:hax-asa (ASA) {lean="none: the proof is long and is left to a later pass"}
 If $\angle BAC \cong \angle EDF$, $AB \cong DE$ and $\angle ABC \cong \angle DEF$, then the triangles $ABC$ and $DEF$ are congruent.
 :::
 
@@ -49,7 +49,7 @@ If $\angle BAC \cong \angle EDF$, $AB \cong DE$ and $\angle ABC \cong \angle DEF
 By C1 there is a point $F'$ on the ray from $D$ through $F$ with $DF' \cong AC$. The triangles $ABC$ and $DEF'$ satisfy SAS, since $\angle EDF'$ is the angle $\angle EDF$. So $\angle DEF' \cong \angle ABC \cong \angle DEF$. The points $F$ and $F'$ are on the same side of the line $DE$, because they lie on one ray from $D$. By the uniqueness in C4, the rays from $E$ through $F$ and through $F'$ are equal. So $F'$ is on the line $EF$ and on the line $DF$. These lines meet only at $F$, so $F' = F$, and $DF \cong AC$. Now SAS gives the rest.
 :::
 
-::: theorem thm:hax-sss (SSS)
+::: theorem thm:hax-sss (SSS) {lean="none: the proof is long and is left to a later pass"}
 If $AB \cong DE$, $BC \cong EF$ and $CA \cong FD$, then the triangles $ABC$ and $DEF$ are congruent.
 :::
 
@@ -63,7 +63,7 @@ The triangles $ACG$ and $BCG$ are isosceles, so @thm:hax-isosceles gives $\angle
 
 Let $ABC$ be a triangle and let $D$ be a point with $C$ between $B$ and $D$. The angle $\angle ACD$ is an exterior angle of the triangle, and the angles at $A$ and $B$ are its remote interior angles.
 
-::: theorem thm:hax-exterior-angle (Exterior angle theorem)
+::: theorem thm:hax-exterior-angle (Exterior angle theorem) {lean="none: the proof is long and is left to a later pass"}
 An exterior angle of a triangle is greater than each of its remote interior angles.
 :::
 
@@ -75,7 +75,7 @@ The point $F$ is in the interior of $\angle ACD$. It is on the side of the line 
 
 The [exterior angle theorem]{.idx} is Euclid's Proposition I.16, and his proof is the one above. It does not use the fifth postulate. It has two consequences that we use often.
 
-::: proposition prop:hax-alternate-angles (Alternate angles)
+::: proposition prop:hax-alternate-angles (Alternate angles) {lean="none: the proof needs the exterior angle theorem, which this library has not stated yet"}
 Let a line $t$ meet the lines $\ell$ and $m$ at the distinct points $P$ and $Q$. If the alternate angles that $t$ makes with $\ell$ and $m$ are congruent, then $\ell \parallel m$. So through each point not on a line there is a line parallel to it.
 :::
 
@@ -83,7 +83,7 @@ Let a line $t$ meet the lines $\ell$ and $m$ at the distinct points $P$ and $Q$.
 If $\ell$ and $m$ met at a point $R$, then $PQR$ would be a triangle in which one of the two alternate angles is an exterior angle and the other is a remote interior angle. They are congruent, and this contradicts @thm:hax-exterior-angle. For the second claim, let $P$ be off $\ell$ and $Q$ a point of $\ell$. By C4 we can copy at $P$, on the other side of the line $PQ$, the angle that $\ell$ makes with $PQ$, and the new line is parallel to $\ell$.
 :::
 
-::: proposition prop:hax-two-angles (Two angles of a triangle)
+::: proposition prop:hax-two-angles (Two angles of a triangle) {lean="none: the proof needs the exterior angle theorem, which this library has not stated yet"}
 Each angle of a triangle is smaller than the supplement of each other angle. In particular, a triangle has at most one right angle.
 :::
 

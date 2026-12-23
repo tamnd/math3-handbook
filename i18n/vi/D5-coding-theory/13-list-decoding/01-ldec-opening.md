@@ -1,7 +1,7 @@
 ---
 title: "Nhiều lỗi hơn một nửa khoảng cách"
 source: content/D5-coding-theory/13-list-decoding/01-ldec-opening.md
-source_hash: "a678dbfb"
+source_hash: "3b820a9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,11 +14,17 @@ trong đó $j$ đếm các chữ cái trùng khớp. Vậy một danh sách gồ
 Cho $C \subseteq A^n$ là một mã. Giả sử một bộ giải mã ánh xạ mỗi từ $y \in A^n$ tới một tập hữu hạn các từ mã, trong đó tập rỗng là một thất bại. **Bán kính giải mã** của nó là số $e \le n$ lớn nhất có tính chất sau: với mọi $c \in C$ và mọi $y$ với $d(y, c) \le e$, câu trả lời cho $y$ chứa $c$.
 :::
 
+::: lean def:ldec-radius
+:::
+
 Phép giải mã khoảng cách giới hạn với bán kính $t < n$ có bán kính giải mã $t$. Một bộ giải mã mà mỗi câu trả lời có nhiều nhất một phần tử thì không thể vượt quá bán kính giải mã duy nhất.
 
 ::: definition def:ldec-list-decodable (Giải mã danh sách)
 Phép **giải mã danh sách** một mã $C$ với bán kính $e$ ánh xạ một từ $y$ tới danh sách mọi từ mã trong quả cầu $B(y, e)$. Cho $0 \le \rho \le 1$, và cho $L \ge 1$ là một số nguyên. Một mã $C \subseteq A^n$ là một **mã giải mã được theo danh sách** $(\rho, L)$ nếu
 $$ |C \cap B(y, \lfloor \rho n \rfloor)| \le L \qquad \text{với mọi } y \in A^n . $$ {#eq:ldec-list-decodable}
+:::
+
+::: lean def:ldec-list-decodable
 :::
 
 Với $L = 1$, đây là phép giải mã duy nhất khi có tới $\lfloor \rho n \rfloor$ lỗi. Mọi mã đều giải mã được theo danh sách $(1, |C|)$, nên định nghĩa này chỉ hữu ích khi $L$ nhỏ.

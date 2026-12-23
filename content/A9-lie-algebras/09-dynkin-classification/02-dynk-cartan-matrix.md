@@ -10,6 +10,9 @@ A base has $n$ vectors, and we put their pairings in a square matrix.
 Let $\alpha_1, \dots, \alpha_n$ be the elements of a base $\Delta$ of $\Phi$, in a fixed order. The **Cartan matrix** of the base is the matrix $C = (c_{ij})$ with $c_{ij} = \langle\alpha_i, \alpha_j\rangle$.
 :::
 
+::: lean def:dynk-cartan-matrix
+:::
+
 The first index is the root in the linear place. The second one is the root by whose squared length we divide:
 $$ c_{ij} = \frac{2(\alpha_i, \alpha_j)}{(\alpha_j, \alpha_j)}, \qquad s_{\alpha_j}(\alpha_i) = \alpha_i - c_{ij}\alpha_j . $$ {#eq:dynk-entry}
 This is the convention of Bourbaki and Humphreys. Some books use the transposed matrix.
@@ -80,6 +83,9 @@ By part 2 of @prop:rsys-add-simple, every positive root of height $h + 1$ is $\b
 *All roots and their pairings.* The induction shows that $f$ maps the positive roots of $\Phi$ onto those of $\Phi'$. With the negatives we get $f(\Phi) = \Phi'$. Let $\alpha, \beta \in \Phi$. If $\beta = \pm\alpha$, then $\langle\beta, \alpha\rangle = \pm2 = \langle f(\beta), f(\alpha)\rangle$. Otherwise $\langle\beta, \alpha\rangle = r - q$ by @prop:rsys-strings. Since $f(\beta + i\alpha) = f(\beta) + if(\alpha)$ and $f(\Phi) = \Phi'$, the two strings have the same $r$ and the same $q$. So the pairings agree.
 :::
 
+::: lean thm:dynk-cartan-determines
+:::
+
 The proof is also a method: it finds all positive roots from the matrix, one height after the other. The converse is easy. An isomorphism $f$ sends a base to a base with the same Cartan matrix, since it keeps the pairings.
 
 ## The determinant
@@ -105,6 +111,9 @@ The empty matrix has the determinant $1$.
 For $A_n$ the numbers $a_n = \det C$ satisfy $a_0 = 1$, $a_1 = 2$ and $a_n = 2a_{n-1} - a_{n-2}$, so $a_n = n + 1$. For $B_n$ and $C_n$ remove the last vertex. The rest is $A_{n-1}$, and $2n - 2(n - 1) = 2$. For $D_n$ remove the vertex $n$, which is joined to $n - 2$. The rest is $A_{n-1}$. Without $n - 2$ too, the rest is $A_{n-3}$ and the single vertex $n - 1$. We get $2n - (n - 2) \cdot 2 = 4$.
 
 For the types E remove the last vertex and then the one before. The vertices $1, \dots, 5$ of $E_6$ form a diagram $D_5$ with the determinant $4$, and the vertices $1, \dots, 4$ form $A_4$ with the determinant $5$. So $E_6$ gives $2 \cdot 4 - 5 = 3$, $E_7$ gives $2 \cdot 3 - 4 = 2$, and $E_8$ gives $2 \cdot 2 - 3 = 1$. For $F_4$ remove the vertex $4$. The rest is $B_3$, and without the vertex $3$ it is $A_2$. So the determinant is $2 \cdot 2 - 3 = 1$. For $G_2$ it is $4 - 3 = 1$.
+:::
+
+::: lean prop:dynk-det
 :::
 
 The step from $E_7$ to $E_8$ shows why the series stops. If we append one more vertex to the long arm of $E_8$, the determinant is $2 \cdot 1 - 2 = 0$. So this matrix is not a Cartan matrix, and the same recursion gives negative numbers after it.

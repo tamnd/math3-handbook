@@ -1,0 +1,9 @@
+title: "Kỳ vọng có điều kiện và phân tích ergodic"
+budget: 25
+concepts: [conditional-measures, ergodic-decomposition, relatively-independent-joining, disjoint-systems, conditional-scalar-product]
+figures: [n16-edc-opening, n16-edc-expectation, n16-edc-fibers, n16-edc-simplex, n16-edc-coins, n16-edc-relative, n16-edc-disjoint, n16-edc-components, n16-edc-histogram]
+sources: [delarue2006, einsiedler2011, furstenberg1967, furstenberg1981, glasner2003, mathlib2026, oxtoby1952, phelps2001, rokhlin1949, vonneumann1932b, walters1982]
+source: content/N16-ergodic-theory/10-ergodic-decomposition/chapter.yaml
+source_hash: "b8879510"
+translator: agent
+reviewed_by: ""

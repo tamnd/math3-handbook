@@ -1,7 +1,7 @@
 ---
 title: "Nhân tử Fourier và phương trình eliptic"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/05-fpde-multipliers.md
-source_hash: "1278b34f"
+source_hash: "6ea1e187"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $m$ là một hàm trên $\mathbb{R}^n$. Toán tử $T_m$ đưa $u$ đến b
 2. Nếu $m$ bị chặn và đo được, thì $T_m$ tác động trên $L^2(\mathbb{R}^n)$, với phép biến đổi $\mathcal{F}$.
 
 Hàm $m$ là một **nhân tử Fourier**, và $T_m$ là toán tử với nhân tử $m$.
+:::
+
+::: lean def:fpde-multiplier
 :::
 
 Nếu cả hai trường hợp áp dụng được cho $m$, chúng trùng nhau trên $L^2(\mathbb{R}^n)$ theo @thm:tdis-l2-restriction. Trong cả hai trường hợp $T_m T_k = T_{mk}$, nên các toán tử này giao hoán. Trong trường hợp thứ hai định lý Plancherel cho $\lVert T_m f \rVert_2 \le \lVert m \rVert_\infty \lVert f \rVert_2$, và @exr:fpde-multiplier-norm chứng tỏ rằng $\lVert m \rVert_\infty$ là chuẩn của $T_m$.
@@ -32,6 +35,9 @@ Ba nhân tử trên đường thẳng tại thời điểm $0.1$: nhiệt, $e^{-
 
 ::: proof
 Phần 2 là quy tắc cho các đạo hàm (@prop:tdis-rules), và phần 1 là trường hợp $\sum_j (2\pi i \xi_j)^2 = -4\pi^2 |\xi|^2$.
+:::
+
+::: lean prop:fpde-laplacian-multiplier
 :::
 
 ## Một phương trình eliptic

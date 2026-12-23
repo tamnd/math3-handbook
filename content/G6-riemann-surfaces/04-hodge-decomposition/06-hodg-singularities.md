@@ -40,8 +40,14 @@ The real part $\operatorname{Re} v$ in part 1 with $n = 1$ is a harmonic functio
 A **differential of the second kind** on a Riemann surface is a meromorphic differential that has at least one pole and whose residues are all $0$.
 :::
 
+::: lean def:hodg-second-kind
+:::
+
 ::: definition def:hodg-third-kind (Differential of the third kind)
 A **differential of the third kind** on a Riemann surface is a meromorphic differential with at least one residue that is not $0$.
+:::
+
+::: lean def:hodg-third-kind
 :::
 
 Holomorphic differentials are the first kind (@exr:sdf-three-kinds). The theorem gives, for each $p$ and $n \ge 1$, a differential of the second kind with the principal part $dz/z^{n+1}$ at $p$, namely $- \sigma / n$. On a compact surface two differentials with the same poles and principal parts differ by an element of $\Omega(X)$. So each of these differentials is unique up to $g$ parameters.

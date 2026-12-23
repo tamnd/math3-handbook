@@ -1,14 +1,14 @@
 ---
 title: Phân loại Euclid
 source: content/G2-classical-geometry/06-conics-quadrics/03-cnq-euclidean.md
-source_hash: "7da0bc2b"
+source_hash: "d0686ec1"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong @ex:sym-ellipse của A1, một phép quay biến $5x^2 + 4xy + 2y^2 = 6$ thành một elip không có số hạng $xy$. Ở đó cônic có tâm tại $0$. Bây giờ ta cho phép các số hạng tuyến tính. Một phép đẳng cự của mặt phẳng là $x \mapsto R x + t$ với một ma trận trực giao $R$ (@thm:ipl-affine). Nó đổi các ma trận của một cônic theo @eq:cnq-change với $M = R$.
 
-::: theorem thm:cnq-euclidean-normal-form (Dạng chuẩn Euclid)
+::: theorem thm:cnq-euclidean-normal-form (Dạng chuẩn Euclid) {lean="none: chứng minh cần định lý phổ cho ma trận đối xứng, và chứng minh này dài"}
 Với mỗi cônic $q$ có một phép đẳng cự, sau khi nhân với một thừa số khác không, đưa $q$ về một trong các cônic sau, với $a \ge b > 0$ và $p > 0$.
 
 | Dạng chuẩn | Tên | Dạng chuẩn | Tên |
@@ -48,7 +48,7 @@ Dạng chuẩn Euclid. (a) Elip $5x^2 + 4xy + 8y^2 - 18x - 36y + 9 = 0$ của @e
 
 Dạng chuẩn của một cônic là duy nhất. Để chứng minh điều này, ta tìm các số mà một phép đẳng cự không làm thay đổi.
 
-::: proposition prop:cnq-invariants (Các bất biến của một cônic)
+::: proposition prop:cnq-invariants (Các bất biến của một cônic) {lean="none: chứng minh cần dạng chuẩn Euclid, mà thư viện này chưa phát biểu"}
 Qua một phép đẳng cự, các số $\operatorname{tr} A$, $\det A$ và $\det \hat A$ không thay đổi. Qua $q \mapsto \lambda q$ chúng được nhân với $\lambda$, $\lambda^2$ và $\lambda^3$. Đặc biệt:
 
 1. Nếu $\det A \ne 0$, dạng chuẩn là $\lambda_1 x^2 + \lambda_2 y^2 + k$, trong đó $\lambda_1$, $\lambda_2$ là các nghiệm của $\lambda^2 - (\operatorname{tr} A) \lambda + \det A$ và $k = \det \hat A / \det A$.

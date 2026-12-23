@@ -56,6 +56,9 @@ At $a = 0$ and $a = 1$ both sides are $0$. Integrate the bound over $a \in [0, 1
 3. Let $(f_n)$ be a Cauchy sequence in $H_0^1$. Then $(f_n')$ is a Cauchy sequence in $L^2[0, 1]$, and it has a limit $g$ by @thm:lsp-riesz-fischer. Since $L^2[0, 1] \subseteq L^1[0, 1]$, we can put $f(x) = \int_0^x g$. Cauchy-Schwarz gives $|f_n(x) - f(x)| \le \int_0^1 |f_n' - g| \le \lVert f_n' - g \rVert_2$, so $f_n \to f$ uniformly, and $f(1) = \lim f_n(1) = 0$. By @thm:ldiff-ftc, $f$ is absolutely continuous with $f' = g$ almost everywhere. So $f \in H_0^1$, and $\lVert f_n - f \rVert = \lVert f_n' - g \rVert_2 \to 0$.
 :::
 
+::: lean prop:hilb-h01
+:::
+
 The point bound in part 2 is the best one: @sec:hilb-riesz finds, for each $a$, a function with equality.
 
 ## From $\mathbb{C}^n$ to infinite dimension

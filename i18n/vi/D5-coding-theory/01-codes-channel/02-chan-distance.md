@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách và trọng số"
 source: content/D5-coding-theory/01-codes-channel/02-chan-distance.md
-source_hash: "df2ecebd"
+source_hash: "a8d8942b"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Với phần 3, cho $i \in D(x, z)$. Nếu $x_i = y_i$ và $y_i = z_i$ thì $x_i
 $$ d(x, z) \le |D(x, y) \cup D(y, z)| \le |D(x, y)| + |D(y, z)| = d(x, y) + d(y, z) . $$
 :::
 
+::: lean prop:chan-metric
+:::
+
 Một khoảng cách có ba tính chất này được gọi là một mêtric, và một tập cùng với một mêtric được gọi là một không gian mêtric. Vậy $A^n$ với khoảng cách Hamming là một không gian mêtric có $q^n$ điểm. Phần 3 là bất đẳng thức tam giác. N3 (Giải tích thực) dùng cùng mêtric này làm một ví dụ.
 
 [[hypercube-graph|Siêu lập phương]] $Q_n$ của D1 có các đỉnh là các từ nhị phân độ dài $n$, với một cạnh giữa hai từ khác nhau ở một vị trí.
@@ -45,6 +48,9 @@ Trên một trường ta có thể trừ các từ, và khoảng cách trở th�
 Cho $F$ là một trường. **Trọng số Hamming** $\operatorname{wt}(x)$ của một vectơ $x \in F^n$ là số tọa độ khác 0 của nó: $\operatorname{wt}(x) = |\{ i : x_i \ne 0 \}|$.
 :::
 
+::: lean def:chan-weight
+:::
+
 Vậy $\operatorname{wt}(0110011) = 4$, và $\operatorname{wt}(x) = d(x, 0)$.
 
 ::: proposition prop:chan-weight-distance (Khoảng cách là trọng số của hiệu)
@@ -55,12 +61,18 @@ Cho $F$ là một trường và $x, y \in F^n$. Khi đó $d(x, y) = \operatornam
 Tọa độ $x_i - y_i$ của $x - y$ bằng 0 khi và chỉ khi $x_i = y_i$. Với khẳng định thứ hai, $(x + z) - (y + z) = x - y$.
 :::
 
+::: lean prop:chan-weight-distance
+:::
+
 Trên $\mathbb{F}_2$, phép trừ là phép cộng, nên $d(x, y) = \operatorname{wt}(x + y)$. Chẳng hạn $10110 + 00101 = 10011$ có trọng số 3. Khẳng định thứ hai là bước cho phép phép tìm kiếm của @sec:chan-opening đặt $000000$ vào mã.
 
 ## Quả cầu Hamming
 
 ::: definition def:chan-ball (Quả cầu Hamming)
 Cho $x \in A^n$ và cho $r \ge 0$ là một số nguyên. **Quả cầu Hamming** bán kính $r$ quanh $x$ là $B(x, r) = \{ y \in A^n : d(x, y) \le r \}$.
+:::
+
+::: lean def:chan-ball
 :::
 
 Quả cầu $B(000, 1)$ trong $\{0, 1\}^3$ là $\{000, 100, 010, 001\}$, góc đậm của @fig:chan-cube cùng với các đỉnh kề của nó. Kích thước của một quả cầu không phụ thuộc vào tâm.
@@ -74,6 +86,9 @@ $$ |B(x, r)| = V_q(n, r) = \sum_{i=0}^{r} \binom{n}{i} (q - 1)^i . $$ {#eq:chan-
 Để chọn một từ $y$ ở khoảng cách $i$ tính từ $x$, trước hết chọn tập $D(x, y)$ gồm $i$ vị trí, theo $\binom{n}{i}$ cách ([[binomial-coefficient|hệ số nhị thức]]). Sau đó, ở mỗi vị trí $j$ của tập này, chọn một chữ cái khác $x_j$, tổng cộng theo $(q - 1)^i$ cách. Cộng trên $i = 0, \dots, r$.
 :::
 
+::: lean thm:chan-ball-volume
+:::
+
 Chẳng hạn $V_2(7, 1) = 8$, $V_3(4, 1) = 9$, và $V_2(23, 3) = 2^{11}$, nên $2^{12}$ quả cầu bán kính 3 có thể lấp đầy vừa khít $\{0, 1\}^{23}$. Chương 3 chỉ ra rằng mã Golay làm được điều đó.
 
 Chương trình tính $V_q(n, r)$ bằng các số nguyên lớn, đi từ mỗi số hạng sang số hạng tiếp theo bằng một phép nhân và một phép chia hết.
@@ -84,6 +99,9 @@ Chương trình tính $V_q(n, r)$ bằng các số nguyên lớn, đi từ mỗi
 3. | đặt $v \leftarrow v + t$
 4. | đặt $t \leftarrow t \, (n - i)(q - 1)/(i + 1)$
 5. trả về $v$
+:::
+
+::: lean alg:chan-ball
 :::
 
 ```go file=examples/D5/channel/channel.go region=ball

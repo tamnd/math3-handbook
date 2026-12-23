@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong với những điểm cho trước"
 source: content/G7-algebraic-varieties/06-plane-curves/08-pcrv-systems.md
-source_hash: "0fdbcead"
+source_hash: "36fae99f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Một đường conic đi qua năm điểm, nếu không có bốn điểm nào 
 
 ::: definition def:pcrv-system (Hệ tuyến tính)
 Cho $W \subseteq S_d$ là một không gian con tuyến tính với $W \ne 0$. Tập các đường cong cho bởi các phần tử khác không của $W$ là một **hệ tuyến tính các đường cong phẳng** bậc $d$. *Số chiều* của nó là $\dim W - 1$. Một hệ tuyến tính có số chiều $1$ là một *chùm*. Một *điểm cơ sở* là một điểm nằm trên mọi đường cong của hệ.
+:::
+
+::: lean def:pcrv-system
 :::
 
 Một chùm gồm các đường cong $sF + tG$ với $[s : t] \in \mathbb{P}^1$, trong đó $F$ và $G$ là hai đường cong khác nhau trong chùm. Các điểm cơ sở của nó là các điểm chung của $F$ và $G$. Qua bất kỳ điểm $p$ nào khác có đúng một đường cong của chùm đi qua, vì $sF(p) + tG(p) = 0$ có một nghiệm $[s : t]$.

@@ -1,7 +1,7 @@
 ---
 title: "Hàm theta"
 source: content/N8-fourier-analysis/07-poisson-summation/04-psum-theta.md
-source_hash: "50ca0bde"
+source_hash: "bbbb8be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \vartheta\Big( \frac1t \Big) = \sqrt t \; \vartheta(t) . $$ {#eq:psum-theta}
 
 ::: proof
 Cho $f(x) = e^{-\pi x^2/t}$, một hàm Schwartz. Theo @thm:ftr-gaussian với $\delta = \frac1t$, $\hat f(\xi) = \sqrt t \, e^{-\pi t \xi^2}$. Công thức @eq:psum-poisson-zero nói rằng $\sum_n e^{-\pi n^2/t} = \sqrt t \, \sum_k e^{-\pi t k^2}$.
+:::
+
+::: lean thm:psum-theta
 :::
 
 Điều này chứng minh @prop:gz-theta. Chứng minh trong @exr:gz-theta-proof là lập luận này cho một hàm.
@@ -77,6 +80,9 @@ Cố định một $x$ thực. Cả hai vế chỉnh hình theo $z$ trên nửa 
 Bây giờ cố định $z$. Cả hai vế là các hàm nguyên của $x$, và chúng trùng nhau với $x$ thực. Theo định lý đồng nhất chúng trùng nhau với mọi $x \in \mathbb{C}$.
 
 Vế phải của @eq:psum-theta-shift là $z^{-1/2} \vartheta(x, \frac1z)$. Ở vế trái, $(x + n)^2 = x^2 + 2nx + n^2$, và $-2\pi z n x = 2\pi i n (izx)$. Vậy vế trái là $e^{-\pi z x^2} \vartheta(izx, z)$.
+:::
+
+::: lean prop:psum-theta-two
 :::
 
 Với $x$ thực và $z = \frac{\pi}{t}$, @eq:psum-theta-shift lại là @eq:psum-heat. Hàm này có chu kỳ $1$ theo $x$. Phép tịnh tiến $iz$ cho $\vartheta(x + iz, z) = e^{\pi z - 2\pi i x} \vartheta(x, z)$, vì $-\pi n^2 z - 2\pi n z = -\pi (n + 1)^2 z + \pi z$. Jacobi dựng các hàm eliptic của N5 Chương 13 từ các hàm như vậy.

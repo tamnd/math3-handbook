@@ -1,14 +1,14 @@
 ---
 title: Ba loại chuyển động
 source: content/G2-classical-geometry/10-hyperboloid/04-hyb-classification.md
-source_hash: "6a90a901"
+source_hash: "e78113f7"
 translator: agent
 reviewed_by: ""
 ---
 
 Một phép quay của mặt cầu giữ cố định một trục. Một ma trận $A$ của $\mathrm{O}^+(2,1)$ với $\det A = 1$ cũng giữ cố định một vectơ. Có ba loại vectơ, nên có ba loại chuyển động. Trong mục này ta phân loại chúng và chỉ ra rằng vết cho biết loại. Các ma trận với $\det A = -1$, chẳng hạn các phép phản xạ, đảo ngược hướng, và ta để chúng sang một bên.
 
-::: lemma lem:hyb-fixed-vector (Một vectơ cố định)
+::: lemma lem:hyb-fixed-vector (Một vectơ cố định) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A$ thuộc $\mathrm{O}^+(2,1)$ với $\det A = 1$. Khi đó $A m = m$ với một $m \ne 0$ nào đó. Nếu $A \ne I$, các vectơ cố định bởi $A$ tạo thành một đường thẳng qua $0$.
 :::
 
@@ -34,7 +34,7 @@ Một phép đẳng cự eliptic giữ cố định một điểm của $\mathbf
 $$P_s = \begin{pmatrix} 1 - s^2/2 & -s & -s^2/2 \\ s & 1 & s \\ s^2/2 & s & 1 + s^2/2 \end{pmatrix}.$$
 Một phép kiểm tra trực tiếp cho thấy $P_s$ thuộc $\mathrm{O}^+(2,1)$, $P_s P_t = P_{s + t}$, và $P_s$ giữ cố định vectơ kiểu ánh sáng $(-1, 0, 1)$.
 
-::: theorem thm:hyb-classification (Phân loại theo vết)
+::: theorem thm:hyb-classification (Phân loại theo vết) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A \ne I$ thuộc $\mathrm{O}^+(2,1)$ với $\det A = 1$.
 
 1. $A$ là eliptic khi và chỉ khi $\operatorname{tr} A < 3$. Khi đó $A$ liên hợp trong $\mathrm{O}^+(2,1)$ với $R_\theta$ với một $\theta$ trong $(0, 2\pi)$, và $\operatorname{tr} A = 1 + 2 \cos \theta$.

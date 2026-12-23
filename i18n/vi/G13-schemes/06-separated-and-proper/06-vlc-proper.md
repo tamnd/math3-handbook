@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ riêng"
 source: content/G13-schemes/06-separated-and-proper/06-vlc-proper.md
-source_hash: "e475cff6"
+source_hash: "bdb2d8df"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một cấu xạ hữu hạn có các thớ hữu hạn, còn $\mathbb{P}^1_k \t
 2. Theo @prop:vlc-graph, cấu xạ $u$ là một phép nhúng đóng rồi đến một phép đổi cơ sở của $X \to S$. Cả hai đều là riêng.
 :::
 
-::: proposition prop:vlc-image (Ảnh của các lược đồ riêng)
+::: proposition prop:vlc-image (Ảnh của các lược đồ riêng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ riêng trên $S$, cho $Y$ tách trên $S$, và cho $u : X \to Y$ là một $S$-cấu xạ. Khi đó $u(X)$ là đóng trong $Y$. Nếu $Y$ có kiểu hữu hạn trên $S$ thì $u(X)$ với cấu trúc rút gọn của nó là riêng trên $S$.
 :::
 
@@ -61,7 +61,7 @@ Vậy một lược đồ riêng trên $k$ là đóng trong mỗi lược đồ 
 
 Trên một mặt Riemann compact liên thông, mỗi hàm chỉnh hình là hằng. Lý do là $|f|$ đạt giá trị lớn nhất. Với các lược đồ, điểm $\infty$ của đường thẳng xạ ảnh thay cho giá trị lớn nhất.
 
-::: proposition prop:vlc-constants (Các hàm chính quy là hằng)
+::: proposition prop:vlc-constants (Các hàm chính quy là hằng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một trường, và cho $X$ là một lược đồ khác rỗng, riêng trên $k$, liên thông hình học và rút gọn hình học. Khi đó $k \to \Gamma(X, \mathcal{O}_X)$ là một đẳng cấu.
 :::
 

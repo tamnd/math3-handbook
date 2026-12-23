@@ -1,7 +1,7 @@
 ---
 title: Mặt phẳng afin hữu hạn
 source: content/G2-classical-geometry/01-hilbert-axioms/07-hax-finite-models.md
-source_hash: "a9c0a16b"
+source_hash: "17e531ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một mặt phẳng afin là một hình học liên thuộc trong đó, với m
 
 Cho $K$ là một [[field|trường]] có $q$ phần tử. Mặt phẳng afin trên $K$ có các điểm $(x, y)$ với $x, y \in K$, và hai loại đường thẳng: với mỗi $m, b \in K$, đường thẳng $y = mx + b$, và với mỗi $c \in K$, đường thẳng $x = c$.
 
-::: proposition prop:hax-plane-over-field (Mặt phẳng trên một trường)
+::: proposition prop:hax-plane-over-field (Mặt phẳng trên một trường) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với mỗi trường hữu hạn $K$ có $q$ phần tử, mặt phẳng afin trên $K$ là một mặt phẳng afin hữu hạn có $q^2$ điểm và $q^2 + q$ đường thẳng.
 :::
 
@@ -30,7 +30,7 @@ Với một số nguyên tố $p$, điều này cho mặt phẳng trên $\mathbb
 
 ## Đếm
 
-::: proposition prop:hax-finite-affine-counts (Các số đếm trong một mặt phẳng afin hữu hạn)
+::: proposition prop:hax-finite-affine-counts (Các số đếm trong một mặt phẳng afin hữu hạn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Trong một mặt phẳng afin hữu hạn, có một số $n \ge 2$, gọi là [cấp]{.idx key="mặt phẳng afin hữu hạn!cấp"} của mặt phẳng, sao cho:
 
 1. mỗi đường thẳng có $n$ điểm;

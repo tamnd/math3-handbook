@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ đường"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/08-vspc-line-bundles.md
-source_hash: "2ed67157"
+source_hash: "54a20671"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Hai phân thớ đường bất kỳ trên $X$ có một phủ chung: lấy giao
 Cho $n \ge 1$ và $d \in \mathbb{Z}$. Phân thớ đường $\mathcal{O}(d)$ trên $\mathbb{P}^n$ có phủ bởi các tập $U_i = \{ x_i \ne 0 \}$ và các hàm chuyển $g_{ij} = (x_j/x_i)^d$.
 :::
 
+::: lean def:vspc-twist
+:::
+
 Trên $\mathbb{P}^1$ với $t = x_1/x_0$ và $s = 1/t$, hàm chuyển duy nhất mà ta cần là $g_{01} = t^d$. Một lát cắt của $\mathcal{O}(1)$ là một cặp đa thức với $s_0(t) = t \, s_1(1/t)$. Vậy $s_0(t) = a + bt$ và $s_1(s) = as + b$, và có hai lát cắt độc lập. Nếu $(a, b) \ne (0, 0)$ thì lát cắt có đúng một không điểm, là điểm $[b : -a]$.
 
 ::: proposition prop:vspc-sections (Các lát cắt là các dạng)
@@ -52,6 +55,9 @@ Cho $n \ge 1$ và $d \in \mathbb{Z}$. Với $F \in S_d$, các hàm $s_i = F/x_i^
 
 ::: proof
 Các hàm $F/x_i^d$ chính quy trên $U_i$, và chúng thỏa mãn @eq:vspc-section. Nếu tất cả bằng $0$ thì $F = 0$. Ngược lại, cho $(s_i)$ là một lát cắt. Trong trường $k(x_0, \dots, x_n)$ ta có $x_i^ds_i = x_i^d(x_j/x_i)^ds_j = x_j^ds_j$. Vậy $F = x_i^ds_i$ không phụ thuộc vào $i$. Các hàm chính quy trên $U_i$ là các thương của một dạng và một lũy thừa của $x_i$ có cùng bậc. Vậy $F$ là một thương của một đa thức và một lũy thừa của $x_0$, và cũng là một thương với mẫu là một lũy thừa của $x_1$. Vì $x_0$ và $x_1$ là các phần tử nguyên tố khác nhau của miền phân tích duy nhất $S$, $F$ là một đa thức. Nó thuần nhất bậc $d$, nên $F \in S_d$, và $F = 0$ nếu $d < 0$.
+:::
+
+::: lean prop:vspc-sections
 :::
 
 Với $n = 1$ không gian này có số chiều $d + 1$ khi $d \ge 0$. Một lát cắt của $\mathcal{O}(d)$ khác $0$ có $d$ không điểm, đếm kể cả bội (@fig:vspc-bundles).

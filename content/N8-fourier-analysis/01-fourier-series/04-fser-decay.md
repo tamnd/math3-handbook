@@ -18,6 +18,9 @@ $$ \int_{t_{j-1}}^{t_j} f'(\theta) e^{-i n \theta} \, d\theta = \Big[ f(\theta) 
 Add over $j$. Since $f$ is continuous, the boundary terms telescope to $f(\pi) e^{-i n \pi} - f(-\pi) e^{i n \pi}$. This is $0$, since $e^{-i n \pi} = e^{i n \pi}$ and $f(\pi) = f(-\pi)$. Divide by $2\pi$.
 :::
 
+::: lean prop:fser-derivative
+:::
+
 ::: pitfall
 The rule needs continuity on $\mathbb{T}$, not only on $(-\pi, \pi)$. The sawtooth has $f' = 1$ on $(-\pi, \pi)$, so $\widehat{f'}(n) = 0$ for $n \ne 0$. But $i n \hat f(n) = i n (-1)^n i / n = (-1)^{n+1}$. The rule fails because the sawtooth jumps at $\pi$, so the boundary terms of the proof do not cancel.
 :::

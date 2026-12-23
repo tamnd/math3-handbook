@@ -44,6 +44,9 @@ Input: the degree $n$, the genus $h$ of $Y$, and the local monodromies $\sigma_b
 3. If $R$ is odd, stop: the data are not those of a branched covering. Otherwise output $g = 1 + n (h - 1) + R/2$.
 :::
 
+::: lean alg:brc-genus
+:::
+
 The algorithm does not test connectedness. For $h = 0$ the $\sigma_b$ must generate a transitive group: the list $(1 \, 2)$, $(1 \, 2)$ in $S_3$ gives $g = -1$.
 
 ```go file=examples/G6/monodromy/genus.go region=genus

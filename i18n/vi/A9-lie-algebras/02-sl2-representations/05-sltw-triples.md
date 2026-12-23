@@ -1,7 +1,7 @@
 ---
 title: "Các bộ ba sl2"
 source: content/A9-lie-algebras/02-sl2-representations/05-sltw-triples.md
-source_hash: "9f1f73f2"
+source_hash: "d5eaa929"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:sltw-triple (Bộ ba sl2)
 Cho $L$ là một đại số Lie trên $\mathbb{C}$. Một **bộ ba sl2** trong $L$ là một bộ ba $(x, t, y)$ các phần tử của $L$, không cùng bằng $0$, với
 $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
+:::
+
+::: lean def:sltw-triple
 :::
 
 Đây là các móc @eq:lalg-sl2-table với $x, t, y$ thay cho $e, h, f$. Vậy một bộ ba sl2 cũng chính là một [[lie-algebra-homomorphism|đồng cấu đại số Lie]] khác không $\varphi : \mathfrak{sl}_2 \to L$, với $\varphi(e) = x$, $\varphi(h) = t$ và $\varphi(f) = y$. Hạt nhân của $\varphi$ là một iđêan của $\mathfrak{sl}_2$ khác $\mathfrak{sl}_2$, và $\mathfrak{sl}_2$ đơn (@thm:lalg-sl2-simple), nên $\varphi$ là đơn ánh. Vậy $x$, $t$, $y$ độc lập tuyến tính, và không gian sinh bởi chúng là một đại số con đẳng cấu với $\mathfrak{sl}_2$.

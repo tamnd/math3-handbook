@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng thực và các mặt đặc biệt"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/08-cubs-real.md
-source_hash: "8fd57ab6"
+source_hash: "4f032f5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Mặt với $(\alpha, \gamma) = (1, 1)$ có một dạng đối xứng hơn vớ
 ::: definition def:cubs-clebsch (Mặt chéo Clebsch)
 Cho $\operatorname{char} k \ne 3, 5$. **Mặt chéo Clebsch** là tập các điểm $[x_0 : \dots : x_4] \in \mathbb{P}^4$ với
 $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^3 = 0 . $$ {#eq:cubs-clebsch}
+:::
+
+::: lean def:cubs-clebsch
 :::
 
 Phương trình thứ nhất mô tả một $\mathbb{P}^3$, nên đây là một mặt bậc ba. Nó trơn: tại một điểm kỳ dị các đạo hàm $3x_i^2$ của phương trình thứ hai đều bằng nhau, nên $x_i = \pm 1$ sau khi đổi tỉ lệ. Tổng của năm dấu là $\pm 1$, $\pm 3$ hoặc $\pm 5$, và nó khác $0$ trong $k$. Trong đặc số $5$ điểm $[1 : 1 : 1 : 1 : 1]$ là điểm kỳ dị, và trong đặc số $3$ phương trình thứ hai là lập phương của phương trình thứ nhất.

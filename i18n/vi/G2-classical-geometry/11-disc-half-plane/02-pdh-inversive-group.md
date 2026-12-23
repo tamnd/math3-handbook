@@ -1,14 +1,14 @@
 ---
 title: Nhóm nghịch đảo
 source: content/G2-classical-geometry/11-disc-half-plane/02-pdh-inversive-group.md
-source_hash: "0fc83d38"
+source_hash: "9e7b3154"
 translator: agent
 reviewed_by: ""
 ---
 
 Hai phép phản xạ qua hai đường thẳng cho một phép quay hoặc một phép tịnh tiến (@prop:ipl-two-reflections). Trong mục này ta hỏi hai phép nghịch đảo cho ra gì, và ta tìm mọi ánh xạ mà các phép nghịch đảo sinh ra.
 
-::: definition def:pdh-inversive-group (Nhóm nghịch đảo)
+::: definition def:pdh-inversive-group (Nhóm nghịch đảo) {lean="none: định nghĩa dùng phép nghịch đảo của mặt phẳng phức mở rộng, mà thư viện này chưa định nghĩa"}
 **Nhóm nghịch đảo** là nhóm các song ánh của $\mathbb{C} \cup \{ \infty \}$ sinh bởi các phép nghịch đảo qua mọi đường tròn suy rộng, trong đó các phép phản xạ qua đường thẳng là các phép nghịch đảo qua đường thẳng (@def:cos-generated).
 :::
 
@@ -22,7 +22,7 @@ Theo công thức của @sec:pdh-inversion, mỗi phép nghịch đảo có dạ
 $$M(w) = \frac{a w + b}{c w + d}, \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} -B & -C \\ A & \overline{B} \end{pmatrix}.$$
 Định thức của ma trận này là $AC - |B|^2 < 0$. Một ánh xạ $z \mapsto (az + b)/(cz + d)$ với các phần tử phức và $ad - bc \ne 0$ là một ánh xạ Möbius. Hai ma trận sai khác một thừa số cho cùng một ánh xạ, và tích của hai ánh xạ Möbius là ánh xạ Möbius của tích hai ma trận. Vậy các ánh xạ Möbius tác động lên $\mathbb{C} \cup \{ \infty \}$ giống như nhóm xạ ảnh $\mathrm{PGL}_2(\mathbb{C})$ tác động lên đường thẳng xạ ảnh $\mathbf{P}^1(\mathbb{C})$ (@def:pmap-pgl), với $z$ là điểm $[z : 1]$ và $\infty = [1 : 0]$. Một ánh xạ $z \mapsto M(\overline{z})$ với $M$ là một ánh xạ Möbius là một ánh xạ phản Möbius.
 
-::: theorem thm:pdh-inversive-mobius (Nhóm nghịch đảo)
+::: theorem thm:pdh-inversive-mobius (Nhóm nghịch đảo) {lean="none: phát biểu dùng nhóm nghịch đảo, mà thư viện này chưa định nghĩa"}
 Nhóm nghịch đảo gồm các ánh xạ Möbius và các ánh xạ phản Möbius. Các ánh xạ Möbius là các tích của một số chẵn phép nghịch đảo, và chúng giữ hướng.
 :::
 
@@ -44,7 +44,7 @@ Phép nghịch đảo qua $|z| = 1$ rồi qua $|z| = 2$ cho $z \mapsto 4 z$. Ph�
 
 ## Ba điểm và tỉ số kép
 
-::: proposition prop:pdh-three-points (Ba điểm xác định một ánh xạ Möbius)
+::: proposition prop:pdh-three-points (Ba điểm xác định một ánh xạ Möbius) {lean="none: phát biểu dùng ánh xạ Möbius của mặt phẳng phức mở rộng, mà thư viện này chưa định nghĩa"}
 Với hai bộ ba điểm phân biệt $(z_1, z_2, z_3)$ và $(w_1, w_2, w_3)$ của $\mathbb{C} \cup \{ \infty \}$, có đúng một ánh xạ Möbius $T$ với $T(z_i) = w_i$. Bốn điểm phân biệt nằm trên một đường tròn suy rộng khi và chỉ khi tỉ số kép của chúng là số thực.
 :::
 

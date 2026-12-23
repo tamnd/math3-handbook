@@ -8,7 +8,7 @@ In Chapter 10 a morphism was smooth if it is locally given by $r$ equations with
 
 Suppose that a family is flat and that a function is a nonzerodivisor on one fibre. Then its zeros are again a flat family near this fibre.
 
-::: lemma lem:flm-slicing (Slicing a flat family)
+::: lemma lem:flm-slicing (Slicing a flat family) {lean="none: the proof is long and is left to a later pass"}
 Let $(A, \mathfrak{m}) \to (B, \mathfrak{n})$ be a local homomorphism of Noetherian local rings, and let $M$ be a finitely generated $B$-module that is flat over $A$. Let $b \in B$ be such that the multiplication by $b$ is injective on $M/\mathfrak{m}M$. Then it is injective on $M$, and $M/bM$ is flat over $A$.
 :::
 

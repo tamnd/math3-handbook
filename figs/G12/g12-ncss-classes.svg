@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.62pt" height="204.64pt" viewBox="0 0 233.62 204.64">
 <!-- figure g12-ncss-classes from figs/G12/g12-ncss-classes.py, function picture; fig:ncss-classes -->
-<metadata id="m3-figure">{"name": "g12-ncss-classes", "source": "figs/G12/g12-ncss-classes.py", "function": "picture", "labels": ["fig:ncss-classes"], "sha256": "f590973b54a4911e11e76b68c31547c377015c4968762844a4b1c9af2766e544"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ncss-classes", "source": "figs/G12/g12-ncss-classes.py", "function": "picture", "labels": ["fig:ncss-classes"], "sha256": "f590973b54a4911e11e76b68c31547c377015c4968762844a4b1c9af2766e544", "alt": "A plane with a white disk in the middle and vertical lines. The lines in the middle stop at the disk, above and below it. Two thick dashed lines touch the disk at the dots 1 and minus 1. The other lines pass beside the disk."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

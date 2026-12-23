@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân và ảnh
 source: content/N7-functional-analysis/03-bounded-operators/06-bop-kernel-range.md
-source_hash: "95e40b33"
+source_hash: "05d4e415"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Về tính trù mật, cho $u \in L^2[0, 1]$ và $\varepsilon > 0$. Mở rộng 
 Hằng số $1$ không nằm trong $R$. Một hàm liên tục $F$ bằng $1$ hầu khắp nơi thì bằng $1$ ở mọi nơi, nên $F(0) \ne 0$. Một không gian con trù mật mà đóng thì là toàn bộ không gian, nên $R$ không đóng.
 :::
 
+::: lean prop:bop-volterra-range
+:::
+
 @fig:bop-range cho thấy các hàm của $R$ tiến tới một hàm nằm ngoài $R$ như thế nào. Hàm bậc thang $u = \mathbb{1}_{[1/2, 1]}$ nhảy tại $\frac12$. Hàm dốc $F_n$ bằng $0$ cho đến $\frac12$, tăng tuyến tính lên $1$ tại $\frac12 + \frac1n$, và sau đó luôn bằng $1$. Khi đó $F_n = V f_n$ với $f_n = n \, \mathbb{1}_{[1/2, 1/2 + 1/n]}$, và $\lVert F_n - u \rVert^2 = \int_0^{1/n} (1 - n t)^2 \, dt = 1/(3n)$. Vậy $F_n \to u$ trong $L^2$, trong khi $\lVert f_n \rVert = \sqrt{n} \to \infty$.
 
 ::: figure fig:bop-range {fig=n7-bop-range width=0.7}
@@ -46,6 +49,9 @@ Cho $X$ là một không gian Banach, và cho $T \in B(X, Y)$ bị chặn dướ
 
 ::: proof
 Cho $T x_n \to y$ trong $Y$. Khi đó $\lVert x_n - x_m \rVert \le c^{-1} \lVert T x_n - T x_m \rVert$, nên $(x_n)$ là một dãy Cauchy trong $X$. Nó hội tụ tới một $x$ nào đó, và $T x = \lim T x_n = y$ do tính liên tục. Vậy $y$ nằm trong ảnh. Nghịch đảo $T^{-1}$ trên ảnh là tuyến tính, và $\lVert T^{-1} y \rVert \le c^{-1} \lVert y \rVert$ với $y = T x$.
+:::
+
+::: lean thm:bop-closed-range
 :::
 
 Phép dịch phải có $\lVert S x \rVert = \lVert x \rVert$, nên nó bị chặn dưới với $c = 1$. Ảnh $\{ x : x_1 = 0 \}$ của nó là đóng. Toán tử $M$ không bị chặn dưới. Các hàm $f_n = \sqrt{n} \, \mathbb{1}_{[0, 1/n]}$ có $\lVert f_n \rVert = 1$ và $\lVert M f_n \rVert^2 = n \int_0^{1/n} x^2 \, dx = 1/(3 n^2)$. $V$ cũng vậy: với $f_n(x) = \sqrt2 \cos(n \pi x)$, $\lVert f_n \rVert = 1$ và $V f_n = \sqrt2 \sin(n \pi x)/(n \pi)$ có chuẩn $1/(n\pi)$.

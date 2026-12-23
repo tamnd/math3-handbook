@@ -40,7 +40,7 @@ A composite of local homomorphisms is local (@exr:lrs-local-compose), so locally
 
 ## The meaning of the condition
 
-::: proposition prop:lrs-vanish (Zeros pull back to zeros)
+::: proposition prop:lrs-vanish (Zeros pull back to zeros) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be a morphism of ringed spaces, and let $X$ and $Y$ be locally ringed spaces. The following are equivalent.
 
 1. $f$ is a morphism of locally ringed spaces.

@@ -1,7 +1,7 @@
 ---
 title: Định lý ánh xạ mở
 source: content/N7-functional-analysis/05-baire-at-work/03-omap-open-mapping.md
-source_hash: "a5d89781"
+source_hash: "ed62a838"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $X$ và $Y$ là các không gian Banach, và cho $T \in B(X, Y)$ là toàn �
 
 1. $T$ biến mỗi tập mở của $X$ thành một tập mở của $Y$.
 2. Có một hằng số $c$ sao cho mỗi $y \in Y$ bằng $T x$ với một $x$ nào đó thỏa $\lVert x \rVert \le c \lVert y \rVert$.
+:::
+
+::: lean thm:omap-open-mapping
 :::
 
 Đây là **định lý ánh xạ mở cho không gian Banach**. Chứng minh có ba bước. Bước thứ nhất dùng tính đầy đủ của $Y$ và định lý Baire. Bước thứ hai dùng tính đầy đủ của $X$.

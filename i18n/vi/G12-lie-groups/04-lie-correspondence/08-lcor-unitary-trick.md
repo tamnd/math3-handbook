@@ -1,7 +1,7 @@
 ---
 title: "Thủ thuật Weyl"
 source: content/G12-lie-groups/04-lie-correspondence/08-lcor-unitary-trick.md
-source_hash: "1862924c"
+source_hash: "cbace5a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Bốn biểu diễn tương ứng với nhau có cùng các không gian con bấ
 :::
 
 ::: proof
-*Các đại số.* Theo @eq:gliea-skew-hermitian, mỗi $Z \in \mathfrak{sl}(n, \mathbb{C})$ là $X + iY$ với $X, Y \in \mathfrak{su}(n)$ duy nhất. Vậy một biểu diễn tuyến tính thực $\varphi$ của $\mathfrak{su}(n)$ có đúng một mở rộng tuyến tính phức $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$, và đây là một biểu diễn của $\mathfrak{sl}(n, \mathbb{C})$, như trong chứng minh của @thm:lcor-not-matrix.
+*Các đại số.* Theo @eq:gliea-skew-hermitian, mỗi $Z \in \mathfrak{sl}(n, \mathbb{C})$ là $X + iY$ với $X, Y \in \mathfrak{su}(n)$ duy nhất. Vậy một biểu diễn tuyến tính thực $\varphi$ của $\mathfrak{su}(n)$ có đúng một mở rộng tuyến tính phức $\varphi_{\mathbb{C}}(X + iY) = \varphi(X) + i\varphi(Y)$. Nó giữ móc Lie, vì hai vế của $\varphi_{\mathbb{C}}([Z, Z']) = [\varphi_{\mathbb{C}}(Z), \varphi_{\mathbb{C}}(Z')]$ là song tuyến tính phức và bằng nhau với $Z, Z' \in \mathfrak{su}(n)$. Vậy nó là một biểu diễn của $\mathfrak{sl}(n, \mathbb{C})$.
 
 *Các nhóm.* Nhóm $SU(n)$ đơn liên (@thm:gsub-pi1-classical). Vậy phép lấy vi phân là một song ánh từ các biểu diễn trơn của $SU(n)$ đến các biểu diễn của $\mathfrak{su}(n)$ (@thm:lcor-integrate), và mỗi biểu diễn liên tục đều trơn (@thm:gexp-continuous-smooth). Theo @thm:gsub-polar, $SL(n, \mathbb{C})$ vi phôi với tích của $SU(n)$ và một không gian vectơ thực. Vậy nó cũng đơn liên. Do đó mỗi $\varphi_{\mathbb{C}}$ tích phân được thành một biểu diễn $\Phi$ của $SL(n, \mathbb{C})$, và biểu diễn này chỉnh hình vì $\varphi_{\mathbb{C}}$ tuyến tính phức. Thu hẹp của $\Phi$ lên $SU(n)$ có vi phân $\varphi$. Vậy bốn tập song ánh với nhau.
 

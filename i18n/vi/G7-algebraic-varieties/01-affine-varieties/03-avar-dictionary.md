@@ -1,7 +1,7 @@
 ---
 title: "Từ điển"
 source: content/G7-algebraic-varieties/01-affine-varieties/03-avar-dictionary.md
-source_hash: "da2147e8"
+source_hash: "09ab2c49"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Cho $P = k[x_1, \dots, x_n]$, và cho $\pi : P \to k[X]$ là ánh xạ thương.
 3. Phép lấy nghịch ảnh qua $\pi$ cho một song ánh từ các iđêan tối đại của $k[X]$ đến các iđêan tối đại của $P$ chứa $I(X)$. Các iđêan tối đại của $P$ là các iđêan $I(\{p\})$ với $p \in \mathbb{A}^n$, mỗi điểm một iđêan. Một iđêan như vậy chứa $I(X)$ khi và chỉ khi $p \in V(I(X)) = X$, và khi đó nó là $\pi^{-1}(\mathfrak{m}_p)$.
 
 4. Trong phần 2 vành $P/I(Y)$ là $k[Y]$, và ánh xạ ngược của đẳng cấu là phép hạn chế các hàm.
+:::
+
+::: lean thm:avar-dictionary
 :::
 
 Định lý có một dạng ngắn gọn:

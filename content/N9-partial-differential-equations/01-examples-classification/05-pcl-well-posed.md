@@ -20,6 +20,9 @@ A problem consists of an equation, a set $X$ of data and a set $Y$ of functions 
 3. the solution depends continuously on the data: if $g_n \to g$ in $X$, then the solutions satisfy $u_n \to u$ in $Y$.
 :::
 
+::: lean def:pcl-well-posed
+:::
+
 Hadamard asked for the first two properties in 1902 [@hadamard1902], and his lectures discuss the third [@hadamard1923]. Measured data have errors, and a program rounds numbers. Without the third property the computed solution can have nothing to do with the true one. A claim that a problem is well posed must name $X$ and $Y$.
 
 ::: example ex:pcl-neumann (A problem without uniqueness)
@@ -57,6 +60,9 @@ $$ \sup_x |u_n(x, y)| = \frac{e^{-\sqrt n}}{n} \sinh n|y| = \frac{e^{n|y| - \sqr
 For fixed $y \ne 0$ the exponent $n|y| - \sqrt n$ is at least $n|y|/2$ for large $n$, and $e^{n|y|/2}/n \to \infty$.
 
 For the last claim, suppose that the problem is well posed. By uniqueness $u_n$ is the solution for $g_n$, and $0$ is the solution for $g = 0$. By part 2, $g_n \to 0$ in $X$. So $u_n \to 0$ uniformly on the line $y = y_0$, against part 3.
+:::
+
+::: lean prop:pcl-hadamard
 :::
 
 ::: example ex:pcl-hadamard-numbers (Hadamard's data with $n = 100$)

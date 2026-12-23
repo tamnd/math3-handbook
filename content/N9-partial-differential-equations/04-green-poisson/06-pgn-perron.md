@@ -14,6 +14,9 @@ $$ u_g(x) = \sup \{ v(x) : v \in S_g \} , \qquad x \in U . $$ {#eq:pgn-perron}
 The construction of a harmonic function as such a supremum is **Perron's method**.
 :::
 
+::: lean def:pgn-perron
+:::
+
 By the comparison with the constant $M$, each $v \in S_g$ satisfies $v \le M$. So the supremum is finite, and $m \le u_g \le M$.
 
 Three properties of the family make the proof work. If $v_1, v_2 \in S_g$, then $\max(v_1, v_2) \in S_g$. If $v \in S_g$ and $\bar B \subset U$ is a closed ball, then the lift $V$ of $v$ on $B$ belongs to $S_g$ and $v \le V$. The lift exists by @thm:pgn-dirichlet-ball, and it does not change $v$ on $\partial U$. Finally, an increasing sequence of harmonic functions with an upper bound has a harmonic limit (@cor:plp-harnack-principle).
@@ -46,6 +49,9 @@ The limits of $u_g$ at the boundary can be wrong, as the next section shows.
 
 ::: definition def:pgn-regular (Regular boundary point)
 Let $U$ be a bounded open set. A point $x_0 \in \partial U$ is a **regular boundary point** if $u_g(x) \to g(x_0)$ as $x \to x_0$, $x \in U$, for every continuous $g$ on $\partial U$.
+:::
+
+::: lean def:pgn-regular
 :::
 
 A test for regularity uses one comparison function. A *barrier* at $x_0$ is a function $\beta$ that is continuous on $\bar U$ and superharmonic on $U$, with $\beta(x_0) = 0$ and $\beta > 0$ on $\bar U \setminus \{x_0\}$.

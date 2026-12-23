@@ -1,7 +1,7 @@
 ---
 title: "Một đường cong và các hàm trên nó"
 source: content/G7-algebraic-varieties/01-affine-varieties/01-avar-opening.md
-source_hash: "48857319"
+source_hash: "f7f8ec59"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Với $t = 2$ đó là $(3, 6)$, và $36 = 27 + 9$.
 
 ::: proof
 Điểm $\varphi(t)$ nằm trên $C$, vì $(t^3 - t)^2 = t^2(t^2 - 1)^2$ và $x^3 + x^2 = x^2(x + 1) = (t^2 - 1)^2t^2$ tại $x = t^2 - 1$. Cho $(a, b) \in C$ với $a \neq 0$, và đặt $t = b/a$. Chia $b^2 = a^3 + a^2$ cho $a^2$, ta được $t^2 = a + 1$. Vậy $a = t^2 - 1$ và $b = ta = t^3 - t$, nghĩa là $\varphi(t) = (a, b)$. Ngược lại, $\varphi(s) = (a, b)$ với $a \neq 0$ cho $s = b/a$. Nếu $a = 0$ thì $b^2 = 0$, nên $b = 0$, và $\varphi(t) = (0, 0)$ khi và chỉ khi $t^2 = 1$.
+:::
+
+::: lean prop:avar-node-points
 :::
 
 Nếu đặc số của $k$ khác $2$ thì $1 \neq -1$, và đường cong đi qua gốc tọa độ hai lần. Với đặc số $2$ ta có $1 = -1$, và $\varphi$ là một song ánh. Khi đó phương trình là $(y + x)^2 = x^3$, nên các tọa độ $x$ và $y + x$ biến $C$ thành đường bậc ba có điểm lùi của @sec:avar-maps. Một phát biểu về “điểm nút” cần đặc số khác $2$.

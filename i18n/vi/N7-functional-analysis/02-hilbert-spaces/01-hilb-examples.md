@@ -1,7 +1,7 @@
 ---
 title: Xấp xỉ tốt nhất
 source: content/N7-functional-analysis/02-hilbert-spaces/01-hilb-examples.md
-source_hash: "a9d49315"
+source_hash: "edd04d54"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Theo @thm:ldiff-ftc, mỗi $f \in H_0^1$ thỏa mãn $f(x) = \int_0^x f'$, vì $
 $$ f(a)^2 \Big( \frac1a + \frac{1}{1 - a} \Big) \le \int_0^1 f'^2 , \qquad \text{nên} \qquad f(a)^2 \le a (1 - a) \lVert f \rVert^2 . $$
 Tại $a = 0$ và $a = 1$ cả hai vế đều bằng $0$. Lấy tích phân cận này theo $a \in [0, 1]$, với $\int_0^1 a (1 - a) \, da = \frac16$.
 3. Cho $(f_n)$ là một dãy Cauchy trong $H_0^1$. Khi đó $(f_n')$ là một dãy Cauchy trong $L^2[0, 1]$, và nó có một giới hạn $g$ theo @thm:lsp-riesz-fischer. Vì $L^2[0, 1] \subseteq L^1[0, 1]$, ta có thể đặt $f(x) = \int_0^x g$. Bất đẳng thức Cauchy-Schwarz cho $|f_n(x) - f(x)| \le \int_0^1 |f_n' - g| \le \lVert f_n' - g \rVert_2$, nên $f_n \to f$ đều, và $f(1) = \lim f_n(1) = 0$. Theo @thm:ldiff-ftc, $f$ liên tục tuyệt đối với $f' = g$ hầu khắp nơi. Vậy $f \in H_0^1$, và $\lVert f_n - f \rVert = \lVert f_n' - g \rVert_2 \to 0$.
+:::
+
+::: lean prop:hilb-h01
 :::
 
 Cận tại điểm trong phần 2 là tốt nhất: @sec:hilb-riesz tìm, với mỗi $a$, một hàm đạt dấu bằng.

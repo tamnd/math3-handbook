@@ -1,7 +1,7 @@
 ---
 title: Định lý Lagrange
 source: content/N2-multivariable-calculus/09-lagrange/02-lag-theorem.md
-source_hash: "1c4de0bb"
+source_hash: "8b3482bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Vậy $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$. Số $\lambda$ là 
 Số $\lambda$ trong @eq:lag-rule là **nhân tử Lagrange** của $\mathbf{a}$. **Hàm Lagrange** của $f$ và ràng buộc $g = c$ là
 $$ L(\mathbf{x}, \lambda) = f(\mathbf{x}) - \lambda \big( g(\mathbf{x}) - c \big) , $$
 một hàm của $n + 1$ biến $(\mathbf{x}, \lambda)$.
+:::
+
+::: lean def:lagrange-multiplier
 :::
 
 Các đạo hàm riêng của $L$ theo $x_1, \dots, x_n$ là các tọa độ của $\nabla f - \lambda \nabla g$, và đạo hàm riêng theo $\lambda$ là $c - g(\mathbf{x})$. Vậy các điểm tới hạn của $L$ chính là các nghiệm của hệ $n + 1$ phương trình
@@ -80,6 +83,9 @@ $$ \frac{d}{dc} f(\mathbf{a}(c)) = \lambda(c) . $$
 
 ::: proof
 Theo quy tắc dây chuyền, $\frac{d}{dc} f(\mathbf{a}(c)) = \nabla f(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = \lambda(c) \, \nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c)$. Lấy đạo hàm $g(\mathbf{a}(c)) = c$: quy tắc dây chuyền cho $\nabla g(\mathbf{a}(c)) \cdot \mathbf{a}'(c) = 1$.
+:::
+
+::: lean prop:lag-multiplier-rate
 :::
 
 Vậy $\lambda$ là tốc độ thay đổi của giá trị tốt nhất khi ràng buộc được nới lỏng. Trong kinh tế học, khi $f$ là lợi nhuận và $g \le c$ là ngân sách, $\lambda$ là giá trị của thêm một đơn vị ngân sách, và nó được gọi là giá bóng.

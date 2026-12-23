@@ -1,7 +1,7 @@
 ---
 title: "Mã kiểm tra chẵn lẻ mật độ thấp"
 source: content/D5-coding-theory/12-expander-codes/02-expc-ldpc.md
-source_hash: "ef698a80"
+source_hash: "aac5b7b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Số cạnh của một đồ thị Tanner bằng số phần tử khác không 
 
 ::: definition def:expc-ldpc (Mã LDPC)
 Cho $c \ge 1$ và $d \ge 1$. Một đồ thị Tanner là $(c, d)$-chính quy nếu mỗi vị trí có bậc $c$ và mỗi phép kiểm tra có bậc $d$. Mã nhị phân của một đồ thị $(c, d)$-chính quy là một **mã kiểm tra chẵn lẻ mật độ thấp**, hay mã LDPC.
+:::
+
+::: lean def:expc-ldpc
 :::
 
 Tên gọi này chỉ một họ với $c$ và $d$ cố định và $n$ tăng dần. Ma trận có $cn$ số 1 trong số $mn$ phần tử, nên mật độ của các số 1 là $c/m$ và dần tới 0. Tên gọi này cũng được dùng khi các bậc khác nhau nhưng vẫn bị chặn.
@@ -26,6 +29,9 @@ Cho $G$ là một đồ thị Tanner với $n$ vị trí và $m$ phép kiểm tr
 1. Mã là không gian null của một ma trận có $m$ hàng. Hạng của ma trận nhiều nhất là $m$, nên số chiều ít nhất là $n - m$ (@thm:rank-nullity-maps).
 2. Đếm các cạnh từ cả hai phía (@prop:graph-bipartite-sides): $cn = dm$.
 3. Mỗi cột của $H$ có $c$ số 1, và $c = 0$ trong $\mathbb{F}_2$. Vậy tổng của mọi hàng bằng 0, và hạng nhiều nhất là $m - 1$.
+:::
+
+::: lean prop:expc-ldpc-rate
 :::
 
 Như vậy một đồ thị $(3, 6)$-chính quy luôn cho tốc độ ít nhất là $1/2$. Cận này có thể cách xa giá trị đúng, vì nhiều hàng có thể phụ thuộc tuyến tính.

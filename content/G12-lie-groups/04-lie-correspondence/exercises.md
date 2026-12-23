@@ -82,7 +82,7 @@ Prove in Lean: a unit quaternion $q$ with $qx\bar q = x$ for all quaternions $x$
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

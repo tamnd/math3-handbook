@@ -1,7 +1,7 @@
 ---
 title: "Ngược thời gian"
 source: content/N9-partial-differential-equations/08-energy-methods/07-pne-backward.md
-source_hash: "4c44d80a"
+source_hash: "df3065a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Bạn tìm thấy một vật có nhiệt độ $0$ ở mọi nơi. Bề mặt c
 
 ::: definition def:pne-backward (Tính duy nhất ngược thời gian)
 Một bài toán tiến hóa có **tính duy nhất ngược thời gian** nếu hai nghiệm bất kỳ của nó trên $[0, T]$ trùng nhau tại thời điểm $T$ thì trùng nhau tại mọi thời điểm $0 \le t \le T$.
+:::
+
+::: lean def:pne-backward
 :::
 
 ::: theorem thm:pne-backward (Tính duy nhất ngược thời gian cho nhiệt) {lean="none: needs the log-convexity of the L2 norm along the heat flow on a bounded domain with the Green identity, which Mathlib does not have"}
