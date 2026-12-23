@@ -10,7 +10,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 
 Here $m$ is Lebesgue measure on $[0, 1)$.
 
-1. Let $A_1, A_2, \ldots$ be measurable subsets of $[0, 1)$ with $\sum m(A_n) < \infty$. How many of the sets contain a given point $x$? Give sets $A_n$ with $m(A_n) = 1/n$ such that every point of $[0, 1)$ is in infinitely many of them.
+1. Let $A_1, A_2, \ldots$ be measurable subsets of $[0, 1)$ with $\sum m(A_n) < \infty$. How many of the sets contain a typical point $x$? Give sets $A_n$ with $m(A_n) = 1/n$ such that every point of $[0, 1)$ is in infinitely many of them.
 2. Let $T(x) = 2x \bmod 1$ on $[0, 1)$. Find the image of $m$ under $T$. You can do this with the measures of intervals only. Which theorem says that intervals are enough?
 3. Let $f_n = n\,1_{(0, 1/n)}$ on $[0, 1)$. Find $\lim_n f_n(x)$ for each $x$, and find $\lim_n \int f_n \, dm$. Which hypothesis of the dominated convergence theorem fails? What does Fatou's lemma say here?
 4. Let $\nu$ be the measure on $[0, 1)$ with the density $\frac{1}{(1 + x)\log 2}$ with respect to $m$. Show that $\nu$ is a probability measure with the same null sets as $m$. Find the density of $m$ with respect to $\nu$.

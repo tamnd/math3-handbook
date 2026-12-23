@@ -26,7 +26,7 @@ On the line, $t - a$ is a uniformizer at $a$ and $1/t$ is one at $\infty$, so th
 Let $\operatorname{char} k \ne 2$ and $C : y^2 = x^3 - x$, with the point $O$ at infinity. The tangent line at $O$ is $z = 0$, so $w = x/y$ is a uniformizer there. By @eq:cdiv-cubic-infinity and @eq:cdiv-cubic-orders, $\operatorname{ord}_O x = -2$ and $\operatorname{ord}_O y = -3$. At the point $(0, 0)$ the tangent line is $x = 0$. So $y$ is a uniformizer, and $x = y^2/(x^2 - 1)$ has order $2$. In the same way $x - 1$ and $x + 1$ have order $2$ at $(1, 0)$ and $(-1, 0)$. At a point $(a, b)$ with $b \ne 0$ the tangent line is not vertical, and $x - a$ is a uniformizer.
 :::
 
-::: lemma lem:cdiv-finite (Finitely many zeros and poles)
+::: lemma lem:cdiv-finite (Finitely many zeros and poles) {lean="none: Mathlib has no function field of a smooth projective curve with its orders at points, so the finiteness of zeros and poles has no statement there"}
 A nonzero function $f \in k(C)$ has only finitely many zeros and poles.
 :::
 
@@ -42,7 +42,7 @@ The map $(x, y) \mapsto [x : y]$ of the plane has no value at $(0, 0)$, and no c
 The real points of $y^2 = x^3 - x$ and some lines through $p = (0, 0)$ and a second point $q$ of the curve. The rational map that sends $q$ to its line has no value at $p$ at first. As $q$ moves to $p$, the lines turn to the tangent line $x = 0$, and this is the value at $p$.
 :::
 
-::: proposition prop:cdiv-extend (Rational maps from a smooth curve)
+::: proposition prop:cdiv-extend (Rational maps from a smooth curve) {lean="none: Mathlib has no rational maps from curves to projective varieties, so their extension at smooth points has no statement there"}
 Let $U$ be an irreducible quasi-projective variety of dimension $1$ whose points are all smooth, and let $Y$ be a projective variety. Every rational map $\varphi : U \dashrightarrow Y$ is a morphism: its domain of definition is $U$.
 :::
 
@@ -52,7 +52,7 @@ Let $Y \subseteq \mathbb{P}^n$ and $p \in U$. The map is $q \mapsto [f_0(q) : \d
 
 Each hypothesis is needed. The plane has dimension $2$. For $\operatorname{char} k \ne 2$ the node $y^2 = x^2 + x^3$ is not smooth, and the map $[x : y]$ has two limits at its double point. If $Y$ is $\mathbb{A}^1$ and not projective, then $1/t$ has no value at $t = 0$. With $Y = \mathbb{P}^1$ it has the value $\infty$. In this way each nonconstant $f \in k(C)$ is a morphism $f : C \to \mathbb{P}^1$, and its poles are the points over $\infty$.
 
-::: corollary cor:cdiv-fields (Curves and fields)
+::: corollary cor:cdiv-fields (Curves and fields) {lean="none: Mathlib has no morphisms of smooth projective curves and no function fields of them, so the equivalence with fields has no statement there"}
 Let $C$ and $C'$ be smooth projective curves.
 
 1. A morphism $\varphi : C \to C'$ is constant or surjective.
@@ -70,7 +70,7 @@ So a birational map of smooth projective curves is an isomorphism. For surfaces 
 
 ## Points are valuation rings
 
-::: proposition prop:cdiv-points (Points and discrete valuation rings)
+::: proposition prop:cdiv-points (Points and discrete valuation rings) {lean="none: Mathlib has no local rings of a smooth projective curve at its points, so the bijection with discrete valuation rings of k(C) has no statement there"}
 The map $p \mapsto \mathcal{O}_{C,p}$ is a bijection from the points of $C$ to the discrete valuation rings $V$ with $k \subseteq V$ and field of fractions $k(C)$.
 :::
 
@@ -88,7 +88,7 @@ For $k(t)$ this says that its discrete valuation rings over $k$ are the rings of
 
 Let $M$ be a finitely generated extension field of $k$ of transcendence degree $1$. We look for a curve with this function field. By @thm:vdim-hypersurface-model there is a plane curve, but it may have singular points. The integral closure removes them.
 
-::: theorem thm:cdiv-model (The smooth projective model)
+::: theorem thm:cdiv-model (The smooth projective model) {lean="none: Mathlib has no smooth projective model of a function field of transcendence degree 1, which needs the normalization of curves"}
 Let $M$ be a finitely generated extension field of $k$ with $\operatorname{trdeg}_k M = 1$. There is a smooth projective curve $C$ with $k(C) \cong M$ as $k$-algebras, and any two such curves are isomorphic. The points of $C$ correspond to the discrete valuation rings $V$ with $k \subseteq V$ and field of fractions $M$.
 :::
 

@@ -12,7 +12,7 @@ Let $S = k[x_0, \dots, x_n]$, and let $X \subseteq \mathbb{P}^n$ be a nonempty p
 The polynomial $P_X$ is the **Hilbert polynomial of a projective variety** $X \subseteq \mathbb{P}^n$.
 :::
 
-::: proposition prop:bzt-hilbert-dimension (Dimension and leading coefficient)
+::: proposition prop:bzt-hilbert-dimension (Dimension and leading coefficient) {lean="none: the Lean files define the Hilbert polynomial, but Mathlib has no relation between its degree and the dimension of a projective variety"}
 Let $X \subseteq \mathbb{P}^n$ be a nonempty projective variety of dimension $r$. Then $P_X$ has degree $r$, and its leading coefficient is $\delta/r!$ with an integer $\delta \ge 1$.
 :::
 
@@ -47,7 +47,7 @@ If we cut $X$ with a hypersurface, a component $Z$ of the cut can count several 
 
 Here is a small case. In $\mathbb{P}^3$ with the coordinates $x, y, z, w$ we cut the cone $xy = z^2$ with the plane $x = 0$. The ring of the cut is $S/(x, z^2)$, and its zero set is the line with the ideal $P = (x, z)$. The class of $z$ generates a submodule that is isomorphic to $(S/P)(-1)$, and the quotient by it is $S/P$. So there are two pieces, and the line counts twice.
 
-::: lemma lem:bzt-filtration (A chain of graded submodules)
+::: lemma lem:bzt-filtration (A chain of graded submodules) {lean="none: Mathlib has no filtrations of graded modules with quotients (S/P)(-a) by homogeneous prime ideals"}
 Let $I \subset S$ be a homogeneous ideal with $Y = V(I) \ne \emptyset$ in $\mathbb{P}^n$ and $r = \dim Y$. For a component $Z$ of $Y$ let $\mu_Z$ be the length of the localization $(S/I)_{I(Z)}$ over $S_{I(Z)}$.
 
 1. There are graded submodules $0 = M_0 \subset M_1 \subset \dots \subset M_l = S/I$ with $M_i/M_{i - 1} \cong (S/P_i)(-a_i)$, where $P_i \supseteq I$ is a homogeneous prime ideal.
@@ -75,7 +75,7 @@ where $\mathfrak{m}$ is the maximal ideal of $\mathcal{O}_{\mathbb{P}^n, p}$. Th
 
 In the plane let $X = V(F_1)$ with $F_1$ irreducible, and $Z = \{ p \}$. In $S_{I(p)}$ the forms $F_1$ and $G$ differ only by powers of the unit $L$ from functions near $p$, and these generate $(F_1, G)_p$. The ring $\mathcal{O}_p/(F_1, G)_p$ has a chain of ideals with $i_p(F_1, G)$ quotients isomorphic to $k$. Since $\mathcal{O}_p[L]$ is free over $\mathcal{O}_p$, each of them becomes $k[L]$ in $\mathcal{O}_p[L]/(F_1, G)_p$. No nonzero polynomial with coefficients in $k$ lies in the prime ideal. So all of them become units, and each quotient becomes the field $k(L)$, of length $1$. Hence $i_Z(X, G) = i_p(F_1, G)$, and the new number extends the old one.
 
-::: theorem thm:bzt-hypersurface (Cutting with a hypersurface)
+::: theorem thm:bzt-hypersurface (Cutting with a hypersurface) {lean="none: Mathlib has no Hilbert polynomial of a projective variety with its degree, so the degree of a hypersurface section has no statement there"}
 Let $X \subseteq \mathbb{P}^n$ be an irreducible projective variety of dimension $r \ge 1$, and let $F$ be a form of degree $e \ge 1$ that is not $0$ on $X$. Then every component $Z$ of $X \cap V(F)$ has dimension $r - 1$, and
 $$ \sum_Z i_Z(X, F) \deg Z = e \cdot \deg X . $$
 :::
@@ -94,7 +94,7 @@ For an irreducible curve $X$ in $\mathbb{P}^2$ this is @thm:bzt-bezout again.
 
 A property holds for *general* linear forms $L_1, \dots, L_r$ if it holds for all points $(L_1, \dots, L_r)$ of a nonempty open subset of the affine space $W = (k^{n + 1})^r$.
 
-::: proposition prop:bzt-linear-section (General linear sections)
+::: proposition prop:bzt-linear-section (General linear sections) {lean="none: Mathlib has no degree of a projective variety and no general linear sections, so this statement is not there"}
 Let $X \subseteq \mathbb{P}^n$ be an irreducible projective variety of dimension $r \ge 1$. For general linear forms $L_1, \dots, L_r$ the set $X \cap V(L_1, \dots, L_r)$ consists of exactly $\deg X$ points. This holds in every characteristic.
 :::
 
