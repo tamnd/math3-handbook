@@ -11,7 +11,7 @@ Let $G$ and $H$ be graphs on the same vertex set $V$. We say that $H$ majorizes 
 Let $G$ be a graph with no $K_{r+1}$. We choose a vertex $x_1$ of largest degree. The vertices that are not adjacent to $x_1$, together with $x_1$, form the first part $V_1$. Then we go on in the same way inside the neighborhood $N(x_1)$, where only the edges inside $N(x_1)$ count. @fig:tstb-majorization shows three steps.
 
 ::: figure fig:tstb-majorization {fig=d7-tstb-majorization width=1}
-The construction on a graph with 9 vertices and no $K_4$. The large dot in each step is the vertex $x_i$ of largest degree in the graph that is left, and the shaded set is the new part $V_i$: the vertex $x_i$ and all its non-neighbors in this graph. (a) $x_1$ has degree PLA, so $V_1$ has PLB vertices. (b) In $N(x_1)$ the vertex $x_2$ has degree PLC. (c) The rest has no edge and is the last part.
+The construction on a graph with 9 vertices, 22 edges and no $K_4$. The large dot in each step is the vertex $x_i$ of largest degree in the graph that is left. The shaded set is the new part $V_i$: the vertex $x_i$ and all its non-neighbors in this graph. (a) $x_1$ has degree 6, so $V_1$ has 3 vertices. (b) In $N(x_1)$ the vertex $x_2$ has degree 3. (c) The rest has no edge and is the last part. In $V_1$ and in $V_2$ there is one edge each, drawn dark.
 :::
 
 In formulas, let $U_0 = V$. If $U_{i-1}$ is not empty, let $x_i$ be a vertex with the largest degree in the induced subgraph $G[U_{i-1}]$, and let

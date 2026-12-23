@@ -33,9 +33,9 @@ POS = {(1, 0): (-1.5, 1.35), (1, 1): (-0.9, 1.35), (4, 0): (0.9, 1.35), (4, 1): 
        (2, 0): (-2.1, -0.35), (2, 1): (-1.65, -0.85), (3, 0): (2.1, -0.35), (3, 1): (1.65, -0.85)}
 assert set(POS) == set(V)
 
-ALT = ("An upper shaded set V_2 with four dots and a lower shaded set V_1 with six dots, one of them the large dot x_1. "
-       "Sixteen thin lines go between the sets. Inside V_1 four thick colored lines join the two dots at the left end "
-       "to the two dots at the right end. No line is inside V_2.")
+ALT = ("An upper shaded set V_2 with four dots and a lower shaded set V_1 with six dots, one of them the large "
+       "dot x_1. Sixteen thin lines go between the sets. Inside V_1 four thick colored lines join the two dots "
+       "at the left end to the two dots at the right end. No line is inside V_2.")
 
 
 @figure("d7-tstb-furedi", size=(4.24, 2.3), alt=ALT)

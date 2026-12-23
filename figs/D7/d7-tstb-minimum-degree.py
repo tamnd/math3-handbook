@@ -30,9 +30,9 @@ C, Z, INNER, OUTER = join(1)
 INDEX = {v: i for i, v in enumerate(C + Z)}
 assert not any(all(f[INDEX[u]] != f[INDEX[v]] for u, v in INNER + OUTER) for f in product(range(3), repeat=8))
 
-ALT = ("Left: a pentagon with dark sides and corners c1 to c5, and to its right a column of three dots z1, z2, z3, each "
-       "joined by thin lines to all five corners. Right: five circles with the letter a in a ring, joined to a ring by "
-       "thick lines, and a larger circle with 3a at the right that is joined to all five.")
+ALT = ("Left: a pentagon with dark sides and corners c1 to c5, and to its right a column of three dots z1, z2, "
+       "z3, each joined by thin lines to all five corners. Right: five circles with the letter a in a ring, "
+       "joined to a ring by thick lines, and a larger circle with 3a at the right that is joined to all five.")
 
 
 @figure("d7-tstb-minimum-degree", size=(FULL, 2.2), panels=2, alt=ALT)

@@ -29,7 +29,7 @@ Let $r \ge 1$. For each $\varepsilon > 0$ there is a $\delta > 0$ that depends o
 This is the **stability theorem** for complete graphs. @fig:tstb-stability shows what it says for $r = 3$.
 
 ::: figure fig:tstb-stability {fig=d7-tstb-stability width=0.6}
-A graph near $T_3(12)$, with 12 vertices, PLN edges and no $K_4$; the Turán graph has 48 edges. The three parts are shaded and have 5, 4 and 3 vertices. The PLI thick edges lie inside a part, and the PLM dashed lines are pairs in different parts that are not edges. The other edges are drawn thin.
+A graph near $T_3(12)$, with 12 vertices, 42 edges and no $K_4$; the Turán graph has 48 edges. The three parts are shaded and have 5, 4 and 3 vertices. The two thick edges lie inside a part, and the seven dashed lines are pairs in different parts that are not edges. The other edges are drawn thin.
 :::
 
 ::: proof
