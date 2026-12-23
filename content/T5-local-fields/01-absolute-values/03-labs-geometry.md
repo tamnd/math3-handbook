@@ -4,14 +4,14 @@ title: Discs and triangles
 
 ## Triangles
 
-In this section $K$ is a nonarchimedean valued field. Its distance $\lvert x - y \rvert$ is an [[ultrametric]]. Three points $x, y, z$ of $K$ form a triangle with the sides $\lvert x - y \rvert$, $\lvert y - z \rvert$ and $\lvert x - z \rvert$. By @eq:padl-isosceles, in a sum of two terms of different size the larger one decides. We use this for $x - z = (x - y) + (y - z)$. If two sides are different, the third side is equal to the larger of the two. So in each triangle the two longest sides are equal, and only the shortest one is free.
+In this section $K$ is a nonarchimedean valued field. Its distance $\lvert x - y \rvert$ is an [[ultrametric]]. Three points $x, y, z$ of $K$ form a triangle with the sides $\lvert x - y \rvert$, $\lvert y - z \rvert$ and $\lvert x - z \rvert$. By @eq:padl-isosceles, in a sum of two terms of different size the larger one decides. We use this for $x - z = (x - y) + (y - z)$. If two sides are different, the third side is equal to the larger of the two. So in each triangle the two longest sides are equal, and only the shortest one is free (@fig:labs-triangles).
 
 ::: figure fig:labs-triangles {fig=t5-labs-triangles width=0.95}
 Three triangles with their side lengths. Left: the numbers $0$, $4$ and $6$ with the $2$-adic distance. Middle: the numbers $0$, $1$ and $2$ with the $3$-adic distance. Right: the functions $0$, $1$ and $1 + t$ in $\mathbb{F}_3((t))$ with the distance $3^{-\operatorname{ord}_0(f - g)}$.
 :::
 
 ::: example ex:labs-triangles (Three triangles)
-@fig:labs-triangles shows three cases.
+The points of @fig:labs-triangles have the following distances.
 
 - In $\mathbb{Q}$ with $\lvert x \rvert_2$ the points $0$, $4$, $6$ have the differences $4$, $2$, $6$ with the sizes $\frac14$, $\frac12$, $\frac12$.
 - In $\mathbb{Q}$ with $\lvert x \rvert_3$ the points $0$, $1$, $2$ have the differences $1$, $1$, $2$, and all three sizes are $1$.
@@ -69,7 +69,7 @@ In $\mathbb{Q}_3$ the discs $D(0, 1)$, $D(7, 1)$ and $D(0, 2)$ are the same set,
 
 ## The tree of discs
 
-We take the discs of $\mathbb{Z}_3$ with the radii $1, \frac13, \frac19, \dots$. The disc with radius $3^{-n}$ and center $a$ is the class $a + 3^n\mathbb{Z}_3$. It splits into the three classes of $a$, $a + 3^n$ and $a + 2 \cdot 3^n$ modulo $3^{n + 1}$. So below each node there are three nodes.
+We take the discs of $\mathbb{Z}_3$ with the radii $1, \frac13, \frac19, \dots$. The disc with radius $3^{-n}$ and center $a$ is the class $a + 3^n\mathbb{Z}_3$. It splits into the three classes of $a$, $a + 3^n$ and $a + 2 \cdot 3^n$ modulo $3^{n + 1}$. So below each node there are three nodes (@fig:labs-tree).
 
 A number $x \in \mathbb{Z}_3$ belongs to one disc of each radius. These discs form a path that goes down from the top, and $x$ is the only common point of all of them. The digits of $x$ say which of the three branches the path takes. So the points of $\mathbb{Z}_3$ are the infinite paths.
 

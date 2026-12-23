@@ -9,14 +9,14 @@ $$ \lvert x - 1 \rvert_2 \leq \tfrac18 , \qquad \lvert x - 2 \rvert_3 \leq \tfra
 The first two are congruences: $x \equiv 1 \pmod 8$ and $x \equiv 2 \pmod 9$. The Chinese remainder theorem gives $x \equiv 65 \pmod{72}$. But no integer is near $\frac12$. A fraction is needed, and its denominator must not disturb the congruences.
 
 ::: example ex:labs-2657 (The number $\frac{2657}{5329}$)
-Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \equiv 65 \pmod{72}$, then $x = \frac{m}{5329}$ satisfies both congruences. These fractions have the distance $\frac{72}{5329} \approx 0.0135$ from one to the next. So we take $m \equiv 65 \pmod{72}$ near $\frac{5329}{2} = 2664.5$, and $m = 65 + 36 \cdot 72 = 2657$ is such a number. We check: $2657 = 8 \cdot 332 + 1 = 9 \cdot 295 + 2$ and $5329 = 8 \cdot 666 + 1 = 9 \cdot 592 + 1$, and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$.
+Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \equiv 65 \pmod{72}$, then $x = \frac{m}{5329}$ satisfies both congruences. These fractions have the distance $\frac{72}{5329} \approx 0.0135$ from one to the next. So we take $m \equiv 65 \pmod{72}$ near $\frac{5329}{2} = 2664.5$, and $m = 65 + 36 \cdot 72 = 2657$ is such a number. We check: $2657 = 8 \cdot 332 + 1 = 9 \cdot 295 + 2$ and $5329 = 8 \cdot 666 + 1 = 9 \cdot 592 + 1$, and $\frac{2657}{5329} = 0.49859\dots$ is less than $0.0015$ away from $\frac12$. @fig:labs-approximation shows the three conditions.
 :::
 
 ::: figure fig:labs-approximation {fig=t5-labs-approximation width=0.95}
 The three conditions for $x = \frac{2657}{5329}$. Top: the classes modulo $8$, with the class of $1$ filled. Middle: the classes modulo $9$, with the class of $2$ filled. Bottom: the real interval from $0.49$ to $0.51$ with the fractions $\frac{m}{5329}$, $m \equiv 65 \pmod{72}$. The number $x$ is the filled point.
 :::
 
-@fig:labs-approximation shows the three conditions. The same is possible for every field, for each finite set of different places, and for every accuracy.
+The same is possible for every field, for each finite set of different places, and for every accuracy.
 
 ## An element that separates places
 

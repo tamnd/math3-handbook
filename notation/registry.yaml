@@ -11187,6 +11187,9 @@ symbols:
     meaning: the supremum norm of a holomorphic vector or matrix function on the polydisc of radius r
     concept: cauchy-kovalevskaya-theorem
     volume: N9
+    local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
   # N9 Partial Differential Equations, Chapter 2
   - latex: 'J_t'
     meaning: the Jacobian determinant det D phi_t of the flow of a vector field
@@ -11295,10 +11298,6 @@ symbols:
   - latex: '\mathfrak{m}_K'
     meaning: the maximal ideal of the valuation ring of a nonarchimedean valued field K, the elements of size less than 1
     concept: valued-field
-    volume: T5
-  - latex: '\lVert . \rVert_r'
-    meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
-    concept: gauss-norm
     volume: T5
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
