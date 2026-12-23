@@ -15,7 +15,7 @@ The surface measure on a hypersurface $S$ is the Borel measure on $S$ that is gi
 
 The definition needs an argument, because a piece of $S$ can be a graph over two hyperplanes. Let $X(y) = (y, h(y))$ and let $\tilde X(z) = O^{\mathsf T} (z, \tilde h(z))$ with an orthogonal matrix $O$ describe the same piece. Then $X = \tilde X \circ \tau$, where $\tau(y)$ consists of the first $n - 1$ coordinates of $O X(y)$. The map $\tau$ is smooth, and so is its inverse for the same reason. The chain rule gives $DX = (D\tilde X \circ \tau) \, D\tau$. As $DX^{\mathsf T} DX = 1 + \nabla h \, \nabla h^{\mathsf T}$ has the determinant $1 + |\nabla h|^2$, we get
 $$ \big( 1 + |\nabla h(y)|^2 \big)^{1/2} = \big( 1 + |\nabla\tilde h(\tau(y))|^2 \big)^{1/2} \, |{\det D\tau(y)}| . $$
-So @thm:cvar-change-of-variables shows that both graphs give the same measure. For the unit sphere $\sigma$ is the measure of @def:cvar-surface-measure (@exr:hos-cone).
+So @thm:cvar-change-of-variables shows that both graphs give the same measure. For the unit sphere $\sigma$ is the measure of @def:cvar-surface-measure. To see this, let $E$ be a piece of the sphere over $A \subseteq V$. The cone over $E$ is the image of $A \times (0, 1]$ under $(y, t) \mapsto t X(y)$. The Jacobian of this map is $t^{n-1} |{\det(DX, X)}|$, and this is $t^{n-1} (1 + |\nabla h|^2)^{1/2}$, because $X$ is a unit vector that is orthogonal to the columns of $DX$. So $n$ times the volume of the cone is $\sigma(E)$.
 
 For a smooth function $\psi$ on $S$ with compact support we study the Fourier transform of the measure $\mu = \psi\sigma$:
 $$ \hat\mu(\xi) = \int_S e^{-2\pi i x \cdot \xi} \, \psi(x) \, d\sigma(x) . $$ {#eq:hos-mu-hat}
