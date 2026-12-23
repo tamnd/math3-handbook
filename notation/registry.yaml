@@ -1772,6 +1772,8 @@ symbols:
         meaning: the Borel functional calculus of a normal or self-adjoint operator A applied to f
       - scope: T5/05-extensions
         meaning: the residue degree of an extension of valued fields, the degree of the residue fields, as f(L/K)
+      - scope: D7/05-counting-removal
+        meaning: 'the largest number of triples on n points such that no v points contain e of them, as f(n; v, e)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -11059,6 +11061,8 @@ symbols:
     local:
       - scope: N16/11-multiple-recurrence
         meaning: 'the largest size of a subset of {1, ..., N} with no arithmetic progression of k terms, as r_k(N)'
+      - scope: D7/05-counting-removal
+        meaning: 'the size of the largest subset of {1, ..., n} with no three terms in arithmetic progression, as r_3(n)'
   - latex: '\mathbb{Z}[\alpha]'
     meaning: the ring of the numbers f(alpha) with f a polynomial with integer coefficients
     concept: algebraic-integer
@@ -14619,6 +14623,17 @@ symbols:
   - latex: 'K^{(.)}(.)'
     meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
     concept: complete-partite-hypergraph
+    volume: D7
+  # D7 Extremal Combinatorics, Chapter 5
+  - latex: 'G_S'
+    meaning: 'the graph of a set S of triples, in which two points are adjacent if a triple of S contains both'
+    volume: D7
+  - latex: '[n]^2'
+    meaning: 'the grid of the points (x, y) with whole coordinates from 1 to n'
+    volume: D7
+  - latex: 'K_{.}^+(.)'
+    meaning: 'the complete r-partite graph with parts of size t and one more edge inside one part, as K_r^+(t)'
+    concept: color-critical-graph
     volume: D7
   # N16 Ergodic Theory, Chapter 9
   - latex: '\widehat{\mathcal{B}}'

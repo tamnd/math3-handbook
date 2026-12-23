@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.14pt" height="183.77pt" viewBox="0 0 190.14 183.77">
 <!-- figure d7-rmvl-tripartite from figs/D7/d7-rmvl-tripartite.py, function tripartite; fig:rmvl-tripartite -->
-<metadata id="m3-figure">{"name": "d7-rmvl-tripartite", "source": "figs/D7/d7-rmvl-tripartite.py", "function": "tripartite", "labels": ["fig:rmvl-tripartite"], "sha256": "0284c331e87ca7ac8bf52f0923ef554d4cbe8eb1d22a07b853232148935073ae", "alt": "Three groups of three dots on the sides of a large triangle: X at the left, Y at the right, Z at the bottom, each numbered 0, 1, 2. Six shaded triangles have one corner in each group. Each dot is in two of them."}</metadata>
+<metadata id="m3-figure">{"name": "d7-rmvl-tripartite", "source": "figs/D7/d7-rmvl-tripartite.py", "function": "tripartite", "labels": ["fig:rmvl-tripartite"], "sha256": "e3aad0bbb5a17b02ea27a604454b7274754d4e9041146476de132cf7e7b6e675", "alt": "Three groups of three dots on the sides of a large triangle: X at the left, Y at the right, Z at the bottom, each numbered 0, 1, 2. Six triangles have one corner in each group, three with solid and three with dashed sides. Each dot is in one triangle of each kind. The triangle of the three dots with the number 1 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -39,27 +39,22 @@
 <path clip-rule="nonzero" d="M 0 48 L 189.29 48 L 189.29 165 L 0 165 Z M 0 48 "/>
 </clipPath>
 </defs>
-<path fill="#d2dcf7" d="M 47.33 12.94 L 173.05 64.89 L 65.19 147.77 Z M 47.33 12.94 "/>
-<path fill="#f0ddce" d="M 47.33 12.94 L 158.06 38.93 L 125.18 147.77 Z M 47.33 12.94 "/>
 <path fill="#d2dcf7" d="M 32.34 38.93 L 158.06 38.93 L 95.19 147.77 Z M 32.34 38.93 "/>
-<path fill="#f0ddce" d="M 32.34 38.93 L 143.05 12.94 L 65.19 147.77 Z M 32.34 38.93 "/>
-<path fill="#d2dcf7" d="M 17.33 64.89 L 143.05 12.94 L 125.18 147.77 Z M 17.33 64.89 "/>
-<path fill="#f0ddce" d="M 17.33 64.89 L 173.05 64.89 L 95.19 147.77 Z M 17.33 64.89 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 70.21 -14.34 L 196.5 -66.53 L 88.16 -149.78 Z M 70.21 -14.34 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 </g>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 70.21 -14.34 L 181.45 -40.45 L 148.42 -149.78 Z M 70.21 -14.34 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 70.21 -14.34 L 181.45 -40.45 L 148.42 -149.78 Z M 70.21 -14.34 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 </g>
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 55.16 -40.45 L 181.45 -40.45 L 118.29 -149.78 Z M 55.16 -40.45 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 <g clip-path="url(#clip-2)">
-<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 55.16 -40.45 L 166.37 -14.34 L 88.16 -149.78 Z M 55.16 -40.45 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 55.16 -40.45 L 166.37 -14.34 L 88.16 -149.78 Z M 55.16 -40.45 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 </g>
 <g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 40.08 -66.53 L 166.37 -14.34 L 148.42 -149.78 Z M 40.08 -66.53 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 </g>
 <g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-miterlimit="10" d="M 40.08 -66.53 L 196.5 -66.53 L 118.29 -149.78 Z M 40.08 -66.53 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
+<path fill="none" stroke-width="1.196" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 40.08 -66.53 L 196.5 -66.53 L 118.29 -149.78 Z M 40.08 -66.53 " transform="matrix(0.995, 0, 0, -0.995, -22.57, -1.343)"/>
 </g>
 <path fill="#1f2328" d="M 49.61 12.94 C 49.61 11.68 48.59 10.66 47.33 10.66 C 46.07 10.66 45.05 11.68 45.05 12.94 C 45.05 14.2 46.07 15.22 47.33 15.22 C 48.59 15.22 49.61 14.2 49.61 12.94 Z M 49.61 12.94 "/>
 <path fill="#1f2328" d="M 34.62 38.93 C 34.62 37.66 33.61 36.64 32.34 36.64 C 31.09 36.64 30.06 37.66 30.06 38.93 C 30.06 40.19 31.09 41.21 32.34 41.21 C 33.61 41.21 34.62 40.19 34.62 38.93 Z M 34.62 38.93 "/>

@@ -10,7 +10,7 @@ import (
 // ProgressionFree returns for each j = 0, ..., n a largest subset of {1, ..., j} without three terms in arithmetic
 // progression. The number i is the bit i-1. The sizes are r_3(j). It needs n <= 64.
 func ProgressionFree(n int) []uint64 {
-	// region: progression
+	// region progression
 	best := []uint64{0}
 	for m := 1; m <= n; m++ {
 		want := bits.OnesCount64(best[m-1]) + 1
@@ -102,7 +102,7 @@ type Triple [3]int
 // Triples returns the triples (x, x+a, x+2a) for all residues x modulo m and all a in the set. The points of the three
 // classes are 0, ..., m-1, then m, ..., 2m-1, then 2m, ..., 3m-1.
 func Triples(m int, set []int) []Triple {
-	// region: triples
+	// region triples
 	var t []Triple
 	for x := 0; x < m; x++ {
 		for _, a := range set {
@@ -263,7 +263,7 @@ type Graph struct {
 
 // Accept runs the test for triangle-free graphs with q random vertices: it accepts if it sees no triangle.
 func Accept(g Graph, q int, rnd *rand.Rand) bool {
-	// region: accept
+	// region accept
 	v := make([]int, q)
 	for i := range v {
 		v[i] = rnd.Intn(g.N)

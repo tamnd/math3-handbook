@@ -47,7 +47,7 @@ The probability that the test rejects the graph of @ex:rmvl-test, against the nu
 
 ## Two-sided tests
 
-Some properties can be tested, but not with one-sided error. The number of edges is the first example. A sample shows it quite well.
+Some properties can be tested, but not with one-sided error. The number of edges is the first example. A sample shows it with a small error.
 
 ::: proposition prop:rmvl-sample (The density of a sample)
 Let $G$ be a graph with $n \ge 1$ vertices and $m$ edges. Choose $v_1, \dots, v_q$ independently and uniformly with $q \ge 2$, and let $X$ be the part of the $\binom{q}{2}$ pairs $i < j$ for which $v_i v_j$ is an edge. Then for each $\eta > 0$
