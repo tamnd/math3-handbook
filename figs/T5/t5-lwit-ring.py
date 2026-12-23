@@ -22,7 +22,7 @@ def plot(c):
                        fill=tint("accent", 0.94 - 0.13 * n))
         c.label((x0 + 0.2, 3.75 - 0.72 * n), name, pos="right", size="footnotesize")
         if n < 3:
-            c.label((x0 + STEP / 2, 1.05), "A", pos="center", size="small", color="accent")
+            c.label((x0 + STEP / 2, 1.6), "A", pos="center", size="small", color="accent")
     for n, name in enumerate(QUOTIENTS, 1):
         y, x1 = -0.75 * n + 0.1, STEP * n
         c.segment((0, y), (x1, y), color="ink", width=0.9)

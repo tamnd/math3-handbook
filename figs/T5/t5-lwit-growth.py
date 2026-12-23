@@ -77,7 +77,7 @@ def plot(c):
             if x:
                 side = ("right", 0.12, -0.12) if p == 2 else ("left", -0.1, 0.14)
                 if (p, x) == (2, 5):
-                    side = ("left", -0.14, 0.1)
+                    side = ("above", 0, 0.12)
                 c.label((x + side[1], y + side[2]), str(t), pos=side[0], size="scriptsize", color=color)
-    c.label((4.55, log10(454) + 0.75), "p = 2", pos="right", size="footnotesize", color="accent")
+    c.label((4.8, 3.3), "p = 2", pos="right", size="footnotesize", color="accent")
     c.label((3.08, log10(640) + 0.2), "p = 3", pos="above", size="footnotesize", color="ink")
