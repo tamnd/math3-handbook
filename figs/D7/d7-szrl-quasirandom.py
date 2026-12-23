@@ -8,7 +8,7 @@ from mhb.figlib import WIDE, figure, style
 POS = {"a": (0, 1.5), "b": (3.4, 1.5), "c": (3.4, 0), "d": (0, 0), "e": (6.8, 0)}
 WORD = {"a": "large sets", "b": "all subgraphs", "c": "4-cycles", "d": "common neighbors", "e": "eigenvalues"}
 ARROWS = [("a", "b"), ("b", "c"), ("c", "d"), ("d", "a"), ("c", "e"), ("e", "c")]
-W, H = 1.12, 0.36
+W, H = 1.3, 0.36
 
 
 def reach(s):
