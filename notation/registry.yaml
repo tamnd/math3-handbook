@@ -11888,6 +11888,9 @@ symbols:
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
     volume: C6
+    local:
+      - scope: N13/11-restriction
+        meaning: the restriction of the Fourier transform of f to a surface
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
@@ -12880,4 +12883,13 @@ symbols:
   - latex: '\mathcal{A}_{\mathcal{S}}'
     meaning: the sparse operator of a sparse family S of cubes
     concept: sparse-family
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 11
+  - latex: 'Eg'
+    meaning: the extension of a function g on a surface
+    concept: extension-operator-fourier
+    volume: N13
+  - latex: '\check\mu'
+    meaning: the inverse transform of a measure \mu
+    concept: extension-operator-fourier
     volume: N13
