@@ -152,7 +152,7 @@ is in $E$ with $x^2 + |y|^2 = (|a|^2 + |b|^2)^2 = 1$. Each unit vector $(x, y)$ 
 
 3\. $G/H \cong S^m$ by @prop:gsub-orbit. For $m \ge 3$ the group $\pi_1(S^m)$ is trivial, and each map $S^2 \to S^m$ is homotopic to a constant map (@lem:gsub-sphere-maps). So @thm:gsub-exact-sequence gives the exact sequences
 $$ 1 \to \pi_1(H) \to \pi_1(G) \to 1 , \qquad 1 \to \pi_0(H) \to \pi_0(G) = 1 . $$
-Hence $H$ is connected with $\pi_1(H) \cong \pi_1(G)$. Let $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Let $\mathfrak{h} \subseteq \mathbb{R}^n$ be the Lie algebra of $H$. The map $\exp \colon \mathfrak{h} \to H$ is a homomorphism, and its image contains a neighborhood of $e$. So it is onto, since $H$ is connected, and $H \cong \mathfrak{h}/\Lambda$ with $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. The space $\mathfrak{h}$ is simply connected. So the exact sequence of $\mathfrak{h} \to \mathfrak{h}/\Lambda$ gives $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Then $\Lambda \subseteq \mathbb{Z}^n$ has $n$ elements that are independent over $\mathbb{Z}$. They are also independent over $\mathbb{R}$, because their determinant is not $0$. So $\mathfrak{h} = \mathbb{R}^n$ and $H = G$, so $G/H$ is a point and not $S^m$.
+Hence $H$ is connected with $\pi_1(H) \cong \pi_1(G)$. Let $G = T^n = \mathbb{R}^n/\mathbb{Z}^n$. Let $\mathfrak{h} \subseteq \mathbb{R}^n$ be the Lie algebra of $H$. The map $\exp \colon \mathfrak{h} \to H$ is a homomorphism and is onto by @thm:gexp-abelian. So $H \cong \mathfrak{h}/\Lambda$ with $\Lambda = \mathfrak{h} \cap \mathbb{Z}^n$. The space $\mathfrak{h}$ is simply connected. So the exact sequence of $\mathfrak{h} \to \mathfrak{h}/\Lambda$ gives $\Lambda \cong \pi_1(H) \cong \pi_1(T^n) \cong \mathbb{Z}^n$. Then $\Lambda \subseteq \mathbb{Z}^n$ has $n$ elements that are independent over $\mathbb{Z}$. They are also independent over $\mathbb{R}$, because their determinant is not $0$. So $\mathfrak{h} = \mathbb{R}^n$ and $H = G$, so $G/H$ is a point and not $S^m$.
 :::
 
 ::: solution exr:gsub-arcwise
@@ -162,7 +162,7 @@ Call a curve $c$ as in the exercise an $H$-curve, and let $\mathfrak{h}$ be the 
 
 By @prop:lgp-subalgebra, which Chapter 4 proves in full, there is a connected Lie subgroup $H'$ of $G$ with the Lie algebra $\mathfrak{h}$. We show that $H = H'$.
 
-*$H \subseteq H'$.* Let $c$ be an $H$-curve. For $t < 1$ the curve $s \mapsto c(t)^{-1}c(t + s)$ has values in $H$ and starts at $e$. After a change of the parameter as above, it is an $H$-curve. So the vector $X(t) = d(L_{c(t)^{-1}})c'(t)$ is in $\mathfrak{h}$. For $t = 1$ this holds by continuity. Consider the equation $u'(t) = d(L_{u(t)})X(t)$ with $u(0) = e$ in the Lie group $H'$. Its solutions exist for times that do not depend on the starting point, because left translations carry solutions to solutions, and $[0, 1]$ is compact. So $u$ exists on $[0, 1]$. In $G$ the curves $u$ and $c$ solve the same equation with the same start, so $c = u$. Hence $c(1) \in H'$, and $c$ is smooth as a curve in $H'$.
+*$H \subseteq H'$.* Let $c$ be an $H$-curve. For $t < 1$ the curve $s \mapsto c(t)^{-1}c(t + s)$ has values in $H$ and starts at $e$. After a change of the parameter as above, it is an $H$-curve. So the vector $X(t) = d(L_{c(t)^{-1}})c'(t)$ is in $\mathfrak{h}$. For $t = 1$ this holds by continuity. Consider the equation $u'(t) = d(L_{u(t)})X(t)$ with $u(0) = e$ in the Lie group $H'$. Its solutions exist for times that do not depend on the starting point, because left translations carry solutions to solutions, and $[0, 1]$ is compact. So $u$ exists on $[0, 1]$. In $G$ the curves $u$ and $c$ solve the same equation with the same start, so $c = u$ by part 3 of @lem:gexp-left-velocity. Hence $c(1) \in H'$, and $c$ is smooth as a curve in $H'$.
 
 *$H' \subseteq H$.* Choose $H$-curves $c_1, \dots, c_k$ such that the $c_i'(0)$ form a basis of $\mathfrak{h}$. By the last step they are smooth curves in $H'$. We extend them to smooth curves in $H'$ on some interval $(-\varepsilon, 1]$. The map $(t_1, \dots, t_k) \mapsto c_1(t_1) \cdots c_k(t_k)$ into $H'$ has an invertible differential at $0$. So near $0$ it is a diffeomorphism onto an open set of $H'$. The image of the points with all $t_i > 0$ is a nonempty open subset of $H'$, and it lies in $H$. So $H$ is a subgroup of $H'$ with an interior point. By translation $H$ is open in $H'$. Since $H'$ is connected, $H = H'$ by @prop:gliea-components.
 
@@ -177,7 +177,7 @@ The Lie algebra acts by the operators $x_j\partial_i$ with $i \ne j$ and $x\part
 | $0$ | the whole plane | $0$ |
 | $x^3$ | a triple line | $3$ |
 | $x^2y$ | a double line and a line | $5$ |
-| $x^3 + y^3$ | lines through one point | $6$ |
+| $x^3 + y^3$ | lines through one point, two of them complex | $6$ |
 | $xyz$ | a triangle | $6$ |
 | $x(x^2 + yz)$ | a conic and a line across | $7$ |
 | $y(x^2 - yz)$ | a conic and a tangent | $7$ |

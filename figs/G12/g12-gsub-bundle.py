@@ -1,7 +1,7 @@
 """G12, Chapter 3, fig:gsub-bundle.
 
 (a) The frames (v, w) of the tangent planes along a circle of latitude, with v along the circle. (b) The torus of all
-frames over this circle. The horizontal curve is the choice in (a), the vertical circle is one fiber.
+frames over this circle. The horizontal curve is the choice in (a), drawn where it is in front. The vertical circle is one fiber.
 
 The program checks that (v, w, p) is a rotation at each point and that the frames are continuous around the circle.
 """
@@ -59,6 +59,8 @@ def bundle(l, r):
     f = lambda a, b: ((big + tube * math.cos(b)) * math.cos(a), (big + tube * math.cos(b)) * math.sin(a), tube * math.sin(b))
     s = Scene(r)
     s.surface(f, np.linspace(0, 2 * math.pi, 49), np.linspace(0, 2 * math.pi, 19), "ink", k=(0.7, 0.96))
-    s.curve([f(a, 0.0) for a in np.linspace(0, 2 * math.pi, 97)], bias=0.06, color="accent", width=1.6)
+    seen = np.radians(np.linspace(AZ - 86, AZ + 86, 73))
+    assert all(np.array([math.cos(a), math.sin(a), 0.0]) @ EYE > 0 for a in seen)
+    s.curve([f(a, 0.0) for a in seen], bias=0.15, color="accent", width=1.6)
     s.curve([f(math.radians(-52), b) for b in np.linspace(0, 2 * math.pi, 73)], bias=0.06, color="ink", width=1.4)
     s.draw()

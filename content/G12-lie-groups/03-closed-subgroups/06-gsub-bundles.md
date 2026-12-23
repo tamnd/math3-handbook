@@ -73,7 +73,7 @@ is $\pi \circ F$ for $s = 0$. It is $o$ for $s = 1$ and for $x \in \partial I^2$
 :::
 
 ::: example ex:gsub-sequence-so3 (Why $S^2$ matters)
-For $SO(3) \to S^2$ with $H = SO(2)$ the sequence begins with $\mathbb{Z} \to \pi_1(SO(3)) \to 1$. So the full turn about $e_3$ generates $\pi_1(SO(3))$, a group with two elements, and $i_*$ is not injective. The identity of $S^2$ is not homotopic to a constant map (@cor:pou-sphere-identity).
+For $SO(3) \to S^2$ with $H = SO(2)$ the sequence begins with $\mathbb{Z} \to \pi_1(SO(3)) \to 1$. So the full turn about $e_3$ generates $\pi_1(SO(3))$, a group with two elements, and $i_*$ is not injective. The identity of $S^2$ is not homotopic to a constant map (@cor:pou-sphere-identity, which also uses a smooth map near a continuous one).
 :::
 
 ::: check chk:gsub-bundles

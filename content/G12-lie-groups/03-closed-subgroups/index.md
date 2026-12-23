@@ -8,7 +8,7 @@ Walk along a straight line on a torus. If the slope is $2/3$, you are back at th
 Two lines through $(0, 0)$ on the torus $\mathbb{R}^2/\mathbb{Z}^2$, drawn as a square with opposite sides glued. (a) The line of slope $2/3$ closes. It is a circle of length $\sqrt{13}$. (b) The line of slope $\sqrt 2$ for $0 \le t \le 29$. The marked points of the left side have the heights $n\sqrt 2$ modulo $1$ for $n = 5$, $12$ and $29$.
 :::
 
-Both lines are subgroups of the torus. The first is a circle inside it. The second is a smooth curve, but no picture near the start shows it as one curve. The difference decides which subgroups of a Lie group are again Lie groups, and which quotients are manifolds. The condition is easy to test: the subgroup must be closed.
+Both lines are subgroups of the torus. The first is a circle inside it. The second is a smooth curve, but no picture near the start shows it as one curve. The difference decides which subgroups are submanifolds of the Lie group, and which quotients are manifolds. The test is one condition: the subgroup must be closed.
 
 Section 3.1 studies the two lines. Section 3.2 proves that a closed subgroup of any Lie group is a Lie group, and Section 3.3 describes the subgroups that are not closed. Section 3.4 makes the set of cosets of a closed subgroup into a manifold. In Section 3.5 each orbit is such a manifold, and frames, subspaces and flags are examples. A group is a bundle over its quotient (Section 3.6), and an exact sequence compares their fundamental groups. Section 3.7 uses it for $SU(n)$, $U(n)$, $Sp(n)$ and $SO(n)$. Section 3.8 splits a group of matrices into a compact group and a vector space, and Section 3.9 computes.
 

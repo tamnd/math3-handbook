@@ -32,7 +32,7 @@ Let $H$ be a closed subgroup of a Lie group $G$. Then $H$ is an [[embedded-subma
 :::
 
 ::: proof
-*Step 1: $\mathfrak{h}$ is a subalgebra, and $\operatorname{Ad}(h)\mathfrak{h} = \mathfrak{h}$ for $h \in H$.* By definition $\mathfrak{h}$ contains the multiples of its elements. Let $X, Y \in \mathfrak{h}$ with $X + Y \ne 0$. For large $k$ the Baker-Campbell-Hausdorff formula of Chapter 2 gives
+*Step 1: $\mathfrak{h}$ is a subalgebra, and $\operatorname{Ad}(h)\mathfrak{h} = \mathfrak{h}$ for $h \in H$.* By definition $\mathfrak{h}$ contains the multiples of its elements. Let $X, Y \in \mathfrak{h}$ with $X + Y \ne 0$. For large $k$ the Baker-Campbell-Hausdorff formula (@thm:gexp-dynkin, with @eq:gexp-remainder) gives
 $$ \exp(X/k) \exp(Y/k) = \exp Z_k , \qquad Z_k = \frac{1}{k}(X + Y) + O(k^{-2}) . $$ {#eq:gsub-sum}
 So $Z_k \to 0$, and $Z_k \ne 0$ for large $k$. The direction $Z_k/|Z_k|$ tends to $(X + Y)/|X + Y|$, and $\exp Z_k \in H$. By @lem:gsub-limit, $X + Y \in \mathfrak{h}$. For $h \in H$ and $Y \in \mathfrak{h}$ we have $\exp(t\operatorname{Ad}(h)Y) = h\exp(tY)h^{-1} \in H$ by @thm:gliea-ad, so $\operatorname{Ad}(h)Y \in \mathfrak{h}$. For $X, Y \in \mathfrak{h}$ the curve $\operatorname{Ad}(\exp tX)Y$ therefore lies in the vector space $\mathfrak{h}$, and so does its derivative $[X, Y]$ at $t = 0$.
 
@@ -43,7 +43,7 @@ $$ \Phi \colon \mathfrak{m} \times \mathfrak{h} \to G , \qquad \Phi(Y, X) = \exp
 Its differential at $(0, 0)$ is $(Y, X) \mapsto Y + X$, which is invertible. By the inverse function theorem there are balls $U_{\mathfrak{m}}$ and $U_{\mathfrak{h}}$ about $0$ such that $\Phi$ is a diffeomorphism of $U_{\mathfrak{m}} \times U_{\mathfrak{h}}$ onto an open set $W$. We take the radius of $U_{\mathfrak{m}}$ less than $\varepsilon$. Let $\exp Y \exp X \in W \cap H$. Then $\exp Y \in H$, and $Y = 0$ by Step 2. So
 $$ H \cap W = \Phi(\{0\} \times U_{\mathfrak{h}}) = \exp U_{\mathfrak{h}} . $$ {#eq:gsub-slice}
 
-*Step 4: the whole of $H$.* By @eq:gsub-slice, $\Phi^{-1}$ is a slice chart for $H$ at $e$. For $h \in H$ the map $L_h$ is a diffeomorphism of $G$ with $L_h(H) = H$, so it carries the slice chart to one at $h$. By @thm:sie-slice-chart, $H$ is an embedded submanifold with $T_eH = \mathfrak{h}$. The product $H \times H \to G$ and the inverse $H \to G$ are smooth with values in $H$. So they are smooth as maps into $H$, by @thm:sie-immersed-smooth, and $H$ is a Lie group. Its one-parameter subgroups are those of $G$ that lie in $H$, so the bracket and the exponential map of $\mathfrak{h}$ are those of $\mathfrak{g}$.
+*Step 4: the whole of $H$.* By @eq:gsub-slice, $\Phi^{-1}$ is a slice chart for $H$ at $e$. For $h \in H$ the map $L_h$ is a diffeomorphism of $G$ with $L_h(H) = H$, so it carries the slice chart to one at $h$. By @thm:sie-slice-chart, $H$ is an embedded submanifold with $T_eH = \mathfrak{h}$. The product $H \times H \to G$ and the inverse $H \to G$ are smooth with values in $H$. So they are smooth as maps into $H$, by @thm:sie-immersed-smooth, and $H$ is a Lie group. The inclusion $H \to G$ is a homomorphism of Lie groups. So by @thm:lgp-homomorphism the bracket and the exponential map of $\mathfrak{h}$ are those of $\mathfrak{g}$.
 :::
 
 The cases $\mathfrak{h} = 0$ and $\mathfrak{h} = \mathfrak{g}$ are allowed. In the first, $H \cap W = \{e\}$ and $H$ is discrete. In the second, $H$ is open. @fig:gsub-chart shows the set $W$, cut into pieces of cosets $gH$ by the coordinate $Y$.

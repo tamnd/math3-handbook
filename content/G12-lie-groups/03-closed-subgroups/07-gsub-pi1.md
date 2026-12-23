@@ -9,7 +9,7 @@ Let $m \ge 3$. Each continuous map $S^2 \to S^m$ is homotopic to a constant map.
 :::
 
 ::: proof
-The map is homotopic to a smooth map $f$ (@prop:pou-approximation). Since $2 < m$, the image $f(S^2)$ has measure zero in $S^m$, by the easy case @prop:pou-mini-sard of [[sard-theorem|Sard's theorem]]. So some point $q \in S^m$ is not in the image. The space $S^m \setminus \{q\}$ is homeomorphic to $\mathbb{R}^m$ by stereographic projection. In $\mathbb{R}^m$ each map is homotopic to a constant map, by $(x, s) \mapsto (1 - s)f(x)$.
+The map is homotopic to a smooth map $f$ (@prop:pou-approximation, which G4 states without proof). Since $2 < m$, the image $f(S^2)$ has measure zero in $S^m$, by the easy case @prop:pou-mini-sard of [[sard-theorem|Sard's theorem]]. So some point $q \in S^m$ is not in the image. The space $S^m \setminus \{q\}$ is homeomorphic to $\mathbb{R}^m$ by stereographic projection. In $\mathbb{R}^m$ each map is homotopic to a constant map, by $(x, s) \mapsto (1 - s)f(x)$.
 :::
 
 ::: theorem thm:gsub-pi1-classical (Fundamental groups of the compact classical groups)
