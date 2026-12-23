@@ -1,7 +1,7 @@
 ---
 title: "Mật độ"
 source: content/N16-ergodic-theory/01-measure-preserving/05-mps-density.md
-source_hash: "63949037"
+source_hash: "68a19d45"
 translator: agent
 reviewed_by: ""
 ---

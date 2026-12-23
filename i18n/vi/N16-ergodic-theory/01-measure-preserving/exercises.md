@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N16-ergodic-theory/01-measure-preserving/exercises.md
-source_hash: "eb565df0"
+source_hash: "ca5694d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Chứng minh @prop:mps-baker.
 :::
 
 ::: exercise exr:mps-piecewise-linear {level=3}
-Cho $0 = t_0 < t_1 < \dots < t_n = 1$ và $I_i = (t_{i-1}, t_i)$. Trên mỗi $I_i$ cho $T$ là tuyến tính với hệ số góc $s_i \ne 0$, và cho $T$ biến $I_i$ lên hợp của một số khoảng trong các khoảng này, sai khác hữu hạn điểm. Chứng minh rằng $T$ bảo toàn một độ đo xác suất có mật độ là hằng trên mỗi $I_i$.
+Cho $0 = t_0 < t_1 < \dots < t_n = 1$ và $I_i = (t_{i-1}, t_i)$. Trên mỗi $I_i$ cho $T$ là afin với hệ số góc $s_i \ne 0$, và cho $T$ biến $I_i$ lên hợp của một số khoảng trong các khoảng này, sai khác hữu hạn điểm. Chứng minh rằng $T$ bảo toàn một độ đo xác suất có mật độ là hằng trên mỗi $I_i$.
 :::
 
 ::: exercise exr:mps-boole-ergodic {level=4 source=adlerweiss1973}
