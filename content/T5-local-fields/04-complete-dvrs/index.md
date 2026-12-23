@@ -17,12 +17,10 @@ The second theme is the choice of digits. The usual digits $0, 1, \dots, p - 1$ 
 After this chapter you can:
 
 - lift generators of a module modulo $\pi$ to generators of the module, and say why completeness is needed;
-- compute the Teichmüller representative of an element of a finite field, and expand a number in these digits;
-- find a field of representatives when $K$ and $k$ have the same characteristic;
+- compute the Teichmüller representative of an element of a finite field, and find a field of representatives when $K$ and $k$ have the same characteristic;
 - describe the unit groups $U_K^{(n)}$ and the action of the $p$-th power on them;
 - compute $p$-adic logarithms and exponentials with a proved number of digits;
-- write $K^\times$ as a product of known groups, in both characteristics;
-- count the classes of $K^\times$ modulo $m$-th powers;
+- write $K^\times$ as a product of known groups, in both characteristics, and count the classes modulo $m$-th powers;
 - list all local fields.
 
 ## Prerequisites

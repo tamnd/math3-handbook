@@ -2656,10 +2656,10 @@
 - id: higher-unit-group
   term:
     en: higher unit group
-    vi: nhóm đơn vị bậc cao
+    vi: nhóm khả nghịch bậc cao
   forms:
     en: [higher unit groups]
-    vi: [các nhóm đơn vị bậc cao]
+    vi: [các nhóm khả nghịch bậc cao]
   home: T5/04-complete-dvrs/05-lcdv-filtration
   prerequisites: [valuation-ring, uniformizer]
 - id: p-adic-logarithm
