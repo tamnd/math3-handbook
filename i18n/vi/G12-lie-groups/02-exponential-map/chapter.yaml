@@ -1,0 +1,9 @@
+title: "Ánh xạ mũ"
+budget: 29
+concepts: [derivative-of-exp, bch-formula, locally-isomorphic-groups, exponential-coordinates, coordinates-second-kind, no-small-subgroups]
+figures: [g12-gexp-opening, g12-gexp-discrete, g12-gexp-abelian, g12-gexp-derivative, g12-gexp-singular, g12-gexp-domain, g12-gexp-bch, g12-gexp-small, g12-gexp-splitting]
+sources: [hilbert1902b, vonneumann1929, campbell1897, baker1905, dynkin1947b, vonneumann1933, zassenhaus1938, gleason1952, montgomeryzippin1952, yamabe1953, goldberg1956, breuillardgreentao2012, pardon2013, achillesbonfiglioli2012, hall2015, duistermaatkolk2000, knapp2023, tao2014, mathlib2026]
+source: content/G12-lie-groups/02-exponential-map/chapter.yaml
+source_hash: "4b5f6a33"
+translator: agent
+reviewed_by: ""
