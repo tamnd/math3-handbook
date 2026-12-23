@@ -59,7 +59,7 @@ in $L^2$, the second term by dominated convergence; integrate $G_\varepsilon(u_k
 By part 1 and @thm:qfrm-beurling-deny, $e^{t\Delta_U}$ is positivity preserving for every open set $U$.
 
 ::: proposition prop:qfrm-domination (Domination of heat operators)
-Let $U \subset V$ be open, $f \in L^2(U)$ extended by $0$ to $V$, and $t \ge 0$. Then, almost everywhere on $V$,
+Let $U \subset V$ be open, $f \in L^2(U)$ extended by $0$ to $V$, and $t > 0$. Then, almost everywhere on $V$,
 $$ |e^{t\Delta_U} f| \le e^{t\Delta_V} |f| \le K_t * |f| , $$
 with $e^{t\Delta_U} f$ extended by $0$ outside $U$ and the heat kernel $K_t$ of @def:fpde-heat-kernel.
 :::
