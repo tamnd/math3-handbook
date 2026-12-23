@@ -14111,6 +14111,21 @@ symbols:
   - latex: 'q_h'
     meaning: the Robin form with the parameter h on H^1(0, 1)
     volume: N12
+  - latex: 'A \dotplus B'
+    meaning: the form sum of two semibounded self-adjoint operators, the operator of the sum of their closed forms on the intersection of the form domains
+    volume: N12
+  # N12 Spectral Theory, Chapter 7
+  - latex: 'P_\Gamma'
+    meaning: the Riesz projection of a closed operator for a circle Gamma in its resolvent set
+    concept: riesz-projection
+    volume: N12
+  - latex: 'H_\alpha'
+    meaning: the point interaction -d^2/dx^2 + alpha delta on the real line
+    concept: delta-potential
+    volume: N12
+  - latex: 'H_L'
+    meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
+    volume: N12
   # N16 Ergodic Theory, Chapter 5
   - latex: 'R_a'
     meaning: 'the rotation of a compact group by its element a, as R_a(x) = ax'
