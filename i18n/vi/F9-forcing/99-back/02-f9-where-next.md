@@ -42,7 +42,7 @@ Năm cuốn sách bao quát phần lớn nội dung của cuốn này, mỗi cu�
 
 - K. Kunen, *Set Theory*, gần với cuốn sách này nhất. Sách trình bày các mô hình, $\mathbf{L}$, forcing và forcing lặp, và có nhiều bài tập. Hãy đọc nó song song với Chương 1 đến 9.
 - T. Jech, *Set Theory*, là cuốn tra cứu lớn. Sách có gần như toàn bộ nội dung cuốn này và nhiều phần của F16.
-- A. Kanamori, *The Higher Infinite*, kể lý thuyết về các bản số lớn cùng lịch sử của nó. Sách đi tiếp từ Chương 10 và 11.
+- A. Kanamori, *The Higher Infinite*, trình bày lý thuyết về các bản số lớn cùng lịch sử của nó. Sách đi tiếp từ Chương 10 và 11.
 - A. S. Kechris, *Classical Descriptive Set Theory*, là tài liệu tham khảo cho các tập Borel và các tập xạ ảnh của Chương 11.
 - N. Weaver, *Forcing for Mathematicians*, thì ngắn, và đi nhanh tới các ứng dụng trong giải tích và đại số. Cuốn này hợp để đọc cùng Chương 4 đến 6 và 9.
 

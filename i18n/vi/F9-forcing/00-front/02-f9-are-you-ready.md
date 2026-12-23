@@ -18,7 +18,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 4. Tập $\omega_2$ có bao nhiêu tập con hữu hạn? Nó có bao nhiêu tập con đếm được nếu CH đúng?
 5. Hãy sắp các bản số $\aleph_1^{\aleph_0}$, $2^{\aleph_0}$ và $2^{\aleph_1}$ theo thứ tự $\le$. Những bản số nào trong đó bằng nhau mà không cần giả thiết nào ngoài ZFC? Những bản số nào bằng nhau khi có GCH?
 6. Hãy tìm độ đồng cuối của $\omega_1 + \omega$, của $\aleph_{\omega_1}$ và của $\aleph_{\omega + 1}$. Trong các bản số $\aleph_1$, $\aleph_\omega$, $\aleph_{\omega + 1}$ và $\aleph_{\omega_1}$, định lý König loại trừ những bản số nào khỏi các giá trị của $2^{\aleph_0}$?
-7. Cho $f(\alpha) < \alpha$ với mỗi số thứ tự giới hạn đếm được $\alpha > 0$. Hãy chứng minh rằng $f$ nhận một giá trị nào đó tại không đếm được các $\alpha$. Bạn dùng bổ đề nào, và nó nói gì về tập các $\alpha$ này?
+7. Cho $f(\alpha) < \alpha$ với mỗi số thứ tự giới hạn đếm được $\alpha > 0$. Hãy chứng minh rằng có một giá trị mà $f$ nhận trên một tập không đếm được các $\alpha$. Bạn dùng bổ đề nào, và nó nói gì về tập các $\alpha$ này?
 
 ## Logic
 

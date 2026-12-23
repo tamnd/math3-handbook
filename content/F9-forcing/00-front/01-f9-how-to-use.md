@@ -28,7 +28,7 @@ When you finish the book, you can:
 - give the regular cardinals the powers that Easton's theorem allows;
 - use Martin's axiom without any forcing, and prove that it is consistent;
 - build an ultrapower of the universe from a measurable cardinal, and prove that $\mathbf{V}$ is not $\mathbf{L}$;
-- say which statements on the reals forcing cannot change, and prove that open and analytic games are determined;
+- say which statements on the reals forcing cannot change, and prove that open games are determined, and analytic games too if there is a measurable cardinal;
 - say which of these theorems a machine has checked, and in which form.
 
 ## Who this book is for
@@ -78,7 +78,7 @@ A few objects come back in many chapters. Test each new theorem on them.
 - The stage $V_4$ with its 16 sets, and the stage $V_{\omega + \omega}$.
 - The set $H(\kappa)$ of all sets that are built from fewer than $\kappa$ sets.
 - The finite partial functions from $\omega$ to $\{0, 1\}$, which add one new real, and their relative with $\omega_2 \times \omega$ in place of $\omega$.
-- The countable partial functions from $\omega_1$ to $\mathbb{R}$, which make CH true.
+- The countable partial functions from $\omega_1$ to $\{0, 1\}$, which make CH true.
 - The filter of the clubs of $\omega_1$, and a normal ultrafilter on a measurable cardinal.
 
 ## Notation

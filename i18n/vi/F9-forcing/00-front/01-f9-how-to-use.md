@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F9-forcing/00-front/01-f9-how-to-use.md
-source_hash: "cbbf1b0e"
+source_hash: "d91736cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Khi học xong cuốn sách, bạn có thể:
 - cho các bản số chính quy những lũy thừa mà định lý Easton cho phép;
 - dùng tiên đề Martin mà không cần forcing, và chứng minh rằng tiên đề ấy phi mâu thuẫn;
 - dựng một siêu lũy thừa của vũ trụ từ một bản số đo được, và chứng minh rằng $\mathbf{V}$ khác $\mathbf{L}$;
-- nói những phát biểu nào về các số thực mà forcing không thể thay đổi, và chứng minh rằng các trò chơi mở và các trò chơi giải tích là xác định;
+- nói những phát biểu nào về các số thực mà forcing không thể thay đổi, và chứng minh rằng các trò chơi mở là xác định, và các trò chơi giải tích cũng vậy nếu có một bản số đo được;
 - nói định lý nào trong số này đã được máy kiểm tra, và ở dạng nào.
 
 ## Cuốn sách này dành cho ai
@@ -82,7 +82,7 @@ Một vài đối tượng trở lại trong nhiều chương. Hãy thử mỗi 
 - Tầng $V_4$ với 16 tập của nó, và tầng $V_{\omega + \omega}$.
 - Tập $H(\kappa)$ gồm mọi tập được dựng từ ít hơn $\kappa$ tập.
 - Các hàm bộ phận hữu hạn từ $\omega$ đến $\{0, 1\}$, vốn thêm một số thực mới, và các hàm tương tự với $\omega_2 \times \omega$ thay cho $\omega$.
-- Các hàm bộ phận đếm được từ $\omega_1$ đến $\mathbb{R}$, vốn làm cho CH đúng.
+- Các hàm bộ phận đếm được từ $\omega_1$ đến $\{0, 1\}$, vốn làm cho CH đúng.
 - Bộ lọc của các tập club của $\omega_1$, và một siêu lọc chuẩn tắc trên một bản số đo được.
 
 ## Ký hiệu

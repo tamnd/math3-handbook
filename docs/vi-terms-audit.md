@@ -4461,13 +4461,13 @@ Words that need a choice:
 
 | English | Vietnamese |
 |---|---|
-| forcing (the method, the subject); forcing poset; forcing theorem; product forcing; iterated forcing | forcing, kept as a noun: phương pháp forcing; poset forcing; định lý forcing; forcing tích; forcing lặp. The pages of F2 and F3 name the volume F9 Phương pháp forcing already, so the row of section 5.34 that calls the forcing of F3 phương pháp cưỡng bức does not hold here |
+| forcing (the method, the subject); forcing poset; forcing theorem; product forcing; iterated forcing | forcing, kept as a noun: phương pháp forcing; poset forcing; định lý forcing; forcing tích; forcing lặp. The pages of F2 and F3 name the volume F9 Phương pháp forcing already, so the rows of sections 5.11 and 5.34 that have phương pháp cưỡng bức do not hold here |
 | to force; forcing relation; $p \Vdash \varphi$; forced | cưỡng bức; quan hệ cưỡng bức; $p$ cưỡng bức $\varphi$; được cưỡng bức. This is the word of F7 for Kripke models. Buộc is the everyday verb and never means the relation |
 | generic; generic filter; generic extension; $M$-generic | generic; bộ lọc generic; mở rộng generic; generic trên $M$. Điểm tổng quát is the generic point of A7, so tổng quát is not used here |
 | condition; stronger; weaker; compatible; incompatible | điều kiện; mạnh hơn, which is $\le$; yếu hơn; tương thích; không tương thích |
 | chain condition; countable chain condition, ccc; antichain | điều kiện xích; điều kiện xích đếm được, ccc; phản xích. In F9 two elements of a phản xích are không tương thích, which is more than không so sánh được of D7; the definition says so |
 | dense (in a poset; in a space); open dense | trù mật; mở trù mật |
-| poset; partial order | poset; thứ tự bộ phận, the word of the registry |
+| poset; partial order | poset; thứ tự bộ phận, the word of the registry. D2 says tập sắp thứ tự for a poset, and that word stays there |
 | model; ground model; transitive model; countable transitive model | mô hình; mô hình nền; mô hình bắc cầu; mô hình bắc cầu đếm được |
 | inner model; inner model theory | mô hình trong; lý thuyết mô hình trong. In a list of volumes F16 is Bản số lớn và các mô hình trong |
 | absolute; absoluteness; upward absolute, downward absolute | tuyệt đối; tính tuyệt đối; tuyệt đối đi lên, tuyệt đối đi xuống |
@@ -4500,14 +4500,14 @@ Words that need a choice:
 | zero sharp $0^\#$ | không thăng, with the sign beside it |
 | large cardinal; inaccessible; measurable; supercompact | bản số lớn; không đạt tới được; đo được; siêu compact |
 | property of Baire; Baire category theorem; Baire space $\omega^\omega$ | tính chất Baire; định lý phạm trù Baire; không gian Baire |
-| meager; comeager; nowhere dense; measure zero | gầy; phần dư, as in the registry; không đâu trù mật; độ đo không. Giả sử is not needed for giả định |
+| meagre; residual (comeagre); nowhere dense; measure zero | gầy; phần dư, as in the registry; không đâu trù mật; độ đo không |
 | perfect set; perfect set property | tập hoàn hảo; tính chất tập hoàn hảo |
 | analytic set; analytic function | tập giải tích; hàm giải tích. The two have no link, and Chapter 11 says so once |
 | boldface; lightface | chữ đậm; chữ mảnh |
 | infinite game; winning strategy; determined; undetermined | trò chơi vô hạn; chiến lược thắng; xác định; không xác định. Where xác định can be read as "to determine", write trò chơi là xác định |
 | consistent; consistency; independent; relative consistency | phi mâu thuẫn; tính phi mâu thuẫn; độc lập; tính phi mâu thuẫn tương đối |
 | consistency strength | độ mạnh phi mâu thuẫn, the word of F7 |
-| landmark (of the volume) | cột mốc |
+| milestone (of the volume) | cột mốc |
 | claim (of a preprint); claim (inside a proof); stated without proof | tuyên bố; khẳng định; được phát biểu mà không chứng minh |
 | preprint; referee | bản thảo; người phản biện |
 
