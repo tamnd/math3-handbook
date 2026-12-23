@@ -19,7 +19,7 @@ Here $b$ is invariant if $b(gv, gw) = b(v, w)$. An invariant $b$ is the same as 
 Let $G$ be a compact Lie group and $V$ irreducible.
 
 1. $V$ has the real type exactly if there is a basis of $V$ in which all $g$ are real matrices.
-2. $V$ has the quaternionic type exactly if there is a $G$-map $J \colon V \to V$ with $J(cv) = \bar cJv$ and $J^2 = -1$. Then $\dim V$ is even.
+2. $V$ has the quaternionic type exactly if there is an antilinear map $J \colon V \to V$ (so $J(cv) = \bar cJv$) that commutes with $G$ and has $J^2 = -1$. Then $\dim V$ is even.
 :::
 
 ::: proof

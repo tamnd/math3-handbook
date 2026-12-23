@@ -35,7 +35,7 @@ Find the matrix $D^2(r(\beta))$ from the turn of the functions $x$, $y$, $z$ and
 :::
 
 ::: exercise exr:sutw-casimir-polynomials {level=2}
-Prove $L_Sp = -l(l + 1)p$ on $S^2$ for $p \in \mathcal{H}_l$ without the Laplace-Beltrami operator: take $C$ in place of $L_S$, and express $\sum_k Y_k^2$ on the polynomials by $|v|^2$, $L$ and $\mathcal{E} = x\frac{\partial}{\partial x} + y\frac{\partial}{\partial y} + z\frac{\partial}{\partial z}$.
+Prove $Cp = -l(l + 1)p$ for $p \in \mathcal{H}_l$ directly: express $\sum_k Y_k^2$ on the polynomials by $|v|^2$, $L$ and $\mathcal{E} = x\frac{\partial}{\partial x} + y\frac{\partial}{\partial y} + z\frac{\partial}{\partial z}$.
 :::
 
 ::: exercise exr:sutw-u2 {level=2}

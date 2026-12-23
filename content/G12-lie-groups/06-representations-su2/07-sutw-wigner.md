@@ -7,7 +7,7 @@ The **Wigner matrix** $D^m(g)$ is the matrix of $g \in SU(2)$ on $V_m$ in the ba
 $$ gp_k = \sum_{j=0}^m D^m_{jk}(g) \, p_j . $$ {#eq:sutw-wigner}
 :::
 
-So $D^m(gh) = D^m(g)D^m(h)$, and $D^m(g)$ is unitary (@prop:sutw-scalar-product). By @ex:sutw-small $D^1(g) = g$. By @eq:sutw-torus-action $D^m(d(t))$ is diagonal with the entries $e^{i(m-2j)t}$. Each $g$ is a product $d(\alpha/2)\,r(\beta)\,d(\gamma/2)$ with Euler angles $\alpha, \beta, \gamma$ (@ex:lhaa-euler). Hence $D^m_{jk}(g) = e^{i(m-2j)\alpha/2}\,D^m_{jk}(r(\beta))\,e^{i(m-2k)\gamma/2}$, and only the turns $r(\beta)$ about the $y$-axis need work.
+So $D^m(gh) = D^m(g)D^m(h)$, and $D^m(g)$ is unitary (@prop:sutw-scalar-product). By @ex:sutw-small $D^1(g) = g$. By @eq:sutw-torus-action $D^m(d(t))$ is diagonal with the entries $e^{i(m-2j)t}$. The product $d(\alpha/2)\,r(\beta)\,d(\gamma/2)$ has $a = e^{i(\alpha+\gamma)/2}\cos\frac\beta2$ and $b = -e^{i(\alpha-\gamma)/2}\sin\frac\beta2$. So each $g$ has this form with $0 \le \beta \le \pi$ and real $\alpha$ and $\gamma$. These are Euler angles of $\rho(g)$ (compare @ex:lhaa-euler). Hence $D^m_{jk}(g) = e^{i(m-2j)\alpha/2}\,D^m_{jk}(r(\beta))\,e^{i(m-2k)\gamma/2}$, and only the turns $r(\beta)$ about the $y$-axis need work.
 
 ::: theorem thm:sutw-wigner-formula (The entries)
 For $g$ as in @eq:sutw-element

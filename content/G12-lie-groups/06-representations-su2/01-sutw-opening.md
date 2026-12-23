@@ -22,10 +22,10 @@ This proof is a trick for one space. We want a method for all spaces on which ro
 In an elastic solid the energy of a small deformation is a quadratic form on the space of the symmetric matrices, which has dimension $6$. A quadratic form in $6$ variables has $6 \cdot 7/2 = 21$ coefficients. So a crystal can need $21$ numbers. A material without a preferred direction has a law that all rotations keep. How many numbers does it need? The $21$ coefficients split under $SO(3)$ into pieces of the dimensions $1, 1, 5, 5, 9$ (@exr:sutw-elastic-law). The rotations fix only the pieces of dimension $1$. So two numbers are enough.
 :::
 
-The dimensions $1, 5, 9$ are odd. We shall see that $SO(3)$ has one irreducible complex representation in each odd dimension, and no others.
+The dimensions $1, 5, 9$ are odd. We shall see that $SO(3)$ has one irreducible complex representation in each odd dimension, and no others of finite dimension.
 
 ::: check chk:sutw-opening
 1. Split the form $3x^2 + 2xy$ into a multiple of $x^2 + y^2 + z^2$ and a form with trace $0$.
 2. Which rotations keep the form $x^2 + y^2 - 2z^2$?
-3. The group $O(3)$ acts on the quadratic forms by @eq:sutw-turn-form too. Does the space $S_0$ split under a smaller group, the turns about the $z$-axis?
+3. Does the space $S_0$ split under a smaller group, the turns about the $z$-axis?
 :::

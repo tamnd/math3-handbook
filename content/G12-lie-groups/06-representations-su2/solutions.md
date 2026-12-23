@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:sutw-types
 1. Dimension $4$ is $V_3$, of the quaternionic type. Dimension $5$ is $V_4$, of the real type.
-2. Yes. Let $K(v, w) = (-Jw, Jv)$ on $V \oplus V$. Then $K$ is an antilinear $G$-map, and $K^2(v, w) = (-J^2v, -J^2w) = (v, w)$. As in the proof of @prop:sutw-structure the vectors with $K(v, w) = (v, w)$ form a real space that $G$ keeps, and one of its bases is a basis of $V \oplus V$.
+2. Yes. Let $K(v, w) = (-Jw, Jv)$ on $V \oplus V$. Then $K$ is antilinear and commutes with $G$, and $K^2(v, w) = (-J^2v, -J^2w) = (v, w)$. As in the proof of @prop:sutw-structure the vectors with $K(v, w) = (v, w)$ form a real space that $G$ keeps, and one of its bases is a basis of $V \oplus V$.
 3. A bilinear form on $\mathbb{C}$ is $b(v, w) = cvw$, and $g$ multiplies it by $e^{2ikt}$. So the type is real for $k = 0$ and complex for $k \ne 0$.
 :::
 

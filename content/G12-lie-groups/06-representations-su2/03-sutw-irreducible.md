@@ -67,7 +67,7 @@ For $m = 1$ the basis is $p_0 = z_2$, $p_1 = -z_1$. By @eq:sutw-action $gp_0 = \
 
 For $m = 2$ the space $V_2$ is isomorphic to $\mathbb{C}^3$ with the rotations $\rho(g)$. Written as linear functions on $\mathbb{R}^3$, the basis is
 $$ p_0 = -\tfrac{1}{\sqrt2}(x - iy) , \qquad p_1 = z , \qquad p_2 = \tfrac{1}{\sqrt2}(x + iy) . $$ {#eq:sutw-linear-functions}
-The turn by $\theta$ about the $z$-axis takes the function $x - iy$ to $e^{i\theta}(x - iy)$, so its weight is $2$.
+The turn by $\theta$ about the $z$-axis takes the function $x - iy$ to $e^{i\theta}(x - iy)$, so its weight is $2$. So the space contains some $V_m$ with $m \ge 2$, and as its dimension is $3$, it is $V_2$. The operator $F$ gives $Fp_0 = \sqrt2\,p_1$ and $Fp_1 = \sqrt2\,p_2$, as in @eq:sutw-ladder.
 :::
 
 ::: check chk:sutw-irreducible

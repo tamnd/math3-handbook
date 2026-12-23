@@ -52,11 +52,11 @@ func Wigner(m int, g Element) [][]complex128 {
 }
 ```
 
-The number of operations is of the order $m^3$. The maps $W$, $W^*$ and $D^{n-1} \mapsto D^{n-1} \otimes g$ do not increase norms. So an error in one step is not amplified by the later steps. For $m = 40$ and the turn by $90^\circ$ the entries of $D^{\mathsf{T}}D - 1$ are below $10^{-14}$, and the finite sum has an error of more than $10^{-10}$.
+The number of operations is of the order $m^3$. The maps $W$, $W^*$ and $D^{n-1} \mapsto D^{n-1} \otimes g$ do not increase norms. So an error in one step is not amplified by the later steps. For $m = 40$ and the turn by $90^\circ$ the entries of $D^{\mathsf{T}}D - 1$ are below $10^{-14}$, and the finite sum, with factorials from the logarithm of the gamma function, has an error of more than $10^{-10}$.
 
 ## Coefficients of a tensor product
 
-Let $M = a + b - 2r$ with $0 \le r \le \min(a, b)$. The subspace $V_M$ of $V_a \otimes V_b$ has an orthonormal basis $q_0, \dots, q_M$ that $E$ and $F$ move as in @eq:sutw-ladder. By the weights only products $p_i \otimes p_k$ with $i + k = j + r$ occur in $q_j$. The vector $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ has $Eq_0 = 0$, and by @eq:sutw-ladder this means
+Here $a$ and $b$ are degrees. Let $M = a + b - 2r$ with $0 \le r \le \min(a, b)$. The subspace $V_M$ of $V_a \otimes V_b$ has an orthonormal basis $q_0, \dots, q_M$ that $E$ and $F$ move as in @eq:sutw-ladder. By the weights only products $p_i \otimes p_k$ with $i + k = j + r$ occur in $q_j$. The vector $q_0 = \sum_i c_i \, p_i \otimes p_{r-i}$ has $Eq_0 = 0$, and by @eq:sutw-ladder this means
 $$ \sqrt{(i+1)(a-i)} \; c_{i+1} = -\sqrt{(r-i)(b-r+i+1)} \; c_i , \qquad 0 \le i < r . $$ {#eq:sutw-highest}
 So $q_0$ is unique up to a factor. We choose $c_0 > 0$.
 
