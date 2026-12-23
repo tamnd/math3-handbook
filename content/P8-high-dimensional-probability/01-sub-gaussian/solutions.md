@@ -21,7 +21,7 @@ title: Solutions
 
 ::: answer chk:sgv-sums
 1. The sum is Gaussian with variance $n$, so its norm is $\sqrt{8n/3}$. The bound is $\sqrt{\frac{16}{3} \cdot n \cdot \frac{8}{3}}$. It is too large by the factor $\frac{4}{\sqrt{3}} \approx 2.3$.
-2. The mean of the product $\prod_i e^{\lambda X_i}$ is the product of the means. For $X_1 = X_2 = \varepsilon$ the square of the norm of the sum is $4\lVert \varepsilon \rVert_{\psi_2}^2$, and the sum of the squares is $2\lVert \varepsilon \rVert_{\psi_2}^2$.
+2. For $X_1 = X_2 = \varepsilon$ the square of the norm of the sum is $4\lVert \varepsilon \rVert_{\psi_2}^2$, and the sum of the squares is $2\lVert \varepsilon \rVert_{\psi_2}^2$.
 :::
 
 ::: answer chk:sgv-psi1

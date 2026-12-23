@@ -25,7 +25,7 @@ After this chapter you can:
 - bound a sum of sub-exponential variables with Bernstein's inequality;
 - choose between the bounds of Hoeffding, Bernstein and Bennett, and compare each with the exact tail;
 - bound the mean of the largest of $N$ variables without any independence;
-- compute exact binomial and Poisson tails and the norm of a finite law with a program.
+- compute exact tails and norms with a program.
 
 ## Prerequisites
 

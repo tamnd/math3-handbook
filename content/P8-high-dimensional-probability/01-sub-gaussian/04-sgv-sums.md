@@ -6,7 +6,7 @@ The norm of a sum of $n$ equal variables with norm 1 is $n$. Independent variabl
 
 ## The norm of a sum
 
-::: proposition prop:sgv-sum (Independent sums) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: proposition prop:sgv-sum (Independent sums) {lean="none: Mathlib has no Orlicz norm"}
 Let $X_1, \ldots, X_n$ be independent sub-Gaussian variables with mean 0. Then
 $$ \Big\lVert \sum_{i=1}^n X_i \Big\rVert_{\psi_2}^2 \le \frac{16}{3} \sum_{i=1}^n \lVert X_i \rVert_{\psi_2}^2 . $$
 :::
@@ -42,7 +42,7 @@ The number $\sqrt{8/3}$ cannot be smaller here. For $a = (1, \ldots, 1)/\sqrt{n}
 
 For a Gaussian variable all norms $\lVert \cdot \rVert_{L^p}$ are comparable. This is so for every sum of independent sub-Gaussian variables, uniformly in the number of terms and in the coefficients.
 
-::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums) {lean="none: Mathlib has no inequality of Khinchin"}
+::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums) {lean="none: not in Mathlib"}
 Let $X_1, \ldots, X_n$ be independent with $\mathbb{E}[X_i] = 0$, $\mathbb{E}[X_i^2] = 1$ and $\lVert X_i \rVert_{\psi_2} \le K$. Let $a \in \mathbb{R}^n$ and $S = \sum_i a_iX_i$. Then
 $$ |a| \le \lVert S \rVert_{L^p} \le 2K\sqrt{p}\,|a| \quad (p \ge 2) , \qquad (4K)^{2 - 4/p}\,|a| \le \lVert S \rVert_{L^p} \le |a| \quad (0 < p < 2) . $$
 :::
@@ -69,5 +69,5 @@ The norm $\lVert S_n \rVert_{L^p}/\sqrt{n}$ for a sum $S_n$ of $n$ random signs 
 
 ::: check chk:sgv-sums
 1. Let $g_1, \ldots, g_n$ be independent standard Gaussian variables. Compare $\lVert \sum_i g_i \rVert_{\psi_2}$ with the bound of @prop:sgv-sum. By which factor is the bound too large?
-2. Where does the proof of @prop:sgv-sum use independence? Give two dependent variables with mean 0 for which the inequality is false with 1 in the place of $\frac{16}{3}$.
+2. Give two dependent variables with mean 0 for which the inequality is false with 1 in the place of $\frac{16}{3}$.
 :::

@@ -20,7 +20,7 @@ If $\lVert X \rVert_{\psi_2} = 0$, then Markov's inequality gives $\mathbb{P}(|X
 
 We use one rule for constants. If a constant is a short number, the theorem states it. If not, we write $C$ for a large and $c$ for a small universal constant. Such a constant can change from line to line, and it never depends on the law of the variables or on their number. If it depends on something, the text says on what.
 
-::: theorem thm:sgv-equivalence (Four descriptions of a sub-Gaussian tail) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: theorem thm:sgv-equivalence (Four descriptions of a sub-Gaussian tail) {lean="none: Mathlib has no Orlicz norm"}
 Let $X$ be a random variable. For $K > 0$ consider the statements
 
 1. $\mathbb{P}(|X| \ge t) \le 2e^{-t^2/K^2}$ for all $t \ge 0$;

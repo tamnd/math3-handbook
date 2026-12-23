@@ -32,6 +32,6 @@ But the central limit theorem says that $S$ looks like a Gaussian variable near 
 For $t = 50$ the two rows are close, and for $t = 1000$ they differ by 84 powers of ten. Bernstein's inequality in @sec:sgv-bernstein describes both regimes with one formula.
 
 ::: check chk:sgv-opening
-1. What does Hoeffding's inequality give for the probability of at least 550 heads in 1,000 tosses? The exact value is $8.7 \cdot 10^{-4}$. Compare.
+1. What does Hoeffding's inequality give for at least 550 heads? The exact value is $8.7 \cdot 10^{-4}$.
 2. Let $X$ have the density $\frac{3}{2}|x|^{-4}$ for $|x| \ge 1$. For which $\lambda$ is $\mathbb{E}[e^{\lambda X}]$ finite? Can $X$ satisfy a bound $\mathbb{E}[e^{\lambda X}] \le e^{a\lambda^2}$?
 :::

@@ -8,7 +8,7 @@ For sums of coins we can compute the exact tail and compare. The package `exampl
 
 The probability of 600 heads is $\binom{1000}{600}\,2^{-1000}$. The binomial coefficient is about $10^{290}$, close to the largest floating-point number, and for 2,000 tosses it overflows. So the program computes the logarithm of each term with the logarithm of the gamma function. To add the terms, it takes out the largest one:
 $$ \log\sum_j e^{l_j} = L + \log\sum_j e^{l_j - L} , \qquad L = \max_j l_j . $$ {#eq:sgv-logsumexp}
-Then each term of the sum is between 0 and 1, and one of them is 1.
+Then each term of the sum is at most 1, and one is equal to 1.
 
 ::: algorithm alg:sgv-binomial-tail (The logarithm of a binomial tail)
 ```go file=examples/P8/tails/tails.go region=logtail

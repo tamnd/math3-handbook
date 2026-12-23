@@ -18,7 +18,7 @@ As before, the infimum is attained when it is positive and finite. By the proof 
 Let $X$ have the exponential law with mean 1. For $s > 1$ we get $\mathbb{E}[e^{X/s}] = \int_0^\infty e^{-x(1 - 1/s)}\,dx = \frac{s}{s - 1}$, and this is 2 for $s = 2$. So $\lVert X \rVert_{\psi_1} = 2$. The moments are $\mathbb{E}[X^p] = \Gamma(p + 1)$, so $\lVert X \rVert_{L^p}$ grows like $p/e$.
 :::
 
-::: proposition prop:sgv-psi1 (Four descriptions of a sub-exponential tail) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: proposition prop:sgv-psi1 (Four descriptions of a sub-exponential tail) {lean="none: Mathlib has no Orlicz norm"}
 Let $X$ be a random variable. For $K > 0$ consider the statements
 
 1. $\mathbb{P}(|X| \ge t) \le 2e^{-t/K}$ for all $t \ge 0$;
@@ -43,7 +43,7 @@ So a sub-exponential variable has the same bound as a sub-Gaussian one, but only
 
 ## Squares and products
 
-::: lemma lem:sgv-product (Squares and products) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: lemma lem:sgv-product (Squares and products) {lean="none: Mathlib has no Orlicz norm"}
 Let $X$ and $Y$ be random variables on one probability space. Then
 $$ \lVert X^2 \rVert_{\psi_1} = \lVert X \rVert_{\psi_2}^2 , \qquad \lVert XY \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}\,\lVert Y \rVert_{\psi_2} , $$
 if both norms on the right are finite.

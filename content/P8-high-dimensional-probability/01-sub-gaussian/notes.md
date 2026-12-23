@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-Sergei Bernstein used exponential moments in 1924 to improve Chebyshev's inequality for sums of independent variables [@bernstein1924]. George Bennett compared the known bounds in 1962 and proved the inequality with the function $h$ [@bennett1962]. A year later Wassily Hoeffding gave the bound for variables in fixed intervals [@hoeffding1963]. The method of all three is the bound of @thm:chernoff-bound.
+Sergei Bernstein used exponential moments in 1924 to improve Chebyshev's inequality for sums of independent variables [@bernstein1924]. George Bennett compared the known bounds in 1962 and proved the inequality with the function $h$ [@bennett1962]. A year later Wassily Hoeffding gave the bound for variables in fixed intervals [@hoeffding1963]. All three use @thm:chernoff-bound.
 
 Aleksandr Khinchin proved his inequality for random signs in 1923, in a paper on the binary digits of a number [@khinchin1923]. Jean-Pierre Kahane studied random Fourier series in 1960 [@kahane1960]. There he used variables with $\mathbb{E}[e^{\lambda X}] \le e^{\lambda^2/2}$ for all $\lambda$, which he called sub-Gaussian (sous-gaussiennes). Uffe Haagerup found the best constants in Khinchin's inequality for all $p$ in 1981 [@haagerup1981]. For $p = 1$ Rafał Latała and Krzysztof Oleszkiewicz gave the short proof of @exr:sgv-best-constant in 1994 [@latalaoleszkiewicz1994]. The constant of @exr:sgv-kearns-saul is from a paper of Michael Kearns and Lawrence Saul on probabilistic networks [@kearnssaul1998].
 
 ## Where it goes
 
-Chapter 2 applies the two norms to the coordinates of a random vector, and Bernstein's inequality shows that its length is almost constant. Chapter 6 combines @thm:sgv-hoeffding and @thm:sgv-bernstein with a net on the sphere to bound the norm of a random matrix. Chapter 7 proves Bernstein's inequality for matrices. Chapters 9 and 10 replace the $N$ variables of @prop:sgv-maximum by infinitely many.
+Chapter 2 shows with Bernstein's inequality that the length of a random vector is almost constant. Chapter 6 bounds the norm of a random matrix, and Chapter 7 proves Bernstein's inequality for matrices. Chapters 9 and 10 replace the $N$ variables of @prop:sgv-maximum by infinitely many.
 
 ## Further reading
 

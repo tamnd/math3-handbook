@@ -8,7 +8,7 @@ A sum of many independent indicators of rare events has nearly a Poisson law. It
 
 The function of this section is
 $$ h(u) = (1 + u)\log(1 + u) - u , \qquad u \ge 0 . $$ {#eq:sgv-h}
-It has $h(0) = h'(0) = 0$ and $h''(u) = \frac{1}{1 + u}$. So $h(u)$ is close to $\frac{u^2}{2}$ for small $u$, and it grows like $u\log u$ for large $u$.
+It has $h(0) = h'(0) = 0$ and $h''(u) = \frac{1}{1 + u}$. So $h(u) \approx \frac{u^2}{2}$ for small $u$, and $h$ grows like $u\log u$.
 
 ::: theorem thm:sgv-bennett (Bennett's inequality)
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $X_i \le M$ almost surely for some $M > 0$. Suppose that $\sigma^2 = \sum_i \mathbb{E}[X_i^2]$ is finite and positive. Then for each $t \ge 0$
@@ -33,7 +33,7 @@ To see this, let $f(u) = (6 + 2u)h(u) - 3u^2$. Then $f(0) = f'(0) = 0$, and $f''
 
 For a centred Poisson variable @eq:sgv-bennett-mgf is an equality, so the Poisson law is the test case for the theorem.
 
-::: proposition prop:sgv-poisson (The tail of the Poisson law) {lean="none: Mathlib has the Poisson law but no bound for its tail"}
+::: proposition prop:sgv-poisson (The tail of the Poisson law) {lean="none: not in Mathlib"}
 Let $X$ have the Poisson law with mean $\mu > 0$, and let $k \ge \mu$ be an integer with $k \ge 1$. Then
 $$ \frac{1}{e\sqrt{k}}\exp\Big(-\mu\,h\Big(\frac{k}{\mu} - 1\Big)\Big) \le \mathbb{P}(X \ge k) \le \exp\Big(-\mu\,h\Big(\frac{k}{\mu} - 1\Big)\Big) . $$
 :::
@@ -46,7 +46,7 @@ $$ \mathbb{P}(X = k) = \frac{e^{-\mu}\mu^k}{k!} \ge \frac{1}{e\sqrt{k}}\exp\Big(
 So for the Poisson law Bennett's bound loses at most the factor $e\sqrt{k}$.
 
 ::: example ex:sgv-poisson (Half as many again)
-A server gets on average 100 requests in a second, with a Poisson law. How often does it get 150 or more? Bennett gives $e^{-100h(1/2)} = 2.0 \cdot 10^{-5}$. Bernstein's bound with $\sigma^2 = 100$ and $M = 1$ gives $e^{-2500/(2 \cdot 116.7)} = 2.2 \cdot 10^{-5}$. The exact probability is $1.9 \cdot 10^{-6}$. The Gaussian tail with the same variance, $2.9 \cdot 10^{-7}$, is too small.
+A server gets 100 requests in a second on average, with a Poisson law. How probable are 150 or more? Bennett gives $e^{-100h(1/2)} = 2.0 \cdot 10^{-5}$. Bernstein's bound with $\sigma^2 = 100$ and $M = 1$ gives $e^{-2500/(2 \cdot 116.7)} = 2.2 \cdot 10^{-5}$. The exact probability is $1.9 \cdot 10^{-6}$. The Gaussian tail with the same variance, $2.9 \cdot 10^{-7}$, is too small.
 
 The two bounds differ little, because $u = \frac{1}{2}$ is small. For the mean 1 and the threshold 10 we have $u = 9$. Bennett gives $8.1 \cdot 10^{-7}$, Bernstein $4.0 \cdot 10^{-5}$, and the exact value is $1.1 \cdot 10^{-7}$. @fig:sgv-bennett shows both cases.
 :::
@@ -59,7 +59,7 @@ The tail $\mathbb{P}(X \ge k)$ of a Poisson variable (dots), Bennett's bound (so
 
 Connect each pair of $n$ vertices with probability $p$, independently, where $0 < p < 1$. We write $G(n, p)$ for this random graph. The degree $D_i$ is the number of edges at the vertex $i$, a binomial variable with $n - 1$ trials and the mean $d = (n - 1)p$. Do all vertices have nearly the same degree?
 
-::: proposition prop:sgv-degrees (Dense and sparse graphs) {lean="none: Mathlib has no random graph G(n, p)"}
+::: proposition prop:sgv-degrees (Dense and sparse graphs) {lean="none: not in Mathlib"}
 1. For $0 < \delta \le 1$ we have $\mathbb{P}(\max_{i \le n}|D_i - d| \ge \delta d) \le 2n\,e^{-\delta^2d/3}$. So if $d \ge 6\delta^{-2}\log n$, then with a probability of at least $1 - \frac{2}{n}$ all degrees are between $(1 - \delta)d$ and $(1 + \delta)d$.
 2. Let $\mu > 0$ be fixed and $p = \mu/(n - 1)$, so that $d = \mu$. For each fixed integer $k \ge 0$, the probability that some vertex has the degree $k$ tends to 1 as $n \to \infty$.
 :::

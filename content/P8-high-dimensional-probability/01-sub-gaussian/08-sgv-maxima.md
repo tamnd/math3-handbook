@@ -2,11 +2,11 @@
 title: The largest of N variables
 ---
 
-Each of 1,000 suppliers has a score that is a standard Gaussian variable. A score of 3 looks like a success. But it is what we should expect for the best of 1,000 scores without any difference between the suppliers. How large is the maximum of $N$ variables on average? The moment generating function answers it, and independence is not needed.
+Each of 1,000 suppliers has a score that is a standard Gaussian variable. A score of 3 looks like a success, but the best of 1,000 equal suppliers has $3.24$ on average. How large is the maximum of $N$ variables on average? The moment generating function answers it, and independence is not needed.
 
 ## Maxima and the moment generating function
 
-::: proposition prop:sgv-maximum (The mean of a maximum) {lean="none: Mathlib has no bound for the mean of a maximum"}
+::: proposition prop:sgv-maximum (The mean of a maximum) {lean="none: not in Mathlib"}
 Let $X_1, \ldots, X_N$ be integrable variables, and let $\sigma > 0$ be such that $\mathbb{E}[e^{\lambda X_i}] \le e^{\sigma^2\lambda^2/2}$ for all $\lambda > 0$ and all $i$. Then
 $$ \mathbb{E}\Big[\max_{i \le N} X_i\Big] \le \sigma\sqrt{2\log N} . $$
 If the hypothesis holds for all $\lambda \in \mathbb{R}$, then also $\mathbb{E}[\max_{i \le N}|X_i|] \le \sigma\sqrt{2\log(2N)}$.
@@ -25,7 +25,7 @@ $$ \mathbb{P}\Big(\max_{i \le N} X_i \ge \sigma\sqrt{2\log N} + t\Big) \le N\exp
 
 For independent Gaussian variables the bound is the truth.
 
-::: proposition prop:sgv-gaussian-maximum (Independent Gaussian variables) {lean="none: Mathlib has no bound for the mean of a maximum"}
+::: proposition prop:sgv-gaussian-maximum (Independent Gaussian variables) {lean="none: not in Mathlib"}
 Let $g_1, g_2, \ldots$ be independent standard Gaussian variables. Then $\mathbb{E}[\max_{i \le N} g_i]/\sqrt{2\log N}$ tends to 1 as $N \to \infty$.
 :::
 
@@ -52,9 +52,9 @@ $$ \lVert X \rVert_\psi = \inf\Big\{ s > 0 : \mathbb{E}\,\psi\Big(\frac{|X|}{s}\
 with the value $\infty$ if there is no such $s$.
 :::
 
-For $\psi(x) = x^p$ with $p \ge 1$ this is $\lVert X \rVert_{L^p}$. For $\psi_2(x) = e^{x^2} - 1$ and $\psi_1(x) = e^x - 1$ it is the sub-Gaussian and the sub-exponential norm. A function $\psi$ as in the definition is continuous and tends to infinity, so it has an inverse $\psi^{-1}$ on $[0, \infty)$.
+For $\psi(x) = x^p$ with $p \ge 1$ this is $\lVert X \rVert_{L^p}$. For $\psi_2(x) = e^{x^2} - 1$ and $\psi_1(x) = e^x - 1$ it is the sub-Gaussian and the sub-exponential norm. The function $\psi$ is continuous and tends to infinity, so it has an inverse $\psi^{-1}$ on $[0, \infty)$.
 
-::: proposition prop:sgv-orlicz-maximum (Maxima and Orlicz norms) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: proposition prop:sgv-orlicz-maximum (Maxima and Orlicz norms) {lean="none: Mathlib has no Orlicz norm"}
 The variables with $\lVert X \rVert_\psi < \infty$ form a vector space, and $\lVert \cdot \rVert_\psi$ is a norm on it, if variables that are equal almost surely are identified. If $\lVert X_i \rVert_\psi \le K$ for $i = 1, \ldots, N$, then $\mathbb{E}[\max_{i \le N}|X_i|] \le K\,\psi^{-1}(N)$.
 :::
 

@@ -6,7 +6,7 @@ The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ for $|\lambda| \le \f
 
 ## Sub-exponential terms
 
-::: theorem thm:sgv-bernstein (Bernstein's inequality for sums) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: theorem thm:sgv-bernstein (Bernstein's inequality for sums) {lean="none: Mathlib has no Orlicz norm"}
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $\lVert X_i \rVert_{\psi_1} \le K_i$, where $K_i > 0$. Let $V = \sum_i K_i^2$ and $M = \max_i K_i$. Then for each $t \ge 0$
 $$ \mathbb{P}\Big(\sum_{i=1}^n X_i \ge t\Big) \le \exp\Big(-\min\Big(\frac{t^2}{4V}, \frac{t}{2M}\Big)\Big) . $$ {#eq:sgv-bernstein}
 If all $K_i \le K$, then for each vector $a \in \mathbb{R}^n$ with $a \ne 0$
@@ -30,7 +30,7 @@ Let $Y = g_1^2 + \cdots + g_n^2$ with independent standard Gaussian variables. T
 $$ \log\mathbb{E}\big[e^{\lambda(g^2 - 1)}\big] = -\lambda - \frac{1}{2}\log(1 - 2\lambda) = \sum_{k \ge 2} \frac{(2\lambda)^k}{2k} \le \frac{1}{4}\sum_{k \ge 2}(2\lambda)^k = \frac{\lambda^2}{1 - 2\lambda} \le 2\lambda^2 . $$
 The same upper bound holds for $-\frac{1}{4} \le \lambda < 0$, since there the series is at most its first term $\lambda^2$. So the proof of the theorem works with $K_i^2 = 2$ and $M = 4$, and it gives
 $$ \mathbb{P}(|Y - n| \ge t) \le 2\exp\Big(-\min\Big(\frac{t^2}{8n}, \frac{t}{8}\Big)\Big) . $$ {#eq:sgv-chi-squared}
-In particular $\mathbb{P}(|Y - n| \ge \delta n) \le 2e^{-\delta^2n/8}$ for $0 \le \delta \le 1$: the mean of $n$ squares is within $\delta$ of 1, except with an exponentially small probability.
+In particular $\mathbb{P}(|Y - n| \ge \delta n) \le 2e^{-\delta^2n/8}$ for $0 \le \delta \le 1$.
 
 For $n = 100$ and $t = 10$ the exact tail $0.232$ is close to the Gaussian tail $0.240$ with the variance 200. For $t = 100$ the two numbers are $1.2 \cdot 10^{-8}$ and $7.7 \cdot 10^{-13}$. @fig:sgv-two-regimes shows both regimes.
 :::
@@ -43,7 +43,7 @@ Two regimes. (a) The exponent $\min(t^2/(4V), t/(2M))$ of Bernstein's inequality
 
 Hoeffding's inequality for bounded variables does not use the variance, and for a rare event it loses much. The second theorem of Bernstein uses the variance near the mean, and the bound for the terms only far away.
 
-::: theorem thm:sgv-bernstein-bounded (Bernstein's inequality for bounded terms) {lean="none: Mathlib has no inequality of Bernstein or Bennett for sums of random variables"}
+::: theorem thm:sgv-bernstein-bounded (Bernstein's inequality for bounded terms) {lean="none: not in Mathlib"}
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $|X_i| \le M$ almost surely, and let $\sigma^2 = \sum_i \mathbb{E}[X_i^2] > 0$. Then for each $t \ge 0$
 $$ \mathbb{P}\Big(\sum_{i=1}^n X_i \ge t\Big) \le \exp\Big(-\frac{t^2}{2(\sigma^2 + Mt/3)}\Big) . $$ {#eq:sgv-bernstein-bounded}
 :::

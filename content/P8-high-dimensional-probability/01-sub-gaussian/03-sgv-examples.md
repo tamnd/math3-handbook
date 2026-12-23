@@ -20,7 +20,7 @@ The function $s \mapsto \mathbb{E}\exp(X^2/s^2)$ for the uniform law on $[-1, 1]
 
 ## It is a norm
 
-::: proposition prop:sgv-norm (Rules for the sub-Gaussian norm) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
+::: proposition prop:sgv-norm (Rules for the sub-Gaussian norm) {lean="none: Mathlib has no Orlicz norm"}
 1. If variables that are equal almost surely are identified, then the sub-Gaussian variables on a probability space form a vector space, and $\lVert \cdot \rVert_{\psi_2}$ is a norm on it. If $|X| \le |Y|$ almost surely, then $\lVert X \rVert_{\psi_2} \le \lVert Y \rVert_{\psi_2}$.
 2. If $|X| \le M$ almost surely, then $\lVert X \rVert_{\psi_2} \le M/\sqrt{\log 2}$.
 3. $\mathbb{E}[X^2] \le \lVert X \rVert_{\psi_2}^2$.
@@ -44,5 +44,5 @@ Centring. (a) For a random sign, $\mathbb{E}[e^{\lambda\varepsilon}] = \cosh\lam
 
 ::: check chk:sgv-examples
 1. Find $\lVert X \rVert_{\psi_2}$ for $X$ with the values 1 and 0, each with probability $\frac{1}{2}$, and for $X - \frac{1}{2}$.
-2. A Gaussian variable has the mean 3 and the variance 4. Bound its sub-Gaussian norm.
+2. Bound the norm of a Gaussian variable with the mean 3 and the variance 4.
 :::
