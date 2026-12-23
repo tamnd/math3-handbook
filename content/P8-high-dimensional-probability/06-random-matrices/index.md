@@ -20,7 +20,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @thm:sgv-equivalence, @prop:sgv-norm, @thm:sgv-hoeffding, @lem:sgv-product, @prop:sgv-psi1, @thm:sgv-bernstein. Chapter 2: @thm:rvd-norm, @def:rvd-isotropic, @def:rvd-sub-gaussian, @lem:rvd-direction. P1: @thm:union-bound, @thm:markov-inequality, @thm:hoeffding. P3: @prop:lind-gaussian-linear, @prop:cexp-independent. A1 and A2: @thm:svd, @thm:norm-sigma, @thm:spectral-real, @cor:man-weyl. N3: @def:cpt-epsilon-net, @thm:cpt-heine-borel. N6: @thm:fub-tonelli, @prop:lsp-jensen.
+Chapter 1: @thm:sgv-equivalence, @prop:sgv-norm, @thm:sgv-hoeffding, @lem:sgv-product, @thm:sgv-bernstein. Chapter 2: @thm:rvd-norm, @def:rvd-isotropic, @def:rvd-sub-gaussian, @lem:rvd-direction. P1: @thm:union-bound, @thm:markov-inequality, @thm:hoeffding. P3: @prop:lind-gaussian-linear, @prop:cexp-independent. A1 and A2: @thm:svd, @thm:norm-sigma, @thm:spectral-real, @cor:man-weyl. N3: @def:cpt-epsilon-net, @thm:cpt-heine-borel. N6: @thm:fub-tonelli, @prop:lsp-jensen.
 
 In this chapter $\lvert x \rvert$ is the Euclidean length, $\lVert A \rVert$ is the largest singular value of $A$, and $\lVert A \rVert_F$ is the Frobenius norm. The singular values of an $m \times n$ matrix are $s_1(A) \ge \cdots \ge s_n(A)$. The letters $C$ and $c$ are positive universal constants, which can change from one statement to the next. A random sign has an index, as in $\varepsilon_1$, and $\varepsilon$ without an index is a small number.
 

@@ -23,7 +23,7 @@ This is the **Hanson-Wright inequality**. The matrix need not be symmetric, and 
 ::: proof
 Let $B$ be $A$ with zeros on the diagonal, and let $M$ be the minimum in @eq:rmn-hanson-wright.
 
-*Step 1: the diagonal.* The variables $X_i^2 - \mathbb{E} X_i^2$ are independent with $\psi_1$ norms of at most $2K^2$ (@lem:sgv-product, @prop:sgv-psi1). Also $\sum_i a_{ii}^2 \le \lVert A \rVert_F^2$ and $\lvert a_{ii} \rvert = \lvert \langle A e_i, e_i \rangle \rvert \le \lVert A \rVert$. So @eq:sgv-bernstein-weights gives
+*Step 1: the diagonal.* The variables $X_i^2 - \mathbb{E} X_i^2$ are independent with $\psi_1$ norms of at most $2K^2$ (@lem:sgv-product, @sec:sgv-psi1). Also $\sum_i a_{ii}^2 \le \lVert A \rVert_F^2$ and $\lvert a_{ii} \rvert = \lvert \langle A e_i, e_i \rangle \rvert \le \lVert A \rVert$. So @eq:sgv-bernstein-weights gives
 $$ \mathbb{P}\Big( \Big\lvert \sum_i a_{ii} (X_i^2 - \mathbb{E} X_i^2) \Big\rvert \ge \frac t2 \Big) \le 2 \exp\Big( - \min\Big( \frac{t^2}{64 K^4 \lVert A \rVert_F^2} , \frac{t}{8 K^2 \lVert A \rVert} \Big) \Big) \le 2 e^{-M/64} . $$ {#eq:rmn-diagonal}
 
 *Step 2: the exponential moment off the diagonal.* Let $\lambda \in \mathbb{R}$. By @lem:rmn-decoupling, $\mathbb{E} e^{\lambda \langle X, BX \rangle} \le \mathbb{E} e^{4 \lambda \langle X, BX' \rangle}$. For a fixed $X'$ the exponent is a sum of independent terms $4 \lambda (BX')_i X_i$. By @thm:sgv-equivalence each has $\mathbb{E} e^{s X_i} \le e^{K^2 s^2}$, so the mean over $X$ is at most $e^{16 K^2 \lambda^2 \lvert BX' \rvert^2}$. Now a standard Gaussian vector $g$, independent of $X'$, makes the exponent linear in $X'$. With $a^2 = 32 K^2 \lambda^2$, $a \ge 0$,
