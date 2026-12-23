@@ -19,8 +19,7 @@ After this chapter you can:
 - bound a family without inclusions by the LYM inequality, and say which families are largest;
 - split all subsets of $[n]$ into symmetric chains, and use such a partition to count sums that lie close together;
 - prove the theorem of Erdős, Ko and Rado with a circle, and find the largest family without a common element;
-- write a number as a cascade of binomial coefficients, and read the smallest shadow from it;
-- prove the theorem of Kruskal and Katona by compressions;
+- prove the theorem of Kruskal and Katona by compressions, and read the smallest shadow of $m$ sets from the cascade of $m$;
 - find a shattered set in a large family, and bound the edges inside a set of vertices of the cube;
 - list sets in colex order with a few operations on bits.
 

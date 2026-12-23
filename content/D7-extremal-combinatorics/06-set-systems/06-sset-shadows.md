@@ -2,7 +2,7 @@
 title: Shadows and the colex order
 ---
 
-We now turn to the third question of the first section. A family of $m$ sets of size $k$ covers sets of size $k - 1$. How few can they be?
+We now turn to the third question of the first section: how few $(k-1)$-sets can a family of $m$ sets of size $k$ cover?
 
 ::: definition def:sset-shadow (Shadow)
 Let $k \ge 1$, and let $\mathcal{F}$ be a family of $k$-sets. The **shadow** of $\mathcal{F}$ is the family

@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:sset-computing
 1. The block is $1, 2$. We remove it, add 3, and add the smallest positive integer. The result is $\{1, 3, 5, 6\}$.
-2. The next set depends only on the set itself. But a word with 64 bits holds only elements up to 64, so the list must stop before an element is too large.
+2. The next set depends only on the set itself. But a word with 64 bits holds only finitely many elements (the package allows them up to 63), so the list must stop before an element is too large.
 3. There are 7 choices for the common element of all members except one, and $\binom{6}{3} = 20$ choices for $K$ among the other elements. The family determines both.
 :::
 

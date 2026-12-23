@@ -77,9 +77,9 @@ We have $g(0) = 0$ and $g(a) = 2a (1 + \log_2 a) - 2a \log_2 a - 2a = 0$. The fu
 
 If $\lvert \mathcal{A} \rvert = 2^r$, the bound is $r 2^{r-1}$. This is the number of edges of an $r$-cube, so a subcube of dimension $r$ reaches it. For the five vertices in @fig:sset-cube the bound is $\frac{5}{2} \log_2 5 \approx 5.8$, so 5 edges are the largest number.
 
-The degrees give a bound for the edges that leave $\mathcal{A}$. The sum of the degrees is $n \lvert \mathcal{A} \rvert$, and each edge inside counts two times. So at least
-$$ n \lvert \mathcal{A} \rvert - 2 e(\mathcal{A}) \ge \lvert \mathcal{A} \rvert \, (n - \log_2 \lvert \mathcal{A} \rvert) $$ {#eq:sset-edge-boundary}
-edges join $\mathcal{A}$ to its complement. For half of all vertices this is $2^{n-1}$, the number of edges in one direction.
+The degrees give a bound for the edges that leave $\mathcal{A}$. The sum of the degrees is $n \lvert \mathcal{A} \rvert$, and each edge inside counts two times. So the number of edges that join $\mathcal{A}$ to its complement is
+$$ n \lvert \mathcal{A} \rvert - 2 e(\mathcal{A}) \ge \lvert \mathcal{A} \rvert \, (n - \log_2 \lvert \mathcal{A} \rvert) . $$ {#eq:sset-edge-boundary}
+For half of all vertices the bound is $2^{n-1}$, the number of edges in one direction.
 
 There is also a bound for vertices. Let $N(\mathcal{A})$ consist of $\mathcal{A}$ and all neighbors of its members.
 
@@ -87,7 +87,7 @@ There is also a bound for vertices. Let $N(\mathcal{A})$ consist of $\mathcal{A}
 Let $0 \le r < n$, and let $\mathcal{A}$ be a set of vertices of the $n$-cube with at least $\sum_{i=0}^{r} \binom{n}{i}$ members. Then $N(\mathcal{A})$ has at least $\sum_{i=0}^{r+1} \binom{n}{i}$ members.
 :::
 
-The family of all sets with at most $r$ elements shows that this is the best possible. We do not prove this theorem here. L. H. Harper proved a stronger form for all sizes [@harper1966].
+The family of all sets with at most $r$ elements shows that this is the best possible. L. H. Harper proved a stronger form for all sizes [@harper1966].
 
 ::: check chk:sset-traces
 1. Which sets does the family $\{\emptyset, 1, 12, 123\}$ shatter? Compare their number with the number of members.

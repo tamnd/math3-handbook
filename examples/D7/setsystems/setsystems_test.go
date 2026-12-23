@@ -181,16 +181,106 @@ func TestIntersecting(t *testing.T) {
 			t.Fatalf("(%d, %d): %d families, %d stars", c.n, c.k, number, stars)
 		}
 	}
-	bySize := map[int]int{}
+	bySize, byDegree := map[int]int{}, map[int]int{}
 	MaximalIntersecting(7, 3, 0, func(f []Set) {
 		if Common(f) == 0 {
 			bySize[len(f)]++
+			if len(f) == 13 {
+				byDegree[slices.Max(degrees(f, 7))]++
+			}
 		}
 	})
 	t.Log("maximal families of triples of [7] without a common element, by size:", bySize)
 	if bySize[13] != 175 || bySize[14] != 0 || bySize[15] != 0 {
 		t.Fatalf("Hilton-Milner for (7, 3): %v", bySize)
 	}
+	// The form with one element in 12 members, and the form with three elements in 9 members each.
+	if byDegree[12] != 140 || byDegree[9] != 35 {
+		t.Fatalf("the two forms for (7, 3): %v", byDegree)
+	}
+	small := 7
+	for size := range bySize {
+		small = min(small, size)
+	}
+	if small != 7 || bySize[7] != 30 {
+		t.Fatalf("the smallest maximal families for (7, 3): %v", bySize)
+	}
+}
+
+func degrees(family []Set, n int) []int {
+	d := make([]int, n)
+	for _, s := range family {
+		for _, x := range s.Elems() {
+			d[x-1]++
+		}
+	}
+	return d
+}
+
+// The 1024 maximal intersecting families of triples of [6] have 13 types, and 12 of them have all degrees equal to 5.
+func TestTypes(t *testing.T) {
+	left := map[int]bool{}
+	regular := 0
+	MaximalIntersecting(6, 3, 10, func(f []Set) {
+		key := 0
+		for _, s := range f {
+			key |= 1 << uint(Place(s))
+		}
+		left[key] = true
+		if d := degrees(f, 6); slices.Min(d) == 5 && slices.Max(d) == 5 {
+			regular++
+		}
+	})
+	if len(left) != 1024 || regular != 12 {
+		t.Fatalf("%d families, %d regular", len(left), regular)
+	}
+	perms := renamings(First(20, 3))
+	types := 0
+	for f := range left {
+		types++
+		for _, p := range perms {
+			delete(left, image(f, p))
+		}
+	}
+	if types != 13 {
+		t.Fatalf("%d types", types)
+	}
+}
+
+// renamings lists, for each permutation of [6], the places to which it moves the triples.
+func renamings(triples []Set) [][20]int {
+	var perms [][20]int
+	var name []int
+	var rec func()
+	rec = func() {
+		if len(name) == 6 {
+			var p [20]int
+			for i, s := range triples {
+				e := s.Elems()
+				p[i] = Place(Of(name[e[0]-1], name[e[1]-1], name[e[2]-1]))
+			}
+			perms = append(perms, p)
+			return
+		}
+		for x := 1; x <= 6; x++ {
+			if !slices.Contains(name, x) {
+				name = append(name, x)
+				rec()
+				name = name[:len(name)-1]
+			}
+		}
+	}
+	rec()
+	return perms
+}
+
+// image moves the family with the bits f by the renaming p.
+func image(f int, p [20]int) int {
+	g := 0
+	for s := uint(f); s != 0; s &= s - 1 {
+		g |= 1 << uint(p[bits.TrailingZeros(s)])
+	}
+	return g
 }
 
 // The families of m triples of [6] with the smallest shadow, up to a new naming of the elements: there is one exactly
@@ -210,28 +300,7 @@ func TestEquality(t *testing.T) {
 			below[i] |= 1 << uint(index[s&^(u&-u)])
 		}
 	}
-	var perms [][20]int
-	var name []int
-	var rec func()
-	rec = func() {
-		if len(name) == 6 {
-			var p [20]int
-			for i, s := range triples {
-				e := s.Elems()
-				p[i] = index[Of(name[e[0]-1], name[e[1]-1], name[e[2]-1])]
-			}
-			perms = append(perms, p)
-			return
-		}
-		for x := 1; x <= 6; x++ {
-			if !slices.Contains(name, x) {
-				name = append(name, x)
-				rec()
-				name = name[:len(name)-1]
-			}
-		}
-	}
-	rec()
+	perms := renamings(triples)
 	shadow := make([]uint32, 1<<20)
 	seen := make([]bool, 1<<20)
 	classes := make([]int, 21)
@@ -244,11 +313,7 @@ func TestEquality(t *testing.T) {
 		}
 		classes[m]++
 		for _, p := range perms {
-			g := 0
-			for s := uint(f); s != 0; s &= s - 1 {
-				g |= 1 << uint(p[bits.TrailingZeros(s)])
-			}
-			seen[g] = true
+			seen[image(f, p)] = true
 		}
 	}
 	t.Log("classes of families of m triples with the smallest shadow:", classes[1:])

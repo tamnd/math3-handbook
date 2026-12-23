@@ -35,7 +35,7 @@ These are $5 + 3 + 3 + 3 + 1 + 1 = 16$ sets. @fig:sset-chains shows the six chai
 :::
 
 ::: figure fig:sset-chains {fig=d7-sset-chains width=1}
-The six symmetric chains of $\mathcal{P}([4])$ from @ex:sset-six-chains are the thick vertical lines. The thin lines are the other inclusions of @fig:sset-opening, and the pairs are marked. In each level the sets have a new order, so that no two chains cross. A Sperner family has at most one member on each chain, so at most 6 members.
+The six symmetric chains of $\mathcal{P}([4])$ from @ex:sset-six-chains: four thick vertical lines, and the single sets $24$ and $34$. The thin lines are the other inclusions of @fig:sset-opening, and the pairs are marked. In each level the sets have a new order, so that no two chains cross. A Sperner family has at most one member on each chain, so at most 6 members.
 :::
 
 How many chains of each length are there? In a decomposition for $n$ every set of size $r \le n/2$ is in a chain that starts at size $r$ or before. So exactly
@@ -81,8 +81,6 @@ By the inequality of Cauchy and Schwarz the left side is at most $\lvert v_{S_s}
 ::: pitfall pit:sset-closed-ball (Open and closed balls)
 The ball must be open. Let all $v_i$ be the same unit vector $u$, with $n = 2m + 1$. The closed ball of diameter 1 around $(m + \frac{1}{2}) u$ contains the points $m u$ and $(m+1) u$. So it contains $v_S$ for $\binom{n}{m} + \binom{n}{m+1}$ sets, two times the bound of the theorem.
 :::
-
-The proof did not use that the numbers $v_S$ are sums over sets in a level or that they are ordered. The induction builds the classes from the vectors, and the classes change when the vectors change. The number of classes is the only thing that stays.
 
 ::: check chk:sset-symmetric-chains
 1. How many symmetric chains does a decomposition for $n = 6$ have, and what are their lengths?

@@ -82,7 +82,7 @@ Two members of $\mathcal{F}_r$ have at least $2(t + r) - (t + 2r) = t$ common el
 Let $1 \le t \le k \le n$, and let $\mathcal{F}$ be a family of $k$-sets in $[n]$ such that every two members have at least $t$ common elements. Then $\lvert \mathcal{F} \rvert$ is at most the largest of the numbers $\lvert \mathcal{F}_r \rvert$ with $0 \le r \le k - t$ and $t + 2r \le n$.
 :::
 
-We do not prove this theorem here. The proof is in [@ahlswedekhachatrian1997]. It uses shifts and an exchange argument of a new kind. For $t < k$ the family $\mathcal{F}_0$ is best exactly for $n \ge (t+1)(k-t+1)$, and the bound in this range is due to R. M. Wilson [@wilson1984]. For $t = 1$ this is $n \ge 2k$.
+The proof in [@ahlswedekhachatrian1997] uses shifts and an exchange argument of a new kind. For $t < k < n$ the family $\mathcal{F}_0$ is best exactly for $n \ge (t+1)(k-t+1)$, and the bound in this range is due to R. M. Wilson [@wilson1984]. For $t = 1$ this is $n \ge 2k$.
 
 ::: example ex:sset-ak (Two common elements)
 Let $n = 8$, $k = 4$ and $t = 2$. The family $\mathcal{F}_0$ has $\binom{6}{2} = 15$ members. The family $\mathcal{F}_1$ consists of the 4-sets with at least 3 elements in $[4]$, and it has $1 + 4 \cdot 4 = 17$. The family $\mathcal{F}_2$ consists of the 4-sets in $[6]$, and it has 15. So the largest size is 17. Here $(t+1)(k-t+1) = 9$, so $n = 8$ is below the range of $\mathcal{F}_0$.

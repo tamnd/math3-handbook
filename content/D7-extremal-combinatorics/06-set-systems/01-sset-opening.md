@@ -26,8 +26,6 @@ An argument of this kind gets longer with each new number. @sec:sset-kruskal-kat
 
 @sec:sset-sperner turns the count of the 24 orders into an inequality for all $n$. @sec:sset-symmetric-chains gives a partition into chains, which is a stronger tool. It solves a problem about sums of vectors. @sec:sset-intersecting and @sec:sset-hilton-milner treat families in which every two sets meet. @sec:sset-shadows and @sec:sset-kruskal-katona find the smallest shadows. @sec:sset-traces looks at the traces of a family on smaller sets, and at sets of vertices of the cube. @sec:sset-computing lists sets with a computer.
 
-There are links between the questions. The bound on shadows gives a second proof of the bound for families in which every two sets meet. The down-shifts in @sec:sset-traces are a variant of the shifts in @sec:sset-intersecting. The word *extremal* always has the same meaning: we want the largest size under a rule, and then the families that reach it.
-
 ::: check chk:sset-opening
 1. How many subsets does $[5]$ have, and how many of them are in each level?
 2. Count the $5!$ orders that pass through a given set of size $j$ in $[5]$. For which $j$ is the number smallest, and what does this give for families without inclusions?

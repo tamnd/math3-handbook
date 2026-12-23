@@ -40,8 +40,6 @@ $$ \lvert \mathcal{F} \rvert \le \binom{n}{\lfloor n/2 \rfloor} . $$
 Equality holds exactly when $\mathcal{F}$ is a level of the largest size: $\binom{[n]}{n/2}$ for even $n$, and $\binom{[n]}{(n-1)/2}$ or $\binom{[n]}{(n+1)/2}$ for odd $n$.
 :::
 
-The bound follows from the LYM inequality in one line. For even $n$ equality is as short. For odd $n$ we must show that a largest family does not mix the two middle levels.
-
 ::: proof
 Let $N = \binom{n}{\lfloor n/2 \rfloor}$. Each term in @eq:sset-lym is at least $1/N$, so $\lvert \mathcal{F} \rvert / N \le 1$. This is the bound. The levels in the theorem are Sperner families with $N$ members.
 
