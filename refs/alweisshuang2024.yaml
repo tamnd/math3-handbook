@@ -8,5 +8,5 @@ number: 3
 year: 2024
 pages: "P3.35"
 doi: 10.37236/12232
-open: false
+open: true
 note: Proves the constant (3 - sqrt 5)/2 with the entropy method. One inequality in one variable is checked by a computer calculation.

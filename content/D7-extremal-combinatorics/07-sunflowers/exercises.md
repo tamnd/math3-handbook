@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:sunf-eight-triples {level=1}
-The family $124$, $135$, $236$, $147$, $257$, $346$, $156$, $237$ of triples in $[7]$ has exactly two sunflowers with three petals. Find them, and give the kernels. (Which point lies in the most members?)
+The family $124$, $135$, $236$, $147$, $257$, $346$, $156$, $237$ of triples in $[7]$ has exactly two sunflowers with three petals. Find them, and give the kernels. (Which points lie in the most members?)
 :::
 
 ::: exercise exr:sunf-two-petals {level=1}

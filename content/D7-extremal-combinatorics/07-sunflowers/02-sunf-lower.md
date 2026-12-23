@@ -45,7 +45,7 @@ Let $r \ge 2$, $w \ge 1$, and let $\mathcal{F}$ be a $w$-uniform family without 
 Suppose that $r$ members of the union form a sunflower. Two of them lie in the same copy, and they have a common point. So the kernel contains a point of this copy, and all $r$ members lie in this copy. But the copy has no sunflower with $r$ petals.
 :::
 
-The two triangles are an example, with $r = 3$ and one triangle as $\mathcal{F}$. For larger odd $r$ complete graphs are better.
+The two triangles are an example, with $r = 3$ and one triangle as $\mathcal{F}$. For larger odd $r$ the complete graph on $r$ points takes the place of the triangle.
 
 ::: example ex:sunf-complete-graphs (Pairs for odd $r$)
 Let $r \ge 3$ be odd, and take two disjoint copies of the complete graph $K_r$. Each vertex has degree $r - 1$, so no $r$ edges share a point. Each copy has at most $\frac{r-1}{2}$ pairwise disjoint edges, so there are no $r$ disjoint edges. The family has $2 \binom r2 = r(r-1)$ members. So $f_r(2) \ge r(r-1)$ for odd $r$. By @prop:sunf-product the growth for each point is at least $\sqrt{r(r-1)}$, which is more than the $r - 1$ of the blocks.

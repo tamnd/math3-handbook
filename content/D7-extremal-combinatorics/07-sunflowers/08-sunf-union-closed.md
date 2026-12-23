@@ -75,7 +75,7 @@ $$ f(s + t) \ge \frac{\varphi}{2} \big( f(s) + f(t) \big) . $$
 
 First we show that $f$ is concave. For $t > 0$ the series $-\ln(1 - e^{-t}) = \sum_{j \ge 1} \frac 1j e^{-jt}$ gives
 $$ \ln 2 \cdot f(t) = t + (e^t - 1) \sum_{j \ge 1} \frac{e^{-jt}}{j} = t + 1 - \sum_{j \ge 1} \frac{e^{-jt}}{j(j+1)} , $$
-because $e^{-(j-1)t}$ has the coefficient $\frac 1j$ in the first product, and $e^{-jt}$ has $\frac{1}{j+1} - \frac 1j$ in total. For $t = 0$ the right side is $1 - 1 = 0 = f(0)$. Each function $-e^{-jt}$ is concave, so $f$ is concave on $[0, \infty)$.
+because $e^{-(j-1)t}$ has the coefficient $\frac 1j$ in the first product, and $e^{-jt}$ has $\frac{1}{j+1} - \frac 1j$ in total. For $t = 0$ the right side is $1 - 1 = 0 = f(0)$. Each function $-e^{-jt}$ is concave, and a convergent sum of concave functions is concave. So $f$ is concave on $[0, \infty)$.
 
 Now let $u = \frac{s+t}{2}$. @lem:sunf-entropy-inequality for $e^{-u}$, divided by $e^{-2u}$, says $f(2u) \ge \varphi f(u)$. By concavity $f(u) \ge \frac 12 (f(s) + f(t))$. The two steps together are the claim.
 :::
@@ -120,7 +120,7 @@ For infinite families there are no shares, and one could ask for a point in infi
 
 The constant $\psi$ is the limit of this proof, because it also works for families that are only nearly closed under unions, and for them $\psi$ is the truth. Z. Chase and S. Lovett made this precise [@chaselovett2022]. There are families of subsets of $[n]$ in which almost all pairs $A, B$ have $A \cup B$ in the family, and all frequencies are close to $\psi$ (@exr:sunf-nearly-closed). So a better constant needs an argument that does not work for these families.
 
-The members $A$ and $B$ need not be independent. With a suitable dependence L. Yu got a constant slightly larger than $\psi$, about $0.38234$ [@yu2023]. The step from there to $\frac 12$ is open.
+The members $A$ and $B$ need not be independent. W. Sawin showed that a suitable dependence gives a constant slightly larger than $\psi$, and L. Yu computed such a constant, about $0.38234$ [@yu2023]. The step from there to $\frac 12$ is open.
 
 ::: check chk:sunf-union-closed
 1. The family $\mathcal{F}$ has the members $\{1, 2\}$, $\{3, 4\}$ and $\{1, 2, 3, 4\}$. Is it union-closed? Find all frequencies.

@@ -8,5 +8,5 @@ number: 5
 year: 2023
 pages: "767"
 doi: 10.3390/e25050767
-open: false
+open: true
 note: Raises the constant (3 - sqrt 5)/2 to about 0.38234, with a numerical evaluation.

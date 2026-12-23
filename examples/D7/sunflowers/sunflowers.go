@@ -274,7 +274,7 @@ func UnionEntropy(fam []Set) float64 {
 	return Entropy(weights)
 }
 
-// Rand is a small random number generator (splitmix64). The programs for the figures use the same one.
+// Rand is a small random number generator (splitmix64).
 type Rand uint64
 
 // Float returns the next random number in [0, 1).

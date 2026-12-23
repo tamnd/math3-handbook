@@ -8,7 +8,7 @@ P. Erdős and R. Rado proved their theorem in 1960 and used the name delta-syste
 
 P. Frankl used delta-systems for families with conditions on intersections in the 1970s and 1980s, in part together with Z. Füredi [@franklfuredi1985]. The question for all subsets of $[n]$ is from the paper of Erdős and Szemerédi [@erdosszemeredi1978].
 
-The history of the union-closed sets conjecture before the entropy method is told by H. Bruhn and O. Schaudt [@bruhnschaudt2015]. J. Gilmer's preprint is from November 16, 2022 [@gilmer2022]. The two preprints with the constant $\psi$ that we cite, by Chase and Lovett and by Alweiss, Huang and Sellke, followed within a week. The second one is now a journal article [@alweisshuang2024]. It checks the inequality in one variable in part with a computer. R. Boppana gave a proof with calculus and no computer [@boppana2023], and our proof of @lem:sunf-entropy-inequality counts zeros of derivatives in the same spirit.
+The history of the union-closed sets conjecture before the entropy method is told by H. Bruhn and O. Schaudt [@bruhnschaudt2015]. J. Gilmer's preprint is from November 16, 2022 [@gilmer2022]. The two preprints with the constant $\psi$ that we cite, by Chase and Lovett and by Alweiss, Huang and Sellke, followed within a week. The second one is now a journal article [@alweisshuang2024]. It checks the inequality in one variable in part with a computer. In a preprint of 2023 R. Boppana gave a proof with calculus and no computer [@boppana2023], and our proof of @lem:sunf-entropy-inequality counts zeros of derivatives in the same spirit.
 
 ## Where it goes
 

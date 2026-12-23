@@ -71,7 +71,7 @@ for len(fam) > 0 {
 In one test we take $3! \cdot 2^3 + 1 = 49$ random triples of the 56 in $[8]$, 200 times, and the program always finds three petals, as it must.
 
 ::: pitfall pit:sunf-greedy (No result does not mean no sunflower)
-Let $r = 3$, and give the program the pairs $23$, $12$, $34$, $56$ in this order. It takes $23$ and $56$ and no other pair. Then it goes to the link of the point 2 or 3, which has two members, and stops without a result. But $12$, $34$, $56$ are pairwise disjoint. Only the bound of @prop:sunf-find gives a guarantee. For a small family use the complete search.
+Let $r = 3$, and give the program the pairs $23$, $12$, $34$, $56$ in this order. It takes $23$ and $56$ and no other pair. Then it goes to the link of the point 2 or 3, which has only two members, too few for three petals. So the program ends without a result. But $12$, $34$, $56$ are pairwise disjoint. Only the bound of @prop:sunf-find gives a guarantee. For a small family use the complete search.
 :::
 
 ## Largest families

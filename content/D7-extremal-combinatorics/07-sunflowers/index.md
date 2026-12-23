@@ -12,7 +12,7 @@ A seventh edge is not possible, on any number of points. The next section proves
 
 For sets with $w$ points the question is old and hard. Erdős and Rado proved in 1960 that a large family of $w$-sets always holds a sunflower. Their bound grows like $w!$, and they asked for a bound of the form $C^w$. This chapter proves a bound that is close to this form, and shows what can be done with sunflowers.
 
-The last part of the chapter is about another old question on families of sets. A finite family contains the union of every two of its sets. Must some point lie in half of the sets? The question is open since 1979. We prove a weaker bound, more than 38 percent, with the entropy of random sets. The first bound of this kind is from 2022.
+The last part of the chapter is about another old question on families of sets. A finite family contains the union of every two of its sets. Must some point lie in half of the sets? The question has been open since 1979. We prove a weaker bound, more than 38 percent, with the entropy of random sets. The first bound of this kind is from 2022.
 
 ## Goals
 
