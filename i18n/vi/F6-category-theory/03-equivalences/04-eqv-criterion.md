@@ -1,7 +1,7 @@
 ---
 title: Một tiêu chuẩn
 source: content/F6-category-theory/03-equivalences/04-eqv-criterion.md
-source_hash: "1c06742c"
+source_hash: "e26f4518"
 translator: agent
 reviewed_by: ""
 ---

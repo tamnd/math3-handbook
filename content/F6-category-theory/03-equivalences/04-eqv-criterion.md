@@ -7,7 +7,6 @@ To check the definition, one must build the inverse equivalence $G$ and both nat
 ## Reaching every object up to isomorphism
 
 ::: definition def:eqv-essentially-surjective (Essential surjectivity)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 A functor $F \colon \mathcal{C} \to \mathcal{D}$ is **essentially surjective** when each object $Y$ of $\mathcal{D}$ is isomorphic to $F(X)$ for some object $X$ of $\mathcal{C}$.
 :::
 
@@ -32,7 +31,6 @@ Since $F$ is full, $F(f)^{-1} = F(g)$ for some $g \colon X' \to X$. Then $F(g \c
 ## The criterion
 
 ::: theorem thm:eqv-criterion (Criterion for an equivalence)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 A functor $F \colon \mathcal{C} \to \mathcal{D}$ is part of an equivalence of categories exactly when it is fully faithful and essentially surjective.
 :::
 

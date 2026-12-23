@@ -6,7 +6,6 @@ The Neyman-Pearson lemma compares two single laws. Real alternatives are composi
 
 ::: definition def:hyt-ump (UMP test)
 Let $\phi$ be a test of the level $\alpha$ for $H_0 : \theta \in \Theta_0$.
-<!-- mhb:allow W002 the standard name of the test of Neyman and Pearson, not praise -->
 The test $\phi$ is a **uniformly most powerful test** of the level $\alpha$ when $E_\theta \phi(X) \ge E_\theta \psi(X)$ for every $\theta \in \Theta_1$ and every test $\psi$ of the level $\alpha$.
 :::
 

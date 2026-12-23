@@ -1,7 +1,7 @@
 ---
 title: Chẩn đoán
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "4bf55389"
+source_hash: "7afb3838"
 translator: agent
 reviewed_by: ""
 ---

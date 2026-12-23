@@ -25,7 +25,6 @@ The **hat value** of observation $i$ is the diagonal entry $h_{ii}$ of the hat m
 ::: lean def:ols-hat-value
 :::
 
-<!-- mhb:allow W002 the standard name of h_ii in regression -->
 Many books and programs call $h_{ii}$ the leverage of the point. Since $h_{ii} = \frac{\partial \hat Y_i}{\partial Y_i}$, a change of 1 in $Y_i$ moves the fitted value by $h_{ii}$. The hat value depends only on $X$, not on the responses.
 
 ::: proposition prop:ols-hat-value-bounds (Bounds for the hat values)
