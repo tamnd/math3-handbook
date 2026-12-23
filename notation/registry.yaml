@@ -304,6 +304,8 @@ symbols:
     concept: vector-space
     volume: A1
     local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the positive definite symmetric real n x n matrices with the affine-invariant metric
       - scope: C3/11-gmres
         meaning: the set P_k^0 of the real polynomials p of degree at most k with p(0) = 1
       - scope: N9/07-separation-eigenfunctions
@@ -4602,6 +4604,9 @@ symbols:
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
     volume: T1
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the symmetry of a symmetric space at the point p
   - latex: 'n\#'
     meaning: the primorial, the product of the primes p at most n
     concept: primorial
@@ -6140,6 +6145,8 @@ symbols:
         scope: N7
       - scope: G7
         meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
+      - scope: G8/11-symmetric-spaces
+        meaning: the Killing field on G/K of an element X of the Lie algebra of G
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -12771,6 +12778,23 @@ symbols:
   - latex: 'K_{a,b}'
     meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
     volume: G8
+  # G8 Riemannian Geometry, Chapter 11
+  - latex: '\tau_t'
+    meaning: the transvection of a symmetric space by t along a geodesic
+    concept: transvection-symmetric-space
+    volume: G8
+  - latex: '\mathfrak{g}^*'
+    meaning: the Lie algebra k + i p of the dual of a symmetric pair with the Lie algebra k + p
+    concept: duality-symmetric-spaces
+    volume: G8
+  - latex: '\mathcal{P}_n^1'
+    meaning: the positive definite symmetric real n x n matrices with determinant 1
+    concept: affine-invariant-metric
+    volume: G8
+  - latex: '\mathfrak{a}'
+    meaning: a maximal abelian subspace of the part p of a symmetric pair
+    concept: rank-symmetric-space
+    volume: G8
   # G8 Riemannian Geometry, Chapter 12
   - latex: '\Delta_H'
     meaning: 'the Hodge Laplacian d\delta + \delta d on forms, equal to -\Delta on functions'
@@ -13501,9 +13525,15 @@ symbols:
   - latex: '\mathfrak{k}'
     meaning: 'the Lie algebra of the maximal compact subgroup K, the skew-Hermitian matrices in the Lie algebra of G'
     volume: G12
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the Lie algebra of the subgroup K of a symmetric pair (G, K), the eigenspace of the involution for the eigenvalue 1
   - latex: '\mathfrak{p}'
     meaning: 'the space of the Hermitian matrices in the Lie algebra of a group of matrices G'
     volume: G12
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the eigenspace of the involution of a symmetric pair for the eigenvalue -1, the tangent space of G/K
   # T3 Chapter 7 The explicit formula
   - latex: '\psi_0(.)'
     meaning: the sum of Lambda(n) over n < x with half of the term at x

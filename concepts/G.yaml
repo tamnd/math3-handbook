@@ -8940,6 +8940,107 @@
   home: G8/10-space-forms/08-scc-hyperbolic
   prerequisites: [space-form]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 11: Symmetric spaces.
+- id: symmetric-space
+  term:
+    en: symmetric space
+    vi: không gian đối xứng
+  forms:
+    en: [symmetric spaces]
+    vi: [các không gian đối xứng]
+  home: G8/11-symmetric-spaces/02-rsym-definition
+  prerequisites: [riemannian-exponential-map, homogeneous-riemannian-manifold]
+  mathlib: none
+- id: transvection-symmetric-space
+  term:
+    en: transvection of a symmetric space
+    vi: phép tịnh tiến trắc địa của một không gian đối xứng
+  forms:
+    en: [transvections of a symmetric space]
+    vi: [các phép tịnh tiến trắc địa của một không gian đối xứng]
+  home: G8/11-symmetric-spaces/02-rsym-definition
+  prerequisites: [symmetric-space, parallel-transport]
+  mathlib: none
+- id: locally-symmetric-space
+  term:
+    en: locally symmetric space
+    vi: không gian đối xứng địa phương
+  forms:
+    en: [locally symmetric spaces, locally symmetric]
+    vi: [các không gian đối xứng địa phương, đối xứng địa phương]
+  home: G8/11-symmetric-spaces/03-rsym-local
+  prerequisites: [symmetric-space, riemann-curvature-tensor]
+  mathlib: none
+- id: symmetric-pair
+  term:
+    en: symmetric pair
+    vi: cặp đối xứng
+  forms:
+    en: [symmetric pairs]
+    vi: [các cặp đối xứng]
+  home: G8/11-symmetric-spaces/04-rsym-pairs
+  prerequisites: [symmetric-space]
+  mathlib: none
+- id: lie-triple-system
+  term:
+    en: Lie triple system
+    vi: hệ bộ ba Lie
+  forms:
+    en: [Lie triple systems]
+    vi: [các hệ bộ ba Lie]
+  home: G8/11-symmetric-spaces/05-rsym-curvature
+  prerequisites: [symmetric-pair, totally-geodesic-submanifold]
+  mathlib: none
+- id: duality-symmetric-spaces
+  term:
+    en: duality of symmetric spaces
+    vi: đối ngẫu của các không gian đối xứng
+  forms:
+    en: [dual symmetric space, dual symmetric spaces]
+    vi: [không gian đối xứng đối ngẫu, các không gian đối xứng đối ngẫu]
+  home: G8/11-symmetric-spaces/06-rsym-duality
+  prerequisites: [symmetric-pair]
+  mathlib: none
+- id: affine-invariant-metric
+  term:
+    en: affine-invariant metric
+    vi: mêtric bất biến afin
+  forms:
+    en: [affine-invariant metrics]
+    vi: [các mêtric bất biến afin]
+  home: G8/11-symmetric-spaces/07-rsym-spd
+  prerequisites: [symmetric-space, positive-definite]
+  mathlib: none
+- id: rank-symmetric-space
+  term:
+    en: rank of a symmetric space
+    vi: hạng của một không gian đối xứng
+  forms:
+    en: [ranks of symmetric spaces]
+    vi: [hạng của các không gian đối xứng]
+  home: G8/11-symmetric-spaces/08-rsym-rank
+  prerequisites: [symmetric-pair]
+  mathlib: none
+- id: maximal-flat
+  term:
+    en: maximal flat
+    vi: không gian con phẳng tối đại
+  forms:
+    en: [maximal flats]
+    vi: [các không gian con phẳng tối đại]
+  home: G8/11-symmetric-spaces/08-rsym-rank
+  prerequisites: [symmetric-pair, totally-geodesic-submanifold]
+  mathlib: none
+- id: riemannian-center-of-mass
+  term:
+    en: Riemannian centre of mass
+    vi: khối tâm Riemann
+  forms:
+    en: [Riemannian centres of mass]
+    vi: [các khối tâm Riemann]
+  home: G8/11-symmetric-spaces/09-rsym-uses
+  prerequisites: [hadamard-manifold, geodesically-convex-function]
+  mathlib: none
 # G8 Riemannian Geometry, Chapter 12: Bochner's method, harmonic forms and Killing fields.
 - id: codifferential
   term:
