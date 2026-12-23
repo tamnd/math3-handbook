@@ -11955,10 +11955,10 @@
 - id: spherical-maximal-function
   term:
     en: spherical maximal function
-    vi: hàm cực đại cầu
+    vi: hàm cực đại mặt cầu
   forms:
     en: [spherical maximal functions]
-    vi: [các hàm cực đại cầu]
+    vi: [các hàm cực đại mặt cầu]
   home: N13/10-oscillatory-integrals/09-hos-spherical
   prerequisites: [hardy-littlewood-maximal-function, surface-measure]
   mathlib: none
