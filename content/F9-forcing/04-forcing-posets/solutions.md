@@ -114,7 +114,7 @@ If $U$ is dense and open, then $\operatorname{int} \overline{U} = \operatorname{
 
 *Part 2.* By part 1, $\approx$ is an equivalence relation. We write $[p]$ for the class of $p$. The relation $[p] \le [q] \iff p \preceq q$ does not depend on the choice of $p$ and $q$ in their classes, since $\preceq$ is transitive. It is reflexive and transitive, and $[\mathbb{1}]$ is the largest class.
 
-We claim that $[p] \perp [q]$ if and only if $p \perp q$. If $r$ is a common extension of $p$ and $q$, then $[r]$ is one of $[p]$ and $[q]$. Now let $s \preceq p$ and $s \preceq q$. As $s$ extends itself, $s$ and $p$ have a common extension $t$. As $t \le s$, the conditions $t$ and $q$ have a common extension $u$. So $u \le p$ and $u \le q$.
+We claim that $[p] \perp [q]$ if and only if $p \perp q$. If $r$ is a common extension of $p$ and $q$, then $[r]$ is a common extension of $[p]$ and $[q]$. Now let $s \preceq p$ and $s \preceq q$. As $s$ extends itself, $s$ and $p$ have a common extension $t$. As $t \le s$, the conditions $t$ and $q$ have a common extension $u$. So $u \le p$ and $u \le q$.
 
 Let $[p] \not\le [q]$. Then some $r \le p$ is incompatible with $q$. So $[r] \le [p]$, and $[r] \perp [q]$ by the claim. This shows that the quotient is separative.
 
