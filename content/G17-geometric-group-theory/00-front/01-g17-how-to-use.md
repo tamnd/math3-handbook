@@ -43,7 +43,7 @@ You do not need manifolds beyond surfaces, Lie groups or probability. You need t
 - From A3 Groups: Chapters 2 to 4, 7, 10 and 11. Free groups and presentations in Chapter 11 are used in every chapter, and nilpotent groups in Chapter 10 are used for the milestone.
 - From G5 Algebraic Topology: Chapters 1 to 5 for the fundamental group, covering spaces, free products and the list of the compact surfaces. Chapters 6 and 11 give homology and the intersection form, which only Chapter 10 of this book uses much.
 - From G3 Curves and Surfaces: Section 12.3 on the hyperbolic plane, and Sections 9.4 and 10.3 on the area of triangles and polygons.
-- From N7 Functional Analysis: Chapter 2 on Hilbert spaces, Sections 4.6 and 7.2 to 7.6 on separation and weak limits, Chapter 8 on the spectrum, and Section 11.6 on functions of an operator. Chapters 3, 7 and 8 of this book use them, and the other chapters need little of N7.
+- From N7 Functional Analysis: Chapter 2 on Hilbert spaces and Chapter 8 on the spectrum. You also need Sections 4.6 and 7.2 to 7.6 on separation and weak limits, and Section 11.6 on functions of an operator. Chapters 3, 7 and 8 of this book use them, and the other chapters need little of N7.
 - From N6 Measure: Section 1.6 on paradoxical sets, and Section 12.4 on measures from functionals.
 - From F3 Set Theory: ultrafilters in Section 9.2, for one section of Chapter 2.
 
@@ -57,7 +57,7 @@ Each chapter has the same parts.
 2. Goals: what you can do after the chapter.
 3. Prerequisites: the chapters of this book and of earlier books that the chapter uses.
 4. The sections. An idea is first seen on the grid $\mathbb{Z}^2$, on the free group $F_2$ and on the integer Heisenberg group. Then come the definitions, the theorems with their proofs, and other examples. A long proof starts with its plan in words. A box with the name "Pitfall" names an error that is easy to make.
-5. Algorithms. Each chapter gives algorithms with programs in the language Go. Examples are the spheres of a group, Dehn's algorithm, the reduction of a word in an amalgam, the gap of the spectrum of a finite graph, and the completion of a graph to a finite covering. The programs are in the folder `examples/G17` of the source of the book, with tests that check their numbers against exact values.
+5. Algorithms. Each chapter gives algorithms with programs in the language Go. One of them is Dehn's algorithm. Others count the spheres of a group, reduce a word in an amalgam, or find the gap of the spectrum of a finite graph. The programs are in the folder `examples/G17` of the source of the book, with tests that check their numbers against exact values.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has the word metric, free groups, amalgams, HNN extensions, the ends of a graph and Følner sequences. It has no quasi-isometry, no hyperbolic group and no property (T), so most theorems of this book still wait for a formal proof. Each chapter has one exercise in Lean. F1, Chapter 12 teaches how to read Lean.
 7. "Check yourself" at the end of each section: short questions, with answers at the end of the chapter.
 8. Notes: the history of the ideas, where they go in later mathematics, and other books.
@@ -115,5 +115,5 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to G30 Lattices and Rigidity: Chapters 1 to 3, Sections 5.1 to 5.7 and 6.1 to 6.8, and Chapters 7 to 9.
 - The path to G33 Diffeomorphism Groups: Chapters 1 and 2, Sections 4.1 to 4.6 and 6.1 to 6.6, and Chapter 10.
 - Groups on trees: Chapters 1, 2, 5 and 6.
-- Analysis on groups: Sections 1.1 to 1.4, 1.6 to 1.8, 2.1, 2.2, 3.1 to 3.5 and 3.9, Chapter 7, Sections 6.1 to 6.6 and 6.8, and Chapter 8.
-- A course of one semester: Chapter 1, Sections 2.1 to 2.6, 3.1 to 3.4, 3.9, 4.1 to 4.6, 5.1 to 5.4, 6.1 to 6.6 and 7.1 to 7.5.
+- Analysis on groups: Sections 1.1 to 1.4, 1.6 to 1.8, 2.1, 2.2, 3.1 to 3.5 and 3.9, and Chapter 7. Then Sections 6.1 to 6.6 and 6.8, and Chapter 8.
+- A course of one semester: Chapter 1, and Sections 2.1 to 2.6, 3.1 to 3.4 and 3.9. Then Sections 4.1 to 4.6, 5.1 to 5.4, 6.1 to 6.6 and 7.1 to 7.5.
