@@ -169,7 +169,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 400 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
 | [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G5, G8 | 400 |
-| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, A9 | 450 |
+| [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 500 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
 | [G15](G-geometry.md#g15-complex-geometry) | Complex Geometry | G6, G11, N11 | 450 |

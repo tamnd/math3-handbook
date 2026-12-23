@@ -42,7 +42,7 @@ cut = func(lo, size int) {
 cut(0, len(a))
 ```
 
-Với các đạo hàm cấp hai ta làm việc trên xuyến, với các hàm có chu kỳ $1$ theo $x_1$ và $x_2$. Ở đó $R_j$ nhân hệ số $\hat f(k)$ với $-i k_j / |k|$ cho $k \ne 0$ và với $0$ cho $k = 0$. Nếu $f = \Delta u$, thì $f$ có trung bình $0$, và $\partial_i \partial_j u = -R_i R_j f$ như trong @eq:hcz-second-derivatives.
+Với các đạo hàm cấp hai ta làm việc trên hình xuyến, với các hàm có chu kỳ $1$ theo $x_1$ và $x_2$. Ở đó $R_j$ nhân hệ số $\hat f(k)$ với $-i k_j / |k|$ cho $k \ne 0$ và với $0$ cho $k = 0$. Nếu $f = \Delta u$, thì $f$ có trung bình $0$, và $\partial_i \partial_j u = -R_i R_j f$ như trong @eq:hcz-second-derivatives.
 
 ::: algorithm alg:hcz-riesz (Phép biến đổi Riesz trên một xuyến)
 1. đầu vào: các giá trị $f(\frac pN, \frac qN)$ với $0 \le p, q < N$, với $N = 2^m$, và $j \in \{1, 2\}$
