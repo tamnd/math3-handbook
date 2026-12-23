@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Hodge developed the theory of harmonic forms in his book [@hodge1941]. The formula of Section 12.3 has the name of Weitzenböck. Bochner used it to compare the Ricci curvature with the first Betti number and with Killing fields [@bochner1946], and he went on to forms of higher degree [@bochner1948]. The book [@yanobochner1953] collects this method. Obata proved @thm:boch-obata for complete manifolds, and he takes the estimate from the book [@lichnerowicz1958] of Lichnerowicz [@obata1962]. For a positive curvature operator, @thm:boch-meyer is due to D. Meyer [@meyer1971]. The case of a nonnegative one is due to Gallot and Meyer [@gallotmeyer1975]. We follow the history in [@petersenwink2021], where the hypothesis on the operator is weakened.
+Hodge developed the theory of harmonic forms in his book [@hodge1941]. The formula of Section 12.3 has the name of Weitzenböck. Bochner used it to compare the Ricci curvature with the first Betti number and with Killing fields [@bochner1946]. A second paper is on curvature and Betti numbers [@bochner1948]. The book [@yanobochner1953] collects this method. Obata proved @thm:boch-obata for complete manifolds, and he takes the estimate from the book [@lichnerowicz1958] of Lichnerowicz [@obata1962]. For a positive curvature operator, @thm:boch-meyer is due to D. Meyer [@meyer1971]. The case of a nonnegative one is due to Gallot and Meyer [@gallotmeyer1975]. We follow the history in [@petersenwink2021], where the hypothesis on the operator is weakened.
 
 ## Where it goes
 

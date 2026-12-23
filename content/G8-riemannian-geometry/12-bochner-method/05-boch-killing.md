@@ -65,5 +65,5 @@ The finite group can be large, and it depends on the metric. A manifold with $\o
 ::: check chk:boch-killing
 1. Show that a compact $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
 2. Which part of the proof fails for $M = \mathbb{H}^n$?
-3. Can a compact Lie group of positive dimension act on $\Sigma_2$, not trivially, by isometries of some metric?
+3. Can the circle act on $\Sigma_2$, not trivially, by isometries of some metric?
 :::

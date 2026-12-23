@@ -1931,6 +1931,8 @@ symbols:
     local:
       - scope: A9
         meaning: the bilinear form on the dual space of H that comes from the Killing form
+      - scope: G8/12-bochner-method
+        meaning: the inner product of two forms in L^2, the integral of their inner product at each point
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -4868,6 +4870,8 @@ symbols:
         meaning: the Dirichlet eigenvalue number k, in increasing order with repetition, as \lambda_k
       - scope: N11/08-eigenvalue-problems
         meaning: the eigenvalue number k of a symmetric elliptic operator, in increasing order with repetition, as \lambda_k
+      - scope: G8/12-bochner-method
+        meaning: the least positive eigenvalue of -\Delta on a compact Riemannian manifold, as \lambda_1
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -5269,6 +5273,8 @@ symbols:
         scope: G4/10-de-rham
       - scope: G5
         meaning: the n-th Betti number b_n(X) of a space, the rank of H_n(X)
+      - scope: G8/12-bochner-method
+        meaning: the k-th Betti number b_k(M) of a manifold, the dimension of H^k(M)
   - latex: '\operatorname{MSE}_{.}(.)'
     meaning: the mean squared error of an estimator T of g(\theta), the mean of (T - g(\theta))^2 under P_\theta
     concept: mean-squared-error
@@ -6617,6 +6623,8 @@ symbols:
         meaning: the number 1 - n/q, where q is the exponent of the data
       - scope: T3/06-zero-free-regions
         meaning: '\sigma - 1, the distance from the line \sigma = 1'
+      - scope: G8/12-bochner-method
+        meaning: the codifferential of forms on a Riemannian manifold, the adjoint of d
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -7214,6 +7222,8 @@ symbols:
     local:
       - scope: A10/10-grothendieck-spectral-sequence
         meaning: 'the presheaf of the groups H^q(V, F) of a sheaf F'
+      - scope: G8/12-bochner-method
+        meaning: the space H^k(M) of the harmonic k-forms of a Riemannian manifold M
   - latex: '\mathcal{H}^{.}_{.}'
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
@@ -11187,6 +11197,8 @@ symbols:
     local:
       - scope: G7/08-divisors-riemann-roch
         meaning: the repartitions in R(D), those whose poles the divisor D allows
+      - scope: G8/12-bochner-method
+        meaning: the curvature term of the formula of Weitzenböck for k-forms
   - latex: '\mathcal{T}(.)'
     meaning: the space T(D) of the Laurent tail divisors for a divisor D on a compact Riemann surface
     concept: laurent-tail-divisor
@@ -12443,6 +12455,22 @@ symbols:
     volume: G8
   - latex: 'K_{a,b}'
     meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 12
+  - latex: '\Delta_H'
+    meaning: 'the Hodge Laplacian d\delta + \delta d on forms, equal to -\Delta on functions'
+    concept: hodge-laplacian
+    volume: G8
+  - latex: '\nabla^2_{., .}'
+    meaning: 'the second covariant derivative of a tensor in the direction of two fields X and Y'
+    concept: rough-laplacian
+    volume: G8
+  - latex: '\nabla^* \nabla'
+    meaning: 'the rough Laplacian, minus the trace of the second covariant derivative'
+    concept: rough-laplacian
+    volume: G8
+  - latex: '\Xi \omega'
+    meaning: 'the action of an element \Xi of the second exterior power of a tangent space on a form \omega'
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'

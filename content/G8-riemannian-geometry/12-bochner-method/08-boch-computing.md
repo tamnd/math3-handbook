@@ -66,7 +66,7 @@ Now let a metric with the entries $E, F, G$ be given on $\mathbb{R}^2/\mathbb{Z}
 Input: the metric, numbers $a, b$, and a grid of $N \times N$ points.
 
 1. A $1$-form is a number for each edge, its integral over the edge. A function has a value at each node, and $df$ is the difference at the two ends. The form $\omega_0 = a \, dx + b \, dy$ is closed: the sum around each square is $0$.
-2. Let $\|\omega\|^2$ be the sum over the nodes of $\sqrt{EG - F^2} \, |\omega|^2 / N^2$. Let $\delta$ be the adjoint of $d$ on the grid.
+2. Let $\|\omega\|^2$ be the sum over the nodes of $\sqrt{EG - F^2} \, |\omega|^2 / N^2$, where $|\omega|^2$ is the mean over the four pairs of edges at the node. Let $\delta$ be the adjoint of $d$ on the grid.
 3. Solve $\delta \, df = -\delta\omega_0$ by the method of conjugate gradients. Return $\omega_0 + df$.
 :::
 

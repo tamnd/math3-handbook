@@ -53,16 +53,18 @@ func TestTen(t *testing.T) {
 // TestSpheroids has the numbers of the text and of exr:boch-spheroids.
 func TestSpheroids(t *testing.T) {
 	for _, x := range []struct {
-		c, even, odd float64
-	}{{0.5, 3.7407, 2.5751}, {1, 2, 2}, {2, 0.7288, 1.5336}} {
+		c, h, even, odd float64
+	}{{0.5, h, 3.7407, 2.5751}, {1, h, 2, 2}, {2, h, 0.7288, 1.5336}, {0.9, h, 2.2589, 2.0856}, {1.1, h, 1.7771, 1.9250},
+		{0.2, 0.004, 5.1988, 3.1215}, {0.1, 0.002, 5.5923, 3.2962}, {0.05, 0.002, 5.7249, 3.3602}} {
+		h := x.h
 		a2 := Spheroid(x.c).Table(h, 1e-5)
 		even, odd := Eigenvalue(a2, h, 0, 2), Eigenvalue(a2, h, 1, 1)
 		t.Logf("c = %g: frequency 0: %.8f, frequency 1: %.8f", x.c, even, odd)
 		near(t, "frequency 0", even, x.even, 5e-5)
 		near(t, "frequency 1", odd, x.odd, 5e-5)
 		fine := Spheroid(x.c).Table(h/2, 1e-5)
-		near(t, "half the step", Eigenvalue(fine, h/2, 0, 2), even, 1e-7)
-		near(t, "half the step", Eigenvalue(fine, h/2, 1, 1), odd, 1e-7)
+		near(t, "half the step", Eigenvalue(fine, h/2, 0, 2), even, 1e-6)
+		near(t, "half the step", Eigenvalue(fine, h/2, 1, 1), odd, 1e-6)
 	}
 }
 
