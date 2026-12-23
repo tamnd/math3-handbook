@@ -21,4 +21,4 @@ title: Summary
 | $d$ | the diameter of a circle | @sec:circum-parts |
 | $C$ | the circumference of a circle | @sec:circum-measure |
 | $\pi$ | the number pi, the circumference of a circle divided by its diameter, about 3.14 | @sec:circum-pi |
-| $\approx$ | is about equal to | @sec:circum-pi |
+| $a \approx b$ | $a$ is about equal to $b$ | @sec:circum-pi |

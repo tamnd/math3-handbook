@@ -1933,6 +1933,9 @@ symbols:
     meaning: is equinumerous to, as in A \approx B when there is a bijection from A to B
     concept: equinumerous
     volume: F1
+    local:
+      - scope: S7/08-around-a-circle
+        meaning: is about equal to, as in a \approx b
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
