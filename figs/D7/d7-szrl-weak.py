@@ -73,7 +73,8 @@ def draw(a, b, c):
             k = j
             while k < N and abs(S[i][k] - S[i][j]) < 1e-9:
                 k += 1
-            b.region(rect(j, k, N - i - 1, N - i), color="ink", k=1 - max(0.0, min(1.0, S[i][j])))
+            low, right = max(0, N - i - 1.3), min(N, k + 0.3)       # the next regions cover the overlap: no seams
+            b.region(rect(j, right, low, N - i), color="ink", k=1 - max(0.0, min(1.0, S[i][j])))
             j = k
     frame(a, 0, 60, 0, 60)
     frame(b, 0, 60, 0, 60)

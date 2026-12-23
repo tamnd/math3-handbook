@@ -66,21 +66,22 @@ def rect(x0, x1, y0, y1):
     return [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
 
 
-def matrix(c, m, rows, cols, r=1.0):
-    """The ones of the matrix m as small squares, the first row on top. The view must be 0..len(cols), 0..len(rows)."""
+def runs(row):
+    """The maximal runs [j, k) of ones in a row of zeros and ones."""
+    ends = [j for j in range(len(row) + 1) if (j < len(row) and row[j]) != (j > 0 and row[j - 1])]
+    return zip(ends[::2], ends[1::2], strict=True)
+
+
+def matrix(c, m, rows, cols):
+    """The ones of the matrix m as black squares, the first row on top. The view must be 0..len(cols), 0..len(rows)."""
     h = len(rows)
-    for i, u in enumerate(rows):
-        j = 0
-        while j < len(cols):
-            if not m[u][cols[j]]:
-                j += 1
-                continue
-            k = j
-            while k < len(cols) and m[u][cols[k]]:
-                k += 1
-            low = h - i - r - (0.04 if r == 1.0 and i < h - 1 else 0)    # a small overlap leaves no white seam
-            c.region(rect(j, k, low, h - i), color="ink", k=0.0)         # one run of ones
-            j = k
+    cells = [[bool(m[u][v]) for v in cols] for u in rows]
+    for i, row in enumerate(cells):
+        for j, k in runs(row):
+            c.region(rect(j, k, h - i - 1, h - i), color="ink", k=0.0)
+        if i:       # a strip over the border of two rows where both are black, so that no light seam is left
+            for j, k in runs([x and y for x, y in zip(cells[i - 1], row, strict=True)]):
+                c.region(rect(j, k, h - i - 0.2, h - i + 0.2), color="ink", k=0.0)
 
 
 def frame(c, x0, x1, y0, y1, color="ink", width=None):
