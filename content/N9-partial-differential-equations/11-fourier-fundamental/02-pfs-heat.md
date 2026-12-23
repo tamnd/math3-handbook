@@ -8,7 +8,7 @@ Let the body $\mathbb{R}^n$ be cold until one unit of heat appears at the point 
 $$ E(x, t) = K_t(x) \ \text{ for } t > 0 , \qquad E(x, t) = 0 \ \text{ for } t \le 0 . $$ {#eq:pfs-heat}
 Since $\int K_t \, dx = 1$ for each $t > 0$, the integral of $E$ over $\mathbb{R}^n \times (-T, T)$ is $T$. So $E$ is locally integrable and defines a tempered distribution.
 
-::: proposition prop:pfs-heat (The fundamental solution of the heat operator)
+::: proposition prop:pfs-heat (The fundamental solution of the heat operator) {lean="none: Mathlib has no fundamental solution of the heat operator as a distribution"}
 1. The function $E$ of @eq:pfs-heat satisfies $(\partial_t - \Delta)E = \delta$ on $\mathbb{R}^n \times \mathbb{R}$.
 2. For $f \in C_c^\infty(\mathbb{R}^n \times \mathbb{R})$ the function
 $$ (E * f)(x, t) = \int_{-\infty}^t \int_{\mathbb{R}^n} K_{t-s}(x - y) \, f(y, s) \, dy \, ds $$ {#eq:pfs-heat-source}
@@ -27,7 +27,7 @@ Which one? For $\xi \ne 0$ the reciprocal is $\int_0^\infty e^{-4\pi^2 t|\xi|^2}
 
 ## Is there only one?
 
-::: definition def:pfs-forward (Forward fundamental solution)
+::: definition def:pfs-forward (Forward fundamental solution) {lean="none: Mathlib has distributions but no differential operator P(D) with constant coefficients from a polynomial acting on them"}
 Let $L$ be a differential operator with constant coefficients on $\mathbb{R}^n \times \mathbb{R}$. A **forward fundamental solution** of $L$ is a distribution $E$ with $LE = \delta$ and with support in the half-space $\{ (x, t) : t \ge 0 \}$.
 :::
 

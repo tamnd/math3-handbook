@@ -1,7 +1,7 @@
 ---
 title: "Bài toán Cauchy"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/05-phj-hamilton.md
-source_hash: "dbf38315"
+source_hash: "0094b8fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Trong bài toán @eq:phj-cauchy, $H$ không phụ thuộc vào $x$. Vậy $p$ l�
 $$ x = X(\xi, t) = \xi + tDH(\nabla g(\xi)) , \qquad u = g(\xi) + t \big( p \cdot DH(p) - H(p) \big) . $$ {#eq:phj-lines}
 Vậy các đường đặc trưng là các đường thẳng. Chúng mang theo độ dốc không đổi, còn giá trị thay đổi với tốc độ không đổi.
 
-::: proposition prop:phj-smooth (Nghiệm trơn)
+::: proposition prop:phj-smooth (Nghiệm trơn) {lean="none: needs the method of characteristics for the Hamilton-Jacobi equation, which Mathlib does not have"}
 Cho $H, g \in C^2(\mathbb{R}^n)$, đặt $V = DH \circ \nabla g$, và giả sử $\lVert DV(\xi) \rVert \le M$ với mọi $\xi \in \mathbb{R}^n$, trong đó $M > 0$. Khi đó @eq:phj-cauchy có đúng một nghiệm lớp $C^2$ trên $\mathbb{R}^n \times [0, \frac1M)$. Nghiệm đó được cho bởi @eq:phj-lines.
 :::
 

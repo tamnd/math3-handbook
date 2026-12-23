@@ -1387,9 +1387,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 450
-    prerequisites: [G4, A9]
+    prerequisites: [G4, G5, A9, N7]
     msc: ["22E", "22C", "17B"]
-    status: planned
+    status: writing
   - code: G13
     title: Schemes
     slug: schemes

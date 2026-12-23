@@ -18,7 +18,7 @@ By the comparison with the constant $M$, each $v \in S_g$ satisfies $v \le M$. S
 
 Three properties of the family make the proof work. If $v_1, v_2 \in S_g$, then $\max(v_1, v_2) \in S_g$. If $v \in S_g$ and $\bar B \subset U$ is a closed ball, then the lift $V$ of $v$ on $B$ belongs to $S_g$ and $v \le V$. The lift exists by @thm:pgn-dirichlet-ball, and it does not change $v$ on $\partial U$. Finally, an increasing sequence of harmonic functions with an upper bound has a harmonic limit (@cor:plp-harnack-principle).
 
-::: theorem thm:pgn-perron (The Perron solution is harmonic)
+::: theorem thm:pgn-perron (The Perron solution is harmonic) {lean="none: needs the Harnack principle and the harmonic lift on balls of R^n, which Mathlib does not have"}
 Let $U$ be a bounded open set and let $g$ be continuous on $\partial U$. Then $u_g$ is harmonic on $U$. If the Dirichlet problem for $U$ and $g$ has a solution, then $u_g$ is this solution on $U$.
 :::
 
@@ -50,7 +50,7 @@ Let $U$ be a bounded open set. A point $x_0 \in \partial U$ is a **regular bound
 
 A test for regularity uses one comparison function. A *barrier* at $x_0$ is a function $\beta$ that is continuous on $\bar U$ and superharmonic on $U$, with $\beta(x_0) = 0$ and $\beta > 0$ on $\bar U \setminus \{x_0\}$.
 
-::: lemma lem:pgn-barrier (Barriers)
+::: lemma lem:pgn-barrier (Barriers) {lean="none: needs the Perron method and the maximum principle for subharmonic functions on R^n, which Mathlib does not have"}
 Let $U$ be a bounded open set and $x_0 \in \partial U$.
 
 1. If there is a barrier at $x_0$, then $x_0$ is regular.
@@ -71,7 +71,7 @@ The set $U$ has an exterior ball at $x_0 \in \partial U$ if there is an open bal
 (a) A region with an exterior ball at $x_0$. The smaller ball meets the closure of the region only at $x_0$. (b) The barrier $\beta(x) = \frac{1}{R} - \frac{1}{|x - a|}$ in $\mathbb{R}^3$ on the line from $a$ through $x_0$, for $R = 1$.
 :::
 
-::: theorem thm:pgn-regular (The Dirichlet problem on a bounded set)
+::: theorem thm:pgn-regular (The Dirichlet problem on a bounded set) {lean="none: needs the Perron method with barriers, which Mathlib does not have"}
 Let $U$ be a bounded open set in $\mathbb{R}^n$, $n \ge 2$.
 
 1. If $U$ has an exterior ball at $x_0 \in \partial U$, then $x_0$ is a regular boundary point.
@@ -94,7 +94,7 @@ Conversely, suppose that there is a solution for every $g$. By @thm:pgn-perron i
 
 A convex set has an exterior ball of each radius at each boundary point, on the other side of a supporting plane. So the Dirichlet problem can be solved on cubes, convex polyhedra and all other bounded convex open sets. Suppose that the boundary is locally the graph of a function of class $C^2$, with $U$ on one side only. Then $U$ has an exterior ball at each point, since the second derivatives bound the curvature. A corner that points into the region has no exterior ball. For $n = 2$, @exr:pgn-exterior-cone shows that an exterior cone is enough.
 
-::: corollary cor:pgn-green-exists (Existence of the Green's function)
+::: corollary cor:pgn-green-exists (Existence of the Green's function) {lean="none: needs the solution of the Dirichlet problem on a bounded open set, which Mathlib does not have"}
 Let $U$ be a bounded open set whose boundary points are all regular. Then $U$ has a Green's function. If $f$ is of class $C^1$ on $\mathbb{R}^n$ and $0$ outside a ball, then $-\Delta u = f$ on $U$ with $u = g$ on $\partial U$ has exactly one solution that is continuous on $\bar U$, for each continuous $g$.
 :::
 

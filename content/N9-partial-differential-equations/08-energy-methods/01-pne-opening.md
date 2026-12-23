@@ -15,7 +15,7 @@ For the heat equation the left side is $\int_U w \, w_t \, dx = \int_U w \, \Del
 
 The integrals over $\partial U$ are $0$ if $w = 0$ on $\partial U$ for all $t$, and also if $\partial_\nu w = 0$ there. What remains has a sign.
 
-::: definition def:pne-energy-method (Energy method)
+::: definition def:pne-energy-method (Energy method) {lean="none: an informal description of a method, not a definition to state"}
 The **energy method** multiplies a differential equation by the unknown function, by its derivative in $t$, or by another expression in it. Then it integrates by parts and draws its conclusions from the sign of the integrals that remain.
 :::
 

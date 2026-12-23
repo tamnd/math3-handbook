@@ -1,7 +1,7 @@
 ---
 title: "Quá nhiều nghiệm"
 source: content/N9-partial-differential-equations/10-conservation-laws/03-pcs-nonunique.md
-source_hash: "b9dac745"
+source_hash: "04ca0091"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Xét phương trình Burgers với dữ kiện $0$ khi $x < 0$ và $1$ khi $x > 
 
 Ta làm điều này cho mọi thông lượng *lồi ngặt*. Ở đây điều đó có nghĩa là $f \in C^1(\mathbb{R})$ và $f'$ tăng ngặt. Khi đó mỗi tốc độ ứng với nhiều nhất một giá trị.
 
-::: proposition prop:pcs-fan (Một quạt)
+::: proposition prop:pcs-fan (Một quạt) {lean="none: needs the inverse of f' and integration by parts on a fan in the plane, which Mathlib does not have"}
 Cho $f$ lồi ngặt và $u_- < u_+$. Cho $\varphi(\xi)$ bằng $u_-$ khi $\xi \le f'(u_-)$, bằng $u_+$ khi $\xi \ge f'(u_+)$, và bằng số $p$ với $f'(p) = \xi$ ở giữa hai khoảng đó. Khi đó $u(x, t) = \varphi\big( \frac xt \big)$ liên tục với $t > 0$, và nó là một nghiệm tích phân của @eq:pcs-law với dữ kiện $u_-$ khi $x < 0$ và $u_+$ khi $x > 0$.
 :::
 

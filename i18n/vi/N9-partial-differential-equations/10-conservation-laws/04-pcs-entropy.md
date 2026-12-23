@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm entropy của Kruzkov"
 source: content/N9-partial-differential-equations/10-conservation-laws/04-pcs-entropy.md
-source_hash: "3dfe4c5f"
+source_hash: "08a6965d"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ |u - k| = \max(u, k) - \min(u, k) , \qquad Q(u, k) = f(\max(u, k)) - f(\min(u
 
 ## Những bước nhảy nào là nghiệm entropy
 
-::: proposition prop:pcs-entropy-jump (Các bước nhảy trong một nghiệm entropy)
+::: proposition prop:pcs-entropy-jump (Các bước nhảy trong một nghiệm entropy) {lean="none: needs the divergence theorem on the two sides of a C1 curve in the plane, which Mathlib does not have"}
 Cho $f \in C^1(\mathbb{R})$, và cho $u$ có một bước nhảy dọc theo đường cong $x = \sigma(t)$ trong $D$. Khi đó @eq:pcs-entropy đúng với mọi $k$ và mọi hàm thử $\psi \ge 0$ trên $D$ khi và chỉ khi hai điều kiện đúng tại mỗi điểm của đường cong trong $D$. Điều kiện thứ nhất là điều kiện Rankine-Hugoniot. Điều kiện thứ hai là, với mọi $k$ nằm giữa $u_-$ và $u_+$,
 $$ f(k) \le f(u_-) + \sigma'(k - u_-) \ \text{ nếu } u_- > u_+ , \qquad f(k) \ge f(u_-) + \sigma'(k - u_-) \ \text{ nếu } u_- < u_+ . $$ {#eq:pcs-chord}
 :::

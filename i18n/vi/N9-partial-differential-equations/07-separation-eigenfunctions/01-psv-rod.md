@@ -1,7 +1,7 @@
 ---
 title: "Thanh và dây"
 source: content/N9-partial-differential-equations/07-separation-eigenfunctions/01-psv-rod.md
-source_hash: "8ae2210c"
+source_hash: "4b85af8a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Vế trái không phụ thuộc vào $x$ và vế phải không phụ thuộc v�
 $$ \lambda = \Big( \frac{k\pi}{L} \Big)^2 , \qquad X(x) = \sin \frac{k\pi x}{L} , \qquad k = 1, 2, 3, \dots , $$ {#eq:psv-rod-modes}
 sai khác một hằng số nhân, và $T = e^{-\lambda t}$.
 
-::: definition def:psv-separation (Phương pháp tách biến)
+::: definition def:psv-separation (Phương pháp tách biến) {lean="none: an informal description of a method, not a definition to state"}
 **Phương pháp tách biến** cho một phương trình tuyến tính với các điều kiện biên thuần nhất gồm hai phần. Trước hết, tìm mọi nghiệm là tích của các hàm có ít biến hơn. Sau đó, viết một nghiệm tổng quát thành một tổng, hữu hạn hay vô hạn, của các tích này.
 :::
 
@@ -33,7 +33,7 @@ Các hệ số sin của $g$ và chuỗi các tích là
 $$ b_k = \frac2L \int_0^L g(x) \sin \frac{k\pi x}{L} \, dx , \qquad u(x, t) = \sum_{k=1}^\infty b_k \, e^{-(k\pi/L)^2 t} \sin \frac{k\pi x}{L} \quad (t > 0) . $$ {#eq:psv-rod-series}
 Có một khó khăn tại $t = 0$. Chuỗi $\sum_k b_k \sin \frac{k\pi x}{L}$ của một hàm liên tục không nhất thiết hội tụ tại mọi điểm. Vậy ta không thể đặt $t = 0$ vào công thức. Nguyên lý cực đại giúp ta ở đây.
 
-::: theorem thm:psv-rod (Nhiệt trong một thanh)
+::: theorem thm:psv-rod (Nhiệt trong một thanh) {lean="none: Mathlib has no solution of the heat equation on an interval by a Fourier sine series with differentiation term by term"}
 Cho $g$ liên tục trên $[0, L]$ với $g(0) = g(L) = 0$, và cho $u$ được xác định bởi @eq:psv-rod-series khi $t > 0$ và bởi $u(x, 0) = g(x)$.
 
 1. Hàm $u$ có các đạo hàm liên tục mọi cấp trên $[0, L] \times (0, \infty)$. Các đạo hàm này có thể lấy từng số hạng, và $u_t = u_{xx}$. Ngoài ra $u = 0$ khi $x = 0$ và $x = L$.
@@ -69,7 +69,7 @@ Một dây có độ dài $L$ được giữ cố định ở cả hai đầu. N
 $$ u_{tt} = c^2 u_{xx} , \qquad u(0, t) = u(L, t) = 0 , \qquad u(x, 0) = g(x) , \quad u_t(x, 0) = h(x) . $$ {#eq:psv-string}
 Ở đây không có thừa số nào làm các số hạng nhỏ đi khi $k$ lớn, nên tính trơn phải đến từ dữ kiện.
 
-::: proposition prop:psv-string (Dây với dữ kiện trơn)
+::: proposition prop:psv-string (Dây với dữ kiện trơn) {lean="none: Mathlib has no solution of the wave equation on an interval by a Fourier sine series with differentiation term by term"}
 Cho $g$ thuộc lớp $C^2$ và $h$ thuộc lớp $C^1$ trên $[0, L]$, với các điều kiện góc $g = g'' = h = 0$ tại $x = 0$ và $x = L$. Cho $a_k$ và $b_k$ là các hệ số sin của $g$ và $h$, và $\omega_k = \frac{ck\pi}{L}$. Khi đó chuỗi
 $$ u(x, t) = \sum_{k=1}^\infty \Big( a_k \cos \omega_k t + \frac{b_k}{\omega_k} \sin \omega_k t \Big) \sin \frac{k\pi x}{L} $$ {#eq:psv-string-series}
 hội tụ tuyệt đối và đều trên $[0, L] \times \mathbb{R}$, thuộc lớp $C^2$ ở đó, và giải @eq:psv-string.
