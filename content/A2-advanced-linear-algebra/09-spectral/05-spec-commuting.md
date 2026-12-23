@@ -6,7 +6,7 @@ Chapter 4 showed that two diagonalizable operators have a common basis of eigenv
 
 ## One orthonormal basis for a family
 
-::: theorem thm:spec-commuting (Commuting normal operators)
+::: theorem thm:spec-commuting (Commuting normal operators) {lean="none: Mathlib has a common basis of eigenvectors for commuting symmetric operators, but not for commuting normal operators on a complex space"}
 Let $\mathcal{F}$ be a set of normal operators on a finite-dimensional complex inner product space $V$, with $ST = TS$ for all $S$ and $T$ in $\mathcal{F}$. Then $V$ has an orthonormal basis of vectors that are eigenvectors of every operator in $\mathcal{F}$. Conversely, operators with a common orthonormal basis of eigenvectors are normal and commute.
 :::
 

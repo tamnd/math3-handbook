@@ -1,7 +1,7 @@
 ---
 title: Bán kính phổ
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/02-man-spectral-radius.md
-source_hash: "0f5176c1"
+source_hash: "b0ca2eba"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cho $Ax = \lambda x$ với $x \ne 0$. Khi đó $|\lambda| \, \lVert x \rVert = \
 
 Cận này có thể kém, như với ma trận $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$. Nhưng với mỗi ma trận có một chuẩn đến gần nó.
 
-::: lemma lem:man-norm-near-rho (Một chuẩn gần bán kính phổ)
+::: lemma lem:man-norm-near-rho (Một chuẩn gần bán kính phổ) {lean="none: chứng minh cần dạng tam giác Schur và một phép co giãn bằng một ma trận chéo, và nó dài"}
 Cho $A$ là một ma trận phức $n \times n$ và $\varepsilon > 0$. Có một chuẩn trên $\mathbb{C}^n$ mà chuẩn toán tử của nó thỏa $\lVert A \rVert \le \rho(A) + \varepsilon$.
 :::
 

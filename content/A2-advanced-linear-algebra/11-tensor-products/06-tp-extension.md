@@ -19,7 +19,7 @@ The **complexification** of a real vector space $V$ is the complex vector space 
 
 The map $T_{\mathbb{C}}$ is complex linear: $T_{\mathbb{C}}$ and $m_z \otimes \mathrm{id}$ commute, because both composites are $m_z \otimes T$ by @prop:tp-map-product.
 
-::: proposition prop:tp-complex-basis (Vectors and bases of $V_{\mathbb{C}}$)
+::: proposition prop:tp-complex-basis (Vectors and bases of $V_{\mathbb{C}}$) {lean="none: this library has the complexification, but not its basis from a real basis or the matrix of the complexified map"}
 Let $V$ be a real vector space.
 
 1. Every element of $V_{\mathbb{C}}$ can be written in exactly one way as $1 \otimes x + i \otimes y$ with $x, y \in V$. We write it $x + iy$.
@@ -39,7 +39,7 @@ The space $V_{\mathbb{C}}$ has a conjugation, $\overline{x + iy} = x - iy$. It i
 
 A complex eigenvector of $T_{\mathbb{C}}$ gives a real plane that $T$ maps into itself.
 
-::: proposition prop:tp-real-plane (The plane of a complex eigenvalue)
+::: proposition prop:tp-real-plane (The plane of a complex eigenvalue) {lean="none: the proof needs the real and imaginary parts of a vector of the complexification, which this library has not stated yet"}
 Let $T$ be an operator on a real vector space $V$, and let $\lambda = a + ib$ with $b \ne 0$ be an eigenvalue of $T_{\mathbb{C}}$ with eigenvector $u = x + iy$. Then $x$ and $y$ are linearly independent, and
 $$ Tx = ax - by, \qquad Ty = bx + ay. $$ {#eq:tp-real-plane}
 So the plane $P$ spanned by $x$ and $y$ is invariant under $T$, and the matrix of $T$ on $P$ in the basis $x, y$ is $\begin{bmatrix} a & b \\ -b & a \end{bmatrix}$.

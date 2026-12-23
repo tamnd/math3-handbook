@@ -1,7 +1,7 @@
 ---
 title: Sai số ngược của phép khử
 source: content/C1-numerical-analysis/07-direct-methods/03-dls-backward.md
-source_hash: "7f708575"
+source_hash: "fdb89670"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giải $H_8 x = b$, trong đó $H_8$ là ma trận Hilbert cấp 8 với các ph
 
 Ta dùng [[backward-error|sai số ngược]] của Chương 1 ở dạng theo từng thành phần của @thm:dls-triangular-backward. Viết $\lvert M \rvert$ cho ma trận gồm giá trị tuyệt đối của các phần tử của $M$, và hiểu các bất đẳng thức giữa các ma trận theo từng phần tử.
 
-::: theorem thm:dls-wilkinson (Sai số ngược của phép khử Gauss)
+::: theorem thm:dls-wilkinson (Sai số ngược của phép khử Gauss) {lean="none: chứng minh dài: quy nạp trên các bước khử trong mô hình chuẩn của thư viện này"}
 Cho $A$ là một ma trận $n \times n$ với $3nu < 1$, và giả sử phép khử trong dấu phẩy động với các phép đổi hàng $P$ chạy đến cùng với các nhân tử được tính $\hat{L}$ và $\hat{U}$. Khi đó
 $$ \hat{L} \hat{U} = PA + \Delta A_1 , \qquad \lvert \Delta A_1 \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert . $$
 Nếu $\hat{x}$ được tính từ $\hat{L}$ và $\hat{U}$ bằng phép thế xuôi và thế ngược, thì
@@ -33,7 +33,7 @@ vì nhân chéo cho $3t - 11t^{2} + 6t^{3} \le 3t - 6t^{2} + 3t^{3}$, tức là 
 
 Cận này được phát biểu theo các nhân tử được tính, nên nó là một khẳng định về độ lớn các phần tử của chúng. Nếu $\lvert \hat{L} \rvert \lvert \hat{U} \rvert$ có độ lớn cỡ $\lvert A \rvert$, phép khử ổn định ngược theo nghĩa mạnh nhất. Nếu các phần tử tăng lên, cận cũng tăng theo. Đây chính là hệ số tăng trưởng của @sec:dls-pivoting.
 
-::: corollary cor:dls-normwise (Sai số ngược theo chuẩn)
+::: corollary cor:dls-normwise (Sai số ngược theo chuẩn) {lean="none: chứng minh cần sai số ngược của phép khử Gauss, mà thư viện này chưa phát biểu"}
 Khi chọn trụ một phần, nghiệm của @thm:dls-wilkinson thỏa mãn $(A + \Delta A) \hat{x} = b$ với
 $$ \lVert \Delta A \rVert_\infty \le \gamma_{3n} \, n^{2} \rho_n \lVert A \rVert_\infty , $$
 trong đó $\rho_n$ là hệ số tăng trưởng của phép khử được tính.

@@ -1,7 +1,7 @@
 ---
 title: Điều kiện của một trị riêng
 source: content/C1-numerical-analysis/09-eigenvalue-computation/01-evc-conditioning.md
-source_hash: "e07f80f0"
+source_hash: "7fdc55af"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Số này không đổi khi $x$ hoặc $y$ được nhân với một hằng s�
 
 Ví dụ: với $A = \begin{pmatrix} 1 & a \\ 0 & 2 \end{pmatrix}$ và $\lambda = 1$, ta có $x = (1, 0)$ và $y = (1, -a)$, nên $y^{*} x = 1$ và $\kappa(1) = \sqrt{1 + a^{2}}$. Với $a = 50$, trị riêng 1 nhạy hơn các phần tử khoảng 50 lần.
 
-::: proposition prop:evc-condition-first-order (Thay đổi bậc một của một trị riêng)
+::: proposition prop:evc-condition-first-order (Thay đổi bậc một của một trị riêng) {lean="none: chứng minh cần định lý hàm ẩn cho một nghiệm đơn của đa thức đặc trưng, và nó dài"}
 Cho $\lambda$ là một trị riêng đơn của $A$, với các vectơ riêng phải và trái $x$ và $y$, và cho $E$ là một ma trận. Với $\lvert t \rvert$ nhỏ, $A + tE$ có một trị riêng $\lambda(t)$ phụ thuộc trơn vào $t$, với $\lambda(0) = \lambda$ và
 $$ \lambda'(0) = \frac{y^{*} E x}{y^{*} x} , \qquad \lvert \lambda(t) - \lambda \rvert \le \kappa(\lambda) \, \lVert E \rVert_2 \, \lvert t \rvert + O(t^{2}) . $$ {#eq:evc-first-order}
 :::
@@ -45,7 +45,7 @@ Với một ma trận [[normal-operator|chuẩn tắc]], các vectơ riêng có 
 
 Một trị riêng bội không có đủ các vectơ riêng hành xử tệ hơn nhiều. A2 đã chỉ ra (@prop:jor-perturbation) rằng $\varepsilon$ ở góc $(n, 1)$ của [[jordan-block|khối Jordan]] $J_n(0)$ dời trị riêng của nó đến $n$ điểm $\varepsilon^{1/n} e^{2\pi i k/n}$. Với $n = 6$ và $\varepsilon = 10^{-6}$, đây là một dịch chuyển $0.1$. Kết quả tiếp theo chỉ ra rằng không có thay đổi nhỏ nào làm tệ hơn.
 
-::: proposition prop:evc-jordan-perturbation (Một khối Jordan dưới một thay đổi nhỏ bất kỳ)
+::: proposition prop:evc-jordan-perturbation (Một khối Jordan dưới một thay đổi nhỏ bất kỳ) {lean="none: chứng minh cần một cận của định thức của một khối Jordan bị nhiễu, và nó dài"}
 Cho $J = J_n(\lambda)$ là một khối Jordan, và cho $\lVert E \rVert_2 = \varepsilon \le 1/n$. Khi đó mọi trị riêng $\mu$ của $J + E$ thỏa mãn $\lvert \mu - \lambda \rvert \le (n \varepsilon)^{1/n}$.
 :::
 

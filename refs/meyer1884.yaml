@@ -1,0 +1,10 @@
+key: meyer1884
+type: article
+authors: [Arnold Meyer]
+title: Ueber die Auflösung der Gleichung ax^2 + by^2 + cz^2 + du^2 + ev^2 = 0 in ganzen Zahlen
+journal: Vierteljahrsschrift der Naturforschenden Gesellschaft in Zürich
+volume: 29
+year: 1884
+pages: 220-222
+open: false
+note: In German. Each indefinite quadratic equation of this form in five variables has a solution in whole numbers that are not all 0.

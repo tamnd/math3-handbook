@@ -1,7 +1,7 @@
 ---
 title: Cực tiểu hóa và phương pháp đường dốc nhất
 source: content/C1-numerical-analysis/08-iterative-methods/05-itm-descent.md
-source_hash: "fd8dd947"
+source_hash: "93b0a058"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Phản ví dụ: phép lặp $x_{k + 1} = x_k + \tau r_k$ với $\tau$ cố đ�
 
 ## Tốc độ
 
-::: theorem thm:itm-descent-rate (Tốc độ của phương pháp đường dốc nhất)
+::: theorem thm:itm-descent-rate (Tốc độ của phương pháp đường dốc nhất) {lean="none: chứng minh cần bất đẳng thức Kantorovich, mà Mathlib không có"}
 Cho $A$ đối xứng xác định dương với số điều kiện $\kappa$, và $e_k = x^{*} - x_k$. Phương pháp đường dốc nhất thỏa mãn
 $$ \lVert e_{k + 1} \rVert_A \le \frac{\kappa - 1}{\kappa + 1} \lVert e_k \rVert_A . $$
 :::

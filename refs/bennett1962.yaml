@@ -1,0 +1,12 @@
+key: bennett1962
+type: article
+authors: [George Bennett]
+title: Probability Inequalities for the Sum of Independent Random Variables
+journal: Journal of the American Statistical Association
+volume: 57
+number: 297
+year: 1962
+pages: 33-45
+doi: 10.1080/01621459.1962.10482149
+open: false
+note: Proves the exponential bound with the function (1 + u) log(1 + u) - u for sums of independent variables that are bounded from above, and compares it with the earlier bounds of Bernstein and others.

@@ -1,7 +1,7 @@
 ---
 title: Phương pháp lũy thừa
 source: content/C1-numerical-analysis/09-eigenvalue-computation/02-evc-power.md
-source_hash: "dc54cd1c"
+source_hash: "2b75245d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ for i := range x {
 
 Khối lượng mỗi bước là một phép nhân với $A$, nên phương pháp hợp với các ma trận thưa lớn. Với góc giữa hai đường thẳng, ta viết $\angle(x, v) \in [0, \pi/2]$, với $\cos \angle(x, v) = \lvert x^{*} v \rvert / (\lVert x \rVert \lVert v \rVert)$.
 
-::: theorem thm:evc-power-rate (Tốc độ của phương pháp lũy thừa)
+::: theorem thm:evc-power-rate (Tốc độ của phương pháp lũy thừa) {lean="none: chứng minh cần khai triển các bước lặp theo một cơ sở vectơ riêng và các cận của góc, và nó dài"}
 Cho $A$ chéo hóa được với một trị riêng trội $\lambda_1$ và vectơ riêng $v_1$, và cho $x_0$ có một thành phần khác không $c_1$ theo $v_1$ trong cơ sở vectơ riêng. Khi đó các vectơ lặp $x_k$ của phương pháp lũy thừa thỏa mãn $\sin \angle(x_k, v_1) \le C \lvert \lambda_2 / \lambda_1 \rvert^{k}$ với một hằng số $C$ phụ thuộc vào $A$ và $x_0$. Nếu $A$ đối xứng thực, thì
 $$ \tan \angle(x_k, v_1) \le \Bigl\lvert \frac{\lambda_2}{\lambda_1} \Bigr\rvert^{k} \tan \angle(x_0, v_1) . $$ {#eq:evc-power-tan}
 :::

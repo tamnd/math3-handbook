@@ -1,7 +1,7 @@
 ---
 title: Phương trình sai phân và tính ổn định không
 source: content/C1-numerical-analysis/11-multistep-methods/04-lmm-zero-stability.md
-source_hash: "f0705dd9"
+source_hash: "2a14037d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ với $\alpha_k = 1$, cho một dãy số phức $x_0, x_1, \dots$. Đa thức �
 $$ \sum_{j} \alpha_j (n + j) \zeta^{n + j} = \zeta^{n} \big( n \rho(\zeta) + \zeta \rho'(\zeta) \big) = 0 , $$
 nên $x_n = n \zeta^{n}$ cũng là một nghiệm. Định lý nói rằng đây là tất cả các nghiệm.
 
-::: theorem thm:lmm-difference-equation (Nghiệm của một phương trình sai phân tuyến tính)
+::: theorem thm:lmm-difference-equation (Nghiệm của một phương trình sai phân tuyến tính) {lean="none: Mathlib có các nghiệm dạng cấp số nhân của một hệ thức truy hồi tuyến tính, nhưng không có nghiệm tổng quát khi đa thức đặc trưng có nghiệm bội"}
 Cho $\alpha_0 \ne 0$, và cho $\rho$ có các nghiệm phân biệt $\zeta_1, \dots, \zeta_r$ với các bội $m_1, \dots, m_r$. Một dãy là nghiệm của @eq:lmm-difference khi và chỉ khi
 $$ x_n = \sum_{i = 1}^{r} p_i(n) \, \zeta_i^{n} \qquad (n \ge 0) $$ {#eq:lmm-general-solution}
 với các đa thức $p_i$ có bậc nhỏ hơn $m_i$. $k$ dãy $n^{l} \zeta_i^{n}$ với $0 \le l < m_i$ là một cơ sở của không gian nghiệm.
@@ -91,7 +91,7 @@ Một sai số $10^{-16}$ trong $y_1$ tăng lên $5^{40}/6 \approx 1.5 \cdot 10^
 
 Chứng minh sự hội tụ cần tính ổn định không ở một dạng dùng được cho các hệ và cho các hệ thức truy hồi bị nhiễu. Đó là một khẳng định về ma trận @eq:lmm-companion.
 
-::: lemma lem:lmm-companion-norm (Ma trận đồng hành và điều kiện nghiệm)
+::: lemma lem:lmm-companion-norm (Ma trận đồng hành và điều kiện nghiệm) {lean="none: chứng minh cần dạng Jordan của ma trận đồng hành, và nó dài"}
 Cho $A$ là ma trận @eq:lmm-companion của $\rho$. Các khẳng định sau là tương đương:
 
 1. $\rho$ thỏa mãn điều kiện nghiệm;

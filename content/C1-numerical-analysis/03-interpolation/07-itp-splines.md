@@ -24,7 +24,7 @@ $$ s(x) = M_i \frac{(x_{i + 1} - x)^3}{6 h_i} + M_{i + 1} \frac{(x - x_i)^3}{6 h
 This $s$ is continuous with a continuous $s''$ for any $M_i$. The slope at $x_i$ from the right is $d_i - h_i (2 M_i + M_{i + 1})/6$ and from the left is $d_{i - 1} + h_{i - 1} (M_{i - 1} + 2 M_i)/6$. They agree when
 $$ h_{i - 1} M_{i - 1} + 2 (h_{i - 1} + h_i) M_i + h_i M_{i + 1} = 6 (d_i - d_{i - 1}), \qquad i = 1, \dots, n - 1 . $$ {#eq:itp-spline-system}
 
-::: proposition prop:itp-spline-system (The spline system)
+::: proposition prop:itp-spline-system (The spline system) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 For any knots and values there is exactly one natural cubic spline $s$ with $s(x_i) = y_i$. Its second derivatives $M_1, \dots, M_{n - 1}$ solve @eq:itp-spline-system with $M_0 = M_n = 0$.
 :::
 
@@ -61,7 +61,7 @@ and the system stays diagonally dominant. The `Spline` function takes a flag for
 
 The natural spline has a property that explains its name.
 
-::: theorem thm:itp-holladay (Holladay's theorem)
+::: theorem thm:itp-holladay (Holladay's theorem) {lean="none: Mathlib has no splines, the piecewise cubic polynomials with two continuous derivatives"}
 Let $s$ be the natural cubic spline with $s(x_i) = y_i$, $i = 0, \dots, n$, $n \ge 1$. For every $g \in C^2[a, b]$ with $g(x_i) = y_i$,
 $$ \int_a^b s''(x)^2 \, dx \le \int_a^b g''(x)^2 \, dx , $$
 with equality only for $g = s$ [@holladay1957].

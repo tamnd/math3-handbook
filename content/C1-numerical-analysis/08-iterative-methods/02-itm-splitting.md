@@ -25,7 +25,7 @@ Non-example: $A = M - N$ with $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$
 
 ## When the iteration converges
 
-::: theorem thm:itm-splitting-converges (Convergence of a splitting)
+::: theorem thm:itm-splitting-converges (Convergence of a splitting) {lean="none: Mathlib has Gelfand's formula in a Banach algebra, but not its form for the eigenvalues of a matrix and the bound with rho plus epsilon"}
 Let $A = M - N$ be a splitting of an invertible matrix and $G = M^{-1} N$. The iteration @eq:itm-splitting converges to $x^{*} = A^{-1} b$ for every $b$ and every start $x_0$ if and only if $\rho(G) < 1$. In this case, for every $\varepsilon > 0$ there is a constant $C$ with
 $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{for all } k . $$
 :::

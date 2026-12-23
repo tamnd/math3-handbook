@@ -1,7 +1,7 @@
 ---
 title: Phương pháp một bước
 source: content/C1-numerical-analysis/10-one-step-methods/02-osm-one-step.md
-source_hash: "bfb2c865"
+source_hash: "8d3ebddb"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$ \lvert \tau_{n + 1} \rvert \le C h^{p + 1} \quad \text{với mọi } 0 < h \l
 
 Số $p$ lớn nhất như vậy là **bậc của phương pháp**. Sai số địa phương có lũy thừa $p + 1$, lớn hơn bậc một đơn vị. Lý do là khoảng $(T - t_0)/h$ sai số địa phương cộng lại thành sai số toàn cục, và sai số toàn cục sẽ có cỡ $h^{p}$. Phương pháp Euler có bậc 1, và phương pháp Heun có bậc 2.
 
-::: proposition prop:osm-consistent-order-one (Tính nhất quán và bậc một)
+::: proposition prop:osm-consistent-order-one (Tính nhất quán và bậc một) {lean="none: chứng minh cần định lý Taylor với phần dư cho nghiệm và các giới hạn đều theo n, và nó dài"}
 Cho nghiệm $y$ của @eq:osm-ivp có đạo hàm cấp hai bị chặn trên $[t_0, T]$, và cho $\lvert \Phi(t, z; h) - \Phi(t, z; 0) \rvert \le M h$ với mọi $t$, $z$ và $h$. Nếu phương pháp nhất quán, nó có bậc ít nhất là 1. Ngược lại, nếu $\tau_{n + 1} / h \to 0$ khi $h \to 0$ với mọi nghiệm của mọi giá trị ban đầu, đều theo $n$, thì phương pháp nhất quán.
 :::
 

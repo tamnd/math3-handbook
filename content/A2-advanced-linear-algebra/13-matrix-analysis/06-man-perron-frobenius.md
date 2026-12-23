@@ -22,7 +22,7 @@ We call a square matrix $A \ge 0$ a **primitive matrix** if $A^m > 0$ for some $
 
 A primitive matrix is irreducible, since $A^m > 0$ gives a path of length $m$ between any two vertices. The converse fails. The cyclic shift $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ is irreducible, but its powers are $C$ and $I$, and they always have zeros. Its eigenvalues $1$ and $-1$ have the same size. For a stochastic matrix, primitive means regular in the sense of @def:regular-chain.
 
-::: lemma lem:man-irreducible-positive (A positive power)
+::: lemma lem:man-irreducible-positive (A positive power) {lean="none: the proof needs the paths of the graph of an irreducible matrix and a count of their lengths, and it is long"}
 If an $n \times n$ matrix $A \ge 0$ is irreducible, then $(I + A)^{n - 1} > 0$.
 :::
 

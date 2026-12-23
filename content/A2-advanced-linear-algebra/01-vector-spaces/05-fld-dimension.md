@@ -51,7 +51,7 @@ The numbers $a + b\sqrt{2}$ in $[0, 1]$ with whole numbers $a$ and $b$ and $|b| 
 
 Over a field $\mathbb{F}_q$ with $q$ elements, the space $\mathbb{F}_q^n$ is finite, with $q^n$ vectors, and we can count its subspaces. The lines of the plane over $\mathbb{F}_3$ were a first case: $\mathbb{F}_3^2$ has 4 subspaces of dimension 1.
 
-::: proposition prop:fld-count-subspaces (The number of subspaces)
+::: proposition prop:fld-count-subspaces (The number of subspaces) {lean="none: Mathlib has no count of the subspaces of a given dimension of a finite vector space, the Gaussian binomial coefficient"}
 Let $q$ be the number of elements of a finite field $F$. The number of subspaces of dimension $k$ in $F^n$ is
 $$ \binom{n}{k}_{q} = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k - 1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k - 1})} . $$ {#eq:fld-gaussian-binomial}
 :::

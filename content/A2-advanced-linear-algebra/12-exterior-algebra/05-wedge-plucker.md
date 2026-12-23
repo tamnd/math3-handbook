@@ -4,7 +4,7 @@ title: Subspaces as wedges and Plücker coordinates
 
 A plane through 0 in $\mathbb{R}^3$ has many bases, and each basis $u, v$ gives a wedge $u \wedge v$. These wedges differ only by a factor. So the plane gives one line in $\Lambda^2 \mathbb{R}^3$, and you can compute with that line in place of the plane. This section does the same for subspaces of any dimension.
 
-::: proposition prop:wedge-subspace (A subspace gives a wedge up to a factor)
+::: proposition prop:wedge-subspace (A subspace gives a wedge up to a factor) {lean="none: the proof needs the wedge of k vectors under a change of basis by the matrix C, and it is long"}
 Let $U$ be a subspace of $V$ with a basis $u_1, \dots, u_k$.
 
 1. If $u_1', \dots, u_k'$ is another basis of $U$, with $u_j' = \sum_i c_{ij} u_i$, then $u_1' \wedge \dots \wedge u_k' = \det C \; u_1 \wedge \dots \wedge u_k$, and $\det C \ne 0$.
@@ -34,7 +34,7 @@ The set of lines through 0 in a space $W$ is the projective space $\mathbb{P}(W)
 $$ \mathrm{Gr}(k, V) \to \mathbb{P}(\Lambda^k V), \qquad U \mapsto \text{the line through } u_1 \wedge \dots \wedge u_k , $$
 is well defined and one-to-one. Its image is the set of lines of the nonzero decomposable $k$-vectors. For $k = 2$ there is a test for decomposability by quadratic equations.
 
-::: theorem thm:wedge-decomposable (Plücker relations)
+::: theorem thm:wedge-decomposable (Plücker relations) {lean="none: Mathlib has no Plücker relations"}
 Let $V$ have the basis $e_1, \dots, e_n$, and let $\omega = \sum_{i < j} p_{ij}\, e_i \wedge e_j$ be a 2-vector. Then $\omega$ is decomposable if and only if
 $$ p_{ab}\, p_{cd} - p_{ac}\, p_{bd} + p_{ad}\, p_{bc} = 0 \quad \text{for all } a < b < c < d . $$
 If $1 + 1 \ne 0$ in $F$, this holds if and only if $\omega \wedge \omega = 0$.

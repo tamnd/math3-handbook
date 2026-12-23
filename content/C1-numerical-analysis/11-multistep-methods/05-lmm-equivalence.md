@@ -19,7 +19,7 @@ the computed values satisfy $\max_{t_n \le T} \lvert y(t_n) - y_n \rvert \to 0$ 
 
 The next theorem is **Dahlquist's equivalence theorem** [@dahlquist1956]. @fig:lmm-equivalence shows the plan of its proof.
 
-::: theorem thm:lmm-equivalence (Dahlquist's equivalence theorem)
+::: theorem thm:lmm-equivalence (Dahlquist's equivalence theorem) {lean="none: the proof is long: it needs the bounded powers of the companion matrix and a discrete Gronwall bound"}
 A linear multistep method is convergent if and only if it is consistent and zero-stable.
 :::
 
@@ -61,7 +61,7 @@ The first term tends to 0 by the assumption on the starting values. By @prop:lmm
 
 The bound @eq:lmm-global-bound gives more than convergence. If the local errors are $O(h^{p + 1})$, their sum over $(T - t_0)/h$ steps is $O(h^{p})$.
 
-::: theorem thm:lmm-order-convergence (Order of convergence)
+::: theorem thm:lmm-order-convergence (Order of convergence) {lean="none: the proof is long: it needs the bounded powers of the companion matrix and a discrete Gronwall bound"}
 Let the method @eq:lmm-method be zero-stable and of order $p \ge 1$, let the solution $y$ be in $C^{p + 1}[t_0, T]$, and let the starting values satisfy $\max_{j < k} \lvert y(t_j) - y_j \rvert \le C_0 h^{p}$. Then there are $C$ and $h_0 > 0$ with
 $$ \max_{t_n \le T} \lvert y(t_n) - y_n \rvert \le C h^{p} \qquad (0 < h \le h_0) . $$
 :::

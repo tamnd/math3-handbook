@@ -17,7 +17,7 @@ Example: for a matrix whose diagonal entries range over several orders of magnit
 
 The matrix $M^{-1} A$ is not symmetric, so we cannot apply conjugate gradients to it directly. Factor $M = C C^{\mathsf T}$, for example by Cholesky, and use the symmetric matrix $\hat{A} = C^{-1} A C^{-\mathsf T}$ instead. It is similar to $M^{-1} A = C^{-\mathsf T} \bigl( C^{-1} A C^{-\mathsf T} \bigr) C^{\mathsf T}$, so it has the same eigenvalues. The system $\hat{A} y = C^{-1} b$ has the solution $y = C^{\mathsf T} x^{*}$. The useful fact is that $C$ is never needed.
 
-::: proposition prop:itm-pcg (Preconditioned conjugate gradients)
+::: proposition prop:itm-pcg (Preconditioned conjugate gradients) {lean="none: the proof is long: an induction on the steps that compares the two runs of the method"}
 Let $A$ and $M$ be symmetric positive definite. Start from $x_0 = 0$, $r_0 = b$, $z_0 = M^{-1} r_0$, $p_0 = z_0$, and compute for $k = 0, 1, \dots$
 $$ \begin{gathered} \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \\[4pt] z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . \end{gathered} $$ {#eq:itm-pcg}
 For every factorization $M = C C^{\mathsf T}$, the vectors $C^{\mathsf T} x_k$ are the conjugate gradient iterates for $\hat{A} y = C^{-1} b$. So, with $\hat{\kappa} = \kappa(M^{-1} A)$,
