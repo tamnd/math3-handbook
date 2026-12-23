@@ -1,7 +1,7 @@
 ---
 title: Thương theo các nhóm hữu hạn
 source: content/G6-riemann-surfaces/02-branched-coverings/07-brc-quotients.md
-source_hash: "77b5e42c"
+source_hash: "fae88570"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này chia một mặt Riemann compact $X$ cho một nhóm hữu hạn các
 
 Cho $G$ là một nhóm hữu hạn các tự đẳng cấu của một mặt Riemann compact $X$, và với $p \in X$, cho $G_p$ là nhóm con ổn định của $p$. Ta viết $hk$ thay cho $h \circ k$.
 
-::: lemma lem:brc-stabilizer-cyclic (Các nhóm con ổn định là cyclic)
+::: lemma lem:brc-stabilizer-cyclic (Các nhóm con ổn định là cyclic) {lean="none: chứng minh cần một bản đồ mà nhóm con ổn định giữ nguyên, tạo bằng cách lấy trung bình trên nhóm con ổn định, và Mathlib không có cách dựng như vậy"}
 Cho $p \in X$ và $m = |G_p|$. Tồn tại một bản đồ $w$ tại $p$, với $w(p) = 0$, có miền xác định là một đĩa $|w| < \varepsilon$ được $G_p$ biến lên chính nó, và một phần tử sinh $h_0$ của $G_p$ với $w \circ h_0 = e^{2 \pi i / m} w$. Đặc biệt, $G_p$ là cyclic, và một điểm $p$ với $G_p \ne 1$ là một điểm bất động cô lập của mỗi $h \in G_p$, $h \ne 1$.
 :::
 
@@ -26,7 +26,7 @@ Vậy các điểm có nhóm con ổn định không tầm thường tạo thàn
 
 ## Mặt thương
 
-::: theorem thm:brc-quotient (Thương theo một nhóm hữu hạn)
+::: theorem thm:brc-quotient (Thương theo một nhóm hữu hạn) {lean="none: Mathlib không có cấu trúc phức trên thương của một mặt theo một nhóm hữu hạn có điểm bất động, cũng không có công thức Riemann-Hurwitz"}
 Cho $X$ là một mặt Riemann compact giống $g$, cho $G$ là một nhóm hữu hạn các tự đẳng cấu của $X$, và cho $q \colon X \to Y = X / G$ là ánh xạ vào không gian quỹ đạo (@def:spq-orbit-space). Khi đó $Y$ là một mặt Riemann compact, $q$ chỉnh hình bậc $|G|$, và $e_p = |G_p|$ với mỗi $p \in X$. Nếu $Y$ có giống $h$, và $y_1, \dots, y_r$ là các điểm rẽ nhánh của $q$, với $m_i = |G_p|$ cho $p$ phía trên $y_i$, thì
 $$ 2g - 2 = |G| \Big( 2h - 2 + \sum_{i=1}^{r} \Big( 1 - \frac{1}{m_i} \Big) \Big) . $$ {#eq:brc-quotient-rh}
 :::
@@ -53,7 +53,7 @@ Thương của một hình xuyến theo $z \mapsto -z$. Bên trái là hình bì
 
 ## Cận Hurwitz
 
-::: theorem thm:brc-hurwitz-bound (Định lý tự đẳng cấu Hurwitz)
+::: theorem thm:brc-hurwitz-bound (Định lý tự đẳng cấu Hurwitz) {lean="none: chứng minh cần thương của các mặt theo nhóm hữu hạn và công thức Riemann-Hurwitz, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g \ge 2$, và $G$ là một nhóm hữu hạn các tự đẳng cấu của $X$. Khi đó $|G| \le 84 (g - 1)$. Đẳng thức xảy ra khi và chỉ khi $X / G$ có giống $0$ và ký hiệu là $(0; 2, 3, 7)$.
 :::
 

@@ -94,7 +94,7 @@ func Shoot(g Metric, p, q, v []float64, n, steps int, tol float64) ([]float64, [
 
 | Step | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Miss | $4.4 \cdot 10^{-1}$ | $1.1 \cdot 10^{-1}$ | $1.5 \cdot 10^{-2}$ | $2.5 \cdot 10^{-4}$ | $5.2 \cdot 10^{-8}$ | $4.3 \cdot 10^{-15}$ |
+| Miss | $4.4 \cdot 10^{-1}$ | $1.1 \cdot 10^{-1}$ | $1.5 \cdot 10^{-2}$ | $2.4 \cdot 10^{-4}$ | $5.2 \cdot 10^{-8}$ | $< 10^{-14}$ |
 
 From step 2 on, the number of correct digits about doubles in each step.
 

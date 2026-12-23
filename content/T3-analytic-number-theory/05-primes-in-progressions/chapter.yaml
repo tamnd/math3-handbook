@@ -1,0 +1,5 @@
+title: Primes in arithmetic progressions
+budget: 27
+concepts: [prime-number-theorem-progressions, prime-number-race]
+figures: [t3-anpr-opening, t3-anpr-counts, t3-anpr-log-l, t3-anpr-positivity, t3-anpr-lower-bound, t3-anpr-mertens, t3-anpr-race, t3-anpr-bias, t3-anpr-symbols]
+sources: [davenport2000, montgomeryvaughan2007, serre1973, dirichlet1837, rubinsteinsarnak1994, granvillemartin2006]

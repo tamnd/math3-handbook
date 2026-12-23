@@ -1,7 +1,7 @@
 ---
 title: "Khi độ cong xác định mêtric"
 source: content/G8-riemannian-geometry/05-jacobi-fields/07-jac-cartan.md
-source_hash: "eaca3c4c"
+source_hash: "7f4dedcf"
 translator: agent
 reviewed_by: ""
 ---

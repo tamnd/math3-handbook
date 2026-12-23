@@ -8,7 +8,7 @@ We now make $H/\Gamma$ a Riemann surface, also at the elliptic points. For subgr
 
 Let $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ be a subgroup of finite index. The parabolic elements of $\operatorname{PSL}(2, \mathbb{Z})$ fix points of $\mathbb{P}^1(\mathbb{Q}) = \mathbb{Q} \cup \{ \infty \}$, by the quadratic equation in the proof of @prop:fuch-trace-types. Each such point is $\sigma \infty$ with $\sigma \in \operatorname{PSL}(2, \mathbb{Z})$, since $\frac{a}{c}$ in lowest terms is the image of $\infty$ under a matrix with the first column $(a, c)$. Some power of $\sigma T \sigma^{-1}$ lies in $\Gamma$. So $\mathbb{P}^1(\mathbb{Q})$ is the set of cusps of $\Gamma$. The least $h \geq 1$ with $\sigma T^h \sigma^{-1} \in \Gamma$ is the *width* of the cusp $\sigma \infty$. Let $X(\Gamma) = (H \cup \mathbb{P}^1(\mathbb{Q}))/\Gamma$. With $U_A = \{ \operatorname{Im} z > A \}$ the sets $\sigma(U_A) \cup \{ \sigma \infty \}$, $A \geq 1$, are the basic neighbourhoods of $\sigma \infty$ in $H \cup \mathbb{P}^1(\mathbb{Q})$, and $X(\Gamma)$ has the quotient topology.
 
-::: theorem thm:fuch-quotient (Quotients of the half-plane)
+::: theorem thm:fuch-quotient (Quotients of the half-plane) {lean="none: Mathlib has no complex structure on a quotient of the upper half-plane at the elliptic points and at the cusps"}
 1. Let $\Gamma$ be a Fuchsian group. Then $H/\Gamma$ is a Riemann surface and $q \colon H \to H/\Gamma$ is holomorphic. If $|\Gamma_p| = m$ and $w$ is a disc coordinate with $w(p) = 0$, then $w^m$ is a chart at $q(p)$, and $q$ has the ramification index $m$ at $p$.
 2. Let $\Gamma$ have finite index in $\operatorname{PSL}(2, \mathbb{Z})$. Then $X(\Gamma)$ is a compact Riemann surface that contains $H/\Gamma$. At a cusp $\sigma \infty$ of width $h$ the function $e^{2 \pi i \sigma^{-1}(z)/h}$ is a chart.
 :::
@@ -25,11 +25,11 @@ So $M U_1 \cap U_1 = \varnothing$ unless $M \infty = \infty$, and then $M$ is a 
 
 So the Fuchsian groups without elliptic elements give all hyperbolic surfaces, as Section 10.2 promised.
 
-::: definition def:fuch-modular-curve (Modular curve)
+::: definition def:fuch-modular-curve (Modular curve) {lean="none: the definition uses the complex structure on a quotient of the upper half-plane at the elliptic points and at the cusps, which Mathlib does not have"}
 Let $\Gamma \subset \operatorname{PSL}(2, \mathbb{Z})$ be a subgroup that contains the image of $\Gamma(N)$ for some $N$. The compact Riemann surface $X(\Gamma)$ is the **modular curve** of $\Gamma$. For $\Gamma(1)$, $\Gamma_0(N)$ and $\Gamma(N)$ we write $X(1)$, $X_0(N)$ and $X(N)$.
 :::
 
-::: proposition prop:fuch-j-invariant (The curve $X(1)$)
+::: proposition prop:fuch-j-invariant (The curve $X(1)$) {lean="none: the statement uses the modular curve and the Riemann sphere as complex manifolds, which Mathlib does not have"}
 The function $j$ of @def:ell-j-invariant gives a biholomorphic map $X(1) \to \mathbb{P}^1$ with $j(i) = 1728$, $j(\rho) = 0$ and $j(\infty) = \infty$.
 :::
 
@@ -45,7 +45,7 @@ This also proves what @thm:ell-uniformization states without proof, that $j$ map
 
 ## The genus
 
-::: theorem thm:fuch-genus-formula (Genus of a modular curve)
+::: theorem thm:fuch-genus-formula (Genus of a modular curve) {lean="none: the proof uses the Riemann-Hurwitz formula and the modular curve as a surface, which Mathlib does not have"}
 Let $\Gamma$ have the finite index $\mu$ in $\operatorname{PSL}(2, \mathbb{Z})$. Let $\nu_2$ and $\nu_3$ be the numbers of points of $H/\Gamma$ that come from elliptic points of order $2$ and $3$, and $\nu_\infty$ the number of points of $X(\Gamma)$ that come from cusps. The genus of $X(\Gamma)$ is
 $$ g = 1 + \frac{\mu}{12} - \frac{\nu_2}{4} - \frac{\nu_3}{3} - \frac{\nu_\infty}{2} . $$ {#eq:fuch-genus}
 :::
@@ -61,7 +61,7 @@ For $\Gamma(7)$ we have $\mu = 168$ and no elliptic points. The group is normal,
 
 For $\Gamma_0(N)$ the numbers can be counted in a finite set. Let $\mathbb{P}^1(\mathbb{Z}/N)$ be the set of the classes $(c : d)$ of pairs $c, d \in \mathbb{Z}/N$ with $\gcd(c, d, N) = 1$, where $(uc : ud) = (c : d)$ for the units $u$ of $\mathbb{Z}/N$.
 
-::: proposition prop:fuch-x011 (The curves $X_0(N)$)
+::: proposition prop:fuch-x011 (The curves $X_0(N)$) {lean="none: the statement uses the modular curves X0(N) as compact surfaces, which Mathlib does not have"}
 1. The map that sends $M$ to its second row $(c : d)$ gives a bijection from the cosets $\Gamma_0(N) M$ onto $\mathbb{P}^1(\mathbb{Z}/N)$. The number $\nu_2$ is the number of points with $(d : -c) = (c : d)$, and $\nu_3$ is the number of points with $(d : d - c) = (c : d)$. The number $\nu_\infty$ is the number of cycles of $(c : d) \mapsto (c : c + d)$, whose lengths are the widths.
 2. Let $N = p$ be prime. Then $\mu = p + 1$ and $\nu_\infty = 2$, with the cusps $\infty$ of width $1$ and $0$ of width $p$. The numbers $\nu_2$ and $\nu_3$ are the numbers of solutions of $x^2 + 1 = 0$ and $x^2 - x + 1 = 0$ in $\mathbb{F}_p$.
 3. $X_0(11)$ has $\mu = 12$, $\nu_2 = \nu_3 = 0$, $\nu_\infty = 2$ and genus $1$.
