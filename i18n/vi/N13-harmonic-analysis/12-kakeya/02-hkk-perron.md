@@ -90,7 +90,7 @@ $$ \big[ \, a + t_j + y (a - x_j) , \ a + t_j + y (a - x_{j-1}) \, \big] . $$
 Cho $i < j$. Khi đó $x_i \le x_{j-1}$ và $t_j < t_i$. Vậy đầu phải của khoảng của $R_j$ nhỏ hơn $a + t_i + y(a - x_i)$, là đầu trái của khoảng của $R_i$.
 :::
 
-Vậy $2^k$ tập $R_j$ cùng nhau có toàn bộ diện tích $|T|$, trong khi các $T_j$ nằm trong một tập nhỏ. Ta sẽ dùng sự tương phản này hai lần: cho các trung bình trên các hình chữ nhật, và cho đĩa khi xem nó như một nhân tử.
+Vậy $2^k$ tập $R_j$ cùng nhau có toàn bộ diện tích $|T|$, trong khi các $T_j$ nằm trong một tập nhỏ. Ta sẽ dùng sự tương phản này hai lần: cho các trung bình trên các hình chữ nhật, và cho hình tròn khi xem nó như một nhân tử.
 
 ::: check chk:hkk-perron
 1. Hãy tính diện tích @eq:hkk-step với $\alpha = \frac12$, $\frac23$ và $\frac34$.

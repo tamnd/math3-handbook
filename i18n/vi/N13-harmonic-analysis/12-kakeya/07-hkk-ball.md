@@ -14,7 +14,7 @@ Trong một chiều, phép cắt các tần số theo một khoảng bị chặn
 Cho $n \ge 2$, $1 \le p \le \infty$, và cho $B$ là hình cầu đơn vị của $\mathbb{R}^n$. Hàm $1_B$ là một nhân tử trên $L^p$ khi và chỉ khi $p = 2$.
 :::
 
-Đây là **định lý nhân tử hình cầu** [@fefferman1971]. Theo quy tắc 4 của @prop:hml-rules nó đúng với mỗi hình cầu. Chứng minh có ba bước. Một hình cầu trong $\mathbb{R}^n$ dẫn đến một đĩa. Một đĩa lớn trông giống một nửa mặt phẳng ở gần mỗi điểm biên của nó. Vì vậy một cận cho đĩa cho một cận chung cho các nửa mặt phẳng theo mọi hướng cùng một lúc. Cây cho thấy rằng không có cận nào như vậy.
+Đây là **định lý nhân tử hình cầu** [@fefferman1971]. Theo quy tắc 4 của @prop:hml-rules nó đúng với mỗi hình cầu. Chứng minh có ba bước. Một hình cầu trong $\mathbb{R}^n$ dẫn đến một hình tròn. Một hình tròn lớn trông giống một nửa mặt phẳng ở gần mỗi điểm biên của nó. Vì vậy một cận cho hình tròn cho một cận chung cho các nửa mặt phẳng theo mọi hướng cùng một lúc. Cây cho thấy rằng không có cận nào như vậy.
 
 ## Từ hình cầu đến các nửa mặt phẳng
 
@@ -22,26 +22,26 @@ Cho $n \ge 2$, $1 \le p \le \infty$, và cho $B$ là hình cầu đơn vị củ
 Cho $n \ge 2$, $1 < p < \infty$ và $m \in \mathcal{M}_p(\mathbb{R}^n)$. Cho $m$ là một hàm Borel bị chặn, liên tục tại $(\xi', 0)$ với hầu khắp $\xi' \in \mathbb{R}^{n-1}$. Khi đó $m_0(\xi') = m(\xi', 0)$ thuộc $\mathcal{M}_p(\mathbb{R}^{n-1})$ với $\lVert m_0 \rVert_{\mathcal{M}_p} \le \lVert m \rVert_{\mathcal{M}_p}$.
 :::
 
-Chứng minh (@exr:hkk-slices) thử $m$ với các hàm $f(x') \varphi(\varepsilon x_n)$. Các tần số của chúng ở gần siêu phẳng $\xi_n = 0$. Hàm $1_B$ liên tục ở ngoài mặt cầu đơn vị, và lát cắt của nó là hàm chỉ thị của hình cầu đơn vị trong $\mathbb{R}^{n-1}$. Vậy nếu $1_B$ là một nhân tử với một $n \ge 3$ nào đó, thì đĩa cũng cho một nhân tử với cùng $p$.
+Chứng minh (@exr:hkk-slices) thử $m$ với các hàm $f(x') \varphi(\varepsilon x_n)$. Các tần số của chúng ở gần siêu phẳng $\xi_n = 0$. Hàm $1_B$ liên tục ở ngoài mặt cầu đơn vị, và lát cắt của nó là hàm chỉ thị của hình cầu đơn vị trong $\mathbb{R}^{n-1}$. Vậy nếu $1_B$ là một nhân tử với một $n \ge 3$ nào đó, thì hình tròn cũng cho một nhân tử với cùng $p$.
 
 Với một vectơ đơn vị $v \in \mathbb{R}^2$ cho $P_v$ là toán tử có ký hiệu $1_{\{\xi \cdot v > 0\}}$, tức là phép cắt theo một nửa mặt phẳng.
 
 ::: lemma lem:hkk-meyer (Bổ đề Meyer) {lean="none: new; Mathlib has no multipliers on Lp"}
-Cho $1 < p < \infty$, và cho $N$ là chuẩn của hàm chỉ thị của đĩa đơn vị trong $\mathcal{M}_p(\mathbb{R}^2)$. Giả sử $N < \infty$. Khi đó với mọi vectơ đơn vị $v_1, \dots, v_J$ và mọi $f_1, \dots, f_J \in L^2 \cap L^p$
+Cho $1 < p < \infty$, và cho $N$ là chuẩn của hàm chỉ thị của hình tròn đơn vị trong $\mathcal{M}_p(\mathbb{R}^2)$. Giả sử $N < \infty$. Khi đó với mọi vectơ đơn vị $v_1, \dots, v_J$ và mọi $f_1, \dots, f_J \in L^2 \cap L^p$
 $$ \Big\lVert \Big( \sum_j |P_{v_j} f_j|^2 \Big)^{1/2} \Big\rVert_p \le C_p N \, \Big\lVert \Big( \sum_j |f_j|^2 \Big)^{1/2} \Big\rVert_p , $$ {#eq:hkk-meyer}
 với một hằng số $C_p$ không phụ thuộc vào $J$, $v_j$ và $f_j$.
 :::
 
-Trong @fig:hkk-meyer ta thấy ý tưởng. Các đĩa có bán kính $r$ và tâm $r v_j$ đều đi qua gốc tọa độ. Khi $r \to \infty$ chúng lớn dần thành các nửa mặt phẳng. Nhưng chúng là các bản tịnh tiến của cùng một đĩa, và một phép tịnh tiến của ký hiệu chỉ nhân các hàm với những sóng có môđun $1$.
+Trong @fig:hkk-meyer ta thấy ý tưởng. Các hình tròn có bán kính $r$ và tâm $r v_j$ đều đi qua gốc tọa độ. Khi $r \to \infty$ chúng lớn dần thành các nửa mặt phẳng. Nhưng chúng là các bản tịnh tiến của cùng một hình tròn, và một phép tịnh tiến của ký hiệu chỉ nhân các hàm với những sóng có môđun $1$.
 
 ::: figure fig:hkk-meyer {fig=n13-hkk-meyer width=0.85}
-Trái: các đĩa bán kính $r = 1$, $2$ và $4$ có tâm $r v$ và giới hạn $\xi \cdot v > 0$. Phải: với năm vectơ $v_j$ các đĩa là các bản tịnh tiến của một đĩa quanh $0$ (nét đứt).
+Trái: các hình tròn bán kính $r = 1$, $2$ và $4$ có tâm $r v$ và giới hạn $\xi \cdot v > 0$. Phải: với năm vectơ $v_j$ các hình tròn là các bản tịnh tiến của một hình tròn quanh $0$ (nét đứt).
 :::
 
 ::: proof
 Cho $S_r$ là toán tử có ký hiệu $1_{\{|\xi| < r\}}$. Nó có chuẩn $N$ trên $L^p$ theo quy tắc 4 của @prop:hml-rules. Theo @prop:hlp-marcinkiewicz-zygmund, với $C_p = \frac{B_p}{A_p}$,
 $$ \Big\lVert \Big( \sum_j |S_r g_j|^2 \Big)^{1/2} \Big\rVert_p \le C_p N \, \Big\lVert \Big( \sum_j |g_j|^2 \Big)^{1/2} \Big\rVert_p . $$
-Lấy $g_j(x) = e^{-2\pi i r v_j \cdot x} f_j(x)$. Khi đó $|g_j| = |f_j|$, và $e^{2\pi i r v_j \cdot x} S_r g_j$ là hàm có biến đổi là $\hat f_j$ được cắt theo đĩa $|\xi - r v_j| < r$. Đĩa này là tập $|\xi|^2 < 2r \, \xi \cdot v_j$. Khi $r \to \infty$ hàm chỉ thị của nó dần tới $1_{\{\xi \cdot v_j > 0\}}$ tại mỗi $\xi$. Vậy theo định lý Plancherel và định lý hội tụ bị trội $e^{2\pi i r v_j \cdot x} S_r g_j \to P_{v_j} f_j$ trong $L^2$. Với một dãy $r_i \to \infty$ sự hội tụ này xảy ra hầu khắp nơi với mọi $j$. Khi đó $|S_{r_i} g_j| \to |P_{v_j} f_j|$, và bổ đề Fatou cho @eq:hkk-meyer.
+Lấy $g_j(x) = e^{-2\pi i r v_j \cdot x} f_j(x)$. Khi đó $|g_j| = |f_j|$, và $e^{2\pi i r v_j \cdot x} S_r g_j$ là hàm có biến đổi là $\hat f_j$ được cắt theo hình tròn $|\xi - r v_j| < r$. Hình tròn này là tập $|\xi|^2 < 2r \, \xi \cdot v_j$. Khi $r \to \infty$ hàm chỉ thị của nó dần tới $1_{\{\xi \cdot v_j > 0\}}$ tại mỗi $\xi$. Vậy theo định lý Plancherel và định lý hội tụ bị trội $e^{2\pi i r v_j \cdot x} S_r g_j \to P_{v_j} f_j$ trong $L^2$. Với một dãy $r_i \to \infty$ sự hội tụ này xảy ra hầu khắp nơi với mọi $j$. Khi đó $|S_{r_i} g_j| \to |P_{v_j} f_j|$, và bổ đề Fatou cho @eq:hkk-meyer.
 :::
 
 ## Một nửa mặt phẳng tác động lên một tam giác
@@ -74,7 +74,7 @@ $$ \int_E \sum_j |P_{v_j} f_j|^2 \, dx \le |E|^{1 - 2/p} \, \Big\lVert \Big( \su
 Theo @lem:hkk-reach các $R_j$ rời nhau, nên chuẩn cuối cùng là $1$. Do đó $c_0 \le \varepsilon^{1 - 2/p} (C_p N)^2$ với mỗi $\varepsilon > 0$. Điều này sai với $\varepsilon$ nhỏ.
 :::
 
-Chứng minh dùng ba sự kiện: một nửa mặt phẳng chuyển khối lượng sang tam giác bên cạnh, có nhiều hướng, và $p > 2$ trừng phạt sự tập trung trên một tập nhỏ. Một đa giác có hữu hạn hướng, nên với nó không có mâu thuẫn. Nhưng chuẩn của một đa giác đều phải tăng không bị chặn khi số cạnh của nó tăng. Nếu không, quy tắc 5 của @prop:hml-rules sẽ cho đĩa.
+Chứng minh dùng ba sự kiện: một nửa mặt phẳng chuyển khối lượng sang tam giác bên cạnh, có nhiều hướng, và $p > 2$ trừng phạt sự tập trung trên một tập nhỏ. Một đa giác có hữu hạn hướng, nên với nó không có mâu thuẫn. Nhưng chuẩn của một đa giác đều phải tăng không bị chặn khi số cạnh của nó tăng. Nếu không, quy tắc 5 của @prop:hml-rules sẽ cho hình tròn.
 
 ::: example ex:hkk-slow-growth (Cần có nhiều hướng)
 Chứng minh cần bao nhiêu nửa mặt phẳng với $p = 4$? Cho $A$ là hằng số tốt nhất thay cho $C_p N$ trong @eq:hkk-meyer với các hướng $v_j$ của một cây có $2^k$ tam giác mỏng. Cây của @exr:hkk-best-ratio có $|E| \le \frac{2}{k+2}$ khi $|T| = 1$. Từ @eq:hkk-lower-sum và @eq:hkk-upper-sum ta được
@@ -82,7 +82,7 @@ $$ A \ge \sqrt{c_0} \, \Big( \frac{k+2}{2} \Big)^{\frac12 - \frac1p} , \qquad c_
 Với $p = 4$ lũy thừa là $\frac14$. Chỉ một nửa mặt phẳng đã cần $A \ge 1$, và vế phải chỉ lớn hơn $1$ khi $k$ lớn hơn khoảng $1.95$ triệu. Vậy hằng số tăng không bị chặn, nhưng cận dưới chỉ tăng như một lũy thừa của lôgarit của số hướng. Với $p$ gần $2$ lũy thừa gần $0$, và với $p = 2$ không có gì tăng.
 :::
 
-Định lý có một hệ quả cho chuỗi Fourier. Với $f$ trên hình xuyến $\mathbb{T}^2$, các tổng riêng trên các hình vuông $|k_i| \le N$ hội tụ tới $f$ trong $L^p$ khi $1 < p < \infty$. Các tổng riêng trên các đĩa $|k| \le N$ chỉ có tính chất này với mọi $f \in L^p$ nếu $p = 2$ (@exr:hkk-partial-sums). Một phép cắt trơn hơn thì giúp được. Các trung bình Bochner-Riesz có ký hiệu $(1 - |\xi|^2)^a$ trong hình cầu, và @thm:hrs-bochner-riesz cho các cận của chúng.
+Định lý có một hệ quả cho chuỗi Fourier. Với $f$ trên hình xuyến $\mathbb{T}^2$, các tổng riêng trên các hình vuông $|k_i| \le N$ hội tụ tới $f$ trong $L^p$ khi $1 < p < \infty$. Các tổng riêng trên các hình tròn $|k| \le N$ chỉ có tính chất này với mọi $f \in L^p$ nếu $p = 2$ (@exr:hkk-partial-sums). Một phép cắt trơn hơn thì giúp được. Các trung bình Bochner-Riesz có ký hiệu $(1 - |\xi|^2)^a$ trong hình cầu, và @thm:hrs-bochner-riesz cho các cận của chúng.
 
 ::: check chk:hkk-ball
 1. Vì sao @thm:hkk-fefferman không mâu thuẫn với @prop:hml-polygon cho một hình vuông?

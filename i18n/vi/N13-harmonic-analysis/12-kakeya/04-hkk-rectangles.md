@@ -11,7 +11,7 @@ reviewed_by: ""
 Hàm cực đại $M_a f(x)$ của Mục 1.7 là cận trên đúng của các trung bình của $|f|$ trên mọi hình chữ nhật mở trong mặt phẳng chứa $x$, với các cạnh theo hướng bất kỳ. Theo @prop:hmx-all-directions nó không bị chặn trên $L^p$ với $p \le 2$. Lý do ở đó là độ lớn của $M_a f$ ở xa. Cây cho một lý do địa phương, dùng được với mọi $p < \infty$.
 
 ::: theorem thm:hkk-rectangles (Các hình chữ nhật theo mọi hướng) {lean="none: new; Mathlib has no maximal function over rectangles"}
-Với $1 \le p < \infty$ không có hằng số $C$ nào sao cho $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ với mọi $f \in L^p(\mathbb{R}^2)$. Cũng không có hằng số như vậy ngay cả khi ta chỉ cho phép các hàm chỉ thị của các tập con compact của một đĩa cố định.
+Với $1 \le p < \infty$ không có hằng số $C$ nào sao cho $\lVert M_a f \rVert_p \le C \lVert f \rVert_p$ với mọi $f \in L^p(\mathbb{R}^2)$. Cũng không có hằng số như vậy ngay cả khi ta chỉ cho phép các hàm chỉ thị của các tập con compact của một hình tròn cố định.
 :::
 
 Cho $f$ là hàm chỉ thị của một cây. Một hình chữ nhật mỏng quanh $T_j$ và hình phản xạ $R_j$ của nó có một phần lớn nằm trong $T_j$. Vậy $M_a f$ lớn trên $R_j$, và các tập $R_j$ rời nhau.
@@ -21,7 +21,7 @@ Cho $T$ có các đỉnh $(-\frac12, 0)$, $(\frac12, 0)$ và $(0, 1)$. Với $\v
 $$ T_j \cup R_j \subset \big\{ V_j + \tau u + s h : |\tau| \le 1 , \ |s| \le \tfrac w2 \big\} . $$ {#eq:hkk-parallelogram}
 Hình bình hành này nằm trong một hình chữ nhật có một cạnh song song với $u$. Cạnh kia của hình chữ nhật không quá $w$, và cạnh song song với $u$ không quá $\sqrt5 + w < 2.8$. Vậy hình bình hành nằm trong một hình chữ nhật mở có diện tích không quá $3w$. Với $x \in R_j$ hình chữ nhật này chứa $x$ và $T_j$, và $|T_j| = \frac w2$. Vậy
 $$ M_a 1_E(x) \ge \frac{w/2}{3w} = \frac16 \qquad \Big( x \in \bigcup_j R_j \Big) . $$ {#eq:hkk-one-sixth}
-Theo @lem:hkk-reach các $R_j$ rời nhau, nên hợp của chúng có diện tích $|T| = \frac12$. Do đó $\lVert M_a 1_E \rVert_p^p \ge \frac12 \, 6^{-p}$, trong khi $\lVert 1_E \rVert_p^p < \varepsilon$. Mọi tập này nằm trong một đĩa, và $\varepsilon$ là tùy ý.
+Theo @lem:hkk-reach các $R_j$ rời nhau, nên hợp của chúng có diện tích $|T| = \frac12$. Do đó $\lVert M_a 1_E \rVert_p^p \ge \frac12 \, 6^{-p}$, trong khi $\lVert 1_E \rVert_p^p < \varepsilon$. Mọi tập này nằm trong một hình tròn, và $\varepsilon$ là tùy ý.
 :::
 
 ::: example ex:hkk-growth (Chuẩn tăng nhanh đến mức nào)

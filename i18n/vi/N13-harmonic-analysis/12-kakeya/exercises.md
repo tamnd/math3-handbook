@@ -90,5 +90,5 @@ Cho $\alpha_k = 1 - \frac{\log k}{k}$. Hãy chứng minh trong Lean rằng $\alp
 ## Cùng trao đổi
 
 - Hãy cắt một tam giác bằng giấy thành tám tam giác mỏng và trượt chúng như trong @fig:hkk-step. Đo xem bạn có thể làm cho bóng của chồng giấy nhỏ đến mức nào.
-- Hãy giải thích cho một người bạn vì sao đĩa đường kính $1$ không phải là miền tốt nhất cho cây kim.
-- Hãy thảo luận: một hình vuông là một nhân tử, còn một đĩa thì không. Tính chất nào của biên quyết định điều này?
+- Hãy giải thích cho một người bạn vì sao hình tròn đường kính $1$ không phải là miền tốt nhất cho cây kim.
+- Hãy thảo luận: một hình vuông là một nhân tử, còn một hình tròn thì không. Tính chất nào của biên quyết định điều này?

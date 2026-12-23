@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:hkk-opening
 1. Quay được góc $\frac\pi3$, là góc của tam giác. Hình quạt bán kính $1$ tại một đỉnh chỉ chạm cạnh đối diện ở trung điểm của nó.
-2. Đường kính theo hướng $e$ là một đoạn thẳng đơn vị. Hai điểm của một đĩa đường kính $d < 1$ có khoảng cách không quá $d$.
+2. Đường kính theo hướng $e$ là một đoạn thẳng đơn vị. Hai điểm của một hình tròn đường kính $d < 1$ có khoảng cách không quá $d$.
 3. Hợp của $K$ và ảnh của nó qua phép quay góc $\frac\pi2$. Tập thứ hai có các hướng với góc thuộc $[\frac\pi2, \pi]$.
 :::
 
@@ -169,11 +169,11 @@ Với $i \ne j$ sin của góc giữa $u_i$ và $u_j$ là $\frac{|x_i - x_j|}{|u
 :::
 
 ::: solution exr:hkk-partial-sums
-Giả sử $S_N f$ hội tụ trong $L^p$ với mỗi $f$. Theo @thm:omap-banach-steinhaus có một hằng số $C$ với $\lVert S_N f \rVert_p \le C \lVert f \rVert_p$ với mọi $N$ và $f$. Ta chứng minh rằng khi đó hàm chỉ thị của đĩa đơn vị là một nhân tử trên $L^p$, mâu thuẫn với @thm:hkk-fefferman.
+Giả sử $S_N f$ hội tụ trong $L^p$ với mỗi $f$. Theo @thm:omap-banach-steinhaus có một hằng số $C$ với $\lVert S_N f \rVert_p \le C \lVert f \rVert_p$ với mọi $N$ và $f$. Ta chứng minh rằng khi đó hàm chỉ thị của hình tròn đơn vị là một nhân tử trên $L^p$, mâu thuẫn với @thm:hkk-fefferman.
 
 Cho $f, g \in C_c^\infty(\mathbb{R}^2)$, và cho $N$ lớn đến mức cả hai hàm bằng $0$ ở ngoài hình vuông $[-\frac N2, \frac N2]^2$. Cho $F_N$ là hàm tuần hoàn bằng $f(Nx)$ trên $[-\frac12, \frac12]^2$, và cho $G_N$ được xác định tương tự với $g$. Các hệ số của chúng là $N^{-2} \hat f(\frac kN)$ và $N^{-2} \hat g(\frac kN)$. Các chuẩn là $\lVert F_N \rVert_p = N^{-2/p} \lVert f \rVert_p$ và $\lVert G_N \rVert_{p'} = N^{-2/p'} \lVert g \rVert_{p'}$. Vậy
 $$ \Big| N^{-4} \sum_{|k| \le N} \hat f \big( \tfrac kN \big) \, \overline{\hat g \big( \tfrac kN \big)} \Big| = \Big| \int_{\mathbb{T}^2} S_N F_N \, \overline{G_N} \, dx \Big| \le C N^{-2} \lVert f \rVert_p \lVert g \rVert_{p'} . $$
-Ta nhân với $N^2$. Khi đó vế trái là một tổng Riemann, và khi $N \to \infty$ nó dần tới tích phân của $\hat f \, \overline{\hat g}$ trên đĩa đơn vị. Nếu $T$ là toán tử có ký hiệu là hàm chỉ thị của đĩa, thì tích phân này là $\int Tf \, \overline{g} \, dx$. Vậy
+Ta nhân với $N^2$. Khi đó vế trái là một tổng Riemann, và khi $N \to \infty$ nó dần tới tích phân của $\hat f \, \overline{\hat g}$ trên hình tròn đơn vị. Nếu $T$ là toán tử có ký hiệu là hàm chỉ thị của hình tròn, thì tích phân này là $\int Tf \, \overline{g} \, dx$. Vậy
 $$ \Big| \int Tf \, \overline{g} \, dx \Big| \le C \lVert f \rVert_p \lVert g \rVert_{p'} \qquad (f, g \in C_c^\infty(\mathbb{R}^2)) . $$
 Như ở cuối lời giải của @exr:hkk-slices, tính trù mật và @lem:hip-converse cho $\lVert Tf \rVert_p \le C \lVert f \rVert_p$. Với $p' = \infty$ ta xấp xỉ một hàm đơn giản $g$ trong $L^2$ bằng các hàm trơn có cùng cận cho $|g|$.
 :::

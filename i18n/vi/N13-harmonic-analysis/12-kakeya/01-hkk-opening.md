@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Câu hỏi ở trang đầu là **bài toán cây kim Kakeya**. Kakeya nêu nó năm 1917. Nói chính xác, ta tìm một tập $K \subseteq \mathbb{R}^2$ và một chuyển động liên tục của một đoạn thẳng đơn vị bên trong $K$. Cuối cùng đoạn thẳng trở về chỗ ban đầu, nhưng hai đầu của nó đã đổi chỗ cho nhau.
 
-Trong một đĩa đường kính $1$, cây kim quay quanh trung điểm của nó. Trong một tam giác đều có chiều cao $1$, nó quay lần lượt quanh từng đỉnh (@exr:hkk-triangle). Pál chứng minh rằng không tập lồi nào có diện tích nhỏ hơn là đủ [@pal1921]. Nếu tập không cần lồi, nó có thể nhỏ hơn.
+Trong một hình tròn đường kính $1$, cây kim quay quanh trung điểm của nó. Trong một tam giác đều có chiều cao $1$, nó quay lần lượt quanh từng đỉnh (@exr:hkk-triangle). Pál chứng minh rằng không tập lồi nào có diện tích nhỏ hơn là đủ [@pal1921]. Nếu tập không cần lồi, nó có thể nhỏ hơn.
 
 ::: example ex:hkk-deltoid (Đường deltoid)
 Cho một đường tròn bán kính $\frac14$ lăn bên trong một đường tròn bán kính $\frac34$. Một điểm của đường tròn nhỏ vạch ra đường cong
@@ -36,6 +36,6 @@ Sau đó ta dùng phép dựng này trong giải tích. Một cận cho một to
 
 ::: check chk:hkk-opening
 1. Cây kim quay một góc bao nhiêu tại mỗi đỉnh của tam giác?
-2. Vì sao đĩa đường kính $1$ chứa một đoạn thẳng đơn vị theo mọi phương, còn đĩa có đường kính nhỏ hơn thì không?
+2. Vì sao hình tròn đường kính $1$ chứa một đoạn thẳng đơn vị theo mọi phương, còn hình tròn có đường kính nhỏ hơn thì không?
 3. Cho $K$ chứa một đoạn thẳng đơn vị theo mỗi phương tạo với trục nằm ngang một góc trong $[0, \frac\pi2]$. Hãy dựng một tập có diện tích không quá $2|K|$ chứa một đoạn thẳng đơn vị theo mọi phương.
 :::

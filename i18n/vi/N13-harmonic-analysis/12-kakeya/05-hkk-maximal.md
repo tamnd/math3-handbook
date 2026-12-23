@@ -21,8 +21,8 @@ Với $a$ cố định, trung bình là một hàm liên tục của $e$. Vậy 
 
 Trong @exr:hkk-kakeya-l1 có hai cận dễ: $K_\delta$ bị chặn trên $L^\infty$ với chuẩn $1$, và trên $L^1$ chỉ bị chặn với một hằng số $C\delta^{-(n-1)}$.
 
-::: example ex:hkk-disc (Một đĩa nhỏ)
-Cho $n = 2$ và cho $f$ là hàm chỉ thị của đĩa bán kính $\frac\delta2$ quanh $0$. Với mỗi $e$ ống $T_\delta^e(0)$ chứa đĩa này, nên $K_\delta f(e) = \frac\pi4 \delta$. Vì $\lVert f \rVert_p = (\frac\pi4 \delta^2)^{1/p}$, tỉ số $\lVert K_\delta f \rVert_{L^p(S^1)} / \lVert f \rVert_p$ có cấp $\delta^{1 - 2/p}$. Với $p < 2$ đây là một lũy thừa của $\frac1\delta$. Với $p = 2$ nó là một hằng số.
+::: example ex:hkk-disc (Một hình tròn nhỏ)
+Cho $n = 2$ và cho $f$ là hàm chỉ thị của hình tròn bán kính $\frac\delta2$ quanh $0$. Với mỗi $e$ ống $T_\delta^e(0)$ chứa hình tròn này, nên $K_\delta f(e) = \frac\pi4 \delta$. Vì $\lVert f \rVert_p = (\frac\pi4 \delta^2)^{1/p}$, tỉ số $\lVert K_\delta f \rVert_{L^p(S^1)} / \lVert f \rVert_p$ có cấp $\delta^{1 - 2/p}$. Với $p < 2$ đây là một lũy thừa của $\frac1\delta$. Với $p = 2$ nó là một hằng số.
 :::
 
 Vậy $p = 2$ là số mũ đầu tiên trong mặt phẳng mà ta có thể hy vọng vào một cận tốt hơn một lũy thừa. Ở đó cận là một lũy thừa của một lôgarit.
@@ -52,7 +52,7 @@ $$ \Big\lVert \sum_k m_k 1_{T_k} \Big\rVert_2^2 = \sum_{j,k} m_j m_k |T_j \cap T
 Thay điều này vào @eq:hkk-duality và chia cho $(\sum m_k^2)^{1/2}$. Kết quả là $\sum_k m_k^2 \le \frac C\delta \log \frac1\delta \, \lVert f \rVert_2^2$. Cùng với @eq:hkk-discrete ta được định lý.
 :::
 
-Cấp $(\log \frac1\delta)^{1/2}$ là cấp đúng. Đĩa không cho thấy điều này, nhưng một hàm lớn ở mọi thang đo nhỏ thì cho thấy (@exr:hkk-lower). Hằng số phải tăng, vì có các tập Besicovitch: nếu có một cận hằng số thì các diện tích $|E_\delta|$ không thể dần tới $0$.
+Cấp $(\log \frac1\delta)^{1/2}$ là cấp đúng. Hình tròn không cho thấy điều này, nhưng một hàm lớn ở mọi thang đo nhỏ thì cho thấy (@exr:hkk-lower). Hằng số phải tăng, vì có các tập Besicovitch: nếu có một cận hằng số thì các diện tích $|E_\delta|$ không thể dần tới $0$.
 
 Đối với các ống, định lý nói rằng không thể xếp chúng quá chặt. Nếu $N \ge \frac{c}{\delta}$ ống có các hướng cách nhau ít nhất $\delta$, thì hợp của chúng có diện tích ít nhất là $c / \log \frac1\delta$ (@exr:hkk-tubes). Các tam giác mỏng của một cây chứa các ống như vậy với $\delta$ cỡ $2^{-k}$. Vậy diện tích của một cây ít nhất là $\frac ck |T|$, dù ta trượt các tam giác thế nào đi nữa, và cận $\frac{2}{k+2}$ của @exr:hkk-best-ratio có cấp tốt nhất.
 

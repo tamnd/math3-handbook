@@ -8,13 +8,13 @@ reviewed_by: ""
 
 Một cây kim dài $1$ nằm trong mặt phẳng. Nó chuyển động cho đến khi hai đầu của nó đã đổi chỗ cho nhau, nên trên đường đi nó chỉ theo mọi phương. Một miền mà trong đó cây kim làm được điều này có thể có diện tích nhỏ đến mức nào?
 
-Trong @fig:hkk-opening có ba miền. Đĩa không phải là miền tốt nhất, và tam giác cũng không.
+Trong @fig:hkk-opening có ba miền. Hình tròn không phải là miền tốt nhất, và tam giác cũng không.
 
 ::: figure fig:hkk-opening {fig=n13-hkk-opening width=0.95}
-Cây kim đơn vị trong một đĩa đường kính $1$, trong một tam giác đều có chiều cao $1$ và trong miền nằm bên trong một đường deltoid. Các diện tích là $\frac\pi4 = 0.785$, $\frac{1}{\sqrt3} = 0.577$ và $\frac\pi8 = 0.393$.
+Cây kim đơn vị trong một hình tròn đường kính $1$, trong một tam giác đều có chiều cao $1$ và trong miền nằm bên trong một đường deltoid. Các diện tích là $\frac\pi4 = 0.785$, $\frac{1}{\sqrt3} = 0.577$ và $\frac\pi8 = 0.393$.
 :::
 
-Câu trả lời là diện tích có thể nhỏ tùy ý. Thậm chí có một tập có diện tích $0$ chứa một đoạn thẳng đơn vị theo mọi phương. Các tập như vậy không chỉ là một điều lạ. Chúng cho thấy rằng phép cắt sắc các tần số theo một đĩa là một toán tử không bị chặn trên $L^p$ với mỗi $p \ne 2$. Điều này kết thúc câu hỏi của Chương 6 về hàm chỉ thị của một đĩa. Trong số chiều cao hơn, câu hỏi các tập như vậy có thể nhỏ đến mức nào dẫn đến những bài toán mở.
+Câu trả lời là diện tích có thể nhỏ tùy ý. Thậm chí có một tập có diện tích $0$ chứa một đoạn thẳng đơn vị theo mọi phương. Các tập như vậy không chỉ là một điều lạ. Chúng cho thấy rằng phép cắt sắc các tần số theo một hình tròn là một toán tử không bị chặn trên $L^p$ với mỗi $p \ne 2$. Điều này kết thúc câu hỏi của Chương 6 về hàm chỉ thị của một hình tròn. Trong số chiều cao hơn, câu hỏi các tập như vậy có thể nhỏ đến mức nào dẫn đến những bài toán mở.
 
 ## Mục tiêu
 
