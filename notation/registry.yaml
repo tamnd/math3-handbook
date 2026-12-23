@@ -13955,6 +13955,9 @@ symbols:
     meaning: the cube with the center of the cube Q and 2 sqrt(n) times its side
     concept: bmo-space
     volume: N13
+    local:
+      - scope: N20/02-lipschitz-functions
+        meaning: the cube with the center of the cube Q and 5/4 times its side
   - latex: 'NF'
     meaning: the nontangential maximal function of a function F on the half-space
     concept: carleson-measure
@@ -14637,4 +14640,14 @@ symbols:
     volume: N20
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 2
+  - latex: '\operatorname{Lip}(.)'
+    meaning: 'the smallest Lipschitz constant of a map f, as \operatorname{Lip}(f)'
+    volume: N20
+  - latex: 'F^+'
+    meaning: 'the largest extension of real data with a given Lipschitz constant'
+    volume: N20
+  - latex: 'F^-'
+    meaning: 'the smallest extension of real data with a given Lipschitz constant'
     volume: N20

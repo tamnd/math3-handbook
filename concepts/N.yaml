@@ -13246,3 +13246,73 @@
   home: N12/08-essential-spectrum/08-essp-periodic
   prerequisites: [spectral-band, transfer-matrix]
   mathlib: none
+- id: mcshane-extension
+  term:
+    en: McShane extension
+    vi: mở rộng McShane
+  forms:
+    en: [McShane extensions]
+    vi: []
+  home: N20/02-lipschitz-functions/02-lipf-extension
+  prerequisites: [lipschitz-map, infimum]
+  mathlib: LipschitzOnWith.extend_real
+- id: kirszbraun-theorem
+  term:
+    en: Kirszbraun's theorem
+    vi: định lý Kirszbraun
+  forms:
+    en: [theorem of Kirszbraun]
+    vi: []
+  home: N20/02-lipschitz-functions/02-lipf-extension
+  prerequisites: [mcshane-extension, convex-hull]
+  mathlib: none
+- id: rademacher-theorem
+  term:
+    en: Rademacher's theorem
+    vi: định lý Rademacher
+  forms:
+    en: [theorem of Rademacher]
+    vi: []
+  home: N20/02-lipschitz-functions/03-lipf-rademacher
+  prerequisites: [lipschitz-map, frechet-derivative, morrey-inequality]
+  mathlib: LipschitzWith.ae_differentiableAt
+- id: stepanov-theorem
+  term:
+    en: Stepanov's theorem
+    vi: định lý Stepanov
+  forms:
+    en: [theorem of Stepanov]
+    vi: []
+  home: N20/02-lipschitz-functions/04-lipf-stepanov
+  prerequisites: [rademacher-theorem]
+  mathlib: none
+- id: whitney-cubes
+  term:
+    en: Whitney cubes
+    vi: các hình lập phương Whitney
+  forms:
+    en: [cubes of Whitney]
+    vi: []
+  home: N20/02-lipschitz-functions/05-lipf-whitney
+  prerequisites: [metric-compact-set]
+  mathlib: none
+- id: whitney-extension-theorem
+  term:
+    en: Whitney extension theorem
+    vi: định lý mở rộng Whitney
+  forms:
+    en: [Whitney's extension theorem, theorem of Whitney]
+    vi: []
+  home: N20/02-lipschitz-functions/05-lipf-whitney
+  prerequisites: [whitney-cubes, continuously-differentiable]
+  mathlib: none
+- id: lusin-property-lipschitz
+  term:
+    en: Lusin approximation
+    vi: xấp xỉ Lusin
+  forms:
+    en: [Lusin approximations]
+    vi: []
+  home: N20/02-lipschitz-functions/06-lipf-lusin
+  prerequisites: [rademacher-theorem, whitney-extension-theorem]
+  mathlib: none
