@@ -14,7 +14,7 @@ $$ D(f \circ g)(u) = d^E f(g(u)) \circ Dg(u) \qquad \text{for almost every } u \
 Two Lipschitz maps that are equal on $E$ have the same derivative at almost every $x \in E$.
 :::
 
-Here $d^E f(x) \colon T_xE \to \mathbb{R}^k$ denotes this derivative, the *tangential derivative* of $f$ at $x$. Its Jacobian $J^E f(x) = J_{d^E f(x)}$ is the one of Section 3.2, computed with an orthonormal basis of $T_xE$.
+Here $d^E f(x) \colon T_xE \to \mathbb{R}^k$ denotes this derivative, the *tangential derivative* of $f$ at $x$. Its Jacobian $J^E f(x) = J_{d^E f(x)}$ is the one of @def:arco-jacobian, computed with an orthonormal basis of $T_xE$.
 
 ::: proof
 Let $G$ be the graph and $g$ its graph map. The map $f \circ g$ is Lipschitz, so it is differentiable at almost every $u$ by @thm:lipf-rademacher. The map $g$ sends null sets to null sets. So at almost every $x = g(u) \in E \cap G$ this derivative exists and $T_xE = T_xG$. For $w \in \mathbb{R}^m$ let $v = Dg(u)w \in T_xG$. Since $g(u + w) = x + v + o(|w|)$ and $f$ is Lipschitz,
@@ -33,7 +33,7 @@ For $h = 1$ the integrand on the right is the number of points of $E$ that $f$ m
 ::: proof
 Take the pieces $K_i$ of @lem:rcfb-pieces with $\varepsilon = 1$, and let $A_i = g_i^{-1}(K_i)$. A null set $Z \subset E$ adds nothing on the left. On the right it adds nothing either, because $f(Z)$ is a null set. So it is enough to prove the formula for each $K_i$ and to add. We write $g$, $A$, $K$ for $g_i$, $A_i$, $K_i$.
 
-The linear maps in @eq:rcfb-chain have the Jacobians $J(f \circ g)(u) = J^E f(g(u)) \, Jg(u)$, because $Dg(u)$ is an isomorphism onto $T_xE$. The map $g$ is injective. So the change of variables of Section 3.3, first for $g$ and then for $f \circ g$, gives
+The linear maps in @eq:rcfb-chain have the Jacobians $J(f \circ g)(u) = J^E f(g(u)) \, Jg(u)$, because $Dg(u)$ is an isomorphism onto $T_xE$. The map $g$ is injective. So @cor:arco-change, first for $g$ and then for $f \circ g$, gives
 $$ \int_K h \, J^E f \, d\mathcal{H}^m = \int_A h(g(u)) \, J(f \circ g)(u) \, du = \int_{\mathbb{R}^N} \sum_{u \in A, \, f(g(u)) = y} h(g(u)) \, d\mathcal{H}^m(y) . $$
 The last sum runs over the points $x = g(u) \in K$ with $f(x) = y$.
 :::
@@ -51,11 +51,11 @@ If $k < m$, then $E \cap f^{-1}(y)$ is $(m - k)$-rectifiable for almost every $y
 :::
 
 ::: proof
-*Null sets.* If $\mathcal{H}^m(Z) = 0$, then $\mathcal{H}^{m-k}(Z \cap f^{-1}(y)) = 0$ for almost every $y$, by the inequality of Eilenberg in Section 3.5.
+*Null sets.* If $\mathcal{H}^m(Z) = 0$, then $\mathcal{H}^{m-k}(Z \cap f^{-1}(y)) = 0$ for almost every $y$, by Eilenberg's inequality (@thm:arco-eilenberg).
 
 *The formula for $h = 1$.* Fix $\varepsilon > 0$ and take the pieces of @lem:rcfb-pieces. Let $F_i = f \circ g_i$ and $A_i = g_i^{-1}(K_i)$, and let
 $$ a_\varepsilon(y) = \sum_i \mathcal{H}^{m-k} \big( A_i \cap F_i^{-1}(y) \big) , \qquad b(y) = \mathcal{H}^{m-k} \big( E \cap f^{-1}(y) \big) . $$
-The coarea formula of Section 3.6 says that $a_\varepsilon$ is measurable with $\int a_\varepsilon \, dy = \sum_i \int_{A_i} JF_i \, du$. Let $q = \sqrt{1 + \varepsilon^2}$. We compare up to powers of $q$.
+The coarea formula (@thm:arco-coarea) says that $a_\varepsilon$ is measurable with $\int a_\varepsilon \, dy = \sum_i \int_{A_i} JF_i \, du$. Let $q = \sqrt{1 + \varepsilon^2}$. We compare up to powers of $q$.
 
 - By @eq:rcfb-graph-map and @prop:haus-lipschitz, $a_\varepsilon \le b \le q^{m-k} a_\varepsilon$ at almost every $y$.
 - Let $L = d^E f(x)$ and $S = Dg_i(u)$ with $x = g_i(u)$. Then $J_{LS}^2 = \det(L S S^{\mathsf T} L^{\mathsf T})$. The eigenvalues of $S S^{\mathsf T}$ on $T_xE$ lie between $1$ and $q^2$. So $J_L \le J_{LS} \le q^k J_L$.

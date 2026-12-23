@@ -37,7 +37,7 @@ Let $E$ be a continuum with $\mathcal{H}^1(E) < \infty$ and let $x \ne y$ be poi
 ::: proof
 By @lem:rcfb-first-path there is such a map: take a part of the curve there. By @thm:asc-arzela-ascoli the infimum $\ell$ of the constants is attained by a map $\gamma$, and $\ell > 0$. Suppose that $\gamma(s) = \gamma(t)$ for some $s < t$. Leave out the interval $(s, t)$ and stretch the rest to $[0, 1]$. The new map has the constant $\ell (1 - t + s) < \ell$, a contradiction. So $\gamma$ is injective.
 
-The length of the curve $\gamma$ is at most $\ell$. If it were smaller, then its parametrization with constant speed would have a smaller constant. So its length is $\ell$. The length of $\gamma$ on an interval $I$ is at most $\ell |I|$, and lengths add. So we have equality for each $I$. By Section 3.4 the length of an injective Lipschitz curve is the measure $\mathcal{H}^1$ of its image.
+The length of the curve $\gamma$ is at most $\ell$. If it were smaller, then its parametrization with constant speed would have a smaller constant. So its length is $\ell$. The length of $\gamma$ on an interval $I$ is at most $\ell |I|$, and lengths add. So we have equality for each $I$. By part 1 of @prop:arco-surfaces the length of an injective Lipschitz curve is the measure $\mathcal{H}^1$ of its image.
 :::
 
 ::: theorem thm:rcfb-continua (Continua of finite length)
