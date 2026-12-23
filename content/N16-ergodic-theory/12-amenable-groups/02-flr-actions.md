@@ -28,7 +28,7 @@ Let $f$ be integrable.
 
 ## Examples
 
-*Commuting maps.* Let $T_1, \dots, T_d$ be invertible maps that keep $\mu$ and commute. Then $T_u = T_1^{u_1} \cdots T_d^{u_d}$ for $u \in \mathbb{Z}^d$ is an action of $\mathbb{Z}^d$. It can be ergodic if no single $T_u$ is. Take $X = \{0, 1\}^2$ with four points of the weight $\frac14$, let $T_1$ change the first coordinate and $T_2$ the second one. The action joins all four points, but an orbit of one map $T_u$ has at most two.
+*Commuting maps.* Let $T_1, \dots, T_d$ be invertible maps that keep $\mu$ and commute. Then $T_u = T_1^{u_1} \cdots T_d^{u_d}$ for $u \in \mathbb{Z}^d$ is an action of $\mathbb{Z}^d$. It can be ergodic even if no single $T_u$ is. Take $X = \{0, 1\}^2$ with four points of the weight $\frac14$, let $T_1$ change the first coordinate and $T_2$ the second one. The action joins all four points, but an orbit of one map $T_u$ has at most two.
 
 *Colorings.* Let $X = \{0, \dots, k-1\}^{\Gamma}$ be the set of the colorings $x = (x_h)_{h \in \Gamma}$ of $\Gamma$. The measure $\mu$ makes the colors independent, each with the law $p$. The shift is
 $$ (T_gx)_h = x_{hg} . $$ {#eq:flr-shift}

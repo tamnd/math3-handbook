@@ -1,7 +1,7 @@
 ---
 title: Phức và đồng điều
 source: content/A6-modules/02-exact-sequences/07-exsq-homology.md
-source_hash: "c5149374"
+source_hash: "3f8c235b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Khi đó $d_1 d_2(f) = (v_2 - v_1) - (v_2 - v_0) + (v_1 - v_0) = 0$, nên đây 
 Tam giác với các đỉnh $v_0, v_1, v_2$, các cạnh $e_{ij}$ đi từ $v_i$ tới $v_j$ với $i < j$, và mặt $f$. Các ma trận biên của nó là $d_1(e_{ij}) = v_j - v_i$ và $d_2(f) = e_{12} - e_{02} + e_{01}$.
 :::
 
-::: proposition prop:exsq-circle-homology (Đường tròn và tam giác)
+::: proposition prop:exsq-circle-homology (Đường tròn và tam giác) {lean="none: đồng điều cần phức xích tế bào của đường tròn và các ánh xạ của nó, mà Lean chưa có"}
 Đường tròn có $H_0 \cong \mathbb{Z}$ và $H_1 \cong \mathbb{Z}$, với $H_1$ sinh bởi lớp của vòng $z = e_{01} + e_{12} - e_{02}$. Tam giác đặc có $H_0 \cong \mathbb{Z}$, $H_1 = 0$ và $H_2 = 0$.
 :::
 
@@ -48,7 +48,7 @@ Phần tử sinh của $H_1$ của đường tròn là vòng đi quanh nó. Khi 
 
 Trên $\mathbb{Z}$, đồng điều của một phức gồm các môđun tự do hạng hữu hạn có thể đọc ra từ dạng chuẩn Smith của các ma trận của nó (A4, @thm:snf-smith).
 
-::: proposition prop:exsq-homology-smith (Đồng điều từ dạng Smith)
+::: proposition prop:exsq-homology-smith (Đồng điều từ dạng Smith) {lean="none: chứng minh cần dạng Smith của một ma trận như một tích với các ma trận khả nghịch, mà Mathlib không có"}
 Cho $C$ là một phức với $C_k = \mathbb{Z}^{n_k}$, và gọi $r_k$ là hạng của $d_k$. Gọi $s_1, \dots, s_{r_{k+1}}$ là các phần tử khác không trên đường chéo của dạng chuẩn Smith của $d_{k+1}$. Khi đó
 $$ H_k(C) \cong \mathbb{Z}^{\,n_k - r_k - r_{k+1}} \oplus \mathbb{Z}/s_1 \oplus \cdots \oplus \mathbb{Z}/s_{r_{k+1}}. $$ {#eq:exsq-homology-smith}
 :::
@@ -61,7 +61,7 @@ Dạng chuẩn Smith cho một cơ sở $e_1, \dots, e_{n_k}$ của $C_k$ sao ch
 
 Các phần tử $s_i = 1$ cho các hạng tử bằng không. Số $n_k - r_k - r_{k+1}$ là *số Betti* thứ $k$ của $C$.
 
-::: algorithm alg:exsq-homology (Đồng điều của một phức gồm các ℤ-môđun tự do)
+::: algorithm alg:exsq-homology (Đồng điều của một phức gồm các ℤ-môđun tự do) {lean="none: chứng minh rằng phương pháp đúng dựa vào đồng điều từ dạng Smith, mà Lean chưa có"}
 Đầu vào: các hạng $n_0, \dots, n_t$ và các ma trận nguyên của $d_1, \dots, d_t$, trong đó $d_k$ có $n_{k-1}$ hàng và $n_k$ cột. Đầu ra: số Betti và phần xoắn của mỗi $H_k$.
 
 1. Kiểm tra các kích thước, và kiểm tra rằng $d_{k-1} d_k = 0$ với mỗi $k$.

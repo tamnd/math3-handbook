@@ -52,7 +52,7 @@ A central division algebra over $\mathbb{F}_q$ is a finite division ring, so it 
 $$ \operatorname{Br}(\mathbb{F}_q) = 0 , $$
 and each central simple algebra over $\mathbb{F}_q$ is a matrix ring $M_n(\mathbb{F}_q)$. For $q = p$ odd, each $(a, b)_{\mathbb{F}_p}$ is $M_2(\mathbb{F}_p)$. The norm of $x + yi + j$ is $x^2 - ay^2 - b$ by @eq:csa-norm. The squares $x^2$ with $x \in \mathbb{F}_p$ take $(p + 1)/2$ values, and so do the elements $b + ay^2$. Since $(p + 1)/2 + (p + 1)/2 > p$, the two sets meet, and the norm has a zero. The next algorithm turns it into matrices.
 
-::: algorithm alg:csa-split (Splitting a quaternion algebra over a prime field)
+::: algorithm alg:csa-split (Splitting a quaternion algebra over a prime field) {lean="none: the method needs a solution of a quadratic equation over a prime field and explicit matrices with the quaternion relations, a long computation that is not in Lean yet"}
 Input: an odd prime $p$ and $a, b \in \mathbb{F}_p$ with $a, b \neq 0$. Output: $x, y \in \mathbb{F}_p$ with $x^2 - ay^2 = b$, and matrices $I, J \in M_2(\mathbb{F}_p)$ that give an isomorphism $(a, b)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ with $i \mapsto I$, $j \mapsto J$.
 
 1. for $x = 0, 1, \dots, p - 1$ and $y = 0, 1, \dots, p - 1$: stop at the first pair with $x^2 - ay^2 = b$

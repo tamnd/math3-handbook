@@ -20,7 +20,7 @@ So the kernel of a unimodular row is stably free. For $n = 2$ it is free, with t
 
 Let $R = \mathbb{R}[x, y, z]/(x^2 + y^2 + z^2 - 1)$. Each element of $R$ is a polynomial function on the sphere $S^2 = \{p \in \mathbb{R}^3 : |p| = 1\}$, since the polynomial $x^2 + y^2 + z^2 - 1$ is $0$ on $S^2$. The row $w = (x, y, z)$ is unimodular, with $b = w$, since $x^2 + y^2 + z^2 = 1$ in $R$. Let $K$ be the kernel of $w: R^3 \to R$. An element $u = (u_1, u_2, u_3)$ of $K$ satisfies $xu_1 + yu_2 + zu_3 = 0$, so at each point $p$ of the sphere the vector $u(p)$ is orthogonal to $p$. So $K$ is a module of tangent vector fields on the sphere, with polynomial coordinates.
 
-::: proposition prop:proj-sphere (The tangent module of the sphere)
+::: proposition prop:proj-sphere (The tangent module of the sphere) {lean="none: the proof needs the hairy ball theorem, which Mathlib does not have"}
 Let $R$, $w$ and $K$ be as above. Then $R^3 = K \oplus Rw$, so $K \oplus R \cong R^3$ and $K$ is stably free. The module $K$ is not free.
 :::
 
@@ -42,7 +42,7 @@ The same module gives the idempotents promised in @sec:proj-idempotents. Let $w$
 
 Over the polynomial ring $\mathbb{R}[x, y, z]$ itself no such example exists. Serre asked in 1955 whether every finitely generated projective module over a polynomial ring $k[x_1, \dots, x_n]$ over a field is free [@serre1955]. Quillen and Suslin answered the question in 1976, independently and by different methods [@quillen1976; @suslin1976].
 
-::: theorem thm:proj-quillen-suslin (Quillen-Suslin)
+::: theorem thm:proj-quillen-suslin (Quillen-Suslin) {lean="none: the Quillen-Suslin theorem is not in Mathlib"}
 Let $k$ be a field. Every finitely generated projective module over $k[x_1, \dots, x_n]$ is free.
 :::
 

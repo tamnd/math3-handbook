@@ -64,7 +64,7 @@ The norm on the pure quaternions $v = x_1 i + x_2 j + x_3 ij$. Left: in $(-1, -1
 
 ## A division ring or a matrix ring
 
-::: proposition prop:csa-quaternion-simple (Two kinds of quaternion algebra)
+::: proposition prop:csa-quaternion-simple (Two kinds of quaternion algebra) {lean="none: the center, the simplicity and the split test need a case analysis on the standard basis, a long computation that is not in Lean yet"}
 The center of $(a, b)_k$ is $k$, and $(a, b)_k$ is a simple ring. It is a division ring or isomorphic to $M_2(k)$. It is isomorphic to $M_2(k)$ exactly when $N(x) = 0$ for some $x \neq 0$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Đại số cơ bản và nhóm Brauer
 source: content/A6-modules/14-morita-equivalence/06-mrt-basic.md
-source_hash: "d0214335"
+source_hash: "35d3fe19"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một vành Artin trái $R$ là một **vành cơ bản** khi, trong một phân
 
 Một vành chia là cơ bản, với $m = 1$. Một tích $D_1 \times \dots \times D_m$ các vành chia cũng vậy: đơn vị $e_i$ của $D_i$ tác động như $1$ trên $Re_i = D_i$ và như $0$ trên $Re_j$ với $j \neq i$. Vành $M_2(k)$ không cơ bản: $M_2(k)E_{11} \cong M_2(k)E_{22}$, vì cả hai đều là môđun cột $k^2$.
 
-::: theorem thm:mrt-basic (Vành cơ bản của một lớp Morita)
+::: theorem thm:mrt-basic (Vành cơ bản của một lớp Morita) {lean="none: chứng minh dựa vào hệ quả về vành góc, mà Lean chưa có"}
 Cho $R = Re_1 \oplus \dots \oplus Re_m$ là Artin trái với các lũy đẳng nguyên thủy trực giao đầy đủ $e_i$. Chọn $i_1, \dots, i_s$ sao cho mỗi $Re_i$ đẳng cấu với đúng một $Re_{i_j}$, và đặt $e = e_{i_1} + \dots + e_{i_s}$. Khi đó
 
 1. $e$ là một lũy đẳng đầy đủ, và $R \sim eRe$;
@@ -45,7 +45,7 @@ Ta gọi $eRe$ là vành cơ bản của $R$. @exr:mrt-basic-unique chỉ ra r�
 Ba lớp Morita và các vành cơ bản của chúng. Bên trái: $M_2(k) \times k$ có ba môđun không phân tích được chính, hai trong số đó đẳng cấu, và vành cơ bản $k \times k$ của nó có hai đỉnh. Ở giữa: $T_2(k)$ và $kA_2$ là cơ bản, với hai đỉnh và một mũi tên. Bên phải: $M_3(k)$ thuộc lớp của $k$, một đỉnh.
 :::
 
-::: algorithm alg:mrt-basic (Vành cơ bản của một tích các vành ma trận)
+::: algorithm alg:mrt-basic (Vành cơ bản của một tích các vành ma trận) {lean="none: chứng minh rằng phương pháp đúng dựa vào vành cơ bản của một lớp Morita, mà Lean chưa có"}
 Đầu vào: một số nguyên tố $p$ và các cỡ $n_1, \dots, n_r$. Đầu ra: lũy đẳng $e$ của @thm:mrt-basic cho $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, và số chiều của $R$, $ReR$ và $eRe$.
 
 1. viết $R$ như các ma trận chéo khối cỡ $n_1 + \dots + n_r$, với cơ sở gồm các ma trận đơn vị cơ sở của các khối
@@ -59,7 +59,7 @@ Hàm `BasicAlgebra` của `examples/A6/morita` thực hiện các bước 3 đ�
 
 ## Tương đương Brauer là tương đương Morita
 
-::: proposition prop:mrt-brauer (Tương đương Brauer và tương đương Morita)
+::: proposition prop:mrt-brauer (Tương đương Brauer và tương đương Morita) {lean="none: chứng minh dựa vào định lý Morita, mà Lean chưa có"}
 Các đại số đơn tâm $A$ và $B$ trên một trường $k$ tương đương Brauer đúng khi chúng tương đương Morita với nhau trên $k$.
 :::
 

@@ -431,6 +431,8 @@ symbols:
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
       - scope: P8/06-random-matrices
         meaning: 'the covering number of T for the distance d, with open balls and centres in T, as N(T, d, \varepsilon)'
+      - scope: N12/09-min-max
+        meaning: the eigenvalue counting function of A, as N(lambda, A)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1017,6 +1019,8 @@ symbols:
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
         meaning: the set of the real numbers mu for which Lu = mu u has a weak solution other than 0
+      - scope: N12/09-min-max
+        meaning: the bottom of the essential spectrum of A
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -5327,6 +5331,8 @@ symbols:
         meaning: 'the law of a random walk on a compact group after n steps, as mu_n, or the Haar measure of total mass 1, as mu_G'
       - scope: N16
         meaning: 'the conditional measure of a sigma-algebra at the point x, as \mu_x, and of a factor at its point y, as \mu_y'
+      - scope: N12/09-min-max
+        meaning: the k-th min-max value of A, as mu_k(A)
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5645,6 +5651,8 @@ symbols:
         meaning: the normalizer of a subalgebra K of a Lie algebra L
       - scope: G12/03-closed-subgroups
         meaning: 'the normalizer of a subgroup H in a group G, as N_G(H)'
+      - scope: N12/09-min-max
+        meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)

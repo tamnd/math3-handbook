@@ -46,7 +46,7 @@ It is enough to prove each "only if" part for every equivalence. Applied to $G$,
 
 ## A property that is not kept
 
-::: proposition prop:mrt-free-not-kept (Freeness is not Morita invariant)
+::: proposition prop:mrt-free-not-kept (Freeness is not Morita invariant) {lean="none: the proof needs the image of the field as a module over the matrix ring and a dimension argument that it is not free, a long argument that is not in Lean yet"}
 Let $k$ be a field and $F(M) = M^2$ the equivalence from $k\text{-Mod}$ to $M_2(k)\text{-Mod}$ of @thm:mrt-matrix. Then $F(k)$ is not free, and the free module $M_2(k)$ of rank $1$ is $F(k^2)$.
 :::
 

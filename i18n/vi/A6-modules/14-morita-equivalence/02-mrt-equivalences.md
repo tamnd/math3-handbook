@@ -1,7 +1,7 @@
 ---
 title: Tương đương giữa các phạm trù môđun
 source: content/A6-modules/14-morita-equivalence/02-mrt-equivalences.md
-source_hash: "8ac134ed"
+source_hash: "59ab08fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Chỉ cần chứng minh mỗi phần “chỉ khi” cho mọi phép tương đ
 
 ## Một tính chất không được bảo toàn
 
-::: proposition prop:mrt-free-not-kept (Tính tự do không là bất biến Morita)
+::: proposition prop:mrt-free-not-kept (Tính tự do không là bất biến Morita) {lean="none: chứng minh cần ảnh của trường như một môđun trên vành ma trận và một lập luận số chiều rằng nó không tự do, một lập luận dài mà Lean chưa có"}
 Cho $k$ là một trường và $F(M) = M^2$ là phép tương đương từ $k\text{-Mod}$ tới $M_2(k)\text{-Mod}$ của @thm:mrt-matrix. Khi đó $F(k)$ không tự do, và môđun tự do $M_2(k)$ hạng $1$ là $F(k^2)$.
 :::
 
