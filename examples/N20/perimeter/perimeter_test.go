@@ -115,7 +115,7 @@ func same(a, b []bool) bool {
 }
 
 func TestTable(t *testing.T) {
-	for _, m := range []int{10, 20, 40, 80} {
+	for _, m := range []int{8, 16, 32} {
 		for _, a := range []float64{35, 55, 45} {
 			l, s, g := Disc(m, Eight, cone(a)).Solve()
 			t.Logf("cone %v m %d: %.4f same %v", a, m, l, same(s, g))

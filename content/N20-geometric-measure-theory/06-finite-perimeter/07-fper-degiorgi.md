@@ -54,7 +54,7 @@ Let $E \subset \mathbb{R}^2$ be the union of $\{ y < \frac{x^2}{2} \}$ and of th
 
 A disc $D_j$ meets $\overline{B}(0, r)$ only if $2^{-j} - \frac12 4^{-j} \le r$, so only if $2^{-j} \le 2r$. The lengths of these circles have the sum
 $$ \sum_{2^{-j} \le 2r} \pi 4^{-j} \le \tfrac43 \pi (2r)^2 = \tfrac{16}{3} \pi r^2 . $$
-The arc of the parabola in the disc has a length of $2r + O(r^3)$, and its normals tend to $(0, 1)$. So the quotient in @eq:fper-normal-limit tends to $(0, 1)$, and $0 \in \partial^*E$ with $\nu_E(0) = (0, 1)$. But no neighborhood of $0$ has a boundary that is one curve. The reduced boundary is not a surface near each of its points. It only looks like one in the sense of measures.
+The measure $D1_E$ is the sum of the measures of the parts, because the finite unions converge to $E$ and the sum of all lengths is finite. The arc of the parabola in the disc has a length of $2r + O(r^3)$, and its normals tend to $(0, 1)$. So the quotient in @eq:fper-normal-limit tends to $(0, 1)$, and $0 \in \partial^*E$ with $\nu_E(0) = (0, 1)$. But no neighborhood of $0$ has a boundary that is one curve. The reduced boundary is not a surface near each of its points. It only looks like one in the sense of measures.
 :::
 
 ::: check chk:fper-degiorgi

@@ -68,11 +68,11 @@ Let $q_1, q_2, \dots$ be the points of $\mathbb{R}^2$ with rational coordinates,
 $$ E = \bigcup_{j \ge 1} B(q_j, 2^{-j}) . $$ {#eq:fper-dense}
 For the finite unions $E_m = \bigcup_{j \le m} B(q_j, 2^{-j})$ we have $P(E_m) \le \sum_{j \le m} 2\pi 2^{-j} < 2\pi$. The rest satisfies $|E \setminus E_m| \le \sum_{j > m} \pi 4^{-j} \to 0$. So $E_m \to E$, and by @prop:fper-semicontinuous
 $$ P(E) \le \liminf_{m \to \infty} P(E_m) \le 2\pi , \qquad |E| \le \sum_{j \ge 1} \pi 4^{-j} = \tfrac\pi3 . $$
-But $E$ is open and dense. So its topological boundary is $\mathbb{R}^2 \setminus E$, a set of infinite area. The reduced boundary has a length of at most $2\pi$, and it is the length that the Gauss-Green formula sees. @fig:fper-dense shows the first discs in a square.
+But $E$ is open and dense. So its topological boundary is $\mathbb{R}^2 \setminus E$, a set of infinite area. The reduced boundary has a length of at most $2\pi$, and it is the length that the Gauss-Green formula sees. @fig:fper-dense shows the first discs of such a set in a square.
 :::
 
 ::: figure fig:fper-dense {fig=n20-fper-dense width=0.85}
-Discs of the radii $2^{-j}$, $j \ge 3$, around points of a dense set in a square. The first $60$ are drawn. All further discs together have an area of less than $10^{-35}$. The closure of the union of all the discs is the whole square.
+Discs of the radii $2^{-j}$, $j \ge 3$, around points of a dense set in a square. The first ten are drawn, and the light dots are centers of further discs. All further discs together have an area of less than $10^{-7}$. The closure of the union of all the discs is the whole square.
 :::
 
 ::: check chk:fper-gauss-green
