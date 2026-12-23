@@ -1,0 +1,12 @@
+key: conlon2019
+type: article
+authors: [David Conlon]
+title: Graphs with few paths of prescribed length between any two vertices
+journal: Bulletin of the London Mathematical Society
+volume: 51
+number: 6
+year: 2019
+pages: 1015-1021
+doi: 10.1112/blms.12295
+open: false
+note: Shows that the bound of Faudree and Simonovits for theta graphs has the right order when the number of paths is large in terms of their length.

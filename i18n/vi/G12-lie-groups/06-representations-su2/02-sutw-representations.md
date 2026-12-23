@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn và đặc trưng"
 source: content/G12-lie-groups/06-representations-su2/02-sutw-representations.md
-source_hash: "fb30cd3b"
+source_hash: "1cb9c52e"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Hạt nhân và ảnh của $A$ bất biến. Nếu $A \ne 0$ thì hạt nhân l
 
 Đây là [[schur-lemma|bổ đề Schur]] cho các nhóm. Nếu $V = V_1 \oplus \dots \oplus V_r$ với các $V_i$ bất khả quy, và $W$ bất khả quy, thì các $G$-ánh xạ $W \to V$ tạo thành một không gian có số chiều bằng số các $V_i$ đẳng cấu với $W$. Vậy số này chỉ phụ thuộc vào $V$. Ta gọi nó là bội của $W$ trong $V$.
 
-::: lemma lem:sutw-orthogonal (Các phần trực giao)
+::: lemma lem:sutw-orthogonal (Các phần trực giao) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $U$ và $W$ là các không gian con bất khả quy của một biểu diễn $V$ có một tích vô hướng bất biến, ở đó $V$ có thể là một không gian Hilbert và $U$, $W$ có số chiều hữu hạn. Nếu $U$ và $W$ không đẳng cấu thì $U \perp W$.
 :::
 

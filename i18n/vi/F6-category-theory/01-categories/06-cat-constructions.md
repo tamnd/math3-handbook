@@ -1,7 +1,7 @@
 ---
 title: Phạm trù mới từ phạm trù cũ
 source: content/F6-category-theory/01-categories/06-cat-constructions.md
-source_hash: "17f9d9a1"
+source_hash: "57e9064f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Một phát biểu về phạm trù là một phát biểu dựng từ các vậ
 
 Một phát biểu $S$ đúng với một cấu xạ $f^{\mathrm{op}}$ trong $\mathcal{C}^{\mathrm{op}}$ khi và chỉ khi phát biểu đối ngẫu của nó đúng với $f$ trong $\mathcal{C}$. Chẳng hạn, $f^{\mathrm{op}}$ là một đơn cấu của $\mathcal{C}^{\mathrm{op}}$ khi và chỉ khi $f$ là một toàn cấu của $\mathcal{C}$, vì $f^{\mathrm{op}} \circ g^{\mathrm{op}} = f^{\mathrm{op}} \circ h^{\mathrm{op}}$ có nghĩa là $g \circ f = h \circ f$.
 
-::: theorem thm:cat-duality (Nguyên lý đối ngẫu)
+::: theorem thm:cat-duality (Nguyên lý đối ngẫu) {lean="none: nguyên lý nói về mọi mệnh đề trong ngôn ngữ của phạm trù, và Lean không có cách biểu diễn các mệnh đề như vậy, chỉ có chính phạm trù đối"}
 Nếu một phát biểu về phạm trù đúng trong mọi phạm trù thì phát biểu đối ngẫu của nó cũng đúng trong mọi phạm trù.
 :::
 

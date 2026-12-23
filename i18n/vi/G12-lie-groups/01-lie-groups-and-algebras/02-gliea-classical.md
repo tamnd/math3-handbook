@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/02-gliea-classical.md
-source_hash: "19a6f5e8"
+source_hash: "52f16a22"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\mathbb{H}$ là đại số các quaternion. Ta nhân các vectơ của $\m
 $$ J(z, w) = (-\bar w, \bar z) , \qquad J^2 = -I . $$ {#eq:gliea-j}
 Nó tuyến tính liên hợp: $J(\lambda v) = \bar\lambda J(v)$ với $\lambda \in \mathbb{C}$.
 
-::: proposition prop:gliea-quaternionic (Ma trận quaternion viết thành ma trận phức)
+::: proposition prop:gliea-quaternionic (Ma trận quaternion viết thành ma trận phức) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Đại số thực $M(n, \mathbb{H})$ đẳng cấu với đại số các ma trận $B \in M(2n, \mathbb{C})$ có $BJ = JB$. Ma trận $A = P + jQ$ với $P, Q \in M(n, \mathbb{C})$ ứng với
 $$ B = \begin{pmatrix} P & -\bar Q \\ Q & \bar P \end{pmatrix} , $$ {#eq:gliea-quaternionic}
 và $A^*$ ứng với $B^*$.
@@ -42,7 +42,7 @@ Các tên trông giống nhau, còn các nhóm thì không. $Sp(n)$ compact, và
 
 Cho $I_{p,q}$ là ma trận đường chéo có $p$ phần tử $1$ rồi đến $q$ phần tử $-1$. Các nhóm $O(p, q)$ và $U(p, q)$ gồm các ma trận trên $\mathbb{R}$ có $A^{\mathsf{T}} I_{p,q} A = I_{p,q}$ và các ma trận trên $\mathbb{C}$ có $A^* I_{p,q} A = I_{p,q}$. Một chữ $S$ trong tên thêm điều kiện $\det A = 1$.
 
-::: proposition prop:gliea-classical-dimensions (Các nhóm cổ điển)
+::: proposition prop:gliea-classical-dimensions (Các nhóm cổ điển) {lean="none: Mathlib có các nhóm ma trận cổ điển, nhưng không có cấu trúc nhóm Lie của chúng"}
 Cho $n \ge 1$ và $m = p + q \ge 1$. Mỗi nhóm trong bảng là một [[matrix-lie-group|nhóm Lie ma trận]], với số chiều và đại số Lie như đã ghi. Cột cuối nói khi nào nhóm compact.
 
 | nhóm | số chiều | đại số Lie | compact |

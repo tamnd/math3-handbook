@@ -1,7 +1,7 @@
 ---
 title: Phạm trù đóng Descartes và phép tính lambda
 source: content/F6-category-theory/10-monoidal-closed/07-mcc-lambda.md
-source_hash: "91d6bfa4"
+source_hash: "f60535d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Số hạng $\lambda x. f(x, y)$ như một cấu xạ của một phạm trù �
 
 Các phương trình của phép tính này đúng trong mọi phạm trù đóng Descartes. Chứng minh dùng quy tắc thế $[t[s / x]] = [t] \circ \langle 1_{[\Gamma]}, [s] \rangle$, và quy tắc này suy ra bằng quy nạp theo $t$.
 
-::: proposition prop:mcc-beta-eta (Các quy tắc $\beta$ và $\eta$ đúng)
+::: proposition prop:mcc-beta-eta (Các quy tắc $\beta$ và $\eta$ đúng) {lean="none: Mathlib không có phép tính lambda có kiểu đơn giản, không có phép thế các hạng thức và không có cách diễn giải các hạng thức trong một phạm trù đóng Descartes"}
 Cho $\Gamma, x : A \vdash t : B$, $\Gamma \vdash s : A$ và $\Gamma \vdash g : A \to B$. Khi đó $[(\lambda x. t) \, s] = [t[s / x]]$, và $[\lambda x. g \, x] = [g]$.
 :::
 

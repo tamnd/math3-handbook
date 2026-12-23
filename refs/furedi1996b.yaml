@@ -1,0 +1,12 @@
+key: furedi1996b
+type: article
+authors: [Zoltán Füredi]
+title: An upper bound on Zarankiewicz' problem
+journal: Combinatorics, Probability and Computing
+volume: 5
+number: 1
+year: 1996
+pages: 29-33
+doi: 10.1017/S0963548300001814
+open: false
+note: Lowers the constant in the bound of Kővári, Sós and Turán. So the graphs without K_{3,3} of Brown have the right leading constant.

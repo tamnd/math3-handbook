@@ -1,0 +1,12 @@
+key: alonduke1994
+type: article
+authors: [Noga Alon, Richard A. Duke, Hanno Lefmann, Vojtěch Rödl, Raphael Yuster]
+title: The algorithmic aspects of the regularity lemma
+journal: Journal of Algorithms
+volume: 16
+number: 1
+year: 1994
+pages: 80-109
+doi: 10.1006/jagm.1994.1005
+open: false
+note: Gives a polynomial algorithm that finds a regular partition, with a test of a pair by the numbers of common neighbors.

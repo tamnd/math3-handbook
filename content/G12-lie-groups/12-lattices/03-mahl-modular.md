@@ -4,7 +4,7 @@ title: The modular group
 
 Let $G = SL(n, \mathbb{R})$ and $\Gamma = SL(n, \mathbb{Z})$. This section describes $G/\Gamma$ for $n = 2$ and computes the covolume. We first need coordinates on $G$ in which the Haar measure is easy, and we take them for all $n$ at once. Let $K = SO(n)$, let $A$ be the group of the diagonal matrices $a = \operatorname{diag}(a_1, \dots, a_n)$ with $a_i > 0$ and $\det a = 1$, and let $N$ be the group of the upper triangular matrices with $1$ on the diagonal.
 
-::: lemma lem:mahl-kan (Haar measure in the coordinates $KAN$)
+::: lemma lem:mahl-kan (Haar measure in the coordinates $KAN$) {lean="none: the proof is long and is left to a later pass"}
 Each $g \in SL(n, \mathbb{R})$ is $g = kan$ in exactly one way, with $k \in K$, $a \in A$, $n \in N$. The map $(k, a, n) \mapsto kan$ is a homeomorphism from $K \times A \times N$ to $G$. A Haar measure of $G$ is
 $$ d\mu_G(kan) = \rho(a) \, dk \, da \, dn , \qquad \rho(a) = \prod_{i < j} \frac{a_i}{a_j} , $$ {#eq:mahl-kan}
 where $dk$ and $da$ are Haar measures of $K$ and $A$, and $dn = \prod_{i < j} dn_{ij}$.

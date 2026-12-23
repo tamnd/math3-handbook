@@ -24,7 +24,7 @@ The coinduced $G$-set is the set of maps
 $$ \operatorname{Hom}_H(G, X) = \{ \varphi \colon G \to X : \varphi(h g) = h \cdot \varphi(g) \text{ for all } h \in H, \ g \in G \} , $$
 with the action $(g' \cdot \varphi)(g) = \varphi(g g')$. The map $g' \cdot \varphi$ is again in the set, since $(g' \cdot \varphi)(h g) = \varphi(h g g') = h \cdot (g' \cdot \varphi)(g)$. The rule is a left action, since $(g_1 \cdot (g_2 \cdot \varphi))(g) = \varphi(g g_1 g_2) = ((g_1 g_2) \cdot \varphi)(g)$.
 
-::: theorem thm:kan-induced (Induced and coinduced G-sets)
+::: theorem thm:kan-induced (Induced and coinduced G-sets) {lean="none: Mathlib has induced and coinduced linear representations but not induced and coinduced G-sets, and building the quotient set with its action, the coinduced set and the two natural bijections is long"}
 Let $H$ be a subgroup of a group $G$. For each $H$-set $X$ and each $G$-set $Y$ there are bijections
 $$ \operatorname{Hom}_G(G \times_H X, Y) \cong \operatorname{Hom}_H(X, i^\ast Y) , \qquad \operatorname{Hom}_H(i^\ast Y, X) \cong \operatorname{Hom}_G(Y, \operatorname{Hom}_H(G, X)) , $$ {#eq:kan-frobenius}
 natural in $X$ and $Y$. So $G \times_H -$ is left adjoint to $i^\ast$, and $\operatorname{Hom}_H(G, -)$ is right adjoint to $i^\ast$.
@@ -40,7 +40,7 @@ The adjunctions of @thm:kan-induced are a form of Frobenius reciprocity. For lin
 
 ## Counting
 
-::: proposition prop:kan-counts (Sizes of induced and coinduced G-sets)
+::: proposition prop:kan-counts (Sizes of induced and coinduced G-sets) {lean="none: the sets it counts are the induced and coinduced G-sets of the theorem before it, which have no Lean form yet"}
 Let $G$ be a finite group, let $H$ be a subgroup of index $[G : H]$ (@def:cos-index), and let $X$ be a finite $H$-set. Then
 $$ |G \times_H X| = [G : H] \, |X| , \qquad |\operatorname{Hom}_H(G, X)| = |X|^{[G : H]} . $$ {#eq:kan-counts}
 :::

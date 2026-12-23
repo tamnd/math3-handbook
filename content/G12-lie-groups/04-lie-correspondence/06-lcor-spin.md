@@ -10,7 +10,7 @@ Let $n \ge 3$. The **spin group** $\mathrm{Spin}(n)$ is the universal covering g
 
 It is compact, since it is covered by two copies of each compact evenly covered set and finitely many such sets cover $SO(n)$. Its dimension is $n(n - 1)/2$, and it is unique up to isomorphism over $SO(n)$. The kernel of $\mathrm{Spin}(n) \to SO(n)$ is a central subgroup with two elements. For $n \le 6$ the spin group is a classical group of Chapter 1, or for $n = 4$ a product of two.
 
-::: theorem thm:lcor-low-rank (Coverings in low dimension)
+::: theorem thm:lcor-low-rank (Coverings in low dimension) {lean="none: the proof is long and is left to a later pass"}
 The following maps are homomorphisms of Lie groups onto the group on the right, and each kernel has two elements.
 
 1. $SU(2) \to SO(3)$, where $q$ acts on the imaginary quaternions by $v \mapsto qv\bar q$.

@@ -1,14 +1,14 @@
 ---
 title: "Tính toán với các móc"
 source: content/G12-lie-groups/02-exponential-map/08-gexp-computing.md
-source_hash: "a5c1682c"
+source_hash: "709700fc"
 translator: agent
 reviewed_by: ""
 ---
 
 Số các từ trong chuỗi Dynkin tăng nhanh theo bậc. Một hệ thức truy hồi theo bậc cần ít móc hơn nhiều.
 
-::: proposition prop:gexp-recursion (Một hệ thức truy hồi cho các phần)
+::: proposition prop:gexp-recursion (Một hệ thức truy hồi cho các phần) {lean="none: phát biểu dùng các phần của chuỗi Baker, Campbell và Hausdorff, mà thư viện này chưa định nghĩa"}
 Cho $\kappa(z) = \frac{z}{2} \coth \frac{z}{2} = \sum_{p \ge 0} b_{2p} z^{2p} = 1 + \frac{z^2}{12} - \frac{z^4}{720} + \frac{z^6}{30240} - \cdots$. Đường cong $Z(s) = (sX) * (sY)$ là nghiệm, với $s$ nhỏ, của
 $$ Z' = \kappa(\operatorname{ad} Z)(X + Y) + \tfrac{1}{2} [X - Y, Z] , \qquad Z(0) = 0 . $$ {#eq:gexp-ode}
 Vậy $Z_1 = X + Y$, và với $n \ge 1$
@@ -77,7 +77,7 @@ Cho $A, B \in \mathfrak{g}$. Giả sử rằng $\exp(tA)$ và $\exp(tB)$ có cá
 $$ P_h = \exp(hA) \exp(hB) , \qquad S_h = \exp(\tfrac{h}{2} A) \exp(hB) \exp(\tfrac{h}{2} A) $$ {#eq:gexp-splitting}
 ở mỗi bước. Các lũy thừa $P_h^n$ tiến đến $\exp(A + B)$. Với các ma trận, đó là [[lie-product-formula|công thức tích Lie]] (@eq:lgp-lie-product). Mệnh đề tiếp theo chứng minh nó cho mỗi nhóm Lie và cho tốc độ.
 
-::: proposition prop:gexp-splitting (Sai số của một phương pháp tách)
+::: proposition prop:gexp-splitting (Sai số của một phương pháp tách) {lean="none: phát biểu dùng lôgarit của một ma trận, mà Mathlib không có"}
 Với $h = \frac{1}{n}$ và $n \to \infty$,
 $$ \log P_h^n = A + B + \tfrac{h}{2} [A, B] + O(h^2) , \qquad \log S_h^n = A + B - \tfrac{h^2}{24} [A, [A, B]] - \tfrac{h^2}{12} [B, [A, B]] + O(h^4) , $$
 ở đó $\log$ là vectơ $n \log P_h$, hoặc $n \log S_h$, có ảnh qua $\exp$ là lũy thừa đó.

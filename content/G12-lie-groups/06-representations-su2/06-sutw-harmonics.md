@@ -16,7 +16,7 @@ Harmonic polynomials on the sphere, one row for each degree $l = 0, 1, 2, 3$. Th
 
 ## The decomposition
 
-::: theorem thm:sutw-harmonics (Harmonic polynomials)
+::: theorem thm:sutw-harmonics (Harmonic polynomials) {lean="none: this library has harmonic polynomials, but not this decomposition"}
 1. $\mathcal{P}_l = \mathcal{H}_l \oplus |v|^2\mathcal{H}_{l-2} \oplus |v|^4\mathcal{H}_{l-4} \oplus \cdots$, where the last term is $|v|^l\mathcal{H}_0$ or $|v|^{l-1}\mathcal{H}_1$.
 2. $\dim\mathcal{H}_l = 2l + 1$, and $\mathcal{H}_l$ is irreducible under $SO(3)$ and isomorphic to $V_{2l}$.
 3. The restriction of $\mathcal{H}_l$ to $S^2$ is injective. For $k \ne l$ the restrictions of $\mathcal{H}_k$ and $\mathcal{H}_l$ are orthogonal in $L^2(S^2)$. Their sum over all $l$ is dense, so each $f \in L^2(S^2)$ has a unique expansion $f = \sum_l f_l$ with $f_l \in \mathcal{H}_l$, which converges in $L^2$.
@@ -52,7 +52,7 @@ Let $X_1, X_2, X_3 \in \mathfrak{su}(2)$ be the elements whose exponentials $\ex
 $$ X_1 = \tfrac{i}{2}(E + F) , \qquad X_2 = \tfrac12(F - E) , \qquad X_3 = \tfrac{i}{2}H . $$ {#eq:sutw-generators}
 In a representation we form $C = X_1^2 + X_2^2 + X_3^2$. This is the [[casimir-element|Casimir element]] of @def:ssla-casimir for the invariant form $\beta(X, Y) = -2\operatorname{tr}(XY)$, because $X_1, X_2, X_3$ are orthonormal for $\beta$. So $C$ commutes with the algebra (@prop:ssla-casimir-commutes), and it acts on $V_m$ by a number.
 
-::: proposition prop:sutw-casimir (The Casimir element and the sphere)
+::: proposition prop:sutw-casimir (The Casimir element and the sphere) {lean="none: the statement uses the Casimir element and the Laplace operator of the sphere, which Mathlib does not have"}
 1. $C$ acts on $V_m$ by $-\frac14m(m + 2)$, so on $V_{2l}$ by $-l(l + 1)$.
 2. For each smooth function $f$ on $S^2$, $Cf = L_Sf$, where $L_S$ is the [[laplace-beltrami|Laplace-Beltrami operator]] of $S^2$ with the metric of $\mathbb{R}^3$. In particular $L_Sf = -l(l + 1)f$ for $f \in \mathcal{H}_l$.
 :::

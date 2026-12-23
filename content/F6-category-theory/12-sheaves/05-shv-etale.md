@@ -21,7 +21,7 @@ The map $\pi$ is continuous, and it is a *local homeomorphism*: each germ has an
 
 For a local homeomorphism $p \colon E \to X$, the sections $\Gamma(-, p)$ form a sheaf by @prop:shv-continuous. The étalé space goes the other way, and the two constructions are inverse to each other on sheaves.
 
-::: theorem thm:shv-etale-equivalence (Sheaves are local homeomorphisms)
+::: theorem thm:shv-etale-equivalence (Sheaves are local homeomorphisms) {lean="none: Mathlib has the étalé space as a type but no topology on it, no proof that the projection is a local homeomorphism and no equivalence between sheaves and local homeomorphisms"}
 Let $X$ be a space.
 
 1. For a presheaf $F$ on $X$, the maps $s \mapsto \hat{s}$ form a morphism $F \to \Gamma(-, \pi)$, and it is an isomorphism exactly when $F$ is a sheaf.

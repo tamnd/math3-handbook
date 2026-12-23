@@ -1,7 +1,7 @@
 ---
 title: "Trọng và dàn"
 source: content/G12-lie-groups/09-weyl-formulas/03-wint-weights.md
-source_hash: "642448f2"
+source_hash: "274b062d"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Trọng này là trội nếu $\lambda(\alpha^\vee) \ge 0$ với mọi $\alpha \
 $$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ với mọi } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
 Nếu $G$ nửa đơn thì đây là [[weight-lattice|dàn trọng]] của A9. Nó chỉ phụ thuộc vào đại số Lie. Dàn $X^*(T)$ phụ thuộc vào nhóm.
 
-::: proposition prop:wint-lattices (Ba dàn)
+::: proposition prop:wint-lattices (Ba dàn) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $G$ nửa đơn. Khi đó $\mathbb{Z}\Phi \subseteq X^*(T) \subseteq P$, cả ba đều là các dàn trong $i\mathfrak{t}^*$ có hạng $\dim T$, và mỗi dàn có chỉ số hữu hạn trong dàn tiếp theo.
 :::
 
@@ -60,7 +60,7 @@ Theo @thm:mtor-conjugacy, ta biết đặc trưng trên $G$ khi ta biết nó tr
 
 Với $\mu, \lambda \in i\mathfrak{t}^*$, ta viết $\mu \le \lambda$ nếu $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ với các số nguyên $k_i \ge 0$. Đây là thứ tự bộ phận của A9. Với các trọng $\mu, \lambda \in X^*(T)$ của $U(n)$, nó có nghĩa là tổng tất cả các thành phần của hai trọng bằng nhau, và $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ với mỗi $j$. Nếu $G$ là một xuyến thì $\mu \le \lambda$ chỉ khi $\mu = \lambda$.
 
-::: lemma lem:wint-dominant (Trọng trội và quỹ đạo)
+::: lemma lem:wint-dominant (Trọng trội và quỹ đạo) {lean="none: phát biểu dùng trọng trội, mà thư viện này chưa định nghĩa"}
 1. Mỗi quỹ đạo của $W$ trong $X^*(T)$ chứa đúng một trọng trội.
 2. Nếu $\lambda \in X^*(T)$ là trội thì $w\lambda \le \lambda$ với mọi $w \in W$.
 3. $\lambda \in X^*(T)$ là trội khi và chỉ khi $(\lambda + \rho)(\alpha_i^\vee) > 0$ với mọi $i$. Trong trường hợp này, các $w(\lambda + \rho)$ với $w \in W$ là $|W|$ điểm đôi một khác nhau.

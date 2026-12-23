@@ -1,0 +1,12 @@
+key: milnor1968b
+type: article
+authors: [John Milnor]
+title: "Growth of finitely generated solvable groups"
+journal: Journal of Differential Geometry
+volume: 2
+number: 4
+year: 1968
+pages: 447-449
+doi: 10.4310/jdg/1214428659
+open: true
+note: Shows that a finitely generated solvable group that is not polycyclic has exponential growth.

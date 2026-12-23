@@ -1,7 +1,7 @@
 ---
 title: "Đại số con và nhóm con liên thông"
 source: content/G12-lie-groups/04-lie-correspondence/02-lcor-subgroups.md
-source_hash: "405457b5"
+source_hash: "51bfcd63"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một đa tạp tích phân có thể trở lại gần một điểm hết lầ
 (a) Một bản đồ mà trong đó các đa tạp tích phân nằm ngang. Tập $S \cap U$ gồm đếm được mảnh ở các độ cao khác nhau. Một đường cong liên tục có giá trị trong $S$ ở lại trong một mảnh, vì độ cao của nó chỉ nhận đếm được giá trị. (b) Hình số tám là một đường thẳng được dìm, nhưng không phải là một đa tạp tích phân của một phân bố: hai nhánh tại chỗ cắt nhau có các tiếp tuyến khác nhau. Đường nét đứt trơn trong mặt phẳng. Trong đường thẳng, nó chạy ra ngoài ở đầu bên phải, ở tại $0$ trong một khoảnh khắc, rồi trở lại từ đầu bên trái.
 :::
 
-::: lemma lem:lcor-leaf (Các ánh xạ vào một đa tạp tích phân)
+::: lemma lem:lcor-leaf (Các ánh xạ vào một đa tạp tích phân) {lean="none: Mathlib không có đa tạp tích phân của một phân bố"}
 Cho $M$ là một đa tạp, $\mathcal{D}$ là một phân bố đối hợp trên $M$, và $S$ là một đa tạp tích phân của $\mathcal{D}$. Cho $f \colon P \to M$ là một ánh xạ trơn từ một đa tạp $P$ với $f(P) \subseteq S$. Khi đó $f$ trơn khi xem như một ánh xạ từ $P$ đến $S$.
 :::
 
@@ -38,7 +38,7 @@ Nói chung, bổ đề này sai với các đa tạp con dìm. @fig:lcor-leaf (b
 
 ## Nhóm con của một đại số con
 
-::: theorem thm:lcor-subgroup (Các đại số con và các nhóm con Lie liên thông)
+::: theorem thm:lcor-subgroup (Các đại số con và các nhóm con Lie liên thông) {lean="none: chứng minh cần định lý Frobenius về đa tạp tích phân, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie với đại số Lie $\mathfrak{g}$, cho $\mathfrak{h} \subseteq \mathfrak{g}$ là một đại số con, và cho $H$ là nhóm con của $G$ sinh bởi $\exp \mathfrak{h}$.
 
 1. $H$ có một tôpô và một cấu trúc trơn mà với chúng nó là một nhóm con Lie liên thông của $G$ có đại số Lie $\mathfrak{h}$.

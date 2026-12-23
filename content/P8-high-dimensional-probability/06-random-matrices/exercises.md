@@ -87,11 +87,11 @@ Let $n$ people be in three groups of the size $n/3$, with the probability $p$ in
 :::
 
 ::: exercise exr:rmn-komlos {level=4 source=komlos1967}
-Let $A$ be an $n \times n$ matrix of independent random signs. Prove that $\mathbb{P}(A \text{ is singular}) \to 0$ for $n \to \infty$.
+Let $A$ be an $n \times n$ matrix of independent random signs, and let $L = \lceil \log n \rceil$. Prove that $\mathbb{P}(A \text{ is singular}) \to 0$ for $n \to \infty$.
 
 1. A subspace of $\mathbb{R}^n$ of dimension $k$ contains at most $2^k$ vectors of signs. Use this for the first $n - L$ rows.
 2. Let $a \in \mathbb{R}^n$ have at least $k \ge 1$ nonzero coordinates. Show that a row is orthogonal to $a$ with a probability of at most $\binom{k}{\lfloor k/2 \rfloor} 2^{-k}$.
-3. Let $L = \lceil \log n \rceil$. Show that with a probability that tends to $1$ no nonzero vector with fewer than $n/20$ nonzero coordinates is orthogonal to the first $n - L$ rows.
+3. Show that with a probability that tends to $1$ no nonzero vector with fewer than $n/20$ nonzero coordinates is orthogonal to the first $n - L$ rows.
 :::
 
 ::: exercise exr:rmn-errors {level=2 compute=true}

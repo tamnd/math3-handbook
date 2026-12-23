@@ -39,7 +39,7 @@ A discrete subgroup of $\mathbb{R}^2$. No element except $0$ lies inside the cir
 
 ## The connected abelian groups
 
-::: theorem thm:gexp-abelian (Connected abelian Lie groups)
+::: theorem thm:gexp-abelian (Connected abelian Lie groups) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $G$ be a connected abelian Lie group of dimension $n$.
 
 1. The map $\exp \colon \mathfrak{g} \to G$ is a homomorphism onto $G$, a local diffeomorphism at each point, and its kernel $\Gamma$ is discrete.

@@ -1,0 +1,12 @@
+key: morse1924
+type: article
+authors: [Harold Marston Morse]
+title: "A fundamental class of geodesics on any closed surface of genus greater than one"
+journal: Transactions of the American Mathematical Society
+volume: 26
+number: 1
+year: 1924
+pages: 25-60
+doi: 10.1090/S0002-9947-1924-1501263-9
+open: true
+note: Compares the geodesics of a metric on a closed surface of genus at least two with the lines of the hyperbolic plane.

@@ -1,0 +1,12 @@
+key: alonronyai1999
+type: article
+authors: [Noga Alon, Lajos Rónyai, Tibor Szabó]
+title: "Norm-graphs: variations and applications"
+journal: Journal of Combinatorial Theory, Series B
+volume: 76
+number: 2
+year: 1999
+pages: 280-290
+doi: 10.1006/jctb.1999.1906
+open: false
+note: Defines the projective norm graphs, which contain no K_{s,t} for t larger than (s-1)! and have the largest possible order of the number of edges.

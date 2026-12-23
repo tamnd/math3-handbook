@@ -8,7 +8,7 @@ For $U(n)$ the characters are symmetric polynomials, and each weight space split
 
 For $\lambda = (\lambda_1, \dots, \lambda_n)$ we write $|\lambda| = \lambda_1 + \dots + \lambda_n$. This sum can be negative.
 
-::: proposition prop:wint-schur (The characters of $U(n)$)
+::: proposition prop:wint-schur (The characters of $U(n)$) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 Let $\lambda_1 \ge \dots \ge \lambda_n$ be integers.
 
 1. If $z_1, \dots, z_n \in U(1)$ are different, then
@@ -32,7 +32,7 @@ $$ \chi_{(2,1,0)} = z_1^2z_2 + z_1^2z_3 + z_2^2z_1 + z_2^2z_3 + z_3^2z_1 + z_3^2
 
 Let $n \ge 2$, and let $U(n - 1)$ be the subgroup of the matrices $\operatorname{diag}(h, 1)$ in $U(n)$.
 
-::: theorem thm:wint-branching (Branching rule)
+::: theorem thm:wint-branching (Branching rule) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 Under $U(n - 1)$ the representation $V(\lambda)$ of $U(n)$ is the direct sum of the $V(\mu)$ with
 $$ \lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \dots \ge \mu_{n-1} \ge \lambda_n , $$ {#eq:wint-interlace}
 each of them once.
