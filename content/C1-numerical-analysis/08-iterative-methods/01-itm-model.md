@@ -77,6 +77,9 @@ For $j = 1$ the first term is $\sin 0 = 0$, and for $j = m$ the last term is $\s
 3. Both matrices are symmetric with positive eigenvalues, so they are positive definite, and $\kappa_2$ is the largest eigenvalue over the smallest. For $A_1$ this is $\sin^{2}(m\pi h/2) / \sin^{2}(\pi h/2)$. Since $m\pi h/2 = \pi/2 - \pi h/2$, the numerator is $\cos^{2}(\pi h/2)$, and the quotient is $\cot^{2}(\pi h/2)$. For $A_2$ the quotient is $2\lambda_m / 2\lambda_1$, the same number. Finally $\cot x \approx 1/x$ for small $x$.
 :::
 
+::: lean prop:itm-laplacian-eigen
+:::
+
 @fig:itm-eigenvectors shows three eigenvectors for $m = 7$. In the language of Chapter 5, the eigenvectors are the discrete sine waves, and the index $k$ is a frequency.
 
 ::: figure fig:itm-eigenvectors {fig=c1-itm-eigenvectors width=0.95}

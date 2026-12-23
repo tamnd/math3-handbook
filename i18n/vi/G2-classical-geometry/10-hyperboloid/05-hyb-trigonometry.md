@@ -1,7 +1,7 @@
 ---
 title: Lượng giác
 source: content/G2-classical-geometry/10-hyperboloid/05-hyb-trigonometry.md
-source_hash: "a83d9b17"
+source_hash: "90e3e014"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:hyb-triangle (Tam giác hyperbolic)
 Một **tam giác hyperbolic** gồm ba điểm $A$, $B$, $C$ của $\mathbf{H}^2$ không nằm trên một đường thẳng, và ba đoạn thẳng giữa chúng. Các cạnh của nó là $a = d(B, C)$, $b = d(C, A)$ và $c = d(A, B)$, và các góc của nó tại $A$, $B$, $C$ là $\alpha$, $\beta$, $\gamma$.
+:::
+
+::: lean def:hyb-triangle
 :::
 
 Mỗi góc nằm trong $(0, \pi)$, và bất đẳng thức tam giác là ngặt. Trong các chứng minh, ta viết $x = \cosh a$, $y = \cosh b$ và $z = \cosh c$.
@@ -65,6 +68,9 @@ Vì $c > |a - b|$, biểu thức này dương. Vậy $\cos \alpha > \cos(\pi - \
 
 ::: definition def:hyb-defect (Độ hụt)
 **Độ hụt của tam giác** trong $\mathbf{H}^2$ là số $\delta = \pi - (\alpha + \beta + \gamma)$.
+:::
+
+::: lean def:hyb-defect
 :::
 
 Độ hụt là số dương. Trong mỗi mặt phẳng Hilbert, tổng các góc nhiều nhất là $\pi$ (@thm:hax-saccheri-legendre), và trong $\mathbf{H}^2$ nó không bao giờ bằng $\pi$. Trên mặt cầu, tổng các góc vượt quá $\pi$ một lượng bằng số dư cầu (@def:sph-excess), chính là diện tích (@thm:sph-girard). Chương 11 chứng minh rằng độ hụt là diện tích của một tam giác hyperbolic.

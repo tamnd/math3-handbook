@@ -8,6 +8,9 @@ The diagonal of the sets c.e. in $A$ gives a set harder than $A$.
 The **Turing jump** of a set $A$ is $A' = \{ e : \varphi^A_e(e) \downarrow \}$. Its iterates are $A^{(0)} = A$ and $A^{(n + 1)} = (A^{(n)})'$. In particular $\emptyset^{(n)}$ is the $n$-th jump of the empty set, and $\emptyset'' = \emptyset^{(2)}$.
 :::
 
+::: lean def:ahier-jump
+:::
+
 With the oracle $\emptyset$ every answer is no, so an oracle program acts as an ordinary program.
 
 ::: proposition prop:ahier-empty-jump ($\emptyset'$ is $K$) {lean="none: the proof needs a universal oracle machine, which this library has not stated yet"}

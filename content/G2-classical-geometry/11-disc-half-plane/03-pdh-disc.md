@@ -10,6 +10,9 @@ $$\sigma(x) = \frac{x_1 + i x_2}{1 + x_3}.$$
 The **Poincaré disc** is $\mathbb{D}$ with the distance $d(\sigma x, \sigma y) = d(x, y)$ of @def:hyb-distance, and with the images of the hyperbolic lines as its lines.
 :::
 
+::: lean def:pdh-disc
+:::
+
 The point $\sigma(x)$ is where the segment from $(0, 0, -1)$ to $x$ meets the plane $x_3 = 0$, as in @fig:pdh-projection. Since $x_3 \ge 1$ and $x_1^2 + x_2^2 = x_3^2 - 1$, we have $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$. The map is a bijection onto $\mathbb{D}$, with the inverse
 $$\sigma^{-1}(z) = \frac{1}{1 - |z|^2} \big( 2 \operatorname{Re} z, \ 2 \operatorname{Im} z, \ 1 + |z|^2 \big).$$
 To check this, note that the vector on the right has the form $\langle x, x \rangle = (4|z|^2 - (1 + |z|^2)^2)/(1 - |z|^2)^2 = -1$ and $x_3 > 0$, and that $1 + x_3 = 2/(1 - |z|^2)$.

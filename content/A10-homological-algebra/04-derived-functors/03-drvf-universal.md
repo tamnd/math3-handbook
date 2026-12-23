@@ -6,7 +6,7 @@ title: Universal delta functors
 
 The group $T^1(A)$ of @sec:drvf-opening came from a formula, and $R^1$ of the invariants comes from an injective resolution. Both take the lost elements. To compare them we use what they share: a long exact sequence.
 
-::: definition def:drvf-delta-functor (Delta functor)
+::: definition def:drvf-delta-functor (Delta functor) {lean="none: Mathlib has no delta functors and their universality"}
 A **delta functor** $T$ from $\mathcal{A}$ to $\mathcal{B}$ consists of additive functors $T^i\colon \mathcal{A} \to \mathcal{B}$ for $i \geq 0$ and a morphism $\delta\colon T^i(C) \to T^{i+1}(A)$ for each $i$ and each short exact sequence $0 \to A \to B \to C \to 0$, such that:
 
 1. the sequence $0 \to T^0(A) \to T^0(B) \to T^0(C) \xrightarrow{\delta} T^1(A) \to T^1(B) \to \cdots$ is exact;
@@ -17,13 +17,13 @@ A morphism $T \to S$ of delta functors is a family of natural transformations $f
 
 So $T^0$ is left exact. If two universal delta functors have isomorphic functors $T^0$, they are isomorphic, by exactly one isomorphism that extends the given one. By @thm:drvf-long-exact the functors $R^iF$ form a delta functor. We want to see that it is universal, and we want a test for other delta functors.
 
-::: definition def:drvf-effaceable (Effaceable functor)
+::: definition def:drvf-effaceable (Effaceable functor) {lean="none: the definition uses delta functors and their universality, which Mathlib does not have"}
 An additive functor $T\colon \mathcal{A} \to \mathcal{B}$ is an **effaceable functor** when for every object $A$ there is a mono $u\colon A \to B$ with $T(u) = 0$.
 :::
 
 The word says that each element of $T(A)$ is wiped out in a larger object. If $T(I) = 0$ for every injective object $I$ and $\mathcal{A}$ has enough injectives, then $T$ is effaceable. So each $R^iF$ with $i > 0$ is effaceable.
 
-::: theorem thm:drvf-universal (Effaceable delta functors are universal)
+::: theorem thm:drvf-universal (Effaceable delta functors are universal) {lean="none: the statement uses delta functors and their universality, which Mathlib does not have"}
 Let $T$ be a delta functor from $\mathcal{A}$ to $\mathcal{B}$. If $T^i$ is effaceable for every $i > 0$, then $T$ is universal.
 :::
 
@@ -45,7 +45,7 @@ Since $\delta_w$ is epi, $g_{u'} T^{i+1}(a) = S^{i+1}(a) g_w$. The same computat
 One step of the proof. The top row is exact and ends with $0$, because $T^{i+1}(u) = 0$. So a class in $T^{i+1}(A)$ comes from $T^i(C)$, where $f^i$ is known, and the colored arrow is determined.
 :::
 
-::: corollary cor:drvf-universal (Derived functors by their properties)
+::: corollary cor:drvf-universal (Derived functors by their properties) {lean="none: the statement uses delta functors and their universality, which Mathlib does not have"}
 Let $\mathcal{A}$ have enough injectives and let $F\colon \mathcal{A} \to \mathcal{B}$ be left exact. The functors $R^iF$ with the morphisms $\delta$ form a universal delta functor. A delta functor $T$ with $T^0 \cong F$ and with $T^i$ effaceable for all $i > 0$ is isomorphic to it, by exactly one isomorphism that extends $T^0 \cong F$.
 :::
 

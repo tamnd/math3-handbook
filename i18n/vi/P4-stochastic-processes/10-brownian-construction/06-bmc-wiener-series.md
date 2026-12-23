@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Wiener
 source: content/P4-stochastic-processes/10-brownian-construction/06-bmc-wiener-series.md
-source_hash: "e1785d62"
+source_hash: "991ffda7"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ st + 2 \sum_{k=1}^\infty \frac{\sin(k \pi s) \sin(k \pi t)}{k^2 \pi^2} = \min
 Cố định $s$ và cho $g(t) = \min(s, t) - st$. Hàm này liên tục với $g(0) = g(1) = 0$, có hệ số góc $1 - s$ trên $[0, s]$ và hệ số góc $-s$ trên $[s, 1]$. Tích phân từng phần trên cả hai đoạn. Các số hạng tại $s$ sinh ra từ $g$ triệt tiêu nhau, và
 $$ \int_0^1 g(t) \sin(k \pi t) \, dt = \frac{1}{k \pi} \int_0^1 g'(t) \cos(k \pi t) \, dt = \frac{(1 - s) \sin(k \pi s) + s \sin(k \pi s)}{k^2 \pi^2} = \frac{\sin(k \pi s)}{k^2 \pi^2} . $$
 Chuỗi $h(t) = 2 \sum_k \sin(k \pi s) \sin(k \pi t) / (k \pi)^2$ hội tụ đều theo tiêu chuẩn M, nên $h$ liên tục, với $h(0) = h(1) = 0$. Ta có thể tích phân nó từng số hạng. Vì $\int_0^1 \sin(j \pi t) \sin(k \pi t) \, dt$ bằng $\frac12$ khi $j = k$ và bằng $0$ trong các trường hợp khác, $h$ có cùng các tích phân với các hàm sin như $g$. Theo @lem:bmc-sine-complete, $g = h$.
+:::
+
+::: lean lem:bmc-sine-covariance
 :::
 
 ::: proof (Chứng minh của @thm:bmc-wiener-series)
@@ -84,6 +87,9 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (Phần phương sai còn thiếu)

@@ -8,6 +8,9 @@ Put a real Brownian motion on each axis of $\mathbb{R}^d$. The result does not r
 A process $B = (B^1, \ldots, B^d)$ with values in $\mathbb{R}^d$ is a **d-dimensional Brownian motion** if its coordinates $B^1, \ldots, B^d$ are independent Brownian motions. For $x \in \mathbb{R}^d$ the process $x + B$ is this motion started at $x$.
 :::
 
+::: lean def:bmc-brownian-rd
+:::
+
 It exists: take the coordinates of a product of $d$ probability spaces that each carry a Brownian motion. For $s < t$ the increment $B_t - B_s$ has the density $(2 \pi (t - s))^{-d/2} e^{-\lvert x \rvert^2 / (2 (t - s))}$. It depends on the length $\lvert x \rvert$ only, and this symmetry holds for the whole path.
 
 ::: proposition prop:bmc-rotation (Rotations) {lean="none: the proof needs joint Gaussianity of independent Gaussian processes, which Mathlib does not have"}

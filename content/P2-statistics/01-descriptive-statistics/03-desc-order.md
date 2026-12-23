@@ -25,6 +25,9 @@ In particular the maximum has the distribution function $F(x)^n$, and the minimu
 Fix $x$ and let $N(x) = \sum_{i=1}^n \mathbf{1}\{X_i \le x\}$ be the number of sample values at most $x$. The indicators are independent, by @def:independent-random-variables, and each is 1 with the probability $F(x)$. So $N(x)$ has the [[binomial-distribution|binomial law]] with the parameters $n$ and $F(x)$. The $k$-th smallest value is at most $x$ if and only if at least $k$ values are at most $x$. So $\mathbb{P}(X_{(k)} \le x) = \mathbb{P}(N(x) \ge k)$, which is the sum. For $k = n$ the sum has one term, $F(x)^n$. For $k = 1$ it is $1 - \mathbb{P}(N(x) = 0) = 1 - (1 - F(x))^n$.
 :::
 
+::: lean prop:desc-order-statistic-cdf
+:::
+
 If $F$ has a density $f$, the sum can be differentiated in $x$. The terms telescope, as in an exercise of P1 Chapter 6, and the density of $X_{(k)}$ is
 $$ f_{(k)}(x) = n \binom{n - 1}{k - 1} F(x)^{k - 1} \bigl(1 - F(x)\bigr)^{n - k} f(x) . $$
 The formula has a direct reading. One of the $n$ values falls near $x$, which gives the factor $n f(x)$. Of the other $n - 1$ values, $k - 1$ fall below $x$ and $n - k$ fall above it. For the uniform law on $(0, 1)$, $F(x) = x$ and $U_{(k)}$ has the beta law $\operatorname{Beta}(k, n + 1 - k)$, with the mean $\frac{k}{n + 1}$. @fig:desc-order-stats shows these densities for $n = 10$.

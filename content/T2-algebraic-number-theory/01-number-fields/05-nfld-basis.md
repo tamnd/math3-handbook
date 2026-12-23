@@ -8,6 +8,9 @@ The integers of $\mathbb{Q}(\sqrt d)$ are the sums $a + b\omega$ with integers $
 An **integral basis** of a number field $K$ is a list $\omega_1, \dots, \omega_n$ of integers of $K$ such that each $\alpha \in \mathcal{O}_K$ is $a_1\omega_1 + \dots + a_n\omega_n$ for exactly one choice of $a_1, \dots, a_n \in \mathbb{Z}$.
 :::
 
+::: lean def:nfld-integral-basis
+:::
+
 So an integral basis is a basis of the abelian group $\mathcal{O}_K$. A basis of $K$ over $\mathbb{Q}$ that consists of integers need not be one. The list $1, \sqrt{-3}$ is a basis of $\mathbb{Q}(\sqrt{-3})$, but $(1 + \sqrt{-3})/2$ is not a combination of it with integer coefficients.
 
 ::: theorem thm:nfld-integral-basis (An integral basis exists)
@@ -26,6 +29,9 @@ Then $\mathcal{O}_K$ is isomorphic to a subgroup of $\mathbb{Z}^n$, and it is fr
 Let $\omega_1, \dots, \omega_n$ be an integral basis. A relation between the $\omega_i$ with rational coefficients gives one with integer coefficients, after multiplication by a common denominator. So the $\omega_i$ are independent over $\mathbb{Q}$, and $n$ independent elements form a basis of $K$.
 :::
 
+::: lean thm:nfld-integral-basis
+:::
+
 The proof gives more than the statement. The injective map $T$ sends $e_1, \dots, e_n$ to independent vectors, and these generate a subgroup of finite index in $\mathbb{Z}^n$. So the sums of the $e_i$ with integer coefficients have finite index in $\mathcal{O}_K$, and only finitely many denominators are possible. Chapter 2 makes this into an algorithm, with the determinant of the matrix $(\operatorname{Tr}(e_ie_j))$ as the measure.
 
 ::: corollary cor:nfld-ideal-rank (Ideals are free of rank $n$)
@@ -34,6 +40,9 @@ Let $I$ be a nonzero ideal of $\mathcal{O}_K$. Then $I$ is a free abelian group 
 
 ::: proof
 By @prop:nfld-fractions the ideal $I$ contains a positive integer $m$, so $m\mathcal{O}_K \subseteq I \subseteq \mathcal{O}_K$. As a subgroup of a free group of rank $n$, $I$ is free of a rank $r \leq n$. It contains $m\mathcal{O}_K$, which is free of rank $n$, so $r = n$. The quotient $\mathcal{O}_K/I$ is a quotient of $\mathcal{O}_K/m\mathcal{O}_K$, and this group is isomorphic to $(\mathbb{Z}/m\mathbb{Z})^n$, with $m^n$ elements.
+:::
+
+::: lean cor:nfld-ideal-rank
 :::
 
 ::: example ex:nfld-ideal-basis (A basis of an ideal)
@@ -52,6 +61,9 @@ For a quadratic field, $1, \omega$ is an integral basis, and so $\mathcal{O}_K =
 
 ::: definition def:nfld-power-basis (Power integral basis)
 A **power integral basis** of $K$ is an integral basis of the form $1, \alpha, \dots, \alpha^{n-1}$. It exists exactly when $\mathcal{O}_K = \mathbb{Z}[\alpha]$ for some $\alpha \in \mathcal{O}_K$. A field with such a basis is called monogenic.
+:::
+
+::: lean def:nfld-power-basis
 :::
 
 The two conditions agree for the following reason. If $\mathcal{O}_K = \mathbb{Z}[\alpha]$, then $\alpha$ generates $K$, and its minimal polynomial is monic of degree $n$ with integer coefficients. Division by it writes each element of $\mathbb{Z}[\alpha]$ with the powers up to $\alpha^{n-1}$.

@@ -1,7 +1,7 @@
 ---
 title: Những phạm trù nhỏ mà bạn viết ra được
 source: content/F6-category-theory/01-categories/03-cat-small.md
-source_hash: "546286e6"
+source_hash: "c85ee9e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ Gói `fincat` dựng $\mathsf{B}M$ từ bảng của một vị nhóm có các p
 2. lấy cấu xạ đồng nhất là phần tử đơn vị $e$ của $M$
 3. lấy $g \circ f$ là tích $g f$, theo bảng
 4. kiểm tra các tiên đề bằng @alg:cat-check, thuật toán này kiểm tra rằng bảng là một vị nhóm
+:::
+
+::: lean alg:cat-monoid
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=monoid
@@ -108,6 +111,9 @@ Gói dựng phạm trù của một tiền thứ tự hữu hạn từ quan hệ
 2. với mỗi $x$, lấy cấu xạ đồng nhất là cấu xạ của $x \le x$, hoặc báo rằng $\le$ không phản xạ
 3. với mỗi cặp cấu xạ $x \le y$ và $y \le z$
 4. | lấy cấu xạ hợp thành là cấu xạ của $x \le z$, hoặc báo rằng $\le$ không bắc cầu
+:::
+
+::: lean alg:cat-poset
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=poset

@@ -10,10 +10,16 @@ $$ I[k] = \frac{1}{N} \lvert X[k] \rvert^2 , \qquad 0 \le k \le \tfrac N2 . $$
 The numbers $I[k]$ are its [ordinates]{.idx}.
 :::
 
+::: lean def:fftp-periodogram
+:::
+
 With the factor $\frac1N$ the size of $I[k]$ for noise does not depend on $N$. Let the $x[n]$ be white noise with the variance $\sigma^2$. Then $\mathbb{E}\, \lvert X[k] \rvert^2 = \sum_{n, m} \mathbb{E}(x[n]\, x[m])\, e^{-2\pi i k(n - m)/N} = N\sigma^2$, because only the terms with $n = m$ remain. So $\mathbb{E}\, I[k] = \sigma^2$ at every bin. For the law of $I[k]$ we need more than the variance. We take [Gaussian white noise]{.idx}: the $x[n]$ are independent with the law $\mathcal{N}(0, \sigma^2)$.
 
 ::: lemma lem:fftp-rotation (Rotated normal vectors)
 Let $Z = (Z_1, \dots, Z_N)$ have independent standard normal entries, and let $Q$ be an orthogonal $N \times N$ matrix. Then the entries of $QZ$ are again independent and standard normal.
+:::
+
+::: lean lem:fftp-rotation
 :::
 
 You prove this in @exr:fftp-rotation. The reason is that the joint density depends only on the distance from the origin.

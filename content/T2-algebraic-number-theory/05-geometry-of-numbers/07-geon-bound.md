@@ -21,6 +21,9 @@ $$ t^n = n!\,\Bigl( \frac4\pi \Bigr)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operat
 The body is compact, convex and symmetric. By @cor:geon-compact it contains $j_K(\alpha)$ for some $\alpha \neq 0$ in $\mathfrak{a}$. By @eq:geon-norm and part 2 of @lem:geon-volume, $\lvert\operatorname{N}(\alpha)\rvert \leq (t/n)^n = t^n/n^n$, and this is $M_K\operatorname{N}\mathfrak{a}$.
 :::
 
+::: lean thm:geon-small-element
+:::
+
 The quotient $\lvert\operatorname{N}(\alpha)\rvert/\operatorname{N}\mathfrak{a}$ is a positive integer. So the theorem says that this integer can be made at most $\lfloor M_K \rfloor$, for all ideals of $K$ with one bound. This is what Chapter 6 needs for the class group.
 
 ::: algorithm alg:geon-bound (The Minkowski bound)
@@ -40,6 +43,9 @@ func Bound(n, r2 int, d int64) float64 {
     return m
 }
 ```
+:::
+
+::: lean alg:geon-bound
 :::
 
 | $K$ | $n$ | $r_2$ | $d_K$ | $M_K$ |
@@ -72,6 +78,9 @@ Let $v, w$ be a basis of a lattice $\Lambda$ in $\mathbb{C} = \mathbb{R}^2$ with
 Let $a, b$ be integers, not both $0$. Then
 $$ \lvert av + bw \rvert^2 = a^2\lvert v \rvert^2 + 2ab\operatorname{Re}(v\bar w) + b^2\lvert w \rvert^2 \geq (a^2 - \lvert ab \rvert + b^2)\lvert v \rvert^2 , $$
 and $a^2 - \lvert ab \rvert + b^2$ is a positive integer, since it is at least $\frac12(a^2 + b^2) > 0$.
+:::
+
+::: lean lem:geon-reduced
 :::
 
 ::: algorithm alg:geon-short (A shortest element of an ideal) {lean="none: the input is the Hermite normal form of an ideal, which Mathlib does not have"}
@@ -124,6 +133,9 @@ $$ \frac{a_{n+1}}{a_n} = \frac\pi4\Bigl( 1 + \frac1n \Bigr)^{2n} \geq \frac\pi4 
 because $(1 + \frac1n)^n \geq 1 + n \cdot \frac1n = 2$. So $a_n \geq \frac\pi4\pi^{n-1} = \frac{\pi^n}{4}$.
 
 For $n \geq 2$ this is at least $\frac{\pi^2}{4} = 2.46\ldots > 1$. So $d_K \neq \pm1$, and some prime $p$ divides $d_K$. By @thm:ramk-discriminant it is ramified in $K$.
+:::
+
+::: lean thm:geon-ramified-prime
 :::
 
 So $\mathbb{Q}$ has no unramified extension except itself. The reason is geometric. If $\lvert d_K \rvert$ were $1$ for some $n \geq 2$, then the lattice $j_K(\mathcal{O}_K)$ would have so small a covolume that an integer of $K$ other than $0$ had a norm between $-1$ and $1$.

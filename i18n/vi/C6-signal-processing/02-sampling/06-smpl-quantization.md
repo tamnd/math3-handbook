@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các mẫu"
 source: content/C6-signal-processing/02-sampling/06-smpl-quantization.md
-source_hash: "20819286"
+source_hash: "419790ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Máy tính lưu một mẫu bằng hữu hạn bit. Với $16$ bit có $2^{16} =
 
 ::: definition def:smpl-quantizer (Bộ lượng tử hóa đều)
 Cho $\Delta > 0$. **Bộ lượng tử hóa đều** với bước $\Delta$ là hàm $Q(x) = \Delta \lfloor \frac x\Delta + \frac12 \rfloor$, đưa $x$ đến bội gần nhất của $\Delta$. **Sai số lượng tử hóa** của $x$ là $Q(x) - x$. Một bộ lượng tử hóa $B$ bit có $2^B$ giá trị, nên nó phủ một dải có độ dài $2^B \Delta$.
+:::
+
+::: lean def:smpl-quantizer
 :::
 
 Theo định nghĩa của phần nguyên, $-\frac\Delta2 < Q(x) - x \le \frac\Delta2$. Một giá trị nằm chính giữa hai bội liền nhau được làm tròn lên. Ta luôn giả sử rằng đầu vào nằm trong dải của $2^B$ giá trị. @fig:smpl-quantizer cho thấy đường bậc thang và sai số.
@@ -32,6 +35,9 @@ trong đó hai con số được làm tròn đến hai chữ số thập phân.
 Trung bình bình phương của một sin có biên độ $A$ là $\frac{A^2}{2}$, ở đây là $\frac{4^{B-1} \Delta^2}{2} = \frac{4^B \Delta^2}{8}$. Trung bình bình phương của sai số là $\frac1\Delta \int_{-\Delta/2}^{\Delta/2} e^2 \, de = \frac{\Delta^2}{12}$. Thương của chúng là $\frac{12}{8} \cdot 4^B$. Cuối cùng, $10 \log_{10} 4 = 6.0206$ và $10 \log_{10} \frac32 = 1.7609$.
 :::
 
+::: lean prop:smpl-quantization-snr
+:::
+
 Tỉ số trong @eq:smpl-snr là tỉ số tín hiệu trên nhiễu. Thêm một bit thì bước giảm một nửa và tỉ số tăng $6.02$ dB. Với $16$ bit, tỉ số là $98.09$ dB. Với $8$ bit, nó là $49.93$ dB, còn chương trình của chúng tôi đo được $50.02$ dB.
 
 ::: example ex:smpl-quiet-tone (Một âm nhỏ)
@@ -44,6 +50,9 @@ Cách sửa thật bất ngờ: hãy cộng thêm nhiễu trước khi làm trò
 
 ::: definition def:smpl-dither (Nhiễu rung)
 Cho $D$ là một số ngẫu nhiên có phân phối đều trên $[-\frac\Delta2, \frac\Delta2)$ và độc lập với đầu vào $X$. Bộ lượng tử hóa có trừ **nhiễu rung** (dither) cho đầu ra $Y = Q(X + D) - D$.
+:::
+
+::: lean def:smpl-dither
 :::
 
 Trong thực hành, $D$ đến từ một bộ sinh số ngẫu nhiên, và bên nhận chạy cùng bộ sinh đó với cùng hạt giống.

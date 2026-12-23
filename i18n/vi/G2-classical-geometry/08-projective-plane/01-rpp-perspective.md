@@ -1,7 +1,7 @@
 ---
 title: Hình vẽ phối cảnh
 source: content/G2-classical-geometry/08-projective-plane/01-rpp-perspective.md
-source_hash: "81daa2a9"
+source_hash: "05c861fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Ta thêm các điểm tụ vào chính mặt phẳng. Nhắc lại từ @sec:hax
 
 ::: definition def:rpp-point-at-infinity (Điểm ở vô cực)
 Cho $A$ là một mặt phẳng afin. Một **điểm ở vô cực** của $A$ là một lớp các đường thẳng song song của $A$. **Đường thẳng ở vô cực** là tập mọi điểm ở vô cực. Mặt phẳng mở rộng $\bar{A}$ có các điểm là các điểm của $A$ và các điểm ở vô cực. Các đường thẳng của nó là đường thẳng ở vô cực và, với mỗi đường thẳng $\ell$ của $A$, tập $\bar{\ell}$ gồm các điểm của $\ell$ cùng với lớp của $\ell$.
+:::
+
+::: lean def:rpp-point-at-infinity
 :::
 
 Hai đường thẳng $\bar{\ell}$ và $\bar{m}$ trước đây song song nay gặp nhau tại điểm chung ở vô cực của chúng. Hai đường thẳng đã gặp nhau tại một điểm của $A$ thuộc các lớp khác nhau, nên chúng vẫn gặp nhau tại đúng một điểm. Mỗi đường thẳng $\bar{\ell}$ gặp đường thẳng ở vô cực tại lớp của $\ell$. Trong $\bar{A}$, hai đường thẳng phân biệt bất kỳ gặp nhau tại đúng một điểm. Ta chứng minh điều này bằng các tiên đề trong @thm:rpp-affine-completion.

@@ -1,7 +1,7 @@
 ---
 title: "Phức kép"
 source: content/A10-homological-algebra/01-chain-complexes/08-chcx-double.md
-source_hash: "416d5398"
+source_hash: "bf5b546a"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Các bài kiểm thử của gói dựng $1000$ tích tensor ngẫu nhiên và k
 
 Định lý sau đây gánh phần lớn các phép so sánh trong cuốn sách này. Nó nói rằng các hàng khớp là đủ, dù các cột là gì đi nữa.
 
-::: theorem thm:chcx-acyclic-rows (Các hàng acyclic)
+::: theorem thm:chcx-acyclic-rows (Các hàng acyclic) {lean="none: phát biểu dùng tính acyclic của phức toàn phần của một phức kép có các hàng acyclic, mà Mathlib không có"}
 Cho $C$ là một phức kép trong một phạm trù abel, và giả sử có $p_0$ và $q_0$ sao cho $C^{p,q} = 0$ với $p < p_0$ và với $q < q_0$. Nếu mọi hàng $C^{\bullet, q}$ là khớp, thì $\operatorname{Tot}(C)$ là acyclic. Điều tương tự đúng nếu mọi cột $C^{p, \bullet}$ là khớp.
 :::
 
@@ -74,7 +74,7 @@ Trong cột đầu tiên, tính khớp của một hàng nói rằng $d_I$ là �
 
 Ta biến định lý này thành một phép so sánh. Để làm vậy, ta đặt một cấu xạ phức vào một phức duy nhất, phức này khớp khi cấu xạ là một tựa đẳng cấu.
 
-::: lemma lem:chcx-row-cone (Một cấu xạ như một phức)
+::: lemma lem:chcx-row-cone (Một cấu xạ như một phức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f\colon A \to B$ là một cấu xạ phức trong một phạm trù abel. Cho $E^i = A^{i+1} \oplus B^i$ với $d(a, b) = (-da, fa + db)$. Khi đó $E$ là một phức, và $E$ là acyclic đúng khi $f$ là một tựa đẳng cấu.
 :::
 
@@ -88,7 +88,7 @@ Ngược lại, cho $f$ là một tựa đẳng cấu và $d(a, b) = 0$. Khi đ�
 
 Chương 2 nghiên cứu phức này dưới tên gọi nón của $f$.
 
-::: corollary cor:chcx-rows-qis (Tựa đẳng cấu trên các hàng)
+::: corollary cor:chcx-rows-qis (Tựa đẳng cấu trên các hàng) {lean="none: chứng minh cần tính acyclic của phức toàn phần của một phức kép có các hàng acyclic, mà Mathlib không có"}
 Cho $f\colon C \to C'$ là một cấu xạ giữa các phức kép thỏa giả thiết về các số không trong @thm:chcx-acyclic-rows. Nếu $f$ là một tựa đẳng cấu trên mỗi hàng, thì $\operatorname{Tot}(f)$ là một tựa đẳng cấu. Điều tương tự đúng cho các cột.
 :::
 

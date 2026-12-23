@@ -8,6 +8,9 @@ A Möbius map that sends the unit circle to a line sends the disc to a half-plan
 Let $\mathbb{U} = \{ z \in \mathbb{C} : \operatorname{Im} z > 0 \}$ and let $\psi(z) = i (1 + z)/(1 - z)$. The **half-plane model** is $\mathbb{U}$ with the distance $d(\psi z, \psi w) = d(z, w)$ of $\mathbb{D}$ and with the images of the lines of $\mathbb{D}$ as its lines.
 :::
 
+::: lean def:pdh-half-plane
+:::
+
 We call $\psi$ the Cayley map. The ideal points of $\mathbb{U}$ are the real numbers and the point $\infty$.
 
 ::: proposition prop:pdh-cayley-map (The Cayley map) {lean="none: this library has not stated it yet"}

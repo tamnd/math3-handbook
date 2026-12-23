@@ -1,7 +1,7 @@
 ---
 title: Tổng của chuỗi
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "84e7a146"
+source_hash: "f9b0d498"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,9 +24,12 @@ Với mỗi $N \ge 1$ và $z \in C_N^*$, $|\cot \pi z| \le \coth \frac{\pi}{2} <
 Trên các cạnh thẳng đứng $z = \pm (N + \frac12) + iy$. Hàm côtang có chu kỳ $\pi$ và $\cot(w + \frac{\pi}{2}) = -\tan w$, nên $\cot \pi z = -\tan(i\pi y) = -i \tanh \pi y$, có môđun nhỏ hơn $1$. Trên các cạnh nằm ngang $z = x + iy$ với $|y| = N + \frac12 \ge \frac12$. Với $q = e^{2\pi i z}$ ta có $\cot \pi z = i \frac{q + 1}{q - 1}$ và $|q| = e^{-2\pi y}$. Với $y \ge \frac12$, $|q| \le e^{-\pi}$ và $|\cot \pi z| \le \frac{1 + e^{-\pi}}{1 - e^{-\pi}} = \coth \frac{\pi}{2}$. Với $y \le -\frac12$, cùng cận đó suy ra khi thay $q$ bằng $1/q$.
 :::
 
+::: lean lem:res-cot-bound
+:::
+
 ## Tổng của hàm hữu tỉ
 
-::: theorem thm:res-series-sum (Tính tổng bằng thặng dư) {lean="none: rests on thm:res-residue-theorem"}
+::: theorem thm:res-series-sum (Tính tổng bằng thặng dư) {lean="none: dựa trên thm:res-residue-theorem"}
 Cho $f = P/Q$ là một hàm hữu tỉ với $\deg Q \ge \deg P + 2$, và cho $a_1, \dots, a_k$ là các cực điểm của nó. Khi đó
 $$ \sum_{n \in \mathbb{Z}, \, n \ne a_j} f(n) = -\sum_{j=1}^{k} \operatorname{Res}\big( \pi \cot(\pi z) f(z), a_j \big) , $$ {#eq:res-series-sum}
 trong đó tổng ở vế trái chạy trên các số nguyên không phải là cực điểm của $f$, và hội tụ tuyệt đối.

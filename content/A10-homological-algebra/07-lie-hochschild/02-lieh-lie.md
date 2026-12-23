@@ -41,7 +41,7 @@ The trivial module $k$ gives the *augmentation* $\varepsilon\colon U(\mathfrak{g
 
 The relation $yx = xy - [x, y]$ puts each product in order, at the price of a shorter product. So the ordered products span. The next theorem says that there are no other relations.
 
-::: theorem thm:lieh-pbw (Poincaré, Birkhoff and Witt)
+::: theorem thm:lieh-pbw (Poincaré, Birkhoff and Witt) {lean="none: the proof needs the Poincaré Birkhoff Witt theorem, which Mathlib does not have"}
 Let $x_1, \dots, x_n$ be a basis of $\mathfrak{g}$. Then the products $x_1^{a_1}x_2^{a_2} \cdots x_n^{a_n}$ with $a_i \geq 0$ are a basis of $U(\mathfrak{g})$.
 :::
 

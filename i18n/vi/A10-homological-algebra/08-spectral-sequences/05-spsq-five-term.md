@@ -1,7 +1,7 @@
 ---
 title: "Góc thấp nói gì"
 source: content/A10-homological-algebra/08-spectral-sequences/05-spsq-five-term.md
-source_hash: "45e4c263"
+source_hash: "09b71348"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ của một vi phân $d_r$, nếu từ trang $r$ trở đi không vi phân nào 
 
 ## Năm số hạng
 
-::: theorem thm:spsq-five-term (Dãy khớp năm số hạng)
+::: theorem thm:spsq-five-term (Dãy khớp năm số hạng) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $E_2^{p,q} \Rightarrow H^{p+q}$ ở góc phần tư thứ nhất. Dãy
 $$ 0 \to E_2^{1,0} \to H^1 \to E_2^{0,1} \xrightarrow{\ d_2\ } E_2^{2,0} \to H^2 $$ {#eq:spsq-five-term}
 là khớp. Các cấu xạ khác $d_2$ là các cấu xạ cạnh.
@@ -32,7 +32,7 @@ Góc thấp của trang $2$. Bậc toàn phần $1$ có hai vị trí, và $d_2$
 
 ## Hai hàng
 
-::: proposition prop:spsq-two-rows (Hai hàng)
+::: proposition prop:spsq-two-rows (Hai hàng) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $E_2^{p,q} \Rightarrow H^{p+q}$ ở góc phần tư thứ nhất, và cho $s \geq 1$ sao cho $E_2^{p,q} = 0$ với $q \notin \{0, s\}$. Khi đó có một dãy khớp dài
 $$ \cdots \to E_2^{n,0} \to H^n \to E_2^{n-s,s} \xrightarrow{\ d_{s+1}\ } E_2^{n+1,0} \to H^{n+1} \to \cdots . $$ {#eq:spsq-two-rows}
 :::
@@ -61,7 +61,7 @@ Vậy một giới hạn đã biết, ở đây là $0$ ở mọi bậc dương,
 
 ## Hai cột, và một phép đếm
 
-::: proposition prop:spsq-two-columns (Hai cột)
+::: proposition prop:spsq-two-columns (Hai cột) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $E_2^{p,q} \Rightarrow H^{p+q}$ là một dãy phổ với $E_2^{p,q} = 0$ với $p \notin \{0, 1\}$. Với mọi $n$ có một dãy khớp
 $$ 0 \to E_2^{1,n-1} \to H^n \to E_2^{0,n} \to 0 . $$ {#eq:spsq-two-columns}
 :::

@@ -10,6 +10,9 @@ $$ (x * h)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] . $$ {#eq:ltis-convolution
 If the condition fails for some $n$, we say that $x * h$ does not exist.
 :::
 
+::: lean def:ltis-convolution
+:::
+
 A system of the form $x \mapsto x * h$ is called a [filter]{.idx}, and $h$ is its impulse response. A filter is LTI on every space of signals on which the sums converge.
 
 In @fig:ltis-impulse the output is a sum of shifted copies of $h$. We can also compute one output value at a time. Write $h$ backward, put its origin at the time $n$, multiply it with the input sample by sample, and add. For the next output value, move the reversed response one step to the right (@fig:ltis-convolution).
@@ -42,6 +45,9 @@ Let $1 \le p \le \infty$, $g, h \in \ell^1$ and $x \in \ell^p$.
 (d) By (a) with $p = 1$, $g * h \in \ell^1$. For each $n$ both sides are the double sum $\sum_{j, k} g[j]\, h[k]\, x[n-j-k]$, added in two different orders. The sum of the sizes is at most $\lVert g \rVert_1 \lVert h \rVert_1 \lVert x \rVert_\infty$. So @thm:fub-fubini for the counting measure allows both orders.
 :::
 
+::: lean prop:ltis-convolution-rules
+:::
+
 Part (a) is @prop:lsp-young-convolution with sums. By (d), two filters one after the other are one filter with the impulse response $g * h$, and by (b) their order does not matter.
 
 ::: pitfall pit:ltis-associativity (Three signals that do not associate)
@@ -54,6 +60,9 @@ The average of three neighbors needs the sample $x[n+1]$ at the time $n$. While 
 
 ::: definition def:ltis-causal (Causal systems, finite and infinite responses)
 A **causal system** is a system $T$ such that for each $n$, $(Tx)[n] = (Tz)[n]$ whenever $x[k] = z[k]$ for all $k \le n$. A filter has a **finite impulse response** (FIR) if its $h$ is a finite signal, and an **infinite impulse response** (IIR) otherwise. The numbers $h[k]$ of an FIR filter are its [taps]{.idx}.
+:::
+
+::: lean def:ltis-causal
 :::
 
 A filter is causal if and only if $h[n] = 0$ for all $n < 0$. Then only the $k \le n$ count in @eq:ltis-convolution. Conversely, for $n < 0$ the signals $\delta$ and $0$ agree at all times $k \le n$, so a causal system has $h[n] = 0$. A causal FIR filter of [order]{.idx} $M$ has the $M + 1$ taps $h[0], \dots, h[M]$. Every FIR filter becomes causal when we delay it enough: $\frac13(x[n] + x[n-1] + x[n-2])$ is the average of three, one step later.

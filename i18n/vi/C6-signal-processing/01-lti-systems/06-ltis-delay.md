@@ -1,7 +1,7 @@
 ---
 title: "Độ lợi, pha và độ trễ"
 source: content/C6-signal-processing/01-lti-systems/06-ltis-delay.md
-source_hash: "20e3a4f1"
+source_hash: "acab7c77"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ Lấy hai âm có các tần số gần nhau $\omega_0 \pm \varepsilon$. Tổng 
 ::: definition def:ltis-group-delay (Trễ nhóm)
 Cho $\sum_n \lvert n\, h[n] \rvert < \infty$ và $\hat h(\omega) \ne 0$. **Trễ nhóm** của bộ lọc $h$ tại $\omega$ là
 $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} = \operatorname{Re} \frac{\sum_n n\, h[n]\, e^{-in\omega}}{\hat h(\omega)} . $$ {#eq:ltis-group-delay}
+:::
+
+::: lean def:ltis-group-delay
 :::
 
 Điều kiện trên $h$ cho phép ta đạo hàm chuỗi theo từng số hạng, và điều đó cho dạng thứ hai. Ở gần $\omega$ ta có $\hat h = g\, e^{i\theta}$ với $g > 0$ và $\theta$ khả vi. Khi đó $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$. Vậy $\tau = -\theta'$, và phần ảo bằng $0$ đúng khi $g'(\omega) = 0$.

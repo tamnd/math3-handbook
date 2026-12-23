@@ -27,6 +27,9 @@ $$ \frac{(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}X^{\mathsf T
 therefore has the law $F(p, n - p)$, and $\boldsymbol{\beta} \in E_\alpha$ exactly when it is at most $F_{p, n-p, \alpha}$. For $C\boldsymbol{\beta}$, use $C\hat{\boldsymbol{\beta}} - C\boldsymbol{\beta} \sim \mathcal{N}_q(\mathbf{0}, \sigma^2M)$ in the same way.
 :::
 
+::: lean prop:nlm-ellipsoid
+:::
+
 The ellipsoid is the set of the values $\mathbf{b}$ that the $F$ test of $H_0 : \boldsymbol{\beta} = \mathbf{b}$ does not reject, as in the duality of tests and confidence sets (@thm:hyt-duality). By @eq:nlm-split, it is also the set of the $\mathbf{b}$ with $\lVert\mathbf{y} - X\mathbf{b}\rVert^2 \le \operatorname{RSS}(1 + \frac{p}{n - p}F_{p, n-p, \alpha})$: the coefficient vectors whose fit is not much worse than the best one.
 
 Its shape comes from $X^{\mathsf T}X$. Let $\mathbf{u}_1, \dots, \mathbf{u}_p$ be orthonormal eigenvectors of $X^{\mathsf T}X$ with the eigenvalues $\lambda_1, \dots, \lambda_p$ (@cor:principal-axes). The axes of $E_\alpha$ point along the $\mathbf{u}_j$, and the half-length of axis $j$ is $\sqrt{p\,s^2F_{p, n-p, \alpha}/\lambda_j}$. Small eigenvalues give long axes: the data cannot tell apart the vectors $\mathbf{b}$ that differ along $\mathbf{u}_j$.
@@ -47,6 +50,9 @@ The interval $\{\mathbf{a}^{\mathsf T}\mathbf{b} : \mathbf{b} \in E_\alpha\}$ is
 Let $k = p\,s^2F_{p, n-p, \alpha}$ and $\mathbf{u} = \mathbf{b} - \hat{\boldsymbol{\beta}}$. On $\mathbb{R}^p$, $\langle\mathbf{v}, \mathbf{w}\rangle = \mathbf{v}^{\mathsf T}G^{-1}\mathbf{w}$ is an inner product, because $G^{-1} = X^{\mathsf T}X$ is positive definite. In it, $\mathbf{a}^{\mathsf T}\mathbf{u} = \langle G\mathbf{a}, \mathbf{u}\rangle$ and $\langle G\mathbf{a}, G\mathbf{a}\rangle = \mathbf{a}^{\mathsf T}G\mathbf{a}$. By the inequality of Cauchy and Schwarz (@thm:cauchy-schwarz),
 $$ |\mathbf{a}^{\mathsf T}\mathbf{u}| \le \sqrt{\mathbf{a}^{\mathsf T}G\mathbf{a}}\,\sqrt{\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u}} , $$
 with equality when $\mathbf{u}$ is a multiple of $G\mathbf{a}$. So the largest value of $\mathbf{a}^{\mathsf T}\mathbf{u}$ over $\mathbf{u}^{\mathsf T}G^{-1}\mathbf{u} \le k$ is $\sqrt{k\,\mathbf{a}^{\mathsf T}G\mathbf{a}}$, which proves the statement on the shadow. If $\boldsymbol{\beta} \in E_\alpha$, then $\mathbf{a}^{\mathsf T}\boldsymbol{\beta}$ lies in every shadow, so @eq:nlm-scheffe holds for all $\mathbf{a}$. Conversely, if @eq:nlm-scheffe holds for all $\mathbf{a}$, take $\mathbf{a} = G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$: then $\mathbf{a}^{\mathsf T}G\mathbf{a} = Q$ and $|\mathbf{a}^{\mathsf T}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})| = Q$, where $Q = (\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})^{\mathsf T}G^{-1}(\hat{\boldsymbol{\beta}} - \boldsymbol{\beta})$, so $Q \le \sqrt{kQ}$ and $Q \le k$. The two events are equal, and the first has the probability $1 - \alpha$ by @prop:nlm-ellipsoid.
+:::
+
+::: lean prop:nlm-scheffe-shadows
 :::
 
 The intervals hold for all $\mathbf{a}$, including the ones chosen after looking at the data. The price is the multiplier $\sqrt{p\,F_{p, n-p, \alpha}}$ in place of $t_{n-p, \alpha/2}$. If the combinations of interest lie in a subspace of dimension $d$, such as the $k - 1$ dimensional space of [[contrast|contrasts]] of $k$ group means, the same proof gives the multiplier $\sqrt{d\,F_{d, n-p, \alpha}}$. Henry Scheffé published this method for all contrasts in the analysis of variance in 1953 [@scheffe1953], and Chapter 11 uses it as the [[scheffe-method|Scheffé method]] (@thm:anova-scheffe).
@@ -83,6 +89,9 @@ is at least $1 - \alpha$.
 
 ::: proof
 Take $\mathbf{a} = (1, x)$ in @prop:nlm-scheffe-shadows with $p = 2$. Then $\mathbf{a}^{\mathsf T}G\mathbf{a} = q(x)$ by @prop:ols-mean-response. The event of @prop:nlm-scheffe-shadows has the probability $1 - \alpha$, and it implies the event of the band.
+:::
+
+::: lean prop:nlm-working-hotelling
 :::
 
 The set of all lines that stay inside the band is the set of all lines with $(\beta_0, \beta_1)$ in the ellipse, as @fig:nlm-working-hotelling shows for the spring. The **Working-Hotelling band** was given by Holbrook Working and Harold Hotelling in 1929 [@working1929].

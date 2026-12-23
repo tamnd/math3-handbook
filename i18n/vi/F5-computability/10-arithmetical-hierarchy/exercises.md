@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F5-computability/10-arithmetical-hierarchy/exercises.md
-source_hash: "1a7361fe"
+source_hash: "43334e73"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,7 @@ Hãy dùng gói Go `examples/F5/hier`.
 
 ::: exercise exr:ahier-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh rằng các mã `c : Nat.Partrec.Code` với `(c.eval 0).Dom` tạo thành một tập c.e. không tính được, bằng cách dùng `ComputablePred.halting_problem_re` và `ComputablePred.halting_problem`. Tập này nằm ở đâu trong phân cấp?
+:::
+
+::: lean exr:ahier-lean
 :::

@@ -92,6 +92,9 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 a quadratic in $u$ with the minimum at $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Its value there is $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Finally $\frac{2n-1}{n^2} < \frac{2}{n-1}$, because $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
+::: lean prop:pest-s2-mse
+:::
+
 With $n = 5$ and $\sigma^2 = 4$, the sample variance has the mean squared error $\frac{2 \cdot 16}{4} = 8$, and $\hat\sigma_5^2$ has $\frac{9 \cdot 16}{25} = 5.76$. The biased estimator is better by about 28 percent. It gives up a little bias, and in return its variance falls by the factor $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse shows the three errors for $n$ from 2 to 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}

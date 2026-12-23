@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng dài hơn"
 source: content/A10-homological-algebra/05-ext-tor/05-exto-yoneda.md
-source_hash: "9e54d4a8"
+source_hash: "1488ed4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một phần tử của $\operatorname{Ext}^2$ mô tả điều gì? Câu trả lời của Yoneda là một dãy khớp dài hơn [@yoneda1954].
 
-::: definition def:exto-yoneda (Mở rộng Yoneda)
+::: definition def:exto-yoneda (Mở rộng Yoneda) {lean="none: Mathlib không có các mở rộng Yoneda độ dài n"}
 Cho $n \geq 1$. Một **mở rộng Yoneda** có độ dài $n$ của $A$ bởi $B$ là một dãy khớp
 $$ X\colon \quad 0 \to B \to X_{n-1} \to \cdots \to X_1 \to X_0 \to A \to 0 . $$ {#eq:exto-yoneda}
 Một cấu xạ $X \to X'$ là một cấu xạ của các phức và là đồng nhất trên $A$ và $B$. Hai mở rộng có độ dài $n$ *tương đương* khi một chuỗi các cấu xạ, theo các chiều bất kỳ, nối chúng.
@@ -20,7 +20,7 @@ Với $n \geq 2$ các số hạng ở trong có thể khác nhau dù có một c
 
 Cắt $X$ thành các dãy khớp ngắn $0 \to K_{j+1} \to X_j \to K_j \to 0$ với $0 \leq j < n$, trong đó $K_0 = A$ và $K_n = B$. Mỗi dãy có một cấu xạ nối $\operatorname{Ext}^j(A, K_j) \to \operatorname{Ext}^{j+1}(A, K_{j+1})$. *Lớp* $c(X) \in \operatorname{Ext}^n(A, B)$ là ảnh của $1_A$ qua cả $n$ cấu xạ đó. Với $n = 1$ đây là @def:exto-class.
 
-::: lemma lem:exto-yoneda-class (Lớp của một mở rộng dài hơn)
+::: lemma lem:exto-yoneda-class (Lớp của một mở rộng dài hơn) {lean="none: phát biểu dùng các mở rộng Yoneda độ dài n, mà Mathlib không có"}
 Cho $P \to A$ là một giải thức xạ ảnh, và cho $\varphi\colon P \to X$ gồm các $\varphi_j\colon P_j \to X_j$ với $j < n$ và $\varphi_n\colon P_n \to B$, giao hoán với các vi phân và với các ánh xạ đến $A$. Khi đó $c(X) = \varepsilon_n[\varphi_n]$ với $\varepsilon_n = (-1)^{n(n+1)/2}$.
 :::
 
@@ -28,7 +28,7 @@ Cho $P \to A$ là một giải thức xạ ảnh, và cho $\varphi\colon P \to X
 Một $\varphi$ như vậy tồn tại theo @thm:resl-comparison. Cho $\bar\varphi_j\colon P_j \to K_j$ là hợp thành của $\varphi_j$ với $X_j \to K_j$. Khi đó $\bar\varphi_0 = \varepsilon$ và $\bar\varphi_n = \varphi_n$. Đối chu trình $\bar\varphi_j \in \operatorname{Hom}^j(P, K_j)$ nâng lên thành $\varphi_j \in \operatorname{Hom}^j(P, X_j)$, và $d(\varphi_j) = (-1)^{j+1}\varphi_jd = (-1)^{j+1}\bar\varphi_{j+1}$. Vậy cấu xạ nối gửi $[\bar\varphi_j]$ đến $(-1)^{j+1}[\bar\varphi_{j+1}]$. Tích của các dấu với $j = 0, \dots, n - 1$ là $\varepsilon_n$.
 :::
 
-::: theorem thm:exto-yoneda (Yoneda)
+::: theorem thm:exto-yoneda (Yoneda) {lean="none: phát biểu dùng các mở rộng Yoneda độ dài n, mà Mathlib không có"}
 Với $n \geq 1$ ánh xạ $X \mapsto c(X)$ là một song ánh từ các lớp tương đương của các mở rộng có độ dài $n$ của $A$ bởi $B$ đến $\operatorname{Ext}^n(A, B)$.
 :::
 
@@ -59,11 +59,11 @@ Dãy ghép của hai dãy khớp ngắn. Hợp thành có màu qua $B$ nối ch�
 Các giải thức cho một tích thứ hai. Cho $P \to A$ và $Q \to B$ là các giải thức xạ ảnh. Theo @thm:exto-ext-balance và @cor:resl-complex-projective
 $$ \operatorname{Ext}^p(A, B) = \operatorname{Hom}_{\mathsf{K}}(P, B[p]) \cong \operatorname{Hom}_{\mathsf{K}}(P, Q[p]), \qquad \operatorname{Ext}^q(B, C) = \operatorname{Hom}_{\mathsf{K}}(Q, C[q]) . $$ {#eq:exto-product-groups}
 
-::: definition def:exto-yoneda-product (Tích Yoneda)
+::: definition def:exto-yoneda-product (Tích Yoneda) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $\alpha \in \operatorname{Ext}^p(A, B)$ và $\beta \in \operatorname{Ext}^q(B, C)$, với $\tilde\alpha\colon P \to Q[p]$ trên $\alpha$. **Tích Yoneda** $\beta\alpha \in \operatorname{Ext}^{p+q}(A, C)$ là lớp của $\beta[p]\,\tilde\alpha\colon P \to Q[p] \to C[p + q]$.
 :::
 
-::: proposition prop:exto-yoneda-product (Các tính chất của tích Yoneda)
+::: proposition prop:exto-yoneda-product (Các tính chất của tích Yoneda) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Tích là cộng tính theo cả hai nhân tử và kết hợp, và $1_A$ và $1_B$ là trung hòa.
 2. Với các mở rộng $X$ của $A$ bởi $B$ và $Y$ của $B$ bởi $C$ ta có $c(Y \circ X) = c(Y)\,c(X)$, không có dấu.
 :::

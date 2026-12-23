@@ -8,8 +8,14 @@ Two processes on one probability space can agree in a weak sense, at each fixed 
 Let $X = (X_t)_{t \in T}$ and $Y = (Y_t)_{t \in T}$ be processes on one probability space with values in the same space. If $\mathbb{P}(X_t = Y_t) = 1$ for each $t \in T$, then $Y$ is a **modification of a process** $X$, also called a version of it.
 :::
 
+::: lean def:bmc-modification
+:::
+
 ::: definition def:bmc-indistinguishable (Indistinguishable processes)
 The processes $X$ and $Y$ are **indistinguishable** if there is an event $\Omega_0$ with $\mathbb{P}(\Omega_0) = 1$ such that $X_t(\omega) = Y_t(\omega)$ for all $\omega \in \Omega_0$ and all $t \in T$.
+:::
+
+::: lean def:bmc-indistinguishable
 :::
 
 In the first definition the null set $\{X_t \ne Y_t\}$ may depend on $t$. In the second, one null set serves for all times. We ask for an event $\Omega_0$, since the set $\{X_t = Y_t \text{ for all } t\}$ need not be an event when $T$ is uncountable.
@@ -33,6 +39,9 @@ Let $X$ and $Y$ be real processes on $[0, \infty)$, and let $Y$ be a modificatio
 ::: proof
 Let $\Omega_0$ be an event of probability $1$ on which three things hold: the path of $X$ is right-continuous, the path of $Y$ is right-continuous, and $X_q = Y_q$ for all rational $q \ge 0$. The last condition is a countable intersection of events of probability $1$, so such an event exists. Let $\omega \in \Omega_0$ and $t \ge 0$. Choose rational $q_n > t$ with $q_n \to t$. Then
 $$ X_t(\omega) = \lim_n X_{q_n}(\omega) = \lim_n Y_{q_n}(\omega) = Y_t(\omega) . $$
+:::
+
+::: lean prop:bmc-indistinguishable
 :::
 
 The same proof works on $[0, 1]^d$ for processes with continuous paths, since the rational points are dense. So a process has at most one continuous modification, up to indistinguishability. It remains to find one.

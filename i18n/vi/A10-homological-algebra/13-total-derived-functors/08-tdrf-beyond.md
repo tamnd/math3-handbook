@@ -1,7 +1,7 @@
 ---
 title: "Một phạm trù dẫn xuất quên đi điều gì"
 source: content/A10-homological-algebra/13-total-derived-functors/08-tdrf-beyond.md
-source_hash: "92cef9dc"
+source_hash: "dd067d64"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,13 +30,13 @@ Trên mỗi cung, $\varepsilon$ là $0$ vì một lý do, cụ thể là một �
 
 Thông tin vẫn còn trong các phức $\operatorname{Hom}^\bullet(A, B)$. Một *phạm trù dg* $\mathcal{C}$ có các vật, một phức $\operatorname{Hom}_{\mathcal{C}}(A, B)$ với mỗi hai vật, và các phép hợp thành có tính kết hợp là các cấu xạ phức $\operatorname{Hom}_{\mathcal{C}}(B, C) \otimes \operatorname{Hom}_{\mathcal{C}}(A, B) \to \operatorname{Hom}_{\mathcal{C}}(A, C)$, cùng với các cấu xạ đồng nhất. Phạm trù đồng luân $H^0(\mathcal{C})$ của nó có cùng các vật và có các nhóm $H^0(\operatorname{Hom}_{\mathcal{C}}(A, B))$ làm các cấu xạ. Nếu $\mathcal{C}$ có các phép dịch chuyển và các nón, thì $H^0(\mathcal{C})$ là một phạm trù tam giác.
 
-::: definition def:tdrf-enhancement (Nâng cấp)
+::: definition def:tdrf-enhancement (Nâng cấp) {lean="none: Mathlib không có các phạm trù dg và các nâng cấp của chúng"}
 Một **nâng cấp dg** của một phạm trù tam giác $\mathcal{T}$ là một phạm trù dg $\mathcal{C}$ có các phép dịch chuyển và các nón, cùng với một tương đương $H^0(\mathcal{C}) \simeq \mathcal{T}$ của các phạm trù tam giác.
 :::
 
 Chẳng hạn, lấy các phức $R$-môđun K-nội xạ, với các phức $\operatorname{Hom}^\bullet_R$ giữa chúng. Theo @thm:dcat-unbounded, chúng là một nâng cấp của $\mathsf{D}(R)$. Trong một nâng cấp, nón là một hàm tử trên các cấu xạ đóng bậc $0$, và phép dán thực hiện được khi ta giữ lại các đồng luân [@keller2006].
 
-::: theorem thm:tdrf-lunts-orlov (Lunts và Orlov)
+::: theorem thm:tdrf-lunts-orlov (Lunts và Orlov) {lean="none: phát biểu dùng các phạm trù dg và các nâng cấp của chúng, mà Mathlib không có"}
 Cho $k$ là một trường. Phạm trù dẫn xuất $\mathsf{D}(A)$ của một $k$-đại số $A$ có một nâng cấp $k$-tuyến tính, và nó là duy nhất sai khác tựa tương đương. Với một lược đồ tựa xạ ảnh $X$ trên $k$, điều tương tự đúng với phạm trù dẫn xuất của các bó tựa mạch lạc, với các phức hoàn hảo của nó, và với phạm trù dẫn xuất bị chặn của các bó mạch lạc.
 :::
 

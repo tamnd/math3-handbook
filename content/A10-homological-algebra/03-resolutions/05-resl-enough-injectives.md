@@ -10,7 +10,7 @@ Let $x \in X$ and let $E$ be an abelian group. The skyscraper sheaf $x_\ast E$ (
 $$ \operatorname{Hom}(\mathcal{F}, x_\ast E) \cong \operatorname{Hom}(\mathcal{F}_x, E) . $$ {#eq:resl-skyscraper-adjoint}
 Indeed, a morphism $\mathcal{F} \to x_\ast E$ is a family of homomorphisms $\mathcal{F}(U) \to E$, one for each open $U \ni x$, that agree with the restrictions. Such a family is one homomorphism from the stalk $\mathcal{F}_x$, by the universal property of the stalk (@def:shv-stalk). So $x_\ast$ is right adjoint to the stalk functor, and the stalk functor is exact (@thm:shv-abelian).
 
-::: theorem thm:resl-sheaves (Sheaves have enough injectives)
+::: theorem thm:resl-sheaves (Sheaves have enough injectives) {lean="none: the statement uses the category of sheaves of abelian groups on a space as an abelian category with its derived functors, which Mathlib does not have"}
 Let $X$ be a topological space. Every sheaf of abelian groups on $X$ has a mono into an injective sheaf of the form $\prod_{x \in X} x_\ast E_x$ with divisible groups $E_x$.
 :::
 
@@ -32,7 +32,7 @@ The proof of @thm:resl-sheaves with $E_0 = E_1 = \mathbb{Q}$ gives the larger sh
 
 ## Too few projectives
 
-::: proposition prop:resl-no-projectives (Too few projective sheaves)
+::: proposition prop:resl-no-projectives (Too few projective sheaves) {lean="none: the statement uses the category of sheaves of abelian groups on a space as an abelian category with its derived functors, which Mathlib does not have"}
 The constant sheaf $\mathbb{Z}$ on the space $\mathbb{R}$ is not a quotient of a projective sheaf. So $\mathsf{Sh}(\mathbb{R}, \mathsf{Ab})$ does not have enough projectives.
 :::
 

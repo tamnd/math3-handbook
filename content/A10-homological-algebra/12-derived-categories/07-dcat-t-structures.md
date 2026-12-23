@@ -18,7 +18,7 @@ We write $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$. The **heart of a t-stru
 
 In $\mathsf{D}(\mathcal{A})$ take the complexes with $H^i = 0$ for $i > 0$, and those with $H^i = 0$ for $i < 1$. This is the *standard t-structure* (@exr:dcat-standard). The triangle in property 3 is the truncation triangle @eq:dcat-truncation, and the heart is $\mathcal{A}$ by @thm:dcat-embedding.
 
-::: theorem thm:dcat-heart (The heart is abelian)
+::: theorem thm:dcat-heart (The heart is abelian) {lean="none: Mathlib has no the heart of a t-structure as an abelian category"}
 Let $\mathcal{H}$ be the heart of a t-structure on $\mathcal{T}$. Then $\mathcal{H}$ is an abelian category. A sequence $0 \to A \to B \to C \to 0$ in $\mathcal{H}$ is exact exactly when $A \to B \to C$ are the first two morphisms of a distinguished triangle in $\mathcal{T}$.
 :::
 
@@ -28,7 +28,7 @@ This is a theorem of Beilinson, Bernstein and Deligne [@beilinsonbernsteindelign
 
 One triangulated category can have many t-structures. We change the standard one on $\mathsf{D}(\mathsf{Ab})$ in one degree. Every abelian group $G$ has the torsion subgroup $tG$, and $G/tG$ is torsion-free. There is no nonzero homomorphism from a torsion group to a torsion-free group.
 
-::: proposition prop:dcat-tilt (A tilted t-structure)
+::: proposition prop:dcat-tilt (A tilted t-structure) {lean="none: the statement uses the heart of a t-structure as an abelian category, which Mathlib does not have"}
 The following pair is a t-structure on $\mathsf{D}(\mathsf{Ab})$:
 
 - $\mathcal{T}^{\le 0}$ consists of the $X$ with $H^i(X) = 0$ for $i > 0$ and with a torsion group $H^0(X)$;

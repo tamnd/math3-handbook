@@ -18,12 +18,18 @@ $$ x^3 - 1 = (x - 1)(x - \omega)(x - \omega^2) = \lambda^3 \, t(t + 1)(t - \omeg
 Modulo $\lambda$ the last three factors are $t$, $t + 1$ and $t - 1$, and one of them is $0$. So $\lambda^4$ divides $x^3 - 1$.
 :::
 
+::: lean lem:cyfd-cubes
+:::
+
 ::: lemma lem:cyfd-unit-three (Units modulo 3)
 If a unit $u$ of $\mathbb{Z}[\omega]$ is congruent to $1$ or $-1$ modulo $3$, then $u = 1$ or $u = -1$.
 :::
 
 ::: proof
 We have $\omega - 1 = -\lambda$ and $\omega^2 - 1 = -\lambda(1 + \omega)$, and both have $v = 1$. The numbers $\omega + 1 = -\omega^2$ and $\omega^2 + 1 = -\omega$ are units. None of them is divisible by $3$. The same is true for $-\omega$ and $-\omega^2$.
+:::
+
+::: lean lem:cyfd-unit-three
 :::
 
 ## The theorem
@@ -56,6 +62,9 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 The right side is divisible by $\lambda^3$, so by $3$. By @lem:cyfd-cubes $\pm1 \pm \varepsilon \equiv 0 \pmod 3$. So $\varepsilon = \pm1$ by @lem:cyfd-unit-three, and $\varepsilon = \varepsilon^3$. The new solution is $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$.
 
 *Case C: $\lambda \mid x$ or $\lambda \mid y$.* The equation is symmetric in $x$ and $y$, so let $\lambda \mid x$. Then $\lambda \nmid yz$, and $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$. By @lem:cyfd-cubes $\pm u \equiv \pm 1 \pmod 3$, so $u = \pm1$ and $u = u^3$. Hence $(uz)^3 + (-y)^3 = x^3$. This is a solution of the kind of case B, with the unit $1$. So case C is also impossible.
+:::
+
+::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

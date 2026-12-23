@@ -1,7 +1,7 @@
 ---
 title: "Định lý syzygy của Hilbert"
 source: content/A10-homological-algebra/05-ext-tor/08-exto-hilbert.md
-source_hash: "2482f5d4"
+source_hash: "94f8e3c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Cho $k$ là một trường và $S = k[x_1, \dots, x_n]$, với mỗi biến ở bậc $1$. Một $S$-môđun *phân bậc* là một môđun $M = \bigoplus_{j \in \mathbb{Z}} M_j$ với $x_iM_j \subseteq M_{j+1}$. Các đồng cấu của các môđun phân bậc giữ bậc. Môđun $S(-a)$ là $S$ với phần tử sinh ở bậc $a$, nên $S(-a)_j = S_{j-a}$. Đặt $\mathfrak{m} = (x_1, \dots, x_n)$, nên $k = S/\mathfrak{m}$.
 
-::: definition def:exto-graded-resolution (Giải thức tự do phân bậc)
+::: definition def:exto-graded-resolution (Giải thức tự do phân bậc) {lean="none: Mathlib không có các giải thức tự do phân bậc"}
 Một **giải thức tự do phân bậc** của một môđun phân bậc $M$ là một giải thức $F \to M$ bằng các đồng cấu của các môđun phân bậc, trong đó mỗi $F_i$ là một tổng trực tiếp của các môđun $S(-a)$. Nó *tối tiểu* khi $d(F_i) \subseteq \mathfrak{m}F_{i-1}$ với mọi $i \geq 1$.
 :::
 
 Cho $M$ là một môđun phân bậc hữu hạn sinh. Nếu $M = \mathfrak{m}M$, thì $M = 0$: một phần tử có bậc nhỏ nhất trong $M$ không thể nằm trong $\mathfrak{m}M$. Đây là dạng phân bậc của bổ đề Nakayama. Áp dụng nó cho $M/M'$, trong đó $M'$ sinh bởi các phần tử thuần nhất có các lớp lập thành một cơ sở của $M/\mathfrak{m}M$. Suy ra các phần tử này sinh ra $M$.
 
-::: proposition prop:exto-minimal-graded (Giải thức phân bậc tối tiểu và Tor)
+::: proposition prop:exto-minimal-graded (Giải thức phân bậc tối tiểu và Tor) {lean="none: phát biểu dùng các giải thức tự do phân bậc, mà Mathlib không có"}
 Cho $M$ là một $S$-môđun phân bậc hữu hạn sinh.
 
 1. $M$ có một giải thức tự do phân bậc tối tiểu $F$ với các $F_i$ hữu hạn sinh.
@@ -57,7 +57,7 @@ func (q Quotient) Betti(j int) []int {
 
 ## Định lý
 
-::: theorem thm:exto-hilbert-graded (Định lý syzygy phân bậc)
+::: theorem thm:exto-hilbert-graded (Định lý syzygy phân bậc) {lean="none: phát biểu dùng các giải thức tự do phân bậc, mà Mathlib không có"}
 Cho $M$ là một môđun phân bậc hữu hạn sinh trên $S = k[x_1, \dots, x_n]$. Mỗi giải thức tự do phân bậc tối tiểu $F$ của $M$ có $F_i = 0$ với $i > n$.
 :::
 
@@ -67,7 +67,7 @@ Phức Koszul không có số hạng ở bậc $-i$ với $i > n$. Vậy @eq:ext
 
 Với một môđun không có phân bậc, @thm:exto-polynomial-ring cho các giải thức xạ ảnh có độ dài không quá $n$. Để được các môđun tự do có hạng hữu hạn, ta làm cho môđun trở thành phân bậc với một biến nữa.
 
-::: theorem thm:exto-hilbert (Định lý syzygy của Hilbert)
+::: theorem thm:exto-hilbert (Định lý syzygy của Hilbert) {lean="none: chứng minh cần định lý syzygy của Hilbert, mà Mathlib không có"}
 Cho $N$ là một môđun hữu hạn sinh trên $S = k[x_1, \dots, x_n]$. Khi đó có một dãy khớp
 $$ 0 \to F_n \to \cdots \to F_1 \to F_0 \to N \to 0 $$
 với các $S$-môđun tự do hữu hạn sinh $F_i$. Đây là **định lý syzygy của Hilbert**.

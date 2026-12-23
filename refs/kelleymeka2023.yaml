@@ -1,0 +1,12 @@
+key: kelleymeka2023
+type: inproceedings
+authors: [Zander Kelley, Raghu Meka]
+title: "Strong bounds for 3-progressions"
+venue: "2023 IEEE 64th Annual Symposium on Foundations of Computer Science (FOCS)"
+publisher: IEEE
+year: 2023
+pages: 933-973
+doi: 10.1109/FOCS57990.2023.00059
+url: https://arxiv.org/abs/2302.05537
+open: true
+note: "An upper bound for sets without a progression of three terms that has the form of the bound of Behrend."

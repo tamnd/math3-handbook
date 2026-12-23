@@ -8,6 +8,9 @@ A program that halts on the members of a set and runs for ever on the other numb
 A set $A \subseteq \mathbb{N}$ is a **computably enumerable set**, or c.e. set, if $A = W_e$ for some $e$, that is, if $A$ is the domain of a partial computable function of one argument. A set $A \subseteq \mathbb{N}^k$ is c.e. if it is the domain of a partial computable function of $k$ arguments.
 :::
 
+::: lean def:cenum-ce
+:::
+
 Older books say recursively enumerable, or r.e. F2 used the word *listable set* for a set that a program can list, and @thm:cenum-equivalent-forms shows that this is the same notion. By the definition, $W_0, W_1, W_2, \dots$ is a list of all c.e. sets, each of them many times over. A program $P_e$ with $W_e = A$ answers "yes" on the members of $A$ and gives no answer on the others.
 
 Every decidable set is c.e. If a program computes the indicator function $\chi_A$, change it so that it loops when the answer is $0$. The new program halts exactly on $A$. Mathlib calls a c.e. predicate `REPred`.
@@ -19,6 +22,9 @@ For a set $A \subseteq \mathbb{N}$ the following are equivalent.
 2. $A$ is the range of a partial computable function.
 3. $A = \emptyset$, or $A$ is the range of a total computable function.
 4. $A = \{ x : \exists y \, R(x, y) \}$ for a decidable relation $R \subseteq \mathbb{N}^2$.
+:::
+
+::: lean thm:cenum-equivalent-forms
 :::
 
 Form 3 is a printing machine: a program that prints $f(0), f(1), f(2), \dots$ in turn prints exactly the members of $A$. It may print them in any order and many times. Form 4 says that each member has a witness $y$ that a program can check.
@@ -53,12 +59,18 @@ If $A$ and $B$ are c.e., then so are $A \cup B$ and $A \cap B$. If $f$ is total 
 Let $A = W_a$ and $B = W_b$. For $A \cap B$, run $P_a$ on $x$ and then $P_b$ on $x$. For $A \cup B$, run $P_a$ and $P_b$ on $x$ in turns, one step each, and halt as soon as one of the runs halts. For $f^{-1}(B)$, compute $f(x)$ and run $P_b$ on it. A reduction is such an $f$ (@def:rice-many-one).
 :::
 
+::: lean prop:cenum-union
+:::
+
 ::: proposition prop:cenum-projection (Projection)
 If $R \subseteq \mathbb{N}^2$ is c.e., then $\{ x : \exists y \, R(x, y) \}$ is c.e.
 :::
 
 ::: proof
 The proof of $1 \Rightarrow 4$ works for sets of pairs, so $R(x, y) \iff \exists s \, Q(x, y, s)$ for a decidable $Q$. Then $\exists y \, R(x, y) \iff \exists z \, Q(x, \pi_1(z), \pi_2(z))$, and the relation $Q(x, \pi_1(z), \pi_2(z))$ of $x$ and $z$ is decidable. Form 4 applies.
+:::
+
+::: lean prop:cenum-projection
 :::
 
 A search over a witness keeps a set c.e., while a search over all $y$ for a counterexample does not, as @sec:cenum-rice-shapiro shows. By @exr:murec-graph, the domain and the graph of a partial computable function are c.e. Conversely, a function with a c.e. graph is computable (@exr:cenum-graph).

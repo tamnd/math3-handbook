@@ -1,7 +1,7 @@
 ---
 title: Lượng giác cầu
 source: content/G2-classical-geometry/07-spherical-geometry/03-sph-trigonometry.md
-source_hash: "2ce1be18"
+source_hash: "428edc20"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tam giác trên mặt cầu có ba cạnh và ba góc. Các nhà thiên v�
 Một **tam giác cầu** $ABC$ được cho bởi ba điểm $A$, $B$, $C$ của $S^2$ không cùng nằm trên một đường tròn lớn. Các cạnh của nó là các cung $BC$, $CA$, $AB$, với các độ dài
 $$a = d(B, C), \quad b = d(C, A), \quad c = d(A, B).$$
 Góc của nó tại $C$ là góc giữa các vectơ tiếp xúc tại $C$ của các cung $CA$ và $CB$. Ta cũng viết $A$, $B$, $C$ cho các góc.
+:::
+
+::: lean def:sph-triangle
 :::
 
 Các đỉnh độc lập tuyến tính, nên không có hai đỉnh nào bằng nhau hay xuyên tâm đối, và mọi cạnh và mọi góc đều nằm trong $(0, \pi)$.
@@ -32,6 +35,9 @@ Lấy tích trong của hai công thức của $A$ và $B$ ở trên. Vì $t_A$ 
 $$\cos c = \langle A, B \rangle = \cos a \cos b + \sin a \sin b \, \langle t_A, t_B \rangle = \cos a \cos b + \sin a \sin b \cos C.$$
 :::
 
+::: lean thm:sph-law-cosines
+:::
+
 Định lý côsin cho cạnh thứ ba từ hai cạnh và góc xen giữa chúng, và nó cho mỗi góc từ ba cạnh.
 
 ## Tam giác cực
@@ -40,6 +46,9 @@ Các cực của các cạnh của một tam giác tạo thành một tam giác 
 
 ::: definition def:sph-polar-triangle (Tam giác cực)
 Cho $ABC$ là một tam giác cầu. Cho $A'$ là vectơ đơn vị trực giao với $B$ và $C$ với $\langle A', A \rangle > 0$, và định nghĩa $B'$ và $C'$ theo cùng cách. Tam giác $A'B'C'$ là **tam giác cực** của $ABC$.
+:::
+
+::: lean def:sph-polar-triangle
 :::
 
 Vậy $A'$ là cực của đường tròn lớn $BC$ nằm cùng phía với $A$. Nếu $\det(A, B, C) > 0$, thì $A' = (B \times C)/|B \times C|$, và $B'$ và $C'$ có được bằng một hoán vị vòng quanh các chữ cái.

@@ -10,6 +10,9 @@ A set whose complement is c.e. is a **co-c.e. set**.
 A set $A \subseteq \mathbb{N}$ is decidable if and only if $A$ and $\overline{A}$ are c.e. So the decidable sets are the sets that are both c.e. and co-c.e.
 :::
 
+::: lean thm:cenum-complement
+:::
+
 ::: algorithm alg:cenum-decide (Decide from two listers)
 1. input: $x$, and programs $P_a$ and $P_b$ with $W_a = A$ and $W_b = \overline{A}$
 2. for $s = 0, 1, 2, \dots$:
@@ -49,6 +52,9 @@ $K$ and $K_0$ are c.e. and not decidable. So $\overline{K}$ and $\overline{K_0}$
 
 ::: proof
 $K$ is the domain of $e \mapsto \Phi(e, e)$, and $K_0$ of $z \mapsto \Phi(\pi_1(z), \pi_2(z))$. Both functions are computable by @thm:halt-universal. Neither set is decidable, by @thm:halt-halting and @prop:rice-k-k0. If $\overline{K}$ were c.e., @thm:cenum-complement would make $K$ decidable, and the same holds for $K_0$.
+:::
+
+::: lean prop:cenum-k-ce
 :::
 
 The fact that $\overline{K}$ is not c.e. has a one-line proof of its own. If $\overline{K} = W_a$, then $a \in W_a \iff a \in K \iff a \notin \overline{K} \iff a \notin W_a$. In Mathlib, `ComputablePred.halting_problem_re` says that halting is c.e., and `ComputablePred.halting_problem_not_re` that its negation is not.

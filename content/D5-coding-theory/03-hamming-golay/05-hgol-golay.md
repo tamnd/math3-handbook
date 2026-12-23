@@ -104,12 +104,18 @@ Let $c = (u, v)$ be a codeword of weight 4, so $\operatorname{wt}(u) + \operator
 Each case contradicts $\operatorname{wt}(c) = 4$.
 :::
 
+::: lean prop:hgol-no-weight-4
+:::
+
 ::: theorem thm:hgol-golay24 (The extended Golay code)
 $\mathcal{G}_{24}$ is a self-dual $[24, 12, 8]$ code, and its weights are among $0, 8, 12, 16, 24$.
 :::
 
 ::: proof
 All weights are divisible by 4, and 4 does not occur. So $d \ge 8$, and row 1 of the generator matrix has weight 8. The code contains the word $11 \dots 1$ (@exr:lcod-self-dual-ones). If $c$ had weight 20, then $c + 11 \dots 1$ would be a codeword of weight 4. So 20 does not occur.
+:::
+
+::: lean thm:hgol-golay24
 :::
 
 ## The perfect code of length 23
@@ -120,6 +126,9 @@ $\mathcal{G}_{23}$ is a $[23, 12, 7]$ code, and it is perfect with radius 3.
 
 ::: proof
 Row $i = 11$ of the generator matrix has weight 8, and its last entry is $b_{11, 11} = 1$, since $0 \in D$. So @prop:hgol-modify gives a $[23, 12, 7]$ code. By @eq:hgol-ball-23, $2^{12} \cdot V_2(23, 3) = 2^{12} \cdot 2^{11} = 2^{23}$, which is @eq:hgol-perfect-count with $t = 3$.
+:::
+
+::: lean thm:hgol-golay23-perfect
 :::
 
 The last position is not special. For each position there is a row of weight 8 in one of the two generator matrices with a 1 there. So puncturing $\mathcal{G}_{24}$ at any position gives a perfect $[23, 12, 7]$ code. In the other direction, all words of $\mathcal{G}_{24}$ have even weight, so its last letter is the parity bit of the others. So $\mathcal{G}_{24}$ is the extended code of $\mathcal{G}_{23}$.

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hạng có dấu Wilcoxon
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "3768ef27"
+source_hash: "ac946811"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $X$ có một phân phối liên tục đối xứng quanh 0, và $t \ge 0$.
 Cho $D_k$ là chỉ số của giá trị có độ lớn mang hạng $k$, và $B_k = 1$ khi $X_{D_k} > 0$. Các chỉ số $D_k$ chỉ phụ thuộc vào các độ lớn, nên khi biết các độ lớn, $B_1, \dots, B_n$ là những đồng xu cân đối độc lập. Phân phối của chúng không phụ thuộc vào các độ lớn, nên chúng cũng là những đồng xu cân đối độc lập khi không có điều kiện. Bây giờ $W^+ = \sum_k k B_k$. Hàm sinh của $k B_k$ là $\frac{1 + z^k}{2}$, và hàm sinh của một tổng các số hạng độc lập là tích (@thm:pgf-sum-independent). Thay mỗi $B_k$ bằng $1 - B_k$ giữ nguyên phân phối và biến $W^+$ thành $\frac{n(n+1)}{2} - W^+$, điều này cho tính đối xứng.
 :::
 
+::: lean thm:perm-signed-rank-null
+:::
+
 Phân phối này không phụ thuộc vào phân phối đối xứng của dữ liệu. Khai triển tích sẽ cho nó: hệ số của $z^w$ đếm các tập con của $\{1, \dots, n\}$ có tổng bằng $w$. Với $n = 3$, $(1 + z)(1 + z^2)(1 + z^3) = 1 + z + z^2 + 2z^3 + z^4 + z^5 + z^6$, nên $P(W^+ = 3) = \frac{2}{8}$.
 
 ::: proposition prop:perm-signed-rank-moments (Trung bình và phương sai)
@@ -41,6 +44,9 @@ Dưới $H_0$, $E W^+ = \frac{n(n+1)}{4}$ và $\operatorname{Var} W^+ = \frac{n(
 
 ::: proof
 Theo @thm:perm-signed-rank-null, $E W^+ = \sum_k \frac k2 = \frac{n(n+1)}{4}$, và theo tính độc lập, $\operatorname{Var} W^+ = \sum_k \frac{k^2}{4} = \frac{n(n+1)(2n+1)}{24}$.
+:::
+
+::: lean prop:perm-signed-rank-moments
 :::
 
 Với $n$ lớn hơn, $W^+$ gần với phân phối chuẩn có các mômen này. Dạng tích cho một thuật toán chính xác, nhân vào từng thừa số $1 + z^k$ một.
@@ -90,6 +96,9 @@ Khi không có độ lớn nào bằng nhau, $W^+$ là số trung bình Walsh d�
 
 ::: proof
 Một trung bình Walsh $\frac{X_i + X_j}{2}$ dương khi giá trị có độ lớn lớn hơn là dương. Một $X_j$ dương có độ lớn mang hạng $r$ là giá trị có độ lớn lớn hơn trong đúng $r$ cặp $\{i, j\}$, tính cả cặp với $i = j$. Lấy tổng trên các giá trị dương cho $W^+$.
+:::
+
+::: lean lem:perm-walsh
 :::
 
 Vậy kiểm định của $H_0 : \theta = \theta_0$ dùng số trung bình Walsh lớn hơn $\theta_0$. Dưới giả thuyết, số này có tâm tại một nửa số trung bình. Giá trị của $\theta_0$ đặt một nửa số trung bình Walsh ở mỗi phía là trung vị của chúng.

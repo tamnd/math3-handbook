@@ -1,7 +1,7 @@
 ---
 title: Không gian con afin
 source: content/G2-classical-geometry/05-affine-geometry/02-afg-subspaces.md
-source_hash: "d6891b11"
+source_hash: "1d199b7c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một đường thẳng là một điểm cùng với một phương. Trong mụ
 Một **không gian con afin** của $\mathcal{A}$ là một tập
 $$ S = P + W = \{ P + w : w \in W \} , $$
 trong đó $P$ là một điểm và $W$ là một không gian con của $V$. Không gian $W$ là phương của $S$, và $\dim S = \dim W$. Một không gian con afin có số chiều $0$, $1$ hoặc $2$ là một điểm, một đường thẳng hoặc một mặt phẳng. Nếu $\dim \mathcal{A} = n$, thì một không gian con afin có số chiều $n - 1$ là một [siêu phẳng]{.idx}.
+:::
+
+::: lean def:afg-affine-subspace
 :::
 
 Phương $W$ là tập các hiệu $Q - R$ với $Q, R \in S$. Các nghiệm của $Mx = b$, nếu có, tạo thành một không gian con afin của $F^n$ với phương $\{ x : Mx = 0 \}$.
@@ -26,12 +29,18 @@ $$ (Q - P) + (R - P) = (Q + R - P) - P , \qquad t (Q - P) = \bigl( t Q + (1 - t)
 Các điểm $Q + R - P$ và $tQ + (1 - t)P$ là các tổ hợp afin của các điểm của $S$, nên cả hai vectơ nằm trong $W$. Do đó $W$ là một không gian con, và $S = P + W$.
 :::
 
+::: lean prop:afg-subspace-combinations
+:::
+
 Vậy một giao của các không gian con afin hoặc rỗng hoặc là một không gian con afin.
 
 ## Không gian con song song
 
 ::: definition def:afg-parallel (Không gian con song song)
 **Các không gian con afin song song** là hai không gian con afin có các phương $W$ và $U$ thỏa $W \subseteq U$ hoặc $U \subseteq W$.
+:::
+
+::: lean def:afg-parallel
 :::
 
 Hai đường thẳng song song khi chúng có cùng phương, như $\ell$ và $m$ trong @fig:afg-parallel. Các không gian con song song với $W \subseteq U$ hoặc rời nhau hoặc lồng nhau: nếu $X$ nằm trong cả hai, thì $X + W \subseteq X + U$. Qua mỗi điểm $Q$ có đúng một không gian con afin $Q + W$ với phương $W$. Vậy $F^2$ là một mặt phẳng afin theo nghĩa của @def:hax-affine-plane với mỗi trường $F$.
@@ -46,10 +55,16 @@ Hai mặt phẳng song song. Các đường thẳng $\ell$ và $m$ trong hai m�
 **Bao afin** $\operatorname{aff} X$ của một tập điểm khác rỗng $X$ là giao của mọi không gian con afin chứa $X$.
 :::
 
+::: lean def:afg-span
+:::
+
 Theo @prop:afg-subspace-combinations, $\operatorname{aff} X$ là tập các tổ hợp afin của các danh sách hữu hạn điểm của $X$. Nếu $X = \{ P_0, \dots, P_k \}$, thì $\operatorname{aff} X = P_0 + \operatorname{span}(P_1 - P_0, \dots, P_k - P_0)$, với [[span|bao tuyến tính]] của A1.
 
 ::: definition def:afg-affine-independent (Độc lập afin và cơ sở afin)
 Các điểm $P_0, \dots, P_k$ là **độc lập afin** nếu các vectơ $P_1 - P_0, \dots, P_k - P_0$ độc lập tuyến tính. Một **cơ sở afin** của $\mathcal{A}$ là một danh sách các điểm độc lập afin có bao afin là $\mathcal{A}$.
+:::
+
+::: lean def:afg-affine-independent
 :::
 
 Nếu $\sum_i \lambda_i = 0$, thì $\sum_i \lambda_i P_i = \sum_{i \ge 1} \lambda_i (P_i - P_0)$. Vậy các điểm độc lập afin khi và chỉ khi $\sum_i \lambda_i P_i = 0$ với $\sum_i \lambda_i = 0$ buộc mọi $\lambda_i = 0$, và việc chọn $P_0$ không quan trọng. Một cơ sở afin của một không gian có số chiều $n$ có $n + 1$ điểm, như trong @thm:afg-barycentric-unique.
@@ -69,6 +84,9 @@ Trước hết, $S$ và $T$ gặp nhau khi và chỉ khi $Q - P \in W + U$. Nế
 Cho $D = W + U + F (Q - P)$. Ta chứng minh $S \vee T = P + D$. Tập $P + D$ là một không gian con afin. Nó chứa $S = P + W$, và nó chứa $T$, vì $Q + u = P + (Q - P) + u$. Ngược lại, một không gian con afin chứa $S$ và $T$ có dạng $P + D'$. Phương $D'$ của nó chứa $W$, vectơ $Q - P$, và $(Q + u) - P$ với mỗi $u \in U$, nên nó chứa $U$ và $D'$ chứa $D$.
 
 Vậy $\dim(S \vee T) = \dim D$, bằng $\dim (W + U)$ khi $Q - P \in W + U$ và bằng $\dim(W + U) + 1$ trong trường hợp còn lại.
+:::
+
+::: lean thm:afg-join-dimension
 :::
 
 ::: corollary cor:afg-lines-planes (Đường thẳng và mặt phẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}

@@ -1,7 +1,7 @@
 ---
 title: "Khung gồm các cửa sổ đã dời"
 source: content/C6-signal-processing/06-time-frequency/05-tfrq-gabor.md
-source_hash: "9f8983c4"
+source_hash: "dd2860f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Biến đổi liên tục dùng nguyên tử $g_{x, \xi}$ tại mọi điểm c�
 Cho $g \in L^2(\mathbb{R})$ và $a, b > 0$. **Hệ Gabor** của $g$ với các bước $a$ và $b$ là họ
 $$ g_{na, mb}(t) = e^{2\pi i m b t} \, g(t - na) , \qquad n, m \in \mathbb{Z} . $$ {#eq:tfrq-gabor}
 Nếu nó là một khung của $L^2(\mathbb{R})$, nó là một **khung Gabor**.
+:::
+
+::: lean def:tfrq-gabor
 :::
 
 Có một nguyên tử cho mỗi ô có diện tích $ab$ trong mặt phẳng thời gian và tần số (@fig:tfrq-lattice). Với $ab < 1$ các nguyên tử nằm dày, và ta chờ đợi có sự dư thừa. Lựa chọn của chính Gabor là $ab = 1$.

@@ -18,7 +18,7 @@ One limit page and two groups. In both groups the filled dots form the subgroup 
 
 Sometimes the layers are enough.
 
-::: proposition prop:spsq-no-extension (When the layers are enough)
+::: proposition prop:spsq-no-extension (When the layers are enough) {lean="none: the statement uses the convergence of a spectral sequence to a filtered limit, which Mathlib does not have"}
 Let $E_2^{p,q} \Rightarrow H^{p+q}$ be a spectral sequence of modules over a ring $R$, and fix $n$.
 
 1. If one layer $E_\infty^{p,n-p}$ is nonzero and all others are $0$, then $H^n$ is isomorphic to it.
@@ -36,7 +36,7 @@ So over a field the dimensions of the limit page determine $H^n$ up to isomorphi
 
 Many limits are rings, such as the cohomology of a group with the cup product. A graded ring $H$ has a *multiplicative filtration* if $F^pH^m \cdot F^{p'}H^n \subseteq F^{p+p'}H^{m+n}$. Then the product of $H$ induces a product of its layers.
 
-::: definition def:spsq-multiplicative (Spectral sequence with products)
+::: definition def:spsq-multiplicative (Spectral sequence with products) {lean="none: Mathlib has no spectral sequences with products"}
 A **multiplicative spectral sequence** is a spectral sequence of modules over a commutative ring with associative bilinear products
 $$ E_r^{p,q} \times E_r^{p',q'} \to E_r^{p+p',\,q+q'} $$
 on each page, such that

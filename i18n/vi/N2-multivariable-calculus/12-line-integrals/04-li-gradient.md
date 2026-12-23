@@ -1,7 +1,7 @@
 ---
 title: Định lý gradient
 source: content/N2-multivariable-calculus/12-line-integrals/04-li-gradient.md
-source_hash: "809adadf"
+source_hash: "3b35a434"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Cho $g$ liên tục trên $(0, \infty)$, cho $h$ là một nguyên hàm của $g
 
 ::: proof
 Hàm $r(\mathbf{x}) = \lVert \mathbf{x} \rVert = \sqrt{x_1^2 + \dots + x_n^2}$ thuộc lớp $C^1$ trên $\mathbb{R}^n \setminus \{\mathbf{0}\}$ với $\partial r / \partial x_i = x_i / r$, nên $\nabla r = \mathbf{x} / \lVert \mathbf{x} \rVert$. Theo quy tắc dây chuyền, $\nabla (h \circ r) = h'(r) \, \nabla r = g(\lVert \mathbf{x} \rVert) \, \mathbf{x} / \lVert \mathbf{x} \rVert = \mathbf{F}$. Gradient này liên tục, nên $f$ thuộc lớp $C^1$, và @thm:gradient-theorem cho công.
+:::
+
+::: lean prop:li-central
 :::
 
 Với lực hấp dẫn, $g(r) = -GMm/r^2$ và $h(r) = GMm/r$. Một vật khối lượng $m$ di chuyển từ khoảng cách $r_1$ đến khoảng cách $r_2$ tính từ tâm Trái Đất nhận công $GMm(1/r_2 - 1/r_1)$, dọc theo mọi đường đi. Nếu $r_2 < r_1$, công dương: vật rơi xuống và tăng tốc. Hàm $-h(r) = -GMm/r$ là thế năng trong vật lý.

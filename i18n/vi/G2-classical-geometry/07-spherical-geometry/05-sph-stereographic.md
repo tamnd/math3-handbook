@@ -1,7 +1,7 @@
 ---
 title: Phép chiếu nổi
 source: content/G2-classical-geometry/07-spherical-geometry/05-sph-stereographic.md
-source_hash: "af822eea"
+source_hash: "8699b0f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Phép chiếu nổi biến mặt cầu thành mặt phẳng. Nó giữ nguyên g
 ::: definition def:sph-stereographic (Phép chiếu nổi)
 **Phép chiếu nổi** của mặt cầu từ $N$ là ánh xạ $s : S^2 \setminus \{ N \} \to \mathbb{R}^2$ biến $x$ thành điểm mà đường thẳng đi qua $N$ và $x$ gặp mặt phẳng $x_3 = 0$:
 $$s(x) = \frac{(x_1, x_2)}{1 - x_3}.$$
+:::
+
+::: lean def:sph-stereographic
 :::
 
 Điểm $N + t(x - N)$ của đường thẳng có tọa độ thứ ba bằng $0$ khi $t = 1/(1 - x_3)$, và điều này cho công thức. Đặt $r^2 = u^2 + v^2$. Ánh xạ ngược là

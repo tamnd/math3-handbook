@@ -1,7 +1,7 @@
 ---
 title: "Các trang"
 source: content/A10-homological-algebra/08-spectral-sequences/02-spsq-pages.md
-source_hash: "0148d2d6"
+source_hash: "0ecf7f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Nhiều dãy bắt đầu ở $a = 1$ hoặc $a = 2$. Với đồng điều, ng�
 
 Định nghĩa thay $E_r$ hết lần này đến lần khác bằng một thương con. Mọi thương con này đều có thể nhìn thấy bên trong trang đầu tiên.
 
-::: proposition prop:spsq-cycles-boundaries (Mọi trang bên trong trang đầu tiên)
+::: proposition prop:spsq-cycles-boundaries (Mọi trang bên trong trang đầu tiên) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Tại mỗi vị trí $(p, q)$ có các vật con
 $$ 0 = B_a \subseteq B_{a+1} \subseteq B_{a+2} \subseteq \cdots \subseteq Z_{a+2} \subseteq Z_{a+1} \subseteq Z_a = E_a^{p,q} $$ {#eq:spsq-chain}
 với $E_r^{p,q} = Z_r^{p,q}/B_r^{p,q}$ với mọi $r \geq a$. Vi phân $d_r$ cảm sinh một đẳng cấu
@@ -58,7 +58,7 @@ Giả sử tại vị trí $(p, q)$, mọi vi phân $d_r$ đi ra hoặc đi đ�
 
 Một dãy phổ *ở góc phần tư thứ nhất* có $E_a^{p,q} = 0$ với $p < 0$ và với $q < 0$. Khi đó điều này đúng trên mọi trang.
 
-::: proposition prop:spsq-first-quadrant (Giới hạn ở góc phần tư thứ nhất)
+::: proposition prop:spsq-first-quadrant (Giới hạn ở góc phần tư thứ nhất) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Trong một dãy phổ ở góc phần tư thứ nhất, $E_\infty^{p,q} = E_r^{p,q}$ với mọi $r \geq a$ sao cho $r > \max(p, q + 1)$.
 :::
 

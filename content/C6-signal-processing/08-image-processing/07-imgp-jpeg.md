@@ -14,6 +14,9 @@ $$ c_k[n] = \alpha_k \cos \Big( \frac{\pi k}{N} \Big( n + \frac12 \Big) \Big) , 
 is an eigenvector of $T$ with the eigenvalue $2 - 2 \cos \frac{\pi k}{N}$. The vectors $c_0, \dots, c_{N-1}$ are an orthonormal basis of $\mathbb{R}^N$.
 :::
 
+::: lean prop:imgp-dct
+:::
+
 The rule at the ends mirrors the row, and the cosines have this symmetry. The eigenvalues are distinct and $T$ is symmetric, so the vectors are orthogonal (@exr:imgp-dct).
 
 The map from $x$ to the numbers $\langle c_k, x \rangle$ is the **discrete cosine transform of type II**. The [[discrete-cosine-transform|discrete cosine transform]] of C1, Chapter 5, is the type I: it samples the cosines at the points $\frac{\pi j}{n}$ with both ends, and halves the terms at the ends.

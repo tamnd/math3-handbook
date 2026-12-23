@@ -1,7 +1,7 @@
 ---
 title: "Bài toán mở rộng"
 source: content/A10-homological-algebra/08-spectral-sequences/06-spsq-extension.md
-source_hash: "aefa0b23"
+source_hash: "425cb24a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một trang giới hạn và hai nhóm. Trong cả hai nhóm, các chấm đặc
 
 Đôi khi các tầng là đủ.
 
-::: proposition prop:spsq-no-extension (Khi các tầng là đủ)
+::: proposition prop:spsq-no-extension (Khi các tầng là đủ) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $E_2^{p,q} \Rightarrow H^{p+q}$ là một dãy phổ các môđun trên một vành $R$, và cố định $n$.
 
 1. Nếu một tầng $E_\infty^{p,n-p}$ khác không và mọi tầng khác bằng $0$, thì $H^n$ đẳng cấu với tầng đó.
@@ -40,7 +40,7 @@ Vậy trên một trường, các số chiều của trang giới hạn xác đ�
 
 Nhiều giới hạn là các vành, chẳng hạn đối đồng điều của một nhóm với tích cup. Một vành phân bậc $H$ có một *bộ lọc nhân tính* nếu $F^pH^m \cdot F^{p'}H^n \subseteq F^{p+p'}H^{m+n}$. Khi đó tích của $H$ cảm sinh một tích của các tầng của nó.
 
-::: definition def:spsq-multiplicative (Dãy phổ có tích)
+::: definition def:spsq-multiplicative (Dãy phổ có tích) {lean="none: Mathlib không có các dãy phổ có tích"}
 Một **dãy phổ nhân tính** là một dãy phổ các môđun trên một vành giao hoán với các tích song tuyến tính kết hợp
 $$ E_r^{p,q} \times E_r^{p',q'} \to E_r^{p+p',\,q+q'} $$
 trên mỗi trang, sao cho

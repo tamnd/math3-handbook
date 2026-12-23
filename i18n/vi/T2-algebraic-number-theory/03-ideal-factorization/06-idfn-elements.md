@@ -1,7 +1,7 @@
 ---
 title: "Những gì còn đúng với các phần tử"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/06-idfn-elements.md
-source_hash: "af93e7cc"
+source_hash: "cfa5dd1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Trong $\mathbb{Z}[\sqrt{-5}]$ các số $6$ và $2\alpha = 2 + 2\sqrt{-5}$ có c
 
 ::: definition def:idfn-half-factorial (Miền nửa giai thừa)
 Ta gọi một miền nguyên là **miền nửa giai thừa** nếu nó có hai tính chất. Mọi phần tử khác không và không khả nghịch là một tích của các phần tử bất khả quy. Hai cách phân tích bất kỳ như vậy của cùng một phần tử có cùng số nhân tử.
+:::
+
+::: lean def:idfn-half-factorial
 :::
 
 Các phần tử khả nghịch không được đếm là nhân tử. Mọi miền phân tích duy nhất đều là nửa giai thừa. Số các nhân tử là độ dài của cách phân tích.

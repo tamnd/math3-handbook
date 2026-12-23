@@ -1,7 +1,7 @@
 ---
 title: Thứ bậc của các hình học phẳng
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "d38c52ee"
+source_hash: "a0ddb2f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Cho một nhóm $G$ tác động lên một tập $\mathcal{F}$ các hình, và 
 
 ::: proof
 Cho $F$ thuộc $\mathcal{F}$. Quỹ đạo của nó chứa một hình $F_0$ mà $P$ đúng với nó, nên $F = g \cdot F_0$ với một $g$ nào đó. Vì $P$ là bất biến, $P(F) = P(g \cdot F_0) = P(F_0)$, và điều này đúng.
+:::
+
+::: lean prop:erl-transfer
 :::
 
 Nhóm càng lớn thì càng ít quỹ đạo, và càng ít trường hợp riêng phải chứng minh. Vì vậy ta chọn nhóm lớn nhất giữ tính chất đó.

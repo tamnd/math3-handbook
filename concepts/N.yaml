@@ -13246,3 +13246,143 @@
   home: N12/08-essential-spectrum/08-essp-periodic
   prerequisites: [spectral-band, transfer-matrix]
   mathlib: none
+- id: upper-density
+  term:
+    en: upper density
+    vi: mật độ trên
+  forms:
+    en: [upper densities]
+    vi: [các mật độ trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [limit-superior]
+  mathlib: none
+- id: upper-banach-density
+  term:
+    en: upper Banach density
+    vi: mật độ Banach trên
+  forms:
+    en: [upper Banach densities]
+    vi: [các mật độ Banach trên]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [upper-density]
+  mathlib: none
+- id: multiple-recurrence
+  term:
+    en: multiple recurrence
+    vi: sự hồi quy bội
+  forms:
+    en: [multiple return, multiple returns]
+    vi: [sự quay lại bội]
+  home: N16/11-multiple-recurrence/01-fmr-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: furstenberg-correspondence
+  term:
+    en: Furstenberg correspondence principle
+    vi: nguyên lý tương ứng Furstenberg
+  forms:
+    en: [Furstenberg's correspondence principle]
+    vi: [nguyên lý tương ứng của Furstenberg]
+  home: N16/11-multiple-recurrence/02-fmr-correspondence
+  prerequisites: [upper-banach-density, two-sided-shift, measure-preserving-system]
+  mathlib: none
+- id: weakly-mixing-extension
+  term:
+    en: weakly mixing extension
+    vi: mở rộng trộn yếu
+  forms:
+    en: [weakly mixing extensions]
+    vi: [các mở rộng trộn yếu]
+  home: N16/11-multiple-recurrence/06-fmr-weak-mixing-extensions
+  prerequisites: [relatively-independent-joining, ergodic-system]
+  mathlib: none
+- id: compact-extension
+  term:
+    en: compact extension
+    vi: mở rộng compact
+  forms:
+    en: [compact extensions]
+    vi: [các mở rộng compact]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditionally-almost-periodic]
+  mathlib: none
+- id: conditionally-almost-periodic
+  term:
+    en: conditionally almost periodic function
+    vi: hàm hầu tuần hoàn có điều kiện
+  forms:
+    en: [conditionally almost periodic functions, conditionally almost periodic]
+    vi: [các hàm hầu tuần hoàn có điều kiện]
+  home: N16/11-multiple-recurrence/07-fmr-compact-extensions
+  prerequisites: [conditional-measures]
+  mathlib: none
+- id: szemeredi-theorem
+  term:
+    en: Szemerédi's theorem
+    vi: định lý Szemerédi
+  forms:
+    en: [theorem of Szemerédi]
+    vi: [định lý của Szemerédi]
+  home: N16/11-multiple-recurrence/08-fmr-dichotomy
+  prerequisites: [upper-banach-density, multiple-recurrence, furstenberg-correspondence]
+  mathlib: none
+- id: measure-preserving-action
+  term:
+    en: measure-preserving action
+    vi: tác động bảo toàn độ đo
+  forms:
+    en: [measure-preserving actions, action that keeps a measure]
+    vi: [các tác động bảo toàn độ đo]
+  home: N16/12-amenable-groups/02-flr-actions
+  prerequisites: [group-action, measure-preserving-system]
+  mathlib: none
+- id: folner-sequence
+  term:
+    en: Følner sequence
+    vi: dãy Følner
+  forms:
+    en: [Følner sequences]
+    vi: [các dãy Følner]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action]
+  mathlib: IsFoelner
+- id: amenable-group
+  term:
+    en: amenable group
+    vi: nhóm amenable
+  forms:
+    en: [amenable groups, amenable]
+    vi: [các nhóm amenable]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [folner-sequence]
+  mathlib: none
+- id: invariant-mean
+  term:
+    en: invariant mean on a group
+    vi: trung bình bất biến trên một nhóm
+  forms:
+    en: [invariant mean, invariant means]
+    vi: [trung bình bất biến, các trung bình bất biến]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action, banach-limit]
+  mathlib: none
+- id: reiter-condition
+  term:
+    en: Reiter's condition
+    vi: điều kiện Reiter
+  forms:
+    en: [condition of Reiter]
+    vi: [điều kiện của Reiter]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [amenable-group]
+  mathlib: none
+- id: tempered-folner-sequence
+  term:
+    en: tempered Følner sequence
+    vi: dãy Følner ôn hòa
+  forms:
+    en: [tempered Følner sequences, tempered sequence]
+    vi: [các dãy Følner ôn hòa]
+  home: N16/12-amenable-groups/07-flr-pointwise
+  prerequisites: [folner-sequence]
+  mathlib: none

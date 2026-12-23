@@ -346,7 +346,7 @@ volumes:
     budget: 400
     prerequisites: [F2, G1]
     msc: ["03E"]
-    status: planned
+    status: writing
   - code: F10
     title: Topos Theory
     slug: topos-theory
@@ -984,9 +984,9 @@ volumes:
     shelf: N
     level: graduate
     budget: 400
-    prerequisites: [N7, G4]
+    prerequisites: [N11, G4]
     msc: ["28A", "26B", "49Q"]
-    status: planned
+    status: writing
   - code: N21
     title: Optimal Transport
     slug: optimal-transport

@@ -12,6 +12,9 @@ Let $S$ be a finite set of nonzero primes of $\mathcal{O}_K$. Chapter 6 defines 
 An **S-unit** of $K$ is a unit of the ring $\mathcal{O}_{K,S}$. That is an element $u \in K^{\times}$ with $v_{\mathfrak{p}}(u) = 0$ for every prime $\mathfrak{p} \notin S$. The group of the $S$-units is written $\mathcal{O}_{K,S}^{\times}$.
 :::
 
+::: lean def:unth-s-unit
+:::
+
 In other words, the ideal $(u)$ is a product of powers of the primes in $S$, with exponents in $\mathbb{Z}$. For $K = \mathbb{Q}$ and $S = \{2, 3\}$ the $S$-units are the numbers $\pm2^a3^b$. For $S = \emptyset$ they are the units of $K$.
 
 ::: theorem thm:unth-s-units (The unit theorem for S-units) {lean="none: Mathlib does not have the theorem on S-units, whose proof extends the unit theorem by the primes in S"}

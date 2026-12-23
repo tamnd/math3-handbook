@@ -1,7 +1,7 @@
 ---
 title: Ceva và Menelaus
 source: content/G2-classical-geometry/05-affine-geometry/05-afg-ceva-menelaus.md
-source_hash: "cf7fa775"
+source_hash: "6d7fb956"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,12 +75,18 @@ Cho $F$ có đặc số khác $2$ và $3$. Ba đường trung tuyến của mộ
 $G = \tfrac13 A + \tfrac23 M$ nằm trên đường trung tuyến $AM$, và $G - A = \tfrac23 (M - A) = 2 (M - G)$. Các đường trung tuyến khác cũng vậy.
 :::
 
+::: lean prop:afg-centroid
+:::
+
 ::: proposition prop:afg-varignon (Định lý Varignon)
 Cho $A$, $B$, $C$, $D$ là bốn điểm trong một không gian afin, và cho $K$, $L$, $M$, $N$ là trung điểm của $AB$, $BC$, $CD$, $DA$. Khi đó $L - K = M - N = \tfrac12 (C - A)$. Vậy $KLMN$ là một hình bình hành, hoặc bốn điểm của nó nằm trên một đường thẳng.
 :::
 
 ::: proof
 $L - K = \tfrac12 (B + C) - \tfrac12 (A + B) = \tfrac12 (C - A)$, và $M - N = \tfrac12 (C + D) - \tfrac12 (D + A) = \tfrac12 (C - A)$.
+:::
+
+::: lean prop:afg-varignon
 :::
 
 ## Chứng minh afin cho các định lý Euclid

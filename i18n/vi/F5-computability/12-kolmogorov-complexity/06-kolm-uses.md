@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/F5-computability/12-kolmogorov-complexity/06-kolm-uses.md
-source_hash: "8849919e"
+source_hash: "49fcee69"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Có vô hạn số nguyên tố.
 
 ::: proof
 Giả sử $p_1, \dots, p_k$ là tất cả các số nguyên tố. Mỗi $n \ge 1$ có dạng $p_1^{e_1} \cdots p_k^{e_k}$ với $e_i \le \log_2 n$, vì $p_i \ge 2$. Gọi $M$ là máy biết $k$ và các $p_i$, đọc $\hat{e}_1 \cdots \hat{e}_k$ và in ra $\mathrm{str}(p_1^{e_1} \cdots p_k^{e_k})$. Mỗi $\hat{e}_i$ có độ dài nhiều nhất là $2 \log_2(\log_2 n + 1) + 1$. Giờ cho $x$ là một xâu không nén được độ dài $m \ge 1$ và $n = \mathrm{num}(x)$, nên $1 \le n < 2^{m + 1}$. Theo @thm:kolm-invariance, $m \le C(x) \le k(2 \log_2(m + 2) + 1) + c_M$, và điều này sai với $m$ lớn.
+:::
+
+::: lean prop:kolm-primes
 :::
 
 ## Xâu đối xứng trên một băng

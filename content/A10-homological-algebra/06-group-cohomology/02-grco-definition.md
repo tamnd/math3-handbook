@@ -86,7 +86,7 @@ A cocycle of degree $1$ is a function $f\colon G \to A$ with
 $$ f(gh) = f(g) + gf(h) . $$ {#eq:grco-crossed}
 It is called a **crossed homomorphism**. The coboundaries $g \mapsto ga - a$ are the *principal* crossed homomorphisms. If the action of $G$ on $A$ is trivial, then a crossed homomorphism is a homomorphism, the principal ones are $0$, and $H^1(G, A) = \operatorname{Hom}(G, A)$.
 
-::: lemma lem:grco-crossed (Crossed homomorphisms and the augmentation ideal)
+::: lemma lem:grco-crossed (Crossed homomorphisms and the augmentation ideal) {lean="none: the proof is long and is left to a later pass"}
 The formula $f(g) = \varphi(g - 1)$ gives a bijection between the homomorphisms $\varphi\colon I_G \to A$ of $G$-modules and the crossed homomorphisms $f\colon G \to A$.
 :::
 

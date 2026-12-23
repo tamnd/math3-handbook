@@ -14,6 +14,9 @@ A **projective plane** is a set of points and a set of lines, with a relation "t
 A **finite projective plane** is a projective plane with finitely many points.
 :::
 
+::: lean def:rpp-projective-plane
+:::
+
 A projective plane is an incidence geometry in the sense of @def:hax-incidence-geometry, since @thm:rpp-counts below shows that each line has at least three points. By P2 it has no parallels. The plane $\mathbf{P}^2(F)$ satisfies P1 and P2 by @thm:rpp-join-meet. For P3 take $[1 : 0 : 0]$, $[0 : 1 : 0]$, $[0 : 0 : 1]$ and $[1 : 1 : 1]$: any three of them have a determinant $\pm 1$, so by @thm:rpp-collinear-det no three are collinear.
 
 ## Order and counts
@@ -40,8 +43,14 @@ For a point $P$ on $\ell$, the line $XP$ meets $m$ at one point $P'$. The same r
 (3) Count the pairs of a point and a line through it. With $L$ lines, this gives $L(n + 1) = (n^2 + n + 1)(n + 1)$.
 :::
 
+::: lean thm:rpp-counts
+:::
+
 ::: definition def:rpp-order (Order of a projective plane)
 The **order of a projective plane** with finitely many points is the number $n$ of @thm:rpp-counts, one less than the number of points on a line.
+:::
+
+::: lean def:rpp-order
 :::
 
 For a field $\mathbb{F}_q$ with $q$ elements, a line of $\mathbf{P}^2(\mathbb{F}_q)$ is a subspace of dimension $2$. It has $q^2 - 1$ nonzero vectors, and each point has $q - 1$ of them, so the line has $q + 1$ points. So $\mathbf{P}^2(\mathbb{F}_q)$ has the order $q$ and $q^2 + q + 1$ points.

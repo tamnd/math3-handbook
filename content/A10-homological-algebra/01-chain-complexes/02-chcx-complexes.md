@@ -55,7 +55,7 @@ If $f$ is mono in $\mathsf{Ch}(\mathcal{A})$, its kernel is $0$, so each $f^i$ i
 
 Some numbers do not need the cohomology itself. Let $\lambda$ assign to each object of $\mathcal{A}$ an element of an abelian group, such that $\lambda(M) = \lambda(M') + \lambda(M'')$ for every short exact sequence $0 \to M' \to M \to M'' \to 0$. Examples are the dimension on finite dimensional vector spaces, and the rank on finitely generated abelian groups.
 
-::: proposition prop:chcx-euler (Euler characteristic)
+::: proposition prop:chcx-euler (Euler characteristic) {lean="none: the statement uses the Euler characteristic of a complex, which Mathlib does not have"}
 Let $C$ be a bounded complex. Then $\sum_i (-1)^i \lambda(C^i) = \sum_i (-1)^i \lambda(H^i(C))$.
 :::
 

@@ -1,0 +1,12 @@
+key: smale1960
+type: article
+authors: [Stephen Smale]
+title: Morse inequalities for a dynamical system
+journal: Bulletin of the American Mathematical Society
+volume: 66
+number: 1
+year: 1960
+pages: 43-49
+doi: 10.1090/S0002-9904-1960-10386-2
+open: true
+note: Extends the Morse inequalities from gradient fields to a class of flows with finitely many closed orbits.

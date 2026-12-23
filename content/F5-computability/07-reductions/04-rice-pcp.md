@@ -12,6 +12,9 @@ Let $\Sigma$ be a finite alphabet.
 3. The **Post correspondence problem** asks, for an instance, whether it has a match. The *modified problem* asks whether it has a match with $i_1 = 1$.
 :::
 
+::: lean def:rice-pcp
+:::
+
 @fig:rice-pcp shows an instance with four dominoes and its match $1, 2, 3, 1, 4$. Without the fourth domino there is no match. Let a match use domino $i$ $n_i$ times. Counting the letters $b$ on top and below gives $n_2 = n_1$, counting $c$ gives $n_3 = n_2$, and counting $a$ gives $n_1 + n_3 = n_1 + n_2 + n_3$. So $n_2 = 0$, then $n_1 = n_3 = 0$, and the match is empty, which a match is not.
 
 ::: figure fig:rice-pcp {fig=f5-rice-pcp width=1.0}
@@ -36,6 +39,9 @@ Let every domino have words over $\{ a \}$, $\frac{a^{p_i}}{a^{q_i}}$. The insta
 
 ::: proof
 A domino with $p_i = q_i$ is a match by itself. If $p_i > q_i$ and $p_j < q_j$, take domino $i$ $q_j - p_j$ times and domino $j$ $p_i - q_i$ times, in any order. The top is longer than the bottom by $(q_j - p_j)(p_i - q_i) + (p_i - q_i)(p_j - q_j) = 0$ letters, and two words over one letter of the same length are equal. If neither holds, then $p_i > q_i$ for all $i$ or $p_i < q_i$ for all $i$, so the top of every sequence is longer than its bottom, or shorter.
+:::
+
+::: lean prop:rice-pcp-unary
 :::
 
 ## The instance of a machine

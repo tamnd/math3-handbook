@@ -42,6 +42,9 @@ $$ |\mathbb{P}(T_k \le x) - \Phi(x)| \le \varepsilon + \mathbb{P}\Big(\Big|\frac
 which is less than $2\varepsilon$ for all large $k$.
 :::
 
+::: lean cor:sdist-t-limit
+:::
+
 @fig:sdist-t-densities compares the densities. In the middle the curves are close for $k \ge 10$. In the tails they differ by large factors, as the log scale of the right panel shows. The tail $\mathbb{P}(T > 3)$ is 0.102 for $k = 1$, 0.0288 for $k = 3$, 0.0067 for $k = 10$ and 0.00135 for the normal law.
 
 ::: figure fig:sdist-t-densities {fig=p2-sdist-t-densities width=1}
@@ -58,6 +61,9 @@ $$ \frac{\sqrt n \, (\overline{X} - \mu)}{S} \sim t(n - 1) . $$ {#eq:sdist-stude
 ::: proof
 Put $Z = \frac{\sqrt n(\overline{X} - \mu)}{\sigma}$ and $V = \frac{(n - 1)S^2}{\sigma^2}$. By @thm:sdist-normal-sample, $Z \sim \mathcal{N}(0, 1)$ and $V \sim \chi^2(n - 1)$, and they are independent, since $Z$ is a function of $\overline{X}$ and $V$ of $S^2$. So $\frac{Z}{\sqrt{V/(n-1)}} \sim t(n - 1)$. In this ratio $\sigma$ cancels:
 $$ \frac{Z}{\sqrt{V/(n - 1)}} = \frac{\sqrt n(\overline{X} - \mu)/\sigma}{S/\sigma} = \frac{\sqrt n(\overline{X} - \mu)}{S} . $$
+:::
+
+::: lean cor:sdist-t-normal-sample
 :::
 
 The quantity in @eq:sdist-studentized is the **studentized mean**: the error of the mean divided by its estimated standard error $\frac{S}{\sqrt n}$. Its law does not depend on $\mu$ or $\sigma$, so it is the pivot of Chapters 5 and 6. With the upper point $t_{k,\alpha}$, defined by $\mathbb{P}(T > t_{k,\alpha}) = \alpha$ for $T \sim t(k)$, and the symmetry of the law,

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/11-triangulated-categories/solutions.md
-source_hash: "05a52721"
+source_hash: "90aeec8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -179,8 +179,8 @@ variable {C : Type*} [Category C] [Preadditive C] [HasZeroObject C] [HasShift C 
 theorem comp_first_two (T : Triangle C) (hT : T ∈ distinguishedTriangles) :
     T.mor₁ ≫ T.mor₂ = 0 := by
   have h := contractible_distinguished T.obj₁
-  obtain ⟨c, hc, _⟩ := complete_distinguished_triangle_morphism _ _ h hT (𝟙 _) T.mor₁ (by simp)
-  simpa using hc
+  obtain ⟨c, hc, _⟩ := complete_distinguished_triangle_morphism _ _ h hT (𝟙 _) T.mor₁ rfl
+  exact hc.symm.trans zero_comp
 ```
 Chứng minh này là chứng minh của @exr:tria-composites. Mathlib có khẳng định này dưới tên `comp_distTriang_mor_zero₁₂`.
 :::

@@ -41,6 +41,9 @@ $$ \delta \colon Q \times \Gamma^k \rightharpoonup \Gamma^k \times \{ \mathrm{L}
 In a step it reads the $k$ symbols under the heads, writes a symbol under each head, moves each head left, right or not at all ($\mathrm{S}$, stay), and changes the state. The input is on tape $1$ with the other tapes blank, the output is read on tape $1$ as in @def:turm-computable, and the other tapes may hold anything at the halt.
 :::
 
+::: lean def:turm-multitape
+:::
+
 The machine Pal2 with two tapes decides the palindromes in a linear number of steps. It copies the input to tape $2$, moves the head of tape $1$ back to the start, and then reads tape $1$ forwards while it reads tape $2$ backwards, erasing tape $1$ as it goes. On a palindrome of length $n$ it takes $3n + 4$ steps. With one tape, Pal took $\frac{(n + 1)(n + 2)}{2} + 1$ steps, and the left half of @fig:turm-slowdown compares the two.
 
 A second tape does not add power, only speed. A machine with one tape can keep $k$ tapes as tracks of one tape, as in @fig:turm-multitape. Each cell of its tape is a column with $2k$ tracks, the symbol of each of the $k$ tapes at that place and a mark for each head that is there. The alphabet of columns is $(\Gamma \times \{ 0, 1 \})^k$, finite. End markers frame the columns that a head has visited.

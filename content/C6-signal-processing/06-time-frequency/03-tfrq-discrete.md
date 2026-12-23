@@ -9,6 +9,9 @@ Let $w[0], \dots, w[N-1]$ be a window, and let $1 \le H \le N$. The short-time t
 $$ X_m[k] = \sum_{n = 0}^{N - 1} x[n + mH] \, w[n] \, e^{-2\pi i k n / N} , \qquad m \in \mathbb{Z}, \quad 0 \le k < N . $$ {#eq:tfrq-discrete-stft}
 :::
 
+::: lean def:tfrq-discrete-stft
+:::
+
 The numbers $x[n + mH] \, w[n]$, $0 \le n < N$, are the $m$th piece. The row $X_m$ is its discrete transform. One fast transform for each piece computes the table with a multiple of $N \log_2 N$ operations for each hop.
 
 ::: example ex:tfrq-block-frames (Pieces of the block signal)

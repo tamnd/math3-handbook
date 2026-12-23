@@ -43,6 +43,9 @@ $$ Y_i - \hat y_{(i)} = \frac{e_i}{1 - h_{ii}} , \qquad \operatorname{CV} = \fra
 The first formula is the second part of @lem:ols-delete-one. Square it, add over $i$ and divide by $n$.
 :::
 
+::: lean thm:ols-loocv-shortcut
+:::
+
 The shortcut shows how cross-validation punishes overfitting. The residual $e_i$ is small for a point with a large hat value, because the fit follows it, and the factor $\frac{1}{1 - h_{ii}}$ undoes that. In a polynomial of a high degree, the hat values at the ends approach 1; in @fig:ols-overfit the largest hat value is $0.55$ at degree 3 and $0.999$ at degree 9.
 
 ::: algorithm alg:ols-loocv (Leave-one-out cross-validation by the shortcut)

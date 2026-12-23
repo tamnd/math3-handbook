@@ -1,7 +1,7 @@
 ---
 title: "Phức kép"
 source: content/A10-homological-algebra/09-double-filtered/03-dbcx-double.md
-source_hash: "27116518"
+source_hash: "922f6dc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai bộ lọc của một phức toàn phần. Bên trái, phức con ${}^{I}F^
 
 Viết $H_I^{p,q}(C)$ cho đối đồng điều của hàng $q$ tại vị trí $(p, q)$, và $H_{II}^{p,q}(C)$ cho đối đồng điều của cột $p$ tại vị trí này. Cấu xạ $d_I$ tác động trên $H_{II}(C)$, và $d_{II}$ tác động trên $H_I(C)$, vì các hình vuông giao hoán.
 
-::: theorem thm:dbcx-double (Hai dãy phổ của một phức kép)
+::: theorem thm:dbcx-double (Hai dãy phổ của một phức kép) {lean="none: Mathlib không có hai dãy phổ của một phức kép"}
 Cho $C$ là một phức kép. Các bộ lọc @eq:dbcx-two-filtrations cho hai **dãy phổ của một phức kép**, với
 $$ {}^{I}E_1^{p,q} = H_{II}^{p,q}(C), \qquad {}^{I}E_2^{p,q} = H^p\big(H_{II}^{\bullet,q}(C), d_I\big) , $$ {#eq:dbcx-first}
 $$ {}^{II}E_1^{p,q} = H_I^{q,p}(C), \qquad {}^{II}E_2^{p,q} = H^p\big(H_I^{q,\bullet}(C), d_{II}\big) . $$ {#eq:dbcx-second}
@@ -42,7 +42,7 @@ Nhiều phức kép đến từ các phức xích, với $C^{-p,-q} = C_{p,q}$. 
 
 ## Bậc thang
 
-::: proposition prop:dbcx-staircase (Các vi phân qua một bậc thang)
+::: proposition prop:dbcx-staircase (Các vi phân qua một bậc thang) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $x_0 \in C^{p,q}$ với $d_{II}x_0 = 0$, và cho $r \geq 1$. Lớp của $x_0$ trong ${}^{I}E_1^{p,q}$ sống đến trang $r$ đúng khi có các $x_i \in C^{p+i,\,q-i}$ với $1 \leq i \leq r - 1$ thỏa
 $$ d_Ix_{i-1} = (-1)^{p+i-1}\,d_{II}x_i \qquad (1 \leq i \leq r - 1) . $$ {#eq:dbcx-staircase}
 Khi đó $d_r[x_0] = [d_Ix_{r-1}]$. Nói riêng, nếu $d_Ix_0 = d_{II}y$, thì $d_2[x_0] = (-1)^p[d_Iy]$.
@@ -72,7 +72,7 @@ Dãy thứ hai có ${}^{II}E_1$ với lớp của $e$ tại $(0, 0)$ và lớp c
 
 Trên một trường, các số chiều của mọi trang đến từ các hạng. Với một phức có lọc $C$ hữu hạn chiều, cho $\rho_n(p, q)$ là hạng của ánh xạ $F^pC^n \to C^{n+1}/F^qC^{n+1}$ mà $d$ cảm sinh. Khi đó $\dim Z_r^{p,n-p} = \dim F^pC^n - \rho_n(p, p + r)$.
 
-::: proposition prop:dbcx-ranks (Các trang từ các hạng)
+::: proposition prop:dbcx-ranks (Các trang từ các hạng) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Viết $z_r^p(n) = \dim Z_r^{p,\,n-p}$. Với $r \geq 1$ và $n = p + q$,
 $$ \dim E_r^{p,q} = z_r^p(n) - z_{r-1}^{p+1}(n) - z_{r-1}^{p-r+1}(n - 1) + z_r^{p-r+1}(n - 1) . $$ {#eq:dbcx-ranks}
 :::

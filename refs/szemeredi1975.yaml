@@ -1,11 +1,11 @@
 key: szemeredi1975
 type: article
 authors: [Endre Szemerédi]
-title: On sets of integers containing no k elements in arithmetic progression
-journal: Acta Arithmetica
+title: "On sets of integers containing k elements in arithmetic progression"
+journal: "Acta Arithmetica"
 volume: 27
 year: 1975
 pages: 199-245
 doi: 10.4064/aa-27-1-199-245
-open: true
-note: Proves that a set of whole numbers of positive upper density contains arithmetic progressions of each finite length. A form of the regularity lemma for bipartite graphs is one of its tools.
+open: false
+note: "The theorem for progressions of each length."

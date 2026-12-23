@@ -13,6 +13,9 @@ The **Frobenius element** $\operatorname{Frob}_{\mathfrak{P}}$ is the unique ele
 $$ \sigma(x) \equiv x^{\operatorname{N}\mathfrak{p}} \pmod{\mathfrak{P}} \quad \text{for all } x \in \mathcal{O}_L . $$ {#eq:ramk-frobenius}
 :::
 
+::: lean def:ramk-frobenius
+:::
+
 An element $\sigma$ of $G$ with @eq:ramk-frobenius is in $D(\mathfrak{P})$, because $x \in \mathfrak{P}$ gives $\sigma(x) \in \mathfrak{P}$. So it is enough to check the congruence. Three facts follow at once.
 
 - *The order of $\operatorname{Frob}_{\mathfrak{P}}$ is $f$.* So $\mathfrak{p}$ splits completely in $L$ exactly when $\operatorname{Frob}_{\mathfrak{P}} = 1$.
@@ -81,6 +84,9 @@ Let $p$ be a prime that does not divide $n$. Then $p$ is unramified in $\mathbb{
 Let $\zeta = \zeta_n$ and $\mathfrak{P}$ a prime over $p$. The polynomial $x^n - 1$ has the derivative $nx^{n-1}$, and $\zeta^n = 1$. Its roots are the $\zeta^i$, so $\prod_{i \neq j}(\zeta^i - \zeta^j) = \prod_i n\zeta^{i(n-1)}$ is $\pm n^n$. So $p$ does not divide $\operatorname{disc}(x^n - 1)$. By @prop:ramk-cycles $p$ is unramified, and the powers of $\zeta$ have distinct classes modulo $\mathfrak{P}$. The element $\operatorname{Frob}_{\mathfrak{P}}$ sends $\zeta$ to a power of $\zeta$ that is congruent to $\zeta^p$. So it sends $\zeta$ to $\zeta^p$, and it is $\sigma_p$. The order of $\sigma_p$ is the order of $p$ in $(\mathbb{Z}/n\mathbb{Z})^\times$. The rest is @eq:ramk-efg.
 :::
 
+::: lean thm:ramk-cyclotomic
+:::
+
 This is again the theorem of A5 on $\Phi_n$ modulo $p$ (@thm:cycl-mod-q). It proves what we saw in @ex:ramk-zeta5. It did not need the ring of integers of $\mathbb{Q}(\zeta_n)$. Chapter 9 shows that this ring is $\mathbb{Z}[\zeta_n]$ for every $n$.
 
 ::: example ex:ramk-zeta23 (Two cyclotomic fields)
@@ -111,6 +117,9 @@ First, $\sigma_p(s) = \sum_a \left(\frac aq\right)\zeta^{pa}$. With $b = pa$ we 
 Second, $\sigma_p$ is the Frobenius element of $p$ in $\mathbb{Q}(\zeta)$, so its restriction is the Frobenius element of $p$ in $E$. It is the identity exactly when $p$ splits completely in $E$. We have $q^* \equiv 1 \pmod 4$, so $p$ does not divide $d_E = q^*$, and @prop:ramk-quadratic applies. An odd $p$ splits completely exactly when $\left(\frac{q^*}{p}\right) = 1$. The prime $2$ splits completely exactly when $q^* \equiv 1 \pmod 8$, that is, when $q \equiv \pm 1 \pmod 8$.
 
 The two answers agree. For odd $p$ this is the first equation. The second follows with $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}$ (T1, @thm:qres-supplements).
+:::
+
+::: lean thm:ramk-reciprocity
 :::
 
 T1 gave two proofs of the law, in @thm:rcp-reciprocity and with Gauss sums in @sec:rcp-gauss-proof. It remarked that raising to the power $q$ acts on the field of the roots of unity in two ways. This is now a precise statement. The one way is the action of $\sigma_p$ on $\zeta$, and the other is the splitting of $p$ in the quadratic field. The question "is $q^*$ a square modulo $p$?" asks about infinitely many primes $p$, and the answer has a period in $p$ because $E$ is inside a cyclotomic field.

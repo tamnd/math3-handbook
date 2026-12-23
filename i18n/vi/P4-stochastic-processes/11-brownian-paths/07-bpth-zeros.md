@@ -1,13 +1,16 @@
 ---
 title: Tập không điểm
 source: content/P4-stochastic-processes/11-brownian-paths/07-bpth-zeros.md
-source_hash: "728ead16"
+source_hash: "c16b50fa"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: definition def:bpth-zero-set (Tập không điểm)
 **Tập không điểm của chuyển động Brown** là tập ngẫu nhiên $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$.
+:::
+
+::: lean def:bpth-zero-set
 :::
 
 Theo @cor:bpth-zeros-near-zero, hầu chắc chắn điểm $0 \in \mathcal{Z}$ là giới hạn của các không điểm khác. Vậy không thể liệt kê các không điểm theo thứ tự tăng dần.
@@ -22,6 +25,9 @@ Quỹ đạo liên tục, nên $\mathcal{Z}$ đóng. Theo @thm:bpth-lil, hầu c
 Về độ đo, đặt $B^n_t = B_{\lfloor nt \rfloor / n}$. Ánh xạ $(t, \omega) \mapsto B^n_t(\omega)$ là hằng theo $t$ trên mỗi khoảng $[\frac kn, \frac{k+1}{n})$, nên nó đo được trên $[0, \infty) \times \Omega$. Mỗi quỹ đạo đều liên tục, nên $B^n_t(\omega) \to B_t(\omega)$ với mọi $t$ và $\omega$, và do đó $(t, \omega) \mapsto B_t(\omega)$ đo được. Vậy tập $\{(t, \omega) : B_t(\omega) = 0\}$ đo được. Theo định lý Tonelli (@thm:fub-tonelli), độ đo Lebesgue $\lambda(\mathcal{Z})$ là một biến ngẫu nhiên, và
 $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 0 , $$
 vì $B_t \sim N(0, t)$ không có nguyên tử khi $t > 0$. Một biến không nhỏ hơn $0$ và có trung bình $0$ thì bằng $0$ hầu chắc chắn.
+:::
+
+::: lean prop:bpth-zero-set
 :::
 
 Vậy $\mathcal{Z}$ lớn theo một nghĩa và nhỏ theo một nghĩa khác. Hầu chắc chắn nó không chứa khoảng nào có độ dài dương, và mỗi thời điểm cố định $t > 0$ hầu chắc chắn nằm ngoài nó. Chương 12 dùng tính Markov mạnh để chứng minh rằng hầu chắc chắn không có không điểm nào cô lập. Điều này không suy ra từ @cor:bpth-zeros-near-zero, vì hệ quả đó nói về thời điểm cố định $0$, còn các không điểm khác là những thời điểm ngẫu nhiên.
@@ -47,6 +53,9 @@ func SignChanges(b []float64) []int {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-zeros
 :::
 
 ::: example ex:bpth-sign-changes (Có bao nhiêu khoảng đổi dấu?)

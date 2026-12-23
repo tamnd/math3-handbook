@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản
 source: content/G2-classical-geometry/05-affine-geometry/04-afg-fundamental.md
-source_hash: "87765198"
+source_hash: "e8ac314d"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Tự đẳng cấu duy nhất của trường $\mathbb{R}$ là ánh xạ đồng
 
 ::: proof
 Cho $\varphi$ là một tự đẳng cấu. Khi đó $\varphi(1) = 1$, và tính cộng cho $\varphi(k) = k$ với mỗi số nguyên $k$ và $\varphi(p/q) = p/q$ với mỗi số hữu tỉ. Nếu $s \ge 0$, thì $s = r^2$ với một số thực $r$, và $\varphi(s) = \varphi(r)^2 \ge 0$. Vậy $s \le t$ kéo theo $\varphi(s) \le \varphi(t)$. Với một số thực $x$ và các số hữu tỉ $a < x < b$, điều này cho $a \le \varphi(x) \le b$. Vì $a$ và $b$ có thể gần $x$ tùy ý, $\varphi(x) = x$.
+:::
+
+::: lean lem:afg-real-automorphism
 :::
 
 ## Bước 5: kết thúc chứng minh

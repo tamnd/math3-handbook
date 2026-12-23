@@ -15,6 +15,9 @@ $$ d(t) \le \bar d(t) \le \max_{x, y \in S} \mathbb{P}(T_{x, y} > t) . $$
 The pair $(X_t, Y_t)$ is a coupling of the laws $P^t(x, \cdot)$ and $P^t(y, \cdot)$. The coupling inequality of P1 (@lem:coupling-inequality) gives $d_{TV}(P^t(x, \cdot), P^t(y, \cdot)) \le \mathbb{P}(X_t \ne Y_t)$. If $X_t \ne Y_t$, then $T_{x, y} > t$. Take the maximum over $x$ and $y$, and use $d(t) \le \bar d(t)$.
 :::
 
+::: lean thm:mixt-coupling-bound
+:::
+
 A coupling is usually built step by step: a rule moves the pair, and each of the two moves by $P$ if we look at it by itself. The rule may let the two walks move together once they have met. Then $T_{x, y}$ is the first time with $X_t = Y_t$. The theorem turns the analysis of a matrix into the design of a rule, and a good rule makes the two copies meet fast.
 
 ## The cycle

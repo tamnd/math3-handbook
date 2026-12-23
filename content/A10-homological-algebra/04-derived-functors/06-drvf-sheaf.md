@@ -35,7 +35,7 @@ Left: the unit circle, cut into four arcs. Right: the imaginary part of a logari
 
 A continuous map $f\colon Y \to X$ pulls sections back: $s \in \mathcal{F}(X)$ gives the global section of $f^{-1}\mathcal{F}$ (@def:shv-images) with the germ $s_{f(y)}$ at the point $y$, in the notation of @eq:shv-inverse-stalk. Universality carries this to all degrees.
 
-::: proposition prop:drvf-pullback (Pullback of classes)
+::: proposition prop:drvf-pullback (Pullback of classes) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $f\colon Y \to X$ be continuous. There is exactly one family of homomorphisms $f^\ast\colon H^i(X, \mathcal{F}) \to H^i(Y, f^{-1}\mathcal{F})$ that is natural in $\mathcal{F}$, commutes with $\delta$, and is the pullback of sections for $i = 0$. For $g\colon W \to Y$ we have $(fg)^\ast = g^\ast f^\ast$.
 :::
 
@@ -45,7 +45,7 @@ By @eq:shv-inverse-stalk the functor $f^{-1}$ keeps the stalks. So it is exact (
 
 For the inclusion of a subspace $Y \subseteq X$ we write $\mathcal{F}|_Y$ for $f^{-1}\mathcal{F}$, $\alpha|_Y$ for $f^\ast\alpha$, and $H^i(Y, \mathcal{F})$ for $H^i(Y, \mathcal{F}|_Y)$. For an open set $U$ the sheaf $\mathcal{F}|_U$ is the restriction to the open subsets of $U$. The inverse image of a constant sheaf is constant, so there is also $f^\ast\colon H^i(X, A) \to H^i(Y, A)$.
 
-::: proposition prop:drvf-locally-zero (Classes of positive degree are locally zero)
+::: proposition prop:drvf-locally-zero (Classes of positive degree are locally zero) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $i > 0$ and $\alpha \in H^i(X, \mathcal{F})$. Each point of $X$ has an open neighborhood $U$ with $\alpha|_U = 0$.
 :::
 

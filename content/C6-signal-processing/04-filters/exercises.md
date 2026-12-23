@@ -102,6 +102,9 @@ Write a program for @alg:fltr-exchange. Design filters with 33, 63 and 67 taps f
 The filter $y[n] = x[n] + a\, y[n-1]$ has the taps $a^n$ for $n \ge 0$. Its response at $\omega = 0$ is their sum. State and prove in Lean that for a real number $x$ with $\lvert x \rvert < 1$ the series $\sum_n x^n$ converges and has the sum $\frac{1}{1 - x}$.
 :::
 
+::: lean exr:fltr-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why no filter removes all tones below 100 Hz and keeps all tones above it. What does a filter with an attenuation of 40 dB do in place of this?

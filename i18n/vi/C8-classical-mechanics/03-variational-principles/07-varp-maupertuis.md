@@ -1,7 +1,7 @@
 ---
 title: "Các nguyên lý Maupertuis và Fermat"
 source: content/C8-classical-mechanics/03-variational-principles/07-varp-maupertuis.md
-source_hash: "9cda1790"
+source_hash: "c161b5c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nguyên lý Hamilton cố định thời gian của chuyển động. Một nguy
 Cho $L$ là một Lagrangian trơn trên $TQ$ không phụ thuộc vào thời gian, và cho $p_i = \partial L/\partial v^i$. Tác dụng rút gọn của một đường cong trơn $\gamma \colon [a, b] \to Q$ là
 $$ S_0(\gamma) = \int_a^b \sum_i p_i \, (q^i)' \, dt = \int_\gamma \sum_i p_i \, dq^i , $$ {#eq:varp-reduced-action}
 với $p_i$ lấy tại $(\gamma, \gamma')$.
+:::
+
+::: lean def:varp-reduced-action
 :::
 
 Số $\sum_i p_i v^i$ là đạo hàm của $L$ tại $v$ theo hướng $v$ của thớ, nên nó không phụ thuộc vào bản đồ. Với hàm năng lượng (@def:lagm-energy-function), ở đây viết là $H_L = \sum_i p_i v^i - L$, nó là $L + H_L$. Với một hệ tự nhiên nó là $\lvert v \rvert_g^2$, gấp đôi động năng.
@@ -47,6 +50,9 @@ Nguyên lý Fermat nói rằng ánh sáng đi theo đường có thời gian nh�
 ::: proposition prop:varp-snell (Định luật khúc xạ)
 Cho $A = (0, a)$ và $B = (d, -b)$ với $a, b, d > 0$. Trong các đường đi gồm hai đoạn thẳng từ $A$ qua một điểm $(x, 0)$ đến $B$, đúng một đường có thời gian nhỏ nhất. Nó có $0 < x < d$, và các góc $\alpha_1$, $\alpha_2$ của nó với phương thẳng đứng thỏa mãn
 $$ \frac{\sin\alpha_1}{v_1} = \frac{\sin\alpha_2}{v_2} . $$ {#eq:varp-snell}
+:::
+
+::: lean prop:varp-snell
 :::
 
 Chứng minh là @exr:varp-snell. Với $a = b = 1$, $d = 2$, $v_1 = 1$ và $v_2 = 0.75$ ánh sáng đi qua tại $x = 1.270505$ (@fig:varp-refraction). Các sin là $0.785794$ và $0.589345$, với thương $4/3$. Thời gian là $3.267251$, so với $3.299832$ trên đường thẳng.

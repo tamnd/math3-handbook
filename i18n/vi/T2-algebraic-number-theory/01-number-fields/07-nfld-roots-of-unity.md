@@ -1,7 +1,7 @@
 ---
 title: "Các căn của đơn vị trong một trường"
 source: content/T2-algebraic-number-theory/01-number-fields/07-nfld-roots-of-unity.md
-source_hash: "6a793d68"
+source_hash: "69cca6b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $K$ là một trường số bậc $n$, và cho $\mu_K$ là tập mọi căn
 1. Tích và nghịch đảo của các căn của đơn vị là các căn của đơn vị, nên $\mu_K$ là một nhóm. Một căn của đơn vị là một số nguyên đại số, và các liên hợp của nó có giá trị tuyệt đối $1$. Theo @thm:nfld-bounded với $B = 1$, tập $\mu_K$ hữu hạn. Một nhóm con hữu hạn của nhóm nhân của một trường là cyclic (A3, @prop:fab-field-cyclic). Nó chứa $-1$, có cấp $2$, nên $w_K$ chẵn.
 2. Một căn nguyên thủy bậc $m$ của đơn vị là một phần tử cấp $m$ của $\mu_K$, nên $m \mid w_K$. Nó sinh ra một trường con của $K$ có bậc $\varphi(m)$ trên $\mathbb{Q}$ (A5, @thm:cycl-irreducible). Bậc của một trường con chia hết $n$ theo công thức tháp. Một phần tử sinh của $\mu_K$ là một căn nguyên thủy bậc $w_K$ của đơn vị, và điều này cho khẳng định cuối.
 3. Một phép nhúng thực là đơn ánh, và nó đưa $\mu_K$ đến các căn thực của đơn vị. Đó là $1$ và $-1$.
+:::
+
+::: lean prop:nfld-roots-of-unity
 :::
 
 Theo phần 3, một trường có bậc lẻ chỉ chứa $\pm 1$, và mọi trường hoàn toàn thực cũng vậy. Phần 2 chặn $w_K$, vì $\varphi(m)$ tiến đến vô cùng cùng với $m$ (@exr:nfld-roots-of-unity). Điều ngược lại của nó sai: $\varphi(4) = 2$ chia hết bậc của $\mathbb{Q}(\sqrt 2)$, nhưng trường này không có căn của đơn vị nào có cấp $4$. @exr:nfld-roots-of-unity chứng minh tính hữu hạn theo một cách khác, với cận $w_K \leq 2n^2$.

@@ -1,7 +1,7 @@
 ---
 title: Năm điểm
 source: content/G2-classical-geometry/06-conics-quadrics/06-cnq-five-points.md
-source_hash: "b5a8b183"
+source_hash: "4fdc5ecb"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ không có hạng tử tự do, vì $q(P) = 0$.
 
 ::: definition def:cnq-tangent (Tiếp tuyến)
 Đường thẳng đi qua $P$ với phương $v$ là một tiếp tuyến của $q$ tại $P$ nếu $t = 0$ là một nghiệm kép của @eq:cnq-restrict, tức là nếu $\beta = 0$.
+:::
+
+::: lean def:cnq-tangent
 :::
 
 ::: proposition prop:cnq-tangent (Tiếp tuyến) {lean="none: thư viện này chưa phát biểu kết quả này"}
@@ -82,6 +85,9 @@ Bốn điểm, ít hơn năm một điểm, để lại một tỉ số tự do.
 
 ::: definition def:cnq-pencil (Chùm cônic)
 Cho $q_1$ và $q_2$ là các cônic không là bội của nhau. **Chùm cônic** sinh bởi $q_1$ và $q_2$ là họ các đa thức $s q_1 + t q_2$, với $(s, t) \ne (0, 0)$ và sai khác một thừa số.
+:::
+
+::: lean def:cnq-pencil
 :::
 
 Mỗi phần tử của chùm đi qua mỗi điểm chung của $q_1$ và $q_2$.

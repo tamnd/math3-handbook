@@ -9,6 +9,9 @@ Let $\alpha$ be an element of a number field, with the conjugates $\alpha_1, \do
 $$ \operatorname{house}(\alpha) = \max_{1 \leq i \leq d} \lvert \alpha_i \rvert . $$ {#eq:nfld-house}
 :::
 
+::: lean def:nfld-house
+:::
+
 Many books draw the house as a small roof over the letter $\alpha$, and this gave the name. If $\alpha$ lies in a number field $K$ of degree $n$, then @prop:nfld-embeddings shows
 $$ \operatorname{house}(\alpha) = \max_{1 \leq i \leq n} \lvert \sigma_i(\alpha) \rvert . $$ {#eq:nfld-house-embeddings}
 The right side seems to depend on $K$, but the left side does not. For example, $\operatorname{house}(\sqrt 2 - 1) = 1 + \sqrt 2$ in $\mathbb{Q}(\sqrt 2)$ and in $\mathbb{Q}(\sqrt 2, \sqrt 3)$.
@@ -25,6 +28,9 @@ Let $\alpha$ and $\beta$ be elements of a number field $K$.
 Parts 1 and 2 hold for each $\lvert \sigma_i(\cdot) \rvert$, and we take the maximum in @eq:nfld-house-embeddings. For part 3, the product of the conjugates of $\alpha$ is $\pm m_\alpha(0)$. This is a rational integer by @prop:nfld-minimal-polynomial, and it is not $0$, since $m_\alpha$ is irreducible and $\alpha \neq 0$. So the product has absolute value at least $1$, and so has one of its factors.
 :::
 
+::: lean prop:nfld-house
+:::
+
 ## Finitely many integers
 
 ::: theorem thm:nfld-bounded (Integers with bounded conjugates)
@@ -37,6 +43,9 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 where $(-1)^ka_k$ is the sum of all products of $k$ of the $\alpha_i$ with different indices. There are $\binom{d}{k}$ such products, and each has absolute value at most $B^k$, so
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 The $a_k$ are rational integers by @prop:nfld-minimal-polynomial. So there are finitely many choices for each $a_k$, and finitely many polynomials $m_\alpha$ of degree at most $n$. Each has at most $n$ roots.
+:::
+
+::: lean thm:nfld-bounded
 :::
 
 All hypotheses are needed. The numbers $\sqrt[k]{2}$ all have house at most $2$, but their degrees grow. And the bound must hold for all conjugates: the powers of $\sqrt 2 - 1$ are infinitely many integers of degree $2$ in the interval $(0, 1)$. The number $\alpha$ must also be an integer, since there are infinitely many rational numbers between $0$ and $1$.
@@ -109,6 +118,9 @@ Let $\alpha \neq 0$ be an algebraic integer whose conjugates all have absolute v
 
 ::: proof
 Let $K = \mathbb{Q}(\alpha)$, of degree $n$. The powers $\alpha, \alpha^2, \alpha^3, \dots$ are integers of $K$, so their degrees are at most $n$. By @prop:nfld-house, $\operatorname{house}(\alpha^k) = \operatorname{house}(\alpha)^k \leq 1$. By @thm:nfld-bounded with $B = 1$ there are finitely many such integers. So two powers are equal, say $\alpha^k = \alpha^l$ with $k < l$. Since $\alpha \neq 0$, we get $\alpha^{l-k} = 1$.
+:::
+
+::: lean thm:nfld-kronecker
 :::
 
 The proof uses both properties of the house: a power of $\alpha$ has the power of its size, and few integers are small. Conversely, a root of unity has the house $1$, because each conjugate is again a root of unity. So the integers of house $1$ are the roots of unity, and every other nonzero integer has a house greater than $1$. How close to $1$ can it be? @exr:nfld-smallest-house follows this question.

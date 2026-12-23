@@ -22,6 +22,9 @@ Name the letters $0, 1, \dots, q - 1$, and compute with them modulo $q$. The dis
 $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = k} \omega^{(u - u') \cdot v} = \sum_{\operatorname{wt}(v) = k} \Bigl| \sum_{u \in C} \omega^{u \cdot v} \Bigr|^2 \ge 0 . $$ {#eq:macw-square}
 :::
 
+::: lean prop:macw-lp-nonnegative
+:::
+
 So the unknown numbers $A_d, \dots, A_n$ satisfy linear inequalities. A linear program maximizes a linear function, here their sum, under linear inequalities.
 
 ::: theorem thm:macw-lp (Delsarte's linear programming bound) {lean="none: rests on prop:macw-orthogonality"}

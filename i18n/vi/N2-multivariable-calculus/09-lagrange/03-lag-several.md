@@ -1,7 +1,7 @@
 ---
 title: Nhiều ràng buộc
 source: content/N2-multivariable-calculus/09-lagrange/03-lag-several.md
-source_hash: "262c6518"
+source_hash: "3253c969"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Theo định lý hàm ẩn (@thm:implicit-function), tồn tại một tập m�
 Viết $\mathbf{v} = (\mathbf{p}, \mathbf{q})$ theo cùng cách đó. Khi đó $D\mathbf{g}(\mathbf{a}) \mathbf{v} = A \mathbf{p} + B \mathbf{q} = \mathbf{0}$, nên $\mathbf{q} = -B^{-1} A \mathbf{p} = D\boldsymbol{\varphi}(\mathbf{b}) \mathbf{p}$. Chọn $\delta > 0$ sao cho $\mathbf{b} + t \mathbf{p}$ thuộc $V$ với $|t| < \delta$, và đặt
 $$ \boldsymbol{\gamma}(t) = \big( \mathbf{b} + t \mathbf{p}, \; \boldsymbol{\varphi}(\mathbf{b} + t \mathbf{p}) \big) . $$
 Đường cong này thuộc lớp $C^1$, nằm trong $S$, và đi qua $\mathbf{a}$ tại $t = 0$. Vận tốc của nó tại 0 là $(\mathbf{p}, D\boldsymbol{\varphi}(\mathbf{b}) \mathbf{p}) = (\mathbf{p}, \mathbf{q}) = \mathbf{v}$.
+:::
+
+::: lean lem:lag-tangent-curves
 :::
 
 ## Định lý

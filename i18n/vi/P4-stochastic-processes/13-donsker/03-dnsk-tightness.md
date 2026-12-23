@@ -1,7 +1,7 @@
 ---
 title: "Tính chặt trong không gian các quỹ đạo"
 source: content/P4-stochastic-processes/13-donsker/03-dnsk-tightness.md
-source_hash: "42e02963"
+source_hash: "51342371"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ Theo định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli), một tập $F \subset
 ::: definition def:dnsk-modulus-tight (Môđun nhỏ đều)
 Cho $\mu_1, \mu_2, \ldots$ là các phân phối trên $C[0, 1]$. Chúng có môđun nhỏ đều nếu với mỗi $\varepsilon > 0$
 $$ \lim_{\delta \to 0} \limsup_{n \to \infty} \mu_n\{x : \omega_x(\delta) \ge \varepsilon\} = 0 . $$ {#eq:dnsk-small-modulus}
+:::
+
+::: lean def:dnsk-modulus-tight
 :::
 
 ::: theorem thm:dnsk-tightness (Tính chặt trong $C[0, 1]$) {lean="none: chứng minh kết hợp định lý Arzelà-Ascoli với một ước lượng dài cho môđun liên tục, mà Lean chưa có"}
@@ -58,6 +61,9 @@ $$ \omega_x(\delta) \le 3 \max_{1 \le j \le r} \ \max_{t_{j-1} \le s \le t_j} \l
 ::: proof
 Gọi $m$ là cực đại kép, và cho $s < t \le s + \delta$. Nếu $s$ và $t$ nằm trong cùng một khối, thì $\lvert x(s) - x(t) \rvert \le 2m$. Nếu không, chúng nằm trong hai khối kề nhau, $t_{j-1} \le s \le t_j \le t$, vì nếu có cả một khối nằm hẳn giữa chúng thì khối đó dài ít nhất $\delta$. Khi đó
 $$ \lvert x(s) - x(t) \rvert \le \lvert x(s) - x(t_{j-1}) \rvert + \lvert x(t_{j-1}) - x(t_j) \rvert + \lvert x(t_j) - x(t) \rvert \le 3m . $$
+:::
+
+::: lean lem:dnsk-blocks
 :::
 
 Khối cuối cùng có thể ngắn hơn $\delta$. Đối với các phân phối, bổ đề và cận hợp cho

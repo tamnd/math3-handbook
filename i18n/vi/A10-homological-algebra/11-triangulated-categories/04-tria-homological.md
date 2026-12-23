@@ -1,7 +1,7 @@
 ---
 title: "Các hàm tử đồng điều"
 source: content/A10-homological-algebra/11-triangulated-categories/04-tria-homological.md
-source_hash: "f03b6ba6"
+source_hash: "dc90bffc"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Phạm trù đối của một phạm trù tam giác là tam giác, với phép 
 
 ## Các vật compact
 
-::: definition def:tria-compact (Vật compact và vật sinh)
+::: definition def:tria-compact (Vật compact và vật sinh) {lean="none: Mathlib không có các vật compact của một phạm trù tam giác"}
 Cho $\mathcal{T}$ là một phạm trù tam giác có mọi đối tích. Một vật $C$ là một **vật compact** nếu ánh xạ
 $$ \bigoplus_i \operatorname{Hom}(C, X_i) \to \operatorname{Hom}\Bigl(C, \bigoplus_i X_i\Bigr) $$
 là song ánh với mỗi họ $(X_i)$. Một tập $\mathcal{G}$ các vật *sinh ra* $\mathcal{T}$ nếu $X = 0$ là vật duy nhất với $\operatorname{Hom}(G, X[n]) = 0$ với mọi $G \in \mathcal{G}$ và mọi $n$.
@@ -60,7 +60,7 @@ Trong $\mathsf{K}(\mathsf{Ab})$, ta có $\operatorname{Hom}(\mathbb{Z}, X[n]) = 
 
 ## Nhóm của một phạm trù tam giác
 
-::: definition def:tria-k0 (Nhóm Grothendieck)
+::: definition def:tria-k0 (Nhóm Grothendieck) {lean="none: Mathlib không có nhóm Grothendieck của một phạm trù tam giác"}
 Cho $\mathcal{T}$ là một phạm trù tam giác có các lớp đẳng cấu lập thành một tập. *Nhóm Grothendieck* $K_0(\mathcal{T})$ là nhóm abel với một phần tử sinh $[X]$ cho mỗi lớp đẳng cấu và một quan hệ $[Y] = [X] + [Z]$ cho mỗi tam giác phân biệt $X \to Y \to Z \to X[1]$.
 :::
 

@@ -12,6 +12,9 @@ $$ X(z) = \sum_{n \in \mathbb{Z}} x[n]\, z^{-n} , $$ {#eq:ztrf-transform}
 defined at each $z \in \mathbb{C} \setminus \{0\}$ at which the sum converges absolutely. The **region of convergence** of $x$ is the largest open subset of $\mathbb{C} \setminus \{0\}$ on which it converges absolutely.
 :::
 
+::: lean def:ztrf-z-transform
+:::
+
 The signal $x = (3, 0, 1)$ at the times $-1, 0, 1$ has $X(z) = 3z + \frac1z$. The region of every finite signal is $\mathbb{C} \setminus \{0\}$.
 
 On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)$. So the transform $\hat x$ of @def:ltis-frequency-response is the z-transform on the unit circle. And $X(\rho e^{i\omega})$ is the transform $\hat x$ of the signal $x[n] \rho^{-n}$.
@@ -81,6 +84,9 @@ Part (a) is @exr:ztrf-shift. For (b), $\sum_n c^n x[n] z^{-n} = \sum_n x[n] (z/c
 (e) Let $z \in A_x \cap A_y$. All terms being nonnegative, we may sum in any order:
 $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big) \Big( \sum_m |y[m]| |z|^{-m} \Big) < \infty . $$
 So the inner sum is finite for each $n$, and the same change of order without the bars gives $X(z) Y(z)$.
+:::
+
+::: lean prop:ztrf-rules
 :::
 
 Part (e) turns a convolution into a product, as @eq:ltis-product-rule does on the circle, but it also works for signals that grow.

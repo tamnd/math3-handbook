@@ -55,6 +55,9 @@ Let $a$ have length $L$ and $b$ length $M$, and let $N \ge L + M - 1$. Extend bo
 Fix $j$ with $0 \le j \le N - 1$. A term $a_m b_{(j - m) \bmod N}$ with $m \ge L$ is zero. For $m < L$ and $m > j$ the index $(j - m) \bmod N = N + j - m$ is at least $N - L + 1 \ge M$, so the padded $b$ is zero there. The remaining terms have $0 \le j - m$, with no wrap, and they are the terms of the linear convolution. For $j \ge L + M - 1$ each of them has $j - m \ge M$, so all vanish.
 :::
 
+::: lean prop:tgi-zero-padding
+:::
+
 The Go function pads to the least power of 2 that is at least $L + M - 1$ and calls the circular convolution:
 
 ```go file=examples/C1/fourier/fourier.go region=convolve

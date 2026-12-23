@@ -8,7 +8,7 @@ Let $C$ be a complex of modules with a chain of subcomplexes $F^pC \supseteq F^{
 $$ D^{p,q} = H^{p+q}(F^pC) , \qquad E^{p,q} = H^{p+q}(F^pC/F^{p+1}C) . $$ {#eq:spsq-filtered-couple}
 Then all the sequences fit into one triangle of bigraded modules.
 
-::: definition def:spsq-exact-couple (Exact couple)
+::: definition def:spsq-exact-couple (Exact couple) {lean="none: Mathlib has no exact couples"}
 An **exact couple** consists of two modules $D$ and $E$ and three homomorphisms
 $$ D \xrightarrow{\ i\ } D \xrightarrow{\ j\ } E \xrightarrow{\ k\ } D \xrightarrow{\ i\ } D $$ {#eq:spsq-couple}
 such that $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ and $\operatorname{im} k = \ker i$. Its *differential* is $d = jk\colon E \to E$.
@@ -16,7 +16,7 @@ such that $\operatorname{im} i = \ker j$, $\operatorname{im} j = \ker k$ and $\o
 
 Since $kj = 0$, we have $dd = j(kj)k = 0$. For @eq:spsq-filtered-couple, $i$ is induced by the inclusions, $j$ by the projections, and $k$ is the connecting morphism. The *bidegree* of a homomorphism is the pair by which it changes $(p, q)$. Here it is $(-1, 1)$ for $i$, $(0, 0)$ for $j$ and $(1, 0)$ for $k$. So $d$ has the bidegree $(1, 0)$, as $d_1$ should have.
 
-::: theorem thm:spsq-derived-couple (Derived couple)
+::: theorem thm:spsq-derived-couple (Derived couple) {lean="none: the statement uses exact couples, which Mathlib does not have"}
 Let $(D, E, i, j, k)$ be an exact couple. Put $D' = iD$, and let $E' = \ker d/\operatorname{im} d$. Then
 $$ i'(y) = i(y), \qquad j'(ix) = [jx], \qquad k'[e] = ke $$ {#eq:spsq-derived}
 are well defined homomorphisms, and $(D', E', i', j', k')$ is again an exact couple.
@@ -44,7 +44,7 @@ With bidegrees, $j'$ goes from the place of $ix$ back to the place of $x$. So $j
 
 ## The pages in one step
 
-::: proposition prop:spsq-explicit (Explicit pages)
+::: proposition prop:spsq-explicit (Explicit pages) {lean="none: the statement uses exact couples, which Mathlib does not have"}
 Let $i^{r-1}$ be the $(r-1)$-fold composite of $i$. The $r$-th couple is $D_r = i^{r-1}D$ and
 $$ E_r = k^{-1}(i^{r-1}D) \,/\, j(\ker i^{r-1}) . $$ {#eq:spsq-explicit}
 The differential $d_r[e]$ is found as follows: write $ke = i^{r-1}x$, and take $[jx]$.
@@ -68,7 +68,7 @@ So the Bockstein homomorphism does not see the group $\mathbb{Z}/4$, but the sec
 
 Over a field one can say more. Let $C$ be a complex of vector spaces of finite total dimension, with subcomplexes $C = F^sC \supseteq F^{s+1}C \supseteq \cdots \supseteq F^tC = 0$. The *layer* of an element $c \neq 0$ is the largest $p$ with $c \in F^pC$. A basis of $C$ is *adapted* if each $F^pC$ is spanned by the basis elements in it, and if each element of the basis lies in some $C^n$.
 
-::: proposition prop:spsq-adapted (A filtered complex over a field)
+::: proposition prop:spsq-adapted (A filtered complex over a field) {lean="none: the statement uses the spectral sequence of a filtered complex in an abelian category, which Mathlib does not have"}
 The complex $C$ has an adapted basis such that $d$ sends each element of it to $0$ or to another element of it, and different elements that do not go to $0$ to different elements. For $r \geq 1$ the dimension of $E_r^{p,q}$ is the number of basis elements of layer $p$ in degree $p + q$ that do not belong to a pair $x \mapsto y$ whose layers differ by less than $r$.
 :::
 

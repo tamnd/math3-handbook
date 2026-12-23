@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay nhị phân"
 source: content/D5-coding-theory/03-hamming-golay/05-hgol-golay.md
-source_hash: "0069a748"
+source_hash: "aa0776cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -108,12 +108,18 @@ Giả sử $c = (u, v)$ là một từ mã trọng số 4, tức là $\operatorn
 Mỗi trường hợp đều mâu thuẫn với $\operatorname{wt}(c) = 4$.
 :::
 
+::: lean prop:hgol-no-weight-4
+:::
+
 ::: theorem thm:hgol-golay24 (Mã Golay mở rộng)
 Mã $\mathcal{G}_{24}$ là một mã $[24, 12, 8]$ tự đối ngẫu, và các trọng số của nó nằm trong các số $0, 8, 12, 16, 24$.
 :::
 
 ::: proof
 Mọi trọng số đều chia hết cho 4, và trọng số 4 không xuất hiện. Vậy $d \ge 8$, và hàng 1 của ma trận sinh có trọng số 8. Mã chứa từ $11 \dots 1$ (@exr:lcod-self-dual-ones). Nếu $c$ có trọng số 20 thì $c + 11 \dots 1$ sẽ là một từ mã trọng số 4. Vậy trọng số 20 không xuất hiện.
+:::
+
+::: lean thm:hgol-golay24
 :::
 
 ## Mã hoàn hảo độ dài 23
@@ -124,6 +130,9 @@ Mã $\mathcal{G}_{23}$ là một mã $[23, 12, 7]$, và nó hoàn hảo với b�
 
 ::: proof
 Hàng $i = 11$ của ma trận sinh có trọng số 8, và phần tử cuối cùng của nó là $b_{11, 11} = 1$, vì $0 \in D$. Vậy @prop:hgol-modify cho một mã $[23, 12, 7]$. Theo @eq:hgol-ball-23, ta có $2^{12} \cdot V_2(23, 3) = 2^{12} \cdot 2^{11} = 2^{23}$, chính là @eq:hgol-perfect-count với $t = 3$.
+:::
+
+::: lean thm:hgol-golay23-perfect
 :::
 
 Vị trí cuối cùng không có gì đặc biệt. Với mỗi vị trí, có một hàng trọng số 8 trong một trong hai ma trận sinh có chữ số 1 tại vị trí đó. Vậy đục lỗ $\mathcal{G}_{24}$ tại một vị trí bất kỳ đều cho một mã hoàn hảo $[23, 12, 7]$. Theo chiều ngược lại, mọi từ của $\mathcal{G}_{24}$ đều có trọng số chẵn, nên chữ cái cuối cùng là bit chẵn lẻ của các chữ cái còn lại. Vậy $\mathcal{G}_{24}$ là mã mở rộng của $\mathcal{G}_{23}$.

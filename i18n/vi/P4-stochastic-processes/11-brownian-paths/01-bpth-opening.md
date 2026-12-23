@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo gồ ghề đến mức nào
 source: content/P4-stochastic-processes/11-brownian-paths/01-bpth-opening.md
-source_hash: "07a74645"
+source_hash: "98ad8ed0"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ func LargestIncrements(b []float64) []float64 {
 // Levy returns sqrt(2 h log(1/h)).
 func Levy(h float64) float64 { return math.Sqrt(2 * h * math.Log(1/h)) }
 ```
+:::
+
+::: lean alg:bpth-modulus
 :::
 
 Bảng sau cho một quỹ đạo mô phỏng với $2^{20}$ bước, từ hạt giống Go $1$. Cực đại chỉ được lấy trên các thời điểm lưới $t$.

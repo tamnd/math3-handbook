@@ -1,7 +1,7 @@
 ---
 title: "Đếm số bước"
 source: content/F5-computability/14-time/01-pnp-time.md
-source_hash: "2635fa41"
+source_hash: "5a4b202c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Thời gian của một lần chạy là số bước của nó (@def:turm-confi
 1. Cho $M$ là một máy Turing, có một băng hoặc nhiều băng (@def:turm-machine, @def:turm-multitape), dừng trên mọi từ trên bảng chữ cái vào $\Sigma$ của nó. Thời gian $t_M(w)$ của $M$ trên $w$ là số bước của lần chạy của nó trên $w$. Ta gọi **độ phức tạp thời gian** của $M$ là hàm
 $$ t_M(n) = \max \{ t_M(w) : w \in \Sigma^*, \ |w| = n \} . $$
 2. Một chương trình thanh ghi có số học có các lệnh của @def:rgm-program và thêm bốn lệnh: $\mathrm{add}(i, j, k)$ đặt $R_i$ bằng $R_j + R_k$, $\mathrm{sub}(i, j, k)$ đặt nó bằng $R_j \mathbin{\dot -} R_k$, $\mathrm{half}(i, j)$ đặt nó bằng $\lfloor R_j / 2 \rfloor$ và $\mathrm{mul}(i, j, k)$ đặt nó bằng $R_j R_k$. *Chi phí đơn vị* của một lần chạy là số lệnh mà nó thực hiện, không kể $\mathrm{halt}$. *Chi phí lôgarit* của nó tính cho mỗi lệnh như vậy $1$ cộng với độ dài nhị phân $\ell(R)$ của mỗi đối số thanh ghi, đếm cả lặp lại và lấy trước khi thực hiện lệnh, trong đó $\ell(0) = 0$ và $\ell(x) = \lfloor \log_2 x \rfloor + 1$ với $x \ge 1$.
+:::
+
+::: lean def:pnp-time
 :::
 
 Độ phức tạp thời gian là một trường hợp xấu nhất. Máy Succ của @prop:turm-binary-successor cộng $1$ vào một số trong hệ nhị phân. Nó cần $2n + 2$ bước trên mỗi từ độ dài $n$ khác $1^n$, và $2n + 3$ bước trên $1^n$, kể cả khi $n = 0$, nên $t_{\mathrm{Succ}}(n) = 2n + 3$. Máy Pal của @prop:turm-palindromes cần $(n + 1)(n + 2)/2 + 1$ bước trên mỗi xâu đối xứng độ dài $n$ và ít hơn trên các từ khác, nên đây là $t_{\mathrm{Pal}}(n)$. Phép kiểm thử `TestWorst` kiểm tra cả hai với $n \le 10$.

@@ -9,6 +9,9 @@ The **total progeny** of a branching process is
 $$ N = Z_0 + Z_1 + Z_2 + \cdots \in \{1, 2, \ldots\} \cup \{\infty\} . $$
 :::
 
+::: lean def:brp-progeny
+:::
+
 Since the $Z_n$ are integers, $N < \infty$ holds exactly when the line dies out, so $\mathbb{P}(N < \infty) = q$. For $m < 1$ the mean is $\mathbb{E}[N] = \sum_n m^n = \frac{1}{1 - m}$.
 
 ## A walk that counts the open cases
@@ -29,6 +32,9 @@ Let $x_1, \ldots, x_n$ be integers with $x_i \ge -1$ and $x_1 + \cdots + x_n = -
 
 ::: proof
 Let $h_i = x_1 + \cdots + x_i$ for $0 \le i \le n$, and $h_{n + i} = h_i - 1$, so that the $h_i$ continue the walk by a second round. The shift by $r$ has the partial sums $h_{r + i} - h_r$ for $1 \le i \le n$. It has the property exactly when $h_{r+i} \ge h_r$ for $1 \le i < n$. For $r < r + i < n$ this says that $h_r$ is at most each later value of the first round. For $r + i = n + l$ with $0 \le l < r$ it says $h_l - 1 \ge h_r$, so $h_r$ is less than each earlier value. Both hold together exactly when $r$ is the first place where $h_0, \ldots, h_{n-1}$ has its minimum.
+:::
+
+::: lean lem:brp-cycle
 :::
 
 ::: pitfall pit:brp-cycle-steps (Steps down of more than one)

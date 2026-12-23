@@ -1,7 +1,7 @@
 ---
 title: "Phức Hom và tích tensor"
 source: content/A10-homological-algebra/01-chain-complexes/07-chcx-hom-tensor.md
-source_hash: "a45a9d3b"
+source_hash: "f4b3ec4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \operatorname{Hom}^n(A, B) = \prod_{i \in \mathbb{Z}} \operatorname{Hom}(A^i,
 Dấu này làm cho $d^2 = 0$: trong $d(d(f))$, hai số hạng $d_B f d_A$ có dấu ngược nhau (@exr:chcx-signs). Nó theo *quy tắc dấu*: khi một ký hiệu bậc $p$ đi qua một ký hiệu bậc $q$, dấu $(-1)^{pq}$ xuất hiện. Vi phân có bậc $1$. Theo các phần tử, @eq:chcx-hom-complex nói rằng
 $$ d(f(a)) = (df)(a) + (-1)^n f(da) . $$ {#eq:chcx-leibniz-hom}
 
-::: theorem thm:chcx-hom-cohomology (Đối đồng điều của phức Hom)
+::: theorem thm:chcx-hom-cohomology (Đối đồng điều của phức Hom) {lean="none: Mathlib có phức Hom, nhưng không có sự đồng nhất đối đồng điều của nó với các cấu xạ trong phạm trù đồng luân ở dạng này"}
 Với mọi phức $A$ và $B$ trong một phạm trù cộng tính và mọi $n$,
 $$ Z^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{Ch}(\mathcal{A})}(A, B[n]), \qquad H^n \operatorname{Hom}^\bullet(A, B) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, B[n]) . $$
 :::
@@ -39,14 +39,14 @@ Với một vật $M$ ở bậc $0$, phức $\operatorname{Hom}^\bullet(M, B)$ l
 
 ## Tích tensor
 
-::: definition def:chcx-tensor-complex (Tích tensor của các phức)
+::: definition def:chcx-tensor-complex (Tích tensor của các phức) {lean="none: Mathlib không có tích tenxơ của các phức"}
 Cho $R$ là một vành, $A$ là một phức các $R$-môđun phải và $B$ là một phức các $R$-môđun trái. **Tích tensor của các phức** $A \otimes_R B$ là phức các nhóm abel với
 $$ (A \otimes_R B)^n = \bigoplus_{i + j = n} A^i \otimes_R B^j, \qquad d(a \otimes b) = da \otimes b + (-1)^i a \otimes db \ \text{ với } a \in A^i . $$ {#eq:chcx-tensor}
 :::
 
 Vi phân đi qua $a$ để đến $b$, nên dấu là $(-1)^i$. Nếu $A$ là một phức các $(S, R)$-song môđun, thì $A \otimes_R B$ là một phức các $S$-môđun trái. Điều tương tự đúng ở bên phải cho $B$. Với $R$ giao hoán, hai thứ tự chỉ khác nhau một dấu: $a \otimes b \mapsto (-1)^{ij} b \otimes a$ là một đẳng cấu $A \otimes_R B \cong B \otimes_R A$ (@exr:chcx-swap).
 
-::: theorem thm:chcx-adjunction (Phép liên hợp tensor-Hom cho các phức)
+::: theorem thm:chcx-adjunction (Phép liên hợp tensor-Hom cho các phức) {lean="none: phát biểu dùng tích tenxơ của các phức, mà Mathlib không có"}
 Cho $R$ và $S$ là các vành.
 
 1. Cho $A$ là một phức các $R$-môđun phải, $B$ là một phức các $(R, S)$-song môđun và $C$ là một phức các $S$-môđun phải. Khi đó
@@ -68,7 +68,7 @@ Phần 1 không có dấu, vì thứ tự của $f$, $a$ và $b$ là như nhau �
 
 ## Phép dịch chuyển trong cả hai cách dựng
 
-::: proposition prop:chcx-shift-signs (Phép dịch chuyển của phức Hom và của tích tensor)
+::: proposition prop:chcx-shift-signs (Phép dịch chuyển của phức Hom và của tích tensor) {lean="none: phát biểu dùng tích tenxơ của các phức, mà Mathlib không có"}
 Có các đẳng cấu tự nhiên của các phức
 
 1. $\operatorname{Hom}^\bullet(A, B[1]) = \operatorname{Hom}^\bullet(A, B)[1]$, không có dấu;

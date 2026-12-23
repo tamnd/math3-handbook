@@ -13,6 +13,9 @@ Let $\mu > 0$ be the step, and let $h_0 \in \mathbb{R}^L$. The **least mean squa
 $$ e[n] = d[n] - h_n^{\mathsf T} x_n , \qquad h_{n+1} = h_n + \mu\, e[n]\, x_n . $$ {#eq:fltr-lms}
 :::
 
+::: lean def:fltr-lms
+:::
+
 ::: algorithm alg:fltr-lms (Learning filter)
 **Input:** the input $x$, the wanted signal $d$, the number $L$ of taps and the step $\mu$.
 
