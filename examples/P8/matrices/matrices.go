@@ -1,8 +1,8 @@
 // Package matrices computes the examples of P8 Chapter 6 on random matrices.
 //
 // It finds the largest and the smallest singular value of a matrix by the
-// power method, collects a net of the sphere by a greedy search, and draws a
-// random network with two groups and finds the groups from an eigenvector.
+// power method, collects separated points of the sphere by a random search, and
+// finds the two groups of a random network from an eigenvector.
 //
 // Each sampler takes a generator of Go's math/rand/v2, so that a run with a
 // fixed seed prints the same numbers each time.
@@ -127,7 +127,7 @@ func Singular(rng *rand.Rand, a [][]float64, k int) (largest, smallest float64) 
 
 // Net returns points of the unit sphere of R^n with all distances at least
 // eps. It stops when the given number of draws in a row have found no new
-// point.
+// point. The points are a net of the draws, and not always of the sphere.
 func Net(rng *rand.Rand, n int, eps float64, failures int) [][]float64 {
 	var net [][]float64
 	for failed := 0; failed < failures; {

@@ -27,7 +27,7 @@ Prove @prop:rmn-packing. Treat the case that a number is $\infty$.
 :::
 
 ::: exercise exr:rmn-net-norm {level=2}
-Prove both parts of @lem:rmn-net-norm. For part 2 use that a symmetric matrix $S$ has a unit eigenvector $x$ with $\lvert \langle Sx, x \rangle \rvert = \lVert S \rVert$.
+Prove both parts of @lem:rmn-net-norm.
 :::
 
 ::: exercise exr:rmn-cube {level=2}
@@ -46,7 +46,7 @@ Prove @lem:rmn-decoupling.
 
 1. Let $\delta_1, \ldots, \delta_n$ be independent of $X$ and of each other, with the values $0$ and $1$ of probability $\frac12$. Show that $\langle X, BX \rangle$ is the mean over $\delta$ of $4 \sum_{i,j} \delta_i (1 - \delta_j) b_{ij} X_i X_j$, and use Jensen's inequality.
 2. Conclude that there is a set $I$ with $\mathbb{E} F(\langle X, BX \rangle) \le \mathbb{E} F\big( 4 \sum_{i \in I, j \notin I} b_{ij} X_i X_j' \big)$.
-3. Add the other terms of $4 \langle X, BX' \rangle$. Show that they have the conditional mean $0$, and use Jensen's inequality again.
+3. Show that the other terms of $4 \langle X, BX' \rangle$ have the conditional mean $0$, and use Jensen's inequality again.
 :::
 
 ::: exercise exr:rmn-mean-norm {level=2}
@@ -61,13 +61,13 @@ Let $G$ be an $m \times n$ matrix with independent entries of the law $N(0, 1)$.
 :::
 
 ::: exercise exr:rmn-distance {level=3}
-Prove @cor:rmn-distance. Compute $\mathbb{E} \operatorname{dist}(X, E)^2$, and treat the square root as in the proof of @thm:rmn-two-sided. Why is $K \ge 1$?
+Prove @cor:rmn-distance. Treat the square root as in the proof of @thm:rmn-two-sided.
 :::
 
 ::: exercise exr:rmn-low-rank {level=3}
 Let $1 \le r \le \min(m, n)$, and let $R_r$ be the set of the real $m \times n$ matrices $X$ of rank at most $r$ with $\lVert X \rVert_F \le 1$. Prove for $0 < \varepsilon \le 1$
 $$ N(R_r, \lVert \cdot \rVert_F, \varepsilon) \le \Big( \frac5\varepsilon \Big)^{(m + n) r} . $$
-Hint: write $X = Y Z^{\mathsf T}$ with $\lVert Y \rVert_F \le 1$ and $Z^{\mathsf T} Z = I_r$. The proof of @eq:rmn-volume holds for every norm on $\mathbb{R}^d$.
+Hint: write $X = Y Z^{\mathsf T}$ with $\lVert Y \rVert_F \le 1$ and $Z^{\mathsf T} Z = I_r$.
 :::
 
 ::: exercise exr:rmn-density {level=3}
@@ -102,7 +102,7 @@ The function `Network` in `examples/P8/matrices/` draws a table with two groups 
 :::
 
 ::: exercise exr:rmn-lean-net {level=2 lean=true}
-Prove the main step of @eq:rmn-net-symmetric in Lean. The hypothesis `hS` gives a unit vector at which the form has the absolute value $\lVert S \rVert$. For a symmetric $S$ on a space of finite dimension it exists.
+Prove the main step of @eq:rmn-net-symmetric in Lean. The hypothesis `hS` gives a unit vector at which the form has the absolute value $\lVert S \rVert$. For a symmetric $S$ on a space of finite dimension that is not $\{0\}$ it exists.
 
 ```lean
 open scoped InnerProductSpace

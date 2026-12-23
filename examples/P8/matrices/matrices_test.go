@@ -2,6 +2,7 @@ package matrices
 
 import (
 	"math"
+	"math/bits"
 	"math/rand/v2"
 	"testing"
 )
@@ -103,6 +104,27 @@ func TestUnionCost(t *testing.T) {
 	near(t, "constant for the radius 1/8", 8.0/3*math.Sqrt(math.Log(17)), 4.4885, 5e-4)
 	near(t, "constant of the theorem", 4*math.Sqrt(2/math.Pi), 3.19, 5e-3)
 	near(t, "arc sine", 2/math.Pi*math.Asin(1/(2*math.Sqrt2)), 0.23, 5e-3)
+	near(t, "root of log 2", math.Sqrt(math.Log(2)), 0.83, 5e-3)
+	near(t, "steps for the factor 0.99", math.Log(1000)/-math.Log(0.99), 687.3, 0.05)
+	if d := 3 / math.Sqrt2; d <= 2 {
+		t.Errorf("rows of different groups have the distance %v", d)
+	}
+}
+
+// The cube with ten signs: the sizes of the balls and the two bounds.
+func TestCube(t *testing.T) {
+	var ball [3]int
+	for p := range 1 << 10 {
+		for r := bits.OnesCount(uint(p)); r < 3; r++ {
+			ball[r]++
+		}
+	}
+	if ball[1] != 11 || ball[2] != 56 {
+		t.Errorf("the balls have %d and %d points", ball[1], ball[2])
+	}
+	if low, high := (1023+ball[2])/ball[2], 1024/ball[1]; low != 19 || high != 93 {
+		t.Errorf("the bounds are %d and %d", low, high)
+	}
 }
 
 func TestMeanTable(t *testing.T) {

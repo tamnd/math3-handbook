@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-A library computes all singular values of a matrix. If only the two ends are needed, repeated multiplication is enough. Start with a random direction $x$ and apply $S = A^{\mathsf T} A$ many times. The part of $x$ in the direction of the largest eigenvalue $s_1(A)^2$ grows fastest. For the smallest singular value apply $S^{-1}$.
+If only the largest and the smallest singular value are needed, repeated multiplication is enough. Apply $S = A^{\mathsf T} A$ many times to a random direction $x$. The part of $x$ in the direction of the largest eigenvalue $s_1(A)^2$ grows fastest. For the smallest singular value apply $S^{-1}$.
 
 ::: algorithm alg:rmn-singular (The largest and the smallest singular value)
 1. given an $m \times n$ matrix $A$ of rank $n$ and a number $k$ of steps
@@ -27,11 +27,11 @@ $$ \lvert Ax \rvert^2 = \langle Sx, x \rangle = \frac{\sum_i b_i \lambda_i^{2k+1
 The first inequality is Jensen's inequality (@prop:lsp-jensen) for the weights $b_i$: $\sum b_i \lambda_i^{2k} \le \big( \sum b_i \lambda_i^{2k+1} \big)^{2k/(2k+1)}$. As in the proof of @thm:rmn-smallest, $b_1 \ge \frac{1}{4n}$ with a probability of at least $\frac12$. Take the root.
 :::
 
-For $n = 250$ and $k = 100$ the factor is $0.983$. With $\lambda_i^{-1}$ in place of $\lambda_i$ the same proof gives $\lvert Ay \rvert \le (4n)^{1/(4k)} s_n(A)$, again with a probability of at least $\frac12$.
+For $n = 250$ and $k = 100$ the factor is $0.983$. For the smallest value put $\mu_i = 1/\lambda_i$, so that $\lvert Ay \rvert^2 = \sum_i b_i \mu_i^{2k-1} / \sum_i b_i \mu_i^{2k}$. The same proof with these two exponents gives $\lvert Ay \rvert \le (4n)^{1/(4k)} s_n(A)$, again with a probability of at least $\frac12$.
 
-A net of the sphere comes from the proof of @prop:rmn-packing: add points as long as possible.
+The proof of @prop:rmn-packing adds points as long as possible. A program can only try some points.
 
-::: algorithm alg:rmn-net (A greedy net of the sphere)
+::: algorithm alg:rmn-net (A random search for a net of the sphere)
 1. given $n$, $\varepsilon > 0$ and a number $R$ of failures
 2. start with the empty list of points
 3. repeat until $R$ draws in a row have failed
@@ -41,9 +41,9 @@ A net of the sphere comes from the proof of @prop:rmn-packing: add points as lon
 7. return the list
 :::
 
-All distances are at least $\varepsilon$, so by @prop:rmn-volume the program stops with at most $(1 + 2/\varepsilon)^n$ points. The list need not be a net. If the points of the sphere that are not within $\varepsilon$ of the list have the share $\eta$ of the area, then the next $R$ draws all fail only with the probability $(1 - \eta)^R$.
+All distances are at least $\varepsilon$, so by @prop:rmn-volume the program stops with at most $(1 + 2/\varepsilon)^n$ points. The list is a net of the points tried, but it need not be a net of the sphere. If the points of the sphere that are not within $\varepsilon$ of the list have the share $\eta$ of the area, then the next $R$ draws all fail only with the probability $(1 - \eta)^R$.
 
-With $\varepsilon = \frac14$ and $R = 10{,}000$ one run gave $18$ points in the plane, $136$ in $\mathbb{R}^3$ and $808$ in $\mathbb{R}^4$. The bounds $9^n$ are $81$, $729$ and $6{,}561$. Of $10{,}000$ further random points, the first two lists covered all, and the third one left out $4$. For the $250$ columns of @ex:rmn-signs no computer can list a net. The nets of this chapter are tools of proof, and @alg:rmn-singular finds the norm without them.
+With $\varepsilon = \frac14$ and $R = 10{,}000$ one run gave $18$ points in the plane, $136$ in $\mathbb{R}^3$ and $808$ in $\mathbb{R}^4$. The bounds $9^n$ are $81$, $729$ and $6{,}561$. Of $10{,}000$ further random points, the first two lists covered all, and the third one left out $4$. For the $250$ columns of @ex:rmn-signs a net is far too large, and @alg:rmn-singular needs none.
 
 ::: check chk:rmn-computing
 1. What does @alg:rmn-singular return as $\lvert Ax \rvert$ if $A$ is the identity matrix?

@@ -10,11 +10,11 @@ János Komlós proved in 1967 that random matrices with the entries $0$ and $1$ 
 
 ## Where it goes
 
-Chapter 7 bounds sums of random matrices with their variances, so also networks with few edges. Chapter 8 proves the constant $1$ in the Gaussian bounds, and Chapter 11 estimates covariance matrices with @thm:rmn-two-sided. Volume P9 finds the limit laws of all singular values.
+Chapter 7 uses variances, so it treats networks with few edges too. Chapter 8 proves the constant $1$ in the Gaussian bounds, and Chapter 11 estimates covariance matrices with @thm:rmn-two-sided. Volume P9 finds the limit laws of all singular values.
 
 ## Other books
 
-Chapters 4 and 6 of Vershynin's book treat the same subjects, with more applications [@vershynin2018]. The survey of Kenneth Davidson and Stanislaw Szarek has the Gaussian case [@davidsonszarek2001].
+Chapters 4 and 6 of Vershynin's book treat the same subjects [@vershynin2018], and the survey of Kenneth Davidson and Stanislaw Szarek the Gaussian case [@davidsonszarek2001].
 
 ## Lean
 

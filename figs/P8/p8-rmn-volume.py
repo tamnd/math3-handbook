@@ -1,7 +1,7 @@
-"""P8, Chapter 6, fig:rmn-volume. The bounds for the size of a net of the unit disc, and greedy nets.
+"""P8, Chapter 6, fig:rmn-volume. The bounds for nets of the unit disc, and the sizes of separated sets.
 
 For seven radii the program takes 20,000 random points of the disc with a fixed seed and keeps each one with a distance
-of at least eps from the points before. It checks that the sizes are between eps^(-2) and (1 + 2/eps)^2.
+of at least eps from those kept before: a net of the points tried. It checks that eps^(-2) <= size <= (1 + 2/eps)^2.
 """
 
 import math
