@@ -96,7 +96,7 @@ Cho $X$ là một mặt Riemann compact giống $2$, với một cơ sở $\omeg
 Ánh xạ $f = \omega_1/\omega_2$ từ một mặt giống $2$ vào $\mathbb{P}^1$. Nó đồng nhất các điểm mà phép quay nửa vòng quanh trục đứt nét hoán đổi. Sáu điểm bất động trên trục (phía trên) là các điểm phân nhánh của $f$, và chúng là các điểm Weierstrass. Ảnh của chúng (phía dưới) là sáu điểm rẽ nhánh.
 :::
 
-::: proposition prop:rroc-hyperelliptic-weierstrass (Các điểm Weierstrass của một mặt siêu eliptic) {lean="none: chứng minh dùng định lý Riemann-Roch và cơ sở của các hàm trên y² = h(x) chỉ có cực tại vô cùng, mà Mathlib không có"}
+::: proposition prop:rroc-hyperelliptic-weierstrass (Các điểm Weierstrass của một mặt siêu eliptic) {lean="none: chứng minh dùng định lý Riemann-Roch và cơ sở của các hàm trên y² = h(x) chỉ có cực điểm ở vô cực, mà Mathlib không có"}
 Cho $f \colon X \to \mathbb{P}^1$ là một ánh xạ chỉnh hình bậc $2$ từ một mặt giống $g \geq 2$. Các điểm Weierstrass của $X$ là $2g + 2$ điểm phân nhánh của $f$. Tại mỗi điểm đó, các khoảng trống là $1, 3, 5, \dots, 2g - 1$, và trọng số là $g(g - 1)/2$.
 :::
 

@@ -26,7 +26,7 @@ Phía trên một đĩa thủng nhỏ quanh một điểm của $S$ hoặc quanh
 
 Đĩa thủng $D^\ast = \{ 0 < |w| < \delta \}$ có nhóm cơ bản $\mathbb{Z}$, và $\mathbb{Z}$ có đúng một nhóm con chỉ số $k$, cụ thể là $k \mathbb{Z}$. Ánh xạ $t \mapsto t^k$ từ $\{ 0 < |t| < \delta^{1/k} \}$ vào $D^\ast$ là một phép phủ liên thông có $k$ lá, như trong @ex:covr-sheets-examples. Theo @thm:covr-classification, mỗi phép phủ liên thông của $D^\ast$ có $k$ lá đều đẳng cấu với nó. Nếu phép phủ là một đồng phôi địa phương chỉnh hình thì phép đẳng cấu $t$ là chỉnh hình, vì về mặt địa phương $t$ là một nhánh của $w^{1/k}$ hợp với ánh xạ phủ.
 
-::: theorem thm:brc-algebraic-function (Mặt của một hàm đại số) {lean="none: Mathlib không dựng một mặt Riemann compact bằng cách dán các đĩa trên các điểm rẽ nhánh và trên điểm vô cùng"}
+::: theorem thm:brc-algebraic-function (Mặt của một hàm đại số) {lean="none: Mathlib không dựng một mặt Riemann compact bằng cách dán các đĩa trên các điểm rẽ nhánh và trên điểm ở vô cực"}
 Cho $F$ như trong @eq:brc-algebraic, bất khả quy. Tồn tại một mặt Riemann compact $X$ chứa $X_0$ như một tập mở có phần bù hữu hạn, sao cho $x$ và $y$ mở rộng thành các hàm phân hình trên $X$ với $F(x, y) = 0$. Hàm $x \colon X \to \mathbb{P}^1$ có bậc $n$, và các điểm rẽ nhánh của nó nằm trong $S \cup \{ \infty \}$.
 :::
 

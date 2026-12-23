@@ -24,7 +24,7 @@ Trong cơ sở chuẩn hóa, $\Pi(a_k) = (\delta_{k1}, \dots, \delta_{kg})$ là 
 
 ## Đa tạp Jacobi và ánh xạ vào nó
 
-::: definition def:ajac-jacobian (Đa tạp Jacobi) {lean="none: định nghĩa dùng lưới các chu kỳ của các vi phân chỉnh hình, mà Mathlib không có"}
+::: definition def:ajac-jacobian (Đa tạp Jacobi) {lean="none: định nghĩa dùng dàn các chu kỳ của các vi phân chỉnh hình, mà Mathlib không có"}
 **Jacobi của một mặt Riemann compact** $X$ là nhóm thương $\operatorname{Jac} X = \mathbb{C}^g / \Lambda$. Nó còn được gọi là đa tạp Jacobi của $X$.
 :::
 
