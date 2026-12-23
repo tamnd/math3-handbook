@@ -13006,7 +13006,7 @@
   home: N12/07-perturbation-theory/05-krel-riesz
   prerequisites: [resolvent-of-operator, cauchy-integral-formula, closed-operator]
   mathlib: none
-- id: analytic-family
+- id: analytic-family-type-a
   term:
     en: analytic family of type (A)
     vi: họ giải tích kiểu (A)
@@ -13024,7 +13024,7 @@
     en: []
     vi: []
   home: N12/07-perturbation-theory/06-krel-analytic
-  prerequisites: [analytic-family, compact-resolvent, power-series]
+  prerequisites: [analytic-family-type-a, compact-resolvent, power-series]
   mathlib: none
 - id: hellmann-feynman-theorem
   term:
@@ -13034,7 +13034,7 @@
     en: []
     vi: []
   home: N12/07-perturbation-theory/06-krel-analytic
-  prerequisites: [analytic-family, self-adjoint-operator]
+  prerequisites: [analytic-family-type-a, self-adjoint-operator]
   mathlib: none
 - id: norm-resolvent-convergence
   term:

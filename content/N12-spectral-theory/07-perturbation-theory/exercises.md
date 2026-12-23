@@ -19,7 +19,7 @@ Let $H_0 = H_{osc}$ and $B = x$, which is $H_0$-bounded by @ex:krel-oscillator-x
 :::
 
 ::: exercise exr:krel-relative-resolvent {level=2}
-Prove part 3 of @prop:krel-relative-resolvent. First show $\lVert (A - i\mu) (A - i\mu')^{-1} \rVert \le 1$ for $|\mu'| \ge |\mu|$, and deduce that $c(\mu)$ decreases. Then use parts 1 and 2.
+Prove part 3 of @prop:krel-relative-resolvent. First show $\lVert (A - i\mu) (A - i\mu')^{-1} \rVert \le 1$ for $|\mu'| \ge |\mu|$, and deduce that $c(\mu)$ does not increase as $|\mu|$ grows. Then use parts 1 and 2.
 :::
 
 ::: exercise exr:krel-sobolev-infinity {level=2}
@@ -27,7 +27,7 @@ Prove @lem:krel-sobolev-infinity. Show that $\int_{\mathbb{R}^3} (4\pi^2 |\xi|^2
 :::
 
 ::: exercise exr:krel-delta {level=2}
-Prove @prop:krel-delta. Use the bound for $|u(0)|^2$ before @prop:krel-delta and @thm:krel-klmn for the form, then integrate by parts on each half-line to find the operator. Then show that for $\alpha < 0$, $-\frac{\alpha^2}{4}$ is the only negative eigenvalue of $H_\alpha$, and that $H_\alpha \ge 0$ for $\alpha \ge 0$.
+Prove @prop:krel-delta. Use the bound for $|u(0)|^2$ before @prop:krel-delta and @thm:krel-klmn for the form, then integrate by parts on each half-line to find the operator. Then show that for $\alpha < 0$, $-\frac{\alpha^2}{4}$ is the only negative eigenvalue of $H_\alpha$ (@ex:krel-delta-bound-state shows that it is one).
 :::
 
 ::: exercise exr:krel-hellmann-feynman {level=2}
@@ -35,11 +35,11 @@ Prove @prop:krel-hellmann-feynman. Take the inner product of $(A + \beta B) \psi
 :::
 
 ::: exercise exr:krel-strong-functions {level=2}
-Prove @prop:krel-strong-functions. First take $f(t) = (z - t)^{-1}$ and products of these. Use @thm:sw-stone-weierstrass on the one-point compactification of $\mathbb{R}$ for the continuous $f$ that vanish at infinity. For bounded continuous $f$, cut off with $g_k(t) = g(t/k)$, where $g$ is continuous with compact support and $g = 1$ on $[-1, 1]$.
+Prove @prop:krel-strong-functions. First take $f(t) = (z - t)^{-1}$ and products of these. Use the complex Stone-Weierstrass theorem (@thm:sw-complex) on the one-point compactification of $\mathbb{R}$ for the continuous $f$ that vanish at infinity. For bounded continuous $f$, cut off with $g_k(t) = g(t/k)$, where $g$ is continuous with compact support and $g = 1$ on $[-1, 1]$.
 :::
 
 ::: exercise exr:krel-bender-wu {level=3}
-Derive @eq:krel-bender-wu-recursion, and compute $E_1$, $E_2$ and $E_3$ of @eq:krel-anharmonic-series by hand. Find $P_1$.
+Check the identity before @eq:krel-bender-wu-recursion, and compute $E_1$, $E_2$ and $E_3$ of @eq:krel-anharmonic-series by hand. Find $P_1$.
 :::
 
 ::: exercise exr:krel-linear-exact {level=3}

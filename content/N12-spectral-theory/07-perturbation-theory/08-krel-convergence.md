@@ -31,12 +31,12 @@ But $\lVert R(z) x \rVert = \lim_n \lVert R_n(z) x \rVert \le \delta^{-1}$, a co
 
 So in the limit the spectrum cannot suddenly grow, and in the norm sense it cannot suddenly shrink. In the strong sense it can, as the example below shows.
 
-Strong convergence is easy to check. Let $D$ be a core of $A$ with $D \subset D(A_n)$ and $A_n \varphi \to A \varphi$ for every $\varphi \in D$. For $z \notin \mathbb{R}$ and $y = (A - z) \varphi$,
+Strong convergence is easy to check. Let $D$ be a core of $A$ such that each $\varphi \in D$ is in $D(A_n)$ for all large $n$, and $A_n \varphi \to A \varphi$. For $z \notin \mathbb{R}$ and $y = (A - z) \varphi$,
 $$ R_n(z) y - R(z) y = R_n(z) \big( (A - z) \varphi - (A_n - z) \varphi \big) = R_n(z) (A - A_n) \varphi \to 0 , $$ {#eq:krel-core-test}
 since $\lVert R_n(z) \rVert \le 1 / |\operatorname{Im} z|$ (@prop:sadj-resolvent-bound). Since $D$ is a core and $\operatorname{ran}(A - z) = \mathcal{H}$, these $y$ are dense, and the same bound gives $R_n(z) x \to R(z) x$ for every $x$.
 
 ::: example ex:krel-boxes (Boxes that grow)
-Let $A = -\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$, with $\sigma(A) = [0, \infty)$. For $L > 0$ let $H_L$ be the Dirichlet Laplacian of $(-L, L)$ (@def:qfrm-dirichlet-laplacian) on $L^2(-L, L)$, and $-1$ times the identity on $L^2(\mathbb{R} \setminus (-L, L))$. By @ex:qfrm-box,
+Let $A = -\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$, with $\sigma(A) = [0, \infty)$. For $L > 0$ let $H_L$ be the Dirichlet Laplacian of $(-L, L)$ (@def:qfrm-dirichlet-laplacian) on $L^2(-L, L)$, and $-1$ times the identity on $L^2(\mathbb{R} \setminus (-L, L))$. By @ex:qfrm-box with $a = 2L$, translated by $L$,
 $$ \sigma(H_L) = \{ -1 \} \cup \Big\{ \Big( \frac{k \pi}{2L} \Big)^2 : k \ge 1 \Big\} . $$
 For $\varphi \in C_c^\infty(\mathbb{R})$ with support in $(-L, L)$, $H_L \varphi = -\varphi'' = A \varphi$. $C_c^\infty(\mathbb{R})$ is a core of $A$ (@prop:ubd-laplacian-core), so @eq:krel-core-test gives $H_L \to A$ in the strong resolvent sense as $L \to \infty$. As part 1 of @thm:krel-spectral-continuity requires, the eigenvalues fill $[0, \infty)$ (@fig:krel-convergence): their gaps near $\lambda$ are about $\pi \sqrt\lambda / L$. But $-1 \in \sigma(H_L)$ for every $L$ and $-1 \notin \sigma(A)$, so by part 2 the convergence is not in norm.
 :::

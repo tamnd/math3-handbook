@@ -9,7 +9,7 @@ Let $D \subset \mathbb{C}$ be open and connected. A family of closed operators $
 Let $A$ be self-adjoint and $B$ symmetric with @eq:krel-relative. For $|\beta| a < 1$, $\lVert A u \rVert \le \lVert (A + \beta B) u \rVert + |\beta| (a \lVert A u \rVert + b \lVert u \rVert)$, so the graph norms of $A$ and $A + \beta B$ are equivalent and $A + \beta B$ is closed on $D(A)$. So $A + \beta B$, $|\beta| < 1/a$, is an analytic family of type (A), and it is self-adjoint by @thm:krel-kato-rellich.
 
 ::: theorem thm:krel-rellich (Rellich's theorem)
-Let $T(\beta)$ be a self-adjoint analytic family of type (A) on $D$, let $\beta_0 \in D$ be real, and let $E_0$ be an isolated eigenvalue of $T(\beta_0)$ of multiplicity $1$, with the eigenvector $\psi_0$. Then there are a disk $U$ around $\beta_0$, an $\varepsilon > 0$ and analytic functions $E \colon U \to \mathbb{C}$ and $\psi \colon U \to \mathcal{H}$ with $E(\beta_0) = E_0$, $\psi(\beta_0) = \psi_0$, $\psi(\beta) \ne 0$ and $T(\beta) \psi(\beta) = E(\beta) \psi(\beta)$. For $\beta \in U$, $E(\beta)$ is the only point of $\sigma(T(\beta))$ with $|E(\beta) - E_0| < \varepsilon$. For real $\beta$ it is real and of multiplicity $1$.
+Let $T(\beta)$ be a self-adjoint analytic family of type (A) on $D$, let $\beta_0 \in D$ be real, and let $E_0$ be an isolated eigenvalue of $T(\beta_0)$ of multiplicity $1$, with the eigenvector $\psi_0$. Then there are a disk $U$ around $\beta_0$, an $\varepsilon > 0$ and analytic functions $E \colon U \to \mathbb{C}$ and $\psi \colon U \to \mathcal{H}$ with $E(\beta_0) = E_0$, $\psi(\beta_0) = \psi_0$, $\psi(\beta) \ne 0$ and $T(\beta) \psi(\beta) = E(\beta) \psi(\beta)$. For $\beta \in U$, $E(\beta)$ is the only point $z$ of $\sigma(T(\beta))$ with $|z - E_0| < \varepsilon$. For real $\beta$ it is real and of multiplicity $1$.
 :::
 
 ::: proof
@@ -19,12 +19,12 @@ It is analytic in $\beta$, continuous in $z$, and $K(\beta_0, z) = 0$, so $\lVer
 $$ R(\beta, z) = R_0(z) \big( I - K(\beta, z) \big)^{-1} , $$
 which is analytic in $\beta$ in norm, by the Neumann series, and continuous in $z$.
 
-*The eigenvalue.* The Riesz projection $P(\beta) = \frac{1}{2\pi i} \oint_\Gamma R(\beta, z) \, dz$ is analytic in $\beta$, and $P(\beta_0)$ is the projection onto $\mathbb{C} \psi_0$ by @prop:krel-riesz-projection. After $U$ is made smaller, $\lVert P(\beta) - P(\beta_0) \rVert < 1$, and the argument in the proof of @thm:krel-stability gives $\dim \operatorname{ran} P(\beta) = 1$. Let $\psi(\beta) = P(\beta) \psi_0$. It is analytic, $\psi(\beta_0) = \psi_0$, and $\psi(\beta) \ne 0$ on a smaller $U$. By part 2 of @prop:krel-riesz-projection, $\operatorname{ran} P(\beta) = \mathbb{C} \psi(\beta)$ lies in $D_0$, is invariant under $T(\beta)$, and $\sigma(T(\beta))$ inside $\Gamma$ is the single eigenvalue $E(\beta)$ of $T(\beta)$ on it. As in part 1 of @prop:krel-riesz-projection, $T(\beta) P(\beta) = \frac{1}{2\pi i} \oint_\Gamma z R(\beta, z) \, dz$, which is analytic, so
+*The eigenvalue.* The Riesz projection $P(\beta) = \frac{1}{2\pi i} \oint_\Gamma R(\beta, z) \, dz$ is analytic in $\beta$, and $P(\beta_0)$ is the projection onto $\mathbb{C} \psi_0$ by @prop:krel-riesz-projection. After $U$ is made smaller, $\lVert P(\beta) - P(\beta_0) \rVert < 1$, and the argument in the proof of @thm:krel-stability gives $\dim \operatorname{ran} P(\beta) = 1$. Let $\psi(\beta) = P(\beta) \psi_0$. It is analytic, $\psi(\beta_0) = \psi_0$, and $\psi(\beta) \ne 0$ on a smaller $U$. By parts 1 and 2 of @prop:krel-riesz-projection, $\operatorname{ran} P(\beta) = \mathbb{C} \psi(\beta)$ lies in $D_0$, is invariant under $T(\beta)$, and $\sigma(T(\beta))$ inside $\Gamma$ is the single eigenvalue $E(\beta)$ of $T(\beta)$ on it. As in part 1 of @prop:krel-riesz-projection, $T(\beta) P(\beta) = \frac{1}{2\pi i} \oint_\Gamma z R(\beta, z) \, dz$, which is analytic, so
 $$ E(\beta) = \frac{\langle \psi_0, T(\beta) P(\beta) \psi_0 \rangle}{\langle \psi_0, P(\beta) \psi_0 \rangle} $$
-is analytic. For real $\beta$, $T(\beta)$ is self-adjoint, so $E(\beta)$ is real, and $P(\beta)$ is the projection onto $\ker(T(\beta) - E(\beta))$ by part 3, so the multiplicity is $1$.
+is analytic. The denominator is not $0$ on a smaller $U$, since it tends to $\lVert \psi_0 \rVert^2$. For real $\beta$, $T(\beta)$ is self-adjoint, so $E(\beta)$ is real, and $P(\beta)$ is the projection onto $\ker(T(\beta) - E(\beta))$ by part 3, so the multiplicity is $1$.
 :::
 
-The proof also shows that $T(\beta) \psi(\beta)$ is analytic, so $\psi$ is analytic into $D_0$ with the graph norm of $T(\beta_0)$.
+The proof also shows that $T(\beta_0) P(\beta) = \frac{1}{2\pi i} \oint_\Gamma (z R_0(z) - I) (I - K(\beta, z))^{-1} \, dz$ is analytic in norm, since $T(\beta_0) R_0(z) = z R_0(z) - I$. So $T(\beta_0) \psi(\beta) = T(\beta_0) P(\beta) \psi_0$ is analytic, and $\psi$ is analytic into $D_0$ with the graph norm of $T(\beta_0)$.
 
 ## The Rayleigh-Schrödinger series
 

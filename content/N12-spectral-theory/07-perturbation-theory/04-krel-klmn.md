@@ -10,7 +10,7 @@ $$ |\beta(u)| \le a \, q(u) + b \lVert u \rVert^2 \qquad (u \in Q(q)) $$ {#eq:kr
 for some $a < 1$ and $b \ge 0$. Then $q + \beta$ on $Q(q)$ is closed and bounded below by $-b$. So there is exactly one self-adjoint operator $C \ge -b$ with $D(C) \subset Q(q)$ and $\langle u, C v \rangle = q(u, v) + \beta(u, v)$ for $u \in Q(q)$ and $v \in D(C)$. Every form core of $q$ is a form core of $q + \beta$.
 :::
 
-This is the **KLMN theorem**, after Kato, Lions, Lax, Milgram and Nelson. If $\beta(u, v) = \int V \bar u v$ for a real function $V$, the operator $C$ is the form sum $A \dotplus V$ of @exr:qfrm-form-sum, written $-\Delta + V$ when $A = -\Delta$.
+This is the **KLMN theorem**, after Kato, Lions, Lax, Milgram and Nelson. If $\beta(u, v) = \int V \bar u v$ for a real function $V$, we write the operator $C$ of @thm:krel-klmn as $A \dotplus V$, which extends the notation of @exr:qfrm-form-sum, and as $-\Delta + V$ when $A = -\Delta$.
 
 ::: proof
 By @eq:krel-form-bound, $(q + \beta)(u) \ge (1 - a) q(u) - b \lVert u \rVert^2 \ge -b \lVert u \rVert^2$. Take the form norms $\lVert u \rVert_q^2 = q(u) + \lVert u \rVert^2$ of $q$ and $\lVert u \rVert_{q + \beta}^2 = (q + \beta)(u) + (1 + b) \lVert u \rVert^2$ of $q + \beta$. By @eq:krel-form-bound again,
@@ -33,7 +33,7 @@ This is **Hardy's inequality for the Laplacian**. In $\mathbb{R}^3$ the constant
 ::: proof
 Let $u \in C_c^\infty(\mathbb{R}^n)$, $c = \frac{n - 2}{2}$ and $F(x) = x / |x|^2$, so that $|F|^2 = |x|^{-2}$ and $\operatorname{div} F = (n - 2) |x|^{-2}$ for $x \ne 0$. Since $2 \operatorname{Re}(\bar u \nabla u) = \nabla |u|^2$,
 $$ 0 \le \int |\nabla u + c F u|^2 = \int |\nabla u|^2 + c^2 \int \frac{|u|^2}{|x|^2} + c \int F \cdot \nabla |u|^2 . $$
-Integrate the last term by parts on $\{|x| > \varepsilon\}$. The boundary term is at most $\varepsilon^{-1} \sup |u|^2$ times the area $\omega \varepsilon^{n-1}$ of the sphere, which tends to $0$ as $\varepsilon \to 0$ since $n \ge 3$. So $c \int F \cdot \nabla |u|^2 = -c(n - 2) \int |u|^2 |x|^{-2} = -2c^2 \int |u|^2 |x|^{-2}$, and the inequality is $c^2 \int |u|^2 |x|^{-2} \le \int |\nabla u|^2$, which is @eq:krel-hardy. For $u \in H^1$ choose $u_k \in C_c^\infty$ with $u_k \to u$ in $H^1$ and, for a subsequence, almost everywhere. Fatou's lemma gives @eq:krel-hardy for $u$.
+Integrate the last term by parts on $\{|x| > \varepsilon\}$. The boundary term is at most $\varepsilon^{-1} \sup |u|^2$ times the area $\omega \varepsilon^{n-1}$ of the sphere, which tends to $0$ as $\varepsilon \to 0$ since $n \ge 3$. So $c \int F \cdot \nabla |u|^2 = -c(n - 2) \int |u|^2 |x|^{-2} = -2c^2 \int |u|^2 |x|^{-2}$, and the inequality is $c^2 \int |u|^2 |x|^{-2} \le \int |\nabla u|^2$, which is @eq:krel-hardy. For $u \in H^1$ choose $u_k \in C_c^\infty$ with $u_k \to u$ in $H^1$ and, for a subsequence, almost everywhere (@prop:lsp-riesz-subsequence). Fatou's lemma gives @eq:krel-hardy for $u$.
 
 *The constant.* For $0 < \varepsilon < 1$ let $u_\varepsilon(x) = \varphi(|x|)$ with $\varphi(r) = r^{\varepsilon - c} (1 - r)$ for $r < 1$ and $\varphi = 0$ for $r \ge 1$. Then $u_\varepsilon \in H^1(\mathbb{R}^n)$, and by polar coordinates,
 $$ \int \frac{|u_\varepsilon|^2}{|x|^2} = \omega \int_0^1 r^{2\varepsilon - 1} (1 - r)^2 \, dr = \frac{\omega}{\varepsilon (2\varepsilon + 1)(2\varepsilon + 2)} , \qquad \int |\nabla u_\varepsilon|^2 = \omega \int_0^1 r^{2\varepsilon - 1} \big( (\varepsilon - c) - (\varepsilon - c + 1) r \big)^2 \, dr . $$
@@ -41,7 +41,7 @@ The second integral is $\omega (\varepsilon - c)^2 / 2\varepsilon$ plus a term t
 :::
 
 ::: figure fig:krel-hardy {fig=n12-krel-hardy width=0.95}
-(a) The radial profiles $\varphi(r) = r^{\varepsilon - 1/2} (1 - r)$ of the family $u_\varepsilon$ in $\mathbb{R}^3$, for $\varepsilon = 0.4$, $0.2$ and $0.1$, scaled to the value $1$ at $r = 0.1$. (b) The ratio $\int |\nabla u_\varepsilon|^2 / \int |u_\varepsilon|^2 |x|^{-2}$ against $\varepsilon$. It decreases to the best constant $\frac14$ of $\mathbb{R}^3$ as $\varepsilon \to 0$.
+(a) The radial profiles $\varphi(r) = r^{\varepsilon - 1/2} (1 - r)$ of the family $u_\varepsilon$ in $\mathbb{R}^3$, for $\varepsilon = 0.4$, $0.2$ and $0.1$, scaled to the value $1$ at $r = 0.1$. (b) The ratio $\int |\nabla u_\varepsilon|^2 / \int |u_\varepsilon|^2 |x|^{-2}$ against $\varepsilon$. It equals $(\varepsilon + \frac12)^2$ and decreases to $c^2 = \frac14$, the inverse of the best constant $4$, as $\varepsilon \to 0$.
 :::
 
 ::: example ex:krel-inverse-square (The potential $-c/|x|^2$ in $\mathbb{R}^3$)

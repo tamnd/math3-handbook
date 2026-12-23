@@ -6,7 +6,6 @@ title: The theorem of Kato and Rellich
 Let $A$ be self-adjoint, and let $B$ be symmetric and $A$-bounded with relative bound below $1$, so that @eq:krel-relative holds with some $a < 1$.
 
 1. $A + B$, with the domain $D(A)$, is self-adjoint.
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 2. If $D$ is a core of $A$, then $A + B$ on $D$ is essentially self-adjoint, with the closure $A + B$ of part 1.
 3. If $A \ge m$, that is $\langle x, A x \rangle \ge m \lVert x \rVert^2$ on $D(A)$, then $A + B \ge m - \frac{a|m| + b}{1 - a}$.
 :::
@@ -37,7 +36,6 @@ $$ \lVert u \rVert_\infty \le a \lVert \Delta u \rVert + \frac{1}{64 \pi^2 a^3} 
 Continuity is the case $s = 2 > \frac32$ of @thm:tdis-sobolev-embedding. The new point is that $a$ can be arbitrarily small; @exr:krel-sobolev-infinity proves @eq:krel-sobolev-infinity by the Cauchy-Schwarz inequality for $\int |\hat u|$.
 
 ::: theorem thm:krel-kato (Kato's theorem)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Let $V = V_1 + V_2$ be real, with $V_1 \in L^2(\mathbb{R}^3)$ and $V_2 \in L^\infty(\mathbb{R}^3)$. Then $V$ has relative bound $0$ with respect to $H_0 = -\Delta$, and $H = -\Delta + V$ is self-adjoint on $H^2(\mathbb{R}^3)$, essentially self-adjoint on $C_c^\infty(\mathbb{R}^3)$, and bounded below.
 :::
 
@@ -50,7 +48,6 @@ for every $a > 0$. So $H^2 \subset D(M_V)$ and the relative bound of $M_V$ is $0
 This is **Kato's theorem on Schrödinger operators**. @exr:krel-atoms extends it to atoms in $\mathbb{R}^{3N}$, as in Kato's paper.
 
 ::: example ex:krel-hydrogen (Hydrogen)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Split $V = -1/|x|$ at the radius $1$: $V_1 = V \chi_{\{|x| < 1\}}$ and $V_2 = V \chi_{\{|x| \ge 1\}}$ (@fig:krel-split). By polar coordinates $\lVert V_1 \rVert_2^2 = 4\pi \int_0^1 r^{-2} r^2 \, dr = 4\pi$, and $\lVert V_2 \rVert_\infty = 1$. So the hydrogen operator @eq:krel-hydrogen is essentially self-adjoint, and its closure is $-\Delta - 1/|x|$ on $H^2(\mathbb{R}^3)$.
 
 For a lower bound take the relative bound $\frac12$, that is $a \lVert V_1 \rVert_2 = 2\sqrt\pi \, a = \frac12$ in @eq:krel-kato-bound. Then $64 \pi^2 a^3 = \sqrt\pi$, so $b = \frac{2\sqrt\pi}{\sqrt\pi} + 1 = 3$, and part 3 of @thm:krel-kato-rellich gives $H \ge -\frac{3}{1/2} = -6$. The true lower bound is $-\frac14$ (Chapter 10). The method gives a bound, not the sharp constant.

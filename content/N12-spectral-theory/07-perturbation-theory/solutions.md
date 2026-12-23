@@ -69,9 +69,9 @@ $$ E_2 = - \frac{|\langle g_1, x g_0 \rangle|^2}{\lambda_1 - \lambda_0} = - \fra
 ::: solution exr:krel-relative-resolvent
 Let $|\mu'| \ge |\mu| > 0$. The operator $(A - i\mu)(A - i\mu')^{-1}$ is $f(A)$ with $f(t) = (t - i\mu)/(t - i\mu')$, and $|f(t)|^2 = (t^2 + \mu^2)/(t^2 + \mu'^2) \le 1$. So its norm is at most $1$ by @prop:ston-calculus-rules. Since
 $$ B (A - i\mu')^{-1} = B (A - i\mu)^{-1} \cdot (A - i\mu)(A - i\mu')^{-1} , $$
-$c(\mu') \le c(\mu)$. For $\mu' = -\mu$, $|f| = 1$, so $c(\mu) = c(-\mu)$, and $c$ is a decreasing function of $|\mu|$.
+$c(\mu') \le c(\mu)$. For $\mu' = -\mu$, $|f| = 1$, so $c(\mu) = c(-\mu)$, and $c$ is a nonincreasing function of $|\mu|$.
 
-Let $c_\infty = \lim_{|\mu| \to \infty} c(\mu)$, which exists since $c$ decreases, and let $a_0$ be the relative bound. If $B$ is not $A$-bounded, then $c(\mu) = \infty$ for all $\mu$ by part 2, and both sides are $\infty$. Otherwise, part 1 gives $c(\mu) \le a + b/|\mu|$ for every admissible pair $(a, b)$, so $c_\infty \le a$, and $c_\infty \le a_0$. Part 2 shows that each $c(\mu)$ is an admissible $a$, so $a_0 \le c(\mu)$ for all $\mu$, and $a_0 \le c_\infty$.
+Let $c_\infty = \lim_{|\mu| \to \infty} c(\mu)$, which exists since $c$ does not increase, and let $a_0$ be the relative bound. If $B$ is not $A$-bounded, then $c(\mu) = \infty$ for all $\mu$ by part 2, and both sides are $\infty$. Otherwise, part 1 gives $c(\mu) \le a + b/|\mu|$ for every admissible pair $(a, b)$, so $c_\infty \le a$, and $c_\infty \le a_0$. Part 2 shows that each $c(\mu)$ is an admissible $a$, so $a_0 \le c(\mu)$ for all $\mu$, and $a_0 \le c_\infty$.
 :::
 
 ::: solution exr:krel-sobolev-infinity
@@ -105,7 +105,7 @@ Let $\dot{\mathbb{R}} = \mathbb{R} \cup \{ \infty \}$, and let $\mathcal{A}$ be 
 
 $\mathcal{A}$ contains the constants and $f_z(t) = (z - t)^{-1}$ for $z \notin \mathbb{R}$, since $f_z(A_n) = R_n(z)$. It is a linear space, and $\overline{f_z} = f_{\bar z}$. For $f, g \in \mathcal{A}$,
 $$ (fg)(A_n) x - (fg)(A) x = f(A_n) \big( g(A_n) x - g(A) x \big) + \big( f(A_n) - f(A) \big) g(A) x \to 0 , $$
-since $\lVert f(A_n) \rVert \le \sup |f|$. So $\mathcal{A}$ is an algebra closed under conjugation. It is closed in the supremum norm: if $\sup |f_k - f| \to 0$ with $f_k \in \mathcal{A}$, then $\lVert f(A_n) x - f(A) x \rVert \le 2 \sup |f - f_k| \lVert x \rVert + \lVert f_k(A_n) x - f_k(A) x \rVert$. The function $f_i$ separates the points of $\dot{\mathbb{R}}$, since it is injective on $\mathbb{R}$, never $0$ there, and $0$ at $\infty$. By @thm:sw-stone-weierstrass, $\mathcal{A} = C(\dot{\mathbb{R}})$. This contains the continuous functions that vanish at infinity.
+since $\lVert f(A_n) \rVert \le \sup |f|$. So $\mathcal{A}$ is an algebra closed under conjugation. It is closed in the supremum norm: if $\sup |f_k - f| \to 0$ with $f_k \in \mathcal{A}$, then $\lVert f(A_n) x - f(A) x \rVert \le 2 \sup |f - f_k| \lVert x \rVert + \lVert f_k(A_n) x - f_k(A) x \rVert$. The function $f_i$ separates the points of $\dot{\mathbb{R}}$, since it is injective on $\mathbb{R}$, never $0$ there, and $0$ at $\infty$. $\mathcal{A}$ vanishes at no point, since it contains the constants. By the complex Stone-Weierstrass theorem (@thm:sw-complex), $\mathcal{A} = C(\dot{\mathbb{R}})$. This contains the continuous functions that vanish at infinity.
 
 Let $f$ be bounded and continuous, and $g_k(t) = g(t/k)$ with $0 \le g \le 1$. Then $f g_k$ and $1 - g_k$ lie in $C(\dot{\mathbb{R}})$, and
 $$ f(A_n) x - f(A) x = \big( (f g_k)(A_n) x - (f g_k)(A) x \big) + f(A_n) (1 - g_k)(A_n) x - f(A) (1 - g_k)(A) x . $$
@@ -126,14 +126,12 @@ The recursion $c_m = (r_m + (2m + 2)(2m + 1) c_{m+1})/(4m)$ gives $c_6 = -\frac{
 :::
 
 ::: solution exr:krel-linear-exact
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 $x^2 + \beta x = (x + \frac\beta2)^2 - \frac{\beta^2}{4}$. Let $(W f)(x) = f(x + \frac\beta2)$, a unitary operator that maps $C_c^\infty(\mathbb{R})$ onto itself and commutes with $\frac{d}{dx}$. On $C_c^\infty$, $W H_{osc} W^{-1} = -\frac{d^2}{dx^2} + (x + \frac\beta2)^2 = H_{osc} + \beta x + \frac{\beta^2}{4}$. Both sides are essentially self-adjoint on $C_c^\infty$: the left side since $W$ carries the core $C_c^\infty$ of $H_{osc}$ to itself, the right side by part 2 of @thm:krel-kato-rellich and @ex:krel-oscillator-x. So their closures agree, and $H_{osc} + \beta x = W H_{osc} W^{-1} - \frac{\beta^2}{4}$. The eigenvalues are $2n + 1 - \frac{\beta^2}{4}$, with the eigenvectors $W g_n = g_n(\cdot + \frac\beta2)$. For $n = 0$, $E(\beta) = 1 - \frac{\beta^2}{4}$: $E_1 = 0$ and $E_2 = -\frac14$ as in @exr:krel-linear-series, and $E_k = 0$ for $k \ge 3$.
 :::
 
 ::: solution exr:krel-power
 Let $V = |x|^{-p}$, $V_1 = V \chi_{\{|x| < 1\}}$ and $V_2 = V - V_1$, which is bounded by $1$. By polar coordinates $\lVert V_1 \rVert_2^2 = 4\pi \int_0^1 r^{2 - 2p} \, dr$, which is finite exactly for $p < \frac32$. For $p \ge \frac32$ there is no split: if $V = W_1 + W_2$ with $\lVert W_2 \rVert_\infty = M$, then $|W_1| \ge V - M \ge \frac12 V$ on the ball where $V \ge 2M$, and $\int V^2$ diverges on every ball around $0$. So $|x|^{-p} \in L^2 + L^\infty$ exactly for $0 < p < \frac32$.
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 For these $p$ and every real $c$, @thm:krel-kato says that $-\Delta + c |x|^{-p}$ is self-adjoint on $H^2(\mathbb{R}^3)$, essentially self-adjoint on $C_c^\infty(\mathbb{R}^3)$ and bounded below, for both signs of $c$. The case $p = 2$ is outside this range. @ex:krel-inverse-square treats it with forms: for $c < \frac14$ the attractive potential $-c/|x|^2$ gives a form sum, and for $c > \frac14$ the form is not bounded below. The relative bound sees only the size of $|x|^{-p}$, the form bound also its sign.
 :::
 
@@ -158,7 +156,6 @@ since $\Delta_j$ and $\Delta$ are the multipliers $4\pi^2 |\xi_j|^2 \le 4\pi^2 |
 
 *One interaction term.* The orthogonal change of variables $y = (x_j - x_k)/\sqrt2$, $w = (x_j + x_k)/\sqrt2$, with the other variables fixed, preserves the $L^2$ norm and commutes with $\Delta$. In the new variables $|x_j - x_k|^{-1} = (\sqrt2 |y|)^{-1}$, a potential of the first kind in the variable $y$. So it also has relative bound $0$.
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 *The sum.* The finite sum $V$ of these terms satisfies @eq:krel-relative with every $a > 0$, by the triangle inequality. By the closure argument of @sec:krel-relative, with the core $C_c^\infty(\mathbb{R}^{3N})$ of $-\Delta$ on $H^2(\mathbb{R}^{3N})$ (@prop:ubd-laplacian-core), the bound holds on $H^2(\mathbb{R}^{3N})$. $V$ is real, so $M_V$ is symmetric. @thm:krel-kato-rellich gives that $H$ is self-adjoint on $H^2(\mathbb{R}^{3N})$, essentially self-adjoint on $C_c^\infty(\mathbb{R}^{3N})$ and bounded below.
 :::
 

@@ -25,7 +25,7 @@ for i := range h {
 }
 ```
 
-The lowest eigenvalue of $h$ is the least value of the form on the unit vectors of the span of $g_0, \ldots, g_{n-1}$. So it is an upper bound for the ground state, and it decreases as $n$ grows.
+The lowest eigenvalue of $h$ is the least value of the form on the unit vectors of the span of $g_0, \ldots, g_{n-1}$. So it is an upper bound for the ground state, and it does not increase as $n$ grows. Adding an odd $g_{2j+1}$ changes nothing, since the matrix splits into even and odd blocks.
 
 | $n$ | $-\frac{d^2}{dx^2} + x^2 + x^4$ | $-\frac{d^2}{dx^2} + x^4$ |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ The lowest eigenvalue of $h$ is the least value of the form on the unit vectors 
 | $20$ | $1.392353919521$ | $1.060365527703$ |
 | $60$ | $1.392351641530$ | $1.060362090484$ |
 
-Both errors fall at about the same rate, by a factor of $10$ for every four or five more basis functions (@fig:krel-x4).
+On average both errors fall at about the same rate, by a factor of $10$ for every four or five more basis functions (@fig:krel-x4).
 
 ::: figure fig:krel-x4 {fig=n12-krel-x4 width=0.95}
 (a) The lowest eigenvalue of the $n \times n$ matrix of @alg:krel-hermite-matrix for $-\frac{d^2}{dx^2} + x^4$ against $n$, decreasing to $1.0603620905$ (dashed). (b) Its error against $n$ on a log scale, together with the error for $-\frac{d^2}{dx^2} + x^2 + x^4$.

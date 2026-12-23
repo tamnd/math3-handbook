@@ -2,8 +2,9 @@
 
 In R^3, c = 1/2 and u_eps(x) = phi(|x|) with phi(r) = r^(eps - 1/2) (1 - r) on r < 1. (a) phi for eps = 0.4, 0.2,
 0.1, scaled to the value 1 at r = 0.1, on 0.01 <= r <= 1. (b) The ratio int |grad u|^2 / int |u|^2 |x|^-2 against
-eps. Both integrals are omega times elementary integrals; the ratio is exactly (eps + 1/2)^2, which decreases to the
-best constant 1/4 as eps -> 0. The program checks the closed forms against quadrature and the monotonicity.
+eps. Both integrals are omega times elementary integrals; the ratio is exactly (eps + 1/2)^2, which decreases to
+c^2 = 1/4, the inverse of the best constant 4, as eps -> 0. The program checks the closed forms against
+quadrature and the monotonicity.
 """
 
 import numpy as np

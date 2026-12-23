@@ -16,7 +16,7 @@ After this chapter you can:
 
 - compute relative bounds, and prove the Kato-Rellich theorem and Kato's theorem on $-\Delta + V$;
 - define operators $-\Delta + V$ as form sums by the KLMN theorem, with Hardy's inequality and the delta potential;
-- use Riesz projections to prove that isolated eigenvalues are stable and that a simple eigenvalue of an analytic family is analytic;
+- use Riesz projections to prove that isolated eigenvalues are stable and that a simple eigenvalue of an analytic family of type (A) is analytic;
 - compute the first terms of the Rayleigh-Schrödinger series, and explain why the series of the anharmonic oscillator diverges;
 - relate norm and strong resolvent convergence to the convergence of spectra, and compute eigenvalues in the Hermite basis.
 

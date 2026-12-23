@@ -15,7 +15,7 @@ Let $A$ be self-adjoint and $D(A) \subset D(B)$. For real $\mu \ne 0$, $B (A - i
 
 1. If @eq:krel-relative holds, then $c(\mu) \le a + b/|\mu|$.
 2. If $c(\mu) < \infty$, then @eq:krel-relative holds with $a = c(\mu)$ and $b = c(\mu) |\mu|$.
-3. $c(\mu)$ decreases as $|\mu|$ grows, and the relative bound is $\lim_{|\mu| \to \infty} c(\mu)$.
+3. $c(\mu)$ does not increase as $|\mu|$ grows, and the relative bound is $\lim_{|\mu| \to \infty} c(\mu)$.
 
 So $B$ is $A$-bounded with relative bound below $1$ if and only if $c(\mu) < 1$ for all large $|\mu|$.
 :::
