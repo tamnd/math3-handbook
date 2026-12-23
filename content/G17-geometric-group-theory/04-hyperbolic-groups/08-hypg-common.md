@@ -47,13 +47,13 @@ The next results are stated without proof, and we do not use them.
 - for $d < \frac12$ the group is infinite, hyperbolic and without torsion;
 - for $d > \frac12$ the group has one or two elements.
 
-@fig:hypg-density shows more theorems. For $d < \frac15$ the presentation with the chosen relators is a Dehn presentation, and for $d > \frac15$ it is not. For $d > \frac13$ the group has property (T), which Chapter 8 defines [@zuk2003; @kotowski2013]. So in this model most groups are hyperbolic.
+@fig:hypg-density shows more theorems. For $d < \frac15$ the presentation with the chosen relators is a Dehn presentation, and for $d > \frac15$ it is not. For $d > \frac13$ and lengths $\ell$ that are multiples of $3$ the group has property (T), which Chapter 8 defines [@zuk2003; @kotowski2013]. So in this model most groups are hyperbolic.
 
 ::: figure fig:hypg-density {fig=g17-hypg-density width=1.0}
-Properties of a random group of density $d$ that hold with high probability. Each bar covers the densities of one theorem.
+Properties of a random group of density $d$ that hold with high probability. Each bar covers the densities of one theorem. The bar for property (T) is for lengths that are multiples of $3$.
 :::
 
-*Finite quotients.* Free groups are residually finite (Section 1.8). Is each hyperbolic group residually finite? This was an open question for more than thirty years. Preprints of 2026 answer it with no: Sandhu and Thom construct a hyperbolic group without torsion that is not residually finite [@sandhuthom2026]. We have not checked the proof.
+*Finite quotients.* Free groups are residually finite (Section 1.8). Is each hyperbolic group residually finite? This was an open question for more than thirty years. Two preprints of 2026 answer it with no. OpenAI constructs a hyperbolic group without torsion that is not residually finite [@openai2026c]. Sandhu and Thom build on it and give another one with a stronger property [@sandhuthom2026]. We have not checked the proofs.
 
 ::: check chk:hypg-common
 1. For $G = \mathbb{Z}$ with the generator $1$, what is $P_1(G)$? What is the dimension of $P_r(G)$ for an integer $r$?

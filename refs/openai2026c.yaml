@@ -1,0 +1,11 @@
+key: openai2026c
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: A torsion-free hyperbolic group that is not residually finite
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/paper.pdf
+open: true
+note: Claims a hyperbolic group without torsion that is not residually finite. The repository also has a formal statement in Lean. Not refereed.

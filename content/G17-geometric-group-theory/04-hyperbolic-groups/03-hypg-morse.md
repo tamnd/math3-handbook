@@ -94,7 +94,7 @@ The Cayley graphs for two finite generating sets are quasi-isometric (@prop:qiso
 2. A group that acts geometrically on a proper geodesic hyperbolic space is hyperbolic, by @thm:qiso-svarc-milnor. So $\pi_1(M_g)$ is hyperbolic for $g \geq 2$ (@thm:qiso-octagon).
 3. A subgroup of finite index in $G$ is hyperbolic exactly if $G$ is (@exr:hypg-finite-index).
 4. $\mathbb{Z}^2$ is not hyperbolic, by @ex:hypg-lattice.
-5. Let $G = \mathbb{Z}/2 * \mathbb{Z}/3$ with generators $c, u$ of the orders $2$ and $3$. Its Cayley graph becomes a tree $T$ if each triangle for $u$ shrinks to a point (@exr:wmet-triangle-tree). Let $x, y$ be vertices with images at the distance $n$ in $T$. A shortest path between them has $n$ edges for $c$ and at most one edge in each of $n + 1$ triangles. So $n \leq d(x, y) \leq 2n + 1$, the graph is quasi-isometric to a tree, and $G$ is hyperbolic.
+5. Let $G = \mathbb{Z}/2 * \mathbb{Z}/3$ with generators $c, u$ of the orders $2$ and $3$. Its simple Cayley graph becomes a tree $T$ if each triangle for $u$ shrinks to a point (@exr:wmet-triangle-tree). Let $x, y$ be vertices with images at the distance $n$ in $T$. A shortest path between them has $n$ edges for $c$ and at most one edge in each of $n + 1$ triangles. So $n \leq d(x, y) \leq 2n + 1$, the graph is quasi-isometric to a tree, and $G$ is hyperbolic.
 :::
 
 ## Paths that are geodesic on short pieces

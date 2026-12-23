@@ -122,7 +122,7 @@ This tends to $\infty$ for $s \to \infty$. But $g^N\xi = \xi$, so the rays $r$ a
 :::
 
 ::: solution exr:hypg-free-product
-Let $G = A * B$ with the generating set $S$ of all elements $\neq 1$ of $A$ and $B$. Each $g \in G$ is in exactly one way a product $s_1s_2 \cdots s_n$ of elements of $S$ that lie in $A$ and $B$ by turns, and $|g| = n$.
+Let $G = A * B$ with the generating set $S$ of all elements $\neq 1$ of $A$ and $B$. We use the simple Cayley graph (Section 1.3), with one edge between two neighbours. The distances between elements are the same, so it is quasi-isometric to the Cayley graph and has the same boundary. Each $g \in G$ is in exactly one way a product $s_1s_2 \cdots s_n$ of elements of $S$ that lie in $A$ and $B$ by turns, and $|g| = n$.
 
 *$G$ is hyperbolic.* For $g, h \in G$ let $p$ be the number of factors in the longest common beginning. In $g^{-1}h$ these factors cancel. The next two factors lie in different groups, or one of them is missing, or both lie in one group and give one factor of $g^{-1}h$. So $|g^{-1}h|$ is $|g| + |h| - 2p$ or $|g| + |h| - 2p - 1$, and $(g \mid h)_1$ is $p$ or $p + \frac12$. If $g, h$ have a common beginning with $p$ factors and $h, k$ one with $q$ factors, then $g, k$ have one with $\min(p, q)$ factors. So @eq:hypg-four-points holds at $1$ with $\eta = \frac12$ for all elements of $G$, and by left multiplication at each element. Each point of the Cayley graph is within $\frac12$ of an element. If we move the points by at most $\frac12$, each distance changes by at most $1$ and each product by at most $\frac32$. So @eq:hypg-four-points holds in the Cayley graph with $\eta = \frac12 + 3$. By @prop:hypg-four-points it is hyperbolic.
 

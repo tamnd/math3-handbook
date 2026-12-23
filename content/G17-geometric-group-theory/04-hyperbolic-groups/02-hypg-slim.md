@@ -22,7 +22,7 @@ Let $T$ be a tree with edges of length $1$. Between two points there is one path
 Take the Cayley graph of $\mathbb{Z}^2$ for the generators $(1, 0)$ and $(0, 1)$, and the corners $(0, 0)$, $(2n, 0)$, $(0, 2n)$. Let the side from $(2n, 0)$ to $(0, 2n)$ go through $(2n, 2n)$. Its length is $4n$, the distance of its ends, so it is a geodesic. The point $(n, 2n)$ on it has the distance $n$ from the side on the vertical axis and $2n$ from the other side. So no $\delta$ works for all $n$.
 :::
 
-In a polygon with $n \geq 3$ geodesic sides in a $\delta$-hyperbolic space each side lies in the $(n - 2)\delta$-neighbourhood of the union of the others. This follows by induction, with a diagonal that cuts off one of the other sides. For quadrilaterals the constant is $2\delta$.
+In a polygon with $n \geq 3$ geodesic sides in a $\delta$-hyperbolic space each side lies in the $(n - 2)\delta$-neighbourhood of the union of the others. This follows by induction: a diagonal cuts off a triangle with this side and one of its neighbours. For quadrilaterals the constant is $2\delta$.
 
 ## The Gromov product
 
