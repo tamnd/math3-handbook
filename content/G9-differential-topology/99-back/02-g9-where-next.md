@@ -18,7 +18,7 @@ The trick of Whitney needs dimension 5, so the methods of Chapter 9 say little i
 
 ## G28 Surgery Theory
 
-The h-cobordism theorem compares two manifolds when a cobordism of the right kind is there. G28 asks when one exists. It uses the surgeries of Section 8.3 to improve a map between manifolds until it is a homotopy equivalence, and it finds an obstruction in a group that depends only on the dimension, the fundamental group and the orientation. It also proves what Section 10.7 states on the groups $\Theta_n$. Its milestone is the surgery exact sequence. G28 needs G10 and G11.
+The h-cobordism theorem compares two manifolds when a cobordism of the right kind is there. G28 asks when one exists. It uses the surgeries of Section 8.3 to improve a map between manifolds until it is a homotopy equivalence. It finds an obstruction in a group that depends only on the dimension, the fundamental group and the orientation. It also proves what Section 10.7 states on the groups $\Theta_n$. Its milestone is the surgery exact sequence. G28 needs G10 and G11.
 
 ## G29 Singularities
 

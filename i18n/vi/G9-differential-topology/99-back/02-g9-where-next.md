@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/G9-differential-topology/99-back/02-g9-where-next.md
-source_hash: "b526bdb4"
+source_hash: "cc5b1767"
 translator: agent
 reviewed_by: ""
 ---
