@@ -80,13 +80,20 @@ func TestCentre(t *testing.T) {
 	// Only points near the rim of the ball matter for a better value in the plane.
 	var rim []HypPoint
 	for _, p := range hs {
-		if h.Dist(p, y) > 2.7 {
+		if h.Dist(p, y) > 2.95 {
 			rim = append(rim, p)
 		}
 	}
 	_, rh := Farthest(h, Centre(h, rim, 10000), hs)
 	near(t, "plane radius", rh, 2.998, 1e-3)
-	t.Log(len(rim), "points near the rim, plane radius", rh)
+	// Half of the largest distance is a bound from below for the radius.
+	half := 0.0
+	for _, p := range rim {
+		_, d := Farthest(h, p, rim)
+		half = max(half, d/2)
+	}
+	near(t, "half of the largest distance", half, 2.996, 1e-3)
+	t.Log(len(rim), "points near the rim, plane radius", rh, "half of the largest distance", half)
 }
 
 func TestRegularTriangle(t *testing.T) {

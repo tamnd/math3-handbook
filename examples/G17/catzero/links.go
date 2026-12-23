@@ -44,6 +44,8 @@ func Links(polygons []string) []Edge {
 	return link
 }
 
+// endregion
+
 // ShortestLoop returns the length of a shortest injective loop in the graph.
 func ShortestLoop(link []Edge) float64 {
 	best := math.Inf(1)
@@ -67,5 +69,3 @@ func ShortestLoop(link []Edge) float64 {
 	}
 	return best
 }
-
-// endregion
