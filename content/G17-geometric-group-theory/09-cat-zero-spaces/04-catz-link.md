@@ -13,7 +13,7 @@ Let $v$ be a vertex of a complex $K$ of polygons. The link of $v$ is a graph. It
 An edge of $K$ with both ends at $v$ gives two vertices of the link (@fig:catz-links).
 
 ::: figure fig:catz-links {fig=g17-catz-links width=1.0}
-Three complexes (top) and the link of a vertex (bottom). (a) A square with opposite sides glued is a torus. Its link is a loop of four edges. (b) At a corner of a cube three squares meet, and the loop has only the length $\frac{3\pi}{2}$. (c) Seven triangles with sides $x_i, x_{i+1}, x_{i+3}$, of which two are drawn. The link has $21$ edges of length $\frac\pi3$, and its shortest loops have six edges.
+Three complexes (top) and the link of a vertex (bottom). (a) A square with opposite sides glued is a torus. Its link is a loop of four edges. (b) At a corner of a cube three squares meet, and the loop has only the length $\frac{3\pi}{2}$. (c) Seven triangles with sides $x_i, x_{i+1}, x_{i+3}$, of which two are drawn. The link has $14$ vertices (hollow for the start of an edge $x_i$) and $21$ edges of length $\frac\pi3$, and its shortest loops have six edges.
 :::
 
 ::: definition def:catz-nonpositive (Nonpositive curvature)
