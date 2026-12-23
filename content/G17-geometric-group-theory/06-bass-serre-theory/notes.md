@@ -6,7 +6,7 @@ title: Notes
 
 Schreier proved that subgroups of free groups are free [@schreier1927], and Kurosh found the subgroups of free products [@kurosh1934]. Higman, Neumann and Neumann introduced the extensions that carry their initials, to embed groups in groups with a prescribed property [@higmanneumann1949]. The lemma of Britton comes from his work on the word problem [@britton1963]. Stallings proved his theorem on ends first for torsion-free groups [@stallings1968] and then in general [@stallings1971].
 
-Serre saw that one theory of groups on trees contains the theorems on amalgams, and he developed it in the book *Trees* with the help of Bass [@serre1980]. Property FA is also from this book. A later paper of Bass gives the theory with coverings of graphs of groups [@bass1993].
+Serre gave a course on trees and amalgams at the Collège de France in 1968/69, and the book *Trees* grew out of it [@serre1980]. In the introduction of the French edition of 1977 he writes that the final form of the definitions and theorems for the general case of Sections 6.4 and 6.5, and the proofs, are due to Bass. The book also studies property FA. A later paper of Bass gives the theory with coverings of graphs of groups [@bass1993].
 
 ## Where it goes
 
@@ -14,6 +14,6 @@ Chapter 7 studies groups that contain no free group for another reason, the amen
 
 ## Other books
 
-Serre's book is the first source for the whole chapter. Bridson and Haefliger treat amalgams and trees in [@bridsonhaefliger1999, Chapters II.12 and III.Γ], and Druţu and Kapovich prove the theorem of Stallings in [@drutukapovich2018, Chapter 20].
+Serre's book treats most of this chapter. Bridson and Haefliger treat amalgams and trees in [@bridsonhaefliger1999, Chapters II.12 and III.Γ], and Druţu and Kapovich prove the theorem of Stallings in [@drutukapovich2018, Chapter 20].
 
 Mathlib has normal forms for amalgams as `Monoid.PushoutI.NormalWord` and for HNN extensions as `HNNExtension.NormalWord` [@mathlib2026]. Britton's lemma is `HNNExtension.ReducedWord.toList_eq_nil_of_mem_of_range`. We found no actions of groups on trees there.

@@ -6,7 +6,7 @@ gS^i or gU^i. The square A is in the middle.
 
 import math
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import figure
 
 S = (0, -1, 1, 0)
 U = (0, -1, 1, 1)
@@ -32,6 +32,11 @@ def coset(word, gen):
 
 
 squares, dots, edges = {}, {}, []   # word of the coset -> its place
+
+
+def far_out(word):
+    """The number of letters of the word, without a letter s at the start."""
+    return len(word.replace("uu", "u")) - (word[:1] == "s")
 
 
 def grow(word, p, angle, step, depth):
@@ -79,17 +84,16 @@ def amalgam(c):
         c.path([dots[dot], squares[sq]], color="accent" if thick else "ink", width=2.6 if thick else 0.8)
     h = 0.055
     for w, (x, y) in squares.items():
-        k = h if len(w.replace("uu", "u")) < 4 else 0.6 * h
+        k = h if far_out(w) < 3 else 0.6 * h
         c.path([(x - k, y - k), (x + k, y - k), (x + k, y + k), (x - k, y + k)], closed=True, fill="ink", width=0.4)
     for w, p in dots.items():
-        c.point(p, color="ink", r=2.2 if len(w.replace("uu", "u")) < 4 else 1.4)
+        c.point(p, color="ink", r=2.2 if far_out(w) < 3 else 1.4)
     c.label((0, 0), "1", pos="above", gap=6)
     c.label(dots[""], "1", pos="right", gap=6)
     c.label(dots["s"], "s", pos="left", gap=6)
     c.label((0.5, 0), "C", pos="below", color="accent", gap=5)
     for w, p in list(squares.items()) + list(dots.items()):
-        n = len(w.replace("uu", "u"))
-        if w and w != "s" and (n <= 2 or (n == 3 and w[0] == "s")):
+        if 1 <= far_out(w) <= 2:
             right = w[0] == "u"
             up = p[1] > 0
             c.label(p, tex(w), pos=("above " if up else "below ") + ("left" if right else "right"), gap=4)

@@ -5,7 +5,7 @@ Two copies of the closed surface of genus 2. The outline is an oval of Cassini, 
 
 import math
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import figure, tint
 
 C, K = 1.4, 1.55
 NECK = math.sqrt(K * K - C * C)
@@ -41,10 +41,10 @@ def handles(c):
         c.path(arc(s * HOLE, -0.17, 0.42, 0.34, 24, 156), color="ink", width=0.9)
 
 
-@figure("g17-bsth-surface", size=(4.8, 1.5), panels=2, share=True, alt=ALT)
+@figure("g17-bsth-surface", size=(4.8, 1.6), panels=2, share=True, alt=ALT)
 def surface(a, b):
     for canvas in (a, b):
-        canvas.view(-2.25, 2.25, -1.05, 1.05)
+        canvas.view(-2.25, 2.25, -1.3, 1.05)
     a.path(LEFT, color=None, closed=True, fill=tint("accent", 0.82))
     a.path(RIGHT, color=None, closed=True, fill=tint("ink", 0.9))
     b.path(OUTLINE, color=None, closed=True, fill=tint("ink", 0.9))

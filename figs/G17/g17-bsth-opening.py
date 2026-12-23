@@ -33,8 +33,8 @@ LOW = -2.75
 @figure("g17-bsth-opening", size=(FULL, 2.75), panels=3, share=True, alt=ALT)
 def opening(a, b, c):
     for canvas in (a, b, c):
-        canvas.view(-2.05, 2.05, -3.3, 2.0)
-        canvas.arrow((0, -2.0), (0, -2.4) if canvas is not b else (0, -2.4), color="muted")
+        canvas.view(-2.05, 2.05, -3.6, 2.0)
+        canvas.arrow((0, -2.0), (0, -2.4), color="muted")
     # Z on a line
     a.path([(-2.0, 0), (2.0, 0)], color="ink", width=0.9)
     for k in range(-2, 3):

@@ -34,6 +34,6 @@ def graph(c):
     c.path(ring, color="ink", width=0.8)
     c.path(ring[: len(ring) // 2 + 2], color="ink", width=0.8, arrow="->")
     c.label((X[0] - 2 * r, 0), r"e_4, \ \mathbb{Z}/2", pos="left", gap=4)
-    c.point(X, r"\mathbb{Z}/4", pos="below", r=2.4, gap=6)
+    c.point(X, r"\mathbb{Z}/4", pos="below right", r=2.4, gap=4)
     c.point(Y, r"\mathbb{Z}/6", pos="above", r=2.4, gap=5)
     c.point(Z, r"\mathbb{Z}/3", pos="right", r=2.4, gap=5)

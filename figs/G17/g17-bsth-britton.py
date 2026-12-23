@@ -6,7 +6,7 @@ The tree of BS(2, 3) = < a, t | t a^2 t^-1 = a^3 >. A vertex gA has a unique nam
 
 import math
 
-from mhb.figlib import FULL, figure
+from mhb.figlib import figure
 
 M, N = 2, 3
 
@@ -45,35 +45,33 @@ assert len(PATH) == 5 and len(set(PATH)) == 5 and PATH[0] == ()
 assert normal([("t", 1), ("a", 2), ("t", -1), ("a", -3)]) == ()
 
 PLACE, EDGES = {PATH[2]: (0.0, 0.0)}, []
-LENGTH = [1.0, 0.56, 0.24]
+RADIUS = [1.0, 1.66, 1.98]
+WIDE = 1.35                                 # the picture is stretched in the direction of x
 
 
-def grow(v, angle, came, depth):
+def grow(v, came, middle, width, depth):
+    """Place the neighbours of v in a sector with this middle and width (in degrees), so that no two edges cross."""
     ends = neighbours(v)
     assert len({n for _, n in ends}) == 5
     todo = [x for x in ends if x[1] != came]
-    # the path should run from left to right through the middle
-    if came is None:
-        first = {PATH[1]: 180.0, PATH[3]: 0.0}
-        rest = [x for x in todo if x[1] not in first]
-        slots = {**first, **{x[1]: t for x, t in zip(rest, (70.0, 250.0, 300.0))}}
-        # the same distances for the four free directions
-        slots = {n: t for (n, t) in slots.items()}
+    if came is None:                        # the path runs from left to right through the middle
+        rest = iter([(90.0, 80.0), (240.0, 56.0), (300.0, 56.0)])
+        slots = [{PATH[1]: (180.0, 64.0), PATH[3]: (0.0, 64.0)}.get(n) or next(rest) for _, n in todo]
     else:
-        spread = 52 if depth == 1 else 44
+        part = width / 4
         todo.sort(key=lambda x: x[1] not in PATH)
-        order = [1, 0, 2, 3] if todo[0][1] in PATH else [0, 1, 2, 3]
-        slots = {todo[j][1]: angle + spread * (k - 1.5) for k, j in enumerate(order)}
-    for sign, n in todo:
-        t = math.radians(slots[n])
-        x, y = PLACE[v]
-        PLACE[n] = (x + LENGTH[depth] * math.cos(t), y + LENGTH[depth] * math.sin(t))
+        if v == PATH[1]:                    # A and wA are the upper neighbours of their sectors
+            todo.reverse()
+        slots = [(middle + part * (1.5 - k), part) for k in range(4)]
+    for (sign, n), (angle, share) in zip(todo, slots):
+        t = math.radians(angle)
+        PLACE[n] = (WIDE * RADIUS[depth] * math.cos(t), RADIUS[depth] * math.sin(t))
         EDGES.append((v, n, sign, depth))
         if depth < 2:
-            grow(n, slots[n], v, depth + 1)
+            grow(n, v, angle, share, depth + 1)
 
 
-grow(PATH[2], 0.0, None, 0)
+grow(PATH[2], None, 0.0, 360.0, 0)
 assert len(PLACE) == 1 + 5 + 20 + 80
 ALT = ("A tree with five edges at each vertex. Three of them have arrows away from the vertex, and two have arrows toward it. "
        "A thick path with four edges starts at the vertex A and ends at the vertex wA.")
@@ -96,6 +94,6 @@ def britton(c):
         near = min(sum(v in e[:2] for e in EDGES), 5)
         if near == 5:
             c.point(p, color="ink", r=1.8)
-    c.label(PLACE[PATH[0]], "A", pos="above", gap=5, halo=True)
-    c.label(PLACE[PATH[4]], "wA", pos="above", gap=5, halo=True)
-    c.label(PLACE[PATH[1]], "tA", pos="above", gap=6, halo=True)
+    c.label(PLACE[PATH[0]], "A", pos="above right", gap=3)
+    c.label(PLACE[PATH[4]], "wA", pos="above left", gap=3)
+    c.label(PLACE[PATH[1]], "tA", pos="above right", gap=4)

@@ -93,6 +93,6 @@ def modular(c):
         if age > 3:
             continue
         cusp = disc(v[0] / v[1]) if v[1] else disc(1e9)
-        r = [0.5, 0.84, 1.0, 1.07][age]
-        c.label(xy(cusp / abs(cusp) * r), f"{v[0]}, {v[1]}", pos="center", size=["", "", "footnotesize", "scriptsize"][age],
+        r = [0.5, 0.84, 1.02, 1.09][age]
+        c.label(xy(cusp / abs(cusp) * r), f"{v[0]}, {v[1]}", pos="center", size=["", "", "scriptsize", "scriptsize"][age],
                 color="accent")

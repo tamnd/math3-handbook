@@ -16,7 +16,6 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $G \backslash T$ | the quotient graph of the tree $T$ | @sec:bsth-opening |
-| $G_v$ | the stabilizer of $v$, or the group at $v$ in a graph of groups | @sec:bsth-opening |
 | $[v, w]$, $d(v, w)$ | the reduced path from $v$ to $w$ and its length | @sec:bsth-opening |
 | $A *_C B$ | the amalgam of $A$ and $B$ over $C$ | @sec:bsth-amalgam |
 | $A *_\varphi$ | the HNN extension of $A$ by $\varphi \colon C \to D$ | @sec:bsth-hnn |

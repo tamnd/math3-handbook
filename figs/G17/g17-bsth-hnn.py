@@ -6,7 +6,7 @@ with one vertex for each copy and one edge for each strip. In this example one s
 
 import math
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import figure, tint
 
 
 def ellipse(cx, cy, rx, ry, a0=0, a1=360, n=60):
@@ -51,12 +51,12 @@ def hnn(a, b):
     a.path([(-(r - w), base)] + ellipse(0, base + 0.25, r - w, 0.85, 180, 0) + [(r - w, base)], color="ink", width=0.9)
     for s, name in ((-1, r"\gamma"), (1, r"\delta")):
         a.path(ellipse(s * r, base, w, 0.1), color="ink", width=1.3, closed=True, fill=tint("accent", 0.84))
-        a.label((s * (r + w), base - 0.02), name, pos="right" if s > 0 else "left", gap=3)
+        a.label((s * (r + 0.6 * w), base - 0.08), name, pos="below", gap=3)
     loop = [(r, base)] + ellipse(0, base + 0.25, r, 1.15, 0, 180)
     a.path(loop[: len(loop) // 2 + 3], color="accent", width=1.6, arrow="->")
     a.path(loop[len(loop) // 2:] + [(-r, base)], color="accent", width=1.6)
     a.path(ellipse(0, base, r, 0.75, 180, 360), color="accent", width=1.6)
-    a.label((0, base + 1.4), "t", pos="below", color="accent", gap=5)
+    a.label((0, base - 0.75), "t", pos="above", color="accent", gap=4)
     a.label((0, -1.4), "X", pos="center")
     for p, q in STRIPS:
         (x0, y0), k0 = NODES[p]
