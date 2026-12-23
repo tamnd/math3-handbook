@@ -93,8 +93,9 @@ def chain(segs):
 
 
 ALT = ("Two panels. (a) The L-shaped region with the inner corner at the origin and nine level lines of the corner "
-       "function. Each line starts on the positive x axis and ends on the negative y axis, curving around the "
-       "corner; the lines for small values crowd together near the corner. (b) Logarithmic axes with r from 0.001 to "
+       "function. Each line curves around the corner from one part of the outer boundary to another: the lines "
+       "for the values 0.1 to 0.6 run from the right edge to the bottom edge, and those for 0.7 to 0.9 from the top "
+       "edge to the left edge; the lines for small values crowd together near the corner. (b) Logarithmic axes with r from 0.001 to "
        "1. A slowly rising line shows the energy density, which tends to 0 at the corner; a steeply falling line "
        "shows the density of the second derivatives, which grows like r to the power -5/3.")
 
