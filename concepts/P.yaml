@@ -4071,7 +4071,7 @@
 - id: effective-rank
   term:
     en: effective rank
-    vi: hạng hiệu dụng
+    vi: hạng hữu hiệu
   forms:
     en: [effective ranks, intrinsic dimension of a matrix]
     vi: []
