@@ -9,7 +9,7 @@ Let $G$ be a compact connected Lie group, and let $S \subseteq G$ be a torus.
 
 1. If $x \in G$ commutes with each element of $S$, then some maximal torus of $G$ contains $S$ and $x$.
 2. $Z_G(S)$ is connected. It is the union of the maximal tori of $G$ that contain $S$.
-3. If $T$ is a maximal torus, then $Z_G(T) = T$. So only the neutral element of $W$ acts trivially on $T$.
+3. If $T$ is a maximal torus, then $Z_G(T) = T$. So only the neutral element of $W$ keeps each element of $T$.
 :::
 
 ::: proof
@@ -19,13 +19,13 @@ Let $t_0$ be a topological generator of $A_0$. The element $t_0x^{-m}$ is in the
 
 *Part 2.* By part 1 each $x \in Z_G(S)$ lies in a maximal torus that contains $S$. A maximal torus that contains $S$ is abelian, so it lies in $Z_G(S)$. It is connected and contains $e$. A union of connected sets with a common point is connected.
 
-*Part 3.* The only maximal torus that contains $T$ is $T$. If $nT \in W$ acts trivially on $T$, then $n \in Z_G(T) = T$.
+*Part 3.* The only maximal torus that contains $T$ is $T$. If $nT \in W$ keeps each element of $T$, then $n \in Z_G(T) = T$.
 :::
 
 For one element of $G$ the centralizer can have more than one component.
 
 ::: example ex:mtor-centralizer-so3 (A centralizer that is not connected)
-Let $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, the turn by $180^\circ$ about the $z$-axis. A rotation commutes with $s$ exactly if it keeps the eigenspaces of $s$, the plane $z = 0$ and the $z$-axis. So $Z_G(s)$ is the group $N(T)$ of @ex:mtor-weyl-su2. It is isomorphic to $O(2)$ and has two components. The torus that $s$ generates together with a turn by $180^\circ$ about the $x$-axis does not exist, as @pit:mtor-four-group shows. In the theorem $S$ is a torus, and a finite group of order $2$ is none.
+Let $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, the turn by $180^\circ$ about the $z$-axis. A rotation commutes with $s$ exactly if it keeps the eigenspaces of $s$, the plane $z = 0$ and the $z$-axis. So $Z_G(s)$ is the group $N(T)$ of @ex:mtor-weyl-su2. It is isomorphic to $O(2)$ and has two components. In the theorem $S$ is a torus, and the group $\{I, s\}$ is none.
 :::
 
 ## Conjugate elements of the torus

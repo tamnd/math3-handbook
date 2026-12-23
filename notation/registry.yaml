@@ -403,6 +403,8 @@ symbols:
         meaning: 'the number of nontrivial zeros up to a height, as N(T) for zeta(s) and N(T, \chi) for L(s, \chi)'
       - scope: N13/10-oscillatory-integrals
         meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
+      - scope: G12/08-maximal-tori
+        meaning: 'the normalizer of a subgroup, as N(T)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -678,6 +680,8 @@ symbols:
     local:
       - scope: A9/12-weyl-character-formula
         meaning: the basis element of the group ring of the weight lattice for the weight mu, as e^mu
+      - scope: G12/08-maximal-tori
+        meaning: 'the homomorphism T -> U(1) of the weight \lambda, as e^\lambda'
   - latex: '\bar{\mathbf{.}}'
     meaning: the complex conjugate of a vector, entry by entry
     concept: complex-conjugate
@@ -759,6 +763,8 @@ symbols:
         meaning: 'the number of representations of n as a prime plus a squarefree number, as R(n)'
       - scope: G12/05-haar-measure
         meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
+      - scope: G12/08-maximal-tori
+        meaning: 'the rotation with the angles \theta_j in the coordinate planes, as R(\theta_1, ..., \theta_n)'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -2718,6 +2724,8 @@ symbols:
         meaning: 'a canonical divisor K_X of a smooth scheme over a field'
       - scope: T5/02-completions
         meaning: the completion of a field K at a place v, as K_v
+      - scope: G12/08-maximal-tori
+        meaning: 'the centralizer of the identity component of U_\alpha, as K_\alpha'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -5553,6 +5561,8 @@ symbols:
         meaning: the operator that takes f to a second derivative of the solution u of -Laplace u = f
       - scope: N11/11-quasilinear-equations
         meaning: the map of the Leray-Schauder theorem, for the Dirichlet problem the solution with the coefficients a_ij(grad v), as Tv
+      - scope: G12/08-maximal-tori
+        meaning: 'a maximal torus of a compact Lie group'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -7905,6 +7915,8 @@ symbols:
         meaning: the reflection s_alpha of a Euclidean space in the hyperplane orthogonal to a root alpha
       - scope: A9/08-weyl-group
         meaning: the simple reflection s_i of the simple root alpha_i, or the reflection s_alpha of a root alpha
+      - scope: G12/08-maximal-tori
+        meaning: 'the reflection of a root \alpha on i\mathfrak{t}, as s_\alpha'
   - latex: '\tilde{T}_{.}'
     meaning: the (k + 1) by k tridiagonal matrix of the relation A V_k = V_{k+1} tilde T_k of Lanczos or of the biorthogonalization
     concept: lanczos-biorthogonalization
@@ -9501,6 +9513,8 @@ symbols:
         meaning: the infinite product, the transform of the scaling function
       - scope: N11/04-l2-regularity
         meaning: the map that flattens the boundary near one of its points
+      - scope: G12/08-maximal-tori
+        meaning: 'the set of the roots of a compact Lie group with respect to a maximal torus'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -9683,6 +9697,8 @@ symbols:
         meaning: the Weyl curvature tensor
       - scope: N11/11-quasilinear-equations
         meaning: the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area
+      - scope: G12/08-maximal-tori
+        meaning: 'the Weyl group N(T)/T of a maximal torus T'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -9720,6 +9736,8 @@ symbols:
         meaning: the growth rate of the leapfrog scheme, 1 for lambda at most 1 and (lambda + sqrt(lambda^2 - 1))^2 above 1
       - scope: P4/12-continuous-martingales
         meaning: the probability that the exit is at the upper end of the interval
+      - scope: G12/08-maximal-tori
+        meaning: 'the map (gT, t) -> g t g^{-1} from G/T x T to G'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -10063,6 +10081,9 @@ symbols:
     meaning: the attaching map of the cell e_alpha
     concept: attaching-map
     volume: G5
+    local:
+      - scope: G12/08-maximal-tori
+        meaning: 'the homomorphism from SU(2) to a compact Lie group that belongs to the root \alpha'
   - latex: '\mathbb{C}P^n'
     meaning: the complex projective space of the complex lines in C^(n+1)
     concept: complex-projective-space
@@ -10404,6 +10425,8 @@ symbols:
         meaning: the space-time cylinder U x (0, T] over an open set U, as U_T
       - scope: N16
         meaning: the Koopman operator of a map T, which sends f to the composite of f and T, as U_T
+      - scope: G12/08-maximal-tori
+        meaning: 'the kernel of e^\alpha in a maximal torus T, as U_\alpha'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -11383,6 +11406,9 @@ symbols:
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
     concept: dual-root-system
     volume: A9
+    local:
+      - scope: G12/08-maximal-tori
+        meaning: 'the coroot of a root \alpha of a compact Lie group, an element of i\mathfrak{t}'
   - latex: '\Phi^\vee'
     meaning: the dual root system, the set of the coroots of the roots of Phi
     concept: dual-root-system
@@ -13609,4 +13635,21 @@ symbols:
   - latex: 'D^{.}(.)'
     meaning: 'the Wigner matrix of g in SU(2) on V_m, as D^m(g)'
     concept: wigner-matrix
+    volume: G12
+  # G12 Lie Groups, Chapter 8
+  - latex: '\mathfrak{t}'
+    meaning: 'the Lie algebra of a maximal torus T'
+    volume: G12
+  - latex: 'X_*(.)'
+    meaning: 'the lattice of the cocharacters of a torus T, as X_*(T)'
+    volume: G12
+  - latex: 'X^*(.)'
+    meaning: 'the lattice of the integral weights of a torus T, as X^*(T)'
+    volume: G12
+  - latex: '\mathfrak{g}_\alpha'
+    meaning: 'the root space of a root \alpha of a compact Lie group, in the complexified Lie algebra'
+    concept: root-of-compact-group
+    volume: G12
+  - latex: 'n_\alpha'
+    meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
     volume: G12

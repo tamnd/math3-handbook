@@ -10407,3 +10407,63 @@
   home: G12/06-representations-su2/08-sutw-types
   prerequisites: [continuous-representation, bilinear-form, dual-space]
   mathlib: none
+- id: topological-generator
+  term:
+    en: topological generator
+    vi: phần tử sinh tôpô
+  forms:
+    en: [topological generators]
+    vi: [các phần tử sinh tôpô]
+  home: G12/08-maximal-tori/02-mtor-tori
+  prerequisites: [torus, dense-subset]
+  mathlib: none
+- id: compact-maximal-torus
+  term:
+    en: maximal torus of a compact group
+    vi: xuyến cực đại của nhóm compact
+  forms:
+    en: [maximal tori of a compact group]
+    vi: [các xuyến cực đại của nhóm compact]
+  home: G12/08-maximal-tori/02-mtor-tori
+  prerequisites: [torus, lie-group]
+  mathlib: none
+- id: weyl-group-of-torus
+  term:
+    en: Weyl group of a maximal torus
+    vi: nhóm Weyl của xuyến cực đại
+  forms:
+    en: [Weyl groups of maximal tori]
+    vi: [các nhóm Weyl của xuyến cực đại]
+  home: G12/08-maximal-tori/03-mtor-weyl-group
+  prerequisites: [compact-maximal-torus, normalizer]
+  mathlib: none
+- id: lie-group-rank
+  term:
+    en: rank of a compact Lie group
+    vi: hạng của nhóm Lie compact
+  forms:
+    en: [ranks of compact Lie groups]
+    vi: [các hạng của nhóm Lie compact]
+  home: G12/08-maximal-tori/04-mtor-conjugacy
+  prerequisites: [compact-maximal-torus]
+  mathlib: none
+- id: root-of-compact-group
+  term:
+    en: root of a compact Lie group
+    vi: nghiệm của nhóm Lie compact
+  forms:
+    en: [roots of a compact Lie group]
+    vi: [các nghiệm của nhóm Lie compact]
+  home: G12/08-maximal-tori/06-mtor-roots
+  prerequisites: [compact-maximal-torus, root-system]
+  mathlib: none
+- id: regular-element-group
+  term:
+    en: regular element of a compact group
+    vi: phần tử chính quy của nhóm compact
+  forms:
+    en: [regular elements of a compact group]
+    vi: [các phần tử chính quy của nhóm compact]
+  home: G12/08-maximal-tori/08-mtor-classical
+  prerequisites: [compact-maximal-torus]
+  mathlib: none

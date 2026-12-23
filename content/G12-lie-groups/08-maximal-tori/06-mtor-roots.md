@@ -16,7 +16,7 @@ An element $t \in T$ is central exactly if $\operatorname{Ad}(t) = 1$ (@cor:glie
 $$ Z(G) = \{ t \in T : e^\alpha(t) = 1 \text{ for all } \alpha \in \Phi \} . $$ {#eq:mtor-center-roots}
 
 ::: example ex:mtor-su3-roots (Unitary groups)
-Let $G = U(n)$, so $\mathfrak{g}_{\mathbb{C}} = M(n, \mathbb{C})$ (@eq:gliea-skew-hermitian). Let $E_{jk}$ be the matrix with one entry $1$ at the place $(j, k)$ and zeros elsewhere. For $t = \operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ we have $tE_{jk}t^{-1} = e^{i(\theta_j - \theta_k)}E_{jk}$. So the roots are the $\theta_j - \theta_k$ with $j \ne k$. There are $n(n - 1)$ of them. The same holds for $SU(n)$, where $\mathfrak{g}_{\mathbb{C}}$ consists of the matrices with trace $0$. For $SU(3)$ there are six roots, and $\dim SU(3) = 2 + 6$.
+Let $G = U(n)$, so $\mathfrak{g}_{\mathbb{C}} = M(n, \mathbb{C})$ (@eq:gliea-skew-hermitian). Let $E_{jk}$ be the matrix with one entry $1$ at the place $(j, k)$ and zeros elsewhere. For $t = \operatorname{diag}(e^{i\theta_1}, \dots, e^{i\theta_n})$ we have $tE_{jk}t^{-1} = e^{i(\theta_j - \theta_k)}E_{jk}$. So the roots are the $\theta_j - \theta_k$ with $j \ne k$. There are $n(n - 1)$ of them. The same holds for $SU(n)$, where $\mathfrak{g}_{\mathbb{C}}$ consists of the matrices with trace $0$. For $SU(3)$ there are six roots (@fig:mtor-roots), and $\dim SU(3) = 2 + 6$.
 :::
 
 ::: figure fig:mtor-roots {fig=g12-mtor-roots width=1.0}
@@ -55,7 +55,7 @@ Fix a scalar product on $\mathfrak{g}$ that $\operatorname{Ad}(G)$ keeps, and le
 $$ (H, H') = -B(H, H') , $$ {#eq:mtor-form}
 which is a scalar product, and $W$ keeps it. For $\alpha \in \Phi$ let $H_\alpha \in i\mathfrak{t}$ be the element with $(H_\alpha, H) = \alpha(H)$ for all $H \in i\mathfrak{t}$. The [coroot]{.idx} of $\alpha$ and the reflection of $\alpha$ are
 $$ \alpha^\vee = \frac{2H_\alpha}{(H_\alpha, H_\alpha)} , \qquad s_\alpha(H) = H - \alpha(H)\alpha^\vee . $$ {#eq:mtor-coroot}
-So $\alpha(\alpha^\vee) = 2$, and $s_\alpha$ is the orthogonal reflection in the plane $\alpha = 0$. A9 writes $h_\alpha$ for $\alpha^\vee$.
+So $\alpha(\alpha^\vee) = 2$, and $s_\alpha$ is the orthogonal reflection in the plane $\alpha = 0$.
 
 ::: theorem thm:mtor-su2-root (The homomorphism $SU(2) \to G$ of a root)
 Let $\alpha \in \Phi$.
@@ -81,6 +81,8 @@ So $\psi$ maps $\mathfrak{su}(2)$ to $\mathfrak{g}$. As $SU(2) \cong S^3$ is sim
 
 *Part 4.* We have $\beta \in X^*(T)$ and $\alpha^\vee \in X_*(T)$, so $\beta(\alpha^\vee)$ is an integer. For $n \in N(T)$ with the class $w$, the map $\operatorname{Ad}(n)$ takes $\mathfrak{g}_\beta$ to $\mathfrak{g}_{w\beta}$. So $W$ permutes the roots. Finally $(s_\alpha\beta)(H) = \beta(s_\alpha H) = \beta(H) - \alpha(H)\beta(\alpha^\vee)$.
 :::
+
+The coroot does not depend on the scalar product: it lies in the line $[\mathfrak{g}_\alpha, \mathfrak{g}_{-\alpha}]$, and $\alpha(\alpha^\vee) = 2$. So it is the element $h_\alpha$ of A9.
 
 There is a second way to see part 4. The group $SU(2)$ acts on $\mathfrak{g}_{\mathbb{C}}$ by $\operatorname{Ad} \circ \varphi_\alpha$, and $d(t)$ acts on $\mathfrak{g}_\beta$ by $e^{i\beta(\alpha^\vee)t}$. So $\beta(\alpha^\vee)$ is a weight of some $V_m$ (@thm:sutw-irreducible). The weights of $V_m$ are integers, and they lie symmetric to $0$. This gives the strings of roots of A9.
 

@@ -88,7 +88,7 @@ Three maximal tori of $SO(3)$. A turn by $\theta$ about the unit vector $u$ is d
 :::
 
 ::: pitfall pit:mtor-four-group (A commutative group can lie in no torus)
-The four matrices $\operatorname{diag}(\pm1, \pm1, \pm1)$ with determinant $1$ form an abelian subgroup of $SO(3)$. The three of them that are not $I$ are the turns by $180^\circ$ about the three coordinate axes. A maximal torus of $SO(3)$ contains one turn by $180^\circ$ and no other. So no torus contains this group. The definition of a maximal torus speaks about connected groups. For subgroups that are commutative and not connected, the theorems below fail.
+The four matrices $\operatorname{diag}(\pm1, \pm1, \pm1)$ with determinant $1$ form an abelian subgroup of $SO(3)$. The three of them that are not $I$ are the turns by $180^\circ$ about the three coordinate axes. A maximal torus of $SO(3)$ contains one turn by $180^\circ$ and no other. So no torus contains this group. So the theorems below fail for subgroups that are commutative and not connected.
 :::
 
 ::: check chk:mtor-tori

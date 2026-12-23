@@ -175,3 +175,30 @@ func TestBases(t *testing.T) {
 		}
 	}
 }
+
+// For angles near 0 or pi the eigenvalues of Q+Q^T are close together. Then
+// the error grows, but P stays orthogonal.
+func TestSmallAngles(t *testing.T) {
+	r := rand.New(rand.NewSource(5))
+	worst := 0.0
+	for k := 1; k <= 15; k++ {
+		small := math.Pow(10, float64(-k))
+		for try := 0; try < 100; try++ {
+			for _, a := range [][]float64{{1, small}, {math.Pi - small, small}, {3 * small, small}} {
+				q := Rotation(randomRotation(r, 5), a)
+				p, b, err := TorusForm(q)
+				if err != nil {
+					t.Fatal(err)
+				}
+				if d := haar.Defect(p); d > 1e-12 {
+					t.Errorf("angles %v: P is not orthogonal: %v", a, d)
+				}
+				worst = math.Max(worst, distance(q, Rotation(p, b)))
+			}
+		}
+	}
+	t.Logf("largest error %.1e", worst)
+	if worst > 2e-7 {
+		t.Errorf("error %v", worst)
+	}
+}

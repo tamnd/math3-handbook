@@ -23,7 +23,7 @@ We can take $H' = [X, H]$, which is in $\mathfrak{t}$. So $[X, H] = 0$ for all $
 Hence $T$ is a connected subgroup of $N(T)$ of the same dimension, so $T$ is open in $N(T)$. Its cosets are open, disjoint, and cover the compact group $N(T)$. So they are finitely many.
 :::
 
-There is a second reason. By @eq:mtor-weyl-action each $w$ keeps the lattice $X_*(T)$. In a basis of the lattice it is a matrix with integer entries, and such a matrix cannot change a little. So a torus has no small deformations of its automorphisms: a connected group that acts on a torus by automorphisms acts trivially.
+There is a second reason. By @eq:mtor-weyl-action each $w$ keeps the lattice $X_*(T)$. In a basis of the lattice it is a matrix with integer entries, and such a matrix cannot change a little. So a connected group cannot move the elements of a torus by automorphisms.
 
 ::: example ex:mtor-weyl-unitary (Permutations)
 Let $G = U(n)$ and let $T$ be the diagonal torus. Take $t \in T$ with $n$ different entries. The lines $\mathbb{C}\mathbf{e}_j$ are the eigenspaces of $t$. For $n_0 \in N(T)$ the eigenspaces of $n_0tn_0^{-1}$ are the lines $n_0\mathbb{C}\mathbf{e}_j$. This matrix is diagonal with different entries, so its eigenspaces are the same $n$ lines in some order. So $n_0$ permutes the lines $\mathbb{C}\mathbf{e}_j$. Conversely each such unitary matrix is in $N(T)$. It has one entry of absolute value $1$ in each row and in each column. So $W$ is isomorphic to the symmetric group $S_n$. It permutes the diagonal entries of the elements of $T$. For $SU(n)$ the result is the same: if a permutation matrix has the determinant $-1$, change the sign of one column.

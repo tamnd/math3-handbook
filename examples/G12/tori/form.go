@@ -27,8 +27,10 @@ var (
 	ErrNotDiagonal = errors.New("tori: the basis does not diagonalize the matrix")
 )
 
-// lineSine is the bound below which a plane is treated as two lines.
-const lineSine = 1e-12
+// lineSine is the bound below which a plane is treated as two lines. This
+// makes an error of at most lineSine. A plane with a larger sine has an error
+// of the order 1e-15/sine, because y is scaled by 1/sine.
+const lineSine = 1e-7
 
 type plane struct {
 	x, y  []float64
@@ -62,7 +64,7 @@ func TorusForm(q [][]float64) (p [][]float64, angles []float64, err error) {
 		c := dot(x, qx)
 		y := reduce(qx, append(used, x)) // y = sin(angle) times a unit vector
 		if sin := length(y); sin > lineSine {
-			scale(y, 1/sin)
+			y = normalize(reduce(normalize(y), append(used, x)))
 			planes = append(planes, plane{x, y, math.Atan2(sin, c)})
 			used = append(used, x, y)
 			continue
@@ -138,10 +140,7 @@ func largest(v [][]float64, used [][]float64) []float64 {
 			best = x
 		}
 	}
-	scale(best, 1/length(best))
-	best = reduce(best, used)
-	scale(best, 1/length(best))
-	return best
+	return normalize(reduce(normalize(best), used))
 }
 
 // reduce returns x minus its projection to the span of the orthonormal
@@ -174,6 +173,13 @@ func dot(x, y []float64) float64 {
 }
 
 func length(x []float64) float64 { return math.Sqrt(dot(x, x)) }
+
+// normalize returns x divided by its length.
+func normalize(x []float64) []float64 {
+	y := append([]float64(nil), x...)
+	scale(y, 1/length(x))
+	return y
+}
 
 func scale(x []float64, c float64) {
 	for i := range x {

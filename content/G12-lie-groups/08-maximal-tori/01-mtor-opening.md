@@ -27,7 +27,7 @@ For $\mathbb{R}^5$ the changes of the pair $(\theta_1, \theta_2)$ form a group: 
 Part 2 is false for even $m$. In $\mathbb{R}^4$ let $A = R(90^\circ, 90^\circ)$ and $B = R(90^\circ, -90^\circ)$. For $D = \operatorname{diag}(1, 1, 1, -1)$ we have $DAD^{-1} = B$. Suppose that also $gAg^{-1} = B$ with $g \in SO(4)$. Then $D^{-1}g$ commutes with $A$. As $A^2 = -I$, the map $D^{-1}g$ is complex linear for the complex structure $A$ on $\mathbb{R}^4$. So its real determinant is the square of the absolute value of the complex one, and it is positive. But $\det(D^{-1}g) = -1$. In even dimension there is no last vector that can take the second sign, so signs change in pairs.
 :::
 
-What we did for $SO(5)$ uses eigenvalues, and it is a trick for groups of matrices. The rest of the chapter finds the same three objects in each compact connected group $G$: a torus $T$ that meets each conjugacy class, a finite group $W$ that acts on $T$, and the set $T/W$ of the classes.
+This used eigenvalues of matrices. The rest of the chapter finds the same objects in each compact connected group $G$. They are a torus $T$ that meets each conjugacy class, a finite group $W$ that acts on $T$, and the set $T/W$ of the classes.
 
 ::: check chk:mtor-opening
 1. A rotation of $\mathbb{R}^3$ turns by $\theta$ about the axis $u$. Another one turns by $-\theta$ about the same axis. Are they conjugate in $SO(3)$?
