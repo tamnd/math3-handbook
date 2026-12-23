@@ -1,7 +1,7 @@
 ---
 title: "Một con đường nhanh tới e"
 source: content/S18-exponentials-and-logarithms/06-number-e/05-enum-series.md
-source_hash: "db05351a"
+source_hash: "441f387b"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ \left(1 - \frac1n\right)\cdots\left(1 - \frac{k-1}{n}\right) \ge 1 - \frac{1 
 Vậy các số hạng của @prop:enum-expand với $k \le j$ không nhỏ hơn $\left(1 - \frac{j^2}{n}\right)\frac{1}{k!}$, và $e > a_n \ge \left(1 - \frac{j^2}{n}\right) s_j > s_j - \frac{3j^2}{n}$, vì $s_j < 3$. Điều tương tự đúng khi thay $j$ bằng $j + 1$. Nếu $e$ nhỏ hơn $s_{j+1}$, một $n$ lớn sẽ cho $\frac{3(j+1)^2}{n} < s_{j+1} - e$, điều không thể xảy ra. Vậy $e \ge s_{j+1} > s_j$.
 :::
 
-Cận $\frac{1}{j! \, j}$ giảm rất nhanh. Với $j = 10$ nó nhỏ hơn $0.000\,000\,03$, nên mười số hạng cho $e$ tới bảy chữ số thập phân. Hãy so sánh với dãy $a_n$, cần $n$ gần một triệu để có sáu chữ số thập phân (@fig:enum-race).
+Cận $\frac{1}{j! \, j}$ giảm rất nhanh. Với $j = 10$ nó nhỏ hơn $0.000\,000\,03$, nên mười một số hạng từ $\frac{1}{0!}$ tới $\frac{1}{10!}$ cho $e$ tới bảy chữ số thập phân. Hãy so sánh với dãy $a_n$, cần $n$ cỡ vài triệu để có sáu chữ số thập phân (@fig:enum-race).
 
 | $j$ | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|

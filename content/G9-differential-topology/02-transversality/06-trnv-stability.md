@@ -64,7 +64,7 @@ Let $t_0 \in [0, 1]$. By @thm:trnv-preimage-boundary the set $H_{t_0}^{-1}(Z)$ i
 So the number is $l$ for all $t \in [0, 1]$ near $t_0$. A locally constant function on $[0, 1]$ is constant.
 :::
 
-In particular, let $f \pitchfork Z$, and let $d_1(f, g)$ be small. Take the retraction $\rho$ of @lem:trnv-retraction and the step $h$ of @lem:pou-step. All maps $\rho \circ (f + h(t)(g - f))$ are near $f$, so they are transverse to $Z$. Hence $f$ and $g$ have the same number of points in the preimage of $Z$.
+In particular, let $M$ and $Z$ be as in the corollary, let $f \colon M \to N$ be transverse to $Z$, and let $d_1(f, g)$ be small. Take the retraction $\rho$ of @lem:trnv-retraction and the step $h$ of @lem:pou-step. All maps $\rho \circ (f + h(t)(g - f))$ are near $f$, so they are transverse to $Z$. Hence $f$ and $g$ have the same number of points in the preimage of $Z$.
 
 If $Z$ is not closed, the transverse maps need not be open. A circle in $\mathbb{R}^2$ that touches the $x$-axis at $(0, 0)$ misses $Z = \{ (t, 0) : t > 0 \}$. But a small shift to the right makes it touch $Z$.
 

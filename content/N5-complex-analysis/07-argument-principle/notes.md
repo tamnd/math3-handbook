@@ -6,7 +6,7 @@ title: Notes
 
 Cauchy counted the roots of an equation inside a closed curve in the 1830s, with his calculus of residues and his calculus of indices. The count by the integral of $f'/f$ is the same idea in the form of @thm:argp-argument-principle.
 
-Eugène Rouché studied the same question for the series of Lagrange, which writes a root of $z = a + t \varphi(z)$ as a power series in $t$. In his memoir of 1862 he proved that two functions with $|g| < |f|$ on a closed curve have the same number of zeros inside it [@rouche1862]. He needed it to decide which root of the equation the series gives.
+Eugène Rouché studied the same question for the series of Lagrange, which writes a root of $z = a + t \varphi(z)$ as a power series in $t$. In his memoir of 1862 he proved that if $|g| < |f|$ on a closed curve, then $f$ and $f + g$ have the same number of zeros inside it [@rouche1862]. He needed it to decide which root of the equation the series gives.
 
 Adolf Hurwitz proved his theorem in 1889, in a paper on the zeros of the Bessel functions [@hurwitz1889]. He found the zeros of the Bessel functions as limits of the zeros of polynomials that converge to them. In 1895 the engineer Aurel Stodola asked him when all the roots of a real polynomial have negative real parts, a question that came from the control of turbines. Hurwitz answered with the determinants of @thm:argp-routh-hurwitz [@hurwitz1895]. Edward Routh had found an equivalent rule in 1877 by counting with Sturm sequences.
 

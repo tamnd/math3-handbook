@@ -16,6 +16,6 @@ Chapter 9 shows that the spectrum of a compact operator is countable, with no li
 
 ## Other books
 
-[@brezis2011, Chapter 6] treats the spectrum of a bounded operator, the spectrum of a self-adjoint operator between the least and the greatest value of its quadratic form, and the spectral theorem for compact self-adjoint operators.
+[@brezis2011, Chapter 6] treats the spectrum of a bounded operator, the spectrum of a self-adjoint operator between the infimum and the supremum of its quadratic form, and the spectral theorem for compact self-adjoint operators.
 
 Mathlib has the adjoint of a bounded operator between Hilbert spaces as `ContinuousLinearMap.adjoint` [@mathlib2026]. The spectrum of an element of an algebra is `spectrum`, with `resolventSet` and `resolvent`. It is compact by `spectrum.isCompact`, and it lies in the closed disc of radius $\lVert a \rVert$ by `spectrum.subset_closedBall_norm`. The derivative of the resolvent is `spectrum.hasDerivAt_resolvent_const_left`. In a complex Banach algebra the spectrum is not empty by `spectrum.nonempty`, proved by Liouville's theorem as in Section 8.7. The spectral radius is `spectralRadius`, and Gelfand's formula is `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. For a self-adjoint element of a C*-algebra, such as a self-adjoint operator on a Hilbert space, `IsSelfAdjoint.mem_spectrum_eq_re` says that the points of the spectrum are real.

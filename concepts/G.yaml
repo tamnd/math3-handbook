@@ -11065,13 +11065,13 @@
 - id: transversality-homotopy-theorem
   term:
     en: transversality homotopy theorem
-    vi: định lý đồng luân hoành
+    vi: định lý đồng luân về tính hoành
   home: G9/02-transversality/04-trnv-theorem
   prerequisites: [transverse-maps, smooth-homotopy, sard-theorem]
 - id: transversality-extension-theorem
   term:
     en: transversality extension theorem
-    vi: định lý mở rộng hoành
+    vi: định lý mở rộng về tính hoành
   home: G9/02-transversality/04-trnv-theorem
   prerequisites: [transversality-homotopy-theorem]
 - id: stable-class-of-maps
@@ -11086,7 +11086,7 @@
 - id: strong-c1-topology
   term:
     en: strong $C^1$ topology
-    vi: tô pô $C^1$ mạnh
+    vi: tôpô $C^1$ mạnh
   home: G9/02-transversality/06-trnv-stability
   prerequisites: [stable-class-of-maps]
 - id: jet-of-map

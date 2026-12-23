@@ -143,7 +143,7 @@ By @prop:cw-sum-words, a connected sum of surfaces of the list has the word that
 ::: solution exr:cw-dehn1907
 1. The words $x x H_g$ and $x x y y H_g$ have one vertex class each, since $x x$, $x x y y$ and $H_g$ have one class. So $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ and $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$. Both words are not orientable. By @thm:cw-classification they are $N_{2g+1}$ and $N_{2g+2}$. So an odd $h$ needs the first form with $g = (h - 1)/2$, and an even $h$ needs the second form with $g = (h - 2)/2$. No other form gives $N_h$, since the forms differ in $\chi$.
 2. Each word has one vertex, so all letters are generators. The groups are $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ and $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. In the abelianization the commutators vanish, and the relations become $2x = 0$ and $2(x + y) = 0$. With the basis $x + y$, $y$, $c_i$, $d_i$ the abelianizations are $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ and $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, as @prop:cw-surface-groups says.
-3. By @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. By @lem:cw-twisted, $X_{x x y y} \cong K$, as after @fig:cw-normal-form. So the surface is $K \# M_g$.
+3. By @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. By @lem:cw-twisted, $X_{x x y y} \cong K$, as in the paragraph before @fig:cw-normal-form. So the surface is $K \# M_g$.
 :::
 
 ::: solution exr:cw-brahana1921
