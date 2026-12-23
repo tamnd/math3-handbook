@@ -69,7 +69,7 @@ def fem(a, b):
     x0, x1 = LX[4], LX[2]
     y0 = math.log10(EL[4]) + 0.35
     b.segment((x0, y0), (x1, y0 + 4 / 3 * (x1 - x0)), color="muted", dash="dashed")
-    b.label((x1, y0 + 4 / 3 * (x1 - x0)), r"\tfrac43", pos="above", size="scriptsize", color="muted", gap=1)
+    b.label((x1, y0 + 4 / 3 * (x1 - x0)), r"\tfrac43", pos="above left", size="scriptsize", color="muted", gap=1)
     y2 = math.log10(ES[4]) - 0.35
     b.segment((x0, y2), (x1, y2 + 2 * (x1 - x0)), color="muted", dash="dashed")
     b.label((x1, y2 + 2 * (x1 - x0)), r"2", pos="right", size="scriptsize", color="muted", gap=2)

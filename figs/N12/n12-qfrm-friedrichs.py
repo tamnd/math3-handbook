@@ -27,8 +27,8 @@ KAP = bisect(lambda c: c * math.sinh(c / 2) - 2 * math.cosh(c / 2), 1e-9, 10)
 ROBINM2 = -KAP * KAP
 assert round(ROBIN10, 4) == 6.9047 and round(ROBINM2, 4) == -5.7569
 P2 = math.pi**2
-ROWS = [("Dirichlet = Friedrichs", P2, ""), ("Robin, h = 10", ROBIN10, ""), ("Neumann", 0.0, ""),
-        ("Robin, h = -2", ROBINM2, ""), ("Krein", 0.0, r"\times 2")]
+ROWS = [("Dirichlet = Friedrichs", P2, ""), ("Robin, $h = 10$", ROBIN10, ""), ("Neumann", 0.0, ""),
+        ("Robin, $h = -2$", ROBINM2, ""), ("Krein", 0.0, r"\times 2")]
 
 ALT = ("A horizontal axis from -7 to 11 with five rows above it, one for each extension. Each row has one dot at its "
        "first eigenvalue: Dirichlet at pi squared, about 9.87; Robin with h = 10 at 6.90; Neumann at 0; Robin with "
