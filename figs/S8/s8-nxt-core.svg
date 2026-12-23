@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="45.02pt" viewBox="0 0 377.57 45.02">
 <!-- figure s8-nxt-core from figs/S8/s8-nxt-beads.py, function core; fig:nxt-core -->
-<metadata id="m3-figure">{"name": "s8-nxt-core", "source": "figs/S8/s8-nxt-beads.py", "function": "core", "labels": ["fig:nxt-core"], "sha256": "dbc15270287e3ab2bdb2930098cb033b9c43fe162e3eee0a6c6569f97d9a076b"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-core", "source": "figs/S8/s8-nxt-beads.py", "function": "core", "labels": ["fig:nxt-core"], "sha256": "395339fdb04f0264e57f5eaabda8844f2eb514f4ac1704488b434fedf3b0a284", "alt": "12 beads on a string, in the order purple, purple, white, four times. Under each group of 3 beads is a brace labelled core."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

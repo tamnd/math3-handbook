@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.53pt" height="199.87pt" viewBox="0 0 268.53 199.87">
 <!-- figure s8-drw-stairs from figs/S8/s8-drw-graphs.py, function stairs; fig:drw-stairs -->
-<metadata id="m3-figure">{"name": "s8-drw-stairs", "source": "figs/S8/s8-drw-graphs.py", "function": "stairs", "labels": ["fig:drw-stairs"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-stairs", "source": "figs/S8/s8-drw-graphs.py", "function": "stairs", "labels": ["fig:drw-stairs"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "Một lưới ô vuông, trục ngang là đầu vào từ 0 đến 5, trục đứng là đầu ra từ 0 đến 16. Sáu chấm ở (0, 1), (1, 4), (2, 7), (3, 10), (4, 13) và (5, 16) nằm trên một đường thẳng nét đứt. Một cái cầu thang đi từ chấm này sang chấm kia: mỗi bậc sang ngang 1 rồi lên 3, mỗi đoạn lên đều ghi 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

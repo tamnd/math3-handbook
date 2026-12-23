@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="122.32pt" viewBox="0 0 377.37 122.32">
 <!-- figure s2-carry-ten-steps from figs/S2/s2-carry-ten-steps.py, function steps; fig:carry-ten-steps -->
-<metadata id="m3-figure">{"name": "s2-carry-ten-steps", "source": "figs/S2/s2-carry-ten-steps.py", "function": "steps", "labels": ["fig:carry-ten-steps"], "sha256": "052d8608a57a462f0b48036699cc555014ebe1bdd5182461752332ca3163e43b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-ten-steps", "source": "figs/S2/s2-carry-ten-steps.py", "function": "steps", "labels": ["fig:carry-ten-steps"], "sha256": "7a5f3cf84568feb3b48a1457b550370a8ff83ece2b75c7a5309443260e434fe4", "alt": "(a) 6 tens, 13 ones: 6 rods and 13 small cubes, with a dashed line round 10 of the small cubes. (b) 7 tens, 3 ones: 7 rods, the last one white, and 3 small cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

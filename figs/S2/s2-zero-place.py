@@ -10,7 +10,13 @@ from s2kit import check, place_chart
 COLW = (1.9, 1.4, 1.3)
 
 
-@figure("s2-zero-place", size=(FULL, 1.75), panels=3)
+ALT = ("Three place value charts with the columns hundreds, tens and ones. (a) 305: 3 flats, an empty tens column "
+       "and 5 small cubes, with 3, 0 and 5 under the columns. (b) 350: 3 flats, 5 rods and an empty ones column, "
+       "with 3, 5 and 0 under it. (c) 35: an empty hundreds column, 3 rods and 5 small cubes, with only 3 and 5 "
+       "under it.")
+
+
+@figure("s2-zero-place", size=(FULL, 1.75), panels=3, alt=ALT)
 def zero(a, b, c):
     for p, n in ((a, 305), (b, 350), (c, 35)):
         kid(p)

@@ -14,7 +14,11 @@ def ray(o, deg, r):
     return (o[0] + r * math.cos(math.radians(deg)), o[1] + r * math.sin(math.radians(deg)))
 
 
-@figure("s16-prf-converse", size=(2.8, 1.5))
+ALT_PRF_CONVERSE = ("A large shaded circle labelled rectangles. Inside it, towards the right, a smaller circle "
+                    "labelled squares, left unshaded. A dot R is in the large circle, outside the small one.")
+
+
+@figure("s16-prf-converse", size=(2.8, 1.5), alt=ALT_PRF_CONVERSE)
 def converse(c):
     c.region([ray((0, 0), t, 1.0) for t in range(0, 360, 6)], color="series1", edge="ink")
     c.circle((0, 0), 1.0, color="ink")
@@ -27,7 +31,12 @@ def converse(c):
 ANG = {"A": 180, "B": 140, "C": 65}
 
 
-@figure("s16-prf-three-lines", size=(2.4, 1.8))
+ALT_PRF_THREE_LINES = ("Three lines through O: AD horizontal, A on the left; BE from B at the upper left to E at "
+                       "the lower right; FC from F at the lower left to C at the upper right. Angle AOB is marked "
+                       "40 degrees and angle BOC 75 degrees; no other angle is marked.")
+
+
+@figure("s16-prf-three-lines", size=(2.4, 1.8), alt=ALT_PRF_THREE_LINES)
 def three_lines(c):
     O = (0, 0)
     assert ANG["A"] - ANG["B"] == 40 and ANG["B"] - ANG["C"] == 75

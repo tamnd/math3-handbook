@@ -11,7 +11,12 @@ FACTS = ((r"6 \times 4 = 24", 6 * 4 == 24), (r"4 \times 6 = 24", 4 * 6 == 24), (
          (r"24 \div 4 = 6", 24 // 4 == 6))
 
 
-@figure("s3-shr-family", size=(WIDE, 1.6))
+ALT = ("On the left, a large triangle with 24 near the top corner, 4 near the bottom left corner and 6 near the "
+       "bottom right corner. On the right, four lines: 6 times 4 equals 24, 4 times 6 equals 24, 24 divided by 6 "
+       "equals 4, 24 divided by 4 equals 6.")
+
+
+@figure("s3-shr-family", size=(WIDE, 1.6), alt=ALT)
 def family(c):
     kid(c)
     fact_triangle(c, 24, 4, 6)

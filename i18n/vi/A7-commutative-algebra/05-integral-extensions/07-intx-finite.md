@@ -80,7 +80,7 @@ Với $A = \mathbb{Z}$ và $L$ là một trường số, $B$ là *vành các s�
 Với một $\mathbb{Z}$-cơ sở của một vành $R \subseteq L$, biệt thức không phụ thuộc vào cơ sở. Hai cơ sở sai khác nhau một ma trận nguyên $P$ có nghịch đảo nguyên, nên $\det P = \pm 1$, và @eq:intx-disc-change cho cùng một giá trị. Ta viết $\operatorname{disc} R$.
 
 ::: proposition prop:intx-discriminant (Biệt thức của các vành bậc hai)
-Cho $d \ne 0, 1$ là một số nguyên không có nhân tử bình phương.
+Cho $d \ne 0, 1$ là một số nguyên không có ước chính phương.
 
 1. Ta có $\operatorname{disc}\mathbb{Z}[\sqrt d] = 4d$.
 2. Với $d \equiv 1 \pmod 4$, ta có $\operatorname{disc}\mathbb{Z}\bigl[\tfrac{1 + \sqrt d}{2}\bigr] = d$.
@@ -96,12 +96,12 @@ Cho $d \ne 0, 1$ là một số nguyên không có nhân tử bình phương.
 ::: lean prop:intx-discriminant
 :::
 
-Vậy biệt thức của bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(\sqrt d)$ bằng $d$ khi $d \equiv 1 \pmod 4$, và bằng $4d$ trong các trường hợp còn lại. Vành $\mathbb{Z}[\sqrt{-3}]$ có $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, và phần 3 xác nhận rằng nó có chỉ số 2 trong $\mathbb{Z}[\omega]$. Biệt thức cho ta một phép kiểm tra. Nếu $\operatorname{disc} R$ không có nhân tử bình phương, thì $R$ là toàn bộ vành các số nguyên, vì một vành lớn hơn có chỉ số $m > 1$ sẽ cho nhân tử $m^2$. Chiều ngược lại không đúng: $\mathbb{Z}[i]$ đóng nguyên, và $\operatorname{disc}\mathbb{Z}[i] = -4$.
+Vậy biệt thức của bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(\sqrt d)$ bằng $d$ khi $d \equiv 1 \pmod 4$, và bằng $4d$ trong các trường hợp còn lại. Vành $\mathbb{Z}[\sqrt{-3}]$ có $\operatorname{disc} = -12 = 2^2 \cdot (-3)$, và phần 3 xác nhận rằng nó có chỉ số 2 trong $\mathbb{Z}[\omega]$. Biệt thức cho ta một phép kiểm tra. Nếu $\operatorname{disc} R$ không có ước chính phương, thì $R$ là toàn bộ vành các số nguyên, vì một vành lớn hơn có chỉ số $m > 1$ sẽ cho nhân tử $m^2$. Chiều ngược lại không đúng: $\mathbb{Z}[i]$ đóng nguyên, và $\operatorname{disc}\mathbb{Z}[i] = -4$.
 
-Cơ sở đối ngẫu là một bức tranh về lưới (@fig:intx-trace). Với $\mathbb{Z}[i]$ và $x = a + bi$, $y = c + ei$, dạng vết là $\operatorname{Tr}(xy) = 2(ac - be)$. Cơ sở đối ngẫu của $1, i$ là $1/2, -i/2$, và lưới đối ngẫu $\tfrac12\mathbb{Z}[i]$ chứa $\mathbb{Z}[i]$ với chỉ số $4 = |\operatorname{disc}\mathbb{Z}[i]|$. Điều này đúng trong trường hợp tổng quát: vì $w_i = \sum_j \operatorname{Tr}(w_i w_j) w_j^*$, ma trận chuyển từ cơ sở đối ngẫu sang cơ sở là $G$, và chỉ số là $|\det G|$.
+Cơ sở đối ngẫu là một bức tranh về dàn (@fig:intx-trace). Với $\mathbb{Z}[i]$ và $x = a + bi$, $y = c + ei$, dạng vết là $\operatorname{Tr}(xy) = 2(ac - be)$. Cơ sở đối ngẫu của $1, i$ là $1/2, -i/2$, và dàn đối ngẫu $\tfrac12\mathbb{Z}[i]$ chứa $\mathbb{Z}[i]$ với chỉ số $4 = |\operatorname{disc}\mathbb{Z}[i]|$. Điều này đúng trong trường hợp tổng quát: vì $w_i = \sum_j \operatorname{Tr}(w_i w_j) w_j^*$, ma trận chuyển từ cơ sở đối ngẫu sang cơ sở là $G$, và chỉ số là $|\det G|$.
 
 ::: figure fig:intx-trace {fig=a7-intx-trace width=0.6}
-Dạng vết của $\mathbb{Z}[i]$. Các chấm đặc là $\mathbb{Z}[i]$. Các chấm đặc và chấm rỗng cùng nhau tạo thành lưới đối ngẫu $\tfrac12\mathbb{Z}[i]$ gồm các $y$ với $\operatorname{Tr}(xy) \in \mathbb{Z}$ cho mọi $x \in \mathbb{Z}[i]$. Các mũi tên chỉ cơ sở đối ngẫu $1/2$ và $-i/2$. Hình vuông đơn vị được tô, bỏ đi cạnh trên và cạnh phải, chứa 4 điểm của lưới đối ngẫu, mỗi điểm cho một lớp ghép của $\mathbb{Z}[i]$.
+Dạng vết của $\mathbb{Z}[i]$. Các chấm đặc là $\mathbb{Z}[i]$. Các chấm đặc và chấm rỗng cùng nhau tạo thành dàn đối ngẫu $\tfrac12\mathbb{Z}[i]$ gồm các $y$ với $\operatorname{Tr}(xy) \in \mathbb{Z}$ cho mọi $x \in \mathbb{Z}[i]$. Các mũi tên chỉ cơ sở đối ngẫu $1/2$ và $-i/2$. Hình vuông đơn vị được tô, bỏ đi cạnh trên và cạnh phải, chứa 4 điểm của dàn đối ngẫu, mỗi điểm cho một lớp kề của $\mathbb{Z}[i]$.
 :::
 
 Chương trình dưới đây tính biệt thức của một cơ sở của một vành bậc hai từ dạng vết, bằng số học hữu tỉ chính xác. Các bài kiểm thử kiểm tra giá trị $-4$ cho $\mathbb{Z}[i]$, $-20$ cho $\mathbb{Z}[\sqrt{-5}]$, $-12$ cho $\mathbb{Z}[\sqrt{-3}]$, $-3$ cho $\mathbb{Z}[\omega]$, $8$ cho $\mathbb{Z}[\sqrt 2]$, và $5$ cho $\mathbb{Z}[(1 + \sqrt 5)/2]$.

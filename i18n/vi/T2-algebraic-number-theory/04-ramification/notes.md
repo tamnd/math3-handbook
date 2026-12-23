@@ -14,7 +14,7 @@ Năm 1894 Hilbert nghiên cứu các nguyên tố của một mở rộng Galois
 
 ## Đi tiếp từ đây
 
-Chương 5 chứng tỏ rằng một trường khác $\mathbb{Q}$ có một số nguyên tố rẽ nhánh. Chương 8 viết quy tắc của @prop:ramk-quadratic bằng một hàm của $p$, là đặc trưng của trường. Chương 9 dùng @thm:ramk-cyclotomic cho số học của các trường chia đường tròn, và Chương 10 biến các dạng phân rã của mọi số nguyên tố thành một tích, là hàm zeta của $K$. Câu hỏi những số nguyên tố nào phân rã hoàn toàn trong một mở rộng abel của một trường số bất kỳ là chủ đề của lý thuyết trường các lớp.
+Chương 5 chứng tỏ rằng một trường khác $\mathbb{Q}$ có một số nguyên tố phân nhánh. Chương 8 viết quy tắc của @prop:ramk-quadratic bằng một hàm của $p$, là đặc trưng của trường. Chương 9 dùng @thm:ramk-cyclotomic cho số học của các trường chia đường tròn, và Chương 10 biến các dạng phân rã của mọi số nguyên tố thành một tích, là hàm zeta của $K$. Câu hỏi những số nguyên tố nào phân rã hoàn toàn trong một mở rộng abel của một trường số bất kỳ là chủ đề của lý thuyết trường các lớp.
 
 Trong Mathlib [@mathlib2026], @thm:ramk-fundamental là `Ideal.sum_ramification_inertia_eq_finrank`. Định lý của Kummer và Dedekind là `KummerDedekind.normalizedFactorsMapEquivNormalizedFactorsMinPolyMk`, và với các trường số có `NumberField.Ideal.primesOverSpanEquivMonicFactorsMod`. @thm:ramk-discriminant là `NumberField.not_dvd_discr_iff_isUnramifiedIn`, và @thm:ramk-different-norm là `NumberField.absNorm_differentIdeal`. Phương trình $efg = [L : K]$ là `Ideal.ncard_primesOver_mul_ramificationIdxIn_mul_inertiaDegIn`, và tính chất @eq:ramk-frobenius là `IsArithFrobAt`.
 

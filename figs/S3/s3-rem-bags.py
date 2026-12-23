@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s3kit import bag, berry, check
 
 
-@figure("s3-rem-bags", size=(WIDE, 1.2))
+ALT = ("3 paper bags in a row, each holding 4 strawberries in 2 rows of 2. To the right, outside the bags, 2 more "
+       "strawberries.")
+
+
+@figure("s3-rem-bags", size=(WIDE, 1.2), alt=ALT)
 def bags(c):
     kid(c)
     in_bags = sum(bag(c, k * 1.2, 0.0, 4) for k in range(3))

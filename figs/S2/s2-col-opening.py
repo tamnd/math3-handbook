@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import FILL, check, child
 
 
-@figure("s2-col-opening", size=(FULL * 0.75, 2.2))
+ALT = ("Lan and Ben stand on the left, next to a board titled Tickets sold. The board lists Saturday 468 and Sunday "
+       "357, and under a line, In all with a question mark.")
+
+
+@figure("s2-col-opening", size=(FULL * 0.75, 2.2), alt=ALT)
 def opening(c):
     kid(c)
     child(c, 0.0, 0.0, "Lan", s=1.5)

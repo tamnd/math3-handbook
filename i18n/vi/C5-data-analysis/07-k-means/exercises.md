@@ -19,7 +19,7 @@ Năm điểm trên đường thẳng tạo thành các cụm $\{1, 2, 3\}$ và $
 :::
 
 ::: exercise exr:kmc-mean-gradient {level=2}
-Hãy cho một chứng minh thứ hai của @prop:kmc-mean. Hãy chỉ ra rằng $f(c) = \sum_i \lVert y_i - c \rVert^2$ có gradient $2 \sum_i (c - y_i)$ và ma trận Hessian $2 m I$. Hãy kết luận rằng $f$ lồi chặt với điểm tới hạn duy nhất tại $\bar y$, và tìm $f(c) - f(\bar y)$ từ khai triển Taylor.
+Hãy cho một chứng minh thứ hai của @prop:kmc-mean. Hãy chỉ ra rằng $f(c) = \sum_i \lVert y_i - c \rVert^2$ có gradient $2 \sum_i (c - y_i)$ và ma trận Hessian $2 m I$. Hãy kết luận rằng $f$ lồi ngặt với điểm tới hạn duy nhất tại $\bar y$, và tìm $f(c) - f(\bar y)$ từ khai triển Taylor.
 :::
 
 ::: exercise exr:kmc-move-point {level=2}

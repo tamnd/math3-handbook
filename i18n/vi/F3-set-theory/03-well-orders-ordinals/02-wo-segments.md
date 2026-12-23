@@ -11,7 +11,7 @@ Hai thứ tự tốt có thể có cùng hình dạng mà khác phần tử. Th�
 ## Đẳng cấu thứ tự
 
 ::: definition def:wo-isomorphism (Đẳng cấu thứ tự)
-Cho $(A, <_A)$ và $(B, <_B)$ là các thứ tự tuyến tính chặt. Một ánh xạ $f : A \to B$ là *tăng* nếu $x <_A y$ kéo theo $f(x) <_B f(y)$. Một **đẳng cấu thứ tự** là một song ánh tăng $f : A \to B$. Nếu có một đẳng cấu như vậy thì $A$ và $B$ *đẳng cấu*, và ta viết $A \cong B$.
+Cho $(A, <_A)$ và $(B, <_B)$ là các thứ tự tuyến tính ngặt. Một ánh xạ $f : A \to B$ là *tăng* nếu $x <_A y$ kéo theo $f(x) <_B f(y)$. Một **đẳng cấu thứ tự** là một song ánh tăng $f : A \to B$. Nếu có một đẳng cấu như vậy thì $A$ và $B$ *đẳng cấu*, và ta viết $A \cong B$.
 :::
 
 ::: lean def:wo-isomorphism

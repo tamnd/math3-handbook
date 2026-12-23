@@ -4,3 +4,7 @@
 "(b)~if $C'$ were not $F$": "(b)~nếu $C'$ không phải là $F$"
 '(a)~$H$ between $A$ and $B$': '(a)~$H$ nằm giữa $A$ và $B$'
 '(c)~$H$ beyond $A$': '(c)~$H$ ở ngoài, về phía $A$'
+alt:
+  s16-cgr-base-angles: Cùng một tam giác vẽ hai lần, A ở trên, mỗi cạnh bên có một vạch và mỗi góc ở đáy có một cung. (a) B ở dưới bên trái, C ở dưới bên phải. (b) C bên trái, B bên phải.
+  s16-cgr-asa: (a) Tam giác tô màu ABC; AB có một vạch, góc tại A có một cung, góc tại B có hai cung. (b) Tam giác tô màu DEF, DE có một vạch; DF được kéo dài bằng nét đứt qua F đến C', và một đoạn nét đứt nối C' với E.
+  s16-cgr-sss: 'Mỗi hình: A và B trên một đường nằm ngang, tam giác tô màu ABC ở trên, ảnh đối xứng ABG ở dưới; AC, AG một vạch, BC, BG hai vạch; CG nét đứt, thẳng đứng. (b) C và G ngay trên và ngay dưới A. (c) C và G bên trái A.'

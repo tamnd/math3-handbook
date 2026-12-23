@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:ie-bonferroni
 1. Trong @ex:ie-none-of-three, $S_0 = 100$, $S_1 = 103$, $S_2 = 32$ và $S_3 = 3$. Với $t = 1$, cận là $100 - 103 = -3 \le 26$, và với $t = 2$, cận là $-3 + 32 = 29 \ge 26$.
-2. Với các hoán vị không điểm cố định, $S_j = \binom{5}{j} (5 - j)! = 5!/j!$, nên các tổng riêng phần chia cho $5!$ là $\sum_{j \le t} (-1)^j / j!$. Với $t = 2$, giá trị này là $1 - 1 + \frac12 = \frac12$, một cận trên, và với $t = 3$, nó là $\frac12 - \frac16 = \frac13$, một cận dưới. Thật vậy, $\frac13 < \frac{44}{120} < \frac12$.
+2. Với các hoán vị không điểm bất động, $S_j = \binom{5}{j} (5 - j)! = 5!/j!$, nên các tổng riêng phần chia cho $5!$ là $\sum_{j \le t} (-1)^j / j!$. Với $t = 2$, giá trị này là $1 - 1 + \frac12 = \frac12$, một cận trên, và với $t = 3$, nó là $\frac12 - \frac16 = \frac13$, một cận dưới. Thật vậy, $\frac13 < \frac{44}{120} < \frac12$.
 3. Với mọi $t \ge 2$. Sai số trong chứng minh của @thm:bonferroni là một tổng các số $\binom{m(x) - 1}{t}$ với $1 \le m(x) \le 2$, và các số này bằng 0 khi $t \ge 2$.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ie-small-derangements
-1. Chọn điểm cố định, rồi xếp ba phần tử còn lại sao cho không phần tử nào đứng yên: 1342, 1423, 3241, 4213, 2431, 4132, 2314 và 3124. Có $8 = 4 \cdot D_3$ hoán vị, như trong @ex:ie-fixed-points.
+1. Chọn điểm bất động, rồi xếp ba phần tử còn lại sao cho không phần tử nào đứng yên: 1342, 1423, 3241, 4213, 2431, 4132, 2314 và 3124. Có $8 = 4 \cdot D_3$ hoán vị, như trong @ex:ie-fixed-points.
 2. $D_9 = 9 \cdot 14833 - 1 = 133496$ và $D_{10} = 10 \cdot 133496 + 1 = 1334961$, khớp với kết quả in ra của chương trình.
 3. $D_5 = 120 - 120 + 60 - 20 + 5 - 1 = 44$.
 :::
@@ -81,18 +81,18 @@ Gọi $A$, $B$, $C$ lần lượt là tập các bội của 2, 3 và 5 trong $[
 :::
 
 ::: solution exr:ie-derangement-recurrence
-Gọi $\sigma$ là một hoán vị không điểm cố định của $[n]$ và $i = \sigma(n)$. Khi đó $i \ne n$, nên có $n - 1$ cách chọn $i$. Cố định $i$.
+Gọi $\sigma$ là một hoán vị không điểm bất động của $[n]$ và $i = \sigma(n)$. Khi đó $i \ne n$, nên có $n - 1$ cách chọn $i$. Cố định $i$.
 
-Nếu $\sigma(i) = n$ thì $\sigma$ đổi chỗ $i$ và $n$, và nó là một hoán vị không điểm cố định của $n - 2$ phần tử còn lại. Mỗi hoán vị không điểm cố định của các phần tử đó cho một $\sigma$ như vậy, nên trường hợp này có $D_{n-2}$ hoán vị.
+Nếu $\sigma(i) = n$ thì $\sigma$ đổi chỗ $i$ và $n$, và nó là một hoán vị không điểm bất động của $n - 2$ phần tử còn lại. Mỗi hoán vị không điểm bất động của các phần tử đó cho một $\sigma$ như vậy, nên trường hợp này có $D_{n-2}$ hoán vị.
 
-Nếu $\sigma(i) \ne n$, đặt $k = \sigma^{-1}(n)$, khi đó $k \ne i$ và $k \ne n$. Định nghĩa $\tau$ trên $[n-1]$ bởi $\tau(k) = i$ và $\tau(j) = \sigma(j)$ với $j \ne k$. Khi đó $\tau$ là một song ánh của $[n-1]$: giá trị $n$ của $\sigma$ trên $[n-1]$ được thay bằng giá trị $i$, giá trị mà $\sigma$ chỉ nhận tại $n$. Nó không có điểm cố định, vì $\tau(k) = i \ne k$. Ngược lại, từ một hoán vị không điểm cố định $\tau$ của $[n-1]$, ta lấy lại được $\sigma$: đặt $k = \tau^{-1}(i)$, rồi đặt $\sigma(k) = n$, $\sigma(n) = i$ và $\sigma(j) = \tau(j)$ trong các trường hợp còn lại. Khi đó $\sigma(i) = \tau(i) \ne n$. Vậy trường hợp này có $D_{n-1}$ hoán vị.
+Nếu $\sigma(i) \ne n$, đặt $k = \sigma^{-1}(n)$, khi đó $k \ne i$ và $k \ne n$. Định nghĩa $\tau$ trên $[n-1]$ bởi $\tau(k) = i$ và $\tau(j) = \sigma(j)$ với $j \ne k$. Khi đó $\tau$ là một song ánh của $[n-1]$: giá trị $n$ của $\sigma$ trên $[n-1]$ được thay bằng giá trị $i$, giá trị mà $\sigma$ chỉ nhận tại $n$. Nó không có điểm bất động, vì $\tau(k) = i \ne k$. Ngược lại, từ một hoán vị không điểm bất động $\tau$ của $[n-1]$, ta lấy lại được $\sigma$: đặt $k = \tau^{-1}(i)$, rồi đặt $\sigma(k) = n$, $\sigma(n) = i$ và $\sigma(j) = \tau(j)$ trong các trường hợp còn lại. Khi đó $\sigma(i) = \tau(i) \ne n$. Vậy trường hợp này có $D_{n-1}$ hoán vị.
 
 Lấy tổng theo $n - 1$ cách chọn $i$, ta được $D_n = (n - 1)(D_{n-1} + D_{n-2})$. Chẳng hạn, $D_5 = 4 (9 + 2) = 44$.
 :::
 
 ::: solution exr:ie-secret-santa
-1. Các kết quả rút thăm là $6! = 720$ hoán vị, và không ai rút được tên mình đúng ở các hoán vị không điểm cố định. Xác suất là $D_6 / 6! = 265/720 \approx 0.368$.
-2. Theo @ex:ie-fixed-points, có $6 D_5 = 264$ hoán vị có đúng một điểm cố định. Xác suất là $264/720 \approx 0.367$.
+1. Các kết quả rút thăm là $6! = 720$ hoán vị, và không ai rút được tên mình đúng ở các hoán vị không điểm bất động. Xác suất là $D_6 / 6! = 265/720 \approx 0.368$.
+2. Theo @ex:ie-fixed-points, có $6 D_5 = 264$ hoán vị có đúng một điểm bất động. Xác suất là $264/720 \approx 0.367$.
 3. Hai xác suất là $D_n / n!$ và $n D_{n-1} / n!$. Theo @prop:ie-derangement-step, $D_n - n D_{n-1} = (-1)^n$, nên hai xác suất chênh nhau $1/n!$. Xác suất thứ nhất lớn hơn khi $n$ chẵn.
 :::
 
@@ -108,7 +108,7 @@ Lấy tổng theo $n - 1$ cách chọn $i$, ta được $D_n = (n - 1)(D_{n-1} +
 :::
 
 ::: solution exr:ie-derangements-compute
-Các phép kiểm thử của `examples/D1/sieve` làm phần 1 bằng Go: chúng liệt kê mọi hoán vị của $[n]$ với $n \le 9$, đếm các hoán vị không có điểm cố định, và so sánh với `Derangements`. Để đếm theo số điểm cố định $k$, hãy dùng một mảng gồm $n + 1$ bộ đếm và, với mỗi hoán vị, cộng 1 vào bộ đếm của $k$. Với $n = 5$, các số đếm ứng với $k = 0, \dots, 5$ là 44, 45, 20, 10, 0 và 1, chính là các số $\binom{5}{k} D_{5-k}$ của @ex:ie-fixed-points.
+Các phép kiểm thử của `examples/D1/sieve` làm phần 1 bằng Go: chúng liệt kê mọi hoán vị của $[n]$ với $n \le 9$, đếm các hoán vị không có điểm bất động, và so sánh với `Derangements`. Để đếm theo số điểm bất động $k$, hãy dùng một mảng gồm $n + 1$ bộ đếm và, với mỗi hoán vị, cộng 1 vào bộ đếm của $k$. Với $n = 5$, các số đếm ứng với $k = 0, \dots, 5$ là 44, 45, 20, 10, 0 và 1, chính là các số $\binom{5}{k} D_{5-k}$ của @ex:ie-fixed-points.
 
 Tính trung bình, chương trình làm một lượng công việc không đổi cho mỗi hoán vị, nên thời gian chạy tăng như $n!$. Đi từ $n = 9$ lên $n = 11$ làm thời gian tăng gấp $10 \cdot 11 = 110$ lần. Công thức chỉ cần $n$ bước.
 :::

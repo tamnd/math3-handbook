@@ -29,7 +29,7 @@ Về tính duy nhất, cho $f(b) = f(b') = 0$ với $b \equiv b' \equiv a \pmod{
 ::: lean prop:acmp-hensel
 :::
 
-Ở đây $a$ modulo $\mathfrak{m}$ là một nghiệm đơn của $f$ trên trường thặng dư. Nhiều sách phát biểu bổ đề cho $f$ đơn khởi, nhưng chứng minh không dùng điều này. Với $\mathbb{Z}_p$, đây là bổ đề cổ điển của Hensel. Điều kiện $f'(a) \notin \mathfrak{m}$ là quan trọng: $x^2 - 5$ có nghiệm $0$ modulo $5$, nhưng không có nghiệm trong $\mathbb{Z}_5$. Bổ đề cũng cho thấy một khác biệt giữa một vành và đầy đủ hóa của nó. Trong $\mathbb{Z}_{(5)}$, đa thức $x^2 + 1$ có nghiệm đơn $2$ modulo $5$ nhưng không có nghiệm nào.
+Ở đây $a$ modulo $\mathfrak{m}$ là một nghiệm đơn của $f$ trên trường thặng dư. Nhiều sách phát biểu bổ đề cho $f$ monic, nhưng chứng minh không dùng điều này. Với $\mathbb{Z}_p$, đây là bổ đề cổ điển của Hensel. Điều kiện $f'(a) \notin \mathfrak{m}$ là quan trọng: $x^2 - 5$ có nghiệm $0$ modulo $5$, nhưng không có nghiệm trong $\mathbb{Z}_5$. Bổ đề cũng cho thấy một khác biệt giữa một vành và đầy đủ hóa của nó. Trong $\mathbb{Z}_{(5)}$, đa thức $x^2 + 1$ có nghiệm đơn $2$ modulo $5$ nhưng không có nghiệm nào.
 
 ::: algorithm alg:acmp-newton (Phương pháp Newton modulo $p^n$)
 Đầu vào: một đa thức $f$ trên $\mathbb{Z}$, một số nguyên tố $p$, một số nguyên $a$ với $f(a) \equiv 0$ và $f'(a) \not\equiv 0 \pmod p$, và $n \ge 1$. Đầu ra: nghiệm $b$ của $f$ modulo $p^n$ với $b \equiv a \pmod p$.

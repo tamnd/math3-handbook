@@ -20,7 +20,7 @@ Một lần dịch chuyển tờ giấy can cho ta một quy tắc: với mỗi 
 Một **phép biến hình** của mặt phẳng là một quy tắc cho, với mỗi điểm $P$ của mặt phẳng, đúng một điểm $P'$ của mặt phẳng. Điểm $P'$ là **ảnh của một điểm** $P$. Ta viết $P \mapsto P'$ và nói “$P$ đi tới $P'$”. Ảnh của một hình là hình tạo bởi ảnh của tất cả các điểm của nó.
 :::
 
-Ta cũng gọi một phép biến hình là một phép biến đổi. Dấu nhỏ trong $P'$ được đọc là “$P$ phẩy”. Nó gọi tên ảnh của $P$, nên $A'$ là ảnh của $A$ và $B'$ là ảnh của $B$. Một phép biến đổi có thể để một điểm ở nguyên chỗ. Khi đó $P' = P$, và ta nói rằng $P$ là điểm cố định. Trong @fig:mov-tracing, chiếc ghim $O$ là điểm cố định.
+Ta cũng gọi một phép biến hình là một phép biến đổi. Dấu nhỏ trong $P'$ được đọc là “$P$ phẩy”. Nó gọi tên ảnh của $P$, nên $A'$ là ảnh của $A$ và $B'$ là ảnh của $B$. Một phép biến đổi có thể để một điểm ở nguyên chỗ. Khi đó $P' = P$, và ta nói rằng $P$ là điểm bất động. Trong @fig:mov-tracing, chiếc ghim $O$ là điểm bất động.
 
 Một phép biến đổi trên tọa độ là một quy tắc cho các tọa độ. Chẳng hạn, quy tắc $(x, y) \mapsto (x + 3, y)$ đưa mỗi điểm sang phải 3 đơn vị. Điểm $(1, 2)$ đi tới $(4, 2)$, và điểm $(-5, 0)$ đi tới $(-2, 0)$.
 
@@ -47,13 +47,13 @@ Phép trượt, phép lật và phép quay là các phép dời hình. Chúng c�
 Ta không chứng minh sự kiện này. Đó là điều mà một bản can cho thấy: bản can có cùng các độ dài và các góc như trang giấy bên dưới nó, dù ta đặt nó ở đâu. Trong S16, bạn xây dựng hình học từ một danh sách ngắn các sự kiện cơ bản, và đây là một trong những sự kiện mà bạn có thể dùng ở đó. Trong chương này, ta dùng nó để chứng minh các sự kiện khác.
 
 ::: example ex:mov-fixed (Những điểm nào đứng yên?)
-Tìm các điểm cố định của phép biến đổi $(x, y) \mapsto (x, -y)$.
+Tìm các điểm bất động của phép biến đổi $(x, y) \mapsto (x, -y)$.
 
-Bước 1. Một điểm $(x, y)$ là điểm cố định khi $(x, -y) = (x, y)$, tức là khi $-y = y$.
+Bước 1. Một điểm $(x, y)$ là điểm bất động khi $(x, -y) = (x, y)$, tức là khi $-y = y$.
 
 Bước 2. Phương trình $-y = y$ cho $2y = 0$, nên $y = 0$. Số $x$ có thể là số bất kỳ.
 
-Bước 3. Các điểm cố định là các điểm $(x, 0)$: tất cả các điểm của trục $x$, và không có điểm nào khác.
+Bước 3. Các điểm bất động là các điểm $(x, 0)$: tất cả các điểm của trục $x$, và không có điểm nào khác.
 :::
 
 ::: pitfall pit:mov-whole-plane (Một phép biến đổi dời cả mặt phẳng)
@@ -64,5 +64,5 @@ Một bạn học sinh nói: “Phép quay dời tam giác, nên điểm $P$ n�
 1. Một phép biến đổi biến $A$ thành $A'$. Dấu trong $A'$ cho bạn biết điều gì?
 2. Phép biến đổi $(x, y) \mapsto (x - 2, y + 1)$ biến $(3, 3)$ thành điểm nào? Điểm nào đi tới $(0, 0)$?
 3. Phép biến đổi $(x, y) \mapsto (x, 3y)$ có phải là một phép dời hình không? Hãy kiểm tra với các điểm $(0, 0)$ và $(0, 1)$.
-4. Tìm các điểm cố định của phép biến đổi $(x, y) \mapsto (-x, y)$.
+4. Tìm các điểm bất động của phép biến đổi $(x, y) \mapsto (-x, y)$.
 :::

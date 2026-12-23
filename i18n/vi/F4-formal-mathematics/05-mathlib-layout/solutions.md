@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:mlib-namespaces
 1. Nó có nghĩa là `F4.double`. Bên ngoài không gian tên bạn viết `F4.double`, hoặc `double` sau `open F4`.
 2. `Function.Injective.comp hf hg`, vì kiểu của `hf` có đầu là `Function.Injective`. Định lý nói rằng `f ∘ g` là đơn ánh khi `f` và `g` là đơn ánh.
-3. Kiểu của `h` là `LT.lt a b`, nên Lean tìm `LT.lt.trans`, một bí danh của `lt_trans`. Người viết chỉ cần biết rằng `h` là một bất đẳng thức chặt.
+3. Kiểu của `h` là `LT.lt a b`, nên Lean tìm `LT.lt.trans`, một bí danh của `lt_trans`. Người viết chỉ cần biết rằng `h` là một bất đẳng thức ngặt.
 :::
 
 ::: answer chk:mlib-naming
@@ -154,7 +154,7 @@ Mathlib.LinearAlgebra.Dimension.Finrank
 → Mathlib.Order.Basic
 ```
 
-Không chuỗi nào ngắn hơn: một phép tìm kiếm trên đồ thị import từ tệp thứ nhất cho bảy là số bước ít nhất. Độ sâu cho một chặn yếu hơn. `Dimension.Finrank` có độ sâu 69 và `Order.Basic` có độ sâu 20. Mỗi bước làm giảm độ sâu ít nhất một (@prop:mlib-depth), nhưng một bước có thể làm giảm nhiều hơn, nên chỉ riêng độ sâu thì cho phép một chuỗi một bước. Chúng cho một chặn trên cho độ dài của chuỗi dài nhất: 49 bước.
+Không chuỗi nào ngắn hơn: một phép tìm kiếm trên đồ thị import từ tệp thứ nhất cho bảy là số bước ít nhất. Độ sâu cho một cận yếu hơn. `Dimension.Finrank` có độ sâu 69 và `Order.Basic` có độ sâu 20. Mỗi bước làm giảm độ sâu ít nhất một (@prop:mlib-depth), nhưng một bước có thể làm giảm nhiều hơn, nên chỉ riêng độ sâu thì cho phép một chuỗi một bước. Chúng cho một cận trên cho độ dài của chuỗi dài nhất: 49 bước.
 :::
 
 ::: solution exr:mlib-namespace-file
@@ -271,7 +271,7 @@ Hai cái giá. Thứ nhất, việc dựng: 7933 tệp phụ thuộc vào `Order
 :::
 
 ::: solution exr:mlib-port
-Một tệp chỉ có thể được chuyển sau các tệp mà nó import, vì tệp đã dịch phải biên dịch được với chúng. Vì vậy việc chuyển đổi đi dần lên theo đồ thị import, từ độ sâu 0, và tại mỗi thời điểm các tệp có thể chuyển được là những tệp mà mọi import của chúng đã xong. Độ sâu chặn tốc độ của quá trình này. Một tệp ở độ sâu $d$ chờ một chuỗi $d$ tệp bên dưới nó, nên chuỗi dài nhất đặt ra một chặn dưới cho thời gian, dù có bao nhiêu người. Nhiều người có thể làm việc cùng lúc trên phần giữa rộng của @fig:mlib-import-depth, và các tệp có độ sâu lớn phải chờ các chuỗi của chúng.
+Một tệp chỉ có thể được chuyển sau các tệp mà nó import, vì tệp đã dịch phải biên dịch được với chúng. Vì vậy việc chuyển đổi đi dần lên theo đồ thị import, từ độ sâu 0, và tại mỗi thời điểm các tệp có thể chuyển được là những tệp mà mọi import của chúng đã xong. Độ sâu chặn tốc độ của quá trình này. Một tệp ở độ sâu $d$ chờ một chuỗi $d$ tệp bên dưới nó, nên chuỗi dài nhất đặt ra một cận dưới cho thời gian, dù có bao nhiêu người. Nhiều người có thể làm việc cùng lúc trên phần giữa rộng của @fig:mlib-import-depth, và các tệp có độ sâu lớn phải chờ các chuỗi của chúng.
 
 Lean 4 mang tới các quy ước mới về kiểu chữ. Trong mathlib3 mọi tên đều ở dạng `snake_case`: số nguyên tố là `nat.prime`, và định lý là `nat.prime.two_le`. Trong Mathlib 4, kiểu và mệnh đề ở dạng `UpperCamelCase` và các không gian tên đi theo chúng, nên các tên là `Nat.Prime` và `Nat.Prime.two_le`.
 :::

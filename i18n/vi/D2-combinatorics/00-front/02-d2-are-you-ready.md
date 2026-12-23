@@ -16,14 +16,14 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 2. Đếm các cặp $(x, S)$ với $x \in S \subseteq \{1, \dots, n\}$ theo hai cách, và suy ra $\sum_{k=0}^{n} k \binom{n}{k} = n \, 2^{n-1}$.
 3. Có bao nhiêu đường đi trên lưới với các bước E và N đi từ $(0, 0)$ đến $(4, 3)$? Bao nhiêu đường trong số đó đi qua điểm $(2, 2)$?
 4. Có bao nhiêu số nguyên từ 1 đến 100 không chia hết cho số nào trong các số 2, 3 và 5?
-5. Một hoán vị không điểm cố định là một hoán vị không có điểm bất động nào. Hãy nêu công thức của D1 cho số $D_n$ các hoán vị không điểm cố định của $\{1, \dots, n\}$, và tính $D_4$ và $D_5$.
+5. Một hoán vị không điểm bất động là một hoán vị không có điểm bất động nào. Hãy nêu công thức của D1 cho số $D_n$ các hoán vị không điểm bất động của $\{1, \dots, n\}$, và tính $D_4$ và $D_5$.
 
 ## Hàm sinh
 
 6. Cho $a_0 = 0$, $a_1 = 1$ và $a_n = 5a_{n-1} - 6a_{n-2}$ với $n \ge 2$. Tìm hàm sinh $A(x) = \sum_{n \ge 0} a_n x^n$ dưới dạng thương của hai đa thức, rồi một công thức cho $a_n$.
 7. Có bao nhiêu từ gồm bốn chữ U và bốn chữ D mà trong mỗi đoạn đầu, số chữ U ít nhất bằng số chữ D? Hãy nêu công thức của số Catalan $C_n$, và phương trình mà hàm sinh $C(x)$ của nó thỏa mãn.
 8. Liệt kê các phân hoạch của 6 thành các phần lẻ và các phân hoạch của 6 thành các phần phân biệt. Viết hàm sinh của các phân hoạch của $n$ dưới dạng một tích vô hạn.
-9. Mỗi hoán vị của $\{1, \dots, n\}$ là một tập các điểm bất động cùng với một hoán vị không điểm cố định của các phần tử còn lại. Dùng điều này để chứng minh rằng $n! = \sum_{k=0}^{n} \binom{n}{k} D_{n-k}$, và rằng hàm sinh mũ của các số hoán vị không điểm cố định là $\hat{D}(x) = E(-x) / (1 - x)$, trong đó $E(x) = \sum_{n \ge 0} x^n / n!$.
+9. Mỗi hoán vị của $\{1, \dots, n\}$ là một tập các điểm bất động cùng với một hoán vị không điểm bất động của các phần tử còn lại. Dùng điều này để chứng minh rằng $n! = \sum_{k=0}^{n} \binom{n}{k} D_{n-k}$, và rằng hàm sinh mũ của các số hoán vị không điểm bất động là $\hat{D}(x) = E(-x) / (1 - x)$, trong đó $E(x) = \sum_{n \ge 0} x^n / n!$.
 
 ## Phân hoạch và cây
 

@@ -1,2 +1,4 @@
 # The labels of figs/S3/s3-bgr-cans.py in Vietnamese.
 'Cans we collected': 'Vỏ lon chúng mình thu gom'
+alt:
+  s3-bgr-cans: Một biểu đồ cột trên giấy kẻ ô vuông có tiêu đề Vỏ lon chúng mình thu gom. Thang chia bên trái từ 0 đến 50, bước 5, mỗi ô là 5. Các cột 3A, 3B, 3C và 3D cao tới 35, 50, 20 và 45, tức là cao 7, 10, 4 và 9 ô.

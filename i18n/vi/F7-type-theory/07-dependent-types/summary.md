@@ -10,7 +10,7 @@ reviewed_by: ""
 - Một kiểu Σ $\Sigma x{:}A.B$ chứa các cặp có kiểu thứ hai phụ thuộc vào phần thứ nhất (@def:dept-sigma). `Exists` chỉ khử vào các mệnh đề, nên nó không có phép chiếu thứ nhất (@prop:dept-exists).
 - Một hệ kiểu thuần (@def:dept-pts) có tính bảo toàn kiểu qua rút gọn (@thm:dept-subject-reduction). Khối lập phương λ gồm tám hệ như vậy (@thm:dept-cube), và Hệ F là $\lambda 2$ (@prop:dept-system-f).
 - Phép tính các cấu trúc $\lambda C$ có cả bốn quy tắc (@def:dept-coc), mã hóa được logic bậc cao, và chuẩn hóa mạnh (@thm:dept-coc-sn).
-- Phép chuyển đổi so sánh các dạng chuẩn tắc (@thm:dept-decidable), được tính bằng chuẩn hóa bằng định giá (@prop:dept-nbe). Kiểm tra kiểu hai chiều chỉ dùng nó ở phép đổi chế độ (@thm:dept-bidirectional).
+- Phép chuyển đổi so sánh các dạng chuẩn tắc (@thm:dept-decidable), được tính nhờ phép chuẩn hóa bằng tính giá trị (@prop:dept-nbe). Kiểm tra kiểu hai chiều chỉ dùng nó ở phép đổi chế độ (@thm:dept-bidirectional).
 - Trong Lean bộ tinh chế điền các đối số ngầm định, và nhân kiểm tra xét hạng thức đầy đủ (@fig:dept-elaboration).
 
 ## Ký hiệu

@@ -1,6 +1,6 @@
 """S2, front matter (How to use this book), fig:things-to-have. Things to have at hand: base ten blocks, sticks in bundles of ten, a ruler, coins, a clock and squared paper.
 
-Method: the kit draws each thing at a computed place on two rows: blocks() with 1 flat, 3 rods and 4 ones, two bundle()s of exactly ten sticks and 3 loose stick()s, a ruler() of 10 cm, one coin() of each value 1, 2, 5 and 10, a clock() at 3:00, and a sheet of squares with a sum in columns(). The code checks the counts.
+Method: the kit draws each thing at a computed place on two rows: blocks() with 1 flat, 3 rods and 4 ones, two bundle()s of exactly ten sticks and 3 loose stick()s, a ruler() from 0 to 6 cm, one coin() of each value 1, 2, 5 and 10, a clock() at 3:00, and a sheet of squares with a sum in columns(). The code checks the counts.
 """
 from mhb.figlib import FULL, figure
 from mhb.figlib.school import kid
@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import blocks, bundle, check, clock, coin, columns, ruler, stick
 
 
-@figure("s2-things-to-have", size=(FULL, 2.9))
+ALT = ("Six things in two rows, each with its name under it. Top row: blocks, 1 flat, 3 rods and 4 small cubes; "
+       "sticks, 2 bundles of ten and 3 loose sticks; a clock showing 3 o'clock. Bottom row: a ruler from 0 to 6; "
+       "coins 1, 2, 5 and 10; and squared paper with 34 plus 25 equals 59 written in columns.")
+
+
+@figure("s2-things-to-have", size=(FULL, 2.9), alt=ALT)
 def things(c):
     kid(c)
     # top row: blocks, sticks, clock

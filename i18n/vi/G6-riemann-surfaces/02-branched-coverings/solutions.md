@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:brc-examples
-1. Các tạo ảnh của $-8$ là $-2$ và $2 e^{\pm i \pi / 3}$. Một nửa vòng quay của $w = 8 e^{i \theta}$, từ $\theta = 0$ đến $\theta = \pi$, làm căn bậc ba $2 e^{i \theta / 3}$ quay một góc $\pi / 3$, và điều tương tự đúng với hai căn còn lại.
+1. Các nghịch ảnh của $-8$ là $-2$ và $2 e^{\pm i \pi / 3}$. Một nửa vòng quay của $w = 8 e^{i \theta}$, từ $\theta = 0$ đến $\theta = \pi$, làm căn bậc ba $2 e^{i \theta / 3}$ quay một góc $\pi / 3$, và điều tương tự đúng với hai căn còn lại.
 2. Phía trên năm căn bậc năm của đơn vị, nơi $x^5 - 1 = 0$, và phía trên $\infty$. Tại $\infty_X$, hàm $y$ có một cực điểm cấp $5$, nên nó không phải là một bản đồ tại đó.
-3. Phía trên $(1 : 0)$, ta có $z = 0$ và $y^3 = -x^3$, cho các điểm $(1 : -1 : 0)$, $(1 : -\omega : 0)$ và $(1 : -\omega^2 : 0)$ với $\omega = e^{2 \pi i / 3}$. Các giá trị có một tạo ảnh là $(1 : 1)$, $(\omega : 1)$ và $(\omega^2 : 1)$, tại đó $x^3 = z^3$ buộc $y = 0$.
+3. Phía trên $(1 : 0)$, ta có $z = 0$ và $y^3 = -x^3$, cho các điểm $(1 : -1 : 0)$, $(1 : -\omega : 0)$ và $(1 : -\omega^2 : 0)$ với $\omega = e^{2 \pi i / 3}$. Các giá trị có một nghịch ảnh là $(1 : 1)$, $(\omega : 1)$ và $(\omega^2 : 1)$, tại đó $x^3 = z^3$ buộc $y = 0$.
 :::
 
 ::: answer chk:brc-degree
@@ -103,7 +103,7 @@ Phía trên một nghiệm $a$ của $x^4 = 1$, $x^4 - 1$ có một không đi�
 :::
 
 ::: solution exr:brc-cells
-1. Tập $Y'$ nằm trong $Y \setminus B$, và thu hẹp của một phép phủ lên tạo ảnh của một không gian con là một phép phủ. Theo @prop:brc-covering-off-branch, nó có $n$ lá.
+1. Tập $Y'$ nằm trong $Y \setminus B$, và thu hẹp của một phép phủ lên nghịch ảnh của một không gian con là một phép phủ. Theo @prop:brc-covering-off-branch, nó có $n$ lá.
 2. Lấy một cấu trúc CW trên $Y$ trong đó các đường tròn $\partial D_b$ là các phức con và mỗi $D_b$ là một ô $2$ chiều. Bỏ đi các đĩa mở là bỏ đi $|B|$ ô có số chiều $2$, nên $\chi(Y') = \chi(Y) - |B| = 2 - 2h - |B|$. Theo @eq:brc-over-disc, $f^{-1}(D_b)$ là hợp rời của các đĩa đóng, mỗi đĩa ứng với một điểm phía trên $b$. Vậy $X'$ là $X$ bỏ đi $|f^{-1}(B)|$ đĩa mở, và $\chi(X') = 2 - 2g - |f^{-1}(B)|$.
 3. Theo @prop:cell-covering-euler, $\chi(X') = n \chi(Y')$. Theo @exr:brc-fibre-count, $|f^{-1}(B)| = n |B| - \sum_p (e_p - 1)$. Thay vào, ta được $2 - 2g - n |B| + \sum_p (e_p - 1) = n (2 - 2h) - n |B|$, đây chính là @eq:brc-riemann-hurwitz.
 :::

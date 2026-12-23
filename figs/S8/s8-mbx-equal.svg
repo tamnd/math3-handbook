@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.61pt" height="64.99pt" viewBox="0 0 251.61 64.99">
 <!-- figure s8-mbx-equal from figs/S8/s8-mbx-boxes.py, function equal; fig:mbx-equal -->
-<metadata id="m3-figure">{"name": "s8-mbx-equal", "source": "figs/S8/s8-mbx-boxes.py", "function": "equal", "labels": ["fig:mbx-equal"], "sha256": "6d7b2afa402fc5a11a4672df9456d350f4c1f12e1447ab1f8440ef5475e25a18"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-equal", "source": "figs/S8/s8-mbx-boxes.py", "function": "equal", "labels": ["fig:mbx-equal"], "sha256": "770f62657ccf084fc716d1f8e637ff45cea4a179473d8125b17bfd556266f9a7", "alt": "Two bars of the same length, one above the other, with a brace 12 on the right. Top, 8 + 4: parts 8 and 4. Bottom, box + 5: a dashed box part and a part 5. The box part is shorter than the 8 part above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

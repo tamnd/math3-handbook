@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.58pt" height="140.73pt" viewBox="0 0 305.58 140.73">
 <!-- figure s3-trn-turn from figs/S3/s3-trn-turn.py, function turn; fig:trn-turn -->
-<metadata id="m3-figure">{"name": "s3-trn-turn", "source": "figs/S3/s3-trn-turn.py", "function": "turn", "labels": ["fig:trn-turn"], "sha256": "998fcbb965a0275e13b2119587c38504140d0f971b2c0ea24a32d63bf1211f34"}</metadata>
+<metadata id="m3-figure">{"name": "s3-trn-turn", "source": "figs/S3/s3-trn-turn.py", "function": "turn", "labels": ["fig:trn-turn"], "sha256": "238067bb71628f40ae5670759d74db68e0f3387adefd0f9bac99e49ff1cc585b", "alt": "(a) 3 hàng, mỗi hàng 7: một mảng vật để đếm nằm ngang trong khung. (b) 7 hàng, mỗi hàng 3: cũng các vật đó trong một khung đứng, cao và hẹp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.01pt" height="74.5pt" viewBox="0 0 225.01 74.5">
 <!-- figure s2-money-bar from figs/S2/s2-money-bar.py, function money_bar; fig:money-bar -->
-<metadata id="m3-figure">{"name": "s2-money-bar", "source": "figs/S2/s2-money-bar.py", "function": "money_bar", "labels": ["fig:money-bar"], "sha256": "a950b1102edc77573bc7d1c69f96e468c62a2e633d6b9936ccb9099b45658f63"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-bar", "source": "figs/S2/s2-money-bar.py", "function": "money_bar", "labels": ["fig:money-bar"], "sha256": "e6940820de658e8724696cb7abeff90aeeb56d86612ed6821a76ed5670438175", "alt": "Một đoạn thẳng chia thành hai phần: phần tô màu quả bóng 46 bên trái và phần ngắn hơn quyển sách 38 bên phải. Dấu ngoặc ở trên cả đoạn có một dấu chấm hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

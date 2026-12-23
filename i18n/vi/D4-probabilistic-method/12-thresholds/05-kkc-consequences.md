@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-@cor:kkc-fknp biến một độ đo trải thành một ngưỡng. Với một tính chất có các phần tử tối tiểu gồm $\ell$ điểm, một độ đo $\tau$-trải trên chúng cho $p_c \le 16 \, \tau \big( \lfloor \log_2 \ell \rfloor + 1 \big)$. Trong mục này, độ đo luôn là bản sao ngẫu nhiên đều của cấu trúc, và việc cần làm là chặn $\mathbb{P}(T \subseteq S)$ cho một bản sao ngẫu nhiên $S$. Một ước lượng về lũy thừa giảm làm được phần lớn việc đó.
+@cor:kkc-fknp biến một độ đo trải thành một ngưỡng. Với một tính chất có các phần tử tối tiểu gồm $\ell$ điểm, một độ đo $\tau$-trải trên chúng cho $p_c \le 16 \, \tau \big( \lfloor \log_2 \ell \rfloor + 1 \big)$. Trong mục này, độ đo luôn là bản sao ngẫu nhiên đều của cấu trúc, và việc cần làm là chặn $\mathbb{P}(T \subseteq S)$ cho một bản sao ngẫu nhiên $S$. Một ước lượng về giai thừa giảm làm được phần lớn việc đó.
 
-::: lemma lem:kkc-falling (Một cận cho lũy thừa giảm)
+::: lemma lem:kkc-falling (Một cận cho giai thừa giảm)
 Với các số nguyên $0 \le s \le m$ có $m \ge 1$, ta có $m^{\underline{s}} = m (m - 1) \cdots (m - s + 1) \ge (m/e)^s$.
 :::
 

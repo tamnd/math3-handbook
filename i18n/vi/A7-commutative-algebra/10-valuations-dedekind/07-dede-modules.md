@@ -33,7 +33,7 @@ là toàn ánh, và hạt nhân của nó là $\{(c, -c) : c \in I' \cap J\} \co
 @fig:dede-steinitz cho thấy trường hợp $P \oplus Q$. Với $I = J = P$, ta được $P \oplus P \cong R \oplus P^2 = R \oplus 2R \cong R^2$, điều mà A6 đã tìm ra bằng tay (A6, @thm:proj-ideal-not-free).
 
 ::: figure fig:dede-steinitz {fig=a7-dede-steinitz width=0.95}
-Hai cặp lưới có tổng đẳng cấu, với $R = \mathbb{Z}[\sqrt{-5}]$: $P \oplus Q \cong R \oplus PQ$, trong đó $PQ = (1 + \sqrt{-5})$. Các điểm tô đặc thuộc về iđêan, và các điểm rỗng là phần còn lại của $R$. Các chỉ số là $2$ và $3$ trong cặp thứ nhất, và là $1$ và $6$ trong cặp thứ hai, có cùng một tích.
+Hai cặp dàn có tổng đẳng cấu, với $R = \mathbb{Z}[\sqrt{-5}]$: $P \oplus Q \cong R \oplus PQ$, trong đó $PQ = (1 + \sqrt{-5})$. Các điểm tô đặc thuộc về iđêan, và các điểm rỗng là phần còn lại của $R$. Các chỉ số là $2$ và $3$ trong cặp thứ nhất, và là $1$ và $6$ trong cặp thứ hai, có cùng một tích.
 :::
 
 ::: theorem thm:dede-steinitz (Steinitz)

@@ -24,7 +24,7 @@ Nhân với $u(y) \ge 0$ rồi lấy tích phân. Tích phân của $u$ trên m�
 Để có dấu bằng, lấy $u(x) = K(x, y)$ với một điểm cố định $|y| = R$. Theo bước 1 của chứng minh @thm:pgn-poisson-ball, hàm này điều hòa và dương trên $B(0, R)$. Tại $x = \frac{\rho}{R} y$, khoảng cách là $|x - y| = R - \rho$, và vế phải đạt được. Tại $x = -\frac{\rho}{R} y$, vế trái đạt được.
 :::
 
-Với $n = 2$, các hằng số là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$, như trong N5 (@thm:harm-harnack). Trong $\mathbb{R}^3$, ở nửa đường tới biên, tức là $\rho = \frac{R}{2}$, chúng bằng $\frac29$ và $6$. Trong số chiều cao, các chặn yếu hơn. Với $n = 10$ và $\rho = \frac{R}{2}$, hằng số trên bằng $\frac32 \cdot 2^9 = 768$.
+Với $n = 2$, các hằng số là $\frac{R - \rho}{R + \rho}$ và $\frac{R + \rho}{R - \rho}$, như trong N5 (@thm:harm-harnack). Trong $\mathbb{R}^3$, ở nửa đường tới biên, tức là $\rho = \frac{R}{2}$, chúng bằng $\frac29$ và $6$. Trong số chiều cao, các cận yếu hơn. Với $n = 10$ và $\rho = \frac{R}{2}$, hằng số trên bằng $\frac32 \cdot 2^9 = 768$.
 
 ## Phép phản xạ
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/G3-curves-and-surfaces/07-theorema-egregium/solutions.md
-source_hash: "833ea91f"
+source_hash: "e4a96c3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,7 +124,7 @@ $$ k = -\frac{E_{vv} + G_{uu}}{2EG} + \frac{E_vG_v + G_u^2}{4EG^2} + \frac{E_uG_
 2. Đặt $D = EG - F^2$. Khai triển định thức thứ nhất của @eq:egr-brioschi theo hàng thứ nhất của nó:
 $$ \big( -\tfrac12E_{vv} + F_{uv} - \tfrac12G_{uu} \big)D - \tfrac12E_u\big( (F_v - \tfrac12G_u)G - \tfrac12FG_v \big) + (F_u - \tfrac12E_v)\big( (F_v - \tfrac12G_u)F - \tfrac12EG_v \big) . $$
 Định thức thứ hai là $-\frac14E_v^2G + \frac12FE_vG_u - \frac14EG_u^2$. Bốn lần hiệu của chúng là
-$$ -2D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . $$
+$$ \begin{aligned} &{-2}D(E_{vv} - 2F_{uv} + G_{uu}) + E(E_vG_v - 2F_uG_v + G_u^2) \\ &\quad + G(E_uG_u - 2E_uF_v + E_v^2) + F(E_uG_v - E_vG_u - 2E_vF_v + 4F_uF_v - 2F_uG_u) . \end{aligned} $$
 Với $p = u$ và $q = v$ đây là vế phải của công thức Gauss, từng số hạng một.
 3. Cho $\boldsymbol{\varphi}$ là một phép đẳng cự địa phương đơn ánh trên một miền $R = \mathbf{x}(Q)$ trong một bản đồ $\mathbf{x}$. Khi đó $\boldsymbol{\varphi}(R) = (\boldsymbol{\varphi} \circ \mathbf{x})(Q)$, và bản đồ $\boldsymbol{\varphi} \circ \mathbf{x}$ có cùng $E$, $F$, $G$. Theo @eq:egr-keeps-k nó cũng có cùng hàm $K(u, v)$. Vậy $\iint_R K\,dA$ và $\iint_{\boldsymbol{\varphi}(R)} \bar K\,dA$ là cùng một tích phân $\iint_Q K\sqrt{EG - F^2}\,du\,dv$.
 :::

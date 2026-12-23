@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các mặt có $K = -1$ của @sec:ccs-revolution đều có cạnh. Hilbert chứng minh vào năm 1901 rằng điều này luôn xảy ra [@hilbert1901]: mặt phẳng hyperbolic, vốn không có cạnh, không phải là một mặt trong không gian. Đây là **định lý Hilbert**. Mục này định nghĩa các mặt đầy đủ. Nó chứng tỏ rằng các đường tiệm cận của một mặt có $K = -1$ tạo thành một lưới các hình thoi mà góc của chúng là nghiệm của phương trình sine-Gordon. Sau đó nó chứng minh định lý từ một chặn trên cho diện tích của các hình thoi. Hai sự kiện về mặt đầy đủ được phát biểu mà không chứng minh.
+Các mặt có $K = -1$ của @sec:ccs-revolution đều có cạnh. Hilbert chứng minh vào năm 1901 rằng điều này luôn xảy ra [@hilbert1901]: mặt phẳng hyperbolic, vốn không có cạnh, không phải là một mặt trong không gian. Đây là **định lý Hilbert**. Mục này định nghĩa các mặt đầy đủ. Nó chứng tỏ rằng các đường tiệm cận của một mặt có $K = -1$ tạo thành một lưới các hình thoi mà góc của chúng là nghiệm của phương trình sine-Gordon. Sau đó nó chứng minh định lý từ một cận trên cho diện tích của các hình thoi. Hai sự kiện về mặt đầy đủ được phát biểu mà không chứng minh.
 
 ## Mặt đầy đủ
 
@@ -122,10 +122,10 @@ chính là tổng đã cho. Mỗi giá trị của $\theta$ nằm trong $(0, \pi
 ::: lean prop:ccs-net-area
 :::
 
-Chặn này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.
+Cận này không phụ thuộc vào kích thước của $R$. Một hình vuông lớn của lưới có diện tích nhỏ hơn $2\pi$, trong khi một đĩa bán kính $r$ trong mặt phẳng hyperbolic có diện tích $2\pi(\cosh r - 1)$, theo @eq:ccs-polar-metric. @fig:ccs-net-area so sánh hai diện tích này. Chứng minh của Hilbert biến điều này thành một mâu thuẫn.
 
 ::: figure fig:ccs-net-area {fig=g3-ccs-net-area width=0.8}
-Diện tích của hình vuông $[-L, 0]^2$ của lưới của nghiệm kink, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, luôn nhỏ hơn $\pi$ và nhỏ hơn chặn $2\pi$ của @prop:ccs-net-area. Diện tích $2\pi(\cosh r - 1)$ của một đĩa hyperbolic bán kính $r$ vượt quá $2\pi$ tại $r = \operatorname{arcosh} 2 \approx 1.32$.
+Diện tích của hình vuông $[-L, 0]^2$ của lưới của nghiệm kink, $\pi - 8\arctan e^{-L} + 4\arctan e^{-2L}$, luôn nhỏ hơn $\pi$ và nhỏ hơn cận $2\pi$ của @prop:ccs-net-area. Diện tích $2\pi(\cosh r - 1)$ của một đĩa hyperbolic bán kính $r$ vượt quá $2\pi$ tại $r = \operatorname{arcosh} 2 \approx 1.32$.
 :::
 
 ## Định lý
@@ -153,7 +153,7 @@ Diện tích này lớn hơn $2\pi$ khi $r > \operatorname{arcosh} 2$.
 
 *Bước 3.* Ánh xạ $\boldsymbol{\psi} = \exp_p \colon S' \to S \subseteq \mathbb{R}^3$ thỏa mãn các giả thiết của @lem:ccs-global-net. Vậy có một vi phôi $\mathbf{x} \colon \mathbb{R}^2 \to S'$ mà góc $\theta$ của nó thỏa mãn @eq:ccs-sine-gordon với $0 < \theta < \pi$ trên toàn $\mathbb{R}^2$.
 
-*Bước 4.* Cho $r > \operatorname{arcosh} 2$. Đĩa đóng $\rho \le r$ là compact, nên tạo ảnh của nó qua $\mathbf{x}$ là compact và nằm trong một hình vuông $R = [-n, n]^2$. Khi đó diện tích của $\mathbf{x}(R)$ lớn hơn $2\pi$, trái với @prop:ccs-net-area.
+*Bước 4.* Cho $r > \operatorname{arcosh} 2$. Đĩa đóng $\rho \le r$ là compact, nên nghịch ảnh của nó qua $\mathbf{x}$ là compact và nằm trong một hình vuông $R = [-n, n]^2$. Khi đó diện tích của $\mathbf{x}(R)$ lớn hơn $2\pi$, trái với @prop:ccs-net-area.
 :::
 
 Chứng minh chỉ dùng $S$ thông qua ánh xạ $\boldsymbol{\psi}$ của Bước 3. Vậy không có ánh xạ nào từ toàn bộ mặt phẳng hyperbolic vào $\mathbb{R}^3$ bảo toàn dạng cơ bản thứ nhất, nếu ánh xạ đủ trơn để có độ cong. Mỗi mặt có $K = -1$ trong không gian là không đầy đủ, và mặt giả cầu cùng các mặt của @fig:ccs-sine-gordon cho thấy nó hỏng ở đâu. Góc của lưới đạt tới $0$ hoặc $\pi$ trên một đường cong, và ở đó mặt có một cạnh.
@@ -263,5 +263,5 @@ Trái: nghiệm kink $\theta = 4\arctan e^{u + v}$ dọc theo đường thẳng 
 ::: check chk:ccs-hilbert
 1. Điều kiện nào của @thm:ccs-hopf-rinow không đúng với mặt phẳng bỏ đi gốc tọa độ?
 2. Vì sao góc $\theta$ của một bản đồ như trong @thm:ccs-chebyshev không thể là hằng?
-3. Trong Bước 4 của chứng minh của @thm:ccs-hilbert, vì sao tạo ảnh của đĩa nằm trong một hình vuông $[-n, n]^2$ nào đó?
+3. Trong Bước 4 của chứng minh của @thm:ccs-hilbert, vì sao nghịch ảnh của đĩa nằm trong một hình vuông $[-n, n]^2$ nào đó?
 :::

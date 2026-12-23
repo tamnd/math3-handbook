@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.27pt" height="127.49pt" viewBox="0 0 224.27 127.49">
 <!-- figure s8-wgr-game from figs/S8/s8-wgr-graphs.py, function game; fig:wgr-game -->
-<metadata id="m3-figure">{"name": "s8-wgr-game", "source": "figs/S8/s8-wgr-graphs.py", "function": "game", "labels": ["fig:wgr-game"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-game", "source": "figs/S8/s8-wgr-graphs.py", "function": "game", "labels": ["fig:wgr-game"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "A bar graph of cars, with bars red, blue and green. The scale marks 0, 5, 10, 50 and 100 are evenly spaced. The red bar reaches 10, the blue bar 50 and the green bar 100. Each bar has the colour that it names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -59,8 +59,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 38.1 -31.44 L 42.21 -31.44 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.21 -117.24 L 42.21 -18.65 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.21 -117.24 L 226.09 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
-<path fill="#99afed" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.17 -117.24 L 95.84 -117.24 L 95.84 -74.33 L 65.17 -74.33 Z M 65.17 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
-<path fill="#ddb290" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 118.83 -117.24 L 149.47 -117.24 L 149.47 -52.9 L 118.83 -52.9 Z M 118.83 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
+<path fill="#e294a7" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.17 -117.24 L 95.84 -117.24 L 95.84 -74.33 L 65.17 -74.33 Z M 65.17 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
+<path fill="#99afed" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 118.83 -117.24 L 149.47 -117.24 L 149.47 -52.9 L 118.83 -52.9 Z M 118.83 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
 <path fill="#92cfc9" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 172.46 -117.24 L 203.1 -117.24 L 203.1 -31.44 L 172.46 -31.44 Z M 172.46 -117.24 " transform="matrix(0.996, 0, 0, -0.996, -3.967, -2.572)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="27.02" y="116.585"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.99pt" height="140.16pt" viewBox="0 0 207.99 140.16">
 <!-- figure s16-cns-tangents from figs/S16/s16-cns-figs.py, function tangents; fig:cns-tangents -->
-<metadata id="m3-figure">{"name": "s16-cns-tangents", "source": "figs/S16/s16-cns-figs.py", "function": "tangents", "labels": ["fig:cns-tangents"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-tangents", "source": "figs/S16/s16-cns-figs.py", "function": "tangents", "labels": ["fig:cns-tangents"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "A circle about O at the left, P to the right. The dashed circle on OP, centre M, cuts it at T1 above and T2 below. Right-angle marks at T1 and T2 lie between OT1, OT2 and the lines from P through T1 and T2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

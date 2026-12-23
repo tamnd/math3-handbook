@@ -14,8 +14,8 @@ Thuật toán đầu tiên cho cây khung nhỏ nhất là của Borůvka năm 1
 
 ## Đi tiếp từ đây
 
-Chương 12 tìm các cặp ghép bằng những đường đi luân phiên giữa hai loại cạnh, và phép tìm kiếm của nó cho các cây lớn dần. Chương 13 tô màu đồ thị, và một cây chỉ cần hai màu. Các cây có gốc của chương này là các cây tìm kiếm nhị phân và các đống của một tập sau về thuật toán, nơi cây khung nhỏ nhất cũng trở lại cùng với đường đi ngắn nhất và luồng trên mạng. Định lý ma trận và cây thuộc về lý thuyết đồ thị đại số, ngành nghiên cứu đồ thị qua các trị riêng của ma trận của chúng. Cây ngẫu nhiên và số cây khi không phân biệt các cây đẳng cấu là các chủ đề của tổ hợp giải tích.
+Chương 12 tìm các cặp ghép bằng những đường đi luân phiên giữa hai loại cạnh, và phép tìm kiếm của nó cho các cây lớn dần. Chương 13 tô màu đồ thị, và một cây chỉ cần hai màu. Các cây có gốc của chương này là các cây tìm kiếm nhị phân và các đống của một tập sau về thuật toán, nơi cây khung nhỏ nhất cũng trở lại cùng với đường đi ngắn nhất và luồng trên mạng. Định lý ma trận-cây thuộc về lý thuyết đồ thị đại số, ngành nghiên cứu đồ thị qua các trị riêng của ma trận của chúng. Cây ngẫu nhiên và số cây khi không phân biệt các cây đẳng cấu là các chủ đề của tổ hợp giải tích.
 
 ## Sách khác
 
-[@west2001, Sections 2.1 to 2.3] trình bày các cách mô tả cây, mã Prüfer, định lý ma trận và cây và các thuật toán Kruskal và Prim, với nhiều bài tập. [@bondy2008, Chapter 4] trình bày cây và cây khung một cách cẩn thận. [@diestel2017, Section 1.5] ngắn và cô đọng. [@lovasz2003, Chapters 8 and 9] đếm cây theo nhiều cách và bàn về các thuật toán tham lam.
+[@west2001, Sections 2.1 to 2.3] trình bày các cách mô tả cây, mã Prüfer, định lý ma trận-cây và các thuật toán Kruskal và Prim, với nhiều bài tập. [@bondy2008, Chapter 4] trình bày cây và cây khung một cách cẩn thận. [@diestel2017, Section 1.5] ngắn và cô đọng. [@lovasz2003, Chapters 8 and 9] đếm cây theo nhiều cách và bàn về các thuật toán tham lam.

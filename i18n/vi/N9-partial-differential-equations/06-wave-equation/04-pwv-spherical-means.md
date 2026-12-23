@@ -50,8 +50,8 @@ $$ v_{tt} = v_{rr} , \qquad v(r, 0) = rM_g(x, r) , \quad v_t(r, 0) = rM_h(x, r) 
 Ta có $v_r = M + rM_r$ và $v_{rr} = 2M_r + rM_{rr} = r\big( M_{rr} + \frac2r M_r \big) = rM_{tt} = v_{tt}$ khi $r \ne 0$. Tại $r = 0$, cả $v_{rr} = 2M_r$ lẫn $v_{tt}$ đều bằng $0$. Giá trị $v_r(0, t)$ bằng $M(0, t) = u(x, t)$.
 :::
 
-::: example ex:pwv-plane-mean (Một sóng đứng trong không gian)
-Hàm $u(y, t) = \cos y_1 \cos t$ là nghiệm của $u_{tt} = \Delta u$ trong $\mathbb{R}^3$. Trung bình của nó trên $\partial B(0, r)$ bằng $\frac{\sin r}{r} \cos t$, vì trung bình của một hàm của $z_1$ trên mặt cầu đơn vị trong $\mathbb{R}^3$ bằng $\frac12 \int_{-1}^1 \dots \, dz_1$. Vậy $v = \sin r \cos t$. Đây là sóng đứng của @ex:pwv-standing, và $v_r(0, t) = \cos t = u(0, t)$.
+::: example ex:pwv-plane-mean (Một sóng dừng trong không gian)
+Hàm $u(y, t) = \cos y_1 \cos t$ là nghiệm của $u_{tt} = \Delta u$ trong $\mathbb{R}^3$. Trung bình của nó trên $\partial B(0, r)$ bằng $\frac{\sin r}{r} \cos t$, vì trung bình của một hàm của $z_1$ trên mặt cầu đơn vị trong $\mathbb{R}^3$ bằng $\frac12 \int_{-1}^1 \dots \, dz_1$. Vậy $v = \sin r \cos t$. Đây là sóng dừng của @ex:pwv-standing, và $v_r(0, t) = \cos t = u(0, t)$.
 :::
 
 Mẹo này có tác dụng vì $\frac{n-1}{r}$ bằng $\frac2r$ khi $n = 3$. Khi $n = 2$, không lũy thừa nào của $r$ biến @eq:pwv-epd thành phương trình của một dây. Khi $n = 5$, một tổ hợp của $rM$ và $r^2 M_r$ làm được việc đó (@exr:pwv-five).

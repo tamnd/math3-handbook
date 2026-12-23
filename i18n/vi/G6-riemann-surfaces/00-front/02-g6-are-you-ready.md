@@ -17,7 +17,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 3. Tìm chuỗi Laurent của $1/(z(z - 1))$ trên đĩa thủng $0 < |z| < 1$. Thặng dư tại 0 bằng bao nhiêu?
 4. Tìm ánh xạ Möbius biến $0$, $1$ và $\infty$ thành $1$, $i$ và $-1$. Ảnh của đường thẳng thực là gì?
 5. Chứng minh rằng $u(x, y) = x^2 - y^2$ điều hòa trên $\mathbb{R}^2$, và tìm một liên hợp điều hòa $v$. Hàm chỉnh hình nào là $u + iv$?
-6. Cho $\Lambda$ là một lưới trong $\mathbb{C}$. Trong một hình bình hành chu kỳ, hàm $\wp$ có bao nhiêu cực điểm, tính cả bội, và bao nhiêu không điểm? Các không điểm của $\wp'$ nằm ở đâu?
+6. Cho $\Lambda$ là một dàn trong $\mathbb{C}$. Trong một hình bình hành chu kỳ, hàm $\wp$ có bao nhiêu cực điểm, tính cả bội, và bao nhiêu không điểm? Các không điểm của $\wp'$ nằm ở đâu?
 
 ## Đa tạp và dạng vi phân
 

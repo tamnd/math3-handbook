@@ -18,7 +18,11 @@ def scene(c, plates, loose):
     return 5 * plates + loose
 
 
-@figure("s3-rem-smaller", size=(FULL, 1.2), panels=2)
+ALT = ("(a) not finished: 2 plates with 5 counters each, and 7 loose counters to the right, in a row of 4 over a "
+       "row of 3. (b) 3 r 2: 3 plates with 5 counters each, and 2 loose counters to the right.")
+
+
+@figure("s3-rem-smaller", size=(FULL, 1.2), panels=2, alt=ALT)
 def smaller(a, b):
     kid(a)
     kid(b)

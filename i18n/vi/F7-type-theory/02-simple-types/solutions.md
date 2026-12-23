@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F7-type-theory/02-simple-types/solutions.md
-source_hash: "4acf6a38"
+source_hash: "63175b3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ với mọi kiểu $B'$. Với $A = B' = o$, lệnh `go run ./F7/stlc/cmd/stlc '
 
 ::: solution exr:stlc-skk
 Các biến của $x$, $y$ và $z$ trong $S$ là $t_1$, $t_2$ và $t_3$, và ba phép áp dụng của nó nhận $t_4$, $t_5$ và $t_6$. $K$ thứ nhất có $t_7$ và $t_8$, phép áp dụng $S K$ nhận $t_9$, $K$ thứ hai có $t_{10}$ và $t_{11}$, và cả hạng thức nhận $t_{12}$. Các phương trình là
-$$ t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \quad t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. $$
+$$ \begin{gathered} t_1 = t_3 \to t_4, \quad t_2 = t_3 \to t_5, \quad t_4 = t_5 \to t_6, \\ t_1 \to t_2 \to t_3 \to t_6 = (t_7 \to t_8 \to t_7) \to t_9, \quad t_9 = (t_{10} \to t_{11} \to t_{10}) \to t_{12}. \end{gathered} $$
 Lệnh `go run ./F7/stlc/cmd/stlc -infer '(λx.λy.λz.xz(yz))(λx.λy.x)(λx.λy.x)'` in chúng ra cùng $15$ bước của phép hợp nhất, và kết thúc bằng `type α → α`. Trên đường đi nó đặt $(t_7 \to t_8) \to t_7 \to t_7$ vào chỗ $t_9$, kiểu của $S K$, rồi $t_{10}$ vào chỗ $t_7$, $t_{11} \to t_{10}$ vào chỗ $t_8$ và $t_{10} \to t_{10}$ vào chỗ $t_{12}$. Kiểu của cả hạng thức là $\tau(M) = t_{12}$, nên nó là $t_{10} \to t_{10}$, kiểu mà lệnh in ra là `α → α`. Vậy $K$ thứ nhất được dùng tại kiểu $t_{10} \to (t_{11} \to t_{10}) \to t_{10}$ và cái thứ hai tại $t_{10} \to t_{11} \to t_{10}$, như trong @exr:stlc-church-s với $A = t_{10}$ và $B' = t_{11}$.
 :::
 

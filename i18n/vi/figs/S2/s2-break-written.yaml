@@ -4,3 +4,5 @@
 'ones': 'đơn vị'
 '(a)~after the break': '(a)~sau khi tách'
 '(b)~in columns': '(b)~theo cột'
+alt:
+  s2-break-written: '(a) Một bảng giá trị theo hàng có các cột trăm, chục và đơn vị: cột trăm để trống, cột chục có 4 thanh, cột đơn vị có 12 khối nhỏ, trong đó 10 khối màu trắng; bên dưới ghi 4 và 12. (b) 52 trừ 17 theo cột, số 5 bị gạch thành 4, số 2 bị gạch thành 12, dưới gạch ngang là 35.'

@@ -42,7 +42,7 @@ Tính tự nhiên là một điều kiện mạnh. Các phép biến đổi tự
 
 ## Song đối ngẫu
 
-A2 đã định nghĩa ánh xạ thế giá trị $E_V \colon V \to V^{**}$, $E_V(v)(\varphi) = \varphi(v)$, và chứng minh rằng nó là một đẳng cấu khi $V$ hữu hạn chiều (A2, @thm:dual-double-dual). Song đối ngẫu là một hàm tử hiệp biến $\mathsf{Vect}_K \to \mathsf{Vect}_K$: nó là hàm tử không gian đối ngẫu áp dụng hai lần, và nó gửi $T$ đến $T'' = (T')'$.
+A2 đã định nghĩa ánh xạ lấy giá trị $E_V \colon V \to V^{**}$, $E_V(v)(\varphi) = \varphi(v)$, và chứng minh rằng nó là một đẳng cấu khi $V$ hữu hạn chiều (A2, @thm:dual-double-dual). Song đối ngẫu là một hàm tử hiệp biến $\mathsf{Vect}_K \to \mathsf{Vect}_K$: nó là hàm tử không gian đối ngẫu áp dụng hai lần, và nó gửi $T$ đến $T'' = (T')'$.
 
 ::: theorem thm:fnt-double-dual (Song đối ngẫu là tự nhiên)
 Các ánh xạ $E_V$ tạo thành một phép biến đổi tự nhiên $E$ từ hàm tử đồng nhất của $\mathsf{Vect}_K$ đến hàm tử song đối ngẫu. Trên các không gian hữu hạn chiều, mỗi $E_V$ là một đẳng cấu.

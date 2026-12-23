@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.58pt" height="106.63pt" viewBox="0 0 333.58 106.63">
 <!-- figure s16-cop-placing from figs/S16/s16-cop-figs.py, function placing; fig:cop-placing -->
-<metadata id="m3-figure">{"name": "s16-cop-placing", "source": "figs/S16/s16-cop-figs.py", "function": "placing", "labels": ["fig:cop-placing"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-placing", "source": "figs/S16/s16-cop-figs.py", "function": "placing", "labels": ["fig:cop-placing"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "(a) The shaded parallelogram A(0, 0), B(a, 0), C(a + b, c), D(b, c); dashed diagonals cross at a marked point. (b) The shaded triangle B(0, 0), C(2c, 0), A(2a, 2b); MN joins M(a, b) on AB and N(a + c, b) on AC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

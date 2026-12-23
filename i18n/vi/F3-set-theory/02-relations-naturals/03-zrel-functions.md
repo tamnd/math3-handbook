@@ -23,7 +23,7 @@ Một hàm như một tập các cặp. Trái: hàm $f \colon \{1, 2, 3\} \to \{
 
 Tập $f$ xác định tập xác định $A$ nhưng không xác định tập đích $B$: hàm ở trên cũng là một hàm từ $\{1, 2, 3\}$ vào $\{x, y, z\}$. Khi tập đích quan trọng, chẳng hạn để nói rằng $f$ là toàn ánh, ta nêu nó cùng với hàm, như trong câu “$f \colon A \to B$ là toàn ánh”.
 
-Hai hàm $f$ và $g$ bằng nhau khi chúng bằng nhau như những tập hợp. Theo tiên đề mở rộng, điều này xảy ra khi chúng có cùng tập xác định và $f(x) = g(x)$ với mỗi $x$ trong đó. Hàm hợp $g \circ f$, nghịch đảo của một song ánh và thu hẹp $f \restriction C$ của Mục 2.2 là các hàm khi $f$ và $g$ là hàm, với các giá trị như trong F1.
+Hai hàm $f$ và $g$ bằng nhau khi chúng bằng nhau như những tập hợp. Theo tiên đề ngoại diên, điều này xảy ra khi chúng có cùng tập xác định và $f(x) = g(x)$ với mỗi $x$ trong đó. Hàm hợp $g \circ f$, nghịch đảo của một song ánh và thu hẹp $f \restriction C$ của Mục 2.2 là các hàm khi $f$ và $g$ là hàm, với các giá trị như trong F1.
 
 ## Tập mọi hàm
 
@@ -34,7 +34,7 @@ Với mọi tập $A$ và $B$ có đúng một tập $B^A$ mà các phần tử 
 ::: proof
 Mỗi hàm $f \colon A \to B$ là một tập các cặp $(x, y)$ với $x \in A$ và $y \in B$, nên $f \subseteq A \times B$ và $f \in \mathcal{P}(A \times B)$. “$f$ là một hàm từ $A$ vào $B$” là một công thức với các tham số $A$ và $B$. Tiên đề tách cho
 $$ B^A = \{f \in \mathcal{P}(A \times B) : f \text{ là một hàm từ } A \text{ vào } B\} . $$
-Tiên đề mở rộng cho tính duy nhất.
+Tiên đề ngoại diên cho tính duy nhất.
 :::
 
 ::: lean prop:zrel-functions-set

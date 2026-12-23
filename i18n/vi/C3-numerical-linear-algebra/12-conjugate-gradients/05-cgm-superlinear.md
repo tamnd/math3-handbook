@@ -1,12 +1,12 @@
 ---
-title: Vượt qua chặn
+title: Vượt qua cận
 source: content/C3-numerical-linear-algebra/12-conjugate-gradients/05-cgm-superlinear.md
 source_hash: "11181dae"
 translator: agent
 reviewed_by: ""
 ---
 
-Chặn @eq:cgm-bound chỉ thấy hai đầu của phổ. CG thấy toàn bộ phổ, thông qua @eq:cgm-minmax. Các đa thức khác trong @eq:cgm-minmax cho chặn tốt hơn khi các trị riêng không trải đều trên $[\lambda_1, \lambda_n]$.
+Cận @eq:cgm-bound chỉ thấy hai đầu của phổ. CG thấy toàn bộ phổ, thông qua @eq:cgm-minmax. Các đa thức khác trong @eq:cgm-minmax cho cận tốt hơn khi các trị riêng không trải đều trên $[\lambda_1, \lambda_n]$.
 
 ## Giá trị ngoại lai
 
@@ -22,9 +22,9 @@ trong đó $\sigma_{b/a}$ là $\sigma$ của @eq:cgm-sigma với $\kappa = b/a$.
 Lấy $q(x) = (1 - x/\lambda_n) \, p^{*}_{k - 1}(x)$ với $p^{*}_{k - 1}$ của @eq:cgm-pstar cho $[a, b]$. Khi đó $q \in \mathcal{P}_k^0$ và $q(\lambda_n) = 0$. Với $a \le x \le b$ ta có $0 < 1 - x/\lambda_n < 1$, nên $\lvert q(x) \rvert \le 1/T_{k - 1}(\gamma)$. Áp dụng @eq:cgm-minmax và @eq:cgm-minmax-value.
 :::
 
-Vậy một giá trị ngoại lai lớn tốn nhiều nhất một bước, dù nó lớn đến đâu. Một giá trị ngoại lai nhỏ thì khác. Với $q(x) = (1 - x/\lambda_1) p^{*}_{k - 1}(x)$ và các trị riêng khác trong $[a, b]$, thừa số $\lvert 1 - x/\lambda_1 \rvert$ lớn tới $(b - \lambda_1)/\lambda_1$ trên $[a, b]$. Chặn bị nhân với thừa số này.
+Vậy một giá trị ngoại lai lớn tốn nhiều nhất một bước, dù nó lớn đến đâu. Một giá trị ngoại lai nhỏ thì khác. Với $q(x) = (1 - x/\lambda_1) p^{*}_{k - 1}(x)$ và các trị riêng khác trong $[a, b]$, thừa số $\lvert 1 - x/\lambda_1 \rvert$ lớn tới $(b - \lambda_1)/\lambda_1$ trên $[a, b]$. Cận bị nhân với thừa số này.
 
-@fig:cgm-outliers cho thấy cả hai trường hợp. Với 100 trị riêng cách đều trong $[1, 10]$, CG cần 29 bước để đạt $10^{-8}$. Thay trị riêng lớn nhất bằng 1000 vẫn giữ 29 bước, và đường cong nằm dưới chặn của @thm:cgm-outlier. Thay trị riêng nhỏ nhất bằng 0.01 cho thừa số $999$, khiến chặn tốn thêm khoảng 11 bước, và CG cần 35 bước.
+@fig:cgm-outliers cho thấy cả hai trường hợp. Với 100 trị riêng cách đều trong $[1, 10]$, CG cần 29 bước để đạt $10^{-8}$. Thay trị riêng lớn nhất bằng 1000 vẫn giữ 29 bước, và đường cong nằm dưới cận của @thm:cgm-outlier. Thay trị riêng nhỏ nhất bằng 0.01 cho thừa số $999$, khiến cận tốn thêm khoảng 11 bước, và CG cần 35 bước.
 
 ::: figure fig:cgm-outliers {fig=c3-cgm-outliers width=0.85}
 CG với trực giao hóa lại đầy đủ trên bốn ma trận đường chéo cấp 100. Các trị riêng cách đều trong $[1, 10]$, như vậy nhưng với trị riêng lớn nhất thay bằng 1000 hoặc trị riêng nhỏ nhất thay bằng 0.01, hoặc nằm trong bốn cụm có độ rộng 2 phần trăm quanh 1, 2, 5 và 10. Số bước để đạt $10^{-8}$ là 29, 29, 35 và 16. Đường đứt nét là @eq:cgm-bound với $\kappa = 10$.
@@ -48,7 +48,7 @@ Bài toán mẫu của @fig:cgm-opening không có giá trị ngoại lai, vậy
 
 A. van der Sluis và H. A. van der Vorst đã làm cho điều này chính xác [@vandersluisvandervorst1986]. Kết quả của họ, phát biểu bằng lời, bắt đầu tại một bước $k$ mà ở đó giá trị Ritz nhỏ nhất đã gần $\lambda_1$. Từ đó sai số giảm ít nhất xấp xỉ nhanh bằng sai số của CG cho một ma trận không có $\lambda_1$, khởi đầu từ $e_k$. Thừa số giữa hai sai số tiến tới 1 khi giá trị Ritz tiến tới $\lambda_1$. Điều tương tự đúng cho nhiều trị riêng ở một trong hai đầu. Vậy tốc độ được cải thiện khi số điều kiện hiệu dụng $\lambda_n / \lambda_{j + 1}$ giảm dần, từng bước một.
 
-@fig:cgm-superlinear cho thấy điều này. Ma trận có các trị riêng 1, 2 và 4, cùng 397 trị riêng nữa trong $[10, 1000]$, nên $\kappa = 1000$. Cho đến bước 50, sai số giảm với tốc độ xấp xỉ $\sigma = 0.9387$ ứng với $\kappa = 1000$. Tại bước 68, ba giá trị Ritz nhỏ nhất nằm trong phạm vi 1 phần trăm của 1, 2 và 4. Từ bước 70 đến 110, sai số giảm nhanh hơn tốc độ $0.8182$ ứng với $\kappa = 100$, là tốc độ của $[10, 1000]$. CG đạt $10^{-10}$ tại bước 133, trong khi chặn cần 375 bước.
+@fig:cgm-superlinear cho thấy điều này. Ma trận có các trị riêng 1, 2 và 4, cùng 397 trị riêng nữa trong $[10, 1000]$, nên $\kappa = 1000$. Cho đến bước 50, sai số giảm với tốc độ xấp xỉ $\sigma = 0.9387$ ứng với $\kappa = 1000$. Tại bước 68, ba giá trị Ritz nhỏ nhất nằm trong phạm vi 1 phần trăm của 1, 2 và 4. Từ bước 70 đến 110, sai số giảm nhanh hơn tốc độ $0.8182$ ứng với $\kappa = 100$, là tốc độ của $[10, 1000]$. CG đạt $10^{-10}$ tại bước 133, trong khi cận cần 375 bước.
 
 ::: figure fig:cgm-superlinear {fig=c3-cgm-superlinear width=0.85}
 CG trên một ma trận đường chéo với các trị riêng 1, 2, 4 và 397 điểm trong $[10, 1000]$. Dấu tại $k = 68$ là bước mà ở đó ba giá trị Ritz nhỏ nhất nằm trong phạm vi 1 phần trăm của 1, 2 và 4. Các đường đứt nét có độ dốc của $\sigma$ với $\kappa = 1000$ và với $\kappa = 100$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="67pt" viewBox="0 0 376.2 67">
 <!-- figure s8-nxt-game from figs/S8/s8-nxt-tiles.py, function game; fig:nxt-game -->
-<metadata id="m3-figure">{"name": "s8-nxt-game", "source": "figs/S8/s8-nxt-tiles.py", "function": "game", "labels": ["fig:nxt-game"], "sha256": "10e7282d1abc3aef4b1a882ee6ab43795c97b80d0fe61c868fdc27789308c0f9"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-game", "source": "figs/S8/s8-nxt-tiles.py", "function": "game", "labels": ["fig:nxt-game"], "sha256": "f9a3f61f45368a954d8bd49018b1572714183ef1b2d65e79850f0e15f35f671c", "alt": "A row of 6 tiles numbered 1 to 6: dark, light, white, dark, light, white. After them, a closed book covers the rest of the row. On the far right is 50 with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

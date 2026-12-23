@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.17pt" height="42.91pt" viewBox="0 0 382.17 42.91">
 <!-- figure s8-nxt-week from figs/S8/s8-nxt-lists.py, function week; fig:nxt-week -->
-<metadata id="m3-figure">{"name": "s8-nxt-week", "source": "figs/S8/s8-nxt-lists.py", "function": "week", "labels": ["fig:nxt-week"], "sha256": "3ffff1aec1d6fea2119fe69eb5f3558af96f86777ffe6a47bb626fd93d03c7ea"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-week", "source": "figs/S8/s8-nxt-lists.py", "function": "week", "labels": ["fig:nxt-week"], "sha256": "c3d3449383d1bcc9dddee5159e5396e074324e879602f8e45cb376eed74dfa93", "alt": "Một dải 15 ngày, T2, T3, T4, và cứ thế, bên dưới có đánh số: hôm nay, rồi từ 1 đến 14. Ba ngày thứ Hai, ở hôm nay, 7 và 14, được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -34,7 +34,7 @@ Mỗi thừa số đều dương, nên tích nằm giữa $(1 - u)^n$ và $(1 + 
 ::: lean lem:nla-gamma
 :::
 
-Với $n u \le 0.01$, chặn này là $\gamma_n \le 1.01 \, nu$. Trong `float64` điều đó đúng tới $n \approx 10^{14}$, nên $\gamma_n$ xấp xỉ $n$ lần $u$.
+Với $n u \le 0.01$, cận này là $\gamma_n \le 1.01 \, nu$. Trong `float64` điều đó đúng tới $n \approx 10^{14}$, nên $\gamma_n$ xấp xỉ $n$ lần $u$.
 
 ::: proposition prop:nla-dot (Sai số làm tròn của một tích vô hướng) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
 Cho $x, y \in \mathbb{R}^n$ chứa các số dấu phẩy động, và cho $\hat{s}$ là giá trị của $s = \sum_i x_i y_i$ được tính từ trái sang phải theo @eq:nla-model. Khi đó
@@ -42,12 +42,12 @@ $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta_i) , \quad \lvert \theta_i \rv
 :::
 
 ::: proof
-Tích $x_i y_i$ được làm tròn một lần. Tổng riêng đầu tiên chứa nó bị làm tròn thêm nhiều nhất $n - 1$ lần nữa, mỗi lần ở một phép cộng sau nó. Vậy $x_i y_i$ đến được $\hat{s}$ sau khi bị nhân với nhiều nhất $n$ thừa số $1 + \delta$, và @lem:nla-gamma cho $\lvert \theta_i \rvert \le \gamma_n$. Chặn cho $\lvert \hat{s} - s \rvert$ suy ra từ bất đẳng thức tam giác.
+Tích $x_i y_i$ được làm tròn một lần. Tổng riêng đầu tiên chứa nó bị làm tròn thêm nhiều nhất $n - 1$ lần nữa, mỗi lần ở một phép cộng sau nó. Vậy $x_i y_i$ đến được $\hat{s}$ sau khi bị nhân với nhiều nhất $n$ thừa số $1 + \delta$, và @lem:nla-gamma cho $\lvert \theta_i \rvert \le \gamma_n$. Cận cho $\lvert \hat{s} - s \rvert$ suy ra từ bất đẳng thức tam giác.
 :::
 
-Hãy đọc @eq:nla-dot theo hai cách. Như một chặn tiến, nó nói rằng $\hat{s}$ gần $s$ khi các số hạng không triệt tiêu nhau, tức là khi $\sum \lvert x_i y_i \rvert$ không lớn hơn nhiều so với $\lvert s \rvert$. Nếu chúng triệt tiêu nhau thì sai số tương đối của $\hat{s}$ có thể lớn. Cách đọc thứ hai tốt hơn. Đặt $\hat{y}_i = y_i (1 + \theta_i)$. Khi đó $\hat{s} = x^{\mathsf T} \hat{y}$ một cách chính xác: giá trị tính được là tích vô hướng chính xác của $x$ với một vectơ $\hat{y}$ khác $y$ một lượng tương đối $\gamma_n$ ở mỗi phần tử. Mục tiếp theo biến cách đọc thứ hai này thành một định nghĩa.
+Hãy đọc @eq:nla-dot theo hai cách. Như một cận tiến, nó nói rằng $\hat{s}$ gần $s$ khi các số hạng không triệt tiêu nhau, tức là khi $\sum \lvert x_i y_i \rvert$ không lớn hơn nhiều so với $\lvert s \rvert$. Nếu chúng triệt tiêu nhau thì sai số tương đối của $\hat{s}$ có thể lớn. Cách đọc thứ hai tốt hơn. Đặt $\hat{y}_i = y_i (1 + \theta_i)$. Khi đó $\hat{s} = x^{\mathsf T} \hat{y}$ một cách chính xác: giá trị tính được là tích vô hướng chính xác của $x$ với một vectơ $\hat{y}$ khác $y$ một lượng tương đối $\gamma_n$ ở mỗi phần tử. Mục tiếp theo biến cách đọc thứ hai này thành một định nghĩa.
 
-Các tích $Av$ và $AB$ được tạo thành từ các tích vô hướng, nên cùng chặn đó đúng cho từng phần tử. Đặc biệt $\lvert \operatorname{fl}(Av) - Av \rvert \le \gamma_n \lvert A \rvert \lvert v \rvert$, trong đó $\lvert A \rvert$ là ma trận gồm độ lớn của các phần tử và bất đẳng thức đúng theo từng phần tử.
+Các tích $Av$ và $AB$ được tạo thành từ các tích vô hướng, nên cùng cận đó đúng cho từng phần tử. Đặc biệt $\lvert \operatorname{fl}(Av) - Av \rvert \le \gamma_n \lvert A \rvert \lvert v \rvert$, trong đó $\lvert A \rvert$ là ma trận gồm độ lớn của các phần tử và bất đẳng thức đúng theo từng phần tử.
 
 ::: check chk:nla-floating
 1. Định dạng `float32` giữ 24 chữ số nhị phân. Tìm $\varepsilon_{\mathrm{mach}}$ và $u$ của nó.

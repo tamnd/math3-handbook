@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-col-zero-written", size=(FULL * 0.6, 2.4), panels=2)
+ALT = ("Two copies of 403 minus 168 in columns. (a) Right: the 4 is crossed out to 3, the 0 to 9 and the 3 to 13, "
+       "and 235 is under the line. (b) Kim: the 4 is crossed out to 3, the 0 to 10 and the 3 to 13, and 245 is "
+       "under the line.")
+
+
+@figure("s2-col-zero-written", size=(FULL * 0.6, 2.4), panels=2, alt=ALT)
 def zero_written(a, b):
     kid(a)
     kid(b)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.05pt" height="183.9pt" viewBox="0 0 359.05 183.9">
 <!-- figure s8-pog-ships from figs/S8/s8-pog-shapes.py, function ships; fig:pog-ships -->
-<metadata id="m3-figure">{"name": "s8-pog-ships", "source": "figs/S8/s8-pog-shapes.py", "function": "ships", "labels": ["fig:pog-ships"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-ships", "source": "figs/S8/s8-pog-shapes.py", "function": "ships", "labels": ["fig:pog-ships"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "Two grids, 0 to 6 each way. (a) Kim's ships, shaded: a ship of 3 points at (1, 5), (2, 5), (3, 5); a ship of 1 point at (2, 2); a ship of 2 points at (5, 1) and (5, 2). (b) Kim's shots: crosses at (4, 2) and (4, 3), and rings at (1, 1), (2, 5), (3, 3), (5, 2) and (5, 5)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="104.83pt" viewBox="0 0 377.62 104.83">
 <!-- figure s3-arr-game from figs/S3/s3-arr-game.py, function game; fig:arr-game -->
-<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "3c505b1ef84347cb492c28a333ca1febcccedf86b496c0ea499305a84a6610e7"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-game", "source": "figs/S3/s3-arr-game.py", "function": "game", "labels": ["fig:arr-game"], "sha256": "cb55f0eb5047e60f7ec4e980d274af11efe11e51b87b107c02eac61ddefae9a8", "alt": "Two panels, each with two dice, one over the other, at the left of a grid of 4 rows of 6 squares. (a) Lan's dice show 3 and 4; 3 rows of 4 squares are coloured at the top left. (b) Ben's dice show 2 and 5; 2 rows of 5 squares are coloured at the top left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

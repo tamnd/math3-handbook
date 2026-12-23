@@ -1544,10 +1544,10 @@
 - id: evaluation-map
   term:
     en: evaluation map
-    vi: ánh xạ định giá
+    vi: ánh xạ lấy giá trị
   forms:
     en: [evaluation maps, evaluation]
-    vi: [phép định giá]
+    vi: [phép lấy giá trị]
   home: G1/12-function-spaces/04-fsp-evaluation
   prerequisites: [compact-open-topology, product-topology]
   mathlib: ContinuousEval
@@ -3563,10 +3563,10 @@
 - id: maximal-atlas
   term:
     en: maximal atlas
-    vi: tập bản đồ cực đại
+    vi: tập bản đồ tối đại
   forms:
     en: [maximal atlases, maximal smooth atlas]
-    vi: [các tập bản đồ cực đại]
+    vi: [các tập bản đồ tối đại]
   home: G4/01-smooth-manifolds/03-smf-atlases
   prerequisites: [smooth-atlas]
   mathlib: StructureGroupoid.maximalAtlas
@@ -4107,7 +4107,7 @@
     vi: phân thớ vectơ
   forms:
     en: [vector bundles, smooth vector bundle, smooth vector bundles, line bundle, line bundles, rank of a vector bundle]
-    vi: [các phân thớ vectơ, phân thớ đường thẳng]
+    vi: [các phân thớ vectơ, phân thớ đường]
   home: G4/06-vector-bundles/02-vbd-definition
   prerequisites: [smooth-manifold, tangent-bundle]
   mathlib: VectorBundle
@@ -4231,7 +4231,7 @@
     vi: phân thớ tự nhiên
   forms:
     en: [tautological bundles, canonical line bundle]
-    vi: [các phân thớ tự nhiên, phân thớ đường thẳng tự nhiên]
+    vi: [các phân thớ tự nhiên, phân thớ đường tự nhiên]
   home: G4/06-vector-bundles/06-vbd-tautological
   prerequisites: [real-projective-space, grassmannian, vector-bundle]
 - id: clutching-function
@@ -5203,10 +5203,10 @@
 - id: maximal-tree-of-graph
   term:
     en: maximal tree of a graph
-    vi: cây cực đại của đồ thị
+    vi: cây tối đại của đồ thị
   forms:
     en: [maximal tree, maximal trees]
-    vi: [cây cực đại]
+    vi: [cây tối đại]
   home: G5/03-van-kampen/04-svk-graphs
   prerequisites: [topological-graph, path-connected-space]
 - id: bouquet-of-circles
@@ -10356,4 +10356,154 @@
     vi: [dạng của một lược đồ, các dạng của một lược đồ]
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
+  mathlib: none
+- id: continuous-representation
+  term:
+    en: continuous representation
+    vi: biểu diễn liên tục
+  forms:
+    en: [continuous representations]
+    vi: [các biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [lie-group, continuous-map, vector-space]
+  mathlib: none
+- id: character-of-compact-group
+  term:
+    en: character of a continuous representation
+    vi: đặc trưng của biểu diễn liên tục
+  forms:
+    en: [characters of continuous representations]
+    vi: [các đặc trưng của biểu diễn liên tục]
+  home: G12/06-representations-su2/02-sutw-representations
+  prerequisites: [continuous-representation, trace]
+  mathlib: FDRep.character
+- id: harmonic-polynomial
+  term:
+    en: harmonic polynomial
+    vi: đa thức điều hòa
+  forms:
+    en: [harmonic polynomials]
+    vi: [các đa thức điều hòa]
+  home: G12/06-representations-su2/06-sutw-harmonics
+  prerequisites: [laplacian, harmonic-function]
+  mathlib: none
+- id: wigner-matrix
+  term:
+    en: Wigner matrix
+    vi: ma trận Wigner
+  forms:
+    en: [Wigner matrices]
+    vi: [các ma trận Wigner]
+  home: G12/06-representations-su2/07-sutw-wigner
+  prerequisites: [continuous-representation, matrix-of-map]
+  mathlib: none
+- id: self-dual-type
+  term:
+    en: type of a self-dual representation
+    vi: kiểu của biểu diễn tự đối ngẫu
+  forms:
+    en: [types of self-dual representations]
+    vi: [các kiểu của biểu diễn tự đối ngẫu]
+  home: G12/06-representations-su2/08-sutw-types
+  prerequisites: [continuous-representation, bilinear-form, dual-space]
+  mathlib: none
+- id: functor-of-points
+  term:
+    en: functor of points
+    vi: hàm tử điểm
+  forms:
+    en: [functors of points]
+    vi: [các hàm tử điểm]
+  home: G13/12-functor-of-points/02-fop-yoneda
+  prerequisites: [scheme, yoneda-lemma, representable-functor]
+  mathlib: CategoryTheory.yoneda
+- id: zariski-sheaf-functor
+  term:
+    en: Zariski sheaf
+    vi: bó Zariski
+  forms:
+    en: [Zariski sheaves]
+    vi: [các bó Zariski]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: AlgebraicGeometry.Scheme.zariskiTopology
+- id: open-subfunctor
+  term:
+    en: open subfunctor
+    vi: hàm tử con mở
+  forms:
+    en: [open subfunctors]
+    vi: [các hàm tử con mở]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: CategoryTheory.MorphismProperty.presheaf
+- id: grassmannian-scheme
+  term:
+    en: Grassmannian scheme
+    vi: lược đồ Grassmann
+  forms:
+    en: [Grassmannian schemes]
+    vi: [các lược đồ Grassmann]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, grassmannian-variety]
+  mathlib: Module.Grassmannian.functor
+- id: projective-bundle
+  term:
+    en: projective bundle
+    vi: phân thớ xạ ảnh
+  forms:
+    en: [projective bundles]
+    vi: [các phân thớ xạ ảnh]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, invertible-sheaf, locally-free-sheaf]
+  mathlib: none
+- id: tangent-space-of-functor
+  term:
+    en: tangent space of a functor
+    vi: không gian tiếp xúc của một hàm tử
+  forms:
+    en: [tangent spaces of functors]
+    vi: [các không gian tiếp xúc của hàm tử]
+  home: G13/12-functor-of-points/05-fop-tangent
+  prerequisites: [functor-of-points, dual-numbers-ring, zariski-tangent-space]
+  mathlib: none
+- id: group-scheme
+  term:
+    en: group scheme
+    vi: lược đồ nhóm
+  forms:
+    en: [group schemes]
+    vi: [các lược đồ nhóm]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [functor-of-points, group]
+  mathlib: CategoryTheory.GrpObj
+- id: roots-of-unity-scheme
+  term:
+    en: scheme of n-th roots of unity
+    vi: lược đồ các căn bậc n của đơn vị
+  forms:
+    en: [schemes of n-th roots of unity]
+    vi: [các lược đồ căn bậc n của đơn vị]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [group-scheme]
+  mathlib: none
+- id: hilbert-functor
+  term:
+    en: Hilbert functor
+    vi: hàm tử Hilbert
+  forms:
+    en: [Hilbert functors]
+    vi: [các hàm tử Hilbert]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [functor-of-points, flat-family, hilbert-polynomial]
+  mathlib: none
+- id: fine-moduli-space
+  term:
+    en: fine moduli space
+    vi: không gian moduli mịn
+  forms:
+    en: [fine moduli spaces]
+    vi: [các không gian moduli mịn]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [representable-functor, universal-element]
   mathlib: none

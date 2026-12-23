@@ -1,7 +1,7 @@
 ---
 title: Chuẩn hóa chứng minh
 source: content/F7-type-theory/03-curry-howard/04-cuho-normalization.md
-source_hash: "b36d76cd"
+source_hash: "e9d8fd1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một bước $M \to M'$ thay một đường vòng trong $M$ bằng kết quả
 
 Các bước thuộc loại thứ ba là các *phép chuyển giao hoán*. Một phép suy dẫn có ${\vee}\mathrm{E}$ suy dẫn ra $C$ hai lần, mỗi nhánh một lần, rồi loại bỏ $C$ ở dưới quy tắc. Phép chuyển dời phép loại bỏ lên vào hai nhánh, nơi nó có thể gặp phép đưa vào của $C$ và tạo thành một đường vòng thuộc loại thứ nhất. Không có các bước này, một hạng thức chuẩn tắc vẫn có thể đưa vào một phép nối trong một nhánh của một case và loại bỏ nó ở dưới case, và tính chất công thức con dưới đây sẽ không đúng.
 
-Mỗi bước bảo toàn kiểu. Với loại thứ nhất, chứng minh là chứng minh của @thm:stlc-subject-reduction với bổ đề thế @prop:stlc-substitution. Với hai loại kia, kết quả rút gọn được định kiểu bằng cùng các quy tắc như hạng thức, theo thứ tự ngược lại. Vậy, theo @thm:cuho-curry-howard, một bước biến một phép suy dẫn của $A$ thành một phép suy dẫn khác của $A$ từ cùng các giả thiết mở hoặc ít hơn.
+Mỗi bước bảo toàn kiểu. Với loại thứ nhất, chứng minh là chứng minh của @thm:stlc-subject-reduction với bổ đề thế (@prop:stlc-substitution). Với hai loại kia, kết quả rút gọn được định kiểu bằng cùng các quy tắc như hạng thức, theo thứ tự ngược lại. Vậy, theo @thm:cuho-curry-howard, một bước biến một phép suy dẫn của $A$ thành một phép suy dẫn khác của $A$ từ cùng các giả thiết mở hoặc ít hơn.
 
 @fig:cuho-detour cho thấy một đường vòng loại $\wedge$. Phép suy dẫn tạo cặp $\langle \operatorname{snd} x_1, \operatorname{fst} x_1 \rangle$ của $q \wedge p$ và lấy nửa thứ nhất của nó, tức là $\operatorname{snd} x_1$. Phép suy dẫn chuẩn tắc lấy nửa thứ hai của $x_1$ ngay lập tức.
 

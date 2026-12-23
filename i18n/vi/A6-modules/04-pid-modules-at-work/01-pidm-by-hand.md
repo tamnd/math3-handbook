@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Các công cụ
 
-Cho $R$ là một miền iđêan chính. Theo @thm:snf-smith, mọi ma trận $A$ cỡ $n \times k$ trên $R$ đều tương đương với một ma trận $D = PAQ$ có dạng chuẩn Smith, với $P$ và $Q$ khả nghịch. Bằng tay hay bằng chương trình, @alg:snf-smith tìm ra $D$, $P$ và $Q$ khi $R$ là $\mathbb{Z}$ hoặc $F[x]$. Các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots$ của $D$ cho ta môđun mà $A$ biểu diễn:
+Cho $R$ là một miền iđêan chính. Theo @thm:snf-smith, mọi ma trận $A$ cỡ $n \times k$ trên $R$ đều tương đương với một ma trận $D = PAQ$ có dạng chuẩn Smith, với $P$ và $Q$ khả nghịch. Bằng tay hay bằng chương trình, @alg:snf-smith tìm ra $D$, $P$ và $Q$ khi $R$ là $\mathbb{Z}$ hoặc $F[x]$. Các phần tử trên đường chéo $d_1 \mid d_2 \mid \dots$ của $D$ cho ta môđun mà $A$ trình bày:
 $$ R^n / AR^k \cong R/(d_1) \oplus \dots \oplus R/(d_r) \oplus R^{n - r} , $$ {#eq:pidm-presented}
 trong đó $r$ là hạng của $D$. Một hạng tử $R/(d_i)$ với $d_i$ khả nghịch thì bằng $0$.
 

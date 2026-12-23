@@ -59,7 +59,7 @@ Cho $\Lambda = \mathbb{Z} + i \mathbb{Z}$, $n = 1$ và $p = 0$. Chuỗi
 
 $$ \zeta(z) = \frac{1}{z} + \sum_{\lambda \in \Lambda, \; \lambda \ne 0} \Big( \frac{1}{z - \lambda} + \frac{1}{\lambda} + \frac{z}{\lambda^2} \Big) $$
 
-hội tụ đều trên các tập compact ngoài $\Lambda$ và thỏa $\zeta' = - \wp$. Vì $\wp$ tuần hoàn nên $\zeta(z + 1) - \zeta(z) = c_1$ và $\zeta(z + i) - \zeta(z) = c_2$ là các hằng số. Lấy tích phân $\zeta$ quanh hình vuông đơn vị tâm $0$. Cực điểm duy nhất bên trong là $0$, với thặng dư $1$, và các cặp cạnh đối diện cho $c_1 i - c_2 = 2 \pi i$. Lưới đối xứng dưới phép nhân với $i$, và đẳng thức $\zeta(iz) = - i \zeta(z)$ cho $c_2 = - i c_1$. Vậy $c_1 = \pi$ và $c_2 = - i \pi$. Do đó
+hội tụ đều trên các tập compact ngoài $\Lambda$ và thỏa $\zeta' = - \wp$. Vì $\wp$ tuần hoàn nên $\zeta(z + 1) - \zeta(z) = c_1$ và $\zeta(z + i) - \zeta(z) = c_2$ là các hằng số. Lấy tích phân $\zeta$ quanh hình vuông đơn vị tâm $0$. Cực điểm duy nhất bên trong là $0$, với thặng dư $1$, và các cặp cạnh đối diện cho $c_1 i - c_2 = 2 \pi i$. Dàn đối xứng dưới phép nhân với $i$, và đẳng thức $\zeta(iz) = - i \zeta(z)$ cho $c_2 = - i c_1$. Vậy $c_1 = \pi$ và $c_2 = - i \pi$. Do đó
 
 $$ v(z) = \zeta(z) - \pi \bar z $$
 

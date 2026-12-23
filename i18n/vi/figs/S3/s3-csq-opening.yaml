@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-csq-opening.py in Vietnamese.
 'Lan': 'Lan'
 'Ben': 'Ben'
+alt:
+  s3-csq-opening: 'Hai thanh sô-cô-la gồm các ô vuông cùng cỡ, tên ghi ở dưới. Bên trái là thanh của Lan: dài và mảnh, 2 hàng, mỗi hàng 7. Bên phải là thanh của Ben: hình vuông, 4 hàng, mỗi hàng 4.'

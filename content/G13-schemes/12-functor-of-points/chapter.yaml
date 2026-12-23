@@ -1,0 +1,5 @@
+title: The functor of points
+budget: 32
+concepts: [functor-of-points, zariski-sheaf-functor, open-subfunctor, grassmannian-scheme, projective-bundle, tangent-space-of-functor, group-scheme, roots-of-unity-scheme, hilbert-functor, fine-moduli-space]
+figures: [g13-fop-opening, g13-fop-yoneda, g13-fop-sheaf, g13-fop-open-cover, g13-fop-grassmannian, g13-fop-tangent, g13-fop-mu, g13-fop-line-points, g13-fop-map]
+sources: [yoneda1954, grothendieck1960, grothendieck1961, grothendieck1961b, cartier1962, buzzardcommelinmassot2020, scholze2022, leanliquid2022, fantechi2005, eisenbudharris2000, gortzwedhorn2010, mumford1999, vakil2025, hartshorne1977, stacksproject2026, mathlib2026]

@@ -20,7 +20,11 @@ def chair(c, x, y):
         c.segment((x + s * 0.28, y - 0.08), (x + s * 0.28, y - 0.4), color="ink", width=LINE)
 
 
-@figure("s3-arr-opening", size=(WIDE, 1.6))
+ALT = ("15 chairs seen from the front, set out in 3 rows of 5 with equal gaps, like a grid. Each chair has a "
+       "coloured seat, a square back and two legs.")
+
+
+@figure("s3-arr-opening", size=(WIDE, 1.6), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

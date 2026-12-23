@@ -10,7 +10,7 @@ Các giá trị của $\tau(n)$ nhảy lung tung (@fig:arf-opening), nhưng tổ
 $$
 D(x) = \sum_{n \leq x} \tau(n) \qquad \text{and} \qquad \Phi(x) = \sum_{n \leq x} \varphi(n)
 $$
-với $x \geq 1$ thực, cùng các chặn tường minh cho sai số. Các tổng chạy qua các số nguyên $n$ với $1 \leq n \leq x$. Công cụ là việc đổi thứ tự lấy tổng và so sánh với một tích phân.
+với $x \geq 1$ thực, cùng các cận tường minh cho sai số. Các tổng chạy qua các số nguyên $n$ với $1 \leq n \leq x$. Công cụ là việc đổi thứ tự lấy tổng và so sánh với một tích phân.
 
 ## Bài toán ước
 
@@ -43,7 +43,7 @@ Vậy trung bình $D(x)/x$ của $\tau(n)$ với $n \leq x$ sai khác $\log x$ �
 Viết $\lfloor x/d \rfloor = x/d - \theta_d$ với $0 \leq \theta_d < 1$. Khi đó $D(x) = x H(x) - \sum_{d \leq x} \theta_d$, và tổng các $\theta_d$ nằm trong $[0, x)$. Cùng với @lem:arf-harmonic, $D(x) \leq x H(x) \leq x \log x + x$ và $D(x) > x H(x) - x > x \log x - x$.
 :::
 
-Chặn sai số $x$ còn thô. Năm 1849, Dirichlet tìm ra một cách đếm tốt hơn [@dirichlet1849]. Miền $de \leq x$ đối xứng theo $d$ và $e$, và mỗi điểm có $d \leq \sqrt{x}$ hoặc $e \leq \sqrt{x}$. Vậy chỉ cần đếm hai dải gần các trục, rồi trừ đi hình vuông nơi chúng chồng lên nhau, như trong @fig:arf-hyperbola.
+Cận sai số $x$ còn thô. Năm 1849, Dirichlet tìm ra một cách đếm tốt hơn [@dirichlet1849]. Miền $de \leq x$ đối xứng theo $d$ và $e$, và mỗi điểm có $d \leq \sqrt{x}$ hoặc $e \leq \sqrt{x}$. Vậy chỉ cần đếm hai dải gần các trục, rồi trừ đi hình vuông nơi chúng chồng lên nhau, như trong @fig:arf-hyperbola.
 
 ::: proposition prop:arf-hyperbola (Phương pháp hyperbol)
 Cho $x \geq 1$ và $s = \lfloor \sqrt{x} \rfloor$. Khi đó
@@ -70,7 +70,7 @@ với một hằng số $C$. Ở đây $\gamma = 0.5772\ldots$ là hằng số E
 Đại lượng $(D(x) - x \log x)/x$ với $x \leq 1000$. Theo @thm:arf-divisor-sum, nó nằm giữa $-1$ và 1. Thực ra nó ổn định gần $2\gamma - 1 = 0.1544\ldots$ (nét đứt), và các dao động thu hẹp như $1/\sqrt{x}$.
 :::
 
-Có thể làm $R(x)$ nhỏ đến mức nào? Chặn $C\sqrt{x}$ đã được hạ xuống nhiều lần, đến các lũy thừa $x^{\theta}$ với $\theta$ nhỏ hơn $1/3$ một chút. Năm 1916, Hardy chứng minh rằng không có số mũ nào nhỏ hơn $1/4$ dùng được. Số mũ tốt nhất chưa được biết, và việc tìm nó là bài toán ước của Dirichlet. [@hardy2008, Section 18.2] chứng minh ước lượng với $\sqrt{x}$.
+Có thể làm $R(x)$ nhỏ đến mức nào? Cận $C\sqrt{x}$ đã được hạ xuống nhiều lần, đến các lũy thừa $x^{\theta}$ với $\theta$ nhỏ hơn $1/3$ một chút. Năm 1916, Hardy chứng minh rằng không có số mũ nào nhỏ hơn $1/4$ dùng được. Số mũ tốt nhất chưa được biết, và việc tìm nó là bài toán ước của Dirichlet. [@hardy2008, Section 18.2] chứng minh ước lượng với $\sqrt{x}$.
 
 ## Tổng của hàm Euler
 
@@ -115,6 +115,6 @@ Một chấm tại mỗi cặp nguyên tố cùng nhau $(a, b)$ với $1 \leq a,
 
 ::: check chk:arf-averages
 1. Hãy tính $D(10)$ từ bảng của @sec:arf-functions, và tính lại bằng @prop:arf-hyperbola.
-2. Hãy kiểm tra các chặn của @thm:arf-divisor-sum tại $x = 10$.
+2. Hãy kiểm tra các cận của @thm:arf-divisor-sum tại $x = 10$.
 3. Hãy tính $\Phi(10)$ và $C(10)$, và so sánh $C(10)/100$ với $6/\pi^2$.
 :::

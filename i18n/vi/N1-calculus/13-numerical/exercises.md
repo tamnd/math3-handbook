@@ -24,7 +24,7 @@ Xác định xem $g$ có phải là một ánh xạ co trên $I$ không. Nếu c
 Tích phân $\int_0^1 dx/(1 + x^2)$ bằng $\pi/4 = 0.785398\ldots$; Chương 16 chứng minh điều này.
 
 1. Tính $T_2$, $T_4$ và $S_4$ dưới dạng phân số và dạng thập phân.
-2. So sánh các sai số với các chặn của @thm:trapezoidal-error và @thm:simpson-error. Dùng $\lvert f'' \rvert \le 2$ và $\lvert f^{(4)} \rvert \le 24$ trên $[0, 1]$.
+2. So sánh các sai số với các cận của @thm:trapezoidal-error và @thm:simpson-error. Dùng $\lvert f'' \rvert \le 2$ và $\lvert f^{(4)} \rvert \le 24$ trên $[0, 1]$.
 :::
 
 ::: exercise exr:num-panels {level=1}
@@ -64,7 +64,7 @@ Dùng các chương trình của chương này hoặc chương trình của riê
 :::
 
 ::: exercise exr:num-simpson-sharp {level=2}
-Lấy $f(x) = x^4$ trên $[-1, 1]$ và $n = 2$. Tính $S_2(f)$ và sai số của nó, và chứng minh rằng sai số bằng chặn của @thm:simpson-error. Vậy không thể làm hằng số $\tfrac1{180}$ nhỏ hơn.
+Lấy $f(x) = x^4$ trên $[-1, 1]$ và $n = 2$. Tính $S_2(f)$ và sai số của nó, và chứng minh rằng sai số bằng cận của @thm:simpson-error. Vậy không thể làm hằng số $\tfrac1{180}$ nhỏ hơn.
 :::
 
 ::: exercise exr:num-double-root {level=3}
@@ -96,12 +96,12 @@ $$ x_{n+1} = x_n - f(x_n) \frac{x_n - x_{n-1}}{f(x_n) - f(x_{n-1})} . $$
 Định lý Kantorovich chỉ cần thông tin tại điểm xuất phát. Cho $f$ khả vi trên một khoảng $J$, với $\lvert f'(x) - f'(y) \rvert \le \gamma \lvert x - y \rvert$ với $x, y \in J$. Cho $x_0 \in J$ với $f'(x_0) \ne 0$, và đặt $\beta = 1/\lvert f'(x_0) \rvert$, $\eta = \lvert f(x_0)/f'(x_0) \rvert$ và $\kappa = \beta \gamma \eta$. Giả sử $\kappa \le \tfrac12$ và $J$ chứa $[x_0 - t^*, x_0 + t^*]$ với $t^* = (1 - \sqrt{1 - 2\kappa})/(\beta \gamma)$.
 
 1. Đặt $t_0 = 0$ và gọi $t_n$ là các bước lặp Newton cho đa thức bậc hai $\phi(t) = \tfrac12 \beta\gamma t^2 - t + \eta$ xuất phát từ $t_0$. Chứng minh rằng $t_n$ tăng tới nghiệm nhỏ hơn $t^*$ của $\phi$.
-2. Chứng minh bằng quy nạp rằng $\lvert x_{n+1} - x_n \rvert \le t_{n+1} - t_n$. Dùng chặn $\lvert f(x_{n+1}) \rvert \le \tfrac{\gamma}{2} \lvert x_{n+1} - x_n \rvert^2$ và một chặn dưới của $\lvert f'(x_{n+1}) \rvert$.
+2. Chứng minh bằng quy nạp rằng $\lvert x_{n+1} - x_n \rvert \le t_{n+1} - t_n$. Dùng cận $\lvert f(x_{n+1}) \rvert \le \tfrac{\gamma}{2} \lvert x_{n+1} - x_n \rvert^2$ và một cận dưới của $\lvert f'(x_{n+1}) \rvert$.
 3. Suy ra rằng $x_n$ hội tụ về một nghiệm $p$ của $f$ với $\lvert p - x_0 \rvert \le t^*$.
 :::
 
 ## Cùng trao đổi
 
 - Một người bạn nói: “Phương pháp Newton nhân đôi số chữ số ở mỗi bước, nên nó luôn tốt hơn phương pháp chia đôi.” Hãy thảo luận xem khi nào điều này đúng. Tìm ba phương trình mà phương pháp chia đôi là lựa chọn tốt hơn.
-- Chặn hậu nghiệm của @thm:contraction-fixed-point và quy tắc dừng của @prop:num-newton-stop đều dùng bước cuối. Hãy thảo luận vì sao với một dãy tổng quát, một bước nhỏ không chứng minh được sai số nhỏ, và trong mỗi trường hợp, sự kiện bổ sung nào làm cho điều đó đúng.
+- Cận hậu nghiệm của @thm:contraction-fixed-point và quy tắc dừng của @prop:num-newton-stop đều dùng bước cuối. Hãy thảo luận vì sao với một dãy tổng quát, một bước nhỏ không chứng minh được sai số nhỏ, và trong mỗi trường hợp, sự kiện bổ sung nào làm cho điều đó đúng.
 - Một dự án nhỏ: một chương trình Romberg dừng khi hai phần tử kề nhau trên đường chéo trùng nhau. Thử nó với $x^4$, $\sqrt x$ và $\lvert x - \tfrac13 \rvert$, và giải thích quy tắc dừng sai ở đâu.

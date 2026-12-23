@@ -32,11 +32,11 @@ Với một vành Noether $A$, ta có $\dim A[x] = \dim A + 1$.
 :::
 
 ::: proof
-*Chặn dưới.* Một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r$ các iđêan nguyên tố của $A$ cho xích
+*Cận dưới.* Một xích $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_r$ các iđêan nguyên tố của $A$ cho xích
 $$ \mathfrak{p}_0[x] \subsetneq \dots \subsetneq \mathfrak{p}_r[x] \subsetneq \mathfrak{p}_r[x] + (x) $$
 trong $A[x]$. Iđêan cuối là nguyên tố, vì thương là $A/\mathfrak{p}_r$. Vậy $\dim A[x] \ge \dim A + 1$. Phần này đúng với mọi vành.
 
-*Chặn trên.* Cho $\mathfrak{Q}$ là một iđêan nguyên tố của $A[x]$ và $\mathfrak{p} = \mathfrak{Q} \cap A$. Ta chứng tỏ $\operatorname{ht}(\mathfrak{Q}) \le \operatorname{ht}(\mathfrak{p}) + 1$, từ đó có chặn trên. Cho $S = A \setminus \mathfrak{p}$. Khi đó $S^{-1}(A[x]) = A_{\mathfrak{p}}[x]$, và $\mathfrak{Q}$ không giao với $S$. Theo @thm:lclz-prime-correspondence, địa phương hóa tại $S$ bảo toàn các iđêan nguyên tố nằm trong $\mathfrak{Q}$ và nằm trong $\mathfrak{p}$, nên nó bảo toàn cả hai độ cao. Vậy ta có thể giả sử $A$ là vành địa phương với iđêan tối đại $\mathfrak{p}$. Khi đó $k = A/\mathfrak{p}$ là một trường, và $d = \operatorname{ht}(\mathfrak{p})$ hữu hạn theo @cor:kpit-local-finite.
+*Cận trên.* Cho $\mathfrak{Q}$ là một iđêan nguyên tố của $A[x]$ và $\mathfrak{p} = \mathfrak{Q} \cap A$. Ta chứng tỏ $\operatorname{ht}(\mathfrak{Q}) \le \operatorname{ht}(\mathfrak{p}) + 1$, từ đó có cận trên. Cho $S = A \setminus \mathfrak{p}$. Khi đó $S^{-1}(A[x]) = A_{\mathfrak{p}}[x]$, và $\mathfrak{Q}$ không giao với $S$. Theo @thm:lclz-prime-correspondence, địa phương hóa tại $S$ bảo toàn các iđêan nguyên tố nằm trong $\mathfrak{Q}$ và nằm trong $\mathfrak{p}$, nên nó bảo toàn cả hai độ cao. Vậy ta có thể giả sử $A$ là vành địa phương với iđêan tối đại $\mathfrak{p}$. Khi đó $k = A/\mathfrak{p}$ là một trường, và $d = \operatorname{ht}(\mathfrak{p})$ hữu hạn theo @cor:kpit-local-finite.
 
 Theo @thm:kpit-converse, phần 2, có $a_1, \dots, a_d$ sao cho $\mathfrak{p}$ là iđêan nguyên tố duy nhất chứa $J = (a_1, \dots, a_d)$. Cho $\mathfrak{q}$ là một iđêan nguyên tố của $A[x]$ với $J A[x] \subseteq \mathfrak{q} \subseteq \mathfrak{Q}$. Khi đó $J \subseteq \mathfrak{q} \cap A \subseteq \mathfrak{p}$, nên $\mathfrak{q} \cap A = \mathfrak{p}$ và $\mathfrak{q} \supseteq \mathfrak{p}[x]$.
 
@@ -50,5 +50,5 @@ Bằng quy nạp, $\dim A[x_1, \dots, x_n] = \dim A + n$. Với một trường,
 
 ::: check chk:kpit-consequences
 1. Dùng @prop:kpit-ufd để chứng tỏ một miền iđêan chính là một miền phân tích duy nhất.
-2. Tìm một xích có độ dài $3$ trong $\mathbb{Z}[x, y]$ theo cách chặn dưới trong chứng minh.
+2. Tìm một xích có độ dài $3$ trong $\mathbb{Z}[x, y]$ theo cách làm ở phần cận dưới của chứng minh.
 :::

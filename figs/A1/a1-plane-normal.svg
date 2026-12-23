@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.98pt" height="165.61pt" viewBox="0 0 237.98 165.61">
 <!-- figure a1-plane-normal from figs/A1/a1-plane-normal.py, function plane_normal; fig:plane-normal -->
-<metadata id="m3-figure">{"name": "a1-plane-normal", "source": "figs/A1/a1-plane-normal.py", "function": "plane_normal", "labels": ["fig:plane-normal"], "sha256": "b0e362dfe56df8636f59c339156d802b1bddb156c1a5e9e397db1ec346968e9b"}</metadata>
+<metadata id="m3-figure">{"name": "a1-plane-normal", "source": "figs/A1/a1-plane-normal.py", "function": "plane_normal", "labels": ["fig:plane-normal"], "sha256": "167b3b344b297ac71c60663e6bfa88c9f457d5622d2a457ab6b3e86fee22afc1", "alt": "Axes x, y, z with P, Q and R on them. The shaded triangle PQR is labelled 2x + 3y + 6z = 6, with arrows PQ and PR on two sides. The arrow n = (2, 3, 6) rises from inside the triangle, with a right-angle mark at its foot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

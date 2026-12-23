@@ -27,12 +27,12 @@ Vậy chỉ cần chứng minh rằng mọi hạng thức định kiểu đượ
 
 ## Vòng luẩn quẩn
 
-Mệnh đề đầu tiên để thử cho $\forall$ đọc một hạng thức đa hình như một hạng thức khả quy ở mọi thể hiện:
+Mục đầu tiên để thử cho $\forall$ đọc một hạng thức đa hình như một hạng thức khả quy ở mọi thể hiện:
 $$ M \in \mathrm{Red}_{\forall X.A} \quad\text{if}\quad M \in \mathrm{Red}_{A[X := B]} \text{ for every type } B. $$ {#eq:girsn-tait-forall}
-Theo phong cách Curry, quy tắc ${\forall}\mathrm{E}$ không thay đổi hạng thức, nên mệnh đề này đòi hỏi $M$ khả quy ở mọi kiểu $A[X := B]$. Đây không phải là một định nghĩa bằng đệ quy theo kiểu. Thể hiện $A[X := B]$ có thể lớn hơn $\forall X.A$, và với $B = \forall X.A$ nó chứa chính $\forall X.A$. Với $A = X \to X$, tập $\mathrm{Red}_{\forall X.X \to X}$ sẽ được định nghĩa bằng một điều kiện trên $\mathrm{Red}_{(\forall X.X \to X) \to (\forall X.X \to X)}$, tập này lại được định nghĩa từ $\mathrm{Red}_{\forall X.X \to X}$ (@fig:girsn-circle). Tính phi vị từ của @sec:sysf-impredicative là nguyên nhân: lượng từ chạy trên một lớp kiểu chứa chính kiểu đang được định nghĩa.
+Theo phong cách Curry, quy tắc ${\forall}\mathrm{E}$ không thay đổi hạng thức, nên mục này đòi hỏi $M$ khả quy ở mọi kiểu $A[X := B]$. Đây không phải là một định nghĩa bằng đệ quy theo kiểu. Thể hiện $A[X := B]$ có thể lớn hơn $\forall X.A$, và với $B = \forall X.A$ nó chứa chính $\forall X.A$. Với $A = X \to X$, tập $\mathrm{Red}_{\forall X.X \to X}$ sẽ được định nghĩa bằng một điều kiện trên $\mathrm{Red}_{(\forall X.X \to X) \to (\forall X.X \to X)}$, tập này lại được định nghĩa từ $\mathrm{Red}_{\forall X.X \to X}$ (@fig:girsn-circle). Tính phi vị từ của @sec:sysf-impredicative là nguyên nhân: lượng từ chạy trên một lớp kiểu chứa chính kiểu đang được định nghĩa.
 
 ::: figure fig:girsn-circle {fig=f7-girsn-circle width=1.0}
-Vòng luẩn quẩn trong mệnh đề của Tait cho $\forall$. Bên trái, định nghĩa của $\mathrm{Red}_{A \to B}$ dùng các tập của hai kiểu nhỏ hơn, và các mũi tên đi xuống. Bên phải, tập của $\forall X.X \to X$ sẽ dùng tập của mỗi thể hiện $B \to B$, và thể hiện tại $B = \forall X.X \to X$ dùng chính tập đang được định nghĩa, nên mũi tên quay ngược lại.
+Vòng luẩn quẩn trong mục của Tait cho $\forall$. Bên trái, định nghĩa của $\mathrm{Red}_{A \to B}$ dùng các tập của hai kiểu nhỏ hơn, và các mũi tên đi xuống. Bên phải, tập của $\forall X.X \to X$ sẽ dùng tập của mỗi thể hiện $B \to B$, và thể hiện tại $B = \forall X.X \to X$ dùng chính tập đang được định nghĩa, nên mũi tên quay ngược lại.
 :::
 
 ## Lối thoát của Girard

@@ -51,7 +51,7 @@ NIST ghép các môđun RSA 1024, 2048, 3072, 7680 và 15360 bit với các đư
 :::
 
 ::: exercise exr:eccr-ecm-compute {level=2 compute=true}
-Cho $p = 100000000003$ và $q = 999999999989$, hai số nguyên tố có 12 chữ số, và $n = pq$. Hãy chạy ECM với chặn $B = 10^4$ trên các đường cong $y^2 = x^3 + ax + 1$ với $P = (0, 1)$ cho $a = 1, 2, 3, \dots$, đóng vai các đường cong ngẫu nhiên. Bạn thử bao nhiêu đường cong trước khi $n$ bị tách, và tại $k$ nào? Đếm $\#E(\mathbb{F}_p)$ cho đường cong thành công, và giải thích kết quả.
+Cho $p = 100000000003$ và $q = 999999999989$, hai số nguyên tố có 12 chữ số, và $n = pq$. Hãy chạy ECM với cận $B = 10^4$ trên các đường cong $y^2 = x^3 + ax + 1$ với $P = (0, 1)$ cho $a = 1, 2, 3, \dots$, đóng vai các đường cong ngẫu nhiên. Bạn thử bao nhiêu đường cong trước khi $n$ bị tách, và tại $k$ nào? Đếm $\#E(\mathbb{F}_p)$ cho đường cong thành công, và giải thích kết quả.
 :::
 
 ::: exercise exr:eccr-ladder-proof {level=3}
@@ -75,5 +75,5 @@ Koblitz đề xuất các đường cong trên $\mathbb{F}_{2^m}$ như $y^2 + y 
 :::
 
 ::: exercise exr:eccr-ecm-fixed-order {level=4 source=lenstra1987}
-Lenstra nhấn mạnh rằng ECM hơn phương pháp $p - 1$ của Pollard vì cấp nhóm thay đổi theo đường cong [@lenstra1987]. (a) Cho $p \equiv 3 \pmod 4$ là một ước nguyên tố của $n$, và chạy ECM chỉ với một đường cong $y^2 = x^3 - x$. Dùng @prop:ecff-x3-minus-x để chứng minh rằng chặn $B$ đủ cho $p$ mỗi khi $p + 1$ chia hết $B!$. (b) Giải thích vì sao ECM với chỉ một đường cong này không tốt hơn một phương pháp có cấp $p + 1$, trong khi các đường cong ngẫu nhiên cho các cấp trải khắp khoảng của @thm:ecff-hasse.
+Lenstra nhấn mạnh rằng ECM hơn phương pháp $p - 1$ của Pollard vì cấp nhóm thay đổi theo đường cong [@lenstra1987]. (a) Cho $p \equiv 3 \pmod 4$ là một ước nguyên tố của $n$, và chạy ECM chỉ với một đường cong $y^2 = x^3 - x$. Dùng @prop:ecff-x3-minus-x để chứng minh rằng cận $B$ đủ cho $p$ mỗi khi $p + 1$ chia hết $B!$. (b) Giải thích vì sao ECM với chỉ một đường cong này không tốt hơn một phương pháp có cấp $p + 1$, trong khi các đường cong ngẫu nhiên cho các cấp trải khắp khoảng của @thm:ecff-hasse.
 :::

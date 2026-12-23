@@ -134,7 +134,7 @@ $$ f(x) = \frac12 \sum_{i=1}^{N} \frac{1}{i^2} \Big( x_i - \frac{1}{\sqrt{i}} \B
 với $L = 1$, $f^* = 0$ và $\lVert x_0 - x^* \rVert^2 = \sum_{i \le N} 1/i \approx 10.48$ từ $x_0 = 0$. Giữa $k = 100$ và $k = 1000$, độ dốc của $\log f(x_k)$ theo $\log k$ là khoảng $-1.00$ với phương pháp hạ gradient và $-1.95$ với phương pháp Nesterov. Tại $k = 1000$ các khoảng cách giá trị là $1.25 \cdot 10^{-4}$ và $9.6 \cdot 10^{-7}$.
 
 ::: figure fig:nest-rates {fig=c4-nest-rates width=0.85}
-Phương pháp hạ gradient với bước $1/L$ và phương pháp Nesterov @eq:nest-agd trên @eq:nest-scales xuất phát từ $0$, trên các trục logarit. Các đường nét đứt là các cận trên $L \lVert x_0 - x^* \rVert^2/(2k)$ và $2L \lVert x_0 - x^* \rVert^2/(k + 1)^2$, có độ dốc $-1$ và $-2$. Đường chấm chấm là cận dưới của @thm:nest-lower-convex. Nó đúng với hàm xấu nhất, không phải với hàm này, nên phương pháp Nesterov có thể cắt qua nó.
+Phương pháp hạ gradient với bước $1/L$ và phương pháp Nesterov @eq:nest-agd trên @eq:nest-scales xuất phát từ $0$, trên các trục lôgarit. Các đường nét đứt là các cận trên $L \lVert x_0 - x^* \rVert^2/(2k)$ và $2L \lVert x_0 - x^* \rVert^2/(k + 1)^2$, có độ dốc $-1$ và $-2$. Đường chấm chấm là cận dưới của @thm:nest-lower-convex. Nó đúng với hàm xấu nhất, không phải với hàm này, nên phương pháp Nesterov có thể cắt qua nó.
 :::
 
 ::: check chk:nest-method

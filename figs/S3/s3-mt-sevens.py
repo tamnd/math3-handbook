@@ -10,7 +10,11 @@ from s3kit import FILL, check, squares
 U = 0.6
 
 
-@figure("s3-mt-sevens", size=(WIDE, 1.6))
+ALT = ("A calendar of 5 rows of 7 squares, numbered 1 to 35 row by row: 1 to 7 in the top row, 8 to 14 in the next, "
+       "and so on. The squares of the last column, 7, 14, 21, 28 and 35, are coloured.")
+
+
+@figure("s3-mt-sevens", size=(WIDE, 1.6), alt=ALT)
 def sevens(c):
     kid(c, "normalsize")
     dark = []

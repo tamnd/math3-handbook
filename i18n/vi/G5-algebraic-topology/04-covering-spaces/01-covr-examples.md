@@ -10,14 +10,14 @@ Mục này thu thập thêm những ánh xạ giống như đường thẳng n�
 
 ## Năm bức tranh
 
-Mỗi ví dụ dưới đây là một ánh xạ $p \colon \tilde{X} \to X$ lên một không gian $X$, có tính chất sau. Mỗi điểm của $X$ có một lân cận mở $U$ mà tạo ảnh $p^{-1}(U)$ là một hợp rời của các tập mở, và $p$ ánh xạ mỗi tập đó đồng phôi lên $U$. Mục 4.2 đặt tên cho tính chất này.
+Mỗi ví dụ dưới đây là một ánh xạ $p \colon \tilde{X} \to X$ lên một không gian $X$, có tính chất sau. Mỗi điểm của $X$ có một lân cận mở $U$ mà nghịch ảnh $p^{-1}(U)$ là một hợp rời của các tập mở, và $p$ ánh xạ mỗi tập đó đồng phôi lên $U$. Mục 4.2 đặt tên cho tính chất này.
 
 ::: example ex:covr-line-circle (Đường thẳng phía trên đường tròn)
-Ánh xạ $p \colon \mathbb{R} \to S^1$ của @eq:fgrp-p là ví dụ đầu tiên. Với cung mở $U_+ = S^1 \setminus \{ (-1, 0) \}$, tạo ảnh là hợp của các khoảng $(k - \frac12, k + \frac12)$, $k \in \mathbb{Z}$, và chứng minh của @prop:fgrp-homotopy-lifting cho nghịch đảo của $p$ trên mỗi khoảng đó. Cung $U_-$ cũng như vậy. Tạo ảnh của mỗi điểm của $S^1$ là một bản sao của $\mathbb{Z}$, nên $p$ có vô hạn lá. @fig:covr-opening vẽ đường thẳng dưới dạng một đường xoắn ốc, với các điểm nằm trên $x_0 = (1, 0)$ được đánh dấu.
+Ánh xạ $p \colon \mathbb{R} \to S^1$ của @eq:fgrp-p là ví dụ đầu tiên. Với cung mở $U_+ = S^1 \setminus \{ (-1, 0) \}$, nghịch ảnh là hợp của các khoảng $(k - \frac12, k + \frac12)$, $k \in \mathbb{Z}$, và chứng minh của @prop:fgrp-homotopy-lifting cho nghịch đảo của $p$ trên mỗi khoảng đó. Cung $U_-$ cũng như vậy. Nghịch ảnh của mỗi điểm của $S^1$ là một bản sao của $\mathbb{Z}$, nên $p$ có vô hạn lá. @fig:covr-opening vẽ đường thẳng dưới dạng một đường xoắn ốc, với các điểm nằm trên $x_0 = (1, 0)$ được đánh dấu.
 :::
 
 ::: example ex:covr-power (Các ánh xạ lũy thừa của đường tròn)
-Cho $n \ge 1$, và viết đường tròn dưới dạng các số phức có môđun một. Ánh xạ $p_n \colon S^1 \to S^1$, $p_n(z) = z^n$, quấn đường tròn $n$ vòng quanh chính nó (@fig:covr-zn). Cho $U$ là đường tròn bỏ đi một điểm $w$. Tạo ảnh của nó là đường tròn bỏ đi $n$ điểm $z$ với $z^n = w$, là một hợp rời của $n$ cung mở, và $p_n$ ánh xạ mỗi cung đồng phôi lên $U$. Mỗi điểm có $n$ tạo ảnh. Vòng $\omega_1$ của @sec:fgrp-examples nâng thành đường $s \mapsto e^{2\pi i s / n}$, đường này chỉ chạy một lần qua $1/n$ đường tròn. Vòng $\omega_n$ nâng thành vòng $\omega_1$.
+Cho $n \ge 1$, và viết đường tròn dưới dạng các số phức có môđun một. Ánh xạ $p_n \colon S^1 \to S^1$, $p_n(z) = z^n$, quấn đường tròn $n$ vòng quanh chính nó (@fig:covr-zn). Cho $U$ là đường tròn bỏ đi một điểm $w$. Nghịch ảnh của nó là đường tròn bỏ đi $n$ điểm $z$ với $z^n = w$, là một hợp rời của $n$ cung mở, và $p_n$ ánh xạ mỗi cung đồng phôi lên $U$. Mỗi điểm có $n$ nghịch ảnh. Vòng $\omega_1$ của @sec:fgrp-examples nâng thành đường $s \mapsto e^{2\pi i s / n}$, đường này chỉ chạy một lần qua $1/n$ đường tròn. Vòng $\omega_n$ nâng thành vòng $\omega_1$.
 :::
 
 ::: figure fig:covr-zn {fig=g5-covr-zn width=0.8}
@@ -25,15 +25,15 @@ Cho $n \ge 1$, và viết đường tròn dưới dạng các số phức có m�
 :::
 
 ::: example ex:covr-plane-torus (Mặt phẳng phía trên mặt xuyến)
-Cho $q \colon \mathbb{R}^2 \to T^2 = S^1 \times S^1$ là $q(x, y) = (p(x), p(y))$. Hai điểm có cùng ảnh đúng khi chúng sai khác nhau một vectơ của lưới $\mathbb{Z}^2$. Cho $U$ là ảnh của một hình vuông mở cạnh $1$, chẳng hạn $(x_1 - \frac12, x_1 + \frac12) \times (y_1 - \frac12, y_1 + \frac12)$. Tạo ảnh của nó là hợp của các ảnh tịnh tiến của hình vuông bởi $\mathbb{Z}^2$, các ảnh này rời nhau, và $q$ ánh xạ mỗi ảnh tịnh tiến đồng phôi lên $U$. Một vòng tại $q(0, 0)$ nâng thành một đường từ $(0, 0)$ tới một điểm lưới $(m, n)$, và theo @cor:fgrp-torus lớp của nó trong $\pi_1(T^2) \cong \mathbb{Z}^2$ là $(m, n)$ (@fig:covr-torus-plane).
+Cho $q \colon \mathbb{R}^2 \to T^2 = S^1 \times S^1$ là $q(x, y) = (p(x), p(y))$. Hai điểm có cùng ảnh đúng khi chúng sai khác nhau một vectơ của dàn $\mathbb{Z}^2$. Cho $U$ là ảnh của một hình vuông mở cạnh $1$, chẳng hạn $(x_1 - \frac12, x_1 + \frac12) \times (y_1 - \frac12, y_1 + \frac12)$. Nghịch ảnh của nó là hợp của các ảnh tịnh tiến của hình vuông bởi $\mathbb{Z}^2$, các ảnh này rời nhau, và $q$ ánh xạ mỗi ảnh tịnh tiến đồng phôi lên $U$. Một vòng tại $q(0, 0)$ nâng thành một đường từ $(0, 0)$ tới một điểm dàn $(m, n)$, và theo @cor:fgrp-torus lớp của nó trong $\pi_1(T^2) \cong \mathbb{Z}^2$ là $(m, n)$ (@fig:covr-torus-plane).
 :::
 
 ::: figure fig:covr-torus-plane {fig=g5-covr-torus-plane width=0.9}
-Mặt phẳng phía trên mặt xuyến. (a) Mặt phẳng với lưới $\mathbb{Z}^2$ và các hình vuông cạnh $1$. Đường đậm là phép nâng từ $(0, 0)$ của một vòng trong mặt xuyến, và nó kết thúc tại điểm lưới $(2, 1)$. (b) Cùng vòng đó trên mặt xuyến, vẽ trên hình vuông của @fig:fgrp-torus-loops. Nó bắt đầu và kết thúc tại góc, và trên đường đi nó cắt cạnh thẳng đứng một lần, nên hình vuông cắt nó thành hai mảnh.
+Mặt phẳng phía trên mặt xuyến. (a) Mặt phẳng với dàn $\mathbb{Z}^2$ và các hình vuông cạnh $1$. Đường đậm là phép nâng từ $(0, 0)$ của một vòng trong mặt xuyến, và nó kết thúc tại điểm dàn $(2, 1)$. (b) Cùng vòng đó trên mặt xuyến, vẽ trên hình vuông của @fig:fgrp-torus-loops. Nó bắt đầu và kết thúc tại góc, và trên đường đi nó cắt cạnh thẳng đứng một lần, nên hình vuông cắt nó thành hai mảnh.
 :::
 
 ::: example ex:covr-sphere-projective (Mặt cầu phía trên mặt phẳng xạ ảnh)
-Cho $n \ge 1$. Không gian xạ ảnh $\mathbb{R}P^n$ là không gian quỹ đạo của $S^n$ dưới nhóm $\{ 1, -1 \}$, nhóm này tác động bởi $x \mapsto -x$ (@sec:spq-groups). Cho $p \colon S^n \to \mathbb{R}P^n$ là ánh xạ thương, và cho $x \in S^n$. Tập mở $V = \{ y \in S^n : y \cdot x > 0 \}$ là một bán cầu, và $-V$ là bán cầu đối diện, rời với $V$. Tập $U = p(V)$ là mở, vì $p$ là ánh xạ mở (@prop:spq-orbit-open), và $p^{-1}(U) = V \cup (-V)$. Trên $V$ ánh xạ $p$ là đơn ánh, liên tục và mở, nên nó là một phép đồng phôi lên $U$, và điều tương tự đúng trên $-V$. Mỗi điểm của $\mathbb{R}P^n$ có hai tạo ảnh, một cặp điểm xuyên tâm đối (@fig:covr-sphere-rp2). Với $n = 1$, $\mathbb{R}P^1$ là một đường tròn và $p$ là ánh xạ $z \mapsto z^2$ của @ex:covr-power.
+Cho $n \ge 1$. Không gian xạ ảnh $\mathbb{R}P^n$ là không gian quỹ đạo của $S^n$ dưới nhóm $\{ 1, -1 \}$, nhóm này tác động bởi $x \mapsto -x$ (@sec:spq-groups). Cho $p \colon S^n \to \mathbb{R}P^n$ là ánh xạ thương, và cho $x \in S^n$. Tập mở $V = \{ y \in S^n : y \cdot x > 0 \}$ là một bán cầu, và $-V$ là bán cầu đối diện, rời với $V$. Tập $U = p(V)$ là mở, vì $p$ là ánh xạ mở (@prop:spq-orbit-open), và $p^{-1}(U) = V \cup (-V)$. Trên $V$ ánh xạ $p$ là đơn ánh, liên tục và mở, nên nó là một phép đồng phôi lên $U$, và điều tương tự đúng trên $-V$. Mỗi điểm của $\mathbb{R}P^n$ có hai nghịch ảnh, một cặp điểm xuyên tâm đối (@fig:covr-sphere-rp2). Với $n = 1$, $\mathbb{R}P^1$ là một đường tròn và $p$ là ánh xạ $z \mapsto z^2$ của @ex:covr-power.
 :::
 
 ::: figure fig:covr-sphere-rp2 {fig=g5-covr-sphere-rp2 width=0.85}
@@ -41,7 +41,7 @@ Mặt cầu phía trên mặt phẳng xạ ảnh. (a) Mặt cầu $S^2$ với ba
 :::
 
 ::: example ex:covr-tree (Cây phía trên hình số tám)
-Cho $\Gamma$ là đồ thị Cayley của $F_2$ và $S^1 \vee S^1$ là hình số tám của @ex:svk-figure-eight, với các vòng $a$ và $b$ tại $x_0$. Ánh xạ $p \colon \Gamma \to S^1 \vee S^1$ của @sec:svk-graphs gửi mỗi đỉnh tới $x_0$, mỗi cạnh mang nhãn $a$ đi một vòng quanh đường tròn $a$, và mỗi cạnh mang nhãn $b$ đi một vòng quanh đường tròn $b$. Cho $U$ là tập mở gồm các điểm của $S^1 \vee S^1$ có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn, tức sao mở của $x_0$. Nó là một hình chữ thập có bốn nhánh. Tạo ảnh của nó là hợp của các sao mở của các đỉnh của $\Gamma$, đó là các hình chữ thập rời nhau, và $p$ ánh xạ mỗi hình đồng phôi lên $U$. Một từ theo $a$ và $b$ nâng thành đường đi từ $1$ đọc từ đó, và đường đi này khép kín đúng khi từ đó rút gọn về $1$ (@fig:covr-tree).
+Cho $\Gamma$ là đồ thị Cayley của $F_2$ và $S^1 \vee S^1$ là hình số tám của @ex:svk-figure-eight, với các vòng $a$ và $b$ tại $x_0$. Ánh xạ $p \colon \Gamma \to S^1 \vee S^1$ của @sec:svk-graphs gửi mỗi đỉnh tới $x_0$, mỗi cạnh mang nhãn $a$ đi một vòng quanh đường tròn $a$, và mỗi cạnh mang nhãn $b$ đi một vòng quanh đường tròn $b$. Cho $U$ là tập mở gồm các điểm của $S^1 \vee S^1$ có khoảng cách nhỏ hơn $\frac12$ tới $x_0$ dọc theo các đường tròn, tức sao mở của $x_0$. Nó là một hình chữ thập có bốn nhánh. Nghịch ảnh của nó là hợp của các sao mở của các đỉnh của $\Gamma$, đó là các hình chữ thập rời nhau, và $p$ ánh xạ mỗi hình đồng phôi lên $U$. Một từ theo $a$ và $b$ nâng thành đường đi từ $1$ đọc từ đó, và đường đi này khép kín đúng khi từ đó rút gọn về $1$ (@fig:covr-tree).
 :::
 
 ::: figure fig:covr-tree {fig=g5-covr-tree width=0.95}
@@ -61,7 +61,7 @@ Trong mỗi ví dụ, một nhóm tác động lên một không gian và $p$ l�
 Trong mỗi trường hợp, mỗi điểm $y$ có một lân cận $V$ mà các ảnh $g V$ đôi một rời nhau, chẳng hạn một hình vuông mở cạnh $1$ trong mặt phẳng. Khi đó các ảnh $g V$ là các lá nằm trên $p(V)$.
 
 ::: check chk:covr-examples
-1. Hãy liệt kê ba tạo ảnh của $-1$ qua ánh xạ $z \mapsto z^3$, và phép nâng từ $1$ của vòng $\omega_2$ qua ánh xạ này. Phép nâng đó có phải là một vòng không?
+1. Hãy liệt kê ba nghịch ảnh của $-1$ qua ánh xạ $z \mapsto z^3$, và phép nâng từ $1$ của vòng $\omega_2$ qua ánh xạ này. Phép nâng đó có phải là một vòng không?
 2. Trong @ex:covr-plane-torus, hãy tìm điểm cuối của phép nâng từ $(0, 0)$ của vòng $s \mapsto (\omega_3(s), \omega_{-1}(s))$ của mặt xuyến.
 3. Trong cây của @ex:covr-tree, đường đi của từ rút gọn nào kết thúc tại đỉnh mà đường đi $a b b^{-1} a b$ đi tới?
 :::

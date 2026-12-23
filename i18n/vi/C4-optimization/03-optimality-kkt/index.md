@@ -14,11 +14,11 @@ tại đó $f(x, y) = -x - 2y$ nhỏ nhất. Miền này là một hình tròn b
 Miền @eq:kkt-running, được tô màu, với các đường mức $x + 2y = c$ của hàm mục tiêu cho $c = 0, 2, 4$ và $5$. Đường $c = 4$ chỉ chạm miền tại góc $(2, 1)$. Đường $c = 5$ chạm hình tròn đầy đủ tại $(1, 2)$, nhưng điểm này đã bị cắt bỏ.
 :::
 
-Nếu không có nhát cắt, cực tiểu sẽ nằm tại $(1, 2)$, nơi $-\nabla f = (1, 2)$ hướng theo pháp tuyến ngoài của đường tròn. Đó là quy tắc Lagrange của N2, Chương 9. Tại góc, hai ràng buộc thỏa mãn với dấu bằng, và quy tắc thay đổi. Vectơ $-\nabla f(2, 1) = (1, 2)$ không là bội của một pháp tuyến, mà là một tổ hợp của cả hai pháp tuyến với các trọng số không âm:
+Nếu không có nhát cắt, cực tiểu sẽ nằm tại $(1, 2)$, nơi $-\nabla f = (1, 2)$ hướng theo pháp tuyến hướng ra ngoài của đường tròn. Đó là quy tắc Lagrange của N2, Chương 9. Tại góc, hai ràng buộc thỏa mãn với dấu bằng, và quy tắc thay đổi. Vectơ $-\nabla f(2, 1) = (1, 2)$ không là bội của một pháp tuyến, mà là một tổ hợp của cả hai pháp tuyến với các trọng số không âm:
 $$ (1, 2) = \tfrac14 \, (4, 2) + \tfrac32 \, (0, 1) . $$
 Ở đây $(4, 2)$ là gradient của $x^2 + y^2$ tại $(2, 1)$ và $(0, 1)$ là gradient của $y$. Các trọng số $\frac14$ và $\frac32$ là các nhân tử của hai ràng buộc. Chúng cũng đo giá cả. Nếu nhát cắt dời lên thành $y \le 1 + \varepsilon$, góc mới nằm gần $(2 - \frac{\varepsilon}{2}, 1 + \varepsilon)$, và giá trị nhỏ nhất giảm khoảng $\frac32 \varepsilon$.
 
-Chương này biến hình vẽ thành các định lý. @sec:kkt-problems đặt ra các bài toán và các sự kiện về sự tồn tại của cực tiểu. @sec:kkt-unconstrained nhắc lại các phép thử của N2 khi không có ràng buộc. @sec:kkt-convex-set xét một tập chấp nhận được lồi bằng nón tiếp tuyến và nón pháp tuyến. @sec:kkt-theorem chứng minh định lý của Karush, Kuhn và Tucker, định lý mà N2, Mục 9.5 đã phát biểu và chỉ phác thảo chứng minh, và @sec:kkt-second-order bổ sung các điều kiện bậc hai. @sec:kkt-convex chỉ ra rằng với các bài toán lồi, các điều kiện cũng là đủ, và điều kiện Slater làm cho chúng là cần. @sec:kkt-worked giải bốn bài toán bằng các điều kiện.
+Chương này biến hình vẽ thành các định lý. @sec:kkt-problems đặt ra các bài toán và các sự kiện về sự tồn tại của cực tiểu. @sec:kkt-unconstrained nhắc lại các phép thử của N2 khi không có ràng buộc. @sec:kkt-convex-set xét một tập chấp nhận được lồi bằng nón tiếp xúc và nón pháp tuyến. @sec:kkt-theorem chứng minh định lý của Karush, Kuhn và Tucker, định lý mà N2, Mục 9.5 đã phát biểu và chỉ phác thảo chứng minh, và @sec:kkt-second-order bổ sung các điều kiện bậc hai. @sec:kkt-convex chỉ ra rằng với các bài toán lồi, các điều kiện cũng là đủ, và điều kiện Slater làm cho chúng là cần. @sec:kkt-worked giải bốn bài toán bằng các điều kiện.
 
 Các chương trình nằm trong `examples/C4/kkt/`. Mỗi hình được vẽ bởi một chương trình trong `figs/C4/`, chương trình này kiểm tra các con số của hình.
 
@@ -30,7 +30,7 @@ Sau chương này bạn có thể:
 - kiểm tra một điểm có là cực tiểu khi không có ràng buộc bằng gradient và các trị riêng của ma trận Hesse;
 - viết điều kiện bậc một trên một tập lồi bằng nón pháp tuyến, và dưới dạng một điểm bất động của phép chiếu;
 - kiểm tra một điều kiện chính quy của ràng buộc, viết các điều kiện KKT, và giải chúng theo từng trường hợp của tập tích cực;
-- quyết định bằng nón tới hạn một điểm KKT có là điểm cực tiểu địa phương chặt hay không;
+- quyết định bằng nón tới hạn một điểm KKT có là điểm cực tiểu địa phương ngặt hay không;
 - dùng điều kiện Slater và tính đủ của các điều kiện KKT cho các bài toán lồi;
 - giải bài toán danh mục đầu tư của Markowitz và bài toán rót nước.
 

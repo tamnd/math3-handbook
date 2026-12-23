@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.05pt" height="144.3pt" viewBox="0 0 354.05 144.3">
 <!-- figure s8-drw-join from figs/S8/s8-drw-reading.py, function join; fig:drw-join -->
-<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-join", "source": "figs/S8/s8-drw-reading.py", "function": "join", "labels": ["fig:drw-join"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "(a) Một lưới, trục ngang là hình vuông từ 1 đến 5, trục đứng là que: năm chấm rời nhau ở 4, 7, 10, 13 và 16, không được nối. (b) Một lưới, trục ngang là giờ từ 0 đến 10, trục đứng là cm từ 0 đến 20: các chấm đi từ 20 xuống 0, mỗi giờ thấp đi 2, được nối thành một đường thẳng. Bên cạnh có hai cây nến cao 20 cm và 10 cm, ghi 0 giờ và 5 giờ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

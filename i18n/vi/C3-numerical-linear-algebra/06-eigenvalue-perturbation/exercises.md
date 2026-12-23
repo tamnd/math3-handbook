@@ -49,16 +49,16 @@ Tìm các góc chính tắc và các vectơ chính giữa $\operatorname{span}(e
 :::
 
 ::: exercise exr:ept-kato-temple-2x2 {level=2}
-Cho $A = \operatorname{diag}(1, 3)$ và $x = (\cos \varphi, \sin \varphi)$ với $0 < \varphi < \pi / 4$. Tính $\theta$ và $\lVert r \rVert$, và chứng minh rằng chặn dưới của @eq:ept-kato-temple với $\beta = 3$ bằng đúng 1.
+Cho $A = \operatorname{diag}(1, 3)$ và $x = (\cos \varphi, \sin \varphi)$ với $0 < \varphi < \pi / 4$. Tính $\theta$ và $\lVert r \rVert$, và chứng minh rằng cận dưới của @eq:ept-kato-temple với $\beta = 3$ bằng đúng 1.
 :::
 
 ::: exercise exr:ept-wilkinson {level=2}
-Cho $A$ có các hàng $(1, c)$ và $(0, 2)$ với $c > 0$. Tìm phần tử $e$ ở vị trí $(2, 1)$ làm cho các trị riêng của $A + e \, e_2 e_1^{\mathsf T}$ bằng nhau. So sánh $\lvert e \rvert$ với chặn @eq:ept-wilkinson khi $c = 100$.
+Cho $A$ có các hàng $(1, c)$ và $(0, 2)$ với $c > 0$. Tìm phần tử $e$ ở vị trí $(2, 1)$ làm cho các trị riêng của $A + e \, e_2 e_1^{\mathsf T}$ bằng nhau. So sánh $\lvert e \rvert$ với cận @eq:ept-wilkinson khi $c = 100$.
 :::
 
 ::: exercise exr:ept-henrici-2x2 {level=3}
 1. Đi theo chứng minh của @thm:ept-henrici với $n = 2$, và chứng minh rằng mọi trị riêng của $A + E$ cách một trị riêng của $A$ không quá $\lVert E \rVert + (\nu \lVert E \rVert)^{1/2}$.
-2. Với $J_n$, $\nu = \lVert N \rVert = 1$ và nhiễu loạn ở góc có cỡ $\varepsilon$, so sánh chặn của định lý với $\varepsilon^{1/n}$ khi $\varepsilon \to 0$.
+2. Với $J_n$, $\nu = \lVert N \rVert = 1$ và nhiễu loạn ở góc có cỡ $\varepsilon$, so sánh cận của định lý với $\varepsilon^{1/n}$ khi $\varepsilon \to 0$.
 :::
 
 ::: exercise exr:ept-davis-kahan-residual {level=3}

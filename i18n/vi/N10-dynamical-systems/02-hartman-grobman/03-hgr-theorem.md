@@ -26,7 +26,7 @@ Với mọi $\delta > 0$ có một $r > 0$ có tính chất sau. Cho $\tilde F(x
 ::: proof
 Ở đây ta dùng chuẩn Euclid $\lVert \cdot \rVert_2$. Cho $\eta(r) = \sup \{ \lVert DF(x) \rVert : \lVert x \rVert_2 \le 2r \}$; nó dần tới $0$ khi $r \to 0$ vì $DF$ liên tục và $DF(0) = 0$. Trên quả cầu bán kính $2r$, bất đẳng thức giá trị trung bình cho $\lVert F(x) \rVert_2 \le \eta(r) \lVert x \rVert_2 \le 2r \, \eta(r)$. Theo quy tắc đạo hàm của tích, với $0 < \lVert x \rVert_2 < 2r$,
 $$ \lVert D\tilde F(x) \rVert \le \frac{|\chi'|}{r} \lVert F(x) \rVert_2 + \chi \, \lVert DF(x) \rVert \le \frac{3}{2r} \cdot 2r \, \eta(r) + \eta(r) = 4 \eta(r) , $$
-và $D\tilde F = 0$ bên ngoài. Vậy $\tilde F$ thuộc lớp $C^1$ với $\lVert D\tilde F \rVert \le 4 \eta(r)$ ở mọi nơi, và bất đẳng thức giá trị trung bình cho hằng số Lipschitz $4 \eta(r)$. Chọn $r$ với $4 \eta(r) \le \delta$. Chặn $\lVert \tilde F \rVert_2 \le 2r \eta(r)$ đúng ở mọi nơi.
+và $D\tilde F = 0$ bên ngoài. Vậy $\tilde F$ thuộc lớp $C^1$ với $\lVert D\tilde F \rVert \le 4 \eta(r)$ ở mọi nơi, và bất đẳng thức giá trị trung bình cho hằng số Lipschitz $4 \eta(r)$. Chọn $r$ với $4 \eta(r) \le \delta$. Cận $\lVert \tilde F \rVert_2 \le 2r \eta(r)$ đúng ở mọi nơi.
 :::
 
 Ánh xạ $\tilde f = A + \tilde F$ trùng với $f$ gần $0$ và với $A$ ở xa (@fig:hgr-cutoff). Một chuẩn khác làm thay đổi hằng số Lipschitz nhiều nhất là một hệ số cố định, nên ta có thể đòi hằng số Lipschitz $\delta$ theo chuẩn thích nghi của $A$.

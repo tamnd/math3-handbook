@@ -39,7 +39,7 @@ Với nhiều điểm $W$ là giao của các không gian ứng với từng đi
 Vậy $W \ne 0$ ngay khi $\frac{1}{2}(d + 1)(d + 2) > \sum_i \frac{1}{2}m_i(m_i + 1)$.
 
 ::: pitfall pit:pcrv-dependent (Các điều kiện có thể phụ thuộc lẫn nhau)
-Với nhiều điểm bất đẳng thức có thể là chặt. Lấy các đường conic có điểm kép tại hai điểm $p \ne q$. Phép đếm cho $6$ điều kiện, và $\dim S_2 = 6$. Nhưng $L^2$ là một đường conic như vậy, trong đó $L$ là đường thẳng đi qua $p$ và $q$. Không có đường nào khác: theo @prop:pcrv-lines $L$ là một thành phần, và đường thẳng còn lại cũng đi qua cả hai điểm. Vậy đối chiều là $5$.
+Với nhiều điểm bất đẳng thức có thể là ngặt. Lấy các đường conic có điểm kép tại hai điểm $p \ne q$. Phép đếm cho $6$ điều kiện, và $\dim S_2 = 6$. Nhưng $L^2$ là một đường conic như vậy, trong đó $L$ là đường thẳng đi qua $p$ và $q$. Không có đường nào khác: theo @prop:pcrv-lines $L$ là một thành phần, và đường thẳng còn lại cũng đi qua cả hai điểm. Vậy đối chiều là $5$.
 :::
 
 ::: example ex:pcrv-grid (Các đường bậc ba đi qua chín điểm)

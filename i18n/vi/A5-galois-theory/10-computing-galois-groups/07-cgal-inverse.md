@@ -29,7 +29,7 @@ vì mỗi $(\mathbb{Z}/p_j)^\times$ là cyclic (@prop:fab-field-cyclic). Vì $n_
 2. Với $A = C_2 \times C_2$, lấy $p_1 = 3$ và $p_2 = 5$. Khi đó $G \cong C_2 \times C_4$, và $E$ là trường cố định của các bình phương. Nó là $\mathbb{Q}(\sqrt{-3}, \sqrt 5)$, vì $\sqrt{-3} \in \mathbb{Q}(\zeta_3)$ và $\sqrt 5 \in \mathbb{Q}(\zeta_5)$ theo @prop:cycl-quadratic-subfield.
 :::
 
-Định lý Kronecker-Weber (@thm:cycl-kronecker-weber) bổ sung chiều ngược lại: mọi mở rộng abel của $\mathbb{Q}$ nằm trong một trường chia đường tròn. Vậy mọi mở rộng abel của $\mathbb{Q}$ nằm trong một trường chia đường tròn nào đó, dù không phải lúc nào cũng nằm trong một trong các trường $\mathbb{Q}(\zeta_m)$ với $m$ lẻ và không chứa bình phương mà chứng minh dùng; chẳng hạn $\mathbb{Q}(i)$ thì không.
+Định lý Kronecker-Weber (@thm:cycl-kronecker-weber) bổ sung chiều ngược lại: mọi mở rộng abel của $\mathbb{Q}$ nằm trong một trường chia đường tròn. Vậy mọi mở rộng abel của $\mathbb{Q}$ nằm trong một trường chia đường tròn nào đó, dù không phải lúc nào cũng nằm trong một trong các trường $\mathbb{Q}(\zeta_m)$ với $m$ lẻ và không có ước chính phương mà chứng minh dùng; chẳng hạn $\mathbb{Q}(i)$ thì không.
 
 ## Ngoài các nhóm abel
 

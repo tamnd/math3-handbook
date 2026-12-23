@@ -11,7 +11,7 @@ Cho $p = \ln n / n$. Chứng minh rằng trung bình của số đỉnh cô lậ
 :::
 
 ::: exercise exr:gnp-pendant-triangle {level=1}
-Cho $H$ là một tam giác cùng với một cạnh nữa nối một đỉnh của tam giác với một đỉnh mới. Hãy tính $d(H)$ và $m(H)$. Đồ thị $H$ có cân bằng không? Nó có cân bằng chặt không? Ngưỡng xuất hiện của $H$ là gì?
+Cho $H$ là một tam giác cùng với một cạnh nữa nối một đỉnh của tam giác với một đỉnh mới. Hãy tính $d(H)$ và $m(H)$. Đồ thị $H$ có cân bằng không? Nó có cân bằng ngặt không? Ngưỡng xuất hiện của $H$ là gì?
 :::
 
 ::: exercise exr:gnp-beta-two {level=1}

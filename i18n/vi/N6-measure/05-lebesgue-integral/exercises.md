@@ -25,12 +25,12 @@ Cho $\sum_{i=1}^k a_i \mathbf{1}_{A_i} = \sum_{j=1}^l b_j \mathbf{1}_{B_j}$, tro
 ::: exercise exr:lint-markov-square {level=2}
 Cho $f(x) = x^2$ trên $[0, 2]$ với độ đo Lebesgue.
 
-1. So sánh chặn của @prop:lint-markov với giá trị chính xác của $m\{f \ge t\}$ khi $t = 1$ và $t = 3$.
+1. So sánh cận của @prop:lint-markov với giá trị chính xác của $m\{f \ge t\}$ khi $t = 1$ và $t = 3$.
 2. Cho $g \ge 0$ đo được với $\int g \, d\mu < \infty$, và cho $t > 0$. Chứng minh rằng bất đẳng thức Markov cho $g$ trở thành đẳng thức đúng khi $g \in \{0, t\}$ hầu khắp nơi.
 :::
 
 ::: exercise exr:lint-inverse-sqrt {level=2}
-Cho $s_n$ là các hàm bậc thang của @ex:leb-unbounded trong N3, tăng tới $f(x) = x^{-1/2}$ trên $(0, 1]$. Chứng minh rằng các $s_n$ là hàm đơn giản, và dùng @thm:lint-simple-increasing cùng các chặn $2\sqrt{N + 1} - 2 \le \sum_{k=1}^N k^{-1/2} \le 2\sqrt{N} - 1$ để chứng minh $\int_{(0, 1]} f \, dm = 2$.
+Cho $s_n$ là các hàm bậc thang của @ex:leb-unbounded trong N3, tăng tới $f(x) = x^{-1/2}$ trên $(0, 1]$. Chứng minh rằng các $s_n$ là hàm đơn giản, và dùng @thm:lint-simple-increasing cùng các cận $2\sqrt{N + 1} - 2 \le \sum_{k=1}^N k^{-1/2} \le 2\sqrt{N} - 1$ để chứng minh $\int_{(0, 1]} f \, dm = 2$.
 :::
 
 ::: exercise exr:lint-dirichlet {level=2}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="71.73pt" viewBox="0 0 369.77 71.73">
 <!-- figure s3-tab-coins from figs/S3/s3-tab-coins.py, function coins; fig:tab-coins -->
-<metadata id="m3-figure">{"name": "s3-tab-coins", "source": "figs/S3/s3-tab-coins.py", "function": "coins", "labels": ["fig:tab-coins"], "sha256": "b747a28af02cfd11ef26257311c50e2538b5ee52ac5e23d230d20610f672c0b4"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-coins", "source": "figs/S3/s3-tab-coins.py", "function": "coins", "labels": ["fig:tab-coins"], "sha256": "8937c26ba6774545feef4405ce5d2c2ecd48dfc43981e4adc752ed667d5771f5", "alt": "Three groups of coins, each coin marked with its value. (a) 7 coins of 2, in a row of 4 over a row of 3. (b) 5 coins of 5, a little bigger, in a row of 4 with 1 under it. (c) 4 coins of 10, the biggest, in one row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -45,7 +45,7 @@
 <path clip-rule="nonzero" d="M 0.58 25 L 27 25 L 27 53 L 0.58 53 Z M 0.58 25 "/>
 </clipPath>
 <clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 330 2 L 368.96 2 L 368.96 51 L 330 51 Z M 330 2 "/>
+<path clip-rule="nonzero" d="M 330 3 L 368.96 3 L 368.96 51 L 330 51 Z M 330 3 "/>
 </clipPath>
 <clipPath id="clip-5">
 <path clip-rule="nonzero" d="M 339 12 L 368.96 12 L 368.96 42 L 339 42 Z M 339 12 "/>

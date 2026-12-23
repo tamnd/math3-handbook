@@ -38,7 +38,12 @@ WORDS = ["the system", "column 1 cleared", "echelon form"]
 VIEW = (-110, 34)
 
 
-@figure("a1-elimination-steps", size=(FULL, 2.2), panels=3, view=VIEW)
+ALT = ("Three boxes with small axes, each with three planes through one dot, one tinted and two grey. (a) The "
+       "planes at different slants. (b) column 1 cleared: the grey planes run along the x direction, one nearly "
+       "upright, one nearly flat. (c) echelon form: the upright one has turned level.")
+
+
+@figure("a1-elimination-steps", size=(FULL, 2.2), panels=3, view=VIEW, alt=ALT)
 def elimination_steps(*panels):
     lo = [a - HALF for a in CENTER]
     for c, rows, words in zip(panels, STAGES, WORDS, strict=True):

@@ -20,7 +20,7 @@ Sau chương này, bạn có thể:
 
 - tìm một đồ thị phụ thuộc của các biến cố từ các biến mà các biến cố phụ thuộc vào;
 - chứng minh bổ đề địa phương dạng tổng quát và dạng đối xứng;
-- tô màu các siêu đồ thị và thỏa mãn các công thức $k$-SAT trong đó mỗi cạnh hay mỗi mệnh đề chỉ gặp ít cạnh hay mệnh đề khác;
+- tô màu các siêu đồ thị và thỏa mãn các công thức $k$-SAT trong đó mỗi cạnh hay mỗi mệnh đề tuyển chỉ gặp ít cạnh hay mệnh đề tuyển khác;
 - cải thiện các cận dưới cho $R(k, k)$, cho $R(3, k)$ và cho các số van der Waerden;
 - tìm các cách tô màu theo danh sách của đồ thị và các chu trình chẵn trong đồ thị có hướng;
 - chạy thuật toán lấy mẫu lại và chặn số bước trung bình của nó.

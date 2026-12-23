@@ -38,7 +38,12 @@ def foot(p, a, b):
     return a + float((p - a) @ d) / float(d @ d) * d
 
 
-@figure("s16-iso-opening", size=(4.2, 2.0))
+ALT_ISO_OPENING = ("A horizontal line r, labelled railway, with S on it. A is above to the left, B above to the "
+                   "right and lower. SA and SB carry one tick each. A dashed line crosses the railway at S, rising "
+                   "between A and B.")
+
+
+@figure("s16-iso-opening", size=(4.2, 2.0), alt=ALT_ISO_OPENING)
 def opening(c):
     Ta, Tb = A((0.8, 1.6)), A((3.0, 0.9))
     M = (Ta + Tb) / 2
@@ -59,7 +64,12 @@ def opening(c):
     c.text((3.4, -0.3), "railway", size="small")
 
 
-@figure("s16-iso-converse", size=(3.7, 1.8), panels=2)
+ALT_ISO_CONVERSE = ("The same triangle drawn twice, A at the top. (a) triangle ABC: B at the bottom left, C at the "
+                    "bottom right. (b) triangle ACB: C at the bottom left, B at the bottom right. In both, matching "
+                    "arcs mark the two base angles.")
+
+
+@figure("s16-iso-converse", size=(3.7, 1.8), panels=2, alt=ALT_ISO_CONVERSE)
 def converse(a, b):
     P, L, R = A((0, 1.6)), A((-1.0, 0)), A((1.0, 0))
     assert abs(ang(L, P, R) - ang(R, P, L)) < 1e-9 and abs(dist(P, L) - dist(P, R)) < 1e-12
@@ -74,7 +84,12 @@ def converse(a, b):
     b.caption = r"$\triangle ACB$"
 
 
-@figure("s16-iso-larger-side", size=(2.65, 1.8))
+ALT_ISO_LARGER_SIDE = ("Triangle ABC: A at the top left, B at the bottom left, C at the bottom right. D is on AC, "
+                       "near C; AB and AD carry one tick each. A dashed segment BD. Matching arcs mark angle ABD "
+                       "and angle ADB; another arc marks the angle at C.")
+
+
+@figure("s16-iso-larger-side", size=(2.65, 1.8), alt=ALT_ISO_LARGER_SIDE)
 def larger_side(c):
     Pa, Pb, Pc = A((0, 1.6)), A((-0.6, 0)), A((2.4, 0))
     ab, ac = dist(Pa, Pb), dist(Pa, Pc)
@@ -94,7 +109,12 @@ def larger_side(c):
     c.point(D, "D", pos="above right")
 
 
-@figure("s16-iso-triangle-inequality", size=(3.2, 1.9))
+ALT_ISO_TRIANGLE_INEQUALITY = ("Triangle ABC: A at the bottom left, C at the bottom right, B above, nearer C. A "
+                               "dashed segment extends AB past B to D at the top right. BD and BC carry one tick "
+                               "each. Segment CD; matching arcs mark angle BDC and angle BCD.")
+
+
+@figure("s16-iso-triangle-inequality", size=(3.2, 1.9), alt=ALT_ISO_TRIANGLE_INEQUALITY)
 def triangle_inequality(c):
     Pa, Pb, Pc = A((0, 0)), A((1.6, 0.8)), A((2.8, 0))
     bc = dist(Pb, Pc)
@@ -114,7 +134,11 @@ def triangle_inequality(c):
     c.point(D, "D", pos="above")
 
 
-@figure("s16-iso-shortest", size=(2.9, 1.8))
+ALT_ISO_SHORTEST = ("A horizontal line l with P above it. A vertical segment goes down from P to F on l, with a "
+                    "right-angle mark at F. Q is on l, to the right of F, and a slanting segment joins P to Q.")
+
+
+@figure("s16-iso-shortest", size=(2.9, 1.8), alt=ALT_ISO_SHORTEST)
 def shortest(c):
     P, F, Q = A((1.0, 1.5)), A((1.0, 0)), A((2.6, 0))
     assert dist(P, Q) > dist(P, F)
@@ -128,7 +152,12 @@ def shortest(c):
     c.point(Q, "Q", pos="below")
 
 
-@figure("s16-iso-rhs", size=(4.5, 1.8), panels=2)
+ALT_ISO_RHS = ("(a) Right triangle ABC: A at the top, the right angle at C at the bottom left, B at the bottom "
+               "right; AC has two ticks, AB one. (b) Right triangle DEF the same way round: DF has two ticks, DE "
+               "one. G is left of F on the line EF; dashed segments GF and GD, with one tick on GD.")
+
+
+@figure("s16-iso-rhs", size=(4.5, 1.8), panels=2, alt=ALT_ISO_RHS)
 def rhs(a, b):
     C, Aa, B = A((0, 0)), A((0, 1.4)), A((1.0, 0))
     a.polygon([Aa, B, C])
@@ -156,7 +185,12 @@ def rhs(a, b):
     b.caption = r"$\triangle DEF$ and $G$"
 
 
-@figure("s16-iso-perp-bisector", size=(3.2, 2.2))
+ALT_ISO_PERP_BISECTOR = ("A horizontal segment AB with M in the middle; AM and MB carry one tick each. A vertical "
+                         "line m passes through M, with a right-angle mark. P is on m, above M. PA and PB carry two "
+                         "ticks each.")
+
+
+@figure("s16-iso-perp-bisector", size=(3.2, 2.2), alt=ALT_ISO_PERP_BISECTOR)
 def perp_bisector(c):
     Pa, Pb, M, P = A((-1.2, 0)), A((1.2, 0)), A((0, 0)), A((0, 1.5))
     assert abs(dist(P, Pa) - dist(P, Pb)) < 1e-12
@@ -176,7 +210,12 @@ def perp_bisector(c):
     c.point(P, "P", pos="above left")
 
 
-@figure("s16-iso-angle-bisector", size=(3.2, 2.0))
+ALT_ISO_ANGLE_BISECTOR = ("An angle at O, bottom left, between ray OA to the right and ray OB up to the right. Ray "
+                          "OD runs between them, with matching arcs on its two sides at O. From P on OD, segments "
+                          "go to F on OA and G on OB, each with one tick and a right-angle mark.")
+
+
+@figure("s16-iso-angle-bisector", size=(3.2, 2.0), alt=ALT_ISO_ANGLE_BISECTOR)
 def angle_bisector(c):
     O = A((0, 0))
     Ta, Tb, Td = ray(O, 0, 3.0), ray(O, 56, 2.6), ray(O, 28, 3.0)

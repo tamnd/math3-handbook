@@ -19,7 +19,7 @@ Hãy tính $\Delta$ cho $y^2 = x^3 + 8$. Tại những số nguyên tố nào ph
 :::
 
 ::: exercise exr:tors-lean-bound {level=1 lean=true}
-Với $y^2 = x^3 + 1$, chặn của @thm:tors-nagell-lutz là $y^2 \mid 4 \cdot 0^3 + 27 \cdot 1^2$. Trong Lean, hãy chứng minh $3^2 \mid 4 \cdot 0^3 + 27 \cdot 1^2$ trên $\mathbb{N}$ và trên $\mathbb{Z}$ bằng `decide`. Sau đó hãy chứng minh, cũng bằng `decide`, rằng các $y$ với $0 < y \leq 27$ và $y^2 \mid 27$ đúng là 1 và 3.
+Với $y^2 = x^3 + 1$, cận của @thm:tors-nagell-lutz là $y^2 \mid 4 \cdot 0^3 + 27 \cdot 1^2$. Trong Lean, hãy chứng minh $3^2 \mid 4 \cdot 0^3 + 27 \cdot 1^2$ trên $\mathbb{N}$ và trên $\mathbb{Z}$ bằng `decide`. Sau đó hãy chứng minh, cũng bằng `decide`, rằng các $y$ với $0 < y \leq 27$ và $y^2 \mid 27$ đúng là 1 và 3.
 :::
 
 ::: exercise exr:tors-x3-minus-2 {level=2}
@@ -35,7 +35,7 @@ Cho $K$ là một trường trong đó $2 \neq 0$ và $3 \neq 0$, và $E : y^2 =
 :::
 
 ::: exercise exr:tors-37a {level=2}
-Hãy tìm nhóm con xoắn của 37a, $y^2 + y = x^3 - x$. (a) Hãy dùng dạng rút gọn $Y^2 = X^3 - 16X + 16$ của nó và @thm:tors-reduction-injective tại $p = 3, 5, 7$. (b) Vì sao (a) không thể dùng $p = 2$, dù 37a có rút gọn tốt tại 2? (c) Hãy làm lại chặn với dạng của định lý cho các phương trình dạng đầy đủ đã được trích dẫn, tại $p = 2$ và $p = 3$.
+Hãy tìm nhóm con xoắn của 37a, $y^2 + y = x^3 - x$. (a) Hãy dùng dạng rút gọn $Y^2 = X^3 - 16X + 16$ của nó và @thm:tors-reduction-injective tại $p = 3, 5, 7$. (b) Vì sao (a) không thể dùng $p = 2$, dù 37a có rút gọn tốt tại 2? (c) Hãy làm lại cận với dạng của định lý cho các phương trình dạng đầy đủ đã được trích dẫn, tại $p = 2$ và $p = 3$.
 :::
 
 ::: exercise exr:tors-x3-plus-4x {level=2}

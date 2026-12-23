@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s2kit import check, columns
 
 
-@figure("s2-col-sub-steps", size=(FULL * 0.85, 2.4), panels=3)
+ALT = ("724 minus 358 in columns, three times side by side, with one column tinted each time. (a) Ones tinted: the "
+       "2 is crossed out to 1 and the 4 to 14, and the answer shows 6. (b) Tens tinted: the 7 is crossed out to 6 "
+       "and the tens now show 11, and the answer shows 66. (c) Hundreds tinted: the full answer 366.")
+
+
+@figure("s2-col-sub-steps", size=(FULL * 0.85, 2.4), panels=3, alt=ALT)
 def steps(a, b, c):
     for p in (a, b, c):
         kid(p)

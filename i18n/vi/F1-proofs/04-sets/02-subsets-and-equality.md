@@ -54,7 +54,7 @@ Các ký hiệu $\in$ và $\subseteq$ là khác nhau, và nhầm lẫn giữa ch
 
 ## Sự bằng nhau của các tập hợp
 
-Một tập hợp được xác định bởi các phần tử của nó và không bởi điều gì khác. Đây là quy tắc đầu tiên của lý thuyết tập hợp, và ta lấy nó làm nghĩa của sự bằng nhau. Hai tập hợp $A$ và $B$ bằng nhau khi chúng có cùng các phần tử, nghĩa là khi $x \in A \iff x \in B$ với mọi $x$. Quy tắc này là tiên đề mở rộng. Nó nói rằng một tập hợp chỉ phụ thuộc vào ngoại diên của nó, tức là các đối tượng mà nó chứa, chứ không phụ thuộc vào những lời mô tả nó. Vậy $\{x \in \mathbb{R} \mid x^2 - 5x + 6 = 0\}$ và $\{2, 3\}$ là cùng một tập hợp, dù ta đã mô tả chúng theo những cách khác nhau.
+Một tập hợp được xác định bởi các phần tử của nó và không bởi điều gì khác. Đây là quy tắc đầu tiên của lý thuyết tập hợp, và ta lấy nó làm nghĩa của sự bằng nhau. Hai tập hợp $A$ và $B$ bằng nhau khi chúng có cùng các phần tử, nghĩa là khi $x \in A \iff x \in B$ với mọi $x$. Quy tắc này là tiên đề ngoại diên. Nó nói rằng một tập hợp chỉ phụ thuộc vào ngoại diên của nó, tức là các đối tượng mà nó chứa, chứ không phụ thuộc vào những lời mô tả nó. Vậy $\{x \in \mathbb{R} \mid x^2 - 5x + 6 = 0\}$ và $\{2, 3\}$ là cùng một tập hợp, dù ta đã mô tả chúng theo những cách khác nhau.
 
 ::: proposition prop:extensionality (Bằng nhau qua hai bao hàm)
 Với các tập hợp $A$ và $B$, $A = B$ khi và chỉ khi $A \subseteq B$ và $B \subseteq A$.

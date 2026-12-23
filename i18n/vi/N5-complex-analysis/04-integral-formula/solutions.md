@@ -127,7 +127,7 @@ không phụ thuộc vào $n$. Với $r = 0.5$, $q \approx 0.809$ và $q^{64} \a
 :::
 
 ::: solution exr:cif-lean
-Bổ đề `Differentiable.apply_eq_apply_of_bounded` là định lý Liouville trong Mathlib: một hàm khả vi trên $\mathbb{C}$ có tập giá trị bị chặn nhận cùng một giá trị tại hai điểm bất kỳ. Chặn trên tập giá trị đến từ `isBounded_iff_forall_norm_le`. Định lý cơ bản của đại số là `Complex.exists_root`. Mã đã được kiểm tra bằng Lean và Mathlib.
+Bổ đề `Differentiable.apply_eq_apply_of_bounded` là định lý Liouville trong Mathlib: một hàm khả vi trên $\mathbb{C}$ có tập giá trị bị chặn nhận cùng một giá trị tại hai điểm bất kỳ. Cận cho tập giá trị đến từ `isBounded_iff_forall_norm_le`. Định lý cơ bản của đại số là `Complex.exists_root`. Mã đã được kiểm tra bằng Lean và Mathlib.
 
 ```lean
 import Mathlib

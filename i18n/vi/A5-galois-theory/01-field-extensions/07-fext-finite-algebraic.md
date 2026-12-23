@@ -73,7 +73,7 @@ $$ [L : K] \le \prod_{i=1}^r \deg m_{\alpha_i, K} . $$
 :::
 
 ::: proof
-Nếu $L/K$ hữu hạn, một cơ sở $\alpha_1, \dots, \alpha_r$ sinh ra $L$, và các phần tử của nó là đại số theo @thm:fext-finite-algebraic. Ngược lại, đặt $K_0 = K$ và $K_i = K_{i-1}(\alpha_i)$, sao cho $K_r = L$ theo @prop:fext-adjoin-quotients. Phần tử $\alpha_i$ là một nghiệm của $m_{\alpha_i, K}$, một đa thức có hệ số trong $K \subseteq K_{i-1}$. Vậy đa thức tối tiểu của nó trên $K_{i-1}$ chia hết $m_{\alpha_i, K}$, và $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ theo @thm:fext-degree-minpoly. Công thức tháp nhân các chặn này với nhau.
+Nếu $L/K$ hữu hạn, một cơ sở $\alpha_1, \dots, \alpha_r$ sinh ra $L$, và các phần tử của nó là đại số theo @thm:fext-finite-algebraic. Ngược lại, đặt $K_0 = K$ và $K_i = K_{i-1}(\alpha_i)$, sao cho $K_r = L$ theo @prop:fext-adjoin-quotients. Phần tử $\alpha_i$ là một nghiệm của $m_{\alpha_i, K}$, một đa thức có hệ số trong $K \subseteq K_{i-1}$. Vậy đa thức tối tiểu của nó trên $K_{i-1}$ chia hết $m_{\alpha_i, K}$, và $[K_i : K_{i-1}] \le \deg m_{\alpha_i, K}$ theo @thm:fext-degree-minpoly. Công thức tháp nhân các cận này với nhau.
 :::
 
 ## Các phần tử đại số tạo thành một trường
@@ -86,7 +86,7 @@ Cho $L/K$ là một mở rộng. Các phần tử của $L$ đại số trên $K
 Trường $K(\alpha, \beta)$ hữu hạn trên $K$ với bậc không quá $de$, theo @prop:fext-finite-generated. Nó chứa bốn phần tử trên, và chúng là đại số với bậc không quá $de$ theo @thm:fext-finite-algebraic. Các phần tử của $K$ là đại số, nên tập này chứa $K$, và nó đóng với các phép toán trường.
 :::
 
-Định lý không nói đa thức của $\alpha + \beta$ là gì. Nó chỉ nói rằng có một đa thức như vậy, với bậc không quá $de$. Để tìm nó, hãy chạy @alg:fext-minpoly trong $K(\alpha, \beta)$, với cơ sở gồm các tích $\alpha^i\beta^j$; đó là cách `numfield` tìm ra đa thức bậc sáu của $\sqrt 2 + \sqrt[3]{3}$ (@exr:fext-sqrt2-cbrt3-minpoly). Chặn $de$ có thể là chặt: $\sqrt 2 + (-\sqrt 2) = 0$ có bậc 1.
+Định lý không nói đa thức của $\alpha + \beta$ là gì. Nó chỉ nói rằng có một đa thức như vậy, với bậc không quá $de$. Để tìm nó, hãy chạy @alg:fext-minpoly trong $K(\alpha, \beta)$, với cơ sở gồm các tích $\alpha^i\beta^j$; đó là cách `numfield` tìm ra đa thức bậc sáu của $\sqrt 2 + \sqrt[3]{3}$ (@exr:fext-sqrt2-cbrt3-minpoly). Cận $de$ có thể là ngặt: $\sqrt 2 + (-\sqrt 2) = 0$ có bậc 1.
 
 ::: example ex:fext-algebraic-numbers (Trường các số đại số)
 Lấy $L = \mathbb{C}$ và $K = \mathbb{Q}$. Theo @thm:fext-algebraic-subfield, các [[algebraic-number|số đại số]] tạo thành một trường con của $\mathbb{C}$, ký hiệu là $\overline{\mathbb{Q}}$. Nó chứa $\sqrt 2$, $i$, $\omega$ và $\sqrt[3]{2}$, nên nó chứa mọi số dựng từ các số này bằng bốn phép toán, chẳng hạn $(1 + \sqrt[3]{2})/(i - \sqrt 2)$. @fig:fext-algebraic-numbers cho thấy các nghiệm của một số đa thức hệ số nguyên có bậc nhỏ, một phần nhỏ của $\overline{\mathbb{Q}}$. Chương 11 chứng minh rằng $\overline{\mathbb{Q}}$ đóng đại số.

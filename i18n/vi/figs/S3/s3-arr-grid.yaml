@@ -1,2 +1,4 @@
 # The labels of figs/S3/s3-arr-grid.py in Vietnamese.
 '(c)~chocolate': '(c)~sô-cô-la'
+alt:
+  s3-arr-grid: Ba khối ô vuông đặt cạnh nhau. (a) Một khối nằm ngang, 2 hàng, mỗi hàng 5 ô. (b) Một khối đứng, 4 hàng, mỗi hàng 3 ô. (c) Một thanh sô-cô-la màu sẫm, 3 hàng, mỗi hàng 6 miếng, mỗi miếng có một ô vuông nhỏ nổi lên.

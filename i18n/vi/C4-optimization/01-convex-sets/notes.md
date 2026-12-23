@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Tập lồi trở thành một chủ đề riêng với H. Minkowski. Hình học các số của ông [@minkowski1896] nghiên cứu các điểm của một lưới trong một vật thể lồi có tâm, và nhận ra rằng mỗi vật thể như vậy là quả cầu đơn vị của một chuẩn. H. Weyl chứng minh năm 1935 rằng một nón hữu hạn sinh là một nón đa diện, nửa sau của @prop:cvxs-minkowski-weyl-bounded [@weyl1935].
+Tập lồi trở thành một chủ đề riêng với H. Minkowski. Hình học các số của ông [@minkowski1896] nghiên cứu các điểm của một dàn trong một vật thể lồi có tâm, và nhận ra rằng mỗi vật thể như vậy là quả cầu đơn vị của một chuẩn. H. Weyl chứng minh năm 1935 rằng một nón hữu hạn sinh là một nón đa diện, nửa sau của @prop:cvxs-minkowski-weyl-bounded [@weyl1935].
 
 C. Carathéodory chứng minh định lý của ông trong một bài báo về chuỗi lũy thừa, để mô tả tập các hệ số có thể có của chúng [@caratheodory1907]. E. Helly tìm ra định lý của ông về các điểm chung của các tập lồi năm 1913, nhưng J. Radon công bố trước [@radon1921], và ghi chú của chính Helly theo sau [@helly1923].
 

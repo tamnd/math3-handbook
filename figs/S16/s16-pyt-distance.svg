@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.69pt" height="140.67pt" viewBox="0 0 162.69 140.67">
 <!-- figure s16-pyt-distance from figs/S16/s16-pyt-uses.py, function distance; fig:pyt-distance -->
-<metadata id="m3-figure">{"name": "s16-pyt-distance", "source": "figs/S16/s16-pyt-uses.py", "function": "distance", "labels": ["fig:pyt-distance"], "sha256": "3049557248572b21c631d8a92ae3b4d8d4c1ba30507de83d2e806263105aa355"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-distance", "source": "figs/S16/s16-pyt-uses.py", "function": "distance", "labels": ["fig:pyt-distance"], "sha256": "c3e314c27c9e46687e2b8f115e9d02453470348368b2977621244ff797ade7c5", "alt": "Axes x and y. P(x1, y1) is at the lower left, R(x2, y1) to its right, Q(x2, y2) straight above R. Right triangle PRQ has a right-angle mark at R; PR is labelled absolute value of x2 minus x1, RQ absolute value of y2 minus y1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -42,7 +42,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 139 126 L 157 126 L 157 140.34 L 139 140.34 Z M 139 126 "/>
+<path clip-rule="nonzero" d="M 140 126 L 157 126 L 157 140.34 L 140 140.34 Z M 140 126 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 0.04 6 L 14 6 L 14 24 L 0.04 24 Z M 0.04 6 "/>

@@ -86,13 +86,13 @@ Kế hoạch chứng minh gồm ba bước, và @exr:ipm-short-step-proof yêu c
 Cận này tăng như $\sqrt n$, và mỗi bước tốn một hệ tuyến tính. @fig:ipm-short-step cho thấy một lần chạy trên một bài toán với $n = 2$, trong mặt phẳng của các tích $x_j s_j$.
 
 ::: figure fig:ipm-short-step {fig=c4-ipm-short-step width=0.75}
-Phương pháp bước ngắn trên bài toán "cực tiểu hóa $x_1 + 2 x_2$ với ràng buộc $x_1 + x_2 = 1$, $x \ge 0$", từ $x = (\frac12, \frac12)$, $y = -1$, $s = (2, 3)$. Mỗi điểm là cặp tích $(x_1 s_1, x_2 s_2)$, trên các trục logarit. Đường chéo nét đứt là đường trung tâm, và dải tô màu là $\mathcal{N}_2(0.4)$. Phương pháp đi $22$ bước để tới $\mu < 10^{-3}$, và sau bước đầu tiên các điểm nằm gần đường chéo.
+Phương pháp bước ngắn trên bài toán "cực tiểu hóa $x_1 + 2 x_2$ với ràng buộc $x_1 + x_2 = 1$, $x \ge 0$", từ $x = (\frac12, \frac12)$, $y = -1$, $s = (2, 3)$. Mỗi điểm là cặp tích $(x_1 s_1, x_2 s_2)$, trên các trục lôgarit. Đường chéo nét đứt là đường trung tâm, và dải tô màu là $\mathcal{N}_2(0.4)$. Phương pháp đi $22$ bước để tới $\mu < 10^{-3}$, và sau bước đầu tiên các điểm nằm gần đường chéo.
 :::
 
 Trong thực hành, sự bảo đảm này chậm. Với $\sigma = 1 - 0.4/\sqrt n$, mỗi bước giảm $\mu$ bởi một hệ số nhỏ. Lấy bài toán khẩu phần của Chương 5 ở dạng chuẩn, với $n = 5$. Phương pháp bắt đầu tại điểm của đường trung tâm với $\mu = 1$ và đi $94$ bước để tới $\mu < 10^{-8}$, so với cận $103$ của định lý (`TestShortStep`). @fig:ipm-gap so sánh lần chạy này với phương pháp của mục sau, phương pháp này đi $6$ bước.
 
 ::: figure fig:ipm-gap {fig=c4-ipm-gap width=0.8}
-Độ đo đối ngẫu $\mu_k$ theo bước $k$ trên bài toán khẩu phần, trên thang logarit. Đường thứ nhất là phương pháp bước ngắn từ điểm trung tâm với $\mu = 1$, một đường thẳng có độ dốc $\log \sigma$ với $\sigma = 0.821$. Các điểm được đánh dấu là phương pháp Mehrotra của @sec:ipm-primal-dual từ $x = s = e$, $y = 0$, phương pháp này đạt $\mu \approx 4.9 \cdot 10^{-11}$ trong $6$ bước.
+Độ đo đối ngẫu $\mu_k$ theo bước $k$ trên bài toán khẩu phần, trên thang lôgarit. Đường thứ nhất là phương pháp bước ngắn từ điểm trung tâm với $\mu = 1$, một đường thẳng có độ dốc $\log \sigma$ với $\sigma = 0.821$. Các điểm được đánh dấu là phương pháp Mehrotra của @sec:ipm-primal-dual từ $x = s = e$, $y = 0$, phương pháp này đạt $\mu \approx 4.9 \cdot 10^{-11}$ trong $6$ bước.
 :::
 
 ::: check chk:ipm-path-following

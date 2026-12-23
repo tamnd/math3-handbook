@@ -54,7 +54,7 @@ Chia cho $[k]_q! \, [n - k]_q!$, đa thức này khác đa thức không.
 Định lý trả lời phần đầu của @exr:pst-maj-q-binomial. Phần thứ hai nói rằng chỉ số chính có cùng đa thức trên $W(n, k)$, nên các hệ số nhị thức Gauss cũng là Mahon trên các từ.
 
 ::: proposition prop:qan-polynomial (Các nhị thức Gauss là đa thức)
-Với $0 \le k \le n$, $\binom{n}{k}_q$ là một đa thức theo $q$ có bậc $k (n - k)$. Các hệ số của nó là số nguyên không âm, số hạng tự do và hệ số cao nhất của nó bằng 1, và hệ số của $q^i$ là số từ trong $W(n, k)$ có $i$ nghịch thế.
+Với $0 \le k \le n$, $\binom{n}{k}_q$ là một đa thức theo $q$ có bậc $k (n - k)$. Các hệ số của nó là số nguyên không âm, hạng tử tự do và hệ số cao nhất của nó bằng 1, và hệ số của $q^i$ là số từ trong $W(n, k)$ có $i$ nghịch thế.
 :::
 
 ::: proof

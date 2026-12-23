@@ -8,7 +8,12 @@ from mhb.figlib.school import kid
 from s3kit import LIGHT, check, line_with_ticks, mark
 
 
-@figure("s3-bts-line", size=(FULL, 1.1))
+ALT = ("A number line from 0 to 120 with a tick at each ten and the numbers 0, 20, 40 and so on up to 120. Above 80 "
+       "is written 4 times 20, and above 120, 4 times 30. The part from 80 to 120 is shaded, and a coloured mark at "
+       "92 is labelled 92.")
+
+
+@figure("s3-bts-line", size=(FULL, 1.1), alt=ALT)
 def line(c):
     kid(c, "normalsize")
     X = line_with_ticks(c, 0, 120, 0.1, 10, every=2)

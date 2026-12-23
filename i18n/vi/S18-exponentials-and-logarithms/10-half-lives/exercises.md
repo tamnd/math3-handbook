@@ -71,7 +71,7 @@ Trên một đồ thị nửa lôgarit, đường thẳng của một đại lư
 :::
 
 ::: exercise exr:hlf-seventy-two {level=3}
-Chứng minh rằng thời gian nhân đôi $T$ với $p$ % khác $\frac{72}{p}$ chưa đến $\ln 2$ khi $p \ge 4$. Với những $p$ nào thì ước lượng $\frac{69.3}{p} + 0.35$ nằm giữa hai chặn của @thm:hlf-seventy-bounds?
+Chứng minh rằng thời gian nhân đôi $T$ với $p$ % khác $\frac{72}{p}$ chưa đến $\ln 2$ khi $p \ge 4$. Với những $p$ nào thì ước lượng $\frac{69.3}{p} + 0.35$ nằm giữa hai cận của @thm:hlf-seventy-bounds?
 :::
 
 ::: exercise exr:hlf-uranium {level=3}

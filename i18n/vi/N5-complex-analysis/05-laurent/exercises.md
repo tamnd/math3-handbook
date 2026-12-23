@@ -12,7 +12,7 @@ reviewed_by: ""
 :::
 
 ::: exercise exr:laur-types {level=1}
-Phân loại điểm bất thường, và cho giá trị của hàm mở rộng khi nó bỏ được.
+Phân loại điểm kỳ dị, và cho giá trị của hàm mở rộng khi nó bỏ được.
 
 1. $\frac{z^2 - 1}{z - 1}$ tại $1$, và $\frac{\sin z}{z^2}$ tại $0$.
 2. $z^2 \sin \frac1z$ và $\cos \frac1z$ tại $0$.
@@ -50,14 +50,14 @@ Dùng chuỗi Laurent và @eq:laur-coefficients với $n = -1$ để tính các 
 :::
 
 ::: exercise exr:laur-tan-cot {level=2}
-1. Chứng tỏ rằng các điểm bất thường của $\cot z$ là các cực điểm đơn tại các điểm $k\pi$, với $c_{-1} = 1$.
-2. Chứng tỏ rằng các điểm bất thường của $\tan z$ là các cực điểm đơn tại các điểm $\frac{\pi}{2} + k\pi$, với $c_{-1} = -1$.
+1. Chứng tỏ rằng các điểm kỳ dị của $\cot z$ là các cực điểm đơn tại các điểm $k\pi$, với $c_{-1} = 1$.
+2. Chứng tỏ rằng các điểm kỳ dị của $\tan z$ là các cực điểm đơn tại các điểm $\frac{\pi}{2} + k\pi$, với $c_{-1} = -1$.
 3. Chứng tỏ rằng $\pi \cot \pi z$ có một cực điểm đơn với $c_{-1} = 1$ tại mỗi số nguyên, và $\pi/\sin \pi z$ có $c_{-1} = (-1)^n$ tại $n$.
 :::
 
 ::: exercise exr:laur-infinity-types {level=2}
-1. Phân loại điểm bất thường tại $\infty$ của $\sin z$, của $\frac{z}{z^2 + 1}$ và của $P(1/z)$ với một đa thức $P$.
-2. Cho $f$ chỉnh hình trên $\mathbb{C} \setminus \{0\}$, với các điểm bất thường bỏ được tại $0$ và tại $\infty$. Chứng tỏ rằng $f$ là hằng.
+1. Phân loại điểm kỳ dị tại $\infty$ của $\sin z$, của $\frac{z}{z^2 + 1}$ và của $P(1/z)$ với một đa thức $P$.
+2. Cho $f$ chỉnh hình trên $\mathbb{C} \setminus \{0\}$, với các điểm kỳ dị bỏ được tại $0$ và tại $\infty$. Chứng tỏ rằng $f$ là hằng.
 3. Cho $f$ chỉnh hình trên $\mathbb{C} \setminus \{0\}$, với các cực điểm tại $0$ và tại $\infty$. Chứng tỏ rằng $f(z) = \sum_{n = -m}^{M} c_n z^n$ với một $m$ và một $M$ nào đó.
 :::
 
@@ -71,7 +71,7 @@ Bài tập này chứng minh @thm:laur-laurent bằng cách tách $f$ thành hai
 :::
 
 ::: exercise exr:laur-riemann-proof {level=3}
-Cho $a$ là một điểm bất thường cô lập của $f$ với $(z - a) f(z) \to 0$ khi $z \to a$.
+Cho $a$ là một điểm kỳ dị cô lập của $f$ với $(z - a) f(z) \to 0$ khi $z \to a$.
 
 1. Đặt $h(z) = (z - a)^2 f(z)$ với $z \ne a$ và $h(a) = 0$. Chứng tỏ rằng $h$ khả vi phức tại $a$ với $h'(a) = 0$.
 2. Suy ra @thm:laur-riemann-removable từ chuỗi Taylor của $h$, không dùng chuỗi Laurent.
@@ -79,11 +79,11 @@ Cho $a$ là một điểm bất thường cô lập của $f$ với $(z - a) f(z
 :::
 
 ::: exercise exr:laur-cw-proof {level=3}
-Cho $f$ có một điểm bất thường cốt yếu tại $a$.
+Cho $f$ có một điểm kỳ dị cốt yếu tại $a$.
 
 1. Chứng tỏ rằng với mỗi $w \in \mathbb{C}$ có các điểm $z_n \to a$ với $f(z_n) \to w$.
 2. Cho $f$ là hàm nguyên và không phải đa thức. Chứng tỏ rằng với mỗi $w \in \mathbb{C}$ có các điểm $z_n$ với $|z_n| \to \infty$ và $f(z_n) \to w$.
-3. Chứng tỏ rằng $f^2$ có một điểm bất thường cốt yếu tại $a$. Dùng mô tả ba loại theo hành vi của $|f|$.
+3. Chứng tỏ rằng $f^2$ có một điểm kỳ dị cốt yếu tại $a$. Dùng mô tả ba loại theo hành vi của $|f|$.
 :::
 
 ::: exercise exr:laur-rational-proof {level=3}
