@@ -1,7 +1,7 @@
 ---
 title: "Tính dương"
 source: content/N12-spectral-theory/06-quadratic-forms/06-qfrm-positivity.md
-source_hash: "2ac5f6fa"
+source_hash: "fa8c682a"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ trong $L^2$, trong đó với số hạng thứ hai ta dùng định lý hội t
 Theo phần 1 và @thm:qfrm-beurling-deny, $e^{t\Delta_U}$ bảo toàn tính dương với mọi tập mở $U$.
 
 ::: proposition prop:qfrm-domination (Sự trội của các toán tử nhiệt)
-Cho $U \subset V$ là các tập mở, $f \in L^2(U)$ được thác triển bởi $0$ lên $V$, và $t \ge 0$. Khi đó, hầu khắp nơi trên $V$,
+Cho $U \subset V$ là các tập mở, $f \in L^2(U)$ được thác triển bởi $0$ lên $V$, và $t > 0$. Khi đó, hầu khắp nơi trên $V$,
 $$ |e^{t\Delta_U} f| \le e^{t\Delta_V} |f| \le K_t * |f| , $$
 với $e^{t\Delta_U} f$ được thác triển bởi $0$ ra ngoài $U$, và với $K_t$ là nhân nhiệt của @def:fpde-heat-kernel.
 :::
