@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t5-lrmg-subquotient from figs/T5/t5-lrmg-subquotient.py, function plot; fig:lrmg-subquotient -->
-<metadata id="m3-figure">{"name": "t5-lrmg-subquotient", "source": "figs/T5/t5-lrmg-subquotient.py", "function": "plot", "labels": ["fig:lrmg-subquotient"], "sha256": "a6371e130501037aaa69e19f5cfc300e322898cd8f08634b0f097768a0eb5551", "alt": "Three rows with two number lines from 0 to 4 each, the lower numbering on the left and the upper numbering on the right. Top row, L over Q_2(i): a point at 3 on both lines. Middle row, L over Q_2: points at 1 and 3 on the left, at 1 and 2 on the right. Bottom row, Q_2(sqrt 2) over Q_2: a point at 2 on both lines. A dashed line joins the points 3 of the first two rows on the left, and another joins the points 2 of the last two rows on the right."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lrmg-subquotient", "source": "figs/T5/t5-lrmg-subquotient.py", "function": "plot", "labels": ["fig:lrmg-subquotient"], "sha256": "d5e1c783fdac8c1d495b4155e2220238d221d0aad278b87a79bb5469f88caaa6", "alt": "Three rows with two number lines from 0 to 4 each, the lower numbering on the left and the upper numbering on the right. Top row, L over Q_2(i): a point at 3 on both lines. Middle row, L over Q_2: points at 1 and 3 on the left, at 1 and 2 on the right. Bottom row, Q_2(sqrt 2) over Q_2: a point at 2 on both lines. A dashed line joins the points 3 of the first two rows on the left, and another joins the points 2 of the last two rows on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,7 +205,7 @@
 <use xlink:href="#glyph-3-2" x="299.383" y="54.191"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="331.136" y="54.164"/>
+<use xlink:href="#glyph-3-3" x="323.798" y="54.164"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-3-4" x="348.24" y="54.191"/>
@@ -240,7 +240,7 @@
 <use xlink:href="#glyph-3-1" x="274.94" y="106.175"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="299.383" y="106.182"/>
+<use xlink:href="#glyph-3-2" x="306.693" y="106.182"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-3-3" x="323.798" y="106.154"/>

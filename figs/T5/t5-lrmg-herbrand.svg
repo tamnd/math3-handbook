@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t5-lrmg-herbrand from figs/T5/t5-lrmg-herbrand.py, function plot; fig:lrmg-herbrand -->
-<metadata id="m3-figure">{"name": "t5-lrmg-herbrand", "source": "figs/T5/t5-lrmg-herbrand.py", "function": "plot", "labels": ["fig:lrmg-herbrand"], "sha256": "a3adac05f73cdca15fe9ea67c3a363b1b6bf5184508757fdd8f23b74782e8b70", "alt": "The graph of a function of u from -1 to 6. It is a line with slope 1 from (-1, -1) to (1, 1), then a line with slope 1/2 to (3, 2), then a line with slope 1/4. The points (1, 1) and (3, 2) are marked, with dashed lines to the breaks 1 and 3 on the u-axis and 1 and 2 on the v-axis."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lrmg-herbrand", "source": "figs/T5/t5-lrmg-herbrand.py", "function": "plot", "labels": ["fig:lrmg-herbrand"], "sha256": "6417794ce88a7b3fb1d808f04f4f2e0a2383bd7c17bc1cab1b8e94e67d652e5b", "alt": "The graph of a function of u from -1 to 6. It is a line with slope 1 from (-1, -1) to (1, 1), then a line with slope 1/2 to (3, 2), then a line with slope 1/4. The points (1, 1) and (3, 2) are marked, with dashed lines to the breaks 1 and 3 on the u-axis and 1 and 2 on the v-axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,11 +125,11 @@
 <use xlink:href="#glyph-2-0" x="41.342" y="145.251"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="152.999" y="57.435"/>
+<use xlink:href="#glyph-3-0" x="174.379" y="82.067"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 71.51 L -69.77 71.51 " transform="matrix(0.998, 0, 0, -0.998, 225.381, 130.528)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -72.55 71.51 L -69.77 71.51 " transform="matrix(0.998, 0, 0, -0.998, 246.76, 155.159)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="152.999" y="65.069"/>
+<use xlink:href="#glyph-3-1" x="174.379" y="89.701"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="274.884" y="21.436"/>
