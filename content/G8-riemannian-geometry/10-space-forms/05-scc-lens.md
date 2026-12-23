@@ -9,7 +9,7 @@ $$ T_q(z_1, z_2) = (\zeta z_1, \zeta^q z_2) $$ {#eq:scc-lens}
 of $O(4)$ generates a cyclic group of order $p$. This is the action @eq:covr-lens-action. No power $T_q^j \ne 1$ has the eigenvalue $1$, so the [[lens-space|lens space]] $L(p, q) = S^3/\langle T_q\rangle$ is a spherical space form with $\pi_1 \cong \mathbb{Z}/p$ (@prop:covr-lens) and the volume $2\pi^2/p$. $L(1, 1)$ is $S^3$, and $L(2, 1)$ is $\mathbb{R}P^3$. @fig:scc-lens shows a cell of $L(5, 2)$.
 
 ::: figure fig:scc-lens {fig=g8-scc-lens width=0.9}
-A cell of $L(5, 2)$: the points of $S^3$ with $|\arg z_1| \le \frac{\pi}{5}$, in stereographic projection from $(-1, 0)$. Its two caps are half great spheres. They meet in the circle $z_1 = 0$ at the angle $\frac{2\pi}{5}$. The map $T_2$ takes the lower cap to the upper one after a turn by $\frac{2}{5}$ of the full turn, so equal numbers are glued.
+(a) A cell of $L(5, 2)$: the points of $S^3$ with $|\arg z_1| \le \frac{\pi}{5}$, in stereographic projection from $(-1, 0)$. Its two caps are half great spheres. They meet in the circle $z_1 = 0$ at the angle $\frac{2\pi}{5}$. (b) The upper cap and (c) the lower cap, both seen from above. The map $T_2$ takes the lower cap to the upper one after a turn by $\frac{2}{5}$ of the full turn, so sectors with equal numbers are glued.
 :::
 
 $T_q$ adds $\frac{2\pi}{p}$ to $\arg z_1$, so the $p$ images of the cell $|\arg z_1| \le \frac{\pi}{p}$ fill $S^3$ without a common inner point. The form of the cell gave the name.
