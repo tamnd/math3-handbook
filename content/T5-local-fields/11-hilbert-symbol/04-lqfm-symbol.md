@@ -2,7 +2,7 @@
 title: The Hilbert symbol
 ---
 
-We turn to the smallest forms that are not easy, the forms of rank $3$. If we multiply $ax^2 + by^2 + cz^2$ by $-c$ and write $z$ for $cz$, we get $(-ac)x^2 + (-bc)y^2 - z^2$. So it is enough to study the equation $z^2 = ax^2 + by^2$.
+Now we look at forms of rank $3$. If we multiply $ax^2 + by^2 + cz^2$ by $-c$ and write $z$ for $cz$, we get $(-ac)x^2 + (-bc)y^2 - z^2$. So it is enough to study the equation $z^2 = ax^2 + by^2$.
 
 ::: definition def:lqfm-symbol (Hilbert symbol)
 Let $K$ be a local field of characteristic not $2$, or $K = \mathbb{R}$, or $K = \mathbb{C}$. For $a, b \in K^\times$ the **Hilbert symbol** is
@@ -17,7 +17,7 @@ Over $\mathbb{C}$ the symbol is always $1$. Over $\mathbb{R}$ it is $-1$ if $a$ 
 
 ## The symbol and norms
 
-What does the equation $b = z^2 - ax^2$ say? If $a$ is not a square, then the right side is the norm of $z + x\sqrt a$ from the field $K(\sqrt a)$.
+If $a$ is not a square, then $z^2 - ax^2$ is the norm of $z + x\sqrt a$ from the field $K(\sqrt a)$.
 
 ::: proposition prop:lqfm-norm (The symbol as a norm condition)
 Let $K$ be a field of characteristic not $2$, and let $a, b \in K^\times$. The equation $z^2 = ax^2 + by^2$ has a nontrivial solution in $K$ if and only if $b$ is the norm of an element of $K(\sqrt a)^\times$. If $a$ is a square, then $K(\sqrt a) = K$, the norm is the identity, and both statements are true for each $b$.
@@ -29,11 +29,11 @@ If $a = c^2$, then $(1, 0, c)$ is a solution, and $b$ is the norm of $b$. Now le
 
 The norms from $K(\sqrt a)^\times$ are a group. We write
 $$ N_a = N\bigl( K(\sqrt a)^\times \bigr) = \{ b \in K^\times : z^2 = ax^2 + by^2 \text{ has a nontrivial solution} \} . $$ {#eq:lqfm-norm-group}
-This has a consequence over each field. The norm of $\sqrt a$ is $-a$ if $a$ is not a square, so $-a \in N_a$ in all cases. Hence $b \in N_a$ if and only if $-ab \in N_a$. For the symbol this gives
+The norm of $\sqrt a$ is $-a$ if $a$ is not a square, so $-a \in N_a$ in all cases. Hence $b \in N_a$ if and only if $-ab \in N_a$. For the symbol this gives
 $$ (a, -a) = 1 , \qquad (a, b) = (a, -ab) , \qquad (a, a) = (a, -1) . $$ {#eq:lqfm-rules}
 The last rule is the second one with $b = a$, because $-a^2$ and $-1$ are in the same class.
 
-The group $N_a$ contains all squares $c^2 = N(c)$. For a local field $K$ its size is known. This is the point where the arithmetic of $K$ enters.
+The group $N_a$ contains all squares $c^2 = N(c)$. For a local field $K$ its size is known.
 
 ::: theorem thm:lqfm-symbol (The Hilbert symbol is bimultiplicative and nondegenerate)
 Let $K$ be a local field of characteristic not $2$. For all $a, a', b, b' \in K^\times$ we have

@@ -2,7 +2,7 @@
 title: The Hasse invariant
 ---
 
-Over a finite field the rank and the discriminant decide the class of a form. Over $\mathbb{Q}_2$ they do not: the forms $\langle 1, 1, 1 \rangle$ and $\langle 1, -1, -1 \rangle$ both have rank $3$ and discriminant $1$. The second one is isotropic, and the first one is not. We need one more invariant, and the Hilbert symbol gives it.
+Over $\mathbb{Q}_2$ the rank and the discriminant do not decide the class of a form. The forms $\langle 1, 1, 1 \rangle$ and $\langle 1, -1, -1 \rangle$ both have rank $3$ and discriminant $1$. The second one is isotropic, and the first one is not. We need one more invariant, and the Hilbert symbol gives it.
 
 From now on $K$ is a local field of characteristic not $2$.
 
@@ -25,7 +25,7 @@ $$ \prod_{i < j}(a_i, a_j) = (a_1, a_2) \cdot (a_1a_2, c) \cdot \prod_{3 \leq i 
 and the same holds for the other form. The last factor is the same in both products. The factor in the middle is the same too, because $a_1a_2$ and $b_1b_2$ are both the discriminant of the form of rank $2$. The first factor is $1$ if and only if $\langle a_1, a_2 \rangle$ represents $1$. This depends only on the class of the form. So $(a_1, a_2) = (b_1, b_2)$.
 :::
 
-The bimultiplicative rule was necessary for the factor in the middle. Over $\mathbb{Q}$ with the sign of @pit:lqfm-any-field the proof breaks down at this place.
+The factor in the middle needs the bimultiplicative rule. With the sign of @pit:lqfm-any-field over $\mathbb{Q}$ the proof fails there.
 
 ::: example ex:lqfm-hasse-values (Some Hasse invariants)
 1. $\varepsilon(H) = (1, -1) = 1$, over each $K$.
@@ -53,15 +53,15 @@ For $cQ = \langle ca_1, \dots, ca_n \rangle$ we have $(ca_i, ca_j) = (c, c)(c, a
 ::: example ex:lqfm-remove-one (Splitting off one variable)
 Let $Q \cong \langle a \rangle \perp Q'$. Then $d(Q') = a\,d(Q)$, and by the first rule
 $$ \varepsilon(Q') = \varepsilon(Q) \cdot \bigl( a, a\,d(Q) \bigr) . $$ {#eq:lqfm-remove-one}
-So the invariants of $Q'$ depend only on $a$ and on the invariants of $Q$. In the next section the classification by induction rests on this. In the same way we can remove a copy of $H$. From $Q \cong H \perp Q'$ we get $d(Q') = -d(Q)$ and $\varepsilon(Q') = \varepsilon(Q) \cdot \bigl( -1, -d(Q) \bigr)$.
+So the invariants of $Q'$ depend only on $a$ and on the invariants of $Q$. In the same way we can remove a copy of $H$. From $Q \cong H \perp Q'$ we get $d(Q') = -d(Q)$ and $\varepsilon(Q') = \varepsilon(Q) \cdot \bigl( -1, -d(Q) \bigr)$.
 :::
 
 ::: example ex:lqfm-multiple (A form and its multiple)
-Is $\langle 1, 1, 3 \rangle$ over $\mathbb{Q}_2$ equivalent to $\langle 3, 3, 1 \rangle$? The first form has $d = 3$ and $\varepsilon = 1$. The second one has $d = 1$, so the answer is no. We compare the second form with $\langle 1, 1, 1 \rangle$, which also has $d = 1$. We have $\varepsilon(\langle 3, 3, 1 \rangle) = (3, 3) = (3, -1) = -1$, and $\varepsilon(\langle 1, 1, 1 \rangle) = 1$. So these two are not equivalent either. The value $-1$ also follows from the second rule. For $Q = \langle 1, 1, 3 \rangle$ we have $3Q = \langle 3, 3, 9 \rangle \cong \langle 3, 3, 1 \rangle$ and $\varepsilon(3Q) = 1 \cdot (3, -1)^3 \cdot (3, 3)^2 = -1$.
+The form $Q = \langle 1, 1, 3 \rangle$ over $\mathbb{Q}_2$ has $d = 3$ and $\varepsilon = 1$. For $3Q \cong \langle 3, 3, 1 \rangle$ the rule gives $d(3Q) = 3^3 \cdot 3 = 1$ and $\varepsilon(3Q) = 1 \cdot (3, -1)^3 \cdot (3, 3)^2 = -1$. This agrees with the direct value $(3, 3) = (3, -1) = -1$. So $3Q$ is not equivalent to $Q$. It is not equivalent to $\langle 1, 1, 1 \rangle$ either, because this form has $d = 1$ and $\varepsilon = 1$.
 :::
 
 ::: pitfall pit:lqfm-conventions (Two conventions)
-Some books take the product over all $i \leq j$, with the symbols $(a_i, a_i)$. Let us write $\tilde\varepsilon(Q)$ for it. The two invariants differ by the factor $(-1, d(Q))$. We follow Serre and take $i < j$ [@serre1973, Chapter IV]. If you take a formula from a book, look first at $\langle -1, -1 \rangle$ over $\mathbb{Q}_2$. With $i < j$ its invariant is $-1$, and with $i \leq j$ it is $-1$ too. But for $\langle -1 \rangle$ the values are $1$ and $-1$. @exr:lqfm-other-convention writes the results of this chapter in the other convention.
+Some books take the product over all $i \leq j$, with the symbols $(a_i, a_i)$. Let us write $\tilde\varepsilon(Q)$ for it. The two invariants differ by the factor $(-1, d(Q))$. We follow Serre and take $i < j$ [@serre1973, Chapter IV]. Before you use a formula from a book, look at $\langle -1 \rangle$ over $\mathbb{Q}_2$. With $i < j$ its invariant is $1$, and with $i \leq j$ it is $-1$. @exr:lqfm-other-convention writes the results of this chapter in the other convention.
 :::
 
 ::: check chk:lqfm-hasse

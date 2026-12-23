@@ -6,9 +6,7 @@ In this section $K$ is a field of characteristic different from $2$, and $V$ is 
 $$ Q(x + y) = Q(x) + 2B(x, y) + Q(y) . $$ {#eq:lqfm-polar}
 The dimension $n$ is the *rank* of $Q$. In this chapter every quadratic form is nondegenerate, that is, $B$ is nondegenerate (@def:form-nondegenerate). So $0$ is the only vector $x$ with $B(x, y) = 0$ for all $y \in V$.
 
-We write $Q \cong Q'$ if the forms are equivalent, that is, if there is a linear isomorphism $\varphi : V \to V'$ with $Q'(\varphi(x)) = Q(x)$. We write $Q \perp Q'$ for the *orthogonal sum*, the form $Q(x) + Q'(x')$ on $V \oplus V'$. For $a_1, \dots, a_n \in K^\times$ we write
-$$ \langle a_1, \dots, a_n \rangle = a_1x_1^2 + a_2x_2^2 + \dots + a_nx_n^2 . $$
-By @thm:form-orthogonal-basis each form is equivalent to such a *diagonal form*. The *discriminant* $d(Q)$ is the class of the determinant of the matrix of $B$ in the group $K^\times/K^{\times 2}$. By @def:form-congruent it does not depend on the basis. For the diagonal form it is the class of $a_1a_2 \cdots a_n$. We write a class in $K^\times/K^{\times 2}$ and an element of it with the same letter, so $d(Q) = -1$ means that the class of $-1$ is the discriminant.
+We write $Q \cong Q'$ if the forms are equivalent, that is, if there is a linear isomorphism $\varphi : V \to V'$ with $Q'(\varphi(x)) = Q(x)$. We write $Q \perp Q'$ for the *orthogonal sum*, the form $Q(x) + Q'(x')$ on $V \oplus V'$. For $a_1, \dots, a_n \in K^\times$ let $\langle a_1, \dots, a_n \rangle$ be the form $a_1x_1^2 + \dots + a_nx_n^2$. By @thm:form-orthogonal-basis each form is equivalent to such a *diagonal form*. The *discriminant* $d(Q)$ is the class of the determinant of the matrix of $B$ in the group $K^\times/K^{\times 2}$. By @def:form-congruent it does not depend on the basis. For the diagonal form it is the class of $a_1a_2 \cdots a_n$. We write a class in $K^\times/K^{\times 2}$ and an element of it with the same letter, so $d(Q) = -1$ means that the class of $-1$ is the discriminant.
 
 Two facts about subspaces are used all the time. Let $W \subseteq V$ be a subspace on which $B$ is nondegenerate, and let $W^\perp$ be the space of all $x$ with $B(x, w) = 0$ for all $w \in W$. Then $W \cap W^\perp = 0$ and $\dim W + \dim W^\perp = n$ (@exr:form-perp-dim). So $V = W \oplus W^\perp$, and $Q$ is the orthogonal sum of its restrictions to $W$ and $W^\perp$, which are both nondegenerate. In particular, if $Q(v) = a \neq 0$, then
 $$ Q \cong \langle a \rangle \perp Q' , \qquad d(Q') = a\,d(Q) . $$ {#eq:lqfm-split}
@@ -34,9 +32,7 @@ Let $Q$ be a nondegenerate quadratic form over a field $K$ of characteristic not
 :::
 
 ::: proof
-1. Let $Q(e) = 0$ with $e \neq 0$. Since $B$ is nondegenerate, there is a $w$ with $B(e, w) \neq 0$, and we can multiply $w$ by a number so that $B(e, w) = \frac12$. Put $f = w - Q(w)e$. Then
-$$ B(e, f) = \tfrac12 , \qquad Q(f) = Q(w) - 2Q(w)B(e, w) = 0 . $$
-So $Q(xe + yf) = 2xyB(e, f) = xy$. The vectors $e$ and $f$ are independent, since $B(e, e) = 0$ and $B(e, f) \neq 0$. On the space $W$ that they span $Q$ is the form $H$, which is nondegenerate. So $V = W \oplus W^\perp$. The form $H$ takes the value $a$ at $(a, 1)$, so $Q$ is universal.
+1. Let $Q(e) = 0$ with $e \neq 0$. Since $B$ is nondegenerate, there is a $w$ with $B(e, w) \neq 0$, and we can multiply $w$ by a number so that $B(e, w) = \frac12$. Put $f = w - Q(w)e$. Then $B(e, f) = \frac12$ and $Q(f) = Q(w) - 2Q(w)B(e, w) = 0$. So $Q(xe + yf) = 2xyB(e, f) = xy$. The vectors $e$ and $f$ are independent, since $B(e, e) = 0$ and $B(e, f) \neq 0$. On the space $W$ that they span $Q$ is the form $H$, which is nondegenerate. So $V = W \oplus W^\perp$. The form $H$ takes the value $a$ at $(a, 1)$, so $Q$ is universal.
 
 2. If $Q$ has rank $2$ and is isotropic, then $Q \cong H$ by part 1, and $d(Q) = -1$. Now let $Q = \langle a, b \rangle$ with $ab = -c^2$. Then $Q(c, a) = ac^2 + ba^2 = a(c^2 + ab) = 0$.
 :::
@@ -61,7 +57,7 @@ The form $x^2 + y^2$ over $\mathbb{F}_3$ takes the values $1 = 1 + 0$ and $2 = 1
 
 ## Cancellation
 
-Can we remove the same part from two equivalent forms? For whole numbers this fails (@exr:lqfm-cancellation-integers). Over a field Witt proved in 1937 that it is allowed [@witt1937]. In A2 the theorem is an exercise (@exr:form-witt-cancellation). We need it so often that we prove it here.
+Can we remove the same part from two equivalent forms? For whole numbers this fails (@exr:lqfm-cancellation-integers). Over a field Witt proved in 1937 that it is allowed [@witt1937]. In A2 it is an exercise (@exr:form-witt-cancellation), and we prove it here.
 
 ::: theorem thm:lqfm-cancellation (Witt's cancellation theorem)
 Let $K$ be a field of characteristic not $2$, and let $Q$, $Q_1$, $Q_2$ be nondegenerate quadratic forms over $K$. If $Q_1 \perp Q \cong Q_2 \perp Q$, then $Q_1 \cong Q_2$.
@@ -84,8 +80,6 @@ If $F(v - w) \neq 0$, take $u = v - w$. We have $F(u) = 2a - 2B(v, w) = 2B(v, u)
 
 If $F(v + w) \neq 0$, take $u = v + w$. Now $F(u) = 2a + 2B(v, w) = 2B(v, u)$. So $s_u(v) = v - u = -w$, and $\sigma = -s_u$ has the property.
 :::
-
-The theorem has a simple geometric meaning: two vectors with the same value $a \neq 0$ look the same from inside the space. There is a symmetry of the form that moves one to the other.
 
 ::: theorem thm:lqfm-decomposition (Witt decomposition)
 Let $Q$ be a nondegenerate quadratic form over a field $K$ of characteristic not $2$. Then
@@ -114,12 +108,10 @@ Let $Q = \langle 1, 1, 1, 1 \rangle$, as a form over three fields.
 
 Over $\mathbb{R}$ it is anisotropic, so $m = 0$. Over $\mathbb{Q}_5$ there is an $i$ with $i^2 = -1$. So $\langle 1, 1 \rangle$ has discriminant $1 = -1$ and is equivalent to $H$. Hence $Q \cong H^2$ and $m = 2$.
 
-Over $\mathbb{Q}_3$ the number $-1$ is not a square, and $\langle 1, 1 \rangle$ is anisotropic. But $1 + 1 = 2$, and $2 = -c^2$ for some $c \in \mathbb{Z}_3$, because $-2 \equiv 1 \pmod 3$. So $\langle 1, 1 \rangle$ represents $-1$. By @eq:lqfm-split $\langle 1, 1 \rangle \cong \langle -1, -1 \rangle$, and
-$$ Q \cong \langle 1, 1, -1, -1 \rangle \cong H^2 . $$
-So again $m = 2$, although $Q$ is a sum of two anisotropic planes.
+Over $\mathbb{Q}_3$ the number $-1$ is not a square, and $\langle 1, 1 \rangle$ is anisotropic. But $1 + 1 = 2$, and $2 = -c^2$ for some $c \in \mathbb{Z}_3$, because $-2 \equiv 1 \pmod 3$. So $\langle 1, 1 \rangle$ represents $-1$. By @eq:lqfm-split $\langle 1, 1 \rangle \cong \langle -1, -1 \rangle$, and $Q \cong \langle 1, 1, -1, -1 \rangle \cong H^2$. So again $m = 2$, although $Q$ is a sum of two anisotropic planes.
 :::
 
-By the decomposition theorem we know all forms over $K$ if we know the anisotropic ones. Over $\mathbb{C}$ there is only $\langle 1 \rangle$, besides the form of rank $0$. Over $\mathbb{R}$ there are two for each rank $n \geq 1$, the sum of $n$ squares and its negative. We shall see in @sec:lqfm-classification that over $\mathbb{Q}_p$ there are finitely many, all of rank at most $4$.
+So we know all forms over $K$ if we know the anisotropic ones. Over $\mathbb{R}$ there are two for each rank $n \geq 1$, the sum of $n$ squares and its negative. Over $\mathbb{Q}_p$ there are finitely many, all of rank at most $4$ (@sec:lqfm-classification).
 
 ## A chain between diagonal forms
 
@@ -134,9 +126,7 @@ Let $\langle a_1, \dots, a_n \rangle \cong \langle b_1, \dots, b_n \rangle$ over
 ::: proof
 We use induction on $n$. For $n = 1$ we have $b_1 = a_1c^2$, and one step is enough. Let $n \geq 2$.
 
-*Bring $b_1$ to the first place.* The number $b_1$ is represented by the first form. Look at all diagonal forms $\langle c_1, \dots, c_n \rangle$ that we can reach by a chain from $\langle a_1, \dots, a_n \rangle$. Each of them represents $b_1$. Choose one of them, and a sum
-$$ b_1 = c_{i_1}x_1^2 + \dots + c_{i_r}x_r^2 $$
-with different indices, such that $r$ is as small as possible. To exchange two entries is a step, so we may take $i_j = j$. Suppose $r \geq 2$. Then $c = c_1x_1^2 + c_2x_2^2$ is not $0$, because otherwise we could leave out these two terms. By @eq:lqfm-two-entries we can replace $c_1, c_2$ by $c, c_1c_2c$. Now $b_1 = c \cdot 1^2 + c_3x_3^2 + \dots + c_rx_r^2$ has only $r - 1$ terms. This contradicts the choice of $r$. So $r = 1$ and $b_1 = c_1x_1^2$. One more step replaces $c_1$ by $b_1$.
+*Bring $b_1$ to the first place.* The number $b_1$ is represented by the first form. Look at all diagonal forms $\langle c_1, \dots, c_n \rangle$ that we can reach by a chain from $\langle a_1, \dots, a_n \rangle$. Each of them represents $b_1$. Choose one of them, and a sum $b_1 = c_{i_1}x_1^2 + \dots + c_{i_r}x_r^2$ with different indices, such that $r$ is as small as possible. To exchange two entries is a step, so we may take $i_j = j$. Suppose $r \geq 2$. Then $c = c_1x_1^2 + c_2x_2^2$ is not $0$, because otherwise we could leave out these two terms. By @eq:lqfm-two-entries we can replace $c_1, c_2$ by $c, c_1c_2c$. Now $b_1 = c \cdot 1^2 + c_3x_3^2 + \dots + c_rx_r^2$ has only $r - 1$ terms. This contradicts the choice of $r$. So $r = 1$ and $b_1 = c_1x_1^2$. One more step replaces $c_1$ by $b_1$.
 
 *Go on with the rest.* Now we have $\langle b_1, c_2, \dots, c_n \rangle \cong \langle b_1, b_2, \dots, b_n \rangle$. By @thm:lqfm-cancellation $\langle c_2, \dots, c_n \rangle \cong \langle b_2, \dots, b_n \rangle$. The induction hypothesis gives a chain for these forms, and it does not touch $b_1$.
 :::
@@ -149,7 +139,7 @@ with different indices, such that $r$ is as small as possible. To exchange two e
 A chain of equivalent diagonal forms over $\mathbb{Q}$. Each step changes the two marked entries. Under the arrow is the sum that gives the first new entry. The product of the entries changes by a square only.
 :::
 
-The lemma has a simple use. Suppose that an expression in the entries $a_1, \dots, a_n$ does not change when we replace two entries as in the lemma. Then it depends only on the class of the form. In @sec:lqfm-hasse we do this for a product of symbols.
+Suppose that an expression in the entries $a_1, \dots, a_n$ does not change in a step of such a chain. Then it depends only on the class of the form. In @sec:lqfm-hasse we use this for a product of symbols.
 
 ::: check chk:lqfm-forms
 1. Find the Witt index of $\langle 1, 1, -1 \rangle$ and of $\langle 1, 2, 3 \rangle$ over $\mathbb{R}$ and over $\mathbb{Q}_5$.

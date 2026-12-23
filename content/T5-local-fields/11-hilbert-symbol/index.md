@@ -10,7 +10,7 @@ The equations $x^2 + y^2 = cz^2$ for $c = 5, 3, -1, -3$. On the left is the curv
 
 This chapter answers the question over a local field for every quadratic form in any number of variables. The main tool is a symbol $(a, b)$ with the values $1$ and $-1$. Hilbert introduced it, and it says if $z^2 = ax^2 + by^2$ has a solution other than zero. The theorem of Chapter 7 on the norm index makes this symbol multiplicative in both entries. So we can compute with it, and a short formula gives its value over $\mathbb{Q}_p$.
 
-A product of such symbols is a second invariant of a quadratic form, next to the discriminant. The rank, the discriminant and this invariant of Hasse decide everything: if the form has a zero, which numbers it represents, and to which other forms it is equivalent. From five variables on there is always a zero. Chapter 12 puts the fields $\mathbb{Q}_p$ together and gives the answer over $\mathbb{Q}$.
+A product of such symbols is a second invariant of a quadratic form, next to the discriminant. The rank, the discriminant and this invariant of Hasse decide if the form has a zero, which numbers it represents, and to which other forms it is equivalent. From five variables on there is always a zero.
 
 ## Goals
 
@@ -27,4 +27,4 @@ After this chapter you can:
 
 From A2 you need quadratic forms over a field and their diagonal form (@def:form-quadratic-field, @thm:form-orthogonal-basis). From Chapter 3 you need Newton's method (@prop:lhen-newton), and from Chapter 4 the square classes (@cor:lcdv-square-classes, @ex:lcdv-square-classes-two). Section 4 uses the norms from an unramified extension and the norm index in prime degree (@prop:lunr-norm-units, @thm:lrmg-norm-index). If you read only about $\mathbb{Q}_p$, you can replace both by the direct proof in @sec:lqfm-formulas. Section 8 uses the quaternion algebras of A6 (@def:csa-quaternion-algebra, @prop:csa-quaternion-simple).
 
-A *local field* is nonarchimedean, as in @def:lcmp-local-field. For a local field $K$ the letters $\pi$, $k$, $q$, $\mathcal{O}_K$, $U_K$ and $v_K$ are a uniformizer, the residue field, its number of elements, the valuation ring, the group of units and the valuation. In the whole chapter the characteristic of the fields is not $2$. The residue characteristic may be $2$, as for $\mathbb{Q}_2$. We say so where a statement needs an odd $q$.
+A *local field* is nonarchimedean, as in @def:lcmp-local-field. For a local field $K$ the letters $\pi$, $k$, $q$, $\mathcal{O}_K$, $U_K$ and $v_K$ are a uniformizer, the residue field, its number of elements, the valuation ring, the group of units and the valuation. The characteristic of all fields is not $2$, but the residue characteristic may be $2$.

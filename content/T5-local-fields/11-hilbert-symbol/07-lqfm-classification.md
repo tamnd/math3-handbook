@@ -2,9 +2,7 @@
 title: Zeros and classes
 ---
 
-Now we reap what the symbol gives. Rank, discriminant and Hasse invariant are three quantities that we can compute in a minute. They decide if a form has a zero, and they decide its class.
-
-We begin with the values of a form of rank $2$.
+Rank, discriminant and Hasse invariant decide if a form has a zero, and they decide its class. We begin with the values of a form of rank $2$.
 
 ::: lemma lem:lqfm-binary-values (Values of a binary form)
 Let $K$ be a local field of characteristic not $2$, let $Q$ be a nondegenerate form of rank $2$ over $K$ and $x \in K^\times$. Then
@@ -13,9 +11,7 @@ If $d(Q) \neq -1$, then the numbers $x$ that $Q$ represents are a union of exact
 :::
 
 ::: proof
-Let $Q = \langle a, b \rangle$. The equation $ax_1^2 + bx_2^2 = x$ has a solution if and only if $\langle xa, xb \rangle$ represents $x^2$, or, what is the same, $1$. So the condition is $(xa, xb) = 1$. By the rules for the symbol
-$$ (xa, xb) = (x, x)(x, b)(a, x)(a, b) = (x, -1)(x, ab)(a, b) = (x, -ab)(a, b) . $$
-This proves the first claim. If $-ab$ is not a square, then $x \mapsto (x, -ab)$ takes both values equally often on $K^\times/K^{\times 2}$ by @thm:lqfm-symbol.
+Let $Q = \langle a, b \rangle$. The equation $ax_1^2 + bx_2^2 = x$ has a solution if and only if $\langle xa, xb \rangle$ represents $x^2$, or, what is the same, $1$. So the condition is $(xa, xb) = 1$. By the rules for the symbol $(xa, xb) = (x, x)(x, ab)(a, b) = (x, -ab)(a, b)$. This proves the first claim. If $-ab$ is not a square, then $x \mapsto (x, -ab)$ takes both values equally often on $K^\times/K^{\times 2}$ by @thm:lqfm-symbol.
 :::
 
 ::: theorem thm:lqfm-isotropy (When does a form have a zero?)
@@ -32,9 +28,7 @@ Let $Q$ be a nondegenerate quadratic form of rank $n \geq 1$ over a local field 
 
 *Ranks $1$ and $2$.* For $n = 1$ there is no zero. For $n = 2$ the claim is part 2 of @prop:lqfm-isotropic.
 
-*Rank $3$.* Let $Q = \langle a, b, c \rangle$. By @eq:lqfm-ternary the condition is $(-ac, -bc) = 1$. We multiply out and use $(c, c) = (c, -1)$:
-$$ (-ac, -bc) = (-1, -1)\,(-1, b)\,(-1, c)\,(a, -1)\,(a, b)\,(a, c)\,(c, -1)\,(c, b)\,(c, c) . $$
-The factors $(-1, c)$, $(c, -1)$ and $(c, c)$ are equal, and their product is $(-1, c)$. So
+*Rank $3$.* Let $Q = \langle a, b, c \rangle$. By @eq:lqfm-ternary the condition is $(-ac, -bc) = 1$. We multiply out. The factors $(-1, c)$, $(c, -1)$ and $(c, c)$ are equal, so they count as one $(-1, c)$, and we get
 $$ (-ac, -bc) = (-1, -1)\,(-1, abc)\,(a, b)(a, c)(b, c) = (-1, -d)\,\varepsilon . $$
 This is $1$ if and only if $\varepsilon = (-1, -d)$.
 
@@ -50,14 +44,12 @@ Each of the two conditions has a solution, since each form represents something.
 
 If $d \neq 1$, then $r \neq s$, since $d = a_1a_2a_3a_4 = rs$. So $Q$ is isotropic. Let $d = 1$, so that $r = s$. In this case $Q$ is isotropic if and only if $\varepsilon(R) = \varepsilon(S)$. This is true for $r = s = 1$ too, because then both signs are $1$.
 
-*Rank $4$, the sign.* Let $d = 1$ and $D = a_1a_2 = a_3a_4$. By @eq:lqfm-hasse-sum, and by @eq:lqfm-hasse-scale with $c = -1$ for $S$,
-$$ \varepsilon = \varepsilon(R) \cdot (a_3, a_4) \cdot (D, D) , \qquad \varepsilon(S) = (a_3, a_4) \cdot (-1, -1) \cdot (-1, D) . $$
-As $(D, D) = (D, -1)$, we get $\varepsilon = \varepsilon(R)\,\varepsilon(S)\,(-1, -1)$. So $\varepsilon(R) = \varepsilon(S)$ means $\varepsilon = (-1, -1)$.
+*Rank $4$, the sign.* Let $d = 1$ and $D = a_1a_2 = a_3a_4$. By @eq:lqfm-hasse-sum, and by @eq:lqfm-hasse-scale with $c = -1$ for $S$, we have $\varepsilon = \varepsilon(R)(a_3, a_4)(D, D)$ and $\varepsilon(S) = (a_3, a_4)(-1, -1)(-1, D)$. As $(D, D) = (D, -1)$, we get $\varepsilon = \varepsilon(R)\,\varepsilon(S)\,(-1, -1)$. So $\varepsilon(R) = \varepsilon(S)$ means $\varepsilon = (-1, -1)$.
 
 *Rank at least $5$.* It is enough to find a zero for $n = 5$, because we can put the other variables equal to $0$. By @lem:lqfm-binary-values the form $\langle a_1, a_2 \rangle$ represents at least half of the square classes. There are at least $4$ classes, so it represents at least $2$. One of them is a class $a \neq d(Q)$. By @eq:lqfm-split $Q \cong \langle a \rangle \perp Q'$, where $Q'$ has rank $4$ and $d(Q') = a\,d(Q) \neq 1$. So $Q'$ is isotropic, and so is $Q$.
 :::
 
-The proof uses no property of the residue field. It is valid for $\mathbb{Q}_2$ and its extensions, for $\mathbb{F}_q((t))$ with odd $q$, and for all other local fields of characteristic not $2$.
+The proof uses no property of the residue field. So it is valid also for $\mathbb{Q}_2$ and its extensions.
 
 ::: example ex:lqfm-sums-of-squares (Sums of squares)
 Let $Q_n = x_1^2 + \dots + x_n^2$ over $\mathbb{Q}_p$. Then $d = 1$ and $\varepsilon = 1$.
@@ -87,7 +79,7 @@ The case $n = 1$ is clear, and $n = 2$ is the lemma. For $n \geq 3$ we use @cor:
 So a form of rank $3$ represents all classes, or all classes except one. If it has no zero, the missing class is $-d$. For example $x^2 + y^2 + z^2$ over $\mathbb{Q}_2$ represents each number that is not $-1$ times a square. These missing numbers are $4^m(8t + 7)$ with $m \in \mathbb{Z}$ and $t \in \mathbb{Z}_2$. The theorem on three squares in $\mathbb{Z}$, which Chapter 12 proves, has the same exceptions.
 
 ::: example ex:lqfm-ternary-places (The forms $\langle 1, 1, -a \rangle$)
-For which $a$ has $x^2 + y^2 = az^2$ a zero? The condition is $(a, -1) = 1$. @fig:lqfm-ternary shows the classes $a$ with this property at five places. For $p = 5$ all four classes are good, since $-1$ is a square. For $p = 3$ and $p = 7$ the classes with even valuation are good. For $p = 2$ they are $1$, $5$, $2$ and $10$. For $a = 3$ the bad places are $2$ and $3$, as we know. The figure shows that $a = 21$ is bad for $3$ and $7$, but not for $2$, because $21 \equiv 5 \pmod 8$.
+For which $a$ has $x^2 + y^2 = az^2$ a zero? The condition is $(a, -1) = 1$. @fig:lqfm-ternary shows the classes $a$ with this property at five places. For $p = 5$ all four classes are good, since $-1$ is a square. For $p = 3$ and $p = 7$ the classes with even valuation are good. For $p = 2$ they are $1$, $5$, $2$ and $10$. For $a = 3$ the bad places are $2$ and $3$, as we know. For $a = 105$ they are $3$ and $7$. The place $5$ is good, and $2$ is good because $105 \equiv 1 \pmod 8$.
 :::
 
 ::: figure fig:lqfm-ternary {fig=t5-lqfm-ternary width=0.95}
@@ -126,9 +118,9 @@ For $n \geq 4$ we add $n - 3$ entries $1$ to a form of rank $3$. This changes ne
 :::
 
 ::: example ex:lqfm-counts (The number of classes over $\mathbb{Q}_p$)
-For odd $p$ we have $N = 4$. So there are $4$, $7$, $8$ and $8$ classes of rank $1$, $2$, $3$ and $4$. For $p = 2$ we have $N = 8$, and the numbers are $8$, $15$, $16$ and $16$. Over $\mathbb{R}$ the picture is different: there are $n + 1$ classes of rank $n$ by @thm:form-sylvester.
+For odd $p$ we have $N = 4$. So there are $4$, $7$, $8$ and $8$ classes of rank $1$, $2$, $3$ and $4$. For $p = 2$ we have $N = 8$, and the numbers are $8$, $15$, $16$ and $16$. Over $\mathbb{R}$ there are $n + 1$ classes of rank $n$ by @thm:form-sylvester.
 
-@fig:lqfm-classes has a diagonal form for each class over $\mathbb{Q}_5$. The anisotropic classes are those of $4$, $6$, $4$ and $1$ forms in rank $1$ to $4$. Over $\mathbb{Q}_5$ they are easy to remember, as each one is the sum of different forms from the list $\langle 1 \rangle$, $\langle 2 \rangle$, $\langle 5 \rangle$, $\langle 10 \rangle$.
+@fig:lqfm-classes has a diagonal form for each class over $\mathbb{Q}_5$. There are $4$, $6$, $4$ and $1$ anisotropic classes in rank $1$ to $4$. Each one is the sum of different forms from the list $\langle 1 \rangle$, $\langle 2 \rangle$, $\langle 5 \rangle$, $\langle 10 \rangle$.
 :::
 
 ::: figure fig:lqfm-classes {fig=t5-lqfm-classes width=1.0}

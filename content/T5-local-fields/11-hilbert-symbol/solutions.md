@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:lqfm-quaternion
 1. For $v = 2$ and $v = 3$, by @ex:lqfm-three-minus-one.
-2. $N(2 + i + 3j) = 4 - 5 - 18 = -19$, so the level is $0$. $N(3 + i + 2j) = 9 - 5 - 8 = -4$, so the level is $2$. With @eq:lqfm-quaternion-valuation we get the same: in the second case $\alpha = 3 + \sqrt5$ has $v_L(\alpha) = 1$ and $\beta = 2$, so the minimum is $\min(2, 3) = 2$.
+2. $N(2 + i + 3j) = 4 - 5 - 18 = -19$, so the level is $0$. $N(3 + i + 2j) = 9 - 5 - 8 = -4$, so the level is $2$.
 3. The norm is a form of rank $4$. By @cor:lqfm-values it represents each $c \in K^\times$.
 :::
 
@@ -77,9 +77,7 @@ $d = 6$, and $\varepsilon = (1, 2)(1, 3)(2, 3) = \left(\frac23\right) = -1$. The
 ::: solution exr:lqfm-steinberg
 For $z^2 = ax^2 - ay^2$ we take $(x, y, z) = (1, 1, 0)$. For $z^2 = ax^2 + (1 - a)y^2$ we take $(1, 1, 1)$.
 
-Let $s = a + b \neq 0$. Then $\frac as + \frac bs = 1$, so $1 = \left( \frac as, \frac bs \right)$. Dividing by $s$ is the same as multiplying by $s$ modulo squares. So
-$$ 1 = (as, bs) = (a, b)(a, s)(s, b)(s, s) = (a, b)(s, ab)(s, -1) = (a, b)(s, -ab) . $$
-This is the claim.
+Let $s = a + b \neq 0$. Then $\frac as + \frac bs = 1$, so $1 = \left( \frac as, \frac bs \right)$. Modulo squares $\frac1s$ is $s$. So $1 = (as, bs) = (a, b)(s, ab)(s, s) = (a, b)(s, -ab)$, since $(s, s) = (s, -1)$. This is the claim.
 :::
 
 ::: solution exr:lqfm-forms-five
@@ -87,7 +85,7 @@ By @prop:lqfm-finite there are two classes, with $d = 1$ and $d = 2$. They are $
 
 As $-1 = 2^2$, the first form is equivalent to $H = xy$. The equation $xy = 0$ has $9$ solutions, and $xy = c$ has $4$ solutions for each $c \neq 0$. Check: $9 + 4 \cdot 4 = 25$.
 
-For the second form $-2 = 3$ is not a square, so the only zero is $(0, 0)$. The form is $x^2 - 3y^2$, the norm from the field with $25$ elements. The norm is a homomorphism from the $24$ nonzero elements to $\mathbb{F}_5^\times$. The form represents each $c \neq 0$ by @prop:lqfm-finite, so all fibers have the same size. So each $c \neq 0$ has $6$ solutions. Check: $1 + 4 \cdot 6 = 25$.
+For the second form $-2 = 3$ is not a square, so the only zero is $(0, 0)$. The form is $x^2 - 3y^2$, the norm from the field with $25$ elements. The norm is a homomorphism from the $24$ nonzero elements onto $\mathbb{F}_5^\times$ by @prop:lqfm-finite. So each $c \neq 0$ has $6$ solutions. Check: $1 + 4 \cdot 6 = 25$.
 :::
 
 ::: solution exr:lqfm-two-squares
@@ -99,8 +97,8 @@ The number $a$ is represented by $\langle 1, 1 \rangle$ if and only if $\langle 
 :::
 
 ::: solution exr:lqfm-real
-1. Over $\mathbb{C}$ each $b$ is a square, so $(a, b) = 1$ always. The theorem holds, because each $a$ is a square. Over $\mathbb{R}$ the equation $z^2 = ax^2 + by^2$ has a zero if $a > 0$ or $b > 0$: take $(1, 0, \sqrt a)$ or $(0, 1, \sqrt b)$. If both are negative, there is none. So $(a, b) = -1$ exactly for $a, b < 0$. This is bimultiplicative, because it depends only on the signs. For $a < 0$ the group $N_a$ of the positive numbers has index $2$. So the theorem holds for $\mathbb{R}$ too.
-2. The pairs of two negative entries count, so $\varepsilon = (-1)^{s(s - 1)/2}$. Also $d = (-1)^s$. The two signs are $1, 1$ for $s \equiv 0$, then $-1, 1$ for $s \equiv 1$, then $1, -1$ for $s \equiv 2$ and $-1, -1$ for $s \equiv 3$ modulo $4$, with $d$ first. So $d$ and $\varepsilon$ decide $s$ modulo $4$. The number $s$ is between $0$ and $n$. So the three invariants decide the class exactly for $n \leq 3$. For $n = 4$ the values $s = 0$ and $s = 4$ have the same invariants.
+1. Over $\mathbb{C}$ each $b$ is a square, so $(a, b) = 1$ always. The theorem holds, because each $a$ is a square. Over $\mathbb{R}$ the equation $z^2 = ax^2 + by^2$ has a zero if $a > 0$ or $b > 0$: take $(1, 0, \sqrt a)$ or $(0, 1, \sqrt b)$. If both are negative, there is none. So $(a, b) = -1$ exactly for $a, b < 0$. This is bimultiplicative. For $a < 0$ the group $N_a$ of the positive numbers has index $2$. So the theorem holds for $\mathbb{R}$ too.
+2. The pairs of two negative entries count, so $\varepsilon = (-1)^{s(s - 1)/2}$. Also $d = (-1)^s$. For $s \equiv 0, 1, 2, 3 \pmod 4$ the pair $(d, \varepsilon)$ is $(1, 1)$, $(-1, 1)$, $(1, -1)$, $(-1, -1)$. So it decides $s$ modulo $4$. As $0 \leq s \leq n$, the three invariants decide the class exactly for $n \leq 3$. For $n = 4$ the values $s = 0$ and $s = 4$ have the same invariants.
 :::
 
 ::: solution exr:lqfm-infinitely-many
@@ -114,13 +112,13 @@ Both forms have rank $2$ and $d = 1$. The Hasse invariants are $1$ and $(3, 3) =
 :::
 
 ::: solution exr:lqfm-quaternary-three
-Take $Q = \langle 1, 1, 3, 3 \rangle$. Let $x^2 + y^2 + 3(z^2 + w^2) = 0$ with a primitive vector in $\mathbb{Z}_3^4$. Then $x^2 + y^2 \equiv 0 \pmod 3$. As $-1$ is not a square modulo $3$, both $x$ and $y$ are divisible by $3$. So $9$ divides $3(z^2 + w^2)$, and $z^2 + w^2 \equiv 0 \pmod 3$. Then $z$ and $w$ are divisible by $3$ too, a contradiction.
+Take $Q = \langle 1, 1, 3, 3 \rangle$. Let $x^2 + y^2 + 3(z^2 + w^2) = 0$ with a primitive vector in $\mathbb{Z}_3^4$. Then $x^2 + y^2 \equiv 0 \pmod 3$. As $-1$ is not a square modulo $3$, both $x$ and $y$ are divisible by $3$. So $z^2 + w^2 \equiv 0 \pmod 3$, and $z$ and $w$ are divisible by $3$ too, a contradiction.
 
 Here $d = 9 = 1$. The only symbol that is not $1$ is $(3, 3) = -1$, so $\varepsilon = -1$. But $(-1, -1) = 1$ over $\mathbb{Q}_3$. So $\varepsilon \neq (-1, -1)$, as the theorem demands.
 :::
 
 ::: solution exr:lqfm-cancellation-integers
-1. Let $Q = x^2 + y^2 - z^2$ with the bilinear form $B$. Take $e = (1, 0, 1)$, $f = (0, 1, -1)$ and $g = (1, -1, 1)$. Then $Q(e) = Q(f) = 0$ and $Q(g) = 1$. Also $B(e, f) = 0 + 0 + 1 = 1$, $B(e, g) = 1 + 0 - 1 = 0$ and $B(f, g) = 0 - 1 + 1 = 0$. So $Q(xe + yf + zg) = 2xy + z^2$. The matrix with the rows $e, f, g$ has the determinant $1 \cdot (1 - 1) + 1 \cdot (0 - 1) = -1$.
+1. Let $Q = x^2 + y^2 - z^2$ with the bilinear form $B$. Take $e = (1, 0, 1)$, $f = (0, 1, -1)$ and $g = (1, -1, 1)$. Then $Q(e) = Q(f) = 0$ and $Q(g) = 1$. Also $B(e, f) = 1$ and $B(e, g) = B(f, g) = 0$. So $Q(xe + yf + zg) = 2xy + z^2$. The matrix with the rows $e, f, g$ has the determinant $-1$.
 2. All values of $2xy$ at whole numbers are even, but $x^2 - y^2$ has the value $1$ at $(1, 0)$. Equivalent forms over $\mathbb{Z}$ have the same values.
 3. We have $x^2 + y^2 - z^2 \cong (x^2 - y^2) \perp z^2$ by exchanging variables. So $2xy \perp \langle 1 \rangle$ and $(x^2 - y^2) \perp \langle 1 \rangle$ are equivalent, but we cannot cancel $\langle 1 \rangle$.
 :::
@@ -141,15 +139,15 @@ Here $d = 9 = 1$. The only symbol that is not $1$ is $(3, 3) = -1$, so $\varepsi
 ::: solution exr:lqfm-nine-variables
 We multiply $Q_1$ and $Q_2$ by a power of $t$, so that all coefficients are in $\mathcal{O} = \mathbb{F}_q[[t]]$. By part 2 of @prop:lhen-compactness it is enough to find, for each $r \geq 1$, a primitive common zero modulo $t^r$.
 
-Fix $r$. We replace each coefficient by its part of degree less than $r$. This changes nothing modulo $t^r$. So we may take the coefficients to be polynomials of degree at most $r - 1$. We look for a zero with $x_i = \sum_{j < m}x_{ij}t^j$ and $x_{ij} \in \mathbb{F}_q$. These are $9m$ unknowns. The value $Q_1(x)$ is a polynomial in $t$ of degree at most $2(m - 1) + r - 1$. Its $2m + r - 2$ coefficients are quadratic forms in the $x_{ij}$, or zero. The same holds for $Q_2$. The sum of all degrees is at most $2 \cdot 2 \cdot (2m + r - 2) = 8m + 4r - 8$. This is less than $9m$ if $m > 4r - 8$. For such an $m \geq 1$ the theorem gives a common zero $x \neq 0$ whose coordinates are polynomials.
+Fix $r$. Modulo $t^r$ we may take the coefficients to be polynomials of degree at most $r - 1$. We look for a zero with $x_i = \sum_{j < m}x_{ij}t^j$ and $x_{ij} \in \mathbb{F}_q$. These are $9m$ unknowns. The value $Q_1(x)$ is a polynomial in $t$ of degree at most $2(m - 1) + r - 1$. Its $2m + r - 2$ coefficients are quadratic forms in the $x_{ij}$, or zero. The same holds for $Q_2$. The sum of all degrees is at most $2 \cdot 2 \cdot (2m + r - 2) = 8m + 4r - 8$. This is less than $9m$ if $m > 4r - 8$. For such an $m \geq 1$ the theorem gives a common zero $x \neq 0$ whose coordinates are polynomials.
 
-We divide $x$ by the largest power of $t$ that divides all coordinates. The result is still a common zero of the two forms with polynomial coefficients, and it is primitive. So it is a primitive common zero of $Q_1$ and $Q_2$ modulo $t^r$.
+We divide $x$ by the largest power of $t$ that divides all coordinates. The result is a primitive common zero of $Q_1$ and $Q_2$ modulo $t^r$.
 :::
 
 ::: solution exr:lqfm-class-count
 By @cor:lcdv-square-classes there are $N = 2^{d + 2}$ square classes. @prop:lqfm-existence gives $2^{d + 2}$ classes of rank $1$, $2^{d + 3} - 1$ classes of rank $2$, and $2^{d + 3}$ classes of each rank $n \geq 3$.
 
-By @cor:lqfm-anisotropic the number of anisotropic classes is $N + 2(N - 1) + N + 1 = 4N - 1 = 2^{d + 4} - 1$. For $\mathbb{Q}_2$ this is $8 + 14 + 8 + 1 = 31$. If we count the form of rank $0$ too, we get the power of two $2^{d + 4}$.
+By @cor:lqfm-anisotropic the number of anisotropic classes is $N + 2(N - 1) + N + 1 = 4N - 1 = 2^{d + 4} - 1$. For $\mathbb{Q}_2$ this is $8 + 14 + 8 + 1 = 31$.
 :::
 
 ::: solution exr:lqfm-other-convention
@@ -157,15 +155,15 @@ The new factors are $(a_i, a_i) = (a_i, -1)$, and their product is $(-1, a_1 \cd
 
 *Sums.* We have $(-1, d(Q \perp Q')) = (-1, d(Q))(-1, d(Q'))$. So $\tilde\varepsilon(Q \perp Q') = \tilde\varepsilon(Q)\,\tilde\varepsilon(Q')\,(d(Q), d(Q'))$, the same rule as before.
 
-*Zeros.* For $n = 2$ the condition is $d = -1$ as before, and then $\tilde\varepsilon = (-1, -1)$. For $n = 3$ the condition $\varepsilon = (-1, -d)$ becomes $\tilde\varepsilon = (-1, -d)(-1, d) = (-1, -1)$. For $n = 4$ it is $d \neq 1$ or $\tilde\varepsilon = (-1, -1)$, because $\tilde\varepsilon = \varepsilon$ for $d = 1$. So in this convention the sign $(-1, -1)$ stands in all three cases.
+*Zeros.* For $n = 2$ the condition is $d = -1$ as before, and then $\tilde\varepsilon = (-1, -1)$. For $n = 3$ the condition $\varepsilon = (-1, -d)$ becomes $\tilde\varepsilon = (-1, -d)(-1, d) = (-1, -1)$. For $n = 4$ it is $d \neq 1$ or $\tilde\varepsilon = (-1, -1)$, because $\tilde\varepsilon = \varepsilon$ for $d = 1$.
 :::
 
 ::: solution exr:lqfm-even-clifford
 Let $Q \cong \langle a, b, c \rangle$ with the orthogonal basis $e_1, e_2, e_3$. The product $abc$ is a square, so after a change of $e_3$ by a factor we may take $abc = 1$. In the Clifford algebra $e_1^2 = a$, $e_2^2 = b$, $e_3^2 = c$, and different $e_i$ anticommute. The even part has the basis $1, e_1e_2, e_2e_3, e_1e_3$.
 
-Put $u = e_1e_2$ and $w = e_2e_3$. Then $u^2 = -ab$ and $w^2 = -bc$. Also $uw = e_1e_2^2e_3 = b\,e_1e_3$, and $wu = e_2e_3e_1e_2 = e_3e_1e_2^2 = -b\,e_1e_3$. So $wu = -uw$. By @lem:csa-quaternion-maps there is a homomorphism $\mathsf A_{-ab, -bc} \to \operatorname{Cl}^0(Q)$. The algebra on the left is simple, so the map is injective, and both sides have dimension $4$. So $\operatorname{Cl}^0(Q) \cong \mathsf A_{-ab, -bc}$.
+Put $u = e_1e_2$ and $w = e_2e_3$. Then $u^2 = -ab$ and $w^2 = -bc$. Also $uw = e_1e_2^2e_3 = b\,e_1e_3$, and $wu = e_2e_3e_1e_2 = e_3e_1e_2^2 = -b\,e_1e_3$. So $wu = -uw$. By @lem:csa-quaternion-maps there is a homomorphism $\mathsf A_{-ab, -bc} \to \operatorname{Cl}^0(Q)$. The algebra on the left is simple, and both sides have dimension $4$. So $\operatorname{Cl}^0(Q) \cong \mathsf A_{-ab, -bc}$.
 
-By @eq:lqfm-quaternion-norm the norm on the pure quaternions of this algebra is $\langle ab, bc, (-ab)(-bc) \rangle = \langle ab, bc, ab^2c \rangle \cong \langle ab, bc, ac \rangle$. From $abc = 1$ we get $ab = \frac1c$, which is $c$ up to squares. In the same way $bc$ is $a$ and $ac$ is $b$. So the norm on the pure quaternions is equivalent to $\langle c, a, b \rangle \cong Q$, and the whole norm is $\langle 1 \rangle \perp Q$.
+By @eq:lqfm-quaternion-norm its norm on the pure quaternions is $\langle ab, bc, ab^2c \rangle \cong \langle ab, bc, ac \rangle$. As $abc = 1$, this is $\langle c, a, b \rangle \cong Q$ up to squares, and the whole norm is $\langle 1 \rangle \perp Q$.
 
 By @lem:lqfm-quaternion-norm $\operatorname{Cl}^0(Q) \cong \operatorname{Cl}^0(Q')$ if and only if $\langle 1 \rangle \perp Q \cong \langle 1 \rangle \perp Q'$. By @thm:lqfm-cancellation this is the same as $Q \cong Q'$.
 :::
@@ -180,7 +178,7 @@ The function `Invariants` in `examples/T5/hilbert` gives the class. With the ran
 
 All $16$ classes occur, and $583$ of the $1000$ forms are isotropic.
 
-*The expected shares.* A random whole number has even $2$-adic valuation with probability $\frac12 + \frac18 + \dots = \frac23$. The four classes of units are equally frequent. So each of the classes $1, 3, 5, 7$ has the probability $\frac16$, and each of $2, 6, 10, 14$ has the probability $\frac1{12}$. The sum over the $8^3$ triples of classes gives the share of each class of forms. For $d$ in $1, 3, 5, 7$ the isotropic class has the share $\frac1{12}$ and the anisotropic one $\frac5{108}$. For $d$ in $2, 6, 10, 14$ the shares are $\frac1{16}$ and $\frac{25}{432}$. So the share of the isotropic forms is $4 \cdot \frac1{12} + 4 \cdot \frac1{16} = \frac7{12}$, which means about $583$ of $1000$. In each class of $d$ the isotropic form is the more frequent one.
+*The expected shares.* A random whole number has even $2$-adic valuation with probability $\frac12 + \frac18 + \dots = \frac23$. The four classes of units are equally frequent. So each of the classes $1, 3, 5, 7$ has the probability $\frac16$, and each of $2, 6, 10, 14$ has the probability $\frac1{12}$. The sum over the $8^3$ triples of classes gives the share of each class of forms. For $d$ in $1, 3, 5, 7$ the isotropic class has the share $\frac1{12}$ and the anisotropic one $\frac5{108}$. For $d$ in $2, 6, 10, 14$ the shares are $\frac1{16}$ and $\frac{25}{432}$. So the share of the isotropic forms is $4 \cdot \frac1{12} + 4 \cdot \frac1{16} = \frac7{12}$, which means about $583$ of $1000$.
 :::
 
 ::: solution exr:lqfm-lean-three-squares
@@ -225,5 +223,5 @@ example (x y z : ℚ_[2]) (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) :
     · obtain ⟨hz, hx, hy⟩ := all_zero z x y (a.trans b) b (by linear_combination h)
       exact ⟨hx, hy, hz⟩
 ```
-The first lemma is a check of the $16$ pairs of residues modulo $4$, and `decide` does it. The second lemma divides by $x$, which has the largest absolute value, so that $\frac yx$ and $\frac zx$ are in $\mathbb{Z}_2$. The rest is a choice of the largest coordinate.
+The first lemma checks the $16$ pairs of residues modulo $4$. The second lemma divides by the largest coordinate $x$. The rest is the choice of this coordinate.
 :::

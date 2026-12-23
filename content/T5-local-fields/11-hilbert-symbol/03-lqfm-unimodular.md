@@ -20,7 +20,7 @@ Let $k$ be a finite field with an odd number $q$ of elements.
 3. If $n \geq 2$, then $Q$ represents $1$, and $Q \cong \langle 1 \rangle \perp Q'$ with $d(Q') = d(Q)$ by @eq:lqfm-split. We go on with $Q'$ until the rank is $1$. The rest is $\langle d \rangle$. Equivalent forms have the same rank and the same discriminant.
 :::
 
-So for each rank $n \geq 1$ there are two classes. The rank and the discriminant are a complete answer over $k$. For a local field this will not be enough, but it is enough for the forms that come from $k$.
+So for each rank $n \geq 1$ there are two classes.
 
 ## Unit forms
 
@@ -65,10 +65,8 @@ Now let $\bar Q_0$ and $\bar Q_1$ be anisotropic, and suppose that $Q_0(x) + \pi
 If the rank is at least $5$, then $Q_0$ or $Q_1$ has rank at least $3$, and @prop:lqfm-finite gives a zero.
 :::
 
-This corollary is a fast test by hand. It needs only squares in the residue field.
-
 ::: example ex:lqfm-three-squares (Three squares)
-The form $x^2 + y^2 + z^2$ is a unit form over $\mathbb{Z}_p$ for each odd $p$. So it has a zero in $\mathbb{Q}_p$. Here are three of them.
+The form $x^2 + y^2 + z^2$ is a unit form over $\mathbb{Z}_p$ for each odd $p$. So it has a zero in $\mathbb{Q}_p$.
 
 - $p = 3$: we have $1 + 1 + 1 \equiv 0 \pmod 3$. The number $-2 \equiv 1$ is a square in $\mathbb{Z}_3$, and the zero is $(1, 1, \sqrt{-2})$.
 - $p = 5$: the zero is $(1, \sqrt{-1}, 0)$, with $\sqrt{-1} \equiv 2$.
@@ -84,7 +82,7 @@ For $Q' = \langle 1, 1, 7, 7 \rangle$ both parts have $-d = -1 \equiv 6$, and th
 :::
 
 ::: pitfall pit:lqfm-two (The prime $2$ is different)
-Over $\mathbb{Z}_2$ almost every step of this section fails. The form $x^2 + y^2 + z^2$ has rank $3$ and discriminant $1$, and it has no zero in $\mathbb{Q}_2$. The form $2xy$ has the matrix with the rows $(0, 1)$ and $(1, 0)$ of determinant $-1$, but all its values are even. So over $\mathbb{Z}_2$ it is not equivalent to a diagonal form with unit entries. And a unit is a square only if it is $1$ modulo $8$, so its class in $\mathbb{F}_2$ says nothing. The Hilbert symbol will treat all residue characteristics at once.
+Over $\mathbb{Z}_2$ almost every step of this section fails. The form $x^2 + y^2 + z^2$ has rank $3$ and discriminant $1$, and it has no zero in $\mathbb{Q}_2$. The form $2xy$ has the matrix with the rows $(0, 1)$ and $(1, 0)$ of determinant $-1$, but all its values are even. So over $\mathbb{Z}_2$ it is not equivalent to a diagonal form with unit entries. And a unit is a square only if it is $1$ modulo $8$, so its class in $\mathbb{F}_2$ says nothing.
 :::
 
 ::: check chk:lqfm-unimodular

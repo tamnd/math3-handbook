@@ -2,10 +2,9 @@
 title: Summary
 ---
 
-- A nondegenerate form with a zero splits off the hyperbolic form $H$, and it is universal (@prop:lqfm-isotropic). By Witt's theorems we can cancel a common part (@thm:lqfm-cancellation), and each form is $H^m \perp Q_0$ with an anisotropic $Q_0$ that is unique up to equivalence (@thm:lqfm-decomposition).
+- A nondegenerate form with a zero splits off the hyperbolic form $H$, and it is universal (@prop:lqfm-isotropic). A common part can be cancelled (@thm:lqfm-cancellation), and each form is $H^m \perp Q_0$ with a unique anisotropic part $Q_0$ (@thm:lqfm-decomposition).
 - Over a finite field of odd order the rank and the discriminant decide the class, and each form of rank $3$ has a zero (@prop:lqfm-finite). For an odd residue characteristic two unit forms over the residue field decide if a form has a zero (@cor:lqfm-two-parts).
-- The Hilbert symbol $(a, b)$ is $1$ if $z^2 = ax^2 + by^2$ has a nontrivial solution, which means that $b$ is a norm from $K(\sqrt a)$ (@prop:lqfm-norm). Over a local field it is bimultiplicative and nondegenerate (@thm:lqfm-symbol).
-- There are short formulas for the symbol for odd $q$ and for $\mathbb{Q}_2$ (@thm:lqfm-formulas).
+- The Hilbert symbol $(a, b)$ is $1$ if $z^2 = ax^2 + by^2$ has a nontrivial solution, which means that $b$ is a norm from $K(\sqrt a)$ (@prop:lqfm-norm). Over a local field it is bimultiplicative and nondegenerate (@thm:lqfm-symbol), with short formulas for odd $q$ and for $\mathbb{Q}_2$ (@thm:lqfm-formulas).
 - The Hasse invariant is the product of the symbols $(a_i, a_j)$ with $i < j$. It depends only on the class of the form (@thm:lqfm-hasse-invariant).
 - Rank, $d$ and $\varepsilon$ decide if a form has a zero (@thm:lqfm-isotropy). From rank $5$ on there is always one. The same three invariants decide the class (@thm:lqfm-classification).
 - Over a local field there is exactly one quaternion algebra $D$ that is a division algebra, and its norm is the only anisotropic form of rank $4$ (@thm:lqfm-quaternion).

@@ -98,4 +98,4 @@ example (x y z : ℚ_[2]) (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) :
 - Look at the row of $5$ in @fig:lqfm-table for $\mathbb{Q}_2$ and at the line of $\mathbb{Q}_2(\sqrt5)$ in @fig:lqfm-norms. Which property of the field do both show?
 - A friend finds $x$ with $x_1^2 + x_2^2 + x_3^2 \equiv 0 \pmod{2^{20}}$ and says that the form is isotropic over $\mathbb{Q}_2$. Which question do you ask?
 - *Teach it.* Explain in five minutes why $x^2 + y^2 = 3z^2$ has no zero over $\mathbb{Q}_2$ and $\mathbb{Q}_3$, first with congruences and then with the symbol. Let your listener do $x^2 + y^2 = 7z^2$.
-- Project: extend the program to the field $\mathbb{Q}_2(i)$ with the table of @exr:lqfm-gaussian. Write a number as a product of powers of $5$, $i$, $\eta$, $\pi$ and a square. How do you find the exponents from finitely many digits?
+- Project: extend the program to the field $\mathbb{Q}_2(i)$ with the table of @exr:lqfm-gaussian. How do you find the exponents of a number in this basis from finitely many digits?

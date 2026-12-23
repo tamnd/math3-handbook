@@ -17,16 +17,16 @@ It always has the solution $(0, 0, 0)$, so from now on a *zero* or a *point* is 
 We say that $2$ and $3$ are the *bad places* of @eq:lqfm-opening. One bad place is enough to see that there is no rational zero.
 
 ::: example ex:lqfm-minus-one (The equation $x^2 + y^2 = -z^2$)
-Over $\mathbb{R}$ there is no zero, since the left side is not negative and the right side is not positive. For $p = 2$ the argument is the one from above, with the same sum $x^2 + y^2 + z^2$. For an odd prime $p$ we find $x$ and $y$ with $x^2 + y^2 \equiv -1$ by the same count, and this zero lifts. So the bad places are $2$ and $\mathbb{R}$.
+Over $\mathbb{R}$ there is no zero, since the left side is not negative and the right side is not positive. For $p = 2$ the argument from above works, with the same sum $x^2 + y^2 + z^2$. For an odd prime $p$ we find $x$ and $y$ with $x^2 + y^2 \equiv -1$ by the same count, and this zero lifts. So the bad places are $2$ and $\mathbb{R}$.
 :::
 
-In both examples there were two bad places, and $\mathbb{R}$ counts as a place. The last two rows of @fig:lqfm-opening show $\mathbb{R}$ with $2$ and $\mathbb{R}$ with $3$. The first row, $x^2 + y^2 = 5z^2$, has the zero $(2, 1, 1)$ in $\mathbb{Q}$, so no place is bad. Is the number of bad places always even? It is. This is a theorem of Hilbert, and Chapter 12 proves it. It means that the places know about each other: if we have checked all places except one, then we know the answer at the last one.
+In both examples there were two bad places, and $\mathbb{R}$ counts as a place. The last two rows of @fig:lqfm-opening show $\mathbb{R}$ with $2$ and $\mathbb{R}$ with $3$. The first row, $x^2 + y^2 = 5z^2$, has the zero $(2, 1, 1)$ in $\mathbb{Q}$, so no place is bad. Is the number of bad places always even? It is. This is a theorem of Hilbert, and Chapter 12 proves it. So if we have checked all places except one, then we know the answer at the last one.
 
 To prove such a theorem we need a way to compute with the answers. We write the answer at a place $v$ as a sign. For $a, b \in \mathbb{Q}^\times$ let
 $$ (a, b)_v = \begin{cases} 1 & \text{if } z^2 = ax^2 + by^2 \text{ has a zero in the field } \mathbb{Q}_v , \\ -1 & \text{if not.} \end{cases} $$ {#eq:lqfm-sign}
 Here $v$ is a prime $p$, or $v = \infty$ with $\mathbb{Q}_\infty = \mathbb{R}$. The equation @eq:lqfm-opening is $x^2 = 3z^2 - y^2$. So its sign at $v$ is $(3, -1)_v$, and we have found that this is $-1$ for $v = 2$ and $v = 3$, and $1$ for all other $v$. An even number of bad places means that the product of all signs is $1$.
 
-The definition does not show how the sign for $bb'$ depends on the signs for $b$ and for $b'$. The answer is the best that one could hope for: the sign of the product is the product of the signs. The proof in @sec:lqfm-symbol uses what we know about norms from quadratic extensions. Before this we need some algebra of quadratic forms that holds over each field.
+How does the sign for $bb'$ depend on the signs for $b$ and $b'$? The sign of the product is the product of the signs. The proof in @sec:lqfm-symbol uses the norms from quadratic extensions. Before this we need some algebra of quadratic forms that holds over each field.
 
 ::: check chk:lqfm-opening
 1. Find a zero of $x^2 + y^2 = 3z^2$ modulo $7$ with $z = 1$. Which coordinate can you correct to get a zero in $\mathbb{Z}_7$?
