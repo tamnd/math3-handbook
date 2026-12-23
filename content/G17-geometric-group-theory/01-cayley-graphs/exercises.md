@@ -7,7 +7,7 @@ List the elements of the ball of radius $2$ about $0$ in $\mathbb{Z}$ with the g
 :::
 
 ::: exercise exr:wmet-plane-sphere {level=1}
-Find the number of elements of length exactly $n$ in $\mathbb{Z}^2$ for the generators $(1, 0)$, $(0, 1)$ and $(1, 1)$. Draw the ball of radius $2$.
+Show that $\mathbb{Z}^2$ has $4n$ elements of length $n \ge 1$ for the generators $(1, 0)$ and $(0, 1)$. How many has it if you add the generator $(1, 1)$? Draw the ball of radius $2$ for both cases.
 :::
 
 ::: exercise exr:wmet-six {level=1}

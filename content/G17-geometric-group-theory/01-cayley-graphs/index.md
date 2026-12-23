@@ -2,13 +2,13 @@
 title: "Cayley graphs and the word metric"
 ---
 
-You can walk on the integers with steps of size $1$, or with steps of size $2$ and $3$. Close up, the two graphs of these walks look different: the first is a line, and the second is a band of crossing edges (@fig:wmet-opening). From far away, both look like one long line. This chapter turns that remark into geometry. It gives each group with a finite set of generators a distance, and it asks which facts about the group you can read from the distance.
+You can walk on the integers with steps of size $1$, or with steps of size $2$ and $3$. Close up, the two graphs of these walks look different: the first is a line, and the second is a band of crossing edges (@fig:wmet-opening). From far away, both look like one long line. This chapter gives each group with a finite set of generators a distance, and it asks which facts about the group you can read from the distance.
 
 ::: figure fig:wmet-opening {fig=g17-wmet-opening width=1.0}
 Two Cayley graphs of $\mathbb{Z}$, from $-7$ to $7$. (a) The generator $1$. (b) The generators $2$ and $3$, with solid lines for $2$ and dashed lines for $3$. The numbers under the points are the distances from $0$. The heavy path in (b) goes from $0$ to $7$ in three steps.
 :::
 
-A3 drew the Cayley graph of a group and read words as walks. G5 built a space with a given fundamental group. Here both ideas become tools: relations turn into loops and discs, and subgroups of finite index turn into finite coverings.
+A3 drew the Cayley graph of a group, and G5 built a space with a given fundamental group. Here both become tools: relations turn into loops and discs, and subgroups of finite index turn into finite coverings.
 
 ## Goals
 
@@ -19,7 +19,7 @@ After this chapter you can:
 - build the Cayley complex of a presentation, and read a relation as a loop filled with discs;
 - find the area of a word, and say what the Dehn function tells about the word problem;
 - pass finite generation and finite presentation to subgroups of finite index;
-- compute in the Heisenberg group, the lamplighter group and the group $\mathrm{BS}(1, 2)$, and find distorted subgroups;
+- compute in the Heisenberg group, the lamplighter group and the group $BS(1, 2)$, and find distorted subgroups;
 - prove that a group is residually finite, and use it to decide the word problem.
 
 ## Prerequisites

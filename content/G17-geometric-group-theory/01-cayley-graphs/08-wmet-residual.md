@@ -2,13 +2,13 @@
 title: Seeing a group through its finite quotients
 ---
 
-An integer $k \ne 0$ is not $0$ modulo some $m$. So the finite quotients of $\mathbb{Z}$ together see each element. For which groups is this true, and what can you do with it?
+An integer $k \ne 0$ is not $0$ modulo some $m$. So the finite quotients of $\mathbb{Z}$ together see each element. For which groups is this true?
 
 ::: definition def:wmet-residually-finite (Residually finite groups)
 A group $G$ is a **residually finite group** if for each $g \ne 1$ in $G$ there is a homomorphism $\varphi$ from $G$ to a finite group with $\varphi(g) \ne 1$.
 :::
 
-By @lem:wmet-finitely-many this says that the subgroups of finite index in $G$ have the intersection $\{ 1 \}$. The property passes to subgroups, by restriction of $\varphi$. For finitely many elements $g_1, \dots, g_n \ne 1$ one homomorphism is enough: combine the $\varphi_i$ to a homomorphism into the product of the finite groups.
+By @lem:wmet-finitely-many this says that the subgroups of finite index in $G$ have the intersection $\{ 1 \}$. The property passes to subgroups, by restriction of $\varphi$.
 
 ::: proposition prop:wmet-integer-matrices (Groups of integer matrices)
 Each subgroup of $\mathrm{GL}(n, \mathbb{Z})$ is residually finite.
@@ -39,7 +39,7 @@ Each finitely generated residually finite group is Hopfian.
 :::
 
 ::: proof
-Let $\varphi \colon G \to G$ be surjective with $\varphi(g) = 1$ for some $g \ne 1$. Choose a homomorphism $\psi$ to a finite group $Q$ with $\psi(g) \ne 1$. For $n \ge 0$ let $\psi_n = \psi \circ \varphi^n$. Since $\varphi^n$ is surjective, there is $g_n$ with $\varphi^n(g_n) = g$. Then $\psi_n(g_n) = \psi(g) \ne 1$, but $\psi_m(g_n) = 1$ for all $m > n$, since $\varphi^m(g_n) = \varphi^{m-n}(g) = 1$. So the homomorphisms $\psi_0, \psi_1, \dots$ are all different. But a homomorphism from $G$ to $Q$ is determined by the images of finitely many generators, so there are only finitely many. This is a contradiction.
+Let $\varphi \colon G \to G$ be surjective with $\varphi(g) = 1$ for some $g \ne 1$. Choose a homomorphism $\psi$ to a finite group $Q$ with $\psi(g) \ne 1$. For $n \ge 0$ let $\psi_n = \psi \circ \varphi^n$. Since $\varphi^n$ is surjective, there is $g_n$ with $\varphi^n(g_n) = g$. Then $\psi_n(g_n) = \psi(g) \ne 1$, but $\psi_m(g_n) = 1$ for all $m > n$, since $\varphi^m(g_n) = \varphi^{m-n}(g) = 1$. So the homomorphisms $\psi_0, \psi_1, \dots$ are all different. But a homomorphism from $G$ to $Q$ is determined by the images of finitely many generators, so there are only finitely many.
 :::
 
 For example, if $n$ elements generate $F_n$, they are a basis: the homomorphism that sends the letters to them is surjective, so it is an isomorphism. Not every finitely generated group is Hopfian. Baumslag and Solitar found that $BS(2, 3)$ is not [@baumslagsolitar1962]. The map with $a \mapsto a^2$ and $t \mapsto t$ is a surjective homomorphism, since the image contains $a^2$ and $ta^2t^{-1} = a^3$. It sends $[tat^{-1}, a]$ to $[a^3, a^2] = 1$. Chapter 6 shows that this commutator is not $1$ in $BS(2, 3)$. So $BS(2, 3)$ is not residually finite.

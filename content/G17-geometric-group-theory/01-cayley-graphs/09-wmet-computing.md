@@ -28,7 +28,7 @@ For the Heisenberg group the normal form is $(p, q, r)$. For $BS(1, 2)$ it is $(
 
 Up to $n = 3$ the balls of $H(\mathbb{Z})$ and $F_2$ have the same size. So no reduced word with $1$ to $6$ letters is $1$ in $H(\mathbb{Z})$. The word $yxyx^{-1}y^{-1}xy^{-1}x^{-1}$ with $8$ letters is the reduced form of $[y, [x, y]]$, so it is $1$. At $n = 4$ the balls differ.
 
-For the lamplighter group you do not need a search. @prop:wmet-lamplighter-length gives the length directly, and the program checks it against the search.
+For one element of $L_2$ with $20$ lit lamps a search is hopeless, but @prop:wmet-lamplighter-length gives the length at once. The tests of the program check the formula against the search.
 
 ::: algorithm alg:wmet-lamplighter (Length in the lamplighter group)
 Input: a finite set $A$ of lit lamps and the place $p$ of the man. Output: $|(A, p)|$.
@@ -39,8 +39,6 @@ Input: a finite set $A$ of lit lamps and the place $p$ of the man. Output: $|(A,
 
 ```go file=examples/G17/cayley/lamp.go region=lamp
 ```
-
-The two algorithms answer different questions. The search gives a whole ball, but the ball of radius $n$ in $L_2$ grows exponentially. The formula gives the length of one element with hundreds of lit lamps at once.
 
 ::: check chk:wmet-computing
 1. How many products does @alg:wmet-ball compute for $F_2$ and $n = 3$?
