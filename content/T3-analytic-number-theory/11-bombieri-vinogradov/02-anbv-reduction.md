@@ -12,7 +12,7 @@ Let $\psi(y, \chi) = \sum_{n \le y} \Lambda(n) \chi(n)$. There are four characte
 The four characters modulo 12 as rows of values for $1 \le n \le 12$, and the primitive character that induces each of them, with its conductor. A full dot is the value 1, an open dot the value $-1$, and a small cross the value 0. The shaded columns are the $n$ where the two rows can differ.
 :::
 
-| Conductor of $\chi$ | $\psi(10^6, \chi)$ | $\psi(10^6, \chi^*)$ | Difference |
+| Conductor of $\chi$ | $\psi(10^6, \chi)$ | $\psi(10^6, \chi^*)$ | Size of the difference |
 | --- | --- | --- | --- |
 | 1 | 999560.244 | 999586.597 | 26.353 |
 | 3 | 715.697 | 715.004 | 0.693 |

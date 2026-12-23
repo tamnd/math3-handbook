@@ -23,7 +23,7 @@ ALT = ("Logarithmic axes, Q from 1 to 1000. Three thin parallel lines rise by th
 
 @figure("t3-anbv-bdh", size=(FULL * 0.85, 3.0), aspect="auto", alt=ALT)
 def squares(c):
-    c.axes(0, 3, 2, 10, xlabel="Q", ylabel="", xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"], yticks=[2, 4, 6, 8, 10],
+    c.axes(0, 3, 2, 10.5, xlabel="Q", ylabel="", xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"], yticks=[2, 4, 6, 8, 10],
            yticklabels=["10^{%d}" % k for k in (2, 4, 6, 8, 10)], origin=(0, 2), over=0.12, zero="")
     places = [10 ** (j / 60) for j in range(181)]
     qs = sorted({round(q) for q in places})

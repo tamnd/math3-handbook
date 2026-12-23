@@ -64,7 +64,7 @@ The sum of the largest errors for $q \le Q$, divided by $\pi(x)$. Solid: $x = 10
 
 The measured level grows with $x$. If the sum has the size $\sqrt{xQ}$ up to logarithms, as for random errors, then $Q_s$ is about $x$ divided by a power of $\log x$, and the measured level tends to 1. For $x = 10^8$ and $s = 0.2$ it is already above $\frac12$. No table can prove a level, since a level is a statement about $x \to \infty$.
 
-The last two rows are long runs. In the folder `examples` the command `go test -v ./T3/average -run TestLevel -args -level 10000000` takes about one minute of processor time. The last row needs `go test -v -timeout 3h ./T3/average -run TestLevel -args -level 100000000 -upto 11500`, which is about half an hour.
+The last two rows are long runs. In the folder `examples` the command `go test -v ./T3/average -run TestLevel -args -level 10000000` takes about one minute of processor time. The last row needs `go test -v -timeout 3h ./T3/average -run TestLevel -args -level 100000000 -upto 11500`, which takes about 11 minutes of processor time.
 
 ## The sum over the divisors
 

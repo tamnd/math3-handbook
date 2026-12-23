@@ -122,7 +122,7 @@ Now take $Q_1 = 2^{-j} Q$ with $j \ge 1$ and $Q_1 > \sqrt Q$. There $L \ge \log 
 :::
 
 ::: solution exr:anbv-prime-plus-product
-$R(n) = \sum_{p < n} \tau(n - p)$. Let $L = \log n$ and $D_0 = \sqrt n \, L^{-6}$. The constants $c_1, c_2$ below are absolute.
+$R(n) = \sum_{p < n} \tau(n - p)$. Let $L = \log n$ and $D_0 = \sqrt n \, L^{-6}$. The constant $c_1$ below is absolute.
 
 *Primes that divide $n$.* There are $O(L)$ of them, and $\tau(m) = O(m^{1/4})$. They give $O(\sqrt n)$. For $p \nmid n$ every divisor $d$ of $n - p$ is prime to $n$, because a common prime would divide $p$.
 
@@ -203,10 +203,10 @@ theorem change {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (N : ℕ) :
   · have h1 : χ.primitiveCharacter n = χ n := by
       simpa using χ.primitiveCharacter_apply_of_isCoprime
         (Nat.isCoprime_iff_coprime.2 h)
-    rw [if_neg (not_not.2 h)]
+    rw [ite_eq_right (not_not.2 h)]
     exact le_of_eq (by rw [h1, sub_self, norm_zero])
   · have h0 : χ n = 0 := χ.map_nonunit fun u => h ((ZMod.isUnit_iff_coprime n q).1 u)
-    rw [if_pos h, h0, mul_zero, zero_sub, norm_neg, norm_mul, Complex.norm_real,
+    rw [ite_eq_left h, h0, mul_zero, zero_sub, norm_neg, norm_mul, Complex.norm_real,
       Real.norm_of_nonneg vonMangoldt_nonneg]
     exact mul_le_of_le_one_right vonMangoldt_nonneg (DirichletCharacter.norm_le_one _ _)
 ```

@@ -15,14 +15,14 @@ assert abs(PSI - 999586.597) < 1e-2
 DOTS = [(log10(Q), log10(PSI + s)) for Q, s in ((10, 10078.41), (30, 170346.99), (100, 2752863.97), (1000, 430173016.54))]
 assert all(10 ** v < sum(10 ** f(u) for f in TERMS) for u, v in DOTS)
 print(DOTS)
-ALT = ("Logarithmic axes, Q from 1 to 1000 and sums from a million to a billion. The solid line x is horizontal. The dashed line "
+ALT = ("Logarithmic axes, Q from 1 to 1000 and sums from a hundred thousand to a billion. The solid line x is horizontal. The dashed line "
        "crosses it at Q = 10, and the steeper dotted line crosses the dashed one at Q = 100 and ends at a billion. Four dots lie "
        "near the solid line for Q = 10 and 30, and below the highest line for Q = 100 and 1000.")
 
 
 @figure("t3-anbv-mean-terms", size=(FULL * 0.85, 2.7), aspect="auto", alt=ALT)
 def terms(c):
-    c.axes(0, 3, 5, 9, xlabel="Q", ylabel="", xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"], yticks=[5, 6, 7, 8, 9],
+    c.axes(0, 3, 5, 9.3, xlabel="Q", ylabel="", xticks=[0, 1, 2, 3], xticklabels=["1", "10", "100", "1000"], yticks=[5, 6, 7, 8, 9],
            yticklabels=["10^{%d}" % k for k in (5, 6, 7, 8, 9)], origin=(0, 5), over=0.12, zero="")
     c.curve([(0, 6), (3, 6)], color="series1", width=1.2)
     c.curve([(0, 5), (3, 8)], color="series2", dash="dashed", width=1.2)

@@ -36,7 +36,7 @@ Let $f(q) \ge 0$ and $F(t) = \sum_{q \le t} \frac{q}{\varphi(q)} f(q)$. Write $\
 :::
 
 ::: exercise exr:anbv-squarefree-shift {level=2}
-Show by @thm:anbv-bombieri-vinogradov that the number of primes $p \le x$ with squarefree $p - 1$ is $\operatorname{li}(x) \prod_p \big( 1 - \frac{1}{p(p - 1)} \big) + O_A\big( x (\log x)^{-A} \big)$. Which moduli occur?
+Show by @cor:anbv-pi-form that the number of primes $p \le x$ with squarefree $p - 1$ is $\operatorname{li}(x) \prod_p \big( 1 - \frac{1}{p(p - 1)} \big) + O_A\big( x (\log x)^{-A} \big)$. Which moduli occur?
 :::
 
 ::: exercise exr:anbv-omega-shift {level=2}
