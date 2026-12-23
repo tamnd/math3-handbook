@@ -2687,3 +2687,49 @@
     vi: giả thuyết Riemann tổng quát
   home: T3/06-zero-free-regions/05-anzr-characters
   prerequisites: [riemann-hypothesis, dirichlet-l-function]
+# T3 Chapter 7 The explicit formula
+- id: perron-formula
+  term:
+    en: Perron's formula
+    vi: công thức Perron
+  forms:
+    en: [Perron formula, formula of Perron]
+    vi: [công thức của Perron]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [dirichlet-series, contour-integral]
+- id: mellin-inversion-holomorphic
+  term:
+    en: Mellin inversion
+    vi: phép nghịch đảo Mellin
+  forms:
+    en: [Mellin inversion formula]
+    vi: [công thức nghịch đảo Mellin]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [perron-formula]
+- id: riemann-von-mangoldt-formula
+  term:
+    en: Riemann-von Mangoldt formula
+    vi: công thức Riemann-von Mangoldt
+  forms:
+    en: [formula of Riemann and von Mangoldt]
+    vi: [công thức của Riemann và von Mangoldt]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [zeta-argument-function, riemann-xi-function]
+- id: zeta-argument-function
+  term:
+    en: argument function
+    vi: hàm acgumen
+  forms:
+    en: [argument function S(T)]
+    vi: [hàm acgumen S(T)]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [riemann-zeta-function, critical-strip]
+- id: riemann-explicit-formula
+  term:
+    en: Riemann's explicit formula
+    vi: công thức tường minh Riemann
+  forms:
+    en: [explicit formula for ψ, explicit formula of Riemann]
+    vi: [công thức tường minh của Riemann]
+  home: T3/07-explicit-formula/05-anxf-explicit
+  prerequisites: [perron-formula, chebyshev-function, riemann-zeta-function]

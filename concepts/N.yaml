@@ -12116,3 +12116,114 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
+  mathlib: none
+- id: oscillatory-integral
+  term:
+    en: oscillatory integral
+    vi: tích phân dao động
+  forms:
+    en: [oscillatory integrals]
+    vi: [các tích phân dao động]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [critical-point]
+  mathlib: none
+- id: nonstationary-phase
+  term:
+    en: nonstationary phase
+    vi: phương pháp pha không dừng
+  forms:
+    en: [method of nonstationary phase]
+    vi: [pha không dừng]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: van-der-corput-lemma
+  term:
+    en: van der Corput lemma
+    vi: bổ đề van der Corput
+  forms:
+    en: [van der Corput's lemma]
+    vi: []
+  home: N13/10-oscillatory-integrals/03-hos-van-der-corput
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: stationary-phase
+  term:
+    en: stationary phase
+    vi: phương pháp pha dừng
+  forms:
+    en: [method of stationary phase]
+    vi: [pha dừng]
+  home: N13/10-oscillatory-integrals/04-hos-stationary-phase
+  prerequisites: [oscillatory-integral, nonstationary-phase]
+  mathlib: none
+- id: spherical-maximal-function
+  term:
+    en: spherical maximal function
+    vi: hàm cực đại mặt cầu
+  forms:
+    en: [spherical maximal functions]
+    vi: [các hàm cực đại mặt cầu]
+  home: N13/10-oscillatory-integrals/09-hos-spherical
+  prerequisites: [hardy-littlewood-maximal-function, surface-measure]
+  mathlib: none
+- id: restriction-problem-fourier
+  term:
+    en: restriction problem for the Fourier transform
+    vi: bài toán hạn chế biến đổi Fourier
+  forms:
+    en: [restriction problem]
+    vi: [bài toán hạn chế]
+  home: N13/11-restriction/01-hrs-opening
+  prerequisites: [lp-space]
+  mathlib: none
+- id: extension-operator-fourier
+  term:
+    en: extension operator of a surface
+    vi: toán tử thác triển của một mặt
+  forms:
+    en: [extension operators of surfaces]
+    vi: [các toán tử thác triển của các mặt]
+  home: N13/11-restriction/02-hrs-tt-star
+  prerequisites: [surface-measure, restriction-problem-fourier]
+  mathlib: none
+- id: tt-star-method
+  term:
+    en: $TT^*$ method
+    vi: phương pháp $TT^*$
+  forms:
+    en: [$TT^*$ methods]
+    vi: [các phương pháp $TT^*$]
+  home: N13/11-restriction/02-hrs-tt-star
+  prerequisites: [extension-operator-fourier, adjoint-operator]
+  mathlib: none
+- id: knapp-example
+  term:
+    en: Knapp example
+    vi: ví dụ Knapp
+  forms:
+    en: [Knapp examples]
+    vi: [các ví dụ Knapp]
+  home: N13/11-restriction/03-hrs-necessary
+  prerequisites: [extension-operator-fourier]
+  mathlib: none
+- id: stein-tomas-theorem
+  term:
+    en: Stein-Tomas theorem
+    vi: định lý Stein-Tomas
+  forms:
+    en: [theorem of Stein and Tomas]
+    vi: [định lý của Stein và Tomas]
+  home: N13/11-restriction/04-hrs-stein-tomas
+  prerequisites: [tt-star-method, hardy-littlewood-sobolev-inequality]
+  mathlib: none
+- id: bochner-riesz-mean
+  term:
+    en: Bochner-Riesz mean
+    vi: trung bình Bochner-Riesz
+  forms:
+    en: [Bochner-Riesz means]
+    vi: [các trung bình Bochner-Riesz]
+  home: N13/11-restriction/07-hrs-bochner-riesz
+  prerequisites: [fourier-multiplier]
+  mathlib: none
