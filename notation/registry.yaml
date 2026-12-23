@@ -1823,6 +1823,8 @@ symbols:
         meaning: the Fejér kernel of order n, the mean of D_0, ..., D_n
       - scope: P4/13-donsker
         meaning: 'the empirical distribution function of n points on [0, 1]'
+      - scope: N16/12-amenable-groups
+        meaning: 'the sets of a Følner sequence, finite subsets of a group with small borders'
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -2855,6 +2857,8 @@ symbols:
         meaning: the part Q_E of the configuration space where U < E
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center 0 and side l, as Q_l
+      - scope: N16/12-amenable-groups
+        meaning: 'the cube [0, n)^d in Z^d, as Q_n'
   - latex: 'V(.)'
     meaning: the vertex set of a graph G
     concept: graph-vertex
@@ -3030,6 +3034,8 @@ symbols:
         meaning: the root system of rank n of so(2n + 1)
       - scope: N16/04-mixing
         meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
+      - scope: N16/12-amenable-groups
+        meaning: 'the ball of radius n of a group with a list of generators, the products of at most n generators'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -3108,6 +3114,8 @@ symbols:
         meaning: 'the operator that sends h to k * h on the square integrable functions on a compact group, as T_k'
       - scope: G17/02-quasi-isometries
         meaning: the regular tree in which each vertex has the valence k, as T_k
+      - scope: N16/12-amenable-groups
+        meaning: 'the map of the group element g in an action, as T_g'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -3539,6 +3547,8 @@ symbols:
         meaning: 'the pullbacks of a descent datum \varphi to the triple tensor product, as \varphi_{12}, \varphi_{23} and \varphi_{13}'
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the matrix coefficient g to <v, gw> of a representation, as varphi_{v,w}'
+      - scope: N16/12-amenable-groups
+        meaning: 'the sum modulo 2 of the bits x_u with u in S, as \varphi_S'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -5124,6 +5134,8 @@ symbols:
         meaning: 'the basis vector of the weight m - 2j of V_m, as p_j'
       - scope: G13/12-functor-of-points
         meaning: the Plücker coordinate of an index set I, as p_I
+      - scope: N16/12-amenable-groups
+        meaning: 'the sum in F_2(a) of the values a^i(1 + a)^j of the places (i, j) in S, as p_S'
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -6777,6 +6789,8 @@ symbols:
         meaning: 'the lamplighter group L_2'
       - scope: G9/06-morse-theory
         meaning: the squared distance L_p(z) = |z - p|^2 from a point p
+      - scope: N16/12-amenable-groups
+        meaning: 'the left shift of a function on a group, (L_s\varphi)(g) = \varphi(sg)'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -8247,6 +8261,8 @@ symbols:
         meaning: 'the space of the homogeneous polynomials of degree m in z_1, z_2, a representation of SU(2) of dimension m + 1, as V_m'
       - scope: G12/09-weyl-formulas
         meaning: 'the space of the weight \mu in a representation V of a compact group, as V_\mu'
+      - scope: N16/12-amenable-groups
+        meaning: 'the operator f -> f \circ T_g of an action, as V_g'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -10296,6 +10312,8 @@ symbols:
         meaning: a Fourier multiplier, a function on R^n
       - scope: N11/07-lp-estimates
         meaning: the multiplier of T, a function of the direction of the frequency
+      - scope: N16/12-amenable-groups
+        meaning: 'an invariant mean on a group'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -11863,6 +11881,8 @@ symbols:
     local:
       - scope: G12/12-lattices
         meaning: 'a discrete subgroup of a Lie group, for example SL(n, Z)'
+      - scope: N16/12-amenable-groups
+        meaning: 'a countable group that acts on a probability space'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -14651,6 +14671,18 @@ symbols:
     meaning: the boundary sphere of the ascending disc of a critical point p
     concept: ascending-disc
     volume: G9
+  # N16 Ergodic Theory, Chapter 12
+  - latex: '\mathcal{I}_\Gamma'
+    meaning: 'the σ-algebra of the sets that each element of an acting group \Gamma keeps'
+    concept: measure-preserving-action
+    volume: N16
+  - latex: 'A_F f'
+    meaning: 'the average of f(T_g x) over the elements g of a finite set F of a group'
+    concept: measure-preserving-action
+    volume: N16
+  - latex: '. \triangle .'
+    meaning: 'the symmetric difference of two sets, the points in exactly one of them'
+    volume: N16
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'

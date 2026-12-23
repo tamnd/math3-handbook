@@ -13326,3 +13326,63 @@
   home: N16/11-multiple-recurrence/08-fmr-dichotomy
   prerequisites: [upper-banach-density, multiple-recurrence, furstenberg-correspondence]
   mathlib: none
+- id: measure-preserving-action
+  term:
+    en: measure-preserving action
+    vi: tác động bảo toàn độ đo
+  forms:
+    en: [measure-preserving actions, action that keeps a measure]
+    vi: [các tác động bảo toàn độ đo]
+  home: N16/12-amenable-groups/02-flr-actions
+  prerequisites: [group-action, measure-preserving-system]
+  mathlib: none
+- id: folner-sequence
+  term:
+    en: Følner sequence
+    vi: dãy Følner
+  forms:
+    en: [Følner sequences]
+    vi: [các dãy Følner]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action]
+  mathlib: IsFoelner
+- id: amenable-group
+  term:
+    en: amenable group
+    vi: nhóm amenable
+  forms:
+    en: [amenable groups, amenable]
+    vi: [các nhóm amenable]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [folner-sequence]
+  mathlib: none
+- id: invariant-mean
+  term:
+    en: invariant mean on a group
+    vi: trung bình bất biến trên một nhóm
+  forms:
+    en: [invariant mean, invariant means]
+    vi: [trung bình bất biến, các trung bình bất biến]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [group-action, banach-limit]
+  mathlib: none
+- id: reiter-condition
+  term:
+    en: Reiter's condition
+    vi: điều kiện Reiter
+  forms:
+    en: [condition of Reiter]
+    vi: [điều kiện của Reiter]
+  home: N16/12-amenable-groups/03-flr-means
+  prerequisites: [amenable-group]
+  mathlib: none
+- id: tempered-folner-sequence
+  term:
+    en: tempered Følner sequence
+    vi: dãy Følner ôn hòa
+  forms:
+    en: [tempered Følner sequences, tempered sequence]
+    vi: [các dãy Følner ôn hòa]
+  home: N16/12-amenable-groups/07-flr-pointwise
+  prerequisites: [folner-sequence]
+  mathlib: none
