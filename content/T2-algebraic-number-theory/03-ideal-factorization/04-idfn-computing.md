@@ -8,7 +8,7 @@ Two lists of generators can give the same ideal, as $(3, 1 + \sqrt{-26}) = (3, 2
 
 Fix an integral basis $\omega_1, \dots, \omega_n$ of $K$ with $\omega_1 = 1$. Such a basis exists, because the group $\mathcal{O}_K/\mathbb{Z}$ has no element of finite order except $0$. We write the coordinates of an element in the order $\omega_n, \dots, \omega_1$, so the coordinate of $1$ comes last. A basis of a nonzero ideal $\mathfrak{a}$ then gives an $n \times n$ matrix of integers with rows for the basis elements. All bases of $\mathfrak{a}$ give matrices with the same row span. By A6, @thm:pidm-hermite, they have one common [[hermite-normal-form|Hermite normal form]].
 
-::: definition def:idfn-hermite (Hermite normal form of an ideal)
+::: definition def:idfn-hermite (Hermite normal form of an ideal) {lean="none: Mathlib has no Hermite normal form of integer matrices"}
 The **Hermite normal form of an ideal** $\mathfrak{a} \neq 0$ for the integral basis $1 = \omega_1, \dots, \omega_n$ is the Hermite normal form of the matrix of a basis of $\mathfrak{a}$ in the coordinates $\omega_n, \dots, \omega_1$.
 :::
 
@@ -20,7 +20,7 @@ The ideal $(2 + \sqrt{-5})$ of $\mathbb{Z}[\sqrt{-5}]$ with two bases. Left: $\g
 
 In a quadratic field we can list all these matrices. Let $\omega$ be $\sqrt d$ or $(1 + \sqrt d)/2$, so that $1, \omega$ is the integral basis of @ex:nfld-quadratic.
 
-::: proposition prop:idfn-quadratic-ideals (Ideals of a quadratic field)
+::: proposition prop:idfn-quadratic-ideals (Ideals of a quadratic field) {lean="none: the description of the ideals of a quadratic field by three integers needs the Hermite normal form and a norm computation, and Mathlib has neither"}
 Let $K$ be a quadratic field with the integral basis $1, \omega$. The nonzero ideals of $\mathcal{O}_K$ are the groups
 $$ c\,\bigl(\mathbb{Z}a + \mathbb{Z}(b + \omega)\bigr), \qquad a, c \geq 1, \quad 0 \leq b < a, \quad a \mid \operatorname{N}(b + \omega) , $$ {#eq:idfn-quadratic-ideal}
 each for one triple $(a, b, c)$. The norm is $ac^2$.
@@ -44,7 +44,7 @@ Three ideals of $\mathbb{Z}[\sqrt{-5}]$ as sublattices, with the norms $2$, $3$ 
 
 The other operations are row reductions. If $\mathfrak{a}$ and $\mathfrak{b}$ have bases $\alpha_i$ and $\beta_j$, then $\mathfrak{a} + \mathfrak{b}$ is spanned by all $\alpha_i$ and $\beta_j$, and $\mathfrak{a}\mathfrak{b}$ by the $n^2$ products $\alpha_i\beta_j$. A6, @alg:pidm-hermite, brings the matrix of these rows into Hermite normal form.
 
-::: algorithm alg:idfn-ideal (Sum, product and norm of ideals)
+::: algorithm alg:idfn-ideal (Sum, product and norm of ideals) {lean="none: the algorithm works on Hermite normal forms of ideals, which Mathlib does not have"}
 Input: nonzero ideals $\mathfrak{a}$ and $\mathfrak{b}$ of $\mathcal{O}_K$ in Hermite normal form. Output: $\mathfrak{a} + \mathfrak{b}$ and $\mathfrak{a}\mathfrak{b}$ in Hermite normal form, and $\operatorname{N}\mathfrak{a}$.
 
 ```go file=examples/T2/ideals/ideals.go region=arithmetic

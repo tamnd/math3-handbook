@@ -17,7 +17,7 @@ The set of all primes has the density $1$, and a finite set has the density $0$.
 
 A5 uses the *natural density*. This is the limit, if it exists, of the share of the primes $p \leq x$ that lie in $A$. The two notions agree in one direction.
 
-::: proposition prop:dzet-natural-density (Natural density gives Dirichlet density)
+::: proposition prop:dzet-natural-density (Natural density gives Dirichlet density) {lean="none: the proof by partial summation uses the natural density of a set of primes, which Mathlib does not have"}
 If a set $A$ of primes has the natural density $\delta$, then it has the Dirichlet density $\delta$.
 :::
 
@@ -29,7 +29,7 @@ We divide by $\log\frac{1}{s-1}$ and let $s$ tend to $1$. The left side is then 
 
 ## Primes of degree 1
 
-::: lemma lem:dzet-degree-one (Primes of residue degree 1)
+::: lemma lem:dzet-degree-one (Primes of residue degree 1) {lean="none: the sum over the primes of residue degree 1 needs the Euler product of the Dedekind zeta function, which Mathlib does not have"}
 Let $K$ be a number field, and let $n_1(p)$ be the number of prime ideals of $K$ over $p$ with residue degree $1$. Then for $1 < s < 2$
 $$ \sum_p\frac{n_1(p)}{p^s} = \log\frac{1}{s-1} + O(1) . $$
 :::
@@ -42,7 +42,7 @@ The terms with $k = 1$ and residue degree $1$ give the sum of the lemma. There a
 
 The lemma holds for each number field, Galois or not. On average over the primes a polynomial that is irreducible over $\mathbb{Q}$ has one root modulo $p$.
 
-::: theorem thm:dzet-split-density (Primes that split completely)
+::: theorem thm:dzet-split-density (Primes that split completely) {lean="none: the proof uses the sum over the primes of residue degree 1, which needs an Euler product that Mathlib does not have"}
 Let $K$ be a Galois extension of $\mathbb{Q}$ of degree $n$. The primes that split completely in $K$ have the Dirichlet density $1/n$.
 :::
 
@@ -60,7 +60,7 @@ The share of the primes that split completely among the first $N$ primes, for $N
 
 ## The primes determine the field
 
-::: corollary cor:dzet-bauer (Bauer)
+::: corollary cor:dzet-bauer (Bauer) {lean="none: the proof uses the density of the primes that split completely, which Mathlib does not have"}
 Let $K$ and $L$ be finite Galois extensions of $\mathbb{Q}$ in $\mathbb{C}$. If all primes that split completely in $K$, up to finitely many, split completely in $L$, then $L \subseteq K$. So $K = L$ if and only if the same primes split completely in $K$ and in $L$, up to finitely many.
 :::
 

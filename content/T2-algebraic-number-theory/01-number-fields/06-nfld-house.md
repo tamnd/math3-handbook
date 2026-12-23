@@ -43,7 +43,7 @@ All hypotheses are needed. The numbers $\sqrt[k]{2}$ all have house at most $2$,
 
 The proof is an algorithm, if we can decide whether the roots of a polynomial lie in a disc. A computation of the roots with rounding errors fails when a root lies on the circle. The next test uses only rational numbers.
 
-::: proposition prop:nfld-disc-test (An exact test for a disc)
+::: proposition prop:nfld-disc-test (An exact test for a disc) {lean="none: the proof counts exactly the roots in a disc of the polynomial whose roots are the products of pairs of roots, and Mathlib has no resultants of this kind and no counting of roots in the manner of Sturm"}
 Let $f \in \mathbb{Q}[x]$ be monic with the complex roots $\alpha_1, \dots, \alpha_d$, with repetitions, and let $B \geq 0$. Put
 $$ P(y) = \prod_{i=1}^{d}\prod_{j=1}^{d} (y - \alpha_i\alpha_j) . $$ {#eq:nfld-products}
 All $\alpha_i$ satisfy $\lvert \alpha_i \rvert \leq B$ exactly when all coefficients of $P(y + B^2)$ are at least $0$.
@@ -61,7 +61,7 @@ Let $h > B$. Then $h^2 - B^2$ is a positive root of $P(y + B^2)$. This polynomia
 
 The coefficients of $P$ come from those of $f$ without the roots. If $s_k = \sum_i \alpha_i^k$, then the $k$-th power sum of the $d^2$ products $\alpha_i\alpha_j$ is $s_k^2$. The [[newton-identities|Newton identities]] (A5, @prop:splf-newton-identities) lead from the coefficients of $f$ to the $s_k$, and from the numbers $s_k^2$ back to the coefficients of $P$.
 
-::: algorithm alg:nfld-bounded (All integers of degree at most $n$ and house at most $B$)
+::: algorithm alg:nfld-bounded (All integers of degree at most $n$ and house at most $B$) {lean="none: the algorithm keeps a polynomial by the exact test for a disc, whose proof needs a count of roots that Mathlib does not have"}
 Input: $n \geq 1$ and a rational $B \geq 0$.
 
 1. for $d = 1, \dots, n$, list all monic $f = x^d + a_1x^{d-1} + \dots + a_d$ in $\mathbb{Z}[x]$ with $\lvert a_k \rvert \leq \binom{d}{k}B^k$ for all $k$

@@ -1,7 +1,7 @@
 ---
 title: "Các đơn vị"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/04-cyfd-units.md
-source_hash: "c096bb3f"
+source_hash: "3d9fe63d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ là số thực. Thật vậy $\frac{1 - \zeta^{-a}}{1 - \zeta^{-1}} = \zeta^{1-
 
 Bây giờ cho $u$ là một đơn vị bất kỳ. Nó có thể rất khác một đơn vị chia đường tròn, nhưng thương $u/\bar u$ luôn nằm trên đường tròn đơn vị, và mọi liên hợp của thương cũng ở đó. Đây là ý tưởng của chứng minh, và @fig:cyfd-units cho một ví dụ.
 
-::: lemma lem:cyfd-kummer-units (Bổ đề Kummer về đơn vị)
+::: lemma lem:cyfd-kummer-units (Bổ đề Kummer về đơn vị) {lean="none: bổ đề Kummer về đơn vị cần trường con thực và một lập luận của Kronecker về các liên hợp, một chứng minh dài mà Mathlib không có"}
 Cho $u$ là một đơn vị của $\mathbb{Z}[\zeta]$. Khi đó $u/\bar u = \zeta^k$ với một số nguyên $k$ nào đó. Có một số nguyên $r$ và một đơn vị thực $\varepsilon$ của $\mathbb{Z}[\zeta]$ với $u = \zeta^r\varepsilon$.
 :::
 
@@ -60,7 +60,7 @@ Các phần tử thực của $\mathbb{Q}(\zeta)$ tạo thành trường $K^+ = 
 
 Với $p = 5$, trường $K^+$ là $\mathbb{Q}(\sqrt5)$. Cho $\varepsilon = \frac{a + b\sqrt5}{2} > 1$ là một đơn vị của nó, với các số nguyên $a$ và $b$. Liên hợp $\varepsilon'$ của nó là $\pm1/\varepsilon$, nên $a = \varepsilon + \varepsilon' > 0$ và $b\sqrt5 = \varepsilon - \varepsilon' > 0$. Do đó $a, b \geq 1$ và $\varepsilon \geq \gamma$. Vậy $\gamma$ là đơn vị nhỏ nhất lớn hơn $1$. Với một đơn vị $\varepsilon > 0$ bất kỳ, chọn $k$ với $\gamma^k \leq \varepsilon < \gamma^{k+1}$. Khi đó $\varepsilon\gamma^{-k}$ là một đơn vị trong $[1, \gamma)$, nên nó là $1$. Vậy các đơn vị của $\mathbb{Z}[\zeta_5]$ đúng là các số $\pm\zeta_5^j\gamma^k$, và tất cả là các đơn vị chia đường tròn.
 
-::: corollary cor:cyfd-units-integer (Một đồng dư với liên hợp)
+::: corollary cor:cyfd-units-integer (Một đồng dư với liên hợp) {lean="none: chứng minh dùng bổ đề Kummer về đơn vị, mà Mathlib không có"}
 Cho $x$ và $y$ là các số nguyên, cho $\alpha \in \mathbb{Z}[\zeta]$, và cho $u$ là một đơn vị với $x + \zeta y = u\alpha^p$. Khi đó có một số nguyên $k$ với
 $$ x + \zeta y \equiv \zeta^k(x + \zeta^{-1}y) \pmod p . $$ {#eq:cyfd-conjugate-congruence}
 :::

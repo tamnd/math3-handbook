@@ -1,7 +1,7 @@
 ---
 title: "Địa phương và toàn cục"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/06-padl-local-global.md
-source_hash: "49c8a3b2"
+source_hash: "e1bd84bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nếu một phương trình trên $\mathbb{Q}$ có một nghiệm trong $\mathbb{Q}$ thì nó có một nghiệm trong $\mathbb{R}$ và trong mọi $\mathbb{Q}_p$, vì các trường này chứa $\mathbb{Q}$. Ta gọi các nghiệm trong các bổ sung đầy đủ là *địa phương* và các nghiệm trong $\mathbb{Q}$ là *toàn cục*. Câu hỏi địa phương dễ hơn, vì dấu và các đồng dư quyết định nó. Với các đường cônic, các câu trả lời địa phương cùng nhau cho câu trả lời toàn cục.
 
-::: theorem thm:padl-ternary (Các đường cônic)
+::: theorem thm:padl-ternary (Các đường cônic) {lean="none: chứng minh dùng định lý Legendre về các phương trình toàn phương ba biến, mà Mathlib không có"}
 Cho $a$, $b$, $c$ là các số hữu tỉ khác không. Phương trình
 $$ ax^2 + by^2 + cz^2 = 0 $$ {#eq:padl-conic}
 có một nghiệm trong $\mathbb{Q}$, với $x, y, z$ không cùng bằng không, khi và chỉ khi nó có một nghiệm như vậy trong $\mathbb{R}$ và trong $\mathbb{Q}_p$ với mọi số nguyên tố $p$.
@@ -35,7 +35,7 @@ Giả sử $p$ chia hết $z$. Khi đó nó chia hết $y$, nên $p^2$ chia hế
 
 Chứng minh dùng các nghiệm trong $\mathbb{R}$ và trong $\mathbb{Q}_p$ với các số nguyên tố $p$ chia hết tích $abc$ đã rút gọn. Với $p = 2$, điều kiện là rỗng, vì mọi số nguyên là một bình phương modulo $2$. Vậy phép thử chỉ cần $\mathbb{R}$ và các số nguyên tố lẻ chia hết $abc$.
 
-::: algorithm alg:padl-legendre (Các chỗ mà một đường cônic không có điểm)
+::: algorithm alg:padl-legendre (Các chỗ mà một đường cônic không có điểm) {lean="none: đặc tả của thuật toán là tiêu chuẩn địa phương cho các đường cônic, mà chứng minh dùng định lý Legendre mà Mathlib không có"}
 Đầu vào: các số nguyên khác không $a$, $b$, $c$, không có ước chính phương và đôi một nguyên tố cùng nhau. Đầu ra: các số nguyên tố lẻ $p$ mà @eq:padl-conic chỉ có nghiệm không trong $\mathbb{Q}_p$, và $0$ nếu điều này đúng trong $\mathbb{R}$. Phương trình có một nghiệm hữu tỉ khác không khi và chỉ khi danh sách rỗng.
 
 ```go file=examples/T2/padic/padic.go region=legendre
@@ -67,7 +67,7 @@ Chẳng hạn $3x^2 + 5y^2 - 7z^2 = 0$ có danh sách $3, 7$. Modulo $3$, ta c�
 
 Ý tưởng rằng các nghiệm tại mọi chỗ phải cho một nghiệm toàn cục là *nguyên lý địa phương-toàn cục*, cũng gọi là *nguyên lý Hasse*. Với các dạng toàn phương, nó đúng với số biến bất kỳ.
 
-::: theorem thm:padl-hasse-minkowski (Hasse và Minkowski, được phát biểu)
+::: theorem thm:padl-hasse-minkowski (Hasse và Minkowski, được phát biểu) {lean="none: định lý Hasse và Minkowski cần lý thuyết dạng toàn phương trên các số p-adic, mà Mathlib không có"}
 Cho $Q(x_1, \dots, x_n) = \sum_{i, j} a_{ij}x_ix_j$ với $a_{ij} = a_{ji} \in \mathbb{Q}$. Phương trình $Q(x_1, \dots, x_n) = 0$ có một nghiệm khác không trong $\mathbb{Q}^n$ khi và chỉ khi nó có một nghiệm như vậy trong $\mathbb{R}^n$ và trong $\mathbb{Q}_p^n$ với mọi số nguyên tố $p$.
 :::
 

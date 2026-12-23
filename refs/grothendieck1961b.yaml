@@ -1,0 +1,11 @@
+key: grothendieck1961b
+type: article
+authors: [Alexander Grothendieck]
+title: "Techniques de construction et théorèmes d'existence en géométrie algébrique. IV : les schémas de Hilbert"
+journal: Séminaire Bourbaki
+volume: 6
+year: 1961
+pages: 249-276
+url: https://www.numdam.org/item/SB_1960-1961__6__249_0/
+open: true
+note: In French, exposé 221 of the year 1960/61. Section 3 constructs the scheme of quotients of a coherent sheaf on a projective scheme over a Noetherian base, with the Hilbert scheme as a special case. Corollary 5.3 finds the tangent spaces.

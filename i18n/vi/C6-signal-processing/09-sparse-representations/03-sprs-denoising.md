@@ -1,7 +1,7 @@
 ---
 title: "Loại bỏ nhiễu bằng một ngưỡng"
 source: content/C6-signal-processing/09-sparse-representations/03-sprs-denoising.md
-source_hash: "b5cf182e"
+source_hash: "0101178c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $y = f + \sigma z$, trong đó $f \in \mathbb{R}^N$ là tín hiệu, $\sigma
 
 Nếu biết một mức mà nhiễu hiếm khi vượt quá, ta có thể đặt bằng $0$ những gì nằm dưới mức đó.
 
-::: proposition prop:sprs-largest-noise (Số lớn nhất trong N biến chuẩn)
+::: proposition prop:sprs-largest-noise (Số lớn nhất trong N biến chuẩn) {lean="none: the bound for the largest of N normal variables needs the Mills ratio bound for the Gaussian tail, which Mathlib does not have"}
 Cho $N \ge 2$ và cho $w_1, \dots, w_N$ là các biến chuẩn tắc. Khi đó
 $$ \mathbb{P}\Big( \max_i |w_i| > \sqrt{2 \log N} \Big) \le \frac{1}{\sqrt{\pi \log N}} . $$ {#eq:sprs-largest-noise}
 :::
@@ -27,7 +27,7 @@ Theo @prop:prox-soft-thresholding, quy tắc này làm cho $\frac12 \lVert u - c
 
 Một quy tắc như vậy có thể tốt đến đâu? Giả sử một *nhà tiên tri* cho ta biết những $\theta_i$ nào có $|\theta_i| > \sigma$. Ta giữ $c_i$ với các chỉ số này, mỗi hệ số có sai số bình phương trung bình $\sigma^2$. Ta đặt $0$ cho các hệ số còn lại, với sai số $\theta_i^2$. Tổng cộng là $\sum_i \min(\theta_i^2, \sigma^2)$. Không cách chọn chỉ số nào được định ra trước khi thấy dữ liệu cho một trung bình nhỏ hơn. Nếu bỏ qua một số hạng thêm cỡ $\sigma^2 \log N$, phép lấy ngưỡng chỉ kém hơn khoảng $2 \log N$ lần.
 
-::: theorem thm:sprs-oracle (Donoho và Johnstone)
+::: theorem thm:sprs-oracle (Donoho và Johnstone) {lean="none: Donoho and Johnstone's oracle bound needs the risk of soft thresholding for a normal variable with Gaussian integrals, which Mathlib does not give as a short proof"}
 Cho $N \ge 2$, $c_i = \theta_i + \sigma w_i$ với các biến chuẩn tắc $w_1, \dots, w_N$, và $\lambda = \sigma \sqrt{2 \log N}$. Khi đó
 $$ \mathbb{E} \sum_{i=1}^{N} \big( S_\lambda(c_i) - \theta_i \big)^2 \le (2 \log N + 1) \Big( \sigma^2 + \sum_{i=1}^{N} \min(\theta_i^2, \sigma^2) \Big) . $$ {#eq:sprs-oracle}
 :::

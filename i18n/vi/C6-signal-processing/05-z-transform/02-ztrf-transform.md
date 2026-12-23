@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi z"
 source: content/C6-signal-processing/05-z-transform/02-ztrf-transform.md
-source_hash: "167a3b56"
+source_hash: "8b15b26e"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Trên đường tròn đơn vị, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = 
 Sự hội tụ tuyệt đối tại $z$ chỉ phụ thuộc vào $|z|$, nên miền hội tụ là hợp của các đường tròn quanh $0$. Hai số $r, R \in [0, \infty]$ mô tả nó:
 $$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} . $$ {#eq:ztrf-radii}
 
-::: proposition prop:ztrf-region (Miền hội tụ là một hình vành khăn)
+::: proposition prop:ztrf-region (Miền hội tụ là một hình vành khăn) {lean="none: the annulus of convergence needs the root test for two sided Laurent series with the radii of eq:ztrf-radii, which Mathlib does not have"}
 Cho $x$ là một tín hiệu, và cho $r$ và $R$ là các số của @eq:ztrf-radii.
 
 (a) Tổng @eq:ztrf-transform hội tụ tuyệt đối khi $r < |z| < R$. Nó không hội tụ tuyệt đối khi $0 < |z| < r$, và cũng không khi $|z| > R$.
@@ -93,7 +93,7 @@ Các miền hội tụ trong (d) và (e) có thể lớn hơn phần giao. Cho $
 
 ## Trở lại tín hiệu
 
-::: theorem thm:ztrf-inversion (Nghịch đảo của biến đổi z)
+::: theorem thm:ztrf-inversion (Nghịch đảo của biến đổi z) {lean="none: the inversion formula needs the circle integral of a Laurent series on an annulus term by term, which Mathlib does not give in this form"}
 Cho $x$ có miền hội tụ khác rỗng $A$. Cho $\rho$ là một bán kính với $\{ |z| = \rho \} \subset A$, và cho đường tròn $|z| = \rho$ chạy một vòng ngược chiều kim đồng hồ. Khi đó với mọi $n \in \mathbb{Z}$
 $$ x[n] = \frac{1}{2\pi i} \oint_{|z| = \rho} X(z)\, z^{n-1}\, dz . $$ {#eq:ztrf-inversion}
 Nếu $X$ mở rộng được thành một hàm trên một tập mở chứa hình tròn $|z| \le \rho$, chỉnh hình trừ tại hữu hạn điểm, thì

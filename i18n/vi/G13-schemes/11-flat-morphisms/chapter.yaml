@@ -1,0 +1,9 @@
+title: "Các cấu xạ phẳng"
+budget: 36
+concepts: [flat-morphism, flat-family, faithfully-flat-morphism, generic-freeness, flat-limit, amitsur-complex, descent-datum, faithfully-flat-descent, galois-descent, form-of-scheme]
+figures: [g13-flm-opening, g13-flm-curve, g13-flm-dimension, g13-flm-open, g13-flm-cubic, g13-flm-lines, g13-flm-hilbert, g13-flm-descent, g13-flm-conic]
+sources: [serre1956, amitsur1959, grothendieck1965, grothendieck1967, grothendieck1971, hartshorne1977, eisenbud1995, gortzwedhorn2010, vakil2025, eisenbudharris2000, matsumura1986, stacksproject2026, mathlib2026]
+source: content/G13-schemes/11-flat-morphisms/chapter.yaml
+source_hash: "1823eb3b"
+translator: agent
+reviewed_by: ""

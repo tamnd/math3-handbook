@@ -8,7 +8,7 @@ This section looks ahead to G1 Topology. The later chapters do not depend on it.
 
 The Cantor set $C \subset [0, 1]$ consists of the numbers with an expansion in base $3$ that has only the digits $0$ and $2$. Each number in $C$ has exactly one such expansion (N3, @prop:cpt-cantor-digits). An element of $\mathbb{Z}_2$ is also a sequence of two digits.
 
-::: proposition prop:padl-cantor (The ring $\mathbb{Z}_2$ and the Cantor set)
+::: proposition prop:padl-cantor (The ring $\mathbb{Z}_2$ and the Cantor set) {lean="none: the homeomorphism of the 2-adic integers with the Cantor set needs the digit expansion, which Mathlib does not have"}
 The map
 $$ h \colon \mathbb{Z}_2 \to C , \qquad \sum_{i \geq 0} a_i2^i \mapsto \sum_{i \geq 0} \frac{2a_i}{3^{i + 1}} \qquad (a_i \in \{0, 1\}) $$ {#eq:padl-cantor}
 is a homeomorphism.

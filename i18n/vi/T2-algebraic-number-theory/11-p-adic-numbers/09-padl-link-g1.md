@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: một tập Cantor"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/09-padl-link-g1.md
-source_hash: "fcc034b3"
+source_hash: "003a0d45"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này nhìn về phía trước, tới G1 Tôpô. Các chương sau không 
 
 Tập Cantor $C \subset [0, 1]$ gồm các số có một khai triển trong cơ số $3$ chỉ có các chữ số $0$ và $2$. Mỗi số trong $C$ có đúng một khai triển như vậy (N3, @prop:cpt-cantor-digits). Một phần tử của $\mathbb{Z}_2$ cũng là một dãy của hai chữ số.
 
-::: proposition prop:padl-cantor (Vành $\mathbb{Z}_2$ và tập Cantor)
+::: proposition prop:padl-cantor (Vành $\mathbb{Z}_2$ và tập Cantor) {lean="none: phép đồng phôi giữa các số nguyên 2-adic và tập Cantor cần khai triển chữ số, mà Mathlib không có"}
 Ánh xạ
 $$ h \colon \mathbb{Z}_2 \to C , \qquad \sum_{i \geq 0} a_i2^i \mapsto \sum_{i \geq 0} \frac{2a_i}{3^{i + 1}} \qquad (a_i \in \{0, 1\}) $$ {#eq:padl-cantor}
 là một phép đồng phôi.

@@ -25,7 +25,7 @@ As in @sec:fltr-wiener we describe the image and the noise by their mean behavio
 $$ \mathbb{E} \, f[i, j] \, f[i + k, \, j + l] = r_f[k, l] \qquad \text{for all } i, j , $$ {#eq:imgp-stationary}
 and the same for $w$ with $r_w$. Suppose also that every entry of $f$ is uncorrelated with every entry of $w$. The transforms $S_f = \hat r_f$ and $S_w = \hat r_w$ are the *power spectra*. They are real and at least $0$, because $\mathbb{E} |\hat f[k, l]|^2 = MN \, S_f[k, l]$. For white noise $S_w = \sigma^2$.
 
-::: proposition prop:imgp-wiener-deconvolution (Deconvolution by Wiener's filter)
+::: proposition prop:imgp-wiener-deconvolution (Deconvolution by Wiener's filter) {lean="none: the least mean error among linear maps needs the two-dimensional discrete Fourier transform of random images with the power spectra of the model, which Mathlib does not combine"}
 In this model let $S_w[k, l] > 0$ for all $k, l$. Among all linear maps $B \colon \mathbb{R}^{M \times N} \to \mathbb{R}^{M \times N}$ the mean error $\mathbb{E} \lVert Bg - f \rVert^2$ is least for exactly one, the convolution with the mask $v$ that has
 $$ \hat v = \frac{\overline{\hat h} \, S_f}{|\hat h|^2 S_f + S_w} . $$ {#eq:imgp-wiener}
 The least mean error per pixel is $\displaystyle \frac{1}{MN} \sum_{k, l} \frac{S_f S_w}{|\hat h|^2 S_f + S_w}$.

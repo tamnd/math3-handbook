@@ -24,7 +24,7 @@ Left column: the input $x = (1, 2, -1)$ at the times $0, 1, 2$, split into three
 
 For an infinite signal the sum over $k$ is infinite. Can we still exchange $T$ with it? In $\ell^p$ with $p < \infty$ we can, as soon as $T$ is bounded, that is, $\lVert Tx \rVert_p \le C \lVert x \rVert_p$ for a constant $C$. The smallest such $C$ is the norm $\lVert T \rVert$.
 
-::: theorem thm:ltis-convolution (Bounded LTI systems are convolutions)
+::: theorem thm:ltis-convolution (Bounded LTI systems are convolutions) {lean="none: Mathlib has lp spaces, but not the duality of l^p and l^q with the norm of the impulse response, nor the convergence of the convolution sum for a bounded system on l^p"}
 Let $1 \le p < \infty$, and let $T \colon \ell^p \to \ell^p$ be linear, bounded and time-invariant, with the impulse response $h = T\delta$. Let $q$ be the conjugate exponent, $\frac1p + \frac1q = 1$. Then $h \in \ell^p \cap \ell^q$ with $\lVert h \rVert_q \le \lVert T \rVert$. For every $x \in \ell^p$ and every $n$ the sum
 $$ (Tx)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] $$ {#eq:ltis-convolution-sum}
 converges absolutely and has this value.
@@ -48,7 +48,7 @@ The finite signals are not dense in $\ell^\infty$, since the constant signal $1$
 
 A [[banach-limit]] $L$ gives a number $L(u_1, u_2, \dots)$ to each bounded real sequence. It is linear, nonnegative on nonnegative sequences and $1$ on the constant $1$, and it does not change when the first term is removed (@def:hahn-banach-limit). Such an $L$ exists, and it equals the limit of every convergent sequence (@thm:hahn-banach-limit-exists). For complex sequences we apply $L$ to both parts.
 
-::: proposition prop:ltis-banach-limit (A system with impulse response 0)
+::: proposition prop:ltis-banach-limit (A system with impulse response 0) {lean="none: Mathlib has no Banach limits, which need the Hahn-Banach theorem with a shift-invariant functional on l^infinity"}
 Let $L$ be a Banach limit. For $x \in \ell^\infty$ let $Tx$ be the constant signal with the value $L(x[1], x[2], x[3], \dots)$. Then $T \colon \ell^\infty \to \ell^\infty$ is linear, bounded with the norm $1$, and time-invariant. Its impulse response is $0$, but $T$ maps the constant signal $1$ to itself.
 :::
 

@@ -1,0 +1,10 @@
+key: renyi1948
+type: article
+authors: [Alfréd Rényi]
+title: Über die Darstellung der geraden Zahlen als Summe einer Primzahl und einer Fast-Primzahl
+journal: Izvestiya Akademii Nauk SSSR, Seriya Matematicheskaya
+volume: 12
+year: 1948
+pages: 57-78
+open: false
+note: In Russian. The title is the German one of the zbMATH record, Zbl 0038.18601. Uses the large sieve for the average of primes in progressions, and proves that every even number is a sum of a prime and a number with a bounded number of prime factors.

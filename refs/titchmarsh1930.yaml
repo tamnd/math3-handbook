@@ -1,0 +1,12 @@
+key: titchmarsh1930
+type: article
+authors: [Edward Charles Titchmarsh]
+title: A divisor problem
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 54
+number: 1
+year: 1930
+pages: 414-429
+doi: 10.1007/BF03021203
+open: false
+note: Studies the sum of the number of divisors of p - 1 over the primes p, and uses a bound for the primes in a progression that comes from Brun's method.
