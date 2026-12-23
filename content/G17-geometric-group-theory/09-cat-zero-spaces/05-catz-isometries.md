@@ -16,11 +16,10 @@ If $h$ commutes with $g$, then $h$ maps $\operatorname{Min}(g)$ to itself. In a 
 An isometry $g$ is a **semisimple isometry** if $\operatorname{Min}(g) \neq \emptyset$. It is elliptic if it has a fixed point, and hyperbolic if it is semisimple with $\ell(g) > 0$.
 :::
 
-::: example ex:catz-isometries (Four isometries)
+::: example ex:catz-isometries (Three isometries)
 1. The glide reflection $g(x, y) = (x + 1, -y)$ of the plane has $d(p, gp) = \sqrt{1 + 4y^2}$ for $p = (x, y)$. So $\ell(g) = 1$, and $\operatorname{Min}(g)$ is the line $y = 0$ (@fig:catz-axis).
 2. Let $g(z) = 2z$ on $\mathbb{H}^2$. By @eq:qiso-half-plane, $\cosh d(z, 2z) = 1 + \frac{|z|^2}{4 (\operatorname{Im} z)^2}$. This is smallest on the imaginary axis, with the value $\frac54 = \cosh \log 2$. So $\ell(g) = \log 2 = 0.693$.
 3. For $g(z) = z + 1$ on $\mathbb{H}^2$ we have $\cosh d(z, z + 1) = 1 + \frac{1}{2(\operatorname{Im} z)^2}$. So $\ell(g) = 0$, but $g$ has no fixed point and is not semisimple.
-4. A free group acts on the tree of its Cayley graph. A reduced word $w = s_1 \dots s_n$ with $s_1 \neq s_n^{-1}$ moves the vertex $1$ along the letters of $w$, and the images of this path under the powers of $w$ form a line without turns. So $\ell(w) = n$ by part 2 of the next proposition.
 :::
 
 ::: figure fig:catz-axis {fig=g17-catz-axis width=1.0}
@@ -65,6 +64,5 @@ If the order of $g$ is finite, then $g$ has a fixed point by @thm:catz-fixed-poi
 
 ::: check chk:catz-isometries
 1. Find $\ell(g)$ and $\operatorname{Min}(g)$ for the rotation of the plane by $90$ degrees around $0$, and for the screw motion $g(x, y, z) = (-y, x, z + 1)$ of $E^3$.
-2. Let $X$ be a complete CAT(0) space, and let $g^2$ have a fixed point. Why does $g$ have a fixed point?
-3. Let $g(z, t) = (z + 1, t + 1)$ on $\mathbb{H}^2 \times \mathbb{R}$. Is $g$ semisimple?
+2. Let $g(z, t) = (z + 1, t + 1)$ on $\mathbb{H}^2 \times \mathbb{R}$. Is $g$ semisimple?
 :::

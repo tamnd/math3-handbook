@@ -10,7 +10,7 @@ A complex of polygons is a connected space $K$ that arises from convex polygons 
 Let $v$ be a vertex of a complex $K$ of polygons. The link of $v$ is a graph. Its vertices are the ends of edges of $K$ at $v$. For each corner of a polygon at $v$ it has an edge, which joins the ends of the two sides at this corner. The length of this edge is the angle of the corner.
 :::
 
-So the link consists of the directions at $v$. An edge of $K$ with both ends at $v$ gives two vertices of the link (@fig:catz-links).
+An edge of $K$ with both ends at $v$ gives two vertices of the link (@fig:catz-links).
 
 ::: figure fig:catz-links {fig=g17-catz-links width=1.0}
 Three complexes (top) and the link of a vertex (bottom). (a) A square with opposite sides glued is a torus. Its link is a loop of four edges. (b) At a corner of a cube three squares meet, and the loop has only the length $\frac{3\pi}{2}$. (c) Seven triangles with sides $x_i, x_{i+1}, x_{i+3}$, of which two are drawn. The link has $21$ edges of length $\frac\pi3$, and its shortest loops have six edges.
@@ -26,7 +26,7 @@ A circle is nonpositively curved, since its small balls are segments. But it is 
 Let $K$ be a complex of polygons with finitely many shapes. Then $K$ is nonpositively curved exactly if for each vertex $v$ each injective loop in the link of $v$ has a length of at least $2\pi$.
 :::
 
-This is the **link condition** for complexes of dimension $2$. We do not prove it. The source is [@bridsonhaefliger1999, Theorem II.5.5 and Lemma II.5.6], where the general theorem is for complexes of polyhedra and says that the links are CAT(1) spaces, with the unit sphere in place of the plane.
+This is the **link condition** for complexes of dimension $2$. We do not prove it. The source is [@bridsonhaefliger1999, Theorem II.5.5 and Lemma II.5.6], which also treats complexes of polyhedra.
 
 ::: theorem thm:catz-cartan-hadamard (Cartan and Hadamard for metric spaces)
 Let $X$ be a complete connected metric space that is nonpositively curved. Then its universal cover, with the distance from lengths of paths as in @cor:qiso-universal-cover, is a CAT(0) space.
@@ -46,8 +46,7 @@ The space $K$ is compact, complete and geodesic. By the two theorems $\widetilde
 Glue $k$ quarter planes in a cycle around a common corner. The result is a cone with the total angle $\theta = \frac{k\pi}{2}$ at its apex (@fig:catz-cones).
 
 1. Let $k = 3$. Two points at the distance $1$ from the apex, with the angle $\frac{3\pi}{4}$ between them on both sides, are joined by two geodesics of length $2\sin\frac{3\pi}{8} = 1.848$. So the cone is not a CAT(0) space.
-2. For $k = 4$ the cone is the plane.
-3. Let $k = 5$. Cut the quarter planes into unit squares. The link of the apex is a loop of length $\frac{5\pi}{2}$, and all other links are loops of length $2\pi$. The cone is simply connected, so it is a CAT(0) space. If two points see each other from the apex under an angle of at least $\pi$ on both sides, then their geodesic passes through the apex.
+2. Let $k = 5$. Cut the quarter planes into unit squares. The link of the apex is a loop of length $\frac{5\pi}{2}$, and all other links are loops of length $2\pi$. The cone is simply connected, so it is a CAT(0) space.
 :::
 
 ::: figure fig:catz-cones {fig=g17-catz-cones width=1.0}
@@ -67,5 +66,4 @@ satisfy the seven relations in this order. So $G$ is an infinite group without t
 ::: check chk:catz-link
 1. The four faces of a regular tetrahedron form a complex of triangles. Compute the length of the link of a vertex. Why can no choice of other triangles with the same gluing satisfy the link condition?
 2. The relation $tat^{-1}a^{-2} = 1$ of $BS(1, 2)$ gives a regular pentagon with glued sides. Find a loop of three edges in its link, and compare its length with $2\pi$.
-3. A complex of regular hexagons has no loops with one or two edges in its links. Does it satisfy the link condition?
 :::

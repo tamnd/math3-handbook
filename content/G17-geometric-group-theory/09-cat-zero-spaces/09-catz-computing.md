@@ -12,7 +12,7 @@ Input: a finite list of regular polygons with side $1$, each as a word in the or
 3. Return the smallest of these sums. The complex satisfies the link condition exactly if the result is at least $2\pi$.
 :::
 
-The graph of step 1 is the union of all links. A capital letter in a word stands for an edge that is run through from its end to its start. Lengths are multiples of $\pi$.
+The graph of step 1 is the union of all links. A capital letter in a word stands for an edge that is run through from its end to its start. Lengths are multiples of $\pi$. The function `ShortestLoop` in the same file does steps 2 and 3.
 
 ```go file=examples/G17/catzero/links.go region=links
 // Edge is an edge of a link. Its length is an angle, in multiples of pi.
@@ -40,30 +40,6 @@ func Links(polygons []string) []Edge {
     }
     return link
 }
-
-// ShortestLoop returns the length of a shortest injective loop in the graph.
-func ShortestLoop(link []Edge) float64 {
-    best := math.Inf(1)
-    for i, e := range link {
-        d := map[int]float64{e.U: 0}
-        for changed := true; changed; {
-            changed = false
-            for j, f := range link {
-                for _, g := range []Edge{f, {f.V, f.U, f.Length}} {
-                    du, ok := d[g.U]
-                    dv, seen := d[g.V]
-                    if j != i && ok && (!seen || du+g.Length < dv-1e-9) {
-                        d[g.V], changed = du+g.Length, true
-                    }
-                }
-            }
-        }
-        if dv, ok := d[e.V]; ok {
-            best = min(best, dv+e.Length)
-        }
-    }
-    return best
-}
 ```
 
 | Complex | Words | Corners | Shortest loop | Link condition |
@@ -73,8 +49,6 @@ func ShortestLoop(link []Edge) float64 {
 | seven triangles | @ex:catz-seven | $21$ | $2\pi$ | holds |
 | genus $2$ from three squares | $abAP$, $pBqD$, $cdCQ$ | $12$ | $6\pi$ | holds |
 | $BS(1, 2)$ as a pentagon | $taTAA$ | $5$ | $\frac{9\pi}{5}$ | fails |
-
-If the condition fails, another complex may be better. For $BS(1, 2)$ none is, by @prop:catz-not-groups.
 
 ## The centre of a finite set
 
@@ -144,6 +118,5 @@ The exact radius in the tree is $15$. In these examples the algorithm is much be
 
 ::: check chk:catz-computing
 1. Which graph does step 1 of @alg:catz-links give for the single word $aaa$, and what is the shortest loop?
-2. How many steps does @prop:catz-farthest ask for if $d(x_i, c_Y)$ must be at most one percent of $r_Y$?
-3. Run @alg:catz-centre by hand for $Y = \{0, 1\} \subset \mathbb{R}$ with $x_1 = 0$. What are $x_2$, $x_3$ and $x_4$?
+2. Run @alg:catz-centre by hand for $Y = \{0, 1\} \subset \mathbb{R}$ with $x_1 = 0$. What are $x_2$, $x_3$ and $x_4$?
 :::

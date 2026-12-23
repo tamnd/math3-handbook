@@ -28,7 +28,7 @@ All inequalities are equalities, so $d(\Phi(p), \Phi(q)) = |p - q|$. For $\lambd
 *The smallest convex set.* The isometry $\Phi$ maps segments to geodesics, and these are unique in $X$. So the image of the strip is convex. A convex set that contains $c$ and $c'$ contains all segments $[c(t), c'(t)]$, and so the whole image.
 :::
 
-This is the **flat strip theorem**. If $c$ and $c'$ do not have the same image, then $X$ contains a piece of the plane. In $\mathbb{H}^2$ the inequality in part 3 of @prop:catz-examples is strict if the corners do not lie on one line. So $\mathbb{H}^2$ contains no flat strip with $D > 0$, and parallel lines have the same image.
+This is the **flat strip theorem**. In $\mathbb{H}^2$ the inequality in part 3 of @prop:catz-examples is strict if the corners do not lie on one line. So $\mathbb{H}^2$ contains no flat strip with $D > 0$, and parallel lines have the same image.
 
 ## All parallel lines
 
@@ -63,7 +63,6 @@ Let $hg = gh$. Then $hc$ is again a line with $ghc(t) = hc(t + \ell(g))$. So $h$
 :::
 
 ::: check chk:catz-strips
-1. In the plane with the maximum norm $\max(|x|, |y|)$ the maps $t \mapsto (t, 0)$ and $t \mapsto (t, \sin t)$ are both isometric. Why does this not contradict the flat strip theorem?
-2. Which lines are parallel to a line $c \subset T \times \{0\}$ in the product of a tree $T$ and $\mathbb{R}$?
-3. Let $h$ be the glide reflection of @ex:catz-isometries. Find $Y$, $h'$ and $\tau(h)$ in @cor:catz-min for $g = h$ and for $g = h^2$.
+1. Which lines are parallel to a line $c \subset T \times \{0\}$ in the product of a tree $T$ and $\mathbb{R}$?
+2. Let $h$ be the glide reflection of @ex:catz-isometries. Find $Y$, $h'$ and $\tau(h)$ in @cor:catz-min for $g = h$ and for $g = h^2$.
 :::

@@ -6,7 +6,7 @@ title: CAT(0) spaces
 A triangle in a geodesic space $X$ is thin if $d(u, v) \leq |\bar u - \bar v|$ for all points $u, v$ on its sides and their comparison points $\bar u, \bar v$. A **CAT(0) space** is a geodesic space in which each triangle is thin.
 :::
 
-The name is due to Gromov. The letters stand for Cartan, Alexandrov and Toponogov, and $0$ is the curvature of the plane. Thin is not the same as slim in Chapter 4. There a side is near the two other sides up to a constant $\delta$. Here there is no constant, and flat triangles of any size are allowed. To test the definition, a corner and a midpoint are enough (@fig:catz-cn).
+The name is due to Gromov. The letters stand for Cartan, Alexandrov and Toponogov, and $0$ is the curvature of the plane. Thin is not slim (@def:hypg-slim): there is no constant $\delta$, and flat triangles of any size are allowed. To test the definition, a corner and a midpoint are enough (@fig:catz-cn).
 
 ::: figure fig:catz-cn {fig=g17-catz-cn width=0.95}
 A triangle in the disc model of $\mathbb{H}^2$ and its comparison triangle. The median $[p, m]$ on the left is shorter than the one on the right. The CN inequality compares its square with the squares of the sides.
@@ -26,14 +26,14 @@ For $s = (1 - t)a + tb$ we have $s^2 = (1 - t)a^2 + tb^2 - t(1 - t)(a - b)^2$. S
 $$ d(p, z)^2 \leq (1 - t)\, d(p, x)^2 + t\, d(p, y)^2 - t(1 - t)\, d(x, y)^2 . $$ {#eq:catz-fraction}
 By @eq:catz-stewart the right side is $|\bar p - \bar z|^2$. So 1 implies 2, and 2 implies 3 with $t = \frac12$.
 
-*3 implies 2.* By 3 the function $f(s) = d(p, c(s))^2 - s^2$ satisfies $f(\frac{a+b}{2}) \leq \frac12 f(a) + \frac12 f(b)$. By induction on $k$ we get $f((1 - t)a + tb) \leq (1 - t)f(a) + tf(b)$ for all fractions $t = \frac{j}{2^k}$ in $[0, 1]$: for odd $j$ the point is the midpoint of the points for $\frac{j - 1}{2^k}$ and $\frac{j+1}{2^k}$. Since $f$ is continuous, this holds for all $t \in [0, 1]$.
+*3 implies 2.* By 3 the function $f(s) = d(p, c(s))^2 - s^2$ satisfies $f(\frac{a+b}{2}) \leq \frac12 f(a) + \frac12 f(b)$. By induction on $k$ we get $f((1 - t)a + tb) \leq (1 - t)f(a) + tf(b)$ for all fractions $t = \frac{j}{2^k}$ in $[0, 1]$. Since $f$ is continuous, this holds for all $t \in [0, 1]$.
 
 *2 implies 1.* Let $u$ and $v$ be points on the sides of a triangle $p, x, y$. If both lie on one side, then $d(u, v) = |\bar u - \bar v|$. So let $u \in [p, x]$ and $v \in [p, y]$, with $u$ at the fraction $t$. First, $d(x, v) \leq |\bar x - \bar v|$ by @eq:catz-fraction for the corner $x$ and the side $[p, y]$. Next, @eq:catz-fraction for the point $v$ and the geodesic $[p, x]$ gives
 $$ d(u, v)^2 \leq (1 - t)\, d(v, p)^2 + t\, d(v, x)^2 - t(1 - t)\, d(p, x)^2 . $$
 If we replace $d(v, x)$ by $|\bar v - \bar x|$, the right side does not get smaller, and by @eq:catz-stewart it becomes $|\bar u - \bar v|^2$.
 :::
 
-Inequality @eq:catz-cn is the **CN inequality** of Bruhat and Tits. The letters stand for the French words for negative curvature. In the plane it is an equality. It is enough to find for all $x, y$ one midpoint $m$ that satisfies it for all $p$: if $m'$ is another midpoint, then $p = m'$ gives $d(m', m)^2 \leq 0$, so $m' = m$.
+Inequality @eq:catz-cn is the **CN inequality** of Bruhat and Tits. In the plane it is an equality. It is enough to find for all $x, y$ one midpoint $m$ that satisfies it for all $p$: if $m'$ is another midpoint, then $p = m'$ gives $d(m', m)^2 \leq 0$, so $m' = m$.
 
 The following consequence comes up often. Let $p, q, r, s \in X$, and let $m$ be the midpoint of $[p, r]$. Then $d(q, s)^2 \leq (d(q, m) + d(m, s))^2 \leq 2d(q, m)^2 + 2d(m, s)^2$, and the CN inequality for $q$ and for $s$ gives
 $$ d(p, r)^2 + d(q, s)^2 \leq d(p, q)^2 + d(q, r)^2 + d(r, s)^2 + d(s, p)^2 . $$ {#eq:catz-four-points}
@@ -81,6 +81,5 @@ So the product of two trees and the product of a tree and a line are CAT(0). A c
 
 ::: check chk:catz-definition
 1. For which points $p, x, y$ of a tree is @eq:catz-cn an equality?
-2. The square $[0, 1]^2$ without its centre has the distance of shortest paths. Is it a CAT(0) space?
-3. Let $x, y$ be points of a CAT(0) space with $d(x, y) = 2$, and let $d(p, x) \leq 1.1$ and $d(p, y) \leq 1.1$. How far can $p$ be from the midpoint of $[x, y]$?
+2. Let $x, y$ be points of a CAT(0) space with $d(x, y) = 2$, and let $d(p, x) \leq 1.1$ and $d(p, y) \leq 1.1$. How far can $p$ be from the midpoint of $[x, y]$?
 :::

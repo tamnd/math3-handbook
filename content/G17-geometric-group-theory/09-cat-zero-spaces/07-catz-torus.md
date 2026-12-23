@@ -15,7 +15,7 @@ Let $A \cong \mathbb{Z}^n$ act properly by semisimple isometries on a complete C
 :::
 
 ::: figure fig:catz-torus {fig=g17-catz-torus width=1.0}
-(a) A part of the tree $T$ of the free group on $a, b$, with the axes of $a$ and of $b$ through the vertex $1$. (b) The product $T \times \mathbb{R}$ near the line over the vertex $1$. The planes over the two axes meet in this line. (c) In the plane over the axis of $a$ the group $\langle a \rangle \times \mathbb{Z}$ acts as the lattice $\mathbb{Z}^2$, and a square is a fundamental domain.
+(a) A part of the tree $T$ of the free group on $a, b$, with the axes of $a$ and of $b$. (b) A part of $T \times \mathbb{R}$. The planes over the two axes meet in the line over the vertex $1$. (c) On the plane over the axis of $a$ the group $\langle a \rangle \times \mathbb{Z}$ acts as the lattice $\mathbb{Z}^2$.
 :::
 
 ::: proof
@@ -42,6 +42,7 @@ This is the **flat torus theorem**. Gromoll and Wolf, and independently Lawson a
 
 - *Semisimple.* $\mathbb{Z}$ acts properly on $\mathbb{H}^2$ by $z \mapsto z + n$, but it keeps no line.
 - *Proper.* $\mathbb{Z}^2$ acts on $E^1$ by $x \mapsto x + k + l\sqrt2$. Each element is semisimple, but $E^1$ contains no plane.
+
 The proof uses the completeness of $X$ for the projections to the sets $M_k$.
 
 ::: corollary cor:catz-flat-planes (Flat spaces in a geometric action)
@@ -59,7 +60,7 @@ For $A = \langle a, b \rangle$ the theorem gives $M = E^3 = Y \times E^2$, where
 :::
 
 ::: example ex:catz-tree-line (Free group times $\mathbb{Z}$)
-Let $F$ be free on $a, b$ and $T$ the tree of its Cayley graph. $F \times \mathbb{Z}$ acts geometrically on $T \times \mathbb{R}$. For $w \in F$ with $w \neq 1$ the group $\langle w \rangle \times \mathbb{Z}$ keeps the plane $c_w \times \mathbb{R}$, where $c_w$ is the axis of $w$. The quotient is a torus made of a rectangle with the sides $\ell(w)$ and $1$. The planes for $a$ and $b$ meet in one line, and those for $a$ and $ab$ in a strip of width $1$ (@fig:catz-torus).
+Let $F$ be free on $a, b$ and $T$ the tree of its Cayley graph. $F \times \mathbb{Z}$ acts geometrically on $T \times \mathbb{R}$. For $w \in F$ with $w \neq 1$ the group $\langle w \rangle \times \mathbb{Z}$ keeps the plane $c_w \times \mathbb{R}$, where $c_w$ is the axis of $w$. The quotient is a torus made of a rectangle with the sides $\ell(w)$ and $1$. The planes for $a$ and $b$ meet in one line (@fig:catz-torus).
 :::
 
 ::: check chk:catz-torus

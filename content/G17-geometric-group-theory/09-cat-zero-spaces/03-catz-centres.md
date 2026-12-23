@@ -2,7 +2,7 @@
 title: Centres and fixed points
 ---
 
-Suppose that two balls of the same radius both contain a set $Y$. Then a smaller ball around the midpoint of their centres contains $Y$ too (@fig:catz-centre). The CN inequality says how much smaller: if $Y \subseteq B(x, r) \cap B(x', r)$ and $m$ is the midpoint of $[x, x']$, then
+If two balls of the same radius contain a set $Y$, then so does a smaller ball around the midpoint of their centres (@fig:catz-centre). By the CN inequality, if $Y \subseteq B(x, r) \cap B(x', r)$ and $m$ is the midpoint of $[x, x']$, then
 $$ d(m, y)^2 \leq r^2 - \tfrac14 d(x, x')^2 \qquad \text{for all } y \in Y . $$ {#eq:catz-smaller-ball}
 
 ::: figure fig:catz-centre {fig=g17-catz-centre width=0.8}
@@ -71,6 +71,5 @@ If $C$ is a closed subspace of a Hilbert space, then @thm:hilb-decomposition con
 
 ::: check chk:catz-centres
 1. Find the centre and the circumradius of the four corners of a square in the plane, and of the three ends of a tripod with the legs $1$, $2$ and $3$.
-2. The group $\mathbb{Z}$ acts on $\mathbb{R}$ by translations. Why does @thm:catz-fixed-point not apply?
-3. Let $C$ be a geodesic line in a tree and $x$ a point outside. Describe $\pi(x)$. For which $y \in C$ is part 2 of @prop:catz-projection an equality?
+2. Let $C$ be a geodesic line in a tree and $x$ a point outside. Describe $\pi(x)$. For which $y \in C$ is part 2 of @prop:catz-projection an equality?
 :::

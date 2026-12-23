@@ -5,7 +5,7 @@ title: "CAT(0) spaces and the groups that act on them"
 Take a triangle with equal sides, and go from a corner to the middle of the opposite side. On a sphere this way is longer than in a plane triangle with the same sides. In a tree it is shorter (@fig:catz-opening).
 
 ::: figure fig:catz-opening {fig=g17-catz-opening width=1.0}
-Three triangles with equal sides (top), and the triangle in the plane with the same sides (bottom). The coloured line goes from a corner to the midpoint $m$ of the opposite side. In a tree with sides $2$ its length is $1$ instead of $1.732$. In the plane there is no difference. On the unit sphere with sides $\frac\pi2$ the length is $1.571$ instead of $1.360$.
+Three triangles with equal sides (top), and the triangle in the plane with the same sides (bottom). The coloured line goes to the midpoint $m$ of a side. In a tree with sides $2$ its length is $1$ instead of $1.732$, and on the unit sphere with sides $\frac\pi2$ it is $1.571$ instead of $1.360$.
 :::
 
 In this chapter a space has nonpositive curvature if no triangle in it is thicker than the plane triangle with the same sides. This condition uses only distances, so it makes sense for trees and for complexes made of polygons. A group that acts on such a space inherits a lot: finite subgroups fix points, elements of infinite order move along lines, and commuting elements produce flat planes.
