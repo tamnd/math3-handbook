@@ -30,7 +30,7 @@ Each factor is a smooth function of $(h, n)$ on $H \times n_0W$.
 Let $\mathfrak{g}$ be a real Lie algebra of finite dimension. There is a simply connected Lie group with a Lie algebra isomorphic to $\mathfrak{g}$, and it is unique up to isomorphism.
 :::
 
-This is **Lie's third theorem**. The uniqueness is @cor:lcor-simply-connected-iso. We prove the existence in full in two cases: if the center of $\mathfrak{g}$ is $0$, and if $\mathfrak{g}$ is [[solvable-lie-algebra|solvable]]. The first case contains all semisimple algebras. The general case uses **Ado's theorem**, which A9 states without a proof in @sec:ssla-limits: each Lie algebra of finite dimension over a field of characteristic $0$ has a faithful representation of finite dimension.
+This is **Lie's third theorem**. The uniqueness is @cor:lcor-simply-connected-iso. We prove the existence in full in two cases: if the center of $\mathfrak{g}$ is $0$, and if $\mathfrak{g}$ is [[solvable-lie-algebra|solvable]]. The first case contains all semisimple algebras. The general case uses Ado's theorem, which A9 states without a proof in @sec:ssla-limits: each Lie algebra of finite dimension over a field of characteristic $0$ has a faithful representation of finite dimension.
 
 ::: proof
 *Case 1: the center is $0$.* The kernel of $\operatorname{ad} \colon \mathfrak{g} \to \mathfrak{gl}(\mathfrak{g})$ is the center (@prop:lalg-adjoint). So $\mathfrak{g}$ is isomorphic to the subalgebra $\operatorname{ad} \mathfrak{g}$ of $\mathfrak{gl}(\mathfrak{g})$, which is the Lie algebra of $GL(\mathfrak{g})$. By @thm:lcor-subgroup there is a connected Lie subgroup $G_1$ of $GL(\mathfrak{g})$ with the algebra $\operatorname{ad} \mathfrak{g}$. Its universal covering group is simply connected and has the same algebra.
@@ -43,8 +43,6 @@ This is the bracket of $X + sx$ and $Y + tx$ in $\mathfrak{g}$. So $(X, s) \maps
 :::
 
 The proof of case 2 shows more. In each step the manifold is $N \times \mathbb{R}$. So a simply connected Lie group with a solvable algebra of dimension $d$ is diffeomorphic to $\mathbb{R}^d$.
-
-There is a second way to the general case, with another theorem that A9 states without a proof. By Levi's theorem $\mathfrak{g}$ is the sum of its largest solvable ideal $\mathfrak{r}$ and a semisimple subalgebra $\mathfrak{s}$ with $\mathfrak{r} \cap \mathfrak{s} = 0$. The two cases give simply connected groups for $\mathfrak{r}$ and $\mathfrak{s}$, and @lem:lcor-semidirect joins them.
 
 ::: pitfall pit:lcor-ado (What Ado's theorem does not say)
 Ado's theorem makes each *algebra* an algebra of matrices. It does not make the simply connected *group* a group of matrices. The subgroup of $GL(V)$ in the proof has the right algebra, but its universal covering group may have no faithful representation. Section 4.7 has an example.

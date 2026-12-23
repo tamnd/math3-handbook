@@ -78,7 +78,7 @@ Let $D = \operatorname{diag}(3, \frac13)$ and $\gamma_j(t) = R(2\pi jt) \, D R(-
 :::
 
 ::: exercise exr:lcor-lean-kernel {level=2 lean=true}
-Prove in Lean that a unit quaternion that acts trivially by conjugation is $1$ or $-1$.
+Prove in Lean that a unit quaternion that commutes with all quaternions is $1$ or $-1$.
 
 ```lean
 import Mathlib.Algebra.Quaternion

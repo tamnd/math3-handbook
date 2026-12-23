@@ -2,7 +2,7 @@
 title: Integrating a homomorphism
 ---
 
-Let $G$ and $H$ be Lie groups, and let $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ be a homomorphism of their Lie algebras. We look for a homomorphism $F \colon G \to H$ with $dF_e = \varphi$. The idea is to look for the graph of $F$. The [[graph-of-function|graph]] of a homomorphism is a subgroup of $G \times H$, and Section 4.2 makes subgroups from subalgebras.
+Let $G$ and $H$ be Lie groups, and let $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ be a homomorphism of their Lie algebras. We look for a homomorphism $F \colon G \to H$ with $dF_e = \varphi$. The idea is to look for the graph of $F$. The [[graph-of-function|graph]] of a homomorphism is a subgroup of $G \times H$, and Section 4.2 makes subgroups from subalgebras. @fig:lcor-graph shows two examples.
 
 ::: figure fig:lcor-graph {fig=g12-lcor-graph width=1.0}
 Graphs in $\mathbb{R} \times U(1)$ and in $U(1) \times U(1)$, drawn as angles in units of a full turn. (a) The graph of $t \mapsto e^{2\pi ict}$ with $c = 3/2$ is a subgroup $K$ that has exactly one point over each $t \in \mathbb{R}$. (b) Over the circle the same subalgebra gives a closed curve with two points over each $e^{2\pi it}$. So it is not the graph of a map from the circle.
@@ -32,12 +32,10 @@ Let $G$ and $H$ be simply connected Lie groups. Each isomorphism $\varphi \colon
 Let $\varphi$ integrate to $F$, and $\varphi^{-1}$ to $F' \colon H \to G$. Then $F' \circ F$ has the differential $\varphi^{-1} \circ \varphi = \mathrm{id}$, so it is the identity of $G$ by uniqueness. In the same way $F \circ F'$ is the identity of $H$.
 :::
 
-::: example ex:lcor-integrate (Three integrals)
-1\. Let $\mathfrak{g} = \mathbb{R}^n$ with the bracket $0$, so $G = \mathbb{R}^n$. A homomorphism from $\mathfrak{g}$ to $\mathfrak{h}$ is a choice of elements $Y_1, \dots, Y_n \in \mathfrak{h}$ that commute with each other. The integral is $F(t) = \exp(t_1Y_1 + \dots + t_nY_n)$.
+::: example ex:lcor-integrate (Two integrals)
+1\. Let $\lambda \colon \mathfrak{g} \to \mathbb{R}$ be linear and $0$ on all brackets. If $G$ is simply connected, then there is exactly one homomorphism $F \colon G \to \mathbb{R}$ with the differential $\lambda$. The group $SO(2)$ shows that this can fail for other groups: a homomorphism from a compact group to $\mathbb{R}$ has a compact subgroup as its image, and $\{0\}$ is the only one.
 
-2\. Let $\lambda \colon \mathfrak{g} \to \mathbb{R}$ be linear and $0$ on all brackets. If $G$ is simply connected, then there is exactly one homomorphism $F \colon G \to \mathbb{R}$ with the differential $\lambda$. The group $SO(2)$ shows that this can fail for other groups: a homomorphism from a compact group to $\mathbb{R}$ has a compact subgroup as its image, and $\{0\}$ is the only one.
-
-3\. By @thm:sltw-classification the algebra $\mathfrak{sl}(2, \mathbb{C})$ has an irreducible representation of each dimension $m + 1 \ge 1$. The group $SL(2, \mathbb{C})$ is simply connected: by Chapter 3 it is diffeomorphic to $SU(2) \times \mathbb{R}^3$. So each of them is the differential of a representation of $SL(2, \mathbb{C})$. Section 4.8 looks at them again.
+2\. By @thm:sltw-classification the algebra $\mathfrak{sl}(2, \mathbb{C})$ has an irreducible representation of each dimension $m + 1 \ge 1$. The group $SL(2, \mathbb{C})$ is simply connected: by Chapter 3 it is diffeomorphic to $SU(2) \times \mathbb{R}^3$. So each of them is the differential of a representation of $SL(2, \mathbb{C})$. Section 4.8 looks at them again.
 :::
 
 ## Groups that are not simply connected

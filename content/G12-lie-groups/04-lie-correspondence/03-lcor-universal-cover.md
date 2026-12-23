@@ -81,10 +81,6 @@ $$ \ker p = \{ (e^{-2\pi ik/n}I, 2\pi k/n) : k \in \mathbb{Z} \} \cong \mathbb{Z
 and $\pi_1(U(n)) \cong \mathbb{Z}$, as in Chapter 3. For $n \ge 2$ the generator is not in the factor $\mathbb{R}$.
 :::
 
-::: pitfall pit:lcor-cover-choice (The neutral element is a choice)
-The space $\widetilde G$ has no group structure until we choose $\tilde e$ over $e$. Another choice $\tilde e'$ gives another product on the same space. The two groups are isomorphic by part 4 of @thm:lcor-universal-cover-group, but the identity map is not a homomorphism between them.
-:::
-
 ::: check chk:lcor-universal-cover
 1. Find the universal covering group of the torus $\mathbb{R}^n/\mathbb{Z}^n$ and the kernel.
 2. The group $O(3)$ is not connected. Which hypothesis of @thm:lcor-universal-cover-group fails, and where does the proof use it?

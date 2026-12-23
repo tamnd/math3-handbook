@@ -25,7 +25,7 @@ We will prove that loops are the only problem. The table gives the main results 
 
 These results together are the **Lie correspondence**. A space is [[simply-connected-space|simply connected]] when it is path-connected and each loop in it can be shrunk to a point (@def:fgrp-simply-connected). So a simply connected group is always connected.
 
-We use two facts again and again. A homomorphism $F$ of Lie groups satisfies $F(\exp X) = \exp dF_e(X)$. Two homomorphisms from a **connected** group with the same differential at $e$ are equal. Both are parts of @thm:lgp-homomorphism.
+We use two facts again and again. A homomorphism $F$ of Lie groups satisfies $F(\exp X) = \exp dF_e(X)$. Two homomorphisms from a connected group with the same differential at $e$ are equal. Both are parts of @thm:lgp-homomorphism.
 
 ::: check chk:lcor-opening
 1. Let $\gamma(\theta)$ be the turn by $\theta$ about the axis $\mathbf{n}$, for $0 \le \theta \le 6\pi$. Where does the path of the quaternions over it end, if it starts at $1$?

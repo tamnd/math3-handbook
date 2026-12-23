@@ -76,7 +76,7 @@ Let $A = \operatorname{diag}(e^{1/2}, e^{-1/2}) \approx \operatorname{diag}(1.64
 $$ AXA^* = \begin{pmatrix} e(x_0 + x_3) & x_1 - ix_2 \\ x_1 + ix_2 & e^{-1}(x_0 - x_3) \end{pmatrix} . $$
 So $x_1$ and $x_2$ do not change. Half the sum and half the difference of the diagonal entries are
 $$ x_0' = \cosh(1) \, x_0 + \sinh(1) \, x_3 , \qquad x_3' = \sinh(1) \, x_0 + \cosh(1) \, x_3 , $$
-with $\cosh 1 \approx 1.5431$ and $\sinh 1 \approx 1.1752$. This is the boost of rapidity $1$ along the axis $x_3$. The matrix $-A$ gives the same boost. The element $\operatorname{diag}(e^{i\theta/2}, e^{-i\theta/2})$ of $SU(2)$ keeps $x_0$ and $x_3$, and it turns $x_1 - ix_2$ by the factor $e^{i\theta}$.
+with $\cosh 1 \approx 1.5431$ and $\sinh 1 \approx 1.1752$. This is the boost of rapidity $1$ along the axis $x_3$. The matrix $-A$ gives the same boost.
 :::
 
 ::: pitfall pit:lcor-half (Half angles)
