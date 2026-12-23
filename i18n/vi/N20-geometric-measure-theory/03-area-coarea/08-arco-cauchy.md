@@ -1,7 +1,7 @@
 ---
 title: "Công thức Cauchy"
 source: content/N20-geometric-measure-theory/03-area-coarea/08-arco-cauchy.md
-source_hash: "690a94d4"
+source_hash: "7c9c9a01"
 translator: agent
 reviewed_by: ""
 ---
