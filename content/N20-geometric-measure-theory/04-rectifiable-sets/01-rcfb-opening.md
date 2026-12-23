@@ -25,7 +25,7 @@ because every number of $[0, 1]$ has an expansion in base $4$. By @prop:haus-lip
 So $F$ has a positive and finite length, and the dimension $1$. A segment of the length $\mathcal{H}^1(F)$ has the same measure. What tells the two sets apart?
 
 ::: figure fig:rcfb-opening {fig=n20-rcfb-opening width=0.95}
-Left: the fifth stage of the Koch curve. The other three pictures: the stages $F_1$, $F_2$ and $F_3$ of the four-corner set. The set $F$ has a length between $1.34$ and $1.42$, but it contains no arc.
+(a) The fifth stage of the Koch curve. (b) to (d) The stages $F_1$, $F_2$ and $F_3$ of the four-corner set. The set $F$ has a length between $1.34$ and $1.42$, but it contains no arc.
 :::
 
 One answer is a magnifying glass. Near an interior point the segment always looks like a line. The set $F$ looks the same after a magnification by $4^k$: four corners again, and never a line. The second answer is a shadow. A segment has a shadow of positive length in every direction but one. We shall see that $F$ has a shadow of length $0$ in almost every direction, although its shadow in the direction of $(1, 2)$ is a full interval.

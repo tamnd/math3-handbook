@@ -137,6 +137,10 @@ func TestShadow(t *testing.T) {
 			near(t, "projection", Length(i+1, r.p, r.q), w, 4)
 		}
 	}
+	// The table of the exercise on the directions (1, q).
+	for i, w := range []float64{0.2517, 1.3416, 0.5040, 0.2302, 0.3884, 0.5712, 0.6125, 0.7442} {
+		near(t, "stage 6", Length(6, 1, i+1), w, 4)
+	}
 }
 
 func TestMeanLength(t *testing.T) {
@@ -160,5 +164,8 @@ func TestConstants(t *testing.T) {
 	near(t, "net", net, 2.732, 3)
 	for k, want := range map[int]float64{16: 99.77, 17: 133.03} {
 		near(t, "Koch", math.Pow(4.0/3, float64(k)), want, 2)
+	}
+	if e := math.Log(100) / math.Log(4.0/3); math.Trunc(1000*e) != 16007 {
+		t.Errorf("length 100 at the exponent %.5f", e)
 	}
 }
