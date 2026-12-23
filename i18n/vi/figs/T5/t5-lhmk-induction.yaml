@@ -1,0 +1,7 @@
+# The labels of figs/T5/t5-lhmk-induction.py in Vietnamese.
+'rank $n$': 'hạng $n$'
+'rank $n - 1$': 'hạng $n - 1$'
+'the places $v \in S$': 'các chỗ $v \in S$'
+'all other places': 'mọi chỗ khác'
+'$g$ represents $c_v$, and $c \in c_v\mathbb{Q}_v^{\times 2}$': '$g$ biểu diễn $c_v$, và $c \in c_v\mathbb{Q}_v^{\times 2}$'
+'$g$ has a zero, and $c$ is free': '$g$ có nghiệm, và $c$ tùy ý'

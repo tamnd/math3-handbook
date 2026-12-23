@@ -71,7 +71,6 @@ Weyl's circles $\partial D_b$ for $z = i$ and the condition $u(0) = 0$. Left: $q
 For $\alpha \in [0, \pi)$ let $H_\alpha = \tau$ on the $u \in C^2[0, \infty)$ that vanish outside a bounded set and satisfy $\cos\alpha \, u(0) - \sin\alpha \, u'(0) = 0$. For two such functions $[v, u](0) = 0$, because $(u(0), u'(0))$ and $(v(0), v'(0))$ are both multiples of the real vector $(\sin\alpha, \cos\alpha)$. So @eq:sadj-green on a large interval shows that $H_\alpha$ is symmetric.
 
 ::: corollary cor:sadj-weyl-self-adjoint (Weyl's limit point test)
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 $H_\alpha$ is essentially self-adjoint if and only if $\tau$ is in the limit point case at $\infty$. In the limit circle case $H_\alpha$ has the deficiency indices $(1, 1)$, and its self-adjoint extensions form a circle, like the momenta on $(0, 1)$.
 :::
 
@@ -87,7 +86,6 @@ In the limit circle case a particle can reach infinity, and it needs a rule for 
 If $q \ge -C$ on $[0, \infty)$ for a constant $C$, then $\tau$ is in the limit point case at $\infty$.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 The proof is @exr:sadj-bounded-below. For $q = 0$, $-\frac{d^2}{dx^2}$ on $C^2$ functions with compact support and a condition at $0$ is essentially self-adjoint.
 
 ## A particle that escapes

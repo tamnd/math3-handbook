@@ -8,7 +8,7 @@ title: Summary
 - The Hasse invariant is the product of the symbols $(a_i, a_j)$ with $i < j$. It depends only on the class of the form (@thm:lqfm-hasse-invariant).
 - Rank, $d$ and $\varepsilon$ decide if a form has a zero (@thm:lqfm-isotropy). From rank $5$ on there is always one. The same three invariants decide the class (@thm:lqfm-classification).
 - Over a local field there is exactly one quaternion algebra $D$ that is a division algebra, and its norm is the only anisotropic form of rank $4$ (@thm:lqfm-quaternion).
-- A zero modulo $p^3$, or modulo $2^5$, with a unit coordinate gives a zero in $\mathbb{Q}_p$ (@prop:lqfm-lifting).
+- Let all entries of a diagonal form have valuation $0$ or $1$. Then a zero modulo $p^3$, or modulo $2^5$ for $p = 2$, with a unit coordinate gives a zero in $\mathbb{Q}_p$ (@prop:lqfm-lifting).
 
 ## Symbols
 

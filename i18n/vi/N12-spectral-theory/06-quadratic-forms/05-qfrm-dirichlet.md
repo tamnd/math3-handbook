@@ -1,7 +1,7 @@
 ---
 title: "Toán tử Laplace Dirichlet"
 source: content/N12-spectral-theory/06-quadratic-forms/05-qfrm-dirichlet.md
-source_hash: "5e6dd112"
+source_hash: "c2247214"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,6 @@ Cho $U \subset \mathbb{R}^n$ là một tập mở khác rỗng. Toán tử $-\De
 **Toán tử Laplace Dirichlet** $-\Delta_U$ của một tập mở $U \subset \mathbb{R}^n$ là mở rộng Friedrichs của $-\Delta$ trên $C_c^\infty(U)$. Miền xác định của dạng của nó được viết là $Q_U$, và dạng đóng của nó là $q_U$.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Với $U = \mathbb{R}^n$, $-\Delta$ trên $C_c^\infty(\mathbb{R}^n)$ là tự liên hợp cốt yếu với bao đóng $-\Delta$ trên $H^2(\mathbb{R}^n)$ (@prop:sadj-laplacian). Vậy theo @prop:sadj-maximal, $-\Delta_{\mathbb{R}^n}$ là bao đóng này, tức là nhân tử $4\pi^2 |\xi|^2$ (@prop:spub-laplacian). Phần 3 của @thm:qfrm-representation cho $Q_{\mathbb{R}^n} = H^1(\mathbb{R}^n)$ với $q(u) = \int 4\pi^2 |\xi|^2 |\hat u|^2 \, d\xi = \int |\nabla u|^2$.
 
 Với $U$ tổng quát, thác triển mỗi $u \in C_c^\infty(U)$ bởi $0$; chuẩn của dạng của nó là chuẩn của dạng ứng với $-\Delta_{\mathbb{R}^n}$. Vậy $Q_U$ là bao đóng của $C_c^\infty(U)$ trong $H^1(\mathbb{R}^n)$ (@def:tdis-sobolev), và $q_U(u) = \int |\nabla u|^2$ trên đó. Các phần tử của nó triệt tiêu hầu khắp nơi ngoài $U$, vì chúng là các giới hạn trong $L^2$ của các hàm có tính chất này. Do đó phép thu hẹp trên $U$ đồng nhất $Q_U$ với một không gian con của $L^2(U)$; ta chuyển tự do giữa hai cách nhìn. Theo phần 3 của @thm:qfrm-friedrichs, với $S^*$ là toán tử $-\Delta$ trên các $v \in L^2(U)$ mà toán tử Laplace, hiểu theo nghĩa phân bố, đưa vào $L^2(U)$,
