@@ -34,7 +34,7 @@ If a point is missing from $A$ with probability $x$, independently of all other 
 For $0 \le x \le 1$ we have $h(x^2) \ge \varphi \, x \, h(x)$. Equality holds exactly for $x = 0$, $x = \lambda$ and $x = 1$.
 :::
 
-@fig:sunf-inequality shows the quotient of the two sides. It has the value $\varphi$ only at one point, and there the graph touches the line. So the inequality has no room at $\lambda$, and a proof with rough estimates cannot work. We count zeros of derivatives.
+@fig:sunf-inequality shows the quotient of the two sides. It has the value $\varphi$ only at one point, and there the graph touches the line. So a proof with rough estimates cannot work. We count zeros of derivatives.
 
 ::: figure fig:sunf-inequality {fig=d7-sunf-inequality width=1}
 The quotient $\frac{h(x^2)}{x \, h(x)}$ for $0 < x < 1$. It tends to 2 at both ends, and its smallest value is $\varphi$, at $x = \lambda = \frac 1\varphi$.
@@ -113,7 +113,7 @@ In a union-closed family with 100 members the theorem gives a point in at least 
 :::
 
 ::: pitfall pit:sunf-infinite (The family must be finite)
-For infinite families there are no shares, and one could ask for a point in infinitely many members. This can fail. For $k \ge 1$ let $A_k = \{k, k+1, k+2, \dots\}$. The union of two of these sets is the larger one, so the family is union-closed. But each point $i$ lies in only $i$ of the sets, namely in $A_1, \dots, A_i$.
+For infinite families there are no shares, and one could ask for a point in infinitely many members. This can fail. For $k \ge 1$ let $A_k$ be the infinite set $\{k, k+1, k+2, \dots\}$. The union of two of these sets is the larger one, so the family is union-closed. But each point $i$ lies in only $i$ of the sets, namely in $A_1, \dots, A_i$.
 :::
 
 ## What is known beyond this

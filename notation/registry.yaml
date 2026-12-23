@@ -3042,6 +3042,8 @@ symbols:
         meaning: the wavelet
       - scope: G7/11-cubic-surfaces
         meaning: 'the rational map from P^1 x P^1 to a smooth cubic surface that two skew lines give'
+      - scope: D7/07-sunflowers
+        meaning: 'the number (3 - \sqrt{5})/2 = 2 - \varphi, for the golden ratio \varphi'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -5430,6 +5432,8 @@ symbols:
         meaning: 'the entropy of a partition or of a probability vector; with a bar, as H(\xi \mid \mathcal{A}), the conditional entropy'
       - scope: G17
         meaning: 'the integer Heisenberg group H(\mathbb{Z}), with z = [x, y]'
+      - scope: D7/07-sunflowers
+        meaning: 'the entropy of a random variable with finitely many values, to the base 2, as H(X); H(X \mid Y) is the conditional entropy'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5586,6 +5590,8 @@ symbols:
         meaning: 'the pattern of difference of x and y, with the coordinates 1 where x_i \ne y_i and 0 elsewhere, as h(x, y)'
       - scope: N16/08-entropy
         meaning: 'the topological entropy of a continuous map, as h(T)'
+      - scope: D7/07-sunflowers
+        meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -6118,6 +6124,8 @@ symbols:
         meaning: 'the eigenvalue of largest absolute value of an integer matrix, or of a matrix of 0s and 1s'
       - scope: N16/11-multiple-recurrence
         meaning: 'the relatively independent joining of a system with itself over \mathcal{Y}'
+      - scope: D7/07-sunflowers
+        meaning: 'the number 1/\varphi = \varphi - 1, for the golden ratio \varphi'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6950,6 +6958,8 @@ symbols:
         meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
       - scope: G12/11-noncompact-groups
         meaning: 'the Killing form of a real semisimple Lie algebra'
+      - scope: D7/07-sunflowers
+        meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -9572,6 +9582,8 @@ symbols:
         meaning: the barrier, a function that is at least 2 on Q_3 and a subsolution outside Q_1
       - scope: G12/12-lattices
         meaning: 'the golden number, and a function on SL(2, R) in the proof of the mean value theorem'
+      - scope: D7/07-sunflowers
+        meaning: 'the golden ratio (1 + \sqrt{5})/2'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -14903,4 +14915,12 @@ symbols:
   # Chapter 4 Szemerédi's regularity lemma
   - latex: '\hom(., .)'
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
+    volume: D7
+  # D7 Extremal Combinatorics, Chapter 7
+  - latex: 'f_{.}(.)'
+    meaning: 'the largest number of members of a family of w-sets without a sunflower with r petals, as f_r(w)'
+    concept: sunflower
+    volume: D7
+  - latex: '\mathcal{F}_S'
+    meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
     volume: D7

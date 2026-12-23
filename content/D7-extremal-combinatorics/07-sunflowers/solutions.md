@@ -194,5 +194,30 @@ Two triples in $[6]$ are disjoint only if they are complements of each other. Th
 ::: solution exr:sunf-lean
 In part 2 the map that removes `a` is a bijection from the members with `a` to the members without `a`. Its inverse inserts `a`.
 
-@@LEAN@@
+```lean
+/-- The family of all subsets of a finite set is closed under unions. -/
+theorem union_mem_powerset {α : Type*} [DecidableEq α] (X : Finset α) :
+    ∀ s ∈ X.powerset, ∀ t ∈ X.powerset, s ∪ t ∈ X.powerset := by
+  intro s hs t ht
+  exact Finset.mem_powerset.mpr
+    (Finset.union_subset (Finset.mem_powerset.mp hs) (Finset.mem_powerset.mp ht))
+
+/-- Each point lies in exactly half of the subsets. -/
+theorem two_mul_card_containing {α : Type*} [DecidableEq α] (X : Finset α) (a : α)
+    (ha : a ∈ X) : 2 * (X.powerset.filter (a ∈ ·)).card = X.powerset.card := by
+  have h : (X.powerset.filter (a ∈ ·)).card = (X.powerset.filter (a ∉ ·)).card := by
+    refine Finset.card_bij' (fun s _ => s.erase a) (fun s _ => insert a s) ?_ ?_ ?_ ?_
+    · intro s hs
+      rw [Finset.mem_filter, Finset.mem_powerset] at hs ⊢
+      exact ⟨(Finset.erase_subset a s).trans hs.1, Finset.notMem_erase a s⟩
+    · intro s hs
+      rw [Finset.mem_filter, Finset.mem_powerset] at hs ⊢
+      exact ⟨Finset.insert_subset ha hs.1, Finset.mem_insert_self a s⟩
+    · intro s hs
+      exact Finset.insert_erase (Finset.mem_filter.mp hs).2
+    · intro s hs
+      exact Finset.erase_insert (Finset.mem_filter.mp hs).2
+  have := Finset.card_filter_add_card_filter_not (s := X.powerset) (a ∈ ·)
+  omega
+```
 :::

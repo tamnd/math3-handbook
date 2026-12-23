@@ -62,7 +62,7 @@ With $k$ petals the replacement can fail. Let $k = 2$ and $t = 1$, and look at t
 
 ## How large must n be?
 
-The number $n_0(k, t)$ is far from best possible. For $k = 2$ and $t = 1$ we have $S = 2! \cdot 2^2 = 8$ and $n_0 = 1 + 1 + 1 \cdot 8 = 10$. The truth is that the theorem holds from $n = 4$ on: for $n = 3$ the three edges of a triangle are pairwise intersecting, and the star has only two. For $k = 3$ and $t = 1$ we have $S = 2! \cdot 3^2 + 3! \cdot 3^3 = 180$ and $n_0 = 2 + 2 \cdot 180 = 362$, while the theorem of Erdős, Ko and Rado (@thm:sset-ekr) needs only $n \ge 6$ for the bound. In general @thm:sset-ahlswede-khachatrian of Chapter 6 gives the maximum for all $n$, and the star is largest exactly for $n \ge (t+1)(k-t+1)$.
+The number $n_0(k, t)$ is far from best possible. For $k = 2$ and $t = 1$ we have $S = 2! \cdot 2^2 = 8$ and $n_0 = 1 + 1 + 1 \cdot 8 = 10$. The truth is that the bound holds from $n = 4$ on. For $n = 3$ the three edges of a triangle are too many, since the star has only two. For $n = 4$ the triangle and the star both have three edges, so only stars reach the bound from $n = 5$ on. For $k = 3$ and $t = 1$ we have $S = 2! \cdot 3^2 + 3! \cdot 3^3 = 180$ and $n_0 = 2 + 2 \cdot 180 = 362$, while the theorem of Erdős, Ko and Rado (@thm:sset-ekr) needs only $n \ge 6$ for the bound. In general @thm:sset-ahlswede-khachatrian of Chapter 6 gives the maximum for all $n$, and the star is largest exactly for $n \ge (t+1)(k-t+1)$.
 
 But the method works for many other conditions, where no such exact theorem is known. P. Frankl and Z. Füredi used it for families in which one size of the intersection is forbidden.
 

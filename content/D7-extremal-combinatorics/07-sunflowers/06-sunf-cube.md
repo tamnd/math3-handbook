@@ -55,7 +55,7 @@ One could try to add the bounds $f_r(a) \le C^a$ over all sizes $a \le n$. The s
 
 For three petals the conjecture is a theorem. E. Naslund and W. Sawin proved in 2017 with the polynomial method that such a family has at most $3(n+1) \sum_{k \le n/3} \binom nk$ members [@naslundsawin2017]. This is at most $(1.89 + o(1))^n$. Chapter 9 gives the proof (@thm:capm-naslund-sawin). It does not use sunflowers in uniform families at all, and it does not work for $r \ge 4$.
 
-A preprint of M. Bucić, F. He and H. Lee, dated October 19, 2026, claims a proof of the conjecture of Erdős and Szemerédi for every $r \ge 3$ [@bucichelee2026]. It is not refereed at the time of writing, and this chapter does not use it. The sunflower conjecture for uniform families would also give it, by @prop:sunf-cube.
+A preprint of M. Bucić, F. He and H. Lee, dated October 19, 2026, claims a proof of the conjecture of Erdős and Szemerédi for every $r \ge 3$ [@bucichelee2026]. It is not refereed at the time of writing, and this chapter does not use it.
 
 ::: check chk:sunf-cube
 1. Find a family of three subsets of $[2]$ without a sunflower with three petals, and show that all four subsets do not work.

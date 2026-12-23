@@ -48,7 +48,7 @@ Suppose that $r$ members of the union form a sunflower. Two of them lie in the s
 The two triangles are an example, with $r = 3$ and one triangle as $\mathcal{F}$. For larger odd $r$ complete graphs are better.
 
 ::: example ex:sunf-complete-graphs (Pairs for odd $r$)
-Let $r \ge 3$ be odd, and take two disjoint copies of the complete graph $K_r$. Each vertex has degree $r - 1$, so no $r$ edges share a point. Each copy has at most $\frac{r-1}{2}$ pairwise disjoint edges, so there are no $r$ disjoint edges. The family has $2 \binom r2 = r(r-1)$ members. So $f_r(2) \ge r(r-1)$ for odd $r$. By @prop:sunf-product the growth for each point is at least $\sqrt{r(r-1)}$, which is more than the $r - 1$ of the blocks. For $r = 5$ the two copies have 20 edges, and the blocks give 16.
+Let $r \ge 3$ be odd, and take two disjoint copies of the complete graph $K_r$. Each vertex has degree $r - 1$, so no $r$ edges share a point. Each copy has at most $\frac{r-1}{2}$ pairwise disjoint edges, so there are no $r$ disjoint edges. The family has $2 \binom r2 = r(r-1)$ members. So $f_r(2) \ge r(r-1)$ for odd $r$. By @prop:sunf-product the growth for each point is at least $\sqrt{r(r-1)}$, which is more than the $r - 1$ of the blocks.
 :::
 
 ## Triples

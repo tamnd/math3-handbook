@@ -35,7 +35,7 @@ We leave out $r = 1$, since one set is already a sunflower with one petal. Some 
 
 The upper bound @eq:sunf-erdos-rado grows faster than $C^w$ for each constant $C$. From D4 we know a lower bound that does not. Take $w$ disjoint blocks with $r - 1$ points each. The $(r-1)^w$ sets with one point in every block have no sunflower with $r$ petals. So $f_r(w) \ge (r-1)^w$. The *sunflower conjecture* of Erdős and Rado says that for each $r$ there is a constant $C_r$ with $f_r(w) \le C_r^w$ for all $w \ge 1$ [@erdosrado1960].
 
-For triples and three petals the blocks give $2^3 = 8$ members, and the upper bound is $3! \cdot 2^3 = 48$. The next section improves the lower bound in two steps and gives the true value.
+For triples and three petals the blocks give $2^3 = 8$ members, and the upper bound is $3! \cdot 2^3 = 48$.
 
 ## What the chapter does
 

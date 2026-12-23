@@ -68,7 +68,7 @@ for len(fam) > 0 {
 }
 ```
 
-In one test we take $3! \cdot 2^3 + 1 = 49$ random triples of the 56 in $[8]$, 200 times, and the program always finds three petals, as it must. For smaller families it may fail, although a sunflower exists.
+In one test we take $3! \cdot 2^3 + 1 = 49$ random triples of the 56 in $[8]$, 200 times, and the program always finds three petals, as it must.
 
 ::: pitfall pit:sunf-greedy (No result does not mean no sunflower)
 Let $r = 3$, and give the program the pairs $23$, $12$, $34$, $56$ in this order. It takes $23$ and $56$ and no other pair. Then it goes to the link of the point 2 or 3, which has two members, and stops without a result. But $12$, $34$, $56$ are pairwise disjoint. Only the bound of @prop:sunf-find gives a guarantee. For a small family use the complete search.
@@ -116,7 +116,7 @@ For $n = 4$ and $n = 5$ a cycle through all points is best, for $n = 6$ and $n =
 
 There are 2479 union-closed families of subsets of $[4]$ that contain $\emptyset$ and a nonempty set. The program tests them all, and in each of them some point has a frequency of at least $\frac 12$, as the conjecture says. A family without $\emptyset$ stays union-closed when we add $\emptyset$, and this only lowers the frequencies.
 
-What does a typical union-closed family look like? The next table is for the closures of 8 random subsets of $[12]$: all unions of one or more of them. Each point lies in each of the 8 sets with probability $p$, independently. There are 1000 random closures for each $p$, without those that are $\{\emptyset\}$. The word "top" stands for the largest frequency in the closure.
+The next table is for the closures of 8 random subsets of $[12]$: all unions of one or more of them. Each point lies in each of the 8 sets with probability $p$, independently. There are 1000 random closures for each $p$, without those that are $\{\emptyset\}$. The word "top" stands for the largest frequency in the closure.
 
 | $p$ | mean number of members | mean of top | least top |
 | --- | --- | --- | --- |
@@ -126,7 +126,7 @@ What does a typical union-closed family look like? The next table is for the clo
 | 0.30 | 64.7 | 0.877 | 0.675 |
 | 0.50 | 40.5 | 0.938 | 0.828 |
 
-Random closures are far above $\frac 12$, except when the 8 sets are nearly disjoint. Such experiments cannot decide the conjecture. They show that the difficult families are special ones, close to the power sets.
+Random closures are far above $\frac 12$, except when the 8 sets are nearly disjoint. Such experiments cannot decide the conjecture.
 
 ::: check chk:sunf-computing
 1. Run @alg:sunf-find by hand for $r = 3$ on the family $12$, $13$, $14$, $25$. Which $x$ does it choose?

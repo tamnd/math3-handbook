@@ -8,7 +8,7 @@ For $r$ petals and sets with $w$ points we have two bounds:
 $$ w! \, (r - 1)^w \quad \text{and} \quad \Big( 32 \, r \, \big( \lfloor \log_2 w \rfloor + 1 \big) \Big)^w . $$
 We compare their $w$-th roots
 $$ a_r(w) = (r - 1) \, (w!)^{1/w} \quad \text{and} \quad b_r(w) = 32 \, r \, \big( \lfloor \log_2 w \rfloor + 1 \big) . $$ {#eq:sunf-roots}
-The first one grows about like $(r-1) \frac{w}{e}$ by Stirling's formula. The second one is constant while $w$ runs from $2^j$ to $2^{j+1} - 1$, and then it jumps by $32r$. So the second bound is better for all large $w$. The constant 32 makes "large" quite large.
+The first one grows about like $(r-1) \frac{w}{e}$ by Stirling's formula. The second one is constant while $w$ runs from $2^j$ to $2^{j+1} - 1$, and then it jumps by $32r$. So the second bound is better for all large $w$.
 
 ::: example ex:sunf-crossing (From which $w$ on)
 For $r = 3$ the values, rounded to two decimals, are:
@@ -27,7 +27,7 @@ For $r = 10$ the first time is $w = 963$, with $a_{10}(963) = 3202.86$ and $b_{1
 The logarithms of the roots @eq:sunf-roots to the base 2. (a) $r = 3$. The curve is $a_3(w)$ and the steps are $b_3(w)$. They cross between $w = 1430$ and $w = 1431$. (b) $r = 10$, for $w$ from 940 to 1080. The curve is above the step from $w = 963$ to $w = 1023$, below it up to $w = 1058$, and above it from $w = 1059$ on.
 :::
 
-The places in the example come from a program that compares the two integers $w! (r-1)^w$ and $b_r(w)^w$ exactly (@sec:sunf-computing). No rounding is involved. The program checks all $w$ up to 4096. For larger $w$ we need an argument.
+The places in the example come from a program that compares the two integers $w! (r-1)^w$ and $b_r(w)^w$ exactly (@sec:sunf-computing). The program checks all $w$ up to 4096. For larger $w$ we need an argument.
 
 ::: proposition prop:sunf-crossing (The new bound stays better)
 For $r = 3$ the new bound is smaller than the bound of Erdős and Rado if and only if $w \ge 1431$. For $r = 10$ this holds if and only if $963 \le w \le 1023$ or $w \ge 1059$.

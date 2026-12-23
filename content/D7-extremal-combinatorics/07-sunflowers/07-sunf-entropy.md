@@ -4,7 +4,7 @@ title: Four rules of entropy
 
 ## Entropy
 
-Entropy measures how much we do not know about a random set before we see it. It turns a question about the size of a family into questions about single points. In this section and the next one all random variables have finitely many values, and all logarithms of probabilities have the base 2.
+Entropy measures how much we do not know about a random set before we see it. It turns a question about the size of a family into questions about single points. In this section and the next one all random variables have finitely many values.
 
 ::: definition def:sunf-entropy (Entropy and conditional entropy)
 Let $X$ and $Y$ be random variables on the same probability space. The *Shannon entropy* of $X$ is

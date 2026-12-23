@@ -65,7 +65,7 @@ A random variable takes a value at least as large as its expectation. So some pa
 *Step 4, the sunflower.* Choose $r$ such parts and a member of $\mathcal{H}$ in each. These $r$ members are nonempty and lie in disjoint parts, so they are distinct and pairwise disjoint. They form a sunflower in $\mathcal{H}$ with the empty kernel. If we add $S$ to each, we get a sunflower in $\mathcal{F}$ with $r$ petals and the kernel $S$.
 :::
 
-@fig:sunf-random-parts shows Step 3 for $r = 3$. The theorem of D4 does all the hard work. It says that a random part of density $\frac{1}{2r}$ contains a whole member, although a fixed member lies in it only with the tiny probability $(2r)^{-w'}$.
+@fig:sunf-random-parts shows Step 3 for $r = 3$. The theorem of D4 does the hard work. It says that a random part of density $\frac{1}{2r}$ contains a whole member, although a fixed member lies in it only with the tiny probability $(2r)^{-w'}$.
 
 ::: figure fig:sunf-random-parts {fig=d7-sunf-random-parts width=1}
 A random partition of 36 points into $2r = 6$ parts, for $r = 3$. The digit at a point is the number of its part. The family has as members the 60 pairs of neighboring points in the grid. The pairs that lie inside one part are joined by lines. Three thick lines from three different parts form a sunflower with the empty kernel.
