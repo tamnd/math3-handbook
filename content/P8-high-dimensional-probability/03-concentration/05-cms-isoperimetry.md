@@ -5,7 +5,7 @@ title: Isoperimetry
 Which set of measure $\frac12$ has the smallest neighborhoods? The answer gives the concentration function. For the sphere and for Gauss space it is known. We state the two theorems without proof; @exr:cms-two-point proves the first one.
 
 ::: theorem thm:cms-sphere-isoperimetry (Isoperimetry on the sphere) {lean="none: not in Mathlib"}
-Let $n \ge 2$, let $A \subseteq S^{n-1}$ be a Borel set with $0 < \sigma_{n-1}(A) < 1$, and let $B = \{ \xi : \langle \xi, u \rangle \ge s \}$ have the same measure as $A$. Then $\sigma_{n-1}(A_t) \ge \sigma_{n-1}(B_t)$ for every $t > 0$.
+Let $n \ge 2$, let $u \in \mathbb{R}^n$ be a unit vector, let $A \subseteq S^{n-1}$ be a Borel set with $0 < \sigma_{n-1}(A) < 1$, and let $B = \{ \xi : \langle \xi, u \rangle \ge s \}$ have the same measure as $A$. Then $\sigma_{n-1}(A_t) \ge \sigma_{n-1}(B_t)$ for every $t > 0$.
 :::
 
 Here $s \in (-1, 1)$, and $B$ is a cap for $s \ge 0$ and the complement of an open cap for $s < 0$. Paul Lévy found the theorem, and Erhard Schmidt proved it in full [@schmidt1948; @levy1951]. For Gauss space the best sets are half-spaces.
