@@ -8,7 +8,7 @@ Above the VC dimension $d$ the growth function is less than $2^N$. It could stil
 Let $\mathcal{A}$ be a class of subsets of a finite set $F$. Then $\mathcal{A}$ shatters at least $\lvert \mathcal{A} \rvert$ subsets of $F$.
 :::
 
-The proof is an induction on the size of $F$. Take a point $x \in F$. Split $\mathcal{A}$ into the members without $x$ and the members with $x$, and take $x$ away from the latter. Both parts are classes of subsets of $F \setminus \{x\}$. If both parts shatter the same set $B$, then $\mathcal{A}$ shatters $B$ and $B \cup \{x\}$. So nothing is lost in the sum of the two counts. @exr:vcu-pajor asks for the details.
+The proof is an induction on the size of $F$ (@exr:vcu-pajor). Split $\mathcal{A}$ into the members without a point $x$ and those with $x$. If both parts shatter the same set $B$ without $x$, then $\mathcal{A}$ shatters $B$ and $B \cup \{x\}$, so nothing is lost in the sum of the two counts.
 
 ::: theorem thm:vcu-sauer (Sauer-Shelah lemma) {lean="none: Mathlib has the first bound for finite families as Finset.card_shatterer_le_sum_vcDim; the tie is planned"}
 Let $\mathcal{A}$ have the finite VC dimension $d$. Then for every $N \ge 1$
@@ -22,7 +22,7 @@ For the second bound let $N \ge d \ge 1$. Since $d/N \le 1$, we have $1 \le (N/d
 $$ \sum_{k=0}^d \binom Nk \le \Big( \frac Nd \Big)^d \sum_{k=0}^N \binom Nk \Big( \frac dN \Big)^k = \Big( \frac Nd \Big)^d \Big( 1 + \frac dN \Big)^N \le \Big( \frac{eN}{d} \Big)^d . $$ {#eq:vcu-binomial}
 :::
 
-So $\Pi(N)$ is $2^N$ for all $N$, or it is at most a polynomial in $N$. There is nothing between. This is the **Sauer-Shelah lemma**. The first bound cannot be improved: the class of all sets with at most $d$ points of an infinite set has the dimension $d$ and equality for every $N$.
+So $\Pi(N)$ is $2^N$ for all $N$, or it is at most a polynomial in $N$. This is the **Sauer-Shelah lemma**. The first bound cannot be improved: the class of all sets with at most $d$ points of an infinite set has the dimension $d$ and equality for every $N$.
 
 For a special class the growth function can be smaller. We count the subsets that half-planes cut out of $N$ points of the plane in general position, that is, with no three on a line.
 

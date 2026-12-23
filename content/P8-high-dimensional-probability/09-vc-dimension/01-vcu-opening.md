@@ -27,7 +27,7 @@ A supremum of uncountably many random variables need not be measurable. In this 
 
 By dominated convergence $f_k \to f$ gives $P f_k \to P f$, and also $P_N f_k \to P_N f$ for every sample. So each supremum of this chapter over the class is the supremum over the countable subclass, for every sample and for two samples together. It is a random variable with a finite mean.
 
-Half-lines $(-\infty, t]$ follow the rule: take rational $t_k$ that decrease to $t$. The same idea works for rectangles, for closed half-spaces and for compact convex sets of the plane, which are decreasing limits of polygons with rational corners. The class of all finite subsets of $\mathbb{R}$ does not follow it, but its supremum is the constant $1$.
+Half-lines $(-\infty, t]$ follow the rule: take rational $t_k$ that decrease to $t$. The same idea works for rectangles, for closed half-spaces and for compact convex sets of the plane, which are decreasing limits of polygons with rational corners. The class of all finite subsets of $\mathbb{R}$ does not follow it, but for a law with a density its supremum is the constant $1$.
 
 ::: check chk:vcu-opening
 1. Let $\mathcal{A}$ have $M$ members. Use the union bound and @eq:vcu-one-set to bound $\mathbb{P}(\sup_{A \in \mathcal{A}} \lvert P_N(A) - P(A) \rvert \ge t)$. For $N = 1{,}000$ and $t = 0.05$, for which $M$ is the bound below $1$?

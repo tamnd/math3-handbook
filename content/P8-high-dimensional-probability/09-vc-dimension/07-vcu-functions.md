@@ -2,7 +2,7 @@
 title: Classes of functions
 ---
 
-A class of functions with more than two values has no growth function. But @thm:vcu-symmetrization holds for it, and we can bound $R_N(\mathcal{F})$ directly. Two facts are enough for linear rules of decision: one for the linear functions, and one for what we do with their values.
+A class of functions with more than two values has no growth function. But @thm:vcu-symmetrization holds for it, and we can bound $R_N(\mathcal{F})$ directly.
 
 ::: proposition prop:vcu-linear-functions (Linear functions) {lean="none: Mathlib has no Rademacher complexity"}
 Let $B, R > 0$, let $P$ be a law on $\mathbb{R}^n$ with $\lvert X_1 \rvert \le R$ almost surely, and let $\mathcal{F}$ hold the functions $x \mapsto \langle w, x \rangle$ with $\lvert w \rvert \le B$. Then
@@ -13,9 +13,9 @@ $$ R_N(\mathcal{F}) \le \frac{BR}{\sqrt N} . $$ {#eq:vcu-linear-functions}
 Put $v = \sum_i \varepsilon_i X_i$. The supremum of $\langle w, v \rangle$ over $\lvert w \rvert \le B$ is $B \lvert v \rvert$, and $w = Bv/\lvert v \rvert$ reaches it if $v \ne 0$. For a fixed sample the signs are independent with the mean $0$, so $\mathbb{E} \lvert v \rvert^2 = \sum_i \lvert X_i \rvert^2 \le NR^2$. By the Cauchy-Schwarz inequality $\mathbb{E} \lvert v \rvert \le R \sqrt N$. Hence $R_N(\mathcal{F}) = \frac BN \mathbb{E} \lvert v \rvert \le BR/\sqrt N$.
 :::
 
-The dimension $n$ is not in the bound. The half-spaces $\{\langle w, x \rangle > 0\}$ have the VC dimension $n$, and for $n \ge N$ @thm:vcu-uniform says nothing about them. A bound on the length of $w$ is a different way to say that a class is small.
+The dimension $n$ is not in the bound. The half-spaces $\{\langle w, x \rangle > 0\}$ have the VC dimension $n$, and for $n \ge N$ @thm:vcu-uniform says nothing about them.
 
-A decision uses a function of $\langle w, x \rangle$, for example its sign or a cost. If this function is Lipschitz, the signed sums do not grow. The vectors $t$ below are the values of the functions at the sample points.
+A decision uses a function of $\langle w, x \rangle$, for example a cost. For a Lipschitz function the signed sums do not grow by more than its constant. The vectors $t$ below are the values of the functions at the sample points.
 
 ::: theorem thm:vcu-contraction (Contraction principle) {lean="none: not in Mathlib"}
 Let $T \subset \mathbb{R}^N$ be bounded and nonempty, and let $\varphi_1, \ldots, \varphi_N \colon \mathbb{R} \to \mathbb{R}$ satisfy $\lvert \varphi_i(u) - \varphi_i(v) \rvert \le \ell \lvert u - v \rvert$ for all $u, v$, with one $\ell > 0$.
@@ -49,7 +49,7 @@ The data are pairs $(X_i, Y_i)$ with $\lvert X_i \rvert \le 1$ and $Y_i = \pm 1$
 
 For fixed data the variables $\varepsilon_i Y_i$ are independent random signs, so the functions $(x, y) \mapsto y \langle w, x \rangle$ have the Rademacher complexity of @prop:vcu-linear-functions. With @eq:vcu-contraction and @thm:vcu-symmetrization
 $$ \mathbb{E} \sup_{\lvert w \rvert \le 1} \Big( \mathbb{P}\big( Y \langle w, X \rangle \le 0 \big) - \frac1N \#\big\{ i : Y_i \langle w, X_i \rangle < \gamma \big\} \Big) \le \frac{2}{\gamma \sqrt N} , $$ {#eq:vcu-margin}
-where $(X, Y)$ is a new pair, and $\mathbb{P}$ is its law for fixed $w$. For $\gamma = 0.1$ and $N = 40{,}000$ the right side is $0.1$, in every dimension. A rule that has few points of the sample with $Y_i \langle w, X_i \rangle < 0.1$ is then, in the mean, wrong for few new points.
+where $(X, Y)$ is a new pair, and $\mathbb{P}$ is its law for fixed $w$. (The supremum is measurable, since it is upper semicontinuous in the data.) For $\gamma = 0.1$ and $N = 40{,}000$ the right side is $0.1$, in every dimension. A rule that has few points of the sample with $Y_i \langle w, X_i \rangle < 0.1$ is then, in the mean, wrong for few new points.
 :::
 
 ::: figure fig:vcu-margin {fig=p8-vcu-margin width=0.9 panels=2}

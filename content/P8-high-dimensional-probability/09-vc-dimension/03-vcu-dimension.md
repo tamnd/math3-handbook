@@ -14,8 +14,6 @@ Let $\mathcal{A}$ be a nonempty class of subsets of a nonempty set $S$.
 
 The name is from Vladimir Vapnik and Alexey Chervonenkis. The empty set is always shattered, so the dimension is at least $0$. It is $0$ only for a class with one member, because two different sets $A$ and $A'$ shatter each point of $A \mathbin{\triangle} A'$. A subset of a shattered set is shattered. So $\Pi(N) = 2^N$ for $N$ up to the dimension, and $\Pi(N) < 2^N$ above it.
 
-A proof that the dimension is $d$ has two parts: one shattered set with $d$ points, and a reason why no set with $d + 1$ points is shattered.
-
 ::: example ex:vcu-classes (Four classes)
 *Half-lines* $(-\infty, t]$ have the dimension $1$. For $x < y$ no half-line cuts out $\{y\}$.
 
@@ -56,7 +54,7 @@ The idea: at $k + 1$ points the vectors $(f(x_1), \ldots, f(x_{k+1}))$ do not fi
 The complement of $\{x : \langle a, x \rangle \le b\}$ is $\{f > 0\}$ for $f(x) = \langle a, x \rangle - b$. These functions $f$ form a linear space of dimension $n + 1$, or $n$ for $b = 0$. By @prop:vcu-linear the complements have the VC dimension $n + 1$ or $n$, and a class and the class of the complements shatter the same sets (@exr:vcu-complement). The sets $\{x : \langle a, x \rangle < b\}$ are of the form $\{f > 0\}$ themselves.
 :::
 
-For the half-planes this gives $3$. @fig:vcu-four-points shows for the two possible positions of four points, with no three on a line, a subset that no half-plane cuts out.
+For half-planes this gives $3$. @fig:vcu-four-points shows the two possible positions of four points with no three on a line.
 
 ::: figure fig:vcu-four-points {fig=p8-vcu-four-points width=0.8 panels=2}
 Four points of the plane. (a) The full dots are two opposite corners. The segment between them meets the segment between the open dots. (b) The full dots are the corners of a triangle around the open dot. In both cases a half-plane with the full dots contains a point of the hull of the open dots, so it contains an open dot.

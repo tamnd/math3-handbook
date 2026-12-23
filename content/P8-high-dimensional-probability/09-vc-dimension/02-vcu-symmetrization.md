@@ -2,9 +2,9 @@
 title: Symmetrization
 ---
 
-The error $P_N f - Pf$ contains the unknown law $P$. The first step removes $P$. We compare the sample with a second one, and then the two samples with random signs.
+The error $P_N f - Pf$ contains the unknown law $P$. The first step replaces $P$ by a second sample, and the comparison of the two samples by random signs.
 
-Let $\varepsilon_1, \ldots, \varepsilon_N$ be independent random signs, independent of the sample. A **symmetrization inequality** bounds the error by the signed sums $\sum_i \varepsilon_i f(X_i)$. For a fixed sample these sums are sub-Gaussian, and only the values of $f$ at $N$ points count.
+Let $\varepsilon_1, \ldots, \varepsilon_N$ be independent random signs, independent of the sample. A **symmetrization inequality** bounds the error by the signed sums $\sum_i \varepsilon_i f(X_i)$.
 
 ::: definition def:vcu-rademacher (Rademacher complexity) {lean="none: Mathlib has no Rademacher complexity"}
 For a nonempty bounded set $T \subset \mathbb{R}^N$ let
@@ -21,7 +21,7 @@ In the other direction, for the centred functions,
 $$ \frac12 \, \mathbb{E} \sup_{f \in \mathcal{F}} \Big\lvert \frac1N \sum_{i=1}^N \varepsilon_i \big( f(X_i) - Pf \big) \Big\rvert \le \mathbb{E} \sup_{f \in \mathcal{F}} \lvert P_N f - Pf \rvert . $$ {#eq:vcu-desymmetrization}
 :::
 
-In the proof the mean $Pf$ becomes the average of $f$ over a second sample. When both samples have the same law, nobody can tell which point of a pair came from the first one. @fig:vcu-symmetrization shows the exchange.
+When two samples have the same law, nobody can tell which point of a pair came from the first one. The proof exchanges them (@fig:vcu-symmetrization).
 
 ::: figure fig:vcu-symmetrization {fig=p8-vcu-symmetrization width=0.9 panels=2}
 Eight pairs $(X_i, X_i')$. (a) The first sample (full dots) is in the upper row, and the second one (open dots) in the lower row. (b) The same points after an exchange in the pairs with the sign $\varepsilon_i = -1$. The two pictures have the same law.
@@ -42,12 +42,12 @@ The lower bound needs the centred functions. For the class of the one function $
 ::: example ex:vcu-walk (Half-lines)
 Let $P$ be a law on $\mathbb{R}$ with a density, and let $\mathcal{F}$ hold the indicators of the half-lines $(-\infty, t]$. With probability $1$ the points are different. In increasing order their signs are the steps of a fair random walk $S_0 = 0, S_1, \ldots, S_N$, and a half-line that holds $k$ points gives the sum $S_k$. So
 $$ R_N(\mathcal{F}) = \frac1N \, \mathbb{E} \max_{0 \le k \le N} S_k . $$
-For $N = 100$ this is $0.0750$, and @eq:vcu-symmetrization gives $\mathbb{E} \sup_t ( F_N(t) - F(t) ) \le 0.150$. By Doob's $L^2$ inequality (@thm:mart-doob-lp) $\mathbb{E} \max_k S_k \le 2 \sqrt N$ for every $N$. So the largest error has the order $1/\sqrt N$ that @fig:vcu-opening shows.
+For $N = 100$ this is $0.0750$, and @eq:vcu-symmetrization gives $\mathbb{E} \sup_t ( F_N(t) - F(t) ) \le 0.150$. By Doob's $L^2$ inequality (@thm:mart-doob-lp) $\mathbb{E} \max_k S_k \le 2 \sqrt N$ for every $N$, also with $\lvert S_k \rvert$ in place of $S_k$. So the mean of $D_N$ is at most $4/\sqrt N$, in line with @fig:vcu-opening.
 :::
 
 The mean of the largest error describes nearly every sample, since one point changes the error by at most $\frac1N$.
 
-::: proposition prop:vcu-tail (The error is near its mean) {lean="none: Mathlib has no bounded differences inequality"}
+::: proposition prop:vcu-tail (The error is near its mean) {lean="none: Mathlib has an inequality of Azuma and Hoeffding, but no bounded differences inequality"}
 Let $\mathcal{F}$ follow the rule for suprema, with $0 \le f \le 1$ for $f \in \mathcal{F}$. Let $Z$ be $\sup_f \lvert P_N f - Pf \rvert$ or $\sup_f (P_N f - Pf)$. Then for $t > 0$
 $$ \mathbb{P}(Z \ge \mathbb{E}Z + t) \le e^{-Nt^2/2} , \qquad \mathbb{P}(Z \le \mathbb{E}Z - t) \le e^{-Nt^2/2} . $$ {#eq:vcu-tail}
 :::

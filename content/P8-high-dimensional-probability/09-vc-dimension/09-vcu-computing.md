@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-For a finite class of subsets of $\{1, \ldots, n\}$ the growth function and the VC dimension are finite counts. A set is stored as a number with $n$ bits, and the intersection of two sets is one machine operation.
+For a finite class of subsets of $\{1, \ldots, n\}$ the growth function and the VC dimension are finite counts.
 
 ::: algorithm alg:vcu-dimension (Growth function and VC dimension of a finite class)
 1. given a nonempty class $\mathcal{A}$ of subsets of $\{1, \ldots, n\}$
@@ -18,7 +18,7 @@ Step 4 runs $2^n$ times over the class, so the cost is of the order $2^n \lvert 
 
 ## The largest error
 
-A supremum over infinitely many sets has to become a maximum over finitely many. For half-lines and the uniform law on $[0, 1]$ the function $F_N(t) - t$ jumps up at the sample points and falls between them. So its largest value is at a sample point, and its infimum is a limit from the left at a sample point (or $0$).
+For half-lines and the uniform law on $[0, 1]$ the function $F_N(t) - t$ jumps up at the sample points and falls between them. So its largest value is at a sample point, and its infimum is a limit from the left at a sample point (or $0$).
 
 ```go file=examples/P8/vc/vc.go region=halfline
 // HalfLineError returns the supremum over t of |F_n(t) - t|, where F_n(t) is
@@ -37,9 +37,9 @@ For half-planes and the standard Gaussian law on $\mathbb{R}^2$ the probability 
 
 ## Rademacher averages from a sample
 
-The number $r(\mathcal{F}(X))$ of @def:vcu-rademacher contains only the sample and the signs. So a program can estimate it: draw signs, compute the supremum, and take the mean over many draws. One sign changes the supremum by at most $\frac2N$ if $\lvert f \rvert \le 1$, so already one draw is near the mean for large $N$, by @prop:mart-azuma. For $100$ points with the standard Gaussian law on the plane and all half-planes, the mean over $1{,}000$ draws of signs is $0.130$. The bound from @eq:vcu-one-sided with $c(100) = 9{,}902$ is $0.429$.
+The number $r(\mathcal{F}(X))$ of @def:vcu-rademacher contains only the sample and the signs. So a program can estimate it as a mean over many draws of the signs. One sign changes the supremum by at most $\frac2N$ if $\lvert f \rvert \le 1$, so already one draw is near the mean for large $N$, by @prop:mart-azuma. For $100$ points with the standard Gaussian law on the plane and all half-planes, the mean over $1{,}000$ draws of signs is $0.130$. The bound from @eq:vcu-one-sided with $c(100) = 9{,}902$ is $0.429$.
 
-This gives a bound for the error that a user can compute from the data. It is due to Vladimir Koltchinskii [@koltchinskii2001] and to Peter Bartlett and Shahar Mendelson [@bartlettmendelson2002].
+So a user can compute a bound for the error from the data. The idea is due to Vladimir Koltchinskii [@koltchinskii2001] and to Peter Bartlett and Shahar Mendelson [@bartlettmendelson2002].
 
 ::: proposition prop:vcu-data (A bound from the data) {lean="none: Mathlib has no Rademacher complexity"}
 Let $\mathcal{F}$ follow the rule for suprema, with $0 \le f \le 1$ for $f \in \mathcal{F}$, and let $0 < \delta < 1$. Then with a probability of at least $1 - \delta$
@@ -50,7 +50,7 @@ $$ \sup_{f \in \mathcal{F}} (P_N f - Pf) \le 2 \, r(\mathcal{F}(X)) + 3 \sqrt{\f
 Put $t = \sqrt{2 \log(2/\delta)/N}$, so that $e^{-Nt^2/2} = \frac\delta2$. By @prop:vcu-tail and @thm:vcu-symmetrization the left side is less than $2R_N(\mathcal{F}) + t$, except with a probability of at most $\frac\delta2$. A change of one point $X_i$ changes $r(\mathcal{F}(X))$ by at most $\frac1N$. So @prop:mart-azuma gives $r(\mathcal{F}(X)) > R_N(\mathcal{F}) - t$, except with a probability of at most $\frac\delta2$. Outside of both events the left side is at most $2r(\mathcal{F}(X)) + 3t$.
 :::
 
-The bound needs no VC dimension, and it adapts to the law $P$. If the points $X_i$ take few values, then $r(\mathcal{F}(X))$ is small, although $\Pi(N)$ is large.
+The bound needs no VC dimension, and it adapts to the law $P$.
 
 ::: check chk:vcu-computing
 1. What does @alg:vcu-dimension return for the class of all subsets of $\{1, 2, 3\}$?

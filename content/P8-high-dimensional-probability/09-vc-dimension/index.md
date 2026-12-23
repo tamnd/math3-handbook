@@ -2,12 +2,11 @@
 title: VC dimension and uniform laws
 ---
 
-The share of a sample in one fixed set is near the probability of the set. A program that learns from data needs this for all sets of a class at the same time, because it chooses a set after it has seen the sample. For some classes the largest error tends to $0$, with one rate for all laws. For others it stays near $1$. @fig:vcu-opening shows one class of each kind.
+The share of a sample in one fixed set is near the probability of the set. A program that learns from data needs this for all sets of a class at the same time, because it chooses a set after it has seen the sample. For some classes the largest error tends to $0$, with one rate for all laws. For others no such rate exists, and the error can stay at $1$. @fig:vcu-opening shows one class of each kind.
 
 ::: figure fig:vcu-opening {fig=p8-vcu-opening width=1.0 panels=2}
 Points with the uniform law on $[0, 1]$. (a) The share $F_N(t)$ of $N = 20$ points (marks on the axis) in the half-line $(-\infty, t]$, and its probability $t$ (thin line). The error is largest at the thick vertical line. (b) The largest error over all half-lines for the first $N$ points of one long sample (dots), the line $1/\sqrt N$ (dashed), and the largest error over all finite sets (solid line at $1$). Both axes are logarithmic.
 :::
-
 
 One whole number separates the two cases. The VC dimension of a class is the size of the largest finite set out of which the class can cut every subset. For half-planes it is $3$, for all polygons it is infinite. The proof has two steps: random signs remove the unknown law, and then only the number of different patterns on the sample counts.
 

@@ -18,4 +18,4 @@ Chapter 8 of Vershynin's book treats the same subject [@vershynin2018]. Luc Devr
 
 ## Lean
 
-Mathlib has shattering for finite families as `Finset.Shatters`, the dimension as `Finset.vcDim`, and both counts of Section 9.4 [@mathlib2026]. It has the theorem of Radon, but no VC dimension of an infinite class. @exr:vcu-lean-line is the case $n = 1$ of @prop:vcu-half-spaces.
+Mathlib has shattering for finite families as `Finset.Shatters`, the dimension as `Finset.vcDim`, and both counts of Section 9.4 [@mathlib2026]. It has the theorem of Radon, but no VC dimension of an infinite class.

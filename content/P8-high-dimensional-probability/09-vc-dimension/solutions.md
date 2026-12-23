@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:vcu-opening
 1. The bound is $2M e^{-2Nt^2}$. For $N = 1{,}000$ and $t = 0.05$ it is $2M e^{-5} = 0.01348 M$, which is below $1$ for $M \le 74$.
-2. For each $A$ there is an event of probability $1$ on which $P_N(A) \to P(A)$. For uncountably many $A$ the common part of these events can be empty. Also for countably many sets the convergence can be slower and slower, so that the supremum does not tend to $0$.
+2. For each $A$ there is an event of probability $1$ on which $P_N(A) \to P(A)$. For uncountably many $A$ the common part of these events can be empty. Also for countably many sets the convergence need not be uniform.
 3. The errors are $0$ for $\emptyset$ and $S$, and $\lvert \frac kN - \frac12 \rvert$ for $\{0\}$ and $\{1\}$. So the supremum is $\lvert \frac kN - \frac12 \rvert$.
 :::
 
@@ -29,15 +29,15 @@ title: Solutions
 :::
 
 ::: answer chk:vcu-uniform
-1. It is used where the supremum over $\mathcal{A}$ becomes a maximum over a finite set $T$ of vectors. The class itself can be infinite, and then a count of its members says nothing.
+1. For the step where the supremum over $\mathcal{A}$ becomes a maximum over a finite set $T$ of vectors. The class itself can be infinite.
 2. $\log 2 + 10 \log(e \cdot 10^5) = 125.8$, so the bound is $2 \sqrt{2 \cdot 125.8/10^6} = 0.032$.
 3. Neither. The dimension is infinite, so there is no rate for all laws. But the theorem says nothing about one law.
 :::
 
 ::: answer chk:vcu-covering
 1. The values of the distribution function have to differ by at least $\frac14$, so they can be $0, \frac14, \ldots, 1$. The number is $5$.
-2. Two different sets have a distance of at least $1/\sqrt n$, so the number is $2^n$. The bound is at least $(2 \sqrt n)^{7n}$, which is much larger.
-3. In the union bound over the pairs. If the packing number were infinite, we would take a packing with $k$ sets for a $k$ above the bound, and get a contradiction.
+2. Two different sets have a distance of at least $1/\sqrt n$, so the number is $2^n$. The bound is at least $(2 \sqrt n)^{7n}$.
+3. In the union bound over the pairs. An infinite packing would contain finite ones with $k$ above the bound.
 :::
 
 ::: answer chk:vcu-functions
@@ -78,9 +78,7 @@ All subsets except $\{1, 3\}$, so $7$ subsets. This class shatters $\emptyset$, 
 :::
 
 ::: solution exr:vcu-pajor
-For $\mathcal{A} = \emptyset$ there is nothing to prove. If $F = \emptyset$ and $\mathcal{A} = \{\emptyset\}$, then $\mathcal{A}$ shatters one set, $\emptyset$. Now let $F$ have at least one point $x$, and let the lemma hold for $F' = F \setminus \{x\}$. Put
-$$ \mathcal{A}_0 = \{A \in \mathcal{A} : x \notin A\} , \qquad \mathcal{A}_1 = \{A \setminus \{x\} : A \in \mathcal{A}, \; x \in A\} . $$
-Both are classes of subsets of $F'$, and $\lvert \mathcal{A} \rvert = \lvert \mathcal{A}_0 \rvert + \lvert \mathcal{A}_1 \rvert$. Let $\mathcal{S}_0$ and $\mathcal{S}_1$ be the classes of the subsets of $F'$ that they shatter. By the hypothesis $\lvert \mathcal{A} \rvert \le \lvert \mathcal{S}_0 \rvert + \lvert \mathcal{S}_1 \rvert = \lvert \mathcal{S}_0 \cup \mathcal{S}_1 \rvert + \lvert \mathcal{S}_0 \cap \mathcal{S}_1 \rvert$.
+For $\mathcal{A} = \emptyset$ there is nothing to prove. If $F = \emptyset$ and $\mathcal{A} = \{\emptyset\}$, then $\mathcal{A}$ shatters one set, $\emptyset$. Now let $F$ have at least one point $x$, and let the lemma hold for $F' = F \setminus \{x\}$. Let $\mathcal{A}_0$ hold the members without $x$, and let $\mathcal{A}_1$ hold the sets $A \setminus \{x\}$ for the members $A$ with $x$. Both are classes of subsets of $F'$, and $\lvert \mathcal{A} \rvert = \lvert \mathcal{A}_0 \rvert + \lvert \mathcal{A}_1 \rvert$. Let $\mathcal{S}_0$ and $\mathcal{S}_1$ be the classes of the subsets of $F'$ that they shatter. By the hypothesis $\lvert \mathcal{A} \rvert \le \lvert \mathcal{S}_0 \rvert + \lvert \mathcal{S}_1 \rvert = \lvert \mathcal{S}_0 \cup \mathcal{S}_1 \rvert + \lvert \mathcal{S}_0 \cap \mathcal{S}_1 \rvert$.
 
 Each $B \in \mathcal{S}_0 \cup \mathcal{S}_1$ is shattered by $\mathcal{A}$, because $x \notin B$. For $B \in \mathcal{S}_0 \cap \mathcal{S}_1$ the set $B \cup \{x\}$ is shattered too: a subset without $x$ comes from $\mathcal{A}_0$, and one with $x$ from $\mathcal{A}_1$. The sets of the first kind do not contain $x$ and those of the second kind do. So $\mathcal{A}$ shatters at least $\lvert \mathcal{A} \rvert$ sets.
 :::
@@ -116,9 +114,7 @@ It is $2k$. Take $2k$ points in increasing order and a subset $B$. Between two b
 :::
 
 ::: solution exr:vcu-radon
-1. The conditions $\sum_i v_i = 0$ and $\sum_i v_i x_i = 0$ are $n + 1$ linear equations for $v \in \mathbb{R}^{n+2}$. Take a solution $v \ne 0$, and let $I = \{i : v_i > 0\}$ and $J = \{i : v_i \le 0\}$. Both are nonempty, and $\sigma = \sum_{i \in I} v_i = \sum_{i \in J} (-v_i) > 0$. The point
-$$ y = \sum_{i \in I} \frac{v_i}{\sigma} \, x_i = \sum_{i \in J} \frac{-v_i}{\sigma} \, x_i $$
-is in both convex hulls.
+1. The conditions $\sum_i v_i = 0$ and $\sum_i v_i x_i = 0$ are $n + 1$ linear equations for $v \in \mathbb{R}^{n+2}$. Take a solution $v \ne 0$, and let $I = \{i : v_i > 0\}$ and $J = \{i : v_i \le 0\}$. Both are nonempty, and $\sigma = \sum_{i \in I} v_i = \sum_{i \in J} (-v_i) > 0$. The point $\sum_{i \in I} \frac{v_i}{\sigma} x_i = \sum_{i \in J} \frac{-v_i}{\sigma} x_i$, called $y$, is in both convex hulls.
 2. Let a half-space $H$ cut out the points $x_i$ with $i \in I$. Then $H$ is convex and contains $y$. The complement of $H$ is also convex, and it contains the $x_i$ with $i \in J$. So it contains $y$, a contradiction.
 3. For a subset $B$ let $a_i = -1$ if $e_i \in B$ and $a_i = 1$ otherwise. Let $b = 0$ if $0 \in B$, and $b = -\frac12$ otherwise. Then $\langle a, 0 \rangle = 0 \le b$ if and only if $0 \in B$, and $\langle a, e_i \rangle = a_i \le b$ if and only if $e_i \in B$.
 :::
@@ -134,16 +130,14 @@ The last sum is an even integer, so it does not change $\sin(\pi m x_j)$. Let $\
 1. The class cuts out the set of the points with $\frac{N_j}{N} > \frac1d$. For such an $A$ the number $P_N(A) - P(A)$ is the sum of the positive terms $\frac{N_j}{N} - \frac1d$. All terms have the sum $0$, so the positive ones have half of the sum of the absolute values.
 2. Hölder's inequality (@thm:lsp-holder) with the exponents $\frac32$ and $3$ for $\lvert Y \rvert^{2/3} \cdot \lvert Y \rvert^{4/3}$ gives $\mathbb{E} Y^2 \le (\mathbb{E} \lvert Y \rvert)^{2/3} (\mathbb{E} Y^4)^{1/3}$. Take the power $\frac32$. Here $\mathbb{E} Y^2 > 0$. For the fourth moment put $p = \frac1d$, so $Y$ is a sum of $N$ independent centred variables $\xi_i$ with the values $1 - p$ and $-p$. Let $\sigma^2 = \mathbb{E} Y^2 = Np(1 - p)$. In $\mathbb{E}(\sum_i \xi_i)^4$ only the terms with pairs stay, so $\mathbb{E} Y^4 \le N \, \mathbb{E} \xi_1^4 + 3 (N \, \mathbb{E} \xi_1^2)^2 \le \sigma^2 + 3 \sigma^4$, because $\lvert \xi_i \rvert \le 1$. Since $p \le \frac12$ and $Np \ge 1$, $\sigma^2 \ge \frac12$. So $\sigma^2 \le 2 \sigma^4$ and $\mathbb{E} Y^4 \le 5 \sigma^4$.
 3. By part 2 $\mathbb{E} \lvert Y \rvert \ge \sigma^3/(\sqrt5 \, \sigma^2) = \sigma/\sqrt5 \ge \sqrt{N/(10d)}$, since $\sigma^2 \ge \frac{N}{2d}$. All $N_j$ have the same law. So the mean in part 1 is at least $\frac12 \cdot d \cdot \frac1N \sqrt{\frac{N}{10d}} = \frac{1}{2\sqrt{10}} \sqrt{\frac dN}$.
-4. The class $\{\emptyset, S\}$ shatters each set with one point, so its dimension is $1$. The errors for $\emptyset$ and $S$ are $0$. So the lower bound is false for $d = 1$.
+4. The class $\{\emptyset, S\}$ shatters each set with one point, so its dimension is $1$. The errors for $\emptyset$ and $S$ are $0$.
 :::
 
 ::: solution exr:vcu-net
 1. Let the sample miss a set $A \in \mathcal{A}$ with $P(A) \ge \varepsilon$. By the rule there are $C_k \in \mathcal{C}$ with $\mathbf{1}_{C_k} \to \mathbf{1}_A$ at each point. Then $P(C_k) \to P(A) > \frac\varepsilon2$, and for large $k$ the set $C_k$ agrees with $A$ at the $N$ sample points. So $E_1$ occurs. It is an event because $\mathcal{C}$ is countable.
 2. Let the first sample be fixed and in $E_1$. Let $C$ be the first set in a list of $\mathcal{C}$ that the sample misses and that has $q = P(C) > \frac\varepsilon2$. The number of points of $X'$ in $C$ has the mean $Nq$ and a variance of at most $Nq$. By Chebyshev's inequality (@thm:chebyshev-inequality) it is below $\frac12 Nq$ with a probability of at most $\frac{4}{Nq} \le \frac{8}{N\varepsilon} \le \frac12$, because $N\varepsilon \ge 80 \log 2 > 16$. Otherwise it is at least $\frac12 Nq \ge \frac14 \varepsilon N$, and $E_2$ occurs. So $\mathbb{P}(E_2) \ge \frac12 \mathbb{P}(E_1)$.
 3. The exchange does not change the law of the $2N$ points. Fix these points and look at the random exchanges only. The event for a set $C$ depends only on the pattern of $C$ on the $2N$ points, and there are at most $\Pi(2N)$ patterns. Fix one of them. If both points of some pair are in $C$, then $X$ never misses $C$. If not, let $h$ be the number of the pairs with one point in $C$. The event needs $h \ge \varepsilon N/4$, and all these $h$ points in the second sample. This has the probability $2^{-h} \le 2^{-\varepsilon N/4}$. The union bound over the patterns gives the claim.
-4. By parts 2 and 3 and @eq:vcu-sauer $\mathbb{P}(E_1) \le 2 \, (2eN/d)^d \, 2^{-\varepsilon N/4}$. This is at most $\frac12$ if $4 \, (2eN/d)^d \le 2^{\varepsilon N/4}$. Since $4^{1/d} \le 4$, it is enough that
-$$ \log \frac{8eN}{d} \le \frac{\log 2}{4} \cdot \frac{\varepsilon N}{d} . $$
-Put $u = \varepsilon N/d$ and $\ell = \log \frac2\varepsilon \ge \log 2$, so that $u \ge 80 \ell$ and $\log \frac{8eN}{d} = \log(4e) + \log u + \ell$. The difference $\frac{\log 2}{4} u - \log u$ increases for $u \ge 6$. So we need only the case $u = 80 \ell$, that is, $\log(4e) + \log 80 + \log \ell + \ell \le 20 \ell \log 2$. For $\ell = \log 2$ the left side is $7.09$ and the right side is $9.61$. For larger $\ell$ the left side has a derivative of at most $1 + \frac{1}{\log 2} < 2.5$, and the right side has the derivative $20 \log 2 > 13$.
+4. By parts 2 and 3 and @eq:vcu-sauer $\mathbb{P}(E_1) \le 2 \, (2eN/d)^d \, 2^{-\varepsilon N/4}$. This is at most $\frac12$ if $4 \, (2eN/d)^d \le 2^{\varepsilon N/4}$. Since $4^{1/d} \le 4$, it is enough that $\log \frac{8eN}{d} \le \frac{\log 2}{4} \cdot \frac{\varepsilon N}{d}$. Put $u = \varepsilon N/d$ and $\ell = \log \frac2\varepsilon \ge \log 2$, so that $u \ge 80 \ell$ and $\log \frac{8eN}{d} = \log(4e) + \log u + \ell$. The difference $\frac{\log 2}{4} u - \log u$ increases for $u \ge 6$. So we need only the case $u = 80 \ell$, that is, $\log(4e) + \log 80 + \log \ell + \ell \le 20 \ell \log 2$. For $\ell = \log 2$ the left side is $7.09$ and the right side is $9.61$. For larger $\ell$ the left side has a derivative of at most $1 + \frac{1}{\log 2} < 2.5$, and the right side has the derivative $20 \log 2 > 13$.
 :::
 
 ::: solution exr:vcu-haussler
@@ -154,7 +148,7 @@ edges.
 3. The first $s - 1$ points divide the indices $1, \ldots, k$ into groups with the same vector, at most $\Pi(s - 1)$ of them. The last point divides a group with $b$ members into $b_1$ indices with $Y_s \in A_i$ and $b_2$ others. The edge at the last place, if it is there, has the weight $\min(b_1, b_2) \ge b_1 b_2/b$. If it is not there, this number is $0$. The product $b_1 b_2$ is the number of the pairs $i < j$ of the group with $Y_s \in A_i \mathbin{\triangle} A_j$. Each pair has a probability of at least $\varepsilon^2$. So the mean weight for this group is at least $\frac1b \cdot \frac{b(b-1)}{2} \varepsilon^2 = \frac{\varepsilon^2}{2} (b - 1)$. The sum over the groups is at least $\frac{\varepsilon^2}{2} (k - \Pi(s - 1))$.
 4. The points $Y_1, \ldots, Y_s$ have the same role, so the mean weight of the edges is the same at each place. By part 2 the total weight is at most $dk$. So
 $$ dk \ge s \cdot \frac{\varepsilon^2}{2} \big( k - \Pi(s - 1) \big) \ge 2d \, \big( k - \Pi(s - 1) \big) , $$
-and $k \le 2 \Pi(s - 1)$. Since $d \le 4d - 1 \le s - 1 < 4d/\varepsilon^2$, @eq:vcu-sauer gives $k \le 2 (4e/\varepsilon^2)^d$. In @thm:vcu-covering the sample had to separate all $k^2/2$ pairs at once, and the union bound cost the factor $\log k$. Here it is enough that a new point divides many groups in the mean. Haussler's own proof has the same edges and gives @eq:vcu-haussler.
+and $k \le 2 \Pi(s - 1)$. Since $d \le 4d - 1 \le s - 1 < 4d/\varepsilon^2$, @eq:vcu-sauer gives $k \le 2 (4e/\varepsilon^2)^d$. There is no $\log k$, because the sample need not separate all pairs at once: a new point has to divide many groups only in the mean.
 :::
 
 ::: solution exr:vcu-table
@@ -168,11 +162,11 @@ and $k \le 2 \Pi(s - 1)$. Since $d \le 4d - 1 \le s - 1 < 4d/\varepsilon^2$, @eq
 | $300$ | $50$ | $0.0716$ | $0.568$ | $1.24$ |
 | $1{,}000$ | $20$ | $0.0425$ | $0.341$ | $1.34$ |
 
-2. No. The last column stays between $1.18$ and $1.34$, and the last mean has a standard error of $0.002$. The bound times $\sqrt N$ grows from the first row to the last by the factor $1.67$. So the bound is five times too large for $N = 10$ and eight times for $N = 1{,}000$. Chapter 10 proves that the mean is at most a constant times $1/\sqrt N$.
+2. No. The last column stays between $1.18$ and $1.34$, and the last mean has a standard error of $0.002$. The bound times $\sqrt N$ grows from the first row to the last by the factor $1.67$. Chapter 10 proves that the mean is at most a constant times $1/\sqrt N$.
 :::
 
 ::: solution exr:vcu-lean-line
-For the pair choose $a = \pm 1$ by the point $1$, and $b$ by the point $0$. For three points let $B$ hold the smallest and the largest one. If $am \le b$ and $aM \le b$ and $m < y < M$, then $ay \le b$.
+For three points let $B$ hold the smallest and the largest one. If $am \le b$ and $aM \le b$ and $m < y < M$, then $ay \le b$.
 
 ```lean
 example :
