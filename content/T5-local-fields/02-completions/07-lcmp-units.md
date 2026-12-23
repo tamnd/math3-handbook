@@ -10,7 +10,7 @@ These sets are subgroups of $U_K$: if $\lvert x - 1 \rvert \leq \lvert \pi \rver
 $$ \bigl\lvert x^{-1} - y^{-1} \bigr\rvert = \frac{\lvert x - y \rvert}{\lvert x \rvert \lvert y \rvert} $$ {#eq:lcmp-inverse-distance}
 shows that the inverse is continuous. The discs $U_K^{(n)}$ are a basis of the neighborhoods of 1.
 
-::: proposition prop:lcmp-units (The structure of $K^\times$)
+::: proposition prop:lcmp-units (The structure of $K^\times$) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ have a discrete valuation with the uniformizer $\pi$.
 
 1. The map $\mathbb{Z} \times U_K \to K^\times$, $(n, u) \mapsto \pi^nu$, is an isomorphism of topological groups, where $\mathbb{Z}$ is discrete.

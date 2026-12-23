@@ -1,7 +1,7 @@
 ---
 title: "Cách đánh số trên"
 source: content/T5-local-fields/07-ramification-groups/06-lrmg-upper.md
-source_hash: "c450af58"
+source_hash: "6449a50f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một số $v$ là một điểm nhảy theo cách đánh số trên nếu $G^v 
 
 Đây vẫn là dãy nhóm đó, chỉ có các nhãn là khác. Ta có $G^{-1} = G$ và $G^0 = G_0$. Các điểm nhảy theo cách đánh số trên là các số $\varphi_{L/K}(t)$, trong đó $t$ là các điểm nhảy theo cách đánh số dưới. Với $\mathbb{Q}_2(\zeta_8)$, đó là $1$ và $2$, còn với $\mathbb{Q}_3(\zeta_9)$, đó là $0$ và $\frac{3 + 3}6 = 1$.
 
-::: theorem thm:lrmg-upper (Cách đánh số trên tương thích với nhóm thương)
+::: theorem thm:lrmg-upper (Cách đánh số trên tương thích với nhóm thương) {lean="none: chứng minh cần định lý Herbrand, mà thư viện này chưa phát biểu"}
 Cho $H$ là một nhóm con chuẩn tắc của $G$. Với mọi $v \geq -1$, ta có
 $$ (G/H)^v = G^vH/H . $$ {#eq:lrmg-upper-quotient}
 :::
@@ -38,7 +38,7 @@ Trường $L = \mathbb{Q}_2(\zeta_8)$ chứa $\mathbb{Q}_2(i)$, $\mathbb{Q}_2(\s
 Bây giờ ta có thể tìm dãy nhóm của $L$ mà không phải tính gì trong $L$. Theo @thm:lrmg-upper, nhóm $G^v$ tầm thường trên $\mathbb{Q}_2(i)$ khi và chỉ khi $v > 1$, và nó tầm thường trên mỗi trường trong hai trường còn lại khi và chỉ khi $v > 2$. Do đó $G^v = G$ khi $v \leq 1$. Khi $1 < v \leq 2$, đó là một nhóm con tầm thường trên $\mathbb{Q}_2(i)$ và không tầm thường trên $\mathbb{Q}_2(\sqrt2)$, nên nó là $\{1, \sigma_5\}$. Khi $v > 2$, nhóm này tầm thường. Hàm ngược có hệ số góc $1$ cho đến điểm $1$, và sau đó có hệ số góc $2$. Do đó $\psi(1) = 1$ và $\psi(2) = 3$, và đây là các điểm nhảy dưới trong @ex:lrmg-zeta-eight.
 :::
 
-::: corollary cor:lrmg-infinite (Các mở rộng vô hạn)
+::: corollary cor:lrmg-infinite (Các mở rộng vô hạn) {lean="none: phát biểu dùng các nhóm Galois vô hạn với cách đánh số trên, mà thư viện này chưa phát biểu"}
 Cho $\Omega/K$ là một mở rộng Galois vô hạn sao cho mỗi mở rộng Galois hữu hạn của $K$ trong $\Omega$ có mở rộng thặng dư tách được, và đặt $G = \operatorname{Gal}(\Omega/K)$. Với $v \geq -1$, gọi $G^v$ là tập các $\sigma \in G$ mà với mỗi mở rộng Galois hữu hạn $L$ của $K$ trong $\Omega$, ảnh của $\sigma$ trong $\operatorname{Gal}(L/K)$ thuộc $\operatorname{Gal}(L/K)^v$. Khi đó $G^v$ là một nhóm con chuẩn tắc đóng của $G$, và ảnh của nó trong $\operatorname{Gal}(L/K)$ là $\operatorname{Gal}(L/K)^v$ với mỗi $L$ như thế.
 :::
 
@@ -54,7 +54,7 @@ Vậy nhóm Galois tuyệt đối của một trường địa phương có mộ
 
 Các số $\varphi_{L/K}(t)$ là các phân số có mẫu số là ước của $\lvert G_0 \rvert$. Trong các ví dụ với nhóm abel, ta đã tìm được các số nguyên. Đó không phải là ngẫu nhiên.
 
-::: theorem thm:lrmg-hasse-arf (Định lý Hasse-Arf)
+::: theorem thm:lrmg-hasse-arf (Định lý Hasse-Arf) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Cho $L/K$ là một mở rộng Galois hữu hạn có nhóm Galois abel. Khi đó mọi điểm nhảy theo cách đánh số trên đều là số nguyên.
 :::
 

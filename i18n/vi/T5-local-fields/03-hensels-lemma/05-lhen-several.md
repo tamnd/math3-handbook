@@ -1,14 +1,14 @@
 ---
 title: "Nhiều ẩn"
 source: content/T5-local-fields/03-hensels-lemma/05-lhen-several.md
-source_hash: "438b1c5e"
+source_hash: "7f024ec4"
 translator: agent
 reviewed_by: ""
 ---
 
 Phương pháp Newton cũng dùng được cho một hệ phương trình. Đạo hàm trở thành một ma trận, và định thức của ma trận này thay cho $f'(a)$. Một vectơ $z = (z_1, \dots, z_n) \in K^n$ có chuẩn $\lVert z \rVert = \max \lvert z_i \rvert$.
 
-::: theorem thm:lhen-several (Bổ đề Hensel với nhiều ẩn)
+::: theorem thm:lhen-several (Bổ đề Hensel với nhiều ẩn) {lean="none: Mathlib chỉ có bổ đề Hensel cho một ẩn"}
 Cho $K$ là trường đầy đủ, và cho $F = (f_1, \dots, f_n)$ là các đa thức trong $\mathcal{O}[x_1, \dots, x_n]$. Gọi $M(x)$ là ma trận của các đạo hàm $\partial f_i/\partial x_j$ và đặt $J(x) = \det M(x)$. Cho $a \in \mathcal{O}^n$ với
 $$ \lVert F(a) \rVert < \lvert J(a) \rvert^2 . $$ {#eq:lhen-several}
 Khi đó có đúng một $\xi \in \mathcal{O}^n$ với $F(\xi) = 0$ và $\lVert \xi - a \rVert < \lvert J(a) \rvert$. Nó thỏa mãn
@@ -38,7 +38,7 @@ Với $n = 1$, đây là @prop:lhen-newton, chỉ khác là ở đó ta biết c
 
 Một phép phân tích $f = gh$ là một hệ phương trình với các ẩn là các hệ số của $g$ và $h$. Hệ này có định thức nào?
 
-::: corollary cor:lhen-resultant (Nâng nhờ kết thức)
+::: corollary cor:lhen-resultant (Nâng nhờ kết thức) {lean="none: chứng minh cần bổ đề Hensel cho nhiều ẩn, mà Mathlib không có"}
 Cho $K$ là trường đầy đủ, và cho $f, g_0, h_0 \in \mathcal{O}[x]$, với $g_0$ có hệ số cao nhất 1 và $\deg(f - g_0h_0) < \deg f$. Giả sử
 $$ \lVert f - g_0h_0 \rVert < \lvert \operatorname{Res}(g_0, h_0) \rvert^2 . $$ {#eq:lhen-resultant-condition}
 Khi đó có $g, h \in \mathcal{O}[x]$ với $f = gh$, trong đó $g$ có hệ số cao nhất 1 và có cùng bậc với $g_0$, $\deg h = \deg h_0$, và

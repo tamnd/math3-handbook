@@ -3633,6 +3633,8 @@ symbols:
         meaning: 'the line l(p, phi) of the plane with x_1 cos(phi) + x_2 sin(phi) = p'
       - scope: G12/12-lattices
         meaning: 'the length of a shortest nonzero vector of a lattice, as ell(Lambda)'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the number of the inversions of a permutation w'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4446,6 +4448,8 @@ symbols:
         meaning: the constant of Mertens, the limit of the sum of 1/p over p at most x minus log log x
       - scope: T3/02-zeta-critical-strip
         meaning: the constant in the product of Riemann's xi function over its zeros, about -0.0231
+      - scope: G12/11-noncompact-groups
+        meaning: 'the smallest standard parabolic subgroup MAN'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -5864,6 +5868,8 @@ symbols:
         meaning: an exponent of $x$, a level of distribution
       - scope: N16/06-continued-fraction-digits
         meaning: 'the number 2 \zeta(3) - \zeta(2) = 0.7592, the factor in the Gauss-Kuzmin theorem'
+      - scope: G12/11-noncompact-groups
+        meaning: 'a Cartan involution of a real semisimple Lie algebra'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -6785,6 +6791,8 @@ symbols:
         meaning: 'the Killing form of a Lie algebra, tr(ad X ad Y)'
       - scope: T3/08-siegel-walfisz
         meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the Killing form of a real semisimple Lie algebra'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6995,6 +7003,8 @@ symbols:
         meaning: the hyperbolic metric of the disc or of the half plane, as m_{\mathbb{D}} and m_H
       - scope: C6/07-wavelets
         meaning: the transforms of h and g, divided by the root of 2, as m_0 and m_1
+      - scope: G12/11-noncompact-groups
+        meaning: the multiplicity m_α of a restricted root α, the dimension of its root space
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -8239,6 +8249,8 @@ symbols:
         meaning: 'the bound for log|f(s)/f(s_0)| in the local formula'
       - scope: N16/04-mixing
         meaning: 'the integer matrix of a map of the torus'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the centralizer of \mathfrak{a} in K'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -8280,6 +8292,15 @@ symbols:
     meaning: the smooth map f is transverse to the submanifold Z
     concept: transverse-maps
     volume: G4
+  # G9 Differential Topology, Chapter 3
+  - latex: 'I_2(., .)'
+    meaning: the intersection number modulo 2 of a map f with a submanifold Z, as I_2(f, Z), or of two maps
+    concept: mod-2-intersection-number
+    volume: G9
+  - latex: 'W_2(., .)'
+    meaning: the winding number modulo 2 of a map f around a point y, as W_2(f, y)
+    concept: mod-2-winding-number
+    volume: G9
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'
     meaning: the integral of a function with respect to a measure mu
@@ -8778,6 +8799,8 @@ symbols:
         meaning: 'the group SO(n) in SL(n, R)'
       - scope: G9/01-sard-theorem
         meaning: the middle thirds Cantor set
+      - scope: G12/11-noncompact-groups
+        meaning: 'the connected subgroup with the Lie algebra \mathfrak{k}, for a Cartan involution'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -9455,6 +9478,8 @@ symbols:
         meaning: 'the norm element of a finite group, the sum of its elements'
       - scope: G12/12-lattices
         meaning: 'the group of the real upper triangular n x n matrices with 1 on the diagonal'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the connected subgroup with the Lie algebra \mathfrak{n}'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -9748,6 +9773,9 @@ symbols:
     meaning: the product f . g of two paths, f followed by g
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: G9/03-intersection-mod-2
+        meaning: the intersection number modulo 2 of two submanifolds, as S . Z
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -9835,6 +9863,8 @@ symbols:
         meaning: 'the distribution function of N(0, 1)'
       - scope: G12/08-maximal-tori
         meaning: 'the set of the roots of a compact Lie group with respect to a maximal torus'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the set of the restricted roots of a real semisimple Lie algebra'
   - latex: 'N_{.}'
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
@@ -10028,6 +10058,8 @@ symbols:
         meaning: the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area
       - scope: G12/08-maximal-tori
         meaning: 'the Weyl group N(T)/T of a maximal torus T'
+      - scope: G12/11-noncompact-groups
+        meaning: 'the Weyl group of the restricted roots, N_K(a)/Z_K(a)'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -10123,6 +10155,8 @@ symbols:
         meaning: 'a nontrivial zero, written \rho = \beta_\rho + i\gamma_\rho'
       - scope: G12/09-weyl-formulas
         meaning: 'half the sum of the positive roots of a compact Lie group'
+      - scope: G12/11-noncompact-groups
+        meaning: 'half the sum of the positive restricted roots with their multiplicities'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -13210,6 +13244,9 @@ symbols:
     meaning: a maximal abelian subspace of the part p of a symmetric pair
     concept: rank-symmetric-space
     volume: G8
+    local:
+      - scope: G12/11-noncompact-groups
+        meaning: 'a maximal abelian subspace of the part \mathfrak{p} of a Cartan decomposition'
   # G8 Riemannian Geometry, Chapter 12
   - latex: '\Delta_H'
     meaning: 'the Hodge Laplacian d\delta + \delta d on forms, equal to -\Delta on functions'
@@ -13949,12 +13986,16 @@ symbols:
     local:
       - scope: G8/11-symmetric-spaces
         meaning: the Lie algebra of the subgroup K of a symmetric pair (G, K), the eigenspace of the involution for the eigenvalue 1
+      - scope: G12/11-noncompact-groups
+        meaning: 'the eigenspace of a Cartan involution for the eigenvalue 1'
   - latex: '\mathfrak{p}'
     meaning: 'the space of the Hermitian matrices in the Lie algebra of a group of matrices G'
     volume: G12
     local:
       - scope: G8/11-symmetric-spaces
         meaning: the eigenspace of the involution of a symmetric pair for the eigenvalue -1, the tangent space of G/K
+      - scope: G12/11-noncompact-groups
+        meaning: 'the eigenspace of a Cartan involution for the eigenvalue -1'
   # T3 Chapter 7 The explicit formula
   - latex: '\psi_0(.)'
     meaning: the sum of Lambda(n) over n < x with half of the term at x
@@ -14265,6 +14306,9 @@ symbols:
     meaning: 'the root space of a root \alpha of a compact Lie group, in the complexified Lie algebra'
     concept: root-of-compact-group
     volume: G12
+    local:
+      - scope: G12/11-noncompact-groups
+        meaning: 'the space of a restricted root \alpha, in the real Lie algebra'
   - latex: 'n_\alpha'
     meaning: 'the image of the matrix J = (0 1; -1 0) under \varphi_\alpha, an element of N(T)'
     volume: G12
@@ -14280,6 +14324,9 @@ symbols:
   - latex: 'A'
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
+    local:
+      - scope: G12/11-noncompact-groups
+        meaning: 'the connected subgroup with the Lie algebra \mathfrak{a}'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -14351,6 +14398,24 @@ symbols:
     meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
     concept: jet-of-map
     volume: G9
+  # G12 Lie Groups, Chapter 11
+  - latex: '\kappa_\theta'
+    meaning: 'the form -\kappa(X, \theta Y) of a Cartan involution, an inner product'
+    concept: cartan-involution
+    volume: G12
+  - latex: '\mathfrak{a}^+'
+    meaning: 'a chamber of the restricted roots in \mathfrak{a}'
+    volume: G12
+  - latex: '\mathfrak{n}'
+    meaning: 'the sum of the root spaces of the positive restricted roots'
+    volume: G12
+  - latex: 'P_I'
+    meaning: 'the standard parabolic subgroup for a subset I of the base of the restricted roots'
+    concept: real-parabolic-subgroup
+    volume: G12
+  - latex: 'r_{ij}(.)'
+    meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
+    volume: G12
   # N16 Ergodic Theory, Chapter 9
   - latex: '\widehat{\mathcal{B}}'
     meaning: 'the measure algebra of a system, the classes [B] of the measurable sets up to null sets'

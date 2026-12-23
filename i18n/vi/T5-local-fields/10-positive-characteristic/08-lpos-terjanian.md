@@ -1,7 +1,7 @@
 ---
 title: "Một dạng có 18 biến"
 source: content/T5-local-fields/10-positive-characteristic/08-lpos-terjanian.md
-source_hash: "47cf0059"
+source_hash: "a569ff48"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Emil Artin dự đoán rằng $\mathbb{Q}_p$ là một trường $C_2$. Có nh�
 Ta bắt đầu với một dạng bậc $4$ có ba biến:
 $$ h(x, y, z) = x^2yz + xy^2z + xyz^2 + x^2y^2 + y^2z^2 + z^2x^2 - x^4 - y^4 - z^4 . $$ {#eq:lpos-terjanian-block}
 
-::: lemma lem:lpos-terjanian (Lớp thặng dư của khối)
+::: lemma lem:lpos-terjanian (Lớp thặng dư của khối) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $x, y, z \in \mathbb{Z}_2$. Nếu ít nhất một trong các số này lẻ thì $h(x, y, z) \equiv 3 \pmod 4$. Nếu cả ba đều chẵn thì $h(x, y, z) \equiv 0 \pmod{16}$.
 :::
 
@@ -28,7 +28,7 @@ Phát biểu thứ hai suy ra ngay từ bậc $4$. Với phát biểu thứ nh�
 Ba khối cho một dạng có chín biến, và hai bản sao của nó với các thừa số $1$ và $4$ cho $18$ biến (@fig:lpos-terjanian):
 $$ \begin{aligned} f(x_1, \dots, x_9) &= h(x_1, x_2, x_3) + h(x_4, x_5, x_6) + h(x_7, x_8, x_9) , \\ F(x_1, \dots, x_{18}) &= f(x_1, \dots, x_9) + 4f(x_{10}, \dots, x_{18}) . \end{aligned} $$ {#eq:lpos-terjanian}
 
-::: theorem thm:lpos-terjanian (Dạng Terjanian)
+::: theorem thm:lpos-terjanian (Dạng Terjanian) {lean="none: chứng minh cần bổ đề về các lớp thặng dư của khối, mà thư viện này chưa phát biểu"}
 Dạng $F$ bậc $4$ có $18$ biến chỉ có nghiệm tầm thường trong $\mathbb{Q}_2$. Vậy $\mathbb{Q}_2$ không phải là một trường $C_2$.
 :::
 
@@ -52,7 +52,7 @@ Với bốn khối, $f$ sẽ có giá trị $4 \cdot 3 \equiv 0 \pmod 4$ tại m
 
 Giả thuyết Artin là sai, nhưng nó không xa sự thật.
 
-::: theorem thm:lpos-ax-kochen (Định lý Ax-Kochen, phát biểu không chứng minh)
+::: theorem thm:lpos-ax-kochen (Định lý Ax-Kochen, phát biểu không chứng minh) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Với mỗi $d \geq 1$, có một tập hữu hạn $S_d$ các số nguyên tố có tính chất sau. Nếu $p \notin S_d$ thì mỗi dạng bậc $d$ trên $\mathbb{Q}_p$ có nhiều hơn $d^2$ biến đều có một nghiệm không tầm thường trong $\mathbb{Q}_p$.
 :::
 
@@ -74,7 +74,7 @@ Vậy hai vành thương đẳng cấu với nhau. Với $n = 0$, điều này c
 
 Khi qua giới hạn, phần chung này xác định mọi mở rộng hữu hạn.
 
-::: theorem thm:lpos-fontaine-wintenberger (Định lý Fontaine-Wintenberger, phát biểu không chứng minh)
+::: theorem thm:lpos-fontaine-wintenberger (Định lý Fontaine-Wintenberger, phát biểu không chứng minh) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Các nhóm Galois tuyệt đối của $K_\infty$ và của $E_\infty$ đẳng cấu với nhau như các nhóm tôpô.
 :::
 

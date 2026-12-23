@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng Galois"
 source: content/T5-local-fields/05-extensions/08-lext-galois.md
-source_hash: "83397232"
+source_hash: "2f9da500"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $K$ và $v$ như trong mục trước, và cho $L/K$ là một mở rộng G
 $$ \lvert x \rvert_{\sigma w} = \lvert \sigma^{-1}(x) \rvert_w . $$ {#eq:lext-action}
 Vậy $\lvert \sigma(x) \rvert_{\sigma w} = \lvert x \rvert_w$, và $\sigma$ thác triển thành một đẳng cấu $L_w \to L_{\sigma w}$ trên $K_v$. [[decomposition-group|Nhóm phân rã]] của $w$ là $D_w = \{\sigma \in G : \sigma w = w\}$. Đối với một iđêan nguyên tố của một trường số, đây là nhóm đã gặp trong T2 (@def:ramk-decomposition).
 
-::: theorem thm:lext-decomposition (Nhóm Galois và các chỗ)
+::: theorem thm:lext-decomposition (Nhóm Galois và các chỗ) {lean="none: Mathlib có tác động bắc cầu lên các iđêan nguyên tố nằm trên một iđêan nguyên tố, nhưng không có tác động lên các chỗ và nhóm phân rã của các bổ sung đầy đủ"}
 Cho $L/K$ là một mở rộng Galois hữu hạn với nhóm $G$, và cho $v$ là một chỗ không tầm thường của $K$.
 
 1. Nhóm $G$ hoán vị các chỗ nằm trên $v$ một cách bắc cầu.

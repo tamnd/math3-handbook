@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A10-homological-algebra/02-long-exact-sequences/solutions.md
-source_hash: "ddfc3f04"
+source_hash: "180e58f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 ::: answer chk:lexh-ses-cone
 1. Nó là $0$. Thương $B/f(A)$ tựa đẳng cấu với $\operatorname{cone}(f)$, và nón này là acyclic.
 2. $\theta = rds = rsd = 0$, nên $\delta = 0$ trong trường hợp abel.
-3. Với $A = 0$, trụ là $B$. Với $B = 0$, nó là $\operatorname{cone}(1_A)[-1]$ sai khác các dấu: các số hạng là $A^i \oplus A^{i+1}$ và $d(a, a') = (da - a',\ -da')$. Nó co rút được, vì nó tương đương đồng luân với $B = 0$.
+3. Với $A = 0$, trụ là $B$. Với $B = 0$, nó là $\operatorname{cone}(1_A)$ sai khác thứ tự các số hạng và một dấu: các số hạng là $A^i \oplus A^{i+1}$ và $d(a, a') = (da - a',\ -da')$. Nó co rút được, vì nó tương đương đồng luân với $B = 0$.
 :::
 
 ::: answer chk:lexh-rotation

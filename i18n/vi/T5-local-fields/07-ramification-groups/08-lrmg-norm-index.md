@@ -1,14 +1,14 @@
 ---
 title: "Chỉ số của nhóm chuẩn"
 source: content/T5-local-fields/07-ramification-groups/08-lrmg-norm-index.md
-source_hash: "cf0c11d4"
+source_hash: "87912f06"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $L/K$ là một mở rộng hữu hạn của các trường địa phương. Các chuẩn của các phần tử của $L^\times$ lập thành một nhóm con $N_{L/K}(L^\times)$ của $K^\times$, gọi là nhóm chuẩn. Nhóm này lớn đến đâu? Với một mở rộng không phân nhánh bậc $n$, chỉ số là $n$ (@prop:lunr-norm-units). Chứng minh của điều đó đi qua từng mức của nhóm các phần tử khả nghịch. Bây giờ ta làm như vậy với mọi mở rộng cyclic có bậc nguyên tố.
 
-::: theorem thm:lrmg-norm-index (Chỉ số chuẩn khi bậc là số nguyên tố)
+::: theorem thm:lrmg-norm-index (Chỉ số chuẩn khi bậc là số nguyên tố) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L/K$ là một mở rộng Galois của các trường địa phương có bậc nguyên tố $r$. Khi đó
 $$ [K^\times : N_{L/K}(L^\times)] = r . $$ {#eq:lrmg-norm-index}
 Nếu $L/K$ phân nhánh hoàn toàn với điểm nhảy $t \geq 0$ thì $N_{L/K}(L^\times)$ chứa $U_K^{(t + 1)}$ và không chứa $U_K^{(t)}$.
@@ -23,7 +23,7 @@ $$ [K^\times : N(L^\times)] = [U_K : N(U_L)] . $$ {#eq:lrmg-units-index}
 
 Bây giờ xét $r = p$. Nhóm $G$ là một $p$-nhóm, nên $G = G_1$ và $t \geq 1$. Mọi $\sigma \neq 1$ đều có $i_G(\sigma) = t + 1$. Ta cần biết vết lớn đến đâu.
 
-::: lemma lem:lrmg-trace (Vết của $\Pi^m\mathcal{O}_L$)
+::: lemma lem:lrmg-trace (Vết của $\Pi^m\mathcal{O}_L$) {lean="none: chứng minh cần iđêan sai phân của một mở rộng phân nhánh hoàn toàn bậc p, mà thư viện này chưa phát biểu"}
 Với $m \geq 0$, ta có $\operatorname{Tr}(\Pi^m\mathcal{O}_L) = \pi^{s(m)}\mathcal{O}_K$, trong đó
 $$ s(m) = \Bigl\lfloor \frac{m + (p - 1)(t + 1)}p \Bigr\rfloor = t + \Bigl\lceil \frac{m - t}p \Bigr\rceil . $$ {#eq:lrmg-trace}
 :::
@@ -44,7 +44,7 @@ Các giá trị ta cần là $s(m) > m$ với $m < t$, tiếp theo là $s(t) = t
 Đặt $\psi = \psi_{L/K}$. Hàm $\varphi_{L/K}$ có hệ số góc $1$ cho đến $t$, và sau đó có hệ số góc $\frac1p$. Do đó với các số nguyên $m$, ta có
 $$ \psi(m) = m \quad (0 \leq m \leq t) , \qquad \psi(m) = t + p(m - t) \quad (m \geq t) . $$ {#eq:lrmg-psi-prime}
 
-::: lemma lem:lrmg-norm-filtration (Chuẩn trên các mức)
+::: lemma lem:lrmg-norm-filtration (Chuẩn trên các mức) {lean="none: chứng minh cần vết của các lũy thừa của iđêan cực đại, mà thư viện này chưa phát biểu"}
 Cho $L/K$ là một mở rộng cyclic phân nhánh hoàn toàn bậc $p$ với điểm nhảy $t$, và đặt $\pi = N(\Pi)$. Với mỗi $m \geq 0$, chuẩn ánh xạ $U_L^{(\psi(m))}$ vào $U_K^{(m)}$ và $U_L^{(\psi(m) + 1)}$ vào $U_K^{(m + 1)}$. Do đó nó cho một đồng cấu $N_m$ giữa các nhóm thương. Với $m = 0$, đó là ánh xạ $x \mapsto x^p$ trên $k^\times$. Với $m \geq 1$, ta đồng nhất lớp của $1 + a\Pi^{\psi(m)}$ và lớp của $1 + a\pi^m$ với $\bar a \in k$. Khi đó
 $$ N_m(x) = \begin{cases} x^p & \text{với } 1 \leq m < t , \\ x^p - \beta x & \text{với } m = t , \\ \beta_mx & \text{với } m > t , \end{cases} $$ {#eq:lrmg-norm-levels}
 trong đó $\beta, \beta_m \in k^\times$. Ánh xạ $N_m$ là song ánh với $m \neq t$. Với $m = t$, hạt nhân và đối hạt nhân của nó đều có $p$ phần tử.

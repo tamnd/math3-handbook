@@ -1,14 +1,14 @@
 ---
 title: "Công thức Hilbert"
 source: content/T5-local-fields/08-different-discriminant/04-ldif-hilbert.md
-source_hash: "bd91fcdc"
+source_hash: "36d959ab"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $L/K$ là một mở rộng Galois với nhóm $G$, và $\ell/k$ tách được. Khi đó các phần tử liên hợp của một phần tử sinh $x$ của $\mathcal{O}_L$ là các phần tử $\sigma(x)$, và trong Chương 7, định giá của $\sigma(x) - x$ đã được ký hiệu là $i_G(\sigma)$.
 
-::: theorem thm:ldif-hilbert (Công thức Hilbert)
+::: theorem thm:ldif-hilbert (Công thức Hilbert) {lean="none: chứng minh cần một phần tử sinh cho vành các số nguyên, mà thư viện này chưa phát biểu"}
 Cho $L/K$ là một mở rộng Galois hữu hạn có mở rộng thặng dư tách được. Khi đó
 $$ d(L/K) = \sum_{\sigma \neq 1} i_G(\sigma) = \sum_{i = 0}^\infty \bigl( \lvert G_i \rvert - 1 \bigr) . $$ {#eq:ldif-hilbert}
 :::
@@ -36,7 +36,7 @@ Công thức Hilbert cho $\mathbb{Q}_3(\zeta_9)$ và cho trường phân rã c�
 
 Một mở rộng không phải là mở rộng Galois thì không có các nhóm phân nhánh. Nhưng nếu nó nằm trong một mở rộng Galois thì công thức vẫn có ích.
 
-::: corollary cor:ldif-subfield (Các trường con)
+::: corollary cor:ldif-subfield (Các trường con) {lean="none: chứng minh cần công thức Hilbert, mà thư viện này chưa phát biểu"}
 Cho $H$ là một nhóm con của $G$ với trường cố định $M$. Khi đó
 $$ d(L/M) = \sum_{\sigma \in H,\, \sigma \neq 1} i_G(\sigma) , \qquad e(L/M)\,d(M/K) = \sum_{\sigma \notin H} i_G(\sigma) . $$ {#eq:ldif-subfield}
 :::
@@ -53,7 +53,7 @@ Gọi $L$ là trường phân rã của $x^3 - 2$ trên $\mathbb{Q}_3$, và đ�
 
 Số $d(L/K)$ tăng khi ta lấy $L$ lớn hơn, và riêng việc $v_L$ thay đổi đã đủ làm cho nó tăng. Ta chia cho $e$: gọi $v_K$ là định giá trên $L$ thác triển định giá của $K$. Các phần tử sinh của $\mathfrak{D}_{L/K}$ có định giá $v_K(\mathfrak{D}_{L/K}) = \frac{d(L/K)}e$.
 
-::: corollary cor:ldif-upper (Công thức Hilbert theo cách đánh số trên)
+::: corollary cor:ldif-upper (Công thức Hilbert theo cách đánh số trên) {lean="none: chứng minh cần công thức Hilbert và định lý Herbrand, mà thư viện này chưa phát biểu"}
 Ta có
 $$ v_K(\mathfrak{D}_{L/K}) = \int_{-1}^\infty \Bigl( 1 - \frac1{\lvert G^v \rvert} \Bigr) dv . $$ {#eq:ldif-upper}
 :::

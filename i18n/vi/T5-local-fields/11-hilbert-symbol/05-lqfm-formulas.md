@@ -1,7 +1,7 @@
 ---
 title: "Các công thức"
 source: content/T5-local-fields/11-hilbert-symbol/05-lqfm-formulas.md
-source_hash: "3caef909"
+source_hash: "ab286569"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Chúng chỉ phụ thuộc vào $u$ modulo $8$:
 
 Giá trị của $e$ bằng $0$ trên nhóm con $\{1, 5\}$ và bằng $1$ ở ngoài nhóm con đó. Giá trị của $o$ bằng $0$ trên nhóm con $\{1, 7\}$ và bằng $1$ ở ngoài nhóm con đó. Cả hai nhóm con đều có chỉ số $2$. Vậy modulo $2$, ta có $e(uw) = e(u) + e(w)$ và $o(uw) = o(u) + o(w)$.
 
-::: theorem thm:lqfm-formulas (Các công thức cho ký hiệu Hilbert)
+::: theorem thm:lqfm-formulas (Các công thức cho ký hiệu Hilbert) {lean="none: chứng minh cần các lớp bình phương của một trường địa phương, mà thư viện này chưa phát biểu"}
 1. Cho $K$ là một trường địa phương mà trường thặng dư có số phần tử $q$ lẻ. Cho $a = \pi^\alpha u$ và $b = \pi^\beta w$ với $\alpha, \beta \in \mathbb{Z}$ và các phần tử khả nghịch $u, w$. Khi đó
 $$ (a, b) = (-1)^{\alpha\beta\frac{q - 1}2} \left( \frac u\pi \right)^\beta \left( \frac w\pi \right)^\alpha . $$ {#eq:lqfm-odd}
 2. Cho $K = \mathbb{Q}_2$, và cho $a = 2^\alpha u$ và $b = 2^\beta w$ với các phần tử khả nghịch $u, w \in \mathbb{Z}_2^\times$. Khi đó
@@ -85,7 +85,7 @@ Nói chung $(a, a)$ không bằng $1$. Các quy tắc đúng là $(a, -a) = 1$ v
 
 Đối với $\mathbb{Q}_p$, ta không cần định lý của Chương 7. Có thể tìm ra các công thức từ các bình phương, và chúng cho thấy rằng ký hiệu có tính nhân.
 
-::: proposition prop:lqfm-direct (Một chứng minh trực tiếp cho $\mathbb{Q}_p$)
+::: proposition prop:lqfm-direct (Một chứng minh trực tiếp cho $\mathbb{Q}_p$) {lean="none: chứng minh cần các dạng đơn vị và các bình phương của số p-adic, mà thư viện này chưa phát biểu"}
 Xét công thức @eq:lqfm-odd cho một trường địa phương với $q$ lẻ và công thức @eq:lqfm-two cho $\mathbb{Q}_2$. Chúng suy ra từ @prop:lqfm-norm, @prop:lqfm-unimodular và mô tả các bình phương. Đối với $\mathbb{Q}_p$, mô tả này là @prop:padl-squares. Từ các công thức đó suy ra phát biểu của @thm:lqfm-symbol cho các trường này.
 :::
 

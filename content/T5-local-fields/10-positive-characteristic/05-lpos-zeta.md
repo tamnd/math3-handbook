@@ -21,7 +21,7 @@ For $n = 2$ we get $N_2 = \frac{q^2 - q}2$. In general $N_n = \frac{q^n}n$ up to
 Let $q$ be odd and $g \in A$ squarefree of degree $n \geq 1$ with the leading coefficient $c$. The splitting of the places in $F(\sqrt g)$ is contained in one function,
 $$ L(u, g) = \sum_{a \text{ monic}} \left(\frac ga\right)u^{\deg a} = \prod_P \frac1{1 - \left(\frac gP\right)u^{\deg P}} . $$ {#eq:lpos-l}
 
-::: proposition prop:lpos-zeta (The L-function is a polynomial)
+::: proposition prop:lpos-zeta (The L-function is a polynomial) {lean="none: Mathlib has no L-functions of characters of polynomial rings"}
 1. $L(u, g)$ is a polynomial in $u$ with whole coefficients and with a degree of at most $n - 1$.
 2. If $n$ is even, then $1 - \chi(c)u$ divides $L(u, g)$.
 :::

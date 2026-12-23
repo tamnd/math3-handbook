@@ -1,7 +1,7 @@
 ---
 title: "Lọc của nhóm các phần tử khả nghịch"
 source: content/T5-local-fields/04-complete-dvrs/05-lcdv-filtration.md
-source_hash: "29fa28db"
+source_hash: "88af8ad0"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Dây chuyền $U_K \supset U_K^{(1)} \supset U_K^{(2)} \supset \cdots$ cùng v�
 
 Cho $k$ có đặc số $p$. Mọi thương của $U_K^{(1)}$ theo các nhóm khả nghịch bậc cao đều được ghép từ các bản sao của $k$, trong đó $p$ bằng $0$. Vậy ánh xạ $u \mapsto u^p$ phải nâng mức của mỗi phần tử khả nghịch chính. Mức tăng thêm bao nhiêu?
 
-::: lemma lem:lcdv-p-power (Lũy thừa bậc $p$ trên các mức)
+::: lemma lem:lcdv-p-power (Lũy thừa bậc $p$ trên các mức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ có đặc số $p > 0$, đặt $e = e_K$, và cho $n \geq 1$ là một số nguyên.
 
 1. Nếu $u \in U_K$ có mức $n$ thì $v_K(u^p - 1) \geq \min(pn, n + e)$, và dấu bằng xảy ra nếu $pn \neq n + e$.
@@ -66,7 +66,7 @@ theo số hạng đầu tiên của @eq:lcdv-p-power, và đây là một song �
 Mức của $u^p$ theo mức $n$ của $u$ khi $p = 3$ và $e_K = 4$. Các chấm là $\min(3n, n + 4)$. Hai đường thẳng gặp nhau tại mức tới hạn $n = e_K/(p - 1) = 2$. Tại đó mức của $u^3$ có thể lớn hơn $6$, và mũi tên đánh dấu điều này.
 :::
 
-::: corollary cor:lcdv-p-roots (Các căn của đơn vị có cấp $p$)
+::: corollary cor:lcdv-p-roots (Các căn của đơn vị có cấp $p$) {lean="none: chứng minh cần quy tắc cho lũy thừa bậc p trên các mức, mà thư viện này chưa phát biểu"}
 Cho $K$ có đặc số hỗn hợp với $k$ có đặc số $p$, và đặt $e = e_K$.
 
 1. Một phần tử $\zeta \in K$ có cấp $p$ trong $K^\times$ thì có mức $\frac e{p - 1}$. Với $n > \frac e{p - 1}$, nhóm $U_K^{(n)}$ không có phần tử nào có cấp hữu hạn ngoài $1$.

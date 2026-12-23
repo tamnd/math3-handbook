@@ -1,7 +1,7 @@
 ---
 title: "Đồng dư thức và nghiệm"
 source: content/T5-local-fields/03-hensels-lemma/06-lhen-congruences.md
-source_hash: "009ea8db"
+source_hash: "de66b526"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một điểm $a = (a_1, \dots, a_n) \in \mathcal{O}^n$ là nguyên thủy nếu
 
 Mọi nghiệm khác không của một dạng trong $K^n$ trở thành nguyên thủy sau khi chia cho một tọa độ có giá trị tuyệt đối lớn nhất.
 
-::: proposition prop:lhen-compactness (Chỉ cần xét các đồng dư thức)
+::: proposition prop:lhen-compactness (Chỉ cần xét các đồng dư thức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường địa phương, và cho $f_1, f_2, \dots$ là hữu hạn hoặc vô hạn đa thức trong $\mathcal{O}[x_1, \dots, x_n]$.
 
 1. Chúng có một nghiệm chung trong $\mathcal{O}^n$ khi và chỉ khi với mỗi $m \geq 1$, chúng có một nghiệm chung modulo $\pi^m$.
@@ -29,7 +29,7 @@ Trong cả hai phần, một chiều có được nhờ phép rút gọn. Với 
 
 Mệnh đề không nói $m$ phải lớn đến mức nào. Theo chiều ngược lại, chỉ cần một nghiệm modulo $\pi$ nếu nghiệm đó trơn.
 
-::: proposition prop:lhen-smooth (Nghiệm trơn nâng được)
+::: proposition prop:lhen-smooth (Nghiệm trơn nâng được) {lean="none: chứng minh cần bổ đề Hensel cho nhiều ẩn, mà Mathlib không có"}
 Cho $K$ là một trường địa phương và $f \in \mathcal{O}[x_1, \dots, x_n]$. Ta gọi một nghiệm $a$ của $f$ modulo $\pi^m$ là trơn nếu $\partial f/\partial x_j(a) \not\equiv 0 \pmod \pi$ với một $j$ nào đó.
 
 1. Mọi nghiệm trơn modulo $\pi$ là rút gọn của một nghiệm trong $\mathcal{O}^n$.

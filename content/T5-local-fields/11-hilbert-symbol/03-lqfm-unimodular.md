@@ -4,7 +4,7 @@ title: Finite fields and unit forms
 
 We begin with the easiest fields after $\mathbb{R}$ and $\mathbb{C}$. Let $k$ be a finite field with $q$ elements, and let $q$ be odd. The squares form a subgroup of index $2$ in $k^\times$. So $k^\times/k^{\times 2}$ has two classes.
 
-::: proposition prop:lqfm-finite (Quadratic forms over a finite field)
+::: proposition prop:lqfm-finite (Quadratic forms over a finite field) {lean="none: Mathlib has no classification of quadratic forms over a finite field"}
 Let $k$ be a finite field with an odd number $q$ of elements.
 
 1. Every nondegenerate form of rank at least $2$ is universal.
@@ -28,7 +28,7 @@ Let $K$ be a local field with an odd number $q$ of elements in the residue field
 $$ Q(x) = \sum_{i, j} s_{ij}x_ix_j , \qquad s_{ij} = s_{ji} \in \mathcal{O}_K , \qquad \det(s_{ij}) \in U_K . $$ {#eq:lqfm-unit-form}
 Books call such a form *unimodular*. We say that two unit forms $Q$ and $Q'$ are equivalent *over* $\mathcal{O}_K$ if $Q'(x) = Q(Px)$ with a matrix $P$ that has entries in $\mathcal{O}_K$ and a unit as determinant. Then $\det(s_{ij}') = \det(P)^2\det(s_{ij})$. So the class of the determinant in $U_K/U_K^2$ is an invariant. We call it $d(Q)$ again. If we reduce the coefficients modulo $\pi$, we get a nondegenerate form $\bar Q$ over $k$.
 
-::: proposition prop:lqfm-unimodular (Unit forms)
+::: proposition prop:lqfm-unimodular (Unit forms) {lean="none: the proof needs Hensel's lemma for forms over the ring of integers, which this library has not stated yet"}
 Let $K$ be a local field whose residue field has an odd number of elements, and let $Q$ be a unit form of rank $n \geq 1$.
 
 1. $Q$ is equivalent over $\mathcal{O}_K$ to $\langle 1, \dots, 1, d \rangle$ with a unit $d$ in the class $d(Q)$. Two unit forms are equivalent over $\mathcal{O}_K$ if and only if they have the same rank and the same discriminant. For each rank there are two classes.
@@ -53,7 +53,7 @@ Part 4 is clear for $n = 1$, where no zero exists, and for $n \geq 3$, where a z
 
 A diagonal form over $K$ has entries $\pi^mu$ with units $u$, and the squares in $\pi^m$ can be removed. So each form over $K$ is made of two unit forms.
 
-::: corollary cor:lqfm-two-parts (Two unit forms decide)
+::: corollary cor:lqfm-two-parts (Two unit forms decide) {lean="none: the proof needs the unit forms, which this library has not stated yet"}
 Let $K$ be a local field whose residue field has an odd number of elements. Every nondegenerate form over $K$ is equivalent to $Q_0 \perp \pi Q_1$ with diagonal unit forms $Q_0$ and $Q_1$. It is isotropic if and only if $\bar Q_0$ or $\bar Q_1$ is isotropic over $k$. So every form of rank at least $5$ is isotropic.
 :::
 

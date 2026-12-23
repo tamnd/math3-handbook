@@ -37,7 +37,7 @@ This is the [Borel distribution]{.idx}. For $\lambda = 1$ it is $n^{n-1} e^{-n}/
 
 ## The critical case
 
-P1 proved that the family dies out with the probability 1 when the mean $\mu$ is at most 1. In the critical case $\mu = 1$ the tree is finite, but its size has a heavy tail. For the Poisson law with $\lambda = 1$, Stirling's formula of Chapter 11 gives
+Let $p_1 < 1$. P1 proved that the family then dies out with the probability 1 when the mean $\mu$ is at most 1. In the critical case $\mu = 1$ the tree is finite, but its size has a heavy tail. For the Poisson law with $\lambda = 1$, Stirling's formula of Chapter 11 gives
 $$ \mathbb{P}(N = n) = \frac{n^{n-1} e^{-n}}{n!} \sim \frac{n^{n-1} e^{-n}}{\sqrt{2\pi n} \, (n/e)^n} = \frac{1}{\sqrt{2\pi}} \, n^{-3/2} . $$
 @fig:lgi-progeny shows the exact values and this form. The same $n^{-3/2}$ appears for every critical law with a finite variance $\sigma^2 > 0$ that is not concentrated on a lattice $d\mathbb{Z}$ with $d > 1$. By a local limit theorem, $\mathbb{P}(S_n = n - 1)$ is close to the normal density at its mean, $1/(\sigma \sqrt{2\pi n})$, and @eq:lgi-dwass divides it by $n$:
 $$ \mathbb{P}(N = n) \sim \frac{1}{\sigma \sqrt{2\pi}} \, n^{-3/2} . $$ {#eq:lgi-critical}

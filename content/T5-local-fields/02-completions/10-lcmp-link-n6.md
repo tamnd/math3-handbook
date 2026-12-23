@@ -10,7 +10,7 @@ Let $K$ be a local field with $q$ elements in its residue field. Its additive gr
 
 The ring $\mathcal{O}_K$ is the disjoint union of $q^n$ translates of $\pi^n\mathcal{O}_K$ (@exr:lcmp-index). They have the same measure, so $\mu(\pi^n\mathcal{O}_K) = q^{-n}$. A disc of $\mathbb{Q}_p$ with the radius $p^{-n}$ has the measure $p^{-n}$. The units have the measure $\mu(U_K) = \mu(\mathcal{O}_K) - \mu(\pi\mathcal{O}_K) = 1 - \frac1q$.
 
-::: proposition prop:lcmp-haar (The normalized absolute value as a factor)
+::: proposition prop:lcmp-haar (The normalized absolute value as a factor) {lean="none: Mathlib has the Haar character of a field, but not its equality with the normalized absolute value"}
 For $x \in K^\times$ and each Borel set $E \subseteq K$ we have $\mu(xE) = \lvert x \rvert_K \, \mu(E)$.
 :::
 

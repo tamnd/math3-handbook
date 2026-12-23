@@ -1,7 +1,7 @@
 ---
 title: "Khi giá trị tuyệt đối có nhiều cách thác triển"
 source: content/T5-local-fields/05-extensions/07-lext-several.md
-source_hash: "1e293bb7"
+source_hash: "d8d84f13"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo định lý phần tử nguyên thủy (@thm:sepn-primitive-element), $L = 
 $$ h(x) = h_1(x) \cdots h_g(x) , $$ {#eq:lext-local-factors}
 với các đa thức bất khả quy $h_j \in K_v[x]$ có hệ số cao nhất 1. Chúng khác nhau, vì $h(x)$ tách được.
 
-::: theorem thm:lext-tensor (Các chỗ nằm trên $v$)
+::: theorem thm:lext-tensor (Các chỗ nằm trên $v$) {lean="none: Mathlib có các chỗ của một trường số và các bổ sung đầy đủ của chúng, nhưng không có sự phân tích của tích tenxơ"}
 Cho $K$, $v$ và $L = K(a)$ như trên.
 
 1. Với mỗi $j$, có đúng một chỗ $w_j$ của $L$ nằm trên $v$ sao cho có một đẳng cấu $K_v[x]/(h_j) \cong L_{w_j}$ trên $K_v$ ánh xạ $x$ thành $a$. Các chỗ $w_1, \dots, w_g$ khác nhau, và chúng là tất cả các chỗ của $L$ nằm trên $v$.
@@ -33,7 +33,7 @@ Nói riêng, $\sum_{w \mid v} [L_w : K_v] = [L : K]$.
 
 Với $K = \mathbb{Q}$ và $v = p$, đây là @thm:padl-factors. Ở đây kết quả đúng cho mọi trường có giá trị tuyệt đối. Với $K = \mathbb{Q}$ và $v = \infty$, các nhân tử $h_j(x)$ có bậc $1$ hoặc $2$, và ta được các chỗ thực và các chỗ phức của một trường số.
 
-::: corollary cor:lext-local-norm (Bậc, chuẩn và vết địa phương)
+::: corollary cor:lext-local-norm (Bậc, chuẩn và vết địa phương) {lean="none: chứng minh cần sự phân tích của tích tenxơ thành các bổ sung đầy đủ, mà Mathlib không có"}
 Cho $y \in L$.
 
 1. Chuẩn và vết là $N_{L/K}(y) = \prod_{w \mid v} N_{L_w/K_v}(y)$ và $\operatorname{Tr}_{L/K}(y) = \sum_{w \mid v} \operatorname{Tr}_{L_w/K_v}(y)$.

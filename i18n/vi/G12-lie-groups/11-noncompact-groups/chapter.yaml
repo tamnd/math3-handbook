@@ -1,0 +1,9 @@
+title: "Các nhóm nửa đơn không compact: phân tích Cartan và phân tích Iwasawa"
+budget: 36
+concepts: [cartan-involution, cartan-decomposition, restricted-root, real-rank, iwasawa-decomposition, real-parabolic-subgroup, bruhat-decomposition-real]
+figures: [g12-ncss-opening, g12-ncss-involution, g12-ncss-convex, g12-ncss-restricted, g12-ncss-iwasawa, g12-ncss-kak, g12-ncss-volume, g12-ncss-bruhat, g12-ncss-classes]
+sources: [cartan1914, cartan1927, iwasawa1949, harishchandra1951, mostow1955, chevalley1955c, bruhat1956, tits1966, kostant1973, bridson1999, duistermaatkolk2000, helgason2001, goodmanwallach2009, knapp2023, mathlib2026]
+source: content/G12-lie-groups/11-noncompact-groups/chapter.yaml
+source_hash: "4bcdbd0f"
+translator: agent
+reviewed_by: ""
