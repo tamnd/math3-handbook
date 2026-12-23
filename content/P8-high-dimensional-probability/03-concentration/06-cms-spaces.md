@@ -6,17 +6,17 @@ Two other methods give concentration for more spaces: independence, and Lipschit
 
 ## The cube of signs
 
-On $\{-1, 1\}^n$ the Hamming distance $d_H(x, y)$ is the number of coordinates in which $x$ and $y$ differ. Let $\varepsilon = (\varepsilon_1, \ldots, \varepsilon_n)$ be a vector of independent random signs, a uniform random point of the cube.
+On $\{-1, 1\}^n$ the Hamming distance $d_H(x, y)$ is the number of coordinates in which $x$ and $y$ differ. Let $X = (\varepsilon_1, \ldots, \varepsilon_n)$ be a vector of independent random signs, a uniform random point of the cube.
 
 ::: proposition prop:cms-cube (The cube with the Hamming distance) {lean="none: Mathlib has the Hamming distance, but not this bound"}
 Let $f : \{-1, 1\}^n \to \mathbb{R}$ be $1$-Lipschitz for $d_H$. Then for all $s \ge 0$
-$$ \mathbb{P}\big( f(\varepsilon) - \mathbb{E} f(\varepsilon) \ge s \big) \le e^{-s^2/(2n)} . $$ {#eq:cms-cube}
+$$ \mathbb{P}\big( f(X) - \mathbb{E} f(X) \ge s \big) \le e^{-s^2/(2n)} . $$ {#eq:cms-cube}
 If $A \subseteq \{-1, 1\}^n$ has at least half of the points, then
-$$ \mathbb{P}\big( d_H(\varepsilon, A) \ge s \big) \le \exp\Big( -\frac{(s - \sqrt{2n\log2})^2}{2n} \Big) \qquad (s \ge \sqrt{2n\log2}) . $$ {#eq:cms-cube-sets}
+$$ \mathbb{P}\big( d_H(X, A) \ge s \big) \le \exp\Big( -\frac{(s - \sqrt{2n\log2})^2}{2n} \Big) \qquad (s \ge \sqrt{2n\log2}) . $$ {#eq:cms-cube-sets}
 :::
 
 ::: proof
-If $x$ and $y$ differ only in the coordinate $k$, then $\lvert f(x) - f(y) \rvert \le 1$. So @eq:cms-cube is part 2 of @prop:mart-azuma with $c_k = 1$ for $s > 0$, and it is trivial for $s = 0$. For the sets take $f(x) = d_H(x, A)$ and $e = \mathbb{E} f(\varepsilon)$, as in @sec:cms-isoperimetry. The lower tail gives $\frac12 \le \mathbb{P}(f(\varepsilon) - e \le -e) \le e^{-e^2/(2n)}$, so $e \le \sqrt{2n\log2}$. The upper tail gives @eq:cms-cube-sets.
+If $x$ and $y$ differ only in the coordinate $k$, then $\lvert f(x) - f(y) \rvert \le 1$. So @eq:cms-cube is part 2 of @prop:mart-azuma with $c_k = 1$ for $s > 0$, and it is trivial for $s = 0$. For the sets take $f(x) = d_H(x, A)$ and $e = \mathbb{E} f(X)$, as in @sec:cms-isoperimetry. The lower tail gives $\frac12 \le \mathbb{P}(f(X) - e \le -e) \le e^{-e^2/(2n)}$, so $e \le \sqrt{2n\log2}$. The upper tail gives @eq:cms-cube-sets.
 :::
 
 The distance of two typical points is near $\frac n2$. But almost all points are within a distance of the order $\sqrt n$ from any set with half of the points. The function $f(x) = \frac12 \sum x_i$ has the standard deviation $\frac12 \sqrt n$, so the order is right. @exr:mart-mcdiarmid improves the exponent to $2s^2/n$.
