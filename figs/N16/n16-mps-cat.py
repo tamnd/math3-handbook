@@ -70,4 +70,4 @@ def cat(left, right):
     for x in (0, 1):
         right.label((x, 0), str(x), pos="below", size="scriptsize")
     right.label((0, 1), "1", pos="left", size="scriptsize")
-    right.label((0.5, 1.06), r"\bmod 1", pos="above", size="scriptsize")
+    right.label((0.5, 1.06), r"\mathrm{mod}\ 1", pos="above", size="scriptsize")

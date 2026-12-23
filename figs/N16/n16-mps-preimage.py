@@ -31,6 +31,7 @@ def preimage(c):
     c.segment((0, 0), (0.5, 1), color="ink", width=1.2)
     c.segment((0.5, 0), (1, 1), color="ink", width=1.2)
     c.point((0.5, 1), hollow=True)
+    c.point((1, 1), hollow=True)
     c.point((0.5, 0))
     for p in PRE:
         c.segment((float(p[0]), 0), (float(p[1]), 0), color="accent", width=2.6)

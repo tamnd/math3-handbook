@@ -52,7 +52,7 @@ The system $\widehat{X}$ is the **natural extension** of $X$. By part 4 it is th
 ::: proof
 Let $X$ be a Borel set of the compact metric space $K$. The product $K^{\mathbb{N}}$ is compact and metric.
 
-*Uniqueness and part 3.* For $n \le m$ we have $x_n = T^{m-n} x_m$ on $\widehat{X}$. So $\{ x_n \in B \} \cap \{ x_m \in C \} = \{ x_m \in T^{-(m-n)}B \cap C \}$, and the sets $\{ x_n \in B \}$ form a π-system. It generates the Borel sets of $\widehat{X}$, since these come from the coordinates. By @thm:salg-uniqueness there is at most one $\widehat{\mu}$. The inverse of $\widehat{T}$ deletes the first coordinate, so $\widehat{T}^n \varphi^{-1}(B) = \{ x_n \in B \}$.
+*Uniqueness and part 3.* For $n \le l$ we have $x_n = T^{l-n} x_l$ on $\widehat{X}$. So $\{ x_n \in B \} \cap \{ x_l \in C \} = \{ x_l \in T^{-(l-n)}B \cap C \}$, and the sets $\{ x_n \in B \}$ form a π-system. It generates the Borel sets of $\widehat{X}$, since these come from the coordinates. By @thm:salg-uniqueness there is at most one $\widehat{\mu}$. The inverse of $\widehat{T}$ deletes the first coordinate, so $\widehat{T}^n \varphi^{-1}(B) = \{ x_n \in B \}$.
 
 *Existence.* Let $F$ be a continuous function on $K^{\mathbb{N}}$ that depends on the coordinates $x_0, \dots, x_n$ only. Put
 $$ \Lambda F = \int_X F(T^n x, T^{n-1} x, \dots, Tx, x) \, d\mu(x) . $$ {#eq:mps-lambda}
@@ -65,7 +65,7 @@ For each $n$ the coordinates $(x_0, \dots, x_n)$ have under $\widehat{\mu}$ the 
 *Part 4.* Let $\psi$ be defined on $Z'$, and let $S$ be a bijection of the set $Z_1$ of measure $1$. The set $Z'' = \bigcap_{n \in \mathbb{Z}} S^n(Z' \cap Z_1)$ has the measure $1$ and $SZ'' = Z''$. For $z \in Z''$ put $\Psi(z) = (\psi(z), \psi(S^{-1}z), \psi(S^{-2}z), \dots)$. From $T \psi(S^{-i-1}z) = \psi(S^{-i}z)$ we see that $\Psi(z) \in \widehat{X}$ and $\Psi(Sz) = \widehat{T}\Psi(z)$. The measure $\Psi_*\lambda$ gives $\{ x_n \in B \}$ the value $\lambda \{ \psi(S^{-n}z) \in B \} = \mu(B)$. By part 1 it is $\widehat{\mu}$.
 :::
 
-A point $\widehat{x}$ of the natural extension of the doubling map is a point $x_0$ with one binary digit for each step into the past, since $x_{i+1}$ is $\frac{x_i}{2}$ or $\frac{x_i + 1}{2}$. Put these digits into a second coordinate $y$. This gives the *baker's map* of $[0, 1)^2$,
+A point $\widehat{x}$ of the natural extension of the doubling map is a point $x_0$ with one binary digit for each step into the past, since $x_{i+1}$ is $\frac{x_i}{2}$ or $\frac{x_i + 1}{2}$. Put these digits into a second coordinate $y$. This gives the *baker's map* $B$ of $[0, 1)^2$ (here $B$ is a map, not a set),
 $$ B(x, y) = \left( 2x \bmod 1 , \ \frac{y + \lfloor 2x \rfloor}{2} \right) . $$ {#eq:mps-baker}
 It stretches the square to twice its width and half its height, cuts it, and puts the right half on the left half (@fig:mps-baker).
 

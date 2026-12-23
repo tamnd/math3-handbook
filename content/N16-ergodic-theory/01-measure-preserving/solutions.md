@@ -196,7 +196,7 @@ Also $V(E_n f) \le V(f)$. Let $a_1, \dots, a_n$ be the means. In the sum $\sum_j
 $$ V(\rho_n) = V(E_n \mathcal{L} \rho_n) \le V(\mathcal{L}\rho_n) \le \alpha V(\rho_n) + \beta , \qquad \text{so} \qquad V(\rho_n) \le M = \frac{\beta}{1 - \alpha} . $$
 Then also $V(\mathcal{L}\rho_n) \le \alpha M + \beta = M$. Since $\int \rho_n \, dm = 1$, we have $0 \le \rho_n \le 1 + M$.
 
-*Step 4. The limit.* By Helly's selection theorem (@exr:bv-helly), each subsequence of $(\rho_n)$ has a further subsequence that converges at each point to a function $h$. By @thm:mct-dominated it converges in $L^1$, so $h \ge 0$ and $\int h \, dm = 1$. Along this subsequence, with $\lVert \mathcal{L} f \rVert_1 \le \lVert f \rVert_1$ from @prop:mps-transfer,
+*Step 4. The limit.* Take the cells half open and the last one closed. Then $\rho_n$ has a value at each point of $[0, 1]$, and its variation is the same. By Helly's selection theorem (@exr:bv-helly), each subsequence of $(\rho_n)$ has a further subsequence that converges at each point to a function $h$. By @thm:mct-dominated it converges in $L^1$, so $h \ge 0$ and $\int h \, dm = 1$. Along this subsequence, with $\lVert \mathcal{L} f \rVert_1 \le \lVert f \rVert_1$ from @prop:mps-transfer,
 $$ \lVert \mathcal{L}h - h \rVert_1 \le \lVert \mathcal{L}(h - \rho_n) \rVert_1 + \lVert \mathcal{L}\rho_n - E_n \mathcal{L}\rho_n \rVert_1 + \lVert \rho_n - h \rVert_1 \le 2 \lVert h - \rho_n \rVert_1 + \frac Mn \to 0 . $$
 So $h$ is an invariant density, and $h = \rho$ almost everywhere, since there is only one. Each subsequence of $(\rho_n)$ has a further subsequence that tends to $\rho$ in $L^1$. So the whole sequence tends to $\rho$.
 :::

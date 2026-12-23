@@ -2,7 +2,7 @@
 title: Rotations and toral maps
 ---
 
-The torus $\mathbb{T}^d$ is the cube $[0, 1)^d$ with addition modulo $1$ in each coordinate, and its measure is Lebesgue measure $m$. For $d = 1$ it is the circle $\mathbb{T}$. In this section $A$ is a matrix, and in all others it is a set.
+The torus $\mathbb{T}^d$ is the cube $[0, 1)^d$ with addition modulo $1$ in each coordinate, and its measure is Lebesgue measure $m$. For $d = 1$ it is the circle $\mathbb{T}$. Here $A$ is a matrix; in most other sections it is a set.
 
 ::: example ex:mps-rotation (Rotations and translations)
 For $\alpha \in \mathbb{R}^d$ the map $R_\alpha x = x + \alpha \bmod 1$ on $\mathbb{T}^d$ is a *translation*, and for $d = 1$ it is the *rotation* by $\alpha$. It keeps $m$. To see this, extend $f \ge 0$ on $\mathbb{T}^d$ to a periodic function on $\mathbb{R}^d$. The integral of such a function is the same over each cube of side $1$. So $\int f(x + \alpha) \, dx = \int f(x) \, dx$ over $[0, 1)^d$. The inverse is $R_{-\alpha}$, so the system is invertible.

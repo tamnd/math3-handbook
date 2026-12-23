@@ -4,13 +4,15 @@ title: Densities
 
 Most maps of an interval do not keep Lebesgue measure. The logistic map $4x(1 - x)$ sends more points near $0$ and $1$ than to the middle. Can we find a density $\rho$ such that the map keeps the measure $\rho \, dm$? Follow the mass: the mass near $y$ after one step comes from the preimages of $y$.
 
-Let $I \subseteq \mathbb{R}$ be an open interval, bounded or not. In this section $T : I \to I$ is a measurable map that is monotone and smooth in pieces. This means that there are countably many disjoint open intervals $I_1, I_2, \dots$ that fill $I$ up to a null set, and on each $I_j$ the map $T$ is $C^1$ and $T' \ne 0$. The values of $T$ on the null set play no part.
+Let $I \subseteq \mathbb{R}$ be an open interval, bounded or not. In this section $T : I \to I$ is a measurable map that is monotone and smooth in pieces. This means that there are countably many disjoint open intervals $I_1, I_2, \dots$ that fill $I$ up to a null set, and on each $I_j$ the map $T$ is $C^1$ and $T' \ne 0$. The values of $T$ on the null set play no part. If a formula gives a value outside $I$ there, we change it to any point of $I$.
 
 ::: definition def:mps-transfer (Transfer operator)
 The **transfer operator** $\mathcal{L}$ of $T$ sends a measurable function $g : I \to [0, \infty]$, or an integrable function $g$, to
 $$ \mathcal{L} g(y) = \sum_{Tx = y} \frac{g(x)}{\lvert T'(x) \rvert} , $$ {#eq:mps-transfer}
 where $x$ runs through the preimages of $y$ in $\bigcup_j I_j$.
 :::
+
+N6 writes $\mathcal{L}$ for the σ-algebra of the Lebesgue measurable sets. In N16 it is always the transfer operator.
 
 The map stretches a short interval at $x$ by the factor $\lvert T'(x) \rvert$, so its density is divided by this number.
 
@@ -48,7 +50,7 @@ $$ a = \frac{5 + 3 \sqrt 5}{10} = 1.1708\ldots , \qquad b = \frac{5 + \sqrt 5}{1
 The first interval has the measure $\frac{a}{\varphi} = b = 0.7236\ldots$. Its length is only $\frac1\varphi = 0.6180\ldots$.
 :::
 
-@fig:mps-densities shows that the histogram of an orbit follows the invariant density. Chapter 3 proves this for almost every orbit. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole).
+@fig:mps-densities shows that the histogram of an orbit follows the invariant density. For an ergodic system Chapter 3 proves this for almost every orbit. It applies this to the logistic map, and Chapter 6 shows that the Gauss map is ergodic. The golden map is ergodic by a theorem of Rényi [@renyi1957], which we do not prove here. Boole's map $Tx = x - \frac1x$ on the line keeps Lebesgue measure $m$, since $\mathcal{L} 1 = 1$ (@exr:mps-boole).
 
 ::: figure fig:mps-densities {fig=n16-mps-densities width=1.0}
 Three invariant densities (curves) and the histograms of one orbit of $2 \cdot 10^5$ points for each map. Left: the logistic map. Middle: the Gauss map. Right: the golden map.
