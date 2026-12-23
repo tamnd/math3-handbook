@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-trid-ky-fan.py in Vietnamese.
 '(b)~partial sums': '(b)~các tổng riêng'
+alt:
+  n12-trid-ky-fan: "Hai phần. Bên trái: ba dãy giảm, mỗi dãy gồm tám chấm nối với nhau bằng các đoạn thẳng, là các giá trị kỳ dị của A, B và A + B. Bên phải: hai đường gấp khúc tăng theo k từ 1 đến 8. Đường nét liền ứng với A + B, luôn nằm dưới đường nét đứt ứng với các tổng giá trị kỳ dị của A và B."

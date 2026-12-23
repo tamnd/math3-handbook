@@ -24,9 +24,9 @@ assert np.isclose(SC[0], np.linalg.norm(A + B, 2)) and SC[0] <= SA[0] + SB[0]
 TOP = float(np.ceil(max(SA[0], SB[0], SC[0])))
 TOP2 = float(4 * np.ceil(PAB[-1] / 4))
 
-ALT = ("Two panels. Left: three decreasing sequences of eight dots, the singular values of A, B and A + B. Right: "
-       "two increasing broken lines over k from 1 to 8; the solid one, for A + B, stays below the dashed one, for "
-       "the sums of the singular values of A and B.")
+ALT = ("Two panels. Left: three decreasing sequences of eight dots joined by segments, the singular values of A, B and "
+       "A + B. Right: two increasing broken lines over k from 1 to 8; the solid one, for A + B, stays below the "
+       "dashed one, for the sums of the singular values of A and B.")
 
 
 @figure("n12-trid-ky-fan", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

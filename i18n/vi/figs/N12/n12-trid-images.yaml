@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-trid-images.py in Vietnamese.
 '(a)~$p_I(0.1, x, 0)$ and its images': '(a)~$p_I(0.1, x, 0)$ và các ảnh'
+alt:
+  n12-trid-images: "Hai phần. Bên trái: trên đường thẳng từ -3 đến 3 có ba đường cong Gauss nét đứt, một đường hướng lên tại 0 và hai đường hướng xuống tại 2 và -2, cùng một đường cong nét liền là tổng của tất cả các ảnh. Tổng này bằng không tại x = 1 và x = -1, hai chỗ được đánh dấu bằng các đường thẳng đứng nét chấm. Bên phải: với t từ 0.02 đến 1, một đường cong nét liền bắt đầu ở 1 và giảm xuống khoảng 0.3, và một đường cong nét đứt ngay bên dưới, là cận dưới 1 - 2 exp(-1/t)."

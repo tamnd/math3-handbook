@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.47pt" height="140.73pt" viewBox="0 0 375.47 140.73">
 <!-- figure n12-trid-images from figs/N12/n12-trid-images.py, function images_fig; fig:trid-images -->
-<metadata id="m3-figure">{"name": "n12-trid-images", "source": "figs/N12/n12-trid-images.py", "function": "images_fig", "labels": ["fig:trid-images"], "sha256": "9e4cca41ce22c48210042c9efab5cf67cd436fde0a607d7712d13f35fe80127f", "alt": "Two panels. Left: on the line from -3 to 3, three dashed Gaussian bumps, an upward one at 0 and downward ones at 2 and -2, and their solid sum, which is zero at x = 1 and x = -1, marked by dotted vertical lines. Right: for t from 0.02 to 1, a solid curve that starts at 1 and falls to about 0.3, and a dashed curve just below it, the lower bound 1 - 2 exp(-1/t)."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-images", "source": "figs/N12/n12-trid-images.py", "function": "images_fig", "labels": ["fig:trid-images"], "sha256": "5b2d990fb629b42088a4de7f960ba0ed8192059c8355638064013350a8d9a7b5", "alt": "Two panels. Left: on the line from -3 to 3, three dashed Gaussian bumps, an upward one at 0 and downward ones at 2 and -2, and a solid curve, the sum of all the images, which is zero at x = 1 and x = -1, marked by dotted vertical lines. Right: for t from 0.02 to 1, a solid curve that starts at 1 and falls to about 0.3, and a dashed curve just below it, the lower bound 1 - 2 exp(-1/t)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

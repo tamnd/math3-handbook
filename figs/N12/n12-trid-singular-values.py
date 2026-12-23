@@ -29,9 +29,9 @@ assert np.allclose(SK[:20], EK[:20], rtol=1e-2, atol=0)
 assert math.isclose(float(np.sum(SJ ** 2)), 0.5, rel_tol=2e-3)
 assert math.isclose(float(np.sum(SK ** 2)), 1 / 90, rel_tol=1e-3)
 
-ALT = ("Two log-log panels of singular values against k from 1 to 100. Left: the Volterra operator, a line of "
-       "slope -1 from about 0.64 down to about 0.003, with dots on it. Right: the kernel min(x, y) - xy, a line of "
-       "slope -2 from about 0.1 down to about 0.00001, with dots on it.")
+ALT = ("Two log-log panels of singular values against k from 1 to 100. Left: the Volterra operator, a curve "
+       "from about 0.64 down to about 0.003 whose slope is soon close to -1, with dots on it. Right: the kernel "
+       "min(x, y) - xy, a line of slope -2 from about 0.1 down to about 0.00001, with dots on it.")
 
 
 @figure("n12-trid-singular-values", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)

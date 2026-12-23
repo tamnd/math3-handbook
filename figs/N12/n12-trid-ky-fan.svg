@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.59pt" height="140.7pt" viewBox="0 0 376.59 140.7">
 <!-- figure n12-trid-ky-fan from figs/N12/n12-trid-ky-fan.py, function kyfan; fig:trid-ky-fan -->
-<metadata id="m3-figure">{"name": "n12-trid-ky-fan", "source": "figs/N12/n12-trid-ky-fan.py", "function": "kyfan", "labels": ["fig:trid-ky-fan"], "sha256": "3e59bdd0a9549872ec7dfc20c1867c481b81aaea506cad147653298ccc83002a", "alt": "Two panels. Left: three decreasing sequences of eight dots, the singular values of A, B and A + B. Right: two increasing broken lines over k from 1 to 8; the solid one, for A + B, stays below the dashed one, for the sums of the singular values of A and B."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-ky-fan", "source": "figs/N12/n12-trid-ky-fan.py", "function": "kyfan", "labels": ["fig:trid-ky-fan"], "sha256": "409002ecae70200684e22a2ad5af0feb759e8720b98e30bdc25ab41b45f50837", "alt": "Two panels. Left: three decreasing sequences of eight dots joined by segments, the singular values of A, B and A + B. Right: two increasing broken lines over k from 1 to 8; the solid one, for A + B, stays below the dashed one, for the sums of the singular values of A and B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

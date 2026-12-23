@@ -2,3 +2,5 @@
 '(a)~the trace and its first terms': '(a)~vết và các số hạng đầu'
 '(b)~$\log_{10}$ of the errors': '(b)~$\log_{10}$ của các sai số'
 '$\log_{10} \mathrm{error}$': '$\log_{10} \text{sai số}$'
+alt:
+  n12-trid-opening: "Hai phần. Bên trái: một đường cong giảm, là vết nhiệt của hình vuông với t từ 0.2 đến 1, cùng ba đường cong nét đứt. Số hạng thứ nhất nằm cao hơn nhiều, tổng của hai số hạng nằm dưới đường cong ấy một khoảng 1/4, và tổng của ba số hạng nằm trùng lên đường cong. Bên phải: lôgarit cơ số 10 của ba sai số. Hai lôgarit đầu nằm giữa -1 và 1, còn lôgarit thứ ba giảm từ khoảng -4 tại t = 1 xuống dưới -40 tại t = 0.1."

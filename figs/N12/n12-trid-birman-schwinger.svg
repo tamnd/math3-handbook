@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.71pt" height="141.06pt" viewBox="0 0 381.71 141.06">
 <!-- figure n12-trid-birman-schwinger from figs/N12/n12-trid-birman-schwinger.py, function bs; fig:trid-birman-schwinger -->
-<metadata id="m3-figure">{"name": "n12-trid-birman-schwinger", "source": "figs/N12/n12-trid-birman-schwinger.py", "function": "bs", "labels": ["fig:trid-birman-schwinger"], "sha256": "57d67057d3547421e8615d3ecd04e282309c5e530240296b0c310b20c69b4933", "alt": "Two panels. Left: three decreasing curves against E from 0 to 12, the largest eigenvalue for l = 0 (solid, from about 4.9), the second for l = 0 (solid, from about 0.5) and the largest for l = 1 (dashed, from about 1.2), with a horizontal line at 1; the first solid curve crosses it near E = 6.3, the dashed one near E = 1.1. Right: the same curves against log10 E from -3 to 1.08."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-birman-schwinger", "source": "figs/N12/n12-trid-birman-schwinger.py", "function": "bs", "labels": ["fig:trid-birman-schwinger"], "sha256": "75bfce57795d8c71ea6717c7a7061272e9962356c9e5c7eeab66f537406dd14e", "alt": "Two panels. Left: three decreasing curves against E from 0 to 12, the largest eigenvalue for l = 0 (thick, from about 4.3), the second for l = 0 (thin, from about 0.5) and the largest for l = 1 (dashed, from about 1.2), with a horizontal line at 1; the thick curve crosses it near E = 6.3, the dashed one near E = 1.1. Right: the same curves against log10 E from -3 to 1.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

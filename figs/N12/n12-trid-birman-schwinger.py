@@ -85,8 +85,8 @@ for name, l, j in (("s1", 0, 0), ("s2", 0, 1), ("p1", 1, 0)):
 assert all(b < a for a, b in zip(CURVES["s1"][0], CURVES["s1"][0][1:]))
 
 ALT = ("Two panels. Left: three decreasing curves against E from 0 to 12, the largest eigenvalue for l = 0 "
-       "(solid, from about 4.9), the second for l = 0 (solid, from about 0.5) and the largest for l = 1 (dashed, "
-       "from about 1.2), with a horizontal line at 1; the first solid curve crosses it near E = 6.3, the dashed "
+       "(thick, from about 4.3), the second for l = 0 (thin, from about 0.5) and the largest for l = 1 (dashed, "
+       "from about 1.2), with a horizontal line at 1; the thick curve crosses it near E = 6.3, the dashed "
        "one near E = 1.1. Right: the same curves against log10 E from -3 to 1.08.")
 
 

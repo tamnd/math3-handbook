@@ -1,2 +1,4 @@
 # The labels of figs/N12/n12-trid-karamata.py in Vietnamese.
 '(a)~$N(\lambda)$ for the disk': '(a)~$N(\lambda)$ của hình tròn'
+alt:
+  n12-trid-karamata: "Hai phần. Bên trái: đồ thị bậc thang của N(lambda) với lambda từ 0 đến 400, tăng tới khoảng 90. Nó nằm dưới đường thẳng nét đứt lambda/4 và đi sát đường cong nét chấm lambda/4 - sqrt(lambda)/2. Bên phải: với t từ 0.01 đến 0.2, một đường cong giảm từ khoảng 2.6 xuống khoảng 1.1, một đường nằm ngang nét chấm ở mức pi, và một đường cong nét đứt pi - pi sqrt(pi t) bắt đầu từ pi và luôn nằm dưới đường nét liền."

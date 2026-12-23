@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.86pt" height="139.94pt" viewBox="0 0 381.86 139.94">
 <!-- figure n12-trid-singular-values from figs/N12/n12-trid-singular-values.py, function singular; fig:trid-singular-values -->
-<metadata id="m3-figure">{"name": "n12-trid-singular-values", "source": "figs/N12/n12-trid-singular-values.py", "function": "singular", "labels": ["fig:trid-singular-values"], "sha256": "5fef67d2ba454faa4e6ac714947d4289a4fef80687c43164a98e6e1cc9c20658", "alt": "Two log-log panels of singular values against k from 1 to 100. Left: the Volterra operator, a line of slope -1 from about 0.64 down to about 0.003, with dots on it. Right: the kernel min(x, y) - xy, a line of slope -2 from about 0.1 down to about 0.00001, with dots on it."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-singular-values", "source": "figs/N12/n12-trid-singular-values.py", "function": "singular", "labels": ["fig:trid-singular-values"], "sha256": "da3dfbafda75e8967e563788096d3a11a259ee6edc3b7197cedaac98f93a108e", "alt": "Two log-log panels of singular values against k from 1 to 100. Left: the Volterra operator, a curve from about 0.64 down to about 0.003 whose slope is soon close to -1, with dots on it. Right: the kernel min(x, y) - xy, a line of slope -2 from about 0.1 down to about 0.00001, with dots on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

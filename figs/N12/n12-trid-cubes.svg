@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.49pt" height="137.2pt" viewBox="0 0 250.49 137.2">
 <!-- figure n12-trid-cubes from figs/N12/n12-trid-cubes.py, function cubes; fig:trid-cubes -->
-<metadata id="m3-figure">{"name": "n12-trid-cubes", "source": "figs/N12/n12-trid-cubes.py", "function": "cubes", "labels": ["fig:trid-cubes"], "sha256": "fe2bf1f37f0185bb349a011c2107ba095d7f2707805420090686bb5aeb61d961", "alt": "An ellipse, twice as wide as it is high. At nine points inside it there are small squares centred at the points, each inside the ellipse; the squares near the boundary are small and the one at the centre is large. A dashed curve runs inside the ellipse, close to and parallel to its boundary."}</metadata>
+<metadata id="m3-figure">{"name": "n12-trid-cubes", "source": "figs/N12/n12-trid-cubes.py", "function": "cubes", "labels": ["fig:trid-cubes"], "sha256": "6d59ab073f898caadcf9d3307d0666762ca80cf853b161c866f7620c47b774e0", "alt": "An ellipse, twice as wide as it is high. At nine points inside it there are squares centred at the points, each inside the ellipse; the squares near the boundary are small and the one at the centre is large. A dashed curve runs inside the ellipse, close to and parallel to its boundary."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
