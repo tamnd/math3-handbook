@@ -16,4 +16,4 @@ Chapter 2 finds the product near $e$ from the bracket. Chapter 3 treats subgroup
 
 [@hall2015, Chapters 1 and 3] has the classical groups and their Lie algebras for groups of matrices. [@lee2013, Chapters 7 and 8] treats general Lie groups. [@knapp2023, Chapter I] has semidirect products and real forms. [@broeckertomdieck1985, Sections I.1 to I.3] is a short start that aims at compact groups.
 
-Mathlib has the bracket of the left-invariant fields as `GroupLieAlgebra.bracket_def` [@mathlib2026]. For topological groups it has `Subgroup.isOpen_of_mem_nhds`: a subgroup that is a neighborhood of one of its points is open. Semidirect sums of Lie algebras are in the folder `Algebra/Lie/SemiDirect`.
+Mathlib has the bracket of the left-invariant fields as `GroupLieAlgebra.bracket_def` [@mathlib2026]. For topological groups it has `Subgroup.isOpen_of_mem_nhds`: a subgroup that is a neighborhood of one of its points is open. Semidirect sums of Lie algebras are in the file `Algebra/Lie/SemiDirect.lean`.

@@ -18,7 +18,7 @@ $$ (e, h)(n, e)(e, h)^{-1} = (\alpha_h(n), e) . $$ {#eq:gliea-conjugation}
 Two motions of the plane as pairs $(b, R)$, and their product. A flag at the origin marks the identity. The motion $(b, R)$ turns it by $R$ and then moves its foot to $b$. The product $(b, R)(b', R')$ moves the foot to $b + Rb'$: the second translation is turned by $R$.
 :::
 
-The differentials $a_h = d(\alpha_h)_e$ are automorphisms of the Lie algebra $\mathfrak{n}$ of $N$, and $a_{hh'} = a_h a_{h'}$. So $a \colon H \to GL(\mathfrak{n})$ is a homomorphism of Lie groups. Let $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$.
+The differentials $a_h = d(\alpha_h)_e$ are automorphisms of the Lie algebra $\mathfrak{n}$ of $N$, and $a_{hh'} = a_h a_{h'}$. The map $h \mapsto a_hY$ is smooth: $a_hY$ is the value of the differential of $(h, n) \mapsto \alpha_h(n)$ at the vector $(0, Y)$ over $(h, e)$ (@prop:tgt-global-differential). So $a \colon H \to GL(\mathfrak{n})$ is a homomorphism of Lie groups. Let $\delta = da_e \colon \mathfrak{h} \to \mathfrak{gl}(\mathfrak{n})$.
 
 ::: proposition prop:gliea-semidirect-algebra (The Lie algebra of a semidirect product)
 Each $\delta(A)$ is a [[lie-derivation|derivation]] of $\mathfrak{n}$. The Lie algebra of $N \rtimes H$ is $\mathfrak{n} \oplus \mathfrak{h}$ with the bracket

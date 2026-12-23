@@ -98,7 +98,7 @@ $(x, y, z)$ commutes with $(x', y', z')$ exactly if $xy' = x'y$. This holds for 
 
 The inverse of $(x, y, z)$ is $(-x, -y, -z + xy)$. Then $(x, y, z)(a, b, c)(x, y, z)^{-1}$ is
 $$ (x + a, \, y + b, \, z + c + xb)(-x, -y, -z + xy) = (a, \, b, \, c + xb - ya) . $$
-The last entry is $z + c + xb - z + xy - (x + a)y$. The formula is linear in $(a, b, c)$, so it is also $\operatorname{Ad}(x, y, z)(a, b, c)$ on the Lie algebra $\mathbb{R}^3$. It is $(a, b, c)$ for all $a, b$ exactly if $x = y = 0$, and this is the center. For @eq:gliea-ad take a curve $g(t)$ with $g'(0) = (x, y, z)$. The derivative of $\operatorname{Ad}(g(t))(a, b, c)$ is $(0, 0, xb - ya)$. The bracket with $[x, y] = z$ for the basis vectors gives the same.
+The last entry is $z + c + xb - z + xy - (x + a)y$. The formula is linear in $(a, b, c)$, so it is also $\operatorname{Ad}(x, y, z)(a, b, c)$ on the Lie algebra $\mathbb{R}^3$. It is $(a, b, c)$ for all $a, b$ exactly if $x = y = 0$, and this is the center. For @eq:gliea-ad take a curve $g(t)$ with $g(0) = e$ and $g'(0) = (x, y, z)$. The derivative of $\operatorname{Ad}(g(t))(a, b, c)$ is $(0, 0, xb - ya)$. The bracket with $[x, y] = z$ for the basis vectors gives the same.
 :::
 
 ::: solution exr:gliea-ker-ad
@@ -130,7 +130,7 @@ The Killing form $\kappa$ of $\mathfrak{g}$ is the restriction of $4\operatornam
 
 *Case 1: $\kappa(X, X) > 0$ for some $X \in \mathfrak{g}$.* As a matrix, $X$ has the eigenvalues $\mu, -\mu$ with $8\mu^2 = \kappa(X, X) > 0$. So $\mu$ is real, and a real factor makes $\mu = 1$. Call the result $H$. In a basis of eigenvectors of $\mathbb{C}^2$ it is diagonal, and there $\operatorname{ad} H$ has the eigenvalues $2, 0, -2$ on $\mathfrak{sl}(2, \mathbb{C})$. The matrix of $\operatorname{ad} H$ on $\mathfrak{g}$ is real with the same eigenvalues. So $\mathfrak{g}$ has vectors $E, F \ne 0$ with $[H, E] = 2E$ and $[H, F] = -2F$. By the Jacobi identity $[H, [E, F]] = 0$, so $[E, F] = cH$ with $c$ real. In $\mathfrak{sl}(2, \mathbb{C})$ the vectors $E$ and $F$ are nonzero multiples of the two matrix units, so $c \ne 0$. Replace $F$ by $F/c$. Then $H, E, F$ have the brackets of $\mathfrak{sl}(2, \mathbb{R})$.
 
-*Case 2: $\kappa(X, X) \le 0$ for all $X \in \mathfrak{g}$.* A form that is nondegenerate and not positive anywhere is negative definite. By part 3 of @thm:gliea-ad and @prop:kill-iso, or by @eq:kill-skew, each $\operatorname{ad} X$ is skew-symmetric in an orthonormal basis of $-\kappa$. So $\operatorname{ad}$ is a homomorphism from $\mathfrak{g}$ to $\mathfrak{so}(3)$. Its kernel is the center of $\mathfrak{g}$, which is $0$, because a central vector is in the kernel of $\kappa$. Both algebras have dimension $3$. So $\mathfrak{g} \cong \mathfrak{so}(3)$. The algebra $\mathfrak{su}(2)$ is also in case 2, so $\mathfrak{su}(2) \cong \mathfrak{so}(3) \cong \mathfrak{g}$.
+*Case 2: $\kappa(X, X) \le 0$ for all $X \in \mathfrak{g}$.* A form that is nondegenerate and not positive anywhere is negative definite. By @eq:kill-skew each $\operatorname{ad} X$ is skew-symmetric in an orthonormal basis of $-\kappa$. So $\operatorname{ad}$ is a homomorphism from $\mathfrak{g}$ to $\mathfrak{so}(3)$. Its kernel is the center of $\mathfrak{g}$, which is $0$, because a central vector is in the kernel of $\kappa$. Both algebras have dimension $3$. So $\mathfrak{g} \cong \mathfrak{so}(3)$. The algebra $\mathfrak{su}(2)$ is also in case 2, so $\mathfrak{su}(2) \cong \mathfrak{so}(3) \cong \mathfrak{g}$.
 :::
 
 ::: solution exr:gliea-schur-commuting
@@ -191,7 +191,7 @@ func (f Cubic) Equations() Matrix {
 
 Then `Algebra(3, f.Equations())` is a basis of the Lie algebra.
 
-For $xyz$ the condition is $yz(Xv)_1 + xz(Xv)_2 + xy(Xv)_3 = 0$. The coefficient of $y^2z$ is $X_{12}$, and in the same way all entries off the diagonal are $0$. The coefficient of $xyz$ is the trace. So the dimension is $2$: the diagonal matrices with trace $0$. For $x^3 + y^3 + z^3$ the condition is $\sum_{i,j} v_i^2X_{ij}v_j = 0$. All monomials $v_i^2v_j$ are different, so $X = 0$. The tests of `examples/G12/liealgebra` find $0$ also for $100$ forms with random coefficients from $-9$ to $9$. So most cubic forms in three variables have a discrete group. For quadratic forms the dimension is at least $3$.
+For $xyz$ the condition is $yz(Xv)_1 + xz(Xv)_2 + xy(Xv)_3 = 0$. The coefficient of $y^2z$ is $X_{12}$, and in the same way all entries off the diagonal are $0$. The coefficient of $xyz$ is the trace. So the dimension is $2$: the diagonal matrices with trace $0$. For $x^3 + y^3 + z^3$ the condition is $\sum_{i,j} v_i^2X_{ij}v_j = 0$. All monomials $v_i^2v_j$ are different, so $X = 0$. The null space is $0$ exactly if some $9 \times 9$ minor of the linear system is not $0$. This holds for $x^3 + y^3 + z^3$, so it holds outside the zeros of a polynomial that is not the zero polynomial. So most cubic forms in three variables have a discrete group. The tests of `examples/G12/liealgebra` find $0$ also for $100$ forms with random coefficients from $-9$ to $9$. For quadratic forms the dimension is at least $3$.
 :::
 
 ::: solution exr:gliea-lean

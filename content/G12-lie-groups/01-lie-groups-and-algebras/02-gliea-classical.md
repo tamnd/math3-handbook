@@ -70,13 +70,13 @@ The first one, in one positive and one negative coordinate, lies in $SO(p, q)$ a
 :::
 
 ::: example ex:gliea-dimensions (Four dimensions)
-$SU(3)$ has the dimension $9 - 1 = 8$, $Sp(2)$ has $2 \cdot 5 = 10$, $SO(5)$ has $5 \cdot 4/2 = 10$, and $SO(1, 3)$ has $4 \cdot 3/2 = 6$. The two dimensions $10$ are no accident: Chapter 10 shows that $Sp(2)$ and $SO(5)$ have isomorphic Lie algebras.
+$SU(3)$ has the dimension $9 - 1 = 8$, $Sp(2)$ has $2 \cdot 5 = 10$, $SO(5)$ has $5 \cdot 4/2 = 10$, and $SO(1, 3)$ has $4 \cdot 3/2 = 6$. The two dimensions $10$ are no accident: Chapter 4 shows that $Sp(2)$ and $SO(5)$ have isomorphic Lie algebras.
 :::
 
 @fig:gliea-classical arranges the groups by the field and the form.
 
 ::: figure fig:gliea-classical {fig=g12-gliea-classical width=1.0}
-The groups of a form, with their real dimensions. Each row is a field and each column a kind of form. The compact groups are shaded, and here they are the cases with a positive definite form. Over $\mathbb{H}$ only the Hermitian column is filled, since the text uses no other form there.
+The groups of a form, with their real dimensions. Each row is a field and each column a kind of form, and $m = p + q$. The compact groups are shaded. The groups $O(p, q)$ and $U(p, q)$ are drawn for $pq > 0$, where they are not compact. Over $\mathbb{H}$ only the Hermitian column is filled, since the text uses no other form there.
 :::
 
 ::: check chk:gliea-classical
