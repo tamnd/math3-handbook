@@ -29,6 +29,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From D4 Chapter 12 you need the definition of a [[sunflower]] (@def:kkc-sunflower) and the bound of Erdős and Rado (@thm:kkc-erdos-rado). @sec:sunf-spread uses spread families (@def:kkc-spread) and the bound for thresholds (@cor:kkc-fknp) from the same chapter. We recall both there. From Chapter 6 you need the notation $[n]$, $\mathcal{P}([n])$ and $\binom{[n]}{k}$, and @thm:sset-ahlswede-khachatrian for a comparison. From P1 you need Jensen's inequality (@thm:jensen). Everything about entropy is explained in @sec:sunf-entropy.
+From D4 Chapter 12 you need the definition of a [[sunflower]] (@def:kkc-sunflower) and the bound of Erdős and Rado (@thm:kkc-erdos-rado). @sec:sunf-spread uses spread families (@def:kkc-spread) and the bound for thresholds (@cor:kkc-fknp) from the same chapter. We recall both there. From Chapter 6 you need the notation $[n]$, $\mathcal{P}([n])$ and $\binom{[n]}{k}$, and @thm:sset-ahlswede-khachatrian for a comparison. Entropy is explained in @sec:sunf-entropy.
 
 All sets that are members of a family are finite. A family has no repeated members. The function $\log$ is the natural logarithm, and $\log_2$ is the logarithm to the base 2.

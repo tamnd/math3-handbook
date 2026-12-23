@@ -186,7 +186,6 @@ func Crossings(r, limit int) []int {
 
 // Closure returns all unions of one or more of the given sets.
 func Closure(gen []Set) []Set {
-	// region closure
 	in := map[Set]bool{}
 	var fam []Set
 	for _, g := range gen {
@@ -200,7 +199,6 @@ func Closure(gen []Set) []Set {
 			}
 		}
 	}
-	// endregion
 	return fam
 }
 

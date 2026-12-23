@@ -45,6 +45,13 @@ func TestProduct(t *testing.T) {
 	if Has(triangles, 3) || Has(ten, 3) || Has(twenty, 3) || len(twenty) != 20 {
 		t.Fatal("a factor holds a sunflower")
 	}
+	for i, a := range ten { // every two triples meet, so two copies have no new sunflowers
+		for _, b := range ten[:i] {
+			if a&b == 0 {
+				t.Error("two disjoint triples")
+			}
+		}
+	}
 	for _, c := range []struct {
 		fam  []Set
 		w, m int
@@ -94,7 +101,7 @@ func TestFind(t *testing.T) {
 
 func TestCrossings(t *testing.T) {
 	for r, want := range map[int][]int{2: {1909, 2048, 2083}, 3: {1431}, 10: {963, 1024, 1059}} {
-		if got := Crossings(r, 3000); !slices.Equal(got, want) {
+		if got := Crossings(r, 4096); !slices.Equal(got, want) {
 			t.Errorf("r=%d: %v", r, got)
 		}
 	}
