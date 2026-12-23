@@ -8,5 +8,5 @@
 'no': 'không'
 '$\text{smooth}$': '$\text{trơn}$'
 '$\text{singular at } (0, 0)$': '$\text{kỳ dị tại } (0, 0)$'
-'$(x - s)^p = 0,\ \text{not reduced}$': '$(x - s)^p = 0,\ \text{không thu gọn}$'
+'$(x - s)^p = 0,\ \text{not reduced}$': '$(x - s)^p = 0,\ \text{không rút gọn}$'
 '$y^2 = (x - s)^p,\ \text{singular}$': '$y^2 = (x - s)^p,\ \text{kỳ dị}$'
