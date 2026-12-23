@@ -1,0 +1,5 @@
+title: Haar measure
+budget: 28
+concepts: [left-haar-measure, modular-function, unimodular-group, weil-integration-formula, compact-lie-algebra]
+figures: [g12-lhaa-opening, g12-lhaa-axb, g12-lhaa-modular, g12-lhaa-euler, g12-lhaa-exp, g12-lhaa-fibres, g12-lhaa-lines, g12-lhaa-average, g12-lhaa-random]
+sources: [crofton1868, hurwitz1897, weyl1925, haar1933, weil1940, weingarten1978, stewart1980, broeckertomdieck1985, diaconisshahshahani1987, collinssniady2006, duistermaatkolk2000, lee2013, knapp2023, mathlib2026]
