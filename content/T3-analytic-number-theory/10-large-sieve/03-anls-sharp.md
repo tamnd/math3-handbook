@@ -8,7 +8,7 @@ The formula on the right holds for $\theta \notin \mathbb Z$: multiply by $e(\fr
 
 ## Forms with a difference below
 
-Hilbert studied the form $\sum_{r \ne s} \frac{u_r \overline{u_s}}{r - s}$. The absolute values of the terms do not help: for $u_r = 1$ and $1 \le r \le R$ they have a sum of about $2R \log R$. But the sign changes with $r - s$, and the whole sum is at most $\pi \sum |u_r|^2$ in absolute value (@exr:anls-hilbert-classical). @fig:anls-hilbert shows the matrix for other points. Montgomery and Vaughan extended the bound to all well-spaced points [@montgomeryvaughan1974].
+Hilbert studied the form $\sum_{r \ne s} \frac{u_r \overline{u_s}}{r - s}$. For $u_r = 1$ the absolute values of the terms have a sum of about $2R \log R$. But the signs change, and the whole sum is at most $\pi \sum |u_r|^2$ in absolute value (@exr:anls-hilbert-classical). @fig:anls-hilbert shows the matrix for other points. Montgomery and Vaughan extended the bound to all well-spaced points [@montgomeryvaughan1974].
 
 ::: figure fig:anls-hilbert {fig=t3-anls-hilbert width=0.72}
 The matrix $\frac1{\lambda_r - \lambda_s}$ for twelve points $\lambda_1 < \dots < \lambda_{12}$ with distances of at least 1. The area of a square is the size of the entry. Filled squares are positive and hollow squares are negative.
@@ -23,7 +23,7 @@ $$ \Big| \sum_{r \ne s} \frac{u_r \overline{u_s}}{\lambda_r - \lambda_s} \Big| \
 $$ \Big| \sum_{r \ne s} \frac{u_r \overline{u_s}}{\lambda_r - \lambda_s} \Big| \le 2\pi \sum_r \frac{|u_r|^2}{\delta_r} . $$ {#eq:anls-hilbert-weighted}
 :::
 
-Both parts are the **generalized Hilbert inequality**. In part 2 a point in a thin region pays much and a point in an empty region pays little. The constant $\pi$ in part 1 is the best possible. In part 2 we prove $2\pi$. Montgomery and Vaughan prove $\frac{3\pi}2$ there [@montgomeryvaughan1974], and we do not need it.
+Both parts are the **generalized Hilbert inequality**. In part 2 we prove the constant $2\pi$. Montgomery and Vaughan prove $\frac{3\pi}2$ there [@montgomeryvaughan1974], and we do not need it.
 
 ::: proof
 In part 1 put $\delta_r = \delta$ for all $r$. We treat both parts together and write $u_r = \sqrt{\delta_r} \, v_r$. The claim is that
@@ -35,13 +35,9 @@ $$ \sum_{r \ne s} \frac{u_r}{\lambda_r - \lambda_s} = -i\nu \, \frac{u_s}{\delta
 
 *The square of $\nu$.* From $\nu^2 = \sum_s |\nu v_s|^2$ and @eq:anls-eigenvector we get
 $$ \nu^2 = \sum_s \delta_s \Big| \sum_{r \ne s} \frac{u_r}{\lambda_r - \lambda_s} \Big|^2 = \sum_s \delta_s \sum_{r, t \ne s} \frac{u_r \overline{u_t}}{(\lambda_r - \lambda_s)(\lambda_t - \lambda_s)} . $$
-For $r \ne t$ we use the identity
-$$ \frac1{(\lambda_r - \lambda_s)(\lambda_t - \lambda_s)} = \frac1{\lambda_r - \lambda_t} \Big( \frac1{\lambda_t - \lambda_s} - \frac1{\lambda_r - \lambda_s} \Big) . $$
-Let $B_r = \sum_{s \ne r} \frac{\delta_s}{\lambda_r - \lambda_s}$. The sum over all $s$ other than $r$ and $t$ is
+For $r \ne t$ the last fraction is $\frac1{\lambda_r - \lambda_t} \big( \frac1{\lambda_t - \lambda_s} - \frac1{\lambda_r - \lambda_s} \big)$. Let $B_r = \sum_{s \ne r} \frac{\delta_s}{\lambda_r - \lambda_s}$. The sum over all $s$ other than $r$ and $t$ is
 $$ \sum_{s \ne r, t} \delta_s \Big( \frac1{\lambda_t - \lambda_s} - \frac1{\lambda_r - \lambda_s} \Big) = B_t - B_r + \frac{\delta_r + \delta_t}{\lambda_r - \lambda_t} . $$
-The parts with $B_t$ and $B_r$ cancel. Indeed, by @eq:anls-eigenvector,
-$$ \sum_t B_t \overline{u_t} \sum_{r \ne t} \frac{u_r}{\lambda_r - \lambda_t} = -i\nu \sum_t \frac{B_t |u_t|^2}{\delta_t} , \qquad -\sum_r B_r u_r \sum_{t \ne r} \frac{\overline{u_t}}{\lambda_r - \lambda_t} = i\nu \sum_r \frac{B_r |u_r|^2}{\delta_r} . $$
-There remains
+In the part with $B_t$ we sum over $r$ first. By @eq:anls-eigenvector it is $-i\nu \sum_t B_t |u_t|^2/\delta_t$. In the part with $B_r$ we sum over $t$ first, and the conjugate of @eq:anls-eigenvector gives the same number with the other sign. So the two parts cancel. There remains
 $$ \nu^2 = \sum_r |u_r|^2 \sum_{s \ne r} \frac{\delta_s}{(\lambda_r - \lambda_s)^2} + \sum_{r \ne t} u_r \overline{u_t} \, \frac{\delta_r + \delta_t}{(\lambda_r - \lambda_t)^2} . $$ {#eq:anls-nu}
 
 *Part 1.* Here all $\delta_r$ are $\delta$. With $|u_r u_t| \le \frac12(|u_r|^2 + |u_t|^2)$ the second sum in @eq:anls-nu is at most twice the first. On each side of $\lambda_r$ the $k$-th neighbour has a distance of at least $k\delta$, so
@@ -81,7 +77,7 @@ $$ \sum_{n = M + 1}^{M + N} \Big| \sum_r b_r e(n\alpha_r) \Big|^2 \le N \sum_r |
 Now @lem:anls-duality gives the claim.
 :::
 
-The constant $N + \frac1\delta - 1$ is also true. It follows from the theorem by a short trick (@exr:anls-minus-one). For some points it is the best one. Take the $R$ points $\frac rR$, so $\delta = \frac1R$, and $N = kR + 1$. Then the best constant is $(k + 1)R = N + \frac1\delta - 1$ (@exr:anls-random-points). For the $N$ points $\frac rN$ the best constant is only $N$ (@chk:anls-opening). In general it is never below $N$ (@exr:anls-lower).
+The constant $N + \frac1\delta - 1$ is also true. It follows from the theorem by a short trick (@exr:anls-minus-one). For the points $\frac rR$ and $N = kR + 1$ it is the best one (@exr:anls-random-points). For the $N$ points $\frac rN$ the best constant is only $N$ (@chk:anls-opening), and it is never smaller (@exr:anls-lower).
 
 ## Fractions with bounded denominators
 
@@ -94,7 +90,7 @@ $$ \sum_{q \le Q} {\sum_{a \bmod q}}^{\!\!*} \, \Big| S\Big(\frac aq\Big) \Big|^
 For $Q = 1$ there is one point, and @eq:anls-trivial is enough. Let $Q \ge 2$, and let $\frac aq$ and $\frac{a'}{q'}$ be two different points. For an integer $k$ the number $\frac aq - \frac{a'}{q'} - k$ is not 0, and it is a multiple of $\frac1{qq'}$. If $q \ne q'$, then $qq' \le Q(Q - 1)$. If $q = q'$, then it is a multiple of $\frac1q$, and $q \le Q(Q - 1)$. So the points have the distance $\delta = \frac1{Q(Q - 1)}$, and @thm:anls-additive gives the constant $N + Q(Q - 1)$.
 :::
 
-The number of points is $\sum_{q \le Q} \varphi(q)$, which is about $\frac3{\pi^2} Q^2 = 0.304 Q^2$. For $Q = 10$ it is 32, and the least distance is $\frac1{90}$. So for $N = 100$ the corollary gives 200, and @thm:anls-additive with the improvement by 1 gives $100 + 90 - 1 = 189$.
+For $Q = 10$ there are 32 points, and the least distance is $\frac1{90}$. So for $N = 100$ the corollary gives 200, and @thm:anls-additive with the improvement by 1 gives $100 + 90 - 1 = 189$.
 
 ::: check chk:anls-sharp
 1. Write part 1 of @thm:anls-hilbert for $R = 2$. For which $u_1, u_2$ is the left side largest, and what is the best constant then?

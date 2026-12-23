@@ -2,17 +2,17 @@
 title: A bilinear form with a maximum
 ---
 
-Chapter 11 needs sums over products $mn$, with a condition $mn \le u$ and with the worst $u$ for each character. The condition ties $m$ and $n$ together. We show that this costs only a logarithm.
+Chapter 11 needs sums over products $mn$ with a condition $mn \le u$, and with the worst $u$ for each character. We show that the condition costs only a logarithm.
 
 ## Without the condition
 
 Let $a_1, \dots, a_M$ and $b_1, \dots, b_N$ be complex numbers, and put $A^2 = \sum_m |a_m|^2$ and $B^2 = \sum_n |b_n|^2$ with $A, B \ge 0$. Since $\chi(mn) = \chi(m) \chi(n)$, a sum over all pairs is a product. By the inequality of Cauchy and Schwarz and two uses of @thm:anls-multiplicative
 $$ \sum_{q \le Q} \frac q{\varphi(q)} {\sum_{\chi \bmod q}}^{\!\!*} \, \Big| \sum_{m \le M} \sum_{n \le N} a_m b_n \chi(mn) \Big| \le \sqrt{M + Q^2} \, \sqrt{N + Q^2} \, A B . $$ {#eq:anls-product}
-For $M$ and $N$ near $Q^2$ this is about $Q^2 A B$. The trivial bound is about $Q^2 \sqrt{MN} \, A B$. So each of the two variables saves a square root, and this is why a sum over products is so useful.
+For $M$ and $N$ near $Q^2$ this is about $Q^2 A B$. The trivial bound is about $Q^2 \sqrt{MN} \, A B$. So each of the two variables saves a square root.
 
 ## Separating the variables
 
-We write the condition $mn \le u$ as an integral of a product. The integral of Dirichlet does this (@prop:res-dirichlet-integral).
+The integral of Dirichlet writes the condition $mn \le u$ as an integral of a product (@prop:res-dirichlet-integral).
 
 ::: lemma lem:anls-separation
 Let $T > 0$, $\beta > 0$ and let $\alpha \ne \pm\beta$ be real. Put $\kappa = 1$ if $|\alpha| < \beta$ and $\kappa = 0$ if $|\alpha| > \beta$. Then
@@ -51,7 +51,7 @@ $$ 2 \int_0^1 \ell \, dt + 2 \int_1^T \frac{dt}t = 2\ell + 3 \log(MN) \le 5\ell 
 There are at most $\varphi(q)$ primitive characters modulo $q$, so the terms $8AB$ add up to at most $8AB \sum_{q \le Q} q \le 8Q^2 AB$. This is at most $8 \sqrt{M + Q^2} \sqrt{N + Q^2} \, AB$, and $8 \le 12\ell$. Together we may take $C = \frac5\pi + 12 < 14$.
 :::
 
-The constant 14 is not important. The logarithm is: it comes from the integral of $\frac1{|t|}$, and Chapter 11 loses it once. As a test take random signs $a_m$ and $b_n$ with $M = 30$, $N = 50$ and $Q = 10$. The sum in @eq:anls-product is 392.9, and with the maximum it is 610.2. The right side of @eq:anls-product is $\sqrt{130 \cdot 150 \cdot 30 \cdot 50} = 5408.3$.
+The logarithm comes from the integral of $\frac1{|t|}$. As a test take random signs $a_m$ and $b_n$ with $M = 30$, $N = 50$ and $Q = 10$. The sum in @eq:anls-product is 392.9, and with the maximum it is 610.2. The right side of @eq:anls-product is $\sqrt{130 \cdot 150 \cdot 30 \cdot 50} = 5408.3$.
 
 ::: check chk:anls-bilinear
 1. The maximum over $u$ could stand outside the sum over $\chi$. Which of the two statements is stronger?

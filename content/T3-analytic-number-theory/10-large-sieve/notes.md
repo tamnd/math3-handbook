@@ -10,10 +10,10 @@ V. Brun used the sieve of Eratosthenes for twin primes in 1915 [@brun1915]. E. C
 
 ## Where it goes
 
-Chapter 11 uses @thm:anls-bilinear and @thm:anls-brun-titchmarsh for the theorem of Bombieri and Vinogradov. Chapter 12 uses mean values for the zeros of $\zeta(s)$. T9 begins with the sieves of Section 10.10.
+Chapter 11 uses @thm:anls-bilinear and @thm:anls-brun-titchmarsh for the theorem of Bombieri and Vinogradov. Chapter 12 uses mean values for the zeros of $\zeta(s)$.
 
 ## Other books
 
 [@montgomery1978] is a survey of the inequality, its proofs and its constants. [@davenport2000, Chapter 27] is short and close to Sections 10.2 to 10.5. [@iwanieckowalski2004, Chapter 7] has the general principle and many other families in place of the characters.
 
-Mathlib [@mathlib2026] has the adjoint of a linear map, `ContinuousLinearMap.adjoint`, with the same norm. This is @lem:anls-duality in general. It also has the main definitions of Selberg's sieve, for example `SelbergSieve`. We did not find the large sieve inequality there. A Lean module for this chapter would be `Math3/T3/Ch10LargeSieve.lean`. New in it would be @thm:anls-additive and @thm:anls-brun-titchmarsh.
+Mathlib [@mathlib2026] has the adjoint of a linear map, `ContinuousLinearMap.adjoint`, with the same norm. This is @lem:anls-duality in general. It also has Selberg's sieve, as `SelbergSieve`. We did not find the large sieve inequality there. A Lean module for this chapter would be `Math3/T3/Ch10LargeSieve.lean`. New in it would be @thm:anls-additive and @thm:anls-brun-titchmarsh.

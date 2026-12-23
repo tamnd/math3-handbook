@@ -2,13 +2,11 @@
 title: The sieve
 ---
 
-We know that many sums $S(\frac aq)$ cannot all be large. Now we show that they are large if the integers $n$ with $a_n \ne 0$ avoid some classes.
+The sums $S(\frac aq)$ cannot all be large. Now we show that they are large if the integers $n$ with $a_n \ne 0$ avoid some classes.
 
 ## One prime
 
-Suppose that no $n$ with $a_n \ne 0$ is divisible by 3. Let $A_1$ and $A_2$ be the sums of the $a_n$ over the classes 1 and 2 modulo 3. Then $S(0) = A_1 + A_2$, and with $\omega = e(\frac13)$
-$$ |S(\tfrac13)|^2 + |S(\tfrac23)|^2 = |\omega A_1 + \omega^2 A_2|^2 + |\omega^2 A_1 + \omega A_2|^2 = 3\big(|A_1|^2 + |A_2|^2\big) - |A_1 + A_2|^2 . $$
-Since $|A_1|^2 + |A_2|^2 \ge \frac12 |A_1 + A_2|^2$, this is at least $\frac12 |S(0)|^2$. The general statement has the same proof.
+Suppose that no $n$ with $a_n \ne 0$ is divisible by 3. Let $A_1$ and $A_2$ be the sums of the $a_n$ over the classes 1 and 2 modulo 3. Then $|S(\frac13)|^2 + |S(\frac23)|^2 = 3(|A_1|^2 + |A_2|^2) - |A_1 + A_2|^2$. This is at least $\frac12 |A_1 + A_2|^2 = \frac12 |S(0)|^2$. In general we have the following.
 
 ::: lemma lem:anls-classes
 Let $q$ be a squarefree integer. For each prime $p \mid q$ let $\nu(p) < p$ be a number such that $a_n = 0$ for all $n$ in at least $\nu(p)$ classes modulo $p$. Then
@@ -36,23 +34,21 @@ $$ Z^2 L \le \sum_{q \le Q} {\sum_{a \bmod q}}^{\!\!*} \, \Big| S\Big(\frac aq\B
 For $Z > 0$ divide by $ZL$. The term $q = 1$ shows that $L \ge 1$.
 :::
 
-The theorem does not ask which classes are missing. Only their number counts. A larger $Q$ makes $L$ larger, but it also makes $Q^2$ larger, and a good choice is a little below $\sqrt N$. @fig:anls-sieve shows a small case. The interval has 105 integers. We remove the class 0 modulo 3, 5 and 7, and 48 integers stay. With $Q = 7$ we have $L = 1 + \frac12 + \frac14 + \frac16 = \frac{23}{12}$, and the bound is $154 \cdot \frac{12}{23} = 80.3$.
+Only the number of the missing classes counts. A larger $Q$ makes both $L$ and $Q^2$ larger, and a good choice is a little below $\sqrt N$. @fig:anls-sieve shows a small case. The interval has 105 integers. We remove the class 0 modulo 3, 5 and 7, and 48 integers stay. With $Q = 7$ we have $L = 1 + \frac12 + \frac14 + \frac16 = \frac{23}{12}$, and the bound is $154 \cdot \frac{12}{23} = 80.3$.
 
 ::: figure fig:anls-sieve {fig=t3-anls-sieve width=0.9}
 The integers from 1 to 105 in rows of 15. A cell with a mark is removed: a line for a multiple of 3, a cross for another multiple of 5, a ring for another multiple of 7. The 48 filled cells stay.
 :::
 
 ::: example ex:anls-squares (Half of the classes)
-Suppose that $\mathcal Z$ misses at least $\frac{p - 1}2$ classes modulo each odd prime $p \le \sqrt N$. The squares have this property. Here $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ is near 1, so $L$ is about as large as $Q$. In detail, let $f(q)$ be the product of $\frac{p - 1}{p + 1}$ over $p \mid q$ if $q$ is odd and squarefree, and $f(q) = 0$ otherwise. Then $f = 1 * g$ with a multiplicative $g$. For odd $p$ it has $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, and then only zeros. Also $g(2) = -1$ and $g(2^k) = 0$ for $k \ge 2$. So $\sum \frac{|g(n)|}n$ converges, and @thm:ands-mean-value gives $L \sim cQ$ with
-$$ c = \frac12 \prod_{p > 2} \Big(1 - \frac1p\Big) \Big(1 + \frac{p - 1}{p(p + 1)}\Big) = 0.307 \dots $$
-With $Q = \lfloor \sqrt N \rfloor$ the theorem gives $Z = O(\sqrt N)$. The constant is absolute, and the squares show that the order $\sqrt N$ is right. For the squares up to $10^4$ the best $Q$ is 113, and the bound is 627.6. The true number is 100.
+Suppose that $\mathcal Z$ misses at least $\frac{p - 1}2$ classes modulo each odd prime $p \le \sqrt N$. The squares have this property. Here $\frac{\nu(p)}{p - \nu(p)} = \frac{p - 1}{p + 1}$ is near 1, so $L$ is about as large as $Q$. In detail, let $f(q)$ be the product of $\frac{p - 1}{p + 1}$ over $p \mid q$ if $q$ is odd and squarefree, and $f(q) = 0$ otherwise. Then $f = 1 * g$ with a multiplicative $g$. For odd $p$ it has $g(p) = -\frac2{p + 1}$, $g(p^2) = -\frac{p - 1}{p + 1}$, and then only zeros. Also $g(2) = -1$ and $g(2^k) = 0$ for $k \ge 2$. So $\sum \frac{|g(n)|}n$ converges, and @thm:ands-mean-value gives $L \sim cQ$, where $c = \frac12 \prod_{p > 2} \big(1 - \frac1p\big) \big(1 + \frac{p - 1}{p(p + 1)}\big) = 0.307\dots$ With $Q = \lfloor \sqrt N \rfloor$ the theorem gives $Z = O(\sqrt N)$. The squares show that the order $\sqrt N$ is right. For the squares up to $10^4$ the best $Q$ is 113, and the bound is 627.6. The true number is 100.
 :::
 
 ## Primes in an interval
 
-Let $x \ge 0$ and $y > 0$. How many primes can there be in $(x, x + y]$? If $x$ is much larger than $y$, then the prime number theorem says nothing about this interval. The sieve does. A prime $p' > Q$ misses the class 0 modulo each $p \le Q$, so $\nu(p) = 1$, and
+Let $x \ge 0$ and $y > 0$. How many primes can there be in $(x, x + y]$? For $x$ much larger than $y$ the prime number theorem does not answer this. A prime $p' > Q$ misses the class 0 modulo each $p \le Q$, so $\nu(p) = 1$, and
 $$ L = \sum_{q \le Q} \frac{\mu(q)^2}{\varphi(q)} . $$
-For $Q = 7$ this is $1 + 1 + \frac12 + \frac14 + \frac12 + \frac16 = 3.417$. So an interval of length 1000 beyond 7 has at most $\frac{1049}{3.417} = 307$ primes. The next theorem does this in general, and also for the primes in a class. We write $\pi(x; q, a)$ for the number of primes $p \le x$ with $p \equiv a \pmod q$.
+For $Q = 7$ this is $1 + 1 + \frac12 + \frac14 + \frac12 + \frac16 = 3.417$. So an interval of length 1000 beyond 7 has at most $\frac{1049}{3.417} = 307$ primes. We write $\pi(x; q, a)$ for the number of primes $p \le x$ with $p \equiv a \pmod q$.
 
 ::: theorem thm:anls-brun-titchmarsh (Brun-Titchmarsh inequality)
 There is an absolute constant $C$ such that for all integers $q \ge 1$ and $a$ with $\gcd(a, q) = 1$, all real $x \ge 0$ and all $y \ge 3q$
@@ -60,7 +56,7 @@ $$ \pi(x + y; q, a) - \pi(x; q, a) \le \frac{2y}{\varphi(q) \log(y/q)} \Big(1 + 
 For all $y > q$ the left side is $O\big(\frac y{\varphi(q) \log(y/q)}\big)$ with an absolute constant.
 :::
 
-This is the **Brun-Titchmarsh inequality**. The factor in brackets is $1 + o(1)$ for $\frac yq \to \infty$, uniformly in $x$, $a$ and $q$.
+This is the **Brun-Titchmarsh inequality**. The factor in brackets is $1 + o(1)$ for $\frac yq \to \infty$, uniformly in $x$, $a$, $q$.
 
 ::: proof
 Put $w = \frac yq$. The integers $n \equiv a \pmod q$ in $(x, x + y]$ are the $n = a + qm$ for $m$ in an interval with at most $w + 1$ integers. Let $Q \ge 2$ be an integer, and let $\mathcal Z$ be the set of those $m$ for which $a + qm$ is a prime greater than $Q$. If $p \le Q$ is a prime with $p \nmid q$, then $\mathcal Z$ misses the class of $m$ with $a + qm \equiv 0 \pmod p$. We take $\nu(p) = 1$ for these $p$ and $\nu(p) = 0$ for $p \mid q$. There are at most $Q$ primes up to $Q$, so @thm:anls-sieve gives
@@ -77,7 +73,7 @@ $$ \frac q{\varphi(q)} \cdot \frac{w + 1 + w/\log w}{\log Q} = \frac q{\varphi(q
 and $Q \le \sqrt w$ goes into the error term. Since $qw = y$, this is the claim. For $w$ in a bounded range the left side is at most $w + 1 \le 2w$. For $3 \le w$ the claim holds then with a large $C$, because $\varphi(q) \le q$ and $\log\log w \ge \log\log 3 > 0$. For $1 < w \le 3$ we have $\frac y{\varphi(q) \log w} \ge \frac w{\log 3}$, which gives the last statement.
 :::
 
-Montgomery and Vaughan removed the error term: the left side is less than $\frac{2y}{\varphi(q) \log(y/q)}$ for all $y > q$ [@montgomeryvaughan1973]. We quote this and do not use it. The range of $q$ is the strength of the theorem. It holds for $q = y^{0.9}$, where the theorems on primes in progressions of earlier chapters say nothing.
+Montgomery and Vaughan removed the error term: the left side is less than $\frac{2y}{\varphi(q) \log(y/q)}$ for all $y > q$ [@montgomeryvaughan1973]. We quote this and do not use it. The theorem holds even for $q = y^{0.9}$, where the earlier chapters say nothing about primes in a class.
 
 The table takes $q = 1$. The second column is the least value of $\frac{y + Q^2}L$ over $Q$, and it bounds the primes in $(x, x + y]$ for all $x \ge Q$. The last column is the largest true number for $10^6 \le x \le 1.1 \cdot 10^6$.
 
@@ -88,7 +84,7 @@ The table takes $q = 1$. The second column is the least value of $\frac{y + Q^2}
 | $10^4$ | 2281.5 | 35 | 2171.5 | 753 |
 | $10^5$ | 18474.5 | 87 | 17371.8 | 7252 |
 
-In the interval $(10^6, 10^6 + 1000]$ there are 75 primes. The bound is four times as large. One factor 2 comes from the size of $x$: near $10^6$ the density is $\frac1{\log 10^6}$ and not $\frac1{\log 1000}$. The other factor 2 is the loss of the sieve. @fig:anls-brun-titchmarsh shows the same comparison for all lengths up to 2000.
+In the interval $(10^6, 10^6 + 1000]$ there are 75 primes. The bound is four times as large. One factor 2 comes from the size of $x$, since $\log 10^6 = 2 \log 1000$. The other one is the loss of the sieve. @fig:anls-brun-titchmarsh shows all lengths up to 2000.
 
 ::: figure fig:anls-brun-titchmarsh {fig=t3-anls-brun-titchmarsh width=0.85}
 Primes in intervals of length $y$. Solid: $2y/\log y$. Dashed: the largest number of primes in $(x, x + y]$ for $10^6 \le x \le 1.1 \cdot 10^6$. Dotted: the number of primes up to $y$, which is the case $x = 0$.
@@ -108,18 +104,9 @@ $$ \sum_{n \le Q} \frac{\tau(n)}n \le \sum_{j \ge 0} \frac{j + 1}{2^j} \sum_{\su
 The left side is $\sum_{ab \le Q} \frac1{ab} \ge \big(\sum_{a \le \sqrt Q} \frac1a\big)^2 \ge \frac14 \log^2 Q$. So $L \ge \frac1{16} \log^2 Q$. Since $x \ge 16$, we have $Q \ge \frac12 \sqrt x \ge x^{1/4}$ and $L \ge \frac1{256} \log^2 x$. By @thm:anls-sieve the number of twin primes is at most $\sqrt x + \frac{2x}L = O\big(\frac x{\log^2 x}\big)$.
 :::
 
-Partial summation shows that the sum of $\frac1p$ over all $p$ with $p + 2$ prime converges. For all primes the sum diverges. So the twin primes are a thin part of the primes. We do not know if there are infinitely many of them.
-
-The third column of the table is the least value of $\frac{x + Q^2}L + \pi(Q)$, a proved bound up to rounding. The last column is $\frac{2C_2 x}{\log^2 x}$ with $C_2 = \prod_{p > 2} \big(1 - \frac1{(p - 1)^2}\big) = 0.66016$. The conjecture of Hardy and Littlewood says that the true number is asymptotic to it.
-
-| $x$ | Twin primes $p \le x$ | Sieve bound | Conjecture |
-| --- | --- | --- | --- |
-| $10^4$ | 205 | 790.5 | 155.6 |
-| $10^5$ | 1224 | 5662.2 | 996.1 |
-| $10^6$ | 8169 | 41868.0 | 6917.5 |
+Partial summation shows that the sum of $\frac1p$ over all $p$ with $p + 2$ prime converges. For all primes it diverges. We do not know if there are infinitely many of them.
 
 ::: check chk:anls-sieve
 1. A set of integers in an interval of length $N$ misses one class modulo 2, 3 and 5. What does @thm:anls-sieve give for $Q = 6$?
-2. What does @thm:anls-sieve say for $Q = 1$?
-3. In the proof of @thm:anls-brun-titchmarsh, why is $\nu(p) = 0$ for $p \mid q$?
+2. In the proof of @thm:anls-brun-titchmarsh, why is $\nu(p) = 0$ for $p \mid q$?
 :::

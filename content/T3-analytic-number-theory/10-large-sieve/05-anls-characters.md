@@ -24,24 +24,14 @@ In the middle we added the terms of the other characters, which are not negative
 :::
 
 ::: example
-Take $Q = 3$ and $1 \le n \le 3$. The primitive characters are 1 and $\chi_3$, with $\chi_3(1) = 1$, $\chi_3(2) = -1$ and $\chi_3(3) = 0$. The theorem says
-$$ |a_1 + a_2 + a_3|^2 + \tfrac32 |a_1 - a_2|^2 \le 12 \big(|a_1|^2 + |a_2|^2 + |a_3|^2\big) . $$
-For $a_1 = a_2 = a_3 = 1$ the left side is 9, and for $a_1 = 1$, $a_2 = -1$, $a_3 = 0$ it is 6. The right sides are 36 and 24.
+Take $Q = 3$, $N = 3$ and $a_n = 1$. The primitive characters are 1 and $\chi_3$, with $\sum \chi_3(n) = 1 - 1 + 0 = 0$. The left side is $3^2 = 9$. For $a_1 = 1$, $a_2 = -1$, $a_3 = 0$ it is $\frac32 \cdot 2^2 = 6$. The right sides are 36 and 24.
 :::
 
 ## What the inequality says
 
-There are about a constant times $Q^2$ primitive characters with moduli up to $Q$. The sum over $q$ therefore has about $Q^2$ squares. If $N \le Q^2$, then the theorem says that the mean of $\big|\sum a_n \chi(n)\big|^2$ is at most a constant times $\sum |a_n|^2$. This is the size of a sum with random signs. For a single character we can prove much less.
+There are about a constant times $Q^2$ primitive characters with moduli up to $Q$. If $N \le Q^2$, then the theorem says that the mean of $\big|\sum a_n \chi(n)\big|^2$ is at most a constant times $\sum |a_n|^2$. This is the size of a sum with random signs. For $a_n = \Lambda(n)$ and one character only the generalized Riemann hypothesis gives such a bound. For $Q$ much smaller than $\sqrt N$ the theorem is too weak for primes, and Chapter 11 needs the bilinear form of Section 10.8.
 
-Here is the case of primes. Let $a_n = \Lambda(n)$ for $n \le x$, and let $\psi(x, \chi) = \sum_{n \le x} \Lambda(n) \chi(n)$. Since $\sum_{n \le x} \Lambda(n)^2 \le \log x \sum_{n \le x} \Lambda(n) = O(x \log x)$, the theorem gives for $Q \ge \sqrt x$
-$$ \sum_{q \le Q} \frac q{\varphi(q)} {\sum_{\chi \bmod q}}^{\!\!*} \, |\psi(x, \chi)|^2 = O(Q^2 x \log x) $$
-with an absolute constant. So for most characters $\psi(x, \chi)$ has at most the size $\sqrt{x \log x}$, up to a constant. The generalized Riemann hypothesis gives a bound of the shape $\sqrt x \, \log^2(qx)$ for each character. The large sieve gives such a bound on the average, without a hypothesis. For $Q$ much smaller than $\sqrt x$ this direct use is too weak, and Chapter 11 needs the bilinear form of Section 10.8.
-
-The numbers of @sec:anls-opening behave in the same way. For $N = 100$, $Q = 10$ and the random signs of the table there, the left side of @eq:anls-multiplicative is $20.1 \sum |a_n|^2$, and the theorem permits $200 \sum |a_n|^2$.
-
-The weight $\frac q{\varphi(q)} \ge 1$ may be left out. It is small on the average, but the proof gives it for nothing, and in Chapter 11 it is useful.
-
-*Why primitive characters?* A character modulo $q$ that is induced by $\chi$ modulo $d$ gives almost the same sum as $\chi$. Take $a_n = 1$ for the $K$ primes in $(\sqrt N, N]$ and $a_n = 0$ otherwise, and $Q = \sqrt N$. Each principal character modulo $q \le Q$ gives the term $K^2$, so together they give at least $QK^2$. The right side of @eq:anls-multiplicative is $2NK$. This is smaller for large $N$, because $K$ is about $\frac N{\log N}$. So the inequality is false for all characters together. For one modulus $q$ and all its characters there is another inequality (@exr:anls-one-modulus).
+The inequality is false for all characters together. Take $a_n = 1$ for the $K$ primes in $(\sqrt N, N]$ and $a_n = 0$ otherwise, and $Q = \sqrt N$. Each principal character modulo $q \le Q$ gives the term $K^2$, so together they give at least $QK^2$. The right side of @eq:anls-multiplicative is $2NK$. This is smaller for large $N$, because $K$ is about $\frac N{\log N}$. For one modulus $q$ and all its characters there is another inequality (@exr:anls-one-modulus).
 
 ::: check chk:anls-characters
 1. Write the left side of @eq:anls-multiplicative for $Q = 4$.

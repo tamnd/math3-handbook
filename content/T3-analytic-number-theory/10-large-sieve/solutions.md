@@ -11,8 +11,7 @@ title: Solutions
 
 ::: answer chk:anls-points
 1. The distances are $0.25$, $0.45$ and $0.2$. So $\delta = 0.2$ is the best.
-2. Yes. The derivative is 0, and the mean of $|f|$ is $|f(u)|$.
-3. An interval $I_r$ can leave $[0, 1]$. By the period we move the part outside back into $[0, 1]$, and there it meets no other interval.
+2. An interval $I_r$ can leave $[0, 1]$. By the period we move the part outside back into $[0, 1]$, and there it meets no other interval.
 :::
 
 ::: answer chk:anls-sharp
@@ -23,8 +22,7 @@ title: Solutions
 
 ::: answer chk:anls-sieve
 1. Here $h(1) = h(2) = 1$, $h(3) = h(6) = \frac12$, $h(4) = 0$ and $h(5) = \frac14$, so $L = \frac{13}4$. The bound is $\frac4{13}(N + 36)$. The factor $\frac4{13} = 0.308$ is a little larger than the true density $\frac12 \cdot \frac23 \cdot \frac45 = 0.267$.
-2. Then $L = 1$ and $Z \le N + 1$. This is no information.
-3. If $p \mid q$, then $a + qm \equiv a \not\equiv 0 \pmod p$ for all $m$. No class of $m$ is excluded.
+2. If $p \mid q$, then $a + qm \equiv a \not\equiv 0 \pmod p$ for all $m$. No class of $m$ is excluded.
 :::
 
 ::: answer chk:anls-characters
@@ -162,10 +160,10 @@ Let $p_1 = 2 < p_2 < \cdots$ be the primes, and let $\Pi$ be the number of odd p
 *One value.* Let $k \ge 1$ and $q_k = 8p_2 \cdots p_k$. The class of $p > p_k$ modulo 8 determines $\big( \frac2p \big)$, and with it the class modulo $p_j$ determines $\big( \frac{p_j}p \big)$ by @thm:rcp-reciprocity. For a given class modulo 8, half of the classes modulo $p_j$ give $+1$ and half give $-1$ (@prop:qres-half). So by the Chinese remainder theorem each choice of the $k$ signs belongs to $2^{-k} \varphi(q_k)$ classes modulo $q_k$. By the theorem of Chapter 5 the share of the primes with $n_p = p_k$ tends to $2^{-k}$.
 
 *Values up to $c \log x$.* If $n_p \ge p_k$ and $p > p_k$, then the first $k - 1$ signs are $+1$. So $p$ is in one of $2^{1 - k} \varphi(q_{k - 1})$ classes modulo $q_{k - 1}$. From $4^m \ge \prod_{p \le m} p$ we get $q_{k - 1} \le 4 \cdot 4^{p_k}$. Let $p_k \le \frac14 \log x$. Then $q_{k - 1} \le 4x^{0.35} \le \sqrt x$ for large $x$. By @thm:anls-brun-titchmarsh the number of these $p \le x$ is at most
-$$ 2^{1 - k} \varphi(q_{k - 1}) \cdot O\Big( \frac x{\varphi(q_{k - 1}) \log x} \Big) + k = O(2^{-k} \Pi) . $$ {#eq:anls-tail}
+$$ 2^{1 - k} \varphi(q_{k - 1}) \cdot O\Big( \frac x{\varphi(q_{k - 1}) \log x} \Big) + k = O(2^{-k} \Pi) . $$
 We used @thm:cheb-bounds. The $k$ counts the primes up to $p_k$, and it is smaller than $2^{-k} \Pi$ for large $x$. So the primes with $p_k = n_p > y$ and $p_k \le \frac14 \log x$ give to the mean at most $O\big( \sum_{p_k > y} p_k 2^{-k} \big)$. This is small for large $y$, uniformly in $x$, because $p_k = O(k^2)$.
 
-*Values up to $\log^8 x$.* Let $K$ be the largest index with $p_K \le \frac14 \log x$. By @thm:cheb-bounds $K$ is at least a constant times $\frac{\log x}{\log\log x}$. By @eq:anls-tail at most $O(2^{-K} \Pi)$ primes have $n_p > \frac14 \log x$. Those with $n_p \le \log^8 x$ give to the mean at most $O(2^{-K} \log^8 x)$, and this tends to 0.
+*Values up to $\log^8 x$.* Let $K$ be the largest index with $p_K \le \frac14 \log x$. By @thm:cheb-bounds $K$ is at least a constant times $\frac{\log x}{\log\log x}$. By the last bound at most $O(2^{-K} \Pi)$ primes have $n_p > \frac14 \log x$. Those with $n_p \le \log^8 x$ give to the mean at most $O(2^{-K} \log^8 x)$, and this tends to 0.
 
 *The others.* Use @lem:anls-exceptions with $N = x$ and $y = \log^8 x$. Let $m = \lfloor \frac{2 \log x}{\log y} \rfloor$. Each product of $m$ primes up to $y$ is at most $x^2$, and one number comes from at most $m! \le m^m$ ordered products. So $\Psi \ge \big( \frac{\pi(y)}m \big)^m$. For large $x$ we have $\pi(y) \ge \frac y{4 \log y}$ and $m \le \frac{2 \log x}{\log y}$, so
 $$ \frac{\pi(y)}m \ge \frac y{8 \log x} = \frac{\log^7 x}8 , \qquad m \ge \frac{\log x}{4 \log\log x} - 1 . $$
@@ -177,7 +175,7 @@ Hence $\Psi \ge x^{7/4 - \varepsilon}$ for each $\varepsilon > 0$ and large $x$.
 ::: solution exr:anls-large-values
 1. Let $b_n$ be the sum of $a_{n_1} \cdots a_{n_k}$ over all $n_1 \cdots n_k = n$ with $n_i \le N$. Then the $k$-th power of $\sum a_n \chi(n)$ is $\sum_{n \le N^k} b_n \chi(n)$, and $|b_n| \le d_k(n)$, the number of ways to write $n$ as a product of $k$ positive integers. Each of the $\mathcal R$ pairs gives at least $V^{2k}$ to the left side of @eq:anls-multiplicative. So
 $$ \mathcal R \, V^{2k} \le (N^k + Q^2) \sum_{n \le N^k} d_k(n)^2 . $$
-First, $d_k(n)^2 \le d_{k^2}(n)$. Let $n = x_1 \cdots x_k = y_1 \cdots y_k$. There is a matrix of positive integers $z_{ij}$ with the products $x_i$ in the rows and $y_j$ in the columns: treat each prime alone, where this is the problem to fill a matrix of integers $\ge 0$ with given sums. We fill it entry by entry, and each time take the largest number that the rest of the row and of the column permits. The matrix determines the $x_i$ and the $y_j$, and its $k^2$ entries have the product $n$.
+First, $d_k(n)^2 \le d_{k^2}(n)$. Let $n = x_1 \cdots x_k = y_1 \cdots y_k$. There is a matrix of positive integers $z_{ij}$ with the products $x_i$ in the rows and $y_j$ in the columns. To find it, take one prime at a time. Then we have to fill a matrix of integers $\ge 0$ with given sums. We fill it entry by entry, and each time take the largest number that the rest of the row and of the column permits. The matrix determines the $x_i$ and the $y_j$, and its $k^2$ entries have the product $n$.
 
 Second, $\sum_{n \le x} d_j(n) \le x(1 + \log x)^{j - 1}$ for $x \ge 1$. This holds for $j = 1$. The step from $j - 1$ to $j$ is
 $$ \sum_{n \le x} d_j(n) = \sum_{a \le x} \sum_{b \le x/a} d_{j - 1}(b) \le \sum_{a \le x} \frac xa (1 + \log x)^{j - 2} \le x (1 + \log x)^{j - 1} . $$
@@ -199,7 +197,7 @@ $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(
 So $G = \frac1{2C_2}$ and $L \sim \frac{\log^2 Q}{4C_2}$.
 2. Let $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Then $Q^2 = o(x)$ and $\log Q \sim \frac12 \log x$, so $L \sim \frac{\log^2 x}{16 C_2}$. The number of twin primes is at most
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
-In the table of Section 10.4 the quotient of the third and the last column rises from 5.1 to 6.1. The limit 8 is still far away, because $L$ has a second term of the order $\log Q$.
+For $x = 10^6$ the best $Q$ gives the bound 41868.0, and the conjectured number is 6917.5. The quotient is 6.1. The limit 8 is still far away, because $L$ has a second term of the order $\log Q$.
 :::
 
 ::: solution exr:anls-linnik-note
@@ -221,5 +219,47 @@ Two random points are often much closer than $\frac1N$, and then their sums are 
 :::
 
 ::: solution exr:anls-lean
-LEANTEXT
+We take $a_n = \overline{\sum_r c_{rn} b_r}$ and follow the proof of @lem:anls-duality. The steps `h1`, `h2` and `h3` are the exchange of the two sums, the triangle inequality and the inequality of Cauchy and Schwarz. The hypothesis $0 \le \Delta$ is needed for the case $E = 0$. The other direction is the same theorem for the transposed matrix `fun n r => c r n`.
+
+```lean
+import Mathlib
+
+open Finset ComplexConjugate
+
+/-- One direction of the duality principle. -/
+theorem duality {ι κ : Type*} [Fintype ι] [Fintype κ] (c : ι → κ → ℂ) (Δ : ℝ) (hΔ : 0 ≤ Δ)
+    (h : ∀ a : κ → ℂ, ∑ r, ‖∑ n, c r n * a n‖ ^ 2 ≤ Δ * ∑ n, ‖a n‖ ^ 2) (b : ι → ℂ) :
+    ∑ n, ‖∑ r, c r n * b r‖ ^ 2 ≤ Δ * ∑ r, ‖b r‖ ^ 2 := by
+  set a : κ → ℂ := fun n => conj (∑ r, c r n * b r) with ha
+  set E : ℝ := ∑ n, ‖∑ r, c r n * b r‖ ^ 2 with hE
+  have hE0 : 0 ≤ E := sum_nonneg fun _ _ => sq_nonneg _
+  have haE : ∑ n, ‖a n‖ ^ 2 = E :=
+    sum_congr rfl fun n _ => by rw [show ‖a n‖ = ‖∑ r, c r n * b r‖ from RCLike.norm_conj _]
+  -- exchange the two sums
+  have h1 : (E : ℂ) = ∑ r, b r * ∑ n, c r n * a n := by
+    have : (E : ℂ) = ∑ n, a n * ∑ r, c r n * b r := by
+      rw [hE]
+      push_cast
+      exact sum_congr rfl fun n _ => (Complex.conj_mul' _).symm
+    rw [this]
+    simp_rw [mul_sum]
+    rw [sum_comm]
+    exact sum_congr rfl fun r _ => sum_congr rfl fun n _ => by ring
+  -- the triangle inequality, then Cauchy and Schwarz
+  have h2 : E ≤ ∑ r, ‖b r‖ * ‖∑ n, c r n * a n‖ := by
+    calc E = ‖(E : ℂ)‖ := by rw [Complex.norm_real, Real.norm_of_nonneg hE0]
+      _ ≤ ∑ r, ‖b r * ∑ n, c r n * a n‖ := by rw [h1]; exact norm_sum_le _ _
+      _ = _ := by simp only [norm_mul]
+  have h3 : E ^ 2 ≤ (∑ r, ‖b r‖ ^ 2) * (Δ * E) := by
+    calc E ^ 2 ≤ (∑ r, ‖b r‖ * ‖∑ n, c r n * a n‖) ^ 2 := by gcongr
+      _ ≤ (∑ r, ‖b r‖ ^ 2) * ∑ r, ‖∑ n, c r n * a n‖ ^ 2 := sum_mul_sq_le_sq_mul_sq _ _ _
+      _ ≤ _ := by
+        have := h a
+        rw [haE] at this
+        gcongr
+  rcases hE0.eq_or_lt with h0 | h0
+  · rw [← h0]
+    exact mul_nonneg hΔ (sum_nonneg fun _ _ => sq_nonneg _)
+  · nlinarith
+```
 :::

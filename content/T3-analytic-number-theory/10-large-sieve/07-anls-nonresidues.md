@@ -19,11 +19,11 @@ The mean of $n_p$ is 3.6004. The largest value is 31, and it occurs only for $p 
 The share of the odd primes below $10^5$ with a given least nonresidue (filled dots), and the powers $2^{-k}$ (rings on a dashed line). The vertical scale is logarithmic.
 :::
 
-For a fixed $k$ the share $2^{-k}$ is a theorem: by quadratic reciprocity the condition is a condition on the class of $p$ modulo $8 p_2 \cdots p_k$. But this says nothing about the primes with an unusually large $n_p$. It is conjectured that $n_p = O_\varepsilon(p^\varepsilon)$ for every $\varepsilon > 0$. The large sieve shows that the exceptions are very few, and this was Linnik's first use of it.
+For a fixed $k$ the share $2^{-k}$ is a theorem: by quadratic reciprocity the condition is a condition on the class of $p$ modulo $8 p_2 \cdots p_k$. It is conjectured that $n_p = O_\varepsilon(p^\varepsilon)$ for every $\varepsilon > 0$. The large sieve shows that there are few exceptions, and this was Linnik's first use of it.
 
 ## Why the large sieve fits
 
-Fix $y$, and let $p$ be a prime with $n_p > y$. Then all integers $n \le y$ are residues modulo $p$, and so are all products of them. So the numbers whose prime factors are all at most $y$ miss *half* of the classes modulo $p$. If there are many such $p$, then the sieve says that there are few such numbers. But we can count these numbers, and there are many.
+Let $p$ be a prime with $n_p > y$. Then the numbers whose prime factors are all at most $y$ are residues, so they miss *half* of the classes modulo $p$. If there are many such $p$, then the sieve says that there are few such numbers. But there are many.
 
 ::: lemma lem:anls-exceptions
 Let $N \ge 1$ and $y \ge 1$ be real. Let $B$ be the number of odd primes $p \le N$ with $n_p > y$, and let $\Psi$ be the number of integers $n \le N^2$ that have no prime factor above $y$. Then
@@ -34,7 +34,7 @@ $$ B \le \frac{2N^2}\Psi . $$ {#eq:anls-exceptions}
 Let $\mathcal Z$ be the set of the $\Psi$ integers. It lies in $(0, N^2]$. Let $p$ be one of the $B$ primes. Then $y < n_p < p$, so $p$ divides no element of $\mathcal Z$. Each element is a product of primes up to $y$, and these are residues modulo $p$. So $\mathcal Z$ misses the class 0 and the $\frac{p - 1}2$ classes of nonresidues. With $\nu(p) = \frac{p + 1}2$ we have $\frac{\nu(p)}{p - \nu(p)} = \frac{p + 1}{p - 1} > 1$. For all other primes take $\nu = 0$. We use @thm:anls-sieve with $Q = \lfloor N \rfloor$. In $L$ we keep only the terms where $q$ is one of the $B$ primes, so $L \ge B$. Hence $\Psi \cdot B \le N^2 + N^2$.
 :::
 
-For $N = 10^5$ and $y = 100$ we have $\Psi = 8\,800\,084$, and the lemma says that at most 2272 of the 9591 primes have $n_p > 100$. The true number is 0. The strength of the lemma is not in such small numbers. It lies in the case that $y$ is a small power of $N$.
+For $N = 10^5$ and $y = 100$ we have $\Psi = 8\,800\,084$, and the lemma says that at most 2272 of the 9591 primes have $n_p > 100$. The true number is 0. The lemma is strong when $y$ is a small power of $N$.
 
 ## Numbers without large prime factors
 
@@ -58,7 +58,7 @@ For every $\varepsilon > 0$ there is a constant $C(\varepsilon)$ such that for a
 We may assume $\varepsilon \le 1$. Let $k = \lceil \frac2\varepsilon \rceil \ge 2$ and $x = N^2$. Then $x^{1/k} \le N^\varepsilon$. By @lem:anls-smooth at least $c_k N^2$ integers up to $N^2$ have no prime factor above $N^\varepsilon$. So @lem:anls-exceptions with $y = N^\varepsilon$ gives $B \le \frac2{c_k}$.
 :::
 
-The constant $C(\varepsilon)$ is effective, because $x_k$ can be computed from Mertens' formula with an explicit error. It is very large for small $\varepsilon$. The theorem counts the primes up to $N$ against $N^\varepsilon$ and not against $p^\varepsilon$. Intervals $(\sqrt N, N]$ repair this: the number of $p \le N$ with $n_p > p^\varepsilon$ is $O_\varepsilon(\log\log N)$ for $N \ge 3$. So these exceptions form a very thin set.
+The theorem compares $n_p$ with $N^\varepsilon$ and not with $p^\varepsilon$. Intervals $(\sqrt N, N]$ repair this: the number of $p \le N$ with $n_p > p^\varepsilon$ is $O_\varepsilon(\log\log N)$ for $N \ge 3$.
 
 ::: check chk:anls-nonresidues
 1. Find $n_7$, $n_{23}$ and $n_{71}$.

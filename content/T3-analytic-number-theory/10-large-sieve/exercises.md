@@ -41,7 +41,7 @@ Let $k \ge 1$, and let a set in an interval of length $N \ge 2$ miss $k$ classes
 :::
 
 ::: exercise exr:anls-zeta-derivative {level=2}
-Show that $\int_0^T |\zeta'(\frac12 + it)|^2 \, dt \sim \frac T3 \log^3 T$ for $T \to \infty$. Bound the derivative of the error by @thm:cif-estimates on a disc of radius $\frac1{\log x}$.
+Show that $\int_0^T |\zeta'(\frac12 + it)|^2 \, dt \sim \frac T3 \log^3 T$ for $T \to \infty$. Use @thm:cif-estimates for the derivative of the error.
 :::
 
 ::: exercise exr:anls-l-half {level=2}
@@ -55,7 +55,7 @@ Find a case of equality up to the 1 in the bracket.
 :::
 
 ::: exercise exr:anls-mean-nonresidue {level=3}
-Assume the theorem of Chapter 5: each class coprime to $q$ has the share $\frac1{\varphi(q)}$ of the primes. Show that the mean of $n_p$ over the odd primes $p \le x$ tends to $\sum_{k \ge 1} \frac{p_k}{2^k} = 3.6746\dots$ Use @thm:anls-brun-titchmarsh for $n_p \le c \log x$ and @lem:anls-exceptions beyond.
+Assume that each class coprime to $q$ has the share $\frac1{\varphi(q)}$ of the primes, as Chapter 5 proves. Show that the mean of $n_p$ over the odd primes $p \le x$ tends to $\sum_{k \ge 1} \frac{p_k}{2^k} = 3.6746\dots$ Use @thm:anls-brun-titchmarsh for $n_p \le c \log x$ and @lem:anls-exceptions beyond.
 :::
 
 ::: exercise exr:anls-large-values {level=3}
@@ -66,8 +66,10 @@ Let $|a_n| \le 1$ for $n \le N$ and $V > 0$. Let $\mathcal R$ be the number of p
 :::
 
 ::: exercise exr:anls-twin-constant {level=3}
+Let $C_2 = \prod_{p > 2} \big(1 - \frac1{(p - 1)^2}\big) = 0.6601\dots$
+
 1. Show that $L \sim \frac{\log^2 Q}{4C_2}$ for $Q \to \infty$ in the sieve for twin primes.
-2. Deduce that the number of twin primes up to $x$ is at most $8 + o(1)$ times $\frac{2C_2 x}{\log^2 x}$.
+2. Deduce that the number of twin primes up to $x$ is at most $8 + o(1)$ times $\frac{2C_2 x}{\log^2 x}$, the number that Hardy and Littlewood conjecture.
 :::
 
 ::: exercise exr:anls-linnik-note {level=4 source=linnik1941}
@@ -88,6 +90,6 @@ State and prove in Lean that statement 1 of @lem:anls-duality implies statement 
 
 ## Talk about it
 
-- Explain to a friend why 32 numbers $S(\frac aq)$ cannot all be large. Use a picture of the circle.
+- Why can the 32 numbers $S(\frac aq)$ not all be large? Explain it with a picture of the circle.
 - "The large sieve knows nothing about primes." Why does it still say something about them?
-- Project: take a set of classes modulo each prime up to 50 and sieve an interval. Compare the number that stays with the bound of @alg:anls-sieve-bound. For which sets are both nearly equal?
+- Project: take a set of classes modulo each prime up to 50 and sieve an interval. For which sets is the number that stays near the bound of @alg:anls-sieve-bound?

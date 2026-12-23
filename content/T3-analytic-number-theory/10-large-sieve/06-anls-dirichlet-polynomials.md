@@ -2,7 +2,7 @@
 title: Dirichlet polynomials
 ---
 
-The numbers $n^{-it} = e({-\frac{t \log n}{2\pi}})$ are waves in the variable $t$, with the frequencies $\log n$. These frequencies are not evenly spaced. The gap after $\log n$ is about $\frac1n$. This is the reason for the weights in part 2 of @thm:anls-hilbert.
+The numbers $n^{-it}$ are waves in the variable $t$, with the frequencies $\log n$. The gap after $\log n$ is about $\frac1n$. This is the reason for the weights in part 2 of @thm:anls-hilbert.
 
 ## The mean value
 
@@ -19,8 +19,6 @@ Multiply out. The terms with $m = n$ give $T \sum |a_n|^2$. For $m \ne n$ the in
 $$ i \, \frac{a_m \overline{a_n} \, e^{-iT_1(\log m - \log n)} - a_m \overline{a_n} \, e^{-iT_0(\log m - \log n)}}{\log m - \log n} , \qquad T_1 = T_0 + T . $$
 So the sum of these terms is a difference of two forms as in @thm:anls-hilbert, with $\lambda_n = \log n$ and the coefficients $a_n n^{-iT_1}$ and $a_n n^{-iT_0}$. For $m > n$ we have $\log m - \log n \ge \log(1 + \frac1n) \ge \frac1{n + 1}$. So we may take $\delta_n = \frac1{n + 1}$. Each form is at most $2\pi \sum (n + 1)|a_n|^2$ by part 2.
 :::
-
-Compare this with a trivial argument. Without cancellation the terms with $m \ne n$ are bounded by a constant times $N \log N \sum |a_n|^2$. The theorem has $n$ in place of $N \log N$, and it has it inside the sum. For $a_n = n^{-1/2}$ this matters: $\sum_{n \le N} n |a_n|^2 = N$, but $N \sum |a_n|^2$ is about $N \log N$.
 
 ## The mean square of ζ on the critical line
 
@@ -42,7 +40,7 @@ $$ \sum_{j = 1}^J \big(2^{-j} T (\log T - j \log 2) + O(2^{-j} T)\big) = T \log 
 because $\sum_{j \le J} 2^{-j} = 1 - 2^{-J}$ with $2^{-J} T < 2$, and $\sum j 2^{-j}$ converges. The integral over the rest of $[0, T]$ is bounded.
 :::
 
-So the mean of $|\zeta(\frac12 + it)|^2$ on $[0, T]$ is asymptotic to $\log T$. The size of $\zeta$ on the critical line is about $\sqrt{\log t}$ in mean square, much smaller than every known bound for a single $t$.
+So the mean of $|\zeta(\frac12 + it)|^2$ on $[0, T]$ is asymptotic to $\log T$.
 
 | $T$ | $\int_1^T \lvert \zeta(\frac12 + it) \rvert^2 \, dt$ | $T \log T$ | $T (\log \frac T{2\pi} + 2\gamma - 1)$ |
 | --- | --- | --- | --- |
@@ -50,7 +48,7 @@ So the mean of $|\zeta(\frac12 + it)|^2$ on $[0, T]$ is asymptotic to $\log T$. 
 | 500 | 2275.2 | 3107.3 | 2265.6 |
 | 1000 | 5211.3 | 6907.8 | 5224.3 |
 
-The error $O(T)$ is visible: the quotient of the second and the third column tends to 1 only as fast as $1 - \frac c{\log T}$. The last column has the next term of the asymptotic formula. It is proved in [@titchmarsh1986], Chapter 7, and we quote it here. @fig:anls-mean-square shows both.
+The error $O(T)$ is visible. The last column has the next term of the asymptotic formula. It is proved in [@titchmarsh1986], Chapter 7, and we quote it here. @fig:anls-mean-square shows both.
 
 ::: figure fig:anls-mean-square {fig=t3-anls-mean-square width=0.85}
 Solid: the integral of $|\zeta(\frac12 + it)|^2$ from 1 to $T$. Dashed: the main term $T \log T$. Dotted: the main term with the next term, $T(\log \frac T{2\pi} + 2\gamma - 1)$. The solid line and the dotted line are almost the same.

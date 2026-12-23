@@ -14,7 +14,7 @@ The 32 fractions with denominators up to 10 on a circle of length 1. A larger do
 
 ## A value and a mean
 
-How can a value at a point be bounded by a mean over an interval? For a function that changes slowly this is possible, and the price is a mean of the derivative.
+How can a value at a point be bounded by a mean over an interval? The price is a mean of the derivative, as @fig:anls-gallagher shows.
 
 ::: lemma lem:anls-gallagher (Gallagher's inequality)
 Let $\delta > 0$ and let $I = [u - \frac\delta2, u + \frac\delta2]$. If $f \colon I \to \mathbb C$ has a continuous derivative, then
@@ -29,7 +29,7 @@ For $x \in I$ we have $f(u) = f(x) + \int_x^u f'(t) \, dt$. Take the mean over $
 Gallagher's inequality for $f(x) = |S(x)|^2$ near a peak. The dot is the value $f(u)$. The dashed line is the mean of $f$ over the interval $I$ of length $\delta$, and the arrow is the part that the derivative has to pay.
 :::
 
-@fig:anls-gallagher shows the two parts. A long interval makes the first term small and the second one large. With this lemma the large sieve inequality takes a few lines [@gallagher1967].
+A long interval makes the first term small and the second one large. With this lemma the large sieve inequality takes a few lines [@gallagher1967].
 
 ::: proposition prop:anls-weak (A first large sieve inequality)
 Let $\alpha_1, \dots, \alpha_R$ be well-spaced points with the distance $\delta$. Then
@@ -65,16 +65,9 @@ $$ E = \sum_n a_n \sum_r c_{rn} b_r = \sum_r b_r \sum_n c_{rn} a_n \le \Big(\sum
 by the inequality of Cauchy and Schwarz. By 1 the last factor is at most $(\Delta E)^{1/2}$. So $E^2 \le \Delta E \sum_r |b_r|^2$, and 2 follows after a division by $E$ if $E > 0$. For $E = 0$ statement 2 holds. The other direction is the same statement for the transposed matrix.
 :::
 
-::: example
-For $N = 4$ and the points $0$ and $\frac12$ the matrix has the rows $(1, 1, 1, 1)$ and $(-1, 1, -1, 1)$. The dual side is
-$$ 2|b_1 - b_2|^2 + 2|b_1 + b_2|^2 = 4\big(|b_1|^2 + |b_2|^2\big) . $$
-It is an equality for all $b_1$ and $b_2$. So the constant 4 of Section 10.1 needs no inequality at all on this side.
-:::
-
 In the dual form the arbitrary numbers belong to the points $\alpha_r$, and the sum over $n$ has no coefficients. It is a geometric series, and we can compute it.
 
 ::: check chk:anls-points
 1. Which $\delta$ is the best for the points $0.1, 0.35, 0.9$?
-2. Use @lem:anls-gallagher for a constant function $f$. Is there equality?
-3. In the proof of @prop:anls-weak, where do we use that $T$ has the period 1?
+2. In the proof of @prop:anls-weak, where do we use that $T$ has the period 1?
 :::

@@ -19,7 +19,7 @@ An inequality of this form is a **large sieve inequality**. The trivial bound is
 ::: example
 Take $N = 4$ and the points $0$ and $\frac12$. Put $u = a_2 + a_4$ and $v = a_1 + a_3$. Then $S(0) = u + v$ and $S(\frac12) = u - v$, and
 $$ |S(0)|^2 + |S(\tfrac12)|^2 = 2|u|^2 + 2|v|^2 \le 4 \sum_n |a_n|^2 . $$
-The best constant is 4, and the trivial one is 8. The two sums cannot both be large: $S(0)$ is largest for equal coefficients, and then $S(\frac12) = 0$.
+The best constant is 4, and the trivial one is 8.
 :::
 
 ## A hundred terms and 32 points
@@ -36,13 +36,13 @@ The next table takes the 32 fractions of @fig:anls-opening and five sequences wi
 
 The trivial bound for the quotient is $32 \cdot 100 = 3200$. The best constant for these points is 137.05 (Section 10.9), and the theorem of Section 10.3 gives 189.
 
-Here is a reason for a bound of this size. A sum with $N$ terms changes little when $\alpha$ moves by much less than $\frac1N$. So a large value at $\alpha_r$ makes $|S|^2$ large on an interval of length about $\frac1N$ around $\alpha_r$. If the points are further apart than $\frac1N$, then these intervals are disjoint, and their total share is bounded by @eq:anls-parseval. This suggests $\Delta$ about $N$. If the points are at the distance $\delta < \frac1N$, then only intervals of length $\delta$ are disjoint, and this suggests $\Delta$ about $\frac1\delta$. The result is that $\Delta = N + \frac1\delta$ is always enough.
+Here is a reason for a bound of this size. A sum with $N$ terms changes little when $\alpha$ moves by much less than $\frac1N$. So a large value at $\alpha_r$ makes $|S|^2$ large on an interval of length about $\frac1N$ around $\alpha_r$. If these intervals are disjoint, then @eq:anls-parseval suggests $\Delta$ about $N$. If the points have a distance $\delta < \frac1N$, then only intervals of length $\delta$ are disjoint, and this suggests $\Delta$ about $\frac1\delta$. The result is that $\Delta = N + \frac1\delta$ is always enough.
 
 ## Why is it a sieve?
 
-Let $\mathcal Z$ be a set of integers in the interval $(M, M + N]$, and let $a_n = 1$ for $n \in \mathcal Z$ and $a_n = 0$ otherwise. Then $S(0)$ and $\sum |a_n|^2$ are both the number $Z$ of elements. Suppose that all elements of $\mathcal Z$ are odd. Then $S(\frac12) = -Z$. A set that misses a class modulo $p$ is not spread evenly over the classes, and this makes $S(\frac ap)$ large for some $a$. If many primes contribute, then @eq:anls-ls says that $Z^2$ times something large is at most $\Delta Z$. So $Z$ is small.
+Let $\mathcal Z$ be a set of integers in the interval $(M, M + N]$, and let $a_n = 1$ for $n \in \mathcal Z$ and $a_n = 0$ otherwise. Then $S(0)$ and $\sum |a_n|^2$ are both the number $Z$ of elements. If all elements of $\mathcal Z$ are odd, then $S(\frac12) = -Z$. In the same way a set that misses a class modulo $p$ has a large $S(\frac ap)$ for some $a$. If many primes contribute, then @eq:anls-ls says that $Z^2$ times something large is at most $\Delta Z$. So $Z$ is small.
 
-Linnik found this in 1941 [@linnik1941]. His sieve was *large* because it could remove many classes modulo each prime, for example half of them. The older sieve of Brun removes only a few classes modulo each prime.
+Linnik found this in 1941 [@linnik1941]. His sieve was *large* because it could remove many classes modulo each prime, for example half of them.
 
 ::: check chk:anls-opening
 1. Let $N = 2$ and take the points $0$ and $\frac12$. Find the best constant $\Delta$.

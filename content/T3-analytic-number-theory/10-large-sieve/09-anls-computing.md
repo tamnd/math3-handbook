@@ -2,7 +2,7 @@
 title: Computing the constant
 ---
 
-For given points and a given $N$ the best constant $\Delta$ in @eq:anls-ls is a number that we can compute. How far is the theorem from it?
+For given points and $N$ we can compute the best constant $\Delta$ in @eq:anls-ls. How far is the theorem from it?
 
 ## A matrix
 
@@ -13,7 +13,7 @@ $$ K = (k_{rs}) , \qquad k_{rr} = N , \quad k_{rs} = \frac{\sin \pi N(\alpha_r -
 Its form is a sum of squares, so no eigenvalue is negative.
 
 ::: algorithm alg:anls-best-constant (Best constant for given points)
-**Input:** points $\alpha_1, \dots, \alpha_R$, the length $N$ and a number of steps.
+**Input:** points $\alpha_1, \dots, \alpha_R$, the length $N$ and the number of steps.
 
 1. Compute the matrix $K$ of @eq:anls-kernel.
 2. Start with a vector $x \ne 0$ in $\mathbb R^R$.
@@ -23,11 +23,35 @@ Its form is a sum of squares, so no eigenvalue is negative.
 :::
 
 ```go file=examples/T3/largesieve/constant.go region=power
+// Power returns the quotient x·Kx / x·x after the given number of steps x -> Kx, for a symmetric matrix K.
+func Power(K [][]float64, steps int) float64 {
+    x := make([]float64, len(K))
+    for r := range x {
+        x[r] = 1 + 1/float64(r+2)
+    }
+    quotient := 0.0
+    for range steps {
+        y := make([]float64, len(K))
+        xy := 0.0
+        for r, row := range K {
+            for s, k := range row {
+                y[r] += k * x[s]
+            }
+            xy += x[r] * y[r]
+        }
+        quotient = xy / Energy(x)
+        size := math.Sqrt(Energy(y))
+        for r := range y {
+            x[r] = y[r] / size
+        }
+    }
+    return quotient
+}
 ```
 
-Every quotient $\rho$ is a value of the form on a vector, so $\rho \le \Delta$ after every step (@prop:rayleigh-quotient-extremum). It tends to $\Delta$ if the first vector has a part in the space of the largest eigenvalue. But the method does not tell us how far we are. For a bound from above we use the trace. The eigenvalues of $K^j$ are the powers of the eigenvalues of $K$, and none is negative, so
+Every quotient $\rho$ is a value of the form on a vector, so $\rho \le \Delta$ after every step (@prop:rayleigh-quotient-extremum). It tends to $\Delta$ if the first vector has a part in the space of the largest eigenvalue. For a bound from above we use the trace. The eigenvalues of $K^j$ are the powers of the eigenvalues of $K$, and none is negative, so
 $$ \Delta \le \big(\operatorname{tr} K^j\big)^{1/j} \le R^{1/j} \Delta . $$ {#eq:anls-trace}
-For $j = 2^{16}$ we need 16 squarings of the matrix, and $R^{1/j} < 1.0001$ for $R \le 128$. Both bounds agree in all digits of the table. The computation uses floating-point numbers, so these digits are computed and not proved. The bounds in the last two columns are proved.
+For $j = 2^{16}$ we need 16 squarings of the matrix, and $R^{1/j} < 1.0001$ for $R \le 128$. Both bounds agree in all digits of the table. These digits are computed with floating-point numbers and not proved. The bounds in the last two columns are proved.
 
 | $Q$ | $N$ | Points | Best constant | $N + \frac1\delta - 1$ | $N + Q^2$ |
 | --- | --- | --- | --- | --- | --- |
@@ -36,7 +60,7 @@ For $j = 2^{16}$ we need 16 squarings of the matrix, and $R^{1/j} < 1.0001$ for 
 | 10 | 200 | 32 | 228.54 | 289 | 300 |
 | 20 | 200 | 128 | 352.58 | 579 | 600 |
 
-The theorem is within a factor 2 here. It uses only the least distance, and most pairs of neighbours in @fig:anls-farey are further apart. @fig:anls-constant shows all $N$ up to 200. For large $N$ the best constant runs near $N$, and for small $N$ it is nearly constant: for $N = 1$ it is the number 32 of the points.
+The theorem is within a factor 2 here. It uses only the least distance, and most neighbours in @fig:anls-farey are further apart. @fig:anls-constant shows all $N$ up to 200. For $N = 1$ the best constant is the number 32 of the points.
 
 ::: figure fig:anls-constant {fig=t3-anls-constant width=0.85}
 The fractions with denominators up to 10. Solid: the best constant for $N \le 200$. Dashed: $N + \frac1\delta - 1 = N + 89$. Dotted: $N + Q^2 = N + 100$. Dash and dot: $\pi N + 90$ from @prop:anls-weak.
@@ -44,7 +68,7 @@ The fractions with denominators up to 10. Solid: the best constant for $N \le 20
 
 ## The bound of the sieve
 
-The second program finds the best $Q$ in @thm:anls-sieve. It needs $L$ for all $Q$ at once. The products over $p \mid q$ come from a sieve: start with $h(q) = 1$, and for each prime $p$ multiply $h(q)$ by $\frac{\nu(p)}{p - \nu(p)}$ for all multiples $q$ of $p$. Multiples of $p^2$ get the value 0.
+The second program finds the best $Q$ in @thm:anls-sieve. It computes $L$ for all $Q$ at once.
 
 ::: algorithm alg:anls-sieve-bound (Bound of the sieve)
 **Input:** the length $N$, a limit $Q$ and the numbers $\nu(p)$ for the primes $p \le Q$.
@@ -56,10 +80,7 @@ The second program finds the best $Q$ in @thm:anls-sieve. It needs $L$ for all $
 **Output:** the least value of $\frac{N + q^2}{L(q)}$ for $1 \le q \le Q$, and this $q$.
 :::
 
-```go file=examples/T3/largesieve/sieve.go region=sums
-```
-
-The work is $O(Q \log\log Q)$, as in the sieve of Eratosthenes. The tables of @sec:anls-sieve come from this program. A test draws 100 random sets of classes modulo small primes, counts the integers that stay in an interval, and compares the number with the bound. The bound is larger in each case.
+The work is $O(Q \log\log Q)$, as in the sieve of Eratosthenes. The program is `examples/T3/largesieve/sieve.go`, and the second column of the table in @sec:anls-sieve comes from it. A test compares the bound with the true number for 100 random sets of classes. The bound is larger in each case.
 
 ::: check chk:anls-computing
 1. Compute $K$ for $N = 4$ and the points $0, \frac12$. Which $\Delta$ do you get?
