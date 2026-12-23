@@ -5643,3 +5643,77 @@
     vi: thuật toán Guruswami-Sudan
   home: D5/13-list-decoding/06-ldec-gs
   prerequisites: [sudan-algorithm, point-multiplicity]
+
+# D7 Extremal Combinatorics, Chapter 4 Szemerédi's regularity lemma
+- id: edge-density
+  term:
+    en: edge density
+    vi: mật độ cạnh
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [simple-graph]
+- id: epsilon-regular-pair
+  term:
+    en: ε-regular pair
+    vi: cặp ε-chính quy
+  forms:
+    en: [ε-regular pairs]
+  home: D7/04-regularity-lemma/02-szrl-regular-pairs
+  prerequisites: [edge-density]
+- id: partition-energy
+  term:
+    en: energy of a partition
+    vi: năng lượng của phân hoạch
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [edge-density, partition]
+- id: regular-partition
+  term:
+    en: regular partition
+    vi: phân hoạch chính quy
+  forms:
+    en: [regular partitions]
+  home: D7/04-regularity-lemma/03-szrl-energy
+  prerequisites: [epsilon-regular-pair, partition]
+- id: szemeredi-regularity-lemma
+  term:
+    en: Szemerédi's regularity lemma
+    vi: bổ đề chính quy Szemerédi
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition, partition-energy]
+- id: equitable-partition
+  term:
+    en: equitable partition
+    vi: phân hoạch cân bằng
+  forms:
+    en: [equitable partitions]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [partition]
+- id: reduced-graph
+  term:
+    en: reduced graph
+    vi: đồ thị rút gọn
+  forms:
+    en: [reduced graphs]
+  home: D7/04-regularity-lemma/04-szrl-regularity
+  prerequisites: [regular-partition]
+- id: half-graph
+  term:
+    en: half graph
+    vi: đồ thị nửa
+  forms:
+    en: [half graphs]
+  home: D7/04-regularity-lemma/05-szrl-bounds
+  prerequisites: [bipartite-graph]
+- id: weak-regularity-lemma
+  term:
+    en: weak regularity lemma
+    vi: bổ đề chính quy yếu
+  home: D7/04-regularity-lemma/06-szrl-weak
+  prerequisites: [edge-density, partition-energy]
+- id: quasirandom-graph
+  term:
+    en: quasirandom graph
+    vi: đồ thị tựa ngẫu nhiên
+  forms:
+    en: [quasirandom graphs]
+  home: D7/04-regularity-lemma/07-szrl-quasirandom
+  prerequisites: [edge-density, graph-spectrum]

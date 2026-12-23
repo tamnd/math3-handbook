@@ -424,6 +424,8 @@ symbols:
         meaning: 'the normalizer of a subgroup, as N(T)'
       - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
+      - scope: D7/04-regularity-lemma
+        meaning: 'the neighborhood of a vertex v, the set of its neighbors'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -3463,6 +3465,8 @@ symbols:
         meaning: 'the discriminant of a nondegenerate quadratic form Q over the rational numbers, a class in Q^*/Q^{*2}, as d(Q)'
       - scope: T5/11-hilbert-symbol
         meaning: the discriminant of a nondegenerate quadratic form Q, the class of a_1 ... a_n in K^*/K^{*2}, as d(Q)
+      - scope: D7/04-regularity-lemma
+        meaning: 'the edge density of two sets A and B of vertices, the number of pairs (a, b) that are edges divided by |A| |B|, as d(A, B)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -5120,6 +5124,8 @@ symbols:
         meaning: the t distribution t(k) with k degrees of freedom
       - scope: A8/09-young-tableaux
         meaning: the number t(i, j) in the box (i, j) of a tableau t
+      - scope: D7/04-regularity-lemma
+        meaning: 'the tower function, t(0) = 1 and t(j + 1) = 2^{t(j)}'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -5318,6 +5324,8 @@ symbols:
         meaning: 'the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)
+      - scope: D7/04-regularity-lemma
+        meaning: 'the number of pairs (a, b) with a in A and b in B that are edges, as e(A, B), and the number of edges of a graph H, as e(H)'
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -14294,6 +14302,14 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+  # D7 Extremal Combinatorics, Chapter 4 Szemerédi's regularity lemma
+  - latex: 'q(\mathcal{P})'
+    meaning: 'the energy of a partition \mathcal{P} of the vertex set of a graph, the sum of |V_i| |V_j| d(V_i, V_j)^2 / n^2 over all ordered pairs of parts'
+    concept: partition-energy
+    volume: D7
+  - latex: '\hom(., .)'
+    meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
+    volume: D7
   # N16 Ergodic Theory, Chapter 7
   - latex: 'G_\Lambda'
     meaning: 'the compact group of the homomorphisms of a countable group \Lambda of eigenvalues to the circle'
