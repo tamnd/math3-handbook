@@ -179,11 +179,11 @@ Let $g(x) = x^4 + a_3x^3 + a_2x^2 + a_1x + a_0$ with $v = v_2$. By @eq:lunr-d-fo
 | $10$ | $v(a_1) \geq 3$, $v(a_2) \geq 2$ and $v(a_3) = 2$ | $\frac1{32}$ | $16$ |
 | $11$ | $v(a_1) \geq 3$, $v(a_2) \geq 2$ and $v(a_3) \geq 3$ | $\frac1{32}$ | $32$ |
 
-So there are $92$ subfields. The program must find the same numbers, and this is a test for each $d$ and not only for the sum. For degree $3$ over $\mathbb{Q}_3$ the same argument gives $6$, $6$ and $9$ subfields with $d(L) = 3, 4, 5$, as in the table of the last example.
+So there are $92$ subfields. A program that lists the fields must find the same number for each $d$, and not only the same sum. For degree $3$ over $\mathbb{Q}_3$ the same argument gives $6$, $6$ and $9$ subfields with $d(L) = 3, 4, 5$, as in the table of the last example.
 :::
 
 ::: check chk:lunr-computing
 1. Let $L$ be as in @ex:lunr-arithmetic. Compute $v_L(4 + 2\Pi + 2z\Pi^2)$ and $\Pi^2 \cdot \Pi^2$ in the basis.
 2. Count the roots of $x^2 + x + 1$ in $\mathbb{Q}_2(\sqrt[3]2)$ and in $\mathbb{Q}_7$ by @alg:lunr-roots.
-3. A search modulo $9$ for the cubic extensions of $\mathbb{Q}_3$ finds only seven classes, with the sum $\frac{25}9$. One of the missing fields has $d(L) = 5$. What is $d(L)$ for the other missing fields, and how many are there?
+3. A search modulo $9$ for the cubic extensions of $\mathbb{Q}_3$ finds only seven classes, with the sum $\frac{25}9$. Exactly one of the missing classes has $d(L) = 5$. What is $d(L)$ for the other missing classes, and how many are there?
 :::
