@@ -11,7 +11,7 @@ The answer is a picture that you can draw with a pencil. Each compact connected 
 The same picture lists all the ways in which the group acts by matrices on a complex vector space. For $SU(2)$ there is one irreducible action in each dimension $d = 1, 2, 3, \dots$. An element with the eigenvalues $e^{it}$ and $e^{-it}$ acts there with the trace $\sin(dt)/\sin t$. Hermann Weyl found the formula that replaces these fractions for each compact connected group. The classification and Weyl's formula are the milestone of this book. @fig:g12-chapter-graph shows the twelve chapters of the book in four parts and how they depend on each other.
 
 ::: figure fig:g12-chapter-graph {fig=g12-front-chapter-graph width=0.95}
-The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Chapter 11 uses only Section 10.4 of Chapter 10, and that section uses nothing of Chapters 6 to 9. So you can go from Chapter 5 to Part IV.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded Chapters 1 to 10 hold the proof of the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn. Of Chapters 6 to 10, Part IV uses only Sections 8.1 to 8.5 and 10.4, and these use nothing of Chapters 6, 7 and 9. So you can go from Chapter 5 through these six sections to Part IV.
 :::
 
 ## Why read it
@@ -120,9 +120,9 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 
 - The milestone. For Parts I and II read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.6 and 4.8. Go on with Sections 5.1 to 5.3, 5.5, 5.6, 6.1 to 6.3, 7.1 to 7.4 and 7.6. For Part III read Sections 8.1 to 8.8, 9.1 to 9.6 and 10.1 to 10.7.
 - Harmonic analysis on compact groups, with no roots. Read Sections 1.1 to 1.7, 2.1 to 2.7, 3.1 to 3.8, 4.1 to 4.4 and 4.8. Then read Sections 5.1 to 5.4, 5.6, 6.1 to 6.4, 7.1 to 7.6 and 7.9.
-- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 6.7, 7.1 to 7.4, 7.6 to 7.8, 10.4 and 11.1 to 11.6.
-- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1, 3.2, 3.4 to 3.8, 4.1 and 4.3. Then read Sections 5.1 to 5.6, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
-- The path to T11 Automorphic Forms: Chapters 1 to 7, Section 10.4, and Chapters 11 and 12.
+- The path to N26 Abstract Harmonic Analysis. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4, 4.8 and 5.1 to 5.6. Then read Sections 6.1 to 6.4, 6.6, 6.7, 7.1 to 7.4, 7.6 to 7.8, 8.1 to 8.5, 10.4 and 11.1 to 11.6.
+- The path to X8 Homogeneous Dynamics and G30 Lattices and Rigidity. Read Sections 1.1 to 1.7, 2.1 to 2.6, 3.1 to 3.8 and 4.1 to 4.4. Then read Sections 5.1 to 5.6, 8.1 to 8.5, 10.4, 11.1 to 11.7 and 12.1 to 12.8.
+- The path to T11 Automorphic Forms: Chapters 1 to 7, Sections 8.1 to 8.5 and 10.4, and Chapters 11 and 12.
 - The path to C16 Quantum Field Theory: Chapters 1 to 10, and Sections 11.1 to 11.4 and 11.8.
 - The path to N42 Smooth Ergodic Theory and Rigidity. Read Sections 1.1 to 1.6, 2.1 to 2.5, 3.1, 3.2 and 3.4 to 3.6. Then read Sections 5.1 to 5.3 and 5.5.
 - A course of one semester. Start with Sections 1.1 to 1.8, 2.1 to 2.6, 3.1 to 3.8, 4.1 to 4.4 and 4.8. Then come Sections 5.1 to 5.6, 6.1 to 6.4, 7.1 to 7.4, 7.6, 8.1 to 8.8 and 9.1 to 9.6.
