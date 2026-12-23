@@ -20,7 +20,7 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 Một bài toán cực trị hỏi một đối tượng có thể lớn đến đâu nếu nó tránh một mẫu. Đối tượng đó có thể là một đồ thị không có tam giác, một họ tập hợp trong đó hai tập bất kỳ đều giao nhau, hoặc một tập các số không có ba số hạng lập thành cấp số cộng. Một câu trả lời tốt có bốn phần: một cận, một ví dụ đạt cận đó, tính duy nhất của ví dụ, và cấu trúc của mọi đối tượng ở gần cận.
 
-Các bài toán này dễ phát biểu. Các phương pháp giải chúng đến từ nhiều lĩnh vực. Một cận có thể đến từ số chiều của một không gian vectơ, từ bậc của một đa thức, từ entropy của một tập ngẫu nhiên, hoặc từ một bài toán quy hoạch nửa xác định mà máy tính giải. Bổ đề chính quy nói rằng mỗi đồ thị lớn trông giống một đồ thị ngẫu nhiên giữa một số bị chặn các nhóm đỉnh. Các nhà khoa học máy tính dùng nó để kiểm tra một đồ thị khổng lồ bằng một ít câu hỏi. Các nhà lý thuyết số dùng nó để tìm các cấp số cộng.
+Các bài toán này dễ phát biểu. Các phương pháp giải chúng đến từ nhiều lĩnh vực. Một cận có thể đến từ số chiều của một không gian vectơ, từ bậc của một đa thức, từ entropy của một tập ngẫu nhiên, hoặc từ một bài toán quy hoạch nửa xác định mà máy tính giải. Bổ đề chính quy nói rằng mỗi đồ thị lớn trông giống một đồ thị ngẫu nhiên giữa các nhóm đỉnh, với số nhóm bị chặn. Các nhà khoa học máy tính dùng nó để kiểm tra một đồ thị khổng lồ bằng một ít câu hỏi. Các nhà lý thuyết số dùng nó để tìm các cấp số cộng.
 
 Khi học xong cuốn sách, bạn có thể:
 
