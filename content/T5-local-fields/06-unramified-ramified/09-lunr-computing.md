@@ -165,8 +165,25 @@ The fourth and fifth column follow from $d(L)$ and the number of automorphisms. 
 There is one more check. T6 shows that the cyclic extensions of degree $3$ belong to the subgroups of index $3$ in $\mathbb{Q}_3^\times$. The group $\mathbb{Q}_3^\times/\mathbb{Q}_3^{\times3}$ has $9$ elements, so there are $4$ such subgroups. We found $3$ ramified cyclic fields and one unramified one.
 :::
 
+::: example ex:lunr-quartic-two (The totally ramified quartic extensions of $\mathbb{Q}_2$)
+How many of them are there? We can answer without a list. Fix a number $d$ and add the shares @eq:lunr-share of all fields with $d(L) = d$. If $N_d$ is the number of these subfields of $\bar{\mathbb{Q}}_2$, then the polynomials with this $d$ have the share $\frac{N_d}4 \cdot 2^{-(d - 3)}$. So $N_d$ is $2^{d - 1}$ times this share.
+
+Let $g(x) = x^4 + a_3x^3 + a_2x^2 + a_1x + a_0$ with $v = v_2$. By @eq:lunr-d-formula $d$ is the smallest of the numbers $4v(a_1)$, $4v(a_2) + 5$, $4v(a_3) + 2$ and $11$.
+
+| $d$ | condition | share | subfields $N_d$ |
+| --- | --- | --- | --- |
+| $4$ | $v(a_1) = 1$ | $\frac12$ | $4$ |
+| $6$ | $v(a_1) \geq 2$ and $v(a_3) = 1$ | $\frac14$ | $8$ |
+| $8$ | $v(a_1) = 2$ and $v(a_3) \geq 2$ | $\frac18$ | $16$ |
+| $9$ | $v(a_1) \geq 3$, $v(a_3) \geq 2$ and $v(a_2) = 1$ | $\frac1{16}$ | $16$ |
+| $10$ | $v(a_1) \geq 3$, $v(a_2) \geq 2$ and $v(a_3) = 2$ | $\frac1{32}$ | $16$ |
+| $11$ | $v(a_1) \geq 3$, $v(a_2) \geq 2$ and $v(a_3) \geq 3$ | $\frac1{32}$ | $32$ |
+
+So there are $92$ subfields. A program that lists the fields must find the same number for each $d$, and not only the same sum. For degree $3$ over $\mathbb{Q}_3$ the same argument gives $6$, $6$ and $9$ subfields with $d(L) = 3, 4, 5$, as in the table of the last example.
+:::
+
 ::: check chk:lunr-computing
 1. Let $L$ be as in @ex:lunr-arithmetic. Compute $v_L(4 + 2\Pi + 2z\Pi^2)$ and $\Pi^2 \cdot \Pi^2$ in the basis.
 2. Count the roots of $x^2 + x + 1$ in $\mathbb{Q}_2(\sqrt[3]2)$ and in $\mathbb{Q}_7$ by @alg:lunr-roots.
-3. A search modulo $9$ for the cubic extensions of $\mathbb{Q}_3$ finds only seven classes, with the sum $\frac{25}9$. One of the missing fields has $d(L) = 5$. What is $d(L)$ for the other missing fields, and how many are there?
+3. A search modulo $9$ for the cubic extensions of $\mathbb{Q}_3$ finds only seven classes, with the sum $\frac{25}9$. Exactly one of the missing classes has $d(L) = 5$. What is $d(L)$ for the other missing classes, and how many are there?
 :::

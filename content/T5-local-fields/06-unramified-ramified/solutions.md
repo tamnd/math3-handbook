@@ -171,31 +171,47 @@ $$ 2q^e \cdot q^{-2e} + \sum_{j = 0}^{e - 1} 2q^{e - j - 1}(q - 1) \cdot q^{1 - 
 :::
 
 ::: solution exr:lunr-compute-cubic
-@@compute@@
+For each $p$ the program goes through the Eisenstein polynomials modulo a power of $p$ that is large enough, and keeps one polynomial for each class. A class with $s$ automorphisms contains $\frac ns$ subfields.
+
+*Cubic extensions.* For $\mathbb{Q}_2$ and $\mathbb{Q}_5$ there is one class, given by $x^3 - p$, with one automorphism and $d(L) = 2$. Each of the three subfields gives the term $1$, and the sum is $3$. For $\mathbb{Q}_3$ there are the nine classes of @ex:lunr-cubic-three with $6 + 6 + 9 = 21$ subfields. The mass formula holds, because $6 \cdot \frac13 + 6 \cdot \frac19 + 9 \cdot \frac1{27} = 3$. With the unramified extension there are $4$, $22$ and $4$ subfields of degree $3$ in $\bar{\mathbb{Q}}_p$ for $p = 2, 3, 5$.
+
+*Quartic extensions of $\mathbb{Q}_2$.* There are $48$ classes. This table sorts them by the number of automorphisms.
+
+| Exponent $d(L)$ | classes with $1$ | classes with $2$ | classes with $4$ | subfields | part of the mass |
+| --- | --- | --- | --- | --- | --- |
+| $4$ | $1$ | $0$ | $0$ | $4$ | $2$ |
+| $6$ | $1$ | $2$ | $0$ | $8$ | $1$ |
+| $8$ | $2$ | $2$ | $4$ | $16$ | $\frac12$ |
+| $9$ | $0$ | $8$ | $0$ | $16$ | $\frac14$ |
+| $10$ | $0$ | $8$ | $0$ | $16$ | $\frac18$ |
+| $11$ | $0$ | $12$ | $8$ | $32$ | $\frac18$ |
+
+The number of subfields agrees with @ex:lunr-quartic-two in each row, the total is $92$, and the sum of the last column is $4$.
 :::
 
 ::: solution exr:lunr-lean-cube-roots
 ```lean
 open Polynomial
 
+theorem no_root_int (z : ℤ_[2]) : z ^ 2 + z + 1 ≠ 0 := by
+  intro h
+  have hz : (PadicInt.toZMod z) ^ 2 + PadicInt.toZMod z + 1 = 0 := by
+    simpa using congrArg (PadicInt.toZMod (p := 2)) h
+  generalize PadicInt.toZMod z = w at hz
+  revert w
+  decide
+
 theorem no_root (x : ℚ_[2]) : x ^ 2 + x + 1 ≠ 0 := by
   intro h
   have hx : ‖x‖ ≤ 1 := by
     by_contra hlt
-    push_neg at hlt
+    have hlt : 1 < ‖x‖ := lt_of_not_ge hlt
     have h1 : ‖x + 1‖ ≤ ‖x‖ :=
-      (padicNormE.nonarchimedean x 1).trans (by simp [hlt.le])
+      (Padic.nonarchimedean x 1).trans (by simp [hlt.le])
     have h2 : ‖x‖ ^ 2 = ‖x + 1‖ := by
       rw [← norm_pow, show x ^ 2 = -(x + 1) by linear_combination h, norm_neg]
     nlinarith
-  have hy : (⟨x, hx⟩ : ℤ_[2]) ^ 2 + ⟨x, hx⟩ + 1 = 0 := by
-    apply Subtype.ext
-    simpa using h
-  have hz := congrArg (PadicInt.toZMod (p := 2)) hy
-  simp only [map_add, map_pow, map_one, map_zero] at hz
-  generalize PadicInt.toZMod (⟨x, hx⟩ : ℤ_[2]) = z at hz
-  revert z
-  decide
+  exact no_root_int ⟨x, hx⟩ (Subtype.ext h)
 
 theorem irreducible_cube_roots : Irreducible (X ^ 2 + X + 1 : ℚ_[2][X]) := by
   have hd : (X ^ 2 + X + 1 : ℚ_[2][X]).natDegree = 2 := by compute_degree!

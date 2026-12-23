@@ -38,7 +38,7 @@ So $g(x)$ is the minimal polynomial of $\Pi$, and $e(L/K) = n$. The value group 
 *Part 2.* We have $e(L/K) = n$, so $v(\Pi) = \frac1n$. Again by @thm:lext-ef the powers $1, \dots, \Pi^{n - 1}$ are a basis of $\mathcal{O}_L$ over $\mathcal{O}_K$ and of $L$ over $K$. So $\Pi$ has degree $n$. Let $g(x)$ be its minimal polynomial. All $n$ roots are conjugates of $\Pi$ and have the valuation $\frac1n$. The coefficient $a_{n - i}$ is, up to the sign, a sum of products of $i$ roots. So $v(a_{n - i}) \geq \frac in > 0$ for $i \geq 1$, and this valuation is an integer or $\infty$. The product of all roots is $\pm a_0$, so $v(a_0) = 1$.
 :::
 
-Together with the last section this describes every extension.
+Together with the last section this describes every finite extension with a separable residue extension.
 
 ::: corollary cor:lunr-structure (Two steps)
 Let $L/K$ be finite with a separable residue extension. Then $L = K(a, \Pi)$, where $a \in \mathcal{O}_L$ generates $L_0 = K(a)$, its class generates $\ell$ over $k$, and $\Pi$ is a root of an Eisenstein polynomial over $L_0$ of degree $e(L/K)$. We have $\mathcal{O}_L = \mathcal{O}_K[a, \Pi]$.

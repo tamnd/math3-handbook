@@ -1,0 +1,11 @@
+key: vinogradov1937
+type: article
+authors: [Ivan M. Vinogradov]
+title: "Representation of an odd number as a sum of three primes"
+journal: Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS
+volume: 15
+year: 1937
+pages: 291-294
+url: https://zbmath.org/2520172
+open: false
+note: Proves that every large odd number is a sum of three primes, by a bound for exponential sums over the primes.

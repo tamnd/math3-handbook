@@ -30,7 +30,7 @@ The field $K_n$ contains $q^n - 1$ roots of unity of order dividing $q^n - 1$, o
 The automorphism $\varphi$ is called the *Frobenius automorphism* of $K_n/K$. It lifts the [[frobenius-automorphism]] $\alpha \mapsto \alpha^q$ of the residue fields, but it is not the map $x \mapsto x^q$. It fixes all elements of $K$.
 
 ::: figure fig:lunr-residue {fig=t5-lunr-residue width=0.9}
-The fields between $K$ and $K_{12}$ on the left, and the fields between $\mathbb{F}_q$ and $\mathbb{F}_{q^{12}}$ on the right. Both are the lattice of the divisors of $12$. The reduction maps one to the other, and a power series over $\mathbb{F}_q$ or a $p$-adic number gives the same picture.
+The fields between $K$ and $K_{12}$ on the left, and the fields between $\mathbb{F}_q$ and $\mathbb{F}_{q^{12}}$ on the right. Both are the lattice of the divisors of $12$. The reduction maps one to the other. The picture is the same for $K = \mathbb{F}_q((t))$ and for an extension of $\mathbb{Q}_p$.
 :::
 
 @fig:lunr-residue shows the correspondence for $n = 12$.

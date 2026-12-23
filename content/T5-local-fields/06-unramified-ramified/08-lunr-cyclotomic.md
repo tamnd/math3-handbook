@@ -70,7 +70,7 @@ So $p = \lambda^{p - 1}u$ with $u \equiv (p - 1)! \equiv -1 \pmod \lambda$, by W
 :::
 
 ::: example ex:lunr-zeta-three (Small primes)
-For $p = 3$ the field is $\mathbb{Q}_3(\sqrt{-3})$. This is already true over $\mathbb{Q}$. For $p = 5$ it is $\mathbb{Q}_5(\sqrt[4]{-5})$. Over $\mathbb{Q}$ this is false: the field $\mathbb{Q}(\zeta_5)$ is Galois and contains $\sqrt5$, and $\mathbb{Q}(\sqrt[4]{-5})$ contains $\sqrt{-5}$. In $\mathbb{Q}_5$ there is no contradiction, because $\sqrt{-1} \in \mathbb{Q}_5$.
+For $p = 3$ the field is $\mathbb{Q}_3(\sqrt{-3})$. This is already true over $\mathbb{Q}$. For $p = 5$ it is $\mathbb{Q}_5(\sqrt[4]{-5})$. Over $\mathbb{Q}$ this is false: the field $\mathbb{Q}(\zeta_5)$ is cyclic over $\mathbb{Q}$, so $\mathbb{Q}(\sqrt5)$ is its only quadratic subfield. But $\mathbb{Q}(\sqrt[4]{-5})$ contains $\sqrt{-5}$. In $\mathbb{Q}_5$ there is no contradiction, because $\sqrt{-1} \in \mathbb{Q}_5$.
 :::
 
 All these extensions are abelian. In T6 the converse is proved: each finite abelian extension of $\mathbb{Q}_p$ lies in some $\mathbb{Q}_p(\zeta_m)$. Over $\mathbb{Q}$ this is the Kronecker-Weber theorem (@thm:cycl-kronecker-weber).

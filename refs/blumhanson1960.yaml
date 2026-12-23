@@ -1,0 +1,12 @@
+key: blumhanson1960
+type: article
+authors: [J. R. Blum, D. L. Hanson]
+title: "On the mean ergodic theorem for subsequences"
+journal: "Bulletin of the American Mathematical Society"
+volume: 66
+number: 4
+year: 1960
+pages: 308-311
+doi: 10.1090/s0002-9904-1960-10481-8
+open: true
+note: Source of the exercise on averages along subsequences for mixing maps.

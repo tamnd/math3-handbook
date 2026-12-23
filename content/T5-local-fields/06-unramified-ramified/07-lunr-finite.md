@@ -2,7 +2,7 @@
 title: How many extensions?
 ---
 
-$\mathbb{Q}$ has infinitely many quadratic extensions, and $\mathbb{Q}_2$ has seven. In this section we show that such a number is finite for each degree, and we weigh the extensions.
+$\mathbb{Q}$ has infinitely many quadratic extensions, and $\mathbb{Q}_2$ has seven. In this section we show that such a number is finite for each degree that is not divisible by the characteristic, and we weigh the extensions.
 
 ::: theorem thm:lunr-finitely-many (Finitely many extensions of a given degree)
 Let $K$ be a local field, and let $n \geq 1$ be not divisible by the characteristic of $K$. Then $\bar K$ contains only finitely many extensions of $K$ of degree $n$.
@@ -57,7 +57,7 @@ The formula reads $d(L)$ from the coefficients. In Chapter 8 the same number is 
 
 ## The mass formula
 
-The space $\mathcal{E}_n$ is cut in finitely many open parts, one for each class of isomorphic fields. How large is each part? We measure with the share of the residue classes modulo a high power of $\mathfrak{m}$.
+If the characteristic of $K$ does not divide $n$, the space $\mathcal{E}_n$ is cut in finitely many open parts, one for each class of isomorphic fields. How large is each part? We measure with the share of the residue classes modulo a high power of $\mathfrak{m}$.
 
 ::: example ex:lunr-discs (The six ramified quadratic fields over $\mathbb{Q}_2$)
 Let $g(x) = x^2 + ax + b$ with $a, b \in 2\mathbb{Z}_2$ and $\frac b2$ a unit. The field is $\mathbb{Q}_2(\sqrt c)$ with $c = (\frac a2)^2 - b$.

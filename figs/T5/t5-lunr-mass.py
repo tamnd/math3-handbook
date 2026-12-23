@@ -39,7 +39,9 @@ def plot(c):
                           fill=tint("accent", 0.55 + 0.18 * i))
                 y += h
             if h < 1:
-                c.label((x + W + 0.05, float(low + y) / 2), rf"{m} \cdot \frac1{{{h.denominator}}}", pos="right",
+                mid = float(low + y) / 2
+                mid += 0.22 if mid == int(mid) else 0  # keep the label off the grid line
+                c.label((x + W + 0.05, mid), rf"{m} \cdot \frac1{{{h.denominator}}}", pos="right",
                         size="scriptsize")
         assert y == n
         c.label((x + W / 2, -0.25), rf"\mathbb{{Q}}_{q}", pos="center", size="footnotesize", gap=0)
