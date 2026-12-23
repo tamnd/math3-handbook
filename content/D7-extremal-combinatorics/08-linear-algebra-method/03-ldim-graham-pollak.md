@@ -2,17 +2,17 @@
 title: The theorem of Graham and Pollak
 ---
 
-## Cutting a complete graph into bipartite pieces {#sec:ldim-graham-pollak}
+## Cutting a complete graph into bipartite pieces
 
 Take all edges at vertex 1 of $K_n$. They form a [[complete-bipartite-graph|complete bipartite graph]] with the sides $\{1\}$ and $\{2, \dots, n\}$. Remove them, and take all edges at vertex 2 that are left. After $n - 1$ steps no edge is left. So the edges of $K_n$ split into $n - 1$ stars. The sides may also be larger. The first piece can use half of the vertices on each side, and then it has about half of all edges. Can we finish with fewer than $n - 1$ pieces?
 
-Here a *biclique* of $K_n$ is given by two disjoint nonempty sets $X$ and $Y$ of vertices, and it has all $\lvert X \rvert \lvert Y \rvert$ edges between them. A *decomposition* of $K_n$ into bicliques is a list $(X_1, Y_1), \dots, (X_m, Y_m)$ such that each edge of $K_n$ is in exactly one of them.
+Here a *biclique* of $K_n$ is given by two disjoint nonempty sets $X$ and $Y$ of vertices, and it has all $\lvert X \rvert \lvert Y \rvert$ edges between them. A *decomposition* of $K_n$ into bicliques is a list $(X_1, Y_1), \dots, (X_m, Y_m)$ such that each edge of $K_n$ is in exactly one of them. @fig:ldim-graham-pollak shows two decompositions of $K_5$.
 
 ::: figure fig:ldim-graham-pollak {fig=d7-ldim-graham-pollak width=1}
 Two decompositions of $K_5$ into four bicliques. Each picture shows one biclique in color, and the four pictures of a row together have every edge once. Top: four stars with $4, 3, 2, 1$ edges. Bottom: $K_{2,3}$ between $\{1, 2\}$ and $\{3, 4, 5\}$, the edge $12$, the star from 3 to $\{4, 5\}$, and the edge $45$. The second one starts with a larger piece, but it does not save a piece.
 :::
 
-@fig:ldim-graham-pollak shows that there are different decompositions. A set $V$ with $n \ge 2$ vertices can be cut into two parts by one biclique, and then each part can be cut again. This always gives $n - 1$ pieces, because each cut raises the number of parts by one, from 1 to $n$. There are other decompositions too, that do not come from cuts.
+So a complete graph has different decompositions. A set $V$ with $n \ge 2$ vertices can be cut into two parts by one biclique, and then each part can be cut again. This always gives $n - 1$ pieces, because each cut raises the number of parts by one, from 1 to $n$. There are other decompositions too, that do not come from cuts.
 
 ::: example ex:ldim-k4 (Three stars, not from cuts)
 Take the vertices $1, 2, 3, 4$ and three stars with two edges each: from 1 to $\{2, 3\}$, from 2 to $\{3, 4\}$, and from 4 to $\{1, 3\}$. They have the edges $12, 13$, then $23, 24$, then $14, 34$. Each of the six edges of $K_4$ occurs once. No star contains all edges between two parts of $\{1, 2, 3, 4\}$, so this decomposition does not start with a cut. It also has $3 = n - 1$ pieces.
@@ -48,7 +48,7 @@ Suppose that each edge must be in an odd number of bicliques, not in exactly one
 
 The statement has only whole numbers in it, but the short proofs known to us all use linear algebra. Graham and Pollak came to the question from telephone networks. They wanted to give each vertex of a graph an address, such that the distance of two vertices can be read from the two addresses. For $K_n$ such addresses with $m$ letters are the same thing as $m$ bicliques.
 
-The matrix form of the proof is useful too. Let $A$ be the matrix with a 1 for each pair $i \ne j$ and 0 on the diagonal, so $A = J - I$. Each biclique $k$ gives a matrix $B_k$ with a 1 at $(i, j)$ if $i \in X_k$ and $j \in Y_k$. It has rank 1. We have $A = \sum_k (B_k + B_k^{T})$, a sum of $2m$ matrices of rank 1. This gives only $2m \ge \operatorname{rank} A = n$, so $m \ge n/2$. The missing factor 2 comes from the squares. In terms of eigenvalues, $A$ has the eigenvalue $-1$ with multiplicity $n - 1$, and each matrix $B_k + B_k^{T}$ has only one negative eigenvalue. The eigenvalue form is the one that extends to other graphs.
+The matrix form of the proof is useful too. Let $A$ be the matrix with a 1 for each pair $i \ne j$ and 0 on the diagonal, so $A = J - I$. Each biclique $k$ gives a matrix $B_k$ with a 1 at $(i, j)$ if $i \in X_k$ and $j \in Y_k$. It has rank 1. We have $A = \sum_k (B_k + B_k^{\mathsf T})$, a sum of $2m$ matrices of rank 1. This gives only $2m \ge \operatorname{rank} A = n$, so $m \ge n/2$. The missing factor 2 comes from the squares. In terms of eigenvalues, $A$ has the eigenvalue $-1$ with multiplicity $n - 1$, and each matrix $B_k + B_k^{\mathsf T}$ has only one negative eigenvalue. The eigenvalue form is the one that extends to other graphs.
 
 ::: check chk:ldim-graham-pollak
 1. In the proof, why do we add the equation $x_1 + \dots + x_n = 0$?

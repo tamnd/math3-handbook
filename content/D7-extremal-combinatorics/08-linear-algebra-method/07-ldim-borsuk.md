@@ -2,7 +2,7 @@
 title: Two theorems on space
 ---
 
-## Parts of smaller diameter {#sec:ldim-borsuk}
+## Parts of smaller diameter
 
 The [[set-diameter|diameter]] of a set in $\mathbb{R}^d$ is the supremum of the distances of two of its points. For a finite set it is the largest distance. Now let $X$ be a bounded set in $\mathbb{R}^d$ with diameter $D > 0$. **Borsuk's problem** asks if $X$ is always a union of $d + 1$ sets whose diameters are smaller than $D$. Borsuk asked this in 1933 [@borsuk1933]. Fewer parts are not enough in general. The $d + 1$ corners of a regular simplex have equal distances, so each part contains at most one corner.
 
@@ -131,7 +131,7 @@ So $\frac1n \log \chi(\mathbb{R}^n) \ge \log \frac{1 + \sqrt 2}{2} + o(1)$. For 
 
 The equation for $\alpha$ is not a trick. It says that the derivative of $h(2x) - h(x)$ is 0 at $x = \alpha$, so this choice of $p$ is the best one for the bound @eq:ldim-chi-prime.
 
-The growth is exponential, and this is the right kind of growth: $\chi(\mathbb{R}^n) \le (3 + o(1))^n$ as $n \to \infty$ [@larmanrogers1972]. The base 1.2071 can be improved. With vectors that have entries $-1, 0, 1$ Raigorodskii reached the base 1.239 [@raigorodskii2000], see @exr:ldim-raigorodskii.
+The growth is exponential, and it cannot be faster than exponential: $\chi(\mathbb{R}^n) \le (3 + o(1))^n$ as $n \to \infty$ [@larmanrogers1972]. The base 1.2071 can be improved. With vectors that have entries $-1, 0, 1$ Raigorodskii reached the base 1.239 [@raigorodskii2000], see @exr:ldim-raigorodskii.
 
 ::: pitfall pit:ldim-large (A statement for large $n$)
 The theorem does not say that $\chi(\mathbb{R}^n) \ge 1.2^n$ for each $n$. The factor $\frac{1}{n+1}$ and the gap between $\alpha n$ and the next prime are lost in $o(1)$. For a given $n$ use @eq:ldim-chi-prime. For $n = 10$ the prime $p = 2$ gives $\binom{10}{3} / \binom{10}{1} = 12$ colors, more than $1.2071^{10} \approx 6.6$, but other methods do better in small dimensions.

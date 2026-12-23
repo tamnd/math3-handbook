@@ -31,7 +31,7 @@ Let $\mathcal{F}$ be a family of different subsets of $[n]$, $n \ge 1$, such tha
 :::
 
 ::: exercise exr:ldim-fano {level=2}
-1. The sets $\{i, i + 1, i + 3\}$ for $i = 1, \dots, 7$, with numbers modulo 7 in $[7]$, are the lines of a Fano plane. Check that they give equality in @thm:ldim-fisher. Find $\det(A A^{T})$ and $\lvert \det A \rvert$ for the $7 \times 7$ table $A$ of these sets.
+1. The sets $\{i, i + 1, i + 3\}$ for $i = 1, \dots, 7$, with numbers modulo 7 in $[7]$, are the lines of a Fano plane. Check that they give equality in @thm:ldim-fisher. Find $\det(A A^{\mathsf T})$ and $\lvert \det A \rvert$ for the $7 \times 7$ table $A$ of these sets.
 2. Suppose that $n$ different subsets of $[n]$ have the same size $k$, and that every two have exactly $\lambda$ common elements, with $1 \le \lambda < k$. Show that each element of $[n]$ is in exactly $k$ of the sets.
 :::
 

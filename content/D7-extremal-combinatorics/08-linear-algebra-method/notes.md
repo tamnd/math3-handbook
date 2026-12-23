@@ -16,7 +16,7 @@ B. Bollobás proved the inequality for set pairs in 1965 [@bollobas1965], and he
 
 ## Where it goes
 
-Chapter 9 of this volume uses polynomials again. There the zeros of a polynomial do the work, and the dimension count is only the first step. The design theory of D19 starts from the inequality of Fisher, and the inclusion matrices return there. The subspaces $U \subseteq U^{\perp}$ of @thm:ldim-eventown are the self-orthogonal codes of D5. D3 studies graphs with the eigenvalues of their matrices, and the remark on negative eigenvalues in @sec:ldim-graham-pollak belongs there. The vectors of all products $x_i x_j$ are a first example of the tensor product of A2.
+Chapter 9 of this volume uses polynomials again. There the zeros of a polynomial do the work, and the dimension count is only the first step. The design theory of D19 starts from the inequality of Fisher, and the inclusion matrices return there. D5 proves that inequality for designs in the theory of codes, and it treats Steiner systems. The subspaces $U \subseteq U^{\perp}$ of @thm:ldim-eventown are the self-orthogonal codes of D5. D3 studies graphs with the eigenvalues of their matrices, and the remark on negative eigenvalues in @sec:ldim-graham-pollak belongs there. The vectors of all products $x_i x_j$ are a first example of the tensor product of A2.
 
 ## Other books
 

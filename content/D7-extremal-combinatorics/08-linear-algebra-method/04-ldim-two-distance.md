@@ -2,11 +2,11 @@
 title: Sets with two distances
 ---
 
-## The question {#sec:ldim-two-distance}
+## The question
 
 A finite set of points in $\mathbb{R}^n$ is a **two-distance set** if there are two numbers $a > b > 0$ such that every two different points of it have the distance $a$ or $b$. How many points can it have?
 
-With one distance the answer is $n + 1$, attained by the corners of a regular simplex (@exr:ldim-one-distance). With two distances the plane has the regular pentagon, with 5 points. Its sides and its diagonals are the two distances. In space the octahedron has 6 points, with the distances 1 and $\sqrt 2$ if an edge has length 1.
+With one distance the answer is $n + 1$, attained by the corners of a regular simplex (@exr:ldim-one-distance). With two distances the plane has the regular pentagon, with 5 points. Its sides and its diagonals are the two distances. In space the octahedron has 6 points, with the distances 1 and $\sqrt 2$ if an edge has length 1. @fig:ldim-two-distance shows both.
 
 ::: figure fig:ldim-two-distance {fig=d7-ldim-two-distance width=1}
 Three two-distance sets. Accent segments have one length, and gray segments the other. Left: the regular pentagon, 5 points in the plane. Middle: the octahedron, 6 points in space. It is the set of @ex:ldim-pairs for $n = 3$. Right: the same construction for $n = 2$ gives the three points $e_1 + e_2$, $e_1 + e_3$, $e_2 + e_3$ in the plane $x_1 + x_2 + x_3 = 2$. This is only a triangle, and one distance occurs.

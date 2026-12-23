@@ -2,7 +2,7 @@
 title: Vectors for sets
 ---
 
-## Oddtown {#sec:ldim-oddtown}
+## Oddtown
 
 For a set $S \subseteq [n]$ and a field $F$, the *incidence vector* $v_S \in F^n$ has the entry 1 at the places $i \in S$ and the entry 0 at the other places. Write $x \cdot y = x_1 y_1 + \dots + x_n y_n$ for the scalar product on $F^n$. Then
 
@@ -69,7 +69,7 @@ Both terms on the right are at least 0. So both are 0, and since all $d_i$ are p
 The proof shows that the matrix $\lambda J + D$ is positive definite. Here $J$ is the matrix with all entries 1, and $D$ is the diagonal matrix of the numbers $d_i$. @fig:ldim-fisher shows a family with $m = n = 5$ and $\lambda = 1$.
 
 ::: figure fig:ldim-fisher {fig=d7-ldim-fisher width=1}
-Left: five sets in $[5]$, one large set $\{1, 2, 3, 4\}$ and four pairs $\{i, 5\}$. Every two of them have exactly one common element. Middle: the table $A$ with a row for each set. Right: the product $A A^{T}$. The sizes $4, 2, 2, 2, 2$ are on the diagonal, and all other entries are 1. So $A A^{T} = J + D$ with $D = \operatorname{diag}(3, 1, 1, 1, 1)$, and its determinant is 16.
+Left: five sets in $[5]$, one large set $\{1, 2, 3, 4\}$ and four pairs $\{i, 5\}$. Every two of them have exactly one common element. Middle: the table $A$ with a row for each set. Right: the product $A A^{\mathsf T}$. The sizes $4, 2, 2, 2, 2$ are on the diagonal, and all other entries are 1. So $A A^{\mathsf T} = J + D$ with $D = \operatorname{diag}(3, 1, 1, 1, 1)$, and its determinant is 16.
 :::
 
 ::: example ex:ldim-near-pencil (Why $\lambda = 0$ is different)
@@ -83,5 +83,5 @@ The theorem has a geometric form, which you will prove in @exr:ldim-lines. Take 
 ::: check chk:ldim-oddtown
 1. Where does the proof of @thm:ldim-oddtown use that the sizes are odd?
 2. How many different clubs with even sizes and even intersections can 9 people have?
-3. Seven sets in $[7]$ have the sizes $4, 4, 4, 4, 4, 4, 4$, and every two have 2 common elements. What is the determinant of $A A^{T}$?
+3. Seven sets in $[7]$ have the sizes $4, 4, 4, 4, 4, 4, 4$, and every two have 2 common elements. What is the determinant of $A A^{\mathsf T}$?
 :::

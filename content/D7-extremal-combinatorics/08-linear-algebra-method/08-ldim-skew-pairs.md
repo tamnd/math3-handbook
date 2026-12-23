@@ -2,7 +2,7 @@
 title: Skew pairs of sets
 ---
 
-## A weaker condition {#sec:ldim-skew-pairs}
+## A weaker condition
 
 Let $A_1, \dots, A_m$ be sets of size $a$ and $B_1, \dots, B_m$ sets of size $b$. D4 proves with a random order (@thm:fmm-set-pairs) that $m \le \binom{a+b}{a}$ if $A_i \cap B_j = \emptyset$ holds exactly for $i = j$. That proof needs $A_i \cap B_j \ne \emptyset$ for all $i \ne j$. In many uses the pairs come in an order, and we know this only for $i < j$. Does the bound survive?
 
@@ -70,12 +70,14 @@ This is the condition of @thm:ldim-skew-bollobas for the pairs in the reversed o
 *A graph with this number.* Choose a set $C$ of $r - 2$ vertices, and let $G$ have all edges with at least one end in $C$. The missing edges are the pairs in $V \setminus C$, and there are $\binom{n-r+2}{2}$ of them. Each missing edge $xy$ completes a $K_r$ on $C \cup \{x, y\}$ at once. So $G$ is weakly $K_r$-saturated.
 :::
 
+The graph of this proof is not the only one with the least number of edges. @fig:ldim-weak-saturation shows another one for $r = 4$ and $n = 6$.
+
 ::: figure fig:ldim-weak-saturation {fig=d7-ldim-weak-saturation width=1}
 A smallest weakly $K_4$-saturated graph on 6 vertices, different from the one in the proof. Left: two vertices $i$ and $j$ are joined if $\lvert i - j \rvert \le 2$. There are 9 edges and 6 missing pairs. Right: the missing edges in an order of allowed steps, with a number for each step. For example, step 1 adds $14$ and completes the copy of $K_4$ on $1, 2, 3, 4$.
 :::
 
 ::: example ex:ldim-weak-k4 (Copies of $K_4$)
-For $r = 4$ the least number of edges is $\binom n2 - \binom{n-2}{2} = 2n - 3$. For $n = 4, 5, 6, 7$ this is $5, 7, 9, 11$. For $n = 4$ it is $K_4$ without one edge. The graph of @fig:ldim-weak-saturation shows that other graphs than the one in the proof have the least number. The order is $14, 25, 36$, then $15, 26$, and then $16$. The step $15$ uses the copy on $1, 3, 4, 5$, which has the new edge $14$. The number $2n - 3$ is also the number of bars that make a frame with $n$ joints in the plane rigid. This is not an accident: Kalai proved the corollary with rigid frames [@kalai1984].
+For $r = 4$ the least number of edges is $\binom n2 - \binom{n-2}{2} = 2n - 3$. For $n = 4, 5, 6, 7$ this is $5, 7, 9, 11$. For $n = 4$ it is $K_4$ without one edge. In @fig:ldim-weak-saturation the order is $14, 25, 36$, then $15, 26$, and then $16$. The step $15$ uses the copy on $1, 3, 4, 5$, which has the new edge $14$. The number $2n - 3$ is also the number of bars that make a frame with $n$ joints in the plane rigid. This is not an accident: Kalai proved the corollary with rigid frames [@kalai1984].
 :::
 
 How would you prove the lower bound without the theorem? For $r = 3$ an invariant works: the number of components does not change in a step. For larger $r$ no equally short invariant is known to us. The determinants keep track of all steps at once.

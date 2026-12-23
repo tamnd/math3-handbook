@@ -2,7 +2,7 @@
 title: Computing ranks and small cases
 ---
 
-## Rank over a prime field {#sec:ldim-computing}
+## Rank over a prime field
 
 The method turns a question on sets into a rank, and a rank is easy to compute. Over $\mathbb{F}_p$ there are no rounding errors, and all numbers stay below $p$. The code of this section is in the package `linalg`.
 

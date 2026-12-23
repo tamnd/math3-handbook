@@ -43,5 +43,5 @@ def intersections(a, b, c):
     cells(a, N[2], at=(0, 10))
     numbers(b, P[2], at=(0, 10), size="tiny", mark=lambda i, j: i == j)
     numbers(c, M, at=(0, 10), size="tiny", mark=lambda i, j: i == j)
-    for x, t in ((a, "N_2"), (b, "N_2^{T} N_2"), (c, "M")):
+    for x, t in ((a, "N_2"), (b, r"N_2^{\mathsf T} N_2"), (c, "M")):
         x.label((5, -0.95), t, pos="center", size="footnotesize")

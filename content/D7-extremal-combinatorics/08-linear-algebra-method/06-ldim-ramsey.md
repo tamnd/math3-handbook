@@ -2,7 +2,7 @@
 title: Ramsey graphs that we can write down
 ---
 
-## The problem {#sec:ldim-ramsey}
+## The problem
 
 The Ramsey number $R(t, t)$ is the least $N$ such that each graph with $N$ vertices has a [[clique]] or an [[independent-set|independent set]] with $t$ vertices. A random graph shows that $R(t, t) > 2^{t/2}$ for each $t \ge 3$ (@thm:erdos-lower-bound). The proof shows that such graphs exist, but it gives no rule for the edges. Can we write down a graph with many vertices and with only small cliques and independent sets?
 

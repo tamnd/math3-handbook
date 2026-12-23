@@ -52,4 +52,4 @@ def fisher(a, b, c):
         b.label((j + 0.5, 5.5), str(j + 1), pos="center", size="footnotesize", color="muted")
     numbers(c, G, at=(0, 5), mark=lambda i, j: i == j)
     b.label((2.5, -0.65), "A", pos="center", size="footnotesize")
-    c.label((2.5, -0.65), "A A^{T}", pos="center", size="footnotesize")
+    c.label((2.5, -0.65), r"A A^{\mathsf T}", pos="center", size="footnotesize")

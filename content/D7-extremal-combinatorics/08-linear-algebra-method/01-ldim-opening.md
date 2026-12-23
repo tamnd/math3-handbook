@@ -2,7 +2,7 @@
 title: A town with rules
 ---
 
-## The odd rule {#sec:ldim-opening}
+## The odd rule
 
 Let $1, \dots, 6$ be the people of the town. Under the odd rule a list of six clubs is easy to find: each person is a club with one member. All sizes are 1, and two clubs have no common member. The clubs on the left of @fig:ldim-opening are larger. They are the six sets with five members. Two of them have four common members, so the rule holds again.
 
@@ -24,12 +24,12 @@ A list that cannot grow is not always a largest one. Under the odd rule take the
 
 ## What the rows know
 
-@fig:ldim-opening has two tables, and the method reads such a table in two ways. As a list of rows it is a list of vectors in a space whose dimension is the number of people. As a matrix $A$ it has the product $A A^{T}$, whose entry for the clubs $S$ and $T$ is $\lvert S \cap T \rvert$. The rank of $A A^{T}$ is at most the rank of $A$, and this is at most the number of columns. So if the rule makes $A A^{T}$ a matrix of full rank, then there are at most as many clubs as people.
+@fig:ldim-opening has two tables, and the method reads such a table in two ways. As a list of rows it is a list of vectors in a space whose dimension is the number of people. As a matrix $A$ it has the product $A A^{\mathsf T}$, whose entry for the clubs $S$ and $T$ is $\lvert S \cap T \rvert$. The rank of $A A^{\mathsf T}$ is at most the rank of $A$, and this is at most the number of columns. So if the rule makes $A A^{\mathsf T}$ a matrix of full rank, then there are at most as many clubs as people.
 
 The field is a choice. The integers $\lvert S \cap T \rvert$ can be read in $\mathbb{R}$, or modulo a prime $p$. A rule on parity asks for $\mathbb{F}_2$. In @sec:ldim-intersections a rule modulo $p$ uses the prime $p$. The same matrix can have different ranks over different fields, so each proof must say which field it uses.
 
 ::: check chk:ldim-opening
 1. Five clubs of a town with five people have the sizes $1, 1, 1, 1, 5$. Can the odd rule hold?
 2. In a town with 7 people under the even rule, how many clubs do three couples and one single person give, if the couples stay together?
-3. What are the diagonal entries of $A A^{T}$ for a table $A$ of clubs?
+3. What are the diagonal entries of $A A^{\mathsf T}$ for a table $A$ of clubs?
 :::

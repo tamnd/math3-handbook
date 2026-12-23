@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:ldim-oddtown
 1. In the last step: the product with $v_j$ gives $c_j (v_j \cdot v_j)$, and this is $c_j$ only because $\lvert S_j \rvert$ is odd.
 2. At most $2^{\lfloor 9/2 \rfloor} = 16$, and 16 is possible.
-3. Here $A A^{T} = 2J + 2I$ with 7 rows. The determinant is $2^7 (1 + 2 \cdot \frac72) = 2^{10} = 1024$. Such sets exist: take the complements of the lines of a Fano plane.
+3. Here $A A^{\mathsf T} = 2J + 2I$ with 7 rows. The determinant is $2^7 (1 + 2 \cdot \frac72) = 2^{10} = 1024$. Such sets exist: take the complements of the lines of a Fano plane.
 :::
 
 ::: answer chk:ldim-graham-pollak
@@ -87,12 +87,12 @@ For equality take the unions of the couples $\{1, 2\}, \{3, 4\}, \dots$ in $[n -
 :::
 
 ::: solution exr:ldim-fano
-1. The differences of two members of $\{0, 1, 3\}$ modulo 7 are $\pm 1, \pm 2, \pm 3$, and each nonzero class occurs exactly once. So two shifted sets have exactly one common element. We have $n = m = 7$ and $\lambda = 1$, and all sizes are 3. Then $A A^{T} = 2I + J$, with the determinant $2^7 (1 + \frac72) = 576$. So $\lvert \det A \rvert = 24$.
-2. Let $A$ be the $n \times n$ table, with a row for each set. Then $A A^{T} = (k - \lambda) I + \lambda J$ and $A J = k J$. By the proof of @thm:ldim-fisher the rows of $A$ are independent, so $A$ is invertible and $A^{-1} J = \frac1k J$. So
+1. The differences of two members of $\{0, 1, 3\}$ modulo 7 are $\pm 1, \pm 2, \pm 3$, and each nonzero class occurs exactly once. So two shifted sets have exactly one common element. We have $n = m = 7$ and $\lambda = 1$, and all sizes are 3. Then $A A^{\mathsf T} = 2I + J$, with the determinant $2^7 (1 + \frac72) = 576$. So $\lvert \det A \rvert = 24$.
+2. Let $A$ be the $n \times n$ table, with a row for each set. Then $A A^{\mathsf T} = (k - \lambda) I + \lambda J$ and $A J = k J$. By the proof of @thm:ldim-fisher the rows of $A$ are independent, so $A$ is invertible and $A^{-1} J = \frac1k J$. So
 
-$$ A^{T} A = A^{-1} (A A^{T}) A = (k - \lambda) I + \lambda A^{-1} J A = (k - \lambda) I + \tfrac{\lambda}{k} J A . $$
+$$ A^{\mathsf T} A = A^{-1} (A A^{\mathsf T}) A = (k - \lambda) I + \lambda A^{-1} J A = (k - \lambda) I + \tfrac{\lambda}{k} J A . $$
 
-Let $r_j$ be the number of sets that contain $j$. The entry of $A^{T} A$ at $(j, j)$ is $r_j$, and each entry of $J A$ in column $j$ is $r_j$. So $r_j = (k - \lambda) + \frac{\lambda}{k} r_j$. This gives $r_j \frac{k - \lambda}{k} = k - \lambda$, and $r_j = k$.
+Let $r_j$ be the number of sets that contain $j$. The entry of $A^{\mathsf T} A$ at $(j, j)$ is $r_j$, and each entry of $J A$ in column $j$ is $r_j$. So $r_j = (k - \lambda) + \frac{\lambda}{k} r_j$. This gives $r_j \frac{k - \lambda}{k} = k - \lambda$, and $r_j = k$.
 :::
 
 ::: solution exr:ldim-one-distance
@@ -198,7 +198,7 @@ The code was checked with Lean 4.36.0 and Mathlib.
 :::
 
 ::: solution exr:ldim-odd-cover
-1. By @ex:ldim-rank-j the rank is $n$ for even $n$ and $n - 1$ for odd $n$, so it is $2 \lfloor n/2 \rfloor$. Let $B_k$ be the matrix with a 1 at $(i, j)$ for $i \in X_k$, $j \in Y_k$. The condition says that $J - I = \sum_k (B_k + B_k^{T})$ over $\mathbb{F}_2$. Each $B_k$ has rank 1, so the rank of the sum is at most $2m$. This gives $m \ge \lfloor n/2 \rfloor$.
+1. By @ex:ldim-rank-j the rank is $n$ for even $n$ and $n - 1$ for odd $n$, so it is $2 \lfloor n/2 \rfloor$. Let $B_k$ be the matrix with a 1 at $(i, j)$ for $i \in X_k$, $j \in Y_k$. The condition says that $J - I = \sum_k (B_k + B_k^{\mathsf T})$ over $\mathbb{F}_2$. Each $B_k$ has rank 1, so the rank of the sum is at most $2m$. This gives $m \ge \lfloor n/2 \rfloor$.
 2. Give each vertex a word with four signs: the sign $k$ is 1 if the vertex is in $X_k$, 0 if it is in $Y_k$, and $*$ otherwise. The words of $1, \dots, 8$ are
 
 $$ {*}111, \quad {*}000, \quad 1{*}10, \quad 110{*}, \quad 10{*}1, \quad 0{*}01, \quad 01{*}0, \quad 001{*} . $$
