@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/N20-geometric-measure-theory/99-back/02-n20-where-next.md
-source_hash: "bf402984"
+source_hash: "de3c46c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mục 11.8 xét các tập có chu vi gần như nhỏ nhất, chẳng hạn cá
 
 ## N34 Mặt cực tiểu và lý thuyết min-max
 
-Cuốn sách này đã tìm các mặt có diện tích nhỏ nhất. Phần lớn các mặt cực tiểu không có diện tích nhỏ nhất. Chúng là các điểm yên ngựa, như một đèo núi là điểm yên ngựa của độ cao. N34 tìm chúng bằng các varifold của Chương 10. Cột mốc của nó là giả thuyết Willmore, do Marques và Neves chứng minh: mỗi mặt xuyến trong $\mathbb{R}^3$ có năng lượng Willmore ít nhất là $2\pi^2$. Sách cũng có định lý Almgren cho đối chiều lớn hơn, mà Mục 9.7 chỉ phát biểu. Sách còn cần N17 và G8 Hình học Riemann.
+Cuốn sách này đã tìm các mặt có diện tích nhỏ nhất. Phần lớn các mặt cực tiểu không có diện tích nhỏ nhất. Chúng là các điểm yên ngựa, như một đèo núi là điểm yên ngựa của độ cao. N34 tìm chúng bằng các varifold của Chương 10. Cột mốc của nó là giả thuyết Willmore, do Marques và Neves chứng minh: mỗi mặt xuyến trong $\mathbb{R}^3$ có năng lượng Willmore ít nhất là $2\pi^2$. Sách cũng có định lý Almgren cho đối chiều lớn hơn, mà Mục 9.8 chỉ phát biểu. Sách còn cần N17 và G8 Hình học Riemann.
 
 ## G44 Mặt cực tiểu và độ cong vô hướng
 
@@ -45,6 +45,6 @@ Sáu cuốn sách bao quát phần lớn nội dung của cuốn sách này, m�
 - F. Maggi, *Sets of Finite Perimeter and Geometric Variational Problems*, đi cùng với Chương 6, 7, 11 và 12. Sách chỉ xét đối chiều 1 và có nhiều hình vẽ.
 - L. Simon, *Lectures on Geometric Measure Theory*, có dòng, varifold và định lý Allard, với các chứng minh mà nhiều bài báo về sau trích dẫn.
 - H. Federer, *Geometric Measure Theory*, là công trình lớn của lĩnh vực này. Đọc nó từ trang đầu thì khó. Hãy dùng nó để tra một định lý ở dạng tổng quát nhất.
-- F. Morgan, *Geometric Measure Theory: A Beginner's Guide*, trình bày các ý tưởng bằng hình vẽ và ít chứng minh. Đó là một cái nhìn đầu tiên tốt về Chương 8 đến 12, và sách có một chương về màng xà phòng.
+- F. Morgan, *Geometric Measure Theory: A Beginner's Guide*, trình bày các ý tưởng bằng hình vẽ và ít chứng minh. Đó là một cái nhìn đầu tiên tốt về Chương 8 đến 12, và sách có phần nói về bong bóng xà phòng.
 
 Hãy đọc lại các ghi chép của bạn với một câu hỏi trong đầu: sau một phép phóng to, tập trông như thế nào? Với mỗi định lý của Chương 4 đến 12, hãy viết ra đại lượng có giới hạn, các tập có thể xuất hiện làm giới hạn, và lý do vì sao không có tập nào khác. Với các tập khả trường, giới hạn là các mặt phẳng. Với các tập cực tiểu hóa, giới hạn là các hình nón. Cột mốc của cuốn sách này dựa trên một danh sách các hình nón có thể xuất hiện.

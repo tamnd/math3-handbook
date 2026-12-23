@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N20-geometric-measure-theory/00-front/01-n20-how-to-use.md
-source_hash: "721b5786"
+source_hash: "1ee73aa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Thứ nhất, điều gì xảy ra ở tỉ lệ nhỏ? Hãy lấy một điểm
 
 Thứ hai, tập có độ đo không nằm ở đâu? Nhiều phát biểu đúng “tại hầu hết mọi điểm”, theo độ đo Lebesgue hoặc theo một độ đo Hausdorff. Hãy tìm một ví dụ trong đó tập ngoại lệ khác rỗng, và tìm số chiều của nó.
 
-Thứ ba, điều gì còn lại sau khi qua giới hạn? Độ dài và diện tích có thể giảm đi trong giới hạn, và chúng không bao giờ nhảy lên. Đó là tính nửa liên tục dưới. Nó cho sự tồn tại của một mặt có diện tích nhỏ nhất. Hãy tìm phần khối lượng biến mất, và nói nó đã đi đâu.
+Thứ ba, điều gì còn lại sau khi qua giới hạn? Trong các giới hạn mà sách này dùng, độ dài và diện tích có thể giảm đi, và chúng không bao giờ nhảy lên. Đó là tính nửa liên tục dưới. Nó cho sự tồn tại của một mặt có diện tích nhỏ nhất. Hãy tìm phần khối lượng biến mất, và nói nó đã đi đâu.
 
 Một vài tập trở lại trong nhiều chương. Hãy thử mỗi định lý mới trên chúng.
 

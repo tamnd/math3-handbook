@@ -10,7 +10,7 @@ Section 11.8 looks at sets whose perimeter is nearly the least, such as the solu
 
 ## N34 Minimal Surfaces and Min-Max Theory
 
-This book found surfaces of least area. Most minimal surfaces are not of least area. They are saddle points, as a mountain pass is a saddle point of the height. N34 finds them with the varifolds of Chapter 10. Its milestone is the Willmore conjecture, proved by Marques and Neves: every torus in $\mathbb{R}^3$ has Willmore energy at least $2\pi^2$. It also has the theorem of Almgren in higher codimension, which Section 9.7 only states. It needs N17 and G8 Riemannian Geometry as well.
+This book found surfaces of least area. Most minimal surfaces are not of least area. They are saddle points, as a mountain pass is a saddle point of the height. N34 finds them with the varifolds of Chapter 10. Its milestone is the Willmore conjecture, proved by Marques and Neves: every torus in $\mathbb{R}^3$ has Willmore energy at least $2\pi^2$. It also has the theorem of Almgren in higher codimension, which Section 9.8 only states. It needs N17 and G8 Riemannian Geometry as well.
 
 ## G44 Minimal Surfaces and Scalar Curvature
 
@@ -41,6 +41,6 @@ Six books cover much of the ground of this one, each with its own order and tast
 - F. Maggi, *Sets of Finite Perimeter and Geometric Variational Problems*, goes with Chapters 6, 7, 11 and 12. It stays in codimension 1 and has many pictures.
 - L. Simon, *Lectures on Geometric Measure Theory*, has currents, varifolds and the theorem of Allard, with the proofs that many later papers cite.
 - H. Federer, *Geometric Measure Theory*, is the great treatise of the field. It is hard to read from the first page. Use it to look up a theorem in its most general form.
-- F. Morgan, *Geometric Measure Theory: A Beginner's Guide*, gives the ideas with drawings and few proofs. It is a good first look at Chapters 8 to 12, and it has a chapter on soap films.
+- F. Morgan, *Geometric Measure Theory: A Beginner's Guide*, gives the ideas with drawings and few proofs. It is a good first look at Chapters 8 to 12, and it has material on soap bubbles.
 
 Reread your own notes with one question in mind: what does the set look like after a blow-up? For each theorem of Chapters 4 to 12, write down the quantity that has a limit, the sets that can appear as limits, and the reason why there are no others. For rectifiable sets the limits are planes. For minimizers they are cones. The milestone of this book rests on a list of the cones that can appear.

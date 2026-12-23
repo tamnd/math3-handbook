@@ -76,7 +76,7 @@ First, what happens at a small scale? Take a point of the set, enlarge a small b
 
 Second, where is the null set? Many statements hold "at almost every point", for Lebesgue measure or for a Hausdorff measure. Find an example in which the exceptional set is not empty, and find its dimension.
 
-Third, what survives a limit? Lengths and areas can drop in a limit, and they never jump up. This is lower semicontinuity. It gives the existence of a surface of least area. Look for the mass that disappears, and say where it went.
+Third, what survives a limit? In the limits that this book uses, lengths and areas can drop, and they never jump up. This is lower semicontinuity. It gives the existence of a surface of least area. Look for the mass that disappears, and say where it went.
 
 A few sets come back in many chapters. Test each new theorem on them.
 
