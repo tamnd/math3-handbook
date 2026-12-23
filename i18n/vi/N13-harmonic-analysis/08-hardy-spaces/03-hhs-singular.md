@@ -1,7 +1,7 @@
 ---
 title: "Trở lại các tích phân kỳ dị"
 source: content/N13-harmonic-analysis/08-hardy-spaces/03-hhs-singular.md
-source_hash: "46905b94"
+source_hash: "d94efff1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Gộp lại, $\lVert Ta \rVert_1 \le C_n A$ với mỗi nguyên tử.
 
 ## Vì sao một cận cho các nguyên tử là chưa đủ
 
-Cho $T$ tuyến tính trên các tổng hữu hạn của các nguyên tử, với $\lVert Ta \rVert_1 \le 1$ cho mọi nguyên tử $a$. Nếu $f = \sum_j c_j a_j$ là một tổng hữu hạn, thì $\lVert Tf \rVert_1 \le \sum_j |c_j|$. Nhưng $\lVert f \rVert_{H^1}$ là cận dưới đúng trên cả các tổng vô hạn, và cận dưới đúng trên các tổng hữu hạn có thể lớn hơn nhiều. Bownik đưa ra một ví dụ [@bownik2005]. Đó là một phiếm hàm tuyến tính trên một không gian con trù mật của $H^1$. Nó bị chặn trên mọi nguyên tử bởi cùng một hằng số, nhưng không có mở rộng bị chặn nào lên $H^1$. Vậy ta cần một kết quả thứ hai để có $T \big( \sum_j c_j a_j \big) = \sum_j c_j T a_j$ với các tổng vô hạn. Với các tích phân kỳ dị, kết quả này là cận yếu trong $L^1$. Cận trong $L^2$ là chưa đủ, vì $f_m$ không nhất thiết hội tụ trong $L^2$.
+Cho $T$ tuyến tính trên các tổ hợp tuyến tính hữu hạn của các nguyên tử, với $\lVert Ta \rVert_1 \le 1$ cho mọi nguyên tử $a$. Nếu $f = \sum_j c_j a_j$ là một tổng hữu hạn, thì $\lVert Tf \rVert_1 \le \sum_j |c_j|$. Nhưng $\lVert f \rVert_{H^1}$ là cận dưới đúng trên cả các tổng vô hạn, và cận dưới đúng trên các tổng hữu hạn có thể lớn hơn nhiều. Bownik đưa ra một ví dụ [@bownik2005]. Đó là một phiếm hàm tuyến tính trên một không gian con trù mật của $H^1$. Nó bị chặn trên mọi nguyên tử bởi cùng một hằng số, nhưng không có mở rộng bị chặn nào lên $H^1$. Vậy ta cần một kết quả thứ hai để có $T \big( \sum_j c_j a_j \big) = \sum_j c_j T a_j$ với các tổng vô hạn. Với các tích phân kỳ dị, kết quả này là cận yếu trong $L^1$. Cận trong $L^2$ là chưa đủ, vì $f_m$ không nhất thiết hội tụ trong $L^2$.
 
 ::: check chk:hhs-singular
 1. Chứng minh dùng $\int a = 0$ ở đâu?

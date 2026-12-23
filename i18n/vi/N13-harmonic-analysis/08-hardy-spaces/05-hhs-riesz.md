@@ -1,7 +1,7 @@
 ---
 title: "Các phép biến đổi Riesz quyết định"
 source: content/N13-harmonic-analysis/08-hardy-spaces/05-hhs-riesz.md
-source_hash: "dc2659a4"
+source_hash: "500ad881"
 translator: agent
 reviewed_by: ""
 ---
