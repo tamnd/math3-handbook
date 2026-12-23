@@ -1169,9 +1169,9 @@ symbols:
         meaning: the least measure of the part of Q_1 where a supersolution is below M
       - scope: N11/12-elliptic-systems
         meaning: the second constant of Lamé, half the factor of the strain in the stress
-
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss measure, with the density 1/((1 + x) log 2) on [0, 1)'
+
   # S22 Chapter 5
   - latex: 'z'
     meaning: the z-score of a value
