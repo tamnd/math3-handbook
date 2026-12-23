@@ -83,5 +83,5 @@ for $u \in \mathcal{S}(\mathbb{R}^2)$. @exr:hml-heat treats $\mathbb{R}^n \times
 ::: check chk:hml-product
 1. Is $m(\xi) = \operatorname{sgn}(\xi_1) \operatorname{sgn}(\xi_2)$ covered by @thm:hml-product? By @thm:hml-mikhlin?
 2. Does $m(\xi) = \operatorname{sgn}(\xi_1 - \xi_2)$ satisfy the hypotheses of @thm:hml-product? Is it a multiplier?
-3. Find $\lambda$ with $m(\lambda \xi_1, \lambda^2 \xi_2)$ on the curve $\xi_1^4 + \xi_2^2 = 1$ for $\xi = (1, 0)$ and for $\xi = (0, 4)$.
+3. Find $\lambda$ with $(\lambda \xi_1, \lambda^2 \xi_2)$ on the curve $\xi_1^4 + \xi_2^2 = 1$ for $\xi = (1, 0)$ and for $\xi = (0, 4)$.
 :::

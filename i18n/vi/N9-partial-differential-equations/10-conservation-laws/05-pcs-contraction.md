@@ -1,14 +1,14 @@
 ---
 title: "Định lý co"
 source: content/N9-partial-differential-equations/10-conservation-laws/05-pcs-contraction.md
-source_hash: "65ded418"
+source_hash: "73ce82dc"
 translator: agent
 reviewed_by: ""
 ---
 
 Có phải chỉ có một nghiệm entropy, và nó có phụ thuộc liên tục vào dữ kiện không? Với các nghiệm trơn, người ta trừ hai phương trình cho nhau. Ở đây hiệu $u - v$ không thỏa mãn một phương trình hữu ích nào. Ý tưởng của Kruzkov là dùng sự tự do trong việc chọn $k$. Trong bất đẳng thức cho $u$, ta lấy $k$ là một giá trị của $v$, và trong bất đẳng thức cho $v$, ta lấy một giá trị của $u$ [@kruzkov1970].
 
-::: theorem thm:pcs-kruzkov (Định lý co của Kruzkov)
+::: theorem thm:pcs-kruzkov (Định lý co của Kruzkov) {lean="none: Mathlib has no Kruzkov doubling of variables and no L1 contraction for conservation laws"}
 Cho $f \in C^1(\mathbb{R})$, và cho $u$ và $v$ là các nghiệm entropy của @eq:pcs-law với dữ kiện $g$ và $h$. Cho $|u|, |v| \le B$ hầu khắp nơi, và cho $M$ là số @eq:pcs-speed-bound. Khi đó với hầu hết $t > 0$ và mọi $a < b$
 $$ \int_a^b |u(x, t) - v(x, t)| \, dx \le \int_{a - Mt}^{b + Mt} |g(x) - h(x)| \, dx . $$ {#eq:pcs-contraction}
 Nếu $g - h$ khả tích trên $\mathbb{R}$ thì với hầu hết $t > 0$
@@ -48,7 +48,7 @@ $$ m(t_1) \le \int_{a - MT}^{b + MT} \big( |u(x, t_1) - g| + |g - h| + |h - v(x,
 ta được $m(t) \le \int_{a - MT}^{b + MT} |g - h| \, dx$ với hầu hết $t < T$. Khoảng trong $m(t)$ chứa $[a, b]$. Vậy với hầu hết $t$, tích phân của $|u - v|$ trên $[a, b]$ không vượt quá số này, với mọi $T > t$ hữu tỉ và mọi $a < b$ hữu tỉ. Ta cho $T$ giảm về $t$ và xấp xỉ các số thực $a, b$ bằng các số hữu tỉ. Các tích phân phụ thuộc liên tục vào các cận của chúng, và @eq:pcs-contraction được suy ra từ đó. Để có @eq:pcs-l1, cho $a \to -\infty$ và $b \to \infty$.
 :::
 
-::: corollary cor:pcs-unique (Tính duy nhất và so sánh)
+::: corollary cor:pcs-unique (Tính duy nhất và so sánh) {lean="none: needs Kruzkov's contraction theorem, which Mathlib does not have"}
 Cho $f \in C^1(\mathbb{R})$.
 
 1. Với mỗi hàm đo được bị chặn $g$, bài toán @eq:pcs-law có nhiều nhất một nghiệm entropy, sai khác những thay đổi trên một tập có độ đo $0$.
