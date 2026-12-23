@@ -12,11 +12,13 @@ func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {
 		q[n-1][n-1] = -1
 	}
 	for s := n - 2; s >= 0; s-- { // the size is k = n - s
-		w := make([]float64, n)
-		for i := s; i < n; i++ {
-			w[i] = r.NormFloat64()
+		w, l := make([]float64, n), 0.0
+		for l == 0 { // a zero vector has no direction
+			for i := s; i < n; i++ {
+				w[i] = r.NormFloat64()
+			}
+			l = norm(w)
 		}
-		l := norm(w)
 		for i := range w {
 			w[i] = -w[i] / l
 		}

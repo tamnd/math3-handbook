@@ -6,7 +6,7 @@ title: Notes
 
 Hurwitz built invariants of a continuous group in 1897 by integration over the group, with the rotation groups as the main example [@hurwitz1897]. Weyl used such integrals for the representations of the semisimple groups [@weyl1925]. Haar constructed an invariant measure on each locally compact group with a countable base [@haar1933]. Weil proved existence and uniqueness for all locally compact groups [@weil1940].
 
-Crofton studied straight lines drawn at random in a plane [@crofton1868]. Stewart wrote random orthogonal matrices as products of Householder reflections [@stewart1980], and Diaconis and Shahshahani extended the idea to chains of subgroups in other compact groups [@diaconisshahshahani1987]. For large $n$ Weingarten compared the means of products of entries with those of independent normal numbers [@weingarten1978].
+Crofton studied straight lines drawn at random in a plane [@crofton1868]. Stewart wrote random orthogonal matrices as products of Householder reflections [@stewart1980]. Diaconis and Shahshahani gave an algorithm that uses a chain of subgroups of a compact group [@diaconisshahshahani1987]. For large $n$ Weingarten compared the means of products of entries with those of independent normal numbers [@weingarten1978]. Collins and Śniady have exact formulas for polynomials in the entries of a random unitary matrix, for every $n$ [@collinssniady2006].
 
 ## Other books
 

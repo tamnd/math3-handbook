@@ -38,7 +38,7 @@ For $O(n)$ we can build the matrix from small to large, with one random vector f
 Input: $n \ge 1$. Output: a random element of $O(n)$ with the law $\mu_{O(n)}$.
 
 1. Let $Q$ be the $1 \times 1$ matrix $(\varepsilon)$, where $\varepsilon$ is $1$ or $-1$ with probability $\frac12$ each.
-2. For $k = 2, \dots, n$ take $x \in \mathbb{R}^k$ with independent standard normal entries, and let $v = x/|x|$. Replace $Q$ by $A(v)\begin{pmatrix} 1 & 0 \\ 0 & Q \end{pmatrix}$.
+2. For $k = 2, \dots, n$ take $x \in \mathbb{R}^k$ with independent standard normal entries. If $x = 0$, take a new $x$. Let $v = x/|x|$, and replace $Q$ by $A(v)\begin{pmatrix} 1 & 0 \\ 0 & Q \end{pmatrix}$.
 3. Return $Q$.
 :::
 
@@ -53,11 +53,13 @@ func RandomOrthogonal(r *rand.Rand, n int) [][]float64 {
         q[n-1][n-1] = -1
     }
     for s := n - 2; s >= 0; s-- { // the size is k = n - s
-        w := make([]float64, n)
-        for i := s; i < n; i++ {
-            w[i] = r.NormFloat64()
+        w, l := make([]float64, n), 0.0
+        for l == 0 { // a zero vector has no direction
+            for i := s; i < n; i++ {
+                w[i] = r.NormFloat64()
+            }
+            l = norm(w)
         }
-        l := norm(w)
         for i := range w {
             w[i] = -w[i] / l
         }
@@ -81,7 +83,7 @@ All six differ from the exact numbers by less than $2$ standard errors. The entr
 :::
 
 ::: check chk:lhaa-computing
-1. For which $n$ does @alg:lhaa-subgroup with $\varepsilon = 1$ always give a matrix of determinant $1$?
+1. For which $n$ does @alg:lhaa-subgroup with $\varepsilon = 1$ give a matrix of determinant $1$ with probability $1$?
 2. How many normal numbers does @alg:lhaa-subgroup use, and how many does @prop:lhaa-qr use?
 3. Change step 1 of @alg:lhaa-random-rotation: choose $x$ uniformly in the cube $[-1, 1]^4$. Which points can we reject to get the correct law?
 :::
