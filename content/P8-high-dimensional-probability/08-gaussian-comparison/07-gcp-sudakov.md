@@ -23,7 +23,7 @@ If $N(T, d, \varepsilon)$ is finite, there are at least $N(T, d, \varepsilon)$ p
 A numerical integration gives the ratio $0.678$ for $N = 2$, and larger ratios for $3 \le N \le 1{,}000$. @fig:gcp-sudakov compares the bound @eq:gcp-separated with the supremum.
 
 ::: figure fig:gcp-sudakov {fig=p8-gcp-sudakov width=0.95 panels=2}
-(a) An ellipse with the half axes $1$ and $\frac12$ and $13$ points in it with distances of at least $\varepsilon = 0.4$. (b) The bound @eq:gcp-separated for sets of separated points that a random search found, against $\varepsilon$. The dashed line is the mean of the supremum over the ellipse, $0.966$.
+(a) An ellipse with the half axes $1$ and $\frac12$ and $13$ points in it with distances of at least $\varepsilon = 0.4$. The circles have the radius $0.2$. (b) The bound @eq:gcp-separated for sets of separated points that a random search found, against $\varepsilon$. The dashed line is the mean of the supremum over the ellipse, $0.966$.
 :::
 
 ::: example ex:gcp-ball-covering (The ball)

@@ -13,7 +13,7 @@ is the **Gaussian width** of $T$.
 For a unit vector $u$ the number $\sup_{s, t \in T} \langle u, s - t \rangle$ is the distance of the two supporting planes of $T$ with the normal direction $u$, as in @fig:gcp-width. By rule 3 below, $w(T)$ is half the mean of this distance for $u = g/\lvert g \rvert$, with the weight $\lvert g \rvert$.
 
 ::: figure fig:gcp-width {fig=p8-gcp-width width=0.7}
-A convex set and its width in the direction $u$. The dashed lines are orthogonal to $u$. They touch the set at a point $t$ with the largest $\langle u, t \rangle$ and at a point $s$ with the smallest $\langle u, s \rangle$.
+A convex set and its width in the direction $u$, the length of the double arrow. The dashed lines are orthogonal to $u$. They touch the set at a point $t$ with the largest $\langle u, t \rangle$ and at a point $s$ with the smallest $\langle u, s \rangle$.
 :::
 
 ::: proposition prop:gcp-width (Rules for the width) {lean="none: not in Mathlib"}

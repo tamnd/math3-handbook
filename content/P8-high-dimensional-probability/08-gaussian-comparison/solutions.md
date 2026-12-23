@@ -104,9 +104,7 @@ So $q_k q_{k+1} = k^2/(b_k b_{k+1}) = \big( 1 + \frac9{k^2(64k^2 - 16)} \big)^{-
 :::
 
 ::: solution exr:gcp-maurey
-Let $x = \sum_i \lambda_i v_i$ and let $Z$ be $v_i$ with probability $\lambda_i$, so that $\mathbb{E} Z = x$. For an independent copy $Z'$
-$$ \mathbb{E} \lvert Z - Z' \rvert^2 = \mathbb{E} \lvert Z - x \rvert^2 + \mathbb{E} \lvert Z' - x \rvert^2 - 2 \, \mathbb{E} \langle Z - x, Z' - x \rangle = 2 \, \mathbb{E} \lvert Z - x \rvert^2 , $$
-since the last mean is $0$. The diameter is at most $1$, so $\mathbb{E} \lvert Z - x \rvert^2 \le \frac12$. Let $k = \lceil 1/\varepsilon^2 \rceil$, and let $Z_1, \ldots, Z_k$ be independent copies of $Z$. The mixed terms again have the mean $0$, so
+Let $x = \sum_i \lambda_i v_i$ and let $Z$ be $v_i$ with probability $\lambda_i$, so that $\mathbb{E} Z = x$. For an independent copy $Z'$ the mean of $\langle Z - x, Z' - x \rangle$ is $0$, so $\mathbb{E} \lvert Z - Z' \rvert^2 = 2 \, \mathbb{E} \lvert Z - x \rvert^2$. The diameter is at most $1$, so $\mathbb{E} \lvert Z - x \rvert^2 \le \frac12$. Let $k = \lceil 1/\varepsilon^2 \rceil$, and let $Z_1, \ldots, Z_k$ be independent copies of $Z$. The mixed terms again have the mean $0$, so
 $$ \mathbb{E} \Big\lvert \frac1k \sum_{i=1}^k Z_i - x \Big\rvert^2 = \frac1k \, \mathbb{E} \lvert Z - x \rvert^2 \le \frac1{2k} \le \frac{\varepsilon^2}2 < \varepsilon^2 . $$
 So for some choice of the vertices the mean of $k$ of them has a distance smaller than $\varepsilon$ from $x$. The means of $k$ vertices are points of $K$, and there are at most $V^k$ of them. They do not depend on $x$, so they are the centres of a cover of $K$.
 :::
@@ -182,8 +180,7 @@ example {n : ℕ} (x : Fin n → ℝ) (β M : ℝ) (hβ : 0 < β)
     rw [← Real.log_exp (β * M)]
     exact Real.log_le_log (Real.exp_pos _) h1
   have h4 : Real.log (∑ i, Real.exp (β * x i)) ≤ Real.log n + β * M := by
-    rw [← Real.log_exp (β * M), ← Real.log_mul hn.ne' (Real.exp_pos _).ne',
-      Real.log_exp]
+    rw [← Real.log_exp (β * M), ← Real.log_mul hn.ne' (Real.exp_pos _).ne']
     exact Real.log_le_log ((Real.exp_pos _).trans_le h1) h2
   constructor
   · rw [one_div, ← div_eq_inv_mul, le_div_iff₀ hβ]; linarith
