@@ -111,4 +111,4 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The path to F17 Descriptive Set Theory and Borel Combinatorics: Sections 1.1 to 1.5, 1.7, 1.8, 2.1 to 2.6 and 3.1 to 3.7. Then come Sections 4.1 to 4.4, 4.6, 4.7, 5.1 to 5.8, 6.1 to 6.6, 7.1 to 7.6 and 7.8. Last come Sections 9.1 to 9.8 and 10.1 to 10.3, and Chapter 11.
 - The path to G43 Set-Theoretic Topology: the path to F17 without Chapters 10 and 11, and with Section 9.9.
 - Machines: the shortest path to the milestone, and Chapter 12.
-- A course of one semester: Sections 1.1 to 1.7, 2.1 to 2.6 and 3.1 to 3.5, and Sections 4.1 to 4.8, 5.1 to 5.8 and 6.1 to 6.8. It ends with the milestone and a model without choice.
+- A course of one semester: Sections 1.1 to 1.7, 2.1 to 2.6 and 3.1 to 3.5. Then come Sections 4.1 to 4.8, 5.1 to 5.8 and 6.1 to 6.8. It ends with the milestone and a model without choice.

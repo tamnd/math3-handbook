@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/F9-forcing/00-front/01-f9-how-to-use.md
-source_hash: "d91736cf"
+source_hash: "5e9dcc2e"
 translator: agent
 reviewed_by: ""
 ---

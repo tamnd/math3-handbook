@@ -14,7 +14,7 @@ Chapter 11 defined the Borel and the projective sets and proved that open games 
 
 ## G43 Set-Theoretic Topology
 
-Section 3.7 found a Suslin line in $\mathbf{L}$, and Section 9.7 gave a model without one. Questions about topological spaces often behave in this way. G43 decides such questions with the axioms and the models of Chapters 3 and 9. Its milestone is Moore's space of 2006, which ZFC alone provides: it is regular, hereditarily Lindelöf and not separable. It also needs G27.
+Section 3.7 found a Suslin line in $\mathbf{L}$, and Section 9.7 gave a model without one. Questions about topological spaces often behave in this way. G43 decides such questions with the axioms and the models of Chapters 3 and 9. Its milestone is Moore's space of 2006, which exists in ZFC without a further axiom: it is regular, hereditarily Lindelöf and not separable. It also needs G27.
 
 ## F10 Topos Theory
 
@@ -42,4 +42,4 @@ Five books cover much of the ground of this one, each with its own order and tas
 - A. S. Kechris, *Classical Descriptive Set Theory*, is the reference for the Borel and the projective sets of Chapter 11.
 - N. Weaver, *Forcing for Mathematicians*, is short, and it goes fast to uses in analysis and algebra. It goes well with Chapters 4 to 6 and 9.
 
-Reread your own notes with one question in mind: in which model does each sentence hold? Put the statements of the book in a table with four columns: $\mathbf{L}$, the extension of Section 6.4, the extension of Section 6.6, and a model of Martin's axiom. Fill in CH, the principle ◊, Suslin's hypothesis and the value of $2^{\aleph_1}$. Some places in the table have no answer from the text alone, and to fill them is good practice.
+Reread your own notes with one question in mind: in which model does each sentence hold? Put the statements of the book in a table with four columns: $\mathbf{L}$, the extension of Section 6.4, the extension of Section 6.6, and a model of Martin's axiom. Fill in CH, the principle ◊, Suslin's hypothesis and the value of $2^{\aleph_1}$. Some places in the table have no answer in the text, and to fill them is good practice.
