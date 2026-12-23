@@ -16,6 +16,8 @@ Geometry has another notion of a constructible set, for unions of locally closed
 
 The *order of construction* of $x \in \mathbf{L}$ is the least $\alpha$ with $x \in L_{\alpha + 1}$. The least $\beta$ with $x \in L_\beta$ is always a successor, since the limit stages are unions.
 
+@fig:cstr-two-cones compares the two hierarchies.
+
 ::: figure fig:cstr-two-cones {fig=f9-cstr-two-cones width=0.8}
 The cone of $\mathbf{V}$ and the cone of $\mathbf{L}$ on the same axis of ordinals. Up to $\omega$ the stages agree. Above $\omega$ the stage $L_\alpha$ is a part of $V_\alpha$. Both contain the same ordinals. It is possible that the two cones are equal.
 :::
@@ -46,6 +48,8 @@ Let $\kappa = |\alpha|$. Fix a bijection $g$ from $\kappa$ onto $\alpha$. By @th
 
 *The recursion.* We define maps $f_\beta$ from $\kappa$ onto $L_\beta$ for $1 \le \beta \le \alpha$. Let $f_1(\xi) = 0$ for each $\xi$, and let $f_{\beta + 1} = (f_\beta)^+$. For a limit $\lambda$ and a pair $(\xi, \eta)$ with the number $\zeta < \kappa$, let $f_\lambda(\zeta) = f_{g(\xi)}(\eta)$ if $1 \le g(\xi) < \lambda$, and $f_\lambda(\zeta) = 0$ if not. As $g$ is onto $\alpha$, the values $g(\xi)$ include each $\beta < \lambda$, so $f_\lambda$ is onto $L_\lambda$. No step makes a choice, so this is a recursion as in @thm:tfr-recursion. Now $f_\alpha$ maps $\kappa$ onto $L_\alpha$. If we send $x \in L_\alpha$ to the least $\xi$ with $f_\alpha(\xi) = x$, we get an injection into $\kappa$. So $|L_\alpha| \le \kappa$.
 :::
+
+@fig:cstr-sizes compares the sizes of $V_\alpha$ and $L_\alpha$.
 
 ::: figure fig:cstr-sizes {fig=f9-cstr-sizes width=0.95}
 The sizes of the stages near $\omega$. The upper row is $V_\alpha$, and the lower row is $L_\alpha$. They are equal up to $\omega$. After that each $L_\alpha$ with countable $\alpha$ is countable, and $V_{\omega + 1}$ already has $2^{\aleph_0}$ elements. The number $\beth_{\omega_1}$ (@def:crd-beth) comes from $\aleph_0$ by $\omega_1$ steps of the power set. The first stage $L_\alpha$ that is not countable is $L_{\omega_1}$.
@@ -79,7 +83,7 @@ The same works for a set $Y \subseteq V_\omega$: it is in $L_{\omega + 1}$ if an
 
 *Part 2.* By the theorem of Tarski (@thm:inc-tarski), $\mathrm{Tr}$ is not arithmetical, so it is not in $L_{\omega + 1}$ by part 1.
 
-We show that it is one stage higher. Let $S_n$ be the set of the pairs $(g, a)$ with these properties: $g$ is the Gödel number of a formula $\psi$ with at most $n$ connectives and quantifiers, $a$ is an assignment of numbers to its free variables, and $\mathfrak{N} \models \psi[a]$. Each $S_n$ is a subset of $V_\omega$.
+We show that it is one stage higher. Let $S_n$ be the set of the pairs $(g, a)$ with $\mathfrak{N} \models \psi[a]$. Here $g$ is the Gödel number of a formula $\psi$ with at most $n$ connectives and quantifiers, and $a$ is an assignment of numbers to its free variables. Each $S_n$ is a subset of $V_\omega$.
 
 *Each $S_n$ is in $L_{\omega + 1}$.* We use induction on $n$. For $n = 0$ the formulas are equations and inequalities between terms, and a program finds their truth values. So $S_0$ is definable over $V_\omega$. If a formula defines $S_n$ over $V_\omega$, then we get one for $S_{n+1}$. For example, $(g, a) \in S_{n+1}$ for a formula $g$ of the form $\exists v_i\, \psi$ holds if some number $b$ gives $(g', a') \in S_n$. Here $g'$ is the Gödel number of $\psi$, and $a'$ is $a$ with the value $b$ at $v_i$. The other cases are similar. The formula for $S_{n+1}$ is longer than the one for $S_n$, so this gives no single formula over $V_\omega$ for all $n$.
 
@@ -87,6 +91,8 @@ We show that it is one stage higher. Let $S_n$ be the set of the pairs $(g, a)$ 
 $$ t \in \mathrm{Tr} \iff \text{there are } n \in \omega \text{ and } S \text{ such that } S \text{ obeys the rules up to } n \text{ and } (t, \emptyset) \in S . $$
 Over $L_{\omega + 1}$ the variable $S$ finds each $S_n$, as we proved. So this formula defines $\mathrm{Tr}$ over $L_{\omega + 1}$, and $\mathrm{Tr} \in L_{\omega + 2}$.
 :::
+
+@fig:cstr-arithmetic shows where these sets of numbers appear.
 
 ::: figure fig:cstr-arithmetic {fig=f9-cstr-arithmetic width=0.95}
 The sets of natural numbers in the first stages. The finite sets are in $L_\omega$, the arithmetical sets in $L_{\omega + 1}$, and the set $\mathrm{Tr}$ of the true sentences appears in $L_{\omega + 2}$. Then new sets go on to appear.

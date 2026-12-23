@@ -39,6 +39,8 @@ Part 1 is a theorem of ZF. In part 2, $N$ is given by a formula, so this is a sc
 *Part 2.* Let $x \in \mathbf{L}$, with $x \in L_\alpha$. Then $\alpha \in N$, since $N$ contains all ordinals. By @prop:cstr-l-absolute for $M = N$ we have $L_\alpha \in N$. As $N$ is transitive, $x \in N$. So $\mathbf{L} \subseteq N$. And $\mathbf{L}^N$ is the union of the sets $L_\alpha^N = L_\alpha$ with $\alpha \in N$. These are all stages.
 :::
 
+@fig:cstr-minimal shows part 2 for three inner models.
+
 ::: figure fig:cstr-minimal {fig=f9-cstr-minimal width=0.95}
 Three inner models with $\mathbf{L}$ inside each. They have the same ordinals, and they differ in width. A person in any of them who builds the constructible sets gets the same class $\mathbf{L}$.
 :::

@@ -2,7 +2,13 @@
 title: The constructible universe L
 ---
 
-The stage $V_{\omega + 1}$ of the cumulative hierarchy has more elements than there are natural numbers. Its construction takes only a few words: take all subsets of $V_\omega$. What does "all" mean here? The axioms of set theory leave this open, and this is one reason why they do not decide the continuum hypothesis.
+The set $V_3$ has the four elements $0$, $1 = \{0\}$, $\{1\}$ and $2 = \{0, 1\}$, so it has 16 subsets. Can we name each subset by a formula? @fig:cstr-opening does it for 14 of them, with seven formulas and their negations.
+
+::: figure fig:cstr-opening {fig=f9-cstr-opening width=0.95}
+The 16 subsets of $V_3$ in eight pairs. In each row the four dots stand for $0$, $1$, $\{1\}$ and $2$, and the filled dots are the elements of the subset. The formula picks the subset on the left, and its negation picks the complement on the right. One formula is left to the reader.
+:::
+
+For infinite sets the answer changes. The stage $V_{\omega + 1}$ of the cumulative hierarchy contains all subsets of $V_\omega$, and there are more of them than formulas. What does "all" mean here? The axioms of set theory leave this open, and this is one reason why they do not decide the continuum hypothesis.
 
 Kurt Gödel gave the word "all" a smaller meaning. A new stage gets only those subsets that a formula can name. The stages with this rule are $L_0, L_1, L_2, \dots$, and they go on through all ordinals. This chapter builds their union $\mathbf{L}$ and shows that it is a model of ZF. It also has a property that no other inner model has: it is contained in each of them.
 

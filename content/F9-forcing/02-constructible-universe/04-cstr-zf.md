@@ -27,6 +27,8 @@ Let $\beta_0 = \alpha + 1$, and let $\beta_{n+1}$ be the larger one of $\beta_n 
 Now we prove @eq:cstr-reflection by induction on the formula. For atomic formulas it is clear, and it goes through $\neg$ and $\wedge$. For $\exists y\, \psi$ with $\bar{a} \in L_\beta$: if it is true in $L_\beta$, then the witness $b \in L_\beta$ has $\psi^{L_\beta}(b, \bar{a})$, so $\psi^{L_\theta}(b, \bar{a})$ by induction. If it is true in $L_\theta$, then there is a witness in $L_\beta$, and we use the induction in the other direction.
 :::
 
+@fig:cstr-reflection shows the steps of the proof.
+
 ::: figure fig:cstr-reflection {fig=f9-cstr-reflection width=0.85}
 A stage $L_\beta$ that reflects a formula $\exists y\, \psi(y, a)$. For each $a \in L_{\beta_n}$ that has a witness in $\mathbf{L}$, there is one in $L_{\beta_{n+1}}$. The union $L_\beta$ of these stages contains a witness for each of its elements that has one at all.
 :::

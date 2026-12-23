@@ -32,7 +32,7 @@ In the other direction, @eq:cstr-od is itself a formula of set theory. It names 
 
 We order the finite sequences of ordinals. First we compare the largest entries, then the lengths, and then the entries from left to right. For example,
 $$ (3, 1) < (0, 5) < (5, 0) < (0, 0, 5) < (\omega) . $$
-The empty sequence comes first. This is a well-order: in a nonempty class of sequences we first take those with the least maximum, then those with the least length, and then the least first entry, the least second entry, and so on. For each ordinal $\mu$ the sequences with maximum at most $\mu$ form a set. So the sequences before a given one form a set, and we can count all sequences by the ordinals. Let $s_\xi$ be the sequence with the number $\xi$.
+The empty sequence comes first. This is a well-order. Indeed, in a nonempty class of sequences we first take those with the least maximum, and then those with the least length. Then we take the least first entry, the least second entry, and so on. For each ordinal $\mu$ the sequences with maximum at most $\mu$ form a set. So the sequences before a given one form a set, and we can count all sequences by the ordinals. Let $s_\xi$ be the sequence with the number $\xi$.
 
 Let $s_\xi = (\beta, n, \gamma_1, \dots, \gamma_k)$ with $n < \omega$ and a code $d(n) = \varphi$, and suppose that exactly one $x \in V_\beta$ satisfies @eq:cstr-od. Then let $E(\xi) = x$. In all other cases let $E(\xi) = \emptyset$. So $E$ is a class function on the ordinals, given by a formula without parameters, and
 $$ \mathrm{OD} = \{E(\xi) : \xi \in \mathbf{Ord}\} . $$ {#eq:cstr-list}
@@ -41,6 +41,8 @@ Here $\emptyset$ is ordinal definable, so the second case adds nothing.
 ::: theorem thm:cstr-hod (HOD is a model of ZFC)
 ZF proves that $\mathbf{HOD}$ is an inner model, and that the axiom of choice is true in $\mathbf{HOD}$.
 :::
+
+@fig:cstr-hod shows where this model lies.
 
 ::: figure fig:cstr-hod {fig=f9-cstr-hod width=0.95}
 The three classes $\mathbf{L} \subseteq \mathbf{HOD} \subseteq \mathbf{V}$. ZFC does not decide if one of the two inclusions is an equality. The table on the right shows what is possible.

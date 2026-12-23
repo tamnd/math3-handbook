@@ -29,6 +29,8 @@ The whole rest of this volume uses the same $\sigma$. We do not need to write it
 *$M \subseteq L_\delta$.* Let $x \in M$. The sentence $\mathbf{V} = \mathbf{L}$ is true in $M$. So there is an ordinal $\alpha \in M$ such that "$x \in L_\alpha$" is true in $M$. As $L_\alpha^M = L_\alpha$, this gives $x \in L_\alpha$, and $\alpha < \delta$.
 :::
 
+@fig:cstr-recognition shows the two inclusions of the proof.
+
 ::: figure fig:cstr-recognition {fig=f9-cstr-recognition width=0.95}
 A transitive set $M$ in which $\sigma$ is true, and the stage $L_\delta$ with the same ordinals. For $\alpha < \delta$ the set $L_\alpha$ is in $M$, so $L_\delta \subseteq M$. Each $x \in M$ is in some $L_\alpha$ with $\alpha \in M$, so $M \subseteq L_\delta$.
 :::

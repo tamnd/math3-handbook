@@ -13,11 +13,7 @@ Try "each set is an element of $x$, or is $x$, or contains $x$". For $x = 1$ thi
 | $\{1\}$ | $\exists y\, \exists z\ (z \in y \wedge y \in x \wedge z \notin x)$ | $x$ is not transitive |
 | $2$ | $\exists y\, \exists z\ (y \in z \wedge y \in x \wedge z \in x)$ | $x$ has two elements, one inside the other |
 
-Now each of the 16 subsets of $V_3$ has a formula too. For $\{0, 2\}$ we take "$x$ is empty, or $x$ has two elements, one inside the other". In general we join the formulas of the elements by "or". For some subsets a shorter formula exists: $x \in y$ for some $y$ picks $\{0, 1\}$. @fig:cstr-opening shows such formulas.
-
-::: figure fig:cstr-opening {fig=f9-cstr-opening width=0.95}
-The 16 subsets of $V_3$ in eight pairs. In each row the four dots stand for $0$, $1$, $\{1\}$ and $2$, and the filled dots are the elements of the subset. The formula picks the subset on the left, and its negation picks the complement on the right. One formula is left to the reader.
-:::
+Now each of the 16 subsets of $V_3$ has a formula too. For $\{0, 2\}$ we take "$x$ is empty, or $x$ has two elements, one inside the other". In general we join the formulas of the elements by "or". For some subsets a shorter formula exists: $x \in y$ for some $y$ picks $\{0, 1\}$. @fig:cstr-opening at the start of the chapter has such formulas for the subsets.
 
 So a formula can name each subset of $V_3$. The same is true for $V_4$ and its 65536 subsets, and for each $V_n$ with $n \in \omega$. We may think that the power set of $A$ and "the subsets of $A$ that a formula picks" are the same thing.
 

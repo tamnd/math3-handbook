@@ -160,12 +160,12 @@ The first step shows that a set with one element $a$ is definable, by the formul
 :::
 
 ::: solution exr:cstr-inner-model-test
-1. We use @prop:absm-axiom-tests. Extensionality and foundation are true in the transitive class $N$, and separation is true by hypothesis. $N$ contains $\omega$, so infinity is true. For each other axiom we need one element $y$ of $N$ that contains certain elements of $N$, and it is enough that these form a set $x$ in $\mathbf{V}$: then $x \subseteq N$, and $x \subseteq y$ for some $y \in N$.
+1. We use @prop:absm-axiom-tests. Extensionality and foundation are true in the transitive class $N$, and separation is true by hypothesis. $N$ contains $\omega$, so infinity is true. For each other axiom we need one element $y$ of $N$ that contains certain elements of $N$. It is enough that these form a set $x$ in $\mathbf{V}$. Then $x \subseteq N$, and $x \subseteq y$ for some $y \in N$.
    - *Pairing:* $x = \{a, b\}$ with $a, b \in N$.
    - *Union:* $x = \bigcup A$ with $A \in N$. As $N$ is transitive, $x \subseteq N$.
    - *Power set:* $x = \mathcal{P}(A) \cap N$.
    - *Replacement:* $x$ is the set of the values $z \in N$ that the formula gives for the elements of $A$. It exists by replacement in $\mathbf{V}$.
-   
+
    So $N$ is a transitive class that contains all ordinals and satisfies ZF.
 2. Let $N$ be an inner model and $x \subseteq N$ a set. Let $\beta$ be an ordinal above the ranks of all elements of $x$. The rank is absolute for $N$, by @prop:absm-recursive-notions. So $N$ contains the set that $N$ calls $V_\beta$, and this is $V_\beta \cap N$. It is an element of $N$, and $x$ is a subset of it.
 :::
