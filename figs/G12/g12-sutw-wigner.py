@@ -47,7 +47,7 @@ ALT = ("Two graphs over the interval from 0 to 180 degrees. Left: a falling curv
 
 @figure("g12-sutw-wigner", size=(FULL, 2.7), panels=2, aspect="auto", share=False, alt=ALT)
 def picture(l, r):
-    where = {l: [(16, "0", "above right"), (36, "1", "below left"), (64, "2", "above right"), (84, "3", "below right"),
+    where = {l: [(16, "0", "above right"), (36, "1", "below left"), (60, "2", "above"), (84, "3", "below right"),
                  (104, "4", "above left")],
              r: [(60, "0, 4", "above"), (30, "1", "above"), (110, "2", "left"), (30, "3", "below"), None]}
     for c, j in ((l, 0), (r, 2)):
@@ -62,7 +62,7 @@ def picture(l, r):
             if where[c][k]:
                 i, name, pos = where[c][k]
                 c.label((float(np.degrees(B[i])), float(D[i, j, k])), f"k = {name}", pos=pos, gap=2.5, size="footnotesize")
-        c.label((180, 0), r"180^\circ", pos="below", gap=4, size="footnotesize")
+        c.label((180, 0), r"180^\circ", pos="below right", gap=4, size="footnotesize")
     l.label((90, 0), r"90^\circ", pos="below", gap=4, size="footnotesize")
     r.point((90, -0.5), r=2.2)
     r.label((90, -0.5), r"(90^\circ, -\tfrac12)", pos="below", gap=4, size="footnotesize")
