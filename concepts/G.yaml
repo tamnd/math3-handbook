@@ -12088,3 +12088,72 @@
     vi: [vết của các phẫu thuật]
   home: G9/07-handle-decompositions/08-hndl-low
   prerequisites: [surgery-on-sphere]
+- id: cobordism
+  term:
+    en: cobordism
+    vi: cobordism
+  forms:
+    en: [cobordisms]
+    vi: [các cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [manifold-with-boundary, boundary-orientation]
+- id: cobordism-group
+  term:
+    en: cobordism group
+    vi: nhóm cobordism
+  forms:
+    en: [cobordism groups]
+    vi: [các nhóm cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism, abelian-group]
+- id: cobordism-ring
+  term:
+    en: cobordism ring
+    vi: vành cobordism
+  forms:
+    en: [cobordism rings]
+    vi: [các vành cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism-group, graded-ring]
+- id: framed-submanifold
+  term:
+    en: framed submanifold
+    vi: đa tạp con có khung
+  forms:
+    en: [framed submanifolds]
+    vi: [các đa tạp con có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [embedded-submanifold, normal-bundle]
+- id: framed-cobordism
+  term:
+    en: framed cobordism
+    vi: cobordism có khung
+  forms:
+    en: [framed cobordisms]
+    vi: [các cobordism có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [framed-submanifold, cobordism]
+- id: thom-space
+  term:
+    en: Thom space
+    vi: không gian Thom
+  forms:
+    en: [Thom spaces]
+    vi: [các không gian Thom]
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [vector-bundle, one-point-compactification]
+- id: pontryagin-thom-construction
+  term:
+    en: Pontryagin-Thom construction
+    vi: phép dựng Pontryagin-Thom
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [thom-space, tubular-neighbourhood, tautological-bundle]
+- id: signature-of-manifold
+  term:
+    en: signature of a manifold
+    vi: ký số của đa tạp
+  forms:
+    en: [signatures of manifolds]
+    vi: [ký số của các đa tạp]
+  home: G9/08-cobordism/06-cobd-numbers
+  prerequisites: [signature, intersection-form]

@@ -2706,6 +2706,8 @@ symbols:
     concept: sigma-algebra
     volume: P1
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the signature of a closed oriented manifold M, as \sigma(M)'
       - scope: N7
         meaning: the spectrum of a bounded operator T, the z for which z - T has no bounded inverse
       - scope: T1
@@ -2910,6 +2912,8 @@ symbols:
     concept: hypercube-graph
     volume: D1
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the form Q_M on the middle cohomology of a closed oriented manifold M'
       - meaning: the quadratic residue tournament on the residues modulo a prime p
         scope: D4/01-first-moment
       - scope: C8/03-variational-principles
@@ -2997,6 +3001,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the number modulo 2 of a framed link K with the frame v, as \delta(K, v)'
       - scope: T4/05-two-descent
         meaning: the descent map from E(Q) to pairs of classes of rationals modulo squares, for a curve with three rational points of order 2
       - scope: A8/10-frobenius-schur
@@ -3164,6 +3170,8 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the Thom space T_{k,N} of the tautological bundle on the k-planes in the space of dimension N'
       - scope: C3/10-arnoldi-lanczos
         meaning: the k by k symmetric tridiagonal Lanczos matrix T_k with the alpha_j on the diagonal and the beta_j beside it
       - scope: C3/11-gmres
@@ -5466,6 +5474,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the Hopf invariant of a map f from the sphere of dimension 2n - 1 to the n-sphere, as H(f)'
       - scope: N12/08-essential-spectrum
         meaning: the p x p matrix of a periodic Jacobi operator at the quasi-momentum theta, as H(theta)
       - scope: N12/07-perturbation-theory
@@ -8438,6 +8448,8 @@ symbols:
     concept: gmres-method
     volume: C3
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the map c_M from a sphere to the Thom space that comes from a closed submanifold M'
       - meaning: the quantities c_4 and c_6 of a Weierstrass equation
         scope: T4
       - meaning: the Church numeral of n, the term λf x. f^n x
@@ -9214,6 +9226,8 @@ symbols:
     concept: chaitin-omega
     volume: F5
     local:
+      - scope: G9/08-cobordism
+        meaning: 'the group \Omega_n of the closed oriented n-manifolds up to oriented cobordism, and the oriented cobordism ring \Omega_*'
       - scope: C6/05-z-transform
         meaning: 'the edge Omega_c of a filter in continuous time'
       - scope: G13/10-smooth-morphisms
@@ -15127,3 +15141,15 @@ symbols:
     meaning: 'the beta number of a set E in a dyadic cube Q'
     concept: beta-number
     volume: N20
+  # G9 Differential Topology, Chapter 8
+  - latex: '\mathfrak{N}_{.}'
+    meaning: 'the group of the closed n-manifolds up to cobordism, as \mathfrak{N}_n, and the cobordism ring \mathfrak{N}_*'
+    concept: cobordism-group
+    volume: G9
+  - latex: '\mathrm{Th}(.)'
+    meaning: 'the Thom space of a vector bundle E, as \mathrm{Th}(E)'
+    concept: thom-space
+    volume: G9
+  - latex: '\pi_{.}(.)'
+    meaning: 'the homotopy classes of maps from the n-sphere to a space X, as \pi_n(X)'
+    volume: G9
