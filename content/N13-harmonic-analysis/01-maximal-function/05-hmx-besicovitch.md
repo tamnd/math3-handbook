@@ -48,7 +48,7 @@ Left: five discs with radii from $1$ to $1.3$ around a common point $p$. No disc
 
 ## The weak bound
 
-::: theorem thm:hmx-radon (Maximal theorem for a Radon measure)
+::: theorem thm:hmx-radon (Maximal theorem for a Radon measure) {lean="none: Mathlib has no maximal function for a Radon measure"}
 Let $\mu$ be a Radon measure on $\mathbb{R}^n$, and let $N_n$ be the number of @thm:hmx-besicovitch.
 
 1. $M_\mu f$ is a Borel function for each $f \in L^1_{\mathrm{loc}}(\mu)$.

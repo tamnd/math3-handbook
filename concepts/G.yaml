@@ -11155,3 +11155,94 @@
     vi: định lý tách cho siêu mặt
   home: G9/03-intersection-mod-2/05-mint-separation
   prerequisites: [mod-2-intersection-number, jordan-brouwer-separation, simply-connected-space]
+# G9 Differential Topology, Chapter 4: oriented intersection theory and the Poincaré-Hopf theorem.
+- id: preimage-orientation
+  term:
+    en: preimage orientation
+    vi: định hướng nghịch ảnh
+  forms:
+    en: [preimage orientations]
+    vi: [các định hướng nghịch ảnh]
+  home: G9/04-oriented-intersection/02-oint-orientation
+  prerequisites: [transverse-maps, orientation-of-manifold, boundary-orientation]
+- id: oriented-intersection-number
+  term:
+    en: oriented intersection number
+    vi: số giao định hướng
+  forms:
+    en: [oriented intersection numbers]
+    vi: [các số giao định hướng]
+  home: G9/04-oriented-intersection/03-oint-number
+  prerequisites: [preimage-orientation, smooth-homotopy, degree-of-smooth-map]
+- id: hopf-degree-theorem
+  term:
+    en: Hopf degree theorem
+    vi: định lý Hopf về bậc
+  home: G9/04-oriented-intersection/04-oint-hopf
+  prerequisites: [oriented-intersection-number, degree-of-smooth-map]
+- id: index-of-zero
+  term:
+    en: index of an isolated zero
+    vi: chỉ số của không điểm cô lập
+  forms:
+    en: [indices of the isolated zeros, index of a zero of a vector field, indices of the zeros of a vector field]
+    vi: [chỉ số của không điểm của trường vectơ, chỉ số của các không điểm của trường vectơ]
+  home: G9/04-oriented-intersection/05-oint-index
+  prerequisites: [vector-field-on-manifold, degree-of-smooth-map, index-of-vector-field]
+- id: thom-form
+  term:
+    en: Thom form
+    vi: dạng Thom
+  forms:
+    en: [Thom forms]
+    vi: [các dạng Thom]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [vector-bundle, differential-form-on-manifold, de-rham-cohomology]
+- id: poincare-dual-form
+  term:
+    en: dual form of a submanifold
+    vi: dạng đối ngẫu của đa tạp con
+  forms:
+    en: [dual forms of submanifolds]
+    vi: [các dạng đối ngẫu của đa tạp con]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [thom-form, tubular-neighbourhood, poincare-duality]
+- id: euler-number-of-bundle
+  term:
+    en: Euler number of a vector bundle
+    vi: số Euler của phân thớ vectơ
+  forms:
+    en: [Euler numbers of vector bundles]
+    vi: [các số Euler của phân thớ vectơ]
+  home: G9/04-oriented-intersection/06-oint-duality
+  prerequisites: [oriented-intersection-number, vector-bundle]
+- id: lefschetz-fixed-point-formula
+  term:
+    en: Lefschetz fixed point formula
+    vi: công thức điểm bất động Lefschetz
+  home: G9/04-oriented-intersection/07-oint-poincare-hopf
+  prerequisites: [poincare-dual-form, lefschetz-number]
+- id: poincare-hopf-theorem-manifolds
+  term:
+    en: Poincaré-Hopf theorem for manifolds
+    vi: định lý Poincaré-Hopf cho đa tạp
+  home: G9/04-oriented-intersection/07-oint-poincare-hopf
+  prerequisites: [index-of-zero, lefschetz-fixed-point-formula, poincare-hopf-theorem, orientation-double-cover]
+- id: linking-number
+  term:
+    en: linking number
+    vi: số móc nối
+  forms:
+    en: [linking numbers]
+    vi: [các số móc nối]
+  home: G9/04-oriented-intersection/08-oint-linking
+  prerequisites: [oriented-intersection-number, degree-of-smooth-map]
+- id: gauss-linking-integral
+  term:
+    en: Gauss linking integral
+    vi: tích phân móc nối Gauss
+  forms:
+    en: [Gauss linking integrals]
+    vi: [các tích phân móc nối Gauss]
+  home: G9/04-oriented-intersection/08-oint-linking
+  prerequisites: [linking-number, integral-of-form]
