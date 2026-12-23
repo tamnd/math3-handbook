@@ -1,7 +1,7 @@
 ---
 title: "Ước và bậc"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/03-cdiv-degree.md
-source_hash: "118b1682"
+source_hash: "263d543c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Không có không điểm nào khác, vì $x = 0$ chỉ tại $(0, 0)$ và $y = 
 
 Cho $\varphi : C \to C'$ là một cấu xạ khác hằng giữa các đường cong. Nó là toàn ánh, và $\varphi^*$ làm cho $k(C)$ thành một mở rộng của $k(C')$ (@cor:cdiv-fields). Cả hai trường đều hữu hạn sinh với bậc siêu việt $1$ trên $k$, nên mở rộng này hữu hạn.
 
-::: definition def:cdiv-morphism-degree (Bậc và chỉ số phân nhánh)
+::: definition def:cdiv-morphism-degree (Bậc và chỉ số phân nhánh) {lean="none: Mathlib has no morphisms of smooth projective curves with pullbacks of functions, so their degree and ramification indices have no statement there"}
 **Bậc của cấu xạ giữa các đường cong** $\varphi : C \to C'$ khác hằng là $\deg \varphi = [k(C) : \varphi^*k(C')]$. *Chỉ số phân nhánh* của $\varphi$ tại $p \in C$ là $e_p = \operatorname{ord}_p(\varphi^*u)$, trong đó $u$ là một phần tử đơn trị hóa tại $\varphi(p)$. Nếu $e_p > 1$ thì $\varphi$ *phân nhánh* tại $p$, và $\varphi(p)$ là một *điểm rẽ nhánh*.
 :::
 
@@ -43,7 +43,7 @@ Hãy xem đa thức $t^3 - 3t$ như một cấu xạ $\mathbb{P}^1 \to \mathbb{P
 Bốn thớ của $\varphi(t) = t^3 - 3t$, với $\operatorname{char} k \ne 2, 3$. Các số lớn là các chỉ số phân nhánh, và các số nhỏ là các giá trị của $t$. Chẳng hạn $t^3 - 3t - 2 = (t + 1)^2(t - 2)$. Mọi thớ đều có tổng $3$.
 :::
 
-::: theorem thm:cdiv-degree (Các điểm trong các thớ)
+::: theorem thm:cdiv-degree (Các điểm trong các thớ) {lean="none: Mathlib has the fundamental identity for Dedekind domains, but not for morphisms of smooth projective curves with the points of a fibre"}
 Cho $\varphi : C \to C'$ là một cấu xạ khác hằng giữa các đường cong xạ ảnh trơn. Với mọi $q \in C'$
 $$ \sum_{p \in \varphi^{-1}(q)} e_p = \deg \varphi . $$ {#eq:cdiv-fibre-sum}
 :::
@@ -65,7 +65,7 @@ Trong định lý này $k(C)$ không nhất thiết tách được trên $k(C')$
 Cho $\operatorname{char} k = p > 0$, và cho $\varphi : \mathbb{P}^1 \to \mathbb{P}^1$ là $t \mapsto t^p$. Khi đó $\varphi^*k(t) = k(t^p)$, và $\deg\varphi = p$. Một phần tử của $k$ có đúng một căn bậc $p$, nên $\varphi$ là song ánh. Vì $t^p - a^p = (t - a)^p$, mỗi chỉ số phân nhánh là $p$. Vậy mỗi thớ là một điểm được tính $p$ lần. Ánh xạ $\varphi$ là một cấu xạ song ánh nhưng không phải là đẳng cấu.
 :::
 
-::: corollary cor:cdiv-degree-zero (Số không điểm bằng số cực điểm)
+::: corollary cor:cdiv-degree-zero (Số không điểm bằng số cực điểm) {lean="none: Mathlib has no morphism to P^1 from a function on a curve, so the count of zeros and poles by [k(C) : k(f)] has no statement there"}
 Cho $f \in k(C)$ khác hằng. Số không điểm của $f$ và số cực điểm của $f$, đếm theo cấp của chúng, đều bằng $[k(C) : k(f)]$. Với mọi hàm khác không $f \in k(C)$ ta có $\deg \operatorname{div} f = 0$.
 :::
 
@@ -73,7 +73,7 @@ Cho $f \in k(C)$ khác hằng. Số không điểm của $f$ và số cực đi�
 Xét $f$ như một cấu xạ $C \to \mathbb{P}^1$ (@prop:cdiv-extend). Nó có bậc $[k(C) : k(f)]$. Tọa độ $t$ của đường thẳng là một phần tử đơn trị hóa tại $0$, và kéo lùi của nó là $f$. Vậy tại một không điểm $p$ của $f$ ta có $e_p = \operatorname{ord}_p f$. Tại một cực điểm ta có $e_p = \operatorname{ord}_p(1/f) = -\operatorname{ord}_p f$. Ta áp dụng @thm:cdiv-degree cho các thớ của $0$ và $\infty$.
 :::
 
-::: corollary cor:cdiv-one-pole (Một cực điểm đơn)
+::: corollary cor:cdiv-one-pole (Một cực điểm đơn) {lean="none: Mathlib has no morphism to P^1 from a function on a curve and no degree of morphisms of curves, so this corollary has no statement there"}
 Nếu một hàm $f \in k(C)$ nào đó có đúng một cực điểm và cực điểm này có cấp $1$ thì $f : C \to \mathbb{P}^1$ là một đẳng cấu.
 :::
 
@@ -104,7 +104,7 @@ Hai ước $D$ và $E$ trên $C$ được gọi là *tương đương tuyến t�
 
 Theo @cor:cdiv-degree-zero các ước tương đương có cùng bậc. Vậy bậc là một đồng cấu toàn ánh $\operatorname{Cl}(C) \to \mathbb{Z}$ với hạt nhân $\operatorname{Cl}^0(C)$. Theo @eq:cdiv-form-quotient mọi thiết diện siêu phẳng của $C \subseteq \mathbb{P}^n$ cùng nằm trong một lớp, và $\operatorname{div} G \sim eH$ với mọi dạng bậc $e$.
 
-::: proposition prop:cdiv-line-classes (Các lớp trên đường thẳng)
+::: proposition prop:cdiv-line-classes (Các lớp trên đường thẳng) {lean="none: Mathlib has no isomorphisms of smooth projective curves with P^1 and no degree map on the class group of P^1 as a curve"}
 Với một đường cong xạ ảnh trơn $C$ ta có $\operatorname{Cl}^0(C) = 0$ khi và chỉ khi $C \cong \mathbb{P}^1$. Vậy $\deg : \operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$ là một đẳng cấu.
 :::
 

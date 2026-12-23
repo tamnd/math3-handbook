@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/G7-algebraic-varieties/07-bezout-theorem/04-bzt-theorem.md
-source_hash: "4de050ab"
+source_hash: "f23320d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 
 Các số $i_p(F, G)$ đến từ các vành địa phương. Tổng của chúng đến từ một vành duy nhất cho cả mặt phẳng, đó là vành phân bậc $S/(F, G)$ với $S = k[x, y, z]$. Ta viết $S_m$ cho các dạng bậc $m$ cùng với $0$, và $S_m = 0$ với $m < 0$.
 
-::: lemma lem:bzt-graded (Vành phân bậc của hai đường cong)
+::: lemma lem:bzt-graded (Vành phân bậc của hai đường cong) {lean="none: the dimensions of the graded pieces of S/(F, G) need the Koszul exact sequence of two forms without a common factor, which Mathlib does not give for graded pieces"}
 Cho $F, G \in S$ là các dạng bậc $d, e \ge 1$ không có nhân tử chung, và $A = S/(F, G)$.
 
 1. $\dim_k A_m = de$ với mọi $m \ge d + e - 2$.
@@ -36,7 +36,7 @@ Với hai đường bậc ba $\dim A_m$ là $1, 3, 6, 8, 9, 9, 9, \dots$ với $
 
 Kết quả chính của chương này là **định lý Bézout cho các đường cong phẳng xạ ảnh**.
 
-::: theorem thm:bzt-bezout (Bézout)
+::: theorem thm:bzt-bezout (Bézout) {lean="none: Mathlib has no intersection numbers of plane curves with their sum over the points of P^2, so Bezout's theorem has no statement there"}
 Cho $F, G \in k[x, y, z]$ là các dạng bậc $d, e \ge 1$ không có nhân tử chung. Cho phép các nhân tử bội, và đặc số là bất kỳ. Khi đó $F$ và $G$ chỉ có hữu hạn điểm chung trong $\mathbb{P}^2$, và
 $$ \sum_{p \in \mathbb{P}^2} i_p(F, G) = de . $$
 :::
@@ -71,7 +71,7 @@ Các chứng minh cũ hơn khử một biến, và chúng cho thấy cách tìm 
 $$ F = \alpha y^d + a_1y^{d - 1} + \dots + a_d , \qquad G = \beta y^e + b_1y^{e - 1} + \dots + b_e , $$
 với $\alpha, \beta \in k$ khác $0$ và các $a_i, b_i \in k[x, z]$ là các dạng bậc $i$ hoặc là $0$. Cho $R(x, z) = \operatorname{Res}_y(F, G)$ là kết thức theo $y$ (A5, @def:splf-resultant). Nó là định thức của ma trận Sylvester (A5, @exr:splf-sylvester), và do đó là một đa thức theo các hệ số $a_i$ và $b_i$. Các đường thẳng đi qua $[0 : 1 : 0]$ là các đường thẳng $cx = az$ với $[a : c] \in \mathbb{P}^1$.
 
-::: proposition prop:bzt-resultant (Các nghiệm của kết thức)
+::: proposition prop:bzt-resultant (Các nghiệm của kết thức) {lean="none: Mathlib has the resultant of two polynomials, but not its homogeneous form in two variables with the orders of its zeros as sums of intersection numbers"}
 Cho $F, G \in k[x, y, z]$ là các dạng bậc $d, e \ge 1$ không có nhân tử chung, và cho $[0 : 1 : 0]$ không nằm trên đường nào trong hai đường. Khi đó $R = \operatorname{Res}_y(F, G)$ là một dạng khác không bậc $de$ theo $x$ và $z$. Cấp của không điểm của nó tại $[a : c]$ là $\sum_p i_p(F, G)$, trong đó $p$ chạy qua các điểm của đường thẳng $cx = az$.
 :::
 

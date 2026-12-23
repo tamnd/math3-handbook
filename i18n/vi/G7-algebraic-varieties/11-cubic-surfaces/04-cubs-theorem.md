@@ -1,7 +1,7 @@
 ---
 title: "Định lý"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/04-cubs-theorem.md
-source_hash: "051d8d72"
+source_hash: "79774697"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bây giờ con số $27$ chỉ là một phép đếm ngắn. Ta chỉ cần nhìn vào một mặt phẳng (@fig:cubs-count).
 
-::: theorem thm:cubs-27 (27 đường thẳng)
+::: theorem thm:cubs-27 (27 đường thẳng) {lean="none: Mathlib has no lines on smooth cubic surfaces with their count; the Lean files only check the configuration of the 27 lines"}
 Mọi mặt bậc ba trơn trong $\mathbb{P}^3$ trên một trường đóng đại số chứa đúng $27$ đường thẳng. Điều này đúng trong mọi đặc số.
 :::
 
@@ -31,7 +31,7 @@ Chứng minh không tìm ra phương trình của các đường thẳng, nhưng
 
 Mặt phải trơn. Mặt $xyz = w^3$ có ba đường thẳng (@ex:grsm-three-lines), và mặt Cayley trong @sec:cubs-real có chín đường. Một mặt nón trên một đường bậc ba chứa vô hạn đường thẳng. Trường phải đóng đại số: trên $\mathbb{R}$ mặt Fermat có ba đường thẳng.
 
-::: corollary cor:cubs-skew (Các đường thẳng chéo nhau)
+::: corollary cor:cubs-skew (Các đường thẳng chéo nhau) {lean="none: the Lean files state the configuration of the 27 lines, but its identification with the lines of a smooth cubic surface needs the 27 lines theorem, which is not there"}
 Cho $l$ là một đường thẳng trên một mặt bậc ba trơn $S$. Có đúng $16$ đường thẳng của $S$ không cắt $l$. Nói riêng, $S$ chứa hai đường thẳng chéo nhau.
 :::
 

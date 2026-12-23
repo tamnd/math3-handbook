@@ -10,7 +10,7 @@ The numbers $b_{ij} = B(p_i, p_j)$ tell which of the four lines meet each other.
 $$ x = b_{12}b_{34} , \quad y = b_{13}b_{24} , \quad z = b_{14}b_{23} , \qquad \Delta = x^2 + y^2 + z^2 - 2xy - 2yz - 2zx . $$ {#eq:grsm-delta}
 If we multiply one of the vectors $p_i$ by $c \in k^*$, then $x$, $y$ and $z$ are multiplied by $c$, and $\Delta$ by $c^2$. So the condition $\Delta \ne 0$ depends only on the lines.
 
-::: theorem thm:grsm-four-lines (Four lines)
+::: theorem thm:grsm-four-lines (Four lines) {lean="none: Mathlib has no Grassmannian G(2, 4) as a variety, so the two lines that meet four general lines have no statement there"}
 Let $k$ be an algebraically closed field of any characteristic.
 
 1. If $\Delta \ne 0$, then exactly two lines in $\mathbb{P}^3$ meet all four lines $L_1, \dots, L_4$. The condition $\Delta \ne 0$ holds on a nonempty open subset of the irreducible variety $\mathrm{Gr}(2, 4)^4$.
@@ -57,7 +57,7 @@ In step 2 the answer is right: a space of dimension at least $3$ gives a project
 
 There is an older way to find the number two: move the lines into a special position in which we can see the answer.
 
-::: proposition prop:grsm-rules (Conditions on lines in space)
+::: proposition prop:grsm-rules (Conditions on lines in space) {lean="none: Mathlib has no lines and planes of P^3 with the incidence of lines, so these conditions on lines in space have no statement there"}
 Let $M, M'$ be lines, $P, P'$ points and $H, H'$ planes in $\mathbb{P}^3$.
 
 1. If $M$ and $M'$ meet in exactly one point $P$ and lie in the plane $H$, then the lines that meet both are the lines through $P$ and the lines in $H$.
@@ -87,7 +87,7 @@ So @eq:grsm-sigma-four is a true statement about four lines in this special posi
 
 For other problems this step is harder. In Schubert's time the number was assumed to stay the same, as long as it remains finite. The fifteenth problem of Hilbert asks for a proof [@hilbert1902b]. The theorem below is one form of the answer. We state it without proof. A *full flag* $E$ in $k^n$ is a chain of subspaces as in @eq:grsm-flag, and $X_I(E)$ is the Schubert variety for the flag $E$ in place of the standard one. Its codimension in $\mathrm{Gr}(r, n)$ is $r(n - r) - d(I)$.
 
-::: theorem thm:grsm-schubert (Schubert calculus, stated)
+::: theorem thm:grsm-schubert (Schubert calculus, stated) {lean="none: Mathlib has no Schubert varieties with their intersections and no cohomology of Grassmannians, so Schubert calculus has no statement there"}
 Let $k$ be algebraically closed of characteristic $0$, and let $0 < r < n$.
 
 1. Let the codimensions of $X_{I_1}, \dots, X_{I_m}$ have the sum $r(n - r)$. There is a nonempty open set of lists $(E^1, \dots, E^m)$ of full flags for which $X_{I_1}(E^1) \cap \dots \cap X_{I_m}(E^m)$ is a finite set. The number $N(I_1, \dots, I_m)$ of its points is the same for all lists in this open set.
