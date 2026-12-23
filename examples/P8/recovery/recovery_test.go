@@ -144,7 +144,7 @@ func TestPrintedNumbers(t *testing.T) {
 		size int
 		want float64
 	}{{300, 0.995}, {461, 0.639}, {1000, 0.004}} {
-		near(t, "share", Missing(rng, 100, k.size, 10000), k.want, 0.012)
+		near(t, "share", Missing(rng, 100, k.size, 10000), k.want, 0.0005)
 	}
 
 	// ex:aps-groups.
