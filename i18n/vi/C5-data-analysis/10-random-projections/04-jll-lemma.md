@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề của Johnson và Lindenstrauss"
 source: content/C5-data-analysis/10-random-projections/04-jll-lemma.md
-source_hash: "7396094d"
+source_hash: "b16b4034"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cận @eq:jll-one-vector đúng cho một vectơ cố định. Một tập $n$ �
 
 ## Bổ đề
 
-::: theorem thm:jll-lemma (Johnson và Lindenstrauss)
+::: theorem thm:jll-lemma (Johnson và Lindenstrauss) {lean="none: the proof rests on the tail bound thm:jll-chi-squared, and Mathlib has no chi-squared law"}
 Cho $0 < \varepsilon < 1$ và $n \ge 2$, cho $x_1, \dots, x_n \in \mathbb{R}^d$, và cho $k$ là một số nguyên với
 $$ k \ge \frac{4 \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$ {#eq:jll-bound}
 Cho $f$ là một phép chiếu ngẫu nhiên Gauss có $k$ hàng. Khi đó với xác suất ít nhất $1/n$, ánh xạ $f$ thỏa @eq:jll-keep với mọi $i$ và $j$. Đặc biệt, có một ánh xạ tuyến tính từ $\mathbb{R}^d$ vào $\mathbb{R}^k$ giữ mọi bình phương khoảng cách của $n$ điểm trong phạm vi các thừa số $1 - \varepsilon$ và $1 + \varepsilon$.
@@ -40,7 +40,7 @@ Bổ đề hứa xác suất $1/n$, tức là $1/1797$ với các ảnh bitmap. 
 
 Một ánh xạ được phép nhìn vào các điểm, và không cần tuyến tính, có thể dùng ít hàng hơn không? K. Larsen và J. Nelson đã chứng minh rằng không thể, sai khác một thừa số hằng [@larsen2017].
 
-::: proposition prop:jll-lower-bound (Larsen và Nelson)
+::: proposition prop:jll-lower-bound (Larsen và Nelson) {lean="none: the proof of Larsen and Nelson is an encoding argument over a large family of point sets, and Mathlib has no lower bounds of this kind for embeddings"}
 Có một hằng số $c > 0$ với tính chất sau. Cho $n, d \ge 2$ là các số nguyên, và cho $\min\{n, d\}^{-0.4999} < \varepsilon < 1$. Khi đó có một tập $n$ điểm trong $\mathbb{R}^d$ sao cho mọi ánh xạ $f$ từ tập đó vào $\mathbb{R}^m$ thỏa @eq:jll-keep đều có $m \ge c \, \varepsilon^{-2} \ln n$.
 :::
 

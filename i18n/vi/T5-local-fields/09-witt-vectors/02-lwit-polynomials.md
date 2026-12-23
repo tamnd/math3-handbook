@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức Witt"
 source: content/T5-local-fields/09-witt-vectors/02-lwit-polynomials.md
-source_hash: "1cf95e56"
+source_hash: "d627607a"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Theo @eq:lwit-dwork-step, vế phải đồng dư với $u_n - \varphi(u_{n - 1}
 
 ## Hệ số nguyên
 
-::: theorem thm:lwit-integral (Mọi đa thức đều tương thích với các $w_n$)
+::: theorem thm:lwit-integral (Sự tồn tại của các đa thức $\Phi_n$)
 Cho $\Phi \in \mathbb{Z}[X, Y]$. Có đúng một dãy đa thức $\Phi_n \in \mathbb{Z}[X_0, \dots, X_n, Y_0, \dots, Y_n]$, $n = 0, 1, 2, \ldots$, sao cho
 $$ w_n(\Phi_0, \dots, \Phi_n) = \Phi\big(w_n(X_0, \dots, X_n), \, w_n(Y_0, \dots, Y_n)\big) \qquad \text{với mọi } n \geq 0 . $$ {#eq:lwit-integral}
 Khẳng định tương tự đúng với $\Phi$ có một ẩn hoặc có nhiều hơn hai ẩn.

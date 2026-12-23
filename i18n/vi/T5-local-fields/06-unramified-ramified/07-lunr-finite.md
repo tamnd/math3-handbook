@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu mở rộng?"
 source: content/T5-local-fields/06-unramified-ramified/07-lunr-finite.md
-source_hash: "d4c7c5ac"
+source_hash: "f6e7e121"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Trong ví dụ này, tỉ lệ là $\frac12 \cdot 2^{-(d(L) - 1)}$. Tổng quát
 $$ \frac{1}{\lvert \operatorname{Aut}(L/K) \rvert} \cdot q^{-(d(L) - n + 1)} . $$ {#eq:lunr-share}
 Ta không chứng minh điều này. Ý tưởng như sau. Ta ánh xạ mỗi phần tử đơn trị hóa của $L$ thành đa thức tối tiểu của nó. Đây là một ánh xạ vào $\mathcal{E}_n$ từ tập các phần tử đơn trị hóa, tức là từ một đĩa bỏ đi một đĩa nhỏ hơn. Mỗi điểm của ảnh đến từ $\lvert \operatorname{Aut}(L/K) \rvert$ phần tử đơn trị hóa. Một định thức Jacobi cho biết ánh xạ làm thay đổi thể tích như thế nào, và sau khi chuẩn hóa, định thức này bằng $q^{-(d(L) - n + 1)}$. Với các mở rộng hiền, thể tích không bị mất đi.
 
-Lớp của $L$ gồm $n/\lvert \operatorname{Aut}(L/K) \rvert$ trường con của $\bar K$. Tổng của mọi tỉ lệ là $1$. Do đó tổng lấy theo các trường con là $n$.
+Lớp của $L$ gồm $n/\lvert \operatorname{Aut}(L/K) \rvert$ trường con của $\bar K$. Tổng của mọi tỉ lệ là $1$. Do đó tổng của $q^{-(d(L) - n + 1)}$ lấy theo tất cả các trường con $L$ này của $\bar K$ là $n$.
 
 ::: theorem thm:lunr-mass (Công thức khối lượng Serre, phát biểu không chứng minh)
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử, và cho $n \geq 1$. Khi đó

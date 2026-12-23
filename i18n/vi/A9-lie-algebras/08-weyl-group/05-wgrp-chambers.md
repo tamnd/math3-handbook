@@ -1,7 +1,7 @@
 ---
 title: "Nhóm và các buồng"
 source: content/A9-lie-algebras/08-weyl-group/05-wgrp-chambers.md
-source_hash: "47e28570"
+source_hash: "04b24e51"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,11 +101,11 @@ Ta tìm $\ell(w)$ mà không dùng từ này. Điểm $wv$ nằm trong $C$. Vậ
 
 Nếu $v \in C$, không phép phản xạ đơn nào cố định $v$. Vậy nhóm con ổn định là $\{e\}$, và theo định lý quỹ đạo-nhóm con ổn định (@thm:act-orbit-stabilizer) quỹ đạo có $\lvert W\rvert$ điểm. Vectơ với $\langle v, \alpha_j\rangle = 1$ với mọi $j$ thuộc loại này. Với một điểm nằm trên một gương quỹ đạo nhỏ hơn, như trong @ex:wgrp-orbit-a2.
 
+@fig:wgrp-permutohedron là một hình của @fig:wgrp-length-a3 trong không gian, với cùng $24$ đỉnh và $36$ cạnh. Trong Chương 11 các điểm của $\overline{C}$ có các giá trị nguyên $\langle v, \alpha_i\rangle$ sẽ làm nhãn cho các môđun.
+
 ::: figure fig:wgrp-permutohedron {fig=a9-wgrp-permutohedron width=0.6}
 Quỹ đạo của $\gamma = (2, 1, 0)$ dưới $W(A_3)$, trong các tọa độ của $D_3$ với $\alpha_1 = \varepsilon_2 - \varepsilon_3$, $\alpha_2 = \varepsilon_1 - \varepsilon_2$, $\alpha_3 = \varepsilon_2 + \varepsilon_3$. $24$ điểm là các đỉnh của một khối bát diện cụt với $8$ lục giác và $6$ hình vuông. Các cạnh của nó nối $w\gamma$ và $ws_i\gamma$. Ba cạnh tại $\gamma$ được vẽ bằng màu, và các cạnh ở phía sau là nét đứt.
 :::
-
-@fig:wgrp-permutohedron là một hình của @fig:wgrp-length-a3 trong không gian, với cùng $24$ đỉnh và $36$ cạnh. Trong Chương 11 các điểm của $\overline{C}$ có các giá trị nguyên $\langle v, \alpha_i\rangle$ sẽ làm nhãn cho các môđun.
 
 ::: check chk:wgrp-chambers
 1. Trong @fig:wgrp-b2-chambers tìm hai buồng kề của buồng $s_1s_2C$. $s_1(s_1s_2C)$ là buồng nào?

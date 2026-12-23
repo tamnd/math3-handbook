@@ -52,7 +52,7 @@ next := Normal2{Mx: mx, My: my, Sxx: sxx/n - mx*mx, Sxy: sxy/n - mx*my, Syy: syy
 
 Write $d_i = x_i - \bar x$, where $\bar x$ is the mean of all $n$ values $x_i$. Let $\hat a + \hat b \, d$ be the least squares line of $y$ on $d$ fitted to the indices in $O$ only, and let $\mathrm{RSS}_O$ be its sum of squared [[residual|residuals]].
 
-::: theorem thm:gmm-missing-normal (EM for a normal pair with missing values)
+::: theorem thm:gmm-missing-normal (EM for a normal pair with missing values) {lean="none: the theorem is about the iterates of EM for a normal pair, and Mathlib has no EM algorithm and no conditional moments of a bivariate normal law, which define its steps"}
 Assume that the $x_i$ with $i \in O$ are not all equal, and start EM with $\tau^2 \ge 0$.
 
 1. After the first step, $\mu_x = \bar x$ and $\sigma_{xx} = \frac1n \sum_i d_i^2$, and they stay fixed.

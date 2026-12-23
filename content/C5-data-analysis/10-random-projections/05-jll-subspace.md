@@ -56,7 +56,7 @@ and each term has the absolute value at most $\lVert y - t \rVert \, \lVert A \r
 
 ## Random matrices embed subspaces
 
-::: theorem thm:jll-subspace (Gaussian subspace embeddings)
+::: theorem thm:jll-subspace (Gaussian subspace embeddings) {lean="none: the proof applies the chi-squared tail bound thm:jll-chi-squared at each point of a net, and Mathlib has no chi-squared law"}
 Let $V$ be a subspace of $\mathbb{R}^n$ of dimension $d$, let $0 < \varepsilon < 1$ and $0 < \delta < 1$, and let
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
 Let $G$ be an $m \times n$ matrix of independent standard normal entries, and let $S = G/\sqrt{m}$. Then with probability at least $1 - \delta$, $S$ is an $\varepsilon$-subspace embedding for $V$.

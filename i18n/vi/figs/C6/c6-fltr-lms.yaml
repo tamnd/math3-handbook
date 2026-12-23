@@ -1,4 +1,4 @@
 # The labels of figs/C6/c6-fltr-lms.py in Vietnamese.
-# Alt: Hai đồ thị của một khoảng cách trên thang logarit theo số bước. Bên trái: với bước 0.02, khoảng cách giảm đến khoảng 0.00002 sau 500 bước, với 0.1 nó giảm đến 0.00001 trước 200 bước, và với 0.4 nó tăng ra khỏi đồ thị. Bên phải: khi bản ghi có nhiễu, đường của 0.1 giảm nhanh rồi ở lại gần 0.09, còn đường của 0.02 giảm chậm rồi ở lại gần 0.03.
+# Alt: Hai đồ thị của một khoảng cách trên thang lôgarit theo số bước. Bên trái: với bước 0.02, khoảng cách giảm đến khoảng 0.00002 sau 500 bước, với 0.1 nó giảm đến 0.00001 trước 200 bước, và với 0.4 nó tăng ra khỏi đồ thị. Bên phải: khi bản ghi có nhiễu, đường của 0.1 giảm nhanh rồi ở lại gần 0.09, còn đường của 0.02 giảm chậm rồi ở lại gần 0.03.
 '(a)~without noise': '(a)~không có nhiễu'
 '(b)~with noise': '(b)~có nhiễu'

@@ -12,6 +12,8 @@ $$ g(x) = f(x) \big( 1 + a \sin(2\pi \log x) \big) $$
 is also a density, and it has the same moments $\mathbb{E} X^k = e^{k^2/2}$ for $k = 0, 1, 2, \ldots$ The Go program computes the moments of $g$ by the midpoint rule in $y = \log x$, with $200000$ steps on $[-30, 30]$. For $k = 0, \ldots, 4$ it gets $1$, $1.648721$, $7.389056$, $90.017131$ and $2980.957987$, which are $e^{k^2/2}$ to six decimal places. Yet $f \ne g$.
 :::
 
+@fig:chf-lognormal draws the two densities.
+
 ::: figure fig:chf-lognormal {fig=p3-chf-lognormal width=1.0 panels=2}
 (a) The lognormal density $f$ and its twin $g = f \cdot (1 + \frac12 \sin(2\pi \log x))$, which has the same moments. (b) The same two laws for $Y = \log X$: the standard normal density and the same density times $1 + \frac12 \sin(2\pi y)$.
 :::

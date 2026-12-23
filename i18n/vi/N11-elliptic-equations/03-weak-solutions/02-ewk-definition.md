@@ -55,11 +55,11 @@ Cho $U_1$ và $U_2$ là các miền Lipschitz rời nhau trong $U$ sao cho $\Gam
 
 1. $-\operatorname{div}(A_i \nabla u_i) = f$ hầu khắp nơi trong $U_i$, với $i = 1, 2$.
 2. $u_1 = u_2$ trên $\Gamma$.
-3. $A_1 \nabla u_1 \cdot \nu = A_2 \nabla u_2 \cdot \nu$ hầu khắp nơi trên $\Gamma$, trong đó $\nu$ là pháp tuyến ngoài của $U_1$.
+3. $A_1 \nabla u_1 \cdot \nu = A_2 \nabla u_2 \cdot \nu$ hầu khắp nơi trên $\Gamma$, trong đó $\nu$ là pháp tuyến hướng ra ngoài của $U_1$.
 :::
 
 ::: proof
-Gần một điểm của $\Gamma$, một trong hai miền, chẳng hạn $U_1$, nằm phía trên một đồ thị Lipschitz. Tập mở nằm dưới đồ thị đó thuộc $U_2$, sai khác một tập có độ đo không. Một miền Lipschitz nằm về một phía của biên của nó, nên ở đó $U_2$ bằng tập mở này. Do đó $\Gamma = U \cap \partial U_1 = U \cap \partial U_2$, và pháp tuyến ngoài của $U_2$ trên $\Gamma$ là $-\nu$.
+Gần một điểm của $\Gamma$, một trong hai miền, chẳng hạn $U_1$, nằm phía trên một đồ thị Lipschitz. Tập mở nằm dưới đồ thị đó thuộc $U_2$, sai khác một tập có độ đo không. Một miền Lipschitz nằm về một phía của biên của nó, nên ở đó $U_2$ bằng tập mở này. Do đó $\Gamma = U \cap \partial U_1 = U \cap \partial U_2$, và pháp tuyến hướng ra ngoài của $U_2$ trên $\Gamma$ là $-\nu$.
 
 *Hàm.* Cho $\varphi \in C_c^\infty(U)$. Theo @eq:esb-divergence trong $U_1$ và trong $U_2$
 $$ \int_U u \, \partial_j \varphi \, dx = -\sum_i \int_{U_i} \varphi \, \partial_j u_i \, dx + \int_\Gamma (u_1 - u_2) \, \varphi \, \nu_j \, dS . $$

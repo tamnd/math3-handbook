@@ -19,7 +19,7 @@ $$ (xf)(m) = x f(m) - f(xm) . $$ {#eq:lieh-hom-module}
 
 ::: example ex:lieh-examples (Ba đại số Lie)
 1. Đại số $\mathfrak{b}$ có cơ sở $x, y$ với $[x, y] = y$. Các ma trận $E_{11}$ và $E_{12}$ có móc này.
-2. *Đại số Heisenberg* $\mathfrak{h}$ có cơ sở $x, y, z$ với $[x, y] = z$ và $[x, z] = [y, z] = 0$. Nó là đại số các ma trận $3 \times 3$ tam giác trên chặt, với $x = E_{12}$, $y = E_{23}$ và $z = E_{13}$.
+2. *Đại số Heisenberg* $\mathfrak{h}$ có cơ sở $x, y, z$ với $[x, y] = z$ và $[x, z] = [y, z] = 0$. Nó là đại số các ma trận $3 \times 3$ tam giác trên ngặt, với $x = E_{12}$, $y = E_{23}$ và $z = E_{13}$.
 3. Đại số $\mathfrak{sl}_2$ các ma trận $2 \times 2$ có vết $0$ có cơ sở $e = E_{12}$, $h = E_{11} - E_{22}$, $f = E_{21}$, với
 $$ [h, e] = 2e, \qquad [h, f] = -2f, \qquad [e, f] = h . $$ {#eq:lieh-sl2}
 Cho $V(m)$ là không gian các đa thức thuần nhất bậc $m$ theo $u$ và $v$. Nó là một môđun có số chiều $m + 1$ với $e = u\,\partial_v$, $f = v\,\partial_u$ và $h = u\,\partial_u - v\,\partial_v$.

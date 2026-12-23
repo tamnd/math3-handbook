@@ -971,6 +971,7 @@
     vi: ước lượng vững
   forms:
     en: [consistent estimators, strongly consistent, consistency of an estimator]
+    vi: [vững mạnh]
   home: P2/03-point-estimation/03-pest-consistency
   prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
 - id: method-of-moments
@@ -995,6 +996,7 @@
     vi: họ mũ
   forms:
     en: [exponential families, natural parameter, log-normalizer]
+    vi: [tham số tự nhiên, lôgarit hằng số chuẩn hóa]
   home: P2/03-point-estimation/06-pest-exponential-families
   prerequisites: [statistical-model, density, sufficient-statistic]
 - id: rao-blackwell-theorem
@@ -2508,6 +2510,7 @@
     vi: phép nghiêng mũ
   forms:
     en: [tilted law, tilted laws, tilted measure]
+    vi: [phân phối nghiêng]
   home: P3/08-large-deviations/04-ldev-tilting
   prerequisites: [change-of-probability, cumulant-generating-function]
   mathlib: MeasureTheory.Measure.tilted
@@ -3768,6 +3771,96 @@
   home: P4/13-donsker/06-dnsk-skorokhod
   prerequisites: [brownian-motion, stopping-time]
 
+- id: sub-gaussian-norm
+  term:
+    en: sub-Gaussian norm
+    vi: chuẩn dưới Gauss
+  forms:
+    en: [sub-Gaussian norms]
+    vi: []
+  home: P8/01-sub-gaussian/02-sgv-psi2
+  prerequisites: [random-variable, moment-generating-function, normal-distribution]
+- id: sub-exponential-norm
+  term:
+    en: sub-exponential norm
+    vi: chuẩn dưới mũ
+  forms:
+    en: [sub-exponential norms]
+    vi: []
+  home: P8/01-sub-gaussian/05-sgv-psi1
+  prerequisites: [sub-gaussian-norm]
+- id: orlicz-norm
+  term:
+    en: Orlicz norm
+    vi: chuẩn Orlicz
+  forms:
+    en: [Orlicz norms]
+    vi: []
+  home: P8/01-sub-gaussian/08-sgv-maxima
+  prerequisites: [sub-gaussian-norm]
+- id: khinchin-inequality-sub-gaussian
+  term:
+    en: Khinchin's inequality for sub-Gaussian sums
+    vi: bất đẳng thức Khinchin cho tổng dưới Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/04-sgv-sums
+  prerequisites: [sub-gaussian-norm]
+- id: bernstein-inequality-sums
+  term:
+    en: Bernstein's inequality for sums
+    vi: bất đẳng thức Bernstein cho tổng
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/06-sgv-bernstein
+  prerequisites: [sub-exponential-norm]
+- id: bennett-inequality
+  term:
+    en: Bennett's inequality
+    vi: bất đẳng thức Bennett
+  forms:
+    en: []
+    vi: []
+  home: P8/01-sub-gaussian/07-sgv-bennett
+  prerequisites: [bernstein-inequality-sums, poisson-distribution]
+- id: isotropic-random-vector
+  term:
+    en: isotropic random vector
+    vi: vectơ ngẫu nhiên đẳng hướng
+  forms:
+    en: [isotropic random vectors, isotropic vector, isotropic vectors]
+    vi: [vectơ đẳng hướng]
+  home: P8/02-random-vectors/03-rvd-isotropic
+  prerequisites: [random-vector, covariance, positive-semidefinite]
+- id: sub-gaussian-vector
+  term:
+    en: sub-Gaussian vector
+    vi: vectơ dưới Gauss
+  forms:
+    en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
+    vi: [vectơ ngẫu nhiên dưới Gauss]
+  home: P8/02-random-vectors/05-rvd-sub-gaussian
+  prerequisites: [sub-gaussian-norm, random-vector]
+- id: poincare-maxwell-borel-theorem
+  term:
+    en: Poincaré-Maxwell-Borel theorem
+    vi: định lý Poincaré-Maxwell-Borel
+  forms:
+    en: [Poincaré-Borel theorem, Maxwell-Poincaré-Borel theorem]
+    vi: []
+  home: P8/02-random-vectors/06-rvd-maxwell
+  prerequisites: [gaussian-random-vector, surface-measure]
+- id: grothendieck-inequality
+  term:
+    en: Grothendieck's inequality
+    vi: bất đẳng thức Grothendieck
+  forms:
+    en: [Grothendieck inequality]
+    vi: []
+  home: P8/02-random-vectors/08-rvd-grothendieck
+  prerequisites: [gaussian-random-vector, tensor-product, hilbert-space]
 - id: spherical-cap
   term:
     en: spherical cap

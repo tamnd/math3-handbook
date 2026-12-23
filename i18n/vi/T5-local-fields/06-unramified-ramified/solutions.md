@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T5-local-fields/06-unramified-ramified/solutions.md
-source_hash: "31df6229"
+source_hash: "fa7c396d"
 translator: agent
 reviewed_by: ""
 ---

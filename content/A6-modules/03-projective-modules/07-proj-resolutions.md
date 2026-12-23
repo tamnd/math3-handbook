@@ -95,11 +95,11 @@ Let $k$ be a field, $R = k[x]/(x^2)$, and $\varepsilon: R \to k$, $a + bx \mapst
 2. Suppose $0 \to R^{n_t} \to \cdots \to R^{n_0} \to k \to 0$ is exact. Each term is a vector space over $k$ of finite dimension, and $\dim_k R^{n_i} = 2n_i$. The alternating sum of the dimensions in an exact sequence is $0$ (@exr:exsq-alternating), so $1 = \dim_k k = 2n_0 - 2n_1 + 2n_2 - \cdots \pm 2n_t$. The right side is even, which is impossible.
 :::
 
+@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ is local (@exr:proj-kaplansky, part 4), so every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
+
 ::: figure fig:proj-periodic {fig=a6-proj-periodic width=0.95}
 Over $R = k[x]/(x^2)$, multiplication by $x$ sends $1 \mapsto x$ and $x \mapsto 0$. Its kernel and its image are both the line $kx$, which is also the kernel of the augmentation $\varepsilon: R \to k$. So $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$ is a free resolution of $k$ that never stops.
 :::
-
-@fig:proj-periodic draws the resolution. The ring $k[x]/(x^2)$ is not a polynomial ring, and Hilbert's theorem fails for it. The ring $R$ is local (@exr:proj-kaplansky, part 4), so every finitely generated projective $R$-module is free by @exr:proj-kaplansky, so part 2 also rules out finite projective resolutions by finitely generated modules. A10 measures this with the projective dimension: $k$ has projective dimension $1$ over $k[x]$, $2$ over $k[x, y]$, and infinite projective dimension over $k[x]/(x^2)$.
 
 ::: check chk:proj-resolutions
 1. Write a free resolution of $\mathbb{Z}/4 \oplus \mathbb{Z}/6$ over $\mathbb{Z}$.

@@ -40,13 +40,13 @@ Hai phần bù của nhóm các phép quay trong $D_3$. Trái: phép phản xạ
 
 *Tự đẳng cấu.* Cho $E$ là một nhóm bất kỳ có $A$ là một nhóm con chuẩn tắc abel và $E/A = G$. Cho $\pi\colon E \to G$ là phép chiếu. Nếu $f$ là một đồng cấu chéo, thì $x \mapsto f(\pi(x))x$ là một tự đẳng cấu của $E$, và nó là ánh xạ đồng nhất trên $A$ và trên $G$. Mỗi tự đẳng cấu của $E$ có hai tính chất này đều có dạng đó, và các $f$ chính cho các phép liên hợp bởi các phần tử của $A$. Vậy $H^1(G, A)$ là nhóm các tự đẳng cấu này modulo các phép liên hợp bởi $A$ (@exr:grco-automorphisms).
 
-*Điểm cố định.* Một đồng cấu chéo $f$ xác định một tác động của $G$ lên tập $A$ bằng các ánh xạ affine
+*Điểm bất động.* Một đồng cấu chéo $f$ xác định một tác động của $G$ lên tập $A$ bằng các ánh xạ affine
 $$ g \ast x = gx + f(g) , $$ {#eq:grco-affine}
-vì $g \ast (h \ast x) = ghx + gf(h) + f(g) = gh \ast x$. Một điểm $x$ cố định đúng khi $f(g) = x - gx$ với mọi $g$, tức là khi $f$ là đồng cấu chéo chính của $-x$. Vậy lớp của $f$ trong $H^1(G, A)$ bằng $0$ đúng khi tác động affine có một điểm cố định.
+vì $g \ast (h \ast x) = ghx + gf(h) + f(g) = gh \ast x$. Một điểm $x$ bất động đúng khi $f(g) = x - gx$ với mọi $g$, tức là khi $f$ là đồng cấu chéo chính của $-x$. Vậy lớp của $f$ trong $H^1(G, A)$ bằng $0$ đúng khi tác động affine có một điểm bất động.
 
 Bây giờ giả sử $G$ hữu hạn và $A$ là một không gian vectơ trên $\mathbb{Q}$. Khối tâm
 $$ x = \frac{1}{\lvert G \rvert} \sum_{h \in G} h \ast 0 = \frac{1}{\lvert G \rvert} \sum_{h \in G} f(h) $$
-của quỹ đạo của $0$ là cố định, vì các ánh xạ affine bảo toàn khối tâm. Vậy $H^1(G, A) = 0$. Giá trị trung bình trên nhóm này sẽ dùng được ở mọi bậc dương, và nó chỉ cần $\lvert G \rvert$ khả nghịch trên $A$ (@lem:grco-average).
+của quỹ đạo của $0$ là bất động, vì các ánh xạ affine bảo toàn khối tâm. Vậy $H^1(G, A) = 0$. Giá trị trung bình trên nhóm này sẽ dùng được ở mọi bậc dương, và nó chỉ cần $\lvert G \rvert$ khả nghịch trên $A$ (@lem:grco-average).
 
 ::: check chk:grco-h1
 1. $A$ có bao nhiêu phần bù trong $A \times G$, khi tác động của $G$ lên $A$ là tầm thường? Khi nào hai phần bù trong số đó liên hợp?

@@ -35,7 +35,7 @@ Chứng minh này không gọi tên một số siêu việt nào, nhưng có th�
 4. | xuất các nghiệm thực tìm được ở giai đoạn $h$ mà chưa được xuất trước đó, theo thứ tự tăng dần
 :::
 
-Mỗi số đại số thực là một nghiệm của một đa thức nguyên nào đó, đa thức này xuất hiện ở một giai đoạn $h$ không nhỏ hơn bậc của nó và hệ số lớn nhất của nó. Mỗi giai đoạn là hữu hạn. Giai đoạn 1 xuất $-1, 0, 1$. Giai đoạn 2 thêm 28 số, chẳng hạn $\pm 1/2$, $\pm \sqrt 2$ và tỉ lệ vàng $(1 + \sqrt 5)/2$. Gói `transcend` chạy các giai đoạn bằng `AlgebraicPoints`.
+Mỗi số đại số thực là một nghiệm của một đa thức nguyên nào đó, đa thức này xuất hiện ở một giai đoạn $h$ không nhỏ hơn bậc của nó và hệ số lớn nhất của nó. Mỗi giai đoạn là hữu hạn. Giai đoạn 1 xuất $-1, 0, 1$. Giai đoạn 2 thêm 28 số, chẳng hạn $\pm 1/2$, $\pm \sqrt 2$ và tỉ số vàng $(1 + \sqrt 5)/2$. Gói `transcend` chạy các giai đoạn bằng `AlgebraicPoints`.
 
 ```go file=examples/A5/transcend/transcend.go region=enumerate
 // Polys returns the integer polynomials of degree 1 to d and height at most

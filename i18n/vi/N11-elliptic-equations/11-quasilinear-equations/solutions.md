@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:eql-boundary-gradient
 1. $K = |\nabla g|$, với $l^+ = l^- = g$.
 2. Không. Tại trung điểm của một cạnh thẳng, một hình cầu chứa tập đó và có điểm này trên biên phải tiếp xúc với cạnh. Nhưng khi đó nó không chứa phần còn lại của cạnh. Với nửa đĩa, điều này xảy ra tại đường kính.
-3. Phần thứ nhất là định nghĩa tại một điểm $x_0$ bất kỳ. Gọi $\nu$ là vectơ pháp tuyến ngoài tại $x_0$ của hình cầu bán kính $R$. Với $R' > R$, hình cầu tâm $x_0 - R' \nu$ bán kính $R'$ chứa hình cầu này và có $x_0$ trên biên.
+3. Phần thứ nhất là định nghĩa tại một điểm $x_0$ bất kỳ. Gọi $\nu$ là vectơ pháp tuyến hướng ra ngoài tại $x_0$ của hình cầu bán kính $R$. Với $R' > R$, hình cầu tâm $x_0 - R' \nu$ bán kính $R'$ chứa hình cầu này và có $x_0$ trên biên.
 4. Không. Tại $x_0 = (0, 1)$ hàm này có một điểm góc, và không có hàm afin nào với cùng giá trị tại $x_0$ nằm phía trên nó trên đường tròn (@exr:eql-slope-circle).
 :::
 
