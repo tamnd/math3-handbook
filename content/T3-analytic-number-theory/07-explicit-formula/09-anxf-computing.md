@@ -16,9 +16,9 @@ The changes of sign of $Z(t)$ in @alg:anzf-sign-changes give a list of zeros on 
 **Output:** $N(T)$, the integer next to $n$.
 :::
 
-The steps are not a guess. For $\frac12 \le \sigma \le 2$ and $t \ge 14$ we have
+For $\frac12 \le \sigma \le 2$ and $t \ge 14$ we have
 $$ |\zeta'(\sigma + it)| \le 5 \sqrt t \log t . $$ {#eq:anxf-slope}
-To see this, differentiate the formula of @thm:anzf-zeta-em with $K = 0$ and $N = \lceil t \rceil$. The sum gives at most $2 \sqrt N \log N$. The remainder gives at most $(t + 2)(\log N + 2) N^{-1/2}$, and the other terms are small. So $\zeta$ changes by at most $\frac{|v|}{2}$ in one step, $\frac wv$ has a positive real part, and its argument is the true change. Between the sample points nothing can hide.
+Differentiate the formula of @thm:anzf-zeta-em with $K = 0$ and $N = \lceil t \rceil$. The sum gives at most $2 \sqrt N \log N$. The remainder gives at most $(t + 2)(\log N + 2) N^{-1/2}$, and the other terms are small. So $\zeta$ changes by at most $\frac{|v|}{2}$ in one step, $\frac wv$ has a positive real part, and its argument is the true change. Between the sample points nothing can hide.
 
 ```go file=examples/T3/explicit/zeros.go region=argument
 sigma, v := 2.0, zeta.Zeta(complex(2, T))
@@ -56,11 +56,11 @@ for _, g := range gammas {
 return sum
 ```
 
-The table in @ex:anxf-table comes from this program. Its error term has no explicit constant, so the program proves nothing about $\psi$. With a smooth weight we get a proof. Take the mean of $\psi(x e^u)$ over $u = u_1 + \dots + u_m$, where each $u_j$ runs over $[-\delta, \delta]$. In @eq:anxf-explicit this multiplies the term of $\rho$ by $\big( \frac{\sinh \delta\rho}{\delta\rho} \big)^m$. This factor is at most $\big( \frac{\cosh \delta}{\delta |\gamma_\rho|} \big)^m$, so the zeros above the height $T$ add at most
+The table in @ex:anxf-table comes from this program. Its error term has no explicit constant, so the program proves nothing about $\psi$. With a smooth weight we get a proof. Take the mean of $\psi(x e^u)$ over $u = u_1 + \dots + u_m$, where each $u_j$ runs over $[-\delta, \delta]$. The errors in @eq:anxf-truncated are bounded here, so we may take the mean of @eq:anxf-explicit term by term. It multiplies the term of $\rho$ by $\big( \frac{\sinh \delta\rho}{\delta\rho} \big)^m$. This factor is at most $\big( \frac{\cosh \delta}{\delta |\gamma_\rho|} \big)^m$, so the zeros above the height $T$ add at most
 $$ x \, \Big( \frac{\cosh \delta}{\delta T} \Big)^m \, T \sum_{|\gamma_\rho| > T} \frac{1}{\gamma_\rho^2} . $$ {#eq:anxf-smooth-tail}
 The last sum is known without the zeros above $T$ (@exr:anxf-square-sum). With all zeros up to $1000$ it is less than $0.0020$.
 
-If there is no prime power between $x e^{-m\delta}$ and $x e^{m\delta}$, then the mean is $\psi(x)$ itself. For example there is none between $19$ and $23$. With $m = 6$, $x = \sqrt{19 \cdot 23} = 20.905$ and the $649$ pairs the program finds $\psi(x) = 19.26566$, and the bound is $2.5 \cdot 10^{-6}$. Between $199$ and $211$ the bound is $0.0083$. But between $997$ and $1009$ it is $216$: the gap is too short for zeros up to $1000$. To see single primes near $x$ one needs zeros up to a height somewhat above $x$.
+If there is no prime power between $x e^{-m\delta}$ and $x e^{m\delta}$, then the mean is $\psi(x)$ itself. For example there is none between $19$ and $23$. With $m = 6$, $x = \sqrt{19 \cdot 23} = 20.905$ and the $649$ pairs the program finds $\psi(x) = 19.26566$, and the bound is $2.5 \cdot 10^{-6}$. Between $199$ and $211$ the best choice $m = 11$ gives $0.0084$. But between $997$ and $1009$ the best choice $m = 2$ gives only $217$: the gap is too short for zeros up to $1000$. To see single primes near $x$ one needs zeros up to a height somewhat above $x$.
 
 The same idea computes $\pi(x)$. Lagarias and Odlyzko showed that a smooth weight, zeros or values of $\zeta$ up to a height near $\sqrt x$, and a sieve in a short interval around $x$ are enough [@lagariasodlyzko1987]. The time is about $x^{1/2}$, while the best methods with sieves and combinatorics need about $x^{2/3}$. Platt computed $\pi(10^{24})$ in this way, without any hypothesis [@platt2015].
 

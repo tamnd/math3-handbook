@@ -8,7 +8,7 @@ Here are the first values of the difference $\psi(x) - x$.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | $\psi(x) - x$ | $-2.17$ | $-0.73$ | $-1.52$ | $-3.79$ | $-0.51$ | $-2.47$ | $-3.46$ | $-0.54$ | $-0.53$ | $-5.95$ |
 
-No rule is visible. We now add a few waves to the function $x$, and we ask later where they come from.
+No rule is visible. We add a few waves to $x$, and ask later where they come from.
 
 ## One wave
 

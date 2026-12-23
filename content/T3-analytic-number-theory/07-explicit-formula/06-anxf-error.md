@@ -56,7 +56,7 @@ The term $\frac{E(x) + \sqrt x}{\log x}$ is also $O(E(x))$.
 
 With $c_0 = \frac{1}{4100}$ from Chapter 6 the constant $c$ is about $0.011$. For $x = 10^6$ the factor $e^{-c \sqrt{\log x}}$ is then $0.96$, which says nothing. The theorem is about the shape of the error for $x \to \infty$. In the end the error is smaller than $\frac{x}{\log^A x}$ for every $A$. The proof in Chapter 3 gives no error term at all.
 
-The larger region of Vinogradov and Korobov, which Chapter 6 states without proof, has the width $\frac{c}{(\log t)^{2/3} (\log\log t)^{1/3}}$. So part 2 of the proposition applies for each $\alpha > \frac23$, and it gives the exponent $\frac{1}{1 + \alpha}$. This is each number below $\frac35$. The known result is $x \exp\big( -c (\log x)^{3/5} (\log\log x)^{-1/5} \big)$, and it is still the best one.
+The larger region of Vinogradov and Korobov, which Chapter 6 states without proof, has the width $\frac{c}{(\log t)^{2/3} (\log\log t)^{1/3}}$. So part 2 of the proposition applies for each $\alpha > \frac23$, and it gives the exponent $\frac{1}{1 + \alpha}$. This is each number below $\frac35$. The known result is $x \exp\big( -c (\log x)^{3/5} (\log\log x)^{-1/5} \big)$.
 
 ::: check chk:anxf-error
 1. Which error term does part 2 of @prop:anxf-region-to-error give for $\alpha = \frac12$?

@@ -10,9 +10,9 @@ Ch.-J. de la Vallée Poussin proved the error term with $\sqrt{\log x}$ in 1899 
 
 ## Where it goes
 
-Chapter 8 uses @thm:anxf-explicit-l with an exceptional zero. Chapter 11 proves without a hypothesis that @cor:anxf-grh-progressions holds for most moduli. Chapter 12 takes $x$ in a short interval, where the number of zeros with large $\beta_\rho$ decides.
+Chapter 8 uses @thm:anxf-explicit-l with an exceptional zero. Chapter 11 proves without a hypothesis that the error is small on average over the moduli up to nearly $\sqrt x$. Chapter 12 takes $x$ in a short interval, where the number of zeros with large $\beta_\rho$ decides.
 
-@thm:anxf-smooth pairs a sum over prime powers with a sum over zeros. This is similar to Poisson's formula, which pairs a sum over $\mathbb{Z}$ with a sum over the dual group. A. P. Guinand [@guinand1948] and A. Weil [@weil1952b] put the explicit formula into this form. The volume N8 develops the duality of Fourier analysis, and T18 studies the zeros of families of L-functions with it.
+@thm:anxf-smooth pairs a sum over prime powers with a sum over zeros. This is similar to Poisson's formula, which pairs a sum over $\mathbb{Z}$ with a sum over the dual group. A. P. Guinand [@guinand1948] and A. Weil [@weil1952b] put the explicit formula into this form. The volume N8 develops the duality of Fourier analysis, and T18 studies the correlation of the zeros of $\zeta(s)$ with it.
 
 ## Other books
 
