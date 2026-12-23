@@ -43,8 +43,8 @@ Let $K$ be complete and nonarchimedean, and let $\bar K$ be an [[algebraic-closu
 :::
 
 ::: example ex:lext-sizes (Four sizes)
-1. Over $\mathbb{Q}_2$ the elements $1 + \sqrt2$ and $2 + \sqrt2$ have the norms $-1$ and $2$. So $\lvert 1 + \sqrt2 \rvert = 1$ and $\lvert 2 + \sqrt2 \rvert = 2^{-1/2}$, as in the opening.
-2. Let $\zeta$ be a root of unity of order $3$ in $\bar{\mathbb{Q}}_3$, and $a = \zeta - 1$. Then $a$ is a root of $(x + 1)^2 + (x + 1) + 1 = x^2 + 3x + 3$. This is irreducible, since $\mathbb{Q}_3$ contains no such $\zeta$ (@prop:padl-roots-of-unity). So $\lvert \zeta - 1 \rvert = 3^{-1/2}$.
+1. Over $\mathbb{Q}_2$ the element $6 + \sqrt2$ has the norm $34$. So $\lvert 6 + \sqrt2 \rvert = \lvert 34 \rvert^{1/2} = 2^{-1/2}$.
+2. Let $\zeta$ be a root of unity of order $3$ in $\bar{\mathbb{Q}}_3$, and $a = \zeta - 1$. Then $a$ is a root of $(x + 1)^2 + (x + 1) + 1 = x^2 + 3x + 3$. This is irreducible over $\mathbb{Q}_3$, since its discriminant $-3$ has an odd valuation and is not a square. So $\lvert \zeta - 1 \rvert = 3^{-1/2}$.
 3. Let $a \in \bar{\mathbb{Q}}_2$ be a root of $x^2 - x + 8$. This polynomial is reducible over $\mathbb{Q}_2$: it is $x(x - 1)$ modulo $2$, and Hensel's lemma gives two roots in $\mathbb{Z}_2$. Their product is $8$ and their sum is $1$, so one has the size $\frac18$ and the other the size $1$. The formula @eq:lext-from-minpoly is not for this polynomial.
 :::
 

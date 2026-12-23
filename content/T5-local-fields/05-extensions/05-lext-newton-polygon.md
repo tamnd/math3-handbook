@@ -102,7 +102,7 @@ The Newton polygon of $x^5 + x^4 + x^3 + 2x + 16$ over $\mathbb{Q}_2$. The three
 The polygon is quick to compute, because the points come in the order of their first coordinates.
 
 ::: algorithm alg:lext-newton-polygon (Newton polygon)
-Input: a polynomial $g(x)$ with $g(0) \neq 0$, and a prime $p$. Output: the sides of the Newton polygon of $g(x)$ over $\mathbb{Q}_p$, from left to right.
+Input: a polynomial $g \in \mathbb{Z}[x]$ with $g(0) \neq 0$, and a prime $p$. Output: the sides of the Newton polygon of $g(x)$ over $\mathbb{Q}_p$, from left to right.
 
 1. Take the points $(i, v_p(a_i))$ with $a_i \neq 0$ from left to right, and keep a list of points, the vertices of the polygon of the points seen so far.
 2. For a new point $c$, let $a$, $b$ be the last two points of the list. While $b$ is not below the segment from $a$ to $c$, remove $b$ from the list. Then append $c$.

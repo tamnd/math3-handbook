@@ -121,7 +121,7 @@ For $\mathbb{Q}_2(\sqrt2)$ we have $\mathcal{O}_L = \mathbb{Z}_2 + \mathbb{Z}_2\
 
 ::: solution exr:lext-fourth-root
 1. At $2$ the polynomial $x^4 - 2$ has one side of slope $-\frac14$. So there is one place with $e = 4$ and $f = 1$, and the completion is $\mathbb{Q}_2(\sqrt[4]2)$. A root of $x^4 - 2$ in a field of characteristic $5$ has the order $16$, since $2$ has the order $4$. The smallest $d$ with $16 \mid 5^d - 1$ is $4$, so the polynomial is irreducible modulo $5$. There is one place, with $e = 1$ and $f = 4$. At $7$ we have $x^4 - 2 \equiv (x - 2)(x + 2)(x^2 + 4)$, and $-4 \equiv 3$ is not a square modulo $7$. So there are three places with $e = 1$ and $f = 1, 1, 2$.
-2. The norm of $2 - \alpha$ is $2^4 - 2 = 14$. At $2$ we have $v(\alpha) = \frac14 < v(2)$, so $\lvert 2 - \alpha \rvert_w = 2^{-1/4}$. The fourth power is $\frac12 = \lvert 14 \rvert_2$. At $7$ let $c \in \mathbb{Z}_7$ be the root with $c \equiv 2$. For $\alpha \mapsto -c$ the element $2 + c$ is a unit. For the place of degree $2$ the norm of $2 - \alpha$ is $4 + c^2 \equiv 1$, a unit. So the place with $\alpha \mapsto c$ has $\lvert 2 - \alpha \rvert_w = \frac17$, and the others have the size $1$. The product is $\frac17 = \lvert 14 \rvert_7$.
+2. The norm of $2 - \alpha$ is $2^4 - 2 = 14$. At $2$ we have $v(\alpha) = \frac14 < v(2)$, so $\lvert 2 - \alpha \rvert_w = 2^{-1/4}$. The fourth power is $\frac12 = \lvert 14 \rvert_2$. At $7$ let $c \in \mathbb{Z}_7$ be the root with $c \equiv 2$. For $\alpha \mapsto -c$ the element $2 + c$ is a unit. For the place of degree $2$ the norm of $2 - \alpha$ is $4 + c^2 \equiv 1$, a unit. We have $(2 - c)(2 + c)(4 + c^2) = 16 - c^4 = 14$. So the place with $\alpha \mapsto c$ has $\lvert 2 - \alpha \rvert_w = \lvert 14 \rvert_7 = \frac17$, and the others have the size $1$. The product is $\frac17 = \lvert 14 \rvert_7$.
 :::
 
 ::: solution exr:lext-cp-invariants
@@ -144,7 +144,7 @@ For $\mathbb{Q}_2(\sqrt2)$ we have $\mathcal{O}_L = \mathbb{Z}_2 + \mathbb{Z}_2\
 :::
 
 ::: solution exr:lext-not-spherical
-1. We may replace $r_n$ by the largest value of $\lvert x \rvert$ that is at most $r_n$, and the disks do not change. If the $r_n$ do not go to $0$, they are constant from some $n$ on. Then the disks are equal from there on, since each point of a disk is a center. If $r_n \to 0$, the centers $a_n$ are a Cauchy sequence. Its limit lies in all disks, because they are closed.
+1. We may replace $r_n$ by the largest value of $\lvert x \rvert$ that is at most $r_n$, and the disks do not change. Then $r_1 \geq r_2 \geq \dots$, because $D_{n+1} \subseteq D_n$. If the $r_n$ do not go to $0$, they are constant from some $n$ on. Then the disks are equal from there on, since each point of a disk is a center. If $r_n \to 0$, the centers $a_n$ are a Cauchy sequence. Its limit lies in all disks, because they are closed.
 2. By @exr:lext-cp-invariants there is a countable dense subset $\{c_1, c_2, \dots\}$. Let $r_n = p^{1/n}$. This sequence decreases to $1$. Let $D_1$ be a disk of radius $r_1$ with $c_1 \notin D_1$. If $D_{n - 1}$ is given with the center $a$, choose $y \in \mathbb{C}_p$ with $\lvert y \rvert = r_{n - 1}$. The disks of radius $r_n < r_{n - 1}$ around $a$ and around $a + y$ lie in $D_{n - 1}$ and have no common point. So one of them does not contain $c_n$, and we take it as $D_n$.
 
     Suppose that $x$ lies in all $D_n$. There is $m$ with $\lvert x - c_m \rvert \leq 1$. Since $1 < r_m$ and $x \in D_m$, we get $c_m \in D_m$. This is a contradiction.

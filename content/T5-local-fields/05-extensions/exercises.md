@@ -82,7 +82,7 @@ Let $L = \mathbb{Q}(\alpha)$ with $\alpha^4 = 2$.
 Let $K$ be a field with a nonarchimedean absolute value and the valuation ring $\mathcal{O}$. Show that $\mathcal{O}$ is henselian (@def:lhen-henselian) if and only if the absolute value of $K$ has only one extension to each finite extension of $K$.
 
 1. Suppose that extensions are unique. Show that for a monic irreducible $g \in \mathcal{O}[x]$ the reduction $\bar g(x)$ is a power of one irreducible polynomial.
-2. Suppose that there are at least two extensions to a finite Galois extension $N/K$ with the group $G$. Let $w$ be one of these places and $Z$ the field fixed by $D_w$. Find $b \in Z$ with $\lvert b - 1 \rvert_w < 1$ and $\lvert b \rvert_{w'} < 1$ for all other places $w'$ over $v$. What is the reduction of the minimal polynomial of $b$ over $K$?
+2. Let $v$ be the place of $K$. Suppose that there are at least two places over $v$ of a finite Galois extension $N/K$ with the group $G$. Let $w$ be one of these places and $Z$ the field fixed by $D_w$. Find $b \in Z$ with $\lvert b - 1 \rvert_w < 1$ and $\lvert b \rvert_{w'} < 1$ for all other places $w'$ over $v$. What is the reduction of the minimal polynomial of $b$ over $K$?
 :::
 
 ::: exercise exr:lext-not-spherical {level=4 source=robert2000}
@@ -102,7 +102,7 @@ In Lean with Mathlib, let `K` be a nonarchimedean normed field and `L` an algebr
 
 ## Talk about it
 
-- Explain to a friend why $\sqrt2$ has one size for the prime $2$ and two sizes, in some sense, for the prime $7$. What happens for the prime $3$?
+- Explain to a friend why $3 + \sqrt2$ has one size for the prime $2$ and two sizes for the prime $7$. What happens for the prime $3$?
 - Krasner's lemma compares the distance to $a$ with the distance to its conjugates. Draw the picture for $\mathbb{C}$ over $\mathbb{R}$. Which factor must you add for the usual triangle inequality?
 - For $\mathbb{R}$ one square root of $-1$ is enough to get an algebraically closed field. What goes wrong for $\mathbb{Q}_p$, and why do we need two infinite steps?
 - Project: choose a polynomial of degree $4$ with integer coefficients, and find its factors over $\mathbb{Q}_p$ for all $p < 50$. Collect the types. Which Galois group do you expect?

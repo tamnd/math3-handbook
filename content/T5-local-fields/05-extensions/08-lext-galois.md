@@ -22,7 +22,7 @@ and in the same way $\lvert y \rvert_{w'} > 1$. But $y \in K$, so both numbers a
 3. The isomorphisms $L_w \to L_{\sigma w}$ over $K_v$ keep $e$ and $f$. The rest follows from part 3 of @cor:lext-local-norm.
 :::
 
-So a Galois extension of number fields contains, for each place, a Galois extension of local fields. Its group is a subgroup of the global group, up to conjugation: $D_{\sigma w} = \sigma D_w\sigma^{-1}$. For primes of number fields we also know the structure of $D_w$ from @prop:ramk-decomposition. In Chapter 6 we find it for all local fields.
+So a Galois extension of number fields gives, for each place, a Galois extension of local fields. Its group is a subgroup of the global group, up to conjugation: $D_{\sigma w} = \sigma D_w\sigma^{-1}$. For primes of number fields we also know the structure of $D_w$ from @prop:ramk-decomposition. In Chapter 6 we find it for all local fields.
 
 The group also gives the factors of a polynomial. Let $L$ be the splitting field of a separable polynomial $h \in K[x]$. The irreducible factors of $h(x)$ over $K_v$ belong to the orbits of $D_w$ on the roots of $h(x)$, because $D_w$ is the Galois group of $h(x)$ over $K_v$.
 

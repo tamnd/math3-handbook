@@ -20,7 +20,7 @@ The exponent $\frac1n$ is needed. For $g = x^n$ and $h = x^n - \pi$ the root $0$
 For real numbers, a small change of $x^2$ to $x^2 + \varepsilon$ changes the field of a root from $\mathbb{R}$ to $\mathbb{C}$. For a polynomial with a multiple root this happens over $\mathbb{Q}_p$ too: the roots of $x^2 - \varepsilon$ generate different fields for different small $\varepsilon$. If the roots are different, the field is stable. The reason is the next theorem.
 
 ::: theorem thm:lext-krasner (Krasner's lemma)
-Let $K$ be complete and nonarchimedean, and let $a, b \in \bar K$ with $a$ [[separable]] over $K$. Suppose that
+Let $K$ be complete and nonarchimedean, and let $a, b \in \bar K$ with $a$ [[separable-element|separable]] over $K$. Suppose that
 $$ \lvert b - a \rvert < \lvert a' - a \rvert \quad \text{for all conjugates } a' \neq a \text{ of } a \text{ over } K . $$ {#eq:lext-krasner}
 Then $K(a) \subseteq K(b)$.
 :::
@@ -65,7 +65,7 @@ Let $E$ be an extension of $\mathbb{Q}_p$ of finite degree $n$. There is a numbe
 For $n = 1$ take $F = \mathbb{Q}$. Let $n \geq 2$, and $E = \mathbb{Q}_p(a)$ with the minimal polynomial $g(x)$ of $a$ (@thm:sepn-primitive-element). Since $\mathbb{Q}$ is dense in $\mathbb{Q}_p$, there is a monic $h \in \mathbb{Q}[x]$ of degree $n$ with @eq:lext-krasner-bound. It has a root $b$ with $\mathbb{Q}_p(b) = E$, and it is irreducible over $\mathbb{Q}_p$, so also over $\mathbb{Q}$. Hence $F = \mathbb{Q}(b)$ has the degree $n$. The elements $1, b, \dots, b^{n - 1}$ are a basis of $E$ over $\mathbb{Q}_p$, and $\mathbb{Q}$ is dense in $\mathbb{Q}_p$. So $F = \bigoplus \mathbb{Q}b^i$ is dense in $E$, and we apply @cor:lcmp-recognize.
 :::
 
-So every local field of characteristic $0$ is a completion of a number field (@thm:lcdv-classification). A local field is not a special object. Each one occurs in arithmetic.
+So every local field of characteristic $0$ is a completion of a number field (@thm:lcdv-classification).
 
 ::: check chk:lext-krasner
 1. Let $a = \sqrt3 \in \bar{\mathbb{Q}}_5$. For which radius does Krasner's lemma apply? Give a $b \in \mathbb{Q}_5(\sqrt3)$, $b \neq a$, in this disk.

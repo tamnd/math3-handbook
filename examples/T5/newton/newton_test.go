@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"math/big"
 	"math/rand"
+	"reflect"
 	"sort"
 	"testing"
 )
@@ -112,6 +113,13 @@ func TestPlacesText(t *testing.T) {
 
 // The family of the exercise: x^4 + ax + b with 1 <= a, b <= 10, p = 2 and 3.
 func TestFamily(t *testing.T) {
+	want := map[int64]map[string]int{
+		2: {"[{1 1} {1 1} {1 2}]": 25, "[{1 1} {1 1} {2 1}]": 1, "[{1 1} {3 1}]": 16,
+			"[{1 4}]": 25, "[{2 2}]": 2, "[{4 1}]": 28},
+		3: {"[{1 1} {1 1} {1 2}]": 9, "[{1 1} {1 1} {2 1}]": 5, "[{1 1} {1 3}]": 28,
+			"[{1 1} {3 1}]": 17, "[{1 2} {1 2}]": 12, "[{1 4}]": 21, "[{2 2}]": 1, "[{4 1}]": 6},
+	}
+	wantOpen := map[int64]int{2: 2, 3: 0}
 	for _, p := range []int64{2, 3} {
 		types, open := map[string]int{}, 0
 		for a := int64(1); a <= 10; a++ {
@@ -135,7 +143,9 @@ func TestFamily(t *testing.T) {
 				types[show(got)]++
 			}
 		}
-		t.Logf("p = %d: %v, open %d", p, types, open)
+		if !reflect.DeepEqual(types, want[p]) || open != wantOpen[p] {
+			t.Errorf("p = %d: %v, open %d", p, types, open)
+		}
 	}
 }
 

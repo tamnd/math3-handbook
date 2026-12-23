@@ -12,7 +12,7 @@ RESIDUES = [0, 1, 2]
 ELEMENTS = {-1: "t^{-1}", 0: "1", 1: "t", 2: "t^2"}
 
 ALT = ("Two equal diagrams for the fields K and L. Each has the four levels -1, 0, 1, 2 with the elements 1/t, 1, t and "
-       "t squared, and under them a row of three circles for the residues 0, 1, 2. An arrow between them has the text "
+       "t squared, and under them a row of three small boxes for the residues 0, 1, 2. An arrow between them has the text "
        "degree 3, e = 1, f = 1.")
 
 

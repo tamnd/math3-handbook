@@ -31,7 +31,7 @@ If $K = \mathbb{R}$, there is a shorter proof with the compact unit sphere (@pro
 $$ \lVert (x, y) \rVert' = \max(\lvert x \rvert, 3\lvert x - y \rvert) , \qquad \lVert (x, y) \rVert_{\max} \leq \lVert (x, y) \rVert' \leq 3\lVert (x, y) \rVert_{\max} . $$
 
 ::: figure fig:lext-norms {fig=t5-lext-norms width=0.8}
-The square $\frac13\mathbb{Z}_3 \times \frac13\mathbb{Z}_3$, cut in $81$ squares by the classes modulo $3$. The unit ball of the maximum norm is $\mathbb{Z}_3 \times \mathbb{Z}_3$ and has $9$ squares. The unit ball of $\lVert (x, y) \rVert'$ has the $3$ squares with $x \in \mathbb{Z}_3$ and $x \equiv y \pmod 3$. It contains the ball $3\mathbb{Z}_3 \times 3\mathbb{Z}_3$ of the maximum norm.
+The square $\frac13\mathbb{Z}_3 \times \frac13\mathbb{Z}_3$, cut in $81$ squares by the classes modulo $3$. The unit ball of the maximum norm is $\mathbb{Z}_3 \times \mathbb{Z}_3$ and has $9$ squares. The unit ball of $\lVert (x, y) \rVert'$ has the $3$ squares with $x \in \mathbb{Z}_3$ and $x \equiv y \pmod 3$. It contains the ball $3\mathbb{Z}_3 \times 3\mathbb{Z}_3$ (the lower left square) of the maximum norm.
 :::
 
 ::: corollary cor:lext-unique (At most one extension)

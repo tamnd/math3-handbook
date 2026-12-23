@@ -34,7 +34,7 @@ For $x \in K$ this gives $\lvert x \rvert_L = \lvert x \rvert_K^n$.
 The field $L$ is complete with a discrete valuation, and $\ell$ has $q^f$ elements. By part 3 of the theorem, $\lvert y \rvert_L = q^{-fv_L(y)} = q^{-v_K(N_{L/K}(y))}$.
 :::
 
-So on a local field there are two ways to extend an absolute value. One keeps the values on $K$, and the other is the factor by which multiplication changes the Haar measure (@prop:lcmp-haar). They differ by the exponent $n$.
+So a finite extension $L$ of a local field $K$ has two natural absolute values. One keeps the values on $K$, and the other is the factor by which multiplication changes the Haar measure (@prop:lcmp-haar). They differ by the exponent $n$.
 
 ::: proposition prop:lext-tower (Towers)
 Let $K \subseteq L \subseteq M$ be nonarchimedean valued fields, each with the restriction of the absolute value of $M$. If $e$ and $f$ are finite for $M/K$, then $e(M/K) = e(M/L)e(L/K)$ and $f(M/K) = f(M/L)f(L/K)$.

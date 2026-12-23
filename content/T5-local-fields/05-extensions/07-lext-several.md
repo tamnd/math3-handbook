@@ -18,7 +18,7 @@ In particular, $\sum_{w \mid v} [L_w : K_v] = [L : K]$.
 :::
 
 ::: proof
-**From a factor to a place.** The field $E_j = K_v[x]/(h_j)$ is a finite extension of $K_v$, so it has exactly one absolute value that extends the one of $K_v$ (@thm:lext-extension). The map $a \mapsto x$ embeds $L$ in $E_j$ over $K$, and we restrict the absolute value to $L$. This gives a place $w_j$ over $v$. The powers of $x$ are a basis of $E_j$ over $K_v$, and $K$ is dense in $K_v$. So by @thm:lext-norms the image of $L$ is dense in $E_j$. Hence $E_j$ is the completion $L_{w_j}$ (@cor:lcmp-recognize).
+**From a factor to a place.** The field $E_j = K_v[x]/(h_j)$ is a finite extension of $K_v$, so exactly one absolute value of $E_j$ extends the one of $K_v$. This is @thm:lext-extension, and the start of @sec:lext-extension for an archimedean $K_v$. The map $a \mapsto x$ embeds $L$ in $E_j$ over $K$, and we restrict the absolute value to $L$. This gives a place $w_j$ over $v$. The powers of $x$ are a basis of $E_j$ over $K_v$, and $K$ is dense in $K_v$. So by @thm:lext-norms the image of $L$ is dense in $E_j$. Hence $E_j$ is the completion $L_{w_j}$ (@cor:lcmp-recognize).
 
 **Different places.** In the field $L_{w_j}$ the element $a$ has the minimal polynomial $h_j(x)$ over $K_v$. So the place determines the factor, and in part 1 there is only one place for each $j$.
 
@@ -61,7 +61,7 @@ We factor $h(x) = x^3 - 10$ over $\mathbb{Q}_p$. The result is in @fig:lext-seve
 :::
 
 ::: figure fig:lext-several {fig=t5-lext-several width=0.95}
-The places of $\mathbb{Q}(\sqrt[3]{10})$ over $p = 2, 3, 5, 7, 11$. Each box is an irreducible factor of $x^3 - 10$ over $\mathbb{Q}_p$, and its width is the degree $ef$. In each row the widths have the sum $3$.
+The places of $\mathbb{Q}(\sqrt[3]{10})$ over $p = 2, 3, 5, 7, 11$. Each box is an irreducible factor of $x^3 - 10$ over $\mathbb{Q}_p$, and its width is the degree $ef$. In each row the widths have the sum $3$. The darker boxes have $e > 1$.
 :::
 
 ::: example ex:lext-all-places (One element at all places)
@@ -77,7 +77,7 @@ So the product of all numbers $\lvert y \rvert_w^{[L_w : \mathbb{Q}_v]}$ is $\fr
 @prop:lext-residual makes the example a method. We factor $g(x)$ modulo $p$, and we look at the Newton polygon after a shift for each multiple root.
 
 ::: algorithm alg:lext-places (Places from Newton polygons)
-Input: a monic irreducible polynomial $g \in \mathbb{Z}[x]$ and a prime $p$. Output: the pairs $(e_w, f_w)$ for the places $w$ of $\mathbb{Q}[x]/(g)$ over $p$, or the answer "not decided".
+Input: a monic polynomial $g \in \mathbb{Z}[x]$ without multiple roots, and a prime $p$. Output: the pairs $(e, f)$ of the irreducible factors of $g(x)$ over $\mathbb{Q}_p$, or the answer "not decided". If $g(x)$ is irreducible over $\mathbb{Q}$, these are the pairs $(e_w, f_w)$ for the places $w$ of $\mathbb{Q}[x]/(g)$ over $p$.
 
 1. Factor $\bar g(x)$ modulo $p$. A simple factor of degree $d$ gives a place with $e = 1$ and $f = d$. If a multiple factor has a degree larger than $1$, stop without a decision.
 2. For a multiple factor $x - \bar c$ find the places that belong to the roots $\alpha$ with $v(\alpha - c) > 0$, by step 3 with $n = 0$.

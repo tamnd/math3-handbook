@@ -36,7 +36,7 @@ So $\alpha$ is the limit of a sequence in $M$. The complete field $\hat M$ is cl
 The field $\mathbb{C}_p$ of **p-adic complex numbers** is the completion of $\bar{\mathbb{Q}}_p$ for its absolute value.
 :::
 
-So $\mathbb{C}_p$ is complete and algebraically closed, and $\bar{\mathbb{Q}}_p$ is dense in it. It has the same value group and residue field as $\bar{\mathbb{Q}}_p$ (@prop:lcmp-invariants). The value group is $p^{\mathbb{Q}}$ and the residue field is $\bar{\mathbb{F}}_p$. @fig:lext-complex shows the four steps from $\mathbb{Q}$ to $\mathbb{C}_p$.
+So $\mathbb{C}_p$ is complete and algebraically closed, and $\bar{\mathbb{Q}}_p$ is dense in it. It has the same value group and residue field as $\bar{\mathbb{Q}}_p$ (@prop:lcmp-invariants). The value group is $p^{\mathbb{Q}}$ and the residue field is $\bar{\mathbb{F}}_p$. @fig:lext-complex shows the three steps from $\mathbb{Q}$ to $\mathbb{C}_p$.
 
 ::: figure fig:lext-complex {fig=t5-lext-complex width=0.95}
 From $\mathbb{Q}$ to $\mathbb{C}_p$. A completion adds limits and keeps the value group and the residue field. The algebraic closure adds roots, and it makes both larger. After the second completion the field is complete and algebraically closed.

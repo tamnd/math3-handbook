@@ -10,7 +10,7 @@ Kürschák defined absolute values on arbitrary fields in 1913, and he construct
 
 ## Where it goes
 
-Chapter 6 separates an extension in an unramified part with $e = 1$ and a totally ramified part with $f = 1$. It uses Krasner's lemma to show that a local field of characteristic $0$ has only finitely many extensions of each degree. Chapter 7 studies the group $\operatorname{Gal}(L_w/K_v)$ with its filtration, and Chapter 8 computes the different and the discriminant from the basis in @thm:lext-ef. In Chapter 12 the places of a number field are the local fields of a quadratic form.
+Chapter 6 separates an extension in an unramified part with $e = 1$ and a totally ramified part with $f = 1$. It uses Krasner's lemma to show that a local field of characteristic $0$ has only finitely many extensions of each degree. Chapter 7 studies the group $\operatorname{Gal}(L_w/K_v)$ with its filtration, and Chapter 8 computes the different and the discriminant from the basis in @thm:lext-ef. In Chapter 12 a quadratic form over $\mathbb{Q}$ is studied over all completions of $\mathbb{Q}$.
 
 The field $\mathbb{C}_p$ with the action of the Galois group of $\mathbb{Q}_p$ is the starting point of $p$-adic Hodge theory. T14 begins there.
 
