@@ -26,6 +26,12 @@ Since $\sigma(S) \ge \frac{1}{2\pi} \sigma(S)^2$ and $\log \frac1\delta \le C_\v
 
 The second half of the last line uses that the plane is a countable union of bounded sets. So a Besicovitch set in the plane is small for the area, but not for the dimension. The logarithm in @eq:hkk-cordoba allows area $0$, and only a power of $\frac1\delta$ would lower the dimension.
 
+::: example ex:hkk-scales (A small area and a full dimension)
+Let $T$ have the area $\frac12$ and the base $1$, and take again the tree with the ratios of @exr:hkk-best-ratio. Its natural scale is the base $\delta = 2^{-k}$ of a thin triangle. Write the area of the tree as $\delta^\kappa$. A set whose neighborhoods $E_\delta$ have the area $\delta^\kappa$ at all small scales has the box-counting dimension $2 - \kappa$. So $\kappa$ measures how much dimension the tree saves at the scale $\delta$.
+
+The area is at most $\frac{1}{k+2}$, so $\kappa \ge \frac{\log_2(k+2)}{k}$. This is $0.358$ for $k = 10$, $0.067$ for $k = 100$ and $0.010$ for $k = 1000$. By @exr:hkk-tubes the area is at least $\frac{c}{k}$, so also $\kappa \le \frac{\log_2 (k/c)}{k}$. Both bounds tend to $0$. The area falls to $0$, but more slowly than each power of $\delta$, and in the limit no dimension is saved.
+:::
+
 ::: check chk:hkk-dimension
 1. Why is it not enough for @lem:hkk-dimension to know @eq:hkk-dimension for $\lambda = 1$?
 2. Which dimension does the lemma give for $n = 2$ from the bound $\lVert K_\delta f \rVert_2 \le C \delta^{-1/4} \lVert f \rVert_2$?

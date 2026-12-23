@@ -29,6 +29,12 @@ for _, c := range append(cuts, [2]float64{1, 1}) {
 }
 ```
 
+::: example ex:hkk-union (Two triangles by hand)
+Let $T_1$ have the vertices $(0, 0)$, $(2, 0)$, $(0, 2)$, and let $T_2$ be $T_1$ moved to the left by $1$. The common part has the vertices $(0, 0)$, $(1, 0)$, $(0, 1)$, so the area of the union is $2 + 2 - \frac12 = \frac72$. Now follow the algorithm.
+
+The sides on the line $y = 0$ add $0$, because $a_1 b_2 - a_2 b_1 = 0$ for points on a line through $0$. The same is true for the side of $T_1$ on the line $x = 0$. The side of $T_1$ from $(2, 0)$ to $(0, 2)$ does not meet $T_2$, and it adds $\frac12 (2 \cdot 2 - 0) = 2$. The side of $T_2$ from $(1, 0)$ to $(-1, 2)$ is in $T_1$ for $t \in [0, \frac12]$. Its free part goes from $(0, 1)$ to $(-1, 2)$ and adds $\frac12 (0 \cdot 2 - 1 \cdot (-1)) = \frac12$. The side of $T_2$ from $(-1, 2)$ to $(-1, 0)$ is free and adds $\frac12 (0 + 2) = 1$. The sum is $2 + \frac12 + 1 = \frac72$.
+:::
+
 The result is exact up to rounding errors. For $N$ triangles the cost is $O(N^2 \log N)$, and $k = 10$ with $1024$ triangles takes a few seconds. The tree itself is a short loop over the steps of @thm:hkk-perron.
 
 ::: algorithm alg:hkk-tree (The tree of Perron)

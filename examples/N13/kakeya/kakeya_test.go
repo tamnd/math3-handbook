@@ -32,6 +32,8 @@ func TestUnionArea(t *testing.T) {
 	near(t, "far", UnionArea([]Triangle{first, shift(first, 3, 0)}), 1, 1e-12)
 	// The common part is the triangle made smaller by the factor 3/4.
 	near(t, "shift", UnionArea([]Triangle{first, shift(first, 0.25, 0)}), 1-0.5*9/16, 1e-12)
+	c := Triangle{{0, 0}, {2, 0}, {0, 2}} // ex:hkk-union
+	near(t, "hand", UnionArea([]Triangle{c, shift(c, -1, 0)}), 3.5, 1e-12)
 	// A square of two halves, and a triangle inside it.
 	a, b := Triangle{{0, 0}, {1, 0}, {1, 1}}, Triangle{{0, 0}, {1, 1}, {0, 1}}
 	near(t, "square", UnionArea([]Triangle{a, b, {{0.2, 0.2}, {0.8, 0.3}, {0.4, 0.9}}}), 1, 1e-12)

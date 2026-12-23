@@ -20,6 +20,12 @@ $$ M_a 1_E(x) \ge \frac{w/2}{3w} = \frac16 \qquad \Big( x \in \bigcup_j R_j \Big
 By @lem:hkk-reach the $R_j$ are disjoint, so their union has the area $|T| = \frac12$. Hence $\lVert M_a 1_E \rVert_p^p \ge \frac12 \, 6^{-p}$, while $\lVert 1_E \rVert_p^p < \varepsilon$. All sets are in one disc, and $\varepsilon$ is arbitrary.
 :::
 
+::: example ex:hkk-growth (How fast the norm grows)
+Take the tree with the ratios of @exr:hkk-best-ratio. Its area is at most $\frac{2}{k+2} |T|$, and the $R_j$ together have the area $|T|$. So @eq:hkk-one-sixth gives
+$$ \frac{\lVert M_a 1_E \rVert_p}{\lVert 1_E \rVert_p} \ge \frac16 \Big( \frac{k+2}{2} \Big)^{1/p} . $$ {#eq:hkk-growth}
+For $p = 2$ and $k = 10$ the right side is $\frac{\sqrt6}{6} = 0.408$. This says nothing, because $M_a 1_E = 1$ on the interior of $E$, so the quotient is at least $1$ anyway. The right side is larger than $1$ only for $k > 70$, that is, for more than $2^{70}$ thin triangles. So a small experiment on a computer does not show that $M_a$ is unbounded. In terms of the number $N = 2^k$ of directions the bound has the order $(\log N)^{1/p}$.
+:::
+
 The strong maximal function of @thm:hmx-strong is bounded for $p > 1$. The difference is the number of directions. For a tree with $N$ thin triangles only $N$ directions are used, and the bound must grow with $N$. The next section bounds a related maximal function in the plane, and there the growth for $p = 2$ is only a power of a logarithm.
 
 ## Sets of Nikodym

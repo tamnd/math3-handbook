@@ -41,7 +41,11 @@ Let $n = 3$, and let one tube go through $0$ in each direction of a maximal $\de
 
 ## What is known
 
-Wolff replaced the bush by a *hairbrush*, the tubes that meet one given tube. He proved in 1995 that the dimension is at least $\frac{n+2}{2}$ [@wolff1995]. For a special case of the volume bound see @exr:hkk-wolff. We state the present results without proof.
+Wolff replaced the bush by a *hairbrush*, the tubes that meet one given tube. He proved in 1995 that the dimension is at least $\frac{n+2}{2}$ [@wolff1995].
+
+Here is the count for $n = 3$ in rough form, for about $\delta^{-2}$ tubes with separated directions. Let $V$ be the volume of their union. The sum of the volumes is about $1$, so a typical point of the union is in $\mu = \frac1V$ tubes. Follow one tube $T$ from end to end. It consists of $\delta^{-1}$ pieces of length $\delta$, and at each piece about $\mu$ other tubes cross it. So the hairbrush of $T$ has $\frac\mu\delta$ tubes. Each of them is near a plane that contains the axis of $T$, and there are $\delta^{-1}$ such planes with different $\delta$-neighborhoods. Inside one of them the tubes are as in the plane, and there Córdoba's bound @eq:hkk-overlap says that they are disjoint up to a logarithm. Different planes meet only near $T$. So the hairbrush has a volume of about $\frac\mu\delta \, \delta^2 = \mu\delta$, up to the logarithm. From $V \ge \mu\delta$ and $\mu = \frac1V$ we get $V \ge \delta^{1/2}$, and the dimension $3 - \frac12 = \frac52$. A bush gives only $V \ge \delta$. This count assumes that most tubes cross $T$ at a large angle. The general case needs more care, and @exr:hkk-wolff has the special case in full.
+
+We state the present results without proof.
 
 ::: remark rem:hkk-known (Lower bounds for the dimension) {lean="none: results without proof here"}
 1. For $n = 3$ the bound of Wolff is $\frac52$. Wang and Zahl proved in a preprint of 2025 that each such set in $\mathbb{R}^3$ has Hausdorff dimension $3$ [@wangzahl2025]. Guth, Wang and Zahl have a shorter proof [@guthwangzahl2026]. So the conjecture is proved for $n = 3$.
