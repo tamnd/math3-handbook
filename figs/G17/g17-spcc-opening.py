@@ -12,7 +12,7 @@ from mhb.figlib import FULL, figure
 LETTERS = "abcd"
 EDGES = [("a", "b"), ("b", "c"), ("c", "d")]
 COLOR = dict(zip(LETTERS, ("series1", "series2", "series3", "series4")))
-STEP = 1.6                    # the distance of the left sides of two squares
+STEP = 1.85                   # the distance of the left sides of two squares
 H = 0.95                       # the half height of each window
 
 
@@ -42,7 +42,7 @@ ALT = ("Left: four points a, b, c, d in a row, joined by three edges. Middle: th
        "circle c.")
 
 
-@figure("g17-spcc-opening", size=(FULL, 1.5), panels=3, share=True, ratios=(1.0, 4.9, 3.5), alt=ALT)
+@figure("g17-spcc-opening", size=(FULL, 1.5), panels=3, share=True, ratios=(1.0, 5.4, 3.5), alt=ALT)
 def opening(a, b, c):
     a.view(-0.4, 0.6, -H, H)
     where = {x: (0, 0.72 - 0.48 * i) for i, x in enumerate(LETTERS)}
@@ -50,7 +50,7 @@ def opening(a, b, c):
         a.path([where[x], where[y]], width=1.1)
     for x in LETTERS:
         a.point(where[x], x, pos="right", r=2, lcolor=COLOR[x])
-    b.view(-0.35, 4.55, -H, H)
+    b.view(-0.35, 5.05, -H, H)
     for k in range(3):
         s = sides(k)
         b.path([s[0][1], s[0][2], s[1][2], s[2][1]], width=1.1, closed=True)
