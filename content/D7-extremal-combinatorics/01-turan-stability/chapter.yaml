@@ -2,4 +2,4 @@ title: Stability and the removal of edges
 budget: 34
 concepts: [clique-supersaturation, degree-majorization, edit-distance-graphs, turan-stability-theorem, andrasfai-erdos-sos-theorem]
 figures: [d7-tstb-opening, d7-tstb-landscape, d7-tstb-rademacher, d7-tstb-moon-moser, d7-tstb-majorization, d7-tstb-furedi, d7-tstb-stability, d7-tstb-minimum-degree, d7-tstb-efps]
-sources: [furedi2015, erdosfaudree1988, balogh2021, andrasfai1974, bondy2008, zhao2023]
+sources: [furedi2015, erdosfaudree1988, balogh2021, andrasfai1974, bondy2008, zhao2023, simonovits1968, brouwer1981, kangpikhurko2005, brandt2003, erdos1962, moonmoser1962, bollobasnikiforov2005, lovaszsimonovits1983, edwards1973, haggkvist1982, mathlib2026]

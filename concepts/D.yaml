@@ -5643,3 +5643,35 @@
     vi: thuật toán Guruswami-Sudan
   home: D5/13-list-decoding/06-ldec-gs
   prerequisites: [sudan-algorithm, point-multiplicity]
+# D7 Extremal Combinatorics
+# Chapter 1 Stability and the removal of edges
+- id: clique-supersaturation
+  term:
+    en: supersaturation of cliques
+    vi: siêu bão hòa clique
+  home: D7/01-turan-stability/02-tstb-supersaturation
+  prerequisites: [complete-graph, turan-graph]
+- id: degree-majorization
+  term:
+    en: degree majorization
+    vi: tính trội về bậc
+  home: D7/01-turan-stability/03-tstb-majorization
+  prerequisites: [vertex-degree]
+- id: edit-distance-graphs
+  term:
+    en: edit distance of graphs
+    vi: khoảng cách chỉnh sửa của đồ thị
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [simple-graph]
+- id: turan-stability-theorem
+  term:
+    en: stability theorem
+    vi: định lý ổn định
+  home: D7/01-turan-stability/05-tstb-stability
+  prerequisites: [turan-graph, edit-distance-graphs]
+- id: andrasfai-erdos-sos-theorem
+  term:
+    en: Andrásfai-Erdős-Sós theorem
+    vi: định lý Andrásfai-Erdős-Sós
+  home: D7/01-turan-stability/06-tstb-minimum-degree
+  prerequisites: [vertex-degree, chromatic-number]

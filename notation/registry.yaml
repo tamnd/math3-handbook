@@ -420,6 +420,8 @@ symbols:
         meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
       - scope: G12/08-maximal-tori
         meaning: 'the normalizer of a subgroup, as N(T)'
+      - scope: D7/01-turan-stability
+        meaning: the neighborhood of a vertex v, the set of its neighbors
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -3009,6 +3011,8 @@ symbols:
         meaning: the Tate module T_l(E) of an elliptic curve E at a prime l, the inverse limit of the groups E[l^k]
       - scope: N8
         meaning: the de la Vallee Poussin kernel T_N(t) = 2F_{2N+1}(t) - F_N(t)
+      - scope: D7/01-turan-stability
+        meaning: the Turán graph T_r(n), the complete r-partite graph on n vertices with parts of almost equal sizes
   - latex: 'S_{.}(.)'
     meaning: Simpson's rule with n panels for the integral of f, n even, as S_n(f)
     concept: simpson-rule
@@ -5070,6 +5074,8 @@ symbols:
         meaning: the t distribution t(k) with k degrees of freedom
       - scope: A8/09-young-tableaux
         meaning: the number t(i, j) in the box (i, j) of a tableau t
+      - scope: D7/01-turan-stability
+        meaning: the number of triangles that contain the vertex v, as t(v)
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -5262,6 +5268,8 @@ symbols:
         meaning: 'the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)'
       - scope: T5/11-hilbert-symbol
         meaning: the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)
+      - scope: D7/01-turan-stability
+        meaning: 'the number of edges of a graph G, as e(G), and of edges inside a vertex set, as e(V_i)'
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -14139,3 +14147,8 @@ symbols:
   - latex: 'c_\lambda'
     meaning: 'the number |\lambda + \rho|^2 - |\rho|^2, the eigenvalue of -\Omega on the matrix coefficients of V(\lambda)'
     volume: G12
+  # D7 Extremal Combinatorics
+  # Chapter 1 Stability and the removal of edges
+  - latex: 'k_{.}(.)'
+    meaning: 'the number of complete subgraphs on s vertices of a graph G, as k_s(G)'
+    volume: D7
