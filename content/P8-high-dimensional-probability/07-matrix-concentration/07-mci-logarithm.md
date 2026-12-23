@@ -9,7 +9,7 @@ Let $D = \sum_{i \le n} g_i e_i e_i^{\mathsf T}$ with independent $N(0, 1)$ vari
 :::
 
 ::: example ex:mci-gaussian-full (A full matrix)
-Let $G$ be a symmetric $n \times n$ matrix with independent $N(0, 1)$ entries on and above the diagonal. Then $G = \sum_{i \le j} g_{ij} A_{ij}$, where $A_{ij}$ has the entry $1$ at the places $(i, j)$ and $(j, i)$. The square $A_{ij}^2$ is $e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$ for $i \ne j$, so $\sum A_{ij}^2 = nI$ and $\sigma = \sqrt n$. The bound is $\sqrt{2n \log(2n)}$. But the parts of $G$ above and below the diagonal are matrices with independent entries of mean $0$, some of them $0$. So @thm:rmn-upper gives $\mathbb{E} \lVert G \rVert \le C \sqrt n = C \sigma$, with no logarithm.
+Let $G$ be a symmetric $n \times n$ matrix with independent $N(0, 1)$ entries on and above the diagonal. Then $G = \sum_{i \le j} g_{ij} A_{ij}$, where $A_{ij}$ has the entry $1$ at the places $(i, j)$ and $(j, i)$. The square $A_{ij}^2$ is $e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$ for $i \ne j$, so $\sum A_{ij}^2 = nI$ and $\sigma = \sqrt n$. The bound is $\sqrt{2n \log(2n)}$. But the parts of $G$ above and below the diagonal are matrices with independent entries of mean $0$, some of them $0$. So @thm:rmn-upper with @exr:rmn-mean-norm gives $\mathbb{E} \lVert G \rVert \le C \sqrt n = C \sigma$, with no logarithm.
 :::
 
 @fig:mci-diagonal shows both matrices. In the diagonal family each eigenvalue is an independent chance for a large value. In the full family the matrices $A_{ij}$ share no basis of eigenvectors, and a direction that is good for one of them is of no use to most others.
