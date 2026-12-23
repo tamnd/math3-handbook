@@ -17,6 +17,6 @@ Chương 11 của N10 nghiên cứu các trung bình theo thời gian của mộ
 | sự hội tụ | từng điểm | đều |
 | ví dụ | ánh xạ nhân đôi với $m$ | phép quay theo một số vô tỉ |
 
-@thm:uqe-generic đứng giữa hai cột, với một tập không chung cho mọi hàm liên tục. Nếu ánh xạ có nhiều độ đo ergodic, thì các tập điểm điển hình của chúng rời nhau, và mỗi độ đo chỉ nhìn thấy tập của riêng nó. Với một ánh xạ ergodic duy nhất, mỗi điểm là điểm điển hình của độ đo duy nhất ấy.
+@thm:uqe-generic đứng giữa hai cột: mọi hàm liên tục dùng chung một tập không. Nếu ánh xạ có nhiều độ đo ergodic, thì các tập điểm điển hình của chúng rời nhau, và mỗi độ đo chỉ nhìn thấy tập của riêng nó. Với một ánh xạ ergodic duy nhất, mỗi điểm là điểm điển hình của độ đo duy nhất ấy.
 
 N10 chứng minh tính ergodic duy nhất cho các phép quay vô tỉ (@thm:erg-rotation) và cho các đồng phôi đường tròn có số quay vô tỉ (@thm:erg-circle-homeo). Chương này thêm vào các phép quay của các nhóm compact, các tích lệch và các phép thế nguyên thủy.

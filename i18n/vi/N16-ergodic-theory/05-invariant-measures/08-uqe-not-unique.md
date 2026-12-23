@@ -19,7 +19,7 @@ Hai định lý trong bảng không được chứng minh trong phần bài họ
 Có một số vô tỉ $\alpha$ và một ánh xạ liên tục $c : \mathbb{T} \to \mathbb{T}$ sao cho đồng phôi $F(x, y) = (x + \alpha, y + c(x))$ của $\mathbb{T}^2$ là cực tiểu và không ergodic duy nhất.
 :::
 
-Nguồn là [@furstenberg1961]. Lý do là một hàm đo được $g : \mathbb{T} \to \mathbb{T}$ có $g(x + \alpha) - g(x) = c(x)$ với hầu mọi $x$. Không bội $l g$ nào với $l \ne 0$ bằng một hàm liên tục hầu khắp nơi. Khi đó $y - g(x)$ bất biến dưới $F$, và đồ thị của $g$, dời lên một hằng số, mang một độ đo ergodic. Với mỗi hằng số đây là một độ đo khác. Nhưng đồ thị ấy lởm chởm đến mức nó đến gần mỗi điểm của xuyến.
+Nguồn là [@furstenberg1961]. Lý do là một hàm đo được $g : \mathbb{T} \to \mathbb{T}$ có $g(x + \alpha) - g(x) = c(x)$ với hầu mọi $x$. Không bội $l g$ nào với $l \ne 0$ trùng hầu khắp nơi với một hàm liên tục. Khi đó $y - g(x)$ bất biến dưới $F$, và đồ thị của $g$, dời lên một hằng số, mang một độ đo ergodic. Với mỗi hằng số đây là một độ đo khác. Nhưng đồ thị ấy lởm chởm đến mức nó đến gần mỗi điểm của xuyến.
 
 ::: theorem thm:uqe-minimal-subshift (Một dịch con cực tiểu, phát biểu không chứng minh)
 Có một tập đóng $X \subseteq \Sigma_2^{\pm}$ với $\sigma(X) = X$ sao cho $\sigma$ là cực tiểu trên $X$ và có ít nhất hai độ đo ergodic.

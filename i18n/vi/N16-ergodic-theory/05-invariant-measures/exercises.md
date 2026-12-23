@@ -23,7 +23,7 @@ Phép quay của $\mathbb{T}^2$ theo $(\sqrt2, 2\sqrt2)$ có ergodic duy nhất 
 :::
 
 ::: exercise exr:uqe-constant-limit {level=2}
-Cho $T : X \to X$ liên tục trên một không gian mêtric compact. Chứng minh rằng $T$ là ergodic duy nhất khi và chỉ khi với mỗi $f \in C(X)$ có một số $c(f)$ với $A_N f(x) \to c(f)$ với mỗi $x \in X$. Ta không giả thiết rằng sự hội tụ là đều.
+Cho $T : X \to X$ liên tục trên một không gian mêtric compact. Chứng minh rằng $T$ là ergodic duy nhất khi và chỉ khi với mỗi $f \in C(X)$ có một số $c(f)$ sao cho $A_N f(x) \to c(f)$ với mỗi $x \in X$. Ta không giả thiết rằng sự hội tụ là đều.
 :::
 
 ::: exercise exr:uqe-no-limit {level=2}
@@ -44,7 +44,7 @@ Với $n \le 1000$ các số $3^{n^2}$ có các chữ số đầu từ $1$ đế
 :::
 
 ::: exercise exr:uqe-uncountable {level=3}
-Chứng minh rằng ánh xạ nhân đôi có không đếm được độ đo ergodic trong $M(\mathbb{T}, T)$.
+Chứng minh rằng tập các độ đo ergodic của ánh xạ nhân đôi trong $M(\mathbb{T}, T)$ là không đếm được.
 :::
 
 ::: exercise exr:uqe-circle-homeo {level=3}
@@ -56,7 +56,7 @@ Cho $f$ là một đồng phôi của đường tròn, bảo toàn định hư�
 :::
 
 ::: exercise exr:uqe-linear-term {level=3}
-Cho $n^2\alpha$ với $n \ge 0$ phân bố đều modulo $1$. Chứng minh rằng $n^2 \alpha + n\beta$ phân bố đều modulo $1$ với mỗi số thực $\beta$. Hãy dùng một tích lệch cho mọi $\beta$, và chỉ ra rằng các trung bình của $e^{2\pi i l (n^2 \alpha + n\beta)}$ trên $n < N$ dần tới $0$ đều theo $\beta$, với mỗi số nguyên $l \ne 0$.
+Giả sử $n^2\alpha$ với $n \ge 0$ phân bố đều modulo $1$. Chứng minh rằng $n^2 \alpha + n\beta$ phân bố đều modulo $1$ với mỗi số thực $\beta$. Hãy dùng một tích lệch cho mọi $\beta$, và chỉ ra rằng các trung bình của $e^{2\pi i l (n^2 \alpha + n\beta)}$ trên $n < N$ dần tới $0$ đều theo $\beta$, với mỗi số nguyên $l \ne 0$.
 :::
 
 ::: exercise exr:uqe-word-count {level=3}
@@ -72,7 +72,7 @@ Cho $\alpha$ là số vô tỉ và $k \ne 0$ là một số nguyên. Chứng min
 :::
 
 ::: exercise exr:uqe-minimal-torus {level=4 source=furstenberg1961}
-Chứng minh @thm:uqe-minimal-torus. Cho $q_1 = 1000$ và $q_{i+1} = 1000^{i+1} q_i$, và cho $\alpha = \sum_{i \ge 1} \frac{1}{q_i}$. Cho $g_i : \mathbb{T} \to [0, 1]$ là hàm có chu kỳ $\frac{1}{q_i}$, là một hình lều có chiều cao $1$ trên $[0, \frac{100^{-i}}{q_i}]$ và là $0$ trên phần còn lại của $[0, \frac{1}{q_i}]$.
+Chứng minh @thm:uqe-minimal-torus. Cho $q_1 = 1000$ và $q_{i+1} = 1000^{i+1} q_i$, và cho $\alpha = \sum_{i \ge 1} \frac{1}{q_i}$. Cho $g_i : \mathbb{T} \to [0, 1]$ là hàm có chu kỳ $\frac{1}{q_i}$, là một hình lều có chiều cao $1$ trên $[0, \frac{100^{-i}}{q_i}]$ và bằng $0$ trên phần còn lại của $[0, \frac{1}{q_i}]$.
 
 1. Chỉ ra rằng $G = \sum_i g_i$ hữu hạn hầu khắp nơi, và rằng $\sum_i (g_i \circ R_\alpha - g_i)$ hội tụ đều tới một hàm liên tục $c$.
 2. Chỉ ra rằng $m$ không ergodic đối với $F(x, y) = (x + \alpha, y + c(x))$.
@@ -85,7 +85,7 @@ Chứng minh @thm:uqe-minimal-subshift. Lấy $n_i = 2^{i+3}$ trong @eq:uqe-oxto
 :::
 
 ::: exercise exr:uqe-discrepancies {level=2 compute=true}
-Tính độ lệch sao của $n^2\sqrt2$, $n^2\pi$ và $n^3\sqrt2$ modulo $1$ với $N = 10^2, 10^3, \dots, 10^6$. Khớp một đường thẳng cho $\log D_N^*$ theo $\log N$ và cho ba hệ số góc. Làm thế nào để có đủ chữ số của $n^3\sqrt2 \bmod 1$?
+Tính độ lệch sao của $n^2\sqrt2$, $n^2\pi$ và $n^3\sqrt2$ modulo $1$ với $N = 10^2, 10^3, \dots, 10^6$. Khớp một đường thẳng cho $\log D_N^*$ theo $\log N$ và nêu ba hệ số góc. Làm thế nào để có đủ chữ số của $n^3\sqrt2 \bmod 1$?
 :::
 
 ::: exercise exr:uqe-lean {level=2 lean=true}
@@ -94,4 +94,4 @@ Chứng minh trong Lean với Mathlib rằng một tổ hợp lồi của hai đ
 
 ## Cùng trao đổi
 
-Một chương trình vẽ một biểu đồ tần suất phẳng của $10^6$ điểm của một quỹ đạo. Một người bạn nói: “Vậy ánh xạ này là ergodic duy nhất.” Biểu đồ ấy ủng hộ điều gì? Tiếp theo bạn sẽ chứng minh điều gì?
+Một chương trình vẽ một biểu đồ tần suất bằng phẳng của $10^6$ điểm của một quỹ đạo. Một người bạn nói: “Vậy ánh xạ này là ergodic duy nhất.” Biểu đồ ấy ủng hộ điều gì? Tiếp theo bạn sẽ chứng minh điều gì?

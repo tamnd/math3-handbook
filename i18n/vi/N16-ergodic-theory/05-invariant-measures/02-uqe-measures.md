@@ -72,5 +72,5 @@ Vậy một ánh xạ ergodic duy nhất là ergodic đối với độ đo duy 
 ::: check chk:uqe-measures
 1. Tìm $M(X, T)$ với $Tx = \frac x2$ trên $[0, 1]$, và với ánh xạ đồng nhất của một tập có ba điểm.
 2. Cho $\mu, \nu$ là hai độ đo ergodic khác nhau của $T$. Độ đo $\frac12(\mu + \nu)$ có ergodic không? Nêu một tập bất biến quyết định điều này.
-3. Ánh xạ nhân đôi bảo toàn $m$ và $\delta_0$. Cho một tập $E$ với $m(E) = 1$ và $\delta_0(E) = 0$, như trong phần 2 của @thm:uqe-extreme.
+3. Ánh xạ nhân đôi bảo toàn $m$ và $\delta_0$. Hãy nêu một tập $E$ với $m(E) = 1$ và $\delta_0(E) = 0$, như trong phần 2 của @thm:uqe-extreme.
 :::

@@ -20,7 +20,7 @@ Sau chương này bạn có thể:
 
 - chứng minh rằng các điểm cực biên của tập các độ đo bất biến là các độ đo ergodic, và rằng hầu mọi điểm đối với mỗi độ đo đó đều điển hình;
 - xấp xỉ các độ đo bất biến của một phép dịch đầy đủ bằng các quỹ đạo tuần hoàn;
-- quyết định khi nào một phép quay của một nhóm compact là ergodic duy nhất;
+- xác định khi nào một phép quay của một nhóm compact là ergodic duy nhất;
 - chứng minh định lý Weyl về các đa thức bằng các tích lệch;
 - tìm tần suất của các từ của một phép thế nguyên thủy;
 - nêu một ánh xạ cực tiểu có nhiều hơn một độ đo bất biến.

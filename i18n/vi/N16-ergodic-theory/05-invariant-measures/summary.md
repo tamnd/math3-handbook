@@ -24,4 +24,4 @@ reviewed_by: ""
 | $\tau$ | máy đếm cộng một có nhớ trong cơ số $k$ | @sec:uqe-groups |
 | $\zeta$ | phép thế trên các từ | @sec:uqe-substitutions |
 | $\lvert w \rvert_u$ | số các vị trí mà $u$ xuất hiện trong $w$ | @sec:uqe-substitutions |
-| $X_\zeta$ | không gian dịch chuyển hai phía của $\zeta$ | @sec:uqe-substitutions |
+| $X_\zeta$ | không gian dịch hai phía của $\zeta$ | @sec:uqe-substitutions |

@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:uqe-generic
 1. Tỉ lệ của ký hiệu $0$ dần tới $0$, vì có nhiều nhất $1 + \log_2 N$ vị trí trong số $1, 2, 4, \dots$ không vượt quá $N$. Một từ có độ dài $l$ chứa một $0$ cũng có tỉ lệ giới hạn $0$. Vậy $x$ là điểm điển hình của $\delta_{111\ldots}$. Không dãy đã dịch $\sigma^n x$ nào là $111\ldots$, nên quỹ đạo luôn ở trong $U$, còn $\delta_{111\ldots}(U) = 0$. Biên của $U$ là điểm $111\ldots$, và nó có độ đo $1$. Vậy giả thiết của bổ đề không đúng.
 2. Ở @cor:sw-separable: không gian $C(X)$ có một tập đếm được trù mật. Cận đều của các hàm cũng dùng tính compact.
-3. Lấy chu kỳ $0^n 1^n$, với $n$ chữ số không rồi đến $n$ chữ số một. Với một từ $w$ có độ dài $l$ là $0^l$ hoặc $1^l$, độ đo của $[w]$ là $\frac{n - l + 1}{2n}$ với $l \le n$, và số này dần tới $\frac12$. Mỗi từ khác có độ dài $l$ xuất hiện nhiều nhất $2(l - 1)$ lần trong một chu kỳ, và độ đo của nó dần tới $0$.
+3. Lấy chu kỳ $0^n 1^n$, với $n$ chữ số bằng không rồi đến $n$ chữ số bằng một. Với một từ $w$ có độ dài $l$ là $0^l$ hoặc $1^l$, độ đo của $[w]$ là $\frac{n - l + 1}{2n}$ với $l \le n$, và số này dần tới $\frac12$. Mỗi từ khác có độ dài $l$ xuất hiện nhiều nhất $2(l - 1)$ lần trong một chu kỳ, và độ đo của nó dần tới $0$.
 :::
 
 ::: answer chk:uqe-groups
@@ -95,7 +95,7 @@ Số lần đổi giữa $0$ và $1$ trong $N$ ký hiệu đầu tiên nhiều n
 ::: solution exr:uqe-odometer-mixing
 Máy đếm cộng một có nhớ là cực tiểu theo @prop:uqe-odometer. Cho $f(x) = (-1)^{x_0}$. Ánh xạ $\tau$ luôn đổi chữ số đầu tiên, nên $f \circ \tau = -f$. Hàm $f$ này là một hàm riêng cho trị riêng $-1$, và nó không phải là hằng số hầu khắp nơi, vì cả hai tập trụ $[0]$ và $[1]$ có độ đo $\frac12$. Theo @thm:wmx-eigenfunctions $\tau$ không trộn yếu.
 
-Với $e^{2\pi i/8}$ lấy $f(x) = e^{2\pi i r_3(x) / 8}$ với $r_3(x) = x_0 + 2x_1 + 4x_2$. Hàm này được định nghĩa tốt, vì $r_3(x)$ là một số modulo $8$, và $r_3(\tau(x)) = r_3(x) + 1$ modulo $8$.
+Với $e^{2\pi i/8}$ lấy $f(x) = e^{2\pi i r_3(x) / 8}$ với $r_3(x) = x_0 + 2x_1 + 4x_2$. Hàm này được xác định tốt, vì $r_3(x)$ là một số modulo $8$, và $r_3(\tau(x)) = r_3(x) + 1$ modulo $8$.
 :::
 
 ::: solution exr:uqe-powers-of-three
@@ -113,7 +113,7 @@ Mỗi từ trong sáu từ xuất hiện đúng hai lần ở vế phải. Vậy
 ::: solution exr:uqe-uncountable
 Với $0 < p < 1$ cho $\beta_p$ là độ đo trên $\Sigma_2$ làm cho các chữ số độc lập, trong đó chữ số $1$ có xác suất $p$. Phép dịch là ergodic đối với $\beta_p$ (@prop:mps-bernoulli-ergodic). Cho $\pi(x) = \sum_{i \ge 0} x_i 2^{-i-1} \bmod 1$. Ánh xạ $\Sigma_2 \to \mathbb{T}$ này liên tục, và $\pi \sigma = T \pi$ với ánh xạ nhân đôi $T$. Cho $\mu_p = \pi_* \beta_p$.
 
-Ánh xạ $T$ bảo toàn $\mu_p$, vì $\mu_p(T^{-1}A) = \beta_p(\sigma^{-1}\pi^{-1}A) = \beta_p(\pi^{-1}A) = \mu_p(A)$. Nếu $T^{-1}A = A$, thì $\sigma^{-1}(\pi^{-1}A) = \pi^{-1}A$, nên $\mu_p(A) = \beta_p(\pi^{-1}A)$ là $0$ hoặc $1$. Vậy $\mu_p$ là ergodic. Tập $\pi^{-1}[\frac12, 1)$ là $[1]$ sai khác hai điểm, và mỗi điểm có độ đo $0$ đối với $\beta_p$. Vậy $\mu_p([\frac12, 1)) = p$, và các $p$ khác nhau cho các độ đo khác nhau. Có không đếm được độ đo như vậy.
+Ánh xạ $T$ bảo toàn $\mu_p$, vì $\mu_p(T^{-1}A) = \beta_p(\sigma^{-1}\pi^{-1}A) = \beta_p(\pi^{-1}A) = \mu_p(A)$. Nếu $T^{-1}A = A$, thì $\sigma^{-1}(\pi^{-1}A) = \pi^{-1}A$, nên $\mu_p(A) = \beta_p(\pi^{-1}A)$ là $0$ hoặc $1$. Vậy $\mu_p$ là ergodic. Tập $\pi^{-1}[\frac12, 1)$ chỉ khác $[1]$ ở hai điểm, và mỗi điểm có độ đo $0$ đối với $\beta_p$. Vậy $\mu_p([\frac12, 1)) = p$, và các $p$ khác nhau cho các độ đo khác nhau. Tập các độ đo như vậy là không đếm được.
 :::
 
 ::: solution exr:uqe-circle-homeo
@@ -148,7 +148,7 @@ Cho $\delta_i = 100^{-i}$. Hình lều $g_i$ có các hệ số góc $\pm s_i$ v
 $$ \lVert g_i \circ R_\alpha - g_i \rVert_\infty \le s_i \alpha_i \le \frac{2 q_i}{\delta_i} \cdot \frac{2}{q_{i+1}} = \frac{4 \cdot 100^i}{1000^{i+1}} \le 10^{-i} . $$
 Vậy chuỗi hội tụ đều tới một hàm liên tục $c$, và $c(x) = G(x + \alpha) - G(x)$ hầu khắp nơi. Ta dùng $c$ modulo $1$.
 2. Hàm $y - G(x) \bmod 1$ được xác định hầu khắp nơi trên xuyến, và nó bất biến dưới $F$ hầu khắp nơi. Tập mà trên đó nó nằm trong $[0, \frac12)$ có độ đo $\frac12$, khi lấy tích phân theo $y$ trước. Vậy $F$ không ergodic đối với $m$ (@thm:mps-ergodic-forms). Nếu $F$ là ergodic duy nhất, thì độ đo duy nhất của nó sẽ là $m$, và nó sẽ là ergodic theo @thm:uqe-extreme. Vậy $F$ không ergodic duy nhất.
-3. Cho $Y \ne \mathbb{T}^2$ là một tập cực tiểu của $F$, một tập tồn tại theo @prop:erg-minimal-exists. Hình chiếu của nó lên tọa độ thứ nhất là đóng và bất biến dưới $R_\alpha$, nên hình chiếu ấy là $\mathbb{T}$. Cho $V_t(x, y) = (x, y + t)$ và $H = \{ t : V_t Y = Y \}$. Đây là một nhóm con đóng của $\mathbb{T}$. Vì $V_t$ giao hoán với $F$, tập $V_t Y$ cũng là cực tiểu, nên nó bằng $Y$ hoặc rời $Y$. Nếu $(x, y), (x, y') \in Y$, thì $V_{y' - y}Y$ gặp $Y$, nên $y' - y \in H$. Vậy $Y \cap (\{x\} \times \mathbb{T}) = \{x\} \times (y + H)$. Nếu $H = \mathbb{T}$, thì $Y = \mathbb{T}^2$, điều mà ta đã loại trừ. Vậy $H$ là một nhóm hữu hạn có một số $l$ phần tử nào đó, $H = \{0, \frac1l, \dots, \frac{l-1}{l}\}$. Khi đó $h(x) = l y$ với $(x, y) \in Y$ được định nghĩa tốt. Đồ thị của nó là ảnh của tập compact $Y$ dưới $(x, y) \mapsto (x, ly)$, nên đồ thị đóng, và $h$ liên tục. Vì $F(Y) \subseteq Y$, ta có $h(x + \alpha) = h(x) + l \, c(x)$. Vậy $h - lG \bmod 1$ bất biến dưới $R_\alpha$ hầu khắp nơi, và theo @thm:mps-rotation nó là một hằng số hầu khắp nơi. Ta trừ hằng số ấy khỏi $h$.
+3. Cho $Y \ne \mathbb{T}^2$ là một tập cực tiểu của $F$, một tập tồn tại theo @prop:erg-minimal-exists. Hình chiếu của nó lên tọa độ thứ nhất là đóng và bất biến dưới $R_\alpha$, nên hình chiếu ấy là $\mathbb{T}$. Cho $V_t(x, y) = (x, y + t)$ và $H = \{ t : V_t Y = Y \}$. Đây là một nhóm con đóng của $\mathbb{T}$. Vì $V_t$ giao hoán với $F$, tập $V_t Y$ cũng là cực tiểu, nên nó bằng $Y$ hoặc rời $Y$. Nếu $(x, y), (x, y') \in Y$, thì $V_{y' - y}Y$ gặp $Y$, nên $y' - y \in H$. Vậy $Y \cap (\{x\} \times \mathbb{T}) = \{x\} \times (y + H)$. Nếu $H = \mathbb{T}$, thì $Y = \mathbb{T}^2$, điều mà ta đã loại trừ. Vậy $H$ là một nhóm hữu hạn có một số $l$ phần tử nào đó, $H = \{0, \frac1l, \dots, \frac{l-1}{l}\}$. Khi đó $h(x) = l y$ với $(x, y) \in Y$ được xác định tốt. Đồ thị của nó là ảnh của tập compact $Y$ dưới $(x, y) \mapsto (x, ly)$, nên đồ thị đóng, và $h$ liên tục. Vì $F(Y) \subseteq Y$, ta có $h(x + \alpha) = h(x) + l \, c(x)$. Vậy $h - lG \bmod 1$ bất biến dưới $R_\alpha$ hầu khắp nơi, và theo @thm:mps-rotation nó là một hằng số hầu khắp nơi. Ta trừ hằng số ấy khỏi $h$.
 4. Cho $\lVert t \rVert_{\mathbb{Z}}$ là khoảng cách từ $t$ đến số nguyên gần nhất. Cố định $i$, và viết $G = G_1 + g_i + G_2$ với $G_1 = \sum_{j < i} g_j$ và $G_2 = \sum_{j > i} g_j$. Tập $E$ mà trên đó $G_2 \ne 0$ có độ đo nhiều nhất $\sum_{j > i} \delta_j = \frac{\delta_i}{99}$. Đường tròn là hợp của $q_i$ cung có độ dài $\frac{1}{q_i}$, là các chu kỳ của $g_i$. Vậy có một cung $J$ trong số đó với $m(E \cap J) \le \frac{\delta_i}{99 q_i}$.
 Trong $J$ cho $P$ là tập mà trên đó $\lVert l g_i(x) - \frac12 \rVert_{\mathbb{Z}} \le \frac18$. Trên mỗi sườn của hình lều, $l g_i$ chạy tuyến tính từ $0$ đến $l$ hoặc ngược lại, nên $P$ là một phần tư của hình lều và $m(P) = \frac{\delta_i}{4q_i}$. Cho $Z$ là tập mà trên đó $g_i = 0$, nên $m(Z) = \frac{1 - \delta_i}{q_i}$. Cả hai đều lớn hơn $m(E \cap J)$. Vậy có $x \in P \setminus E$ và $x' \in Z \setminus E$ với $h(x) = l G(x)$ và $h(x') = l G(x')$ modulo $1$. Khi đó
 $$ \lVert h(x) - h(x') \rVert_{\mathbb{Z}} \ge \lVert l g_i(x) \rVert_{\mathbb{Z}} - l \, \lvert G_1(x) - G_1(x') \rvert \ge \frac38 - \frac{l}{q_i} \sum_{j < i} s_j . $$
@@ -178,7 +178,7 @@ Với $n^2\alpha$, quỹ đạo của tích lệch trong các số nguyên 64 bi
 | $n^2\pi$ | $0.0848$ | $0.0570$ | $0.0100$ | $0.0024$ | $0.0006$ | $-0.57$ |
 | $n^3\sqrt2$ | $0.0770$ | $0.0383$ | $0.0076$ | $0.0053$ | $0.0025$ | $-0.38$ |
 
-Các hệ số góc là của đường thẳng bình phương tối thiểu đi qua gần năm điểm. Các điểm ngẫu nhiên có hệ số góc gần $-\frac12$. Với năm giá trị của $N$ hệ số góc không chắc chắn, nên bảng không cho thấy rằng ba dãy có dáng điệu khác nhau.
+Các hệ số góc là của đường thẳng bình phương tối thiểu ứng với năm điểm. Các điểm ngẫu nhiên có hệ số góc gần $-\frac12$. Với năm giá trị của $N$ hệ số góc không chắc chắn, nên bảng không cho thấy rằng ba dãy có dáng điệu khác nhau.
 :::
 
 ::: solution exr:uqe-lean

@@ -40,7 +40,7 @@ Vậy trong các số $2^{n^2}$, chữ số $1$ có tỉ lệ giới hạn $\log
 | $D_N^*$ của $n \sqrt2$ | $0.0147$ | $0.0017$ | $0.0003$ | $0.00003$ |
 | $\frac{1}{\sqrt N}$ | $0.1$ | $0.0316$ | $0.01$ | $0.0032$ |
 
-Trong bảng này độ lệch của các số chính phương giảm gần như $\frac{1}{\sqrt N}$ (@fig:uqe-weyl). Ta không chứng minh điều này, và định lý Weyl không cho tốc độ nào. T19 xét tốc độ với các số như $\sqrt2$.
+Trong bảng này độ lệch của các số chính phương giảm xấp xỉ như $\frac{1}{\sqrt N}$ (@fig:uqe-weyl). Ta không chứng minh điều này, và định lý Weyl không cho tốc độ nào. T19 xét tốc độ với các số như $\sqrt2$.
 
 ::: figure fig:uqe-weyl {fig=n16-uqe-weyl width=0.95}
 Trái: các điểm $n^2\sqrt2 \bmod 1$ với $n \le 60$, nối theo thứ tự của chúng bằng các dây cung của đường tròn. Phải: độ lệch sao của $n^2\sqrt2$ và của $n\sqrt2$ với $N$ đến $10^4$, trên các thang lôgarit, cùng đường nét đứt $\frac{1}{\sqrt N}$.

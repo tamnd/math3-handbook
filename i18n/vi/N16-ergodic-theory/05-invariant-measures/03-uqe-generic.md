@@ -29,7 +29,7 @@ Cho $X$ là một không gian mêtric compact và $T : X \to X$ liên tục. N�
 :::
 
 ::: proof
-Với một hàm $f$ ta có $A_N f \to \int f \, d\mu$ bên ngoài một tập không $E_f$, theo @thm:bkh-birkhoff. Có không đếm được hàm, nên ta dùng một tập đếm được trong số chúng. Theo @cor:sw-separable có một tập đếm được trù mật $D \subseteq C(X)$. Tập $E = \bigcup_{f \in D} E_f$ là một tập không.
+Với một hàm $f$ ta có $A_N f \to \int f \, d\mu$ bên ngoài một tập không $E_f$, theo @thm:bkh-birkhoff. Tập các hàm là không đếm được, nên ta dùng một tập con đếm được của nó. Theo @cor:sw-separable có một tập đếm được trù mật $D \subseteq C(X)$. Tập $E = \bigcup_{f \in D} E_f$ là một tập không.
 
 Cho $x \notin E$, $f \in C(X)$ và $\varepsilon > 0$. Chọn $g \in D$ với $\lVert f - g \rVert_\infty < \varepsilon$. Khi đó $A_N f(x)$ khác $A_N g(x)$ một lượng nhỏ hơn $\varepsilon$, và các tích phân của $f$ và $g$ cũng vậy. Vậy giới hạn trên của $\lvert A_N f(x) - \int f \, d\mu \rvert$ nhiều nhất là $2\varepsilon$, với mỗi $\varepsilon$.
 :::
@@ -41,7 +41,7 @@ Viết $x$ trong cơ số $2$ với các chữ số độc lập, mỗi chữ s�
 :::
 
 ::: figure fig:uqe-generic {fig=n16-uqe-generic width=0.95}
-Các điểm đầu tiên, $10^5$ điểm cho mỗi quỹ đạo, của hai quỹ đạo của ánh xạ nhân đôi, xếp vào $32$ khoảng. Các chữ số nhị phân của điểm xuất phát là ngẫu nhiên. Trái: chữ số $1$ có xác suất $\frac12$. Phải: nó có xác suất $\frac14$. Các đường đen là phân phối: độ cao $1$ ở bên trái, và ở bên phải $32 \cdot (\frac14)^j (\frac34)^{5 - j}$ với một từ có độ dài $5$ và có $j$ chữ số một.
+Hình vẽ lấy $10^5$ điểm đầu tiên của mỗi quỹ đạo trong hai quỹ đạo của ánh xạ nhân đôi, xếp vào $32$ khoảng. Các chữ số nhị phân của điểm xuất phát là ngẫu nhiên. Trái: chữ số $1$ có xác suất $\frac12$. Phải: nó có xác suất $\frac14$. Các đường đen là phân phối: độ cao $1$ ở bên trái, và ở bên phải $32 \cdot (\frac14)^j (\frac34)^{5 - j}$ với một từ có độ dài $5$ và có $j$ chữ số một.
 :::
 
 @thm:uqe-generic cần một $\mu$ ergodic: với $\mu = \frac12(\delta_0 + \delta_1)$ và ánh xạ đồng nhất của $\{0, 1\}$, không có điểm nào là điểm điển hình của độ đo này. Một ánh xạ cũng có thể có những điểm không phải là điểm điển hình của độ đo nào (@exr:uqe-no-limit).

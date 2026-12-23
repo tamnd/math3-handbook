@@ -43,7 +43,7 @@ Với phép thế Thue-Morse và $w = 001$, các số đếm khi $n = 10$ là $1
 Các từ có độ dài $3$ bắt đầu trong $2^n$ ký hiệu đầu tiên của dãy Thue-Morse. Trái: các số đếm của cả tám từ với $n = 4$. Phải: tỉ lệ nhỏ nhất và tỉ lệ lớn nhất của sáu từ có xuất hiện, với $n$ từ $3$ đến $12$, và giới hạn $\frac16$ là đường nét đứt.
 :::
 
-Cỡ của bảng là số các từ. Dãy Thue-Morse có $2, 4, 6, 10, 12, 16, 20, 22$ từ có độ dài từ $1$ đến $8$, còn phép dịch đầy đủ có $2^l$ từ (@exr:uqe-word-count).
+Cỡ của bảng là số các từ. Dãy Thue-Morse lần lượt có $2, 4, 6, 10, 12, 16, 20, 22$ từ với các độ dài từ $1$ đến $8$, còn phép dịch đầy đủ có $2^l$ từ (@exr:uqe-word-count).
 
 ## Các quỹ đạo của tích lệch
 

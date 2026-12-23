@@ -13,7 +13,7 @@ Cho $X$ là một không gian mêtric compact, cho $T : X \to X$ liên tục và
 :::
 
 ::: proof
-Đặt $\lambda = \nu \times m$, và gọi $E$ là tập các điểm điển hình của $\lambda$ đối với $F$. Đó là một tập Borel, vì chỉ cần đếm được hàm. Theo @thm:uqe-generic $\lambda(E) = 1$.
+Đặt $\lambda = \nu \times m$, và gọi $E$ là tập các điểm điển hình của $\lambda$ đối với $F$. Đó là một tập Borel, vì chỉ cần xét một họ đếm được các hàm. Theo @thm:uqe-generic $\lambda(E) = 1$.
 
 *Tập $E$ là một hợp của các thớ trọn vẹn.* Với $t \in \mathbb{T}^d$ đặt $V_t(x, y) = (x, y + t)$. Khi đó $V_t F = F V_t$, và $V_t$ bảo toàn $\lambda$. Nếu $q \in E$ và $f$ liên tục, thì $A_N f(V_t q) = A_N (f \circ V_t)(q)$ dần tới $\int f \circ V_t \, d\lambda = \int f \, d\lambda$. Vậy $V_t q \in E$. Do đó $E = E_0 \times \mathbb{T}^d$ với $E_0 = \{ x : (x, 0) \in E \}$. Đây là một tập Borel, và $\nu(E_0) = 1$.
 
@@ -28,7 +28,7 @@ Cả hai giả thiết đều cần thiết. Nếu $T$ bảo toàn hai độ đo
 
 ## Một tháp các phép quay
 
-Ánh xạ tiếp theo được làm ra cho các đa thức bậc $d$.
+Ánh xạ tiếp theo được xây dựng cho các đa thức bậc $d$.
 
 ::: proposition prop:uqe-tower (Một tích lệch cho mỗi bậc)
 Cho $d \ge 1$ và cho $\alpha$ là số vô tỉ. Ánh xạ $F_d(x_1, \dots, x_d) = (x_1 + \alpha, x_2 + x_1, \dots, x_d + x_{d-1})$ của $\mathbb{T}^d$ là ergodic duy nhất, và độ đo bất biến của nó là độ đo Lebesgue $m$.
@@ -45,7 +45,7 @@ Cho $F(x, y) = (x + \alpha, y + 2x + \alpha)$ với $\alpha$ vô tỉ. Bây gi�
 :::
 
 ::: figure fig:uqe-skew {fig=n16-uqe-skew width=0.95}
-Các điểm đầu tiên, tổng cộng $1500$ điểm, của quỹ đạo của $(0, 0)$ dưới $F(x, y) = (x + \alpha, y + 2x + \alpha)$. Trái: $\alpha = \sqrt2$. Phải: $\alpha = \frac{7}{20}$, khi đó quỹ đạo chỉ có $20$ điểm.
+Hình vẽ lấy $1500$ điểm đầu tiên của quỹ đạo của $(0, 0)$ dưới $F(x, y) = (x + \alpha, y + 2x + \alpha)$. Trái: $\alpha = \sqrt2$. Phải: $\alpha = \frac{7}{20}$, khi đó quỹ đạo chỉ có $20$ điểm.
 :::
 
 ::: check chk:uqe-skew

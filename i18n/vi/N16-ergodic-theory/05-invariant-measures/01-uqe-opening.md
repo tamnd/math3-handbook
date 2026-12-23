@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một số $y > 0$ có chữ số đầu $d$ khi và chỉ khi $d \cdot 10^k \le y < (d + 1) \cdot 10^k$ với một số nguyên $k$ nào đó, tức là phần lẻ của $\log_{10} y$ nằm trong $[\log_{10} d, \log_{10}(d + 1))$. Với $y = 2^{n^2}$ lôgarit này là $n^2 \alpha$, trong đó $\alpha = \log_{10} 2$. Vậy câu hỏi là các điểm $n^2 \alpha \bmod 1$ ghé thăm một khoảng thường xuyên đến mức nào.
 
-Số học chính xác với các số nguyên cho các số đếm với $n = 1, \dots, 1000$. Hàng cuối là dự đoán của [[benford-law|luật Benford]] (@def:erg-benford).
+Tính chính xác bằng số nguyên, ta được các số đếm với $n = 1, \dots, 1000$. Hàng cuối là dự đoán của [[benford-law|luật Benford]] (@def:erg-benford).
 
 | Chữ số | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
