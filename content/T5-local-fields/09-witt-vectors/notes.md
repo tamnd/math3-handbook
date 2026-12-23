@@ -14,6 +14,6 @@ Chapter 10 describes abelian extensions of local fields, and in characteristic $
 
 ## Other books
 
-[@serre1979, Chapter II, Section 6] has the ring $W(A)$ and the classification of the complete rings, in a short form. [@neukirch1999, Chapter II, Section 4] develops the theory in its exercises. [@hazewinkel2009] is a long survey with many other constructions.
+The ring $W(A)$ and the classification of the complete rings are in a short form in [@serre1979, Chapter II, Section 6]. The exercises of [@neukirch1999, Chapter II, Section 4] develop the theory step by step. A long survey with many other constructions is [@hazewinkel2009].
 
 Mathlib has the ring `WittVector p R` for each commutative ring $R$ [@mathlib2026]. The theorem `wittStructureInt_existsUnique` is @thm:lwit-integral. The rules $FV = p$ and $VF = p$ are `WittVector.frobenius_verschiebung` and `WittVector.verschiebung_frobenius`, and `WittVector.equiv` is the isomorphism $W(\mathbb{F}_p) \cong \mathbb{Z}_p$. For a perfect field the discrete valuation ring is `WittVector.isDiscreteValuationRing`. The map $\theta$ is `fontaineTheta`. @thm:lwit-mixed and @thm:lwit-artin-schreier are open tasks for the Lean text of this handbook.

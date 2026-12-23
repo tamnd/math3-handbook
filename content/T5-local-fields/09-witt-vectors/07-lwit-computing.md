@@ -52,7 +52,7 @@ Hence $c_n = -1$. The variables have the weight at least $1$, so no monomial of 
 The degree grows by the factor $p$ in each step. The number of terms grows much faster, as @fig:lwit-growth shows. For $p = 5$ the polynomials $S_0, S_1, S_2$ have $2$, $6$ and $134$ terms. The coefficients grow too: the largest one in $S_3$ for $p = 3$ is $735103$ in absolute value.
 
 ::: figure fig:lwit-growth {fig=t5-lwit-growth width=0.8}
-The number of terms of $S_n$ over $\mathbb{Z}$ on a logarithmic scale. For $p = 2$ and $n = 0, \dots, 5$ it is $2, 3, 8, 40, 454, 12576$. For $p = 3$ and $n = 0, \dots, 3$ it is $2, 4, 24, 640$. In a logarithmic scale a constant growth factor would give points on a line. Here the points bend upwards.
+The number of terms of $S_n$ over $\mathbb{Z}$ on a logarithmic scale. For $p = 2$ and $n = 0, \dots, 5$ it is $2, 3, 8, 40, 454, 12576$. For $p = 3$ and $n = 0, \dots, 3$ it is $2, 4, 24, 640$. On such a scale a constant growth factor would give points on a line. Here the points bend upwards.
 :::
 
 ## Teichmüller digits
@@ -99,7 +99,7 @@ func (r *Ring) Components(s []int) Vec {
 }
 ```
 
-The sum is `Components` of the sum of two values, and the product is `Components` of their product. One sum needs $3n$ representatives. Each of them costs $n - 1$ powers with the exponent $q$, that is, about $n f\log_2 p$ squarings in $\mathcal{O}/p^n\mathcal{O}$. So the work grows only like a power of $n$, and with $S_n$ it would grow faster than $p^n$.
+The sum is `Components` of the sum of two values, and the product is `Components` of their product. One sum needs $3n$ representatives. Each of them costs $n - 1$ powers with the exponent $q$, that is, about $n f\log_2 p$ squarings in $\mathcal{O}/p^n\mathcal{O}$. So the work grows only like a power of $n$, while the degree of $S_n$ is already $p^n$.
 
 ::: example ex:lwit-both-ways (One sum in two ways)
 Let $p = 2$ and $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$. We compute $(1, 0, 0) + (\omega, 0, 0)$ in $W_3(\mathbb{F}_4)$.

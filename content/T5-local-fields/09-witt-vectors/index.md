@@ -27,6 +27,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 4 you need the Teichmüller representatives (@thm:lcdv-teichmuller) and the basis in @prop:lcdv-larger-ring. From Chapter 6 you need [[unramified-extension|unramified extensions]] (@cor:lunr-each-degree) and [[eisenstein-polynomial|Eisenstein polynomials]] (@thm:lunr-eisenstein). @sec:lwit-artin-schreier uses finite Galois theory from A5, and one exercise uses the upper numbering of Chapter 7. @sec:lwit-view uses the field $\mathbb{C}_p$ of Chapter 5.
+From Chapter 4 you need the Teichmüller representatives (@thm:lcdv-teichmuller) and the basis in @prop:lcdv-larger-ring. From Chapter 6 you need [[unramified-extension|unramified extensions]] (@cor:lunr-each-degree) and [[eisenstein-polynomial|Eisenstein polynomials]] (@thm:lunr-eisenstein). @sec:lwit-artin-schreier uses finite Galois theory from A5. One exercise uses the upper numbering of Chapter 7, and @sec:lwit-view uses the field $\mathbb{C}_p$ of Chapter 5.
 
 In this chapter $p$ is a prime number, and all rings are commutative with $1$. A ring $A$ has characteristic $p$ if $pA = 0$ and $A \neq 0$. Then $a \mapsto a^p$ is a [[ring-homomorphism]] $A \to A$, the [[frobenius-map|Frobenius map]]. The letters $F$ and $V$ are reserved for two operations on Witt vectors, so no field is called $F$ here.

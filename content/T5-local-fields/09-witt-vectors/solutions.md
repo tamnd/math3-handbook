@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:lwit-computing
-1. $p^n$. The proof of @prop:lwit-weight works for the weight in the $X_i$ alone.
+1. $p^n$. The proof of @prop:lwit-weight works for the weight in the $X_i$ without the $Y_i$.
 2. $[2] = 8$ in $\mathbb{Z}/9$, so $s = 16 = 7$. Then $a_0 = 1$, $s = (7 - 1)/3 = 2$ and $a_1 = 2$. The output is $(1, 2^3) = (1, 2)$.
 3. The output is the sum in $W_n(\mathbb{F}_q)$, and its definition does not use $g$.
 :::
