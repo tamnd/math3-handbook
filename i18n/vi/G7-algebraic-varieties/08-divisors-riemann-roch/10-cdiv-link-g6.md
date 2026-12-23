@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các mặt Riemann compact"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/10-cdiv-link-g6.md
-source_hash: "1117fe16"
+source_hash: "01dd399f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $k = \mathbb{C}$. Tập G6 Mặt Riemann có cùng định lý này với c�
 
 Cho $C \subseteq \mathbb{P}^n$ là một đường cong xạ ảnh trơn trên $\mathbb{C}$. Gần mỗi điểm, một phần tử đơn trị hóa là một tọa độ phức, theo định lý hàm ẩn. Vậy $C$ là một mặt Riemann compact, nếu nó liên thông. Với tính liên thông ta dùng trường hàm. Theo G6, @thm:acrv-equivalence có một mặt Riemann compact $X$ mà trường $\mathcal{M}(X)$ của nó đẳng cấu với $\mathbb{C}(C)$ trên $\mathbb{C}$. Theo G6, @thm:acrv-algebraic ta có thể lấy $X$ là một đường cong đại số trơn trong một $\mathbb{P}^m$ nào đó. Nó liên thông, và theo G6, @cor:acrv-rational-functions các hàm phân hình của nó là các hàm hữu tỉ. Nó bất khả quy, vì các hàm này lập thành một trường. Vậy $X$ là một đường cong xạ ảnh trơn theo nghĩa của ta với trường hàm của $C$, và $C \cong X$ theo @cor:cdiv-fields. Một đẳng cấu cũng là một đồng phôi trong tôpô thông thường. Vậy $C$ liên thông.
 
-::: proposition prop:cdiv-link (Cùng các ước và cùng giống)
+::: proposition prop:cdiv-link (Cùng các ước và cùng giống) {lean="none: Mathlib has no compact Riemann surface of a complex smooth projective curve and no comparison of the two theories"}
 Cho $C$ là một đường cong xạ ảnh trơn trên $\mathbb{C}$, được xem như một mặt Riemann compact. Các hàm phân hình của nó là các hàm hữu tỉ của nó. Các cấp, các ước, các không gian $L(D)$ và lớp chính tắc là như nhau trong cả hai lý thuyết, và giống là số quai.
 :::
 

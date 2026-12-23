@@ -1,7 +1,7 @@
 ---
 title: "Phân bố"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/06-cdiv-repartitions.md
-source_hash: "6a75fc33"
+source_hash: "55c40026"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Cho $C$ có giống $g$. **Chỉ số đặc biệt của ước** $D$ là $i(D)
 
 Theo định lý Riemann, $i(D) \ge 0$ với mọi $D$, và $i(D) = 0$ nếu $\deg D$ đủ lớn. Một ước với $i(D) > 0$ được gọi là *đặc biệt*.
 
-::: lemma lem:cdiv-index-step (Hai ước)
+::: lemma lem:cdiv-index-step (Hai ước) {lean="none: Mathlib has no finiteness of the quotients of repartitions, so the dimension formula for two divisors has no statement there"}
 Nếu $D \le E$ thì
 $$ \dim_k \frac{\mathcal{R}(E) + k(C)}{\mathcal{R}(D) + k(C)} = i(D) - i(E) . $$ {#eq:cdiv-index-step}
 :::
@@ -45,7 +45,7 @@ Trước hết, $\dim_k \mathcal{R}(E)/\mathcal{R}(D) = \deg E - \deg D$. Chỉ 
 $$ (\deg E - \deg D) - (l(E) - l(D)) = i(D) - i(E) . $$
 :::
 
-::: proposition prop:cdiv-index (Chỉ số là một số chiều)
+::: proposition prop:cdiv-index (Chỉ số là một số chiều) {lean="none: Mathlib has no finiteness of l(D) and of the quotients of repartitions, so the index as a dimension has no statement there"}
 Với mọi ước $D$ trên $C$
 $$ \dim_k \mathcal{R}/(\mathcal{R}(D) + k(C)) = i(D) . $$ {#eq:cdiv-index}
 :::
@@ -72,7 +72,7 @@ Nếu $\omega \in \Omega(D)$ và $f \ne 0$ thì $f\omega \in \Omega(D + \operato
 Cho $C = \mathbb{P}^1$ và $u = 1/t$. Với một phân bố $r$ có $f \in k(t)$ sao cho $r_a - f$ chính quy tại mọi $a \ne \infty$. Hàm này là duy nhất sai khác việc cộng thêm một đa thức. Viết $r_\infty - f = \sum_j c_ju^j$ sai khác các số hạng có cấp cao theo $u$, và đặt $\omega(r) = c_1$. Một đa thức theo $t = u^{-1}$ không làm thay đổi $c_1$, nên $\omega$ được xác định tốt. Nó bằng $0$ trên $k(t)$ và trên $\mathcal{R}(-2[\infty])$. Nó khác $0$, vì phân bố có thành phần $u$ tại $\infty$ và $0$ ở những nơi khác có $\omega(r) = 1$. Vậy $\omega \in \Omega(-2[\infty])$.
 :::
 
-::: proposition prop:cdiv-dual (Số chiều một)
+::: proposition prop:cdiv-dual (Số chiều một) {lean="none: Mathlib has no space of the linear forms on repartitions that vanish on some R(D) + k(C), so its dimension over k(C) has no statement there"}
 Không gian vectơ $\Omega$ trên $k(C)$ có số chiều $1$.
 :::
 
@@ -88,7 +88,7 @@ $$ 2(n + 1 - g) \le n - \deg D - 1 + g . $$ {#eq:cdiv-dual-count}
 
 ## Lớp chính tắc
 
-::: lemma lem:cdiv-form-divisor (Ước lớn nhất của một dạng)
+::: lemma lem:cdiv-form-divisor (Ước lớn nhất của một dạng) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so the largest divisor of a form has no statement there"}
 Cho $\omega \in \Omega$ với $\omega \ne 0$. Trong số các ước $D$ với $\omega \in \Omega(D)$ có một ước lớn nhất. Ta gọi nó là $\operatorname{div} \omega$. Với $f \in k(C)$ mà $f \ne 0$ ta có $\operatorname{div}(f\omega) = \operatorname{div} f + \operatorname{div} \omega$.
 :::
 
@@ -98,7 +98,7 @@ Nếu $\omega \in \Omega(D)$ thì $i(D) \ge 1$, nên $\deg D$ bị chặn từ p
 Ta đã thấy ở trên rằng $f\omega \in \Omega(\operatorname{div}\omega + \operatorname{div} f)$. Vậy $\operatorname{div}(f\omega) \ge \operatorname{div} f + \operatorname{div}\omega$. Cùng bất đẳng thức đó cho $1/f$ và dạng $f\omega$ cho chiều còn lại.
 :::
 
-::: definition def:cdiv-canonical (Ước chính tắc)
+::: definition def:cdiv-canonical (Ước chính tắc) {lean="none: Mathlib has no divisors of the linear forms on repartitions, so canonical divisors have no statement there"}
 Một ước $K = \operatorname{div}\omega$ với $\omega \in \Omega$ khác không là một *ước chính tắc* của $C$. Theo @prop:cdiv-dual và @lem:cdiv-form-divisor, các ước chính tắc lập thành đúng một lớp trong $\operatorname{Cl}(C)$. Đây là **lớp chính tắc của đường cong**.
 :::
 

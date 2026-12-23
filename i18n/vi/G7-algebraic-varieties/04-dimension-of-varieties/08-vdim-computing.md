@@ -1,7 +1,7 @@
 ---
 title: "Giao đầy đủ và phép đếm"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/08-vdim-computing.md
-source_hash: "e9ccb002"
+source_hash: "a39e4f1b"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tính chất thứ nhất kéo theo tính chất thứ hai. Một giao đầy đ
 Mặt nón bậc hai $xz = y^2$ và mặt bậc ba $xw^2 - 2yzw + z^3 = 0$ trong mảnh $x = 1$. Mặt bậc ba tiếp xúc với mặt nón dọc theo đường bậc ba xoắn, và chúng không có điểm chung nào khác. Của mỗi mặt bạn thấy một dải dọc theo đường cong.
 :::
 
-::: proposition prop:vdim-twisted-cubic (Hai phương trình cho đường bậc ba xoắn)
+::: proposition prop:vdim-twisted-cubic (Hai phương trình cho đường bậc ba xoắn) {lean="none: the zero set of the two equations is a computation with points of P^3, and that the twisted cubic is not a complete intersection needs the minimal number of generators of its ideal, which Mathlib does not give"}
 Cho $C = \{ [s^3 : s^2t : st^2 : t^3] \} \subseteq \mathbb{P}^3$ là đường bậc ba xoắn, trên một trường $k$ có đặc số bất kỳ.
 
 1. $C = V(xz - y^2, \ xw^2 - 2yzw + z^3)$. Vậy $C$ là một giao đầy đủ theo nghĩa tập hợp.

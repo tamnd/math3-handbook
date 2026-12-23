@@ -6,7 +6,7 @@ title: First consequences
 
 Chapter 6 proves the next result by dimension (@exr:pcrv-product).
 
-::: corollary cor:bzt-smooth-irreducible (Smooth curves are irreducible)
+::: corollary cor:bzt-smooth-irreducible (Smooth curves are irreducible) {lean="none: Mathlib has no Bezout's theorem for plane curves, which shows that two components meet in a singular point"}
 Let $F$ be a form of degree at least $1$ with $m_p(F) = 1$ at every point $p$ of $V(F)$. Then the form $F$ is irreducible, and so is the variety $V(F)$. The characteristic is arbitrary.
 :::
 
@@ -20,7 +20,7 @@ In the affine plane this is false: the curve $y(y - 1) = 0$ is smooth, and its t
 
 A point $p$ is worth $\frac{1}{2}m_p(m_p - 1)$: this is $1$ for a double point and $3$ for a triple point.
 
-::: proposition prop:bzt-singular-bound (The bound for singular points)
+::: proposition prop:bzt-singular-bound (The bound for singular points) {lean="none: Mathlib has no Bezout's theorem and no count of the conditions of multiple points, which this bound needs"}
 Let $F$ be an irreducible curve of degree $d$, in any characteristic, and write $m_p = m_p(F)$. Then
 $$ \sum_{p \in V(F)} \tfrac{1}{2}m_p(m_p - 1) \;\le\; \tfrac{1}{2}(d - 1)(d - 2) . $$
 :::
@@ -44,7 +44,7 @@ The proof uses twice that $F$ is irreducible: a curve of smaller degree cannot c
 
 By Chapter 6 the flexes are common points of a curve and its Hessian. So we can count them.
 
-::: corollary cor:bzt-flexes (The number of flexes)
+::: corollary cor:bzt-flexes (The number of flexes) {lean="none: Mathlib has no Bezout's theorem and no intersection numbers of a curve with its Hessian, so the count of flexes has no statement there"}
 Let $\operatorname{char} k = 0$, and let $F$ be a smooth curve of degree $d \ge 2$. For $p \in V(F)$ let $T_p$ be the tangent line. Then $i_p(F, h_F) = i_p(F, T_p) - 2$ for each $p \in V(F)$, and
 $$ \sum_{p \in V(F)} \bigl(i_p(F, T_p) - 2\bigr) = 3d(d - 2) . $$
 So $F$ has $3d(d - 2)$ flexes, if a flex $p$ counts $i_p(F, T_p) - 2$ times.
