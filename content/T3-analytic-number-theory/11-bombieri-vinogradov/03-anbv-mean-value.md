@@ -79,7 +79,7 @@ For $x = 10^6$ the table shows $\sum \frac{r}{\varphi(r)} \sum^* |T_j(x)|$ over 
 | 100 | 28810 | 251798 | 690145 | 2750469 | 2752864 |
 | 1000 | 628757 | 31590015 | 11065309 | 430670814 | 430173017 |
 
-Almost everything is in $T_4$, the sum with two unknown factors. So the identity does not make the sum smaller. It gives the sum a form for which we have an inequality.
+Almost everything is in $T_4$, the sum with two unknown factors. So the identity does not make the sum smaller. It gives the sum a form for which we have an inequality. The command `go test -v ./T3/average -run TestParts -args -long` in the folder `examples` checks the table in about 90 seconds of processor time.
 
 ::: pitfall pit:anbv-max-inside
 The maximum over $y$ stands inside the sum over the characters, and each $\chi$ has its own worst $y$. A bound for each fixed $y$ would not be enough. In the proof the maximum costs one logarithm, which is already in @thm:anls-bilinear.
