@@ -50,12 +50,12 @@ Let $k \ge 2$ and $n \ge 1$. Every graph on $n$ vertices that has no $C_{2k}$ ha
 The plan of the proof is this. We pass to a bipartite subgraph in which all degrees are large. From one vertex we look at the levels of a [[breadth-first-search|breadth-first search]]. @lem:zara-ab-paths shows that there are few edges between two consecutive levels. Then each level must be much larger than the level before, and after $k$ steps there are more than $n$ vertices. First we need two facts about graphs with many edges.
 
 ::: lemma lem:zara-dense (Dense subgraphs)
-1. Let $a \ge 0$ be a real number. A graph with $n \ge 1$ vertices and at least $an$ edges has a nonempty subgraph in which every degree is larger than $a$, or it has $a = 0$.
+1. Let $a > 0$ be a real number. A graph with $n \ge 1$ vertices and at least $an$ edges has a nonempty subgraph in which every degree is larger than $a$.
 2. Let $k \ge 2$. A bipartite graph with $N \ge 1$ vertices and at least $kN$ edges contains a cycle with a chord with at least $2k$ vertices.
 :::
 
 ::: proof
-1. Let $a > 0$. As long as there is a vertex of degree at most $a$, delete it. Each step deletes one vertex and at most $a$ edges, so the number of edges stays at least $a$ times the number of vertices. If the process ran to a single vertex, this would give $0 \ge a$, which is false. So it stops earlier, and then all degrees are larger than $a$.
+1. As long as there is a vertex of degree at most $a$, delete it. Each step deletes one vertex and at most $a$ edges, so the number of edges stays at least $a$ times the number of vertices. At a single vertex this would give $0 \ge a$, which is false. So the process stops before that, and then all degrees are larger than $a$.
 2. By part 1 there is a subgraph in which every degree is at least $k + 1$. Let $v_0 v_1 \dots v_M$ be a longest path in it. All neighbors of $v_0$ are on the path, since otherwise a longer path exists. The graph is bipartite, so they are vertices $v_i$ with odd $i$. There are at least $k + 1$ of them, so the last one is $v_i$ with $i \ge 2k + 1$. The cycle $v_0 v_1 \dots v_i$ has at least $2k + 2$ vertices. Another neighbor $v_h$ of $v_0$ with $1 < h < i$ exists since $k + 1 \ge 3$, and $v_0 v_h$ is a chord.
 :::
 
@@ -77,14 +77,16 @@ and the first inequality is strict by the claim, applied to $i$. We divide by $k
 *The end.* By @eq:zara-growth, $\lvert V_k \rvert > (n^{1/k})^k \lvert V_0 \rvert = n$. But $G'$ has at most $n$ vertices. So $G'$ has a $C_{2k}$.
 :::
 
+@fig:zara-levels (b) shows the growth of the levels in a graph without short cycles.
+
 ::: figure fig:zara-levels {fig=d7-zara-levels width=1}
-(a) The claim for $k = 4$, $i = 3$ and $j = 1$. The levels $V_1$, $V_2$, $V_3$, $V_4$ go from left to right. The thick path $P$ of length 4 between $V_3$ and $V_4$ joins $a \in A$ to $b \in B$, and the tree joins both to $y$ by paths of length 2. Together they are a cycle of length 8. (b) The sizes of the levels from a vertex in the graph of @sec:zara-wenger with $k = 3$ and $p = 5$, which has no $C_4$ and no $C_6$: 1, 5, 20, 80, 100, 44. The dashed line has the growth factor $p - 1 = 4$ for the first steps.
+(a) The claim for $k = 4$, $i = 3$ and $j = 1$. The levels $V_1$, $V_2$, $V_3$, $V_4$ go from left to right. The thick path $P$ of length 4 between $V_3$ and $V_4$ joins $a \in A$ to $b \in B$, and the tree joins both to $y$ by paths of length 2. Together they are a cycle of length 8. (b) The sizes of the levels from a vertex in the graph of @sec:zara-wenger with $k = 3$ and $p = 5$, which has no $C_4$ and no $C_6$. The levels 0 to 6 have 1, 5, 20, 80, 100, 40, 4 vertices. The dashed line has the values $5 \cdot 4^{i-1}$: up to level $k = 3$ every walk that does not turn back ends at a new vertex.
 :::
 
-The proof uses a weak lower bound for the degrees, and the constant can be improved. J. Verstraëte uses the same lemma to find cycles of $k$ consecutive even lengths [@verstraete2000]. The constant must depend on $k$ in all known proofs. It is not known whether $\operatorname{ex}(n, C_{2k})$ has the order $n^{1 + 1/k}$ for $k = 4$ or for any $k \ge 6$. For $k = 2, 3, 5$ it has, as the next section shows.
+The proof uses a weak lower bound for the degrees, and the constant can be improved. J. Verstraëte uses the same lemma to find cycles of many consecutive even lengths [@verstraete2000]. It is not known whether $\operatorname{ex}(n, C_{2k})$ has the order $n^{1 + 1/k}$ for $k = 4$ or for any $k \ge 6$. For $k = 2, 3, 5$ it has, as the next section shows.
 
-::: pitfall pit:zara-girth (No C₂ₖ is not the same as large girth)
-The theorem forbids one length only. A graph without $C_6$ may have many triangles and many 4-cycles, and $K_{2, n-2}$ is an example with $2(n - 2)$ edges. If all cycles of length at most $2k$ are forbidden, that is, if the [[girth|girth]] is larger than $2k$, then the first step of the count needs no lemma and the constant is better. But the order $n^{1 + 1/k}$ is the same in both upper bounds.
+::: pitfall pit:zara-girth (One forbidden length is not large girth)
+The theorem forbids one length only. A graph without $C_6$ may have many triangles and many 4-cycles, and $K_{2, n-2}$ is an example with $2(n - 2)$ edges. Now forbid all cycles of length at most $2k$, that is, let the [[girth|girth]] be larger than $2k$. Then the count of the levels needs no lemma, and at most $n^{1 + 1/k} + n$ edges are possible (@exr:zara-girth-deletion). The exponent is the same in both upper bounds.
 :::
 
 ## Theta graphs

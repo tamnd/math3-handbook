@@ -35,7 +35,7 @@ The lower bounds all come from the matrix with 21 ones. Remove $j$ rows and $j$ 
 
 - For $j = 2$ take the points 1 and 2 and the lines 123 and 145. They hold $r = 3$ ones, and $21 - 12 + 3 = 12$ ones stay in 5 rows and 5 columns.
 - For $j = 3$ take the points 1, 2, 4 and the lines 123, 145, 246. They hold $r = 6$ ones, and $21 - 18 + 6 = 9$ ones stay in 4 rows and 4 columns.
-- For $j = 4$ take for the removed part a part with 4 points, 4 lines and 9 ones, as we just found. Then $21 - 24 + 9 = 6$ ones stay in 3 rows and 3 columns.
+- For $j = 4$ take for the removed part a part with 4 points, 4 lines and 9 ones, from the case $j = 3$. Then $21 - 24 + 9 = 6$ ones stay in 3 rows and 3 columns.
 
 The case $n = 6$ is @exr:zara-six. For the upper bounds use the argument above. For $n = 5$, thirteen ones in 5 columns give at least $3 \cdot 3 + 2 \cdot 1 = 11$ pairs, and only $\binom{5}{2} = 10$ are allowed. For $n = 4$, ten ones give at least $1 + 1 + 3 + 3 = 8 > 6$ pairs. For $n = 3$, seven ones give at least $1 + 1 + 3 = 5 > 3$ pairs. For $n = 2$ four ones are a rectangle.
 :::
