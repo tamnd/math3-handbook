@@ -10657,10 +10657,10 @@
 - id: stopping-cubes
   term:
     en: stopping cubes
-    vi: các khối lập phương dừng
+    vi: các hình lập phương dừng
   forms:
     en: [stopping cube, stopping intervals]
-    vi: [khối lập phương dừng, các khoảng dừng]
+    vi: [hình lập phương dừng, các khoảng dừng]
   home: N11/07-lp-estimates/02-ecz-cubes
   prerequisites: [lebesgue-point]
   mathlib: none
