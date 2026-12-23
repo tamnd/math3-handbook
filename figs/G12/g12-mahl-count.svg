@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.64pt" height="121.39pt" viewBox="0 0 377.64 121.39">
 <!-- figure g12-mahl-count from figs/G12/g12-mahl-count.py, function picture; fig:mahl-count -->
-<metadata id="m3-figure">{"name": "g12-mahl-count", "source": "figs/G12/g12-mahl-count.py", "function": "picture", "labels": ["fig:mahl-count"], "sha256": "20c6787a3dcd0705161236f833b00e54902e0bca19f46a973f923dce6c6ca532", "alt": "Three histograms. For the disk around the origin only even numbers occur, most often 2 and 4. For the half disk and for the other disk all numbers from 0 to 8 occur. A dashed line at 3.04 marks the mean in each panel."}</metadata>
+<metadata id="m3-figure">{"name": "g12-mahl-count", "source": "figs/G12/g12-mahl-count.py", "function": "picture", "labels": ["fig:mahl-count"], "sha256": "751d0d06066bb968139a0c6bd7cf04ace2c5a8375f3e5f8d873d1a99aec70e6c", "alt": "Three histograms. For the disk around the origin only even numbers occur, most often 2 and 4. For the half disk the numbers from 1 to 8 occur, and for the other disk the numbers from 0 to 8. A dashed line at 3.04 marks the mean in each panel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
