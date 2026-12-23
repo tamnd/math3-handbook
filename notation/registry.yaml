@@ -1378,6 +1378,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the number q^(deg a) of the elements of A/(a) for a nonzero polynomial a over F_q'
       - scope: T5
         meaning: the absolute value of an element x of a valued field
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
@@ -2096,6 +2098,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the L-function of the quadratic extension of F_q(t) by the square root of g, as L(u, g)'
       - scope: N2/03-curves
         meaning: the arc length of a curve, the supremum of the lengths of its inscribed polygons
       - scope: D3
@@ -2344,6 +2348,8 @@ symbols:
     concept: chromatic-number
     volume: D1
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'for c in F_q nonzero and q odd, 1 if c is a square in F_q and -1 if not'
       - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
         scope: T1/06-sums-of-squares
       - meaning: the Euler characteristic V - E + F of a triangulation, of a regular region or of a compact surface
@@ -3890,6 +3896,8 @@ symbols:
     concept: exterior-power
     volume: A2
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the polynomial of Carlitz for a in F_q[t], as C_a(x)'
       - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
         scope: A2/06-jordan-form
       - scope: C3/10-arnoldi-lanczos
@@ -4286,6 +4294,8 @@ symbols:
     concept: cyclic-subspace
     volume: A2
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the zeta function of the ring F_q[t] as a power series in u = q^(-s), as Z(u)'
       - scope: A3
         meaning: the center of a group G, the elements that commute with every element
       - scope: A4/01-rings-ideals
@@ -4407,6 +4417,8 @@ symbols:
     concept: legendre-symbol
     volume: T1
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the quadratic symbol of a polynomial a modulo a monic polynomial b over F_q for odd q'
       - scope: T1/04-reciprocity
         meaning: the Jacobi symbol of a modulo an odd positive n, the product of the Legendre symbols over the prime factors of n
   # T1 Elementary Number Theory, Chapter 4
@@ -5856,6 +5868,8 @@ symbols:
     concept: lebesgue-constant
     volume: C1
     local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the set of the zeros of the polynomial C_P(x) of Carlitz, as \Lambda_P'
       - meaning: the likelihood ratio statistic Lambda_n of a sample of size n
         scope: P2/06-hypothesis-tests
       - scope: C3
@@ -9153,6 +9167,9 @@ symbols:
     meaning: the space of the real sequences that tend to 0, with the sup norm
     concept: c0-space
     volume: N7
+    local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'a fixed element of F_q with the trace 1 in F_p'
   - latex: 'c_{00}'
     meaning: the space of the real sequences with only finitely many terms not 0
     concept: c0-space

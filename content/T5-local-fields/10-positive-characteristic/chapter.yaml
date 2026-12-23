@@ -1,0 +1,5 @@
+title: Local fields of positive characteristic
+budget: 42
+concepts: [reciprocity-polynomials, carlitz-module, chevalley-warning-theorem, cr-field]
+figures: [t5-lpos-opening, t5-lpos-splitting, t5-lpos-breaks, t5-lpos-reduction, t5-lpos-reciprocity, t5-lpos-zeta, t5-lpos-carlitz, t5-lpos-lang, t5-lpos-terjanian]
+sources: [serre1979, rosen2002, serre1973, greenberg1969, dedekind1857, artin1924, carlitz1935, carlitz1938, hayes1974, weil1948b, chevalley1935, warning1935, tsen1936, lang1952, lewis1952, terjanian1966, axkochen1965, fontainewintenberger1979, scholze2012, mathlib2026]
