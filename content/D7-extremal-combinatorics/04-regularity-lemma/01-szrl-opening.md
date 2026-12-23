@@ -12,7 +12,7 @@ Let us describe the graph of @fig:szrl-opening with numbers. Let $V_1, V_2, V_3$
 
 The black cells of the whole matrix are $344 + 50 + 154 + 2(207 + 43 + 326) = 1700 = 2 \cdot 850$, since each edge gives two cells. The table has six different numbers in place of the $\binom{60}{2} = 1770$ yes-or-no answers that fix the graph.
 
-Take the first 10 vertices of $V_2$ and the first 10 vertices of $V_3$. If the block of $V_2$ and $V_3$ is an even gray, then about 81 or 82 of the 100 cells between these sets are black. We did not look at them. The table also predicts other numbers. Three random vertices, one from each group, form a triangle with a probability of about $0.518 \cdot 0.815 \cdot 0.108 \approx 0.0456$. So there are about $0.0456 \cdot 20^3 \approx 365$ triangles with a vertex in each group.
+Take the first 10 vertices of $V_2$ and the first 10 vertices of $V_3$. If the block of $V_2$ and $V_3$ is an even gray, then about 81 or 82 of the 100 cells between these sets are black. We did not look at them. The table also predicts other numbers. Three random vertices, one from each group, form a triangle with a probability of about $\frac{207}{400} \cdot \frac{326}{400} \cdot \frac{43}{400} \approx 0.0453$. So there are about $0.0453 \cdot 20^3 \approx 363$ triangles with a vertex in each group.
 
 These predictions can fail. Suppose that in a block of density $\frac{1}{2}$ the upper left quarter and the lower right quarter are black and the other two quarters are white. The number $\frac{1}{2}$ is right for the block and wrong for each quarter. Such a block is not an even gray. We can repair this and split the two groups into halves. Then all four new blocks have the density 0 or 1, and the description is perfect.
 

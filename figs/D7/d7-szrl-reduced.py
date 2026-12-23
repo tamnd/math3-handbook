@@ -29,7 +29,7 @@ def band(c, p, q, h, **kw):
               (p[0] - n[0], p[1] - n[1])], **kw)
 
 
-ALT = ("Left: six circles on a ring, numbered 1 to 6. Seven pairs are joined by wide bands in shades of grey, two pairs by "
+ALT = ("Left: six circles on a ring, numbered 1 to 6. Seven pairs are joined by wide bands in shades of gray, two pairs by "
        "thick dashed lines and six pairs by thin lines, and each circle has a loop outside. Right: six numbered dots at "
        "the same places, joined by seven lines, one for each band.")
 

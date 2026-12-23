@@ -90,7 +90,7 @@ The nonzero squares modulo 13 are $1, 3, 4, 9, 10, 12$. Each vertex has 6 neighb
 $$ \hom(C_4, P(13)) = 13 \cdot (6^2 + 6 \cdot 2^2 + 6 \cdot 3^2) = 13 \cdot 114 = 1482 . $$
 The eigenvalues give the same number. They are $6$, once, and $\frac{-1 + \sqrt{13}}{2} \approx 1.303$ and $\frac{-1 - \sqrt{13}}{2} \approx -2.303$, six times each (@thm:srg-multiplicities). The squares of the last two are $\frac{7 \mp \sqrt{13}}{2}$, and their fourth powers have the sum $\frac{2 (49 + 13)}{4} = 31$. So the sum of all fourth powers is $6^4 + 6 \cdot 31 = 1296 + 186 = 1482$.
 
-The minimum for this density is $6^4 = 1296$.
+The lower bound $d^4 n^4$ for this density is $6^4 = 1296$.
 :::
 
 For general $n$ the same computation gives the eigenvalues $\frac{n-1}{2}$ and $\frac{-1 \pm \sqrt{n}}{2}$. The second kind has the order $\sqrt{n}$, much smaller than the bound $o(n)$ of (e).
@@ -99,7 +99,7 @@ For general $n$ the same computation gives the eigenvalues $\frac{n-1}{2}$ and $
 The assumption $2 e(G_n) = p n^2 + o(n^2)$ is a part of the theorem. Property (c) with $p = \frac{1}{2}$ is true for graphs with no edge, but they are not quasirandom with the density $\frac{1}{2}$. For graphs with $o(n^2)$ edges the theorem holds with $p = 0$ and says nothing: all five properties are then true for trivial reasons.
 :::
 
-Let $\varepsilon > 0$ be fixed. If the $G_n$ are quasirandom, then for large $n$ the pair $(V, V)$ is $\varepsilon$-regular: for $\lvert X \rvert, \lvert Y \rvert \ge \varepsilon n$ the error $o(n^2)$ in $e(X, Y)$ is an error $o(1)$ in the density. So the regularity lemma says that every large graph is made of a bounded number of pieces, and almost all pairs of pieces look random.
+Let $\varepsilon > 0$ be fixed. If the $G_n$ are quasirandom, then for large $n$ the pair $(V, V)$ is $\varepsilon$-regular: for $\lvert X \rvert, \lvert Y \rvert \ge \varepsilon n$ the error $o(n^2)$ in $e(X, Y)$ is an error $o(1)$ in the density.
 
 ::: check chk:szrl-quasirandom
 1. Find $\hom(K_2, G)$ and $\hom(K_3, G)$ for a graph with $m$ edges and $t$ triangles.

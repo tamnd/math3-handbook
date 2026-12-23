@@ -104,7 +104,7 @@ Take the graph of @fig:szrl-iteration with three hidden groups of 80 vertices. T
 
 After two rounds the program has found the structure. The third round destroys the result: random differences in small parts look like structure, and each vertex becomes its own part. The energy is then the density $0.4700$ of the graph.
 
-The function `Greedy` is more careful. In each round it cuts only one pair, the one with the largest growth. @fig:szrl-iteration shows six of its steps. After three steps there are 8 parts with the energy $0.3098$, close to the hidden groups. All later steps together gain less than $0.004$. A curve that becomes flat like this is the practical sign that the structure is found.
+The function `Greedy` is more careful. In each round it cuts only one pair, the one with the largest growth. @fig:szrl-iteration shows six of its steps. After three steps there are 8 parts with the energy $0.3098$, close to the hidden groups. The next three steps together gain less than $0.004$. A curve that becomes flat like this is the practical sign that the structure is found.
 
 ::: pitfall pit:szrl-practice (Regularity lemma and data)
 Do not use the constants of the lemma to plan a computation. The idea is useful all the same: cut where the common neighbors deviate most, and stop when the energy stops growing.

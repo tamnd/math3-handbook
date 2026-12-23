@@ -22,7 +22,7 @@ assert [[edges(G, a, b) for b in GROUPS] for a in GROUPS] == [[344, 207, 43], [2
 ALT = ("Two square pictures with 60 rows and 60 columns of black and white cells. In the left one the black cells look "
        "evenly spread, without a pattern. In the right one two lines across and two lines down cut the square into nine "
        "blocks: the first block on the diagonal is nearly black, two corner blocks are nearly white, and the others "
-       "are grey.")
+       "are gray.")
 
 
 @figure("d7-szrl-opening", size=(FULL, 2.8), panels=2, alt=ALT)

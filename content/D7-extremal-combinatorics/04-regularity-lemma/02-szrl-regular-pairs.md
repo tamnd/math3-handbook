@@ -64,10 +64,10 @@ Let $(A, B)$ be an $\varepsilon$-regular pair with the density $d$, and let $Y \
 Let $X$ be the set of the vertices with the first property. If $X$ is nonempty, then $e(X, Y) = \sum_{a \in X} \lvert N(a) \cap Y \rvert < (d - \varepsilon) \lvert X \rvert \, \lvert Y \rvert$, so $d(X, Y) < d - \varepsilon$. By the definition of a regular pair $\lvert X \rvert < \varepsilon \lvert A \rvert$. The second claim has the same proof.
 :::
 
-Most applications begin with this lemma. To find a small graph such as a triangle in regular pairs, we choose its vertices one after the other, each with typical degrees into the sets where the next vertices must lie. These sets shrink by a factor of about $d$ in each step, and the lemma applies as long as they are large. Chapter 5 turns this into the counting lemma.
+Most applications begin with this lemma. Chapter 5 uses it for the counting lemma.
 
 ::: pitfall pit:szrl-small-sets (Single vertices can be bad)
-A regular pair says nothing about small sets, and nothing about a single vertex. Take a complete pair with 100 and 100 vertices and delete all 100 edges at one vertex $a$. The new pair has the density 0.99. It is 0.1-regular, because a set $X$ with at least 10 vertices contains $a$ at most once, and so $d(X, Y) \ge 0.9$ for each $Y$. But $a$ has no neighbor at all. An argument with regular pairs must first remove the vertices with bad degrees.
+A regular pair says nothing about small sets, and nothing about a single vertex. Take a complete pair with 100 and 100 vertices and delete all 100 edges at one vertex $a$. The new pair has the density 0.99. It is 0.1-regular, because $a$ is at most a tenth of a set $X$ with at least 10 vertices, and so $d(X, Y) \ge 0.9$ for each $Y$. But $a$ has no neighbor at all. An argument with regular pairs must first remove the vertices with bad degrees.
 :::
 
 ::: check chk:szrl-regular-pairs

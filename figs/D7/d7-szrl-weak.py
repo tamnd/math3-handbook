@@ -60,7 +60,7 @@ assert [round(x, 3) for x in NORMS] == [0.472, 0.249, 0.238, 0.226, 0.216, 0.208
 assert abs(NORMS[0] - 1700 / 3600) < 1e-12 and search(f)[0] / N ** 2 < 0.06
 
 ALT = ("Left: the matrix of the graph with 60 vertices in the order of its groups, with nine visible blocks. Middle: a "
-       "square of the same size with even shades of grey in blocks and stripes that follow the nine blocks. Right: a "
+       "square of the same size with even shades of gray in blocks and stripes that follow the nine blocks. Right: a "
        "plot with six dots for the steps 0 to 5. The dots fall fast at first and then slowly.")
 
 

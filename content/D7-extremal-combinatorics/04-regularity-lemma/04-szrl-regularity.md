@@ -4,8 +4,6 @@ title: The regularity lemma
 
 ## The proof by growing energy
 
-Start with any partition. If it is not regular, refine it and gain $\varepsilon^5$ of energy. The energy never exceeds 1, so this must stop, and then the partition is regular.
-
 ::: theorem thm:szrl-regularity (Szemerédi's regularity lemma)
 Let $0 < \varepsilon \le 1$, and let $m_0 \ge 1$ be an integer. There is an integer $M = M(\varepsilon, m_0)$ with the following property. Let $G$ be a graph with $n \ge 1$ vertices, and let $\mathcal{P}_0$ be a partition of its vertex set with at most $m_0$ parts. Then there is an $\varepsilon$-regular partition that refines $\mathcal{P}_0$ and has at most $M$ parts.
 
@@ -48,8 +46,6 @@ Let $0 < \varepsilon \le 1$, and let $m_0 \ge 1$ be an integer. There is an inte
 ::: lean thm:szrl-equitable
 :::
 
-The idea is to make the parts equal after each step. This costs some energy, but only a little if we cut into many small parts.
-
 ::: lemma lem:szrl-equalize (Making the parts equal)
 Let $\mathcal{Q}$ be a partition of the vertex set of a graph with $n$ vertices, and let $\mathcal{Q}$ have at most $\ell$ parts. Let $1 \le K \le n$ be an integer. Then there is an equitable partition $\mathcal{R}$ with exactly $K$ parts and $q(\mathcal{R}) \ge q(\mathcal{Q}) - \frac{4 \ell}{K}$.
 :::
@@ -75,7 +71,15 @@ $$ q(\mathcal{P}_{s+1}) \ge q(\mathcal{Q}) - \frac{4}{c} > q(\mathcal{P}_s) + \f
 Suppose that the process does not stop for any $s \le S$. Then $\mathcal{P}_S$ has a refinement with an energy of more than $S \frac{\varepsilon^5}{8} + \frac{\varepsilon^5}{4} > (S + 1) \frac{\varepsilon^5}{8} > 1$. This contradicts @eq:szrl-energy-range. So the process stops at some $s \le S$, and the partition has $k_s$ parts with $m_0 \le k_s \le M$.
 :::
 
-The lower bound $m_0$ is useful: the $k$ pairs $(V_i, V_i)$ are a share of at most $\frac{1}{m_0}$ of all pairs, so for large $m_0$ the edges inside the parts do not matter. If at most $\frac{\varepsilon}{4} k^2$ ordered pairs of an equitable partition with $k \le n$ parts are irregular, then it is $\varepsilon$-regular in the sense of @def:szrl-regular-partition. The reason is that no pair has a weight of more than $\left( \frac{2}{k} \right)^2$.
+The lower bound $m_0$ is useful: the $k$ pairs $(V_i, V_i)$ are a share of at most $\frac{1}{m_0}$ of all pairs, so for large $m_0$ the edges inside the parts do not matter. The next form is the one that we use with @prop:szrl-cleaning.
+
+::: corollary cor:szrl-equitable-weights (Equal parts and weights)
+Let $0 < \varepsilon \le 1$, and let $m_0 \ge 1$ be an integer. There is an integer $M$ such that every graph with $n \ge m_0$ vertices has an equitable partition into $k$ parts with $m_0 \le k \le M$ that is $\varepsilon$-regular in the sense of @def:szrl-regular-partition. Each part has at least $\frac{n}{2M}$ and at most $\frac{2n}{m_0}$ vertices.
+:::
+
+::: proof
+Take the partition of @thm:szrl-equitable for $\frac{\varepsilon}{4}$ and $m_0$. A pair that is not $\varepsilon$-regular is not $\frac{\varepsilon}{4}$-regular, so there are at most $\frac{\varepsilon}{4} k^2$ such pairs. As $k \le n$, each part has at least $\lfloor n/k \rfloor \ge \frac{n}{2k}$ and at most $\lceil n/k \rceil \le \frac{2n}{k}$ vertices. So each pair has a weight of at most $\frac{4}{k^2}$, and the irregular pairs have a total weight of at most $\varepsilon$.
+:::
 
 ## The reduced graph
 
@@ -97,7 +101,7 @@ Let $\{V_1, \dots, V_k\}$ be an $\varepsilon$-regular partition of the vertex se
 Inside the parts there are at most $\frac{1}{2} \sum_i \lvert V_i \rvert^2 \le \frac{1}{2} \beta n \sum_i \lvert V_i \rvert = \frac{\beta}{2} n^2$ edges. Each irregular pair $\{V_i, V_j\}$ with $i \ne j$ has at most $\lvert V_i \rvert \, \lvert V_j \rvert$ edges and occurs in both orders in the sum of @def:szrl-regular-partition. So these pairs have at most $\frac{\varepsilon}{2} n^2$ edges. The pairs with a density below $\delta$ have at most $\delta \sum_{i < j} \lvert V_i \rvert \, \lvert V_j \rvert \le \frac{\delta}{2} n^2$ edges.
 :::
 
-So a proof by regularity has three steps. Take a regular partition of $G$. Delete the few edges of @prop:szrl-cleaning. Then work with $R$: each edge of $R$ stands for a pair that behaves like a random bipartite graph of density at least $\delta$. For example, if $R$ contains a triangle, then $G$ contains many triangles, and if $R$ has no triangle, then we have deleted all triangles of $G$. This is the plan of the removal lemma in Chapter 5.
+So a proof by regularity has three steps. Take a regular partition of $G$. Delete the few edges of @prop:szrl-cleaning. Then work with $R$: each edge of $R$ stands for a pair that behaves like a random bipartite graph of density at least $\delta$. This is the plan of the removal lemma in Chapter 5.
 
 ::: check chk:szrl-regularity
 1. How many steps can the proof of @thm:szrl-regularity need for $\varepsilon = 0.1$?

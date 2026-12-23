@@ -24,7 +24,7 @@ Let $A$ and $B$ be disjoint with $\lvert A \rvert = \lvert B \rvert$, and let $A
 
 1. Let $\varepsilon = \frac{1}{4}$ and $\rho = \frac{1}{8}$. Show that $(A, B)$ is $\varepsilon$-regular.
 2. Let $A' \supseteq A_0$ and $B' \supseteq B_0$ contain half of the vertices of $A$ and $B$. Find $d(A', B')$, and show that $(A', B')$ is not $\frac{1}{4}$-regular. Compare this with @lem:szrl-slicing.
-3. Let $\varepsilon = s^{-2}$ with an integer $s \ge 2$, and let $\alpha$ be rational with $2 \varepsilon^{3/2} \le \alpha \le 1$ and $\varepsilon \le \alpha$. Find an $\varepsilon$-regular pair and parts of it with the share $\alpha$ that are not a $\frac{\varepsilon^{3/2}}{\alpha}$-regular pair.
+3. Let $\varepsilon = s^{-2}$ with an integer $s \ge 2$, and let $\alpha$ be rational with $\varepsilon \le \alpha \le 1$. Find an $\varepsilon$-regular pair and parts of it with the share $\alpha$ that are not a $\frac{\varepsilon^{3/2}}{\alpha}$-regular pair.
 :::
 
 ::: exercise exr:szrl-random-pair {level=2}

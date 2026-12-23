@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:szrl-computing
 1. Here $d = \frac{1}{k}$ and $d^2 b = \frac{1}{k}$. The $k$ terms with $u = v$ are $1 - \frac{1}{k}$, and the $k(k-1)$ others are $\frac{1}{k}$. So $\sigma(A, B) = (k - 1) + (k - 1) = 2(k-1)$.
-2. For $\frac{\varepsilon^5}{4} \ge 0.02$, that is, $\varepsilon \ge 0.08^{1/5} \approx 0.604$.
+2. For $\frac{\varepsilon^5}{4} \ge 0.02$, that is, $\varepsilon \ge 0.08^{1/5} \approx 0.603$.
 3. Regularity does not depend on the order of the two sets, because $d(X, Y) = d(Y, X)$. So a pair that passes is regular in both orders. If $(X, Y)$ is a witness for $(V_i, V_j)$, then $(Y, X)$ is one for $(V_j, V_i)$, with the same growth of the energy.
 :::
 
@@ -82,7 +82,7 @@ For $d(A, B) \ge 1 - \varepsilon^3$ count the pairs $(x, y)$ that are not edges.
 ::: solution exr:szrl-slicing-constants
 1. $d(A, B) = \rho^2 = \frac{1}{64} = \varepsilon^3$. By @exr:szrl-sparse-pair the pair is $\frac{1}{4}$-regular.
 2. $A_0$ contains $\frac{1}{8} \cdot 2 = \frac{1}{4}$ of the vertices of $A'$, and $B_0$ contains a quarter of $B'$. So $d(A', B') = \frac{1}{16}$. The pair $(A_0, B_0)$ has the density 1 and is large enough for $\varepsilon = \frac{1}{4}$. As $1 - \frac{1}{16} > \frac{1}{4}$, it is a witness. The lemma with $\alpha = \frac{1}{2}$ promises only that $(A', B')$ is $\frac{1}{2}$-regular. So the parameter must get worse.
-3. Let $\rho = \varepsilon^{3/2} = s^{-3}$, and let $\lvert A \rvert = \lvert B \rvert$ be a number for which $\rho \lvert A \rvert$ and $\alpha \lvert A \rvert$ are integers. The density is $\rho^2 = \varepsilon^3$, so $(A, B)$ is $\varepsilon$-regular. Let $A' \supseteq A_0$ and $B' \supseteq B_0$ have the share $\alpha$. Then $A_0$ has the share $t = \frac{\rho}{\alpha} = \frac{\varepsilon^{3/2}}{\alpha} \le \frac{1}{2}$ in $A'$, and the same holds for $B_0$ in $B'$. The densities are $d(A_0, B_0) = 1$ and $d(A', B') = t^2$. They differ by $1 - t^2 \ge \frac{3}{4} > t$. So $(A', B')$ is not $t$-regular. The number $\varepsilon' = \frac{\varepsilon}{\alpha}$ of the lemma cannot be replaced by $\frac{\varepsilon^{3/2}}{\alpha}$.
+3. Let $\rho = \varepsilon^{3/2} = s^{-3}$, and let $\lvert A \rvert = \lvert B \rvert$ be a number for which $\rho \lvert A \rvert$ and $\alpha \lvert A \rvert$ are integers. The density is $\rho^2 = \varepsilon^3$, so $(A, B)$ is $\varepsilon$-regular. Let $A' \supseteq A_0$ and $B' \supseteq B_0$ have the share $\alpha$. Then $A_0$ has the share $t = \frac{\rho}{\alpha} = \frac{\varepsilon^{3/2}}{\alpha} \le \sqrt{\varepsilon} \le \frac{1}{2}$ in $A'$, and the same holds for $B_0$ in $B'$. The densities are $d(A_0, B_0) = 1$ and $d(A', B') = t^2$. They differ by $1 - t^2 \ge \frac{3}{4} > t$. So $(A', B')$ is not $t$-regular. The number $\varepsilon' = \frac{\varepsilon}{\alpha}$ of the lemma cannot be replaced by $\frac{\varepsilon^{3/2}}{\alpha}$.
 :::
 
 ::: solution exr:szrl-random-pair

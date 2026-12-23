@@ -36,7 +36,7 @@ func isPartition(parts [][]int, n int) bool {
 	return total == n
 }
 
-// blocks is the matrix of probabilities of the opening example and of exr:szrl-compute-energy.
+// blocks is the matrix of probabilities of the opening example and of fig:szrl-iteration.
 var blocks = [][]float64{{0.9, 0.5, 0.1}, {0.5, 0.1, 0.8}, {0.1, 0.8, 0.4}}
 
 func groups(group []int, k int) [][]int {
@@ -164,12 +164,17 @@ func TestWitnessBounds(t *testing.T) {
 	}
 }
 
-// The table of exr:szrl-compute-energy.
+// The numbers of fig:szrl-iteration and of the table in Section 4.8.
 func TestGreedy(t *testing.T) {
 	g, group := Hidden(blocks, 80, 1)
 	parts := [][]int{span(0, 240)}
 	t.Logf("hidden groups: energy %.4f, 2m/n^2 = %.4f", g.Energy(groups(group, 3)), g.Density(parts[0], parts[0]))
 	last := g.Energy(parts)
+	sizes := []int{1, 4, 6, 8, 10, 12, 14}
+	energies := []float64{0.2209, 0.2625, 0.3071, 0.3098, 0.3108, 0.3129, 0.3135}
+	if math.Abs(last-energies[0]) > 0.00006 {
+		t.Errorf("energy of one part: %f", last)
+	}
 	t.Logf("step 0: 1 part, energy %.4f", last)
 	for i := 1; i <= 6; i++ {
 		var done bool
@@ -185,9 +190,22 @@ func TestGreedy(t *testing.T) {
 		if q <= last || !isPartition(parts, 240) {
 			t.Errorf("step %d is wrong", i)
 		}
+		if len(parts) != sizes[i] || math.Abs(q-energies[i]) > 0.00006 {
+			t.Errorf("step %d: %d parts, energy %f", i, len(parts), q)
+		}
 		last = q
 	}
-	for i, p := range g.Partition(0.1, 0.02) {
-		t.Logf("full step %d: %d parts, energy %.4f", i, len(p), g.Energy(p))
+	sizes = []int{1, 4, 29, 240}
+	energies = []float64{0.2209, 0.2625, 0.3159, 0.4700}
+	rounds := g.Partition(0.1, 0.02)
+	if len(rounds) != len(sizes) {
+		t.Fatalf("%d partitions, want %d", len(rounds), len(sizes))
+	}
+	for i, p := range rounds {
+		q := g.Energy(p)
+		t.Logf("full step %d: %d parts, energy %.4f", i, len(p), q)
+		if len(p) != sizes[i] || math.Abs(q-energies[i]) > 0.00006 {
+			t.Errorf("full step %d: %d parts, energy %f", i, len(p), q)
+		}
 	}
 }

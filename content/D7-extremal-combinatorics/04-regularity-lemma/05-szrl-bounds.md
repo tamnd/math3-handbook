@@ -18,9 +18,9 @@ The proof of @thm:szrl-regularity with $m_0 = 1$ gives the bound $k_S$ with $S =
 Let $\varepsilon = \frac{1}{2}$. Then $\varepsilon^{-5} = 32$, so there are at most 32 steps. The bounds for the numbers of parts begin with $k_0 = 1$, $k_1 = 4$, $k_2 = 4 \cdot 2^5 = 128$ and $k_3 = 128 \cdot 2^{129} = 2^{136}$. The number $k_3$ has 41 digits, and the number of digits of $k_4 = 2^{136} \cdot 2^{k_3 + 1}$ is itself a number with 41 digits. After 32 steps the bound is a tower of about 32 twos, for a rough description that allows errors of $\frac{1}{2}$ in the densities.
 :::
 
-For a graph with fewer vertices than $M$ the theorem says nothing, since the partition into single vertices is regular. So the lemma is a theorem about the limit behavior of large graphs. This does not make it weak. Statements such as "each graph with $o(n^3)$ triangles becomes triangle-free after $o(n^2)$ deletions" follow from it, and they do not depend on the size of $M$.
+For a graph with fewer vertices than $M$ the theorem says nothing, since the partition into single vertices is regular. So the lemma is a theorem about the limit behavior of large graphs. Statements such as "each graph with $o(n^3)$ triangles becomes triangle-free after $o(n^2)$ deletions" follow from it, and they do not depend on the size of $M$.
 
-Is the tower a weakness of the proof? No.
+The tower is not a weakness of the proof.
 
 ::: remark rem:szrl-lower-bounds (A tower is necessary)
 We state these results without proof. W. T. Gowers constructed for each small $\varepsilon$ a graph for which every $\varepsilon$-regular equitable partition has at least $t(h)$ parts, where $h$ is at least a constant times a power of $\frac{1}{\varepsilon}$ [@gowers1997]. J. Fox and L. M. Lovász determined the order $\varepsilon^{-2}$ of the height for one version of the lemma [@foxlovasz2017]. No proof in this book uses these results.
@@ -60,7 +60,7 @@ $$ X = \{ a_i \in P : i \le x \}, \quad Y = \{ b_j \in Q : j \ge x \}, \quad X' 
 For $a_i \in X$ and $b_j \in Y$ we have $i \le x \le j$, so $d(X, Y) = 1$. For $a_i \in X'$ and $b_j \in Y'$ we have $i > x > j$, so $d(X', Y') = 0$. One of these two numbers differs from $d(P, Q)$ by at least $\frac{1}{2} > \varepsilon$. As $\lvert X \rvert, \lvert X' \rvert \ge \varepsilon \lvert P \rvert$ and $\lvert Y \rvert, \lvert Y' \rvert \ge \varepsilon \lvert Q \rvert$, the pair $(P, Q)$ is not $\varepsilon$-regular.
 :::
 
-So the exceptions in @def:szrl-regular-partition are necessary. The proof shows more: most numbers $x$ lead to an irregular pair. @exr:szrl-half-graph-count counts these pairs. There are at least a constant times $k$ of them, and this can be enough.
+So the exceptions in @def:szrl-regular-partition are necessary. The proof shows more: for small $\varepsilon$ and large $n$ most numbers $x$ lead to an irregular pair. By @exr:szrl-half-graph-count there are at least a constant times $k$ irregular pairs, and some partitions have at most $k$ of them.
 
 ::: pitfall pit:szrl-all-pairs (All pairs or almost all pairs)
 Do not write "divide $G$ into parts such that all pairs are regular". A correct proof by regularity says what happens with the irregular pairs. Usually it deletes their edges and counts them with @prop:szrl-cleaning.

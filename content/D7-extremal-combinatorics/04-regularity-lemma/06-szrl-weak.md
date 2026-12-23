@@ -10,9 +10,9 @@ A partition $\mathcal{P} = \{V_1, \dots, V_k\}$ predicts the number $e(X, Y)$. F
 $$ e_{\mathcal{P}}(X, Y) = \sum_{i=1}^k \sum_{j=1}^k d(V_i, V_j) \, \lvert V_i \cap X \rvert \, \lvert V_j \cap Y \rvert . $$ {#eq:szrl-prediction}
 
 ::: theorem thm:szrl-weak (Weak regularity lemma of Frieze and Kannan)
-Let $0 < \varepsilon \le 1$. Every graph with $n \ge 1$ vertices has a partition $\mathcal{P}$ of its vertex set $V$ into at most $4^{1/\varepsilon^2}$ parts such that
+Let $0 < \varepsilon \le 1$, and let $\mathcal{P}_0$ be a partition of the vertex set $V$ of a graph with $n \ge 1$ vertices into $m_0$ parts. Then $\mathcal{P}_0$ has a refinement $\mathcal{P}$ with at most $m_0 \, 4^{1/\varepsilon^2}$ parts such that
 $$ \lvert e(X, Y) - e_{\mathcal{P}}(X, Y) \rvert \le \varepsilon n^2 $$
-for all sets $X, Y \subseteq V$ at the same time.
+for all sets $X, Y \subseteq V$ at the same time. In particular, for $\mathcal{P}_0 = \{V\}$ there are at most $4^{1/\varepsilon^2}$ parts.
 :::
 
 ::: proof
@@ -23,14 +23,14 @@ $$ q(\mathcal{Q}) - q(\mathcal{P}) = \frac{1}{n^2} \sum_{u, v \in V} \big( p'(u,
 We keep only the terms with $(u, v) \in X \times Y$ and use the inequality of Cauchy and Schwarz (@thm:cauchy-schwarz):
 $$ q(\mathcal{Q}) - q(\mathcal{P}) \ge \frac{1}{n^2} \cdot \frac{\big( e(X, Y) - e_{\mathcal{P}}(X, Y) \big)^2}{\lvert X \rvert \, \lvert Y \rvert} > \frac{1}{n^2} \cdot \frac{\varepsilon^2 n^4}{n^2} = \varepsilon^2 . $$
 
-Start with the partition into one part and repeat this step as long as there is a bad pair $(X, Y)$. After $s$ steps the energy is at least $s \varepsilon^2$. It is at most 1, so $s \le \frac{1}{\varepsilon^2}$. The process stops with a partition without a bad pair and with at most $4^s \le 4^{1/\varepsilon^2}$ parts.
+Start with $\mathcal{P}_0$ and repeat this step as long as there is a bad pair $(X, Y)$. After $s$ steps the energy is at least $s \varepsilon^2$. It is at most 1, so $s \le \frac{1}{\varepsilon^2}$. The process stops with a partition without a bad pair and with at most $m_0 \, 4^s \le m_0 \, 4^{1/\varepsilon^2}$ parts.
 :::
 
-This is the **weak regularity lemma**. For $\varepsilon = \frac{1}{4}$ there are at most 16 steps, and at most $4^{16} = 4\,294\,967\,296$ parts. The bound of @prop:szrl-tower for the same $\varepsilon$ is a tower with more than 1000 floors.
+This is the **weak regularity lemma**. For $\varepsilon = \frac{1}{4}$ and $m_0 = 1$ there are at most 16 steps, and at most $4^{16} = 4\,294\,967\,296$ parts. The bound of @prop:szrl-tower for the same $\varepsilon$ is a tower with more than 1000 floors.
 
 ## A sum of few rectangles
 
-The parts of $\mathcal{P}$ in the proof are made from at most $\frac{2}{\varepsilon^2}$ sets $X$ and $Y$. We can also use these sets directly. A *rectangle* is a function on $V \times V$ that has a constant value $c$ on $X \times Y$ and the value 0 outside.
+For $m_0 = 1$ the parts of $\mathcal{P}$ in the proof are made from at most $\frac{2}{\varepsilon^2}$ sets $X$ and $Y$. We can also use these sets directly. A *rectangle* is a function on $V \times V$ that has a constant value $c$ on $X \times Y$ and the value 0 outside.
 
 ::: proposition prop:szrl-rectangles (A sum of few rectangles)
 Let $0 < \varepsilon \le 1$, and let $G$ be a graph with $n \ge 1$ vertices. There are $s \le \frac{1}{\varepsilon^2}$ real numbers $c_1, \dots, c_s$ and sets $X_1, Y_1, \dots, X_s, Y_s \subseteq V$ such that
