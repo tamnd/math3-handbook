@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N16-ergodic-theory/02-recurrence/notes.md
-source_hash: "e391bd0b"
+source_hash: "dce06bb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Van der Waerden chứng minh định lý của ông năm 1927 bằng một phép
 
 ## Đi tiếp đến đâu
 
-Các cột trên một tập trở lại trong Chương 5 với liên phân số. Chương 8 dùng các tháp cho entropy, và Chương 9 cho các đẳng cấu. Chương 11 chứng minh sự hồi quy bội khi có độ đo, và nhờ đó chứng minh định lý Szemerédi.
+Các cột trên một tập trở lại trong Chương 6 với liên phân số. Chương 8 dùng các tháp cho entropy, và Chương 9 cho các đẳng cấu. Chương 11 chứng minh sự hồi quy bội khi có độ đo, và nhờ đó chứng minh định lý Szemerédi.
 
 ## Sách khác
 

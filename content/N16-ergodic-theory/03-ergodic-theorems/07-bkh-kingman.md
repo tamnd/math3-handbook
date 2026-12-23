@@ -32,7 +32,7 @@ The common value $\gamma$ in @eq:bkh-kingman can be $-\infty$. If $\gamma > -\in
 This is Kingman's **subadditive ergodic theorem**. The proof follows Steele [@steele1989]. The idea is to cut a long orbit into pieces on which $g_l$ is almost as small as its lower limit allows.
 
 ::: proof
-*Reduction to $g_n \le 0$.* By @eq:bkh-subadditive $g_n \le S_n g_1 \le S_n g_1^+$. So $g_n^+$ is integrable, and the numbers $a_n = \int g_n \, d\mu$ in $[-\infty, \infty)$ are subadditive. By @lem:bkh-fekete $\frac{a_n}{n} \to \gamma = \inf_n \frac{a_n}{n}$. Put $g_n' = g_n - S_n g_1^+ \le 0$. This sequence is subadditive. By @thm:bkh-birkhoff $\frac1n S_n g_1^+$ converges almost everywhere and in $L^1$ to an integrable invariant function with the integral $\int g_1^+ \, d\mu$. So the theorem for $(g_n')$ gives the theorem for $(g_n)$. From now on let $g_n \le 0$ for all $n$.
+*Reduction to $g_n \le 0$.* By @eq:bkh-subadditive $g_n \le S_n g_1 \le S_n g_1^+$. So $g_n^+$ is integrable, and the numbers $a_n = \int g_n \, d\mu$ in $[-\infty, \infty)$ are subadditive. By @lem:bkh-fekete $\frac{a_n}{n} \to \gamma = \inf_n \frac{a_n}{n}$. Put $g_n' = g_n - S_n g_1^+$. This sequence is subadditive, and $g_n' \le 0$ almost everywhere. A change on a null set gives $g_n' \le 0$ everywhere. By @thm:bkh-birkhoff $\frac1n S_n g_1^+$ converges almost everywhere and in $L^1$ to an integrable invariant function with the integral $\int g_1^+ \, d\mu$. So the theorem for $(g_n')$ gives the theorem for $(g_n)$. From now on let $g_n \le 0$ for all $n$.
 
 *The lower limit is invariant.* Let $g = \liminf_n \frac{g_n}{n} \in [-\infty, 0]$. From $g_{n+1} \le g_1 + g_n \circ T$ we get $g \le g \circ T$ almost everywhere, since $g_1 \le 0$. For each rational $r$ the set $\{ g > r \}$ is contained in $T^{-1} \{ g > r \}$ up to a null set. Both have the same measure, so they agree up to a null set, and $g \circ T = g$ almost everywhere. As in the proof of @lem:bkh-invariant we can change $g$ on a null set such that $g \circ T = g$ everywhere.
 
@@ -52,7 +52,9 @@ For $L \to \infty$ the conditional expectations decrease, and their integrals $\
 
 *Convergence in $L^1$.* Let $\gamma > -\infty$. Put $u_n = -\frac{g_n}{n} \ge 0$ and $u = -g$. Then $u_n \to u$ almost everywhere and $\int u_n \, d\mu \to \int u \, d\mu < \infty$. We have
 $$ \int \lvert u_n - u \rvert \, d\mu = \int (u_n - u) \, d\mu + 2 \int (u - u_n)^+ \, d\mu , $$
-where both terms are finite. The second one tends to $0$ by dominated convergence, since $0 \le (u - u_n)^+ \le u$. In an ergodic system the invariant function $g$ is constant, and the constant is $\gamma$.
+where both terms are finite. The second one tends to $0$ by dominated convergence, since $0 \le (u - u_n)^+ \le u$.
+
+*The ergodic case.* In an ergodic system the invariant function $g$ is constant almost everywhere. The constant is $\int g \, d\mu = \gamma$, also for $\gamma = -\infty$.
 :::
 
 If $g_1$ is integrable and $g_n = S_n g_1$, the theorem is @thm:bkh-birkhoff again.

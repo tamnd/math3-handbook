@@ -14,7 +14,7 @@ Bourgain proved that the averages $\frac1N \sum_{n<N} f(T^{n^2}x)$ converge almo
 
 ## Where it goes
 
-Chapter 4 replaces averages by the terms themselves and asks for mixing. Chapter 5 cuts a system into ergodic parts. Chapter 6 applies @thm:bkh-birkhoff to continued fractions, Chapter 8 studies averages over several powers of $T$, and Chapter 12 uses the subadditive theorem for entropy. Oseledets' theorem is in N27, and Bourgain's theorem belongs to N37.
+Chapter 4 replaces averages by the terms themselves and asks for mixing. Chapter 6 applies @thm:bkh-birkhoff to continued fractions, and Chapter 8 defines entropy with @lem:bkh-fekete. Chapter 10 cuts a system into ergodic parts, and Chapter 11 studies averages over several powers of $T$. Oseledets' theorem is in N27, and Bourgain's theorem belongs to N37.
 
 The proof of @cor:bkh-strong-law is the third one in this handbook, after Chapters 4 and 11 of P3. The rising sun lemma in Chapter 1 of N13 has the same picture as @fig:bkh-maximal.
 

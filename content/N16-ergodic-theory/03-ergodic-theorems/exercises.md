@@ -68,7 +68,7 @@ $$ \Big\lvert \frac1N \sum_{n=0}^{N-1} u_n \Big\rvert^2 \le \frac{N + H}{N} \big
 :::
 
 ::: exercise exr:bkh-fibonacci-run {level=2 compute=true}
-Compute the top exponent of the matrices of @ex:bkh-fibonacci from $10^7$ steps, and estimate the error without the use of the known value.
+Compute the top exponent of the matrices of @ex:bkh-fibonacci from $10^7$ steps, with a seed that @sec:bkh-computing does not use. Estimate the error without the use of the known value.
 :::
 
 ::: exercise exr:bkh-lean {level=2 lean=true}

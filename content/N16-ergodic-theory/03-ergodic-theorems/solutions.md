@@ -22,7 +22,7 @@ title: Solutions
 :::
 
 ::: answer chk:bkh-maximal
-1. It is possible. Take fair coin tosses with the values $\pm 1$ and $f(x) = x_0$. By the law of the iterated logarithm (@prop:slaw-lil) $S_N f > 0$ for some $N$ almost surely, so $\mu(E) = 1$, and $\int f \, d\mu = 0$. The function $f = 0$ is no example, since then $E$ is empty.
+1. It is possible. Take the rotation $R_\alpha$ by an irrational $\alpha \in (0, 1)$ and $f = \alpha - 1_{[1 - \alpha, 1)}$, so $\int f \, d\mu = 0$. By @ex:bkh-interval $S_N f(x) = R_\alpha^N x - x$ for $x \in [0, 1)$. The orbit of $x$ is dense, so it has a point greater than $x$. So $S_N f(x) > 0$ for some $N$, and $E = X$. The function $f = 0$ is no example, since then $E$ is empty.
 2. The function $M_N \circ T$ is not negative, so its integral over $E_N$ is at most its integral over $X$. This is $\int_X M_N \, d\mu$, since $T$ keeps $\mu$.
 3. For $\lambda \le \lVert f \rVert_1$, since the right side is then at least $1$.
 :::
@@ -180,9 +180,9 @@ By @prop:mct-borel-cantelli almost every $x$ lies in only finitely many of these
 :::
 
 ::: solution exr:bkh-fibonacci-run
-Call `TopExponent` of the package `averages` for $100$ blocks of $10^5$ steps with one random generator (PCG with the seed $(1, 16)$). Let $l_1, \dots, l_{100}$ be the results. Their mean is $0.12372$. The standard deviation of the $l_i$ divided by $\sqrt{100}$ is the standard error, $0.000105$. So $\lambda$ should lie between $0.12351$ and $0.12393$, which is the range of two standard errors.
+Call `TopExponent` of the package `averages` for $100$ blocks of $10^5$ steps with one random generator (PCG with the seed $(4, 16)$). Let $l_1, \dots, l_{100}$ be the results. Their mean is $0.12395$. The standard deviation of the $l_i$ divided by $\sqrt{100}$ is the standard error, $0.000116$. So $\lambda$ should lie between $0.12372$ and $0.12418$, which is the range of two standard errors.
 
-The known value $0.12398$ is a little outside: it is $2.5$ standard errors above the mean. For a normal law a distance of $2.5$ standard errors or more has a probability of about $0.01$. With the seed $2$ the mean is $0.12399$, and the range contains the known value. A range of two standard errors is wrong in about one of twenty runs. There is one more error, since each block starts with the unit matrix. By @eq:bkh-exponent-inf the expected value of a block is at least $\lambda$, for the operator norm. For $n$ steps the bounds of @ex:bkh-fibonacci are about $\frac{0.7}{n}$ above $\lambda$. So this bias is about $10^{-5}$ and does not matter here.
+The known value $0.12398$ is in this range, $0.2$ standard errors above the mean. We cannot count on this. A range of two standard errors is wrong in about one of twenty runs. It is wrong for the seed $1$ of @sec:bkh-computing. There is one more error, since each block starts with the unit matrix. By @eq:bkh-exponent-inf the expected value of a block is at least $\lambda$, for the operator norm. For $n$ steps the bounds of @ex:bkh-fibonacci are about $\frac{0.7}{n}$ above $\lambda$. So this bias is about $10^{-5}$. The program takes the largest entry in place of the operator norm. This lowers a block by at most $\frac{\log 2}{10^5} < 10^{-5}$. Both errors are small beside the standard error.
 :::
 
 ::: solution exr:bkh-lean

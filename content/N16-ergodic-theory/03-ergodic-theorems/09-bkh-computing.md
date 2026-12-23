@@ -69,7 +69,7 @@ The table shows the output for the random Fibonacci matrices with three seeds. T
 | $10^4$ | $0.12920$ | $0.12064$ | $0.12893$ |
 | $10^6$ | $0.12447$ | $0.12402$ | $0.12387$ |
 
-How good is such a number if we do not know $\lambda$? Cut a long run into blocks and treat the results of the blocks as independent measurements. Here $100$ blocks of $10^5$ steps give the mean $0.12372$ for the seed $1$ and $0.12399$ for the seed $2$. The [[standard-error|standard errors]] are $0.000105$ and $0.000108$. The first mean is $2.5$ standard errors below $\lambda$, which is rare but possible. So one run does not fix the fourth digit.
+How good is such a number if we do not know $\lambda$? Cut a long run into blocks and treat the results of the blocks as independent measurements. Here $100$ blocks of $10^5$ steps give the mean $0.12372$ for the seed $1$ and $0.12399$ for the seed $2$. The [[standard-error|standard errors]] are $0.000105$ and $0.000108$. The first mean is $2.5$ standard errors below $\lambda$. By the normal law a distance of this size or more occurs in about one of $80$ runs. The second mean is only $0.1$ standard errors above $\lambda$. So one run does not fix the fourth digit.
 
 ::: pitfall pit:bkh-vector (A vector in place of the matrix)
 Many programs multiply a vector $v$ and compute $\frac1N \log \lVert M^{(N)} v \rVert$. This is at most $\frac1N \log \lVert M^{(N)} \rVert + \frac1N \log \lVert v \rVert$, and it can stay smaller for ever. For the constant matrix with the rows $(2, 0)$ and $(0, \frac12)$ and $v = (0, 1)$ the result is $- \log 2$, but $\lambda = \log 2$. With a random start vector this has the probability $0$ here.

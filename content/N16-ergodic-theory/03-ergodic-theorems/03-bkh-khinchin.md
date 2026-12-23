@@ -29,10 +29,10 @@ For $\varepsilon = 0.01$ the condition @eq:bkh-khinchin is $\lVert n\alpha \rVer
 :::
 
 ::: figure fig:bkh-khinchin {fig=n16-bkh-khinchin width=0.95}
-The measure of $A \cap R_\alpha^{-n}A$ for the golden rotation, $A = [0, 0.3)$ and $1 \le n \le 60$. The line is at $\mu(A)^2 = 0.09$.
+The measure of $A \cap R_\alpha^{-n}A$ for the golden rotation, $A = [0, 0.3)$ and $1 \le n \le 60$. The bars above $0.08$ are colored. The line is at $\mu(A)^2 = 0.09$.
 :::
 
-The proof shows more: the mean of $\mu(A \cap T^{-n}A)$ tends to $\lVert \mathbb{E}[1_A \mid \mathcal{I}] \rVert_2^2$. In an ergodic system this number is $\mu(A)^2$. If $T$ is the identity, it is $\mu(A)$. Chapter 8 asks the same question for three and more sets $A, T^{-n}A, T^{-2n}A, \dots$, and there the mean ergodic theorem is only the first step.
+The proof shows more: the mean of $\mu(A \cap T^{-n}A)$ tends to $\lVert \mathbb{E}[1_A \mid \mathcal{I}] \rVert_2^2$. In an ergodic system this number is $\mu(A)^2$. If $T$ is the identity, it is $\mu(A)$. Chapter 11 asks the same question for three and more sets $A, T^{-n}A, T^{-2n}A, \dots$, and there the mean ergodic theorem is only the first step.
 
 ::: check chk:bkh-khinchin
 1. Let $T$ exchange the two halves of $[0, 1)$ by $x \mapsto x + \frac12 \bmod 1$, and let $A = [0, \frac12)$. For which $n$ does @eq:bkh-khinchin hold with $\varepsilon = \frac18$? What is the mean of $\mu(A \cap T^{-n}A)$?

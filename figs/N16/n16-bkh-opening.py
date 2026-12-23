@@ -61,5 +61,8 @@ def opening(left, right):
     left.label((3, 1 / 3), r"\tfrac17", pos="below", gap=3)
     right.polyline(thin(ROOT), color="ink", width=1.0)
     right.polyline(thin(BLOCK), color="accent", width=1.0)
-    right.label((0.14, 0.16), r"\sqrt2 - 1", pos="right", gap=4, size="footnotesize")
+    # the label stands in a valley of the other curve, with a line to its own curve
+    x63 = math.log10(63)
+    right.segment((x63, 0.72), (x63, ROOT[62] + 0.015), color="ink", width=0.4)
+    right.label((x63, 0.72), r"\sqrt2 - 1", pos="above", gap=2, size="footnotesize")
     right.text((3.3, 0.68), "the number with blocks", pos="above", size="scriptsize")

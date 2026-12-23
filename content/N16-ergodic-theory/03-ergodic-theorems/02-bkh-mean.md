@@ -74,7 +74,7 @@ The last term has a norm of at most $\frac{C + \lVert f \rVert_2}{N}$, so $G_N -
 :::
 
 ::: example ex:bkh-interval (An interval that a rotation counts well)
-Let $R_\alpha$ be the rotation by an irrational $\alpha \in (0, 1)$ and $h(x) = x$ for $x \in [0, 1)$. The step from $x$ to $R_\alpha x$ adds $\alpha$, and it also subtracts $1$ if $x \ge 1 - \alpha$. So $h \circ R_\alpha - h = \alpha - 1_{[1 - \alpha, 1)}$. Let $J$ be an interval of length $\alpha$ on the circle. It is $[1 - \alpha, 1)$ moved by a rotation. So the visits to $J$ satisfy
+Let $R_\alpha$ be the rotation by an irrational $\alpha \in (0, 1)$ and $h(x) = x$ for $x \in [0, 1)$. The step from $x$ to $R_\alpha x$ adds $\alpha$, and it also subtracts $1$ if $x \ge 1 - \alpha$. So $h \circ R_\alpha - h = \alpha - 1_{[1 - \alpha, 1)}$. Let $J = [a, a + \alpha)$ be a half-open interval of length $\alpha$ on the circle. It is $[1 - \alpha, 1)$ moved by a rotation. So the visits to $J$ satisfy
 $$ \lvert S_N 1_J(x) - N\alpha \rvert < 1 \qquad \text{for all } x \text{ and all } N , $$ {#eq:bkh-interval}
 since the left side is $\lvert h(x') - h(R_\alpha^N x') \rvert$ for a point $x'$.
 :::

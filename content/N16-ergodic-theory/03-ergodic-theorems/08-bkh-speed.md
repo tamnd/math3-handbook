@@ -23,7 +23,7 @@ The table gives the norm for a basic function in each of the four systems of Cha
 | cat map | $e_k$ | $\frac{1}{\sqrt N}$ |
 | Bernoulli shift of $(\frac12, \frac12)$ | $x_0 - \frac12$ | $\frac{1}{2 \sqrt N}$ |
 
-The first row is a geometric sum, as in @eq:erg-rotation-sum. In the other rows the functions $f, f \circ T, f \circ T^2, \dots$ are orthogonal and have equal norms. So $\lVert S_N f \rVert_2^2 = N \lVert f \rVert_2^2$. For coin tosses we also know the size at almost every point, by the law of the iterated logarithm (@prop:slaw-lil). Let $b_N = \sqrt{\frac{\log \log N}{2N}}$. Then $\lvert A_N f \rvert > (1 - \varepsilon) b_N$ for infinitely many $N$, and $\lvert A_N f \rvert < (1 + \varepsilon) b_N$ from some $N$ on.
+The first row is a geometric sum, as in @eq:erg-rotation-sum. In the other rows the functions $f, f \circ T, f \circ T^2, \dots$ are orthogonal and have equal norms. So $\lVert S_N f \rVert_2^2 = N \lVert f \rVert_2^2$. For coin tosses we also know the size at almost every point, by the law of the iterated logarithm (@prop:slaw-lil), which P3 states without proof. Let $b_N = \sqrt{\frac{\log \log N}{2N}}$. Then $\lvert A_N f \rvert > (1 - \varepsilon) b_N$ for infinitely many $N$, and $\lvert A_N f \rvert < (1 + \varepsilon) b_N$ from some $N$ on.
 
 @fig:bkh-speed compares three cases.
 
@@ -40,13 +40,13 @@ Let $T$ be an invertible ergodic map of $[0, 1]$ that keeps Lebesgue measure, an
 $$ \limsup_{N \to \infty} \frac{1}{a_N} \Big\lvert A_N f(x) - \int_0^1 f \, dm \Big\rvert = \infty \qquad \text{for almost every } x . $$
 :::
 
-The source is [@krengel1978]. For an irrational rotation a direct construction works, and the limit is infinite at each point (@exr:bkh-no-rate). The reason is visible in the table. If $k\alpha$ is close to an integer, then $e_k$ hardly changes along an orbit, and $A_N e_k$ stays near $e_k$ for a long time. A sum of such waves with small coefficients is a continuous function that is late at infinitely many times.
+The source is [@krengel1978]. For an irrational rotation a direct construction works, and the upper limit is infinite at each point (@exr:bkh-no-rate). The reason is visible in the table. If $k\alpha$ is close to an integer, then $e_k$ hardly changes along an orbit, and $A_N e_k$ stays near $e_k$ for a long time. A sum of such waves with small coefficients is a continuous function that is late at infinitely many times.
 
 So a statement on the speed needs a hypothesis on $f$ and on the system.
 
 ## One null set for all frequencies
 
-Take $\theta \in \mathbb{R}$ and look at the averages with a rotating factor, $\frac1N \sum_{n<N} e^{2 \pi i n \theta} f(T^n x)$. They measure whether the values along the orbit contain the frequency $\theta$. For one fixed $\theta$ they converge almost everywhere. For apply @thm:bkh-birkhoff to $F(x, y) = f(x) \, e^{2 \pi i y}$ on $X \times \mathbb{T}$ with the map $(x, y) \mapsto (Tx, y + \theta)$, which keeps $\mu \times m$. The factor $e^{2 \pi i y}$ comes out of the sums, and the limit exists for almost every $x$. But the null set depends on $\theta$, and there are uncountably many $\theta$. The next theorem removes this obstacle. We state it without proof.
+Take $\theta \in \mathbb{R}$ and look at the averages with a rotating factor, $\frac1N \sum_{n<N} e^{2 \pi i n \theta} f(T^n x)$. They measure whether the values along the orbit contain the frequency $\theta$. For one fixed $\theta$ they converge almost everywhere. To see this, apply @thm:bkh-birkhoff to $F(x, y) = f(x) \, e^{2 \pi i y}$ on $X \times \mathbb{T}$ with the map $(x, y) \mapsto (Tx, y + \theta)$, which keeps $\mu \times m$. The factor $e^{2 \pi i y}$ comes out of the sums, and the limit exists for almost every $x$. But the null set depends on $\theta$, and there are uncountably many $\theta$. The next theorem removes this obstacle. We state it without proof.
 
 ::: theorem thm:bkh-wiener-wintner (Theorem of Wiener and Wintner, stated)
 Let $f \in L^1(\mu)$. There is a set $X' \in \mathcal{B}$ with $\mu(X') = 1$ such that for each $x \in X'$ and each $\theta \in \mathbb{R}$ the averages $\frac1N \sum_{n=0}^{N-1} e^{2 \pi i n \theta} f(T^n x)$ converge.

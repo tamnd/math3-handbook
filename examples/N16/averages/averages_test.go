@@ -168,8 +168,8 @@ func TestTopExponent(t *testing.T) {
 	}
 	near(t, "fibonacci", TopExponent(fibonacci(1), 1000000), 0.124, 0.002)
 
-	// 100 blocks of 10^5 steps, as in the exercise.
-	for seed, want := range map[uint64][2]float64{1: {0.12372, 0.000105}, 2: {0.12399, 0.000108}} {
+	// 100 blocks of 10^5 steps: the seeds 1 and 2 of the text, and the seed 4 of the exercise.
+	for seed, want := range map[uint64][2]float64{1: {0.12372, 0.000105}, 2: {0.12399, 0.000108}, 4: {0.12395, 0.000116}} {
 		next, sum, squares := fibonacci(seed), 0.0, 0.0
 		for b := 0; b < 100; b++ {
 			l := TopExponent(next, 100000)

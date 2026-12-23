@@ -2,7 +2,7 @@
 title: The pointwise ergodic theorem
 ---
 
-We have a limit in $L^2$, a candidate for the limit at a point, and a bound for the largest average. The next theorem puts them together. It is the most used theorem of this book.
+We have a limit in $L^2$, a candidate for the limit at a point, and a bound for the largest average. The next theorem puts them together. Most of the later chapters use it.
 
 ::: theorem thm:bkh-birkhoff (Pointwise ergodic theorem)
 Let $(X, \mathcal{B}, \mu, T)$ be a system and $f \in L^1(\mu)$. Then
@@ -45,7 +45,7 @@ The integral of $f$ over the whole space is $\frac13$, and no typical orbit has 
 The system of @ex:bkh-two-parts. Left: the map. Right: the averages of $x^2$ along five orbits in each half, with the limits $\frac{1}{12}$ and $\frac{7}{12}$. The dashed line is the integral $\frac13$.
 :::
 
-Chapter 5 shows that this example is typical: each standard system is put together from ergodic parts, and the limit of $A_N f$ at $x$ is the integral of $f$ over the part of $x$.
+Chapter 10 shows that this example is typical: each standard system is put together from ergodic parts, and the limit of $A_N f$ at $x$ is the integral of $f$ over the part of $x$.
 
 ::: pitfall pit:bkh-null-set (The null set depends on $f$)
 The theorem gives one null set for each $f$, not one null set for all $f$. Let $x$ be a point of $[0, 1)$ and let $f$ be the indicator function of its orbit under the doubling map. The orbit is countable, so $\int f \, dm = 0$. But $A_N f(x) = 1$ for all $N$. So each point is exceptional for some $f$. For countably many functions one null set is enough, since a countable union of null sets is a null set.
