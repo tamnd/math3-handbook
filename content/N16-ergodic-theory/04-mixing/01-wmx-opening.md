@@ -7,7 +7,7 @@ Let $A$ be the set where the milk is at the start, and let $B$ be a spoonful at 
 ::: example ex:wmx-translation (A translation carries a set around)
 Let $R(x, y) = (x + \alpha, y + \beta)$ be a translation of $\mathbb{T}^2$. The set $R^{-n}A$ is $A$, moved by $-n\alpha$ in the first coordinate. Let $\lVert t \rVert_{\mathbb{Z}}$ be the distance from $t$ to the nearest integer. Two half circles that are turned by $t$ against each other overlap in the length $\frac12 - \lVert t \rVert_{\mathbb{Z}}$, so
 $$ m(A \cap R^{-n}A) = \tfrac12 - \lVert n\alpha \rVert_{\mathbb{Z}} . $$ {#eq:wmx-translation}
-For irrational $\alpha$ the numbers $n\alpha \bmod 1$ are dense in $[0, 1)$. So the overlap comes close to $\frac12$ and to $0$ again and again, and it has no limit.
+For irrational $\alpha$ the numbers $n\alpha \bmod 1$ are dense in $[0, 1)$ (@thm:orb-irrational-rotation). So the overlap comes close to $\frac12$ and to $0$ again and again, and it has no limit.
 :::
 
 ::: example ex:wmx-cat (The cat map spreads a set)

@@ -43,7 +43,7 @@ func Correlation(n int) (p, q int) {
 }
 ```
 
-The result is exact for each $n$ (@fig:wmx-correlations, right). At the heights the distance to $\frac49 = 0.4444$ tends to $\frac1{18}$. In this range it is larger at the powers of $3$:
+The result is exact for each $n$ (@fig:wmx-correlations, right). At the heights the distance to $\frac49 = 0.4444$ tends to $\frac1{18}$. At the powers $9, 27, 81, 243, 729$ of $3$ it is larger than at the heights $13, 40, 121, 364, 1093$:
 
 | $n$ | $1$ | $3$ | $4$ | $9$ | $13$ | $27$ | $40$ | $729$ | $1093$ | $1095$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
