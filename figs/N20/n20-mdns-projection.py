@@ -49,7 +49,7 @@ def draw(c):
     for x in (0, 1):
         c.segment((x, 0), (x, -0.16), color="muted", width=0.5, dash="dashed")
     for x, y in SQ:
-        c.region([(x, y), (x + E, y), (x + E, y + E), (x, y + E)], color="accent", k=0.0)
+        c.region([(x, y), (x + E, y), (x + E, y + E), (x, y + E)], color="series1", k=0.0)
     c.segment((-0.1, -0.16), (1.08, -0.16), color="ink", width=0.5)
     for a, b in SHADOW0:
         c.segment((a, -0.16), (b, -0.16), color="series2", width=3.0)

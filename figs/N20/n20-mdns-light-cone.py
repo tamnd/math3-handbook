@@ -46,7 +46,7 @@ def clipped(center, r):
 def draw(one, two):
     e = 2.75
     one.axes(0, 2.95, -2.2, 2.95, xlabel="|x'|", ylabel="x_4", xticks=(), yticks=(), over=0.2, zero="")
-    one.segment((0, 0), (e, e), color="accent", width=1.5)
+    one.segment((0, 0), (e, e), color="series1", width=1.5)
     one.segment((0, 0), (2.1, -2.1), color="series2", width=1.5)
     for c, r in (((0, 0), 0.6), ((1, 1), SMALL), ((1, 1), LARGE)):
         pts, whole = clipped(c, r)
@@ -58,10 +58,10 @@ def draw(one, two):
     two.aspect = "auto"
     two.axes(0, 2.6, 0, 74, xlabel="r", ylabel="", xticks=[1, 2], yticks=[20, 40, 60], over=0.12)
     two.path(list(zip(RS, [a + b for a, b in zip(UP, DOWN)])), color="ink", width=1.2)
-    two.path(list(zip(RS, UP)), color="accent", width=1.2)
+    two.path(list(zip(RS, UP)), color="series1", width=1.2)
     two.path(list(zip(RS, DOWN)), color="series2", width=1.2)
     two.segment((math.sqrt(2), 0), (math.sqrt(2), 26), color="muted", width=0.5, dash="dashed")
     two.label((math.sqrt(2), 26), r"\sqrt2", pos="above", gap=3)
     two.label((2.42, 4 * math.pi / 3 * 2.42 ** 3), r"\tfrac{4\pi}{3} r^3", pos="left", gap=6)
-    two.text((RS[-1], UP[-1]), "upper sheet", pos="right", color="accent")
+    two.text((RS[-1], UP[-1]), "upper sheet", pos="right", color="series1")
     two.text((RS[-1], DOWN[-1]), "lower sheet", pos="right", color="series2")

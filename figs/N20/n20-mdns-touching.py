@@ -32,7 +32,7 @@ def draw(one, two):
     one.label((0, 1), "p", pos="above", gap=3)
     one.point((0, 0), r=1.9)
     one.label((0, 0), "y", pos="below left", gap=4)
-    one.label((1.6, -0.64), r"\operatorname{supp}\nu", pos="below", color="accent", gap=5)
+    one.label((1.15, -0.6), r"\operatorname{supp}\nu", pos="below", color="accent", gap=5)
     two.region([(-1.6, 0), (1.6, 0), (1.6, 1.6), (-1.6, 1.6)], color="light", k=0.5)
     two.segment((-1.6, 0), (1.6, 0), color="accent", width=1.5)
     two.segment((0, 0), (0, -1.25), color="accent", width=1.5)

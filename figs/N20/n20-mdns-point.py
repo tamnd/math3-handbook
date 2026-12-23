@@ -36,7 +36,7 @@ def q(x, u):
 
 us = np.array(sorted(set(np.linspace(-3, 0, 1301)) | {math.log(1 / 4, 3) - k for k in range(3)} |
                      {math.log(5 / 12, 3) - k for k in range(3)} | {math.log(2 / 3, 3) - k for k in range(3)}))
-CURVES = [(0.25, "accent", 0.5 * 1.2 ** S, 2 ** (S - 1)), (0.0, "series2", 4 ** -S, 2 ** -S)]
+CURVES = [(0.25, "series1", 0.5 * 1.2 ** S, 2 ** (S - 1)), (0.0, "series2", 4 ** -S, 2 ** -S)]
 DATA = {}
 for x, _, low, high in CURVES:
     v = np.array([q(x, u) for u in us])
@@ -57,5 +57,5 @@ def draw(c):
             c.segment((-3.12, y), (0, y), color="muted", width=0.45, dash="dashed")
             c.label((0, y), f"{y:.4f}", pos="right", gap=4, color=color, size="footnotesize")
         c.path(list(zip(us, DATA[x])), color=color, width=1.1)
-    c.label((math.log(0.25, 3), 2 ** (S - 1)), r"x = \tfrac14", pos="above", gap=4, color="accent")
+    c.label((math.log(0.25, 3), 2 ** (S - 1)), r"x = \tfrac14", pos="above", gap=4, color="series1")
     c.label((math.log(2 / 3, 3) - 1, 4 ** -S), "x = 0", pos="below", gap=4, color="series2")

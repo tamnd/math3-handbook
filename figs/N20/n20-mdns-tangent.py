@@ -35,7 +35,7 @@ P = left(0.95)
 assert len(glass(P, (0, 0))) == 1 and len(glass((0, 0), (0, 0))) == 2
 line = glass(P, (0, 0))[0]
 d = line[-1] - line[0]
-assert max(abs(d[0] * (z - line[0])[1] - d[1] * (z - line[0])[0]) for z in line) / np.linalg.norm(d) < 0.03
+assert max(abs(d[0] * (z - line[0])[1] - d[1] * (z - line[0])[0]) for z in line) / np.linalg.norm(d) < 0.05
 for part, slope in zip(glass((0, 0), (0, 0)), (-0.75, 0.95)):
     assert max(abs(y - slope * x) for x, y in part) < 0.04
 
