@@ -8,7 +8,7 @@ For a curve of matrices the chain rule suggests $\frac{d}{dt} e^{X(t)} = e^{X(t)
 
 The velocity $g'(t)$ of a curve in $G$ lies in the tangent space at $g(t)$. We move it back to $e$ by a left translation. The [left velocity]{.idx} of $g$ is the curve $g^{-1} g' = d(L_{g(t)^{-1}}) \, g'(t)$ in $\mathfrak{g}$. For a matrix group it is the product of the matrices $g(t)^{-1}$ and $g'(t)$.
 
-::: lemma lem:gexp-left-velocity (Rules for the left velocity)
+::: lemma lem:gexp-left-velocity (Rules for the left velocity) {lean="none: the statement uses the left velocity of a curve in a Lie group, which this library has not defined yet"}
 Let $g$ and $h$ be smooth curves in $G$, defined on the same interval.
 
 1. The left velocity of $gh$ is $\operatorname{Ad}(h^{-1})(g^{-1} g') + h^{-1} h'$.
@@ -28,7 +28,7 @@ Let $\beta$ be the power series
 $$ \beta(z) = \frac{1 - e^{-z}}{z} = \sum_{k \ge 0} \frac{(-1)^k z^k}{(k + 1)!} = 1 - \frac{z}{2} + \frac{z^2}{6} - \frac{z^3}{24} + \cdots . $$ {#eq:gexp-beta}
 It converges for all $z \in \mathbb{C}$, with $\beta(0) = 1$. For a linear map $A \colon \mathfrak{g} \to \mathfrak{g}$ we write $\beta(A)$ for the sum of the series at $A$. The quotient $(1 - e^{-A})/A$ is a name for it, and $A$ need not be invertible.
 
-::: theorem thm:gexp-derivative (The derivative of the exponential map)
+::: theorem thm:gexp-derivative (The derivative of the exponential map) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $X(t)$ be a smooth curve in $\mathfrak{g}$. The left velocity of $\exp X(t)$ is
 $$ \beta(\operatorname{ad} X) \, X' = X' - \tfrac{1}{2} [X, X'] + \tfrac{1}{6} [X, [X, X']] - \cdots . $$ {#eq:gexp-derivative}
 So the **derivative of the exponential map** at $X \in \mathfrak{g}$ is $d\exp_X = d(L_{\exp X}) \circ \beta(\operatorname{ad} X)$.
@@ -56,7 +56,7 @@ A curve in the Lie algebra of the maps $x \mapsto ax + b$ (left) and its image u
 
 ## Where exp is not a local diffeomorphism
 
-::: corollary cor:gexp-regular (Regular points of the exponential map)
+::: corollary cor:gexp-regular (Regular points of the exponential map) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $X \in \mathfrak{g}$. The map $\exp$ is a local diffeomorphism at $X$ exactly if no eigenvalue of $\operatorname{ad} X$ on $\mathfrak{g} \otimes \mathbb{C}$ is $2\pi i k$ with an integer $k \ne 0$.
 :::
 

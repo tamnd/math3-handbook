@@ -8,7 +8,7 @@ Let $G$ and $H$ be Lie groups, and let $\varphi \colon \mathfrak{g} \to \mathfra
 Graphs in $\mathbb{R} \times U(1)$ and in $U(1) \times U(1)$, drawn as angles in units of a full turn. (a) The graph of $t \mapsto e^{2\pi ict}$ with $c = 3/2$ is a subgroup $K$ that has exactly one point over each $t \in \mathbb{R}$. (b) Over the circle the same subalgebra gives a closed curve with two points over each $e^{2\pi it}$. So it is not the graph of a map from the circle.
 :::
 
-::: theorem thm:lcor-integrate (Integration of homomorphisms)
+::: theorem thm:lcor-integrate (Integration of homomorphisms) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 Let $G$ be a simply connected Lie group and $H$ a Lie group, with the Lie algebras $\mathfrak{g}$ and $\mathfrak{h}$. For each homomorphism $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ of Lie algebras there is exactly one homomorphism $F \colon G \to H$ of Lie groups with $dF_e = \varphi$.
 :::
 
@@ -24,7 +24,7 @@ Let $K$ be the connected Lie subgroup of $G \times H$ with the algebra $\mathfra
 
 @fig:lcor-graph shows the step that needs a simply connected $G$. The covering $\pi_G$ always exists, but over a circle it can have more than one sheet.
 
-::: corollary cor:lcor-simply-connected-iso (Simply connected groups with the same algebra)
+::: corollary cor:lcor-simply-connected-iso (Simply connected groups with the same algebra) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 Let $G$ and $H$ be simply connected Lie groups. Each isomorphism $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ integrates to an isomorphism $F \colon G \to H$.
 :::
 
@@ -42,7 +42,7 @@ Let $\varphi$ integrate to $F$, and $\varphi^{-1}$ to $F' \colon H \to G$. Then 
 
 Let $G$ be connected, with the universal covering group $p \colon \widetilde G \to G$. We identify the algebra of $\widetilde G$ with $\mathfrak{g}$ by $dp$. Then each $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ integrates to a homomorphism $\widetilde F \colon \widetilde G \to H$, and the question is if $\widetilde F$ comes from $G$.
 
-::: corollary cor:lcor-descend (When a homomorphism descends)
+::: corollary cor:lcor-descend (When a homomorphism descends) {lean="none: the proof needs the Frobenius theorem on integral manifolds, which Mathlib does not have"}
 Let $G$ be a connected Lie group, $H$ a Lie group and $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ a homomorphism of Lie algebras. Let $\widetilde F \colon \widetilde G \to H$ be its integral. There is a homomorphism $F \colon G \to H$ with $dF_e = \varphi$ exactly if $\widetilde F(z) = e$ for each $z$ in a set of generators of $\ker p \cong \pi_1(G, e)$. Then $F$ is unique, and $F \circ p = \widetilde F$.
 :::
 

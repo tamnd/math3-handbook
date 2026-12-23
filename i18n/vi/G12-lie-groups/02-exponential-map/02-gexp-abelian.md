@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm abel"
 source: content/G12-lie-groups/02-exponential-map/02-gexp-abelian.md
-source_hash: "4b98124e"
+source_hash: "74984dc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Một nhóm con rời rạc của $\mathbb{R}^2$. Không phần tử nào ngoài
 
 ## Các nhóm abel liên thông
 
-::: theorem thm:gexp-abelian (Các nhóm Lie abel liên thông)
+::: theorem thm:gexp-abelian (Các nhóm Lie abel liên thông) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 Cho $G$ là một nhóm Lie abel liên thông có số chiều $n$.
 
 1. Ánh xạ $\exp \colon \mathfrak{g} \to G$ là một đồng cấu toàn ánh lên $G$, là một vi phôi địa phương tại mỗi điểm, và hạt nhân $\Gamma$ của nó rời rạc.

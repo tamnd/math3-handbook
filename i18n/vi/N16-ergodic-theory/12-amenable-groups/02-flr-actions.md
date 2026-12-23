@@ -1,7 +1,7 @@
 ---
 title: "Các tác động"
 source: content/N16-ergodic-theory/12-amenable-groups/02-flr-actions.md
-source_hash: "854a8e68"
+source_hash: "1424dd80"
 translator: agent
 reviewed_by: ""
 ---

@@ -2,10 +2,10 @@ key: openai2026c
 type: report
 authors: [OpenAI]
 last_names: [OpenAI]
-title: A torsion-free hyperbolic group that is not residually finite
+title: A power saving for planar unit distances
 series: Preprint of September 23, 2026
 publisher: OpenAI
 year: 2026
-url: https://github.com/openai/math/blob/main/preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/paper.pdf
+url: https://github.com/openai/math/tree/main/preprints/A-power-saving-for-planar-unit-distances-September-23-2026
 open: true
-note: Claims a hyperbolic group without torsion that is not residually finite. The repository also has a formal statement in Lean. Not refereed.
+note: Claims an upper bound of the order n^{4/3 - e} for the number of pairs at distance 1, where e is a positive number that is not computed. Not refereed.

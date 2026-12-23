@@ -1,0 +1,11 @@
+key: openai2026d
+type: web
+authors: [OpenAI]
+last_names: [OpenAI]
+title: An OpenAI model has disproved a central conjecture in discrete geometry
+publisher: OpenAI
+year: 2026
+url: https://openai.com/index/model-disproves-discrete-geometry-conjecture
+accessed: 2026-12-24
+open: true
+note: Announcement of May 20, 2026. Claims at least n^{1 + d} pairs at distance 1 for a fixed d > 0 and infinitely many n. Not refereed.

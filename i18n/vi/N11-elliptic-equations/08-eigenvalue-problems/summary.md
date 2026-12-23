@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/08-eigenvalue-problems/summary.md
-source_hash: "5916475b"
+source_hash: "60ab1def"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ reviewed_by: ""
 | $\rho$ | mật độ của một màng, một hàm nằm giữa hai cận dương | @sec:eei-opening |
 | $a(u, v)$ | dạng song tuyến tính của một toán tử eliptic, viết là a(u, v) | @sec:eei-symmetric |
 | $\langle u, v \rangle_\rho$ | tích phân của tích hai hàm với mật độ rho | @sec:eei-symmetric |
-| $\lambda_k$ | trị riêng thứ k của một toán tử eliptic đối xứng, theo thứ tự tăng, có lặp lại, viết là \lambda_k | @sec:eei-symmetric |
-| $\varphi_k$ | một hàm riêng ứng với trị riêng thứ k, viết là \varphi_k | @sec:eei-symmetric |
-| $\mu_k$ | trị riêng Neumann thứ k, theo thứ tự tăng, có lặp lại, viết là \mu_k | @sec:eei-neumann |
-| $\psi_k$ | một hàm riêng ứng với trị riêng Neumann thứ k, viết là \psi_k | @sec:eei-neumann |
-| $\lambda_1(L)$ | trị riêng chính của một toán tử eliptic L, viết là \lambda_1(L) | @sec:eei-principal |
+| $\lambda_k$ | trị riêng thứ $k$ của một toán tử eliptic đối xứng, theo thứ tự tăng, có lặp lại | @sec:eei-symmetric |
+| $\varphi_k$ | một hàm riêng ứng với trị riêng thứ $k$ | @sec:eei-symmetric |
+| $\mu_k$ | trị riêng Neumann thứ $k$, theo thứ tự tăng, có lặp lại | @sec:eei-neumann |
+| $\psi_k$ | một hàm riêng ứng với trị riêng Neumann thứ $k$ | @sec:eei-neumann |
+| $\lambda_1(L)$ | trị riêng chính của một toán tử eliptic $L$ | @sec:eei-principal |
 | $\Phi_t$ | ánh xạ đưa mỗi điểm x tới x + tV(x) | @sec:eei-shape |
 | $U_t$ | ảnh của miền U qua ánh xạ đưa mỗi điểm x tới x + tV(x) | @sec:eei-shape |
 | $2^*$ | số mũ Sobolev 2n/(n - 2) của số mũ 2, bằng vô cực với n không vượt quá 2 | @sec:eei-ground-state |

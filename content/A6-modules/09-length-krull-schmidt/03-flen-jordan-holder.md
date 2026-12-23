@@ -28,7 +28,7 @@ Two composition series of $\mathbb{Z}/60$, with the order of each subgroup. Each
 
 A3 proved the Jordan-Hölder theorem for finite groups from the Zassenhaus lemma (@lem:jh-zassenhaus). For modules the same proof works, with sums of submodules in place of products of subgroups. We give it in full, since the modules may be infinite.
 
-::: lemma lem:flen-zassenhaus (The Zassenhaus lemma for modules)
+::: lemma lem:flen-zassenhaus (The Zassenhaus lemma for modules) {lean="none: Mathlib has no Zassenhaus butterfly lemma for modules"}
 Let $A' \subseteq A$ and $B' \subseteq B$ be submodules of $M$. Then
 $$ \frac{A' + (A \cap B)}{A' + (A \cap B')} \cong \frac{A \cap B}{(A' \cap B) + (A \cap B')} \cong \frac{B' + (A \cap B)}{B' + (A' \cap B)} . $$
 :::

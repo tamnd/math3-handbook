@@ -1,7 +1,7 @@
 ---
 title: "Các công thức trong tọa độ"
 source: content/G12-lie-groups/05-haar-measure/04-lhaa-formulas.md
-source_hash: "ad9cbc0c"
+source_hash: "a244cacf"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Vậy $\alpha$, $\gamma$ và $\cos\beta$ phân phối đều, nhưng $\beta$ th�
 
 Chọn một cơ sở của $\mathfrak{g}$, cho $dX$ là độ đo Lebesgue trong các tọa độ của nó, và cho $\omega$ là $n$-dạng bất biến trái có giá trị $1$ trên cơ sở này.
 
-::: proposition prop:lhaa-exp-density (Độ đo Haar trong tọa độ loại một)
+::: proposition prop:lhaa-exp-density (Độ đo Haar trong tọa độ loại một) {lean="none: phát biểu dùng ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $V \subseteq \mathfrak{g}$ là một tập mở mà trên đó $\exp$ là đơn ánh, sao cho không trị riêng nào của $\operatorname{ad} X$ với $X \in V$ có dạng $2\pi ik$ với một số nguyên $k \ne 0$. Khi đó $\exp$ là một vi phôi từ $V$ lên một tập mở, và với mỗi hàm Borel $f \ge 0$
 $$ \int_{\exp V} f \, d|\omega| = \int_V f(\exp X) \, j(X) \, dX , \qquad j(X) = \Big| \det\frac{1 - e^{-\operatorname{ad} X}}{\operatorname{ad} X} \Big| = \prod_\lambda \Big| \frac{1 - e^{-\lambda}}{\lambda} \Big| . $$ {#eq:lhaa-exp-density}
 Tích chạy qua các trị riêng $\lambda$ của $\operatorname{ad} X$ trên $\mathfrak{g} \otimes \mathbb{C}$ với bội của chúng, và một nhân tử với $\lambda = 0$ là $1$. Với độ đo Haar phải có cùng mật độ tại $e$, mật độ là $j(-X)$. Nếu $G$ liên thông và đơn modula thì

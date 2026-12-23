@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm compact đơn"
 source: content/G12-lie-groups/10-compact-classification/07-ccls-table.md
-source_hash: "ef5f5403"
+source_hash: "667206a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **nhóm Lie compact đơn** là một nhóm Lie compact liên thông mà �
 
 Một nhóm như vậy có thể có các nhóm con chuẩn tắc. Chẳng hạn $SU(n)$ có tâm $\mathbb{Z}/n$. Nhưng các nhóm con ấy đều nhỏ.
 
-::: proposition prop:ccls-simple (Các nhóm đơn và các nghiệm của chúng)
+::: proposition prop:ccls-simple (Các nhóm đơn và các nghiệm của chúng) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Với một nhóm Lie compact liên thông $G \ne \{e\}$, các điều sau tương đương:
 
 1. nhóm $G$ là một nhóm Lie compact đơn;
@@ -32,7 +32,7 @@ Trong trường hợp này, mỗi $N$ như vậy nằm trong $Z(G)$.
 *Từ 3 suy ra 2.* Tâm của $G$ hữu hạn, nên $G$ nửa đơn theo @cor:ccls-semisimple. Giả sử $\Phi$ không bất khả quy. Khi đó $\mathfrak{g}_{\mathbb{C}}$ là tổng của hai iđêan khác $0$, mỗi iđêan là không gian sinh bởi các $\alpha^\vee$ và $\mathfrak{g}_\alpha$ ứng với một phần của $\Phi$. Vì $\sigma\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$, chúng là phức hóa của hai iđêan $\mathfrak{a}$ và $\mathfrak{b}$ với $\mathfrak{g} = \mathfrak{a} \oplus \mathfrak{b}$. Nhóm đơn liên với đại số $\mathfrak{a}$ là compact. Ảnh của nó trong $G$ là một nhóm con chuẩn tắc đóng, không hữu hạn và cũng không bằng $G$. Đây là một mâu thuẫn.
 :::
 
-::: proposition prop:ccls-table (Bảng các nhóm compact đơn)
+::: proposition prop:ccls-table (Bảng các nhóm compact đơn) {lean="none: chứng minh cần phép phân loại bằng dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Mỗi nhóm Lie compact đơn đẳng cấu với $\widetilde S/\Gamma$, trong đó $\widetilde S$ là đúng một nhóm của bảng sau và $\Gamma$ là một nhóm con của $Z(\widetilde S)$. Cột cuối cho số các nhóm thương này, sai khác một đẳng cấu.
 
 | Kiểu | $\widetilde S$ | $\dim$ | $\lvert W\rvert$ | $Z(\widetilde S)$ | Số nhóm thương |
@@ -73,7 +73,7 @@ Tâm của $\mathrm{Spin}(8)$ có năm nhóm con, nhưng chỉ có ba nhóm: $\m
 
 Bây giờ một nhóm compact liên thông tổng quát là một thương của một tích.
 
-::: corollary cor:ccls-product (Mọi nhóm compact liên thông)
+::: corollary cor:ccls-product (Mọi nhóm compact liên thông) {lean="none: chứng minh cần phép phân loại bằng dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Mỗi nhóm Lie compact liên thông đẳng cấu với $(A \times S_1 \times \dots \times S_m)/\Gamma$ với một xuyến $A$, các nhóm $S_j$ từ bảng, và một nhóm con hữu hạn $\Gamma$ nằm trong tâm.
 :::
 

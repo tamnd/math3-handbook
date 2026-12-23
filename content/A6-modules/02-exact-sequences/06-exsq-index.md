@@ -34,7 +34,7 @@ The same proof, with sums of dimensions in place of products of orders, gives @c
 
 ## The index of a composite
 
-::: theorem thm:exsq-index-product (The index is multiplicative)
+::: theorem thm:exsq-index-product (The index is multiplicative) {lean="none: the proof needs the six-term sequence of kernels and cokernels of a composite, a long argument that is not in Lean yet"}
 Let $f: L \to M$ and $g: M \to N$ be homomorphisms of modules whose kernels and cokernels are finite. Then $gf$ has a finite kernel and cokernel, and $i(gf) = i(g) \, i(f)$.
 :::
 

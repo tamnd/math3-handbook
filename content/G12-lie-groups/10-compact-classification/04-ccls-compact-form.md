@@ -10,7 +10,7 @@ In this section $L$ is a semisimple complex Lie algebra with a maximal toral sub
 
 A9 states the next theorem and derives it from Serre's theorem, which it does not prove (@thm:dynk-isomorphism). We give a proof that does not use Serre's theorem.
 
-::: theorem thm:ccls-isomorphism (Isomorphism theorem)
+::: theorem thm:ccls-isomorphism (Isomorphism theorem) {lean="none: Mathlib has semisimple Lie algebras and root systems, but not the isomorphism theorem"}
 Let $L'$ be a second semisimple complex Lie algebra, with $H'$, $\Phi'$, and let $\varphi \colon \Phi \to \Phi'$ be an isomorphism of root systems. Then $\alpha'_i = \varphi(\alpha_i)$ is a base of $\Phi'$. Choose $e'_i$, $f'_i$ and $h'_i$ for it in the same way. Then there is exactly one isomorphism $g \colon L \to L'$ with $g(e_i) = e'_i$ and $g(f_i) = f'_i$ for all $i$. It satisfies $g(h_i) = h'_i$, $g(H) = H'$ and $g(L_\beta) = L'_{\varphi(\beta)}$ for each $\beta \in \Phi$.
 :::
 
@@ -40,7 +40,7 @@ Let $L$ be a complex Lie algebra of finite dimension. A **compact real form** of
 
 So $\mathfrak{su}(n)$ is a compact real form of $\mathfrak{sl}(n, \mathbb{C})$. In it the map $\sigma X = -X^*$ is the identity. On $\mathfrak{sl}(n, \mathbb{C})$ this map is conjugate-linear, it is an automorphism of the real Lie algebra, and it takes the root vector $E_{jk}$ to $-E_{kj}$. We look for such a map in general.
 
-::: theorem thm:ccls-compact-form (The compact real form)
+::: theorem thm:ccls-compact-form (The compact real form) {lean="none: Mathlib has no compact real form of a semisimple complex Lie algebra"}
 Let $L$ be a semisimple complex Lie algebra with $H$, $\Phi$ and $e_i, f_i, h_i$ as above, and with the Killing form $\kappa$.
 
 1. There is exactly one conjugate-linear map $\sigma \colon L \to L$ with $\sigma[x, y] = [\sigma x, \sigma y]$ for all $x, y$ and

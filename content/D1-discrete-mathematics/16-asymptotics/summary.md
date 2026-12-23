@@ -18,5 +18,5 @@ title: Summary
 | --- | --- | --- |
 | $O(g(n))$ | a sequence that is at most a constant times the absolute value of g(n) for all large n | @sec:big-o |
 | $\Omega(g(n))$ | a sequence that is at least a positive constant times the absolute value of g(n) for all large n | @sec:big-o |
-| $\Theta(g(n))$ | a sequence that is both O(g(n)) and \Omega(g(n)) | @sec:big-o |
+| $\Theta(g(n))$ | a sequence that is both $O(g(n))$ and $\Omega(g(n))$ | @sec:big-o |
 | $H_{n}$ | the n-th harmonic number 1 + 1/2 + ... + 1/n | @sec:comparing-growth |

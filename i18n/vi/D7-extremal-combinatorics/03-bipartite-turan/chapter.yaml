@@ -1,0 +1,9 @@
+title: "Các bài toán Turán cho đồ thị hai phía"
+budget: 38
+concepts: [zarankiewicz-function, kovari-sos-turan-theorem, norm-graph, theta-graph, unit-distance-graph]
+figures: [d7-zara-opening, d7-zara-double-count, d7-zara-reiman, d7-zara-norm-field, d7-zara-norm-graph, d7-zara-chord, d7-zara-levels, d7-zara-wenger, d7-zara-exponents]
+sources: [furedisimonovits2013, zhao2023, kovari1954, reiman1958, bruck1949, erdos1938a, brown1966, bondysimonovits1974, benson1966, wenger1991, lazebnik1995, kollar1996, alonronyai1999, furedi1996, furedi1996a, furedi1996b, verstraete2000, faudreesimonovits1983, conlon2019, bukhconlon2018, conlon2026, erdos1946, spencerszemeredi1984, szekely1997, alonbloom2026, sawin2026, openai2026c, openai2026d, oeisa072567, mathlib2026]
+source: content/D7-extremal-combinatorics/03-bipartite-turan/chapter.yaml
+source_hash: "ae055cb6"
+translator: agent
+reviewed_by: ""

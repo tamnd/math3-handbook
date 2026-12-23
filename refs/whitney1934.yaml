@@ -1,0 +1,12 @@
+key: whitney1934
+type: article
+authors: [Hassler Whitney]
+title: Analytic extensions of differentiable functions defined in closed sets
+journal: Transactions of the American Mathematical Society
+volume: 36
+number: 1
+year: 1934
+pages: 63-89
+doi: 10.1090/S0002-9947-1934-1501735-3
+open: false
+note: Proves the extension theorem for functions of class C^m on closed subsets of Euclidean space.

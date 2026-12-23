@@ -38,7 +38,7 @@ The curve $z_1z_2 = 1$ in $\mathbb{C}^2$ with $z_1 = e^{s + i\theta}$, a cylinde
 
 ## Finitely many critical points
 
-The variety $V$ is not compact, so a Morse function on it could have infinitely many critical points. Here this cannot happen, since all equations are polynomials.
+For $n \geq 1$ the variety $V$ is not compact, so a Morse function on it could have infinitely many critical points. Here this cannot happen, since all equations are polynomials.
 
 ::: lemma lem:mrse-finite (Nondegenerate zeros of polynomials) {lean="none: Mathlib has no bound for the number of nondegenerate zeros of a square system of polynomials"}
 Let $F \colon \mathbb{R}^m \to \mathbb{R}^m$ be a map whose components are polynomials. Then there are only finitely many points $x$ with $F(x) = \mathbf{0}$ at which $dF_x$ is invertible.
@@ -90,7 +90,7 @@ By @thm:mrse-affine-varieties $V$ is homotopy equivalent to a graph. To see whic
 The number of critical points of $L_p$ depends on $p$. Newton's method for @eq:mrse-lagrange finds one point of index $0$ and two of index $1$ for $p = (0.2 + 0.1i, 0.3 + 0.4i)$. For $p = (0.3 + 0.2i, 0.4 + 0.1i)$ it finds two of index $0$ and three of index $1$. In both cases $c_0 - c_1 = -1$, as @eq:mrse-euler demands. The first function is perfect, and the second is not.
 :::
 
-::: pitfall pit:mrse-closed (Compact pieces)
+::: pitfall pit:mrse-closed (Open subsets)
 The theorem needs a closed subset of $\mathbb{C}^N$ given by polynomials. The open set $\mathbb{C}^2 \setminus \{ \mathbf{0} \}$ is a complex manifold of dimension $2$ with $H_3 \cong \mathbb{Z}$. So it is not isomorphic to a nonsingular affine variety. The squared distance to a point is not proper on it.
 :::
 

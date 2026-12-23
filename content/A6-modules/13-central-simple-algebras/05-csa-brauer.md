@@ -14,7 +14,7 @@ Two central simple algebras $A$ and $B$ over $k$ are **Brauer equivalent** when 
 
 Let $A \cong M_r(D)$ and $B \cong M_s(D')$ with division algebras $D$ and $D'$. If $M_m(A) \cong M_n(B)$, then $M_{mr}(D) \cong M_{ns}(D')$, and $D \cong D'$ by the uniqueness in @thm:artw-wedderburn. Conversely, if $D \cong D'$, then $M_s(A) \cong M_{rs}(D) \cong M_r(B)$. So $A$ and $B$ are Brauer equivalent exactly when they have isomorphic division algebras. This shows that Brauer equivalence is an equivalence relation, and that each class contains exactly one division algebra up to isomorphism. For example, $[M_n(k)] = [k]$ and $[M_n(\mathbb{H})] = [\mathbb{H}]$.
 
-::: theorem thm:csa-brauer-group (The Brauer group)
+::: theorem thm:csa-brauer-group (The Brauer group) {lean="none: Mathlib has the Brauer group only as a set of classes with no group law"}
 The classes of central simple algebras over $k$ form an abelian group $\operatorname{Br}(k)$ with
 $$ [A][B] = [A \otimes B], \qquad 1 = [k], \qquad [A]^{-1} = [A^{\mathrm{op}}] . $$
 :::
@@ -37,7 +37,7 @@ and in the same way for $B$. The maps $(a \otimes b) \otimes c \mapsto a \otimes
 
 In the next theorem $D$ need not be central over $\mathbb{R}$.
 
-::: theorem thm:csa-frobenius (Frobenius's theorem)
+::: theorem thm:csa-frobenius (Frobenius's theorem) {lean="none: Frobenius' theorem on real division algebras is not in Mathlib"}
 Each division algebra over $\mathbb{R}$ is isomorphic to $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{H}$.
 :::
 

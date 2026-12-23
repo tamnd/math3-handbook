@@ -53,7 +53,7 @@ For $U \in SU(n)$ an orthonormal basis of eigenvectors gives the angles, but onl
 
 Now let $G$ be given only by a basis of its Lie algebra. By @prop:mtor-maximal each $X \in \mathfrak{g}$ lies in a maximal abelian subalgebra $\mathfrak{t}$. By @eq:mtor-root-spaces the null space of $\operatorname{ad} X$ is $\mathfrak{t}$ if no root is $0$ at $X$. Nearly every element has this property.
 
-::: proposition prop:mtor-random (A random element finds the torus)
+::: proposition prop:mtor-random (A random element finds the torus) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group. For all $X \in \mathfrak{g}$ outside a set of measure $0$ the following holds. The null space $\mathfrak{t}$ of $\operatorname{ad} X$ is a maximal abelian subalgebra, and the roots with respect to $\mathfrak{t}$ satisfy $\alpha(X) \ne 0$, and $\alpha(X) \ne \pm\beta(X)$ for $\beta \ne \pm\alpha$.
 :::
 

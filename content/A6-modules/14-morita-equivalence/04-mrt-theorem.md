@@ -14,7 +14,7 @@ The map $\mu_M$ is well defined, since $(p \cdot s, f)$ and $(p, sf)$ both go to
 
 ## The theorem
 
-::: theorem thm:mrt-morita (The Morita theorem)
+::: theorem thm:mrt-morita (The Morita theorem) {lean="none: the Morita theorem for a progenerator is not in Mathlib"}
 Let $P$ be a [[progenerator]] of $R\text{-Mod}$ and $S = \operatorname{End}_R(P)^{\mathrm{op}}$. Then the maps $\mu$ and $\nu$ of @eq:mrt-unit-counit are natural isomorphisms $TH \to 1$ and $1 \to HT$. So $H = \operatorname{Hom}_R(P, -)$ and $T = P \otimes_S -$ are equivalences, with $\eta = \mu^{-1}$ and $\varepsilon = \nu^{-1}$ in @def:mrt-equivalence. So $R$ and $S$ are Morita equivalent. If $R$ is an algebra over a commutative ring $k$, then they are Morita equivalent over $k$.
 :::
 
@@ -32,7 +32,7 @@ If $R$ is a $k$-algebra, then $E$ and $S$ are $k$-algebras, and $H$ and $T$ are 
 
 For $P = Re$ with a full idempotent $e$, @prop:mrt-full-idempotent gives $S = eRe$ and $H(M) \cong eM$.
 
-::: corollary cor:mrt-corner (Corner rings)
+::: corollary cor:mrt-corner (Corner rings) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 Let $e$ be a full idempotent of $R$. Then $R$ and $eRe$ are Morita equivalent, with $M \mapsto eM$ and $N \mapsto Re \otimes_{eRe} N$.
 :::
 

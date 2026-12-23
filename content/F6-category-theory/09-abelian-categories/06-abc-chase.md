@@ -111,7 +111,7 @@ cls := coset(s.A.Dst, imA, s.A.Dst.Element(x)) // δ(z) = x + im a
 
 ## The three by three lemma
 
-::: lemma lem:abc-three-by-three (The three by three lemma)
+::: lemma lem:abc-three-by-three (The three by three lemma) {lean="none: the proof is three diagram chases on modules with nine objects and twelve maps, or the snake lemma moved over from modules, over 150 lines in all"}
 Consider a commutative diagram of $R$-modules with three rows $0 \to A_1 \to A_2 \to A_3 \to 0$, $0 \to B_1 \to B_2 \to B_3 \to 0$ and $0 \to C_1 \to C_2 \to C_3 \to 0$, and with exact columns $0 \to A_j \to B_j \to C_j \to 0$ for $j = 1, 2, 3$. If the first two rows are exact, then the third row is exact.
 :::
 

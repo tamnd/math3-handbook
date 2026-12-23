@@ -29,7 +29,7 @@ The term $\lambda x. f(x, y)$ as a morphism of a cartesian closed category, and 
 
 The equations of the calculus hold in each cartesian closed category. The proof uses the substitution rule $[t[s / x]] = [t] \circ \langle 1_{[\Gamma]}, [s] \rangle$, which follows by induction on $t$.
 
-::: proposition prop:mcc-beta-eta (The $\beta$ and $\eta$ rules hold)
+::: proposition prop:mcc-beta-eta (The $\beta$ and $\eta$ rules hold) {lean="none: Mathlib has no simply typed lambda calculus, no substitution of terms and no interpretation of terms in a cartesian closed category"}
 Let $\Gamma, x : A \vdash t : B$, $\Gamma \vdash s : A$ and $\Gamma \vdash g : A \to B$. Then $[(\lambda x. t) \, s] = [t[s / x]]$, and $[\lambda x. g \, x] = [g]$.
 :::
 

@@ -1,0 +1,12 @@
+key: moshkovitzshapira2016
+type: article
+authors: [Guy Moshkovitz, Asaf Shapira]
+title: A short proof of Gowers' lower bound for the regularity lemma
+journal: Combinatorica
+volume: 36
+number: 2
+year: 2016
+pages: 187-194
+doi: 10.1007/s00493-014-3166-4
+open: false
+note: Gives a construction with a short proof that the regularity lemma needs a tower of twos whose height is a power of 1/ε.

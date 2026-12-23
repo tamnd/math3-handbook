@@ -43,7 +43,7 @@ By @thm:artw-artin-wedderburn, $R/J \cong M_{n_1}(D_1) \times \dots \times M_{n_
 
 Let $A$ be an algebra of finite dimension over a field $k$. Then $A$ is left Artinian, since a left ideal is a subspace.
 
-::: proposition prop:jrad-finite-dimensional (The radical of an algebra)
+::: proposition prop:jrad-finite-dimensional (The radical of an algebra) {lean="none: the trace test in characteristic 0 needs the traces of powers of nilpotent left multiplications, a long argument that is not in Lean yet"}
 Let $A$ be an algebra of finite dimension over a field $k$.
 
 1. $x \in J(A)$ exactly when $ax$ is nilpotent for each $a \in A$.
@@ -58,7 +58,7 @@ Let $A$ be an algebra of finite dimension over a field $k$.
 
 Part 2 fails in characteristic $p$. In $\mathbb{F}_2[C_2]$ the map $L_1$ is the identity of a plane, with trace $2 = 0$, and $L_g$ swaps the basis $1, g$, with trace $0$. So all traces vanish, while $J = \mathbb{F}_2(1 + g)$ is a line.
 
-::: algorithm alg:jrad-radical (The radical of a small algebra)
+::: algorithm alg:jrad-radical (The radical of a small algebra) {lean="none: the proof that the method is correct rests on the trace test for the radical, which is not in Lean yet"}
 Input: an algebra $A$ over $\mathbb{Q}$ or a small field $\mathbb{F}_p$, by its structure constants $e_i e_j = \sum_l c_{ijl} e_l$. Output: a basis of $J(A)$.
 
 1. over $\mathbb{Q}$: form the matrix $T_{ij} = \operatorname{tr}(L_{e_i e_j})$, and return a basis of the kernel $\{ x : Tx = 0 \}$

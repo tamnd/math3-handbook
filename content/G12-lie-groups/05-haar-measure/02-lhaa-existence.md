@@ -26,7 +26,7 @@ Left translates of the box $Q$ in the half-plane of the maps $ax + b$. Each box 
 
 A form of degree $n$ without zeros gives a positive measure, on an oriented manifold and also on one without an orientation.
 
-::: lemma lem:lhaa-density (The measure of a form)
+::: lemma lem:lhaa-density (The measure of a form) {lean="none: Mathlib has no measure of a differential form on a manifold"}
 Let $M$ be a manifold of dimension $n$, and let $\omega$ be an $n$-form on $M$ that is nowhere $0$.
 
 1. There is exactly one Borel measure $|\omega|$ on $M$ such that for each chart $x \colon U \to \mathbb{R}^n$ with $\omega = h \, dx^1 \wedge \dots \wedge dx^n$ and each Borel set $A \subseteq U$

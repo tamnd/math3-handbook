@@ -107,6 +107,6 @@ You can read the book in order. The paths below are shorter. Each path holds eve
 - The milestone: Sections 1.1 to 1.6, 2.1 to 2.6, 2.8, 3.1, 3.2, 4.1 to 4.8 and 5.1 to 5.4. Then come Sections 6.1 to 6.7, 7.2 to 7.7, 8.2, 8.3, 8.5 and 8.6. The last part is Sections 9.1, 9.2, 9.6, 10.1 to 10.3, 10.5, 10.8 and 11.1 to 11.4.
 - The path to T9 Sieve Methods: the path of the milestone, with Sections 1.7, 1.8, 10.4, 10.6, 10.7 and 11.5 to 11.8.
 - The path to T7 Modular Forms: Sections 1.1 to 1.6, 2.1 to 2.5, 4.1 to 4.7, 7.2, 9.1, 9.2 and 9.8.
-- The path to T18 The Riemann Zeta Function: Sections 1.1 to 1.7, 2.1 to 2.8, 3.1, 3.2, 4.1 to 4.8 and 5.1 to 5.4. Then come Sections 6.1 to 6.8, 7.2 to 7.8, 9.1, 9.2, 9.4 and 9.5. The last part is Sections 10.1 to 10.3, 10.6, 12.1 and 12.3 to 12.6.
+- The path to T18 The Riemann Zeta Function: Sections 1.1 to 1.8, 2.1 to 2.8, 3.1 to 3.4, 3.6, 3.8, 4.1 to 4.8 and 5.1 to 5.4. Then come Sections 6.1 to 6.8, 7.2 to 7.8, 9.1, 9.2, 9.4 and 9.5. The last part is Sections 10.1 to 10.3, 10.6 and 12.1 to 12.6.
 - The path to T19 The Circle Method: the path of the milestone up to Section 8.6, and Sections 9.1 to 9.3, 9.6 and 9.7.
 - A course of one semester: Chapters 1 to 3, and Sections 4.1 to 4.8, 5.1 to 5.6, 6.1 to 6.4 and 7.1 to 7.6. It ends with the prime number theorem with an error term.

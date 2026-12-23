@@ -6,7 +6,7 @@ A compact group has a Haar measure of total mass $1$, and it is invariant from b
 
 Let $V$ be a real or complex vector space of finite dimension, and let $\rho \colon G \to GL(V)$ be a continuous homomorphism. By @thm:gexp-continuous-smooth it is smooth. We call it a representation of $G$ on $V$. A subspace $W$ is invariant if $\rho(g)W \subseteq W$ for all $g \in G$. The integral of a continuous function with values in $V$ is taken in each coordinate. In the complex case a scalar product is Hermitian.
 
-::: theorem thm:lhaa-averaging (The invariant scalar product)
+::: theorem thm:lhaa-averaging (The invariant scalar product) {lean="none: the proof is long and is left to a later pass"}
 Let $\rho$ be a representation of a compact Lie group $G$ on $V$. Then there is a [[inner-product|scalar product]] on $V$ with
 $$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{for all } g \in G , \; v, w \in V . $$
 :::
@@ -17,7 +17,7 @@ $$ \langle v, w \rangle = \int_G \big( \rho(x)v, \rho(x)w \big) \, dx . $$ {#eq:
 The integrand is continuous on the compact set $G$. The integral is linear in the same places as $(\ ,\ )$, and for $v \ne 0$ the integrand of $\langle v, v \rangle$ is positive everywhere, so $\langle v, v \rangle > 0$. If we replace $v, w$ by $\rho(g)v, \rho(g)w$, then $\rho(x)$ becomes $\rho(xg)$. The integral stays the same, because $\mu_G$ is right-invariant.
 :::
 
-::: corollary cor:lhaa-complete-reducibility (Complete reducibility)
+::: corollary cor:lhaa-complete-reducibility (Complete reducibility) {lean="none: the proof needs the invariant scalar product, which this library has not stated yet"}
 Let $\rho$ be a representation of a compact Lie group on $V$. Each invariant subspace $W$ has an invariant complement. So $V$ is a direct sum of invariant subspaces that are irreducible, which means that they are not $0$ and contain no invariant subspace except $0$ and themselves.
 :::
 
@@ -27,7 +27,7 @@ Let $W^\perp$ be the orthogonal complement for an invariant scalar product. If $
 
 For the group $\mathbb{R}$, which is not compact, this is false. In the representation $t \mapsto \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$ the line $\mathbb{R}\mathbf{e}_1$ is invariant, and it has no invariant complement.
 
-::: proposition prop:lhaa-orthogonal (Compact groups of matrices)
+::: proposition prop:lhaa-orthogonal (Compact groups of matrices) {lean="none: the proof needs the invariant scalar product, which this library has not stated yet"}
 Let $K$ be a compact subgroup of $GL(n, \mathbb{R})$. Then there is an $A \in GL(n, \mathbb{R})$ with $AKA^{-1} \subseteq O(n)$. A compact subgroup of $GL(n, \mathbb{C})$ is conjugate to a subgroup of $U(n)$.
 :::
 
@@ -59,7 +59,7 @@ $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{for all }
 
 Such a scalar product is called invariant, as in @def:kill-invariant. The condition says that each $\operatorname{ad} X$ is skew-symmetric.
 
-::: theorem thm:lhaa-compact-algebra (Compact Lie algebras)
+::: theorem thm:lhaa-compact-algebra (Compact Lie algebras) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $\mathfrak{g}$ be a real Lie algebra of finite dimension. The following are equivalent:
 
 1. $\mathfrak{g}$ is a compact Lie algebra.

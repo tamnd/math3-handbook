@@ -4005,3 +4005,129 @@
     vi: []
   home: P8/05-entropy-method/08-lsi-transport
   prerequisites: [coupling, relative-entropy]
+- id: loewner-order
+  term:
+    en: Loewner order
+    vi: thứ tự Loewner
+  forms:
+    en: []
+    vi: []
+  home: P8/07-matrix-concentration/02-mci-order
+  prerequisites: [positive-semidefinite, partial-order]
+- id: operator-monotone-function
+  term:
+    en: operator monotone function
+    vi: hàm đơn điệu toán tử
+  forms:
+    en: [operator monotone functions, operator monotone]
+    vi: []
+  home: P8/07-matrix-concentration/02-mci-order
+  prerequisites: [loewner-order]
+- id: golden-thompson-inequality
+  term:
+    en: Golden-Thompson inequality
+    vi: bất đẳng thức Golden-Thompson
+  forms:
+    en: []
+    vi: []
+  home: P8/07-matrix-concentration/03-mci-golden-thompson
+  prerequisites: [matrix-exponential, trace]
+- id: lieb-concavity-theorem
+  term:
+    en: Lieb's concavity theorem
+    vi: định lý Lieb về tính lõm
+  forms:
+    en: [Lieb's theorem]
+    vi: [định lý Lieb]
+  home: P8/07-matrix-concentration/05-mci-lieb
+  prerequisites: [concave-function, matrix-exponential, positive-definite, trace]
+- id: matrix-bernstein-inequality
+  term:
+    en: matrix Bernstein inequality
+    vi: bất đẳng thức Bernstein cho ma trận
+  forms:
+    en: []
+    vi: [bất đẳng thức Bernstein ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, spectral-norm]
+- id: matrix-khinchin-inequality
+  term:
+    en: matrix Khinchin inequality
+    vi: bất đẳng thức Khinchin cho ma trận
+  forms:
+    en: [matrix Khintchine inequality]
+    vi: [bất đẳng thức Khinchin ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, spectral-norm]
+- id: matrix-chernoff-inequality
+  term:
+    en: matrix Chernoff inequality
+    vi: bất đẳng thức Chernoff cho ma trận
+  forms:
+    en: []
+    vi: [bất đẳng thức Chernoff ma trận]
+  home: P8/07-matrix-concentration/06-mci-bernstein
+  prerequisites: [lieb-concavity-theorem, loewner-order, positive-semidefinite]
+- id: effective-rank
+  term:
+    en: effective rank
+    vi: hạng hữu hiệu
+  forms:
+    en: [effective ranks, intrinsic dimension of a matrix]
+    vi: []
+  home: P8/07-matrix-concentration/07-mci-logarithm
+  prerequisites: [positive-semidefinite, trace, spectral-norm]
+- id: covering-number
+  term:
+    en: covering number
+    vi: số phủ
+  forms:
+    en: [covering numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [epsilon-net, metric-space]
+- id: packing-number
+  term:
+    en: packing number
+    vi: số xếp
+  forms:
+    en: [packing numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [metric-space]
+- id: decoupling
+  term:
+    en: decoupling
+    vi: phép tách rời
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [conditional-expectation, convex-function]
+- id: hanson-wright-inequality
+  term:
+    en: Hanson-Wright inequality
+    vi: bất đẳng thức Hanson-Wright
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [decoupling, sub-gaussian-norm, frobenius-norm, operator-norm]
+- id: davis-kahan-theorem
+  term:
+    en: Davis-Kahan theorem
+    vi: định lý Davis-Kahan
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [eigenvector, operator-norm]
+- id: stochastic-block-model
+  term:
+    en: stochastic block model
+    vi: mô hình khối ngẫu nhiên
+  forms:
+    en: [block model]
+    vi: [mô hình khối]
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [independent-random-variables]

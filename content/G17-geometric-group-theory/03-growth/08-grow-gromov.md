@@ -8,7 +8,7 @@ Now we join the parts. The theorem has a direction that we know, and one that ta
 A finitely generated group has polynomial growth exactly if it is virtually nilpotent.
 :::
 
-This is **Gromov's polynomial growth theorem** [@gromov1981b]. The proof below follows Kleiner [@kleiner2010]. The elementary argument for the matrices in Section 3.7 follows Shalom and Tao [@shalomtao2010]. It has three steps, and @fig:grow-steps shows them.
+This is **Gromov's polynomial growth theorem** [@gromov1981b]. The proof below follows Kleiner [@kleiner2010]. The elementary argument for the matrices in Section 3.7 follows Shalom and Tao [@shalomtao2010]. The proof has three steps, and @fig:grow-steps shows them.
 
 1. The group acts by orthogonal maps on a space $V$ of finite dimension that is not $0$. Its elements are the harmonic Lipschitz functions, up to constants.
 2. A subgroup of finite index maps onto $\mathbb{Z}$.

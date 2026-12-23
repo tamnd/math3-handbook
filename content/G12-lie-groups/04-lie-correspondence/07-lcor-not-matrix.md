@@ -10,7 +10,7 @@ By the polar decomposition (@thm:gsub-polar) each $g \in SL(2, \mathbb{R})$ is $
 (a) $SL(2, \mathbb{R})$ as an open solid torus. The middle circle is the group of the rotations. (b) A part of the universal covering group, as an infinite solid cylinder. The marked points on the axis lie over $I$. They are the kernel of the covering, and one turn around the torus goes up by one step.
 :::
 
-::: theorem thm:lcor-not-matrix (The universal covering group of $SL(2, \mathbb{R})$ is not a matrix group)
+::: theorem thm:lcor-not-matrix (The universal covering group of $SL(2, \mathbb{R})$ is not a matrix group) {lean="none: the statement uses the universal covering group, which Mathlib does not have"}
 Let $p \colon \widetilde G \to SL(2, \mathbb{R})$ be the universal covering, and let $F \colon \widetilde G \to GL(n, \mathbb{C})$ be a continuous homomorphism, for any $n \ge 1$. Then $F$ is trivial on $\ker p \cong \mathbb{Z}$. So $F$ is not one to one, and $\widetilde G$ is not isomorphic, as a Lie group, to a Lie subgroup of $GL(n, \mathbb{C})$ for any $n$.
 :::
 

@@ -16,7 +16,7 @@ Let $T$ be a maximal torus of a compact connected Lie group $G$. The **root datu
 
 An isomorphism from $(X, \Phi, X^\vee, \Phi^\vee)$ to $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ is an isomorphism of groups $f \colon X^\vee \to X_1^\vee$ with the following property. Let $f_* \colon X \to X_1$ be the map with $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Then $f_*\Phi = \Phi_1$, and $f(\alpha^\vee) = (f_*\alpha)^\vee$ for all $\alpha \in \Phi$.
 
-::: proposition prop:ccls-datum-of-group (The datum of a group)
+::: proposition prop:ccls-datum-of-group (The datum of a group) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $G$ and $G_1$ be compact connected Lie groups with maximal tori $T$ and $T_1$.
 
 1. $(X^*(T), \Phi, X_*(T), \Phi^\vee)$ is a root datum.
@@ -31,7 +31,7 @@ Let $G$ and $G_1$ be compact connected Lie groups with maximal tori $T$ and $T_1
 
 We need one fact about abstract root data.
 
-::: lemma lem:ccls-datum-space (Roots in a root datum)
+::: lemma lem:ccls-datum-space (Roots in a root datum) {lean="none: the proof is long and is left to a later pass"}
 Let $(X, \Phi, X^\vee, \Phi^\vee)$ be a root datum with $\Phi \ne \emptyset$. Then $\Phi$ is a root system in its real span $E$, and $\langle\beta, \alpha^\vee\rangle$ are its integers. The space $V = X^\vee \otimes \mathbb{R}$ is the direct sum of $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ for all } \alpha \in \Phi\}$ and of the span $V_1$ of $\Phi^\vee$.
 :::
 
@@ -69,7 +69,7 @@ So the datum of $Sp(n)$ is the dual of the datum of $SO(2n + 1)$. The data of $U
 Root data in the plane, with all lattice points of $\mathbb{Z}^2$. Left: roots and coroots of $SO(5)$. Right: roots and coroots of $Sp(2)$. The roots of one group are the coroots of the other one.
 :::
 
-::: proposition prop:ccls-dual-invariants (Duality exchanges center and fundamental group)
+::: proposition prop:ccls-dual-invariants (Duality exchanges center and fundamental group) {lean="none: the proof needs the center and the fundamental group from the roots, which this library has not stated yet"}
 Let $G$ and $G^\vee$ be compact connected Lie groups whose root data are dual to each other. Then $Z(G^\vee) \cong \operatorname{Hom}(\pi_1(G), U(1))$ and $Z(G) \cong \operatorname{Hom}(\pi_1(G^\vee), U(1))$. So $G$ is simply connected exactly if $G^\vee$ has a trivial center.
 :::
 

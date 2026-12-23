@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A6-modules/03-projective-modules/07-proj-resolutions.md
-source_hash: "b29a4651"
+source_hash: "461eac02"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Các phép thử giải $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \m
 
 Trên $R = k[x, y]$, môđun $k = R/(x, y)$, trên đó $x$ và $y$ tác động bằng $0$, cần một giải thức dài hơn.
 
-::: theorem thm:proj-koszul (Giải thức Koszul)
+::: theorem thm:proj-koszul (Giải thức Koszul) {lean="none: tính khớp của phức Koszul cần phức đó và một lập luận đồng luân dài, mà Lean chưa có"}
 Cho $R = k[x, y]$ với $k$ là một trường, và cho $\varepsilon: R \to k$ biến mỗi đa thức thành hạng tử tự do của nó. Dãy
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 là khớp. Vậy nó là một giải thức tự do của $k$ có độ dài $2$.
@@ -78,7 +78,7 @@ Giải thức @eq:proj-koszul là trường hợp $n = 2$ của một phép dự
 $$ d(e_{i_1} \wedge \cdots \wedge e_{i_p}) = \sum_{j = 1}^{p} (-1)^{j + 1} x_{i_j} \, e_{i_1} \wedge \cdots \wedge \widehat{e_{i_j}} \wedge \cdots \wedge e_{i_p} , $$
 trong đó dấu mũ đánh dấu nhân tử bị bỏ đi. Với $n = 2$, nó biến $e_1 \wedge e_2$ thành $x_1e_2 - x_2e_1$ và $e_i$ thành $x_i$, đó chính là @eq:proj-koszul. Với $R = k[x_1, \dots, x_n]$, phức Koszul của $x_1, \dots, x_n$ là một giải thức tự do của $k$ có độ dài $n$. Hilbert đã chứng minh rằng không môđun nào cần nhiều hơn thế [@hilbert1890].
 
-::: theorem thm:proj-syzygy (Định lý syzygy của Hilbert)
+::: theorem thm:proj-syzygy (Định lý syzygy của Hilbert) {lean="none: định lý syzygy của Hilbert không có trong Mathlib"}
 Cho $k$ là một trường. Mọi môđun hữu hạn sinh trên $k[x_1, \dots, x_n]$ đều có một giải thức tự do có độ dài nhiều nhất là $n$ gồm các môđun tự do hữu hạn sinh.
 :::
 
@@ -86,7 +86,7 @@ Ta phát biểu định lý mà không chứng minh; A10 chứng minh nó.
 
 ## Một giải thức không bao giờ dừng
 
-::: proposition prop:proj-periodic (Một giải thức tuần hoàn)
+::: proposition prop:proj-periodic (Một giải thức tuần hoàn) {lean="none: giải thức tuần hoàn cần một phức vô hạn và một chứng minh rằng nó khớp, mà Lean chưa có"}
 Cho $k$ là một trường, $R = k[x]/(x^2)$, và $\varepsilon: R \to k$, $a + bx \mapsto a$.
 
 1. Dãy $\cdots \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{x} R \xrightarrow{\varepsilon} k \to 0$, trong đó mọi ánh xạ sau $\varepsilon$ đều là phép nhân với $x$, là một giải thức tự do của $k$.

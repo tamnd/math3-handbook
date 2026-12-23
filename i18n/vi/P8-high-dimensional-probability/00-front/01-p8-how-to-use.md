@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/P8-high-dimensional-probability/00-front/01-p8-how-to-use.md
-source_hash: "51fab5b9"
+source_hash: "ee441a95"
 translator: agent
 reviewed_by: ""
 ---
@@ -119,7 +119,7 @@ Phần V, các Chương 11 và 12, có các ứng dụng và cột mốc. Chươ
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:p8-chapter-graph kiểm tra điều này cho từng mục.
 
-- Cột mốc: các Mục 1.1 đến 1.4 và 1.8, 3.1 đến 3.3, 6.1 và 6.2, 8.1 đến 8.4 và 8.7. Sau đó hãy đọc các Mục 10.1 đến 10.3 và 10.8, và 12.1 đến 12.5.
+- Cột mốc: các Mục 1.1 đến 1.4 và 1.8, 3.1 đến 3.3, 6.2, 8.1 đến 8.4 và 8.7. Sau đó hãy đọc các Mục 10.1 đến 10.3 và 10.8, và 12.1 đến 12.5.
 - Lộ trình tới C12 Toán học của học máy: Chương 1, và các Mục 2.1 đến 2.4, 3.1 đến 3.4, 5.1 đến 5.6 và 6.1 đến 6.3. Sau đó hãy đọc Chương 9 và các Mục 10.1 đến 10.7.
 - Lộ trình tới P9 Ma trận ngẫu nhiên: các Chương 1 đến 3, các Mục 5.1 đến 5.6, các Chương 6 và 7, và các Mục 8.1 đến 8.6.
 - Lộ trình tới P15 Thống kê nhiều chiều: các Chương 1 đến 3, các Mục 5.1 đến 5.6, các Chương 6 đến 8, và Chương 11.

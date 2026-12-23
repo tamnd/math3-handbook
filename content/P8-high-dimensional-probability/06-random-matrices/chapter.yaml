@@ -1,0 +1,5 @@
+title: Random matrices and epsilon-nets
+budget: 27
+concepts: [covering-number, packing-number, decoupling, hanson-wright-inequality, davis-kahan-theorem, stochastic-block-model]
+figures: [p8-rmn-opening, p8-rmn-net, p8-rmn-volume, p8-rmn-net-norm, p8-rmn-ellipse, p8-rmn-chaos, p8-rmn-network, p8-rmn-angle, p8-rmn-smallest]
+sources: [vershynin2018, rudelsonvershynin2013, davidsonszarek2001, gilbert1952, hansonwright1971, daviskahan1970, holland1983, edelman1988, rudelsonvershynin2008b, tikhomirov2020, komlos1967, sankar2006, mathlib2026]

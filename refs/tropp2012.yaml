@@ -1,0 +1,12 @@
+key: tropp2012
+type: article
+authors: [Joel A. Tropp]
+title: User-friendly tail bounds for sums of random matrices
+journal: Foundations of Computational Mathematics
+volume: 12
+number: 4
+year: 2012
+pages: 389-434
+doi: 10.1007/s10208-011-9099-z
+open: false
+note: Source of the master inequality from Lieb's theorem and of the matrix inequalities of Bernstein and Chernoff in the form used here.
