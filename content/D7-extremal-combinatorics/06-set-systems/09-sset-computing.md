@@ -66,7 +66,7 @@ if t := s&^Of(j) | Of(i); s&Of(j) != 0 && s&Of(i) == 0 && !in[t] {
 ```
 
 ::: pitfall pit:sset-shift-code (Test against the old family)
-The table `in` must hold the family before the shift, and it must not change during the loop. For @def:sset-shift this choice makes no difference to the result, because two members never move to the same set. But for a loop over several pairs $(i, j)$ the table must be made again after each shift. With an old table two members can become equal, and the family loses a set.
+The table `in` holds the family before the shift. You may also change it during the loop over the members. For one shift this makes no difference, because two members never move to the same set. But for a loop over several pairs $(i, j)$ the table must be made again after each shift. With an old table two members can become equal, and the family loses a set.
 :::
 
 The induction of @thm:sset-symmetric-chains is a loop over the elements. For $n = 12$ it makes the 924 chains of the 4096 subsets.

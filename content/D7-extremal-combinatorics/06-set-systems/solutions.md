@@ -146,7 +146,7 @@ Here we used $M_i \le M_k$ for $i > k$ and $M_i \ge M_k$ for $i \le k$. The unio
 :::
 
 ::: solution exr:sset-lovasz-steps
-1. We use induction on $j$. For $j = 1$ this is @cor:sset-lovasz-form. Let $j \ge 2$ and $r = k - j + 1 \ge 1$. By induction $\lvert \partial^{j-1} \mathcal{F} \rvert \ge \binom{x}{r}$, and this family has $\binom{y}{r}$ members for some $y \ge x \geq r$. Its shadow is $\partial^j \mathcal{F}$, and it has at least $\binom{y}{r-1} \ge \binom{x}{r-1} = \binom{x}{k-j}$ members.
+1. We use induction on $j$. For $j = 1$ this is @cor:sset-lovasz-form. Let $j \ge 2$ and $r = k - j + 1 \ge 1$. By induction $\lvert \partial^{j-1} \mathcal{F} \rvert \ge \binom{x}{r}$, and this family has $\binom{y}{r}$ members for some $y \ge x \ge r$. Its shadow is $\partial^j \mathcal{F}$, and it has at least $\binom{y}{r-1} \ge \binom{x}{r-1} = \binom{x}{k-j}$ members.
 2. For $r = 2$ there is nothing to show. Let $r \ge 3$, and suppose that there are more than $\binom{x}{r}$ complete subgraphs with $r$ vertices. Since $x \ge r$, their number is $\binom{y}{r}$ with $y > x$. By Part 1 with $j = r - 2$, at least $\binom{y}{2} > \binom{x}{2}$ pairs lie in one of them. All these pairs are edges, a contradiction.
 3. $\binom{x}{2} = 100$ gives $x = \frac{1}{2}(1 + \sqrt{801}) \approx 14.651$, and $\binom{x}{3} \approx 421.7$. So there are at most 421 triangles. For the exact bound, 100 edges are $\binom{14}{2} + \binom{9}{1}$. The number $m = \binom{14}{3} + \binom{9}{2} = 364 + 36 = 400$ has $\partial_3(m) = 91 + 9 = 100$. The next number is $401 = \binom{14}{3} + \binom{9}{2} + \binom{1}{1}$, and $\partial_3(401) = 101$. So a graph with 100 edges has at most 400 triangles.
 :::

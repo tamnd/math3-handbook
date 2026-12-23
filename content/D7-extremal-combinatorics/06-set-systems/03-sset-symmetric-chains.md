@@ -2,7 +2,7 @@
 title: Symmetric chains
 ---
 
-A set in the middle level has more information than a number. In this section we place all $2^n$ subsets into as many chains as the middle level has members. This proves Sperner's bound again, since a Sperner family takes at most one set from each chain. It also gives more: the chains can be replaced by other classes of sets, and then the same count solves a problem on sums of vectors.
+Sperner's bound is the size of the middle level. In this section we place all $2^n$ subsets into as many chains as the middle level has members. This proves Sperner's bound again, since a Sperner family takes at most one set from each chain. It also gives more: the chains can be replaced by other classes of sets, and then the same count solves a problem on sums of vectors.
 
 ::: definition def:sset-symmetric-chain (Symmetric chain)
 Let $n \ge 0$ and $0 \le r \le n/2$. A *symmetric chain* in $\mathcal{P}([n])$ is a sequence of sets $A_r \subset A_{r+1} \subset \dots \subset A_{n-r}$ with $\lvert A_i \rvert = i$ for each $i$. A **symmetric chain decomposition** of $\mathcal{P}([n])$ is a partition of $\mathcal{P}([n])$ into symmetric chains.
