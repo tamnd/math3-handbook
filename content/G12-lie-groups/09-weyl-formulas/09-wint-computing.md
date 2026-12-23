@@ -110,7 +110,7 @@ Step 2 ends, because each $s_i$ makes $x$ larger in the order, and the orbit is 
 
 ## Patterns and averages
 
-The file `unitary.go` lists the patterns with a given top row. For all $73$ partitions $\lambda$ of numbers up to $6$ into at most $n$ parts, with $n = 2, 3, 4$, they give the same multiplicities as @alg:wint-character. The function `Moment` computes $M_k(n)$ from @eq:wint-paths, and its values fill the table of Section 9.1. The test also counts the permutations of $k$ things that have no increasing subsequence longer than $n$. The two tables agree, and Exercise 15 says why.
+The file `unitary.go` lists the patterns with a given top row. For all $66$ partitions $\lambda$ of numbers up to $6$ into at most $n$ parts, with $n = 2, 3, 4$, they give the same multiplicities as @alg:wint-character. The function `Moment` computes $M_k(n)$ from @eq:wint-paths, and its values fill the table of Section 9.1. The test also counts the permutations of $k$ things that have no increasing subsequence longer than $n$. The two tables agree, and Exercise 15 says why.
 
 ::: check chk:wint-computing
 1. Do @alg:wint-character by hand for $SU(2)$ and $\lambda = m\frac\alpha2$.

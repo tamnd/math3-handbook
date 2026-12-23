@@ -61,12 +61,12 @@ So the dimension of $V(\lambda)$ is the number of the patterns with the top row 
 $$ \mu_k = |r_k| - |r_{k-1}| , \qquad |r_0| = 0 . $$ {#eq:wint-pattern-weight}
 So the multiplicity of $\mu$ is the number of the patterns with this weight. The $V(\mu)$ in @thm:wint-branching are pairwise different. So the chain $U(1) \subset \dots \subset U(n)$ determines the lines, and $V(\lambda)$ has an orthogonal basis with one vector for each pattern, unique up to factors.
 
-::: figure fig:wint-pattern {fig=g12-wint-pattern width=1.0}
-The eight patterns with the top row $(2, 1, 0)$, in four groups by the second row. The groups are the parts of $V(2, 1, 0)$ under $U(2)$, and they have the dimensions $2$, $3$, $1$ and $2$. Below each pattern stands its weight. The weight $(1, 1, 1)$ occurs twice.
-:::
-
 ::: example ex:wint-patterns (The representation of dimension 8)
 For $\lambda = (2, 1, 0)$ the second row $(p, q)$ satisfies $2 \ge p \ge 1 \ge q \ge 0$. This gives $V(2, 1)$, $V(2, 0)$, $V(1, 1)$ and $V(1, 0)$, and $8 = 2 + 3 + 1 + 2$ (@fig:wint-pattern). On $SU(3)$ the weight $(1, 1, 1)$ is $0$, so this is the representation of dimension $8$ of @ex:wint-characters.
+:::
+
+::: figure fig:wint-pattern {fig=g12-wint-pattern width=1.0}
+The eight patterns with the top row $(2, 1, 0)$, in four groups by the second row. The groups are the parts of $V(2, 1, 0)$ under $U(2)$, and they have the dimensions $2$, $3$, $1$ and $2$. Below each pattern stands its weight. The weight $(1, 1, 1)$ occurs twice.
 :::
 
 ## The parts of the tensor powers
