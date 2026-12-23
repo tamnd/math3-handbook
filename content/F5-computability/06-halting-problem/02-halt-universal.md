@@ -10,12 +10,18 @@ $$ \Phi_k(e, x_1, \dots, x_k) \simeq \varphi^{(k)}_e(x_1, \dots, x_k). $$
 A program that computes $\Phi_k$ is a *universal program*. We write $\Phi$ for $\Phi_1$.
 :::
 
+::: lean def:halt-universal
+:::
+
 ::: theorem thm:halt-universal (The universal function is computable)
 For each $k \ge 1$ the universal function $\Phi_k$ is computable. So there is one program $U_k$ that, given $e$ and $x \in \mathbb{N}^k$, halts exactly when $P_e$ halts on $x$, and then with the same output.
 :::
 
 ::: proof
 By @thm:murec-normal-form, $\Phi_k(e, x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$, with $T_k$ and $U$ primitive recursive; this output function $U$ is not the program $U_k$. The right side is built by composition and one minimization from primitive recursive functions of $(e, x)$, so it is a partial recursive function of $k + 1$ arguments (@def:murec-partial-recursive). By @thm:murec-recursive-computable it is computable.
+:::
+
+::: lean thm:halt-universal
 :::
 
 A universal program can also carry out one instruction after another, as a computer does.

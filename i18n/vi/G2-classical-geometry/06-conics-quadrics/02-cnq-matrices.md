@@ -1,7 +1,7 @@
 ---
 title: Cônic như các phương trình bậc hai
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "2208f922"
+source_hash: "890ac6fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Thêm một tọa độ thứ ba bằng $1$ vào điểm $x$, và viết $\hat x
 ::: definition def:cnq-conic-matrix (Ma trận của một cônic)
 **Ma trận của cônic** $q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c$ là ma trận đối xứng $3 \times 3$
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} = \begin{pmatrix} a_{11} & a_{12} & b_1 \\ a_{12} & a_{22} & b_2 \\ b_1 & b_2 & c \end{pmatrix} . $$
+:::
+
+::: lean def:cnq-conic-matrix
 :::
 
 Nhân ra để kiểm tra rằng $q(x) = \hat x^{\mathsf T} \hat A \hat x$. Vậy $q$ là thu hẹp của dạng toàn phương của $\hat A$ trên $\mathbb{R}^3$ vào mặt phẳng $x_3 = 1$. Chương 9 dùng toàn bộ dạng đó, và được các cônic xạ ảnh của @def:pmap-projective-conic.
@@ -43,6 +46,9 @@ Một phép tịnh tiến $x = x' + t$ đổi phần tuyến tính thành $A t +
 
 ::: definition def:cnq-degenerate (Cônic suy biến)
 Một cônic $q$ là một **cônic suy biến** nếu $q = \ell_1 \ell_2$ với hai đa thức $\ell_1$, $\ell_2$ bậc $1$ có hệ số phức. Trái lại $q$ là không suy biến.
+:::
+
+::: lean def:cnq-degenerate
 :::
 
 Các cônic suy biến gồm hai đường thẳng cắt nhau $x^2 - y^2 = (x - y)(x + y)$, hai đường thẳng song song $x^2 - 1$ và đường thẳng kép $x^2$. Chúng cũng gồm $x^2 + y^2 = (x + iy)(x - iy)$, với một điểm thực duy nhất $0$, và $x^2 + 1 = (x + i)(x - i)$, không có điểm thực nào.

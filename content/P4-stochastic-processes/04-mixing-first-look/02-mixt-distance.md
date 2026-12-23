@@ -32,6 +32,9 @@ This also holds for $\delta = 0$. With $\mu = P^s(x, \cdot)$ and $\nu = P^s(y, \
 3. Take $\mu = P^s(x, \cdot)$ and $\nu = \pi$ in @eq:mixt-contraction. Since $\pi P^t = \pi$, this gives $d(s + t) \le d(s) \, \bar d(t)$. The case of one step with $\bar d(1) \le 1$ is the first claim.
 :::
 
+::: lean prop:mixt-submultiplicative
+:::
+
 Part 2 is the reason why one number describes the speed of a chain. If $\bar d(s) \le e^{-1}$ for some $s$, then $\bar d(ks) \le e^{-k}$ for each $k$. So after the time $s$ the distance falls at least by the factor $e$ in each period of $s$ steps.
 
 ## The mixing time
@@ -39,6 +42,9 @@ Part 2 is the reason why one number describes the speed of a chain. If $\bar d(s
 ::: definition def:mixt-mixing-time (Mixing time)
 Let $0 < \varepsilon < 1$. The **mixing time** of the chain at the level $\varepsilon$ is
 $$ t_{\mathrm{mix}}(\varepsilon) = \min \{ t \ge 0 : d(t) \le \varepsilon \} . $$
+:::
+
+::: lean def:mixt-mixing-time
 :::
 
 For an aperiodic chain the convergence theorem gives $d(t) \to 0$, so $t_{\mathrm{mix}}(\varepsilon)$ is finite. As $d$ does not increase, $d(t) \le \varepsilon$ for all $t \ge t_{\mathrm{mix}}(\varepsilon)$. The usual level is $\varepsilon = \frac14$. The choice matters little, because any level below $\frac12$ controls all the others:
@@ -107,12 +113,18 @@ func MixingTime(d []float64, eps float64) int {
 ```
 :::
 
+::: lean alg:mixt-tv
+:::
+
 ## Lazy chains
 
 The walk on the cycle that always moves never comes close to the uniform law if the number $n$ of states is even. At even times it is on the even states, so $d(t) \ge \frac12$ for each $t$. This is the periodicity of Chapter 2, and it has a simple cure.
 
 ::: definition def:mixt-lazy (Lazy chain)
 A chain is a **lazy chain** if $P(x, x) \ge \frac12$ for each state $x$. The lazy version of a transition matrix $P$ is $\frac12 (P + I)$.
+:::
+
+::: lean def:mixt-lazy
 :::
 
 The lazy version throws a fair coin before each step and stays if it shows heads. P1 and @exr:cmc-lazy have shown that it is irreducible and aperiodic if $P$ is irreducible, and that it has the same stationary law. Conversely each lazy chain is the lazy version of the chain with the matrix $2P - I$, whose entries are nonnegative. The price is a factor of 2 in time, since the lazy version makes about $t/2$ moves in $t$ steps. In return it has no periodicity, and Section 4.6 shows a second gain, that its eigenvalues are not negative.

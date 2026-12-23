@@ -1,7 +1,7 @@
 ---
 title: Chọn một mô hình
 source: content/P2-statistics/10-least-squares-regression/08-ols-model-choice.md
-source_hash: "e8929512"
+source_hash: "683b0db7"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ $$ Y_i - \hat y_{(i)} = \frac{e_i}{1 - h_{ii}} , \qquad \operatorname{CV} = \fra
 
 ::: proof
 Công thức thứ nhất là phần thứ hai của @lem:ols-delete-one. Bình phương nó, cộng theo $i$ và chia cho $n$.
+:::
+
+::: lean thm:ols-loocv-shortcut
 :::
 
 Lối tắt cho thấy kiểm định chéo trừng phạt quá khớp như thế nào. Phần dư $e_i$ nhỏ với một điểm có giá trị mũ lớn, vì phép khớp đi theo điểm đó, và thừa số $\frac{1}{1 - h_{ii}}$ hóa giải điều này. Trong một đa thức bậc cao, các giá trị mũ ở hai đầu tiến gần 1; trong @fig:ols-overfit, giá trị mũ lớn nhất là $0.55$ ở bậc 3 và $0.999$ ở bậc 9.

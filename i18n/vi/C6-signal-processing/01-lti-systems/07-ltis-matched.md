@@ -1,7 +1,7 @@
 ---
 title: "Tìm một hình dạng đã biết trong nhiễu"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "ad93f298"
+source_hash: "15fb7a5d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một máy radar phát một tín hiệu ngắn rồi chờ sóng dội của n�
 Cho $x, y \in \ell^2$. **Tương quan chéo** của $x$ và $y$ là tín hiệu
 $$ r_{xy}[k] = \sum_{n \in \mathbb{Z}} x[n+k]\, \overline{y[n]} . $$ {#eq:ltis-correlation}
 **Tự tương quan** của $x$ là $r_x = r_{xx}$.
+:::
+
+::: lean def:ltis-correlation
 :::
 
 Tổng hội tụ tuyệt đối theo bất đẳng thức Cauchy-Schwarz, và $\lvert r_{xy}[k] \rvert \le \lVert x \rVert_2 \lVert y \rVert_2$. Viết theo tích trong, $r_{xy}[k] = \langle S^k y, x \rangle$: dời $y$ đi $k$ bước rồi so sánh nó với $x$.
@@ -30,6 +33,9 @@ Cho $x \in \ell^2$.
 (c) $\lvert r_x[k] \rvert \le r_x[0]$. Nếu $x \ne 0$ thì bất đẳng thức là ngặt với mọi $k \ne 0$.
 :::
 
+::: lean prop:ltis-autocorrelation
+:::
+
 @exr:ltis-autocorrelation yêu cầu chứng minh. Mệnh đề tương ứng trên đường thẳng là @prop:plch-autocorrelation. Theo (c), một tín hiệu khớp với chính nó nhất khi dời đi $0$ bước. Khớp hơn bao nhiêu thì tùy vào tín hiệu.
 
 ## Nhiễu trắng
@@ -37,6 +43,9 @@ Cho $x \in \ell^2$.
 ::: definition def:ltis-white-noise (Nhiễu trắng)
 **Nhiễu trắng** với phương sai $\sigma^2 > 0$ là một họ biến ngẫu nhiên $(w[n])_{n \in \mathbb{Z}}$, thực hoặc phức, với $\mathbb{E}\, \lvert w[n] \rvert^2 = \sigma^2$, $\mathbb{E}\, w[n] = 0$, và
 $$ \mathbb{E}\big[ w[n]\, \overline{w[k]} \big] = 0 \quad \text{với } n \ne k . $$ {#eq:ltis-white}
+:::
+
+::: lean def:ltis-white-noise
 :::
 
 Với các biến thực, @eq:ltis-white nói rằng $w[n]$ và $w[k]$ [[uncorrelated|không tương quan]] (@def:covariance). Các biến độc lập có trung bình $0$ và cùng phương sai là một ví dụ.

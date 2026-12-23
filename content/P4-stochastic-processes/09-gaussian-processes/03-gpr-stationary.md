@@ -8,8 +8,14 @@ In this section $T$ is $\mathbb{R}$, $[0, \infty)$ or $\mathbb{Z}$.
 A process $(X_t)_{t \in T}$ is a **stationary process** if for all $n$, all $t_1, \ldots, t_n \in T$ and all $h$ with $t_i + h \in T$ for each $i$, the vectors $(X_{t_1 + h}, \ldots, X_{t_n + h})$ and $(X_{t_1}, \ldots, X_{t_n})$ have the same law. It is also called strictly stationary.
 :::
 
+::: lean def:gpr-stationary
+:::
+
 ::: definition def:gpr-weakly-stationary (Weakly stationary process)
 A real process $(X_t)_{t \in T}$ is a **weakly stationary process** if $\mathbb{E}[X_t^2] < \infty$ for all $t$, the mean $\mathbb{E}[X_t]$ does not depend on $t$, and $\operatorname{Cov}(X_s, X_t) = r(t - s)$ for a function $r$ of the difference.
+:::
+
+::: lean def:gpr-weakly-stationary
 :::
 
 The function $r$ is also called the covariance of $X$. It is even, $r(0)$ is the variance of each $X_t$, and $|r(h)| \le r(0)$ by the Cauchy-Schwarz inequality.
@@ -22,6 +28,9 @@ The function $r$ is also called the covariance of $X$. It is even, $r(0)$ is the
 ::: proof
 1. The law of $X_t$ and the law of $(X_s, X_t)$ do not change under a common shift, so the mean is constant and the covariance depends only on $t - s$.
 2. The vectors $(X_{t_i + h})_i$ and $(X_{t_i})_i$ are Gaussian. They have the same mean vector, and the same covariance matrix with the entries $r(t_j - t_i)$. So they have the same law (@def:lind-gaussian-vector).
+:::
+
+::: lean prop:gpr-stationary
 :::
 
 Part 2 needs the Gaussian hypothesis. Let $X_t$, $t \in \mathbb{Z}$, be independent, with the law $\mathcal{N}(0, 1)$ for even $t$ and the values $\pm 1$ with probability $\frac12$ each for odd $t$. The mean is $0$ and $r(h) = \mathbf{1}\{h = 0\}$, but $X_0$ and $X_1$ have different laws.
@@ -51,6 +60,9 @@ For the uniqueness, each $\mu$ with @eq:gpr-spectral has the total mass $r(0)$, 
 
 ::: definition def:gpr-spectral-measure (Spectral measure)
 Let $X$ be a weakly stationary process on $\mathbb{R}$ with a continuous covariance $r$. The **spectral measure of a stationary process** $X$ of this kind is the measure $\mu$ of @thm:gpr-spectral. If it has a density $f$, then $f$ is the spectral density of $X$.
+:::
+
+::: lean def:gpr-spectral-measure
 :::
 
 ::: example ex:gpr-spectral-pairs (Three spectral measures)

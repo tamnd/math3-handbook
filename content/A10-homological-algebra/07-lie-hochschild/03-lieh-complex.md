@@ -8,7 +8,7 @@ Let $\mathfrak{g}$ be a Lie algebra of finite dimension $n$, and let $M$ be a $\
 $$ M^{\mathfrak{g}} = \{m \in M : xm = 0 \text{ for all } x \in \mathfrak{g}\} = \operatorname{Hom}_{U(\mathfrak{g})}(k, M) . $$ {#eq:lieh-invariants}
 The functor $M \mapsto M^{\mathfrak{g}}$ is left exact.
 
-::: definition def:lieh-cohomology (Lie algebra cohomology)
+::: definition def:lieh-cohomology (Lie algebra cohomology) {lean="none: Mathlib has the Chevalley Eilenberg cochains in low degrees, but not Lie algebra cohomology in all degrees as Ext"}
 The **Lie algebra cohomology** of $\mathfrak{g}$ with values in $M$ is $H^q(\mathfrak{g}, M) = \operatorname{Ext}^q_{U(\mathfrak{g})}(k, M)$ for $q \geq 0$, the right derived functors of the invariants.
 :::
 
@@ -20,7 +20,7 @@ The hat means that the factor is left out. If two neighbors $x_i$ and $x_{i+1}$ 
 The complex for a Lie algebra with the basis $x, y, z$. Each arrow takes one factor out of the exterior product and puts it into $U$. The dashed arrow is the correction by the bracket $[x, y] = z$. The other brackets are $0$.
 :::
 
-::: lemma lem:lieh-homotopy (Two operators)
+::: lemma lem:lieh-homotopy (Two operators) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 For $y \in \mathfrak{g}$ let $e_y(u \otimes \omega) = u \otimes y \wedge \omega$ and $L_y(u \otimes \omega) = uy \otimes \omega - u \otimes \operatorname{ad}_y\omega$, where $\operatorname{ad}_y(x_1 \wedge \dots \wedge x_q) = \sum_j x_1 \wedge \dots \wedge [y, x_j] \wedge \dots \wedge x_q$. Then
 $$ de_y + e_yd = L_y, \qquad dL_y = L_yd, \qquad d^2 = 0 . $$ {#eq:lieh-cartan}
 :::
@@ -37,7 +37,7 @@ $$ d^2e_y = d(L_y - e_yd) = L_yd - (L_y - e_yd)d = e_yd^2 , $$
 and $d^2 = 0$ follows by the same induction, since $d^2 = 0$ on $V_0$.
 :::
 
-::: theorem thm:lieh-resolution (Chevalley-Eilenberg resolution)
+::: theorem thm:lieh-resolution (Chevalley-Eilenberg resolution) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 The complex $0 \to V_n \xrightarrow{d} \cdots \xrightarrow{d} V_1 \xrightarrow{d} V_0 \xrightarrow{\varepsilon} k \to 0$ is exact. So $V$ is a resolution of $k$ by free $U(\mathfrak{g})$-modules of finite rank.
 :::
 
@@ -52,7 +52,7 @@ $$ \begin{aligned} (df)(x_1, \dots, x_{q+1}) = {} & \sum_{i} (-1)^{i+1} x_i f(\d
 This is the **Chevalley-Eilenberg complex** $C^\bullet(\mathfrak{g}, M)$, and its cohomology is $H^\bullet(\mathfrak{g}, M)$. As for groups, we use cochains without a sign. The map $f \mapsto \varepsilon_qf$ of @eq:exto-epsilon compares them with the cochains of Chapter 5. In low degrees, for $m \in M$ and maps $f$ of one and two variables:
 $$ \begin{aligned} (dm)(x) &= xm, \\ (df)(x, y) &= x f(y) - y f(x) - f([x, y]), \\ (df)(x, y, z) &= x f(y, z) - y f(x, z) + z f(x, y) \\ &\quad - f([x, y], z) + f([x, z], y) - f([y, z], x) . \end{aligned} $$ {#eq:lieh-low}
 
-::: corollary cor:lieh-vanishing (Vanishing above the dimension)
+::: corollary cor:lieh-vanishing (Vanishing above the dimension) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $H^q(\mathfrak{g}, M) = 0$ for $q > \dim \mathfrak{g}$. If $\dim M$ is finite, then $\dim C^q(\mathfrak{g}, M) = \binom{n}{q}\dim M$.
 :::
 

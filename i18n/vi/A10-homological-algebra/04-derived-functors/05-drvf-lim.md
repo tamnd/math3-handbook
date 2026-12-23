@@ -1,7 +1,7 @@
 ---
 title: "Hàm tử dẫn xuất của một giới hạn"
 source: content/A10-homological-algebra/04-derived-functors/05-drvf-lim.md
-source_hash: "e6718c86"
+source_hash: "e0a69857"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ là hạt nhân của đồng cấu
 $$ \Delta\colon \prod_n M_n \to \prod_n M_n, \qquad \Delta(x)_n = x_n - f_n(x_{n+1}) . $$ {#eq:drvf-delta-lim}
 Vậy $\lim$ là một hàm tử khớp trái. Nó không khớp. Nhóm $\mathbb{Z}$ đi toàn ánh lên mọi $\mathbb{Z}/p^n$. Là một ánh xạ từ tháp hằng $\mathbb{Z}$ đến tháp $\mathbb{Z}/p^n$, đây là một toàn cấu, nhưng trên các giới hạn nó là $\mathbb{Z} \to \mathbb{Z}_p$, trong đó $\mathbb{Z}_p = \lim \mathbb{Z}/p^n$ là vành các số nguyên $p$-adic. Nó không là toàn ánh, vì $\mathbb{Z}_p$ không đếm được: có $p$ cách nâng một phần tử của $\mathbb{Z}/p^n$ lên $\mathbb{Z}/p^{n+1}$.
 
-::: theorem thm:drvf-lim (Các hàm tử dẫn xuất của giới hạn của một tháp)
+::: theorem thm:drvf-lim (Các hàm tử dẫn xuất của giới hạn của một tháp) {lean="none: Mathlib không có các hàm tử dẫn xuất của giới hạn của một tháp"}
 Phạm trù các tháp $R$-môđun có đủ vật nội xạ. **Hàm tử dẫn xuất thứ nhất của giới hạn** là $R^1\lim M_n = \operatorname{coker} \Delta$, và $R^i\lim = 0$ với $i \geq 2$. Nếu mọi ánh xạ chuyển tiếp $f_n$ là toàn ánh, thì $R^1\lim M_n = 0$.
 :::
 
@@ -50,7 +50,7 @@ Các ảnh của các $M_k$ trong $M_n$ lập thành một dây chuyền giảm,
 Các ảnh của $M_k$ trong $M_0$ với hai tháp. Trái: các ánh xạ của $\cdots \to \mathbb{Z} \to \mathbb{Z}$ là phép nhân với $2$, và các ảnh $2^k\mathbb{Z}$ co lại mãi. Phải: các ánh xạ của $\cdots \to \mathbb{Z}/8 \to \mathbb{Z}/8$ là phép nhân với $2$. Các ảnh trở thành $0$ sau ba bước, và điều kiện Mittag-Leffler đúng.
 :::
 
-::: proposition prop:drvf-mittag-leffler (Mittag-Leffler)
+::: proposition prop:drvf-mittag-leffler (Mittag-Leffler) {lean="none: phát biểu dùng các hàm tử dẫn xuất của giới hạn của một tháp, mà Mathlib không có"}
 Nếu một tháp $M$ thỏa điều kiện Mittag-Leffler, thì $R^1\lim M_n = 0$.
 :::
 
@@ -67,7 +67,7 @@ Nếu hai nhóm con $L' \subseteq L$ của $\mathbb{Z}^r$ có cùng hạng, thì
 
 ## Tháp các phức
 
-::: theorem thm:drvf-milnor (Dãy khớp Milnor)
+::: theorem thm:drvf-milnor (Dãy khớp Milnor) {lean="none: phát biểu dùng các hàm tử dẫn xuất của giới hạn của một tháp, mà Mathlib không có"}
 Cho $\cdots \to C_2 \to C_1 \to C_0$ là một tháp các phức $R$-môđun có các ánh xạ chuyển tiếp là toàn ánh ở mỗi bậc. Với mỗi $i$ có một dãy khớp
 $$ 0 \to R^1\lim H^{i-1}(C_n) \to H^i(\lim C_n) \to \lim H^i(C_n) \to 0 . $$ {#eq:drvf-milnor}
 :::

@@ -12,7 +12,7 @@ For $n = 1$ this is $m \otimes a \mapsto ma - am$. So $HH_0(A) = A/[A, A]$, wher
 
 ## Polynomial rings
 
-::: theorem thm:lieh-polynomial (Polynomial rings)
+::: theorem thm:lieh-polynomial (Polynomial rings) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 Let $S = k[x_1, \dots, x_n]$. Then $HH_q(S)$ and $HH^q(S)$ are isomorphic to $S \otimes_k \Lambda^q(k^n)$ for all $q$. So they are free $S$-modules of rank $\binom{n}{q}$.
 :::
 
@@ -28,7 +28,7 @@ The Koszul resolution of $S = k[x_1, x_2]$ over $S \otimes_k S$, with $u_i = x_i
 
 The same is true when the zeros of the equations form a smooth variety. Let $A = k[x_1, \dots, x_n]/(f_1, \dots, f_c)$, and suppose that the minors of size $c$ of the matrix $(\partial f_i/\partial x_j)$ generate the ideal $A$. Let $\Omega^1_A$ be the $A$-module with the generators $dx_1, \dots, dx_n$ and the relations $\sum_j (\partial f_i/\partial x_j)\,dx_j = 0$. For $a \in A$ let $da = \sum_j (\partial a/\partial x_j)\,dx_j$.
 
-::: theorem thm:lieh-hkr (Hochschild, Kostant and Rosenberg)
+::: theorem thm:lieh-hkr (Hochschild, Kostant and Rosenberg) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 For $A$ as above the map
 $$ a_0\,da_1 \wedge \dots \wedge da_q \mapsto \sum_{\pi} \operatorname{sgn}(\pi)\, a_0 \otimes a_{\pi(1)} \otimes \dots \otimes a_{\pi(q)} , $$ {#eq:lieh-hkr}
 with the sum over all permutations $\pi$ of $1, \dots, q$, gives an isomorphism $\Lambda^q_A(\Omega^1_A) \to HH_q(A)$ for each $q \geq 0$.
@@ -40,7 +40,7 @@ We do not prove this theorem. The first proof is in [@hochschildkostantrosenberg
 
 The algebra $A = k[x]/(x^2)$ does not satisfy the condition on the derivatives, since $2x$ does not generate $A$.
 
-::: proposition prop:lieh-dual-numbers (Dual numbers)
+::: proposition prop:lieh-dual-numbers (Dual numbers) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 Let $A = k[x]/(x^2)$. If $2 \neq 0$ in $k$, then the dimensions of $HH^0(A), HH^1(A), HH^2(A), \dots$ are $2, 1, 1, 1, \dots$. If $2 = 0$ in $k$, then they are $2, 2, 2, 2, \dots$. The groups $HH_n(A)$ have the same dimensions.
 :::
 

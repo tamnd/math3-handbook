@@ -1,0 +1,11 @@
+key: thomason1987
+type: incollection
+authors: [Andrew Thomason]
+title: Pseudo-random graphs
+booktitle: North-Holland Mathematics Studies
+publisher: North-Holland
+year: 1987
+pages: 307-331
+doi: 10.1016/s0304-0208(08)73063-9
+open: false
+note: Defines a graph to be pseudo-random when the number of edges inside each set of vertices is close to the number in a random graph, with explicit errors.

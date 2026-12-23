@@ -1,7 +1,7 @@
 ---
 title: Các độ đo bất biến
 source: content/P4-stochastic-processes/02-countable-chains/04-cmc-invariant.md
-source_hash: "eb41eb68"
+source_hash: "d8b34b88"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trên một tập hữu hạn, một xích tối giản có một phân phối d
 Cho $P$ là một ma trận chuyển trên một tập đếm được $S$. Một **độ đo bất biến của xích** với ma trận $P$ là một hàm $\lambda : S \to [0, \infty)$, không đồng nhất bằng $0$, thỏa mãn
 $$ \sum_{x \in S} \lambda(x) \, P(x, y) = \lambda(y) \quad \text{với mỗi } y \in S . $$ {#eq:cmc-invariant}
 Viết theo dạng hàng, điều kiện này là $\lambda P = \lambda$.
+:::
+
+::: lean def:cmc-invariant-measure
 :::
 
 Tổng trong @eq:cmc-invariant có các số hạng trong $[0, \infty)$, nên nó có một giá trị trong $[0, \infty]$ với mỗi $\lambda$, và điều kiện đòi hỏi giá trị đó bằng $\lambda(y)$. Một độ đo bất biến với $\sum_x \lambda(x) = 1$ là một phân phối dừng (@def:stationary-distribution). Nếu $\sum_x \lambda(x)$ hữu hạn thì $\lambda / \sum_x \lambda(x)$ là một phân phối dừng. Nếu tổng này vô hạn thì không có bội nào của $\lambda$ là một phân phối. Quy nạp theo $n$ cho $\lambda P^n = \lambda$ với mỗi $n$.
@@ -86,6 +89,9 @@ Cho $0 < p < 1$ với $p \ne \frac12$, và cho $q = 1 - p$. Bước ngẫu nhiê
 
 ::: proof
 Viết $X_n = X_0 + \xi_1 + \cdots + \xi_n$ với các bước i.i.d. $\xi_k = \pm 1$ có kỳ vọng $p - q \ne 0$. Theo luật mạnh (@thm:slaw-kolmogorov), $X_n / n \to p - q$ hầu chắc chắn. Vậy $\lvert X_n \rvert \to \infty$, và bước ngẫu nhiên thăm $0$ hữu hạn lần. Theo @prop:markov-returns-geometric, trạng thái $0$ là tạm thời, và mọi trạng thái khác cũng vậy. Tại $y$, tổng trong @eq:cmc-invariant bằng $\lambda(y - 1) p + \lambda(y + 1) q$. Với $\lambda_1$, tổng này bằng $p + q = 1$. Với $\lambda_2$, nó bằng $(p/q)^{y} (q + p) = (p/q)^y$. Tỉ số $\lambda_2 / \lambda_1$ không phải là hằng số, vì $p \ne q$.
+:::
+
+::: lean prop:cmc-transient-invariant
 :::
 
 Khi $p = \frac12$, hai độ đo trùng nhau, và bước ngẫu nhiên là hồi quy (@thm:polya-recurrence). Khi đó, theo @thm:cmc-invariant-measure, độ đo đếm là độ đo bất biến duy nhất của nó, sai khác một thừa số, và $\mu_0(y) = 1$ với mỗi $y$. Một chuyến đi của bước ngẫu nhiên đơn giản từ $0$ thăm mỗi trạng thái $y$ trung bình một lần, dù $y$ ở xa đến đâu.

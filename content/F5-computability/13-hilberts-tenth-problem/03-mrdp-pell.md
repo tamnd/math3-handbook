@@ -13,6 +13,9 @@ For $a \ge 2$ and $n \ge 0$, the natural numbers $x_n(a)$ and $y_n(a)$ are defin
 $$ x_n(a) + y_n(a) \sqrt{d} = (a + \sqrt{d})^n , \qquad d = a^2 - 1 . $$
 :::
 
+::: lean def:mrdp-pell-sequence
+:::
+
 These are the **Pell sequences** of $a$. We write $x_n$ and $y_n$ when $a$ is fixed. So $x_0 = 1$, $y_0 = 0$, $x_1 = a$ and $y_1 = 1$. For $a = 2$ the pairs are $(1, 0)$, $(2, 1)$, $(7, 4)$, $(26, 15)$, $(97, 56)$.
 
 The map $r + s \sqrt{d} \mapsto r - s \sqrt{d}$ respects sums and products, so $x_n - y_n \sqrt{d} = (a - \sqrt{d})^n$. Multiplying the two gives $x_n^2 - d y_n^2 = (a^2 - d)^n = 1$. Since $(a + \sqrt{d})^{-1} = a - \sqrt{d}$, comparing $(a + \sqrt{d})^{m \pm n}$ with the product of the powers gives the addition formulas
@@ -33,6 +36,9 @@ Let $a \ge 2$. The solutions $(x, y) \in \mathbb{N}^2$ of $x^2 - (a^2 - 1) y^2 =
 The pairs are solutions. For the converse we use strong induction on $y$, with the invariant that every solution with second entry less than $y$ is some $(x_m, y_m)$. Let $(x, y)$ be a solution. If $y = 0$, then $x = 1 = x_0$. If $y \ge 1$, let
 $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{that is,} \quad x' = a x - d y , \; y' = a y - x . $$
 Then $x'^2 - d y'^2 = 1$ by the same rule as above. We have $y' < y$, since $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ by $(a - 1)^2 < d$. We have $y' \ge 0$, since $x^2 = 1 + d y^2 \le a^2 y^2$ by $y \ge 1$. And $x' > 0$, since $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ by $d < a^2$. By the invariant, $(x', y') = (x_m, y_m)$ for some $m$, and $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ gives $(x, y) = (x_{m + 1}, y_{m + 1})$.
+:::
+
+::: lean thm:mrdp-pell-solutions
 :::
 
 @fig:mrdp-pell shows the steps for $a = 2$.
@@ -61,6 +67,9 @@ For part 4, if $t = n l$ then $y_n \mid y_{nl}$ by induction on $l$, from $y_{n(
 For part 5, the addition formulas give $x_{2n} = 2 x_n^2 - 1 \equiv -1$ and $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$. So $x_{2n + j} = x_{2n} x_j + d \, y_{2n} y_j \equiv -x_j$ for every $j \ge 0$, and $x_{2n - j} = x_{2n} x_j - d \, y_{2n} y_j \equiv -x_j$ for $j \le 2n$. Using the plus sign once more, $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$.
 :::
 
+::: lean prop:mrdp-congruences
+:::
+
 By part 5, $x_t \bmod x_n$ is periodic in $t$ with period $4n$. By part 2, the residues modulo $c$ depend only on $a \bmod c$ (@fig:mrdp-congruence).
 
 ::: figure fig:mrdp-congruence {fig=f5-mrdp-congruence width=1.0}
@@ -77,6 +86,9 @@ Let $n \ge 1$, $0 < i \le n$ and $0 \le j < 4n$. If $x_i \equiv x_j \pmod{x_n}$,
 First, $2 x_{n - 1} < x_n$ unless $a = 2$ and $n = 1$. For $n \ge 2$ the recurrence gives $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$, and for $n = 1$, $x_0 = 1$ and $x_1 = a$. The residues of $x_0 < \cdots < x_{n - 1}$ then lie in $(0, x_n / 2)$, the residue of $x_n$ is $0$, and by part 5 of @prop:mrdp-congruences the residues of $x_{n + 1}, \dots, x_{2n}$ are $x_n - x_{n - 1}, \dots, x_n - x_0$, in $(x_n / 2, x_n)$. So $x_0, \dots, x_{2n}$ are pairwise incongruent modulo $x_n$. For $a = 2$ and $n = 1$ the residues of $x_0, x_1, x_2$ are $1, 0, 1$, and the only coincidence is between the indices $0$ and $2$.
 
 If $j \le 2n$, this gives $j = i$, since $0 < i \le n$ keeps $i$ out of that coincidence. If $2n < j < 4n$, then $x_j \equiv x_{4n - j}$ by part 5, with $0 < 4n - j < 2n$, so $4n - j = i$.
+:::
+
+::: lean prop:mrdp-step-down
 :::
 
 ::: figure fig:mrdp-step-down {fig=f5-mrdp-step-down width=1.0}

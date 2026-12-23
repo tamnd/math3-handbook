@@ -28,6 +28,9 @@ $$\frac{1}{q} - \frac{1}{2} + \frac{1}{p} = \frac{1}{E}.$$
 The right side is positive, so $1/p + 1/q > 1/2$. Multiply by $2pq$: $2q + 2p > pq$, which is $(p - 2)(q - 2) < 4$.
 :::
 
+::: lean prop:isp-schlafli-inequality
+:::
+
 The pairs $(p, q)$ with $p, q \ge 3$ and $(p - 2)(q - 2) < 4$ are $(3, 3)$, $(3, 4)$, $(4, 3)$, $(3, 5)$ and $(5, 3)$. For each, the formula gives $E$, and then $V$ and $F$.
 
 | Symbol | Name | $V$ | $E$ | $F$ |

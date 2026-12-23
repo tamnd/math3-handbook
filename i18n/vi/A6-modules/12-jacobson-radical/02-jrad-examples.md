@@ -1,7 +1,7 @@
 ---
 title: Các ví dụ
 source: content/A6-modules/12-jacobson-radical/02-jrad-examples.md
-source_hash: "f990f604"
+source_hash: "04eba6cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Vậy $J(k[[x]]) = (x)$, vì một chuỗi lũy thừa khả nghịch đúng khi
 
 Cho $T_n(k)$ là vành các ma trận tam giác trên cấp $n \times n$ trên một trường $k$, và $N_n$ là tập các ma trận tam giác trên ngặt.
 
-::: proposition prop:jrad-triangular (Căn của một vành tam giác)
+::: proposition prop:jrad-triangular (Căn của một vành tam giác) {lean="none: chứng minh cần vành các ma trận tam giác trên và một phép đếm các phần tử của các lũy thừa của phần tam giác trên ngặt, một phép tính dài mà Lean chưa có"}
 $J(T_n(k)) = N_n$. Lũy thừa $N_n^i$ là tập các ma trận $a$ với $a_{jl} = 0$ trừ khi $l - j \geq i$, nên $N_n^n = 0$ và $\dim_k N_n^i = (n - i)(n - i + 1)/2$.
 :::
 
@@ -60,7 +60,7 @@ Các lũy thừa của căn $J$ của $T_4(k)$. Các chấm tô màu nhấn là 
 
 Cho $k$ là một trường có đặc số $p$, và cho $C_n = \langle g \rangle$. Theo @def:lmod-group-algebra, $k[C_n] \cong k[t]/(t^n - 1)$, với $t = g$. Viết $n = p^a m$ với $p \nmid m$, và $q = p^a$. Vì $(u - 1)^p = u^p - 1$ trong đặc số $p$, ta được $t^n - 1 = (t^m - 1)^q$.
 
-::: proposition prop:jrad-group-algebra (Căn của đại số nhóm cyclic)
+::: proposition prop:jrad-group-algebra (Căn của đại số nhóm cyclic) {lean="none: chứng minh cần đại số nhóm của một nhóm cyclic như một thương của một vành đa thức và một phân tích thành nhân tử trong đặc số p, một lập luận dài mà Lean chưa có"}
 Cho $\operatorname{char} k = p$ và $n = qm$ như trên, và cho $h = t^m - 1$. Khi đó $J(k[C_n]) = (h)$, lũy thừa $J^i$ là $(h^i)$, và $J^i/J^{i+1}$ có số chiều $m$ với $0 \leq i < q$. Vậy $J^q = 0$ và $J^{q-1} \neq 0$. Nói riêng $J(\mathbb{F}_p[C_p]) = (g - 1)$.
 :::
 

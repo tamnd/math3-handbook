@@ -8,6 +8,9 @@ A photograph in gray is a table of numbers, one number for each small square.
 A **digital image** with $M$ rows and $N$ columns is a real function $f$ on the pairs $(i, j)$ with $0 \le i < M$ and $0 \le j < N$. The number $f[i,j]$ is the gray value in row $i$, counted from the top, and column $j$, counted from the left. Each pair $(i, j)$ is a **pixel**.
 :::
 
+::: lean def:imgp-image
+:::
+
 Here $0$ is usually black, and $1$ or $255$ is white. The *histogram* of an image counts how many pixels have each gray value. It forgets where the pixels are.
 
 ## Masks
@@ -28,6 +31,9 @@ From left to right: a picture of $64 \times 64$ pixels, the mean of $5 \times 5$
 A mask $h$ is separable if $h[k,l] = u[k] \, v[l]$ for two vectors $u$ and $v$. The filter with this mask is a **separable filter**.
 :::
 
+::: lean def:imgp-separable
+:::
+
 As a matrix, $h = u v^{\mathsf T}$ is a column times a row, as in @fig:imgp-separable. The mean of $3 \times 3$ pixels has $u = v = \frac13 (1, 1, 1)$.
 
 ::: figure fig:imgp-separable {fig=c6-imgp-separable width=0.6}
@@ -36,6 +42,9 @@ The mask of the Gaussian filter of width $1$ is a column times a row. Dark squar
 
 ::: proposition prop:imgp-separable (Separable masks have rank 1)
 A mask that is not $0$ is separable if and only if its matrix has rank $1$. If $h = u v^{\mathsf T}$, the filter with the mask $h$ is the filter with the row $v^{\mathsf T}$ followed by the filter with the column $u$.
+:::
+
+::: lean prop:imgp-separable
 :::
 
 The first part is a fact on matrices. For the second part, sum over $l$ first in @eq:imgp-filter:

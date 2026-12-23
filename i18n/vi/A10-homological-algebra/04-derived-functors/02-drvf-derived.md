@@ -1,7 +1,7 @@
 ---
 title: "Hàm tử dẫn xuất"
 source: content/A10-homological-algebra/04-derived-functors/02-drvf-derived.md
-source_hash: "0a029b07"
+source_hash: "4af9f025"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Với phần 2, $0 \to A \to I^0 \to I^1$ là khớp. Nếu $F$ khớp trái, th
 
 ## Dãy khớp dài
 
-::: theorem thm:drvf-long-exact (Dãy khớp dài của các hàm tử dẫn xuất)
+::: theorem thm:drvf-long-exact (Dãy khớp dài của các hàm tử dẫn xuất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{A}$ có đủ vật nội xạ, cho $F\colon \mathcal{A} \to \mathcal{B}$ khớp trái, và cho $0 \to A \to B \to C \to 0$ là khớp trong $\mathcal{A}$. Có một dãy khớp dài
 $$ 0 \to F(A) \to F(B) \to F(C) \xrightarrow{\ \delta\ } R^1F(A) \to R^1F(B) \to R^1F(C) \xrightarrow{\ \delta\ } R^2F(A) \to \cdots . $$ {#eq:drvf-long}
 Nó là tự nhiên: một cấu xạ của các dãy khớp ngắn cho một cấu xạ của các dãy khớp dài, và các hình vuông với $\delta$ giao hoán.

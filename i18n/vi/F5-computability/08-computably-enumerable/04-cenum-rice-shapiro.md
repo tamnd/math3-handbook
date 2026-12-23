@@ -1,7 +1,7 @@
 ---
 title: Định lý Rice-Shapiro
 source: content/F5-computability/08-computably-enumerable/04-cenum-rice-shapiro.md
-source_hash: "0d2eb48c"
+source_hash: "4b81429a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Theo định lý Rice, không tập chỉ số không tầm thường nào quy�
 
 ::: definition def:cenum-index-ce (Hàm hữu hạn, lớp c.e.)
 Một *hàm hữu hạn* là một hàm bộ phận $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ có miền xác định hữu hạn. Với các hàm bộ phận $\theta$ và $\psi$, $\theta \subseteq \psi$ nghĩa là $\psi(x) = \theta(x)$ với mỗi $x$ thuộc miền xác định của $\theta$. Một lớp $\mathcal{C}$ gồm các hàm bộ phận tính được một đối số là *c.e.* nếu tập chỉ số $\{ e : \varphi_e \in \mathcal{C} \}$ của nó là tập c.e.
+:::
+
+::: lean def:cenum-index-ce
 :::
 
 ::: theorem thm:cenum-rice-shapiro (Định lý Rice-Shapiro) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
@@ -39,6 +42,9 @@ Không tập nào trong các tập $\mathrm{Tot} = \{ e : \varphi_e \text{ is to
 
 ::: proof
 Hàm đồng nhất là toàn phần, còn không hàm hữu hạn nào toàn phần. Vậy lớp các hàm toàn phần vi phạm chiều từ trái sang phải, và $\mathrm{Tot}$ không là tập c.e. Ba lớp còn lại chứa hàm rỗng, là một phần hữu hạn của mọi hàm. Theo chiều từ phải sang trái, một lớp c.e. chứa hàm rỗng thì chứa mọi hàm bộ phận tính được. Không lớp nào trong ba lớp đó như vậy, vì hàm đồng nhất là toàn phần và có miền xác định vô hạn.
+:::
+
+::: lean prop:cenum-tot
 :::
 
 Vậy $\mathrm{Tot}$ không là tập c.e. và cũng không là tập đối c.e. Một phép quy dẫn $\mathrm{Tot} \le_m K$ sẽ làm $\mathrm{Tot}$ thành tập c.e. (@prop:cenum-union), và một phép quy dẫn về $\overline{K}$ sẽ làm nó thành tập đối c.e. Không phép nào tồn tại, và $\mathrm{Tot}$ khó hơn $K$ theo nghĩa đã hứa ở Chương 7. @fig:cenum-landscape đặt các tập của chương vào vị trí của chúng.

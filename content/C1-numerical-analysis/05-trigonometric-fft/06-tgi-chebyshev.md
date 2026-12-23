@@ -37,6 +37,9 @@ Let $g_j = f(\cos(j\pi/n))$ for $j = 0, \dots, n$, extended by $g_{2n - j} = g_j
 Here $\omega_{2n}^{-jk} = e^{-ijk\pi/n}$. In the sum $G_k = \sum_{j = 0}^{2n - 1} g_j e^{-ijk\pi/n}$ pair the term $j$ with the term $2n - j$ for $1 \le j \le n - 1$. Since $g_{2n - j} = g_j$ and $e^{-i(2n - j)k\pi/n} = e^{ijk\pi/n}$, the pair is $2 g_j \cos(jk\pi/n)$. The unpaired terms are $j = 0$, which gives $g_0$, and $j = n$, which gives $g_n \cos k\pi$. So $G_k = 2 \sum''_{j} g_j \cos(jk\pi/n) = 2 Y_k$. Comparing with @eq:bap-coeff-sum, which is $c_k = \frac{2}{n} Y_k$ with $c_0$ and $c_n$ halved, gives the claim.
 :::
 
+::: lean prop:tgi-chebyshev-dct
+:::
+
 The Go function builds the even sequence, calls the FFT and reads off the real parts:
 
 ```go file=examples/C1/fourier/fourier.go region=chebyshev-coeffs-fft

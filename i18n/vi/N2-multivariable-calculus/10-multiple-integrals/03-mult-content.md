@@ -1,7 +1,7 @@
 ---
 title: Tập có thể tích không
 source: content/N2-multivariable-calculus/10-multiple-integrals/03-mult-content.md
-source_hash: "bea5aad0"
+source_hash: "fbf48bd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Cho $D$ đo được Jordan và $f$ bị chặn trên $D$ và liên tục tại 
 
 ::: proof
 Cho $\mathbf{a}$ là một điểm của $Q$. Nếu $\mathbf{a}$ là một điểm trong của $D$, thì $f_D = f$ trên một hình cầu quanh $\mathbf{a}$, nên $f_D$ liên tục tại $\mathbf{a}$. Nếu $\mathbf{a}$ không thuộc bao đóng của $D$, thì $f_D = 0$ trên một hình cầu quanh $\mathbf{a}$, nên $f_D$ cũng liên tục tại đó. Các điểm còn lại của $Q$ nằm trong $\partial D$, tập có thể tích không. Bây giờ áp dụng @thm:mult-integrable-content-zero.
+:::
+
+::: lean prop:mult-continuous-region
 :::
 
 ::: proposition prop:volume-additive (Tính cộng tính trên các miền)

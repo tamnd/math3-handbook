@@ -1,7 +1,7 @@
 ---
 title: G-tập cảm sinh
 source: content/F6-category-theory/11-kan-extensions/01-kan-induced.md
-source_hash: "1df85ebe"
+source_hash: "cbf737bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $G$-tập đối cảm sinh là tập các ánh xạ
 $$ \operatorname{Hom}_H(G, X) = \{ \varphi \colon G \to X : \varphi(h g) = h \cdot \varphi(g) \text{ với mọi } h \in H, \ g \in G \} , $$
 với tác động $(g' \cdot \varphi)(g) = \varphi(g g')$. Ánh xạ $g' \cdot \varphi$ lại thuộc tập này, vì $(g' \cdot \varphi)(h g) = \varphi(h g g') = h \cdot (g' \cdot \varphi)(g)$. Quy tắc này là một tác động trái, vì $(g_1 \cdot (g_2 \cdot \varphi))(g) = \varphi(g g_1 g_2) = ((g_1 g_2) \cdot \varphi)(g)$.
 
-::: theorem thm:kan-induced (G-tập cảm sinh và G-tập đối cảm sinh)
+::: theorem thm:kan-induced (G-tập cảm sinh và G-tập đối cảm sinh) {lean="none: Mathlib có biểu diễn tuyến tính cảm sinh và đối cảm sinh nhưng không có G-tập cảm sinh và đối cảm sinh, và việc xây dựng tập thương cùng tác động của nó, tập đối cảm sinh và hai song ánh tự nhiên thì dài"}
 Cho $H$ là một nhóm con của một nhóm $G$. Với mỗi $H$-tập $X$ và mỗi $G$-tập $Y$, có các song ánh
 $$ \operatorname{Hom}_G(G \times_H X, Y) \cong \operatorname{Hom}_H(X, i^\ast Y) , \qquad \operatorname{Hom}_H(i^\ast Y, X) \cong \operatorname{Hom}_G(Y, \operatorname{Hom}_H(G, X)) , $$ {#eq:kan-frobenius}
 tự nhiên theo $X$ và $Y$. Vậy $G \times_H -$ là liên hợp trái của $i^\ast$, và $\operatorname{Hom}_H(G, -)$ là liên hợp phải của $i^\ast$.
@@ -44,7 +44,7 @@ Các phép liên hợp của @thm:kan-induced là một dạng của luật thu�
 
 ## Đếm
 
-::: proposition prop:kan-counts (Kích thước của G-tập cảm sinh và G-tập đối cảm sinh)
+::: proposition prop:kan-counts (Kích thước của G-tập cảm sinh và G-tập đối cảm sinh) {lean="none: các tập được đếm là các G-tập cảm sinh và đối cảm sinh của định lý ngay trước, mà chưa có dạng Lean"}
 Cho $G$ là một nhóm hữu hạn, cho $H$ là một nhóm con có chỉ số $[G : H]$ (@def:cos-index), và cho $X$ là một $H$-tập hữu hạn. Khi đó
 $$ |G \times_H X| = [G : H] \, |X| , \qquad |\operatorname{Hom}_H(G, X)| = |X|^{[G : H]} . $$ {#eq:kan-counts}
 :::

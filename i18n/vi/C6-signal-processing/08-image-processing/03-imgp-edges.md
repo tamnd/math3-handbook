@@ -1,7 +1,7 @@
 ---
 title: "Các cạnh"
 source: content/C6-signal-processing/08-image-processing/03-imgp-edges.md
-source_hash: "4acb5b38"
+source_hash: "801c0a90"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cạnh là một đường mà khi đi qua nó, mức xám thay đổi nha
 Gradient của ảnh $f$ tại điểm ảnh $(i, j)$ là cặp $\nabla f[i,j] = (d_x, d_y)$ gồm các sai phân trung tâm
 $$ d_x = \tfrac12 \big( f[i, j+1] - f[i, j-1] \big) , \qquad d_y = \tfrac12 \big( f[i+1, j] - f[i-1, j] \big) , $$ {#eq:imgp-gradient}
 với điểm ảnh gần nhất khi một chỉ số nằm ngoài ảnh. Độ lớn của nó là $|\nabla f[i,j]| = \sqrt{d_x^2 + d_y^2}$.
+:::
+
+::: lean def:imgp-gradient
 :::
 
 ## Phải làm trơn trước khi lấy đạo hàm

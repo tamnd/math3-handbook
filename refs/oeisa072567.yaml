@@ -1,0 +1,11 @@
+key: oeisa072567
+type: web
+authors: [The OEIS Foundation]
+last_names: [OEIS Foundation]
+title: "A072567: A variant of Zarankiewicz problem, the maximal number of 1s in an n by n matrix of 0s and 1s with no four 1s forming a rectangle"
+publisher: The On-Line Encyclopedia of Integer Sequences
+year: 2026
+url: https://oeis.org/A072567
+accessed: 2026-12-23
+open: true
+note: Gives the values 1, 3, 6, 9, 12, 16, 21, 24, 29, 34, 39, 45, 52, 56, 61, 67, 74, 81, 88, 96, 105 for n from 1 to 21.

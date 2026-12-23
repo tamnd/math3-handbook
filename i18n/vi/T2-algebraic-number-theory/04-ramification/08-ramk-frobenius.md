@@ -1,7 +1,7 @@
 ---
 title: "Phần tử Frobenius"
 source: content/T2-algebraic-number-theory/04-ramification/08-ramk-frobenius.md
-source_hash: "c266ad03"
+source_hash: "05812499"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $L/K$ là Galois, và cho $\mathfrak{P}$ là một nguyên tố của $L$ tr
 ::: definition def:ramk-frobenius (Phần tử Frobenius)
 Ta gọi **phần tử Frobenius** $\operatorname{Frob}_{\mathfrak{P}}$ là phần tử duy nhất $\sigma$ của $D(\mathfrak{P})$ với
 $$ \sigma(x) \equiv x^{\operatorname{N}\mathfrak{p}} \pmod{\mathfrak{P}} \quad \text{với mọi } x \in \mathcal{O}_L . $$ {#eq:ramk-frobenius}
+:::
+
+::: lean def:ramk-frobenius
 :::
 
 Một phần tử $\sigma$ của $G$ thỏa @eq:ramk-frobenius thì thuộc $D(\mathfrak{P})$, vì $x \in \mathfrak{P}$ cho $\sigma(x) \in \mathfrak{P}$. Vậy chỉ cần kiểm tra phương trình đồng dư. Ba điều sau suy ra ngay.
@@ -85,6 +88,9 @@ Cho $p$ là một số nguyên tố không chia hết $n$. Khi đó $p$ không p
 Cho $\zeta = \zeta_n$ và $\mathfrak{P}$ là một nguyên tố trên $p$. Đa thức $x^n - 1$ có đạo hàm $nx^{n-1}$, và $\zeta^n = 1$. Các nghiệm của nó là các $\zeta^i$, nên $\prod_{i \neq j}(\zeta^i - \zeta^j) = \prod_i n\zeta^{i(n-1)}$ là $\pm n^n$. Vậy $p$ không chia hết $\operatorname{disc}(x^n - 1)$. Theo @prop:ramk-cycles, $p$ không phân nhánh, và các lũy thừa của $\zeta$ có các lớp khác nhau modulo $\mathfrak{P}$. Phần tử $\operatorname{Frob}_{\mathfrak{P}}$ gửi $\zeta$ tới một lũy thừa của $\zeta$ đồng dư với $\zeta^p$. Vậy nó gửi $\zeta$ tới $\zeta^p$, và nó là $\sigma_p$. Cấp của $\sigma_p$ là cấp của $p$ trong $(\mathbb{Z}/n\mathbb{Z})^\times$. Phần còn lại là @eq:ramk-efg.
 :::
 
+::: lean thm:ramk-cyclotomic
+:::
+
 Đây lại là định lý của A5 về $\Phi_n$ modulo $p$ (@thm:cycl-mod-q). Nó chứng minh điều ta đã thấy trong @ex:ramk-zeta5. Nó không cần tới vành các số nguyên của $\mathbb{Q}(\zeta_n)$. Chương 9 chứng tỏ rằng vành này là $\mathbb{Z}[\zeta_n]$ với mọi $n$.
 
 ::: example ex:ramk-zeta23 (Hai trường chia đường tròn)
@@ -115,6 +121,9 @@ Thứ nhất, $\sigma_p(s) = \sum_a \left(\frac aq\right)\zeta^{pa}$. Với $b =
 Thứ hai, $\sigma_p$ là phần tử Frobenius của $p$ trong $\mathbb{Q}(\zeta)$, nên thu hẹp của nó là phần tử Frobenius của $p$ trong $E$. Phần tử này là ánh xạ đồng nhất khi và chỉ khi $p$ phân rã hoàn toàn trong $E$. Ta có $q^* \equiv 1 \pmod 4$, nên $p$ không chia hết $d_E = q^*$, và @prop:ramk-quadratic áp dụng được. Một $p$ lẻ phân rã hoàn toàn khi và chỉ khi $\left(\frac{q^*}{p}\right) = 1$. Số nguyên tố $2$ phân rã hoàn toàn khi và chỉ khi $q^* \equiv 1 \pmod 8$, tức là khi $q \equiv \pm 1 \pmod 8$.
 
 Hai câu trả lời trùng nhau. Với $p$ lẻ, đây là phương trình thứ nhất. Phương trình thứ hai suy ra với $\left(\frac{-1}{p}\right) = (-1)^{(p-1)/2}$ (T1, @thm:qres-supplements).
+:::
+
+::: lean thm:ramk-reciprocity
 :::
 
 T1 đã đưa ra hai chứng minh của luật này, trong @thm:rcp-reciprocity và bằng tổng Gauss trong @sec:rcp-gauss-proof. Ở đó có nhận xét rằng phép nâng lên lũy thừa $q$ tác động trên trường các căn của đơn vị theo hai cách. Bây giờ đó là một phát biểu chính xác. Một cách là tác động của $\sigma_p$ trên $\zeta$, và cách kia là sự phân rã của $p$ trong trường bậc hai. Câu hỏi “$q^*$ có là một bình phương modulo $p$ hay không?” hỏi về vô hạn số nguyên tố $p$, và câu trả lời có chu kỳ theo $p$ vì $E$ nằm trong một trường chia đường tròn.

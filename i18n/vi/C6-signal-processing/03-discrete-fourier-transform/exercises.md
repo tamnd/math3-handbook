@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/03-discrete-fourier-transform/exercises.md
-source_hash: "10c6704a"
+source_hash: "a0cd7910"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,6 +98,9 @@ Giải $T_N x = b$ có các phần tử $0.9^{\lvert j-k \rvert}$ với $N = 64$
 
 ::: exercise exr:fftp-lean {level=2 lean=true}
 Trong Mathlib, biến đổi của `x : ZMod N → ℂ` là `ZMod.dft x`, tức tổng @eq:fftp-dft không có thừa số. Chứng minh trong Lean rằng biến đổi của biến đổi là $N\, x[-n]$, bằng bổ đề `ZMod.dft_dft`. Suy ra rằng bốn lần biến đổi liên tiếp cho $N^2 x$. Ma trận của phép biến đổi có thể có những trị riêng nào?
+:::
+
+::: lean exr:fftp-lean
 :::
 
 ## Cùng trao đổi

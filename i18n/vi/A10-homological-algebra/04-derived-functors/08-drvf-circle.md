@@ -1,7 +1,7 @@
 ---
 title: "Khoảng và đường tròn"
 source: content/A10-homological-algebra/04-derived-functors/08-drvf-circle.md
-source_hash: "a0405e00"
+source_hash: "aba0dbbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bây giờ ta tính đối đồng điều của hai không gian có vô hạn điểm. Ý tưởng đã cũ: cắt không gian thành các mảnh mà trên đó lớp bằng $0$, rồi dán các mảnh.
 
-::: theorem thm:drvf-interval (Đối đồng điều của một khoảng)
+::: theorem thm:drvf-interval (Đối đồng điều của một khoảng) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $J \subseteq \mathbb{R}$ là một khoảng khác rỗng, mở, đóng hoặc nửa mở, bị chặn hoặc không, và cho $A$ là một nhóm abel. Khi đó $H^0(J, A) = A$ và $H^i(J, A) = 0$ với mọi $i > 0$.
 :::
 
@@ -34,7 +34,7 @@ Nói chung, giới hạn của các nhóm $H^i(U_n, A)$ chỉ là một nửa c�
 
 ## Đường tròn
 
-::: proposition prop:drvf-circle (Đối đồng điều của đường tròn)
+::: proposition prop:drvf-circle (Đối đồng điều của đường tròn) {lean="none: phát biểu dùng đối đồng điều bó của một không gian tôpô như các hàm tử dẫn xuất của các nhát cắt toàn cục, mà Mathlib không có"}
 Cho $A$ là một nhóm abel. Khi đó $H^0(S^1, A) \cong A$, $H^1(S^1, A) \cong A$, và $H^i(S^1, A) = 0$ với $i \geq 2$.
 :::
 

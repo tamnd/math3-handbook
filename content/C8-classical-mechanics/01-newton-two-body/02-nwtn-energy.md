@@ -10,6 +10,9 @@ We cannot solve Newton's equations in closed form in general. But some functions
 The **linear momentum** of the system is $\mathbf{P} = \sum_i m_i \mathbf{x}_i'$. Its center of mass is $\mathbf{X} = \frac{1}{m} \sum_i m_i \mathbf{x}_i$.
 :::
 
+::: lean def:nwtn-linear-momentum
+:::
+
 This is the [[centre-of-mass|center of mass]] of @def:centre-of-mass with the mass at finitely many points in place of a density. Since $m\mathbf{X}' = \mathbf{P}$, and $\mathbf{P}' = \sum_i \mathbf{F}_i$ by Newton's equations, the momentum changes at the rate of the total force.
 
 ::: proposition prop:nwtn-momentum (Conservation of momentum)
@@ -23,12 +26,18 @@ Let $\mathbf{F}_1 + \dots + \mathbf{F}_N = \mathbf{0}$ at every state. Then $\ma
 We have $\mathbf{P}' = \sum_i \mathbf{F}_i = \mathbf{0}$, so $\mathbf{P}$ and $\mathbf{X}' = \mathbf{P}/m$ are constant. In case 1 the terms $\mathbf{F}_{ij}$ and $\mathbf{F}_{ji}$ of the sum cancel. In case 2, differentiate the identity for $U$ with respect to $\mathbf{b}$ at $\mathbf{b} = \mathbf{0}$. The chain rule gives $\sum_i \partial U / \partial \mathbf{x}_i = \mathbf{0}$.
 :::
 
+::: lean prop:nwtn-momentum
+:::
+
 Case 1 is Newton's third law. It does not follow from @prop:nwtn-galilean-invariance, so it is an extra law of nature. For forces with a potential, case 2 derives it from the invariance of $U$ under shifts.
 
 ## Kinetic energy and conservative forces
 
 ::: definition def:nwtn-kinetic-energy (Kinetic energy)
 The **kinetic energy** of the system is $T = \frac12 \sum_i m_i \lvert \mathbf{x}_i' \rvert^2$.
+:::
+
+::: lean def:nwtn-kinetic-energy
 :::
 
 Along a motion, $T' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' = \sum_i \mathbf{F}_i \cdot \mathbf{x}_i'$. When the forces depend only on the positions, integration gives the work of $\mathbf{F} = (\mathbf{F}_1, \dots, \mathbf{F}_N)$ along the path $\boldsymbol{\gamma}$ of $\mathbf{x}$ in $\mathbb{R}^{3N}$:
@@ -42,6 +51,9 @@ Let the system be conservative with the potential energy $U$ of class $C^2$. The
 ::: proof
 By the chain rule and Newton's equations,
 $$ E' = \sum_i m_i \mathbf{x}_i' \cdot \mathbf{x}_i'' + \sum_i \frac{\partial U}{\partial \mathbf{x}_i} \cdot \mathbf{x}_i' = \sum_i \mathbf{x}_i' \cdot \Bigl( \mathbf{F}_i + \frac{\partial U}{\partial \mathbf{x}_i} \Bigr) = 0 . $$
+:::
+
+::: lean thm:nwtn-energy
 :::
 
 For one point on a line this is @thm:phpl-energy. Friction depends on the velocity and has no potential, and with friction the energy falls.

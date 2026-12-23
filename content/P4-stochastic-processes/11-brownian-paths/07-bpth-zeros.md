@@ -6,6 +6,9 @@ title: The zero set
 The **zero set of Brownian motion** is the random set $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$.
 :::
 
+::: lean def:bpth-zero-set
+:::
+
 By @cor:bpth-zeros-near-zero, almost surely the point $0 \in \mathcal{Z}$ is a limit of other zeros. So the zeros cannot be listed in increasing order.
 
 ::: proposition prop:bpth-zero-set (The zero set is closed, unbounded and null)
@@ -18,6 +21,9 @@ The path is continuous, so $\mathcal{Z}$ is closed. By @thm:bpth-lil, almost sur
 For the measure, let $B^n_t = B_{\lfloor nt \rfloor / n}$. The map $(t, \omega) \mapsto B^n_t(\omega)$ is constant in $t$ on each interval $[\frac kn, \frac{k+1}{n})$, so it is measurable on $[0, \infty) \times \Omega$. Each path is continuous, so $B^n_t(\omega) \to B_t(\omega)$ for all $t$ and $\omega$, and $(t, \omega) \mapsto B_t(\omega)$ is measurable. So the set $\{(t, \omega) : B_t(\omega) = 0\}$ is measurable. By Tonelli's theorem (@thm:fub-tonelli) the Lebesgue measure $\lambda(\mathcal{Z})$ is a random variable, and
 $$ \mathbb{E}[\lambda(\mathcal{Z})] = \int_0^\infty \mathbb{P}(B_t = 0) \, dt = 0 , $$
 since $B_t \sim N(0, t)$ has no atoms for $t > 0$. A variable that is at least $0$ and has the mean $0$ is $0$ almost surely.
+:::
+
+::: lean prop:bpth-zero-set
 :::
 
 So $\mathcal{Z}$ is large in one sense and small in another. Almost surely it contains no interval of positive length, and each fixed time $t > 0$ is almost surely outside of it. Chapter 12 proves with the strong Markov property that almost surely no zero is isolated. This does not follow from @cor:bpth-zeros-near-zero, which is about the fixed time $0$, while the other zeros are random times.
@@ -43,6 +49,9 @@ func SignChanges(b []float64) []int {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-zeros
 :::
 
 ::: example ex:bpth-sign-changes (How many intervals change sign?)

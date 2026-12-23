@@ -42,6 +42,9 @@ $$ q(p) = \Bigl(1 + \frac{z^2}{n}\Bigr) p^2 - \Bigl(2\hat p + \frac{z^2}{n}\Bigr
 The quadratic $q$ opens upward, so the set is the interval between its roots, which are $c \pm h$ by the quadratic formula. A short computation gives the discriminant $\frac{4z^2}{n}\bigl(\hat p(1 - \hat p) + \frac{z^2}{4n}\bigr) > 0$, so the roots differ. Finally $q(0) = \hat p^2 \ge 0$ and $q(1) = (1 - \hat p)^2 \ge 0$, and the vertex lies at $c \in (0, 1)$, so both roots lie in $[0, 1]$.
 :::
 
+::: lean prop:cint-wilson-solves
+:::
+
 The centre $c$ is $\hat p$ pulled toward $\frac12$. For Minh's seeds, $z^2 = 3.841$, so $c = \frac{0.35 + 0.096}{1.192} = 0.374$, and the interval is $[0.181, 0.567]$ (@fig:cint-wilson). For $X = 0$ in $n = 10$ trials it is $[0, 0.278]$, where the Wald interval is $\{0\}$.
 
 ::: figure fig:cint-wilson {fig=p2-cint-wilson width=1}
@@ -73,6 +76,9 @@ For every $p \in [0, 1]$, $P_p\bigl(p_L(X) \le p \le p_U(X)\bigr) \ge 1 - \alpha
 3. Fix $p$. By part 2 the set of $k$ with $p_L(k) > p$ is empty or $\{k^*, \ldots, n\}$ for some $k^* \ge 1$. In the second case, $g_{k^*}(p) < g_{k^*}(p_L(k^*)) = \frac\alpha2$, so
 $$ P_p\bigl(p_L(X) > p\bigr) = P_p(X \ge k^*) = g_{k^*}(p) < \frac\alpha2 . $$
 In the first case this probability is 0. The same argument with $P_p(X \le k)$, which decreases in $p$, gives $P_p(p_U(X) < p) \le \frac\alpha2$. By the union bound (@thm:union-bound) the interval misses $p$ with the probability at most $\alpha$.
+:::
+
+::: lean thm:cint-clopper-pearson-coverage
 :::
 
 For Minh's seeds the interval is $[0.154, 0.592]$, wider than the other two. For 0 of 10 it is $[0, 0.3085]$, since $(1 - p)^{10} = 0.025$ at $p = 0.3085$.

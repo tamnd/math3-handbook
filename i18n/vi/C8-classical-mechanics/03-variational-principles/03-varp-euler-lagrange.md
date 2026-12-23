@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Euler-Lagrange"
 source: content/C8-classical-mechanics/03-variational-principles/03-varp-euler-lagrange.md
-source_hash: "4060eb84"
+source_hash: "7b4f9baf"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \frac{d}{dt} \frac{\partial L}{\partial v^i}(q, q', t) = \frac{\partial L}{\p
 Cho $f = L_q - \frac{d}{dt}L_v$ dọc theo $q$, một hàm liên tục. Với $h$ có $h(a) = h(b) = 0$, @eq:varp-first-variation-parts cho $\delta S(q)[h] = \int_a^b f \cdot h \, dt$. Nếu $f = 0$, thì $q$ là dừng. Nếu $q$ là dừng, thì tích phân triệt tiêu với mọi $h$ trơn triệt tiêu gần $a$ và $b$, và $f = 0$ theo @lem:varp-fundamental.
 :::
 
+::: lean thm:varp-euler-lagrange
+:::
+
 Phương trình này có tính địa phương: một mẩu của một đường cong dừng là dừng. Nó là phương trình Lagrange của Chương 2, giờ đây cho một hàm dưới dấu tích phân bất kỳ. Với $L = \frac12 v^2 - \frac12 q^2$ nó là $q'' = -q$, phương trình của dao động tử.
 
 ::: example ex:varp-lines (Đường thẳng)
@@ -32,6 +35,9 @@ Phương trình này có tính địa phương: một mẩu của một đườn
 Cho $L(q, v)$ là $C^2$ và không phụ thuộc vào $t$, và cho $q$ là một đường cong $C^2$ chấp nhận được. Nếu $q$ là nghiệm của @eq:varp-euler-lagrange, thì
 $$ q' \cdot L_v(q, q') - L(q, q') = \text{const} . $$ {#eq:varp-beltrami}
 Ngược lại, cho $n = 1$, giả sử @eq:varp-beltrami đúng, và mỗi khoảng con của $[a, b]$ chứa một điểm có $q' \ne 0$. Khi đó $q$ là nghiệm của @eq:varp-euler-lagrange.
+:::
+
+::: lean prop:varp-beltrami
 :::
 
 Chứng minh là @exr:varp-beltrami. Nó dựa trên đồng nhất thức

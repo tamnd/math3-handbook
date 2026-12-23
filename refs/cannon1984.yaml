@@ -1,0 +1,12 @@
+key: cannon1984
+type: article
+authors: [James W. Cannon]
+title: "The combinatorial structure of cocompact discrete hyperbolic groups"
+journal: Geometriae Dedicata
+volume: 16
+number: 2
+year: 1984
+pages: 123-148
+doi: 10.1007/BF00146825
+open: false
+note: Shows that the Cayley graph of a cocompact discrete group of motions of a hyperbolic space has a description by a finite recursion, and gives a geometric form of the algorithms of Dehn.

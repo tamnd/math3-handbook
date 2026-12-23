@@ -14,6 +14,9 @@ $$ a_0 = a , \qquad a_{n + 1} = a_n - \frac{f(a_n)}{f'(a_n)} $$ {#eq:padl-newton
 is defined, and $\lvert \xi - a_n \rvert_p \leq \lvert f'(a) \rvert_p\, t^{2^n}$ for all $n$.
 :::
 
+::: lean thm:padl-hensel
+:::
+
 This is **Hensel's lemma for p-adic integers**. The most common case is $\lvert f'(a) \rvert_p = 1$. Then the hypothesis says that $a$ is a root modulo $p$ and $f'(a) \not\equiv 0 \pmod p$ (N3, @exr:cmpl-hensel-lemma).
 
 ::: proof

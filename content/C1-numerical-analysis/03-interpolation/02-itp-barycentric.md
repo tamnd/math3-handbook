@@ -85,6 +85,9 @@ $$ w_j = \frac{(-1)^{n - j}}{h^{n} \, n!} \binom{n}{j} . $$
 $\prod_{k \ne j} (x_j - x_k) = h^{n} \prod_{k < j} (j - k) \prod_{k > j} (j - k) = h^{n} \, j! \, (-1)^{n - j} (n - j)!$.
 :::
 
+::: lean prop:itp-weights-equispaced
+:::
+
 The common factor $1/(h^n n!)$ cancels in the second form, so the weights $(-1)^j \binom{n}{j}$ do. Their sizes range from $1$ to about $2^n/\sqrt{n}$. @sec:itp-runge shows that this ratio of sizes is the reason that equispaced nodes go wrong.
 
 ## Stability

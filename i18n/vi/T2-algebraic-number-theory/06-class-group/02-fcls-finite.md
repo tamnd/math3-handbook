@@ -1,7 +1,7 @@
 ---
 title: "Nhóm lớp là hữu hạn"
 source: content/T2-algebraic-number-theory/06-class-group/02-fcls-finite.md
-source_hash: "91771f66"
+source_hash: "c33c2191"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,10 +27,16 @@ Cho $c$ là một lớp. Mỗi lớp chứa một iđêan của $\mathcal{O}_K$,
 Vậy mỗi lớp chứa một trong các iđêan có chuẩn nhiều nhất là $M_K$. Chỉ có hữu hạn iđêan như vậy (@prop:idfn-finite), và mỗi iđêan trong số đó nằm trong đúng một lớp. Vậy chỉ có hữu hạn lớp.
 :::
 
+::: lean thm:fcls-finite
+:::
+
 Kết quả này là **tính hữu hạn của nhóm lớp**. Nó giữ lời hứa của Chương 3, nơi chỉ chứng minh điều này cho các trường bậc hai ảo (@prop:idfn-class-bound). Chứng minh còn cho một cách tính. Các iđêan có chuẩn nhiều nhất là $M_K$ tạo thành một danh sách hữu hạn, và mỗi lớp có một phần tử trong danh sách. Điều mà định lý không nói là những iđêan nào của danh sách nằm trong cùng một lớp. Đó là công việc của hai mục tiếp theo.
 
 ::: definition def:fcls-class-number (Số lớp)
 Cấp của $\operatorname{Cl}(K)$ là **số lớp** của $K$, ký hiệu $h_K$.
+:::
+
+::: lean def:fcls-class-number
 :::
 
 Vậy $h_K = 1$ khi và chỉ khi mọi iđêan của $\mathcal{O}_K$ là iđêan chính, và khi đó $\mathcal{O}_K$ có tính phân tích duy nhất (@prop:dede-class-trivial). Với một trường bậc hai thực, $h_K$ là cấp của nhóm lớp của Chương 3, không phải cấp của nhóm lớp hẹp của Chương 8.

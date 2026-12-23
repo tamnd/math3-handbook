@@ -1,7 +1,7 @@
 ---
 title: "Các chỗ của một trường số"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/07-padl-places.md
-source_hash: "e10d1892"
+source_hash: "94a3e4e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Một phép nhúng $\sigma \colon K \to \mathbb{C}$ cho giá trị tuyệt đố
 
     *Tính duy nhất.* Cho $\lvert \sigma(x) \rvert = \lvert \tau(x) \rvert^s$ với mọi $x \in K$. Với $x = 2$, ta được $s = 1$. Ta so sánh $\lvert \sigma(a + 1) \rvert^2$ và $\lvert \tau(a + 1) \rvert^2$ và thấy rằng $\sigma(a)$ và $\tau(a)$ có cùng phần thực. Vậy chúng bằng nhau hoặc liên hợp với nhau.
 2. Chỉ cần lấy $x \in \mathcal{O}_K$, vì mỗi phần tử của $K^\times$ là thương của các phần tử như vậy. Chỉ các nguyên tố chia hết $(x)$ mới có $\lvert x \rvert_{\mathfrak{p}} \neq 1$. Chuẩn của iđêan có tính nhân (@thm:idfn-norm-multiplicative). Vậy tích trên mọi nguyên tố là $1/\operatorname{N}(x\mathcal{O}_K)$, và đây là $1/\lvert \operatorname{N}(x) \rvert$ theo @prop:idfn-norm-principal. Tích trên các phép nhúng là $\lvert \operatorname{N}(x) \rvert$ theo @prop:nrmd-embeddings.
+:::
+
+::: lean thm:padl-places
 :::
 
 Vậy các chỗ của $K$ nằm trên các chỗ của $\mathbb{Q}$, và trên mỗi chỗ đó, các bậc địa phương có tổng $n$ (@fig:padl-places). Với $\infty$, đây là $r_1 + 2r_2 = n$ với $r_1$ phép nhúng thực và $r_2$ cặp phép nhúng phức.

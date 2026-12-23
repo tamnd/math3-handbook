@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức và đặc trưng"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/02-qfld-character.md
-source_hash: "b578af1d"
+source_hash: "7eb23251"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ d = \begin{cases} 4m & \text{nếu } m \equiv 2, 3 \pmod 4, \\ m & \text{nế
 
 ::: definition def:qfld-fundamental (Biệt thức cơ bản)
 Ta gọi **biệt thức cơ bản** là biệt thức của một trường bậc hai. Vậy đó là một số nguyên $d \neq 1$ thuộc một trong hai loại: $d \equiv 1 \pmod 4$ không có ước chính phương, hoặc $d = 4m$ với $m$ không có ước chính phương và $m \equiv 2, 3 \pmod 4$.
+:::
+
+::: lean def:qfld-fundamental
 :::
 
 Trong cả hai trường hợp $K = \mathbb{Q}(\sqrt d)$, nên $d$ xác định $K$. Ta cũng có
@@ -41,6 +44,9 @@ Theo @prop:ramk-quadratic, một số nguyên tố $p$ phân nhánh trong $K$ kh
 Ta gọi **đặc trưng của trường bậc hai** có biệt thức $d$ là hàm $\chi_d$ trên các số nguyên dương với $\chi_d(1) = 1$ và $\chi_d(nn') = \chi_d(n)\chi_d(n')$, có tại các số nguyên tố $p$ các giá trị
 $$ \chi_d(p) = \begin{cases} 1 & \text{nếu } p \text{ phân rã trong } K, \\ -1 & \text{nếu } p \text{ trơ}, \\ 0 & \text{nếu } p \text{ phân nhánh}. \end{cases} $$
 Nó còn được gọi là **ký hiệu Kronecker** của $d$.
+:::
+
+::: lean def:qfld-character
 :::
 
 Định nghĩa xét lần lượt từng số nguyên tố. Luật thuận nghịch biến nó thành một bảng. Với các biệt thức nguyên tố, ta định nghĩa các hàm $\nu$ trên các số nguyên dương $n$ bằng các ký hiệu Jacobi:

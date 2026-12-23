@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/10-compressed-sensing/exercises.md
-source_hash: "046325bd"
+source_hash: "f0a17176"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,6 +107,9 @@ Làm lại thí nghiệm của @fig:cpsr-experiment với $k = 4$, $8$ và $16$,
 
 ::: exercise exr:cpsr-lean {level=2 lean=true}
 Cho $t_1, \dots, t_4$ là các số thực khác nhau từng đôi. Chứng minh trong Lean rằng ma trận $4 \times 4$ có các phần tử $t_i^{\,j}$, $0 \le j \le 3$, có định thức khác không. Điều này nói gì về một ma trận có các cột $(1, t_i, t_i^2, t_i^3)$ và các vectơ $2$-thưa?
+:::
+
+::: lean exr:cpsr-lean
 :::
 
 ## Cùng trao đổi

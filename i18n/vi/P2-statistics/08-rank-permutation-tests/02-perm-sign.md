@@ -1,7 +1,7 @@
 ---
 title: Kiểm định dấu
 source: content/P2-statistics/08-rank-permutation-tests/02-perm-sign.md
-source_hash: "e672f3f6"
+source_hash: "5ec74101"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ $$ P\bigl(X_{(k)} \le m \le X_{(n+1-k)}\bigr) = 1 - 2 \, P(K \le k - 1) . $$
 
 ::: proof
 Khoảng bỏ lỡ $m$ ở bên trái khi $X_{(k)} > m$, điều xảy ra khi có ít hơn $k$ giá trị không vượt quá $m$. Số giá trị không vượt quá $m$ có phân phối $\operatorname{Bin}(n, F(m)) = \operatorname{Bin}(n, \frac12)$, nên biến cố này có xác suất $P(K \le k - 1)$. Khoảng bỏ lỡ $m$ ở bên phải khi $X_{(n+1-k)} < m$, điều xảy ra khi có ít hơn $k$ giá trị ít nhất bằng $m$. Vì $P(X_i \ge m) = \frac12$ với một phân phối liên tục, biến cố này có cùng xác suất. Hai biến cố rời nhau, vì $X_{(k)} \le X_{(n+1-k)}$. Vậy khoảng bỏ lỡ $m$ với xác suất $2 \, P(K \le k - 1)$.
+:::
+
+::: lean prop:perm-sign-interval
 :::
 
 [[coverage-probability|Xác suất phủ]] (@def:cint-coverage) là như nhau với mọi phân phối liên tục, và ta có thể tính chính xác nó với mọi $n$.

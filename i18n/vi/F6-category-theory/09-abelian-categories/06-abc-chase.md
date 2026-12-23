@@ -1,7 +1,7 @@
 ---
 title: Săn biểu đồ
 source: content/F6-category-theory/09-abelian-categories/06-abc-chase.md
-source_hash: "fd03b931"
+source_hash: "8985ec66"
 translator: agent
 reviewed_by: ""
 ---
@@ -115,7 +115,7 @@ cls := coset(s.A.Dst, imA, s.A.Dst.Element(x)) // δ(z) = x + im a
 
 ## Bổ đề chín
 
-::: lemma lem:abc-three-by-three (Bổ đề chín)
+::: lemma lem:abc-three-by-three (Bổ đề chín) {lean="none: chứng minh gồm ba phép săn biểu đồ trên môđun với chín vật và mười hai ánh xạ, hoặc bổ đề con rắn chuyển sang từ môđun, tổng cộng hơn 150 dòng"}
 Xét một biểu đồ giao hoán các $R$-môđun có ba hàng $0 \to A_1 \to A_2 \to A_3 \to 0$, $0 \to B_1 \to B_2 \to B_3 \to 0$ và $0 \to C_1 \to C_2 \to C_3 \to 0$, và có các cột khớp $0 \to A_j \to B_j \to C_j \to 0$ với $j = 1, 2, 3$. Nếu hai hàng đầu khớp, thì hàng thứ ba khớp.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên nhìn từ rất xa"
 source: content/P4-stochastic-processes/13-donsker/01-dnsk-opening.md
-source_hash: "4fc7706c"
+source_hash: "5591727f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Sau mười ván, bạn có thể nhìn đồ thị của tổng tiền lãi mà
 Cho $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$, và đặt $S_k = \xi_1 + \cdots + \xi_k$, $S_0 = 0$. Bước ngẫu nhiên co giãn $\widetilde{W}_n$ là hàm liên tục trên $[0, 1]$ với
 $$ \widetilde{W}_n\big(\tfrac kn\big) = \frac{S_k}{\sigma \sqrt n} , \qquad k = 0, 1, \ldots, n , $$ {#eq:dnsk-rescaled}
 và tuyến tính trên mỗi khoảng $[\frac{k-1}{n}, \frac kn]$. Ta gọi các $\xi_k$ là các bước và $S$ là bước ngẫu nhiên.
+:::
+
+::: lean def:dnsk-rescaled-walk
 :::
 
 Thời gian co lại $n$ lần và độ cao co lại $\sigma \sqrt n$ lần. Vậy $\widetilde{W}_n(1)$ có phương sai $1$ với mọi $n$, và định lý giới hạn trung tâm nói rằng phân phối của nó tiến tới $N(0, 1)$.
@@ -33,6 +36,9 @@ func Rescale(steps []float64, sigma float64) []float64 {
     return w
 }
 ```
+:::
+
+::: lean alg:dnsk-rescale
 :::
 
 ## Hai câu hỏi về quỹ đạo

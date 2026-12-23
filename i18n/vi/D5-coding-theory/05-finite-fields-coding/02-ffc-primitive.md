@@ -1,7 +1,7 @@
 ---
 title: "Đa thức nguyên thủy và lôgarit"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "0296654b"
+source_hash: "41ddb070"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Có $\varphi(q^m - 1)/m$ đa thức nguyên thủy bậc $m$ trên $\mathbb{F}_q
 Gọi $g$ là một phần tử sinh. Theo @eq:ffc-minpoly, các nghiệm của đa thức tối tiểu của nó là $m$ liên hợp phân biệt $g^{q^i}$. Vì $\gcd(q^i, q^m - 1) = 1$, mỗi liên hợp đó là một phần tử sinh. Vậy $\varphi(q^m - 1)$ phần tử sinh chia thành các lớp gồm $m$ liên hợp, mỗi lớp ứng với một đa thức nguyên thủy bậc $m$.
 :::
 
+::: lean thm:ffc-primitive-count
+:::
+
 Với $q = 2$ và $m = 1$, đa thức nguyên thủy duy nhất là $x + 1$. Với các byte, $\varphi(255) = 2 \cdot 4 \cdot 16 = 128$, nên 16 trong số 30 đa thức bất khả quy bậc 8 trên $\mathbb{F}_2$ là nguyên thủy (@fig:ffc-primitive).
 
 ::: figure fig:ffc-primitive {fig=d5-ffc-primitive width=1}
@@ -44,6 +47,9 @@ Cho $f \in \mathbb{F}_q[x]$ monic bậc $m \ge 1$, và đặt $N = q^m - 1$. Khi
 Nếu $f$ nguyên thủy thì lớp của $x$ trong $\mathbb{F}_q[x]/(f)$ là một phần tử sinh, có cấp $N$, và cả hai điều kiện đều đúng.
 
 Ngược lại, giả sử các điều kiện đúng, và đặt $R = \mathbb{F}_q[x]/(f)$. Lớp của $x$ là một phần tử khả nghịch của $R$ có cấp chia hết $N$ nhưng không chia hết bất kỳ $N/\ell$ nào. Vậy cấp đó là $N$, và $1, x, \dots, x^{N-1}$ là $N$ phần tử khả nghịch phân biệt. Vì $R$ có $q^m = N + 1$ phần tử, mọi phần tử khác không của $R$ đều khả nghịch. Vậy $R$ là một trường có $q^m$ phần tử, $f$ bất khả quy, và $f$ là đa thức tối tiểu của phần tử sinh $x$.
+:::
+
+::: lean prop:ffc-primitive-test
 :::
 
 Phép thử không giả thiết rằng $f$ bất khả quy. Nó chứng minh điều đó. Điều kiện 1 không thỏa khi $f(0) = 0$, vì khi đó $x$ không khả nghịch modulo $f$.

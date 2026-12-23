@@ -1,7 +1,7 @@
 ---
 title: Mở rộng môđun
 source: content/A6-modules/02-exact-sequences/05-exsq-extensions.md
-source_hash: "5adf822d"
+source_hash: "696f74ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sự tương đương đòi hỏi nhiều hơn $E \cong E'$. Đẳng cấu phả
 
 ## Các mở rộng của ℤ/p bởi ℤ/p
 
-::: proposition prop:exsq-zp-extensions (Các mở rộng của ℤ/p bởi ℤ/p)
+::: proposition prop:exsq-zp-extensions (Các mở rộng của ℤ/p bởi ℤ/p) {lean="none: phép phân loại cần đếm mọi lớp tương đương của các mở rộng, một phép xét trường hợp dài mà Lean chưa có"}
 Cho $p$ là một số nguyên tố. Có đúng $p$ lớp mở rộng của $\mathbb{Z}/p$ bởi $\mathbb{Z}/p$ như các $\mathbb{Z}$-môđun. Một lớp là lớp chẻ ra, với môđun ở giữa là $\mathbb{Z}/p \oplus \mathbb{Z}/p$. Cả $p - 1$ lớp còn lại đều có môđun ở giữa là $\mathbb{Z}/p^2$.
 :::
 

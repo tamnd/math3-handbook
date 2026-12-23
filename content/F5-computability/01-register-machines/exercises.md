@@ -95,3 +95,6 @@ Use the Go package `examples/F5/regm`, with `go test ./F5/regm` from `examples`,
 ::: exercise exr:rgm-lean {level=2 lean=true}
 Mathlib codes pairs by `Nat.pair` and `Nat.unpair`. Prove in Lean that `Nat.unpair (Nat.pair 3 5) = (3, 5)`, with the lemma `Nat.unpair_pair`, and that `Nat.pair 3 5 = 28`, with `decide`. Then prove that `Nat.pair` is a bijection, from `Nat.unpair_pair` and `Nat.pair_unpair`.
 :::
+
+::: lean exr:rgm-lean
+:::

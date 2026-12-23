@@ -46,6 +46,9 @@ Write $Y_{ijl} - \overline{Y} = r_i + c_j + g_{ij} + e_{ijl}$ with $r_i = \overl
 The four parts are the projections of $\mathbf{Y}$ onto four orthogonal subspaces. Their dimensions are $a - 1$, $b - 1$, $(a - 1)(b - 1)$ and $ab(n - 1)$, from the number of free values under the sum conditions. If all $\alpha_i = 0$, the mean vector has a zero projection onto the row space. Then @thm:sdist-projection-chi-squared, applied to $\frac{\mathbf{Y} - \mathbb{E}\mathbf{Y}}{\sigma}$, makes $\frac{\operatorname{SSA}}{\sigma^2}$ and $\frac{\operatorname{SSE}}{\sigma^2}$ independent $\chi^2(a - 1)$ and $\chi^2(ab(n - 1))$. The ratio has the law of @def:sdist-f. The cases of $B$ and of the interaction are the same.
 :::
 
+::: lean thm:anova-two-way-decomposition
+:::
+
 ::: algorithm alg:anova-two-way (Two-way table)
 1. Compute the cell, row, column and grand means.
 2. Compute $\operatorname{SSA}$, $\operatorname{SSB}$, $\operatorname{SSAB}$ and $\operatorname{SSE}$ as above, and $\operatorname{SST}$ as a check.

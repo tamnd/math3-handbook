@@ -18,7 +18,7 @@ Let $R$ be the ring of the matrices
 $$ \begin{bmatrix} a & b \\ 0 & c \end{bmatrix} \qquad (a \in \mathbb{Z},\ b, c \in \mathbb{Q}) , $$
 with the usual sum and product. The product of two such matrices has the entries $aa'$, $ab' + bc'$ and $cc'$, so it is again in $R$.
 
-::: proposition prop:flen-left-not-right (Noetherian on the right only)
+::: proposition prop:flen-left-not-right (Noetherian on the right only) {lean="none: the proof needs a description of the one-sided ideals of the triangular ring, a long argument that is not in Lean yet"}
 The ring $R$ above is right Noetherian and not left Noetherian. It is neither left Artinian nor right Artinian.
 :::
 

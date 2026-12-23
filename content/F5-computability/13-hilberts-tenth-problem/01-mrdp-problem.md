@@ -18,6 +18,9 @@ $$ a \in S \iff p(a, x) = 0 \text{ for some } x \in \mathbb{N}^k . $$
 For $n \ge 2$ we also say Diophantine relation. The $a_i$ are the parameters and the $x_j$ the unknowns.
 :::
 
+::: lean def:mrdp-diophantine
+:::
+
 Four examples, with unknowns in $\mathbb{N}$:
 
 1. $a$ is composite if and only if $a = (x_1 + 2)(x_2 + 2)$ for some $x_1, x_2$.
@@ -39,6 +42,9 @@ The composites as the values of $(x_1 + 2)(x_2 + 2)$. Left: the value at each po
 
 ::: proof
 Let $R$ be defined by $p(a, x) = 0$ and $S$ by $q(a, z) = 0$, with disjoint unknowns. Then $p^2 + q^2 = 0$ defines $R \cap S$, since a sum of squares is $0$ only when each square is, and $pq = 0$ defines $R \cup S$. For part 2, make $y$ an unknown. For part 3, put $q_i(a)$ in place of the $i$-th parameter of $p$.
+:::
+
+::: lean prop:mrdp-closure
 :::
 
 So a list of equations and conditions such as $a < b$ and $a \mid b$, joined by "and" and "or", with "for some" in front, defines a Diophantine relation.

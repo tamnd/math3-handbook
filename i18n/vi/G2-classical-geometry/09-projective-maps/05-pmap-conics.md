@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/05-pmap-conics.md
-source_hash: "8745641d"
+source_hash: "65d0e063"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong mặt phẳng afin, đường elip, parabol và đường hypebol là ba l
 
 ::: definition def:pmap-projective-conic (Cônic xạ ảnh)
 Cho $S$ là một ma trận đối xứng khả nghịch cỡ $3 \times 3$ trên $F$. Tập $C_S = \{[x] \in \mathbf{P}^2(F) : x^{\mathsf T} S x = 0\}$ là một **cônic xạ ảnh** nếu nó khác rỗng. Ta gọi $S$ là một ma trận của cônic.
+:::
+
+::: lean def:pmap-projective-conic
 :::
 
 Điều kiện $x^{\mathsf T} S x = 0$ không phụ thuộc vào việc chọn $x$ trong lớp của nó, vì $(\lambda x)^{\mathsf T} S (\lambda x) = \lambda^2 x^{\mathsf T} S x$. Các ma trận $S$ và $\lambda S$ cho cùng một cônic. Ma trận thực $\operatorname{diag}(1, 1, -1)$ cho đường tròn $x^2 + y^2 = z^2$, mà trong bản đồ $z = 1$ là đường tròn đơn vị.

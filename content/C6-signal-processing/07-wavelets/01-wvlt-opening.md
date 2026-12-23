@@ -22,6 +22,9 @@ $$ x[2k] = \frac{a[k] + d[k]}{\sqrt2} , \qquad x[2k + 1] = \frac{a[k] - d[k]}{\s
 The map $x \mapsto (a, d)$ is a unitary map of $\ell^2(\mathbb{Z})$ onto $\ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$.
 :::
 
+::: lean prop:wvlt-haar-step
+:::
+
 The matrix $\frac{1}{\sqrt2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$ acts on each pair, and it is orthogonal. @exr:wvlt-haar-step asks for the details.
 
 ::: example ex:wvlt-haar (The energy of the block signal)
@@ -36,6 +39,9 @@ On the line the average over an interval is an inner product with a step functio
 
 ::: definition def:wvlt-haar (Haar wavelet)
 Let $\varphi = \mathbf{1}_{[0, 1)}$. The **Haar wavelet** is $\psi = \mathbf{1}_{[0, 1/2)} - \mathbf{1}_{[1/2, 1)}$. The Haar functions are the functions $\psi_{j, k}(x) = 2^{j/2} \psi(2^j x - k)$ with $j, k \in \mathbb{Z}$.
+:::
+
+::: lean def:wvlt-haar
 :::
 
 The function $\psi_{j, k}$ lives on the dyadic interval $[k 2^{-j}, (k + 1) 2^{-j})$. On the two halves of this interval it has the values $2^{j/2}$ and $-2^{j/2}$. N7 used the Haar functions with $j \ge 0$ on $[0, 1]$, together with the constant $1$. On the whole line the constant is not needed.

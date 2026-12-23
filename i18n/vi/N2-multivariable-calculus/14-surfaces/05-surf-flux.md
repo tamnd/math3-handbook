@@ -1,7 +1,7 @@
 ---
 title: Định hướng và thông lượng
 source: content/N2-multivariable-calculus/14-surfaces/05-surf-flux.md
-source_hash: "3126d59f"
+source_hash: "e4aff902"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ một vectơ có độ dài 2. Vậy $\mathbf{N}(0, 0) = (0, 0, -2)$, trong khi 
 Giả sử $\mathbf{n}$ là một định hướng của dải. Tại điểm $\mathbf{c}(u)$, vectơ $\mathbf{n}(\mathbf{c}(u))$ là một vectơ đơn vị trực giao với mặt phẳng tiếp xúc, nên nó bằng $\pm \mathbf{N}(u, 0)/2$. Đặt
 $$ \lambda(u) = \mathbf{n}\big( \mathbf{c}(u) \big) \cdot \frac{\mathbf{N}(u, 0)}{2} , \quad 0 \le u \le 2\pi . $$
 Khi đó $\lambda(u)$ bằng $1$ hoặc $-1$ với mỗi $u$, và $\lambda$ liên tục, vì $\mathbf{n}$, $\mathbf{c}$ và $\mathbf{N}$ liên tục. Theo định lý giá trị trung gian, một hàm liên tục trên một khoảng chỉ nhận các giá trị $\pm 1$ là hàm hằng. Nhưng $\mathbf{n}(\mathbf{c}(2\pi)) = \mathbf{n}(\mathbf{c}(0))$ và $\mathbf{N}(2\pi, 0) = -\mathbf{N}(0, 0)$, nên $\lambda(2\pi) = -\lambda(0)$. Đây là một mâu thuẫn.
+:::
+
+::: lean prop:mobius-not-orientable
 :::
 
 @fig:surf-mobius minh họa chứng minh: mang một vectơ pháp tuyến đi một vòng quanh đường tròn tâm, giữ cho nó liên tục, và nó quay về hướng sang phía bên kia. Dải chỉ có một phía. Một con kiến đi dọc theo đường tròn tâm trở về điểm xuất phát trong tư thế lộn ngược: nó đứng trên tờ giấy tại cùng chỗ, nhưng trên mặt giấy đã ở bên dưới nó lúc bắt đầu.

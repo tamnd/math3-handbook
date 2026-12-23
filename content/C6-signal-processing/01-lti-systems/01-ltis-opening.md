@@ -8,6 +8,9 @@ title: Smoothing a noisy record
 A [signal]{.idx} in discrete time is a function $x \colon \mathbb{Z} \to \mathbb{C}$. We write its values with square brackets, $x[n]$, and call $n$ the time and $x[n]$ a sample. A signal is [finite]{.idx} if only finitely many samples are not $0$. The [energy]{.idx} of $x$ is $\sum_n \lvert x[n] \rvert^2$, a number or $\infty$. For $1 \le p < \infty$, $\ell^p$ is the space of the signals for which $\lVert x \rVert_p = \big( \sum_n \lvert x[n] \rvert^p \big)^{1/p}$ is finite. The space $\ell^\infty$ contains the bounded signals, with $\lVert x \rVert_\infty = \sup_n \lvert x[n] \rvert$. The shift $S$ delays a signal by one step: $(Sx)[n] = x[n-1]$.
 :::
 
+::: lean def:ltis-signal
+:::
+
 In this book $\ell^p$ means $\ell^p(\mathbb{Z})$ with complex values, unless a chapter says otherwise. It is the space $L^p$ of the counting measure on $\mathbb{Z}$. So Hölder's and Minkowski's inequalities hold, and $\ell^p$ is a [[banach-space]]. The signals of finite energy are those in $\ell^2$, a Hilbert space with $\langle x, y \rangle = \sum_n \overline{x[n]}\, y[n]$.
 
 A sum over all $n \in \mathbb{Z}$ without further words converges absolutely, so the order of its terms does not matter. A record that starts at the time $0$ becomes a signal on $\mathbb{Z}$ with $x[n] = 0$ for $n < 0$. Records are real, but $e^{i\omega n} = \cos \omega n + i \sin \omega n$ is easier to handle than its two parts.
@@ -38,6 +41,9 @@ The tone of the signal has $\omega = \frac{2\pi}{100}$. There @eq:ltis-recursion
 
 ::: definition def:ltis-lti (Linear time-invariant system)
 Let $V$ be a vector space of signals with $S(V) = V$. A [system]{.idx} on $V$ is a map $T$ from $V$ to the signals. A **linear time-invariant system** is a linear map $T$ with $T(Sx) = S(Tx)$ for all $x \in V$.
+:::
+
+::: lean def:ltis-lti
 :::
 
 Linear means that we may split an input into parts and add the outputs. Time-invariant means that a delay of the input delays the output by the same time and changes nothing else. We write LTI for *linear time-invariant*.

@@ -26,7 +26,7 @@ Each $x_i$ acts as $0$ on all homology modules. Indeed $d(e_i \wedge u) = x_iu -
 
 A sequence $x_1, \dots, x_n$ is *regular* on $M$ when for each $i$ the multiplication by $x_i$ is injective on $M/(x_1, \dots, x_{i-1})M$. For example, the variables of $R = k[x_1, \dots, x_n]$ are regular on $R$, since $R/(x_1, \dots, x_{i-1})$ is a polynomial ring in the other variables.
 
-::: lemma lem:exto-koszul-step (One more element)
+::: lemma lem:exto-koszul-step (One more element) {lean="none: the statement uses the Koszul complex as a resolution, which Mathlib does not have"}
 Let $C$ be a complex of $R$-modules and $y \in R$. For every $i$ there is an exact sequence
 $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 0\} \to 0 . $$ {#eq:exto-koszul-step}
 :::
@@ -35,7 +35,7 @@ $$ 0 \to H_i(C)/yH_i(C) \to H_i(K(y) \otimes_R C) \to \{h \in H_{i-1}(C) : yh = 
 The degree $0$ of $K(y)$ is a subcomplex. So $C$ is a subcomplex of $K(y) \otimes_R C$, and the quotient is $C[1]$. Let $c \in C$ be a cycle, and let $e$ be the generator of $K(y)$ in degree $-1$. The element $e \otimes c$ lifts $c$, and $d(e \otimes c) = yc$. So the connecting map $H_{i-1}(C) \to H_{i-1}(C)$ is the multiplication by $y$ (@prop:lexh-delta-formula). The long exact sequence gives the claim.
 :::
 
-::: theorem thm:exto-koszul-regular (Koszul complex of a regular sequence)
+::: theorem thm:exto-koszul-regular (Koszul complex of a regular sequence) {lean="none: the proof needs the exactness of the Koszul complex of a regular sequence, which Mathlib does not have"}
 Let $x_1, \dots, x_n$ be regular on $M$. Then $H_i(x_1, \dots, x_n; M) = 0$ for $i > 0$. For $M = R$ the complex $K(x_1, \dots, x_n)$ is a free resolution of $R/(x_1, \dots, x_n)$.
 :::
 
@@ -45,7 +45,7 @@ We use induction on $n$. For $n = 0$ the complex is $M$ in degree $0$. Let $C = 
 
 The Koszul complex does not see the order of the sequence, but the condition of regularity does. So the converse of the theorem is false in general (@exr:exto-order).
 
-::: corollary cor:exto-koszul-tor (Tor and Ext of the field over the polynomial ring)
+::: corollary cor:exto-koszul-tor (Tor and Ext of the field over the polynomial ring) {lean="none: the statement uses the Koszul complex as a resolution, which Mathlib does not have"}
 Let $k$ be a field and $S = k[x_1, \dots, x_n]$, and let the variables act on $k$ as $0$.
 
 1. $\operatorname{Tor}_i^S(k, M) \cong H_i(x_1, \dots, x_n; M)$ for every $S$-module $M$, and this is $0$ for $i > n$.

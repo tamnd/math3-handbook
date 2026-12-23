@@ -1,7 +1,7 @@
 ---
 title: Thống kê thứ tự và phân vị
 source: content/P2-statistics/01-descriptive-statistics/03-desc-order.md
-source_hash: "61a89a71"
+source_hash: "bcbcd2ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ \mathbb{P}(X_{(k)} \le x) = \sum_{j = k}^{n} \binom{n}{j} F(x)^j \bigl(1 - F(
 
 ::: proof
 Cố định $x$ và đặt $N(x) = \sum_{i=1}^n \mathbf{1}\{X_i \le x\}$ là số giá trị của mẫu không quá $x$. Các biến chỉ thị độc lập, theo @def:independent-random-variables, và mỗi biến bằng 1 với xác suất $F(x)$. Vậy $N(x)$ có [[binomial-distribution|phân phối nhị thức]] với các tham số $n$ và $F(x)$. Giá trị nhỏ thứ $k$ không quá $x$ khi và chỉ khi có ít nhất $k$ giá trị không quá $x$. Vậy $\mathbb{P}(X_{(k)} \le x) = \mathbb{P}(N(x) \ge k)$, chính là tổng trên. Với $k = n$, tổng có một số hạng, $F(x)^n$. Với $k = 1$, nó là $1 - \mathbb{P}(N(x) = 0) = 1 - (1 - F(x))^n$.
+:::
+
+::: lean prop:desc-order-statistic-cdf
 :::
 
 Nếu $F$ có một hàm mật độ $f$, ta có thể lấy đạo hàm của tổng theo $x$. Các số hạng triệt tiêu dần, như trong một bài tập của P1 Chương 6, và hàm mật độ của $X_{(k)}$ là

@@ -1,7 +1,7 @@
 ---
 title: Định lý hàm tử liên hợp đặc biệt
 source: content/F6-category-theory/07-adjoint-functor-theorems/06-aft-special.md
-source_hash: "15431222"
+source_hash: "ef04ba03"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Một ánh xạ vào $[0, 1]$ tách hai ánh xạ giữa các không gian Hausdo
 
 Không phải mọi phạm trù đầy đủ đều có một tập đối tách.
 
-::: proposition prop:aft-grp-no-coseparator (Các nhóm không có tập đối tách)
+::: proposition prop:aft-grp-no-coseparator (Các nhóm không có tập đối tách) {lean="none: chứng minh cần các nhóm đơn có lực lượng lớn tùy ý, và Mathlib chỉ chứng minh nhóm thay phiên là nhóm đơn trên các tập hữu hạn"}
 Phạm trù $\mathsf{Grp}$ không có tập đối tách.
 :::
 

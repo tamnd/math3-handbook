@@ -1,7 +1,7 @@
 ---
 title: Mẫu chuẩn
 source: content/P2-statistics/02-sampling-laws/05-sdist-normal-sample.md
-source_hash: "4a51de84"
+source_hash: "ab290fa3"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Viết $\mathbf{X} = \mu\mathbf{1} + \sigma\mathbf{Z}$, trong đó $\mathbf{Z} =
 Áp dụng điều này cho $\mathbf{Z}$. Vì $\overline{X} = \mu + \sigma\overline{Z}$ và $X_i - \overline{X} = \sigma(Z_i - \overline{Z})$,
 $$ \overline{X} = \mu + \frac{\sigma}{n} \mathbf{1}^{\mathsf T}P\mathbf{Z} , \qquad \frac{(n - 1)S^2}{\sigma^2} = \sum_{i=1}^n (Z_i - \overline{Z})^2 = \lVert (I - P)\mathbf{Z} \rVert^2 . $$
 Theo @thm:sdist-projection-chi-squared với $r = 1$, $\lVert (I - P)\mathbf{Z} \rVert^2 \sim \chi^2(n - 1)$, đó là phần 2. Theo cùng định lý đó, $P\mathbf{Z}$ và $(I - P)\mathbf{Z}$ độc lập. Trung bình $\overline{X}$ là một hàm của $P\mathbf{Z}$ và $S^2$ là một hàm của $(I - P)\mathbf{Z}$, nên chúng độc lập (@prop:jd-functions-independent). Đây là phần 3. Phần 1 suy ra từ @thm:sdist-mvn-affine, vì $\overline{X} = \frac1n \mathbf{1}^{\mathsf T}\mathbf{X}$ là một hàm tuyến tính của một vectơ chuẩn, với kỳ vọng và phương sai của @prop:sdist-mean-of-mean.
+:::
+
+::: lean thm:sdist-normal-sample
 :::
 
 Tổng của $n$ độ lệch $X_i - \overline{X}$ bằng 0, nên chúng nằm trong một không gian con có số chiều $n - 1$: đó là nguồn gốc của $n - 1$. Ma trận Helmert của @sec:sdist-orthogonal cho một cơ sở như vậy, và @exr:sdist-normal-sample-helmert làm lại chứng minh với ma trận đó.

@@ -9,6 +9,9 @@ A function $\psi$ with bounded support has $p$ **vanishing moments** if
 $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{for } m = 0, 1, \dots, p - 1 . $$ {#eq:wvlt-moments}
 :::
 
+::: lean def:wvlt-vanishing-moments
+:::
+
 Then $\psi$ is orthogonal to every polynomial of degree below $p$, and so is every $\psi_{j, k}$. The Haar wavelet has one vanishing moment, since its first moment is $\int x \, \psi(x) \, dx = -\frac14$.
 
 ::: proposition prop:wvlt-strang-fix (Moments, zeros and polynomials) {lean="none: the equivalence of vanishing moments, zeros of m_0 and the reproduction of polynomials needs the Strang-Fix theory on L^2 of the line, which Mathlib does not have"}

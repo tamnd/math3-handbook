@@ -1,7 +1,7 @@
 ---
 title: "Lát cắt và ảnh trực tiếp"
 source: content/A10-homological-algebra/13-total-derived-functors/06-tdrf-sheaves.md
-source_hash: "18038f4a"
+source_hash: "702319c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mọi bó ở đây là bó các nhóm abel. Cho $f\colon X \to Y$ là một án
 $$ \mathbf{R}\Gamma(X, -)\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Ab}), \qquad \mathbf{R}f_\ast\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Sh}(Y)) , $$ {#eq:tdrf-sheaf-functors}
 với đối đồng điều $H^i(X, \mathcal{F})$ và $R^if_\ast\mathcal{F}$ tại một bó $\mathcal{F}$. Nếu $Y$ là một điểm, chúng là cùng một hàm tử.
 
-::: corollary cor:tdrf-leray (Ảnh trực tiếp của một hợp thành)
+::: corollary cor:tdrf-leray (Ảnh trực tiếp của một hợp thành) {lean="none: phát biểu dùng ảnh trực tiếp dẫn xuất của các bó, mà Mathlib không có"}
 Với các ánh xạ liên tục $f\colon X \to Y$ và $g\colon Y \to Z$ có một đẳng cấu tự nhiên $\mathbf{R}(gf)_\ast \cong \mathbf{R}g_\ast \circ \mathbf{R}f_\ast$. Đặc biệt
 $$ \mathbf{R}\Gamma(Y, \mathbf{R}f_\ast\mathcal{F}) \cong \mathbf{R}\Gamma(X, \mathcal{F}) . $$ {#eq:tdrf-leray}
 :::
@@ -23,7 +23,7 @@ Hàm tử $f_\ast$ có liên hợp trái $f^{-1}$ (@thm:shv-image-adjunction). H
 
 Cùng với @thm:tdrf-spectral, điều này lại cho dãy phổ Leray của @thm:grss-leray: trang $2$ và giới hạn là như nhau.
 
-::: proposition prop:tdrf-inverse-image (Ảnh ngược và ảnh trực tiếp dẫn xuất)
+::: proposition prop:tdrf-inverse-image (Ảnh ngược và ảnh trực tiếp dẫn xuất) {lean="none: phát biểu dùng ảnh trực tiếp dẫn xuất của các bó, mà Mathlib không có"}
 Với $\mathcal{G}$ trong $\mathsf{D}(\mathsf{Sh}(Y))$ và $\mathcal{F}$ trong $\mathsf{D}^+(\mathsf{Sh}(X))$ có một đẳng cấu tự nhiên
 $$ \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(X))}(f^{-1}\mathcal{G}, \mathcal{F}) \cong \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(Y))}(\mathcal{G}, \mathbf{R}f_\ast\mathcal{F}) . $$ {#eq:tdrf-inverse-image}
 :::

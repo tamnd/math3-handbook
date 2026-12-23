@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/P8-high-dimensional-probability/04-convex-distance/solutions.md
-source_hash: "7894313f"
+source_hash: "5ff908d6"
 translator: agent
 reviewed_by: ""
 ---

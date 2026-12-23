@@ -1,7 +1,7 @@
 ---
 title: "Công thức Hopf"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/06-grss-hopf.md
-source_hash: "1b6dbdc2"
+source_hash: "3404fbef"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Mọi nhóm $G$ là một nhóm thương $F/R$ của một nhóm tự do $F$. Nhóm đồng điều thứ nhất là $F/R[F, F]$, theo @prop:grco-h1-homology. Nhóm thứ hai cũng có một công thức theo $F$ và $R$. Cho $[F, R]$ là nhóm con sinh bởi mọi hoán tử $[x, r]$ với $x \in F$ và $r \in R$. Nó là chuẩn tắc, và nó nằm trong $R \cap [F, F]$.
 
-::: theorem thm:grss-hopf (Công thức Hopf)
+::: theorem thm:grss-hopf (Công thức Hopf) {lean="none: chứng minh cần công thức Hopf cho đồng điều thứ hai của một nhóm, mà Mathlib không có"}
 Cho $G = F/R$ với một nhóm tự do $F$ và một nhóm con chuẩn tắc $R$. Khi đó
 $$ H_2(G, \mathbb{Z}) \cong (R \cap [F, F]) / [F, R] . $$ {#eq:grss-hopf}
 :::

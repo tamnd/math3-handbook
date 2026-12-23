@@ -1,7 +1,7 @@
 ---
 title: Vượt ra ngoài miền iđêan chính
 source: content/A6-modules/04-pid-modules-at-work/07-pidm-beyond.md
-source_hash: "5e4a7674"
+source_hash: "29af274c"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trên $\mathbb{Z}$, giả thiết thứ hai có vai trò. Nhóm các số hữu 
 
 Tích $\mathbb{Z}^{\mathbb{N}}$ của một họ đếm được các bản sao của $\mathbb{Z}$ là nhóm mọi dãy số nguyên, với phép cộng theo từng số hạng. Nó không có xoắn, và nó chứa tổng trực tiếp $\mathbb{Z}^{(\mathbb{N})}$ gồm các dãy chỉ có hữu hạn số hạng khác không, một nhóm tự do với cơ sở $e_0, e_1, e_2, \dots$ Bản thân tích thì không tự do. Ta phát biểu điều này mà không chứng minh.
 
-::: theorem thm:pidm-baer-specker (Baer và Specker)
+::: theorem thm:pidm-baer-specker (Baer và Specker) {lean="none: định lý Baer-Specker không có trong Mathlib"}
 1. Nhóm $\mathbb{Z}^{\mathbb{N}}$ không phải là một nhóm abel tự do [@baer1937].
 2. Mọi nhóm con đếm được của $\mathbb{Z}^{\mathbb{N}}$ đều tự do [@specker1950].
 3. Mọi đồng cấu $\mathbb{Z}^{\mathbb{N}} \to \mathbb{Z}$ đều bằng không trên các dãy bắt đầu bằng $N$ số không, với một $N$ nào đó. Vậy $\operatorname{Hom}(\mathbb{Z}^{\mathbb{N}}, \mathbb{Z}) \cong \mathbb{Z}^{(\mathbb{N})}$, qua phép thu hẹp về các $e_n$ [@specker1950].

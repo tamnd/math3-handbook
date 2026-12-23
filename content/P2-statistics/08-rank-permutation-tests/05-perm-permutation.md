@@ -40,6 +40,9 @@ $$ P(p(Z) \le \alpha) = P(p(Z \circ \Sigma) \le \alpha) . $$
 Fix a value $z$ of $Z$ and write $t_\sigma = T(z \circ \sigma)$. As $\pi$ runs over all permutations, so does $\sigma \circ \pi$, so $p(z \circ \sigma) = \frac{1}{N!} \#\{\pi : t_\pi \ge t_\sigma\}$. By @lem:perm-count with $M = N!$, at most $\alpha N!$ permutations $\sigma$ have $p(z \circ \sigma) \le \alpha$, and $\Sigma$ hits one of them with probability at most $\alpha$. Averaging over the law of $Z$ gives the claim.
 :::
 
+::: lean thm:perm-exact-level
+:::
+
 Ties among the $T$ values are allowed, and no model of the data enters the proof. The price is the hypothesis: exchangeability of all $N$ values under $H_0$.
 
 ::: example ex:perm-beans (Sara's beans)
@@ -84,6 +87,9 @@ Let $\Sigma$ be another uniform permutation, independent of the rest. The map $(
 Now $\hat p = \frac{1}{B+1} \#\{k : T_k \ge T_0\}$, with $k$ from 0 to $B$. Write $q_k$ for the same share with $T_k$ in place of $T_0$. By exchangeability $P(q_0 \le \alpha) = P(q_k \le \alpha)$ for each $k$, so
 $$ P(\hat p \le \alpha) = \frac{1}{B+1} E \, \#\{k : q_k \le \alpha\} \le \alpha $$
 by @lem:perm-count with $M = B + 1$.
+:::
+
+::: lean prop:perm-monte-carlo-valid
 :::
 
 Chapter 9 proved the same bound for exchangeable replicates with no ties (@prop:boot-test-level). Here ties are allowed, and the replicates come from permutations of the data. For the bus waits, $B = 999$ random splits (numpy generator, seed 80) gave 67 values with $T_b \ge 0.949$ and $\hat p = \frac{68}{1000} = 0.068$. @fig:perm-mc-pvalue shows how $\hat p$ settles near the exact 0.075 as $B$ grows.

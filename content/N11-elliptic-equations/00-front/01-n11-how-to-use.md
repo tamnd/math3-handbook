@@ -37,7 +37,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the first year of a graduate program who have finished N9 Partial Differential Equations. It is also for adults who learn on their own. N17 Calculus of Variations, N19 Microlocal Analysis, N22 Evolution Equations, C10 Numerical PDE, C18 Continuum Mechanics and Fields and G15 Complex Geometry start from it.
+The book is for students in the first year of a graduate program who have finished N9 Partial Differential Equations. It is also for adults who learn on their own. N17 Calculus of Variations, N19 Microlocal Analysis, N20 Geometric Measure Theory, N22 Evolution Equations, C10 Numerical PDE, C18 Continuum Mechanics and Fields and G15 Complex Geometry start from it.
 
 You do not need manifolds, the calculus of variations or singular integrals. You need these parts of earlier books.
 

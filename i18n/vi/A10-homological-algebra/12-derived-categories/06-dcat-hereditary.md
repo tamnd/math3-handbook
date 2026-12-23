@@ -1,7 +1,7 @@
 ---
 title: "Khi đối đồng điều là đủ"
 source: content/A10-homological-algebra/12-derived-categories/06-dcat-hereditary.md
-source_hash: "e0a4b599"
+source_hash: "f173e817"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Một phức nhóm abel là tổng của các nhóm đối đồng điều của nó, mỗi nhóm ở bậc của mình. Lý do là một tính chất của $\mathbb{Z}$ mà Chương 5 đã phát biểu là $\operatorname{Ext}^2 = 0$.
 
-::: definition def:dcat-hereditary (Vành di truyền)
+::: definition def:dcat-hereditary (Vành di truyền) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một vành $R$ là một **vành di truyền** (trái) nếu mọi môđun con của một $R$-môđun trái xạ ảnh đều xạ ảnh.
 :::
 
 Nếu $K \subseteq P$ với $P$ xạ ảnh, thì $K$ là xạ ảnh đúng khi $\operatorname{pd}(P/K) \leq 1$ (@thm:resl-syzygy). Mọi môđun đều là một môđun thương như vậy. Vậy $R$ là di truyền đúng khi $\operatorname{Ext}_R^2(M, N) = 0$ với mọi $M$ và $N$ (@prop:exto-dimension). Các trường và các miền iđêan chính là di truyền. Các vành $\mathbb{Z}/4$ và $k[x, y]$ thì không.
 
-::: theorem thm:dcat-hereditary (Các phức trên một vành di truyền)
+::: theorem thm:dcat-hereditary (Các phức trên một vành di truyền) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $R$ là di truyền, và cho $X$ và $Y$ là các phức $R$-môđun.
 
 1. $X \cong \bigoplus_i H^i(X)[-i]$ trong $\mathsf{D}(R)$.
@@ -64,7 +64,7 @@ Bước 3 thay đổi cơ sở của $L^{i-1}$. Điều này không làm hỏng 
 
 Bây giờ cho $\mathcal{A}$ là một phạm trù abel bất kỳ có đủ vật nội xạ hoặc đủ vật xạ ảnh. Một phức khác tổng của đối đồng điều của nó bao xa?
 
-::: proposition prop:dcat-two-degrees (Lớp của một phức)
+::: proposition prop:dcat-two-degrees (Lớp của một phức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $m \geq 1$, và cho $X$ là một phức với $H^0(X) = A$, $H^m(X) = B$ và không có đối đồng điều nào khác.
 
 1. Cấu xạ thứ ba của tam giác cắt cụt của $X$ là một lớp $e(X) \in \operatorname{Hom}(B[-m], A[1]) = \operatorname{Ext}^{m+1}(B, A)$. Phức $X$ đẳng cấu với $A \oplus B[-m]$ trong $\mathsf{D}(\mathcal{A})$ đúng khi $e(X) = 0$.

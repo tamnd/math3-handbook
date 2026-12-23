@@ -1,7 +1,7 @@
 ---
 title: Nâng lũy đẳng
 source: content/A6-modules/12-jacobson-radical/06-jrad-idempotents.md
-source_hash: "1d456311"
+source_hash: "032a20a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Trong $\mathbb{Z}/72$ với $a = 3$, các bước là $3 \mapsto 45 \mapsto 9$ (
 $72$ phần tử của $\mathbb{Z}/72$ trên một đường tròn, với lớp $3 + (6)$ được đánh dấu: mười hai phần tử $3, 9, 15, \dots, 69$. Bước $a \mapsto 3a^2 - 2a^3$ gửi $3$ thành $45$ và $45$ thành $9$, bên trong lớp đó. Các sai số $a^2 - a$ là $6$, $36$ và $0$, nên $9$ là lũy đẳng.
 :::
 
-::: algorithm alg:jrad-lift (Nâng một lũy đẳng)
+::: algorithm alg:jrad-lift (Nâng một lũy đẳng) {lean="none: chứng minh cần phép lặp cụ thể và cận của nó cho số bước, mà Lean chưa có"}
 Đầu vào: một vành $R$, một phép kiểm tra tính thuộc vào một iđêan nil $N$, một phần tử $a$ với $a^2 - a \in N$, và một cận $s$ cho số bước. Đầu ra: một lũy đẳng $e$ với $e - a \in N$.
 
 1. kiểm tra rằng $a^2 - a \in N$
@@ -73,7 +73,7 @@ Một lũy đẳng $e \neq 0$ là một **lũy đẳng nguyên thủy** khi nó 
 
 Cho $R$ là vành Artin trái với $J = J(R)$. Viết vành nửa đơn $\bar R = R/J$ thành tổng trực tiếp của các iđêan trái đơn, $\bar R = \bar R \bar e_1 \oplus \dots \oplus \bar R \bar e_r$, với các lũy đẳng trực giao đầy đủ $\bar e_i$. Theo @prop:jrad-lift-orthogonal chúng nâng thành $e_1, \dots, e_r$, và $R = Re_1 \oplus \dots \oplus Re_r$. Với một lũy đẳng $e$, ánh xạ $Re \to \bar R \bar e$ là toàn ánh với hạt nhân $Re \cap J = Je$, vì $x = xe$ với $x \in Re$. Vậy $Re/Je \cong \bar R \bar e$. Thương này là đỉnh của $Re$.
 
-::: proposition prop:jrad-pim-simple (Môđun không phân tích được chính và môđun đơn)
+::: proposition prop:jrad-pim-simple (Môđun không phân tích được chính và môđun đơn) {lean="none: chứng minh cần phép nâng lũy đẳng và phủ xạ ảnh qua nhiều bước, một lập luận dài mà Lean chưa có"}
 Cho $R$ là một vành Artin trái và $J = J(R)$.
 
 1. Nếu $e$ là một lũy đẳng nguyên thủy, thì $Re/Je$ là đơn.

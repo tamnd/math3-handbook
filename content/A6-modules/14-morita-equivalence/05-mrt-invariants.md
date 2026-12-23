@@ -6,7 +6,7 @@ A property of rings is Morita invariant when $R \sim S$ and $R$ has the property
 
 ## The center
 
-::: lemma lem:mrt-center-functor (The center from the module category)
+::: lemma lem:mrt-center-functor (The center from the module category) {lean="none: the proof needs the natural transformations of the identity functor of a module category, a long argument that is not in Lean yet"}
 Let $\mathcal{Z}(R)$ be the set of natural transformations $\alpha$ from the identity functor of $R\text{-Mod}$ to itself, a ring under addition and composition. Then $a \mapsto (m \mapsto am)$ is a ring isomorphism $Z(R) \to \mathcal{Z}(R)$, with inverse $\alpha \mapsto \alpha_R(1)$.
 :::
 
@@ -14,7 +14,7 @@ Let $\mathcal{Z}(R)$ be the set of natural transformations $\alpha$ from the ide
 For central $a$, the map $m \mapsto am$ is $R$-linear and commutes with each $R$-linear map, so it is natural. Conversely, let $\alpha$ be natural and $a = \alpha_R(1)$. For $m \in M$, the map $\rho_m \colon R \to M$, $x \mapsto xm$, is $R$-linear, and naturality gives $\alpha_M(m) = \alpha_M(\rho_m(1)) = \rho_m(\alpha_R(1)) = am$. For $b \in R$, the map $x \mapsto xb$ on $R$ is $R$-linear, so $\alpha_R(b) = \alpha_R(1)b = ab$. Also $\alpha_R(b) = b\alpha_R(1) = ba$, since $\alpha_R$ is $R$-linear. So $a$ is central. The two maps are inverse, and products go to composites.
 :::
 
-::: theorem thm:mrt-center (The center is Morita invariant)
+::: theorem thm:mrt-center (The center is Morita invariant) {lean="none: the proof rests on the center as the natural transformations of the identity functor, which is not in Lean yet"}
 If $R$ and $S$ are Morita equivalent, then $Z(R) \cong Z(S)$.
 :::
 
@@ -24,7 +24,7 @@ Let $F$, $G$, $\eta$, $\varepsilon$ be an equivalence. For $\alpha \in \mathcal{
 Naturality of $\alpha$ for $\eta_M \colon M \to GFM$ gives $\alpha_{GFM} = \eta_M\alpha_M\eta_M^{-1}$. So $\beta_{FM} = \theta^{-1}F(\alpha_M)\theta$ with $\theta = (\varepsilon_{FM}F(\eta_M))^{-1}$, an automorphism of $FM$. As $F$ is fully faithful, $\theta = F(c)$ for an automorphism $c$ of $M$. Naturality of $\alpha$ for $c$ gives $c\alpha_M = \alpha_Mc$, so $\theta$ commutes with $F(\alpha_M)$, and $\beta_{FM} = F(\alpha_M)$. Then $\alpha'_M = \eta_M^{-1}GF(\alpha_M)\eta_M = \alpha_M$ by the naturality of $\eta$. With @lem:mrt-center-functor, $Z(R) \cong \mathcal{Z}(R) \cong \mathcal{Z}(S) \cong Z(S)$.
 :::
 
-::: theorem thm:mrt-commutative (Commutative rings)
+::: theorem thm:mrt-commutative (Commutative rings) {lean="none: the proof rests on the Morita invariance of the center, which is not in Lean yet"}
 Commutative rings are Morita equivalent exactly when they are isomorphic.
 :::
 
@@ -38,7 +38,7 @@ So $\mathbb{Z}$ is Morita equivalent to each $M_n(\mathbb{Z})$, but to no commut
 
 A two-sided ideal $I$ of $R$ gives the class $\mathcal{C}_I$ of the left modules $M$ with $IM = 0$, the modules over $R/I$.
 
-::: proposition prop:mrt-ideals (Ideals are Morita invariant)
+::: proposition prop:mrt-ideals (Ideals are Morita invariant) {lean="none: the classes of modules killed by an ideal and their closure properties need a long argument with annihilators, which is not in Lean yet"}
 1. A class $\mathcal{C}$ of left $R$-modules is a class $\mathcal{C}_I$ exactly when it is closed under submodules, quotients and products. Then $I$ is unique, and $I \subseteq J$ exactly when $\mathcal{C}_J \subseteq \mathcal{C}_I$.
 2. If $R \sim S$, there is a bijection from the two-sided ideals of $R$ to those of $S$ that keeps inclusions. In particular, $R$ is a simple ring exactly when $S$ is.
 :::
@@ -51,7 +51,7 @@ A two-sided ideal $I$ of $R$ gives the class $\mathcal{C}_I$ of the left modules
 
 ## Semisimple rings
 
-::: proposition prop:mrt-semisimple (The Morita class of a semisimple ring)
+::: proposition prop:mrt-semisimple (The Morita class of a semisimple ring) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 Let $R = M_{n_1}(D_1) \times \dots \times M_{n_r}(D_r)$ with division rings $D_i$. The rings Morita equivalent to $R$ are, up to isomorphism, the rings $M_{m_1}(D_1) \times \dots \times M_{m_r}(D_r)$ with all $m_i \geq 1$.
 :::
 

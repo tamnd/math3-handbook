@@ -1,7 +1,7 @@
 ---
 title: Mở rộng Kan bằng máy tính
 source: content/F6-category-theory/11-kan-extensions/07-kan-compute.md
-source_hash: "29c15e8e"
+source_hash: "3a2be990"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Hàm `Nats` liệt kê các phép biến đổi tự nhiên giữa hai hàm tử
 
 Với một nhóm con $H$ của một nhóm $G$ gồm các hoán vị, hàm `Induced` dựng $G \times_H X$ của @eq:kan-induced. Nó đánh số cặp $(g, x)$ là $g |X| + x$ và hợp nhất các lớp bằng một cấu trúc union-find, như trong @alg:lim-coeq.
 
-::: algorithm alg:kan-induced (G-tập cảm sinh)
+::: algorithm alg:kan-induced (G-tập cảm sinh) {lean="none: đầu ra là G-tập cảm sinh của định lý về G-tập cảm sinh, mà chưa có dạng Lean"}
 1. tạo một lớp cho mỗi cặp $(g, x)$ trong $G \times X$
 2. với mỗi $g \in G$, $h \in H$ và $x \in X$
 3. | hợp nhất các lớp của $(g h, x)$ và $(g, h \cdot x)$

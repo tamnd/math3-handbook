@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Blichfeldt và định lý Minkowski"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/03-geon-minkowski.md
-source_hash: "9e8776c9"
+source_hash: "5db69d2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Nếu các tập $T_\lambda$ rời nhau thì hợp của chúng sẽ là một t
 2. Với $k \geq 1$, tập $(1 + \frac1k)S$ thỏa mãn điều kiện 1, theo quy tắc 3. Vậy có $x_k, y_k \in S$ với $\lambda_k = (1 + \frac1k)(x_k - y_k) \in \Lambda$ và $\lambda_k \neq 0$. Mọi $\lambda_k$ nằm trong một tập bị chặn, nên chúng có hữu hạn giá trị, và một giá trị $\lambda$ xuất hiện với vô hạn $k$. Với các $k$ này, các điểm $x_k$ có một dãy con có giới hạn $x \in S$, vì $S$ compact. Khi đó $y_k = x_k - \lambda/(1 + \frac1k)$ tiến tới $y = x - \lambda$ dọc theo dãy con, và $y \in S$.
 :::
 
+::: lean lem:geon-blichfeldt
+:::
+
 ::: figure fig:geon-blichfeldt {fig=t2-geon-blichfeldt width=0.85}
 Một đĩa có diện tích $1.33$ và dàn $\mathbb{Z}^2$. Bên trái, các ô cắt đĩa thành các mảnh. Bên phải, mọi mảnh được dời vào một ô. Tổng diện tích của chúng lớn hơn $1$, nên một số mảnh chồng lên nhau, trong miền tô đậm. Một điểm ở đó đến từ hai điểm của đĩa có hiệu nằm trong $\mathbb{Z}^2$.
 :::
@@ -63,6 +66,9 @@ Khi đó $C$ chứa một điểm của $\Lambda$ khác $0$.
 Tập $\frac12C$ có thể tích $2^{-n}v(C) > \operatorname{covol}(\Lambda)$. Theo @lem:geon-blichfeldt, có các điểm khác nhau $x, y \in \frac12C$ với $x - y \in \Lambda$. Các điểm $2x$ và $2y$ nằm trong $C$. Theo tính đối xứng, $-2y$ nằm trong $C$. Trung điểm của $2x$ và $-2y$ là $x - y$, và nó nằm trong $C$ vì $C$ lồi.
 :::
 
+::: lean thm:geon-minkowski
+:::
+
 Đây là **định lý Minkowski về vật lồi**, và bổ đề được gọi là **bổ đề Blichfeldt**. Tập $\frac12C$ là đĩa bán kính $\rho$ của @sec:geon-opening. Đặt một bản tịnh tiến của $\frac12C$ quanh mỗi điểm của dàn, ta được bức tranh với các đĩa chồng lên nhau. Trong @fig:geon-minkowski, tập này là một hình elip.
 
 ::: figure fig:geon-minkowski {fig=t2-geon-minkowski width=0.72}
@@ -75,6 +81,9 @@ Nếu $C$ compact, lồi và đối xứng thì $v(C) \geq 2^n\operatorname{covo
 
 ::: proof
 Tập $\frac12C$ compact, nên phần 2 của @lem:geon-blichfeldt áp dụng được, và phần còn lại của chứng minh là như cũ.
+:::
+
+::: lean cor:geon-compact
 :::
 
 Trong @exr:geon-compact, bạn suy ra hệ quả từ chính định lý.

@@ -1,7 +1,7 @@
 ---
 title: Tuổi, thời gian còn lại và nghịch lý kiểm tra
 source: content/P4-stochastic-processes/07-renewal-theory/05-renw-age.md
-source_hash: "c72bf321"
+source_hash: "d9917443"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ func Simulate(rng *rand.Rand, gap Law, t float64) (times []float64, age, residua
     }
 }
 ```
+:::
+
+::: lean alg:renw-simulate
 :::
 
 ::: proposition prop:renw-age-limit (Phân phối giới hạn của tuổi và thời gian còn lại) {lean="none: chứng minh dựa vào định lý đổi mới then chốt, mà Lean chưa có"}

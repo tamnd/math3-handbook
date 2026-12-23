@@ -1,7 +1,7 @@
 ---
 title: Bài toán tương ứng Post
 source: content/F5-computability/07-reductions/04-rice-pcp.md
-source_hash: "b9b78661"
+source_hash: "60e27a45"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\Sigma$ là một bảng chữ cái hữu hạn.
 1. Một *thể hiện* là một danh sách hữu hạn các quân domino $\frac{t_1}{b_1}, \dots, \frac{t_k}{b_k}$, mỗi quân là một cặp từ trên $\Sigma$, gồm một từ trên $t_i$ và một từ dưới $b_i$.
 2. Một *lời giải* là một dãy khác rỗng $i_1, \dots, i_n$ các số trong $\{ 1, \dots, k \}$, được phép lặp lại, sao cho $t_{i_1} t_{i_2} \cdots t_{i_n} = b_{i_1} b_{i_2} \cdots b_{i_n}$.
 3. **Bài toán tương ứng Post** hỏi, với một thể hiện, nó có lời giải hay không. *Bài toán cải biên* hỏi nó có lời giải với $i_1 = 1$ hay không.
+:::
+
+::: lean def:rice-pcp
 :::
 
 @fig:rice-pcp cho thấy một thể hiện với bốn quân domino và lời giải $1, 2, 3, 1, 4$ của nó. Nếu bỏ quân domino thứ tư thì không có lời giải. Giả sử một lời giải dùng quân domino $i$ đúng $n_i$ lần. Đếm các chữ $b$ ở trên và ở dưới cho $n_2 = n_1$, đếm $c$ cho $n_3 = n_2$, và đếm $a$ cho $n_1 + n_3 = n_1 + n_2 + n_3$. Vậy $n_2 = 0$, rồi $n_1 = n_3 = 0$, và lời giải là rỗng, điều mà một lời giải không được phép.
@@ -40,6 +43,9 @@ Giả sử mọi quân domino đều có các từ trên $\{ a \}$, dạng $\fra
 
 ::: proof
 Một quân domino với $p_i = q_i$ tự nó là một lời giải. Nếu $p_i > q_i$ và $p_j < q_j$, lấy quân domino $i$ đúng $q_j - p_j$ lần và quân domino $j$ đúng $p_i - q_i$ lần, theo thứ tự bất kỳ. Từ trên dài hơn từ dưới $(q_j - p_j)(p_i - q_i) + (p_i - q_i)(p_j - q_j) = 0$ chữ, và hai từ trên một chữ cái có cùng độ dài thì bằng nhau. Nếu không điều nào đúng, thì $p_i > q_i$ với mọi $i$ hoặc $p_i < q_i$ với mọi $i$, nên từ trên của mọi dãy đều dài hơn từ dưới của nó, hoặc ngắn hơn.
+:::
+
+::: lean prop:rice-pcp-unary
 :::
 
 ## Thể hiện của một máy

@@ -75,6 +75,9 @@ $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d)
 by the symmetry of $\Phi$. Since $\Phi$ is increasing, so is $\beta$ in $\mu$. The supremum of $\beta$ over $\mu \le \mu_0$ is $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$.
 :::
 
+::: lean prop:hyt-power-normal
+:::
+
 The number $d$ is the effect in units of $\sigma$. The power depends on $\mu$, $\mu_0$, $\sigma$ and $n$ only through $\sqrt n\, d$. @fig:hyt-power draws $\beta$ for three sample sizes.
 
 ::: figure fig:hyt-power {fig=p2-hyt-power width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.72pt" height="129.53pt" viewBox="0 0 358.72 129.53">
 <!-- figure d7-esst-partite from figs/D7/d7-esst-partite.py, function partite; fig:esst-partite -->
-<metadata id="m3-figure">{"name": "d7-esst-partite", "source": "figs/D7/d7-esst-partite.py", "function": "partite", "labels": ["fig:esst-partite"], "sha256": "c83235bed8d0e094dda6614ec8f2a06d1847ed4639012ad8e4ce5b3d565adb3c"}</metadata>
+<metadata id="m3-figure">{"name": "d7-esst-partite", "source": "figs/D7/d7-esst-partite.py", "function": "partite", "labels": ["fig:esst-partite"], "sha256": "c83235bed8d0e094dda6614ec8f2a06d1847ed4639012ad8e4ce5b3d565adb3c", "alt": "Three graphs on the vertices 1 to 6, drawn on a hexagon. The first two are the links of x and y, with 7 edges each. The third has their 5 common edges: the 4-cycle 1, 4, 2, 5, which is marked, and the edge 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+key: daviskahan1970
+type: article
+authors: [Chandler Davis, W. M. Kahan]
+title: The rotation of eigenvectors by a perturbation. III
+journal: SIAM Journal on Numerical Analysis
+volume: 7
+number: 1
+year: 1970
+pages: 1-46
+doi: 10.1137/0707001
+open: false
+note: Bounds for the angles between the invariant subspaces of a symmetric operator before and after a perturbation.

@@ -77,3 +77,6 @@ Use the Go package `examples/F5/dioph`.
 ::: exercise exr:mrdp-lean {level=2 lean=true}
 In Lean with Mathlib, prove `(26 : ℤ) ^ 2 - 3 * 15 ^ 2 = 1` by `norm_num`. Then use `Pell.pell_eq` to prove the identity $x_n^2 - 3 y_n^2 = 1$ for every pair `Pell.xn` and `Pell.yn` with $a = 2$.
 :::
+
+::: lean exr:mrdp-lean
+:::

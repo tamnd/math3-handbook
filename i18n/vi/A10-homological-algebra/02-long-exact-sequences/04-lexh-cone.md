@@ -1,7 +1,7 @@
 ---
 title: "Nón"
 source: content/A10-homological-algebra/02-long-exact-sequences/04-lexh-cone.md
-source_hash: "f6fc9670"
+source_hash: "e980fdf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Vậy $\operatorname{cone}(1_A)$ co rút được, với mọi phức $A$.
 
 ## Dãy của một nón
 
-::: proposition prop:lexh-cone-sequence (Dãy của nón)
+::: proposition prop:lexh-cone-sequence (Dãy của nón) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f\colon A \to B$ là một cấu xạ phức trong một phạm trù abel. Dãy
 $$ 0 \to B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1] \to 0 $$ {#eq:lexh-cone-ses}
 là khớp, và cấu xạ nối $H^i(A[1]) = H^{i+1}(A) \to H^{i+1}(B)$ của nó là $H^{i+1}(f)$. Vậy có một dãy khớp dài
@@ -69,7 +69,7 @@ put(d, a.Dim(i+2), a.Dim(i+1), 1, b.D(i))
 
 ## Nón co rút được
 
-::: theorem thm:lexh-cone-contractible (Nón co rút được)
+::: theorem thm:lexh-cone-contractible (Nón co rút được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Một cấu xạ phức $f\colon A \to B$ trong một phạm trù cộng tính là một tương đương đồng luân đúng khi $\operatorname{cone}(f)$ co rút được.
 :::
 

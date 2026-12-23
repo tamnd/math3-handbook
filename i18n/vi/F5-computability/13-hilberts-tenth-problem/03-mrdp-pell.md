@@ -1,7 +1,7 @@
 ---
 title: "Các dãy Pell"
 source: content/F5-computability/13-hilberts-tenth-problem/03-mrdp-pell.md
-source_hash: "09979b63"
+source_hash: "f0c1c0dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cố định $a \ge 2$ và đặt $d = a^2 - 1$. Vì $(a - 1)^2 < d < a^2$, $d$ 
 ::: definition def:mrdp-pell-sequence (Dãy Pell)
 Với $a \ge 2$ và $n \ge 0$, các số tự nhiên $x_n(a)$ và $y_n(a)$ được định nghĩa bởi
 $$ x_n(a) + y_n(a) \sqrt{d} = (a + \sqrt{d})^n , \qquad d = a^2 - 1 . $$
+:::
+
+::: lean def:mrdp-pell-sequence
 :::
 
 Đây là **các dãy Pell** của $a$. Ta viết $x_n$ và $y_n$ khi $a$ đã cố định. Như vậy $x_0 = 1$, $y_0 = 0$, $x_1 = a$ và $y_1 = 1$. Với $a = 2$ các cặp là $(1, 0)$, $(2, 1)$, $(7, 4)$, $(26, 15)$, $(97, 56)$.
@@ -37,6 +40,9 @@ Cho $a \ge 2$. Các nghiệm $(x, y) \in \mathbb{N}^2$ của $x^2 - (a^2 - 1) y^
 Các cặp này là nghiệm. Với chiều ngược lại, ta dùng quy nạp mạnh theo $y$, với bất biến rằng mọi nghiệm có thành phần thứ hai nhỏ hơn $y$ đều là một $(x_m, y_m)$ nào đó. Cho $(x, y)$ là một nghiệm. Nếu $y = 0$ thì $x = 1 = x_0$. Nếu $y \ge 1$, đặt
 $$ x' + y' \sqrt{d} = (x + y \sqrt{d})(a - \sqrt{d}) , \quad \text{that is,} \quad x' = a x - d y , \; y' = a y - x . $$
 Khi đó $x'^2 - d y'^2 = 1$ theo cùng quy tắc như trên. Ta có $y' < y$, vì $(a - 1)^2 y^2 < 1 + d y^2 = x^2$ do $(a - 1)^2 < d$. Ta có $y' \ge 0$, vì $x^2 = 1 + d y^2 \le a^2 y^2$ do $y \ge 1$. Và $x' > 0$, vì $d^2 y^2 < a^2 (1 + d y^2) = a^2 x^2$ do $d < a^2$. Theo bất biến, $(x', y') = (x_m, y_m)$ với $m$ nào đó, và $x + y \sqrt{d} = (x_m + y_m \sqrt{d})(a + \sqrt{d})$ cho $(x, y) = (x_{m + 1}, y_{m + 1})$.
+:::
+
+::: lean thm:mrdp-pell-solutions
 :::
 
 @fig:mrdp-pell minh họa các bước với $a = 2$.
@@ -65,6 +71,9 @@ Với phần 4, nếu $t = n l$ thì $y_n \mid y_{nl}$ theo quy nạp theo $l$, 
 Với phần 5, các công thức cộng cho $x_{2n} = 2 x_n^2 - 1 \equiv -1$ và $y_{2n} = 2 x_n y_n \equiv 0 \pmod{x_n}$. Vậy $x_{2n + j} = x_{2n} x_j + d \, y_{2n} y_j \equiv -x_j$ với mọi $j \ge 0$, và $x_{2n - j} = x_{2n} x_j - d \, y_{2n} y_j \equiv -x_j$ với $j \le 2n$. Dùng dấu cộng thêm một lần nữa, $x_{4n \pm j} = x_{2n + (2n \pm j)} \equiv -x_{2n \pm j} \equiv x_j$.
 :::
 
+::: lean prop:mrdp-congruences
+:::
+
 Theo phần 5, $x_t \bmod x_n$ tuần hoàn theo $t$ với chu kỳ $4n$. Theo phần 2, các số dư theo môđun $c$ chỉ phụ thuộc vào $a \bmod c$ (@fig:mrdp-congruence).
 
 ::: figure fig:mrdp-congruence {fig=f5-mrdp-congruence width=1.0}
@@ -81,6 +90,9 @@ Cho $n \ge 1$, $0 < i \le n$ và $0 \le j < 4n$. Nếu $x_i \equiv x_j \pmod{x_n
 Trước hết, $2 x_{n - 1} < x_n$ trừ khi $a = 2$ và $n = 1$. Với $n \ge 2$, hệ thức truy hồi cho $x_n \ge (2a - 1) x_{n - 1} \ge 3 x_{n - 1}$, và với $n = 1$ thì $x_0 = 1$ và $x_1 = a$. Khi đó các số dư của $x_0 < \cdots < x_{n - 1}$ nằm trong $(0, x_n / 2)$, số dư của $x_n$ là $0$, và theo phần 5 của @prop:mrdp-congruences các số dư của $x_{n + 1}, \dots, x_{2n}$ là $x_n - x_{n - 1}, \dots, x_n - x_0$, nằm trong $(x_n / 2, x_n)$. Vậy $x_0, \dots, x_{2n}$ đôi một không đồng dư theo môđun $x_n$. Với $a = 2$ và $n = 1$ các số dư của $x_0, x_1, x_2$ là $1, 0, 1$, và sự trùng nhau duy nhất là giữa các chỉ số $0$ và $2$.
 
 Nếu $j \le 2n$, điều này cho $j = i$, vì $0 < i \le n$ giữ $i$ nằm ngoài sự trùng nhau đó. Nếu $2n < j < 4n$ thì $x_j \equiv x_{4n - j}$ theo phần 5, với $0 < 4n - j < 2n$, nên $4n - j = i$.
+:::
+
+::: lean prop:mrdp-step-down
 :::
 
 ::: figure fig:mrdp-step-down {fig=f5-mrdp-step-down width=1.0}

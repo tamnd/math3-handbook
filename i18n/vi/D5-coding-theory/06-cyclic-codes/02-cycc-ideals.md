@@ -1,7 +1,7 @@
 ---
 title: "Mã cyclic là iđêan"
 source: content/D5-coding-theory/06-cyclic-codes/02-cycc-ideals.md
-source_hash: "0e14ab5d"
+source_hash: "5ab5fd74"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tập con $C$ của $R_n$ là một mã cyclic đúng khi nó là một [[
 Cho $C$ là một mã cyclic và $c \in C$. Theo @eq:cycc-shift, $xc \in C$, và do đó $x^i c \in C$ với mọi $i \ge 0$. Vì $C$ tuyến tính, nó chứa $\sum_i a_i x^i c$ với mọi $a_i \in \mathbb{F}_q$. Vậy $ac \in C$ với mỗi $a \in R_n$. Vì là một không gian con, $C$ đóng với phép trừ và khác rỗng. Theo @prop:rng-ideal-test, nó là một iđêan.
 
 Ngược lại, một iđêan đóng với phép cộng và với phép nhân với các hằng số trong $\mathbb{F}_q$, nên nó là một không gian con. Nó đóng với phép nhân với $x$, tức là phép dịch vòng.
+:::
+
+::: lean thm:cycc-ideals
 :::
 
 ## Mỗi mã một đa thức
@@ -52,6 +55,9 @@ Cho $C$ là một mã cyclic độ dài $n$ với đa thức sinh $g = g_0 + \do
 1. Gọi $J$ như trong chứng minh trước. Từ $c$ thuộc $C$ đúng khi $c(x) \in J = (g)$.
 2. Theo phần 1, $c(x) = m(x) g(x)$ trong $\mathbb{F}_q[x]$, và $m$ là duy nhất. Với $c \ne 0$, ta có $\deg m = \deg c - r < n - r$. Ngược lại, mỗi $m$ như vậy cho một đa thức bậc nhỏ hơn $n$. Đa thức $m$ có $n - r$ hệ số tự do.
 3. Nếu $C \ne \{0\}$ thì $r < n$ và $g$ là một từ mã. Theo phần 1, một từ mã khác không có bậc ít nhất là $r$. Nếu nó có bậc $r$ và là monic thì nó bằng $g$.
+:::
+
+::: lean thm:cycc-generator
 :::
 
 Toàn không gian có $g = 1$. Mã không có $g = x^n - 1$, bằng 0 trong $R_n$, và phần 3 loại trường hợp này ra.

@@ -14,6 +14,9 @@ $$ \pi(p \mid k) \propto p^{a-1}(1-p)^{b-1} \cdot \binom{n}{k} p^k (1-p)^{n-k} \
 The right side is the beta density with the parameters $a + k$ and $b + n - k$, up to a constant. Two densities that are proportional are equal, since both integrate to 1. A sequence of Bernoulli trials with $k$ successes has the likelihood $p^k(1-p)^{n-k}$, which differs from the binomial one by the factor $\binom nk$.
 :::
 
+::: lean thm:conj-beta-binomial
+:::
+
 The update adds the number of successes to $a$ and the number of failures to $b$. So $a$ and $b$ act as counts of earlier successes and failures, and $a + b$ is the weight of the prior in units of observations. The prior $\operatorname{Beta}(1, 1)$ is uniform, and it counts as two observations, one of each kind.
 
 ::: example ex:conj-seeds (Minh's seeds)
@@ -71,6 +74,9 @@ With the uniform prior, after $k$ successes in $n$ independent trials, the proba
 
 ::: proof
 The posterior is $\operatorname{Beta}(k + 1, n - k + 1)$, with the mean $\frac{k+1}{n+2}$. Given $p$ and the data, trial $n + 1$ succeeds with the probability $p$, so the predictive probability is $\int_0^1 p \, \pi(p \mid k) \, dp = E(p \mid k)$.
+:::
+
+::: lean prop:conj-rule-of-succession
 :::
 
 After 14 germinations in 20, the rule gives $\frac{15}{22} = 0.682$. After $n$ successes in $n$ trials, it gives $\frac{n+1}{n+2}$, and not 1. Laplace's memoir of 1774 solves this problem for tickets drawn from an urn with an unknown proportion of white tickets [@laplace1774; @stigler1986, Chapter 3]. The rule assumes a uniform prior, and it is only as good as that assumption.

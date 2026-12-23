@@ -1,7 +1,7 @@
 ---
 title: Nhiều chiều và không gian quỹ đạo
 source: content/P4-stochastic-processes/10-brownian-construction/07-bmc-dimensions.md
-source_hash: "4dd4802d"
+source_hash: "479bca62"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:bmc-brownian-rd (Chuyển động Brown trong $\mathbb{R}^d$)
 Một quá trình $B = (B^1, \ldots, B^d)$ nhận giá trị trong $\mathbb{R}^d$ là một **chuyển động Brown d chiều** nếu các tọa độ $B^1, \ldots, B^d$ của nó là các chuyển động Brown độc lập. Với $x \in \mathbb{R}^d$, quá trình $x + B$ là chuyển động này xuất phát từ $x$.
+:::
+
+::: lean def:bmc-brownian-rd
 :::
 
 Chuyển động này tồn tại: lấy các tọa độ của một tích của $d$ không gian xác suất, mỗi không gian mang một chuyển động Brown. Với $s < t$, số gia $B_t - B_s$ có hàm mật độ $(2 \pi (t - s))^{-d/2} e^{-\lvert x \rvert^2 / (2 (t - s))}$. Hàm mật độ này chỉ phụ thuộc vào độ dài $\lvert x \rvert$, và tính đối xứng này đúng cho cả quỹ đạo.

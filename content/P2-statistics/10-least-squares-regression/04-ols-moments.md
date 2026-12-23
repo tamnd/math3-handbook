@@ -62,6 +62,9 @@ In particular $\operatorname{Var}\hat\beta_1 = \frac{\sigma^2}{S_{xx}}$, $\opera
 Here $X^{\mathsf T}X$ has the entries $n$, $\sum x_i = n\bar x$ and $\sum x_i^2 = S_{xx} + n\bar x^2$. Its determinant is $n(S_{xx} + n\bar x^2) - n^2\bar x^2 = nS_{xx}$, and the inverse of a $2 \times 2$ matrix gives the formula. Then $h_{ii} = (1, x_i)(X^{\mathsf T}X)^{-1}(1, x_i)^{\mathsf T} = \frac1n + \frac{\bar x^2 - 2x_i\bar x + x_i^2}{S_{xx}}$. The variances follow from @thm:ols-moments.
 :::
 
+::: lean prop:ols-simple-formulas
+:::
+
 The variance of the slope falls as $S_{xx}$ grows. To measure a slope well, spread the $x_i$ out. The intercept and the slope are negatively correlated when $\bar x > 0$: a line that is too steep must start too low to pass near the point of means. If we centre the $x_i$, so that $\bar x = 0$, the two estimates are uncorrelated.
 
 ::: example ex:ols-spring-se (Standard errors for the spring)

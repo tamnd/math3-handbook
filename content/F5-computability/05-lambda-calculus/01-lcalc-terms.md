@@ -14,6 +14,9 @@ Fix an infinite set of variables $x, y, z, x', \dots$. The **λ-terms** are give
 There are no other λ-terms. In this chapter "term" means λ-term.
 :::
 
+::: lean def:lcalc-term
+:::
+
 The application $M N$ is $M$ applied to $N$, and $\lambda x.\, M$ is the function that sends $x$ to $M$. Application groups to the left, so $M N P$ is $((M N) P)$, the body of a $\lambda$ goes as far right as it can, and $\lambda x y.\, M$ is $\lambda x.\, \lambda y.\, M$.
 
 A term is a tree, as @fig:lcalc-tree draws, and we define functions on terms by recursion on this tree.

@@ -8,7 +8,7 @@ Let $F$ and $G$ be two functors that we apply one after the other. The derived f
 
 By @thm:resl-complex-injective there is a quasi-isomorphism $u\colon C \to I$ to a complex of injective objects that is bounded below.
 
-::: definition def:grss-hyperderived (Hyperderived functor)
+::: definition def:grss-hyperderived (Hyperderived functor) {lean="none: Mathlib has no hyperderived functors"}
 The **hyperderived functor** of $F$ of degree $n$ at a complex $C$ is $R^nF(C) = H^n(F(I))$, where $C \to I$ is a quasi-isomorphism to a complex $I$ of injective objects that is bounded below.
 :::
 
@@ -18,11 +18,11 @@ Let $u'\colon C' \to I'$ be a second one, and let $f\colon C \to C'$ be a morphi
 
 To compute $R^nF(C)$ we want a resolution $I$ that also contains resolutions of the cohomology of $C$. We write $B^p$, $Z^p$ and $H^p$ for the coboundaries, the cocycles and the cohomology of $C$.
 
-::: definition def:grss-cartan-eilenberg (Cartan-Eilenberg resolution)
+::: definition def:grss-cartan-eilenberg (Cartan-Eilenberg resolution) {lean="none: Mathlib has no Cartan Eilenberg resolutions"}
 A **Cartan-Eilenberg resolution** of $C$ is a double complex $I$ of injective objects such that $I^{p,q} = 0$ if $q < 0$ or $C^p = 0$, with a morphism of complexes $\eta\colon C \to I^{\bullet,0}$ such that $d_{II}\eta = 0$. For each $p$ the coboundaries, the cocycles and the cohomology of the rows of $I$ at the place $p$ form complexes in the direction $q$. We ask that these three complexes, and the column $I^{p,\bullet}$, are injective resolutions of $B^p$, $Z^p$, $H^p$ and $C^p$ by the maps that $\eta$ induces.
 :::
 
-::: theorem thm:grss-cartan-eilenberg (Cartan-Eilenberg resolutions exist)
+::: theorem thm:grss-cartan-eilenberg (Cartan-Eilenberg resolutions exist) {lean="none: the statement uses Cartan Eilenberg resolutions, which Mathlib does not have"}
 1. Every complex $C$ that is bounded below has a Cartan-Eilenberg resolution $I$.
 2. The map $\eta\colon C \to \operatorname{Tot}(I)$ is a quasi-isomorphism. So $R^nF(C) \cong H^n(\operatorname{Tot}(F(I)))$.
 3. Let $I'$ be a Cartan-Eilenberg resolution of $C'$. Every morphism $C \to C'$ extends to a morphism of double complexes $I \to I'$.
@@ -50,7 +50,7 @@ A row of a Cartan-Eilenberg resolution. Each box is an object $I^{p,q}$ with its
 
 ## Two spectral sequences
 
-::: theorem thm:grss-hyperderived (Two spectral sequences of a complex)
+::: theorem thm:grss-hyperderived (Two spectral sequences of a complex) {lean="none: the statement uses hyperderived functors, which Mathlib does not have"}
 Let $F$ be additive and let $C$ be bounded below. There are two convergent spectral sequences
 $$ {}^{I}E_2^{p,q} = H^p(R^qF(C)) \Rightarrow R^{p+q}F(C) , \qquad {}^{II}E_2^{p,q} = (R^pF)(H^q(C)) \Rightarrow R^{p+q}F(C) . $$ {#eq:grss-two}
 Here $R^qF(C)$ on the left is the complex of the objects $R^qF(C^p)$. From page $2$ on both are functors of $C$.

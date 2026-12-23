@@ -1,7 +1,7 @@
 ---
 title: "Các trường chia đường tròn và các hàm L"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/06-dzet-l-functions.md
-source_hash: "9947a1dd"
+source_hash: "1fac9773"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $G$ là một nhóm abel hữu hạn có cấp $N$.
 *Phần 4.* Ánh xạ $\chi \mapsto \chi(g)$ là một đồng cấu từ $\hat G$ tới nhóm các căn bậc $f$ của đơn vị. Ảnh của nó là nhóm các căn bậc $f'$ của đơn vị với một $f' \mid f$ nào đó. Khi đó $\chi(g^{f'}) = 1$ với mọi $\chi$, nên $g^{f'} = 1$ theo phần 2, và $f' = f$. Mỗi giá trị được nhận bởi $N/f$ đặc trưng. Tích của $1 - \eta T$ theo mọi căn bậc $f$ của đơn vị $\eta$ là $1 - T^f$.
 :::
 
+::: lean lem:dzet-characters
+:::
+
 Một *đặc trưng modulo $m$* là một đặc trưng $\chi$ của nhóm $(\mathbb{Z}/m\mathbb{Z})^{\times}$. Ta mở rộng nó ra mọi số nguyên: $\chi(a)$ là giá trị tại lớp của $a$ nếu $\gcd(a, m) = 1$, và $\chi(a) = 0$ nếu không. Theo phần 1, có $\varphi(m)$ đặc trưng như vậy. Chẳng hạn, $\chi_d$ là một đặc trưng modulo $\lvert d\rvert$ theo @thm:qfld-character.
 
 Cho $m' \mid m$ và cho $\psi$ là một đặc trưng modulo $m'$. Khi đó $\chi(a) = \psi(a)$ với $\gcd(a, m) = 1$ xác định một đặc trưng modulo $m$. Ta nói rằng $\chi$ *đến từ* $\psi$, và từ môđun $m'$. Vì $(\mathbb{Z}/m\mathbb{Z})^{\times}$ ánh xạ lên $(\mathbb{Z}/m'\mathbb{Z})^{\times}$ nên các $\psi$ khác nhau cho các $\chi$ khác nhau. Một đặc trưng $\chi$ đến từ $m'$ khi và chỉ khi $\chi(a) = 1$ với mọi $a \equiv 1 \pmod{m'}$ nguyên tố cùng nhau với $m$.
@@ -40,6 +43,9 @@ Giả sử $\chi$ đến từ $m_1$ và từ $m_2$. Khi đó nó đến từ $m_
 ::: definition def:dzet-l-function (Hàm L Dirichlet)
 Ta gọi **hàm L Dirichlet** của một đặc trưng $\chi$ modulo $m$ là
 $$ L(s, \chi) = \sum_{a=1}^{\infty} \frac{\chi(a)}{a^s} . $$
+:::
+
+::: lean def:dzet-l-function
 :::
 
 Chuỗi hội tụ tuyệt đối với $\operatorname{Re} s > 1$. Vì $\chi(ab) = \chi(a)\chi(b)$ với mọi $a, b$ nên chứng minh của tích Euler cho $\zeta(s)$ cho ở đó
@@ -78,6 +84,9 @@ $$ L(s, \chi) = L(s, \chi^*)\prod_{p \mid m}(1 - \chi^*(p)p^{-s}) $$
 với $\operatorname{Re} s > 1$, và theo định lý đồng nhất thì cả với $\operatorname{Re} s > 0$. Tại $s = 1$, không nhân tử nào của tích hữu hạn là $0$, vì $\lvert\chi^*(p)p^{-1}\rvert < 1$.
 :::
 
+::: lean cor:dzet-nonvanishing
+:::
+
 ::: theorem thm:dzet-dirichlet (Định lý Dirichlet về các số nguyên tố trong cấp số cộng)
 Cho $m \geq 1$ và $\gcd(a, m) = 1$. Khi đó có một hằng số $C$ với
 $$ \left\lvert \sum_{p \equiv a \, (m)} \frac{1}{p^s} - \frac{1}{\varphi(m)}\log\frac{1}{s - 1} \right\rvert \leq C \qquad \text{với } 1 < s < 2 . $$
@@ -97,6 +106,9 @@ $$ \sum_p\frac{\chi(p)}{p^s} = \ell_\chi(s) + O(1) . $$ {#eq:dzet-log-l}
 *Lớp của $a$.* Theo phần 3 của @lem:dzet-characters cho phần tử $pa^{-1}$, tổng $\sum_\chi\chi(a)^{-1}\chi(p)$ là $\varphi(m)$ với $p \equiv a \pmod m$, và nó là $0$ với mọi số nguyên tố khác. Vậy
 $$ \sum_{p \equiv a \, (m)}\frac{1}{p^s} = \frac{1}{\varphi(m)}\sum_\chi\chi(a)^{-1}\sum_p\frac{\chi(p)}{p^s} = \frac{1}{\varphi(m)}\log\frac{1}{s-1} + O(1) . $$
 Vế phải không bị chặn khi $s \to 1$. Một tổng hữu hạn thì sẽ bị chặn.
+:::
+
+::: lean thm:dzet-dirichlet
 :::
 
 Số hạng chính như nhau với mọi lớp $a$. Vậy không lớp nào được ưu tiên, và @fig:dzet-progressions cho thấy điều này với $m = 20$. Việc tỉ số của số các số nguyên tố tới $x$ trong hai lớp dần tới $1$ là một định lý sâu hơn, do de la Vallée Poussin chứng minh [@vallee1896].

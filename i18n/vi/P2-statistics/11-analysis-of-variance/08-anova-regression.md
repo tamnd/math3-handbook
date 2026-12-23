@@ -1,7 +1,7 @@
 ---
 title: "ANOVA như một phép hồi quy"
 source: content/P2-statistics/11-analysis-of-variance/08-anova-regression.md
-source_hash: "9e6d514b"
+source_hash: "d34a5fcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ F = \frac{(\operatorname{RSS}_0 - \operatorname{RSS}_1)/(p_1 - p_0)}{\operato
 Gọi $P_0$ và $P_1$ là các phép chiếu trực giao lên $V_0$ và $V_1$, tức các [[hat-matrix|ma trận mũ]] của hai phép khớp. Vì $V_0 \subset V_1$, $P_1 - P_0$ là phép chiếu trực giao lên $L = V_1 \cap V_0^{\perp}$, có số chiều $p_1 - p_0$. Theo định lý Pythagore,
 $$ \operatorname{RSS}_0 = \lVert(I - P_0)\mathbf{Y}\rVert^2 = \lVert(P_1 - P_0)\mathbf{Y}\rVert^2 + \lVert(I - P_1)\mathbf{Y}\rVert^2 = \lVert(P_1 - P_0)\mathbf{Y}\rVert^2 + \operatorname{RSS}_1 . $$
 Đặt $\mathbf{Z} = \frac{\mathbf{Y} - \boldsymbol\mu}{\sigma}$. Vì $\boldsymbol\mu \in V_0 \subset V_1$, cả hai phép chiếu đều biến $\boldsymbol\mu$ thành 0, nên $\operatorname{RSS}_0 - \operatorname{RSS}_1 = \sigma^2\lVert(P_1 - P_0)\mathbf{Z}\rVert^2$ và $\operatorname{RSS}_1 = \sigma^2\lVert(I - P_1)\mathbf{Z}\rVert^2$. Các không gian $L$ và $V_1^{\perp}$ trực giao với nhau. Theo @thm:sdist-projection-chi-squared, hai bình phương độ dài độc lập, có phân phối $\chi^2(p_1 - p_0)$ và $\chi^2(N - p_1)$, và $F$ có phân phối của @def:sdist-f.
+:::
+
+::: lean prop:anova-nested-models
 :::
 
 Với mô hình một nhân tố, $V_1$ là không gian sinh bởi các cột chỉ thị và $V_0$ là đường thẳng của $\mathbf{1}$, tức mô hình của $H_0$. Khi đó $\operatorname{RSS}_1 = \operatorname{SSW}$, $\operatorname{RSS}_0 = \operatorname{SST}$, và thống kê là $F$ của @thm:anova-f-null. Tỉ phần $\frac{\operatorname{SSB}}{\operatorname{SST}}$ là $R^2$ của @prop:ols-r2-decomposition: với dữ liệu của Lan, $\frac{85}{133} = 0.64$.

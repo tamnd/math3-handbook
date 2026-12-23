@@ -46,6 +46,9 @@ By @thm:jor-decomposition, $V = G_{\lambda_1} \oplus \dots \oplus G_{\lambda_k}$
 Now let $J = J_{k_1}(\mu_1) \oplus \dots \oplus J_{k_s}(\mu_s)$ be any Jordan form of $T$. It is upper triangular, so $\chi_T = \chi_J = \prod_j (x - \mu_j)^{k_j}$, and part 1 follows. For part 2, $J - \lambda I$ is block diagonal, with blocks $J_{k_j}(\mu_j - \lambda)$. A block with $\mu_j \neq \lambda$ is invertible, and a block with $\mu_j = \lambda$ is the shift $N_{k_j}$, whose kernel has dimension $1$. So $\dim \ker (J - \lambda I)$ is the number of blocks with eigenvalue $\lambda$. For part 3, a polynomial $p$ kills $J$ exactly when it kills each block. The minimal polynomial of $J_k(\mu)$ is $(x - \mu)^k$, so $p$ kills $J$ exactly when each $(x - \mu_j)^{k_j}$ divides $p$. The monic $p$ of least degree with this property has, for each $\lambda$, the exponent of the largest block with eigenvalue $\lambda$.
 :::
 
+::: lean thm:jor-existence
+:::
+
 ::: example ex:jor-existence (Two Jordan forms)
 For $A$ of @ex:jor-four, the chain basis of @ex:jor-chains is a Jordan basis. With $S = [\, s_1 \mid s_2 \mid s_3 \mid s_4 \,]$, where $s_1 = (1, 0, 1, 2)$, $s_2 = (0, -1, 0, -1)$, $s_3 = e_1$ and $s_4 = e_4$,
 $$ S^{-1} A S = J_3(2) \oplus J_1(2) = \begin{bmatrix} 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 & 0 & 2 & 0 \\ 0 & 0 & 0 & 2 \end{bmatrix}. $$
@@ -56,6 +59,9 @@ The theorem reads $\chi_T$ and $m_T$ off a Jordan form. It also gives the test f
 
 ::: corollary cor:jor-complex (Each complex matrix has a Jordan form)
 Each square complex matrix $A$ is similar to a Jordan matrix: $A = S J S^{-1}$ for an invertible complex $S$ and a Jordan matrix $J$.
+:::
+
+::: lean cor:jor-complex
 :::
 
 A Jordan basis is far from unique. In @ex:jor-chains we can replace $e_1$ by $e_1 + e_4$, or by $2 e_1$, and we get another chain of length $3$. The order of the blocks is also free. Section 6.5 proves that the blocks themselves do not change: up to their order, they depend on $T$ only.

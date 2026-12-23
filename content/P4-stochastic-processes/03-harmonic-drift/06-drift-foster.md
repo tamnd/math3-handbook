@@ -26,6 +26,9 @@ $$ \mathbb{E}_a[\tau_a^+] = \sum_{j=0}^{\infty} \mathbb{E}_a\big[ \mathbf{1}_{\{
 So $a$ is positive recurrent, and by @thm:cmc-positive-recurrence every state is.
 :::
 
+::: lean thm:drift-foster
+:::
+
 This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its drift condition. Only Step 3 needs irreducibility. A walk on $\{0, \ldots, 20\}$ that stops at both ends satisfies @eq:drift-foster with $F = \{0, 20\}$ and $V(x) = \mathbb{E}_x[\tau_F]$, and it has two recurrent classes. @exr:drift-reducible treats this case.
 
 ## The queue

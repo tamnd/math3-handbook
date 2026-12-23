@@ -87,6 +87,9 @@ Compute the filters of @thm:wvlt-daubechies for $p = 2, \dots, 10$ from the zero
 State and prove in Lean 4 with Mathlib that $\big( \frac{a + b}{\sqrt2} \big)^2 + \big( \frac{a - b}{\sqrt2} \big)^2 = a^2 + b^2$ for real $a$, $b$. The lemmas `div_pow` and `Real.sq_sqrt` and the tactic `ring` are enough.
 :::
 
+::: lean exr:wvlt-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend how the numbers $7$, $-2$, $-1$, $3$, $-1$, $-2$, $1$, $1$ describe the block signal, and which of them you would drop first.

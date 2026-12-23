@@ -54,7 +54,7 @@ For the power set monad, the associative law of an algebra $a \colon \mathcal{P}
 $$ a\Bigl(\bigcup \mathcal{A}\Bigr) = a(\{a(A) : A \in \mathcal{A}\}) $$
 for each set $\mathcal{A}$ of subsets of $X$. The unit law reads $a(\{x\}) = x$.
 
-::: proposition prop:mnd-power-set-algebras (Power set algebras are complete lattices)
+::: proposition prop:mnd-power-set-algebras (Power set algebras are complete lattices) {lean="none: the order from the algebra map, the least upper bounds, the converse and the morphisms each need a separate argument with the associative law on families of sets, over 150 lines in all"}
 Let $(X, a)$ be an algebra for the power set monad. Put $x \le y$ when $a(\{x, y\}) = y$. Then $\le$ is a partial order on $X$, and $a(A)$ is the least upper bound of $A$, so $X$ is a complete lattice. Conversely, each complete lattice with $a(A) = \sup A$ is an algebra. The morphisms of algebras are the maps that preserve all least upper bounds.
 :::
 

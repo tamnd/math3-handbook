@@ -20,7 +20,7 @@ The map $\psi$ is onto by the definition of $I$. The map $\varphi$ is computed i
 $$ \tfrac{1 - \sqrt{-5}}{2}\,x = (1 - \sqrt{-5})u + 3v , $$
 since $(1 - \sqrt{-5})(1 + \sqrt{-5}) = 6$. Both maps are $R$-linear.
 
-::: theorem thm:proj-ideal-not-free (A projective ideal that is not free)
+::: theorem thm:proj-ideal-not-free (A projective ideal that is not free) {lean="none: the proof needs arithmetic in the ring ℤ[√-5], a long computation that is not in Lean yet"}
 Let $R = \mathbb{Z}[\sqrt{-5}]$ and $I = (2, 1 + \sqrt{-5})$.
 
 1. $\psi\varphi = \mathrm{id}_I$, so $R^2 \cong I \oplus \ker \psi$ and $I$ is projective.
@@ -48,7 +48,7 @@ Its trace is $1$. A direct product checks $e^2 = e$, and @alg:proj-idempotent in
 
 The ring $\mathbb{Z}[\sqrt{-5}]$ is the ring of integers of the field $\mathbb{Q}(\sqrt{-5})$. Steinitz described all finitely generated projective modules over such rings [@steinitz1911]. We state his theorem without proof; A7 proves it for Dedekind domains, and T2 uses it.
 
-::: theorem thm:proj-steinitz (Steinitz)
+::: theorem thm:proj-steinitz (Steinitz) {lean="none: the Steinitz classification of modules over a Dedekind domain is not in Mathlib"}
 Let $R$ be the ring of integers of a number field.
 
 1. For nonzero ideals $J$ and $J'$, $J \oplus J' \cong R \oplus JJ'$.

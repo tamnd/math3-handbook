@@ -19,6 +19,9 @@ Let $F > 0$ and let $\nu$ be a real number. Put $r = \nu - F \lfloor \nu/F \rflo
 4. Two different frequencies in $[0, \frac F2]$ have cosines with different samples.
 :::
 
+::: lean prop:smpl-folding
+:::
+
 Part 1 is the computation above. For part 2, the points $jF$ cut the line, and each number has a distance of at most $\frac F2$ to the nearest of them. @exr:smpl-folding asks for the details. For $\nu = \frac F2$ both $j = 0$ and $j = 1$ give the value $\frac F2$, but the value is still unique.
 
 The frequency $\frac F2$ is the **folding frequency** of the rate $F$. The name comes from the graph in @fig:smpl-folding. Mark the frequencies on a strip of paper, and fold it at every multiple of $\frac F2$. Then all the frequencies with the same samples lie on top of each other.

@@ -69,6 +69,9 @@ With subsets written as bit masks, the inverse image is a short loop. Bit $i$ of
 3. | | if $f(i) \in S$, put $i$ in $f^{-1}(S)$
 :::
 
+::: lean alg:eqv-boolean
+:::
+
 ```go file=examples/F6/equiv/equiv.go region=boolean
 out := make([]int, 1<<n)
 for S := range out {
@@ -86,7 +89,7 @@ The test `TestInverseImageIsABooleanMap` takes $f = (0, 0, 1)$ from three points
 
 For a finite abelian group $A$, the character group is $\widehat{A} = \operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$, as in @exr:fnt-character-dual.
 
-::: proposition prop:eqv-finite-abelian (Finite abelian groups are dual to themselves)
+::: proposition prop:eqv-finite-abelian (Finite abelian groups are dual to themselves) {lean="none: Mathlib gives the double dual bijection for one finite abelian group but has no category of finite abelian groups, no dual functor and no natural double dual isomorphism, and building these is long"}
 The contravariant functor $A \mapsto \widehat{A}$ is a dual equivalence of the category of finite abelian groups with itself.
 :::
 

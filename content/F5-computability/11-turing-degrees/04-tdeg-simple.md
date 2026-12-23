@@ -8,6 +8,9 @@ Every creative set is a copy of $K$. Post looked for an undecidable c.e. set tha
 A c.e. set $S$ is **simple** if $\overline{S}$ is infinite and $\overline{S}$ contains no infinite c.e. set. Equivalently, $\overline{S}$ is infinite and $S$ meets every infinite $W_e$.
 :::
 
+::: lean def:tdeg-simple
+:::
+
 A simple set is not decidable: if it were, $\overline{S}$ would be an infinite c.e. set inside $\overline{S}$. Let $W_{e, s}$ be the set of $x < s$ such that $P_e$ halts on $x$ within $s$ steps. For each $x$, "$x \in W_{e, s}$" is decidable in $e$, $x$ and $s$. Also $W_{e, s} \subseteq W_{e, s + 1}$, and $W_e$ is the union of the $W_{e, s}$.
 
 ::: algorithm alg:tdeg-simple (Post's simple set)

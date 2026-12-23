@@ -13,6 +13,9 @@ $$ d = \begin{cases} 4m & \text{if } m \equiv 2, 3 \pmod 4, \\ m & \text{if } m 
 A **fundamental discriminant** is the discriminant of a quadratic field. So it is an integer $d \neq 1$ of one of two kinds: $d \equiv 1 \pmod 4$ is squarefree, or $d = 4m$ with $m$ squarefree and $m \equiv 2, 3 \pmod 4$.
 :::
 
+::: lean def:qfld-fundamental
+:::
+
 In both cases $K = \mathbb{Q}(\sqrt d)$, so $d$ determines $K$. We also have
 $$ \mathcal{O}_K = \Bigl\{ \frac{x + y\sqrt d}{2} : x, y \in \mathbb{Z},\ x - dy \text{ even} \Bigr\} , \qquad \operatorname{N}\Bigl(\frac{x + y\sqrt d}{2}\Bigr) = \frac{x^2 - dy^2}{4} . $$ {#eq:qfld-integers}
 The fundamental discriminants nearest to $0$ are $-3, -4, -7, -8, -11$ below, and $5, 8, 12, 13, 17$ above. The numbers $-12$ and $-16$ are not on the list. They are discriminants of the smaller rings $\mathbb{Z}[\sqrt{-3}]$ and $\mathbb{Z}[2i]$.
@@ -37,6 +40,9 @@ By @prop:ramk-quadratic a prime $p$ is ramified in $K$ when $p \mid d$, and othe
 The **character of a quadratic field** with discriminant $d$ is the function $\chi_d$ on the positive integers with $\chi_d(1) = 1$ and $\chi_d(nn') = \chi_d(n)\chi_d(n')$ that has for primes $p$ the values
 $$ \chi_d(p) = \begin{cases} 1 & \text{if } p \text{ splits in } K, \\ -1 & \text{if } p \text{ is inert}, \\ 0 & \text{if } p \text{ is ramified}. \end{cases} $$
 It is also called the **Kronecker symbol** of $d$.
+:::
+
+::: lean def:qfld-character
 :::
 
 The definition looks at one prime after the other. Reciprocity turns it into a table. For the prime discriminants we define functions $\nu$ on the positive integers $n$ by Jacobi symbols:

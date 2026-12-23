@@ -58,3 +58,6 @@ Use the Go package `examples/F5/univ`, with `go test ./F5/univ` from `examples`,
 ::: exercise exr:halt-lean {level=2 lean=true}
 In Lean with Mathlib, prove `¬ComputablePred fun c => (Nat.Partrec.Code.eval c 0).Dom` from `ComputablePred.halting_problem`. Then read the statements of `ComputablePred.halting_problem_re` and `Nat.Partrec.Code.eval_part`, and say which results of this chapter they match.
 :::
+
+::: lean exr:halt-lean
+:::

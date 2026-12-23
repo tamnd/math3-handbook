@@ -1,7 +1,7 @@
 ---
 title: "Chuỗi Dirichlet"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/02-dzet-series.md
-source_hash: "0c312bf9"
+source_hash: "4367fd0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hàm zeta $\zeta(s) = \sum m^{-s}$ của N5 có một cực điểm tại $s = 1
 Một **chuỗi Dirichlet** là một chuỗi có dạng
 $$ f(s) = \sum_{m=1}^{\infty} \frac{a_m}{m^s}, \qquad m^s = e^{s\log m} , $$
 với các hệ số phức $a_m$ và một biến phức $s$.
+:::
+
+::: lean def:dzet-dirichlet-series
 :::
 
 Ta viết $\operatorname{Re} s$ cho phần thực của $s$. Giá trị tuyệt đối của $m^{-s}$ là $m^{-\operatorname{Re} s}$. Một chuỗi lũy thừa hội tụ trong một đĩa. Với một chuỗi Dirichlet, đĩa trở thành một nửa mặt phẳng, và sự hội tụ tại một điểm cho sự hội tụ trong cả nửa mặt phẳng ở bên phải điểm đó.
@@ -47,6 +50,9 @@ thác triển thành một hàm chỉnh hình trên nửa mặt phẳng $\operat
 Ta có $\lvert A(m) \rvert \leq (\lvert c \rvert + C)m$ với $m \geq 1$, vì $m^b \leq m$. Vậy chuỗi hội tụ với $\operatorname{Re} s > 1$ theo phần 1 của @prop:dzet-half-plane. Trong nửa mặt phẳng này, chuỗi của $\zeta(s)$ cũng hội tụ, và
 $$ f(s) = c\,\zeta(s) + \sum_{m=1}^{\infty}\frac{a_m - c}{m^s} . $$ {#eq:dzet-split}
 Tổng của $m$ hệ số đầu tiên của chuỗi cuối là $A(m) - cm$. Theo phần 1 của @prop:dzet-half-plane, chuỗi này hội tụ với $\operatorname{Re} s > b$, và tổng của nó chỉnh hình ở đó. Hàm $\zeta(s) - \frac{1}{s-1}$ thác triển thành một hàm chỉnh hình trên $\operatorname{Re} s > 0$ (N5, @thm:gz-zeta-continuation). Vì $b \geq 0$ nên nó chỉnh hình trên $\operatorname{Re} s > b$. Theo @eq:dzet-split, hàm $f(s) - \frac{c}{s-1}$ là $c$ nhân thác triển này cộng với chuỗi cuối.
+:::
+
+::: lean thm:dzet-tauberian-easy
 :::
 
 Cận phải đúng với một số mũ $b$ nhỏ hơn $1$. Từ $A(m)/m \to c$, ta không được nửa mặt phẳng nào lớn hơn $\operatorname{Re} s > 1$. Con đường ngược lại, từ một cực điểm tới các tổng $A(m)$, khó hơn. Các định lý loại đó được gọi là các định lý *Tauber*.

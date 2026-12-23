@@ -1,14 +1,14 @@
 ---
 title: "Liên kết: đại số Lie nửa đơn"
 source: content/A10-homological-algebra/07-lie-hochschild/09-lieh-semisimple.md
-source_hash: "188c64e4"
+source_hash: "f12eaab5"
 translator: agent
 reviewed_by: ""
 ---
 
 Mục này dành cho người đọc A9, và mọi đại số Lie ở đây có số chiều hữu hạn trên $\mathbb{C}$. A9 chứng minh định lý Poincaré, Birkhoff và Witt (@thm:pbw-theorem), nên với nó, giải thức của @thm:lieh-resolution là đầy đủ. Một đại số Lie $\mathfrak{g} \neq 0$ là nửa đơn khi $0$ là iđêan giải được duy nhất của nó (@def:nsol-semisimple). Với các đại số này, ta chứng minh các bổ đề Whitehead, rồi chứng minh định lý Levi mà A9 phát biểu.
 
-::: theorem thm:lieh-whitehead-semisimple (Các bổ đề Whitehead)
+::: theorem thm:lieh-whitehead-semisimple (Các bổ đề Whitehead) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 Cho $\mathfrak{g}$ là một đại số Lie nửa đơn trên $\mathbb{C}$ và $M$ là một $\mathfrak{g}$-môđun có số chiều hữu hạn. Khi đó $H^1(\mathfrak{g}, M) = 0$ và $H^2(\mathfrak{g}, M) = 0$. Nếu $M$ là đơn và không tầm thường, thì $H^q(\mathfrak{g}, M) = 0$ với mọi $q$.
 :::
 
@@ -24,7 +24,7 @@ Vậy $\varphi$ là một phép suy dẫn vào $\mathfrak{g}^\ast$, do đó $\va
 
 Chứng minh của @cor:lieh-reducible chỉ cần $H^1 = 0$. Vậy nó là một chứng minh thứ hai của định lý Weyl (@thm:ssla-weyl). Từ $H^2 = 0$, ta có một định lý mới. Căn $\operatorname{Rad}\mathfrak{g}$ là iđêan giải được lớn nhất của $\mathfrak{g}$ (@def:nsol-radical).
 
-::: theorem thm:lieh-levi (Levi)
+::: theorem thm:lieh-levi (Levi) {lean="none: chứng minh cần phân tích Levi, mà Mathlib không có"}
 Cho $\mathfrak{g}$ là một đại số Lie có số chiều hữu hạn trên $\mathbb{C}$ với căn $\mathfrak{r}$. Khi đó $\mathfrak{g}$ có một đại số con $\mathfrak{s}$ với $\mathfrak{g} = \mathfrak{s} \oplus \mathfrak{r}$ như các không gian vectơ.
 :::
 

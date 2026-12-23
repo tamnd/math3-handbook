@@ -10,6 +10,9 @@ Throughout, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ is the Lorentz 
 The **Klein model** of the hyperbolic plane is the open unit disc $D = \{[x] \in \mathbb{RP}^2 : \langle x, x \rangle < 0\}$, which is $\{u \in \mathbb{R}^2 : |u| < 1\}$ in the chart. Its lines are the chords, the nonempty sets $D \cap \ell$ for lines $\ell$ of $\mathbb{RP}^2$. Its motions are the projective transformations of $\mathbb{RP}^2$ that map $C$ onto itself.
 :::
 
+::: lean def:erl-klein-model
+:::
+
 A line through a point $P$ of $D$ meets the circle $C$ in exactly two points, its ends. The distance of two points uses the two ends of their chord, as in @fig:erl-klein-model.
 
 ::: definition def:erl-cayley-klein-distance (Cayley-Klein distance) {lean="none: the definition uses the cross ratio of four points of a line in the projective plane, which this library has not defined yet"}
