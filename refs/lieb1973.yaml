@@ -1,0 +1,12 @@
+key: lieb1973
+type: article
+authors: [Elliott H. Lieb]
+title: Convex trace functions and the Wigner-Yanase-Dyson conjecture
+journal: Advances in Mathematics
+volume: 11
+number: 3
+year: 1973
+pages: 267-288
+doi: 10.1016/0001-8708(73)90011-x
+open: false
+note: Proves the concavity of tr exp(H + log A) in the positive definite matrix A.

@@ -42,7 +42,7 @@ A statement about categories is a statement built from objects, morphisms, sourc
 
 A statement $S$ is true of a morphism $f^{\mathrm{op}}$ in $\mathcal{C}^{\mathrm{op}}$ exactly when its dual is true of $f$ in $\mathcal{C}$. For example, $f^{\mathrm{op}}$ is a monomorphism of $\mathcal{C}^{\mathrm{op}}$ exactly when $f$ is an epimorphism of $\mathcal{C}$, since $f^{\mathrm{op}} \circ g^{\mathrm{op}} = f^{\mathrm{op}} \circ h^{\mathrm{op}}$ says $g \circ f = h \circ f$.
 
-::: theorem thm:cat-duality (The duality principle)
+::: theorem thm:cat-duality (The duality principle) {lean="none: the principle speaks about all statements in the language of categories, and Lean has no object for such statements, only the opposite category itself"}
 If a statement about categories holds in every category, then its dual statement holds in every category.
 :::
 

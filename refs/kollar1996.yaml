@@ -1,0 +1,12 @@
+key: kollar1996
+type: article
+authors: [János Kollár, Lajos Rónyai, Tibor Szabó]
+title: Norm-graphs and bipartite Turán numbers
+journal: Combinatorica
+volume: 16
+number: 3
+year: 1996
+pages: 399-406
+doi: 10.1007/BF01261323
+open: false
+note: Defines the norm graphs, which contain no K_{s,t} for t larger than s!.

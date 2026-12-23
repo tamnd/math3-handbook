@@ -35,7 +35,7 @@ The action of $X$ and $\partial$ on $1, x, \dots, x^4$. Each arrow to the right 
 Each element of $A_1$ has a unique form $P = \sum_{i=0}^{m} f_i(x) \partial^i$. If such a sum is $0$ as an operator, take the least $i$ with $f_i \neq 0$ and apply the sum to $x^i$. The result is $i! \, f_i(x) = 0$, a contradiction. For $f_m \neq 0$, call $m$ the order of $P$. By induction on $i$, the relation @eq:lmod-weyl gives
 $$ \partial^i X - X \partial^i = i \, \partial^{i-1} . $$ {#eq:artw-weyl-commutator}
 
-::: proposition prop:artw-weyl-simple (The Weyl algebra is simple and not Artinian)
+::: proposition prop:artw-weyl-simple (The Weyl algebra is simple and not Artinian) {lean="none: the proof needs the Weyl algebra as a ring of operators on polynomials and a long commutator argument, which are not in Lean yet"}
 Let $k$ be a field of characteristic $0$. Then $A_1(k)$ is a simple ring, and it is neither left Artinian nor a matrix ring over a division ring.
 :::
 

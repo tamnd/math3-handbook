@@ -23,7 +23,7 @@ converges for $|w - 1| < 1$. For $|z| < \ln 2$ we have $|e^z - 1| \le e^{|z|} - 
 $$ \ell(e^z) \cdot \frac{e^z - 1}{z} = 1 . $$ {#eq:gexp-inverse-series}
 This is an identity of convergent power series in $z$, so it also holds for a linear map in place of $z$ if its norm is less than $\ln 2$. In the same way $\log(e^A) = A$ if $|A| < \ln 2$, and $e^{\log W} = W$ if $|W - 1| < 1$.
 
-::: theorem thm:gexp-bch-integral (The product as an integral)
+::: theorem thm:gexp-bch-integral (The product as an integral) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 Let $X, Y \in \mathfrak{g}$ with $C(|X| + |Y|) < \ln 2$, and let $W(s) = e^{s \operatorname{ad} X} e^{s \operatorname{ad} Y}$. Then $|W(s) - 1| < 1$ for $0 \le s \le 1$, and the element
 $$ X * Y = \int_0^1 \ell\big( W(s) \big) \big( X + e^{s \operatorname{ad} X} Y \big) \, ds $$ {#eq:gexp-bch-integral}
 of $\mathfrak{g}$ satisfies $\exp(X * Y) = \exp X \exp Y$.
@@ -53,7 +53,7 @@ The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer li
 
 For a word in the letters $X$ and $Y$ let the bracket of the word be nested to the right. So $[XYX] = [X, [Y, X]]$, a word of one letter is its own bracket, and $[X^p Y^q]$ stands for the word with $p$ letters $X$ and then $q$ letters $Y$.
 
-::: theorem thm:gexp-dynkin (Dynkin's series)
+::: theorem thm:gexp-dynkin (Dynkin's series) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 Let $r = C(|X| + |Y|) < \ln 2$. Then
 $$ X * Y = \sum_{k \ge 1} \frac{(-1)^{k - 1}}{k} \sum \frac{[X^{p_1} Y^{q_1} X^{p_2} Y^{q_2} \cdots X^{p_k} Y^{q_k}]}{(p_1 + q_1 + \dots + p_k + q_k) \; p_1! \, q_1! \cdots p_k! \, q_k!} , $$ {#eq:gexp-dynkin}
 where the inner sum is over the integers $p_i, q_i \ge 0$ with $p_i + q_i \ge 1$. The series converges absolutely. Let $Z_n$ be the sum of its terms with $n$ letters. Then
@@ -86,7 +86,7 @@ The error of the partial sums of $X * Y$ by degree, on a logarithmic scale. Lowe
 
 The bound $\ln 2$ is not needed if long brackets vanish. Chapter 11 uses this case.
 
-::: proposition prop:gexp-nilpotent (Nilpotent Lie algebras)
+::: proposition prop:gexp-nilpotent (Nilpotent Lie algebras) {lean="none: the statement uses the local product X * Y of the Baker, Campbell and Hausdorff formula, which this library has not defined yet"}
 Let $\mathfrak{g}$ be a [[nilpotent-lie-algebra|nilpotent Lie algebra]], and let all brackets $[X_1, [X_2, \dots, [X_c, X_{c + 1}] \dots ]]$ of $c + 1$ elements be $0$.
 
 1. $Z_n = 0$ for $n > c$, so $X * Y = Z_1 + \dots + Z_c$ is a polynomial map, and $\exp(X * Y) = \exp X \exp Y$ for all $X, Y \in \mathfrak{g}$.
@@ -106,7 +106,7 @@ For the Heisenberg algebra (@eq:gliea-heisenberg) $c = 2$, and $X * Y = X + Y + 
 Two Lie groups $G$ and $H$ are **locally isomorphic groups** if there is a diffeomorphism $f \colon U \to V$ between neighborhoods of $e$ in $G$ and in $H$, with $f(gh) = f(g) f(h)$ for all $g, h \in U$ with $gh \in U$.
 :::
 
-::: corollary cor:gexp-local-group (Local isomorphism)
+::: corollary cor:gexp-local-group (Local isomorphism) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}
 Two Lie groups are locally isomorphic exactly if their Lie algebras are isomorphic.
 :::
 

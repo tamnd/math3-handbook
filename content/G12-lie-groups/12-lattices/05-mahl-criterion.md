@@ -42,7 +42,7 @@ The lattices $\operatorname{diag}(1/t, t)\mathbb{Z}^2$ for $t = 1$, $1.5$ and $2
 The criterion is about lattices with a fixed covolume. The lattices $t\mathbb{Z}^n$ for $t \ge 1$ have no short vectors, but no compact set of matrices gives them all. For lattices with any covolume one needs two bounds: $\ell(\Lambda) \ge r$ and an upper bound for the covolume.
 :::
 
-::: corollary cor:mahl-systole (The best lattices exist)
+::: corollary cor:mahl-systole (The best lattices exist) {lean="none: the statement uses the length of a shortest nonzero vector of a lattice, which this library has not defined yet"}
 The function $\ell$ has a maximum on $X_n$, and $1 \le \max\ell \le (4/3)^{(n - 1)/4}$. For $n = 2$ the maximum is $(4/3)^{1/4} \approx 1.0746$, and only the rotated copies of the hexagonal lattice have it.
 :::
 

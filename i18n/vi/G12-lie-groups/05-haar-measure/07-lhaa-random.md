@@ -1,7 +1,7 @@
 ---
 title: "Các ma trận ngẫu nhiên"
 source: content/G12-lie-groups/05-haar-measure/07-lhaa-random.md
-source_hash: "5452e0b8"
+source_hash: "ca0ae08b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một số chuẩn tắc có mật độ $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ trên
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
 Nó chỉ phụ thuộc vào độ dài của $M$ trong $\mathbb{R}^{n^2}$. [[qr-factorization|Phân tích]] $M = QR$ của một ma trận khả nghịch, với $Q \in O(n)$ và $R$ là ma trận tam giác trên có đường chéo *dương*, là kết quả của [[gram-schmidt|quá trình Gram-Schmidt]] trên các cột.
 
-::: proposition prop:lhaa-qr (Gram-Schmidt với các phần tử chuẩn tắc)
+::: proposition prop:lhaa-qr (Gram-Schmidt với các phần tử chuẩn tắc) {lean="none: Mathlib có quá trình Gram-Schmidt, nhưng không có phân phối của nhân tử Q của một ma trận ngẫu nhiên"}
 Cho $M$ là một ma trận ngẫu nhiên $n \times n$ có các phần tử chuẩn tắc độc lập. Khi đó $M$ khả nghịch với xác suất $1$, và nhân tử $Q$ của $M = QR$, với $R$ là ma trận tam giác trên có đường chéo dương, có phân phối $\mu_{O(n)}$.
 :::
 

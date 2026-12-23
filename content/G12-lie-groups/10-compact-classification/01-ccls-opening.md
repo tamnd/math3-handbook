@@ -4,7 +4,7 @@ title: Four groups with one Lie algebra
 
 Let $G_0 = SU(2) \times SU(2)$ with the maximal torus $T_0$ of the pairs $(d(s), d(t))$, where $d(t) = \operatorname{diag}(e^{it}, e^{-it})$. The center is $\{(\pm1, \pm1)\}$, isomorphic to $\mathbb{Z}/2 \times \mathbb{Z}/2$. Its subgroups are the trivial one, three of order $2$, and the whole center. A connected group with the Lie algebra $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ is $G_0/\Gamma$ with a discrete central subgroup $\Gamma$, because $G_0$ is simply connected (@thm:lcor-universal-cover-group). So $\Gamma$ is one of the five.
 
-::: proposition prop:ccls-four-groups (The groups with the algebra $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$)
+::: proposition prop:ccls-four-groups (The groups with the algebra $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$) {lean="none: the proof needs the universal covering group, which Mathlib does not have"}
 Each connected Lie group with a Lie algebra isomorphic to $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ is isomorphic to exactly one of
 $$ SU(2) \times SU(2) , \quad SO(3) \times SU(2) , \quad SO(4) , \quad SO(3) \times SO(3) . $$
 :::

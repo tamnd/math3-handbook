@@ -1,14 +1,14 @@
 ---
 title: "Các nhóm con Lie"
 source: content/G12-lie-groups/03-closed-subgroups/03-gsub-lie-subgroups.md
-source_hash: "85d5fdd1"
+source_hash: "1a7feb14"
 translator: agent
 reviewed_by: ""
 ---
 
 Đường thẳng trù mật $L_{\sqrt 2}$ không đóng, nhưng nó không hề là một tập con hỗn độn. Nó là ảnh của nhóm Lie $\mathbb{R}$ qua một đồng cấu đơn ánh. Các nhóm con như vậy xuất hiện thường xuyên, vì mỗi đại số con ứng với một nhóm con như vậy (Chương 4). Chúng cần một tên riêng.
 
-::: definition def:gsub-lie-subgroup (Nhóm con Lie)
+::: definition def:gsub-lie-subgroup (Nhóm con Lie) {lean="none: định nghĩa dùng đa tạp con dìm, mà Mathlib không có"}
 Một **nhóm con Lie** của một nhóm Lie $G$ là một nhóm con $H$ cùng một tôpô và một cấu trúc trơn làm cho $H$ thành một nhóm Lie và làm cho phép bao hàm $H \to G$ thành một [[immersion|phép dìm]].
 :::
 
@@ -16,7 +16,7 @@ Tôpô của $H$ không nhất thiết là tôpô không gian con. Nó có thể
 
 Nếu $F \colon K \to G$ là một đồng cấu đơn ánh bất kỳ giữa các nhóm Lie thì $F$ là một phép dìm (@prop:gliea-constant-rank). Vậy $F(K)$ là một nhóm con Lie, với cấu trúc trơn của $K$.
 
-::: proposition prop:gsub-embedded-closed (Nhúng nghĩa là đóng)
+::: proposition prop:gsub-embedded-closed (Nhúng nghĩa là đóng) {lean="none: phát biểu dùng nhóm con Lie, mà thư viện này chưa định nghĩa"}
 Cho $H$ là một nhóm con Lie của $G$, với tôpô của $H$ có một cơ sở đếm được. Khi đó $H$ là một đa tạp con nhúng của $G$ khi và chỉ khi $H$ là một tập con đóng của $G$.
 :::
 

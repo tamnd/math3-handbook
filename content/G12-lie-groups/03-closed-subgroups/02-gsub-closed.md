@@ -9,7 +9,7 @@ $$ \mathfrak{h} = \{ X \in \mathfrak{g} : \exp(tX) \in H \text{ for all } t \in 
 
 ## Limits of directions
 
-::: lemma lem:gsub-limit (Limits of directions)
+::: lemma lem:gsub-limit (Limits of directions) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $H$ be a closed subgroup of $G$. Let $X_k \in \mathfrak{g}$ with $X_k \ne 0$, $X_k \to 0$ and $\exp X_k \in H$ for all $k$. If $X_k/|X_k| \to X$, then $X \in \mathfrak{h}$.
 :::
 
@@ -27,7 +27,7 @@ The limit lemma. (a) Logarithms $X_k$ of elements of $H$, with their multiples $
 
 ## The theorem
 
-::: theorem thm:gsub-closed-subgroup (Closed subgroups are Lie groups)
+::: theorem thm:gsub-closed-subgroup (Closed subgroups are Lie groups) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $H$ be a closed subgroup of a Lie group $G$. Then $H$ is an [[embedded-submanifold|embedded submanifold]] of $G$ and a Lie group with this smooth structure. Its Lie algebra is the subalgebra $\mathfrak{h}$ of @eq:gsub-algebra.
 :::
 
@@ -56,7 +56,7 @@ A neighborhood $W$ of $e$, for $G = T^2$ and $H = L_{2/3}$. (a) $W$ on the torus
 
 A subgroup that is defined by equations between continuous functions is closed. So it is a Lie group, and only its Lie algebra is left to find.
 
-::: corollary cor:gsub-centralizer (Centralizers, normalizers and stabilizers)
+::: corollary cor:gsub-centralizer (Centralizers, normalizers and stabilizers) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 Let $G$ be a Lie group.
 
 1. For a subset $S$ of $G$ the [[centralizer|centralizer]] $Z_G(S) = \{ g : gs = sg \text{ for all } s \in S \}$ is a closed subgroup. Its Lie algebra is $\{ X : \operatorname{Ad}(s)X = X \text{ for all } s \in S \}$.

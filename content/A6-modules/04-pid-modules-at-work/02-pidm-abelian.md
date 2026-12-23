@@ -26,7 +26,7 @@ The remaining $d_i$ are the invariant factors of @cor:snf-abelian-groups, and $n
 
 By @cor:snf-abelian-groups, part 3, a finite abelian group is a direct sum of cyclic groups of prime power order, and these orders are fixed by the group. So the abelian groups of order $p^e$ correspond to the partitions of $e$, and for $n = p_1^{e_1} \cdots p_s^{e_s}$ we choose one partition for each prime.
 
-::: proposition prop:pidm-count-360 (The abelian groups of order 360)
+::: proposition prop:pidm-count-360 (The abelian groups of order 360) {lean="none: the count needs the classification of finite abelian groups with uniqueness and a count of partitions, a long argument that is not in Lean yet"}
 There are exactly six abelian groups of order $360 = 2^3 \cdot 3^2 \cdot 5$ up to isomorphism. Their invariant factors are
 $$ [360], \quad [3, 120], \quad [2, 180], \quad [6, 60], \quad [2, 2, 90], \quad [2, 6, 30] , $$
 and the numbers of their elements of order $2$ and of order $3$ are, in this order, $(1, 2)$, $(1, 8)$, $(3, 2)$, $(3, 8)$, $(7, 2)$ and $(7, 8)$. So these two numbers tell the six groups apart.

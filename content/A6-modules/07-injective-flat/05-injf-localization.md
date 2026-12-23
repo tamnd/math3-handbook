@@ -46,7 +46,7 @@ So $\mathbb{Q} \otimes M \cong S^{-1}M$ with $S = \mathbb{Z} \setminus \{0\}$, w
 $$ \mathbb{Z}_{(p)} \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e . $$ {#eq:injf-zp-zn}
 This gives the localizations of each finite abelian group from its invariant factors.
 
-::: algorithm alg:injf-localize (Localizing a finite abelian group)
+::: algorithm alg:injf-localize (Localizing a finite abelian group) {lean="none: the proof needs the localization of a finite cyclic group at a prime and the bookkeeping of invariant factors, which Mathlib does not have"}
 Input: the invariant factors $d_1 \mid d_2 \mid \dots \mid d_k$ of a finite abelian group $A$, and a prime $p$. Output: the invariant factors of $A_{(p)}$.
 
 1. for each $i$: $e_i \gets$ the exponent of $p$ in $d_i$

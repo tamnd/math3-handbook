@@ -12,7 +12,7 @@ For $t \in T$ let
 $$ J(t) = \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 = \prod_{\alpha \in \Phi} (1 - e^{\alpha}(t)) . $$ {#eq:wint-density}
 The two products agree, because $\overline{e^\alpha(t)} = e^{-\alpha}(t)$. By @lem:mtor-regular $J(t) = 0$ exactly if $t$ is singular. We need the total mass of $J$, and for it the denominator identity of A9.
 
-::: lemma lem:wint-denominator (The denominator on the torus)
+::: lemma lem:wint-denominator (The denominator on the torus) {lean="none: the statement uses the Weyl denominator, which this library has not defined yet"}
 For $w \in W$ let $\det(w) = \pm1$ be the determinant of $w$ on $i\mathfrak{t}$. Then $w\rho - \rho$ is a sum of roots, so it is in $X^*(T)$, and
 $$ \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) = \sum_{w \in W} \det(w)\, e^{w\rho - \rho} \quad \text{on } T , \qquad \int_T J(t) \, dt = |W| . $$ {#eq:wint-denominator}
 :::
@@ -30,7 +30,7 @@ Let $H_\rho \in i\mathfrak{t}$ be the element with $(H_\rho, H) = \rho(H)$, for 
 The group $G$ acts on $G/T$. Let $d(gT)$ be the measure on $G/T$ that is the image of $dg$ under $G \to G/T$. It is invariant and has the total mass $1$, and
 $$ \int_{G/T} F(gT) \, d(gT) = \int_G F(gT) \, dg . $$ {#eq:wint-quotient}
 
-::: theorem thm:wint-integration (Weyl integration formula)
+::: theorem thm:wint-integration (Weyl integration formula) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group with a maximal torus $T$. For each continuous function $f \colon G \to \mathbb{C}$
 $$ \int_G f(x) \, dx = \frac{1}{|W|}\int_T \Big( \int_{G/T} f(gtg^{-1}) \, d(gT) \Big) \prod_{\alpha \in \Phi^+} |1 - e^{-\alpha}(t)|^2 \, dt . $$ {#eq:wint-integration}
 The formula also holds for each Borel function $f \ge 0$, and for each $f \in L^1(G)$. If $f$ is a class function, then
@@ -66,7 +66,7 @@ because $R(\theta)$ and $R(-\theta)$ are conjugate. This is the density of the a
 
 ## The eigenvalues of a random unitary matrix
 
-::: corollary cor:wint-eigenvalues (Eigenvalues of a random unitary matrix)
+::: corollary cor:wint-eigenvalues (Eigenvalues of a random unitary matrix) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
 Let $f$ be a continuous function on $U(1)^n$ that does not change when its arguments are permuted. For $g \in U(n)$ let $f(g)$ be its value at the eigenvalues of $g$, with multiplicity. Then
 $$ \int_{U(n)} f(g) \, dg = \frac{1}{n!\,(2\pi)^n}\int_{[0, 2\pi]^n} f(e^{i\theta_1}, \dots, e^{i\theta_n}) \prod_{j<k} |e^{i\theta_j} - e^{i\theta_k}|^2 \, d\theta_1 \cdots d\theta_n . $$ {#eq:wint-eigenvalues}
 :::

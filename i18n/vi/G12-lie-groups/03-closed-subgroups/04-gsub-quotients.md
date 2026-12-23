@@ -1,7 +1,7 @@
 ---
 title: "Các không gian lớp kề"
 source: content/G12-lie-groups/03-closed-subgroups/04-gsub-quotients.md
-source_hash: "3544206b"
+source_hash: "9081ac02"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $G = \mathbb{R}$ và $H = \mathbb{Q}$. Một tập mở khác rỗng $V$ c�
 
 ## Định lý
 
-::: theorem thm:gsub-quotient (Đa tạp thương)
+::: theorem thm:gsub-quotient (Đa tạp thương) {lean="none: Mathlib không có cấu trúc trơn trên thương G/H"}
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$.
 
 1. $G/H$ là một không gian Hausdorff, và nó có đúng một cấu trúc trơn mà với nó $\pi \colon G \to G/H$ là một [[submersion|phép ngập]]. Số chiều của nó là $\dim G - \dim H$.
@@ -48,7 +48,7 @@ Một lát cắt với $G = T^2$ và $H = L_{2/3}$. (a) Lát cắt $\exp V$ là 
 
 ## Các nhóm thương
 
-::: corollary cor:gsub-quotient-group (Nhóm thương và đồng cấu)
+::: corollary cor:gsub-quotient-group (Nhóm thương và đồng cấu) {lean="none: chứng minh cần cấu trúc trơn trên thương G/H, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie và $N$ là một nhóm con chuẩn tắc đóng.
 
 1. $G/N$ là một nhóm Lie. Đại số Lie $\mathfrak{n}$ của $N$ là một iđêan của $\mathfrak{g}$, và đại số Lie của $G/N$ là $\mathfrak{g}/\mathfrak{n}$.

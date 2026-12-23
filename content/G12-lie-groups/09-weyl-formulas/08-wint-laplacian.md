@@ -10,7 +10,7 @@ Choose a scalar product on $\mathfrak{g}$ that $\operatorname{Ad}(G)$ keeps, and
 $$ \Omega f = \sum_{k=1}^d X_k(X_kf) . $$ {#eq:wint-omega}
 It does not depend on the basis, because the matrix from one orthonormal basis to another is orthogonal. It is the [[laplace-beltrami|Laplace-Beltrami operator]] of the metric: the flow of $X_k$ consists of right translations, which keep the Haar measure, so $\operatorname{div} X_k = 0$, and the proof of @prop:sutw-casimir applies. With @eq:mtor-form the scalar product gives scalar products on $i\mathfrak{t}$ and on $i\mathfrak{t}^*$. We write $|\mu|^2 = (\mu, \mu)$ in this section.
 
-::: proposition prop:wint-laplacian (Eigenvalues of the Laplace operator)
+::: proposition prop:wint-laplacian (Eigenvalues of the Laplace operator) {lean="none: the statement uses the Laplace operator of a compact Lie group, which Mathlib does not have"}
 Each matrix coefficient $\varphi$ of $V(\lambda)$ satisfies
 $$ -\Omega\varphi = c_\lambda\varphi , \qquad c_\lambda = |\lambda + \rho|^2 - |\rho|^2 = |\lambda|^2 + 2(\lambda, \rho) . $$ {#eq:wint-casimir}
 Moreover $c_\lambda > 0$ for $\lambda \ne 0$.
@@ -40,7 +40,7 @@ For $\lambda \in X^*(T)$ let $\Gamma(\lambda)$ be the space of the smooth functi
 $$ f(gt) = e^{-\lambda}(t)f(g) \;\; (t \in T) , \qquad Zf = 0 \;\; (Z \in \mathfrak{g}_{-\alpha}, \; \alpha \in \Phi^+) . $$ {#eq:wint-sections}
 Here $(X + iY)f = Xf + i(Yf)$. The group acts by $(af)(g) = f(a^{-1}g)$.
 
-::: theorem thm:wint-borel-weil (Theorem of Borel and Weil)
+::: theorem thm:wint-borel-weil (Theorem of Borel and Weil) {lean="none: the statement uses holomorphic sections of line bundles on the flag manifold, which Mathlib does not have"}
 If $\lambda$ is dominant, then $\Gamma(\lambda) \cong V(\lambda)$. If $\lambda$ is not dominant, then $\Gamma(\lambda) = 0$.
 :::
 

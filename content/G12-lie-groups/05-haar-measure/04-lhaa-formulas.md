@@ -30,7 +30,7 @@ Haar measure of $SO(3)$ in Euler angles. (a) The density $\frac12\sin\beta$ of t
 
 Choose a basis of $\mathfrak{g}$, let $dX$ be Lebesgue measure in its coordinates, and let $\omega$ be the left-invariant $n$-form with the value $1$ on this basis.
 
-::: proposition prop:lhaa-exp-density (Haar measure in coordinates of the first kind)
+::: proposition prop:lhaa-exp-density (Haar measure in coordinates of the first kind) {lean="none: the statement uses the exponential map of a Lie group, which Mathlib does not have"}
 Let $V \subseteq \mathfrak{g}$ be an open set on which $\exp$ is injective, such that no eigenvalue of $\operatorname{ad} X$ for $X \in V$ is $2\pi ik$ with an integer $k \ne 0$. Then $\exp$ is a diffeomorphism from $V$ onto an open set, and for each Borel function $f \ge 0$
 $$ \int_{\exp V} f \, d|\omega| = \int_V f(\exp X) \, j(X) \, dX , \qquad j(X) = \Big| \det\frac{1 - e^{-\operatorname{ad} X}}{\operatorname{ad} X} \Big| = \prod_\lambda \Big| \frac{1 - e^{-\lambda}}{\lambda} \Big| . $$ {#eq:lhaa-exp-density}
 The product runs over the eigenvalues $\lambda$ of $\operatorname{ad} X$ on $\mathfrak{g} \otimes \mathbb{C}$ with their multiplicity, and a factor with $\lambda = 0$ is $1$. For the right Haar measure with the same density at $e$ the density is $j(-X)$. If $G$ is connected and unimodular, then

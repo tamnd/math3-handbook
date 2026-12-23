@@ -6,7 +6,7 @@ title: Notes
 
 In 1955 Švarc showed that the growth of the volume of balls in the universal cover of a compact manifold depends only on the fundamental group [@svarc1955]. Milnor found the result again and published it in 1968, with bounds for the growth of $\pi_1(M)$ from the curvature of $M$ [@milnor1968]. @thm:qiso-svarc-milnor goes back to these two papers. The name Švarc is also written Schwarz.
 
-Poincaré constructed groups of motions of the hyperbolic plane from polygons in 1882 [@poincare1882]. Dehn used the tiling by $4g$-gons to solve the word problem in surface groups [@dehn1912]. Gromov made quasi-isometries a subject of their own. In his proof that groups of polynomial growth are virtually nilpotent he took limits of rescaled spaces [@gromov1981b]. Van den Dries and Wilkie constructed such limits with ultrafilters [@vandendrieswilkie1984]. In 1987 Gromov's theory of hyperbolic groups followed [@gromov1987].
+Poincaré constructed groups of motions of the hyperbolic plane from polygons in 1882 [@poincare1882]. In 1911 Dehn used the tiling by $4g$-gons to solve the word problem in surface groups [@dehn1911]. Gromov made quasi-isometries a subject of their own. In his proof that groups of polynomial growth are virtually nilpotent he took limits of rescaled spaces [@gromov1981b]. Van den Dries and Wilkie constructed such limits with ultrafilters [@vandendrieswilkie1984]. In 1987 Gromov's theory of hyperbolic groups followed [@gromov1987].
 
 ## Where it goes
 

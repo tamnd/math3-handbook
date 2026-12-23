@@ -1,7 +1,7 @@
 ---
 title: Hom của các môđun
 source: content/A6-modules/06-hom-adjunction/01-hadj-hom.md
-source_hash: "c3acb1e0"
+source_hash: "6e0ee3a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Cho $A = \bigoplus_i \mathbb{Z}/a_i$ và $B = \bigoplus_j \mathbb{Z}/b_j$. Theo 
 $$ \operatorname{Hom}_{\mathbb{Z}}(A, B) \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:hadj-hom-groups}
 Đây là cùng danh sách các nhóm cyclic như đối với $A \otimes B$ trong @eq:tnsm-groups. Vậy $\operatorname{Hom}(A, B) \cong A \otimes B$ với các nhóm abel hữu hạn, với các nhân tử bất biến của @alg:tnsm-groups. Đẳng cấu này phụ thuộc vào các phân tích đã chọn của $A$ và $B$.
 
-::: algorithm alg:hadj-hom-groups (Hom giữa các nhóm abel hữu hạn)
+::: algorithm alg:hadj-hom-groups (Hom giữa các nhóm abel hữu hạn) {lean="none: chứng minh cần phần thứ hai của kết quả về Hom giữa các nhóm cyclic, mà Lean chưa có"}
 Đầu vào: các nhân tử bất biến $a_1 \mid \dots \mid a_s$ của $A$, với các phần tử sinh $u_i$, và $b_1 \mid \dots \mid b_t$ của $B$, với các phần tử sinh $w_j$. Đầu ra: các nhân tử bất biến của $\operatorname{Hom}(A, B)$, và một phần tử sinh của mỗi hạng tử cyclic của @eq:hadj-hom-groups.
 
 1. với mỗi cặp $(i, j)$: $g_{ij} \gets \gcd(a_i, b_j)$

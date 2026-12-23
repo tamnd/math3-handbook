@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân và đối hạt nhân
 source: content/F6-category-theory/09-abelian-categories/03-abc-kernels.md
-source_hash: "c6c31502"
+source_hash: "5056be66"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Phần 2 sai khi không có cấu trúc tiền cộng tính. Trong $\mathsf{Set}
 
 Một ma trận nguyên cỡ $n \times k$, gọi là $A$, là một đồng cấu $\mathbb{Z}^k \to \mathbb{Z}^n$. Hạt nhân của nó trong $\mathsf{Ab}$ là một nhóm con của $\mathbb{Z}^k$, và nhóm con này tự do (@thm:snf-submodule-free). Đối hạt nhân của nó là nhóm $\mathbb{Z}^n / A \mathbb{Z}^k$. [[smith-normal-form|Dạng chuẩn Smith]] $P A Q = D$ (@thm:snf-smith) tìm được cả hai. Ở đây $P$ và $Q$ là các ma trận nguyên khả nghịch, và $D$ có các phần tử đường chéo $d_1 \mid d_2 \mid \dots \mid d_r$, tất cả đều khác không, và các số không ở những chỗ khác.
 
-::: algorithm alg:abc-kernel (Hạt nhân và đối hạt nhân của một ma trận nguyên)
+::: algorithm alg:abc-kernel (Hạt nhân và đối hạt nhân của một ma trận nguyên) {lean="none: Mathlib chỉ chứng minh rằng dạng chuẩn Smith tồn tại mà không tính hai ma trận khả nghịch và ma trận đường chéo, và các bước còn lại đọc ra từ dạng này"}
 1. tính $P$, $Q$ và $D = P A Q$ ở dạng chuẩn Smith, với hạng $r$
 2. gọi $K$ là ma trận cỡ $k \times (k - r)$ gồm các cột $r + 1, \dots, k$ của $Q$
 3. gọi $T$ là danh sách các $d_i$ với $d_i > 1$

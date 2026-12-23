@@ -57,7 +57,7 @@ The terms of $a_{n+2} = 4a_{n+1} - 4a_n$ for $n = 0, \dots, 8$, divided by $2^n$
 
 The same argument works for functions. Let $C^\infty$ be the space of smooth functions $\mathbb{R} \to \mathbb{C}$, a $\mathbb{C}[x]$-module with $x \cdot g = g'$, the derivative, which we write $D$.
 
-::: proposition prop:pidm-exp-jordan (The solutions of $(D - \lambda)^m g = 0$)
+::: proposition prop:pidm-exp-jordan (The solutions of $(D - \lambda)^m g = 0$) {lean="none: the proof needs the Jordan normal form, which Mathlib does not have"}
 For $\lambda \in \mathbb{C}$ and $m \geq 1$,
 $$ \{ g \in C^\infty : (D - \lambda)^m g = 0 \} = \{ p(t)e^{\lambda t} : p \in \mathbb{C}[t], \ \deg p < m \} . $$
 So for monic $f = \prod (x - \lambda_i)^{m_i}$ with distinct $\lambda_i$, the solutions of $f(D)g = 0$ have the basis $t^je^{\lambda_it}$, $0 \leq j < m_i$, and form a space of dimension $\deg f$.

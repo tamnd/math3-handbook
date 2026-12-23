@@ -20,7 +20,7 @@ These are the lattices of @eq:mtor-lattices, and both have the rank $\dim T$. In
 $$ P = \{\lambda \in i\mathfrak{t}^* : \lambda(\alpha^\vee) \in \mathbb{Z} \text{ for all } \alpha \in \Phi\} . $$ {#eq:wint-algebraic}
 If $G$ is semisimple, then this is the [[weight-lattice|weight lattice]] of A9. It depends only on the Lie algebra. The lattice $X^*(T)$ depends on the group.
 
-::: proposition prop:wint-lattices (Three lattices)
+::: proposition prop:wint-lattices (Three lattices) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $G$ be semisimple. Then $\mathbb{Z}\Phi \subseteq X^*(T) \subseteq P$, all three are lattices in $i\mathfrak{t}^*$ of the rank $\dim T$, and each one has a finite index in the next one.
 :::
 
@@ -56,7 +56,7 @@ By @thm:mtor-conjugacy the character is known on $G$ when it is known on $T$. So
 
 For $\mu, \lambda \in i\mathfrak{t}^*$ we write $\mu \le \lambda$ if $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ with integers $k_i \ge 0$. This is the partial order of A9. For weights $\mu, \lambda \in X^*(T)$ of $U(n)$ it means that the sums of all entries agree, and that $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ for each $j$. If $G$ is a torus, then $\mu \le \lambda$ only for $\mu = \lambda$.
 
-::: lemma lem:wint-dominant (Dominant weights and orbits)
+::: lemma lem:wint-dominant (Dominant weights and orbits) {lean="none: the statement uses dominant weights, which this library has not defined yet"}
 1. Each orbit of $W$ in $X^*(T)$ contains exactly one dominant weight.
 2. If $\lambda \in X^*(T)$ is dominant, then $w\lambda \le \lambda$ for all $w \in W$.
 3. $\lambda \in X^*(T)$ is dominant exactly if $(\lambda + \rho)(\alpha_i^\vee) > 0$ for all $i$. In this case the $w(\lambda + \rho)$ with $w \in W$ are $|W|$ different points.

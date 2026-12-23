@@ -1,14 +1,14 @@
 ---
 title: "Phân tích Iwasawa"
 source: content/G12-lie-groups/11-noncompact-groups/05-ncss-iwasawa.md
-source_hash: "848275c8"
+source_hash: "cd0ebdd6"
 translator: agent
 reviewed_by: ""
 ---
 
 Quá trình Gram-Schmidt viết một ma trận của $SL(n, \mathbb{R})$ thành $kan$ với $k$ trực giao, $a$ đường chéo và dương, và $n$ tam giác trên có các số $1$ trên đường chéo (@lem:mahl-kan). Ba nhóm này có ý nghĩa trong mỗi $G$. Ta giữ cách chọn $\theta$, $\mathfrak{a}$ và $\mathfrak{a}^+$ của Mục 11.4, và cho $A = \exp\mathfrak{a}$ và $N = \exp\mathfrak{n}$.
 
-::: lemma lem:ncss-triangular (Một cơ sở thích hợp)
+::: lemma lem:ncss-triangular (Một cơ sở thích hợp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Có một cơ sở của $\mathfrak{g}$, trực chuẩn đối với $\kappa_\theta$, mà trong đó $\operatorname{ad} U$ phản đối xứng với $U \in \mathfrak{k}$, $\operatorname{ad} H$ là đường chéo với $H \in \mathfrak{a}$, và $\operatorname{ad} X$ là tam giác trên ngặt với $X \in \mathfrak{n}$.
 :::
 
@@ -16,7 +16,7 @@ Có một cơ sở của $\mathfrak{g}$, trực chuẩn đối với $\kappa_\th
 Cố định $H_0 \in \mathfrak{a}^+$. Lấy các cơ sở trực chuẩn của các không gian $\mathfrak{g}_\beta$ với $\beta \in \Phi \cup \{0\}$, và xếp thứ tự mọi vectơ sao cho các số $\beta(H_0)$ không tăng. Nếu $X \in \mathfrak{g}_\alpha$ với $\alpha \in \Phi^+$ thì $\operatorname{ad} X$ đưa $\mathfrak{g}_\beta$ vào $\mathfrak{g}_{\alpha + \beta}$, và $(\alpha + \beta)(H_0) > \beta(H_0)$. Vậy $\operatorname{ad} X$ đưa mỗi vectơ của cơ sở đến một tổ hợp của các vectơ đứng trước. Phần còn lại là @lem:ncss-brackets.
 :::
 
-::: theorem thm:ncss-iwasawa (Phân tích Iwasawa)
+::: theorem thm:ncss-iwasawa (Phân tích Iwasawa) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie liên thông có đại số Lie nửa đơn $\mathfrak{g} \ne 0$.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{a} \oplus \mathfrak{n}$.
@@ -56,7 +56,7 @@ Các quỹ đạo của $K$, $A$ và $N$ trong nửa mặt phẳng trên. $K$ xo
 Nghịch đảo của $kan$ là $n^{-1}a^{-1}k^{-1}$, nên cũng có $G = NAK$, với các thừa số khác. Với $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, thừa số đường chéo là $\operatorname{diag}(2.2361, 0.4472)$ trong $kan$ và $\operatorname{diag}(0.7071, 1.4142)$ trong $nak$. Thừa số thứ hai suy ra từ $g(i) = \frac{3 + i}{2}$ và @eq:ncss-half-plane. Chương này dùng $kan$. Các sách không giống nhau ở điểm này.
 :::
 
-::: corollary cor:ncss-kak (Phân tích $K\overline{A^+}K$)
+::: corollary cor:ncss-kak (Phân tích $K\overline{A^+}K$) {lean="none: chứng minh cần phân tích Cartan của một nhóm, mà thư viện này chưa phát biểu"}
 Mỗi $g \in G$ là $k_1\exp(H)k_2$ với $k_1, k_2 \in K$ và $H \in \overline{\mathfrak{a}^+}$. Phần tử $H$ là duy nhất.
 :::
 
