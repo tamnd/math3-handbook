@@ -15,7 +15,7 @@ For $f = \lVert \cdot \rVert_1$ let $J$ be the support of $x$. For small $\tau >
 $$ D_x = \Big\{ h : \sum_{j \in J} h_j \operatorname{sgn} x_j + \sum_{j \notin J} \lvert h_j \rvert \le 0 \Big\} . $$ {#eq:aps-cone-l1}
 This cone is closed, and it depends only on the signs of $x$. For $x = (1, 0)$ it is the quarter plane $\lvert h_2 \rvert \le -h_1$ of @fig:aps-cone.
 
-::: proposition prop:aps-kernel (Recovery and the kernel) {lean="planned"}
+::: proposition prop:aps-kernel (Recovery and the kernel) {lean="none: Mathlib has no recovery by a convex program"}
 Let $A$ be an $m \times n$ matrix. The program "minimize $f(z)$ subject to $Az = Ax$" has a solution. The vector $x$ is its only solution if and only if $\ker A \cap D_x = \{0\}$.
 :::
 
