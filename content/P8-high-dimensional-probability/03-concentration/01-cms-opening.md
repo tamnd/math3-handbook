@@ -42,7 +42,7 @@ The bound says something only if $n \varepsilon^2 > 2 \log 2$, here for $n > 138
 
 By @prop:rvd-gallery, $\mathbb{E} \, \theta_1^2 = \frac1n$. So a typical point has a height of the order $1/\sqrt n$, and a zone with a fixed width is wide for large $n$.
 
-No equator is special. For unit vectors $u_1, \ldots, u_N$ the union bound shows that $\theta$ is in all $N$ zones $\lvert \langle \xi, u_j \rangle \rvert \le \varepsilon$ with a probability of at least $1 - 2N e^{-n\varepsilon^2/2}$. No point $\theta$ is in the zones of all $u$ at once, because $u = \theta$ has $\langle \theta, u \rangle = 1$.
+No equator is special. For unit vectors $u_1, \ldots, u_N$ the union bound shows that $\theta$ is in all $N$ zones $\lvert \langle \xi, u_j \rangle \rvert \le \varepsilon$ with a probability of at least $1 - 2N e^{-n\varepsilon^2/2}$. For $\varepsilon < 1$ no point $\theta$ is in the zones of all $u$ at once, because $u = \theta$ has $\langle \theta, u \rangle = 1$.
 
 ::: check chk:cms-opening
 1. What does @eq:cms-cap say for $n = 1$, and what is the measure of the cap?

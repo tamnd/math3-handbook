@@ -27,7 +27,7 @@ $$ 0 \le b - \mathbb{E} f(\theta) \le \frac{\sqrt m - \sqrt{m-1}}{\sqrt n} \le \
 *The tail.* Let $\varepsilon \ge \frac2m$. If $\lvert f(\theta) - b \rvert > \varepsilon b$, then $\lvert f(\theta) - \mathbb{E} f(\theta) \rvert > \varepsilon b - \frac bm \ge \frac{\varepsilon b}2$. The function $f$ is $1$-Lipschitz, so by @thm:cms-sphere with $t = \frac{\varepsilon b}2$ this event has at most the probability $2 e^{-\varepsilon^2m/(36\pi^2)}$. Let $\varepsilon < \frac2m$. Then $\varepsilon^2m < \frac4m \le 4$, and $2e^{-4/(36\pi^2)} > 1$. So the bound is trivial.
 :::
 
-@fig:cms-projection shows the lengths for $n = 1{,}000$ and three values of $m$. The relative error is close to $1/\sqrt{2m}$ when $m$ is small against $n$.
+@fig:cms-projection shows the lengths for $n = 1{,}000$ and three values of $m$. Their standard deviation is close to $1/\sqrt{2m}$ when $m$ is small against $n$.
 
 ::: figure fig:cms-projection {fig=p8-cms-projection width=0.85}
 The lengths $\sqrt{n/m} \, \lvert Px \rvert$ for a unit vector $x$ in dimension $n = 1{,}000$ and $m = 10$, $50$ and $250$: histograms of $20{,}000$ values each. Their standard deviations are $0.220$, $0.097$ and $0.039$.
