@@ -11,7 +11,7 @@ Let $\mathcal{F}$ be the class of the $1$-Lipschitz functions $f : [0, 1] \to [0
 $$ \log N(\mathcal{F}, \lVert \cdot \rVert_\infty, \varepsilon) \le \frac6\varepsilon \quad (\varepsilon > 0) , \qquad \log N(\mathcal{F}, \lVert \cdot \rVert_\infty, \varepsilon) \ge \frac{\log 2}{8 \varepsilon} \quad \big( 0 < \varepsilon \le \tfrac14 \big) . $$ {#eq:chn-lipschitz-entropy}
 :::
 
-The idea: on a grid with step $h$ a Lipschitz function moves by at most $h$ from one grid point to the next. If we round its values to multiples of $h$, then only three steps are possible (@fig:chn-lipschitz).
+The idea: round the values on a grid with step $h$ to multiples of $h$. Then only three steps are possible (@fig:chn-lipschitz).
 
 ::: figure fig:chn-lipschitz {fig=p8-chn-lipschitz width=0.9 panels=2}
 (a) A $1$-Lipschitz function (thin) and its rounded path (thick) on the grid with step $\frac18$. (b) The three possible steps from each grid value. There are $40{,}503$ such paths on this grid.
@@ -42,7 +42,7 @@ $$ \sup_f \lvert P_N f - Pf \rvert = \int_0^1 \lvert F_N(t) - F(t) \rvert \, dt 
 Its mean is at most $\frac{1}{2\sqrt N}$, because $F_N(t)$ is the mean of $N$ indicators. So the order of the theorem is right, and its constant is forty times too large. @fig:chn-rates shows the error for the uniform law.
 
 ::: figure fig:chn-rates {fig=p8-chn-rates width=0.7}
-The largest error over all $1$-Lipschitz functions for samples from the uniform law on $[0, 1]$ (dots), against $N$. The solid line is $0.313/\sqrt N$, the limit of the mean, and the dashed line is the bound $\frac{1}{2\sqrt N}$. Both axes are logarithmic.
+The largest error over all $1$-Lipschitz functions for samples from the uniform law on $[0, 1]$, against $N$. The dots are four samples for each $N$. The solid line is $0.313/\sqrt N$, the limit of the mean, and the dashed line is the bound $\frac{1}{2\sqrt N}$. Both axes are logarithmic.
 :::
 
 ::: example ex:chn-thousand (A thousand integrals from one sample)
@@ -53,7 +53,7 @@ We draw $N = 10{,}000$ uniform points once and use them for $1{,}000$ random zig
 
 On the cube $[0, 1]^n$ the same rounding with about $\varepsilon^{-n}$ cells gives
 $$ \log N(\mathcal{F}_n, \lVert \cdot \rVert_\infty, \varepsilon) \le C_n \varepsilon^{-n} \qquad (0 < \varepsilon \le \sqrt n) $$ {#eq:chn-cube-entropy}
-for the class $\mathcal{F}_n$ of the $1$-Lipschitz functions $f$ with $f(0) = 0$. For $n \ge 2$ the integral of $\varepsilon^{-n/2}$ at $0$ is infinite. But the chain need not go to the end. If it stops at a net of radius $a$, then the last step costs at most $2a$ in the error $P_N f - Pf$, because $\lvert P_N f - P_N h \rvert \le \lVert f - h \rVert_\infty$. So
+for the class $\mathcal{F}_n$ of the $1$-Lipschitz functions $f$ with $f(0) = 0$. For $n \ge 2$ the integral of $\varepsilon^{-n/2}$ at $0$ is infinite. But the chain need not go to the end. If it stops at a net of radius $a$, then the last step costs at most $2a$ in the error $P_N f - Pf$, because $\lvert P_N f - P_N h \rvert \le \lVert f - h \rVert_\infty$. So for $0 < a \le \sqrt n$
 $$ \mathbb{E} \sup_{f \in \mathcal{F}_n} ( P_N f - Pf ) \le 2a + \frac{4 \sqrt 2}{\sqrt N} \int_{a/4}^{\sqrt n} \sqrt{C_n \varepsilon^{-n}} \, d\varepsilon . $$ {#eq:chn-truncated}
 
 ::: proposition prop:chn-higher-dimension (Lipschitz functions on a cube) {lean="none: it rests on thm:chn-dudley"}
@@ -63,7 +63,7 @@ Let $P$ be a law on $[0, 1]^n$, and let $E_N$ be the mean of the largest $\lvert
 2. If $n \ge 3$, then $E_N \le C_n N^{-1/n}$ for $N \ge 1$. For the uniform law also $E_N \ge c_n N^{-1/n}$.
 :::
 
-Part 1 is @eq:chn-truncated with $a = 1/\sqrt N$, and part 2 with $a = N^{-1/n}$. @exr:chn-cube has the details for $n = 3$. For the lower bound take the function $f(x) = \min_i \lvert x - \xi_i \rvert$. Its mean over the sample is $0$, but most points of the cube are at a distance of about $N^{-1/n}$ from the sample. In dimension $2$ the exact order for the uniform law is $\sqrt{(\log N)/N}$, by the theorem of Miklós Ajtai, János Komlós and Gábor Tusnády on matchings [@ajtai1984].
+Part 1 is @eq:chn-truncated with $a = 1/\sqrt N$, and part 2 with $a = N^{-1/n}$. @exr:chn-cube has the details for $n = 3$. For the lower bound take the function $f(x) = \min_i \lvert x - \xi_i \rvert$. Its mean over the sample is $0$, but most points of the cube are at a distance of about $N^{-1/n}$ from the sample. In dimension $2$ the exact order for the uniform law is $\sqrt{(\log N)/N}$, by the theorem of Miklós Ajtai, János Komlós and Gábor Tusnády [@ajtai1984]. They match the points of two samples, and we do not prove the step to $E_N$.
 
 ::: check chk:chn-smooth
 1. Let $P$ be the law with $P(\{0\}) = P(\{1\}) = \frac12$. Compute @eq:chn-kantorovich in terms of the number of points at $0$.

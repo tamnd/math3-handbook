@@ -35,14 +35,14 @@ For the first $n$ points both numbers are finite, and they can be computed (@exr
 | $10^3$ | $1.376$ | $2.037$ |
 | $10^6$ | $1.460$ | $2.360$ |
 
-The means stay bounded, and the integral grows without end, but only like $\log \log n$: the bound $\frac{1}{\sqrt2 \, \varepsilon}$ holds for $\varepsilon \ge a_n$.
+The means stay bounded, and the integral grows without end: the bound $\frac{1}{\sqrt2 \, \varepsilon}$ holds for $a_n \le \varepsilon \le \frac12$, so the integral is at least of the order $\log \log n$.
 :::
 
 ## Sets in $\mathbb{R}^n$
 
 For an ellipsoid the gap is a power of the logarithm. Let $\mathcal{E} = \{ x \in \mathbb{R}^n : \sum_k k \, x_k^2 \le 1 \}$, with the half-axes $1/\sqrt k$. By the inequality of Cauchy and Schwarz $\sup_{x \in \mathcal{E}} \langle g, x \rangle = \big( \sum_k g_k^2/k \big)^{1/2}$, so
 $$ w(\mathcal{E}) \le \Big( \sum_{k=1}^n \frac1k \Big)^{1/2} \le \sqrt{1 + \log n} . $$ {#eq:chn-ellipsoid}
-But the entropy integral of $\mathcal{E}$ is at least $c \log n$ (@exr:chn-ellipsoid). It is too large by a factor of the order $\sqrt{\log n}$. In the direction of a short axis the ellipsoid is thin, and a net with one radius for all parts does not use this (@fig:chn-ellipsoid).
+But the entropy integral of $\mathcal{E}$ is at least $c \log n$ (@exr:chn-ellipsoid). It is too large by a factor of at least $c \sqrt{\log n}$. In the direction of a short axis the ellipsoid is thin, and a net with one radius for all parts does not use this (@fig:chn-ellipsoid).
 
 ::: figure fig:chn-ellipsoid {fig=p8-chn-ellipsoid width=1.0 panels=2}
 The ellipse with the half-axes $1$ and $1/\sqrt2$, with nets for the radii $\frac12$ (a) and $\frac14$ (b). The circles have the radius of the net.
@@ -55,7 +55,7 @@ Let $n \ge 2$, let $T \subset \mathbb{R}^n$ be nonempty and bounded, and put $S 
 $$ c \, S \le w(T) \le C \, S \log n . $$ {#eq:chn-two-sided}
 :::
 
-The left inequality is @thm:gcp-sudakov. For the right one, the scales between $\Delta(T)/n$ and $\Delta(T)$ give $S \int d\varepsilon/\varepsilon = S \log n$. Below $\Delta(T)/n$ the volume bound of @prop:rmn-volume is enough. The proof is @exr:chn-two-sided.
+The left inequality is @thm:gcp-sudakov. The right one is @exr:chn-two-sided.
 
 To close the gap, the nets must be finer where the set is large and coarser where it is thin. Chapter 12 does this and finds $w(T)$ up to a constant factor.
 

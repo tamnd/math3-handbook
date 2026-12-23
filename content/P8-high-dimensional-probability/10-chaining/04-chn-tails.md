@@ -11,7 +11,7 @@ $$ \sup_{s, t \in T} \lvert X_s - X_t \rvert \le 19 K \big( I + u \, \Delta(T) \
 
 The process need not be centred, because only its increments occur. The number $u$ stands only beside the diameter: a large deviation comes from the few long links.
 
-The idea: at the level $k$ we allow links that are larger than normal by a factor $x_k$. The factor $x_k$ must be large enough that the sum of these probabilities is at most $2 e^{-u^2}$, and small enough that $\sum_k \varepsilon_k x_k$ is still of the order of the integral.
+The idea: at the level $k$ we allow links that are larger than normal by a factor $x_k$, and $x_k$ grows slowly with $k$.
 
 ::: proof
 Let $\Delta = \Delta(T)$. It is finite, because $I$ is. If $\Delta = 0$, then all variables of a countable separating set are equal almost surely, and the supremum is $0$. So let $\Delta > 0$, and take the nets $T_k$, the numbers $\varepsilon_k$ and $N_k$ and the parents $\pi_k$ from the proof of @thm:chn-dudley.
@@ -30,8 +30,7 @@ The first sum is at most $2I$, as in the proof of @thm:chn-dudley. The second on
 :::
 
 If the process is centred, the mean of the largest difference also follows from @thm:chn-dudley. The process $(-X_t)$ has the same increments, and $\sup_{s,t} \lvert X_s - X_t \rvert = \sup_s X_s + \sup_t ( -X_t )$. So
-$$ \mathbb{E} \sup_{s, t \in T} \lvert X_s - X_t \rvert \le 16 K \int_0^{\Delta(T)/2} \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon , $$ {#eq:chn-two-point}
-and for any fixed $t_0$ the mean of $\sup_t \lvert X_t \rvert$ is at most $\mathbb{E} \lvert X_{t_0} \rvert$ more than the right side.
+$$ \mathbb{E} \sup_{s, t \in T} \lvert X_s - X_t \rvert \le 16 K \int_0^{\Delta(T)/2} \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon . $$ {#eq:chn-two-point}
 
 ::: example ex:chn-matrix-tail (The norm of a random matrix)
 For the process $X_{x,y} = \langle Ax, y \rangle$ of @ex:chn-processes the integral is at most $C \sqrt{m + n}$ and the diameter is $4$. Since $X_{-x,y} = -X_{x,y}$, the largest difference is $2 \lVert A \rVert$. So with an exception of at most $2 e^{-u^2}$

@@ -2,7 +2,7 @@
 title: Dudley's inequality
 ---
 
-In **chaining** a point is reached from a fixed point by a chain of links through finer and finer nets, and the union bound is used once for each scale. @fig:chn-chain shows a chain.
+In **chaining** a point is reached from a fixed point by a chain of links through finer and finer nets, and the union bound is used once for each scale. @fig:chn-chain shows one, here with the nearest points of the nets.
 
 ::: figure fig:chn-chain {fig=p8-chn-chain width=1.0 panels=4}
 A point $t$ (cross) of a set in the plane, and four nets of the set with radii that are halved from left to right. The large dot is the point of the net that is nearest to $t$, and the circle has the radius of the net. The polygon joins these points for all nets up to this one.
@@ -17,13 +17,13 @@ If @eq:chn-exponential holds, then $8K$ can be replaced by $4 \sqrt2$.
 The inequality is called **Dudley's inequality**, and the integral over $(0, \infty)$ is the **entropy integral**, because $\log N(T, d, \varepsilon)$ is called the metric entropy of $T$. For $\varepsilon > \Delta(T)$ one point is a net, so the integrand is $0$. Only small $\varepsilon$ can make the integral infinite. @fig:chn-integral shows it for Brownian motion.
 
 ::: figure fig:chn-integral {fig=p8-chn-integral width=1.0 panels=2}
-The function $\sqrt{\log N(\varepsilon)}$ for $[0, 1]$ with the distance $\sqrt{\lvert s - t \rvert}$. (a) The entropy integral is the area below the steps. (b) The sum $\sum_{k \ge 1} 2^{-k} \sqrt{\log N(2^{-k})}$ is twice the area of the grey rectangles, which lie below the steps.
+The function $\sqrt{\log N(\varepsilon)}$ for $[0, 1]$ with the distance $\sqrt{\lvert s - t \rvert}$. (a) The entropy integral is the area below the steps. (b) The sum $\sum_{k \ge 1} 2^{-k} \sqrt{\log N(2^{-k})}$ is twice the area of the grey rectangles, which lie below the steps. The part near $\varepsilon = 0$ is left out, and (b) shows the first four rectangles.
 :::
 
 The idea of the proof is a count. Each point of the net $k$ gets one fixed parent in the net $k - 1$. So there are only as many links as points in the net $k$, and their lengths are about $2^{-k} \Delta(T)$.
 
 ::: proof
-Let $\Delta = \Delta(T)$. If $\Delta = 0$, then all $X_t$ are equal almost surely and both sides are $0$. If the first integral is infinite, nothing is to be shown. So let $0 < \Delta < \infty$, or $\Delta = \infty$ with a finite integral. The second case is impossible: a finite integral gives a finite $N(T, d, \varepsilon)$ for some $\varepsilon > 0$, and then $T$ is bounded.
+Let $\Delta = \Delta(T)$. If $\Delta = 0$, then any two of the $X_t$ are equal almost surely. So the maximum over each finite set has the mean $0$, and both sides are $0$. If the first integral is infinite, nothing is to be shown. So let $0 < \Delta < \infty$, or $\Delta = \infty$ with a finite integral. The second case is impossible: a finite integral gives a finite $N(T, d, \varepsilon)$ for some $\varepsilon > 0$, and then $T$ is bounded.
 
 *The nets.* Put $\varepsilon_k = 2^{-k} \Delta$ and $N_k = N(T, d, \varepsilon_k)$ for $k \ge 1$. These numbers are finite, since the integral is. Let $T_k \subseteq T$ be a net with $N_k$ points: each $t \in T$ has a distance less than $\varepsilon_k$ from a point of $T_k$. Let $T_0 = \{t_0\}$ with any $t_0 \in T$. Each $t \in T$ has a distance of at most $\varepsilon_0 = \Delta$ from $t_0$. For $k \ge 1$ choose for each $s \in T_k$ one parent $\pi_k(s) \in T_{k-1}$ with $d(s, \pi_k(s)) \le \varepsilon_{k-1}$.
 
@@ -56,10 +56,10 @@ The unit sphere of $\mathbb{R}^n$ has the diameter $2$, and $N(S^{n-1}, \varepsi
 $$ \mathbb{E} \sup_{t \in S^{n-1}} X_t \le 4 \sqrt2 \, \sqrt n \int_0^1 \sqrt{\log(1 + 2/\varepsilon)} \, d\varepsilon = 7.65 \sqrt n . $$
 For the signs the supremum is $\lvert (\varepsilon_1, \ldots, \varepsilon_n) \rvert = \sqrt n$ exactly, and for the Gaussian vector its mean is between $\sqrt{n - 1}$ and $\sqrt n$. So the order is right in every dimension.
 
-The set $S^{n-1} \times S^{m-1}$ of the fourth process in @ex:chn-processes has the diameter $4$ and at most $(1 + 4/\varepsilon)^{m + n}$ balls of radius $\varepsilon$ in a cover. So $\mathbb{E} \lVert A \rVert \le C K \sqrt{m + n}$, which is the order of @thm:rmn-upper.
+The set $S^{n-1} \times S^{m-1}$ of the fourth process in @ex:chn-processes has the diameter $4$ and at most $(1 + 4/\varepsilon)^{m + n}$ balls of radius $\varepsilon$ in a cover. So $\mathbb{E} \lVert A \rVert \le C K \sqrt{m + n}$.
 :::
 
-The proof adds the largest links of all scales, although no chain needs to contain all of them. It also uses the same radius $\varepsilon_k$ in all parts of the set. The loss can be more than a constant factor (@prop:chn-gap).
+The proof uses the same radius $\varepsilon_k$ in all parts of the set. For some sets the loss is more than a constant factor (@prop:chn-gap).
 
 ::: check chk:chn-dudley
 1. Let $T$ be a finite set with $M \ge 2$ points and all distances equal to $1$. Compute the entropy integral.

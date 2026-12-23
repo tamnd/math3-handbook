@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:chn-gap
 1. The distance is $\sqrt{1 + 1/(1 + \log 2)} = 1.261$. By the first answer for @sec:chn-dudley the integral is $1.261 \sqrt{\log 2} = 1.050$.
 2. No. For $x_k = \sqrt{2 \log k}$ the sum of $\mathbb{P}(\lvert g_k \rvert \ge x_k)$ has terms of the order $1/(k \sqrt{\log k})$ and is infinite. The variables are independent, so $\lvert g_k \rvert \ge x_k$ for infinitely many $k$. For these $k$ the number $\lvert X_k \rvert$ is near $\sqrt2$ or larger.
-3. For the sets in parts 1 to 4. For the ball and the cube a radius of a small constant times $\Delta(T)$ gives $\log N \ge cn$, by volume. The vertices of the $\ell^1$ ball have distances of at least $\sqrt2$, so $S \ge \sqrt{\log(2n)}$. Part 5 has only an upper bound.
+3. For the sets in parts 1 to 4. For the ball and the cube a radius of a small constant times $\Delta(T)$ gives $\log N \ge cn$, by volume. The vertices of the $\ell^1$ ball have distances of at least $\sqrt2$, so an open ball of radius $\frac{1}{\sqrt2}$ holds at most one of them, and $S \ge \sqrt{\frac12 \log(2n)}$. In part 4 there are many sets of $s$ coordinates with few common members, and they give the right order. We do not prove this. Part 5 has only an upper bound.
 :::
 
 ::: answer chk:chn-computing
@@ -109,7 +109,7 @@ Since $\log(2n) \le 2 \log n$, the sum is at most $C (\log n)^{3/2}$. The width 
 1. For $a \in (0, 1]$ the function $\mathbf{1}\{x \ge a\}$ is in $\mathcal{M}$, and two of them have the distance $1$. An open ball of radius $\varepsilon \le \frac12$ holds at most one of these infinitely many functions.
 2. For fixed $u$ the set $\{ f > u \}$ is empty or it is $[c, 1]$ or $(c, 1]$ for some $c$. Let $F$ and $F_N$ be the distribution functions of $P$ and $P_N$. The errors of these sets are $F(c^-) - F_N(c^-)$ and $F(c) - F_N(c)$. So each absolute value is at most $Z = \sup_x \lvert F_N(x) - F(x) \rvert$. By the theorem of Fubini for the product of $P_N - P$ and $du$
 $$ \lvert P_N f - Pf \rvert = \Big\lvert \int_0^1 ( P_N(f > u) - P(f > u) ) \, du \Big\rvert \le Z . $$
-The functions $\mathbf{1}_{(c, 1]}$ are in $\mathcal{M}$, so the supremum over $\mathcal{M}$ is equal to $Z$. By @eq:vcu-dkw-mean $\mathbb{E} Z \le \sqrt{\pi/(2N)} \le 1.26/\sqrt N$.
+The functions $\mathbf{1}_{(c, 1]}$ are in $\mathcal{M}$, so the supremum over $\mathcal{M}$ is equal to $Z$. By @eq:vcu-dkw-mean, which rests on the inequality of Dvoretzky, Kiefer and Wolfowitz with its best constant, $\mathbb{E} Z \le \sqrt{\pi/(2N)} \le 1.26/\sqrt N$.
 :::
 
 ::: solution exr:chn-two-sided
@@ -150,7 +150,7 @@ There are at most $( A \delta^{-a} )^2$ pairs. By part 1 the mean of the last ma
 
 ::: solution exr:chn-cosines
 1. If $k \ge h^{-1/2}$, then $\log(k + 1) \ge \frac12 \log(1/h)$, and the claim holds with $C_\delta = 4 \cdot 2^{1 + \delta}$. If $k < h^{-1/2}$, then $k^2 h^2 \le h$ and $\log(k + 1) \ge \log 2$. Here the claim holds because $h (\log(1/h))^{1 + \delta}$ is bounded for $0 < h \le \frac12$.
-2. Since $\lvert \cos ks - \cos kt \rvert \le \min(2, k \lvert s - t \rvert)$ and $\log(k + 1) \le 2 \log k$ for $k \ge 2$, part 1 gives for $h = \lvert s - t \rvert \le \frac12$
+2. Since $\lvert \cos ks - \cos kt \rvert \le \min(2, k \lvert s - t \rvert)$ and $\log(k + 1) \le 2 \log k$ for $k \ge 2$, part 1 gives, with the term $k = 1$ in the constant, for $h = \lvert s - t \rvert \le \frac12$
 $$ d(s, t)^2 \le \sum_{k=1}^\infty a_k^2 \min(4, k^2 h^2) \le B^2 (\log(1/h))^{-(1 + \delta)} $$
 with a finite $B > 0$. So $d(s, t) < \varepsilon$ if $h \le \frac12$ and $\log(1/h) > (B/\varepsilon)^{2/(1 + \delta)}$. Intervals of this length give $\log N([0, 2\pi], d, \varepsilon) \le C + (B/\varepsilon)^{2/(1 + \delta)}$ for a constant $C$. The root is at most $\sqrt C + (B/\varepsilon)^{1/(1 + \delta)}$. Its integral at $0$ is finite, because $\frac{1}{1 + \delta} < 1$. By @thm:chn-continuity there is a version with paths that are uniformly continuous for $d$. Since $d(s, t) \to 0$ for $\lvert s - t \rvert \to 0$, they are continuous on $[0, 2\pi]$.
 3. The sum of $\frac1k (\log k)^{1 + \delta - 2b}$ is finite if and only if $2b - 1 - \delta > 1$. Such a $\delta > 0$ exists if and only if $b > 1$.
@@ -179,7 +179,7 @@ $$ \frac12 \int_0^\infty \sqrt{\log N(T, d, \varepsilon)} \, d\varepsilon = \int
 :::
 
 ::: solution exr:chn-compute
-1. For $j \ne k$ we have $d(j, k)^2 = a_j^2 + a_k^2 \ge a_k^2 + a_n^2$ if $j, k < n$. So if $a_k^2 + a_n^2 \ge \varepsilon^2$, then $k$ is in no ball around another point and must be a centre. All other points $k < n$ are in the ball around the point $n$. With $b_k = \sqrt{a_k^2 + a_n^2}$ for $k < n$ and $b_n = 0$ the integral is $\sum_{k=1}^{n-1} ( b_k - b_{k+1} ) \sqrt{\log(k + 1)}$.
+1. For $j \ne k$ we have $d(j, k)^2 = a_j^2 + a_k^2 \ge a_k^2 + a_n^2$ if $j, k < n$. So if $a_k^2 + a_n^2 \ge \varepsilon^2$, then $k$ is in no ball around another point and must be a centre. The point $n$ is in none of the balls around these centres, so one more ball is needed. The ball around $n$ also holds all other points $k < n$. With $b_k = \sqrt{a_k^2 + a_n^2}$ for $k < n$ and $b_n = 0$ the integral is $\sum_{k=1}^{n-1} ( b_k - b_{k+1} ) \sqrt{\log(k + 1)}$.
 2. $\mathbb{E} \max_{k \le n} X_k = \int_0^\infty ( 1 - \prod_k \Phi(u/a_k) ) \, du - \int_0^\infty \prod_k ( 1 - \Phi(u/a_k) ) \, du$.
 3. Add the logarithms of the factors, and use one value for a block of neighbours $k$, since $a_k$ changes slowly. The functions `GapMean` and `GapIntegral` in `examples/P8/chaining/` do this:
 

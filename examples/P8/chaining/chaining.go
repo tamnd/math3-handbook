@@ -173,7 +173,8 @@ func WalkMax(rng *rand.Rand, n int) float64 {
 }
 
 // GridWalkMean returns the exact mean of WalkMax. By the formula of Spitzer it
-// is the sum of E max(S_k, 0) / k over k <= n, divided by sqrt(n).
+// is the sum of E max(S_k, 0) / k over k <= n, divided by sqrt(n). Without the
+// point 0 of the grid the sum ends at n-1, and the mean is less by E max(B_1, 0)/n.
 func GridWalkMean(n int) float64 {
 	s := 0.0
 	for k := 1; k <= n; k++ {

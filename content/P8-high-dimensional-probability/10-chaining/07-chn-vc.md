@@ -13,9 +13,9 @@ Which distance should the chain use? In the sup norm two different sets have the
 
 ::: proof
 By @thm:vcu-symmetrization the left side of @eq:chn-vc is at most
-$$ \frac{2}{\sqrt N} \, \mathbb{E} \sup_{A \in \mathcal{A}} \lvert Y_A \rvert , \qquad Y_A = \frac{1}{\sqrt N} \sum_{i=1}^N \varepsilon_i \mathbf{1}_A(X_i) , $$
-with random signs $\varepsilon_i$ that are independent of the sample. Fix the sample, and take the mean over the signs only. Then
-$$ \mathbb{E} e^{\lambda(Y_A - Y_{A'})} = \prod_{i=1}^N \cosh\Big( \frac{\lambda}{\sqrt N} ( \mathbf{1}_A - \mathbf{1}_{A'} )(X_i) \Big) \le \exp\Big( \frac{\lambda^2}{2N} \sum_{i=1}^N \mathbf{1}_{A \mathbin{\triangle} A'}(X_i) \Big) = e^{\lambda^2 d_{P_N}(A, A')^2/2} $$
+$$ \frac{2}{\sqrt N} \, \mathbb{E} \sup_{A \in \mathcal{A}} \lvert Y_A \rvert , \qquad Y_A = \frac{1}{\sqrt N} \sum_{i=1}^N \varepsilon_i \mathbf{1}_A(\xi_i) , $$
+with random signs $\varepsilon_i$ that are independent of the sample $\xi_1, \ldots, \xi_N$. Fix the sample, and take the mean over the signs only. Then
+$$ \mathbb{E} e^{\lambda(Y_A - Y_{A'})} = \prod_{i=1}^N \cosh\Big( \frac{\lambda}{\sqrt N} ( \mathbf{1}_A - \mathbf{1}_{A'} )(\xi_i) \Big) \le \exp\Big( \frac{\lambda^2}{2N} \sum_{i=1}^N \mathbf{1}_{A \mathbin{\triangle} A'}(\xi_i) \Big) = e^{\lambda^2 d_{P_N}(A, A')^2/2} $$
 with the distance @eq:vcu-distance for the law $P_N$. So $(Y_A)$ is a centred process that satisfies @eq:chn-exponential, on a set with a diameter of at most $1$. It has at most $2^N$ different members. By @thm:chn-dudley and @thm:vcu-covering
 $$ \mathbb{E} \sup_{A \in \mathcal{A}} Y_A \le 4 \sqrt 2 \int_0^{1/2} \sqrt{7 d \log(2/\varepsilon)} \, d\varepsilon = 4 \sqrt{14 d} \int_0^{1/2} \sqrt{\log(2/\varepsilon)} \, d\varepsilon \le 11.4 \sqrt d , $$
 because the last integral is $0.7587$. Fix a set $B \in \mathcal{A}$. Then
@@ -26,7 +26,7 @@ The processes $(Y_A)$ and $(-Y_A)$ have the same law, $\mathbb{E} Y_B = 0$ and $
 The hypothesis $d \ge 1$ is needed. A class with one set $A$ has the dimension $0$, but its mean error is not $0$ for $0 < P(A) < 1$. By @exr:vcu-lower no better order than $\sqrt{d/N}$ is possible for $d \ge 2$ and $N \ge d$.
 
 ::: example ex:chn-vc-half-lines (Half-lines and half-planes)
-For the half-lines $(-\infty, t]$ we have $d = 1$, and the theorem gives the order $1/\sqrt N$. This is the rate of the theorem of Dvoretzky, Kiefer and Wolfowitz, whose sharp form gives the bound $\sqrt{\pi/(2N)} = 1.25/\sqrt N$ (@eq:vcu-dkw-mean). For half-planes $d = 3$ and the bound is $83.1/\sqrt N$. The bound of @ex:vcu-ten-thousand with a logarithm is $12.4/\sqrt N$ for $N = 10{,}000$, so it is better there. With chaining the factor of $1/\sqrt N$ no longer grows with $N$.
+For the half-lines $(-\infty, t]$ we have $d = 1$, and the theorem gives the order $1/\sqrt N$. This is the rate of the theorem of Dvoretzky, Kiefer and Wolfowitz, whose sharp form gives the bound $\sqrt{\pi/(2N)} = 1.25/\sqrt N$ (@eq:vcu-dkw-mean). For half-planes $d = 3$ and the bound is $83.1/\sqrt N$. The bound of @ex:vcu-ten-thousand with a logarithm is $12.4/\sqrt N$ for $N = 10{,}000$, so it is better there. But its factor $12.4$ grows with $N$.
 :::
 
 ::: check chk:chn-vc

@@ -4319,7 +4319,7 @@
     en: [processes with sub-Gaussian increments]
     vi: []
   home: P8/10-chaining/02-chn-increments
-  prerequisites: [stochastic-process, sub-gaussian-norm]
+  prerequisites: [gaussian-process, sub-gaussian-norm]
 - id: separable-process
   term:
     en: separable process
@@ -4328,7 +4328,7 @@
     en: [separable processes]
     vi: []
   home: P8/10-chaining/02-chn-increments
-  prerequisites: [stochastic-process]
+  prerequisites: [gaussian-process]
 - id: chaining
   term:
     en: chaining

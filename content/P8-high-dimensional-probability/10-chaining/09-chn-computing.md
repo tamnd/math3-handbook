@@ -62,7 +62,7 @@ func Nets(points [][]float64) (order []int, radii []float64) {
 | $5$ | $8.53$ | $48.2$ | $5.64$ |
 | $20$ | $18.15$ | $102.7$ | $12.46$ |
 
-In all three cases $w(T)$ is between $Q/2$ and $Q$, although the theorem allows a factor of $5.7$.
+In all three cases $w(T)$ is between $Q/2$ and $Q$.
 
 ::: check chk:chn-computing
 1. Run @alg:chn-dudley by hand for the points $0, 1, 3$ on the line, with $c_1 = 0$.

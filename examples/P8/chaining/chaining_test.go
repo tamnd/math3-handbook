@@ -122,8 +122,8 @@ func TestTable(t *testing.T) {
 func TestBrownianMaximum(t *testing.T) {
 	limit := math.Sqrt(2 / math.Pi)
 	near(t, "limit", limit, 0.798, 0.0005)
-	near(t, "grid 1000", GridWalkMean(1000), 0.780, 0.0005)
-	near(t, "grid 10^6", GridWalkMean(1_000_000), 0.797, 0.0005)
+	near(t, "grid 1000", GridWalkMean(1000)-1/(1000*math.Sqrt(2*math.Pi)), 0.779, 0.0005)
+	near(t, "grid 10^6", GridWalkMean(1_000_000)-1/(1e6*math.Sqrt(2*math.Pi)), 0.797, 0.0005)
 	near(t, "union bound 1000", math.Sqrt(2*math.Log(1000)), 3.72, 0.005)
 	near(t, "union bound 10^6", math.Sqrt(2*math.Log(1e6)), 5.26, 0.005)
 	const n, paths, correction = 1000, 20_000, 0.5826 // -zeta(1/2) / sqrt(2 pi)
