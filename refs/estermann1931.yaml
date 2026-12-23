@@ -1,0 +1,12 @@
+key: estermann1931
+type: article
+authors: [T. Estermann]
+title: On the Representations of a Number as the Sum of a Prime and a Quadratfrei Number
+journal: Journal of the London Mathematical Society
+volume: s1-6
+number: 3
+year: 1931
+pages: 219-221
+doi: 10.1112/jlms/s1-6.3.219
+open: false
+note: Finds the asymptotic number of ways to write n as the sum of a prime and a squarefree number. The review in the Jahrbuch (JFM 57.0223.01) was read.
