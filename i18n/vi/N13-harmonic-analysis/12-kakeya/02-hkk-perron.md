@@ -11,7 +11,7 @@ reviewed_by: ""
 Lấy một tam giác có đáy nằm ngang độ dài $2b$ và chia nó bằng đường trung tuyến kẻ từ đỉnh đối diện. Hai nửa có đáy độ dài $b$. Ta trượt nửa bên phải sang trái một đoạn $2(1 - \alpha) b$, trong đó $\frac12 \le \alpha < 1$. Phần bên trái của @fig:hkk-step cho thấy kết quả.
 
 ::: figure fig:hkk-step {fig=n13-hkk-step width=0.95}
-Trái: một bước với $\alpha = \frac34$. Hợp của hai nửa gồm lõi (phần đậm), là tam giác ban đầu thu nhỏ theo tỉ số $\frac34$, và hai tai. Phải: cây với $k = 3$, và hình phản xạ của mỗi tam giác mỏng qua đỉnh của chính nó. Phía dưới các đỉnh các tam giác chồng lên nhau, còn phía trên các đỉnh các hình phản xạ rời nhau.
+Trái: một bước với $\alpha = \frac34$. Hợp của hai nửa gồm lõi (phần đậm), là tam giác ban đầu thu nhỏ theo tỉ số $\frac34$, và hai tai. Phải: cây với $k = 3$, và hình phản xạ của mỗi tam giác mỏng qua đỉnh của chính nó. Phía dưới các đỉnh, các tam giác chồng lên nhau, còn phía trên các đỉnh, các hình phản xạ rời nhau.
 :::
 
 ::: lemma lem:hkk-step (Một bước của cây) {lean="none: new; Mathlib has no such construction"}
@@ -74,7 +74,7 @@ Các số giảm chậm. Một cây với $k = 1000$ sẽ cần $2^{1000}$ tam g
 
 ## Phía trên các đỉnh
 
-Phía dưới các đỉnh các tam giác mỏng chồng lên nhau rất nhiều. Các phần kéo dài của chúng qua khỏi các đỉnh thì sao? Các phép trượt cho một thứ tự rõ ràng.
+Phía dưới các đỉnh, các tam giác mỏng chồng lên nhau rất nhiều. Các phần kéo dài của chúng qua khỏi các đỉnh thì sao? Các phép trượt cho một thứ tự rõ ràng.
 
 ::: lemma lem:hkk-reach (Các hình phản xạ rời nhau) {lean="none: new; Mathlib has no such construction"}
 Cho $T_1, \dots, T_{2^k}$ là các tam giác mà chứng minh của @thm:hkk-perron dựng nên, đánh số từ trái sang phải như trong $T$. Các bước có thể có các tỉ số khác nhau, miễn là mọi tỉ số thuộc $[\frac12, 1)$. Cho $R_j$ là hình phản xạ của $T_j$ qua đỉnh $V_j$ của $T_j$ đối diện với đáy. Khi đó $R_1, \dots, R_{2^k}$ đôi một rời nhau.

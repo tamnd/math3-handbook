@@ -44,7 +44,7 @@ Cho $B$ là một tập Besicovitch trong $\mathbb{R}^2$ và $n \ge 3$. Hãy ch�
 :::
 
 ::: exercise exr:hkk-lower {level=2}
-Với $0 < \delta \le \frac14$ cho $f(x) = \min(\frac1\delta, \frac{1}{|x|})$ khi $|x| \le 1$ trong mặt phẳng, và $f = 0$ ở nơi khác. Hãy tính $\lVert f \rVert_2$ và tìm một cận dưới cho $K_\delta f$. Suy ra rằng lũy thừa $\frac12$ của lôgarit trong @thm:hkk-cordoba không thể nhỏ hơn.
+Với $0 < \delta \le \frac14$ cho $f(x) = \min(\frac1\delta, \frac{1}{|x|})$ khi $|x| \le 1$ trong mặt phẳng, và $f = 0$ ở nơi khác. Hãy tính $\lVert f \rVert_2$ và tìm một cận dưới cho $K_\delta f$. Suy ra rằng số mũ $\frac12$ của lôgarit trong @thm:hkk-cordoba không thể nhỏ hơn.
 :::
 
 ::: exercise exr:hkk-dimension {level=3}
@@ -75,7 +75,7 @@ Hãy chứng minh rằng hợp có thể tích ít nhất là $c \, \delta^{1/2}
 :::
 
 ::: exercise exr:hkk-finite-fields {level=4 source=dvir2009}
-Cho $F$ là một trường có $q$ phần tử, và cho $K \subseteq F^n$ chứa một đường thẳng theo mọi phương: với mỗi $b \in F^n$, $b \ne 0$, có $a \in F^n$ với $a + tb \in K$ với mọi $t \in F$. Hãy chứng minh rằng
+Cho $F$ là một trường có $q$ phần tử, và cho $K \subseteq F^n$ chứa một đường thẳng theo mọi phương: với mỗi $b \in F^n$, $b \ne 0$, có $a \in F^n$ sao cho $a + tb \in K$ với mọi $t \in F$. Hãy chứng minh rằng
 $$ |K| \ge \binom{q + n - 1}{n} \ge \frac{q^n}{n!} . $$
 :::
 

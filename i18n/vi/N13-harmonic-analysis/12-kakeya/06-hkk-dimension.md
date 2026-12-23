@@ -16,7 +16,7 @@ $$ |E| \ge c_\varepsilon \, \delta^{n - s_0 + \varepsilon} \, \lambda^M \, \sigm
 với mọi tập Borel $E \subseteq \mathbb{R}^n$, $0 < \delta < \delta_\varepsilon$ và $0 < \lambda \le 1$. Khi đó mỗi tập trong $\mathbb{R}^n$ chứa một đoạn thẳng đơn vị theo mọi phương có số chiều Hausdorff ít nhất là $s_0$.
 :::
 
-Trong @exr:hkk-dimension có chứng minh đầy đủ. Ta phủ tập $B$ bằng các hình cầu và gom vào $E_k$ các hình cầu có bán kính từ $2^{-k}$ đến $2^{-k+1}$. Với mỗi hướng, đoạn thẳng trong $B$ gặp một $E_k$ nào đó trong một độ dài ít nhất là $\frac{1}{2k^2}$, vì $\sum \frac{1}{2k^2} < 1$. Khi đó có một $k$ dùng được cho một tập $S_k$ các hướng với $\sigma(S_k) \ge \frac{c}{k^2}$. Với $k$ này giả thiết cho một cận dưới của $|E_k|$, và do đó cho một cận dưới của số hình cầu của nó. Các thừa số $k^{-2}$ không gây hại, vì $2^{\varepsilon k}$ lớn hơn mỗi lũy thừa của $k$.
+Trong @exr:hkk-dimension có chứng minh đầy đủ. Ta phủ tập $B$ bằng các hình cầu và gom vào $E_k$ các hình cầu có bán kính từ $2^{-k}$ đến $2^{-k+1}$. Với mỗi hướng, đoạn thẳng trong $B$ gặp một $E_k$ nào đó trên một phần có độ dài ít nhất là $\frac{1}{2k^2}$, vì $\sum \frac{1}{2k^2} < 1$. Khi đó có một $k$ dùng được cho một tập $S_k$ các hướng với $\sigma(S_k) \ge \frac{c}{k^2}$. Với $k$ này giả thiết cho một cận dưới của $|E_k|$, và do đó cho một cận dưới của số hình cầu của nó. Các thừa số $k^{-2}$ không gây hại, vì $2^{\varepsilon k}$ lớn hơn mỗi lũy thừa của $k$.
 
 ::: theorem thm:hkk-davies (Davies) {lean="none: new; Mathlib has no Besicovitch sets"}
 Mỗi tập trong $\mathbb{R}^2$ chứa một đoạn thẳng đơn vị theo mọi phương có số chiều Hausdorff $2$. Nói riêng, điều này đúng với mỗi tập Besicovitch trong mặt phẳng.

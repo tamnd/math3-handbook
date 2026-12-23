@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Besicovitch dựng một tập phẳng có độ đo $0$ chứa một đoạn thẳng đơn vị theo mọi phương ở Nga vào khoảng năm 1919, cho một câu hỏi về tích phân Riemann. Kakeya nêu câu hỏi của ông về cây kim ở Nhật Bản năm 1917. Về sau Besicovitch nghe nói đến câu hỏi đó và nối hai chuyện này lại năm 1928 [@besicovitch1928]. Cùng năm đó Perron đưa ra phép dựng đơn giản hơn bằng cây [@perron1928], và Schoenberg cải tiến nó [@schoenberg1962]. Pál giải bài toán cho các tập lồi [@pal1921].
 
-Năm 1971 Fefferman dùng cây để chứng minh rằng hình cầu không phải là một nhân tử, với một ý tưởng của Meyer ở bước đi từ các hình tròn đến các nửa mặt phẳng [@fefferman1971]. Davies tìm ra số chiều của các tập phẳng trong cùng năm đó [@davies1971], và Córdoba tìm ra hàm cực đại năm 1977 [@cordoba1977]. Cận của Wolff có từ năm 1995 [@wolff1995]. Chứng minh ngắn của Dvir cho các trường hữu hạn [@dvir2009] đưa các đa thức vào chủ đề này. Với $n = 3$ giả thuyết được chứng minh trong một bản thảo năm 2025 [@wangzahl2025].
+Năm 1971 Fefferman dùng cây để chứng minh rằng hình cầu không phải là một nhân tử. Ở bước đi từ các hình tròn đến các nửa mặt phẳng ông dùng một ý tưởng của Meyer [@fefferman1971]. Davies tìm ra số chiều của các tập phẳng trong cùng năm đó [@davies1971], và Córdoba tìm ra hàm cực đại năm 1977 [@cordoba1977]. Cận của Wolff có từ năm 1995 [@wolff1995]. Chứng minh ngắn của Dvir cho các trường hữu hạn [@dvir2009] đưa các đa thức vào chủ đề này. Với $n = 3$ giả thuyết được chứng minh trong một bản thảo năm 2025 [@wangzahl2025].
 
 ## Đi tiếp từ đây
 

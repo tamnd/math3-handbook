@@ -11,7 +11,7 @@ reviewed_by: ""
 Cây có diện tích dương và chỉ có các đoạn thẳng theo các phương của một tam giác. Bây giờ ta lặp lại phép dựng bên trong những lân cận ngày càng nhỏ. Muốn vậy các tam giác không được dời đi xa.
 
 ::: lemma lem:hkk-refine (Các cây trong một lân cận) {lean="none: new; Mathlib has no such construction"}
-Cho $T$ là một tam giác, $U \supset T$ là một tập mở và $\varepsilon > 0$. Có hữu hạn tam giác trong $U$ mà hợp có diện tích nhỏ hơn $\varepsilon$ và có tính chất sau. Mỗi đoạn thẳng từ đỉnh của $T$ đến một điểm của đáy có một bản tịnh tiến nối đỉnh của một trong các tam giác này với một điểm trên đáy của tam giác đó.
+Cho $T$ là một tam giác, $U \supset T$ là một tập mở và $\varepsilon > 0$. Có hữu hạn tam giác trong $U$ mà hợp của chúng có diện tích nhỏ hơn $\varepsilon$ và có tính chất sau. Mỗi đoạn thẳng từ đỉnh của $T$ đến một điểm của đáy có một bản tịnh tiến nối đỉnh của một trong các tam giác này với một điểm trên đáy của tam giác đó.
 :::
 
 ::: proof
@@ -70,7 +70,7 @@ Cạnh phải của $T_j$ và cạnh trái của $T_{j+1}$ là các bản tịnh
 Cho $K_2$ là hình có được khi quay $K_1$ một góc $\frac\pi2$. Vị trí cuối trong $K_1$ song song với vị trí đầu trong $K_2$, và đầu kim ở đỉnh của $T_N$ ứng với đầu kim ở đỉnh thứ nhất. Vậy một phép nối dẫn từ $K_1$ sang $K_2$. Sau $K_2$ cây kim đã quay một góc $\pi$. Một phép nối cuối cùng đưa nó về đường thẳng của vị trí ban đầu, với hai đầu đã đổi chỗ. Cả hai phép nối này có thể có diện tích nhỏ đến mức tổng diện tích nhỏ hơn $\varepsilon$.
 :::
 
-Không có tập nào thuộc loại này cho cây kim mà có độ đo $0$ (@exr:hkk-pal). Cây kim phải quét một diện tích nào đó khi nó quay, và chỉ có cận dưới đúng của các diện tích là $0$.
+Với chuyển động như vậy của cây kim, không có tập nào có độ đo $0$ (@exr:hkk-pal). Cây kim phải quét một diện tích dương nào đó khi nó quay, và chỉ có cận dưới đúng của các diện tích là $0$.
 
 ::: check chk:hkk-besicovitch
 1. Chứng minh của @thm:hkk-besicovitch dùng ở đâu việc các $\overline{U_i}$ đóng và lồng nhau?

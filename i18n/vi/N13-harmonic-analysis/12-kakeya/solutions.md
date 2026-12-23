@@ -29,7 +29,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:hkk-rectangles
-1. Chuẩn là $1$: một trung bình của $|f|$ không quá $\lVert f \rVert_\infty$, và các hằng số cho đẳng thức.
+1. Chuẩn là $1$: một trung bình của $|f|$ không quá $\lVert f \rVert_\infty$, và với các hàm hằng ta có đẳng thức.
 2. Với $f = 1_E$ và $\beta = \frac17$ vế trái ít nhất là $|T| = \frac12$, còn vế phải không quá $C 7^p \varepsilon$.
 3. Hình chữ nhật quanh $T_j \cup R_j$ có diện tích không quá $3w$, nên $T_j$ là một phần cố định của nó. Quanh một tam giác rộng cũng có một hình chữ nhật như vậy, nhưng không có các tam giác mỏng thì ta không có cây nào với diện tích nhỏ.
 :::
@@ -56,7 +56,7 @@ reviewed_by: ""
 
 ::: answer chk:hkk-higher
 1. Bụi cho $\frac32$, $2$ và $\frac{11}{2}$. Định lý của Wolff cho $2$, $\frac52$ và $6$.
-2. Trong cận cho sự chồng nhau: nhiều nhất $C\lambda^{-(n-1)}$ hướng ở gần hướng của $y - x$. Số $N$ các hướng cũng tham gia vào.
+2. Trong cận cho sự chồng nhau: nhiều nhất $C\lambda^{-(n-1)}$ hướng ở gần hướng của $y - x$. Số hướng $N$ cũng có vai trò ở đây.
 3. Tổng các độ đo $|T_j|$ ít nhất là $c$, và mọi ống có thể nằm trong một hình cầu bán kính $1$. Vậy $\int (\sum_j 1_{T_j})^{s/2} \, dx \ge c$ theo bất đẳng thức Hölder. Với $s < \frac{2n}{n-1}$ vế phải của @eq:hkk-square-tubes sẽ dần tới $0$. Với $s > \frac{2n}{n-1}$ nó là một lũy thừa âm của $\delta$, và cận trở nên yếu hơn.
 :::
 
@@ -98,11 +98,11 @@ Tập này có độ đo $|B| \cdot 1 = 0$. Mỗi hướng trong $\mathbb{R}^n$ 
 
 Cho $u_1 = e^{i\theta}$, $u_2 = e^{-i\theta/2 + i\psi}$ và $u_3 = e^{-i\theta/2 - i\psi}$. Các số này cho điểm $\frac14 e^{i\theta} + \frac12 \cos\psi \, e^{-i\theta/2}$, và mọi điểm của các đoạn thẳng đều có dạng này. Vậy các đoạn thẳng nằm trong $D$.
 
-Ánh xạ $(\alpha, \beta) \mapsto \frac14 (e^{i\alpha} + e^{i\beta} + e^{-i(\alpha + \beta)})$ có các đạo hàm riêng $\frac i4 (u_1 - u_3)$ và $\frac i4 (u_2 - u_3)$. Chúng chỉ phụ thuộc tuyến tính trên $\mathbb{R}$ nếu ba điểm $u_i$ của đường tròn đơn vị nằm trên một đường thẳng, tức là nếu hai trong số chúng bằng nhau. Vậy mỗi điểm của $D$ ở ngoài đường cong là một điểm trong của $D$. Cho $U$ là thành phần không bị chặn của phần bù của đường cong. Khi đó $D \cap U$ mở, và nó đóng trong $U$, vì $D$ compact. Vì $U$ liên thông và $D$ bị chặn, $D \cap U = \varnothing$. Vậy $D$ nằm trong miền đóng bên trong đường cong.
+Ánh xạ $(\alpha, \beta) \mapsto \frac14 (e^{i\alpha} + e^{i\beta} + e^{-i(\alpha + \beta)})$ có các đạo hàm riêng $\frac i4 (u_1 - u_3)$ và $\frac i4 (u_2 - u_3)$. Chúng phụ thuộc tuyến tính trên $\mathbb{R}$ chỉ khi ba điểm $u_i$ của đường tròn đơn vị nằm trên một đường thẳng, tức là khi hai trong số chúng bằng nhau. Vậy mỗi điểm của $D$ ở ngoài đường cong là một điểm trong của $D$. Cho $U$ là thành phần không bị chặn của phần bù của đường cong. Khi đó $D \cap U$ mở, và nó đóng trong $U$, vì $D$ compact. Vì $U$ liên thông và $D$ bị chặn, $D \cap U = \varnothing$. Vậy $D$ nằm trong miền đóng bên trong đường cong.
 :::
 
 ::: solution exr:hkk-best-ratio
-1. Hàm này lồi theo $\alpha > 0$. Đạo hàm $2k\alpha^{2k-1} - 2$ của nó bằng $0$ khi $\alpha_k^{2k-1} = \frac1k$. Giá trị nhỏ nhất là $\frac{\alpha_k}{k} + 2(1 - \alpha_k)$. Vì $\alpha_k = \exp(-\frac{\log k}{2k-1})$, số hạng thứ hai là $\frac{2\log k}{2k - 1} (1 + o(1))$. Số hạng thứ nhất không quá $\frac1k$. Vậy thương với $\frac{\log k}{k}$ dần tới $1$.
+1. Hàm này lồi theo $\alpha > 0$. Đạo hàm $2k\alpha^{2k-1} - 2$ của nó bằng $0$ khi $\alpha_k^{2k-1} = \frac1k$. Giá trị nhỏ nhất là $\frac{\alpha_k}{k} + 2(1 - \alpha_k)$. Vì $\alpha_k = \exp(-\frac{\log k}{2k-1})$, số hạng thứ hai là $\frac{2\log k}{2k - 1} (1 + o(1))$. Số hạng thứ nhất không quá $\frac1k$. Vậy thương của giá trị nhỏ nhất và $\frac{\log k}{k}$ dần tới $1$.
 
 2. Trước bước $i$ các lõi có tỉ số $P_{i-1}$ so với các tam giác sinh ra chúng. Theo @lem:hkk-step các tai của bước $i$ cùng nhau có diện tích $2(1 - \alpha_i)^2 P_{i-1}^2 |T| = 2(P_{i-1} - P_i)^2 |T|$. Lõi cuối cùng có diện tích $P_k^2 |T|$.
 
@@ -175,7 +175,7 @@ Cho $f, g \in C_c^\infty(\mathbb{R}^2)$, và cho $N$ lớn đến mức cả hai
 $$ \Big| N^{-4} \sum_{|k| \le N} \hat f \big( \tfrac kN \big) \, \overline{\hat g \big( \tfrac kN \big)} \Big| = \Big| \int_{\mathbb{T}^2} S_N F_N \, \overline{G_N} \, dx \Big| \le C N^{-2} \lVert f \rVert_p \lVert g \rVert_{p'} . $$
 Ta nhân với $N^2$. Khi đó vế trái là một tổng Riemann, và khi $N \to \infty$ nó dần tới tích phân của $\hat f \, \overline{\hat g}$ trên hình tròn đơn vị. Nếu $T$ là toán tử có ký hiệu là hàm chỉ thị của hình tròn, thì tích phân này là $\int Tf \, \overline{g} \, dx$. Vậy
 $$ \Big| \int Tf \, \overline{g} \, dx \Big| \le C \lVert f \rVert_p \lVert g \rVert_{p'} \qquad (f, g \in C_c^\infty(\mathbb{R}^2)) . $$
-Như ở cuối lời giải của @exr:hkk-slices, tính trù mật và @lem:hip-converse cho $\lVert Tf \rVert_p \le C \lVert f \rVert_p$. Với $p' = \infty$ ta xấp xỉ một hàm đơn giản $g$ trong $L^2$ bằng các hàm trơn có cùng cận cho $|g|$.
+Như ở cuối lời giải của @exr:hkk-slices, tính trù mật và @lem:hip-converse cho $\lVert Tf \rVert_p \le C \lVert f \rVert_p$. Với $p' = \infty$ ta xấp xỉ một hàm đơn giản $g$ theo chuẩn của $L^2$ bằng các hàm trơn có cùng cận cho $|g|$.
 :::
 
 ::: solution exr:hkk-box
@@ -202,7 +202,7 @@ $$ |T_j \cap T_k| \le \frac{C\delta^3}{\delta + \theta_{jk}} . $$
 
 *Các mặt phẳng.* Cho $e_0$ là hướng của cán và $\ell$ là trục của nó. Cho $P_1, \dots, P_L$ là các mặt phẳng qua $\ell$ sao cho mỗi mặt phẳng qua $\ell$ tạo với một trong số chúng một góc không quá $\delta$. Ta lấy chúng với $L \le \frac C\delta$ và với các góc giữa chúng ít nhất là $\frac\delta2$. Một sợi cước theo hướng $e$ chứa một điểm cách một điểm $p \in \ell$ không quá $\frac\delta2$. Vậy nó nằm cách mặt phẳng $p + \operatorname{span}(e_0, e)$ không quá $C\delta$, và cách một $P_i$ nào đó không quá $C\delta$. Ta gán nó cho $i$ này. Cho $m_i$ là số sợi cước của $P_i$, nên $\sum m_i \ge m$.
 
-*Ở xa cán.* Cho $\rho = c \, \theta_0$, và cho $T_j'$ là phần của một sợi cước $T_j$ cách $\ell$ ít nhất $\rho$. Phần của $T_j$ cách $\ell$ không quá $\rho$ có độ dài không quá $\frac{C(\rho + \delta)}{\sin\theta_0}$. Vậy với $c$ nhỏ và $\delta$ nhỏ ta có $|T_j'| \ge \frac12 |T_j|$. Một điểm cách $\ell$ ít nhất $\rho$ chỉ cách nhiều nhất $C$ mặt phẳng $P_i$ một khoảng không quá $C\delta$. Cho $E_i$ là hợp của các $T_j'$ ứng với các sợi cước $T_j$ của $P_i$. Vậy mỗi điểm thuộc nhiều nhất $C$ tập $E_i$, và $|E| \ge c \sum_i |E_i|$.
+*Ở xa cán.* Cho $\rho = c \, \theta_0$, và cho $T_j'$ là phần của một sợi cước $T_j$ cách $\ell$ ít nhất $\rho$. Phần của $T_j$ cách $\ell$ không quá $\rho$ có độ dài không quá $\frac{C(\rho + \delta)}{\sin\theta_0}$. Vậy với $c$ nhỏ và $\delta$ nhỏ ta có $|T_j'| \ge \frac12 |T_j|$. Với một điểm cách $\ell$ ít nhất $\rho$, có nhiều nhất $C$ mặt phẳng $P_i$ cách nó không quá $C\delta$. Cho $E_i$ là hợp của các $T_j'$ ứng với các sợi cước $T_j$ của $P_i$. Vậy mỗi điểm thuộc nhiều nhất $C$ tập $E_i$, và $|E| \ge c \sum_i |E_i|$.
 
 *Một mặt phẳng.* Các hướng của các sợi cước của $P_i$ cách một đường tròn lớn không quá $C\delta$, và khoảng cách giữa chúng ít nhất là $\delta$. Vậy với $j$ cố định, nhiều nhất $C$ hướng trong số đó có $\theta_{jk} \in [r\delta, (r+1)\delta)$, với mỗi số nguyên $r \ge 0$. Như trong @eq:hkk-overlap, tổng của $|T_j \cap T_k|$ trên các sợi cước $k$ của $P_i$ không quá $C\delta^2 \log \frac1\delta$. Bất đẳng thức Cauchy-Schwarz cho
 $$ (c \, m_i \delta^2)^2 \le |E_i| \cdot C m_i \delta^2 \log \frac1\delta , \qquad |E_i| \ge \frac{c \, m_i \delta^2}{\log \frac1\delta} . $$

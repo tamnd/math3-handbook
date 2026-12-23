@@ -34,13 +34,13 @@ Hàm cực đại mạnh của @thm:hmx-strong bị chặn với $p > 1$. Sự k
 
 ## Các tập Nikodym
 
-Có một tập tương tự cho phép lấy đạo hàm.
+Với phép lấy đạo hàm cũng có một tập tương tự.
 
 ::: definition def:hkk-nikodym (Tập Nikodym) {lean="none: Mathlib has no Nikodym sets"}
 Một **tập Nikodym** là một tập $N \subseteq [0, 1]^2$ có diện tích $1$ với tính chất sau. Với mỗi $x \in N$ có một đường thẳng $\ell_x$ với $\ell_x \cap N = \{x\}$.
 :::
 
-Nikodym chứng minh năm 1927 rằng các tập như vậy tồn tại [@nikodym1927]. Ta phát biểu điều này mà không chứng minh. Nó có một hệ quả lạ. Lấy một tập compact $F \subset N$ có diện tích lớn hơn $\frac12$, và cho $x \in F$. Một đoạn thẳng của $\ell_x$ quanh $x$ có độ dài $r$ chỉ gặp $F$ tại $x$. Xét các hình chữ nhật quanh đoạn thẳng này có bề rộng dần tới $0$. Chúng chứa ngày càng ít phần của $F$: với mỗi $\eta > 0$, các hình đủ mỏng chỉ gặp $F$ ở những điểm cách $x$ không quá $\eta$. Vậy các trung bình của $1_F$ trên chúng dần tới $0$, mặc dù $1_F(x) = 1$. Định lý Lebesgue sai tại mọi điểm của $F$ đối với các hình chữ nhật mỏng theo mọi hướng. Theo @cor:hmx-strong-differentiation điều này không thể xảy ra với hai phương.
+Nikodym chứng minh năm 1927 rằng các tập như vậy tồn tại [@nikodym1927]. Ta phát biểu điều này mà không chứng minh. Nó có một hệ quả lạ. Lấy một tập compact $F \subset N$ có diện tích lớn hơn $\frac12$, và cho $x \in F$. Một đoạn thẳng của $\ell_x$ quanh $x$ có độ dài $r$ chỉ gặp $F$ tại $x$. Xét các hình chữ nhật quanh đoạn thẳng này có bề rộng dần tới $0$. Chúng chứa ngày càng ít phần của $F$: với mỗi $\eta > 0$, các hình đủ mỏng chỉ gặp $F$ ở những điểm cách $x$ không quá $\eta$. Vậy các trung bình của $1_F$ trên chúng dần tới $0$, mặc dù $1_F(x) = 1$. Định lý Lebesgue sai tại mọi điểm của $F$ đối với các hình chữ nhật mỏng theo mọi hướng. Theo @cor:hmx-strong-differentiation điều này không thể xảy ra khi chỉ có hai phương.
 
 ::: check chk:hkk-rectangles
 1. Chuẩn của $M_a$ trên $L^\infty(\mathbb{R}^2)$ là bao nhiêu?

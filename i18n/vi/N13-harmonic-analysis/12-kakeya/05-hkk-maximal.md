@@ -17,7 +17,7 @@ Với $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$, **hàm cực đại Kakeya** là
 $$ K_\delta f(e) = \sup_{a \in \mathbb{R}^n} \frac{1}{|T_\delta^e(a)|} \int_{T_\delta^e(a)} |f(x)| \, dx \qquad (e \in S^{n-1}) . $$ {#eq:hkk-maximal}
 :::
 
-Với $a$ cố định, trung bình là một hàm liên tục của $e$. Vậy $\{K_\delta f > \beta\}$ mở với mỗi $\beta$, và $K_\delta f$ là một hàm Borel. Nếu $E$ chứa một đoạn thẳng đơn vị theo mọi phương và $E_\delta$ là $\frac\delta2$-lân cận đóng của nó, thì $K_\delta 1_{E_\delta} = 1$ ở mọi nơi. Vậy một cận cho $K_\delta$ cho một cận dưới của $|E_\delta|$.
+Với $a$ cố định, trung bình là một hàm liên tục của $e$. Vậy $\{K_\delta f > \beta\}$ mở với mỗi $\beta$, và $K_\delta f$ là một hàm Borel. Nếu $E$ chứa một đoạn thẳng đơn vị theo mọi phương và $E_\delta$ là $\frac\delta2$-lân cận đóng của nó, thì $K_\delta 1_{E_\delta} = 1$ ở mọi nơi. Vậy từ một cận cho $K_\delta$ ta có một cận dưới của $|E_\delta|$.
 
 Trong @exr:hkk-kakeya-l1 có hai cận dễ: $K_\delta$ bị chặn trên $L^\infty$ với chuẩn $1$, và trên $L^1$ chỉ bị chặn với một hằng số $C\delta^{-(n-1)}$.
 

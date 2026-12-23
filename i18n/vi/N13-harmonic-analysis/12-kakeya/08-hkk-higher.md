@@ -59,15 +59,15 @@ Ta phát biểu các kết quả hiện nay mà không chứng minh.
 
 Trên một trường hữu hạn, Dvir đã giải bài toán tương tự trong mọi số chiều bằng một trang đại số (@exr:hkk-finite-fields).
 
-## Hạn chế và các ống
+## Bài toán hạn chế và các ống
 
 Vì sao bài toán hạn chế của Chương 11 cần đến các ống? Trong mục này $E$ là toán tử thác triển của Chương 11, không phải tập của @thm:hkk-bush. Nó biến một chỏm nhỏ của mặt cầu thành một sóng có độ lớn không đổi trên một ống (@eq:hrs-knapp). Với một chỏm cho mỗi hướng ta có thể đặt các ống ở đâu tùy ý. Vậy một cận cho toán tử thác triển là một cận cho sự chồng nhau của các ống tùy ý.
 
-::: proposition prop:hkk-restriction-kakeya (Hạn chế cho Kakeya) {lean="none: new; Mathlib has no restriction estimates"}
+::: proposition prop:hkk-restriction-kakeya (Từ hạn chế suy ra Kakeya) {lean="none: new; Mathlib has no restriction estimates"}
 Cho $n \ge 2$, và giả sử giả thuyết hạn chế của @rem:hrs-conjectures đúng trong $\mathbb{R}^n$. Khi đó mỗi tập bị chặn trong $\mathbb{R}^n$ chứa một đoạn thẳng đơn vị theo mọi phương có số chiều đếm hộp $n$.
 :::
 
-Ý tưởng như sau, và @exr:hkk-box trình bày các chi tiết. Nói riêng, giả thuyết nói rằng $E$ ánh xạ $L^\infty(\sigma)$ vào $L^s(\mathbb{R}^n)$ với mỗi $s > \frac{2n}{n-1}$ (@eq:hrs-restriction-conjecture). Ta lấy $g = \sum_j \pm g_j$ với một chỏm được điều biến có bán kính $\delta$ cho mỗi hướng $e_j$. Khi đó $|g| \le 1$ với mọi cách chọn dấu. Theo bất đẳng thức Khinchin, trung bình trên các dấu cho một cận của $\int (\sum_j |E g_j|^2)^{s/2} \, dx$. Các hàm $|E g_j|$ ít nhất là $c \, \delta^{n-1}$ trên các ống có độ dài $\delta^{-2}$ và bề rộng $\delta^{-1}$. Sau phép co giãn với hệ số $\delta^2$ các ống này có độ dài $1$ và bề rộng $\delta$, và ta được
+Ý tưởng như sau, và @exr:hkk-box trình bày các chi tiết. Nói riêng, theo giả thuyết thì $E$ ánh xạ $L^\infty(\sigma)$ vào $L^s(\mathbb{R}^n)$ với mỗi $s > \frac{2n}{n-1}$ (@eq:hrs-restriction-conjecture). Ta lấy $g = \sum_j \pm g_j$ với một chỏm được điều biến có bán kính $\delta$ cho mỗi hướng $e_j$. Khi đó $|g| \le 1$ với mọi cách chọn dấu. Theo bất đẳng thức Khinchin, trung bình trên các dấu cho một cận của $\int (\sum_j |E g_j|^2)^{s/2} \, dx$. Các hàm $|E g_j|$ ít nhất là $c \, \delta^{n-1}$ trên các ống có độ dài $\delta^{-2}$ và bề rộng $\delta^{-1}$. Sau phép co giãn với hệ số $\delta^2$ các ống này có độ dài $1$ và bề rộng $\delta$, và ta được
 $$ \int \Big( \sum_j 1_{T_j} \Big)^{s/2} dx \le C \, \delta^{2n - (n-1)s} . $$ {#eq:hkk-square-tubes}
 Với $s$ gần $\frac{2n}{n-1}$ số mũ gần $0$. Vậy các ống không thể chồng lên nhau nhiều.
 

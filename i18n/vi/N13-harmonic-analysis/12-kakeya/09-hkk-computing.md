@@ -39,13 +39,13 @@ Cho $T_1$ có các đỉnh $(0, 0)$, $(2, 0)$, $(0, 2)$, và cho $T_2$ là $T_1$
 Các cạnh trên đường thẳng $y = 0$ góp $0$, vì $a_1 b_2 - a_2 b_1 = 0$ với các điểm trên một đường thẳng qua $0$. Với cạnh của $T_1$ trên đường thẳng $x = 0$ cũng vậy. Cạnh của $T_1$ từ $(2, 0)$ đến $(0, 2)$ không gặp $T_2$, và nó góp $\frac12 (2 \cdot 2 - 0) = 2$. Cạnh của $T_2$ từ $(1, 0)$ đến $(-1, 2)$ nằm trong $T_1$ với $t \in [0, \frac12]$. Phần tự do của nó đi từ $(0, 1)$ đến $(-1, 2)$ và góp $\frac12 (0 \cdot 2 - 1 \cdot (-1)) = \frac12$. Cạnh của $T_2$ từ $(-1, 2)$ đến $(-1, 0)$ là tự do và góp $\frac12 (0 + 2) = 1$. Tổng là $2 + \frac12 + 1 = \frac72$.
 :::
 
-Kết quả là chính xác, không kể sai số làm tròn. Với $N$ tam giác chi phí là $O(N^2 \log N)$, và $k = 10$ với $1024$ tam giác mất vài giây. Bản thân cây là một vòng lặp ngắn theo các bước của @thm:hkk-perron.
+Kết quả là chính xác, không kể sai số làm tròn. Với $N$ tam giác chi phí là $O(N^2 \log N)$, và $k = 10$ với $1024$ tam giác mất vài giây. Việc dựng chính cây đó là một vòng lặp ngắn theo các bước của @thm:hkk-perron.
 
 ::: algorithm alg:hkk-tree (Cây Perron)
 Đầu vào: một tam giác và các tỉ số $\alpha_1, \dots, \alpha_k$ thuộc $[\frac12, 1)$. Các độ dài là bội của đáy.
 
 1. Cắt đáy thành $2^k$ phần. Mỗi tam giác mỏng là một nhóm có lõi với đáy $\beta = 2^{-k}$. Mọi độ dời là $0$.
-2. Với $i = 1, \dots, k$: ghép các nhóm thành từng cặp. Tịnh tiến mỗi tam giác của nhóm bên phải sao cho đáy của lõi của nó bắt đầu ở bên phải điểm đầu của lõi bên trái một đoạn $\beta - 2(1 - \alpha_i)\beta$. Sau đó thay $\beta$ bằng $2\alpha_i\beta$.
+2. Với $i = 1, \dots, k$: ghép các nhóm thành từng cặp. Tịnh tiến mỗi tam giác của nhóm bên phải sao cho đáy của lõi của nhóm này bắt đầu ở bên phải điểm đầu của lõi bên trái một đoạn $\beta - 2(1 - \alpha_i)\beta$. Sau đó thay $\beta$ bằng $2\alpha_i\beta$.
 3. Trả về các tam giác mỏng cùng với các độ dời của chúng.
 :::
 
