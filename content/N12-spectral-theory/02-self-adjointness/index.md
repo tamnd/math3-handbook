@@ -15,7 +15,6 @@ The tool is the adjoint of an operator with a dense domain. Only operators that 
 After this chapter you can:
 
 - compute the adjoint of an operator given by a formula and a domain, and use its graph to decide whether the operator is closable;
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 - decide whether a symmetric operator is self-adjoint or essentially self-adjoint by the ranges of $A \pm i$;
 - prove self-adjointness for multiplication operators, $-i \frac{d}{dx}$ and $-\Delta$ on the whole space, and the oscillator;
 - find the deficiency indices of a differential operator from the square integrable solutions of $A^* u = \pm i u$;

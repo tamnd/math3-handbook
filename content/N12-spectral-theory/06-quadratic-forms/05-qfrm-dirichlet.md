@@ -8,7 +8,6 @@ Let $U \subset \mathbb{R}^n$ be a nonempty open set. The operator $-\Delta$ on $
 The **Dirichlet Laplacian** $-\Delta_U$ of an open set $U \subset \mathbb{R}^n$ is the Friedrichs extension of $-\Delta$ on $C_c^\infty(U)$. Its form domain is written $Q_U$, and its closed form $q_U$.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 For $U = \mathbb{R}^n$, $-\Delta$ on $C_c^\infty(\mathbb{R}^n)$ is essentially self-adjoint with closure $-\Delta$ on $H^2(\mathbb{R}^n)$ (@prop:sadj-laplacian), so by @prop:sadj-maximal $-\Delta_{\mathbb{R}^n}$ is this closure, the multiplier $4\pi^2 |\xi|^2$ (@prop:spub-laplacian). Part 3 of @thm:qfrm-representation gives $Q_{\mathbb{R}^n} = H^1(\mathbb{R}^n)$ with $q(u) = \int 4\pi^2 |\xi|^2 |\hat u|^2 \, d\xi = \int |\nabla u|^2$.
 
 For general $U$ extend each $u \in C_c^\infty(U)$ by $0$; its form norm is that of $-\Delta_{\mathbb{R}^n}$. So $Q_U$ is the closure of $C_c^\infty(U)$ in $H^1(\mathbb{R}^n)$ (@def:tdis-sobolev), and $q_U(u) = \int |\nabla u|^2$ on it. Its elements vanish almost everywhere outside $U$, as $L^2$ limits of functions that do, so restriction to $U$ identifies $Q_U$ with a subspace of $L^2(U)$; we pass freely between the two pictures. By part 3 of @thm:qfrm-friedrichs, with $S^*$ the operator $-\Delta$ on the $v \in L^2(U)$ whose distributional Laplacian lies in $L^2(U)$,

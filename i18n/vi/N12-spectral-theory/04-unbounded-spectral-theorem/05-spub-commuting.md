@@ -1,7 +1,7 @@
 ---
 title: "Các toán tử giao hoán"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/05-spub-commuting.md
-source_hash: "b0a48e50"
+source_hash: "42d8cd60"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi và phương pháp hạ gradient
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "7ccd7c87"
+source_hash: "239cfe26"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \m
 Nhân bất đẳng thức thứ nhất với $1 - t$ và bất đẳng thức thứ hai với $t$, rồi cộng lại. Vì $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$, kết quả là $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$.
 :::
 
-::: proposition prop:ext-convex-hessian (Tính lồi và ma trận Hesse)
+::: proposition prop:ext-convex-hessian (Tính lồi và ma trận Hesse) {lean="none: chứng minh cần công thức Taylor cấp hai trong R^n, mà thư viện này chưa phát biểu"}
 Cho $C \subseteq \mathbb{R}^n$ mở và lồi, và cho $f \colon C \to \mathbb{R}$ thuộc lớp $C^2$.
 
 1. Hàm $f$ lồi khi và chỉ khi $H_f(\mathbf{x})$ nửa xác định dương với mỗi $\mathbf{x} \in C$.

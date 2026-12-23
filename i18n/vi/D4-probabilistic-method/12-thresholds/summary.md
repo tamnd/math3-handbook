@@ -13,7 +13,7 @@ reviewed_by: ""
 - Định lý Park-Pham: $p_c(\mathcal{F}) \le 16 \, q(\mathcal{F}) \big( \lfloor \log_2 \ell(\mathcal{F}) \rfloor + 1 \big)$. Nếu một tập ngẫu nhiên dựng qua các vòng không thuộc $\mathcal{F}$, các mảnh lớn của nó tạo thành một phủ, và phủ này trung bình là rẻ.
 - Các độ đo trải cho các ngưỡng $O(\log n / n)$ với chu trình Hamilton và cây khung có bậc bị chặn, và $O(\log n / n^{k-1})$ với cặp ghép hoàn hảo của siêu đồ thị $k$-đều.
 - Một họ gồm nhiều hơn $w! \, (r - 1)^w$ tập kích thước $w$ chứa một hoa hướng dương có $r$ cánh hoa. Các họ trải cho cận $(C r^3 \ln w \ln \ln w)^w$ của Alweiss, Lovett, Wu và Zhang.
-- Hằng số tốt nhất trong định lý vẫn còn mở. Hai bản tiền ấn phẩm năm 2026, chưa được bình duyệt, công bố các chứng minh cho giả thuyết $q_f \le K' q$ của Talagrand và cho giả thuyết hoa hướng dương.
+- Hằng số tốt nhất trong định lý vẫn còn mở. Hai bản thảo năm 2026, chưa được bình duyệt, công bố các chứng minh cho giả thuyết $q_f \le K' q$ của Talagrand và cho giả thuyết hoa hướng dương.
 
 ## Ký hiệu
 

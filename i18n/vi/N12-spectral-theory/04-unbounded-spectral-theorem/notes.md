@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/N12-spectral-theory/04-unbounded-spectral-theorem/notes.md
-source_hash: "5b65574e"
+source_hash: "38869ead"
 translator: agent
 reviewed_by: ""
 ---

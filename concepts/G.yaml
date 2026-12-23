@@ -10682,6 +10682,10 @@
   forms:
     en: [maximal tori of a compact group]
     vi: [các xuyến cực đại của nhóm compact]
+    vi: xuyến tối đại của nhóm compact
+  forms:
+    en: [maximal tori of a compact group]
+    vi: [các xuyến tối đại của nhóm compact]
   home: G12/08-maximal-tori/02-mtor-tori
   prerequisites: [torus, lie-group]
   mathlib: none
@@ -10692,6 +10696,10 @@
   forms:
     en: [Weyl groups of maximal tori]
     vi: [các nhóm Weyl của xuyến cực đại]
+    vi: nhóm Weyl của xuyến tối đại
+  forms:
+    en: [Weyl groups of maximal tori]
+    vi: [các nhóm Weyl của xuyến tối đại]
   home: G12/08-maximal-tori/03-mtor-weyl-group
   prerequisites: [compact-maximal-torus, normalizer]
   mathlib: none
@@ -10824,6 +10832,45 @@
   home: G13/12-functor-of-points/07-fop-moduli
   prerequisites: [representable-functor, universal-element]
   mathlib: none
+- id: weyl-integration-formula
+  term:
+    en: Weyl integration formula
+    vi: công thức tích phân Weyl
+  forms:
+    en: []
+    vi: []
+  home: G12/09-weyl-formulas/02-wint-integration
+  prerequisites: [compact-maximal-torus, weyl-group-of-torus]
+  mathlib: none
+- id: cocharacter-lattice
+  term:
+    en: cocharacter lattice
+    vi: dàn đối đặc trưng
+  forms:
+    en: [cocharacter lattices]
+    vi: [các dàn đối đặc trưng]
+  home: G12/09-weyl-formulas/03-wint-weights
+  prerequisites: [compact-maximal-torus]
+  mathlib: none
+- id: integral-weight-torus
+  term:
+    en: analytically integral weight
+    vi: trọng nguyên giải tích
+  forms:
+    en: [analytically integral weights]
+    vi: [các trọng nguyên giải tích]
+  home: G12/09-weyl-formulas/03-wint-weights
+  prerequisites: [cocharacter-lattice]
+  mathlib: none
+- id: gelfand-tsetlin-pattern
+  term:
+    en: Gelfand-Tsetlin pattern
+    vi: mẫu Gelfand-Tsetlin
+  forms:
+    en: [Gelfand-Tsetlin patterns]
+    vi: [các mẫu Gelfand-Tsetlin]
+  home: G12/09-weyl-formulas/07-wint-unitary
+  prerequisites: [integral-weight-torus]
 - id: lattice-in-lie-group
   term:
     en: lattice in a Lie group
