@@ -5,7 +5,7 @@ title: Ramification groups
 The fields $\mathbb{Q}_2(\zeta_8)$ and $\mathbb{Q}_2(\sqrt5, \sqrt3)$ have the same Galois group over $\mathbb{Q}_2$. The splitting fields of $x^3 - 2$ and $x^3 - 3$ over $\mathbb{Q}_3$ have the same group and the same ramification index. Yet these fields are different, and an arithmetic invariant should see it. The idea is to measure how far each automorphism moves the elements of the field. This gives a chain of subgroups with numbers, as in @fig:lrmg-chain.
 
 ::: figure fig:lrmg-chain {fig=t5-lrmg-chain width=0.95}
-The chain of the ramification groups, with the quotients and the fields. $G/G_0$ is the group of the residue extension. $G_0/G_1$ is a subgroup of $\ell^\times$, and each later quotient is a subgroup of $\ell$. The field $L^{G_0} = L_0$ is the largest unramified extension of $K$ in $L$, and $L^{G_1}$ is the largest tame one.
+The chain of the ramification groups, with the quotients and the fields. $G/G_0$ is the group of the residue extension. $G_0/G_1$ is isomorphic to a subgroup of $\ell^\times$, and each later quotient to a subgroup of $\ell$. The field $L^{G_0} = L_0$ is the largest unramified extension of $K$ in $L$, and $L^{G_1}$ is the largest tame one.
 :::
 
 Chapter 6 split an extension into an unramified and a totally ramified step. It described the tame extensions completely. This chapter looks into the wild part, where the residue characteristic $p$ divides the ramification index. We find the structure of the chain, and with it a strong restriction on the Galois groups over a local field: they are solvable. Then we ask how the chain behaves in a tower of fields. A change of the numbers, found by Herbrand, makes it work for quotient groups.

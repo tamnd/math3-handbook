@@ -61,7 +61,7 @@ Take $p = 2$. Then $g(x)$ is an Eisenstein polynomial. Its root generates a tota
 Which groups are possible? The structure is strong: a normal $p$-group $G_1$, a cyclic group $G_0/G_1$ of order prime to $p$, and a cyclic group on the top.
 
 ::: example ex:lrmg-a4 (The group $A_4$)
-Suppose that $G = A_4$ for a local field $K$. The normal subgroups of $A_4$ are $1$, the group $V$ of order $4$, and $A_4$. The group $A_4$ has no cyclic quotient of order larger than $3$, and $V$ is not cyclic. If $G_1 = 1$, then $G_0$ is a cyclic normal subgroup, so $G_0 = 1$ and $G$ is cyclic. This is false. So $G_1 = V$ or $G_1 = A_4$. The second one is not a $p$-group. Hence $G_1 = V$ and $p = 2$. For odd $p$ the field $\mathbb{Q}_p$ has no extension with the group $A_4$. Then either $G_0 = V$ with $f = 3$, or $G_0 = A_4$ with $e = 12$. In the second case $3$ divides $q^f - 1$ with $f = 1$. So $q \equiv 1 \pmod 3$, and $K = \mathbb{Q}_2$ is not possible.
+Suppose that $G = A_4$ for a local field $K$. The normal subgroups of $A_4$ are $1$, the group $V$ of order $4$, and $A_4$. The group $A_4$ has no cyclic quotient of order larger than $3$, and $V$ is not cyclic. If $G_1 = 1$, then $G_0$ is a cyclic normal subgroup, so $G_0 = 1$ and $G$ is cyclic. This is false. So $G_1 = V$ or $G_1 = A_4$. The second one is not a $p$-group. Hence $G_1 = V$ and $p = 2$. For odd $p$ the field $\mathbb{Q}_p$ has no extension with the group $A_4$. For $p = 2$, either $G_0 = V$ with $f = 3$, or $G_0 = A_4$ with $e = 12$. In the second case $3$ divides $q^f - 1$ with $f = 1$. So $q \equiv 1 \pmod 3$, and $K = \mathbb{Q}_2$ is not possible.
 :::
 
 ::: pitfall pit:lrmg-wild (Wild does not mean abelian)

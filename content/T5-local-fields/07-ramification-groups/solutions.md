@@ -89,7 +89,7 @@ The cubic subfield belongs to the quotient by $\{1, \sigma_8\}$. By @thm:lrmg-up
 :::
 
 ::: solution exr:lrmg-tame
-Let $p > 0$ be the characteristic of $k$. For $p = 0$ all extensions are tame and $G_1 = 1$. The extension is tame exactly if $e = \lvert G_0 \rvert$ is prime to $p$. By @cor:lrmg-structure $G_1$ is the Sylow $p$-subgroup of $G_0$. So this means $G_1 = 1$.
+Let $p$ be the characteristic of $k$. For $p = 0$ all extensions are tame and $G_1 = 1$. Now let $p > 0$. The extension is tame exactly if $e = \lvert G_0 \rvert$ is prime to $p$. By @cor:lrmg-structure $G_1$ is the Sylow $p$-subgroup of $G_0$. So this means $G_1 = 1$.
 
 The group $G_1$ is normal in $G$. For $M = L^{G_1}$ the inertia group of $M/K$ is the image $G_0/G_1$ of $G_0$, by @thm:lrmg-herbrand with $u = 0$. Its order is prime to $p$, so $M/K$ is tame. Let $M'/K$ be a tame extension in $L$ and $H' = \operatorname{Gal}(L/M')$. Then $e(M'/K) = \frac{\lvert G_0 \rvert}{\lvert G_0 \cap H' \rvert}$ is prime to $p$. So $G_0 \cap H'$ contains a Sylow $p$-subgroup of $G_0$. This is $G_1$, because there is only one. From $G_1 \subseteq H'$ we get $M' \subseteq M$.
 :::

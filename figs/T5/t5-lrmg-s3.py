@@ -30,8 +30,8 @@ def plot(c):
         b = (p[0] + 0.8 * (q[0] - p[0]), p[1] + 0.8 * (q[1] - p[1]))
         c.segment(a, b, color=color, width=1.1)
         x, y = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
-        c.text((x + (0.45 if side == "right" else -0.45), y + 0.27), first, pos=side, size="footnotesize", gap=0)
-        c.text((x + (0.45 if side == "right" else -0.45), y - 0.27), second, pos=side, size="footnotesize",
+        c.text((x + (0.8 if side == "right" else -0.8), y + 0.27), first, pos=side, size="footnotesize", gap=0)
+        c.text((x + (0.8 if side == "right" else -0.8), y - 0.27), second, pos=side, size="footnotesize",
                color="muted", gap=0)
 
     step(bottom, left, "ink", "left", "break $0$", "tame, degree $2$")

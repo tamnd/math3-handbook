@@ -4,7 +4,7 @@ title: Summary
 
 - If the residue extension of $L/K$ is separable, then $\mathcal{O}_L = \mathcal{O}_K[x]$ for one element $x$ (@thm:lrmg-monogenic). So one element measures all automorphisms.
 - $G_i$ consists of the automorphisms that are trivial on $\mathcal{O}_L/\Pi^{i + 1}$. $G/G_0$ is the group of the residue extension, and $H_i = H \cap G_i$ for a subgroup $H$ (@prop:lrmg-lower).
-- $G_0/G_1$ is a subgroup of $\ell^\times$, and $G_i/G_{i + 1}$ is a subgroup of $\ell$ for $i \geq 1$ (@thm:lrmg-quotients). So $G_1$ is the only Sylow $p$-subgroup of $G_0$, and each finite Galois group over a local field is solvable (@cor:lrmg-solvable).
+- $G_0/G_1$ is isomorphic to a subgroup of $\ell^\times$, and $G_i/G_{i + 1}$ to a subgroup of $\ell$ for $i \geq 1$ (@thm:lrmg-quotients). So $G_1$ is the only Sylow $p$-subgroup of $G_0$, and each finite Galois group over a local field is solvable (@cor:lrmg-solvable).
 - The image of $G_u$ in a quotient $G/H$ has the number $\varphi_{L/M}(u)$ (@thm:lrmg-herbrand). The Herbrand functions compose in towers (@prop:lrmg-tower).
 - In the upper numbering the groups pass to quotients without a change of the number (@thm:lrmg-upper), also for infinite extensions (@cor:lrmg-infinite). For abelian groups the upper breaks are whole numbers. This is the theorem of Hasse and Arf, stated without proof (@thm:lrmg-hasse-arf).
 - For $\mathbb{Q}_p(\zeta_{p^n})$ the group $G^v$ for $v \geq 0$ consists of the $a \equiv 1 \pmod{p^m}$, where $m$ is the least whole number $\geq v$ (@prop:lrmg-cyclotomic).

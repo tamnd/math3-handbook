@@ -21,7 +21,7 @@ $$ \frac{\varphi(p^n)}{\varphi(p^{n - m})} = \frac{p^{n - 1}(p - 1)}{p^{n - m - 
 
 *Part 3.* The interval from $p^{j - 1} - 1$ to $p^j - 1$ has the length $\varphi(p^j)$. There the slope of $\varphi_{L/\mathbb{Q}_p}$ is $\frac{\lvert G(j) \rvert}{\lvert G \rvert} = \frac1{\varphi(p^j)}$. So the function grows by $1$ on this interval. Add this for $j = 1, \dots, m$.
 
-*Part 4.* For $m - 1 < v \leq m \leq n$ part 3 gives $p^{m - 1} - 1 < \psi(v) \leq p^m - 1$. So $G^v = G(m)$ by part 2. For $v > n$ we have $G^v \subseteq G^n = 1$.
+*Part 4.* For $v = 0$ we have $G^0 = G_0 = G = G(0)$. For $m - 1 < v \leq m$ with $1 \leq m \leq n$ part 3 gives $p^{m - 1} - 1 < \psi(v) \leq p^m - 1$. So $G^v = G(m)$ by part 2. For $v > n$ we have $G^v \subseteq G^n = 1$.
 :::
 
 The lower breaks grow like the powers of $p$. For odd $p$ they are $p^m - 1$ with $0 \leq m < n$, and the upper breaks are $0, 1, \dots, n - 1$. For $p = 2$ we have $G(1) = G$, so the first ones are missing: the lower breaks are $1, 3, 7, \dots, 2^{n - 1} - 1$, and the upper breaks are $1, 2, \dots, n - 1$. @fig:lrmg-cyclotomic shows the case $p^n = 27$.

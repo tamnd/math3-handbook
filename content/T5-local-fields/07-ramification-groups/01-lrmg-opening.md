@@ -11,7 +11,7 @@ For $a = 3$ this is $\zeta(\zeta^2 - 1)$. The number $i = \zeta^2$ satisfies $(i
 So $\sigma_5$ is nearer to the identity than $\sigma_3$ and $\sigma_7$. @fig:lrmg-opening shows the four conjugates of $\zeta$ as the ends of a tree.
 
 ::: figure fig:lrmg-opening {fig=t5-lrmg-opening width=0.95}
-The four roots of $x^4 + 1$ in $\mathbb{Q}_2(\zeta_8)$. Two roots separate at the level that is the valuation $v_L$ of their difference. The pairs $\{\zeta, \zeta^5\}$ and $\{\zeta^3, \zeta^7\}$ separate at level $4$, and the two pairs separate at level $2$. All four roots are in the class of $1$, because they agree modulo $\Pi$.
+The four roots of $x^4 + 1$ in $\mathbb{Q}_2(\zeta_8)$. Two roots separate at the level that is the valuation $v_L$ of their difference. The two roots in each of the pairs $\{\zeta, \zeta^5\}$ and $\{\zeta^3, \zeta^7\}$ separate at level $4$, and the two pairs separate at level $2$. All four roots are in the class of $1$, because they agree modulo $\Pi$.
 :::
 
 What do these numbers say about $\sigma_a$ on the other elements? Each $y \in \mathcal{O}_L$ is a polynomial in $\Pi$ with coefficients in $\mathbb{Z}_2$. So $\sigma_a(y) - y$ is divisible by $\sigma_a(\Pi) - \Pi$. Hence $\sigma_3$ and $\sigma_7$ are the identity on the ring $\mathcal{O}_L/\Pi^2$ and not on $\mathcal{O}_L/\Pi^3$. The automorphism $\sigma_5$ is the identity even on $\mathcal{O}_L/\Pi^4$, and not on $\mathcal{O}_L/\Pi^5$.
