@@ -68,7 +68,7 @@ The free group shows that the bound $\|A\| \leq \sqrt{1 - \kappa^2}$ cannot be b
 
 *A second proof of the upper bound.* Let $q(x) = 3^{-|x|/2}$ on all of $F_2$ (@fig:amen-radial). A vertex $x \neq 1$ has one neighbour that is shorter and three that are longer, so
 $$ (Aq)(x) = \tfrac14 \big( \sqrt3 + 3 \cdot \tfrac{1}{\sqrt3} \big) q(x) = \tfrac{\sqrt3}{2} \, q(x) . $$
-The vertex $1$ has four longer neighbours, and $(Aq)(1) = \frac{1}{\sqrt3} \leq \frac{\sqrt3}{2}$. So $q$ is a positive function with $Aq \leq \frac{\sqrt3}{2} q$ everywhere. By the test of Schur (@prop:bop-schur) this alone gives $\|A\| \leq \frac{\sqrt3}{2}$. The function $q$ is not in $\ell^2(F_2)$, and the functions $f_n$ are finite pieces of it.
+The vertex $1$ has four longer neighbours, and $(Aq)(1) = \frac{1}{\sqrt3} \leq \frac{\sqrt3}{2}$. So $q$ is a positive function with $Aq \leq \frac{\sqrt3}{2} q$ everywhere. By the test of Schur (@prop:bop-schur) this gives $\|A\| \leq \frac{\sqrt3}{2}$. The function $q$ is not in $\ell^2(F_2)$, and the functions $f_n$ are finite pieces of it.
 
 ::: figure fig:amen-radial {fig=g17-amen-radial width=0.8}
 The function $q(x) = 3^{-|x|/2}$ on the tree. The area of a disc is proportional to $q(x)^2 = 3^{-|x|}$. All words of one length $k \geq 1$ together have the area $\frac43$ of the disc at $1$, so the sum over all lengths is infinite.

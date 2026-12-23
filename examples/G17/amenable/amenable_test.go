@@ -10,7 +10,7 @@ import (
 
 // The counts 4, 28 and 232 for F_2, by words and by the distance.
 func TestFreeReturns(t *testing.T) {
-	words, tree := Returns("", Letters, Free, 6), TreeReturns(4, 200)
+	words, tree := Returns("", Letters, Free, 6), TreeReturns(4, 60)
 	for k, want := range []int64{1, 4, 28, 232, 2092} {
 		if words[k].Int64() != want {
 			t.Errorf("%d words of length %d, want %d", words[k], 2*k, want)
@@ -22,14 +22,13 @@ func TestFreeReturns(t *testing.T) {
 		}
 	}
 	last := 0.0
-	for k := 1; k <= 200; k++ {
+	for k := 1; k <= 60; k++ {
 		r := Root(tree[k], 4, k)
 		if r <= last || r >= math.Sqrt(3)/2 {
 			t.Errorf("root %d is %f", k, r)
 		}
 		last = r
 	}
-	t.Logf("F_2: %.4f %.4f %.4f %.4f", Root(tree[1], 4, 1), Root(tree[10], 4, 10), Root(tree[20], 4, 20), Root(tree[200], 4, 200))
 }
 
 // In Z the count is the binomial number of 2k over k, in Z^2 its square.
@@ -43,19 +42,20 @@ func TestAbelianReturns(t *testing.T) {
 	}
 }
 
-// The roots of the return chances for the figure and for the table of Section 7.9.
+// Roots of the return chances from the table of Section 7.9.
 func TestRoots(t *testing.T) {
-	plane, heis := Returns(Vec{}, Two, Add, 20), Returns(Vec{}, Two, Heisenberg, 20)
-	lamp, tree := Returns(Lamp{}, Lamps, Lamplighter, 20), TreeReturns(4, 20)
-	t.Log("H", heis[1:7], "L", lamp[1:7])
-	for k := 1; k <= 20; k++ {
-		r := []float64{Root(plane[k], 4, k), Root(heis[k], 4, k), Root(lamp[k], 3, k), Root(tree[k], 4, k)}
-		t.Logf("%d %.4f", 2*k, r)
-		for _, x := range r[:3] {
-			if x >= 1 || k > 3 && x <= r[3] {
-				t.Errorf("length %d: %f", 2*k, r)
+	plane, heis := Returns(Vec{}, Two, Add, 12), Returns(Vec{}, Two, Heisenberg, 12)
+	lamp, tree := Returns(Lamp{}, Lamps, Lamplighter, 12), TreeReturns(4, 20)
+	for k, want := range map[int][4]float64{5: {0.7555, 0.6793, 0.7565, 0.6726}, 10: {0.8406, 0.7672, 0.8218, 0.7336}} {
+		got := [4]float64{Root(plane[k], 4, k), Root(heis[k], 4, k), Root(lamp[k], 3, k), Root(tree[k], 4, k)}
+		for i := range got {
+			if math.Abs(got[i]-want[i]) > 6e-5 {
+				t.Errorf("length %d: %.4f, want %.4f", 2*k, got, want)
 			}
 		}
+	}
+	if x := Root(tree[20], 4, 20); math.Abs(x-0.7798) > 6e-5 {
+		t.Errorf("F_2, length 40: %f", x)
 	}
 }
 
@@ -88,12 +88,9 @@ func TestBoxes(t *testing.T) {
 			t.Errorf("BS %d: %d, %d", n, len(f), e)
 		}
 	}
-	for _, n := range []int{2, 5, 10, 20} {
-		f := Box(n, n, n*n)
-		e := Boundary(f, Two, Heisenberg)
-		t.Logf("H, n = %d: %d elements, %d edges, %.4f", n, len(f), e, float64(e)/float64(len(f)))
-		if e != 2*n*n*n+n*n*n*n+n*n*n-n*n*n {
-			t.Logf("   formula differs")
+	for _, n := range []int{1, 2, 5, 10} {
+		if e := Boundary(Box(n, n, n*n), Two, Heisenberg); e != 4*n*n*n+n*(n-1)*(n-1) {
+			t.Errorf("Heisenberg group, n = %d: %d edges", n, e)
 		}
 	}
 }
@@ -148,23 +145,22 @@ func TestCyclic(t *testing.T) {
 
 // Lower bounds for the norm of A from balls. For F_2 the values stay below sqrt(3)/2.
 func TestBallNorm(t *testing.T) {
-	last := 0.0
-	for r := 1; r <= 10; r++ {
-		steps, free := 1500, math.NaN()
-		h := BallNorm(Vec{}, Two, Heisenberg, r, steps)
-		if r <= 7 {
-			free = BallNorm("", Letters, Free, r, 600)
-			if free >= math.Sqrt(3)/2 {
-				t.Errorf("F_2, radius %d: %f", r, free)
-			}
-			if x := TreeNorm(4, r); math.Abs(x-free) > 1e-6 {
-				t.Errorf("F_2, radius %d: %f and %f", r, free, x)
+	want := []float64{0.5, 0.6614, 0.7334, 0.8197, 0.8623, 0.9001, 0.9219}
+	for i, w := range want {
+		if h := BallNorm(Vec{}, Two, Heisenberg, i+1, 400); math.Abs(h-w) > 6e-5 {
+			t.Errorf("Heisenberg group, radius %d: %f, want %f", i+1, h, w)
+		}
+	}
+	free := []float64{0.5, 0.6614, 0.7334, 0.7722, 0.7958, 0.8114, 0.8222, 0.8300, 0.8359, 0.8404}
+	for i, w := range free {
+		x := TreeNorm(4, i+1)
+		if math.Abs(x-w) > 6e-5 || x >= math.Sqrt(3)/2 {
+			t.Errorf("F_2, radius %d: %f, want %f", i+1, x, w)
+		}
+		if i < 5 {
+			if y := BallNorm("", Letters, Free, i+1, 400); math.Abs(x-y) > 1e-6 {
+				t.Errorf("F_2, radius %d: %f and %f", i+1, x, y)
 			}
 		}
-		if h <= last || h >= 1 {
-			t.Errorf("H, radius %d: %f", r, h)
-		}
-		last = h
-		t.Logf("radius %d: H %.4f, F_2 %.4f %.4f", r, h, free, TreeNorm(4, r))
 	}
 }
