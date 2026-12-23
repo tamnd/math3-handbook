@@ -24,7 +24,7 @@ The left side sees only the area measure. If $|E_h \Delta D| \to 0$, then it ten
 
 *Which definition works for every set?* A good definition should ignore a set of area $0$, since a picture does. It should agree with the length for a set with a smooth boundary. And it should have the property that we found: the perimeter of a limit is at most the limit of the perimeters. The Hausdorff measure of the topological boundary fails the first test. Add to $D$ the points of a large square with rational coordinates. The area does not change, but the boundary now contains the whole square outside $D$.
 
-The inequality @eq:fper-field-bound shows the way. The left side has a meaning for every measurable set. We take its supremum over all fields $X$ as the *definition* of the perimeter. The rest of the chapter finds what such a set looks like. A set of finite perimeter can have a topological boundary of positive area. But it has a smaller boundary, made of pieces of surfaces of class $C^1$ up to a null set, with a normal at each point, and its area is the perimeter.
+The inequality @eq:fper-field-bound shows the way. The left side has a meaning for every measurable set. We take its supremum over all fields $X$ as the *definition* of the perimeter. The rest of the chapter finds what such a set looks like. A set of finite perimeter can have a topological boundary of positive area. But it has a smaller boundary with a normal at each point, and the area of this one is the perimeter. Up to a null set it is made of pieces of surfaces of class $C^1$.
 
 ::: check chk:fper-opening
 1. What is the limit of the length for a square with sides parallel to the pixels, and for the same square turned by $45°$?

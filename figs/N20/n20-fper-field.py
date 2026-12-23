@@ -49,8 +49,9 @@ def draw(a, b):
                     a.vector(p, d, color="accent", width=0.7)
     a.label((0, 0), "X = 0", pos="center")
     b.aspect = "auto"
-    b.axes(-1, 1, 0, 1, xlabel="y", ylabel=r"X \cdot \nu", xticks=[-1, 1], yticks=[1], over=0.15)
+    b.axes(-1, 1, 0, 1, xlabel="y", ylabel=r"X \cdot \nu", xticks=[-1, 1], yticks=(), over=0.15)
     t = np.array([-1, -h, h, 1])
     b.path(np.stack([t, g(t)], axis=1), color="accent", width=1.4)
     b.segment((h, 0), (h, 1), color="muted", width=0.5, dash="dashed")
+    b.label((0, 1), "1", pos="above right")
     b.label((h, 0), r"1 - \delta", pos="below", gap=3)

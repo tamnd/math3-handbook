@@ -51,4 +51,4 @@ def draw(*cs):
                     panel.circle((0, h / rho), r / rho, color="accent", width=0.8, fill=tint("accent", 0.85))
         panel.circle((0, 0), 1, color="muted", width=0.7)
         panel.point((0, 0))
-        panel.caption = "half-plane" if k is None else rf"$\rho = {'1' if k == 1 else '1/' + str(k)}$"
+        panel.caption = "half-plane" if k is None else rf"$r = {'1' if k == 1 else '1/' + str(k)}$"

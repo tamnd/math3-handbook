@@ -73,7 +73,7 @@ This tends to $8 = P(Q)$. @fig:fper-field shows the field for $\delta = 0.3$.
 On the line there are no other sets than the expected ones.
 
 ::: proposition prop:fper-line (The case of the line)
-Let $I$ be an open interval. A set $E \subset I$ has locally finite perimeter in $I$ if and only if, up to a null set, $E \cap I$ is a union of intervals whose end points in $I$ are finitely many in each compact subset of $I$. For disjoint intervals that have no common end points, $P(E; I)$ is the number of the end points in $I$.
+Let $I$ be an open interval. A set $E \subset I$ has locally finite perimeter in $I$ if and only if, up to a null set, it is a union of intervals of the following kind. Each compact subset of $I$ contains only finitely many of their end points. For disjoint intervals that have no common end points, $P(E; I)$ is the number of the end points in $I$.
 :::
 
 ::: proof

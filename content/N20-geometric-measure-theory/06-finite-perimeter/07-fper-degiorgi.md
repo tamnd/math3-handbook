@@ -20,7 +20,7 @@ At every $x \in \partial^*E$ the plane $\nu_E(x)^\perp$ is the approximate tange
 This is **De Giorgi's structure theorem**. Every set of finite perimeter has a boundary that is covered by countably many surfaces of class $C^1$, up to a null set (@thm:rcfb-c1). The area of this boundary is the perimeter. @fig:fper-blowup shows the first part.
 
 ::: figure fig:fper-blowup {fig=n20-fper-blowup width=0.95}
-The set of @ex:fper-bubbles in the unit disc around $0$, magnified by $1$, $4$ and $16$, and the half-plane $H_\nu$ with $\nu = (0, 1)$. Each picture has discs near $0$, but they get small compared with the picture.
+The set of @ex:fper-bubbles in the unit disc around $0$, magnified by $1$, $4$ and $16$. These are the sets $E_{0,r}$ for $r = 1, \frac14, \frac1{16}$. The last picture is the half-plane $H_\nu$ with $\nu = (0, 1)$. Each of the first three pictures has discs near $0$, but they get small compared with the picture.
 :::
 
 *Plan of the proof.* The sets $E_{x,r}$ have bounded perimeters in each ball, so they have limits. In the limit the normal is the constant $\nu$, and this forces a half-space. The density bounds put $0$ on its boundary. Then Chapter 4 gives the rectifiability.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Caccioppoli proposed in 1952 to define the area of the boundary of a general set by approximation [@caccioppoli1952]. De Giorgi gave a definition with the mollified function of the set and developed the theory in 1954 [@degiorgi1954]. He proved the structure of the reduced boundary in 1955. Because of this work a set of locally finite perimeter is also called a *Caccioppoli set*.
+In 1952 Caccioppoli wrote two notes on measure and integration for oriented sets of a given dimension [@caccioppoli1952]. De Giorgi defined the perimeter of a measurable set and developed its theory in 1954 [@degiorgi1954]. The structure theorem followed in 1955. A set of locally finite perimeter is also called a *Caccioppoli set*.
 
 Federer proved the coarea formula for Lipschitz maps in 1959 [@federer1959]. Fleming and Rishel proved it for functions of bounded variation in 1960 [@flemingrishel1960]. The theorem of @sec:fper-gauss-green on the essential boundary is due to Federer, and his book has a complete account [@federer1969].
 

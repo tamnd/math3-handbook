@@ -20,9 +20,9 @@ def q(j):
     return (j * math.sqrt(2)) % 1, (j * math.sqrt(3)) % 1
 
 
-MANY = np.array([q(j) for j in range(LAST + 1, 700)])
-cells = {(int(10 * x), int(10 * y)) for x, y in MANY}
-assert len(cells) == 100
+MANY = np.array([q(j) for j in range(LAST + 1, 320)])
+cells = {(int(8 * x), int(8 * y)) for x, y in MANY}
+assert len(cells) == 64
 ALT = ("A unit square with ten discs of quickly decreasing size, the smallest ones like points. Many light dots, the centers of further "
        "discs, fill the square evenly.")
 
@@ -30,6 +30,7 @@ ALT = ("A unit square with ten discs of quickly decreasing size, the smallest on
 @figure("n20-fper-dense", size=(FULL * 0.5, 2.5), alt=ALT)
 def draw(c):
     c.path([(0, 0), (1, 0), (1, 1), (0, 1)], closed=True, color="muted", width=0.6)
-    c.scatter(MANY, color="light", r=0.5)
+    for p in MANY:
+        c.point(p, color="light", r=0.5)
     for j in range(FIRST, LAST + 1):
         c.circle(q(j), max(2.0 ** -j, 0.0022), color="accent", width=0.9, fill=tint("accent", 0.8))
