@@ -2,4 +2,4 @@ title: "Spectral theory of measure-preserving systems"
 budget: 26
 concepts: [countable-lebesgue-spectrum, cyclic-subspace-unitary, discrete-spectrum-system, kronecker-factor, maximal-spectral-type, spectral-isomorphism, spectral-measure-of-function]
 figures: [n16-kpm-opening, n16-kpm-spectral-measure, n16-kpm-cyclic, n16-kpm-atoms, n16-kpm-group, n16-kpm-kronecker, n16-kpm-orbits, n16-kpm-morse-density, n16-kpm-periodogram]
-sources: [queffelec2010, cornfeld1982, halmos1956, walters1982, einsiedler2011, petersen1983, koopman1931, koopmanvonneumann1932, herglotz1911, wiener1939, wiener1927, mahler1927, halmosvonneumann1942, wienerwintner1938, rudin1959, kakutani1967, mathlib2026]
+sources: [queffelec2010, cornfeld1982, halmos1956, walters1982, einsiedler2011, petersen1983, koopman1931, koopmanvonneumann1932, herglotz1911, wiener1933, wiener1927, mahler1927, halmosvonneumann1942, wienerwintner1938, rudin1959, kakutani1967, mathlib2026]
