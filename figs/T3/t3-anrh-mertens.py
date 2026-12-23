@@ -27,8 +27,9 @@ ALT = ("A ragged curve over a logarithmic axis from 1 to one million. It starts 
 
 @figure("t3-anrh-mertens", size=(FULL, 2.5), aspect="auto", alt=ALT)
 def mertens(c):
-    c.axes(0, 6, -1.1, 1.15, xlabel="x", ylabel=r"M(x)/\sqrt{x}", xticks=[1, 2, 3, 4, 5, 6], yticks=[-1, -0.5, 0.5, 1], origin=(0, 0),
+    c.axes(0, 6, -1.1, 1.15, xlabel="", ylabel=r"M(x)/\sqrt{x}", xticks=[1, 2, 3, 4, 5, 6], yticks=[-1, -0.5, 0.5, 1], origin=(0, 0),
            over=0.12, zero="", bare=tuple(f"x{k}" for k in range(1, 7)))
+    c.label((6.12, 0), "x", pos="right", gap=2)   # past the arrow, so that it stays clear of the last tick
     c.label((0, -1.1), "1", pos="below", size="footnotesize")
     for k in range(1, 7):
         c.label((k, -1.1), f"10^{k}", pos="below", size="footnotesize")
