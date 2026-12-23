@@ -8,8 +8,7 @@ import (
 
 // region fourpoints
 
-// FourPoints returns the least constant in the condition with four points for the finite metric space with the distance
-// table d.
+// FourPoints returns the least constant in the condition with four points for the distance table d.
 func FourPoints(d [][]int) float64 {
 	worst := 0
 	for x := range d {

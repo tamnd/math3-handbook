@@ -20,7 +20,7 @@ Which of the groups $\mathbb{Z}$, $\mathbb{Z} \times \mathbb{Z}/2$, $\mathbb{Z}^
 :::
 
 ::: exercise exr:hypg-tree-morse {level=2}
-Let $\gamma \colon [a, b] \to T$ be a quasi-geodesic with the constants $(L, C)$ in a tree $T$, and let $p \in [\gamma(a), \gamma(b)]$. Show that for each $\epsilon > 0$ some $\gamma(t)$ is within $\frac12(C + \epsilon)$ of $p$. So this bound does not depend on $L$. Show by an example that $\frac12 C$ cannot be replaced by a smaller number.
+Let $\gamma \colon [a, b] \to T$ be a quasi-geodesic with the constants $(L, C)$ in a tree $T$, and let $p \in [\gamma(a), \gamma(b)]$. Show that for each $\epsilon > 0$ some $\gamma(t)$ is within $\frac12(C + \epsilon)$ of $p$. Show by an example that $\frac12 C$ cannot be replaced by a smaller number.
 :::
 
 ::: exercise exr:hypg-finite-index {level=2}
@@ -28,7 +28,7 @@ Let $G$ be a finitely generated group. Show that a subgroup of finite index is h
 :::
 
 ::: exercise exr:hypg-bs {level=2}
-Let $m, n \geq 1$. Show that $BS(m, n) = \langle a, t \mid ta^mt^{-1} = a^n \rangle$ is not isomorphic to a subgroup of a hyperbolic group. Let $a$ act on $\mathbb{R}$ by $u \mapsto u + 1$ and $t$ by $u \mapsto \frac nm u$, and look at $m \neq n$ and $m = n$.
+Let $m, n \geq 1$. Show that $BS(m, n)$ is not isomorphic to a subgroup of a hyperbolic group. Let $a$ act on $\mathbb{R}$ by $u \mapsto u + 1$ and $t$ by $u \mapsto \frac nm u$, and look at $m \neq n$ and $m = n$.
 :::
 
 ::: exercise exr:hypg-index {level=2}
@@ -64,5 +64,5 @@ Prove in Lean that $\sinh(\log(1 + \sqrt2)) = 1$, the equation behind the consta
 
 ## Talk about it
 
-1. Explain without formulas why a walker in a hyperbolic plane who takes a wrong direction at the start ends far away from the goal. Compare it with a town on a grid.
-2. Take a large triangle in a tree, in a grid and in a tiling by octagons, on paper or on a screen. Who finds the point of a side that is farthest from the two other sides? How does its distance grow with the triangle?
+1. Explain without formulas why a walker in a hyperbolic plane who starts in a wrong direction ends far away from the goal. Compare it with a town on a grid.
+2. Draw a large triangle in a tree, in a grid and in a tiling by octagons. Which point of a side is farthest from the two other sides? How does its distance grow with the triangle?

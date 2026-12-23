@@ -2919,6 +2919,8 @@ symbols:
         meaning: 'the group of the isometries of R^n, as E(n)'
       - scope: T3/11-bombieri-vinogradov
         meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the group of all x with xg^mx^{-1} = g^n for some integers m, n that are not 0, as E(g)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -3662,6 +3664,8 @@ symbols:
         meaning: 'the length of a shortest nonzero vector of a lattice, as ell(Lambda)'
       - scope: G12/11-noncompact-groups
         meaning: 'the number of the inversions of a permutation w'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the number of letters of a word w'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -5606,6 +5610,8 @@ symbols:
         meaning: the normalizer of a subalgebra K of a Lie algebra L
       - scope: G12/03-closed-subgroups
         meaning: 'the normalizer of a subgroup H in a group G, as N_G(H)'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the set of the points at distance at most r from a set A, as N_r(A)'
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -7159,6 +7165,8 @@ symbols:
         meaning: the codifferential of forms on a Riemannian manifold, the adjoint of d
       - scope: T3/10-large-sieve
         meaning: 'the least distance of the points on the circle'
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the constant of a hyperbolic space'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -10730,6 +10738,9 @@ symbols:
     meaning: "on a Riemann surface: for a function f, the part of type (1, 0) of df; for a 1-form omega, d of its part of type (0, 1)"
     concept: dolbeault-operator
     volume: G6
+    local:
+      - scope: G17/04-hyperbolic-groups
+        meaning: 'the Gromov boundary of a hyperbolic space X or a hyperbolic group, as \partial X; for a quasi-isometry f, its map of the boundaries'
   - latex: '\bar{\partial} .'
     meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
     concept: dolbeault-operator
@@ -14542,4 +14553,13 @@ symbols:
   - latex: '\lim_\omega .'
     meaning: the limit of a bounded sequence of real numbers along an ultrafilter \omega, as \lim_\omega a_n
     concept: set-ultrafilter
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 4
+  - latex: '(. \mid .)_.'
+    meaning: the Gromov product of the points y and z of a metric space at the point o, as (y \mid z)_o
+    concept: gromov-product
+    volume: G17
+  - latex: 'P_r(.)'
+    meaning: the Rips complex of a metric space Y, whose simplices are the finite sets of diameter at most r, as P_r(Y)
+    concept: rips-complex
     volume: G17

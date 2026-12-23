@@ -18,9 +18,8 @@ func Inverse(w string) string {
 
 // region dehn
 
-// Dehn shortens the word w with the relator r and returns the last word and the number of replacements. A letter is a
-// byte, and s^0x20 is the inverse of s. A part u of w with at least run letters is replaced if uv is a cyclic
-// conjugate of r or of its inverse.
+// Dehn shortens the word w with the relator r and counts the replacements. It replaces a part u with at least run
+// letters if uv is a cyclic conjugate of r or of its inverse. The inverse of the letter s is s^0x20.
 func Dehn(w, r string, run int) (string, int) {
 	table := r + r + "|" + Inverse(r+r)
 	left, right := []byte{}, []byte{} // the tops of both stacks are at the end

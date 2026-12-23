@@ -2,11 +2,11 @@
 title: Subgroups of a hyperbolic group
 ---
 
-In this section $G$ is a $\delta$-hyperbolic group for a finite generating set $S$, with the word metric $d(g, h) = |g^{-1}h|$. The geometry of its Cayley graph restricts which subgroups are possible.
+In this section $G$ is a $\delta$-hyperbolic group for a finite generating set $S$, with the word metric $d(g, h) = |g^{-1}h|$.
 
 ## Finite subgroups
 
-A finite group of motions of the plane fixes a point, the centre of a disc of least radius around an orbit. In a hyperbolic space such a centre is not unique, but the possible centres are close to each other.
+A finite group of motions of the plane fixes the centre of the smallest disc around an orbit. In a hyperbolic space there can be many such centres, but they are close to each other.
 
 ::: lemma lem:hypg-quasi-centre (The quasi-centre)
 Let $X$ be $\delta$-hyperbolic, and let $Y \subseteq X$ be bounded and not empty. Let $r_Y$ be the infimum of all $r$ such that $Y \subseteq B(x, r)$ for some $x \in X$. For $\epsilon > 0$ the set $C_\epsilon(Y) = \{ x \in X : Y \subseteq B(x, r_Y + \epsilon) \}$ is not empty, and any two of its points have a distance of at most $4\delta + 2\epsilon$.
@@ -26,11 +26,11 @@ Each finite subgroup of $G$ is conjugate to a subgroup inside the ball $B(4\delt
 Let $H$ be a finite subgroup, let $\epsilon > 0$, and let $x$ be a point of $C_\epsilon(H)$ in the Cayley graph. For $h \in H$ we have $hH = H$, so $hx \in C_\epsilon(H)$ too, and $d(x, hx) \leq 4\delta + 2\epsilon$. Let $g$ be a vertex with $d(g, x) \leq \frac12$. Then $|g^{-1}hg| = d(g, hg) \leq 4\delta + 2\epsilon + 1$. Lengths are integers, so for small $\epsilon$ we get $|g^{-1}hg| \leq 4\delta + 1$. This holds for all $h \in H$. The ball is finite, so it contains only finitely many subgroups.
 :::
 
-For a free group we may take $\delta = 0$, and $B(1)$ contains no finite subgroup but $\{ 1 \}$. This shows again that a free group has no torsion.
+For a free group $\delta = 0$, and $B(1)$ contains no finite subgroup but $\{ 1 \}$. So a free group has no torsion.
 
 ## Elements of infinite order
 
-A path that is made of long geodesic pieces and never turns back too much makes steady progress. We write this with Gromov products.
+A path of long geodesic pieces that never turns back too much makes steady progress.
 
 ::: lemma lem:hypg-broken (Broken geodesics)
 Let $X$ be a metric space that satisfies @eq:hypg-four-points with $\eta$ at each base point. Let $m \geq 0$ and let $x_0, \dots, x_n \in X$ be points with $n \geq 1$, with $d(x_{i-1}, x_i) > 2m + 2\eta$ for $1 \leq i \leq n$ and with $(x_{i-1} \mid x_{i+1})_{x_i} \leq m$ for $1 \leq i < n$. Then
@@ -62,7 +62,7 @@ From $\eta \geq (g \mid h^{-1}) \geq \min( (g \mid v), (v \mid h^{-1}) ) - \eta$
 $$ |v| \geq 2n - 2\eta > 8\eta \geq 2(v \mid v^{-1}) + 2\eta . $$
 :::
 
-There are infinite groups with finitely many generators in which each element has finite order. Chapter 12 constructs one. By the proposition such a group is never hyperbolic.
+Chapter 3 constructs an infinite group with finitely many generators in which each element has finite order. By the proposition such a group is never hyperbolic.
 
 ## Centralizers
 
@@ -79,20 +79,20 @@ Let $G$ be a hyperbolic group and $g \in G$ an element of infinite order.
 :::
 
 ::: proof
-1. We have $|g^n| \leq |n||g|$. If $u = g^p$ is straight for some $p \geq 1$, then @eq:hypg-straight gives a number $\epsilon_0 > 0$ with $|g^{pj}| \geq \epsilon_0 |j|$, and for $n = pj + i$ with $0 \leq i < p$ we get $|g^n| \geq \epsilon_0|j| - p|g|$. This is what we want.
+1. We have $|g^n| \leq |n||g|$. If $u = g^p$ is straight for some $p \geq 1$, then @eq:hypg-straight gives a number $\epsilon_0 > 0$ with $|g^{pj}| \geq \epsilon_0 |j|$. For $n = pj + i$ with $0 \leq i < p$ we get $|g^n| \geq \epsilon_0|j| - p|g|$, as we want.
 
 Suppose that no $g^p$ with $p \geq 1$ is straight. Let $k$ be the number of elements of $B(8\delta)$, let $K$ be the largest of $|g^0|, |g^1|, \dots, |g^k|$, and let $t$ be the integer with $K + 2\delta < t \leq K + 2\delta + 1$. The powers of $g$ are different, so some $\ell = |g^N|$ with $N \geq 1$ is larger than $4K + 14\delta + 2$. Let $c \colon [0, \ell] \to \mathrm{Cay}(G, S)$ be a geodesic from $1$ to $g^N$.
 
 *$g^N$ folds the geodesic.* The path $s \mapsto g^{-N}c(\ell - s)$ is a geodesic from $1$ to $g^{-N}$. Since $g^N$ is not straight, $(g^N \mid g^{-N})_1 \geq \frac{\ell}{2} - 3\delta$. By @lem:hypg-product
 $$ d\bigl( g^Nc(s), c(\ell - s) \bigr) \leq 4\delta \qquad \text{for } 0 \leq s \leq \tfrac{\ell}{2} - 3\delta . $$
 
-*$g^j$ shifts it only a little.* Let $0 \leq j \leq k$. The geodesic $g^jc$ goes from $g^j$ to $g^{N+j}$, and $d(1, g^j)$ and $d(g^N, g^{N+j})$ are both $|g^j| \leq K$. In the quadrilateral $1, g^N, g^{N+j}, g^j$ the point $c(t)$ is within $2\delta$ of another side. It is not one of the two short sides, since their points are within $K$ of $1$ or of $g^N$, and $K + 2\delta < t < \ell - K - 2\delta$. So $d(c(t), g^jc(t')) \leq 2\delta$ for some $t'$, and $|t' - t| \leq K + 2\delta$. So $0 \leq t' \leq 2K + 4\delta + 1 \leq \frac{\ell}{2} - 3\delta$. Now apply $g^N$, which commutes with $g^j$, and the first step for $t$ and $t'$. This gives
+*$g^j$ shifts it only a little.* Let $0 \leq j \leq k$. The geodesic $g^jc$ goes from $g^j$ to $g^{N+j}$. In the quadrilateral $1, g^N, g^{N+j}, g^j$ the point $c(t)$ is within $2\delta$ of another side. It is not one of the two short sides, since their points are within $|g^j| \leq K$ of $1$ or of $g^N$, and $K + 2\delta < t < \ell - K - 2\delta$. So $d(c(t), g^jc(t')) \leq 2\delta$ for some $t'$, and $|t' - t| \leq K + 2\delta$. So $0 \leq t' \leq 2K + 4\delta + 1 \leq \frac{\ell}{2} - 3\delta$. Now apply $g^N$, which commutes with $g^j$, and the first step for $t$ and $t'$. This gives
 $$ d\bigl( c(\ell - t), g^jc(\ell - t') \bigr) \leq 4\delta + 2\delta + 4\delta = 10\delta . $$
 The distance from $c(t)$ to $c(\ell - t)$ is $\ell - 2t$, and from $g^jc(t')$ to $g^jc(\ell - t')$ it is $\ell - 2t'$. These differ by at most $12\delta$, so $|t - t'| \leq 6\delta$ and $d(c(t), g^jc(t)) \leq 8\delta$.
 
 *The contradiction.* Since $t$ is an integer, $c(t)$ is an element $v \in G$. The $k + 1$ different elements $v^{-1}g^jv$ with $0 \leq j \leq k$ all lie in $B(8\delta)$, which has only $k$ elements.
 
-2. By part 1 the map $s \mapsto g^{\lfloor s \rfloor}$ on $\mathbb{R}$ is a quasi-geodesic. Let $R$ be the number of @thm:hypg-morse for it. Let $xg^mx^{-1} = g^n$ with $m, n \neq 0$. For $j = mi + r$ with $0 \leq r < |m|$ we have $xg^{mi} = g^{ni}x$. So $xg^j$ is within $T = |x| + |m||g|$ of $g^{ni}$. For $i \geq 1$ let $\sigma$ be a geodesic from $xg^{-i}$ to $xg^i$, and let $g^a$ and $g^b$ be powers of $g$ within $T$ of its ends. Some point $u \in \sigma$ is within $R$ of $x$, and $u$ is within $2\delta$ of one of the three other sides of the quadrilateral $xg^{-i}, xg^i, g^b, g^a$. For large $i$ the points $xg^{\pm i}$ are so far from $x$ that this side is $[g^a, g^b]$. Each point of it is within $R$ of a power of $g$. So $d(x, \langle g \rangle) \leq 2R + 2\delta$. So $x = g^ay$ for some $a$ and some $y \in B(2R + 2\delta)$, and each coset $\langle g \rangle x$ in $E(g)$ meets one finite ball, and there are finitely many cosets.
+2. By part 1 the map $s \mapsto g^{\lfloor s \rfloor}$ on $\mathbb{R}$ is a quasi-geodesic. Let $R$ be the number of @thm:hypg-morse for it. Let $xg^mx^{-1} = g^n$ with $m, n \neq 0$. For $j = mi + r$ with $0 \leq r < |m|$ we have $xg^{mi} = g^{ni}x$. So $xg^j$ is within $T = |x| + |m||g|$ of $g^{ni}$. For $i \geq 1$ let $\sigma$ be a geodesic from $xg^{-i}$ to $xg^i$, and let $g^a$ and $g^b$ be powers of $g$ within $T$ of its ends. Some point $u \in \sigma$ is within $R$ of $x$, and $u$ is within $2\delta$ of one of the three other sides of the quadrilateral $xg^{-i}, xg^i, g^b, g^a$. For large $i$ the points $xg^{\pm i}$ are so far from $x$ that this side is $[g^a, g^b]$. Each point of it is within $R$ of a power of $g$. So $d(x, \langle g \rangle) \leq 2R + 2\delta$. So each coset $\langle g \rangle x$ in $E(g)$ meets the finite ball $B(2R + 2\delta)$, and there are finitely many cosets.
 
 3. The group $E(g)$ acts on the finite set of the cosets $y\langle g \rangle$ in it. The kernel is a normal subgroup of finite index inside $\langle g \rangle$. So it is $\langle g^p \rangle$ for some $p \geq 1$. For $x \in E(g)$ the element $xg^px^{-1}$ generates it too, so it is $g^p$ or $g^{-p}$. Hence $g^{np} = xg^{mp}x^{-1} = g^{\pm mp}$, and $n = \pm m$.
 :::
@@ -102,12 +102,12 @@ A hyperbolic group has no subgroup isomorphic to $\mathbb{Z}^2$.
 :::
 
 ::: proof
-Let $g$ and $h$ generate a subgroup isomorphic to $\mathbb{Z}^2$. It lies in the centralizer of $g$, and $\langle g \rangle$ has infinite index in it. This contradicts part 2 of the theorem.
+Let $g \neq 1$ be in a subgroup isomorphic to $\mathbb{Z}^2$. The subgroup lies in the centralizer of $g$, and $\langle g \rangle$ has infinite index in it. This contradicts part 2 of the theorem.
 :::
 
 ::: example ex:hypg-not-hyperbolic (Two groups that are not hyperbolic)
-1. In the Heisenberg group $H(\mathbb{Z})$ the elements $x$ and $z$ generate a subgroup isomorphic to $\mathbb{Z}^2$. So $H(\mathbb{Z})$ is not hyperbolic. Part 1 of the theorem gives a second reason: $|z^k| \leq 4\sqrt{k} + 4$ by @prop:wmet-heisenberg-centre.
-2. In $BS(1, 2)$ we have $tat^{-1} = a^2$, and $a$ has infinite order (@prop:wmet-bs-normal). By part 3 of the theorem, $BS(1, 2)$ is not hyperbolic, and it is not a subgroup of a hyperbolic group. This group has no subgroup $\mathbb{Z}^2$, as @chk:hypg-subgroups asks you to show.
+1. In the Heisenberg group $H(\mathbb{Z})$ the elements $x$ and $z$ generate a subgroup isomorphic to $\mathbb{Z}^2$. So $H(\mathbb{Z})$ is not hyperbolic. A second reason is part 1 of the theorem, since $|z^k| \leq 4\sqrt{k} + 4$ (@prop:wmet-heisenberg-centre).
+2. In $BS(1, 2)$ we have $tat^{-1} = a^2$, and $a$ has infinite order (@prop:wmet-bs-normal). By part 3 of the theorem, $BS(1, 2)$ is not a subgroup of a hyperbolic group. But it has no subgroup isomorphic to $\mathbb{Z}^2$ (@chk:hypg-subgroups).
 :::
 
 ::: check chk:hypg-subgroups

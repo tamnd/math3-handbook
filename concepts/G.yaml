@@ -11485,3 +11485,98 @@
   home: G17/02-quasi-isometries/07-qiso-cones
   prerequisites: [set-ultrafilter, quasi-isometry]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 4: Hyperbolic groups.
+- id: slim-triangle
+  term:
+    en: slim triangle
+    vi: tam giác mỏng
+  forms:
+    en: [slim triangles]
+    vi: [các tam giác mỏng]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: gromov-hyperbolic-space
+  term:
+    en: Gromov hyperbolic space
+    vi: không gian hyperbolic theo Gromov
+  forms:
+    en: [Gromov hyperbolic spaces]
+    vi: [các không gian hyperbolic theo Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [slim-triangle]
+  mathlib: none
+- id: gromov-product
+  term:
+    en: Gromov product
+    vi: tích Gromov
+  forms:
+    en: [Gromov products]
+    vi: [các tích Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [metric-space]
+  mathlib: none
+- id: morse-lemma-quasi-geodesics
+  term:
+    en: Morse lemma for quasi-geodesics
+    vi: bổ đề Morse cho các đường tựa trắc địa
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [quasi-geodesic, gromov-hyperbolic-space]
+  mathlib: none
+- id: hyperbolic-group
+  term:
+    en: hyperbolic group
+    vi: nhóm hyperbolic
+  forms:
+    en: [hyperbolic groups]
+    vi: [các nhóm hyperbolic]
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [gromov-hyperbolic-space, cayley-graph]
+  mathlib: none
+- id: dehn-presentation
+  term:
+    en: Dehn presentation
+    vi: phép trình bày Dehn
+  forms:
+    en: [Dehn presentations]
+    vi: [các phép trình bày Dehn]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: linear-isoperimetric-inequality
+  term:
+    en: linear isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tuyến tính
+  forms:
+    en: [linear isoperimetric inequalities]
+    vi: [các bất đẳng thức đẳng chu tuyến tính]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [area-of-word]
+  mathlib: none
+- id: ping-pong-lemma
+  term:
+    en: ping-pong lemma
+    vi: bổ đề bóng bàn
+  home: G17/04-hyperbolic-groups/06-hypg-ping-pong
+  prerequisites: [free-group, group-action]
+  mathlib: FreeGroup.injective_lift_of_ping_pong
+- id: gromov-boundary
+  term:
+    en: Gromov boundary
+    vi: biên Gromov
+  forms:
+    en: [Gromov boundaries]
+    vi: [các biên Gromov]
+  home: G17/04-hyperbolic-groups/07-hypg-boundary
+  prerequisites: [gromov-hyperbolic-space]
+  mathlib: none
+- id: rips-complex
+  term:
+    en: Rips complex
+    vi: phức Rips
+  forms:
+    en: [Rips complexes]
+    vi: [các phức Rips]
+  home: G17/04-hyperbolic-groups/08-hypg-common
+  prerequisites: [simplicial-complex, metric-space]
+  mathlib: none

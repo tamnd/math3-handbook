@@ -168,7 +168,11 @@ For $F_2$ and a basis we have $s_n = 4 \cdot 3^{n-1}$ for $n \geq 1$, and the se
 :::
 
 ::: solution exr:hypg-octagon-constant
-@@OCT@@
+The program gives $0$ for $B(1)$ with $9$ points and for $B(2)$ with $65$ points. So each four points give it. These balls have the distances of a tree: a shortest relator has $8$ letters, and it needs points at the distance $4$ from $1$ or a cycle around $1$ that leaves $B(2)$.
+
+For $B(3)$ the program gives $\eta = 2$. It checks $\binom{457}{4} \approx 1.8 \cdot 10^9$ sets of four points, in a few minutes. Take the eight octagons around one corner of the tiling. Their centres form a cycle of length $8$ in the Cayley graph. Number them by $-3, -2, \dots, 4$ such that the number $0$ is the element $1$. The points $-3, -1, 1, 3$ lie in $B(3)$. Neighbours among them have the distance $2$, and the two opposite pairs have the distance $4$. The three sums are $4$, $4$ and $8$, so $\eta \geq 2$.
+
+For the whole group $\Gamma$ these numbers give only the lower bound $\eta \geq 2$. No finite ball gives an upper bound. That some $\eta$ works for all of $\Gamma$ follows from @thm:qiso-octagon and @cor:hypg-invariant.
 :::
 
 ::: solution exr:hypg-lean-sinh
