@@ -9,9 +9,9 @@ MISSED = set(range(N)) - set(H.values())
 assert MISSED == {3} and sorted(G.values()) == list(range(N))
 
 ALT = ("Two panels, each with a frame labelled M that contains a column of dots for omega and a column of dots for P. "
-       "Left panel: solid arrows of a list h go from omega to P, and one ringed dot d_h of P has no arrow. Right panel: "
-       "dashed arrows of g go from omega to P and reach every dot. The letter g and a hollow point d stand outside the "
-       "frame.")
+       "Left panel: solid arrows of a list h go from omega to P, and one ringed dot d_h of P has no arrow. Right "
+       "panel: dashed arrows of g go from omega to P and reach every dot. The letter g and a hollow point d stand "
+       "outside the frame.")
 
 
 @figure("f9-absm-two-views", size=(FULL * 0.95, 2.4), panels=2, alt=ALT)

@@ -15,16 +15,16 @@ assert ROWS == {0: [0], 1: [1], 2: [2, 3], 3: list(range(4, 16))}
 SHOWN = 13
 assert [m for m, n in EDGES if n == SHOWN] == [0, 2, 3]
 X = {0: 5.5, 1: 3.6, 2: 2.0, 3: 7.6, **{n: 1.0 * (n - 4) for n in range(4, 16)}}
-Y = [0.0, 0.9, 1.9, 4.0]
-R = 0.27
+Y = [0.0, 0.9, 1.9, 4.5]
+R = 0.24
 
 ALT = ("Four rows of circles with the codes. The rows are the ranks: 0 at the bottom, then 1, then 2 and 3, and at the "
        "top the codes 4 to 15. Thirty-two arrows go upward: from 0 to the odd codes, from 1 to 2, 3, 6, 7, 10, 11, 14 "
-       "and 15, from 2 to 4 to 7 and 12 to 15, and from 3 to 8 to 15. The three arrows into 13, from 0, 2 and 3, are in "
-       "colour.")
+       "and 15, from 2 to 4 to 7 and 12 to 15, and from 3 to 8 to 15. The three arrows into 13, from 0, 2 and 3, are "
+       "in colour.")
 
 
-@figure("f9-absm-codes", size=(FULL * 0.95, 2.6), alt=ALT)
+@figure("f9-absm-codes", size=(FULL * 0.95, 2.85), alt=ALT)
 def codes(c):
     def pos(n):
         return X[n], Y[rank(n)]

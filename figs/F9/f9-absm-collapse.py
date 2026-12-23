@@ -22,10 +22,10 @@ assert image(W1) == DELTA and all(image(s) <= s for s, _ in PIECES) and image(W1
 END = sum(n for _, n in PIECES) + 0.3
 UPY, LOWY = 1.6, 0.0
 
-ALT = ("Two horizontal lines. The upper one shows the ordinals of H(omega_3), with marks at 0, delta_X, omega_1, omega_2 "
-       "and omega_3. The ordinals of X are thick: all from 0 to delta_X, none from there to omega_1, then a thick part "
-       "that starts at omega_1, two dots, a thick part that starts at omega_2, and a dot. The lower line shows the "
-       "ordinals of M without gaps. Dashed arrows take omega_1 down to delta_X, and omega_2 down to its image.")
+ALT = ("Two horizontal lines. The upper one shows the ordinals of H(omega_3), with marks at 0, delta_X, omega_1, "
+       "omega_2 and omega_3. The ordinals of X are thick: all from 0 to delta_X, none from there to omega_1, then a "
+       "thick part that starts at omega_1, two dots, a thick part that starts at omega_2, and a dot. The lower line shows "
+       "the ordinals of M without gaps. Dashed arrows take omega_1 down to delta_X, and omega_2 down to its image.")
 
 
 @figure("f9-absm-collapse", size=(FULL * 0.95, 1.9), alt=ALT)
@@ -43,7 +43,8 @@ def collapse(c):
     for x, name in ((0, "0"), (DELTA, r"\delta_X"), (W1, r"\omega_1"), (W2, r"\omega_2"), (W3, r"\omega_3")):
         c.tick((x, UPY), length=6)
         c.label((x, UPY), name, pos="above", size="footnotesize", gap=5)
-    for x, name in ((0, "0"), (image(W1), r"\pi(\omega_1) = \delta_X"), (image(W2), r"\pi(\omega_2)"), (END, r"\alpha")):
+    low = ((0, "0"), (image(W1), r"\pi(\omega_1) = \delta_X"), (image(W2), r"\pi(\omega_2)"), (END, r"\alpha"))
+    for x, name in low:
         c.tick((x, LOWY), length=6)
         c.label((x, LOWY), name, pos="below", size="footnotesize", gap=5)
     for x in (W1, W2):

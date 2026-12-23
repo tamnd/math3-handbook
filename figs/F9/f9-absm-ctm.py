@@ -13,7 +13,7 @@ IMAGE = [STEP * (k + 1) for k in range(len(LEVELS))]
 assert all(m <= n for m, n in zip(IMAGE, LEVELS)) and IMAGE[:4] == LEVELS[:4]
 ALPHA = IMAGE[-1] + STEP
 SLOPE = 0.45
-SHIFT = [-0.5, 0.3, -0.1, 0.55, 0.45, -0.4, 0.35]   # where a point sits in its level, as a part of the half width
+SHIFT = [0.0, 0.3, -0.1, 0.55, 0.45, -0.4, 0.35]   # where a point sits in its level, as a part of the half width
 MARKED = [3, 4, 6]
 assert ALPHA < TOP
 
@@ -45,8 +45,8 @@ def ctm(c):
         c.point(img[k], r=1.9, color="accent")
     for k in MARKED:
         (a, b), (p, q) = pts[k], img[k]
-        c.arrow((a + 0.12, b - 0.12 * (b - q) / (p - a)), (p - 0.12, q + 0.12 * (b - q) / (p - a)), color="muted", width=0.6,
-                dash="dashed")
+        drop = 0.12 * (b - q) / (p - a)
+        c.arrow((a + 0.12, b - drop), (p - 0.12, q + drop), color="muted", width=0.6, dash="dashed")
     c.label((6.0, 2.35), r"\pi", pos="above", size="footnotesize", color="muted")
     for x, w in ((x1, "reflection"), (x2, "countable submodel"), (x3, "collapse")):
         c.text((x, -0.35), w, size="scriptsize")
