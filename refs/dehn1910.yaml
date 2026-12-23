@@ -1,0 +1,12 @@
+key: dehn1910
+type: article
+authors: [Max Dehn]
+title: Über die Topologie des dreidimensionalen Raumes
+journal: Mathematische Annalen
+volume: 69
+number: 1
+year: 1910
+pages: 137-168
+doi: 10.1007/BF01455155
+open: false
+note: In German. Removes a solid torus around a knot and glues it back in another way, and so gets many 3-manifolds with the homology of the sphere.

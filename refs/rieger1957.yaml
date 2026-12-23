@@ -1,0 +1,12 @@
+key: rieger1957
+type: article
+authors: [Ladislav Rieger]
+title: "A contribution to Gödel's axiomatic set theory, I"
+journal: Czechoslovak Mathematical Journal
+volume: 7
+number: 3
+year: 1957
+pages: 323-357
+doi: 10.21136/CMJ.1957.100254
+open: true
+note: Proves that a set which is an element of itself is consistent with the axioms of set theory without foundation, if these are consistent.

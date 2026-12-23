@@ -1,0 +1,12 @@
+key: smale1962
+type: article
+authors: [Stephen Smale]
+title: On the structure of manifolds
+journal: American Journal of Mathematics
+volume: 84
+number: 3
+year: 1962
+pages: 387-399
+doi: 10.2307/2372978
+open: false
+note: Builds manifolds from handles, with slides of handles for the matrices, and proves the h-cobordism theorem.

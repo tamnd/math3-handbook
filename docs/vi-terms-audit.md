@@ -4416,7 +4416,6 @@ Terms that the plan homes, by chapter:
 | 6 | symmetric chain decomposition; intersecting family; Erdős-Ko-Rado theorem | phân tích thành xích đối xứng; họ giao nhau; định lý Erdős-Ko-Rado |
 | 6 | compression; shadow; colexicographic order | phép nén; bóng; thứ tự đối từ điển |
 | 6 | cascade representation; Kruskal-Katona theorem | biểu diễn thác; định lý Kruskal-Katona |
-| 6 | shattered set; Sauer-Shelah lemma | tập bị tách hoàn toàn; bổ đề Sauer-Shelah |
 | 7 | delta-system method | phương pháp hệ delta |
 | 7 | union-closed family; union-closed sets conjecture | họ đóng với phép hợp; giả thuyết về họ đóng với phép hợp |
 | 8 | Oddtown; nonuniform Fisher inequality; Graham-Pollak theorem | thị trấn lẻ; bất đẳng thức Fisher không đều; định lý Graham-Pollak |
