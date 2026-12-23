@@ -11,7 +11,7 @@ is a solution too: both pieces solve the equation, and at $x = c$ both have the 
 :::
 
 ::: figure fig:ode-non-uniqueness {fig=n1-non-uniqueness width=0.8}
-Solutions of $y' = 3y^{2/3}$ with $y(0) = 0$: the zero function and the functions $y_c$ for $c = 0, \tfrac12, 1, \tfrac32$, which stay at 0 up to $c$ and then follow $(x - c)^3$. For $x < 0$ the curve $x^3$ is drawn too. Through each point of the positive $x$-axis go two solutions, one that stays on the axis and one that leaves it.
+Solutions of $y' = 3y^{2/3}$ with $y(0) = 0$: the zero function and the functions $y_c$ for $c = 0, \tfrac12, 1, \tfrac32$, which stay at 0 up to $c$ and then follow $(x - c)^3$. For $x < 0$ the curve $x^3$ is drawn too. Through each point $(p, 0)$ with $p > 0$ go infinitely many solutions: the zero function, which stays on the axis, and each $y_c$ with $c \ge p$, which leaves the axis at $c$.
 :::
 
 The right side $3y^{2/3}$ is continuous, but near $y = 0$ it grows too fast as a function of $y$: $3y^{2/3}/y = 3y^{-1/3} \to \infty$ as $y \to 0^+$. The following condition excludes this.

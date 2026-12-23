@@ -1,7 +1,7 @@
 ---
 title: Thành phần liên thông
 source: content/N3-real-analysis/06-connectedness/04-mcon-components.md
-source_hash: "c27c34d1"
+source_hash: "4f0978e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Cho $\varepsilon > 0$. Mỗi ε-thành phần của một không gian mêtric $X
 Cho $E$ là ε-thành phần của $x$. Nếu $y \in E$ và $d(y, z) < \varepsilon$, thì một xích từ $x$ tới $y$, nối thêm $z$, là một xích từ $x$ tới $z$. Vậy $B(y, \varepsilon) \subseteq E$, và $E$ mở. Phần bù của $E$ là hợp của các ε-thành phần còn lại, nên nó mở, và $E$ đóng. Nếu $X$ liên thông, thì $E = X$ theo @prop:mcon-two-values.
 :::
 
-Mỗi thành phần liên thông nằm trong một ε-thành phần, theo phần 3 của @thm:mcon-components. Chiều đảo của mệnh đề không đúng. Hai điểm bất kỳ của $\mathbb{Q}$ được nối bởi một ε-xích với mỗi $\varepsilon$, với các bước có độ dài hữu tỉ nhỏ hơn $\varepsilon$, nhưng $\mathbb{Q}$ không liên thông. Với các không gian compact, chiều đảo đúng (@exr:mcon-epsilon-chains).
+Mỗi thành phần liên thông là một tập liên thông theo phần 1 của @thm:mcon-components, nên theo mệnh đề nó nằm trong một ε-thành phần. Chiều đảo của mệnh đề không đúng. Hai điểm bất kỳ của $\mathbb{Q}$ được nối bởi một ε-xích với mỗi $\varepsilon$, với các bước có độ dài hữu tỉ nhỏ hơn $\varepsilon$, nhưng $\mathbb{Q}$ không liên thông. Với các không gian compact, chiều đảo đúng (@exr:mcon-epsilon-chains).
 
 Một chương trình có thể tính các ε-thành phần của một tập hữu hạn điểm. Tập này là một đồ thị trong đó hai điểm kề nhau khi khoảng cách của chúng nhỏ hơn $\varepsilon$, và các ε-thành phần là các phần liên thông của đồ thị này. Một rừng union-find giữ các lớp đã tìm được cho tới lúc đó. Mỗi lớp là một cây, và gốc của cây là tên của lớp.
 

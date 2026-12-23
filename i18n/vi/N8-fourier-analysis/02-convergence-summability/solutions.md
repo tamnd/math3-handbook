@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N8-fourier-analysis/02-convergence-summability/solutions.md
-source_hash: "d2112a8d"
+source_hash: "d88feae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:fejr-good-kernels
 1. $K_n \ge 0$ và $\frac{1}{2\pi} (n + 1) \frac{2\pi}{n + 1} = 1$, nên các tính chất 1 và 2 đúng với $A = 1$. Với một $\delta$ cho trước, $K_n = 0$ trên $\delta \le |t| \le \pi$ ngay khi $\frac{2\pi}{n + 1} < \delta$. Tích chập $K_n * f(\theta)$ là trung bình của $f$ trên $[\theta - \frac{2\pi}{n+1}, \theta]$, nói chung không phải một đa thức lượng giác.
 2. Nếu $K_n \ge 0$ thì $|K_n| = K_n$ và trung bình của $|K_n|$ bằng $1$.
-3. Tính chất 3. Trung bình của $|1 + 2 \cos nt|$ trên $\delta \le |t| \le \pi$ không dần tới $0$: với $u = nt$, nó dần tới $\frac{\pi - \delta}{\pi}$ nhân với trung bình của $|1 + 2 \cos u|$ trên một chu kỳ.
+3. Tính chất 3. Tích phân của $|1 + 2 \cos nt|$ trên $\delta \le |t| \le \pi$ không dần tới $0$: với $u = nt$, nó dần tới $2(\pi - \delta)$ nhân với trung bình của $|1 + 2 \cos u|$ trên một chu kỳ.
 :::
 
 ::: answer chk:fejr-fejer

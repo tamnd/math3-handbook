@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ mũ
 source: content/G4-manifolds/12-lie-groups/04-lgp-exponential.md
-source_hash: "1670fc9c"
+source_hash: "a0b0ce96"
 translator: agent
 reviewed_by: ""
 ---
@@ -126,7 +126,7 @@ func Exp(a Mat) Mat {
 }
 ```
 
-Các phép thử so sánh `Exp` của $\hat{\mathbf{w}}$ với @eq:lgp-rodrigues cho $200$ vectơ ngẫu nhiên $\mathbf{w}$ có các thành phần trong $[-6, 6]$, và thấy khớp đến $10^{-11}$. Chúng kiểm tra rằng các kết quả là trực giao với định thức $1$, nên $\exp$ biến $\mathfrak{so}(3)$ vào $SO(3)$. Với $500$ ma trận ngẫu nhiên $X \in \mathfrak{sl}(2, \mathbb{R})$, chúng xác nhận rằng không có $e^X$ nào có vết dưới $-2$ trừ khi nó bằng $-I$, như @prop:lgp-sl2-not-onto khẳng định. Chúng cũng kiểm tra $e^{A + B} = e^A e^B$ với hai ma trận giao hoán, và sự thất bại của đẳng thức này với $E$ và $F$, hai ma trận không giao hoán.
+Các phép thử so sánh `Exp` của $\hat{\mathbf{w}}$ với @eq:lgp-rodrigues cho $200$ vectơ ngẫu nhiên $\mathbf{w}$ có các thành phần trong $[-6, 6]$, và thấy khớp đến $10^{-11}$. Chúng kiểm tra rằng các kết quả là trực giao với định thức $1$, nên $\exp$ biến $\mathfrak{so}(3)$ vào $SO(3)$. Với $500$ ma trận ngẫu nhiên $X \in \mathfrak{sl}(2, \mathbb{R})$, chúng xác nhận rằng không có $e^X$ nào có vết nhỏ hơn hoặc bằng $-2$ trừ khi nó bằng $-I$, như @prop:lgp-sl2-not-onto khẳng định. Chúng cũng kiểm tra $e^{A + B} = e^A e^B$ với hai ma trận giao hoán, và sự thất bại của đẳng thức này với $E$ và $F$, hai ma trận không giao hoán.
 
 ::: check chk:lgp-exponential
 1. Hãy tính $\exp$ của $\begin{pmatrix} t & 0 \\ 0 & -t \end{pmatrix}$ và của $\begin{pmatrix} 0 & t \\ 0 & 0 \end{pmatrix}$ trong $SL(2, \mathbb{R})$.

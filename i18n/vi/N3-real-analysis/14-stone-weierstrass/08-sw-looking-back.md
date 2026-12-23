@@ -1,7 +1,7 @@
 ---
 title: Nhìn lại
 source: content/N3-real-analysis/14-stone-weierstrass/08-sw-looking-back.md
-source_hash: "dc58041d"
+source_hash: "509563ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cuốn sách này bắt đầu với khoảng cách giữa hai điểm và kết
 
 ## Các tập compact và các tập trù mật của C(K)
 
-Định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli) cho biết những tập con nào của $C(K)$ là nhỏ: một tập đóng là compact đúng khi nó bị chặn và đồng liên tục. Một tập compact của $C(K)$ không có điểm trong nào, vì $C(K)$ vô hạn chiều. Định lý Stone-Weierstrass cho biết những đại số con nào là lớn: một đại số con trù mật đúng khi nó tách điểm và không triệt tiêu tại điểm nào. Cả hai định lý đưa một câu hỏi về vô hạn hàm về một điều kiện mà ta kiểm tra bằng hữu hạn điểm hoặc bằng một $\delta$ chung cho mọi hàm.
+Định lý Arzelà-Ascoli (@thm:asc-arzela-ascoli) cho biết những tập con nào của $C(K)$ là nhỏ: một tập đóng là compact đúng khi nó bị chặn và đồng liên tục. Khi $K$ vô hạn, một tập compact của $C(K)$ không có điểm trong nào, vì khi đó $C(K)$ vô hạn chiều. Định lý Stone-Weierstrass cho biết những đại số con nào là lớn: một đại số con trù mật đúng khi nó tách điểm và không triệt tiêu tại điểm nào. Cả hai định lý đưa một câu hỏi về vô hạn hàm về một điều kiện mà ta kiểm tra bằng hữu hạn điểm hoặc bằng một $\delta$ chung cho mọi hàm.
 
 Hai định lý cũng làm việc cùng nhau. Định lý Peano (@sec:asc-peano) cần một họ compact các nghiệm xấp xỉ. Nhiều chứng minh trong các cuốn sách sau xấp xỉ một hàm liên tục bằng một đa thức hoặc một đa thức lượng giác, chứng minh một khẳng định cho xấp xỉ đó bằng một phép tính tường minh, rồi chuyển qua giới hạn nhờ một cận đều. @prop:sw-moments là ví dụ đầu tiên của khuôn mẫu này.
 
