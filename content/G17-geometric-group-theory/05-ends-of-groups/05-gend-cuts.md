@@ -8,7 +8,7 @@ A group with more than one end has a Cayley graph with a thin place. We look for
 A *cut* of a graph $X$ is a set $A \subseteq V$ such that $A$ and $A^*$ are infinite and $\partial A$ is finite.
 :::
 
-The sets $A$ and $A^*$ are the *sides* of the cut. In the figures we draw a cut as a line that crosses the edges of $\partial A$.
+The sets $A$ and $A^*$ are the *sides* of the cut. In most figures we draw a cut as a line that crosses the edges of $\partial A$.
 
 ::: proposition prop:gend-cuts-ends (Cuts and ends)
 A locally finite graph $X$ has a cut exactly if it has at least two ends.
@@ -25,10 +25,10 @@ Let $X$ be a graph that has a cut, and let $k$ be the least number of edges in $
 If $A$ is narrow, then so is $A^*$, and so is $gA$ for each automorphism $g$ of $X$. The number $k$ depends on the graph and not only on the group. @fig:gend-narrow shows a narrow cut and a wider one.
 
 ::: figure fig:gend-narrow {fig=g17-gend-narrow width=0.9}
-The Cayley graph of $\mathbb{Z}$ with the generators $1$ and $2$. The narrow cut has three edges. The wide cut separates the same two ends, but it has five edges.
+The Cayley graph of $\mathbb{Z}$ with the generators $1$ and $2$. The filled vertices form $A$, and the thick edges form $\partial A$. The narrow cut has three edges. The wide cut separates the same two ends, but it has five edges.
 :::
 
-::: example ex:gend-narrow (Four narrow cuts)
+::: example ex:gend-narrow (Narrow cuts of some groups)
 **The integers.** For the generator $1$ the narrow cuts are the sets $\{ x \geq n \}$ and their complements, with $k = 1$. For the generators $1$ and $2$ the set $A = \{ x \geq n \}$ has the boundary edges from $n - 1$ to $n$, from $n - 2$ to $n$ and from $n - 1$ to $n + 1$. We show that $k = 3$. There are three infinite paths in both directions with no common edge: all integers with steps of $1$, the even numbers and the odd numbers with steps of $2$. Let $A$ be a cut. The graph has two ends, one in $A$ and one in $A^*$, so each of the three paths has an edge in $\partial A$. If $|\partial A| = 3$, then the path with steps of $1$ has exactly one edge in $\partial A$. So $A$ is $\{ x \geq n \}$ or its complement for some $n$, and there are no other narrow cuts.
 
 **The ladder.** For $\mathbb{Z} \times \mathbb{Z}/2$ with the generators $(1, 0)$ and $(0, 1)$ the Cayley graph is a ladder. The rungs are single edges, since $(0, 1)$ has order $2$. The two rails are paths with no common edge, so $k = 2$, and $\{ (x, i) : x \geq n \}$ is a narrow cut. By @exr:gend-ladder all others are complements of such sets.
