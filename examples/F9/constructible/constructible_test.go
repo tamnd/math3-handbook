@@ -111,6 +111,22 @@ func TestCensus(t *testing.T) {
 	}
 }
 
+// Two quantifiers are enough for each subset of each of the 13 nonempty transitive sets with at most four elements.
+func TestTwoQuantifiers(t *testing.T) {
+	sets := 0
+	for n := 1; n <= 4; n++ {
+		for _, s := range FullSets(n) {
+			sets++
+			if c := s.Census(); c[3] != 0 {
+				t.Errorf("%v: %d subsets need more than two quantifiers", s, c[3])
+			}
+		}
+	}
+	if sets != 13 {
+		t.Errorf("%d sets, want 13", sets)
+	}
+}
+
 // Each formula of fig:cstr-opening defines its subset of V_3 and has the least number of quantifiers.
 func TestShortFormulas(t *testing.T) {
 	least := v3.Quantifiers()

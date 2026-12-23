@@ -4,7 +4,7 @@ title: The smallest inner model
 
 Let $N$ be a transitive class that satisfies ZF and contains all ordinals. A person who lives in $N$ can do the construction of Section 2.3 there. She starts with $\emptyset$, forms the definable subsets again and again, and gets the stages $L_0^N, L_1^N, L_2^N, \dots$ of $N$. Do they differ from ours? The definable subsets of a set are the same for her and for us, by @prop:cstr-def-absolute. The limit steps are unions. So she must get the same stages.
 
-If she lives in $\mathbf{V}_1 = \mathbf{L}$, then she finds that each set is in some $L_\alpha$. She says "every set is constructible".
+If she lives in $\mathbf{L}$, then she finds that each set is in some $L_\alpha$. She says "every set is constructible".
 
 ::: definition def:cstr-v-equals-l (Axiom of constructibility)
 The **axiom of constructibility** is the statement $\forall x\, \exists \alpha\ (\alpha \text{ is an ordinal} \wedge x \in L_\alpha)$. We write $\mathbf{V} = \mathbf{L}$ for it.
@@ -71,7 +71,7 @@ In ZFC we cannot decide which case holds. If $\mathbf{V} = \mathbf{L}$, then $\o
 The same example shows what is not absolute. The function $\alpha \mapsto L_\alpha$ is the same in $\mathbf{L}$ and in $\mathbf{V}$, but the function $\alpha \mapsto \omega_\alpha$ need not be.
 
 ::: pitfall
-$\mathbf{L}$ is not "the model that has fewer sets because it is countable". It is a proper class, and it contains all ordinals. If $\mathbf{V} = \mathbf{L}$, then it contains all sets. Nothing in ZFC tells us that some set is missing in $\mathbf{L}$.
+$\mathbf{L}$ is not small. Each stage gets only few new sets, but $\mathbf{L}$ is a proper class, and it contains all ordinals. If $\mathbf{V} = \mathbf{L}$, then it contains all sets. Nothing in ZFC tells us that some set is missing in $\mathbf{L}$.
 :::
 
 ::: check chk:cstr-minimal
