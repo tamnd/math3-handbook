@@ -83,13 +83,13 @@ Theo phần 2 của @prop:lhaa-modular, độ đo thứ hai là $\Delta_G^{-1}$ 
 :::
 
 ::: solution exr:lhaa-small-angle
-Theo @eq:lhaa-angle, xác suất là $(t - \sin t)/\pi$. Vì $\sin t = t - t^3/6 + \cdots$, số này khoảng $t^3/(6\pi)$. Trong quả cầu các vectơ quay, mật độ @eq:lhaa-so3-density gần $1$ khi $\theta$ nhỏ. Quả cầu bán kính $t$ có thể tích $\frac43\pi t^3$, và tổng khối lượng là $8\pi^2$. Thương là $t^3/(6\pi)$.
+Theo @eq:lhaa-angle, xác suất là $(t - \sin t)/\pi$. Vì $\sin t = t - t^3/6 + \cdots$, số này xấp xỉ $t^3/(6\pi)$. Trong quả cầu các vectơ quay, mật độ @eq:lhaa-so3-density gần $1$ khi $\theta$ nhỏ. Quả cầu bán kính $t$ có thể tích $\frac43\pi t^3$, và tổng khối lượng là $8\pi^2$. Thương là $t^3/(6\pi)$.
 
 Để tìm trung vị, ta giải $t - \sin t = \frac{\pi}{2}$ và được $t \approx 2.30988$, tức là $132.35^\circ$.
 :::
 
 ::: solution exr:lhaa-line-measure
-Nhóm $M$ tác động bắc cầu lên các đường thẳng, và các đường thẳng với $\varphi$ và $p$ là các điểm của $M/H$, ở đó $H$ là nhóm đóng gồm các phép dời hình ánh xạ một đường thẳng vào chính nó. Độ đo $dp \, d\varphi$ là một độ đo Radon bất biến theo @ex:lhaa-lines. Vậy theo @thm:lhaa-quotient-measure, mỗi độ đo như vậy khác là một bội của nó.
+Nhóm $M$ tác động bắc cầu lên các đường thẳng, và các đường thẳng với $\varphi$ và $p$ là các điểm của $M/H$, ở đó $H$ là nhóm đóng gồm các phép dời hình ánh xạ một đường thẳng vào chính nó. Độ đo $dp \, d\varphi$ là một độ đo Radon bất biến theo @ex:lhaa-lines. Vậy theo @thm:lhaa-quotient-measure, mọi độ đo khác như vậy là một bội của nó.
 
 Độ đo $|p| \, dp \, d\varphi$ không bất biến. Các đường thẳng với $|p| \le 1$ có độ đo $\pi$ đối với nó. Một phép tịnh tiến theo $v$ với $0 < |v| \le 1$ ánh xạ chúng đến các đường thẳng với $|p - s| \le 1$, ở đó $s = v_1\cos\varphi + v_2\sin\varphi$. Với $\varphi$ cố định, ta có $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Vậy độ đo sau phép tịnh tiến là $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Độ đo này thuộc về một cách chọn ngẫu nhiên khác: chân đường vuông góc hạ từ $0$ là một điểm phân phối đều của hình tròn.
 :::
@@ -160,7 +160,7 @@ $$ \int_{\mathbb{R}} n(p, \varphi) \, dp = \lim_m \sum_j l_j = \int_0^L |c'(s) \
 Cho $c'(s) = u(\psi)$. Khi đó $c'(s) \cdot u(\varphi) = \cos(\varphi - \psi)$, và $\int_0^\pi |\cos(\varphi - \psi)| \, d\varphi = 2$. Vậy @thm:fub-tonelli cho
 $$ \int_0^\pi\int_{\mathbb{R}} n(p, \varphi) \, dp \, d\varphi = \int_0^L\int_0^\pi |c'(s) \cdot u(\varphi)| \, d\varphi \, ds = 2L . $$
 
-2\. Cố định $\varphi$. Các giá trị $x \cdot u(\varphi)$ với $x \in B$ tạo thành một đoạn $[p_1, p_2]$, và các giá trị với các điểm trong $x$ là khoảng mở $(p_1, p_2)$. Vậy với hầu hết các đường thẳng gặp $B$, đường thẳng $\ell$ chứa một điểm trong $x$. Khi đó $\ell \cap B$ là một đoạn thẳng có $x$ ở phần trong của nó. Mọi điểm của đoạn thẳng trừ hai đầu mút là các điểm trong của $B$, vì $B$ chứa tập lồi sinh bởi đầu mút và một hình tròn quanh $x$. Vậy $\ell$ gặp biên tại đúng hai điểm. Đường cong đi qua mỗi điểm biên một lần, trừ điểm $c(0) = c(L)$. Các đường thẳng qua $c(0)$ có độ đo không, vì có một $p$ cho mỗi $\varphi$. Vậy $n = 2$ với hầu hết các đường thẳng gặp $B$. Các đường thẳng không gặp $B$ có $n = 0$. Theo bước 1, độ đo của các đường thẳng gặp $B$ là $\frac12 \cdot 2L = L$.
+2\. Cố định $\varphi$. Các giá trị $x \cdot u(\varphi)$ với $x \in B$ tạo thành một đoạn $[p_1, p_2]$, và các giá trị ứng với $x$ là điểm trong của $B$ tạo thành khoảng mở $(p_1, p_2)$. Vậy với hầu hết các đường thẳng gặp $B$, đường thẳng $\ell$ chứa một điểm trong $x$ của $B$. Khi đó $\ell \cap B$ là một đoạn thẳng có $x$ ở phần trong của nó. Mọi điểm của đoạn thẳng trừ hai đầu mút là các điểm trong của $B$, vì $B$ chứa tập lồi sinh bởi đầu mút và một hình tròn quanh $x$. Vậy $\ell$ gặp biên tại đúng hai điểm. Đường cong đi qua mỗi điểm biên một lần, trừ điểm $c(0) = c(L)$. Các đường thẳng qua $c(0)$ có độ đo không, vì có một $p$ cho mỗi $\varphi$. Vậy $n = 2$ với hầu hết các đường thẳng gặp $B$. Các đường thẳng không gặp $B$ có $n = 0$. Theo bước 1, độ đo của các đường thẳng gặp $B$ là $\frac12 \cdot 2L = L$.
 
 3\. Mỗi đường thẳng gặp $B_1$ thì gặp $B_2$. Vậy $L_1 \le L_2$ theo bước 2.
 :::
