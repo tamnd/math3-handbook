@@ -37,4 +37,4 @@ def periods(c):
         c.point((n, P[n]), color="ink", r=1.8)
     # a key in the empty corner above the line 3N, so that no label covers a dot
     c.point((14, 800), color="ink", r=1.8)
-    c.label((14, 800), r"(124, 15),\\ (128, 96),\\ (150, 300)", pos="right", size="footnotesize", gap=5)
+    c.label((14, 800), r"(124, 15),\ (128, 96),\ (150, 300)", pos="right", size="footnotesize", gap=5)
