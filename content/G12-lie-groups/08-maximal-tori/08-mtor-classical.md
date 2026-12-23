@@ -32,7 +32,7 @@ For $Sp(n)$ write $J_0 = \begin{pmatrix} 0 & I \\ -I & 0 \end{pmatrix}$. The com
 *The centers.* Use @eq:mtor-center-roots. For $U(n)$ and $SU(n)$ all $e^{i\theta_j}$ are equal. For $SO(2n+1)$ all $e^{i\theta_j}$ are $1$. For $Sp(n)$ we have $e^{2i\theta_j} = 1$ and $e^{i\theta_j} = e^{i\theta_k}$. For $SO(2n)$ with $n \ge 2$ we have $e^{i\theta_j} = e^{i\theta_k} = e^{-i\theta_k}$, so all $e^{i\theta_j}$ are the same number $1$ or $-1$.
 :::
 
-The groups $SO(2n+1)$ and $Sp(n)$ have the same dimension, the same rank and isomorphic Weyl groups. Their roots differ: the roots with one angle are short for $SO(2n+1)$ and long for $Sp(n)$. For $n = 2$ both sets of roots are a square with its corners and the middle points of its sides, and a turn by $45^\circ$ takes one to the other. The group $SO(2)$ is a torus, and its center is the whole group.
+The groups $SO(2n+1)$ and $Sp(n)$ have the same dimension, the same rank and isomorphic Weyl groups. For $n \ge 2$ their roots differ: the roots with one angle are short for $SO(2n+1)$ and long for $Sp(n)$. For $n = 2$ both sets of roots are a square with its corners and the middle points of its sides. A turn by $45^\circ$ and a stretch by $\sqrt2$ take the roots of $SO(5)$ to those of $Sp(2)$. The group $SO(2)$ is a torus, and its center is the whole group.
 
 ## Regular and singular elements
 

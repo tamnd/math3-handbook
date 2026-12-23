@@ -55,7 +55,7 @@ Let $\mathfrak{t}$ and $\mathfrak{t}'$ be maximal abelian subalgebras of the Lie
 
 1. Show that some $H_0 \in \mathfrak{t}$ commutes only with the elements of $\mathfrak{t}$.
 2. Let $X \in \mathfrak{g}$, and let $X'$ be a point of the orbit $\operatorname{Ad}(G)X$ that is nearest to $H_0$. Show that $X' \in \mathfrak{t}$.
-3. Conclude that $\operatorname{Ad}(g)\mathfrak{t}' = \mathfrak{t}$ for some $g \in G$. This is Hunt's proof of part 2 of @thm:mtor-conjugacy.
+3. Conclude that $\operatorname{Ad}(g)\mathfrak{t}' = \mathfrak{t}$ for some $g \in G$. This is a second proof of part 2 of @thm:mtor-conjugacy.
 :::
 
 ::: exercise exr:mtor-generator-fixed {level=3}

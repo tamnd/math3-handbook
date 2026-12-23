@@ -28,7 +28,7 @@ An element $t$ of a torus $T$ is a **topological generator** of $T$ if the set o
 Let $T$ be a torus of dimension $r$, and let $t = \exp(2\pi i\sum_j x_jH_j)$ with $x \in \mathbb{R}^r$.
 
 1. The element $t$ is a topological generator of $T$ exactly if $e^\lambda(t) \ne 1$ for each $\lambda \ne 0$ in $X^*(T)$. This holds exactly if the numbers $1, x_1, \dots, x_r$ are linearly independent over $\mathbb{Q}$.
-2. The elements that are not topological generators form a set of measure $0$ in $T$. In particular each torus has a topological generator, and the topological generators are dense.
+2. The elements that are not topological generators form a set of measure $0$ for the Haar measure of $T$. In particular each torus has a topological generator, and the topological generators are dense.
 :::
 
 ::: proof

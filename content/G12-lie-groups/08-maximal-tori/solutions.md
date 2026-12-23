@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:mtor-opening
 1. Yes. The turn by $180^\circ$ about an axis perpendicular to $u$ takes $u$ to $-u$. The turn by $\theta$ about $-u$ is the turn by $-\theta$ about $u$.
 2. Both angles are $180^\circ$.
-3. The two angles can be exchanged, and both signs can be changed at the same time. With their product and the identity these are $4$ changes. @pit:mtor-even shows that one sign cannot change if the other angle is not $0$ or $\pi$.
+3. The two angles can be exchanged, and both signs can be changed at the same time. With their product and the identity these are $4$ changes. @pit:mtor-even shows for one pair of angles that a single sign cannot change.
 :::
 
 ::: answer chk:mtor-tori
