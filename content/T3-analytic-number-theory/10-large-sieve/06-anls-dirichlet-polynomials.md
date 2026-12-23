@@ -40,16 +40,16 @@ $$ \sum_{j = 1}^J \big(2^{-j} T (\log T - j \log 2) + O(2^{-j} T)\big) = T \log 
 because $\sum_{j \le J} 2^{-j} = 1 - 2^{-J}$ with $2^{-J} T < 2$, and $\sum j 2^{-j}$ converges. The integral over the rest of $[0, T]$ is bounded.
 :::
 
-| $T$ | $\int_1^T \lvert \zeta(\frac12 + it) \rvert^2 \, dt$ | $T \log T$ | $T (\log \frac T{2\pi} + 2\gamma - 1)$ |
+| $T$ | $\int_0^T \lvert \zeta(\frac12 + it) \rvert^2 \, dt$ | $T \log T$ | $T (\log \frac T{2\pi} + 2\gamma - 1)$ |
 | --- | --- | --- | --- |
-| 100 | 294.4 | 460.5 | 292.2 |
-| 500 | 2275.2 | 3107.3 | 2265.6 |
-| 1000 | 5211.3 | 6907.8 | 5224.3 |
+| 100 | 295.6 | 460.5 | 292.2 |
+| 500 | 2276.4 | 3107.3 | 2265.6 |
+| 1000 | 5212.5 | 6907.8 | 5224.3 |
 
 The error $O(T)$ is visible. The last column has the next term of the asymptotic formula. We quote it from [@titchmarsh1986, Chapter 7]. @fig:anls-mean-square shows both.
 
 ::: figure fig:anls-mean-square {fig=t3-anls-mean-square width=0.85}
-Solid: the integral of $|\zeta(\frac12 + it)|^2$ from 1 to $T$. Dashed: the main term $T \log T$. Dotted: the main term with the next term, $T(\log \frac T{2\pi} + 2\gamma - 1)$. The solid line and the dotted line are almost the same.
+Solid: the integral of $|\zeta(\frac12 + it)|^2$ from 0 to $T$. Dashed: the main term $T \log T$. Dotted: the main term with the next term, $T(\log \frac T{2\pi} + 2\gamma - 1)$. The solid line and the dotted line are almost the same.
 :::
 
 ::: check chk:anls-dirichlet-polynomials

@@ -1,10 +1,10 @@
 ---
-title: "Link: other sieves"
+title: "Other sieves"
 ---
 
-This section is for readers of T9. No later chapter needs it.
+This section looks ahead to the planned volume T9 (Sieve Methods). No later chapter needs it.
 
-## The sieves of Brun and Selberg {#sec:anls-t9-link link=T9}
+## The sieves of Brun and Selberg {#sec:anls-t9-link}
 
 The sieve of @thm:anls-sieve needs an interval, because $S(\alpha)$ is a sum over an interval of integers. The sieves of T9 start from the inclusion and exclusion of divisors, and they work for every sequence with known counts in the classes 0 modulo $d$: for example $n^2 + 1$, or $p + 2$ for primes $p$.
 

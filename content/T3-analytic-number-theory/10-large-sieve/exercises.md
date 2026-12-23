@@ -73,7 +73,7 @@ Let $C_2 = \prod_{p > 2} \big(1 - \frac1{(p - 1)^2}\big) = 0.6601\dots$
 :::
 
 ::: exercise exr:anls-linnik-note {level=4 source=linnik1941}
-Let $\mathcal Z$ be a set of $Z$ positive integers up to $X$. For $Y$ primes $p \le \sqrt X$ let it miss at least $f(p)$ classes modulo $p$, with $0 < \tau \le \frac{f(p)}p < 1$. Linnik proves $YZ \le 20\pi X \tau^{-2}$.
+Let $\mathcal Z$ be a set of $Z$ positive integers up to $X$. For $Y$ primes $p \le \sqrt X$ let it miss at least $f(p)$ classes modulo $p$, with $0 < \tau \le \frac{f(p)}p < 1$. The review of the note in zbMATH (Zbl 0024.29302) gives Linnik's bound as $YZ \le 20\pi X \tau^{-2}$.
 
 1. Deduce $YZ \le 2X\tau^{-1}$ from @thm:anls-sieve.
 2. Read the note, and compare its proof with Sections 10.2 to 10.4. Which step costs Linnik the second factor $\tau^{-1}$?

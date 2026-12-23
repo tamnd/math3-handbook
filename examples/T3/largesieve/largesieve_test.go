@@ -2,6 +2,7 @@ package largesieve
 
 import (
 	"math"
+	"math/cmplx"
 	"math/rand"
 	"testing"
 
@@ -203,10 +204,20 @@ func TestLeastNonresidue(t *testing.T) {
 	}
 }
 
-// The integral of |zeta(1/2 + it)|^2 over [1, T], against T log T and against the formula with a second term.
+// The integral of |zeta(1/2 + it)|^2 over [0, T], against T log T and against the formula with a second term.
 func TestMeanSquare(t *testing.T) {
-	for _, c := range []struct{ T, want float64 }{{100, 294.4}, {500, 2275.2}, {1000, 5211.3}} {
-		near(t, "integral", zeta.MeanSquare(0.5, c.T, 0.1)*(c.T-1), c.want, 0.1)
+	start, n := 0.0, 200 // the integral over [0, 1] by Simpson's rule
+	for i := 0; i <= n; i++ {
+		w := float64(2 + 2*(i%2))
+		if i == 0 || i == n {
+			w = 1
+		}
+		a := cmplx.Abs(zeta.Zeta(complex(0.5, float64(i)/float64(n))))
+		start += w * a * a / float64(3*n)
+	}
+	near(t, "integral over [0, 1]", start, 1.2429, 0.0001)
+	for _, c := range []struct{ T, want float64 }{{100, 295.6}, {500, 2276.4}, {1000, 5212.5}} {
+		near(t, "integral", start+zeta.MeanSquare(0.5, c.T, 0.1)*(c.T-1), c.want, 0.1)
 	}
 	second := func(T float64) float64 { return T * (math.Log(T/(2*math.Pi)) + 2*0.5772156649 - 1) }
 	near(t, "second term, 100", second(100), 292.2, 0.1)
