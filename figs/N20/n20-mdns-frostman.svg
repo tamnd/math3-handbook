@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.96pt" height="163.85pt" viewBox="0 0 358.96 163.85">
 <!-- figure n20-mdns-frostman from figs/N20/n20-mdns-frostman.py, function draw; fig:mdns-frostman -->
-<metadata id="m3-figure">{"name": "n20-mdns-frostman", "source": "figs/N20/n20-mdns-frostman.py", "function": "draw", "labels": ["fig:mdns-frostman"], "sha256": "e02f98be25ee431588e807437a0cced4e55011ed2caa8660cdccc0933fea76c3", "alt": "Two panels. (a) A square with a grid of 8 by 8. Sixteen marked squares fill the lower left quarter, four are at the lower right, and one is near the top. Each has the number 0 or 1, and thick lines show three full squares with the sides 1/2, 1/4 and 1/8. (b) A tree with four levels. The root has 7 of 8. The next level has 4 of 4, 2 of 4 and 1 of 4. Full squares have thick frames."}</metadata>
+<metadata id="m3-figure">{"name": "n20-mdns-frostman", "source": "figs/N20/n20-mdns-frostman.py", "function": "draw", "labels": ["fig:mdns-frostman"], "sha256": "61016d44acd1f76581cc68c8a14f01129c4b71f07da0f2efae246dee44408947", "alt": "Two panels. (a) A square with a grid of 8 by 8. Sixteen marked squares fill the lower left quarter, four are at the lower right, and one is near the top. Each has the number 0 or 1, and thick lines show three full squares with the sides 1/2, 1/4 and 1/8. (b) A tree with four levels. The root has 7 of 8. The next level has 4 of 4, 2 of 4 and 1 of 4. Full squares have thick frames. At the lowest level the full squares are filled dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

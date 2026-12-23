@@ -1,0 +1,5 @@
+title: The constructible universe L
+budget: 34
+concepts: [definable-power-set, constructible-universe, axiom-of-constructibility, relative-constructibility, ordinal-definable-set, hereditarily-ordinal-definable-set]
+figures: [f9-cstr-opening, f9-cstr-def-step, f9-cstr-two-cones, f9-cstr-sizes, f9-cstr-arithmetic, f9-cstr-reflection, f9-cstr-minimal, f9-cstr-recognition, f9-cstr-hod]
+sources: [kunen2011, devlin1984, jech2003, godel1938, godel1940, hajnal1956, levy1960a, myhillscott1971, mcaloon1971, mcaloon1974, cohen1963, fuchshamkinsreitz2015, mathlib2026]

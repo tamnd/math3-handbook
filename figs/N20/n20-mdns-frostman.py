@@ -27,7 +27,8 @@ TOP = [(j, q) for j, q in FULLS if not any(i > j and (q[0] >> (i - j), q[1] >> (
 assert sorted(2 ** j for j, _ in TOP) == [1, 2, 4] and len(MARKED) == 21
 ALT = ("Two panels. (a) A square with a grid of 8 by 8. Sixteen marked squares fill the lower left quarter, four are at the lower right, "
        "and one is near the top. Each has the number 0 or 1, and thick lines show three full squares with the sides 1/2, 1/4 and 1/8. "
-       "(b) A tree with four levels. The root has 7 of 8. The next level has 4 of 4, 2 of 4 and 1 of 4. Full squares have thick frames.")
+       "(b) A tree with four levels. The root has 7 of 8. The next level has 4 of 4, 2 of 4 and 1 of 4. Full squares have thick frames. "
+       "At the lowest level the full squares are filled dots.")
 
 
 @figure("n20-mdns-frostman", size=(FULL * 0.95, 2.35), panels=2, share=False, ratios=[1, 1.6], alt=ALT)

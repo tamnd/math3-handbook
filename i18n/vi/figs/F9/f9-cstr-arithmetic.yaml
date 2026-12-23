@@ -1,0 +1,7 @@
+# The labels of figs/F9/f9-cstr-arithmetic.py in Vietnamese.
+'$\text{the even numbers}$': '$\text{các số chẵn}$'
+'$\text{the primes}$': '$\text{các số nguyên tố}$'
+'$L_\omega:\ \text{finite}$': '$L_\omega:\ \text{hữu hạn}$'
+'$L_{\omega + 1}:\ \text{arithmetical}$': '$L_{\omega + 1}:\ \text{số học}$'
+alt:
+  f9-cstr-arithmetic: "Ba khung lồng nhau. Khung trong cùng, các tập con của omega trong L_omega, chứa các tập hữu hạn, với tập rỗng và {0, 2, 5} là các chấm. Khung giữa, cho L_(omega+1), chứa các tập số học, với các số chẵn và các số nguyên tố. Khung ngoài, cho L_(omega+2), chứa chấm Tr nằm ngoài khung giữa."
