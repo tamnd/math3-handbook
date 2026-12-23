@@ -1,7 +1,7 @@
 ---
 title: Phép thu hẹp, phép chồng chất, phép ánh xạ và phép tỉa
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "d5f30598"
+source_hash: "44a9863d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Trong P3 ta đã gộp hai quá trình Poisson trên đường thẳng và tách
 2. Đặt $N = \sum_j N_j$. Theo @lem:ppp-poisson-sum, $N(A) \sim \operatorname{Poisson}(\Lambda(A))$. Với các tập rời nhau $A_1, \ldots, A_k$, mọi biến $N_j(A_i)$ đều độc lập, nên các tổng theo $j$ là độc lập. Nếu $S_n$ tăng tới $S$ với $\Lambda(S_n) < \infty$ thì $N(S_n) < \infty$ hầu chắc chắn, và như ở Bước 2 của @thm:ppp-existence, các điểm của mọi $N_j$ tạo thành một danh sách. Vậy $N$ là một quá trình điểm.
 :::
 
+::: lean prop:ppp-restriction
+:::
+
 Phần 2 mở rộng @prop:mkv-superposition cho đếm được quá trình trên một không gian Ba Lan bất kỳ.
 
 ## Phép ánh xạ
@@ -31,6 +34,9 @@ Cho $N$ là một quá trình điểm Poisson trên $S$ với các điểm $X_i$
 
 ::: proof
 Số đếm là $N'(A) = \sum_{i \le \kappa} \mathbf{1}_A(f(X_i)) = N(f^{-1}(A))$, với phân phối $\operatorname{Poisson}(\Lambda(f^{-1}(A))) = \operatorname{Poisson}(\Lambda'(A))$. Nếu $A_1, \ldots, A_k$ rời nhau thì $f^{-1}(A_1), \ldots, f^{-1}(A_k)$ cũng rời nhau, và các số đếm là độc lập. Vì $\Lambda'$ là σ-hữu hạn, có các tập $S_n' \uparrow S'$ với $\Lambda'(S_n') < \infty$, nên $N'(S_n') < \infty$ hầu chắc chắn. Điều này chứng minh khẳng định thứ nhất, và khẳng định thứ hai là phần 3 của @thm:ppp-existence.
+:::
+
+::: lean thm:ppp-mapping
 :::
 
 Đây là **định lý ánh xạ cho quá trình Poisson**. Cả hai điều kiện đều cần thiết. Phép chiếu $(x, y) \mapsto x$ đưa quá trình thuần nhất trên mặt phẳng thành một tập có vô hạn điểm trong mỗi khoảng, và $\Lambda'$ vô hạn trên mỗi khoảng. Nếu $f$ là hằng trên một tập có khối lượng dương thì $\Lambda'$ có một nguyên tử, và nhiều điểm có thể rơi vào cùng một chỗ. Các số đếm tính cả bội vẫn có phân phối Poisson.
@@ -74,6 +80,9 @@ func Thin[P any](rng *rand.Rand, pts []P, p func(P) float64) (kept, rest []P) {
     return kept, rest
 }
 ```
+:::
+
+::: lean alg:ppp-thin
 :::
 
 Phép thử Go tỉa quá trình cường độ $50$ trên hình vuông đơn vị với $p(x, y) = x$, trong $10^5$ lần chạy với hạt giống $2$. Cả hai cường độ đều có tổng khối lượng $50 \int_0^1 x \, dx = 25$. Các điểm được giữ lại có số đếm trung bình $25.004$ và phương sai $24.93$, các điểm còn lại có $25.011$ và $24.85$. Hiệp phương sai của hai số đếm là $-0.110$, với sai số chuẩn khoảng $25 / \sqrt{10^5} \approx 0.08$. @fig:ppp-thinning cho thấy một lần chạy.

@@ -1,7 +1,7 @@
 ---
 title: "Dãy Bockstein"
 source: content/A10-homological-algebra/02-long-exact-sequences/03-lexh-bockstein.md
-source_hash: "fa50af96"
+source_hash: "e4ab0c4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $C$ là một phức các nhóm abel không xoắn và $n \geq 1$. Phép nh�
 $$ 0 \to C \xrightarrow{\ n\ } C \to C/nC \to 0 $$ {#eq:lexh-n}
 là một dãy khớp ngắn các phức. Với một nhóm abel $M$, ta viết ${}_nM = \{x \in M : nx = 0\}$ cho *phần $n$-xoắn* của nó.
 
-::: proposition prop:lexh-bockstein (Dãy Bockstein)
+::: proposition prop:lexh-bockstein (Dãy Bockstein) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $C$ là một phức các nhóm abel không xoắn và $n \geq 1$.
 
 1. Với mỗi $i$ có một dãy khớp ngắn tự nhiên

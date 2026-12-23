@@ -29,7 +29,7 @@ So $\operatorname{cone}(1_A)$ is contractible, for every complex $A$.
 
 ## The sequence of a cone
 
-::: proposition prop:lexh-cone-sequence (The sequence of the cone)
+::: proposition prop:lexh-cone-sequence (The sequence of the cone) {lean="none: the proof is long and is left to a later pass"}
 Let $f\colon A \to B$ be a morphism of complexes in an abelian category. The sequence
 $$ 0 \to B \xrightarrow{\ \iota\ } \operatorname{cone}(f) \xrightarrow{\ \pi\ } A[1] \to 0 $$ {#eq:lexh-cone-ses}
 is exact, and its connecting morphism $H^i(A[1]) = H^{i+1}(A) \to H^{i+1}(B)$ is $H^{i+1}(f)$. So there is a long exact sequence
@@ -65,7 +65,7 @@ put(d, a.Dim(i+2), a.Dim(i+1), 1, b.D(i))
 
 ## Contractible cones
 
-::: theorem thm:lexh-cone-contractible (Contractible cones)
+::: theorem thm:lexh-cone-contractible (Contractible cones) {lean="none: the proof is long and is left to a later pass"}
 A morphism $f\colon A \to B$ of complexes in an additive category is a homotopy equivalence exactly when $\operatorname{cone}(f)$ is contractible.
 :::
 

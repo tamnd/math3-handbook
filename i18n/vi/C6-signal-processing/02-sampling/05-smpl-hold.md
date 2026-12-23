@@ -1,7 +1,7 @@
 ---
 title: "Giữ mẫu và nối mẫu"
 source: content/C6-signal-processing/02-sampling/05-smpl-hold.md
-source_hash: "f147ca1c"
+source_hash: "a94f8798"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Lấy các mẫu $3$, $5$, $4$ tại các thời điểm $0$, $1$, $2$. Đườn
 
 ::: definition def:smpl-hold (Khâu giữ bậc không)
 Cho $x$ là một tín hiệu ở tốc độ $F$. **Khâu giữ bậc không** của $x$ là hàm $Hx$ với $Hx(t) = x[n]$ khi $\frac nF \le t < \frac{n + 1}{F}$. Hàm $Lx$ liên tục, có các giá trị $x[n]$ tại các thời điểm $\frac nF$, và tuyến tính giữa các thời điểm đó.
+:::
+
+::: lean def:smpl-hold
 :::
 
 ::: proposition prop:smpl-hold (Thừa số của khâu giữ và của phép nối) {lean="none: the Fourier transforms of the hold and line signals need the Fourier transform of a box and a triangle in sinc form, which Mathlib does not have"}

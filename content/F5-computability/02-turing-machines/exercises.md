@@ -100,3 +100,6 @@ Use the Go package `examples/F5/tm`, with `go test ./F5/tm` from `examples`, or 
 ::: exercise exr:turm-lean {level=2 lean=true}
 Mathlib defines tapes as `Turing.Tape Γ`, the directions as `Turing.Dir`, and moves as `Turing.Tape.move`. Prove in Lean that moving left and then right gives back the same tape, with the lemma `Turing.Tape.move_left_right`, and that moving right and then left does too. Compare `Turing.Tape` with the tapes of @def:turm-configuration: where is the head, and where is the blank?
 :::
+
+::: lean exr:turm-lean
+:::

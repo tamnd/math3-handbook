@@ -1,7 +1,7 @@
 ---
 title: Ba phép phản xạ trong ba hình học
 source: content/G2-classical-geometry/12-erlangen/05-erl-three-reflections.md
-source_hash: "92d0e225"
+source_hash: "71f8ac6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $V$ là một không gian vectơ thực chiều $n$ với một dạng song 
 Cho $v$ không đẳng hướng. Phép phản xạ của $B$ qua $v$ là ánh xạ tuyến tính
 $$r_v(x) = x - 2 \frac{B(x, v)}{B(v, v)} v.$$
 Một **phép phản xạ của một dạng** là một ánh xạ thuộc loại này.
+:::
+
+::: lean def:erl-form-reflection
 :::
 
 Ánh xạ $r_v$ biến $v$ thành $-v$ và giữ cố định mỗi vectơ của $v^{\perp} = \{x : B(x, v) = 0\}$. Vì $B(v, v) \ne 0$, mỗi $x$ bằng $\lambda v + x'$ với $\lambda = B(x, v) / B(v, v)$ và $x'$ thuộc $v^{\perp}$. Vậy $r_v r_v$ là ánh xạ đồng nhất, và $\det r_v = -1$. Khai triển $B(r_v x, r_v y)$: hai số hạng ở giữa cho $-4 B(x, v) B(y, v) / B(v, v)$, và số hạng cuối cho $+4 B(x, v) B(y, v) / B(v, v)$. Vậy $r_v$ thuộc $\mathrm{O}(B)$. Với tích vô hướng, $r_v$ là phép phản xạ Householder (@def:householder-reflection), và trên $S^2$ nó là phép phản xạ qua đường tròn lớn có cực $v / |v|$ (@def:sph-reflection). Với dạng Lorentz và một $v$ kiểu không gian, nó là phép phản xạ hyperbolic của @def:hyb-reflection.
@@ -32,6 +35,9 @@ Cho $x$ và $y$ là các vectơ với $B(x, x) = B(y, y)$ và $B(x - y, x - y) \
 
 ::: proof
 Đặt $v = x - y$. Khi đó $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B(x, y) = 2 B(x, v)$. Vậy $r_v(x) = x - v = y$. Vì $r_v r_v$ là ánh xạ đồng nhất, $r_v(y) = x$.
+:::
+
+::: lean lem:erl-reflection-moves-vector
 :::
 
 ## Chứng minh chung

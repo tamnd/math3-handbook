@@ -3455,6 +3455,8 @@ symbols:
         meaning: the Poisson kernel of the half-space, as P(x, y)
       - scope: N9/11-fourier-fundamental
         meaning: the differential operator with the constant coefficients of the polynomial P
+      - scope: N20
+        meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -4072,6 +4074,9 @@ symbols:
     meaning: the tensor of matrix multiplication, as \langle m, n, p \rangle for an m by n times an n by p matrix
     concept: tensor-rank
     volume: A2
+    local:
+      - scope: N20
+        meaning: 'the slice of a current T by a Lipschitz function f at the value r, as \langle T, f, r \rangle'
   # A2 Advanced Linear Algebra, Chapter 2
   - latex: 'V/W'
     meaning: the quotient of a vector space by a subspace
@@ -7800,10 +7805,15 @@ symbols:
         meaning: 'the presheaf of the groups H^q(V, F) of a sheaf F'
       - scope: G8/12-bochner-method
         meaning: the space H^k(M) of the harmonic k-forms of a Riemannian manifold M
+      - scope: N20
+        meaning: 'the Hausdorff measure with the constant \omega_s 2^{-s} in front of the sum of the (diam U_j)^s, so that \mathcal{H}^n is Lebesgue measure on R^n'
   - latex: '\mathcal{H}^{.}_{.}'
     meaning: the Hausdorff sums H^s_delta, the least sums of (diam U_j)^s over covers by sets of diameter at most delta
     concept: hausdorff-measure
     volume: N6
+    local:
+      - scope: N20
+        meaning: 'the Hausdorff sums with the constant \omega_s 2^{-s}, as \mathcal{H}^s_\delta'
   - latex: '\alpha_n'
     meaning: the volume pi^(n/2)/Gamma(n/2 + 1) of the unit ball of the Euclidean space R^n
     concept: hausdorff-measure
@@ -9545,6 +9555,8 @@ symbols:
     local:
       - scope: G13/07-proj
         meaning: 'the graded ring with the part of degree nd of S in degree n, as S_\bullet^{(d)}'
+      - scope: N20
+        meaning: 'the set of the points where a set E has the density t, as E^{(t)}'
   # T4 Elliptic Curves, Chapter 12
   - latex: 'N'
     meaning: the conductor of an elliptic curve over Q
@@ -10781,6 +10793,9 @@ symbols:
     meaning: "on a Riemann surface: for a function f, the part of type (1, 0) of df; for a 1-form omega, d of its part of type (0, 1)"
     concept: dolbeault-operator
     volume: G6
+    local:
+      - scope: N20
+        meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
   - latex: '\bar{\partial} .'
     meaning: "the Dolbeault operator on a Riemann surface: for a function f, the part of type (0, 1) of df; for a 1-form omega, d of its part of type (1, 0)"
     concept: dolbeault-operator
@@ -11118,6 +11133,9 @@ symbols:
     meaning: the singular value thresholding of a matrix A at lambda, which soft thresholds its singular values
     concept: singular-value-thresholding
     volume: C5
+    local:
+      - scope: N20
+        meaning: 'the space of the currents of dimension m on an open set U, as \mathcal{D}_m(U)'
   # C5 Data Analysis, Chapter 4
   - latex: '\operatorname{df}(.)'
     meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
@@ -13250,6 +13268,9 @@ symbols:
     meaning: the mean curvature vector of a submanifold, the trace of its second fundamental form
     concept: mean-curvature-vector
     volume: G8
+    local:
+      - scope: N20
+        meaning: 'the generalized mean curvature vector of a varifold, the density of its first variation with the sign changed'
   # G8 Riemannian Geometry, Chapter 5
   - latex: 'R_\gamma'
     meaning: the symmetric map X -> R(X, \gamma')\gamma' along a geodesic \gamma
@@ -14662,3 +14683,55 @@ symbols:
   - latex: '. \triangle .'
     meaning: 'the symmetric difference of two sets, the points in exactly one of them'
     volume: N16
+  # N20 Geometric Measure Theory, the letters of the whole volume
+  - latex: '\mathcal{S}^{.}'
+    meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
+    volume: N20
+  - latex: '. \llcorner .'
+    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
+    volume: N20
+  - latex: '\Theta^{.}(., .)'
+    meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
+    volume: N20
+  - latex: '\Theta^{*.}(., .)'
+    meaning: 'the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x)'
+    volume: N20
+  - latex: '\Theta_*^{.}(., .)'
+    meaning: 'the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x)'
+    volume: N20
+  - latex: '\eta_{x,r}'
+    meaning: 'the map y -> (y - x)/r, which blows up a neighborhood of the point x'
+    volume: N20
+  - latex: 'D_\mu\nu'
+    meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
+    volume: N20
+  - latex: '\partial^* .'
+    meaning: 'the reduced boundary of a set E of locally finite perimeter, as \partial^* E'
+    volume: N20
+  - latex: '\partial^e .'
+    meaning: 'the essential boundary of a set E, the points where E has neither the density 0 nor the density 1, as \partial^e E'
+    volume: N20
+  - latex: '\nu_E'
+    meaning: 'the outer unit normal of a set E of locally finite perimeter'
+    volume: N20
+  - latex: '\mathcal{D}^{.}(.)'
+    meaning: 'the smooth m-forms with compact support in an open set U, as \mathcal{D}^m(U)'
+    volume: N20
+  - latex: '\mathbf{M}(.)'
+    meaning: 'the mass of a current T, as \mathbf{M}(T)'
+    volume: N20
+  - latex: '\mathbf{F}(.)'
+    meaning: 'the flat norm of a current T, as \mathbf{F}(T)'
+    volume: N20
+  - latex: '[\![.]\!]'
+    meaning: 'the current of integration over an oriented surface or a set E, as [\![E]\!]'
+    volume: N20
+  - latex: '\mathbf{G}(., .)'
+    meaning: 'the space of the m-dimensional linear subspaces of R^n, as \mathbf{G}(n, m)'
+    volume: N20
+  - latex: '\lVert V \rVert'
+    meaning: 'the weight of a varifold V, a Radon measure'
+    volume: N20
+  - latex: '\delta V'
+    meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
+    volume: N20

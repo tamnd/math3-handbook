@@ -8,7 +8,7 @@ In degree $0$ we have $H^0(\mathfrak{g}, M) = M^{\mathfrak{g}}$. By @eq:lieh-low
 $$ f([x, y]) = x f(y) - y f(x) . $$ {#eq:lieh-derivation}
 This is a *derivation* of $\mathfrak{g}$ into $M$. The coboundaries are the *inner* derivations $x \mapsto xm$. For $M = \mathfrak{g}$ the condition is $f([x, y]) = [x, f(y)] + [f(x), y]$, the rule for the derivative of a product, and $m \in \mathfrak{g}$ gives $x \mapsto [x, m]$.
 
-::: proposition prop:lieh-h1 (The first cohomology)
+::: proposition prop:lieh-h1 (The first cohomology) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 $H^1(\mathfrak{g}, M)$ is the space of derivations of $\mathfrak{g}$ into $M$ modulo the inner ones. Let $[\mathfrak{g}, \mathfrak{g}]$ be the span of all brackets. Then $H^1(\mathfrak{g}, k) = \operatorname{Hom}_k(\mathfrak{g}/[\mathfrak{g}, \mathfrak{g}], k)$.
 :::
 

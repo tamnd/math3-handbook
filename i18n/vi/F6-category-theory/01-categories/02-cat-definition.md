@@ -1,7 +1,7 @@
 ---
 title: Phạm trù và biểu đồ giao hoán
 source: content/F6-category-theory/01-categories/02-cat-definition.md
-source_hash: "0ad983a0"
+source_hash: "2ca9f590"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,6 +101,9 @@ Một phạm trù hữu hạn có thể được cho bằng một bảng. Đánh
 4. | nếu nó được định nghĩa, kiểm tra rằng $g \circ f$ đi từ nguồn của $f$ đến đích của $g$
 5. với mỗi cấu xạ $f \colon x \to y$, kiểm tra $1_y \circ f = f$ và $f \circ 1_x = f$
 6. với mỗi bộ ba hợp thành được $(h, g, f)$, kiểm tra $h \circ (g \circ f) = (h \circ g) \circ f$
+:::
+
+::: lean alg:cat-check
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=check

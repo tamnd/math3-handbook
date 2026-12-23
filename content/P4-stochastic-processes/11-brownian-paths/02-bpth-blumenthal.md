@@ -9,6 +9,9 @@ For a Brownian motion $B$ let $\mathcal{F}_t = \sigma(B_u : u \le t)$ and
 $$ \mathcal{F}_{t+} = \bigcap_{s > t} \mathcal{F}_s , \qquad t \ge 0 . $$
 :::
 
+::: lean def:bpth-right-filtration
+:::
+
 $\mathcal{F}_{0+}$ is the germ σ-algebra of P3. An event lies in $\mathcal{F}_{t+}$ if for every $\varepsilon > 0$ the path up to $t + \varepsilon$ decides it.
 
 ::: example ex:bpth-instant (An event that needs the next instant)
@@ -28,6 +31,9 @@ since $W^n$ and $W$ have the same law. Almost surely the path is continuous, so 
 $$ \mathbb{E}\big[\mathbf{1}_A \, f(W_{t_1}, \ldots, W_{t_m})\big] = \mathbb{P}(A) \, \mathbb{E}\big[f(W_{t_1}, \ldots, W_{t_m})\big] . $$ {#eq:bpth-markov-test}
 
 Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0, 1 - k \operatorname{dist}(x, F))$. These functions are bounded and continuous, and they decrease to $\mathbf{1}_F$. So @eq:bpth-markov-test holds with $\mathbf{1}_F$ in the place of $f$, again by dominated convergence. The events $\{(W_{t_1}, \ldots, W_{t_m}) \in F\}$ with all finite families of times and all closed sets $F$ form a π-system, and they generate $\sigma(W_t : t \ge 0)$. By @thm:indep-pi-system, $\mathcal{F}_{s+}$ and $\sigma(W_t : t \ge 0)$ are independent.
+:::
+
+::: lean prop:bpth-markov
 :::
 
 The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (@prop:brown-blumenthal).

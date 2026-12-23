@@ -23,7 +23,7 @@ $$ \cdots \to \operatorname{Tor}_1^R(M, N) \to \operatorname{Tor}_1^R(M'', N) \x
 
 We could also resolve $M$. The next theorem says that the result is the same, and that flat modules are enough. A *flat resolution* of $N$ is a complex $Q$ of flat modules with $Q_n = 0$ for $n < 0$ and a quasi-isomorphism $Q \to N$. A functor of two variables that can be derived in each variable, with the same result, is a **balanced bifunctor**.
 
-::: theorem thm:exto-tor-balance (Balance of Tor)
+::: theorem thm:exto-tor-balance (Balance of Tor) {lean="none: Mathlib has Tor by a projective resolution of either variable, but not the balance of the two ways in this form"}
 Let $P \to M$ be a flat resolution of the right module $M$, and $Q \to N$ a flat resolution of the left module $N$. Then the morphisms
 $$ P \otimes_R N \leftarrow P \otimes_R Q \to M \otimes_R Q $$ {#eq:exto-tor-balance}
 are quasi-isomorphisms. So $\operatorname{Tor}_i^R(M, N) \cong H_i(P \otimes_R N) \cong H_i(M \otimes_R Q)$ for all $i$. For a fixed $P$ the first isomorphism is natural in $N$, and for a fixed $Q$ the composite is natural in $M$. A lift of a homomorphism to the resolutions gives a commutative square, too.
@@ -72,7 +72,7 @@ A6 has the test by character modules over a commutative ring (@prop:injf-lambek)
 
 ## Tor over the integers and over Z/4
 
-::: proposition prop:exto-tor-z (Tor of abelian groups)
+::: proposition prop:exto-tor-z (Tor of abelian groups) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ and $B$ be abelian groups.
 
 1. $\operatorname{Tor}_i^{\mathbb{Z}}(A, B) = 0$ for $i \geq 2$.

@@ -1,7 +1,7 @@
 ---
 title: "Các bổ đề Whitehead"
 source: content/A10-homological-algebra/07-lie-hochschild/05-lieh-whitehead.md
-source_hash: "ea5db8ca"
+source_hash: "9a2764e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một phần tử của tâm của $U(\mathfrak{g})$ tác động lên $H^q(\mathfrak{g}, M)$ qua $k$ và qua $M$, và hai tác động trùng nhau. Nếu một tác động là $0$ và tác động kia khả nghịch, thì không còn gì cả.
 
-::: lemma lem:lieh-central (Công dụng của một phần tử nằm trong tâm)
+::: lemma lem:lieh-central (Công dụng của một phần tử nằm trong tâm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $c$ nằm trong tâm của $U(\mathfrak{g})$ với $\varepsilon(c) = 0$, và cho $M$ là một $\mathfrak{g}$-môđun mà trên đó $c$ tác động như một song ánh. Khi đó $H^q(\mathfrak{g}, M) = 0$ với mọi $q \geq 0$.
 :::
 
@@ -22,7 +22,7 @@ Cho $P \to k$ là một giải thức gồm các $U$-môđun tự do. Phép nhâ
 
 Từ đây đến cuối mục này, $k$ có đặc số $0$, $\mathfrak{g} = \mathfrak{sl}_2$, và mọi môđun có số chiều hữu hạn. Một *môđun con* là một không gian con mà $\mathfrak{g}$ gửi vào chính nó. Một môđun $V \neq 0$ là *đơn* khi $0$ và $V$ là các môđun con duy nhất của nó. Phần tử Casimir $c$ của @eq:lieh-casimir nằm trong tâm, và $\varepsilon(c) = 0$.
 
-::: theorem thm:lieh-casimir (Phần tử Casimir trên các môđun đơn)
+::: theorem thm:lieh-casimir (Phần tử Casimir trên các môđun đơn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $V$ là một $\mathfrak{sl}_2$-môđun đơn có số chiều hữu hạn. Nếu $V$ không tầm thường, thì $c$ tác động lên $V$ như một song ánh.
 :::
 
@@ -46,7 +46,7 @@ Vô hướng $\tfrac12m(m + 2)$ của phần tử Casimir trên $V(m)$. Nó là 
 
 Hai số không ở các bậc $1$ và $2$ của định lý sau là **các bổ đề Whitehead**.
 
-::: theorem thm:lieh-whitehead (Các bổ đề Whitehead cho $\mathfrak{sl}_2$)
+::: theorem thm:lieh-whitehead (Các bổ đề Whitehead cho $\mathfrak{sl}_2$) {lean="none: phát biểu dùng đối đồng điều đại số Lie như Ext trên đại số bao phổ dụng, mà Mathlib không có"}
 Cho $M$ là một $\mathfrak{sl}_2$-môđun có số chiều hữu hạn trên một trường có đặc số $0$. Khi đó $H^1(\mathfrak{sl}_2, M) = 0$ và $H^2(\mathfrak{sl}_2, M) = 0$. Nếu $M$ là đơn và không tầm thường, thì $H^q(\mathfrak{sl}_2, M) = 0$ với mọi $q$.
 :::
 
@@ -62,7 +62,7 @@ các số hạng ở hai đầu là $0$ với $q = 1, 2$, nên số hạng ở g
 Trong chứng minh, $d\colon C^2 \to C^3$ là $0$ với $M = k$, nên $H^3(\mathfrak{sl}_2, k) \cong k$.
 :::
 
-::: corollary cor:lieh-reducible (Tính hoàn toàn khả quy)
+::: corollary cor:lieh-reducible (Tính hoàn toàn khả quy) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ có đặc số $0$, và cho $W$ là một môđun con của một $\mathfrak{sl}_2$-môđun $V$ có số chiều hữu hạn. Khi đó $V = W \oplus W'$ với một môđun con $W'$. Vậy $V$ là một tổng trực tiếp các môđun đơn.
 :::
 

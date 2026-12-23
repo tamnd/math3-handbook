@@ -1,7 +1,7 @@
 ---
 title: "Nén một bức ảnh"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "1700d412"
+source_hash: "90b76389"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ (Tx)[n] = 2x[n] - x[n-1] - x[n+1] , \qquad x[-1] = x[0] , \quad x[N] = x[N-1]
 Cho $\alpha_0 = \sqrt{1/N}$ và $\alpha_k = \sqrt{2/N}$ với $k \ge 1$. Với $0 \le k < N$, vectơ
 $$ c_k[n] = \alpha_k \cos \Big( \frac{\pi k}{N} \Big( n + \frac12 \Big) \Big) , \qquad 0 \le n < N , $$ {#eq:imgp-cosines}
 là một vectơ riêng của $T$ với trị riêng $2 - 2 \cos \frac{\pi k}{N}$. Các vectơ $c_0, \dots, c_{N-1}$ là một cơ sở trực chuẩn của $\mathbb{R}^N$.
+:::
+
+::: lean prop:imgp-dct
 :::
 
 Quy tắc ở hai đầu lấy đối xứng gương của hàng, và các côsin có phép đối xứng này. Các trị riêng khác nhau từng đôi và $T$ đối xứng, nên các vectơ trực giao với nhau (@exr:imgp-dct).

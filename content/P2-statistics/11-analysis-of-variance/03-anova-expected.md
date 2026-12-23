@@ -17,6 +17,9 @@ $$ \mathbb{E}\lVert P\mathbf{Y} \rVert^2 = \lVert P\boldsymbol{\mu} \rVert^2 + 2
 because $\mathbb{E}[\boldsymbol{\varepsilon}^{\mathsf T}P\boldsymbol{\varepsilon}] = \sum_{a,b} P_{ab}\mathbb{E}[\varepsilon_a\varepsilon_b] = \sigma^2\sum_a P_{aa}$, and $\operatorname{tr} P = r$. Use the projections of the proof of @thm:anova-f-null. For $P = I - P_T$, $P\boldsymbol{\mu} = \mathbf{0}$ and $r = N - k$, so $\mathbb{E}[\operatorname{SSW}] = (N - k)\sigma^2$. For $P = P_T - P_0$, $P\boldsymbol{\mu}$ repeats $\mu_i - \mu = \alpha_i$ at the $n_i$ places of group $i$, because $\mu$ is the weighted mean of the $\mu_i$. So $\lVert P\boldsymbol{\mu} \rVert^2 = \sum_i n_i\alpha_i^2$, $r = k - 1$, and the formula for $\operatorname{MSB}$ follows.
 :::
 
+::: lean thm:anova-expected-mean-squares
+:::
+
 The theorem needs no normality. It says that $\operatorname{MSB}$ estimates $\sigma^2$ plus a measure of the spread of the effects, with the weights $n_i$. This is why large values of $F$ speak against $H_0$, and it is the reason for the one-sided rejection region.
 
 ::: example ex:anova-ems (A planned experiment)

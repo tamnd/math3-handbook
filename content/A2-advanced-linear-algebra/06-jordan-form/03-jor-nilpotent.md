@@ -53,6 +53,9 @@ $$ \sum_{i=1}^{s} \sum_{j=0}^{k_i} a_{ij} N^j u_i + \sum_{l=1}^{t} c_l z_l = 0. 
 Apply $N$. The terms with $j = k_i$ and the $z_l$ go to $0$, and what remains is $\sum_i \sum_{j < k_i} a_{ij} N^j w_i = 0$. These are the vectors of the chain basis of $W$, so $a_{ij} = 0$ for $j < k_i$. What remains is $\sum_i a_{i k_i} N^{k_i} u_i + \sum_l c_l z_l = 0$, a combination of a basis of $\ker N$. So all the coefficients are $0$.
 :::
 
+::: lean thm:jor-nilpotent-structure
+:::
+
 The proof is an algorithm, but there is a faster way to know the lengths of the chains, with no basis at all. Write the chains as columns of dots, side by side, longest first. Put the first vector of each chain, the eigenvector, in the top row. Then $N$ moves each dot up one row, and sends the dots of the top row to $0$.
 
 ::: definition def:jor-dot-diagram (Dot diagram) {lean="none: the dot diagram is a picture of the lengths of the chains, and this library gives these lengths as numbers, not as a diagram"}

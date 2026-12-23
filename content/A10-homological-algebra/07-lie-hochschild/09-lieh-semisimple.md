@@ -4,7 +4,7 @@ title: "Link: semisimple Lie algebras"
 
 This section is for readers of A9, and all Lie algebras here have finite dimension over $\mathbb{C}$. A9 proves the theorem of Poincaré, Birkhoff and Witt (@thm:pbw-theorem), so the resolution of @thm:lieh-resolution is complete with it. A Lie algebra $\mathfrak{g} \neq 0$ is semisimple when $0$ is its only solvable ideal (@def:nsol-semisimple). For these algebras we prove the lemmas of Whitehead, and then the theorem of Levi that A9 states.
 
-::: theorem thm:lieh-whitehead-semisimple (Whitehead's lemmas)
+::: theorem thm:lieh-whitehead-semisimple (Whitehead's lemmas) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 Let $\mathfrak{g}$ be a semisimple Lie algebra over $\mathbb{C}$ and $M$ a $\mathfrak{g}$-module of finite dimension. Then $H^1(\mathfrak{g}, M) = 0$ and $H^2(\mathfrak{g}, M) = 0$. If $M$ is simple and not trivial, then $H^q(\mathfrak{g}, M) = 0$ for all $q$.
 :::
 
@@ -20,7 +20,7 @@ So $\varphi$ is a derivation into $\mathfrak{g}^\ast$, hence $\varphi(x) = x\lam
 
 The proof of @cor:lieh-reducible needs only $H^1 = 0$. So it is a second proof of Weyl's theorem (@thm:ssla-weyl). From $H^2 = 0$ we get a new theorem. The radical $\operatorname{Rad}\mathfrak{g}$ is the largest solvable ideal of $\mathfrak{g}$ (@def:nsol-radical).
 
-::: theorem thm:lieh-levi (Levi)
+::: theorem thm:lieh-levi (Levi) {lean="none: the proof needs the Levi decomposition, which Mathlib does not have"}
 Let $\mathfrak{g}$ be a Lie algebra of finite dimension over $\mathbb{C}$ with the radical $\mathfrak{r}$. Then $\mathfrak{g}$ has a subalgebra $\mathfrak{s}$ with $\mathfrak{g} = \mathfrak{s} \oplus \mathfrak{r}$ as vector spaces.
 :::
 

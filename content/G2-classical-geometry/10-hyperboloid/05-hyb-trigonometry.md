@@ -8,6 +8,9 @@ The law of cosines of @thm:hyb-triangle-inequality starts a full trigonometry. I
 A **hyperbolic triangle** consists of three points $A$, $B$, $C$ of $\mathbf{H}^2$ that do not lie on one line, and the three segments between them. Its sides are $a = d(B, C)$, $b = d(C, A)$ and $c = d(A, B)$, and its angles at $A$, $B$, $C$ are $\alpha$, $\beta$, $\gamma$.
 :::
 
+::: lean def:hyb-triangle
+:::
+
 Each angle lies in $(0, \pi)$, and the triangle inequality is strict. In the proofs we write $x = \cosh a$, $y = \cosh b$ and $z = \cosh c$.
 
 ::: theorem thm:hyb-law-cosines (Law of cosines) {lean="none: the proof needs the hyperbolic triangle inequality, which this library has not stated yet"}
@@ -61,6 +64,9 @@ Since $c > |a - b|$, this is positive. So $\cos \alpha > \cos(\pi - \beta)$ and 
 
 ::: definition def:hyb-defect (Defect)
 The **defect of a triangle** in $\mathbf{H}^2$ is the number $\delta = \pi - (\alpha + \beta + \gamma)$.
+:::
+
+::: lean def:hyb-defect
 :::
 
 The defect is positive. In each Hilbert plane the angle sum is at most $\pi$ (@thm:hax-saccheri-legendre), and in $\mathbf{H}^2$ it never equals $\pi$. On the sphere the angle sum exceeds $\pi$ by the excess (@def:sph-excess), which is the area (@thm:sph-girard). Chapter 11 proves that the defect is the area of a hyperbolic triangle.

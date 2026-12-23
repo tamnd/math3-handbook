@@ -1,7 +1,7 @@
 ---
 title: "Ràng buộc và nhân tử"
 source: content/C8-classical-mechanics/03-variational-principles/05-varp-constraints.md
-source_hash: "1dd12ef0"
+source_hash: "46b48cca"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ \Phi(s, u) = G(q + sh + uh_1) - G(q) $$ {#eq:varp-two-parameters}
 gần $(0, 0)$. Theo @lem:li-differentiate-under, $\Phi$ là $C^1$. Nó có $\Phi(0, 0) = 0$ và $\partial_u\Phi(0, 0) = \delta G(q)[h_1] = 1$. Theo @thm:implicit-function-two-variables có một hàm $C^1$ $u(s)$ với $u(0) = 0$, $\Phi(s, u(s)) = 0$ và $u'(0) = -\delta G(q)[h]$. Họ $q_s = q + sh + u(s)h_1$ là một biến phân với hai đầu cố định và có $G(q_s) = G(q)$. Trường của nó là $h - \delta G(q)[h]\,h_1$. Theo giả thiết
 $$ 0 = \delta S(q)[h] - \delta G(q)[h] \, \delta S(q)[h_1] . $$
 Với $\lambda = \delta S(q)[h_1]$ điều này nói rằng $q$ là dừng đối với $S - \lambda G$, phiếm hàm của $L - \lambda K$. Giờ dùng @thm:varp-euler-lagrange. Nếu $\lambda'$ cũng thỏa mãn, thì $(\lambda' - \lambda) \, \delta G(q)[h_1] = 0$, nên $\lambda' = \lambda$.
+:::
+
+::: lean prop:varp-isoperimetric
 :::
 
 ::: pitfall pit:varp-abnormal (Một ràng buộc mà chính nó là dừng)

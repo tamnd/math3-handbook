@@ -12,6 +12,9 @@ The error comes from the boundary, so the boundary must not be too wild. For $x 
 A bounded set $D \subset \mathbb{R}^n$ has a **Lipschitz boundary** if finitely many maps $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ have images that together contain the boundary $\partial D$. The maps must be Lipschitz maps: there is a constant $L$ with $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ for all $j$ and all $x, y$.
 :::
 
+::: lean def:dzet-lipschitz-boundary
+:::
+
 For $n = 1$ the cube $[0,1]^0$ is one point, and the condition says that $\partial D$ is finite. A disc has a Lipschitz boundary with $J = 1$ and $\varphi_1(x) = (\cos 2\pi x, \sin 2\pi x)$. So does each polygon, with one map for each side.
 
 Such a set has a volume in the sense of @sec:geon-minkowski. To see this, divide $[0,1]^{n-1}$ into $k^{n-1}$ cubes of side $1/k$. For $n \geq 2$ the image of a small cube has diameter at most $L\sqrt{n-1}/k$, so it lies in a cube of side $2L\sqrt{n}/k$. Together these cubes have the volume $Jk^{n-1}(2L\sqrt n/k)^n$, which tends to $0$ for $k \to \infty$. So $\partial D$ has content zero, and $D$ is Jordan measurable (N2, @def:jordan-measurable). For $n = 1$ the boundary is finite, and the same holds.
@@ -37,6 +40,9 @@ $$ tL\,\frac{\sqrt{n-1}}{k} \leq 2L\sqrt{n-1} = \delta . $$
 In a set of diameter at most $\delta$, each coordinate takes values in an interval of length $\delta$. The integer parts of these values are at most $\delta + 2$ different integers. So the set meets at most $(\delta + 2)^n$ cells. Therefore
 $$ N_2 - N_1 \leq J \cdot k^{n-1} \cdot (\delta + 2)^n \leq J(\delta + 2)^n\,t^{n-1} , $$
 and $C = J(\delta + 2)^n$ does not depend on $t$.
+:::
+
+::: lean thm:dzet-lattice-count
 :::
 
 @fig:dzet-count shows the proof. The theorem has no condition on the position of $0$, and $D$ need not be convex. For small $t$ the bound can fail: if $0 \in D$, then $0 \in tD$ for all $t$, but for $n \geq 2$ the right side tends to $0$.

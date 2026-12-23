@@ -12,6 +12,9 @@ Which frequency does the entry $X[k]$ stand for? The wave $e^{2\pi i kn/N}$ make
 Let $N$ samples be taken at the rate $F$. The **frequency bin** $k$ is the index $k$ of @eq:fftp-dft together with the frequency $\frac{kF}{N}$. The distance between neighboring bins is $\frac FN$. The [position]{.idx} of a frequency $\nu$ in bins is the number $p = \frac{\nu N}{F}$, which need not be an integer.
 :::
 
+::: lean def:fftp-bin
+:::
+
 Frequencies that differ by $F$ have the same samples (@prop:smpl-folding). So the bin $k > \frac N2$ stands also for the negative frequency $\frac{(k - N)F}{N}$. The next proposition says where the numbers $X[k]$ come from. Extend the record by $x[n] = 0$ for all other $n \in \mathbb{Z}$. This is the [cut signal]{.idx}, and by @eq:ltis-transform it has the transform $\hat x(\omega) = \sum_{n=0}^{N-1} x[n]\, e^{-in\omega}$.
 
 ::: proposition prop:fftp-bins (Bins are samples of one curve)
@@ -22,6 +25,9 @@ Let $x[0], \dots, x[N-1]$ be a record with the transform $X$ of @eq:fftp-dft, an
 (b) Let $L \ge N$. The transform $Y$ of $x$ continued by $L - N$ zeros has $Y[k] = \hat x\big( \frac{2\pi k}{L} \big)$.
 
 (c) If $x$ is real, then $X[N - k] = \overline{X[k]}$ for $1 \le k \le N - 1$. So the entries $X[0], \dots, X[\lfloor N/2 \rfloor]$ determine all others.
+:::
+
+::: lean prop:fftp-bins
 :::
 
 The proof is @exr:fftp-bins. Part (c) is why a program for real signals prints only the bins from $0$ to $\frac N2$, which are the frequencies from $0$ to the folding frequency $\frac F2$.

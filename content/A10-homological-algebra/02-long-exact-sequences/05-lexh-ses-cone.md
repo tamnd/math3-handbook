@@ -8,7 +8,7 @@ Let $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ be a short exact sequenc
 $$ \varphi\colon \operatorname{cone}(f) \to C, \qquad \varphi(a, b) = gb . $$ {#eq:lexh-phi}
 It commutes with the differentials, because $g(fa + db) = dgb$.
 
-::: proposition prop:lexh-ses-cone (The cone and the quotient)
+::: proposition prop:lexh-ses-cone (The cone and the quotient) {lean="none: the proof is long and is left to a later pass"}
 For a short exact sequence of complexes in an abelian category, $\varphi\colon \operatorname{cone}(f) \to C$ is a quasi-isomorphism.
 :::
 
@@ -22,7 +22,7 @@ For $n\colon C \to C$ this is the claim of @ex:lexh-cones that $\operatorname{co
 
 Now $H^i(C)$ has two morphisms to $H^{i+1}(A)$: the connecting morphism $\delta$, and $H^i(\pi) H^i(\varphi)^{-1}$ through the cone. They are not equal.
 
-::: proposition prop:lexh-triangle-sign (The sign of the triangle)
+::: proposition prop:lexh-triangle-sign (The sign of the triangle) {lean="none: the proof is long and is left to a later pass"}
 For a short exact sequence of complexes in an abelian category,
 $$ \delta \circ H^i(\varphi) = -H^i(\pi) . $$ {#eq:lexh-sign}
 So the composite $H^i(C) \cong H^i(\operatorname{cone}(f)) \to H^{i+1}(A)$ is $-\delta$.
@@ -42,14 +42,14 @@ This book keeps $\pi$ and puts the sign into the comparison. @exr:lexh-negative 
 
 When is $\varphi$ a homotopy equivalence? In @ex:chcx-no-inverse it is not: for the sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z} \to \mathbb{Z}/2 \to 0$ in degree $0$ the morphism $\varphi$ is the quasi-isomorphism $P \to \mathbb{Z}/2$, and it has no inverse in $\mathsf{K}(\mathsf{Ab})$.
 
-::: definition def:lexh-split (Degreewise split sequence)
+::: definition def:lexh-split (Degreewise split sequence) {lean="none: the definition is left to a later pass, with the results that use it"}
 A **degreewise split sequence** in an additive category consists of morphisms of complexes $A \xrightarrow{f} B \xrightarrow{g} C$ and morphisms $s^i\colon C^i \to B^i$ and $r^i\colon B^i \to A^i$ for every $i$, with
 $$ rf = 1, \qquad gs = 1, \qquad gf = 0, \qquad rs = 0, \qquad fr + sg = 1 . $$ {#eq:lexh-split}
 :::
 
 So each $B^i$ is the biproduct $A^i \oplus C^i$, but $s$ and $r$ need not commute with the differentials. A short exact sequence of complexes in an abelian category is of this kind when each $g^i$ has a section $s^i$. Then $r^i$ is determined by $fr = 1 - sg$. This is always the case when the $C^i$ are projective, or when the $A^i$ are injective. The sequence @eq:lexh-cone-ses of a cone splits in each degree, with $s(a) = (a, 0)$ and $r(a, b) = b$.
 
-::: theorem thm:lexh-split-cone (Degreewise split sequences and cones)
+::: theorem thm:lexh-split-cone (Degreewise split sequences and cones) {lean="none: the proof is long and is left to a later pass"}
 Let $A \xrightarrow{f} B \xrightarrow{g} C$ with $s$ and $r$ be a degreewise split sequence in an additive category. Put
 $$ \theta = r\,d\,s\colon C^i \to A^{i+1} . $$ {#eq:lexh-theta}
 
@@ -81,12 +81,12 @@ So in $\mathsf{K}(\mathcal{A})$ the sequence $A \to B \to C$ together with $-\th
 
 Every morphism becomes the first morphism of a degreewise split sequence, if we replace its target by a homotopy equivalent complex.
 
-::: definition def:lexh-cylinder (Cylinder of a morphism)
+::: definition def:lexh-cylinder (Cylinder of a morphism) {lean="none: Mathlib has no the mapping cylinder of a morphism of complexes"}
 Let $f\colon A \to B$ be a morphism of complexes in an additive category. The **cylinder of a morphism** $f$ is the complex $\operatorname{cyl}(f)$ with
 $$ \operatorname{cyl}(f)^i = A^i \oplus A^{i+1} \oplus B^i, \qquad d(a, a', b) = (da - a',\ -da',\ fa' + db) . $$ {#eq:lexh-cylinder}
 :::
 
-::: proposition prop:lexh-cylinder (Cylinder and cone)
+::: proposition prop:lexh-cylinder (Cylinder and cone) {lean="none: the statement uses the mapping cylinder of a morphism of complexes, which Mathlib does not have"}
 Put $k(a) = (a, 0, 0)$, $j(b) = (0, 0, b)$ and $q(a, a', b) = fa + b$. Then $d^2 = 0$ in $\operatorname{cyl}(f)$, and $k$, $j$ and $q$ are morphisms of complexes with $qk = f$ and $qj = 1$. The morphism $q\colon \operatorname{cyl}(f) \to B$ is a homotopy equivalence with the inverse $j$. There is a degreewise split sequence
 $$ A \xrightarrow{\ k\ } \operatorname{cyl}(f) \xrightarrow{\ (a, a', b) \mapsto (a', b)\ } \operatorname{cone}(f) . $$ {#eq:lexh-cylinder-sequence}
 :::

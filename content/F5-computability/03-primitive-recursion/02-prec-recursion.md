@@ -10,6 +10,9 @@ $$ h(x, 0) = f(x), \qquad h(x, y + 1) = g(x, y, h(x, y)). $$ {#eq:prec-schema}
 For a number $a$ and $g \colon \mathbb{N}^2 \to \mathbb{N}$, the function $h = \operatorname{Rec}(a, g) \colon \mathbb{N} \to \mathbb{N}$ is given by $h(0) = a$ and $h(y + 1) = g(y, h(y))$.
 :::
 
+::: lean def:prec-primitive-recursion
+:::
+
 For each fixed $x$, the sequence $y \mapsto h(x, y)$ is defined by a start value and a rule, so @prop:recursion-unique shows that at most one function satisfies @eq:prec-schema. One function does: compute $h(x, 0)$, then $h(x, 1)$, and so on up to $h(x, y)$, and take the last value as $h(x, y)$. This loop is the algorithm of the schema. @fig:prec-schema runs it for the multiplication defined below.
 
 ::: figure fig:prec-schema {fig=f5-prec-schema width=1.0}
@@ -18,6 +21,9 @@ The schema @eq:prec-schema as a loop, for $h = \operatorname{mult}$ and $x = 3$.
 
 ::: definition def:prec-primitive-recursive (Primitive recursive function)
 The **primitive recursive functions** form the smallest class of functions that contains the initial functions of @def:prec-initial and is closed under composition and under primitive recursion in both forms of @def:prec-primitive-recursion.
+:::
+
+::: lean def:prec-primitive-recursive
 :::
 
 "Smallest" means: a function is primitive recursive exactly when a term built from $\operatorname{zero}$, $\operatorname{succ}$, the projections, composition and the two forms of $\operatorname{Rec}$ denotes it. The set of functions that terms denote contains the initial functions and is closed under the rules, and every class with these properties contains it. To prove that every primitive recursive function has a property, it suffices to show that the initial functions have it and that the rules keep it. This is *induction on terms*, and most proofs of this chapter use it.
@@ -41,6 +47,9 @@ We give a recursion for each, with the step in terms of functions already treate
 - $|x - y| = (x \mathbin{\dot -} y) + (y \mathbin{\dot -} x)$, $\min(x, y) = x \mathbin{\dot -} (x \mathbin{\dot -} y)$ and $\max(x, y) = x + (y \mathbin{\dot -} x)$ are compositions.
 
 Each equation holds by the definition of the function on the left, for instance $x \mathbin{\dot -} (y + 1) = (x \mathbin{\dot -} y) \mathbin{\dot -} 1$. By @prop:recursion-unique the recursion defines that function.
+:::
+
+::: lean prop:prec-arithmetic
 :::
 
 A term is a tree, and @fig:prec-tree draws the term for $\operatorname{mult}$. Its inner nodes are the rules, and its leaves are initial functions. The same function has other terms; for instance $\operatorname{mult} \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)$ also denotes $x \cdot y$, by the commutative law, but it computes it in another way.

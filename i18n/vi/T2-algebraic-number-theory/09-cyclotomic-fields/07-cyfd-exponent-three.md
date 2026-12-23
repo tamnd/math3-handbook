@@ -1,7 +1,7 @@
 ---
 title: "Số mũ 3"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/07-cyfd-exponent-three.md
-source_hash: "930ee4f1"
+source_hash: "fc9b3ee6"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ $$ x^3 - 1 = (x - 1)(x - \omega)(x - \omega^2) = \lambda^3 \, t(t + 1)(t - \omeg
 Modulo $\lambda$, ba nhân tử cuối là $t$, $t + 1$ và $t - 1$, và một trong số đó là $0$. Vậy $\lambda^4$ chia hết $x^3 - 1$.
 :::
 
+::: lean lem:cyfd-cubes
+:::
+
 ::: lemma lem:cyfd-unit-three (Các đơn vị modulo 3)
 Nếu một đơn vị $u$ của $\mathbb{Z}[\omega]$ đồng dư với $1$ hoặc $-1$ modulo $3$ thì $u = 1$ hoặc $u = -1$.
 :::
 
 ::: proof
 Ta có $\omega - 1 = -\lambda$ và $\omega^2 - 1 = -\lambda(1 + \omega)$, và cả hai có $v = 1$. Các số $\omega + 1 = -\omega^2$ và $\omega^2 + 1 = -\omega$ là các đơn vị. Không số nào trong đó chia hết cho $3$. Điều này cũng đúng với $-\omega$ và $-\omega^2$.
+:::
+
+::: lean lem:cyfd-unit-three
 :::
 
 ## Định lý
@@ -60,6 +66,9 @@ $$ b^3 + \varepsilon c^3 = u_1 a^3 . $$ {#eq:cyfd-descent}
 Vế phải chia hết cho $\lambda^3$, nên chia hết cho $3$. Theo @lem:cyfd-cubes, $\pm1 \pm \varepsilon \equiv 0 \pmod 3$. Vậy $\varepsilon = \pm1$ theo @lem:cyfd-unit-three, và $\varepsilon = \varepsilon^3$. Nghiệm mới là $x_1 = b$, $y_1 = \varepsilon c$, $z_1 = a$.
 
 *Trường hợp C: $\lambda \mid x$ hoặc $\lambda \mid y$.* Phương trình đối xứng theo $x$ và $y$, nên cho $\lambda \mid x$. Khi đó $\lambda \nmid yz$, và $uz^3 = x^3 + y^3 \equiv y^3 \pmod{\lambda^3}$. Theo @lem:cyfd-cubes, $\pm u \equiv \pm 1 \pmod 3$, nên $u = \pm1$ và $u = u^3$. Do đó $(uz)^3 + (-y)^3 = x^3$. Đây là một nghiệm thuộc loại của trường hợp B, với đơn vị $1$. Vậy trường hợp C cũng là không thể.
+:::
+
+::: lean thm:cyfd-three
 :::
 
 ::: figure fig:cyfd-descent {fig=t2-cyfd-descent width=0.95}

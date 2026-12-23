@@ -1,7 +1,7 @@
 ---
 title: "Rò rỉ và cửa sổ"
 source: content/C6-signal-processing/03-discrete-fourier-transform/02-fftp-windows.md
-source_hash: "b5b0ee18"
+source_hash: "7d998ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Một **hàm cửa sổ** độ dài $N$ là một tín hiệu thực $w$ có $w
 3. **cửa sổ Hamming** $w[n] = 0.54 - 0.46 \cos \frac{2\pi n}{N}$;
 4. [cửa sổ Blackman]{.idx} $w[n] = 0.42 - 0.5 \cos \frac{2\pi n}{N} + 0.08 \cos \frac{4\pi n}{N}$;
 5. **cửa sổ Kaiser** với tham số $\beta \ge 0$, $w[n] = I_0\big( \beta \sqrt{1 - (\tfrac{2n}{N} - 1)^2} \big) / I_0(\beta)$, trong đó $I_0(t) = \sum_{j \ge 0} \frac{(t/2)^{2j}}{(j!)^2}$.
+:::
+
+::: lean def:fftp-window
 :::
 
 Mọi cửa sổ trừ cửa sổ đầu tiên đều làm các mẫu ở hai đầu nhỏ dần đi. Mỗi cửa sổ thỏa mãn $w[n] = w[N - n]$ với $1 \le n \le N - 1$. Đây là dạng tuần hoàn của các cửa sổ, với $N$ chứ không phải $N - 1$ trong các phân số.

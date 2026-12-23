@@ -13,16 +13,25 @@ The **axioms of order** are these four statements.
 - B4: the axiom of Pasch, @def:hax-pasch below.
 :::
 
+::: lean def:hax-betweenness
+:::
+
 B2 says that a line goes on past each of its points, which is Euclid's second postulate. B3 rules out a line that closes up like a circle, on which each of three points is between the other two in some sense.
 
 ::: definition def:hax-segment (Segments and rays)
 Let $A \ne B$. The [segment]{.idx} $AB$ is the set that holds $A$, $B$ and all points between $A$ and $B$. The [ray]{.idx} from $A$ through $B$ is the set of the points $P$ of the line $AB$ such that $A$ is not between $P$ and $B$. The point $A$ is its vertex.
 :::
 
+::: lean def:hax-segment
+:::
+
 So the ray from $A$ through $B$ holds $A$, the points of the segment $AB$, and the points $P$ such that $B$ is between $A$ and $P$. Let $A$, $B$, $C$ be three points that are not collinear. The triangle $ABC$ is the union of the segments $AB$, $BC$ and $CA$, its sides; $A$, $B$ and $C$ are its corners.
 
 ::: definition def:hax-pasch (Pasch's axiom)
 **Pasch's axiom** is the statement B4: let $ABC$ be a triangle and $\ell$ a line that passes through none of $A$, $B$, $C$. If $\ell$ meets the segment $AB$, then $\ell$ also meets the segment $AC$ or the segment $BC$.
+:::
+
+::: lean def:hax-pasch
 :::
 
 @fig:hax-pasch shows the axiom. A line that enters a triangle through one side must leave it through another. Moritz Pasch stated this axiom in 1882 [@pasch1882]. Euclid uses it many times without a word.
@@ -61,6 +70,9 @@ Transitivity. Let $A \sim B$ and $B \sim C$, with $A$, $B$, $C$ distinct; the ot
 At least two classes. By I3 some point $A$ is not on $\ell$. Let $D$ be a point of $\ell$; by B2 there is a point $E$ such that $D$ is between $A$ and $E$. The point $E$ is not on $\ell$, since the line $AE$ meets $\ell$ only at $D$. The segment $AE$ meets $\ell$ at $D$, so $A$ and $E$ are in different classes.
 
 At most two classes. Let $A \not\sim B$ and $B \not\sim C$; we show $A \sim C$. If $A$, $B$, $C$ are not collinear, $\ell$ meets the sides $AB$ and $BC$ of the triangle $ABC$, so by @lem:hax-pasch-two-sides it does not meet $AC$. The case of three collinear points is @exr:hax-separation-collinear. So a point not on $\ell$ is in the class of $A$ or in the class of $E$, which are the only classes.
+:::
+
+::: lean def:hax-side
 :::
 
 ## Angles and the crossbar theorem

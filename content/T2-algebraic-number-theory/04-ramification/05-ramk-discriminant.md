@@ -24,6 +24,9 @@ $$ \operatorname{Tr}_V(x) = \sum_{i=1}^{g} \operatorname{Tr}_{V_i/\mathbb{F}_p}(
 In a basis of $V$ that consists of bases of the factors, the matrix of the form has blocks along the diagonal, one for each $V_i$. A finite extension of the finite field $\mathbb{F}_p$ is separable, so the determinant of each block is not $0$ (A7, @lem:intx-trace-form). So the form is nondegenerate, and $p$ does not divide $d_K$. The last sentence follows because $d_K \neq 0$.
 :::
 
+::: lean thm:ramk-discriminant
+:::
+
 ::: example ex:ramk-ramified (Reading the discriminant)
 - Dedekind's cubic field has $d_K = -503$, and $503$ is prime. So $503$ is its only ramified prime. The discriminant of the polynomial $x^3 - x^2 - 2x - 8$ is $-2012$, and its divisor $2$ is not ramified. The index of $a$ is prime to $503$, and modulo $503$ the polynomial is $(x - 354)^2(x - 299)$. So there are two primes over $503$, one with $e = 2$ and one with $e = 1$, both with $f = 1$.
 - In $\mathbb{Q}(\zeta_p)$ with an odd prime $p$, the discriminant is $\pm p^{p-2}$ by @eq:nrmd-cyclotomic. So $p$ is the only ramified prime. As for $p = 5$, $\Phi_p(x) \equiv (x - 1)^{p-1}$ modulo $p$, so $p$ is totally ramified. The numbers $(1 - \zeta_p^i)/(1 - \zeta_p)$ are units for $1 \leq i < p$ (compare @exr:nrmd-one-minus-zeta), and $p = \Phi_p(1)$ is the product of the $1 - \zeta_p^i$. So $(p) = (1 - \zeta_p)^{p-1}$.

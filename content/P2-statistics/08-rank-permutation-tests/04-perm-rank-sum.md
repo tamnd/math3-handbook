@@ -45,6 +45,9 @@ and $c = -\frac{N+1}{12}$. Now $W$ is a sum of $n$ ranks, so $E W = \frac{n(N+1)
 $$ \operatorname{Var} W = n \frac{N^2-1}{12} - n(n-1) \frac{N+1}{12} = \frac{n(N+1)}{12} \bigl((N - 1) - (n - 1)\bigr) = \frac{mn(N+1)}{12} . $$
 :::
 
+::: lean prop:perm-rank-sum-moments
+:::
+
 ## The exact null law
 
 The law of $U$ under $H_0$ is a count. Of the $\binom{N}{n}$ equally likely orders of the $m$ letters $x$ and the $n$ letters $y$, how many have exactly $u$ pairs with an $x$ before a $y$? Look at the largest value. If it is a $y$, it stands after all $m$ values of $x$ and adds $m$ pairs. If it is an $x$, it adds none.

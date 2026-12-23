@@ -14,7 +14,7 @@ $$ \cdots \to \mathbb{Z}/4 \xrightarrow{\ 2\ } \mathbb{Z}/4 \xrightarrow{\ 2\ } 
 $$ d_1(a, b) = 2a + (1 - g)b, \qquad d_n(a, b) = \bigl(-(1 \mp g)a,\ 2a + (1 \pm g)b\bigr) \quad (n \geq 2) . $$ {#eq:resl-over-zc2}
 The upper signs hold for even $n$ and the lower signs for odd $n$. Then $d_1d_2 = 0$ and $d_{n}d_{n+1} = 0$, because $(1 - g)(1 + g) = 1 - g^2 = 0$.
 
-::: proposition prop:resl-three-rings (The third row is exact)
+::: proposition prop:resl-three-rings (The third row is exact) {lean="none: the proof is long and is left to a later pass"}
 The sequence $\cdots \to P_2 \to P_1 \to P_0 \to \mathbb{Z}/2 \to 0$ with the maps @eq:resl-over-zc2 is exact.
 :::
 

@@ -12,6 +12,9 @@ $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, 
 in each natural chart.
 :::
 
+::: lean def:lagm-energy-function
+:::
+
 The sum is the derivative of $s \mapsto L(p, sv, t)$ at $s = 1$. This has no coordinates in it, so $E$ is the same function in every chart.
 
 ::: theorem thm:lagm-energy (Conservation of energy)
@@ -24,6 +27,9 @@ So if $L$ does not depend on $t$, then $E$ is constant along each motion. If als
 Along a motion, the product rule and the chain rule give
 $$ \frac{dE}{dt} = \sum_i (q^i)''\frac{\partial L}{\partial v^i} + \sum_i (q^i)'\frac{d}{dt}\frac{\partial L}{\partial v^i} - \sum_i\frac{\partial L}{\partial q^i}(q^i)' - \sum_i\frac{\partial L}{\partial v^i}(q^i)'' - \frac{\partial L}{\partial t} . $$
 The first and the fourth sum cancel. The second and the third cancel by Lagrange's equations. Each integral curve of $Z$ is the lift of a motion, so $E$ is constant along it.
+:::
+
+::: lean thm:lagm-energy
 :::
 
 ::: example ex:lagm-natural-energy (Natural systems)

@@ -63,6 +63,9 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
 ```
 :::
 
+::: lean alg:bmc-levy
+:::
+
 The construction of this section gives no such recipe. In return it needs only the laws and a moment bound, so it works for every process of Section 10.8. The two processes have the same law on the space of continuous functions, since a law there is fixed by its finite-dimensional laws. This law is Wiener measure (@def:brown-wiener-measure).
 
 ::: check chk:bmc-existence

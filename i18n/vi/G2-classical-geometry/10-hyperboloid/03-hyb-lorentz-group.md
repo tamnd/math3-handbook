@@ -1,7 +1,7 @@
 ---
 title: Nhóm Lorentz
 source: content/G2-classical-geometry/10-hyperboloid/03-hyb-lorentz-group.md
-source_hash: "a2b6a974"
+source_hash: "2e4ee4ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các chuyển động của mặt cầu là các ma trận trực giao. Các chu
 
 ::: definition def:hyb-lorentz-group (Nhóm Lorentz)
 **Nhóm Lorentz** $\mathrm{O}(2,1)$ là tập các ma trận thực $3 \times 3$ $A$ với $A^{\mathsf{T}} J A = J$. Tập con $\mathrm{O}^+(2,1)$ của nó gồm các ma trận $A$ trong $\mathrm{O}(2,1)$ với $A(\mathbf{H}^2) = \mathbf{H}^2$.
+:::
+
+::: lean def:hyb-lorentz-group
 :::
 
 Điều kiện này nói rằng $\langle A x, A y \rangle = \langle x, y \rangle$ với mọi $x$ và $y$. Nó cho $\det A = \pm 1$ và $A^{-1} = J A^{\mathsf{T}} J$, nên $\mathrm{O}(2,1)$ là một nhóm con của $\mathrm{GL}(3, \mathbb{R})$ (@def:grp-general-linear). Một ma trận thuộc nhóm này khi và chỉ khi các cột $c_i$ của nó thỏa $\langle c_i, c_j \rangle = \langle e_i, e_j \rangle$.
@@ -40,11 +43,17 @@ Cho $x$ nằm trong $\mathbf{H}^2$ và $r = d(e_3, x)$, sao cho $x_3 = \cosh r$ 
 Một **phép đẳng cự hyperbolic** là một ánh xạ $f : \mathbf{H}^2 \to \mathbf{H}^2$ với $d(f(x), f(y)) = d(x, y)$ với mọi $x$ và $y$.
 :::
 
+::: lean def:hyb-isometry
+:::
+
 Vì $\cosh$ đơn ánh trên $[0, \infty)$, một ánh xạ $f$ là một phép đẳng cự khi và chỉ khi nó giữ nguyên dạng của mỗi cặp điểm. Mỗi ma trận của $\mathrm{O}^+(2,1)$ cho một phép đẳng cự.
 
 ::: definition def:hyb-reflection (Phép phản xạ hyperbolic)
 Cho $n$ là một pháp vectơ đơn vị. **Phép phản xạ hyperbolic** qua $L_n$ là ánh xạ
 $$r_n(x) = x - 2 \langle x, n \rangle n.$$
+:::
+
+::: lean def:hyb-reflection
 :::
 
 Đây là @def:sph-reflection với dạng Lorentz thay cho tích vô hướng. Ma trận của nó là $I - 2 n n^{\mathsf{T}} J$, như với một phép phản xạ Householder (@def:householder-reflection). Khai triển để kiểm tra rằng nó giữ nguyên dạng:

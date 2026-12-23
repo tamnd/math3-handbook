@@ -24,6 +24,9 @@ Let $\mathbf{Z} = \frac{\boldsymbol{\varepsilon}}{\sigma}$, a standard normal ve
 4. By part 1, $U = \frac{\hat\beta_j - \beta_j}{\sigma\sqrt{c_{jj}}} \sim \mathcal{N}(0, 1)$. Let $V = \frac{(n - p)s^2}{\sigma^2}$. Then $T_j = \frac{U}{\sqrt{V/(n - p)}}$, with $U$ and $V$ independent by part 3, and $V \sim \chi^2(n - p)$ by part 2. This is the $t$ law of @def:sdist-t.
 :::
 
+::: lean thm:ols-normal-inference
+:::
+
 Part 4 is the regression form of the studentized mean of a normal sample (@cor:sdist-t-normal-sample). The unknown $\sigma$ cancels, at the price of the heavier tails of $t(n - p)$.
 
 ## Intervals and tests for a coefficient
@@ -52,6 +55,9 @@ So $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{q_0}$ covers $\mu_0$ with the proba
 The number $\hat y_0 = \mathbf{x}_0^{\mathsf T}\hat{\boldsymbol{\beta}}$ is a linear function of a normal vector, with the mean $\mathbf{x}_0^{\mathsf T}\boldsymbol{\beta}$ and the variance $\sigma^2\mathbf{x}_0^{\mathsf T}(X^{\mathsf T}X)^{-1}\mathbf{x}_0$, by @thm:sdist-mvn-affine. It is independent of $s^2$, and the argument of part 4 of @thm:ols-normal-inference applies.
 :::
 
+::: lean prop:ols-mean-response
+:::
+
 ::: proposition prop:ols-prediction-interval (An interval for a new response)
 Let $Y_0 = \mathbf{x}_0^{\mathsf T}\boldsymbol{\beta} + \varepsilon_0$, where $\varepsilon_0 \sim \mathcal{N}(0, \sigma^2)$ is independent of $\boldsymbol{\varepsilon}$. Then
 $$ \frac{Y_0 - \hat y_0}{s\sqrt{1 + q_0}} \sim t(n - p) , $$
@@ -60,6 +66,9 @@ and $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{1 + q_0}$ covers $Y_0$ with the pr
 
 ::: proof
 The difference $Y_0 - \hat y_0 = \varepsilon_0 - (\hat y_0 - \mu_0)$ is a sum of two independent normal variables with mean 0, so it is normal with the variance $\sigma^2 + \sigma^2 q_0$. It is independent of $s^2$, because $\varepsilon_0$ and $\hat{\boldsymbol{\beta}}$ both are. Divide by $\sigma\sqrt{1 + q_0}$ and argue as before.
+:::
+
+::: lean prop:ols-prediction-interval
 :::
 
 The interval for a new response is a [[prediction-interval|prediction interval]]. Its extra term 1 is the variance of the new error. As $n$ grows, $q_0$ tends to 0, so the interval for the mean shrinks to a point, but the prediction interval stays at least as wide as $\pm t_{n-p, \alpha/2} s$. For a line, $q_0 = \frac1n + \frac{(x_0 - \bar x)^2}{S_{xx}}$, by @prop:ols-simple-formulas: both intervals are narrowest at $\bar x$.

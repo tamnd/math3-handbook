@@ -33,6 +33,9 @@ func Levy(h float64) float64 { return math.Sqrt(2 * h * math.Log(1/h)) }
 ```
 :::
 
+::: lean alg:bpth-modulus
+:::
+
 The table shows one simulated path with $2^{20}$ steps, from the Go seed $1$. The maximum is over the grid times $t$ only.
 
 | $h$ | $M(h)$ | $M(h) / \sqrt h$ | $\sqrt{2 \log(1/h)}$ | quotient of the last two |

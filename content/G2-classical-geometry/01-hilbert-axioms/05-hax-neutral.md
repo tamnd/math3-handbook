@@ -12,6 +12,9 @@ To add the angles of a triangle we need numbers. Here is the property of a Hilbe
 The **axiom of Archimedes** states: for each two segments $AB$ and $CD$, there is a natural number $n$ with this property. Lay off $n$ segments congruent to $CD$ one after another on the ray from $A$ through $B$; then the last end point lies beyond $B$.
 :::
 
+::: lean def:hax-archimedes
+:::
+
 For angles we fix a measure in degrees. A degree measure on a Hilbert plane gives each angle a real number in $(0, 180)$ in such a way that:
 
 - congruent angles have the same measure;
@@ -47,6 +50,9 @@ The theorem says nothing about triangles with an angle sum less than $180$. In t
 
 ::: definition def:hax-saccheri (Saccheri quadrilateral)
 A **Saccheri quadrilateral** $ABCD$ is formed by four points such that $\angle DAB$ and $\angle ABC$ are right angles, $AD \cong BC$, and $C$ and $D$ are on the same side of the line $AB$. The segment $AB$ is its base, $CD$ is its summit, and the angles at $C$ and $D$ are its summit angles.
+:::
+
+::: lean def:hax-saccheri
 :::
 
 Girolamo Saccheri studied these figures in 1733 [@saccheri1733]. The summit angles are congruent (@exr:hax-summit-angles). Saccheri named three hypotheses: the summit angles are right, obtuse or acute. @fig:hax-saccheri shows the three cases. In neutral geometry the obtuse case is impossible (@exr:hax-summit-obtuse), and the other two lead to Euclid's plane and to the hyperbolic plane.

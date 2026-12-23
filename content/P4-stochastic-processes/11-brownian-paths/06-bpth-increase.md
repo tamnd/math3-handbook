@@ -9,6 +9,9 @@ A time $t > 0$ is a **point of increase** of a function $f \colon [0, \infty) \t
 $$ f(u) \le f(t) \text{ for } u \in [t - \varepsilon, t] \qquad \text{and} \qquad f(t) \le f(v) \text{ for } v \in [t, t + \varepsilon] . $$
 :::
 
+::: lean def:bpth-point-of-increase
+:::
+
 A fixed time $t > 0$ is almost surely no point of increase of $B$, since values below $B_t$ occur right after $t$. As in @ex:bpth-exceptional, this does not exclude random points of increase. The last section does not exclude them either.
 
 ::: example ex:bpth-one-point (Nowhere monotone with a point of increase)
@@ -55,6 +58,9 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
+:::
+
+::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (How rare are walks with a point of increase?)

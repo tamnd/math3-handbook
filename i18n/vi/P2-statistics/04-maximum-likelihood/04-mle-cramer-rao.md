@@ -1,7 +1,7 @@
 ---
 title: Cận Cramér-Rao
 source: content/P2-statistics/04-maximum-likelihood/04-mle-cramer-rao.md
-source_hash: "ded53ced"
+source_hash: "38903bc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ g'(\theta) = \frac{d}{d\theta} E_\theta T = \int t(x) \frac{\partial}{\partia
 Vì $E_\theta S_n = 0$, $E_\theta(T S_n) = \operatorname{Cov}_\theta(T, S_n) = E_\theta[(T - g(\theta)) S_n]$. Bất đẳng thức Cauchy-Schwarz (@thm:cauchy-schwarz-expectation) cho
 $$ g'(\theta)^2 = \big( E_\theta[(T - g(\theta)) S_n] \big)^2 \le E_\theta (T - g(\theta))^2 \; E_\theta S_n^2 = \operatorname{Var}_\theta T \cdot n I(\theta) , $$
 theo @prop:mle-information-additive. Chia cho $n I(\theta) > 0$.
+:::
+
+::: lean thm:mle-cramer-rao
 :::
 
 Số $\frac{g'(\theta)^2}{n I(\theta)}$ là **cận Cramér-Rao** cho $g(\theta)$. Với $g(\theta) = \theta$ nó bằng $\frac{1}{n I(\theta)}$, nghịch đảo của thông tin của mẫu. Cận chỉ dùng tính không chệch qua đạo hàm $g'(\theta)$ của trung bình. Với một ước lượng có độ chệch $b(\theta)$, cùng chứng minh đó cho $\operatorname{Var}_\theta T \ge \frac{(g'(\theta) + b'(\theta))^2}{n I(\theta)}$ (@exr:mle-biased-bound).
@@ -54,6 +57,9 @@ Nếu điều này đúng thì mô hình là một họ mũ với thống kê đ
 Dấu bằng trong bất đẳng thức Cauchy-Schwarz xảy ra đúng khi $S_n$ và $T - g(\theta)$ phụ thuộc tuyến tính với xác suất 1. Không cái nào bằng 0 với xác suất 1: $\operatorname{Var} S_n = nI(\theta) > 0$, và $\operatorname{Var} T > 0$ theo cận. Vậy dấu bằng xảy ra đúng khi $S_n = a(\theta)(T - g(\theta))$ với một số $a(\theta) \neq 0$. Nếu điều này đúng với mọi $\theta$, lấy một điểm $\theta_0$ và tích phân theo $\theta$:
 $$ \ln f_n(x; \theta) - \ln f_n(x; \theta_0) = T(x) \int_{\theta_0}^\theta a(u) \, du - \int_{\theta_0}^\theta a(u) g(u) \, du . $$
 Vậy $f_n(x; \theta) = f_n(x; \theta_0) \exp(\eta(\theta) T(x) - B(\theta))$, đúng là dạng của @def:pest-exponential-family.
+:::
+
+::: lean cor:mle-efficiency
 :::
 
 Hệ quả này giải thích @ex:mle-information-examples. Trong các mô hình Bernoulli, Poisson và chuẩn với $T = \bar X$, hàm điểm là $a(\theta)(\bar X - \theta)$, với $a = \frac{n}{p(1-p)}$, $\frac{n}{\lambda}$ và $\frac{n}{\sigma^2}$. Vậy $\bar X$ hiệu quả, phương sai của nó là $\frac{1}{nI}$, và $I$ là nghịch đảo của phương sai của một quan sát.

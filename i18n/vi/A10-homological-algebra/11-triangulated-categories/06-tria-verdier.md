@@ -1,7 +1,7 @@
 ---
 title: "Thương Verdier"
 source: content/A10-homological-algebra/11-triangulated-categories/06-tria-verdier.md
-source_hash: "2cdbf374"
+source_hash: "4ddae7a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ TR4: Cho $\alpha\colon X \to Y$ và $\beta\colon Y \to Z$ là các cấu xạ c�
 
 ## Cái gì trở thành không
 
-::: proposition prop:tria-verdier-kernel (Hạt nhân của thương)
+::: proposition prop:tria-verdier-kernel (Hạt nhân của thương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{N}$ là một phạm trù con tam giác của $\mathcal{T}$. Khi đó $Q(X) = 0$ đúng khi $X$ là một hạng tử trực tiếp của một vật của $\mathcal{N}$. Nếu $\mathcal{N}$ là dày, thì $Q(X) = 0$ đúng khi $X \in \mathcal{N}$.
 :::
 

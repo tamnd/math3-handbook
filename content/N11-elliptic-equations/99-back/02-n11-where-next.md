@@ -22,7 +22,7 @@ The eigenvalues of Chapter 8 belong to operators on bounded domains. On $\mathbb
 
 ## N20 Geometric Measure Theory
 
-Section 2.8 proved an isoperimetric inequality from Sobolev's inequality, and Chapter 11 found minimal surfaces that are graphs. N20 studies sets of least perimeter and surfaces that are not graphs. The scheme of Section 12.7, an estimate where a scaled energy is small and a bound for the size of the rest, comes back in its milestone. There the boundary of a perimeter minimizer in $\mathbb{R}^n$ is smooth outside a closed set of dimension at most $n - 8$. It needs N7 and G4 Manifolds.
+Section 2.8 proved an isoperimetric inequality from Sobolev's inequality, and Chapter 11 found minimal surfaces that are graphs. N20 studies sets of least perimeter and surfaces that are not graphs. The scheme of Section 12.7, an estimate where a scaled energy is small and a bound for the size of the rest, comes back in its milestone. There the boundary of a perimeter minimizer in $\mathbb{R}^n$ is smooth outside a closed set of dimension at most $n - 8$. It needs G4 Manifolds as well.
 
 ## C10 Numerical PDE
 

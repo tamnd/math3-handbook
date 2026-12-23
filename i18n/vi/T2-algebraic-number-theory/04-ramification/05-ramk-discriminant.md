@@ -1,7 +1,7 @@
 ---
 title: "Những số nguyên tố nào phân nhánh"
 source: content/T2-algebraic-number-theory/04-ramification/05-ramk-discriminant.md
-source_hash: "eaeb508f"
+source_hash: "daa3286c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Trước hết giả sử có $e_i$ ít nhất là $2$. Khi đó iđêan $\mathf
 Bây giờ cho mọi $e_i$ là $1$. Theo định lý phần dư Trung Hoa, $V$ là tích của các trường $V_i = \mathcal{O}_K/\mathfrak{p}_i$. Phép nhân với $x = (x_1, \dots, x_g)$ tác động riêng trên từng nhân tử, nên
 $$ \operatorname{Tr}_V(x) = \sum_{i=1}^{g} \operatorname{Tr}_{V_i/\mathbb{F}_p}(x_i) . $$ {#eq:ramk-trace-sum}
 Trong một cơ sở của $V$ gồm các cơ sở của các nhân tử, ma trận của dạng có các khối dọc đường chéo, mỗi $V_i$ một khối. Một mở rộng hữu hạn của trường hữu hạn $\mathbb{F}_p$ là tách được, nên định thức của mỗi khối khác $0$ (A7, @lem:intx-trace-form). Vậy dạng không suy biến, và $p$ không chia hết $d_K$. Câu cuối của định lý suy ra từ $d_K \neq 0$.
+:::
+
+::: lean thm:ramk-discriminant
 :::
 
 ::: example ex:ramk-ramified (Đọc biệt thức)

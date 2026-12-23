@@ -41,6 +41,9 @@ For an explicit Runge-Kutta method, $R$ is a polynomial by @thm:stf-stability-fu
 For an explicit multistep method, $\beta_k = 0$ and $\alpha_k = 1$, so $\rho - z \sigma$ has degree $k$ and the leading coefficient 1 for every $z$. Consistency gives $\sigma(1) = \rho'(1)$, and zero-stability makes the root 1 of $\rho$ simple, so $\sigma(1) \ne 0$. Let $\beta_m \ne 0$ be the nonzero coefficient of $\sigma$ with the largest index $m$; then $m < k$. The coefficient of $\zeta^{m}$ in $\rho - z \sigma$ is $\alpha_m - z \beta_m$. By the formulas of Vieta it equals, up to sign, the sum of the products of $k - m$ of the $k$ roots. If all roots lay in the closed unit disc, this sum would have the size at most $\binom{k}{m}$. But $\lvert \alpha_m - z \beta_m \rvert \to \infty$ as $\lvert z \rvert \to \infty$. So for large $\lvert z \rvert$ some root lies outside the disc, and $z \notin \mathcal{S}$.
 :::
 
+::: lean thm:stf-explicit-not-a-stable
+:::
+
 ## The maximum principle test
 
 To check A-stability of a rational $R$ we need not test every point of the half plane. The boundary is enough.

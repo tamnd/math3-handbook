@@ -1,7 +1,7 @@
 ---
 title: Quá trình Poisson phức hợp và quá trình Lévy
 source: content/P4-stochastic-processes/05-poisson-processes/07-ppp-levy.md
-source_hash: "5d08f744"
+source_hash: "18d14cf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các khoản bồi thường tới công ty bảo hiểm tại các thời đi�
 
 ::: definition def:ppp-compound (Quá trình Poisson phức hợp)
 Cho $(N_t)$ là một quá trình Poisson cường độ $\lambda > 0$, và cho $\xi_1, \xi_2, \ldots$ là các biến thực độc lập có cùng phân phối $\rho$, độc lập với $(N_t)$. Quá trình $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, là một **quá trình Poisson phức hợp** với cường độ $\lambda$ và phân phối bước nhảy $\rho$.
+:::
+
+::: lean def:ppp-compound
 :::
 
 ::: proposition prop:ppp-compound (Số gia và hàm đặc trưng) {lean="none: phân phối của tổng phức hợp cần phép lấy điều kiện theo số đếm, mà Lean chưa có"}
@@ -37,6 +40,9 @@ Một quá trình thực $(X_t)_{t \ge 0}$ là một **quá trình Lévy** nếu
 2. với $0 \le t_0 < t_1 < \cdots < t_k$, các số gia $X_{t_1} - X_{t_0}, \ldots, X_{t_k} - X_{t_{k-1}}$ là độc lập;
 3. số gia $X_t - X_s$ có phân phối của $X_{t-s}$ khi $s < t$;
 4. với hầu hết $\omega$, quỹ đạo $t \mapsto X_t(\omega)$ liên tục bên phải và có giới hạn bên trái.
+:::
+
+::: lean def:ppp-levy
 :::
 
 Đường thẳng $X_t = bt$, chuyển động Brown (@def:brown-brownian) và mỗi quá trình Poisson phức hợp đều là các quá trình Lévy, và tổng của các quá trình Lévy độc lập cũng vậy.

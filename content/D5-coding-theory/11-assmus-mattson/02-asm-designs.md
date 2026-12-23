@@ -78,6 +78,9 @@ For a subset $A \subseteq J$ with $m$ elements, $\lambda_{i+m}$ blocks contain $
 Now take $i = 0$ and $j = t$. The complement of a block $B$ contains $J$ exactly when $B$ has no point of $J$. So each $t$-subset lies in the same number $\lambda'$ of complements. A complement has at least $t$ points, so it contains some $t$-subset, and $\lambda' \ge 1$.
 :::
 
+::: lean prop:asm-avoid
+:::
+
 For the seven lines, $\lambda' = 7 - 2 \cdot 3 + 1 = 2$. This explains the words of weight 4: they form a $2$-$(7, 4, 2)$ design. The formula also holds for lists of $k$-subsets with repeated members, since @thm:asm-lambda-s does.
 
 ## At least as many blocks as points
@@ -96,6 +99,9 @@ A $2$-$(v, k, \lambda)$ design with $2 \le k < v$ has at least $v$ blocks.
 By @thm:asm-lambda-s each point lies in $\lambda_1 = \lambda (v - 1)/(k - 1)$ blocks, and $\lambda_1 > \lambda$ because $k < v$. The diagonal entries of $M M^{\mathsf T}$ are $\lambda_1$ and the others are $\lambda$. Let $x \in \mathbb{R}^v$ with $M^{\mathsf T} x = 0$. Then
 $$ 0 = x^{\mathsf T} M M^{\mathsf T} x = (\lambda_1 - \lambda) \sum_i x_i^2 + \lambda \Bigl( \sum_i x_i \Bigr)^2 . $$ {#eq:asm-fisher}
 Both terms are at least 0 and $\lambda_1 - \lambda > 0$, so $x = 0$. So the linear map $x \mapsto M^{\mathsf T} x$ from $\mathbb{R}^v$ to $\mathbb{R}^b$ has the null space $\{0\}$. By @thm:rank-nullity-maps its rank is $v$, and the rank is at most $b$.
+:::
+
+::: lean thm:asm-fisher
 :::
 
 **Fisher's inequality** [@fisher1940] fails for $k = v$, since one block with all points is a design. The seven lines have $b = v$, so the bound is sharp.

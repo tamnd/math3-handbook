@@ -45,6 +45,9 @@ The function $G$ is nonincreasing, and $G(t) \to 1$ as $t \to -\infty$. So the s
 Now let $T$ have a continuous distribution function $F$ under $\theta_0$, and let $0 < u < 1$. Then $G = 1 - F$ is continuous, with the limits 1 and 0 at $-\infty$ and $+\infty$. So $A$ is not empty, $A = [t^*, \infty)$ is closed, and continuity gives $G(t^*) = u$, since $G > u$ to the left of $t^*$. Hence $P_{\theta_0}(p(T) \le u) = G(t^*) = u$ for all $u \in (0, 1)$, which is the uniform law.
 :::
 
+::: lean thm:hyt-p-uniform
+:::
+
 The second part is the quantile transform of P1 in another form: $F(T)$ is uniform when $F$ is continuous (@thm:quantile-transform), and $p(T) = 1 - F(T)$. The first part says that a test that rejects when $p \le \alpha$ has the level $\alpha$ in every model, discrete or not. @fig:hyt-p-uniform shows the law of the p-value under the null and under an alternative.
 
 ::: figure fig:hyt-p-uniform {fig=p2-hyt-p-uniform width=1}

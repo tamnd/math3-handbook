@@ -50,6 +50,9 @@ The only automorphism of the field $\mathbb{R}$ is the identity.
 Let $\varphi$ be an automorphism. Then $\varphi(1) = 1$, and additivity gives $\varphi(k) = k$ for each integer $k$ and $\varphi(p/q) = p/q$ for each rational number. If $s \ge 0$, then $s = r^2$ for a real $r$, and $\varphi(s) = \varphi(r)^2 \ge 0$. So $s \le t$ implies $\varphi(s) \le \varphi(t)$. For a real $x$ and rationals $a < x < b$ this gives $a \le \varphi(x) \le b$. As $a$ and $b$ can be close to $x$, $\varphi(x) = x$.
 :::
 
+::: lean lem:afg-real-automorphism
+:::
+
 ## Step 5: the end of the proof
 
 By Steps 3 and 4, $g(tv) = t g(v)$ for all $t$ and $v$, and by Step 2, $g$ is additive. So $g$ is linear, and $f$ is affine. This proves @thm:afg-fundamental.

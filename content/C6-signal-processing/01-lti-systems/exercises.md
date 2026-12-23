@@ -94,6 +94,9 @@ theorem ltis_energy_half : ∑' n : ℕ, ((1 / 2 : ℝ) ^ n) ^ 2 = 4 / 3 := by
 ```
 :::
 
+::: lean exr:ltis-lean-energy
+:::
+
 ## Talk about it
 
 - Explain to a friend why the answer to one knock gives the answer to every record. Where do you use that the system treats all times in the same way?

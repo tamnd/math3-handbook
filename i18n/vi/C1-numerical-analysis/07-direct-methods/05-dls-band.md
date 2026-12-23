@@ -1,7 +1,7 @@
 ---
 title: Hệ xác định dương, hệ băng và hệ ba đường chéo
 source: content/C1-numerical-analysis/07-direct-methods/05-dls-band.md
-source_hash: "ceaab5c9"
+source_hash: "87add348"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,6 +117,9 @@ và tốn $8n - 7$ flop.
 
 ::: proof
 Các hệ thức truy hồi cho $m_i$ và $u_i$ là bước $i - 1$ của phép khử: chỉ một nhân tử khác không, và chỉ phần tử đường chéo của hàng kế tiếp thay đổi. Hệ thức truy hồi cho $y_i$ là phép thế xuôi với ma trận hai đường chéo đơn vị $L$, và dòng cuối là phép thế ngược với ma trận hai đường chéo $U$. Lượt xuôi tốn một phép chia, hai phép nhân và hai phép trừ cho mỗi $i \ge 2$, tức $5(n - 1)$ flop. Lượt ngược tốn $1 + 3(n - 1)$. Tổng cộng là $8(n - 1) + 1 = 8n - 7$.
+:::
+
+::: lean prop:dls-thomas
 :::
 
 Phép giải một hệ ba đường chéo bằng các hệ thức truy hồi này được gọi là **thuật toán Thomas**. Hàm Go `Thomas` ghi đè một bản sao của $d$ bởi $y$ rồi bởi $x$:

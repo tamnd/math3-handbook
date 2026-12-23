@@ -16,6 +16,9 @@ $$ C_M(x) = \min \{ |p| : M(p) = x \}, $$
 or $\infty$ when $x$ has no $M$-description. Let $M_e(p) = \mathrm{str}(\varphi_e(\mathrm{num}(p)))$, and let $U(\hat{e} \, p) = M_e(p)$, with $U$ undefined on strings not of this form. The **Kolmogorov complexity** of $x$ is $C(x) = C_U(x)$.
 :::
 
+::: lean def:kolm-complexity
+:::
+
 Every machine is $M_e$ for some $e$, so $U$ runs every machine. $U$ is a machine, because the universal function is computable (@thm:halt-universal): on input $q$, read $\hat{e}$ from the front of $q$, then run program $e$ on the rest. Every string has a $U$-description, so $C(x)$ is a number.
 
 ## A small description language
@@ -44,6 +47,9 @@ For every machine $M$ there is a constant $c_M$ such that $C(x) \le C_M(x) + c_M
 Let $M = M_e$. If $M(p) = x$, then $U(\hat{e} \, p) = M_e(p) = x$, and $|\hat{e} \, p| = |\hat{e}| + |p|$. Take $p$ of length $C_M(x)$.
 :::
 
+::: lean thm:kolm-invariance
+:::
+
 This is the **invariance theorem**. The constant depends on $M$ and on $U$, not on $x$. A machine $U'$ built in the same way from another numbering also satisfies it, so $|C_U(x) - C_{U'}(x)| \le c$ for a constant $c$ and all $x$. Statements about $C$ "up to an additive constant" do not depend on the choice. @fig:kolm-invariance shows the proof.
 
 ::: figure fig:kolm-invariance {fig=f5-kolm-invariance width=0.9}
@@ -58,6 +64,9 @@ The proof of the invariance theorem. A description $p$ of $x$ for the machine $M
 ::: proof
 1. Apply @thm:kolm-invariance to the machine $M(p) = p$, for which $C_M(x) = |x|$.
 2. Let $M(p) = f(U(p))$. Then $M$ is a machine, and a $U$-description $p$ of $x$ is an $M$-description of $f(x)$. So $C_M(f(x)) \le C(x)$, and @thm:kolm-invariance gives the claim.
+:::
+
+::: lean prop:kolm-upper
 :::
 
 By part 1 and @thm:kolm-invariance for $D$, $C(x) \le \min(|x|, C_D(x)) + c$. For $x = (01)^k$ this gives $C(x) \le 2 \log_2(k + 1) + c'$, far below $|x| = 2k$.

@@ -1,7 +1,7 @@
 ---
 title: "Phép cắt cụt và tim"
 source: content/A10-homological-algebra/12-derived-categories/07-dcat-t-structures.md
-source_hash: "37a3e4f2"
+source_hash: "a4978d8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Ta viết $\mathcal{T}^{\ge 0} = \mathcal{T}^{\ge 1}[1]$. **Tim của t-cấu tr
 
 Trong $\mathsf{D}(\mathcal{A})$ lấy các phức có $H^i = 0$ với $i > 0$, và các phức có $H^i = 0$ với $i < 1$. Đây là *t-cấu trúc chuẩn* (@exr:dcat-standard). Tam giác trong tính chất 3 là tam giác cắt cụt @eq:dcat-truncation, và tim là $\mathcal{A}$ theo @thm:dcat-embedding.
 
-::: theorem thm:dcat-heart (Tim là phạm trù abel)
+::: theorem thm:dcat-heart (Tim là phạm trù abel) {lean="none: Mathlib không có tim của một t-cấu trúc như một phạm trù abel"}
 Cho $\mathcal{H}$ là tim của một t-cấu trúc trên $\mathcal{T}$. Khi đó $\mathcal{H}$ là một phạm trù abel. Một dãy $0 \to A \to B \to C \to 0$ trong $\mathcal{H}$ là khớp đúng khi $A \to B \to C$ là hai cấu xạ đầu của một tam giác phân biệt trong $\mathcal{T}$.
 :::
 
@@ -32,7 +32,7 @@ Cho $\mathcal{H}$ là tim của một t-cấu trúc trên $\mathcal{T}$. Khi đ�
 
 Một phạm trù tam giác có thể có nhiều t-cấu trúc. Ta thay đổi t-cấu trúc chuẩn trên $\mathsf{D}(\mathsf{Ab})$ ở một bậc. Mọi nhóm abel $G$ có nhóm con xoắn $tG$, và $G/tG$ là không xoắn. Không có đồng cấu khác không nào từ một nhóm xoắn đến một nhóm không xoắn.
 
-::: proposition prop:dcat-tilt (Một t-cấu trúc nghiêng)
+::: proposition prop:dcat-tilt (Một t-cấu trúc nghiêng) {lean="none: phát biểu dùng tim của một t-cấu trúc như một phạm trù abel, mà Mathlib không có"}
 Cặp sau là một t-cấu trúc trên $\mathsf{D}(\mathsf{Ab})$:
 
 - $\mathcal{T}^{\le 0}$ gồm các $X$ có $H^i(X) = 0$ với $i > 0$ và có $H^0(X)$ là một nhóm xoắn;

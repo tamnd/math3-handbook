@@ -1,7 +1,7 @@
 ---
 title: Thời điểm chạm và các lần quay lại
 source: content/P4-stochastic-processes/02-countable-chains/02-cmc-hitting.md
-source_hash: "8dde55e3"
+source_hash: "748aa2f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ \tau_A = \inf\{n \ge 0 : X_n \in A\} , $$
 với $\inf \emptyset = \infty$. Ta viết $\tau_x = \tau_{\{x\}}$.
 :::
 
+::: lean def:cmc-hitting-time
+:::
+
 Thời điểm $\tau_A$ là một thời điểm dừng (@def:mart-stopping-time), vì $\{\tau_A \le n\} = \bigcup_{k \le n} \{X_k \in A\}$ thuộc $\mathcal{F}_n$. Xác suất chạm của P1 là $h_x = \mathbb{P}_x(\tau_A < \infty)$.
 
 ::: definition def:cmc-return-time (Các thời điểm quay lại)
 Cho $x \in S$. **Thời điểm quay lại đầu tiên** về $x$ là
 $$ \tau_x^+ = \inf\{n \ge 1 : X_n = x\} , $$
 và số $m_x = \mathbb{E}_x[\tau_x^+]$, một số trong $[1, \infty]$, là thời gian quay lại trung bình về $x$. Đặt $\tau_x^{(0)} = 0$ và $\tau_x^{(k)} = \inf\{n > \tau_x^{(k-1)} : X_n = x\}$ với $k \ge 1$.
+:::
+
+::: lean def:cmc-return-time
 :::
 
 Khác biệt duy nhất giữa $\tau_x$ và $\tau_x^+$ là thời điểm $0$. Dưới $\mathbb{P}_x$ ta có $\tau_x = 0$, còn $\tau_x^+ = 1 + \tau_x \circ \theta_1$ là thời điểm của lần thăm đầu tiên sau lúc xuất phát. Vậy $\tau_x^{(1)} = \tau_x^+$, và $\tau_x^{(k)}$ là thời điểm của lần thăm thứ $k$ đến $x$ sau thời điểm $0$. Mỗi $\tau_x^{(k)}$ là một thời điểm dừng, và $\tau_x^{(k)} = \tau_x^{(k-1)} + \tau_x^+ \circ \theta_{\tau_x^{(k-1)}}$ trên $\{\tau_x^{(k-1)} < \infty\}$. P3 đã viết $T_y$ cho $\tau_y^+$ và $T_y^{(k)}$ cho $\tau_y^{(k)}$.

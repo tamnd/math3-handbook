@@ -1,7 +1,7 @@
 ---
 title: "Nhóm cyclic và nhóm tự do"
 source: content/A10-homological-algebra/06-group-cohomology/03-grco-cyclic.md
-source_hash: "9b7c7bbb"
+source_hash: "2b9ffe51"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Với $n = 2$ và $A$ viết với $s$, đây là phức @eq:drvf-c2-complex. V�
 
 ## Nhóm tự do
 
-::: theorem thm:grco-free (Đối đồng điều của một nhóm tự do)
+::: theorem thm:grco-free (Đối đồng điều của một nhóm tự do) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F$ là một nhóm tự do trên một tập $S$. Khi đó $I_F$ là một $F$-môđun tự do với cơ sở gồm mọi $s - 1$ với $s \in S$. Vậy
 $$ 0 \to \bigoplus_{s \in S} \mathbb{Z}[F] \, e_s \xrightarrow{\ d\ } \mathbb{Z}[F] \xrightarrow{\ \varepsilon\ } \mathbb{Z} \to 0 , \qquad d(e_s) = s - 1 , $$ {#eq:grco-free}
 là một giải thức tự do, $H^n(F, A) = 0$ và $H_n(F, A) = 0$ với mọi $n \geq 2$ và mọi $A$, và $H^1(F, A)$ là đối hạt nhân của $A \to \prod_{s \in S} A$, $a \mapsto (sa - a)_s$.

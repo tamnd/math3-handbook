@@ -8,6 +8,9 @@ A recurrent state comes back with the probability $1$, but the mean time to come
 A recurrent state $x$ is a **null recurrent state** if $m_x = \mathbb{E}_x[\tau_x^+] = \infty$.
 :::
 
+::: lean def:cmc-null-recurrent
+:::
+
 By @eq:cmc-visit-fraction a null recurrent state is visited infinitely often, but at a rate that tends to $0$. The theorem of this section ties positive recurrence to stationary laws.
 
 ::: theorem thm:cmc-positive-recurrence (Stationary laws and positive recurrence) {lean="none: the proof needs recurrence theory and the strong Markov property for chains, which Mathlib does not have"}
@@ -49,6 +52,9 @@ and the coefficients agree: $t_n = u_n$.
 For the bounds write $u_n = \prod_{k=1}^{n} \frac{2k - 1}{2k}$. Since $(2k - 1)(2k + 1) \le (2k)^2$, each factor of $u_n^2$ satisfies $\big(\frac{2k - 1}{2k}\big)^2 \le \frac{2k - 1}{2k + 1}$, and the product of the right sides telescopes to $\frac{1}{2n + 1}$. Since $(2k - 1)^2 \ge 2k (2k - 2)$, each factor with $k \ge 2$ is at least $\frac{2k - 2}{2k} = \frac{k - 1}{k}$, and the factor with $k = 1$ is $\frac14$. So $u_n^2 \ge \frac14 \cdot \frac1n$. In particular $\mathbb{P}_0(\tau_0^+ = \infty) = \lim_n t_n = \lim_n u_n = 0$, so $0$ is recurrent. Finally $m_0 = \sum_{k \ge 0} \mathbb{P}_0(\tau_0^+ > k) \ge \sum_{n \ge 1} \frac{1}{2\sqrt{n}} = \infty$.
 :::
 
+::: lean prop:cmc-srw-null
+:::
+
 Stirling's formula gives $\binom{2n}{n} 4^{-n} \sim 1/\sqrt{\pi n}$ (@fig:cmc-return-tail). So the walk is still away from $0$ after $2n$ steps with the probability about $1/\sqrt{\pi n}$. Half of the excursions are back by the time $2$, but about one in $56$ is still away after $2000$ steps.
 
 ::: figure fig:cmc-return-tail {fig=p4-cmc-return-tail width=1.0}
@@ -73,6 +79,9 @@ Let $w_0 = 1$ and $w_k = \prod_{j=1}^{k} p_{j-1} / q_j$ for $k \ge 1$. Then $w$ 
 By the definition, $w_k p_k = w_{k+1} q_{k+1}$ for each $k \ge 0$. At $y \ge 1$ the sum in @eq:cmc-invariant is
 $$ w_{y-1} p_{y-1} + w_y (1 - p_y - q_y) + w_{y+1} q_{y+1} = w_y q_y + w_y (1 - p_y - q_y) + w_y p_y = w_y , $$
 and at $y = 0$ it is $w_0 (1 - p_0) + w_1 q_1 = w_0$. So $w$ is invariant. If $\sum_k w_k < \infty$, then $w / \sum_k w_k$ is a stationary law, and the chain is positive recurrent by @thm:cmc-positive-recurrence. Conversely, let the chain be positive recurrent with the stationary law $\pi$. It is recurrent, so by @thm:cmc-invariant-measure $w = c \pi$ for some $c > 0$, and $\sum_k w_k = c$.
+:::
+
+::: lean prop:cmc-birth-death
 :::
 
 For the reflected walk $w_k = r^k$ with $r = p/(1 - p)$. So it is positive recurrent exactly when $p < \frac12$, with $\pi(k) = (1 - r) r^k$, which is $\frac13 (\frac23)^k$ for $p = 0.4$. By @eq:cmc-kac, $m_0 = 1/(1 - r) = (1 - p)/(1 - 2p)$, as @eq:cmc-reflected-m0 found from the excursions.
@@ -101,6 +110,9 @@ func StationaryTruncated(p, q func(k int) float64, K int, r float64) (pi []float
     return w, T / (W + T)
 }
 ```
+:::
+
+::: lean alg:cmc-stationary-truncated
 :::
 
 ::: example ex:cmc-birth-death-truncated (A chain that is pulled back)

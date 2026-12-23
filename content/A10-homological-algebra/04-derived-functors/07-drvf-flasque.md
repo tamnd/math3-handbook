@@ -32,7 +32,7 @@ Let $0 \to \mathcal{F} \to \mathcal{G} \xrightarrow{p} \mathcal{H} \to 0$ be an 
 Extending a lift in two steps. Left: the lift $g$ on $V$ and the local lift $g'$ on $W$ differ on $V \cap W$ by a section of $\mathcal{F}$. Middle: this section extends to $e$ on $W$. Right: $g$ and $g' + e$ agree on $V \cap W$, and they glue.
 :::
 
-::: theorem thm:drvf-flasque (Flasque sheaves are acyclic)
+::: theorem thm:drvf-flasque (Flasque sheaves are acyclic) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 1. If $\mathcal{F}$ is flasque, then $H^i(X, \mathcal{F}) = 0$ for all $i > 0$.
 2. Let $\mathcal{F} \to \mathcal{G}$ be a resolution by flasque sheaves $\mathcal{G}^n$. Then $H^i(U, \mathcal{F}) \cong H^i(\mathcal{G}(U))$ for every open set $U$ and every $i$. For open sets $U \subseteq V$ the restriction of the sections of $\mathcal{G}$ induces the map $\alpha \mapsto \alpha|_U$ from $H^i(V, \mathcal{F})$ to $H^i(U, \mathcal{F})$.
 :::
@@ -69,7 +69,7 @@ and $H^i(X, A) = 0$ for $i \geq 2$. So $H^0(X, A) \cong A$ and $H^1(X, A) \cong 
 
 Let $i\colon Z \to X$ be the inclusion of a closed subset. The direct image $i_\ast\mathcal{G}$ of a sheaf on $Z$ has the stalk $\mathcal{G}_x$ at $x \in Z$. At $x \notin Z$ the stalk is $0$, since the open set $X \setminus Z$ does not meet $Z$. So $i_\ast$ is exact.
 
-::: proposition prop:drvf-closed (The cohomology of a closed subset)
+::: proposition prop:drvf-closed (The cohomology of a closed subset) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $i\colon Z \to X$ be the inclusion of a closed subset. For sheaves $\mathcal{G}$ on $Z$ there are natural isomorphisms $H^n(X, i_\ast\mathcal{G}) \cong H^n(Z, \mathcal{G})$. For a sheaf $\mathcal{F}$ on $X$ the composite $H^n(X, \mathcal{F}) \to H^n(X, i_\ast(\mathcal{F}|_Z)) \cong H^n(Z, \mathcal{F})$ is the map $\alpha \mapsto \alpha|_Z$.
 :::
 
@@ -77,7 +77,7 @@ Let $i\colon Z \to X$ be the inclusion of a closed subset. For sheaves $\mathcal
 If $\mathcal{G}$ is flasque, so is $i_\ast\mathcal{G}$, since $i_\ast\mathcal{G}(U) = \mathcal{G}(U \cap Z)$. So $i_\ast$ is exact and sends injective sheaves to acyclic ones, and $\Gamma(X, i_\ast\mathcal{G}) = \Gamma(Z, \mathcal{G})$. Now @prop:drvf-exact-composite gives the isomorphisms, and they commute with $\delta$. The composite is natural in $\mathcal{F}$ and commutes with $\delta$, because $\mathcal{F} \mapsto i_\ast(\mathcal{F}|_Z)$ is exact. In degree $0$ it is the restriction of sections. By @prop:drvf-pullback it is $\alpha \mapsto \alpha|_Z$.
 :::
 
-::: proposition prop:drvf-mayer-vietoris-closed (Mayer-Vietoris for two closed sets)
+::: proposition prop:drvf-mayer-vietoris-closed (Mayer-Vietoris for two closed sets) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $X = Z_1 \cup Z_2$ with $Z_1$ and $Z_2$ closed. For every sheaf $\mathcal{F}$ of abelian groups on $X$ there is a long exact sequence
 $$ \cdots \to H^i(X, \mathcal{F}) \to H^i(Z_1, \mathcal{F}) \oplus H^i(Z_2, \mathcal{F}) \to H^i(Z_1 \cap Z_2, \mathcal{F}) \xrightarrow{\ \delta\ } H^{i+1}(X, \mathcal{F}) \to \cdots $$ {#eq:drvf-mayer-vietoris-closed}
 with the same formulas for the maps as in @thm:drvf-mayer-vietoris.
@@ -96,7 +96,7 @@ $$ C^n(X, \mathcal{F}) = \prod_{x_0 > x_1 > \cdots > x_n} \mathcal{F}_{x_n} , $$
 $$ (dc)(x_0 > \cdots > x_{n+1}) = \sum_{j=0}^{n} (-1)^j c(\cdots > \widehat{x_j} > \cdots) + (-1)^{n+1} c(x_0 > \cdots > x_n)|_{x_{n+1}} , $$
 where the hat removes a point.
 
-::: proposition prop:drvf-finite-space (The cohomology of a finite space)
+::: proposition prop:drvf-finite-space (The cohomology of a finite space) {lean="none: the statement uses sheaf cohomology of a topological space as derived functors of global sections, which Mathlib does not have"}
 Let $X$ be a finite space as above. Then $H^n(X, \mathcal{F}) \cong H^n(C(X, \mathcal{F}))$ for every sheaf $\mathcal{F}$ of abelian groups and every $n$.
 :::
 

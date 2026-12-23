@@ -1,7 +1,7 @@
 ---
 title: "Độ phức tạp không tiền tố"
 source: content/F5-computability/12-kolmogorov-complexity/05-kolm-prefix.md
-source_hash: "6ae281c9"
+source_hash: "b26b6e14"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một tập $S$ các xâu là *không tiền tố* nếu không phần tử nào
 
 ::: definition def:kolm-prefix-free (Máy không tiền tố)
 Một **máy không tiền tố** là một máy có miền xác định không tiền tố. Với một máy như vậy $M$, đặt $K_M(x) = \min \{ |p| : M(p) = x \}$.
+:::
+
+::: lean def:kolm-prefix-free
 :::
 
 Một tập không tiền tố khác $\{ \varepsilon \}$ là một mã tiền tố theo nghĩa của D12, và bất đẳng thức Kraft ở đó (@prop:grd-kraft) chặn các phần hữu hạn của nó. Bất đẳng thức này chuyển sang được cho các tập vô hạn.
@@ -42,6 +45,9 @@ Với mỗi $x$, **độ phức tạp không tiền tố** của nó là $K(x) =
 
 ::: definition def:kolm-omega (Xác suất dừng)
 Với một máy không tiền tố $M$, đặt $\Omega_M = \sum_{p \in \mathrm{dom}\, M} 2^{-|p|}$. Ta gọi **số $\Omega$ của Chaitin** là $\Omega = \Omega_V$.
+:::
+
+::: lean def:kolm-omega
 :::
 
 Hãy cho $M$ một chương trình từng bit một, lấy từ các lần tung một đồng xu cân đối, và để nó chỉ xin một bit mới khi cần. Vì miền xác định là không tiền tố, các lần chạy dừng là những biến cố rời nhau, và $\Omega_M$ là xác suất để $M$ dừng. Vậy $\Omega_M$ là *xác suất dừng* của $M$, và $0 \le \Omega_M \le 1$ theo @prop:kolm-kraft.

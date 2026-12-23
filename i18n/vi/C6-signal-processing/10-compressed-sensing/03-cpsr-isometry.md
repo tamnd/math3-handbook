@@ -1,7 +1,7 @@
 ---
 title: "Các ma trận gần như giữ nguyên độ dài"
 source: content/C6-signal-processing/10-compressed-sensing/03-cpsr-isometry.md
-source_hash: "3f5bf72d"
+source_hash: "d9cbc161"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Giả sử hai vectơ $k$-thưa khác nhau $x$ và $z$ có dữ liệu gần nh�
 Cho $A$ là một ma trận $m \times N$ và $1 \le k \le N$. **Hằng số đẳng cự hạn chế** $\delta_k$ của $A$ là số nhỏ nhất $\delta \ge 0$ sao cho
 $$ (1 - \delta) \lVert x \rVert^2 \le \lVert Ax \rVert^2 \le (1 + \delta) \lVert x \rVert^2 \quad \text{với mọi vectơ } k\text{-thưa } x \in \mathbb{K}^N . $$ {#eq:cpsr-isometry}
 Ta nói $A$ có **tính chất đẳng cự hạn chế** cấp $k$ khi $\delta_k$ nhỏ hơn một cận được cho bởi ngữ cảnh.
+:::
+
+::: lean def:cpsr-isometry
 :::
 
 Một ánh xạ tuyến tính thỏa mãn @eq:cpsr-isometry với $\delta = 0$ cho mọi $x$ là một phép đẳng cự. Nó có không gian null $\{0\}$, nên điều này không thể xảy ra khi $m < N$. Điều kiện ở đây chỉ dành cho các $x$ thưa, vì thế có từ *hạn chế*. Các hằng số không giảm khi cấp tăng: $\delta_1 \le \delta_2 \le \dots \le \delta_N$. Hằng số đầu tiên, $\delta_1$, so sánh bình phương chuẩn của các cột với $1$. Nếu $\delta_{2k} < 1$, thì hai vectơ $k$-thưa khác nhau không bao giờ có cùng dữ liệu (@exr:cpsr-injective).

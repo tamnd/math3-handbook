@@ -8,7 +8,7 @@ All sheaves here are sheaves of abelian groups. Let $f\colon X \to Y$ be a conti
 $$ \mathbf{R}\Gamma(X, -)\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Ab}), \qquad \mathbf{R}f_\ast\colon \mathsf{D}^+(\mathsf{Sh}(X)) \to \mathsf{D}^+(\mathsf{Sh}(Y)) , $$ {#eq:tdrf-sheaf-functors}
 with the cohomology $H^i(X, \mathcal{F})$ and $R^if_\ast\mathcal{F}$ at a sheaf $\mathcal{F}$. If $Y$ is a point, they are the same functor.
 
-::: corollary cor:tdrf-leray (Direct images of a composite)
+::: corollary cor:tdrf-leray (Direct images of a composite) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 For continuous maps $f\colon X \to Y$ and $g\colon Y \to Z$ there is a natural isomorphism $\mathbf{R}(gf)_\ast \cong \mathbf{R}g_\ast \circ \mathbf{R}f_\ast$. In particular
 $$ \mathbf{R}\Gamma(Y, \mathbf{R}f_\ast\mathcal{F}) \cong \mathbf{R}\Gamma(X, \mathcal{F}) . $$ {#eq:tdrf-leray}
 :::
@@ -19,7 +19,7 @@ The functor $f_\ast$ has the left adjoint $f^{-1}$ (@thm:shv-image-adjunction). 
 
 With @thm:tdrf-spectral this gives the Leray spectral sequence of @thm:grss-leray again: page $2$ and the limit are the same.
 
-::: proposition prop:tdrf-inverse-image (Inverse image and derived direct image)
+::: proposition prop:tdrf-inverse-image (Inverse image and derived direct image) {lean="none: the statement uses the derived direct image of sheaves, which Mathlib does not have"}
 For $\mathcal{G}$ in $\mathsf{D}(\mathsf{Sh}(Y))$ and $\mathcal{F}$ in $\mathsf{D}^+(\mathsf{Sh}(X))$ there is a natural isomorphism
 $$ \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(X))}(f^{-1}\mathcal{G}, \mathcal{F}) \cong \operatorname{Hom}_{\mathsf{D}(\mathsf{Sh}(Y))}(\mathcal{G}, \mathbf{R}f_\ast\mathcal{F}) . $$ {#eq:tdrf-inverse-image}
 :::

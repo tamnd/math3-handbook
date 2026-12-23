@@ -1,7 +1,7 @@
 ---
 title: "Số, giá trị chân lý và cặp"
 source: content/F5-computability/05-lambda-calculus/04-lcalc-numerals.md
-source_hash: "41ba92ce"
+source_hash: "902cb90a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Church mã hóa số $n$ thành hành động làm một việc gì đó $n$ l�
 Với $n \in \mathbb{N}$, **số Church** của $n$ là
 $$ c_n = \lambda f x.\, f^n x, $$ {#eq:lcalc-numeral}
 trong đó $f^0 x = x$ và $f^{n + 1} x = f (f^n x)$. Vậy $c_0 = \lambda f x.\, x$, $c_1 = \lambda f x.\, f x$ và $c_2 = \lambda f x.\, f (f x)$.
+:::
+
+::: lean def:lcalc-church-numeral
 :::
 
 Các số Church là dạng chuẩn, nên theo @thm:lcalc-unique-normal-form, hai số Church khác nhau thì không bằng nhau theo β. Vì $c_n F A \twoheadrightarrow_\beta F^n A$, các phép toán là

@@ -10,6 +10,9 @@ $$ W_e \subseteq Y \implies p(e) \in Y \setminus W_e . $$
 Such a $p$ is a *productive function* for $Y$. A c.e. set $C$ is **creative** if $\overline{C}$ is productive.
 :::
 
+::: lean def:tdeg-creative
+:::
+
 A productive set $Y$ is not c.e.: if $Y = W_e$, then $p(e) \in Y \setminus W_e = \emptyset$. So a creative set is not decidable (@thm:cenum-complement). @fig:tdeg-productive draws the definition.
 
 ::: figure fig:tdeg-productive {fig=f5-tdeg-productive width=0.8}
@@ -24,6 +27,9 @@ A productive set $Y$ inside $\mathbb{N}$. For each c.e. set $W_e \subseteq Y$, t
 ::: proof
 1. $K$ is c.e. by @prop:cenum-k-ce. Let $W_e \subseteq \overline{K}$. If $e \in W_e$, then $\varphi_e(e)$ is defined, so $e \in K$, which contradicts $W_e \subseteq \overline{K}$. So $e \notin W_e$, and $e \notin K$ by the same equivalence $e \in W_e \iff e \in K$.
 2. Let $f$ reduce $Y$ to $Z$, and let $p$ be productive for $Y$. By the s-m-n theorem (@thm:halt-smn) there is a total computable $g$ such that $P_{g(e)}$ on $x$ runs $P_e$ on $f(x)$. Then $W_{g(e)} = f^{-1}(W_e)$. Let $W_e \subseteq Z$. Then $W_{g(e)} \subseteq f^{-1}(Z) = Y$, so $z = p(g(e))$ lies in $Y \setminus W_{g(e)}$. Hence $f(z) \in Z$, and $f(z) \notin W_e$, since $z \notin f^{-1}(W_e)$. So $f \circ p \circ g$ is productive for $Z$. For the second claim, $\overline{C} \le_m \overline{D}$ by @prop:rice-transitive.
+:::
+
+::: lean prop:tdeg-k-creative
 :::
 
 So every c.e. set $D$ with $K \le_m D$ is creative, for example $K_0$. The next result finds creative sets in logic.

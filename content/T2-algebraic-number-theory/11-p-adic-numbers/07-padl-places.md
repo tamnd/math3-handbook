@@ -67,6 +67,9 @@ An embedding $\sigma \colon K \to \mathbb{C}$ gives the absolute value $\lvert \
 2. It is enough to take $x \in \mathcal{O}_K$, since every element of $K^\times$ is a quotient of such elements. Only the primes that divide $(x)$ have $\lvert x \rvert_{\mathfrak{p}} \neq 1$. The norm of ideals is multiplicative (@thm:idfn-norm-multiplicative). So the product over all primes is $1/\operatorname{N}(x\mathcal{O}_K)$, and this is $1/\lvert \operatorname{N}(x) \rvert$ by @prop:idfn-norm-principal. The product over the embeddings is $\lvert \operatorname{N}(x) \rvert$ by @prop:nrmd-embeddings.
 :::
 
+::: lean thm:padl-places
+:::
+
 So the places of $K$ lie over the places of $\mathbb{Q}$, and over each of them the local degrees have the sum $n$ (@fig:padl-places). For $\infty$ this is $r_1 + 2r_2 = n$ with $r_1$ real embeddings and $r_2$ pairs of complex ones.
 
 ::: figure fig:padl-places {fig=t2-padl-places width=0.95}

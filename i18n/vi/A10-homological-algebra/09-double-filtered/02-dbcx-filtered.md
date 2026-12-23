@@ -1,7 +1,7 @@
 ---
 title: "Phức có lọc"
 source: content/A10-homological-algebra/09-double-filtered/02-dbcx-filtered.md
-source_hash: "96dfbd96"
+source_hash: "11c4963e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Các phần tử của $Z_r^{p,q}$ không là đối chu trình, nhưng vi phân
 Các phần tử có vi phân rơi xuống $r$ tầng. Phần tử $x$ nằm trong $Z_2^{p,q}$, vì $dx$ ở xa hơn hai tầng. Phần tử $z$ bắt đầu sớm hơn $r - 1 = 1$ tầng, và $dz$ nằm trong $F^pC$. Trên trang $2$, lớp của $dz$ là $0$.
 :::
 
-::: theorem thm:dbcx-filtered (Dãy phổ của một phức có lọc)
+::: theorem thm:dbcx-filtered (Dãy phổ của một phức có lọc) {lean="none: Mathlib có dãy phổ của một vật phổ, nhưng không có dãy phổ của một phức có lọc với các trang của nó"}
 Cho $C$ là một phức có lọc. Với $r \geq 0$, đặt
 $$ E_r^{p,q} = Z_r^{p,q} \,\big/\, \big( Z_{r-1}^{p+1,q-1} + d Z_{r-1}^{p-r+1,\,q+r-2} \big) . $$ {#eq:dbcx-page}
 Khi đó $d$ cảm sinh các đồng cấu $d_r\colon E_r^{p,q} \to E_r^{p+r,\,q-r+1}$, và đây là các trang của một dãy phổ bắt đầu ở $0$. Hai trang đầu tiên của nó là
@@ -64,12 +64,12 @@ Một cấu xạ $f$ của các phức có lọc gửi các $Z_r^p$ và các $N_
 
 Vậy một lớp trên trang $r$ có một phần tử đại diện $x$ với $dx \in F^{p+r}C$, và $d_r$ gửi nó đến lớp của $dx$. Một phần tử $x$ có vi phân chỉ rơi xuống một tầng có thể có một phần tử đại diện tốt hơn, khác nó một phần tử của một tầng sau.
 
-::: proposition prop:dbcx-first-differential (Vi phân thứ nhất)
+::: proposition prop:dbcx-first-differential (Vi phân thứ nhất) {lean="none: phát biểu dùng dãy phổ của một phức có lọc trong một phạm trù abel, mà Mathlib không có"}
 Ánh xạ $d_1\colon H^{p+q}(F^pC/F^{p+1}C) \to H^{p+q+1}(F^{p+1}C/F^{p+2}C)$ là cấu xạ nối của
 $$ 0 \to F^{p+1}C/F^{p+2}C \to F^pC/F^{p+2}C \to F^pC/F^{p+1}C \to 0 . $$ {#eq:dbcx-two-layers}
 :::
 
-::: proposition prop:dbcx-couple-agrees (Sự phù hợp với cặp khớp)
+::: proposition prop:dbcx-couple-agrees (Sự phù hợp với cặp khớp) {lean="none: phát biểu dùng các cặp khớp, mà Mathlib không có"}
 Dãy phổ của cặp khớp @eq:spsq-filtered-couple có các trang @eq:dbcx-page với $r \geq 1$, với cùng các vi phân.
 :::
 
@@ -85,7 +85,7 @@ Với $m = 4$, ta có $d(2^p) = 2^{p+2}$. Vậy $d_1 = 0$, và $d_2$ là một �
 
 ## Sự hội tụ
 
-::: theorem thm:dbcx-convergence (Bộ lọc bị chặn)
+::: theorem thm:dbcx-convergence (Bộ lọc bị chặn) {lean="none: phát biểu dùng dãy phổ của một phức có lọc trong một phạm trù abel, mà Mathlib không có"}
 Cho $C$ là một phức với một bộ lọc bị chặn. Khi đó, với mỗi vị trí $(p, q)$, các trang $E_r^{p,q}$ là như nhau với mọi $r$ lớn, và
 $$ E_\infty^{p,q} \cong F^pH^{p+q}(C)/F^{p+1}H^{p+q}(C) . $$ {#eq:dbcx-limit}
 Bộ lọc của mỗi $H^n(C)$ là hữu hạn. Vậy $E_1^{p,q} = H^{p+q}(F^pC/F^{p+1}C) \Rightarrow H^{p+q}(C)$, và điều này là tự nhiên theo phức có lọc $C$.
@@ -101,7 +101,7 @@ Vì $Z \cap F^{p+1}C \subseteq Z \cap F^pC$, giao này là $(Z \cap F^{p+1}C) + 
 
 Nếu $C^n$ là tổng trực tiếp của vô hạn tầng, bộ lọc không bị chặn. Định lý tiếp theo chỉ cần một cận ở một phía.
 
-::: theorem thm:dbcx-bounded-below (Bộ lọc vét cạn và bị chặn dưới)
+::: theorem thm:dbcx-bounded-below (Bộ lọc vét cạn và bị chặn dưới) {lean="none: phát biểu dùng dãy phổ của một phức có lọc trong một phạm trù abel, mà Mathlib không có"}
 Cho bộ lọc của $C$ là vét cạn và bị chặn dưới. Với mỗi vị trí $(p, q)$, các vi phân $d_r$ đi ra là $0$ với mọi $r$ lớn, và $E_\infty^{p,q}$ là đối giới hạn của các toàn cấu $E_r^{p,q} \to E_{r+1}^{p,q}$. Đẳng cấu @eq:dbcx-limit đúng. Với mỗi $n$, ta có $F^tH^n(C) = 0$ với một $t$ nào đó, và $\bigcup_p F^pH^n(C) = H^n(C)$.
 :::
 
@@ -111,7 +111,7 @@ Như trước, các phần tử của $Z_r^p$ và $Z_{r-1}^{p+1}$ là đối chu
 
 Chúng ta cũng viết $E_1^{p,q} \Rightarrow H^{p+q}(C)$ trong trường hợp này, dù trang giới hạn có thể có vô hạn vị trí trong một bậc toàn phần.
 
-::: proposition prop:dbcx-comparison (So sánh các phức có lọc)
+::: proposition prop:dbcx-comparison (So sánh các phức có lọc) {lean="none: phát biểu dùng dãy phổ của một phức có lọc trong một phạm trù abel, mà Mathlib không có"}
 Cho $f\colon C \to C'$ là một cấu xạ của các phức có lọc với các bộ lọc vét cạn và bị chặn dưới. Nếu $f$ cảm sinh một đẳng cấu trên $E_r$ với một $r \geq 0$, thì $f$ là một tựa đẳng cấu.
 :::
 

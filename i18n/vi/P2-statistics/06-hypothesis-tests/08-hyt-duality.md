@@ -1,7 +1,7 @@
 ---
 title: Kiểm định, khoảng tin cậy và nhiều kiểm định
 source: content/P2-statistics/06-hypothesis-tests/08-hyt-duality.md
-source_hash: "66de2b3f"
+source_hash: "05c47a17"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,6 +85,9 @@ $$ P(E^c) \le \sum_{i \in I_0} P\Bigl(p_i \le \frac{\alpha}{m_0}\Bigr) \le m_0 \
 Ta chứng minh rằng trên $E$, thủ tục không bác bỏ giả thuyết không đúng nào. Cho $j$ là vị trí trong danh sách đã sắp xếp của giá trị p nhỏ nhất của một giả thuyết không đúng. $j - 1$ giả thuyết đứng trước nó là các giả thuyết không sai, nên $j - 1 \le m - m_0$, và $\frac{\alpha}{m - j + 1} \le \frac{\alpha}{m_0}$. Trên $E$, $p_{(j)} > \frac{\alpha}{m_0} \ge \frac{\alpha}{m - j + 1}$, nên thủ tục dừng tại bước $j$ hoặc trước đó, và không giả thuyết không đúng nào bị bác bỏ. Vậy xác suất của một bác bỏ sai không vượt quá $P(E^c) \le \alpha$.
 
 Với khẳng định thứ hai, hiệu chỉnh Bonferroni bác bỏ các giả thuyết có $p_i \le \frac\alpha m$, là những giả thuyết đứng đầu trong danh sách đã sắp xếp. Mỗi ngưỡng $\frac{\alpha}{m - j + 1}$ ít nhất bằng $\frac{\alpha}{m}$, nên thủ tục Holm không dừng trước khi đã bác bỏ tất cả chúng.
+:::
+
+::: lean prop:hyt-holm
 :::
 
 Giả thiết về các $p_i$ đúng theo @thm:hyt-p-uniform. Đây là **thủ tục Holm**. Chứng minh không dùng tính độc lập: cận hợp đúng với mọi biến cố. Một kiểm thử Go kiểm tra khẳng định thứ hai trên 2000 bộ giá trị p ngẫu nhiên với một hạt giống cố định.

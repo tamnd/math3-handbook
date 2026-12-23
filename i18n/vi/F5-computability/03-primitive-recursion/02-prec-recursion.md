@@ -1,7 +1,7 @@
 ---
 title: "Đệ quy nguyên thủy"
 source: content/F5-computability/03-primitive-recursion/02-prec-recursion.md
-source_hash: "a0b98fb9"
+source_hash: "59edc9a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ h(x, 0) = f(x), \qquad h(x, y + 1) = g(x, y, h(x, y)). $$ {#eq:prec-schema}
 Với một số $a$ và $g \colon \mathbb{N}^2 \to \mathbb{N}$, hàm $h = \operatorname{Rec}(a, g) \colon \mathbb{N} \to \mathbb{N}$ được cho bởi $h(0) = a$ và $h(y + 1) = g(y, h(y))$.
 :::
 
+::: lean def:prec-primitive-recursion
+:::
+
 Với mỗi $x$ cố định, dãy $y \mapsto h(x, y)$ được định nghĩa bằng một giá trị đầu và một quy tắc, nên @prop:recursion-unique cho thấy có nhiều nhất một hàm thỏa @eq:prec-schema. Có một hàm như vậy: tính $h(x, 0)$, rồi $h(x, 1)$, và cứ thế cho tới $h(x, y)$, và lấy giá trị cuối làm $h(x, y)$. Vòng lặp này là thuật toán của lược đồ. @fig:prec-schema chạy nó cho phép nhân được định nghĩa dưới đây.
 
 ::: figure fig:prec-schema {fig=f5-prec-schema width=1.0}
@@ -22,6 +25,9 @@ Lược đồ @eq:prec-schema dưới dạng một vòng lặp, với $h = \oper
 
 ::: definition def:prec-primitive-recursive (Hàm đệ quy nguyên thủy)
 **Các hàm đệ quy nguyên thủy** tạo thành lớp hàm nhỏ nhất chứa các hàm ban đầu của @def:prec-initial và đóng dưới phép hợp và dưới phép đệ quy nguyên thủy theo cả hai dạng của @def:prec-primitive-recursion.
+:::
+
+::: lean def:prec-primitive-recursive
 :::
 
 “Nhỏ nhất” có nghĩa là: một hàm là đệ quy nguyên thủy đúng khi có một hạng thức được xây dựng từ $\operatorname{zero}$, $\operatorname{succ}$, các phép chiếu, phép hợp và hai dạng của $\operatorname{Rec}$ biểu thị nó. Tập các hàm mà các hạng thức biểu thị chứa các hàm ban đầu và đóng dưới các quy tắc, và mọi lớp có các tính chất này đều chứa nó. Để chứng minh rằng mọi hàm đệ quy nguyên thủy có một tính chất, chỉ cần chứng tỏ rằng các hàm ban đầu có tính chất đó và các quy tắc giữ nó. Đây là *quy nạp theo hạng thức*, và phần lớn các chứng minh của chương này dùng nó.
@@ -45,6 +51,9 @@ Ta đưa ra một phép đệ quy cho mỗi hàm, với bước được viết 
 - $|x - y| = (x \mathbin{\dot -} y) + (y \mathbin{\dot -} x)$, $\min(x, y) = x \mathbin{\dot -} (x \mathbin{\dot -} y)$ và $\max(x, y) = x + (y \mathbin{\dot -} x)$ là các hàm hợp.
 
 Mỗi đẳng thức đúng theo định nghĩa của hàm ở vế trái, chẳng hạn $x \mathbin{\dot -} (y + 1) = (x \mathbin{\dot -} y) \mathbin{\dot -} 1$. Theo @prop:recursion-unique, phép đệ quy định nghĩa hàm đó.
+:::
+
+::: lean prop:prec-arithmetic
 :::
 
 Một hạng thức là một cây, và @fig:prec-tree vẽ hạng thức của $\operatorname{mult}$. Các nút trong của nó là các quy tắc, và các lá của nó là các hàm ban đầu. Cùng một hàm có các hạng thức khác; chẳng hạn $\operatorname{mult} \circ (\operatorname{proj}^2_2, \operatorname{proj}^2_1)$ cũng biểu thị $x \cdot y$, theo luật giao hoán, nhưng nó tính theo một cách khác.

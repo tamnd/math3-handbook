@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Guruswami-Sudan"
 source: content/D5-coding-theory/13-list-decoding/06-ldec-gs.md
-source_hash: "1b9c1ef2"
+source_hash: "e4ec693c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ Khi đó $1 \le r \le n(k - 1)$ và $N_k(D) > nr(r + 1)/2$.
 ::: proof
 Viết $a = k - 1$. Số nguyên $t^2 - na$ ít nhất bằng 1, nên $1 \le r \le na$. Từ $r(t^2 - na) \ge na$, ta được $rt^2 \ge na(r + 1)$. Theo @eq:ldec-count,
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
+:::
+
+::: lean prop:ldec-parameters
 :::
 
 ::: theorem thm:ldec-guruswami-sudan (Guruswami và Sudan) {lean="none: dựa trên prop:ldec-hasse-conditions"}

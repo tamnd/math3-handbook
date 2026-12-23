@@ -1,7 +1,7 @@
 ---
 title: Độ dẫn và bất đẳng thức Cheeger
 source: content/P4-stochastic-processes/04-mixing-first-look/07-mixt-conductance.md
-source_hash: "f8327f8f"
+source_hash: "1e5b0879"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $P$ tối giản với phân phối dừng $\pi$. Với $A, B \subseteq S$, 
 $$ Q(A, B) = \sum_{x \in A} \sum_{y \in B} \pi(x) P(x, y) $$
 là luồng từ $A$ đến $B$, và với $A \ne \emptyset$, đặt $\Phi(A) = \frac{Q(A, A^c)}{\pi(A)}$. **Độ dẫn của xích** là
 $$ \Phi_* = \min \Big\{ \Phi(A) : A \subseteq S , \ 0 < \pi(A) \le \tfrac12 \Big\} . $$
+:::
+
+::: lean def:mixt-conductance
 :::
 
 Vậy $Q(A, B)$ là xác suất để một xích dừng ở trong $A$ tại thời điểm $0$ và ở trong $B$ tại thời điểm $1$. Số $\Phi(A)$ là xác suất rời $A$ sau một bước, khi xuất phát trong $A$ theo phân phối dừng. Tính tối giản cho $\Phi_* > 0$. Ngoài ra $Q(A, A^c) = Q(A^c, A)$, kể cả khi không có tính khả nghịch: cả hai đều bằng $\pi(A) - Q(A, A)$, vì $Q(S, A) = \pi(A) = Q(A, S)$. Một tập có $\Phi(A)$ nhỏ là một chỗ thắt cổ chai, và $\Phi_*$ còn được gọi là tỉ số thắt cổ chai của xích.
@@ -28,6 +31,9 @@ $$ t_{\mathrm{mix}}(\tfrac14) \ge \frac{1}{4 \Phi(A)} , \qquad \text{và nói ri
 Cho xích xuất phát với phân phối $\mu(x) = \pi(x) \mathbf{1}_A(x)/\pi(A)$. Vì $\mu \le \pi/\pi(A)$ nên cũng có $\mu P^r \le \pi P^r/\pi(A) = \pi/\pi(A)$ với mỗi $r$. Nếu xích ở ngoài $A$ tại thời điểm $t$ thì nó đã rời $A$ ở một bước $r + 1 \le t$ nào đó. Vậy
 $$ \mu P^t(A^c) \le \sum_{r = 0}^{t - 1} \sum_{x \in A} \mu P^r(x) P(x, A^c) \le t \, \frac{Q(A, A^c)}{\pi(A)} = t \, \Phi(A) . $$
 Vì $\pi(A^c) \ge \frac12$, ta được $d_{TV}(\mu P^t, \pi) \ge \pi(A^c) - \mu P^t(A^c) \ge \frac12 - t \Phi(A)$. Phân phối $\mu P^t$ là một trung bình của các phân phối $P^t(x, \cdot)$, nên khoảng cách của nó đến $\pi$ không vượt quá $d(t)$. Nếu $d(t) \le \frac14$ thì $t \Phi(A) \ge \frac14$.
+:::
+
+::: lean prop:mixt-bottleneck
 :::
 
 Mệnh đề chỉ cần một tập tốt, không cần tập tốt nhất. Đây là cách thường dùng để chứng minh một xích là chậm.
@@ -71,6 +77,9 @@ func Conductance(P Matrix, pi []float64) (phi float64, set uint) {
     return phi, set
 }
 ```
+:::
+
+::: lean alg:mixt-conductance
 :::
 
 Với các xích lớn hơn, việc tìm kiếm là vô vọng, và người ta dựa vào định lý tiếp theo hoặc vào việc đoán một tập tốt. Với bước đi lười trên $\{0, 1\}^3$, chương trình tìm được $\Phi_* = \frac16$, với một mặt của hình lập phương là tập tốt nhất.

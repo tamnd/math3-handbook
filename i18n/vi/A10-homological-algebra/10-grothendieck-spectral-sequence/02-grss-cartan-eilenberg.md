@@ -1,7 +1,7 @@
 ---
 title: "Giải một phức hai lần"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/02-grss-cartan-eilenberg.md
-source_hash: "7d35b931"
+source_hash: "b5825612"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $F$ và $G$ là hai hàm tử mà ta áp dụng lần lượt. Các hàm t�
 
 Theo @thm:resl-complex-injective, có một tựa đẳng cấu $u\colon C \to I$ đến một phức các vật nội xạ bị chặn dưới.
 
-::: definition def:grss-hyperderived (Hàm tử siêu dẫn xuất)
+::: definition def:grss-hyperderived (Hàm tử siêu dẫn xuất) {lean="none: Mathlib không có các hàm tử siêu dẫn xuất"}
 **Hàm tử siêu dẫn xuất** bậc $n$ của $F$ tại một phức $C$ là $R^nF(C) = H^n(F(I))$, trong đó $C \to I$ là một tựa đẳng cấu đến một phức $I$ các vật nội xạ bị chặn dưới.
 :::
 
@@ -22,11 +22,11 @@ Cho $u'\colon C' \to I'$ là một tựa đẳng cấu thứ hai như vậy, và
 
 Để tính $R^nF(C)$, ta muốn một giải thức $I$ cũng chứa các giải thức của đối đồng điều của $C$. Ta viết $B^p$, $Z^p$ và $H^p$ cho các đối bờ, các đối chu trình và đối đồng điều của $C$.
 
-::: definition def:grss-cartan-eilenberg (Giải thức Cartan-Eilenberg)
+::: definition def:grss-cartan-eilenberg (Giải thức Cartan-Eilenberg) {lean="none: Mathlib không có các giải thức Cartan Eilenberg"}
 Một **giải thức Cartan-Eilenberg** của $C$ là một phức kép $I$ gồm các vật nội xạ sao cho $I^{p,q} = 0$ nếu $q < 0$ hoặc $C^p = 0$, cùng với một cấu xạ phức $\eta\colon C \to I^{\bullet,0}$ sao cho $d_{II}\eta = 0$. Với mỗi $p$, các đối bờ, các đối chu trình và đối đồng điều của các hàng của $I$ tại vị trí $p$ tạo thành các phức theo hướng $q$. Ta yêu cầu rằng ba phức này, và cột $I^{p,\bullet}$, là các giải thức nội xạ của $B^p$, $Z^p$, $H^p$ và $C^p$ qua các ánh xạ mà $\eta$ cảm sinh.
 :::
 
-::: theorem thm:grss-cartan-eilenberg (Giải thức Cartan-Eilenberg tồn tại)
+::: theorem thm:grss-cartan-eilenberg (Giải thức Cartan-Eilenberg tồn tại) {lean="none: phát biểu dùng các giải thức Cartan Eilenberg, mà Mathlib không có"}
 1. Mọi phức $C$ bị chặn dưới đều có một giải thức Cartan-Eilenberg $I$.
 2. Ánh xạ $\eta\colon C \to \operatorname{Tot}(I)$ là một tựa đẳng cấu. Vậy $R^nF(C) \cong H^n(\operatorname{Tot}(F(I)))$.
 3. Cho $I'$ là một giải thức Cartan-Eilenberg của $C'$. Mọi cấu xạ $C \to C'$ đều mở rộng được thành một cấu xạ phức kép $I \to I'$.
@@ -54,7 +54,7 @@ Một hàng của một giải thức Cartan-Eilenberg. Mỗi hộp là một v�
 
 ## Hai dãy phổ
 
-::: theorem thm:grss-hyperderived (Hai dãy phổ của một phức)
+::: theorem thm:grss-hyperderived (Hai dãy phổ của một phức) {lean="none: phát biểu dùng các hàm tử siêu dẫn xuất, mà Mathlib không có"}
 Cho $F$ là cộng tính và cho $C$ bị chặn dưới. Có hai dãy phổ hội tụ
 $$ {}^{I}E_2^{p,q} = H^p(R^qF(C)) \Rightarrow R^{p+q}F(C) , \qquad {}^{II}E_2^{p,q} = (R^pF)(H^q(C)) \Rightarrow R^{p+q}F(C) . $$ {#eq:grss-two}
 Ở đây $R^qF(C)$ bên trái là phức gồm các vật $R^qF(C^p)$. Từ trang $2$ trở đi, cả hai đều là hàm tử theo $C$.

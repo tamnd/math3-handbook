@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một phổ công suất thành thừa số"
 source: content/C6-signal-processing/05-z-transform/06-ztrf-factorization.md
-source_hash: "e17b8497"
+source_hash: "34ee6c92"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Bước 4 dùng sự kiện là trung bình của $R$ trên một chu kỳ bằn
 
 ::: definition def:ztrf-minimum-phase (Pha tối thiểu)
 Một bộ lọc hữu hạn $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ với $h_0 \ne 0$ có **pha tối thiểu** nếu mọi không điểm của nó nằm trong hình tròn đơn vị đóng $|z| \le 1$.
+:::
+
+::: lean def:ztrf-minimum-phase
 :::
 
 Theo định lý, mỗi độ lợi của một bộ lọc hữu hạn thuộc về đúng một bộ lọc có pha tối thiểu, sai khác một hằng số có môđun $1$. Nếu không không điểm nào nằm trên đường tròn thì các cực điểm của $\frac1H$ ở bên trong, nên $H$ có một bộ lọc nghịch đảo nhân quả và ổn định. Tiếng vọng $1 + az^{-D}$ có pha tối thiểu khi $|a| \le 1$.

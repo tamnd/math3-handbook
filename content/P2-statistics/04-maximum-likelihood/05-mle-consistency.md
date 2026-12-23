@@ -62,6 +62,9 @@ Let $\Theta = \{\theta_0, \theta_1, \dots, \theta_k\}$ be finite, let the model 
 For each $j \ge 1$, the strong law gives $\frac1n \big(\ell_n(\theta_j) - \ell_n(\theta_0)\big) \to M(\theta_j) - M(\theta_0) = -D(f_{\theta_0} \,\|\, f_{\theta_j})$ with probability 1. The limit is negative by @thm:mle-gibbs and identifiability. So for each $j$ there is a random $N_j$, finite with probability 1, with $\ell_n(\theta_j) < \ell_n(\theta_0)$ for all $n \ge N_j$. For $n \ge \max_j N_j$, the value $\theta_0$ is the unique maximum.
 :::
 
+::: lean prop:mle-consistency-finite
+:::
+
 For an interval of parameters, the convergence at each fixed $\theta$ is not enough by itself: the random curves could have a high spike far from $\theta_0$. Concavity rules this out, and it holds in many models, such as the Bernoulli, Poisson and exponential models, and every exponential family in its natural parameter (@prop:mle-expfam).
 
 ::: theorem thm:mle-consistency (Consistency of the MLE)
@@ -72,6 +75,9 @@ Let $\Theta$ be an open interval, let the model be identifiable with $f(x; \thet
 Fix $\varepsilon > 0$ with $\theta_0 \pm \varepsilon \in \Theta$. By the weak law (@thm:weak-law), $\frac1n \ell_n(\theta) \to M(\theta)$ in probability at the three points $\theta_0 - \varepsilon$, $\theta_0$ and $\theta_0 + \varepsilon$. Since $M(\theta_0) > M(\theta_0 \pm \varepsilon)$, the event
 $$ A_n = \{ \ell_n(\theta_0) > \ell_n(\theta_0 - \varepsilon) \text{ and } \ell_n(\theta_0) > \ell_n(\theta_0 + \varepsilon) \} $$
 has $P_{\theta_0}(A_n) \to 1$. On $A_n$, take any $\theta > \theta_0 + \varepsilon$. Write $\theta_0 + \varepsilon = t\theta_0 + (1 - t)\theta$ with $0 < t < 1$. Concavity gives $\ell_n(\theta_0 + \varepsilon) \ge t\,\ell_n(\theta_0) + (1-t)\,\ell_n(\theta)$. If $\ell_n(\theta) \ge \ell_n(\theta_0 + \varepsilon)$, this would give $\ell_n(\theta_0 + \varepsilon) \ge \ell_n(\theta_0)$, which is false on $A_n$. So $\ell_n(\theta) < \ell_n(\theta_0 + \varepsilon) < \ell_n(\theta_0)$. The same holds for $\theta < \theta_0 - \varepsilon$. A concave function on an open interval is continuous, so $\ell_n$ has a maximum on $[\theta_0 - \varepsilon, \theta_0 + \varepsilon]$. That maximum lies inside the interval, so it is a local maximum, and for a concave function it is global. Hence on $A_n$ an MLE exists and every MLE lies in $(\theta_0 - \varepsilon, \theta_0 + \varepsilon)$, and $P_{\theta_0}(|\hat\theta_n - \theta_0| < \varepsilon) \ge P_{\theta_0}(A_n) \to 1$.
+:::
+
+::: lean thm:mle-consistency
 :::
 
 Without concavity, consistency needs control of $\ell_n$ over the whole parameter space at once. Abraham Wald proved the consistency of the MLE in 1949 under general conditions of this kind [@wald1949]. Van der Vaart's book gives general versions with complete proofs [@vandervaart1998].

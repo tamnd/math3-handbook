@@ -40,6 +40,9 @@ is a confidence interval for $\mu$ with the exact level $1 - \alpha$.
 The pivot $T = \frac{\sqrt n(\bar X_n - \mu)}{S_n}$ has the law $t(n - 1)$ for every $(\mu, \sigma)$ (@cor:sdist-t-normal-sample), and its distribution function is continuous. Take $a = -t_{n-1,\alpha/2}$ and $b = t_{n-1,\alpha/2}$; the law is symmetric, so both tails have the mass $\frac\alpha2$. The map $\mu \mapsto T$ is strictly decreasing, and $-t_{n-1,\alpha/2} \le T \le t_{n-1,\alpha/2}$ is the same as $\bar X_n - t_{n-1,\alpha/2} \frac{S_n}{\sqrt n} \le \mu \le \bar X_n + t_{n-1,\alpha/2} \frac{S_n}{\sqrt n}$. @thm:cint-pivot-interval gives the level.
 :::
 
+::: lean thm:cint-t-interval
+:::
+
 This is the **t interval**. The point $t_{n-1, \alpha/2}$ is larger than $z_{\alpha/2}$, and the extra width pays for the estimate of $\sigma$. For $\alpha = 0.05$, $t_{9, 0.025} = 2.262$, $t_{29, 0.025} = 2.045$, and the limit is $z_{0.025} = 1.960$.
 
 ::: example ex:cint-drug-one (The first drug)
@@ -62,6 +65,9 @@ is a confidence interval for $\sigma^2$ with the exact level $1 - \alpha$. The s
 
 ::: proof
 By @thm:sdist-normal-sample, $Q = \frac{(n-1) S_n^2}{\sigma^2}$ has the law $\chi^2(n - 1)$ for every $(\mu, \sigma)$, so it is a pivot with a continuous distribution function. It decreases in $\sigma^2$, and $\chi^2_{n-1,1-\alpha/2} \le Q \le \chi^2_{n-1,\alpha/2}$ gives the interval. The map $\sigma^2 \mapsto \sigma$ is increasing, so the events for $\sigma^2$ and $\sigma$ are the same.
+:::
+
+::: lean prop:cint-variance-interval
 :::
 
 ::: example ex:cint-sleep-variance (The spread of the sleep gains)

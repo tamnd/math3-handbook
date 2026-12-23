@@ -1,7 +1,7 @@
 ---
 title: "Săn biểu đồ bằng phủ"
 source: content/A10-homological-algebra/01-chain-complexes/03-chcx-covers.md
-source_hash: "242372e4"
+source_hash: "c0b1d0d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $j\colon K \to B$ là một hạt nhân của $g$, và viết $f = je$ với
 
 Một phép săn cũng phải định nghĩa các cấu xạ.
 
-::: lemma lem:chcx-descent (Phép hạ dọc theo một phủ)
+::: lemma lem:chcx-descent (Phép hạ dọc theo một phủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $p\colon Y \to X$ là một phủ và $y\colon Y \to T$ là một cấu xạ. Có một $x\colon X \to T$ với $y = xp$ đúng khi $yu = 0$ với mọi $u\colon U \to Y$ có $pu = 0$. Cấu xạ $x$ này là duy nhất.
 :::
 
@@ -104,7 +104,7 @@ Nếu $f$ là đơn cấu thì hạn chế của nó lên $\ker a$ cũng vậy, 
 
 Quy tắc @eq:chcx-snake-rule là công thức từng bước của A6 (@thm:exsq-snake): nâng lên, áp dụng $b$, kéo về, lấy lớp. Trong đó không có dấu nào.
 
-::: lemma lem:chcx-three-by-three (Bổ đề ba nhân ba)
+::: lemma lem:chcx-three-by-three (Bổ đề ba nhân ba) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho
 $$ \begin{array}{ccccccccc} 0 & \to & A_1 & \xrightarrow{u_1} & A_2 & \xrightarrow{u_2} & A_3 & \to & 0 \\ & & \downarrow \alpha_1 & & \downarrow \alpha_2 & & \downarrow \alpha_3 & & \\ 0 & \to & B_1 & \xrightarrow{v_1} & B_2 & \xrightarrow{v_2} & B_3 & \to & 0 \\ & & \downarrow \gamma_1 & & \downarrow \gamma_2 & & \downarrow \gamma_3 & & \\ 0 & \to & C_1 & \xrightarrow{w_1} & C_2 & \xrightarrow{w_2} & C_3 & \to & 0 \end{array} $$
 là một biểu đồ giao hoán trong một phạm trù abel, và giả sử các cột $0 \to A_j \to B_j \to C_j \to 0$ là khớp.

@@ -43,6 +43,9 @@ Let $\mathbf{Z}$ be a standard normal vector in $\mathbb{R}^n$ and let $P_1, \ld
 Stack the vectors into one vector $B\mathbf{Z}$ of length $mn$, where $B$ is the $mn \times n$ matrix with the blocks $P_1, \ldots, P_m$ on top of each other. By @thm:sdist-mvn-affine, $B\mathbf{Z}$ is normal with the covariance matrix $BB^{\mathsf T}$, whose block $(i, j)$ is $P_iP_j^{\mathsf T} = P_iP_j$. For $i \ne j$ this block is 0, so the blocks $P_j\mathbf{Z}$ are independent by @thm:sdist-mvn-independence. The block $(j, j)$ is $P_j^2 = P_j$.
 :::
 
+::: lean cor:sdist-independent-projections
+:::
+
 For normal data, uncorrelated pieces of the data carry independent information. For a sample with the mean $\mu\mathbf{1}$, the projection onto the line of $\mathbf{1} = (1, \ldots, 1)^{\mathsf T}$ holds $\overline{X}$, and the projection onto its orthogonal complement holds the deviations $X_i - \overline{X}$. @sec:sdist-normal-sample uses exactly this split.
 
 ## The Helmert matrix

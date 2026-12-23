@@ -103,3 +103,6 @@ Use the Go package `examples/F5/mu`, with `go test ./F5/mu` from `examples`, or 
 ::: exercise exr:murec-lean {level=2 lean=true}
 In Lean with Mathlib, prove `Computable (fun n : ℕ => n * n + 1)` from `Primrec.nat_mul`, `Primrec.succ`, `Primrec.id`, `Primrec.comp`, `Primrec₂.comp` and `Primrec.to_comp`. Then read the statements of `Nat.rfind_spec`, `Nat.rfind_min` and `Nat.Partrec.Code.exists_code`, and say which results of this chapter they match.
 :::
+
+::: lean exr:murec-lean
+:::

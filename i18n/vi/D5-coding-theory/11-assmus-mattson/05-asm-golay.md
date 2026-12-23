@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế từ các mã Golay"
 source: content/D5-coding-theory/11-assmus-mattson/05-asm-golay.md
-source_hash: "e90f26e5"
+source_hash: "ea502b38"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,16 @@ Giá của 759 từ trọng số 8 của $\mathcal{G}_{24}$ tạo thành một h
 Theo @thm:hgol-golay24, mã này tự đối ngẫu với $d = 8$, và các trọng số khác không của nó là $8, 12, 16$ và 24. Lấy $t = 5$. Các trọng số không vượt quá $24 - 5 = 19$ là $8, 12, 16$. Vậy $s = 3 = d - t$ (@fig:asm-golay), và @thm:asm-assmus-mattson cho các 5-thiết kế. Có 759 từ với mỗi trọng số 8 và 16 (@prop:macw-golay-weights). Theo @eq:asm-lambda-s với $s = 0$, ta có $\lambda = b \binom{w}{5} / \binom{24}{5}$. Số này bằng $759 \cdot 56/42504 = 1$ khi $w = 8$, và bằng $759 \cdot 4368/42504 = 78$ khi $w = 16$.
 :::
 
+::: lean thm:asm-s5824
+:::
+
 ::: figure fig:asm-golay {fig=d5-asm-golay width=0.95}
 Các trọng số của mã tự đối ngẫu $\mathcal{G}_{24}$ cùng số từ có mỗi trọng số, và phép kiểm tra với $t = 5$. Có ba trọng số khác không không vượt quá $n - t = 19$, và $d - t = 3$.
 :::
 
 Giá của các từ trọng số 8 được gọi là các bộ tám, và giá của các từ trọng số 12 là các bộ mười hai. Với các bộ tám, phép đếm @eq:hgol-octads trong Mục 3.7 là một chứng minh ngắn hơn, vì hai bộ tám không thể có chung năm vị trí. Với các bộ mười hai thì không có lập luận như vậy: hai bộ mười hai có thể có chung tới 8 vị trí.
 
-::: proposition prop:asm-dodecads (Các bộ mười hai) {lean="none: rests on thm:asm-assmus-mattson"}
+::: proposition prop:asm-dodecads (Các bộ mười hai) {lean="none: dựa trên thm:asm-assmus-mattson"}
 Giá của 2576 từ trọng số 12 của $\mathcal{G}_{24}$ tạo thành một thiết kế $5$-$(24, 12, 48)$. Thiết kế này có $(\lambda_0, \dots, \lambda_5) = (2576, 1288, 616, 280, 120, 48)$.
 :::
 
@@ -52,6 +55,9 @@ Giá của các từ trọng số 7 của $\mathcal{G}_{23}$ tạo thành một 
 Mã có $d = 7$. Cho $x \in \mathcal{G}_{23}^{\perp}$. Khi đó $(x, 0)$ trực giao với $\mathcal{G}_{24}$, nên $(x, 0) \in \mathcal{G}_{24}$, và các trọng số khác không của $\mathcal{G}_{23}^{\perp}$ nằm trong số $8, 12, 16$. Với $t = 4$ ta được $s \le 3 = d - t$, nên định lý áp dụng được. Các từ trọng số 7 đến từ các bộ tám chứa vị trí 24, và có $\lambda_1 = 253$ bộ tám như vậy. Các bộ tám còn lại, gồm $759 - 253 = 506$ bộ, cho các từ trọng số 8. Vậy $\lambda = 253 \cdot 35/8855 = 1$ và $\lambda = 506 \cdot 70/8855 = 4$.
 :::
 
+::: lean prop:asm-s4723
+:::
+
 Tổng quát hơn, lấy các khối của một $S(t, k, v)$ với $t \ge 1$ chứa một điểm $p$, và bỏ $p$ khỏi chúng. Kết quả là một $S(t - 1, k - 1, v - 1)$. Vậy ta cũng được một $S(3, 6, 22)$, với $\lambda_2 = 77$ khối.
 
 ::: proposition prop:asm-s5612 (Hệ Steiner S(5, 6, 12))
@@ -60,6 +66,9 @@ Giá của các từ trọng số 6 của mã tam phân $\mathcal{G}_{12}$ tạo
 
 ::: proof
 Mã tự đối ngẫu với $d = 6$ và các trọng số khác không $6, 9, 12$ (@prop:macw-golay-weights). Với $t = 5$, chỉ có trọng số 6 không vượt quá $12 - 5 = 7$. Vậy $s = 1 = d - t$. Trong @eq:asm-v0 với $q = 3$, vế trái là $w - \lfloor (w + 1)/2 \rfloor = \lfloor w/2 \rfloor$, và số này nhỏ hơn 6 khi $w \le 11$. Vậy $v_0 = 11$, và @prop:asm-qary cho một 5-thiết kế từ trọng số 6. Mỗi giá thuộc về hai từ, nên $b = 264/2 = 132$ và $\lambda = 132 \cdot 6 / \binom{12}{5} = 1$.
+:::
+
+::: lean prop:asm-s5612
 :::
 
 Trọng số 9 cho $440/2 = 220 = \binom{12}{9}$ khối, tức là mọi tập chín vị trí. Trọng số 12 lớn hơn $v_0$, và cả 24 từ của nó có cùng một giá. Nếu bỏ điểm cuối khỏi $S(5, 6, 12)$, ta được một $S(4, 5, 11)$ với 66 khối. Đó là giá của các từ trọng số 5 của $\mathcal{G}_{11}$, vì $\mathcal{G}_{12}$ không có từ trọng số 5, nên chữ được thêm vào của một từ như vậy khác 0.

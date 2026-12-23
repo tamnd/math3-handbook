@@ -1,7 +1,7 @@
 ---
 title: Ước lượng
 source: content/P2-statistics/03-point-estimation/02-pest-estimators.md
-source_hash: "3bd7ada2"
+source_hash: "4b9a7fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,6 +96,9 @@ $$ 2(n - 1)u^2 + \big( (n - 1)u - 1 \big)^2 = (n^2 - 1) u^2 - 2(n - 1) u + 1 , $
 một tam thức bậc hai theo $u$ với giá trị nhỏ nhất tại $u = \frac{n-1}{n^2 - 1} = \frac{1}{n+1}$. Giá trị của nó tại đó là $1 - \frac{n-1}{n+1} = \frac{2}{n+1}$. Cuối cùng $\frac{2n-1}{n^2} < \frac{2}{n-1}$, vì $(2n - 1)(n - 1) = 2n^2 - 3n + 1 < 2n^2$.
 :::
 
+::: lean prop:pest-s2-mse
+:::
+
 Với $n = 5$ và $\sigma^2 = 4$, phương sai mẫu có sai số bình phương trung bình $\frac{2 \cdot 16}{4} = 8$, và $\hat\sigma_5^2$ có $\frac{9 \cdot 16}{25} = 5.76$. Ước lượng bị chệch tốt hơn khoảng 28 phần trăm. Nó chịu nhận một chút độ chệch, và đổi lại phương sai của nó giảm theo hệ số $\big(\frac{n-1}{n}\big)^2$. @fig:pest-s2-mse biểu diễn ba sai số với $n$ từ 2 đến 20.
 
 ::: figure fig:pest-s2-mse {fig=p2-pest-s2-mse width=0.75}
@@ -106,7 +109,7 @@ Sai số bình phương trung bình của $W/(n-1)$, $W/n$ và $W/(n+1)$ như c�
 
 Ta quay lại với các máy của Sara. Trong mô hình số sê-ri, $n$ số được rút không hoàn lại từ $1, \dots, N$. Cho $M$ là số lớn nhất nhìn thấy và $\bar X$ là trung bình của các số.
 
-::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất) {lean="none: needs the law of the maximum of a sample and of a sample without replacement; the proof is long"}
+::: proposition prop:pest-uniform-max (Các ước lượng từ giá trị lớn nhất) {lean="none: chứng minh cần phân phối của giá trị lớn nhất của một mẫu và của một mẫu lấy không hoàn lại; chứng minh dài"}
 1. Trong mô hình đều trên $(0, \theta)$, ước lượng $\frac{n+1}{n} M_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{n(n+2)}$, và $2 \bar X_n$ không chệch với sai số bình phương trung bình $\frac{\theta^2}{3n}$.
 2. Trong mô hình số sê-ri, $(1 + \frac1n) M - 1$ và $2 \bar X - 1$ là các ước lượng không chệch của $N$, với các phương sai
 $$ \frac{(N - n)(N + 1)}{n(n + 2)} \qquad \text{và} \qquad \frac{(N - n)(N + 1)}{3n} . $$

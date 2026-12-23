@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hình nền và nhóm điểm của chúng
 source: content/G2-classical-geometry/04-wallpaper-groups/04-wpg-wallpaper.md
-source_hash: "cc0a8dcb"
+source_hash: "eb42cb8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Hoa văn của @fig:wpg-opening lặp lại theo hai hướng độc lập. Nhó
 
 ::: definition def:wpg-wallpaper-group (Nhóm hình nền)
 Một **nhóm hình nền** là một nhóm con rời rạc $G$ của $E(2)$ có nhóm con tịnh tiến chứa hai phép tịnh tiến với các vectơ độc lập tuyến tính.
+:::
+
+::: lean def:wpg-wallpaper-group
 :::
 
 Cho $G$ là một nhóm hình nền. Quỹ đạo của $O$ dưới tác động của $T$ là tập $\Lambda$, nên mỗi hình tròn chỉ chứa hữu hạn vectơ của $\Lambda$. Theo @lem:wpg-discrete-translations, $\Lambda$ là một lưới phẳng, gọi là lưới của $G$. Nhóm của bàn cờ trong @ex:wpg-chessboard là một nhóm hình nền. Một nhóm diềm thì không, vì các vectơ của nó nằm trên một đường thẳng. Các nhóm hữu hạn của @thm:ipl-leonardo cũng không phải là nhóm hình nền.
@@ -37,12 +40,18 @@ Các nhóm tạo từ $T$ và $G_0$ theo cách này là các nhóm đơn giản 
 Một nhóm hình nền $G$ là một **nhóm symmorphic** nếu có một điểm $P$ sao cho với mỗi $A$ thuộc $G_0$, có một phần tử của $G$ với phần tuyến tính $A$ giữ cố định $P$.
 :::
 
+::: lean def:wpg-symmorphic
+:::
+
 ::: proposition prop:wpg-symmorphic-split (Các nhóm symmorphic tách được)
 Cho $G$ là symmorphic, với điểm $P$ như trong định nghĩa, và cho $G_P$ là nhóm con ổn định của $P$. Khi đó $p$ biến $G_P$ đẳng cấu lên $G_0$, và $G$ là tích nửa trực tiếp $T \rtimes G_P$.
 :::
 
 ::: proof
 Một phép đẳng cự giữ cố định $P$ và có phần tuyến tính $I$ là phép đồng nhất, nên $p$ là đơn ánh trên $G_P$. Theo định nghĩa, nó là toàn ánh lên $G_0$. Cho $g \in G$, và cho $h \in G_P$ có cùng phần tuyến tính. Khi đó $p(gh^{-1}) = I$, nên $gh^{-1} \in T$ và $g \in T G_P$. Ngoài ra $T \cap G_P = \{1\}$, vì một phép tịnh tiến có điểm bất động là phép đồng nhất, và $T$ chuẩn tắc theo @prop:wpg-exact-sequence. Vậy $G = T \rtimes G_P$ theo @def:sdp-semidirect.
+:::
+
+::: lean prop:wpg-symmorphic-split
 :::
 
 ::: example ex:wpg-symmorphic (Symmorphic và không symmorphic)

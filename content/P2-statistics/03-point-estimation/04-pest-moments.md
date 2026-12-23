@@ -54,6 +54,9 @@ Fix $\theta \in \Theta$, and let $\hat m^{(n)}$ be the vector of the first $k$ s
 Fix an outcome in $A$. The point $\mu(\theta)$ lies in the open set $U$, so some ball around it lies in $U$, and $\hat m^{(n)}$ is in this ball for all large $n$. For these $n$ the estimator is $\hat\theta_n = \mu^{-1}(\hat m^{(n)})$, by @def:pest-method-of-moments. Since $\mu^{-1}$ is continuous at $\mu(\theta)$, we get $\hat\theta_n \to \mu^{-1}(\mu(\theta)) = \theta$, as in the proof of @lem:pest-continuous-map. This holds on $A$, so $\hat\theta_n \to \theta$ almost surely.
 :::
 
+::: lean thm:pest-moments-consistent
+:::
+
 For the gamma model, the moment map in terms of the mean and the variance is $(\alpha, \beta) \mapsto (\frac\alpha\beta, \frac{\alpha}{\beta^2})$, from $(0, \infty)^2$ onto $(0, \infty)^2$, with the continuous inverse $(m, v) \mapsto (\frac{m^2}{v}, \frac mv)$. In terms of raw moments, the image is the open set $U = \{(m_1, m_2) : m_1 > 0, \ m_2 > m_1^2\}$. So $\hat\alpha$ and $\hat\beta$ are strongly consistent. A sample from a continuous law falls outside $U$ only when all the $X_i$ are equal, which has the probability 0.
 
 The theorem says nothing about the size of the error. In the uniform model, both $2\bar X_n$ and $\frac{n+1}{n} M_n$ are consistent, but the first one has an error of the order $\frac{1}{\sqrt n}$ and the second of the order $\frac1n$.

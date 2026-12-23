@@ -1,7 +1,7 @@
 ---
 title: Hàm siêu điều hòa và tính hồi quy
 source: content/P4-stochastic-processes/03-harmonic-drift/03-drift-superharmonic.md
-source_hash: "56479578"
+source_hash: "fc4cd027"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong @thm:drift-minimal-solution, một bất đẳng thức là đủ. Bây gi
 
 ::: definition def:drift-superharmonic (Hàm siêu điều hòa của xích)
 Cho $D \subseteq S$. Một hàm $f : S \to \mathbb{R}$ là siêu điều hòa trên $D$ nếu $\sum_y P(x, y) |f(y)| < \infty$ và $Pf(x) \le f(x)$ với mỗi $x \in D$. Nếu $D = S$ thì $f$ là một **hàm siêu điều hòa của xích** với ma trận $P$.
+:::
+
+::: lean def:drift-superharmonic
 :::
 
 Với mỗi $A \subseteq S$, xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$ là siêu điều hòa: nó điều hòa ngoài $A$, và trên $A$ ta có $Ph \le 1 = h$.

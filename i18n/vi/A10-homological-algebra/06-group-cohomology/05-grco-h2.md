@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thứ hai và các mở rộng"
 source: content/A10-homological-algebra/06-group-cohomology/05-grco-h2.md
-source_hash: "fad98842"
+source_hash: "118bdd10"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chọn một *lát cắt*: một phần tử $u(g) \in E$ với $\pi(u(g)) = g$ 
 $$ u(g)u(h) = f(g, h) \, u(gh) $$ {#eq:grco-factor-set}
 với $f(g, h) \in A$. Hàm $f\colon G \times G \to A$ là **hệ nhân tử** của lát cắt. Nó đo xem $u$ cách một đồng cấu bao xa.
 
-::: theorem thm:grco-extensions (Mở rộng và nhóm đối đồng điều thứ hai)
+::: theorem thm:grco-extensions (Mở rộng và nhóm đối đồng điều thứ hai) {lean="none: Mathlib có nhóm đối đồng điều thứ hai và các mở rộng nhóm một cách riêng rẽ, nhưng không có song ánh giữa chúng cho một môđun tổng quát"}
 Cho $A$ là một $G$-môđun. Mỗi hệ nhân tử là một đối chu trình, và lớp của nó trong $H^2(G, A)$ chỉ phụ thuộc vào mở rộng. Điều này cho một song ánh từ các lớp tương đương của các mở rộng của $A$ bởi $G$ với tác động đã cho đến $H^2(G, A)$. Lớp bằng $0$ đúng khi mở rộng chẻ ra.
 :::
 
@@ -50,7 +50,7 @@ Một lớp đếm các mở rộng cùng với các ánh xạ của chúng, ch�
 
 Với $G = C_n$, một phần tử của $A$ là đủ, như trong mục mở đầu.
 
-::: proposition prop:grco-cyclic-extensions (Mở rộng với nhóm thương cyclic)
+::: proposition prop:grco-cyclic-extensions (Mở rộng với nhóm thương cyclic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G = C_n = \langle s \rangle$, và cho $A$ là một $G$-môđun. Với $a \in A^G$ đặt
 $$ c_a(s^i, s^j) = \begin{cases} a & \text{nếu } i + j \geq n , \\ 0 & \text{nếu } i + j < n , \end{cases} \qquad 0 \leq i, j < n . $$ {#eq:grco-carry}
 Khi đó $c_a$ là một đối chu trình, và $a \mapsto c_a$ cảm sinh một đẳng cấu $A^G/NA \cong H^2(G, A)$. Mở rộng của $c_a$ là mở rộng trong đó một $u$ nào đó nằm trên $s$ có $u^n = a$.
@@ -100,7 +100,7 @@ Phân bố cấp quyết định lớp đẳng cấu của một nhóm có cấp
 
 ## Khi mọi mở rộng đều chẻ ra
 
-::: lemma lem:grco-average (Giá trị trung bình trên nhóm)
+::: lemma lem:grco-average (Giá trị trung bình trên nhóm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ hữu hạn, $n \geq 1$, và cho $f$ là một đối chu trình bậc $n$. Đặt $b(g_1, \dots, g_{n-1}) = \sum_{k \in G} f(g_1, \dots, g_{n-1}, k)$. Khi đó $db = (-1)^n \lvert G \rvert f$.
 :::
 
@@ -108,7 +108,7 @@ Cho $G$ hữu hạn, $n \geq 1$, và cho $f$ là một đối chu trình bậc $
 Lấy tổng của $(df)(g_1, \dots, g_n, k) = 0$ trên $k \in G$. $n$ số hạng đầu của @eq:grco-cochain cho $n$ số hạng đầu của $(db)(g_1, \dots, g_n)$. Số hạng tiếp theo là $(-1)^n \sum_k f(g_1, \dots, g_{n-1}, g_nk) = (-1)^n b(g_1, \dots, g_{n-1})$, và nó là số hạng cuối của $db$. Số hạng cuối cùng cho $(-1)^{n+1} \lvert G \rvert f(g_1, \dots, g_n)$. Vậy $db + (-1)^{n+1} \lvert G \rvert f = 0$.
 :::
 
-::: corollary cor:grco-annihilate (Cấp của nhóm triệt tiêu)
+::: corollary cor:grco-annihilate (Cấp của nhóm triệt tiêu) {lean="none: chứng minh cần các ánh xạ hạn chế và đối hạn chế ở mọi bậc, mà Mathlib không có"}
 Cho $G$ hữu hạn và $n \geq 1$. Khi đó $\lvert G \rvert \cdot H^n(G, A) = 0$. Nếu phép nhân với $\lvert G \rvert$ là song ánh trên $A$, thì $H^n(G, A) = 0$.
 :::
 
