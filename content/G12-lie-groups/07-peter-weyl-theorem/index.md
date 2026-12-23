@@ -5,7 +5,7 @@ title: Compact groups and the Peter-Weyl theorem
 Turn a ball by $90^\circ$ about an axis that you choose at random. Then turn it again about a new random axis, and again. The marked point of the ball moves over the sphere, and after some turns every trace of its first position is lost (@fig:pewe-opening). How many turns does it take?
 
 ::: figure fig:pewe-opening {fig=g12-pewe-opening width=1.0}
-A ball after 1, 2 and 4 turns by $90^\circ$ about random axes. The dots are 700 possible positions of the point that was at the north pole. After one turn they are all in the upper half. After four turns they look uniform.
+A ball after 1, 2 and 4 turns by $90^\circ$ about random axes. The dots are 400 possible positions of the point that was at the north pole. After one turn they are all in the upper half. After four turns they look uniform.
 :::
 
 A walk on the circle is easy to study with a Fourier series, because the functions $e^{imt}$ are homomorphisms and an orthonormal basis at once. For a group that is not abelian, matrices take the place of these numbers. This chapter proves that the entries of the unitary matrix representations of a compact group are enough to build every function in $L^2(G)$. The proof finds the representations as eigenspaces of integral operators.

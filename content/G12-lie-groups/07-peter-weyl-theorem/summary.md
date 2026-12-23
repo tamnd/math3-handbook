@@ -26,7 +26,7 @@ title: Summary
 | $T_k$ | the operator $h \mapsto k * h$ | @sec:pewe-convolution |
 | $\hat f(V)$ | the Fourier coefficient of $f$, a linear map of $V$ | @sec:pewe-plancherel |
 | $\operatorname{Hom}_G(V, H)$ | the space of the $G$-maps $V \to H$ | @sec:pewe-unitary |
-| $\operatorname{Ind}_H^G E$ | the induced representation | @sec:pewe-frobenius |
+| $\operatorname{Ind}_H^G$ | the induced representation, as in $\operatorname{Ind}_H^G E$ | @sec:pewe-frobenius |
 | $\mu_n$ | the law of the walk after $n$ steps | @sec:pewe-random-walk |
 | $r_V$ | the factor of one step of the walk on $V$ | @sec:pewe-random-walk |
 | $d_{TV}(\mu_n, \mu_G)$ | the total variation distance | @sec:pewe-random-walk |

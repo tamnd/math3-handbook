@@ -10357,3 +10357,73 @@
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
   mathlib: none
+- id: matrix-coefficient
+  term:
+    en: matrix coefficient of a representation
+    vi: hệ số ma trận của một biểu diễn
+  forms:
+    en: [matrix coefficient, matrix coefficients, matrix coefficients of a representation]
+    vi: [hệ số ma trận, các hệ số ma trận]
+  home: G12/07-peter-weyl-theorem/02-pewe-orthogonality
+  prerequisites: [topological-group, inner-product]
+  mathlib: none
+- id: representative-function
+  term:
+    en: representative function
+    vi: hàm biểu diễn
+  forms:
+    en: [representative functions]
+    vi: [các hàm biểu diễn]
+  home: G12/07-peter-weyl-theorem/02-pewe-orthogonality
+  prerequisites: [matrix-coefficient]
+  mathlib: none
+- id: convolution-on-group
+  term:
+    en: convolution on a compact group
+    vi: tích chập trên một nhóm compact
+  forms:
+    en: [convolutions on a compact group]
+    vi: [các tích chập trên một nhóm compact]
+  home: G12/07-peter-weyl-theorem/03-pewe-convolution
+  prerequisites: [left-haar-measure, lp-space]
+  mathlib: none
+- id: regular-representation-compact
+  term:
+    en: regular representation on $L^2(G)$
+    vi: biểu diễn chính quy trên $L^2(G)$
+  forms:
+    en: []
+    vi: []
+  home: G12/07-peter-weyl-theorem/03-pewe-convolution
+  prerequisites: [left-haar-measure, lp-space]
+  mathlib: none
+- id: peter-weyl-theorem
+  term:
+    en: Peter-Weyl theorem
+    vi: định lý Peter-Weyl
+  forms:
+    en: [theorem of Peter and Weyl]
+    vi: []
+  home: G12/07-peter-weyl-theorem/04-pewe-theorem
+  prerequisites: [representative-function, convolution-on-group, compact-operator]
+  mathlib: none
+- id: faithful-representation-compact
+  term:
+    en: faithful representation of a compact group
+    vi: biểu diễn trung thành của một nhóm compact
+  forms:
+    en: [faithful representations of a compact group]
+    vi: [các biểu diễn trung thành của một nhóm compact]
+  home: G12/07-peter-weyl-theorem/05-pewe-faithful
+  prerequisites: [peter-weyl-theorem]
+  mathlib: none
+- id: induced-representation-compact
+  term:
+    en: induced representation of a compact group
+    vi: biểu diễn cảm sinh của một nhóm compact
+  forms:
+    en: [induced representations of a compact group]
+    vi: [các biểu diễn cảm sinh của một nhóm compact]
+  home: G12/07-peter-weyl-theorem/08-pewe-frobenius
+  prerequisites: [regular-representation-compact, quotient-manifold-lie]
+  mathlib: none

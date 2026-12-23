@@ -4,7 +4,7 @@ title: A random walk of rotations
 
 Take a ball and mark its north pole. Choose a point of the sphere at random as an axis, and turn the ball about this axis by $90^\circ$. Then choose a new axis, and do it again. Each turn is a random element of $SO(3)$, and after $n$ turns the position of the ball is the product $g_n \cdots g_2g_1$.
 
-After one turn we know a lot about the position. It is a turn by $90^\circ$ about some axis, and the marked point cannot be in the lower half of the sphere. Indeed, if $\mathbf{n}$ is the axis, then the turned pole $R(\mathbf{n}, 90^\circ)\mathbf{e}_3$ has the height
+After one turn we know much about the position. It is a turn by $90^\circ$ about some axis, and the marked point cannot be in the lower half of the sphere. Indeed, if $\mathbf{n}$ is the axis, then the turned pole $R(\mathbf{n}, 90^\circ)\mathbf{e}_3$ has the height
 $$ \langle \mathbf{e}_3, R(\mathbf{n}, 90^\circ)\mathbf{e}_3 \rangle = n_3^2 \ge 0 . $$ {#eq:pewe-first-height}
 This is the formula $R(\mathbf{n}, \theta)v = (\cos\theta)v + (1 - \cos\theta)\langle \mathbf{n}, v \rangle\mathbf{n} + (\sin\theta)\,\mathbf{n} \times v$ for $\theta = 90^\circ$ and $v = \mathbf{e}_3$.
 

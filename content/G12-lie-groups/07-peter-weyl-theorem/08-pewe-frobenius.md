@@ -34,10 +34,6 @@ Then $\ell \mapsto S_\ell$ is a linear bijection from $\operatorname{Hom}_H(V, E
 *The multiplicity.* It is $\dim\operatorname{Hom}_G(V, \operatorname{Ind}_H^G E)$ by @thm:pewe-unitary. For $E = \mathbb{C}$ the space $\operatorname{Hom}_H(V, \mathbb{C})$ consists of the forms $v \mapsto \langle w, v \rangle$ with $w \in V^H$.
 :::
 
-::: figure fig:pewe-frobenius {fig=g12-pewe-frobenius width=1.0}
-Frobenius reciprocity for $S^2$. Left: the weights of $V_4$ for the turns about the $z$-axis, where only the weight $0$ belongs to a fixed vector $v_0$. Right: the function that $v_0$ gives on the sphere. It is $P_2(z)$, positive on the shaded part.
-:::
-
 ## Spheres and projective spaces
 
 ::: example ex:pewe-sphere (The sphere $S^2$)
@@ -46,6 +42,10 @@ $$ L^2(S^2) = \bigoplus_{l=0}^\infty \mathcal{H}_l , \qquad \mathcal{H}_l \cong 
 Each odd dimension occurs exactly once. In Chapter 6 these are the harmonic polynomials of degree $l$.
 
 Let $E_s = \mathbb{C}$ with the action of $SO(2)$ by $e^{is\theta}$, $s \in \mathbb{Z}$. Then $V_{2l}$ occurs once if $l \ge |s|$ and not at all if $l < |s|$. For $E = E_1 \oplus E_{-1}$ the sections are the tangent vector fields of $S^2$ with complex coefficients, because a turn acts on $T_{\mathbf{e}_3}S^2$ by this turn. So in the fields each $V_{2l}$ with $l \ge 1$ occurs twice, and $V_0$ does not occur: no field other than $0$ is invariant under all rotations.
+:::
+
+::: figure fig:pewe-frobenius {fig=g12-pewe-frobenius width=1.0}
+Frobenius reciprocity for $S^2$. Left: the weights of $V_4$ for the turns about the $z$-axis, where only the weight $0$ belongs to a fixed vector $v_0$. Right: the function that $v_0$ gives on the sphere. It is $P_2(z)$, positive on the shaded part.
 :::
 
 ::: example ex:pewe-projective (Projective spaces)
