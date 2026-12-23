@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.15pt" height="183.14pt" viewBox="0 0 183.15 183.14">
 <!-- figure n20-arco-graph from figs/N20/n20-arco-graph.py, function draw; fig:arco-graph -->
-<metadata id="m3-figure">{"name": "n20-arco-graph", "source": "figs/N20/n20-arco-graph.py", "function": "draw", "labels": ["fig:arco-graph"], "sha256": "bb184a7d391d3fe1032369213d3713bb8b3466918f884a077d5b7596c5141796"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-graph", "source": "figs/N20/n20-arco-graph.py", "function": "draw", "labels": ["fig:arco-graph"], "sha256": "bb184a7d391d3fe1032369213d3713bb8b3466918f884a077d5b7596c5141796", "alt": "A saddle surface over the unit square, which is drawn with dashed lines on the floor. The surface rises along the first axis and falls along the second. Curves lie over the lines of a grid of 16 cells, and a flat shaded tile touches the surface over the center of each cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

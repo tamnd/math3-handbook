@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.53pt" height="216.19pt" viewBox="0 0 338.53 216.19">
 <!-- figure n20-arco-pieces from figs/N20/n20-arco-pieces.py, function draw; fig:arco-pieces -->
-<metadata id="m3-figure">{"name": "n20-arco-pieces", "source": "figs/N20/n20-arco-pieces.py", "function": "draw", "labels": ["fig:arco-pieces"], "sha256": "f5d157f8472aa5ac123b515cfe615501e967e28ede78999fa5737ef18e83e56d"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-pieces", "source": "figs/N20/n20-arco-pieces.py", "function": "draw", "labels": ["fig:arco-pieces"], "sha256": "f5d157f8472aa5ac123b515cfe615501e967e28ede78999fa5737ef18e83e56d", "alt": "Two panels. (a) A rectangle in the plane of r and theta, cut into 4 by 6 equal cells. (b) A quarter of a ring between the circles of radius 1 and 2, cut into 24 curved cells. A dashed rectangle lies over each curved cell and nearly agrees with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

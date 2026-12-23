@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.23pt" height="224.48pt" viewBox="0 0 301.23 224.48">
 <!-- figure n20-arco-eilenberg from figs/N20/n20-arco-eilenberg.py, function draw; fig:arco-eilenberg -->
-<metadata id="m3-figure">{"name": "n20-arco-eilenberg", "source": "figs/N20/n20-arco-eilenberg.py", "function": "draw", "labels": ["fig:arco-eilenberg"], "sha256": "d342e2adac6a295d16a9f6107902c5b046e4f1f6f25b2d63ff159b02a81b23f5"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-eilenberg", "source": "figs/N20/n20-arco-eilenberg.py", "function": "draw", "labels": ["fig:arco-eilenberg"], "sha256": "d342e2adac6a295d16a9f6107902c5b046e4f1f6f25b2d63ff159b02a81b23f5", "alt": "A curve in the shape of a flat letter S, covered by 12 discs. Under it is a horizontal line, and under the line are bars, one for each disc. A dashed vertical line over a point y of the line meets the curve three times. The discs that contain these points and the bars under y are shaded darker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

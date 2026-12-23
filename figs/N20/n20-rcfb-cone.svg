@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.71pt" height="191.53pt" viewBox="0 0 288.71 191.53">
 <!-- figure n20-rcfb-cone from figs/N20/n20-rcfb-cone.py, function draw; fig:rcfb-cone -->
-<metadata id="m3-figure">{"name": "n20-rcfb-cone", "source": "figs/N20/n20-rcfb-cone.py", "function": "draw", "labels": ["fig:rcfb-cone"], "sha256": "ead5dec633371137359b4a5979ecc98558a1fa239732477ff0d2c4760a5d1e30"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-cone", "source": "figs/N20/n20-rcfb-cone.py", "function": "draw", "labels": ["fig:rcfb-cone"], "sha256": "ead5dec633371137359b4a5979ecc98558a1fa239732477ff0d2c4760a5d1e30", "alt": "A shaded double cone with its axis horizontal and its tip at a point x. A circle is drawn around x. Seven pieces of a wavy curve go from left to right through x and stay in the cone inside the circle. A thin dashed graph joins them. Two more pieces lie outside the circle, above and below the cone, and the graph misses them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

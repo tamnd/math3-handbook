@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.58pt" height="144.18pt" viewBox="0 0 339.58 144.18">
 <!-- figure n20-rcfb-beta from figs/N20/n20-rcfb-beta.py, function draw; fig:rcfb-beta -->
-<metadata id="m3-figure">{"name": "n20-rcfb-beta", "source": "figs/N20/n20-rcfb-beta.py", "function": "draw", "labels": ["fig:rcfb-beta"], "sha256": "9494cadbdf869ce5840e36b3d98314a196eefd948209b884bc6a232fb3294972"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-beta", "source": "figs/N20/n20-rcfb-beta.py", "function": "draw", "labels": ["fig:rcfb-beta"], "sha256": "9494cadbdf869ce5840e36b3d98314a196eefd948209b884bc6a232fb3294972", "alt": "A wave with three squares of different sizes on it, each in the middle of a square three times as large. In each large square a shaded strip holds the wave. In the largest square the strip is wide. In the smallest square it is thin compared with the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

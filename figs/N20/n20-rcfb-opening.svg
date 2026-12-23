@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.81pt" height="84.03pt" viewBox="0 0 369.81 84.03">
 <!-- figure n20-rcfb-opening from figs/N20/n20-rcfb-opening.py, function draw; fig:rcfb-opening -->
-<metadata id="m3-figure">{"name": "n20-rcfb-opening", "source": "figs/N20/n20-rcfb-opening.py", "function": "draw", "labels": ["fig:rcfb-opening"], "sha256": "f003d4edace459cdcac36d5a26af0b0654ce69fff8bf2fe432d725b33d97f665"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-opening", "source": "figs/N20/n20-rcfb-opening.py", "function": "draw", "labels": ["fig:rcfb-opening"], "sha256": "f003d4edace459cdcac36d5a26af0b0654ce69fff8bf2fe432d725b33d97f665", "alt": "Four panels. (a) A jagged curve with a large bump in the middle and smaller and smaller bumps on every part. (b) Four squares in the corners of a large square. (c) Each of the four squares is replaced by four small squares in its corners. (d) The same step once more, with 64 tiny squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

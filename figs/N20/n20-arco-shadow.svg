@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.67pt" height="183.78pt" viewBox="0 0 342.67 183.78">
 <!-- figure n20-arco-shadow from figs/N20/n20-arco-shadow.py, function draw; fig:arco-shadow -->
-<metadata id="m3-figure">{"name": "n20-arco-shadow", "source": "figs/N20/n20-arco-shadow.py", "function": "draw", "labels": ["fig:arco-shadow"], "sha256": "4df32676adb4c7a4f44c11b510bbfb7500380166ebfc8f135825a9a012a9445e"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-shadow", "source": "figs/N20/n20-arco-shadow.py", "function": "draw", "labels": ["fig:arco-shadow"], "sha256": "4df32676adb4c7a4f44c11b510bbfb7500380166ebfc8f135825a9a012a9445e", "alt": "Three panels. In each a cube floats over a floor and has a gray shadow under it, with dashed vertical lines from the corners. (a) The cube stands upright, and the shadow is a square. (b) The cube stands on an edge, and the shadow is a longer rectangle. (c) The cube stands on a corner, and the shadow is a regular hexagon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

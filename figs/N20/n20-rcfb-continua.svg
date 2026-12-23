@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.19pt" height="165.34pt" viewBox="0 0 214.19 165.34">
 <!-- figure n20-rcfb-continua from figs/N20/n20-rcfb-continua.py, function draw; fig:rcfb-continua -->
-<metadata id="m3-figure">{"name": "n20-rcfb-continua", "source": "figs/N20/n20-rcfb-continua.py", "function": "draw", "labels": ["fig:rcfb-continua"], "sha256": "752ada811cc476fcd311942d0a5b4c4775e518e0cbf7320a6db731caf1bff003"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-continua", "source": "figs/N20/n20-rcfb-continua.py", "function": "draw", "labels": ["fig:rcfb-continua"], "sha256": "752ada811cc476fcd311942d0a5b4c4775e518e0cbf7320a6db731caf1bff003", "alt": "A tree with nine points and eight edges. A thin closed path goes around the tree and runs along both sides of each edge. The edge at the upper right is dashed. It begins at a point of the rest of the tree, and the path goes up on one side of it and down on the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

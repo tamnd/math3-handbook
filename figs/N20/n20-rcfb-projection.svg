@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.34pt" height="180pt" viewBox="0 0 316.34 180">
 <!-- figure n20-rcfb-projection from figs/N20/n20-rcfb-projection.py, function draw; fig:rcfb-projection -->
-<metadata id="m3-figure">{"name": "n20-rcfb-projection", "source": "figs/N20/n20-rcfb-projection.py", "function": "draw", "labels": ["fig:rcfb-projection"], "sha256": "39f68b5d351a5af4302a794fbea5549fd00bcf089dc325dec15dcc3212f06e3b"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-projection", "source": "figs/N20/n20-rcfb-projection.py", "function": "draw", "labels": ["fig:rcfb-projection"], "sha256": "39f68b5d351a5af4302a794fbea5549fd00bcf089dc325dec15dcc3212f06e3b", "alt": "Four curves over the angle from 0 to 90 degrees, one for each stage. Each has a dip at 45 degrees, and all four meet at their highest points near 26.6 and 63.4 degrees. The curves of later stages lie lower and have more dips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

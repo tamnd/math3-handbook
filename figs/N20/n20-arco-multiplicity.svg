@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.52pt" height="161.98pt" viewBox="0 0 332.52 161.98">
 <!-- figure n20-arco-multiplicity from figs/N20/n20-arco-multiplicity.py, function draw; fig:arco-multiplicity -->
-<metadata id="m3-figure">{"name": "n20-arco-multiplicity", "source": "figs/N20/n20-arco-multiplicity.py", "function": "draw", "labels": ["fig:arco-multiplicity"], "sha256": "1c1d2b75e0520de552ecd8fbfd4efe5f8080c7679f4b2f18b44854bc7ba2bbcf"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-multiplicity", "source": "figs/N20/n20-arco-multiplicity.py", "function": "draw", "labels": ["fig:arco-multiplicity"], "sha256": "1c1d2b75e0520de552ecd8fbfd4efe5f8080c7679f4b2f18b44854bc7ba2bbcf", "alt": "Two panels, each with the unit disc. (a) Two opposite sectors are shaded. The point z lies in the first one and the point -z in the second one. (b) One sector with twice the angle is shaded, with the point z squared in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

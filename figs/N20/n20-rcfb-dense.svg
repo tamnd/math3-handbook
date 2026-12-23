@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.44pt" height="173.08pt" viewBox="0 0 334.44 173.08">
 <!-- figure n20-rcfb-dense from figs/N20/n20-rcfb-dense.py, function draw; fig:rcfb-dense -->
-<metadata id="m3-figure">{"name": "n20-rcfb-dense", "source": "figs/N20/n20-rcfb-dense.py", "function": "draw", "labels": ["fig:rcfb-dense"], "sha256": "1d57de345c3d5c78ad9d8d32da48ce53826fb6190eb150167cee366494209591"}</metadata>
+<metadata id="m3-figure">{"name": "n20-rcfb-dense", "source": "figs/N20/n20-rcfb-dense.py", "function": "draw", "labels": ["fig:rcfb-dense"], "sha256": "1d57de345c3d5c78ad9d8d32da48ce53826fb6190eb150167cee366494209591", "alt": "Two panels. (a) A square with 60 segments of many lengths and directions. They cross each other everywhere, and a small square is marked. (b) The small square enlarged. One long segment goes through it, and three short pieces lie near it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

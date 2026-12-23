@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.14pt" height="147.68pt" viewBox="0 0 341.14 147.68">
 <!-- figure n20-arco-lantern from figs/N20/n20-arco-lantern.py, function draw; fig:arco-lantern -->
-<metadata id="m3-figure">{"name": "n20-arco-lantern", "source": "figs/N20/n20-arco-lantern.py", "function": "draw", "labels": ["fig:arco-lantern"], "sha256": "ff6d2eb0ff0ce02d23cef2e308a37e969b1ba74c0e866fdf4795d6d2b55dc74a"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-lantern", "source": "figs/N20/n20-arco-lantern.py", "function": "draw", "labels": ["fig:arco-lantern"], "sha256": "ff6d2eb0ff0ce02d23cef2e308a37e969b1ba74c0e866fdf4795d6d2b55dc74a", "alt": "Two panels. Both show a polyhedron close to a cylinder, with a regular polygon of 10 sides at the top and a side made of bands of triangles. (a) 10 bands, and the side has shallow folds. (b) 30 bands of flat triangles, and the side has sharp folds, so that its area is much larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

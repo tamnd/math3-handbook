@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.34pt" height="176.58pt" viewBox="0 0 322.34 176.58">
 <!-- figure n20-arco-jacobian from figs/N20/n20-arco-jacobian.py, function draw; fig:arco-jacobian -->
-<metadata id="m3-figure">{"name": "n20-arco-jacobian", "source": "figs/N20/n20-arco-jacobian.py", "function": "draw", "labels": ["fig:arco-jacobian"], "sha256": "e8d326d892c5dae123ed6e637b1ea81736de310179de61cf8a12d36268ff63b3"}</metadata>
+<metadata id="m3-figure">{"name": "n20-arco-jacobian", "source": "figs/N20/n20-arco-jacobian.py", "function": "draw", "labels": ["fig:arco-jacobian"], "sha256": "e8d326d892c5dae123ed6e637b1ea81736de310179de61cf8a12d36268ff63b3", "alt": "Two panels. (a) The unit square with the unit vectors e1 and e2 along two sides. (b) A parallelogram in space, spanned by the vectors L e1 and L e2 from the origin and marked with the area 3. Under it, on the floor, is its projection, a gray rectangle of the area 2. Dashed vertical lines join the corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
