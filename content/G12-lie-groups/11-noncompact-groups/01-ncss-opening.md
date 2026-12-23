@@ -2,7 +2,7 @@
 title: Three ways to cut a matrix
 ---
 
-Let $G = SL(2, \mathbb{R})$. It has the subgroup $K = SO(2)$ of the rotations, the subgroup $A$ of the diagonal matrices with positive entries, and the subgroup $N$ of the matrices $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$. All three appear in each factorization below.
+Let $G = SL(2, \mathbb{R})$. It has the subgroup $K = SO(2)$ of the rotations, the subgroup $A$ of the diagonal matrices with positive entries, and the subgroup $N$ of the matrices $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$.
 
 ::: example ex:ncss-three (One matrix, three factorizations)
 Let $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$.
@@ -18,13 +18,9 @@ $$ D = \operatorname{diag}(2.6180, 0.3820) = \exp\operatorname{diag}(0.9624, -0.
 The number $2.6180$ is $\varphi^2$ for the golden ratio $\varphi = \frac{1 + \sqrt5}{2}$, and $0.9624 = 2\log\varphi$.
 :::
 
-The two diagonal matrices are different. The one in @eq:ncss-kan has the length of a column, and the one in @eq:ncss-kdk has the half axes of the ellipse $g(S^1)$. We must always say which factorization we mean.
+The two diagonal matrices are different. The one in @eq:ncss-kan has the length of a column, and the one in @eq:ncss-kdk has the half axes of the ellipse $g(S^1)$.
 
-Each factorization says something else about the motion $\tau \mapsto \frac{2\tau + 1}{\tau + 1}$ of the upper half-plane. The point $i$ goes to
-$$ g(i) = \frac{2i + 1}{i + 1} = \frac{3 + i}{2} . $$
-In @eq:ncss-kan the factor $n$ moves $i$ to $i + 0.6$ along a horizontal line. Then $a$ multiplies by $a_1/a_2 = 5$ and gives $3 + 5i$. Finally $k$ turns about its fixed point $i$. In @eq:ncss-kdk the first factor fixes $i$, and $D$ moves it straight up to $\varphi^4i$. The last factor turns about $i$ again. So $i$ moves by the hyperbolic distance
-$$ d(i, g(i)) = 4\log\varphi = 1.9248 , $$ {#eq:ncss-distance}
-twice the entry of $\log D$. As $g$ is symmetric, it is a translation along the geodesic through $i$ whose ends are the fixed points $\varphi$ and $-1/\varphi$ of $g$ on the real line.
+Each factorization says something else about the motion $\tau \mapsto \frac{2\tau + 1}{\tau + 1}$ of the upper half-plane. The point $i$ goes to $g(i) = \frac{2i + 1}{i + 1} = \frac{3 + i}{2}$. In @eq:ncss-kan the factor $n$ moves $i$ to $i + 0.6$ along a horizontal line. Then $a$ multiplies by $5$ and gives $3 + 5i$. Finally $k$ turns about its fixed point $i$. In @eq:ncss-kdk the first factor fixes $i$, and $D$ moves it straight up to $\varphi^4i$. The last factor turns about $i$ again. So $i$ moves by the hyperbolic distance $4\log\varphi = 1.9248$, twice the entry of $\log D$.
 
 ## The setting {#sec:ncss-setting}
 
@@ -36,7 +32,7 @@ Three groups test each theorem.
 2. The universal covering group $\widetilde{SL}(2, \mathbb{R})$. Its center is infinite cyclic, and it is not a group of matrices (@thm:lcor-not-matrix). The group $K$ of the theorems will be $\mathbb{R}$, which is not compact.
 3. A compact group such as $SU(2)$. There $K = G$, and the other factors are trivial. A product like $SU(2) \times SL(2, \mathbb{R})$ has a compact simple factor and a noncompact one.
 
-In Chapter 8 the letter $\Phi$ denotes the roots for a maximal torus. In this chapter it denotes the restricted roots of Section 11.4, and the roots of Chapter 8 are not used.
+In Chapter 8 the letter $\Phi$ denotes the roots for a maximal torus. In this chapter it denotes the restricted roots of Section 11.4.
 
 ::: check chk:ncss-opening
 1. Find the matrices $k$, $a$, $n$ for $g = \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix}$.

@@ -2,12 +2,10 @@
 title: Restricted roots
 ---
 
-In a compact group a maximal torus gives the roots. In $\mathfrak{g}$ the space $\mathfrak{p}$ has a similar system. For $X \in \mathfrak{p}$ the map $\operatorname{ad} X$ is symmetric for $\kappa_\theta$, so it has real eigenvalues. If the elements of a subspace of $\mathfrak{p}$ commute, then their maps have a common basis of eigenvectors.
+For $X \in \mathfrak{p}$ the map $\operatorname{ad} X$ is symmetric for $\kappa_\theta$, so it has real eigenvalues. If the elements of a subspace of $\mathfrak{p}$ commute, then their maps have a common basis of eigenvectors.
 
 ::: definition def:ncss-restricted-roots (Restricted roots)
-Let $\mathfrak{a}$ be a maximal abelian subspace of $\mathfrak{p}$. For a linear form $\alpha$ on $\mathfrak{a}$ let
-$$ \mathfrak{g}_\alpha = \{ X \in \mathfrak{g} : [H, X] = \alpha(H)X \text{ for all } H \in \mathfrak{a} \} . $$ {#eq:ncss-root-space}
-A form $\alpha \ne 0$ with $\mathfrak{g}_\alpha \ne 0$ is a **restricted root**, and $m_\alpha = \dim\mathfrak{g}_\alpha$ is its *multiplicity*. The set of the restricted roots is $\Phi$.
+Let $\mathfrak{a}$ be a maximal abelian subspace of $\mathfrak{p}$. For a linear form $\alpha$ on $\mathfrak{a}$ let $\mathfrak{g}_\alpha$ be the space of the $X \in \mathfrak{g}$ with $[H, X] = \alpha(H)X$ for all $H \in \mathfrak{a}$. A form $\alpha \ne 0$ with $\mathfrak{g}_\alpha \ne 0$ is a **restricted root**, and $m_\alpha = \dim\mathfrak{g}_\alpha$ is its *multiplicity*. The set of the restricted roots is $\Phi$.
 :::
 
 ::: example ex:ncss-roots-sln (The group $SL(n, \mathbb{R})$)
@@ -33,16 +31,14 @@ Here $\mathfrak{a}$ is the space of the diagonal matrices $H = \operatorname{dia
 
 ## The choice of $\mathfrak{a}$ {#sec:ncss-choice}
 
-A symmetric matrix can be diagonalized by a rotation. The proof below finds the rotation by a maximum. The first part of the lemma has an element $Z$ that stays fixed, and this will help us later.
+A symmetric matrix can be diagonalized by a rotation. We find such a rotation by a maximum. The fixed element $Z$ in the lemma will help us later.
 
 ::: lemma lem:ncss-maximum (Moving one space to another)
 Let $\mathfrak{a}$ and $\mathfrak{b}$ be maximal abelian subspaces of $\mathfrak{p}$, and let $Z \in \mathfrak{a} \cap \mathfrak{b}$. There is a $k \in K$ with $\operatorname{Ad}(k)Z = Z$ and $\operatorname{Ad}(k)\mathfrak{b} = \mathfrak{a}$.
 :::
 
 ::: proof
-Let $H \in \mathfrak{a}$ and $B \in \mathfrak{b}$ be regular. The group $L = \{l \in \operatorname{Ad}(K) : lZ = Z\}$ is compact, since $\operatorname{Ad}(K) = K_1$ is. Let $l$ be a point where $l \mapsto \kappa(lB, H)$ has its maximum on $L$, and $Y = lB \in \mathfrak{p}$. For $U \in \mathfrak{k}$ with $[U, Z] = 0$ the derivative of $\kappa(e^{t\operatorname{ad} U}Y, H)$ at $t = 0$ is
-$$ \kappa([U, Y], H) = \kappa(U, [Y, H]) = 0 . $$ {#eq:ncss-critical}
-Now $[Y, H]$ lies in $\mathfrak{k}$. It commutes with $Z$, because $Y$ and $H$ do. So we can take $U = [Y, H]$, and $U = 0$ since $\kappa$ is negative definite on $\mathfrak{k}$. By @lem:ncss-root-spaces $Y \in \mathfrak{a}$. The elements of $\mathfrak{p}$ that commute with $Y$ are those of $l\mathfrak{b}$, so $\mathfrak{a} \subseteq l\mathfrak{b}$. As $\mathfrak{a}$ is maximal, $\mathfrak{a} = l\mathfrak{b}$.
+Let $H \in \mathfrak{a}$ and $B \in \mathfrak{b}$ be regular. The group $L = \{l \in \operatorname{Ad}(K) : lZ = Z\}$ is compact, since $\operatorname{Ad}(K) = K_1$ is. Let $l$ be a point where $l \mapsto \kappa(lB, H)$ has its maximum on $L$, and $Y = lB \in \mathfrak{p}$. For $U \in \mathfrak{k}$ with $[U, Z] = 0$ the derivative of $\kappa(e^{t\operatorname{ad} U}Y, H)$ at $t = 0$ is $\kappa([U, Y], H) = \kappa(U, [Y, H]) = 0$. Now $[Y, H]$ lies in $\mathfrak{k}$. It commutes with $Z$, because $Y$ and $H$ do. So we can take $U = [Y, H]$, and $U = 0$ since $\kappa$ is negative definite on $\mathfrak{k}$. By @lem:ncss-root-spaces $Y \in \mathfrak{a}$. The elements of $\mathfrak{p}$ that commute with $Y$ are those of $l\mathfrak{b}$, so $\mathfrak{a} \subseteq l\mathfrak{b}$. As $\mathfrak{a}$ is maximal, $\mathfrak{a} = l\mathfrak{b}$.
 :::
 
 ::: theorem thm:ncss-a-conjugate (Maximal abelian subspaces are conjugate)
@@ -75,15 +71,9 @@ Let $\mathfrak{a} \ne 0$.
 *Plan:* each restricted root gives a copy of $\mathfrak{sl}(2, \mathbb{R})$. It contains a rotation by $90^\circ$ that acts on $\mathfrak{a}$ as $s_\alpha$. For part 3 we use a torus in a compact group.
 
 ::: proof
-*A copy of $\mathfrak{sl}(2, \mathbb{R})$.* Let $E \in \mathfrak{g}_\alpha$ with $E \ne 0$. The element $[E, \theta E]$ lies in $\mathfrak{g}_0$, and $\theta$ takes it to its negative, so it lies in $\mathfrak{a}$. For $H \in \mathfrak{a}$ we have $[\theta E, H] = \alpha(H)\theta E$, so $\kappa([E, \theta E], H) = \kappa(E, [\theta E, H]) = -\alpha(H)\kappa_\theta(E, E)$. Hence
-$$ [E, \theta E] = -\kappa_\theta(E, E)H_\alpha . $$ {#eq:ncss-bracket}
-Scale $E$ so that $\kappa_\theta(E, E) = 2/(\alpha, \alpha)$, and let $F = -\theta E$ and $h = 2H_\alpha/(\alpha, \alpha)$. Then
-$$ [E, F] = h , \qquad [h, E] = 2E , \qquad [h, F] = -2F . $$ {#eq:ncss-sl2}
-These are the brackets of $\mathfrak{sl}(2, \mathbb{R})$.
+*A copy of $\mathfrak{sl}(2, \mathbb{R})$.* Let $E \in \mathfrak{g}_\alpha$ with $E \ne 0$. The element $[E, \theta E]$ lies in $\mathfrak{g}_0$, and $\theta$ takes it to its negative, so it lies in $\mathfrak{a}$. For $H \in \mathfrak{a}$ we have $[\theta E, H] = \alpha(H)\theta E$, so $\kappa([E, \theta E], H) = \kappa(E, [\theta E, H]) = -\alpha(H)\kappa_\theta(E, E)$. Hence $[E, \theta E] = -\kappa_\theta(E, E)H_\alpha$. Scale $E$ so that $\kappa_\theta(E, E) = 2/(\alpha, \alpha)$, and let $F = -\theta E$ and $h = 2H_\alpha/(\alpha, \alpha)$. Then $[E, F] = h$, $[h, E] = 2E$ and $[h, F] = -2F$. These are the brackets of $\mathfrak{sl}(2, \mathbb{R})$.
 
-*Part 1.* On $\mathfrak{g}_\beta$ the map $\operatorname{ad} h$ is the number $\beta(h) = 2(\beta, \alpha)/(\alpha, \alpha)$. It is an integer by @cor:ssla-integer-eigenvalues, applied to $\mathfrak{g}_{\mathbb{C}}$. For $\beta = c\alpha$ the numbers $2c$ and $2/c$ are integers, so $|2c|$ divides $4$. Let
-$$ k_\alpha = \exp\big(\tfrac\pi2(E - F)\big) = \exp\big(\tfrac\pi2(E + \theta E)\big) \in K . $$ {#eq:ncss-k-alpha}
-If $\alpha(H) = 0$, then $E - F$ commutes with $H$, and $\operatorname{Ad}(k_\alpha)H = H$. The vector $\operatorname{Ad}(k_\alpha)h$ depends only on @eq:ncss-sl2, so we can compute it with matrices. There $k_\alpha$ becomes $J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ and $JhJ^{-1} = -h$ for $h = \operatorname{diag}(1, -1)$. So $\operatorname{Ad}(k_\alpha) = s_\alpha$ on $\mathfrak{a}$. Each $k \in N_K(\mathfrak{a})$ takes $\mathfrak{g}_\beta$ to $\mathfrak{g}_{\beta'}$ with $\beta' = \beta \circ \operatorname{Ad}(k)^{-1}$. For $k = k_\alpha$ this gives $s_\alpha\Phi = \Phi$ and the equal multiplicities.
+*Part 1.* On $\mathfrak{g}_\beta$ the map $\operatorname{ad} h$ is the number $\beta(h) = 2(\beta, \alpha)/(\alpha, \alpha)$. It is an integer by @cor:ssla-integer-eigenvalues, applied to $\mathfrak{g}_{\mathbb{C}}$. For $\beta = c\alpha$ the numbers $2c$ and $2/c$ are integers, so $|2c|$ divides $4$. Let $k_\alpha = \exp(\frac\pi2(E - F)) = \exp(\frac\pi2(E + \theta E)) \in K$. If $\alpha(H) = 0$, then $E - F$ commutes with $H$, and $\operatorname{Ad}(k_\alpha)H = H$. The vector $\operatorname{Ad}(k_\alpha)h$ depends only on these brackets, so we can compute it with matrices. There $k_\alpha$ becomes $J = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ and $JhJ^{-1} = -h$ for $h = \operatorname{diag}(1, -1)$. So $\operatorname{Ad}(k_\alpha) = s_\alpha$ on $\mathfrak{a}$. Each $k \in N_K(\mathfrak{a})$ takes $\mathfrak{g}_\beta$ to $\mathfrak{g}_{\beta'}$ with $\beta' = \beta \circ \operatorname{Ad}(k)^{-1}$. For $k = k_\alpha$ this gives $s_\alpha\Phi = \Phi$ and the equal multiplicities.
 
 *Part 2.* If $\alpha \in \Phi$ is not in $\Phi_0$, then $\frac12\alpha \in \Phi$, and $\frac14\alpha \notin \Phi$ by part 1. So $\frac12\alpha \in \Phi_0$, and it has the same reflection. Hence $\Phi_0$ spans $\mathfrak{a}^*$ and gives the same $W$. By part 1 it is finite, $s_\alpha$ keeps it, and the integers are there. If $\alpha$ and $c\alpha$ are in $\Phi_0$, then $c = \pm1$.
 
@@ -105,19 +95,16 @@ Let $SU(2, 1)$ be the group of the matrices of determinant $1$ that keep the for
 :::
 
 ::: example ex:ncss-lorentz (Lorentz groups)
-Let $SO(1, n)_0$ be the identity component of the group of the form $x_0^2 - x_1^2 - \dots - x_n^2$, with $n \ge 2$ (@ex:gsub-lorentz). Here $\mathfrak{p}$ consists of the matrices $\begin{pmatrix} 0 & v^T \\ v & 0 \end{pmatrix}$ with $v \in \mathbb{R}^n$. Two of them commute only if their vectors are parallel. So the real rank is $1$. Each boost direction is an $\mathfrak{a}$, and the rotations in $K = SO(n)$ act transitively on them. There is one positive restricted root, with the multiplicity $n - 1$. For $SO(1, 3)_0$ the multiplicity is $2$, and the count is $6 = 1 + 1 + 2 \cdot 2$, with the rotations about the boost direction as $\mathfrak{m}$.
+Let $SO(1, n)_0$ be the identity component of the group of the form $x_0^2 - x_1^2 - \dots - x_n^2$, with $n \ge 2$ (@ex:gsub-lorentz). Here $\mathfrak{p}$ consists of the matrices $\begin{pmatrix} 0 & v^T \\ v & 0 \end{pmatrix}$ with $v \in \mathbb{R}^n$. Two of them commute only for parallel vectors, so the real rank is $1$. The rotations in $K = SO(n)$ act transitively on the lines $\mathfrak{a}$. There is one positive restricted root, with the multiplicity $n - 1$. For $SO(1, 3)_0$ the count is $6 = 1 + 1 + 2 \cdot 2$, with the rotations about the boost direction as $\mathfrak{m}$.
 :::
 
 ::: figure fig:ncss-restricted {fig=g12-ncss-restricted width=1.0}
-The restricted roots of $SL(3, \mathbb{R})$, $SU(2, 1)$ and $SU(3, 2)$, each with its multiplicity. One chamber $\mathfrak{a}^+$ is shaded in each picture. In the middle the chamber is a half line.
+The restricted roots of $SL(3, \mathbb{R})$, $SU(2, 1)$ and $SU(3, 2)$, each with its multiplicity. One chamber $\mathfrak{a}^+$ is shaded. In the middle it is a half line.
 :::
 
-From here on we choose a chamber $\mathfrak{a}^+$ in $\mathfrak{a}$ (@fig:ncss-restricted). Let $\Phi^+$ be the set of the roots that are positive on it, and let $\{\alpha_1, \dots, \alpha_\ell\}$ be the base of $\Phi_0$ for this chamber. Then $\overline{\mathfrak{a}^+} = \{H : \alpha_i(H) \ge 0 \text{ for all } i\}$. Let
-$$ \mathfrak{n} = \bigoplus_{\alpha \in \Phi^+} \mathfrak{g}_\alpha , \qquad \rho = \frac12 \sum_{\alpha \in \Phi^+} m_\alpha\alpha . $$ {#eq:ncss-n-rho}
-So $2\rho(H)$ is the trace of $\operatorname{ad} H$ on $\mathfrak{n}$. If $\mathfrak{a} = 0$, then $\Phi$ is empty, $W = 1$, $\mathfrak{n} = 0$ and $\mathfrak{a}^+ = \{0\}$.
+From here on we choose a chamber $\mathfrak{a}^+$ in $\mathfrak{a}$ (@fig:ncss-restricted). Let $\Phi^+$ be the set of the roots that are positive on it, and let $\{\alpha_1, \dots, \alpha_\ell\}$ be the base of $\Phi_0$ for this chamber. Then $\overline{\mathfrak{a}^+} = \{H : \alpha_i(H) \ge 0 \text{ for all } i\}$. Let $\mathfrak{n} = \bigoplus_{\alpha \in \Phi^+} \mathfrak{g}_\alpha$ and $\rho = \frac12\sum_{\alpha \in \Phi^+} m_\alpha\alpha$. So $2\rho(H)$ is the trace of $\operatorname{ad} H$ on $\mathfrak{n}$. If $\mathfrak{a} = 0$, then $\Phi$ is empty, $W = 1$, $\mathfrak{n} = 0$ and $\mathfrak{a}^+ = \{0\}$.
 
 ::: check chk:ncss-restricted
 1. Find $\mathfrak{a}$, $W$ and $\rho$ for $SL(2, \mathbb{R})$ and for $SL(3, \mathbb{R})$.
-2. Compute $\operatorname{Ad}(k_\alpha)$ on $\mathfrak{a}$ for $\alpha = t_1 - t_2$ in $SL(3, \mathbb{R})$.
-3. Is there a Lie algebra of real rank $1$ with $m_\alpha = 5$ and $2\alpha \notin \Phi$?
+2. Is there a Lie algebra of real rank $1$ with $m_\alpha = 5$ and $2\alpha \notin \Phi$?
 :::

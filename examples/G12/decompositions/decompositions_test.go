@@ -222,8 +222,18 @@ func TestConvexity(t *testing.T) {
 			t.Fatalf("%v is outside the hexagon", y)
 		}
 	}
-	t.Logf("first coordinates between %.4f and %.4f", low, high)
-	if low > -1.2 || high < 0.95 {
-		t.Errorf("the points do not come near the corners: %v, %v", low, high)
+	near(t, "low", low, -1.2013, 5e-5)
+	near(t, "high", high, 0.9996, 5e-5)
+}
+
+// Section 11.9: a value of H at which roots coincide.
+func TestCoincidingRoots(t *testing.T) {
+	w := Weights(Boost(2, 3, []float64{1, 2}), SU(2, 3))
+	want := map[float64]int{0: 4}
+	for x, m := range map[float64]int{1: 4, 2: 3, 3: 2, 4: 1} {
+		want[x], want[-x] = m, m
+	}
+	if !maps.Equal(w, want) {
+		t.Errorf("su(3, 2): %v", w)
 	}
 }

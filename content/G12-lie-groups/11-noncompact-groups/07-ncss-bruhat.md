@@ -2,7 +2,7 @@
 title: Parabolic subgroups and the Bruhat decomposition
 ---
 
-An invertible matrix can be brought to triangular form by row and column operations. If we allow only operations that add a row to a higher row and a column to a later column, a permutation is left over. This section finds out what it means.
+We simplify a matrix by operations that add a row to a higher row and a column to a later column. A permutation is left over. This section finds out what it means.
 
 Let $M = Z_K(\mathfrak{a})$ and $B = MAN$. For $SL(n, \mathbb{R})$ the group $M$ consists of the diagonal matrices with entries $\pm1$, and $B$ is the group of all upper triangular matrices of determinant $1$.
 
@@ -61,7 +61,7 @@ A flag is a point $p$ of the projective plane with a line $L$ through it. Let $(
 :::
 
 ::: figure fig:ncss-bruhat {fig=g12-ncss-bruhat width=1.0}
-The six cells of the flags in $\mathbb{R}^3$. The black point and line are $p_0$ and $L_0$. The colored point and line are a flag of the cell, and the number is the dimension.
+The six cells of the flags in $\mathbb{R}^3$. The black point and line are $p_0$ and $L_0$. The colored point and line are a flag of the cell.
 :::
 
 The largest cell belongs to the $w$ that reverses the order. It is open and dense, and it consists of the $g$ whose corners on the lower left all have the largest rank (@exr:ncss-big-cell).

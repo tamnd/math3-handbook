@@ -74,24 +74,25 @@ func dot(v, w []float64) float64 {
 	return s
 }
 
-// Iwasawa returns k, a, n with g = k diag(a) n. The matrix k is orthogonal, the
-// numbers a are positive, and n is upper triangular with ones on the diagonal.
+// Iwasawa returns k, a, n with g = k diag(a) n for a square matrix with positive
+// determinant. The matrix k is a rotation, the numbers a are positive, and n is
+// upper triangular with ones on the diagonal.
 //
 // region iwasawa
 func Iwasawa(g Matrix) (k Matrix, a []float64, n Matrix) {
-	q, n := Transpose(g), Identity(len(g)) // the rows of q are the columns of g
-	a = make([]float64, len(g))
-	for j := range q {
-		a[j] = math.Sqrt(dot(q[j], q[j]))
-		for l := range q[j] {
-			q[j][l] /= a[j]
-		}
-		for m := j + 1; m < len(q); m++ {
-			c := dot(q[j], q[m])
-			n[j][m] = c / a[j]
-			for l := range q[m] {
-				q[m][l] -= c * q[j][l]
+	n, q := Mul(g, Identity(len(g))), Identity(len(g)) // always qg = n
+	for j := range n {
+		for i := j + 1; i < len(n); i++ {
+			if s := math.Hypot(n[j][j], n[i][j]); s > 0 {
+				cos, sin := n[j][j]/s, n[i][j]/s
+				rotate(n[j], n[i], cos, sin)
+				rotate(q[j], q[i], cos, sin)
+				n[i][j] = 0
 			}
+		}
+		a = append(a, n[j][j])
+		for l := range n[j] {
+			n[j][l] /= a[j]
 		}
 	}
 	return Transpose(q), a, n
@@ -127,6 +128,11 @@ func KAK(g Matrix) (k1 Matrix, a []float64, k2 Matrix) {
 // products x, y and z orthogonal.
 func turn(v, w []float64, x, y, z float64) {
 	sin, cos := math.Sincos(0.5 * math.Atan2(2*z, x-y))
+	rotate(v, w, cos, sin)
+}
+
+// rotate replaces v and w by cos v + sin w and cos w - sin v.
+func rotate(v, w []float64, cos, sin float64) {
 	for l := range v {
 		v[l], w[l] = cos*v[l]+sin*w[l], cos*w[l]-sin*v[l]
 	}

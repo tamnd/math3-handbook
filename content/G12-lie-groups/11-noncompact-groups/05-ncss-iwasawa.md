@@ -45,11 +45,11 @@ $$ \begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix} \operatorname{diag}(\sqrt y, 1/\
 The orbits of the three groups are in @fig:ncss-iwasawa.
 
 ::: figure fig:ncss-iwasawa {fig=g12-ncss-iwasawa width=1.0}
-The orbits of $K$, $A$ and $N$ in the upper half-plane. $K$ turns about $i$, and its orbits are circles. $A$ moves along the half lines from $0$, and $N$ along the horizontal lines.
+The orbits of $K$, $A$ and $N$ in the upper half-plane. $K$ turns about $i$. $A$ moves along the half lines from $0$, and $N$ along the horizontal lines.
 :::
 
 ::: pitfall pit:ncss-orders (The order of the factors)
-The inverse of $kan$ is $n^{-1}a^{-1}k^{-1}$, so also $G = NAK$, with other factors. For $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ the diagonal factor is $\operatorname{diag}(2.2361, 0.4472)$ for $kan$ and $\operatorname{diag}(0.7071, 1.4142)$ for $nak$. The second one follows from $g(i) = \frac{3 + i}{2}$ and @eq:ncss-half-plane. This chapter uses $kan$. Books differ here, and the formulas for Haar measure depend on it.
+The inverse of $kan$ is $n^{-1}a^{-1}k^{-1}$, so also $G = NAK$, with other factors. For $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ the diagonal factor is $\operatorname{diag}(2.2361, 0.4472)$ for $kan$ and $\operatorname{diag}(0.7071, 1.4142)$ for $nak$. The second one follows from $g(i) = \frac{3 + i}{2}$ and @eq:ncss-half-plane. This chapter uses $kan$. Books differ here.
 :::
 
 ::: corollary cor:ncss-kak (The decomposition $K\overline{A^+}K$)
@@ -61,19 +61,16 @@ We write $\overline{A^+} = \exp\overline{\mathfrak{a}^+}$. For $SL(n, \mathbb{R}
 ::: proof
 Let $g = k\exp X$ with $X \in \mathfrak{p}$. By @thm:ncss-a-conjugate $X = \operatorname{Ad}(k')H$ with $H \in \mathfrak{a}$. The orbit $WH$ meets $\overline{\mathfrak{a}^+}$ (@prop:wgrp-fundamental-domain). As $W$ is the image of $N_K(\mathfrak{a})$, we can change $k'$ so that $H \in \overline{\mathfrak{a}^+}$. Then $g = kk'\exp(H)k'^{-1}$.
 
-Let $g = k_1\exp(H)k_2$. With $\Theta$ of @thm:ncss-cartan
-$$ \Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H) . $$ {#eq:ncss-square}
-So $g$ determines $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. If $H'$ is another choice, then $H$ and $H'$ are conjugate under $\operatorname{Ad}(K)$, so they lie in one orbit of $W$ (@cor:ncss-orbits). This orbit has only one point in $\overline{\mathfrak{a}^+}$.
+Let $g = k_1\exp(H)k_2$. With $\Theta$ of @thm:ncss-cartan we get $\Theta(g)^{-1}g = k_2^{-1}\exp(2H)k_2 = \exp(2\operatorname{Ad}(k_2^{-1})H)$. So $g$ determines $\operatorname{Ad}(k_2^{-1})H \in \mathfrak{p}$. If $H'$ is another choice, then $H$ and $H'$ are conjugate under $\operatorname{Ad}(K)$, so they lie in one orbit of $W$ (@cor:ncss-orbits). This orbit has only one point in $\overline{\mathfrak{a}^+}$.
 :::
 
 The outer factors are not unique. If $m$ commutes with $\exp H$, then $k_1m$ and $m^{-1}k_2$ do as well. In the hyperbolic disk these are polar coordinates: $k_1$ is the direction and $H$ the distance from the center (@fig:ncss-kak). At the center there is no direction.
 
 ::: figure fig:ncss-kak {fig=g12-ncss-kak width=0.6}
-Polar coordinates in the hyperbolic disk. The point $k\exp(H) \cdot 0$ for $H = \operatorname{diag}(t, -t)$ has the distance $2t$ from the center. The circles belong to $t = 0.25, 0.5, 0.75, \dots$, and the rays to the turns by multiples of $30^\circ$.
+Polar coordinates in the hyperbolic disk. The point $k\exp(H) \cdot 0$ for $H = \operatorname{diag}(t, -t)$ has the distance $2t$ from the center. The circles belong to $t = 0.25, 0.5, 0.75, \dots$.
 :::
 
 ::: check chk:ncss-iwasawa
 1. Which three groups does the theorem give for $SL(n, \mathbb{C})$, and which for a compact group?
 2. Write $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$ as $kan$.
-3. Let $g = k\exp(H)$ with $H \in \mathfrak{a}^+$ and $k \in K$. What are its factors in $KAN$?
 :::

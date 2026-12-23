@@ -2,7 +2,7 @@
 title: The Cartan decomposition
 ---
 
-Now we pass from $\mathfrak{g}$ to the group $G$. We fix a Cartan involution $\theta$ with its spaces $\mathfrak{k}$ and $\mathfrak{p}$. Let $K$ be the connected Lie subgroup of $G$ with the Lie algebra $\mathfrak{k}$ (@thm:lcor-subgroup).
+We fix a Cartan involution $\theta$ with its spaces $\mathfrak{k}$ and $\mathfrak{p}$. Let $K$ be the connected Lie subgroup of $G$ with the Lie algebra $\mathfrak{k}$ (@thm:lcor-subgroup).
 
 ::: theorem thm:ncss-cartan (Cartan decomposition of a group)
 Let $G$ be a connected Lie group whose Lie algebra $\mathfrak{g} \ne 0$ is semisimple.
@@ -17,11 +17,7 @@ The formula $g = k\exp X$, and also the splitting $\mathfrak{g} = \mathfrak{k} \
 *Plan:* the group $\operatorname{Ad}(G)$ consists of matrices, and for them we have @thm:gsub-polar. The center is the kernel of $\operatorname{Ad}$, so we can lift the result.
 
 ::: proof
-*The adjoint group.* Take a basis of $\mathfrak{g}$ that is orthonormal for $\kappa_\theta$. Then $\operatorname{Aut}(\mathfrak{g})$ is the group of the invertible real matrices that satisfy the polynomial equations $\varphi[X, Y] = [\varphi X, \varphi Y]$ for the vectors of the basis. For $\varphi \in \operatorname{Aut}(\mathfrak{g})$
-$$ \kappa_\theta(\varphi X, Y) = -\kappa(X, \varphi^{-1}\theta Y) = \kappa_\theta(X, \theta\varphi^{-1}\theta Y) , $$
-so the transpose is
-$$ \varphi^T = \theta\varphi^{-1}\theta \in \operatorname{Aut}(\mathfrak{g}) . $$ {#eq:ncss-transpose}
-The Lie algebra of $\operatorname{Aut}(\mathfrak{g})$ consists of the derivations, so it is $\operatorname{ad}\mathfrak{g}$ (@thm:kill-derivations-inner). By @lem:ncss-brackets its symmetric elements are $\operatorname{ad}\mathfrak{p}$ and its skew ones $\operatorname{ad}\mathfrak{k}$. Now @thm:gsub-polar gives a diffeomorphism $\widehat K \times \operatorname{ad}\mathfrak{p} \to \operatorname{Aut}(\mathfrak{g})$, $(k, x) \mapsto ke^x$, where $\widehat K$ is the compact group of the orthogonal automorphisms.
+*The adjoint group.* Take a basis of $\mathfrak{g}$ that is orthonormal for $\kappa_\theta$. Then $\operatorname{Aut}(\mathfrak{g})$ is the group of the invertible real matrices that satisfy the polynomial equations $\varphi[X, Y] = [\varphi X, \varphi Y]$ for the vectors of the basis. For $\varphi \in \operatorname{Aut}(\mathfrak{g})$ we have $\kappa_\theta(\varphi X, Y) = -\kappa(X, \varphi^{-1}\theta Y) = \kappa_\theta(X, \theta\varphi^{-1}\theta Y)$, so the transpose $\varphi^T = \theta\varphi^{-1}\theta$ is in $\operatorname{Aut}(\mathfrak{g})$. The Lie algebra of $\operatorname{Aut}(\mathfrak{g})$ consists of the derivations, so it is $\operatorname{ad}\mathfrak{g}$ (@thm:kill-derivations-inner). By @lem:ncss-brackets its symmetric elements are $\operatorname{ad}\mathfrak{p}$ and its skew ones $\operatorname{ad}\mathfrak{k}$. Now @thm:gsub-polar gives a diffeomorphism $\widehat K \times \operatorname{ad}\mathfrak{p} \to \operatorname{Aut}(\mathfrak{g})$, $(k, x) \mapsto ke^x$, where $\widehat K$ is the compact group of the orthogonal automorphisms.
 
 The connected group $\operatorname{Ad}(G)$ has the Lie algebra $\operatorname{ad}\mathfrak{g}$, so it is the identity component of $\operatorname{Aut}(\mathfrak{g})$. Let $K_1$ be the identity component of $\widehat K$. Then $K_1$ is compact and connected, its Lie algebra is $\operatorname{ad}\mathfrak{k}$, and $K_1 \times \operatorname{ad}\mathfrak{p} \to \operatorname{Ad}(G)$ is a diffeomorphism. Also $K_1 = \operatorname{Ad}(G) \cap \widehat K$.
 
@@ -43,7 +39,7 @@ So $G$ is diffeomorphic to $K \times \mathbb{R}^{\dim\mathfrak{p}}$, and all the
 
 ## Compact subgroups {#sec:ncss-compact-subgroups}
 
-For a compact group $C$ of matrices the mean of an inner product gives an inner product that $C$ keeps. This conjugates $C$ into the orthogonal group. But the conjugating matrix need not lie in $G$. We need a mean that stays inside the group.
+A compact group $C$ of matrices keeps the mean of an inner product. This conjugates $C$ into the orthogonal group, but the conjugating matrix need not lie in $G$. We need a mean that stays inside the group.
 
 ::: theorem thm:ncss-maximal-compact (Compact subgroups)
 Let $C$ be a compact subgroup of $G$. There is a $g \in G$ with $g^{-1}Cg \subseteq K$. If $Z(G)$ is finite, then the maximal compact subgroups of $G$ are exactly the groups $gKg^{-1}$.
@@ -52,18 +48,11 @@ Let $C$ be a compact subgroup of $G$. There is a $g \in G$ with $g^{-1}Cg \subse
 *Plan:* the points of $P = \{AA^T : A \in \operatorname{Ad}(G)\}$ correspond to the conjugates of $K$. We find a function on $P$ that $C$ keeps and that has exactly one minimum. Then $C$ fixes this point.
 
 ::: proof
-*The set $P$.* We use matrices in the basis of the last proof. Let $G_1 = \operatorname{Ad}(G)$. By @eq:ncss-transpose $G_1$ contains $A^T$ with each $A$. Each $A \in G_1$ is $e^{\operatorname{ad} Y}k$ with $k \in K_1$ and $Y \in \mathfrak{p}$, because $ke^{\operatorname{ad} X} = e^{\operatorname{ad} kX}k$. So $AA^T = e^{2\operatorname{ad} Y}$ and
-$$ P = \{AA^T : A \in G_1\} = \{e^{\operatorname{ad} Y} : Y \in \mathfrak{p}\} . $$ {#eq:ncss-p-set}
-The set $P$ is closed in the space of the positive definite matrices. For the logarithm is continuous there, and $\operatorname{ad}\mathfrak{p}$ is a closed linear subspace. The group $G_1$ acts on $P$ by $p \mapsto BpB^T$, and this action is transitive. As $\theta Y = -Y$ for $Y \in \mathfrak{p}$,
-$$ \theta p\theta = p^{-1} \quad \text{for } p \in P . $$ {#eq:ncss-p-inverse}
+*The set $P$.* We use matrices in the basis of the last proof. Let $G_1 = \operatorname{Ad}(G)$. The map $A \mapsto A^T = \theta A^{-1}\theta$ keeps the identity component $G_1$. Each $A \in G_1$ is $e^{\operatorname{ad} Y}k$ with $k \in K_1$ and $Y \in \mathfrak{p}$, because $ke^{\operatorname{ad} X} = e^{\operatorname{ad} kX}k$. So $AA^T = e^{2\operatorname{ad} Y}$, and $P = \{e^{\operatorname{ad} Y} : Y \in \mathfrak{p}\}$. The set $P$ is closed in the space of the positive definite matrices. For the logarithm is continuous there, and $\operatorname{ad}\mathfrak{p}$ is a closed linear subspace. The group $G_1$ acts on $P$ by $p \mapsto BpB^T$, and this action is transitive. As $\theta Y = -Y$ for $Y \in \mathfrak{p}$, we have $\theta p\theta = p^{-1}$ for $p \in P$.
 
-*The function.* Let $C_1 = \operatorname{Ad}(C)$, a compact subgroup of $G_1$, with the Haar measure $\mu$ of total mass $1$. The matrix
-$$ S = \int_{C_1} cc^T \, d\mu(c) $$ {#eq:ncss-mean}
-is symmetric and positive definite, and $bSb^T = S$ for $b \in C_1$, by the invariance of $\mu$. Let
-$$ f \colon P \to \mathbb{R} , \qquad f(p) = \operatorname{tr}(Sp^{-1}) . $$ {#eq:ncss-f}
-For $c \in C_1$ we get $f(cpc^T) = \operatorname{tr}(c^{-1}S(c^{-1})^Tp^{-1}) = f(p)$.
+*The function.* Let $C_1 = \operatorname{Ad}(C)$, a compact subgroup of $G_1$, with the Haar measure $\mu$ of total mass $1$. The matrix $S = \int_{C_1} cc^T \, d\mu(c)$ is symmetric and positive definite, and $bSb^T = S$ for $b \in C_1$, by the invariance of $\mu$. Let $f(p) = \operatorname{tr}(Sp^{-1})$ for $p \in P$. For $c \in C_1$ we get $f(cpc^T) = \operatorname{tr}(c^{-1}S(c^{-1})^Tp^{-1}) = f(p)$.
 
-*A minimum exists.* Let $s > 0$ be the smallest eigenvalue of $S$. Then $f(p) \ge s\operatorname{tr}(p^{-1})$. If $f(p) \le r$, then the eigenvalues of $p^{-1}$ are at most $r/s$. By @eq:ncss-p-inverse $p$ has the same eigenvalues as $p^{-1}$. So the eigenvalues of $p$ lie in $[s/r, r/s]$. The set $\{f \le r\}$ is closed and bounded, and it stays away from the singular matrices. So it is compact, and $f$ has a minimum.
+*A minimum exists.* Let $s > 0$ be the smallest eigenvalue of $S$. Then $f(p) \ge s\operatorname{tr}(p^{-1})$. If $f(p) \le r$, then the eigenvalues of $p^{-1}$ are at most $r/s$. As $\theta p\theta = p^{-1}$, the matrix $p$ has the same eigenvalues. So the eigenvalues of $p$ lie in $[s/r, r/s]$. The set $\{f \le r\}$ is closed and bounded, and it stays away from the singular matrices. So it is compact, and $f$ has a minimum.
 
 *There is only one.* Let $p = AA^T$ and $q \ne p$ be points of $P$. The point $A^{-1}q(A^{-1})^T$ of $P$ is $e^{\operatorname{ad} Y}$ with $Y \in \mathfrak{p}$ and $Y \ne 0$. The curve $p_t = Ae^{t\operatorname{ad} Y}A^T$ lies in $P$ and leads from $p$ to $q$. Let $S' = A^{-1}S(A^{-1})^T$, which is positive definite. Take an orthonormal basis of eigenvectors of the symmetric map $\operatorname{ad} Y$, with the eigenvalues $y_j$. Then
 $$ f(p_t) = \operatorname{tr}(S'e^{-t\operatorname{ad} Y}) = \sum_j S'_{jj}e^{-ty_j} , \qquad S'_{jj} > 0 . $$ {#eq:ncss-convex}
@@ -75,13 +64,13 @@ The second derivative $\sum_j S'_{jj}y_j^2e^{-ty_j}$ is positive, because $\oper
 :::
 
 ::: figure fig:ncss-convex {fig=g12-ncss-convex width=0.66}
-The function $p \mapsto \operatorname{tr}(Sp^{-1})$ on the positive matrices of determinant $1$ for a group of order $3$ in $SL(2, \mathbb{R})$, drawn on a disk. The dots are the matrices $cc^T$ for the three elements $c$. The curves are level sets, and the cross marks the only minimum.
+The function $p \mapsto \operatorname{tr}(Sp^{-1})$ on the positive matrices of determinant $1$ for a group of order $3$ in $SL(2, \mathbb{R})$, drawn on a disk. The dots are the matrices $cc^T$. The curves are level sets, and the cross marks the minimum.
 :::
 
-For a finite group @fig:ncss-convex shows the function (@exr:ncss-order-three). If the center is infinite, the theorem still holds. In $\widetilde{SL}(2, \mathbb{R})$ it says that a compact subgroup is conjugate to a compact subgroup of $\mathbb{R}$. So it is trivial.
+For a finite group @fig:ncss-convex shows the function (@exr:ncss-order-three). In $\widetilde{SL}(2, \mathbb{R})$ it says that a compact subgroup is conjugate to a compact subgroup of $\mathbb{R}$. So it is trivial.
 
 ::: remark rem:ncss-stay-in-p (Why the function lives on $P$)
-On the space of all positive definite $m \times m$ matrices of determinant $1$ the function $\operatorname{tr}(Sp^{-1})$ has the minimum $S/(\det S)^{1/m}$. This matrix can lie outside $P$, and then it tells us nothing about $G$. The curves $p_t$ in the proof are the reason why the smaller set $P$ is good enough. Section 11.10 explains that they are geodesics.
+On the space of all positive definite $m \times m$ matrices of determinant $1$ the function $\operatorname{tr}(Sp^{-1})$ has the minimum $S/(\det S)^{1/m}$. This matrix can lie outside $P$, and then it tells us nothing about $G$.
 :::
 
 ::: check chk:ncss-cartan

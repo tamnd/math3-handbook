@@ -2,7 +2,7 @@
 title: Cartan involutions
 ---
 
-A real matrix is the sum of a skew part and a symmetric part. The map $\theta X = -X^T$ is $1$ on the first part and $-1$ on the second one, and it is an automorphism of $\mathfrak{sl}(n, \mathbb{R})$. We look for such a map on each semisimple algebra $\mathfrak{g}$, also if there are no matrices. The Killing form says what "symmetric" means.
+A real matrix is the sum of a skew part and a symmetric part. The map $\theta X = -X^T$ is $1$ on the first part and $-1$ on the second one, and it is an automorphism of $\mathfrak{sl}(n, \mathbb{R})$. We look for such a map on each semisimple algebra $\mathfrak{g}$. The Killing form says what "symmetric" means.
 
 ::: definition def:ncss-cartan-involution (Cartan involution)
 A **Cartan involution** of $\mathfrak{g}$ is an automorphism $\theta$ with $\theta^2 = 1$ for which the symmetric form
@@ -38,9 +38,7 @@ Let $\mathfrak{g} \ne 0$ be a real Lie algebra of complex $n \times n$ matrices 
 :::
 
 ::: proof
-The map $\theta$ is an automorphism of $\mathfrak{g}$, since $-[X, Y]^* = [X^*, Y^*]$. On $\mathfrak{g}$ use the inner product $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Then
-$$ \langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle , $$
-so $\operatorname{ad} X^*$ is the transpose of $\operatorname{ad} X$. Hence $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ is the sum of the squares of the entries of $\operatorname{ad} X$ in an orthonormal basis. It is positive unless $X$ is in the center $0$. So $\kappa$ is not degenerate, $\mathfrak{g}$ is semisimple (@thm:kill-cartan-semisimple), and $\kappa_\theta$ is positive definite.
+The map $\theta$ is an automorphism of $\mathfrak{g}$, since $-[X, Y]^* = [X^*, Y^*]$. On $\mathfrak{g}$ use the inner product $\langle X, Y \rangle = \operatorname{Re}\operatorname{tr}(XY^*)$. Then $\langle [X, Y], Z \rangle = \operatorname{Re}\operatorname{tr}(XYZ^* - YXZ^*) = \langle Y, [X^*, Z] \rangle$, so $\operatorname{ad} X^*$ is the transpose of $\operatorname{ad} X$. Hence $-\kappa(X, \theta X) = \operatorname{tr}(\operatorname{ad} X\,(\operatorname{ad} X)^T)$ is the sum of the squares of the entries of $\operatorname{ad} X$ in an orthonormal basis. It is positive unless $X$ is in the center $0$. So $\kappa$ is not degenerate, $\mathfrak{g}$ is semisimple (@thm:kill-cartan-semisimple), and $\kappa_\theta$ is positive definite.
 :::
 
 ::: example ex:ncss-involutions (Two involutions)
@@ -56,7 +54,7 @@ The algebra $\mathfrak{sl}(2, \mathbb{R})$ in the coordinates of @eq:ncss-kappa-
 
 ## Existence {#sec:ncss-existence}
 
-The algebra $\mathfrak{g}$ has no matrices at first. But its complexification has a compact real form by Chapter 10. We turn this form until it fits $\mathfrak{g}$.
+The complexification of $\mathfrak{g}$ has a compact real form by Chapter 10. We turn this form until it fits $\mathfrak{g}$.
 
 ::: theorem thm:ncss-exists (Cartan involutions exist)
 Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
@@ -65,24 +63,15 @@ Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
 *Plan:* $\mathfrak{g}$ and the compact form give two conjugations $\sigma$ and $\tau$ of $\mathfrak{g}_{\mathbb{C}}$. If they commute, $\tau$ keeps $\mathfrak{g}$ and is the involution. If not, their product $N = \sigma\tau$ is not its own inverse. It is self-adjoint, and a root of $N^2$ repairs $\tau$.
 
 ::: proof
-*The two conjugations.* Let $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. Its Killing form is the complex bilinear extension of $\kappa$, and we write $\kappa$ for it. It is not degenerate, so $\mathfrak{l}$ is semisimple. Let $\sigma(X + iY) = X - iY$ for $X, Y \in \mathfrak{g}$. By Chapter 10 there is a real subalgebra $\mathfrak{u}$ with $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ on which $\kappa$ is negative definite. Let $\tau(U + iV) = U - iV$ for $U, V \in \mathfrak{u}$. Both maps are antilinear, keep brackets and have the square $1$. If $\omega$ is one of them, then $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, so $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. The form
-$$ \langle x, y \rangle = -\kappa(x, \tau y) $$
-is Hermitian, and $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. So it is positive definite.
+*The two conjugations.* Let $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. Its Killing form is the complex bilinear extension of $\kappa$, and we write $\kappa$ for it. It is not degenerate, so $\mathfrak{l}$ is semisimple. Let $\sigma(X + iY) = X - iY$ for $X, Y \in \mathfrak{g}$. By Chapter 10 there is a real subalgebra $\mathfrak{u}$ with $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ on which $\kappa$ is negative definite. Let $\tau(U + iV) = U - iV$ for $U, V \in \mathfrak{u}$. Both maps are antilinear, keep brackets and have the square $1$. If $\omega$ is one of them, then $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, so $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. The form $\langle x, y \rangle = -\kappa(x, \tau y)$ is Hermitian, and $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. So it is positive definite.
 
-*The operator $N$.* The map $N = \sigma\tau$ is a complex linear automorphism of $\mathfrak{l}$, and $N^{-1} = \tau\sigma$. It is self-adjoint:
-$$ \langle Nx, y \rangle = -\kappa(Nx, \tau y) = -\kappa(x, \tau\sigma\tau y) = \langle x, Ny \rangle . $$
-So there is a basis $x_1, \dots, x_m$ of $\mathfrak{l}$ with $Nx_i = \lambda_ix_i$ and real $\lambda_i \ne 0$. For $t \in \mathbb{R}$ let $P^t$ be the linear map with
-$$ P^tx_i = |\lambda_i|^{2t}x_i . $$ {#eq:ncss-powers}
-Then $P^sP^t = P^{s + t}$, $P^1 = N^2$, and $P^t$ commutes with $N$.
+*The operator $N$.* The map $N = \sigma\tau$ is a complex linear automorphism of $\mathfrak{l}$, and $N^{-1} = \tau\sigma$. It is self-adjoint: $\langle Nx, y \rangle = -\kappa(Nx, \tau y) = -\kappa(x, \tau\sigma\tau y) = \langle x, Ny \rangle$. So there is a basis $x_1, \dots, x_m$ of $\mathfrak{l}$ with $Nx_i = \lambda_ix_i$ and real $\lambda_i \ne 0$. For $t \in \mathbb{R}$ let $P^t$ be the linear map with $P^tx_i = |\lambda_i|^{2t}x_i$. Then $P^sP^t = P^{s + t}$, $P^1 = N^2$, and $P^t$ commutes with $N$.
 
 *$P^t$ is an automorphism.* Let $[x_i, x_j] = \sum_k c_{ijk}x_k$. Apply $N$: if $c_{ijk} \ne 0$, then $\lambda_i\lambda_j = \lambda_k$. So $|\lambda_i|^{2t}|\lambda_j|^{2t} = |\lambda_k|^{2t}$, and $P^t[x_i, x_j] = [P^tx_i, P^tx_j]$.
 
-*Conjugation by $\sigma$ and $\tau$.* We have $\tau N\tau = \tau\sigma = N^{-1}$ and $\sigma N\sigma = \tau\sigma = N^{-1}$. So $\tau$ and $\sigma$ take the eigenspace of $N^2$ for the number $\mu > 0$ to the one for $\mu^{-1}$. Hence
-$$ \tau P^t\tau = P^{-t} , \qquad \sigma P^t\sigma = P^{-t} . $$ {#eq:ncss-flip}
+*Conjugation by $\sigma$ and $\tau$.* We have $\tau N\tau = \tau\sigma = N^{-1}$ and $\sigma N\sigma = \tau\sigma = N^{-1}$. So $\tau$ and $\sigma$ take the eigenspace of $N^2$ for the number $\mu > 0$ to the one for $\mu^{-1}$. Hence $\tau P^t\tau = P^{-t}$ and $\sigma P^t\sigma = P^{-t}$.
 
-*The repaired conjugation.* Let $\tau' = P^{1/4}\tau P^{-1/4}$. This is the conjugation for the compact real form $P^{1/4}\mathfrak{u}$. By @eq:ncss-flip $\tau' = P^{1/2}\tau$. Therefore
-$$ \sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N , \qquad \tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1} . $$
-The two are equal, because $N^2 = P$. So $\tau'$ commutes with $\sigma$ and keeps $\mathfrak{g} = \{x : \sigma x = x\}$. Let $\theta$ be the restriction of $\tau'$ to $\mathfrak{g}$, an automorphism with $\theta^2 = 1$. For $X \ne 0$ in $\mathfrak{g}$ let $y = P^{-1/4}X$. Then $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
+*The repaired conjugation.* Let $\tau' = P^{1/4}\tau P^{-1/4}$. This is the conjugation for the compact real form $P^{1/4}\mathfrak{u}$. As $\tau P^{-1/4} = P^{1/4}\tau$, we get $\tau' = P^{1/2}\tau$. Therefore $\sigma\tau' = \sigma P^{1/2}\tau = P^{-1/2}N$ and $\tau'\sigma = P^{1/2}\tau\sigma = P^{1/2}N^{-1}$. The two are equal, because $N^2 = P$. So $\tau'$ commutes with $\sigma$ and keeps $\mathfrak{g} = \{x : \sigma x = x\}$. Let $\theta$ be the restriction of $\tau'$ to $\mathfrak{g}$, an automorphism with $\theta^2 = 1$. For $X \ne 0$ in $\mathfrak{g}$ let $y = P^{-1/4}X$. Then $-\kappa(X, \theta X) = -\kappa(P^{1/4}y, P^{1/4}\tau y) = \langle y, y \rangle > 0$.
 :::
 
 ## Uniqueness {#sec:ncss-uniqueness}
@@ -94,14 +83,14 @@ Let $\theta$ and $\theta'$ be Cartan involutions of $\mathfrak{g}$. There is an 
 :::
 
 ::: proof
-*The operator.* Let $N = \theta'\theta$, so $N^{-1} = \theta\theta'$. As above, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. So $N$ has a basis of eigenvectors in $\mathfrak{g}$, and @eq:ncss-powers defines automorphisms $P^t$ of $\mathfrak{g}$ with $P^1 = N^2$. The derivative $D$ of $P^t$ at $t = 0$ is a derivation, so $D = \operatorname{ad} Z$ with $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), and $P^t = e^{t\operatorname{ad} Z}$. Let $X = \frac14Z$ and $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
+*The operator.* Let $N = \theta'\theta$, so $N^{-1} = \theta\theta'$. As above, $\kappa_\theta(NY, Z) = -\kappa(Y, \theta\theta'\theta Z) = \kappa_\theta(Y, NZ)$. So $N$ has a basis of eigenvectors in $\mathfrak{g}$, and as above we get automorphisms $P^t$ of $\mathfrak{g}$ with $P^1 = N^2$. The derivative $D$ of $P^t$ at $t = 0$ is a derivation, so $D = \operatorname{ad} Z$ with $Z \in \mathfrak{g}$ (@thm:kill-derivations-inner), and $P^t = e^{t\operatorname{ad} Z}$. Let $X = \frac14Z$ and $\varphi = P^{1/4} = e^{\operatorname{ad} X}$.
 
 *Commuting involutions.* Both $\theta$ and $\theta'$ conjugate $N$ to $N^{-1}$, and so $P^t$ to $P^{-t}$. Hence $\theta'' = \varphi\theta\varphi^{-1} = P^{1/2}\theta$. Now $\theta'\theta'' = P^{-1/2}N$ and $\theta''\theta' = P^{1/2}N^{-1}$ are equal. So $\theta''$ and $\theta'$ commute, and both are Cartan involutions.
 
 *They are equal.* If not, there is a vector $Y \ne 0$ on which one of them is $1$ and the other one is $-1$. The first says that $\kappa(Y, Y) < 0$, and the second says that $\kappa(Y, Y) > 0$. This is a contradiction, so $\theta' = \theta''$.
 :::
 
-So the numbers $\dim\mathfrak{k}$ and $\dim\mathfrak{p}$ depend only on $\mathfrak{g}$, and by @lem:ncss-brackets they are the signature of $\kappa$. The theorem holds also for complex algebras, if we regard them as real ones.
+So the numbers $\dim\mathfrak{k}$ and $\dim\mathfrak{p}$ depend only on $\mathfrak{g}$, and by @lem:ncss-brackets they are the signature of $\kappa$.
 
 ::: corollary cor:ncss-compact-forms (Compact real forms are conjugate)
 Let $\mathfrak{u}_1$ and $\mathfrak{u}_2$ be compact real forms of a complex semisimple Lie algebra $\mathfrak{l} \ne 0$. There is an $x \in \mathfrak{l}$ with $e^{\operatorname{ad} x}\mathfrak{u}_1 = \mathfrak{u}_2$.
@@ -114,5 +103,4 @@ Let $\mathfrak{l}_{\mathbb{R}}$ be $\mathfrak{l}$ as a real Lie algebra. The tra
 ::: check chk:ncss-involution
 1. Find $\mathfrak{k}$ and $\mathfrak{p}$ for $\mathfrak{su}(2) \oplus \mathfrak{sl}(2, \mathbb{R})$.
 2. Show that $X \mapsto DXD$ with $D = \operatorname{diag}(1, -1)$ is an involution of $\mathfrak{sl}(2, \mathbb{R})$ but not a Cartan involution.
-3. In the proof of @thm:ncss-exists, what is $P$ if $\sigma$ and $\tau$ commute?
 :::

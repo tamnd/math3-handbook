@@ -2,7 +2,7 @@
 title: "Noncompact semisimple groups: the Cartan and Iwasawa decompositions"
 ---
 
-The matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ takes the unit circle to a long thin ellipse. One stretch along the axes of the ellipse does this. We can also shear, stretch along the coordinate axes and turn (@fig:ncss-opening). Which groups of matrices have factorizations like these, and what do the factors say about the group?
+The matrix $\begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$ takes the unit circle to an ellipse. One stretch along the axes of the ellipse does this. We can also shear, stretch along the coordinate axes and turn (@fig:ncss-opening). Which groups of matrices have factorizations like these, and what do the factors say about the group?
 
 ::: figure fig:ncss-opening {fig=g12-ncss-opening width=1.0}
 The image of the unit circle under $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, in three ways. Top: one stretch along the axes of the ellipse. Middle: turn, stretch along the coordinate axes, turn back. Bottom: shear, stretch, turn. The dots show where two points of the circle go.
@@ -10,7 +10,7 @@ The image of the unit circle under $g = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmat
 
 A compact group has a maximal torus, and all its elements are conjugate into it. In a group like $SL(n, \mathbb{R})$ this fails. The new idea is to compare the group with a largest compact subgroup $K$. We prove that $G$ is $K$ times a Euclidean space, and that this space is swept out by an abelian group $A$ of stretches. The roots of Chapter 8 come back as eigenvalues of these stretches.
 
-Section 11.1 factors one matrix in three ways. Section 11.2 finds an involution of the Lie algebra that plays the role of $X \mapsto -X^T$. Section 11.3 proves the Cartan decomposition of $G$ and finds the maximal compact subgroups. Section 11.4 has the restricted roots. Section 11.5 proves the Iwasawa decomposition, and Section 11.6 computes Haar measure in the factors. Section 11.7 decomposes $SL(n)$ into cells. Section 11.8 lists the classical groups, and Section 11.9 has the algorithms. Section 11.10 is an outlook on symmetric spaces.
+Section 11.1 factors one matrix. Sections 11.2 and 11.3 construct $K$, and Section 11.4 has the restricted roots. Section 11.5 proves the Iwasawa decomposition, and Section 11.6 computes Haar measure in the factors. Section 11.7 decomposes $SL(n)$ into cells. Section 11.8 lists the classical groups, and Section 11.9 has the algorithms. Section 11.10 is an outlook on symmetric spaces.
 
 ## Goals
 
