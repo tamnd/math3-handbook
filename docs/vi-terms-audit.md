@@ -4515,7 +4515,7 @@ Terms that the plan homes, by chapter:
 | 6 | reduced boundary; essential boundary; De Giorgi's structure theorem; Gauss-Green formula | biên rút gọn; biên cốt yếu; định lý cấu trúc De Giorgi; công thức Gauss-Green |
 | 7 | sharp isoperimetric inequality; Knothe map; Wulff shape | bất đẳng thức đẳng chu với hằng số tốt nhất; ánh xạ Knothe; hình Wulff |
 | 7 | Brunn-Minkowski inequality; Prékopa-Leindler inequality; Pólya-Szegő inequality | bất đẳng thức Brunn-Minkowski; bất đẳng thức Prékopa-Leindler; bất đẳng thức Pólya-Szegő |
-| 7 | symmetric decreasing rearrangement | sắp xếp lại giảm đối xứng |
+| 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
 | 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
 | 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
 | 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
