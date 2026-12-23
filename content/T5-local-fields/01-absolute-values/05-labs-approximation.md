@@ -13,7 +13,7 @@ Since $73 \equiv 1 \pmod{72}$, also $73^2 = 5329 \equiv 1 \pmod{72}$. So if $m \
 :::
 
 ::: figure fig:labs-approximation {fig=t5-labs-approximation width=0.95}
-The three conditions for $x = \frac{2657}{5329}$. Top: the classes modulo $8$, with the class of $1$ filled. Middle: the classes modulo $9$, with the class of $2$ filled. Bottom: the real interval from $0.49$ to $0.51$ with the fractions $\frac{m}{5329}$, $m \equiv 65 \pmod{72}$. The number $x$ is the filled point.
+The three conditions for $x = \frac{2657}{5329}$. Top: the classes modulo $8$, with the class of $1$ filled. Middle: the classes modulo $9$, with the class of $2$ filled. Bottom: the real line from $0.47$ to $0.53$ with the fractions $\frac{m}{5329}$, $m \equiv 65 \pmod{72}$. The interval of the third condition is thick, and the number $x$ is the only fraction in it.
 :::
 
 The same is possible for every field, for each finite set of different places, and for every accuracy.

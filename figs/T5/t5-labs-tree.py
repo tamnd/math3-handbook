@@ -40,17 +40,17 @@ def plot(c):
                 p, q = pos[k][a], pos[k + 1][b]
                 on = a == X[k] and b == X[k + 1]
                 c.segment(p, q, color="accent" if on else "muted", width=2.0 if on else 0.6)
-                if k < 2 or a == X[2]:
+                if k < 2 or on:
                     m = 0.55 if k < 2 else 0.6
-                    side = ("left", "right", "right")[d]
+                    side = ("above left", "right", "above right")[d] if k == 0 else ("left", "right", "right")[d]
                     c.label((p[0] + m * (q[0] - p[0]), p[1] + m * (q[1] - p[1])), str(d), pos=side, size="scriptsize",
-                            color="accent" if on else "muted", gap=(5 if k == 0 and d != 1 else 2.5))
+                            color="accent" if on else "muted", gap=5 if on else 2.5)
     for k in range(4):
         for a in order(k):
             on = a == X[k]
             c.point(pos[k][a], color="accent" if on else "ink", r=2.2 if on else (1.6 if k < 3 else 1.1))
         name = ("1", r"\tfrac13", r"\tfrac19", r"\tfrac{1}{27}")[k]
         c.text((-4.5, ys[k]), f"radius ${name}$", pos="right", size="footnotesize", color="muted", gap=0)
-    c.label(pos[1][1], "1", pos="below left", size="scriptsize", color="accent", gap=2)
+    c.label(pos[1][1], "1", pos="right", size="scriptsize", color="accent", gap=5)
     c.label(pos[2][7], "7", pos="right", size="scriptsize", color="accent", gap=4)
     c.label(pos[3][7], "7", pos="below", size="scriptsize", color="accent", gap=3)

@@ -49,7 +49,7 @@ Let $K$ be a nonarchimedean valued field.
 
 The words "open" and "closed" in the names say which inequality we take. In the topology both kinds are open and closed, so a disc has no boundary. The gaps in @fig:labs-discs are real, by part 4.
 
-::: figure fig:labs-discs {fig=t5-labs-discs width=0.8}
+::: figure fig:labs-discs {fig=t5-labs-discs width=0.6}
 The discs in $\mathbb{Z}_3$ of radius $1$, $\frac13$, $\frac19$ and $\frac{1}{27}$. Each disc contains three discs of the next radius. The $27$ smallest ones are drawn as dots, and the numbers name the classes modulo $9$. Two discs are nested or disjoint.
 :::
 
@@ -74,7 +74,7 @@ We take the discs of $\mathbb{Z}_3$ with the radii $1, \frac13, \frac19, \dots$.
 A number $x \in \mathbb{Z}_3$ belongs to one disc of each radius. These discs form a path that goes down from the top, and $x$ is the only common point of all of them. The digits of $x$ say which of the three branches the path takes. So the points of $\mathbb{Z}_3$ are the infinite paths.
 
 ::: figure fig:labs-tree {fig=t5-labs-tree width=0.95}
-The discs of $\mathbb{Z}_3$ down to radius $\frac{1}{27}$. The label on each branch is a digit. The thick path belongs to $x = \frac14$, and it passes through the classes of $1$ modulo $3$, of $7$ modulo $9$ and of $7$ modulo $27$.
+The discs of $\mathbb{Z}_3$ down to radius $\frac{1}{27}$. The labels on the branches are digits, and at the last step only the digit of the thick path is written. The path belongs to $x = \frac14$, and it passes through the classes of $1$ modulo $3$, of $7$ modulo $9$ and of $7$ modulo $27$.
 :::
 
 ::: example ex:labs-path (The path of $\frac14$)
