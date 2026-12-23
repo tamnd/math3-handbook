@@ -28,7 +28,7 @@ Suppose that $G$ is not finitely generated. Since $G$ is countable, it is the un
 Among all such subtrees choose $T'$ with the least number of orbits of edges. If there is no edge, then $T'$ is one vertex, and $G$ fixes it. Otherwise choose an edge $e$ of $T'$, and shrink all edges outside the orbit $Ge$. By condition 2 the new quotient graph is not a loop, so $G = A *_C B$, where $A$ and $B$ are the stabilizers of the ends of $e$ in the new tree. By condition 3, $G = B$ or $G = A$. So $G$ keeps one of the components that were shrunk. It is a subtree with fewer orbits of edges, which contradicts the choice of $T'$.
 :::
 
-For example, the group of Grigorchuk (@thm:grow-grigorchuk) has property FA. It is finitely generated and each element has finite order, but in an amalgam as in condition 3 a product $ab$ with $a \in A \setminus C$ and $b \in B \setminus C$ has infinite order. By @thm:bsth-stallings a countable group with property FA has at most one end.
+For example, a finitely generated group in which each element has finite order has property FA. For in an amalgam as in condition 3 a product $ab$ with $a \in A \setminus C$ and $b \in B \setminus C$ has infinite order. Chapter 3 has an infinite group of this kind. By @thm:bsth-stallings a countable group with property FA has at most one end.
 
 ## One element and several
 

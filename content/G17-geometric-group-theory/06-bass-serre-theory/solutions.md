@@ -153,3 +153,33 @@ So $u_n \mapsto v_n$ defines an isomorphism $\varphi$ between the two subgroups.
 *$y$ and $t$ generate $G$.* Let $K = \langle y, t \rangle$. For $n = 0$ we get $x = tyt^{-1} \in K$. So all $u_n$ lie in $K$, and all $v_n = tu_nt^{-1}$ too. So $c_n = v_n \cdot (y^nxy^{-n})^{-1} \in K$ for each $n \geq 1$. So $K$ contains $C$, $x$, $y$ and $t$, and $K = G$.
 :::
 
+::: solution exr:bsth-random-matrices
+The function `Factor` in `examples/G17/trees` is @alg:bsth-sl2, and the test `TestLengths` does this exercise. For each matrix it chooses two random numbers from $1$ to $10^6$ without a common divisor as the first column. The extended Euclidean algorithm gives a second column with determinant $1$. Then the test writes the matrix as a word and multiplies the word again. All $200$ products are correct.
+
+The shortest word has $64$ letters, the one in the middle of the sorted list has $114$, and the longest has $2131$. The matrices $R$ and $L$ have two letters each. So the length is about twice the sum of the quotients in the Euclidean algorithm for the first column. One large quotient is enough for a long word, as in $R^q$, which has $2q$ letters.
+:::
+
+::: solution exr:bsth-lean-orders
+The matrices are elements of `SpecialLinearGroup (Fin 2) ℤ`, and equations between them can be decided by computing.
+
+```lean
+import Mathlib
+open Matrix
+
+def S : SpecialLinearGroup (Fin 2) ℤ := ⟨!![0, -1; 1, 0], by decide⟩
+def U : SpecialLinearGroup (Fin 2) ℤ := ⟨!![0, -1; 1, 1], by decide⟩
+
+theorem S_sq : S ^ 2 = -1 := by decide
+theorem U_cube : U ^ 3 = -1 := by decide
+
+theorem orderOf_S : orderOf S = 4 := by
+  refine orderOf_eq_prime_pow (p := 2) (n := 1) ?_ ?_ <;> decide
+
+theorem orderOf_U : orderOf U = 6 := by
+  rw [orderOf_eq_iff (by norm_num)]
+  refine ⟨by decide, fun m hm hm0 => ?_⟩
+  interval_cases m <;> decide
+```
+
+For $S$ the lemma needs $S^2 \neq 1$ and $S^4 = 1$, since $4$ is a power of the prime $2$. For $U$ we check $U^6 = 1$ and $U^m \neq 1$ for $0 < m < 6$.
+:::
