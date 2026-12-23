@@ -14285,6 +14285,10 @@ symbols:
   - latex: 'H_L'
     meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
     volume: N12
+  # N12 Spectral Theory, Chapter 8
+  - latex: 'L^2 + L^\infty_\varepsilon'
+    meaning: the potentials V that for every epsilon > 0 are an L^2 function plus a function bounded by epsilon
+    volume: N12
   # N16 Ergodic Theory, Chapter 5
   - latex: 'R_a'
     meaning: 'the rotation of a compact group by its element a, as R_a(x) = ax'
