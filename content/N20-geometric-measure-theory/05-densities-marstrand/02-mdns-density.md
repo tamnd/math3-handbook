@@ -42,7 +42,7 @@ The first map of $C$ sends $\frac34$ to $\frac14$, and the reflection $x \mapsto
 
 For $\frac14 \le r \le \frac{5}{12}$ the ball contains the left half of $C$ and no other mass, so $q = \frac12 (2r)^{-s}$. This is largest at $r = \frac14$, with the value $\frac12 \cdot 2^s = 2^{s-1} = 0.7743$.
 
-For $\frac{5}{36} \le r \le \frac14$ put $t = \frac14 - r$, so that $0 \le t \le \frac19$. The ball reaches beyond $\frac13$ on the right, and on the left it misses the mass $F(t)$. So $q = (\frac12 - F(t))(2r)^{-s}$ with $2r = \frac12 (1 - 4t)$.
+For $\frac{5}{36} \le r \le \frac14$ put $t = \frac14 - r$, so that $0 \le t \le \frac19$. The ball reaches beyond $\frac13$ on the right, and on the left it misses the mass $F(t)$ of $[0, t]$. So $q = (\frac12 - F(t))(2r)^{-s}$ with $2r = \frac12 (1 - 4t)$.
 
 *Above.* We show $\frac12 - F(t) \le 2^{s-1} (2r)^s = \frac12 (1 - 4t)^s$. By @eq:mdns-extremes we have $F(t) \ge 2^{-s} t^s$. The function $2^{-s} t^s$ is concave and $\frac12 (1 - (1 - 4t)^s)$ is convex on $[0, \frac19]$. They agree at $t = 0$, and at $t = \frac19$ the first is $\frac14 \cdot 2^{-s} = 0.1614$ and the second is $\frac12 (1 - (\frac59)^s) = 0.1549$. So the first is at least the second on the interval.
 
