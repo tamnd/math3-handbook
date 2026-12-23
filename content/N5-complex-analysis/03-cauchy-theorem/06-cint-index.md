@@ -22,7 +22,7 @@ where $w$ is the winding number of @def:winding-number, and the index is an inte
 
 ## Three properties
 
-::: theorem thm:cint-index-integer (Properties of the index)
+::: theorem thm:cint-index-integer (Properties of the index) {lean="none: Mathlib has no winding number of a closed curve in the plane"}
 Let $\gamma$ be a closed piecewise smooth curve.
 
 1. For each $a \notin \gamma^*$, the index $n(\gamma, a)$ is an integer.

@@ -1,7 +1,7 @@
 ---
 title: Định lý phân tích Hadamard
 source: content/N5-complex-analysis/11-entire/07-ent-hadamard.md
-source_hash: "c5d8bf97"
+source_hash: "6bd61e50"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Theo @thm:ent-weierstrass với mọi $p_n = p$, tích chính tắc hội tụ v
 
 ## Định lý
 
-::: theorem thm:ent-hadamard (Định lý phân tích Hadamard)
+::: theorem thm:ent-hadamard (Định lý phân tích Hadamard) {lean="none: the factorization theorem of Hadamard is not in Mathlib; the proof is long"}
 Cho $f$ là hàm nguyên có cấp hữu hạn $\rho$, có một không điểm cấp $m \ge 0$ tại $0$ và các không điểm khác $a_1, a_2, \dots$, lặp lại theo cấp của chúng. Cho $p$ là số nguyên với $p \le \rho < p + 1$. Khi đó $\sum_n |a_n|^{-(p + 1)} < \infty$, và
 $$ f(z) = z^m e^{g(z)} \prod_{n} E_p \Big( \frac{z}{a_n} \Big) $$ {#eq:ent-hadamard}
 với $g$ là một đa thức có bậc không vượt quá $p$.
@@ -63,7 +63,7 @@ Hàm $\cos \sqrt{x}$ với $-3 \le x \le 130$, một hàm có cấp $\frac{1}{2}
 
 Một đa thức $g$ bậc $d$ cho $e^{g}$ có cấp $d$, một số nguyên. Vậy một hàm có cấp hữu hạn với hữu hạn không điểm có cấp là số nguyên. Điều này cho hệ quả sau.
 
-::: corollary cor:ent-noninteger-order (Hàm có cấp không nguyên)
+::: corollary cor:ent-noninteger-order (Hàm có cấp không nguyên) {lean="none: rests on thm:ent-hadamard"}
 Một hàm nguyên có cấp hữu hạn $\rho$ không phải là số nguyên có vô hạn không điểm. Nó nhận mọi giá trị $w \in \mathbb{C}$ vô hạn lần.
 :::
 

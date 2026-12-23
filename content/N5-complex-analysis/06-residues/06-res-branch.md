@@ -16,7 +16,7 @@ The **keyhole contour** runs along the upper edge of the cut from $\varepsilon$ 
 The keyhole contour with $\varepsilon = 0.35$, $R = 2$ and a gap of width $2\delta = 0.16$ around the cut $[0, \infty)$, and the pole $-1$ of $\frac{z^{a-1}}{1 + z}$. On the upper edge $z^{a-1}$ is close to $x^{a-1}$, and on the lower edge it is close to $x^{a-1} e^{2\pi i a}$.
 :::
 
-::: proposition prop:res-keyhole (A beta integral)
+::: proposition prop:res-keyhole (A beta integral) {lean="none: needs a change of variables in an improper integral from the beta function of Mathlib; the proof is long"}
 For $0 < a < 1$,
 $$ \int_0^\infty \frac{x^{a-1}}{1 + x} \, dx = \frac{\pi}{\sin \pi a} . $$ {#eq:res-keyhole}
 :::

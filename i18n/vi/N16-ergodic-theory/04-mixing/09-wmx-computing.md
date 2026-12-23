@@ -1,12 +1,12 @@
 ---
 title: "Tính các tương quan"
 source: content/N16-ergodic-theory/04-mixing/09-wmx-computing.md
-source_hash: "7a736c2d"
+source_hash: "860f2167"
 translator: agent
 reviewed_by: ""
 ---
 
-Một số tương quan là những tổng hữu hạn chính xác: các lũy thừa của một ma trận trong @eq:wmx-markov-correlation, các sóng trong @ex:wmx-cat. Với phép biến đổi Chacon, một từ hữu hạn cho mọi tương quan của $B = [0, \frac23)$.
+Một số tương quan là những tổng hữu hạn chính xác: các lũy thừa của một ma trận trong @eq:wmx-markov-correlation, các sóng trong @ex:wmx-cat. Với phép biến đổi Chacon và với mỗi thời điểm $n$, một từ hữu hạn cho ta giá trị chính xác của tương quan của $B = [0, \frac23)$.
 
 Cho $n \ge 1$ và chọn một tháp $k$ với $h_k \ge n$. Cho $x$ nằm trong tầng $i$ của tháp này. Nếu $i + n < h_k$, thì $T^n x$ nằm trong tầng $i + n$. Nếu không, $x$ đi qua đỉnh một lần. Theo @ex:wmx-chacon một nửa của tầng không gặp tầng đệm nào ở đó và đến tầng $i + n - h_k$, còn nửa kia gặp một tầng đệm và đến chỗ ngay bên dưới.
 

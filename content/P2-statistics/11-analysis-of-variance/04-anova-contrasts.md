@@ -57,7 +57,7 @@ Each interval of @prop:anova-contrast-interval has the level $1 - \alpha$, but a
 
 *Tukey.* For all $\binom{k}{2}$ differences of means with equal group sizes $n$, use the law of the studentized range. Let $Z_1, \ldots, Z_k$ be independent $\mathcal{N}(0, 1)$ and $V \sim \chi^2(\nu)$ independent of them. The law of $Q = \frac{\max_i Z_i - \min_i Z_i}{\sqrt{V/\nu}}$ is the studentized range law with the parameters $k$ and $\nu$, and $q_{k,\nu,\alpha}$ is its upper $\alpha$ point.
 
-::: proposition prop:anova-tukey (Tukey's intervals)
+::: proposition prop:anova-tukey (Tukey's intervals) {lean="none: the quantile of the studentized range is defined by this law; the module has no law of the studentized range"}
 For $k$ groups of $n$ units under the normal model, with $s^2 = \operatorname{MSW}$ and $\nu = k(n - 1)$,
 $$ \mathbb{P}\Big(|(\overline{Y}_{i\cdot} - \overline{Y}_{j\cdot}) - (\mu_i - \mu_j)| \le q_{k,\nu,\alpha}\frac{s}{\sqrt n} \text{ for all } i < j\Big) = 1 - \alpha . $$
 :::

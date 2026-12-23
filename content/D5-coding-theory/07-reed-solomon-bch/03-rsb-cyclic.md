@@ -4,7 +4,7 @@ title: Reed-Solomon codes as cyclic codes
 
 In this section $q \ge 3$, $n = q - 1$, and $\alpha$ is a generator of $\mathbb{F}_q^\times$. The points are $\alpha_i = \alpha^{i-1}$, so all nonzero elements occur. As in Chapter 6 we number the positions from 0, and a message $f$ has the codeword $c_i = f(\alpha^i)$ for $0 \le i < n$. This is the transform of $f$ itself (@def:ffc-fourier). A second transform brings back the coefficients in the reverse order.
 
-::: theorem thm:rsb-cyclic-rs (Reed-Solomon codes are cyclic)
+::: theorem thm:rsb-cyclic-rs (Reed-Solomon codes are cyclic) {lean="none: needs the zeros of the codeword polynomials at the powers of a primitive element and a count of dimensions; the proof is long"}
 Let $q \ge 3$, $n = q - 1$ and $1 \le k < n$. The code $\operatorname{RS}_q[n, k]$ with the points $1, \alpha, \dots, \alpha^{n-1}$ is the cyclic code with the generator polynomial
 $$ g(x) = \prod_{j=1}^{n-k} (x - \alpha^j) . $$ {#eq:rsb-cyclic-g}
 :::

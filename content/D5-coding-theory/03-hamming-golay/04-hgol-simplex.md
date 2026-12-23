@@ -10,7 +10,7 @@ Let $r \ge 2$. The **simplex code** of dimension $r$ over $\mathbb{F}_q$ is the 
 
 By @thm:lcod-dual-dimension the check matrix $H$ of the Hamming code is a generator matrix of the simplex code. So its codewords are the words $aH = (a \cdot h_1, \dots, a \cdot h_n)$ with $a \in \mathbb{F}_q^r$. There is one letter for each class of proportional vectors.
 
-::: theorem thm:hgol-simplex-weights (All weights are equal)
+::: theorem thm:hgol-simplex-weights (All weights are equal) {lean="none: needs a count of the projective points outside a hyperplane for the row space; the proof is long"}
 For $r \ge 2$ the simplex code of dimension $r$ over $\mathbb{F}_q$ is an $[n, r, q^{r-1}]_q$ code with $n = (q^r - 1)/(q - 1)$. Every nonzero codeword has weight $q^{r-1}$, and every two different codewords have distance $q^{r-1}$.
 :::
 

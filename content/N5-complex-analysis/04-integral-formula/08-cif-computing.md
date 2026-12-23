@@ -43,7 +43,7 @@ The direct sums take about $N (m + 1)$ operations. A fast Fourier transform take
 
 The error of @eq:cif-discrete has an exact form. The coefficient $a_n$ shares the $N$ sample points with the coefficients $a_{n + N}, a_{n + 2N}, \dots$, and the sum cannot tell them apart. This is called [aliasing]{.idx}.
 
-::: proposition prop:cif-trapezoid-error (Error of the discrete formula)
+::: proposition prop:cif-trapezoid-error (Error of the discrete formula) {lean="none: needs the exchange of a power series with the sums over the roots of unity; the proof is long"}
 Let $f$ be holomorphic on $D(a, R)$, let $0 < r < \rho < R$, and let $M = \max_{C(a, \rho)} |f|$. Let $f(z) = \sum_m a_m (z - a)^m$. Then for $0 \le n < N$,
 $$ \tilde a_n = \sum_{j = 0}^{\infty} a_{n + jN} \, r^{jN}, \qquad |\tilde a_n - a_n| \le \frac{M}{\rho^n} \, \frac{q^N}{1 - q^N}, \quad q = \frac{r}{\rho} . $$ {#eq:cif-aliasing}
 :::

@@ -4,7 +4,7 @@ title: Shannon's theorem for the binary symmetric channel
 
 Repetition makes the failure and the rate small together. In 1948 Shannon showed that this trade is not forced [@shannon1948].
 
-::: theorem thm:chan-shannon-bsc (Shannon's theorem for the BSC)
+::: theorem thm:chan-shannon-bsc (Shannon's theorem for the BSC) {lean="none: a random code with a concentration bound; Mathlib has no channel coding theorem and the proof is long"}
 Let $0 \le p < 1/2$ and $0 < R < 1 - h(p)$, and let $\varepsilon > 0$. For all large $n$ there is a binary code $C$ of length $n$ with $2^{\lceil Rn \rceil}$ codewords and a decoder with this property. For every codeword $c \in C$ sent through the binary symmetric channel with crossover probability $p$, the decoder fails with probability less than $\varepsilon$.
 :::
 
@@ -30,7 +30,7 @@ The code has rate at least $R$, and its failure probability is small for every c
 
 The bound $1 - h(p)$ cannot be passed. We state the converse without proof, which uses the mutual information of P5 (Information Theory) and Fano's inequality.
 
-::: proposition prop:chan-shannon-converse (The converse, stated)
+::: proposition prop:chan-shannon-converse (The converse, stated) {lean="none: Mathlib has no mutual information of random variables and no inequality of Fano"}
 Let $0 \le p \le 1/2$. Let $C$ be a binary code of length $n$ with $2^{Rn}$ codewords, where $R > 0$, used with any decoder on the binary symmetric channel with crossover probability $p$, and with all codewords equally likely. Then the decoder fails with probability at least
 $$ 1 - \frac{1 - h(p)}{R} - \frac{1}{nR} . $$
 :::
