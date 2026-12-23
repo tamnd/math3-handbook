@@ -1,7 +1,7 @@
 ---
 title: Giải thức
 source: content/A5-galois-theory/10-computing-galois-groups/06-cgal-resolvents.md
-source_hash: "e39828b5"
+source_hash: "3d6419aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ có bậc $m = [S_n : H]$.
 
 Mọi $\sigma \in S_n$ hoán vị các lớp kề $\tau_kH$ bằng phép nhân trái. Vậy các hệ số của $R_F$ là các đa thức đối xứng theo các $\alpha_i$, và chúng nằm trong $K$ theo @cor:splf-symmetric-roots. Với $F = \delta = \prod_{i<j}(x_i - x_j)$, nhóm con ổn định là $A_n$, các lớp kề cho $\pm\delta$, và $R_F = y^2 - \delta^2$, tức là $y^2 - \Delta$ với $f$ monic. Với $F = x_1x_2 + x_3x_4$, nhóm con ổn định là nhóm $D_4$ của @sec:cgal-quartics, và $R_F$ là giải thức bậc ba.
 
-::: proposition prop:cgal-resolvent-root (Một nghiệm hữu tỉ của giải thức cho biết gì)
+::: proposition prop:cgal-resolvent-root (Một nghiệm hữu tỉ của giải thức cho biết gì) {lean="none: phát biểu cần tác động của nhóm của f lên các nghiệm theo một thứ tự cố định, và chứng minh được để lại cho một lượt sau"}
 Trong @def:cgal-resolvent, cho $G \leq S_n$ là nhóm của $f$, tác động theo $\sigma(\alpha_i) = \alpha_{\sigma(i)}$.
 
 1. Nếu $G \subseteq \tau H\tau^{-1}$ với một $\tau \in S_n$ nào đó thì $(\tau F)(\alpha)$ là một nghiệm của $R_F$ trong $K$.
@@ -38,7 +38,7 @@ Phần thứ hai cần một nghiệm đơn. Nếu $R_F$ có nghiệm bội, ta 
 
 Đánh số các nghiệm của một đa thức bậc năm bằng $\mathbb{Z}/5$, là $\alpha_0, \dots, \alpha_4$. Chương 8 đã gặp nhóm $F_{20}$ gồm các ánh xạ $k \mapsto ak + b$ của $\mathbb{Z}/5$ với $a \neq 0$, là nhóm của $x^5 - 2$ (@prop:kumm-x5-minus-2). Nó giải được: các phép tịnh tiến $k \mapsto k + b$ tạo thành một nhóm con chuẩn tắc $C_5$ với nhóm thương $(\mathbb{Z}/5)^\times \cong C_4$. Nhóm con $D_5$ của nó gồm các ánh xạ $k \mapsto \pm k + b$ có cấp 10.
 
-::: proposition prop:cgal-quintic-f20 (Các nhóm bắc cầu giải được bậc 5)
+::: proposition prop:cgal-quintic-f20 (Các nhóm bắc cầu giải được bậc 5) {lean="none: phát biểu cần các nhóm con bắc cầu của S_5 và tiêu chuẩn Galois theo cả hai chiều, mà Mathlib không có"}
 Một nhóm con bắc cầu của $S_5$ khác $A_5$ và $S_5$ nằm trong một liên hợp của $F_{20}$. Đặc biệt, một đa thức bậc năm bất khả quy trên một trường có đặc số 0 giải được bằng căn thức đúng khi nhóm của nó nằm trong một liên hợp của $F_{20}$.
 :::
 
@@ -54,7 +54,7 @@ Một giải thức phát hiện $F_{20}$. Cho
 $$ s_1 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+1}, \qquad s_2 = \sum_{k \in \mathbb{Z}/5} x_kx_{k+2}, \qquad F = (s_1 - s_2)^2 . $$
 Một ánh xạ $k \mapsto ak + b$ với $a = \pm 1$ giữ nguyên các cặp ở khoảng cách 1, nên nó giữ cố định $s_1$ và $s_2$. Với $a = \pm 2$, nó đổi chỗ khoảng cách 1 và khoảng cách 2, nên nó đổi chỗ $s_1$ và $s_2$. Vậy $F_{20}$ giữ cố định $F$. Khi đó nhóm con ổn định của $F$ là $F_{20}$ hoặc $S_5$, vì không có nhóm con nào nằm thật sự giữa hai nhóm này. Một nhóm con như vậy sẽ có cấp 40 hoặc 60, và chứng minh ở trên loại trừ 40, còn nhóm con duy nhất cấp 60 là $A_5$, không chứa 4-chu trình $k \mapsto 2k$. Và $F$ không đối xứng: nó bằng $25$ tại $(1, 2, 3, 0, 0)$ và bằng $1$ tại $(1, 0, 3, 2, 0)$. Vậy nhóm con ổn định là $F_{20}$, và $R_F$ có bậc 6.
 
-::: proposition prop:cgal-sextic-resolvent (Giải thức bậc sáu của một đa thức bậc năm)
+::: proposition prop:cgal-sextic-resolvent (Giải thức bậc sáu của một đa thức bậc năm) {lean="none: phát biểu dựa vào các nhóm con bắc cầu của S_5 và tiêu chuẩn Galois theo cả hai chiều, mà Mathlib không có"}
 Cho $f \in K[x]$ là một đa thức bậc năm bất khả quy trên một trường có đặc số 0, và cho $R_F$ là giải thức của nó ứng với $F$ ở trên, gọi là *giải thức bậc sáu*. Nếu $f$ giải được bằng căn thức thì $R_F$ có một nghiệm trong $K$. Nếu $R_F$ có một nghiệm đơn trong $K$ thì $f$ giải được bằng căn thức.
 :::
 

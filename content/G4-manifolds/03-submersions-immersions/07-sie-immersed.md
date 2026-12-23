@@ -22,7 +22,7 @@ The dense line $\gamma(\mathbb{R}) \subseteq T^2$ of @prop:sie-dense-line is an 
 
 Let $S \subseteq M$ be a submanifold and $G \colon P \to M$ a smooth map with values in $S$. Is $G$ smooth as a map into $S$? For embedded submanifolds the answer is always yes. For immersed submanifolds, continuity is the only obstruction.
 
-::: theorem thm:sie-immersed-smooth (Maps into submanifolds)
+::: theorem thm:sie-immersed-smooth (Maps into submanifolds) {lean="none: the proof needs the slice chart theorem, which this library has not stated yet"}
 Let $S \subseteq M$ be an immersed submanifold and $G \colon P \to M$ a smooth map with $G(P) \subseteq S$.
 
 1. If $G$ is continuous as a map into $S$, it is smooth as a map into $S$.

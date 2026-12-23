@@ -37,7 +37,7 @@ The proof of @thm:ftgt-fta as two towers over $\mathbb{R}$ inside a Galois exten
 
 @sec:rcc-converse stated without proof that a number is constructible exactly when the splitting field of its minimal polynomial has degree a power of 2. The fundamental theorem gives the proof.
 
-::: theorem thm:ftgt-constructible-2group (Constructible numbers and 2-groups)
+::: theorem thm:ftgt-constructible-2group (Constructible numbers and 2-groups) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 Let $z \in \mathbb{C}$ be algebraic over $\mathbb{Q}$, and let $L \subset \mathbb{C}$ be the splitting field over $\mathbb{Q}$ of its minimal polynomial. Then $z$ is constructible exactly when $[L : \mathbb{Q}]$ is a power of 2, that is, when $\operatorname{Gal}(L/\mathbb{Q})$ is a 2-group.
 :::
 
@@ -57,7 +57,7 @@ The theorem settles what the degree could not. A root of $x^4 - x - 1$ has degre
 
 When two Galois extensions are put together, their groups combine. The next proposition is the tool, and Chapters 7 and 8 use it often.
 
-::: proposition prop:ftgt-compositum (Galois groups of composite fields)
+::: proposition prop:ftgt-compositum (Galois groups of composite fields) {lean="none: the proof is long and is left to a later pass"}
 Let $K \subseteq L$ and $K \subseteq F$ be fields inside a common field, with $L/K$ finite Galois.
 
 1. $LF/F$ is Galois, and restriction $\sigma \mapsto \sigma|_L$ is an isomorphism $\operatorname{Gal}(LF/F) \to \operatorname{Gal}(L/L \cap F)$. In particular $[LF : F] = [L : L \cap F]$.

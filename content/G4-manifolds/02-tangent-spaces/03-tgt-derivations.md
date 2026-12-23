@@ -61,7 +61,7 @@ is smooth on $\mathbb{R}^n$, equal to $1$ for $\lVert \mathbf{x} \rVert \le r$ a
 
 This is where the Hausdorff condition of a manifold matters for calculus. On the line with two origins, a bump at one origin cannot vanish near the other origin, and the proof fails.
 
-::: proposition prop:tgt-local (Derivations are local)
+::: proposition prop:tgt-local (Derivations are local) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $v \in T_pM$, and let $f, g \in C^\infty(M)$ agree on a neighbourhood of $p$. Then $v(f) = v(g)$.
 :::
 
@@ -71,7 +71,7 @@ Let $h = f - g$. It vanishes on an open neighbourhood $W$ of $p$. Take $\beta$ a
 
 Locality lets us compare the tangent spaces of $M$ and of an open set $U \ni p$. The open set $U$ is a manifold with the charts of $M$ inside $U$ (@prop:smf-open-subset).
 
-::: proposition prop:tgt-open-subset (The tangent space of an open subset)
+::: proposition prop:tgt-open-subset (The tangent space of an open subset) {lean="none: this library has the tangent space as the space of derivations at a point, but not this result"}
 Let $U$ be an open subset of $M$ and $p \in U$. The map $T_pU \to T_pM$ that sends $v$ to the derivation $f \mapsto v(f|_U)$ is an isomorphism of vector spaces.
 :::
 
@@ -89,7 +89,7 @@ From now on we identify $T_pU$ with $T_pM$ by this map. A tangent vector at $p$ 
 
 For $\mathbb{R}^n$ we can find all derivations. The tool is a formula of Hadamard that writes a function as its value at $\mathbf{a}$ plus a sum of the coordinates $x^i - a^i$ times smooth functions.
 
-::: proposition prop:tgt-hadamard (Hadamard's lemma)
+::: proposition prop:tgt-hadamard (Hadamard's lemma) {lean="none: this library has not stated it yet"}
 Let $U \subseteq \mathbb{R}^n$ be an open ball about $\mathbf{a}$, or $\mathbb{R}^n$, and let $f \in C^\infty(U)$. There are $g_1, \dots, g_n \in C^\infty(U)$ such that
 $$ f(\mathbf{x}) = f(\mathbf{a}) + \sum_{i=1}^n (x^i - a^i) \, g_i(\mathbf{x}) \quad \text{for } \mathbf{x} \in U , \qquad g_i(\mathbf{a}) = \frac{\partial f}{\partial x^i}(\mathbf{a}) . $$ {#eq:tgt-hadamard}
 :::
@@ -102,7 +102,7 @@ Let $g_i(\mathbf{x})$ be the last integral. At $\mathbf{x} = \mathbf{a}$ the int
 
 For $n = 1$ and $a = 0$, the lemma says $f(x) = f(0) + x \, g(x)$ with $g(x) = \int_0^1 f'(tx) \, dt$, which is $(f(x) - f(0))/x$ for $x \ne 0$ and $f'(0)$ for $x = 0$. For $f = \cos$ we get $g(x) = (\cos x - 1)/x$. Hadamard's lemma says that this quotient, filled in at $0$, is smooth.
 
-::: theorem thm:tgt-basis (The tangent space of Euclidean space)
+::: theorem thm:tgt-basis (The tangent space of Euclidean space) {lean="none: the proof needs Hadamard's lemma, which this library has not stated yet"}
 Let $\mathbf{a} \in \mathbb{R}^n$. The derivations $\partial/\partial x^1|_{\mathbf{a}}, \dots, \partial/\partial x^n|_{\mathbf{a}}$ form a basis of $T_{\mathbf{a}}\mathbb{R}^n$. Each $v \in T_{\mathbf{a}}\mathbb{R}^n$ is the directional derivative $D_{\mathbf{v}}|_{\mathbf{a}}$ along the vector $\mathbf{v} = \big( v(x^1), \dots, v(x^n) \big)$:
 $$ v = \sum_{i=1}^n v(x^i) \, \frac{\partial}{\partial x^i}\Big|_{\mathbf{a}} . $$ {#eq:tgt-basis}
 So $\mathbf{v} \mapsto D_{\mathbf{v}}|_{\mathbf{a}}$ is an isomorphism $\mathbb{R}^n \to T_{\mathbf{a}}\mathbb{R}^n$, and $\dim T_{\mathbf{a}}\mathbb{R}^n = n$. The same holds for $T_{\mathbf{a}}U$, for each open set $U \ni \mathbf{a}$.

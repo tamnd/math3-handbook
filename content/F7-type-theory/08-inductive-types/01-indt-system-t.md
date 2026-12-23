@@ -64,7 +64,7 @@ example : ackT 2 2 = 7 := rfl
 
 Tait introduced his method of Chapter 2 for this calculus [@tait1967]. The proof needs one new fact, about the recursor, and the rest of the proof of @thm:stlc-tait stays as it is.
 
-::: theorem thm:indt-system-t-sn (Strong normalization of System T)
+::: theorem thm:indt-system-t-sn (Strong normalization of System T) {lean="none: the proof by reducibility for the recursor of System T is long"}
 Every typed term of System T is strongly normalizing.
 :::
 
@@ -80,7 +80,7 @@ The proof of @thm:stlc-tait then shows $M[\vec{x} := \vec{N}] \in \mathrm{Red}_A
 
 The same argument appears as @exr:stlc-tait1967. The proof uses induction on formulas about the sets $\mathrm{Red}_A$, one for each type, and no one induction of first-order arithmetic covers all types. The functions that System T defines match this cost.
 
-::: theorem thm:indt-system-t-pa (Gödel)
+::: theorem thm:indt-system-t-pa (Gödel) {lean="none: the statement needs Peano arithmetic and provable totality, which are not defined in Lean"}
 A function $f : \mathbb{N}^k \to \mathbb{N}$ is defined by a closed term of System T of type $\mathbb{N} \to \cdots \to \mathbb{N} \to \mathbb{N}$ if and only if it is provably total in Peano arithmetic. That is, there is a $\Sigma_1$ formula $\varphi(\vec{x}, y)$ that defines its graph, such that Peano arithmetic proves $\forall \vec{x}\,\exists y\,\varphi(\vec{x}, y)$.
 :::
 

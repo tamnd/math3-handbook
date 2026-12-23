@@ -1,7 +1,7 @@
 ---
 title: Các đa thức bậc năm giải được
 source: content/A5-galois-theory/09-quintic/05-quin-solvable.md
-source_hash: "b13ea174"
+source_hash: "8fc6bc8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Nhóm Galois của một đa thức bất khả quy bậc $n$ là một nhóm co
 - các ánh xạ $k \mapsto \pm k + b$, một nhóm nhị diện $D_5$ cấp 10, nhóm các phép đối xứng của một ngũ giác đều có các đỉnh $0, \dots, 4$;
 - toàn bộ $F_{20}$, sinh bởi các phép tịnh tiến và $k \mapsto 2k$, tức là 4-chu trình $(1\ 2\ 4\ 3)$.
 
-::: theorem thm:quin-transitive-s5 (Các nhóm con bắc cầu của $S_5$)
+::: theorem thm:quin-transitive-s5 (Các nhóm con bắc cầu của $S_5$) {lean="none: phát biểu là một phân loại các nhóm con của S_5 sai khác liên hợp, một phép tính được để lại cho một lượt sau"}
 Mọi nhóm con bắc cầu của $S_5$ liên hợp với đúng một trong các nhóm $C_5$, $D_5$, $F_{20}$, $A_5$ và $S_5$, có cấp lần lượt là 5, 10, 20, 60 và 120. Ba nhóm đầu giải được, còn $A_5$ và $S_5$ không giải được.
 :::
 
@@ -42,7 +42,7 @@ Năm nhóm có cấp khác nhau, nên không có hai nhóm nào liên hợp vớ
 Năm nhóm con bắc cầu của $S_5$ sai khác liên hợp, sắp theo quan hệ bao hàm. Bên cạnh mỗi nhóm là cấp của nó và bậc $[L : \mathbb{Q}(\alpha)]$ của một đa thức bậc năm có nhóm đó. Ba nhóm được tô bóng nằm trong $F_{20}$ và giải được. $A_5$ và $S_5$ thì không.
 :::
 
-::: proposition prop:quin-f20-solvable (Các đa thức bậc năm giải được)
+::: proposition prop:quin-f20-solvable (Các đa thức bậc năm giải được) {lean="none: phát biểu cần tiêu chuẩn Galois theo cả hai chiều, và Mathlib chỉ chứng minh một chiều"}
 Cho $f \in \mathbb{Q}[x]$ bất khả quy bậc 5. Khi đó $f$ giải được bằng căn thức đúng khi nhóm Galois của nó liên hợp với một nhóm con của $F_{20}$.
 :::
 
@@ -68,7 +68,7 @@ Ví dụ thứ ba là $f = x^5 - 5x + 12$. Nó bất khả quy, vì $f(x - 2) = 
 
 Galois đưa ra một phép thử cho bậc nguyên tố không dùng đến tên nhóm nào [@galois1846]. Ta chứng minh nó cho bậc 5.
 
-::: theorem thm:quin-galois-prime (Tiêu chuẩn của Galois cho bậc 5)
+::: theorem thm:quin-galois-prime (Tiêu chuẩn của Galois cho bậc 5) {lean="none: phát biểu cần tiêu chuẩn Galois theo cả hai chiều, và Mathlib chỉ chứng minh một chiều"}
 Cho $f \in \mathbb{Q}[x]$ bất khả quy bậc 5, với trường phân rã $L$. Các mệnh đề sau tương đương.
 1. $f$ giải được bằng căn thức trên $\mathbb{Q}$.
 2. $L = \mathbb{Q}(\alpha, \beta)$ với hai nghiệm phân biệt bất kỳ $\alpha$ và $\beta$ của $f$.

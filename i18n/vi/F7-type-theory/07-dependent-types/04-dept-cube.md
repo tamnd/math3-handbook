@@ -1,7 +1,7 @@
 ---
 title: "Khối lập phương λ"
 source: content/F7-type-theory/07-dependent-types/04-dept-cube.md
-source_hash: "9457c4d0"
+source_hash: "202ffb9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Với phần 4, định lý Church-Rosser (@thm:ulc-church-rosser) đúng với 
 ::: lean lem:dept-pts-basic
 :::
 
-::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn)
+::: theorem thm:dept-subject-reduction (Tính bảo toàn kiểu qua rút gọn) {lean="none: chứng minh cần tính đơn ánh của kiểu Pi, điều này cần tính hợp lưu của phép rút gọn beta, và chứng minh dài"}
 Trong mọi hệ kiểu thuần, nếu $\Gamma \vdash t : C$ và $t \to_\beta t'$, thì $\Gamma \vdash t' : C$.
 :::
 
@@ -125,7 +125,7 @@ rule  (*,*) (□,*) (*,□) (□,□)
 
 Trong $\lambda{\to}$ hàm đồng nhất đa hình thất bại ở bước 3 với `no rule (□, *)`.
 
-::: proposition prop:dept-system-f (Hệ F là λ2)
+::: proposition prop:dept-system-f (Hệ F là λ2) {lean="none: phép dịch cần một dãy chỉ số chung cho các biến kiểu và biến hạng thức của System F, và chứng minh dài"}
 Dịch các kiểu và hạng thức của Hệ F (@def:sysf-typing) bằng $\forall X.A \mapsto \Pi X{:}*.A$, $A \to B \mapsto \Pi y{:}A.B$ với $y$ mới, $\Lambda X.M \mapsto \lambda X{:}*.M$ và $M\,[A] \mapsto M\,A$, và viết $M'$ cho bản dịch của $M$. Nếu $\Gamma \vdash M : A$ trong Hệ F, thì $\Theta \vdash M' : A'$ trong $\lambda 2$ với mỗi ngữ cảnh $\Theta$ liệt kê $\Gamma'$ và một khai báo $X : *$ cho mỗi biến kiểu tự do trong $\Gamma$, $M$ hoặc $A$, mỗi khai báo đứng trước lần dùng đầu tiên của nó.
 :::
 

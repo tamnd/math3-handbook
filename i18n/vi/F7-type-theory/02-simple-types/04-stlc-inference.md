@@ -1,7 +1,7 @@
 ---
 title: Suy luận kiểu
 source: content/F7-type-theory/02-simple-types/04-stlc-inference.md
-source_hash: "7400287a"
+source_hash: "60a9d4fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Với $S = \lambda x.\lambda y.\lambda z.x z(y z)$ các biến của $x$, $y$ v�
 $$ t_1 = t_3 \to t_4, \qquad t_2 = t_3 \to t_5, \qquad t_4 = t_5 \to t_6, $$
 và $\tau(S) = t_1 \to t_2 \to t_3 \to t_6$.
 
-::: proposition prop:stlc-equations (Các kiểu là các nghiệm của các phương trình)
+::: proposition prop:stlc-equations (Các kiểu là các nghiệm của các phương trình) {lean="none: các phương trình kiểu được định nghĩa trên các hạng thức có tên với các biến buộc khác nhau, và chứng minh cả hai phần đều dài"}
 Cho $M$ là một hạng thức thuần đóng có các biến ràng buộc đều khác nhau, và $\tau(M)$ và $E(M)$ như trên.
 
 1. Nếu $s$ là một phép thế hợp nhất của $E(M)$, thì $\vdash M : s(\tau(M))$.
@@ -118,7 +118,7 @@ func Unify(eqs []Equation, log *[]string) (Subst, error) {
 
 ```
 
-::: proposition prop:stlc-unification (Phép hợp nhất của Robinson)
+::: proposition prop:stlc-unification (Phép hợp nhất của Robinson) {lean="none: chứng minh tính dừng và tính tổng quát nhất của phép hợp nhất cần một lập luận dài bằng độ đo trên các phương trình"}
 Các bước 3 tới 8 của @alg:stlc-infer dừng trên mọi danh sách hữu hạn $E$ các phương trình kiểu. Nếu chúng thất bại, $E$ không có phép thế hợp nhất nào. Nếu chúng dừng với $E$ rỗng, phép thế $\sigma$ là một phép thế hợp nhất tổng quát nhất của danh sách mà chúng bắt đầu.
 :::
 
@@ -132,7 +132,7 @@ Nếu bước 5 thất bại, thì $\alpha$ xuất hiện trong $C$ và $C \ne \
 Nếu các bước dừng với $E$ rỗng, bất biến nói rằng các phép thế hợp nhất của $E_0$ là các phép thế hợp nhất của $\bar{\sigma}$. Phép thế $\sigma$ là một phép như vậy: $\sigma(\sigma(\alpha)) = \sigma(\alpha)$, vì $\sigma(\alpha)$ không chứa biến nào thuộc miền của $\sigma$. Mọi phép thế hợp nhất $s$ thỏa mãn $s(\alpha) = s(\sigma(\alpha))$ với $\alpha$ thuộc miền của $\sigma$, và với mọi biến khác $\sigma(\alpha) = \alpha$. Vậy $s(\sigma(A)) = s(A)$ cho mọi kiểu $A$, và $\sigma$ là tổng quát nhất.
 :::
 
-::: theorem thm:stlc-principal (Kiểu chính)
+::: theorem thm:stlc-principal (Kiểu chính) {lean="none: chứng minh cần tính đúng đắn của phép hợp nhất và của các phương trình kiểu, mà Lean chưa có"}
 Một hạng thức thuần đóng $M$ là định kiểu được đúng khi @alg:stlc-infer thành công trên nó, và khi đó đầu ra là một kiểu chính của $M$.
 :::
 

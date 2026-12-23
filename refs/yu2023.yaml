@@ -1,0 +1,12 @@
+key: yu2023
+type: article
+authors: [Lei Yu]
+title: "Dimension-free bounds for the union-closed sets conjecture"
+journal: Entropy
+volume: 25
+number: 5
+year: 2023
+pages: "767"
+doi: 10.3390/e25050767
+open: true
+note: Raises the constant (3 - sqrt 5)/2 to about 0.38234, with a numerical evaluation.

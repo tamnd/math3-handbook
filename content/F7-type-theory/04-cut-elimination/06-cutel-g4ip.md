@@ -52,7 +52,7 @@ The search tree of a sequent branches finitely: at each node there are finitely 
 ::: lean thm:cutel-g4ip-terminates
 :::
 
-::: proposition prop:cutel-g4ip-equivalent (G4ip and LJ)
+::: proposition prop:cutel-g4ip-equivalent (G4ip and LJ) {lean="none: the proof of the equivalence of G4ip and LJ by the method of Dyckhoff is long"}
 A sequent is derivable in G4ip if and only if it is derivable in LJ.
 :::
 
@@ -68,7 +68,7 @@ The function `ToLJ` is the first half of the proof, and `Eliminate` then makes a
 
 The prover tries the rules in an order that saves work: the search can apply an invertible rule (@sec:cutel-structural) and never go back. In G4ip, every rule is invertible except $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ and $\mathrm{L}{\to}{\to}$, and the right premise of $\mathrm{L}{\to}{\to}$ is derivable whenever its conclusion is [@dyckhoff1992]. So only these three rules need a second try.
 
-::: algorithm alg:cutel-g4ip (Search in G4ip)
+::: algorithm alg:cutel-g4ip (Search in G4ip) {lean="none: the search needs the list of all premises of each rule on a multiset, which is long to write in Lean"}
 Input: a sequent $\Gamma \Rightarrow C$. Output: a derivation in G4ip, or a branch on which the search failed.
 
 1. If $C$ is an atom in $\Gamma$, or $\bot$ is in $\Gamma$, return the axiom or $\mathrm{L}{\bot}$.

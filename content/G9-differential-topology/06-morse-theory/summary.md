@@ -18,11 +18,11 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\operatorname{Hess}_p f$ | the Hessian of f at a critical point p | @sec:mrse-lemma |
-| $X_a$ | the points of X where f is at most a | @sec:mrse-regular |
-| $D_-(p)$, $D_+(p)$ | the descending and the ascending disc of a critical point p | @sec:mrse-regular |
+| $\operatorname{Hess}_p f$ | the Hessian of $f$ at a critical point $p$ | @sec:mrse-lemma |
+| $X_a$ | the points of $X$ where $f$ is at most $a$ | @sec:mrse-regular |
+| $D_-(p)$, $D_+(p)$ | the descending and the ascending disc of a critical point $p$ | @sec:mrse-regular |
 | $S_-(p)$, $S_+(p)$ | the boundary spheres of these discs | @sec:mrse-regular |
 | $c_\lambda$ | the number of critical points of index $\lambda$ | @sec:mrse-cells |
-| $L_p$ | the squared distance from a point p | @sec:mrse-affine |
+| $L_p$ | the squared distance from a point $p$ | @sec:mrse-affine |
 | $[\sigma : \tau]$ | the coefficient of the cell $\tau$ in the boundary of $\sigma$ | @sec:mrse-computing |
 | $n(\sigma, \tau)$ | the sum of the weights of the paths from $\sigma$ to $\tau$ | @sec:mrse-computing |

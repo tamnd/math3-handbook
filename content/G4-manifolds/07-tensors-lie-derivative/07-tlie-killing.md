@@ -6,7 +6,7 @@ The isometries of a Riemannian manifold that come in a flow have a field as thei
 
 ## The Killing equation
 
-::: definition def:tlie-killing (Killing field)
+::: definition def:tlie-killing (Killing field) {lean="none: the definition uses the Lie derivative, which this library has not defined yet"}
 A **Killing field** on a Riemannian manifold $(M, g)$ is a smooth vector field $X$ with $\mathcal{L}_X g = 0$.
 :::
 
@@ -18,7 +18,7 @@ For the Euclidean metric $\bar{g} = \sum_i (dx^i)^2$ the components $g_{ij} = \d
 $$ \frac{\partial X^j}{\partial x^i} + \frac{\partial X^i}{\partial x^j} = 0 \qquad \text{for all } i, j . $$ {#eq:tlie-killing-euclid}
 So the matrix $DX$ is antisymmetric at each point.
 
-::: proposition prop:tlie-killing-plane (Killing fields of Euclidean space)
+::: proposition prop:tlie-killing-plane (Killing fields of Euclidean space) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 Let $U \subseteq \mathbb{R}^n$ be a connected open set with the Euclidean metric. The Killing fields on $U$ are the fields $X(\mathbf{x}) = A\mathbf{x} + \mathbf{b}$, with an antisymmetric $n \times n$ matrix $A$ and a vector $\mathbf{b} \in \mathbb{R}^n$. They form a Lie algebra of the dimension $n(n + 1)/2$.
 :::
 
@@ -34,7 +34,7 @@ The flow of $A\mathbf{x}$ is $\mathbf{x} \mapsto e^{tA}\mathbf{x}$, and $e^{tA}$
 
 The rotation field $V_{\mathbf{a}}(\mathbf{x}) = \mathbf{a} \times \mathbf{x}$ of Chapter 5 is tangent to $S^2$. Its flow consists of the rotations about the axis $\mathbf{a}$, which are isometries of the round metric by @ex:tlie-sphere-isometries. So each $V_{\mathbf{a}}$ is a Killing field on $S^2$, by @thm:tlie-invariance. @fig:tlie-killing-sphere shows the three fields $L_x$, $L_y$ and $L_z$. The next theorem says that there are no other Killing fields.
 
-::: theorem thm:tlie-killing-sphere (Killing fields of the round sphere)
+::: theorem thm:tlie-killing-sphere (Killing fields of the round sphere) {lean="none: the statement uses the Lie derivative, which this library has not defined yet"}
 The Killing fields of $S^2$ with the round metric are exactly the fields $V_{\mathbf{a}}$ with $\mathbf{a} \in \mathbb{R}^3$. They form a Lie algebra of the dimension $3$, with the bracket $[V_{\mathbf{a}}, V_{\mathbf{b}}] = -V_{\mathbf{a} \times \mathbf{b}}$.
 :::
 

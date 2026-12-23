@@ -16,12 +16,12 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $f \pitchfork Z$ | the map f is transverse to the submanifold Z | @sec:trnv-opening |
-| $\partial f$ | the restriction of f to the boundary of its domain | @sec:trnv-opening |
-| $\nu_Z$ | the normal bundle of Z in a manifold | @sec:trnv-approximation |
-| $D_c\nu_Z$ | the normal vectors of length less than c | @sec:trnv-approximation |
-| $d_r(f, g)$ | the distance of two maps with their derivatives up to the order r | @sec:trnv-stability |
-| $J^r(M, N)$ | the manifold of the r-jets of maps from M to N | @sec:trnv-jets |
-| $j^r f$ | the r-jet of f, a map from M to the manifold of jets | @sec:trnv-jets |
-| $L_i(M, N)$ | the 1-jets of rank i | @sec:trnv-generic |
-| $S(f)$ | the curve of the points of rank 1 of a map of surfaces | @sec:trnv-generic |
+| $f \pitchfork Z$ | the map $f$ is transverse to the submanifold $Z$ | @sec:trnv-opening |
+| $\partial f$ | the restriction of $f$ to the boundary of its domain | @sec:trnv-opening |
+| $\nu_Z$ | the normal bundle of $Z$ in a manifold | @sec:trnv-approximation |
+| $D_c\nu_Z$ | the normal vectors of length less than $c$ | @sec:trnv-approximation |
+| $d_r(f, g)$ | the distance of two maps with their derivatives up to the order $r$ | @sec:trnv-stability |
+| $J^r(M, N)$ | the manifold of the $r$-jets of maps from $M$ to $N$ | @sec:trnv-jets |
+| $j^r f$ | the $r$-jet of $f$, a map from $M$ to the manifold of jets | @sec:trnv-jets |
+| $L_i(M, N)$ | the 1-jets of rank $i$ | @sec:trnv-generic |
+| $S(f)$ | the curve of the points of rank $1$ of a map of surfaces | @sec:trnv-generic |

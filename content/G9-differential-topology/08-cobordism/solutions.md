@@ -127,7 +127,7 @@ The disjoint union has the signature $1 - 1 = 0$. So the signature does not forb
 
 (b) Take $E = TB$ for a closed manifold $B$. For $B = S^2$ the unit tangent bundle is $SO(3) \cong \mathbb{R}P^3$ by @ex:cobd-rp3.
 
-(c) Let $\tau \colon M \to M$ exchange the two points of each fibre. It is a diffeomorphism without fixed points. Let $E$ be the quotient of $M \times \mathbb{R}$ in which $(x, t)$ and $(\tau(x), -t)$ are one point. Over an open set of $B$ over which $M$ is trivial we have $M = V \times \{ \pm 1 \}$, and $E$ is $V \times \mathbb{R}$, by the points $(x, 1, t)$. So $E$ is a line bundle over $B$, and $|t|$ is a length. Each vector of length $1$ is the class of $(x, 1)$ for exactly one $x \in M$. So $S(E) \cong M$. The manifold $D(E)$ is $M \times [-1, 1]$ modulo $(x, t) \sim (\tau(x), -t)$. This is the manifold $W$ of @exr:cobd-rp-odd.
+(c) Let $\tau \colon M \to M$ exchange the two points of each fibre. It is a diffeomorphism without fixed points. Let $E$ be the quotient of $M \times \mathbb{R}$ in which $(x, t)$ and $(\tau(x), -t)$ are one point. Over an open set $V$ of $B$ over which $M$ is trivial we have $M = V \times \{ \pm 1 \}$, and $E$ is $V \times \mathbb{R}$, by the points $(x, 1, t)$. So $E$ is a line bundle over $B$, and $|t|$ is a length. Each vector of length $1$ is the class of $(x, 1)$ for exactly one $x \in M$. So $S(E) \cong M$. The manifold $D(E)$ is $M \times [-1, 1]$ modulo $(x, t) \sim (\tau(x), -t)$. This is the manifold $W$ of @exr:cobd-rp-odd.
 :::
 
 ::: solution exr:cobd-points

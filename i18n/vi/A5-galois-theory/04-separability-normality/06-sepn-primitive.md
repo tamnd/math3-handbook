@@ -1,7 +1,7 @@
 ---
 title: Định lý phần tử nguyên thủy
 source: content/A5-galois-theory/04-separability-normality/06-sepn-primitive.md
-source_hash: "0499f6d5"
+source_hash: "8752962e"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Thuật toán giả sử rằng $[L : \mathbb{Q}] = \deg f \cdot \deg g$, điề
 
 Định lý không còn đúng với các mở rộng không tách được. Ví dụ nhỏ nhất cần hai biến.
 
-::: proposition prop:sepn-no-primitive (Một mở rộng không có phần tử nguyên thủy)
+::: proposition prop:sepn-no-primitive (Một mở rộng không có phần tử nguyên thủy) {lean="none: phát biểu nói về trường hàm hữu tỉ hai biến trên F_p, và phép tính bậc trong Lean dài nên được để lại cho một lượt sau"}
 Cho $L = \mathbb{F}_p(s, t)$ là trường các hàm phân thức hai biến trên $\mathbb{F}_p$, và $K = \mathbb{F}_p(s^p, t^p)$. Khi đó $[L : K] = p^2$, và $L \neq K(\gamma)$ với mọi $\gamma \in L$.
 :::
 

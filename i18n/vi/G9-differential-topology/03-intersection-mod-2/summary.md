@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/03-intersection-mod-2/summary.md
-source_hash: "91a75389"
+source_hash: "4345dd5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $I_2(f, Z)$ | số giao modulo 2 của ánh xạ f với đa tạp con Z | @sec:mint-number |
-| $S \cdot Z$ | cùng số đó cho phép bao hàm của một đa tạp con compact S | @sec:mint-number |
+| $I_2(f, Z)$ | số giao modulo 2 của ánh xạ $f$ với đa tạp con $Z$ | @sec:mint-number |
+| $S \cdot Z$ | cùng số đó cho phép bao hàm của một đa tạp con compact $S$ | @sec:mint-number |
 | $\deg_2 f$ | bậc modulo 2 của một ánh xạ liên tục | @sec:mint-degree |
-| $W_2(f, \mathbf{y})$ | số vòng quấn modulo 2 của f quanh một điểm | @sec:mint-separation |
+| $W_2(f, \mathbf{y})$ | số vòng quấn modulo 2 của $f$ quanh một điểm | @sec:mint-separation |

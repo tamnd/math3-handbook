@@ -722,6 +722,8 @@ symbols:
         meaning: 'the Laplacian of R^3'
       - scope: T3/10-large-sieve
         meaning: 'the sum of h(q) over the squarefree q up to Q'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix with the rows (1, 0) and (1, 1)'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -949,6 +951,8 @@ symbols:
         meaning: 'the radius of the disc in the local formula'
       - scope: T5/09-witt-vectors
         meaning: the ring of the sequences of p-th roots in the valuation ring of C_p
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix with the rows (1, 1) and (0, 1)'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1120,6 +1124,8 @@ symbols:
         meaning: the singular set of a weak solution, the points where the scaled energy does not go to 0
       - scope: T3/10-large-sieve
         meaning: 'the sum of a_n e(n \alpha) over an interval, as S(\alpha)'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the matrix of order 4 in SL(2, Z) with the rows (0, -1) and (1, 0)'
       - scope: T8
         meaning: 'a finite set of places of a number field that contains all infinite places'
 
@@ -2106,6 +2112,8 @@ symbols:
         meaning: the bracket [x, y] of two elements of a Lie algebra; for subspaces I and J, the span [I, J] of the brackets [x, y] with x in I and y in J
       - scope: A10/10-grothendieck-spectral-sequence
         meaning: 'the commutator of two elements of a group, and for two subgroups F and R the subgroup [F, R] that the commutators generate'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the reduced path between two vertices v and w of a tree, as [v, w]'
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -3081,6 +3089,8 @@ symbols:
         meaning: 'the rational map from P^1 x P^1 to a smooth cubic surface that two skew lines give'
       - scope: T8
         meaning: 'an approximation function from the positive integers to [0, \infty); in Section 3.7, the function of Chebyshev'
+      - scope: D7/07-sunflowers
+        meaning: 'the number (3 - \sqrt{5})/2 = 2 - \varphi, for the golden ratio \varphi'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -3609,6 +3619,8 @@ symbols:
         meaning: 'the word metric, |g^{-1}h|'
       - scope: D7/04-regularity-lemma
         meaning: 'the edge density of two sets A and B of vertices, the number of pairs (a, b) that are edges divided by |A| |B|, as d(A, B)'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the number of edges of the reduced path between two vertices v and w of a tree, as d(v, w)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -4549,6 +4561,8 @@ symbols:
         meaning: 'the length of the shortest tour through the points of x, as T(x)'
       - scope: G17/05-ends-of-groups
         meaning: the structure tree of a nested set of cuts, as T(\mathcal{E})
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the Bass-Serre tree of a graph of groups, as T(\mathcal{G})'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -5504,6 +5518,10 @@ symbols:
         meaning: 'the integer Heisenberg group H(\mathbb{Z}), with z = [x, y]'
       - scope: T8
         meaning: 'the largest absolute value of a coefficient of a polynomial P with integer coefficients, as H(P), and max(|p|, |q|) for a reduced fraction p/q'
+      - scope: F9
+        meaning: 'the set of the sets with hereditary cardinality less than \kappa, as H(\kappa)'
+      - scope: D7/07-sunflowers
+        meaning: 'the entropy of a random variable with finitely many values, to the base 2, as H(X); H(X \mid Y) is the conditional entropy'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -5664,6 +5682,8 @@ symbols:
         meaning: 'the topological entropy of a continuous map, as h(T)'
       - scope: T8
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
+      - scope: D7/07-sunflowers
+        meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -6200,6 +6220,8 @@ symbols:
         meaning: 'the eigenvalue of largest absolute value of an integer matrix, or of a matrix of 0s and 1s'
       - scope: N16/11-multiple-recurrence
         meaning: 'the relatively independent joining of a system with itself over \mathcal{Y}'
+      - scope: D7/07-sunflowers
+        meaning: 'the number 1/\varphi = \varphi - 1, for the golden ratio \varphi'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6296,6 +6318,8 @@ symbols:
         meaning: the element of H that represents a linear function lambda on H under the Killing form
       - scope: G12/12-lattices
         meaning: 'the quotients a_i/a_{i+1} of the diagonal entries of a in g = kan, as t_i'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the letter of an edge e of a graph of groups, as t_e'
   - latex: 'F(.)'
     meaning: the F distribution F(m, n) with m and n degrees of freedom
     concept: f-distribution
@@ -6319,6 +6343,8 @@ symbols:
         meaning: 'the product of four L-functions'
       - scope: G17
         meaning: 'the free group F(S) on a set S'
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the path group of a graph of groups, as F(\mathcal{G})'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -6340,6 +6366,8 @@ symbols:
         meaning: the number of the ideals of norm at most X, in the ring of integers of K as I_K(X), or in an ideal class C as I_C(X)
       - scope: N16/07-spectral-theory
         meaning: 'the periodogram of the first N terms of a sequence, as I_N(x)'
+      - meaning: 'the s-energy of a finite measure \mu, as I_s(\mu)'
+        scope: N20
   # C1 Numerical Analysis, Chapter 3
   - latex: 'f[.]'
     meaning: the divided difference f[x_0, ..., x_k] of f at the nodes x_0, ..., x_k
@@ -7042,6 +7070,8 @@ symbols:
         meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
       - scope: G12/11-noncompact-groups
         meaning: 'the Killing form of a real semisimple Lie algebra'
+      - scope: D7/07-sunflowers
+        meaning: 'the base of a bound \kappa^w for families of w-sets; a link is then (1/\kappa)-spread'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -9679,6 +9709,8 @@ symbols:
         meaning: the barrier, a function that is at least 2 on Q_3 and a subsolution outside Q_1
       - scope: G12/12-lattices
         meaning: 'the golden number, and a function on SL(2, R) in the proof of the mean value theorem'
+      - scope: D7/07-sunflowers
+        meaning: 'the golden ratio (1 + \sqrt{5})/2'
   - latex: 'a_p'
     meaning: the trace of Frobenius p + 1 - #E(F_p) of an elliptic curve over F_p
     concept: trace-of-frobenius
@@ -10079,6 +10111,9 @@ symbols:
     meaning: the fundamental group pi_1(X, x_0) of a space X at a point x_0
     concept: fundamental-group
     volume: G5
+    local:
+      - scope: G17/06-bass-serre-theory
+        meaning: 'the fundamental group of a graph of groups with the maximal tree Y_0, as \pi_1(\mathcal{G}, Y_0)'
   - latex: '\beta_h'
     meaning: the change of basepoint along a path h
     concept: basepoint-change
@@ -14990,6 +15025,23 @@ symbols:
     meaning: the set of the narrow cuts that the least number of narrow cuts cross
     concept: nested-cuts
     volume: G17
+  # G17 Geometric Group Theory, Chapter 6
+  - latex: 'G \backslash T'
+    meaning: 'the quotient graph of a tree T by a group G, whose vertices and edges are the orbits'
+    concept: group-action-on-tree
+    volume: G17
+  - latex: '. *_\varphi'
+    meaning: 'the HNN extension of a group A by an isomorphism \varphi between two subgroups, as A *_\varphi'
+    concept: hnn-extension
+    volume: G17
+  - latex: '(\mathcal{G}, Y)'
+    meaning: a graph of groups with the graph Y
+    concept: graph-of-groups
+    volume: G17
+  - latex: '\omega_e'
+    meaning: 'the injective homomorphism from the group of an edge e to the group of its end; \alpha_e is the one to its start'
+    concept: graph-of-groups
+    volume: G17
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
@@ -15165,3 +15217,45 @@ symbols:
   - latex: '\pi_{.}(.)'
     meaning: 'the homotopy classes of maps from the n-sphere to a space X, as \pi_n(X)'
     volume: G9
+  # F9 Forcing, Chapter 1
+  - latex: '\varphi^M'
+    meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
+    concept: relativization
+    volume: F9
+  - latex: '\mathbf{V}'
+    meaning: the class of all sets
+    volume: F9
+  - latex: '\mathbf{Ord}'
+    meaning: the class of all ordinals
+    volume: F9
+  - latex: '\operatorname{TC}(.)'
+    meaning: the transitive closure of a set x, as \operatorname{TC}(x)
+    concept: transitive-closure
+    volume: F9
+  - latex: '\mathrm{WF}'
+    meaning: the class of the well-founded sets, the union of the stages V_\alpha
+    volume: F9
+  - latex: '\omega_1^M'
+    meaning: the least ordinal that is uncountable in a transitive model M
+    concept: countable-transitive-model
+    volume: F9
+  - latex: '. \preccurlyeq .'
+    meaning: elementary substructure, as X \preccurlyeq H(\theta)
+    concept: elementary-substructure
+    volume: F9
+  - latex: '\delta_X'
+    meaning: the countable ordinal X \cap \omega_1 of a countable elementary submodel X
+    volume: F9
+  # N20 Geometric Measure Theory, Chapter 5
+  - latex: '\operatorname{Tan}(\mu, x)'
+    meaning: 'the set of the tangent measures of a Radon measure \mu at the point x'
+    concept: tangent-measure
+    volume: N20
+  # D7 Extremal Combinatorics, Chapter 7
+  - latex: 'f_{.}(.)'
+    meaning: 'the largest number of members of a family of w-sets without a sunflower with r petals, as f_r(w)'
+    concept: sunflower
+    volume: D7
+  - latex: '\mathcal{F}_S'
+    meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
+    volume: D7

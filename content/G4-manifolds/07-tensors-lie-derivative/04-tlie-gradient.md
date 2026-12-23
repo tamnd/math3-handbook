@@ -34,7 +34,7 @@ The properties of the gradient in N2 come from @eq:tlie-gradient and hold on eac
 
 The gradient depends on the metric, while the differential does not. On a submanifold of $\mathbb{R}^N$ with the induced metric it is a projection.
 
-::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere)
+::: proposition prop:tlie-gradient-height (The gradient of the height on the sphere) {lean="none: this library has not stated it yet"}
 Let $M \subseteq \mathbb{R}^N$ be an embedded submanifold with the induced metric, and let $f = F|_M$ for a smooth function $F$ on an open set of $\mathbb{R}^N$ that contains $M$. Then $\operatorname{grad} f(p)$ is the orthogonal projection of $\nabla F(p)$ onto $T_pM$. For the height $h(x, y, z) = z$ on the round $S^2$,
 $$ \operatorname{grad} h(p) = \mathbf{e}_3 - z \, p , \qquad p = (x, y, z) . $$ {#eq:tlie-gradient-height}
 This field is $0$ only at the poles. At every other point it is tangent to the meridian through $p$, it points to the north pole, and it has the length $\sqrt{1 - z^2}$.

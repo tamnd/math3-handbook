@@ -1,7 +1,7 @@
 ---
 title: "Tính phi vị từ"
 source: content/F7-type-theory/05-system-f/05-sysf-impredicative.md
-source_hash: "97b71dcb"
+source_hash: "4ddc952c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các phép mã hóa của @sec:sysf-encodings dựa vào điều này. Hàm đ�
 
 Trong phép tính λ có kiểu đơn giản, một kiểu có thể được đọc như một tập hợp: một nguyên tử như một tập hợp bất kỳ, và $A \to B$ như tập hợp mọi hàm từ tập hợp của $A$ tới tập hợp của $B$. Khi đó một hạng thức là một hàm, và các hạng thức β-bằng nhau là cùng một hàm. Với Hệ F, cách đọc này thất bại.
 
-::: theorem thm:sysf-reynolds (Reynolds)
+::: theorem thm:sysf-reynolds (Reynolds) {lean="none: phát biểu nói về các mô hình của System F trong lý thuyết tập hợp cổ điển, mà Lean không định nghĩa"}
 Giả sử một mô hình của Hệ F trong lý thuyết tập hợp cổ điển gán cho mỗi kiểu một tập hợp và cho mỗi hạng thức một phần tử của tập hợp đó, một khi các biến tự do đã được gửi tới các tập hợp và các phần tử. Giả sử mô hình có các tính chất sau:
 1. một biến kiểu cho tập hợp mà nó được gửi tới, và $A \to B$ cho tập hợp mọi hàm từ tập hợp của $A$ tới tập hợp của $B$;
 2. một phần tử của tập hợp của $\forall X.A$ cho một phần tử của tập hợp của $A$ với mỗi tập hợp mà $X$ được gửi tới, và được xác định bởi các phần tử đó;

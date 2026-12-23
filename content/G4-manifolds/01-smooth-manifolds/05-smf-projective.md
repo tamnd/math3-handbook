@@ -18,7 +18,7 @@ The value does not depend on the choice of $\mathbf{x}$ on the line, since the f
 The affine charts of $\mathbb{R}P^2$. A line $\ell$ through $0$ meets the planes $x = 1$, $y = 1$ and $z = 1$ in one point each, which give its coordinates in the three charts. The dashed line $\ell'$ lies in the plane $x = 0$. It misses the plane $x = 1$, so it is not in the domain $U_1$.
 :::
 
-::: theorem thm:smf-projective (The projective space is a manifold)
+::: theorem thm:smf-projective (The projective space is a manifold) {lean="none: Mathlib has the projective space of a vector space, but not its structure as a manifold"}
 $\mathbb{R}P^n$ is a compact topological $n$-manifold, and the $n + 1$ affine charts form a smooth atlas of it. Their transition maps are
 $$ \varphi_j \circ \varphi_i^{-1}(\mathbf{u}) = \varphi_j[\mathbf{v}] , \qquad \mathbf{v} = (u^1, \dots, u^{i-1}, 1, u^i, \dots, u^n) , $$
 on the open set of the $\mathbf{u}$ with $v^j \ne 0$.
@@ -56,7 +56,7 @@ Indeed, the projection of $S$ onto $P$ along $Q$ is one to one, since its kernel
 
 In coordinates, choose $k$ of the $n$ indices, a set $I$, and let $P$ be spanned by the coordinate vectors $\mathbf{e}_i$ with $i \in I$ and $Q$ by the others. A subspace $S$ is the column space of an $n \times k$ matrix $X$ of rank $k$. Then $S \in U_Q$ exactly when the $k \times k$ matrix $X_I$ of the rows with indices in $I$ is invertible. The matrix $X X_I^{-1}$ spans $S$ too, and its rows with indices in $I$ form the identity matrix. Its other $n - k$ rows form the $(n - k) \times k$ matrix of $A$.
 
-::: proposition prop:smf-grassmannian-dimension (The Grassmannian is a manifold of dimension $k(n - k)$)
+::: proposition prop:smf-grassmannian-dimension (The Grassmannian is a manifold of dimension $k(n - k)$) {lean="none: Mathlib has no smooth structure on the Grassmannian"}
 The charts $(U_Q, \varphi_{P,Q})$, for all the splittings $\mathbb{R}^n = P \oplus Q$ with $\dim P = k$, satisfy the conditions of @thm:smf-chart-lemma. So $\mathrm{Gr}(k, \mathbb{R}^n)$ is a smooth manifold of dimension $k(n - k)$. For $k = 1$ it is $\mathbb{R}P^{n-1}$, with the same topology and the same smooth structure.
 :::
 

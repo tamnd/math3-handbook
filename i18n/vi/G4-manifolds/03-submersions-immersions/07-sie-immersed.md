@@ -1,7 +1,7 @@
 ---
 title: Đa tạp con dìm
 source: content/G4-manifolds/03-submersions-immersions/07-sie-immersed.md
-source_hash: "5e421126"
+source_hash: "b079ade2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy $E$ có hai cấu trúc $E_\beta$ và $E_{\tilde\beta}$ của đa tạp co
 
 Cho $S \subseteq M$ là một đa tạp con và $G \colon P \to M$ là một ánh xạ trơn có giá trị trong $S$. Khi xem là ánh xạ vào $S$, $G$ có trơn không? Với đa tạp con nhúng, câu trả lời luôn là có. Với đa tạp con dìm, tính liên tục là trở ngại duy nhất.
 
-::: theorem thm:sie-immersed-smooth (Ánh xạ vào đa tạp con)
+::: theorem thm:sie-immersed-smooth (Ánh xạ vào đa tạp con) {lean="none: chứng minh cần định lý bản đồ lát cắt, mà thư viện này chưa phát biểu"}
 Cho $S \subseteq M$ là một đa tạp con dìm và $G \colon P \to M$ là một ánh xạ trơn với $G(P) \subseteq S$.
 
 1. Nếu $G$ liên tục khi xem là ánh xạ vào $S$ thì nó trơn khi xem là ánh xạ vào $S$.

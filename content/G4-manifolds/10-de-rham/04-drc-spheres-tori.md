@@ -6,7 +6,7 @@ Chapter 9 showed that the area form of $S^2$ is closed and not exact, since its 
 
 ## The spheres
 
-::: theorem thm:drc-spheres (Cohomology of the spheres)
+::: theorem thm:drc-spheres (Cohomology of the spheres) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $n \ge 1$. Then $H^k(S^n) \cong \mathbb{R}$ for $k = 0$ and $k = n$, and $H^k(S^n) = 0$ for all other $k$. The class of the volume form of $S^n$ spans $H^n(S^n)$.
 :::
 
@@ -23,7 +23,7 @@ The case $n = 1$ is @prop:drc-circle. Let $n \ge 2$, and assume the result for $
 
 The torus $T^2 = S^1 \times S^1$ has the angle coordinates $\theta$ and $\varphi$, defined up to multiples of $2\pi$. The forms $d\theta$ and $d\varphi$ are closed $1$-forms on $T^2$, and $d\theta \wedge d\varphi$ is a $2$-form. Let $a$ be the loop $t \mapsto (t, 0)$ and $b$ the loop $t \mapsto (0, t)$ for $t \in [0, 2\pi]$, the two loops of @fig:drc-opening.
 
-::: proposition prop:drc-torus (The torus)
+::: proposition prop:drc-torus (The torus) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 $H^0(T^2) \cong \mathbb{R}$. $H^1(T^2) \cong \mathbb{R}^2$, with the basis $[d\theta], [d\varphi]$, and the class of a closed $1$-form $\omega$ is $\frac{1}{2\pi} \big( \int_a \omega \big) [d\theta] + \frac{1}{2\pi} \big( \int_b \omega \big) [d\varphi]$. $H^2(T^2) \cong \mathbb{R}$, spanned by $[d\theta \wedge d\varphi]$.
 :::
 
@@ -42,7 +42,7 @@ holds, with $[\omega] \otimes [\eta] \mapsto [\pi_M^*\omega \wedge \pi_N^*\eta]$
 
 ## Betti numbers
 
-::: definition def:drc-betti-number (Betti number)
+::: definition def:drc-betti-number (Betti number) {lean="none: the definition uses de Rham cohomology, which Mathlib does not have"}
 Let $M$ be a manifold. If $H^k(M)$ has finite dimension, the **Betti number** $b_k(M) = \dim H^k(M)$. If all the Betti numbers are finite, the **Euler characteristic of a manifold** $M$ of dimension $n$ is
 $$ \chi(M) = \sum_{k=0}^n (-1)^k b_k(M) . $$ {#eq:drc-euler-characteristic}
 :::

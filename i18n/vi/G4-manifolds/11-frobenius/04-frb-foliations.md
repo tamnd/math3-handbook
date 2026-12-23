@@ -1,7 +1,7 @@
 ---
 title: Phân lá
 source: content/G4-manifolds/11-frobenius/04-frb-foliations.md
-source_hash: "15ffc5dd"
+source_hash: "0fc29029"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,23 +14,23 @@ Phân lá của $\mathbb{R}^3 \setminus \{0\}$ bởi các mặt cầu. (a) Ba m�
 
 ## Các lá
 
-::: definition def:frb-foliation (Phân lá)
+::: definition def:frb-foliation (Phân lá) {lean="none: thư viện này chưa có phân lá"}
 Một **phân lá** số chiều $k$ của $M$ là một họ các đa tạp con dìm số chiều $k$ rời nhau, liên thông, khác rỗng, gọi là **các lá của phân lá**, có hợp bằng $M$, với tính chất sau. Mỗi điểm của $M$ có một bản đồ $(U, (x^i))$ trong đó mỗi lá cắt $U$ theo một hợp của các lát $x^{k+1} = c^{k+1}, \dots, x^n = c^n$.
 :::
 
 Các mặt phẳng tiếp xúc của các lá của một phân lá tạo thành một phân bố. Các bản đồ trong định nghĩa là phẳng đối với phân bố đó, nên nó đối hợp theo @thm:frb-frobenius. Điều ngược lại cần đến các đa tạp tích phân lớn nhất.
 
-::: definition def:frb-leaf (Lá của một phân bố)
+::: definition def:frb-leaf (Lá của một phân bố) {lean="none: thư viện này chưa có lá của phân bố"}
 Cho $\mathcal{D}$ là một phân bố trên $M$. Một lá của $\mathcal{D}$ là một đa tạp tích phân liên thông của $\mathcal{D}$ chứa mọi đa tạp tích phân liên thông của $\mathcal{D}$ mà nó cắt.
 :::
 
-::: theorem thm:frb-global-frobenius (Định lý Frobenius toàn cục)
+::: theorem thm:frb-global-frobenius (Định lý Frobenius toàn cục) {lean="none: chứng minh cần định lý Frobenius, mà Mathlib không có"}
 Cho $\mathcal{D}$ là một phân bố đối hợp hạng $k$ trên $M$. Qua mỗi điểm của $M$ có đúng một lá của $\mathcal{D}$. Các lá này là các lá của một phân lá số chiều $k$ của $M$, có các mặt phẳng tiếp xúc là $\mathcal{D}$. Mỗi lá cắt mỗi bản đồ phẳng theo không quá đếm được lát.
 :::
 
 Ta phát biểu định lý này mà không chứng minh; xem [@lee2013, Theorem 19.21]. Lá qua $p$ là tập các điểm mà một đường cong trơn từng khúc tiếp xúc với $\mathcal{D}$ nối được với $p$. Công việc chính là trang bị cho tập này một tôpô và một cấu trúc trơn, từ các lát của các bản đồ phẳng. Một lá là một đa tạp con dìm, như trong @sec:sie-immersed, và nó không nhất thiết là nhúng. Tính đếm được đến từ tôpô đếm được thứ hai của $M$.
 
-::: proposition prop:frb-spheres-foliation (Các mặt cầu)
+::: proposition prop:frb-spheres-foliation (Các mặt cầu) {lean="none: phát biểu dùng phân lá, mà thư viện này chưa định nghĩa"}
 Các lá của các mặt phẳng $\mathcal{D}_p = p^\perp$ trên $\mathbb{R}^3 \setminus \{0\}$ là các mặt cầu $S_r = \{ \lvert x \rvert = r \}$, $r > 0$. Chúng tạo thành một phân lá số chiều $2$.
 :::
 
@@ -38,7 +38,7 @@ Các lá của các mặt phẳng $\mathcal{D}_p = p^\perp$ trên $\mathbb{R}^3 
 Hàm $F(x) = \lvert x \rvert$ có $dF_p(v) = p \cdot v / \lvert p \rvert$, nên nó là một phép ngập với $\ker dF_p = \mathcal{D}_p$. Theo @thm:sie-regular-level-set mỗi $S_r$ là một đa tạp con nhúng với $T_pS_r = \mathcal{D}_p$, tức một đa tạp tích phân, và nó liên thông. Cho $L$ là một lá qua $p \in S_r$. Đạo hàm của $F$ dọc theo $L$ bằng $0$, vì $dF$ triệt tiêu trên $\mathcal{D}$, và $L$ liên thông, nên $F$ là hằng trên $L$ và $L \subseteq S_r$. Vì $S_r$ là một đa tạp tích phân liên thông cắt $L$, nên cũng có $S_r \subseteq L$. Theo định lý hạng, $F$ là tọa độ cuối của một bản đồ gần mỗi điểm, và bản đồ đó là phẳng.
 :::
 
-::: proposition prop:frb-kronecker-leaves (Phân lá Kronecker)
+::: proposition prop:frb-kronecker-leaves (Phân lá Kronecker) {lean="none: phát biểu dùng lá của phân bố, mà thư viện này chưa định nghĩa"}
 Cho $\alpha \in \mathbb{R}$, và cho $\mathcal{D}$ là phân bố trên $T^2$ sinh bởi $X = \partial/\partial u + \alpha \, \partial/\partial v$, tức hạt nhân của $dv - \alpha \, du$. Các lá của nó là ảnh của các đường cong @eq:vff-kronecker.
 
 1. Nếu $\alpha$ hữu tỉ, mỗi lá là một đường tròn nhúng.

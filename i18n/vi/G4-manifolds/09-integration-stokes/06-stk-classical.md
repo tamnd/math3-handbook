@@ -1,7 +1,7 @@
 ---
 title: Các định lý cổ điển
 source: content/G4-manifolds/09-integration-stokes/06-stk-classical.md
-source_hash: "9bc896cf"
+source_hash: "ead24427"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Lấy bán cầu trên $H$ của $S^2$ với pháp tuyến hướng ra ngoài, v
 
 Trên một tập mở của $\mathbb{R}^3$, Chương 8 đã cho một trường vectơ $\mathbf{F}$ ứng với $1$-dạng $\omega_{\mathbf{F}} = F_1 \, dx + F_2 \, dy + F_3 \, dz$ và $2$-dạng $\Phi_{\mathbf{F}} = i_{\mathbf{F}} \, \mathrm{vol}$, và cho một hàm $g$ ứng với $3$-dạng $g \, \mathrm{vol}$. Khi đó $d$ là gradient, rot và độ phân kỳ (@prop:dfm-grad-curl-div). Tích phân của các dạng này là các tích phân của giải tích vectơ.
 
-::: lemma lem:stk-dictionary (Tích phân đường và thông lượng)
+::: lemma lem:stk-dictionary (Tích phân đường và thông lượng) {lean="none: phát biểu dùng tích phân của một dạng trên một đa tạp, mà thư viện này chưa định nghĩa"}
 1. Với một đường cong compact đã định hướng $C$ có vectơ tiếp tuyến đơn vị $\mathbf{T}$, $\int_C \omega_{\mathbf{F}} = \int_C \mathbf{F} \cdot \mathbf{T} \, ds$.
 2. Với một mặt compact đã định hướng $S$ có pháp tuyến đơn vị $\mathbf{N}$ của định hướng của nó, $\iota^*\Phi_{\mathbf{F}} = (\mathbf{F} \cdot \mathbf{N}) \, dA$, trong đó $dA = \iota^*(i_{\mathbf{N}} \mathrm{vol})$ là dạng diện tích. Vậy $\int_S \Phi_{\mathbf{F}} = \iint_S \mathbf{F} \cdot \mathbf{N} \, dA$, tức thông lượng.
 :::
@@ -30,7 +30,7 @@ Một miền compact có biên trơn trong $\mathbb{R}^n$ là một tập compac
 Một định lý trong ba số chiều. (a) Một đường cong từ $a$ tới $b$, với $\int_C df = f(b) - f(a)$. (b) Một miền phẳng có một lỗ, với biên ngoài ngược chiều kim đồng hồ và biên trong cùng chiều kim đồng hồ, cho định lý Green. (c) Một miền đặc với pháp tuyến hướng ra ngoài trên biên của nó, cho định lý divergence. Trong mỗi ô, biên mang định hướng của @def:stk-boundary-orientation.
 :::
 
-::: proposition prop:stk-green (Định lý Green)
+::: proposition prop:stk-green (Định lý Green) {lean="none: Mathlib chỉ có định lý divergence cho các hình chữ nhật và các hình hộp"}
 Cho $D \subseteq \mathbb{R}^2$ là một miền compact có biên trơn, và cho $P$ và $Q$ trơn gần $D$. Khi đó
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dx \, dy , $$
 trong đó $\partial D$ mang định hướng biên: mỗi đường cong biên chạy sao cho $D$ ở bên trái nó.
@@ -42,7 +42,7 @@ trong đó $\partial D$ mang định hướng biên: mỗi đường cong biên 
 
 Đây là @thm:green-general của N2 cho các biên trơn: đường cong ngoài chạy ngược chiều kim đồng hồ và các đường cong trong chạy cùng chiều kim đồng hồ, như trong @fig:stk-boundary.
 
-::: proposition prop:stk-gauss (Định lý divergence của Gauss)
+::: proposition prop:stk-gauss (Định lý divergence của Gauss) {lean="none: Mathlib chỉ có định lý divergence cho các hình chữ nhật và các hình hộp"}
 Cho $D \subseteq \mathbb{R}^3$ là một miền compact có biên trơn, với pháp tuyến đơn vị hướng ra ngoài $\mathbf{N}$, và cho $\mathbf{F}$ là một trường vectơ trơn gần $D$. Khi đó
 $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} \cdot \mathbf{N} \, dA . $$ {#eq:stk-gauss}
 :::
@@ -53,7 +53,7 @@ $$ \iiint_D \operatorname{div} \mathbf{F} \, dV = \iint_{\partial D} \mathbf{F} 
 
 Điều này cho lại @thm:gauss-general của N2 với các biên trơn. Các miền có cạnh, như hình lập phương, là các đa tạp có góc, như trong @sec:stk-stokes.
 
-::: proposition prop:stk-classical-stokes (Định lý Stokes cho mặt)
+::: proposition prop:stk-classical-stokes (Định lý Stokes cho mặt) {lean="none: chứng minh cần định lý Stokes trên đa tạp, mà Mathlib không có"}
 Cho $S \subseteq \mathbb{R}^3$ là một mặt compact đã định hướng có biên, với pháp tuyến đơn vị $\mathbf{N}$ của định hướng của nó, và cho $\mathbf{F}$ là một trường vectơ trơn gần $S$. Khi đó
 $$ \iint_S (\operatorname{curl} \mathbf{F}) \cdot \mathbf{N} \, dA = \int_{\partial S} \mathbf{F} \cdot \mathbf{T} \, ds , $$
 trong đó $\mathbf{T}$ là vectơ tiếp tuyến đơn vị của định hướng biên: $\mathbf{N} \times \mathbf{T}$ chỉ vào trong $S$.

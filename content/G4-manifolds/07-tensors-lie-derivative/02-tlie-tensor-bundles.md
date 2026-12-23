@@ -28,7 +28,7 @@ Let $M$ be a smooth $n$-manifold. Apply the construction to each tangent space. 
 $$ T^k T^*M = \bigsqcup_{p \in M} T^k(T_p^*M) , $$
 with the projection that sends a tensor on $T_pM$ to $p$. A chart $(U, (x^i))$ gives the basis $\partial/\partial x^i|_p$ of $T_pM$, and so the components of each tensor at $p$. Its natural chart sends a tensor $A$ at $p$ to $(x^1(p), \dots, x^n(p))$ and the $n^k$ components $A_{i_1 \dots i_k}$. The next proposition is @eq:tlie-tensor-change for the bases of two charts.
 
-::: proposition prop:tlie-change-of-components (Change of components)
+::: proposition prop:tlie-change-of-components (Change of components) {lean="none: this library has not stated it yet"}
 Let $(U, (x^i))$ and $(\tilde{U}, (\tilde{x}^j))$ be charts of $M$, and let $A$ be a covariant $k$-tensor at $p \in U \cap \tilde{U}$. Its components in the two charts are related by
 $$ \tilde{A}_{j_1 \dots j_k} = \sum_{i_1, \dots, i_k} A_{i_1 \dots i_k} \, \frac{\partial x^{i_1}}{\partial \tilde{x}^{j_1}}(p) \cdots \frac{\partial x^{i_k}}{\partial \tilde{x}^{j_k}}(p) . $$ {#eq:tlie-change-of-components}
 For $k = 2$ this reads $\tilde{A} = J^{\mathsf T} A J$, where $J$ is the matrix with the entries $J^i_j = \partial x^i/\partial \tilde{x}^j(p)$.

@@ -1,7 +1,7 @@
 ---
 title: Định lý hạng
 source: content/G4-manifolds/03-submersions-immersions/02-sie-rank-theorem.md
-source_hash: "42d3c9d6"
+source_hash: "b0620836"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một ánh xạ tuyến tính có hạng $r$, trong các cơ sở thích hợp, 
 
 ## Phát biểu
 
-::: theorem thm:sie-rank-theorem (Định lý hạng)
+::: theorem thm:sie-rank-theorem (Định lý hạng) {lean="none: Mathlib không có định lý hạng hằng"}
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa các đa tạp có số chiều $m$ và $n$, có hạng không đổi $r$ trên một lân cận của một điểm $p$. Khi đó có một bản đồ $(U, \varphi)$ của $M$ tại $p$ và một bản đồ $(V, \psi)$ của $N$ tại $F(p)$ với $F(U) \subseteq V$ và
 $$ \psi \circ F \circ \varphi^{-1}(x^1, \dots, x^r, x^{r+1}, \dots, x^m) = (x^1, \dots, x^r, 0, \dots, 0) . $$ {#eq:sie-rank-form}
 :::
@@ -42,7 +42,7 @@ Cho $Z \subseteq \mathbb{R}^n$ là ảnh của bản đồ của $N$ tại $F(p)
 
 Một phép dìm có hạng không đổi $m$, và một phép ngập có hạng không đổi $n$. Vậy định lý áp dụng cho chúng mà không cần thêm giả thiết nào, và cho ta các dạng địa phương của chúng.
 
-::: corollary cor:sie-local-forms (Dạng địa phương của phép dìm và phép ngập)
+::: corollary cor:sie-local-forms (Dạng địa phương của phép dìm và phép ngập) {lean="none: chứng minh cần định lý hàm ngược cho đa tạp, mà Mathlib không có"}
 Cho $F \colon M \to N$ trơn, với $m = \dim M$ và $n = \dim N$, và cho $p \in M$.
 
 1. Nếu $F$ là một phép dìm tại $p$ thì có các bản đồ tại $p$ và $F(p)$ trong đó $F$ là $(x^1, \dots, x^m) \mapsto (x^1, \dots, x^m, 0, \dots, 0)$.

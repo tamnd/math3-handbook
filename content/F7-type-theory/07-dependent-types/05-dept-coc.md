@@ -49,7 +49,7 @@ end Dept
 
 Symmetry needs a property chosen for the purpose (@exr:dept-leibniz).
 
-::: theorem thm:dept-coc-sn (Strong normalization of the calculus of constructions)
+::: theorem thm:dept-coc-sn (Strong normalization of the calculus of constructions) {lean="none: the proof of strong normalization for the calculus of constructions is long"}
 Every term that has a type in $\lambda C$ is strongly normalizing.
 :::
 

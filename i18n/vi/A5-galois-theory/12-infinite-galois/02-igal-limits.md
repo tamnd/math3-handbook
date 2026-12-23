@@ -1,7 +1,7 @@
 ---
 title: Giới hạn ngược và nhóm profinite
 source: content/A5-galois-theory/12-infinite-galois/02-igal-limits.md
-source_hash: "d9cd5d0a"
+source_hash: "b0c0bfdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ func Inverses(a, p, k int) []int {
 
 Một đường đi trong cây của @fig:igal-tree là một dãy các chữ số nhị phân $b_1, b_2, \dots$, với $x_k = b_1 + 2b_2 + \dots + 2^{k-1}b_k$. Mọi dãy chữ số đều cho một đường đi. Vậy $\mathbb{Z}_2$ song ánh với tập mọi dãy 0-1. Theo lập luận đường chéo của Cantor (@thm:cantor-diagonal), $\mathbb{Z}_2$ không đếm được. Các số nguyên là các đường đi có dãy chữ số kết thúc bằng toàn số 0 hoặc toàn số 1.
 
-::: proposition prop:igal-zhat-product (Các số nguyên profinite như một tích)
+::: proposition prop:igal-zhat-product (Các số nguyên profinite như một tích) {lean="none: phát biểu so sánh các số nguyên profinite với một tích các số nguyên p-adic, và được để lại cho một lượt sau"}
 Ánh xạ gửi $(a_n)_n \in \widehat{\mathbb{Z}}$ tới họ $\big((a_{\ell^k})_{k \geq 1}\big)_{\ell}$, trên mọi số nguyên tố $\ell$, là một đẳng cấu vành
 $$ \widehat{\mathbb{Z}} \to \prod_{\ell \text{ nguyên tố}} \mathbb{Z}_\ell . $$
 Đặc biệt, $\widehat{\mathbb{Z}}$ không đếm được, trong khi nhóm con $\mathbb{Z}$ của nó đếm được.

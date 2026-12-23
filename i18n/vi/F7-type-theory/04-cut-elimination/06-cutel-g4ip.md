@@ -1,7 +1,7 @@
 ---
 title: Một phép tính không có vòng lặp
 source: content/F7-type-theory/04-cut-elimination/06-cutel-g4ip.md
-source_hash: "faf4e756"
+source_hash: "75444560"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Cây tìm kiếm của một dãy suy diễn phân nhánh hữu hạn: tại m�
 ::: lean thm:cutel-g4ip-terminates
 :::
 
-::: proposition prop:cutel-g4ip-equivalent (G4ip và LJ)
+::: proposition prop:cutel-g4ip-equivalent (G4ip và LJ) {lean="none: chứng minh sự tương đương của G4ip và LJ theo phương pháp của Dyckhoff là dài"}
 Một dãy suy diễn suy dẫn được trong G4ip khi và chỉ khi nó suy dẫn được trong LJ.
 :::
 
@@ -72,7 +72,7 @@ Hàm `ToLJ` là nửa đầu của chứng minh, và `Eliminate` sau đó tạo 
 
 Bộ chứng minh thử các quy tắc theo một thứ tự tiết kiệm công sức: một quy tắc khả nghịch (@sec:cutel-structural) có thể được áp dụng mà không bao giờ phải quay lại. Trong G4ip, mọi quy tắc đều khả nghịch trừ $\mathrm{R}{\vee}_1$, $\mathrm{R}{\vee}_2$ và $\mathrm{L}{\to}{\to}$, và tiền đề phải của $\mathrm{L}{\to}{\to}$ suy dẫn được mỗi khi kết luận của nó suy dẫn được [@dyckhoff1992]. Vì vậy chỉ ba quy tắc này cần thử lại lần thứ hai.
 
-::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip)
+::: algorithm alg:cutel-g4ip (Tìm kiếm trong G4ip) {lean="none: phép tìm kiếm cần danh sách mọi tiền đề của mỗi quy tắc trên một đa tập, một việc dài khi viết bằng Lean"}
 Đầu vào: một dãy suy diễn $\Gamma \Rightarrow C$. Đầu ra: một phép suy dẫn trong G4ip, hoặc một nhánh mà trên đó phép tìm kiếm thất bại.
 
 1. Nếu $C$ là một nguyên tử trong $\Gamma$, hoặc $\bot$ nằm trong $\Gamma$, thì trả về tiên đề hoặc $\mathrm{L}{\bot}$.

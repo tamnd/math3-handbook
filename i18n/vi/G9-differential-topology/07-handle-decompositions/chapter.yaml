@@ -1,0 +1,9 @@
+title: Phân tích quai
+budget: 62
+concepts: [handle-of-index, attaching-sphere, belt-sphere, framing-of-attaching-sphere, handle-decomposition, handle-chain-complex, handle-slide, heegaard-splitting, surgery-on-sphere, trace-of-surgery]
+figures: [g9-hndl-opening, g9-hndl-corner, g9-hndl-parts, g9-hndl-framing, g9-hndl-cross, g9-hndl-order, g9-hndl-matrix, g9-hndl-slide, g9-hndl-surface-edges, g9-hndl-heegaard, g9-hndl-link]
+sources: [kosinski1993, milnor1965b, gompfstipsicz1999, matsumoto2002, heegaard1916, poincare1904, dehn1910, reidemeister1933, singer1933, wallace1960, milnor1961, smale1961, smale1962, lickorish1962, kirby1978, mathlib2026]
+source: content/G9-differential-topology/07-handle-decompositions/chapter.yaml
+source_hash: "bde0d7cc"
+translator: agent
+reviewed_by: ""

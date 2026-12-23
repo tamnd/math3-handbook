@@ -113,7 +113,7 @@ Part IV, Chapters 8 to 12, is about surfaces of least area. Chapters 8 and 9 bui
 
 ## Reading paths
 
-You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n20-chapter-graph checks this section by section. Section 5.2 names a result of Section 4.3 only to compare with it, and a path can leave that result out.
+You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:n20-chapter-graph checks this section by section. Chapter 5 names results of Chapters 3 and 4 only to compare with them or in an example, and a path can leave these places out.
 
 - The shortest path to the milestone, which is also the path to N33 Free Boundary Problems: Sections 1.2 to 1.8, 2.2, 2.3, 2.5 to 2.7, 3.2 to 3.6 and 4.2 to 4.5. Then come Sections 6.2 to 6.9, 10.2 to 10.4, 10.6, 10.7, 11.2 to 11.7 and 12.2 to 12.5.
 - The path to N34 Minimal Surfaces and Min-Max Theory and to G44 Minimal Surfaces and Scalar Curvature: the same sections, and Chapters 8 and 9.

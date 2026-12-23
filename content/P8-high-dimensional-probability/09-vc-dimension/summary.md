@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- Signs replace the law: the mean of the largest error is at most twice the Rademacher complexity (@thm:vcu-symmetrization), and the largest error is near its mean (@prop:vcu-tail).
+- Signs replace the law: the mean of $\sup_f (P_N f - Pf)$ is at most twice the Rademacher complexity (@thm:vcu-symmetrization), and the largest error is near its mean (@prop:vcu-tail).
 - Half-lines have the VC dimension $1$, rectangles $4$, half-spaces of $\mathbb{R}^n$ have $n + 1$ (@prop:vcu-half-spaces), and compact convex sets of the plane $\infty$.
 - A class of dimension $d$ cuts at most $\sum_{k \le d} \binom Nk$ sets out of $N$ points (@thm:vcu-sauer), because it shatters at least as many sets as it has members (@lem:vcu-pajor).
 - The mean of the largest error is at most $2 \sqrt{2 \log(2\Pi(N))/N}$ for every law (@thm:vcu-uniform). One rate for all laws exists exactly for a finite dimension (@thm:vcu-characterization).

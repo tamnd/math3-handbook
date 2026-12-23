@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy nguyên thủy"
 source: content/F7-type-theory/08-inductive-types/03-indt-recursor.md
-source_hash: "1ffee150"
+source_hash: "ba29a6e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Giả thiết $H_l$ là kiểu của lời gọi đệ quy $h_l$, và bước n�
 Một bước ι trên một danh sách. Hàm đệ quy nguyên thủy tại `List.cons 1 [2]` trở thành trường hợp `f` áp dụng cho đầu, đuôi và hàm đệ quy nguyên thủy trên đuôi. Hàm tạo `cons` ở gốc, màu cam, bị tiêu thụ, còn đuôi, màu xanh lam, xuất hiện hai lần: một lần là đối số của `f` và một lần dưới hàm đệ quy nguyên thủy.
 :::
 
-::: proposition prop:indt-iota (Mỗi hàm tạo một bước ι)
+::: proposition prop:indt-iota (Mỗi hàm tạo một bước ι) {lean="none: các bước iota trên cú pháp của hạng thức không được định nghĩa trong Lean, nơi hàm đệ quy là một hàm"}
 Giả sử các đối số đệ quy của các hàm tạo của $T$ có dạng $T\,\vec{p}$, với $r = 0$. Cho $v$ là một hạng thức đóng dựng từ các hàm tạo, và cho $|v|$ là số lần xuất hiện của các hàm tạo của $T$ trong $v$. Cho $\vec{f}$ là các biến. Khi đó mọi dãy bước ι từ $T.\mathrm{rec}\,\vec{f}\,v$ đều hữu hạn, và mỗi dãy cực đại có $|v|$ bước và kết thúc ở một hạng thức không có hàm đệ quy nguyên thủy.
 :::
 

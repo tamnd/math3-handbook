@@ -39,7 +39,7 @@ UIP by based path induction refused: in Id.rec.{1} α x (λ(z : α). λ(q : Id �
 
 A failed proof is not a proof of failure. Hofmann and Streicher gave one by a model [@hofmann1998]. A model of a type theory interprets each type as a mathematical object and each term as an element of it, so that each rule holds. A statement that fails in a model has no proof by the rules. Their **groupoid model** interprets a type as a groupoid, a term as an object of it, and $\mathrm{Id}_A(a, b)$ as the set of arrows from $a$ to $b$.
 
-::: theorem thm:idty-hofmann-streicher (The groupoid model, after Hofmann and Streicher)
+::: theorem thm:idty-hofmann-streicher (The groupoid model, after Hofmann and Streicher) {lean="none: the groupoid model of type theory is not defined in Lean"}
 Intensional Martin-Löf type theory, with Π-types, Σ-types, identity types and a universe, has a model in which each closed type is a groupoid and each closed term $a : A$ is an object of it. The elements of $\mathrm{Id}_A(a, b)$ are the arrows from $a$ to $b$, with $\mathrm{refl}_a$ the identity arrow and J defined by the groupoid structure. In this model the universe can be taken to be the groupoid of the sets and the bijections, so that $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$ has two different elements. So UIP and axiom K are not provable from the rules [@hofmann1998].
 :::
 

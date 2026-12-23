@@ -1,7 +1,7 @@
 ---
 title: Tính bất biến đồng luân và bổ đề Poincaré
 source: content/G4-manifolds/10-de-rham/02-drc-homotopy.md
-source_hash: "2b635d48"
+source_hash: "2ec110e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một phép đồng luân trong mặt phẳng thủng. (a) Đường tròn đơn
 
 Cho $M$ là một đa tạp, và cho $i_t \colon M \to M \times \mathbb{R}$ là ánh xạ $i_t(p) = (p, t)$. Cho $\partial_t$ là trường vectơ trên $M \times \mathbb{R}$ dọc theo nhân tử $\mathbb{R}$. Dòng của nó là $\theta_s(p, t) = (p, t + s)$, và $i_{t+s} = \theta_s \circ i_t$.
 
-::: definition def:drc-homotopy-operator (Toán tử đồng luân)
+::: definition def:drc-homotopy-operator (Toán tử đồng luân) {lean="none: thư viện này chưa có toán tử đồng luân"}
 **Toán tử đồng luân** của $M$ là ánh xạ tuyến tính $K \colon \Omega^k(M \times \mathbb{R}) \to \Omega^{k-1}(M)$, với $k \ge 1$, cho bởi
 $$ K\omega = \int_0^1 i_t^* \big( i_{\partial_t} \omega \big) \, dt . $$ {#eq:drc-homotopy-operator}
 Với $k = 0$, ta đặt $K\omega = 0$.
@@ -24,7 +24,7 @@ Với $k = 0$, ta đặt $K\omega = 0$.
 
 Tích phân được lấy theo từng điểm: tại $p \in M$ và với các vectơ tiếp xúc $v_1, \dots, v_{k-1}$, giá trị của $K\omega$ là $\int_0^1 \omega_{(p, t)}(\partial_t, v_1, \dots, v_{k-1}) \, dt$. Hàm dưới dấu tích phân trơn theo $(p, t)$, nên $K\omega$ là một dạng trơn. Trong tọa độ địa phương $x$ trên $M$, viết $\omega = \sum_I a_I \, dx^I + \sum_J b_J \, dt \wedge dx^J$. Khi đó $K\omega = \sum_J \big( \int_0^1 b_J(x, t) \, dt \big) dx^J$.
 
-::: lemma lem:drc-homotopy-formula (Công thức đồng luân)
+::: lemma lem:drc-homotopy-formula (Công thức đồng luân) {lean="none: phát biểu dùng đạo hàm ngoài trên đa tạp, mà thư viện này chưa định nghĩa"}
 Với mỗi $k$-dạng $\omega$ trên $M \times \mathbb{R}$,
 $$ i_1^*\omega - i_0^*\omega = d(K\omega) + K(d\omega) . $$ {#eq:drc-homotopy-formula}
 :::
@@ -39,7 +39,7 @@ Lấy tích phân từ $t = 0$ đến $t = 1$. Tích phân của vế trái là 
 
 Nhắc lại rằng một đồng luân trơn từ $F$ đến $G$ là một ánh xạ trơn $H \colon M \times \mathbb{R} \to N$ với $H \circ i_0 = F$ và $H \circ i_1 = G$ (@def:pou-smooth-homotopy).
 
-::: theorem thm:drc-homotopy-invariance (Tính bất biến đồng luân)
+::: theorem thm:drc-homotopy-invariance (Tính bất biến đồng luân) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $F, G \colon M \to N$ đồng luân trơn. Khi đó $F^* = G^*$ như các ánh xạ $H^k(N) \to H^k(M)$, với mỗi $k$.
 :::
 
@@ -65,7 +65,7 @@ Một tập $U \subseteq \mathbb{R}^n$ là hình sao đối với $0$ nếu $tx 
 Bổ đề Poincaré. (a) Một tập mở hình sao của $\mathbb{R}^2$ không lồi, với các đoạn thẳng từ tâm $0$ đến một số điểm. Nguyên hàm $f(x) = \int_0^1 \omega_{tx}(x) \, dt$ của một $1$-dạng đóng lấy tích phân dọc theo các đoạn thẳng này. (b) Hình vành khăn không phải là hình sao: đoạn thẳng từ $0$ đến một điểm không nằm trong tập, và dạng góc trên đó không có nguyên hàm.
 :::
 
-::: theorem thm:drc-poincare-lemma (Bổ đề Poincaré)
+::: theorem thm:drc-poincare-lemma (Bổ đề Poincaré) {lean="none: phát biểu dùng đối đồng điều de Rham, mà Mathlib không có"}
 Cho $U \subseteq \mathbb{R}^n$ là một tập mở hình sao đối với $0$. Khi đó $H^0(U) \cong \mathbb{R}$ và $H^k(U) = 0$ với $k \ge 1$.
 :::
 
