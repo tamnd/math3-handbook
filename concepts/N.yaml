@@ -12116,6 +12116,176 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
+- id: invariant-sigma-algebra
+  term:
+    en: invariant σ-algebra
+    vi: σ-đại số bất biến
+  forms:
+    en: [invariant σ-algebras]
+    vi: [các σ-đại số bất biến]
+  home: N16/03-ergodic-theorems/01-bkh-opening
+  prerequisites: [measure-preserving-system, sigma-algebra]
+  mathlib: none
+- id: mean-ergodic-theorem
+  term:
+    en: mean ergodic theorem
+    vi: định lý ergodic trung bình
+  forms:
+    en: [mean ergodic theorems]
+    vi: [các định lý ergodic trung bình]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [birkhoff-average, koopman-operator]
+  mathlib: ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection
+- id: dynamical-coboundary
+  term:
+    en: coboundary of a system
+    vi: đối bờ của hệ
+  forms:
+    en: [coboundary, coboundaries]
+    vi: [đối bờ, các đối bờ]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: maximal-ergodic-theorem
+  term:
+    en: maximal ergodic theorem
+    vi: định lý ergodic cực đại
+  forms:
+    en: [maximal ergodic theorems]
+    vi: [các định lý ergodic cực đại]
+  home: N16/03-ergodic-theorems/04-bkh-maximal
+  prerequisites: [birkhoff-average]
+  mathlib: setIntegral_support_birkhoffMax_nonneg
+- id: pointwise-ergodic-theorem
+  term:
+    en: pointwise ergodic theorem
+    vi: định lý ergodic từng điểm
+  forms:
+    en: [Birkhoff's ergodic theorem, pointwise ergodic theorems]
+    vi: [định lý ergodic của Birkhoff]
+  home: N16/03-ergodic-theorems/05-bkh-pointwise
+  prerequisites: [birkhoff-average, invariant-sigma-algebra, maximal-ergodic-theorem]
+  mathlib: none
+- id: normal-number
+  term:
+    en: normal number
+    vi: số chuẩn tắc
+  forms:
+    en: [normal, normal numbers]
+    vi: [chuẩn tắc, các số chuẩn tắc]
+  home: N16/03-ergodic-theorems/06-bkh-ergodic
+  prerequisites: [pointwise-ergodic-theorem, ergodic-system]
+  mathlib: none
+- id: subadditive-sequence
+  term:
+    en: subadditive sequence
+    vi: dãy dưới cộng tính
+  forms:
+    en: [subadditive sequences]
+    vi: [các dãy dưới cộng tính]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: []
+  mathlib: Subadditive
+- id: subadditive-ergodic-theorem
+  term:
+    en: subadditive ergodic theorem
+    vi: định lý ergodic dưới cộng tính
+  forms:
+    en: [Kingman's subadditive ergodic theorem]
+    vi: [định lý ergodic dưới cộng tính của Kingman]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [subadditive-sequence, pointwise-ergodic-theorem]
+  mathlib: none
+- id: top-lyapunov-exponent
+  term:
+    en: top Lyapunov exponent
+    vi: số mũ Lyapunov lớn nhất
+  forms:
+    en: [top Lyapunov exponents]
+    vi: [các số mũ Lyapunov lớn nhất]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [lyapunov-exponent, subadditive-ergodic-theorem]
+  mathlib: none
+- id: mixing-system
+  term:
+    en: mixing system
+    vi: hệ trộn
+  forms:
+    en: [mixing systems, strongly mixing]
+    vi: [các hệ trộn, trộn mạnh]
+  home: N16/04-mixing/03-wmx-mixing
+  prerequisites: [ergodic-system, koopman-operator]
+  mathlib: none
+- id: convergence-in-density
+  term:
+    en: convergence in density
+    vi: hội tụ theo mật độ
+  forms:
+    en: [converge in density, converges in density]
+    vi: [sự hội tụ theo mật độ]
+  home: N16/04-mixing/04-wmx-weak
+  prerequisites: []
+  mathlib: none
+- id: weakly-mixing-system
+  term:
+    en: weakly mixing system
+    vi: hệ trộn yếu
+  forms:
+    en: [weakly mixing systems, weakly mixing, weak mixing]
+    vi: [các hệ trộn yếu, trộn yếu]
+  home: N16/04-mixing/04-wmx-weak
+  prerequisites: [ergodic-system, mixing-system, convergence-in-density]
+  mathlib: none
+- id: eigenfunction-of-system
+  term:
+    en: eigenfunction of a system
+    vi: hàm riêng của hệ
+  forms:
+    en: [eigenfunctions of a system]
+    vi: [các hàm riêng của hệ]
+  home: N16/04-mixing/05-wmx-eigenfunctions
+  prerequisites: [koopman-operator, weakly-mixing-system]
+  mathlib: none
+- id: van-der-corput-difference
+  term:
+    en: van der Corput difference lemma
+    vi: bổ đề sai phân van der Corput
+  forms:
+    en: [the difference lemma of van der Corput]
+    vi: [bổ đề sai phân của van der Corput]
+  home: N16/04-mixing/06-wmx-orders
+  prerequisites: []
+  mathlib: none
+- id: mixing-of-order-k
+  term:
+    en: mixing of order k
+    vi: trộn bậc k
+  forms:
+    en: [mixing of each order, mixing of higher order]
+    vi: [trộn mọi bậc, trộn bậc cao]
+  home: N16/04-mixing/06-wmx-orders
+  prerequisites: [mixing-system]
+  mathlib: none
+- id: cutting-and-stacking
+  term:
+    en: cutting and stacking
+    vi: cắt và xếp chồng
+  forms:
+    en: [cut and stacked]
+    vi: [phép cắt và xếp chồng]
+  home: N16/04-mixing/07-wmx-chacon
+  prerequisites: [measure-preserving-map]
+  mathlib: none
+- id: chacon-map
+  term:
+    en: Chacon's map
+    vi: phép biến đổi Chacon
+  forms:
+    en: [the map of Chacon]
+    vi: [phép biến đổi của Chacon]
+  home: N16/04-mixing/07-wmx-chacon
+  prerequisites: [cutting-and-stacking, weakly-mixing-system, mixing-system]
+  mathlib: none
 - id: oscillatory-integral
   term:
     en: oscillatory integral
@@ -12295,4 +12465,64 @@
     vi: [giả thuyết Kakeya]
   home: N13/12-kakeya/08-hkk-higher
   prerequisites: [besicovitch-set, hausdorff-dimension]
+  mathlib: none
+- id: strongly-continuous-unitary-group
+  term:
+    en: strongly continuous unitary group
+    vi: nhóm unita liên tục mạnh
+  forms:
+    en: [strongly continuous unitary groups, one-parameter unitary group, one-parameter unitary groups]
+    vi: [các nhóm unita liên tục mạnh, nhóm unita một tham số]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [unitary-operator]
+  mathlib: none
+- id: unitary-group-generator
+  term:
+    en: generator of a unitary group
+    vi: toán tử sinh của nhóm unita
+  forms:
+    en: [generators of unitary groups]
+    vi: [toán tử sinh]
+  home: N12/05-stone-theorem/03-ston-groups
+  prerequisites: [strongly-continuous-unitary-group, self-adjoint-operator]
+  mathlib: none
+- id: stone-theorem
+  term:
+    en: Stone's theorem
+    vi: định lý Stone
+  forms:
+    en: [Stone theorem]
+    vi: []
+  home: N12/05-stone-theorem/04-ston-stone
+  prerequisites: [strongly-continuous-unitary-group, unitary-group-generator, self-adjoint-operator]
+  mathlib: none
+- id: wiener-theorem-atoms
+  term:
+    en: Wiener's theorem on atoms
+    vi: định lý Wiener về các nguyên tử
+  forms:
+    en: [Wiener's theorem]
+    vi: [định lý Wiener]
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [finite-measure, fourier-transform, point-spectrum]
+  mathlib: none
+- id: rage-theorem
+  term:
+    en: RAGE theorem
+    vi: định lý RAGE
+  forms:
+    en: []
+    vi: []
+  home: N12/05-stone-theorem/06-ston-rage
+  prerequisites: [wiener-theorem-atoms, compact-operator, continuous-spectrum]
+  mathlib: none
+- id: trotter-product-self-adjoint
+  term:
+    en: Trotter product formula for self-adjoint operators
+    vi: công thức tích Trotter cho toán tử tự liên hợp
+  forms:
+    en: [Trotter product formula, Trotter formula]
+    vi: [công thức tích Trotter, công thức Trotter]
+  home: N12/05-stone-theorem/07-ston-trotter
+  prerequisites: [stone-theorem, self-adjoint-operator]
   mathlib: none

@@ -1,0 +1,12 @@
+key: goldfeld1974
+type: article
+authors: [Dorian M. Goldfeld]
+title: A Simple Proof of Siegel's Theorem
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 71
+number: 4
+year: 1974
+pages: "1055"
+doi: 10.1073/pnas.71.4.1055
+open: true
+note: "Proves Siegel's lower bound on one page, without algebraic number theory. The abstract names earlier proofs of this kind by Estermann and Chowla."

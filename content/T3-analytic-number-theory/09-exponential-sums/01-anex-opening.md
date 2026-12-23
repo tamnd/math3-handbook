@@ -1,0 +1,49 @@
+---
+title: How much do the terms cancel?
+---
+
+An **exponential sum** is a sum of the form
+$$ S = \sum_{n \in I} a_n \, e(f(n)) $$ {#eq:anex-sum}
+over the integers of an interval $I$, with complex coefficients $a_n$ and a real function $f$, its *phase*. Often all $a_n$ are 1. Then each term has absolute value 1, and $|S|$ is at most the number of terms. This is the *trivial bound*.
+
+## Three sizes
+
+The table continues the three walks of @fig:anex-opening for $\alpha = \frac{\sqrt 5 - 1}{2}$. The last column has the primes $p \le N$ with the weights $\log p$. Its trivial bound is about $N$, by the prime number theorem.
+
+| $N$ | $\sqrt N$ | $\lvert \sum_{n \le N} e(n\alpha) \rvert$ | $\lvert \sum_{n \le N} e(n^2\alpha) \rvert$ | $\lvert \sum_{p \le N} \log p \; e(p\alpha) \rvert$ |
+| --- | --- | --- | --- | --- |
+| $10^3$ | 31.6 | 0.11 | 32.83 | 64.4 |
+| $10^4$ | 100.0 | 0.94 | 45.97 | 167.2 |
+| $10^5$ | 316.2 | 1.02 | 62.19 | 882.4 |
+
+The first sum stays bounded. For the second the quotient by $\sqrt N$ is 1.038, 0.460 and 0.197. The third is larger, but it is still small beside $N$. Now replace $\alpha$ by $\frac13$. One block of three terms gives $1 + 2e(\frac13) = i\sqrt3$. All blocks point in the same direction, and for $N = 10^4$ the sum has the size $5774 = 0.577 N$.
+
+In this chapter a sum is large only if there is a reason, and the reason is a fraction with a small denominator.
+
+## The usual size is the square root
+
+The mean over $\alpha$ shows how large such a sum is for most $\alpha$.
+
+::: proposition prop:anex-mean-square (Mean square)
+Let $m_1, \dots, m_N$ be different integers and $a_1, \dots, a_N$ complex numbers. Then
+$$ \int_0^1 \Big|\sum_{n = 1}^N a_n \, e(m_n \alpha) \Big|^2 d\alpha = \sum_{n = 1}^N |a_n|^2 . $$ {#eq:anex-mean-square}
+:::
+
+::: proof
+The square is $\sum_{n, k} a_n \overline{a_k} \, e((m_n - m_k) \alpha)$. The integral of $e(m\alpha)$ over $[0, 1]$ is 1 for $m = 0$ and 0 for every other integer $m$. Only the terms with $n = k$ stay.
+:::
+
+With $m_n = n^2$ and $a_n = 1$ the mean of $|S|^2$ is $N$. For the primes with weights $\log p$ it is $\sum_{p \le N} \log^2 p$, which is about $N \log N$. So we cannot hope for a bound below $\sqrt N$ that holds for all $\alpha$. A bound near $\sqrt N$ is often only a conjecture.
+
+## A small saving is enough
+
+A bound such as $|S| \le N^{0.99}$ looks weak beside $\sqrt N$. It already proves theorems, because in many problems the sum is an error and the main term has the size $N$.
+
+- The numbers $x_1, x_2, \dots$ are spread evenly modulo 1 if $\frac1N \sum_{n \le N} e(h x_n) \to 0$ for each integer $h \neq 0$ (@sec:anex-primes). Any bound $o(N)$ is enough.
+- In Chapter 1 the error in the sum of $\tau(n)$ for $n \le x$ is $O(\sqrt x)$. It is a sum of about $\sqrt x$ terms $\{\frac xn\} - \frac12$. We reach the exponent $\frac13$.
+- On the line $\sigma = \frac12$ we write $\zeta(s)$ as a sum of $n^{-1/2} e({-\frac{t}{2\pi}} \log n)$ for $n \le t$. The trivial bound gives $O(t^{1/2})$, and we reach $t^{1/6} \log t$.
+
+::: check chk:anex-opening
+1. Find $\sum_{n \le N} e(\frac n4)$ for $N = 100$ and for $N = 102$.
+2. The mean of $|S|^2$ over $\alpha$ is $N$. Can $|S(\alpha)| \le 1$ hold for all $\alpha$ in $[0, 1]$ and $N \ge 2$?
+:::
