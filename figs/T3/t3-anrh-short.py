@@ -23,6 +23,6 @@ def short(c):
         end = ROWS[i + 1][0] if i < 3 else 2032
         pts += [(y, float(t)), (end, float(t))]
     c.path(pts, color="series1", width=1.2)
-    for (y, t, tex), name, pos in zip(ROWS, NAMES, ("right", "above right", "above right", "above left")):
+    for i, ((y, t, tex), name, pos) in enumerate(zip(ROWS, NAMES, ("right", "above right", "above right", "above left"))):
         c.point((y, float(t)), color="series1", r=2.2)
-        c.label((y, float(t)), rf"{tex} \ \text{{{name}}}", pos=pos, size="footnotesize", gap=5)
+        c.label((y, float(t if i < 3 else ROWS[2][1])), rf"{tex} \ \text{{{name}}}", pos=pos, size="footnotesize", gap=5)

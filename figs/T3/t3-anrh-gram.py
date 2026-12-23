@@ -25,7 +25,7 @@ ALT = ("The graph of Z(t) for t from 278.5 to 288. Vertical dashed lines mark th
 @figure("t3-anrh-gram", size=(FULL, 2.8), aspect="auto", alt=ALT)
 def gram_figure(c):
     lo, hi = float(np.floor(Z.min())), float(np.ceil(Z.max()))
-    c.axes(A, B, lo, hi, xlabel="t", ylabel="Z(t)", xticks=(), yticks=[-8, -4, 4, 8] if hi >= 8 else [-8, -4, 4], origin=(A, 0), over=0.2,
+    c.axes(A, B, lo, hi, xlabel="t", ylabel="Z(t)", xticks=(), yticks=[-8, -6, -4, -2, 2], origin=(A, 0), over=0.2,
            zero="0")
     for n, g in zip(N, P):
         c.segment((g, lo), (g, hi), color="muted", dash="dashed", width=0.6)

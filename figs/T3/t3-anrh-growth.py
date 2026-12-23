@@ -22,11 +22,12 @@ ALT = ("Three broken lines over sigma from minus one half to 1.5. All follow the
 def growth(c):
     f = [[(float(x), float(y)) for x, y in p] for p in (CONVEX, SIXTH, LINDELOF)]
     c.axes(-0.5, 1.5, 0, 1, xlabel=r"\sigma", ylabel="", xticks=[-0.5, 0.5, 1, 1.5], xticklabels=[r"-\frac12", r"\frac12", "1", r"\frac32"],
-           yticks=[1 / 6, 0.25, 0.5, 1], yticklabels=[r"\frac16", "", r"\frac12", "1"], origin=(0, 0), over=0.06, zero="0")
+           yticks=[1 / 6, 0.25, 0.5, 1], yticklabels=[r"\frac16", r"\frac14", r"\frac12", "1"], origin=(0, 0), over=0.06, zero="0")
     c.curve(f[0][1:3], color="series2", dash=SHORT, width=1.1)
     c.curve(f[1], color="series3", dash=LONG, width=1.1)
     c.curve(f[2], color="series1", width=1.5)
     c.helper((0, 1 / 6), (0.5, 1 / 6))
+    c.helper((0, 0.25), (0.5, 0.25))
     c.point((0.5, float(BOURGAIN)), color="ink", r=2.0)
     c.label((0.3, 0.35), r"\text{convexity}", pos="above right", size="footnotesize", color="series2")
     c.label((1.0, 0.0), r"\text{Lindel\"of}", pos="above right", size="footnotesize", color="series1", gap=5)
