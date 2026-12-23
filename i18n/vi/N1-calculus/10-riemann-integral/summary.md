@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/N1-calculus/10-riemann-integral/summary.md
-source_hash: "f1563bde"
+source_hash: "6a531ac7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,6 @@ reviewed_by: ""
 | --- | --- | --- |
 | $L(f, P)$ | tổng dưới L(f, P) của một hàm bị chặn f ứng với một phân hoạch P; khi chỉ có f, là tích phân dưới L(f), cận trên đúng của các tổng dưới | @sec:ri-darboux |
 | $U(f, P)$ | tổng trên U(f, P) của một hàm bị chặn f ứng với một phân hoạch P; khi chỉ có f, là tích phân trên U(f), cận dưới đúng của các tổng trên | @sec:ri-darboux |
-| $\int_{a}^{b} f$ | tích phân Riemann của f từ a đến b, viết là \int_a^b f hoặc \int_a^b f(x) \, dx | @sec:ri-definition |
+| $\int_{a}^{b} f$ | tích phân Riemann của $f$ từ $a$ đến $b$, còn viết là $\int_a^b f(x) \, dx$ | @sec:ri-definition |
 | $S(f, P, t)$ | tổng Riemann của f ứng với một phân hoạch P với các điểm đánh dấu t, viết là S(f, P, t) | @sec:ri-riemann-sums |
 | $\operatorname{mesh}(P)$ | đường kính của một phân hoạch, độ rộng lớn nhất của các đoạn con của nó | @sec:ri-riemann-sums |

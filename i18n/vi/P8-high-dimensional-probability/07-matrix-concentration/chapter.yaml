@@ -1,0 +1,9 @@
+title: Các bất đẳng thức tập trung cho ma trận
+budget: 27
+concepts: [loewner-order, operator-monotone-function, golden-thompson-inequality, lieb-concavity-theorem, matrix-bernstein-inequality, matrix-chernoff-inequality, matrix-khinchin-inequality, effective-rank]
+figures: [p8-mci-opening, p8-mci-cone, p8-mci-monotone, p8-mci-golden, p8-mci-lieb, p8-mci-bernstein, p8-mci-diagonal, p8-mci-graph, p8-mci-product]
+sources: [tropp2012, tropp2012b, tropp2015, vershynin2018, bhatia1997, golden1965, thompson1965, lieb1973, lindblad1974, effros2009, ahlswedewinter2002, lustpiquard1986, buchholz2001, buchholz2005, rudelson1999, oliveira2010, loewner1934, bandeira2023, meckes2007, candes2009, jacobi1846, mathlib2026]
+source: content/P8-high-dimensional-probability/07-matrix-concentration/chapter.yaml
+source_hash: "397f650d"
+translator: agent
+reviewed_by: ""

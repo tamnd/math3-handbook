@@ -1,0 +1,12 @@
+key: alonshapira2008
+type: article
+authors: [Noga Alon, Asaf Shapira]
+title: "A characterization of the (natural) graph properties testable with one-sided error"
+journal: SIAM Journal on Computing
+volume: 37
+number: 6
+year: 2008
+pages: 1703-1727
+doi: 10.1137/06064888X
+open: false
+note: "Every hereditary property of graphs can be tested."
