@@ -19,7 +19,7 @@ Let $\mathcal{F}$ be a family of $k$-sets, with $k \ge 1$ and $i < j$. Then $\pa
 :::
 
 ::: proof
-As in @eq:sset-shift-rule, $A^*$ is the set $A$ with $i$ and $j$ exchanged. If $A$ is in $\partial \mathcal{F}$ because of $A = F \setminus \{x\}$, then $A^* \subset F^*$. So $F, F^* \in \mathcal{F}$ gives $A, A^* \in \partial \mathcal{F}$.
+As in @eq:sset-shift-rule, $A^*$ is the set $A$ with $i$ and $j$ exchanged. If $A$ is $F$ without one element, then $A^*$ is $F^*$ without one element.
 
 Let $A \in \partial(S_{ij}(\mathcal{F}))$, so $A = G \setminus \{x\}$ with $G \in S_{ij}(\mathcal{F})$ and $x \in G$. By @eq:sset-shift-rule at least one of $G$ and $G^*$ is in $\mathcal{F}$, so $A \in \partial\mathcal{F}$ or $A^* \in \partial \mathcal{F}$.
 
@@ -79,15 +79,15 @@ We use the same induction, on $k$ and then on $m = \binom{x}{k}$. For $k = 1$ th
 
 *Case 1: $\lvert \mathcal{F}_1 \rvert \ge \binom{x-1}{k-1}$.* Let $\lvert \mathcal{F}_1 \rvert = \binom{x'}{k-1}$ with $x' \ge k - 1$. Then $x' \ge x - 1$, and $\lvert \partial \mathcal{F}_1 \rvert \ge \binom{x'}{k-2} \ge \binom{x-1}{k-2}$ by the induction hypothesis. So $\lvert \partial \mathcal{F} \rvert \ge \binom{x-1}{k-1} + \binom{x-1}{k-2} = \binom{x}{k-1}$.
 
-*Case 2: $\lvert \mathcal{F}_1 \rvert < \binom{x-1}{k-1}$.* Then $\lvert \mathcal{F}_0 \rvert > \binom{x-1}{k}$. Since $\mathcal{F}_0$ has a member, $\lvert \mathcal{F}_0 \rvert = \binom{x'}{k}$ with $x' \ge k$. Also $x' > x - 1$: this is clear for $x - 1 < k$, and otherwise the function increases. By the induction hypothesis for $\mathcal{F}_0$, which has fewer than $m$ members, $\lvert \partial \mathcal{F}_0 \rvert \ge \binom{x'}{k-1} \ge \binom{x-1}{k-1} > \lvert \mathcal{F}_1 \rvert$. This contradicts $\partial \mathcal{F}_0 \subseteq \mathcal{F}_1$.
+*Case 2: $\lvert \mathcal{F}_1 \rvert < \binom{x-1}{k-1}$.* Then $\lvert \mathcal{F}_0 \rvert > \binom{x-1}{k}$. Since $\mathcal{F}_0$ has a member, $\lvert \mathcal{F}_0 \rvert = \binom{x'}{k}$ with $x' \ge k$. Also $x' > x - 1$: for $x - 1 < k$ this follows from $x' \ge k$, and otherwise the function increases. By the induction hypothesis for $\mathcal{F}_0$, which has fewer than $m$ members, $\lvert \partial \mathcal{F}_0 \rvert \ge \binom{x'}{k-1} \ge \binom{x-1}{k-1} > \lvert \mathcal{F}_1 \rvert$. This contradicts $\partial \mathcal{F}_0 \subseteq \mathcal{F}_1$.
 :::
 
 ::: example ex:sset-seven-triples (Seven triples)
-Let $k = 3$ and $m = 7$. The cascade is $7 = \binom{4}{3} + \binom{3}{2}$, so the shadow has at least $\binom{4}{2} + \binom{3}{1} = 9$ pairs. In the form of Lovász we solve $\binom{x}{3} = 7$ and get $x \approx 4.572$. Then $\binom{x}{2} \approx 8.17$, and since the shadow has an integer number of pairs, the bound is again 9. For $m = 5$ both bounds give 8, since $x \approx 4.202$ and $\binom{x}{2} \approx 6.73$ gives only 7. So here the form of Lovász is weaker.
+Let $k = 3$ and $m = 7$. The cascade is $7 = \binom{4}{3} + \binom{3}{2}$, so the shadow has at least $\binom{4}{2} + \binom{3}{1} = 9$ pairs. In the form of Lovász we solve $\binom{x}{3} = 7$ and get $x \approx 4.572$. Then $\binom{x}{2} \approx 8.17$, and since the shadow has an integer number of pairs, the bound is again 9. For $m = 5$ the exact bound is 8. Here $x \approx 4.215$ and $\binom{x}{2} \approx 6.77$, so the form of Lovász gives only 7.
 :::
 
 ::: figure fig:sset-kruskal-katona {fig=d7-sset-kruskal-katona width=1}
-The smallest shadow of $m$ triples, for $0 \le m \le 35$. The points are the exact values $\partial_3(m)$. The curve is the bound of Lovász, $\binom{x}{2}$ with $m = \binom{x}{3}$. It meets the points at $m = 1, 4, 10, 20, 35$, where $x$ is an integer. The long flat steps end at these places.
+The smallest shadow of $m$ triples, for $0 \le m \le 35$. The points are the exact values $\partial_3(m)$. The curve is the bound of Lovász, $\binom{x}{2}$ with $m = \binom{x}{3}$. It meets the points at $m = 1, 4, 10, 20, 35$, where $x$ is an integer. At $m = 4, 10, 20, 35$ a flat step ends, and the next triple needs a new element.
 :::
 
 @fig:sset-kruskal-katona compares the two bounds.
@@ -96,12 +96,12 @@ The smallest shadow of $m$ triples, for $0 \le m \le 35$. The points are the exa
 
 The bound in @thm:sset-ekr follows from the theorem of Kruskal and Katona. This was seen by D. E. Daykin. Let $\mathcal{F}$ be an intersecting family of $k$-sets in $[n]$ with $n \ge 2k$. Suppose that $\lvert \mathcal{F} \rvert \ge \binom{n-1}{k-1} + 1$. The complements of the members form a family $\mathcal{G}$ of $(n-k)$-sets with at least $\binom{n-1}{n-k}$ members. Two members of $\mathcal{F}$ meet, so no member of $\mathcal{F}$ is a subset of a member of $\mathcal{G}$.
 
-We take the shadow $n - 2k$ times and come from size $n - k$ to size $k$. Each time the form of Lovász with $x = n - 1$ applies, since the family has at least $\binom{n-1}{r}$ sets of size $r$. At the end we have at least $\binom{n-1}{k}$ sets of size $k$, and none of them is in $\mathcal{F}$. Together with $\mathcal{F}$ there are at least
+We take the shadow $n - 2k$ times and come from size $n - k$ to size $k$. A family with at least $\binom{n-1}{r}$ sets of size $r$ has a shadow with at least $\binom{n-1}{r-1}$ sets, by @cor:sset-lovasz-form with $x = n - 1$ for a part of the family. At the end we have at least $\binom{n-1}{k}$ sets of size $k$, and none of them is in $\mathcal{F}$. Together with $\mathcal{F}$ there are at least
 $$ \binom{n-1}{k} + \binom{n-1}{k-1} + 1 = \binom{n}{k} + 1 $$
 sets of size $k$ in $[n]$. This is a contradiction.
 
 ::: check chk:sset-kruskal-katona
 1. How many edges does a graph with 12 triangles have at least?
-2. Find a family of 5 triples with a shadow of 8 pairs that is not the family of the first 5 triples, up to the names of the elements.
+2. The first 6 triples in colex order have a shadow of 9 pairs. Find 6 other triples in $[5]$ with the same shadow that are not these triples up to the names of the elements.
 3. Where does the proof of the theorem use that $\mathcal{F}_1$ is not empty?
 :::

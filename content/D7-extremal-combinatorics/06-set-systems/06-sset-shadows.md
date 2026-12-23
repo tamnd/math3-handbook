@@ -74,7 +74,7 @@ Let $k \ge 1$ and $m \ge 0$. The shadow of the first $m$ sets of size $k$ in col
 ::: proof
 We use induction on $k$. For $m = 0$ both families are empty. For $k = 1$ and $m \ge 1$ the shadow is $\{\emptyset\}$, and $\partial_1(m) = \binom{m}{0} = 1$.
 
-Let $k \ge 2$ and $m \ge 1$, let $a = a_k$ be the first number of the cascade, and let $m' = m - \binom{a}{k}$. The first $m$ sets are all $k$-sets in $[a]$ and the sets $G \cup \{a+1\}$, where $G$ is one of the first $m'$ sets of size $k - 1$. These sets $G$ lie in $[a]$, because $a_{k-1} < a$ gives $m' < \binom{a}{k-1}$: the $(k-1)$-set in place $m' + 1$ has the largest element $a_{k-1} + 1 \le a$, or it is $[k-1]$ for $m' = 0$.
+Let $k \ge 2$ and $m \ge 1$, let $a = a_k$ be the first number of the cascade, and let $m' = m - \binom{a}{k}$. The first $m$ sets are all $k$-sets in $[a]$ and the sets $G \cup \{a+1\}$, where $G$ is one of the first $m'$ sets of size $k - 1$. For $m' > 0$ these sets $G$ lie in $[a]$, because the $(k-1)$-set in place $m' + 1$ has the largest element $a_{k-1} + 1 \le a$.
 
 The shadow contains all $(k-1)$-sets in $[a]$, since $a \ge k$. This includes the sets $G$. The other sets of the shadow are $H \cup \{a+1\}$, where $H$ is in the shadow of the first $m'$ sets of size $k - 1$. By the induction hypothesis these $H$ are the first $\partial_{k-1}(m')$ sets of size $k - 2$. So the shadow consists of the first $\binom{a}{k-1} + \partial_{k-1}(m')$ sets of size $k - 1$. This number is $\partial_k(m)$.
 :::
