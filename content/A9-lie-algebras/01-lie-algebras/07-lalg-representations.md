@@ -8,6 +8,9 @@ title: Representations and modules
 A **representation of a Lie algebra** $L$ on a vector space $V$ is a homomorphism of Lie algebras $\rho : L \to \mathfrak{gl}(V)$.
 :::
 
+::: lean def:lalg-representation
+:::
+
 So $\rho([x, y]) = \rho(x)\rho(y) - \rho(y)\rho(x)$ for all $x, y \in L$. The inclusion of $\mathfrak{sl}_n$, $\mathfrak{so}_n$ or $\mathfrak{sp}_{2n}$ in $\mathfrak{gl}_n$ or $\mathfrak{gl}_{2n}$ is a representation, the natural representation. So is the identity map of $\mathfrak{gl}(V)$, on $V$. The zero map is the trivial representation.
 
 ::: proposition prop:lalg-adjoint (The adjoint representation)
@@ -18,6 +21,9 @@ For every Lie algebra $L$, the map $\operatorname{ad} : L \to \mathfrak{gl}(L)$,
 The map is linear. The form @eq:lalg-jacobi-leibniz of the Jacobi identity gives $[x, [y, z]] = [[x, y], z] + [y, [x, z]]$, which rearranged reads
 $$ (\operatorname{ad}[x, y])(z) = [x, [y, z]] - [y, [x, z]] = (\operatorname{ad} x \operatorname{ad} y - \operatorname{ad} y \operatorname{ad} x)(z) . $$
 So $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$, and the kernel is $Z(L)$ by definition.
+:::
+
+::: lean prop:lalg-adjoint
 :::
 
 ::: example ex:lalg-adjoint-sl2 (The adjoint representation of $\mathfrak{sl}_2$)
@@ -38,10 +44,16 @@ When $Z(L) = 0$, the adjoint representation is injective, so $L$ is a Lie algebr
 A **Lie module** over a Lie algebra $L$ is a vector space $V$ with a bilinear map $L \times V \to V$, $(x, v) \mapsto x \cdot v$, such that $[x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v)$ for all $x, y \in L$ and $v \in V$.
 :::
 
+::: lean def:lalg-module
+:::
+
 We also say $L$-module, and we write $xv$ for $x \cdot v$. A representation $\rho$ on $V$ and a module on $V$ are the same thing, with $xv = \rho(x)v$. A submodule of $V$ is a subspace $W$ with $xW \subseteq W$ for all $x \in L$. A homomorphism of modules is a linear map $\varphi : V \to W$ with $\varphi(xv) = x\varphi(v)$.
 
 ::: definition def:lalg-irreducible (Irreducible Lie module)
 An **irreducible Lie module** over $L$ is a nonzero Lie module $V$ whose only submodules are $0$ and $V$.
+:::
+
+::: lean def:lalg-irreducible
 :::
 
 The submodules of the adjoint module are the subspaces $I$ with $[L, I] \subseteq I$, which are the ideals. So the adjoint module of a simple Lie algebra, such as $\mathfrak{sl}_2$ by @thm:lalg-sl2-simple, is irreducible. The natural module $k^2$ of $\mathfrak{sl}_2$ is irreducible over every field. For $v = (a, b) \ne 0$ in a submodule $W$, $ev = (b, 0)$ and $fv = (0, a)$ lie in $W$, so $W$ contains $\mathbf{e}_1$ or $\mathbf{e}_2$. Since $f\mathbf{e}_1 = \mathbf{e}_2$ and $e\mathbf{e}_2 = \mathbf{e}_1$, $W = k^2$. Chapter 2 finds all irreducible modules of finite dimension of $\mathfrak{sl}_2$ over $\mathbb{C}$, one for each dimension.
@@ -66,6 +78,9 @@ $$ (x(y\varphi) - y(x\varphi))(v) = \varphi(yxv - xyv) = -\varphi([x, y]v) = ([x
 For part 4, the map $(v, w) \mapsto xv \otimes w + v \otimes xw$ is bilinear, so @thm:tp-universal gives the action of $x$ on $V \otimes W$. Apply $x$ after $y$:
 $$ x(y(v \otimes w)) = xyv \otimes w + yv \otimes xw + xv \otimes yw + v \otimes xyw . $$
 In $x(y(v \otimes w)) - y(x(v \otimes w))$ the two middle terms cancel, and what is left is $[x, y]v \otimes w + v \otimes [x, y]w = [x, y](v \otimes w)$. The pure tensors span $V \otimes W$, so the rule holds on all of it.
+:::
+
+::: lean prop:lalg-new-modules
 :::
 
 For $V = k^n$, in the dual basis, $x$ acts on $(k^n)^*$ by the matrix $-x^{\mathsf T}$ (@exr:lalg-dual-module).

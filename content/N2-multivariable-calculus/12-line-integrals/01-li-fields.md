@@ -46,6 +46,9 @@ $$ \boldsymbol{\gamma}'(t) = \mathbf{F}(\boldsymbol{\gamma}(t)) \quad \text{for 
 Flow lines are also called integral curves.
 :::
 
+::: lean def:flow-line
+:::
+
 So a flow line is a solution of a system of differential equations. In the plane, with $\boldsymbol{\gamma} = (x, y)$, the system is $x' = P(x, y)$, $y' = Q(x, y)$.
 
 ::: example ex:li-flow-rotation (Flow lines of the rotation field)

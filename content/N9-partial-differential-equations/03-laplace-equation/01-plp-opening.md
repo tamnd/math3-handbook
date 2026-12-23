@@ -54,6 +54,9 @@ In particular, if $u$ is harmonic, then $v$ is harmonic.
 Let $H$ be the matrix of second derivatives of $u$ at the point $\lambda R x + b$. By the chain rule (@thm:chain-rule-rn), used twice, the matrix of second derivatives of $v$ at $x$ is $\lambda^2 R^{\mathsf T} H R$. Its trace is $\Delta v(x)$. The trace of $R^{\mathsf T} H R$ is the trace of $H R R^{\mathsf T} = H$, which is $(\Delta u)(\lambda R x + b)$.
 :::
 
+::: lean prop:plp-rotation
+:::
+
 So we can move a point to the origin and turn a direction into the first axis. Not each linear change of variables is allowed. For $u = x^2 - y^2$ the function $u(2x, y) = 4x^2 - y^2$ has the Laplacian $6$.
 
 ::: check chk:plp-opening

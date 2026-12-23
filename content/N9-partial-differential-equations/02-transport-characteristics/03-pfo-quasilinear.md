@@ -14,12 +14,18 @@ $$ x' = a(x, z) , \qquad z' = c(x, z) $$ {#eq:pfo-system}
 for $(x(s), z(s)) \in W$.
 :::
 
+::: lean def:pfo-characteristic-system
+:::
+
 ::: lemma lem:pfo-graph (Solutions are made of characteristics)
 Let $u$ be a $C^1$ solution of @eq:pfo-quasilinear on an open set $N \subseteq \mathbb{R}^n$, and let $x(s)$ be a solution of $x' = a(x, u(x))$ in $N$. Then $(x(s), u(x(s)))$ solves the characteristic system.
 :::
 
 ::: proof
 Let $z(s) = u(x(s))$. Then $x' = a(x, z)$, and $z' = \sum_i u_{x_i}(x) \, a_i(x, u(x)) = c(x, u(x)) = c(x, z)$.
+:::
+
+::: lean lem:pfo-graph
 :::
 
 Geometrically, the vector $(a, c)$ in $\mathbb{R}^{n+1}$ is tangent to the graph of $u$ at each of its points. The graph is a surface woven from solutions of the system. To build it, take a curve of known points and let the system carry it, as in @fig:pfo-characteristics-3d.
@@ -38,6 +44,9 @@ For $n = 2$ this is a curve with one parameter $y$.
 The data $(\gamma, g)$ are **noncharacteristic** at $y_0 \in V$ for @eq:pfo-quasilinear if the $n \times n$ matrix with the columns
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; a\big( \gamma(y_0), g(y_0) \big) $$
 is invertible.
+:::
+
+::: lean def:pfo-noncharacteristic
 :::
 
 So the first $n - 1$ columns span the tangent space of the surface, and the direction $a$ points out of it. The value $g(y_0)$ is part of the condition, because $a$ depends on it. For a linear equation of the first order, a surface that is characteristic in the sense of @def:pcl-characteristic-surface is one whose tangent spaces all contain $a$.

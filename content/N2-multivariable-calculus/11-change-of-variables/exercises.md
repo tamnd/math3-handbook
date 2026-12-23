@@ -95,6 +95,9 @@ Estimate the volume $\omega_n$ of the unit ball in $\mathbb{R}^n$ by Monte Carlo
 In Mathlib, `polarCoord` is the polar map as a partial homeomorphism of `ℝ × ℝ`, and `integral_comp_polarCoord_symm` is @thm:polar-integral for the integral of Lebesgue over the whole plane, `∫ p in polarCoord.target, p.1 • f (polarCoord.symm p) = ∫ p, f p`. The target is `Set.Ioi 0 ×ˢ Set.Ioo (-π) π`. Prove in Lean that the integral over `ℝ × ℝ` of the function that is 1 on the set `{p | p.1 ^ 2 + p.2 ^ 2 < 1}` and 0 elsewhere is `π`. Note that the norm on `ℝ × ℝ` in Mathlib is the max norm, so the ball of radius 1 there is a square, and we must write the disc by its equation.
 :::
 
+::: lean exr:cov-disc-lean
+:::
+
 ::: exercise exr:cov-full-proof {level=4 source=schwartz1954}
 This exercise completes the proof of @thm:change-of-variables. The formula with the Jacobian determinant goes back to Jacobi in 1841 [@jacobi1841]. The proof with small cubes and the inverse map, which @sec:cov-theorem follows, is close to the one that Schwartz published in 1954 [@schwartz1954].
 

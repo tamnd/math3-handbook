@@ -10,14 +10,23 @@ This section defines the differentials of Section 3.1 and their orders in genera
 A **holomorphic differential** on a Riemann surface $X$ is a form $\omega$ of type $(1, 0)$ that is $f(z) \, dz$ with $f$ holomorphic in each chart $z$. The complex vector space of the holomorphic differentials on $X$ is written $\Omega(X)$.
 :::
 
+::: lean def:sdf-holomorphic-differential
+:::
+
 By @eq:sdf-chart-change, if $\omega = f \, dz = g \, dw$, then $f = g \, w'$ with $w'$ holomorphic. So it is enough to check the charts of one atlas. If $\omega$ is holomorphic and $h$ is a holomorphic function, then $h \omega$ is a holomorphic differential, and so is $dh$ by @prop:sdf-holomorphic-dbar.
 
 ::: definition def:sdf-meromorphic-differential (Meromorphic differential)
 A **meromorphic differential** on $X$ is a holomorphic differential $\omega$ on $X \setminus P$, where $P \subset X$ is a set without limit points in $X$, with this property. In a chart $z$ at each $p \in P$ the coefficient $f$ of $\omega = f \, dz$ has a pole at $p$. The points of $P$ are the poles of $\omega$.
 :::
 
+::: lean def:sdf-meromorphic-differential
+:::
+
 ::: definition def:sdf-order (Order of a differential)
 Let $\omega$ be a meromorphic differential that is not $0$, and let $\omega = f \, dz$ in a chart $z$ at $p$. The order $\operatorname{ord}_p \omega$ is the order at $p$ of the meromorphic function $f$ (@eq:rsurf-order). The point $p$ is a zero of order $k$ if $\operatorname{ord}_p \omega = k > 0$, and a pole of order $k$ if $\operatorname{ord}_p \omega = -k < 0$.
+:::
+
+::: lean def:sdf-order
 :::
 
 In another chart $g = f / w'$, and $w'$ is holomorphic and not $0$ at $p$. So the order does not depend on the chart. The order is finite: if $f$ were $0$ near $p$, the set of points near which $\omega$ is $0$ would be open and not empty. By @prop:rsurf-identity in charts it would also be closed, and $\omega$ would be $0$ on the connected surface $X$. In the same way, the zeros of $\omega$ have no limit point. So on a compact $X$ there are finitely many zeros and poles.

@@ -1,7 +1,7 @@
 ---
 title: "Trường hàm"
 source: content/G6-riemann-surfaces/08-algebraic-curves/02-acrv-function-field.md
-source_hash: "7fa22fab"
+source_hash: "3a407a62"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:acrv-function-field (Trường hàm)
 Cho $X$ là một mặt Riemann compact. **Trường hàm của một mặt Riemann** $X$ là tập $\mathcal{M}(X)$ các hàm phân hình trên $X$, với phép cộng và phép nhân các hàm.
+:::
+
+::: lean def:acrv-function-field
 :::
 
 Đây là một trường. Nếu $f \neq 0$ thì các không điểm của $f$ cô lập theo @prop:rsurf-identity, nên $1/f$ là một hàm phân hình. Các hằng số lập thành một trường con $\mathbb{C}$ của $\mathcal{M}(X)$. Theo @prop:rsurf-sphere-functions, $\mathcal{M}(\mathbb{P}^1) = \mathbb{C}(z)$, trường các thương của $\mathbb{C}[z]$ (@def:idom-field-of-fractions).

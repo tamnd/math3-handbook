@@ -1,7 +1,7 @@
 ---
 title: "Kiểu hữu hạn"
 source: content/G13-schemes/05-properties-of-morphisms/03-mph-finite-type.md
-source_hash: "bd3f3287"
+source_hash: "242b9da2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Vành $\mathbb{Z}[1/2]$ được sinh trên $\mathbb{Z}$ bởi một phần tử
 
 Với một vành Noether $A$, hai khái niệm trùng nhau, vì $A[x_1, \dots, x_n]$ là Noether. Nói chung chúng khác nhau. Cho $A = k[x_1, x_2, \dots]$ và $B = A/(x_1, x_2, \dots) = k$. Khi đó $B$ được sinh mà không cần phần tử nào, nhưng hạt nhân của $A \to B$ không hữu hạn sinh. Một cách chọn khác các phần tử sinh có thể cho một hạt nhân hữu hạn sinh không? Mệnh đề tiếp theo nói là không.
 
-::: proposition prop:mph-presentation (Cách chọn các phần tử sinh không quan trọng)
+::: proposition prop:mph-presentation (Cách chọn các phần tử sinh không quan trọng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $B$ là một $A$-đại số có trình bày hữu hạn, và cho $\varphi : A[y_1, \dots, y_m] \to B$ là một toàn ánh bất kỳ của các $A$-đại số. Khi đó $\ker\varphi$ là một iđêan hữu hạn sinh.
 :::
 
@@ -24,7 +24,7 @@ Khi đó $\varphi$ gửi chúng đến $f_l(\bar{x}) = 0$ và $\varphi(y_j) - Q_
 Theo loại hệ thức thứ nhất, $\bar{x}_i \mapsto P_i$ xác định một đồng cấu $\psi : B \to A[y_1, \dots, y_m]/J'$. Hợp thành $\psi \circ \varphi$ gửi $y_j$ đến $Q_j(P_1, \dots, P_n)$, và đây là lớp của $y_j$ theo loại hệ thức thứ hai. Vậy $\psi \circ \varphi$ là ánh xạ thương. Do đó mỗi phần tử của $\ker\varphi$ nằm trong $J'$.
 :::
 
-::: lemma lem:mph-algebra-pieces (Kiểu hữu hạn trên các mảnh)
+::: lemma lem:mph-algebra-pieces (Kiểu hữu hạn trên các mảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A \to B$ là một đồng cấu vành.
 
 1. Nếu $B$ có kiểu hữu hạn trên $A$ và $C$ có kiểu hữu hạn trên $B$ thì $C$ có kiểu hữu hạn trên $A$. Với mỗi $A \to A'$, vành $B \otimes_A A'$ có kiểu hữu hạn trên $A'$. Vành $A_a$ có kiểu hữu hạn trên $A$.
@@ -48,7 +48,7 @@ Cho $f : X \to Y$ là một cấu xạ giữa các lược đồ. Nó *có kiể
 Nó *có trình bày hữu hạn địa phương* nếu các đại số này có trình bày hữu hạn. Nó là một **cấu xạ trình bày hữu hạn** nếu nó còn là tựa compact và tựa tách.
 :::
 
-::: proposition prop:mph-finite-type-test (Một cặp phủ là đủ)
+::: proposition prop:mph-finite-type-test (Một cặp phủ là đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Y = \bigcup_i V_i$ là một phủ mở afin, và với mỗi $i$ cho $f^{-1}(V_i) = \bigcup_j U_{ij}$ là một phủ mở afin. Nếu mỗi $\mathcal{O}_X(U_{ij})$ có kiểu hữu hạn trên $\mathcal{O}_Y(V_i)$ thì $f$ có kiểu hữu hạn địa phương. Điều tương tự đúng cho trình bày hữu hạn.
 :::
 
@@ -86,7 +86,7 @@ Ta trở lại với các ảnh. Trong một không gian Noether $X$, một [[co
 
 Các cấu xạ kiểu hữu hạn giữa các lược đồ Noether biến các tập xây dựng được thành các tập xây dựng được. Đây là **định lý Chevalley về ảnh**. Công cụ chính là một bổ đề về các đại số. Trên một tập mở nhỏ của cơ sở, một đại số kiểu hữu hạn là một mở rộng hữu hạn của một vành đa thức.
 
-::: lemma lem:mph-generic-structure (Cấu trúc trên một tập mở nhỏ)
+::: lemma lem:mph-generic-structure (Cấu trúc trên một tập mở nhỏ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A$ là một miền nguyên với trường các thương $K$, và cho $B$ là một $A$-đại số kiểu hữu hạn.
 
 1. Nếu $B \otimes_A K = 0$ thì có một phần tử khác không $a \in A$ với $B_a = 0$.
@@ -125,7 +125,7 @@ Các quyết định đến từ @lem:mph-generic-structure. Đầu tiên $k[x, 
 
 Chứng minh này mang tính kiến thiết, trừ việc chọn một $Z$ tối tiểu. Trong @sec:mph-computing nó trở thành một thuật toán.
 
-::: corollary cor:mph-generic-image (Ảnh ở gần điểm tổng quát)
+::: corollary cor:mph-generic-image (Ảnh ở gần điểm tổng quát) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Y$ là một lược đồ Noether bất khả quy với điểm tổng quát $\eta$, và cho $f : X \to Y$ có kiểu hữu hạn.
 
 1. Nếu thớ tổng quát $X_\eta$ không rỗng thì $f(X)$ chứa một tập mở khác rỗng của $Y$.

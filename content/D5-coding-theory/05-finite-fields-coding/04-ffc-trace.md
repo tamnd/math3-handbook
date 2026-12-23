@@ -17,6 +17,9 @@ The trace $\operatorname{Tr} \colon F \to \mathbb{F}_q$ is $\mathbb{F}_q$-linear
 The trace of a linear map is linear, and so is the map from $a$ to the multiplication by $a$. Since $a^{q^m} = a$, replacing $a$ by $a^q$ only permutes the terms of @eq:ffc-trace. That sum is a polynomial in $a$ of degree $q^{m-1} < q^m$, so it is not zero at every $a$. A linear map to a space of dimension 1 that is not zero is onto. Its kernel has dimension $m - 1$, and each value is taken on one coset of the kernel.
 :::
 
+::: lean prop:ffc-trace-onto
+:::
+
 The element 1 need not have a nonzero trace. We have $\operatorname{Tr}(1) = m$ in $\mathbb{F}_q$, and this is 0 when the characteristic divides $m$, as in $\mathbb{F}_{16}$ over $\mathbb{F}_2$ (@fig:ffc-trace).
 
 ::: figure fig:ffc-trace {fig=d5-ffc-trace width=0.75}
@@ -33,8 +36,14 @@ For every $\mathbb{F}_q$-linear map $\lambda \colon F \to \mathbb{F}_q$ there is
 For $a \in F$ let $\lambda_a(x) = \operatorname{Tr}(ax)$. The map $a \mapsto \lambda_a$ goes from $F$ to its [[dual-space|dual space]] over $\mathbb{F}_q$, and it is linear. If $a \ne 0$, then $ax$ runs through all of $F$, so by @prop:ffc-trace-onto some $\lambda_a(x)$ is not 0. So the map is one to one. Both spaces have dimension $m$, so it is a bijection.
 :::
 
+::: lean thm:ffc-trace-functionals
+:::
+
 ::: definition def:ffc-trace-dual (Trace dual basis)
 Let $\beta_1, \dots, \beta_m$ be a basis of $F$ over $\mathbb{F}_q$. A **trace dual basis** of it is a list $\gamma_1, \dots, \gamma_m$ in $F$ where $\operatorname{Tr}(\gamma_i \beta_j)$ is 1 for $i = j$ and 0 for $i \ne j$.
+:::
+
+::: lean def:ffc-trace-dual
 :::
 
 ::: proposition prop:ffc-trace-dual (Trace dual bases exist and are unique)
@@ -44,6 +53,9 @@ $$ x = \operatorname{Tr}(\gamma_1 x)\, \beta_1 + \dots + \operatorname{Tr}(\gamm
 
 ::: proof
 The condition says that the functional $x \mapsto \operatorname{Tr}(\gamma_i x)$ takes the value 1 at $\beta_i$ and 0 at the other $\beta_j$. There is one such functional, the $i$-th element of the [[dual-basis|dual basis]] in the dual space (@thm:dual-basis). By @thm:ffc-trace-functionals it comes from exactly one $\gamma_i$. The bijection $a \mapsto \lambda_a$ is linear, so the $\gamma_i$ form a basis. The value of the $i$-th dual functional at $x$ is the $i$-th coordinate of $x$, which is @eq:ffc-trace-coordinates.
+:::
+
+::: lean prop:ffc-trace-dual
 :::
 
 ::: example ex:ffc-dual-f4 (Trace dual bases of the field with four elements)

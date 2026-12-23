@@ -1,7 +1,7 @@
 ---
 title: "Nhân Dirichlet"
 source: content/N8-fourier-analysis/02-convergence-summability/02-fejr-dirichlet.md
-source_hash: "36dfbff7"
+source_hash: "10f25d0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:fejr-dirichlet-kernel (Nhân Dirichlet)
 Với $N \ge 0$, **nhân Dirichlet** là đa thức lượng giác
 $$ D_N(t) = \sum_{n=-N}^{N} e^{int} = 1 + 2 \sum_{k=1}^{N} \cos kt . $$
+:::
+
+::: lean def:fejr-dirichlet-kernel
 :::
 
 Đó là nhân của @eq:baire-dirichlet-kernel trong N3, và Chương 1 đã viết $S_N f = D_N * f$.

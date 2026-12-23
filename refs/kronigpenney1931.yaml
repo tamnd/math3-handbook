@@ -1,0 +1,12 @@
+key: kronigpenney1931
+type: article
+authors: [Ralph de Laer Kronig, William George Penney]
+title: Quantum mechanics of electrons in crystal lattices
+journal: Proceedings of the Royal Society of London, Series A
+volume: 130
+number: 814
+year: 1931
+pages: 499-513
+doi: 10.1098/rspa.1931.0019
+open: false
+note: Solves the Schrödinger equation of an electron in a periodic row of square wells exactly, finds the allowed energies from a transcendental equation, and passes to the limit of thin high barriers.

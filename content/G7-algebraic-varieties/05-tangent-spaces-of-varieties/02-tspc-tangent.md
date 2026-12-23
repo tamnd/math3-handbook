@@ -13,6 +13,9 @@ Let $X \subseteq \mathbb{A}^n$ be an affine variety and $p \in X$. The **Zariski
 $$ T_pX = \{ v \in k^n : d_pf(v) = 0 \text{ for all } f \in I(X) \} . $$
 :::
 
+::: lean def:tspc-tangent
+:::
+
 So $v \in T_pX$ says that every equation of $X$ has at least a double zero at $t = 0$ on the line $p + tv$. We draw $T_pX$ as the affine subspace $p + T_pX$, but it is a vector space with the origin at $p$. We say *tangent space* for short.
 
 Let $f_1, \dots, f_m$ generate $I(X)$. For $f = \sum_j g_jf_j$ the product rule gives $d_pf = \sum_j g_j(p) \, d_pf_j$, since $f_j(p) = 0$. So the equations $d_pf_j(v) = 0$ of the generators are enough, and

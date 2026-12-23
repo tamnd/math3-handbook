@@ -1,7 +1,7 @@
 ---
 title: "Các đại số cổ điển"
 source: content/A9-lie-algebras/01-lie-algebras/03-lalg-classical.md
-source_hash: "636eaf58"
+source_hash: "fc0183fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $V$ là một không gian vectơ có số chiều $n$ trên $k$.
 1. Khi lấy các ánh xạ tuyến tính làm phần tử, **đại số Lie tuyến tính tổng quát** $\mathfrak{gl}(V)$ là không gian các ánh xạ tuyến tính $V \to V$ với móc $[x, y] = xy - yx$. Dạng ma trận của nó là $\mathfrak{gl}_n$, các ma trận $n \times n$ trên $k$ với cùng móc ấy.
 2. Trong đó, **đại số Lie tuyến tính đặc biệt** $\mathfrak{sl}_n$ là không gian các $x \in \mathfrak{gl}_n$ với $\operatorname{tr} x = 0$.
 3. Cho $\beta$ là một dạng song tuyến tính không suy biến trên $V$. Nếu $\beta$ đối xứng, **đại số Lie trực giao** $\mathfrak{so}(V, \beta)$ là không gian các $x \in \mathfrak{gl}(V)$ với $\beta(xv, w) + \beta(v, xw) = 0$ với mọi $v, w \in V$. Nếu $\beta$ thay phiên, cùng điều kiện ấy xác định **đại số Lie symplectic** $\mathfrak{sp}(V, \beta)$.
+:::
+
+::: lean def:lalg-classical
 :::
 
 Theo @prop:lalg-associative, $\mathfrak{gl}(V)$ và $\mathfrak{gl}_n$ là các đại số Lie. Với $\mathfrak{sl}_n$, vết của @def:trace có $\operatorname{tr}(xy) = \operatorname{tr}(yx)$, nên $\operatorname{tr}[x, y] = 0$. Với các dạng, nếu $x$ và $y$ thỏa mãn điều kiện, thì $\beta(xyv, w) = -\beta(yv, xw) = \beta(v, yxw)$, và tương tự $\beta(yxv, w) = \beta(v, xyw)$. Trừ hai vế: $\beta([x, y]v, w) = -\beta(v, [x, y]w)$, đó là điều kiện cho $[x, y]$.
@@ -42,6 +45,9 @@ Trên mọi trường, $\dim \mathfrak{gl}_n = n^2$ và $\dim \mathfrak{sl}_n = 
 Các đơn vị ma trận cho $\dim \mathfrak{gl}_n = n^2$. Vết ánh xạ $\mathfrak{gl}_n$ lên $k$, nên hạt nhân $\mathfrak{sl}_n$ của nó có số chiều $n^2 - 1$.
 
 Theo nhận xét trước phát biểu, $\mathfrak{sp}(V, \beta)$ có số chiều $2m(2m + 1)/2 = m(2m + 1)$ của các ma trận đối xứng $2m \times 2m$. Ngoài đặc số $2$, một ma trận phản đối xứng có đường chéo bằng không, nên $\mathfrak{so}(V, \beta)$ có số chiều $n(n - 1)/2$.
+:::
+
+::: lean prop:lalg-classical-dimensions
 :::
 
 Với $x$ có các hàng $(a, b)$ và $(c, d)$, $J_1 x$ có các hàng $(c, d)$ và $(-a, -b)$, và nó đối xứng khi và chỉ khi $d = -a$. Vậy $\mathfrak{sp}_2 = \mathfrak{sl}_2$.
@@ -87,6 +93,9 @@ Vậy $\mathbb{R}^3$ với tích có hướng đẳng cấu với đại số Li
 Ánh xạ này tuyến tính, và nó là một song ánh vì $L_1$, $L_2$, $L_3$ tạo thành một cơ sở. Các phần tử của $\hat{\mathbf{v}} \mathbf{w}$ là $v_2 w_3 - v_3 w_2$, $v_3 w_1 - v_1 w_3$ và $v_1 w_2 - v_2 w_1$, chính là các phần tử của $\mathbf{v} \times \mathbf{w}$ trong @def:cross-product.
 
 Cả hai vế của quy tắc cuối đều song tuyến tính và thay phiên, nên chỉ cần kiểm tra nó trên các cặp $(\mathbf{e}_1, \mathbf{e}_2)$, $(\mathbf{e}_2, \mathbf{e}_3)$, $(\mathbf{e}_3, \mathbf{e}_1)$. Vì $\hat{\mathbf{e}}_i = L_i$, Mục 1.1 và @eq:lalg-cross-basis cho $\widehat{\mathbf{e}_1 \times \mathbf{e}_2} = L_3 = [L_1, L_2]$, và hai cặp còn lại cũng vậy.
+:::
+
+::: lean prop:lalg-so3-cross
 :::
 
 @exr:lalg-so3-cross cho một chứng minh thứ hai. Điều này giải thích hình mở đầu: móc của hai phép quay nhỏ là phép quay nhỏ quanh tích có hướng của hai trục.

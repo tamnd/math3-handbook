@@ -1,7 +1,7 @@
 ---
 title: "Mã đơn hình"
 source: content/D5-coding-theory/03-hamming-golay/04-hgol-simplex.md
-source_hash: "04ca8580"
+source_hash: "8be9c99f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ Mã Hamming có nhiều từ và khoảng cách nhỏ. Mã đối ngẫu của n
 Cho $r \ge 2$. **Mã đơn hình** số chiều $r$ trên $\mathbb{F}_q$ là mã đối ngẫu của $\operatorname{Ham}(r, q)$.
 :::
 
+::: lean def:hgol-simplex
+:::
+
 Theo @thm:lcod-dual-dimension, ma trận kiểm tra $H$ của mã Hamming là một ma trận sinh của mã đơn hình. Vậy các từ mã của nó là các từ $aH = (a \cdot h_1, \dots, a \cdot h_n)$ với $a \in \mathbb{F}_q^r$. Có đúng một chữ cái cho mỗi lớp các vectơ tỉ lệ với nhau.
 
-::: theorem thm:hgol-simplex-weights (Mọi trọng số đều bằng nhau) {lean="none: needs a count of the projective points outside a hyperplane for the row space; the proof is long"}
+::: theorem thm:hgol-simplex-weights (Mọi trọng số đều bằng nhau) {lean="none: chứng minh cần phép đếm các điểm xạ ảnh nằm ngoài một siêu phẳng cho không gian hàng; chứng minh dài"}
 Với $r \ge 2$, mã đơn hình số chiều $r$ trên $\mathbb{F}_q$ là một mã $[n, r, q^{r-1}]_q$ với $n = (q^r - 1)/(q - 1)$. Mọi từ mã khác không đều có trọng số $q^{r-1}$, và hai từ mã khác nhau bất kỳ đều có khoảng cách $q^{r-1}$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Công thức d'Alembert"
 source: content/N9-partial-differential-equations/06-wave-equation/02-pwv-dalembert.md
-source_hash: "40d996c1"
+source_hash: "b6480a16"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ u(x, t) = \frac{g(x + ct) + g(x - ct)}{2} + \frac{1}{2c} \int_{x - ct}^{x + c
 2. Cho $T > 0$. Trên $\mathbb{R} \times [0, T]$ không có nghiệm lớp $C^2$ nào khác với cùng dữ kiện này.
 3. Cho $\tilde u$ là nghiệm ứng với dữ kiện $\tilde g \in C^2(\mathbb{R})$ và $\tilde h \in C^1(\mathbb{R})$. Khi đó với $0 \le t \le T$ và mọi $x$
 $$ |u(x, t) - \tilde u(x, t)| \le \sup_{\mathbb{R}} |g - \tilde g| + T \sup_{\mathbb{R}} |h - \tilde h| . $$ {#eq:pwv-stability}
+:::
+
+::: lean thm:pwv-dalembert
 :::
 
 Đẳng thức @eq:pwv-dalembert là **công thức d'Alembert**. N8 có công thức này cho $c = 1$ (@prop:fpde-dalembert). Điều mới ở đây là ước lượng trên $[0, T]$ và, ở phần dưới, dữ kiện chỉ liên tục.
@@ -61,6 +64,9 @@ Vậy $u$ là giới hạn của các nghiệm, và nó không phụ thuộc và
 
 ::: definition def:pwv-domains (Miền phụ thuộc, miền ảnh hưởng)
 Cho $t > 0$. **Miền phụ thuộc** của điểm $(x, t)$ là khoảng $[x - ct, x + ct]$ của đường thẳng $t = 0$. **Miền ảnh hưởng** của một tập $K \subseteq \mathbb{R}$ của đường thẳng $t = 0$ là tập mọi điểm $(x, t)$ với $t \ge 0$ và $|x - y| \le ct$ với một $y \in K$ nào đó.
+:::
+
+::: lean def:pwv-domains
 :::
 
 @fig:pwv-domains vẽ cả hai. Giá trị $u(x, t)$ chỉ phụ thuộc vào dữ kiện trong miền phụ thuộc. Nếu $g$ và $h$ bằng $0$ bên ngoài $K$ thì $u = 0$ bên ngoài miền ảnh hưởng của $K$. Vậy không tín hiệu nào nhanh hơn $c$.

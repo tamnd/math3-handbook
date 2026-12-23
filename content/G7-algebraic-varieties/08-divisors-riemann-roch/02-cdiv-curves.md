@@ -8,12 +8,18 @@ title: Smooth projective curves and their fields
 A **smooth projective curve** is a [[projective-variety|projective variety]] that is irreducible, smooth, and of dimension $1$.
 :::
 
+::: lean def:cdiv-curve
+:::
+
 In this chapter the word *curve* and the letter $C$ mean a smooth projective curve, unless we say otherwise. The line $\mathbb{P}^1$ is a curve. By @cor:bzt-smooth-irreducible the zero set $V(F) \subseteq \mathbb{P}^2$ of a smooth form $F$ of degree $d \ge 1$ is a curve, and we call it a *smooth plane curve* of degree $d$. We use two facts again and again. A closed subset of $C$ that is not $C$ is finite, by the definition of the dimension. And two nonempty open subsets of $C$ meet, since $C$ is irreducible.
 
 Let $p \in C$. The local ring $\mathcal{O}_{C,p}$ consists of the functions in $k(C)$ that are regular at $p$. Its field of fractions is $k(C)$, and its Krull dimension is $1$. Since $p$ is a smooth point, $\mathcal{O}_{C,p}$ is a [[regular-local-ring|regular local ring]] (@thm:tspc-cotangent). A regular local ring of dimension $1$ is a [[discrete-valuation-ring|discrete valuation ring]] (A7, @prop:rlr-dimension-one). So there is a function $t \in \mathcal{O}_{C,p}$ that generates the maximal ideal $\mathfrak{m}_p$. Each nonzero $f \in k(C)$ is $f = t^n u$ with exactly one integer $n$ and one unit $u$ of $\mathcal{O}_{C,p}$. For $f \in \mathcal{O}_{C,p}$ this is A7, @lem:dede-powers, and in general $f$ is a quotient of two such functions.
 
 ::: definition def:cdiv-order (Order at a point)
 The **order at a point** $p \in C$ of a nonzero function $f \in k(C)$ is this number $n$, written $\operatorname{ord}_p f$. We put $\operatorname{ord}_p 0 = \infty$. A function $t$ with $\operatorname{ord}_p t = 1$ is a [[uniformizer|uniformizer]] at $p$. If $n > 0$, then $p$ is a *zero* of $f$ of order $n$. If $n < 0$, then $p$ is a *pole* of $f$ of order $-n$.
+:::
+
+::: lean def:cdiv-order
 :::
 
 The order is a [[discrete-valuation|discrete valuation]], so

@@ -22,6 +22,9 @@ for all $x, y \in X$ and $t \in \mathbb{R}$. The projections $p \mapsto p(x)$ ar
 Step 3: the image is compact. A closed subset of a compact space is compact (@thm:tcpt-closed-subset), so $\iota(\overline{B}_{X^*})$ is compact. Its homeomorphic image $\overline{B}_{X^*}$ is compact.
 :::
 
+::: lean thm:wtop-alaoglu
+:::
+
 For complex scalars the same proof works with the discs $\{ |z| \le \lVert x \rVert \}$ of $\mathbb{C}$ in place of the intervals. @fig:wtop-alaoglu shows step 1 for $X = \mathbb{R}^2$ with three vectors.
 
 ::: figure fig:wtop-alaoglu {fig=n7-wtop-alaoglu width=0.6}
@@ -41,6 +44,9 @@ Let $X$ be a separable normed space, and let $(x_k)$ be a dense sequence in $\ov
 2. Each bounded sequence in $X^*$ has a weak-star convergent subsequence.
 :::
 
+::: lean prop:wtop-sequential
+:::
+
 @exr:wtop-sequential asks for the proof. Part 2 can also be proved directly by a diagonal argument. Let $(f_n)$ be bounded. The numbers $f_n(x_1)$ are bounded, so a subsequence converges at $x_1$. A subsequence of it converges at $x_2$, and so on. The diagonal sequence converges at each $x_k$, and a bound on the norms gives convergence at each $x \in X$.
 
 The space $\ell^\infty$ is not separable (@prop:bsp-ellinfty-nonseparable), so the example above does not contradict the proposition.
@@ -57,6 +63,9 @@ Let $K$ be a compact metric space, and let $\tau \colon K \to K$ be continuous. 
 Take $x_0 \in K$, and let $\mu_n = \frac1n \sum_{j=0}^{n-1} \delta_{\tau^j x_0}$, the empirical measures of the orbit. Each $\mu_n$ is a positive functional with $\mu_n(1) = 1$, so it lies in $\overline{B}_{C(K)^*}$. The space $C(K)$ is separable by @cor:sw-separable. By @prop:wtop-sequential, a subsequence $\mu_{n_k}$ tends weak-star to some $\mu \in C(K)^*$. If $u \ge 0$, then $\mu(u) = \lim_k \mu_{n_k}(u) \ge 0$, and $\mu(1) = 1$. So $\mu$ is a positive functional, and it is a Radon probability measure by @thm:rmk-dual. For $u \in C(K)$ the sum telescopes:
 $$ \Big| \int u \circ \tau \, d\mu_n - \int u \, d\mu_n \Big| = \frac1n \big| u(\tau^n x_0) - u(x_0) \big| \le \frac{2 \lVert u \rVert_\infty}{n} . $$
 Along the subsequence the left side tends to $\big| \int u \circ \tau \, d\mu - \int u \, d\mu \big|$, and the right side tends to $0$.
+:::
+
+::: lean prop:wtop-invariant-measure
 :::
 
 For the rotation $\tau x = x + \theta$ modulo $1$ on $[0, 1)$, with the ends glued to a circle, the empirical measures can be computed. The next algorithm pairs them with the functions $\cos(2 \pi k x)$.

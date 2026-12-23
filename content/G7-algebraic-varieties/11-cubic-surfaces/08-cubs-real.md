@@ -32,6 +32,9 @@ Let $\operatorname{char} k \ne 3, 5$. The **Clebsch diagonal surface** is the se
 $$ x_0 + x_1 + x_2 + x_3 + x_4 = 0 , \qquad x_0^3 + x_1^3 + x_2^3 + x_3^3 + x_4^3 = 0 . $$ {#eq:cubs-clebsch}
 :::
 
+::: lean def:cubs-clebsch
+:::
+
 The first equation describes a $\mathbb{P}^3$, so this is a cubic surface. It is smooth: at a singular point the derivatives $3x_i^2$ of the second equation are all equal, so $x_i = \pm 1$ after scaling. The sum of five signs is $\pm 1$, $\pm 3$ or $\pm 5$, and it is not $0$ in $k$. In characteristic $5$ the point $[1 : 1 : 1 : 1 : 1]$ is singular, and in characteristic $3$ the second equation is the cube of the first one.
 
 ::: proposition prop:cubs-clebsch (The lines of the Clebsch surface) {lean="none: the 27 lines of the Clebsch surface need the solution of the equations of a line in the surface, a computation that Mathlib does not give as a short proof"}

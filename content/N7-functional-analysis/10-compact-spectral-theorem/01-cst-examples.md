@@ -18,6 +18,9 @@ Let $\lambda \in \mathbb{C}$, and let $u$ be a continuous function on $[0, 1]$. 
 Suppose that $u$ solves the problem. The function $f = \lambda u$ is continuous, and both $u$ and $K f$ solve $-w'' = f$ with $w(0) = w(1) = 0$. Their difference $d$ has $d'' = 0$, so it is linear, and it vanishes at $0$ and $1$. So $u = K f = \lambda K u$. Conversely, let $u = \lambda K u$. Then $u = K(\lambda u)$ with $\lambda u$ continuous, so $u$ is twice continuously differentiable, $-u'' = \lambda u$, and $u(0) = u(1) = 0$.
 :::
 
+::: lean prop:cst-string
+:::
+
 For $\lambda \ne 0$, $u = \lambda K u$ says that $K u = \mu u$ with $\mu = 1/\lambda$. Section 9.6 found all eigenvalues of $K$ in this way: $\mu_n = 1/(n^2 \pi^2)$, and the eigenspace of $\mu_n$ is spanned by $\sin(n \pi x)$. @fig:cst-eigenvalues shows them on the real line. They are positive, they decrease, and they tend to $0$, which lies in $\sigma(K)$ but is not an eigenvalue.
 
 ::: figure fig:cst-eigenvalues {fig=n7-cst-eigenvalues width=0.8}

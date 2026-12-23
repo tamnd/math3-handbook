@@ -1,7 +1,7 @@
 ---
 title: Ứng dụng
 source: content/N2-multivariable-calculus/09-lagrange/04-lag-applications.md
-source_hash: "b82ddabc"
+source_hash: "cb33ff1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ Cho $A$ là một ma trận đối xứng thực cỡ $n \times n$, và $Q(\math
 Mặt cầu đơn vị đóng và bị chặn, và $Q$ liên tục, nên hai giá trị cực trị tồn tại. Lấy ràng buộc $g(\mathbf{x}) = \mathbf{x} \cdot \mathbf{x} = 1$, với $\nabla g = 2\mathbf{x}$, khác không trên mặt cầu. Các đạo hàm riêng của $Q$ là
 $$ \partial_i Q(\mathbf{x}) = \sum_k a_{ik} x_k + \sum_j a_{ji} x_j = 2 (A\mathbf{x})_i , $$
 vì $a_{ji} = a_{ij}$, nên $\nabla Q = 2A\mathbf{x}$. Tại một điểm $\mathbf{u}$ mà $Q$ đạt cực trị trên mặt cầu, định lý Lagrange cho $2A\mathbf{u} = 2\lambda \mathbf{u}$. Vậy $\mathbf{u}$ là một vectơ riêng, và trị riêng của nó là $\lambda = \lambda \, \mathbf{u} \cdot \mathbf{u} = \mathbf{u} \cdot A\mathbf{u} = Q(\mathbf{u})$, chính là giá trị cực trị. Nếu $\mu$ là một trị riêng thực với vectơ riêng đơn vị $\mathbf{w}$, thì $\mu = Q(\mathbf{w})$ nằm giữa $\lambda_{\min}$ và $\lambda_{\max}$.
+:::
+
+::: lean prop:rayleigh-quotient-extremum
 :::
 
 Vậy một ma trận đối xứng thực có một trị riêng thực và một vectơ riêng thực, và ta không cần đến số phức để thấy điều này. Vectơ riêng của trị riêng lớn nhất là hướng mà dạng toàn phương lớn nhất. @fig:lag-rayleigh minh họa điều này với

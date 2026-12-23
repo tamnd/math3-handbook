@@ -1,7 +1,7 @@
 ---
 title: "Định lý Riesz-Fischer"
 source: content/N8-fourier-analysis/03-l2-theory/03-ltwo-riesz-fischer.md
-source_hash: "92d2a344"
+source_hash: "52ce1d8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $c \in \ell^2(\mathbb{Z})$. Có một $f \in L^2(\mathbb{T})$ với $\hat f(
 Đặt $P_N = \sum_{|n| \le N} c_n e_n$. Với $M > N$, tính trực chuẩn cho $\lVert P_M - P_N \rVert_2^2 = \sum_{N < |n| \le M} |c_n|^2$, đại lượng này dần tới $0$ khi $N \to \infty$, vì $\sum |c_n|^2$ hội tụ. Vậy $(P_N)$ là một dãy Cauchy. Không gian $L^2(\mathbb{T})$ đầy đủ (@thm:lsp-riesz-fischer), nên $P_N \to f$ với một $f \in L^2(\mathbb{T})$ nào đó. Với $m$ cố định và $N \ge |m|$, ta có $\langle e_m, P_N \rangle = c_m$, và $|\langle e_m, f - P_N \rangle| \le \lVert f - P_N \rVert_2 \to 0$. Vậy $\hat f(m) = c_m$. Tính duy nhất là phần 3 của @thm:ltwo-parseval-fejer.
 
 Ánh xạ $f \mapsto \hat f$ tuyến tính. Nó bảo toàn chuẩn theo @thm:ltwo-parseval-fejer và bảo toàn tích trong theo @prop:ltwo-polarized, và nó là toàn ánh theo phần đầu. Vậy nó là unita.
+:::
+
+::: lean thm:ltwo-riesz-fischer
 :::
 
 Đây là **định lý Riesz-Fischer trên đường tròn** [@riesz1907a; @fischer1907]. Tên của @thm:lsp-riesz-fischer đến từ nó: tính đầy đủ của $L^2$ là bước tạo ra $f$. Cùng với @thm:hilb-parseval, định lý nói rằng $L^2(\mathbb{T})$ và $\ell^2(\mathbb{Z})$ là hai dạng của cùng một không gian Hilbert. Một phép tính trong không gian này có thể làm trong không gian kia, như @fig:ltwo-isometry cho thấy.
@@ -34,6 +37,9 @@ $$ \zeta(4) = \sum_{n \ge 1} \frac{1}{n^4} = \frac{\pi^4}{90} \approx 1.0823232 
 
 ::: proof
 Với các hệ số này, @eq:ltwo-parseval cho $\theta^2$ chính là phép tính của @exr:hilb-basel-four: $\frac{\pi^4}{5} = \frac{\pi^4}{9} + 8 \zeta(4)$.
+:::
+
+::: lean cor:ltwo-zeta-four
 :::
 
 Mục 3.7 tìm tất cả các giá trị $\zeta(2k)$ cùng một lúc.

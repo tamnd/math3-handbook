@@ -12,6 +12,9 @@ $$ \langle X \mid R \rangle = \mathcal{L}(X)/I , $$
 where $I$ is the smallest ideal of $\mathcal{L}(X)$ that contains $R$. We also write a relation as an equation: $u = v$ stands for the element $u - v$.
 :::
 
+::: lean def:pbw-relations
+:::
+
 By @prop:pbw-free-universal, a homomorphism $\langle X \mid R \rangle \to M$ is the same as a map $g \colon X \to M$ such that the elements $g(x)$ satisfy the relations in $M$. Every Lie algebra has a presentation: take a basis $(x_i)$ as generators and all equations $[x_i, x_j] = \sum_l c_{ij}^l x_l$ as relations. For $\mathfrak{sl}_2$ this says the following.
 
 ::: proposition prop:pbw-sl2-presentation (A presentation of $\mathfrak{sl}_2$) {lean="none: an isomorphism from a presented Lie algebra onto sl2; Mathlib does not have it"}

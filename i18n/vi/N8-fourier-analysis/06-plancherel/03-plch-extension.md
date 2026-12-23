@@ -1,7 +1,7 @@
 ---
 title: "Phép biến đổi trên $L^2$"
 source: content/N8-fourier-analysis/06-plancherel/03-plch-extension.md
-source_hash: "6d84475c"
+source_hash: "46c3c7d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một ánh xạ tuyến tính giữ nguyên chuẩn trên một không gian con 
 
 ::: definition def:plch-transform-l2 (Biến đổi Fourier-Plancherel)
 Ánh xạ gọi là **biến đổi Fourier-Plancherel** là ánh xạ liên tục $\mathcal{F} \colon L^2(\mathbb{R}^n) \to L^2(\mathbb{R}^n)$ với $\mathcal{F} f = \hat f$ cho $f \in \mathcal{S}(\mathbb{R}^n)$. Nếu $f_k \in \mathcal{S}(\mathbb{R}^n)$ và $\lVert f_k - f \rVert_2 \to 0$, thì $\mathcal{F} f$ là giới hạn trong $L^2$ của $\hat f_k$.
+:::
+
+::: lean def:plch-transform-l2
 :::
 
 ::: figure fig:plch-extension {fig=n8-plch-extension width=0.85}
@@ -31,6 +34,9 @@ Cũng như vậy $g \mapsto \check g$ mở rộng thành một ánh xạ tuyến
 Phần 2. Cho $f \in L^1 \cap L^2$. Theo sự hội tụ bị trội (@thm:mct-dominated), $g_k = f \, \mathbf{1}_{\{|x| \le R_k\}}$ thỏa mãn $\lVert f - g_k \rVert_1 < \frac1k$ và $\lVert f - g_k \rVert_2 < \frac1k$ với một $R_k$ thích hợp. Cho $\varphi$ là một hàm làm trơn (@def:lsp-mollifier). Theo @prop:lsp-mollify với $p = 1$ và $p = 2$, một $r_k > 0$ nào đó cho $f_k = g_k * \varphi_{r_k}$ sai khác không quá $\frac1k$ so với $g_k$ trong cả hai chuẩn. Hàm $f_k$ có giá compact, và nó có đạo hàm mọi cấp theo @thm:mct-parameter-derivative, như trong chứng minh của @prop:ftr-schwartz-dense. Vậy $f_k \in \mathcal{S}(\mathbb{R}^n)$, và $f_k \to f$ trong $L^1$ và trong $L^2$.
 
 Bây giờ $|\hat f_k(\xi) - \hat f(\xi)| \le \lVert f_k - f \rVert_1$ với mọi $\xi$, nên $\hat f_k \to \hat f$ tại mọi điểm. Ngoài ra $\hat f_k \to \mathcal{F} f$ trong $L^2$. Theo @prop:lsp-modes và @prop:lsp-riesz-subsequence, một dãy con của $(\hat f_k)$ hội tụ tới $\mathcal{F} f$ hầu khắp nơi. Do đó $\mathcal{F} f = \hat f$ hầu khắp nơi.
+:::
+
+::: lean thm:plch-plancherel
 :::
 
 Đây là **định lý Plancherel**. Theo phần 1, $\mathcal{F}$ là một [[unitary-operator|toán tử unita]] theo nghĩa của A2, nay trên một không gian vô hạn chiều. Phần 1 giữ lời hứa của N7 rằng N8 sẽ chứng minh điều này. Theo phần 2 ta có thể viết $\hat f$ cho $\mathcal{F} f$ mà không gây nhầm lẫn, và ta thường làm như vậy.

@@ -14,6 +14,9 @@ This chapter answers yes. Both the distance and the decoder come from one proper
 Let $H = (h_{ji})$ be an $m \times n$ matrix over $\mathbb{F}_q$, and let $C = \{x \in \mathbb{F}_q^n : Hx^{\mathsf T} = 0\}$. The **Tanner graph** of $H$ is the [[bipartite-graph|bipartite graph]] with the $n$ positions on the left and the $m$ rows of $H$, called checks, on the right. Position $i$ and check $j$ are joined exactly when $h_{ji} \ne 0$. We also call it a Tanner graph of the code $C$.
 :::
 
+::: lean def:expc-tanner
+:::
+
 The rows of $H$ may be dependent here, so $H$ need not be a parity check matrix as in @def:lcod-parity-check. For $q = 2$ the graph determines $H$, and so it determines the code. We write $C(G)$ for the binary code of the graph $G$. A word lies in $C(G)$ exactly when at each check the letters of the joined positions have the sum 0. For $q > 2$ one must also write the entry $h_{ji}$ on each edge.
 
 ::: example ex:expc-seven (The Hamming code of length 7)

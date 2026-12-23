@@ -14,6 +14,9 @@ This is the **Gilbert-Varshamov bound**.
 Choose words $c_1, c_2, \dots$ so that each new word has distance at least $d$ from all earlier ones, as long as such a word exists. The space is finite, so the choice stops with a set of $M$ words. Then every word of the space has distance at most $d - 1$ from some $c_i$. So the $M$ balls of radius $d - 1$ cover the space (@fig:cbd-greedy). Each ball has $V_q(n, d - 1)$ words, so $M \, V_q(n, d - 1) \ge q^n$.
 :::
 
+::: lean thm:cbd-gv
+:::
+
 ::: figure fig:cbd-greedy {fig=d5-cbd-greedy width=1}
 The greedy choice, drawn in the plane. Each codeword blocks the ball of radius $d - 1$ around it. The balls may overlap, and the choice stops only when they cover all words.
 :::
@@ -27,6 +30,9 @@ Input: $n \ge 1$ and $1 \le d \le n$. Output: a binary code of length $n$ with a
 2. For $x = 0, 1, \dots, 2^n - 1$, read as words of length $n$ in base two:
    | if $d(x, c) \ge d$ for all $c$ in $C$, add $x$ to $C$.
 3. Return $C$.
+:::
+
+::: lean alg:cbd-lexicode
 :::
 
 ```go file=examples/D5/bounds/bounds.go region=lexicode

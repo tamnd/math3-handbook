@@ -1,7 +1,7 @@
 ---
 title: Định lý Banach-Steinhaus
 source: content/N7-functional-analysis/05-baire-at-work/02-omap-banach-steinhaus.md
-source_hash: "2fe6234d"
+source_hash: "a0694fb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Nhiều phương pháp của giải tích xấp xỉ một toán tử $T$ bằng
 
 ::: definition def:omap-strong-convergence (Hội tụ mạnh)
 Cho $X$ và $Y$ là các không gian định chuẩn, và cho $T_n, T \in B(X, Y)$. Dãy $(T_n)$ hội tụ mạnh tới $T$ nếu $T_n x \to T x$ với mỗi $x \in X$. Dãy hội tụ theo chuẩn tới $T$ nếu $\lVert T_n - T \rVert \to 0$.
+:::
+
+::: lean def:omap-strong-convergence
 :::
 
 Hội tụ theo chuẩn kéo theo hội tụ mạnh, vì $\lVert T_n x - T x \rVert \le \lVert T_n - T \rVert \lVert x \rVert$. Điều ngược lại sai. Cho $L$ là phép dịch trái $(x_1, x_2, \ldots) \mapsto (x_2, x_3, \ldots)$ trên $\ell^2$. Khi đó $\lVert L^n x \rVert^2 = \sum_{k > n} x_k^2 \to 0$ với mỗi $x$, nên $L^n \to 0$ mạnh. Nhưng $L^n e_{n+1} = e_1$, nên $\lVert L^n \rVert = 1$ với mỗi $n$.
@@ -29,6 +32,9 @@ Nếu điều kiện 1 đúng, thì dãy $(T_n x)$ bị chặn với mỗi $x$, 
 Giả sử điều kiện 2 đúng với $C = \sup_n \lVert T_n \rVert$. Cho $x \in X$ và $\varepsilon > 0$, và chọn $d \in D$ với $\lVert x - d \rVert < \varepsilon$. Khi đó
 $$ \lVert T_n x - T_m x \rVert \le \lVert T_n (x - d) \rVert + \lVert T_n d - T_m d \rVert + \lVert T_m (d - x) \rVert \le 2 C \varepsilon + \lVert T_n d - T_m d \rVert . $$
 Số hạng cuối nhỏ hơn $\varepsilon$ với $m$ và $n$ đủ lớn. Vậy $(T_n x)$ là một dãy Cauchy, và nó hội tụ vì $Y$ đầy đủ. Giới hạn $T$ tuyến tính, và $\lVert T x \rVert = \lim_n \lVert T_n x \rVert \le \liminf_n \lVert T_n \rVert \, \lVert x \rVert$.
+:::
+
+::: lean thm:omap-banach-steinhaus
 :::
 
 Bất đẳng thức cho $\lVert T \rVert$ có thể là ngặt: các lũy thừa $L^n$ của phép dịch trái có chuẩn $1$ và giới hạn $0$. Chứng minh 2 từ 1 dùng tính đầy đủ của $X$, và chứng minh 1 từ 2 dùng tính đầy đủ của $Y$. Trong điều kiện 2, tập $D$ có thể được thay bằng một tập có bao tuyến tính trù mật, vì tập các $x$ mà $T_n x$ hội tụ là một không gian con. Đây là dạng của định lý mà Banach và Steinhaus đã chứng minh năm 1927, và nó là **định lý Banach-Steinhaus**.
@@ -88,6 +94,9 @@ Các công thức $Q_n$ hội tụ khi và chỉ khi
 Công thức $Q_n$ là một phiếm hàm trên $C[0, 1]$ với $|Q_n f| \le \sum_j |w_{n, j}| \, \lVert f \rVert_\infty$. Cho $f$ là hàm tuyến tính từng khúc với $f(x_{n, j}) = \operatorname{sign} w_{n, j}$, là hằng trên $[0, x_{n, 0}]$ và trên $[x_{n, m_n}, 1]$. Khi đó $\lVert f \rVert_\infty \le 1$ và $Q_n f = \sum_j |w_{n, j}|$. Vậy $\lVert Q_n \rVert = \sum_j |w_{n, j}|$. Các đa thức trù mật trong $C[0, 1]$ theo @thm:sw-weierstrass, và @thm:omap-banach-steinhaus với $Y = \mathbb{R}$ và $T f = \int_0^1 f$ cho kết quả.
 :::
 
+::: lean prop:omap-quadrature
+:::
+
 Nếu các trọng số dương và $Q_n 1 = 1$, thì $\sum_j |w_{n, j}| = Q_n 1 = 1$, và điều kiện 1 đúng. Các công thức Gauss có trọng số dương, và công thức với $n$ nút chính xác với các đa thức bậc nhỏ hơn $2n$, như Chương 6 của C1 chỉ ra. @exr:omap-polya-1933 rút ra hệ quả cho sự hội tụ của chúng. Công thức Newton-Cotes đóng với $n + 1$ nút dùng các nút cách đều $j/n$, và nó chính xác với các đa thức bậc không quá $n$. Vậy nó thỏa điều kiện 2. Các trọng số của nó đến từ thuật toán tiếp theo.
 
 ::: algorithm alg:omap-weights (Các trọng số Newton-Cotes)
@@ -141,6 +150,9 @@ Nguyên lý này cũng áp dụng cho các họ không phải là dãy toán t�
 Cho $X$ là một không gian định chuẩn. Mỗi tập bị chặn yếu $A \subseteq X$ đều bị chặn.
 :::
 
+::: lean prop:omap-weakly-bounded
+:::
+
 @exr:omap-weakly-bounded yêu cầu bạn chứng minh mệnh đề này bằng phép nhúng chính tắc của $X$ vào $X^{**}$. Nói riêng, một dãy $(x_n)$ sao cho $f(x_n)$ hội tụ với mỗi $f \in X^*$ thì bị chặn. Chẳng hạn, các vectơ đơn vị $e_n$ của $\ell^2$ có $f(e_n) \to 0$ với mỗi $f \in (\ell^2)^*$, vì $f(e_n) = \langle y, e_n \rangle = y_n$ với một $y \in \ell^2$ nào đó theo @thm:hilb-riesz-frechet. Chúng bị chặn, như mệnh đề khẳng định, nhưng không dãy con nào hội tụ theo chuẩn, vì $\lVert e_n - e_m \rVert = \sqrt2$ với $n \ne m$.
 
 ::: proposition prop:omap-bilinear (Ánh xạ song tuyến tính liên tục theo từng biến)
@@ -149,6 +161,9 @@ Cho $X$ là một không gian Banach, cho $Y$ và $Z$ là các không gian đị
 
 ::: proof
 Với $\lVert y \rVert \le 1$ đặt $T_y x = b(x, y)$. Với một $x$ cố định, $\lVert T_y x \rVert \le \lVert b(x, \cdot) \rVert$ với mọi $y$ như vậy. Theo @thm:baire-uniform-boundedness, $C = \sup_{\lVert y \rVert \le 1} \lVert T_y \rVert$ hữu hạn. Vậy $\lVert b(x, y) \rVert \le C \lVert x \rVert$ với $\lVert y \rVert \le 1$, và cận tổng quát suy ra bằng phép co giãn. Khi đó $b(x, y) - b(x_0, y_0) = b(x - x_0, y) + b(x_0, y - y_0)$ dần tới $0$ khi $(x, y) \to (x_0, y_0)$.
+:::
+
+::: lean prop:omap-bilinear
 :::
 
 ::: check chk:omap-banach-steinhaus

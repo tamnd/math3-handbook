@@ -1,7 +1,7 @@
 ---
 title: "Giới hạn phẳng"
 source: content/G13-schemes/11-flat-morphisms/06-flm-limits.md
-source_hash: "bff5ce9c"
+source_hash: "d7a2fe95"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Tính phẳng cho ta biết phải làm gì. Theo @prop:flm-curve, ta phải chi
 
 ## Sự tồn tại và tính duy nhất
 
-::: theorem thm:flm-limit (Giới hạn phẳng tồn tại và duy nhất)
+::: theorem thm:flm-limit (Giới hạn phẳng tồn tại và duy nhất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $C$ là một lược đồ Noether nguyên, chính quy với số chiều $1$, $o \in C$ là một điểm đóng và $C^\ast = C \setminus \{o\}$. Cho $X$ là một lược đồ trên $C$ và $Z^\ast$ là một lược đồ con đóng của $X^\ast = X \times_C C^\ast$ phẳng trên $C^\ast$. Khi đó có đúng một lược đồ con đóng $Z$ của $X$ phẳng trên $C$ và có $Z \cap X^\ast = Z^\ast$.
 :::
 
@@ -34,13 +34,13 @@ Vành $A$ là một miền Dedekind, nên phẳng có nghĩa là không xoắn (
 
 Theo @eq:flm-closure-ideal, một hàm nằm trong iđêan của $Z$ khi nó bằng $0$ trên $Z^\ast$. Cấu xạ $Z^\ast \to X$ là tựa compact, vì $C^\ast \to C$ là như vậy. Vậy $Z$ là ảnh theo nghĩa lược đồ của nó (@prop:fpr-image), và tập các điểm của $Z$ là bao đóng của $Z^\ast$ trong $X$.
 
-::: definition def:flm-limit (Giới hạn phẳng)
+::: definition def:flm-limit (Giới hạn phẳng) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Trong tình huống của định lý, thớ $Z_o \subseteq X_o$ của $Z$ trên $o$ là **giới hạn phẳng** của $Z^\ast$ tại $o$.
 :::
 
 Iđêan của giới hạn phẳng là ảnh của $J^{\mathrm{c}}$ trong $R/\pi R$. Với không gian xạ ảnh, ta có thể làm việc với các iđêan thuần nhất.
 
-::: corollary cor:flm-limit-ideal (Iđêan của một giới hạn trong không gian xạ ảnh)
+::: corollary cor:flm-limit-ideal (Iđêan của một giới hạn trong không gian xạ ảnh) {lean="none: phát biểu dùng không gian xạ ảnh trên một vành như một lược đồ, mà Mathlib không có"}
 Cho $C = \operatorname{Spec} A$, cho $o$ được cho bởi iđêan $(\pi)$, và cho $Z^\ast \subseteq \mathbb{P}^n_{A_\pi}$ phẳng trên $A_\pi$ và được xác định bởi một iđêan thuần nhất $I$ của $A[x_0, \dots, x_n]$. Đặt
 $$ J = (I : \pi^\infty) = \{ F \in A[x_0, \dots, x_n] : \pi^NF \in I \text{ với một số mũ } N \ge 0 \} . $$ {#eq:flm-saturation}
 Khi đó $J$ xác định lược đồ con đóng $Z$ của $\mathbb{P}^n_A$ trong định lý. Giới hạn phẳng được xác định bởi ảnh $J_o$ của $J$ trong $\kappa(o)[x_0, \dots, x_n]$.

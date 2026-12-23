@@ -1,7 +1,7 @@
 ---
 title: Không gian thương và phần bù
 source: content/N7-functional-analysis/01-banach-spaces/04-bsp-quotient.md
-source_hash: "4951ee30"
+source_hash: "d5a0b913"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ $$ \lVert [x] \rVert = \inf_{m \in M} \lVert x - m \rVert , $$
 tức là khoảng cách từ $x$ tới $M$. Ánh xạ thương là $\pi \colon X \to X/M$, $\pi x = [x]$.
 :::
 
+::: lean def:bsp-quotient-norm
+:::
+
 Cận dưới đúng không phụ thuộc vào cách chọn $x$ trong lớp của nó, vì $x + M = x' + M$ cho cùng một tập các hiệu. Nó là một chuẩn. Với $\lambda \ne 0$, $\lVert \lambda x - m \rVert = |\lambda| \, \lVert x - m/\lambda \rVert$, và $m/\lambda$ chạy khắp $M$ cùng với $m$. Với bất đẳng thức tam giác, $\lVert x + y - (m + m') \rVert \le \lVert x - m \rVert + \lVert y - m' \rVert$; lấy cận dưới đúng theo $m$ rồi theo $m'$. Nếu $\lVert [x] \rVert = 0$, thì $x$ là giới hạn của các điểm của $M$, nên $x \in M$ vì $M$ đóng, và $[x] = 0$. Đây là bước cần $M$ đóng. Lấy $m = 0$ cho $\lVert \pi x \rVert \le \lVert x \rVert$, nên $\pi$ bị chặn với $\lVert \pi \rVert \le 1$.
 
 ::: theorem thm:bsp-quotient-banach (Thương của không gian Banach)
 Cho $X$ là một không gian Banach và $M$ là một không gian con đóng. Khi đó $X/M$ với chuẩn thương là một không gian Banach.
+:::
+
+::: lean thm:bsp-quotient-banach
 :::
 
 Chứng minh dùng tiêu chuẩn của @thm:nsp-absolute-series. Giả sử $\sum \lVert \xi_k \rVert$ hội tụ trong $X/M$. Theo định nghĩa của cận dưới đúng, mỗi lớp $\xi_k$ có một phần tử $x_k$ với $\lVert x_k \rVert < \lVert \xi_k \rVert + 2^{-k}$. Khi đó $\sum x_k$ hội tụ tuyệt đối trong $X$, nên nó có một tổng $x$. Vì $\pi$ tuyến tính và bị chặn, $\sum \xi_k = \pi x$. @exr:bsp-quotient-proof yêu cầu bạn viết chi tiết.
@@ -68,6 +74,9 @@ Trong đại số tuyến tính, mỗi không gian con $M$ có một phần bù 
 Một không gian con đóng $M$ của một không gian Banach $X$ là **có bù** nếu có một không gian con đóng $N$ với $M \cap N = \{0\}$ và $M + N = X$.
 :::
 
+::: lean def:bsp-complemented
+:::
+
 Một ánh xạ tuyến tính bị chặn $P \colon X \to X$ với $P^2 = P$ là một [[projection-operator|phép chiếu]] bị chặn. Nếu ảnh của nó là $M$, thì $M$ có bù. Thật vậy, hạt nhân $N$ của $P$ đóng, $x = Px + (x - Px)$ với $x - Px \in N$, và $x \in M \cap N$ cho $x = Px = 0$. Mục 5.6 chứng minh chiều ngược lại bằng định lý đồ thị đóng.
 
 Ánh xạ $P f = f - f(0)$ là một phép chiếu bị chặn từ $C[0, 1]$ lên không gian con $M$ của @ex:bsp-quotient-c01, với hạt nhân là các hàm hằng. Theo cùng cách đó, $P x = x - (\lim x_n) \mathbf{1}$, với $\mathbf{1} = (1, 1, \ldots)$, chiếu $c$ lên $c_0$. Trong cả hai trường hợp $X/M$ có số chiều $1$, và đây là dạng tổng quát.
@@ -78,6 +87,9 @@ Cho $M$ là một không gian con đóng của một không gian Banach $X$ vớ
 
 ::: proof
 Lấy một cơ sở $\xi_1, \dots, \xi_n$ của $X/M$ và các điểm $x_k \in X$ với $\pi x_k = \xi_k$. Viết mỗi $\xi \in X/M$ dưới dạng $\xi = \sum_k c_k(\xi) \xi_k$. Các ánh xạ tọa độ $c_k$ tuyến tính trên một không gian hữu hạn chiều, nên chúng bị chặn (@cor:nsp-finite-dim). Vậy $Q x = \sum_k c_k(\pi x) \, x_k$ là một ánh xạ tuyến tính bị chặn với $\pi Q x = \pi x$. Đặt $P = I - Q$. Khi đó $\pi P x = 0$, nên $P x \in M$. Với $m \in M$, $\pi m = 0$ cho $Q m = 0$ và $P m = m$. Vậy $P$ là một phép chiếu bị chặn với ảnh $M$.
+:::
+
+::: lean prop:bsp-finite-codim
 :::
 
 ::: example ex:bsp-codim-two (Các hàm triệt tiêu tại cả hai đầu)

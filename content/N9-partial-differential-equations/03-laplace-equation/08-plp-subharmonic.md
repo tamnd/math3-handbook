@@ -12,6 +12,9 @@ $$ v(x) \le M_v(x, r) \qquad \text{for } 0 < r \le r_x . $$ {#eq:plp-subharmonic
 The function $v$ is superharmonic if $-v$ is subharmonic.
 :::
 
+::: lean def:plp-subharmonic
+:::
+
 A harmonic function is both subharmonic and superharmonic. In one dimension the inequality describes convex functions, which lie below their chords. In $\mathbb{R}^n$ a subharmonic function lies below harmonic functions, as we show now.
 
 ::: proposition prop:plp-subharmonic-rules (Rules for subharmonic functions) {lean="none: needs the spherical mean of a subharmonic function in R^n and the maximum principle, which Mathlib does not have"}

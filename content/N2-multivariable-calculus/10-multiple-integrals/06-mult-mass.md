@@ -42,6 +42,9 @@ Let $D$ and $\rho$ be as in @def:centre-of-mass, and let $r(\mathbf{x})$ be the 
 $$ I = \int_D r(\mathbf{x})^2 \, \rho(\mathbf{x}) \, d\mathbf{x} . $$
 :::
 
+::: lean def:moment-of-inertia
+:::
+
 For a plate in the $xy$-plane and the axis through the origin perpendicular to the plate, $r^2 = x^2 + y^2$.
 
 ::: example ex:mult-rectangle-inertia (A rectangular plate)

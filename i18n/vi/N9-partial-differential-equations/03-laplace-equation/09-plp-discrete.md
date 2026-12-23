@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace rời rạc"
 source: content/N9-partial-differential-equations/03-laplace-equation/09-plp-discrete.md
-source_hash: "7feb0c08"
+source_hash: "e429cebd"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Giả sử $\Delta_h W \ge 0$ tại mọi điểm trong. Khi đó giá trị l�
 
 ::: proof
 Gọi $M$ là giá trị lớn nhất, và giả sử nó đạt được tại một điểm trong $P$. Khi đó $M = W(P)$ không vượt quá trung bình các giá trị tại bốn điểm láng giềng, và không giá trị nào trong số đó vượt quá $M$. Vậy cả bốn giá trị đều bằng $M$. Đi từ $P$ về phía tây và lặp lại lập luận. Sau không quá $N - 1$ bước, ta tới một điểm biên có giá trị $M$.
+:::
+
+::: lean lem:plp-discrete-maximum
 :::
 
 Các phương trình năm điểm cho $-\Delta u = f$ trên $Q$, $u = g$ trên $\partial Q$, là

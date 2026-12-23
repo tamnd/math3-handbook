@@ -1,7 +1,7 @@
 ---
 title: "Nửa chuẩn và không gian lồi địa phương"
 source: content/N7-functional-analysis/12-schwartz-distributions/02-lcvx-seminorms.md
-source_hash: "ce6e4482"
+source_hash: "5eee7590"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các hàm $p_k$ của Mục 12.1 có mọi tính chất của một chuẩn tr�
 Một **nửa chuẩn** trên một không gian vectơ phức (hoặc thực) $X$ là một hàm $p : X \to [0, \infty)$ với
 $$ p(x + y) \le p(x) + p(y) \quad \text{và} \quad p(\lambda x) = |\lambda| \, p(x) \qquad (x, y \in X , \ \lambda \in \mathbb{C}) . $$
 Một họ $\mathcal{P}$ các nửa chuẩn trên $X$ là tách điểm nếu với mỗi $x \ne 0$ có một $p \in \mathcal{P}$ với $p(x) \ne 0$.
+:::
+
+::: lean def:lcvx-seminorm
 :::
 
 Mục 4.2 đã gặp nửa chuẩn trong định lý Hahn-Banach phức. Mỗi nửa chuẩn có $p(0) = 0$ và $|p(x) - p(y)| \le p(x - y)$, và hạt nhân $\{ x : p(x) = 0 \}$ của nó là một không gian con. Giá trị lớn nhất của hữu hạn nửa chuẩn là một nửa chuẩn.
@@ -30,6 +33,9 @@ Trái: dải nơi $|x_1| < 1$. Giữa: hình vuông nơi $\frac12 (|x_1| + |x_2|
 
 ::: definition def:lcvx-locally-convex (Không gian lồi địa phương)
 Một **không gian vectơ tôpô** là một không gian vectơ phức (hoặc thực) với một tôpô Hausdorff mà trong đó phép cộng $X \times X \to X$ và phép nhân với vô hướng $\mathbb{C} \times X \to X$ (hoặc $\mathbb{R} \times X \to X$) là liên tục. Một **không gian lồi địa phương** là một không gian vectơ phức (hoặc thực) $X$ với một họ nửa chuẩn tách điểm $\mathcal{P}$ và tôpô của $\mathcal{P}$.
+:::
+
+::: lean def:lcvx-locally-convex
 :::
 
 Một không gian lồi địa phương là một không gian vectơ tôpô. Với $x \ne y$, chọn $p \in \mathcal{P}$ với $p(x - y) > 0$. Khi đó $U(x; p; r)$ và $U(y; p; r)$ với $r = \frac12 p(x - y)$ là rời nhau. Các phép toán là liên tục, vì
@@ -62,6 +68,9 @@ Phần 1 cho phần 2. Giả sử phần 2, và cho $q \in \mathcal{Q}$. Nghịc
 Giả sử phần 3, và cho $U(T x; q_1, \dots, q_l; r)$ là một tập cơ sở. Viết các cận @eq:lcvx-bound cho $q_1, \dots, q_l$ với cùng một hằng số $C > 0$ và cùng một danh sách $p_1, \dots, p_k$. Nếu $\max_i p_i(y - x) < r/C$ thì $q_j(T y - T x) < r$ với mỗi $j$. Vậy $T$ liên tục tại $x$.
 :::
 
+::: lean prop:lcvx-continuity
+:::
+
 Vậy một phiếm hàm tuyến tính $f$ trên $X$ liên tục khi và chỉ khi $|f(x)| \le C \max_{i \le k} p_i(x)$ với một $C$ và các $p_i \in \mathcal{P}$ nào đó. Cùng lập luận đó chứng tỏ rằng một nửa chuẩn $q$ trên $X$ liên tục khi và chỉ khi $q \le C \max_{i \le k} p_i$. Các phiếm hàm tuyến tính liên tục trên $X$ lập thành đối ngẫu $X'$.
 
 ## Định lý Hahn-Banach
@@ -86,6 +95,9 @@ Bây giờ cho $A$ đóng, và tịnh tiến để $0 \in A$. Có $p_1, \dots, p
 Phần 3. Chọn $p \in \mathcal{P}$ với $p(x) > 0$, rồi áp dụng phần 1 cho $M = \mathbb{C} x$ và $g(t x) = t \, p(x)$, với $|g(t x)| = p(t x)$.
 :::
 
+::: lean thm:lcvx-hahn-banach
+:::
+
 ## Một không gian không có chuẩn liên tục
 
 ::: corollary cor:lcvx-no-norm (Một không gian không có chuẩn liên tục)
@@ -94,6 +106,9 @@ Không có chuẩn nào trên $\mathbb{R}^{\mathbb{N}}$ liên tục đối với
 
 ::: proof
 Cho $\lVert \cdot \rVert$ là một chuẩn liên tục. Theo nhận xét sau @prop:lcvx-continuity, $\lVert x \rVert \le C \max_{n \le N} |x_n|$ với một $C$ và một $N$ nào đó. Vectơ đơn vị $e_{N + 1}$ có $\max_{n \le N} |(e_{N + 1})_n| = 0$, nên $\lVert e_{N + 1} \rVert = 0$, điều này sai với một chuẩn. Một chuẩn cho tôpô thì liên tục đối với tôpô đó, nên không có chuẩn nào cho nó.
+:::
+
+::: lean cor:lcvx-no-norm
 :::
 
 Cùng chứng minh đó đúng cho $C(\mathbb{R})$, với một $g$ khác không triệt tiêu trên $[-k, k]$. Không gian $C^\infty[0, 1]$ có các chuẩn liên tục, là các $q_k$, nhưng vẫn không có chuẩn nào cho tôpô của nó (@exr:lcvx-smooth-no-norm).

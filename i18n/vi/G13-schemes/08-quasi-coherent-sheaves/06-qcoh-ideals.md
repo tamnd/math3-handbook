@@ -1,14 +1,14 @@
 ---
 title: "Các iđêan và các đại số"
 source: content/G13-schemes/08-quasi-coherent-sheaves/06-qcoh-ideals.md
-source_hash: "6fc0f15a"
+source_hash: "35a70cef"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các lược đồ con đóng là các bó iđêan
 
-::: definition def:qcoh-ideal (Bó iđêan)
+::: definition def:qcoh-ideal (Bó iđêan) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một **bó iđêan** trên một lược đồ $X$ là một $\mathcal{O}_X$-môđun con $\mathcal{I}$ của $\mathcal{O}_X$. Vậy $\mathcal{I}(U)$ là một iđêan của $\mathcal{O}_X(U)$ với mỗi tập mở $U$.
 :::
 
@@ -48,7 +48,7 @@ Trên một lược đồ Noether địa phương, mỗi bó iđêan tựa mạc
 
 Một lược đồ afin trên $\operatorname{Spec} A$ là một $A$-đại số. Một cấu xạ afin đến một lược đồ $X$ là gì? Đó là một bó đại số. Một $\mathcal{O}_X$-*đại số tựa mạch lạc* là một bó các vành giao hoán $\mathcal{A}$ với một đồng cấu $\mathcal{O}_X \to \mathcal{A}$ làm cho $\mathcal{A}$ thành một $\mathcal{O}_X$-môđun tựa mạch lạc.
 
-::: theorem thm:qcoh-relative-spec (Phổ tương đối)
+::: theorem thm:qcoh-relative-spec (Phổ tương đối) {lean="none: chứng minh cần phổ tương đối của một bó đại số tựa nhất quán, mà thư viện này chưa phát biểu"}
 Cho $X$ là một lược đồ và $\mathcal{A}$ là một $\mathcal{O}_X$-đại số tựa mạch lạc.
 
 1. Có một cấu xạ afin $\pi : \operatorname{Spec}_X \mathcal{A} \to X$ với một đẳng cấu $\pi_\ast\mathcal{O} \cong \mathcal{A}$ của các $\mathcal{O}_X$-đại số. Với tập mở afin $U \subseteq X$, lược đồ $\pi^{-1}(U)$ là $\operatorname{Spec}\mathcal{A}(U)$.

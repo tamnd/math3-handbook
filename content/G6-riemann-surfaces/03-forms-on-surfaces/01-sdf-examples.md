@@ -22,6 +22,9 @@ The differential $dz$ on $\mathbb{C}$ descends to a differential on $\mathbb{C}/
 The first statement is the remark above. Let $\omega$ be a differential without poles. In the charts of the torus $\omega = f \, dz$, and @eq:sdf-substitution with $dz/dw = 1$ says that the functions $f$ agree on overlaps. So $f$ is a holomorphic function on $\mathbb{C}/\Lambda$, and it is constant by @thm:rsurf-compact-constant.
 :::
 
+::: lean prop:sdf-torus-dz
+:::
+
 On the sphere the same expression behaves in another way.
 
 ::: proposition prop:sdf-sphere-dz (The differential $dz$ on the sphere)
@@ -32,6 +35,9 @@ so it has no zero, and its one pole is a double pole at $\infty$ (@fig:sdf-spher
 
 ::: proof
 From $z = 1/w$ we get $dz/dw = -1/w^2$, which is @eq:sdf-sphere-dz. Let $f(z) \, dz$ have no pole on $\mathbb{P}^1$. Then $f$ is entire, and $-f(1/w)/w^2$ is holomorphic near $w = 0$. So $|f(1/w)| \le C |w|^2$ near $0$, that is $|f(z)| \le C/|z|^2$ for large $|z|$. By Liouville's theorem (@thm:cif-liouville) $f$ is constant, and the constant is $0$.
+:::
+
+::: lean prop:sdf-sphere-dz
 :::
 
 ::: figure fig:sdf-sphere-pole {fig=g6-sdf-sphere-pole width=0.85}

@@ -1,7 +1,7 @@
 ---
 title: Công thức Riemann-Hurwitz
 source: content/G6-riemann-surfaces/02-branched-coverings/04-brc-riemann-hurwitz.md
-source_hash: "2dfe7714"
+source_hash: "0a299b72"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ Theo phần 1 của @prop:brc-monodromy-product, đóng góp của một điểm
 1. Với mỗi $b$, đếm số chu trình $c(\sigma_b)$ của $\sigma_b$, kể cả các điểm bất động.
 2. Đặt $R = \sum_b (n - c(\sigma_b))$.
 3. Nếu $R$ lẻ, dừng lại: dữ liệu này không phải của một phủ rẽ nhánh. Nếu không, trả về $g = 1 + n (h - 1) + R/2$.
+:::
+
+::: lean alg:brc-genus
 :::
 
 Thuật toán không kiểm tra tính liên thông. Với $h = 0$, các $\sigma_b$ phải sinh ra một nhóm bắc cầu: danh sách $(1 \, 2)$, $(1 \, 2)$ trong $S_3$ cho $g = -1$.

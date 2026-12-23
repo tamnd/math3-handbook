@@ -1,7 +1,7 @@
 ---
 title: "Phép đặc biệt hóa"
 source: content/G13-schemes/06-separated-and-proper/04-vlc-specialization.md
-source_hash: "fd5f62f3"
+source_hash: "9f6b4400"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong $\operatorname{Spec} A$, iđêan nguyên tố $\mathfrak{q}$ là một đi
 
 Mỗi tập đóng là ổn định qua đặc biệt hóa. Điều ngược lại là sai. Tập mọi điểm đóng của $\mathbb{A}^1_k$ là ổn định qua đặc biệt hóa, và nó không đóng. Nó là ảnh của hợp rời của các lược đồ $\operatorname{Spec}\kappa(x)$ lấy trên mọi điểm đóng $x$. Hợp này không tựa compact, và định lý tiếp theo cho thấy rằng đây chính là lý do.
 
-::: theorem thm:vlc-closed-image (Ảnh và phép đặc biệt hóa)
+::: theorem thm:vlc-closed-image (Ảnh và phép đặc biệt hóa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to Y$ là một cấu xạ tựa compact.
 
 1. Mỗi điểm của $\overline{f(X)}$ là một điểm đặc biệt hóa của một điểm của $f(X)$.
@@ -37,7 +37,7 @@ Cho $I$ là hạt nhân của $A \to B$. Nếu $a \in A$ triệt tiêu trên $f(
 
 Với cấu trúc rút gọn trên một tập con đóng, định lý mô tả các ánh xạ đóng.
 
-::: corollary cor:vlc-closed-map (Ánh xạ đóng nâng các phép đặc biệt hóa)
+::: corollary cor:vlc-closed-map (Ánh xạ đóng nâng các phép đặc biệt hóa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to Y$ là một cấu xạ tựa compact. Các điều sau tương đương.
 
 1. Tập $f(Z)$ là đóng với mỗi tập con đóng $Z$ của $X$.
@@ -56,7 +56,7 @@ Cho $R$ là một [[valuation-ring|vành định giá]] với trường các th�
 Trái: một tập đóng $Z$ với điểm tổng quát $\eta$ của nó và một điểm $x$ trên đó. Phải: vành địa phương $A$ của $x$ trên $Z$ nằm trong trường $\kappa(\eta)$, và trường này nằm trong $K$. Vành định giá $R$ nằm giữa $A$ và $K$. Iđêan tối đại của nó cắt $A$ theo iđêan tối đại của $A$.
 :::
 
-::: proposition prop:vlc-valuation (Phép đặc biệt hóa và vành định giá)
+::: proposition prop:vlc-valuation (Phép đặc biệt hóa và vành định giá) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ, $\eta \in X$, và cho $x$ là một điểm đặc biệt hóa của $\eta$. Cho $\sigma : \kappa(\eta) \to K$ là một đồng cấu đến một trường $K$. Khi đó có một vành định giá $R$ của $K$ và một cấu xạ $h : \operatorname{Spec} R \to X$ sao cho
 
 1. hợp thành $\operatorname{Spec} K \to \operatorname{Spec} R \to X$ là cấu xạ của cặp $(\eta, \sigma)$;

@@ -1,7 +1,7 @@
 ---
 title: "Bó trên một cơ sở"
 source: content/G13-schemes/01-locally-ringed-spaces/02-lrs-basis.md
-source_hash: "fc2d644b"
+source_hash: "bc06a3cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Thớ $\mathcal{F}_x$ gồm các mầm tại $x$ (@def:shv-stalk), và ta viết
 
 Trong Chương 2 ta sẽ biết các hàm trên một số tập mở của phổ của một vành $A$: trên $D(f)$ chúng là các phân thức $a/f^n$. Với các tập mở khác thì không có công thức như vậy. Các tập $D(f)$ tạo thành một cơ sở, và $D(f) \cap D(g) = D(fg)$.
 
-::: definition def:lrs-basis-sheaf (Bó trên một cơ sở)
+::: definition def:lrs-basis-sheaf (Bó trên một cơ sở) {lean="none: định nghĩa dùng các bó trên một cơ sở cùng với sự mở rộng của chúng lên mọi tập mở, mà thư viện này chưa phát biểu"}
 Cho $\mathcal{B}$ là một [[topological-space|cơ sở]] của tôpô của $X$, đóng đối với các giao hữu hạn: nếu $U, V \in \mathcal{B}$ thì $U \cap V \in \mathcal{B}$. Một **bó trên một cơ sở** $\mathcal{B}$ gồm một tập $\mathcal{F}(U)$ với mỗi $U \in \mathcal{B}$, cùng với một ánh xạ thu hẹp $\mathcal{F}(U) \to \mathcal{F}(V)$ với mỗi bao hàm $V \subseteq U$ giữa các phần tử của $\mathcal{B}$. Phép thu hẹp lên chính $U$ là ánh xạ đồng nhất, hợp thành của các phép thu hẹp là phép thu hẹp, và điều kiện sau được thỏa mãn.
 
 Cho một phủ bất kỳ $U = \bigcup_i U_i$ trong đó $U, U_i \in \mathcal{B}$, và một họ bất kỳ $s_i \in \mathcal{F}(U_i)$ với $s_i|_{U_i \cap U_j} = s_j|_{U_i \cap U_j}$ với mọi $i, j$. Khi đó có đúng một $s \in \mathcal{F}(U)$ sao cho $s|_{U_i} = s_i$ với mọi $i$.
@@ -44,7 +44,7 @@ Một lát cắt trên $W$ sẽ là một họ lát cắt trên các tập cơ s
 Một tập mở $W$ là hợp của ba tập cơ sở. Một lát cắt trên $W$ là một họ lát cắt $s_i$ trên các tập cơ sở. Trên mỗi phần giao, vốn cũng là một tập cơ sở, các thu hẹp bằng nhau.
 :::
 
-::: theorem thm:lrs-basis (Một bó trên một cơ sở mở rộng thành đúng một bó)
+::: theorem thm:lrs-basis (Một bó trên một cơ sở mở rộng thành đúng một bó) {lean="none: phát biểu dùng các bó trên một cơ sở, mà thư viện này chưa phát biểu"}
 Cho $\mathcal{F}$ là một bó tập hợp, bó nhóm abel hay bó vành trên một cơ sở $\mathcal{B}$ của $X$ đóng đối với các giao hữu hạn.
 
 1. Có một bó $\mathcal{F}'$ trên $X$ và các đẳng cấu $\iota_U : \mathcal{F}(U) \to \mathcal{F}'(U)$ với $U \in \mathcal{B}$, giao hoán với các ánh xạ thu hẹp.
@@ -85,7 +85,7 @@ Lấy một [[discrete-valuation-ring|vành định giá rời rạc]] $R$ với
 
 Trong Chương 2, mỗi phủ của một tập mở cơ bản $D(f)$ có một phủ con hữu hạn (@exr:prsp-basic-open).
 
-::: proposition prop:lrs-finite-covers (Các phủ hữu hạn là đủ)
+::: proposition prop:lrs-finite-covers (Các phủ hữu hạn là đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{B}$ là một cơ sở đóng đối với các giao hữu hạn. Giả sử mỗi phủ của một phần tử của $\mathcal{B}$ bởi các phần tử của $\mathcal{B}$ có một phủ con hữu hạn. Nếu một quy tắc $\mathcal{F}$ với các ánh xạ thu hẹp thỏa mãn điều kiện của @def:lrs-basis-sheaf với mọi phủ hữu hạn thì nó là một bó trên $\mathcal{B}$.
 :::
 

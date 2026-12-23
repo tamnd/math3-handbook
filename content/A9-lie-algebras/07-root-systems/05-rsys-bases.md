@@ -15,10 +15,16 @@ Let $\Phi$ be a root system in $E$. A subset $\Delta \subseteq \Phi$ is a **base
 The elements of $\Delta$ are the **simple roots** of the base.
 :::
 
+::: lean def:rsys-base
+:::
+
 By (B1) the coefficients $k_\alpha$ are unique, and $\Delta$ has $\ell$ elements, where $\ell$ is the rank. A base is not the same as a basis: (B2) asks for more. In $A_2$ the roots $\alpha$ and $\alpha + \beta$ of @fig:rsys-a2 are a basis of the plane. But $\beta = (\alpha + \beta) - \alpha$ has coefficients of both signs.
 
 ::: definition def:rsys-positive (Positive and negative roots)
 Let $\Delta$ be a base of $\Phi$. A root is a **positive root** with respect to $\Delta$ if its coefficients $k_\alpha$ are all $\geq 0$. It is a negative root if they are all $\leq 0$. We write $\Phi^+$ and $\Phi^-$ for the two sets.
+:::
+
+::: lean def:rsys-positive
 :::
 
 Since $0 \notin \Phi$, no root is in both sets. So $\Phi$ is the disjoint union of $\Phi^+$ and $\Phi^- = -\Phi^+$, and both have half of the roots.
@@ -43,6 +49,9 @@ Let $\alpha \neq \beta$ be two elements of a base of $\Phi$, or two elements of 
 
 ::: proof
 In both cases $\alpha \neq -\beta$. Suppose that $(\alpha, \beta) > 0$. By @cor:rsys-difference, $\alpha - \beta$ is a root. In a base this contradicts (B2), since the coefficients $1$ and $-1$ have different signs. Now let $\alpha, \beta \in \Delta(\gamma)$. One of the roots $\alpha - \beta$ and $\beta - \alpha$ is in $\Phi^+(\gamma)$. If it is $\alpha - \beta$, then $\alpha = (\alpha - \beta) + \beta$ is decomposable. If it is $\beta - \alpha$, then $\beta = (\beta - \alpha) + \alpha$ is decomposable. Both are contradictions.
+:::
+
+::: lean lem:rsys-obtuse
 :::
 
 Vectors in one open half-space that form no acute angle are independent. This is a fact of Euclidean geometry, and it needs no axiom of root systems.
@@ -76,6 +85,9 @@ In particular $\Phi$ has a base.
 2. Let $\Delta$ be a base with the positive roots $\Phi^+$. Since $\Delta$ is a basis of $E$, the linear map $E \to \mathbb{R}^\ell$, $v \mapsto ((v, \alpha))_{\alpha \in \Delta}$, is injective: a vector orthogonal to a basis is $0$. The dimensions are equal, so it is bijective. So there is $\gamma \in E$ with $(\gamma, \alpha) = 1$ for all $\alpha \in \Delta$. For a root $\beta = \sum k_\alpha\alpha$ we get $(\beta, \gamma) = \sum k_\alpha$. This is a positive integer if $\beta \in \Phi^+$ and a negative one if $\beta \in \Phi^-$. So $\gamma$ is regular, and $\Phi^+(\gamma) = \Phi^+$.
 
 Let $\alpha \in \Delta$. If $\alpha = \beta_1 + \beta_2$ with $\beta_1, \beta_2 \in \Phi^+(\gamma)$, then $1 = (\alpha, \gamma) = (\beta_1, \gamma) + (\beta_2, \gamma) \geq 2$, a contradiction. So $\alpha \in \Delta(\gamma)$, and $\Delta \subseteq \Delta(\gamma)$. By part 1 both sets are bases of $\Phi$, so both have $\ell$ elements. So $\Delta = \Delta(\gamma)$.
+:::
+
+::: lean thm:rsys-base-exists
 :::
 
 The proof uses (R4) in @lem:rsys-obtuse, where the difference of two roots has to be a root. (R2) enters at the same place, through @prop:rsys-pairs. (R3) enters twice: it gives $-\alpha \in \Phi$, and it is used in the proof of @cor:rsys-difference. The spanning condition in (R1) gives (B1).

@@ -1,7 +1,7 @@
 ---
 title: Ma trận Jacobi
 source: content/N2-multivariable-calculus/04-total-derivative/04-tot-jacobian.md
-source_hash: "e3943786"
+source_hash: "7c403cb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 ::: definition def:jacobian-matrix (Ma trận Jacobi)
 Cho $\mathbf{f} = (f_1, \dots, f_m) \colon U \to \mathbb{R}^m$ có mọi đạo hàm riêng tại $\mathbf{a} \in U$. **Ma trận Jacobi** của $\mathbf{f}$ tại $\mathbf{a}$ là ma trận cỡ $m \times n$
 $$ J_{\mathbf{f}}(\mathbf{a}) = \begin{pmatrix} \partial_1 f_1(\mathbf{a}) & \cdots & \partial_n f_1(\mathbf{a}) \\ \vdots & & \vdots \\ \partial_1 f_m(\mathbf{a}) & \cdots & \partial_n f_m(\mathbf{a}) \end{pmatrix} . $$ {#eq:tot-jacobian}
+:::
+
+::: lean def:jacobian-matrix
 :::
 
 Phần tử ở hàng $i$ và cột $j$ là $\partial_j f_i(\mathbf{a})$. Hàng $i$ chứa các đạo hàm riêng của tọa độ $f_i$, và cột $j$ là vectơ $\partial_j \mathbf{f}(\mathbf{a})$. Với $m = n$ định thức của $J_{\mathbf{f}}(\mathbf{a})$ là định thức Jacobi, đo cách $\mathbf{f}$ thay đổi diện tích và thể tích gần $\mathbf{a}$. Chương 11 dùng nó để đổi biến trong tích phân.

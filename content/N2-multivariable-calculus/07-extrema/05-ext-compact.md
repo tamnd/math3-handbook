@@ -51,12 +51,18 @@ On a set that is not bounded, there may be no minimum: $e^x$ has none on $\mathb
 A function $f \colon \mathbb{R}^n \to \mathbb{R}$ is **coercive** when $f(\mathbf{x}) \to \infty$ as $\lVert \mathbf{x} \rVert \to \infty$. That is, for each $M$ there is an $R$ with $f(\mathbf{x}) > M$ for all $\mathbf{x}$ with $\lVert \mathbf{x} \rVert > R$.
 :::
 
+::: lean def:coercive
+:::
+
 ::: proposition prop:ext-coercive-min (A coercive function has a minimum)
 Let $f \colon \mathbb{R}^n \to \mathbb{R}$ be continuous and coercive. Then $f$ has a global minimum. If $f$ is differentiable, each point of the minimum is a critical point.
 :::
 
 ::: proof
 Take any point $\mathbf{p}$, and put $M = f(\mathbf{p})$. Choose $R$ with $f(\mathbf{x}) > M$ for $\lVert \mathbf{x} \rVert > R$. Then $\lVert \mathbf{p} \rVert \le R$. The closed ball $\overline{B}(\mathbf{0}, R)$ is compact, so $f$ takes a least value on it at some $\mathbf{q}$ (@thm:extreme-value-rn). Then $f(\mathbf{q}) \le f(\mathbf{p}) = M$, and outside the ball $f > M \ge f(\mathbf{q})$. So $f(\mathbf{q})$ is the least value of $f$ on $\mathbb{R}^n$. A global minimum is a local minimum on the open set $\mathbb{R}^n$, so it is a critical point by @thm:fermat-rn.
+:::
+
+::: lean prop:ext-coercive-min
 :::
 
 So for a coercive differentiable function the global minimum is the critical point with the least value, and there is no boundary to check.

@@ -12,6 +12,9 @@ $$ |D| = \{ E \in \operatorname{Div}(X) : E \geq 0 , \ E \sim D \} . $$ {#eq:div
 A point $p \in X$ is a **base point of the linear system** $|D|$ if $E \geq p$ for every $E \in |D|$. The system is base point free if it is not empty and has no base point.
 :::
 
+::: lean def:divl-linear-system
+:::
+
 If $f \in L(D)$ is not $0$, then $\operatorname{div} f + D$ is effective and equivalent to $D$, and each element of $|D|$ has this form. By @thm:divl-principal-degree two functions give the same divisor exactly when they differ by a constant factor. So
 $$ (L(D) \setminus \{ 0 \})/(\mathbb{C} \setminus \{ 0 \}) \to |D| , \qquad f \mapsto \operatorname{div} f + D , $$ {#eq:divl-projective-system}
 is a bijection. It makes $|D|$ a projective space of dimension $l(D) - 1$, and $|D|$ is empty if $l(D) = 0$. A projective subspace of some $|D|$ is a **linear system of divisors**. We use only complete ones.
@@ -77,6 +80,9 @@ This gives $\varphi(0) = (0 : 1 : 0)$.
 *Immersion.* At $[0]$ the quotient $\wp/\wp'$ has the derivative $- \frac{1}{2}$ by @eq:divl-cubic-at-zero. At $z \notin \Lambda$ we need $\wp'(z) \neq 0$ or $\wp''(z) \neq 0$. By @prop:ell-distinct-roots the zeros of $\wp'$, the half periods, are simple. So $\wp'' \neq 0$ there.
 
 *Smoothness.* Let $F = Y^2 Z - 4 X^3 + g_2 X Z^2 + g_3 Z^3$. At $(0 : 1 : 0)$, $F_Z = Y^2 = 1$. At a point with $Z = 1$ and $F_X = F_Y = 0$ we would have $y = 0$ and $12 x^2 = g_2$, so $x$ would be a multiple root of $4x^3 - g_2 x - g_3$. This polynomial has distinct roots by @prop:ell-distinct-roots. So $E$ is smooth. As the image of $X$ it is connected, so it is a compact Riemann surface by @thm:rsurf-projective-curve. On $E$ one of the quotients of coordinates is a chart near each point. So $\varphi \colon X \to E$ is holomorphic, and a bijective holomorphic map has a holomorphic inverse by @thm:rsurf-local-normal-form.
+:::
+
+::: lean prop:divl-torus-cubic
 :::
 
 Here the hyperplanes are lines. By part 3 of @thm:divl-linear-system-map the line $\alpha X + \beta Y + \gamma Z = 0$ meets $E$ in the three points of an effective divisor $[a] + [b] + [c] \sim 3 [0]$, repetitions allowed. By @prop:divl-torus-classes this says that $a + b + c = 0$. So three points of $E$ lie on a line exactly when their sum on the torus is $0$ (@fig:divl-cubic). This is the chord construction of the group law in N5, now read from a linear system. A line through $(0 : 1 : 0)$ other than $Z = 0$ is vertical, and it is the case $c = 0$, $b = -a$. The line $Z = 0$ is the case $a = b = c = 0$.

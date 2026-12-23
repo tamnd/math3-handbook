@@ -19,6 +19,9 @@ $$ |\hat f(n)| \le |\widehat{(f - s)}(n)| + |\hat s(n)| \le \lVert f - s \rVert_
 for all large $|n|$.
 :::
 
+::: lean thm:fser-riemann-lebesgue
+:::
+
 N1 proved the same statement for the integral $\int_a^b f(x) \sin \lambda x \, dx$ of a Riemann integrable $f$, with $\lambda \to \infty$ through the reals (@exr:ftc-riemann-lebesgue). @exr:fser-riemann-lebesgue-translation gives a second proof, from the continuity of translation.
 
 @fig:fser-riemann-lebesgue shows the mechanism. The mean of $f(\theta) \cos n\theta$ is the real part of $\hat f(n)$ for a real $f$. As $n$ grows, $f$ changes little over one period of $\cos n\theta$, and the positive and the negative lobes cancel.

@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/03-mrat-morphisms.md
-source_hash: "a87c78e9"
+source_hash: "d7e9f64a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một ánh xạ đa thức giữa các đa tạp afin kéo lùi các hàm đa th
 
 ::: definition def:mrat-morphism (Cấu xạ giữa các đa tạp)
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh. Một **cấu xạ giữa các đa tạp** $\varphi : X \to Y$ là một ánh xạ liên tục có tính chất sau: với mọi tập mở $V \subseteq Y$ và mọi $f \in \mathcal{O}_Y(V)$, hàm $\varphi^*f = f \circ \varphi$ trên $\varphi^{-1}(V)$ là chính quy. Một cấu xạ có ánh xạ ngược cũng là một cấu xạ được gọi là một *đẳng cấu*.
+:::
+
+::: lean def:mrat-morphism
 :::
 
 Ánh xạ đồng nhất và các hợp của các cấu xạ là các cấu xạ. Phép nhúng một đa tạp con là một cấu xạ. Một ánh xạ đến một đa tạp con $Y \subseteq \mathbb{P}^m$ là một cấu xạ đến $Y$ khi và chỉ khi nó là một cấu xạ đến $\mathbb{P}^m$. Lý do là một hàm chính quy trên một tập con mở của $Y$ gần mỗi điểm là hạn chế của một thương của các dạng. Là một cấu xạ là một tính chất địa phương: nếu $X$ có một phủ mở sao cho hạn chế của $\varphi$ trên mỗi tập của phủ là một cấu xạ thì $\varphi$ là một cấu xạ.

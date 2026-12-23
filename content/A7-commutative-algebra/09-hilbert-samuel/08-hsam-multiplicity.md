@@ -8,6 +8,9 @@ The degree of the Hilbert-Samuel polynomial is the dimension. Its leading coeffi
 Let $(A, \mathfrak{m}, k)$ be a Noetherian local ring of dimension $d$, $\mathfrak{q}$ an ideal of definition and $M$ a finitely generated $A$-module. The multiplicity $e(\mathfrak{q}, M)$ is $d!$ times the coefficient of $n^d$ in $\chi_{\mathfrak{q}, M}(n)$. The number $e(A) = e(\mathfrak{m}, A)$ is the **multiplicity of a local ring** $A$.
 :::
 
+::: lean def:hsam-multiplicity
+:::
+
 So $e(\mathfrak{q}, M) = \lim_{n \to \infty} d!\,\ell(M/\mathfrak{q}^nM)/n^d$, where the limit exists because $d(M) \le d$ by @cor:hsam-module-dimension. The factor uses $d = \dim A$ and not $d(M)$, and this makes the number additive. By @cor:hsam-completion, $e(\hat{A}) = e(A)$.
 
 ::: proposition prop:hsam-multiplicity-rules (Rules for the multiplicity)
@@ -24,6 +27,9 @@ Let $A$, $\mathfrak{q}$, $M$ and $d$ be as in @def:hsam-multiplicity.
 3. Here $\mathfrak{q}^nM \subseteq \mathfrak{q}'^nM$, so $\ell(M/\mathfrak{q}^nM) \ge \ell(M/\mathfrak{q}'^nM)$. Divide by $n^d$ and let $n$ grow.
 :::
 
+::: lean prop:hsam-multiplicity-rules
+:::
+
 In dimension $0$ the polynomial is the constant $\ell(M)$, since $\mathfrak{q}^n = 0$ for large $n$. So $e(A) = \ell(A)$ for an Artinian local ring. This is the case that A6 met in its chapter on length. The local ring of $k[x]/(f)$ at a root $\alpha$ of $f$ is $k[x]/((x - \alpha)^m)$ for the multiplicity $m$ of the root, and its length is $m$.
 
 ## Hypersurfaces and plane curves
@@ -36,6 +42,9 @@ Let $R = k[x_1, \dots, x_r]_{(x_1, \dots, x_r)}$ with $r \ge 1$, and let $f \in 
 By @prop:hsam-hypersurface-lengths the polynomial of $R$ is $\binom{n + r - 1}{r}$, with leading term $n^r/r!$. Since $\dim R = r$, we get $e(R) = 1$. By Pascal's rule, used $s$ times, the polynomial of $A$ is
 $$ \binom{n + r - 1}{r} - \binom{n - s + r - 1}{r} = \sum_{j = 1}^{s} \binom{n - j + r - 1}{r - 1} . $$
 Each of the $s$ terms has the leading term $n^{r - 1}/(r - 1)!$. So $\dim A = d(A) = r - 1$, and $e(A) = s$.
+:::
+
+::: lean prop:hsam-plane-curve
 :::
 
 So a plane curve $f = 0$ has multiplicity $1$ at the origin exactly when $f$ has a nonzero linear term, that is, when the origin is a smooth point. The node $y^2 = x^2 + x^3$ and the cusp $y^2 = x^3$ have multiplicity $2$, and so has the vertex of the cone $xz = y^2$. The number does not tell a node from a cusp. Their tangent cones do.

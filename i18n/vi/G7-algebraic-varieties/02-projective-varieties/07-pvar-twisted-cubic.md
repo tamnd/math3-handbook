@@ -1,7 +1,7 @@
 ---
 title: "Đường bậc ba xoắn và các điểm ở vị trí tổng quát"
 source: content/G7-algebraic-varieties/02-projective-varieties/07-pvar-twisted-cubic.md
-source_hash: "e8b2c3a9"
+source_hash: "15ce27c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Ta gọi là **đường bậc ba xoắn** tập
 $$ C = \{ [s^3 : s^2t : st^2 : t^3] : [s : t] \in \mathbb{P}^1 \} \subset \mathbb{P}^3 . $$
 Ảnh của $C$ qua một ánh xạ xạ ảnh của $\mathbb{P}^3$ cũng được gọi là một đường bậc ba xoắn.
+:::
+
+::: lean def:pvar-twisted-cubic
 :::
 
 Một thừa số $\lambda$ ở $s$ và $t$ cho thừa số $\lambda^3$ ở bốn tọa độ, và chúng không cùng bằng $0$. Trong mảnh $x_0 \ne 0$ ta lấy $s = 1$, và $C$ là đường cong afin $(t, t^2, t^3)$ của @ex:pvar-extra-line. Điểm duy nhất còn lại là $[0 : 0 : 0 : 1]$, với $s = 0$ (@fig:pvar-twisted).
@@ -66,6 +69,9 @@ Hai đa thức $f, g \in I(C)$ không bao giờ sinh ra $I(C)$. Iđêan này là
 
 ::: definition def:pvar-general-position (Vị trí tổng quát tuyến tính)
 Cho $n \ge 1$. Một tập hữu hạn gồm $m \ge n + 1$ điểm của $\mathbb{P}^n$ gồm **các điểm ở vị trí tổng quát tuyến tính** nếu không có $n + 1$ điểm nào trong số chúng nằm trong một siêu phẳng. Nói cách khác, $n + 1$ vectơ tọa độ bất kỳ trong số các vectơ tọa độ của chúng là một cơ sở của $k^{n + 1}$.
+:::
+
+::: lean def:pvar-general-position
 :::
 
 Trên $\mathbb{P}^1$ điều này nói rằng các điểm là khác nhau. Trong $\mathbb{P}^2$ nó nói rằng không có ba điểm nào trong số chúng nằm trên một đường thẳng. Theo @ex:pvar-planes-cubic một tập bất kỳ gồm ít nhất bốn điểm của đường bậc ba xoắn là ở vị trí tổng quát tuyến tính trong $\mathbb{P}^3$.

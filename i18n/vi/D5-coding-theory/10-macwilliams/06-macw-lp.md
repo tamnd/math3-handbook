@@ -1,7 +1,7 @@
 ---
 title: "Cận quy hoạch tuyến tính"
 source: content/D5-coding-theory/10-macwilliams/06-macw-lp.md
-source_hash: "4f2bd8dd"
+source_hash: "640ee96c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một mã độ dài $n$ với khoảng cách tối thiểu $d$ có thể lớn 
 
 ::: definition def:macw-distance-distribution (Phân bố khoảng cách)
 Cho $C$ là một tập khác rỗng gồm các từ độ dài $n$ trên một bảng chữ cái có $q \ge 2$ chữ cái. Phân bố khoảng cách của nó là $(A_0, \dots, A_n)$, trong đó $A_i$ bằng $1/|C|$ nhân với số cặp $(u, u') \in C \times C$ có $d(u, u') = i$.
+:::
+
+::: lean def:macw-distance-distribution
 :::
 
 Lại có $A_0 = 1$ và $\sum_i A_i = |C|$. Các số $A_i$ là các giá trị trung bình, nên chúng không nhất thiết là số nguyên. Với một mã tuyến tính, $d(u, u') = \operatorname{wt}(u - u')$, và mỗi từ mã là một hiệu theo đúng $|C|$ cách. Vậy phân bố khoảng cách chính là phân bố trọng số. Một mã không tuyến tính không có mã đối ngẫu, nhưng phép biến đổi vẫn có nghĩa.
@@ -25,7 +28,7 @@ $$ |C| \sum_{i} A_i K_k(i) = \sum_{u, u' \in C} \; \sum_{\operatorname{wt}(v) = 
 
 Như vậy các số chưa biết $A_d, \dots, A_n$ thỏa các bất đẳng thức tuyến tính. Một bài toán quy hoạch tuyến tính cực đại hóa một hàm tuyến tính, ở đây là tổng của chúng, dưới các ràng buộc là bất đẳng thức tuyến tính.
 
-::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte) {lean="none: rests on prop:macw-orthogonality"}
+::: theorem thm:macw-lp (Cận quy hoạch tuyến tính của Delsarte) {lean="none: dựa trên prop:macw-orthogonality"}
 Cho $q \ge 2$ và $1 \le d \le n$.
 
 1. Số $A_q(n, d)$ không vượt quá giá trị lớn nhất của $1 + x_d + \dots + x_n$, lấy trên mọi bộ số thực $x_i \ge 0$ thỏa
@@ -90,7 +93,7 @@ Với $(24, 8)$, cận bằng kích thước của $\mathcal{G}_{24}$, nên khô
 
 Một cách chọn $\beta$ cho mọi $n$ cho ta một đường cong. R. J. McEliece và các đồng tác giả đã tìm ra hai đường cong như vậy với $q = 2$. Đường thứ nhất là @prop:cbd-mrrw, và đường thứ hai tốt ít nhất bằng đường thứ nhất.
 
-::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu) {lean="none: the second linear programming bound of McEliece, Rodemich, Rumsey and Welch is not in Mathlib; the book gives no proof"}
+::: proposition prop:macw-mrrw (Cận thứ hai của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu) {lean="none: Mathlib không có cận quy hoạch tuyến tính thứ hai của McEliece, Rodemich, Rumsey và Welch; sách không chứng minh kết quả này"}
 Đặt $g(s) = h\bigl( \frac{1}{2} (1 - \sqrt{1 - s}) \bigr)$ với $0 \le s \le 1$, trong đó $h$ là hàm entropy nhị phân. Với $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le \min_{0 \le u \le 1 - 2\delta} \bigl( 1 + g(u^2) - g(u^2 + 2\delta u + 2\delta) \bigr) . $$ {#eq:macw-mrrw}
 :::

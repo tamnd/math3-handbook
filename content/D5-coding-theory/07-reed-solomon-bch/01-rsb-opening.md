@@ -17,6 +17,9 @@ Let $\alpha_1, \dots, \alpha_n$ be distinct elements of $\mathbb{F}_q$, and let 
 $$ \{ (f(\alpha_1), f(\alpha_2), \dots, f(\alpha_n)) : f \in L \} \subseteq \mathbb{F}_q^n . $$
 :::
 
+::: lean def:rsb-evaluation
+:::
+
 The points are distinct, so $n \le q$. The element 0 is allowed as a point. The map $f \mapsto (f(\alpha_1), \dots, f(\alpha_n))$ is linear, so an evaluation code is a linear code. For the space of all polynomials of degree less than $n$ the code is $\mathbb{F}_q^n$, by interpolation: each word belongs to exactly one [[interpolating-polynomial|interpolating polynomial]] of degree less than $n$ (@prop:dual-lagrange). So every linear code of length $n \le q$ is an evaluation code. The good ones come from a good choice of $L$.
 
 In this chapter "degree less than $k$" includes the polynomial 0.
@@ -27,6 +30,9 @@ In this chapter "degree less than $k$" includes the polynomial 0.
 3. set $y \leftarrow 0$, then $y \leftarrow y \alpha_i + m_j$ for $j = k - 1, \dots, 0$
 4. $c_i \leftarrow v_i y$
 5. output: $c$
+:::
+
+::: lean alg:rsb-encode
 :::
 
 The multipliers come in Section 7.2, and here they are all 1. Step 3 is the rule of Horner. The function `Encode` in `examples/D5/rs` uses at most $kn$ additions and $(k + 1) n$ multiplications in $\mathbb{F}_q$.

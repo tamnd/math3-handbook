@@ -4,7 +4,7 @@ title: Differentials of fields
 
 The residue field of a point is a finitely generated extension of the base field, and later we compare its differentials with those of the scheme. When does $\Omega_{K/k}$ measure the number of independent parameters of $K$? In characteristic $p$ this needs care: the derivative of $x^p - t$ is $0$.
 
-::: proposition prop:smo-fields (Differentials of a field extension)
+::: proposition prop:smo-fields (Differentials of a field extension) {lean="none: the proof is long and is left to a later pass"}
 Let $K/k$ be a finitely generated extension of fields.
 
 1. Let $k \subseteq L \subseteq K$ with $K/L$ finite and separable. Then $K \otimes_L \Omega_{L/k} \to \Omega_{K/k}$ is an isomorphism. In particular $\Omega_{K/L} = 0$.

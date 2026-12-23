@@ -1,7 +1,7 @@
 ---
 title: Tính đầy đủ
 source: content/N7-functional-analysis/01-banach-spaces/02-bsp-complete.md
-source_hash: "6d7a8158"
+source_hash: "ec676683"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ $$ \Big( \sum_{k \le K} \Big| \sum_{N < n \le L} x^{(n)}_k \Big|^p \Big)^{1/p} \
 N3 đã chứng minh rằng $c_0$ đóng trong $\ell^\infty$ (@exr:nsp-c0-closed). Với $c$, cho $x^{(n)} \in c$ hội tụ về $x$ trong $\ell^\infty$. Cận $|x_j - x_k| \le 2 \lVert x - x^{(n)} \rVert_\infty + |x^{(n)}_j - x^{(n)}_k|$ chứng tỏ rằng $x$ là một dãy số Cauchy. Một không gian con đóng của một không gian Banach là đầy đủ (@thm:cmpl-closed-subspace).
 :::
 
+::: lean thm:bsp-ellp-complete
+:::
+
 Không gian $\ell^p$ là $L^p$ của độ đo đếm trên $\mathbb{N}$, nên @thm:bsp-ellp-complete cũng là một trường hợp của định lý Riesz-Fischer (@thm:lsp-riesz-fischer). Định lý đó làm cho mọi $L^p(\mu)$ với $1 \le p \le \infty$ là một không gian Banach, như N3, Chương 13 đã hứa. Không gian $c_{00}$ không đóng trong $\ell^\infty$: bao đóng của nó là $c_0$ (@exr:nsp-c0-closed).
 
 ## Bổ sung đầy đủ
@@ -41,6 +44,9 @@ Một không gian định chuẩn không đầy đủ nằm trù mật trong m�
 
 ::: theorem thm:bsp-completion (Bổ sung đầy đủ của một không gian định chuẩn)
 Cho $X$ là một không gian định chuẩn. Tồn tại một không gian Banach $\widehat{X}$ và một ánh xạ tuyến tính $\iota \colon X \to \widehat{X}$ với $\lVert \iota x \rVert = \lVert x \rVert$ với mọi $x$ và với $\iota(X)$ trù mật trong $\widehat{X}$. Nếu $(Y, j)$ là một cặp thứ hai như vậy, thì có đúng một song ánh tuyến tính $\varphi \colon \widehat{X} \to Y$ với $\lVert \varphi z \rVert = \lVert z \rVert$ và $\varphi \circ \iota = j$.
+:::
+
+::: lean thm:bsp-completion
 :::
 
 Chứng minh bắt đầu từ bổ sung đầy đủ mêtric của @thm:cmpl-completion-exists, mà các điểm là các lớp dãy Cauchy của $X$. Tổng và bội được lấy theo từng số hạng, như $(x_n) + (y_n) = (x_n + y_n)$, và chuẩn của lớp của $(x_n)$ là $\lim \lVert x_n \rVert$. Công việc là chứng minh rằng các phép toán này không phụ thuộc vào cách chọn đại diện trong một lớp, và rằng ánh xạ mà phần tính duy nhất của @thm:cmpl-completion-exists cung cấp là tuyến tính. @exr:bsp-completion-proof yêu cầu các chi tiết.

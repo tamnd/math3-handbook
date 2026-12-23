@@ -14,6 +14,9 @@ $$ \operatorname{area}(S) = \iint_D \lVert \mathbf{r}_u \times \mathbf{r}_v \rVe
 We write $dS = \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert \, du \, dv$ for the [area element]{.idx}. The area of a surface made of finitely many patches whose images meet only along their edges is the sum of the areas of the patches.
 :::
 
+::: lean def:surface-area
+:::
+
 The integrand is continuous on the closed and bounded region $D$, so the integral exists by Chapter 10. In @sec:surf-reparametrization we prove that the area does not depend on the regular patch that we use for $S$. For a flat patch $\mathbf{r}(u, v) = (u, v, 0)$ we get $\mathbf{N} = (0, 0, 1)$ and the area of $D$, as it must be.
 
 ## Spheres and graphs
@@ -39,6 +42,9 @@ $$ \iint_D \sqrt{1 + f_x^2 + f_y^2} \, dA . $$
 
 ::: proof
 By @eq:surf-graph-normal the graph has $\mathbf{N} = (-f_x, -f_y, 1)$, whose length is $\sqrt{f_x^2 + f_y^2 + 1}$.
+:::
+
+::: lean prop:graph-surface-area
 :::
 
 The factor $\sqrt{1 + f_x^2 + f_y^2}$ is at least 1, and it is 1 where the tangent plane is horizontal. It is $1 / \cos\alpha$, where $\alpha$ is the angle between the normal $\mathbf{N}$ and the $z$-axis, since $\mathbf{N} \cdot \mathbf{e}_3 = 1$. A small piece of a tilted plane is larger than its shadow on the $xy$-plane by this factor.

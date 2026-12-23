@@ -109,6 +109,9 @@ Simulate a linear planimeter, as in @sec:green-area, or use the function `Planim
 Mathlib proves the flux form of Green's theorem on a rectangle as `MeasureTheory.integral2_divergence_prod_of_hasFDerivAt` [@mathlib2026]. In this statement the plane is `ℝ × ℝ` and the field is a pair of functions `f g : ℝ × ℝ → E`. The double integral is an iterated integral `∫ x in a₁..b₁, ∫ y in a₂..b₂, _`, and the boundary term is a sum of four integrals over the sides. Apply it to $f = Q$ and $g = -P$ to state and prove @thm:green-rectangle in Lean, for real functions $P$ and $Q$ that are differentiable at each point of $\mathbb{R}^2$ and have continuous derivatives.
 :::
 
+::: lean exr:green-rectangle-lean
+:::
+
 ::: exercise exr:green-pick {level=4 source=pick1899}
 A lattice polygon is a polygon whose corners have integer coordinates. Let $P$ be a lattice polygon whose boundary is a simple closed curve, with $I$ lattice points inside it and $B$ lattice points on its boundary. Prove Pick's theorem:
 $$ \operatorname{area}(P) = I + \frac{B}{2} - 1 . $$

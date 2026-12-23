@@ -24,6 +24,9 @@ Write $\beta = \sum_{\alpha \in \Delta} k_\alpha\alpha$ with integers $k_\alpha 
 3. We use the same induction. If $\beta \in \Delta$, take $p = 0$. Otherwise choose $\alpha$ as in part 1. The positive root $s_\alpha(\beta)$ has a smaller sum of coefficients, since $\langle\beta, \alpha\rangle > 0$. By induction it is $s_{\alpha'_1} \cdots s_{\alpha'_p}(\alpha'')$ with simple roots. Apply $s_\alpha$ to both sides.
 :::
 
+::: lean prop:rsys-add-simple
+:::
+
 Part 1 needs (R2) twice: for the difference and for the second positive coefficient.
 
 By part 3 the simple roots and their reflections determine $\Phi$. A negative root is also reached, since $-\beta = s_{\alpha'_1} \cdots s_{\alpha'_p}s_\alpha(\alpha)$. So we can compute $\Phi$ from $\Delta$.
@@ -56,10 +59,16 @@ for i := 0; i < len(roots); i++ {
 Let $\beta = \sum_{\alpha \in \Delta} k_\alpha\alpha$ be a root. The **height of a root** $\beta$ with respect to $\Delta$ is $\operatorname{ht}(\beta) = \sum_{\alpha \in \Delta} k_\alpha$.
 :::
 
+::: lean def:rsys-height
+:::
+
 The height is a nonzero integer. It is positive exactly for the positive roots. The simple roots have height $1$, and no other root has: a positive root with the sum $1$ of its coefficients is simple. By part 2 of @prop:rsys-add-simple, a root of height $k$ comes from a root of height $k - 1$ by adding a simple root. So each height from $1$ to the largest one occurs.
 
 ::: definition def:rsys-root-lattice (Root lattice)
 The **root lattice** $Q$ of $\Phi$ is the set of all sums $\sum_{\beta \in \Phi} n_\beta\beta$ with integers $n_\beta$.
+:::
+
+::: lean def:rsys-root-lattice
 :::
 
 It is a subgroup of $E$. By (B2) every element of $Q$ is a combination of $\Delta$ with integer coefficients, and by (B1) these coefficients are unique. So $Q$ consists of the integer points in the coordinates of any base. The height extends to a homomorphism $Q \to \mathbb{Z}$. For $\mu \in Q$ and $\alpha \in \Phi$ we have $\langle\mu, \alpha\rangle \in \mathbb{Z}$, since this is linear in $\mu$. So $s_\alpha(Q) = Q$. For a Lie algebra, $Q$ contains the weights of the adjoint module.

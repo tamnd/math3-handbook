@@ -29,11 +29,17 @@ The restriction of $\kappa$ to $H$ is nondegenerate, so $[x, y] = \kappa(x, y)t_
 4. The equality is the definition of $t_\alpha$ with $h = t_\alpha$. Suppose that $\alpha(t_\alpha) = 0$. Choose $x \in L_\alpha$ and $y \in L_{-\alpha}$ with $\kappa(x, y) = 1$. Then $[x, y] = t_\alpha$, $[t_\alpha, x] = \alpha(t_\alpha)x = 0$ and $[t_\alpha, y] = -\alpha(t_\alpha)y = 0$. So $K = \mathbb{C}x + \mathbb{C}y + \mathbb{C}t_\alpha$ is a subalgebra with $[K, K] = \mathbb{C}t_\alpha$ and $[K, [K, K]] = 0$. It is solvable, and so is $\operatorname{ad}_L K$. By @cor:nsol-triangular, $L$ has a basis in which all $\operatorname{ad} z$ with $z \in K$ are upper triangular. Then $\operatorname{ad} t_\alpha = [\operatorname{ad} x, \operatorname{ad} y]$ is upper triangular with diagonal $0$, so it is nilpotent. But $t_\alpha \in H$, so $\operatorname{ad} t_\alpha$ is also diagonalizable. So $\operatorname{ad} t_\alpha = 0$, and $t_\alpha$ lies in the center, which is $0$. This contradicts $\alpha \neq 0$.
 :::
 
+::: lean lem:rtsp-root-facts
+:::
+
 So for a root $\alpha$ we can divide by $\alpha(t_\alpha)$.
 
 ::: definition def:rtsp-coroot (Coroots)
 Let $\alpha \in \Phi$. The **coroot** of $\alpha$ is the element
 $$ h_\alpha = \frac{2}{\kappa(t_\alpha, t_\alpha)}\,t_\alpha \in H . $$ {#eq:rtsp-coroot}
+:::
+
+::: lean def:rtsp-coroot
 :::
 
 The factor makes $\alpha(h_\alpha) = 2$, as for $h$ and $e$ in $\mathfrak{sl}_2$. Since $t_{-\alpha} = -t_\alpha$, we have $h_{-\alpha} = -h_\alpha$. The coroot is the only element of the line $[L_\alpha, L_{-\alpha}]$ on which $\alpha$ has the value $2$. This gives a way to compute it without the Killing form.
@@ -46,6 +52,9 @@ So $S_\alpha = \mathbb{C}e_\alpha \oplus \mathbb{C}h_\alpha \oplus \mathbb{C}f_\
 
 ::: proof
 By @prop:rtsp-orthogonality there is $y \in L_{-\alpha}$ with $\kappa(e_\alpha, y) \neq 0$. Multiply $y$ by a number to get $f_\alpha$ with $\kappa(e_\alpha, f_\alpha) = 2/\kappa(t_\alpha, t_\alpha)$. By part 3 of @lem:rtsp-root-facts, $[e_\alpha, f_\alpha] = \kappa(e_\alpha, f_\alpha)t_\alpha = h_\alpha$. The other two equations hold since $\alpha(h_\alpha) = 2$, and $e_\alpha$ and $f_\alpha$ are root vectors for $\alpha$ and $-\alpha$. The three elements are not $0$ and lie in three different summands of @eq:rtsp-decomposition, so they are linearly independent. The equations are those of $e, h, f$ in $\mathfrak{sl}_2$.
+:::
+
+::: lean thm:rtsp-sl2-of-root
 :::
 
 So every root gives an [[sl2-triple|$\mathfrak{sl}_2$-triple]] in $L$. In $\mathfrak{sl}_n$ the root $\alpha = \varepsilon_i - \varepsilon_j$ has the triple
@@ -81,6 +90,9 @@ Let $e_\alpha, h_\alpha, f_\alpha$ and $S_\alpha$ be as in @thm:rtsp-sl2-of-root
 *The rest has only odd weights.* By complete reducibility (@prop:sltw-complete-reducibility) there is a submodule $N$ with $M = H' \oplus S_\alpha \oplus N$. The eigenspace of $h_\alpha$ on $M$ for $0$ is $H$, and it lies in $H' \oplus S_\alpha$. So $0$ is not an eigenvalue of $h_\alpha$ on $N$. Each $V(m)$ with $m$ even has the eigenvalue $0$. So $N$ is a sum of modules $V(m)$ with $m$ odd, and it has only odd eigenvalues.
 
 *The conclusion.* The eigenvalue $2$ of $h_\alpha$ on $M$ belongs to $L_\alpha$. It does not occur in $N$ or $H'$, so $L_\alpha = \mathbb{C}e_\alpha$. This is part 1. The eigenvalue $4$ belongs to $L_{2\alpha}$, and it occurs in none of $H'$, $S_\alpha$, $N$. So $2\alpha$ is not a root. We have shown this for every root $\alpha$: the double of a root is never a root. So $\tfrac12\alpha$ is not a root, because its double is the root $\alpha$. This says that the eigenvalue $1$, which belongs to $L_{\alpha/2}$, does not occur on $M$. But every $V(m)$ with $m$ odd has the eigenvalue $1$. So $N = 0$ and $M = H' \oplus S_\alpha = H \oplus \mathbb{C}e_\alpha \oplus \mathbb{C}f_\alpha$. The only roots among the multiples $c\alpha$ are $\alpha$ and $-\alpha$.
+:::
+
+::: lean thm:rtsp-dim-one
 :::
 
 The theorem has two direct consequences. First, $\dim L = \dim H + |\Phi|$, with $|\Phi|$ even. Second, the triple of a root is unique up to scale: $e_\alpha$ can be multiplied by a number $c \neq 0$, and then $f_\alpha$ is divided by $c$. So the subalgebra $S_\alpha$ depends only on $\alpha$, and $S_{-\alpha} = S_\alpha$.

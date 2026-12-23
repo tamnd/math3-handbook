@@ -8,6 +8,9 @@ $$ \sigma_N = \frac{s_0 + s_1 + \dots + s_N}{N + 1} . $$
 The series is Cesàro summable to $s$ if $\sigma_N \to s$. For an integrable $f$ on the circle, the Cesàro means of its Fourier series are $\sigma_N f = \frac{1}{N + 1} \sum_{k=0}^{N} S_k f$, the Fejér means of $f$.
 :::
 
+::: lean def:fejr-cesaro-mean
+:::
+
 If $s_N \to s$, then $\sigma_N \to s$. Given $\varepsilon > 0$, choose $K$ with $|s_k - s| < \varepsilon$ for $k > K$. Then
 $$ |\sigma_N - s| \le \frac{1}{N + 1} \sum_{k=0}^{K} |s_k - s| + \varepsilon , $$
 and the first term tends to $0$. The converse fails (@exr:fejr-grandi).
@@ -17,6 +20,9 @@ and the first term tends to $0$. The converse fails (@exr:fejr-grandi).
 ::: definition def:fejr-fejer-kernel (Fejér kernel)
 For $N \ge 0$ the **Fejér kernel** is
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
+:::
+
+::: lean def:fejr-fejer-kernel
 :::
 
 ::: proposition prop:fejr-fejer-formula (The Fejér kernel) {lean="none: Mathlib has no Fejér kernel"}

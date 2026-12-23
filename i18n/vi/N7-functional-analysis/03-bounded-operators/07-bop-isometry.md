@@ -1,7 +1,7 @@
 ---
 title: Phép đẳng cự và đẳng cấu
 source: content/N7-functional-analysis/03-bounded-operators/07-bop-isometry.md
-source_hash: "a9bd48c8"
+source_hash: "2d246b16"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các không gian đối ngẫu của Mục 3.4 được tìm ra sai khác một 
 
 ::: definition def:bop-isometric-iso (Đẳng cấu đẳng cự)
 Cho $X$ và $Y$ là các không gian định chuẩn. Một **đẳng cấu đẳng cự** là một song ánh tuyến tính $U \colon X \to Y$ với $\lVert U x \rVert = \lVert x \rVert$ với mọi $x \in X$. Nếu có một ánh xạ như vậy, thì $X$ và $Y$ là đẳng cự đẳng cấu, và ta viết $X \cong Y$.
+:::
+
+::: lean def:bop-isometric-iso
 :::
 
 Một đẳng cấu đẳng cự là một đẳng cấu các không gian định chuẩn với các hằng số $a = b = 1$ (@def:bsp-isomorphism). Nó cũng là một phép đẳng cự của các không gian mêtric (@def:ms-isometry), vì $\lVert U x - U x' \rVert = \lVert x - x' \rVert$. Cả $U$ và $U^{-1}$ đều có chuẩn $1$ khi $X \ne \{0\}$. Cho đến giờ ta có
@@ -42,6 +45,9 @@ Một ánh xạ tuyến tính bảo toàn chuẩn là đơn ánh, nhưng không 
 ::: proof
 1. Nếu $T x = 0$, thì $\lVert x \rVert = 0$, nên $T$ là đơn ánh. Theo định lý hạng và số khuyết, $T$ là toàn ánh.
 2. Mục 3.1 đã chỉ ra rằng $S$ bảo toàn chuẩn, và $e_1$ không nằm trong ảnh của nó. Ngoài ra $S^* S x = x$. Ánh xạ $P = S S^*$ thay $x_1$ bằng $0$, nên $P^2 = P$, ảnh của nó là $\{ x : x_1 = 0 \}$, và $x - P x = x_1 e_1$ trực giao với ảnh đó.
+:::
+
+::: lean prop:bop-shift-isometry
 :::
 
 Vậy bước chuyển từ hữu hạn chiều sang số chiều vô hạn phá vỡ quy tắc rằng đơn ánh nghĩa là toàn ánh, ngay cả với các ánh xạ bảo toàn chuẩn. Điều tương tự xảy ra trong $L^2[0, 1]$. Ánh xạ $(W f)(x) = \sqrt2 f(2x)$ với $x \le \frac12$, và $(W f)(x) = 0$ với $x > \frac12$, bảo toàn chuẩn, vì $\int_0^{1/2} 2 f(2x)^2 \, dx = \int_0^1 f(t)^2 \, dt$. Ảnh của nó là không gian con gồm các hàm bằng $0$ trên $(\frac12, 1]$.

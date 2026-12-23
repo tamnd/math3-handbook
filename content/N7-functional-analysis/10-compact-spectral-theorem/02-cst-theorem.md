@@ -26,6 +26,9 @@ $$ \lVert T x_n - \mu x_n \rVert^2 = \lVert T x_n \rVert^2 - 2 \mu \langle x_n, 
 Since $T$ is compact and $(x_n)$ is bounded, a further subsequence has $T x_{n_k} \to y$. Then $\mu x_{n_k} \to y$ too, so $\lVert y \rVert = |\mu| > 0$. By continuity, $T y = \lim T(\mu x_{n_k}) = \mu y$. So $\mu$ is an eigenvalue with the eigenvector $y$.
 :::
 
+::: lean prop:cst-norm-eigenvalue
+:::
+
 For $K$ the proposition gives the eigenvalue $\lVert K \rVert = 1/\pi^2$ of @exr:bop-k-norm. For complex scalars there is a second route. By @thm:sptr-self-adjoint the end points of $W(T)$ lie in $\sigma(T)$, and by @prop:sptr-numerical-norm the one of larger modulus is $\lVert T \rVert$ or $-\lVert T \rVert$. For $T \ne 0$, part 1 of @thm:fred-spectrum makes it an eigenvalue.
 
 ## Step 2: invariant complements
@@ -36,6 +39,9 @@ Let $T \in B(H)$ be self-adjoint, and let $E \subseteq H$ be a subspace with $T(
 
 ::: proof
 Let $y \in E^\perp$ and $x \in E$. Then $T x \in E$, so $\langle x, T y \rangle = \langle T x, y \rangle = 0$. Thus $T y \in E^\perp$. The restriction $S$ of $T$ to $E^\perp$ satisfies $\langle x, S y \rangle = \langle S x, y \rangle$ for $x, y \in E^\perp$, so it is self-adjoint. The unit ball of $E^\perp$ lies in the unit ball of $H$, so its image under $S$ is relatively compact in $H$. Since $E^\perp$ is closed, the closure of this image lies in $E^\perp$, and it is compact there.
+:::
+
+::: lean prop:cst-invariant
 :::
 
 ## Step 3: a sequence of eigenvectors
@@ -72,6 +78,9 @@ For part 3, let $P x = \sum_n \langle e_n, x \rangle e_n$, the orthogonal projec
 For part 4, let $T x = \mu x$ with $\mu \ne 0$. Then $x = T x / \mu$ lies in $E$ by @eq:cst-expansion, and the inner product of @eq:cst-expansion with $e_m$ gives $(\mu_m - \mu) \langle e_m, x \rangle = 0$. So $x$ is a combination of the finitely many $e_m$ with $\mu_m = \mu$.
 :::
 
+::: lean thm:cst-spectral
+:::
+
 This is the **spectral theorem for compact self-adjoint operators**. It holds with no assumption that $H$ is separable. The sequence $(\mu_n)$ lists each nonzero eigenvalue as often as the dimension of its eigenspace, which is finite. This is parts 1 and 2 of @thm:fred-spectrum again, now with a proof for real scalars too. @fig:cst-steps shows the four steps in $\mathbb{R}^3$.
 
 ::: figure fig:cst-steps {fig=n7-cst-steps width=0.5}
@@ -84,6 +93,9 @@ Let $H$ be separable, and let $T \in B(H)$ be compact and self-adjoint. Then $H$
 
 ::: proof
 The closed subspace $\ker T$ is separable, so it has a countable complete orthonormal system by @thm:hilb-separable. Its vectors are eigenvectors for $0$. Together with the $e_n$ they form an orthonormal system, and it is complete by part 3 of @thm:cst-spectral.
+:::
+
+::: lean cor:cst-eigenbasis
 :::
 
 ## The sines again

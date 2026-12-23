@@ -1,7 +1,7 @@
 ---
 title: "Các mã Hamming"
 source: content/D5-coding-theory/03-hamming-golay/02-hgol-hamming.md
-source_hash: "98cf5fac"
+source_hash: "9a249d7f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ Ta gọi hai vectơ khác không của $\mathbb{F}_q^r$ là tỉ lệ khi vectơ
 Cho $r \ge 2$, và cho $H$ là một ma trận cỡ $r \times n$ có các cột gồm một vectơ từ mỗi lớp các vectơ khác không tỉ lệ của $\mathbb{F}_q^r$, với $n = (q^r - 1)/(q - 1)$. Mã $\{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \}$ là **mã Hamming** $\operatorname{Ham}(r, q)$ với độ dư $r$ trên $\mathbb{F}_q$.
 :::
 
+::: lean def:hgol-hamming
+:::
+
 Định nghĩa còn để lại một lựa chọn: thứ tự của các cột và vectơ được lấy trong mỗi lớp. Một cách chọn khác hoán vị các vị trí và nhân chúng với các vô hướng khác không, nên nó cho một mã tương đương (@def:lcod-equivalent). Với $r = 1$, ma trận sẽ là $[\, a \,]$ với $n = 1$, và mã sẽ là $\{0\}$. Ta loại trường hợp này.
 
-::: theorem thm:hgol-hamming-perfect (Các mã Hamming là hoàn hảo) {lean="none: the dimension, the distance and the ball count of a check matrix with one column for each projective point; the proof is long"}
+::: theorem thm:hgol-hamming-perfect (Các mã Hamming là hoàn hảo) {lean="none: chứng minh cần số chiều, khoảng cách và phép đếm quả cầu cho ma trận kiểm tra có một cột cho mỗi điểm xạ ảnh; chứng minh dài"}
 Cho $r \ge 2$ và $n = (q^r - 1)/(q - 1)$. Mã $\operatorname{Ham}(r, q)$ là một mã $[n, n - r, 3]_q$, và nó hoàn hảo với bán kính 1.
 :::
 
@@ -59,6 +62,9 @@ Cho $H$ là ma trận kiểm tra của $\operatorname{Ham}(r, q)$ với các c�
 
 ::: proof
 Phần 1 là định nghĩa của mã. Cho $s \ne 0$. Vectơ $s$ nằm trong đúng một lớp, và lớp đó có đúng một cột $h_j$. Vậy $s = a h_j$ với $a \ne 0$, và $a$ duy nhất vì $h_j \ne 0$. Từ $y - a e_j$ có hội chứng $s - a h_j = 0$, nên nó là một từ mã ở khoảng cách 1. Hai từ mã có khoảng cách không quá 1 tới $y$ sẽ có khoảng cách không quá 2 với nhau, trong khi $d = 3$.
+:::
+
+::: lean prop:hgol-hamming-decode
 :::
 
 Còn phải tìm $j$ từ $s$ mà không cần tìm kiếm. Ta chọn các cột có phần tử khác không cuối cùng bằng 1, và sắp chúng theo số mà chúng biểu diễn trong cơ số $q$, với chữ số thấp nhất ở trên cùng. Với $q = 2$, đây là ma trận của A1. Với $q = 3$ và $r = 2$, các cột là $10$, $01$, $11$ và $21$. Thuật toán dành cho $q$ nguyên tố, khi đó các chữ cái $0, \dots, q - 1$ là các chữ số. Với các trường khác, trước hết hãy đánh số các phần tử.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/A9-lie-algebras/09-dynkin-classification/08-dynk-classification.md
-source_hash: "fc5c2197"
+source_hash: "6a9ff8f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Bây giờ ta có mọi phần: danh sách các sơ đồ, một hệ nghiệm c
 
 ::: definition def:dynk-exceptional (Đại số Lie ngoại lệ)
 Một **đại số Lie ngoại lệ** là một đại số Lie đơn hữu hạn chiều trên $\mathbb{C}$ có hệ nghiệm thuộc kiểu $E_6$, $E_7$, $E_8$, $F_4$ hoặc $G_2$. Với các kiểu này ta viết $\mathfrak{e}_6$, $\mathfrak{e}_7$, $\mathfrak{e}_8$, $\mathfrak{f}_4$ và $\mathfrak{g}_2$ cho đại số $L(C)$ của ma trận Cartan $C$.
+:::
+
+::: lean def:dynk-exceptional
 :::
 
 Theo @thm:dynk-serre năm đại số $L(C)$ là các đại số nửa đơn với hệ nghiệm bất khả quy đã cho. Theo @thm:rsys-simple-irreducible chúng là các đại số đơn. Vậy các đại số Lie ngoại lệ tồn tại, và trong cuốn sách này sự tồn tại của chúng dựa vào định lý Serre.

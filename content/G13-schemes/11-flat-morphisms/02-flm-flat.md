@@ -60,7 +60,7 @@ The morphism $\operatorname{Spec}\mathbb{Z}[1/2] \to \operatorname{Spec}\mathbb{
 
 Over a curve we can see flatness. Let $C$ be an integral Noetherian scheme that is regular of dimension $1$ (@def:smo-regular), with the generic point $\eta$. Examples are $\mathbb{A}^1_k$, $\mathbb{P}^1_k$, $\operatorname{Spec}\mathbb{Z}$ and the spectrum of a discrete valuation ring. Each nonempty affine open set of $C$ is $\operatorname{Spec} A$ for a Dedekind domain $A$: the local rings of $A$ are fields or discrete valuation rings (@prop:rlr-dimension-one), so $A$ is integrally closed (@prop:intx-normal-local).
 
-::: proposition prop:flm-curve (Flat over a regular curve)
+::: proposition prop:flm-curve (Flat over a regular curve) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to C$ be a morphism to a scheme $C$ as above.
 
 1. Let $X$ be integral. Then $f$ is flat if and only if $f(X)$ is dense in $C$.

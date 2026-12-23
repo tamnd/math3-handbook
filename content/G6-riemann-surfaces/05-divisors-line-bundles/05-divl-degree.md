@@ -58,6 +58,9 @@ $$ \frac{1}{\pi} \int_0^{2 \pi} \int_0^R \frac{r \, dr \, d\theta}{(1 + r^2)^2} 
 which tends to $1$ for $R \to \infty$.
 :::
 
+::: lean prop:divl-fubini-study
+:::
+
 So $\deg O(1) = 1$, as @eq:divl-degree-od says. The metric is natural: on the tautological bundle $O(-1)$ the vector $(z, 1)$ has the squared length $|z|^2 + 1$ in $\mathbb{C}^2$, and the dual metric is $h_0$. The density in @eq:divl-fubini-study is the area of the unit sphere under stereographic projection, divided by its total $4 \pi$. @fig:divl-fubini-study shows it. The metric $h_0^n$ on $O(n)$ has $n$ times the curvature, so its integral is $n$.
 
 ::: figure fig:divl-fubini-study {fig=g6-divl-fubini-study width=0.95}

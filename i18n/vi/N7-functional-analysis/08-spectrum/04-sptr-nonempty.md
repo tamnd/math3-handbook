@@ -1,7 +1,7 @@
 ---
 title: Phổ khác rỗng
 source: content/N7-functional-analysis/08-spectrum/04-sptr-nonempty.md
-source_hash: "3c6d653b"
+source_hash: "1ec62bf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ và $R(z) R(w) = R(w) R(z)$.
 Chèn $(w - T) R(w) = I$ vào bên phải và $R(z) (z - T) = I$ vào bên trái:
 $$ R(z) - R(w) = R(z) \big( (w - T) - (z - T) \big) R(w) = (w - z) \, R(z) R(w) . $$
 Đổi chỗ $z$ và $w$. Ta được $R(w) - R(z) = (z - w) R(w) R(z)$. Cộng hai đẳng thức lại, ta được $0 = (w - z) \big( R(z) R(w) - R(w) R(z) \big)$, nên hai tích bằng nhau khi $z \ne w$. Khi $z = w$ thì không có gì phải chứng minh.
+:::
+
+::: lean prop:sptr-resolvent-identity
 :::
 
 Chia @eq:sptr-resolvent-identity cho $z - w$, và cho $z \to w$. Vì giải thức liên tục (@thm:sptr-closed-bounded),
@@ -49,6 +52,9 @@ Trên đường tròn $C_r$ định hướng ngược chiều kim đồng hồ, 
 $$ 2 \pi \, m(r_2) - 2 \pi \, m(r_1) = \int_{C_{r_2}} P \, ds + Q \, dt - \int_{C_{r_1}} P \, ds + Q \, dt = \iint_\Gamma 0 \, dA = 0 . $$
 :::
 
+::: lean lem:sptr-cauchy-riemann
+:::
+
 Giá trị trung bình $m(r)$ là trung bình của $h$ trên đường tròn theo góc $\theta$. Nó không phải là tích phân chu tuyến $\int h \, dz$ của N5, nhưng phần 2 có vai trò đối với các giá trị trung bình giống như vai trò của định lý Cauchy trên một hình vành khăn đối với các tích phân chu tuyến. @fig:sptr-circles minh họa các đường tròn cho một ma trận.
 
 ::: example ex:sptr-means-diagonal (Giá trị trung bình cho một ma trận đường chéo)
@@ -73,6 +79,9 @@ Cho $r \to 0$. Hàm $g$ liên tục, nên nó liên tục đều trên đĩa $|z
 Cho $r \to \infty$. Với $r \ge 2 \lVert T \rVert$ và $|z| = r$, @eq:sptr-neumann cho $\lVert R(z) \rVert \le 1/(r - \lVert T \rVert) \le 2/r$. Vậy $|m| \le 2 \lVert f \rVert \lVert x \rVert / r$ với mọi $r$ đủ lớn, và $m = 0$.
 
 Vậy $f(T^{-1} x) = 0$ với mọi $x \in X$ và $f \in X^*$. Lấy $x \ne 0$, phần tử này tồn tại vì $X \ne \{0\}$. Khi đó $T^{-1} x \ne 0$. Một phiếm hàm đạt chuẩn của Mục 4.3, ở dạng phức (@exr:hahn-complex-real), cho một $f \in X^*$ với $f(T^{-1} x) = \lVert T^{-1} x \rVert \ne 0$. Điều này mâu thuẫn.
+:::
+
+::: lean thm:sptr-nonempty
 :::
 
 Chứng minh cần đến vô hướng phức hai lần. Các phương trình Cauchy-Riemann so sánh các đạo hàm theo các hướng $1$ và $i$, và các đường tròn $r e^{i\theta}$ nằm trong mặt phẳng phức. Phép quay của Mục 8.1 cho thấy định lý sai với vô hướng thực. Mục 8.7 đưa ra một chứng minh ngắn hơn bằng định lý Liouville của N5.

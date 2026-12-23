@@ -1,7 +1,7 @@
 ---
 title: "Tính đi xuống và chiều"
 source: content/A7-commutative-algebra/12-flatness/06-flt-going-down.md
-source_hash: "cc170b8b"
+source_hash: "e1faeb67"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Mọi đồng cấu vành phẳng $\varphi : A \to B$ đều có tính đi xuố
 
 ::: proof
 Cho $\mathfrak{p}' \subseteq \mathfrak{p}$ và $\mathfrak{q}$ nằm trên $\mathfrak{p}$. Theo phần 3 của @prop:flt-base-change, đồng cấu địa phương $A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ là phẳng. Theo @cor:flt-local-faithful, nó là toàn ánh trên các phổ. Vậy có một iđêan nguyên tố của $B_{\mathfrak{q}}$ nằm trên $\mathfrak{p}'A_{\mathfrak{p}}$. Theo @thm:lclz-prime-correspondence, iđêan ấy là $\mathfrak{q}'B_{\mathfrak{q}}$ với một iđêan nguyên tố $\mathfrak{q}' \subseteq \mathfrak{q}$ của $B$. Các đồng cấu hợp $A \to A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ và $A \to B \to B_{\mathfrak{q}}$ trùng nhau. Lấy co dọc theo cả hai cho $\varphi^{-1}(\mathfrak{q}') = \mathfrak{p}'$. Với một xích, áp dụng bước này trước hết cho $\mathfrak{p}_{n - 1} \subseteq \mathfrak{p}_n$ và $\mathfrak{q}_n$, rồi cho $\mathfrak{p}_{n - 2} \subseteq \mathfrak{p}_{n - 1}$ và iđêan nguyên tố mới, và cứ thế tiếp tục (@fig:flt-going-down).
+:::
+
+::: lean thm:flt-going-down
 :::
 
 ::: figure fig:flt-going-down {fig=a7-flt-going-down width=0.8}
@@ -33,6 +36,9 @@ $$ \dim B = \dim A + \dim B/\mathfrak{m}B . $$ {#eq:flt-dimension}
 Bất đẳng thức $\le$ đúng với mọi đồng cấu địa phương giữa các vành địa phương Noether, theo @prop:kpit-fibre-dimension. Với $\ge$, đặt $d = \dim A$ và $e = \dim B/\mathfrak{m}B$. Cả hai đều hữu hạn (@cor:kpit-local-finite), và $B/\mathfrak{m}B \neq 0$ vì $\mathfrak{m}B \subseteq \mathfrak{n}$. Vậy có một xích $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_e$ các iđêan nguyên tố của $B$ chứa $\mathfrak{m}B$. Iđêan nguyên tố $\varphi^{-1}(\mathfrak{q}_0)$ chứa $\mathfrak{m}$, nên nó là $\mathfrak{m}$. Cho $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_d$ là một xích các iđêan nguyên tố của $A$ có độ dài $d$. Xích này kết thúc tại $\mathfrak{p}_d = \mathfrak{m}$. Theo tính đi xuống, xuất phát từ $\mathfrak{q}_0$ nằm trên $\mathfrak{p}_d$, có các iđêan nguyên tố $\mathfrak{q}'_0 \subseteq \dots \subseteq \mathfrak{q}'_{d - 1} \subseteq \mathfrak{q}_0$ với $\mathfrak{q}'_i$ nằm trên $\mathfrak{p}_i$. Mọi bao hàm thức đều ngặt, vì các co là khác nhau. Khi đó
 $$ \mathfrak{q}'_0 \subsetneq \dots \subsetneq \mathfrak{q}'_{d - 1} \subsetneq \mathfrak{q}_0 \subsetneq \mathfrak{q}_1 \subsetneq \dots \subsetneq \mathfrak{q}_e $$
 có độ dài $d + e$, nên $\dim B \ge d + e$.
+:::
+
+::: lean prop:flt-dimension-formula
 :::
 
 @fig:flt-dimension cho thấy công thức này với họ $xy = t$.

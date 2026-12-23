@@ -1,7 +1,7 @@
 ---
 title: Nhiều biến hơn
 source: content/N9-partial-differential-equations/01-examples-classification/04-pcl-principal-symbol.md
-source_hash: "04afd649"
+source_hash: "e1b96fd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $L = \sum_{|\alpha| \le m} a_\alpha(x) D^\alpha$ là một toán tử tuyế
 $$ \sigma(x, \xi) = \sum_{|\alpha| = m} a_\alpha(x) \xi^\alpha , \qquad x \in U , \ \xi \in \mathbb{R}^n , \quad \xi^\alpha = \xi_1^{\alpha_1} \cdots \xi_n^{\alpha_n} . $$
 :::
 
+::: lean def:pcl-symbol
+:::
+
 Ký hiệu thay $\partial_{x_j}$ bằng số $\xi_j$ trong các số hạng cấp cao nhất. Một số sách dùng $i \xi_j$, điều này nhân $\sigma$ với $i^m$. Với @eq:pcl-linear-n, ký hiệu là dạng toàn phương $\sigma(x, \xi) = \sum a_{ij}(x) \xi_i \xi_j$ với ma trận $M(x) = (a_{ij}(x))$. Vì $M(x)$ là ma trận thực đối xứng, các trị riêng của nó là thực.
 
 ::: definition def:pcl-types-n (Các loại khi có $n$ biến)
@@ -25,6 +28,9 @@ Cho $n \ge 2$. Tại một điểm $x$, gọi $n_+$, $n_-$ và $n_0$ là số c�
 1. eliptic tại $x$ nếu $n_+ = n$ hoặc $n_- = n$;
 2. hyperbolic tại $x$ nếu $n_0 = 0$ và một trong hai số $n_+$, $n_-$ bằng $1$ còn số kia bằng $n - 1$;
 3. parabolic tại $x$ nếu $n_0 = 1$ và $n - 1$ trị riêng còn lại cùng dấu.
+:::
+
+::: lean def:pcl-types-n
 :::
 
 Với $n = 2$, tích của hai trị riêng là $\det M = ac - b^2$, nên định nghĩa này khớp với @def:pcl-types. Với $n \ge 3$, có những phương trình không thuộc loại nào trong ba loại, chẳng hạn với các dấu $(+, +, -, -)$. Một toán tử cấp $m$ bất kỳ được gọi là eliptic tại $x$ nếu $\sigma(x, \xi) \ne 0$ với mọi $\xi \ne 0$ thực. Với $m = 2$ và $n \ge 2$, đây lại là phần 1, vì một dạng toàn phương không có không điểm thực nào ngoài $0$ thì có một dấu.
@@ -60,6 +66,9 @@ Cho $S = \{ x \in U : \varphi(x) = 0 \}$ với $\varphi \in C^2(U)$ và $\nabla 
 
 ::: definition def:pcl-characteristic-surface (Mặt đặc trưng)
 Cho $L$ là một toán tử tuyến tính cấp $m$ với ký hiệu chính $\sigma$. Mặt $S$ là đặc trưng đối với $L$ tại một điểm $x \in S$ nếu $\sigma(x, \nabla \varphi(x)) = 0$. Nó là một **mặt đặc trưng** nếu điều này đúng tại mọi điểm của $S$, và là không đặc trưng nếu điều này không đúng tại điểm nào.
+:::
+
+::: lean def:pcl-characteristic-surface
 :::
 
 Vì $\sigma(x, s\xi) = s^m \sigma(x, \xi)$, chỉ có hướng của pháp tuyến là quan trọng, chứ không phải hàm $\varphi$.

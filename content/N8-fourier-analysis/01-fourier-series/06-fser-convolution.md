@@ -10,6 +10,9 @@ $$ (f * g)(\theta) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta - \varphi) \, g(\
 at each $\theta$ where the integral converges absolutely.
 :::
 
+::: lean def:fser-convolution
+:::
+
 By @eq:fser-shift, $f * g$ has the period $2\pi$, and the integral may run over any interval of length $2\pi$.
 
 ::: theorem thm:fser-convolution (Convolution on the circle) {lean="none: Mathlib has no convolution on the circle and no transform of a convolution of coefficients"}

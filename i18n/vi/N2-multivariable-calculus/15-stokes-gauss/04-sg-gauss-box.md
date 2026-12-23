@@ -1,7 +1,7 @@
 ---
 title: Định lý Gauss cho một hình hộp và cho các khối sơ cấp
 source: content/N2-multivariable-calculus/15-stokes-gauss/04-sg-gauss-box.md
-source_hash: "e48fdda7"
+source_hash: "79945134"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,6 +49,9 @@ Một khối nằm giữa hai đồ thị là dạng tương tự trong không g
 Một tập $E \subseteq \mathbb{R}^3$ là một **khối sơ cấp** nếu nó có dạng sau đối với mỗi tọa độ trong ba tọa độ. Đối với tọa độ $z$:
 $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 trong đó $D$ là một miền sơ cấp của mặt phẳng $xy$, và $\varphi \le \psi$ là các hàm liên tục trên $D$, thuộc lớp $C^1$ trên phần trong của $D$. Đối với các tọa độ $x$ và $y$, điều tương tự đúng với vai trò của các chữ cái được đổi chỗ. Ngoài ra, biên của $E$ gồm hữu hạn mảnh mặt chính quy.
+:::
+
+::: lean def:elementary-solid
 :::
 
 Các hình hộp, tứ diện, hình cầu và khối trụ là các khối sơ cấp. Với hình cầu bán kính $a$, miền $D$ là hình tròn bán kính $a$, và $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$. Hàm này không có đạo hàm trên đường tròn $x^2 + y^2 = a^2$, và đó là lý do định nghĩa chỉ đòi hỏi đạo hàm bên trong $D$. Một khối nón không phải là khối sơ cấp, vì đỉnh của nó là một điểm bên trong $D$ mà tại đó $\varphi$ không có đạo hàm. Biên của một khối sơ cấp có ba phần, được vẽ trong @fig:sg-gauss-elementary. Đó là mặt trên, đồ thị của $\psi$; mặt dưới, đồ thị của $\varphi$; và thành bên, tập các điểm $(x, y, z)$ với $(x, y)$ trên $\partial D$ và $\varphi \le z \le \psi$. Thành bên thẳng đứng, và nó có thể rỗng.

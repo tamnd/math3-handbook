@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng"
 source: content/G13-schemes/04-fibre-products/06-fpr-immersions.md
-source_hash: "d1e0cc58"
+source_hash: "bf205c1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Một phép nhúng đóng không nhất thiết là toàn ánh trên các hàm t
 
 ## Các lược đồ con đóng của một lược đồ afin
 
-::: theorem thm:fpr-closed-affine (Các lược đồ con đóng của một lược đồ afin)
+::: theorem thm:fpr-closed-affine (Các lược đồ con đóng của một lược đồ afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X = \operatorname{Spec} A$.
 
 1. Với mỗi iđêan $I$ của $A$, cấu xạ $\operatorname{Spec} A/I \to X$ là một phép nhúng đóng có ảnh là $V(I)$.
@@ -60,7 +60,7 @@ Iđêan $I = A$ ứng với lược đồ rỗng, và $I = (0)$ ứng với $X$.
 Các lược đồ con đóng của đường thẳng $\operatorname{Spec} k[x]$ và các iđêan của chúng. Một iđêan lớn hơn cho một lược đồ con nhỏ hơn. Một hình tròn quanh một điểm biểu thị một bội.
 :::
 
-::: corollary cor:fpr-closed-pieces (Các lược đồ con đóng trên các mảnh afin)
+::: corollary cor:fpr-closed-pieces (Các lược đồ con đóng trên các mảnh afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $i : Z \to X$ là một phép nhúng đóng và $U = \operatorname{Spec} A$ là một tập mở afin của $X$. Khi đó $i^{-1}(U) = \operatorname{Spec} A/I$ với một iđêan $I$ của $A$. Nói riêng, $i^{-1}(U)$ là afin. Một cấu xạ $g : T \to X$ phân tích qua $i$ theo nhiều nhất một cách.
 :::
 
@@ -90,7 +90,7 @@ Thứ tự trong định nghĩa của một phép nhúng là quan trọng. Theo 
 
 ## Phép giao
 
-::: definition def:fpr-intersection (Giao của các lược đồ con đóng)
+::: definition def:fpr-intersection (Giao của các lược đồ con đóng) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $Z$ và $Z'$ là các lược đồ con đóng của $X$. **Giao theo nghĩa lược đồ** của chúng là $Z \cap Z' = Z \times_X Z'$.
 :::
 

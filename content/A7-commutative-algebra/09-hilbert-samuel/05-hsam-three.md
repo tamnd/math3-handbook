@@ -24,6 +24,9 @@ For a Noetherian local ring $A$, $d(A) \le \delta(A)$.
 Let $\mathfrak{q}$ be an ideal of definition with $r = \delta(A)$ generators. By @thm:hsam-samuel the degree of $\chi_{\mathfrak{q}, A}$ is at most $r$, and this degree is $d(A)$.
 :::
 
+::: lean prop:hsam-d-le-delta
+:::
+
 ## Growth in exact sequences
 
 For the second inequality we divide by one element at a time, and we must see that the growth drops. Let $N \subseteq M$ be finitely generated modules and $\mathfrak{q}$ an ideal of definition. The kernel of $M/\mathfrak{q}^nM \to (M/N)/\mathfrak{q}^n(M/N)$ is $N/(N \cap \mathfrak{q}^nM)$, and not $N/\mathfrak{q}^nN$. The Artin-Rees lemma (@thm:acmp-artin-rees) says that the two filtrations of $N$ are close. There is an integer $c \ge 0$ with
@@ -41,12 +44,18 @@ $$ \mathfrak{q}^nN \subseteq N \cap \mathfrak{q}^nM \subseteq \mathfrak{q}^{n - 
 for large $n$. The outer polynomials have the same degree and the same leading coefficient. So $\lambda$ has them too, and $\rho = \chi_{\mathfrak{q}, N} - \lambda$ has degree less than $d(N)$. The last claim follows, since all leading coefficients are positive and cannot cancel.
 :::
 
+::: lean lem:hsam-additive
+:::
+
 ::: corollary cor:hsam-drop (Dividing by a nonzerodivisor)
 Let $M \ne 0$ be a finitely generated $A$-module, and let $x \in \mathfrak{m}$ be such that $xu = 0$ with $u \in M$ implies $u = 0$. Then $d(M/xM) \le d(M) - 1$.
 :::
 
 ::: proof
 Multiplication by $x$ is an isomorphism from $M$ to $N = xM$, so $\chi_{\mathfrak{q}, N} = \chi_{\mathfrak{q}, M}$. In @lem:hsam-additive with $L = M/xM$ these two terms cancel, and $\chi_{\mathfrak{q}, L} = \rho$ has degree less than $d(M)$.
+:::
+
+::: lean cor:hsam-drop
 :::
 
 ## Chains are bounded by growth
@@ -63,6 +72,9 @@ We use induction on $d(A) \ge 0$. If $d(A) = 0$, then $\ell(A/\mathfrak{m}^n)$ i
 Let $d(A) \ge 1$, and let $\mathfrak{p}_0 \subsetneq \mathfrak{p}_1 \subsetneq \dots \subsetneq \mathfrak{p}_l$ be a chain of primes. We must show that $l \le d(A)$, and we may assume that $l \ge 1$. The domain $B = A/\mathfrak{p}_0$ is a Noetherian local ring. The maximal ideal of $B$ is the image of $\mathfrak{m}$, so $B/\mathfrak{m}^nB$ is a quotient of $A/\mathfrak{m}^n$. Hence $d(B) \le d(A)$.
 
 Choose $x \in \mathfrak{p}_1$ outside $\mathfrak{p}_0$. Its image in the domain $B$ is not zero, so it is a nonzerodivisor, and it is not a unit. Put $C = B/xB$, a nonzero Noetherian local ring. By @cor:hsam-drop, $d(C) \le d(B) - 1 \le d(A) - 1$. By induction $\dim C \le d(C)$. The primes $\mathfrak{p}_1, \dots, \mathfrak{p}_l$ all contain $\mathfrak{p}_0$ and $x$, so they give a chain of length $l - 1$ in $C$. Therefore $l - 1 \le \dim C \le d(A) - 1$.
+:::
+
+::: lean prop:hsam-dim-le-d
 :::
 
 ::: check chk:hsam-three

@@ -1,7 +1,7 @@
 ---
 title: "Phép suy dẫn"
 source: content/A9-lie-algebras/04-killing-form/07-kill-derivations.md
-source_hash: "92b99d5d"
+source_hash: "332e0a25"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Viết $D = \operatorname{Der} L$ và $A = \operatorname{ad} L$. Đại số $A$
 Cho $A^{\perp}$ là không gian trực giao của $A$ trong $D$ đối với $\kappa_D$. Nó là hạt nhân của ánh xạ tuyến tính từ $D$ đến không gian đối ngẫu $A^{*}$ đưa $\delta$ đến phiếm hàm $\kappa_D(\delta, \cdot)$ trên $A$. Vậy $\dim A^{\perp} \ge \dim D - \dim A$. Một phần tử của $A \cap A^{\perp}$ nằm trong căn của $\kappa_A$, nên $A \cap A^{\perp} = 0$. Gộp lại, $D = A \oplus A^{\perp}$.
 
 Cả $A$ và $A^{\perp}$ là các iđêan của $D$, cái thứ hai theo @prop:kill-perp-ideal. Vậy $[A^{\perp}, A] \subseteq A \cap A^{\perp} = 0$. Cho $\delta \in A^{\perp}$. Theo @eq:kill-der-ad, $\operatorname{ad}(\delta x) = [\delta, \operatorname{ad} x] = 0$ với mọi $x \in L$. Vì $\operatorname{ad}$ là đơn ánh, $\delta x = 0$ với mọi $x$, và $\delta = 0$. Vậy $A^{\perp} = 0$ và $D = A$. Do đó mỗi phép suy dẫn là $\operatorname{ad} x$ với một $x$ nào đó, và $x$ là duy nhất, vì $\operatorname{ad}$ là đơn ánh.
+:::
+
+::: lean thm:kill-derivations-inner
 :::
 
 @fig:kill-derivations cho thấy hai iđêan của chứng minh, và @exr:kill-derivations-inner cho một chứng minh thứ hai.

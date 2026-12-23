@@ -1,7 +1,7 @@
 ---
 title: "Thời gian và tần số"
 source: content/N8-fourier-analysis/11-uncertainty/07-uncp-gabor.md
-source_hash: "340ed27b"
+source_hash: "61071583"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Biến đổi của một giai điệu chứa mọi nốt của nó, nhưng khô
 ::: definition def:uncp-stft (Biến đổi Fourier thời gian ngắn)
 Cho $f, g \in L^2(\mathbb{R})$. Ta gọi là **biến đổi Fourier thời gian ngắn** của $f$ với cửa sổ $g$ hàm trên $\mathbb{R}^2$
 $$ V_g f(x, \xi) = \int_{\mathbb{R}} f(t) \, \overline{g(t - x)} \, e^{-2\pi i t \xi} \, dt . $$ {#eq:uncp-stft}
+:::
+
+::: lean def:uncp-stft
 :::
 
 Hàm dưới dấu tích phân là tích của hai hàm trong $L^2(\mathbb{R})$, nên tích phân hội tụ. Với $g_{x, \xi}(t) = e^{2\pi i \xi t} g(t - x)$ ta có $V_g f(x, \xi) = \langle g_{x, \xi}, f \rangle$. Hàm $g_{x, \xi}$ là một *nguyên tử thời gian-tần số*. Nếu $g$ có các trung bình $\mu(g) = \mu(\hat g) = 0$, thì $g_{x, \xi}$ có trung bình $x$ và biến đổi của nó có trung bình $\xi$, với các độ phân tán của $g$. Hàm $|V_g f|^2$ là *phổ đồ* của $f$. Trong mục này $g(t) = 2^{1/4} e^{-\pi t^2}$ trừ khi ta nói khác. Nó có chuẩn $1$, và theo @prop:uncp-equality nó có tích các độ phân tán tốt nhất.

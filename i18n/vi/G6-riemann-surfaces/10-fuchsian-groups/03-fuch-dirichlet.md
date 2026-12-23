@@ -1,7 +1,7 @@
 ---
 title: "Miền Dirichlet"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/03-fuch-dirichlet.md
-source_hash: "6afad90c"
+source_hash: "e4f4b867"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $\Gamma$ là một nhóm Fuchs. Ta gọi một tập đóng $F \subset H$ l�
 ::: definition def:fuch-dirichlet-domain (Miền Dirichlet)
 Cho $p \in H$ là một điểm với $\Gamma_p = \{ 1 \}$. **Miền Dirichlet** của $\Gamma$ với tâm $p$ là
 $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ với mọi } g \in \Gamma \} . $$
+:::
+
+::: lean def:fuch-dirichlet-domain
 :::
 
 Những điểm $p$ như vậy tồn tại. Theo @thm:fuch-discrete, mỗi tập compact chỉ chứa hữu hạn điểm eliptic. Với $p \neq q$, các điểm thỏa mãn $d(z, p) = d(z, q)$ tạo thành *đường trung trực* của $p$ và $q$.
@@ -86,6 +89,9 @@ và vế phải ít nhất bằng $1$ nếu $(c, d) \neq (0, 0)$, vì khi đó $
 Cho $M \neq 1$ cố định $z \in F$. Khi đó $c \neq 0$ và $|cz + d| = 1$, nên đẳng thức xảy ra trong @eq:fuch-modular-estimate và $c^2 - |cd| + d^2 = 1$. Vậy $|z| = 1$, và $(c, d) = \pm (1, 0)$, hoặc $\pm (1, \pm 1)$ và khi đó $|\operatorname{Re} z| = \frac{1}{2}$. Trong trường hợp thứ nhất, $Mz = a - 1/z = a - \bar{z}$, nên $a = 2 \operatorname{Re} z$ và $z$ là $i$, $\rho$ hoặc $\rho + 1$. Tại $i$, chỉ có $\pm (c, d) = (1, 0), (0, 1)$ thỏa mãn $|ci + d| = 1$, và tại $\rho$ chỉ có $(1, 0), (0, 1), (1, 1)$. Mỗi cặp ứng với nhiều nhất một phần tử của nhóm con ổn định. Vậy các cấp lần lượt không quá $2$ và $3$. Các phần tử $S$ và $ST$ cố định $i$ và $\rho$ và có các cấp đó, và $T \rho = \rho + 1$.
 :::
 
+::: lean prop:fuch-modular-domain
+:::
+
 @fig:fuch-modular vẽ một số ảnh. Điểm $i$ là trung điểm của cung của $F$, nơi $S$ ghép cung đó với chính nó.
 
 ::: figure fig:fuch-modular {fig=g6-fuch-modular width=0.95}
@@ -99,6 +105,9 @@ Miền modula $F$ (tô đậm) và các ảnh của nó qua các từ ngắn the
 1. Đặt $w = z$ và $M = I$.
 2. Cho $n$ là một số nguyên gần $\operatorname{Re} w$ nhất. Thay $w$ bởi $w - n$ và $M$ bởi $T^{-n} M$.
 3. Nếu $|w| \geq 1$ thì trả về $w$ và $M$. Ngược lại, thay $w$ bởi $- 1/w$ và $M$ bởi $SM$, rồi quay lại bước 2.
+:::
+
+::: lean alg:fuch-reduce
 :::
 
 Thuật toán dừng. Ở bước 3, phần ảo của $w$ được chia cho $|w|^2 < 1$, nên nó tăng lên. Mọi giá trị của nó đều có dạng $\operatorname{Im} z / |cz + d|^2$ với các số nguyên $c$, $d$. Chỉ có hữu hạn cặp $(c, d)$ thỏa mãn $|cz + d| \leq 1$.

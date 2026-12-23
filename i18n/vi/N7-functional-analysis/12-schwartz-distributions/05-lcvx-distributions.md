@@ -1,7 +1,7 @@
 ---
 title: "Phân bố"
 source: content/N7-functional-analysis/12-schwartz-distributions/05-lcvx-distributions.md
-source_hash: "88645570"
+source_hash: "29beb8a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các hàm, các độ đo, delta và giá trị chính của $1/x$ đều cho c�
 Một **phân bố Schwartz** trên $\Omega$ là một phiếm hàm tuyến tính $u$ trên $C_c^\infty(\Omega)$ với tính chất sau. Với mỗi tập compact $K \subseteq \Omega$ có một hằng số $C$ và một số nguyên $m \ge 0$ với
 $$ |\langle u, \varphi \rangle| \le C \, p_m(\varphi) \qquad (\varphi \in \mathcal{D}_K) . $$ {#eq:lcvx-distribution-bound}
 Ở đây $\langle u, \varphi \rangle$ là giá trị của $u$ tại $\varphi$, và $p_m$ là chuẩn @eq:lcvx-pm. Các phân bố trên $\Omega$ lập thành không gian vectơ $\mathcal{D}'(\Omega)$.
+:::
+
+::: lean def:lcvx-distribution
 :::
 
 Theo @prop:lcvx-continuity, cận này nói rằng $u$ liên tục trên mỗi không gian Fréchet $\mathcal{D}_K$. Một cách tương đương, $\langle u, \varphi_j \rangle \to \langle u, \varphi \rangle$ với mỗi dãy $\varphi_j \to \varphi$ trong $\mathcal{D}(\Omega)$. Thật vậy, nếu cận không đúng trên $K$, có các $\varphi_m \in \mathcal{D}_K$ với $|\langle u, \varphi_m \rangle| > m \, p_m(\varphi_m)$. Khi đó $\theta_m = \varphi_m / (m \, p_m(\varphi_m))$ có $p_k(\theta_m) \le 1/m$ với $k \le m$, nên $\theta_m \to 0$, trong khi $|\langle u, \theta_m \rangle| > 1$.
@@ -30,6 +33,9 @@ Cho $g \in L^1_{\mathrm{loc}}(\Omega)$ với $\int g \varphi \, dx = 0$ với m�
 Cố định $j$, đặt $G = g \, \mathbf{1}_{K_{j+1}}$, mở rộng bằng $0$, và cho $0 < \varepsilon \le 1/(j (j + 1))$. Với $x \in K_j$, hình cầu $B(x, \varepsilon)$ nằm trong $K_{j+1}$, và $y \mapsto \rho_\varepsilon(x - y)$ là một hàm thử trên $\Omega$. Vậy
 $$ G * \rho_\varepsilon(x) = \int g(y) \, \rho_\varepsilon(x - y) \, dy = 0 . $$
 Theo @prop:ldiff-approximate-identity, $G * \rho_\varepsilon(x) \to G(x) = g(x)$ với hầu khắp $x \in K_j$. Vậy $g = 0$ hầu khắp nơi trên $K_j$, và trên hợp $\Omega$ của các $K_j$.
+:::
+
+::: lean prop:lcvx-function-determined
 :::
 
 Với $a \in \Omega$, **phân bố delta Dirac** $\delta_a$ là
@@ -54,6 +60,9 @@ $$ \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx = \int_\varepsilon^R \f
 Theo định lý giá trị trung bình, $|\varphi(x) - \varphi(-x)| \le 2 x \sup |\varphi'|$. Vậy hàm dưới dấu tích phân bị chặn bởi $2 \sup |\varphi'|$, và giới hạn tồn tại với cận đã nêu, tức là @eq:lcvx-distribution-bound với $C = 2 R$ và $m = 1$.
 :::
 
+::: lean prop:lcvx-principal-value
+:::
+
 Phân bố này là **giá trị chính của 1/x**. @fig:lcvx-principal-value minh họa ý tưởng: gần khoảng trống, các giá trị lớn ở hai bên gần như triệt tiêu nhau.
 
 ::: figure fig:lcvx-principal-value {fig=n7-lcvx-principal-value width=0.95}
@@ -75,6 +84,9 @@ Với một tập compact $K \subseteq \Omega$ và $s > 0$ với $K_{2 s} \subse
 Phần 1 là các cận ở trên. Trong phần 2, nếu $K \subseteq [-N, N]$ thì $|\langle u, \varphi \rangle| \le N \, p_N(\varphi)$ trên $\mathcal{D}_K$. Giả sử $u$ có cấp không quá $m$, với hằng số $C$ trên $[k - 1, k + 1]$ với $k = m + 1$. Đặt $\theta(x) = \chi(x) \, x^k / k!$ với một hàm cắt $\chi$ có $\chi = 1$ gần $0$ và giá nằm trong $(-1, 1)$. Với $0 < r \le 1$, hàm thử $\varphi_r(x) = r^k \theta((x - k)/r)$ có giá nằm trong $(k - 1, k + 1)$, nên $\langle u, \varphi_r \rangle = \theta^{(k)}(0) = 1$. Các đạo hàm cấp $j \le m$ của nó là $r^{k - j} \theta^{(j)}((x - k)/r)$, nên $p_m(\varphi_r) \le r \, p_m(\theta)$. Khi đó $1 \le C r \, p_m(\theta)$ với mọi $r$, điều này sai.
 :::
 
+::: lean prop:lcvx-order
+:::
+
 ## Giá của một phân bố
 
 Một phân bố $u$ triệt tiêu trên một tập mở $V \subseteq \Omega$ nếu $\langle u, \varphi \rangle = 0$ với mỗi $\varphi$ có giá nằm trong $V$. Ta gọi là **giá của phân bố** $u$, viết là $\operatorname{supp} u$, tập đóng gồm các điểm của $\Omega$ không có lân cận mở nào mà $u$ triệt tiêu trên đó.
@@ -85,6 +97,9 @@ Nếu $u \in \mathcal{D}'(\Omega)$ triệt tiêu trên mỗi tập của một h
 
 ::: proof
 Cho $\varphi$ có giá $K$ nằm trong hợp đó. Mỗi $x \in K$ có một hình cầu $B(x, 2 r)$ nằm trong một tập của họ, và hữu hạn hình cầu $B(x_l, r_l)$ phủ $K$. Các hàm thử $\eta_l(y) = \psi((y - x_l)/r_l)$ có giá nằm trong các tập của họ, và $\eta = \sum_l \eta_l$ dương trên hợp $U$ của các hình cầu. Đặt $\varphi_l = \varphi \, \eta_l / \eta$ trên $U$ và $\varphi_l = 0$ trên $\Omega \setminus K$. Hai công thức khớp nhau trên $U \setminus K$, nên $\varphi_l$ trơn. Khi đó $\varphi = \sum_l \varphi_l$, và $\langle u, \varphi_l \rangle = 0$.
+:::
+
+::: lean lem:lcvx-local
 :::
 
 Với $g$ liên tục, @prop:lcvx-function-determined chứng tỏ rằng $u_g$ triệt tiêu trên $V$ khi và chỉ khi $g = 0$ trên $V$. Vậy $\operatorname{supp} u_g = \operatorname{supp} g$.

@@ -23,6 +23,9 @@ $$ \boldsymbol{\gamma}'(t) = \lim_{h \to 0} \frac{\boldsymbol{\gamma}(t + h) - \
 and its norm $\lVert \boldsymbol{\gamma}'(t) \rVert$ is the speed. The curve is of class $C^k$ if each coordinate is of class $C^k$ (@def:class-ck).
 :::
 
+::: lean def:cur-velocity
+:::
+
 The quotient $(\boldsymbol{\gamma}(t + h) - \boldsymbol{\gamma}(t))/h$ is the vector of a chord divided by the time between its ends. So the velocity points along the curve, in the direction of motion, and its length is the rate at which the point moves. The rules of N1 hold coordinate by coordinate: $(\boldsymbol{\gamma} + \boldsymbol{\delta})' = \boldsymbol{\gamma}' + \boldsymbol{\delta}'$, $(c\boldsymbol{\gamma})' = c\boldsymbol{\gamma}'$, and the chain rule $(\boldsymbol{\gamma} \circ \varphi)'(u) = \varphi'(u) \, \boldsymbol{\gamma}'(\varphi(u))$ for a differentiable real function $\varphi$. The product rule holds for the dot product and the cross product:
 $$ (\boldsymbol{\gamma} \cdot \boldsymbol{\delta})' = \boldsymbol{\gamma}' \cdot \boldsymbol{\delta} + \boldsymbol{\gamma} \cdot \boldsymbol{\delta}' , \qquad (\boldsymbol{\gamma} \times \boldsymbol{\delta})' = \boldsymbol{\gamma}' \times \boldsymbol{\delta} + \boldsymbol{\gamma} \times \boldsymbol{\delta}' . $$ {#eq:cur-product-rules}
 Each coordinate of the two products is a sum of products of coordinates, and the product rule of N1 (@thm:derivative-rules) applies to each term.
@@ -38,6 +41,9 @@ A first use: if $\lVert \boldsymbol{\gamma}(t) \rVert$ is constant, then $\bolds
 
 ::: definition def:regular-curve (Regular curve)
 A curve $\boldsymbol{\gamma} \colon I \to \mathbb{R}^n$ of class $C^1$ is **regular** if $\boldsymbol{\gamma}'(t) \ne \mathbf{0}$ for each $t \in I$. Then the tangent line of $\boldsymbol{\gamma}$ at $t$ is the line $\{\boldsymbol{\gamma}(t) + u\boldsymbol{\gamma}'(t) : u \in \mathbb{R}\}$, and $\mathbf{T}(t) = \boldsymbol{\gamma}'(t) / \lVert \boldsymbol{\gamma}'(t) \rVert$ is the [unit tangent]{.idx} vector.
+:::
+
+::: lean def:regular-curve
 :::
 
 For the graph of a function the tangent line is the tangent line of N1 (@def:tangent-line), since its direction $(1, f'(t))$ has the slope $f'(t)$. Graphs, lines, circles and helices are regular curves. A curve whose velocity is $\mathbf{0}$ at some time can stop there and turn.

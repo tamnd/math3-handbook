@@ -1,7 +1,7 @@
 ---
 title: "Ma trận Cartan"
 source: content/A9-lie-algebras/09-dynkin-classification/02-dynk-cartan-matrix.md
-source_hash: "5c226ed6"
+source_hash: "2d87ea58"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Một cơ sở nghiệm có $n$ vectơ, và ta đặt các phép ghép cặp c�
 
 ::: definition def:dynk-cartan-matrix (Ma trận Cartan)
 Cho $\alpha_1, \dots, \alpha_n$ là các phần tử của một cơ sở nghiệm $\Delta$ của $\Phi$, theo một thứ tự cố định. Theo định nghĩa, **ma trận Cartan** của cơ sở nghiệm này là ma trận $C = (c_{ij})$ với $c_{ij} = \langle\alpha_i, \alpha_j\rangle$.
+:::
+
+::: lean def:dynk-cartan-matrix
 :::
 
 Chỉ số thứ nhất là nghiệm ở vị trí tuyến tính. Chỉ số thứ hai là nghiệm mà ta chia cho bình phương độ dài của nó:
@@ -85,6 +88,9 @@ Theo phần 2 của @prop:rsys-add-simple, mọi nghiệm dương có chiều ca
 *Mọi nghiệm và các phép ghép cặp của chúng.* Phép quy nạp chứng tỏ rằng $f$ đưa tập các nghiệm dương của $\Phi$ lên toàn bộ tập các nghiệm dương của $\Phi'$. Cùng với các nghiệm đối ta được $f(\Phi) = \Phi'$. Cho $\alpha, \beta \in \Phi$. Nếu $\beta = \pm\alpha$, thì $\langle\beta, \alpha\rangle = \pm2 = \langle f(\beta), f(\alpha)\rangle$. Nếu không thì $\langle\beta, \alpha\rangle = r - q$ theo @prop:rsys-strings. Vì $f(\beta + i\alpha) = f(\beta) + if(\alpha)$ và $f(\Phi) = \Phi'$, hai dây có cùng $r$ và cùng $q$. Vậy các phép ghép cặp khớp nhau.
 :::
 
+::: lean thm:dynk-cartan-determines
+:::
+
 Chứng minh này cũng là một phương pháp: nó tìm mọi nghiệm dương từ ma trận, hết chiều cao này đến chiều cao khác. Chiều ngược lại dễ. Một đẳng cấu $f$ gửi một cơ sở nghiệm đến một cơ sở nghiệm có cùng ma trận Cartan, vì nó giữ nguyên các phép ghép cặp.
 
 ## Định thức
@@ -110,6 +116,9 @@ Ma trận rỗng có định thức $1$.
 Với $A_n$ các số $a_n = \det C$ thỏa mãn $a_0 = 1$, $a_1 = 2$ và $a_n = 2a_{n-1} - a_{n-2}$, nên $a_n = n + 1$. Với $B_n$ và $C_n$ ta bỏ đỉnh cuối cùng. Phần còn lại là $A_{n-1}$, và $2n - 2(n - 1) = 2$. Với $D_n$ ta bỏ đỉnh $n$, đỉnh này được nối với $n - 2$. Phần còn lại là $A_{n-1}$. Nếu bỏ cả $n - 2$, phần còn lại là $A_{n-3}$ và đỉnh đơn độc $n - 1$. Ta được $2n - (n - 2) \cdot 2 = 4$.
 
 Với các kiểu E ta bỏ đỉnh cuối cùng rồi đỉnh đứng trước nó. Các đỉnh $1, \dots, 5$ của $E_6$ tạo thành một sơ đồ $D_5$ với định thức $4$, và các đỉnh $1, \dots, 4$ tạo thành $A_4$ với định thức $5$. Vậy $E_6$ cho $2 \cdot 4 - 5 = 3$, $E_7$ cho $2 \cdot 3 - 4 = 2$, và $E_8$ cho $2 \cdot 2 - 3 = 1$. Với $F_4$ ta bỏ đỉnh $4$. Phần còn lại là $B_3$, và khi không có đỉnh $3$ thì nó là $A_2$. Vậy định thức là $2 \cdot 2 - 3 = 1$. Với $G_2$ nó là $4 - 3 = 1$.
+:::
+
+::: lean prop:dynk-det
 :::
 
 Bước từ $E_7$ đến $E_8$ cho thấy vì sao dãy dừng lại. Nếu ta gắn thêm một đỉnh vào nhánh dài của $E_8$, định thức là $2 \cdot 1 - 2 = 0$. Vậy ma trận này không phải là ma trận Cartan, và cùng phép truy hồi ấy cho các số âm sau đó.

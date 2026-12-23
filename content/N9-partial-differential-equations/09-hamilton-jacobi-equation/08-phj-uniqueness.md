@@ -21,6 +21,9 @@ A continuous function $f \colon \mathbb{R}^n \to \mathbb{R}$ is **semiconcave** 
 $$ f(x + z) - 2f(x) + f(x - z) \le C|z|^2 \qquad \text{for all } x, z \in \mathbb{R}^n . $$ {#eq:phj-semiconcave}
 :::
 
+::: lean def:phj-semiconcave
+:::
+
 If $f$ is of class $C^2$, this means that all eigenvalues of $D^2f$ are at most $C$. A corner that points up is allowed, and $-|x|$ has the constant $0$. The function $|x|$ is not semiconcave, since at $x = 0$ the left side is $2|z|$.
 
 We need more from $H$. A function $H \in C^2(\mathbb{R}^n)$ is [uniformly convex]{.idx} with the constant $\theta > 0$ if $w \cdot D^2H(p)w \ge \theta|w|^2$ for all $p, w \in \mathbb{R}^n$. Then $H(p) \ge H(0) + DH(0) \cdot p + \frac\theta2 |p|^2$ by Taylor's formula, so $H$ is convex and superlinear.

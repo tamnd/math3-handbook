@@ -42,6 +42,9 @@ Let $U \subseteq \mathbb{R}^n$ be open and let $f \colon U \to \mathbb{R}$ have 
 The entry $(i, j)$ is $\partial_j \partial_i f(\mathbf{a})$ and the entry $(j, i)$ is $\partial_i \partial_j f(\mathbf{a})$. Apply @thm:schwarz to the function of $x_i$ and $x_j$ that you get from $f$ when the other coordinates are fixed at those of $\mathbf{a}$.
 :::
 
+::: lean prop:hessian-symmetric
+:::
+
 The continuity cannot be dropped. The next example is due to Peano.
 
 ::: example ex:hder-peano-counterexample (Mixed partial derivatives that differ)

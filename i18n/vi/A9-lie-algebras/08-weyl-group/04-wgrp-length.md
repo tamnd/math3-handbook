@@ -1,7 +1,7 @@
 ---
 title: "Độ dài"
 source: content/A9-lie-algebras/08-weyl-group/04-wgrp-length.md
-source_hash: "473ed60b"
+source_hash: "680b0b6d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một từ là một dãy hữu hạn $(i_1, \dots, i_k)$ các chỉ số từ $
 
 ::: definition def:wgrp-length (Độ dài)
 Theo định nghĩa, **độ dài trong nhóm Weyl** của $w \in W$ là số $k$ nhỏ nhất sao cho $w$ là một tích của $k$ phép phản xạ đơn. Ta viết $\ell(w)$. Một từ ngắn nhất của $w$ là một từ với $\ell(w)$ chữ cái và với tích $w$.
+:::
+
+::: lean def:wgrp-length
 :::
 
 Độ dài phụ thuộc vào cơ sở nghiệm. Ta có $\ell(w) = 0$ chỉ với $w = e$, và $\ell(w) = 1$ đúng với các phép phản xạ đơn. Từ theo thứ tự ngược lại cho $w^{-1}$, nên $\ell(w^{-1}) = \ell(w)$.

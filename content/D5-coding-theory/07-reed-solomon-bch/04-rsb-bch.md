@@ -12,6 +12,9 @@ $$ b, \ b + 1, \ \dots, \ b + \delta - 2 \pmod n $$
 for some $b \in \mathbb{Z}$ and some $\delta$ with $2 \le \delta \le n$, then the minimum distance of $C$ is at least $\delta$.
 :::
 
+::: lean thm:rsb-bch-bound
+:::
+
 This is the **BCH bound**. The run may pass from $n - 1$ to 0.
 
 ::: proof
@@ -32,6 +35,9 @@ Now start from the run. The smallest defining set that contains it gives the lar
 Let $\gcd(n, q) = 1$, let $\alpha$ have order $n$ in an extension of $\mathbb{F}_q$, and let $2 \le \delta \le n$ and $b \in \mathbb{Z}$. The **BCH code** of length $n$ over $\mathbb{F}_q$ with the **designed distance** $\delta$ and the start $b$ is the cyclic code with the defining set
 $$ T = K_b \cup K_{b+1} \cup \dots \cup K_{b + \delta - 2} . $$ {#eq:rsb-bch-set}
 Here $K_s$ is the cyclotomic coset of $q$ modulo $n$ that contains $s$.
+:::
+
+::: lean def:rsb-bch
 :::
 
 If we do not name a start, then $b = 1$. In that case $0 \notin T$, since a coset contains 0 only if it is $\{0\}$. So the code contains the word $11 \cdots 1$ and is not $\{0\}$. The designed distance belongs to the construction and not to the code. Two values of $\delta$ can give the same code, and the minimum distance can be larger than $\delta$. The bound says $d \ge \delta$.

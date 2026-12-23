@@ -10,6 +10,9 @@ Away from its branch points, a nonconstant holomorphic map of compact surfaces i
 Let $X$ and $Y$ be compact Riemann surfaces. A **branched covering** of $Y$ is a nonconstant holomorphic map $f \colon X \to Y$. Its number of sheets is $\deg f$, and its branch locus is the finite set $B \subset Y$ of its branch points.
 :::
 
+::: lean def:brc-branched-covering
+:::
+
 Since $B$ is finite and $X$ and $Y$ are connected surfaces, the sets $Y \setminus B$ and $X \setminus f^{-1}(B)$ are connected and open.
 
 ::: proposition prop:brc-covering-off-branch (A covering off the branch points) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
@@ -32,6 +35,9 @@ Fix a basepoint $y_0 \in Y \setminus B$, and number the points of its fibre $F =
 The **monodromy representation** of $f$ is the homomorphism
 $$ \rho \colon \pi_1(Y \setminus B, y_0) \to S_n , \qquad x^{\rho [\gamma]} = x \cdot [\gamma] . $$ {#eq:brc-monodromy}
 Its image is the **monodromy group** of $f$.
+:::
+
+::: lean def:brc-monodromy
 :::
 
 Since a product of loops lifts to the product of the lifts, $\rho([\gamma][\delta]) = \rho[\gamma] \, \rho[\delta]$. Another numbering of $F$ conjugates $\rho$ by one permutation. So does a path to another basepoint, by lifting. The monodromy group is transitive, since $X \setminus f^{-1}(B)$ is path-connected, as in the proof of @prop:covr-sheets.

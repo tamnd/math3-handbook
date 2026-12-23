@@ -1,7 +1,7 @@
 ---
 title: "Các hệ số Fourier"
 source: content/N8-fourier-analysis/01-fourier-series/03-fser-coefficients.md
-source_hash: "9371cfaa"
+source_hash: "363f231b"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f \in L^1(\mathbb{T})$ và $n \in \mathbb{Z}$. Hệ số Fourier thứ $n$ 
 $$ \hat f(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\theta) e^{-i n \theta} \, d\theta . $$ {#eq:fser-coefficient}
 :::
 
+::: lean def:fser-fourier-coefficient
+:::
+
 Vì $|e^{-i n \theta}| = 1$, mỗi hệ số bị chặn bởi chuẩn:
 $$ |\hat f(n)| \le \lVert f \rVert_1 \qquad (n \in \mathbb{Z}) . $$ {#eq:fser-coefficient-bound}
 Ánh xạ $f \mapsto \hat f(n)$ là tuyến tính, và theo @eq:fser-shift, tích phân có thể chạy trên bất kỳ khoảng nào có độ dài $2\pi$.
@@ -24,12 +27,18 @@ Với $f \in L^1(\mathbb{T})$, **chuỗi Fourier** của nó là chuỗi hình t
 $$ f \sim \sum_{n \in \mathbb{Z}} \hat f(n) e^{i n \theta} . $$
 :::
 
+::: lean def:fser-fourier-series
+:::
+
 Để nói về sự hội tụ, ta lấy tổng một cách đối xứng.
 
 ::: definition def:fser-partial-sum (Tổng riêng)
 Cho $f \in L^1(\mathbb{T})$ và $N \ge 0$. Đa thức lượng giác sau được gọi là **tổng riêng của chuỗi Fourier** của $f$ với cấp $N$:
 $$ S_N f(\theta) = \sum_{n = -N}^{N} \hat f(n) e^{i n \theta} . $$ {#eq:fser-partial-sum}
 Chuỗi hội tụ tại $\theta$ khi $S_N f(\theta)$ hội tụ khi $N \to \infty$.
+:::
+
+::: lean def:fser-partial-sum
 :::
 
 Theo @thm:hilb-parseval và @thm:hilb-trig-complete, $S_N f \to f$ trong $L^2(\mathbb{T})$ với mỗi $f \in L^2(\mathbb{T})$, và $\lVert f \rVert_2^2 = \sum |\hat f(n)|^2$.
@@ -121,6 +130,9 @@ Cho $f \in L^1(\mathbb{T})$, $a \in \mathbb{R}$ và $k \in \mathbb{Z}$. Với m�
 
 ::: proof
 Với 1, thế $\theta = \varphi + a$ và dùng @eq:fser-shift: $\hat g(n) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(\varphi) e^{-i n (\varphi + a)} \, d\varphi = e^{-i n a} \hat f(n)$. Với 2, $e^{i k \theta} e^{-i n \theta} = e^{-i (n - k) \theta}$. Với 3, lấy liên hợp của tích phân cho $\hat f(-n)$. Với 4, thế $\theta = -\varphi$, phép thế này ánh xạ $[-\pi, \pi]$ lên chính nó.
+:::
+
+::: lean prop:fser-symmetries
 :::
 
 Như vậy một phép tịnh tiến giữ nguyên các độ lớn $|\hat f(n)|$ và xoay các pha, còn một phép điều biến dời các hệ số dọc theo $\mathbb{Z}$. @fig:fser-modulation minh họa cả hai cho một nhân Poisson. Một hàm chẵn $f$ có $\hat f(-n) = \hat f(n)$, nên $b_n = 0$ và chuỗi của nó là một chuỗi cosin. Một hàm lẻ $f$ có $\hat f(-n) = -\hat f(n)$, nên $a_n = 0$ và chuỗi của nó là một chuỗi sin. Sóng tam giác là thực và chẵn, và các hệ số của nó là thực. Sóng vuông và sóng răng cưa là thực và lẻ, và các hệ số của chúng là thuần ảo.

@@ -38,7 +38,7 @@ For a scheme $T$ let $P(T)$ be the set of the pairs $(a, b)$ in $\Gamma(T, \math
 
 The second condition says that $F$ is covered by functors of schemes. For this we need open subfunctors, without knowing a space.
 
-::: definition def:fop-open-subfunctor (Open subfunctor)
+::: definition def:fop-open-subfunctor (Open subfunctor) {lean="none: the definition is left to a later pass, with the results that use it"}
 A *subfunctor* $F' \subseteq F$ gives a subset $F'(T) \subseteq F(T)$ for each $T$ such that $g^\ast$ sends $F'(T)$ to $F'(T')$ for each $g : T' \to T$. It is an **open subfunctor** if for each $T$ and each $\xi \in F(T)$ there is an open set $T_\xi \subseteq T$ with this property: for each $S$-morphism $g : T' \to T$
 $$ g^\ast\xi \in F'(T') \iff g(T') \subseteq T_\xi . $$ {#eq:fop-open-subfunctor}
 Open subfunctors $F_i$ *cover* $F$ if for each $T$ and $\xi \in F(T)$ the open sets that belong to the $F_i$ cover $T$.
@@ -46,7 +46,7 @@ Open subfunctors $F_i$ *cover* $F$ if for each $T$ and $\xi \in F(T)$ the open s
 
 So $T_\xi$ is the largest open set on which $\xi$ lies in $F'$, and it also tests all morphisms into $T$. For $F = h_X$ and an open subscheme $U \subseteq X$ the functor $h_U$ is an open subfunctor. Here $\xi$ is a morphism $T \to X$, and $T_\xi = \xi^{-1}(U)$.
 
-::: lemma lem:fop-field-test (Fields test a cover)
+::: lemma lem:fop-field-test (Fields test a cover) {lean="none: the proof is long and is left to a later pass"}
 Let the $F_i$ be open subfunctors of $F$. They cover $F$ if and only if $F(K) = \bigcup_i F_i(K)$ for each field $K$ with a morphism $\operatorname{Spec} K \to S$.
 :::
 
@@ -86,7 +86,7 @@ The elements $g_i^\ast\xi_i$ agree on the overlaps. There $g_j = \varphi_{ij} \c
 
 The sheaf property occurs only in the last lines. Without it we still get a scheme $X$ and a map $\Psi$. For the functor $P$ of @ex:fop-not-sheaf the conditions "$a$ is a unit" and "$b$ is a unit" give two open subfunctors that cover $P$. Each is represented by $\mathbb{A}^1$, with the coordinate $b/a$ or $a/b$. The glued scheme is $\mathbb{P}^1$, but $\Psi : P(\operatorname{Spec} B) \to \mathbb{P}^1(B)$ is not surjective.
 
-::: corollary cor:fop-local-base (Representable over the pieces of the base)
+::: corollary cor:fop-local-base (Representable over the pieces of the base) {lean="none: the proof is long and is left to a later pass"}
 Let $F$ be a Zariski sheaf on $S$-schemes and $S = \bigcup_i S_i$ an open cover. If the restriction of $F$ to the $S_i$-schemes is representable for each $i$, then $F$ is representable.
 :::
 

@@ -15,6 +15,9 @@ A **character of a finite abelian group** $G$ is a function $\chi : G \to \mathb
 $$ \chi(x + y) = \chi(x) \chi(y) \quad \text{for all } x, y \in G . $$ {#eq:fagr-character}
 :::
 
+::: lean def:fagr-character
+:::
+
 So a [[finite-abelian-character|character]] is a homomorphism from $G$ to the numbers of modulus $1$ under multiplication. From @eq:fagr-character we get $\chi(0) = \chi(0)^2$, so $\chi(0) = 1$, and then $\chi(-x) = \chi(x)^{-1} = \overline{\chi(x)}$. The function with the value $1$ everywhere is a character. We write it $\chi_0$ and call it trivial.
 
 For $x \in G$ the sums $x, 2x, 3x, \dots$ cannot all be different. If $jx = lx$ with $j < l$, then $(l - j)x = 0$. The least $m \ge 1$ with $mx = 0$ is the order of $x$. Then $\chi(x)^m = \chi(mx) = 1$, so the values of a character are roots of unity (@def:uni-root-of-unity).
@@ -29,6 +32,9 @@ is a character of $\mathbb{Z}/N\mathbb{Z}$. These $N$ characters are distinct, t
 The value $e^{2\pi i jk/N}$ does not change when $j$ or $k$ changes by a multiple of $N$, so $\chi_k$ is a function on $\mathbb{Z}/N\mathbb{Z}$ that depends only on the class of $k$. The law of exponents gives @eq:fagr-character and $\chi_k \chi_l = \chi_{k+l}$. The values $\chi_k(1) = e^{2\pi i k/N}$ for $k = 0, \dots, N - 1$ are distinct, so the characters are distinct.
 
 Let $\chi$ be any character and $z = \chi(1)$. Then $z^N = \chi(N) = \chi(0) = 1$. The $N$-th roots of unity are the numbers $e^{2\pi i k/N}$, so $z = e^{2\pi i k/N}$ for some $k$, and $\chi(j) = \chi(1)^j = e^{2\pi i jk/N} = \chi_k(j)$.
+:::
+
+::: lean prop:fagr-cyclic-characters
 :::
 
 The real parts of four characters of $\mathbb{Z}/16\mathbb{Z}$ are drawn in @fig:fagr-characters. A character with a large $k$ is not a fast wave: $\chi_{13} = \chi_{-3} = \overline{\chi_3}$, and at the points $j$ its real part is that of $\chi_3$. The fastest wave is $\chi_8(j) = (-1)^j$.
@@ -75,6 +81,9 @@ $$ S = \sum_x \chi(x + a) = \chi(a) \sum_x \chi(x) = \chi(a) S , $$
 and $(1 - \chi(a)) S = 0$ gives $S = 0$.
 
 For two characters $\chi$ and $\psi$ the function $\overline{\chi} \psi$ is a character, and $\langle \chi, \psi \rangle$ is its mean. It is trivial exactly when $\psi(x) = \overline{\chi(x)}^{-1} = \chi(x)$ for all $x$.
+:::
+
+::: lean thm:fagr-orthogonality
 :::
 
 For $G = \mathbb{Z}/N\mathbb{Z}$ and $\chi = \chi_m$ the sum rule @eq:fagr-sum-rule reads $\sum_j \omega^{jm} = N$ if $N$ divides $m$, and $0$ otherwise, with $\omega = e^{2\pi i/N}$. This is the sum of powers of S23 (@prop:uni-power-sums), and the case $m = 1$ says, for $N \ge 2$, that the $N$-th roots of unity add up to zero (@thm:uni-sum-zero). S23 Chapter 10 said that this rule is the base of the discrete transform. The next section shows why.

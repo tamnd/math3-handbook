@@ -40,6 +40,9 @@ $$ \int_{\boldsymbol{\gamma}} \omega = \int_a^b \omega(\boldsymbol{\gamma}(t))\b
 with the sum over the smooth pieces as in @def:line-integral-vector.
 :::
 
+::: lean def:df-line-integral-form
+:::
+
 Compare @eq:df-line-integral with @eq:li-vector. If $\mathbf{F} = (a_1, \dots, a_n)$, then $\int_{\boldsymbol{\gamma}} \omega = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$. So the notation $\int P \, dx + Q \, dy$ of Chapter 12 was the integral of a 1-form, and each vector field $\mathbf{F}$ gives the 1-form $F_1 \, dx_1 + \dots + F_n \, dx_n$, the work form of $\mathbf{F}$. The gradient theorem now reads
 $$ \int_{\boldsymbol{\gamma}} df = f(\boldsymbol{\gamma}(b)) - f(\boldsymbol{\gamma}(a)) . $$ {#eq:df-gradient-theorem}
 If fields and 1-forms carry the same numbers, why have both? A field is what we draw as arrows, and a form is what we integrate. The two behave in different ways when we change the coordinates: the coefficients of a form change by the rows of the Jacobian matrix, as $dx_i$ does in @sec:df-pullback. The dot product of $\mathbb{R}^n$ turns one into the other, and a form needs no dot product.

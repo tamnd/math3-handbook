@@ -40,6 +40,9 @@ Let $G$ be a $d$-regular graph on $N$ vertices, and number its $n = Nd/2$ edges.
 4. output: the matrix of the $N(d - k_0)$ rows
 :::
 
+::: lean alg:expc-tanner
+:::
+
 ```go file=examples/D5/expander/expander.go region=tanner
 var at []int // the edges at v
 for e, uv := range edges {

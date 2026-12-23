@@ -67,6 +67,9 @@ For $\lambda \le 1$ we have $-1 \le p \le 1$ for all $\theta$. So $|z_1|, |z_2| 
 *Part 3.* At $\theta = \pi$ the root of the absolute value $q$ is negative. So $U_j^k = (-1)^j (-q)^k$ solves the scheme, which one also checks directly. Its norm is not finite. For the second claim let $1 < q' < q$, and let $z(\theta)$ be the root of larger absolute value. It is continuous near $\theta = \pi$. So there is an $\varepsilon > 0$ with $|z(\theta)| \ge q'$ for $\pi - \varepsilon \le |\theta| \le \pi$. Let $\hat U^0 = 1$ at these $\theta$ and $0$ elsewhere, and $\hat U^1 = z\hat U^0$. The Fourier coefficients of these functions are rows of finite norm. By the recursion $\hat U^k = z^k \hat U^0$, and Parseval's identity gives the claim.
 :::
 
+::: lean prop:pwv-leapfrog
+:::
+
 ::: example ex:pwv-courant (A Courant number five percent too large)
 For $\lambda = 1.05$ we have $\lambda^2 - 1 = 0.1025$ and $q = (1.05 + 0.32016)^2 = 1.8773$. Rounding errors of the size $10^{-16}$ contain the pattern $(-1)^j$. After $59$ steps the factor $q^k$ is larger than $10^{16}$. In @fig:pwv-leapfrog the data have a stronger part of this kind, and the pattern shows after $18$ steps.
 :::

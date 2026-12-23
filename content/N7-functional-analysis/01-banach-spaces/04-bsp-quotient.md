@@ -16,10 +16,16 @@ $$ \lVert [x] \rVert = \inf_{m \in M} \lVert x - m \rVert , $$
 the distance from $x$ to $M$. The quotient map is $\pi \colon X \to X/M$, $\pi x = [x]$.
 :::
 
+::: lean def:bsp-quotient-norm
+:::
+
 The infimum does not depend on the choice of $x$ in its class, since $x + M = x' + M$ gives the same set of differences. It is a norm. For $\lambda \ne 0$, $\lVert \lambda x - m \rVert = |\lambda| \, \lVert x - m/\lambda \rVert$, and $m/\lambda$ runs over $M$ with $m$. For the triangle inequality, $\lVert x + y - (m + m') \rVert \le \lVert x - m \rVert + \lVert y - m' \rVert$; take the infimum over $m$ and then over $m'$. If $\lVert [x] \rVert = 0$, then $x$ is a limit of points of $M$, so $x \in M$ because $M$ is closed, and $[x] = 0$. This is the step that needs $M$ closed. Taking $m = 0$ gives $\lVert \pi x \rVert \le \lVert x \rVert$, so $\pi$ is bounded with $\lVert \pi \rVert \le 1$.
 
 ::: theorem thm:bsp-quotient-banach (Quotients of Banach spaces)
 Let $X$ be a Banach space and $M$ a closed subspace. Then $X/M$ with the quotient norm is a Banach space.
+:::
+
+::: lean thm:bsp-quotient-banach
 :::
 
 The proof uses the test of @thm:nsp-absolute-series. Let $\sum \lVert \xi_k \rVert$ converge in $X/M$. By the definition of an infimum, each class $\xi_k$ has a member $x_k$ with $\lVert x_k \rVert < \lVert \xi_k \rVert + 2^{-k}$. Then $\sum x_k$ converges absolutely in $X$, so it has a sum $x$. Since $\pi$ is linear and bounded, $\sum \xi_k = \pi x$. @exr:bsp-quotient-proof asks for the details.
@@ -64,6 +70,9 @@ In linear algebra, each subspace $M$ has a complement $N$, with $M \cap N = \{0\
 A closed subspace $M$ of a Banach space $X$ is **complemented** if there is a closed subspace $N$ with $M \cap N = \{0\}$ and $M + N = X$.
 :::
 
+::: lean def:bsp-complemented
+:::
+
 A bounded linear map $P \colon X \to X$ with $P^2 = P$ is a bounded [[projection-operator|projection]]. If its range is $M$, then $M$ is complemented. Indeed, the kernel $N$ of $P$ is closed, $x = Px + (x - Px)$ with $x - Px \in N$, and $x \in M \cap N$ gives $x = Px = 0$. Section 5.6 proves the converse with the closed graph theorem.
 
 The map $P f = f - f(0)$ is a bounded projection of $C[0, 1]$ onto the subspace $M$ of @ex:bsp-quotient-c01, with the constants as kernel. In the same way $P x = x - (\lim x_n) \mathbf{1}$, with $\mathbf{1} = (1, 1, \ldots)$, projects $c$ onto $c_0$. In both cases $X/M$ has dimension $1$, and this is the general pattern.
@@ -74,6 +83,9 @@ Let $M$ be a closed subspace of a Banach space $X$ with $X/M$ of finite dimensio
 
 ::: proof
 Take a basis $\xi_1, \dots, \xi_n$ of $X/M$ and points $x_k \in X$ with $\pi x_k = \xi_k$. Write each $\xi \in X/M$ as $\xi = \sum_k c_k(\xi) \xi_k$. The coordinate maps $c_k$ are linear on a space of finite dimension, so they are bounded (@cor:nsp-finite-dim). So $Q x = \sum_k c_k(\pi x) \, x_k$ is a bounded linear map with $\pi Q x = \pi x$. Let $P = I - Q$. Then $\pi P x = 0$, so $P x \in M$. For $m \in M$, $\pi m = 0$ gives $Q m = 0$ and $P m = m$. So $P$ is a bounded projection with range $M$.
+:::
+
+::: lean prop:bsp-finite-codim
 :::
 
 ::: example ex:bsp-codim-two (Functions that vanish at both ends)

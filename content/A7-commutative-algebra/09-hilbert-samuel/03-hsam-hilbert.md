@@ -8,6 +8,9 @@ The count $2n + 1$ on the cone is a polynomial in $n$. Hilbert proved that this 
 Let $S$ be a Noetherian graded ring with $S_0$ Artinian, and let $M$ be a finitely generated graded $S$-module. The **Hilbert function** of $M$ is $H_M(n) = \ell_{S_0}(M_n)$ for $n \ge 0$. The **Hilbert series** of $M$ is the power series $\operatorname{HS}_M(t) = \sum_{n \ge 0} H_M(n) t^n$.
 :::
 
+::: lean def:hsam-hilbert-function
+:::
+
 The lengths are finite. By @prop:hsam-graded-noetherian each $M_n$ is finitely generated over the Artinian ring $S_0$, so it has finite length by A6, @cor:flen-finitely-generated and @thm:flen-finite-length.
 
 ## Differences of polynomials
@@ -20,6 +23,9 @@ Let $h$ be a function from the integers $n \ge 0$ to $\mathbb{Z}$, and suppose t
 
 ::: proof
 Write $\binom{n}{j} = n(n - 1) \cdots (n - j + 1)/j!$, a polynomial of degree $j$ in $n$. The polynomials $\binom{n}{0}, \dots, \binom{n}{e}$ have different degrees $0, \dots, e$. So the difference is $\sum_{j \le e} b_j \binom{n}{j}$ for large $n$, with $b_j \in \mathbb{Q}$ and $b_e \ne 0$. By Pascal's rule $\binom{n + 1}{j + 1} - \binom{n}{j + 1} = \binom{n}{j}$. So $h(n) - \sum_j b_j \binom{n}{j + 1}$ is constant for large $n$, which gives the claim.
+:::
+
+::: lean lem:hsam-difference
 :::
 
 ## The theorem
@@ -48,6 +54,9 @@ By induction the right side is a polynomial divided by $(1 - t)^{r - 1}$, and pa
 *Parts 2 and 3.* Cancel factors as in part 3. If $c \le 0$ or $g = 0$, the series is a polynomial, so $H_M(n) = 0$ for large $n$ and $P_M = 0$. Let $c \ge 1$ and $g = \sum_j g_j t^j$ with $g(1) \ne 0$. By @eq:hsam-free-series,
 $$ H_M(n) = \sum_j g_j \binom{n - j + c - 1}{c - 1} \qquad \text{for } n \ge \deg g . $$ {#eq:hsam-expansion}
 Each binomial coefficient is a polynomial in $n$ of degree $c - 1$ with leading coefficient $1/(c - 1)!$. So the sum is a polynomial whose coefficient of $n^{c - 1}$ is $\sum_j g_j/(c - 1)! = g(1)/(c - 1)! \ne 0$. Finally $c \le r$.
+:::
+
+::: lean thm:hsam-hilbert
 :::
 
 The polynomial $P_M$ is the **Hilbert polynomial** of $M$. Its leading coefficient is positive when $P_M \ne 0$, since the values $H_M(n)$ are not negative. For small $n$ the values $H_M(n)$ and $P_M(n)$ may differ. The polynomial $\binom{i + c - 1}{c - 1}$ in $i$ is zero for $-c < i < 0$. So @eq:hsam-expansion shows that they agree for all $n > \deg g - c$.

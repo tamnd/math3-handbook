@@ -11,6 +11,9 @@ Let $C_{\mathrm{out}}$ be an $[N, K, D]$ code over $\mathbb{F}_{q^m}$, the **out
 $$ \{ (\varphi(c_1), \varphi(c_2), \dots, \varphi(c_N)) : c \in C_{\mathrm{out}} \} \subseteq \mathbb{F}_q^{Nn} . $$
 :::
 
+::: lean def:rsb-concatenated
+:::
+
 The dimension of the inner code is exactly $m$, so each letter of the outer code is one inner message (@fig:rsb-concat). A basis of $\mathbb{F}_{q^m}$ and a generator matrix of $C_{\mathrm{in}}$ give such a map $\varphi$.
 
 ::: figure fig:rsb-concat {fig=d5-rsb-concat width=1}
@@ -25,12 +28,18 @@ The concatenated code of an $[N, K, D]$ code over $\mathbb{F}_{q^m}$ and an $[n,
 The map $c \mapsto (\varphi(c_1), \dots, \varphi(c_N))$ is $\mathbb{F}_q$-linear and one to one. The outer code has $q^{mK}$ words, so the image has the dimension $Km$. Let $c \ne 0$. Then at least $D$ of the letters $c_i$ are nonzero. For each of them $\varphi(c_i)$ is a nonzero word of the inner code, with weight at least $d$. So the weight of the whole word is at least $dD$.
 :::
 
+::: lean thm:rsb-concatenated
+:::
+
 The minimum distance can be larger than $dD$. For $\operatorname{RS}_8[7, 3, 5]$ and the trivial inner code $[3, 3, 1]$ over $\mathbb{F}_2$, the bound is 5, and `TestConcat` finds that the $[21, 9]$ code has $d = 6$.
 
 ::: algorithm alg:rsb-concat (Encoding with a concatenated code)
 1. input: the message $m_0, \dots, m_{K-1} \in \mathbb{F}_{q^m}$, the points of the outer code, and an $m \times n$ generator matrix $A$ of the inner code
 2. $c \leftarrow$ the outer codeword, by @alg:rsb-encode
 3. for $i = 1, \dots, N$: write $c_i = \sum_s z_s \beta_s$ in the basis $\beta_1, \dots, \beta_m$, and output the row $z A$
+:::
+
+::: lean alg:rsb-concat
 :::
 
 In the program $q$ is a prime $p$, and the basis is $1, x, \dots, x^{m-1}$. Then a field element is a number whose digits in base $p$ are the coordinates.

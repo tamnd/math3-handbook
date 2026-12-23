@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc rút gọn và ảnh"
 source: content/G13-schemes/04-fibre-products/07-fpr-reduced.md
-source_hash: "a2ba744c"
+source_hash: "2113444e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Để định nghĩa một lược đồ con đóng của một lược đồ $X$, ta cho một iđêan với mỗi tập mở afin. Các iđêan phải trùng nhau trên các tập nhỏ hơn.
 
-::: lemma lem:fpr-ideals (Các lược đồ con đóng từ các iđêan)
+::: lemma lem:fpr-ideals (Các lược đồ con đóng từ các iđêan) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ là một lược đồ. Với mỗi tập mở afin $U$, cho $I_U$ là một iđêan của $\mathcal{O}_X(U)$ sao cho $I_{U_f} = I_U\,\mathcal{O}_X(U)_f$ với mỗi $f \in \mathcal{O}_X(U)$.
 
 1. Có đúng một lược đồ con đóng $i : Z \to X$ sao cho $i^{-1}(U) = \operatorname{Spec}\mathcal{O}_X(U)/I_U$ với mỗi tập mở afin $U$.
@@ -28,7 +28,7 @@ Theo @cor:fpr-closed-pieces, mỗi lược đồ con đóng đến từ một h�
 
 ## Cấu trúc rút gọn
 
-::: proposition prop:fpr-reduced (Cấu trúc rút gọn trên một tập đóng)
+::: proposition prop:fpr-reduced (Cấu trúc rút gọn trên một tập đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Z$ là một tập con đóng của một lược đồ $X$. Có đúng một lược đồ con đóng rút gọn của $X$ có tập nền là $Z$. Trên một tập mở afin $U$, iđêan của nó là
 $$ I_U = \{ a \in \mathcal{O}_X(U) : a(x) = 0 \text{ với mọi } x \in Z \cap U \} . $$ {#eq:fpr-vanishing}
 Cho $T$ là một lược đồ rút gọn và $g : T \to X$ là một cấu xạ với $g(T) \subseteq Z$. Khi đó $g$ phân tích qua lược đồ con đóng này theo đúng một cách.
@@ -57,7 +57,7 @@ Bây giờ ta có thể so sánh hai thứ tự trong định nghĩa của một
 
 Ảnh của một cấu xạ là một tập hợp. Ta tìm một lược đồ con đóng chứa ảnh và nhỏ nhất có thể. Ta gọi một cấu xạ $g : T \to X$ là *tựa compact* nếu $g^{-1}(U)$ là tựa compact với mỗi tập mở afin $U$ của $X$. Chương 5 nghiên cứu các cấu xạ này. Nếu $T$ và $X$ là afin thì $g^{-1}(U) = T \times_X U$ là afin theo @lem:fpr-affine, nên $g$ là tựa compact.
 
-::: proposition prop:fpr-image (Ảnh theo nghĩa lược đồ)
+::: proposition prop:fpr-image (Ảnh theo nghĩa lược đồ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $g : T \to X$ là một cấu xạ tựa compact. Các iđêan $I_U = \ker\big(\mathcal{O}_X(U) \to \Gamma(g^{-1}(U), \mathcal{O}_T)\big)$ xác định một lược đồ con đóng $Z$ của $X$.
 
 1. Cấu xạ $g$ phân tích qua $Z$. Nếu $g$ phân tích qua một lược đồ con đóng $Z'$ thì $Z \to X$ phân tích qua $Z'$.

@@ -1,7 +1,7 @@
 ---
 title: "Các dạng thực"
 source: content/A9-lie-algebras/04-killing-form/08-kill-real-forms.md
-source_hash: "34cae5fe"
+source_hash: "040dc89d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Cho $\varphi \colon L \to L'$ là một đẳng cấu giữa các đại số Li
 Với $z \in L'$, $[\varphi(x), z] = \varphi([x, \varphi^{-1}(z)])$. Vậy $\operatorname{ad} \varphi(x) = \varphi \operatorname{ad} x\, \varphi^{-1}$, và
 $$ \operatorname{tr}(\operatorname{ad} \varphi(x) \operatorname{ad} \varphi(y)) = \operatorname{tr}(\varphi \operatorname{ad} x \operatorname{ad} y\, \varphi^{-1}) = \operatorname{tr}(\operatorname{ad} x \operatorname{ad} y) . $$
 Cho $k = \mathbb{R}$. Một không gian con $U$ của $L$ mà trên đó $\kappa_L(x, x) > 0$ với $x \neq 0$ đi đến một không gian con $\varphi(U)$ có cùng tính chất, và đi ngược lại bằng $\varphi^{-1}$. Điều tương tự đúng với $< 0$. Theo định luật Sylvester (@thm:form-sylvester) ký số là cặp các số chiều lớn nhất của những không gian con như vậy.
+:::
+
+::: lean prop:kill-iso
 :::
 
 Ta viết ký số thành cặp (số bình phương dương, số bình phương âm), như trong A2 (@def:form-signature). Với $\mathfrak{sl}_2(\mathbb{R})$, các vectơ $h$, $e + f$ và $e - f$ trực giao đối với $\kappa$, với các giá trị $8$, $8$ và $-8$. Với $\mathfrak{so}_3$ ta có $\kappa(u, u) = -2|u|^2$. Vậy các ký số là $(2, 1)$ và $(0, 3)$ (@fig:kill-signature).

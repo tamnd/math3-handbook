@@ -1,7 +1,7 @@
 ---
 title: Dạng bậc 1
 source: content/N2-multivariable-calculus/16-differential-forms/02-df-one-forms.md
-source_hash: "fc28b030"
+source_hash: "164bfaa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,9 @@ Một 1-dạng là thứ mà ta lấy tích phân dọc theo một đường con
 Cho $\omega = a_1 \, dx_1 + \dots + a_n \, dx_n$ là một 1-dạng liên tục trên $U$, và cho $\boldsymbol{\gamma} \colon [a, b] \to U$ là một đường cong trơn từng khúc. Tích phân của $\omega$ dọc theo $\boldsymbol{\gamma}$ là
 $$ \int_{\boldsymbol{\gamma}} \omega = \int_a^b \omega(\boldsymbol{\gamma}(t))\big( \boldsymbol{\gamma}'(t) \big) \, dt = \int_a^b \sum_{i=1}^{n} a_i(\boldsymbol{\gamma}(t)) \, \gamma_i'(t) \, dt , $$ {#eq:df-line-integral}
 với tổng lấy trên các khúc trơn như trong @def:line-integral-vector.
+:::
+
+::: lean def:df-line-integral-form
 :::
 
 So sánh @eq:df-line-integral với @eq:li-vector. Nếu $\mathbf{F} = (a_1, \dots, a_n)$, thì $\int_{\boldsymbol{\gamma}} \omega = \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot d\mathbf{r}$. Vậy ký hiệu $\int P \, dx + Q \, dy$ của Chương 12 chính là tích phân của một 1-dạng, và mỗi trường vectơ $\mathbf{F}$ cho 1-dạng $F_1 \, dx_1 + \dots + F_n \, dx_n$, dạng công của $\mathbf{F}$. Định lý gradient giờ được viết là

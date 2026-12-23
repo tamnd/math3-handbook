@@ -1,7 +1,7 @@
 ---
 title: "sl_2 của một nghiệm"
 source: content/A9-lie-algebras/06-root-space-decomposition/06-rtsp-sl2.md
-source_hash: "9eac95bb"
+source_hash: "84fbbccc"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,11 +33,17 @@ Hạn chế của $\kappa$ lên $H$ không suy biến, nên $[x, y] = \kappa(x, 
 4. Đẳng thức là định nghĩa của $t_\alpha$ với $h = t_\alpha$. Giả sử $\alpha(t_\alpha) = 0$. Chọn $x \in L_\alpha$ và $y \in L_{-\alpha}$ với $\kappa(x, y) = 1$. Khi đó $[x, y] = t_\alpha$, $[t_\alpha, x] = \alpha(t_\alpha)x = 0$ và $[t_\alpha, y] = -\alpha(t_\alpha)y = 0$. Vậy $K = \mathbb{C}x + \mathbb{C}y + \mathbb{C}t_\alpha$ là một đại số con với $[K, K] = \mathbb{C}t_\alpha$ và $[K, [K, K]] = 0$. Nó giải được, và $\operatorname{ad}_L K$ cũng vậy. Theo @cor:nsol-triangular, $L$ có một cơ sở mà trong đó mọi $\operatorname{ad} z$ với $z \in K$ là tam giác trên. Khi đó $\operatorname{ad} t_\alpha = [\operatorname{ad} x, \operatorname{ad} y]$ là tam giác trên với đường chéo $0$, nên nó lũy linh. Nhưng $t_\alpha \in H$, nên $\operatorname{ad} t_\alpha$ cũng chéo hóa được. Vậy $\operatorname{ad} t_\alpha = 0$, và $t_\alpha$ nằm trong tâm, mà tâm là $0$. Điều này mâu thuẫn với $\alpha \neq 0$.
 :::
 
+::: lean lem:rtsp-root-facts
+:::
+
 Vậy với một nghiệm $\alpha$ ta có thể chia cho $\alpha(t_\alpha)$.
 
 ::: definition def:rtsp-coroot (Đối nghiệm)
 Cho $\alpha \in \Phi$. **Đối nghiệm** của $\alpha$ là phần tử
 $$ h_\alpha = \frac{2}{\kappa(t_\alpha, t_\alpha)}\,t_\alpha \in H . $$ {#eq:rtsp-coroot}
+:::
+
+::: lean def:rtsp-coroot
 :::
 
 Thừa số này làm cho $\alpha(h_\alpha) = 2$, như với $h$ và $e$ trong $\mathfrak{sl}_2$. Vì $t_{-\alpha} = -t_\alpha$, ta có $h_{-\alpha} = -h_\alpha$. Đối nghiệm là phần tử duy nhất của đường thẳng $[L_\alpha, L_{-\alpha}]$ mà tại đó $\alpha$ có giá trị $2$. Điều này cho một cách tính nó không cần dạng Killing.
@@ -50,6 +56,9 @@ Vậy $S_\alpha = \mathbb{C}e_\alpha \oplus \mathbb{C}h_\alpha \oplus \mathbb{C}
 
 ::: proof
 Theo @prop:rtsp-orthogonality có $y \in L_{-\alpha}$ với $\kappa(e_\alpha, y) \neq 0$. Nhân $y$ với một số để được $f_\alpha$ có $\kappa(e_\alpha, f_\alpha) = 2/\kappa(t_\alpha, t_\alpha)$. Theo phần 3 của @lem:rtsp-root-facts, $[e_\alpha, f_\alpha] = \kappa(e_\alpha, f_\alpha)t_\alpha = h_\alpha$. Hai phương trình còn lại đúng vì $\alpha(h_\alpha) = 2$, và $e_\alpha$ và $f_\alpha$ là các vectơ nghiệm của $\alpha$ và $-\alpha$. Ba phần tử này khác $0$ và nằm trong ba hạng tử khác nhau của @eq:rtsp-decomposition, nên chúng độc lập tuyến tính. Các phương trình là các phương trình của $e, h, f$ trong $\mathfrak{sl}_2$.
+:::
+
+::: lean thm:rtsp-sl2-of-root
 :::
 
 Vậy mỗi nghiệm cho một [[sl2-triple|bộ ba $\mathfrak{sl}_2$]] trong $L$. Trong $\mathfrak{sl}_n$ nghiệm $\alpha = \varepsilon_i - \varepsilon_j$ có bộ ba
@@ -85,6 +94,9 @@ Cho $e_\alpha, h_\alpha, f_\alpha$ và $S_\alpha$ như trong @thm:rtsp-sl2-of-ro
 *Phần còn lại chỉ có các trọng lẻ.* Theo tính hoàn toàn khả quy (@prop:sltw-complete-reducibility) có một môđun con $N$ với $M = H' \oplus S_\alpha \oplus N$. Không gian riêng của $h_\alpha$ trên $M$ ứng với $0$ là $H$, và nó nằm trong $H' \oplus S_\alpha$. Vậy $0$ không phải là một trị riêng của $h_\alpha$ trên $N$. Mỗi $V(m)$ với $m$ chẵn có trị riêng $0$. Vậy $N$ là một tổng các môđun $V(m)$ với $m$ lẻ, và nó chỉ có các trị riêng lẻ.
 
 *Kết luận.* Trị riêng $2$ của $h_\alpha$ trên $M$ thuộc về $L_\alpha$. Nó không xuất hiện trong $N$ hay $H'$, nên $L_\alpha = \mathbb{C}e_\alpha$. Đây là phần 1. Trị riêng $4$ thuộc về $L_{2\alpha}$, và nó không xuất hiện trong không gian nào trong $H'$, $S_\alpha$, $N$. Vậy $2\alpha$ không phải là một nghiệm. Ta đã chỉ ra điều này cho mọi nghiệm $\alpha$: gấp đôi của một nghiệm không bao giờ là một nghiệm. Vậy $\tfrac12\alpha$ không phải là một nghiệm, vì gấp đôi của nó là nghiệm $\alpha$. Điều này nói rằng trị riêng $1$, thuộc về $L_{\alpha/2}$, không xuất hiện trên $M$. Nhưng mọi $V(m)$ với $m$ lẻ có trị riêng $1$. Vậy $N = 0$ và $M = H' \oplus S_\alpha = H \oplus \mathbb{C}e_\alpha \oplus \mathbb{C}f_\alpha$. Các nghiệm duy nhất trong các bội $c\alpha$ là $\alpha$ và $-\alpha$.
+:::
+
+::: lean thm:rtsp-dim-one
 :::
 
 Định lý có hai hệ quả trực tiếp. Thứ nhất, $\dim L = \dim H + |\Phi|$, với $|\Phi|$ chẵn. Thứ hai, bộ ba của một nghiệm là duy nhất sai khác một phép nhân: $e_\alpha$ có thể nhân với một số $c \neq 0$, và khi đó $f_\alpha$ được chia cho $c$. Vậy đại số con $S_\alpha$ chỉ phụ thuộc vào $\alpha$, và $S_{-\alpha} = S_\alpha$.

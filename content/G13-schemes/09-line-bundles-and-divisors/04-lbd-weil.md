@@ -12,7 +12,7 @@ A **prime divisor on a scheme** $X$ is a closed integral subscheme $Y$ of codime
 
 A closed integral subscheme is determined by its generic point. So prime divisors correspond to the points $y$ with $\dim\mathcal{O}_{X, y} = 1$. Such a local ring is Noetherian and integrally closed. So it is a discrete valuation ring (@thm:dede-dvr), with a valuation $v_Y : K^\times \to \mathbb{Z}$. We call $v_Y(f)$ the *order* of $f$ along $Y$. If it is positive, then $f$ has a zero along $Y$, and if it is negative, a pole.
 
-::: lemma lem:lbd-finite (Finitely many zeros and poles)
+::: lemma lem:lbd-finite (Finitely many zeros and poles) {lean="none: the proof is long and is left to a later pass"}
 For $f \in K^\times$ only finitely many prime divisors $Y$ have $v_Y(f) \neq 0$.
 :::
 
@@ -24,7 +24,7 @@ So the *divisor of the function* $f$ is defined:
 $$ \operatorname{div} f = \sum_Y v_Y(f)\,Y . $$ {#eq:lbd-div}
 Since $v_Y(fg) = v_Y(f) + v_Y(g)$, the divisors of functions form a subgroup. They are called *principal*.
 
-::: definition def:lbd-class-group (Class group)
+::: definition def:lbd-class-group (Class group) {lean="none: the definition is left to a later pass, with the results that use it"}
 The **Weil divisor class group** of $X$ is the quotient $\operatorname{Cl}(X)$ of $\operatorname{Div}(X)$ by the principal divisors. Two divisors are *linearly equivalent*, $D \sim E$, if $D - E$ is principal.
 :::
 
@@ -40,7 +40,7 @@ The coefficient at $V_+(z)$ is computed on $D_+(x)$: there $f = (1 - (y/x)^2)/(z
 The function $f = z(xy - z^2)/(x + y)^3$ on the plane, drawn in the coordinates $x/z$ and $y/z$. The hyperbola $xy = z^2$ is a zero of order $1$. The line $x + y = 0$ is a pole of order $3$. The line $z = 0$ at infinity is not in the picture, and there $f$ has a zero of order $1$. The signs show where $f$ is positive and where it is negative.
 :::
 
-::: proposition prop:lbd-factorial-ring (Class group zero)
+::: proposition prop:lbd-factorial-ring (Class group zero) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 Let $A$ be a Noetherian integrally closed domain. Then $\operatorname{Cl}(\operatorname{Spec} A) = 0$ if and only if $A$ is a unique factorization domain. In this case the prime divisors are the $V(f)$ for the prime elements $f$, and $\operatorname{div} f = V(f)$.
 :::
 
@@ -52,7 +52,7 @@ So $\operatorname{Cl}(\mathbb{A}^n_k) = 0$ for each field $k$, and $\operatornam
 
 ## Removing a closed subset
 
-::: proposition prop:lbd-open (Class group of an open subset)
+::: proposition prop:lbd-open (Class group of an open subset) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 Let $Z$ be a closed subset of $X$ with $Z \neq X$, and $U = X \setminus Z$. Let $Z_1, \dots, Z_r$ be the irreducible components of $Z$ that have codimension $1$ in $X$. Then the sequence
 $$ \mathbb{Z}^r \xrightarrow{\ (n_i) \mapsto \sum n_i[Z_i]\ } \operatorname{Cl}(X) \xrightarrow{\ Y \mapsto Y \cap U\ } \operatorname{Cl}(U) \to 0 $$ {#eq:lbd-open}
 is exact. Here $Y \cap U$ counts as $0$ if it is empty. In particular $\operatorname{Cl}(X) \cong \operatorname{Cl}(U)$ if each component of $Z$ has codimension at least $2$.
@@ -64,7 +64,7 @@ The points of codimension one of $U$ are those of $X$ that lie in $U$, with the 
 Let $D \in \operatorname{Div}(X)$ restrict to $\operatorname{div}_U f$. Then only prime divisors $Y \subseteq Z$ occur in $D - \operatorname{div}_X f$. Such a $Y$ lies in an irreducible component $Z'$ of $Z$, and $Z' \neq X$. As the codimension of $Y$ is $1$, we get $Y = Z'$. So $Y$ is one of the $Z_i$.
 :::
 
-::: theorem thm:lbd-class-pn (Class group of projective space)
+::: theorem thm:lbd-class-pn (Class group of projective space) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 Let $k$ be a field and $n \geq 1$. The prime divisors of $\mathbb{P}^n_k$ are the $V_+(F)$ for the irreducible forms $F$, and $F$ is unique up to a factor in $k^\times$. The rule $V_+(F) \mapsto \deg F$ gives an isomorphism
 $$ \deg : \operatorname{Cl}(\mathbb{P}^n_k) \to \mathbb{Z} . $$ {#eq:lbd-class-pn}
 :::
@@ -83,7 +83,7 @@ By @eq:lbd-form-divisor each class is a multiple of $[H]$. Suppose that $mH = \o
 
 Together with the last proposition this gives the class group of the plane without a curve (@fig:lbd-complement).
 
-::: corollary cor:lbd-complement (The plane without a curve)
+::: corollary cor:lbd-complement (The plane without a curve) {lean="none: the statement uses the class group of a scheme, which this library has not stated yet"}
 Let $F$ be an irreducible form of degree $d$ in three variables over $k$. The class group of $\mathbb{P}^2_k \setminus V_+(F)$ is $\mathbb{Z}/d$.
 :::
 
