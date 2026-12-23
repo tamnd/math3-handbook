@@ -47,13 +47,14 @@ ALT = ("Two graphs over the interval from 0 to 180 degrees. Left: a falling curv
 
 @figure("g12-sutw-wigner", size=(FULL, 2.7), panels=2, aspect="auto", share=False, alt=ALT)
 def picture(l, r):
-    where = {l: [(16, "0", "above right"), (36, "1", "below left"), (60, "2", "above"), (84, "3", "below right"),
+    where = {l: [(16, "0", "above right"), (36, "1", "below left"), (64, "2", "above right"), (84, "3", "below right"),
                  (104, "4", "above left")],
-             r: [(60, "0, 4", "above"), (33, "1", "above left"), (60, "2", "below"), (33, "3", "below left"), None]}
+             r: [(60, "0, 4", "above"), (30, "1", "above"), (110, "2", "left"), (30, "3", "below"), None]}
     for c, j in ((l, 0), (r, 2)):
-        c.axes(0, 180, -1, 1, xlabel=r"\beta", ylabel="", xticks=[90, 180], xticklabels=["", ""],
+        c.axes(0, 180, -1, 1, xlabel="", ylabel="", xticks=[90, 180], xticklabels=["", ""],
                yticks=[-1, -0.5, 0.5, 1], yticklabels=["-1", r"-\frac12", r"\frac12", "1"], over=0.16)
         c.path([(180, 0), (196, 0)], color="ink", width=0.5, arrow="->", layer=1.5)
+        c.label((196, 0), r"\beta", pos="right", gap=2, size="footnotesize")
         for k in range(M + 1):
             main = j == 2 and k == 2
             c.curve(np.stack([np.degrees(B), D[:, j, k]], axis=1), color="accent" if main or (j == 0 and k < 3) else "ink",
@@ -63,6 +64,6 @@ def picture(l, r):
                 c.label((float(np.degrees(B[i])), float(D[i, j, k])), f"k = {name}", pos=pos, gap=2.5, size="footnotesize")
         c.label((180, 0), r"180^\circ", pos="below", gap=4, size="footnotesize")
     l.label((90, 0), r"90^\circ", pos="below", gap=4, size="footnotesize")
-    r.label((90, 0), r"90^\circ", pos="above", gap=4, size="footnotesize")
     r.point((90, -0.5), r=2.2)
+    r.label((90, -0.5), r"(90^\circ, -\tfrac12)", pos="below", gap=4, size="footnotesize")
     l.caption, r.caption = "$j = 0$", "$j = 2$"

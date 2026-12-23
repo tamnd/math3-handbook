@@ -46,7 +46,7 @@ The middle entry of the $5 \times 5$ matrix is $P_2(0) = -\frac12$. We check it 
 :::
 
 ::: figure fig:sutw-wigner {fig=g12-sutw-wigner width=1.0}
-Entries of $D^4(r(\beta))$ for $0 \le \beta \le \pi$. Left: the row $j = 0$, for $k = 0, \dots, 4$. Right: the middle row $j = 2$. Its entry for $k = 2$ is $P_2(\cos\beta)$, with the value $-\frac12$ at $\beta = 90^\circ$ (dot). The dashed curves belong to $k = 3$ and $k = 4$.
+Entries of $D^4(r(\beta))$ for $0 \le \beta \le \pi$. Left: the row $j = 0$, for $k = 0, \dots, 4$. Right: the middle row $j = 2$. Its entry for $k = 2$ is $P_2(\cos\beta)$, with the value $-\frac12$ at $\beta = 90^\circ$ (dot). The dashed curves belong to $k = 3$ and $k = 4$. On the right the curves for $k = 0$ and $k = 4$ are equal.
 :::
 
 ::: pitfall pit:sutw-conventions (Tables from other books)

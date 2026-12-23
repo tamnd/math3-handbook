@@ -66,9 +66,10 @@ def picture(c):
     c.label((5.1, 0), "+", pos="center", size="large")
     ends = [(half, first), (np.ones(3), second), (np.ones(3), third)]
     for h, o in ends:
+        far = 1.06 if h[2] > 1 else 0.75                       # the arrow of x ends outside the outline
         for k, name in enumerate("xyz"):
             e = np.eye(3)[k]
-            a, b = o + eye.page(h[k] * e), o + eye.page((h[k] + (0.75 if k == 0 else 0.38)) * e)
+            a, b = o + eye.page(h[k] * e), o + eye.page((h[k] + (far if k == 0 else 0.38)) * e)
             c.path([a, b], color="ink", width=0.6, arrow="->")
             c.label(b, name, pos=("below left", "right", "above")[k], gap=1.5, size="footnotesize")
     y = -1.62

@@ -33,7 +33,8 @@ ALT = ("Six curves over the interval from 0 to pi. They start at the heights 1 t
 def picture(c):
     c.axes(0, math.pi, -6, 6, xlabel="t", ylabel="", xticks=[math.pi / 2, math.pi], over=0.32,
            xticklabels=["", ""], yticks=[-6, -4, -2, 1, 2, 3, 4, 5, 6])
-    c.label((math.pi / 2, 0), r"\frac{\pi}2", pos="below right", gap=3, size="footnotesize", halo=True)
+    c.path([(math.pi / 2, 0), (math.pi / 2, -2.2)], color="muted", width=0.4, layer=1)
+    c.label((math.pi / 2, -2.2), r"\frac{\pi}2", pos="below", gap=2, size="footnotesize")
     c.label((math.pi, 0), r"\pi", pos="below right", gap=3, size="footnotesize")
     for m in range(6):
         c.curve(np.stack([T, chi(m, T)], axis=1), color="accent" if m % 2 == 0 else "ink",
