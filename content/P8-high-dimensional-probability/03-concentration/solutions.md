@@ -82,7 +82,7 @@ $\lvert x \rvert$: yes, by the triangle inequality, and the constant $1$ is the 
 :::
 
 ::: solution exr:cms-median-mean
-1. The integral of the tail (@prop:lsp-layer-cake) gives
+1. The integral of the tail (@prop:fub-layer-cake) gives
 $$ \mathbb{E} \lvert Y - m \rvert = \int_0^\infty \mathbb{P}(\lvert Y - m \rvert \ge t) \, dt \le \int_0^\infty 2e^{-t^2/K^2} \, dt = \sqrt\pi \, K . $$
 So $Y$ is integrable and $\lvert \mathbb{E} Y - m \rvert \le \sqrt\pi \, K$. The hypothesis is statement (1) of @thm:sgv-equivalence for $Y - m$. So $\lVert Y - m \rVert_{\psi_2} \le \sqrt3 K$. By part 4 of @prop:sgv-norm the variable $Y - \mathbb{E} Y = (Y - m) - \mathbb{E}(Y - m)$ has at most the norm $2\sqrt3 K$. Statement (1) with this constant is the claim, since $(2\sqrt3 K)^2 = 12K^2$.
 2. Let $m$ be a median with $m = \mathbb{E} Y + s$ and $s > 0$. Then $\frac12 \le \mathbb{P}(Y \ge m) = \mathbb{P}(Y - \mathbb{E} Y \ge s) \le 2e^{-s^2/K^2}$, so $s \le K\sqrt{\log4}$. For $m < \mathbb{E} Y$ use $-Y$. By @thm:sgv-equivalence $\lVert Y - \mathbb{E} Y \rVert_{\psi_2} \le \sqrt3 K$. The constant $\mathbb{E} Y - m$ has at most the norm $K\sqrt{\log4}/\sqrt{\log2} = \sqrt2 K$ by part 2 of @prop:sgv-norm. So $\lVert Y - m \rVert_{\psi_2} \le (\sqrt3 + \sqrt2)K$, and $(\sqrt3 + \sqrt2)^2 = 5 + 2\sqrt6 < 10$.
