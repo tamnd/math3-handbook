@@ -58,7 +58,7 @@ The proof used three facts about $\pi(x; d, 1)$, one for each range of $d$. In t
 Solid: $\frac1x \sum_{p \le x} \tau(p - 1)$ for $x$ from $10^2$ to $10^6$, on a logarithmic axis. Dashed: the limit $1.9436$.
 :::
 
-@fig:anbv-titchmarsh shows a slow approach, as the error term lets us expect: $\frac{\log\log x}{\log x}$ is still 0.19 for $x = 10^6$. For the constant only the error term with one class $a = 1$ is needed, and there one can go beyond $\sqrt x$ (@sec:anbv-level).
+@fig:anbv-titchmarsh shows a slow approach, as the error term lets us expect: $\frac{\log\log x}{\log x}$ is still 0.19 for $x = 10^6$. The proof needs only the class $a = 1$. For one fixed class one can go beyond $\sqrt x$, and then the error becomes much smaller (@sec:anbv-level).
 
 ::: check chk:anbv-titchmarsh
 1. Write the pairs $(d, m)$ for $p = 13$. Which of them does @eq:anbv-symmetry count before the factor 2?

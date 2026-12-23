@@ -12,9 +12,10 @@ Let $x = 10^6$. The next table adds $\frac{r}{\varphi(r)} |\psi(x, \chi)|$ over 
 | --- | --- | --- | --- |
 | 10 | 23.08 | 10078 | 437 |
 | 30 | 217.24 | 170347 | 784 |
-| 100 | 2389.2 | 2752864 | 1152 |
+| 100 | 2389.24 | 2752864 | 1152 |
+| 1000 | 239744.60 | 430173017 | 1794 |
 
-The mean stays near $\sqrt x = 1000$, and the trivial bound for each sum is $10^6$. If this went on for all $Q$, the sum would be about $\sqrt x \, Q^2$. The theorem contains this term, and two more that come from the method.
+The mean stays near $\sqrt x = 1000$ and grows slowly. The trivial bound for each sum is about $10^6$. If this went on for all $Q$, the sum would be about $\sqrt x \, Q^2$. The theorem contains this term, and two more that come from the method.
 
 ::: theorem thm:anbv-vaughan-mean (Mean value of the sums over primes)
 There is an absolute constant such that for all real $x \ge 2$ and all integers $Q \ge 1$
@@ -82,7 +83,7 @@ How large are the four parts for real numbers? For $x = 10^6$ and $U = V = 100$ 
 | 10 | 117 | 849 | 1452 | 9914 | 10078 |
 | 30 | 1715 | 12794 | 31551 | 177022 | 170347 |
 | 100 | 28810 | 251798 | 690145 | 2750469 | 2752864 |
-LONGROW
+
 Almost everything is in $T_4$, the sum with two unknown factors. It is as large as the whole sum. So the identity does not make the sum smaller. It gives the sum a form for which we have an inequality.
 
 ::: pitfall pit:anbv-max-inside

@@ -14,10 +14,10 @@ The four characters modulo 12 as rows of values for $1 \le n \le 12$, and the pr
 
 | Conductor of $\chi$ | $\psi(10^6, \chi)$ | $\psi(10^6, \chi^*)$ | Difference |
 | --- | --- | --- | --- |
-| 1 | PSI1A | PSI1B | 26.353 |
-| 3 | PSI3A | PSI3B | 0.693 |
-| 4 | PSI4A | PSI4B | 0 |
-| 12 | PSI12A | PSI12A | 0 |
+| 1 | 999560.244 | 999586.597 | 26.353 |
+| 3 | 715.697 | 715.004 | 0.693 |
+| 4 | -835.822 | -835.822 | 0 |
+| 12 | 386.774 | 386.774 | 0 |
 
 The rows of $\chi$ and $\chi^*$ differ only at $n$ with $\gcd(n, 12) > 1$. Among these $n$ only the powers of 2 and of 3 have $\Lambda(n) \ne 0$. There are 19 powers of 2 and 12 powers of 3 up to $10^6$, and $19 \log 2 + 12 \log 3 = 26.353$. For the conductor 3 only powers of 2 matter, with the signs $-1, 1, -1, \dots$, and one term $\log 2$ is left.
 

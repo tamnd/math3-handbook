@@ -27,7 +27,7 @@ Now let $x = 10^6$. For each $q \le Q$ we take the largest error over the classe
 
 One thousand moduli together have an error of about a third of the number of primes. For comparison, the expected numbers $\frac{\operatorname{li}(x)}{\varphi(q)}$ of these moduli add up to $13.4 \operatorname{li}(x)$.
 
-The marks in @fig:anbv-opening have a reason. An error in a class is a mean over $\varphi(q)$ characters, and under the hypothesis one character contributes about $\frac{\sqrt x}{\varphi(q)}$. The dots lie above the marks, because the contributions of many characters add up. If they add like random numbers, then the error in a class has the size $\sqrt{\pi(x) / \varphi(q)}$. This is 44 for $q = 100$.
+The marks in @fig:anbv-opening have a reason. An error in a class is a mean over $\varphi(q)$ characters, and under the hypothesis one character contributes about $\frac{\sqrt x}{\varphi(q)}$. For $q > 90$ all dots lie above the marks, because the contributions of many characters add up. If they add like random numbers, then the error in a class has a size of at most about $\sqrt{\pi(x) / \varphi(q)}$. This is 44 for $q = 100$.
 
 ## One modulus and many moduli
 
