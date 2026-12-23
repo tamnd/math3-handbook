@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.71pt" height="201.17pt" viewBox="0 0 354.71 201.17">
 <!-- figure t3-anrh-spacing from figs/T3/t3-anrh-spacing.py, function spacing; fig:anrh-spacing -->
-<metadata id="m3-figure">{"name": "t3-anrh-spacing", "source": "figs/T3/t3-anrh-spacing.py", "function": "spacing", "labels": ["fig:anrh-spacing"], "sha256": "1d3f5f7674105afb3d43bdeac66176647682eb485680bd819433f695560645aa", "alt": "A histogram of spacings between 0 and 2.8 with bars of width 0.1. There are no bars below 0.2, the highest bars are near 0.9, and few spacings are above 2. The solid curve starts at 0, rises to about 0.94 near 0.9 and falls, close to the tops of the bars. The dashed curve falls from 1 and does not fit the bars."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-spacing", "source": "figs/T3/t3-anrh-spacing.py", "function": "spacing", "labels": ["fig:anrh-spacing"], "sha256": "a4662f98ab83dfb007fa4fcf678e49f915e747ef688aab14172371041b06649d", "alt": "A histogram of spacings between 0 and 2.8 with bars of width 0.1. There is no bar below 0.1 and a very low one next to it, the highest bars are between 0.7 and 1, and few spacings are above 2. The solid curve starts at 0, rises to about 0.94 near 0.9 and falls, close to the tops of the bars. The dashed curve falls from 1 and does not fit the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

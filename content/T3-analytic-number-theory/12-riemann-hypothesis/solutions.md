@@ -185,5 +185,19 @@ In each row $U < K + 1$, so the list is complete. For $T = 1000$ the point $x_m 
 :::
 
 ::: solution exr:anrh-lean
-LEANTEXT
+In Mathlib the statement has two exceptions: the trivial zeros $s = -2(n + 1)$ and the point $s = 1$. The first ones have a negative real part, and the second one has the real part 1. So neither is in the open strip.
+
+```lean
+import Mathlib
+
+theorem re_eq_half (h : RiemannHypothesis) {s : ℂ} (hs : riemannZeta s = 0)
+    (h0 : 0 < s.re) (h1 : s.re < 1) : s.re = 1 / 2 := by
+  refine h s hs ?_ ?_
+  · rintro ⟨n, rfl⟩
+    norm_num at h0
+    have := n.cast_nonneg (α := ℝ)
+    linarith
+  · rintro rfl
+    simp at h1
+```
 :::
