@@ -9,4 +9,4 @@ year: 1931
 pages: 219-221
 doi: 10.1112/jlms/s1-6.3.219
 open: false
-note: Studies the number of ways to write a number as the sum of a prime and a squarefree number.
+note: Finds the asymptotic number of ways to write n as the sum of a prime and a squarefree number. The review in the Jahrbuch (JFM 57.0223.01) was read.

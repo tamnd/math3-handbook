@@ -88,7 +88,7 @@ Here $q^{-12\delta} \ge q^{-\varepsilon/2}$. The logarithm costs little: $\log(q
 *The character $\chi_1$ itself.* The number $L(1, \chi_1)$ is positive. If we replace $C$ by the smaller one of $C$ and $L(1, \chi_1) \, q_1^\varepsilon$, then @eq:ansg-siegel also holds for $\chi = \chi_1$.
 :::
 
-The theorem has no exception for small $q$, because the two inequalities hold for all $q > 1$. It is stated for primitive characters. If a real $\chi \neq \chi_0$ modulo $q$ is induced by $\chi^*$, then $L(1, \chi) = L(1, \chi^*) \prod_{p \mid q} \big( 1 - \frac{\chi^*(p)}{p} \big) \ge L(1, \chi^*) \frac{\varphi(q)}{q}$. So a bound of the same kind holds for all real $\chi \neq \chi_0$.
+This is [[siegel-theorem-l-functions|**Siegel's theorem on L-functions**]]. It has no exception for small $q$, because the two inequalities hold for all $q > 1$. It is stated for primitive characters. If a real $\chi \neq \chi_0$ modulo $q$ is induced by $\chi^*$, then $L(1, \chi) = L(1, \chi^*) \prod_{p \mid q} \big( 1 - \frac{\chi^*(p)}{p} \big) \ge L(1, \chi^*) \frac{\varphi(q)}{q}$. So a bound of the same kind holds for all real $\chi \neq \chi_0$.
 
 ::: example ex:ansg-quarter (The two cases for one quarter)
 Let $\varepsilon = \frac14$. Then $\delta = \frac{1}{96}$ and $6\delta = \frac{1}{16}$. The question is whether some $L(s, \chi)$ has a zero with $1 - \frac{1}{96} \le s < 1$.

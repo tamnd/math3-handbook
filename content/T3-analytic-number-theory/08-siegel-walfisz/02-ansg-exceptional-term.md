@@ -6,7 +6,7 @@ title: Progressions with one bad term
 
 Suppose for a moment that $L(s, \chi_1)$ has the zero $\beta_1 = 0.99$ for some real character $\chi_1$ modulo $q$. No such zero is known, and nobody expects one. In the explicit formula for $\psi(x, \chi_1)$ it gives the term $-\frac{x^{0.99}}{0.99}$. All other zeros of all characters modulo $q$ are farther from $1$, and we leave them out here. By orthogonality the class $a$ then gets
 $$ \frac{x}{\varphi(q)} \Big( 1 - \chi_1(a) \, \frac{x^{-0.01}}{0.99} \Big) . $$ {#eq:ansg-model}
-For $x = 10^{10}$ we have $\frac{x^{-0.01}}{0.99} = 0.8023$. The classes with $\chi_1(a) = 1$ get $0.198$ of their share, and the classes with $\chi_1(a) = -1$ get $1.802$ of it. At $x = 10^{100}$ the numbers are $0.899$ and $1.101$. @fig:ansg-bad-term shows how slowly the two halves come together.
+For $x = 10^{10}$ we have $\frac{x^{-0.01}}{0.99} = 0.8024$. The classes with $\chi_1(a) = 1$ get $0.198$ of their share, and the classes with $\chi_1(a) = -1$ get $1.802$ of it. At $x = 10^{100}$ the numbers are $0.899$ and $1.101$. @fig:ansg-bad-term shows how slowly the two halves come together.
 
 ::: figure fig:ansg-bad-term {fig=t3-ansg-bad-term width=0.85}
 What an assumed zero $\beta_1 = 0.99$ would do. The curves show the main term of a class divided by its share $\frac{x}{\varphi(q)}$: for $\chi_1(a) = -1$ (dashed) and for $\chi_1(a) = 1$ (solid). Without the zero both would be the dotted line. No zero of this kind is known.
@@ -29,7 +29,7 @@ The constant $\kappa$ and the constants in the error terms are absolute, and the
 
 ::: proof
 *The order of the choices.* First comes the constant $c$ of @def:anzr-exceptional. It decides which zeros are exceptional. Then $\kappa_0 \le \frac12$ is the constant in the exponent of @thm:anxf-prime-number-error. We put
-$$ \kappa = \min\Big( \frac c8 , \kappa_0 \Big) . $$ {#eq:ansg-kappa}
+$$ \kappa = \min\Big( \frac c8 , \frac{\kappa_0}{2} \Big) . $$ {#eq:ansg-kappa}
 At last $x$ and $q$ are given, and the height of the zeros is $T = e^{\sqrt L}$ with $L = \log x$. The constants in the error terms do not depend on $x$, $q$ and $a$. We may assume $L \ge 1$, since for $x < e$ all terms are bounded. Then $2 \le T \le x$.
 
 *Characters.* By @eq:anch-orthogonality-chi

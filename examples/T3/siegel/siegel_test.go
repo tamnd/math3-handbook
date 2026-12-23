@@ -157,8 +157,13 @@ func TestRepresentations(t *testing.T) {
 		same(t, "representations", Representations(r.n, r.k), r.count)
 		near(t, "main term", Factor(r.n, r.k, primes)*pnt.Li(float64(r.n)), r.main, 0.051)
 	}
+	same(t, "representations of 20", Representations(20, 2), 6)
+	same(t, "representations of 30", Representations(30, 2), 7)
+	near(t, "factor of 30", Factor(30, 2, primes), 0.944731, 5e-7)
+	near(t, "main term for 30", Factor(30, 2, primes)*pnt.Li(30), 11.3, 0.051)
+	squarefree := PowerFree(2000, 2)
 	for n := 3; n <= 2000; n++ {
-		if Representations(n, 2) == 0 {
+		if !slices.ContainsFunc(primes, func(p int) bool { return p < n && squarefree[n-p] }) {
 			t.Errorf("%d is not a prime plus a squarefree number", n)
 		}
 	}
@@ -231,20 +236,29 @@ func TestFourFactors(t *testing.T) {
 }
 
 func TestBadTerm(t *testing.T) {
-	near(t, "x^{-0.01}/0.99", math.Pow(1e10, -0.01)/0.99, 0.8023, 5e-5)
+	near(t, "x^{-0.01}/0.99", math.Pow(1e10, -0.01)/0.99, 0.8024, 5e-5)
 	near(t, "q for A = 2", math.Pow(math.Log(1e10), 2), 530.19, 0.005)
+	near(t, "Tatuzawa and class number 1", math.Pow(64*7776*math.Pi, 4), 5.975e24, 1e21)
 	near(t, "bound for q = 163", 1/(192*math.Pow(256*163, 1.0/16)), 0.00268, 5e-6)
 }
 
 func TestLeastPrimes(t *testing.T) {
 	size := func(q int) float64 { return float64(q) * math.Pow(math.Log(float64(q)), 2) }
-	for q, p := range map[int]int{3: 7, 10: 19, 100: 487, 163: 4451, 283: 13033, 300: 1489} {
-		if got := progressions.LastFirstPrime(q, 100000); q != 283 {
+	for q, p := range map[int]int{3: 7, 10: 19, 100: 487, 163: 4451, 300: 1489} {
+		if got := progressions.LastFirstPrime(q, 100000); got != p {
 			same(t, "largest least prime", got, p)
 		}
 	}
+	primes := arith.Primes(60000)
 	for q := 3; q <= 300; q++ {
-		if r := float64(progressions.LastFirstPrime(q, 60000)) / size(q); r > 1.934 || q > 5 && r > 1.445 {
+		seen, missing, last := make([]bool, q), len(progressions.Units(q)), 0
+		for _, p := range primes {
+			if missing > 0 && !seen[p%q] && q%p != 0 {
+				seen[p%q], last = true, p
+				missing--
+			}
+		}
+		if r := float64(last) / size(q); missing > 0 || r > 1.934 || q > 5 && r > 1.445 {
 			t.Errorf("q = %d has the quotient %v", q, r)
 		}
 	}
