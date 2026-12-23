@@ -294,7 +294,7 @@ level: graduate
 prereqs: [G4, G5]
 pages: 400
 msc: [57R, 58E]
-status: planned
+status: writing
 ```
 
 **Why read it.** How many smooth structures can a sphere carry? This volume gives you the tools that answer such questions: transversality, Morse functions, handles and cobordism. You will see the h-cobordism theorem prove the Poincaré conjecture in high dimensions, and Milnor's exotic 7-spheres.
