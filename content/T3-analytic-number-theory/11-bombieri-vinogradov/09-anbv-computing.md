@@ -16,7 +16,7 @@ The tables of this chapter need the errors of all classes for all moduli $q \le 
 **Output:** the three numbers for each $q \le Q$.
 :::
 
-The primes come from a sieve in blocks, and Step 2 needs no list of them. The work is $Q \, \pi(x)$ divisions, and the memory holds $\frac{Q(Q + 1)}{2}$ counters. For $Q = 3200$ these are 5 million. The program exchanges the two loops in Step 2. It stores the primes and treats one $q$ after the other, so it needs the counters of one modulus only. With the weights $\Lambda(n)$ for the prime powers in place of 1 for the primes, the same function gives the errors for $\psi$.
+The work is $Q \, \pi(x)$ divisions, and the memory holds $\frac{Q(Q + 1)}{2}$ counters. For $Q = 3200$ these are 5 million. The program exchanges the two loops in Step 2. It stores the primes and treats one $q$ after the other, so it needs the counters of one modulus only. With the weights $\Lambda(n)$ for the prime powers in place of 1 for the primes, the same function gives the errors for $\psi$.
 
 ```go file=examples/T3/average/errors.go region=table
 // Errors returns the rows of the moduli q = 0, ..., Q. The row 0 is empty.
@@ -44,7 +44,7 @@ func Errors(s Sequence, Q int) []Row {
 }
 ```
 
-The number $\sum_a e_a$ is a test of the program. By the first check of this chapter it is $\pi(x) - \operatorname{li}(x) - \omega(q)$ for $q \le x$.
+The number $\sum_a e_a$ is a test of the program. By the check in @sec:anbv-opening it is $\pi(x) - \operatorname{li}(x) - \omega(q)$ for $q \le x$.
 
 ::: figure fig:anbv-sum {fig=t3-anbv-sum width=0.85}
 The sum of the largest errors for $q \le Q$, divided by $\pi(x)$. Solid: $x = 10^6$. Dashed: $x = 10^5$. Dotted: $x = 10^4$. The horizontal line is the share $0.1$.
@@ -100,7 +100,7 @@ func ShiftedDivisors(x int) int {
 }
 ```
 
-The work is $O(x \log\log x)$. The variable `before` is defined outside the function that treats a block, so the first number of a block finds the value of the last number of the block before. For $x = 20$ the result is 31, as in @sec:anbv-titchmarsh.
+The work is $O(x \log\log x)$. The variable `before` keeps its value from one block to the next. For $x = 20$ the result is 31, as in @sec:anbv-titchmarsh.
 
 ::: check chk:anbv-computing
 1. How many divisions does @alg:anbv-error-table make for $x = 10^6$ and $Q = 1000$?

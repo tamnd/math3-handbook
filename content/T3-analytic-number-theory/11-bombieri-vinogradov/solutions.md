@@ -28,7 +28,7 @@ title: Solutions
 :::
 
 ::: answer chk:anbv-forms
-1. For $y = 2$ and $a = 2$, $q$ odd, there is one prime and the expected number is 0. The largest error for each $q$ is at least 1 then, and for $q \le Q$ this adds at least $Q$. But $Q \le \sqrt x$ is much smaller than the right side.
+1. For $y = 2$, odd $q$ and $a = 2$ there is one prime, and the expected number is 0. So the largest error for each odd $q$ is at least 1. In total this is only $O(Q) = O(\sqrt x)$.
 2. Here $r = 1$, and $d$ runs over $1, 2, 3, 4, 6$. The sum is $M(6) + M(3) + M(2) + M(1) + M(1) = -1 - 1 + 0 + 1 + 1 = 0$. The definition gives $\mu(1) + \mu(5) = 0$.
 :::
 
@@ -67,14 +67,14 @@ By @eq:anbv-under-grh the sum is $O(Q \sqrt x \log^2 x)$ with an absolute consta
 
 ::: solution exr:anbv-totient-sum
 Every $q \le Q$ is a product of powers of primes $p \le Q$, and $\frac1\varphi$ is multiplicative. So
-$$ \sum_{q \le Q} \frac{1}{\varphi(q)} \le \prod_{p \le Q} \Big( 1 + \sum_{j \ge 1} \frac{1}{p^{j - 1}(p - 1)} \Big) = \prod_{p \le Q} \Big( 1 + \frac{p}{(p - 1)^2} \Big) \le \exp\Big( \sum_{p \le Q} \frac{p}{(p - 1)^2} \Big) . $$
+$$ \sum_{q \le Q} \frac{1}{\varphi(q)} \le \prod_{p \le Q} \Big( 1 + \sum_{j \ge 1} \frac{1}{p^{j - 1}(p - 1)} \Big) \le \exp\Big( \sum_{p \le Q} \frac{p}{(p - 1)^2} \Big) . $$
 Since $\frac{p}{(p - 1)^2} = \frac1p + O(p^{-2})$, the exponent is $\log\log Q + O(1)$ by @thm:ands-mertens.
 :::
 
 ::: solution exr:anbv-zeta-product
-We have $p^2 - p + 1 = \frac{p^3 + 1}{p + 1} = \frac{(p^6 - 1)}{(p^3 - 1)(p + 1)}$. So
-$$ 1 + \frac{1}{p(p - 1)} = \frac{p^2 - p + 1}{p(p - 1)} = \frac{p^6 - 1}{p (p^3 - 1)(p^2 - 1)} = \frac{1 - p^{-6}}{(1 - p^{-2})(1 - p^{-3})} . $$
-The products over all $p$ of the three factors converge absolutely and are $\frac{1}{\zeta(6)}$, $\zeta(2)$ and $\zeta(3)$. The product over $p \le 7$ is $\frac32 \cdot \frac76 \cdot \frac{21}{20} \cdot \frac{43}{42} = 1.8812$. The product over all primes is $1.9436$.
+We have $p^2 - p + 1 = \frac{p^3 + 1}{p + 1} = \frac{p^6 - 1}{(p^3 - 1)(p + 1)}$. So
+$$ 1 + \frac{1}{p(p - 1)} = \frac{p^6 - 1}{p (p^3 - 1)(p^2 - 1)} = \frac{1 - p^{-6}}{(1 - p^{-2})(1 - p^{-3})} . $$
+The products over all $p$ of the three factors converge absolutely and are $\frac{1}{\zeta(6)}$, $\zeta(2)$ and $\zeta(3)$. The product over $p \le 7$ is $\frac32 \cdot \frac76 \cdot \frac{21}{20} \cdot \frac{43}{42} = 1.88125$.
 :::
 
 ::: solution exr:anbv-theta-cost
@@ -90,15 +90,13 @@ For $f(q) = \sum^*_{\chi} \max_y |\psi(y, \chi)|$ the theorem gives $F(t) \le C_
 
 ::: solution exr:anbv-sieve-weight
 1. Each prime $p \mid q$ divides $d$ only, $d'$ only, or both. So there are $3^{\omega(q)}$ pairs.
-2. We follow the proof of @cor:anbv-weighted. The sum with the square of the weight is
-$$ \sum_{q \le Q} \frac{\mu(q)^2 9^{\omega(q)}}{q} \le \prod_{p \le Q} \Big( 1 + \frac9p \Big) = O(L^9) , \qquad L = \log x . $$
-By Cauchy's inequality the sum is $O_A\big( (x L^{10})^{1/2} (x L^{-A_1})^{1/2} \big)$ if $Q \le \sqrt x \, L^{-A_1 - 5}$. We need $A_1 = 2A + 10$, and then $A_1 + 5 = 2A + 15$.
+2. We follow the proof of @cor:anbv-weighted with $L = \log x$. The sum with the square of the weight is $\sum \frac{\mu(q)^2 9^{\omega(q)}}{q} \le \prod_{p \le Q} \big( 1 + \frac9p \big) = O(L^9)$. By Cauchy's inequality the sum is $O_A\big( (x L^{10})^{1/2} (x L^{-A_1})^{1/2} \big)$ if $Q \le \sqrt x \, L^{-A_1 - 5}$. We need $A_1 = 2A + 10$, and then $A_1 + 5 = 2A + 15$.
 :::
 
 ::: solution exr:anbv-squarefree-shift
 From $\mu(m)^2 = \sum_{d^2 \mid m} \mu(d)$ the number is $\sum_{d < \sqrt x} \mu(d) \, \pi(x; d^2, 1)$. The moduli are squares. Let $L = \log x$, $B = A + 5$ and $D = x^{1/4} L^{-B/2}$. For $d \le D$ the moduli $d^2 \le \sqrt x \, L^{-B}$ are different numbers, so @cor:anbv-pi-form bounds the sum of their errors by $O_A(x L^{-A})$. For $d > D$ we use $\pi(x; d^2, 1) \le \frac{x}{d^2}$, and these $d$ give $O\big( \frac xD \big) = O(x^{3/4} L^{B/2})$. The main terms are $\operatorname{li}(x) \sum_{d \le D} \frac{\mu(d)}{\varphi(d^2)}$ with $\varphi(d^2) = d \, \varphi(d)$. The tail of this series is $O(D^{-1/2})$, and the complete sum is $\prod_p \big( 1 - \frac{1}{p(p - 1)} \big) = 0.373956$.
 
-For $x = 10^6$ the number is 29397, and the main term is 29402.8. In Section 8.8 the same result came from the theorem of Siegel and Walfisz, since the series converges fast.
+For $x = 10^6$ the number is 29397, and the main term is 29402.8.
 :::
 
 ::: solution exr:anbv-omega-shift
@@ -114,15 +112,11 @@ Let $L = \log x$. We use @thm:anbv-bombieri-vinogradov with $2A$ in place of $A$
 :::
 
 ::: solution exr:anbv-fixed-class
-No step gets easier. The class enters only in @eq:anbv-class-formula, by the factors $\overline{\chi(a)}$. The next line replaces them by their absolute value 1, and from there on the bound is the same for every $a$. For a single class one would have to use the cancellation between the characters, that is, the factors $\overline{\chi(1)} = 1$ and the arguments of the numbers $\psi(y, \chi)$. This proof throws them away. The methods that go beyond $\sqrt x$ for a fixed $a$ keep them.
+No step gets easier. The class enters only in @eq:anbv-class-formula, by the factors $\overline{\chi(a)}$. The next line replaces them by their absolute value 1, and from there on the bound is the same for every $a$. For a single class one would have to use the cancellation between the numbers $\psi(y, \chi)$. This proof throws it away.
 :::
 
 ::: solution exr:anbv-least-prime
-Let $Q_1$ be large, $x = Q_1^2 (\log Q_1)^{19}$ and $L = \log x$. Then $L \le 3 \log Q_1$, and
-$$ \Big( \frac{\sqrt x}{L^9} \Big)^2 \ge \frac{Q_1^2 (\log Q_1)^{19}}{3^{18} (\log Q_1)^{18}} \ge 4 Q_1^2 . $$
-So $2Q_1 \le \sqrt x \, L^{-9}$, and @exr:anbv-almost-all with $A = 2$ applies to the $q \le 2Q_1$. With at most $O(Q_1 L^{-2})$ exceptions we have for all $a$ prime to $q$
-$$ \theta(x; q, a) \ge \frac{x}{\varphi(q)} \Big( 1 - \frac{1}{L^2} \Big) - O(\sqrt x) . $$
-The last term is smaller than half of the first, because $\frac{x}{\varphi(q)} \ge \sqrt x \, L^9$. So the class $a$ contains a prime $p \le x$. For $q > Q_1$ this is at most $q^2 (\log q)^{19}$.
+Let $Q_1$ be large, $x = Q_1^2 (\log Q_1)^{19}$ and $L = \log x$. Then $L \le 3 \log Q_1$, and $\frac{x}{L^{18}} \ge 3^{-18} Q_1^2 \log Q_1 \ge 4 Q_1^2$. So $2Q_1 \le \sqrt x \, L^{-9}$, and @exr:anbv-almost-all with $A = 2$ applies to the $q \le 2Q_1$. With at most $O(Q_1 L^{-2})$ exceptions we have $\theta(x; q, a) \ge \frac{x}{\varphi(q)} \big( 1 - \frac{1}{L^2} \big) - O(\sqrt x)$ for all $a$ prime to $q$. The last term is smaller than half of the first, because $\frac{x}{\varphi(q)} \ge \sqrt x \, L^9$. So the class $a$ contains a prime $p \le x$. For $q > Q_1$ this is at most $q^2 (\log q)^{19}$.
 
 Now take $Q_1 = 2^{-j} Q$ with $j \ge 1$ and $Q_1 > \sqrt Q$. There $L \ge \log Q$, and the exceptions add up to $O\big( \frac{Q}{\log^2 Q} \big)$. The $q \le 2 \sqrt Q$ can all be exceptions.
 :::
@@ -150,9 +144,9 @@ The primes $p \le L$ give at most $\log L + O(1)$ in the last sum. There are at 
 ::: solution exr:anbv-bdh-asymptotic
 Let $L = \log x$.
 
-1. The square is $\psi(x; q, a)^2 - \frac{2x}{\varphi(q)} \psi(x; q, a) + \frac{x^2}{\varphi(q)^2}$. The sum of $\psi(x; q, a)$ over the classes is $\psi(x) + O(L^2) = x + O\big( \frac xL \big)$. So the last two terms give $-\frac{x^2}{\varphi(q)} \big( 1 + O\big( \frac1L \big) \big)$. By @lem:anbv-phi-sum their sum over $q \le x$ is $-Cx^2 L + O(x^2)$. The first term is the sum over pairs with $m \equiv n$.
+1. The square is $\psi(x; q, a)^2 - \frac{2x}{\varphi(q)} \psi(x; q, a) + \frac{x^2}{\varphi(q)^2}$. By @lem:anbv-small-conductors $\psi(x) = x + O\big( \frac xL \big)$. The sum of $\psi(x; q, a)$ over the classes is $\psi(x) + O(L^2)$. So the last two terms give $-\frac{x^2}{\varphi(q)} \big( 1 + O\big( \frac1L \big) \big)$. By @lem:anbv-phi-sum their sum over $q \le x$ is $-Cx^2 L + O(x^2)$. The first term is the sum over pairs with $m \equiv n$.
 
-2. For $m = n = p^j$ there are $x - \frac xp + O(1)$ numbers $q \le x$ that are prime to $p$. By @thm:cheb-bounds and @thm:ands-mertens $\sum_{n \le x} \Lambda(n)^2 = xL + O(x)$. The part with $\frac xp$ is at most $x \sum_{p^j \le x} \frac{\log^2 p}{p} = O(xL^2)$.
+2. For $m = n = p^j$ there are $x - \frac xp + O(1)$ numbers $q \le x$ that are prime to $p$. From $\psi(x) = x + O\big( \frac xL \big)$ and partial summation we get $\sum_{n \le x} \Lambda(n)^2 = xL + O(x)$. By @thm:ands-mertens the part with $\frac xp$ is at most $x \sum_{p^j \le x} \frac{\log^2 p}{p} = O(xL^2)$.
 
 3. For $m < n$ the $q$ are the divisors of $n - m$, and $q \le x$ holds for all of them. If $\gcd(q, mn) > 1$, a prime divides $q$, $m$ and $n$, so $m$ and $n$ are powers of the same prime $p \le \sqrt x$. There are $O(\sqrt x \, L^2)$ such pairs, and each has the weight $O(L^2 x^{1/8})$. Without them we have $\tau(n - m)$, and with them the change is $O(x)$.
 
@@ -176,7 +170,7 @@ The terms $Cx^2 L$ of step 1 and step 4 cancel, and $x^2 L$ of step 2 remains.
 2. Let $\sigma = 1 + \frac{1}{\log x}$. For $\operatorname{Re} s = \sigma$ we have $L(s, \chi) G(s, \chi) = \sum_n c(n) \chi(n) n^{-s}$ with $c(n) = \sum_{d \mid n, \, d \le z} \mu(d)$. So $c(1) = 1$, $c(n) = 0$ for $1 < n \le z$, and $|c(n)| \le \tau(n)$. We cut $n > z$ into blocks $N < n \le 2N$ with $N = 2^i z$. By @thm:anls-multiplicative and @eq:anbv-three-bounds the mean square of one block is at most
 $$ (N + R^2) \sum_{N < n \le 2N} \frac{\tau(n)^2}{n^{2\sigma}} = O\Big( \Big( 1 + \frac{R^2}{N} \Big) (1 + \log N)^3 N^{-2/\log x} \Big) . $$
 The triangle inequality for the square roots gives $\big( 1 + \frac{R}{\sqrt z} \big) \sum_i (1 + \log N)^{3/2} N^{-1/\log x}$. With $N = 2^i z$ the last sum is $O(\log^{5/2} x)$. We square it.
-3. This is a reading task. Use the three parts of the identity as a guide: the first one is small to the right of 1 by part 2. The other two have no $L$ in a denominator, so the line can move into the critical strip, and no zeros matter. There one needs mean values of $L$, $L'$ and $G$.
+3. This is a reading task. The first part is small to the right of 1 by part 2. The other two have no $L$ in a denominator, so the line can move into the critical strip, and no zeros matter. There one needs mean values of $L$, $L'$ and $G$.
 :::
 
 ::: solution exr:anbv-compute

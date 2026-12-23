@@ -40,14 +40,10 @@ $$ V \le 2C \sum_{r \le Q} \frac{1 + \log(Q/r)}{\varphi(r)} {\sum_{\chi \bmod r}
 
 *Step 4: large conductors.* Take a block $R < r \le 2R$ with $R = 2^i R_1 < Q$. Again $\frac{1}{\varphi(r)} \le \frac1R \cdot \frac{r}{\varphi(r)}$. The large sieve for characters (@thm:anls-multiplicative) with $a_n = \Lambda(n)$ and $\sum_{n \le x} \Lambda(n)^2 \le 4xL$ gives
 $$ \sum_{R < r \le 2R} \frac{1}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, |\psi(x, \chi)|^2 \le \frac1R (x + 4R^2) \cdot 4xL = 4xL \Big( \frac xR + 4R \Big) . $$
-The block has the factor $1 + \log \frac QR$ in @eq:anbv-square-collected. The terms with $\frac xR$ add up to at most $(1 + L) \cdot 4xL \cdot \frac{2x}{R_1} = O(x^2 L^{-A})$. For the terms with $R$ we number the blocks from the last one, so $R \le 2^{-j} Q$ and $\frac QR \le 2^{j + 1}$ for $j = 0, 1, \dots$ Then
-$$ \sum_R R \Big( 1 + \log \frac QR \Big) \le Q \sum_{j \ge 0} \frac{j + 2}{2^j} = 6Q . $$
-These terms cost $O(QxL)$.
+The block has the factor $1 + \log \frac QR$ in @eq:anbv-square-collected. The terms with $\frac xR$ add up to at most $(1 + L) \cdot 4xL \cdot \frac{2x}{R_1} = O(x^2 L^{-A})$. For the terms with $R$ we number the blocks from the last one, so $R \le 2^{-j} Q$ and $\frac QR \le 2^{j + 1}$ for $j = 0, 1, \dots$ Then the sum of $R \big( 1 + \log \frac QR \big)$ is at most $Q \sum_{j \ge 0} \frac{j + 2}{2^j} = 6Q$. These terms cost $O(QxL)$.
 
 *The last claim.* For $Q \ge x L^{-A}$ we have $QxL \ge x^2 L^{1 - A} \ge x^2 L^{-A}$. So the second term is $O_A(QxL)$.
 :::
-
-In Step 4 a term with $Q^2$ from the large sieve is divided by $R$, and only $Qx \log x$ is left. No logarithm is lost: the weight $1 + \log \frac QR$ is large only for small $R$.
 
 ::: figure fig:anbv-bdh {fig=t3-anbv-bdh width=0.85}
 The sum of the squares for $\psi$, for all $Q \le 1000$, both axes logarithmic. Solid: $x = 10^6$. Dashed: $x = 10^5$. Dotted: $x = 10^4$. The thin straight lines are $Q x \log x$ for the same $x$.
@@ -59,9 +55,7 @@ The sum of the squares for $\psi$, for all $Q \le 1000$, both axes logarithmic. 
 
 For $Q > \sqrt x$ the last section says nothing, and here $Q$ may be almost as large as $x$. The reason is the number of classes. Up to $Q$ there are $\sum_{q \le Q} \varphi(q) \approx 0.304 \, Q^2$ classes. The theorem says that the mean square for one class is at most a constant times $\frac{x \log x}{Q}$, which is the size of random errors. So for almost all pairs of $q$ and $a$ the error is small.
 
-Can we go back to the worst class? The largest square is at most the sum of all squares, and with Cauchy's inequality over $q \le Q$ we get
-$$ \sum_{q \le Q} \ \max_a |E(x; q, a)| \le \Big( Q \sum_{q \le Q} \sum_a |E(x; q, a)|^2 \Big)^{1/2} . $$
-Suppose that the double sum is $O(Qx \log x)$ for every $Q$, as the table suggests. Then the right side is $O(Q \sqrt{x \log x})$, and this is smaller than $x$ only for $Q < \sqrt x$. We meet the same barrier. A bad class for each $q$ would not disturb the mean square, because it is one class among $\varphi(q)$. So the two theorems answer different questions. For one fixed class, such as $a = 1$, the mean square says nothing.
+Can we go back to the worst class? The largest square is at most the sum of all squares. Suppose that the sum in @eq:anbv-bdh is $O(Qx \log x)$ for every $Q$, as the table suggests. By Cauchy's inequality the largest errors for $q \le Q$ then add up to $O(Q \sqrt{x \log x})$, and this is smaller than $x$ only for $Q < \sqrt x$. We meet the same barrier. And for one fixed class, such as $a = 1$, the mean square says nothing.
 
 ::: check chk:anbv-mean-square
 1. For $q = 5$ and $x = 100$ compute the sum of the squares of the errors of $\pi(100; 5, a)$ from the table in @sec:anbv-opening.

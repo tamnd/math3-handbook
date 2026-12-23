@@ -15,7 +15,7 @@ Let $x = 10^6$. The next table adds $\frac{r}{\varphi(r)} |\psi(x, \chi)|$ over 
 | 100 | 2389.24 | 2752864 | 1152 |
 | 1000 | 239744.60 | 430173017 | 1794 |
 
-The mean stays near $\sqrt x = 1000$ and grows slowly. The trivial bound for each sum is about $10^6$. If this went on for all $Q$, the sum would be about $\sqrt x \, Q^2$. The theorem contains this term, and two more that come from the method.
+The mean stays near $\sqrt x = 1000$ and grows slowly, and the trivial bound for each $|\psi(x, \chi)|$ is about $10^6$. So we expect about $\sqrt x \, Q^2$ for the sum. The theorem contains this term, and two more that come from the method.
 
 ::: theorem thm:anbv-vaughan-mean (Mean value of the sums over primes)
 There is an absolute constant such that for all real $x \ge 2$ and all integers $Q \ge 1$
@@ -35,9 +35,7 @@ The proof has the pattern of @thm:anex-vinogradov. There we had one additive cha
 Let $S(x, Q)$ be the left side and $L = \log 4x$, so that $L = O(\log x)$. All constants below are absolute. We use three bounds from the proof of @thm:anex-vinogradov. They hold for $1 \le t \le 2x$:
 $$ \sum_{n \le t} \Lambda(n) \le 4t , \qquad \sum_{n \le t} \Lambda(n)^2 \le 4tL , \qquad \sum_{k \le t} \tau(k)^2 \le t (1 + \log t)^3 \le 8 t L^3 . $$ {#eq:anbv-three-bounds}
 
-*Step 1: large $Q$.* Let $Q > \sqrt x$. In @thm:anls-bilinear we take $M = 1$, $a_1 = 1$, $N = \lfloor x \rfloor$ and $b_n = \Lambda(n)$. Then $A = 1$ and $B^2 \le 4xL$, so
-$$ S(x, Q) = O\big( \sqrt{1 + Q^2} \, \sqrt{x + Q^2} \, \sqrt{xL} \, L \big) = O\big( x^{1/2} Q^2 L^{3/2} \big) . $$
-From now on let $Q \le \sqrt x$. The term with $r = 1$ is $\max_{y \le x} \psi(y) \le 4x$, and we take $1 < r \le Q$.
+*Step 1: large $Q$.* Let $Q > \sqrt x$. In @thm:anls-bilinear we take $M = 1$, $a_1 = 1$, $N = \lfloor x \rfloor$ and $b_n = \Lambda(n)$. Then $A = 1$ and $B^2 \le 4xL$, so $S(x, Q) = O\big( \sqrt{1 + Q^2} \, \sqrt{x + Q^2} \, \sqrt{xL} \, L \big) = O\big( x^{1/2} Q^2 L^{3/2} \big)$. From now on let $Q \le \sqrt x$. The term with $r = 1$ is $\max_{y \le x} \psi(y) \le 4x$, and we take $1 < r \le Q$.
 
 *Step 2: four sums.* Let $U$ be an integer with $1 \le U \le \sqrt x$. We choose it in Step 7. @thm:anex-vaughan with $V = U$, multiplied by $\chi(n)$ and summed over $n \le y$, gives $\psi(y, \chi) = T_1 + T_2 - T_3 + T_4$ with
 $$ \begin{aligned} T_1 &= \sum_{n \le \min(U, y)} \Lambda(n) \chi(n) , & T_2 &= \sum_{d \le U} \mu(d) \chi(d) \sum_{m \le y/d} \chi(m) \log m , \\ T_3 &= \sum_{k \le U^2} c_k \, \chi(k) \sum_{h \le y/k} \chi(h) , & T_4 &= \sum_{\substack{mk \le y \\ m > U, \, k > U}} \Lambda(m) b_k \, \chi(mk) . \end{aligned} $$ {#eq:anbv-four-sums}
@@ -49,16 +47,12 @@ A primitive character modulo $r$ has the weight $\frac{r}{\varphi(r)}$, and ther
 
 *Step 4: the first sum with a logarithm.* For primitive $\chi$ modulo $r > 1$ the sum of $\chi(m)$ over $m \le t$ is at most $\sqrt r \log r$ (@thm:anch-polya-vinogradov). Partial summation with the increasing factor $\log m$ costs a factor $2 \log x$ at most, so $|T_2| \le 2 U \sqrt r \, \log r \, \log x$. All these terms together are at most $2 U Q^{5/2} L^2$.
 
-*Step 5: the sum with $c_k$.* For the $k \le U$ we use the same bound of Pólya and Vinogradov. These $k$ give at most $U L \sqrt r \log r$ for each $\chi$, and $U Q^{5/2} L^2$ in total. If we did this for all $k \le U^2$, we would lose. So we cut $U < k \le U^2$ into blocks $K < k \le 2K$ with $K = 2^i U < U^2$. A block is a bilinear sum with $k \le 2K$, $h \le \frac xK$ and $kh \le y$. Its coefficients $c_k$ and 1 have the square sums
-$$ A^2 \le 2K L^2 , \qquad B^2 \le \frac xK . $$
-By @thm:anls-bilinear the block costs, summed over all characters and with the maximum over $y$ inside,
+*Step 5: the sum with $c_k$.* For the $k \le U$ we use the same bound of Pólya and Vinogradov. These $k$ give at most $U L \sqrt r \log r$ for each $\chi$, and $U Q^{5/2} L^2$ in total. If we did this for all $k \le U^2$, we would lose. So we cut $U < k \le U^2$ into blocks $K < k \le 2K$ with $K = 2^i U < U^2$. A block is a bilinear sum with $k \le 2K$, $h \le \frac xK$ and $kh \le y$. Its coefficients $c_k$ and 1 have the square sums $A^2 \le 2K L^2$ and $B^2 \le \frac xK$. By @thm:anls-bilinear the block costs, over all characters,
 $$ O\Big( \sqrt{K + Q^2} \, \sqrt{\frac xK + Q^2} \, \sqrt x \, L \cdot L \Big) = O\Big( \sqrt x \, L^2 \Big( \sqrt x + Q \sqrt K + Q \sqrt{\frac xK} + Q^2 \Big) \Big) . $$
 Here we used $\sqrt{u + v} \le \sqrt u + \sqrt v$. There are $O(L)$ blocks. The powers $\sqrt K$ and $\frac{1}{\sqrt K}$ form geometric series, and their sums are $O(U)$ and $O(U^{-1/2})$. So $T_3$ costs in total
 $$ O\big( U Q^{5/2} L^2 + x L^3 + x^{1/2} Q U L^2 + x Q U^{-1/2} L^2 + x^{1/2} Q^2 L^3 \big) . $$
 
-*Step 6: the sum with two unknown factors.* In $T_4$ we have $U < m < \frac xU$. We cut into blocks $M < m \le 2M$ with $M = 2^i U < \frac xU$. In a block $k \le \frac xM$. By @eq:anbv-three-bounds
-$$ A^2 \le \sum_{m \le 2M} \Lambda(m)^2 = O(ML) , \qquad B^2 \le \sum_{k \le x/M} \tau(k)^2 = O\Big( \frac xM L^3 \Big) . $$
-So $AB = O(\sqrt x \, L^2)$, and by @thm:anls-bilinear a block costs $O\big( \sqrt x \, L^3 \big( \sqrt x + Q \sqrt M + Q \sqrt{x/M} + Q^2 \big) \big)$. Now $\sqrt M$ and $\sqrt{x/M}$ are both at most $\sqrt{x/U}$, and again they form geometric series. In total $T_4$ costs
+*Step 6: the sum with two unknown factors.* In $T_4$ we have $U < m < \frac xU$. We cut into blocks $M < m \le 2M$ with $M = 2^i U < \frac xU$. In a block $k \le \frac xM$. By @eq:anbv-three-bounds $A^2 \le \sum_{m \le 2M} \Lambda(m)^2 = O(ML)$ and $B^2 \le \sum_{k \le x/M} \tau(k)^2 = O\big( \frac xM L^3 \big)$. So $AB = O(\sqrt x \, L^2)$, and by @thm:anls-bilinear a block costs $O\big( \sqrt x \, L^3 \big( \sqrt x + Q \sqrt M + Q \sqrt{x/M} + Q^2 \big) \big)$. Now $\sqrt M$ and $\sqrt{x/M}$ are both at most $\sqrt{x/U}$, and again they form geometric series. In total $T_4$ costs
 $$ O\big( x L^4 + x Q U^{-1/2} L^3 + x^{1/2} Q^2 L^4 \big) . $$
 The exponent 4 has its origin here: one factor $L^2$ from $AB$, one $L$ from the maximum in the large sieve, and one $L$ from the number of blocks.
 
@@ -72,19 +66,20 @@ For $x^{1/3} < Q \le x^{1/2}$ let $U = \lfloor x^{2/3} Q^{-1} \rfloor$. Now $x^{
 In both cases every term is one of the three terms of the theorem.
 :::
 
-The term $x^{5/6} Q$ is the balance of two costs. A longer $U$ makes the bilinear sum $T_4$ cheaper, but $T_3$ dearer: $x^{1/2} Q U = x Q U^{-1/2}$ for $U = x^{1/3}$.
+The term $x^{5/6} Q$ is the balance of two costs. A larger $U$ makes $T_4$ cheaper, but $T_3$ dearer: $x^{1/2} Q U = x Q U^{-1/2}$ for $U = x^{1/3}$.
 
 ## The four parts in numbers
 
-How large are the four parts for real numbers? For $x = 10^6$ and $U = V = 100$ the table shows $\sum \frac{r}{\varphi(r)} \sum^* |T_j(x)|$ over $1 < r \le Q$.
+For $x = 10^6$ the table shows $\sum \frac{r}{\varphi(r)} \sum^* |T_j(x)|$ over $1 < r \le Q$. We took $U = V = 100$, but $U = V = 10$ for $Q = 1000$, as in Step 7.
 
 | $Q$ | $T_1$ | $T_2$ | $T_3$ | $T_4$ | Sum with $\lvert \psi(x, \chi) \rvert$ |
 | --- | --- | --- | --- | --- | --- |
 | 10 | 117 | 849 | 1452 | 9914 | 10078 |
 | 30 | 1715 | 12794 | 31551 | 177022 | 170347 |
 | 100 | 28810 | 251798 | 690145 | 2750469 | 2752864 |
+| 1000 | 628757 | 31590015 | 11065309 | 430670814 | 430173017 |
 
-Almost everything is in $T_4$, the sum with two unknown factors. It is as large as the whole sum. So the identity does not make the sum smaller. It gives the sum a form for which we have an inequality.
+Almost everything is in $T_4$, the sum with two unknown factors. So the identity does not make the sum smaller. It gives the sum a form for which we have an inequality.
 
 ::: pitfall pit:anbv-max-inside
 The maximum over $y$ stands inside the sum over the characters, and each $\chi$ has its own worst $y$. A bound for each fixed $y$ would not be enough. In the proof the maximum costs one logarithm, which is already in @thm:anls-bilinear.

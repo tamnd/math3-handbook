@@ -6,9 +6,7 @@ How many divisors has $p - 1$ on average? This was Titchmarsh's question in 1930
 
 ## A small case and a table
 
-For $x = 20$ the primes are $2, 3, 5, 7, 11, 13, 17, 19$, and
-$$ \sum_{p \le 20} \tau(p - 1) = \tau(1) + \tau(2) + \tau(4) + \tau(6) + \tau(10) + \tau(12) + \tau(16) + \tau(18) = 1 + 2 + 3 + 4 + 4 + 6 + 5 + 6 = 31 . $$
-There are 8 primes and $\log 20$ is 3.0. The mean of $\tau(n)$ for $n \le 20$ is 3.3, and for the numbers $p - 1$ it is 3.9.
+For $x = 20$ the numbers $p - 1$ are $1, 2, 4, 6, 10, 12, 16, 18$. They have $1 + 2 + 3 + 4 + 4 + 6 + 5 + 6 = 31$ divisors. The mean of $\tau(n)$ for $n \le 20$ is 3.3, and for the numbers $p - 1$ it is 3.9.
 
 | $x$ | $\sum_{p \le x} \tau(p - 1)$ | Divided by $x$ |
 | --- | --- | --- |
@@ -27,7 +25,7 @@ To find this sum is the [[titchmarsh-divisor-problem|**Titchmarsh divisor proble
 
 ## The hyperbola
 
-The sum counts the pairs $(d, m)$ of positive integers for which $dm + 1$ is a prime $p \le x$. They lie under the hyperbola $dm = x - 1$ in @fig:anbv-hyperbola. The figure is symmetric, so we count the pairs with $d < m$ twice and the pairs with $d = m$ once. Then $d < \sqrt x$, and this is nearly the range of the Bombieri-Vinogradov theorem.
+The sum counts the pairs $(d, m)$ of positive integers for which $dm + 1$ is a prime $p \le x$. They lie under the hyperbola $dm = x - 1$ in @fig:anbv-hyperbola. The figure is symmetric, so we count the pairs with $d < m$ twice. For them $d < \sqrt x$, and this is nearly the range of the Bombieri-Vinogradov theorem.
 
 ::: figure fig:anbv-hyperbola {fig=t3-anbv-hyperbola width=0.75}
 The pairs $(d, m)$ with $dm = p - 1$ for the primes $p \le 200$, both coordinates up to 60. The line $d = m$ is dashed. The shaded strip is a part with $d$ near $\sqrt x$, where the Bombieri-Vinogradov theorem does not reach.
@@ -39,9 +37,7 @@ Let $L = \log x$. For bounded $x$ there is nothing to prove, so $x$ may be as la
 *Step 1: symmetry.* For a prime $p \le x$ the divisors of $p - 1$ are the $d$ with $d^2 < p - 1$, the numbers $\frac{p - 1}{d}$ for these $d$, and $\sqrt{p - 1}$ if $p - 1$ is a square. The condition $d^2 < p - 1$ means $p > d^2 + 1$. So
 $$ \sum_{p \le x} \tau(p - 1) = 2 \sum_{d < \sqrt x} \big( \pi(x; d, 1) - \pi(\min(x, d^2 + 1); d, 1) \big) + O(\sqrt x) . $$ {#eq:anbv-symmetry}
 
-*Step 2: the corner.* We bound the sum of $\pi(d^2 + 1; d, 1)$. For $d \le x^{1/4}$ there are at most $d$ integers $1 + jd \le d^2 + 1$ with $j \ge 1$, and these $d$ give at most $\sqrt x$. For $x^{1/4} < d < \sqrt x$ we use @thm:anls-brun-titchmarsh for the interval $(0, d^2 + 1]$. Since $\log \frac{d^2 + 1}{d} \ge \frac L4$, the count is $O\big( \frac{d^2}{\varphi(d) L} \big)$. The sum over $d$ is at most
-$$ O\Big( \frac{\sqrt x}{L} \Big) \sum_{d < \sqrt x} \frac{d}{\varphi(d)} = O\Big( \frac xL \Big) $$
-by the first part of @lem:anbv-phi-sum. So the corner does not matter, and we need $2 \sum_{d < \sqrt x} \pi(x; d, 1)$.
+*Step 2: the corner.* We bound the sum of $\pi(d^2 + 1; d, 1)$. For $d \le x^{1/4}$ there are at most $d$ integers $1 + jd \le d^2 + 1$ with $j \ge 1$, and these $d$ give at most $\sqrt x$. For $x^{1/4} < d < \sqrt x$ we use @thm:anls-brun-titchmarsh for the interval $(0, d^2 + 1]$. Since $\log \frac{d^2 + 1}{d} \ge \frac L4$, the count is $O\big( \frac{d^2}{\varphi(d) L} \big)$. Since $\frac{d^2}{\varphi(d)} \le \sqrt x \, \frac{d}{\varphi(d)}$, the sum over $d$ is $O\big( \frac xL \big)$ by the first part of @lem:anbv-phi-sum. So the corner does not matter, and we need $2 \sum_{d < \sqrt x} \pi(x; d, 1)$.
 
 *Step 3: the moduli in reach.* Let $D_0 = \sqrt x \, L^{-6}$. By @cor:anbv-pi-form with $A = 1$ and the class $a = 1$
 $$ \sum_{d \le D_0} \pi(x; d, 1) = \operatorname{li}(x) \sum_{d \le D_0} \frac{1}{\varphi(d)} + O\Big( \frac xL \Big) = \operatorname{li}(x) \big( C \log D_0 + O(1) \big) + O\Big( \frac xL \Big) . $$
@@ -52,7 +48,7 @@ $$ \sum_{D_0 < d < \sqrt x} \frac{1}{\varphi(d)} = C \log \frac{\sqrt x}{D_0} + 
 So the gap contributes $O\big( \frac{x \log L}{L} \big)$. We add the parts and multiply by 2.
 :::
 
-The proof used three facts about $\pi(x; d, 1)$, one for each range of $d$. In the gap an upper bound of the right size is enough, because the gap is short on the scale of $\log d$.
+In the gap an upper bound of the right size is enough, because the gap is short on the scale of $\log d$.
 
 ::: figure fig:anbv-titchmarsh {fig=t3-anbv-titchmarsh width=0.85}
 Solid: $\frac1x \sum_{p \le x} \tau(p - 1)$ for $x$ from $10^2$ to $10^6$, on a logarithmic axis. Dashed: the limit $1.9436$.

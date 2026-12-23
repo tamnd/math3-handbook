@@ -17,8 +17,7 @@ Let $L = \log x$, $R_1 = L^{A + 5}$ and $1 \le Q \le \sqrt x \, L^{-B}$. The lef
 
 *Step 1: the cost of the reduction.* It is $2 Q L^2 \le 2 \sqrt x \, L^2 = O_A(x L^{-A})$.
 
-*Step 2: small conductors.* These are the $r \le R_1$, with the principal part $r = 1$. There are at most $\varphi(r)$ primitive characters modulo $r$, and each has the weight $\frac{C(1 + L)}{\varphi(r)}$. By @lem:anbv-small-conductors with $D = A + 5$ the contribution is at most
-$$ R_1 \cdot C(1 + L) \cdot O_A\big( x e^{-\frac\kappa2 \sqrt L} \big) = O_A\big( x L^{A + 6} e^{-\frac\kappa2 \sqrt L} \big) = O_A(x L^{-A}) . $$
+*Step 2: small conductors.* These are the $r \le R_1$, with the principal part $r = 1$. There are at most $\varphi(r)$ primitive characters modulo $r$, and each has the weight $\frac{C(1 + L)}{\varphi(r)}$. By @lem:anbv-small-conductors with $D = A + 5$ the contribution is at most $R_1 \cdot C(1 + L) \cdot O_A\big( x e^{-\frac\kappa2 \sqrt L} \big) = O_A\big( x L^{A + 6} e^{-\frac\kappa2 \sqrt L} \big) = O_A(x L^{-A})$.
 
 *Step 3: large conductors.* The rest is $R_1 < r \le Q$. We cut it into blocks $R < r \le 2R$ with $R = 2^i R_1 < Q$. In a block $\frac{1}{\varphi(r)} \le \frac1R \cdot \frac{r}{\varphi(r)}$. So the block contributes at most
 $$ \frac{C(1 + L)}{R} \sum_{r \le 2R} \frac{r}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y \le x} |\psi(y, \chi)| = O\Big( L^5 \Big( \frac xR + x^{5/6} + x^{1/2} R \Big) \Big) $$

@@ -45,7 +45,7 @@ The right side of @eq:anbv-class-bound does not contain $a$ any more. So a maxim
 
 Now we add over $q \le Q$. A primitive character $\chi$ modulo $r$ induces exactly one character modulo each multiple $q$ of $r$, and each character modulo $q$ comes from exactly one primitive character (@thm:anch-primitive). So $\chi$ occurs once for each $q \le Q$ with $r \mid q$, and there it has the factor $\frac{1}{\varphi(q)}$. For $1 \le Q \le x$ and $x \ge 2$ we have $\omega(q) \log y \le \frac{\log^2 x}{\log 2} \le 2 \log^2 x$, and we get
 $$ \sum_{q \le Q} E^*(x, q) \le \max_{y \le x} |\psi(y) - y| \sum_{q \le Q} \frac{1}{\varphi(q)} + \sum_{1 < r \le Q} \Big( \sum_{\substack{q \le Q \\ r \mid q}} \frac{1}{\varphi(q)} \Big) {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y \le x} |\psi(y, \chi)| + 2 Q \log^2 x . $$ {#eq:anbv-collected}
-The first term is the principal part, where $r = 1$. The prime number theorem controls it. All other terms have $r > 1$ and no main term.
+The first term is the principal part, where $r = 1$.
 
 How large is the sum over the multiples of $r$? For $r = 1$ and $Q = 10, 100, 1000$ it is 4.583, 8.908 and 13.367. It grows by 4.4 or 4.5 when $Q$ grows by the factor 10, so it looks like $c \log Q$ with $c$ about 1.94.
 
@@ -69,11 +69,11 @@ The inner sum is at most $1 + \log K$, and this proves the bound. It is also $\l
 *Part 3.* Write $q = rk$ with $k \le \frac Qr$. In $\varphi(rk) = rk \prod_{p \mid rk} (1 - \frac1p)$ each prime that divides $rk$ divides $r$ or $k$, so $\varphi(rk) \ge \varphi(r) \varphi(k)$. The rest is the bound of part 2 with $K = \frac Qr$.
 :::
 
-So a primitive character modulo $r$ counts with the weight $\frac{1}{\varphi(r)}$ up to a logarithm. There are at most $\varphi(r)$ of them. If each $\max_y |\psi(y, \chi)|$ had the size $\sqrt x$, then @eq:anbv-collected would give $Q \sqrt x$ up to logarithms, as in @eq:anbv-under-grh.
+So a primitive character modulo $r$ counts with the weight $\frac{1}{\varphi(r)}$ up to a logarithm, and there are at most $\varphi(r)$ of them.
 
 ## Small conductors
 
-For $r \le (\log x)^D$ the theorem of Siegel and Walfisz controls every character. We need it for all $y \le x$. For small $y$ the condition $r \le (\log y)^D$ can fail, but then the trivial bound is enough.
+For $r \le (\log x)^D$ we use the theorem of Siegel and Walfisz, and we need it for all $y \le x$. For small $y$ the condition $r \le (\log y)^D$ can fail, but then the trivial bound is enough.
 
 ::: lemma lem:anbv-small-conductors (Small conductors)
 Let $D > 0$, and let $\kappa$ be the constant of @eq:ansg-kappa. For $x \ge 3$, $1 < r \le (\log x)^D$ and every primitive character $\chi$ modulo $r$
@@ -91,7 +91,7 @@ $$ \psi(y, \chi) = \sum_{\substack{a \bmod r \\ \gcd(a, r) = 1}} \chi(a) \Big( \
 Here $y \le x$, and $\sqrt{\log y} \ge \sqrt{L/2} \ge 0.7 \sqrt L$. The factor $\varphi(r) \le L^D$ is $O_D(e^{0.2 \kappa \sqrt L})$. Together we have the exponent $-0.5 \kappa \sqrt L$.
 :::
 
-Conductors larger than a power of $\log x$ remain. For one such character we have no good bound, and we take all of them together.
+Conductors larger than a power of $\log x$ remain.
 
 ::: check chk:anbv-reduction
 1. Which characters modulo 8 are not primitive, and what are their conductors?

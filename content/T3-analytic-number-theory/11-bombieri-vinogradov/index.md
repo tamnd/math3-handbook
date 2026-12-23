@@ -5,7 +5,7 @@ title: The Bombieri-Vinogradov theorem
 There are 78498 primes up to $x = 10^6$. For a modulus $q$ they share $\varphi(q)$ classes, and each class should get about $\frac{\operatorname{li}(x)}{\varphi(q)}$ of them. One class is the worst. @fig:anbv-opening shows its error for each $q \le 300$.
 
 ::: figure fig:anbv-opening {fig=t3-anbv-opening width=0.98}
-Dots: the largest error $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ over the classes $a$ prime to $q$, for $x = 10^6$ and each $q \le 300$. Small dashes: the marks $\frac{\sqrt x}{\varphi(q)}$.
+Dots: the largest error $|\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}|$ over the classes $a$ prime to $q$, for $x = 10^6$ and each $q \le 300$. Small dashes: the marks $\frac{\sqrt x}{\varphi(q)}$ below 180.
 :::
 
 All these errors are small, and the generalized Riemann hypothesis says that they always are. Nobody can prove this for one large modulus. This chapter proves it on average over the moduli: the sum of the largest errors for all $q$ up to nearly $\sqrt x$ is smaller than $x$ by any fixed power of $\log x$. In many applications this does the work of the hypothesis.

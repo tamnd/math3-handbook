@@ -26,7 +26,7 @@ The integral in @eq:anbv-pi-from-theta needs $\Delta(t)$ for all $t \le y$. So e
 
 ## A weight in front
 
-In a sieve several pairs $(d, d')$ lead to the same modulus $q$, and then the error for $q$ is counted $\tau(q)$ times or more. We lose only powers of the logarithm.
+In a sieve several pairs $(d, d')$ lead to the same modulus $q$, and then the error for $q$ is counted $\tau(q)$ times or more.
 
 ::: corollary cor:anbv-weighted (The form with a weight)
 Let $A > 0$, let $k \ge 1$ be an integer, and let $B = 2A + 4^k + 6$. For $x \ge 3$ and $Q \le \sqrt x \, (\log x)^{-B}$
@@ -48,9 +48,7 @@ Here we used $1 + u \le e^u$ and Mertens' formula @eq:ands-mertens-second. The t
 *The end.* By @thm:anbv-bombieri-vinogradov with $A_1 = 2A + 4^k + 1$ in place of $A$ the last sum in @eq:anbv-cauchy is $O(x L^{-A_1})$ for $Q \le \sqrt x \, L^{-A_1 - 5}$, and $A_1 + 5 = B$. So the product of the two roots is $O_{A,k}\big( x L^{(1 + 4^k - A_1)/2} \big) = O_{A,k}(x L^{-A})$.
 :::
 
-::: example ex:anbv-weights
-For $k = 1$ and $A = 1$ we get $B = 12$. For $k = 3$ it is $B = 72$. The factor $L^{4^k}$ is the mean of $\tau^{2k}$, and it is far from the best that one can do. For the applications any fixed $B$ is enough.
-:::
+For $k = 1$ and $A = 1$ we get $B = 12$. For the applications any fixed $B$ is enough.
 
 ## The Möbius function
 
@@ -91,21 +89,15 @@ For $z < 2$ the left side is at most $R^2$, so let $z \ge 2$. We follow the proo
 
 With the $O(\log 2z)$ blocks no power of the logarithm is larger than the fourth. Step 7 needs no change.
 
-*Step 2: all moduli.* By @eq:anch-class-sum the sum over a class is at most $\frac{1}{\varphi(q)} \sum_\chi |M(y, \chi)|$ over all characters modulo $q$, also the principal one. We insert @eq:anbv-mobius-change. A pair of $r$ and $d$ occurs for $q$ if $r \mid q$, $\gcd(d, r) = 1$ and all primes of $d$ divide $q$. Let $\operatorname{rad}(d)$ be the product of the primes that divide $d$. Then the condition is $r \operatorname{rad}(d) \mid q$. By @lem:anbv-phi-sum
-$$ \sum_{\substack{q \le Q \\ r \operatorname{rad}(d) \mid q}} \frac{1}{\varphi(q)} \le \frac{C(1 + L)}{\varphi(r) \, \varphi(\operatorname{rad}(d))} . $$
-So the left side of @eq:anbv-mobius is at most
+*Step 2: all moduli.* By @eq:anch-class-sum the sum over a class is at most $\frac{1}{\varphi(q)} \sum_\chi |M(y, \chi)|$ over all characters modulo $q$, also the principal one. We insert @eq:anbv-mobius-change. A pair of $r$ and $d$ occurs for $q$ if $r \mid q$, $\gcd(d, r) = 1$ and all primes of $d$ divide $q$. Let $\operatorname{rad}(d)$ be the product of the primes that divide $d$. Then the condition is $r \operatorname{rad}(d) \mid q$. By @lem:anbv-phi-sum the sum of $\frac{1}{\varphi(q)}$ over these $q \le Q$ is at most $\frac{C(1 + L)}{\varphi(r) \, \varphi(\operatorname{rad}(d))}$. So the left side of @eq:anbv-mobius is at most
 $$ C(1 + L) \sum_{d \le x} \frac{1}{\varphi(\operatorname{rad}(d))} \sum_{r \le Q} \frac{1}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, \max_{y \le x/d} |M(y, \chi)| . $$ {#eq:anbv-mobius-collected}
 For the sum over $d$ we use that
 $$ K_0 = \sum_{d = 1}^\infty \frac{1}{\sqrt d \, \varphi(\operatorname{rad}(d))} = \prod_p \Big( 1 + \frac{1}{p - 1} \sum_{j \ge 1} p^{-j/2} \Big) = \prod_p \Big( 1 + \frac{1}{(p - 1)(\sqrt p - 1)} \Big) $$ {#eq:anbv-rad-sum}
 is finite, because $\sum_p p^{-3/2}$ converges.
 
-*Step 3: large conductors.* For $R_1 < r \le Q$ we take blocks as in Step 3 of the proof of @thm:anbv-bombieri-vinogradov, now with $z = \frac xd$ and @eq:anbv-mobius-mean. For one $d$ the blocks give
-$$ O\Big( \Big( \frac{z}{R_1} + z^{5/6} L + z^{1/2} Q \Big) L^4 \Big) , \qquad z = \frac xd . $$
-The powers $d^{-1}$, $d^{-5/6}$ and $d^{-1/2}$ are all at most $d^{-1/2}$. So by @eq:anbv-rad-sum the sum over $d$ costs the factor $K_0$, and with $C(1 + L)$ in front we have $O\big( (\frac{x}{R_1} + x^{5/6} L + x^{1/2} Q) L^5 \big) = O_A(x L^{-A})$.
+*Step 3: large conductors.* For $R_1 < r \le Q$ we take blocks as in Step 3 of the proof of @thm:anbv-bombieri-vinogradov, now with $z = \frac xd$ and @eq:anbv-mobius-mean. For one $d$ the blocks give $O\big( (\frac{z}{R_1} + z^{5/6} L + z^{1/2} Q) L^4 \big)$. The powers $d^{-1}$, $d^{-5/6}$ and $d^{-1/2}$ are all at most $d^{-1/2}$. So by @eq:anbv-rad-sum the sum over $d$ costs the factor $K_0$, and with $C(1 + L)$ in front we have $O\big( (\frac{x}{R_1} + x^{5/6} L + x^{1/2} Q) L^5 \big) = O_A(x L^{-A})$.
 
-*Step 4: small conductors and small $d$.* Let $r \le R_1$ and $d \le \sqrt x$, so $z = \frac xd \ge \sqrt x$. We claim
-$$ \max_{y \le z} |M(y, \chi)| = O_A\big( z \, e^{-\frac\kappa2 \sqrt L} \big) . $$
-For $y < x^{1/4}$ this is trivial, since $|M(y, \chi)| \le x^{1/4} \le z x^{-1/4}$. For $x^{1/4} \le y \le z$ we have $\log y \ge \frac L4$. For large $x$ then $r \le L^{A + 5} \le (4 \log y)^{A + 5} \le (\log y)^{A + 6}$, and @cor:ansg-mobius gives $O_A(y e^{-\kappa \sqrt{\log y}})$ with $\sqrt{\log y} \ge \frac12 \sqrt L$. For bounded $x$ everything is trivial. There are at most $\varphi(r)$ characters for each $r$, so in @eq:anbv-mobius-collected these terms give at most
+*Step 4: small conductors and small $d$.* Let $r \le R_1$ and $d \le \sqrt x$, so $z = \frac xd \ge \sqrt x$. We claim that $|M(y, \chi)| = O_A\big( z \, e^{-\frac\kappa2 \sqrt L} \big)$ for all $y \le z$. For $y < x^{1/4}$ this is trivial, since $|M(y, \chi)| \le x^{1/4} \le z x^{-1/4}$. For $x^{1/4} \le y \le z$ we have $\log y \ge \frac L4$. For large $x$ then $r \le L^{A + 5} \le (4 \log y)^{A + 5} \le (\log y)^{A + 6}$, and @cor:ansg-mobius gives $O_A(y e^{-\kappa \sqrt{\log y}})$ with $\sqrt{\log y} \ge \frac12 \sqrt L$. For bounded $x$ everything is trivial. There are at most $\varphi(r)$ characters for each $r$, so in @eq:anbv-mobius-collected these terms give at most
 $$ C(1 + L) \, R_1 \sum_{d} \frac{1}{\varphi(\operatorname{rad}(d))} \cdot O_A\Big( \frac xd \, e^{-\frac\kappa2 \sqrt L} \Big) = O_A(x L^{-A}) . $$
 
 *Step 5: small conductors and large $d$.* For $d > \sqrt x$ we use $|M(y, \chi)| \le \frac xd \le x^{3/4} d^{-1/2}$. These terms give at most $C(1 + L) R_1 K_0 x^{3/4} = O_A(x L^{-A})$.
