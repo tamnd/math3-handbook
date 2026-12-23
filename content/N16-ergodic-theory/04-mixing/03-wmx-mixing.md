@@ -8,7 +8,7 @@ $$ \mu(A \cap T^{-n}B) \to \mu(A)\mu(B) \qquad \text{as } n \to \infty . $$ {#eq
 We also say that $T$ is mixing, or strongly mixing.
 :::
 
-A mixing system is ergodic, by form 4 of @prop:wmx-cesaro. If $\mu(B) > 0$, then @eq:wmx-mixing says $\mu(T^{-n}B \cap A) / \mu(A) \to \mu(B)$: a cloud of points that starts in $A$ has the share $\mu(B)$ in $B$ after a long time, whatever $A$ is.
+A mixing system is ergodic, by form 4 of @prop:wmx-cesaro. If $\mu(A) > 0$, then @eq:wmx-mixing says $\mu(T^{-n}B \cap A) / \mu(A) \to \mu(B)$: a cloud of points that starts in $A$ has the share $\mu(B)$ in $B$ after a long time, whatever $A$ is.
 
 Mixing also has a topological form. Let $X$ be a compact metric space, let $T$ be continuous and mixing, and let each nonempty open set have positive measure. For open $V, W$, not empty, $\mu(V \cap T^{-n}W) \to \mu(V)\mu(W) > 0$. So $V$ meets $T^{-n}W$ for all large $n$, and $T$ is [[topologically-mixing|topologically mixing]].
 

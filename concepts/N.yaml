@@ -12251,8 +12251,8 @@
     en: van der Corput difference lemma
     vi: bổ đề sai phân van der Corput
   forms:
-    en: [van der Corput's lemma]
-    vi: [bổ đề van der Corput]
+    en: [the difference lemma of van der Corput]
+    vi: [bổ đề sai phân của van der Corput]
   home: N16/04-mixing/06-wmx-orders
   prerequisites: []
   mathlib: none

@@ -64,7 +64,7 @@ $$ \frac1N \sum_{n=0}^{N-1} \Big\lvert \langle U^n f, g \rangle - \int f \, d\mu
 The step works in the same way for two different weakly mixing systems, so their product is weakly mixing.
 
 ::: example ex:wmx-rotation-square (A rotation times itself)
-Let $\alpha$ be irrational. The map $R_\alpha \times R_\alpha$ keeps the difference $x - y$, so each orbit stays on a line of slope $1$ of the torus (@fig:wmx-product). The set $\{ (x, y) : x - y \in [0, \frac12) \}$ is invariant and has the measure $\frac12$. So $R_\alpha$ is ergodic and not weakly mixing.
+Let $\alpha$ be irrational. The map $R_\alpha \times R_\alpha$ keeps the difference $x - y$, so each orbit stays on a line of slope $1$ of the torus (@fig:wmx-product). The set $\{ (x, y) : x - y \in [0, \frac12) \}$ is invariant and has the measure $\frac12$. So $R_\alpha$ is ergodic and not weakly mixing, as @pit:mps-product shows with a function.
 :::
 
 ::: figure fig:wmx-product {fig=n16-wmx-product width=0.95}
