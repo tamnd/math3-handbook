@@ -378,6 +378,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the number of zeros with a height up to T, as N(T), and of those with a real part at least sigma, as N(\sigma, T)'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -4449,6 +4451,8 @@ symbols:
     concept: cyclic-subspace
     volume: A2
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the real function of Hardy, e^{i \vartheta(t)} zeta(1/2 + it)'
       - scope: T5/10-positive-characteristic
         meaning: 'the zeta function of the ring F_q[t] as a power series in u = q^(-s), as Z(u)'
       - scope: A3
@@ -6048,6 +6052,8 @@ symbols:
     concept: f-distribution
     volume: P2
     local:
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the pair correlation function of Montgomery for the zeros up to T, as F(\alpha, T)'
       - scope: G5
         meaning: the free group F(S) on a set S
       - scope: C5/08-mixture-models
@@ -14019,17 +14025,13 @@ symbols:
     concept: bombieri-vinogradov-theorem
     volume: T3
   # T3 Chapter 12 The Riemann hypothesis: what is known
-  - latex: 'N(. , .)'
-    meaning: 'the number of zeros of zeta with a real part at least sigma and a height in (0, T], as N(\sigma, T)'
-    concept: zero-density-estimate
-    volume: T3
   - latex: 'N_0(.)'
     meaning: 'the number of zeros of zeta with the real part 1/2 and a height in (0, T], as N_0(T)'
     concept: riemann-hypothesis
     volume: T3
   - latex: '\mu_\zeta(.)'
     meaning: 'the growth exponent of zeta on a vertical line, the least A with zeta(\sigma + it) = O(t^{A + \varepsilon})'
-    concept: convexity-bound
+    concept: lindelof-hypothesis
     volume: T3
   - latex: 'g_n'
     meaning: 'the n-th Gram point, the solution t of \vartheta(t) = \pi n'
@@ -14037,9 +14039,6 @@ symbols:
     volume: T3
   - latex: '\delta_n'
     meaning: 'the normalized spacing of the zeros number n and n + 1 of zeta'
-    volume: T3
-  - latex: 'F(\alpha, T)'
-    meaning: 'the pair correlation function of Montgomery for the zeros up to T'
     volume: T3
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'

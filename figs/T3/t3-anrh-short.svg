@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.97pt" height="169.29pt" viewBox="0 0 343.97 169.29">
 <!-- figure t3-anrh-short from figs/T3/t3-anrh-short.py, function short; fig:anrh-short -->
-<metadata id="m3-figure">{"name": "t3-anrh-short", "source": "figs/T3/t3-anrh-short.py", "function": "short", "labels": ["fig:anrh-short"], "sha256": "323aa1841ead085f21bde9500259a432d645066f563a521a54e96be3e5effc35", "alt": "A falling staircase over the years from 1930 to 2030. The steps are at 0.75 in 1936, 0.625 in 1937, 0.583 in 1972 and 0.567 in 2026, each with a dot and a name. A dashed line at one half lies below all of them."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-short", "source": "figs/T3/t3-anrh-short.py", "function": "short", "labels": ["fig:anrh-short"], "sha256": "6467e514104409f66e6de5bfa8dcca23d4dbcf5bbd195a4bbb69f6f24967c992", "alt": "A falling staircase over the years from 1930 to 2030. The steps are at 0.75 in 1936, 0.625 in 1937, 0.583 in 1972 and 0.567 in 2026, each with a dot and a name. A dashed line at one half lies below all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -299,30 +299,30 @@
 <use xlink:href="#glyph-2-7" x="185.208" y="92.649"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="258.37" y="95.566"/>
-<use xlink:href="#glyph-3-4" x="261.138" y="95.566"/>
+<use xlink:href="#glyph-3-5" x="258.37" y="88.791"/>
+<use xlink:href="#glyph-3-4" x="261.138" y="88.791"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -76.19 74.91 L -70.63 74.91 " transform="matrix(0.996, 0, 0, -0.996, 334.239, 171.912)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -76.19 74.91 L -70.63 74.91 " transform="matrix(0.996, 0, 0, -0.996, 334.239, 165.138)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="258.37" y="103.186"/>
-<use xlink:href="#glyph-3-7" x="261.138" y="103.186"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-23" x="267.08" y="99.376"/>
-<use xlink:href="#glyph-2-14" x="272.517" y="99.376"/>
-<use xlink:href="#glyph-2-10" x="276.732" y="99.376"/>
-<use xlink:href="#glyph-2-6" x="279.24" y="99.376"/>
-<use xlink:href="#glyph-2-24" x="283.51" y="99.376"/>
+<use xlink:href="#glyph-3-0" x="258.37" y="96.411"/>
+<use xlink:href="#glyph-3-7" x="261.138" y="96.411"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-25" x="287.24" y="99.376"/>
-<use xlink:href="#glyph-2-4" x="293.899" y="99.376"/>
-<use xlink:href="#glyph-2-7" x="297.526" y="99.376"/>
-<use xlink:href="#glyph-2-5" x="301.614" y="99.376"/>
-<use xlink:href="#glyph-2-4" x="305.915" y="99.376"/>
-<use xlink:href="#glyph-2-26" x="309.542" y="99.376"/>
+<use xlink:href="#glyph-2-23" x="267.08" y="92.601"/>
+<use xlink:href="#glyph-2-14" x="272.517" y="92.601"/>
+<use xlink:href="#glyph-2-10" x="276.732" y="92.601"/>
+<use xlink:href="#glyph-2-6" x="279.24" y="92.601"/>
+<use xlink:href="#glyph-2-24" x="283.51" y="92.601"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="312.439" y="99.376"/>
+<use xlink:href="#glyph-2-25" x="287.24" y="92.601"/>
+<use xlink:href="#glyph-2-4" x="293.899" y="92.601"/>
+<use xlink:href="#glyph-2-7" x="297.526" y="92.601"/>
+<use xlink:href="#glyph-2-5" x="301.614" y="92.601"/>
+<use xlink:href="#glyph-2-4" x="305.915" y="92.601"/>
+<use xlink:href="#glyph-2-26" x="309.542" y="92.601"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-15" x="312.439" y="92.601"/>
 </g>
 </svg>

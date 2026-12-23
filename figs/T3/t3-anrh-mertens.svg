@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.92pt" height="173.6pt" viewBox="0 0 374.92 173.6">
 <!-- figure t3-anrh-mertens from figs/T3/t3-anrh-mertens.py, function mertens; fig:anrh-mertens -->
-<metadata id="m3-figure">{"name": "t3-anrh-mertens", "source": "figs/T3/t3-anrh-mertens.py", "function": "mertens", "labels": ["fig:anrh-mertens"], "sha256": "797186c867c8d47ed825b7436bc13b34dcd15534cf410eb6caa604bcce829a11", "alt": "A ragged curve over a logarithmic axis from 1 to one million. It starts at 1, falls to about minus 0.9 near x = 5, and then waves up and down between about minus one half and one half. Dashed lines at 1 and minus 1 bound it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-anrh-mertens", "source": "figs/T3/t3-anrh-mertens.py", "function": "mertens", "labels": ["fig:anrh-mertens"], "sha256": "3db268a7606e5be84cd23402aa9c48ca51ef5746770cad5112d873c75f5445c8", "alt": "A ragged curve over a logarithmic axis from 1 to one million. It starts at 1, falls to about minus 0.9 near x = 5, and then waves up and down between about minus one half and one half. Dashed lines at 1 and minus 1 bound it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,6 +123,9 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="14.47" y="34.774"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-1" x="20.582" y="167.853"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="74.255" y="169.627"/>
