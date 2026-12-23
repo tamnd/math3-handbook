@@ -21,7 +21,7 @@ Theo @cor:chor-sum-squares, số các đặc trưng bất khả quy bằng số 
 Với $n = 1, \dots, 10$, các số $p(n)$ là $1, 2, 3, 5, 7, 11, 15, 22, 30$ và $42$. Chẳng hạn, $7$ phân hoạch của $5$ là $(5)$, $(4, 1)$, $(3, 2)$, $(3, 1, 1)$, $(2, 2, 1)$, $(2, 1^3)$ và $(1^5)$. Chúng tăng nhanh: $p(20) = 627$ và $p(30) = 5604$ (@fig:symr-partitions). Một danh sách tên theo thứ tự tìm ra không dùng được ở cỡ này.
 
 ::: figure fig:symr-partitions {fig=a8-symr-partitions width=0.95}
-Số $p(n)$ các phân hoạch của $n$ với $n = 1, \dots, 30$, trên thang logarit. Các điểm tăng từ $p(1) = 1$ đến $p(30) = 5604$. Mỗi điểm là số lớp của $S_n$, và do đó là số đặc trưng bất khả quy của nhóm này.
+Số $p(n)$ các phân hoạch của $n$ với $n = 1, \dots, 30$, trên thang lôgarit. Các điểm tăng từ $p(1) = 1$ đến $p(30) = 5604$. Mỗi điểm là số lớp của $S_n$, và do đó là số đặc trưng bất khả quy của nhóm này.
 :::
 
 ## Tâm hóa tử

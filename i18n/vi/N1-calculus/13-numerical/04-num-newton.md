@@ -79,7 +79,7 @@ $$ \lvert x_n - p \rvert \le 2 \lvert x_{n+1} - x_n \rvert \qquad\text{và}\qqua
 :::
 
 ::: proof
-Theo bất đẳng thức tam giác và @eq:num-newton-quadratic, $\lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_{n+1} \rvert \le \lvert x_{n+1} - x_n \rvert + (K \lvert e_n \rvert) \lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_n \rvert/2$. Điều này cho chặn thứ nhất. Chặn thứ hai suy ra từ $\lvert e_{n+1} \rvert \le K e_n^2$.
+Theo bất đẳng thức tam giác và @eq:num-newton-quadratic, $\lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_{n+1} \rvert \le \lvert x_{n+1} - x_n \rvert + (K \lvert e_n \rvert) \lvert e_n \rvert \le \lvert x_{n+1} - x_n \rvert + \lvert e_n \rvert/2$. Điều này cho cận thứ nhất. Cận thứ hai suy ra từ $\lvert e_{n+1} \rvert \le K e_n^2$.
 :::
 
 ::: algorithm alg:newton (Phương pháp Newton)

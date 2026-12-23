@@ -43,7 +43,7 @@ nên cực tiểu đạt tại $\mathbf{b} = \tilde{\boldsymbol{\beta}}$, và gi
 3. Dưới $H_0$, $C\boldsymbol{\beta} = \mathbf{0}$, nên $\lambda = 0$. Phần còn lại suy ra từ phần 2.
 :::
 
-Phần 1 tính kiểm định từ một phép khớp: tử số đo $C\hat{\boldsymbol{\beta}}$ cách $\mathbf{0}$ bao xa, theo metric của chính ma trận hiệp phương sai $\sigma^2 M$ của nó. Dạng này là thống kê Wald. Phần 2 cho cùng con số đó dưới dạng hiệu của hai phép khớp. Trong hình vẽ của @fig:nlm-opening, tử số là bình phương cạnh góc vuông $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ và mẫu số đến từ bình phương phần dư $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$.
+Phần 1 tính kiểm định từ một phép khớp: tử số đo $C\hat{\boldsymbol{\beta}}$ cách $\mathbf{0}$ bao xa, theo mêtric của chính ma trận hiệp phương sai $\sigma^2 M$ của nó. Dạng này là thống kê Wald. Phần 2 cho cùng con số đó dưới dạng hiệu của hai phép khớp. Trong hình vẽ của @fig:nlm-opening, tử số là bình phương cạnh góc vuông $\lVert\hat{\mathbf{y}} - \hat{\mathbf{y}}_0\rVert^2$ và mẫu số đến từ bình phương phần dư $\lVert\mathbf{y} - \hat{\mathbf{y}}\rVert^2$.
 
 ## Ba trường hợp đặc biệt
 

@@ -79,7 +79,7 @@ Từ (4) tới (2). Nếu $\mathrm{ACF}_0 \not\models \sigma$, thì $\mathrm{ACF
 Cho $f$ là đơn ánh có bậc nhiều nhất $d$. Theo @lem:dfn-ax-closure, $\mathrm{ACF}_p \models \sigma_{n,d}$ với mỗi số nguyên tố $p$. Theo @lem:dfn-lefschetz, $\mathbb{C} \models \sigma_{n,d}$. Gán cho các biến $\bar{c}$ các hệ số của $f$: giả thiết của phép kéo theo được thỏa, nên $f$ là toàn ánh.
 :::
 
-Chứng minh cho thấy mỗi điểm có một tạo ảnh, nhưng không cho phương pháp nào để tìm tạo ảnh đó. Định lý đúng trong mỗi trường đóng đại số đặc số $0$ bằng cùng chứng minh, vì @lem:dfn-lefschetz vẫn đúng khi thay $\mathbb{C}$ bằng một mô hình bất kỳ của $\mathrm{ACF}_0$. Nó không đúng cho các trường không đóng đại số (@chk:dfn-ax-grothendieck).
+Chứng minh cho thấy mỗi điểm có một nghịch ảnh, nhưng không cho phương pháp nào để tìm nghịch ảnh đó. Định lý đúng trong mỗi trường đóng đại số đặc số $0$ bằng cùng chứng minh, vì @lem:dfn-lefschetz vẫn đúng khi thay $\mathbb{C}$ bằng một mô hình bất kỳ của $\mathrm{ACF}_0$. Nó không đúng cho các trường không đóng đại số (@chk:dfn-ax-grothendieck).
 
 ::: check chk:dfn-ax-grothendieck
 1. Chứng minh rằng $x \mapsto x^3$ là một ánh xạ đơn ánh từ $\mathbb{Q}$ vào $\mathbb{Q}$ nhưng không là toàn ánh. Bước nào của chứng minh không đúng với $\mathbb{Q}$?

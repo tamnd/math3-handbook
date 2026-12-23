@@ -16,7 +16,7 @@ $$ \rho(A) = \max \{ |\lambda| : \lambda \text{ là một trị riêng của } A
 ::: lean def:man-spectral-radius
 :::
 
-Phép quay $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ có các trị riêng $\pm i$ và $\rho = 1$. Ma trận $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ có $\rho = 0$, nhưng nó khác 0, nên $\rho$ không phải là một chuẩn. Nó là một chặn dưới của mọi chuẩn toán tử.
+Phép quay $\begin{bmatrix} 0 & -1 \\ 1 & 0 \end{bmatrix}$ có các trị riêng $\pm i$ và $\rho = 1$. Ma trận $\begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ có $\rho = 0$, nhưng nó khác 0, nên $\rho$ không phải là một chuẩn. Nó là một cận dưới của mọi chuẩn toán tử.
 
 ::: proposition prop:man-rho-norm (Bán kính phổ và các chuẩn)
 Cho $\lVert \cdot \rVert$ là một chuẩn trên $\mathbb{C}^n$. Với mỗi ma trận $n \times n$ $A$, $\rho(A) \le \lVert A \rVert$ theo chuẩn toán tử.
@@ -29,7 +29,7 @@ Cho $Ax = \lambda x$ với $x \ne 0$. Khi đó $|\lambda| \, \lVert x \rVert = \
 ::: lean prop:man-rho-norm
 :::
 
-Chặn này có thể kém, như với ma trận $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$. Nhưng với mỗi ma trận có một chuẩn đến gần nó.
+Cận này có thể kém, như với ma trận $\begin{bmatrix} 0 & 100 \\ 0 & 0 \end{bmatrix}$. Nhưng với mỗi ma trận có một chuẩn đến gần nó.
 
 ::: lemma lem:man-norm-near-rho (Một chuẩn gần bán kính phổ)
 Cho $A$ là một ma trận phức $n \times n$ và $\varepsilon > 0$. Có một chuẩn trên $\mathbb{C}^n$ mà chuẩn toán tử của nó thỏa $\lVert A \rVert \le \rho(A) + \varepsilon$.
@@ -76,7 +76,7 @@ trong đó chuỗi hội tụ theo từng phần tử. Nếu $\lVert A \rVert < 
 :::
 
 ::: proof
-Đặt $S_m = I + A + \dots + A^{m-1}$. Khi đó $(I - A) S_m = I - A^m$. Chọn $\varepsilon$ và $\lVert \cdot \rVert_N$ như trong chứng minh của @thm:man-gelfand, với $q = \rho(A) + \varepsilon < 1$. Mỗi phần tử của một ma trận $B$ có độ lớn không quá $C' \lVert B \rVert_N$ với một hằng số $C'$, nên mỗi phần tử của $A^k$ có độ lớn không quá $C' q^k$. So sánh với chuỗi hình học, $S_m$ hội tụ theo từng phần tử tới một ma trận $S$. Vì $A^m \to 0$, giới hạn của $(I - A) S_m = I - A^m$ là $(I - A) S = I$. Với chặn, $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$, và chuẩn của giới hạn cũng thỏa cùng chặn đó.
+Đặt $S_m = I + A + \dots + A^{m-1}$. Khi đó $(I - A) S_m = I - A^m$. Chọn $\varepsilon$ và $\lVert \cdot \rVert_N$ như trong chứng minh của @thm:man-gelfand, với $q = \rho(A) + \varepsilon < 1$. Mỗi phần tử của một ma trận $B$ có độ lớn không quá $C' \lVert B \rVert_N$ với một hằng số $C'$, nên mỗi phần tử của $A^k$ có độ lớn không quá $C' q^k$. So sánh với chuỗi hình học, $S_m$ hội tụ theo từng phần tử tới một ma trận $S$. Vì $A^m \to 0$, giới hạn của $(I - A) S_m = I - A^m$ là $(I - A) S = I$. Với cận, $\lVert S_m \rVert \le \sum_{k < m} \lVert A \rVert^k \le 1 / (1 - \lVert A \rVert)$, và chuẩn của giới hạn cũng thỏa cùng cận đó.
 :::
 
 ::: lean prop:man-neumann

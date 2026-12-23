@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-trn-game.py in Vietnamese.
 '(a)~twins': '(a)~sinh đôi'
 '(b)~not twins': '(b)~không sinh đôi'
+alt:
+  s3-trn-game: 'Bốn tấm thẻ trắng xếp thành hàng, mỗi thẻ ghi một phép nhân. (a) sinh đôi: 3 nhân 4 và 4 nhân 3. (b) không sinh đôi: 2 nhân 5 và 5 nhân 3.'

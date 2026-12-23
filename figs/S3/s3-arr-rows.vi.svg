@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.95pt" height="104.49pt" viewBox="0 0 271.95 104.49">
 <!-- figure s3-arr-rows from figs/S3/s3-arr-rows.py, function rows; fig:arr-rows -->
-<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "a6d4eaac03c957eafc8758165c29fdbea967633af82dbf84cbe777733892fd21"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "c57a556ab9fa0b139202c8fed982b3cf222bb22a498bc054c4bdb08668329930", "alt": "(a) một mảng: 12 con tem xếp thành 3 hàng, mỗi hàng 4, thẳng hàng thẳng cột; mỗi con tem là một hình vuông nhỏ tô màu trong một khung nét đứt. (b) không phải mảng: 9 chiếc cúc áo tròn, mỗi chiếc có hai lỗ, xếp thành các hàng 4, 2 và 3 từ trên xuống, tất cả bắt đầu từ bên trái."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

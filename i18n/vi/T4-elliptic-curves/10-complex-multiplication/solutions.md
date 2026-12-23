@@ -92,7 +92,7 @@ $$ j = \frac{256 \cdot 105^3/8}{(49/4) \cdot 16 \cdot (-56)} = -\frac{37044000}{
 :::
 
 ::: solution exr:cmul-compute
-(a) `J` trả về $-262537412640768000.000\ldots$, với 40 chữ số thập phân đầu tiên bằng 0. Số này bằng $-640320^3$. Phần ảo vào khoảng $10^{-61}$, một sai số làm tròn, vì $b = a$ làm cho $q$ là số thực. (b) Có 50 biệt thức trong khoảng này, và cả 50 lời gọi đều thành công ở 200 bit, với cùng kết quả như ở 400 bit. Bậc lớn nhất là $h(-95) = 8$. Hệ số lớn nhất là số hạng tự do của $H_{-95}$, bằng $107789694576540010002976771996177148681640625 \approx 1.08 \cdot 10^{44}$, có 147 bit. (c) Với $D = -95$, `Hilbert` thất bại ở 128 bit và thành công ở 160 bit.
+(a) `J` trả về $-262537412640768000.000\ldots$, với 40 chữ số thập phân đầu tiên bằng 0. Số này bằng $-640320^3$. Phần ảo vào khoảng $10^{-61}$, một sai số làm tròn, vì $b = a$ làm cho $q$ là số thực. (b) Có 50 biệt thức trong khoảng này, và cả 50 lời gọi đều thành công ở 200 bit, với cùng kết quả như ở 400 bit. Bậc lớn nhất là $h(-95) = 8$. Hệ số lớn nhất là hạng tử tự do của $H_{-95}$, bằng $107789694576540010002976771996177148681640625 \approx 1.08 \cdot 10^{44}$, có 147 bit. (c) Với $D = -95$, `Hilbert` thất bại ở 128 bit và thành công ở 160 bit.
 :::
 
 ::: solution exr:cmul-reduced-unique-proof

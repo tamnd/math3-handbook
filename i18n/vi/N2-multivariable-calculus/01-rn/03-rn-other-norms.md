@@ -68,13 +68,13 @@ Hai chuẩn bất kỳ trên $\mathbb{R}^n$ đều tương đương.
 ::: proof
 Quan hệ này đối xứng và bắc cầu: từ $c\mu \le \nu \le C\mu$ ta được $\mu \le \nu/c$ và $\nu/C \le \mu$, và hai chuỗi bất đẳng thức có thể nhân với nhau. Vậy chỉ cần so sánh một chuẩn $\nu$ với chuẩn Euclid. Cho $\mathbf{x} = \sum x_i \mathbf{e}_i$ như trong @eq:rn-standard-basis. Theo quy tắc 2 và 3 của chuẩn và theo @eq:rn-cauchy-schwarz,
 $$ \nu(\mathbf{x}) \le \sum_{i=1}^{n} |x_i| \, \nu(\mathbf{e}_i) \le \lVert \mathbf{x} \rVert \, \Big( \sum_{i=1}^{n} \nu(\mathbf{e}_i)^2 \Big)^{1/2} = C \lVert \mathbf{x} \rVert . $$
-Đây là chặn trên, với $C > 0$.
+Đây là cận trên, với $C > 0$.
 
-Với chặn dưới, ta lập luận bằng phản chứng. Giả sử không có $c > 0$ nào thỏa mãn $c \lVert \mathbf{x} \rVert \le \nu(\mathbf{x})$ với mọi $\mathbf{x}$. Khi đó với mỗi $k \ge 1$ có một vectơ $\mathbf{y}_k$ với $\nu(\mathbf{y}_k) < \lVert \mathbf{y}_k \rVert / k$. Khi đó $\mathbf{y}_k \ne \mathbf{0}$, và $\mathbf{x}_k = \mathbf{y}_k / \lVert \mathbf{y}_k \rVert$ thỏa mãn $\lVert \mathbf{x}_k \rVert = 1$ và $\nu(\mathbf{x}_k) < 1/k$.
+Với cận dưới, ta lập luận bằng phản chứng. Giả sử không có $c > 0$ nào thỏa mãn $c \lVert \mathbf{x} \rVert \le \nu(\mathbf{x})$ với mọi $\mathbf{x}$. Khi đó với mỗi $k \ge 1$ có một vectơ $\mathbf{y}_k$ với $\nu(\mathbf{y}_k) < \lVert \mathbf{y}_k \rVert / k$. Khi đó $\mathbf{y}_k \ne \mathbf{0}$, và $\mathbf{x}_k = \mathbf{y}_k / \lVert \mathbf{y}_k \rVert$ thỏa mãn $\lVert \mathbf{x}_k \rVert = 1$ và $\nu(\mathbf{x}_k) < 1/k$.
 
 Mỗi tọa độ của $\mathbf{x}_k$ nằm trong $[-1, 1]$ theo @eq:rn-coordinate-bound. Theo định lý Bolzano-Weierstrass (@thm:bolzano-weierstrass), các tọa độ thứ nhất có một dãy con hội tụ. Dọc theo dãy con đó, các tọa độ thứ hai có một dãy con hội tụ, và cứ thế. Sau $n$ bước ta có một dãy con $(\mathbf{x}_{k_j})$ mà mọi tọa độ đều hội tụ; gọi $\mathbf{a}$ là điểm có tọa độ là các giới hạn. Mỗi $|x_{k_j, i} - a_i|$ dần tới 0, nên $\lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert \le \sqrt n \, \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert_\infty$ dần tới 0.
 
-Theo bất đẳng thức tam giác đảo của @exr:rn-reverse-triangle, $\big| \lVert \mathbf{x}_{k_j} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$, nên $\lVert \mathbf{a} \rVert = 1$. Theo quy tắc 3 và chặn trên,
+Theo bất đẳng thức tam giác đảo của @exr:rn-reverse-triangle, $\big| \lVert \mathbf{x}_{k_j} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x}_{k_j} - \mathbf{a} \rVert$, nên $\lVert \mathbf{a} \rVert = 1$. Theo quy tắc 3 và cận trên,
 $$ \nu(\mathbf{a}) \le \nu(\mathbf{x}_{k_j}) + \nu(\mathbf{a} - \mathbf{x}_{k_j}) < \frac{1}{k_j} + C \lVert \mathbf{a} - \mathbf{x}_{k_j} \rVert . $$
 Vế phải dần tới 0, nên $\nu(\mathbf{a}) = 0$ và $\mathbf{a} = \mathbf{0}$ theo quy tắc 1. Điều này mâu thuẫn với $\lVert \mathbf{a} \rVert = 1$.
 :::
@@ -82,7 +82,7 @@ Vế phải dần tới 0, nên $\nu(\mathbf{a}) = 0$ và $\mathbf{a} = \mathbf{
 ::: lean thm:norms-equivalent
 :::
 
-Bước với các dãy con là định lý Bolzano-Weierstrass trong $\mathbb{R}^n$, mà Chương 2 chứng minh đầy đủ (@thm:bolzano-weierstrass-rn). @exr:rn-norms-compact cho một chứng minh thứ hai của chặn dưới, bằng định lý giá trị cực trị của Chương 2.
+Bước với các dãy con là định lý Bolzano-Weierstrass trong $\mathbb{R}^n$, mà Chương 2 chứng minh đầy đủ (@thm:bolzano-weierstrass-rn). @exr:rn-norms-compact cho một chứng minh thứ hai của cận dưới, bằng định lý giá trị cực trị của Chương 2.
 
 Chương 2 định nghĩa giới hạn của một dãy điểm: $\mathbf{x}_k \to \mathbf{a}$ khi $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$. Nếu $\nu$ là một chuẩn khác thì $c \lVert \mathbf{x}_k - \mathbf{a} \rVert \le \nu(\mathbf{x}_k - \mathbf{a}) \le C \lVert \mathbf{x}_k - \mathbf{a} \rVert$, nên $\nu(\mathbf{x}_k - \mathbf{a}) \to 0$ đúng khi $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$. Mọi chuẩn cho cùng các dãy hội tụ với cùng các giới hạn, và do đó cùng các hàm liên tục. Với chuẩn max, $\mathbf{x}_k \to \mathbf{a}$ có nghĩa là mỗi tọa độ hội tụ. Trong mỗi chứng minh, ta có thể chọn chuẩn làm cho nó ngắn nhất.
 

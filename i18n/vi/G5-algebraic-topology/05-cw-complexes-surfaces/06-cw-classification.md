@@ -16,7 +16,7 @@ Mỗi mặt đóng $S$ đồng phôi với mặt $X_W$ của một họ $W$ các
 
 Họ $W$ là một *phép tam giác phân* của $S$: mặt được cắt thành hữu hạn tam giác, và mỗi cạnh của một tam giác được dán với đúng một cạnh khác. Radó chứng minh định lý này năm 1925 [@rado1925]. Chứng minh dài, và nó dựa trên định lý Schoenflies: một đường cong đóng đơn trong mặt phẳng bao một đĩa đóng. Moise cho một chứng minh đầy đủ [@moise1977], và Thomassen cho một chứng minh ngắn hơn bằng lý thuyết đồ thị [@thomassen1992]. Mọi mặt trong tập này đều đi kèm các từ tường minh, nên với chúng ta không bao giờ cần đến định lý này.
 
-Hình vuông $a b a^{-1} b^{-1}$ cắt dọc theo một đường chéo đã là một họ gồm hai tam giác, với một đỉnh. Các phép tam giác phân của Radó chặt hơn: hai cạnh khác nhau có các cặp đầu mút khác nhau, và hai tam giác khác nhau có các tập đỉnh khác nhau. @fig:cw-triangulation cho thấy một phép tam giác phân như vậy của mặt xuyến chỉ với $7$ đỉnh. Nó có $V - E + F = 7 - 21 + 14 = 0$, giá trị của hình vuông mặt xuyến. Mỗi cặp trong $\binom{7}{2} = 21$ cặp đỉnh là một cạnh. Thực ra không có phép tam giác phân chặt nào của mặt xuyến có ít đỉnh hơn. Với $\chi = 0$, mà @cor:cw-distinct-surfaces biến thành một bất biến, và $3F = 2E$, ta được $E = 3V$, và $E \le \binom{V}{2}$ buộc $V \ge 7$.
+Hình vuông $a b a^{-1} b^{-1}$ cắt dọc theo một đường chéo đã là một họ gồm hai tam giác, với một đỉnh. Các phép tam giác phân của Radó chặt hơn: hai cạnh khác nhau có các cặp đầu mút khác nhau, và hai tam giác khác nhau có các tập đỉnh khác nhau. @fig:cw-triangulation cho thấy một phép tam giác phân như vậy của mặt xuyến chỉ với $7$ đỉnh. Nó có $V - E + F = 7 - 21 + 14 = 0$, giá trị của hình vuông mặt xuyến. Mỗi cặp trong $\binom{7}{2} = 21$ cặp đỉnh là một cạnh. Thực ra không có phép tam giác phân ngặt nào của mặt xuyến có ít đỉnh hơn. Với $\chi = 0$, mà @cor:cw-distinct-surfaces biến thành một bất biến, và $3F = 2E$, ta được $E = 3V$, và $E \le \binom{V}{2}$ buộc $V \ge 7$.
 
 ::: figure fig:cw-triangulation {fig=g5-cw-triangulation width=0.6}
 Một phép tam giác phân của mặt xuyến với $7$ đỉnh, $21$ cạnh và $14$ tam giác, vẽ trên hình vuông $a b a^{-1} b^{-1}$. Các đỉnh là $0, 1, \ldots, 6$, và các tam giác là $\{ i, i + 1, i + 3 \}$ và $\{ i, i + 2, i + 3 \}$ với $i$ theo modulo $7$. Mỗi cặp đỉnh được nối bởi một cạnh.
@@ -124,7 +124,7 @@ Cho $w$ là một từ của một đa giác. Nhóm $\pi_1(X_w)$ có một phép
 :::
 
 ::: proof
-Theo @prop:cw-word-surface, $X_w$ là một phức CW với $V$ đỉnh, $E$ cạnh và một ô $2$ chiều. Một cây cực đại của khung $1$ chiều có $V - 1$ cạnh. Vậy @prop:cw-presentation cho $E - V + 1 = 2 - \chi(w)$ phần tử sinh và một quan hệ. Với abel hóa, @thm:cw-classification đồng nhất $X_w$ với $S^2$, $M_g$ hoặc $N_h$. Theo @cor:svk-abelianization-distinguishes, các abel hóa là $0$, $\mathbb{Z}^{2g}$ và $\mathbb{Z}^{h-1} \oplus \mathbb{Z}/2$. Với $\chi = 2$, $2 - 2g$ và $2 - h$, đây chính là các nhóm đã phát biểu.
+Theo @prop:cw-word-surface, $X_w$ là một phức CW với $V$ đỉnh, $E$ cạnh và một ô $2$ chiều. Một cây tối đại của khung $1$ chiều có $V - 1$ cạnh. Vậy @prop:cw-presentation cho $E - V + 1 = 2 - \chi(w)$ phần tử sinh và một quan hệ. Với abel hóa, @thm:cw-classification đồng nhất $X_w$ với $S^2$, $M_g$ hoặc $N_h$. Theo @cor:svk-abelianization-distinguishes, các abel hóa là $0$, $\mathbb{Z}^{2g}$ và $\mathbb{Z}^{h-1} \oplus \mathbb{Z}/2$. Với $\chi = 2$, $2 - 2g$ và $2 - h$, đây chính là các nhóm đã phát biểu.
 :::
 
 ::: corollary cor:cw-distinct-surfaces (Các mặt đóng được xác định bởi hai bất biến)

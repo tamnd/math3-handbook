@@ -64,7 +64,7 @@ Cho $d = 26 = 3 \cdot 3^2 - 1$.
 
 1. Tính các nghiệm của $x^2 + 26 = y^3$ mà @eq:fcls-cubes-solution cho.
 2. Cặp $(1, 3)$ là một nghiệm khác. Giả thiết nào của @thm:fcls-cubes không đúng, và câu nào của chứng minh là sai với cặp này?
-3. Cho $d > 1$ không có nhân tử bình phương với $d \not\equiv 3 \pmod 4$. Chứng tỏ rằng mỗi nghiệm nguyên của $x^2 + d = y^3$ không được cho bởi @eq:fcls-cubes-solution cho một lớp có cấp $3$ trong $\operatorname{Cl}(\mathbb{Q}(\sqrt{-d}))$.
+3. Cho $d > 1$ không có ước chính phương với $d \not\equiv 3 \pmod 4$. Chứng tỏ rằng mỗi nghiệm nguyên của $x^2 + d = y^3$ không được cho bởi @eq:fcls-cubes-solution cho một lớp có cấp $3$ trong $\operatorname{Cl}(\mathbb{Q}(\sqrt{-d}))$.
 :::
 
 ::: exercise exr:fcls-zeta-11 {level=3}
@@ -76,7 +76,7 @@ Cho $K = \mathbb{Q}(\zeta)$ với $\zeta = \zeta_{11}$. Cận Minkowski của n�
 :::
 
 ::: exercise exr:fcls-nagell {level=3 source=nagell1922}
-Cho $m \geq 2$, cho $D = 2^{m+2} - 1$ không có nhân tử bình phương, và cho $K = \mathbb{Q}(\sqrt{-D})$.
+Cho $m \geq 2$, cho $D = 2^{m+2} - 1$ không có ước chính phương, và cho $K = \mathbb{Q}(\sqrt{-D})$.
 
 1. Chứng tỏ rằng $\alpha = \frac12(1 + \sqrt{-D})$ là một số nguyên của $K$ có chuẩn $2^m$, và rằng $(\alpha) = \mathfrak{p}^m$ với một iđêan nguyên tố $\mathfrak{p}$ trên $2$.
 2. Chứng tỏ rằng $[\mathfrak{p}]$ có cấp $m$ trong $\operatorname{Cl}(K)$.
@@ -94,7 +94,7 @@ Chưa có trường hợp nào của giả thuyết này được chứng minh.
 :::
 
 ::: exercise exr:fcls-compute {level=2 compute=true}
-Viết một chương trình cho @alg:fcls-class-group. Tính các nhóm lớp của mọi trường bậc hai $\mathbb{Q}(\sqrt d)$ với $d$ không có nhân tử bình phương và $\lvert d\rvert \leq 200$. Những nhóm nào trong số đó không cyclic? Kiểm tra các cấp bằng một cách thứ hai.
+Viết một chương trình cho @alg:fcls-class-group. Tính các nhóm lớp của mọi trường bậc hai $\mathbb{Q}(\sqrt d)$ với $d$ không có ước chính phương và $\lvert d\rvert \leq 200$. Những nhóm nào trong số đó không cyclic? Kiểm tra các cấp bằng một cách thứ hai.
 :::
 
 ::: exercise exr:fcls-lean {level=2 lean=true}

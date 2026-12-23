@@ -80,8 +80,8 @@ Chứng minh rằng phần 2 của @thm:flt-ideal-criterion kéo theo phần 1 m
 
 ::: exercise exr:flt-equational {level=3}
 1. Suy ra phần 3 của @thm:flt-equational từ phần 2 bằng quy nạp theo số hàng $m$ của $P$, không dùng tích tensor.
-2. Cho $M$ phẳng và $N$ có biểu diễn hữu hạn. Chứng tỏ rằng mọi ánh xạ tuyến tính $N \to M$ là một hợp $N \to A^q \to M$ với một $q$ nào đó.
-3. Chứng tỏ rằng một môđun $M$ có tính chất trong phần 2 với mọi $N$ có biểu diễn hữu hạn là phẳng.
+2. Cho $M$ phẳng và $N$ có trình bày hữu hạn. Chứng tỏ rằng mọi ánh xạ tuyến tính $N \to M$ là một hợp $N \to A^q \to M$ với một $q$ nào đó.
+3. Chứng tỏ rằng một môđun $M$ có tính chất trong phần 2 với mọi $N$ có trình bày hữu hạn là phẳng.
 :::
 
 ::: exercise exr:flt-going-down {level=3}
@@ -119,7 +119,7 @@ Chạy @alg:flt-fibres trên $k[x, y] \to k[x, u]$, $y \mapsto xu$, với các �
 :::
 
 ::: exercise exr:flt-lean {level=2 lean=true}
-Trong Mathlib, một môđun phẳng là `Module.Flat`. Chứng minh rằng một môđun phẳng có biểu diễn hữu hạn trên một vành địa phương là tự do.
+Trong Mathlib, một môđun phẳng là `Module.Flat`. Chứng minh rằng một môđun phẳng có trình bày hữu hạn trên một vành địa phương là tự do.
 
 ```lean
 import Mathlib

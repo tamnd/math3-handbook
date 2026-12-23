@@ -8,22 +8,22 @@ reviewed_by: ""
 
 Hãy viết các số tự nhiên thành một hàng: $0, 1, 2, 3$, v.v. Bây giờ đặt một điểm mới $\infty$ ở cuối hàng, sau tất cả các số đó. Thứ tự mới vẫn có một phần tử đầu tiên, và mỗi phần tử trừ phần tử cuối đều có một phần tử tiếp theo. Mỗi phần khác rỗng của nó có một phần tử nhỏ nhất, như trong $\mathbb{N}$. Vậy thứ tự này hành xử giống $\mathbb{N}$, nhưng dài hơn. Mục này định nghĩa các thứ tự có tính chất đó, tức là các thứ tự tốt, và đưa ra những ví dụ đầu tiên.
 
-## Thứ tự tuyến tính chặt
+## Thứ tự tuyến tính ngặt
 
-Trong F1, Mục 6.6, một thứ tự bộ phận (@def:partial-order) là một quan hệ $\le$ có tính phản xạ, phản đối xứng và bắc cầu. Trong chương này làm việc với quan hệ chặt $<$ thì dễ hơn.
+Trong F1, Mục 6.6, một thứ tự bộ phận (@def:partial-order) là một quan hệ $\le$ có tính phản xạ, phản đối xứng và bắc cầu. Trong chương này làm việc với quan hệ ngặt $<$ thì dễ hơn.
 
-Một *thứ tự tuyến tính chặt* trên một tập $W$ là một quan hệ $<$ trên $W$ có ba tính chất, với mọi $x, y, z \in W$:
+Một *thứ tự tuyến tính ngặt* trên một tập $W$ là một quan hệ $<$ trên $W$ có ba tính chất, với mọi $x, y, z \in W$:
 
 1. nó không phản xạ: $x \not< x$;
 2. nó bắc cầu: nếu $x < y$ và $y < z$ thì $x < z$;
 3. hai phần tử bất kỳ đều so sánh được: $x < y$ hoặc $x = y$ hoặc $y < x$.
 
-Từ một thứ tự toàn phần $\le$ của F1 (@def:total-order) bạn nhận được một thứ tự tuyến tính chặt: $x < y$ khi $x \le y$ và $x \ne y$. Theo chiều ngược lại, $x \le y$ khi $x < y$ hoặc $x = y$. Vậy hai dạng này mang cùng một thông tin, và ta dùng cả hai. Do tính không phản xạ và tính bắc cầu, nhiều nhất một trong ba trường hợp của tính chất 3 xảy ra.
+Từ một thứ tự toàn phần $\le$ của F1 (@def:total-order) bạn nhận được một thứ tự tuyến tính ngặt: $x < y$ khi $x \le y$ và $x \ne y$. Theo chiều ngược lại, $x \le y$ khi $x < y$ hoặc $x = y$. Vậy hai dạng này mang cùng một thông tin, và ta dùng cả hai. Do tính không phản xạ và tính bắc cầu, nhiều nhất một trong ba trường hợp của tính chất 3 xảy ra.
 
 ## Thứ tự tốt
 
 ::: definition def:wo-well-order (Thứ tự tốt)
-Một **thứ tự tốt** trên một tập $W$ là một thứ tự tuyến tính chặt $<$ trên $W$ sao cho mỗi tập con khác rỗng của $W$ có một phần tử nhỏ nhất. Khi đó cặp $(W, <)$ là một *tập được sắp tốt*.
+Một **thứ tự tốt** trên một tập $W$ là một thứ tự tuyến tính ngặt $<$ trên $W$ sao cho mỗi tập con khác rỗng của $W$ có một phần tử nhỏ nhất. Khi đó cặp $(W, <)$ là một *tập được sắp tốt*.
 :::
 
 ::: lean def:wo-well-order
@@ -32,7 +32,7 @@ Một **thứ tự tốt** trên một tập $W$ là một thứ tự tuyến t�
 Phần tử nhỏ nhất của một tập con $S$ là một phần tử $m \in S$ với $m \le s$ với mỗi $s \in S$ (@def:least-element). Nhờ tính so sánh được, nó cũng là một phần tử $m \in S$ mà không có $s \in S$ nào nằm dưới nó. Phần tử nhỏ nhất của $S$ là duy nhất.
 
 ::: example ex:wo-first-examples (Các thứ tự tốt)
-1. Mỗi thứ tự tuyến tính chặt trên một tập hữu hạn là một thứ tự tốt. Một tập con hữu hạn khác rỗng có một phần tử nhỏ nhất: hãy so sánh lần lượt từng phần tử của nó.
+1. Mỗi thứ tự tuyến tính ngặt trên một tập hữu hạn là một thứ tự tốt. Một tập con hữu hạn khác rỗng có một phần tử nhỏ nhất: hãy so sánh lần lượt từng phần tử của nó.
 2. Tập $\mathbb{N}$ với thứ tự thông thường là một thứ tự tốt. Đây là nguyên lý sắp thứ tự tốt của F1 (@thm:well-ordering).
 3. Đặt $W = \mathbb{N} \cup \{\infty\}$, trong đó $n < \infty$ với mỗi $n \in \mathbb{N}$. Một tập con khác rỗng $S$ của $W$ hoặc chứa một số tự nhiên, và khi đó số tự nhiên nhỏ nhất của nó là phần tử nhỏ nhất của nó, hoặc $S = \{\infty\}$. Vậy $W$ là một thứ tự tốt.
 4. Đặt $W = \{0, 1\} \times \mathbb{N}$, trong đó $(i, m) < (j, n)$ khi $i < j$, hoặc $i = j$ và $m < n$. Đây là hai bản sao của $\mathbb{N}$, bản này nối tiếp bản kia. Một tập con khác rỗng $S$ có một phần tử nhỏ nhất: nếu $S$ giao với bản sao thứ nhất thì lấy phần tử nhỏ nhất ở đó; nếu không thì lấy phần tử nhỏ nhất của $S$ trong bản sao thứ hai.
@@ -72,7 +72,7 @@ Cho $(W, <)$ là một tập được sắp tốt.
 :::
 
 ::: proof
-1. Thu hẹp là một thứ tự tuyến tính chặt, và một tập con khác rỗng của $A$ là một tập con khác rỗng của $W$, nên nó có một phần tử nhỏ nhất.
+1. Thu hẹp là một thứ tự tuyến tính ngặt, và một tập con khác rỗng của $A$ là một tập con khác rỗng của $W$, nên nó có một phần tử nhỏ nhất.
 2. Lấy $S = W$ trong định nghĩa.
 3. Tập $\{y \in W : y > x\}$ khác rỗng, vì $x$ không phải là phần tử lớn nhất. Phần tử nhỏ nhất $x'$ của nó lớn hơn $x$, và một phần tử $y$ với $x < y < x'$ sẽ thuộc tập này và nằm dưới phần tử nhỏ nhất của nó.
 4. Tập $\{x_0, x_1, x_2, \dots\}$ sẽ có một phần tử nhỏ nhất $x_k$, mà $x_{k+1} < x_k$ cũng thuộc tập này.
@@ -87,7 +87,7 @@ Chiều ngược lại của phần 4 cũng đúng: một thứ tự tuyến tí
 
 ## Tích từ điển
 
-Ví dụ 4 ở trên là một trường hợp của một quy tắc chung. Cho $(A, <_A)$ và $(B, <_B)$ là các thứ tự tuyến tính chặt. *Thứ tự từ điển* trên $A \times B$ là
+Ví dụ 4 ở trên là một trường hợp của một quy tắc chung. Cho $(A, <_A)$ và $(B, <_B)$ là các thứ tự tuyến tính ngặt. *Thứ tự từ điển* trên $A \times B$ là
 $$ (a, b) < (a', b') \iff a <_A a', \text{ hoặc } a = a' \text{ và } b <_B b' . $$ {#eq:wo-lex}
 Nó so sánh các tọa độ thứ nhất, và chỉ nhìn tới các tọa độ thứ hai khi các tọa độ thứ nhất bằng nhau, như cách một cuốn từ điển xử lý các chữ cái của hai từ.
 
@@ -96,7 +96,7 @@ Nếu $A$ và $B$ được sắp tốt thì $A \times B$ với thứ tự từ �
 :::
 
 ::: proof
-Thứ tự này là một thứ tự tuyến tính chặt: mỗi tính chất suy ra từ cùng tính chất đó của $<_A$ và $<_B$. Cho $S \subseteq A \times B$ khác rỗng. Gọi $a_0$ là phần tử nhỏ nhất của tập các tọa độ thứ nhất $\{a : (a, b) \in S \text{ với một } b \text{ nào đó}\}$. Gọi $b_0$ là phần tử nhỏ nhất của $\{b : (a_0, b) \in S\}$, một tập khác rỗng. Khi đó $(a_0, b_0) \in S$. Mỗi $(a, b) \in S$ có $a_0 \le a$, và nếu $a = a_0$ thì $b_0 \le b$. Vậy $(a_0, b_0)$ là phần tử nhỏ nhất của $S$.
+Thứ tự này là một thứ tự tuyến tính ngặt: mỗi tính chất suy ra từ cùng tính chất đó của $<_A$ và $<_B$. Cho $S \subseteq A \times B$ khác rỗng. Gọi $a_0$ là phần tử nhỏ nhất của tập các tọa độ thứ nhất $\{a : (a, b) \in S \text{ với một } b \text{ nào đó}\}$. Gọi $b_0$ là phần tử nhỏ nhất của $\{b : (a_0, b) \in S\}$, một tập khác rỗng. Khi đó $(a_0, b_0) \in S$. Mỗi $(a, b) \in S$ có $a_0 \le a$, và nếu $a = a_0$ thì $b_0 \le b$. Vậy $(a_0, b_0)$ là phần tử nhỏ nhất của $S$.
 :::
 
 ::: lean prop:wo-lex-product
@@ -110,7 +110,7 @@ Tập $\mathbb{N} \times \mathbb{N}$ với thứ tự từ điển. Cặp $(m, n
 
 ## Kiểm tra một thứ tự tốt hữu hạn
 
-Với một quan hệ trên một tập hữu hạn, định nghĩa cho ta một phép kiểm tra. Một thứ tự tuyến tính chặt trên một tập hữu hạn liệt kê các phần tử của tập theo thứ tự tăng dần, và một thứ tự tốt cũng vậy. Vì thế ta tìm một phần tử nhỏ nhất, bỏ nó đi, và lặp lại.
+Với một quan hệ trên một tập hữu hạn, định nghĩa cho ta một phép kiểm tra. Một thứ tự tuyến tính ngặt trên một tập hữu hạn liệt kê các phần tử của tập theo thứ tự tăng dần, và một thứ tự tốt cũng vậy. Vì thế ta tìm một phần tử nhỏ nhất, bỏ nó đi, và lặp lại.
 
 ::: algorithm alg:wo-check (Một quan hệ hữu hạn có phải là thứ tự tốt không?)
 1. cho $R$ là một quan hệ trên tập hữu hạn $W$, và cho $L$ là một danh sách rỗng

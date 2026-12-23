@@ -81,7 +81,7 @@ Bây giờ một người thứ hai nói vào micrô. Ta mô hình hóa giọng 
 :::
 
 ::: figure fig:fltr-lms {fig=c6-fltr-lms width=1}
-Khoảng cách từ các hệ số đến đường vọng trên thang logarit. (a) Không có nhiễu, với các bước $0.02$, $0.1$ và $0.4$. (b) Có nhiễu với độ lệch chuẩn $0.1$ trong micrô, với các bước $0.02$ và $0.1$.
+Khoảng cách từ các hệ số đến đường vọng trên thang lôgarit. (a) Không có nhiễu, với các bước $0.02$, $0.1$ và $0.4$. (b) Có nhiễu với độ lệch chuẩn $0.1$ trong micrô, với các bước $0.02$ và $0.1$.
 :::
 
 Bộ lọc biết học không cần thiết kế. Trong một căn phòng thay đổi, chính các bước này giúp các hệ số bám theo sự thay đổi.

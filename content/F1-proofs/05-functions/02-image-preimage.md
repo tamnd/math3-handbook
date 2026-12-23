@@ -65,7 +65,7 @@ Let $f \colon A \to B$ and let $T$ and $U$ be subsets of $B$. Then
 
 ::: proof
 We prove part 1 by a chain of biconditionals, as in @sec:set-algebra. For each $a \in A$,
-$$ a \in f^{-1}(T \cup U) \iff f(a) \in T \cup U \iff f(a) \in T \text{ or } f(a) \in U \iff a \in f^{-1}(T) \text{ or } a \in f^{-1}(U) . $$
+$$ \begin{aligned} a \in f^{-1}(T \cup U) &\iff f(a) \in T \cup U \iff f(a) \in T \text{ or } f(a) \in U \\ &\iff a \in f^{-1}(T) \text{ or } a \in f^{-1}(U) . \end{aligned} $$
 The last statement says $a \in f^{-1}(T) \cup f^{-1}(U)$. So the two sets have the same elements. Part 2 is the same with "and" in place of "or". For part 3, $a \in f^{-1}(B \setminus T)$ means $f(a) \notin T$, which means $a \notin f^{-1}(T)$. For part 4, let $a \in f^{-1}(T)$. Then $f(a) \in T \subseteq U$, so $a \in f^{-1}(U)$.
 :::
 

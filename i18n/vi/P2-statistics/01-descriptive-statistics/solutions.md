@@ -132,7 +132,7 @@ Với một mẫu chuẩn, $\mu_4 = 3\sigma^4$, và biểu thức trong ngoặc 
 :::
 
 ::: hint exr:desc-gc-continuous
-1. $F(F^{-1}(u)) = u$ khi $F$ liên tục. Vậy $F(t_j^-) = F(t_j)$, và chặn của $F_n(t_j^-) - F(t_j^-)$ suy ra từ chặn tại $t_j$, vì $F_n(t_j^-) \le F_n(t_j)$ và $F_n(t_j^-) \ge F_n(t_{j-1})$.
+1. $F(F^{-1}(u)) = u$ khi $F$ liên tục. Vậy $F(t_j^-) = F(t_j)$, và cận của $F_n(t_j^-) - F(t_j^-)$ suy ra từ cận tại $t_j$, vì $F_n(t_j^-) \le F_n(t_j)$ và $F_n(t_j^-) \ge F_n(t_{j-1})$.
 2. Cố định $\delta > 0$ và đặt $\eta$ là số nhỏ hơn trong hai số $p - F(q - \delta)$ và $F(q + \delta) - p$. Một khi $D_n < \eta$, ta có $F_n(q - \delta) < p$ và $F_n(q + \delta) > p$. Khi đó phân vị mẫu nằm trong $(q - \delta, q + \delta]$.
 :::
 
@@ -155,5 +155,5 @@ Với các cách đo vị trí: trung bình $\frac1n$, trung vị $\frac{\lceil 
 ::: hint exr:desc-dkw-consequences
 1. $\sum_n 2 e^{-2n\varepsilon^2}$ là một chuỗi hình học. Bổ đề thứ nhất cho biết $D_n > \varepsilon$ chỉ xảy ra hữu hạn lần, hầu chắc chắn. Lấy $\varepsilon = \frac1m$ với $m = 1, 2, \ldots$.
 2. $\mathbb{E}[D_n] = \int_0^\infty \mathbb{P}(D_n > t) \, dt \le \int_0^\infty 2 e^{-2nt^2} \, dt$, và $\int_0^\infty e^{-at^2} \, dt = \frac12 \sqrt{\frac{\pi}{a}}$.
-3. Đặt $\varepsilon = \frac{t}{\sqrt n}$ vào chặn.
+3. Đặt $\varepsilon = \frac{t}{\sqrt n}$ vào cận.
 :::

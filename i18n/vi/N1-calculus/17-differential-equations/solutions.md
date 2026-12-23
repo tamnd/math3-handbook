@@ -126,5 +126,5 @@ Nghiệm tại $x = 2$ là $e^{-4}$. Trong phần 2, sai số địa phương l�
 :::
 
 ::: hint exr:ode-peano
-Trong bước 2, với mỗi $\varepsilon > 0$, chọn hữu hạn điểm hữu tỉ của $J$ với khoảng cách giữa các điểm liên tiếp nhỏ hơn $\varepsilon/(3M)$; chặn ở bước 1 kiểm soát các giá trị ở giữa chúng. Trong bước 3, $\psi_n'$ bằng $f$ tại đầu mút trái của mỗi bước, và tính liên tục đều của $f$ (@thm:heine-cantor, ở dạng cho hình chữ nhật) làm cho hiệu với $f(t, \psi_n(t))$ nhỏ.
+Trong bước 2, với mỗi $\varepsilon > 0$, chọn hữu hạn điểm hữu tỉ của $J$ với khoảng cách giữa các điểm liên tiếp nhỏ hơn $\varepsilon/(3M)$; cận ở bước 1 kiểm soát các giá trị ở giữa chúng. Trong bước 3, $\psi_n'$ bằng $f$ tại đầu mút trái của mỗi bước, và tính liên tục đều của $f$ (@thm:heine-cantor, ở dạng cho hình chữ nhật) làm cho hiệu với $f(t, \psi_n(t))$ nhỏ.
 :::

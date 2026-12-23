@@ -43,7 +43,7 @@ Với phương pháp Euler trên $y' = y$, $y(0) = 1$, hãy tìm chính xác sai
 :::
 
 ::: exercise exr:dep-heun-global {level=2}
-Với phương pháp Heun trên $y' = -y$, $y(0) = 1$, trên $[0, 1]$: tìm $\boldsymbol{\Phi}$ và $\Lambda$, chứng minh rằng sai số địa phương không quá $\tfrac16 h^3$, và cho chặn của @thm:dep-global-error với $h = 0.1$. Tính sai số thật tại $t = 1$ với $h = 0.1$.
+Với phương pháp Heun trên $y' = -y$, $y(0) = 1$, trên $[0, 1]$: tìm $\boldsymbol{\Phi}$ và $\Lambda$, chứng minh rằng sai số địa phương không quá $\tfrac16 h^3$, và cho cận của @thm:dep-global-error với $h = 0.1$. Tính sai số thật tại $t = 1$ với $h = 0.1$.
 :::
 
 ::: exercise exr:dep-damped {level=2}
@@ -78,7 +78,7 @@ Cho một phương pháp cấp $p$ với các hằng số $C$ và $\Lambda$ củ
 :::
 
 ::: exercise exr:dep-gronwall-paper {level=4 source=gronwall1919}
-Ghi chú của Grönwall [@gronwall1919] dùng bổ đề sau. Nếu $z$ liên tục trên $[x_0, x_0 + h]$ và $0 \le z(x) \le \int_{x_0}^x \big( M z(s) + A \big) \, ds$ với các hằng số $M, A \ge 0$ thì $0 \le z(x) \le A h e^{Mh}$. Hãy suy ra bổ đề từ @cor:dep-gronwall-affine, và chứng minh rằng hệ quả cho một chặn tốt hơn. Sau đó giải thích một bổ đề như vậy chặn thương sai phân $\big(\mathbf{x}(t; \mu + \Delta\mu) - \mathbf{x}(t; \mu)\big)/\Delta\mu$ mà ghi chú nghiên cứu như thế nào.
+Ghi chú của Grönwall [@gronwall1919] dùng bổ đề sau. Nếu $z$ liên tục trên $[x_0, x_0 + h]$ và $0 \le z(x) \le \int_{x_0}^x \big( M z(s) + A \big) \, ds$ với các hằng số $M, A \ge 0$ thì $0 \le z(x) \le A h e^{Mh}$. Hãy suy ra bổ đề từ @cor:dep-gronwall-affine, và chứng minh rằng hệ quả cho một cận tốt hơn. Sau đó giải thích một bổ đề như vậy chặn thương sai phân $\big(\mathbf{x}(t; \mu + \Delta\mu) - \mathbf{x}(t; \mu)\big)/\Delta\mu$ mà ghi chú nghiên cứu như thế nào.
 :::
 
 ::: exercise exr:dep-order-three {level=4 source=hairer1993}

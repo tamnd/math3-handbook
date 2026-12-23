@@ -1,7 +1,7 @@
 ---
 title: SVD dưới nhiễu
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/02-svdc-perturbation.md
-source_hash: "d8f78550"
+source_hash: "5bfe0746"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \lvert \sigma_i(A + E) - \sigma_i(A) \rvert \le \lVert E \rVert_2 . $$ {#eq:s
 :::
 
 ::: proof
-Giả sử $m \ge n$; nếu không thì chuyển vị. Ánh xạ $J$ của @eq:svdc-jw là tuyến tính, nên $J(A + E) = J(A) + J(E)$. Theo @prop:svdc-jordan-wielandt, các trị riêng của $J(A)$ xếp theo thứ tự giảm dần bắt đầu bằng $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, và mọi trị riêng còn lại đều không quá 0. Vậy trị riêng lớn thứ $i$ của $J(A)$ là $\sigma_i(A)$ với $i \le n$, và điều tương tự đúng cho $A + E$. Ngoài ra $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, vì các trị riêng của $J(E)$ là $\pm \sigma_i(E)$ và các số không. Định lý Weyl @cor:man-weyl cho các ma trận đối xứng $J(A)$ và $J(E)$ cho ta khẳng định.
+Giả sử $m \ge n$; nếu không thì chuyển vị. Ánh xạ $J$ của @eq:svdc-jw là tuyến tính, nên $J(A + E) = J(A) + J(E)$. Theo @prop:svdc-jordan-wielandt, các trị riêng của $J(A)$ xếp theo thứ tự giảm dần bắt đầu bằng $\sigma_1(A) \ge \dots \ge \sigma_n(A) \ge 0$, và mọi trị riêng còn lại đều không quá 0. Vậy trị riêng lớn thứ $i$ của $J(A)$ là $\sigma_i(A)$ với $i \le n$, và điều tương tự đúng cho $A + E$. Ngoài ra $\lVert J(E) \rVert_2 = \sigma_1(E) = \lVert E \rVert_2$, vì các trị riêng của $J(E)$ là $\pm \sigma_i(E)$ và các số không. Định lý Weyl (@cor:man-weyl) cho các ma trận đối xứng $J(A)$ và $J(E)$ cho ta khẳng định.
 :::
 
 Cận này là tuyệt đối: nó cho phép mọi giá trị kỳ dị dịch đi cùng một lượng. Các giá trị kỳ dị lớn được xác định với độ chính xác tương đối cao, còn một giá trị kỳ dị nằm dưới $\lVert E \rVert_2$ có thể bằng không. Một SVD ổn định ngược tính SVD chính xác của $A + E$ với $\lVert E \rVert_2$ là một bội vừa phải của $u \lVert A \rVert_2$. Vậy nó tìm mỗi $\sigma_i$ với sai số khoảng $u \sigma_1$, và đây chính là mức mà tại đó các giá trị trong @fig:svdc-opening chững lại.

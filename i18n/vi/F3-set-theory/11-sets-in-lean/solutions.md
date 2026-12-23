@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:stl-zfset
 1. Ví dụ `PSet.mk Bool A` với `A false = ∅` và `A true = {∅}`, và `PSet.mk (Fin 3) B` với `B 0 = ∅`, `B 1 = {∅}` và `B 2 = ∅`. Cây thứ hai lặp lại con $\emptyset$, và cả hai đều cho $\{\emptyset, \{\emptyset\}\}$.
-2. Hai tiền tập hợp có cùng các phần tử có thể khác nhau như các cây, chẳng hạn bởi các kiểu chỉ số của chúng. ZFC cần tiên đề mở rộng, nên `ZFSet` đồng nhất chúng.
+2. Hai tiền tập hợp có cùng các phần tử có thể khác nhau như các cây, chẳng hạn bởi các kiểu chỉ số của chúng. ZFC cần tiên đề ngoại diên, nên `ZFSet` đồng nhất chúng.
 3. Tiên đề chính quy (@def:zfc-foundation): mỗi tập khác rỗng có một phần tử rời với nó.
 :::
 
@@ -184,7 +184,7 @@ example : ZFSet.omega.IsTransitive := by
     exact mem_ofNat_mem_omega n z hz
 ```
 
-Trên giấy: các phần tử của $\omega$ là các tập $n$, và các phần tử của $n + 1 = n \cup \{n\}$ là $n$ và các phần tử của $n$. Bằng quy nạp trên $n$, mỗi phần tử của $n$ là một phần tử của $\omega$. Trong Lean, tập của `PSet.ofNat 0` là tập rỗng, không có phần tử nào. Ở bước quy nạp, phần tử là tập của `PSet.ofNat n`, tập này thuộc `ZFSet.omega` tại chỉ số `n`, hoặc là một phần tử của nó, theo giả thiết quy nạp. Với định lý, một phần tử `y` của `ZFSet.omega` bằng theo nghĩa mở rộng với một `PSet.ofNat n` nào đó, nên một phần tử `z` của `y` là một phần tử của tập đó.
+Trên giấy: các phần tử của $\omega$ là các tập $n$, và các phần tử của $n + 1 = n \cup \{n\}$ là $n$ và các phần tử của $n$. Bằng quy nạp trên $n$, mỗi phần tử của $n$ là một phần tử của $\omega$. Trong Lean, tập của `PSet.ofNat 0` là tập rỗng, không có phần tử nào. Ở bước quy nạp, phần tử là tập của `PSet.ofNat n`, tập này thuộc `ZFSet.omega` tại chỉ số `n`, hoặc là một phần tử của nó, theo giả thiết quy nạp. Với định lý, một phần tử `y` của `ZFSet.omega` bằng theo nghĩa ngoại diên với một `PSet.ofNat n` nào đó, nên một phần tử `z` của `y` là một phần tử của tập đó.
 :::
 
 ::: solution exr:stl-not-small
@@ -214,7 +214,7 @@ example : ZFSet.mk (PSet.mk Bool (fun _ => ∅)) = {∅} := by
       exact ⟨true, ZFSet.exact h⟩
 ```
 
-Theo tiên đề mở rộng, chỉ cần chứng minh rằng một tập `z` là phần tử của vế trái khi và chỉ khi `z = ∅`. Viết `z` thành tập của một tiền tập hợp `x`. Khi đó `x` là một phần tử của tiền tập hợp khi `x` bằng theo nghĩa mở rộng với một trong hai con của nó, và cả hai con đều là `∅`. Vậy quan hệ thuộc nói rằng `x` bằng theo nghĩa mở rộng với `∅`, đó là phát biểu `ZFSet.mk x = ∅`. `ZFSet.sound` và `ZFSet.exact` chuyển qua lại giữa hai dạng.
+Theo tiên đề ngoại diên, chỉ cần chứng minh rằng một tập `z` là phần tử của vế trái khi và chỉ khi `z = ∅`. Viết `z` thành tập của một tiền tập hợp `x`. Khi đó `x` là một phần tử của tiền tập hợp khi `x` bằng theo nghĩa ngoại diên với một trong hai con của nó, và cả hai con đều là `∅`. Vậy quan hệ thuộc nói rằng `x` bằng theo nghĩa ngoại diên với `∅`, đó là phát biểu `ZFSet.mk x = ∅`. `ZFSet.sound` và `ZFSet.exact` chuyển qua lại giữa hai dạng.
 :::
 
 ::: solution exr:stl-axioms

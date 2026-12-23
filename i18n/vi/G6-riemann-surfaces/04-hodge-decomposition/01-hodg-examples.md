@@ -20,7 +20,7 @@ Tại một điểm nằm trong $P$, tọa độ $z = x + iy$ là một bản đ
 Phép dán có một đỉnh, bốn cạnh và một mặt, nên $\chi = 1 - 4 + 1 = -2$ và giống bằng $2$. Dạng $dz$ bất biến dưới các phép tịnh tiến, nên nó là một vi phân chỉnh hình trên $X_{a, b}$. Tại $q$, dạng này bằng $d(w^3) = 3 w^2 \, dw$, với một không điểm cấp $2$.
 :::
 
-Với $a$ và $b$ tổng quát, cách dựng này không cho công thức nào của một vi phân chỉnh hình thứ hai hay của một hàm phân hình khác hằng. Không có lưới nào, nên không có tổng tuần hoàn nào giống như tổng cho $\wp$. Điều tương tự cũng đúng với một mặt nhận được bằng cách cắt các đĩa khỏi một mặt cho trước rồi dán chúng lại theo một cách khác. Chương này chứng minh rằng với mỗi mặt Riemann compact $X$ giống $g$ ta có $\dim \Omega(X) = g$ và $X$ có những hàm phân hình khác hằng.
+Với $a$ và $b$ tổng quát, cách dựng này không cho công thức nào của một vi phân chỉnh hình thứ hai hay của một hàm phân hình khác hằng. Không có dàn nào, nên không có tổng tuần hoàn nào giống như tổng cho $\wp$. Điều tương tự cũng đúng với một mặt nhận được bằng cách cắt các đĩa khỏi một mặt cho trước rồi dán chúng lại theo một cách khác. Chương này chứng minh rằng với mỗi mặt Riemann compact $X$ giống $g$ ta có $\dim \Omega(X) = g$ và $X$ có những hàm phân hình khác hằng.
 
 ## Ý tưởng của Riemann
 

@@ -39,7 +39,7 @@ Cho $\alpha = (\sqrt5 - 1)/2$. Chứng minh rằng $\lvert z_1 + z_2\alpha\rvert
 :::
 
 ::: exercise exr:kam-duffing {level=2}
-Chứng minh @prop:kam-lindstedt-duffing. Với các chặn, dùng phép thế $x = A\sin u$ trong tích phân chu kỳ.
+Chứng minh @prop:kam-lindstedt-duffing. Với các cận, dùng phép thế $x = A\sin u$ trong tích phân chu kỳ.
 :::
 
 ::: exercise exr:kam-rope {level=2}

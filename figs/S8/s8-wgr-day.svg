@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.67pt" height="155.95pt" viewBox="0 0 181.67 155.95">
 <!-- figure s8-wgr-day from figs/S8/s8-wgr-pies.py, function day; fig:wgr-day -->
-<metadata id="m3-figure">{"name": "s8-wgr-day", "source": "figs/S8/s8-wgr-pies.py", "function": "day", "labels": ["fig:wgr-day"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-day", "source": "figs/S8/s8-wgr-pies.py", "function": "day", "labels": ["fig:wgr-day"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "A pie chart of a day in five slices, each marked in hours. Going round from the top: sleep 9 h, school 6 h, play 3 h, meals 2 h and other 4 h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

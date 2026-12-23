@@ -11,7 +11,11 @@ from s2money import money_row
 WAYS = (("(a)", (10, 10, 5)), ("(b)", (20, 5)), ("(c)", (5, 5, 5, 5, 5)))
 
 
-@figure("s2-money-ways", size=(FULL, 2.4))
+ALT = ("Three rows of money, each with the count on the right. (a) The coins 10, 10 and 5: 3 pieces. (b) A 20 note "
+       "and a 5 coin: 2 pieces, in colour. (c) Five coins of 5: 5 pieces.")
+
+
+@figure("s2-money-ways", size=(FULL, 2.4), alt=ALT)
 def ways(c):
     kid(c)
     for i, (name, row) in enumerate(WAYS):

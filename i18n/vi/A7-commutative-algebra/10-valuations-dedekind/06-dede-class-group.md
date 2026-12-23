@@ -41,7 +41,7 @@ Với một iđêan khác không $I$ của một miền Dedekind $A$, cho $N(I)$
 Nếu $N(I) = n$, thì $n \cdot 1 = 0$ trong $A/I$, nên $n \in I$ và $I$ chia hết $(n)$. Vậy để tìm các iđêan có chuẩn nhỏ, ta phân tích các số nguyên tố.
 
 ::: proposition prop:dede-quadratic-primes (Các số nguyên tố trong $\mathbb{Z}[\sqrt d]$)
-Cho $d \ne 0, 1$ không có nhân tử bình phương với $d \equiv 2, 3 \pmod 4$, cho $A = \mathbb{Z}[\sqrt d]$, và cho $p$ là một số nguyên tố.
+Cho $d \ne 0, 1$ không có ước chính phương với $d \equiv 2, 3 \pmod 4$, cho $A = \mathbb{Z}[\sqrt d]$, và cho $p$ là một số nguyên tố.
 
 1. Nếu $r^2 \equiv d \pmod p$ với một số nguyên $r$, thì $\mathfrak{p} = (p, \sqrt d - r)$ và $\mathfrak{p}' = (p, \sqrt d + r)$ là các iđêan nguyên tố có chuẩn $p$, và $(p) = \mathfrak{p}\mathfrak{p}'$. Chúng bằng nhau đúng khi $p \mid 2r$.
 2. Nếu $d$ không phải là một số chính phương modulo $p$, thì $(p)$ là một iđêan nguyên tố có chuẩn $p^2$.
@@ -55,7 +55,7 @@ Theo @prop:intx-quadratic, $A$ đóng nguyên, nên nó là một miền Dedekin
 :::
 
 ::: algorithm alg:dede-factor (Các nhân tử nguyên tố của $(p)$ trong $\mathbb{Z}[\sqrt d]$)
-Đầu vào: một số nguyên tố $p$ và một số $d \ne 0, 1$ không có nhân tử bình phương. Đầu ra: các nhân tử nguyên tố của $(p)$ kể cả lặp lại, hoặc một lỗi nếu $\mathbb{Z}[\sqrt d]$ không đóng nguyên.
+Đầu vào: một số nguyên tố $p$ và một số $d \ne 0, 1$ không có ước chính phương. Đầu ra: các nhân tử nguyên tố của $(p)$ kể cả lặp lại, hoặc một lỗi nếu $\mathbb{Z}[\sqrt d]$ không đóng nguyên.
 
 ```go file=examples/A7/dedekind/dedekind.go region=factor
 if mod(d, 4) == 1 {
@@ -76,10 +76,10 @@ Với $d \equiv 1 \pmod 4$, vành $\mathbb{Z}[\sqrt d]$ không phải là một 
 
 ## Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$
 
-Xem $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng phức. Một iđêan khác không $I$ là một lưới, và bình phương giá trị tuyệt đối của $\alpha$ là $N(\alpha)$. Trong $\mathbb{Z}[\sqrt d]$ với $d > 0$, chuẩn không phải là bình phương của một giá trị tuyệt đối, nên lập luận dưới đây chỉ áp dụng cho $d < 0$. *Diện tích* của một lưới là diện tích của hình bình hành dựng trên một cơ sở. Với cả vành, diện tích này là $\sqrt 5$, còn với $I$ nó là $\sqrt 5\,N(I)$.
+Xem $\mathbb{Z}[\sqrt{-5}]$ trong mặt phẳng phức. Một iđêan khác không $I$ là một dàn, và bình phương giá trị tuyệt đối của $\alpha$ là $N(\alpha)$. Trong $\mathbb{Z}[\sqrt d]$ với $d > 0$, chuẩn không phải là bình phương của một giá trị tuyệt đối, nên lập luận dưới đây chỉ áp dụng cho $d < 0$. *Diện tích* của một dàn là diện tích của hình bình hành dựng trên một cơ sở. Với cả vành, diện tích này là $\sqrt 5$, còn với $I$ nó là $\sqrt 5\,N(I)$.
 
-::: lemma lem:dede-short-vector (Một vectơ ngắn trong một lưới)
-Cho $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ là một lưới có diện tích $\Delta > 0$. Một $\alpha \in \Lambda$ khác không có giá trị tuyệt đối nhỏ nhất thỏa $|\alpha|^2 \le \frac{2}{\sqrt 3}\Delta$.
+::: lemma lem:dede-short-vector (Một vectơ ngắn trong một dàn)
+Cho $\Lambda = \mathbb{Z}\alpha_1 + \mathbb{Z}\alpha_2 \subset \mathbb{C}$ là một dàn có diện tích $\Delta > 0$. Một $\alpha \in \Lambda$ khác không có giá trị tuyệt đối nhỏ nhất thỏa $|\alpha|^2 \le \frac{2}{\sqrt 3}\Delta$.
 :::
 
 ::: proof
@@ -93,7 +93,7 @@ $$ N(\alpha) \le \frac{2}{\sqrt 3}\sqrt 5\,N(I) < 3N(I) , $$ {#eq:dede-short-bou
 vì $2\sqrt 5/\sqrt 3 = \sqrt{20/3} < 3$. @fig:dede-lattice-bound cho thấy trường hợp $I = Q$.
 
 ::: figure fig:dede-lattice-bound {fig=a7-dede-lattice-bound width=0.62}
-Iđêan $Q$ dưới dạng một lưới, với hình tròn bán kính $r$ quanh $0$, trong đó $r^2 = \sqrt{20/3} \cdot N(Q)$ vào khoảng $7.75$. Cận này bảo đảm một điểm khác không của $Q$ nằm trong hình tròn. Các điểm ngắn nhất là $\pm(1 + \sqrt{-5})$, có chuẩn $6$.
+Iđêan $Q$ dưới dạng một dàn, với hình tròn bán kính $r$ quanh $0$, trong đó $r^2 = \sqrt{20/3} \cdot N(Q)$ vào khoảng $7.75$. Cận này bảo đảm một điểm khác không của $Q$ nằm trong hình tròn. Các điểm ngắn nhất là $\pm(1 + \sqrt{-5})$, có chuẩn $6$.
 :::
 
 ::: proposition prop:dede-class-z-sqrt-5 (Nhóm lớp của $\mathbb{Z}[\sqrt{-5}]$)
@@ -129,7 +129,7 @@ return Elem{}, false
 ```
 :::
 
-Các phép thử tìm được các phần tử sinh $\sqrt{-5}$ với $p = 5$ và $3 + 2\sqrt{-5}$ với $p = 29$, và không tìm được phần tử nào với $2$, $3$, $7$ và $23$. Định lý Minkowski về các điểm lưới mở rộng lập luận này cho mọi trường số, và chỉ ra rằng nhóm lớp của $\mathcal{O}_L$ luôn hữu hạn. Đây là một định lý của T2 Algebraic Number Theory. Với các miền Dedekind khác, nhóm lớp có thể vô hạn.
+Các phép thử tìm được các phần tử sinh $\sqrt{-5}$ với $p = 5$ và $3 + 2\sqrt{-5}$ với $p = 29$, và không tìm được phần tử nào với $2$, $3$, $7$ và $23$. Định lý Minkowski về các điểm dàn mở rộng lập luận này cho mọi trường số, và chỉ ra rằng nhóm lớp của $\mathcal{O}_L$ luôn hữu hạn. Đây là một định lý của T2 Algebraic Number Theory. Với các miền Dedekind khác, nhóm lớp có thể vô hạn.
 
 ::: check chk:dede-class-group
 1. Iđêan $PQ$ có phải là iđêan chính không? Còn $PQQ'$ thì sao?

@@ -205,10 +205,10 @@ n  cuts  rules  cut-free  G4ip
 10 10    121    10231     30723
 ```
 
-@fig:cutel-growth vẽ ba cột này. Mệnh đề nói về đầu ra của một thuật toán. Nó không nói rằng mọi phép suy dẫn không có phép cắt của $\Gamma_n \Rightarrow q_n$ đều lớn, và ta không chứng minh điều đó ở đây. Từ $n = 3$ trở đi, các phép suy dẫn mà G4ip tìm được còn lớn hơn nữa, và tỉ số của chúng với cột không có phép cắt tăng theo $n$ (@exr:cutel-growth-g4ip), vì bộ chứng minh tách trường hợp trên các phép tuyển mà không dùng bổ đề. Mỗi phép cắt trong $D_n$ có công thức cắt là một nguyên tử, nên sự tăng trưởng đến từ việc sao chép chứ không phải từ trường hợp chính. Với các công thức cắt phức hợp, và trong logic vị từ, sự tăng trưởng có thể lớn hơn nhiều; [@troelstra2000] đưa ra các chặn.
+@fig:cutel-growth vẽ ba cột này. Mệnh đề nói về đầu ra của một thuật toán. Nó không nói rằng mọi phép suy dẫn không có phép cắt của $\Gamma_n \Rightarrow q_n$ đều lớn, và ta không chứng minh điều đó ở đây. Từ $n = 3$ trở đi, các phép suy dẫn mà G4ip tìm được còn lớn hơn nữa, và tỉ số của chúng với cột không có phép cắt tăng theo $n$ (@exr:cutel-growth-g4ip), vì bộ chứng minh tách trường hợp trên các phép tuyển mà không dùng bổ đề. Mỗi phép cắt trong $D_n$ có công thức cắt là một nguyên tử, nên sự tăng trưởng đến từ việc sao chép chứ không phải từ trường hợp chính. Với các công thức cắt phức hợp, và trong logic vị từ, sự tăng trưởng có thể lớn hơn nhiều; [@troelstra2000] đưa ra các cận.
 
 ::: figure fig:cutel-growth {fig=f7-cutel-growth width=0.8}
-Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang logarit, với $n = 0, \ldots, 10$. Đó là phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
+Kích thước của ba phép suy dẫn của $\Gamma_n \Rightarrow q_n$, theo thang lôgarit, với $n = 0, \ldots, 10$. Đó là phép suy dẫn $D_n$ với $n$ phép cắt ($12n + 1$ quy tắc), phép suy dẫn không có phép cắt được tạo ra từ nó bởi @alg:cutel-eliminate ($10 \cdot 2^n - 9$ quy tắc), và phép suy dẫn mà bộ chứng minh G4ip tìm được. Các giá trị là những giá trị được in ra bởi `seq -growth 10`.
 :::
 
 ::: check chk:cutel-hauptsatz

@@ -98,8 +98,8 @@ Một dãy hữu hạn các số tự nhiên là một hàm $f \colon n \to \ome
 ::: exercise exr:zrel-kuratowski-order {level=4 source=kuratowski1921}
 Bài báo năm 1921 của Kuratowski [@kuratowski1921] mô tả một thứ tự trên một tập $M$ bằng một họ $\mathcal{M}$ các tập con của $M$. Trong các điều kiện của ông có các điều kiện sau: (a) hai thành viên bất kỳ của $\mathcal{M}$ so sánh được theo $\subseteq$; (b) với $x, y \in M$ phân biệt, có một thành viên của $\mathcal{M}$ chứa một trong hai phần tử mà không chứa phần tử kia. Sau đó ông đặt $x < y$ khi có một thành viên của $\mathcal{M}$ chứa $y$ mà không chứa $x$.
 
-1. Cho $\mathcal{M}$ thỏa (a) và (b). Chứng tỏ rằng $<$ là một thứ tự toàn phần chặt trên $M$: nó không phản xạ, bắc cầu, và hai phần tử phân biệt bất kỳ đều so sánh được.
-2. Cho $<$ là một thứ tự toàn phần chặt trên một tập hữu hạn $M$, và gọi $\mathcal{M}$ là họ các đoạn cuối $\{y \in M : x \le y\}$ với $x \in M$. Chứng tỏ rằng $\mathcal{M}$ thỏa (a) và (b) và cho lại thứ tự $<$.
+1. Cho $\mathcal{M}$ thỏa (a) và (b). Chứng tỏ rằng $<$ là một thứ tự toàn phần ngặt trên $M$: nó không phản xạ, bắc cầu, và hai phần tử phân biệt bất kỳ đều so sánh được.
+2. Cho $<$ là một thứ tự toàn phần ngặt trên một tập hữu hạn $M$, và gọi $\mathcal{M}$ là họ các đoạn cuối $\{y \in M : x \le y\}$ với $x \in M$. Chứng tỏ rằng $\mathcal{M}$ thỏa (a) và (b) và cho lại thứ tự $<$.
 3. Ở phần sau của bài báo, Kuratowski lấy cặp có thứ tự với $a$ đứng trước là họ $\{\{a, b\}, \{a\}\}$. Chứng tỏ rằng đây là cặp Kuratowski $(a, b)$, và rằng nó là họ các đoạn đầu $\{y : y \le x\}$ của thứ tự có $a < b$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tiền điều kiện
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "6c2bd59d"
+source_hash: "30a40208"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ma trận $M^{-1} A$ không đối xứng, nên ta không thể áp dụng trự
 
 ::: proposition prop:itm-pcg (Phương pháp gradient liên hợp có tiền điều kiện)
 Cho $A$ và $M$ đối xứng xác định dương. Bắt đầu từ $x_0 = 0$, $r_0 = b$, $z_0 = M^{-1} r_0$, $p_0 = z_0$, và tính với $k = 0, 1, \dots$
-$$ \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \quad z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . $$ {#eq:itm-pcg}
+$$ \begin{gathered} \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \\[4pt] z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . \end{gathered} $$ {#eq:itm-pcg}
 Với mọi phân tích $M = C C^{\mathsf T}$, các vectơ $C^{\mathsf T} x_k$ là các bước lặp của phương pháp gradient liên hợp cho $\hat{A} y = C^{-1} b$. Vậy, với $\hat{\kappa} = \kappa(M^{-1} A)$,
 $$ \lVert x^{*} - x_k \rVert_A \le 2 \left( \frac{\sqrt{\hat{\kappa}} - 1}{\sqrt{\hat{\kappa}} + 1} \right)^{k} \lVert x^{*} \rVert_A . $$
 :::
@@ -72,7 +72,7 @@ trong đó một số hạng bị bỏ đi khi điểm lân cận nằm trên bi
 @fig:itm-preconditioning cho thấy số bước của phương pháp gradient liên hợp có và không có IC(0) trên bài toán mẫu. Các số bước là 17, 29, 52 và 100 so với 28, 59, 119 và 239 với $m = 16, 32, 64, 128$. Cả hai tăng như $h^{-1}$: IC(0) không thay đổi bậc của $\kappa(M^{-1} A)$, vẫn khoảng $h^{-2}$, nhưng nó giảm hằng số.
 
 ::: figure fig:itm-preconditioning {fig=c1-itm-preconditioning width=0.75}
-Số bước gradient liên hợp để giảm phần dư $10^{8}$ lần trên bài toán mẫu theo $h$, trên các thang logarit, không có bộ tiền điều kiện (màu đen) và với IC(0) (màu nhấn). Cả hai đường có hệ số góc khoảng $-1$. Bộ tiền điều kiện giảm số bước từ 1.6 đến 2.4 lần.
+Số bước gradient liên hợp để giảm phần dư $10^{8}$ lần trên bài toán mẫu theo $h$, trên các thang lôgarit, không có bộ tiền điều kiện (màu đen) và với IC(0) (màu nhấn). Cả hai đường có hệ số góc khoảng $-1$. Bộ tiền điều kiện giảm số bước từ 1.6 đến 2.4 lần.
 :::
 
 Một bước IC(0) tốn khoảng $26n$ flop so với $16n$, nên khối lượng tính toán giảm khoảng $1.5$ lần với $m = 128$. Các bộ tiền điều kiện tốt hơn giữ nhiều phần lấp đầy hơn hoặc thay đổi đường chéo, như phân tích Cholesky không đầy đủ có hiệu chỉnh, điều này làm cho $\hat{\kappa}$ có bậc $h^{-1}$ [@saad2003]. Các bộ tiền điều kiện [đa lưới]{.idx} làm cho nó không phụ thuộc vào $h$.
@@ -80,7 +80,7 @@ Một bước IC(0) tốn khoảng $26n$ flop so với $16n$, nên khối lượ
 @fig:itm-work tổng hợp cả chương. Nó cho thấy khối lượng tính toán $W$, tính bằng flop, để giảm phần dư $10^{8}$ lần trên bài toán mẫu theo $n = m^{2}$. Jacobi, Gauss-Seidel và phân tích Cholesky băng tăng như $n^{2}$. SOR tối ưu, phương pháp gradient liên hợp và IC(0) tăng như $n^{3/2}$. Với $n = 16{,}384$, các phương pháp lặp nhanh rẻ hơn phân tích Cholesky khoảng bốn lần, và khoảng cách tăng theo $n$.
 
 ::: figure fig:itm-work {fig=c1-itm-work width=0.85}
-Khối lượng tính toán $W$ tính bằng flop để giảm phần dư của bài toán mẫu $10^{8}$ lần, theo $n = m^{2}$ với $m = 16, 32, 64, 128$, trên các thang logarit. Số bước của SOR, phương pháp gradient liên hợp và IC(0) được đo; số bước của Jacobi và Gauss-Seidel được dự đoán từ bán kính phổ. Một bước tốn $6n$ (Jacobi, Gauss-Seidel), $8n$ (SOR), $16n$ (gradient liên hợp) hoặc $26n$ flop (IC(0)). Phân tích Cholesky băng tốn khoảng $n m^{2} + 4nm$ flop.
+Khối lượng tính toán $W$ tính bằng flop để giảm phần dư của bài toán mẫu $10^{8}$ lần, theo $n = m^{2}$ với $m = 16, 32, 64, 128$, trên các thang lôgarit. Số bước của SOR, phương pháp gradient liên hợp và IC(0) được đo; số bước của Jacobi và Gauss-Seidel được dự đoán từ bán kính phổ. Một bước tốn $6n$ (Jacobi, Gauss-Seidel), $8n$ (SOR), $16n$ (gradient liên hợp) hoặc $26n$ flop (IC(0)). Phân tích Cholesky băng tốn khoảng $n m^{2} + 4nm$ flop.
 :::
 
 ## Các hệ không đối xứng
@@ -96,7 +96,7 @@ Cho $A$ khả nghịch. Phương pháp phần dư cực tiểu tổng quát, **G
 
 GMRES dựng một cơ sở trực chuẩn của $\mathcal{K}_k(A, b)$ bằng quá trình Arnoldi của Tập A2 (@prop:nla-arnoldi), rồi giải một bài toán bình phương tối thiểu nhỏ [@saad1986]. Giống phương pháp gradient liên hợp, nó kết thúc sau nhiều nhất $n$ bước trong số học chính xác, và phần dư của nó là $\min \lVert p(A) b \rVert_2$ trên $p \in \mathcal{P}_k$. Khác với phương pháp gradient liên hợp, nó không có hệ thức truy hồi ngắn: bước $k$ cần cả $k$ vectơ cơ sở, nên khối lượng tính toán và bộ nhớ tăng theo $k$. Trong thực tế, người ta khởi động lại nó sau một số bước cố định, và phương pháp khởi động lại có thể bị chững lại.
 
-Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, chặn này nói chung không đúng, và các trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
+Ví dụ: với một ma trận chuẩn tắc $A$, phần dư GMRES thỏa mãn $\lVert r_k \rVert_2 \le \min_{p \in \mathcal{P}_k} \max_i \lvert p(\lambda_i) \rvert \, \lVert b \rVert_2$. Phản ví dụ: với một ma trận xa ma trận chuẩn tắc, cận này nói chung không đúng, và các trị riêng không quyết định tốc độ của GMRES [@greenbaum1997].
 
 ::: check chk:itm-preconditioning
 1. Vì sao $M = A$ làm cho phương pháp gradient liên hợp có tiền điều kiện kết thúc sau một bước, và vì sao nó vô dụng?

@@ -25,7 +25,12 @@ assert NULL == [min(k, 4) for k in range(5)]
 H = 0.62
 
 
-@figure("a1-rank-nullity", size=(3.9, 1.9), aspect="auto")
+ALT = ("Five bars of length 4 on a scale from 0 to 4, for D to the 0 up to D to the 4, each split into a tinted "
+       "rank part and a grey nullity part: 4 and 0, labelled rank 4; 3 and 1; 2 and 2; 1 and 3; 0 and 4, labelled "
+       "nullity 4.")
+
+
+@figure("a1-rank-nullity", size=(3.9, 1.9), aspect="auto", alt=ALT)
 def rank_nullity(c):
     for k, (r, n) in enumerate(zip(RANKS, NULL, strict=True)):
         y = -k

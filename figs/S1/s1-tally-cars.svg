@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.83pt" height="79.29pt" viewBox="0 0 363.83 79.29">
 <!-- figure s1-tally-cars from figs/S1/s1-tally-cars.py, function tally_cars; fig:tally-cars -->
-<metadata id="m3-figure">{"name": "s1-tally-cars", "source": "figs/S1/s1-tally-cars.py", "function": "tally_cars", "labels": ["fig:tally-cars"], "sha256": "e87da13e4550b48fb80423e4d30314cbbdea5c9175dd182e529a092155c5afcd"}</metadata>
+<metadata id="m3-figure">{"name": "s1-tally-cars", "source": "figs/S1/s1-tally-cars.py", "function": "tally_cars", "labels": ["fig:tally-cars"], "sha256": "51bf0f4e2d31f1a2ead09f433b58283c6beeadd5a6c1e12d61df77431b23b6d5", "alt": "A road with two lanes and 4 cars in each lane, 8 cars in all. Beside it, tally marks: 4 upright marks with a fifth mark across them, then 3 more marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

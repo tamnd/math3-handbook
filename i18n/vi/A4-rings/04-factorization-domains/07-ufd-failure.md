@@ -34,10 +34,10 @@ Chuẩn là $N(a + b\sqrt{-3}) = a^2 + 3b^2$, và không phần tử nào có ch
 
 Bây giờ đặt $\omega = (-1 + \sqrt{-3})/2$, một nghiệm của $x^2 + x + 1$. Vành $\mathbb{Z}[\omega]$ các *số nguyên Eisenstein* chứa $\mathbb{Z}[\sqrt{-3}]$ như một vành con có chỉ số 2. Nó có sáu phần tử khả nghịch $\pm 1, \pm \omega, \pm \omega^2$, và
 $$ 1 + \sqrt{-3} = -2\omega^2, \qquad 1 - \sqrt{-3} = -2\omega . $$
-Trong $\mathbb{Z}[\omega]$ hai phân tích của $4$ là như nhau, sai khác các phần tử khả nghịch. Thật ra $\mathbb{Z}[\omega]$ là miền Euclid với chuẩn (@exr:ufd-eisenstein-integers), nên nó là một UFD. Vành $\mathbb{Z}[\sqrt{-3}]$ thiếu một nửa các điểm lưới, và cùng với chúng là các phần tử khả nghịch nối hai phân tích lại với nhau. @fig:ufd-sqrt-minus-three cho thấy cả hai lưới.
+Trong $\mathbb{Z}[\omega]$ hai phân tích của $4$ là như nhau, sai khác các phần tử khả nghịch. Thật ra $\mathbb{Z}[\omega]$ là miền Euclid với chuẩn (@exr:ufd-eisenstein-integers), nên nó là một UFD. Vành $\mathbb{Z}[\sqrt{-3}]$ thiếu một nửa các điểm dàn, và cùng với chúng là các phần tử khả nghịch nối hai phân tích lại với nhau. @fig:ufd-sqrt-minus-three cho thấy cả hai dàn.
 
 ::: figure fig:ufd-sqrt-minus-three {fig=a4-ufd-sqrt-minus-three width=0.9}
-Trái: lưới $\mathbb{Z}[\sqrt{-3}]$ dưới dạng các chấm đặc, nằm trong lưới tam giác $\mathbb{Z}[\omega]$, mà các điểm còn lại là các chấm rỗng. Đường tròn bán kính 2 đi qua $\pm 2$ và $\pm 1 \pm \sqrt{-3}$. Phải: sáu phần tử khả nghịch của $\mathbb{Z}[\omega]$ trên đường tròn đơn vị, cùng với $2$ và các phần tử liên kết của nó $-2\omega = 1 - \sqrt{-3}$ và $-2\omega^2 = 1 + \sqrt{-3}$.
+Trái: dàn $\mathbb{Z}[\sqrt{-3}]$ dưới dạng các chấm đặc, nằm trong dàn tam giác $\mathbb{Z}[\omega]$, mà các điểm còn lại là các chấm rỗng. Đường tròn bán kính 2 đi qua $\pm 2$ và $\pm 1 \pm \sqrt{-3}$. Phải: sáu phần tử khả nghịch của $\mathbb{Z}[\omega]$ trên đường tròn đơn vị, cùng với $2$ và các phần tử liên kết của nó $-2\omega = 1 - \sqrt{-3}$ và $-2\omega^2 = 1 + \sqrt{-3}$.
 :::
 
 Euler đã dùng các số $a + b\sqrt{-3}$ trong chứng minh của ông rằng $x^3 + y^3 = z^3$ không có nghiệm nguyên dương, và ông dùng chúng như thể chúng phân tích duy nhất [@euler1770]. Bước này là lỗ hổng trong chứng minh của ông. Có thể sửa nó bằng các số nguyên Eisenstein.

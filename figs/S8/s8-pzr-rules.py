@@ -16,7 +16,12 @@ from mhb.figlib.school import kid, number_track
 from s8kit_pzr import check, hidden, people, tower
 
 
-@figure("s8-pzr-hands", size=(FULL, 1.5), panels=4)
+ALT_PZR_HANDS = ("Four panels of round counters for people, with a straight line joining every pair. (a) 2 people, "
+                 "1 line. (b) 3 people in a triangle, 3 lines. (c) 4 people in a diamond, 6 lines including both "
+                 "diagonals. (d) 5 people in a pentagon, 10 lines making a star inside.")
+
+
+@figure("s8-pzr-hands", size=(FULL, 1.5), panels=4, alt=ALT_PZR_HANDS)
 def hands(*cv):
     for c, n in zip(cv, (2, 3, 4, 5)):
         kid(c, "normalsize")
@@ -33,7 +38,13 @@ STEPS = [("Think of a number.", 1, 0, "n", lambda v: v),
          ("Take away your number.", 0, 3, "3", None)]
 
 
-@figure("s8-pzr-trick", size=(FULL, 2.9))
+ALT_PZR_TRICK = ("A table of six steps, showing boxes n and dots, a letter form, and Kim's 7. Think of a number: 1 "
+                 "box, n, 7. Add 5: 1 box, 5 dots, n + 5, 12. Double it: 2 boxes, 10 dots, 2 times n + 10, 24. Take "
+                 "away 4: 2 boxes, 6 dots, 2 times n + 6, 20. Halve it: 1 box, 3 dots, n + 3, 10. Take away your "
+                 "number: 3 dots, 3, 3.")
+
+
+@figure("s8-pzr-trick", size=(FULL, 2.9), alt=ALT_PZR_TRICK)
 def trick(c):
     kid(c, "normalsize")
     s, dy = 0.36, 0.5
@@ -67,7 +78,12 @@ def play(pegs, moves):
     return out
 
 
-@figure("s8-pzr-two", size=(FULL, 1.25), panels=4)
+ALT_PZR_TWO = ("Four panels, each with three pegs A, B and C on a base. (a) Start: a small disc on a big disc on "
+               "peg A. (b) Move 1: the big disc on A, the small disc on B. (c) Move 2: the small disc on B, the big "
+               "disc on C. (d) Move 3: both discs on C, the small one on top.")
+
+
+@figure("s8-pzr-two", size=(FULL, 1.25), panels=4, alt=ALT_PZR_TWO)
 def two(*cv):
     states = [[[2, 1], [], []]] + play([[2, 1], [], []], [(0, 1), (0, 2), (1, 2)])
     check("end", states[-1], [[], [], [2, 1]])
@@ -78,7 +94,13 @@ def two(*cv):
         c.caption = cap
 
 
-@figure("s8-pzr-three", size=(FULL, 1.35), panels=4)
+ALT_PZR_THREE = ("Four panels, each with pegs A, B and C and three discs: small, middle and big. (a) Start: all "
+                 "three on A, smallest on top. (b) After 3 moves: the big disc on A, the middle and small discs on "
+                 "B. (c) After 4 moves: the middle and small discs on B, the big disc on C. (d) After 7 moves: all "
+                 "three on C.")
+
+
+@figure("s8-pzr-three", size=(FULL, 1.35), panels=4, alt=ALT_PZR_THREE)
 def three(*cv):
     start = [[3, 2, 1], [], []]
     moves = [(0, 2), (0, 1), (2, 1), (0, 2), (1, 0), (1, 2), (0, 2)]
@@ -93,7 +115,11 @@ def three(*cv):
         c.caption = cap
 
 
-@figure("s8-pzr-track", size=(FULL, 0.95))
+ALT_PZR_TRACK = ("A row of 21 boxes numbered 1 to 21. Boxes 1, 5, 9, 13, 17 and 21 are shaded, and curved arrows "
+                 "marked +4 jump from each shaded box to the next.")
+
+
+@figure("s8-pzr-track", size=(FULL, 0.95), alt=ALT_PZR_TRACK)
 def track(c):
     kid(c, "normalsize")
     win = [n for n in range(1, 22) if n % 4 == 1]

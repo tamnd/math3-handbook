@@ -47,7 +47,7 @@ Với $k \le n$, các cặp $(X_k, S_n)$ và $(X_1, S_n)$ có cùng phân phối
 Theo @thm:mconv-backward, $S_n / n \to L$ hầu chắc chắn và trong $L^1$. Với mỗi $k$, $L = \lim_n (X_{k+1} + \cdots + X_n)/n$, nên $L$ là một biến đuôi của dãy. Theo @prop:indep-tail-constant, nó là một hằng số $c$, và $c = \mathbb{E}[L] = \lim_n \mathbb{E}[S_n / n] = \mu$ nhờ sự hội tụ trong $L^1$.
 :::
 
-Mỗi biến cố của $\mathcal{G}_\infty$ đều khả hoán (@def:indep-exchangeable), vì một hoán vị của $X_1, \ldots, X_n$ không làm thay đổi $S_n$ hay các biến sau đó. Vậy luật Hewitt-Savage (@thm:indep-hewitt-savage) cũng chỉ ra rằng $\mathcal{G}_\infty$ là tầm thường, và cho $L = \mu$ theo một cách thứ hai.
+Mỗi biến cố của $\mathcal{G}_\infty$ đều hoán đổi được (@def:indep-exchangeable), vì một hoán vị của $X_1, \ldots, X_n$ không làm thay đổi $S_n$ hay các biến sau đó. Vậy luật Hewitt-Savage (@thm:indep-hewitt-savage) cũng chỉ ra rằng $\mathcal{G}_\infty$ là tầm thường, và cho $L = \mu$ theo một cách thứ hai.
 
 Cùng phương pháp đó chứng minh một định lý của de Finetti [@definetti1937]. Bình Pólya không phải là một dãy độc lập cùng phân phối, nhưng các lần rút của nó hoán đổi được: theo @eq:mconv-mixture, khi $M_\infty = \theta$, chúng là các đồng xu độc lập với xác suất ra bi đỏ là $\theta$. Định lý de Finetti nói rằng mỗi dãy vô hạn hoán đổi được gồm các số $0$ và $1$ đều có dạng này.
 

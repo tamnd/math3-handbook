@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.59pt" height="111.69pt" viewBox="0 0 238.59 111.69">
 <!-- figure s2-break-pitfall from figs/S2/s2-break-pitfall.py, function pitfall; fig:break-pitfall -->
-<metadata id="m3-figure">{"name": "s2-break-pitfall", "source": "figs/S2/s2-break-pitfall.py", "function": "pitfall", "labels": ["fig:break-pitfall"], "sha256": "9fb9f1b4611b1843558853b1fd7fd74c45f5ab3d6869dac36999d1f74a879bf4"}</metadata>
+<metadata id="m3-figure">{"name": "s2-break-pitfall", "source": "figs/S2/s2-break-pitfall.py", "function": "pitfall", "labels": ["fig:break-pitfall"], "sha256": "388e9d5c7de4d7fcd3759c0b26805f769f808c86ef20bf32292ee2ccd13af100", "alt": "(a) Kết quả của Ben: 52 trừ 17 theo cột, dưới gạch ngang là 45. (b) Cộng ngược lại: 45 cộng 17 theo cột, có số 1 nhớ nhỏ ở trên hàng chục, dưới gạch ngang là 62."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

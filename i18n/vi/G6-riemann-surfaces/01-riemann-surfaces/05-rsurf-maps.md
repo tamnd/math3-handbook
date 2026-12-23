@@ -21,17 +21,17 @@ Một ánh xạ chỉnh hình $F$ là hằng trên một tập mở khác rỗng
 ::: theorem thm:rsurf-local-normal-form (Dạng chuẩn tắc địa phương)
 Cho $F \colon X \to Y$ là một ánh xạ chỉnh hình khác hằng, và cho $p \in X$. Có một số nguyên $k \ge 1$ duy nhất, một bản đồ $z$ có tâm tại $p$ và một bản đồ $w$ có tâm tại $F(p)$ sao cho trong các bản đồ này $F$ có dạng
 $$ w = z^k $$ {#eq:rsurf-normal-form}
-Mỗi điểm gần $F(p)$, khác $F(p)$, có đúng $k$ tạo ảnh gần $p$.
+Mỗi điểm gần $F(p)$, khác $F(p)$, có đúng $k$ nghịch ảnh gần $p$.
 :::
 
 ::: proof
-Lấy các bản đồ $\varphi$ có tâm tại $p$ và $w$ có tâm tại $F(p)$, và đặt $g = w \circ F \circ \varphi^{-1}$ gần $0$. Khi đó $g(0) = 0$, và theo đoạn văn ở trên, $g$ không là hằng gần $0$. Vậy $g$ có một không điểm cấp $k \ge 1$ nào đó tại $0$. Theo @thm:argp-local-form, $g = h^k$ trên một đĩa quanh $0$, với $h(0) = 0$ và $h'(0) \ne 0$. Vậy $h$ đơn diệp trên một đĩa nhỏ hơn, có ánh xạ ngược chỉnh hình theo @thm:argp-inverse, và $z = h \circ \varphi$ là một bản đồ có tâm tại $p$. Nếu $u = \varphi(x)$ và $z = h(u)$ thì $w(F(x)) = g(u) = h(u)^k = z^k$, tức là @eq:rsurf-normal-form. Một điểm $w_0 \neq 0$ gần $0$ có đúng $k$ tạo ảnh là các $z$ thỏa $z^k = w_0$, tất cả đều gần $0$. Số đếm này như nhau với mọi bản đồ, nên $k$ là duy nhất.
+Lấy các bản đồ $\varphi$ có tâm tại $p$ và $w$ có tâm tại $F(p)$, và đặt $g = w \circ F \circ \varphi^{-1}$ gần $0$. Khi đó $g(0) = 0$, và theo đoạn văn ở trên, $g$ không là hằng gần $0$. Vậy $g$ có một không điểm cấp $k \ge 1$ nào đó tại $0$. Theo @thm:argp-local-form, $g = h^k$ trên một đĩa quanh $0$, với $h(0) = 0$ và $h'(0) \ne 0$. Vậy $h$ đơn diệp trên một đĩa nhỏ hơn, có ánh xạ ngược chỉnh hình theo @thm:argp-inverse, và $z = h \circ \varphi$ là một bản đồ có tâm tại $p$. Nếu $u = \varphi(x)$ và $z = h(u)$ thì $w(F(x)) = g(u) = h(u)^k = z^k$, tức là @eq:rsurf-normal-form. Một điểm $w_0 \neq 0$ gần $0$ có đúng $k$ nghịch ảnh là các $z$ thỏa $z^k = w_0$, tất cả đều gần $0$. Số đếm này như nhau với mọi bản đồ, nên $k$ là duy nhất.
 :::
 
 @fig:rsurf-local-form vẽ trường hợp $k = 3$.
 
 ::: figure fig:rsurf-local-form {fig=g6-rsurf-local-form width=0.9}
-Dạng chuẩn tắc địa phương $w = z^3$. (a) Ba hình quạt góc $2 \pi / 3$ trong đĩa $z$, mỗi hình quạt được biến lên toàn bộ đĩa $w$ bỏ đi một tia, và ba tạo ảnh của điểm $w_0 = 0.5 i$. (b) Đĩa $w$ cùng điểm $w_0$. Một đường tròn nhỏ quanh $0$ trong đĩa $z$ được biến thành một đường tròn quấn ba lần quanh $0$.
+Dạng chuẩn tắc địa phương $w = z^3$. (a) Ba hình quạt góc $2 \pi / 3$ trong đĩa $z$, mỗi hình quạt được biến lên toàn bộ đĩa $w$ bỏ đi một tia, và ba nghịch ảnh của điểm $w_0 = 0.5 i$. (b) Đĩa $w$ cùng điểm $w_0$. Một đường tròn nhỏ quanh $0$ trong đĩa $z$ được biến thành một đường tròn quấn ba lần quanh $0$.
 :::
 
 Dạng @eq:rsurf-normal-form là **dạng chuẩn tắc địa phương** của $F$ tại $p$, và số nguyên $k$ là *bội* của $F$ tại $p$. Trong các bản đồ, số này là cấp của không điểm của $g$ tại $0$, nên nó bằng $1$ khi và chỉ khi $g'(0) \neq 0$. Chương 2 đếm các điểm mà tại đó $k > 1$. Một ánh xạ chỉnh hình đơn ánh có $k = 1$ tại mọi điểm, nên nó là một song chỉnh hình địa phương, và ánh xạ ngược của nó chỉnh hình trong các bản đồ theo @thm:argp-inverse. Vậy một ánh xạ chỉnh hình song ánh là song chỉnh hình.
@@ -75,7 +75,7 @@ Vậy một hàm phân hình trên một mặt compact $X$ nhận mọi giá tr�
 :::
 
 ::: proof
-Phần 2. Cho $F$ là một tự đẳng cấu của $\mathbb{C}$, tức một hàm nguyên đơn ánh. Giả sử $\infty$ là một điểm bất thường cốt yếu của $F$. Theo @thm:rsurf-open-mapping, tập $F(\{ |z| < 1 \})$ mở và khác rỗng. Theo @thm:laur-casorati-weierstrass, áp dụng cho $F(1/w)$, tập $F(\{ |z| > 1 \})$ trù mật, nên nó giao với $F(\{ |z| < 1 \})$. Điều này mâu thuẫn với tính đơn ánh. Vậy $\infty$ là một cực điểm, vì $F$ khác hằng, và $F$ là một đa thức bậc $m \ge 1$ nào đó theo @thm:laur-entire-polynomial. Nếu $m \ge 2$ thì $F'$ có một không điểm $z_0$, và $F$ có bội ít nhất $2$ tại $z_0$. Khi đó theo @thm:rsurf-local-normal-form, $F$ không đơn ánh gần $z_0$. Vậy $m = 1$. Ngược lại, mỗi ánh xạ $az + b$ với $a \ne 0$ có ánh xạ ngược $(w - b)/a$.
+Phần 2. Cho $F$ là một tự đẳng cấu của $\mathbb{C}$, tức một hàm nguyên đơn ánh. Giả sử $\infty$ là một điểm kỳ dị cốt yếu của $F$. Theo @thm:rsurf-open-mapping, tập $F(\{ |z| < 1 \})$ mở và khác rỗng. Theo @thm:laur-casorati-weierstrass, áp dụng cho $F(1/w)$, tập $F(\{ |z| > 1 \})$ trù mật, nên nó giao với $F(\{ |z| < 1 \})$. Điều này mâu thuẫn với tính đơn ánh. Vậy $\infty$ là một cực điểm, vì $F$ khác hằng, và $F$ là một đa thức bậc $m \ge 1$ nào đó theo @thm:laur-entire-polynomial. Nếu $m \ge 2$ thì $F'$ có một không điểm $z_0$, và $F$ có bội ít nhất $2$ tại $z_0$. Khi đó theo @thm:rsurf-local-normal-form, $F$ không đơn ánh gần $z_0$. Vậy $m = 1$. Ngược lại, mỗi ánh xạ $az + b$ với $a \ne 0$ có ánh xạ ngược $(w - b)/a$.
 
 Phần 1. Một ánh xạ Möbius $T$ là một hàm hữu tỉ, nên nó là một ánh xạ chỉnh hình $\mathbb{P}^1 \to \mathbb{P}^1$. Theo @thm:conf-mobius-group, ánh xạ ngược của nó là một ánh xạ Möbius, nên $T$ là một tự đẳng cấu. Cho $F$ là một tự đẳng cấu của $\mathbb{P}^1$, và chọn một ánh xạ Möbius $T$ với $T(F(\infty)) = \infty$, chẳng hạn $T(z) = 1/(z - F(\infty))$ nếu $F(\infty) \neq \infty$. Khi đó $T \circ F$ giữ cố định $\infty$, nên nó biến $\mathbb{C}$ song chỉnh hình lên $\mathbb{C}$. Theo phần 2, $T \circ F(z) = az + b$, và $F = T^{-1} \circ (az + b)$ là một ánh xạ Möbius.
 

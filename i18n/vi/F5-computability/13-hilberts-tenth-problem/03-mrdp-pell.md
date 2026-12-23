@@ -26,7 +26,7 @@ $$ x_{m + 1} = 2a \, x_m - x_{m - 1} , \qquad y_{m + 1} = 2a \, y_m - y_{m - 1} 
 Theo công thức cộng, $y_{m + 1} = x_m + a y_m > y_m$, nên $y_n$ tăng và $y_n \ge n$, và tương tự $x_n$ tăng. Khi đó hệ thức truy hồi cho $(2a - 1) y_m \le y_{m + 1} \le 2a \, y_m$, nên $(2a - 1)^n \le y_{n + 1} \le (2a)^n$ (@fig:mrdp-growth). Một ước chung của $x_n$ và $y_n$ chia hết $x_n^2 - d y_n^2 = 1$, nên $\gcd(x_n, y_n) = 1$.
 
 ::: figure fig:mrdp-growth {fig=f5-mrdp-growth width=0.9}
-$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang logarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
+$y_n(a)$ với $a = 2, 4, 10$ và $1 \le n \le 12$, trên thang lôgarit. Mỗi dãy nằm giữa hai đường $(2a - 1)^{n - 1}$ và $(2a)^{n - 1}$, nên độ dốc cho biết $a$.
 :::
 
 ::: theorem thm:mrdp-pell-solutions (Mọi nghiệm)
@@ -93,7 +93,7 @@ Bổ đề bước xuống với $a = 2$ và $n = 3$, với $x_3 = 26$. Hàng tr
 Đầu vào: $a \ge 2$ và một cận $N$.
 
 1. Đặt $x_0 = 1$, $x_1 = a$, $y_0 = 0$, $y_1 = 1$, và tính $x_k, y_k$ với $k \le N$ theo các hệ thức truy hồi, bằng số nguyên lớn.
-2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các chặn của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
+2. Kiểm tra $x_k^2 - d y_k^2 = 1$, các công thức cộng, các cận của $y_k$, và các phần 1, 3 và 4 của @prop:mrdp-congruences với mọi chỉ số đến $N$. Kiểm tra phần 5 và @prop:mrdp-step-down theo môđun $x_m$ với mỗi $m$ có $4m \le N$.
 :::
 
 `CheckPell` chạy các phép kiểm tra với mọi $a \le 20$ với $N = 50$ và không gặp lỗi nào, và `TestShift` kiểm tra phần 2.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.09pt" height="124.09pt" viewBox="0 0 373.09 124.09">
 <!-- figure s2-head-two-ways from figs/S2/s2-head-two-ways.py, function twoways; fig:head-two-ways -->
-<metadata id="m3-figure">{"name": "s2-head-two-ways", "source": "figs/S2/s2-head-two-ways.py", "function": "twoways", "labels": ["fig:head-two-ways"], "sha256": "f56b789d26b01776da3a1a7b395e84e29f2d0bedb1e8de523b4748108e033c5c"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-two-ways", "source": "figs/S2/s2-head-two-ways.py", "function": "twoways", "labels": ["fig:head-two-ways"], "sha256": "ba9e66f2c6195140eb0554ed1ce6d6211401b57d9a48635bd2da76107fdaadbf", "alt": "Hai tia số trống từ 58 đến 94, tia này ở trên tia kia. (a) Lan: bước nhảy lớn +30 từ 58 đến 88, rồi +2 đến 90, rồi +4 đến 94. (b) Kim: bước nhảy +2 từ 58 đến 60, rồi bước lớn +30 đến 90, rồi +4 đến 94."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

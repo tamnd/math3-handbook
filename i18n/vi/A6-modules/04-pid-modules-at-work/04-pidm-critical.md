@@ -58,7 +58,7 @@ còn việc xóa đỉnh $2$ cho một ma trận khác, cũng có định thức
 3. trả về các phần tử đường chéo lớn hơn $1$, cùng tích của chúng
 :::
 
-Các bước 2 và 3 trong `examples/A6/pidwork`, ở đó `StructureOf` của gói `smith` trả về các nhân tử bất biến của một biểu diễn:
+Các bước 2 và 3 trong `examples/A6/pidwork`, ở đó `StructureOf` của gói `smith` trả về các nhân tử bất biến của một trình bày:
 
 ```go file=examples/A6/pidwork/pidwork.go region=critical
 st := smith.StructureOf(g.Reduced(g.N - 1))

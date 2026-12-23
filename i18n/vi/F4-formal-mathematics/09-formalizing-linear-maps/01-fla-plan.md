@@ -32,7 +32,7 @@ A1, Chương 6 có bảy mục. Chương này hình thức hóa phần cốt lõ
 | @thm:composition-matrix | ma trận của một hợp là tích | 9.4 |
 | @def:rank-of-map, @def:nullity | số chiều của ảnh và của hạt nhân | 9.5 |
 | @thm:rank-nullity-maps | $\dim V = \dim \ker T + \dim \operatorname{im} T$ | 9.6 |
-| @cor:dimension-bounds | các chặn cho số chiều | @exr:fla-dimension-bounds |
+| @cor:dimension-bounds | các cận cho số chiều | @exr:fla-dimension-bounds |
 | @cor:injective-iff-surjective | đơn ánh là toàn ánh | 9.7 |
 | @thm:isomorphic-iff-dimension | đẳng cấu khi và chỉ khi có cùng số chiều | 9.7 |
 

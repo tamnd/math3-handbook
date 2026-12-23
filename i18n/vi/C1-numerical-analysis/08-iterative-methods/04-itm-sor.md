@@ -52,7 +52,7 @@ Phản ví dụ: SOR với $\omega = 2$ không phải là một phương pháp h
 
 ## Những tham số nào có thể dùng được
 
-::: proposition prop:itm-kahan-bound (Chặn của Kahan)
+::: proposition prop:itm-kahan-bound (Cận của Kahan)
 Với mọi $A$ có đường chéo khác không và mọi $\omega$, $\rho(G_\omega) \ge \lvert \omega - 1 \rvert$. Vậy SOR chỉ có thể hội tụ với mọi điểm xuất phát nếu $0 < \omega < 2$.
 :::
 
@@ -110,10 +110,10 @@ Vì đường cong dốc ở bên trái, đoán $\omega$ hơi lớn quá thì t�
 
 Với $h$ nhỏ, $\sin \pi h \approx \pi h$, và
 $$ \rho(G_{\omega_{\mathrm{opt}}}) \approx 1 - 2\pi h . $$
-Khoảng cách $1 - \rho$ có bậc $h$ với SOR và bậc $h^{2}$ với Gauss-Seidel. @fig:itm-spectral-radius cho thấy ba khoảng cách trên các thang logarit. Với $h = 1/1{,}000$, một bước SOR tối ưu có giá trị bằng khoảng $2/(\pi h) \approx 640$ bước Gauss-Seidel.
+Khoảng cách $1 - \rho$ có bậc $h$ với SOR và bậc $h^{2}$ với Gauss-Seidel. @fig:itm-spectral-radius cho thấy ba khoảng cách trên các thang lôgarit. Với $h = 1/1{,}000$, một bước SOR tối ưu có giá trị bằng khoảng $2/(\pi h) \approx 640$ bước Gauss-Seidel.
 
 ::: figure fig:itm-spectral-radius {fig=c1-itm-spectral-radius width=0.8}
-Khoảng cách $1 - \rho$ theo $h$ trên các thang logarit với Jacobi ($1 - \cos \pi h$), Gauss-Seidel ($1 - \cos^{2} \pi h$) và SOR với $\omega_{\mathrm{opt}}$ ($1 - \rho \approx 2\pi h$). Các điểm là các trị riêng được tính với $m = 3$, 7 và 15. Các hệ số góc là 2, 2 và 1, nên số bước tăng như $h^{-2}$ với hai phương pháp đầu và như $h^{-1}$ với SOR.
+Khoảng cách $1 - \rho$ theo $h$ trên các thang lôgarit với Jacobi ($1 - \cos \pi h$), Gauss-Seidel ($1 - \cos^{2} \pi h$) và SOR với $\omega_{\mathrm{opt}}$ ($1 - \rho \approx 2\pi h$). Các điểm là các trị riêng được tính với $m = 3$, 7 và 15. Các hệ số góc là 2, 2 và 1, nên số bước tăng như $h^{-2}$ với hai phương pháp đầu và như $h^{-1}$ với SOR.
 :::
 
 Bây giờ chia đôi $h$ chỉ làm gấp đôi số bước: với $m = 16, 32, 64, 128$, mã Go cần 64, 124, 248 và 501 bước SOR. Tổng khối lượng tính toán có bậc $n h^{-1} = n^{3/2}$, không cần thêm bộ nhớ. Ngoài bài toán mẫu, người ta phải ước lượng $\omega_{\mathrm{opt}}$.

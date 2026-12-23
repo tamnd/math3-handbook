@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="125.5pt" height="103.92pt" viewBox="0 0 125.5 103.92">
 <!-- figure s16-prf-vertical from figs/S16/s16-prf-axioms.py, function vertical; fig:prf-vertical -->
-<metadata id="m3-figure">{"name": "s16-prf-vertical", "source": "figs/S16/s16-prf-axioms.py", "function": "vertical", "labels": ["fig:prf-vertical"], "sha256": "f08ae7add9998ab99edeeb9295de21d084bfb65aa00517e1e86563f13b745481"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-vertical", "source": "figs/S16/s16-prf-axioms.py", "function": "vertical", "labels": ["fig:prf-vertical"], "sha256": "5c5b27d3ed3d71c1b302aea589aab597690236d08ad3366c275f5c53e2432639", "alt": "Hai đường thẳng AB và CD cắt nhau tại O: A ở dưới bên trái, B trên bên phải, C trên bên trái, D dưới bên phải. Các cung tại O đánh dấu góc 1 giữa OA và OC, góc 2 giữa OC và OB, và góc 3 giữa OB và OD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

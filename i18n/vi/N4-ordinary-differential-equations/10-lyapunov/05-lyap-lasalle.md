@@ -44,7 +44,7 @@ Cho $\mathbf{q} \in \omega(\boldsymbol{\xi})$, với $\mathbf{x}(t_k) \to \mathb
 
 Định lý không đòi hỏi gì về dấu của $V$, và $V$ không nhất thiết có cực tiểu ở đâu cả. Tập $\Omega$ thường là một tập mức dưới $\{ V \le c \}$, bất biến dương theo phần đầu của chứng minh @prop:lyap-sublevel khi nó compact. Để nghiên cứu tính ổn định, ta dùng định lý dưới dạng sau.
 
-::: corollary cor:lyap-lasalle-asymptotic (Ổn định tiệm cận khi không có hàm chặt)
+::: corollary cor:lyap-lasalle-asymptotic (Ổn định tiệm cận khi không có hàm ngặt)
 Cho $\mathbf{p}$ là một điểm cân bằng, và cho $V \colon U \to \mathbb{R}$ là một hàm Lyapunov tại $\mathbf{p}$. Giả sử không có quỹ đạo nào khác $\{ \mathbf{p} \}$ nằm trong tập $Z = \{ \mathbf{x} \in U : \dot V(\mathbf{x}) = 0 \}$. Khi đó $\mathbf{p}$ ổn định tiệm cận.
 :::
 

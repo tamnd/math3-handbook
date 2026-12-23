@@ -34,7 +34,7 @@ Phần 2 là phần 1 với các biến đổi chỗ. Phần 3. Vì $C$ không c
 
 Một đường cong phẳng afin trơn không nhất thiết liên thông. Ví dụ, $x (x - 1) = 0$ gồm hai đường thẳng rời nhau.
 
-Không có đường cong phẳng afin trơn nào compact. Thật vậy, một thành phần compact $K$ sẽ mang các hàm chỉnh hình $x$ và $y$, cả hai đều là hằng theo @thm:rsurf-compact-constant. Khi đó $K$ sẽ là một điểm, nhưng $K$ mở trong $C$ và gần mỗi điểm thì đồng phôi với các đĩa. Mục 1.7 thêm các điểm tại vô cùng để làm cho đường cong trở thành compact.
+Không có đường cong phẳng afin trơn nào compact. Thật vậy, một thành phần compact $K$ sẽ mang các hàm chỉnh hình $x$ và $y$, cả hai đều là hằng theo @thm:rsurf-compact-constant. Khi đó $K$ sẽ là một điểm, nhưng $K$ mở trong $C$ và gần mỗi điểm thì đồng phôi với các đĩa. Mục 1.7 thêm các điểm ở vô cực để làm cho đường cong trở thành compact.
 
 ## Các đường cong y² = h(x)
 
@@ -52,7 +52,7 @@ Với $F = y^2 - h(x)$ ta có $F_y = 2y$ và $F_x = -h'(x)$. Một không điể
 Còn phải chứng tỏ $C$ liên thông. Đặt $B = \{ a_1, \dots, a_n \}$ và $C' = C \setminus \{ y = 0 \}$. Theo phần 1 của @thm:rsurf-affine-curve, mỗi $x_0 \notin B$ có một đĩa mà trên đó $C'$ gồm hai đồ thị $\pm g$, nên $x \colon C' \to \mathbb{C} \setminus B$ là một phép phủ hai lá. Mỗi thành phần của $C'$ vừa mở vừa đóng trong $C'$, nên nó là một phép phủ một lá hoặc hai lá của $\mathbb{C} \setminus B$. Trong bản đồ $y$ tại $(a_1, 0)$, đĩa thủng $0 < |y| < r$ liên thông và nằm trong $C'$. Nó chứa hai điểm $y$ và $-y$, có cùng $x$, nên một thành phần của $C'$ gặp cả hai điểm của một thớ. Thành phần đó có hai lá, nên nó là toàn bộ $C'$. Mỗi điểm $(a_j, 0)$ là giới hạn của các điểm của $C'$, nên $C$ là bao đóng của tập liên thông $C'$, và nó liên thông.
 :::
 
-Ví dụ xuyên suốt là $y^2 = x^5 - 1$, với các nghiệm là năm căn bậc năm của đơn vị. @fig:rsurf-real-hyperelliptic vẽ các điểm thực của nó và các đường đóng trong mặt phẳng $x$ mà Mục 1.1 đã dạy ta theo dõi. Theo @eq:rsurf-branch-chart, một đường đóng quanh một nghiệm đổi dấu của $y$, vì $y$ là một bản đồ ở đó và $x - a_j$ xấp xỉ $y^2/h'(a_j)$. Một đường tròn lớn $|x| = R$ đi quanh cả năm nghiệm. Trên đường tròn đó $y$ xấp xỉ $\pm x^{5/2}$, đổi dấu sau một vòng. Vậy hai lá cũng được đổi chỗ tại vô cùng, và Mục 1.7 thêm một điểm ở đó.
+Ví dụ xuyên suốt là $y^2 = x^5 - 1$, với các nghiệm là năm căn bậc năm của đơn vị. @fig:rsurf-real-hyperelliptic vẽ các điểm thực của nó và các đường đóng trong mặt phẳng $x$ mà Mục 1.1 đã dạy ta theo dõi. Theo @eq:rsurf-branch-chart, một đường đóng quanh một nghiệm đổi dấu của $y$, vì $y$ là một bản đồ ở đó và $x - a_j$ xấp xỉ $y^2/h'(a_j)$. Một đường tròn lớn $|x| = R$ đi quanh cả năm nghiệm. Trên đường tròn đó $y$ xấp xỉ $\pm x^{5/2}$, đổi dấu sau một vòng. Vậy hai lá cũng được đổi chỗ ở vô cực, và Mục 1.7 thêm một điểm ở đó.
 
 ::: figure fig:rsurf-real-hyperelliptic {fig=g6-rsurf-real-hyperelliptic width=0.95}
 (a) Các điểm thực của $y^2 = x^5 - 1$, với $x \ge 1$, đối xứng qua $y \mapsto -y$. Đường cong cắt trục $x$ tại $(1, 0)$, nơi tiếp tuyến của nó thẳng đứng và $y$ là một bản đồ. (b) Mặt phẳng $x$ với năm nghiệm của $x^5 = 1$, một đường đóng nhỏ quanh $x = 1$ và một đường đóng lớn quanh cả năm nghiệm. Dọc mỗi đường đóng, hai giá trị của $y$ đổi chỗ cho nhau.

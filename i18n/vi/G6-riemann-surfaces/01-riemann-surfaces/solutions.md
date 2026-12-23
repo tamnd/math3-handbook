@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:rsurf-charts
 1. Ánh xạ chuyển $z \mapsto 2z + 1$ chỉnh hình, với ánh xạ ngược chỉnh hình $(w - 1)/2$. Ánh xạ $f(z) = z |z|$ có $\partial f/\partial \bar{z} = z^2/(2|z|) \neq 0$ với $z \neq 0$, nên nó không chỉnh hình.
 2. Ở đây $u = x^2 - y^2$ và $v = 2xy$, với định thức Jacobi $4x^2 + 4y^2 = 4|z|^2$. Tại $1 + i$ nó bằng $8$, và $|f'(z)|^2 = |2 + 2i|^2 = 8$.
-3. Cho $\psi$ là một bản đồ như vậy và $\varphi'$ là một bản đồ của tập bản đồ cực đại. Gần một điểm, lấy một bản đồ $\varphi$ của $\mathcal{A}$. Khi đó tại đó $\psi \circ \varphi'^{-1} = (\psi \circ \varphi^{-1}) \circ (\varphi \circ \varphi'^{-1})$, một hợp thành của các ánh xạ chỉnh hình.
+3. Cho $\psi$ là một bản đồ như vậy và $\varphi'$ là một bản đồ của tập bản đồ tối đại. Gần một điểm, lấy một bản đồ $\varphi$ của $\mathcal{A}$. Khi đó tại đó $\psi \circ \varphi'^{-1} = (\psi \circ \varphi^{-1}) \circ (\varphi \circ \varphi'^{-1})$, một hợp thành của các ánh xạ chỉnh hình.
 :::
 
 ::: answer chk:rsurf-first-examples
@@ -86,7 +86,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rsurf-fermat
-1. Các đạo hàm riêng $d x^{d-1}$, $d y^{d-1}$ và $-d z^{d-1}$ cùng triệt tiêu chỉ tại $0$. Tại vô cùng, $x^d + y^d = 0$ cho $d$ điểm $(1 : \eta : 0)$ với $\eta^d = -1$.
+1. Các đạo hàm riêng $d x^{d-1}$, $d y^{d-1}$ và $-d z^{d-1}$ cùng triệt tiêu chỉ tại $0$. Ở vô cực, $x^d + y^d = 0$ cho $d$ điểm $(1 : \eta : 0)$ với $\eta^d = -1$.
 2. Số $y^d = 1 - x^d$ khác $0$, nên nó có $d$ căn phân biệt $\zeta^k y$.
 3. Gần $x = 1$, ta có $1 - x^d = (1 - x) u(x)$ với $u(1) = d \neq 0$. Vậy $y = (1 - x)^{1/d} u(x)^{1/d}$, trong đó $u^{1/d}$ có một nhánh chỉnh hình trên một đĩa nhỏ. Dọc đường đóng, thừa số thứ nhất được nhân thêm $e^{2 \pi i/d}$, nên $y$ trở về thành $\zeta y$. Các điểm afin với $x^d \neq 1$ tạo thành một ánh xạ phủ $d$ lá của $\mathbb{C}$ bỏ đi các căn bậc $d$ của đơn vị, theo @thm:rsurf-affine-curve. Đường đóng hoán vị vòng quanh các lá, nên tập mở $C^\circ$ này liên thông. Ngoài tập mở đó, $C$ chỉ còn hữu hạn điểm. Mỗi điểm đó nằm trong một bản đồ mà trong đó $C^\circ$ là phần bù của một tập hữu hạn, nên nó nằm trong bao đóng của $C^\circ$. Vậy $C$ là bao đóng của một tập liên thông, nên nó liên thông.
 :::

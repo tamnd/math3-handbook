@@ -22,7 +22,7 @@ Cho $X_1, \dots, X_m$ là các biến ngẫu nhiên độc lập, mỗi biến c
 3. trả về các giá trị của $X_1, \dots, X_m$
 :::
 
-Quy tắc chọn có thể nhìn vào quá khứ của lần chạy; chương trình lấy biến cố đứng đầu trong danh sách của nó. @alg:lll-hypergraph-coloring và @alg:lll-ksat là các trường hợp của cạnh và của mệnh đề. Trong chương trình, các biến phân phối đều trên $\{0, \dots, q - 1\}$, và `maxSteps` dừng một lần chạy quá dài.
+Quy tắc chọn có thể nhìn vào quá khứ của lần chạy; chương trình lấy biến cố đứng đầu trong danh sách của nó. @alg:lll-hypergraph-coloring và @alg:lll-ksat là các trường hợp của cạnh và của mệnh đề tuyển. Trong chương trình, các biến phân phối đều trên $\{0, \dots, q - 1\}$, và `maxSteps` dừng một lần chạy quá dài.
 
 ```go file=examples/D4/locallemma/locallemma.go region=resample
 x := make([]int, n)
@@ -51,13 +51,13 @@ for {
 }
 ```
 
-@fig:lll-resampling cho thấy một lần chạy của @alg:lll-ksat trên một công thức 3-SAT có bốn mệnh đề.
+@fig:lll-resampling cho thấy một lần chạy của @alg:lll-ksat trên một công thức 3-SAT có bốn mệnh đề tuyển.
 
 ::: figure fig:lll-resampling {fig=d4-lll-resampling width=0.8}
-Thuật toán lấy mẫu lại (@alg:lll-ksat, hạt giống 1) trên công thức $C_1 = x_1 \lor x_2 \lor \neg x_3$, $C_2 = \neg x_2 \lor x_3 \lor x_4$, $C_3 = x_3 \lor \neg x_4 \lor x_5$, $C_4 = \neg x_1 \lor \neg x_3 \lor \neg x_5$. Hàng $t$ là phép gán sau $t$ lần lấy mẫu lại, với mệnh đề bị vi phạm đầu tiên ở bên phải. Các ô vuông đánh dấu những giá trị được rút lại. Sau 4 lần lấy mẫu lại $C_1$, $C_4$, $C_2$ và $C_1$, phép gán $0, 1, 1, 1, 1$ thỏa mãn mọi mệnh đề.
+Thuật toán lấy mẫu lại (@alg:lll-ksat, hạt giống 1) trên công thức $C_1 = x_1 \lor x_2 \lor \neg x_3$, $C_2 = \neg x_2 \lor x_3 \lor x_4$, $C_3 = x_3 \lor \neg x_4 \lor x_5$, $C_4 = \neg x_1 \lor \neg x_3 \lor \neg x_5$. Hàng $t$ là phép gán sau $t$ lần lấy mẫu lại, với mệnh đề tuyển bị vi phạm đầu tiên ở bên phải. Các ô vuông đánh dấu những giá trị được rút lại. Sau 4 lần lấy mẫu lại $C_1$, $C_4$, $C_2$ và $C_1$, phép gán $0, 1, 1, 1, 1$ thỏa mãn mọi mệnh đề tuyển.
 :::
 
-Trong @fig:lll-resampling, cả bốn mệnh đề đều chứa $x_3$, nên $d = 3$ và $e \cdot 2^{-3} \cdot 4 \approx 1.36 > 1$. Định lý dưới đây không áp dụng được, vậy mà lần chạy vẫn kết thúc. Định lý chặn độ dài trung bình của mọi lần chạy mà điều kiện được thỏa mãn.
+Trong @fig:lll-resampling, cả bốn mệnh đề tuyển đều chứa $x_3$, nên $d = 3$ và $e \cdot 2^{-3} \cdot 4 \approx 1.36 > 1$. Định lý dưới đây không áp dụng được, vậy mà lần chạy vẫn kết thúc. Định lý chặn độ dài trung bình của mọi lần chạy mà điều kiện được thỏa mãn.
 
 ::: theorem thm:lll-moser-tardos (Moser và Tardos) {lean="none: rests on def:lll-resampling"}
 Trong khung cảnh của @def:lll-resampling, cho $x_1, \dots, x_n$ trong $[0, 1)$ thỏa mãn @eq:lll-general. Khi đó với mỗi $i$, số trung bình các lần lấy mẫu lại $A_i$ không vượt quá $x_i/(1 - x_i)$. Vậy số trung bình của tất cả các lần lấy mẫu lại không vượt quá

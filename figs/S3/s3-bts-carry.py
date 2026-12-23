@@ -16,7 +16,11 @@ def digits(c, s, y, xs):
         c.label((xs[k], y), ch, pos="center", size="Large")
 
 
-@figure("s3-bts-carry", size=(2.0, 1.6))
+ALT = ("A multiplication written in columns: 26 on the top line; a times sign at the left and 4 under the 6 on the "
+       "second line; 104 under the line. A small coloured 2 sits above the 2 of 26, in the tens column.")
+
+
+@figure("s3-bts-carry", size=(2.0, 1.6), alt=ALT)
 def carry(c):
     kid(c)
     xs = [-(k + 0.5) * CW for k in range(3)]

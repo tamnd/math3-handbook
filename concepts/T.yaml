@@ -1174,7 +1174,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
   home: T4/06-curves-finite-fields/03-ecff-hasse
@@ -1207,10 +1207,10 @@
 - id: elliptic-discrete-logarithm
   term:
     en: elliptic curve discrete logarithm problem
-    vi: bài toán logarit rời rạc trên đường cong eliptic
+    vi: bài toán lôgarit rời rạc trên đường cong eliptic
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
-    vi: [logarit rời rạc trên đường cong eliptic]
+    vi: [lôgarit rời rạc trên đường cong eliptic]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
 - id: elliptic-diffie-hellman
@@ -1738,10 +1738,10 @@
 - id: ramification-index-prime
   term:
     en: ramification index of a prime ideal
-    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+    vi: chỉ số phân nhánh của một iđêan nguyên tố
   forms:
     en: [ramification index of a prime, ramification indices of primes]
-    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+    vi: [chỉ số phân nhánh của iđêan nguyên tố]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [prime-of-number-field, dedekind-domain]
 - id: residue-degree
@@ -1765,19 +1765,19 @@
 - id: inert-prime
   term:
     en: inert prime
-    vi: số nguyên tố quán tính
+    vi: số nguyên tố trơ
   forms:
     en: [inert primes]
-    vi: [các số nguyên tố quán tính]
+    vi: [các số nguyên tố trơ]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime, residue-degree]
 - id: ramified-prime
   term:
     en: ramified prime
-    vi: số nguyên tố rẽ nhánh
+    vi: số nguyên tố phân nhánh
   forms:
     en: [ramified primes, totally ramified prime]
-    vi: [các số nguyên tố rẽ nhánh]
+    vi: [các số nguyên tố phân nhánh]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime]
 - id: conductor-of-order
@@ -2077,7 +2077,7 @@
     vi: dàn Euclid
   forms:
     en: [Euclidean lattices]
-    vi: [các dàn Euclid, lưới Euclid, các lưới Euclid]
+    vi: [các dàn Euclid]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [basis, linear-independence]
 - id: lattice-covolume
@@ -2086,7 +2086,7 @@
     vi: đối thể tích của dàn
   forms:
     en: [covolume, covolumes]
-    vi: [đối thể tích, đối thể tích của lưới]
+    vi: [đối thể tích]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [euclidean-lattice, determinant]
 - id: blichfeldt-lemma
@@ -2104,7 +2104,7 @@
     vi: định lý Minkowski về vật lồi
   forms:
     en: [Minkowski's lattice point theorem]
-    vi: [định lý điểm lưới của Minkowski]
+    vi: [định lý điểm dàn của Minkowski]
   home: T2/05-geometry-of-numbers/03-geon-minkowski
   prerequisites: [blichfeldt-lemma, convex-set]
 - id: linear-forms-theorem

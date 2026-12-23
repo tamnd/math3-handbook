@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.09pt" height="166.36pt" viewBox="0 0 227.09 166.36">
 <!-- figure s2-graph-two from figs/S2/s2-graph-two.py, function two; fig:pic-two -->
-<metadata id="m3-figure">{"name": "s2-graph-two", "source": "figs/S2/s2-graph-two.py", "function": "two", "labels": ["fig:pic-two"], "sha256": "9f44429c029e8815e0975a9a72cd6f45c0cbce9330877fe77f5cdc5f0015f962"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-two", "source": "figs/S2/s2-graph-two.py", "function": "two", "labels": ["fig:pic-two"], "sha256": "08ba3a52ed2674ab9951b04a19795484d05f9ce5cb1634f5d48b456e491d1fc5", "alt": "A picture graph titled How we come to school, with a row of smiling faces for each way: walk 4 faces, bus 6 faces, car 3 faces, and bike 2 faces and a half face. Under the graph, a key shows one face = 2 children."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -66,7 +66,7 @@ Schwartz đã cho $\mathcal{D}(\Omega)$ một tôpô lồi địa phương có c
 :::
 
 ::: proof
-Phần 1. Lấy đạo hàm của $\int g(y) \, \rho_\varepsilon(x - y) \, dy$ dưới dấu tích phân (@thm:mct-parameter-derivative), như sau @prop:lsp-mollify. Gần $x_0$, chặn là $|g(y)| \sup |\partial_j \rho_\varepsilon|$ trên $|y - x_0| \le \varepsilon + 1$. Nếu $x \notin A_\varepsilon$ thì $\rho_\varepsilon(x - y) = 0$ với $y \in A$.
+Phần 1. Lấy đạo hàm của $\int g(y) \, \rho_\varepsilon(x - y) \, dy$ dưới dấu tích phân (@thm:mct-parameter-derivative), như sau @prop:lsp-mollify. Gần $x_0$, cận là $|g(y)| \sup |\partial_j \rho_\varepsilon|$ trên $|y - x_0| \le \varepsilon + 1$. Nếu $x \notin A_\varepsilon$ thì $\rho_\varepsilon(x - y) = 0$ với $y \in A$.
 
 Phần 2. Vì $\int \rho_\varepsilon = 1$,
 $$ |\varphi * \rho_\varepsilon(x) - \varphi(x)| \le \int |\varphi(x - y) - \varphi(x)| \, \rho_\varepsilon(y) \, dy \le \sup_{|y| \le \varepsilon, \ z \in \mathbb{R}^n} |\varphi(z - y) - \varphi(z)| , $$

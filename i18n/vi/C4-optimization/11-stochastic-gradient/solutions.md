@@ -67,9 +67,9 @@ Tại $x = \bar a = 2$ các gradient của các số hạng là $2$, $1$ và $-3
 :::
 
 ::: solution exr:sgd-floor
-1. Lấy logarit: $k = \log(e_0/F) / \big( -2 \log(1 - \alpha) \big)$. Với $\alpha$ nhỏ, $-\log(1 - \alpha) \approx \alpha$, và $k \approx \frac{1}{2\alpha} \log(e_0/F)$.
+1. Lấy lôgarit: $k = \log(e_0/F) / \big( -2 \log(1 - \alpha) \big)$. Với $\alpha$ nhỏ, $-\log(1 - \alpha) \approx \alpha$, và $k \approx \frac{1}{2\alpha} \log(e_0/F)$.
 2. Các mức nền là $F = 0.0173028$, $0.00165203$ và $0.000164459$, và công thức cho $k = 29.8$, $429.2$ và $5464.3$.
-3. Các tỉ số là $429.2/29.8 = 14.4$ và $5464.3/429.2 = 12.7$. Thừa số $1/(2\alpha)$ cho $10$, và logarit tăng thêm $\log 10 = 2.3$ vì mức nền thấp hơn.
+3. Các tỉ số là $429.2/29.8 = 14.4$ và $5464.3/429.2 = 12.7$. Thừa số $1/(2\alpha)$ cho $10$, và lôgarit tăng thêm $\log 10 = 2.3$ vì mức nền thấp hơn.
 :::
 
 ::: solution exr:sgd-svrg-unbiased

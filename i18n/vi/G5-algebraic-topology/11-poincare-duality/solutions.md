@@ -152,7 +152,7 @@ Với một đơn hình $k$ chiều $s$, ô đối ngẫu $s^\vee$ có số chi�
 :::
 
 ::: solution exr:pdual-lefschetz1926
-Đường cong $c_1$ là $t \mapsto t (p, q)$ với $t \in [0, 1)$, và $c_2$ là $u \mapsto u (r, s)$. Chúng cắt nhau tại nơi $t (p, q) - u (r, s) \in \mathbb{Z}^2$, tức là nơi $A (t, u) \in \mathbb{Z}^2$ với ma trận $A$ có các cột $(p, q)$ và $(- r, - s)$. Tập $A^{-1} \mathbb{Z}^2$ là một lưới chứa $\mathbb{Z}^2$ với chỉ số $|\det A| = |p s - q r|$. Các điểm của nó trong $[0, 1)^2$ biểu diễn các lớp kề, nên có $|p s - q r|$ giao điểm. Tại mỗi giao điểm, các vectơ tiếp xúc là $(p, q)$ và $(r, s)$, nên mọi giao điểm đều có dấu của $p s - q r$.
+Đường cong $c_1$ là $t \mapsto t (p, q)$ với $t \in [0, 1)$, và $c_2$ là $u \mapsto u (r, s)$. Chúng cắt nhau tại nơi $t (p, q) - u (r, s) \in \mathbb{Z}^2$, tức là nơi $A (t, u) \in \mathbb{Z}^2$ với ma trận $A$ có các cột $(p, q)$ và $(- r, - s)$. Tập $A^{-1} \mathbb{Z}^2$ là một dàn chứa $\mathbb{Z}^2$ với chỉ số $|\det A| = |p s - q r|$. Các điểm của nó trong $[0, 1)^2$ biểu diễn các lớp kề, nên có $|p s - q r|$ giao điểm. Tại mỗi giao điểm, các vectơ tiếp xúc là $(p, q)$ và $(r, s)$, nên mọi giao điểm đều có dấu của $p s - q r$.
 
 Trong đồng điều, $[c_1] = p [a] + q [b]$ và $[c_2] = r [a] + s [b]$. Vì $\alpha \frown [T] = [b]$ và $\beta \frown [T] = - [a]$, các lớp là $a_1 = q \alpha - p \beta$ và $a_2 = s \alpha - r \beta$. Theo phần 2 của @prop:pdual-cap-cup,
 $$ Q_T(a_1, a_2) = \langle a_2, a_1 \frown [T] \rangle = (s \alpha - r \beta)(p a + q b) = p s - q r . $$

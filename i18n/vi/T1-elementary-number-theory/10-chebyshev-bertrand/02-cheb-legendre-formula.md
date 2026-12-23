@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các chặn của chương này đến từ phân tích thành thừa số nguyên tố của $n!$ và của các hệ số nhị thức. Ta cần một tên gọi cho số mũ của một số nguyên tố.
+Các cận của chương này đến từ phân tích thành thừa số nguyên tố của $n!$ và của các hệ số nhị thức. Ta cần một tên gọi cho số mũ của một số nguyên tố.
 
 ::: definition def:cheb-valuation (Định giá p-adic)
 Cho $p$ là một số nguyên tố và $n$ là một số nguyên khác không. **Định giá $p$-adic** $v_p(n)$ là số nguyên $k \geq 0$ lớn nhất với $p^k \mid n$.
@@ -40,7 +40,7 @@ $$
 $$
 :::
 
-Định lý này là **công thức Legendre**, trong lần xuất bản thứ hai của cuốn Essai của ông [@legendre1808]. Kiểm tra: $(30 - 4)/(2 - 1) = 26$. Một số tận cùng bằng số chữ số 0 bằng giá trị nhỏ hơn trong hai số $v_2$ và $v_5$. Vì $v_5(100!) = 20 + 4 = 24$, số $100!$ tận cùng bằng 24 chữ số 0. Dạng thứ hai cho chặn $v_p(n!) < n/(p - 1)$. Hàm Go tính theo dạng thứ hai:
+Định lý này là **công thức Legendre**, trong lần xuất bản thứ hai của cuốn Essai của ông [@legendre1808]. Kiểm tra: $(30 - 4)/(2 - 1) = 26$. Một số tận cùng bằng số chữ số 0 bằng giá trị nhỏ hơn trong hai số $v_2$ và $v_5$. Vì $v_5(100!) = 20 + 4 = 24$, số $100!$ tận cùng bằng 24 chữ số 0. Dạng thứ hai cho cận $v_p(n!) < n/(p - 1)$. Hàm Go tính theo dạng thứ hai:
 
 ```go file=examples/T1/primes/primes.go region=legendre
 // FactorialExponent returns v_p(n!), the exponent of the prime p in n!, by

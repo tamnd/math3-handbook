@@ -16,7 +16,7 @@ Quy tắc Fermat (@thm:fermat-rn) nói rằng tại một điểm cực tiểu �
 Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$.
 
 1. Nếu $x^*$ là một điểm cực tiểu địa phương, thì $\nabla f(x^*) = 0$ và $\nabla^2 f(x^*)$ là nửa xác định dương.
-2. Nếu $\nabla f(x^*) = 0$ và $\nabla^2 f(x^*)$ là xác định dương, thì $x^*$ là một điểm cực tiểu địa phương chặt.
+2. Nếu $\nabla f(x^*) = 0$ và $\nabla^2 f(x^*)$ là xác định dương, thì $x^*$ là một điểm cực tiểu địa phương ngặt.
 :::
 
 ::: proof
@@ -26,7 +26,7 @@ Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$.
 
 Ma trận Hesse là đối xứng, nên theo định lý phổ (@thm:spectral-real) nó có một cơ sở trực chuẩn gồm các vectơ riêng $q_1, \dots, q_n$ với các trị riêng thực $\lambda_1 \le \dots \le \lambda_n$. Trong cơ sở này, $d^{\mathsf T} \nabla^2 f(x^*) d = \sum_k \lambda_k c_k^2$ với $d = \sum_k c_k q_k$. Vậy ma trận Hesse là nửa xác định dương khi và chỉ khi $\lambda_1 \ge 0$, và là xác định dương khi và chỉ khi $\lambda_1 > 0$. Nếu $\lambda_1 < 0 < \lambda_n$, thì $f$ giảm từ $x^*$ theo $q_1$ và tăng theo $q_n$, và $x^*$ là một điểm yên ngựa.
 
-Hai điều kiện để lại một khoảng trống: một ma trận Hesse nửa xác định dương nhưng suy biến. Ở đó phép thử không cho kết luận. Tại $x = 0$, các hàm $x^4$, $-x^4$ và $x^3$ đều có $f' = 0$ và $f'' = 0$. Hàm thứ nhất có một cực tiểu chặt, hàm thứ hai một cực đại chặt, và hàm thứ ba không có cực trị nào. Các đạo hàm bậc cao hơn hoặc một lập luận trực tiếp phải quyết định.
+Hai điều kiện để lại một khoảng trống: một ma trận Hesse nửa xác định dương nhưng suy biến. Ở đó phép thử không cho kết luận. Tại $x = 0$, các hàm $x^4$, $-x^4$ và $x^3$ đều có $f' = 0$ và $f'' = 0$. Hàm thứ nhất có một cực tiểu ngặt, hàm thứ hai một cực đại ngặt, và hàm thứ ba không có cực trị nào. Các đạo hàm bậc cao hơn hoặc một lập luận trực tiếp phải quyết định.
 
 ::: example ex:kkt-quadratic (Một hàm bậc hai)
 Cho $f(x) = \frac12 x^{\mathsf T} A x - b^{\mathsf T} x$ với $A$ đối xứng. Khi đó $\nabla f(x) = Ax - b$ và $\nabla^2 f = A$. Nếu $A$ xác định dương, điểm tới hạn duy nhất $x^* = A^{-1} b$ là điểm cực tiểu toàn cục, vì $f$ lồi ngặt. Nếu $A$ có một trị riêng âm $\lambda$ với vectơ riêng $q$, thì $f(tq) = \frac12 \lambda t^2 - t \, b^{\mathsf T} q \to -\infty$, nên $p^* = -\infty$. Nếu $A$ nửa xác định dương và suy biến, một điểm cực tiểu tồn tại khi và chỉ khi $b$ nằm trong không gian cột của $A$.

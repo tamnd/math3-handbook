@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-elimination-volume.py in Vietnamese.
 (a)~the rows: (a)~các hàng
+alt:
+  a1-elimination-volume: Mỗi hình là một hình tô màu ghi 5 dựng trên các mũi tên r1 và r2. (a) Một hình bình hành. (b) r2 giờ hướng thẳng lên; một mũi tên cho thấy ngọn của nó trượt song song với r1, hình cũ vẽ nét đứt. (c) Một hình chữ nhật, r1 nằm ngang và r2 thẳng đứng; một mũi tên cho thấy ngọn của r1 trượt xuống, hình cũ vẽ nét đứt.

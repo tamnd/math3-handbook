@@ -10,7 +10,7 @@ Cho $K$ là một trường số bậc $n$. $K$ có những giá trị tuyệt �
 
 ## Bổ sung đầy đủ tại một nguyên tố
 
-Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, với chỉ số rẽ nhánh $e$ và bậc thặng dư $f$. Với $x \in K^\times$, cho $v_{\mathfrak{p}}(x)$ là số mũ của $\mathfrak{p}$ trong iđêan $(x)$. Đây là một định giá rời rạc, và vành của nó là địa phương hóa của $\mathcal{O}_K$ tại $\mathfrak{p}$ (A7, @prop:dede-local và @eq:dede-ideal-valuation). Vậy
+Cho $\mathfrak{p}$ là một nguyên tố của $K$ trên $p$, với chỉ số phân nhánh $e$ và bậc thặng dư $f$. Với $x \in K^\times$, cho $v_{\mathfrak{p}}(x)$ là số mũ của $\mathfrak{p}$ trong iđêan $(x)$. Đây là một định giá rời rạc, và vành của nó là địa phương hóa của $\mathcal{O}_K$ tại $\mathfrak{p}$ (A7, @prop:dede-local và @eq:dede-ideal-valuation). Vậy
 $$ \lvert x \rvert_{\mathfrak{p}} = (\operatorname{N}\mathfrak{p})^{-v_{\mathfrak{p}}(x)} $$ {#eq:padl-prime-value}
 là một giá trị tuyệt đối phi Archimedes trên $K$. Cho $K_{\mathfrak{p}}$ là bổ sung đầy đủ, một trường theo @lem:padl-completion, và cho $\mathcal{O}_{\mathfrak{p}}$ là hình cầu đơn vị đóng của nó. Ta cố định $\pi \in \mathcal{O}_K$ với $v_{\mathfrak{p}}(\pi) = 1$. Như với $\mathbb{Z}_p$, vành $\mathcal{O}_{\mathfrak{p}}$ là một vành định giá rời rạc với phần tử đơn trị hóa $\pi$.
 

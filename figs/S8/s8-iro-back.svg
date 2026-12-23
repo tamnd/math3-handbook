@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.3pt" height="160.99pt" viewBox="0 0 374.3 160.99">
 <!-- figure s8-iro-back from figs/S8/s8-iro-rules.py, function back; fig:iro-back -->
-<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-back", "source": "figs/S8/s8-iro-rules.py", "function": "back", "labels": ["fig:iro-back"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Top row, forwards: 10 goes into a times 3 machine, 30 comes out into a +1 machine, and 31 comes out. Bottom row, backwards, with dashed machines and arrows going right to left: 31 goes into a minus 1 machine, 30 comes out into a divide by 3 machine, and 10 comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,10 +72,10 @@
 <path clip-rule="nonzero" d="M 356 26 L 373.6 26 L 373.6 51 L 356 51 Z M 356 26 "/>
 </clipPath>
 <clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 237 93 L 323 93 L 323 160.84 L 237 160.84 Z M 237 93 "/>
+<path clip-rule="nonzero" d="M 237 94 L 323 94 L 323 160.84 L 237 160.84 Z M 237 94 "/>
 </clipPath>
 <clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 115 93 L 201 93 L 201 160.84 L 115 160.84 Z M 115 93 "/>
+<path clip-rule="nonzero" d="M 115 94 L 201 94 L 201 160.84 L 115 160.84 Z M 115 94 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 72.91 -35.97 L 117.52 -35.97 " transform="matrix(0.998, 0, 0, -0.998, -5.375, 2.383)"/>

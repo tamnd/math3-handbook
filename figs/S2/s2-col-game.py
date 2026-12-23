@@ -10,7 +10,11 @@ from s2kit import FILL, check, columns
 CARDS = (2, 3, 4, 5, 6, 8)
 
 
-@figure("s2-col-game", size=(FULL * 0.8, 2.3), panels=2, ratios=(1.3, 1))
+ALT = ("(a) Lan's cards: six digit cards in two rows, 2, 3, 4 and 5, 6, 8. (b) Lan's sum: 538 plus 462 in columns, "
+       "with small carried 1s over the tens, the hundreds and the thousands, and 1000 under the line.")
+
+
+@figure("s2-col-game", size=(FULL * 0.8, 2.3), panels=2, ratios=(1.3, 1), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - chứng minh đồng nhất thức MacWilliams bằng các đặc trưng, và tìm các trọng số của một mã đối ngẫu;
 - dùng các đa thức Krawtchouk, và tìm các trọng số của các mã MDS;
 - chặn khoảng cách tối thiểu của một mã tự đối ngẫu bằng định lý Gleason;
-- chứng minh một cận trên cho $A_q(n, d)$ bằng một bài toán quy hoạch tuyến tính, và kiểm tra chứng nhận của nó.
+- chứng minh một cận trên cho $A_q(n, d)$ bằng một bài toán quy hoạch tuyến tính, và kiểm tra chứng chỉ của nó.
 
 ## Kiến thức cần có
 

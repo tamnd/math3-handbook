@@ -1,2 +1,4 @@
 # The labels of figs/S3/s3-bgr-game.py in Vietnamese.
 '20 rolls of a die': '20 lần gieo xúc xắc'
+alt:
+  s3-bgr-game: Một biểu đồ cột trên giấy kẻ ô vuông có tiêu đề 20 lần gieo xúc xắc. Các số từ 1 đến 6 ở dưới đáy, thang chia bên trái từ 0 đến 6, mỗi ô là một lần gieo. Các cột cao 3, 4, 2, 5, 3 và 3 ô.

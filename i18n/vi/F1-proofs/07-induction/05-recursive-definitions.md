@@ -103,9 +103,9 @@ Các hình vuông có cạnh $1, 1, 2, 3, 5, 8$ lấp đầy một hình chữ n
 
 Hình vẽ cho thấy bước quy nạp. Một hình chữ nhật $F_k$ nhân $F_{k+1}$, cùng với một hình vuông cạnh $F_{k+1}$ đặt trên cạnh dài của nó, tạo thành một hình chữ nhật $F_{k+1}$ nhân $F_k + F_{k+1} = F_{k+2}$.
 
-Bảng gợi ý rằng các số Fibonacci tăng lên, nhưng chậm hơn các lũy thừa của 2. Chứng minh của chặn tiếp theo dùng quy nạp mạnh với hai bước cơ sở.
+Bảng gợi ý rằng các số Fibonacci tăng lên, nhưng chậm hơn các lũy thừa của 2. Chứng minh của cận tiếp theo dùng quy nạp mạnh với hai bước cơ sở.
 
-::: proposition prop:fibonacci-bound (Một chặn cho các số Fibonacci)
+::: proposition prop:fibonacci-bound (Một cận cho các số Fibonacci)
 Với mỗi $n \in \mathbb{N}$, $F_n < 2^n$.
 :::
 

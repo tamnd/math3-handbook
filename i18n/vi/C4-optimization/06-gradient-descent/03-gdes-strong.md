@@ -30,7 +30,7 @@ Chứng minh chỉ dùng tính lồi mạnh qua @eq:cvxf-pl. Vậy cùng lập l
 @fig:gdes-linear vẽ tốc độ này trên thung lũng @eq:gdes-valley. Với $t = 1/L = 1/\kappa$, ánh xạ @eq:gdes-valley-step xóa $y$ ở bước đầu tiên và nhân $x$ với $1 - 1/\kappa$, nên khoảng cách giá trị giảm theo $(1 - 1/\kappa)^2$ ở mỗi bước. Mệnh đề tiếp theo giải thích bình phương này: khoảng cách co theo $1 - 1/\kappa$, và khoảng cách giá trị của một hàm bậc hai là một bình phương khoảng cách.
 
 ::: figure fig:gdes-linear {fig=c4-gdes-linear width=0.8}
-Khoảng cách giá trị $f(x_k) - f^*$ của phương pháp hạ gradient với $t = 1/L$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, với $\kappa = 10$, $100$ và $1000$, trên thang logarit, từ $k = 1$. Ba đường thẳng có các hệ số góc $2 \log_{10}(1 - 1/\kappa)$, khoảng $-0.092$, $-0.0087$ và $-0.00087$ mỗi bước. Số điều kiện lớn gấp mười lần thì tốn khoảng gấp mười lần số bước cho mỗi chữ số. Với $\kappa = 100$, khoảng cách giá trị xuống dưới $10^{-6}$ tại $k = 653$.
+Khoảng cách giá trị $f(x_k) - f^*$ của phương pháp hạ gradient với $t = 1/L$ trên $\frac12 (x^2 + \kappa y^2)$ từ $(1, 1)$, với $\kappa = 10$, $100$ và $1000$, trên thang lôgarit, từ $k = 1$. Ba đường thẳng có các hệ số góc $2 \log_{10}(1 - 1/\kappa)$, khoảng $-0.092$, $-0.0087$ và $-0.00087$ mỗi bước. Số điều kiện lớn gấp mười lần thì tốn khoảng gấp mười lần số bước cho mỗi chữ số. Với $\kappa = 100$, khoảng cách giá trị xuống dưới $10^{-6}$ tại $k = 653$.
 :::
 
 ## Bước như một ánh xạ co

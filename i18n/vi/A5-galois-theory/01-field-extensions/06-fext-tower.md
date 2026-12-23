@@ -86,11 +86,11 @@ Cho $E$ và $F$ là các trường trung gian của $L/K$, với $E/K$ hữu h�
 :::
 
 ::: proof
-1. Cho $e_1, \dots, e_n$ là một cơ sở của $E$ trên $K$, và cho $R$ là tập các tổng $\sum_i f_ie_i$ với $f_i \in F$. Nó đóng với phép nhân, vì mỗi $e_ie_j$ nằm trong $E$ và là một tổ hợp với hệ số trong $K$ của các $e_k$. Vậy $R$ là một vành con của $L$ chứa $E$ và $F$. Nó là một miền nguyên, vì là một vành con của một trường, và nó có số chiều không quá $n$ trên $F$. Theo @lem:fext-domain-field, nó là một trường, nên $EF \subseteq R$. Bao hàm ngược lại đúng vì $EF$ là một trường chứa các $f_i$ và các $e_i$. Vậy $EF = R$ và $[EF : F] \le n$. Công thức tháp trên $F$ cho chặn thứ hai.
+1. Cho $e_1, \dots, e_n$ là một cơ sở của $E$ trên $K$, và cho $R$ là tập các tổng $\sum_i f_ie_i$ với $f_i \in F$. Nó đóng với phép nhân, vì mỗi $e_ie_j$ nằm trong $E$ và là một tổ hợp với hệ số trong $K$ của các $e_k$. Vậy $R$ là một vành con của $L$ chứa $E$ và $F$. Nó là một miền nguyên, vì là một vành con của một trường, và nó có số chiều không quá $n$ trên $F$. Theo @lem:fext-domain-field, nó là một trường, nên $EF \subseteq R$. Bao hàm ngược lại đúng vì $EF$ là một trường chứa các $f_i$ và các $e_i$. Vậy $EF = R$ và $[EF : F] \le n$. Công thức tháp trên $F$ cho cận thứ hai.
 2. Theo 1, $[EF : K]$ hữu hạn. Theo @cor:fext-degree-divides, $[E : K]$ và $[F : K]$ chia hết $[EF : K]$. Chúng nguyên tố cùng nhau, nên tích của chúng chia hết nó, và 1 chặn nó bởi tích đó.
 :::
 
-Phần 2 lại cho bậc 6 của @ex:fext-sqrt2-cbrt3, với $E = \mathbb{Q}(\sqrt 2)$ và $F = \mathbb{Q}(\sqrt[3]{3})$. Khi các bậc không nguyên tố cùng nhau, chặn có thể là chặt.
+Phần 2 lại cho bậc 6 của @ex:fext-sqrt2-cbrt3, với $E = \mathbb{Q}(\sqrt 2)$ và $F = \mathbb{Q}(\sqrt[3]{3})$. Khi các bậc không nguyên tố cùng nhau, cận có thể là ngặt.
 
 ::: example ex:fext-compositum-strict (Một trường hợp thành bậc 6, không phải 9)
 Cho $E = \mathbb{Q}(\theta)$ và $F = \mathbb{Q}(\omega\theta)$ với $\theta = \sqrt[3]{2}$, hai trường bậc 3. Trường hợp thành của chúng chứa $\omega = \omega\theta/\theta$, nên nó là $\mathbb{Q}(\theta, \omega)$, có bậc $6 < 3 \cdot 3$. Ở đây $[EF : F] = 2$, nhỏ hơn $[E : K] = 3$.

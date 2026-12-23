@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 - giải thích vì sao `Exists` trong Lean không có phép chiếu thứ nhất;
 - định nghĩa một hệ kiểu thuần, đặt một hệ vào khối lập phương λ, và chứng minh tính bảo toàn kiểu qua rút gọn;
 - phát biểu phép tính các cấu trúc, và mã hóa logic bậc cao và đẳng thức Leibniz trong đó;
-- kiểm tra các hạng thức bằng các quy tắc hai chiều và chuẩn hóa bằng định giá;
+- kiểm tra các hạng thức bằng các quy tắc hai chiều và chuẩn hóa bằng tính giá trị;
 - đọc một hạng thức Lean có các đối số ngầm định như một hạng thức của nhân kiểm tra.
 
 ## Kiến thức cần có

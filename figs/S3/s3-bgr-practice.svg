@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.54pt" height="152.44pt" viewBox="0 0 264.54 152.44">
 <!-- figure s3-bgr-practice from figs/S3/s3-bgr-practice.py, function practice; fig:bgr-practice -->
-<metadata id="m3-figure">{"name": "s3-bgr-practice", "source": "figs/S3/s3-bgr-practice.py", "function": "practice", "labels": ["fig:bgr-practice"], "sha256": "fbb222aab5e023f3e257551f5095ea7d9820a48214ecce04edc464ed57e15426"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bgr-practice", "source": "figs/S3/s3-bgr-practice.py", "function": "practice", "labels": ["fig:bgr-practice"], "sha256": "caabbbe370f86ff8b64e99a3b763ef5acb0c45c779f51ccaa37fa2e2258e102d", "alt": "A bar graph titled Our pets. The scale on the left goes from 0 to 10 in twos, with a line across at each mark. The dog bar reaches 8 and the cat bar 6; the fish bar ends half way between 2 and 4, and the bird bar half way between 4 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

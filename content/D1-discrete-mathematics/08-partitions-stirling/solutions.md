@@ -42,7 +42,7 @@ title: Solutions
 :::
 
 ::: solution exr:ptn-small-bell
-1. This is part 1 of @chk:ptn-bell: the row is $877, 1080, 1335, 1657, 2066, 2589, 3263, 4140$, with $B_7 = 877$ and $B_8 = 4140$.
+1. This is part 1 of @chk:ptn-bell: the row is $877$, $1080$, $1335$, $1657$, $2066$, $2589$, $3263$, $4140$, with $B_7 = 877$ and $B_8 = 4140$.
 2. $B_6 = \sum_{i=0}^{5} \binom{5}{i} B_i = 1 \cdot 1 + 5 \cdot 1 + 10 \cdot 2 + 10 \cdot 5 + 5 \cdot 15 + 1 \cdot 52 = 203$.
 3. A rhyme scheme is a partition of the five lines, so there are $B_5 = 52$. With exactly two rhymes there are $S(5, 2) = 15$.
 :::

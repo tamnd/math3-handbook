@@ -14,7 +14,7 @@ reviewed_by: ""
 - Mọi phép nhúng của $K$ cùng nhau biến mỗi iđêan khác không $\mathfrak{a}$ thành một dàn có đối thể tích $2^{-r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a}$ (@thm:geon-covolume).
 - Có các phần tử của $\mathfrak{a}$ với một cận cho trước cho mỗi phép nhúng, nếu tích các cận đủ lớn (@prop:geon-box).
 - Mọi iđêan khác không chứa $\alpha \neq 0$ với $\lvert\operatorname{N}(\alpha)\rvert \leq M_K\operatorname{N}\mathfrak{a}$ (@thm:geon-small-element). Trong một trường bậc hai ảo, việc rút gọn một cơ sở tìm được chuẩn nhỏ nhất như vậy (@alg:geon-short).
-- $\lvert d_K \rvert \geq \pi^n/4$, nên mọi trường số trừ $\mathbb{Q}$ có một số nguyên tố rẽ nhánh (@thm:geon-ramified-prime).
+- $\lvert d_K \rvert \geq \pi^n/4$, nên mọi trường số trừ $\mathbb{Q}$ có một số nguyên tố phân nhánh (@thm:geon-ramified-prime).
 - Với mỗi $X$ có hữu hạn trường số với $\lvert d_K \rvert \leq X$ (@thm:geon-hermite).
 
 ## Ký hiệu

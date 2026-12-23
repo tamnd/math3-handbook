@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:hilb-examples
 1. $\lVert x \rVert^2 = \sum_{k \ge 1} 4^{-k} = \frac13$, nên $\lVert x \rVert = \frac{1}{\sqrt3}$. Và $\langle x, y \rangle = \overline{x_1} \cdot 1 = \frac12$.
-2. $f' = 1$ trên $(0, \frac12)$ và $f' = -1$ trên $(\frac12, 1)$, nên $\lVert f \rVert^2 = 1$. Chặn trên cho $|f(\frac12)| \le \sqrt{\frac14} \cdot 1 = \frac12$, và $f(\frac12) = \frac12$, nên đẳng thức xảy ra. Thật ra $f = 2 G_{1/2}$ với $G_{1/2}$ của @ex:hilb-green.
+2. $f' = 1$ trên $(0, \frac12)$ và $f' = -1$ trên $(\frac12, 1)$, nên $\lVert f \rVert^2 = 1$. Cận trên cho $|f(\frac12)| \le \sqrt{\frac14} \cdot 1 = \frac12$, và $f(\frac12) = \frac12$, nên đẳng thức xảy ra. Thật ra $f = 2 G_{1/2}$ với $G_{1/2}$ của @ex:hilb-green.
 3. $f(1) = 1 \ne 0$.
 :::
 
@@ -140,7 +140,7 @@ Bước 3. Cho $u, u' \in H$ và $z = u - u'$. Khi đó $T u - T u' = z - \rho A
 $$ \lVert z - \rho A z \rVert^2 = \lVert z \rVert^2 - 2 \rho \, a(z, z) + \rho^2 \lVert A z \rVert^2 \le (1 - 2 \rho \alpha + \rho^2 C^2) \lVert z \rVert^2 . $$
 Lấy $\rho = \alpha / C^2$. Khi đó hệ số là $1 - \alpha^2 / C^2$, nằm trong $[0, 1)$, vì $\alpha \le C$ do $\alpha \lVert u \rVert^2 \le a(u, u) \le C \lVert u \rVert^2$. Vậy $T$ là một ánh xạ co của không gian đầy đủ $H$, và nó có đúng một điểm bất động theo @thm:cmap-banach.
 
-Về chặn trên, $\alpha \lVert u \rVert^2 \le a(u, u) = \ell(u) \le \lVert \ell \rVert \lVert u \rVert$.
+Về cận trên, $\alpha \lVert u \rVert^2 \le a(u, u) = \ell(u) \le \lVert \ell \rVert \lVert u \rVert$.
 :::
 
 ::: solution exr:hilb-separable
@@ -178,7 +178,7 @@ Theo @thm:lsp-dense, các hàm bậc thang trù mật trong $L^2[0, 1]$. Mỗi h
 1. Cố định $j$ và $n$. Lấy $x = e_j$ và $y_k = b_{jk}$ với $k \le n$, $y_k = 0$ với $k > n$. Giả thiết cho $\sum_{k \le n} b_{jk}^2 \le M \big( \sum_{k \le n} b_{jk}^2 \big)^{1/2}$, nên $\big( \sum_{k \le n} b_{jk}^2 \big)^{1/2} \le M$ với mỗi $n$. Lập luận tương tự đúng cho các cột.
 2. Đặt $B_n(x, y) = \sum_{j, k \le n} b_{jk} x_j y_k$. Nó song tuyến tính, và $|B_n(x, y)| \le M \lVert x \rVert \lVert y \rVert$. Nếu $x$ và $y$ chỉ có hữu hạn thành phần khác không, thì $B_n(x, y)$ là hằng số với $n$ đủ lớn. Trong trường hợp tổng quát, cho $\varepsilon > 0$, và cắt $x$ và $y$ thành các dãy hữu hạn $x'$ và $y'$ với $\lVert x - x' \rVert < \varepsilon$ và $\lVert y - y' \rVert < \varepsilon$. Khi đó
 $$ |B_n(x, y) - B_n(x', y')| \le |B_n(x - x', y)| + |B_n(x', y - y')| \le M \varepsilon (\lVert y \rVert + \lVert x \rVert) $$
-với mỗi $n$. Vậy $(B_n(x, y))$ là một dãy Cauchy, và nó có giới hạn $B(x, y)$. Giới hạn này song tuyến tính và vẫn thỏa mãn chặn trên đó.
+với mỗi $n$. Vậy $(B_n(x, y))$ là một dãy Cauchy, và nó có giới hạn $B(x, y)$. Giới hạn này song tuyến tính và vẫn thỏa mãn cận trên đó.
 3. Với $x$ cố định, ánh xạ $y \mapsto B(x, y)$ là một phiếm hàm tuyến tính bị chặn với chuẩn không vượt quá $M \lVert x \rVert$. Theo @thm:hilb-riesz-frechet có đúng một vectơ $A x$ với $B(x, y) = \langle A x, y \rangle$, và $\lVert A x \rVert \le M \lVert x \rVert$. Theo tính duy nhất, $A$ tuyến tính. Khi đó $(A x)_k = \langle A x, e_k \rangle = B(x, e_k) = \lim_n \sum_{j \le n} b_{jk} x_j$, và chuỗi này hội tụ, vì cột thứ $k$ nằm trong $\ell^2$. Hai ánh xạ như vậy cho cùng $\langle A x, y \rangle$ với mọi $y$, nên chúng bằng nhau. Ví dụ của chính Hilbert là $b_{jk} = 1/(j + k - 1)$, với nó $M = \pi$ thỏa mãn. Điều này khó chứng minh hơn.
 :::
 

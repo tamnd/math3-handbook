@@ -12,7 +12,11 @@ from mhb.figlib.school import kid
 from s2kit import FILL, big_bundle, bundle, check, stick
 
 
-@figure("s2-hundreds-opening", size=(FULL, 2.0), panels=2, ratios=(0.75, 1.5))
+ALT = ("(a) A heap of sticks: a tangle of many sticks lying every which way. (b) In bundles: 2 big bundles of a "
+       "hundred, each tied with two bands, 4 bundles of ten and 6 loose sticks.")
+
+
+@figure("s2-hundreds-opening", size=(FULL, 2.0), panels=2, ratios=(0.75, 1.5), alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.04pt" height="49.28pt" viewBox="0 0 377.04 49.28">
 <!-- figure s2-est-practice from figs/S2/s2-est-practice.py, function practice; fig:est-practice -->
-<metadata id="m3-figure">{"name": "s2-est-practice", "source": "figs/S2/s2-est-practice.py", "function": "practice", "labels": ["fig:est-practice"], "sha256": "be725ad7e33b45c82922ba4d50d690be845da5f45165e11acd98f9d84ae65b09"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-practice", "source": "figs/S2/s2-est-practice.py", "function": "practice", "labels": ["fig:est-practice"], "sha256": "47d4e44766c33958de58859f003eadcde6f683eb7a602ac672f48e5e4cb9d7ff", "alt": "A number line from 0 to 1000 with a number at each hundred and a short tick at each fifty. Four dots with letters: A a little after 100, B a little before 500, C on the tick half way between 600 and 700, and D a little after 900."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

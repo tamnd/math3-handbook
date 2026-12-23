@@ -72,7 +72,7 @@ Ta viết lớp bằng chữ đậm, như $\mathbf{V}$. Các phép toán của F
 
 Lý thuyết ZFC là một danh sách các phát biểu trong ngôn ngữ này. Mỗi phát biểu được gọi là một tiên đề, và các định lý của lý thuyết tập hợp là các phát biểu suy ra từ các tiên đề bằng logic của F1. Bốn mục tiếp theo đưa ra các tiên đề theo thứ tự sau:
 
-1. mở rộng và tách (Mục 1.3);
+1. ngoại diên và tách (Mục 1.3);
 2. cặp, hợp và tập lũy thừa (Mục 1.4);
 3. vô hạn và thay thế (Mục 1.5);
 4. chính quy và chọn (Mục 1.6).

@@ -35,18 +35,18 @@ $$ \rho_n = \frac{\max_{i, j} \lvert u_{ij} \rvert}{\max_{i, j} \lvert a_{ij} \r
 trong đó giá trị lớn nhất ở tử số được lấy trên mọi ma trận trung gian của phép khử. Phân tích sai số của Wilkinson [@wilkinson1961], dưới dạng trong [@higham2002], Chapter 9, cho thấy các nhân tử tính được $\hat{L}$ và $\hat{U}$ thỏa $\hat{L} \hat{U} = PA + \Delta A$ với $\lvert \Delta A \rvert \le \gamma_n \lvert \hat{L} \rvert \lvert \hat{U} \rvert$ theo từng phần tử. Cùng với $\lvert \hat{l}_{ij} \rvert \le 1$, điều này cho $\lvert \Delta a_{ij} \rvert \le \gamma_n \, n \rho_n \max \lvert a_{ij} \rvert$. Vậy phép khử với chọn trụ một phần là ổn định ngược khi $\rho_n$ nhỏ.
 
 ::: proposition prop:nla-growth (Hệ số tăng trưởng)
-Phép khử với chọn trụ một phần trên một ma trận khả nghịch cỡ $n \times n$ có $\rho_n \le 2^{n - 1}$. Chặn này đạt được tại ma trận $W_n$ có 1 trên đường chéo và ở cột cuối, $-1$ dưới đường chéo và 0 ở những chỗ còn lại.
+Phép khử với chọn trụ một phần trên một ma trận khả nghịch cỡ $n \times n$ có $\rho_n \le 2^{n - 1}$. Cận này đạt được tại ma trận $W_n$ có 1 trên đường chéo và ở cột cuối, $-1$ dưới đường chéo và 0 ở những chỗ còn lại.
 :::
 
 ::: proof
-Một bước thay $a_{ij}$ bởi $a_{ij} - l_{ik} a_{kj}$ với $\lvert l_{ik} \rvert \le 1$, nên phần tử lớn nhất tăng nhiều nhất gấp đôi. Có $n - 1$ bước. Với $W_n$ không có hàng nào bị đổi chỗ, vì mọi ứng viên cho phần tử trụ đều có độ lớn 1, và bước $k$ nhân đôi phần cột cuối nằm dưới hàng $k$. Vậy cột cuối của $U$ là $(1, 2, 4, \dots, 2^{n - 1})$. @fig:nla-growth-factor so sánh chặn này với mức tăng trưởng của các ma trận ngẫu nhiên.
+Một bước thay $a_{ij}$ bởi $a_{ij} - l_{ik} a_{kj}$ với $\lvert l_{ik} \rvert \le 1$, nên phần tử lớn nhất tăng nhiều nhất gấp đôi. Có $n - 1$ bước. Với $W_n$ không có hàng nào bị đổi chỗ, vì mọi ứng viên cho phần tử trụ đều có độ lớn 1, và bước $k$ nhân đôi phần cột cuối nằm dưới hàng $k$. Vậy cột cuối của $U$ là $(1, 2, 4, \dots, 2^{n - 1})$. @fig:nla-growth-factor so sánh cận này với mức tăng trưởng của các ma trận ngẫu nhiên.
 :::
 
 ::: figure fig:nla-growth-factor {fig=a2-nla-growth-factor width=0.95}
 Hệ số tăng trưởng của phép khử với chọn trụ một phần với $n = 2, \dots, 40$. Ma trận Wilkinson $W_n$ (chấm) đạt $2^{n - 1}$. Với các ma trận ngẫu nhiên có các phần tử độc lập có phân phối chuẩn (vòng tròn, trung bình của 25 ma trận cho mỗi $n$), mức tăng trưởng luôn dưới 10.
 :::
 
-Với $n = 60$, chặn $2^{59}$ nhân với $u$ lớn hơn 1, nên chặn này không hứa hẹn gì cả. @fig:nla-growth-factor cho thấy các ma trận gặp trong thực tế hành xử tốt hơn nhiều. Vì sao tăng trưởng lớn lại hiếm như vậy vẫn chưa được hiểu đầy đủ; [@trefethenbau1997], Lecture 22, bàn về vấn đề này. Các thư viện dùng chọn trụ một phần vì nó rẻ và, trong thực tế, ổn định.
+Với $n = 60$, cận $2^{59}$ nhân với $u$ lớn hơn 1, nên cận này không hứa hẹn gì cả. @fig:nla-growth-factor cho thấy các ma trận gặp trong thực tế hành xử tốt hơn nhiều. Vì sao tăng trưởng lớn lại hiếm như vậy vẫn chưa được hiểu đầy đủ; [@trefethenbau1997], Lecture 22, bàn về vấn đề này. Các thư viện dùng chọn trụ một phần vì nó rẻ và, trong thực tế, ổn định.
 
 ::: check chk:nla-stability
 1. Một bộ giải cho $Ax = b$ với $\kappa(A) = 10^{8}$ là ổn định ngược với $c = 10$. Bạn có thể kỳ vọng bao nhiêu chữ số đúng trong `float64`?

@@ -44,7 +44,7 @@ example : A ⊆ B ↔ ∀ y, y ∈ A → y ∈ B := Iff.rfl
 
 Mỗi chứng minh là `Iff.rfl`: hai vế bằng nhau theo định nghĩa. Giao là “và”, hợp là “hoặc”, hiệu là “và không”, và phần bù `Aᶜ` là “không”. Phần bù có nghĩa ở đây, khác với trong ZFC, vì một tập có kiểu `Set α` nằm bên trong kiểu cố định `α`.
 
-## Tiên đề mở rộng và tập lũy thừa
+## Tiên đề ngoại diên và tập lũy thừa
 
 ```lean
 example (h : ∀ y, y ∈ A ↔ y ∈ B) : A = B := Set.ext h
@@ -52,7 +52,7 @@ example : A ∈ 𝒫 B ↔ A ⊆ B := Set.mem_powerset_iff A B
 example : A ∩ (B ∪ C) = A ∩ B ∪ A ∩ C := Set.inter_union_distrib_left A B C
 ```
 
-Ví dụ đầu là tiên đề mở rộng (@def:zfc-extensionality) cho `Set α`. Trong Lean nó là một định lý, `Set.ext`, suy ra từ hai tiên đề của Lean: các hàm có giá trị bằng nhau thì bằng nhau, và các phát biểu tương đương thì bằng nhau. Tập lũy thừa `𝒫 B` có kiểu `Set (Set α)`. Ví dụ cuối là một luật phân phối, mà Mathlib chứng minh một lần cho mọi kiểu.
+Ví dụ đầu là tiên đề ngoại diên (@def:zfc-extensionality) cho `Set α`. Trong Lean nó là một định lý, `Set.ext`, suy ra từ hai tiên đề của Lean: các hàm có giá trị bằng nhau thì bằng nhau, và các phát biểu tương đương thì bằng nhau. Tập lũy thừa `𝒫 B` có kiểu `Set (Set α)`. Ví dụ cuối là một luật phân phối, mà Mathlib chứng minh một lần cho mọi kiểu.
 
 ## Quan hệ thuộc có kiểu
 

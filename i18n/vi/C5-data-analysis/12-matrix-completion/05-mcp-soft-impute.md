@@ -83,13 +83,13 @@ if d <= tol*z {
 Ta quy tâm các chữ số của @sec:mcp-opening tại $f = \frac12$ bằng trung bình của các phần tử quan sát được trong mỗi cột và hoàn thiện $Y$, ma trận đã quy tâm. Khi đó $\lambda_{\max} = 308.75$. @fig:mcp-soft-impute chạy soft-impute từ $Z_0 = 0$ tại $\lambda_7 = 25.43$. Giá trị đầu tiên là $f(Z_1) = 152889.3$, giá trị nhỏ nhất là $f^* = 142162.45$, và nghiệm có hạng 48. Hàm mục tiêu giảm ở mỗi bước, như phần 1 khẳng định, và khoảng cách tới giá trị tối ưu xuống dưới $10^{-2}$ sau 100 bước.
 
 ::: figure fig:mcp-soft-impute {fig=c5-mcp-soft-impute width=0.85}
-Khoảng cách $f(Z_k) - f^*$ của soft-impute từ $Z_0 = 0$ trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_7 = 25.43$, theo thang logarit.
+Khoảng cách $f(Z_k) - f^*$ của soft-impute từ $Z_0 = 0$ trên các chữ số đã quy tâm tại $f = \frac12$ và $\lambda_7 = 25.43$, theo thang lôgarit.
 :::
 
 Dọc theo đường đi, cả 14 lần chạy tổng cộng mất 257 bước, và các khởi động ấm làm cho phần lớn các lần chạy ngắn. @fig:mcp-path cho thấy căn bậc hai của sai số bình phương trung bình, tính theo mức xám. Tại $\lambda_1 = 216.13$ nghiệm có hạng 4 và sai số 4.014 trên các phần tử bị ẩn, so với 4.332 của trung bình cột. Tại $\lambda_3 = 105.90$ nghiệm có hạng 16 và sai số 3.412. Tại $\lambda_{14} = 2.09$ nghiệm có hạng 57, sai số 3.171 trên các phần tử bị ẩn và 0.066 trên các phần tử quan sát được. Các tham số phạt nhỏ khớp các mẫu gần như chính xác nhưng cải thiện được ít trên các phần tử bị ẩn, vì các chữ số không có hạng thấp.
 
 ::: figure fig:mcp-path {fig=c5-mcp-path width=0.85}
-Căn bậc hai của sai số bình phương trung bình của soft-impute trên các phần tử bị ẩn và trên các phần tử quan sát được của các chữ số tại $f = \frac12$ dọc theo đường đi, theo $\lambda$ trên thang logarit. Đường nét đứt là trung bình cột.
+Căn bậc hai của sai số bình phương trung bình của soft-impute trên các phần tử bị ẩn và trên các phần tử quan sát được của các chữ số tại $f = \frac12$ dọc theo đường đi, theo $\lambda$ trên thang lôgarit. Đường nét đứt là trung bình cột.
 :::
 
 Một ma trận mô phỏng có hành vi khác. Cho $M = A B^{\mathsf T}$ cỡ $200 \times 200$ và hạng 5, với $A$ và $B$ có các phần tử phân phối chuẩn tắc được rút với hạt giống 5, và quan sát nó với mặt nạ có hạt giống 6 tại $q = 0.4$. Mặt nạ này giữ 16015 phần tử, gấp tám lần $5 \cdot 395 = 1975$ bậc tự do. Dọc theo đường đi $\lambda_{\max} 0.7^j$, với $\varepsilon = 10^{-12}$, sai số tương đối của toàn bộ ma trận là $1.0 \times 10^{-2}$ tại $j = 14$ và $3.7 \times 10^{-5}$ tại $j = 30$. Khi $\lambda \to 0$ các nghiệm tiến tới một nghiệm của @eq:mcp-nuclear-min, và sai số nhỏ cho thấy ở đây nghiệm đó là $M$.

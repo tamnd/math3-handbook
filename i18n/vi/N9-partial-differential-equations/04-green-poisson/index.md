@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 - biến một bài toán ở ngoài một mặt cầu thành một bài toán ở trong mặt cầu đó;
 - chứng minh rằng bài toán Dirichlet có nghiệm trên mỗi miền bị chặn có các điểm biên chính quy;
 - chỉ ra một miền và dữ kiện mà với chúng bài toán không có nghiệm;
-- tính một hàm Green bằng các điện tích đặt ngoài miền, cùng một chặn cho sai số.
+- tính một hàm Green bằng các điện tích đặt ngoài miền, cùng một cận cho sai số.
 
 ## Kiến thức cần có
 

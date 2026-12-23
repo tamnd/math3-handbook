@@ -894,7 +894,7 @@
 - id: kernel-density-estimate
   term:
     en: kernel density estimate
-    vi: ước lượng mật độ hạt nhân
+    vi: ước lượng mật độ hạch
   forms:
     en: [kernel density estimates]
   home: P2/01-descriptive-statistics/06-desc-density
@@ -2226,7 +2226,7 @@
 - id: exchangeable-sigma-algebra
   term:
     en: exchangeable σ-algebra
-    vi: σ-đại số khả hoán
+    vi: σ-đại số hoán đổi được
   forms:
     en: [exchangeable event, exchangeable events]
   home: P3/03-independence-zero-one/06-indep-hewitt-savage
@@ -2282,7 +2282,7 @@
 - id: law-of-iterated-logarithm
   term:
     en: law of the iterated logarithm
-    vi: luật logarit lặp
+    vi: luật lôgarit lặp
   forms:
     en: [laws of the iterated logarithm]
   home: P3/04-strong-law/07-slaw-uses

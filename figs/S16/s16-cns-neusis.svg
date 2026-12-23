@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.61pt" height="129.16pt" viewBox="0 0 189.61 129.16">
 <!-- figure s16-cns-neusis from figs/S16/s16-cns-figs.py, function neusis; fig:cns-neusis -->
-<metadata id="m3-figure">{"name": "s16-cns-neusis", "source": "figs/S16/s16-cns-figs.py", "function": "neusis", "labels": ["fig:cns-neusis"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-neusis", "source": "figs/S16/s16-cns-figs.py", "function": "neusis", "labels": ["fig:cns-neusis"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "A circle about O; a horizontal line from D at far left passes O to A on the circle. A line from D cuts the circle at C and B. One tick each on DC, CO, OB. Angle at D marked x, angle AOB 3x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.7pt" height="154.45pt" viewBox="0 0 215.7 154.45">
 <!-- figure s16-ctr-nine-point from figs/S16/s16-ctr-figs.py, function nine_point_fig; fig:ctr-nine-point -->
-<metadata id="m3-figure">{"name": "s16-ctr-nine-point", "source": "figs/S16/s16-ctr-figs.py", "function": "nine_point_fig", "labels": ["fig:ctr-nine-point"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-nine-point", "source": "figs/S16/s16-ctr-figs.py", "function": "nine_point_fig", "labels": ["fig:ctr-nine-point"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "Triangle ABC, A at the top, B and C at the bottom. The dashed altitudes meet at H. The segment HO has N at its middle. A circle about N passes through 9 dots: blue at the midpoints of the sides, orange at the feet of the altitudes, green halfway from H to each vertex."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
