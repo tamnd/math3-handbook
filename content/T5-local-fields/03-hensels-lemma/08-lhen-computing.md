@@ -8,7 +8,7 @@ The proof of @thm:lhen-factorization fixes one digit in each step. A computer ca
 Input: $f \in \mathbb{Z}[x]$, a prime $p$, polynomials $g, h$ that are coprime modulo $p$ with $g$ monic, $f \equiv gh \pmod p$ and $\deg h \leq \deg f - \deg g$, and $n \geq 1$. Output: the lifts $g, h$ of @thm:lhen-factorization modulo $p^n$.
 
 1. Find $a, b$ with $ag + bh \equiv 1 \pmod p$ by Euclid's algorithm. Put $c = p$.
-2. While $c$ is a proper divisor of $p^n$, work modulo $c^2$: put $r = f - gh$ and divide $br = sg + u$ with $\deg u < \deg g$. Replace $g$ by $g + u$ and $h$ by $h + ar + sh$.
+2. If $p^n$ divides $c$, go to step 4. Otherwise work modulo $c^2$: put $r = f - gh$ and divide $br = sg + u$ with $\deg u < \deg g$. Replace $g$ by $g + u$ and $h$ by $h + ar + sh$.
 3. With the new $g, h$ put $\varepsilon = ag + bh - 1$ and divide $b\varepsilon = sg + u$. Replace $b$ by $b - u$ and $a$ by $a - a\varepsilon - sh$. Replace $c$ by $c^2$ and go to step 2.
 4. Return $g, h$ modulo $p^n$.
 
@@ -41,7 +41,7 @@ Here we used $sg + u = b\varepsilon$. So $n$ digits need about $\log_2 n$ steps.
 
 ## From the p-adic integers to the integers
 
-Let $f \in \mathbb{Z}[x]$ be monic without a multiple factor. We want its factors over $\mathbb{Z}$. By Gauss's lemma (@thm:pring-gauss-lemma) they are the monic factors over $\mathbb{Q}$. Choose a prime $p$ such that $\bar f \in \mathbb{F}_p[x]$ has no multiple factor, factor $\bar f$, and lift. This gives
+Let $f \in \mathbb{Z}[x]$ be monic without a multiple factor. We want its factors over $\mathbb{Z}$. By Gauss's lemma (@thm:pring-gauss-lemma) they are the monic factors over $\mathbb{Q}$. Choose a prime $p$ such that $\bar f \in \mathbb{F}_p[x]$ has no multiple factor, factor $\bar f$, and lift. Every prime that does not divide the discriminant of $f$ is good. This gives
 $$ f = g_1g_2 \cdots g_r \qquad \text{in } \mathbb{Z}_p[x] , $$ {#eq:lhen-local-factors}
 where each $g_i$ is irreducible. By unique factorization in $\mathbb{Q}_p[x]$, each monic factor over $\mathbb{Z}$ is the product of some of the $g_i$. We know the $g_i$ modulo $p^n$. When is this enough to know an integer coefficient?
 
@@ -58,7 +58,7 @@ so $\lvert z \rvert - 1 < M$. A monic factor $\prod_{i = 1}^m(x - z_i)$ has the 
 If $p^n > 2(M + 2)^d$, then an integer coefficient is the only representative of its class between $-p^n/2$ and $p^n/2$. So we try the products of the lifted factors, first of one, then of two, and so on. We reduce each product to this range and test if it divides $f$ over $\mathbb{Z}$.
 
 ::: algorithm alg:lhen-factor (Factors over $\mathbb{Z}$)
-Input: a monic $f \in \mathbb{Z}[x]$ and its factors modulo $q = p^n > 2(M + 2)^d$. Output: the irreducible factors of $f$ over $\mathbb{Z}$.
+Input: a monic $f \in \mathbb{Z}[x]$ whose reduction modulo $p$ has no multiple factor, and the lifts of its irreducible factors modulo $p$ to factors modulo $q = p^n > 2(M + 2)^d$. Output: the irreducible factors of $f$ over $\mathbb{Z}$.
 
 ```go file=examples/T5/hensel/hensel.go region=recombine
 // Recombine returns the irreducible monic factors over Z of the monic f. The
@@ -107,7 +107,7 @@ The first two do not divide $f$, since $1068$ does not divide the constant term 
 The factors of $x^6 - x^5 + 2x^4 + x^2 - x + 2$. Top: the irreducible factors modulo $5$. Middle: their lifts modulo $5^6$ with coefficients of least size. Bottom: the irreducible factors over $\mathbb{Z}$, each a product of lifted factors.
 :::
 
-The number of products to test can grow like $2^r$. The polynomial $x^4 + 1$ is irreducible over $\mathbb{Z}$, but it has at least two factors modulo every prime (@exr:lhen-quartic-every-prime). There are polynomials of degree $2^s$ with this behavior for all $s$, and for them the search is slow. The method of Lenstra, Lenstra and Lovász finds the right products with short vectors of a lattice in polynomial time [@lenstralenstralovasz1982].
+The number of products to test can grow like $2^r$. The polynomial $x^4 + 1$ is irreducible over $\mathbb{Z}$, but it has at least two factors modulo every prime (@exr:lhen-quartic-every-prime). For each $s \geq 2$ there are irreducible polynomials of degree $2^s$ whose factors modulo every prime have degree at most $2$. An example is the minimal polynomial of a sum of the square roots of $s$ different primes. For them the search is slow. The method of Lenstra, Lenstra and Lovász finds the right products with short vectors of a lattice in polynomial time [@lenstralenstralovasz1982].
 
 ::: pitfall pit:lhen-precision (Enough digits for a proof)
 A product that divides $f$ over $\mathbb{Z}$ is a factor, with any precision. But the claim that $f$ is irreducible rests on the bound. With $5^1$ instead of $5^6$ the candidate for a factor $x^2 - 6$ would be $x^2 - 1$, and we would miss a true factor.

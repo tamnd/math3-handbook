@@ -5,7 +5,7 @@ title: Henselian rings
 Completeness was used in this chapter for one purpose, to make sequences converge. The results themselves speak only of roots and factors. Which rings have these results without being complete?
 
 ::: definition def:lhen-henselian (Henselian rings)
-Let $A$ be a local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. It is a **henselian ring** if for every monic $f \in A[x]$ each simple root of $\bar f$ in $k$ is the reduction of a root of $f$ in $A$. A nonarchimedean absolute value on a field $K$ is henselian if its valuation ring $\mathcal{O}_K$ is a henselian ring.
+Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. It is a **henselian ring** if for every monic $f \in A[x]$ each simple root of $\bar f$ in $k$ is the reduction of a root of $f$ in $A$. A nonarchimedean absolute value on a field $K$ is henselian if its valuation ring $\mathcal{O}_K$ is a henselian ring.
 :::
 
 The lifted root is unique in every local ring. If $b$ and $b + h$ are roots with $h \in \mathfrak{m}$ and $f'(b)$ is a unit, then $0 = f(b + h) = h(f'(b) + gh)$ with $g \in A$, and the second factor is a unit.
@@ -71,10 +71,10 @@ There are only countably many algebraic elements, and $\mathbb{Z}_p$ is not coun
 Three rings with the same residue field $\mathbb{F}_7$: the localization of $\mathbb{Z}$ at $7$, the ring $A$ of the algebraic elements of $\mathbb{Z}_7$, and $\mathbb{Z}_7$. Each line names a polynomial with a root that lies in this ring and in no smaller one of the three. The two columns say if the ring is henselian and if it is complete.
 :::
 
-Every henselian ring between $\mathbb{Z}_{(p)}$ and $\mathbb{Z}_p$ contains $A$. This is a theorem, and we do not need it. The ring $A$ is called the henselization of $\mathbb{Z}_{(p)}$. Algebraic geometry uses henselizations because their elements are algebraic, so they come from finite extensions, while completions lose this.
+Every henselian ring between $\mathbb{Z}_{(p)}$ and $\mathbb{Z}_p$ contains $A$. This is a theorem [@nagata1962], and we do not need it. The ring $A$ is called the henselization of $\mathbb{Z}_{(p)}$. Algebraic geometry uses henselizations because their elements are algebraic, so they come from finite extensions, while completions lose this.
 
 ::: pitfall pit:lhen-monic-needed (Integral roots and all roots)
-Statement (2) of @thm:lhen-henselian is about monic polynomials, and @thm:lhen-factorization is about all $f$ with $\bar f \neq 0$. Do not read (1) as a claim on every root. The polynomial $5x^2 + x + 1$ over $\mathbb{Z}_5$ has one root in $\mathbb{Z}_5$ and one outside.
+Statement (2) of @thm:lhen-henselian is about monic polynomials, and @thm:lhen-factorization is about all $f$ with $\bar f \neq 0$. Do not read (1) as a claim on every root. The polynomial $(x - 1)(x^2 - 5)$ over $\mathbb{Z}_5$ has the reduction $(x - 1)x^2$. The simple root $1$ lifts, but the double root $0$ is not the reduction of a root in $\mathbb{Z}_5$.
 :::
 
 ::: check chk:lhen-henselian

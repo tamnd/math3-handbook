@@ -16,8 +16,7 @@ This chapter carries the idea as far as it goes. We lift factorizations and not 
 
 After this chapter you can:
 
-- lift a factorization modulo $\pi$ into coprime factors to the ring $\mathcal{O}_K$, and prove that this works for dense value groups too;
-- read from the first and the last coefficient whether an irreducible polynomial is integral;
+- lift a factorization modulo $\pi$ into coprime factors to the ring $\mathcal{O}_K$, and read from the first and the last coefficient whether an irreducible polynomial is integral;
 - decide which elements near $1$ are $m$-th powers, and find all roots of unity of order prime to $p$ in a local field;
 - solve a system of equations by Newton's method, and find factors that are not coprime modulo $\pi$;
 - count the solutions of an equation modulo $\pi^m$ above the smooth solutions modulo $\pi$;

@@ -47,7 +47,7 @@ Let $d = \deg f$ and $m = \deg g_0$. The hypothesis on the degree says that $\de
 The linear part of $gh$ in $u$ and $w$ at the point $u = w = 0$ is $(u, w) \mapsto g_0w + h_0u$. We compute its determinant on the polynomials of degree less than $d$. Since $g_0$ is monic, the polynomials $g_0x^j$ with $j < d - m$ and $x^i$ with $i < m$ are a basis over $\mathcal{O}$. The change from the usual basis $1, x, \dots, x^{d - 1}$ has determinant $\pm1$. In this basis the part $w \mapsto g_0w$ is the identity. The part $u \mapsto h_0u$, modulo the multiples of $g_0$, is the multiplication by $h_0$ on $\mathcal{O}[x]/(g_0)$. So the determinant is $\pm\operatorname{Res}(g_0, h_0)$ by @eq:lhen-resultant. Now @thm:lhen-several gives the claim.
 :::
 
-If $\operatorname{Res}(g_0, h_0)$ is a unit, we are back at coprime reductions. For $g_0 = x - a$ let $h_0$ be the quotient in $f(x) = (x - a)h_0(x) + f(a)$. Then $\operatorname{Res}(g_0, h_0) = h_0(a) = f'(a)$, and @eq:lhen-resultant-condition is the condition of Newton. So the corollary contains @prop:lhen-newton as the case $m = 1$.
+If $\operatorname{Res}(g_0, h_0)$ is a unit, we are back at coprime reductions. For $g_0 = x - a$ let $h_0$ be the quotient in $f(x) = (x - a)h_0(x) + f(a)$. Then $\operatorname{Res}(g_0, h_0) = h_0(a) = f'(a)$, and @eq:lhen-resultant-condition is the condition of Newton. So for $m = 1$ the corollary gives the existence of the root in @prop:lhen-newton.
 
 ::: example ex:lhen-cubic-second (The two hidden roots)
 We finish @ex:lhen-cubic-first. The factor $Q(x)$ satisfies $Q(x) \equiv x(x + 2) \pmod 8$. Take $g_0 = x$ and $h_0 = x + 2$. Then $\operatorname{Res}(x, x + 2) = 2$, and

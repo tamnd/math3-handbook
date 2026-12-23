@@ -56,7 +56,7 @@ Show that the equation of @exr:lhen-selmer-small has a zero other than $(0, 0, 0
 ::: exercise exr:lhen-factor-digits {level=3}
 Let $K$ be complete, and let $f = gh$ and $f^* = g^*h^*$ be products of monic polynomials in $\mathcal{O}[x]$. Suppose that $\bar g = \bar g^*$ and $\bar h = \bar h^*$ are coprime. Show that
 $$ \max(\lVert g - g^* \rVert, \lVert h - h^* \rVert) = \lVert f - f^* \rVert . $$
-So how many digits of the two factors are fixed by the digits of $f$ modulo $\pi^m$?
+So how many digits of the two factors are fixed by the digits of $f$ modulo $\pi^m$, if the value group is discrete?
 :::
 
 ::: exercise exr:lhen-liouville {level=3}

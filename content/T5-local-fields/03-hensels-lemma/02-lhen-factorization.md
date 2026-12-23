@@ -55,7 +55,7 @@ $$ \operatorname{Res}(g, h) = \det\bigl( A[x]/(g) \to A[x]/(g) , \; r \mapsto hr
 For $A = K$ and $g = \prod(x - \alpha_i)$ over an algebraic closure this is $\prod h(\alpha_i)$, because the $h(\alpha_i)$ are the eigenvalues of the map with their multiplicities. So it agrees with @def:splf-resultant. The determinant is $1$ for $m = 0$.
 
 ::: lemma lem:lhen-coprime (Coprime reductions)
-Let $A$ be a local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. Let $g, h \in A[x]$, with $g$ monic. The reductions $\bar g, \bar h$ are coprime in $k[x]$ exactly when $\operatorname{Res}(g, h)$ is a unit of $A$. In this case there are $a, b \in A[x]$ with $ag + bh = 1$.
+Let $A$ be a commutative local ring with maximal ideal $\mathfrak{m}$ and residue field $k$. Let $g, h \in A[x]$, with $g$ monic. The reductions $\bar g, \bar h$ are coprime in $k[x]$ exactly when $\operatorname{Res}(g, h)$ is a unit of $A$. In this case there are $a, b \in A[x]$ with $ag + bh = 1$.
 :::
 
 ::: proof
@@ -63,14 +63,14 @@ The reduction of $\operatorname{Res}(g, h)$ is $\operatorname{Res}(\bar g, \bar 
 :::
 
 ::: corollary cor:lhen-unique-factors (Only one lift)
-Let $A$ be a local ring, and let $f = gh = g'h'$ in $A[x]$ with monic $g, g'$. If $\bar g = \bar g'$ and $\bar h = \bar h'$, and $\bar g, \bar h$ are coprime, then $g = g'$ and $h = h'$.
+Let $A$ be a commutative local ring, and let $f = gh = g'h'$ in $A[x]$ with monic $g, g'$. If $\bar g = \bar g'$ and $\bar h = \bar h'$, and $\bar g, \bar h$ are coprime, then $g = g'$ and $h = h'$.
 :::
 
 ::: proof
 The polynomials $\bar g$ and $\bar h'$ are coprime. By @lem:lhen-coprime there are $a, b$ with $ag + bh' = 1$. So $g' = ag g' + bh'g' = g(ag' + bh)$. The monic polynomials $g$ and $g'$ have the same degree, so $g = g'$. Then $g(h - h') = 0$ with $g$ monic, and $h = h'$.
 :::
 
-This finishes the proof of @thm:lhen-factorization. The corollary needs no completeness and holds for the rings $\mathcal{O}/\pi^n$ too. So the digits in @fig:lhen-lift are forced: there is only one factorization of $x^4 + 1$ modulo $5^n$ with the given reductions.
+This finishes the proof of @thm:lhen-factorization. The corollary needs no completeness and holds for the rings $\mathcal{O}/\pi^n$ too. So the digits in @fig:lhen-lift are forced: there is only one factorization of $x^4 + 1$ modulo $5^n$ into monic factors with the given reductions.
 
 ::: example ex:lhen-cubic-first (The first step for the cubic)
 Over $\mathbb{Z}_2$ the polynomial $P(x)$ of @eq:lhen-cubic has the reduction $x^2 \cdot (x + 1)$ with coprime factors. So $P(x) = Q(x)(x - \xi)$ with $\xi \equiv 1 \pmod 2$ and a monic $Q(x) \equiv x^2$. By @eq:lhen-cubic-split and @cor:lhen-unique-factors, applied to $\mathbb{Z}/8$, we have

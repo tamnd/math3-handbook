@@ -39,7 +39,7 @@ $$ f(a + \pi^mh) \equiv f(a) + \pi^m\sum_j \frac{\partial f}{\partial x_j}(a)\,h
 Write $f(a) = \pi^mr$. The condition is the linear equation $\sum_j \partial f/\partial x_j(a)\,h_j \equiv -r \pmod \pi$ over $k$. One of its coefficients is not $0$, so it has $q^{n - 1}$ solutions. The derivatives modulo $\pi$ do not change, so the new zeros are smooth.
 :::
 
-For $m = 1$ the smooth zeros are the smooth points of the variety $\bar f = 0$ over $k$ in the sense of geometry. The map from the zeros modulo $\pi^{m + 1}$ to those modulo $\pi^m$ looks the same everywhere over them.
+For $m = 1$ the smooth zeros are the smooth points of the scheme $\bar f = 0$ over $k$ in the sense of geometry. The map from the zeros modulo $\pi^{m + 1}$ to those modulo $\pi^m$ looks the same everywhere over them.
 
 ::: example ex:lhen-cubic-curve (A cubic curve modulo 5, 25 and 125)
 Let $f(x, y) = y^2 - x^3 - x - 1$ over $\mathbb{Z}_5$. Modulo $5$ it has the $8$ zeros
@@ -62,7 +62,7 @@ The $25$ points modulo $25$ over the singular zero $(0, 0)$ modulo $5$, for two 
 How do we find out if a given equation has a zero in $\mathcal{O}^n$? For one equation $f = 0$, we search modulo $\pi, \pi^2, \dots$. If some $m$ has no zero, there is none in $\mathcal{O}^n$. If we find $a$ and $j$ with $\lvert f(a) \rvert < \lvert \partial f/\partial x_j(a) \rvert^2$, there is one. One of the two happens if $f$ has no zero in $\mathcal{O}^n$ or a zero with a derivative other than $0$. Chapter 12 does this for quadratic forms, where a few digits are enough.
 
 ::: pitfall pit:lhen-primitive-needed (Zeros of a form modulo a power)
-For a form of degree $d$ every point of $\pi^r\mathcal{O}^n$ is a zero modulo $\pi^{dr}$. So a form always has nonzero zeros modulo $\pi^m$ for large $m$. The form $x^2 + y^2$ over $\mathbb{Z}_3$ has the zero $(3, 3)$ modulo $9$, but no primitive one, and in $\mathbb{Q}_3^2$ it has only the zero $(0, 0)$. The word primitive in @prop:lhen-compactness is necessary.
+For a form of degree $d$ every point of $\pi^r\mathcal{O}^n$ is a zero modulo $\pi^{dr}$. So a form of degree $d \geq 2$ has nonzero zeros modulo $\pi^m$ for every $m \geq 2$: take $r = m - 1$. The form $x^2 + y^2$ over $\mathbb{Z}_3$ has the zero $(3, 3)$ modulo $9$, but no primitive one, and in $\mathbb{Q}_3^2$ it has only the zero $(0, 0)$. The word primitive in @prop:lhen-compactness is necessary.
 :::
 
 ::: check chk:lhen-congruences
