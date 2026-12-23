@@ -35,7 +35,7 @@ Two pairs $(A, B)$ with 32 and 32 vertices, as blocks of a matrix. The rows are 
 Pairs with no edge between them, pairs with all edges, and pairs of two single vertices are $\varepsilon$-regular for each $\varepsilon > 0$. The second pair of the figure is not $\varepsilon$-regular for any $\varepsilon < \frac{1}{2}$, since the two sets of a black quarter are a witness. For a random pair all large sets have about the same density.
 
 ::: example ex:szrl-random (A random pair)
-Let $A$ and $B$ have $k$ vertices each, and join each $a \in A$ to each $b \in B$ with probability $\frac{1}{2}$, all choices independent. For fixed $X$ and $Y$ with $\varepsilon k$ or more vertices the density $d(X, Y)$ is a mean of at least $\varepsilon^2 k^2$ independent choices. By @thm:hoeffding it differs from $\frac{1}{2}$ by more than $\frac{\varepsilon}{2}$ with a probability of at most $2 e^{-\varepsilon^4 k^2/2}$. There are at most $4^k$ pairs $(X, Y)$, and $4^k$ grows much more slowly than $e^{\varepsilon^4 k^2/2}$. So for fixed $\varepsilon$ and large $k$ the pair is $\varepsilon$-regular with a probability close to 1. @exr:szrl-random-pair asks for the details and for a number $k$ that is large enough.
+Let $A$ and $B$ have $k$ vertices each, and join each $a \in A$ to each $b \in B$ with probability $\frac{1}{2}$, all choices independent. For fixed $X$ and $Y$ with $\varepsilon k$ or more vertices the density $d(X, Y)$ is a mean of at least $\varepsilon^2 k^2$ independent choices. By @thm:hoeffding it differs from $\frac{1}{2}$ by more than $\frac{\varepsilon}{2}$ with a probability of at most $2 e^{-\varepsilon^4 k^2/2}$. There are at most $4^k$ pairs $(X, Y)$, and $4^k$ grows much more slowly than $e^{\varepsilon^4 k^2/2}$. So for fixed $\varepsilon$ and large $k$ the pair is $\varepsilon$-regular with a probability close to 1. @exr:szrl-random-pair asks for the details.
 :::
 
 ## Large parts of a regular pair
@@ -54,7 +54,7 @@ For example, let $(A, B)$ be 0.01-regular. Halves of $A$ and $B$ form a 0.02-reg
 
 ## Most degrees are typical
 
-In a pair of density $d$ a vertex of $A$ has $d \lvert B \rvert$ neighbors in $B$ on average. In a regular pair almost all vertices are close to this number, even if we count neighbors in a large subset of $B$ only. For a vertex $v$ let $N(v)$ be the set of its neighbors.
+In a pair of density $d$ a vertex of $A$ has $d \lvert B \rvert$ neighbors in $B$ on average. In a regular pair almost all vertices are close to this number, even for the neighbors in a large subset of $B$. For a vertex $v$ let $N(v)$ be the set of its neighbors.
 
 ::: lemma lem:szrl-degrees (Typical degrees)
 Let $(A, B)$ be an $\varepsilon$-regular pair with the density $d$, and let $Y \subseteq B$ with $\lvert Y \rvert \ge \varepsilon \lvert B \rvert$. Then fewer than $\varepsilon \lvert A \rvert$ vertices $a \in A$ satisfy $\lvert N(a) \cap Y \rvert < (d - \varepsilon) \lvert Y \rvert$, and fewer than $\varepsilon \lvert A \rvert$ vertices $a \in A$ satisfy $\lvert N(a) \cap Y \rvert > (d + \varepsilon) \lvert Y \rvert$.

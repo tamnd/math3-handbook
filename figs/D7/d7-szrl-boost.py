@@ -11,7 +11,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import density, frame, letters, matrix, pair, rect, two_way  # noqa: E402
+from szrlkit import density, frame, matrix, pair, rect, two_way  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -23,7 +23,8 @@ D = density(M, A, A)
 F = two_way(M, X, Y)
 W = [[12 * 12, 12 * 20], [20 * 12, 20 * 20]]
 E1 = sum(W[i][j] * F[i][j] ** 2 for i in range(2) for j in range(2)) / 1024
-print(D, F, D * D, E1)
+assert [round(x, 3) for x in (D, F[0][0], F[0][1], F[1][0], F[1][1], D * D, E1)] == [
+    0.408, 0.819, 0.342, 0.312, 0.357, 0.167, 0.195]
 assert math.isclose(sum(W[i][j] * F[i][j] for i in range(2) for j in range(2)) / 1024, D)
 
 ALT = ("Three squares. Left: 32 rows and 32 columns of black and white cells without a clear pattern. Middle: the same "
@@ -50,4 +51,3 @@ def draw(a, b, c):
         p.label((0, 26), "X", pos="left", color="accent")
         p.segment((12, 0), (12, 32), color="accent", width=style.VECTOR)
         p.segment((0, 20), (32, 20), color="accent", width=style.VECTOR)
-    letters((a, b, c), 16, -3.4)

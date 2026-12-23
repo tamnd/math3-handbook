@@ -2,7 +2,7 @@
 title: A weak form with few parts
 ---
 
-The tower comes from a strong demand: almost every pair of parts must be regular. Often less is enough. For example, to find the largest cut of a dense graph with a small error, we only need to know the numbers $e(X, Y)$ for $X, Y \subseteq V$. The next lemma gives them with far fewer parts.
+The tower comes from a strong demand: almost every pair of parts must be regular. But to find the largest cut of a dense graph with a small error, we only need to know the numbers $e(X, Y)$ for $X, Y \subseteq V$. The next lemma gives them with far fewer parts.
 
 ## Sums over all pairs of sets
 

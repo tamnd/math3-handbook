@@ -43,7 +43,7 @@ The matrix of the pair $(A, B)$ in the half graph with $n = 24$. The rows are $a
 ::: example ex:szrl-half-graph (Eight and eight vertices)
 Let $n = 8$. The vertex $a_i$ has the $9 - i$ neighbors $b_i, \dots, b_8$. So there are $8 + 7 + \dots + 1 = 36$ edges, and $d(A, B) = \frac{36}{64} = \frac{9}{16}$. Now split $A$ into $A_1 = \{a_1, \dots, a_4\}$ and $A_2 = \{a_5, \dots, a_8\}$, and $B$ in the same way. For $i \le 4 < j$ always $i \le j$, so $d(A_1, B_2) = 1$ and $d(A_2, B_1) = 0$. On the diagonal there are $4 + 3 + 2 + 1 = 10$ edges in each block, so $d(A_1, B_1) = d(A_2, B_2) = \frac{10}{16} = \frac{5}{8}$. The mean of the four densities is $\frac{1}{4} \left( 1 + 0 + \frac{5}{8} + \frac{5}{8} \right) = \frac{9}{16}$, as it must be.
 
-The pair $(A_2, B_1)$ is a witness that $(A, B)$ is not $\frac{1}{2}$-regular, since $\left\lvert 0 - \frac{9}{16} \right\rvert > \frac{1}{2}$. The blocks $(A_1, B_1)$ and $(A_2, B_2)$ show the same picture in a smaller size. The irregular region on the diagonal shrinks, but it does not disappear.
+The pair $(A_2, B_1)$ is a witness that $(A, B)$ is not $\frac{1}{2}$-regular, since $\left\lvert 0 - \frac{9}{16} \right\rvert > \frac{1}{2}$. The blocks $(A_1, B_1)$ and $(A_2, B_2)$ show the same picture in a smaller size.
 :::
 
 ::: proposition prop:szrl-half-graph (Irregular pairs cannot be avoided)
@@ -63,7 +63,7 @@ For $a_i \in X$ and $b_j \in Y$ we have $i \le x \le j$, so $d(X, Y) = 1$. For $
 So the exceptions in @def:szrl-regular-partition are necessary. The proof shows more: most numbers $x$ lead to an irregular pair. @exr:szrl-half-graph-count counts these pairs. There are at least a constant times $k$ of them, and this can be enough.
 
 ::: pitfall pit:szrl-all-pairs (All pairs or almost all pairs)
-Do not write "divide $G$ into parts such that all pairs are regular". A correct proof by regularity always says what happens with the irregular pairs. Usually it deletes their edges and counts them with @prop:szrl-cleaning.
+Do not write "divide $G$ into parts such that all pairs are regular". A correct proof by regularity says what happens with the irregular pairs. Usually it deletes their edges and counts them with @prop:szrl-cleaning.
 :::
 
 ::: check chk:szrl-bounds

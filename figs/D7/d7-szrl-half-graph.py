@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import density, edges, frame, letters, matrix, rect  # noqa: E402
+from szrlkit import density, edges, frame, matrix, rect  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -44,4 +44,3 @@ def draw(a, b):
         b.segment((0, t), (24, t), color="muted", width=style.CTRL)
     for s in range(6):
         frame(b, 4 * s, 4 * s + 4, 20 - 4 * s, 24 - 4 * s, color="accent", width=style.CURVE)
-    letters((a, b), 12, -1.8)

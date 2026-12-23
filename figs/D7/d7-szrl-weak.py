@@ -11,7 +11,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import frame, letters, matrix, opening, rect  # noqa: E402
+from szrlkit import frame, matrix, opening, rect  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -56,8 +56,8 @@ for t in range(5):
     CUTS.append((len(xs), len(ys), c, size / N ** 2))
     assert math.isclose(NORMS[-2] - NORMS[-1], value ** 2 / (len(xs) * len(ys)) / N ** 2)
 S = [[F0[i][j] - f[i][j] for j in range(N)] for i in range(N)]
-print(CUTS, NORMS, search(f)[0] / N ** 2, min(map(min, S)), max(map(max, S)))
-assert abs(NORMS[0] - 1700 / 3600) < 1e-12
+assert [round(x, 3) for x in NORMS] == [0.472, 0.249, 0.238, 0.226, 0.216, 0.208]
+assert abs(NORMS[0] - 1700 / 3600) < 1e-12 and search(f)[0] / N ** 2 < 0.06
 
 ALT = ("Left: the matrix of the graph with 60 vertices in the order of its groups, with nine visible blocks. Middle: a "
        "square of the same size with even shades of grey in blocks and stripes that follow the nine blocks. Right: a "
@@ -89,4 +89,3 @@ def draw(a, b, c):
     c.curve(pts)
     for p in pts:
         c.point(p, color="accent", r=2.0)
-    letters((a, b, c), 30, -12)

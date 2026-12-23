@@ -78,18 +78,13 @@ def matrix(c, m, rows, cols, r=1.0):
             k = j
             while k < len(cols) and m[u][cols[k]]:
                 k += 1
-            c.region(rect(j, k, h - i - r, h - i), color="ink", k=0.0)   # one run of ones
+            low = h - i - r - (0.04 if r == 1.0 and i < h - 1 else 0)    # a small overlap leaves no white seam
+            c.region(rect(j, k, low, h - i), color="ink", k=0.0)         # one run of ones
             j = k
 
 
 def frame(c, x0, x1, y0, y1, color="ink", width=None):
     c.path(rect(x0, x1, y0, y1), color=color, width=width or style.VECTOR, closed=True)
-
-
-def letters(canvases, x, y):
-    """The letters (a), (b), ... of the panels, below each picture."""
-    for c, t in zip(canvases, "abcd"):
-        c.text((x, y), f"({t})", size="footnotesize")
 
 
 def pair(p, seed):

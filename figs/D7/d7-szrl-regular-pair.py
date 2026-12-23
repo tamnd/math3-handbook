@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import edges, frame, letters, matrix, pair  # noqa: E402
+from szrlkit import edges, frame, matrix, pair  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -17,7 +17,7 @@ A = list(range(32))
 X, Y = list(range(2, 14)), list(range(2, 14))
 M = pair(lambda u, v: 0.5, 4)
 Q = [[int((u < 16) == (v < 16)) for v in A] for u in A]
-print(edges(M, A, A), edges(M, X, Y))
+assert (edges(M, A, A), edges(M, X, Y)) == (517, 76)
 assert edges(Q, A, A) == 512 and edges(Q, X, Y) == 144
 
 ALT = ("Two squares with 32 rows and 32 columns of cells. Left: black and white cells without a pattern, with a framed "
@@ -33,5 +33,4 @@ def draw(a, b):
         frame(c, 2, 14, 18, 30, color="accent", width=2.2)
         c.label((8, 32), "Y", pos="above", color="accent")
         c.label((0, 24), "X", pos="left", color="accent")
-    letters((a, b), 16, -2.4)
     assert style.VECTOR < 2.2

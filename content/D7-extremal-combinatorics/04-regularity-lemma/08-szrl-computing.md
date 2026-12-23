@@ -4,7 +4,7 @@ title: Computing
 
 ## A test for a pair
 
-To decide from the definition whether a pair $(A, B)$ is $\varepsilon$-regular, we would have to try all subsets of $A$ and $B$. The last section shows a way out. Common neighbors are easy to count, and they control the densities of all large sets.
+To decide from the definition whether a pair $(A, B)$ is $\varepsilon$-regular, we would have to try all subsets of $A$ and $B$. But common neighbors are easy to count, and they control the densities of all large sets.
 
 Let $A$ and $B$ be nonempty sets of vertices with $a = \lvert A \rvert$, $b = \lvert B \rvert$ and $d = d(A, B)$. For $u, v \in A$ let $c(u, v) = \lvert N(u) \cap N(v) \cap B \rvert$. In a random pair $c(u, v) \approx d^2 b$ for $u \ne v$. The sum of the deviations is
 $$ \sigma(A, B) = \sum_{u, v \in A} \big\lvert c(u, v) - d^2 b \big\rvert . $$ {#eq:szrl-sigma}
@@ -93,7 +93,7 @@ To find all numbers $c(u, v)$ for one pair takes about $a^2 b$ steps, and the su
 
 ## What happens in practice
 
-The number $\eta = \frac{\varepsilon^5}{4}$ is tiny: for $\varepsilon = 0.25$ it is about $0.00024$. The terms of @eq:szrl-sigma with $u = v$ have the sum $a (d - d^2) b$. This is more than $\eta a^2 b$ if $a < \frac{d - d^2}{\eta}$, so for $d = \frac{1}{2}$ each pair with at most 1000 vertices in $A$ fails. So for small graphs we run the program with a larger number $\eta$ and look at the energy.
+The number $\eta = \frac{\varepsilon^5}{4}$ is tiny: for $\varepsilon = 0.25$ it is about $0.00024$. The terms of @eq:szrl-sigma with $u = v$ have a sum of at least $a (d - d^2) b$. This is more than $\eta a^2 b$ if $a < \frac{d - d^2}{\eta}$, so for $d = \frac{1}{2}$ each pair with at most 1000 vertices in $A$ fails. So for small graphs we run the program with a larger number $\eta$ and look at the energy.
 
 Take the graph of @fig:szrl-iteration with three hidden groups of 80 vertices. The partition into the hidden groups has the energy $0.3107$. The table shows `Partition` with $\varepsilon = 0.1$ and $\eta = 0.02$.
 
@@ -102,12 +102,12 @@ Take the graph of @fig:szrl-iteration with three hidden groups of 80 vertices. T
 | parts | 1 | 4 | 29 | 240 |
 | energy | 0.2209 | 0.2625 | 0.3159 | 0.4700 |
 
-After two rounds the program has found the structure. The third round destroys the result: the parts are so small that random differences look like structure, and each vertex becomes its own part. The energy $0.4700$ is then the density of the graph, since each block is one cell.
+After two rounds the program has found the structure. The third round destroys the result: random differences in small parts look like structure, and each vertex becomes its own part. The energy is then the density $0.4700$ of the graph.
 
 The function `Greedy` is more careful. In each round it cuts only one pair, the one with the largest growth. @fig:szrl-iteration shows six of its steps. After three steps there are 8 parts with the energy $0.3098$, close to the hidden groups. All later steps together gain less than $0.004$. A curve that becomes flat like this is the practical sign that the structure is found.
 
 ::: pitfall pit:szrl-practice (Regularity lemma and data)
-Do not use the constants of the lemma to plan a computation. For a graph from practice the bound of the theorem says nothing. The idea is useful all the same: cut where the common neighbors deviate most, and stop when the energy stops growing.
+Do not use the constants of the lemma to plan a computation. The idea is useful all the same: cut where the common neighbors deviate most, and stop when the energy stops growing.
 :::
 
 ::: check chk:szrl-computing

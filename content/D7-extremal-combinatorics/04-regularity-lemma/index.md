@@ -27,6 +27,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-You need [[bipartite-graph|bipartite graphs]] and the handshake lemma (@thm:handshake) from D1. The inequality of Cauchy and Schwarz (@thm:cauchy-schwarz) is used often. @sec:szrl-quasirandom uses the [[graph-spectrum|eigenvalues of a graph]] (@def:gmx-spectrum, @thm:gmx-degree-bounds) and the [[paley-graph|Paley graphs]] (@def:srg-paley-graph) from D3. From P1 the exercises use the inequality of Hoeffding (@thm:hoeffding). Chapters 1 to 3 of this book are not needed.
+You need [[bipartite-graph|bipartite graphs]] and the handshake lemma (@thm:handshake) from D1. The inequality of Cauchy and Schwarz (@thm:cauchy-schwarz) is used often. @sec:szrl-quasirandom uses the [[graph-spectrum|eigenvalues of a graph]] (@def:gmx-spectrum, @thm:gmx-degree-bounds) and the [[paley-graph|Paley graphs]] (@def:srg-paley-graph) from D3. From P1 we use the inequality of Hoeffding (@thm:hoeffding). Chapters 1 to 3 of this book are not needed.
 
 All graphs are finite, with no loops and no multiple edges. If nothing else is said, $G$ is a graph with the vertex set $V$, and $n = \lvert V \rvert \ge 1$ is the number of its vertices. A partition of $V$ has only nonempty parts. The number $\varepsilon$ says how exact a description is, and $0 < \varepsilon \le 1$ always holds.

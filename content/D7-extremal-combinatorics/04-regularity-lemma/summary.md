@@ -18,9 +18,9 @@ title: Summary
 | --- | --- | --- |
 | $e(A, B)$ | the number of pairs $(a, b)$ with $a \in A$, $b \in B$ that are edges | @sec:szrl-regular-pairs |
 | $d(A, B)$ | the density of the pair $(A, B)$ | @sec:szrl-regular-pairs |
-| $N(v)$ | the set of the neighbors of the vertex v | @sec:szrl-regular-pairs |
+| $N(v)$ | the set of the neighbors of the vertex $v$ | @sec:szrl-regular-pairs |
 | $q(\mathcal{P})$ | the energy of a partition | @sec:szrl-energy |
 | $t(j)$ | the tower function, $t(0) = 1$ and $t(j + 1) = 2^{t(j)}$ | @sec:szrl-bounds |
 | $e_{\mathcal{P}}(X, Y)$ | the number $e(X, Y)$ that a partition predicts | @sec:szrl-weak |
-| $\hom(H, G)$ | the number of maps from H to G that take edges to edges | @sec:szrl-quasirandom |
+| $\hom(H, G)$ | the number of maps from $H$ to $G$ that take edges to edges | @sec:szrl-quasirandom |
 | $\sigma(A, B)$ | the sum of the deviations of the numbers of common neighbors | @sec:szrl-computing |

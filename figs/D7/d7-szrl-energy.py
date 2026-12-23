@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import letters, rect  # noqa: E402
+from szrlkit import rect  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -36,4 +36,3 @@ def draw(*cs):
             c.tick((0, y), (1, 0))
             c.label((0, y), t, pos="left", size="footnotesize")
         c.segment((0, 0.25), (1, 0.25), color="ink", width=style.CTRL, dash="dashed")
-    letters(cs, 0.5, -0.32)

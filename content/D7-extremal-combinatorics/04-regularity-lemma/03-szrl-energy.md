@@ -2,7 +2,7 @@
 title: Energy
 ---
 
-We want to divide all vertices into parts such that almost all pairs of parts are regular. We say what "almost all" means, and then define a number that measures the progress when a partition is refined.
+We want to divide all vertices into parts such that almost all pairs of parts are regular. A number, the energy, will measure the progress.
 
 ## Regular partitions
 

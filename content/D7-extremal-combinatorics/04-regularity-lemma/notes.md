@@ -6,7 +6,7 @@ title: Notes
 
 E. Szemerédi proved in 1975 that every set of positive integers with positive upper density contains arithmetic progressions of every length [@szemeredi1975]. A lemma on bipartite graphs in this proof was the first form of the regularity lemma. The form for all graphs, with the count of irregular pairs, appeared in a short paper of 1978 with the title "Regular partitions of graphs".
 
-Quasirandom graphs come from A. Thomason, who called them jumbled graphs and gave bounds with explicit errors [@thomason1987], and from F. Chung, R. Graham and R. Wilson, who found the long list of equivalent properties [@chunggrahamwilson1989]. @thm:szrl-quasirandom is a part of their list. N. Alon, R. Duke, H. Lefmann, V. Rödl and R. Yuster made the regularity lemma an algorithm, with the test of common neighbors in @sec:szrl-computing [@alonduke1994]. 
+Quasirandom graphs come from A. Thomason, who called them jumbled graphs and gave bounds with explicit errors [@thomason1987], and from F. Chung, R. Graham and R. Wilson, who found the long list of equivalent properties [@chunggrahamwilson1989]. @thm:szrl-quasirandom is a part of their list. N. Alon, R. Duke, H. Lefmann, V. Rödl and R. Yuster made the regularity lemma an algorithm, with the test of common neighbors in @sec:szrl-computing [@alonduke1994].
 
 W. T. Gowers proved in 1997 that a tower is necessary [@gowers1997]. A. Frieze and R. Kannan published the weak form in 1999 and used it for fast approximate algorithms, for example for the largest cut of a dense graph [@friezekannan1999]. G. Moshkovitz and A. Shapira gave a short proof of a lower bound of tower type [@moshkovitzshapira2016], and J. Fox and L. M. Lovász found the order of the height for one form of the lemma [@foxlovasz2017].
 

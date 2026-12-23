@@ -10,7 +10,6 @@ import sys
 from itertools import combinations
 
 sys.path.insert(0, os.path.dirname(__file__))
-from szrlkit import letters  # noqa: E402
 
 from mhb.figlib import FULL, figure, style  # noqa: E402
 
@@ -50,4 +49,3 @@ def draw(a, b):
         a.label((x, y), str(i), pos="center", size="footnotesize")
         b.point((x, y), r=2.6)
         b.label((1.17 * x, 1.17 * y), str(i), pos="center")
-    letters((a, b), 0, -1.62)
