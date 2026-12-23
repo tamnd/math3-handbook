@@ -13602,6 +13602,9 @@ symbols:
     meaning: the Hasse invariant of a nondegenerate quadratic form over a local field, as \varepsilon(Q)
     concept: hasse-invariant
     volume: T5
+    local:
+      - scope: A9/12-weyl-character-formula
+        meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
   - latex: '\mathsf A_{a,b}'
     meaning: the quaternion algebra over K with i^2 = a and j^2 = b
     volume: T5
