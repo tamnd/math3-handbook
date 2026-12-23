@@ -157,7 +157,7 @@ Let $p_1 = 2 < p_2 < \cdots$ be the primes, and let $\Pi$ be the number of odd p
 
 *One value.* Let $k \ge 1$ and $q_k = 8p_2 \cdots p_k$. The class of $p > p_k$ modulo 8 determines $\big( \frac2p \big)$, and with it the class modulo $p_j$ determines $\big( \frac{p_j}p \big)$ by @thm:rcp-reciprocity. For a given class modulo 8, half of the classes modulo $p_j$ give $+1$ and half give $-1$ (@prop:qres-half). So by the Chinese remainder theorem each choice of the $k$ signs belongs to $2^{-k} \varphi(q_k)$ classes modulo $q_k$. By the theorem of Chapter 5 the share of the primes with $n_p = p_k$ tends to $2^{-k}$.
 
-*Values up to $c \log x$.* If $n_p \ge p_k$ and $p > p_k$, then the first $k - 1$ signs are $+1$. So $p$ is in one of $2^{1 - k} \varphi(q_{k - 1})$ classes modulo $q_{k - 1}$. From $4^m \ge \prod_{p \le m} p$ we get $q_{k - 1} \le 4 \cdot 4^{p_k}$. Let $p_k \le \frac14 \log x$. Then $q_{k - 1} \le 4x^{0.35} \le \sqrt x$ for large $x$. By @thm:anls-brun-titchmarsh the number of these $p \le x$ is at most
+*Values up to $c \log x$.* If $k \ge 2$, $n_p \ge p_k$ and $p > p_k$, then the first $k - 1$ signs are $+1$. So $p$ is in one of $2^{1 - k} \varphi(q_{k - 1})$ classes modulo $q_{k - 1}$. From $4^m \ge \prod_{p \le m} p$ we get $q_{k - 1} \le 4 \cdot 4^{p_k}$. Let $p_k \le \frac14 \log x$. Then $q_{k - 1} \le 4x^{0.35} \le \sqrt x$ for large $x$. By @thm:anls-brun-titchmarsh the number of these $p \le x$ is at most
 $$ 2^{1 - k} \varphi(q_{k - 1}) \cdot O\Big( \frac x{\varphi(q_{k - 1}) \log x} \Big) + k = O(2^{-k} \Pi) . $$
 We used @thm:cheb-bounds. The $k$ counts the primes up to $p_k$, and it is smaller than $2^{-k} \Pi$ for large $x$. So the primes with $p_k = n_p > y$ and $p_k \le \frac14 \log x$ give to the mean at most $O\big( \sum_{p_k > y} p_k 2^{-k} \big)$. This is small for large $y$, uniformly in $x$, because $p_k = O(k^2)$.
 
@@ -213,7 +213,7 @@ For $x = 10^6$ the best $Q$ gives the bound 41868.0, and the conjectured number 
 | 20 | 67.29 | 20 |
 | 40 | 102.51 | 40 |
 
-Two random points are often much closer than $\frac1N$, and then their sums are nearly the same number. So the constant for random points is 2 to 3 times as large. The least distance matters, as in @thm:anls-additive. The program is in `examples/T3/largesieve/constant.go`.
+Two random points are often much closer than $\frac1N$, and then their sums are nearly the same number. So the constant for random points is 2 to 4 times as large. The least distance matters, as in @thm:anls-additive. The program is in `examples/T3/largesieve/constant.go`.
 :::
 
 ::: solution exr:anls-lean

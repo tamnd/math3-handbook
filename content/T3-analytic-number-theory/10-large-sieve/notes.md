@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Yu. V. Linnik published the large sieve in 1941 in a note of three pages [@linnik1941]. A. Rényi used it in 1948 to show that every even number is the sum of a prime and a number with a bounded number of prime factors [@renyi1948]. E. Bombieri proved a strong form for characters in 1965, and from it the theorem of Chapter 11 [@bombieri1965]. H. Davenport and H. Halberstam stated the inequality for arbitrary points with a given least distance [@davenporthalberstam1966b]. P. X. Gallagher found the short proof of Section 10.2 [@gallagher1967]. H. L. Montgomery and R. C. Vaughan proved the sharp forms [@montgomeryvaughan1973; @montgomeryvaughan1974].
+Yu. V. Linnik published the large sieve in 1941 in a note of three pages [@linnik1941]. A. Rényi used it in 1948 to show that every even number from 4 on is the sum of a prime and a number with a bounded number of prime factors [@renyi1948]. E. Bombieri proved a strong form for characters in 1965, and from it the theorem of Chapter 11 [@bombieri1965]. H. Davenport and H. Halberstam stated the inequality for arbitrary points with a given least distance [@davenporthalberstam1966b]. P. X. Gallagher found the short proof of Section 10.2 [@gallagher1967]. H. L. Montgomery and R. C. Vaughan proved the sharp forms [@montgomeryvaughan1973; @montgomeryvaughan1974].
 
 V. Brun used the sieve of Eratosthenes for twin primes in 1915 [@brun1915]. E. C. Titchmarsh used Brun's method for the primes in a progression in 1930 [@titchmarsh1930].
 

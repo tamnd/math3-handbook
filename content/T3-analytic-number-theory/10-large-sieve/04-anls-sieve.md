@@ -9,7 +9,7 @@ The sums $S(\frac aq)$ cannot all be large. Now we show that they are large if t
 Suppose that no $n$ with $a_n \ne 0$ is divisible by 3. Let $A_1$ and $A_2$ be the sums of the $a_n$ over the classes 1 and 2 modulo 3. Then $|S(\frac13)|^2 + |S(\frac23)|^2 = 3(|A_1|^2 + |A_2|^2) - |A_1 + A_2|^2$. This is at least $\frac12 |A_1 + A_2|^2 = \frac12 |S(0)|^2$. In general we have the following.
 
 ::: lemma lem:anls-classes
-Let $q$ be a squarefree integer. For each prime $p \mid q$ let $\nu(p) < p$ be a number such that $a_n = 0$ for all $n$ in at least $\nu(p)$ classes modulo $p$. Then
+Let $q$ be a squarefree integer. For each prime $p \mid q$ let $\nu(p)$ be a number with $0 \le \nu(p) < p$ such that $a_n = 0$ for all $n$ in at least $\nu(p)$ classes modulo $p$. Then
 $$ {\sum_{a \bmod q}}^{\!\!*} \, \Big| S\Big(\frac aq\Big) \Big|^2 \ge h(q) \, |S(0)|^2 , \qquad h(q) = \prod_{p \mid q} \frac{\nu(p)}{p - \nu(p)} . $$ {#eq:anls-classes}
 :::
 
@@ -34,7 +34,7 @@ $$ Z^2 L \le \sum_{q \le Q} {\sum_{a \bmod q}}^{\!\!*} \, \Big| S\Big(\frac aq\B
 For $Z > 0$ divide by $ZL$. The term $q = 1$ shows that $L \ge 1$.
 :::
 
-Only the number of the missing classes counts. A larger $Q$ makes both $L$ and $Q^2$ larger, and a good choice is a little below $\sqrt N$. @fig:anls-sieve shows a small case. The interval has 105 integers. We remove the class 0 modulo 3, 5 and 7, and 48 integers stay. With $Q = 7$ we have $L = 1 + \frac12 + \frac14 + \frac16 = \frac{23}{12}$, and the bound is $154 \cdot \frac{12}{23} = 80.3$.
+Only the number of the missing classes counts. A larger $Q$ makes both $L$ and $Q^2$ larger. The best $Q$ is well below $\sqrt N$ for one missing class, and near $\sqrt N$ for half of the classes. @fig:anls-sieve shows a small case. We remove the class 0 modulo 3, 5 and 7 from 105 integers, and 48 stay. With $Q = 7$ we have $L = 1 + \frac12 + \frac14 + \frac16 = \frac{23}{12}$, and the bound is $154 \cdot \frac{12}{23} = 80.3$.
 
 ::: figure fig:anls-sieve {fig=t3-anls-sieve width=0.9}
 The integers from 1 to 105 in rows of 15. A cell with a mark is removed: a line for a multiple of 3, a cross for another multiple of 5, a ring for another multiple of 7. The 48 filled cells stay.

@@ -26,7 +26,7 @@ For a fixed $k$ the share $2^{-k}$ is a theorem: by quadratic reciprocity the co
 Let $p$ be a prime with $n_p > y$. Then the numbers whose prime factors are all at most $y$ are residues, so they miss *half* of the classes modulo $p$. If there are many such $p$, then the sieve says that there are few such numbers. But there are many.
 
 ::: lemma lem:anls-exceptions
-Let $N \ge 1$ and $y \ge 1$ be real. Let $B$ be the number of odd primes $p \le N$ with $n_p > y$, and let $\Psi$ be the number of integers $n \le N^2$ that have no prime factor above $y$. Then
+Let $N \ge 1$ and $y \ge 1$ be real. Let $B$ be the number of odd primes $p \le N$ with $n_p > y$, and let $\Psi$ be the number of positive integers $n \le N^2$ that have no prime factor above $y$. Then
 $$ B \le \frac{2N^2}\Psi . $$ {#eq:anls-exceptions}
 :::
 

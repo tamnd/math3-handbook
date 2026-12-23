@@ -16,7 +16,7 @@ Its form is a sum of squares, so no eigenvalue is negative.
 **Input:** points $\alpha_1, \dots, \alpha_R$, the length $N$ and the number of steps.
 
 1. Compute the matrix $K$ of @eq:anls-kernel.
-2. Start with a vector $x \ne 0$ in $\mathbb R^R$.
+2. Start with a vector $x$ in $\mathbb R^R$ with $Kx \ne 0$.
 3. In each step compute $y = Kx$ and the quotient $\rho = \frac{x \cdot y}{x \cdot x}$. Replace $x$ by $\frac y{\lVert y \rVert_2}$, where $\lVert y \rVert_2 = \sqrt{y \cdot y}$.
 
 **Output:** the last quotient $\rho$.
@@ -80,7 +80,7 @@ The second program finds the best $Q$ in @thm:anls-sieve. It computes $L$ for al
 **Output:** the least value of $\frac{N + q^2}{L(q)}$ for $1 \le q \le Q$, and this $q$.
 :::
 
-The work is $O(Q \log\log Q)$, as in the sieve of Eratosthenes. The program is `examples/T3/largesieve/sieve.go`, and the second column of the table in @sec:anls-sieve comes from it. A test compares the bound with the true number for 100 random sets of classes. The bound is larger in each case.
+The work is $O(Q \log\log Q)$, as in the sieve of Eratosthenes. The program is `examples/T3/largesieve/sieve.go`, and the second column of the table in @sec:anls-sieve comes from it. A test compares the bound with the true number for 100 random sets of classes. The number is never above the bound.
 
 ::: check chk:anls-computing
 1. Compute $K$ for $N = 4$ and the points $0, \frac12$. Which $\Delta$ do you get?
