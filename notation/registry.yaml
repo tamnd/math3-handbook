@@ -14587,3 +14587,36 @@ symbols:
     meaning: 'the upper density of a set E of integers, as \overline{d}(E), the upper limit of the share of E in {1, ..., N}'
     concept: upper-density
     volume: N16
+  # F9 Forcing, Chapter 1
+  - latex: '\varphi^M'
+    meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
+    concept: relativization
+    volume: F9
+  - latex: '\mathbf{V}'
+    meaning: the class of all sets
+    volume: F9
+  - latex: '\mathbf{Ord}'
+    meaning: the class of all ordinals
+    volume: F9
+  - latex: '\operatorname{TC}(.)'
+    meaning: the transitive closure of a set x, as \operatorname{TC}(x)
+    concept: transitive-closure
+    volume: F9
+  - latex: 'H(\kappa)'
+    meaning: the set of the sets with hereditary cardinality less than \kappa
+    concept: hereditary-cardinality
+    volume: F9
+  - latex: '\mathrm{WF}'
+    meaning: the class of the well-founded sets, the union of the stages V_\alpha
+    volume: F9
+  - latex: '\omega_1^M'
+    meaning: the least ordinal that is uncountable in a transitive model M
+    concept: countable-transitive-model
+    volume: F9
+  - latex: '. \preccurlyeq .'
+    meaning: elementary substructure, as X \preccurlyeq H(\theta)
+    concept: elementary-substructure
+    volume: F9
+  - latex: '\delta_X'
+    meaning: the countable ordinal X \cap \omega_1 of a countable elementary submodel X
+    volume: F9
