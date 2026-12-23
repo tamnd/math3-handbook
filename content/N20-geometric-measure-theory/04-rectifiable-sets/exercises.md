@@ -66,7 +66,7 @@ Prove @eq:rcfb-golab with the factor $2$ on the right side, from @thm:rcfb-conti
 
 ::: exercise exr:rcfb-normal-cone {level=3}
 1. Find a compact $1$-rectifiable set $E \subset \mathbb{R}^2$ of finite positive length with the following property. For almost every $x \in E$, all $\varepsilon > 0$ and all $r > 0$ there is a point $y \in E \cap B(x, r)$, $y \ne x$, with $|P_T(y - x)| \le \varepsilon |P_{T^\perp}(y - x)|$ for $T = T_xE$.
-2. Show that a continuum of finite length never has this property.
+2. Show that a continuum of finite positive length never has this property.
 :::
 
 ::: exercise exr:rcfb-density-set {level=3}
