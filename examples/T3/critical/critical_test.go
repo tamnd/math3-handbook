@@ -176,7 +176,7 @@ func TestIntervalPrimes(t *testing.T) {
 		theta    float64
 		h, count int
 		quotient float64
-	}{{0.5, 10000, 551, 1.0150}, {0.525, 15848, 863, 1.0031}, {17.0 / 30, 34145, 1854, 1.0002}, {7.0 / 12, 46415, 2531, 1.0045}, {0.75, 1000000, 54208, 0.9985}} {
+	}{{0.5, 10000, 551, 1.0150}, {0.525, 15848, 863, 1.0031}, {17.0 / 30, 34145, 1854, 1.0002}, {7.0 / 12, 46415, 2531, 1.0045}, {0.75, 1000000, 54208, 0.9985}, {0.625, 100000, 0, 0}} {
 		h := int(math.Pow(float64(x), r.theta) + 1e-6)
 		must(t, "length", h, r.h)
 		must(t, "primes in the interval", IntervalPrimes(x, h, primes), r.count)
