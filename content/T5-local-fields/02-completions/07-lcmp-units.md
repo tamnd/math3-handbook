@@ -29,7 +29,7 @@ Let $K$ have a discrete valuation with the uniformizer $\pi$.
 @fig:lcmp-units draws $K^\times$ as a sequence of annuli. Each annulus is a copy of $U_K$, and $U_K$ has $q - 1$ classes modulo $\pi$. The isomorphism depends on the choice of $\pi$, and no choice is better than the others.
 
 ::: figure fig:lcmp-units {fig=t5-lcmp-units width=0.95}
-(a) The group $K^\times$ for $q = 5$ as a union of the annuli $v_K(x) = n$ for $n = -1, 0, 1, 2$. The annuli go on inside and outside. (b) The annulus $v_K(x) = 0$ is $U_K$. It has the four classes 1, 2, 3, 4 modulo $\pi$. The class of 1 is $U_K^{(1)}$, and it has five classes modulo $\pi^2$.
+(a) The group $K^\times$ for $K = \mathbb{Q}_5$ as a union of the annuli $v_K(x) = n$ for $n = -1, 0, 1, 2$. The annuli go on inside and outside. (b) The annulus $v_K(x) = 0$ is $U_K$. It has the four classes 1, 2, 3, 4 modulo 5. The class of 1 is $U_K^{(1)}$, and it has the five classes 1, 6, 11, 16, 21 modulo 25.
 :::
 
 ::: example ex:lcmp-unit-index (Units of $\mathbb{Q}_5$ modulo 25)

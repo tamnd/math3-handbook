@@ -49,7 +49,7 @@ By @cor:lcmp-discrete-extension $F$ has a discrete valuation and a finite residu
 @fig:lcmp-global puts the two smallest cases side by side. Every global field $F$ has local fields $F_v$ around it, one for each nonarchimedean place. A number field also has archimedean completions, and an extension of $\mathbb{F}_q(t)$ has none (@prop:labs-characteristic-p). Conversely each local field is a completion of a global field. Chapter 4 shows this in characteristic $p$, and Chapter 5 in characteristic 0.
 
 ::: figure fig:lcmp-global {fig=t5-lcmp-global width=0.95}
-(a) $\mathbb{Q}$ and its completions, one for each prime and $\mathbb{R}$. (b) $\mathbb{F}_2(t)$ and its completions at the four places of degree 1 and 2, with $P = t^2 + t + 1$. Each line carries the name of its place, and the dots stand for all other places. The number under a field is the number $q$ of elements of its residue field. In (b) the place at infinity is of the same kind as the others.
+(a) $\mathbb{Q}$ and its completions, one for each prime and $\mathbb{R}$. (b) $\mathbb{F}_2(t)$ and its completions at the four places of degree 1 and 2, with $P = t^2 + t + 1$. Each line carries the name of its place, and the dots stand for all other places. The number to the right of a field is the number $q$ of elements of its residue field. In (b) the place at infinity is of the same kind as the others.
 :::
 
 ::: example ex:lcmp-gauss-completions (The completions of $\mathbb{Q}(i)$ and of $\mathbb{F}_3(\sqrt t)$)
