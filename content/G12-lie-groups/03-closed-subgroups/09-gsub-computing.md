@@ -2,11 +2,11 @@
 title: Computing
 ---
 
-Two numerical questions come from this chapter. What is the dimension of an orbit? What are the two factors of a matrix in the polar decomposition?
+This section computes the dimension of an orbit, and the two factors of the polar decomposition.
 
 ## The dimension of an orbit
 
-Let $G$ act linearly on $\mathbb{R}^n$, and let the elements of a basis of $\mathfrak{g}$ act by the $n \times n$ matrices $X_1, \dots, X_d$. By part 1 of @prop:gsub-orbit the dimension of the orbit of $v$ is the dimension of the span of $X_1v, \dots, X_dv$. So it is the rank of a matrix, and no group element has to be computed.
+Let $G$ act linearly on $\mathbb{R}^n$, and let the elements of a basis of $\mathfrak{g}$ act by the $n \times n$ matrices $X_1, \dots, X_d$. By part 1 of @prop:gsub-orbit the dimension of the orbit of $v$ is the dimension of the span of $X_1v, \dots, X_dv$. So it is the rank of a matrix.
 
 ::: algorithm alg:gsub-orbit-dimension (Dimension of an orbit)
 Input: rational $n \times n$ matrices $X_1, \dots, X_d$, the action of a basis of $\mathfrak{g}$, and $v \in \mathbb{Q}^n$. Output: $\dim Gv$.
@@ -45,7 +45,7 @@ and sketches why it converges (@alg:spec-polar-newton). Here we find the exact e
 
 ::: proposition prop:gsub-newton (The error of the Newton iteration)
 Let $A$ be an invertible complex $n \times n$ matrix with $A = UP$, where $U$ is unitary and $P$ is positive definite. Then all $X_k$ of @eq:gsub-newton are invertible, and $X_k \to U$. With $\tau = \max_i |s_i - 1|/(s_i + 1) < 1$,
-$$ \lVert X_k - U \rVert = \frac{2\tau^{2^k}}{1 - \tau^{2^k}} \quad (k \ge 1) , \qquad \lVert X_{k+1} - U \rVert \le \lVert X_{k+1} - X_k \rVert^2 \quad (k \ge 1) . $$ {#eq:gsub-newton-error}
+$$ \lVert X_k - U \rVert = \frac{2\tau^{2^k}}{1 - \tau^{2^k}} \quad (k \ge 1) , \qquad \lVert X_{k+1} - U \rVert \le \lVert X_{k+1} - X_k \rVert^2 \quad (k \ge 0) . $$ {#eq:gsub-newton-error}
 :::
 
 ::: proof
@@ -53,12 +53,12 @@ Write $P = V\operatorname{diag}(s_1, \dots, s_n)V^{-1}$ with $V$ unitary. If $X_
 $$ s_i^{(k+1)} = \frac12\Big( s_i^{(k)} + \frac{1}{s_i^{(k)}} \Big) > 0 . $$
 Hence all $X_k$ are invertible. Put $t_i^{(k)} = (s_i^{(k)} - 1)/(s_i^{(k)} + 1)$. Then $|t_i^{(k)}| < 1$, and the formula for $s_i^{(k+1)}$ gives $t_i^{(k+1)} = (t_i^{(k)})^2$. So $t_i^{(k)} = (t_i^{(0)})^{2^k} \to 0$. Since $U$ and $V$ are unitary, $\lVert X_k - U \rVert = \max_i |s_i^{(k)} - 1|$, and $s - 1 = 2t/(1 - t)$. For $k \ge 1$ all $t_i^{(k)}$ are at least $0$. The function $2t/(1 - t)$ is increasing on $[0, 1)$, which gives the first formula.
 
-For the second, let $s \ge 1$ be one of the $s_i^{(k)}$ and $s' = \frac12(s + 1/s)$. Then $s' - 1 = (s - 1)^2/(2s)$ and $s - s' = (s - 1)(s + 1)/(2s)$. So
+For the second, let $s > 0$ be one of the $s_i^{(k)}$ and $s' = \frac12(s + 1/s)$. Then $s' - 1 = (s - 1)^2/(2s)$ and $s - s' = (s - 1)(s + 1)/(2s)$. So
 $$ s' - 1 = (s - s')^2 \, \frac{2s}{(s + 1)^2} \le \tfrac12(s - s')^2 , $$
 because $4s \le (s + 1)^2$. Take the maximum over $i$.
 :::
 
-The proof gives the factor $\frac12$ in the second bound, which we do not need. The number of correct digits doubles with each step, once $\tau^{2^k}$ is small. If a step changes the matrix by $10^{-8}$, the new error is less than $10^{-16}$ in exact arithmetic. If $A$ is not invertible, $X_1$ does not exist, and the program returns an error.
+The number of correct digits doubles with each step, once $\tau^{2^k}$ is small. If a step changes the matrix by $10^{-8}$, the new error is less than $10^{-16}$ in exact arithmetic. If $A$ is not invertible, $X_1$ does not exist, and the program returns an error.
 
 ::: algorithm alg:gsub-polar (Polar decomposition in a group)
 Input: an element $A$ of a group $G$ as in @thm:gsub-polar, and a tolerance $\delta$. Output: approximations of $k \in K$ and $P = e^X$ with $A = ke^X$.
@@ -69,7 +69,7 @@ Input: an element $A$ of a group $G$ as in @thm:gsub-polar, and a tolerance $\de
 4. Return $k = Y$ and $P = k^*A$.
 :::
 
-The Frobenius norm is at least the operator norm, so the test is on the safe side. The matrix $X$ is the logarithm of $P$, from the eigenvalues of $P$. By @thm:gsub-polar the limit $k$ is in $K$. The iterates are in $G$ only at the start, in general. For $G = SL(2, \mathbb{R})$ the determinant of $X_1$ is $s_1^{(1)}s_2^{(1)} > 1$, unless $A \in K$.
+The Frobenius norm is at least the operator norm, so the test is on the safe side. The matrix $X$ is the logarithm of $P$, from the eigenvalues of $P$. By @thm:gsub-polar the limit $k$ is in $K$. The iterates $X_1, X_2, \dots$ need not be in $G$.
 
 ```go file=examples/G12/subgroups/polar.go region=polar
 func Polar(a Mat, tol float64) (Mat, int, error) {

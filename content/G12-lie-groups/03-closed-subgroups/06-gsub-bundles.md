@@ -2,7 +2,7 @@
 title: Bundles and the exact sequence
 ---
 
-The map $\Psi$ of @eq:gsub-tube says more than that $G/H$ is a manifold. Over a small set of cosets, the group $G$ is a product of this set with $H$. Spaces with this property have a name.
+The map $\Psi$ of @eq:gsub-tube says more than that $G/H$ is a manifold. Over a small set of cosets, the group $G$ is a product of this set with $H$.
 
 ::: definition def:gsub-principal-bundle (Principal bundle)
 Let $H$ be a Lie group. A **principal bundle** with the group $H$ is a smooth map $p \colon P \to M$ with a smooth right action of $H$ on $P$, such that $M$ is covered by open sets $N$ with diffeomorphisms
@@ -20,7 +20,7 @@ For $g \in G$ let $N_g$ and $\sigma_g$ be as in the proof of @thm:gsub-quotient,
 :::
 
 ::: example ex:gsub-frames (The frames of the sphere)
-Let $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. The fiber over $p$ is the set of the matrices $(v, w, p)$ with $v, w$ an oriented orthonormal basis of the tangent plane at $p$, and it is a circle. Over a circle of latitude the frames form a torus (@fig:gsub-bundle). But $SO(3)$ is not the product $S^2 \times SO(2)$. Such a product has the fundamental group $\mathbb{Z}$ by @prop:fgrp-product, and $\pi_1(SO(3))$ has two elements (@prop:covr-so3).
+Let $\pi \colon SO(3) \to S^2$, $\pi(A) = Ae_3$. The fiber over $p$ is the set of the matrices $(v, w, p)$ with $v, w$ an oriented orthonormal basis of the tangent plane at $p$, and it is a circle. Over a circle of latitude the frames form a torus (@fig:gsub-bundle). But $SO(3)$ is not the product $S^2 \times SO(2)$ (@exr:gsub-frames).
 :::
 
 ::: figure fig:gsub-bundle {fig=g12-gsub-bundle width=1.0}
@@ -41,11 +41,11 @@ First let $P = N \times H$. Then $f = (F, f_2)$ with $f_2 \colon \Pi_n \to H$. T
 In general, by @thm:cpt-lebesgue-number there is an $m$ such that $F$ takes each cube of side $1/m$ of the grid in $I^n \times I$ into an open set $N$ with a local trivialization. We construct $\tilde F$ on the layers $I^n \times [i/m, (i+1)/m]$ one after the other, starting at the bottom. Within a layer we treat the faces $D$ of the grid of $I^n$ in the order of their dimension, from the points up. If $D$ lies in $\partial I^n$, then $f$ gives $\tilde F$ on $D \times [i/m, (i+1)/m]$. If not, $\tilde F$ is known on the bottom of this box and on its sides, which lie over faces of smaller dimension. The first case extends it to the box. The parts agree where they meet, so they form a continuous map.
 :::
 
-For $n = 0$ the lemma lifts paths. In contrast to a covering, the lift is not unique if $\dim H > 0$.
+For $n = 0$ the lemma lifts paths. The lift is not unique if $\dim H > 0$.
 
 ## The exact sequence
 
-Fix the base points $e \in G$ and $e \in H$, and $o = eH \in G/H$. Let $i \colon H \to G$ be the inclusion. For a Lie group $G$ let $\pi_0(G)$ be the set of its components. It is the group $G/G_0$. The set $\pi_0(G/H)$ has no product in general, only the base point, the component of $o$. In the sequence below, **exact** at a place means: the image of the map that comes in is the set of the elements that the next map takes to the base point or the neutral element. Between groups this is the usual meaning of an [[exact-sequence|exact sequence]].
+Fix the base points $e \in G$ and $e \in H$, and $o = eH \in G/H$. Let $i \colon H \to G$ be the inclusion. For a Lie group $G$ let $\pi_0(G)$ be the set of its components. It is the group $G/G_0$. The set $\pi_0(G/H)$ has no product in general, only the base point, the component of $o$. The sequence below is *exact* at a place if the image of the map that comes in is the kernel of the next map. The kernel is the set of the elements that go to the neutral element or the base point. Between groups this is the usual meaning of an [[exact-sequence|exact sequence]].
 
 Let $\gamma$ be a loop in $G/H$ at $o$. By @lem:gsub-homotopy-lifting with $n = 0$ there is a path $g$ in $G$ with $g(0) = e$ and $\pi \circ g = \gamma$. Then $g(1) \in H$, and we define
 $$ \partial \colon \pi_1(G/H, o) \to \pi_0(H) , \qquad \partial[\gamma] = \text{the component of } g(1)^{-1} . $$ {#eq:gsub-boundary}

@@ -9264,3 +9264,63 @@
   home: G13/06-separated-and-proper/08-vlc-curves
   prerequisites: [proper-morphism, open-immersion-schemes]
   mathlib: none
+- id: lie-subgroup
+  term:
+    en: Lie subgroup
+    vi: nhóm con Lie
+  forms:
+    en: [Lie subgroups]
+    vi: [các nhóm con Lie]
+  home: G12/03-closed-subgroups/03-gsub-lie-subgroups
+  prerequisites: [lie-group, immersion]
+  mathlib: none
+- id: quotient-manifold-lie
+  term:
+    en: coset space of a Lie group
+    vi: không gian lớp kề của nhóm Lie
+  forms:
+    en: [coset spaces of Lie groups]
+    vi: [các không gian lớp kề của nhóm Lie]
+  home: G12/03-closed-subgroups/04-gsub-quotients
+  prerequisites: [lie-group, coset, submersion]
+  mathlib: none
+- id: stiefel-manifold
+  term:
+    en: Stiefel manifold
+    vi: đa tạp Stiefel
+  forms:
+    en: [Stiefel manifolds]
+    vi: [các đa tạp Stiefel]
+  home: G12/03-closed-subgroups/05-gsub-orbits
+  prerequisites: [quotient-manifold-lie]
+  mathlib: none
+- id: flag-manifold
+  term:
+    en: flag manifold
+    vi: đa tạp cờ
+  forms:
+    en: [flag manifolds]
+    vi: [các đa tạp cờ]
+  home: G12/03-closed-subgroups/05-gsub-orbits
+  prerequisites: [quotient-manifold-lie, flag]
+  mathlib: none
+- id: principal-bundle
+  term:
+    en: principal bundle
+    vi: phân thớ chính
+  forms:
+    en: [principal bundles]
+    vi: [các phân thớ chính]
+  home: G12/03-closed-subgroups/06-gsub-bundles
+  prerequisites: [lie-group, local-trivialization]
+  mathlib: none
+- id: polar-decomposition-group
+  term:
+    en: polar decomposition of a matrix group
+    vi: phân tích cực của nhóm ma trận
+  forms:
+    en: [polar decompositions of matrix groups]
+    vi: [các phân tích cực của nhóm ma trận]
+  home: G12/03-closed-subgroups/08-gsub-polar
+  prerequisites: [lie-group, polar-decomposition]
+  mathlib: none

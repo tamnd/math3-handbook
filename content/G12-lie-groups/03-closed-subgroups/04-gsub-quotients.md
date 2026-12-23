@@ -36,11 +36,11 @@ So the change of charts is $\varphi_{g'}^{-1}\varphi_g(Y) = \sigma_{g'}(g\exp Y)
 *Parts 2 and 3.* The map $\mathrm{id} \times \pi \colon G \times G \to G \times G/H$ is a surjective submersion. The action composed with it is $(g, x) \mapsto \pi(gx)$, which is smooth. So the action is smooth by @cor:sie-characteristic. It is transitive, since $g(eH) = gH$. Finally, $d\pi_e$ is onto, and it is $0$ on $\mathfrak{h}$ because $\pi$ is constant on $H$. The dimensions show that the kernel is $\mathfrak{h}$.
 :::
 
+The manifold $G/H$ is called a **coset space of a Lie group**. The set $\exp V$ is a slice across the cosets (@fig:gsub-slice). It must be small. In the figure a segment across $H$ that is longer than $1/\sqrt{13}$ meets some coset twice. A map $f$ from $G/H$ to a manifold is smooth exactly if $f \circ \pi$ is smooth on $G$, by @cor:sie-characteristic.
+
 ::: figure fig:gsub-slice {fig=g12-gsub-slice width=1.0}
 A slice for $G = T^2$ and $H = L_{2/3}$. (a) The slice $\exp V$ is the thick segment. It crosses each coset near $H$ once, so $V \times H$ is a band on the torus. (b) In $G/H$, a circle, each coset is one point, and the slice is an arc. It is a chart about the point $eH$.
 :::
-
-The manifold $G/H$ is called a **coset space of a Lie group**. The curve or surface $\exp V$ is a slice across the cosets (@fig:gsub-slice). The slice must be short. In the figure the whole circle $G/H$ corresponds to a segment of length $1/\sqrt{13}$ across $H$, and a longer one meets some coset twice. A map $f$ from $G/H$ to a manifold is smooth exactly if $f \circ \pi$ is smooth on $G$, by @cor:sie-characteristic. We use this test many times.
 
 ## Quotient groups
 

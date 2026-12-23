@@ -36,8 +36,6 @@ We call $A = ke^X$ the **polar decomposition of a matrix group**. The group $K$ 
 The group $\{ 2^mI : m \in \mathbb{Z} \}$ is closed and stable under $A \mapsto A^*$. It is not given by polynomial equations. Here $K = \{I\}$ and $\mathfrak{p} = 0$, so $K \times \mathfrak{p}$ is one point and the conclusion fails.
 
 The group of the matrices $\begin{pmatrix} 1 & x \\ 0 & 1 \end{pmatrix}$ with $x \in \mathbb{R}$ is given by polynomial equations, but it is not stable under $A \mapsto A^*$. Again $K = \{I\}$ and $\mathfrak{p} = 0$.
-
-The conditions are sufficient, not necessary. The group of the matrices $\operatorname{diag}(e^t, e^{\sqrt 2 t})$ satisfies the conclusion with $K = \{I\}$. But a polynomial that vanishes on it is a sum @eq:gsub-exp-poly with exponents $a + \sqrt 2 \, b$ for different pairs of integers $(a, b)$, so it vanishes on all real diagonal matrices.
 :::
 
 | $G$ | $K$ | $\dim \mathfrak{p}$ |

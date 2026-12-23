@@ -33,7 +33,7 @@ The adjoint orbits of $SL(2, \mathbb{R})$ in the coordinates $(x, y, z)$ of @ex:
 
 ## Frames, subspaces and flags
 
-Three families of orbits return in the whole book. Let $F$ be $\mathbb{R}$ or $\mathbb{C}$, and let $K(n)$ be $O(n)$ or $U(n)$.
+Let $F$ be $\mathbb{R}$ or $\mathbb{C}$, and let $K(n)$ be $O(n)$ or $U(n)$.
 
 **Frames.** The **Stiefel manifold** $V_k(F^n)$ is the set of the $k$-tuples of orthonormal vectors in $F^n$, for $0 \le k \le n$. We see it as a set of $n \times k$ matrices $A$ with $A^*A = I$. The group $K(n)$ acts on it by $gA$, and transitively, because we can complete a $k$-tuple to an orthonormal basis. The stabilizer of $(e_1, \dots, e_k)$ consists of the matrices $\operatorname{diag}(I, B)$ with $B \in K(n - k)$. By @prop:gsub-orbit the Stiefel manifold is embedded in the space of matrices, and
 $$ V_k(\mathbb{R}^n) \cong O(n)/O(n - k) , \qquad V_k(\mathbb{C}^n) \cong U(n)/U(n - k) . $$ {#eq:gsub-stiefel}
@@ -44,14 +44,12 @@ The dimensions are $k(2n - k - 1)/2$ and $k(2n - k)$. For $k = 1$ this is a sphe
 **Flags.** A [[flag|complete flag]] in $F^n$ is a chain of subspaces $E_1 \subset E_2 \subset \dots \subset E_{n-1}$ with $\dim E_i = i$. The **flag manifold** is the set of all complete flags. Each flag has an orthonormal basis $v_1, \dots, v_n$ with $E_i$ spanned by $v_1, \dots, v_i$, and $v_i$ is unique up to a factor of absolute value $1$. So $K(n)$ acts transitively. In $U(n)$ the stabilizer of the standard flag is the group $T^n$ of the diagonal matrices. In $O(n)$ it is the finite group $\{\pm 1\}^n$. The dimensions are $n^2 - n = n(n - 1)$ and $n(n - 1)/2$.
 
 ::: example ex:gsub-flags (Dimension 6, twice)
-The flags in $\mathbb{C}^3$ form a manifold of dimension $9 - 3 = 6$. The flags in $\mathbb{R}^4$ form a manifold of dimension $6 - 0 = 6$. In $\mathbb{R}^3$ the dimension is $3$. A flag in $\mathbb{R}^3$ is a line in a plane. In the projective plane this is a point $p$ on a line $\ell$ (@fig:gsub-flag). Two numbers fix $p$, and one more fixes the direction of $\ell$.
+The flags in $\mathbb{C}^3$ form a manifold of dimension $9 - 3 = 6$. The flags in $\mathbb{R}^4$ form a manifold of dimension $6 - 0 = 6$. In $\mathbb{R}^3$ the dimension is $3$. In the projective plane such a flag is a point $p$ on a line $\ell$ (@fig:gsub-flag). Two numbers fix $p$, and one more fixes the direction of $\ell$.
 :::
 
 ::: figure fig:gsub-flag {fig=g12-gsub-flag width=0.95}
 A complete flag in $\mathbb{R}^3$. (a) A line $E_1$ in a plane $E_2$. (b) The section with the plane $z = 1$ gives a point $p$ on a line $\ell$ of the projective plane.
 :::
-
-The larger group $GL(n, F)$ acts on the flags too. This gives a second description of the same manifold.
 
 ::: proposition prop:gsub-flag (Two groups, one flag manifold)
 Let $B$ be the group of the invertible upper triangular matrices in $GL(n, \mathbb{C})$. The map $U(n)/T^n \to GL(n, \mathbb{C})/B$, $gT^n \mapsto gB$, is a diffeomorphism.
@@ -61,7 +59,7 @@ Let $B$ be the group of the invertible upper triangular matrices in $GL(n, \math
 The stabilizer in $GL(n, \mathbb{C})$ of the standard flag is $B$. It is closed, so $GL(n, \mathbb{C})/B$ is a manifold, and $U(n)$ acts smoothly on it. This action is transitive, because $U(n)$ is transitive on the flags. The stabilizer of the point $eB$ is $U(n) \cap B$. A unitary upper triangular matrix has an upper triangular inverse, which is its conjugate transpose and so lower triangular. So it is diagonal, and $U(n) \cap B = T^n$. Part 3 of @prop:gsub-orbit gives the claim.
 :::
 
-The first description shows that the flag manifold is compact. The second shows that a complex group acts on it, by holomorphic maps in suitable charts. Chapters 9 and 11 come back to these two sides. For a chain of subspaces of the dimensions $n_1$, $n_1 + n_2, \dots$ with $n_1 + \dots + n_r = n$ the same argument gives $U(n)/(U(n_1) \times \dots \times U(n_r))$. This is the Grassmannian for $r = 2$.
+Chapters 9 and 11 come back to these two sides of the flag manifold. For a chain of subspaces of the dimensions $n_1$, $n_1 + n_2, \dots$ with $n_1 + \dots + n_r = n$ the same argument gives $U(n)/(U(n_1) \times \dots \times U(n_r))$. This is the Grassmannian for $r = 2$.
 
 ::: check chk:gsub-orbits
 1. Find the stabilizers of $e_1$ and of the line $\mathbb{R}e_1$ in $GL(2, \mathbb{R})$, and the dimensions of the two orbits.

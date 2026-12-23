@@ -22,10 +22,8 @@ Now $\exp(m_kX_k) = (\exp X_k)^{m_k} \in H$. The exponential map is continuous a
 The lemma says that a sequence of $H$ that goes to $e$ gives a whole one-parameter subgroup of $H$, if its directions converge (@fig:gsub-limit). Small steps in almost the direction $X$ add up to a long way in the direction $X$. The elements $X_k$ need not lie in $\mathfrak{h}$.
 
 ::: figure fig:gsub-limit {fig=g12-gsub-limit width=1.0}
-The limit lemma. (a) Logarithms $X_k$ of elements of $H$, with their multiples $m_kX_k$ close to the circle of radius $t$. The directions tend to $X$, and the last multiples tend to $tX$. (b) The dense line $L$ of slope $\sqrt 2$ on the torus, with its returns to the vertical axis. They tend to $(0, 0)$ in the direction $(0, 1)$, which is not a direction of $L$. The lemma fails, because $L$ is not closed.
+The limit lemma. (a) Logarithms $X_k$ of elements of $H$, with their multiples $m_kX_k$ close to the circle of radius $t$. The directions tend to $X$, and the last multiples tend to $tX$. (b) The dense line $L$ of slope $\sqrt 2$ on the torus, with its returns to the vertical axis. They tend to $(0, 0)$ in the direction $(0, 1)$. But $(0, t)$ is in $L$ only for countably many $t$. The lemma fails, because $L$ is not closed.
 :::
-
-The dense line shows why $H$ must be closed. The returns $X_k = (0, s_k)$ of $L_{\sqrt 2}$ have $\exp X_k \in L_{\sqrt 2}$ and $s_k \to 0$. With $s_k > 0$ their direction is $(0, 1)$. But $\exp(t(0, 1)) = (0, t)$ is in $L_{\sqrt 2}$ only for countably many $t$.
 
 ## The theorem
 
@@ -56,7 +54,7 @@ A neighborhood $W$ of $e$, for $G = T^2$ and $H = L_{2/3}$. (a) $W$ on the torus
 
 ## Subgroups defined by a condition
 
-A subgroup that is defined by equations between continuous functions is closed. So it is a Lie group, and only its Lie algebra is left to find. G4 names examples for groups of matrices. In a general Lie group we have the following.
+A subgroup that is defined by equations between continuous functions is closed. So it is a Lie group, and only its Lie algebra is left to find.
 
 ::: corollary cor:gsub-centralizer (Centralizers, normalizers and stabilizers)
 Let $G$ be a Lie group.
