@@ -1,7 +1,7 @@
 ---
 title: "Tập sáng tạo và tập sản sinh"
 source: content/F5-computability/11-turing-degrees/02-tdeg-creative.md
-source_hash: "7c90d0d1"
+source_hash: "cf0c9859"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một tập sản sinh $Y$ nằm trong $\mathbb{N}$. Với mỗi tập c.e. $W_e
 
 Vậy mọi tập c.e. $D$ với $K \le_m D$ đều là sáng tạo, chẳng hạn $K_0$. Kết quả tiếp theo tìm các tập sáng tạo trong logic.
 
-::: proposition prop:tdeg-theory-creative (Các định lý tạo thành một tập sáng tạo)
+::: proposition prop:tdeg-theory-creative (Các định lý tạo thành một tập sáng tạo) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Cho $T \supseteq \mathsf{Q}$ là một lý thuyết nhất quán trong $\mathcal{L}_A$ với một tập tiên đề c.e. Khi đó tập $\mathrm{Thm}_T$ các mã của các định lý của $T$ là sáng tạo.
 :::
 
@@ -44,13 +44,13 @@ Cho $W_e \subseteq \overline{\mathrm{Thm}_T}$. Nếu $p(e) \in W_e$, thì mã kh
 
 Điều này làm sắc nét @thm:ginc-undecidable: theo định lý tiếp theo, $\mathrm{Thm}_T$ khó như $K$.
 
-::: theorem thm:tdeg-myhill-creative (Myhill)
+::: theorem thm:tdeg-myhill-creative (Myhill) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Một tập sáng tạo $C$ là đầy đủ $1$: $A \le_1 C$ với mọi tập c.e. $A$. Vậy với một tập c.e. $C$ các điều sau tương đương: $C$ là sáng tạo, $K \le_m C$, và $K \le_1 C$.
 :::
 
 Trước hết ta làm cho hàm sản sinh trở thành đơn ánh. Theo định lý s-m-n có một hàm tính được toàn phần $g$ với $W_{g(e)} = W_e \cup \{ p(e) \}$. Nếu $W_e \subseteq Y$, thì bằng quy nạp theo $k$, $W_{g^k(e)} = W_e \cup \{ p(g^j(e)) : j < k \} \subseteq Y$ với mọi $k$. Mỗi $p(g^k(e))$ nằm trong $Y \setminus W_{g^k(e)}$, nên các giá trị này đôi một khác nhau và nằm trong $Y \setminus W_e$.
 
-::: lemma lem:tdeg-injective (Một hàm sản sinh đơn ánh)
+::: lemma lem:tdeg-injective (Một hàm sản sinh đơn ánh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi tập sản sinh $Y$ đều có một hàm sản sinh đơn ánh.
 :::
 

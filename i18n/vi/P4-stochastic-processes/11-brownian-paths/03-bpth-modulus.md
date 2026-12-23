@@ -1,7 +1,7 @@
 ---
 title: Môđun liên tục Lévy
 source: content/P4-stochastic-processes/11-brownian-paths/03-bpth-modulus.md
-source_hash: "d4bbbf9e"
+source_hash: "2f5f2532"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ và đó là cận dưới. Với $x \ge 1$ ta dùng $1 + x^2 \le 2x^2$ và $2 /
 
 Câu trả lời cho câu hỏi thứ nhất của @sec:bpth-opening là **định lý môđun liên tục Lévy**.
 
-::: theorem thm:bpth-levy-modulus (Môđun liên tục Lévy)
+::: theorem thm:bpth-levy-modulus (Môđun liên tục Lévy) {lean="none: môđun liên tục Lévy cần một lập luận nhị phân dài dựa trên các cận đuôi Gauss, mà Lean chưa có"}
 Cho $B$ là một chuyển động Brown. Hầu chắc chắn
 $$ \lim_{h \downarrow 0} \; \sup_{0 \le t \le 1 - h} \frac{\lvert B_{t+h} - B_t \rvert}{g(h)} = 1 \qquad \text{và} \qquad \lim_{h \downarrow 0} \; \sup_{\substack{0 \le s < t \le 1 \\ t - s \le h}} \frac{\lvert B_t - B_s \rvert}{g(h)} = 1 . $$
 :::

@@ -8,7 +8,7 @@ The product of a $p \times q$ matrix and a $q \times r$ matrix by the school met
 
 The problem of the **matrix chain order** asks for a placement of brackets with the least total cost. A placement of brackets is a full binary tree with the leaves $A_1, \dots, A_n$ in order. By D1 there are $C_{n-1}$ such trees, where $C_k$ is the Catalan number (@def:catalan-number, @thm:catalan-formula). Since $C_{n-1}$ grows like $4^n / n^{3/2}$, a search through all trees is hopeless for large $n$. The root of the tree is the last product, $(A_1 \cdots A_k)(A_{k+1} \cdots A_n)$ for some $k$, and the two subtrees are orders for the two parts. This is the same split that gives the recurrence of the Catalan numbers, and here the subproblems are the intervals $i \le j$.
 
-::: proposition prop:dyp-matrix-chain (The recurrence for matrix chains)
+::: proposition prop:dyp-matrix-chain (The recurrence for matrix chains) {lean="none: this library has not stated the cost of a parenthesization of a matrix chain yet"}
 Let $m(i, j)$ be the least cost of the product $A_i \cdots A_j$. Then $m(i, i) = 0$, and for $i < j$,
 $$
 m(i, j) = \min_{i \le k < j} \bigl(m(i, k) + m(k + 1, j) + d_{i-1} d_k d_j\bigr).
@@ -60,7 +60,7 @@ An **optimal binary search tree** for $p_1, \dots, p_n$ is a binary search tree 
 
 The subproblems are again the intervals. Let $e(i, j)$ be the least cost of a tree on the keys $i, \dots, j$ with the weights $p_i, \dots, p_j$, let $e(i, i - 1) = 0$ for the empty tree, and let $w(i, j) = p_i + \dots + p_j$.
 
-::: theorem thm:dyp-optimal-bst (Optimal binary search trees)
+::: theorem thm:dyp-optimal-bst (Optimal binary search trees) {lean="none: this library has not stated the expected cost of a search in a binary search tree yet"}
 For $1 \le i \le j \le n$,
 $$
 e(i, j) = w(i, j) + \min_{i \le r \le j} \bigl(e(i, r - 1) + e(r + 1, j)\bigr).

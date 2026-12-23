@@ -22,7 +22,7 @@ The registers $R_0 = 3$, $R_1 = 2$, $R_2 = 0$ and $R_3 = 1$ on a tape, in unary 
 5. $\mathrm{halt}$, or a number outside $1, \dots, n$: erase every block except that of $R_0$, erase $\$$ and the separators, and halt on the first $1$ of $R_0$
 :::
 
-::: theorem thm:turm-simulates-regm (A Turing machine simulates a register machine)
+::: theorem thm:turm-simulates-regm (A Turing machine simulates a register machine) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 For every program $P$ and every $k$, the machine $M_P$ of @alg:turm-from-regm computes the partial function $\varphi^{(k)}_P$ of $k$ arguments that $P$ computes. So every computable partial function is Turing computable.
 :::
 
@@ -48,7 +48,7 @@ $$ \text{right:}\quad L' = dL + b,\quad R' = \Bigl\lfloor \frac{R - a + b}{d} \B
 The tape as two numbers in base $3$, with the blank as the digit $0$. Above, the cells $1, 2$ left of the head give $L = 2 + 1 \cdot 3 = 5$, and the cells $1, 0, 2$ from the head on give $R = 1 + 0 \cdot 3 + 2 \cdot 9 = 19$, and the head reads $19 \bmod 3 = 1$. The machine writes $2$ and moves right. Below, $L' = 3 \cdot 5 + 2 = 17$ and $R' = (19 - 1 + 2) \operatorname{div} 3 = 6$.
 :::
 
-::: theorem thm:turm-regm-simulates (A register machine simulates a Turing machine)
+::: theorem thm:turm-regm-simulates (A register machine simulates a Turing machine) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 For every Turing machine $M$ that computes a partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$, there is a register program that computes $f$. So every Turing computable partial function is computable.
 :::
 
@@ -62,7 +62,7 @@ We write a macro program, which @prop:rgm-macro turns into a program. It keeps $
 Consider the moment when the program enters the block of a state for the $(t+1)$-st time overall. By induction on $t$, $L$ and $R$ are then the two halves of the tape of $M$ after $t$ steps, and that state is the state of $M$. So the program halts exactly when $M$ halts, with $f(x_1, \dots, x_k)$ in $R_0$.
 :::
 
-::: theorem thm:turm-equivalence (Turing machines and register machines agree)
+::: theorem thm:turm-equivalence (Turing machines and register machines agree) {lean="none: the proof needs the two simulations, which this library has not stated yet"}
 A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is Turing computable if and only if it is computable in the sense of @def:rgm-computable.
 :::
 
@@ -76,7 +76,7 @@ The same holds for functions on words. A word over $\Sigma$ is a number by the b
 
 The program of @thm:turm-regm-simulates uses a fixed number of registers, whatever the input. Minsky showed that two are enough, if the input and the output are coded [@minsky1961].
 
-::: proposition prop:turm-two-counters (Two registers suffice)
+::: proposition prop:turm-two-counters (Two registers suffice) {lean="none: the proof codes the registers in one number and simulates the machine, and it is long"}
 For every computable partial function $f \colon \mathbb{N} \rightharpoonup \mathbb{N}$ there is a program with the following property. It names only $R_0$, $R_1$ and a register $z$ for goto that it never increases, and its run on the input $2^x$ halts exactly when $f(x) \downarrow$, then with $2^{f(x)}$ in $R_0$.
 :::
 

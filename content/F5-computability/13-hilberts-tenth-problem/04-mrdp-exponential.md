@@ -32,7 +32,7 @@ The witnesses are huge. For $a = 2$ and $k = 2$, `PellWitness` gives $y = 4$, $N
 
 ## Binomials, factorials and products
 
-::: proposition prop:mrdp-binomial (Binomials, factorials, products)
+::: proposition prop:mrdp-binomial (Binomials, factorials, products) {lean="none: the proof is long and is left to a later pass"}
 The following relations are Diophantine: $m = \binom{n}{k}$; $m = x!$; $m = \prod_{k = 1}^{y} (a + b k)$ with $b \ge 1$; and $a \preceq b$, meaning that each binary digit $1$ of $a$ is a digit $1$ of $b$.
 :::
 

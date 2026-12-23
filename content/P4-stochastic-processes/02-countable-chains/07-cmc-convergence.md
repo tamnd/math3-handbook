@@ -6,7 +6,7 @@ The ergodic theorem is about averages along one path. The convergence theorem is
 
 ## The product chain
 
-::: lemma lem:cmc-product-chain (The product chain)
+::: lemma lem:cmc-product-chain (The product chain) {lean="none: the proof needs that the return times of an aperiodic state contain all large times, a long number theory argument that is not in Lean yet"}
 Let $P$ be irreducible and aperiodic on $S$, and let
 $$ \tilde P\big((x, y), (x', y')\big) = P(x, x') \, P(y, y') $$
 on $S \times S$. Then $\tilde P$ is irreducible and aperiodic. If $\pi$ is a stationary law of $P$, then $\pi \otimes \pi$, with $(\pi \otimes \pi)(x, y) = \pi(x) \pi(y)$, is a stationary law of $\tilde P$.
@@ -21,7 +21,7 @@ Under $\tilde P$ the two coordinates are independent chains with the matrix $P$.
 
 ## The convergence theorem
 
-::: theorem thm:cmc-convergence (Convergence to equilibrium)
+::: theorem thm:cmc-convergence (Convergence to equilibrium) {lean="none: the convergence theorem needs recurrence theory and coupling for chains, which Mathlib does not have"}
 Let $P$ be irreducible, aperiodic and positive recurrent, with the stationary law $\pi$. Then for each initial law $\mu$,
 $$ d_{TV}(\mu P^n, \pi) \to 0 \quad \text{as } n \to \infty . $$ {#eq:cmc-convergence}
 In particular $P^n(x, y) \to \pi(y)$ for all $x, y \in S$.
@@ -53,7 +53,7 @@ So the chance of rain three days after a wet day is $P^3(1, 1) \approx 0.2424$, 
 
 A periodic chain does not converge, but it converges along the multiples of its period. P1 showed that the states of an irreducible chain all have the same period (@prop:markov-period-class).
 
-::: proposition prop:cmc-cyclic (Cyclic classes)
+::: proposition prop:cmc-cyclic (Cyclic classes) {lean="none: the proof rests on the convergence to equilibrium for Markov chains, which is not in Lean yet"}
 Let $P$ be irreducible with the period $d$. Then $S$ is the disjoint union of sets $C_0, \ldots, C_{d-1}$ such that $P(y, z) > 0$ only if $y \in C_r$ and $z \in C_{r+1}$ for some $r$, with $C_d = C_0$. If $P$ is positive recurrent with the stationary law $\pi$, then $\pi(C_r) = 1/d$ for each $r$, and for $y \in C_r$ and $z \in C_s$,
 $$ P^{nd + j}(y, z) \to d \, \pi(z) \quad \text{as } n \to \infty , $$ {#eq:cmc-cyclic}
 where $j \in \{0, \ldots, d - 1\}$ and $j \equiv s - r$ modulo $d$. For the other residues of the time modulo $d$, $P^n(y, z) = 0$.

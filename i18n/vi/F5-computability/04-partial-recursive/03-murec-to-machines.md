@@ -1,7 +1,7 @@
 ---
 title: "Các hàm đệ quy đều tính được"
 source: content/F5-computability/04-partial-recursive/03-murec-to-machines.md
-source_hash: "0f7539e8"
+source_hash: "653fbcdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ func Compile(t *Term) regm.Program {
 
 Các thanh ghi mới của bước 2 phải đứng sau $R_k$ ngay cả khi $M$ nêu tên ít thanh ghi hơn. Chương trình $\mathrm{copy}(2, 0)$, $\mathrm{halt}$ cho $\operatorname{proj}^3_2$ chỉ nêu tên $R_0$ và $R_2$. Nếu phần khai triển của nó lấy $z = R_3$ làm thanh ghi không bao giờ được tăng, đối số thứ ba sẽ rơi vào $z$, và “đi tới” sẽ hỏng. Hàm `ExpandK` của gói `regm` tính đến số đối số.
 
-::: theorem thm:murec-recursive-computable (Các hàm đệ quy bộ phận đều tính được)
+::: theorem thm:murec-recursive-computable (Các hàm đệ quy bộ phận đều tính được) {lean="none: chứng minh cần các chương trình thanh ghi cho phép cực tiểu hóa và phép hợp, mà thư viện này chưa phát biểu"}
 Mọi hàm đệ quy bộ phận đều tính được theo nghĩa của @def:rgm-computable. Chương trình của @alg:murec-compile tính nó.
 :::
 

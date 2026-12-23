@@ -4,7 +4,7 @@ title: The exponent 1/2 is sharp
 
 The moments of the increments cannot give an order of $\frac12$ or more. This is not a weakness of the method. The quadratic variation of P3 forbids the orders above $\frac12$, on each interval, however short.
 
-::: proposition prop:bmc-not-holder (No order above 1/2)
+::: proposition prop:bmc-not-holder (No order above 1/2) {lean="none: the proof needs the sums of squared increments and a Borel-Cantelli argument, a long proof that is not in Lean yet"}
 Let $B$ be a Brownian motion. Almost surely there are no interval $[a, b]$ with $0 \le a < b$ and no $\gamma > \frac12$ such that the path of $B$ is Hölder continuous of order $\gamma$ on $[a, b]$.
 :::
 
@@ -32,7 +32,7 @@ Let $X_t = \int_0^t B_s \, ds$. Its paths have the continuous derivative $B$, so
 
 What happens at the order $\frac12$ itself? In @fig:bmc-holder the quotient for $\gamma = 0.5$ still grows. The largest of the $2^n$ independent steps of level $n$ has the size $2^{-n/2} \sqrt{2 n \ln 2}$ about, so $2^{n/2} M_n$ grows like $\sqrt{n}$. The next result turns this into a proof.
 
-::: proposition prop:bmc-half (The order 1/2 fails too)
+::: proposition prop:bmc-half (The order 1/2 fails too) {lean="none: the proof needs a block argument on dyadic increments, a long argument that is not in Lean yet"}
 Almost surely the path of $B$ is on no interval of positive length Hölder continuous of order $\frac12$.
 :::
 

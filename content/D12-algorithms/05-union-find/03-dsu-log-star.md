@@ -64,7 +64,7 @@ The ranks from 0 to 65536 cut into the blocks of $\log^{*}$. The block $j \geq 1
 By @prop:dsu-rank-properties, each rank is at most $\log_2 n$. For $n \geq 2$, the largest block is then at most $\log^{*}(\log_2 n) = \log^{*} n - 1$, so the ranks use at most $\log^{*} n$ blocks. The block $j \ge 1$ holds few nodes, by @lem:dsu-rank-count:
 $$ \sum_{r = t(j-1)+1}^{t(j)} \frac{n}{2^r} < \frac{n}{2^{t(j-1)}} = \frac{n}{t(j)} . $$
 
-::: theorem thm:dsu-log-star (Hopcroft and Ullman)
+::: theorem thm:dsu-log-star (Hopcroft and Ullman) {lean="none: the proof needs the cost of path compression over a sequence of operations, which this library has not stated yet"}
 Use union by rank and path compression on $n \geq 2$ elements. Then $m$ operations visit at most $2m(\log^{*} n + 1) + n \log^{*} n$ nodes on their find paths, so they cost $O(m \log^{*} n)$ steps.
 :::
 

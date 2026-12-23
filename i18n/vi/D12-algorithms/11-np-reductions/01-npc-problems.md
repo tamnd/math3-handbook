@@ -1,7 +1,7 @@
 ---
 title: "Bài toán và mã hóa"
 source: content/D12-algorithms/11-np-reductions/01-npc-problems.md
-source_hash: "a7130810"
+source_hash: "ac0a357b"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Hai mã hóa $e$ và $e'$ của $I$ là liên hệ đa thức nếu có các thu
 
 Ma trận kề và danh sách cạnh là liên hệ đa thức. Từ ma trận, một vòng lặp qua $n^2$ phần tử viết ra danh sách. Từ danh sách, một vòng lặp qua các cạnh điền ma trận, trong $O(n^2 + m \log n)$ bước. Dạng nhị phân và dạng đơn phân không liên hệ đa thức, vì mã đơn phân của $t$ có độ dài $t$, hàm mũ theo độ dài của mã nhị phân.
 
-::: proposition prop:npc-encodings (Mã hóa không làm thay đổi thời gian đa thức)
+::: proposition prop:npc-encodings (Mã hóa không làm thay đổi thời gian đa thức) {lean="none: chứng minh hợp thành hai máy, mà Mathlib không có phép hợp thành các máy với nhiều ngăn xếp"}
 Cho $e$ và $e'$ là các mã hóa liên hệ đa thức của $I$. Nếu một thuật toán quyết định bài toán theo $e'$ trong thời gian đa thức, thì một thuật toán quyết định nó theo $e$ trong thời gian đa thức.
 :::
 

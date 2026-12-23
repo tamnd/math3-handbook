@@ -16,7 +16,7 @@ Input: intervals $[s_1, f_1), \dots, [s_n, f_n)$.
 5. return the rooms
 :::
 
-::: proposition prop:grd-interval-partitioning (Rooms equal the depth)
+::: proposition prop:grd-interval-partitioning (Rooms equal the depth) {lean="none: the proof follows the greedy assignment of rooms in the order of the start times, and it is long"}
 @alg:grd-interval-partitioning gives each interval a room so that the intervals in each room are pairwise compatible. The number of rooms equals the depth $d$, which is the least possible. The algorithm runs in $O(n \log n)$ steps.
 :::
 
@@ -79,7 +79,7 @@ slices.SortStableFunc(order, func(a, b int) int { return jobs[a].D - jobs[b].D }
 
 The proof that EDF is optimal uses a new method. Take any optimal schedule. Change it, step by step, into the greedy schedule. Each step swaps two jobs, and no step makes the schedule worse. At the end the greedy schedule is as good as the optimal one. A proof of this form is an **exchange argument**.
 
-::: theorem thm:grd-lateness (Earliest deadline first is optimal)
+::: theorem thm:grd-lateness (Earliest deadline first is optimal) {lean="none: this library has lateness and inversions, but not the exchange argument that removes the inversions"}
 The schedule of @alg:grd-edf has the least maximum lateness among all schedules.
 :::
 
@@ -101,7 +101,7 @@ The jobs $a$, $x$ and $y$ have the times $1, 3, 2$ and the deadlines $2, 6, 4$, 
 
 Now each job has a weight $w_j > 0$, and the goal is the least weighted sum $\sum_j w_j C_j$ of the finish times. With all weights 1, this is the mean time a job waits for its result, and the shortest job should run first. In general, the ratio $p_j / w_j$ decides.
 
-::: proposition prop:grd-smith (Smith's rule)
+::: proposition prop:grd-smith (Smith's rule) {lean="none: the proof needs an exchange argument on schedules with weights, which this library has not stated yet"}
 A schedule has the least weighted sum $\sum_j w_j C_j$ exactly when it runs the jobs in increasing order of $p_j / w_j$, with any order among jobs of equal ratio.
 :::
 

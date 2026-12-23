@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc và thời điểm dừng"
 source: content/P4-stochastic-processes/12-continuous-martingales/02-ctm-filtrations.md
-source_hash: "36794bdd"
+source_hash: "45cdfb3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Mỗi thời điểm dừng đối với $(\mathcal{F}_t)$ cũng là thời đi�
 
 Các ví dụ chính là các thời điểm chạm $T_A = \inf\{t \ge 0 : X_t \in A\}$, với $\inf \emptyset = \infty$. Nếu $X_0 \in A$ thì $T_A = 0$.
 
-::: proposition prop:ctm-hitting-times (Thời điểm chạm)
+::: proposition prop:ctm-hitting-times (Thời điểm chạm) {lean="none: thời điểm chạm các tập đóng của quỹ đạo liên tục cần một lập luận xấp xỉ đếm được, mà Lean chưa có"}
 Cho $X$ thích nghi, nhận giá trị trong $\mathbb{R}^d$, và cho mọi quỹ đạo của nó liên tục.
 
 1. Nếu $A$ đóng, thì $T_A$ là một thời điểm dừng đối với $(\mathcal{F}_t)$, và $X_{T_A} \in A$ trên $\{T_A < \infty\}$.

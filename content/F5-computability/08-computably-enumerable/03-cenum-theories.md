@@ -4,7 +4,7 @@ title: Theorems of a theory
 
 F2 proved that a program lists the valid first-order sentences (@prop:henk-listable). This section restates that result, and two of its consequences, in the language of c.e. sets. Sentences are coded by numbers, as in @sec:inc-numbering. The set of codes of sentences is decidable, and so is the relation "$d$ codes a derivation of $\sigma$ from the assumptions $\alpha_1, \dots, \alpha_n$" (@prop:inc-derivation-check).
 
-::: theorem thm:cenum-theories (Theorems form a c.e. set)
+::: theorem thm:cenum-theories (Theorems form a c.e. set) {lean="none: Mathlib has no numbering of formulas and no proof system for first order logic"}
 Let $T$ be a theory in a finite language whose set of axioms is c.e. Then the set $\{ \sigma : T \models \sigma \}$ of its consequences is c.e.
 :::
 
@@ -22,7 +22,7 @@ For the finite language of Church's theorem (@thm:rice-church), the valid senten
 
 A complete theory is in a better position. For each sentence, it proves the sentence or its negation, and a program can wait for whichever comes first.
 
-::: proposition prop:cenum-complete-decidable (Complete theories are decidable)
+::: proposition prop:cenum-complete-decidable (Complete theories are decidable) {lean="none: Mathlib has no numbering of formulas and no proof system for first order logic"}
 A complete theory in a finite language with a c.e. set of axioms is decidable: the set of its consequences is decidable.
 :::
 

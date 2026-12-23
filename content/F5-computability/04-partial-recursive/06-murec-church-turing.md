@@ -4,7 +4,7 @@ title: "The Church-Turing thesis"
 
 Chapter 1 began with algorithms in the informal sense: finite lists of instructions that a person could carry out with pencil and paper, step by step, with no insight and no luck. It then defined the computable functions by one machine. The question left open was whether the definition catches all algorithms.
 
-::: definition def:murec-church-turing (Church-Turing thesis)
+::: definition def:murec-church-turing (Church-Turing thesis) {lean="none: it is a thesis, not a mathematical statement"}
 The **Church-Turing thesis** says that a partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ can be computed by an algorithm exactly when it is computable, that is, partial recursive, or Turing computable, or computable by a register program.
 :::
 

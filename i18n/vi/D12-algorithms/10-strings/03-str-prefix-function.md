@@ -1,7 +1,7 @@
 ---
 title: "Biên và hàm tiền tố"
 source: content/D12-algorithms/10-strings/03-str-prefix-function.md
-source_hash: "238d08ec"
+source_hash: "b9dd393e"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Lúc bắt đầu vòng lặp cho $q$, biến $k$ giữ $\pi(q - 1)$, biên dài
 
 Vòng lặp trong có thể chạy nhiều lần cho một $q$. Với $p = a^{m-1}b$, nó chạy $m - 2$ lần tại $q = m$, khi chữ cái b được thêm vào sau một dãy dài các chữ a. Tổng trên mọi $q$ vẫn nhỏ.
 
-::: proposition prop:str-prefix-function-linear (Hàm tiền tố trong thời gian tuyến tính)
+::: proposition prop:str-prefix-function-linear (Hàm tiền tố trong thời gian tuyến tính) {lean="none: thư viện này có hàm tiền tố, nhưng không có chương trình tính nó cùng với số bước của chương trình đó"}
 @alg:str-prefix-function chạy vòng lặp của dòng 3 tổng cộng nhiều nhất $m - 1$ lần. Vậy nó tính $\pi$ trong $O(m)$ bước.
 :::
 

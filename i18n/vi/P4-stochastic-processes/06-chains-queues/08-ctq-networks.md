@@ -1,7 +1,7 @@
 ---
 title: Đảo thời gian và các mạng
 source: content/P4-stochastic-processes/06-chains-queues/08-ctq-networks.md
-source_hash: "0228b7d7"
+source_hash: "bbbe693e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một xích sinh tử có phân phối dừng thì thỏa mãn cân bằng chi t
 
 ## Định lý Burke {#sec:ctq-burke}
 
-::: lemma lem:ctq-arrivals (Các lần đến của một hàng đợi)
+::: lemma lem:ctq-arrivals (Các lần đến của một hàng đợi) {lean="none: chứng minh cần sự kiện các lần đến Poisson nhìn thấy trung bình theo thời gian trong thời gian liên tục, mà Lean chưa có"}
 Cho $X$ là một xích sinh tử không bùng nổ, có cùng tốc độ sinh $\lambda_k = \lambda > 0$ ở mọi trạng thái. Khi đó các thời điểm của các bước nhảy lên của nó tạo thành một quá trình Poisson cường độ $\lambda$ độc lập với $X_0$.
 :::
 
@@ -46,7 +46,7 @@ Cho $X$ là một xích sinh tử không bùng nổ, có cùng tốc độ sinh 
 Ta xây dựng xích với hai loại đồng hồ. Một đồng hồ reo cho các lần sinh, với các khoảng cách độc lập có phân phối $\operatorname{Exp}(\lambda)$, và nó không phụ thuộc vào $X_0$. Khi xích đi vào một trạng thái $k \ge 1$, một đồng hồ mới với phân phối $\operatorname{Exp}(\mu_k)$ bắt đầu chạy cho một lần chết. Xích nhảy khi đồng hồ đầu tiên trong hai đồng hồ reo. Theo tính không nhớ, tại mỗi thời điểm nhảy, phần còn lại của đồng hồ sinh có phân phối $\operatorname{Exp}(\lambda)$ và độc lập với quá khứ. Vậy thời gian lưu ở $k$ là giá trị nhỏ nhất của các biến độc lập với các phân phối $\operatorname{Exp}(\lambda)$ và $\operatorname{Exp}(\mu_k)$. Xác suất để nó vượt quá $s$ và sau đó kết thúc bằng một lần sinh là $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. Vậy thời gian lưu có phân phối $\operatorname{Exp}(\lambda + \mu_k)$, và nó độc lập với hướng của bước nhảy. Đây là các quy tắc của xích tối tiểu. Các lần sinh đến từ đồng hồ sinh, và đồng hồ này là một quá trình Poisson (@thm:mkv-poisson-increments).
 :::
 
-::: theorem thm:ctq-burke (Định lý Burke)
+::: theorem thm:ctq-burke (Định lý Burke) {lean="none: chứng minh cần tính Markov của xích tối tiểu, mà Lean chưa có"}
 Cho $X$ là một hàng đợi M/M/c dừng với cường độ đến $\lambda$, trong đó $\rho < 1$ hoặc $c = \infty$. Gọi $D_t$ là số lần rời đi trong $(0, t]$. Khi đó $(D_t)$ là một quá trình Poisson cường độ $\lambda$, và với mỗi $t$, các lần rời đi $(D_s)_{s \le t}$ cho đến $t$ độc lập với $X_t$.
 :::
 
@@ -76,7 +76,7 @@ Nếu mạng ở trạng thái cân bằng, khách hàng đi qua trạm $i$ vớ
 $$ \lambda_j = \alpha_j + \sum_{i=1}^{N} \lambda_i r_{ij} \quad (j = 1, \ldots, N) . $$ {#eq:ctq-traffic}
 Đây là các phương trình lưu lượng. Trong một mạng mở, chúng có đúng một nghiệm. Thật vậy, đặt $R = (r_{ij})$. Từ mỗi trạm, sau $N$ lần di chuyển, một khách hàng đã rời khỏi mạng với một xác suất dương. Vậy các tổng hàng của $R^N$ nhỏ hơn $1$, và $R^n \to 0$ nhanh theo cấp số nhân. Khi đó $I - R$ khả nghịch, và $\lambda = \alpha (I - R)^{-1} = \alpha \sum_n R^n \ge 0$.
 
-::: proposition prop:ctq-jackson (Dạng tích)
+::: proposition prop:ctq-jackson (Dạng tích) {lean="none: dạng tích cần các phương trình lưu lượng và một phép kiểm tra dài các phương trình cân bằng, mà Lean chưa có"}
 Cho một mạng Jackson mở, và cho nghiệm của @eq:ctq-traffic thỏa mãn $0 < \lambda_i < c_i \mu_i$ với mỗi $i$. Khi đó xích với các tốc độ @eq:ctq-jackson-rates tối giản, không bùng nổ và hồi quy dương. Phân phối dừng của nó là
 $$ \pi(x) = \prod_{i=1}^{N} \pi_i(x_i) , $$
 trong đó $\pi_i$ là phân phối dừng của hàng đợi M/M/$c_i$ với cường độ đến $\lambda_i$ và tốc độ phục vụ $\mu_i$.
@@ -96,7 +96,7 @@ Theo @eq:ctq-mmc-law, $\pi_i(k) \mu_i(k) = \lambda_i \pi_i(k - 1)$ với $k \ge 
 Tổng các tốc độ rời khỏi $x$ cũng bằng nhau. Chúng là $\sum_i \alpha_i + \sum_i \mu_i(x_i)$ đối với $q$ và $\sum_i \lambda_i r_{i0} + \sum_i \mu_i(x_i)$ đối với $\hat q$, và tổng của @eq:ctq-traffic theo $j$ cho $\sum_i \lambda_i r_{i0} = \sum_i \alpha_i$. Tổng của @eq:ctq-kelly theo $x \ne y$ cho $\sum_{x \ne y} \pi(x) q(x, y) = \pi(y) \hat q(y) = \pi(y) q(y)$, chính là $\pi Q = 0$.
 :::
 
-::: algorithm alg:ctq-jackson (Các phương trình lưu lượng và dạng tích)
+::: algorithm alg:ctq-jackson (Các phương trình lưu lượng và dạng tích) {lean="none: chứng minh rằng bộ giải đúng cần các phương trình lưu lượng và ma trận nghịch đảo, mà Lean chưa có"}
 ```go file=examples/P4/queues/queues.go region=jackson
 // Traffic solves the traffic equations l[j] = alpha[j] + sum over i of l[i] r[i][j] of an open network by iteration.
 func Traffic(alpha []float64, r [][]float64) []float64 {

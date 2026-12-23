@@ -10,7 +10,7 @@ The machine Succ has the states $\mathit{right}$, $\mathit{carry}$, $\mathit{bac
 
 $$ \begin{array}{lll} \mathit{right}, 0 \mapsto 0, \mathrm{R}, \mathit{right} & \mathit{carry}, 1 \mapsto 0, \mathrm{L}, \mathit{carry} & \mathit{back}, 0 \mapsto 0, \mathrm{L}, \mathit{back} \\ \mathit{right}, 1 \mapsto 1, \mathrm{R}, \mathit{right} & \mathit{carry}, 0 \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, 1 \mapsto 1, \mathrm{L}, \mathit{back} \\ \mathit{right}, \sqcup \mapsto \sqcup, \mathrm{L}, \mathit{carry} & \mathit{carry}, \sqcup \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, \sqcup \mapsto \sqcup, \mathrm{R}, h \end{array} $$ {#eq:turm-succ}
 
-::: proposition prop:turm-binary-successor (Successor in binary)
+::: proposition prop:turm-binary-successor (Successor in binary) {lean="none: the proof follows the runs of the machine on every input, and it is long"}
 Let $w$ be a word of length $n \ge 1$ over $\{ 0, 1 \}$, the binary numeral of a number $x$, perhaps with leading zeros. The run of Succ on $w$ halts with the head on the first symbol of the binary numeral of $x + 1$, of length $n$, or of length $n + 1$ when $w = 1^n$, and with every other cell blank. It takes $2n + 2$ steps, or $2n + 3$ when $w = 1^n$.
 :::
 
@@ -40,7 +40,7 @@ A palindrome is a word that reads the same backwards, as $0110$ or $10101$. To d
 The state diagram of Pal. In $q_0$ the machine erases the first symbol and remembers it in the state $r_0$ or $r_1$, which walk right to the end. In $t_0$ or $t_1$ it compares the last symbol: on a match it erases it and walks back in $b$, and on a mismatch it erases the rest in $x$ and writes $0$. When no symbol is left, it writes $1$. The state $f$ moves the head onto the answer and enters the halting state $h$.
 :::
 
-::: proposition prop:turm-palindromes (The palindromes are decidable)
+::: proposition prop:turm-palindromes (The palindromes are decidable) {lean="none: the proof follows the runs of the machine on every input, and it is long"}
 On every word $w$ over $\{ 0, 1 \}$ the machine Pal halts with $1$ under the head if $w$ is a palindrome, with $0$ if it is not, and with every other cell blank. On a word of length $n$ the run takes at most $\frac{(n + 1)(n + 2)}{2} + 1$ steps, with equality when $w$ is a palindrome.
 :::
 

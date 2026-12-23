@@ -1,7 +1,7 @@
 ---
 title: Phương trình tiến và phương trình lùi
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "cfd5e7ad"
+source_hash: "46546ba4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một họ các số không âm $u_t(x, y)$ là một nghiệm của **phương 
 $$ \frac{d}{dt} u_t(x, y) = \sum_{z \in S} q(x, z) \, u_t(z, y) \quad (t \ge 0) , $$ {#eq:ctq-backward}
 trong đó các tổng hội tụ. Phương trình này nhìn vào điểm đầu của quỹ đạo (@fig:ctq-backward), và cột $y$ được cố định.
 
-::: theorem thm:ctq-backward (Phương trình lùi)
+::: theorem thm:ctq-backward (Phương trình lùi) {lean="none: các phương trình lùi cần phép phân tích tại bước nhảy đầu tiên trong thời gian liên tục, mà Lean chưa có"}
 Các ma trận chuyển $P_t$ của xích tối tiểu là nghiệm của phương trình lùi @eq:ctq-backward. Chúng là nghiệm không âm nhỏ nhất của phương trình này: mỗi nghiệm không âm $u$ thỏa mãn $u_t(x, y) \ge P_t(x, y)$ với mọi $t$, $x$ và $y$.
 :::
 
@@ -47,7 +47,7 @@ Cho $y_0, y_1, \ldots, y_n$ là các trạng thái với $y_{k-1} \ne y_k$. Xác
 $$ a_t(y_0, \ldots, y_n) = \prod_{k=1}^{n} q(y_{k-1}, y_k) \int \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) \, dt_1 \cdots dt_n , $$ {#eq:ctq-path-weight}
 trong đó tích phân lấy trên $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = t$. Thật vậy, thời gian lưu ở $y_{k-1}$ và bước nhảy đến $y_k$ cho thừa số $q(y_{k-1}) e^{-q(y_{k-1}) s} \cdot \Pi(y_{k-1}, y_k)$, và thời gian lưu ở $y_n$ vượt quá $t - t_n$.
 
-::: proposition prop:ctq-forward (Phương trình tiến)
+::: proposition prop:ctq-forward (Phương trình tiến) {lean="none: chứng minh dựa vào các phương trình lùi, mà Lean chưa có"}
 Các ma trận chuyển $P_t$ của xích tối tiểu cũng là nghiệm không âm nhỏ nhất của phương trình tiến @eq:ctq-forward.
 :::
 
@@ -64,7 +64,7 @@ Bước 3. Cho $u$ là một nghiệm không âm. Như trong chứng minh của 
 
 Xem thêm [@norris1997, Theorem 2.8.6].
 
-::: proposition prop:ctq-uniqueness (Tính duy nhất khi không có bùng nổ)
+::: proposition prop:ctq-uniqueness (Tính duy nhất khi không có bùng nổ) {lean="none: chứng minh dựa vào các phương trình lùi, mà Lean chưa có"}
 Cho $Q$ không bùng nổ. Xét các họ ma trận không âm có mọi tổng hàng không vượt quá $1$. Trong các họ đó, $(P_t)$ là nghiệm duy nhất của phương trình lùi, và cũng là nghiệm duy nhất của phương trình tiến.
 :::
 

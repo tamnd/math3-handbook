@@ -1,7 +1,7 @@
 ---
 title: "Cây và tập con"
 source: content/D12-algorithms/08-dynamic-programming/06-dyp-trees-subsets.md
-source_hash: "e322edd6"
+source_hash: "be32881d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một tập độc lập của một đồ thị là một tập đỉnh không 
 
 Chọn gốc của cây tại một đỉnh $r$, và với mỗi đỉnh $v$ cho $T_v$ là cây con gồm $v$ và các hậu duệ của nó. Một tập độc lập tốt nhất của $T_v$ hoặc chứa $v$ hoặc không, và hai trường hợp cần những điều khác nhau từ các con. Cho $\operatorname{in}(v)$ là kích thước lớn nhất của một tập độc lập của $T_v$ chứa $v$, và $\operatorname{out}(v)$ là kích thước lớn nhất của một tập độc lập không chứa nó.
 
-::: proposition prop:dyp-tree-independent (Tập độc lập của một cây)
+::: proposition prop:dyp-tree-independent (Tập độc lập của một cây) {lean="none: phát biểu dùng các cây có gốc cùng các cây con của chúng, mà thư viện này chưa phát biểu"}
 Với một đỉnh $v$ có các con $u_1, \dots, u_k$,
 $$
 \operatorname{in}(v) = 1 + \sum_{t=1}^{k} \operatorname{out}(u_t), \qquad \operatorname{out}(v) = \sum_{t=1}^{k} \max\bigl(\operatorname{in}(u_t), \operatorname{out}(u_t)\bigr),
@@ -51,7 +51,7 @@ Trong **bài toán người du lịch**, đầu vào là $n$ thành phố $0, 1,
 
 Các bài toán con của Bellman và của Held và Karp ghi nhớ tập các thành phố đã thăm và thành phố nơi đường đi đang đứng, nhưng không ghi nhớ thứ tự các lần thăm [@bellman1962; @held1962]. Với một tập $S \subseteq \{1, \dots, n - 1\}$ và một thành phố $j \in S$, cho $C(S, j)$ là độ dài nhỏ nhất của một đường đi bắt đầu tại 0, thăm mỗi thành phố của $S$ một lần, và kết thúc tại $j$.
 
-::: theorem thm:dyp-held-karp (Thuật toán Bellman-Held-Karp)
+::: theorem thm:dyp-held-karp (Thuật toán Bellman-Held-Karp) {lean="none: thư viện này chưa phát biểu bài toán người du lịch và bảng của nó theo các tập con"}
 $C(\{j\}, j) = d(0, j)$, và với $|S| \ge 2$ và $j \in S$,
 $$
 C(S, j) = \min_{i \in S \setminus \{j\}} \bigl(C(S \setminus \{j\}, i) + d(i, j)\bigr).

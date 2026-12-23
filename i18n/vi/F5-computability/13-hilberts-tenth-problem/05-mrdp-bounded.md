@@ -1,14 +1,14 @@
 ---
 title: "Lượng từ với mọi bị chặn"
 source: content/F5-computability/13-hilberts-tenth-problem/05-mrdp-bounded.md
-source_hash: "ac352a2e"
+source_hash: "19127c5c"
 translator: agent
 reviewed_by: ""
 ---
 
 Phép hội, phép tuyển và $\exists$ giữ cho một quan hệ là Diophantus (@prop:mrdp-closure). Một lượng từ với mọi bị chặn $\forall k \le y$ là hội của $y + 1$ điều kiện, nhưng $y$ là một biến, nên phép hội này không có độ dài cố định. Định lý lượng từ bị chặn gói mọi nhân chứng vào một số duy nhất nhờ định lý phần dư Trung Hoa. Davis, Putnam và Robinson chứng minh nó cho các quan hệ Diophantus mũ [@davisputnamrobinson1961], và Davis đưa ra dạng thuần Diophantus dưới đây [@davis1973].
 
-::: theorem thm:mrdp-bounded (Định lý lượng từ bị chặn)
+::: theorem thm:mrdp-bounded (Định lý lượng từ bị chặn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $P(y, u, k, x_1, \dots, x_m, a_1, \dots, a_n)$ là một đa thức với hệ số nguyên. Khi đó quan hệ
 $$ R(y, u, a) \iff \forall k \, (1 \le k \le y \to \exists x_1 \le u \cdots \exists x_m \le u \; P(y, u, k, x, a) = 0) $$
 trên $\mathbb{N}^{2 + n}$ là Diophantus.
@@ -39,7 +39,7 @@ Gói các nhân chứng $1, 4, 9$ của $x = k^2$ với $k = 1, 2, 3$, với $t 
 
 Có thể bỏ cận $u$ cho các nhân chứng, và $k$ có thể bắt đầu từ $0$.
 
-::: corollary cor:mrdp-bounded (Lượng từ với mọi bị chặn)
+::: corollary cor:mrdp-bounded (Lượng từ với mọi bị chặn) {lean="none: chứng minh cần định lý lượng từ bị chặn, mà thư viện này chưa phát biểu"}
 Nếu $R(k, y, a) \subseteq \mathbb{N}^{2 + n}$ là Diophantus, thì $\{ (y, a) : \forall k \le y \; R(k, y, a) \}$ cũng vậy.
 :::
 

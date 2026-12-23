@@ -1,7 +1,7 @@
 ---
 title: "Hạng thức"
 source: content/F5-computability/05-lambda-calculus/01-lcalc-terms.md
-source_hash: "033eb4a1"
+source_hash: "e1aea734"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Phép thế $M[N/x]$ của $N$ cho các lần xuất hiện tự do của $x$ tr
 $$ x[N/x] = N, \quad y[N/x] = y, \quad (P Q)[N/x] = P[N/x]\, Q[N/x], \quad (\lambda y.\, P)[N/x] = \lambda y.\, P[N/x], $$ {#eq:lcalc-subst}
 trong đó $y \ne x$, và trong trường hợp cuối $y$ được chọn, bằng cách đổi tên, nằm ngoài $\operatorname{FV}(N) \cup \{ x \}$. Vậy $(\lambda y.\, x)[y/x] = \lambda y'.\, y$. Với chỉ số de Bruijn thì không cần đổi tên.
 
-::: proposition prop:lcalc-substitution (Bổ đề thế)
+::: proposition prop:lcalc-substitution (Bổ đề thế) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $x \ne y$ và $x \notin \operatorname{FV}(P)$. Khi đó
 $$ M[N/x][P/y] = M[P/y]\, [\, N[P/y]/x \,]. $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Mọi cặp đỉnh"
 source: content/D12-algorithms/06-graph-algorithms/06-gra-all-pairs.md
-source_hash: "63a84258"
+source_hash: "fbf6b7e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ func (g *Digraph) FloydWarshall() ([][]int, bool) {
 }
 ```
 
-::: theorem thm:gra-floyd-warshall (Thuật toán Floyd-Warshall là đúng)
+::: theorem thm:gra-floyd-warshall (Thuật toán Floyd-Warshall là đúng) {lean="none: thư viện này chưa phát biểu thuật toán Floyd-Warshall"}
 @alg:gra-floyd-warshall mất $O(n^3)$ bước. Nếu đồ thị không có chu trình âm, nó trả về $D(i, j) = \delta(i, j)$ với mọi cặp. Nếu đồ thị có một chu trình âm, thì lúc kết thúc có $D(i, i) < 0$ nào đó, và thuật toán báo chu trình đó.
 :::
 

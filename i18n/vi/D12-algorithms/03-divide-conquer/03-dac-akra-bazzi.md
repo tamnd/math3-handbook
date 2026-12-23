@@ -1,7 +1,7 @@
 ---
 title: "Định lý Akra-Bazzi"
 source: content/D12-algorithms/03-divide-conquer/03-dac-akra-bazzi.md
-source_hash: "5a46648f"
+source_hash: "3b17022f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Hàm $\varphi(p) = \sum_i a_i b_i^p$ với ba hệ thức truy hồi, và đư�
 
 Với một phần, $a b^p = 1$ cho $p = \log_{1/b} a$, số mũ của các lá trong định lý thợ. Trong trường hợp tổng quát, $x^p$ là một số đếm có trọng số của các lá của cây đệ quy, và tích phân dưới đây cộng công việc $g$ của mọi mức.
 
-::: theorem thm:dac-akra-bazzi (Định lý Akra-Bazzi)
+::: theorem thm:dac-akra-bazzi (Định lý Akra-Bazzi) {lean="none: Mathlib chỉ có định lý Akra-Bazzi cho các hệ thức truy hồi trên các số tự nhiên, với một tổng thay cho tích phân"}
 Giả sử $T$ thỏa một hệ thức truy hồi Akra-Bazzi (@def:dac-akra-bazzi-recurrence) có hàm $g$ với tăng trưởng đa thức (@def:dac-polynomial-growth), và gọi $p$ là số thực với $\sum_i a_i b_i^p = 1$. Khi đó
 $$
 T(x) = \Theta\Bigl( x^p \Bigl( 1 + \int_1^x \frac{g(u)}{u^{p+1}} \, du \Bigr) \Bigr) .

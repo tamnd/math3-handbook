@@ -1,7 +1,7 @@
 ---
 title: Phép thu hẹp, phép chồng chất, phép ánh xạ và phép tỉa
 source: content/P4-stochastic-processes/05-poisson-processes/04-ppp-mapping.md
-source_hash: "216c08ab"
+source_hash: "d5f30598"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cho $N$ là quá trình thuần nhất cường độ $\lambda$ trên $\mathbb{R
 
 Ta giữ lại mỗi điểm với một xác suất phụ thuộc vào vị trí của nó.
 
-::: proposition prop:ppp-thinning (Phép tỉa theo vị trí)
+::: proposition prop:ppp-thinning (Phép tỉa theo vị trí) {lean="none: chứng minh dựa vào định lý đánh dấu, mà Lean chưa có"}
 Cho $N$ là một quá trình điểm Poisson với các điểm $X_i$ và cường độ $\Lambda$, và cho $p \colon S \to [0, 1]$ là đo được. Khi đã biết các điểm, ta tung các đồng xu độc lập và giữ lại $X_i$ với xác suất $p(X_i)$. Các điểm được giữ lại và các điểm còn lại tạo thành hai quá trình điểm Poisson độc lập, với các cường độ $\Lambda_1(A) = \int_A p \, d\Lambda$ và $\Lambda_0(A) = \int_A (1 - p) \, d\Lambda$.
 :::
 

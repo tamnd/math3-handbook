@@ -4,7 +4,7 @@ title: Nowhere monotone
 
 P3 proves that almost every path has a derivative at no time (@thm:brown-nowhere-differentiable). A monotone function has a derivative at almost every time (@thm:ldiff-monotone), so almost no path is monotone on an interval. The zeros near time $0$ give a short direct proof, and they also locate the maxima.
 
-::: proposition prop:bpth-nowhere-monotone (No interval of monotonicity)
+::: proposition prop:bpth-nowhere-monotone (No interval of monotonicity) {lean="none: the proof needs a countable union over intervals with rational ends and the signs of the increments, a long argument that is not in Lean yet"}
 Almost surely the path is monotone on no interval of positive length.
 :::
 
@@ -14,7 +14,7 @@ Let $r \ge 0$ be rational. By @cor:bpth-zeros-near-zero for the Brownian motion 
 
 The rational times are countable, so one null event serves them all, and each interval meets one of them. The same idea works for local maxima. A time $t > 0$ is a local maximum of the path if $B_u \le B_t$ for all $u$ in an interval around $t$, and it is strict if $B_u < B_t$ for all $u \ne t$ in an interval around $t$.
 
-::: proposition prop:bpth-local-maxima (Local maxima)
+::: proposition prop:bpth-local-maxima (Local maxima) {lean="none: the proof needs the laws of the maxima on disjoint intervals, which are not in Lean yet"}
 Almost surely each local maximum of the path is strict, and the times of the local maxima are countable and dense in $[0, \infty)$. The same holds for the local minima.
 :::
 

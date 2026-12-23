@@ -1,7 +1,7 @@
 ---
 title: Định lý Church
 source: content/F5-computability/07-reductions/06-rice-church.md
-source_hash: "ca1ad8db"
+source_hash: "377ab2de"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Câu $\sigma_w$ được tính từ $M$ và $w$ bằng cách viết ra các ph�
 Lần chạy của hải ly bận rộn có hai trạng thái như một máy một chiều, dưới dạng một bảng: hàng $t$ cho thấy các ô sau $t$ bước, với trạng thái ở phía trên đầu đọc. Trong cấu trúc dự kiến, $\mathsf{C}_a(t, x)$ đúng khi ô ở hàng $t$ và cột $x$ chứa $a$, và $\mathsf{Q}_q(t, x)$ đúng khi đầu đọc ở đó trong trạng thái $q$. Là một máy một chiều, nó dừng sau $4$ bước, không phải $6$, vì bước sang trái tại ô $0$ giữ đầu đọc ở đó. Các mũi tên cho thấy công thức của $\rho$ cho đầu đọc ở ô $0$ nói gì về bước từ $t = 2$ tới $t = 3$. Ở hàng $4$, trạng thái $H$ không có hàng nào, nên $\eta$ đúng.
 :::
 
-::: proposition prop:rice-tableau-sentence (Hằng đúng đúng khi máy dừng)
+::: proposition prop:rice-tableau-sentence (Hằng đúng đúng khi máy dừng) {lean="none: chứng minh cần một câu bậc nhất mô tả các lần chạy của một máy, và chứng minh này dài"}
 $\sigma_w$ hằng đúng đúng khi lần chạy của $M$ trên $w$ dừng.
 :::
 
@@ -46,7 +46,7 @@ Với $t = 0$, đây là $\iota$, vì giá trị của $\bar{x}$ với $x \ge n$
 Giả sử lần chạy không dừng. Lấy cấu trúc dự kiến với miền $\mathbb{N}$ và với $\mathsf{Q}_q$ và $\mathsf{C}_a$ đọc ra từ lần chạy, lần chạy này kéo dài với mọi $t$. Nó thỏa mãn $\alpha$ và $\iota$. Nó thỏa mãn mỗi công thức của $\rho$: nếu $\mathsf{Q}_q(t, x)$ và $\mathsf{C}_a(t, x)$ đúng, thì sau $t$ bước máy ở trạng thái $q$ trên ô $x$, đang đọc $a$, và hàng cho $q, a$ mô tả bước $t + 1$. Nó không thỏa mãn $\eta$, vì không lúc nào máy gặp một cặp không có hàng. Vậy $\sigma_w$ sai trong cấu trúc đó, và không hằng đúng.
 :::
 
-::: theorem thm:rice-church (Church, Turing)
+::: theorem thm:rice-church (Church, Turing) {lean="none: phát biểu dùng một cách đánh số các câu bậc nhất, mà Mathlib không có"}
 Có một ngôn ngữ hữu hạn $\mathcal{L}$ sao cho tập các câu hằng đúng của $\mathcal{L}$ không quyết định được, và $K$ quy dẫn nhiều-một được về nó. Điều này chứng minh @thm:henk-church.
 :::
 

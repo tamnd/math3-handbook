@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp tôpô"
 source: content/D12-algorithms/06-graph-algorithms/03-gra-topological.md
-source_hash: "e4add89c"
+source_hash: "158fade7"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ func (g *Digraph) Kahn() ([]int, bool) {
 }
 ```
 
-::: proposition prop:gra-kahn (Thuật toán Kahn là đúng)
+::: proposition prop:gra-kahn (Thuật toán Kahn là đúng) {lean="none: thư viện này có thứ tự tôpô, nhưng không có thuật toán Kahn"}
 @alg:gra-kahn chạy trong $O(n + m)$ bước. Nếu đồ thị không chu trình, nó xuất ra cả $n$ đỉnh theo một thứ tự tôpô. Nếu đồ thị có một chu trình, không đỉnh nào của chu trình được xuất ra, và thuật toán báo một chu trình.
 :::
 

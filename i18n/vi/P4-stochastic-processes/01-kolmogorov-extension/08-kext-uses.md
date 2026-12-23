@@ -1,7 +1,7 @@
 ---
 title: Các dãy ngẫu nhiên trong ứng dụng
 source: content/P4-stochastic-processes/01-kolmogorov-extension/08-kext-uses.md
-source_hash: "0a313b6a"
+source_hash: "4415ccf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Hàm Go `PolyaFraction` chạy bình, và `KSUniform` tính khoảng cách Kolmo
 
 Định lý de Finetti nói rằng mọi dãy hoán đổi được đều là một hỗn hợp như vậy. P3 đã phác thảo chứng minh cho các giá trị trong $\{0, 1\}$ (@prop:mconv-de-finetti). Sau đây là dạng cho các không gian Ba Lan. Với mỗi $\omega$, cho $\Lambda_\omega$ là một phân phối trên $S$, và viết $\Lambda(B)$ cho biến ngẫu nhiên $\omega \mapsto \Lambda_\omega(B)$.
 
-::: proposition prop:kext-de-finetti (Định lý de Finetti)
+::: proposition prop:kext-de-finetti (Định lý de Finetti) {lean="none: Mathlib không có dãy khả hoán và không có định lý de Finetti"}
 Cho $(X_n)_{n \ge 1}$ là một dãy hoán đổi được nhận giá trị trong một không gian Ba Lan $S$, và cho $\mathcal{E}_X$ là σ-đại số hoán đổi được của nó, định nghĩa như trong @def:indep-exchangeable. Khi đó có một họ $(\Lambda_\omega)$ các phân phối trên $S$, với $\Lambda(B)$ đo được đối với $\mathcal{E}_X$ với mỗi tập Borel $B$, sao cho với mỗi $n$ và mọi tập Borel $B_1, \ldots, B_n$,
 $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n \mid \mathcal{E}_X) = \Lambda(B_1) \cdots \Lambda(B_n) \quad \text{hầu chắc chắn.} $$ {#eq:kext-de-finetti}
 Với hầu hết $\omega$, $\Lambda_\omega$ là giới hạn yếu của các phân phối thực nghiệm $\frac1n \sum_{k \le n} \delta_{X_k(\omega)}$.

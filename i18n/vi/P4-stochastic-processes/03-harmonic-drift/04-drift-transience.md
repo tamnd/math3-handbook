@@ -1,14 +1,14 @@
 ---
 title: Tính tạm thời qua hàm thử
 source: content/P4-stochastic-processes/03-harmonic-drift/04-drift-transience.md
-source_hash: "4cd0ac00"
+source_hash: "363104c2"
 translator: agent
 reviewed_by: ""
 ---
 
 Để chứng minh tính tạm thời bằng @thm:drift-recurrence-superharmonic, ta cần một hàm siêu điều hòa tại mọi trạng thái. Sẽ dễ hơn nếu chỉ kiểm tra một bất đẳng thức ở xa và bỏ qua một tập hữu hạn các trạng thái gần gốc. Mục này chứng tỏ rằng một tập hữu hạn không gây hại gì.
 
-::: proposition prop:drift-transience-criterion (Tính tạm thời qua một hàm thử)
+::: proposition prop:drift-transience-criterion (Tính tạm thời qua một hàm thử) {lean="none: chứng minh dựa vào hàm siêu điều hòa dọc theo một quỹ đạo, mà Lean chưa có"}
 Cho $P$ tối giản. Xích này tạm thời khi và chỉ khi có một tập hữu hạn khác rỗng $F \subseteq S$ và một hàm bị chặn $f : S \to \mathbb{R}$ siêu điều hòa trên $S \setminus F$, với $f(x_0) < \min_F f$ tại một $x_0 \notin F$ nào đó.
 :::
 
@@ -37,7 +37,7 @@ trong đó $e_1, \ldots, e_d$ là các vectơ đơn vị. Mỗi số hạng là 
 $$ \partial_i^2 g(z) = -\alpha |z|^{-\alpha - 2} + \alpha (\alpha + 2) z_i^2 |z|^{-\alpha - 4} , \qquad \sum_{i=1}^{d} \partial_i^2 g(z) = \alpha (\alpha + 2 - d) |z|^{-\alpha - 2} . $$ {#eq:drift-power-laplacian}
 Với $0 < \alpha < d - 2$, tổng này âm, và còn chỗ cho sai số của phép xấp xỉ.
 
-::: proposition prop:drift-zd (Bước ngẫu nhiên đơn giản trên lưới)
+::: proposition prop:drift-zd (Bước ngẫu nhiên đơn giản trên lưới) {lean="none: chứng minh cần một ước lượng Taylor của một lũy thừa của chuẩn dọc theo bước ngẫu nhiên đơn giản trên lưới, một ước lượng dài mà Lean chưa có"}
 Cho $d \ge 3$ và $0 < \alpha < d - 2$, chẳng hạn $\alpha = (d - 2)/2$. Đặt $f(x) = |x|^{-\alpha}$ với $x \in \mathbb{Z}^d$, $x \ne 0$, và $f(0) = 1$. Có một số $R$ sao cho $f$ siêu điều hòa trên $\{x : |x| \ge R\}$ đối với bước ngẫu nhiên đơn giản. Nói riêng, bước ngẫu nhiên này là tạm thời.
 :::
 

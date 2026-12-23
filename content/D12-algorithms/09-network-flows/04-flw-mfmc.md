@@ -60,7 +60,7 @@ For the flow of @fig:flw-opening, the search from $s$ reaches $a$, $b$ and $d$. 
 
 With integer capacities, the Ford-Fulkerson method stops at an integral flow, by @prop:flw-ford-fulkerson-integer, and the theorem shows that this flow is maximum. This is the **integrality theorem**. It is the reason why flows solve problems about whole objects, such as matchings and paths.
 
-::: theorem thm:flw-integrality (Integrality)
+::: theorem thm:flw-integrality (Integrality) {lean="none: the proof needs the integer case of the Ford-Fulkerson method, which this library has not stated yet"}
 If all capacities of $N$ are integers, then $N$ has a maximum flow $f$ in which each $f(u, v)$ is an integer, and the maximum value is an integer. The Ford-Fulkerson method finds such a flow, with any choice of augmenting paths.
 :::
 

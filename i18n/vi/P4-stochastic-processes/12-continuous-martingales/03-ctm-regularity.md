@@ -1,14 +1,14 @@
 ---
 title: "Tính chính quy và các bất đẳng thức"
 source: content/P4-stochastic-processes/12-continuous-martingales/03-ctm-regularity.md
-source_hash: "0e574193"
+source_hash: "638bd0d8"
 translator: agent
 reviewed_by: ""
 ---
 
 Một quá trình liên tục phải trên $[0, T]$ được xác định bởi các giá trị của nó trên một tập đếm được trù mật. Vì vậy các bất đẳng thức của P3 chuyển sang thời gian liên tục bằng cách lấy giới hạn.
 
-::: proposition prop:ctm-doob (Các bất đẳng thức Doob)
+::: proposition prop:ctm-doob (Các bất đẳng thức Doob) {lean="none: Mathlib chỉ có maximal_ineq cho thời gian rời rạc, và phép chuyển sang quỹ đạo liên tục phải là dài"}
 Cho $T > 0$.
 
 1. Cho $X$ là một martingale dưới, và cho mọi quỹ đạo của nó liên tục phải. Khi đó $\lambda \, \mathbb{P}\big(\sup_{t \le T} X_t \ge \lambda\big) \le \mathbb{E}[X_T^+]$ với $\lambda > 0$.
@@ -29,7 +29,7 @@ $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) \le e^{-a^2/(2t)} . $$
 Với $a = 2$ và $t = 1$, cận này là $0.1353$. @cor:ctm-maximum cho giá trị chính xác $0.0455$. Cận này có số mũ đúng, và chứng minh của nó không cần tính đối xứng. Vì vậy nó cũng dùng được cho các quá trình khác có một martingale mũ.
 :::
 
-::: proposition prop:ctm-convergence (Sự hội tụ)
+::: proposition prop:ctm-convergence (Sự hội tụ) {lean="none: chứng minh cần cận số lần vượt lên trên các thời điểm nhị phân, mà Lean chưa có"}
 Cho $X$ là một martingale dưới, cho mọi quỹ đạo của nó liên tục phải, và cho $\sup_t \mathbb{E}[X_t^+] < \infty$. Khi đó $X_t$ hội tụ hầu chắc chắn khi $t \to \infty$ tới một biến khả tích $X_\infty$. Nếu $M$ là một martingale khả tích đều và mọi quỹ đạo của nó liên tục phải, thì ta còn có $M_t \to M_\infty$ trong $L^1$, và $M_t = \mathbb{E}[M_\infty \mid \mathcal{F}_t]$ hầu chắc chắn với mỗi $t$.
 :::
 
@@ -41,7 +41,7 @@ Cho $a < b$ hữu tỉ. Gọi $U_n$ là số lần vượt lên khoảng $[a, b]
 
 Cả hai kết quả đều cần quỹ đạo liên tục phải. Với các bất đẳng thức, @ex:ctm-bad-version cho thấy điều này. Với sự hội tụ, lấy $U$ của ví dụ đó, và đặt $M_t = 1$ nếu $t - U$ là một trong các số $0, 1, 2, \ldots$ và $M_t = 0$ trong trường hợp ngược lại. Lần này cũng vậy, $M_t = 0$ hầu chắc chắn với mỗi $t$, nhưng không quỹ đạo nào hội tụ. Định lý tiếp theo nói rằng ta có thể có được các quỹ đạo tốt. Hai quá trình $M$ và $N$ là bản sửa đổi của nhau nếu $\mathbb{P}(M_t = N_t) = 1$ với mỗi $t$ (@def:bmc-modification).
 
-::: theorem thm:ctm-cadlag (Bản sửa đổi càdlàg)
+::: theorem thm:ctm-cadlag (Bản sửa đổi càdlàg) {lean="none: bản sửa đổi càdlàg cần cận số lần vượt lên và các điều kiện thông thường, mà Lean chưa có"}
 Cho bộ lọc thỏa mãn các điều kiện thông thường, và cho $M$ là một martingale. Khi đó $M$ có một bản sửa đổi $N$ là một martingale và có mọi quỹ đạo đều càdlàg.
 :::
 

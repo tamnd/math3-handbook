@@ -36,7 +36,7 @@ Now let $f$ be continuous. Then $f$ is integrable on $A \times B$, and each func
 
 The integrals on the right of @eq:mult-fubini are **iterated integrals**. We often drop the brackets and write $\int_a^b \int_c^d f(x, y) \, dy \, dx$; the inner integral belongs to the inner pair $\int_c^d \dots dy$. Applied again and again, the theorem reduces each integral of a continuous function over a box to $n$ integrals in one variable.
 
-::: corollary cor:mult-iterated (Iterated integrals)
+::: corollary cor:mult-iterated (Iterated integrals) {lean="none: the statement has n nested integrals, and this library states Fubini's theorem only for a box split into two factors"}
 Let $f$ be continuous on $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$. Then
 $$ \int_Q f = \int_{a_1}^{b_1} \Big( \int_{a_2}^{b_2} \cdots \Big( \int_{a_n}^{b_n} f(x_1, \dots, x_n) \, dx_n \Big) \cdots dx_2 \Big) dx_1 , $$
 and the $n$ integrals can be taken in any order.

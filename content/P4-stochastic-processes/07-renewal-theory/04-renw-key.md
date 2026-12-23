@@ -10,7 +10,7 @@ The law of $X > 0$ is an *arithmetic law* if $\mathbb{P}(X \in \{d, 2d, 3d, \ldo
 
 The largest $d$ exists: if $\mathbb{P}(X = x_0) > 0$, then each such $d$ is one of the numbers $x_0, \frac{x_0}{2}, \frac{x_0}{3}, \ldots$, and only finitely many of them are at least a given positive number. A law with a density is non-arithmetic.
 
-::: theorem thm:renw-blackwell (Blackwell's renewal theorem)
+::: theorem thm:renw-blackwell (Blackwell's renewal theorem) {lean="none: Blackwell's renewal theorem is not in Mathlib and needs a long coupling proof"}
 1. Let the law of $X$ be arithmetic with the span $d$. Then $\mathbb{P}(nd \text{ is a renewal time}) \to \dfrac{d}{\mu}$ as $n \to \infty$ through the whole numbers.
 2. Let the law of $X$ be non-arithmetic. Then $U(t + h) - U(t) \to \dfrac h\mu$ as $t \to \infty$, for each $h > 0$.
 
@@ -56,7 +56,7 @@ Here $\overline z_k = z(k \delta)$ and $\underline z_k \ge z((k + 1) \delta)$. S
 
 ## The key renewal theorem
 
-::: theorem thm:renw-key (Key renewal theorem)
+::: theorem thm:renw-key (Key renewal theorem) {lean="none: the proof rests on Blackwell's renewal theorem, which is not in Lean yet"}
 Let $Z$ be the solution @eq:renw-solution of the renewal equation for $z$.
 
 1. If the law of $X$ is non-arithmetic and $z$ is measurable and directly Riemann integrable, then

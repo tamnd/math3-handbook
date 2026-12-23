@@ -50,7 +50,7 @@ The substitution $M[N/x]$ of $N$ for the free occurrences of $x$ in $M$ is defin
 $$ x[N/x] = N, \quad y[N/x] = y, \quad (P Q)[N/x] = P[N/x]\, Q[N/x], \quad (\lambda y.\, P)[N/x] = \lambda y.\, P[N/x], $$ {#eq:lcalc-subst}
 where $y \ne x$, and in the last case $y$ is chosen, by renaming, outside $\operatorname{FV}(N) \cup \{ x \}$. So $(\lambda y.\, x)[y/x] = \lambda y'.\, y$. With de Bruijn indices no renaming is needed.
 
-::: proposition prop:lcalc-substitution (Substitution lemma)
+::: proposition prop:lcalc-substitution (Substitution lemma) {lean="none: the proof is long and is left to a later pass"}
 Let $x \ne y$ and $x \notin \operatorname{FV}(P)$. Then
 $$ M[N/x][P/y] = M[P/y]\, [\, N[P/y]/x \,]. $$
 :::
