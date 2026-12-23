@@ -1,7 +1,7 @@
 ---
 title: "Tích thớ tồn tại"
 source: content/G13-schemes/04-fibre-products/03-fpr-existence.md
-source_hash: "b7befe9f"
+source_hash: "cc34f4e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $T$ là một lược đồ và $\Gamma = \Gamma(T, \mathcal{O}_T)$. Theo @t
 
 Ở đây lược đồ thử $T$ là một lược đồ bất kỳ. Vậy lược đồ afin $\operatorname{Spec}(A \otimes_R B)$ có tính chất phổ dụng trong phạm trù tất cả các lược đồ. Bổ đề tiếp theo cắt các tích thớ thành từng mảnh.
 
-::: lemma lem:fpr-open (Các mảnh mở của một tích thớ)
+::: lemma lem:fpr-open (Các mảnh mở của một tích thớ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Giả sử tích thớ $P = X \times_S Y$, với các phép chiếu $p$ và $q$, tồn tại. Cho $U \subseteq X$ và $V \subseteq Y$ là các lược đồ con mở. Khi đó lược đồ con mở $p^{-1}(U) \cap q^{-1}(V)$ của $P$, cùng với các thu hẹp của $p$ và $q$, là một tích thớ của $U$ và $V$ trên $S$. Nói riêng $p^{-1}(U) = U \times_S Y$.
 :::
 

@@ -1,0 +1,12 @@
+key: keanesmorodinsky1979
+type: article
+authors: [Michael Keane, Meir Smorodinsky]
+title: Bernoulli schemes of the same entropy are finitarily isomorphic
+journal: Annals of Mathematics
+volume: 109
+number: 2
+year: 1979
+pages: 397-406
+doi: 10.2307/1971117
+open: false
+note: Builds an isomorphism between two Bernoulli shifts of the same entropy such that each new symbol depends on a finite window of random length, in both directions.

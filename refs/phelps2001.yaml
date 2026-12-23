@@ -1,0 +1,10 @@
+key: phelps2001
+type: book
+authors: [Robert R. Phelps]
+title: Lectures on Choquet's Theorem
+publisher: Springer
+series: Lecture Notes in Mathematics 1757
+year: 2001
+doi: 10.1007/b76887
+open: false
+note: A short book on compact convex sets, in which each point is the mean of a measure on the extreme points. Chapter 3 proves this for metrizable sets.

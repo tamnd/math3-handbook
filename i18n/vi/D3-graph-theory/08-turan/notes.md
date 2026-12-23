@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D3-graph-theory/08-turan/notes.md
-source_hash: "f2277635"
+source_hash: "918fe609"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ T. Kővári, V. T. Sós và P. Turán chứng minh cận của họ năm 1954 ch
 
 ## Đi tiếp từ đây
 
-D7 Tổ hợp cực trị chứng minh định lý Erdős-Stone và định lý ổn định bằng bổ đề chính quy, và nghiên cứu bài toán Zarankiewicz và các bài toán Turán cho siêu đồ thị. Ở đó, ngay cả $\pi$ của siêu đồ thị 3-đều đầy đủ trên bốn đỉnh cũng chưa được biết. Chương 10 đưa ra dạng phổ của định lý Turán. D23 dùng hình học liên thuộc để chặn và dựng các đồ thị không có chu trình 4 đỉnh. D11, Chương 9 dùng định lý Mantel và định lý Turán trong các bài toán olympic. Định lý Ramsey của D1, Chương 14 đòi một clique hoặc một tập độc lập; định lý Turán hỏi bao nhiêu cạnh thì buộc có một clique.
+D7 Tổ hợp cực trị chứng minh định lý ổn định và định lý Erdős-Stone trong hai chương đầu, và nghiên cứu bài toán Zarankiewicz và các bài toán Turán cho siêu đồ thị. Ở đó, ngay cả $\pi$ của siêu đồ thị 3-đều đầy đủ trên bốn đỉnh cũng chưa được biết. Chương 10 đưa ra dạng phổ của định lý Turán. D23 dùng hình học liên thuộc để chặn và dựng các đồ thị không có chu trình 4 đỉnh. D11, Chương 9 dùng định lý Mantel và định lý Turán trong các bài toán olympic. Định lý Ramsey của D1, Chương 14 đòi một clique hoặc một tập độc lập; định lý Turán hỏi bao nhiêu cạnh thì buộc có một clique.
 
 ## Sách khác
 

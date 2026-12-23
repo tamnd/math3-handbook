@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng không phân nhánh"
 source: content/T5-local-fields/06-unramified-ramified/02-lunr-unramified.md
-source_hash: "7f2c74c0"
+source_hash: "88f317fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nếu $k$ là trường hoàn chỉnh, chẳng hạn là trường hữu hạn, 
 
 Dễ dựng một mở rộng như vậy. Ta lấy một đa thức bất khả quy tách được trên $k$ rồi nâng các hệ số của nó lên $\mathcal{O}_K$ theo một cách bất kỳ. Điều bất ngờ là cách chọn đa thức nâng không ảnh hưởng đến trường thu được.
 
-::: theorem thm:lunr-unramified (Mở rộng không phân nhánh và trường thặng dư)
+::: theorem thm:lunr-unramified (Mở rộng không phân nhánh và trường thặng dư) {lean="none: Mathlib có đại số không phân nhánh, nhưng không có phép nâng một mở rộng thặng dư thành một mở rộng không phân nhánh"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc và trường thặng dư $k$.
 
 1. Với mỗi mở rộng tách được hữu hạn $\ell/k$, có một mở rộng không phân nhánh $L/K$ có trường thặng dư đẳng cấu với $\ell$ trên $k$.
@@ -36,7 +36,7 @@ Một đồng cấu $\sigma \colon L \to M$ trên $K$ được cho bởi một n
 
 Định lý nói rằng các mở rộng không phân nhánh của $K$ và các mở rộng tách được của $k$ là như nhau, cùng với mọi đồng cấu giữa chúng. Sau đây là những hệ quả mà ta dùng nhiều nhất.
 
-::: corollary cor:lunr-galois (Tính duy nhất và các tự đẳng cấu)
+::: corollary cor:lunr-galois (Tính duy nhất và các tự đẳng cấu) {lean="none: chứng minh cần tương ứng giữa các mở rộng không phân nhánh và các mở rộng thặng dư, mà Mathlib không có"}
 Cho $L$ và $L'$ là các mở rộng không phân nhánh hữu hạn của $K$ với các trường thặng dư $\ell$ và $\ell'$.
 
 1. Các trường $L$ và $L'$ đẳng cấu trên $K$ khi và chỉ khi $\ell$ và $\ell'$ đẳng cấu trên $k$.

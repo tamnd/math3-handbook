@@ -1,12 +1,12 @@
 ---
 title: Định lý ba chuỗi
 source: content/P3-probability-theory/04-strong-law/04-slaw-three-series.md
-source_hash: "198d5f2f"
+source_hash: "c84f33c9"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chuỗi có thể hội tụ dù các số hạng của nó có phương sai vô hạn. Trong @chk:slaw-random-series, số hạng $X_k$ bằng $\pm 2^k$ với xác suất $2^{-k}$ và bằng $0$ trong trường hợp còn lại. Khi đó $\operatorname{Var}(X_k) = 2^k$, nhưng $\sum_k \mathbb{P}(X_k \ne 0) = 1$, nên theo bổ đề thứ nhất của Borel và Cantelli chỉ có hữu hạn số hạng khác $0$, và chuỗi hội tụ. Các giá trị lớn rất hiếm, và chúng không đáng kể. Phương pháp là cắt bỏ chúng đi.
+Một chuỗi có thể hội tụ dù tổng các phương sai của các số hạng của nó là vô hạn. Trong @chk:slaw-random-series, số hạng $X_k$ bằng $\pm 2^k$ với xác suất $2^{-k}$ và bằng $0$ trong trường hợp còn lại. Khi đó $\operatorname{Var}(X_k) = 2^k$, nhưng $\sum_k \mathbb{P}(X_k \ne 0) = 1$, nên theo bổ đề thứ nhất của Borel và Cantelli chỉ có hữu hạn số hạng khác $0$, và chuỗi hội tụ. Các giá trị lớn rất hiếm, và chúng không đáng kể. Phương pháp là cắt bỏ chúng đi.
 
 ::: definition def:slaw-truncation (Phép cắt cụt)
 Cho $X$ là một biến ngẫu nhiên và $c > 0$. Phép cắt cụt của $X$ tại mức $c$ là $Y = X \mathbf{1}\{|X| \le c\}$. Nó bị chặn bởi $c$, nên nó có mọi mômen, và $Y = X$ trên biến cố $\{|X| \le c\}$.

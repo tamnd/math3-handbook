@@ -28,11 +28,17 @@ Let $\boldsymbol{\gamma}$ be a regular closed curve with the unit tangent vector
 $$ \int_{\boldsymbol{\gamma}} \mathbf{F} \cdot \mathbf{n} \, ds = \int_{\boldsymbol{\gamma}} P \, dy - Q \, dx . $$
 :::
 
+::: lean def:flux-plane
+:::
+
 The two forms agree: $\mathbf{T} \, ds = (dx, dy)$, so $\mathbf{n} \, ds = (dy, -dx)$, and $\mathbf{F} \cdot \mathbf{n} \, ds = P \, dy - Q \, dx$. If $\mathbf{F}$ is the velocity of the fluid, $\mathbf{F} \cdot \mathbf{n} \, ds$ is the area of fluid that crosses an element of length $ds$ of the curve per unit of time, counted positive when it flows out.
 
 ::: definition def:divergence-plane (Divergence in the plane)
 Let $\mathbf{F} = (P, Q)$ be a vector field of class $C^1$ on an open set $U \subseteq \mathbb{R}^2$. The **divergence** of $\mathbf{F}$ is the function
 $$ \operatorname{div} \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} \quad \text{on } U . $$
+:::
+
+::: lean def:divergence-plane
 :::
 
 ::: proposition prop:green-flux-form (Green's theorem in flux form)

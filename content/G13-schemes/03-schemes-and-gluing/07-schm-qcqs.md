@@ -12,7 +12,7 @@ A scheme $X$ is *quasi-compact* if every open cover of $X$ has a finite subcover
 
 A scheme is quasi-compact exactly when it is a finite union of affine open sets (@exr:schm-quasi-compact). An affine scheme is quasi-separated: a quasi-compact open set of $\operatorname{Spec} A$ is a finite union of basic open sets $D(f)$, and $D(f) \cap D(g) = D(fg)$. For other schemes one finite cover is enough for a test.
 
-::: lemma lem:schm-qs-test (A test on one cover)
+::: lemma lem:schm-qs-test (A test on one cover) {lean="none: the proof is long and is left to a later pass"}
 Let $X = U_1 \cup \dots \cup U_r$ be a finite cover by affine open sets such that $U_i \cap U_j$ is quasi-compact for all $i, j$. Then $X$ is quasi-compact and quasi-separated.
 :::
 

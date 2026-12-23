@@ -199,7 +199,7 @@ Choose lifts $F$ and $G$ that are near each other. Then $F(p_i) = G(q_i)$, since
 
 *Four points.* Here $8 < 9$, so there are none.
 
-*Compactness.* Since $g$ is an immersion, each point of $S$ has a neighbourhood on which $g$ is injective. By a Lebesgue number there is an $\eta > 0$ such that $g(x) = g(y)$ and $x \neq y$ imply that $x$ and $y$ have a distance of at least $\eta$. So the set $W_k$ of the tuples in $S^{(k)}$ with equal values is closed in $S^k$, and it is compact.
+*Compactness.* Since $g$ is an immersion, each point of $S$ has a neighbourhood on which $g$ is injective. By a Lebesgue number there is an $\eta > 0$ such that $g(x) = g(y)$ and $x \neq y$ imply that $x$ and $y$ have a distance of at least $\eta$. So the set $W_k$ of the tuples in $S^{(k)}$ with equal values is closed in the product of $k$ copies of $S$, and it is compact.
 
 *Three points.* The dimension of $S^{(3)}$ is $6$, which is the codimension of $\Delta_3$. So $W_3$ is a compact manifold of dimension $0$, a finite set.
 

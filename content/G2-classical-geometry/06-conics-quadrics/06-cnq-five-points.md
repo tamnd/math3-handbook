@@ -14,7 +14,7 @@ with no constant term, since $q(P) = 0$.
 The line through $P$ with the direction $v$ is a tangent line of $q$ at $P$ if $t = 0$ is a double root of @eq:cnq-restrict, that is, if $\beta = 0$.
 :::
 
-::: proposition prop:cnq-tangent (The tangent line)
+::: proposition prop:cnq-tangent (The tangent line) {lean="none: this library has not stated it yet"}
 Let $P$ be a point of the conic $q$. If $A P + b \ne 0$, the conic has exactly one tangent line at $P$: the line
 $$ \hat P^{\mathsf T} \hat A \hat x = 0 , \qquad \text{or} \qquad (A P + b) \cdot (x - P) = 0 . $$
 If $A P + b = 0$, then $\hat A \hat P = 0$, each line through $P$ is a tangent line, and $q$ is degenerate.
@@ -32,7 +32,7 @@ The formula $\hat X^{\mathsf T} \hat A \hat x = 0$ makes sense for each point $X
 
 A line meets a conic in at most two points, since @eq:cnq-restrict has at most two roots, unless the whole line lies in the conic. The next lemma says when that happens. We write $\ell$ for a polynomial of degree $1$ and for its line $Z(\ell)$.
 
-::: lemma lem:cnq-line-in-conic (A line in a conic)
+::: lemma lem:cnq-line-in-conic (A line in a conic) {lean="none: this library has not stated it yet"}
 If a conic $q$ is zero at three points of a line $\ell$, then $q = \ell m$ for a polynomial $m$ of degree at most $1$. In particular $q$ is zero on all of $\ell$, and $q$ is degenerate.
 :::
 
@@ -44,7 +44,7 @@ A polynomial of degree at most $1$ that is zero at three points not on one line 
 
 ## The conic through five points
 
-::: theorem thm:cnq-five-points (Five points fix a conic)
+::: theorem thm:cnq-five-points (Five points fix a conic) {lean="none: the proof is long and is left to a later pass"}
 Let $P_1, \dots, P_5$ be five different points of the plane.
 
 1. There is a conic through the five points.
@@ -82,7 +82,7 @@ Let $q_1$ and $q_2$ be conics that are not multiples of each other. The **pencil
 
 Each member of the pencil passes through each common point of $q_1$ and $q_2$.
 
-::: proposition prop:cnq-pencil (The pencil through four points)
+::: proposition prop:cnq-pencil (The pencil through four points) {lean="none: the proof is long and is left to a later pass"}
 Let $P_1, \dots, P_4$ be four points, no three on a line, and let $\ell_{ij}$ be the polynomial of the line $P_i P_j$. The conics through the four points are the members of the pencil spanned by $\ell_{12} \ell_{34}$ and $\ell_{13} \ell_{24}$. Each member is a conic, and exactly three members are degenerate: the pairs of lines $\ell_{12} \ell_{34}$, $\ell_{13} \ell_{24}$ and $\ell_{14} \ell_{23}$.
 :::
 

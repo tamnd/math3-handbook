@@ -6,7 +6,7 @@ This section collects the classical minimal surfaces: the plane, the catenoid, t
 
 ## The plane
 
-A plane has $N$ constant, so $dN_p = 0$ and $H = 0$ at each point. A connected surface with $k_1 = k_2 = 0$ everywhere is a piece of a plane by @thm:gmap-umbilical. So the plane is the only minimal surface whose points are all [[planar-point|planar points]].
+A plane has $N$ constant, so $dN_p = 0$ and $H = 0$ at each point. A connected surface with $k_1 = k_2 = 0$ everywhere is a piece of a plane by @thm:gmap-umbilical. So connected open pieces of planes are the only connected minimal surfaces whose points are all [[planar-point|planar points]].
 
 ## The catenoid
 

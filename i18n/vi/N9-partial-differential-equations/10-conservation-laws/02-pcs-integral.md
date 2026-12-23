@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm tích phân"
 source: content/N9-partial-differential-equations/10-conservation-laws/02-pcs-integral.md
-source_hash: "c19e6953"
+source_hash: "bb7c9bf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Như trong @sec:pfo-generalized, ta nhân phương trình với một hàm $\psi
 Cho $f \in C^1(\mathbb{R})$, và cho $g$ bị chặn và đo được trên $\mathbb{R}$. Một hàm đo được bị chặn $u$ trên $\mathbb{R} \times (0, \infty)$ là một **nghiệm tích phân** của @eq:pcs-law nếu
 $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt + \int_{-\infty}^\infty g(x)\psi(x, 0) \, dx = 0 $$ {#eq:pcs-integral}
 với mọi hàm $\psi$ lớp $C^1$ trên $\mathbb{R} \times [0, \infty)$ có giá compact.
+:::
+
+::: lean def:pcs-integral-solution
 :::
 
 Nhiều sách gọi đây là *nghiệm yếu*. Định nghĩa bỏ qua những thay đổi của $u$ trên một tập có độ đo $0$. Một nghiệm tích phân thuộc lớp $C^1$ trên một tập mở thì thỏa mãn phương trình trên tập đó. Thật vậy, với các hàm thử $\psi$ trên tập này, @eq:pcs-integral cho $\iint (u_t + f(u)_x)\psi = 0$, nên hàm liên tục $u_t + f(u)_x$ bằng $0$.

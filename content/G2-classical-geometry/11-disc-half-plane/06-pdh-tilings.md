@@ -6,13 +6,13 @@ In the Euclidean plane the circles of a large radius look like lines, and the cu
 
 ## Horocycles and equidistant curves
 
-::: definition def:pdh-horocycle (Horocycle)
+::: definition def:pdh-horocycle (Horocycle) {lean="none: the definition uses connected curves that meet lines at right angles, which this library has not defined yet"}
 Let $p$ be an ideal point. A **horocycle** with the centre $p$ is a connected curve that meets each line with the end $p$ at a right angle.
 :::
 
 In $\mathbb{U}$ with $p = \infty$, the lines with the end $p$ are the vertical half-lines, so a horocycle has a horizontal tangent at each point and is a line $\operatorname{Im} z = c$. A Möbius isometry that moves $\infty$ to a real point $p$ sends this line to a circle through $p$ that touches the real axis there. In $\mathbb{D}$ the horocycles are the circles inside $\mathbb{D}$ that touch the unit circle, as in @fig:pdh-horocycles. The circle with the lowest point $i$ and the Euclidean radius $\rho$ is a hyperbolic circle, and as $\rho$ grows it tends to the horocycle $\operatorname{Im} z = 1$. So a horocycle is a circle with its centre at infinity. The parabolic isometries $z \mapsto z + t$ (@def:hyb-parabolic) move each horocycle $\operatorname{Im} z = c$ along itself, as the rotations about a point move each circle about that point along itself. The arc of $\operatorname{Im} z = c$ from $x_1 + ic$ to $x_2 + ic$ has the length $|x_2 - x_1|/c$, so two lines with the end $\infty$ come closer as they go up, and their distance tends to $0$, as in @def:hyb-limiting-parallel.
 
-::: definition def:pdh-equidistant (Equidistant curve)
+::: definition def:pdh-equidistant (Equidistant curve) {lean="none: the definition uses the distance from a point to a line, which this library has not defined yet"}
 Let $\ell$ be a line and $h > 0$. An **equidistant curve** of $\ell$ is the set of the points on one side of $\ell$ whose distance from $\ell$ is $h$. The distance from $z$ to $\ell$ is the least distance from $z$ to a point of $\ell$.
 :::
 
@@ -30,7 +30,7 @@ Horocycles with the centre $1$ (circles that touch the unit circle at $1$) and e
 An **ideal triangle** has three ideal points as its vertices and the three lines that join them as its sides. @fig:pdh-ideal shows one in $\mathbb{U}$.
 :::
 
-::: proposition prop:pdh-ideal-area (Ideal triangles)
+::: proposition prop:pdh-ideal-area (Ideal triangles) {lean="none: the proof needs the area of a triangle as its defect, which this library has not stated yet"}
 All ideal triangles are congruent, and each has the area $\pi$.
 :::
 
@@ -46,11 +46,11 @@ An ideal triangle has no angles to make smaller, so $\pi$ is the largest area of
 
 ## Regular tilings
 
-::: definition def:pdh-regular-tiling (Regular tiling)
+::: definition def:pdh-regular-tiling (Regular tiling) {lean="none: the definition uses convex polygons that tile the hyperbolic plane, which this library has not defined yet"}
 A **regular tiling** $\{p, q\}$ of the hyperbolic plane is a family of congruent convex polygons that cover the plane. Each has $p$ equal sides and $p$ equal angles, two of them meet in nothing, in a common vertex or in a common side, and $q$ of them meet at each vertex.
 :::
 
-::: theorem thm:pdh-tilings (The regular tilings)
+::: theorem thm:pdh-tilings (The regular tilings) {lean="none: the statement uses regular tilings, which this library has not defined yet"}
 For $p, q \ge 3$ there is a regular tiling $\{p, q\}$ of the hyperbolic plane exactly when
 $$\frac{1}{p} + \frac{1}{q} < \frac{1}{2}.$$
 Its tiles have the area $(p - 2)\pi - 2\pi p / q$, and the distance $R$ from the centre of a tile to its vertices has $\cosh R = \cot(\pi/p) \cot(\pi/q)$.

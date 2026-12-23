@@ -1,0 +1,12 @@
+key: erdosturan1936
+type: article
+authors: [Paul Erdős, Paul Turán]
+title: "On some sequences of integers"
+journal: "Journal of the London Mathematical Society"
+volume: s1-11
+number: 4
+year: 1936
+pages: 261-264
+doi: 10.1112/jlms/s1-11.4.261
+open: false
+note: "Studies the largest size of a set of integers up to N with no progression of three terms."

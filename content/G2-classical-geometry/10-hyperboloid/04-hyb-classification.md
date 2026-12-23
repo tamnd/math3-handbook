@@ -4,7 +4,7 @@ title: Three kinds of motion
 
 A rotation of the sphere fixes an axis. A matrix $A$ of $\mathrm{O}^+(2,1)$ with $\det A = 1$ also fixes a vector. There are three kinds of vectors, so there are three kinds of motion. In this section we sort them and show that the trace tells the kind. The matrices with $\det A = -1$, such as the reflections, reverse the orientation, and we leave them aside.
 
-::: lemma lem:hyb-fixed-vector (A fixed vector)
+::: lemma lem:hyb-fixed-vector (A fixed vector) {lean="none: this library has not stated it yet"}
 Let $A$ lie in $\mathrm{O}^+(2,1)$ with $\det A = 1$. Then $A m = m$ for some $m \ne 0$. If $A \ne I$, the vectors fixed by $A$ form a line through $0$.
 :::
 
@@ -30,7 +30,7 @@ An elliptic isometry fixes a point of $\mathbf{H}^2$, and the other two fix none
 $$P_s = \begin{pmatrix} 1 - s^2/2 & -s & -s^2/2 \\ s & 1 & s \\ s^2/2 & s & 1 + s^2/2 \end{pmatrix}.$$
 A direct check shows that $P_s$ lies in $\mathrm{O}^+(2,1)$, that $P_s P_t = P_{s + t}$, and that $P_s$ fixes the lightlike vector $(-1, 0, 1)$.
 
-::: theorem thm:hyb-classification (Classification by the trace)
+::: theorem thm:hyb-classification (Classification by the trace) {lean="none: the proof is long and is left to a later pass"}
 Let $A \ne I$ lie in $\mathrm{O}^+(2,1)$ with $\det A = 1$.
 
 1. $A$ is elliptic exactly when $\operatorname{tr} A < 3$. Then $A$ is conjugate in $\mathrm{O}^+(2,1)$ to $R_\theta$ for one $\theta$ in $(0, 2\pi)$, and $\operatorname{tr} A = 1 + 2 \cos \theta$.

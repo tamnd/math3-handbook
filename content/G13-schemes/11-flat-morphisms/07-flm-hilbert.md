@@ -8,7 +8,7 @@ Let $K$ be a field and $Z \subseteq \mathbb{P}^n_K$ a closed subscheme, defined 
 
 For a family $Z \subseteq \mathbb{P}^n_S$ the fibre over $s$ is a closed subscheme of $\mathbb{P}^n_{\kappa(s)}$, and we count dimensions over $K = \kappa(s)$.
 
-::: proposition prop:flm-limit-hilbert (The limit has the same Hilbert polynomial)
+::: proposition prop:flm-limit-hilbert (The limit has the same Hilbert polynomial) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be a discrete valuation ring with the field of fractions $K$, and let $J$ and $J_o$ be as in @cor:flm-limit-ideal. Then for each $m \ge 0$
 $$ \dim_K\bigl(K[x_0, \dots, x_n]/JK[x_0, \dots, x_n]\bigr)_m = \dim_{\kappa(o)}\bigl(\kappa(o)[x_0, \dots, x_n]/J_o\bigr)_m . $$ {#eq:flm-limit-hilbert}
 So $Z^\ast$ and its flat limit have the same Hilbert polynomial.

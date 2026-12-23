@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên một nhóm"
 source: content/N8-fourier-analysis/10-pontryagin-duality/04-pont-fourier.md
-source_hash: "705c3813"
+source_hash: "cbbe5207"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:pont-fourier (Biến đổi Fourier trên $G$)
 Cho $G$ là một nhóm LCA với độ đo Haar $dx$, và cho $f \in L^1(G)$. Phép **biến đổi Fourier trên nhóm abel compact địa phương** gửi $f$ đến hàm
 $$ \hat f(\chi) = \int_G f(x) \, \overline{\chi(x)} \, dx , \qquad \chi \in \hat G . $$ {#eq:pont-fourier}
+:::
+
+::: lean def:pont-fourier
 :::
 
 Với các tọa độ của @thm:pont-dual-examples đây là cột cuối của bảng trong Mục 10.1. Ta viết $\hat f(\xi)$ hoặc $\hat f(n)$ cho giá trị tại đặc trưng có tọa độ đó. Theo @prop:pont-gelfand, $\hat f(\chi) = \varphi_\chi(f)$. Vậy $f \mapsto \hat f$ là [[gelfand-transform|biến đổi Gelfand]] của $L^1(G)$ (@def:gelf-transform), và các tính chất đại số của nó đúng cho mọi nhóm:
@@ -21,6 +24,9 @@ Cho $f \in L^1(G)$. Khi đó $\hat f$ liên tục trên $\hat G$ với $|\hat f|
 
 ::: proof
 Cận trên đúng vì $|\chi| = 1$, và tính liên tục là phần 2 của @prop:pont-gelfand. Cho $D = \hat G \cup \{0\}$ là tập compact theo tôpô yếu-sao trong chứng minh của phần 3. Trên đó $\varphi \mapsto \varphi(f)$ liên tục, với giá trị $0$ tại $\varphi = 0$. Vậy $\{\varphi \in D : |\varphi(f)| \ge \varepsilon\}$ đóng trong $D$, do đó compact, và nó nằm trong $\hat G$.
+:::
+
+::: lean prop:pont-riemann-lebesgue
 :::
 
 Trên $\mathbb{R}^n$ và trên $\mathbb{T}$ đây là bổ đề của các Chương 5 và 1, được chứng minh ở đây mà không dùng hàm trơn. Trên $\mathbb{Z}$ nó chỉ nói rằng $\hat f$ liên tục, vì $\hat{\mathbb{Z}}$ là compact.
@@ -39,6 +45,9 @@ Cho $G$ là một nhóm LCA.
 ::: proof
 1. Lấy $K = G$ và $\varepsilon = 1$ trong @eq:pont-neighbourhood. Với $\chi \in W(G, 1)$ ảnh $\chi(G)$ là một nhóm con của đường tròn nằm trong nửa mặt phẳng $\operatorname{Re} z > \frac12$. Nếu nó chứa một $e^{i\alpha} \ne 1$ với $0 < |\alpha| < \frac{\pi}{3}$, thì một lũy thừa $e^{im\alpha}$ có $\frac{\pi}{3} \le |m\alpha| \le \frac{2\pi}{3}$, ở ngoài nửa mặt phẳng này. Vậy $W(G, 1) = \{1\}$. Do đó $1$ là một điểm mở của $\hat G$, và nhờ phép tịnh tiến mọi điểm đều mở.
 2. Các tập con compact của một nhóm rời rạc là hữu hạn, nên $\hat G$ có tôpô hội tụ điểm. Nó là không gian con gồm các ánh xạ $\chi$ trong tích $\mathbb{T}^G$ với $\chi(x + y) = \chi(x) \chi(y)$ với mọi $x, y$. Các điều kiện này là đóng, và $\mathbb{T}^G$ là compact theo định lý Tychonoff (@thm:tych-tychonoff).
+:::
+
+::: lean thm:pont-compact-discrete
 :::
 
 Trên một nhóm compact các đặc trưng trực giao với nhau. Cho độ đo Haar có tổng khối lượng $1$. Nếu $\chi \ne 1$, chọn $h$ với $\chi(h) \ne 1$. Theo tính bất biến $\int \chi(x) \, dx = \chi(h) \int \chi(x) \, dx$, nên

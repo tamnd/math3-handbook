@@ -1,7 +1,7 @@
 ---
 title: Đường horocycle và các phép lát
 source: content/G2-classical-geometry/11-disc-half-plane/06-pdh-tilings.md
-source_hash: "3c5345d9"
+source_hash: "78ed849c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Trong mặt phẳng Euclid, các đường tròn có bán kính lớn trông gi�
 
 ## Đường horocycle và đường cách đều
 
-::: definition def:pdh-horocycle (Đường horocycle)
+::: definition def:pdh-horocycle (Đường horocycle) {lean="none: định nghĩa dùng đường cong liên thông cắt các đường thẳng theo góc vuông, mà thư viện này chưa định nghĩa"}
 Cho $p$ là một điểm lý tưởng. Một **đường horocycle** tâm $p$ là một đường cong liên thông cắt mỗi đường thẳng có đầu mút $p$ theo góc vuông.
 :::
 
 Trong $\mathbb{U}$ với $p = \infty$, các đường thẳng có đầu mút $p$ là các nửa đường thẳng thẳng đứng, nên một đường horocycle có tiếp tuyến nằm ngang tại mỗi điểm và là một đường thẳng $\operatorname{Im} z = c$. Một phép đẳng cự Möbius đưa $\infty$ đến một điểm thực $p$ biến đường thẳng này thành một đường tròn qua $p$ tiếp xúc với trục thực tại đó. Trong $\mathbb{D}$ các đường horocycle là các đường tròn nằm trong $\mathbb{D}$ tiếp xúc với đường tròn đơn vị, như trong @fig:pdh-horocycles. Đường tròn có điểm thấp nhất $i$ và bán kính Euclid $\rho$ là một đường tròn hyperbolic, và khi $\rho$ tăng nó tiến tới đường horocycle $\operatorname{Im} z = 1$. Vậy một đường horocycle là một đường tròn có tâm ở vô cực. Các phép đẳng cự parabolic $z \mapsto z + t$ (@def:hyb-parabolic) di chuyển mỗi đường horocycle $\operatorname{Im} z = c$ dọc theo chính nó, như các phép quay quanh một điểm di chuyển mỗi đường tròn quanh điểm đó dọc theo chính nó. Cung của $\operatorname{Im} z = c$ từ $x_1 + ic$ đến $x_2 + ic$ có độ dài $|x_2 - x_1|/c$, nên hai đường thẳng có đầu mút $\infty$ tiến lại gần nhau khi chúng đi lên, và khoảng cách giữa chúng tiến tới $0$, như trong @def:hyb-limiting-parallel.
 
-::: definition def:pdh-equidistant (Đường cách đều)
+::: definition def:pdh-equidistant (Đường cách đều) {lean="none: định nghĩa dùng khoảng cách từ một điểm tới một đường thẳng, mà thư viện này chưa định nghĩa"}
 Cho $\ell$ là một đường thẳng và $h > 0$. Một **đường cách đều** của $\ell$ là tập các điểm ở một phía của $\ell$ có khoảng cách đến $\ell$ bằng $h$. Khoảng cách từ $z$ đến $\ell$ là khoảng cách nhỏ nhất từ $z$ đến một điểm của $\ell$.
 :::
 
@@ -34,7 +34,7 @@ Các đường horocycle tâm $1$ (các đường tròn tiếp xúc với đư�
 Một **tam giác lý tưởng** có ba điểm lý tưởng làm các đỉnh và ba đường thẳng nối chúng làm các cạnh. @fig:pdh-ideal cho thấy một tam giác như vậy trong $\mathbb{U}$.
 :::
 
-::: proposition prop:pdh-ideal-area (Các tam giác lý tưởng)
+::: proposition prop:pdh-ideal-area (Các tam giác lý tưởng) {lean="none: chứng minh cần diện tích của tam giác bằng độ hụt của nó, mà thư viện này chưa phát biểu"}
 Mọi tam giác lý tưởng đều bằng nhau, và mỗi tam giác có diện tích $\pi$.
 :::
 
@@ -50,11 +50,11 @@ Một tam giác lý tưởng không có góc nào để làm nhỏ thêm, nên $
 
 ## Lát đều
 
-::: definition def:pdh-regular-tiling (Lát đều)
+::: definition def:pdh-regular-tiling (Lát đều) {lean="none: định nghĩa dùng các đa giác lồi lát mặt phẳng hyperbolic, mà thư viện này chưa định nghĩa"}
 Một **lát đều** $\{p, q\}$ của mặt phẳng hyperbolic là một họ các đa giác lồi bằng nhau phủ kín mặt phẳng. Mỗi đa giác có $p$ cạnh bằng nhau và $p$ góc bằng nhau, hai đa giác bất kỳ hoặc không có điểm chung, hoặc chung một đỉnh, hoặc chung một cạnh, và tại mỗi đỉnh có $q$ đa giác gặp nhau.
 :::
 
-::: theorem thm:pdh-tilings (Các lát đều)
+::: theorem thm:pdh-tilings (Các lát đều) {lean="none: phát biểu dùng lát đều, mà thư viện này chưa định nghĩa"}
 Với $p, q \ge 3$, mặt phẳng hyperbolic có một lát đều $\{p, q\}$ khi và chỉ khi
 $$\frac{1}{p} + \frac{1}{q} < \frac{1}{2}.$$
 Các viên lát của nó có diện tích $(p - 2)\pi - 2\pi p / q$, và khoảng cách $R$ từ tâm của một viên lát đến các đỉnh của nó thỏa $\cosh R = \cot(\pi/p) \cot(\pi/q)$.

@@ -8,7 +8,7 @@ Let $X$ be a locally ringed space and $U \subseteq X$ an open set. Then $(U, \ma
 
 A morphism $f : X \to Y$ with $f(X)$ inside an open set $V \subseteq Y$ is the same as a morphism $X \to V$. Indeed $f^{-1}(W) = f^{-1}(W \cap V)$ for each open $W \subseteq Y$, so $f^\flat_W$ is the restriction to $W \cap V$ followed by $f^\flat_{W \cap V}$.
 
-::: proposition prop:lrs-glue-morphisms (Morphisms of spaces glue)
+::: proposition prop:lrs-glue-morphisms (Morphisms of spaces glue) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \bigcup_i U_i$ be an open cover of a locally ringed space, and let $Y$ be a locally ringed space. Let $f_i : U_i \to Y$ be morphisms with $f_i = f_j$ on $U_i \cap U_j$ for all $i, j$. Then there is exactly one morphism $f : X \to Y$ with $f|_{U_i} = f_i$ for all $i$.
 :::
 
@@ -30,7 +30,7 @@ such that for all $i, j, l \in I$
 $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{and} \quad \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \ \text{ on } U_{ij} \cap U_{il} . $$ {#eq:lrs-space-cocycle}
 As for sheaves, the second condition gives $\varphi_{ii} = \mathrm{id}$ and $\varphi_{ji} = \varphi_{ij}^{-1}$. The first condition makes the composite on the right side defined.
 
-::: theorem thm:lrs-glue-spaces (Gluing of locally ringed spaces)
+::: theorem thm:lrs-glue-spaces (Gluing of locally ringed spaces) {lean="none: the statement uses the gluing of locally ringed spaces, which this library has not stated yet"}
 Let gluing data $(X_i, U_{ij}, \varphi_{ij})$ with @eq:lrs-space-cocycle be given.
 
 1. There are a locally ringed space $X$ and morphisms $\psi_i : X_i \to X$ such that $\psi_i$ is an isomorphism from $X_i$ to an open subspace of $X$, the sets $\psi_i(X_i)$ cover $X$, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, and $\psi_i = \psi_j \circ \varphi_{ij}$ on $U_{ij}$.

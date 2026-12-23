@@ -4,7 +4,7 @@ title: Hilbert's formula
 
 In this section $L/K$ is a Galois extension with the group $G$, and $\ell/k$ is separable. Then the conjugates of a generator $x$ of $\mathcal{O}_L$ are the elements $\sigma(x)$, and Chapter 7 has a name for the valuation of $\sigma(x) - x$: it is the number $i_G(\sigma)$.
 
-::: theorem thm:ldif-hilbert (Hilbert's formula)
+::: theorem thm:ldif-hilbert (Hilbert's formula) {lean="none: the proof needs one generator for the ring of integers, which this library has not stated yet"}
 Let $L/K$ be a finite Galois extension with a separable residue extension. Then
 $$ d(L/K) = \sum_{\sigma \neq 1} i_G(\sigma) = \sum_{i = 0}^\infty \bigl( \lvert G_i \rvert - 1 \bigr) . $$ {#eq:ldif-hilbert}
 :::
@@ -32,7 +32,7 @@ Hilbert's formula for $\mathbb{Q}_3(\zeta_9)$ and for the splitting field of $x^
 
 A field that is not Galois has no ramification groups. But if it lies in a Galois extension, the formula still helps.
 
-::: corollary cor:ldif-subfield (Subfields)
+::: corollary cor:ldif-subfield (Subfields) {lean="none: the proof needs Hilbert's formula, which this library has not stated yet"}
 Let $H$ be a subgroup of $G$ with the fixed field $M$. Then
 $$ d(L/M) = \sum_{\sigma \in H,\, \sigma \neq 1} i_G(\sigma) , \qquad e(L/M)\,d(M/K) = \sum_{\sigma \notin H} i_G(\sigma) . $$ {#eq:ldif-subfield}
 :::
@@ -49,7 +49,7 @@ Let $L$ be the splitting field of $x^3 - 2$ over $\mathbb{Q}_3$ and $M = \mathbb
 
 The number $d(L/K)$ grows if we make $L$ larger, already because $v_L$ changes. We divide by $e$: let $v_K$ be the valuation on $L$ that extends the one of $K$. The generators of $\mathfrak{D}_{L/K}$ have the valuation $v_K(\mathfrak{D}_{L/K}) = \frac{d(L/K)}e$.
 
-::: corollary cor:ldif-upper (Hilbert's formula in the upper numbering)
+::: corollary cor:ldif-upper (Hilbert's formula in the upper numbering) {lean="none: the proof needs Hilbert's formula and Herbrand's theorem, which this library has not stated yet"}
 We have
 $$ v_K(\mathfrak{D}_{L/K}) = \int_{-1}^\infty \Bigl( 1 - \frac1{\lvert G^v \rvert} \Bigr) dv . $$ {#eq:ldif-upper}
 :::

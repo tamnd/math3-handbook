@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ étale và cấu xạ không phân nhánh"
 source: content/G13-schemes/10-smooth-morphisms/08-smo-etale.md
-source_hash: "3831e8bc"
+source_hash: "b3606d3c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một cấu xạ $f : X \to S$ là *étale* tại $x$ nếu nó trơn tại $x$ 
 
 Vậy étale có nghĩa là về mặt địa phương $X$ được cho bởi $n$ phương trình với $n$ ẩn, với một định thức Jacobi khả nghịch. Một cấu xạ étale là không phân nhánh, theo @prop:smo-locally-free. Với từ “không phân nhánh”, Stacks Project đòi hỏi “kiểu hữu hạn địa phương” như ta làm [@stacksproject2026], còn [@grothendieck1967] đòi hỏi “trình bày hữu hạn địa phương”. Trên một lược đồ cơ sở Noether địa phương, hai điều này như nhau.
 
-::: proposition prop:smo-unramified (Không phân nhánh tại một điểm)
+::: proposition prop:smo-unramified (Không phân nhánh tại một điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to S$ có kiểu hữu hạn địa phương, $x \in X$ và $s = f(x)$. Khi đó $f$ không phân nhánh tại $x$ khi và chỉ khi $\mathfrak{m}_x = \mathfrak{m}_s\mathcal{O}_{X,x}$ và $\kappa(x)$ là một mở rộng hữu hạn tách được của $\kappa(s)$. Nếu $S$ là phổ của một trường thì không phân nhánh tại $x$ và étale tại $x$ là như nhau.
 :::
 
@@ -44,7 +44,7 @@ Một phép nhúng đóng là không phân nhánh, vì $\Omega = 0$. Nó chỉ l
 
 Một đa tạp trơn có các tọa độ địa phương. Trên một lược đồ trơn, ta có các hàm với tính chất này, nhưng ánh xạ mà chúng xác định là étale và không nhất thiết là đơn ánh.
 
-::: theorem thm:smo-etale-local (Tọa độ étale)
+::: theorem thm:smo-etale-local (Tọa độ étale) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to S$ là một cấu xạ và $x \in X$.
 
 1. Cho $f$ trơn tại $x$ với số chiều tương đối $d$, và cho $g_1, \dots, g_d$ là các hàm trên một lân cận của $x$ sao cho $dg_1, \dots, dg_d$ là một cơ sở của $\Omega_{X/S} \otimes \kappa(x)$. Khi đó có một lân cận mở $U$ của $x$ mà trên đó $g = (g_1, \dots, g_d) : U \to \mathbb{A}^d_S$ là étale.

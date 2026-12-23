@@ -1,7 +1,7 @@
 ---
 title: "Công thức tích"
 source: content/T5-local-fields/12-hasse-minkowski/02-lhmk-product-formula.md
-source_hash: "8c85dc60"
+source_hash: "59679871"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với $a, b \in \mathbb{Q}^\times$, ta có một dấu $(a, b)_v$ cho mỗi ch�
 Các ký hiệu $(a, b)_v$ của tám cặp số. Một ô được tô là giá trị $-1$. Không có chỗ nào khác cho giá trị $-1$ với các cặp này. Số ô được tô trong mỗi hàng là số chẵn.
 :::
 
-::: theorem thm:lhmk-product-formula (Công thức tích)
+::: theorem thm:lhmk-product-formula (Công thức tích) {lean="none: chứng minh cần các công thức cho ký hiệu Hilbert cùng với luật thuận nghịch bậc hai, mà thư viện này chưa phát biểu"}
 Cho $a, b \in \mathbb{Q}^\times$. Khi đó $(a, b)_v = 1$ với mọi chỗ $v$, trừ hữu hạn chỗ, và
 $$ \prod_v (a, b)_v = 1 . $$ {#eq:lhmk-product-formula}
 Tích lấy trên mọi số nguyên tố và $v = \infty$.
@@ -45,7 +45,7 @@ Các ký hiệu của hai số nguyên tố $p$ và $\ell$. Các chỗ $p$ và $
 2. Cặp $(-1, -21)$. Bốn dấu tại $\infty$, $2$, $3$ và $7$ là $-1$. Vậy $x^2 + z^2 = -21y^2$ không có nghiệm tại bốn chỗ.
 :::
 
-::: corollary cor:lhmk-one-place (Một chỗ được miễn kiểm tra)
+::: corollary cor:lhmk-one-place (Một chỗ được miễn kiểm tra) {lean="none: chứng minh cần công thức tích cho ký hiệu Hilbert, mà thư viện này chưa phát biểu"}
 Cho $Q$ là một dạng hạng $3$ trên $\mathbb{Q}$. Số các chỗ $v$ sao cho $Q$ không có nghiệm trong $\mathbb{Q}_v$ là hữu hạn và chẵn. Nếu $Q$ có nghiệm trong $\mathbb{Q}_v$ với mọi chỗ $v$, có thể trừ một chỗ, thì nó cũng có nghiệm tại chỗ đó.
 :::
 

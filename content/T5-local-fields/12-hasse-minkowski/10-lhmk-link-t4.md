@@ -12,7 +12,7 @@ Its smooth projective model is a [[genus-one-curve|curve of genus one]]. T4 says
 
 T4 meets such curves when it computes the rational points of an elliptic curve. There is a direct way to see the elliptic curve that belongs to $C$.
 
-::: proposition prop:lhmk-covering (A map to an elliptic curve)
+::: proposition prop:lhmk-covering (A map to an elliptic curve) {lean="none: Mathlib has elliptic curves, but not the map from this curve to the elliptic curve"}
 Let $E$ be the elliptic curve $Y^2 = X^3 - 68X$. The formulas $X = 2x^2$, $Y = 4xy$ define a map from $C$ to $E$. Let $K$ be a field of characteristic $0$, and let $(X, Y) \in E(K)$ with $X \neq 0$. The point is the image of a point of $C(K)$ if and only if $X$ is twice a square in $K$.
 :::
 

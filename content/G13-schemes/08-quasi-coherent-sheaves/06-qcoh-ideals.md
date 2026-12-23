@@ -4,7 +4,7 @@ title: Ideals and algebras
 
 ## Closed subschemes are sheaves of ideals
 
-::: definition def:qcoh-ideal (Sheaf of ideals)
+::: definition def:qcoh-ideal (Sheaf of ideals) {lean="none: the definition is left to a later pass, with the results that use it"}
 A **sheaf of ideals** on a scheme $X$ is an $\mathcal{O}_X$-submodule $\mathcal{I}$ of $\mathcal{O}_X$. So $\mathcal{I}(U)$ is an ideal of $\mathcal{O}_X(U)$ for each open set $U$.
 :::
 
@@ -44,7 +44,7 @@ On a locally Noetherian scheme each quasi-coherent sheaf of ideals is coherent. 
 
 An affine scheme over $\operatorname{Spec} A$ is an $A$-algebra. What is an affine morphism to a scheme $X$? It is a sheaf of algebras. A *quasi-coherent $\mathcal{O}_X$-algebra* is a sheaf of commutative rings $\mathcal{A}$ with a homomorphism $\mathcal{O}_X \to \mathcal{A}$ that makes $\mathcal{A}$ a quasi-coherent $\mathcal{O}_X$-module.
 
-::: theorem thm:qcoh-relative-spec (The relative spectrum)
+::: theorem thm:qcoh-relative-spec (The relative spectrum) {lean="none: the proof needs the relative spectrum of a quasi-coherent sheaf of algebras, which this library has not stated yet"}
 Let $X$ be a scheme and $\mathcal{A}$ a quasi-coherent $\mathcal{O}_X$-algebra.
 
 1. There is an affine morphism $\pi : \operatorname{Spec}_X \mathcal{A} \to X$ with an isomorphism $\pi_\ast\mathcal{O} \cong \mathcal{A}$ of $\mathcal{O}_X$-algebras. For affine open $U \subseteq X$ the scheme $\pi^{-1}(U)$ is $\operatorname{Spec}\mathcal{A}(U)$.

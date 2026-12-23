@@ -9,6 +9,9 @@ $$ u_t + b \cdot \nabla u = 0 , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:p
 Let $b$ be a vector field on $\mathbb{R}^n$. The equation $u_t + b(x) \cdot \nabla u = 0$ for a function $u(x, t)$ is the **transport equation** with the velocity $b$.
 :::
 
+::: lean def:pfo-transport
+:::
+
 @sec:pcl-models derives @eq:pfo-constant from a balance law. Here is what it says. The left side of @eq:pfo-constant is the [[directional-derivative]] of $u$ in the direction $(b, 1)$ of $\mathbb{R}^{n+1}$ (@prop:directional-from-gradient). So the equation says that $u$ does not change along the lines with this direction. An observer who starts at $\xi$ and moves with the velocity $b$ is at $\xi + bt$ at the time $t$, and always reads the value $u(\xi, 0)$.
 
 ::: proposition prop:pfo-constant (Constant velocity)
@@ -20,6 +23,9 @@ $$ u(x, t) = g(x - bt) . $$ {#eq:pfo-shift}
 Let $u$ be a solution, and fix $\xi \in \mathbb{R}^n$. By the chain rule
 $$ \frac{d}{dt} u(\xi + bt, t) = b \cdot \nabla u(\xi + bt, t) + u_t(\xi + bt, t) = 0 . $$
 So $u(\xi + bt, t) = u(\xi, 0) = g(\xi)$ for all $t \ge 0$. With $\xi = x - bt$ this is @eq:pfo-shift. Conversely, let $u(x, t) = g(x - bt)$. Then $u$ is of class $C^1$, $u(x, 0) = g(x)$, $\nabla u = \nabla g(x - bt)$ and $u_t = -b \cdot \nabla g(x - bt)$, so @eq:pfo-constant holds.
+:::
+
+::: lean prop:pfo-constant
 :::
 
 An ordinary differential equation of the first order has one free constant in its solution. Here the solution has a free function $g$, one constant for each line.

@@ -57,6 +57,9 @@ $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_D \mathbf{F}\big( \mathbf{r}(u, 
 Take an oriented surface made of finitely many patches whose images meet only along their edges, and give each patch the orientation of the surface. Then the flux integral is the sum of the integrals over the patches.
 :::
 
+::: lean def:flux-integral
+:::
+
 The symbol $d\mathbf{S} = (\mathbf{r}_u \times \mathbf{r}_v) \, du \, dv$ is the [vector area element]{.idx}. Since $\mathbf{r}_u \times \mathbf{r}_v = \mathbf{n} \, \lVert \mathbf{r}_u \times \mathbf{r}_v \rVert$ inside $D$, where $\mathbf{n}$ is the orientation of the patch, we get $d\mathbf{S} = \mathbf{n} \, dS$ and
 $$ \iint_S \mathbf{F} \cdot d\mathbf{S} = \iint_S \mathbf{F} \cdot \mathbf{n} \, dS . $$ {#eq:surf-flux-normal}
 The flux is the surface integral of the normal component of $\mathbf{F}$, as in the fluid picture at the start of this section. @fig:surf-flux-through-surface shows a field that crosses a surface, and its normal component at several points.

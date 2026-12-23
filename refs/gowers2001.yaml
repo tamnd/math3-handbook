@@ -1,0 +1,12 @@
+key: gowers2001
+type: article
+authors: [William Timothy Gowers]
+title: "A new proof of Szemerédi's theorem"
+journal: "Geometric and Functional Analysis"
+volume: 11
+number: 3
+year: 2001
+pages: 465-588
+doi: 10.1007/s00039-001-0332-9
+open: false
+note: "A proof by Fourier analysis with an explicit bound."

@@ -8,6 +8,9 @@ From here to the end of the chapter, $(A, \mathfrak{m}, k)$ is a Noetherian loca
 An **ideal of definition** of $(A, \mathfrak{m}, k)$ is an ideal $\mathfrak{q}$ with $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$ for some $N \ge 1$.
 :::
 
+::: lean def:hsam-ideal-of-definition
+:::
+
 For an ideal $\mathfrak{q} \subseteq \mathfrak{m}$ the following are equivalent.
 
 1. $\mathfrak{q}$ is an ideal of definition.
@@ -32,8 +35,14 @@ $$ \ell(M/\mathfrak{q}^nM) = \sum_{i = 0}^{n - 1} \ell(\mathfrak{q}^iM/\mathfrak
 So this length is finite, and its difference from $n$ to $n + 1$ is $H(n)$. By @lem:hsam-difference it is a polynomial for large $n$, of degree at most $r$.
 :::
 
+::: lean thm:hsam-samuel
+:::
+
 ::: definition def:hsam-samuel-function (Hilbert-Samuel function)
 In the situation of @thm:hsam-samuel, the function $n \mapsto \ell(M/\mathfrak{q}^nM)$ is the **Hilbert-Samuel function** of $M$ with respect to $\mathfrak{q}$, and $\chi_{\mathfrak{q}, M}$ is the **Hilbert-Samuel polynomial**. For $M = A$ and $\mathfrak{q} = \mathfrak{m}$ we speak of the function and the polynomial of $A$.
+:::
+
+::: lean def:hsam-samuel-function
 :::
 
 Two functions are now in play. The Hilbert function of $\operatorname{gr}_{\mathfrak{m}}(A)$ gives the size of each layer. The Hilbert-Samuel function adds the layers up, so its degree is one higher when the layers do not vanish for large $n$. A polynomial identity for large $n$ need not hold at $n = 0$, where the length is always $0$.
@@ -46,6 +55,9 @@ Let $M$ be a finitely generated $A$-module. The degree of $\chi_{\mathfrak{q}, M
 Let $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$. Then $\mathfrak{m}^{Nn}M \subseteq \mathfrak{q}^nM \subseteq \mathfrak{m}^nM$ for all $n$, so for large $n$
 $$ \chi_{\mathfrak{m}, M}(n) \le \chi_{\mathfrak{q}, M}(n) \le \chi_{\mathfrak{m}, M}(Nn) . $$
 The outer polynomials have the same degree, and none of the three takes negative values for large $n$. So the middle one has that degree too. If $M \ne 0$, then $M \ne \mathfrak{q}M$ by Nakayama's lemma (A6, @thm:jrad-nakayama). So the lengths are at least $1$ for $n \ge 1$, and the polynomial is not zero.
+:::
+
+::: lean prop:hsam-independent
 :::
 
 We write $d(M)$ for this degree. So $d(M) \ge 0$ for $M \ne 0$, and $d(0) = -\infty$.
@@ -62,6 +74,9 @@ Let $k$ be a field and $r \ge 1$.
 ::: proof
 1. By @eq:hsam-gr-regular the layer $\mathfrak{M}^i/\mathfrak{M}^{i + 1}$ has dimension $\binom{i + r - 1}{r - 1}$. The sum over $i < n$ is $\binom{n + r - 1}{r}$, by Pascal's rule and induction.
 2. By @lem:hsam-lowest-form the layer $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$ is the degree $i$ part of $k[x_1, \dots, x_r]/(f_s)$. Its dimension is the number of forms of degree $i$ minus the number of forms of degree $i - s$. Sum over $i < n$ as in part 1.
+:::
+
+::: lean prop:hsam-hypersurface-lengths
 :::
 
 For a plane curve, $r = 2$ and $\binom{n + 1}{2} - \binom{n - s + 1}{2} = sn - \binom{s}{2}$. So

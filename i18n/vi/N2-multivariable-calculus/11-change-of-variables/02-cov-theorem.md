@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi biến
 source: content/N2-multivariable-calculus/11-change-of-variables/02-cov-theorem.md
-source_hash: "b7128512"
+source_hash: "98ebccc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Một ánh xạ không tuyến tính kéo giãn các phần khác nhau của kh�
 Cho $U$ và $V$ là các tập mở trong $\mathbb{R}^n$. Một **vi phôi** từ $U$ lên $V$ là một song ánh $\boldsymbol{\Phi} \colon U \to V$ sao cho $\boldsymbol{\Phi}$ thuộc lớp $C^1$ trên $U$ và ánh xạ ngược $\boldsymbol{\Phi}^{-1}$ thuộc lớp $C^1$ trên $V$.
 :::
 
+::: lean def:diffeomorphism
+:::
+
 ::: definition def:jacobian-determinant (Định thức Jacobi)
 Cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ khả vi tại $\mathbf{u}$. **Định thức Jacobi** của $\boldsymbol{\Phi}$ tại $\mathbf{u}$ là $\det J_{\boldsymbol{\Phi}}(\mathbf{u})$, định thức của ma trận Jacobi của nó (@def:jacobian-matrix). Khi $\boldsymbol{\Phi}$ biến $(u, v)$ thành $(x, y)$, ta cũng viết
 $$ \frac{\partial(x, y)}{\partial(u, v)} = \det \begin{bmatrix} \partial x / \partial u & \partial x / \partial v \\ \partial y / \partial u & \partial y / \partial v \end{bmatrix} , $$
 và tương tự với ba biến.
+:::
+
+::: lean def:jacobian-determinant
 :::
 
 Định thức Jacobi của một vi phôi không bao giờ bằng 0. Thật vậy $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$, nên quy tắc dây chuyền (@thm:chain-rule-rn) cho $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$, và định thức của hai thừa số có tích bằng 1. Ngược lại, định lý hàm ngược của Chương 8 (@thm:inverse-function) chỉ ra cách tìm các vi phôi. Cho $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$ và đơn ánh, với định thức Jacobi không bao giờ bằng 0. Khi đó $V = \boldsymbol{\Phi}(U)$ là tập mở, và $\boldsymbol{\Phi}$ là một vi phôi từ $U$ lên $V$.
@@ -98,6 +104,9 @@ Gọi $W$ là phần trong của $D$. Theo định lý hàm ngược, $\boldsymb
 Với mỗi $k$, gọi $D_k$ là hợp của các hình lập phương của lưới cạnh $2^{-k}$ nằm trong $W$. Nó compact và đo được Jordan, và theo định lý, áp dụng cho vi phôi trên $W$,
 $$ \int_{\boldsymbol{\Phi}(D_k)} f = \int_{D_k} (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$
 Một hình lập phương của lưới gặp $D$ nhưng không nằm trong $W$ thì gặp $\partial D$. Vậy $D \setminus D_k$ nằm trong các hình lập phương gặp $\partial D$, mà tổng thể tích của chúng dần tới 0 khi $k \to \infty$. Ảnh của chúng có tổng thể tích cũng dần tới 0, theo ước lượng trong chứng minh của @lem:cov-lipschitz-content-zero. Cả hai hàm dưới dấu tích phân đều bị chặn, nên hai vế dần tới hai vế của @eq:cov-formula.
+:::
+
+::: lean cor:cov-boundary
 :::
 
 ## Một ví dụ

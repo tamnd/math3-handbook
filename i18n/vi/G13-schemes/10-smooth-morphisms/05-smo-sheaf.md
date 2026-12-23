@@ -1,7 +1,7 @@
 ---
 title: "Bó các vi phân"
 source: content/G13-schemes/10-smooth-morphisms/05-smo-sheaf.md
-source_hash: "ebe7cd91"
+source_hash: "07c17686"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,19 +10,19 @@ reviewed_by: ""
 
 Trên một lược đồ, ta dùng phép dựng thứ hai, bằng đường chéo. Cách này không cần dán. Trước hết ta đặt tên cho thương $J/J^2$.
 
-::: definition def:smo-conormal (Bó đối pháp)
+::: definition def:smo-conormal (Bó đối pháp) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $i : Y \to X$ là một phép nhúng các lược đồ. Vậy $i$ là một phép nhúng đóng vào một lược đồ con mở $O$ của $X$. Gọi $\mathcal{I} \subseteq \mathcal{O}_O$ là bó iđêan tựa mạch lạc của nó (@thm:qcoh-closed). **Bó đối pháp** của $Y$ trong $X$ là bó tựa mạch lạc $i^\ast\mathcal{I}$ trên $Y$. Ta viết nó là $\mathcal{I}/\mathcal{I}^2$, vì nó là môđun $J/J^2$ trên $\operatorname{Spec} B/J \subseteq \operatorname{Spec} B$.
 :::
 
 Một tập mở nhỏ hơn $O'$ với $i(Y) \subseteq O'$ cho cùng một bó, vì phép kéo lùi chỉ dùng các thớ của bó tại các điểm của $Y$. Vậy với hai cách chọn $O$, ta so sánh trên phần giao của chúng. Với một cấu xạ $X \to S$, đường chéo $\Delta : X \to X \times_S X$ là một phép nhúng (@prop:vlc-diagonal).
 
-::: definition def:smo-sheaf (Bó các vi phân)
+::: definition def:smo-sheaf (Bó các vi phân) {lean="none: Mathlib không có bó vi phân của một cấu xạ lược đồ"}
 Cho $X \to S$ là một cấu xạ của các lược đồ. **Bó các vi phân** $\Omega_{X/S}$ là bó đối pháp của đường chéo $\Delta : X \to X \times_S X$. Với một hàm $b \in \mathcal{O}_X(U)$, gọi $db \in \Omega_{X/S}(U)$ là lớp của $q^\flat(b) - p^\flat(b)$, trong đó $p$ và $q$ là hai phép chiếu của $X \times_S X$.
 :::
 
 Với $S = \operatorname{Spec} A$, ta viết $\Omega_{X/A}$. Mệnh đề tiếp theo nói rằng bó này được dán từ các môđun của Mục 10.2. Vậy một định nghĩa bằng cách dán cho cùng một bó.
 
-::: proposition prop:smo-affine-sheaf (Vi phân trên các tập afin)
+::: proposition prop:smo-affine-sheaf (Vi phân trên các tập afin) {lean="none: phát biểu dùng bó vi phân của một cấu xạ lược đồ, mà Mathlib không có"}
 Cho $f : X \to S$ là một cấu xạ, và cho $U = \operatorname{Spec} B \subseteq X$ và $V = \operatorname{Spec} A \subseteq S$ là các tập mở afin với $f(U) \subseteq V$. Khi đó $\Omega_{X/S}|_U$ là bó của $B$-môđun $\Omega_{B/A}$, và $d$ là phép suy dẫn phổ dụng. Với các tập afin nhỏ hơn $U' \subseteq U$ và $V' \subseteq V$ có $f(U') \subseteq V'$, phép thu hẹp $\Omega_{B/A} \to \Omega_{B'/A'}$ gửi $db$ đến $d(b|_{U'})$.
 :::
 
@@ -30,7 +30,7 @@ Cho $f : X \to S$ là một cấu xạ, và cho $U = \operatorname{Spec} B \subs
 Tích thớ $U \times_V U = \operatorname{Spec}(B \otimes_A B)$ là một lược đồ con mở của $X \times_S X$ (@lem:fpr-open), và $\Delta^{-1}(U \times_V U) = U$ (@prop:vlc-diagonal). Trên nó, $\Delta$ là phép nhúng đóng của phép nhân $B \otimes_A B \to B$. Vậy $\Omega_{X/S}|_U$ là bó của $I/I^2$. Bây giờ dùng @prop:smo-diagonal. Lớp của $q^\flat(b) - p^\flat(b)$ là lớp của $1 \otimes b - b \otimes 1$. Cách mô tả này của $db$ không phụ thuộc vào $U$ và $V$, và điều đó cho khẳng định cuối.
 :::
 
-::: proposition prop:smo-sheaf-rules (Các quy tắc cho bó các vi phân)
+::: proposition prop:smo-sheaf-rules (Các quy tắc cho bó các vi phân) {lean="none: phát biểu dùng bó vi phân của một cấu xạ lược đồ, mà Mathlib không có"}
 Cho $f : X \to Y$ là một cấu xạ của các lược đồ trên $S$.
 
 1. Dãy $f^\ast\Omega_{Y/S} \to \Omega_{X/S} \to \Omega_{X/Y} \to 0$ là khớp, trong đó $db \mapsto d(f^\flat(b))$ ở ánh xạ thứ nhất.
@@ -53,7 +53,7 @@ Trong số chiều cao hơn, không có một lũy thừa duy nhất của một
 Mặt phẳng bỏ đi gốc tọa độ, nằm trên đường thẳng xạ ảnh. Các đường thẳng qua gốc tọa độ là các thớ. Vectơ $(x_0, x_1)$ tại một điểm là hướng dọc theo thớ, và một vi phân đến từ $\mathbb{P}^1$ bằng $0$ trên nó.
 :::
 
-::: theorem thm:smo-euler (Dãy Euler)
+::: theorem thm:smo-euler (Dãy Euler) {lean="none: phát biểu dùng bó vi phân của một cấu xạ lược đồ, mà Mathlib không có"}
 Cho $A$ là một vành, $n \ge 0$ và $P = \mathbb{P}^n_A$. Có một dãy khớp các $\mathcal{O}_P$-môđun
 $$ 0 \to \Omega_{P/A} \xrightarrow{\ \theta\ } \mathcal{O}(-1)^{n + 1} \xrightarrow{\ \varphi\ } \mathcal{O} \to 0, \qquad \varphi(g_0, \dots, g_n) = \sum_j x_jg_j, \qquad \theta(dg) = \Bigl(\frac{\partial g}{\partial x_0}, \dots, \frac{\partial g}{\partial x_n}\Bigr) , $$ {#eq:smo-euler}
 gọi là **dãy Euler**. Trên mỗi $U_i = D_+(x_i)$, cả ba số hạng đều tự do, và dãy chẻ ra.

@@ -1,7 +1,7 @@
 ---
 title: Tập mức và không gian tiếp xúc
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "837f0ccc"
+source_hash: "4d5128cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ Có những hướng nào để rời một điểm $\mathbf{a}$ của một t�
 
 ::: definition def:tangent-space-level-set (Không gian tiếp xúc của một tập mức)
 Cho $S$ là một tập của $\mathbb{R}^n$, và cho $\mathbf{a} \in S$. Một vectơ $\mathbf{v}$ của $\mathbb{R}^n$ là một vectơ tiếp xúc của $S$ tại $\mathbf{a}$ khi có một số $\delta > 0$ và một đường cong $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ thuộc lớp $C^1$ với các giá trị trong $S$, $\boldsymbol{\gamma}(0) = \mathbf{a}$ và $\boldsymbol{\gamma}'(0) = \mathbf{v}$. Tập các vectơ tiếp xúc của $S$ tại $\mathbf{a}$ là **không gian tiếp xúc** của $S$ tại $\mathbf{a}$, ký hiệu $T_{\mathbf{a}}S$.
+:::
+
+::: lean def:tangent-space-level-set
 :::
 
 Vectơ không luôn là một vectơ tiếp xúc: lấy đường cong hằng. Với một tập mức tại một điểm chính quy, không gian tiếp xúc là một không gian con, và ma trận Jacobi mô tả nó.

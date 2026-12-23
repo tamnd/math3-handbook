@@ -1,7 +1,7 @@
 ---
 title: "Không gian L(D)"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/03-divl-spaces.md
-source_hash: "209d49b6"
+source_hash: "2021ab8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một ước có thể đóng vai một danh sách các quyền cho phép: tại
 Cho $D$ là một ước trên mặt Riemann compact $X$. **Không gian Riemann-Roch** của $D$ là
 $$ L(D) = \{ f : f \text{ là một hàm phân hình khác không trên } X \text{ với } \operatorname{div} f + D \geq 0 \} \cup \{ 0 \} . $$ {#eq:divl-space}
 Số chiều của nó như một không gian vectơ phức được ký hiệu là $l(D)$.
+:::
+
+::: lean def:divl-space
 :::
 
 Cho $D = \sum_p n_p \, p$. Một hàm $f \neq 0$ nằm trong $L(D)$ nếu $\operatorname{ord}_p f \geq - n_p$ với mỗi $p$. Tại nơi $n_p > 0$, ta cho phép một cực điểm cấp không quá $n_p$. Tại nơi $n_p < 0$, ta đòi một không điểm cấp ít nhất $- n_p$. Tại mọi điểm khác, $f$ phải chỉnh hình. Vì $\operatorname{ord}_p(f + g) \geq \min(\operatorname{ord}_p f, \operatorname{ord}_p g)$ khi $f$, $g$ và $f + g$ khác $0$, nên $L(D)$ là một không gian vectơ. Nếu $D \leq E$ thì $L(D) \subseteq L(E)$. Với $D = 0$, nó gồm các hàm chỉnh hình, nên $L(0) = \mathbb{C}$ và $l(0) = 1$.
@@ -101,6 +104,9 @@ Với $n = 3$, cận của @thm:divl-dimension-bound là $4$, nhưng $l(3 \infty
 2. Nếu $m$ lẻ và $m \geq 2g + 1$, xuất $((m - 2g - 1)/2, 1)$.
 :::
 
+::: lean alg:divl-basis
+:::
+
 Ở bước 2, không có cặp nào được xuất với các số lẻ $m < 2g + 1$. Đó là $g$ số $1, 3, \dots, 2g - 1$, các khoảng trống trong danh sách các cấp cực điểm. Hàm `Basis` của gói Go `divisors` thực hiện thuật toán này.
 
 ```go file=examples/G6/divisors/divisors.go region=basis
@@ -139,6 +145,9 @@ Với một hàm $f = a(x) + b(x) \, y \neq 0$, chuẩn $N = f \cdot (f \circ \s
 3. Với mỗi nghiệm $r$ bội $m$ của $G$: nếu $h(r) \neq 0$, cộng $m$ vào cấp tại cả hai điểm $(r, \pm \sqrt{h(r)})$. Nếu $h(r) = 0$, cộng $2m$ vào cấp tại $(r, 0)$.
 4. Với mỗi nghiệm $r$ bội $k$ của $N_1 = a_1^2 - b_1^2 h$: cộng $k$ vào cấp tại $(r, - a_1(r)/b_1(r))$.
 5. Xuất các điểm của bước 3 và bước 4 kèm cấp của chúng, và $\infty$ kèm cấp $- \max(2 \deg a, \, 2 \deg b + 2g + 1)$, trong đó đa thức nào bằng không thì được bỏ ra khỏi phép lấy cực đại.
+:::
+
+::: lean alg:divl-divisor
 :::
 
 Chương trình tính các ước chung lớn nhất và các bội một cách chính xác, và chỉ tính các nghiệm bằng số. Chẳng hạn, hàm $f = x - 1 + y$ trên $y^2 = x^5 - 1$ có chuẩn

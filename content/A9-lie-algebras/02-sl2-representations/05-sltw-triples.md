@@ -9,6 +9,9 @@ Let $L$ be a Lie algebra over $\mathbb{C}$. An **sl2-triple** in $L$ is a triple
 $$ [t, x] = 2x, \qquad [t, y] = -2y, \qquad [x, y] = t . $$ {#eq:sltw-triple}
 :::
 
+::: lean def:sltw-triple
+:::
+
 These are the brackets @eq:lalg-sl2-table with $x, t, y$ in the place of $e, h, f$. So an sl2-triple is the same thing as a nonzero [[lie-algebra-homomorphism|homomorphism]] $\varphi : \mathfrak{sl}_2 \to L$, with $\varphi(e) = x$, $\varphi(h) = t$ and $\varphi(f) = y$. The kernel of $\varphi$ is an ideal of $\mathfrak{sl}_2$ other than $\mathfrak{sl}_2$, and $\mathfrak{sl}_2$ is simple (@thm:lalg-sl2-simple), so $\varphi$ is injective. So $x$, $t$, $y$ are linearly independent, and their span is a subalgebra isomorphic to $\mathfrak{sl}_2$.
 
 If $V$ is a module over $L$, then $\mathfrak{sl}_2$ acts on $V$ by $zv = \varphi(z)v$. So by @prop:sltw-symmetric, $t$ has integer eigenvalues on every module of $L$ of finite dimension. If $\dim L$ is finite, this includes $\operatorname{ad} t$ on $L$.

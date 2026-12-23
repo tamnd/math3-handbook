@@ -35,6 +35,9 @@ What are the directions in which you can leave a point $\mathbf{a}$ of a level s
 Let $S$ be a set of $\mathbb{R}^n$, and let $\mathbf{a} \in S$. A vector $\mathbf{v}$ of $\mathbb{R}^n$ is a tangent vector of $S$ at $\mathbf{a}$ when there are a $\delta > 0$ and a curve $\boldsymbol{\gamma} \colon (-\delta, \delta) \to \mathbb{R}^n$ of class $C^1$ with values in $S$, $\boldsymbol{\gamma}(0) = \mathbf{a}$ and $\boldsymbol{\gamma}'(0) = \mathbf{v}$. The set of the tangent vectors of $S$ at $\mathbf{a}$ is the **tangent space** of $S$ at $\mathbf{a}$, written $T_{\mathbf{a}}S$.
 :::
 
+::: lean def:tangent-space-level-set
+:::
+
 The zero vector is always a tangent vector: take the constant curve. For a level set at a regular point, the tangent space is a subspace, and the Jacobian matrix describes it.
 
 ::: proposition prop:tangent-space-kernel (The tangent space is a kernel)

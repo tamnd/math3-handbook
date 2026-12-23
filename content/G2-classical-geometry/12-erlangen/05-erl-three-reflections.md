@@ -32,7 +32,7 @@ Let $v = x - y$. Then $B(v, v) = B(x, x) - 2 B(x, y) + B(y, y) = 2 B(x, x) - 2 B
 
 ## The uniform proof
 
-::: theorem thm:erl-three-reflections (Three reflections in three geometries)
+::: theorem thm:erl-three-reflections (Three reflections in three geometries) {lean="none: the proof needs the theorem of Cartan and Dieudonné, which Mathlib does not have"}
 Let $B$ be a nondegenerate symmetric bilinear form on $\mathbb{R}^3$ of signature $(3, 0)$ or $(2, 1)$. Each element of $\mathrm{O}(B)$ is a product of at most three reflections of $B$.
 :::
 

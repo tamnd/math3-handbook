@@ -1,7 +1,7 @@
 ---
 title: "Mã từ đa thức"
 source: content/D5-coding-theory/07-reed-solomon-bch/01-rsb-opening.md
-source_hash: "d50debe6"
+source_hash: "e5f3fd71"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Cho $\alpha_1, \dots, \alpha_n$ là các phần tử phân biệt của $\mathbb
 $$ \{ (f(\alpha_1), f(\alpha_2), \dots, f(\alpha_n)) : f \in L \} \subseteq \mathbb{F}_q^n . $$
 :::
 
+::: lean def:rsb-evaluation
+:::
+
 Các điểm phân biệt, nên $n \le q$. Phần tử 0 cũng được phép làm một điểm. Ánh xạ $f \mapsto (f(\alpha_1), \dots, f(\alpha_n))$ là tuyến tính, nên một mã giá trị là một mã tuyến tính. Với không gian mọi đa thức bậc nhỏ hơn $n$, mã này là $\mathbb{F}_q^n$ nhờ phép nội suy: mỗi từ ứng với đúng một [[interpolating-polynomial|đa thức nội suy]] bậc nhỏ hơn $n$ (@prop:dual-lagrange). Vậy mọi mã tuyến tính độ dài $n \le q$ đều là một mã giá trị. Các mã tốt đến từ một cách chọn $L$ tốt.
 
 Trong chương này, “bậc nhỏ hơn $k$” bao gồm cả đa thức 0.
@@ -31,6 +34,9 @@ Trong chương này, “bậc nhỏ hơn $k$” bao gồm cả đa thức 0.
 3. đặt $y \leftarrow 0$, rồi $y \leftarrow y \alpha_i + m_j$ với $j = k - 1, \dots, 0$
 4. $c_i \leftarrow v_i y$
 5. trả về $c$
+:::
+
+::: lean alg:rsb-encode
 :::
 
 Các hệ số nhân xuất hiện trong Mục 7.2, còn ở đây chúng đều bằng 1. Bước 3 là quy tắc Horner. Hàm `Encode` trong `examples/D5/rs` dùng nhiều nhất $kn$ phép cộng và $(k + 1) n$ phép nhân trong $\mathbb{F}_q$.

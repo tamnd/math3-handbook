@@ -6,11 +6,11 @@ A cube has six square faces, three at each corner, and each face, edge and corne
 
 A convex polyhedron is a bounded intersection of finitely many closed half-spaces with an interior point. Its boundary is made of convex polygons, the faces. Two faces meet in an edge or a vertex or not at all, and each edge lies on exactly two faces. Two faces with a common edge make an angle, the dihedral angle at that edge.
 
-::: definition def:isp-regular-polyhedron (Regular polyhedron)
+::: definition def:isp-regular-polyhedron (Regular polyhedron) {lean="none: the definition uses the faces and dihedral angles of a convex polyhedron, which this library has not defined yet"}
 A **regular polyhedron** is a convex polyhedron with these properties: all its faces are congruent regular polygons, the same number of faces meet at each vertex, and all its dihedral angles are equal. A regular polyhedron is also called a **Platonic solid**.
 :::
 
-::: definition def:isp-schlafli (Schläfli symbol)
+::: definition def:isp-schlafli (Schläfli symbol) {lean="none: the definition uses regular polyhedra, which this library has not defined yet"}
 A regular polyhedron whose faces are regular $p$-gons, with $q$ faces at each vertex, has the **Schläfli symbol** $\{p, q\}$.
 :::
 
@@ -46,7 +46,7 @@ The faces at one vertex, unfolded into the plane. For $\{3, 3\}$, $\{3, 4\}$, $\
 
 ## The five solids exist
 
-::: theorem thm:isp-five-solids (The five regular polyhedra)
+::: theorem thm:isp-five-solids (The five regular polyhedra) {lean="none: the statement uses regular polyhedra, which this library has not defined yet"}
 The Schläfli symbol of a regular polyhedron is one of $\{3, 3\}$, $\{4, 3\}$, $\{3, 4\}$, $\{5, 3\}$ and $\{3, 5\}$. For each of these symbols there is a regular polyhedron.
 :::
 
@@ -72,7 +72,7 @@ In the icosahedron, take the vertex $a = (0, 1, \varphi)$. With $\varphi^2 = \va
 
 Put a point at the centre of each face of a cube. The six points are the vertices of an octahedron. Put a point at the centre of each face of that octahedron, and the eight points are the vertices of a smaller cube.
 
-::: definition def:isp-dual (Dual polyhedron)
+::: definition def:isp-dual (Dual polyhedron) {lean="none: the definition uses regular polyhedra, which this library has not defined yet"}
 The **dual polyhedron** of a regular polyhedron $P$ is the convex hull of the centres of the faces of $P$.
 :::
 

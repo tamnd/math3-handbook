@@ -1,7 +1,7 @@
 ---
 title: "Cấu xạ tách"
 source: content/G13-schemes/06-separated-and-proper/02-vlc-separated.md
-source_hash: "e5752355"
+source_hash: "ddc7169c"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Theo phần 3, đây là một điều kiện về một tập con. Hạt nhân 
 
 ## Một phép thử trên các mảnh afin
 
-::: proposition prop:vlc-cover (Tính tách trên một phủ)
+::: proposition prop:vlc-cover (Tính tách trên một phủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S = \operatorname{Spec} R$ và cho $X = \bigcup_i U_i$ là một phủ gồm các tập mở afin. Khi đó $X$ tách trên $S$ khi và chỉ khi với mọi $i$ và $j$, giao $U_i \cap U_j$ là afin và đồng cấu
 $$ \mathcal{O}_X(U_i) \otimes_R \mathcal{O}_X(U_j) \to \mathcal{O}_X(U_i \cap U_j) , \qquad a \otimes b \mapsto a|_{U_i \cap U_j} \, b|_{U_i \cap U_j} $$ {#eq:vlc-cover}
 là toàn ánh.
@@ -104,7 +104,7 @@ Một phép nhúng đóng là afin theo @cor:fpr-closed-pieces, nên nó là t�
 
 Cho $k$ là đóng đại số. Theo @thm:schm-varieties, một lược đồ rút gọn $Y$ kiểu hữu hạn trên $k$ cũng chính là một tiền đa tạp $Y_0$, tức là tập các điểm đóng của nó. Các [[separated-prevariety|tiền đa tạp tách]] của G7 là các tiền đa tạp có đường chéo đóng trong $Y_0 \times Y_0$ (@def:vspc-variety).
 
-::: proposition prop:vlc-g7 (Hai định nghĩa trùng nhau)
+::: proposition prop:vlc-g7 (Hai định nghĩa trùng nhau) {lean="none: phát biểu so sánh với định nghĩa của G7, một liên hệ được để lại cho một lượt sau"}
 Cho $k$ là một trường đóng đại số và $Y$ là một lược đồ rút gọn kiểu hữu hạn trên $k$. Khi đó $Y$ tách trên $k$ khi và chỉ khi $Y_0$ là một tiền đa tạp tách.
 :::
 

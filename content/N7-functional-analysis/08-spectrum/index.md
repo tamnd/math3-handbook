@@ -8,7 +8,7 @@ A square matrix $A$ is invertible exactly when $A x = 0$ only for $x = 0$. So $z
 The spectra of the four operators of Chapter 3 in the complex plane, with the unit circle as a guide. The right shift $S$ on $\ell^2$: the closed unit disc. The multiplication $M$ on $L^2[0, 1]$: the segment $[0, 1]$. The Volterra operator $V$: the point $0$. The operator $K$ of the string: the points $1/(n^2 \pi^2)$ for $n = 1, 2, \ldots$, and their limit $0$.
 :::
 
-The three operators $S$, $M$ and $V$ have no eigenvalues, but each of them has a spectrum that is not empty. The spectrum of a bounded operator on a complex Banach space $X \ne \{0\}$ is a compact set that is not empty, and its largest modulus is the limit of $\lVert T^n \rVert^{1/n}$. On a Hilbert space the adjoint $T^*$ adds more structure. A self-adjoint operator has a real spectrum, between the least and the greatest value of $\langle x, T x \rangle$ on the unit sphere.
+The three operators $S$, $M$ and $V$ have no eigenvalues, but each of them has a spectrum that is not empty. The spectrum of a bounded operator on a complex Banach space $X \ne \{0\}$ is a compact set that is not empty, and its largest modulus is the limit of $\lVert T^n \rVert^{1/n}$. On a Hilbert space the adjoint $T^*$ adds more structure. A self-adjoint operator has a real spectrum, between the infimum and the supremum of $\langle x, T x \rangle$ on the unit sphere.
 
 ## Goals
 

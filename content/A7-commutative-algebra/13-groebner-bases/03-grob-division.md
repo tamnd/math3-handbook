@@ -26,6 +26,9 @@ Both steps keep @eq:grob-invariant. In the first, $\mathrm{LT}(t f_i) = \mathrm{
 Property 1 holds because every term that enters $r$ passed the test. For property 2, always $\mathrm{LM}(p) \le \mathrm{LM}(f)$. So every term of $r$ has a monomial at most $\mathrm{LM}(f)$. Also $q_i f_i$ is a sum of polynomials $t f_i$ with $\mathrm{LM}(t f_i) = \mathrm{LM}(p) \le \mathrm{LM}(f)$ for the $p$ of that step.
 :::
 
+::: lean thm:grob-division
+:::
+
 The procedure in the proof is the **division algorithm in several variables**. We call $q_1, \dots, q_s$ its quotients and $r$ its *remainder* on division by the list $f_1, \dots, f_s$. If $f = 0$, there is no step, and all quotients and the remainder are $0$. For $n = 1$ and $s = 1$ this is the usual division.
 
 As an example, divide $f = x^3 + 2xy + y$ by $f_1 = x^2 - y$ and $f_2 = xy - 1$ in lex. @fig:grob-division shows the four steps. The result is

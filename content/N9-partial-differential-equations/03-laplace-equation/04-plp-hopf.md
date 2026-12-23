@@ -50,6 +50,9 @@ $$ -\Delta u = f \ \text{ on } U , \qquad \partial_\nu u = h \ \text{ on } \part
 Here $u$ is of class $C^2$ on $U$ and of class $C^1$ up to the boundary: $u$ and its first derivatives extend continuously to $\bar U$. The derivative $\partial_\nu u$ is $\nabla u \cdot \nu$ with the extended gradient.
 :::
 
+::: lean def:plp-neumann
+:::
+
 For a steady temperature, $h = 0$ means a boundary that lets no heat through. If $u$ is a solution, $u + C$ is a solution for each constant $C$. And the data must fit. If $\partial U$ is smooth and $u$ is smooth up to it, the divergence theorem gives $\int_{\partial U} h \, dS = -\int_U f \, dx$ (@ex:pcl-neumann has the case $f = 0$). Are there solutions that differ by more than a constant?
 
 We say that $U$ has an interior ball at $z \in \partial U$ if there is a ball $B \subseteq U$ with $z \in \partial B$. If $\partial U$ is of class $C^1$, the tangent planes of $\partial B$ and $\partial U$ at $z$ agree. So the outward normals of $B$ and $U$ at $z$ agree too. A boundary of class $C^2$ has an interior ball at each point [@gilbargtrudinger2001, Section 3.2].

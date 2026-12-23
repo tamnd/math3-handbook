@@ -1,7 +1,7 @@
 ---
 title: "Các phân thớ đường dồi dào"
 source: content/G13-schemes/09-line-bundles-and-divisors/08-lbd-ample.md
-source_hash: "fab11bd0"
+source_hash: "ec7a4c5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các lát cắt của $\mathcal{O}(1)$ tách các điểm của $\mathbb{P}^n$, và mỗi bó mạch lạc có đủ lát cắt sau một phép xoắn (@thm:qcoh-serre). Mỗi tính chất trong hai tính chất này có thể dùng làm định nghĩa cho một $\mathcal{L}$ tùy ý. Định lý chính của mục này nói rằng chúng khớp với nhau, sai khác một lũy thừa của $\mathcal{L}$.
 
-::: definition def:lbd-ample (Rất dồi dào và dồi dào)
+::: definition def:lbd-ample (Rất dồi dào và dồi dào) {lean="none: Mathlib không có các bó phong phú"}
 1. Cho $X$ là một lược đồ trên một vành $A$. Một bó khả nghịch $\mathcal{L}$ trên $X$ là một **bó khả nghịch rất dồi dào** đối với $A$ nếu có một $N \geq 0$ và một phép nhúng $i : X \to \mathbb{P}^N_A$ trên $A$ với $\mathcal{L} \cong i^\ast\mathcal{O}(1)$.
 2. Cho $X$ là một lược đồ Noether và $\mathcal{L}$ là một bó khả nghịch trên $X$. Bó này là **bó khả nghịch dồi dào** nếu với mỗi bó mạch lạc $\mathcal{F}$ trên $X$, có $n_0$ sao cho $\mathcal{F} \otimes \mathcal{L}^n$ sinh bởi các lát cắt toàn cục với mọi $n \geq n_0$.
 :::
@@ -19,7 +19,7 @@ Các lát cắt của $\mathcal{O}(1)$ tách các điểm của $\mathbb{P}^n$, 
 
 Khái niệm “rất dồi dào” phụ thuộc vào $A$, còn “dồi dào” thì không. Với bó $\mathcal{O}$ trên một lược đồ Noether afin, mỗi bó mạch lạc đều sinh bởi các lát cắt toàn cục, nên $\mathcal{O}$ là dồi dào ở đó. Điều tương tự đúng trên một lược đồ con mở $W$ của một lược đồ như vậy, ví dụ trên mặt phẳng bỏ đi gốc tọa độ. Một bó mạch lạc trên $W$ mở rộng thành một bó mạch lạc theo @prop:qcoh-extend-coherent, và các lát cắt của bó này thu hẹp được.
 
-::: lemma lem:lbd-ample-rules (Lũy thừa và lược đồ con đóng)
+::: lemma lem:lbd-ample-rules (Lũy thừa và lược đồ con đóng) {lean="none: phát biểu dùng các bó phong phú, mà Mathlib không có"}
 Cho $X$ là Noether và $\mathcal{L}$ là một bó khả nghịch trên $X$.
 
 1. Với $m \geq 1$, bó $\mathcal{L}$ là dồi dào khi và chỉ khi $\mathcal{L}^m$ là dồi dào.
@@ -31,7 +31,7 @@ Cho $X$ là Noether và $\mathcal{L}$ là một bó khả nghịch trên $X$.
 2. Cho $\mathcal{G}$ là mạch lạc trên $Z$. Khi đó $j_\ast\mathcal{G}$ là mạch lạc. Nếu $j_\ast\mathcal{G} \otimes \mathcal{L}^n$ sinh bởi các lát cắt toàn cục thì kéo lùi $\mathcal{G} \otimes (j^\ast\mathcal{L})^n$ của nó cũng vậy, vì $j^\ast j_\ast\mathcal{G} = \mathcal{G}$.
 :::
 
-::: theorem thm:lbd-ample (Dồi dào nghĩa là có một lũy thừa rất dồi dào)
+::: theorem thm:lbd-ample (Dồi dào nghĩa là có một lũy thừa rất dồi dào) {lean="none: phát biểu dùng các bó phong phú, mà Mathlib không có"}
 Cho $A$ là một vành Noether, $X$ là một lược đồ kiểu hữu hạn trên $A$, và $\mathcal{L}$ là một bó khả nghịch trên $X$. Khi đó $\mathcal{L}$ là dồi dào khi và chỉ khi $\mathcal{L}^m$ là rất dồi dào đối với $A$ với một $m \geq 1$ nào đó.
 :::
 

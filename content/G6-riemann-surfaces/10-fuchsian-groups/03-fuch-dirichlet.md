@@ -13,6 +13,9 @@ Let $p \in H$ be a point with $\Gamma_p = \{ 1 \}$. The **Dirichlet domain** of 
 $$ D_p = \{ z \in H : d(z, p) \leq d(z, gp) \text{ for all } g \in \Gamma \} . $$
 :::
 
+::: lean def:fuch-dirichlet-domain
+:::
+
 There are such points $p$. By @thm:fuch-discrete only finitely many elliptic points lie in each compact set. The points with $d(z, p) = d(z, q)$, for $p \neq q$, form the *bisector* of $p$ and $q$.
 
 ::: lemma lem:fuch-bisector (Bisectors) {lean="none: a bisector is a geodesic, and Mathlib has no geodesics in the upper half-plane"}
@@ -82,6 +85,9 @@ and this is at least $1$ if $(c, d) \neq (0, 0)$, since $c^2 - |cd| + d^2$ is th
 Let $M \neq 1$ fix $z \in F$. Then $c \neq 0$ and $|cz + d| = 1$, so there is equality in @eq:fuch-modular-estimate and $c^2 - |cd| + d^2 = 1$. So $|z| = 1$, and $(c, d) = \pm (1, 0)$, or $\pm (1, \pm 1)$ and then $|\operatorname{Re} z| = \frac{1}{2}$. In the first case $Mz = a - 1/z = a - \bar{z}$, so $a = 2 \operatorname{Re} z$ and $z$ is $i$, $\rho$ or $\rho + 1$. At $i$ only $\pm (c, d) = (1, 0), (0, 1)$ satisfy $|ci + d| = 1$, and at $\rho$ only $(1, 0), (0, 1), (1, 1)$. Each pair belongs to at most one element of the stabilizer. So the orders are at most $2$ and $3$. The elements $S$ and $ST$ fix $i$ and $\rho$ and have these orders, and $T \rho = \rho + 1$.
 :::
 
+::: lean prop:fuch-modular-domain
+:::
+
 @fig:fuch-modular shows some of the images. The point $i$ is the midpoint of the arc of $F$, where $S$ pairs the arc with itself.
 
 ::: figure fig:fuch-modular {fig=g6-fuch-modular width=0.95}
@@ -95,6 +101,9 @@ Output: a point $w \in F$ and a matrix $M \in \operatorname{SL}_2(\mathbb{Z})$ w
 1. Let $w = z$ and $M = I$.
 2. Let $n$ be an integer nearest to $\operatorname{Re} w$. Replace $w$ by $w - n$ and $M$ by $T^{-n} M$.
 3. If $|w| \geq 1$, return $w$ and $M$. Otherwise replace $w$ by $- 1/w$ and $M$ by $SM$, and go to step 2.
+:::
+
+::: lean alg:fuch-reduce
 :::
 
 The algorithm stops. In step 3 the imaginary part of $w$ is divided by $|w|^2 < 1$, so it grows. All its values are $\operatorname{Im} z / |cz + d|^2$ with integers $c$, $d$. Only finitely many pairs $(c, d)$ satisfy $|cz + d| \leq 1$.

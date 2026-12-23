@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.05pt" height="191.18pt" viewBox="0 0 364.05 191.18">
 <!-- figure g12-mtor-opening from figs/G12/g12-mtor-opening.py, function picture; fig:mtor-opening -->
-<metadata id="m3-figure">{"name": "g12-mtor-opening", "source": "figs/G12/g12-mtor-opening.py", "function": "picture", "labels": ["fig:mtor-opening"], "sha256": "e223448d82665fd0e05604f1ea5cbaf1ddd5f5a004293e72bec22386da77e131"}</metadata>
+<metadata id="m3-figure">{"name": "g12-mtor-opening", "source": "figs/G12/g12-mtor-opening.py", "function": "picture", "labels": ["fig:mtor-opening"], "sha256": "e223448d82665fd0e05604f1ea5cbaf1ddd5f5a004293e72bec22386da77e131", "alt": "Two sets of five points on a circle with arrows from each point to the next. On the left the arrows form a pentagon, on the right a star with five tips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

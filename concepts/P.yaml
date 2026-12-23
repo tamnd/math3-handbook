@@ -3861,3 +3861,66 @@
     vi: []
   home: P8/02-random-vectors/08-rvd-grothendieck
   prerequisites: [gaussian-random-vector, tensor-product, hilbert-space]
+- id: convex-distance-product-space
+  term:
+    en: convex distance on a product space
+    vi: khoảng cách lồi trên không gian tích
+  forms:
+    en: [convex distances on product spaces]
+    vi: []
+  home: P8/04-convex-distance/02-tcd-distance
+  prerequisites: [hamming-distance, convex-set]
+- id: convex-distance-inequality
+  term:
+    en: convex distance inequality
+    vi: bất đẳng thức khoảng cách lồi
+  forms:
+    en: []
+    vi: []
+  home: P8/04-convex-distance/03-tcd-inequality
+  prerequisites: [convex-distance-product-space, product-measure, holder-inequality]
+- id: spherical-cap
+  term:
+    en: spherical cap
+    vi: chỏm cầu
+  forms:
+    en: [spherical caps, cap of the sphere]
+    vi: []
+  home: P8/03-concentration/01-cms-opening
+  prerequisites: [surface-measure]
+- id: concentration-function
+  term:
+    en: concentration function
+    vi: hàm tập trung
+  forms:
+    en: [concentration functions]
+    vi: []
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [metric-space, probability-measure, borel-set]
+- id: concentration-of-measure
+  term:
+    en: concentration of measure
+    vi: sự tập trung độ đo
+  forms:
+    en: [measure concentration]
+    vi: [tập trung độ đo]
+  home: P8/03-concentration/02-cms-function
+  prerequisites: [concentration-function, lipschitz-map, median]
+- id: gaussian-concentration
+  term:
+    en: Gaussian concentration inequality
+    vi: bất đẳng thức tập trung Gauss
+  forms:
+    en: [Gaussian concentration]
+    vi: [tập trung Gauss]
+  home: P8/03-concentration/03-cms-gauss
+  prerequisites: [gaussian-random-vector, lipschitz-map]
+- id: gaussian-isoperimetric-inequality
+  term:
+    en: Gaussian isoperimetric inequality
+    vi: bất đẳng thức đẳng chu Gauss
+  forms:
+    en: [Gaussian isoperimetry]
+    vi: []
+  home: P8/03-concentration/05-cms-isoperimetry
+  prerequisites: [gaussian-random-vector, borel-set]

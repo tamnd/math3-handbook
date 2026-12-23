@@ -1,7 +1,7 @@
 ---
 title: "Cận Plotkin"
 source: content/D5-coding-theory/04-bounds/04-cbd-plotkin.md
-source_hash: "c217fcf0"
+source_hash: "e92f529c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ ta thấy số này nhiều nhất là $M^2 - M^2/q = \theta M^2$. Lấy tổng 
 Vậy $M(M - 1) d \le \theta n M^2$. Chia cho $M$, ta được $M(d - \theta n) \le d$. Vì $d - \theta n > 0$ nên $M \le d/(d - \theta n)$. Do $M$ là số nguyên, ta có thể làm tròn xuống vế phải.
 :::
 
+::: lean thm:cbd-plotkin
+:::
+
 ::: figure fig:cbd-plotkin {fig=d5-cbd-plotkin width=0.85}
 Bốn từ độ dài 6 với mọi khoảng cách bằng 4. Mỗi cột có hai số không và hai số một, nên nó tách $2 \cdot 2 = 4$ cặp hàng. Tổng trên 6 cột là 24, và tổng của 6 khoảng cách cũng vậy.
 :::
@@ -36,7 +39,7 @@ Với mã trong hình, $n/2 = 3$ và cận là $4/(4 - 3) = 4$. Vậy mã này l
 Với $n = 9$ và $d = 5$, định lý cho $5/(5 - 4.5) = 10$. Theo @lem:cbd-change-length, ta có $A_2(9, 5) = A_2(10, 6)$, và bây giờ định lý cho $6/(6 - 5) = 6$. Đây là giá trị đúng. Với $n = 10$ và $d = 5$, định lý không áp dụng được vì $d = n/2$. Mệnh đề tiếp theo xử lý trường hợp này, và nó cho $A_2(10, 5) \le 12$, chính là giá trị đúng, thay cho 18.
 :::
 
-::: proposition prop:cbd-plotkin-2d (Khoảng cách bằng nửa độ dài) {lean="none: rests on lem:cbd-change-length"}
+::: proposition prop:cbd-plotkin-2d (Khoảng cách bằng nửa độ dài) {lean="none: dựa trên lem:cbd-change-length"}
 Với mọi $d \ge 1$, ta có $A_2(2d, d) \le 4d$. Nếu $d$ lẻ thì $A_2(2d, d) \le 2d + 2$.
 :::
 
@@ -56,7 +59,7 @@ Mã đơn hình của Chương 3 có độ dài $n = (q^r - 1)/(q - 1)$ và có 
 
 Khi $d \le \theta n$, định lý không nói gì về toàn bộ mã. Nhưng ta có thể cố định một số tọa độ và áp dụng nó cho một mã ngắn hơn.
 
-::: proposition prop:cbd-plotkin-asymptotic (Cận Plotkin cho các mã dài) {lean="none: rests on lem:cbd-change-length"}
+::: proposition prop:cbd-plotkin-asymptotic (Cận Plotkin cho các mã dài) {lean="none: dựa trên lem:cbd-change-length"}
 Cho $1 \le d \le n$ với $(d - 1)/\theta \le n$, và đặt $m = \lfloor (d - 1)/\theta \rfloor$. Khi đó
 $$ A_q(n, d) \le d \, q^{n - m} . $$ {#eq:cbd-plotkin-short}
 Vậy một mã độ dài $n$ có khoảng cách tương đối $\delta \le \theta$ thì có tốc độ

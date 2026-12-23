@@ -60,6 +60,9 @@ $$ W_1 \subset W_2 \subset \dots \subset W_m \subset k^n , \qquad \dim W_i = r_i
 as a subset of $\mathrm{Gr}(r_1, n) \times \dots \times \mathrm{Gr}(r_m, n)$.
 :::
 
+::: lean def:grsm-flag
+:::
+
 This set is closed, so it is a projective variety. To see it, let $\omega$ be the wedge of a basis of $W_2$. The condition $W_1 \subset W_2$ says that $w \wedge \omega = 0$ for the basis vectors $w$ of $W_1$. On a chart $G_I$ of $\mathrm{Gr}(r_1, n)$ these vectors are the rows of the matrix $X$ of @prop:grsm-charts. So the condition is given by polynomials in the coordinates of the chart and in $\omega$, linear in $\omega$. By @prop:mrat-product this is a closed set over each chart. The charts are an open cover, so the condition is closed. The conditions for the other steps are the same.
 
 ::: example ex:grsm-flags (A point, a line and a plane)

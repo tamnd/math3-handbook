@@ -1,7 +1,7 @@
 ---
 title: Các nhóm của các khối
 source: content/G2-classical-geometry/03-space-isometries/04-isp-solid-groups.md
-source_hash: "6ebbd352"
+source_hash: "b1179f43"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một khối lập phương có thể được đặt lại vào hộp của nó
 
 Cho $P$ là một đa diện lồi. Nhóm đối xứng $\operatorname{Sym}(P)$ của nó là nhóm các phép đẳng cự $g$ với $g(P) = P$, như trong @def:grp-symmetry, và nhóm quay $\operatorname{Rot}(P)$ của nó là nhóm con gồm các phép đẳng cự thuận. Một phép đối xứng biến đỉnh thành đỉnh, vì các đỉnh là những điểm của $P$ không nằm giữa hai điểm khác của $P$. Vậy nó giữ cố định trọng tâm của các đỉnh. Với các mô hình của @thm:isp-five-solids trọng tâm này là $0$, nên mỗi phép đối xứng là một ma trận thuộc $O(3)$ và mỗi phép quay là một ma trận thuộc $SO(3)$.
 
-::: lemma lem:isp-conjugate (Các phép quay liên hợp)
+::: lemma lem:isp-conjugate (Các phép quay liên hợp) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Nếu $g$ thuộc $SO(3)$ thì $g R_{\mathbf{u}, \theta} g^{-1} = R_{g\mathbf{u}, \theta}$.
 :::
 
@@ -24,7 +24,7 @@ Vậy các phép quay liên hợp có cùng góc, và các liên hợp của m�
 
 Một cạnh có hướng của $P$ là một cạnh cùng với một lựa chọn đầu mút thứ nhất. Một đa diện có $E$ cạnh có $2E$ cạnh có hướng, và một phép quay của $P$ biến cạnh có hướng thành cạnh có hướng.
 
-::: proposition prop:isp-order (Cấp của một nhóm quay)
+::: proposition prop:isp-order (Cấp của một nhóm quay) {lean="none: phát biểu dùng các cạnh của một đa diện lồi, mà thư viện này chưa định nghĩa"}
 Cho $P$ là một đa diện lồi có $E$ cạnh và chứa $0$ ở bên trong. Nếu một nhóm $G$ các phép quay của $P$ đưa mỗi cạnh có hướng đến mọi cạnh có hướng khác, thì $G = \operatorname{Rot}(P)$ và $|G| = 2E$.
 :::
 
@@ -34,7 +34,7 @@ Cho $g$ thuộc $\operatorname{Rot}(P)$ giữ cố định cạnh có hướng t
 
 Một nhóm $G$ các phép quay của $P$ đưa mỗi cạnh có hướng đến mọi cạnh có hướng khác khi nó có hai tính chất. Thứ nhất, nó đưa mỗi đỉnh đến mọi đỉnh khác. Thứ hai, với một đỉnh $v$ có $q$ cạnh, nó chứa một phép quay quanh trục đi qua $v$ hoán vị vòng quanh $q$ cạnh tại $v$. Để đưa cạnh có hướng $(v, w)$ đến $(v', w')$, đưa $v$ đến $v'$, rồi quay quanh $v'$ cho đến khi ảnh của $w$ là $w'$.
 
-::: proposition prop:isp-dual-group (Một khối và đối ngẫu của nó)
+::: proposition prop:isp-dual-group (Một khối và đối ngẫu của nó) {lean="none: phát biểu dùng đa diện đều, mà thư viện này chưa định nghĩa"}
 Cho $P$ là một đa diện đều có tâm $0$ và đối ngẫu $P^*$. Một phép quay của $P$ là một phép quay của $P^*$. Nếu một nhóm $G$ các phép quay của $P$ đưa mỗi cạnh có hướng của $P$ đến mọi cạnh có hướng khác, thì $G$ cũng làm như vậy với $P^*$, và $\operatorname{Rot}(P) = \operatorname{Rot}(P^*)$.
 :::
 
@@ -44,7 +44,7 @@ Một phép quay $g$ của $P$ biến mặt thành mặt và giữ nguyên độ
 
 ## Nhóm tứ diện
 
-::: theorem thm:isp-tetrahedral (Các phép quay của khối tứ diện đều)
+::: theorem thm:isp-tetrahedral (Các phép quay của khối tứ diện đều) {lean="none: phát biểu dùng nhóm quay của một đa diện, mà thư viện này chưa định nghĩa"}
 Nhóm quay của khối tứ diện đều có $12$ phần tử, và nó đẳng cấu với $A_4$. Nó là **nhóm tứ diện** $\mathcal{T}$.
 :::
 
@@ -62,7 +62,7 @@ Các trục của nhóm tứ diện. (a) Một trục đi qua một đỉnh và 
 
 ## Nhóm bát diện
 
-::: theorem thm:isp-octahedral (Các phép quay của khối lập phương)
+::: theorem thm:isp-octahedral (Các phép quay của khối lập phương) {lean="none: phát biểu dùng nhóm quay của một đa diện, mà thư viện này chưa định nghĩa"}
 Nhóm quay của khối lập phương có $24$ phần tử, và nó đẳng cấu với $S_4$. Nó cũng là nhóm quay của khối bát diện đều. Nó là **nhóm bát diện** $\mathcal{O}$.
 :::
 
@@ -84,7 +84,7 @@ Bốn đường chéo của khối lập phương, đường chéo đi qua $v_i$
 
 Khối mười hai mặt đều của @thm:isp-five-solids chứa khối lập phương $(\pm 1, \pm 1, \pm 1)$, vì tám điểm này nằm trong số các đỉnh của nó. Mỗi cạnh của khối lập phương này là một đường chéo của một mặt ngũ giác. @fig:isp-icosahedron-cubes cho thấy năm khối lập phương mà ta tìm được theo cách này.
 
-::: theorem thm:isp-icosahedral (Các phép quay của khối hai mươi mặt đều)
+::: theorem thm:isp-icosahedral (Các phép quay của khối hai mươi mặt đều) {lean="none: phát biểu dùng nhóm quay của một đa diện, mà thư viện này chưa định nghĩa"}
 Nhóm quay của khối hai mươi mặt đều có $60$ phần tử, và nó đẳng cấu với $A_5$. Nó cũng là nhóm quay của khối mười hai mặt đều. Nó là **nhóm hai mươi mặt** $\mathcal{I}$.
 :::
 

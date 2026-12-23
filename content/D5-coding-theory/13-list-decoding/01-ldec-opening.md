@@ -10,11 +10,17 @@ where $j$ counts the letters that agree. So a list of all codewords within dista
 Let $C \subseteq A^n$ be a code. Let a decoder map each word $y \in A^n$ to a finite set of codewords, where the empty set is a failure. Its **decoding radius** is the largest $e \le n$ with this property: for all $c \in C$ and all $y$ with $d(y, c) \le e$, the answer for $y$ contains $c$.
 :::
 
+::: lean def:ldec-radius
+:::
+
 Bounded distance decoding with radius $t < n$ has decoding radius $t$. A decoder whose answers have at most one element cannot exceed the unique decoding radius.
 
 ::: definition def:ldec-list-decodable (List decoding)
 **List decoding** of a code $C$ with radius $e$ maps a word $y$ to the list of all codewords in the ball $B(y, e)$. Let $0 \le \rho \le 1$, and let $L \ge 1$ be an integer. A code $C \subseteq A^n$ is a $(\rho, L)$-**list decodable code** if
 $$ |C \cap B(y, \lfloor \rho n \rfloor)| \le L \qquad \text{for every } y \in A^n . $$ {#eq:ldec-list-decodable}
+:::
+
+::: lean def:ldec-list-decodable
 :::
 
 For $L = 1$ this is unique decoding of $\lfloor \rho n \rfloor$ errors. Every code is $(1, |C|)$-list decodable, so the definition is useful only when $L$ is small.

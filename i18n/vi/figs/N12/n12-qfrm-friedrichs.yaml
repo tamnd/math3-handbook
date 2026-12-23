@@ -1,0 +1,6 @@
+# The labels of figs/N12/n12-qfrm-friedrichs.py in Vietnamese.
+'Dirichlet = Friedrichs': 'Dirichlet = Friedrichs'
+'Robin, $h = 10$': 'Robin, $h = 10$'
+'Neumann': 'Neumann'
+'Robin, $h = -2$': 'Robin, $h = -2$'
+'Krein': 'Krein'

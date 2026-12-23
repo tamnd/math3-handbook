@@ -20,6 +20,9 @@ $$ H = \{ \mathbf{x} \in \mathbb{R}^n : \mathbf{a} \cdot \mathbf{x} = b \} $$
 is a **hyperplane** of $\mathbb{R}^n$, with the normal vector $\mathbf{a}$.
 :::
 
+::: lean def:hyperplane
+:::
+
 A hyperplane of $\mathbb{R}^2$ is a line, and a hyperplane of $\mathbb{R}^3$ is a plane. If $\mathbf{p}$ is a point of $H$, then $\mathbf{a} \cdot \mathbf{p} = b$, and the equation of $H$ becomes
 $$ \mathbf{a} \cdot (\mathbf{x} - \mathbf{p}) = 0 . $$ {#eq:rn-hyperplane-point}
 So $H$ is the set of the points $\mathbf{x}$ for which the vector $\mathbf{x} - \mathbf{p}$ is orthogonal to $\mathbf{a}$, as in @fig:rn-hyperplane-normal. These vectors form the null space of the $1 \times n$ matrix $\mathbf{a}^{\mathsf T}$, a subspace of dimension $n - 1$ by the rank-nullity theorem of A1 (@thm:rank-nullity-maps). A1 calls such a subspace a hyperplane too (@exr:hyperplanes); in this volume a hyperplane need not pass through the origin. It does when $b = 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý min-max"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/03-cst-min-max.md
-source_hash: "c0bcb0c4"
+source_hash: "0137e06d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $T \in B(H)$ là compact và tự liên hợp, và giả sử $T$ có một 
 Cho $x \ne 0$. Theo @eq:cst-expansion, $\langle x, T x \rangle = \sum_n \mu_n |\langle e_n, x \rangle|^2$. Bỏ đi các số hạng với $\mu_n < 0$, và chặn mỗi $\mu_n > 0$ bởi $\mu_1^+$. Khi đó bất đẳng thức Bessel cho $\langle x, T x \rangle \le \mu_1^+ \sum_n |\langle e_n, x \rangle|^2 \le \mu_1^+ \lVert x \rVert^2$. Với $T x = \mu_1^+ x$, thương bằng $\mu_1^+$.
 :::
 
+::: lean prop:cst-rayleigh-bound
+:::
+
 Vậy mỗi vectơ thử cho một cận dưới của $\mu_1^+$. Với $K$, lấy $f(x) = x (1 - x)$. Khi đó $K f$ là nghiệm của $-u'' = x - x^2$ với $u(0) = u(1) = 0$, nên
 $$ K f(x) = \frac{x - 2 x^3 + x^4}{12} , \qquad \langle f, f \rangle = \frac{1}{30} , \qquad \langle f, K f \rangle = \frac{17}{5040} . $$
 Do đó $R_K(f) = 17/168 = 0.1011905$, trong khi $\mu_1 = 1/\pi^2 = 0.1013212$. Cận này thấp hơn $0.13$ phần trăm, vì $f$ nằm gần vectơ riêng $e_1 = \sqrt2 \sin(\pi x)$. @fig:cst-rayleigh so sánh hai hàm này.
@@ -38,6 +41,9 @@ Trị riêng thứ hai là giá trị lớn nhất của $R_T$ trên các vectơ
 Cho $T \in B(H)$ là compact và tự liên hợp, cho $n \ge 1$, và giả sử $T$ có ít nhất $n$ trị riêng dương, tính cả bội. Khi đó
 $$ \mu_n^+ = \max_{\dim E = n} \; \min_{x \in E, \, x \ne 0} R_T(x) , $$ {#eq:cst-min-max}
 trong đó $E$ chạy trên các không gian con của $H$ có số chiều $n$. Giá trị lớn nhất đạt được tại bao tuyến tính của $e_1^+, \dots, e_n^+$.
+:::
+
+::: lean thm:cst-min-max
 :::
 
 @exr:cst-min-max-proof cho chứng minh, theo hướng của @thm:man-courant-fischer, với @eq:cst-expansion thay cho cơ sở vectơ riêng của $\mathbb{C}^n$. Định lý này được gọi là **nguyên lý min-max cho toán tử compact**. Áp dụng cho $-T$, nó cho các trị riêng âm theo cùng cách đó.

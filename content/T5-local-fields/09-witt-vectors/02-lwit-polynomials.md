@@ -24,7 +24,7 @@ In the sum the binomial coefficients are divisible by $p \in J$, and $z^i \in J^
 
 Which sequences $u_0, u_1, \ldots$ are values of the polynomials $w_0, w_1, \ldots$ at one sequence $x_0, x_1, \ldots$? If we may divide by $p$, each sequence is. The next lemma answers the question in a ring where we may not divide. It is due to Dwork.
 
-::: lemma lem:lwit-dwork (Which sequences are values)
+::: lemma lem:lwit-dwork (Which sequences are values) {lean="none: Mathlib has no Dwork lemma for ghost components"}
 Let $R$ be a ring in which $p$ is not a zero divisor. Let $\varphi: R \to R$ be a ring homomorphism with $\varphi(x) \equiv x^p \pmod{pR}$ for all $x \in R$. A sequence $u_0, u_1, \ldots$ in $R$ has the form $u_n = w_n(x_0, \dots, x_n)$ with $x_i \in R$ if and only if
 $$ u_n \equiv \varphi(u_{n - 1}) \pmod{p^nR} \qquad \text{for all } n \geq 1 . $$ {#eq:lwit-dwork}
 The sequence $x_0, x_1, \ldots$ is then unique.

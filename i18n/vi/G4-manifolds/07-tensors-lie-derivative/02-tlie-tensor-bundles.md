@@ -1,7 +1,7 @@
 ---
 title: Các phân thớ tensor
 source: content/G4-manifolds/07-tensors-lie-derivative/02-tlie-tensor-bundles.md
-source_hash: "78323eb8"
+source_hash: "baeaa613"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Với $k = 2$, công thức này có dạng $\tilde{A} = J^{\mathsf T} A J$, tro
 Theo @prop:tgt-change-of-coordinates với vai trò của hai bản đồ đổi cho nhau, $\partial/\partial \tilde{x}^j|_p = \sum_i (\partial x^i/\partial \tilde{x}^j)(p) \, \partial/\partial x^i|_p$. Vậy ma trận $P$ của @eq:tlie-tensor-change có các phần tử $P^i_j = \partial x^i/\partial \tilde{x}^j(p)$, chính là $J$.
 :::
 
-Với $k = 1$, đây là quy tắc @eq:tgt-covector-change cho các đối vectơ, đọc theo chiều ngược lại. Các phần tử của $J$ là các hàm trơn theo $p$, và $J$ khả nghịch, với nghịch đảo $(\partial \tilde{x}^j/\partial x^i)$. Vậy phép đổi thành phần là một họ trơn các ánh xạ tuyến tính khả nghịch của $\mathbb{R}^{n^k}$: nó là lũy thừa tensor $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ của hàm chuyển của $T^*M$. Các ánh xạ này thỏa điều kiện đối chu trình, nên theo @thm:vbd-cocycle và @sec:vbd-constructions, $T^kT^*M$ là một phân thớ vectơ hạng $n^k$, tức lũy thừa tensor $T^*M \otimes \dots \otimes T^*M$. Các tensor đối xứng tạo thành một phân thớ con hạng $n(n + 1)/2$, vì phép đổi thành phần giữ nguyên tính đối xứng.
+Với $k = 1$, đây là quy tắc @eq:tgt-covector-change cho các đối vectơ, đọc theo chiều ngược lại. Các phần tử của $J$ là các hàm trơn theo $p$, và $J$ khả nghịch, với nghịch đảo $(\partial \tilde{x}^j/\partial x^i)$. Vậy phép đổi thành phần là một họ trơn các ánh xạ tuyến tính khả nghịch của $\mathbb{R}^{n^k}$: nó là lũy thừa tensor $(J^{\mathsf T}) \otimes \dots \otimes (J^{\mathsf T})$ của hàm chuyển của $T^*M$. Các ánh xạ này thỏa điều kiện đối chu trình, nên theo @thm:vbd-cocycle và @sec:vbd-constructions, $T^kT^*M$ là một phân thớ vectơ hạng $n^k$, tức lũy thừa tensor $T^*M \otimes \dots \otimes T^*M$. Các tensor đối xứng tạo thành một phân thớ con, vì phép đổi thành phần giữ nguyên tính đối xứng. Hạng của nó là $\binom{n + k - 1}{k}$, tức là $n(n + 1)/2$ khi $k = 2$.
 
 ::: definition def:tlie-tensor-field (Trường tensor)
 Một **trường tensor** hiệp biến cấp $k$ trên $M$ là một lát cắt $A$ của $T^kT^*M$: nó gán cho mỗi điểm $p$ một $k$-tensor $A_p$ trên $T_pM$. Nó trơn khi nó trơn như một ánh xạ $M \to T^kT^*M$, và đối xứng khi mỗi $A_p$ đối xứng.

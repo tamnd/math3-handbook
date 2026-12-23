@@ -1,14 +1,14 @@
 ---
 title: "Chỉ số của nhóm các lũy thừa"
 source: content/T5-local-fields/04-complete-dvrs/08-lcdv-powers.md
-source_hash: "d9fc2709"
+source_hash: "3695d637"
 translator: agent
 reviewed_by: ""
 ---
 
 T2 đã chứng tỏ rằng $\mathbb{Q}_p^\times$ modulo các bình phương có $4$ phần tử với $p$ lẻ và $8$ phần tử với $p = 2$ (@prop:padl-squares). Khi đã biết cấu trúc của $K^\times$, ta có thể đếm các lớp modulo các lũy thừa bậc $m$ với mọi $m$. Gọi $\mu_m(K)$ là nhóm gồm mọi $x \in K$ với $x^m = 1$. Ta dùng [[normalized-absolute-value|giá trị tuyệt đối chuẩn hóa]] $\lvert x \rvert_K = q^{-v_K(x)}$.
 
-::: theorem thm:lcdv-power-index (Chỉ số của nhóm các lũy thừa bậc $m$)
+::: theorem thm:lcdv-power-index (Chỉ số của nhóm các lũy thừa bậc $m$) {lean="none: chứng minh cần cấu trúc của nhóm đơn vị của một trường địa phương, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương, và cho $m \geq 1$ là một số nguyên không chia hết cho đặc số của $K$. Khi đó
 $$ [K^\times : K^{\times m}] = \frac{m \cdot \lvert \mu_m(K) \rvert}{\lvert m \rvert_K} , \qquad [U_K : U_K^m] = \frac{\lvert \mu_m(K) \rvert}{\lvert m \rvert_K} . $$ {#eq:lcdv-power-index}
 Ở đây $U_K^m$ là nhóm các lũy thừa bậc $m$ của các phần tử khả nghịch. Nếu $K$ có đặc số $p$ và $p$ là ước của $m$ thì chỉ số của $K^{\times m}$ là vô hạn.
@@ -30,7 +30,7 @@ Nhóm $K^\times[m]$ là $\mu_m(K)$, và nó nằm trong $U_K$. Từ đó ta đư
 **Đặc số $p$, với $p \mid m$.** Khi đó $K^{\times m} \subseteq K^{\times p}$. Trường $K$ đẳng cấu với $\mathbb{F}_q((t))$ theo @thm:lcdv-equal-characteristic, nên ta áp dụng được @thm:lcdv-units-p. Thương của $U_K^{(1)}$ theo các lũy thừa bậc $p$ là tích của vô hạn bản sao của $\mathbb{Z}_p/p\mathbb{Z}_p$. Vậy nhóm các lũy thừa bậc $p$ có chỉ số vô hạn trong $U_K^{(1)}$. Theo @eq:lcdv-three-parts, nhóm $K^\times/K^{\times p}$ cũng vô hạn.
 :::
 
-::: corollary cor:lcdv-square-classes (Các lớp bình phương)
+::: corollary cor:lcdv-square-classes (Các lớp bình phương) {lean="none: chứng minh cần chỉ số của các lũy thừa bậc m, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử.
 
 1. Nếu $q$ lẻ thì $K^\times/K^{\times 2}$ có $4$ phần tử. Chúng là các lớp của $1, \varepsilon, \pi, \varepsilon\pi$, trong đó $\varepsilon$ là một phần tử khả nghịch mà lớp trong $k$ không phải là một bình phương.
@@ -58,7 +58,7 @@ $$ 1, 2, 4, \quad 3, 6, 12, \quad 9, 18, 36 . $$
 Với $K = \mathbb{Q}_3(\sqrt{-3})$, nhóm $\mu_3(K)$ có ba phần tử và $\lvert 3 \rvert_K = \frac19$, nên chỉ số là $3 \cdot 3 \cdot 9 = 81$.
 :::
 
-::: corollary cor:lcdv-power-open (Khi nào nhóm các lũy thừa bậc $m$ là mở)
+::: corollary cor:lcdv-power-open (Khi nào nhóm các lũy thừa bậc $m$ là mở) {lean="none: chứng minh cần chỉ số của các lũy thừa bậc m, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương và $m \geq 1$. Khi đó $K^{\times m}$ là mở trong $K^\times$ khi và chỉ khi đặc số của $K$ không là ước của $m$. Trong trường hợp này nó có chỉ số hữu hạn.
 :::
 

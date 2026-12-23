@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc và đại số phân bậc"
 source: content/A9-lie-algebras/10-enveloping-pbw/03-pbw-filtrations.md
-source_hash: "a60d8297"
+source_hash: "945a0a99"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 
 ::: definition def:pbw-filtered (Đại số lọc)
 Một **đại số lọc** là một đại số $A$ với các không gian con $A_0 \subseteq A_1 \subseteq A_2 \subseteq \cdots$ sao cho $1 \in A_0$, $\bigcup_p A_p = A$ và $A_pA_q \subseteq A_{p+q}$ với mọi $p, q \ge 0$. Ta đặt $A_{-1} = 0$.
+:::
+
+::: lean def:pbw-filtered
 :::
 
 Các đa thức $n$ biến được lọc theo bậc. Đại số Weyl $A_1(k)$ (@def:lmod-weyl-algebra) được lọc theo cấp của một toán tử vi phân, tức là lũy thừa lớn nhất của $\partial$ trong nó. Với $U(L)$ ta lấy

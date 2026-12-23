@@ -40,7 +40,7 @@ In a space with functions $X$ over $k$, a germ $h_x$ has the value $h(x) \in k$,
 
 In G7 a morphism is a map with a property: the composites $h \circ \varphi$ are regular. For ringed spaces the homomorphism $f^\flat$ is an additional datum. The two notions agree if $f^\flat$ is linear over $k$.
 
-::: proposition prop:lrs-functions (Spaces with functions are ringed spaces)
+::: proposition prop:lrs-functions (Spaces with functions are ringed spaces) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be an algebraically closed field, and let $X$ and $Y$ be spaces with functions over $k$ in the sense of G7.
 
 1. $X$ with its regular functions is a ringed space. A section of $\mathcal{O}_X$ over $U$ is a function $U \to k$, and it is determined by its values.

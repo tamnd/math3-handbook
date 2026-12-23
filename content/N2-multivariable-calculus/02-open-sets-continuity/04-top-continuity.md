@@ -8,8 +8,14 @@ Let $D \subseteq \mathbb{R}^n$ and $\mathbf{f} \colon D \to \mathbb{R}^m$. The d
 Let $\mathbf{a}$ be an accumulation point of $D$. The function $\mathbf{f}$ has the limit $\mathbf{L} \in \mathbb{R}^m$ at $\mathbf{a}$, and we write $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{L}$, if for each $\varepsilon > 0$ there is a $\delta > 0$ such that $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{L} \rVert < \varepsilon$ for all $\mathbf{x} \in D$ with $0 < \lVert \mathbf{x} - \mathbf{a} \rVert < \delta$.
 :::
 
+::: lean def:top-function-limit
+:::
+
 ::: definition def:continuous-rn (Continuity in $\mathbb{R}^n$)
 The function $\mathbf{f}$ is continuous at $\mathbf{a} \in D$ if for each $\varepsilon > 0$ there is a $\delta > 0$ such that $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{a}) \rVert < \varepsilon$ for all $\mathbf{x} \in D$ with $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$. It is continuous on $D$ if it is continuous at each point of $D$.
+:::
+
+::: lean def:continuous-rn
 :::
 
 At an accumulation point $\mathbf{a}$ of $D$ that lies in $D$, continuity means $\lim_{\mathbf{x} \to \mathbf{a}} \mathbf{f}(\mathbf{x}) = \mathbf{f}(\mathbf{a})$. In terms of balls, $\mathbf{f}$ maps the points of $D$ in $B(\mathbf{a}, \delta)$ into $B(\mathbf{f}(\mathbf{a}), \varepsilon)$. @fig:top-surface-continuous shows this for a function of two variables, whose graph is a surface.
@@ -36,6 +42,9 @@ The function $\mathbf{f} \colon D \to \mathbb{R}^m$ is continuous at $\mathbf{a}
 
 ::: proof
 Parts 1 to 3 follow from the sequential criterion with @prop:coordinatewise-convergence and the algebra of limits of N1 (@thm:limit-algebra). Linear maps are continuous by @prop:linear-maps-continuous, and $\mathbf{x} \mapsto x_i$ is the linear map $\mathbf{x} \mapsto \mathbf{e}_i \cdot \mathbf{x}$. For the norm, $\big| \lVert \mathbf{x} \rVert - \lVert \mathbf{a} \rVert \big| \le \lVert \mathbf{x} - \mathbf{a} \rVert$, so $\delta = \varepsilon$ works.
+:::
+
+::: lean prop:top-continuity-rules
 :::
 
 So each polynomial in $x_1, \dots, x_n$ is continuous on $\mathbb{R}^n$, and each quotient of polynomials is continuous where its denominator is not 0. With the elementary functions of N1, such as $\exp$ and $\sin$ (@def:exp, @def:sin), compositions such as $f(x, y) = \exp(-x^2 - y^2) \sin(xy)$ are continuous on $\mathbb{R}^2$.
@@ -66,6 +75,9 @@ Let $\mathbf{f} \colon \mathbb{R}^n \to \mathbb{R}^m$ be continuous. If $U \subs
 
 ::: proof
 Let $\mathbf{a} \in \mathbf{f}^{-1}(U)$. Since $U$ is open, there is an $\varepsilon > 0$ with $B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$. Continuity gives a $\delta > 0$ such that $\lVert \mathbf{x} - \mathbf{a} \rVert < \delta$ implies $\mathbf{f}(\mathbf{x}) \in B(\mathbf{f}(\mathbf{a}), \varepsilon) \subseteq U$. So $B(\mathbf{a}, \delta) \subseteq \mathbf{f}^{-1}(U)$. For closed sets, the complement of $\mathbf{f}^{-1}(F)$ is $\mathbf{f}^{-1}$ of the complement of $F$, which is open.
+:::
+
+::: lean prop:top-preimages
 :::
 
 For a continuous $g \colon \mathbb{R}^n \to \mathbb{R}$ and a number $c$, the set $\{g < c\}$ is open and the sets $\{g \le c\}$ and $\{g = c\}$ are closed, since $(-\infty, c)$ is open and $(-\infty, c]$ and $\{c\}$ are closed in $\mathbb{R}$. With @prop:top-unions-intersections, the set $\{(x, y) : x^2 + y^2 < 4, \ y > x^2\}$ is open, as an intersection of two such sets. The set $\{g = c\}$ is a [level set]{.idx} of $g$. For $n = 2$ it is a level curve, as on a map of heights. @fig:top-level-sets shows level curves of $x^2 - y^2$. Chapter 5 shows that the gradient of $g$ is orthogonal to its level sets.

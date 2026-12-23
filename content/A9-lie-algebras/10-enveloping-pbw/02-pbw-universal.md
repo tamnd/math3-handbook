@@ -10,6 +10,9 @@ $$ U(L) = T(L)/J . $$
 The map $\iota \colon L \to U(L)$ sends $x$ to the class of $x$.
 :::
 
+::: lean def:pbw-enveloping
+:::
+
 The map $\iota$ is linear, and by the choice of $J$
 $$ \iota([x, y]) = \iota(x)\iota(y) - \iota(y)\iota(x) . $$ {#eq:pbw-iota}
 So $\iota$ is a homomorphism from $L$ to the Lie algebra $U(L)$ with the commutator as bracket. The elements $\iota(x)$ generate $U(L)$ as an algebra, since $L$ generates $T(L)$. We do not know yet that $\iota$ is injective.
@@ -20,6 +23,9 @@ Let $A$ be an algebra, and let $f \colon L \to A$ be a linear map with $f([x, y]
 
 ::: proof
 By @thm:talg-universal there is a homomorphism of algebras $\tilde f \colon T(L) \to A$ that agrees with $f$ on $L$. It sends $x \otimes y - y \otimes x - [x, y]$ to $f(x)f(y) - f(y)f(x) - f([x, y]) = 0$. The kernel of $\tilde f$ is a two-sided ideal, so it contains $J$. So $\tilde f$ gives a homomorphism $F \colon U(L) \to A$ with $F(\iota(x)) = f(x)$. It is the only one, because the elements $\iota(x)$ generate $U(L)$.
+:::
+
+::: lean thm:pbw-universal
 :::
 
 @fig:pbw-universal shows the triangle of the theorem. As for every universal property, the pair $(U(L), \iota)$ is determined up to one isomorphism.
@@ -46,6 +52,9 @@ Let $V$ be a vector space.
 ::: proof
 1. A left $U(L)$-module structure on the vector space $V$ (@def:lmod-left-module) is a homomorphism of algebras $U(L) \to \operatorname{End}(V)$. An $L$-module structure is a linear map $\rho \colon L \to \operatorname{End}(V)$ with the rule @eq:pbw-rule. By @thm:pbw-universal with $A = \operatorname{End}(V)$, composition with $\iota$ is a bijection from the first to the second.
 2. The elements $\iota(x)$ generate $U(L)$. So a subspace $W$ with $xW \subseteq W$ for all $x \in L$ satisfies $uW \subseteq W$ for all $u \in U(L)$. In the same way, a linear map $T$ with $T(xv) = xT(v)$ for all $x \in L$ satisfies $T(uv) = uT(v)$ for all $u \in U(L)$. The converses follow with $u = \iota(x)$.
+:::
+
+::: lean prop:pbw-modules
 :::
 
 So the theory of modules over $L$ is a part of the theory of modules over rings. In particular $U(L)$ itself is a module of $L$, on which $x$ acts by left multiplication by $\iota(x)$. For $v$ in a module $V$, the map $u \mapsto uv$ is a homomorphism $U(L) \to V$. If $V$ is irreducible and $v \neq 0$, it is onto. So every irreducible module of $L$ is a quotient $U(L)/I$ by a left ideal $I$. Chapter 11 starts from this remark.

@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: đường cong giống một"
 source: content/T5-local-fields/12-hasse-minkowski/10-lhmk-link-t4.md
-source_hash: "5c51509b"
+source_hash: "dcbed37d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mô hình xạ ảnh trơn của nó là một [[genus-one-curve|đường cong 
 
 T4 gặp những đường cong như vậy khi tính các điểm hữu tỉ của một đường cong elliptic. Có một cách trực tiếp để thấy đường cong elliptic ứng với $C$.
 
-::: proposition prop:lhmk-covering (Một ánh xạ đến một đường cong elliptic)
+::: proposition prop:lhmk-covering (Một ánh xạ đến một đường cong elliptic) {lean="none: Mathlib có đường cong elliptic, nhưng không có ánh xạ từ đường cong này đến đường cong elliptic"}
 Gọi $E$ là đường cong elliptic $Y^2 = X^3 - 68X$. Các công thức $X = 2x^2$, $Y = 4xy$ xác định một ánh xạ từ $C$ đến $E$. Cho $K$ là một trường đặc số $0$, và cho $(X, Y) \in E(K)$ với $X \neq 0$. Điểm này là ảnh của một điểm của $C(K)$ khi và chỉ khi $X$ là hai lần một bình phương trong $K$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: "68ef4d56"
+source_hash: "fb5fbbb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ biến $[x : y : 1]$ thành $[x : y : x + 1]$. Trong bản đồ $z \ne 0$, đâ
 
 Các ánh xạ afin của Chương 5 (@def:afg-affine-map) là các phép biến đổi xạ ảnh giữ nguyên đường thẳng ở vô cực.
 
-::: proposition prop:pmap-affine-maps (Ánh xạ afin như ánh xạ xạ ảnh)
+::: proposition prop:pmap-affine-maps (Ánh xạ afin như ánh xạ xạ ảnh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một phép biến đổi xạ ảnh $f_A$ của $\mathbf{P}^2(F)$ biến đường thẳng $z = 0$ thành chính nó khi và chỉ khi $A$ là một bội khác không của một ma trận
 $$\begin{pmatrix} M & t \\ 0 & 1 \end{pmatrix}$$
 với $M \in \mathrm{GL}_2(F)$ và $t \in F^2$. Trong bản đồ $z \ne 0$, ánh xạ này là ánh xạ afin $x \mapsto Mx + t$.
@@ -38,7 +38,7 @@ với $M \in \mathrm{GL}_2(F)$ và $t \in F^2$. Trong bản đồ $z \ne 0$, án
 
 Các ma trận khác nhau có thể cho cùng một ánh xạ. Ma trận $\lambda I$ với $\lambda \ne 0$ biến $v$ thành $\lambda v$, nên $f_{\lambda I}$ là ánh xạ đồng nhất.
 
-::: proposition prop:pmap-pgl-kernel (Các ma trận cho cùng một ánh xạ)
+::: proposition prop:pmap-pgl-kernel (Các ma trận cho cùng một ánh xạ) {lean="none: thư viện này có tâm của nhóm tuyến tính tổng quát, nhưng không có phát biểu này"}
 Cho $\dim V \ge 2$. Khi đó $f_A = f_B$ khi và chỉ khi $B = \lambda A$ với một $\lambda \ne 0$ nào đó trong $F$.
 :::
 

@@ -18,6 +18,9 @@ So $B$ is the symmetric bilinear form that belongs to $Q$. If the characteristic
 3. For a point $a$ and a plane $h$ of $\mathbb{P}^3$ let $\Pi_a$ be the set of the lines through $a$ and $\Pi_h$ the set of the lines in $h$. These sets are planes in $\mathbb{P}^5$ that lie in $V(Q)$, and every plane that lies in $V(Q)$ is one of them.
 :::
 
+::: lean prop:grsm-klein
+:::
+
 The hypersurface $V(Q)$ is the **Klein quadric**. The proof of part 3 also shows which lines of $\mathbb{P}^5$ lie in it. For a point $a$ in a plane $h$ the *pencil* $(a, h)$ is the set $\Pi_a \cap \Pi_h$ of the lines through $a$ in $h$. @fig:grsm-klein shows a pencil and @fig:grsm-planes the two kinds of planes.
 
 ::: figure fig:grsm-klein {fig=g7-grsm-klein width=0.92}

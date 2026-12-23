@@ -33,6 +33,9 @@ Let $X$ be a Riemann surface.
 A **hyperbolic Riemann surface** is a Riemann surface whose simply connected covering space is biholomorphic to $\mathbb{D}$.
 :::
 
+::: lean def:unfm-hyperbolic-surface
+:::
+
 ## The list
 
 ::: proposition prop:unfm-list (The list of Riemann surfaces) {lean="none: the proof uses that each Riemann surface is a quotient of its universal cover, which rests on the uniformization theorem that Mathlib does not have"}

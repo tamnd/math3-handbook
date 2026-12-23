@@ -8,7 +8,7 @@ This section is for readers who know manifolds from G4. No later chapter depends
 
 All schemes in this section are of finite type over $\mathbb{C}$. For $X = V(h_1, \dots, h_m) \subseteq \mathbb{A}^N_{\mathbb{C}}$ the set $X(\mathbb{C})$ of the closed points is a subset of $\mathbb{C}^N$ and has the usual topology. A morphism between two such schemes is given by polynomials, so it is continuous on the complex points. Hence the topology does not depend on the embedding, and we can glue it for all $X$. If $X$ is smooth over $\mathbb{C}$, then $X(\mathbb{C})$ is a complex manifold. For affine varieties this is Section 5.8 of G7 (@sec:tspc-link-g4). Here is the relative statement.
 
-::: proposition prop:smo-submersion (Submersions)
+::: proposition prop:smo-submersion (Submersions) {lean="none: the statement compares with the submersions of G4, a link that is left to a later pass"}
 Let $f : X \to S$ be a morphism of smooth schemes over $\mathbb{C}$ and $x \in X(\mathbb{C})$. Then $f$ is smooth at $x$ exactly when the holomorphic map $X(\mathbb{C}) \to S(\mathbb{C})$ is a submersion at $x$. In this case it is, near $x$ and in suitable local coordinates, a projection $\mathbb{C}^{e + d} \to \mathbb{C}^e$, where $d$ is the relative dimension. If $f$ is étale at $x$, it is a biholomorphic map from a neighbourhood of $x$ onto an open set.
 :::
 

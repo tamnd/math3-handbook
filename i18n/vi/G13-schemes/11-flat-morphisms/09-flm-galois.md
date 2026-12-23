@@ -1,7 +1,7 @@
 ---
 title: "Phép hạ xuống Galois"
 source: content/G13-schemes/11-flat-morphisms/09-flm-galois.md
-source_hash: "4f079c74"
+source_hash: "b2b80115"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Chẳng hạn, $G$ tác động lên $L \otimes_K W$ với một $K$-không gian
 
 Từ điển là như sau. Ánh xạ $L \otimes_K L \to \prod_{s \in G} L$, $a \otimes b \mapsto (s(a)b)_s$, là một đẳng cấu theo @thm:ftgt-dedekind. Vậy một ánh xạ $L \otimes_K L$-tuyến tính $\varphi : V \otimes_K L \to L \otimes_K V$ là một họ các ánh xạ cộng tính $\varphi_s : V \to V$ với $\varphi_s(cv) = s(c)\varphi_s(v)$, và điều kiện đối chu trình trở thành $\varphi_{st} = \varphi_s\varphi_t$. Đây là một tác động nửa tuyến tính. Ta đưa ra một chứng minh trực tiếp.
 
-::: theorem thm:flm-galois (Phép hạ xuống Galois cho các không gian vectơ)
+::: theorem thm:flm-galois (Phép hạ xuống Galois cho các không gian vectơ) {lean="none: Mathlib không có phép giáng Galois cho các không gian vectơ"}
 Cho $V$ là một $L$-không gian vectơ với số chiều bất kỳ cùng với một tác động nửa tuyến tính của $G$. Khi đó
 $$ \lambda : L \otimes_K V^G \to V, \qquad c \otimes v \mapsto cv $$ {#eq:flm-galois}
 là một đẳng cấu của các $L$-không gian vectơ, và nó tương thích với các tác động của $G$. Nói riêng, $\dim_K V^G = \dim_L V$.
@@ -46,7 +46,7 @@ Với $\sigma(z, w) = (\bar{w}, \bar{z})$, các vectơ cố định là $(z, \ba
 
 Một **dạng của một lược đồ** $X$ trên $K$, đối với mở rộng $L/K$, là một lược đồ $Y$ trên $K$ sao cho $Y_L$ và $X_L$ đẳng cấu trên $L$. Hai lược đồ khác nhau trên $K$ có thể trở thành như nhau trên $L$, và nhóm $G$ thấy được sự khác nhau. Nó tác động lên $Y_L = Y \times_{\operatorname{Spec} K} \operatorname{Spec} L$ qua nhân tử thứ hai. Với $s \in G$, cho $\rho_s$ là tự đẳng cấu của $Y_L$ đến từ $s^{-1} : L \to L$. Khi đó $\rho_{st} = \rho_s\rho_t$.
 
-::: proposition prop:flm-galois-morphisms (Các cấu xạ hạ xuống được)
+::: proposition prop:flm-galois-morphisms (Các cấu xạ hạ xuống được) {lean="none: chứng minh cần phép giáng Galois cho các không gian vectơ, mà Mathlib không có"}
 Cho $X$ và $Y$ là các lược đồ trên $K$. Phép đổi cơ sở $f \mapsto f_L$ là một song ánh từ tập các cấu xạ $X \to Y$ trên $K$ đến tập các cấu xạ $g : X_L \to Y_L$ trên $L$ với $g\rho_s = \rho_sg$ với mọi $s \in G$.
 :::
 

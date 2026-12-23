@@ -1,7 +1,7 @@
 ---
 title: Hệ khung Frenet và độ xoắn
 source: content/N2-multivariable-calculus/03-curves/05-cur-frenet.md
-source_hash: "1f26048d"
+source_hash: "cc29a2a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ \mathbf{T} = \boldsymbol{\beta}' , \qquad \mathbf{N} = \frac{\mathbf{T}'}{\ka
 tất cả lấy tại $s$. Vectơ $\mathbf{N}$ là [pháp tuyến chính]{.idx} và $\mathbf{B}$ là [trùng pháp tuyến]{.idx}.
 :::
 
+::: lean def:frenet-frame
+:::
+
 Các vectơ $\mathbf{T}$ và $\mathbf{N}$ là vectơ đơn vị và trực giao. Theo @prop:cross-orthogonal, $\mathbf{B}$ trực giao với cả hai, và $\lVert \mathbf{B} \rVert^2 = \lVert \mathbf{T} \rVert^2 \lVert \mathbf{N} \rVert^2 - (\mathbf{T} \cdot \mathbf{N})^2 = 1$. Vậy hệ khung Frenet là một cơ sở trực chuẩn của $\mathbb{R}^3$ tại mỗi điểm, cùng hướng với cơ sở chính tắc. Các vectơ $\mathbf{T}$ và $\mathbf{N}$ sinh ra [mặt phẳng mật tiếp]{.idx}, mặt phẳng chứa đường tròn mật tiếp. Với một đường cong chính quy có tham số bất kỳ, hệ khung Frenet tại $t$ là hệ khung của tham số hóa lại theo độ dài cung của nó tại $s(t)$.
 
 Hệ khung cần $\kappa > 0$. Trên một mảnh của một đường thẳng, $\mathbf{T}' = \mathbf{0}$ và không có hướng nào là hướng pháp tuyến.
@@ -31,6 +34,9 @@ Vậy $\mathbf{B}'$ trực giao với $\mathbf{T}$. Nó cũng trực giao với 
 ::: definition def:torsion (Độ xoắn)
 **Độ xoắn** của $\boldsymbol{\beta}$ tại $s$ là số $\tau(s)$ sao cho
 $$ \mathbf{B}'(s) = -\tau(s) \, \mathbf{N}(s) . $$
+:::
+
+::: lean def:torsion
 :::
 
 Dấu trừ làm cho độ xoắn của một đường đinh ốc quay như một con vít thông thường là dương, như @ex:cur-helix-frenet cho thấy. Khác với độ cong, độ xoắn có dấu. Một đường cong và ảnh đối xứng gương của nó có độ xoắn trái dấu.

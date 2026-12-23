@@ -9,6 +9,9 @@ Let $\mathbf{f} = (f_1, \dots, f_m) \colon U \to \mathbb{R}^m$ have all its part
 $$ J_{\mathbf{f}}(\mathbf{a}) = \begin{pmatrix} \partial_1 f_1(\mathbf{a}) & \cdots & \partial_n f_1(\mathbf{a}) \\ \vdots & & \vdots \\ \partial_1 f_m(\mathbf{a}) & \cdots & \partial_n f_m(\mathbf{a}) \end{pmatrix} . $$ {#eq:tot-jacobian}
 :::
 
+::: lean def:jacobian-matrix
+:::
+
 The entry in row $i$ and column $j$ is $\partial_j f_i(\mathbf{a})$. Row $i$ holds the partial derivatives of the coordinate $f_i$, and column $j$ is the vector $\partial_j \mathbf{f}(\mathbf{a})$. For $m = n$ the determinant of $J_{\mathbf{f}}(\mathbf{a})$ is the Jacobian determinant, which measures how $\mathbf{f}$ changes areas and volumes near $\mathbf{a}$. Chapter 11 uses it to change variables in integrals.
 
 ::: theorem thm:jacobian-represents-derivative (The Jacobian matrix represents the derivative)

@@ -12,6 +12,9 @@ Let $d \geq 1$. The symmetric group $S_d$ acts on $X^d$ by permutations of the c
 The **symmetric power of a surface** $X$ of order $d$ is the space $\operatorname{Sym}^d X = X^d / S_d$ with the quotient topology. Its points are the effective divisors of degree $d$ on $X$.
 :::
 
+::: lean def:ajac-symmetric-power
+:::
+
 At a point with two equal entries the coordinates of $X^d$ do not give charts. For $X = \mathbb{C}$ and $d = 2$ the unordered pair $\{z_1, z_2\}$ is known when $z_1 + z_2$ and $z_1 z_2$ are known. This idea works in general.
 
 Let $D = m_1 p_1 + \dots + m_r p_r$ with different points $p_i$ and $m_i \geq 1$. Choose disjoint chart discs $U_i$ around $p_i$ with charts $z_i$. Let $\mathcal{U}$ be the set of the divisors in $\operatorname{Sym}^d X$ with exactly $m_i$ points in $U_i$ for each $i$. If $x_1, \dots, x_{m_i}$ are the points of such a divisor $E$ in $U_i$, put

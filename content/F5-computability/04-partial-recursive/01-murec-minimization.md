@@ -2,7 +2,7 @@
 title: "Unbounded search"
 ---
 
-Bounded minimization of Chapter 3 searches for the least $y \le z$ with a property, and reports $z + 1$ when there is none. It always stops. Many searches in mathematics come with no bound known in advance: the least $y$ with $y^2 > x$ has the bound $x$, but the least counterexample to a conjecture has none. Drop the bound, and the search may run for ever.
+Bounded minimization of Chapter 3 searches for the least $y \le z$ with a property, and reports $z + 1$ when there is none. It always stops. Many searches in mathematics come with no bound known in advance: the least $y$ with $y^2 > x$ has the bound $x + 1$, but the least counterexample to a conjecture has none. Drop the bound, and the search may run for ever.
 
 ::: definition def:murec-minimization (Minimization)
 Let $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ be a partial function. The **minimization** of $f$ is the partial function $\mathbb{N}^k \rightharpoonup \mathbb{N}$

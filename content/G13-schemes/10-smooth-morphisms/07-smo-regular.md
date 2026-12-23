@@ -14,7 +14,7 @@ So $\operatorname{Spec} A$ is regular exactly when $A$ is a regular ring (@def:r
 
 The schemes $\operatorname{Spec}\mathbb{Z}$, $\mathbb{A}^n_{\mathbb{Z}}$ and $\mathbb{A}^n_k$ are regular (@prop:rlr-polynomial). Regular is a property of the scheme $X$. Smooth is a property of a morphism $X \to S$. Over a field we can compare them, with the number $\operatorname{rk}_x\Omega_{X/k} = \dim_{\kappa(x)}\Omega_{X/k} \otimes \kappa(x)$.
 
-::: theorem thm:smo-regular (Smooth and regular over a field)
+::: theorem thm:smo-regular (Smooth and regular over a field) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be a scheme that is locally of finite type over a field $k$, and let $x \in X$.
 
 1. We have

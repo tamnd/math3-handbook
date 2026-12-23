@@ -1,7 +1,7 @@
 ---
 title: "Mười sáu byte sai"
 source: content/D5-coding-theory/08-berlekamp-welch/01-bwd-opening.md
-source_hash: "05816d9a"
+source_hash: "587e639f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Có $256^{223}$ từ mã, quá nhiều để so sánh tất cả với $y$. Ta c
 
 ::: definition def:bwd-bounded-distance (Giải mã khoảng cách giới hạn)
 Cho $C$ là một mã có khoảng cách tối thiểu $d$, và cho $t \ge 0$ với $2t + 1 \le d$. Phép **giải mã khoảng cách giới hạn** với bán kính $t$ ánh xạ một từ $y$ tới từ mã cách $y$ không quá $t$ nếu có một từ mã như vậy. Nếu không, nó báo thất bại. Bán kính lớn nhất có thể, $\lfloor (d - 1)/2 \rfloor$, là **bán kính giải mã duy nhất** của $C$.
+:::
+
+::: lean def:bwd-bounded-distance
 :::
 
 Hai từ mã cách $y$ không quá $t$ sẽ cách nhau không quá $2t < d$, nên có nhiều nhất một từ mã như vậy. Với một mã Reed-Solomon, ta có $d = n - k + 1$. Từ đây trở đi, $t = \lfloor (n - k)/2 \rfloor$ là bán kính giải mã duy nhất của nó, và $w = d(y, c)$ là số lỗi. Ta không biết $w$, nhưng trong các định lý ta giả thiết $w \le t$.

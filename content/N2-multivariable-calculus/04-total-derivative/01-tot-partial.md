@@ -43,6 +43,9 @@ $$ D_{\mathbf{u}} f(\mathbf{a}) = \lim_{t \to 0} \frac{f(\mathbf{a} + t\mathbf{u
 when the limit exists.
 :::
 
+::: lean def:directional-derivative
+:::
+
 The partial derivatives are the directional derivatives along the standard basis vectors: $\partial_i f(\mathbf{a}) = D_{\mathbf{e}_i} f(\mathbf{a})$. When $\mathbf{u}$ is a unit vector, $D_{\mathbf{u}} f(\mathbf{a})$ is the rate of change of $f$ per unit of distance in the direction $\mathbf{u}$. On the graph of a function of two variables, it is the slope of the curve that the vertical plane through $\mathbf{a}$ in the direction $\mathbf{u}$ cuts from the graph, as in @fig:tot-directional.
 
 ::: figure fig:tot-directional {fig=n2-directional width=0.8}

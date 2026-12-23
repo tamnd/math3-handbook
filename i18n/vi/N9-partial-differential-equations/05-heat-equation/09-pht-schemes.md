@@ -1,7 +1,7 @@
 ---
 title: "Tính nghiệm"
 source: content/N9-partial-differential-equations/05-heat-equation/09-pht-schemes.md
-source_hash: "0f702c83"
+source_hash: "3bd64644"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Nếu $\lambda \le \frac12$ thì giá trị mới là một trung bình của ba
 2. Cho $u$ giải @eq:pht-rod, và cho $u_t$, $u_{tt}$ và các đạo hàm của $u$ theo $x$ đến cấp $4$ liên tục trên $[0, 1] \times [0, T]$, với $|u_{tt}| \le M$ và $|u_{xxxx}| \le M$. Nếu $\lambda \le \frac12$ thì
 $$ \max_j \big| U_j^k - u(jh, t_k) \big| \le t_k M \Big( \frac\tau2 + \frac{h^2}{12} \Big) , \qquad t_k \le T . $$ {#eq:pht-scheme-error}
 3. Trên cả đường thẳng, với $j \in \mathbb{Z}$, lược đồ với dữ kiện $U_j^0 = (-1)^j$ cho $U_j^k = (1 - 4\lambda)^k (-1)^j$. Với $\lambda > \frac12$, các giá trị này không bị chặn khi $k \to \infty$.
+:::
+
+::: lean prop:pht-explicit
 :::
 
 @exr:pht-explicit yêu cầu chứng minh mệnh đề này. Nghiệm chính xác thỏa mãn lược đồ với một sai số nhỏ ở mỗi bước, và theo nguyên lý cực đại, các sai số này chỉ cộng dồn lại.

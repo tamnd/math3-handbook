@@ -1,7 +1,7 @@
 ---
 title: Không gian con afin
 source: content/G2-classical-geometry/05-affine-geometry/02-afg-subspaces.md
-source_hash: "62eccb61"
+source_hash: "d6891b11"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Cho $D = W + U + F (Q - P)$. Ta chứng minh $S \vee T = P + D$. Tập $P + D$ l
 Vậy $\dim(S \vee T) = \dim D$, bằng $\dim (W + U)$ khi $Q - P \in W + U$ và bằng $\dim(W + U) + 1$ trong trường hợp còn lại.
 :::
 
-::: corollary cor:afg-lines-planes (Đường thẳng và mặt phẳng)
+::: corollary cor:afg-lines-planes (Đường thẳng và mặt phẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Hai đường thẳng trong một mặt phẳng afin hoặc trùng nhau, hoặc song song, hoặc gặp nhau tại một điểm.
 2. Hai mặt phẳng trong một không gian afin có số chiều $3$ hoặc trùng nhau, hoặc song song, hoặc gặp nhau theo một đường thẳng.
 3. Trong một không gian afin có số chiều $3$, hai đường thẳng không gặp nhau và không song song sinh ra toàn bộ không gian.

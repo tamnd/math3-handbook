@@ -1,7 +1,7 @@
 ---
 title: Kiểm định hạng có dấu Wilcoxon
 source: content/P2-statistics/08-rank-permutation-tests/03-perm-signed-rank.md
-source_hash: "bbb3f721"
+source_hash: "3768ef27"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Vậy kiểm định của $H_0 : \theta = \theta_0$ dùng số trung bình Wals
 ::: lean def:perm-hodges-lehmann
 :::
 
-Với dữ liệu của Darwin, 120 trung bình Walsh có trung vị 25 phần tám inch, tức là 3.1 inch (@fig:perm-walsh). Trung bình là 20.9 và trung vị là 24. Ước lượng nằm giữa hai giá trị này: giống trung vị, nó chống chịu được một vài giá trị bất thường, và giống trung bình, nó dùng toàn bộ dữ liệu. Hodges và Lehmann đề xuất nó năm 1963 [@hodges1963].
+Với dữ liệu của Darwin, 120 trung bình Walsh có trung vị 25 phần tám inch, tức là 3.1 inch (@fig:perm-walsh). Trung bình là 20.9 và trung vị là 24. Ước lượng 25 cao hơn cả hai một chút. Giống trung vị, ước lượng Hodges-Lehmann chống chịu được một vài giá trị bất thường, và giống trung bình, nó dùng toàn bộ dữ liệu. Hodges và Lehmann đề xuất nó năm 1963 [@hodges1963].
 
 ::: figure fig:perm-walsh {fig=p2-perm-walsh width=0.82}
 15 hiệu số của Darwin (hàng trên cùng) và 120 trung bình Walsh của chúng (các chấm bên dưới, xếp chồng trong các ô rộng 4). Đường nét đứt là trung vị của các trung bình Walsh, 25, giá trị ước lượng Hodges-Lehmann.

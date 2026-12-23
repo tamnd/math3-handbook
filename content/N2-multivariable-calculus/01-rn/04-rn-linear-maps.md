@@ -31,6 +31,9 @@ $$ \lVert T \rVert = \sup \{ \lVert T\mathbf{x} \rVert : \mathbf{x} \in \mathbb{
 The operator norm of a matrix is the operator norm of its map.
 :::
 
+::: lean def:operator-norm
+:::
+
 For each $\mathbf{x} \ne \mathbf{0}$ the vector $\mathbf{x} / \lVert \mathbf{x} \rVert$ has norm 1, so $\lVert T\mathbf{x} \rVert / \lVert \mathbf{x} \rVert \le \lVert T \rVert$. This gives the inequality that we use most:
 $$ \lVert T\mathbf{x} \rVert \le \lVert T \rVert \, \lVert \mathbf{x} \rVert \quad \text{for all } \mathbf{x} \text{ in } \mathbb{R}^n . $$ {#eq:rn-operator-inequality}
 Conversely, if $\lVert T\mathbf{x} \rVert \le M \lVert \mathbf{x} \rVert$ for all $\mathbf{x}$, then each number in the set of the definition is at most $M$, and $\lVert T \rVert \le M$. So $\lVert T \rVert$ is the smallest number $M$ that makes @eq:rn-operator-inequality true. By @prop:operator-norm-bound,
@@ -59,6 +62,9 @@ Let $S$ and $T$ be linear maps from $\mathbb{R}^n$ to $\mathbb{R}^m$, let $R$ be
 If $\lVert T \rVert = 0$, then $T\mathbf{x} = \mathbf{0}$ for each $\mathbf{x}$ by @eq:rn-operator-inequality, so $T = 0$. Part 2 holds because $\lVert cT\mathbf{x} \rVert = |c| \, \lVert T\mathbf{x} \rVert$ for each $\mathbf{x}$. For part 3, $\lVert (S + T)\mathbf{x} \rVert \le \lVert S\mathbf{x} \rVert + \lVert T\mathbf{x} \rVert \le (\lVert S \rVert + \lVert T \rVert) \lVert \mathbf{x} \rVert$, and the converse remark after @eq:rn-operator-inequality gives the claim. For part 4, apply @eq:rn-operator-inequality twice: $\lVert R(T\mathbf{x}) \rVert \le \lVert R \rVert \, \lVert T\mathbf{x} \rVert \le \lVert R \rVert \, \lVert T \rVert \, \lVert \mathbf{x} \rVert$.
 :::
 
+::: lean prop:rn-operator-norm-rules
+:::
+
 Parts 1 to 3 say that the operator norm is a norm on the $m \times n$ matrices, which form the space $\mathbb{R}^{mn}$. By @thm:norms-equivalent it is equivalent to each other norm there, and @eq:rn-entry-bounds gives the constants for the max norm of the entries and for the Frobenius norm. Part 4 has no analogue for most norms of $\mathbb{R}^{mn}$, and it is the reason to prefer the operator norm: Chapter 5 uses it to bound the derivative of a composition.
 
 ## Linear maps are continuous
@@ -71,6 +77,9 @@ In particular, if $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$, then $\lVert 
 
 ::: proof
 By linearity $T\mathbf{x} - T\mathbf{y} = T(\mathbf{x} - \mathbf{y})$, and @eq:rn-operator-inequality bounds its norm. The second claim follows by the squeeze theorem (@thm:squeeze).
+:::
+
+::: lean prop:linear-maps-continuous
 :::
 
 A function with $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ for a fixed $L$ is called [Lipschitz]{.idx}, with the constant $L$. So each linear map is Lipschitz, with the constant $\lVert T \rVert$. In the language of Chapter 2 it is continuous, even uniformly: for each $\varepsilon > 0$ the number $\delta = \varepsilon / \lVert T \rVert$ works at all points at once, when $T \ne 0$. On spaces of infinite dimension a linear map can fail to be continuous, and this is one more place where the finite dimension of $\mathbb{R}^n$ helps us.

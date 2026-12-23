@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm Minkowski
 source: content/N7-functional-analysis/04-hahn-banach/05-hahn-minkowski.md
-source_hash: "cfe848aa"
+source_hash: "5b4f746e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ Dạng hình học của định lý Hahn-Banach tách các tập lồi bằng c
 Cho $C$ là một tập con của một không gian vectơ thực $X$. Tập $C$ là **hút** nếu với mỗi $x \in X$ có một $t > 0$ với $x \in t C$. Tập $C$ là **cân** nếu $\lambda C \subseteq C$ với mỗi số thực $\lambda$ thỏa $|\lambda| \le 1$.
 :::
 
+::: lean def:hahn-absorbing
+:::
+
 Một tập hút chứa $0$, như trường hợp $x = 0$ cho thấy. Cho $C$ lồi và hút. Nếu $x \in t C$ và $s \ge t$, thì $x/s = (t/s)(x/t) + (1 - t/s) \, 0$ là một tổ hợp lồi của hai điểm của $C$, nên $x \in s C$. Do đó tập các $t > 0$ với $x \in t C$ là một khoảng chạy tới $\infty$. Một tập lồi với $0 \in C$ là cân khi và chỉ khi $C = -C$.
 
-Trong một không gian định chuẩn, mỗi tập $C$ chứa một hình cầu $B(0, r)$ là hút, vì $x \in t C$ với $t > \lVert x \rVert/r$. Hình cầu đơn vị của một chuẩn là lồi, hút và cân. Một tam giác trong $\mathbb{R}^2$ chứa $0$ ở bên trong là lồi và hút, nhưng không cân. Một đoạn thẳng qua $0$ trong $\mathbb{R}^2$ là lồi và cân, nhưng không hút.
+Trong một không gian định chuẩn, mỗi tập $C$ chứa một hình cầu $B(0, r)$ là hút, vì $x \in t C$ với $t > \lVert x \rVert/r$. Hình cầu đơn vị của một chuẩn là lồi, hút và cân. Một tam giác trong $\mathbb{R}^2$ chứa $0$ ở bên trong là lồi và hút, nhưng không cân. Một đoạn thẳng có trung điểm $0$ trong $\mathbb{R}^2$ là lồi và cân, nhưng không hút.
 
 ## Phiếm hàm Minkowski
 
@@ -24,6 +27,9 @@ Trong một không gian định chuẩn, mỗi tập $C$ chứa một hình cầ
 Cho $C$ là một tập con lồi và hút của một không gian vectơ thực $X$. **Phiếm hàm Minkowski** của $C$ là
 $$ p_C(x) = \inf \{ t > 0 : x \in t C \} . $$
 Nó cũng được gọi là cỡ của $C$.
+:::
+
+::: lean def:hahn-gauge
 :::
 
 ::: proposition prop:hahn-gauge (Các tính chất của phiếm hàm Minkowski)
@@ -44,6 +50,9 @@ vì $C$ lồi. Vậy $p_C(x + y) \le p_C(x) + p_C(y) + 2 \varepsilon$ với mỗ
 3. Với $s > \lVert x \rVert/r$, vectơ $x/s$ nằm trong $B(0, r) \subseteq C$, nên $p_C(x) \le s$. Do đó $p_C(x) \le \lVert x \rVert/r$. Theo phần 1, $p_C(x) \le p_C(y) + p_C(x - y) \le p_C(y) + \lVert x - y \rVert/r$, và điều tương tự đúng khi đổi chỗ $x$ và $y$. Cho $x \in C$. Vì $C$ mở, $(1 + \varepsilon) x \in C$ với một $\varepsilon > 0$ nào đó. Khi đó $p_C(x) \le 1/(1 + \varepsilon) < 1$. Cùng với phần 2, $C = \{ p_C < 1 \}$.
 4. Nếu $C$ cân, thì $-C = C$, nên $p_C(-x) = p_C(x)$. Cùng với phần 1, $p_C(t x) = |t| \, p_C(x)$ với mọi số thực $t$, và $p_C$ là một nửa chuẩn.
 5. Với hình cầu mở, $x \in t C$ khi và chỉ khi $\lVert x \rVert < t$. Với hình cầu đóng, $x \in t C$ khi và chỉ khi $\lVert x \rVert \le t$. Trong cả hai trường hợp, infimum của các $t > 0$ này là $\lVert x \rVert$.
+:::
+
+::: lean prop:hahn-gauge
 :::
 
 Phần 3 nói rằng biên của một tập lồi mở $C$ là tập mức $p_C = 1$. Với một vectơ $x$ có $p_C(x) > 0$, tia từ $0$ qua $x$ rời khỏi $C$ tại điểm $x/p_C(x)$. Vậy $p_C(x)$ là độ dài của $x$ khi lấy đơn vị là đoạn trên tia đi từ $0$ tới biên.

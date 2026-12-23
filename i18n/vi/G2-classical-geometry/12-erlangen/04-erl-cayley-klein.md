@@ -1,7 +1,7 @@
 ---
 title: Các hình học Cayley-Klein
 source: content/G2-classical-geometry/12-erlangen/04-erl-cayley-klein.md
-source_hash: "c01518d0"
+source_hash: "47401556"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trong suốt mục này, $\langle x, y \rangle = x_1 y_1 + x_2 y_2 - x_3 y_3$ l�
 
 Một đường thẳng qua một điểm $P$ của $D$ cắt đường tròn $C$ tại đúng hai điểm, là hai đầu mút của nó. Khoảng cách của hai điểm dùng hai đầu mút của dây cung qua chúng, như trong @fig:erl-klein-model.
 
-::: definition def:erl-cayley-klein-distance (Khoảng cách Cayley-Klein)
+::: definition def:erl-cayley-klein-distance (Khoảng cách Cayley-Klein) {lean="none: định nghĩa dùng tỉ số kép của bốn điểm trên một đường thẳng trong mặt phẳng xạ ảnh, mà thư viện này chưa định nghĩa"}
 Cho $P \ne Q$ là các điểm của $D$, và cho $A$ và $B$ là hai điểm mà đường thẳng $PQ$ cắt $C$. **Khoảng cách Cayley-Klein** của $P$ và $Q$ là
 $$d_K(P, Q) = \tfrac12 \left| \log (A, B; P, Q) \right|,$$
 và $d_K(P, P) = 0$.
@@ -30,7 +30,7 @@ một số nằm giữa $0$ và $1$. Khi $Q$ tiến về $B$, thừa số $b - q
 Mô hình Klein. Dây cung qua $P = (-0.2, 0.1)$ và $Q = (0.5, 0.3)$ có hai đầu mút $A$ và $B$ trên đường tròn $C$. Tỉ số kép $(A, B; P, Q)$ bằng $0.196$, nên $d_K(P, Q) = \tfrac12 \left| \log 0.196 \right| = 0.815$.
 :::
 
-::: theorem thm:erl-klein-distance (Khoảng cách Klein là khoảng cách hyperbolic)
+::: theorem thm:erl-klein-distance (Khoảng cách Klein là khoảng cách hyperbolic) {lean="none: phát biểu dùng khoảng cách Cayley-Klein, mà thư viện này chưa định nghĩa"}
 Với mọi $x$ và $y$ thuộc $\mathbf{H}^2$, $d(x, y) = d_K(\kappa(x), \kappa(y))$.
 :::
 
@@ -44,7 +44,7 @@ Vậy $d_K(\kappa(x), \kappa(y)) = \tfrac12 \cdot 2t = t$.
 
 Từ điểm gốc, công thức có dạng $d_K(0, u) = \operatorname{artanh} |u|$. Vậy điểm $(\tfrac12, 0)$ cách tâm một khoảng $\operatorname{artanh} \tfrac12 = \tfrac12 \log 3 \approx 0.549$.
 
-::: theorem thm:erl-klein-isometric (Mô hình Klein là mặt phẳng hyperbolic)
+::: theorem thm:erl-klein-isometric (Mô hình Klein là mặt phẳng hyperbolic) {lean="none: phát biểu dùng khoảng cách Cayley-Klein, mà thư viện này chưa định nghĩa"}
 1. Ánh xạ $\kappa$ là một song ánh từ $\mathbf{H}^2$ lên $D$. Nó biến mỗi đường thẳng của $\mathbf{H}^2$ lên một dây cung, và mỗi dây cung là ảnh của một đường thẳng.
 2. Một phép biến đổi xạ ảnh $f$ của $\mathbb{RP}^2$ biến $C$ lên chính nó khi và chỉ khi $f = f_A$ với một $A$ nào đó thuộc $\mathrm{O}^+(2,1)$, và $A$ là duy nhất.
 3. Vậy $\kappa$ là một phép đẳng cự từ $\mathbf{H}^2$ lên $(D, d_K)$, và nó mang các phép đẳng cự của $\mathbf{H}^2$ tới các chuyển động của mô hình Klein.
@@ -68,7 +68,7 @@ Cùng ba đường thẳng của $\mathbf{H}^2$ qua một điểm $P$, và một
 
 Cách dựng của Cayley cũng làm được với các cônic khác. Cônic $x_1^2 + x_2^2 + x_3^2 = 0$ không có điểm thực nào, nhưng mỗi đường thẳng thực cắt nó tại hai điểm phức. Khi đó tỉ số kép là một số phức, và acgumen của nó cho khoảng cách của mặt phẳng eliptic (@def:sph-elliptic-plane).
 
-::: proposition prop:erl-elliptic-cayley-klein (Khoảng cách eliptic dưới dạng một tỉ số kép)
+::: proposition prop:erl-elliptic-cayley-klein (Khoảng cách eliptic dưới dạng một tỉ số kép) {lean="none: phát biểu dùng tỉ số kép của các điểm phức, mà thư viện này chưa định nghĩa"}
 Cho $P = [x]$ và $Q = [y]$ là hai điểm phân biệt của $\mathbb{RP}^2$, có khoảng cách eliptic $\theta = \arccos \left( |x \cdot y| / (|x|\,|y|) \right)$. Đường thẳng $PQ$ cắt cônic $x_1^2 + x_2^2 + x_3^2 = 0$ tại hai điểm phức $A$ và $B$, và $(A, B; P, Q) = e^{\pm 2 i \theta}$. Vậy $\theta = \tfrac12 \left| \arg (A, B; P, Q) \right|$, với acgumen thuộc $(-\pi, \pi]$.
 :::
 
@@ -80,7 +80,7 @@ Với $\theta = \pi/2$, các thừa số chứa $\infty$ bị bỏ đi và giá 
 
 Cayley viết hai trường hợp thành một công thức. Khoảng cách là một hằng số nhân với lôgarit của một tỉ số kép với cái tuyệt đối, với hệ số $\tfrac12$ cho mặt phẳng hyperbolic và $\tfrac{1}{2i}$ cho mặt phẳng eliptic. Mặt phẳng Euclid khớp với sơ đồ này như một giới hạn, khi cái tuyệt đối lùi ra vô cực.
 
-::: proposition prop:erl-euclidean-limit (Mặt phẳng Euclid như một giới hạn)
+::: proposition prop:erl-euclidean-limit (Mặt phẳng Euclid như một giới hạn) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $R > 0$, đặt $d_R(P, Q) = \tfrac{R}{2} \left| \log (A, B; P, Q) \right|$, trong đó $A$ và $B$ là hai đầu mút của dây cung $PQ$ trên đường tròn $|u| = R$. Với các điểm cố định $P$ và $Q$ của $\mathbb{R}^2$, $d_R(P, Q) \to |PQ|$ khi $R \to \infty$.
 :::
 

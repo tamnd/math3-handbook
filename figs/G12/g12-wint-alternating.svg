@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.36pt" height="182.37pt" viewBox="0 0 347.36 182.37">
 <!-- figure g12-wint-alternating from figs/G12/g12-wint-alternating.py, function picture; fig:wint-alternating -->
-<metadata id="m3-figure">{"name": "g12-wint-alternating", "source": "figs/G12/g12-wint-alternating.py", "function": "picture", "labels": ["fig:wint-alternating"], "sha256": "b0ae1b3ad767dfe5a8f2a3986de587dfc24bc788afb1daf7116031fcfcfc441f"}</metadata>
+<metadata id="m3-figure">{"name": "g12-wint-alternating", "source": "figs/G12/g12-wint-alternating.py", "function": "picture", "labels": ["fig:wint-alternating"], "sha256": "b0ae1b3ad767dfe5a8f2a3986de587dfc24bc788afb1daf7116031fcfcfc441f", "alt": "Two copies of a triangular lattice with three lines through the center. Left: six marked points around the center with the signs plus and minus in turn. Right: six marked points twice as far away with the same signs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

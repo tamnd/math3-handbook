@@ -1,14 +1,14 @@
 ---
 title: "Các hệ số ở hai đầu"
 source: content/T5-local-fields/03-hensels-lemma/03-lhen-ends.md
-source_hash: "d4af5e9d"
+source_hash: "d1ef59ed"
 translator: agent
 reviewed_by: ""
 ---
 
 Nếu một đa thức trên một trường đầy đủ có hệ số ở giữa lớn hơn các hệ số ở hai đầu thì nó phải phân tích được. Đây là một hệ quả trực tiếp của @thm:lhen-factorization, và Chương 5 dựa vào nó để thác triển các giá trị tuyệt đối.
 
-::: corollary cor:lhen-ends (Hệ số lớn nhất nằm ở một đầu)
+::: corollary cor:lhen-ends (Hệ số lớn nhất nằm ở một đầu) {lean="none: chứng minh cần bổ đề Hensel cho phân tích nhân tử, mà Mathlib không có"}
 Cho $K$ là trường đầy đủ, và cho $f(x) = a_nx^n + \dots + a_1x + a_0 \in K[x]$ là một đa thức bất khả quy bậc $n \geq 1$.
 
 1. $\lVert f \rVert = \max(\lvert a_0 \rvert, \lvert a_n \rvert)$.

@@ -4,13 +4,13 @@ title: Invertible sheaves
 
 ## Sheaves with an inverse
 
-::: definition def:lbd-invertible (Invertible sheaf)
+::: definition def:lbd-invertible (Invertible sheaf) {lean="none: the definition is left to a later pass, with the results that use it"}
 An **invertible sheaf** on a scheme $X$ is an $\mathcal{O}_X$-module that is locally free of rank $1$ (@def:qcoh-locally-free). We also call it a [[algebraic-line-bundle|line bundle]].
 :::
 
 The name has a reason. For an $\mathcal{O}_X$-module $\mathcal{L}$ we write $\mathcal{L}^\vee = \mathcal{H}om(\mathcal{L}, \mathcal{O}_X)$ for its [[sheaf-hom|dual]].
 
-::: proposition prop:lbd-inverse (Invertible means locally free of rank one)
+::: proposition prop:lbd-inverse (Invertible means locally free of rank one) {lean="none: the statement uses invertible sheaves, which this library has not stated yet"}
 Let $X$ be a scheme.
 
 1. If $\mathcal{L}$ is locally free of rank $1$, then so is $\mathcal{L}^\vee$, and $\mathcal{L}^\vee \otimes \mathcal{L} \to \mathcal{O}_X$, $\lambda \otimes s \mapsto \lambda(s)$, is an isomorphism.
@@ -26,7 +26,7 @@ with the isomorphism $\varphi \otimes 1$. The first map is an isomorphism, becau
 
 The tensor product of two invertible sheaves is invertible. It is associative and commutative up to isomorphism, and $\mathcal{O}_X$ is neutral. So we get a group.
 
-::: definition def:lbd-picard (Picard group)
+::: definition def:lbd-picard (Picard group) {lean="none: Mathlib has no the Picard group of a scheme"}
 The **Picard group of a scheme** $X$ is the group $\operatorname{Pic}(X)$ of the isomorphism classes of invertible sheaves on $X$, with the tensor product. The inverse of the class of $\mathcal{L}$ is the class of $\mathcal{L}^\vee$.
 :::
 
@@ -37,7 +37,7 @@ We write $\mathcal{L}^{-n} = (\mathcal{L}^\vee)^n$ for $n \geq 1$, and $\mathcal
 Let $\mathcal{L}$ be invertible on $X$ and $X = \bigcup_i U_i$ an open cover with bases $e_i$ of $\mathcal{L}|_{U_i}$. On $U_i \cap U_j$ there is exactly one unit $g_{ij}$ with $e_j = g_{ij}e_i$. These are the *transition functions*. A section $s = s_ie_i$ satisfies $s_i = g_{ij}s_j$, and
 $$ g_{ij}g_{jl} = g_{il} \quad \text{on } U_i \cap U_j \cap U_l . $$ {#eq:lbd-cocycle}
 
-::: proposition prop:lbd-transition (Line bundles from units)
+::: proposition prop:lbd-transition (Line bundles from units) {lean="none: the statement uses invertible sheaves, which this library has not stated yet"}
 Let $X = \bigcup_i U_i$ be an open cover.
 
 1. Each family of units $g_{ij} \in \mathcal{O}_X(U_i \cap U_j)^\times$ with @eq:lbd-cocycle is the family of transition functions of an invertible sheaf that is free on each $U_i$.

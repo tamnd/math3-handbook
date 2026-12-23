@@ -10,6 +10,9 @@ For an L-shaped plate, or for a plate with a rough rim, no formula gives the eig
 The **energy space** $V(U)$ is the set of all $u \in L^2(U)$ for which there are functions $v_j \in C_c^\infty(U)$ such that $v_j \to u$ in $L^2(U)$ and each sequence $\partial_i v_j$, $1 \le i \le n$, converges in $L^2(U)$. The limits form the vector $\nabla u$. For $u, v \in V(U)$ let $D(u, v) = \int_U \nabla u \cdot \nabla v \, dx$.
 :::
 
+::: lean def:psv-energy
+:::
+
 The vector $\nabla u$ does not depend on the sequence. Let $F_i$ be the limit of $\partial_i v_j$, and let $\psi \in C_c^\infty(U)$. Integration by parts for $v_j$ and the limit $j \to \infty$, which is allowed by the Cauchy-Schwarz inequality, give
 $$ \int_U F_i \, \psi \, dx = -\int_U u \, \partial_i \psi \, dx . $$ {#eq:psv-gradient}
 The right side contains only $u$, and the test functions are dense in $L^2(U)$ (@thm:lcvx-mollifier-density). So $u$ determines $F_i$.
@@ -28,6 +31,9 @@ This is **Poincaré's inequality for zero boundary values**, and @exr:psv-poinca
 A number $\lambda$ is a **Dirichlet eigenvalue** of $U$ if there is a $u \in V(U)$, $u \ne 0$, with
 $$ D(u, v) = \lambda \int_U u v \, dx \qquad \text{for all } v \in V(U) . $$ {#eq:psv-weak-eigen}
 Such a $u$ is an eigenfunction for $\lambda$.
+:::
+
+::: lean def:psv-eigenvalue
 :::
 
 The choice $v = u$ gives $\lambda > 0$. If $u$ and $v$ are eigenfunctions for $\lambda \ne \mu$, then $\lambda \langle u, v \rangle = D(u, v) = \mu \langle u, v \rangle$, so they are orthogonal in $L^2(U)$.

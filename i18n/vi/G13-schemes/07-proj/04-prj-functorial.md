@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ và phép đổi cơ sở"
 source: content/G13-schemes/07-proj/04-prj-functorial.md
-source_hash: "d54e891d"
+source_hash: "8b46c79c"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tập $U$ có thể nhỏ hơn tập mà trên đó có một cấu xạ. Với 
 
 Một đồng cấu vành $A \to S_0$ làm cho $S_\bullet$ thành một $A$-đại số phân bậc. Khi đó mỗi $S_n$ là một $A$-môđun. Vành $S_0$ có thể khác $A$.
 
-::: proposition prop:prj-base-change (Proj giao hoán với phép đổi cơ sở)
+::: proposition prop:prj-base-change (Proj giao hoán với phép đổi cơ sở) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S_\bullet$ là một $A$-đại số phân bậc và cho $A \to B$ là một đồng cấu vành. Cho $S_\bullet \otimes_A B$ phân bậc với phần bậc $n$ là $S_n \otimes_A B$. Khi đó
 $$ \operatorname{Proj}(S_\bullet \otimes_A B) \cong \operatorname{Proj} S_\bullet \times_{\operatorname{Spec} A} \operatorname{Spec} B , $$ {#eq:prj-base-change}
 và $D_+(f \otimes 1)$ là nghịch ảnh của $D_+(f)$ với mỗi phần tử thuần nhất $f$ bậc dương.

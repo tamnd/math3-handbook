@@ -1,0 +1,5 @@
+title: Concentration of measure on the sphere and in Gauss space
+budget: 28
+concepts: [spherical-cap, concentration-of-measure, concentration-function, gaussian-concentration, gaussian-isoperimetric-inequality]
+figures: [p8-cms-opening, p8-cms-cap, p8-cms-function, p8-cms-rotation, p8-cms-extension, p8-cms-isoperimetry, p8-cms-lipschitz, p8-cms-projection, p8-cms-lp]
+sources: [ledoux2001, vershynin2018, pisier1986, levy1951, milman1971, schmidt1948, borell1975, sudakovtsirelson1974, dvoretzky1961b, johnson1984, benyamini1984, mathlib2026]

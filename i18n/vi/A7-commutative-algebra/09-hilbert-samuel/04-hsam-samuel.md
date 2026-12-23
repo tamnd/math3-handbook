@@ -1,7 +1,7 @@
 ---
 title: "Hàm Hilbert-Samuel"
 source: content/A7-commutative-algebra/09-hilbert-samuel/04-hsam-samuel.md
-source_hash: "87dd0d86"
+source_hash: "f16046c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Từ đây đến cuối chương, $(A, \mathfrak{m}, k)$ là một vành địa
 
 ::: definition def:hsam-ideal-of-definition (Iđêan định nghĩa)
 Một **iđêan định nghĩa** của $(A, \mathfrak{m}, k)$ là một iđêan $\mathfrak{q}$ sao cho $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$ với một $N \ge 1$ nào đó.
+:::
+
+::: lean def:hsam-ideal-of-definition
 :::
 
 Với một iđêan $\mathfrak{q} \subseteq \mathfrak{m}$, các điều sau tương đương.
@@ -36,8 +39,14 @@ $$ \ell(M/\mathfrak{q}^nM) = \sum_{i = 0}^{n - 1} \ell(\mathfrak{q}^iM/\mathfrak
 Vậy độ dài này hữu hạn, và hiệu của nó từ $n$ tới $n + 1$ là $H(n)$. Theo @lem:hsam-difference, nó là một đa thức với $n$ đủ lớn, có bậc nhiều nhất $r$.
 :::
 
+::: lean thm:hsam-samuel
+:::
+
 ::: definition def:hsam-samuel-function (Hàm Hilbert-Samuel)
 Trong tình huống của @thm:hsam-samuel, hàm $n \mapsto \ell(M/\mathfrak{q}^nM)$ là **hàm Hilbert-Samuel** của $M$ đối với $\mathfrak{q}$, và $\chi_{\mathfrak{q}, M}$ là **đa thức Hilbert-Samuel**. Khi $M = A$ và $\mathfrak{q} = \mathfrak{m}$, ta nói về hàm và đa thức của $A$.
+:::
+
+::: lean def:hsam-samuel-function
 :::
 
 Bây giờ có hai hàm. Hàm Hilbert của $\operatorname{gr}_{\mathfrak{m}}(A)$ cho kích thước của mỗi tầng. Hàm Hilbert-Samuel cộng dồn các tầng, nên bậc của nó cao hơn một đơn vị khi các tầng không triệt tiêu với $n$ đủ lớn. Một đẳng thức đa thức với $n$ đủ lớn không nhất thiết đúng tại $n = 0$, nơi độ dài luôn bằng $0$.
@@ -50,6 +59,9 @@ Cho $M$ là một $A$-môđun hữu hạn sinh. Bậc của $\chi_{\mathfrak{q},
 Cho $\mathfrak{m}^N \subseteq \mathfrak{q} \subseteq \mathfrak{m}$. Khi đó $\mathfrak{m}^{Nn}M \subseteq \mathfrak{q}^nM \subseteq \mathfrak{m}^nM$ với mọi $n$, nên với $n$ đủ lớn
 $$ \chi_{\mathfrak{m}, M}(n) \le \chi_{\mathfrak{q}, M}(n) \le \chi_{\mathfrak{m}, M}(Nn) . $$
 Hai đa thức ở ngoài có cùng bậc, và không đa thức nào trong ba đa thức nhận giá trị âm với $n$ đủ lớn. Vậy đa thức ở giữa cũng có bậc đó. Nếu $M \ne 0$, thì $M \ne \mathfrak{q}M$ theo bổ đề Nakayama (A6, @thm:jrad-nakayama). Vậy các độ dài ít nhất là $1$ với $n \ge 1$, và đa thức khác không.
+:::
+
+::: lean prop:hsam-independent
 :::
 
 Ta viết $d(M)$ cho bậc này. Vậy $d(M) \ge 0$ với $M \ne 0$, và $d(0) = -\infty$.
@@ -66,6 +78,9 @@ Cho $k$ là một trường và $r \ge 1$.
 ::: proof
 1. Theo @eq:hsam-gr-regular, tầng $\mathfrak{M}^i/\mathfrak{M}^{i + 1}$ có số chiều $\binom{i + r - 1}{r - 1}$. Tổng theo $i < n$ là $\binom{n + r - 1}{r}$, theo quy tắc Pascal và quy nạp.
 2. Theo @lem:hsam-lowest-form, tầng $\mathfrak{m}^i/\mathfrak{m}^{i + 1}$ là phần bậc $i$ của $k[x_1, \dots, x_r]/(f_s)$. Số chiều của nó là số dạng bậc $i$ trừ đi số dạng bậc $i - s$. Lấy tổng theo $i < n$ như trong phần 1.
+:::
+
+::: lean prop:hsam-hypersurface-lengths
 :::
 
 Với một đường cong phẳng, $r = 2$ và $\binom{n + 1}{2} - \binom{n - s + 1}{2} = sn - \binom{s}{2}$. Vậy

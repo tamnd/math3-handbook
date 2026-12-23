@@ -12,7 +12,7 @@ A morphism $f : X \to S$ is *étale* at $x$ if it is smooth at $x$ of relative d
 
 So étale means that $X$ is locally given by $n$ equations in $n$ unknowns, with an invertible Jacobian determinant. An étale morphism is unramified, by @prop:smo-locally-free. For "unramified" the Stacks project asks for "locally of finite type" as we do [@stacksproject2026], and [@grothendieck1967] asks for "locally of finite presentation". Over a locally Noetherian base this is the same.
 
-::: proposition prop:smo-unramified (Unramified at a point)
+::: proposition prop:smo-unramified (Unramified at a point) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to S$ be locally of finite type, $x \in X$ and $s = f(x)$. Then $f$ is unramified at $x$ exactly when $\mathfrak{m}_x = \mathfrak{m}_s\mathcal{O}_{X,x}$ and $\kappa(x)$ is a finite separable extension of $\kappa(s)$. If $S$ is the spectrum of a field, then unramified at $x$ and étale at $x$ are the same.
 :::
 
@@ -40,7 +40,7 @@ A closed immersion is unramified, because $\Omega = 0$. It is étale only if it 
 
 A smooth manifold has local coordinates. On a smooth scheme we have functions with this property, but the map that they define is étale and need not be injective.
 
-::: theorem thm:smo-etale-local (Étale coordinates)
+::: theorem thm:smo-etale-local (Étale coordinates) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to S$ be a morphism and $x \in X$.
 
 1. Let $f$ be smooth at $x$ of relative dimension $d$, and let $g_1, \dots, g_d$ be functions on a neighbourhood of $x$ such that $dg_1, \dots, dg_d$ are a basis of $\Omega_{X/S} \otimes \kappa(x)$. Then there is an open neighbourhood $U$ of $x$ on which $g = (g_1, \dots, g_d) : U \to \mathbb{A}^d_S$ is étale.

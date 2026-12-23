@@ -1,7 +1,7 @@
 ---
 title: "Đại số con Cartan"
 source: content/A9-lie-algebras/06-root-space-decomposition/04-rtsp-cartan.md
-source_hash: "7650f1ea"
+source_hash: "fcd9046f"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Vì $[C, C] \subseteq C$, bước 3 cho $[C, C] = 0$.
 Vậy với mỗi $x \in C$ ta có $x = x_s$, và $x_s \in H$ theo bước 2.
 :::
 
+::: lean thm:rtsp-centralizer
+:::
+
 ::: corollary cor:rtsp-form-on-h (Dạng trên $H$)
 Cho $H$ là một đại số con xuyến tối đại của $L$. Hạn chế của $\kappa$ lên $H$ không suy biến. Vậy với mỗi $\lambda \in H^*$ có đúng một $t_\lambda \in H$ với
 $$ \lambda(h) = \kappa(t_\lambda, h) \qquad \text{với mọi } h \in H, $$ {#eq:rtsp-t-lambda}
@@ -44,6 +47,9 @@ và $\lambda \mapsto t_\lambda$ là một đẳng cấu $H^* \to H$ của các k
 
 ::: proof
 Theo @thm:rtsp-centralizer, $H = L_0$, và $\kappa$ không suy biến trên $L_0$ (@prop:rtsp-orthogonality). Vậy ánh xạ tuyến tính $H \to H^*$, $t \mapsto \kappa(t, \,\cdot\,)$, là đơn ánh. Cả hai không gian có cùng số chiều, nên nó là một đẳng cấu. Ánh xạ ngược của nó là $\lambda \mapsto t_\lambda$.
+:::
+
+::: lean cor:rtsp-form-on-h
 :::
 
 ::: example ex:rtsp-t-sl3 (Các phần tử $t_\lambda$ trong $\mathfrak{sl}_3$)
@@ -58,6 +64,9 @@ Nó là một đại số con chứa $K$, và $K$ là một iđêan của nó.
 
 ::: definition def:rtsp-cartan (Đại số con Cartan)
 Cho $L$ là một đại số Lie hữu hạn chiều trên $\mathbb{C}$. Một **đại số con Cartan** của $L$ là một đại số con $K$ có $N_L(K) = K$ và là [[nilpotent-lie-algebra|đại số Lie lũy linh]].
+:::
+
+::: lean def:rtsp-cartan
 :::
 
 ::: proposition prop:rtsp-toral-cartan (Các đại số con xuyến tối đại là các đại số con Cartan) {lean="none: needs toral subalgebras, which Mathlib does not have"}

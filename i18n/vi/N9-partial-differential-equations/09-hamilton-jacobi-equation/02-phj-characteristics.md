@@ -1,7 +1,7 @@
 ---
 title: "Các đường đặc trưng mang theo độ dốc"
 source: content/N9-partial-differential-equations/09-hamilton-jacobi-equation/02-phj-characteristics.md
-source_hash: "8e9f12a3"
+source_hash: "e5a25307"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \frac{d}{ds} F(p, z, x) = D_pF \cdot (-D_xF - pF_z) + F_z \, p \cdot D_pF + D
 
 ::: definition def:phj-strip (Dải đặc trưng)
 Một nghiệm $(x(s), z(s), p(s))$ của @eq:phj-system với $F(p(s), z(s), x(s)) = 0$ là một **dải đặc trưng** của phương trình @eq:phj-general.
+:::
+
+::: lean def:phj-strip
 :::
 
 Điểm $(x(s), z(s))$ chạy dọc một đường cong trong $\mathbb{R}^{n+1}$, còn $p(s)$ là độ dốc của một mảnh mặt phẳng nhỏ đi qua điểm này. Phương trình $z' = p \cdot x'$ nói rằng đường cong tiếp xúc với các mảnh mặt phẳng đó. Vậy các mảnh ghép lại với nhau thành một dải hẹp của một mặt, như trong @fig:phj-strip.

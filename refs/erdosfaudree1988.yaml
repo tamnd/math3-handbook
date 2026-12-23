@@ -1,0 +1,12 @@
+key: erdosfaudree1988
+type: article
+authors: [P. Erdős, R. Faudree, J. Pach, J. Spencer]
+title: How to make a graph bipartite
+journal: Journal of Combinatorial Theory, Series B
+volume: 45
+number: 1
+year: 1988
+pages: 86-98
+doi: 10.1016/0095-8956(88)90057-3
+open: false
+note: Bounds the number of edges that must be deleted from a triangle-free graph with n vertices and m edges to make it bipartite.

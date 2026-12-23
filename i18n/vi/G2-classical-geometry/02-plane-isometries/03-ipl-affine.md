@@ -1,7 +1,7 @@
 ---
 title: Phép đẳng cự như ánh xạ afin
 source: content/G2-classical-geometry/02-plane-isometries/03-ipl-affine.md
-source_hash: "0bed10b9"
+source_hash: "f7291f18"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Theo @thm:ipl-three-reflections, mỗi phép đẳng cự có một nghịch đ�
 $$(A, b)(A', b') = (AA', Ab' + b).$$
 Đây là quy tắc của [[semidirect-product|tích nửa trực tiếp]] trong A3.
 
-::: proposition prop:ipl-semidirect (E(2) như một tích nửa trực tiếp)
+::: proposition prop:ipl-semidirect (E(2) như một tích nửa trực tiếp) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Các phép tịnh tiến tạo thành một nhóm con chuẩn tắc $T$ của $E(2)$, đẳng cấu với $\mathbb{R}^2$. Các phép đẳng cự giữ nguyên $O$ tạo thành một nhóm con đẳng cấu với $O(2)$. Nhóm $E(2)$ là tích nửa trực tiếp $\mathbb{R}^2 \rtimes O(2)$, trong đó $A$ tác động lên $\mathbb{R}^2$ bởi $\mathbf{v} \mapsto A\mathbf{v}$.
 :::
 
@@ -61,7 +61,7 @@ Một phép đẳng cự $x \mapsto Ax + b$ là một **phép đẳng cự thu�
 
 Một phép tịnh tiến và một phép quay là thuận. Một phép phản xạ là nghịch: trong chứng minh của @prop:ipl-reflection-facts, phần tuyến tính của nó là một ma trận Householder $I - 2\mathbf{n}\mathbf{n}^{\mathsf{T}}$, có định thức $-1$. Một phép đẳng cự thuận giữ nguyên hướng của mỗi tam giác, và một phép đẳng cự nghịch đảo ngược nó, như trong @fig:ipl-opening.
 
-::: corollary cor:ipl-orientation (Đếm các phép phản xạ)
+::: corollary cor:ipl-orientation (Đếm các phép phản xạ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một tích của $k$ phép phản xạ là thuận khi $k$ chẵn và nghịch khi $k$ lẻ. Vậy không phép đẳng cự nào vừa là tích của một số chẵn vừa là tích của một số lẻ phép phản xạ.
 :::
 

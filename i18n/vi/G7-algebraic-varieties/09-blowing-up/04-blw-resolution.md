@@ -1,7 +1,7 @@
 ---
 title: "Giải kỳ dị của đường cong phẳng"
 source: content/G7-algebraic-varieties/09-blowing-up/04-blw-resolution.md
-source_hash: "92d65d72"
+source_hash: "81c61414"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Bây giờ cho $f$ không có nhân tử bội. Gọi $g_1, \dots, g_s$ là các
 
 ::: definition def:blw-delta (Số $\delta$)
 Cho $\mathcal{O}$ là vành địa phương tại $p$ của một đường cong phẳng không có nhân tử bội. Ta đặt $\delta(p) = \dim_k \mathcal{O}'/\mathcal{O}$.
+:::
+
+::: lean def:blw-delta
 :::
 
 Số này chỉ phụ thuộc vào vành $\mathcal{O}$. Nếu $p$ là một điểm trơn thì $\mathcal{O}$ là một vành định giá rời rạc (@thm:pcrv-dvr), và $\delta(p) = 0$.

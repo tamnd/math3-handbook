@@ -1,7 +1,7 @@
 ---
 title: "Phần tử Casimir"
 source: content/A9-lie-algebras/05-semisimple-weyl/04-ssla-casimir.md
-source_hash: "2543785a"
+source_hash: "6fd80eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Ta nhân mỗi vectơ của một cơ sở với vectơ đối ngẫu của nó 
 Cho $L$ là một đại số Lie hữu hạn chiều trên một trường $k$, với một dạng song tuyến bất biến, đối xứng và không suy biến $\beta$. Cho $x_1, \dots, x_d$ là một cơ sở của $L$, và $y_1, \dots, y_d$ là cơ sở đối ngẫu của nó dưới $\beta$. Khi $L$ tác động lên một môđun $W$, **phần tử Casimir** của $\beta$ là toán tử
 $$ c_\beta = \sum_{i=1}^{d} (x_i)_W(y_i)_W . $$
 Với $L$ nửa đơn trên $\mathbb{C}$ và một môđun trung thành $V$, ta viết $c_V$ cho phần tử Casimir của dạng vết $\beta_V$.
+:::
+
+::: lean def:ssla-casimir
 :::
 
 Toán tử này không phụ thuộc vào cơ sở. Cho $x'_i = \sum_j P_{ij}x_j$ là một cơ sở khác, với cơ sở đối ngẫu $y'_i = \sum_l R_{il}y_l$. Khi đó $\delta_{ij} = \beta(x'_i, y'_j) = \sum_l P_{il}R_{jl}$, nên $PR^T = I$, và khi đó $P^TR = I$. Vậy

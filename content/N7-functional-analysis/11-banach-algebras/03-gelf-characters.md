@@ -8,6 +8,9 @@ The evaluation $f \mapsto f(s)$ at a point $s$ of $K$ is a linear map on $C(K)$ 
 A **character** of $A$ is a linear map $\varphi \colon A \to \mathbb{C}$, not identically $0$, with $\varphi(a b) = \varphi(a) \varphi(b)$ for all $a, b \in A$.
 :::
 
+::: lean def:gelf-character
+:::
+
 On $\ell^1(\mathbb{Z})$ the map $\varphi(x) = \sum_n x_n$ is a character, since the sum of the convolution @eq:gelf-convolution is the product of the sums. In terms of $W$, this is the evaluation at $t = 0$. The next result shows that characters are bounded, with no hypothesis of continuity.
 
 ::: lemma lem:gelf-character-norm (Characters have norm 1)
@@ -16,6 +19,9 @@ Let $\varphi$ be a character of $A$. Then $\varphi(1) = 1$, $\varphi(a) \in \sig
 
 ::: proof
 Take $a$ with $\varphi(a) \ne 0$. From $\varphi(a) = \varphi(a 1) = \varphi(a) \varphi(1)$ we get $\varphi(1) = 1$. If $b$ is invertible, then $1 = \varphi(b) \varphi(b^{-1})$, so $\varphi(b) \ne 0$. Now $\varphi(\varphi(a) - a) = \varphi(a) - \varphi(a) = 0$, so $\varphi(a) - a$ is not invertible, and $\varphi(a) \in \sigma(a)$. By @prop:gelf-spectrum, $|\varphi(a)| \le \lVert a \rVert$. So $\lVert \varphi \rVert \le 1$, and $\varphi(1) = 1 = \lVert 1 \rVert$ gives equality.
+:::
+
+::: lean lem:gelf-character-norm
 :::
 
 ## Ideals
@@ -39,10 +45,16 @@ Let $a \notin J$. The set $J + a A$ is an ideal that is larger than $J$, so it i
 For part 2, let $J_0$ be a proper ideal. The proper ideals that contain $J_0$, ordered by inclusion, have the property that each chain has an upper bound, its union. The union is proper, since it does not contain $1$. Zorn's lemma gives a maximal element, which is a maximal ideal. If $a$ is not invertible, then $a A$ is an ideal that does not contain $1$. It lies in a maximal ideal $\ker \varphi$, so $\varphi(a) = 0$. Conversely, if $a$ is invertible, then $\varphi(a) \ne 0$ by the proof of @lem:gelf-character-norm.
 :::
 
+::: lean prop:gelf-maximal
+:::
+
 ## The character space
 
 ::: definition def:gelf-character-space (Character space)
 The **character space** $\Delta(A)$ of $A$ is the set of the characters of $A$, with the weak-star topology of $A^*$ (@def:wtop-weak-star). By @prop:gelf-maximal it is in bijection with the set of the maximal ideals, and it is also called the **maximal ideal space** of $A$.
+:::
+
+::: lean def:gelf-character-space
 :::
 
 A net $(\varphi_\alpha)$ of characters converges to $\varphi$ in $\Delta(A)$ exactly when $\varphi_\alpha(a) \to \varphi(a)$ for each $a \in A$. This gives the set of the characters of a commutative Banach algebra the weak-star topology, and the Banach-Alaoglu theorem makes it a compact space.
@@ -55,6 +67,9 @@ The character space $\Delta(A)$ is a nonempty compact Hausdorff space.
 By @lem:gelf-character-norm, $\Delta(A)$ lies in the closed unit ball of $A^*$. This ball is weak-star compact by @thm:wtop-alaoglu, whose proof for complex scalars uses discs in place of intervals. Let $\psi$ lie in the weak-star closure of $\Delta(A)$. For fixed $a, b$, the maps $\varphi \mapsto \varphi(a b) - \varphi(a) \varphi(b)$ and $\varphi \mapsto \varphi(1)$ are weak-star continuous on $A^*$. They take the values $0$ and $1$ on $\Delta(A)$, so they take the same values at $\psi$. Thus $\psi$ is multiplicative and $\psi(1) = 1$, so $\psi \in \Delta(A)$. So $\Delta(A)$ is a closed subset of a compact space, and it is compact. The weak-star topology is Hausdorff (Section 7.4). The ideal $\{0\}$ is proper, so by @prop:gelf-maximal it lies in a maximal ideal, and there is a character.
 :::
 
+::: lean thm:gelf-compact-space
+:::
+
 ## The characters of C(K)
 
 For $s \in K$, let $\delta_s(f) = f(s)$ on $C(K)$. Each $\delta_s$ is a character. There are no others.
@@ -65,6 +80,9 @@ Let $K$ be a compact Hausdorff space. The characters of $C(K)$ are the evaluatio
 
 ::: proof
 Let $\varphi$ be a character, and $J = \ker \varphi$. Suppose that for each $s \in K$ some $f_s \in J$ has $f_s(s) \ne 0$. The open sets $\{ f_s \ne 0 \}$ cover $K$, so finitely many of them, for $s_1, \dots, s_m$, cover it. The function $g = \sum_i \overline{f_{s_i}} \, f_{s_i} = \sum_i |f_{s_i}|^2$ lies in $J$ and is positive on $K$. So $g$ is invertible in $C(K)$, which is impossible in a proper ideal. Hence there is an $s$ with $f(s) = 0$ for each $f \in J$, so $J \subseteq \ker \delta_s$. Both ideals are maximal, so $J = \ker \delta_s$ and $\varphi = \delta_s$ by @prop:gelf-maximal. The map $s \mapsto \delta_s$ is a homeomorphism onto its image by @prop:wtop-dirac, and its image is all of $\Delta(C(K))$.
+:::
+
+::: lean prop:gelf-ck-characters
 :::
 
 So the space $K$ can be read off the algebra $C(K)$. @fig:gelf-characters shows the copy of $K = [0, 1]$ in the dual. Each functional $\varphi$ is drawn as the point $(\varphi(u_1), \varphi(u_2))$, with $u_1(s) = s$ and $u_2(s) = s^2$.

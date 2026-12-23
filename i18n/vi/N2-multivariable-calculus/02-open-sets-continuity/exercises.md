@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/02-open-sets-continuity/exercises.md
-source_hash: "d62c0711"
+source_hash: "78405610"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,9 @@ Cho $g \colon \mathbb{R} \to \mathbb{R}$ liên tục.
 
 ::: exercise exr:top-compact-lean {level=2 lean=true}
 Trong Mathlib, hình cầu đóng $\overline{B}(\mathbf{a}, r)$ là `Metric.closedBall a r`, và một tập `K` là compact khi `IsCompact K` đúng. Hãy chứng minh trong Lean rằng mỗi hình cầu đóng của `EuclideanSpace ℝ (Fin 2)` là compact. Rồi chứng minh rằng mỗi tập đóng và bị chặn của không gian này là compact, như trong @thm:heine-borel.
+:::
+
+::: lean exr:top-compact-lean
 :::
 
 ::: exercise exr:top-image-compact {level=3}

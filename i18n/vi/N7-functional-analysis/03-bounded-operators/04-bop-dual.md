@@ -1,7 +1,7 @@
 ---
 title: Không gian đối ngẫu
 source: content/N7-functional-analysis/03-bounded-operators/04-bop-dual.md
-source_hash: "5df14193"
+source_hash: "c7be0cc6"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Cho $X$ là một không gian định chuẩn. **Đối ngẫu của không gian
 $$ \lVert f \rVert = \sup \{ |f(x)| : x \in X, \ \lVert x \rVert \le 1 \} . $$
 :::
 
+::: lean def:bop-dual
+:::
+
 Trong số chiều hữu hạn, mỗi phiếm hàm tuyến tính đều bị chặn, nên $X^*$ là không gian đối ngẫu của A2 kèm thêm một chuẩn. Trong số chiều vô hạn, hai không gian này khác nhau. Trên $c_{00}$ với chuẩn sup, phiếm hàm $f(x) = \sum_k k \, x_k$ là tuyến tính, vì mỗi tổng là hữu hạn. Nó không bị chặn, vì $f(e_k) = k$ trong khi $\lVert e_k \rVert_\infty = 1$. Một cơ sở Hamel cho một phiếm hàm như vậy trên mỗi không gian định chuẩn số chiều vô hạn (@exr:bop-unbounded-functional).
 
 ::: proposition prop:bop-dual-complete (Đối ngẫu là đầy đủ)
@@ -21,6 +24,9 @@ Với mỗi không gian định chuẩn $X$, đối ngẫu $X^*$ với chuẩn c
 
 ::: proof
 Không gian $\mathbb{R}$ đầy đủ, nên đây là phần 1 của @thm:bop-complete với $Y = \mathbb{R}$.
+:::
+
+::: lean prop:bop-dual-complete
 :::
 
 Không gian $X$ không nhất thiết đầy đủ. Chẳng hạn, $c_{00}$ với chuẩn sup không đầy đủ, nhưng đối ngẫu của nó là một không gian Banach. Dưới đây ta sẽ thấy đối ngẫu này là $\ell^1$.
@@ -55,6 +61,9 @@ Với $b \in \ell^\infty$ và $x \in \ell^1$, $|\varphi_b(x)| \le \sum_k |b_k| |
 Cho $\varphi \in (\ell^1)^*$, và đặt $b_k = \varphi(e_k)$. Khi đó $|b_k| \le \lVert \varphi \rVert$, nên $b \in \ell^\infty$. Các phiếm hàm $\varphi$ và $\varphi_b$ trùng nhau trên mỗi $e_k$, nên trùng nhau trên $c_{00}$. Không gian $c_{00}$ trù mật trong $\ell^1$, vì phần đuôi của một chuỗi khả tổng tiến tới $0$. Hai phiếm hàm bị chặn trùng nhau trên một tập trù mật thì trùng nhau khắp nơi, nên $\varphi = \varphi_b$.
 :::
 
+::: lean thm:bop-dual-ell1
+:::
+
 ::: theorem thm:bop-dual-ellp (Đối ngẫu của $\ell^p$)
 Cho $1 < p < \infty$, và cho $q$ thỏa mãn $1/p + 1/q = 1$. Ánh xạ $b \mapsto \varphi_b$ là một song ánh tuyến tính từ $\ell^q$ lên $(\ell^p)^*$, và $\lVert \varphi_b \rVert = \lVert b \rVert_q$.
 :::
@@ -67,6 +76,9 @@ $$ \varphi(x) = \sum_{k \le N} |b_k|^q = s_N , \qquad \lVert x \rVert_p = \Big( 
 Cận $\varphi(x) \le \lVert \varphi \rVert \, \lVert x \rVert_p$ cho $s_N \le \lVert \varphi \rVert s_N^{1/p}$. Nếu $s_N > 0$, chia cho $s_N^{1/p}$ để được $s_N^{1/q} \le \lVert \varphi \rVert$. Cho $N \to \infty$: $b \in \ell^q$ và $\lVert b \rVert_q \le \lVert \varphi \rVert$. Như trong chứng minh của @thm:bop-dual-ell1, $\varphi$ và $\varphi_b$ trùng nhau trên $c_{00}$, là tập trù mật trong $\ell^p$ với $p < \infty$. Vậy $\varphi = \varphi_b$.
 
 Với $\varphi = \varphi_b$ cho một $b \in \ell^q$ bất kỳ, điều này cho $\lVert b \rVert_q \le \lVert \varphi_b \rVert$. Cùng với đoạn đầu, $\lVert \varphi_b \rVert = \lVert b \rVert_q$, nên ánh xạ là đơn ánh.
+:::
+
+::: lean thm:bop-dual-ellp
 :::
 
 Vectơ thử $x$ trong chứng minh là trường hợp đẳng thức của bất đẳng thức Hölder. Với $p = 2$ nó chính là $b$, và định lý nói rằng mỗi phiếm hàm trên $\ell^2$ là $x \mapsto \langle x, b \rangle$. Đây là định lý Riesz-Fréchet cho $\ell^2$ (@thm:hilb-riesz-frechet), và N6 đã chứng minh nó cho $L^2(\mu)$ (@prop:lsp-l2-functional).

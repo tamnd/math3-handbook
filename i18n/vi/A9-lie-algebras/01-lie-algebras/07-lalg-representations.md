@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn và môđun"
 source: content/A9-lie-algebras/01-lie-algebras/07-lalg-representations.md
-source_hash: "ad3ad1c4"
+source_hash: "aa76d78a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:lalg-representation (Biểu diễn)
 Một **biểu diễn của đại số Lie** $L$ trên một không gian vectơ $V$ là một đồng cấu đại số Lie $\rho : L \to \mathfrak{gl}(V)$.
+:::
+
+::: lean def:lalg-representation
 :::
 
 Vậy $\rho([x, y]) = \rho(x)\rho(y) - \rho(y)\rho(x)$ với mọi $x, y \in L$. Phép nhúng của $\mathfrak{sl}_n$, $\mathfrak{so}_n$ hoặc $\mathfrak{sp}_{2n}$ vào $\mathfrak{gl}_n$ hoặc $\mathfrak{gl}_{2n}$ là một biểu diễn, biểu diễn tự nhiên. Ánh xạ đồng nhất của $\mathfrak{gl}(V)$, trên $V$, cũng vậy. Ánh xạ không là biểu diễn tầm thường.
@@ -22,6 +25,9 @@ Với mọi đại số Lie $L$, ánh xạ $\operatorname{ad} : L \to \mathfrak{
 Ánh xạ này tuyến tính. Dạng @eq:lalg-jacobi-leibniz của đồng nhất thức Jacobi cho $[x, [y, z]] = [[x, y], z] + [y, [x, z]]$, và chuyển vế ta được
 $$ (\operatorname{ad}[x, y])(z) = [x, [y, z]] - [y, [x, z]] = (\operatorname{ad} x \operatorname{ad} y - \operatorname{ad} y \operatorname{ad} x)(z) . $$
 Vậy $\operatorname{ad}[x, y] = [\operatorname{ad} x, \operatorname{ad} y]$, và hạt nhân là $Z(L)$ theo định nghĩa.
+:::
+
+::: lean prop:lalg-adjoint
 :::
 
 ::: example ex:lalg-adjoint-sl2 (Biểu diễn phụ hợp của $\mathfrak{sl}_2$)
@@ -42,10 +48,16 @@ Khi $Z(L) = 0$, biểu diễn phụ hợp là đơn ánh, nên $L$ là một đ�
 Một **môđun Lie** trên một đại số Lie $L$ là một không gian vectơ $V$ với một ánh xạ song tuyến tính $L \times V \to V$, $(x, v) \mapsto x \cdot v$, sao cho $[x, y] \cdot v = x \cdot (y \cdot v) - y \cdot (x \cdot v)$ với mọi $x, y \in L$ và $v \in V$.
 :::
 
+::: lean def:lalg-module
+:::
+
 Ta cũng nói $L$-môđun, và ta viết $xv$ thay cho $x \cdot v$. Một biểu diễn $\rho$ trên $V$ và một môđun trên $V$ là cùng một thứ, với $xv = \rho(x)v$. Một môđun con của $V$ là một không gian con $W$ với $xW \subseteq W$ với mọi $x \in L$. Một đồng cấu môđun là một ánh xạ tuyến tính $\varphi : V \to W$ với $\varphi(xv) = x\varphi(v)$.
 
 ::: definition def:lalg-irreducible (Môđun Lie bất khả quy)
 Một **môđun Lie bất khả quy** trên $L$ là một môđun Lie khác không $V$ mà các môđun con duy nhất là $0$ và $V$.
+:::
+
+::: lean def:lalg-irreducible
 :::
 
 Các môđun con của môđun phụ hợp là các không gian con $I$ với $[L, I] \subseteq I$, tức là các iđêan. Vậy môđun phụ hợp của một đại số Lie đơn, chẳng hạn $\mathfrak{sl}_2$ theo @thm:lalg-sl2-simple, là bất khả quy. Môđun tự nhiên $k^2$ của $\mathfrak{sl}_2$ bất khả quy trên mọi trường. Với $v = (a, b) \ne 0$ trong một môđun con $W$, $ev = (b, 0)$ và $fv = (0, a)$ nằm trong $W$, nên $W$ chứa $\mathbf{e}_1$ hoặc $\mathbf{e}_2$. Vì $f\mathbf{e}_1 = \mathbf{e}_2$ và $e\mathbf{e}_2 = \mathbf{e}_1$, $W = k^2$. Chương 2 tìm mọi môđun bất khả quy hữu hạn chiều của $\mathfrak{sl}_2$ trên $\mathbb{C}$, mỗi số chiều có một môđun.
@@ -70,6 +82,9 @@ $$ (x(y\varphi) - y(x\varphi))(v) = \varphi(yxv - xyv) = -\varphi([x, y]v) = ([x
 Với phần 4, ánh xạ $(v, w) \mapsto xv \otimes w + v \otimes xw$ là song tuyến tính, nên @thm:tp-universal cho tác động của $x$ trên $V \otimes W$. Áp dụng $x$ sau $y$:
 $$ x(y(v \otimes w)) = xyv \otimes w + yv \otimes xw + xv \otimes yw + v \otimes xyw . $$
 Trong $x(y(v \otimes w)) - y(x(v \otimes w))$ hai số hạng giữa triệt tiêu, và phần còn lại là $[x, y]v \otimes w + v \otimes [x, y]w = [x, y](v \otimes w)$. Các tensor thuần sinh ra $V \otimes W$, nên quy tắc đúng trên toàn bộ không gian ấy.
+:::
+
+::: lean prop:lalg-new-modules
 :::
 
 Với $V = k^n$, trong cơ sở đối ngẫu, $x$ tác động lên $(k^n)^*$ bằng ma trận $-x^{\mathsf T}$ (@exr:lalg-dual-module).

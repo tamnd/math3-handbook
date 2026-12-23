@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.18pt" height="153.37pt" viewBox="0 0 356.18 153.37">
 <!-- figure g12-ccls-compact-form from figs/G12/g12-ccls-compact-form.py, function picture; fig:ccls-compact-form -->
-<metadata id="m3-figure">{"name": "g12-ccls-compact-form", "source": "figs/G12/g12-ccls-compact-form.py", "function": "picture", "labels": ["fig:ccls-compact-form"], "sha256": "27f647a2ba7719938051eaf284a518011af08769cdd92f8c895b1cfb19d1085d"}</metadata>
+<metadata id="m3-figure">{"name": "g12-ccls-compact-form", "source": "figs/G12/g12-ccls-compact-form.py", "function": "picture", "labels": ["fig:ccls-compact-form"], "sha256": "27f647a2ba7719938051eaf284a518011af08769cdd92f8c895b1cfb19d1085d", "alt": "Left six points at the corners of a hexagon, joined in opposite pairs by arrows with two heads. On the right four lines with two matrices each, one line for each pair and one for the diagonal matrices."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

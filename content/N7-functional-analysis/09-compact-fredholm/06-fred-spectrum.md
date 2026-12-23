@@ -20,6 +20,9 @@ and the vector in the inner brackets lies in $E_{n-1}$. So $\lVert T u_n - T u_m
 3. If $0 \notin \sigma(T)$, then $I = T^{-1} T$ is compact by @prop:fred-ideal. So the closed unit ball of $X$ is compact, and $X$ has finite dimension by @cor:nsp-compact-ball.
 :::
 
+::: lean thm:fred-spectrum
+:::
+
 So $\sigma(T)$ is either a finite set, or a sequence $z_n \to 0$ together with $0$. @fig:fred-spectrum shows both kinds of pictures. The point $0$ can be an eigenvalue with an eigenspace of infinite dimension, as for an operator of finite rank, or not an eigenvalue at all.
 
 ::: figure fig:fred-spectrum {fig=n7-fred-spectrum width=0.95}
@@ -34,6 +37,9 @@ On $L^2[0, 1]$, the operator $A$ with the kernel $x y$ has $\sigma(A) = \{ 0, \f
 
 ::: proof
 For $f \in L^2[0, 1]$, $A f = c x$ with $c = \int_0^1 y f(y) \, dy$. Let $A f = z f$ with $z \ne 0$ and $f \ne 0$. Then $f = (c/z) x$ with $c \ne 0$, and $A x = \frac13 x$ gives $z = \frac13$. By @thm:fred-spectrum, $\sigma(A) \setminus \{0\} = \{\frac13\}$, and $0 \in \sigma(A)$. The eigenspace of $0$ is the set of the $f$ with $c = 0$.
+:::
+
+::: lean prop:fred-kernel-xy
 :::
 
 The exceptional value $\lambda = 3$ of Section 9.1 is $1/z$ for the eigenvalue $z = \frac13$. In general, the equation $f - \lambda T f = g$ is $(z - T) f = z g$ with $z = 1/\lambda$. So it has exactly one solution for each $g$ unless $1/\lambda$ is an eigenvalue of $T$. By @thm:fred-spectrum these exceptional values of $\lambda$ have no finite limit point.

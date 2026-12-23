@@ -1,7 +1,7 @@
 ---
 title: "Vi phân điều hòa"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/02-hodg-harmonic.md
-source_hash: "080568da"
+source_hash: "92cc1797"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Một hàm điều hòa trên một mặt Riemann compact là hằng.
 
 ::: proof
 Phần thực và phần ảo đều điều hòa, nên ta có thể giả sử $u$ là thực. Vì $X$ compact nên $u$ đạt giá trị lớn nhất $M$. Tập $\{ u = M \}$ đóng và khác rỗng. Nó cũng mở: nếu $u(p) = M$ thì nguyên lý cực đại (@thm:harm-maximum) trong một đĩa bản đồ tại $p$ cho thấy $u = M$ trên đĩa này. Vì $X$ liên thông nên $u = M$ trên $X$.
+:::
+
+::: lean lem:hodg-harmonic-constant
 :::
 
 Vậy trên một mặt compact, một vi phân điều hòa có dạng $df$ với một hàm toàn cục $f$ thì bằng $0$. Các vi phân điều hòa của một mặt compact được tìm thông qua các chu kỳ của chúng, chứ không thông qua các hàm.

@@ -12,7 +12,7 @@ For example $G$ acts on $L \otimes_K W$ for a $K$-vector space $W$, by $s(c \oti
 
 The dictionary is this. The map $L \otimes_K L \to \prod_{s \in G} L$, $a \otimes b \mapsto (s(a)b)_s$, is an isomorphism by @thm:ftgt-dedekind. So an $L \otimes_K L$-linear map $\varphi : V \otimes_K L \to L \otimes_K V$ is a family of additive maps $\varphi_s : V \to V$ with $\varphi_s(cv) = s(c)\varphi_s(v)$, and the cocycle condition becomes $\varphi_{st} = \varphi_s\varphi_t$. This is a semilinear action. We give a direct proof.
 
-::: theorem thm:flm-galois (Galois descent for vector spaces)
+::: theorem thm:flm-galois (Galois descent for vector spaces) {lean="none: Mathlib has no Galois descent for vector spaces"}
 Let $V$ be an $L$-vector space of any dimension with a semilinear action of $G$. Then
 $$ \lambda : L \otimes_K V^G \to V, \qquad c \otimes v \mapsto cv $$ {#eq:flm-galois}
 is an isomorphism of $L$-vector spaces, and it is compatible with the actions of $G$. In particular $\dim_K V^G = \dim_L V$.
@@ -42,7 +42,7 @@ The map $j(z, w) = (-\bar{w}, \bar{z})$ is semilinear too, but $j^2 = -\operator
 
 A **form of a scheme** $X$ over $K$, for the extension $L/K$, is a scheme $Y$ over $K$ such that $Y_L$ and $X_L$ are isomorphic over $L$. Two different schemes over $K$ can become equal over $L$, and the group $G$ sees the difference. It acts on $Y_L = Y \times_{\operatorname{Spec} K} \operatorname{Spec} L$ through the second factor. For $s \in G$ let $\rho_s$ be the automorphism of $Y_L$ that comes from $s^{-1} : L \to L$. Then $\rho_{st} = \rho_s\rho_t$.
 
-::: proposition prop:flm-galois-morphisms (Morphisms descend)
+::: proposition prop:flm-galois-morphisms (Morphisms descend) {lean="none: the proof needs Galois descent for vector spaces, which Mathlib does not have"}
 Let $X$ and $Y$ be schemes over $K$. The base change $f \mapsto f_L$ is a bijection from the morphisms $X \to Y$ over $K$ to the morphisms $g : X_L \to Y_L$ over $L$ with $g\rho_s = \rho_sg$ for all $s \in G$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế"
 source: content/D5-coding-theory/11-assmus-mattson/02-asm-designs.md
-source_hash: "a9fb4932"
+source_hash: "f3126a64"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,10 +10,16 @@ reviewed_by: ""
 Cho $0 \le t \le k \le v$ và $\lambda \ge 1$ là các số nguyên, và cho $X$ là một tập gồm $v$ phần tử, gọi là các điểm. Một tập các tập con $k$ phần tử của $X$, gọi là các khối, là một thiết kế $t$-$(v, k, \lambda)$ khi mỗi tập con $t$ phần tử của $X$ nằm trong đúng $\lambda$ khối. Ta cũng gọi nó là một **t-thiết kế**.
 :::
 
+::: lean def:asm-design
+:::
+
 Các khối tạo thành một tập, nên không có khối nào lặp lại. Chữ $b$ ký hiệu số khối. Với một mã, $X$ là tập gồm $n$ vị trí.
 
 ::: definition def:asm-steiner (Hệ Steiner)
 Một **hệ Steiner** $S(t, k, v)$ là một thiết kế $t$-$(v, k, 1)$.
+:::
+
+::: lean def:asm-steiner
 :::
 
 ::: example ex:asm-first (Các thiết kế đầu tiên)
@@ -36,6 +42,9 @@ $$ m \binom{k - s}{t - s} = \lambda \binom{v - s}{t - s} . $$ {#eq:asm-double}
 Vì $s \le t \le k$ nên hệ số nhị thức ở vế trái khác 0. Vậy $m = \lambda_s$, với mọi $S$.
 :::
 
+::: lean thm:asm-lambda-s
+:::
+
 Đặc biệt $b = \lambda_0$, và mỗi điểm nằm trong $\lambda_1 = bk/v$ khối. Chứng minh không dùng giả thiết các khối khác nhau. Vậy định lý cũng đúng cho một danh sách các tập con $k$ phần tử có phần tử lặp lại, và cho $\lambda = 0$. Ta cần điều này ở Mục 11.4.
 
 ::: example ex:asm-octad-numbers (Các số của S(5, 8, 24))
@@ -52,6 +61,9 @@ Nếu tồn tại một thiết kế $t$-$(v, k, \lambda)$ thì $\lambda \binom{
 
 ::: proof
 Theo @thm:asm-lambda-s, thương này là $\lambda_s$, một số đếm khối, nên nó là một số nguyên.
+:::
+
+::: lean prop:asm-divisibility
 :::
 
 Với một $S(2, 3, v)$ có $v \ge 3$, các số $\lambda_1 = (v - 1)/2$ và $b = v(v - 1)/6$ phải là số nguyên. Vậy $v$ lẻ. Nếu $v$ có số dư 5 khi chia cho 6 thì $v(v - 1)$ không chia hết cho 3. Vậy $v$ có số dư 1 hoặc 3. Năm 1847, T. P. Kirkman chứng minh rằng các điều kiện này cũng là đủ [@havlicek2001]. Trong trường hợp tổng quát thì không phải vậy, như Mục 11.7 cho thấy.
@@ -96,6 +108,9 @@ Cả hai số hạng đều không âm và $\lambda_1 - \lambda > 0$, nên $x = 
 1. đầu vào: một tập các tập con $k$ phần tử của $\{1, \dots, v\}$, và $t \le k$
 2. với mỗi tập con $t$ phần tử $T$: đếm các khối chứa $T$
 3. nếu mọi số đếm đều bằng cùng một số $\lambda \ge 1$ thì xuất $\lambda$; nếu không, báo rằng các khối không tạo thành một $t$-thiết kế
+:::
+
+::: lean alg:asm-check-design
 :::
 
 ```go file=examples/D5/designs/designs.go region=lambda

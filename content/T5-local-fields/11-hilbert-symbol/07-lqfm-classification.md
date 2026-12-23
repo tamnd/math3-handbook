@@ -4,7 +4,7 @@ title: Zeros and classes
 
 Rank, discriminant and Hasse invariant decide if a form has a zero, and they decide its class. We begin with the values of a form of rank $2$.
 
-::: lemma lem:lqfm-binary-values (Values of a binary form)
+::: lemma lem:lqfm-binary-values (Values of a binary form) {lean="none: the proof needs the symbol as a norm condition, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$, let $Q$ be a nondegenerate form of rank $2$ over $K$ and $x \in K^\times$. Then
 $$ Q \text{ represents } x \quad \text{if and only if} \quad \bigl( x, -d(Q) \bigr) = \varepsilon(Q) . $$ {#eq:lqfm-binary-values}
 If $d(Q) \neq -1$, then the numbers $x$ that $Q$ represents are a union of exactly half of the square classes.
@@ -14,7 +14,7 @@ If $d(Q) \neq -1$, then the numbers $x$ that $Q$ represents are a union of exact
 Let $Q = \langle a, b \rangle$. The equation $ax_1^2 + bx_2^2 = x$ has a solution if and only if $\langle xa, xb \rangle$ represents $x^2$, or, what is the same, $1$. So the condition is $(xa, xb) = 1$. By the rules for the symbol $(xa, xb) = (x, x)(x, ab)(a, b) = (x, -ab)(a, b)$. This proves the first claim. If $-ab$ is not a square, then $x \mapsto (x, -ab)$ takes both values equally often on $K^\times/K^{\times 2}$ by @thm:lqfm-symbol.
 :::
 
-::: theorem thm:lqfm-isotropy (When does a form have a zero?)
+::: theorem thm:lqfm-isotropy (When does a form have a zero?) {lean="none: the proof needs the values of binary forms and Witt cancellation, which this library has not stated yet"}
 Let $Q$ be a nondegenerate quadratic form of rank $n \geq 1$ over a local field $K$ of characteristic not $2$, with $d = d(Q)$ and $\varepsilon = \varepsilon(Q)$. Then $Q$ is isotropic exactly in the following cases:
 
 - $n = 2$ and $d = -1$;
@@ -61,7 +61,7 @@ Let $Q_n = x_1^2 + \dots + x_n^2$ over $\mathbb{Q}_p$. Then $d = 1$ and $\vareps
 Over $\mathbb{R}$ no $Q_n$ has a zero. So the last case of the theorem is false for $\mathbb{R}$.
 :::
 
-::: corollary cor:lqfm-values (Which numbers are represented?)
+::: corollary cor:lqfm-values (Which numbers are represented?) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 Let $Q$ be as in the theorem, and $a \in K^\times$. Then $Q$ represents $a$ exactly in the following cases:
 
 - $n = 1$ and $a = d$;
@@ -88,7 +88,7 @@ The square classes $a$ at the places $2, 3, 5, 7$ and $\infty$. A filled box mea
 
 ## The classification
 
-::: theorem thm:lqfm-classification (Rank, discriminant and Hasse invariant)
+::: theorem thm:lqfm-classification (Rank, discriminant and Hasse invariant) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 Two nondegenerate quadratic forms over a local field $K$ of characteristic not $2$ are equivalent if and only if they have the same rank, the same discriminant and the same Hasse invariant.
 :::
 
@@ -98,7 +98,7 @@ Equivalent forms have the same invariants, by @def:form-congruent and @thm:lqfm-
 Let $n \geq 2$. By @cor:lqfm-values the numbers that a form represents depend only on $n$, $d$ and $\varepsilon$. So there is an $a \in K^\times$ that both forms represent. By @eq:lqfm-split $Q \cong \langle a \rangle \perp Q_1$ and $Q' \cong \langle a \rangle \perp Q_1'$. Both $Q_1$ and $Q_1'$ have rank $n - 1$, the discriminant $ad$, and by @eq:lqfm-remove-one the same Hasse invariant $\varepsilon \cdot (a, ad)$. By the induction hypothesis $Q_1 \cong Q_1'$. So $Q \cong Q'$.
 :::
 
-::: proposition prop:lqfm-existence (Which invariants occur)
+::: proposition prop:lqfm-existence (Which invariants occur) {lean="none: the proof needs the isotropy theorem, which this library has not stated yet"}
 Let $K$ be a local field of characteristic not $2$. For $n \geq 1$, $d \in K^\times/K^{\times 2}$ and $\varepsilon \in \{1, -1\}$ there is a form of rank $n$ with these invariants, except in two cases:
 
 - $n = 1$ and $\varepsilon = -1$;
@@ -127,7 +127,7 @@ For odd $p$ we have $N = 4$. So there are $4$, $7$, $8$ and $8$ classes of rank 
 The classes of quadratic forms over $\mathbb{Q}_5$ by rank, discriminant $d$ and Hasse invariant $\varepsilon$, with a diagonal form for each class. Filled boxes are the anisotropic classes. The crossed boxes are values that do not occur. In rank $1$ this is $\varepsilon = -1$, and in rank $2$ it is $d = -1 = 1$ with $\varepsilon = -1$.
 :::
 
-::: corollary cor:lqfm-anisotropic (The anisotropic forms)
+::: corollary cor:lqfm-anisotropic (The anisotropic forms) {lean="none: the proof needs the classification by rank, discriminant and Hasse invariant, which this library has not stated yet"}
 Let $K$ be as above, and let $K^\times/K^{\times 2}$ have $N$ elements. Up to equivalence there are $N$ anisotropic forms of rank $1$, $2(N - 1)$ of rank $2$, $N$ of rank $3$, exactly one of rank $4$, and none of rank $5$ or more. The one of rank $4$ has $d = 1$ and $\varepsilon = -(-1, -1)$.
 :::
 

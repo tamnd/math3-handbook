@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.16pt" height="248.44pt" viewBox="0 0 217.16 248.44">
 <!-- figure g12-wint-lattices from figs/G12/g12-wint-lattices.py, function picture; fig:wint-lattices -->
-<metadata id="m3-figure">{"name": "g12-wint-lattices", "source": "figs/G12/g12-wint-lattices.py", "function": "picture", "labels": ["fig:wint-lattices"], "sha256": "bf15120c304a0d56338efb1aa6ce6ad1f9fad2c367fbe75b6baa8775e45af34d"}</metadata>
+<metadata id="m3-figure">{"name": "g12-wint-lattices", "source": "figs/G12/g12-wint-lattices.py", "function": "picture", "labels": ["fig:wint-lattices"], "sha256": "bf15120c304a0d56338efb1aa6ce6ad1f9fad2c367fbe75b6baa8775e45af34d", "alt": "A triangular lattice of small dots with every third dot large. A cone with an angle of 60 degrees at the origin is shaded. Two arrows from the origin end at large dots outside the cone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

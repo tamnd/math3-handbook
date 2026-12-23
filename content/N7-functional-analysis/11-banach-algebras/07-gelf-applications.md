@@ -18,6 +18,9 @@ Let $g \in C[0, 1]$, and let $M_g f = g f$ on $L^2[0, 1]$. Then $M_g = g(M)$, an
 The map $h \mapsto M_h$ from $C[0, 1]$ to $B(L^2[0, 1])$ is linear and multiplicative, with $M_1 = I$ and $M_u = M$ for $u(x) = x$. Since $\langle M_h f, k \rangle = \int_0^1 \overline{h f} \, k \, dx = \langle f, M_{\overline{h}} k \rangle$, it satisfies $M_h^* = M_{\overline{h}}$. By @prop:bop-mult-norm, $\lVert M_h \rVert$ is the essential supremum of $|h|$. For a continuous $h$ this is $\max |h|$, since $|h| > \max |h| - \varepsilon$ on an interval of positive length. By the uniqueness in @thm:gelf-functional-calculus, $M_h = h(M)$ for each $h \in C[0, 1]$. Then @prop:gelf-spectral-mapping gives $\sigma(M_g) = g(\sigma(M)) = g([0, 1])$.
 :::
 
+::: lean cor:gelf-multiplication
+:::
+
 This is part 1 of @exr:sptr-multiplication-continuous, now as a consequence of the general theory. The functional calculus of $M$ is multiplication: $\sqrt{M} = M_{\sqrt{x}}$, and $e^{i t M} = M_{e^{i t x}}$ is unitary for real $t$, since $|e^{i t x}| = 1$.
 
 ## The algebra of the line

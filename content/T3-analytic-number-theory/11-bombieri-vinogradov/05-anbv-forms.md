@@ -52,7 +52,7 @@ For $k = 1$ and $A = 1$ we get $B = 12$. For the applications any fixed $B$ is e
 
 ## The Möbius function
 
-The sums of $\mu(n)$ in classes have no main term, and a theorem of the same form holds. Why is it not a corollary? For $\Lambda$ the change from $\chi$ to $\chi^*$ costs almost nothing, since few $n$ with a common factor with $q$ are prime powers. The function $\mu$ is not 0 at such $n$. The cost would be of the size $y$. So we need an exact formula for the change.
+The sums of $\mu(n)$ in classes have no main term, and a theorem of the same form holds. Why is it not a corollary? For $\Lambda$ the change from $\chi$ to $\chi^*$ costs almost nothing, since few $n$ with a common factor with $q$ are prime powers. But $\mu(n) \ne 0$ for many such $n$. The cost would be of the size $y$. So we need an exact formula for the change.
 
 ::: lemma lem:anbv-mobius-change (Back to the primitive character)
 Let $M(y, \chi) = \sum_{n \le y} \mu(n) \chi(n)$. Let $\chi$ be a character modulo $q$, induced by the primitive character $\chi^*$ modulo $r$. Then

@@ -1,7 +1,7 @@
 ---
 title: "Tính ảnh bằng máy, và định lý chính Zariski"
 source: content/G13-schemes/05-properties-of-morphisms/09-mph-computing.md
-source_hash: "8e2f0277"
+source_hash: "f375d849"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một cấu xạ giữa các lược đồ afin kiểu hữu hạn trên một t
 
 Phép khử tìm được bao đóng của ảnh, và nó để ngỏ câu hỏi những điểm nào của bao đóng nằm trong ảnh. Các hệ số cao nhất của [[groebner-basis|cơ sở Gröbner]] cho biết nhiều hơn. Với một đa thức $g \in k[x, y]$ có chứa một $x_i$ nào đó, gọi $c_g \in k[y]$ là hệ số của đơn thức lớn nhất theo $x$.
 
-::: proposition prop:mph-image-step (Các hệ số cao nhất và ảnh)
+::: proposition prop:mph-image-step (Các hệ số cao nhất và ảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $I \ne (1)$ là một iđêan của $k[x, y]$, và cho $G$ là cơ sở Gröbner rút gọn của nó theo thứ tự từ điển với $x_1 > \dots > x_n > y_1 > \dots > y_m$. Cho $G' = G \cap k[y]$, cho $J = (G') \subseteq k[y]$, và cho $h$ là tích của các $c_g$ với $g \in G \setminus G'$. Khi đó
 $$ V(J) \cap D(h) \subseteq \pi(V(I)) \subseteq V(J) . $$ {#eq:mph-image-step}
 Không $c_g$ nào nằm trong $I$.
@@ -84,7 +84,7 @@ Các số $N_d$ của các điểm đóng được suy ra từ số các điểm
 
 Hypebol trên đường thẳng là tựa hữu hạn và không hữu hạn. Nhưng nó là một mảnh mở của một cấu xạ hữu hạn, cấu xạ đồng nhất của đường thẳng. Có phải mọi cấu xạ tựa hữu hạn đều thuộc loại này không? Câu trả lời là một dạng tổng quát của một định lý của Zariski. Nó cần $f$ là *tách*. Chương 6 định nghĩa từ này. Nó loại trừ những lược đồ như đường thẳng có hai gốc tọa độ.
 
-::: theorem thm:mph-zariski (Định lý chính Zariski)
+::: theorem thm:mph-zariski (Định lý chính Zariski) {lean="none: Mathlib có định lý chính của Zariski ở một dạng địa phương, nhưng không có sự phân tích thành một phép nhúng mở và một cấu xạ hữu hạn"}
 Cho $Y$ là một lược đồ Noether và $f : X \to Y$ là một cấu xạ tựa hữu hạn tách. Khi đó có một phép nhúng mở $j : X \to \overline{X}$ và một cấu xạ hữu hạn $g : \overline{X} \to Y$ với $f = g \circ j$.
 :::
 

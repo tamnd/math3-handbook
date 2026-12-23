@@ -1,7 +1,7 @@
 ---
 title: "Không gian vành địa phương"
 source: content/G13-schemes/01-locally-ringed-spaces/06-lrs-local.md
-source_hash: "700c6ba2"
+source_hash: "91fa1ed8"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hợp thành của các đồng cấu địa phương là địa phương (@exr:
 
 ## Ý nghĩa của điều kiện
 
-::: proposition prop:lrs-vanish (Kéo lùi của không điểm là không điểm)
+::: proposition prop:lrs-vanish (Kéo lùi của không điểm là không điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f : X \to Y$ là một cấu xạ giữa các không gian vành, và cho $X$ và $Y$ là các không gian vành địa phương. Các điều sau tương đương.
 
 1. Cấu xạ $f$ là một cấu xạ giữa các không gian vành địa phương.

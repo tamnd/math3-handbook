@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/04-total-derivative/exercises.md
-source_hash: "c68da932"
+source_hash: "0f5d9241"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ D(fg)(\mathbf{a})\mathbf{h} = f(\mathbf{a}) \, Dg(\mathbf{a})\mathbf{h} + g(\
 
 ::: exercise exr:tot-product-lean {level=2 lean=true}
 Trong Mathlib, `HasFDerivAt f f' p` nói rằng `f` có đạo hàm toàn phần `f'` tại `p`, trong đó `f'` là một ánh xạ tuyến tính liên tục. Lấy mặt phẳng là kiểu tích `ℝ × ℝ`, với các phép chiếu `ContinuousLinearMap.fst ℝ ℝ ℝ` và `ContinuousLinearMap.snd ℝ ℝ ℝ`. Hãy chứng minh trong Lean rằng $f(x, y) = xy$ có đạo hàm $p_1 \, \mathrm{snd} + p_2 \, \mathrm{fst}$ tại $\mathbf{p} = (p_1, p_2)$. Sau đó chứng minh rằng ánh xạ này đưa $(h, k)$ tới $p_1 k + p_2 h$, như trong @ex:tot-derivative-examples.
+:::
+
+::: lean exr:tot-product-lean
 :::
 
 ::: exercise exr:tot-weaker-c1 {level=3}

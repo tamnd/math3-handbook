@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/09-lagrange/exercises.md
-source_hash: "9fd739d6"
+source_hash: "ed19f425"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ Cho $f(x, y) = x^2 + y^2$ và $g(x, y) = (x - 1)^3 - y^2$.
 
 ::: exercise exr:lag-lean {level=3 lean=true}
 Mathlib phát biểu quy tắc Lagrange ở dạng yếu của @exr:lag-degenerate. Với một ràng buộc, đó là `IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt_1d`. Giả sử `f` có cực trị địa phương tại `a` trên tập `{x | g x = g a}`, và `f` và `g` có các đạo hàm `f'` và `g'` tại `a`. Khi đó có các số `μ` và `ν`, không đồng thời bằng 0, với `μ • g' + ν • f' = 0`. Ở đây `f'` và `g'` là các ánh xạ tuyến tính từ không gian `E` vào `ℝ`, không phải gradient, và `HasStrictFDerivAt` là một dạng mạnh của tính khả vi mà mọi hàm $C^1$ đều có. Hãy chứng minh trong Lean dạng của @thm:lagrange-one-constraint: nếu thêm `g' ≠ 0`, thì `f' = c • g'` với một số thực `c` nào đó.
+:::
+
+::: lean exr:lag-lean
 :::
 
 ::: exercise exr:lag-second-order {level=3}

@@ -1,7 +1,7 @@
 ---
 title: "Các điểm Weierstrass"
 source: content/G6-riemann-surfaces/06-riemann-roch/06-rroc-weierstrass.md
-source_hash: "6a2bc554"
+source_hash: "08b639fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $n$ lớn, có một hàm chỉ có một cực điểm tại $p$, với c
 
 ::: definition def:rroc-gap (Khoảng trống)
 Cho $p \in X$. Một số nguyên $n \geq 1$ là một **khoảng trống Weierstrass** tại $p$ nếu $l(np) = l((n - 1)p)$. Nói cách khác, không có hàm phân hình nào trên $X$ có cực điểm cấp đúng bằng $n$ tại $p$ mà không có cực điểm nào khác. Danh sách tăng dần các khoảng trống tại $p$ là **dãy khoảng trống** tại $p$.
+:::
+
+::: lean def:rroc-gap
 :::
 
 Tích của hai hàm có cực điểm cấp $m$ và $n$ tại $p$ có cực điểm cấp $m + n$ tại đó. Vậy các số $n \geq 0$ không phải khoảng trống đóng kín với phép cộng. Chúng lập thành *nửa nhóm các cấp cực điểm* tại $p$. Tại $\infty$ trên $y^2 = x^5 - 1$, nửa nhóm này được sinh bởi $2$ và $5$, là các cấp cực điểm của $x$ và $y$ (@fig:rroc-semigroup).
@@ -45,6 +48,9 @@ Một điểm $p \in X$ là một **điểm Weierstrass** nếu các khoảng tr
 ::: definition def:rroc-weight (Trọng số)
 Cho $n_1 < n_2 < \dots < n_g$ là các khoảng trống tại $p$. *Trọng số* của $p$ là
 $$ w(p) = \sum_{i = 1}^{g} (n_i - i) = \sum_{i = 1}^{g} n_i - \frac{g(g + 1)}{2} . $$ {#eq:rroc-weight}
+:::
+
+::: lean def:rroc-weight
 :::
 
 Vì $n_i \geq i$ nên $w(p) \geq 0$, và $w(p) > 0$ khi và chỉ khi $p$ là một điểm Weierstrass. Với $g = 0$ không có khoảng trống nào, và với $g = 1$ khoảng trống duy nhất là $1$. Vậy các mặt giống $0$ và $1$ không có điểm Weierstrass. Với $g \geq 2$, điểm $p$ là một điểm Weierstrass đúng khi $l(gp) \geq 2$, nghĩa là khi có một hàm khác hằng chỉ có một cực điểm tại $p$, với cấp nhiều nhất là $g$. Tại mọi điểm khác, cấp $g + 1$ của @thm:hodg-functions-exist là tốt nhất có thể.
@@ -142,6 +148,9 @@ Các điểm thực của đường bậc bốn Klein trong mặt phẳng $x + y
 3. Cho $g$ là số khoảng trống. Trọng số bằng tổng của chúng trừ đi $g(g + 1)/2$.
 :::
 
+::: lean alg:rroc-semigroup
+:::
+
 Bước 2 đúng, vì mọi số lớn hơn đều bằng một trong các số liên tiếp đó cộng với một bội của $\min_i s_i$. Với $2$ và $5$, đầu ra là $1, 3$ và trọng số $1$.
 
 ::: algorithm alg:rroc-table (Bảng của định lý)
@@ -152,6 +161,9 @@ Bước 2 đúng, vì mọi số lớn hơn đều bằng một trong các số 
 1. Tìm các khoảng trống của nửa nhóm sinh bởi $2$ và $2g + 1$ bằng @alg:rroc-semigroup.
 2. Với $m \geq 0$, cho $l(m)$ là số các số nguyên từ $0$ đến $m$ không phải khoảng trống. Với $m < 0$, đặt $l(m) = 0$.
 3. Với mỗi $n$, xuất ra $l(n)$, $l(2g - 2 - n)$ và $n + 1 - g$.
+:::
+
+::: lean alg:rroc-table
 :::
 
 Bước 3 dùng $K = (2g - 2) \infty$, ước của $dx/y$. Với $g = 0$, các phần tử sinh là $2$ và $1$, và $x$, $y$ là các hàm trên $\mathbb{P}^1$ có các cấp cực điểm này. Các hàm `Gaps` và `Table` của gói Go `riemannroch` thực hiện điều này.

@@ -6,7 +6,7 @@ title: Gluing sheaves
 
 For an open set $U \subseteq X$ the restriction $\mathcal{F}|_U$ is the sheaf on $U$ with the same sections, $\mathcal{F}|_U(W) = \mathcal{F}(W)$ for $W \subseteq U$ (@ex:shv-images).
 
-::: lemma lem:lrs-glue-maps (Morphisms of sheaves glue)
+::: lemma lem:lrs-glue-maps (Morphisms of sheaves glue) {lean="none: the proof is long and is left to a later pass"}
 Let $X = \bigcup_i U_i$ be an open cover, and let $\mathcal{F}$ and $\mathcal{G}$ be sheaves on $X$. Let $\varphi_i : \mathcal{F}|_{U_i} \to \mathcal{G}|_{U_i}$ be morphisms that agree on all $U_i \cap U_j$. Then there is exactly one morphism $\varphi : \mathcal{F} \to \mathcal{G}$ with $\varphi|_{U_i} = \varphi_i$ for all $i$. If all $\varphi_i$ are isomorphisms, then so is $\varphi$.
 :::
 
@@ -18,7 +18,7 @@ Let $s \in \mathcal{F}(W)$. The sections $\varphi_i(s|_{W \cap U_i})$ agree on o
 
 Let $X = \bigcup_{i \in I} U_i$ be an open cover. We write $U_{ij} = U_i \cap U_j$ and $U_{ijl} = U_i \cap U_j \cap U_l$.
 
-::: definition def:lrs-gluing-data (Gluing data for sheaves)
+::: definition def:lrs-gluing-data (Gluing data for sheaves) {lean="none: the definition is left to a later pass, with the results that use it"}
 **Gluing data for sheaves** on the cover $(U_i)$ are a sheaf $\mathcal{F}_i$ on $U_i$ for each $i$, and an isomorphism $\varphi_{ij} : \mathcal{F}_i|_{U_{ij}} \to \mathcal{F}_j|_{U_{ij}}$ for each pair $(i, j)$, such that
 $$ \varphi_{il} = \varphi_{jl} \circ \varphi_{ij} \quad \text{on } U_{ijl} $$ {#eq:lrs-cocycle}
 for all $i, j, l \in I$, also when some of the indices are equal. This is the *cocycle condition* (@fig:lrs-cocycle).
@@ -30,7 +30,7 @@ For $i = j = l$ the condition reads $\varphi_{ii} = \varphi_{ii} \circ \varphi_{
 The cocycle condition. Left: three open sets with a triple overlap $U_{123}$. Right: over $U_{123}$ the way from $\mathcal{F}_1$ to $\mathcal{F}_3$ through $\mathcal{F}_2$ must give the same as the direct way.
 :::
 
-::: theorem thm:lrs-glue-sheaves (Gluing of sheaves)
+::: theorem thm:lrs-glue-sheaves (Gluing of sheaves) {lean="none: the statement uses the gluing of sheaves, which this library has not stated yet"}
 Let $(\mathcal{F}_i, \varphi_{ij})$ be gluing data for sheaves of sets, of abelian groups or of rings on the cover $X = \bigcup_i U_i$.
 
 1. There are a sheaf $\mathcal{F}$ on $X$ and isomorphisms $\psi_i : \mathcal{F}|_{U_i} \to \mathcal{F}_i$ with $\psi_j = \varphi_{ij} \circ \psi_i$ on $U_{ij}$ for all $i, j$.
@@ -70,11 +70,11 @@ The sheets $-1$, $0$ and $1$ of the two sheaves over a circle. Left: in $\underl
 
 ## The support of a section
 
-::: definition def:lrs-support (Support of a section)
+::: definition def:lrs-support (Support of a section) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $\mathcal{F}$ be a sheaf of abelian groups and $s \in \mathcal{F}(U)$. The **support of a section** $s$ is the set $\operatorname{supp} s = \{ x \in U : s_x \ne 0 \}$.
 :::
 
-::: proposition prop:lrs-support (The support is closed)
+::: proposition prop:lrs-support (The support is closed) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{F}$ be a sheaf of abelian groups on $X$ and $s \in \mathcal{F}(U)$. Then $\operatorname{supp} s$ is closed in $U$, and $U \setminus \operatorname{supp} s$ is the largest open subset of $U$ on which $s$ is $0$. In particular $s = 0$ exactly when $\operatorname{supp} s = \varnothing$.
 :::
 

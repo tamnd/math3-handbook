@@ -52,6 +52,9 @@ Let $L$ be a semisimple Lie algebra over $\mathbb{C}$ and $x \in L$. The equatio
 Let $L$ be a semisimple Lie algebra over $\mathbb{C}$. An element $x \in L$ is a **semisimple element of a Lie algebra** when $\operatorname{ad} x$ is diagonalizable.
 :::
 
+::: lean def:ssla-semisimple-element
+:::
+
 So $x$ is semisimple exactly when $x_n = 0$. It is [[ad-nilpotent-element|ad-nilpotent]] (@def:nsol-ad-nilpotent) exactly when $x_s = 0$. Only $x = 0$ is both: an operator that is diagonalizable and nilpotent is $0$, and $\operatorname{ad}$ is injective.
 
 ## The parts of a matrix

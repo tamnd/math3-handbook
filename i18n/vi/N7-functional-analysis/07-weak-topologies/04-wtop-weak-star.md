@@ -1,7 +1,7 @@
 ---
 title: Tôpô yếu-sao
 source: content/N7-functional-analysis/07-weak-topologies/04-wtop-weak-star.md
-source_hash: "8876fbf7"
+source_hash: "642d4ce7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:wtop-weak-star (Tôpô yếu-sao)
 Cho $X$ là một không gian định chuẩn. **Tôpô yếu-sao** của $X^*$ là tôpô đầu của các ánh xạ $f \mapsto f(x)$, với $x \in X$. Một lưới $(f_\alpha)$ trong $X^*$ hội tụ yếu-sao tới $f$ nếu $f_\alpha(x) \to f(x)$ với mỗi $x \in X$.
+:::
+
+::: lean def:wtop-weak-star
 :::
 
 Như trong Mục 7.2, các tập
@@ -39,6 +42,9 @@ Cho $t_\alpha \to t$ là một lưới hội tụ trong $K$. Với mỗi $u \in 
 Với phần 2, $|u(s) - u(t)| \le 2 \lVert u \rVert_\infty$, nên $\lVert \delta_s - \delta_t \rVert \le 2$. Bổ đề Urysohn (@thm:ury-urysohn) cho một hàm liên tục $u \colon K \to [-1, 1]$ với $u(s) = 1$ và $u(t) = -1$. Khi đó $(\delta_s - \delta_t)(u) = 2$.
 :::
 
+::: lean prop:wtop-dirac
+:::
+
 Như vậy, trong $C[0, 1]^*$ các khối lượng điểm $\delta_{1/n}$ dần yếu-sao tới $\delta_0$, trong khi $\lVert \delta_{1/n} - \delta_0 \rVert = 2$ với mỗi $n$. @fig:wtop-dirac cho thấy một hàm $u$ và các giá trị $u(1/n)$.
 
 ::: figure fig:wtop-dirac {fig=n7-wtop-dirac width=0.95}
@@ -50,6 +56,9 @@ Một hàm liên tục $u$ trên $[0, 1]$, và các khối lượng điểm $\de
 ::: definition def:wtop-polar (Tập cực)
 Cho $A$ là một tập con của một không gian định chuẩn $X$. **Tập cực** của $A$ là
 $$ A^\circ = \{ f \in X^* : |f(x)| \le 1 \text{ với mỗi } x \in A \} . $$
+:::
+
+::: lean def:wtop-polar
 :::
 
 Tập cực là giao của các tập $\{ f : |f(x)| \le 1 \}$ với $x \in A$. Mỗi tập đó đều đóng yếu-sao và lồi, nên $A^\circ$ đóng yếu-sao và lồi. Một tập lớn hơn có tập cực nhỏ hơn. Tập cực của hình cầu đơn vị đóng là $\overline{B}_X^\circ = \overline{B}_{X^*}$, theo định nghĩa của chuẩn trên $X^*$. Tập cực của hình cầu $\{ \lVert x \rVert \le r \}$ là hình cầu $\{ \lVert f \rVert \le 1/r \}$.

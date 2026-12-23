@@ -8,6 +8,9 @@ A designer fixes the length $n$ and the number of errors to correct. This fixes 
 Let $q \ge 2$ and $1 \le d \le n$, and let $Q$ be an alphabet with $q$ letters. Then $A_q(n, d)$ is the largest number of words in a set $C \subseteq Q^n$ in which any two different words have distance at least $d$.
 :::
 
+::: lean def:cbd-aqnd
+:::
+
 The set $\{aa \dots a : a \in Q\}$ has $q$ words at distance $n$, so $A_q(n, d) \ge q$. A code of size $A_q(n, d)$ may have a minimum distance larger than $d$. But then some code of the same size has minimum distance exactly $d$ (@exr:cbd-exact-distance). So $A_q(n, d)$ is also the largest $M$ for which an $(n, M, d)_q$ code exists.
 
 Two cases are easy. For $d = 1$ all words are allowed, and $A_q(n, 1) = q^n$. For $d = n$ the words must differ in the first coordinate, so $A_q(n, n) = q$.

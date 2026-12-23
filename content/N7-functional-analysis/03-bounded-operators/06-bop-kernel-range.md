@@ -22,6 +22,9 @@ For the density, let $u \in L^2[0, 1]$ and $\varepsilon > 0$. Extend $u$ by $0$ 
 The constant $1$ is not in $R$. A continuous $F$ equal to $1$ almost everywhere is equal to $1$ everywhere, so $F(0) \ne 0$. A dense subspace that is closed is the whole space, so $R$ is not closed.
 :::
 
+::: lean prop:bop-volterra-range
+:::
+
 @fig:bop-range shows how functions of $R$ approach a function outside $R$. The step $u = \mathbb{1}_{[1/2, 1]}$ jumps at $\frac12$. The ramp $F_n$ is $0$ up to $\frac12$, rises linearly to $1$ at $\frac12 + \frac1n$, and stays $1$ after. Then $F_n = V f_n$ with $f_n = n \, \mathbb{1}_{[1/2, 1/2 + 1/n]}$, and $\lVert F_n - u \rVert^2 = \int_0^{1/n} (1 - n t)^2 \, dt = 1/(3n)$. So $F_n \to u$ in $L^2$, while $\lVert f_n \rVert = \sqrt{n} \to \infty$.
 
 ::: figure fig:bop-range {fig=n7-bop-range width=0.7}
@@ -42,6 +45,9 @@ Let $X$ be a Banach space, and let $T \in B(X, Y)$ be bounded below with the con
 
 ::: proof
 Let $T x_n \to y$ in $Y$. Then $\lVert x_n - x_m \rVert \le c^{-1} \lVert T x_n - T x_m \rVert$, so $(x_n)$ is a Cauchy sequence in $X$. It converges to some $x$, and $T x = \lim T x_n = y$ by continuity. So $y$ is in the range. The inverse $T^{-1}$ on the range is linear, and $\lVert T^{-1} y \rVert \le c^{-1} \lVert y \rVert$ for $y = T x$.
+:::
+
+::: lean thm:bop-closed-range
 :::
 
 The right shift has $\lVert S x \rVert = \lVert x \rVert$, so it is bounded below with $c = 1$. Its range $\{ x : x_1 = 0 \}$ is closed. The operator $M$ is not bounded below. The functions $f_n = \sqrt{n} \, \mathbb{1}_{[0, 1/n]}$ have $\lVert f_n \rVert = 1$ and $\lVert M f_n \rVert^2 = n \int_0^{1/n} x^2 \, dx = 1/(3 n^2)$. Nor is $V$: for $f_n(x) = \sqrt2 \cos(n \pi x)$, $\lVert f_n \rVert = 1$ and $V f_n = \sqrt2 \sin(n \pi x)/(n \pi)$ has the norm $1/(n\pi)$.

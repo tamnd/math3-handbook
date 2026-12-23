@@ -1,14 +1,14 @@
 ---
 title: "Khi nguyên lý không còn đúng"
 source: content/T5-local-fields/12-hasse-minkowski/07-lhmk-failure.md
-source_hash: "aceb248f"
+source_hash: "edf43f49"
 translator: agent
 reviewed_by: ""
 ---
 
 Với các dạng toàn phương, nếu có nghiệm tại mọi chỗ thì có nghiệm hữu tỉ. Điều này có đúng với các phương trình khác không? Chỉ cần tăng bậc thêm một chút là đã quá nhiều. Lind năm 1940 và Reichardt năm 1942 đã tìm ra ví dụ đầu tiên.
 
-::: theorem thm:lhmk-lind-reichardt (Lind và Reichardt)
+::: theorem thm:lhmk-lind-reichardt (Lind và Reichardt) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Phương trình
 $$ 2y^2 = x^4 - 17z^4 $$ {#eq:lhmk-lind}
 có nghiệm khác $(0, 0, 0)$ trong $\mathbb{R}$ và trong $\mathbb{Q}_p$ với mỗi số nguyên tố $p$. Nó không có nghiệm nào như vậy trong $\mathbb{Q}$.

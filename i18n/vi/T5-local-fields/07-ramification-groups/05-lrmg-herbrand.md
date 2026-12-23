@@ -1,7 +1,7 @@
 ---
 title: "Nhóm thương và hàm Herbrand"
 source: content/T5-local-fields/07-ramification-groups/05-lrmg-herbrand.md
-source_hash: "99cd50a4"
+source_hash: "d85eca82"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Lấy $L = \mathbb{Q}_2(\zeta_8)$ và $M = \mathbb{Q}_2(\sqrt2)$, với $\sqrt2 
 
 Ta tìm quy tắc biến $3$ thành $2$. Bước đầu tiên là một công thức cho hàm $i_{G/H}$ của $M/K$.
 
-::: proposition prop:lrmg-quotient-function (Hàm của nhóm thương)
+::: proposition prop:lrmg-quotient-function (Hàm của nhóm thương) {lean="none: chứng minh cần một phần tử sinh cho vành các số nguyên, mà thư viện này chưa phát biểu"}
 Với mỗi $s \in G/H$, ta có
 $$ i_{G/H}(s) = \frac1{e(L/M)} \sum_{\sigma \mapsto s} i_G(\sigma) , $$ {#eq:lrmg-quotient-sum}
 trong đó $\sigma$ chạy qua các phần tử của $G$ có ảnh là $s$.
@@ -53,7 +53,7 @@ Cấp của $G_1, G_2, G_3, G_4$ lần lượt là $4, 2, 2, 1$. Do đó $\varph
 Hàm Herbrand của $\mathbb{Q}_2(\zeta_8)/\mathbb{Q}_2$. Hệ số góc là $\frac1{[G_0 : G_u]}$. Nó thay đổi tại các điểm nhảy $u = 1$ và $u = 3$. Các giá trị ở đó là $1$ và $2$.
 :::
 
-::: lemma lem:lrmg-herbrand-sum (Hàm Herbrand dưới dạng một tổng)
+::: lemma lem:lrmg-herbrand-sum (Hàm Herbrand dưới dạng một tổng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mọi $u \geq -1$, ta có
 $$ \varphi_{L/K}(u) + 1 = \frac1{\lvert G_0 \rvert} \sum_{\sigma \in G} \min\bigl( i_G(\sigma), u + 1 \bigr) . $$ {#eq:lrmg-min-sum}
 :::
@@ -64,7 +64,7 @@ Cả hai vế đều là hàm liên tục theo $u$. Tại $u = 0$, tổng này �
 
 ## Định lý Herbrand
 
-::: theorem thm:lrmg-herbrand (Định lý Herbrand)
+::: theorem thm:lrmg-herbrand (Định lý Herbrand) {lean="none: chứng minh cần hàm của thương, mà thư viện này chưa phát biểu"}
 Cho $H$ là một nhóm con chuẩn tắc của $G$ với trường cố định $M$. Với mọi $u \geq -1$, ảnh của $G_u$ trong $G/H$ là
 $$ G_uH/H = (G/H)_{\varphi_{L/M}(u)} . $$ {#eq:lrmg-herbrand-theorem}
 :::
@@ -80,7 +80,7 @@ Phần còn lại là một chuỗi các khẳng định tương đương. Phầ
 
 Trong ví dụ trên, $\varphi_{L/M}$ là hàm Herbrand ứng với nhóm $H = \{1, \sigma_7\}$, có điểm nhảy $1$. Do đó $\varphi_{L/M}(3) = 1 + \frac12(3 - 1) = 2$. Đây chính là sự thay đổi từ $3$ sang $2$.
 
-::: proposition prop:lrmg-tower (Tháp mở rộng)
+::: proposition prop:lrmg-tower (Tháp mở rộng) {lean="none: chứng minh cần định lý Herbrand, mà thư viện này chưa phát biểu"}
 Cho $H$ là một nhóm con chuẩn tắc của $G$ với trường cố định $M$. Khi đó
 $$ \varphi_{L/K} = \varphi_{M/K} \circ \varphi_{L/M} , \qquad \psi_{L/K} = \psi_{L/M} \circ \psi_{M/K} . $$ {#eq:lrmg-tower}
 :::

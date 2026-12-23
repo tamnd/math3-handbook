@@ -36,7 +36,7 @@ In particular two schemes with isomorphic functors are isomorphic, and the isomo
 
 To give a morphism we need a map $X(T) \to Y(T)$ for every scheme $T$. Often we can describe $X(A)$ for a ring $A$, and $X(T)$ is less clear. The next theorem says that rings suffice. This is more than the Yoneda lemma, since $X$ need not be the spectrum of a ring. So $\operatorname{id}_X$ is not one of the allowed test points.
 
-::: theorem thm:fop-rings (Points with values in rings determine a morphism)
+::: theorem thm:fop-rings (Points with values in rings determine a morphism) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be a ring, and let $X$ and $Y$ be $k$-schemes. The map that sends $f$ to the family of the maps $X(A) \to Y(A)$, $s \mapsto f \circ s$, is a bijection from the $k$-morphisms $X \to Y$ to the natural transformations between the functors $A \mapsto X(A)$ and $A \mapsto Y(A)$ on $k$-algebras.
 :::
 

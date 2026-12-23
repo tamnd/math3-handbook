@@ -1,7 +1,7 @@
 ---
 title: Định lý luân phiên Fredholm
 source: content/N7-functional-analysis/09-compact-fredholm/05-fred-alternative.md
-source_hash: "4b6fd8e5"
+source_hash: "3cb33099"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $X$ là một không gian Banach, cho $T \in B(X)$ compact, và cho $z \in \
 
 1. Toán tử $z - T$ là đơn ánh khi và chỉ khi nó là toàn ánh. Khi đó nghịch đảo của nó bị chặn.
 2. Ta có $\dim \ker(z - T) = \dim \ker(z - T')$, và số này hữu hạn.
+:::
+
+::: lean thm:fred-alternative
 :::
 
 Đây là **định lý luân phiên Fredholm**: hoặc $(z - T) x = y$ có đúng một nghiệm với mỗi $y$, hoặc phương trình thuần nhất $(z - T) x = 0$ có một nghiệm khác không.
@@ -48,6 +51,9 @@ Lấy $z = 1$. Ảnh $R$ đóng theo @thm:fred-riesz.
 
 1. Nếu $y \in R$, thì $f(y) = 0$ với $f \in R^0$. Nếu $y \notin R$, thì $\operatorname{dist}(y, R) > 0$, và @prop:hahn-distance cho một $f \in R^0$ với $f(y) \ne 0$.
 2. Cho $x_1, \dots, x_k$ độc lập tuyến tính môđulô $R$. Trên $E = R + \operatorname{span}(x_1, \dots, x_k)$, phiếm hàm $\varphi_i(r + \sum_j a_j x_j) = a_i$ bị chặn. Nó là hợp của ánh xạ thương lên $E/R$, một không gian định chuẩn $k$ chiều vì $R$ đóng, với một tọa độ. Thác triển mỗi $\varphi_i$ lên $X$ theo @thm:hahn-norming. Các thác triển là $k$ phần tử độc lập tuyến tính của $R^0$. Vậy đối chiều của $R$ nhiều nhất là $\dim R^0$, một số hữu hạn theo @thm:fred-alternative. Bây giờ cho đối chiều bằng $k$, với $X = R \oplus \operatorname{span}(x_1, \dots, x_k)$. Mỗi $f \in R^0$ được xác định bởi $f(x_1), \dots, f(x_k)$, nên $\dim R^0 \le k$. Do đó đối chiều bằng $\dim R^0 = \dim \ker(I - T') = \dim \ker(I - T)$.
+:::
+
+::: lean prop:fred-solvability
 :::
 
 Trên một không gian Hilbert, đọc qua định lý Riesz-Fréchet như trong Mục 9.3, các phiếm hàm $f$ với $T' f = z f$ là các $\langle h, \cdot \rangle$ với $T^* h = \bar z h$. Vậy phần 1 của @prop:fred-solvability đòi hỏi $\langle h, y \rangle = 0$ với các $h$ này. Với toán tử $A$ của Mục 9.1 trên $L^2[0, 1]$, toán tử liên hợp $A^*$ có nhân $y x$, nên $A^* = A$. Với $z = \frac13$, hạt nhân của $\frac13 - A^*$ được sinh bởi $x$. Vậy $f - 3 A f = g$ có nghiệm khi và chỉ khi $\int_0^1 y \, g(y) \, dy = 0$, như Mục 9.1 đã thấy. Với $g = 2 - 3 x$ điều kiện này đúng, vì $\int_0^1 (2 y - 3 y^2) \, dy = 1 - 1 = 0$, và các nghiệm là $f = 2 + t x$ với $t \in \mathbb{K}$. Với $g = 1$ điều kiện sai.

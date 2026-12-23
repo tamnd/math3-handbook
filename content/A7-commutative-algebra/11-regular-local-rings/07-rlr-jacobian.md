@@ -20,6 +20,9 @@ $$ f = f(a) + \sum_{j=1}^n \frac{\partial f}{\partial x_j}(a)\, y_j + (\text{ter
 This holds for constants and for the $x_j$. If it holds for $f$ and $g$, then it holds for $f + g$, and for $fg$ by the product rule. So it holds for all polynomials. The change of variables from $x_j$ to $y_j$ moves $a$ to the origin, and the linear part of $f_i$ is the row $i$ of $J(a)$. Now apply @lem:rlr-linear.
 :::
 
+::: lean lem:rlr-rank
+:::
+
 The lemma allows any ideal, but it needs a point with coordinates in $k$. It describes one side of the comparison. The other side is the dimension of $A$.
 
 ## The criterion
@@ -34,6 +37,9 @@ and $X$ is regular at $a$ if and only if $\operatorname{rank} J(a) = n - d$.
 
 ::: proof
 Let $A$ be the local ring of $X$ at $a$. The ideal $I(X)$ is prime (@prop:nlst-varieties), so $k[X]$ is an affine domain. By @thm:nlst-dimension every maximal chain of primes in $k[X]$ has length $d$. A chain that ends in $\mathfrak{m}_a$ and cannot be refined is maximal, since it starts at $0$ and $\mathfrak{m}_a$ is a maximal ideal. So $\dim A = d$. By @lem:rlr-rank, $\operatorname{edim} A = n - \operatorname{rank} J(a)$. Now $d \le \operatorname{edim} A$ is the first claim, and equality is regularity.
+:::
+
+::: lean thm:rlr-jacobian
 :::
 
 This is the **Jacobian criterion**. The hypothesis on the $f_i$ cannot be dropped: they must generate the full ideal $I(X)$, and polynomials with the zero set $X$ are not enough. The equation $x^2 = 0$ in $k^1$ has the zero set $X = \{0\}$, of dimension $0$. Its derivative $2x$ vanishes at $0$, so the rank is $0$ and not $n - d = 1$. But $I(X) = (x)$, and the derivative of $x$ is $1$. The equation $x^2$ describes the ring $k[x]/(x^2)$, which is not regular. If polynomials $f_i$ with zero set $X$ have rank $n - d$ at $a$, then $X$ is still regular at $a$. Adding them to generators of $I(X)$ does not lower the rank. Only the converse fails.
@@ -85,6 +91,9 @@ Let $X \subseteq k^n$ be as in @thm:rlr-jacobian. The points where $X$ is singul
 
 ::: proof
 By @thm:rlr-jacobian, $X$ is singular at $a$ exactly when $\operatorname{rank} J(a) < n - d$. A matrix over a field has rank at least $r$ exactly when some $r$ rows and $r$ columns form an invertible matrix, since row rank and column rank agree (A1, @thm:row-rank-column-rank). So the condition says that all minors of size $n - d$ vanish at $a$. For $X = k^n$ the number $n - d$ is $0$. The empty minor is $1$, so there is no singular point.
+:::
+
+::: lean cor:rlr-singular-locus
 :::
 
 ::: example ex:rlr-umbrella (A line of singular points)

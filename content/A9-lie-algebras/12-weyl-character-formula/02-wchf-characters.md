@@ -12,6 +12,9 @@ $$ e^\mu e^\nu = e^{\mu + \nu} . $$
 With it $\mathbb{Z}[\Lambda]$ is a commutative ring with $1 = e^0$, the group ring of $\Lambda$.
 :::
 
+::: lean def:wchf-group-ring
+:::
+
 Here $e^\mu$ is a symbol, not a value of the exponential function. Let $x_i = e^{\omega_i}$. The fundamental weights are a basis of $\Lambda$ (@prop:hwm-lattice-basis). So $e^\mu$ with $\mu = \sum p_i\omega_i$ is the monomial $x_1^{p_1} \cdots x_\ell^{p_\ell}$. Therefore $\mathbb{Z}[\Lambda]$ is the ring of the polynomials in $x_1, \dots, x_\ell$ and their inverses. It lies in the field of rational functions, so it is an integral domain.
 
 The Weyl group acts on this ring by $w(e^\mu) = e^{w\mu}$. Each $w$ is an automorphism of the ring, because $w(\mu + \nu) = w\mu + w\nu$.
@@ -22,6 +25,9 @@ The Weyl group acts on this ring by $w(e^\mu) = e^{w\mu}$. Each $w$ is an automo
 Let $V$ be a $\mathfrak{g}$-module of finite dimension. Its **formal character** is
 $$ \operatorname{ch} V = \sum_{\mu \in \Lambda} (\dim V_\mu)\, e^\mu \in \mathbb{Z}[\Lambda] . $$
 For $\lambda \in \Lambda^+$ and $\mu \in \Lambda$ we write $m_\lambda(\mu) = \dim L(\lambda)_\mu$.
+:::
+
+::: lean def:wchf-formal-character
 :::
 
 By @prop:hwm-weights-integral all weights of $V$ are in $\Lambda$, so no weight is lost. The sum of the coefficients of $\operatorname{ch} V$ is $\dim V$.

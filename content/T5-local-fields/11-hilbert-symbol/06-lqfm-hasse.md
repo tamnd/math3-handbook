@@ -6,7 +6,7 @@ Over $\mathbb{Q}_2$ the rank and the discriminant do not decide the class of a f
 
 From now on $K$ is a local field of characteristic not $2$.
 
-::: theorem thm:lqfm-hasse-invariant (The product of the symbols)
+::: theorem thm:lqfm-hasse-invariant (The product of the symbols) {lean="none: the proof needs the chain lemma, which this library has not stated yet"}
 Let $\langle a_1, \dots, a_n \rangle$ and $\langle b_1, \dots, b_n \rangle$ be equivalent forms over a local field $K$ of characteristic not $2$. Then
 $$ \prod_{i < j}(a_i, a_j) = \prod_{i < j}(b_i, b_j) . $$ {#eq:lqfm-hasse}
 :::
@@ -38,7 +38,7 @@ The factor in the middle needs the bimultiplicative rule. With the sign of @pit:
 
 The invariant of an orthogonal sum is not the product of the invariants. There is a correction from the discriminants.
 
-::: proposition prop:lqfm-hasse-rules (Sums and multiples)
+::: proposition prop:lqfm-hasse-rules (Sums and multiples) {lean="none: the proof needs the invariance of the Hasse invariant, which this library has not stated yet"}
 Let $Q$ and $Q'$ be nondegenerate forms over $K$, let $Q$ have rank $n$, and let $c \in K^\times$. Then
 $$ \varepsilon(Q \perp Q') = \varepsilon(Q)\,\varepsilon(Q')\,\bigl( d(Q), d(Q') \bigr) , $$ {#eq:lqfm-hasse-sum}
 $$ d(cQ) = c^n d(Q) , \qquad \varepsilon(cQ) = \varepsilon(Q) \cdot (c, -1)^{\frac{n(n - 1)}2} \cdot \bigl( c, d(Q) \bigr)^{n - 1} . $$ {#eq:lqfm-hasse-scale}

@@ -1,7 +1,7 @@
 ---
 title: "Một hàm lớn đến đâu?"
 source: content/N13-harmonic-analysis/01-maximal-function/03-hmx-weak-spaces.md
-source_hash: "1231c639"
+source_hash: "ace0fb83"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Với $p \ge 1$ có một bất đẳng thức tam giác với thừa số $2$, 
 
 ## Một cận yếu cho các cận mạnh ở dưới
 
-::: proposition prop:hmx-kolmogorov (Bất đẳng thức Kolmogorov)
+::: proposition prop:hmx-kolmogorov (Bất đẳng thức Kolmogorov) {lean="none: thư viện này có các không gian Lp yếu, nhưng không có bất đẳng thức này"}
 Cho $0 < q < p < \infty$, cho $f \in L^{p,\infty}(\mu)$, và cho $E$ là một tập đo được với $\mu(E) < \infty$. Khi đó
 $$ \int_E |f|^q \, d\mu \le \frac{p}{p - q} \, \mu(E)^{1 - q/p} \, \lVert f \rVert_{p,\infty}^q . $$ {#eq:hmx-kolmogorov}
 :::

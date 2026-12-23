@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.65pt" height="178.17pt" viewBox="0 0 351.65 178.17">
 <!-- figure g12-lcor-opening from figs/G12/g12-lcor-opening.py, function opening; fig:lcor-opening -->
-<metadata id="m3-figure">{"name": "g12-lcor-opening", "source": "figs/G12/g12-lcor-opening.py", "function": "opening", "labels": ["fig:lcor-opening"], "sha256": "bd3ebfa14f8fa366849c2a66a0ea3e1b3854e46981e29d4788be18eaca8c2b7a"}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-opening", "source": "figs/G12/g12-lcor-opening.py", "function": "opening", "labels": ["fig:lcor-opening"], "sha256": "bd3ebfa14f8fa366849c2a66a0ea3e1b3854e46981e29d4788be18eaca8c2b7a", "alt": "On the left nine discs in three rows, for the angles from 0 to 720 degrees in steps of 90. A mark on the disc turns and is up at 0, 360 and 720 degrees. On the right a circle with an arrow. It starts at 1, passes k at 180 degrees, -1 at 360 degrees and -k at 540 degrees, and is back at 1 at 720 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

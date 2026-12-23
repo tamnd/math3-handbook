@@ -11,6 +11,9 @@ for all $a, b \in A$ and $z \in \mathbb{C}$. A **Banach *-algebra** is a Banach 
 $$ \lVert a^* a \rVert = \lVert a \rVert^2 \qquad (a \in A) . $$ {#eq:gelf-c-star}
 :::
 
+::: lean def:gelf-c-star
+:::
+
 An element $a$ is self-adjoint if $a^* = a$, normal if $a^* a = a a^*$, and unitary if $a^* a = a a^* = 1$. The unit is self-adjoint, since $1^*$ is a unit: $1^* a = (a^* 1)^* = a$, and in the same way $a 1^* = a$. Each $a$ is $a = h + i k$ with the self-adjoint elements
 $$ h = \tfrac12 (a + a^*) , \qquad k = \tfrac{1}{2 i} (a - a^*) . $$
 If $a$ is invertible, then $a^*$ is invertible, with $(a^*)^{-1} = (a^{-1})^*$. So $\sigma(a^*) = \{ \overline{z} : z \in \sigma(a) \}$.
@@ -45,6 +48,9 @@ $$ \lVert a^{2^k} \rVert^2 = \lVert (a^* a)^{2^k} \rVert = \lVert a^* a \rVert^{
 Along $n = 2^k$, @prop:gelf-radius gives $r(a) = \lVert a \rVert$.
 :::
 
+::: lean prop:gelf-self-adjoint-real
+:::
+
 Part 2 shows that the norm of a C*-algebra is determined by its algebra: $\lVert a \rVert^2 = \lVert a^* a \rVert = r(a^* a)$, and the spectral radius uses only products and inverses.
 
 ## Stone-Weierstrass for complex functions
@@ -57,6 +63,9 @@ Let $K$ be a compact Hausdorff space, and let $\mathcal{B}$ be a self-adjoint su
 
 ::: proof
 Let $\mathcal{B}_{\mathbb{R}}$ be the set of the real functions in $\mathcal{B}$. It is a real subalgebra of the real $C(K)$, and it contains the real constants. For $f \in \mathcal{B}$, $\operatorname{Re} f = \frac12 (f + \overline{f})$ and $\operatorname{Im} f = \operatorname{Re}(- i f)$ lie in $\mathcal{B}_{\mathbb{R}}$. If $f(s) \ne f(t)$, then $\operatorname{Re} f$ or $\operatorname{Im} f$ takes different values at $s$ and $t$. So $\mathcal{B}_{\mathbb{R}}$ separates points, and it is dense in the real $C(K)$ by @thm:wtop-de-branges. Let $g \in C(K)$ and $\varepsilon > 0$. Take $u, v \in \mathcal{B}_{\mathbb{R}}$ with $\lVert \operatorname{Re} g - u \rVert_\infty < \varepsilon$ and $\lVert \operatorname{Im} g - v \rVert_\infty < \varepsilon$. Then $u + i v \in \mathcal{B}$ and $\lVert g - (u + i v) \rVert_\infty < 2 \varepsilon$.
+:::
+
+::: lean lem:gelf-complex-sw
 :::
 
 The lemma fails without self-adjointness. The disc algebra contains the constants and separates the points of $\overline{\mathbb{D}}$, since it contains $u(z) = z$. It is closed, and it is not all of $C(\overline{\mathbb{D}})$ (by the same method as in @exr:gelf-not-dense).
@@ -73,6 +82,9 @@ Let $A$ be a commutative C*-algebra with unit. Then the Gelfand transform $a \ma
 First, $\varphi(a^*) = \overline{\varphi(a)}$ for each character $\varphi$. Write $a = h + i k$ with $h, k$ self-adjoint. By @lem:gelf-character-norm and part 1 of @prop:gelf-self-adjoint-real, $\varphi(h) \in \sigma(h) \subseteq \mathbb{R}$, and $\varphi(k)$ is real too. So $\varphi(a^*) = \varphi(h - i k) = \varphi(h) - i \varphi(k) = \overline{\varphi(a)}$. This is $\widehat{a^*} = \overline{\hat{a}}$.
 
 Each element of $A$ is normal, since $A$ is commutative. By part 3 of @thm:gelf-transform and part 2 of @prop:gelf-self-adjoint-real, $\lVert \hat{a} \rVert_\infty = r(a) = \lVert a \rVert$. So the transform keeps the norm, and it is one to one. Its range $\mathcal{B}$ is complete, so it is closed in $C(\Delta(A))$. By part 1 of @thm:gelf-transform and the first step, $\mathcal{B}$ is a self-adjoint subalgebra that contains the constants. It separates points: if $\varphi \ne \psi$, then $\hat{a}(\varphi) = \varphi(a) \ne \psi(a) = \hat{a}(\psi)$ for some $a$. By @lem:gelf-complex-sw, $\mathcal{B}$ is dense, so $\mathcal{B} = C(\Delta(A))$.
+:::
+
+::: lean thm:gelf-naimark
 :::
 
 The theorem gives the converse of example 3. Each commutative C*-algebra with unit is $C(K)$ for a compact Hausdorff space $K$, and $K = \Delta(A)$ is determined by the algebra, by @prop:gelf-ck-characters.

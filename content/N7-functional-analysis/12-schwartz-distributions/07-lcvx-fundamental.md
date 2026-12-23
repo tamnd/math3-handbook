@@ -8,6 +8,9 @@ Let $L = \sum_{|\alpha| \le k} a_\alpha \partial^\alpha$ be a differential opera
 A **fundamental solution of a differential operator** $L$ with constant coefficients on $\mathbb{R}^n$ is a distribution $E \in \mathcal{D}'(\mathbb{R}^n)$ with $L E = \delta$.
 :::
 
+::: lean def:lcvx-fundamental
+:::
+
 By @prop:lcvx-heaviside, $H$ is a fundamental solution of $d/dx$, and $\frac12 |x|$ is one of $d^2/dx^2$. If $L h = 0$, then $E + h$ is another one, for example $\frac12 |x| + a x + b$ for $d^2/dx^2$.
 
 ## The Laplacian in the plane and in space

@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ như hàm tử"
 source: content/G13-schemes/12-functor-of-points/02-fop-yoneda.md
-source_hash: "7fa8004c"
+source_hash: "a2347d06"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Một cấu xạ $f : X \to Y$ và tác dụng của nó trên các điểm. V�
 
 Muốn cho một cấu xạ, ta cần một ánh xạ $X(T) \to Y(T)$ với mọi lược đồ $T$. Thường thì ta mô tả được $X(A)$ với một vành $A$, còn $X(T)$ thì ít rõ ràng hơn. Định lý tiếp theo nói rằng các vành là đủ. Điều này mạnh hơn bổ đề Yoneda, vì $X$ không nhất thiết là phổ của một vành. Vậy $\operatorname{id}_X$ không phải là một trong các điểm thử được phép dùng.
 
-::: theorem thm:fop-rings (Các điểm với giá trị trong các vành xác định một cấu xạ)
+::: theorem thm:fop-rings (Các điểm với giá trị trong các vành xác định một cấu xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $k$ là một vành, và cho $X$ và $Y$ là các $k$-lược đồ. Ta gửi $f$ đến họ các ánh xạ $X(A) \to Y(A)$, $s \mapsto f \circ s$. Đây là một song ánh từ các $k$-cấu xạ $X \to Y$ đến các phép biến đổi tự nhiên giữa các hàm tử $A \mapsto X(A)$ và $A \mapsto Y(A)$ trên các $k$-đại số.
 :::
 

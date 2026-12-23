@@ -22,7 +22,7 @@ Euler treated $n = 3$ in his Algebra of 1770 [@euler1770]. His proof is a descen
 
 ## Kummer and the cyclotomic integers
 
-For an odd prime $p$ let $\zeta$ be a complex $p$th root of unity. Then
+For an odd prime $p$ let $\zeta \neq 1$ be a complex $p$th root of unity. Then
 $$
 x^p + y^p = (x + y)(x + \zeta y)(x + \zeta^2 y) \cdots (x + \zeta^{p - 1} y) .
 $$

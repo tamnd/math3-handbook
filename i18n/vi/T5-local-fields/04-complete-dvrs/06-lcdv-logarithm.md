@@ -1,7 +1,7 @@
 ---
 title: "Lôgarit và hàm mũ"
 source: content/T5-local-fields/04-complete-dvrs/06-lcdv-logarithm.md
-source_hash: "d3ba2716"
+source_hash: "de8de9dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ hội tụ, và nó xác định **hàm mũ p-adic**. Đối với $\mathbb{Q}_p
 Định giá $n\,v(x) - v(n)$ của các số hạng $x^n/n$ theo $n$. Bên trái: $\mathbb{Q}_5$ với $v(x) = 1$. Số hạng đầu tiên có định giá nhỏ nhất, và không có số hạng nào khác đạt tới giá trị đó. Bên phải: $\mathbb{Q}_2$ với $v(x) = 1$. Hai số hạng $n = 1$ và $n = 2$ đều có định giá $1$, và chúng có thể triệt tiêu nhau.
 :::
 
-::: theorem thm:lcdv-log-exp (Lôgarit và hàm mũ)
+::: theorem thm:lcdv-log-exp (Lôgarit và hàm mũ) {lean="none: Mathlib không có lôgarit p-adic, cũng không có hàm mũ p-adic"}
 1. $\log: U_K^{(1)} \to K$ là một đồng cấu liên tục: $\log(uw) = \log u + \log w$.
 2. Với mỗi số nguyên $n > \frac e{p - 1}$, lôgarit là một đẳng cấu của các nhóm tôpô $U_K^{(n)} \to \mathfrak{m}_K^n$, và ánh xạ ngược của nó là $\exp$. Với $u \in U_K^{(n)}$, ta có $v(\log u) = v(u - 1)$.
 3. Hạt nhân của $\log$ trên $U_K^{(1)}$ là nhóm các căn của đơn vị trong $K$ có cấp là một lũy thừa của $p$.

@@ -1,7 +1,7 @@
 ---
 title: "Tích chập, đạo hàm và sự giảm"
 source: content/N8-fourier-analysis/05-fourier-transform/03-ftr-convolution.md
-source_hash: "23fa965b"
+source_hash: "85b036b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $f, g \in L^1(\mathbb{R}^n)$. Khi đó $\widehat{f * g}(\xi) = \hat f(\xi) \
 ::: proof
 Hàm $(x, y) \mapsto f(x - y) g(y) e^{-2\pi i x \cdot \xi}$ khả tích trên $\mathbb{R}^n \times \mathbb{R}^n$, vì theo định lý Tonelli (@thm:fub-tonelli), tích phân của môđun của nó bằng $\lVert f \rVert_1 \lVert g \rVert_1$. Theo @thm:fub-fubini, ta có thể lấy tích phân theo $x$ trước. Viết $e^{-2\pi i x \cdot \xi} = e^{-2\pi i (x - y) \cdot \xi} e^{-2\pi i y \cdot \xi}$ và thế $x = z + y$,
 $$ \widehat{f * g}(\xi) = \int_{\mathbb{R}^n} g(y) \, e^{-2\pi i y \cdot \xi} \Big( \int_{\mathbb{R}^n} f(z) \, e^{-2\pi i z \cdot \xi} \, dz \Big) dy = \hat f(\xi) \, \hat g(\xi) . $$
+:::
+
+::: lean thm:ftr-convolution
 :::
 
 Tích chập không có phần tử đơn vị trong $L^1(\mathbb{R}^n)$. Nếu $f * u = f$ với mọi $f$ thì $\hat f \hat u = \hat f$, và với $f(x) = e^{-\pi |x|^2}$, có biến đổi không có không điểm nào, điều này buộc $\hat u = 1$. Điều đó mâu thuẫn với @thm:ftr-riemann-lebesgue. Mục 5.6 thay phần tử đơn vị bằng một họ các hàm Gauss, như Chương 2 đã thay nó bằng các nhân tốt.
@@ -34,6 +37,9 @@ $$ \int_{\mathbb{R}} \partial_1 f(t, x') \, e^{-2\pi i t \xi_1} \, dt = 2\pi i \
 Nhân với $e^{-2\pi i x' \cdot \xi'}$ và lấy tích phân theo $x'$.
 
 Phần 2. Đạo hàm của $f(x) e^{-2\pi i x \cdot \xi}$ theo $\xi_j$ là $-2\pi i x_j f(x) e^{-2\pi i x \cdot \xi}$, có môđun $2\pi |x_j f(x)|$, một hàm trội khả tích không phụ thuộc vào $\xi$. Theo @thm:mct-parameter-derivative, ta có thể lấy đạo hàm dưới dấu tích phân. Đạo hàm là $\hat g$, và nó liên tục theo @thm:ftr-riemann-lebesgue.
+:::
+
+::: lean prop:ftr-derivative
 :::
 
 Lặp lại hai phần này cho các quy tắc với đa chỉ số. Với $\alpha = (\alpha_1, \dots, \alpha_n)$, viết $x^\alpha = x_1^{\alpha_1} \cdots x_n^{\alpha_n}$, $\partial^\alpha = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n}$ và $|\alpha| = \alpha_1 + \dots + \alpha_n$. Nếu $f$ thuộc lớp $C^k$ và $\partial^\alpha f \in L^1$ với $|\alpha| \le k$ thì

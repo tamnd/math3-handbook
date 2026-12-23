@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay tam phân"
 source: content/D5-coding-theory/03-hamming-golay/06-hgol-ternary.md
-source_hash: "bfcf78a9"
+source_hash: "bdbd6627"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ $$ S = \begin{bmatrix} 0 & 1 & 1 & 1 & 1 & 1 \\ 1 & 0 & 1 & 2 & 2 & 1 \\ 1 & 1 &
 **Mã Golay tam phân mở rộng** $\mathcal{G}_{12}$ là mã trên $\mathbb{F}_3$ có ma trận sinh $[\, I_6 \mid S \,]$. **Mã Golay tam phân** $\mathcal{G}_{11}$ là mã thu được từ $\mathcal{G}_{12}$ bằng cách đục lỗ tại vị trí 12.
 :::
 
+::: lean def:hgol-ternary-golay
+:::
+
 ::: proposition prop:hgol-ternary-self-dual (Mã Golay tam phân mở rộng là tự đối ngẫu)
 Ma trận $S$ đối xứng, và $S S^{\mathsf T} = -I_6$ trên $\mathbb{F}_3$. Mã $\mathcal{G}_{12}$ là một mã $[12, 6]_3$ tự đối ngẫu, và mọi trọng số của nó đều chia hết cho 3.
 :::
@@ -29,6 +32,9 @@ Ma trận đối xứng vì $\chi(-a) = \chi(a)$ với mọi $a$ modulo 5.
 Hãy tính tích của các hàng, xem các phần tử $0, 1, -1$ là số nguyên. Mỗi hàng có năm phần tử khác không, nên tích của nó với chính nó bằng 5. Tích của hàng 0 với một hàng $i \ge 1$ là $\chi(0) + \dots + \chi(4) = 0$. Với hai hàng $i \ne i'$ có $i, i' \ge 1$, cột đầu tiên cho 1. Phần còn lại cho $\sum_x \chi(x) \chi(x + a)$ với $a = i - i'$. Các giá trị $\chi(0), \dots, \chi(4)$ là $0, 1, -1, -1, 1$. Với $a = 1$, tổng là $0 - 1 + 1 - 1 + 0 = -1$. Với $a = 2$, tổng là $0 - 1 - 1 + 0 + 1 = -1$. Các tổng với $a = 4$ và $a = 3$ cũng như vậy, nhờ phép thế $x \mapsto x - a$. Vậy tích của hai hàng là $1 - 1 = 0$. Gộp lại, $S S^{\mathsf T} = 5 I$, và $5 = -1$ trong $\mathbb{F}_3$.
 
 Vậy ma trận sinh $G = [\, I \mid S \,]$ có $G G^{\mathsf T} = I + S S^{\mathsf T} = 0$, và $k = 6 = 12/2$. Mã là tự đối ngẫu. Mỗi chữ cái khác không có bình phương bằng 1 trong $\mathbb{F}_3$, nên $c \cdot c$ bằng $\operatorname{wt}(c)$ modulo 3. Tích này bằng 0, nên 3 chia hết trọng số.
+:::
+
+::: lean prop:hgol-ternary-self-dual
 :::
 
 ## Các khoảng cách 6 và 5

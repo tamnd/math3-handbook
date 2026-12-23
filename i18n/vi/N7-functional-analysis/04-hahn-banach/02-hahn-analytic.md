@@ -1,7 +1,7 @@
 ---
 title: Dạng giải tích
 source: content/N7-functional-analysis/04-hahn-banach/02-hahn-analytic.md
-source_hash: "d9451717"
+source_hash: "7dd7a3dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chuẩn của một mở rộng được kiểm soát bởi bất đẳng thức
 Cho $X$ là một không gian vectơ thực. Một **phiếm hàm dưới tuyến tính** trên $X$ là một ánh xạ $p \colon X \to \mathbb{R}$ với
 $$ p(x + y) \le p(x) + p(y) \quad \text{và} \quad p(t x) = t \, p(x) $$
 với mọi $x, y \in X$ và mọi số thực $t \ge 0$.
+:::
+
+::: lean def:hahn-sublinear
 :::
 
 Một nửa chuẩn trên $X$ là một ánh xạ $p \colon X \to [0, \infty)$ với $p(x + y) \le p(x) + p(y)$ và $p(t x) = |t| \, p(x)$. Nó giống một chuẩn, nhưng cho phép $p(x) = 0$ với $x \ne 0$. Mỗi nửa chuẩn là dưới tuyến tính, nên mỗi chuẩn là dưới tuyến tính. Mỗi phiếm hàm tuyến tính là dưới tuyến tính. Trên $\mathbb{R}^n$, ánh xạ $p(x) = \max(x_1, \dots, x_n)$ là dưới tuyến tính, và nó nhận các giá trị âm. Trên $\ell^\infty$, ánh xạ $p(x) = \limsup_k x_k$ là dưới tuyến tính, vì giới hạn trên của một tổng không vượt quá tổng các giới hạn trên. Tổng của hai phiếm hàm dưới tuyến tính là dưới tuyến tính, và giá trị lớn nhất của chúng cũng vậy.
@@ -42,6 +45,9 @@ $$ f(y) + f(z) = f(y + z) \le p(y + z) = p\big( (y - x_0) + (z + x_0) \big) \le 
 Vậy $f(y) - p(y - x_0) \le p(z + x_0) - f(z)$. Vế trái không phụ thuộc vào $z$, và vế phải không phụ thuộc vào $y$. Lấy cận trên đúng theo $y$ và cận dưới đúng theo $z$. Mỗi vế bị chặn bởi một giá trị thực của vế kia, nên $a$ và $b$ là số thực, và $a \le b$.
 
 Mỗi vectơ của $M + \mathbb{R} x_0$ có đúng một dạng $m + t x_0$ với $m \in M$, vì $x_0 \notin M$. Vậy $F$ xác định tốt và tuyến tính. Điều kiện $F \le p$ nói rằng $f(m) + t c \le p(m + t x_0)$ với mọi $m \in M$ và mọi số thực $t$. Với $t = 0$, đây là $f \le p$ trên $M$, điều này đúng. Với $t > 0$, chia cho $t$ và đặt $z = m/t$. Điều kiện trở thành $f(z) + c \le p(z + x_0)$ với mọi $z \in M$, tức là $c \le b$. Với $t < 0$, chia cho $s = -t > 0$ và đặt $y = m/s$. Điều kiện trở thành $f(y) - c \le p(y - x_0)$ với mọi $y \in M$, tức là $c \ge a$. Vậy $F \le p$ đúng khi $a \le c \le b$.
+:::
+
+::: lean prop:hahn-one-step
 :::
 
 Với ví dụ mở đầu, lấy $X = \mathbb{R}^2$, $M$ là trục thứ nhất, $f(t, 0) = t$, $x_0 = (0, 1)$ và $p$ là chuẩn. Với $z = y = (t, 0)$, hai cận là
@@ -122,6 +128,9 @@ Cho $\mathcal{C}$ là một xích trong $\mathcal{P}$. Nếu $\mathcal{C}$ rỗn
 Theo bổ đề Zorn, $\mathcal{P}$ có một phần tử tối đại $(N, g)$. Giả sử $N \ne X$, và cho $x_0 \in X$ với $x_0 \notin N$. @prop:hahn-one-step mở rộng $g$ lên $N + \mathbb{R} x_0$ mà vẫn nằm dưới $p$. Điều này cho một phần tử lớn hơn của $\mathcal{P}$, mâu thuẫn với tính tối đại. Vậy $N = X$, và $F = g$ là phiếm hàm cần tìm.
 :::
 
+::: lean thm:hahn-dominated
+:::
+
 @thm:hahn-dominated là **định lý Hahn-Banach** ở dạng giải tích. Chứng minh không cho công thức nào cho $F$, và nói chung $F$ không duy nhất.
 
 ## Không gian khả li
@@ -136,6 +145,9 @@ Cho $X$ là một không gian định chuẩn khả li, $M$ là một không gia
 Đặt $p(x) = \lVert f \rVert \lVert x \rVert$. Khi đó $p$ dưới tuyến tính và $f \le p$ trên $M$. Cho $(x_n)_{n \ge 1}$ là một dãy trù mật trong $X$. Đặt $M_0 = M$ và $f_0 = f$, và đặt $M_n = M_{n-1} + \mathbb{R} x_n$. Nếu $x_n \in M_{n-1}$, đặt $f_n = f_{n-1}$. Nếu không, cho $f_n$ là mở rộng của @prop:hahn-one-step với $c = b$, đầu mút trên của khoảng. Khi đó $f_n \le p$ trên $M_n$, và $f_n = f_{n-1}$ trên $M_{n-1}$.
 
 Hợp $D$ của các không gian con $M_n$ là một không gian con, và các $f_n$ xác định một phiếm hàm tuyến tính $F_0$ duy nhất trên $D$ với $F_0 \le p$. Vậy $|F_0(x)| \le \lVert f \rVert \lVert x \rVert$ trên $D$. Không gian con $D$ chứa mọi $x_n$, nên nó trù mật trong $X$. Theo Mục 4.1, $F_0$ có một mở rộng $F \in X^*$ với $\lVert F \rVert = \lVert F_0 \rVert \le \lVert f \rVert$. Ngoài ra $\lVert F \rVert \ge \lVert f \rVert$, vì $F$ mở rộng $f$. Mỗi bước dùng một quy tắc, không dùng một sự lựa chọn, nên không có dạng nào của tiên đề chọn tham gia vào.
+:::
+
+::: lean prop:hahn-separable-case
 :::
 
 ## Không gian phức
@@ -154,6 +166,9 @@ $$ F(x) = U(x) - i \, U(i x) . $$
 
 Cho $x \in X$, và viết $F(x) = |F(x)| e^{i \theta}$ với $\theta$ thực. Khi đó $F(e^{-i \theta} x) = |F(x)|$ là số thực, nên nó bằng phần thực $U(e^{-i \theta} x)$ của nó. Do đó
 $$ |F(x)| = U(e^{-i \theta} x) \le p(e^{-i \theta} x) = p(x) . $$
+:::
+
+::: lean thm:hahn-complex
 :::
 
 Mọi kết quả của các mục tiếp theo đều có dạng phức, với cùng các chứng minh và định lý này thay cho @thm:hahn-dominated. Ta chỉ dùng vô hướng thực.

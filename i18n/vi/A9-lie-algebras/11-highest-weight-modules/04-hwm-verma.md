@@ -1,7 +1,7 @@
 ---
 title: "Môđun Verma"
 source: content/A9-lie-algebras/11-highest-weight-modules/04-hwm-verma.md
-source_hash: "1c7c5853"
+source_hash: "a7923397"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,6 +67,9 @@ Cơ sở $y^av_\lambda$ gồm các vectơ trọng. Để tìm bội của một 
 
 ::: definition def:hwm-partition-function (Hàm phân hoạch Kostant)
 Với $\gamma \in H^*$ gọi $p(\gamma)$ là số các họ $(a_\beta)_{\beta \in \Phi^+}$ các số nguyên $a_\beta \geq 0$ với $\sum_{\beta \in \Phi^+} a_\beta\beta = \gamma$. Hàm $p$ là **hàm phân hoạch Kostant** của $\Phi^+$.
+:::
+
+::: lean def:hwm-partition-function
 :::
 
 Vậy $p(0) = 1$, do họ các số không, và $p(\gamma) = 0$ nếu $\gamma \notin Q^+$.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/N2-multivariable-calculus/15-stokes-gauss/exercises.md
-source_hash: "355620f6"
+source_hash: "1ceeffa1"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,6 +117,9 @@ Một dây dẫn thẳng dài dọc theo trục $z$ mang một dòng điện. Sa
 
 ::: exercise exr:sg-gauss-lean {level=3 lean=true}
 Mathlib chứng minh định lý divergence trên một hộp trong $\mathbb{R}^{n+1}$ dưới tên `MeasureTheory.integral_divergence_of_hasFDerivAt_off_countable` [@mathlib2026]. Trong phát biểu này, không gian là `Fin (n + 1) → ℝ`, hộp là `Set.Icc a b`, và trường là một hàm `f` duy nhất nhận giá trị trong `Fin (n + 1) → E`, cùng với đạo hàm `f'` của nó. Số hạng biên là một tổng theo các tọa độ `i` của hiệu các tích phân trên hai mặt vuông góc với `i`, được viết bằng `Fin.insertNth` và `Fin.succAbove`. Biến thể có dấu phẩy trên nhận một họ hàm, mỗi hàm cho một tọa độ. Các giả thiết cho phép một tập đếm được các điểm mà tại đó trường không có đạo hàm. Dùng định lý với $n = 2$ và tập rỗng các điểm xấu để phát biểu và chứng minh @thm:gauss-box trong Lean, cho một trường thuộc lớp $C^1$ trên toàn bộ $\mathbb{R}^3$.
+:::
+
+::: lean exr:sg-gauss-lean
 :::
 
 ::: exercise exr:sg-gauss-charge {level=4 source=gauss1813}

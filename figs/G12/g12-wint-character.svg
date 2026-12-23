@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.37pt" height="225.63pt" viewBox="0 0 195.37 225.63">
 <!-- figure g12-wint-character from figs/G12/g12-wint-character.py, function picture; fig:wint-character -->
-<metadata id="m3-figure">{"name": "g12-wint-character", "source": "figs/G12/g12-wint-character.py", "function": "picture", "labels": ["fig:wint-character"], "sha256": "ad71a1d73356546cb8f49a9f40a22e968f0e579f01c1cb4b85b181ba5b1eafca"}</metadata>
+<metadata id="m3-figure">{"name": "g12-wint-character", "source": "figs/G12/g12-wint-character.py", "function": "picture", "labels": ["fig:wint-character"], "sha256": "ad71a1d73356546cb8f49a9f40a22e968f0e579f01c1cb4b85b181ba5b1eafca", "alt": "A triangle with 8 at each corner and -1 at the point in the middle. Closed curves run around the middle, and arcs run around each corner. Their ends on one side carry the numbers 6, 4, 2, 0, 2, 4 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

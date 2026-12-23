@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C1-numerical-analysis/08-iterative-methods/solutions.md
-source_hash: "198914bc"
+source_hash: "30b11525"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ $A = (1 - a) I + a J$, trong đó $J$ là ma trận gồm toàn số một, có 
 ::: solution exr:itm-gs-1d
 1. $(D - L)^{-1} = \begin{pmatrix} \frac{1}{2} & 0 & 0 \\ \frac{1}{4} & \frac{1}{2} & 0 \\ \frac{1}{8} & \frac{1}{4} & \frac{1}{2} \end{pmatrix}$ và $G_{GS} = \begin{pmatrix} 0 & \frac{1}{2} & 0 \\ 0 & \frac{1}{4} & \frac{1}{2} \\ 0 & \frac{1}{8} & \frac{1}{4} \end{pmatrix}$.
 2. Khai triển theo cột thứ nhất, các trị riêng là 0 và các trị riêng của $\begin{pmatrix} \frac{1}{4} & \frac{1}{2} \\ \frac{1}{8} & \frac{1}{4} \end{pmatrix}$, ma trận có vết $\frac{1}{2}$ và định thức 0. Vậy chúng là 0, 0 và $\frac{1}{2}$. Các trị riêng của $G_J$ là $\frac{\sqrt{2}}{2}$, 0 và $-\frac{\sqrt{2}}{2}$, và $(\pm\frac{\sqrt{2}}{2})^{2} = \frac{1}{2}$.
-3. Hệ thức chỉ nói về các $\lambda$ khác không, và $\mu = 0$ sẽ cho $\lambda = 0$. Trị riêng 0 của $G_{GS}$ có bội 2: cột thứ nhất bằng không, vì giá trị cũ của $x_1$ không bao giờ được dùng, và hạng của $G_{GS}$ là 2.
+3. Hệ thức chỉ nói về các $\lambda$ khác không, và $\mu = 0$ sẽ cho $\lambda = 0$. Trị riêng 0 của $G_{GS}$ có bội đại số 2, theo phần 2. Một số 0 đến từ cột thứ nhất, cột này bằng không vì giá trị cũ của $x_1$ không bao giờ được dùng, và số 0 kia đến từ khối $2 \times 2$ có định thức bằng 0. Hạng của $G_{GS}$ là 2, nên không gian riêng của 0 chỉ có chiều 1.
 :::
 
 ::: solution exr:itm-sor-two

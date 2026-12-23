@@ -1,7 +1,7 @@
 ---
 title: Định lý Riesz-Fréchet
 source: content/N7-functional-analysis/02-hilbert-spaces/04-hilb-riesz.md
-source_hash: "67626b8e"
+source_hash: "46aff9bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ $$ 0 = \langle z, f(x) z - f(z) x \rangle = f(x) \lVert z \rVert^2 - f(z) \langl
 Về chuẩn, bất đẳng thức Cauchy-Schwarz cho $|f(x)| \le \lVert y \rVert \lVert x \rVert$, nên $\lVert f \rVert \le \lVert y \rVert$. Và $f(y) = \langle y, y \rangle = \lVert y \rVert^2$, nên $\lVert f \rVert \ge \lVert y \rVert$ khi $y \ne 0$.
 :::
 
+::: lean thm:hilb-riesz-frechet
+:::
+
 Đây là **định lý Riesz-Fréchet**. Ta gọi $y$ là vectơ của $f$. Trong mặt phẳng, hạt nhân của $3 x_1 + 4 x_2$ là đường thẳng sinh bởi $(4, -3)$, vectơ $z = (3, 4)$ trực giao với nó, và $f(z) = 25 = \lVert z \rVert^2$, nên $y = z$.
 
 Vectơ $y$ trong định lý nằm ở vị trí thứ nhất, nơi tích trong tuyến tính liên hợp. Trên $\mathbb{C}^2$, phiếm hàm $f(z) = i z_1 + z_2$ có vectơ $y = (-i, 1)$, vì $\langle y, z \rangle = \overline{-i} \, z_1 + z_2 = i z_1 + z_2$.
@@ -40,6 +43,9 @@ Cho $H$ là một không gian Hilbert, và cho $J$ biến $y \in H$ thành phi�
 
 ::: proof
 $J$ là toàn ánh và đơn ánh theo định lý, và nó bảo toàn chuẩn theo định lý. Tính tuyến tính liên hợp chính là tính tuyến tính liên hợp của tích trong ở vị trí thứ nhất.
+:::
+
+::: lean cor:hilb-dual
 :::
 
 Chương 3 gọi không gian các phiếm hàm này là không gian đối ngẫu của $H$. Vậy không gian đối ngẫu của một không gian Hilbert là một bản sao của chính không gian đó, với các vô hướng được lấy liên hợp khi $\mathbb{K} = \mathbb{C}$.
@@ -54,6 +60,9 @@ Cho $M$ là một không gian con đóng của một không gian Hilbert $H$, v�
 
 ::: proof
 $M$ đóng trong một không gian đầy đủ, nên nó là một không gian Hilbert. Cho $y \in M$ là vectơ của $g$ trong $M$. Khi đó $F(x) = \langle y, x \rangle$ trùng với $g$ trên $M$, và $\lVert F \rVert = \lVert y \rVert = \lVert g \rVert$. Vì $y \in M$, ta có $\langle y, x \rangle = \langle y, P_M x \rangle$, nên $F = g \circ P_M$. Cho $F'$ là một mở rộng khác với cùng chuẩn, và $w$ là vectơ của nó trong $H$. Khi đó $\langle w - y, m \rangle = 0$ với mọi $m \in M$, nên $w - y \in M^\perp$. Theo @thm:hilb-decomposition, $\lVert w \rVert^2 = \lVert y \rVert^2 + \lVert w - y \rVert^2$. Vì $\lVert w \rVert = \lVert y \rVert$, ta được $w = y$.
+:::
+
+::: lean prop:hilb-extension
 :::
 
 Ví dụ, cho $M$ là đường thẳng sinh bởi $(1, 1)$ trong $\mathbb{R}^2$, và $g(t, t) = t$. Vectơ của $g$ trong $M$ là $y = (\frac12, \frac12)$, vì $\langle y, (t, t) \rangle = t$. Vậy $\lVert g \rVert = \frac{1}{\sqrt 2}$, và mở rộng là $F(x) = \frac12 (x_1 + x_2)$. Mở rộng $x \mapsto x_1$ cũng trùng với $g$ trên $M$, nhưng chuẩn của nó là $1$.

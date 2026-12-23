@@ -15,6 +15,9 @@ Let $X$ be a Banach space, let $T \in B(X)$ be compact, and let $z \in \mathbb{K
 2. $\dim \ker(z - T) = \dim \ker(z - T')$, and this number is finite.
 :::
 
+::: lean thm:fred-alternative
+:::
+
 This is the **Fredholm alternative**: either $(z - T) x = y$ has exactly one solution for each $y$, or the homogeneous equation $(z - T) x = 0$ has a nonzero solution.
 
 ::: proof
@@ -44,6 +47,9 @@ Take $z = 1$. The range $R$ is closed by @thm:fred-riesz.
 
 1. If $y \in R$, then $f(y) = 0$ for $f \in R^0$. If $y \notin R$, then $\operatorname{dist}(y, R) > 0$, and @prop:hahn-distance gives an $f \in R^0$ with $f(y) \ne 0$.
 2. Let $x_1, \dots, x_k$ be linearly independent modulo $R$. On $E = R + \operatorname{span}(x_1, \dots, x_k)$ the functional $\varphi_i(r + \sum_j a_j x_j) = a_i$ is bounded. It is the composition of the quotient map onto $E/R$, a normed space of dimension $k$ since $R$ is closed, with a coordinate. Extend each $\varphi_i$ to $X$ by @thm:hahn-norming. The extensions are $k$ linearly independent elements of $R^0$. So the codimension of $R$ is at most $\dim R^0$, which is finite by @thm:fred-alternative. Now let the codimension be $k$, with $X = R \oplus \operatorname{span}(x_1, \dots, x_k)$. Each $f \in R^0$ is fixed by $f(x_1), \dots, f(x_k)$, so $\dim R^0 \le k$. Thus the codimension is $\dim R^0 = \dim \ker(I - T') = \dim \ker(I - T)$.
+:::
+
+::: lean prop:fred-solvability
 :::
 
 On a Hilbert space, read through the Riesz-Fréchet theorem as in Section 9.3, the functionals $f$ with $T' f = z f$ are the $\langle h, \cdot \rangle$ with $T^* h = \bar z h$. So part 1 of @prop:fred-solvability asks that $\langle h, y \rangle = 0$ for these $h$. For the operator $A$ of Section 9.1 on $L^2[0, 1]$, the adjoint $A^*$ has the kernel $y x$, so $A^* = A$. For $z = \frac13$ the kernel of $\frac13 - A^*$ is spanned by $x$. So $f - 3 A f = g$ has a solution if and only if $\int_0^1 y \, g(y) \, dy = 0$, as Section 9.1 found. For $g = 2 - 3 x$ the condition holds, since $\int_0^1 (2 y - 3 y^2) \, dy = 1 - 1 = 0$, and the solutions are $f = 2 + t x$ for $t \in \mathbb{K}$. For $g = 1$ it fails.

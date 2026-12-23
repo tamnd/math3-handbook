@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/D2-combinatorics/02-lgv/solutions.md
-source_hash: "c6003d89"
+source_hash: "ea1390bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Ma trận là $\begin{pmatrix} \binom{n+1}{2} & 1 \\ \binom{n+2}{3} & n \end{pma
 :::
 
 ::: hint exr:lgv-binomial-determinants
-Lấy các nguồn $(0, -a_i)$ và các đích $(b_j, -b_j)$. Một đường đi giữa chúng có $b_j$ bước E và $a_i - b_j$ bước N. Cả hai danh sách đều ở thứ tự đông nam. Nếu $b_i \le a_i$ với mọi $i$, họ các đường đi đi lên phía bắc trước rồi sang phía đông không gặp nhau.
+Lấy các nguồn $(0, -a_i)$ và các đích $(b_j, -b_j)$. Một đường đi giữa chúng có $b_j$ bước E và $a_i - b_j$ bước N. Cả hai danh sách đều ở thứ tự đông nam. Nếu $b_i \le a_i$ với mọi $i$, họ các đường đi sang phía đông trước rồi lên phía bắc không gặp nhau.
 :::
 
 ::: hint exr:lgv-calissons

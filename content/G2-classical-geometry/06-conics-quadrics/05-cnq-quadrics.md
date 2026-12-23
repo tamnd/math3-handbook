@@ -14,7 +14,7 @@ and $q(x) = \hat x^{\mathsf T} \hat A \hat x$ with $\hat x = (x_1, x_2, x_3, 1)$
 
 An affine map $x = M x' + t$ of space changes the matrices to $\hat M^{\mathsf T} \hat A \hat M$ and $M^{\mathsf T} A M$, with the same computation as for @eq:cnq-change. So Sylvester's law of inertia gives the same invariant as in the plane. We choose the sign of $q$ by the rule of @sec:cnq-affine, and call the two signatures the signature pair of $q$.
 
-::: theorem thm:cnq-quadric-classification (Affine classification of quadrics)
+::: theorem thm:cnq-quadric-classification (Affine classification of quadrics) {lean="none: the proof is long and is left to a later pass"}
 For each quadric there is an affine map that moves it, after a nonzero factor, to exactly one of the seventeen quadrics in the table. Two quadrics are moved to the same quadric exactly when they have the same signature pair.
 
 | | Normal form | Points | Signature of $A$ | Signature of $\hat A$ |
@@ -66,7 +66,7 @@ A cylinder and a cone are unions of lines. Two of the five surfaces of @fig:cnq-
 A **ruling** of a surface $S$ in $\mathbb{R}^3$ is a family of lines in $S$ such that each point of $S$ lies on exactly one line of the family.
 :::
 
-::: theorem thm:cnq-rulings (Two rulings)
+::: theorem thm:cnq-rulings (Two rulings) {lean="none: this library has not stated it yet"}
 The hyperboloid of one sheet $x^2 + y^2 - z^2 = 1$ and the saddle $z = xy$ each have two rulings. Through each point of each surface pass exactly two lines of the surface, one from each ruling.
 :::
 

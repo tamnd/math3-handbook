@@ -12,7 +12,7 @@ A morphism $u$ from a curve $C$ without the point $c$ to a proper scheme $X$. Th
 
 The criterion gives a morphism from $\operatorname{Spec}\mathcal{O}_{C,c}$ only. This scheme is smaller than each neighbourhood of $c$. Finite type is the condition that lets us leave it.
 
-::: lemma lem:vlc-spread (Spreading out from a local ring)
+::: lemma lem:vlc-spread (Spreading out from a local ring) {lean="none: the proof is long and is left to a later pass"}
 Let $C$ and $X$ be schemes over $S$, where $C$ is integral and $X$ is locally of finite type over $S$. Let $c \in C$, and let $h : \operatorname{Spec}\mathcal{O}_{C,c} \to X$ be an $S$-morphism. Then there are an open neighbourhood $V$ of $c$ and an $S$-morphism $v : V \to X$ that gives $h$ after composition with $\operatorname{Spec}\mathcal{O}_{C,c} \to V$.
 :::
 
@@ -26,7 +26,7 @@ Let $V = \operatorname{Spec} A_g$, and let $v$ be the morphism of $\varphi : B \
 
 A *normal curve* over a field $k$ is here an integral, normal and separated scheme of finite type and dimension $1$ over $k$.
 
-::: theorem thm:vlc-extend (Morphisms from normal curves extend)
+::: theorem thm:vlc-extend (Morphisms from normal curves extend) {lean="none: the proof is long and is left to a later pass"}
 Let $C$ be a normal curve over a field $k$, let $U$ be a nonempty open subscheme of $C$, and let $X$ be proper over $k$. Then each $k$-morphism $u : U \to X$ extends to exactly one $k$-morphism $C \to X$.
 :::
 
@@ -52,7 +52,7 @@ The theorem extends @prop:cdiv-extend. There $k$ is algebraically closed, the cu
 
 In the proof of the theorem we used the field $k$ only to find discrete valuation rings. The primes of a Dedekind domain give them too.
 
-::: proposition prop:vlc-dedekind (Rational points are integral points)
+::: proposition prop:vlc-dedekind (Rational points are integral points) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be a [[dedekind-domain|Dedekind domain]] with the fraction field $K$, and let $X$ be proper over $\operatorname{Spec} A$. Then each point of $X$ with values in $K$ over $\operatorname{Spec} A$ extends to exactly one point with values in $A$:
 $$ X(A) = X(K) . $$ {#eq:vlc-dedekind}
 :::
@@ -71,7 +71,7 @@ The point $(2/3 : 4/5) = (5 : 6)$ of $\mathbb{P}^1(\mathbb{Q})$ over the primes 
 
 A scheme that is not proper may be a proper one with missing points. The affine line is $\mathbb{P}^1_k$ without $\infty$. An open subscheme of a proper scheme over $k$ is separated and of finite type over $k$. Nagata proved that nothing else is needed.
 
-::: theorem thm:vlc-nagata (Compactification)
+::: theorem thm:vlc-nagata (Compactification) {lean="none: the proof needs Nagata's compactification theorem, which Mathlib does not have"}
 Let $S$ be a quasi-compact and quasi-separated scheme, and let $X \to S$ be separated and of finite type. Then there are a scheme $\overline{X}$ that is proper over $S$ and an open immersion $X \to \overline{X}$ over $S$.
 :::
 

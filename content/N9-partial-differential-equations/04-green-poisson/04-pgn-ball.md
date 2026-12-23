@@ -33,6 +33,9 @@ The **Poisson kernel for the ball** $B(0, r)$ is
 $$ K(x, y) = \frac{r^2 - |x|^2}{n\omega_n r \, |x - y|^n} , \qquad |x| < r , \ |y| = r . $$ {#eq:pgn-kernel}
 :::
 
+::: lean def:pgn-poisson-ball
+:::
+
 For $n = 2$ and $r = 1$ this is $\frac{1}{2\pi} \, \frac{1 - |x|^2}{|x - y|^2}$, the [[poisson-kernel]] of the disc. For $x = 0$ the kernel is $\frac{1}{n\omega_n r^{n-1}}$, and then the integral is the mean over the sphere. When $x$ comes close to the sphere, the kernel gathers its mass near the point $\frac{r}{|x|} x$ (@fig:pgn-kernel).
 
 ::: figure fig:pgn-kernel {fig=n9-pgn-kernel width=0.8}

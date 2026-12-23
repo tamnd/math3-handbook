@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A9-lie-algebras/09-dynkin-classification/exercises.md
-source_hash: "562e4b6f"
+source_hash: "baea1051"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Cho $\Phi_l$ là tập gồm $24$ vectơ dài trong phần 1 của @prop:dynk-ex
 :::
 
 ::: exercise exr:dynk-e8 {level=3}
-Trong không gian $E \subset \mathbb{R}^9$ gồm các vectơ có tổng tọa độ $0$, cho $h = \tfrac13(1, \dots, 1)$ và
+Trong $\mathbb{R}^9$, cho $E$ là không gian gồm các vectơ có tổng tọa độ $0$, cho $h = \tfrac13(1, \dots, 1)$ và
 $$ \Psi = \{\varepsilon_i - \varepsilon_j : i \neq j\} \cup \{\pm(h - \varepsilon_i - \varepsilon_j - \varepsilon_k) : i < j < k\} . $$
 
 1. Chứng tỏ rằng $\Psi$ có $240$ phần tử và là một hệ nghiệm. Mô tả nó như tập mọi vectơ có độ dài $\sqrt2$ trong một tập đóng với phép cộng.

@@ -9,6 +9,9 @@ label: sec:rlr-regular-rings
 A Noetherian ring $A$ is a **regular ring** if $A_{\mathfrak{p}}$ is a regular local ring for every prime ideal $\mathfrak{p}$ of $A$.
 :::
 
+::: lean def:rlr-regular-ring
+:::
+
 The definition asks about all primes and not only the maximal ones. For a ring of dimension $1$ the difference is small. Let $A$ be a Noetherian domain of dimension $1$. Its localization at $0$ is a field, which is regular. By @prop:rlr-dimension-one the localizations at the maximal ideals are regular exactly when they are DVRs. So $A$ is regular exactly when all these localizations are DVRs. Section 10.4 calls such a ring a Dedekind domain (@prop:dede-local), and no proof in this chapter uses this. The ring $\mathbb{Z}[\sqrt{-5}]$ is regular, though it has no unique factorization. The ring $\mathbb{Z}[\sqrt{-3}]$ is not regular.
 
 ::: proposition prop:rlr-polynomial (Polynomial rings over regular rings)
@@ -25,6 +28,9 @@ The ring $A[x]/\mathfrak{p}A[x] = \kappa[x]$ is a principal ideal domain, and th
 *The image is $(\bar h)$ with $\bar h \ne 0$.* Then $\mathfrak{q} = \mathfrak{p}A[x] + (h)$ for a lift $h$ of $\bar h$ in $\mathfrak{q}$, and $\mathfrak{q}$ has $d + 1$ generators. The chain above and the step $\mathfrak{p}A[x] \subset \mathfrak{q}$ give $\dim A[x]_{\mathfrak{q}} \ge d + 1$.
 
 In both cases the maximal ideal of $A[x]_{\mathfrak{q}}$ has no more generators than the dimension. So this local ring is regular. Fields and $\mathbb{Z}$ are regular rings, and induction on $n$ gives the last claim.
+:::
+
+::: lean prop:rlr-polynomial
 :::
 
 For $k[x_1, \dots, x_n]$ this gives again that the local rings in @prop:rlr-polynomial-local are regular, and it covers the primes that are not maximal. The proof uses that $A_{\mathfrak{p}}$ is regular for each prime $\mathfrak{p}$, and this is the definition.

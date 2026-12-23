@@ -1,7 +1,7 @@
 ---
 title: Bị chặn tại mỗi điểm
 source: content/N7-functional-analysis/05-baire-at-work/01-omap-examples.md
-source_hash: "9754f42c"
+source_hash: "3801aaf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $\mathcal{P}$ là không gian các đa thức thực với chuẩn $\lVert p
 1. $|T_k p| \le k \big( |p(1/k)| + |p(0)| \big) \le 2k \lVert p \rVert_\infty$. Với cận dưới, cho $p_N(x) = (1 - x)^N$. Khi đó $\lVert p_N \rVert_\infty = 1$ và $|T_k p_N| = k \big( 1 - (1 - 1/k)^N \big)$, và số này dần tới $k$ khi $N \to \infty$.
 2. Theo định lý giá trị trung bình, $T_k p = p'(\xi_k)$ với một $\xi_k$ nào đó nằm giữa $0$ và $1/k$, và $p'$ liên tục tại $0$.
 3. Nếu $\mathcal{P}$ đầy đủ, thì phần 2 và @thm:baire-uniform-boundedness sẽ cho $\sup_k \lVert T_k \rVert < \infty$. Điều này sai theo phần 1.
+:::
+
+::: lean prop:omap-polynomials
 :::
 
 Cùng công thức đó xác định các phiếm hàm bị chặn $T_k$ trên $C[0, 1]$, với cùng các cận cho chuẩn, và $C[0, 1]$ đầy đủ. Vậy họ này không thể bị chặn tại mỗi điểm của $C[0, 1]$. Theo phần 2 của @thm:baire-uniform-boundedness, các hàm $f$ với $\sup_k |T_k f| = \infty$ tạo thành một tập phần dư, và nói riêng là một tập trù mật. Hàm $\sqrt{x}$ là một trong các hàm đó, vì $T_k \sqrt{x} = k \cdot k^{-1/2} = \sqrt{k}$. Mỗi hàm liên tục là giới hạn đều của các hàm có hệ số góc cát tuyến tại $0$ không bị chặn.

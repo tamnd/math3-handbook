@@ -1,7 +1,7 @@
 ---
 title: Hàm liên tục là khả tích
 source: content/N2-multivariable-calculus/10-multiple-integrals/02-mult-continuous.md
-source_hash: "6766c6cf"
+source_hash: "e3146630"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $f$ và $g$ khả tích trên hộp $Q$, và $c$ là một số thực.
 Chứng minh các phần 1 đến 3 là chứng minh của @thm:integral-properties, với các hộp con thay cho các khoảng. Phần 4 suy ra từ phần 2 và phần 2 của @chk:mult-boxes. Với phần 5, cho $\varepsilon > 0$ và chọn một phân hoạch $P'$ với $U(f, P') - L(f, P') < \varepsilon$. Theo @lem:mult-refinement, ta có thể thay $P'$ bằng phân hoạch mịn chung của nó với $P$, nên ta có thể coi $P'$ mịn hơn $P$. Các hộp con của $P'$ nằm trong một hộp con $R$ của $P$ lập thành một phân hoạch $P'_R$ của $R$, và
 $$ L(f, P') = \sum_R L(f, P'_R) , \qquad U(f, P') = \sum_R U(f, P'_R) . $$
 Mỗi số hạng $U(f, P'_R) - L(f, P'_R)$ không âm và tổng các số hạng này nhỏ hơn $\varepsilon$, nên mỗi số hạng nhỏ hơn $\varepsilon$, và $f$ khả tích trên $R$. Các số $\int_Q f$ và $\sum_R \int_R f$ đều nằm giữa $L(f, P')$ và $U(f, P')$, nên chúng khác nhau ít hơn $\varepsilon$. Vì $\varepsilon$ tùy ý, chúng bằng nhau.
+:::
+
+::: lean thm:mult-integral-properties
 :::
 
 ::: pitfall pit:mult-bounded-needed

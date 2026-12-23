@@ -1,7 +1,7 @@
 ---
 title: "Công thức cho ta những gì"
 source: content/N9-partial-differential-equations/04-green-poisson/05-pgn-consequences.md
-source_hash: "2e8dd6e9"
+source_hash: "9f3d2d1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,10 +51,16 @@ Cho $u$ là một hàm trên một tập mở $U \subseteq \mathbb{R}^n \setminu
 $$ \mathcal{K}u(x) = |x|^{2 - n} \, u\Big( \frac{x}{|x|^2} \Big) , \qquad x \in U^\circ . $$ {#eq:pgn-kelvin}
 :::
 
+::: lean def:pgn-kelvin
+:::
+
 ::: proposition prop:pgn-kelvin (Toán tử Laplace của một biến đổi Kelvin)
 Nếu $u$ thuộc lớp $C^2$ trên $U$ thì trên $U^\circ$
 $$ \Delta(\mathcal{K}u)(x) = |x|^{-n-2} \, (\Delta u)\Big( \frac{x}{|x|^2} \Big) . $$ {#eq:pgn-kelvin-laplacian}
 Vậy $\mathcal{K}u$ điều hòa khi và chỉ khi $u$ điều hòa. Hơn nữa $\mathcal{K}(\mathcal{K}u) = u$.
+:::
+
+::: lean prop:pgn-kelvin
 :::
 
 @exr:pgn-kelvin yêu cầu chứng minh mệnh đề này. Chẳng hạn, biến đổi Kelvin của hằng số $1$ là $|x|^{2-n}$. Biến đổi của $x_1$ là $\frac{x_1}{|x|^n}$, sai khác một thừa số thì đó là một đạo hàm của $\Phi$. Theo cách này, mỗi đa thức điều hòa thuần nhất bậc $k$ cho một hàm điều hòa giảm như $|x|^{2-n-k}$.

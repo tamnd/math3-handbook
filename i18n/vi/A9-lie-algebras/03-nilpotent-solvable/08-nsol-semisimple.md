@@ -1,7 +1,7 @@
 ---
 title: "Căn và các đại số nửa đơn"
 source: content/A9-lie-algebras/03-nilpotent-solvable/08-nsol-semisimple.md
-source_hash: "568db765"
+source_hash: "8776e984"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong mục này $k$ là một trường bất kỳ, cho đến các ví dụ cu
 
 ::: definition def:nsol-semisimple (Đại số Lie nửa đơn)
 Một đại số Lie hữu hạn chiều $L$ là một **đại số Lie nửa đơn** khi $L \ne 0$ và $\operatorname{Rad} L = 0$.
+:::
+
+::: lean def:nsol-semisimple
 :::
 
 ::: example ex:nsol-semisimple-examples (Nửa đơn hay không)
@@ -36,6 +39,9 @@ Cho $L \ne 0$ là một đại số Lie hữu hạn chiều. Khi đó $L$ nửa 
 
 ::: proof
 Một iđêan abel thì giải được, nên nó nằm trong $\operatorname{Rad} L$. Do đó nếu $L$ nửa đơn, mọi iđêan abel là $0$. Ngược lại, giả sử $R = \operatorname{Rad} L \ne 0$. Vì $R$ giải được, có một số hạng $R^{(m)}$ của dãy dẫn xuất khác $0$ trong khi $R^{(m+1)} = 0$. Mỗi $R^{(i)}$ là một iđêan của $L$, bằng quy nạp theo $i$, vì $[I, J]$ là một iđêan của $L$ khi $I$ và $J$ là các iđêan (@sec:nsol-solvable). Vậy $R^{(m)}$ là một iđêan khác không của $L$, và $[R^{(m)}, R^{(m)}] = R^{(m+1)} = 0$ chỉ ra rằng nó là abel.
+:::
+
+::: lean prop:nsol-no-abelian
 :::
 
 @exr:nsol-no-abelian thay các iđêan abel bằng các iđêan lũy linh.

@@ -99,7 +99,7 @@ We prove only the lower bound. Let $M$ be a maximum matching, and $U$ the set of
 
 A domino covers two adjacent squares of a board. A tiling of an $m \times n$ board by dominoes is a perfect matching of the grid graph $P_m \square P_n$: each domino is an edge between two squares. For $m = 2$, the left column holds one vertical domino or two horizontal ones, so the number $f(n)$ of tilings satisfies $f(n) = f(n - 1) + f(n - 2)$, with $f(1) = 1$ and $f(2) = 2$. These are Fibonacci numbers, and $f(5) = 8$. @fig:gmx-dominoes shows the eight tilings.
 
-For wider boards no such short recurrence is known. P. W. Kasteleyn, and independently H. N. V. Temperley and M. E. Fisher, found a product formula [@kasteleyn1961; @temperley1961].
+For each fixed $m$ the numbers satisfy a linear recurrence in $n$, for example $f(n) = 4f(n - 2) - f(n - 4)$ for $m = 3$, but the recurrences get long as $m$ grows. P. W. Kasteleyn, and independently H. N. V. Temperley and M. E. Fisher, found a product formula for all $m$ and $n$ [@kasteleyn1961; @temperley1961].
 
 ::: theorem thm:gmx-kasteleyn (Kasteleyn's formula) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 The number of domino tilings of an $m \times n$ board is

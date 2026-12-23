@@ -111,6 +111,9 @@ Give a second proof of the lower bound in @thm:norms-equivalent. Use that a cont
 In Mathlib, the space $\mathbb{R}^3$ of the book is `EuclideanSpace ℝ (Fin 3)`, and the norm $\lVert \mathbf{x} \rVert$ is written `‖x‖`. Prove the triangle inequality $\lVert \mathbf{x} + \mathbf{y} \rVert \le \lVert \mathbf{x} \rVert + \lVert \mathbf{y} \rVert$ for $\mathbf{x}$ and $\mathbf{y}$ in this space. Then prove the reverse triangle inequality of @exr:rn-reverse-triangle there.
 :::
 
+::: lean exr:rn-triangle-lean
+:::
+
 ::: exercise exr:rn-minkowski {level=4 source=minkowski1896}
 Let $K$ be a subset of $\mathbb{R}^n$. Prove that $K$ is the unit ball $\{\nu \le 1\}$ of a norm $\nu$ if and only if $K$ has these five properties:
 

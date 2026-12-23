@@ -20,7 +20,7 @@ A statement about the generic fibre that uses finitely many polynomials holds af
 
 Let $S$ be an integral scheme with the generic point $\eta$ and the function field $K = \kappa(\eta)$. For an $S$-scheme $X$ and an open set $V \subseteq S$ let $X_V$ be the preimage of $V$. For an $S$-morphism $f : X \to Y$ we write $f_\eta : X_\eta \to Y_\eta$ and $f_V : X_V \to Y_V$.
 
-::: proposition prop:mph-spreading (Spreading out)
+::: proposition prop:mph-spreading (Spreading out) {lean="none: the proof is long and is left to a later pass"}
 Let $S$ be an integral Noetherian scheme, let $X$ and $Y$ be schemes of finite type over $S$, and let $f : X \to Y$ be an $S$-morphism. If $f_\eta$ has one of the following properties, then there is a nonempty open set $V \subseteq S$ such that $f_V$ has the same property:
 
 1. surjective;

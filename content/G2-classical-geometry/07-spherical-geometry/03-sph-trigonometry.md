@@ -44,7 +44,7 @@ So $A'$ is the pole of the great circle $BC$ on the same side as $A$. If $\det(A
 A triangle $ABC$ and its polar triangle $A'B'C'$. The corner $A'$ is the pole of the side $BC$ on the side of $A$. The figure program checks that the sides of $A'B'C'$ are $\pi - A$, $\pi - B$ and $\pi - C$.
 :::
 
-::: proposition prop:sph-polar-duality (Polar duality)
+::: proposition prop:sph-polar-duality (Polar duality) {lean="none: this library has not stated it yet"}
 Let $A'B'C'$ be the polar triangle of $ABC$, with the sides $a'$, $b'$, $c'$ and the angles $A'$, $B'$, $C'$.
 
 1. $A'B'C'$ is a spherical triangle, and its polar triangle is $ABC$.
@@ -62,7 +62,7 @@ Take coordinates in $P$ with $t_B = (1, 0)$ and $t_C = (\cos A, \sin A)$. The un
 
 The polar triangle turns statements about sides into statements about angles.
 
-::: theorem thm:sph-dual-law-cosines (Dual law of cosines)
+::: theorem thm:sph-dual-law-cosines (Dual law of cosines) {lean="none: the proof needs polar duality, which this library has not stated yet"}
 In a spherical triangle,
 $$\cos C = -\cos A \cos B + \sin A \sin B \cos c.$$
 :::
@@ -75,7 +75,7 @@ The dual law gives each side from the three angles, so on the sphere the angles 
 
 ## The law of sines
 
-::: theorem thm:sph-law-sines (Law of sines)
+::: theorem thm:sph-law-sines (Law of sines) {lean="none: this library has not stated it yet"}
 In a spherical triangle,
 $$\frac{\sin A}{\sin a} = \frac{\sin B}{\sin b} = \frac{\sin C}{\sin c}.$$
 :::
@@ -94,7 +94,7 @@ The number $\Delta$ is the determinant of the matrix of the inner products of $A
 
 A small part of the sphere looks flat, and the plane law is the limit of the spherical law.
 
-::: proposition prop:sph-small-triangles (Small triangles)
+::: proposition prop:sph-small-triangles (Small triangles) {lean="none: this library has not stated it yet"}
 On the sphere of radius $R$, let a triangle have the side lengths $a$, $b$, $c$ and the angle $C$ opposite $c$. For fixed $a$, $b$ and $C$,
 $$c^2 = a^2 + b^2 - 2ab \cos C + O(1/R^2) \quad \text{as } R \to \infty.$$
 :::

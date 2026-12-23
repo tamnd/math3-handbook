@@ -1,14 +1,14 @@
 ---
 title: "Đủ lát cắt sau một phép xoắn"
 source: content/G13-schemes/08-quasi-coherent-sheaves/09-qcoh-serre.md
-source_hash: "20987a4c"
+source_hash: "fcbfff01"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các bó sinh bởi các lát cắt toàn cục
 
-::: definition def:qcoh-globally-generated (Bó sinh bởi các lát cắt toàn cục)
+::: definition def:qcoh-globally-generated (Bó sinh bởi các lát cắt toàn cục) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Một $\mathcal{O}_X$-môđun $\mathcal{F}$ là một **bó sinh bởi các lát cắt toàn cục** nếu có các lát cắt $s_i \in \Gamma(X, \mathcal{F})$, $i \in I$, mà các mầm sinh ra thớ $\mathcal{F}_x$ của bó với mỗi $x \in X$. Một cách tương đương, có một cấu xạ toàn ánh $\mathcal{O}_X^{(I)} \to \mathcal{F}$.
 :::
 
@@ -20,7 +20,7 @@ Một kéo lùi của một bó sinh bởi các lát cắt toàn cục cũng sin
 
 Cho $A$ là một vành Noether và $i : X \to \mathbb{P}^n_A$ là một lược đồ con đóng. Ta đặt $\mathcal{O}_X(1) = i^\ast\mathcal{O}(1)$. Với một $\mathcal{O}_X$-môđun $\mathcal{F}$ và $m \in \mathbb{Z}$, đặt $\mathcal{F}(m) = \mathcal{F} \otimes i^\ast\mathcal{O}(m)$. Tọa độ $x_j$ cho một lát cắt của $\mathcal{O}_X(1)$, và ta cũng gọi lát cắt này là $x_j$.
 
-::: theorem thm:qcoh-serre (Đủ lát cắt sau một phép xoắn)
+::: theorem thm:qcoh-serre (Đủ lát cắt sau một phép xoắn) {lean="none: phát biểu dùng các bó xoắn trên Proj, mà thư viện này chưa phát biểu"}
 Cho $A$ là một vành Noether, $X$ là một lược đồ con đóng của $\mathbb{P}^n_A$ với $n \ge 0$, và $\mathcal{F}$ là một bó mạch lạc trên $X$.
 
 1. Có một $m_0$ sao cho với mỗi $m \ge m_0$, bó $\mathcal{F}(m)$ được sinh bởi hữu hạn lát cắt toàn cục.
@@ -44,7 +44,7 @@ Lát cắt $t = (x_1/x_0)^3$ trên $U_0 \subset \mathbb{P}^1$ và các tích c�
 
 Nếu không có kiểu hữu hạn thì phần 1 sai: trên $\mathbb{P}^1_k$ không có một phép xoắn nào của $\bigoplus_{d \ge 1} \mathcal{O}(-d)$ là sinh bởi các lát cắt toàn cục.
 
-::: corollary cor:qcoh-graded-presentation (Các bó mạch lạc cho bởi các ma trận)
+::: corollary cor:qcoh-graded-presentation (Các bó mạch lạc cho bởi các ma trận) {lean="none: phát biểu dùng các bó nhất quán, mà thư viện này chưa phát biểu"}
 Cho $A$ là Noether và $\mathcal{G}$ là một bó mạch lạc trên $\mathbb{P}^n_A$. Có một dãy khớp
 $$ \bigoplus_{j = 1}^{q} \mathcal{O}(-b_j) \xrightarrow{\ \Phi\ } \bigoplus_{i = 1}^{p} \mathcal{O}(-a_i) \longrightarrow \mathcal{G} \longrightarrow 0 , $$ {#eq:qcoh-graded-presentation}
 trong đó $\Phi$ là một ma trận mà phần tử tại vị trí $(i, j)$ thuộc $S_{b_j - a_i}$.

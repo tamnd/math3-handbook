@@ -1,0 +1,8 @@
+key: brouwer1981
+type: report
+authors: [A. E. Brouwer]
+title: Some lotto numbers from an extension of Turán's theorem
+publisher: Report ZW 152/81, Afdeling Zuivere Wiskunde, Mathematisch Centrum, Amsterdam
+year: 1981
+open: false
+note: Finds the largest number of edges of a graph on n vertices with no K_{r+1} that is not r-partite.

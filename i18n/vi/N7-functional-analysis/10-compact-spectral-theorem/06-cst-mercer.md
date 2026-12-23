@@ -1,7 +1,7 @@
 ---
 title: "Định lý Mercer"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/06-cst-mercer.md
-source_hash: "45579d8a"
+source_hash: "350c240a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Trong mục này $[a, b]$ là một khoảng compact, và một nhân là một 
 ::: definition def:cst-positive-kernel (Hạch Mercer)
 Một hàm liên tục $k$ trên $[a, b]^2$ được gọi là một **hạch Mercer** nếu $k(y, x) = \overline{k(x, y)}$ với mọi $x, y$, và nếu với mọi điểm $x_1, \dots, x_m \in [a, b]$ và mọi số $c_1, \dots, c_m \in \mathbb{K}$
 $$ \sum_{i, j = 1}^{m} \overline{c_i} \, k(x_i, x_j) \, c_j \ge 0 . $$
+:::
+
+::: lean def:cst-positive-kernel
 :::
 
 Vậy mỗi ma trận $(k(x_i, x_j))$ là nửa xác định dương, và $k(x, x) \ge 0$. Theo @thm:cst-hilbert-schmidt-kernel trên $[a, b]$, $T_k$ compact, và tính đối xứng của $k$ làm cho nó tự liên hợp.
@@ -53,6 +56,9 @@ $$ \sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6} . $$
 Nhân $\min(x, y) - x y$ của $K$ là một hạch Mercer theo @eq:cst-gram-kernels. Các trị riêng của nó là $1/(n^2 \pi^2)$, và $k(x, x) = x (1 - x)$. Theo @eq:cst-trace, $\sum_n 1/(n^2 \pi^2) = \int_0^1 x (1 - x) \, dx = \frac16$.
 :::
 
+::: lean prop:cst-basel
+:::
+
 ## Nhân $\min(x, y)$
 
 Nhân $\min(x, y)$ là hiệp phương sai của chuyển động Brown. @fig:cst-min-kernel vẽ nó như một hàm của $x$, cùng với các hàm riêng đầu tiên của nó.
@@ -79,6 +85,9 @@ Các trị riêng của $V^* V$ và $V V^*$ trùng nhau, nhưng các hàm riêng
 
 ::: definition def:cst-trace-class (Toán tử lớp vết)
 Một toán tử compact $T \colon H_1 \to H_2$ giữa các không gian Hilbert được gọi là một **toán tử lớp vết** nếu $\sum_n s_n(T) < \infty$. Nếu $T \in B(H)$ dương và thuộc lớp vết thì vết của nó là $\operatorname{tr} T = \sum_n \mu_n$.
+:::
+
+::: lean def:cst-trace-class
 :::
 
 Giữa các không gian khả li, một toán tử lớp vết là một toán tử Hilbert-Schmidt, vì $\sum_n s_n^2 \le s_1 \sum_n s_n$. Theo @thm:cst-mercer, mỗi hạch Mercer cho một toán tử lớp vết có vết bằng tích phân trên đường chéo, chẳng hạn $\operatorname{tr} K = \frac16$.

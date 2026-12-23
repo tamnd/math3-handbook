@@ -16,6 +16,9 @@ Let $V$ and $W$ be open sets of $\mathbb{R}^n$. A map $\mathbf{f} \colon V \to W
 Let $U \subseteq \mathbb{R}^n$ be open, let $\mathbf{f} \colon U \to \mathbb{R}^n$ be of class $C^1$, and let $\mathbf{a} \in U$. The map $\mathbf{f}$ is a **local diffeomorphism** at $\mathbf{a}$ when there are open sets $V \subseteq U$ and $W$ with $\mathbf{a} \in V$ and $\mathbf{f}(\mathbf{a}) \in W$, such that $\mathbf{f}$ restricted to $V$ is a diffeomorphism of $V$ onto $W$.
 :::
 
+::: lean def:local-diffeomorphism
+:::
+
 The inverse of $\mathbf{f}$ restricted to $V$ is a local inverse of $\mathbf{f}$ near $\mathbf{a}$. An invertible affine map of $\mathbb{R}^n$ is a diffeomorphism of $\mathbb{R}^n$ onto itself, since both the map and its inverse have constant Jacobian matrices. The function $x^3$ is a bijection of class $C^1$, but it is not a diffeomorphism of $\mathbb{R}$ onto $\mathbb{R}$, and it is not a local diffeomorphism at $0$.
 
 ## A condition from the chain rule

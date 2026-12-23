@@ -1,7 +1,7 @@
 ---
 title: "Nửa đường thẳng"
 source: content/N9-partial-differential-equations/05-heat-equation/04-pht-half-line.md
-source_hash: "42dc2584"
+source_hash: "8879adcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ bị chặn trên $[0, \infty) \times \mathbb{R}$, giải $u_t = k u_{xx}$ và c
 
 ::: proof
 Ta tìm một nghiệm dạng $e^{i\omega t - \mu x}$ với một số phức $\mu$. Phương trình thỏa mãn khi và chỉ khi $i\omega = k\mu^2$. Vì $(1 + i)^2 = 2i$ nên căn có phần thực dương là $\mu = (1 + i)\beta$. Phương trình tuyến tính với hệ số thực, nên phần thực của $B e^{i\omega t - (1 + i)\beta x}$ cũng là một nghiệm, và đó chính là @eq:pht-cellar.
+:::
+
+::: lean prop:pht-cellar
 :::
 
 Tại độ sâu $x$, biên độ dao động nhỏ hơn theo thừa số $e^{-\beta x}$, và nó đến muộn hơn một khoảng thời gian $\frac{\beta x}{\omega}$.

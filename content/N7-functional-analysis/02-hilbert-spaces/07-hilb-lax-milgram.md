@@ -16,6 +16,9 @@ This form of the problem needs only one derivative of $u$, in $L^2$. Its left si
 Let $H$ be a real Hilbert space and $a : H \times H \to \mathbb{R}$ a [[bilinear-form|bilinear form]]. The form $a$ is bounded if there is a $C$ with $|a(u, v)| \le C \lVert u \rVert \lVert v \rVert$ for all $u, v$. A bounded form $a$ is a **coercive bilinear form** if there is an $\alpha > 0$ with $a(u, u) \ge \alpha \lVert u \rVert^2$ for all $u \in H$.
 :::
 
+::: lean def:hilb-coercive
+:::
+
 The form need not be symmetric. An inner product is a symmetric coercive form with $\alpha = C = 1$.
 
 ::: example ex:hilb-coercive-form (A coercive form on $H_0^1$)
@@ -28,6 +31,9 @@ A form can be bounded and fail to be coercive. Let $a(u, v) = \int_0^1 (u' v' - 
 
 ::: definition def:hilb-weak-solution (Weak solution)
 Let $f \in L^2[0, 1]$. A weak solution of $-u'' + u = f$ with $u(0) = u(1) = 0$ is a function $u \in H_0^1$ with $a(u, v) = \int_0^1 f v$ for all $v \in H_0^1$, where $a$ is the form of @ex:hilb-coercive-form.
+:::
+
+::: lean def:hilb-weak-solution
 :::
 
 A solution with two continuous derivatives is a weak solution, by the integration by parts above. Conversely, let a weak solution $u$ have two continuous derivatives, and let $f$ be continuous. Integrate by parts back. Then $g = -u'' + u - f$ is continuous and $\int g v = 0$ for all $v \in H_0^1$. If $g(x_0) > 0$, a small tent $v$ about $x_0$ gives $\int g v > 0$. So $g = 0$, and $u$ solves the problem.
@@ -44,6 +50,9 @@ and $\lVert u \rVert \le \lVert \ell \rVert / \alpha$.
 By @thm:hilb-riesz-frechet there are a bounded linear map $A$ with $a(u, v) = \langle A u, v \rangle$ and a vector $w$ with $\ell(v) = \langle w, v \rangle$, so the equation reads $A u = w$. Here $\lVert A u \rVert^2 = a(u, A u) \le C \lVert u \rVert \lVert A u \rVert$, so $\lVert A \rVert \le C$. For $\rho > 0$ and $v \in H$,
 $$ \lVert v - \rho A v \rVert^2 = \lVert v \rVert^2 - 2 \rho \, a(v, v) + \rho^2 \lVert A v \rVert^2 \le (1 - 2 \rho \alpha + \rho^2 C^2) \lVert v \rVert^2 . $$
 Take $\rho = \alpha / C^2$ and $T u = u - \rho (A u - w)$. With $v = u - u'$ this gives $\lVert T u - T u' \rVert^2 \le (1 - \alpha^2 / C^2) \lVert u - u' \rVert^2$. So $T$ is a contraction with exactly one fixed point, by @thm:cmap-banach, and the fixed points of $T$ are the solutions. @exr:hilb-lax-milgram-proof gives the details. For the bound, $\alpha \lVert u \rVert^2 \le a(u, u) = \ell(u) \le \lVert \ell \rVert \lVert u \rVert$.
+:::
+
+::: lean thm:hilb-lax-milgram
 :::
 
 This is the **Lax-Milgram theorem** [@laxmilgram1954]. For a symmetric $a$, the Riesz-Fréchet theorem for the inner product $a$ gives $u$ at once. The theorem is needed for forms that are not symmetric, such as the form $b$ of @ex:hilb-coercive-form.
@@ -74,6 +83,9 @@ Let $H$, $a$ and $\ell$ be as in @thm:hilb-lax-milgram, with the solution $u$, a
 3. Let $v \in V$. Then $u_V - v \in V$, and part 2 gives $a(u - u_V, u_V - v) = 0$. So
 $$ \alpha \lVert u - u_V \rVert^2 \le a(u - u_V, u - u_V) = a(u - u_V, u - v) \le C \lVert u - u_V \rVert \lVert u - v \rVert . $$
 Divide by $\alpha \lVert u - u_V \rVert$, and take the infimum over $v \in V$.
+:::
+
+::: lean prop:hilb-galerkin
 :::
 
 Part 3 is Céa's lemma. For a symmetric $a$, part 2 says that $u_V$ is the orthogonal projection of $u$ on $V$ for the inner product $a$.

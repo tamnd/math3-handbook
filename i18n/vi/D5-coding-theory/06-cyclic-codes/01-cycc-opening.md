@@ -1,7 +1,7 @@
 ---
 title: "Các mã đóng với phép quay"
 source: content/D5-coding-theory/06-cyclic-codes/01-cycc-opening.md
-source_hash: "d209c485"
+source_hash: "8292196f"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Trong chương này, các vị trí được đánh số $0, 1, \dots, n - 1$, v
 
 ::: definition def:cycc-cyclic (Mã cyclic)
 Một mã tuyến tính $C$ độ dài $n$ trên $\mathbb{F}_q$ là một **mã cyclic** khi với mỗi từ mã $(c_0, c_1, \dots, c_{n-1})$, từ dịch vòng $(c_{n-1}, c_0, \dots, c_{n-2})$ cũng là một từ mã.
+:::
+
+::: lean def:cycc-cyclic
 :::
 
 ::: example ex:cycc-first (Mã cyclic và các mã khác)

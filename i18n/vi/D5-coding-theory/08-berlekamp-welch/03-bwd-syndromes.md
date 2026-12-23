@@ -1,7 +1,7 @@
 ---
 title: "Hội chứng và phương trình khóa"
 source: content/D5-coding-theory/08-berlekamp-welch/03-bwd-syndromes.md
-source_hash: "311ef740"
+source_hash: "09df1221"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,16 @@ Bên nhận biết vế trái và muốn tìm các $X_l$ và $Y_l$. Các phươn
 **Đa thức định vị lỗi** của $e$ là $\Lambda(x) = \prod_{l=1}^{w} (1 - X_l x) = 1 + \Lambda_1 x + \dots + \Lambda_w x^w$.
 :::
 
+::: lean def:bwd-error-locator
+:::
+
 Các không điểm của nó là các nghịch đảo $X_l^{-1}$, và mỗi không điểm đều là không điểm đơn. Với $w = 0$, ta có $\Lambda = 1$.
 
 ::: definition def:bwd-error-evaluator (Đa thức tính giá trị lỗi)
 **Đa thức tính giá trị lỗi** của $e$ là $\Omega(x) = \sum_{l=1}^{w} Y_l X_l \prod_{m \ne l} (1 - X_m x)$.
+:::
+
+::: lean def:bwd-error-evaluator
 :::
 
 Nó có bậc nhỏ hơn $w$, và $\Omega = 0$ khi $w = 0$. Các hội chứng là các hệ số của $S(x) = S_1 + S_2 x + \dots + S_{2t} x^{2t - 1}$.
@@ -33,7 +39,10 @@ Nó có bậc nhỏ hơn $w$, và $\Omega = 0$ khi $w = 0$. Các hội chứng l
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
 :::
 
-::: theorem thm:bwd-key-equation (Phương trình khóa được thỏa mãn) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}
+::: lean def:bwd-key-equation
+:::
+
+::: theorem thm:bwd-key-equation (Phương trình khóa được thỏa mãn) {lean="none: chứng minh cần các hội chứng dưới dạng chuỗi lũy thừa, và tính nguyên tố cùng nhau của đa thức định vị và đa thức tính giá trị; chứng minh dài"}
 Với mọi lỗi $e$, ta có $\Lambda S \equiv \Omega \pmod{x^{2t}}$ và $\gcd(\Lambda, \Omega) = 1$. Nếu $w \le t$ thì $(\Lambda, \Omega)$ là một nghiệm của phương trình khóa.
 :::
 

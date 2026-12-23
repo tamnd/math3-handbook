@@ -12,6 +12,9 @@ $$ (u, v) \in \left\{0, \ -\tfrac12, \ -\tfrac{\sqrt2}{2}, \ -\tfrac{\sqrt3}{2}\
 Its graph has the elements of $U$ as vertices, with $4(u, v)^2$ edges between $u$ and $v$.
 :::
 
+::: lean def:dynk-admissible
+:::
+
 So two vertices are joined by $0$, $1$, $2$ or $3$ edges. Let $\alpha_1, \dots, \alpha_n$ be a base of $\Phi$. The vectors $\alpha_i/|\alpha_i|$ form an admissible set, by (B1), @lem:rsys-obtuse and @prop:rsys-pairs. Its graph is the Coxeter graph of the base.
 
 Which graphs belong to admissible sets? The vectors are independent, so every combination of them with a nonzero coefficient has positive length. If a graph has too many edges, we can find a combination whose length would be zero or imaginary. The rules below come from good choices of the combination.

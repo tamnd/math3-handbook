@@ -1,7 +1,7 @@
 ---
 title: Giới hạn Banach
 source: content/N7-functional-analysis/04-hahn-banach/07-hahn-banach-limit.md
-source_hash: "6d58a2a9"
+source_hash: "3e302729"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **giới hạn Banach** là một phiếm hàm tuyến tính $L$ trên $\e
 1. $L(S^* x) = L(x)$ với mỗi $x \in \ell^\infty$;
 2. $L(x) \ge 0$ với mỗi $x \ge 0$;
 3. $L(\mathbf{1}) = 1$.
+:::
+
+::: lean def:hahn-banach-limit
 :::
 
 Giới hạn thông thường có ba tính chất này trên $c$. Tính chất 1 nói rằng số hạng đầu tiên không quan trọng. Tính chất 2 cho $L(x) \le L(y)$ khi $x_k \le y_k$ với mọi $k$.
@@ -42,6 +45,9 @@ dần tới $0$. Vậy $p(S^* x - x) = 0$ và $p(x - S^* x) = 0$, và cả hai c
 Bây giờ cho $L$ là một giới hạn Banach bất kỳ, cho $x \in \ell^\infty$ và cho $s > \limsup_k x_k$. Khi đó $x_k \le s$ với mọi $k > N$, với một $N$ nào đó. Dãy $(S^*)^N x$ có các số hạng $x_{N+1}, x_{N+2}, \ldots$, nên $s \mathbf{1} - (S^*)^N x \ge 0$. Theo các tính chất 1, 2 và 3, $L(x) = L((S^*)^N x) \le s$. Vậy $L(x) \le \limsup_k x_k$. Cùng cận đó cho $-x$ cho $L(x) \ge \liminf_k x_k$. Với $x \in c$, hai cận đều bằng $\lim_k x_k$. Chúng cũng cho $|L(x)| \le \lVert x \rVert_\infty$, và $L(\mathbf{1}) = 1$, nên $\lVert L \rVert = 1$.
 :::
 
+::: lean thm:hahn-banach-limit-exists
+:::
+
 Giới hạn Banach trong chứng minh có cận mạnh hơn $\liminf_n A_n x \le L(x) \le \limsup_n A_n x$, vì $L \le p$. Vậy nó gán giá trị trung bình $\lim_n A_n x$ cho mỗi dãy có các trung bình hội tụ. Chẳng hạn, các trung bình của $x = (1, 0, 1, 0, \ldots)$ dần tới $\frac12$, như @fig:hahn-banach-limit cho thấy, nên $L(x) = \frac12$. Thực ra mọi giới hạn Banach đều có giá trị $\frac12$ tại $x$ này (@exr:hahn-banach-limit-alternating).
 
 ::: figure fig:hahn-banach-limit {fig=n7-hahn-banach-limit width=0.95}
@@ -64,6 +70,9 @@ Không giới hạn Banach nào có dạng $\varphi_b(x) = \sum_k b_k x_k$ với
 
 ::: proof
 Cho $L$ là một giới hạn Banach. Mỗi $e_k$ thuộc $c$ với giới hạn $0$, nên $L(e_k) = 0$ theo @thm:hahn-banach-limit-exists. Nếu $L = \varphi_b$ thì $b_k = \varphi_b(e_k) = 0$ với mỗi $k$, nên $L = 0$. Điều này sai, vì $L(\mathbf{1}) = 1$.
+:::
+
+::: lean cor:hahn-ellinfty-dual
 :::
 
 Cùng chứng minh đó áp dụng cho mỗi mở rộng của giới hạn từ $c$ lên $\ell^\infty$, như trong Mục 4.1. Chưa ai biết một công thức cho giới hạn Banach, và chứng minh của ta dùng bổ đề Zorn, vì $\ell^\infty$ không khả li.

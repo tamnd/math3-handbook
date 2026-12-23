@@ -1,7 +1,7 @@
 ---
 title: Phổ của một toán tử compact
 source: content/N7-functional-analysis/09-compact-fredholm/06-fred-spectrum.md
-source_hash: "19921173"
+source_hash: "a211ad8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ và vectơ trong ngoặc trong nằm trong $E_{n-1}$. Vậy $\lVert T u_n - T u_
 3. Nếu $0 \notin \sigma(T)$, thì $I = T^{-1} T$ compact theo @prop:fred-ideal. Vậy hình cầu đơn vị đóng của $X$ compact, và $X$ hữu hạn chiều theo @cor:nsp-compact-ball.
 :::
 
+::: lean thm:fred-spectrum
+:::
+
 Vậy $\sigma(T)$ hoặc là một tập hữu hạn, hoặc là một dãy $z_n \to 0$ cùng với $0$. @fig:fred-spectrum cho thấy cả hai loại hình. Điểm $0$ có thể là một trị riêng với một không gian riêng vô hạn chiều, như với một toán tử hạng hữu hạn, hoặc hoàn toàn không là trị riêng.
 
 ::: figure fig:fred-spectrum {fig=n7-fred-spectrum width=0.95}
@@ -38,6 +41,9 @@ Trên $L^2[0, 1]$, toán tử $A$ với nhân $x y$ có $\sigma(A) = \{ 0, \frac
 
 ::: proof
 Với $f \in L^2[0, 1]$, $A f = c x$ với $c = \int_0^1 y f(y) \, dy$. Cho $A f = z f$ với $z \ne 0$ và $f \ne 0$. Khi đó $f = (c/z) x$ với $c \ne 0$, và $A x = \frac13 x$ cho $z = \frac13$. Theo @thm:fred-spectrum, $\sigma(A) \setminus \{0\} = \{\frac13\}$, và $0 \in \sigma(A)$. Không gian riêng của $0$ là tập các $f$ với $c = 0$.
+:::
+
+::: lean prop:fred-kernel-xy
 :::
 
 Giá trị ngoại lệ $\lambda = 3$ của Mục 9.1 là $1/z$ với trị riêng $z = \frac13$. Tổng quát, phương trình $f - \lambda T f = g$ là $(z - T) f = z g$ với $z = 1/\lambda$. Vậy nó có đúng một nghiệm với mỗi $g$, trừ khi $1/\lambda$ là một trị riêng của $T$. Theo @thm:fred-spectrum, các giá trị ngoại lệ này của $\lambda$ không có điểm giới hạn hữu hạn nào.

@@ -26,6 +26,9 @@ This holds for all real $t$, so $\operatorname{Re} \langle u, z \rangle = 0$. Ap
 If $x = m + z = m' + z'$ are two such forms, then $m - m' = z' - z$ lies in $M$ and in $M^\perp$. It is orthogonal to itself, so it is $0$. Last, $\langle m, z \rangle = 0$ gives $\lVert m + z \rVert^2 = \lVert m \rVert^2 + \lVert z \rVert^2$.
 :::
 
+::: lean thm:hilb-decomposition
+:::
+
 The vector $m$ is the [[orthogonal-projection|orthogonal projection]] $P_M x$ of $x$ on $M$, as in A1. We write $P$ for $P_M$ when $M$ is clear. One says that $H$ is the orthogonal sum $M \oplus M^\perp$.
 
 ::: example ex:hilb-half-interval (Functions that vanish on a half)
@@ -54,6 +57,9 @@ Let $M \ne \{0\}$ be a closed subspace of a Hilbert space $H$, and $P = P_M$.
 4. The split $x = z + m$ has $z \in M^\perp$ and $m \in M \subseteq (M^\perp)^\perp$. By the uniqueness in the theorem for the closed subspace $M^\perp$, $P_{M^\perp} x = z = x - P x$.
 :::
 
+::: lean prop:hilb-projection-operator
+:::
+
 Conversely, a bounded linear map $Q$ with $Q^2 = Q$ and $\langle Q x, y \rangle = \langle x, Q y \rangle$ is the projection on its range. @exr:hilb-projection-char proves this, and shows that $Q^2 = Q$ is not enough.
 
 ## The double complement
@@ -62,6 +68,9 @@ In $\mathbb{R}^n$ each subspace $M$ has $(M^\perp)^\perp = M$. In infinite dimen
 
 ::: proposition prop:hilb-perp-perp (The double complement)
 Let $M$ be a subspace of a Hilbert space $H$, closed or not. Then $(M^\perp)^\perp = \overline{M}$. In particular, $M$ is dense in $H$ if and only if $M^\perp = \{0\}$.
+:::
+
+::: lean prop:hilb-perp-perp
 :::
 
 @exr:hilb-perp-perp gives the proof. It applies @thm:hilb-decomposition to the closure of $M$.

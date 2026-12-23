@@ -1,7 +1,7 @@
 ---
 title: Ký hiệu Jacobi
 source: content/T1-elementary-number-theory/04-reciprocity/06-rcp-jacobi.md
-source_hash: "425c923f"
+source_hash: "e9a30906"
 translator: agent
 reviewed_by: ""
 ---
@@ -96,7 +96,7 @@ Bước 4 dùng $\left(\frac{2}{n}\right)$, bước 5 dùng @thm:rcp-jacobi-reci
 ```
 
 ::: example ex:rcp-jacobi-1001
-Tính $\left(\frac{1001}{9907}\right)$, trong đó 9907 là số nguyên tố và $1001 = 7 \cdot 11 \cdot 13$. Ta không bao giờ dùng phân tích này. Vì $1001 \equiv 1 \pmod 4$, ta lật: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Khi đó $898 = 2 \cdot 449$ và $1001 \equiv 1 \pmod 8$, nên ký hiệu này bằng $\left(\frac{449}{1001}\right)$. Các lần lật tiếp tục với $449$, $103$, $37$ và $29$, đều $\equiv 1 \pmod 4$, nên không có lần đổi dấu nào:
+Tính $\left(\frac{1001}{9907}\right)$, trong đó 9907 là số nguyên tố và $1001 = 7 \cdot 11 \cdot 13$. Ta không bao giờ dùng phân tích này. Vì $1001 \equiv 1 \pmod 4$, ta lật: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Khi đó $898 = 2 \cdot 449$ và $1001 \equiv 1 \pmod 8$, nên ký hiệu này bằng $\left(\frac{449}{1001}\right)$. Các lần lật tiếp theo đổi chỗ $449$ và $1001$, rồi $103$ và $449$, rồi $37$ và $103$, rồi $29$ và $37$. Trong mỗi cặp có ít nhất một số $\equiv 1 \pmod 4$, nên không có lần đổi dấu nào:
 $$
 \left(\frac{449}{1001}\right) = \left(\frac{103}{449}\right) = \left(\frac{37}{103}\right) = \left(\frac{29}{37}\right) = \left(\frac{8}{29}\right) = \left(\frac{2}{29}\right)^3 = -1,
 $$
