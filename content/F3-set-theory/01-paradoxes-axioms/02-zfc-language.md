@@ -52,7 +52,7 @@ A class is a manner of speaking. When we say "$a$ is in the class $C$", we mean 
 ::: example ex:zfc-classes (Classes)
 1. The class $\mathbf{V} = \{x : x = x\}$ of all sets.
 2. The Russell class $\{x : x \notin x\}$.
-3. The class $\{x : x = \{y, z\}$ for some $y$ and $z\}$ of all sets with at most two elements.
+3. The class $\{x : x = \{y, z\}$ for some $y$ and $z\}$ of all sets with one or two elements.
 4. For a set $A$, the class $\{x : x \in A \wedge x \notin x\}$. It is a set, by the axiom of separation of Section 1.3.
 :::
 

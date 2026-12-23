@@ -1,7 +1,7 @@
 ---
 title: "Giá trị trung bình"
 source: content/D11-olympiad-combinatorics/05-pigeonhole-arguments/02-php-averages.md
-source_hash: "49032ce5"
+source_hash: "f3871cc5"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Một ô chứa một bài, không thể vừa nhiều-nam vừa ít-nam. Vậy 
 Bảng gồm 21 bạn nữ và 21 bạn nam trong chứng minh của @prop:php-common-problem. Một ô tô bóng chứa một bài được ít nhất ba bạn nam giải. Mỗi hàng cần ít nhất 11 ô tô bóng, và khi đó trung bình một cột chỉ có 10 ô trắng. Mỗi cột cần ít nhất 11 ô chứa các bài được ba bạn nữ giải, và các ô này phải trắng.
 :::
 
-Hình vẽ cho thấy phép đếm. Phép đếm theo hàng cho thấy hơn một nửa bảng được tô bóng, và phép đếm theo cột cho thấy hơn một nửa bảng là trắng. Số 21 vừa đủ lớn, không dư chút nào: với $2 \cdot 6 = 12$ ô cho các bài ít-nam của một hàng, ít nhất $21 - 10 = 11$ ô còn lại, và $11 > 21/2$.
+Hình vẽ cho thấy phép đếm. Phép đếm theo hàng cho thấy hơn một nửa bảng được tô bóng, và phép đếm theo cột cho thấy hơn một nửa bảng là trắng. Số 21 vừa đủ lớn, không dư chút nào: với nhiều nhất $5 \cdot 2 = 10$ ô cho các bài ít-nam của một hàng, ít nhất $21 - 10 = 11$ ô còn lại, và $11 > 21/2$.
 
 Chứng minh không lấy trung bình trực tiếp. Nó tìm, trong mỗi hàng, một cận dưới bằng một bước chuồng bồ câu nhỏ: sáu bài mà mỗi bài phủ hai bạn nam thì chỉ phủ mười hai bạn nam. Sau đó nó cộng các cận trên các hàng. Hình dạng này, một phép đếm cục bộ được cộng lại, sẽ quay lại trong phép đếm bằng hai cách của Chương 6.
 

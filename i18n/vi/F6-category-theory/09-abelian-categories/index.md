@@ -1,7 +1,7 @@
 ---
 title: Phạm trù cộng tính và phạm trù abel
 source: content/F6-category-theory/09-abelian-categories/index.md
-source_hash: "5e47e8de"
+source_hash: "796b1902"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 - định nghĩa vật không và cấu xạ không, và tìm chúng trong các tập có điểm gốc, các nhóm và các môđun;
 - định nghĩa phạm trù tiền cộng tính, phạm trù cộng tính và song tích, và tính toán với các cấu xạ giữa các song tích như với các ma trận;
 - định nghĩa hạt nhân và đối hạt nhân bằng tính chất phổ dụng, tính chúng cho các ma trận nguyên bằng dạng chuẩn Smith, và kiểm tra đơn cấu bằng hạt nhân;
-- định nghĩa phạm trù abel, chứng minh rằng một phạm trù có hạt nhân và đối hạt nhân là abel đúng khi đối ảnh và ảnh trùng nhau, và chỉ ra rằng một số phạm trù cộng tính không là abel;
+- định nghĩa phạm trù abel, chứng minh rằng một phạm trù cộng tính có hạt nhân và đối hạt nhân là abel đúng khi đối ảnh và ảnh trùng nhau, và chỉ ra rằng một số phạm trù cộng tính không là abel;
 - định nghĩa hàm tử khớp trái, hàm tử khớp phải và hàm tử khớp, và chứng minh rằng các hàm tử Hom là khớp trái và các hàm tử liên hợp bảo toàn tính khớp ở một bên;
 - chứng minh bổ đề năm, bổ đề con rắn và bổ đề chín bằng các phép săn biểu đồ;
 - phát biểu định lý nhúng Freyd-Mitchell, và giải thích vì sao các phép săn trong môđun chứng minh các bổ đề trong mọi phạm trù abel.

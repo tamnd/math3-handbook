@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-formal-mathematics/10-large-projects/solutions.md
-source_hash: "28c167ba"
+source_hash: "9db94a44"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ theorem exists_ready {α : Type} [Finite α] (uses : α → α → Prop)
   exact hmin a ha hab
 ```
 
-Quan hệ `Relation.TransGen uses` có tính bắc cầu, và `acyclic` nói rằng nó không phản xạ. Trên một kiểu hữu hạn, một quan hệ như vậy là bị chặn dưới tốt theo `Finite.wellFounded_of_trans_of_irrefl`, và `WellFounded.mono` chuyển điều này sang `uses`, quan hệ được chứa trong nó. Khi đó `WellFounded.has_min` cho một nút `b` nằm ngoài `done` sao cho không nút nào nằm ngoài `done` dùng nó. Đây là bước đi của chứng minh trên giấy, ở một dạng mà Mathlib đã làm sẵn.
+Quan hệ `Relation.TransGen uses` có tính bắc cầu, và `acyclic` nói rằng nó không phản xạ. Trên một kiểu hữu hạn, một quan hệ như vậy là bị chặn dưới tốt theo `Finite.wellFounded_of_trans_of_irrefl`, và `WellFounded.mono` chuyển điều này sang `uses`, quan hệ được chứa trong nó. Khi đó `WellFounded.has_min` cho một nút `b` nằm ngoài `done` sao cho `b` không dùng nút nào nằm ngoài `done`. Đây là bước đi của chứng minh trên giấy, ở một dạng mà Mathlib đã làm sẵn.
 :::
 
 ::: solution exr:blue-two-nodes
