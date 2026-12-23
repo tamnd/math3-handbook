@@ -1,0 +1,5 @@
+title: Tubular neighbourhoods
+budget: 55
+concepts: [isotopy-of-embeddings, ambient-isotopy, isotopy-extension-theorem, collar-of-boundary, gluing-along-boundary, double-of-manifold, disc-theorem-of-palais, smooth-connected-sum, ehresmann-fibration-theorem, reach-of-submanifold]
+figures: [g9-tubn-opening, g9-tubn-tube, g9-tubn-isotopy, g9-tubn-shrink, g9-tubn-microscope, g9-tubn-collar, g9-tubn-sum, g9-tubn-corner, g9-tubn-reach]
+sources: [hirsch1976, kosinski1993, lee2013, milnor1965, whitney1936, thom1954, palais1960, cerf1961, ehresmann1951, federer1959, tischler1970, mathlib2026]
