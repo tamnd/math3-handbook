@@ -31,7 +31,7 @@ Với một hàm hữu tỉ $f/g$ trên $\mathbb{A}^2$ trên $\mathbb{F}_p$, c�
 
 1. Nếu $a = 0$, đổi chỗ $x$ và $y$.
 2. Tính $h(x, y) = f(x - (by + c)/a, y)$.
-3. Đưa ra số mũ nhỏ nhất của $x$ trong các đơn thức của $h$.
+3. Trả về số mũ nhỏ nhất của $x$ trong các đơn thức của $h$.
 :::
 
 *Vì sao thuật toán đúng.* Phép thế này là một tự đẳng cấu của $\mathbb{F}_p[x, y]$ và gửi $\ell$ đến $ax$. Vậy cấp của $f$ dọc theo $\ell = 0$ là cấp của $h$ dọc theo $x = 0$, tức là $n$ lớn nhất mà $x^n$ chia hết $h$.
@@ -136,5 +136,5 @@ Các ước $aL + bM$ trên nón $uv = w^3$ như các điểm của một dàn. 
 1. Tìm bậc của điểm đóng $V_+(x_0^2 + x_0x_1 + x_1^2)$ của $\mathbb{P}^1_{\mathbb{F}_2}$, và một hàm có điểm này là không điểm duy nhất, với cấp $1$.
 2. Với đường cong $E$ của ví dụ, tìm các ước của $y$ và của $(x - 1)/x$.
 3. Dùng @prop:lbd-class-open cho $X = \mathbb{P}^n_k$ và $U = D_+(x_0 \cdots x_n)$. Bạn được ma trận nào, và nhóm nào?
-4. @alg:lbd-class-group cho gì với các hàng $(2, 4)$ và $(6, 8)$?
+4. @alg:lbd-class-group trả về gì với các hàng $(2, 4)$ và $(6, 8)$?
 :::

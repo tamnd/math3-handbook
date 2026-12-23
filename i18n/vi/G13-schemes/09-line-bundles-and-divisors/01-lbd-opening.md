@@ -16,7 +16,7 @@ nên $P_3 = wA_3$. Vành $A$ là một miền nguyên. Vậy phép nhân với m
 $$ \mathcal{O}_{D(2)} \xrightarrow{\ \cdot 2\ } \widetilde{P}|_{D(2)} , \qquad \mathcal{O}_{D(3)} \xrightarrow{\ \cdot w\ } \widetilde{P}|_{D(3)} . $$ {#eq:lbd-opening-trivial}
 Do đó $\widetilde{P}$ là tự do địa phương hạng $1$.
 
-Bó này không tự do. Một $A$-môđun tự do hạng $1$ trong $A$ là một iđêan chính. Nếu $P = (a)$ với $a = c + d\sqrt{-5}$, thì chuẩn $c^2 + 5d^2$ của $a$ là ước của chuẩn $4$ của $2$ và của chuẩn $6$ của $w$. Vậy nó là $1$ hoặc $2$. Nó không phải là $2$, vì $c^2 + 5d^2 = 2$ không có nghiệm nguyên. Nếu nó là $1$ thì $a$ khả nghịch và $P = A$. Nhưng $P$ gồm các phần tử $c + d\sqrt{-5}$ với $c + d$ chẵn, nên $1 \notin P$.
+Bó này không tự do. Một $A$-môđun tự do hạng $1$ trong $A$ là một iđêan chính. Nếu $P = (a)$ với $a = c + d\sqrt{-5}$, thì chuẩn $c^2 + 5d^2$ của $a$ chia hết chuẩn $4$ của $2$ và chuẩn $6$ của $w$. Vậy nó là $1$ hoặc $2$. Nó không phải là $2$, vì $c^2 + 5d^2 = 2$ không có nghiệm nguyên. Nếu nó là $1$ thì $a$ khả nghịch và $P = A$. Nhưng $P$ gồm các phần tử $c + d\sqrt{-5}$ với $c + d$ chẵn, nên $1 \notin P$.
 
 ## Phần tử khả nghịch trên phần giao
 

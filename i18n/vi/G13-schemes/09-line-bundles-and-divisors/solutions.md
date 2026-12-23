@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:lbd-maps
 1. Đó là $(x_0 : x_1) \mapsto (x_0^2 : x_0x_1 : x_1^2)$, một phép nhúng đóng lên đường conic $y_0y_2 = y_1^2$. Kéo lùi của $y_0 - y_2$ là $x_0^2 - x_1^2 = (x_0 - x_1)(x_0 + x_1)$. Vậy ước là $(1 : 1) + (1 : -1)$. Với đặc số $2$, đó là $2(1 : 1)$.
 2. Với cấu xạ đồng nhất, lấy $(\mathcal{O}(1); x_0, \dots, x_n)$. Với cấu xạ hằng, lấy $(\mathcal{O}_X; 1, 0, \dots, 0)$.
-3. Điều kiện là $\gcd(f, g) = 1$. Hai cấu xạ trùng nhau đúng khi $(f', g') = \pm(f, g)$, vì $\pm 1$ là các tự đẳng cấu của $\mathcal{O}$.
+3. Điều kiện là $\gcd(f, g) = 1$. Hai cấu xạ trùng nhau khi và chỉ khi $(f', g') = \pm(f, g)$, vì $\pm 1$ là các tự đẳng cấu của $\mathcal{O}$.
 4. Một cơ sở là $x_0x_1, x_0x_2, x_1x_2$. Chúng cùng triệt tiêu ở những chỗ mà ít nhất hai tọa độ bằng $0$. Vậy các điểm cơ sở là ba điểm đã cho.
 :::
 

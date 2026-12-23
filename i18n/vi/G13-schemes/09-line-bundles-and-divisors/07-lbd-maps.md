@@ -33,7 +33,7 @@ Trên một vành địa phương, mỗi cấu xạ đến $\mathbb{P}^n$ đư�
 :::
 
 ::: example ex:lbd-twisted-cubic (Đường bậc ba xoắn)
-Các lát cắt $x_0^3, x_0^2x_1, x_0x_1^2, x_1^3$ của $\mathcal{O}(3)$ trên $\mathbb{P}^1_A$ sinh ra nó, vì $x_0^3$ là một cơ sở trên $U_0$ và $x_1^3$ là một cơ sở trên $U_1$. Chúng cho một cấu xạ $\varphi : \mathbb{P}^1_A \to \mathbb{P}^3_A$ với $\varphi^\ast\mathcal{O}(1) = \mathcal{O}(3)$. Trên $U_0$ với $t = x_1/x_0$, đó là $t \mapsto (t, t^2, t^3)$, và đồng cấu $A[y_1, y_2, y_3] \to A[t]$ là toàn ánh. Điều tương tự đúng trên $U_1$. Nghịch ảnh của tập $y_1 \neq 0$ trong $\mathbb{P}^3_A$ là $U_0 \cap U_1$. Đồng cấu đến $A[t, t^{-1}]$ là toàn ánh, vì $y_0/y_1 \mapsto t^{-1}$ và $y_2/y_1 \mapsto t$. Với $y_2 \neq 0$, dùng $y_1/y_2$ và $y_3/y_2$ theo cùng cách. Vậy $\varphi$ là một phép nhúng đóng, tức là đường bậc ba xoắn trên đáy $A$.
+Các lát cắt $x_0^3, x_0^2x_1, x_0x_1^2, x_1^3$ của $\mathcal{O}(3)$ trên $\mathbb{P}^1_A$ sinh ra nó, vì $x_0^3$ là một cơ sở trên $U_0$ và $x_1^3$ là một cơ sở trên $U_1$. Chúng cho một cấu xạ $\varphi : \mathbb{P}^1_A \to \mathbb{P}^3_A$ với $\varphi^\ast\mathcal{O}(1) = \mathcal{O}(3)$. Trên $U_0$ với $t = x_1/x_0$, đó là $t \mapsto (t, t^2, t^3)$, và đồng cấu $A[y_1, y_2, y_3] \to A[t]$ là toàn ánh. Điều tương tự đúng trên $U_1$. Nghịch ảnh của tập $y_1 \neq 0$ trong $\mathbb{P}^3_A$ là $U_0 \cap U_1$. Đồng cấu đến $A[t, t^{-1}]$ là toàn ánh, vì $y_0/y_1 \mapsto t^{-1}$ và $y_2/y_1 \mapsto t$. Với $y_2 \neq 0$, dùng $y_1/y_2$ và $y_3/y_2$ theo cùng cách. Vậy $\varphi$ là một phép nhúng đóng, tức là đường bậc ba xoắn trên cơ sở $A$.
 
 Cùng phương pháp ấy với bậc $2$ cho một đường conic (@fig:lbd-sections).
 
@@ -41,7 +41,7 @@ Nếu ta bỏ $x_0x_1^2$ thì ba lát cắt còn lại vẫn sinh ra $\mathcal{O
 :::
 
 ::: figure fig:lbd-sections {fig=g13-lbd-sections width=0.95}
-Ba lát cắt $s_0, s_1, s_2$ của $\mathcal{O}(2)$ trên đường thẳng và cấu xạ $(s_0 : s_1 : s_2)$ đến mặt phẳng. Bên trái là các không điểm của các lát cắt, mỗi lát cắt có hai. Bên phải là ảnh, một đường conic. Nó cắt đường thẳng $y_i = 0$ tại hai ảnh của các không điểm của $s_i$. Không điểm nào của đường thẳng là không điểm của cả ba lát cắt, cũng như không điểm nào của mặt phẳng nằm trên cả ba đường thẳng.
+Ba lát cắt $s_0, s_1, s_2$ của $\mathcal{O}(2)$ trên đường thẳng và cấu xạ $(s_0 : s_1 : s_2)$ đến mặt phẳng. Bên trái là các không điểm của các lát cắt, mỗi lát cắt có hai. Bên phải là ảnh, một đường conic. Nó cắt đường thẳng $y_i = 0$ tại hai ảnh của các không điểm của $s_i$. Không có điểm nào của đường thẳng là không điểm của cả ba lát cắt, cũng như không có điểm nào của mặt phẳng nằm trên cả ba đường thẳng.
 :::
 
 ## Các tự đẳng cấu
@@ -59,7 +59,7 @@ Ngược lại, với một $g$ khả nghịch, các dạng $\sum_j g_{ij}x_j$ s
 ## Các hệ tuyến tính
 
 ::: definition def:lbd-linear-system (Hệ tuyến tính)
-Cho $X$ là một lược đồ trên một trường $k$. Một **hệ tuyến tính trên một lược đồ** $X$ là một cặp $(\mathcal{L}, V)$ gồm một bó khả nghịch và một $k$-không gian con $V \subseteq \Gamma(X, \mathcal{L})$ có số chiều hữu hạn. Một điểm $x$ là một *điểm cơ sở* nếu không $s \in V$ nào sinh ra $\mathcal{L}_x$.
+Cho $X$ là một lược đồ trên một trường $k$. Một **hệ tuyến tính trên một lược đồ** $X$ là một cặp $(\mathcal{L}, V)$ gồm một bó khả nghịch và một $k$-không gian con $V \subseteq \Gamma(X, \mathcal{L})$ có số chiều hữu hạn. Một điểm $x$ là một *điểm cơ sở* nếu không có $s \in V$ nào sinh ra $\mathcal{L}_x$.
 :::
 
 Nếu $V \ne 0$ không có điểm cơ sở thì một cơ sở $s_0, \dots, s_n$ của $V$ cho một cấu xạ $X \to \mathbb{P}^n_k$. Một cơ sở khác làm cấu xạ này thay đổi một tự đẳng cấu của $\mathbb{P}^n_k$. Nếu có các điểm cơ sở thì ta được một cấu xạ trên phần bù của tập đóng các điểm cơ sở.

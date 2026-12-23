@@ -48,7 +48,7 @@ Tìm kéo lùi của $\mathcal{O}(1)$ qua phép nhúng Segre $\mathbb{P}^m_k \ti
 ::: exercise exr:lbd-random-functions {level=2 compute=true}
 Cho $k = \mathbb{F}_p$, và cho $f, g \in k[t]$ là các đa thức khác không có bậc nhiều nhất là $8$.
 
-1. Viết một chương trình tìm ước của $f/g$ trên $\mathbb{P}^1_k$, với một mục cho mỗi đa thức bất khả quy monic và một mục cho điểm $\infty$. Thử với $1000$ cặp ngẫu nhiên và $p = 2, 3, 5$ rằng bậc là $0$.
+1. Viết một chương trình tìm ước của $f/g$ trên $\mathbb{P}^1_k$, với một mục cho mỗi đa thức bất khả quy monic và một mục cho điểm $\infty$. Kiểm tra với $1000$ cặp ngẫu nhiên và $p = 2, 3, 5$ rằng bậc là $0$.
 2. Tìm một hàm mà tổng các cấp, khi bỏ các nhân tử $[\kappa(x) : k]$, khác $0$.
 3. Chứng tỏ rằng một đa thức ngẫu nhiên có bậc nhiều nhất là $8$, kể cả $0$, có trung bình một không điểm trong $\mathbb{F}_p$. Ở đây mỗi không điểm bội chỉ được đếm một lần. So sánh với chương trình.
 :::
