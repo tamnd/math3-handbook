@@ -64,7 +64,7 @@ For $Q \le x^{1/3}$ let $U = \lfloor x^{1/3} \rfloor$. Then $x^{1/2} Q U \le x^{
 
 For $x^{1/3} < Q \le x^{1/2}$ let $U = \lfloor x^{2/3} Q^{-1} \rfloor$. Now $x^{1/6} \le x^{2/3} Q^{-1} < x^{1/3}$, so $U \ge 1$. We compare with $x^{1/2} Q^2 > x^{7/6}$. First, $x^{1/2} Q U \le x^{7/6}$. Next, $x Q U^{-1/2} \le \sqrt2 \, x^{2/3} Q^{3/2}$, and this is less than $\sqrt2 \, x^{1/2} Q^2$ since $Q > x^{1/3}$. The last term is $U Q^{5/2} \le x^{2/3} Q^{3/2}$, and it is less than $x^{1/2} Q^2$ as well.
 
-In both cases every term is one of the three terms of the theorem.
+In both cases every term is at most a constant times one of the three terms of the theorem.
 :::
 
 The term $x^{5/6} Q$ is the balance of two costs. A larger $U$ makes $T_4$ cheaper, but $T_3$ dearer: $x^{1/2} Q U = x Q U^{-1/2}$ for $U = x^{1/3}$.
