@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm
 source: content/P4-stochastic-processes/05-poisson-processes/02-ppp-point-processes.md
-source_hash: "0c6f5284"
+source_hash: "87d49eed"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Theo ngôn ngữ của Chương 1, $N$ là một quá trình ngẫu nhiên. Tậ
 $$ L_N(f) = \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] , \qquad f \colon S \to [0, \infty] \text{ đo được} , $$ {#eq:ppp-laplace-functional}
 với quy ước $e^{-\infty} = 0$.
 
-::: proposition prop:ppp-law (Các số đếm trên các tập rời nhau xác định phân phối)
+::: proposition prop:ppp-law (Các số đếm trên các tập rời nhau xác định phân phối) {lean="none: chứng minh rằng các số đếm trên hữu hạn tập xác định phân phối cần một lập luận hệ pi trên không gian các độ đo, một lập luận dài mà Lean chưa có"}
 Cho $N$ và $N'$ là các quá trình điểm trên $S$, có thể trên các không gian xác suất khác nhau. Các khẳng định sau là tương đương:
 
 1. hai quá trình $N$ và $N'$ có cùng phân phối;

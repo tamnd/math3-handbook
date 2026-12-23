@@ -12,7 +12,7 @@ If $\xi$ has only two values $u < 0 < v$ and the mean $0$, the exit time from $(
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 For a general law we draw the two levels at random.
 
-::: theorem thm:dnsk-skorokhod-embedding (Skorokhod embedding)
+::: theorem thm:dnsk-skorokhod-embedding (Skorokhod embedding) {lean="none: the proof rests on optional stopping and the strong Markov property for Brownian motion, which are not in Lean yet"}
 Let $\mu$ be a law on $\mathbb{R}$ with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$.
 
 1. There is a pair $(U, V)$ of random variables with $U < 0 < V$ or $U = V = 0$ such that the following holds. Let $B$ be a Brownian motion independent of $(U, V)$, and let $\tau = \inf\{t \ge 0 : B_t \notin (U, V)\}$. Then $B_\tau$ has the law $\mu$, and $\mathbb{E}[\tau] = \sigma^2$.
@@ -97,7 +97,7 @@ In $20000$ runs with the time step $0.01$ and seed $3$, the values $-1, 0, 2$ co
 
 ## The embedded walk is close to the path
 
-::: proposition prop:dnsk-donsker-embedding (Donsker by embedding)
+::: proposition prop:dnsk-donsker-embedding (Donsker by embedding) {lean="none: the proof rests on the Skorokhod embedding, which is not in Lean yet"}
 Let $\sigma^2 = 1$, and let $B$ and $\tau_k$ be as in part 2 of @thm:dnsk-skorokhod-embedding. Let $\widetilde{W}_n$ be the rescaled walk of $S_k = B_{\tau_k}$, and let $B^{(n)}_t = B_{nt} / \sqrt n$. Then each $B^{(n)}$ is a Brownian motion, and
 $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qquad \text{in probability.} $$
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Các xâu không nén được"
 source: content/F5-computability/12-kolmogorov-complexity/02-kolm-incompressible.md
-source_hash: "65737b6f"
+source_hash: "34cfae44"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ $$ 1 + 2 + 4 + \dots + 2^{n - 1} = 2^n - 1 , $$
 Cho $c \ge 0$. Một xâu $x$ là *không nén được $c$ bit* nếu $C(x) \ge |x| - c$. Nó là một **chuỗi không nén được** nếu $C(x) \ge |x|$.
 :::
 
-::: theorem thm:kolm-incompressible (Các xâu không nén được tồn tại)
+::: theorem thm:kolm-incompressible (Các xâu không nén được tồn tại) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $0 \le c \le n$. Có ít nhất $2^n - 2^{n - c} + 1$ xâu độ dài $n$ không nén được $c$ bit. Nói riêng, với mỗi $n$ có một xâu độ dài $n$ không nén được.
 :::
 

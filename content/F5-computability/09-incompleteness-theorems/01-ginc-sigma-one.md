@@ -14,7 +14,7 @@ The negation of a $\Sigma_1$ formula is equivalent to a $\Pi_1$ formula. The for
 A $\Sigma_1$ sentence is checked by a search. For $\exists x \, (x \cdot x = \overline{49})$ the bounded part $x \cdot x = \overline{49}$ is decided for $x = 0, 1, 2, \dots$, and the search stops at the witness $7$. For $\exists x \, (x \cdot x = \overline{50})$ it never stops.
 :::
 
-::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-completeness)
+::: theorem thm:ginc-sigma-one-complete ($\Sigma_1$-completeness) {lean="none: Mathlib has no proof system for first order logic"}
 Every $\Sigma_1$ sentence that is true in $\mathfrak{N}$ is provable in $\mathsf{Q}$.
 :::
 

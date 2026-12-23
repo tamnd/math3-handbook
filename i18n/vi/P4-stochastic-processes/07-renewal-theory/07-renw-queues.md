@@ -1,7 +1,7 @@
 ---
 title: Định luật Little và hàng đợi M/G/1
 source: content/P4-stochastic-processes/07-renewal-theory/07-renw-queues.md
-source_hash: "062e524d"
+source_hash: "d45536f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Khách thứ $i$ đến tại thời điểm $a_i$, với $0 \le a_1 \le a_2 \le
 
 Ta gọi một hệ thống như vậy là một *hàng đợi có tái sinh*. Số người phục vụ và thứ tự phục vụ là tùy ý.
 
-::: theorem thm:renw-little (Định luật Little)
+::: theorem thm:renw-little (Định luật Little) {lean="none: chứng minh dựa vào định lý đổi mới có thưởng, mà Lean chưa có"}
 Trong một hàng đợi có tái sinh, các giới hạn sau tồn tại hầu chắc chắn:
 $$ \lambda = \lim_{t \to \infty} \frac{A(t)}{t} = \frac{\mathbb{E}[\nu_1]}{\mu} , \qquad W = \lim_{n \to \infty} \frac1n \sum_{i=1}^n W_i = \frac{\mathbb{E}[V_1]}{\mathbb{E}[\nu_1]} , \qquad L = \lim_{t \to \infty} \frac1t \int_0^t Q_s \, ds = \frac{\mathbb{E}[V_1]}{\mu} . $$ {#eq:renw-little}
 Vậy $L = \lambda W$. Đây là **định luật Little**.
@@ -47,7 +47,7 @@ $$ D_{n+1} = \max(D_n - 1, 0) + J_{n+1} , \qquad D_0 = 0 . $$ {#eq:renw-departur
 Các $J_n$ là i.i.d., vì chúng đếm các lần đến trong các giai đoạn phục vụ rời nhau. Với điều kiện $B = b$, số $J$ có phân phối Poisson với trung bình $\lambda b$. Vậy $(D_n)$ là một xích Markov trên $\mathbb{N}$, gọi là *xích Markov nhúng*. Chương 3 đã nghiên cứu nó cho $J$ có phân phối Poisson, tức là trường hợp thời gian phục vụ là hằng số. Ở đây
 $$ \mathbb{E}[J] = \rho , \qquad \mathbb{E}[J(J - 1)] = \lambda^2 \, \mathbb{E}[B^2] . $$ {#eq:renw-arrival-moments}
 
-::: proposition prop:renw-pollaczek-khinchine (Công thức Pollaczek-Khinchine)
+::: proposition prop:renw-pollaczek-khinchine (Công thức Pollaczek-Khinchine) {lean="none: chứng minh dựa vào lý thuyết ergodic của xích Markov, mà Lean chưa có"}
 Cho $\rho < 1$ và $\mathbb{E}[B^2] < \infty$. Xích Markov nhúng tối giản, không tuần hoàn và hồi quy dương. Phân phối dừng $\pi$ của nó có $\pi(0) = 1 - \rho$ và trung bình
 $$ \sum_{j \ge 0} j \, \pi(j) = \rho + \frac{\lambda^2 \, \mathbb{E}[B^2]}{2 (1 - \rho)} . $$ {#eq:renw-pk}
 Trung bình này cũng là số khách trung bình về lâu dài $L$ trong hệ thống.

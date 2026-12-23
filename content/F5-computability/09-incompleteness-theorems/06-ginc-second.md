@@ -6,7 +6,7 @@ The second incompleteness theorem of F2 (@thm:inc-second) says that a consistent
 
 Let $T$ be such a theory. The relation "$x$ codes a derivation of the sentence $y$ from $T$" is decidable, and let $\mathrm{Prf}_T(x, y)$ be the formula that the proof of @thm:ginc-representability builds for it. Write $\Box \varphi$ for $\mathrm{Prov}_T(\overline{\ulcorner \varphi \urcorner})$ (@def:inc-provability-predicate). So $\mathrm{Con}_T$ is $\neg \Box \bot$.
 
-::: proposition prop:ginc-derivability (Derivability conditions)
+::: proposition prop:ginc-derivability (Derivability conditions) {lean="none: Mathlib has no proof system for first order logic"}
 For all sentences $\varphi$ and $\psi$:
 
 - D1: if $T \vdash \varphi$, then $T \vdash \Box \varphi$;
@@ -32,7 +32,7 @@ The derivability conditions. D1 turns a theorem of $T$ into a theorem about $T$.
 
 Henkin asked about a sentence $H$ with $T \vdash H \leftrightarrow \Box H$, which says "I am provable". The diagonal lemma gives such sentences. Löb's answer is that $T$ proves them, and **Löb's theorem** says more [@lob1955].
 
-::: theorem thm:ginc-lob (Löb's theorem)
+::: theorem thm:ginc-lob (Löb's theorem) {lean="none: Mathlib has no proof system for first order logic"}
 Let $T$ be a theory in $\mathcal{L}_A$ that contains $\mathsf{PA}$ and has decidable axioms, and let $\varphi$ be a sentence. If $T \vdash \Box \varphi \to \varphi$, then $T \vdash \varphi$.
 :::
 

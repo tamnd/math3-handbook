@@ -4,7 +4,7 @@ title: The ergodic theorem
 
 P1 stated the ergodic theorem for finite chains and sketched its proof (@thm:markov-ergodic). The excursions give the full proof on a countable set. Each excursion from a fixed state adds an independent term to the sum, and the strong law does the rest. For a law $\pi$ on $S$ and a function $f : S \to \mathbb{R}$ with $\sum_y \pi(y) |f(y)| < \infty$ we write $\pi(f) = \sum_y \pi(y) f(y)$.
 
-::: theorem thm:cmc-ergodic (Ergodic theorem for Markov chains)
+::: theorem thm:cmc-ergodic (Ergodic theorem for Markov chains) {lean="none: the ergodic theorem for chains needs recurrence theory, which Mathlib does not have"}
 Let $P$ be irreducible and positive recurrent, with the stationary law $\pi$. Let $f : S \to \mathbb{R}$ satisfy $\sum_y \pi(y) |f(y)| < \infty$. Then for each initial law $\mu$,
 $$ \frac1n \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \quad \mathbb{P}_\mu\text{-almost surely} . $$ {#eq:cmc-ergodic}
 :::
@@ -42,7 +42,7 @@ From $40$ the reflected walk with $p = 0.4$ needs on average $40/(1 - 2p) = 200$
 
 A chain that is not positive recurrent has no stationary law, and it spends a vanishing fraction of the time at each state.
 
-::: proposition prop:cmc-null-fraction (Chains that are not positive recurrent)
+::: proposition prop:cmc-null-fraction (Chains that are not positive recurrent) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 Let $P$ be irreducible and not positive recurrent. For each initial law $\mu$ and each state $y$, $V_y(n)/n \to 0$ $\mathbb{P}_\mu$-almost surely. So for each finite set $F \subseteq S$, the fraction of the times $k < n$ with $X_k \in F$ tends to $0$.
 :::
 

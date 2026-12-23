@@ -1,7 +1,7 @@
 ---
 title: Cường độ thay đổi theo thời gian
 source: content/P4-stochastic-processes/05-poisson-processes/06-ppp-nonhomogeneous.md
-source_hash: "b6f7c5e5"
+source_hash: "8ecd8ba0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $\lambda \colon [0, \infty) \to [0, \infty)$ là đo được, với $m(t) =
 
 ## Phép đổi thời gian
 
-::: proposition prop:ppp-time-change (Phép đổi thời gian)
+::: proposition prop:ppp-time-change (Phép đổi thời gian) {lean="none: chứng minh cần phần của định lý ánh xạ nói rằng các điểm ảnh phân biệt, mà Lean chưa có"}
 Đặt $m(\infty) = \lim_{t \to \infty} m(t) \in [0, \infty]$.
 
 1. Cho $(M_t)_{t \ge 0}$ là một quá trình Poisson cường độ $1$. Khi đó $N_t = M_{m(t)}$ đếm, hầu chắc chắn với mọi $t$, các điểm tính đến $t$ của một quá trình Poisson không thuần nhất với hàm cường độ $\lambda$.

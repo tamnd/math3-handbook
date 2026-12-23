@@ -30,7 +30,7 @@ Part 2 needs the Gaussian hypothesis. Let $X_t$, $t \in \mathbb{Z}$, be independ
 
 The possible continuous functions $r$ on $\mathbb{R}$ follow from Bochner's theorem of P3. A measure $\mu$ on $\mathbb{R}$ is called symmetric when $\mu(-A) = \mu(A)$ for all Borel sets $A$.
 
-::: theorem thm:gpr-spectral (Spectral representation of a stationary covariance)
+::: theorem thm:gpr-spectral (Spectral representation of a stationary covariance) {lean="none: Bochner's theorem is not in Mathlib"}
 Let $r \colon \mathbb{R} \to \mathbb{R}$ be continuous. Then $r$ is the covariance of a weakly stationary process on $\mathbb{R}$ if and only if there is a finite symmetric Borel measure $\mu$ on $\mathbb{R}$ with
 $$ r(t) = \int_{\mathbb{R}} \cos(tx) \, \mu(dx) \qquad (t \in \mathbb{R}) . $$ {#eq:gpr-spectral}
 The measure $\mu$ is unique, and $\mu(\mathbb{R}) = r(0)$. If moreover $\int_{\mathbb{R}} |r(t)| \, dt < \infty$, then $\mu$ has the bounded continuous density

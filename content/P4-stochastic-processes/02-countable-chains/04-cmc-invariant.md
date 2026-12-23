@@ -17,7 +17,7 @@ $$ \mu_x(y) = \mathbb{E}_x\Big[\sum_{k=0}^{\tau_x^+ - 1} \mathbf{1}_{\{X_k = y\}
 The second form follows from Tonelli's theorem for sums of nonnegative terms. It has $\mu_x(x) = 1$, since the only visit to $x$ before $\tau_x^+$ is at the time $0$. Summing over $y$ counts all the times before $\tau_x^+$, so
 $$ \sum_{y \in S} \mu_x(y) = \mathbb{E}_x[\tau_x^+] = m_x . $$ {#eq:cmc-excursion-mass}
 
-::: theorem thm:cmc-invariant-measure (The excursion measure is invariant)
+::: theorem thm:cmc-invariant-measure (The excursion measure is invariant) {lean="none: the invariant measure built from excursions needs recurrence theory for chains, which Mathlib does not have"}
 Let $P$ be irreducible and recurrent, and let $x \in S$. Then $\mu_x$ is an invariant measure with $\mu_x(x) = 1$ and $0 < \mu_x(y) < \infty$ for each $y$. Each invariant measure $\lambda$ has $0 < \lambda(x) < \infty$ and $\lambda = \lambda(x) \, \mu_x$.
 :::
 
@@ -39,7 +39,7 @@ The same argument with $\nu = \lambda$ shows that $\lambda(x) = 0$ forces $\lamb
 
 So an irreducible recurrent chain has one invariant measure up to a positive factor. The choice of $x$ changes only the factor: $\mu_y = \mu_x / \mu_x(y)$. The listing estimates $\mu_x$ by running excursions and counting the visits.
 
-::: algorithm alg:cmc-excursion-measure (Estimate the excursion measure)
+::: algorithm alg:cmc-excursion-measure (Estimate the excursion measure) {lean="none: the proof that the method is correct rests on the fact that the excursions are independent and identically distributed, which is not in Lean yet"}
 ```go file=examples/P4/chains/chains.go region=excursion-measure
 // ExcursionMeasure runs the chain from x until it has come back to x runs times. It returns the mean number of
 // visits to each state y in one excursion, counting the time 0 and not the return, and the mean length of an

@@ -1,7 +1,7 @@
 ---
 title: Tổng số con cháu
 source: content/P4-stochastic-processes/08-branching-processes/05-brp-progeny.md
-source_hash: "e73ef966"
+source_hash: "baf7e9b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $x_1, \ldots, x_n$ là các số nguyên với $x_i \ge -1$ và $x_1 + \cdot
 Điều kiện $x_i \ge -1$ là cần thiết. Các số $(-2, 1)$ có tổng $-1$. Cả hai phép dịch, $(-2, 1)$ và $(1, -2)$, đều đạt $-1$ lần đầu tại $n = 2$. Trong chứng minh, một bước $-2$ có thể nhảy qua $-1$, nên “chưa bao giờ ở $-1$ trước $n$” không giống với “chưa bao giờ ở dưới $0$ trước $n$”.
 :::
 
-::: proposition prop:brp-dwass (Công thức Dwass)
+::: proposition prop:brp-dwass (Công thức Dwass) {lean="none: chứng minh cần phép mã hóa cây bằng một bước đi, mà Lean chưa có"}
 Với mọi phân phối số con và mọi $n \ge 1$,
 $$ \mathbb{P}(N = n) = \frac1n \, \mathbb{P}(S_n = n - 1) . $$
 :::
@@ -56,7 +56,7 @@ $$ \mathbb{P}(N = 2k + 1) = \frac{1}{2k + 1} \binom{2k + 1}{k} p^k (1 - p)^{k + 
 Thừa số $\frac{1}{2k + 1} \binom{2k + 1}{k} = 1, 1, 2, 5, 14, \ldots$ đếm các cây gia đình với $k$ cặp con, trong đó con lớn và con nhỏ được phân biệt. Mỗi cây như vậy có xác suất $p^k (1 - p)^{k+1}$. Với $p = \frac34$, bốn xác suất đầu tiên là $0.2500$, $0.0469$, $0.0176$ và $0.0082$. Tổng $0.3227$ của chúng đã gần $q = \frac13$: một dòng tuyệt chủng thì tuyệt chủng sớm.
 :::
 
-::: corollary cor:brp-borel (Phân phối Borel)
+::: corollary cor:brp-borel (Phân phối Borel) {lean="none: chứng minh dựa vào công thức Dwass, mà Lean chưa có"}
 Với số con có phân phối Poisson với trung bình $m > 0$,
 $$ \mathbb{P}(N = n) = e^{-mn} \, \frac{(mn)^{n-1}}{n!} , \qquad n = 1, 2, \ldots $$
 Tổng của các số này là $q$, bằng 1 với $m \le 1$. Với $m < 1$, trung bình của $N$ là $\frac{1}{1 - m}$.

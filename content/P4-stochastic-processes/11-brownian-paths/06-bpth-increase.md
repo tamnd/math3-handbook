@@ -15,7 +15,7 @@ A fixed time $t > 0$ is almost surely no point of increase of $B$, since values 
 Take a path of $B$ as in @prop:bpth-nowhere-monotone, and let $f(1 + t) = \lvert B_t \rvert$ for $t \ge 0$ and $f(1 - t) = - \lvert B_t \rvert$ for $0 \le t \le 1$. The function $f$ is continuous, and $1$ is a point of increase. But $f$ is monotone on no interval: each interval contains a smaller one on which $B$ has no zero, and there $\lvert B \rvert$ is $B$ or $-B$. So a proof must use more than the absence of monotone intervals.
 :::
 
-::: proposition prop:bpth-no-increase (No points of increase)
+::: proposition prop:bpth-no-increase (No points of increase) {lean="none: the proof by Dvoretzky, Erdős and Kakutani is long and is not in Lean yet"}
 Almost surely the path of a Brownian motion has no point of increase.
 :::
 
@@ -23,7 +23,7 @@ This is a theorem of Dvoretzky, Erdős and Kakutani [@dvoretzky1961]. The rest o
 
 On a grid of $n$ steps look at the values $S_k = B_{k/n}$. Call $k$ a point of increase of $S_0, \ldots, S_n$ if $S_i \le S_k$ for all $i \le k$ and $S_k \le S_j$ for all $j \ge k$. The first idea is to count these points on average. The average does not tend to $0$.
 
-::: lemma lem:bpth-one-on-average (One point of increase on average)
+::: lemma lem:bpth-one-on-average (One point of increase on average) {lean="none: the proof needs a combinatorial lemma for exchangeable walks, which is not in Lean yet"}
 Let $S_0 = 0$ and let $S_k$ be a sum of $k$ independent $N(0, \sigma^2)$ steps, $\sigma > 0$. For each $n$ the expected number of points of increase of $S_0, \ldots, S_n$ is $1$.
 :::
 

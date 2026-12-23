@@ -1,14 +1,14 @@
 ---
 title: "Độ phức tạp không tính được"
 source: content/F5-computability/12-kolmogorov-complexity/03-kolm-uncomputable.md
-source_hash: "820ae91b"
+source_hash: "ce70ebd6"
 translator: agent
 reviewed_by: ""
 ---
 
 Nghịch lý Berry hỏi về “số nguyên nhỏ nhất không gọi tên được bằng ít hơn mười chín âm tiết”. Cụm từ đó (trong tiếng Anh) có mười tám âm tiết, nên nó gọi tên số nguyên ấy bằng ít hơn mười chín âm tiết. Russell công bố nghịch lý này năm 1908 và ghi công cho G. G. Berry ở Thư viện Bodleian tại Oxford [@russell1908]. “Gọi tên được” quá mơ hồ để chứng minh, nhưng “được in ra bởi một chương trình độ dài $\ell$” thì không, và nghịch lý trở thành một định lý.
 
-::: theorem thm:kolm-uncomputable ($C$ không tính được)
+::: theorem thm:kolm-uncomputable ($C$ không tính được) {lean="none: chứng minh cần một máy tìm các xâu có độ phức tạp cao, và chứng minh này dài"}
 Cho $g$ là một hàm tính được toàn phần từ các xâu vào $\mathbb{N}$ với $g(x) \le C(x)$ với mọi $x$. Khi đó $g$ bị chặn. Nói riêng, $C$ không tính được.
 :::
 
@@ -26,7 +26,7 @@ Bên trái: chương trình tìm xâu $x$ đầu tiên có $g(x) > L$, gồm mã
 
 Vậy không chương trình nào tính được một cận dưới của $C$ mà tăng lên vô hạn. Cận trên thì khác. Hãy chạy $U$ trên mọi chương trình ngắn cùng lúc; mỗi khi một chương trình dừng với đầu ra $x$, độ dài của nó là một cận trên của $C(x)$.
 
-::: proposition prop:kolm-from-above ($C$ tính được từ trên)
+::: proposition prop:kolm-from-above ($C$ tính được từ trên) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $c$ là hằng số của @prop:kolm-upper, và cho $C_s(x)$ là $|p|$ nhỏ nhất trong các $p$ với $|p| \le |x| + c$ mà trên đó $U$ dừng với đầu ra $x$ trong vòng $s$ bước, hoặc là $|x| + c$ nếu không có chương trình nào như vậy. Khi đó $C_s(x)$ tính được theo $s$ và $x$, nó không tăng theo $s$, và $C(x) = \lim_{s \to \infty} C_s(x)$. Do đó:
 
 1. $C$ tính được theo giới hạn như một hàm của $\mathrm{num}(x)$ (@def:ahier-limit-computable);

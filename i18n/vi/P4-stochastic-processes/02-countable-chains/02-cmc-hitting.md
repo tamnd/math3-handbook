@@ -1,7 +1,7 @@
 ---
 title: Thời điểm chạm và các lần quay lại
 source: content/P4-stochastic-processes/02-countable-chains/02-cmc-hitting.md
-source_hash: "3bbfad26"
+source_hash: "8dde55e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Với $T = \tau_x^{(k-1)}$ và $F = \mathbf{1}_{\{\tau_x^+ < \infty\}}$, đẳng
 
 P1 đã chứng tỏ rằng tính hồi quy là một tính chất của một lớp liên thông (@prop:markov-recurrence-class). Trên một tập vô hạn ta cần nhiều hơn: một xích xuất phát từ một trạng thái hồi quy không thể rời khỏi lớp của nó, và nó chạm mỗi trạng thái của lớp.
 
-::: proposition prop:cmc-recurrent-closed (Các lớp hồi quy là đóng)
+::: proposition prop:cmc-recurrent-closed (Các lớp hồi quy là đóng) {lean="none: Mathlib không có tính Markov mạnh và không có lý thuyết hồi quy cho xích Markov"}
 Cho $x$ là một trạng thái hồi quy, và giả sử $\mathbb{P}_x(\tau_y < \infty) > 0$. Khi đó $\mathbb{P}_y(\tau_x < \infty) = 1$, $\mathbb{P}_x(\tau_y < \infty) = 1$, và $y$ là hồi quy. Nói riêng, nếu $P$ tối giản và hồi quy thì $\mathbb{P}_\mu(\tau_y < \infty) = 1$ với mỗi phân phối ban đầu $\mu$ và mỗi trạng thái $y$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Ghép cặp hai bản sao
 source: content/P4-stochastic-processes/04-mixing-first-look/03-mixt-coupling.md
-source_hash: "16690a9c"
+source_hash: "6b117985"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Một phép ghép cặp thường được dựng từng bước: một quy tắ
 
 ## Chu trình
 
-::: proposition prop:mixt-cycle (Bước đi lười trên chu trình)
+::: proposition prop:mixt-cycle (Bước đi lười trên chu trình) {lean="none: cận dưới và cận trên cho chu trình cần thời gian ghép cặp của hai bước đi, mà Lean chưa có"}
 Cho $n \ge 3$. Bước đi lười trên $\mathbb{Z}_n$ có $d(t) \le \frac{n^2}{4t}$ với mỗi $t \ge 1$, và do đó $t_{\mathrm{mix}}(\frac14) \le n^2$. Với $n \ge 5$ ta còn có $t_{\mathrm{mix}}(\frac14) > \frac{n^2}{64}$.
 :::
 
@@ -55,7 +55,7 @@ Bước đi lười trên siêu lập phương $\{0, 1\}^n$ đứng yên với x
 
 Bit mới khác bit cũ với xác suất $\frac12$, nên mỗi đỉnh kề được tới với xác suất $\frac{1}{2n}$. Phân phối dừng là phân phối đều trên $2^n$ trạng thái.
 
-::: proposition prop:mixt-hypercube (Bước đi lười trên siêu lập phương)
+::: proposition prop:mixt-hypercube (Bước đi lười trên siêu lập phương) {lean="none: chứng minh cần một phép ghép cặp của bước đi trên siêu lập phương với thời gian của bài toán người sưu tầm phiếu, mà Lean chưa có"}
 Với bước đi lười trên $\{0, 1\}^n$ và $t \ge 0$,
 $$ d(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} . $$
 Vậy $t_{\mathrm{mix}}(\varepsilon) \le \lceil n \log n + n \log \frac1\varepsilon \rceil$.

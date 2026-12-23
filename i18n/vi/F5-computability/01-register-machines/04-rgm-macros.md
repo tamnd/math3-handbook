@@ -1,7 +1,7 @@
 ---
 title: Macro và lưu đồ
 source: content/F5-computability/01-register-machines/04-rgm-macros.md
-source_hash: "13f01e93"
+source_hash: "2556645f"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bản thân việc khai triển là một thuật toán, một thuật toán mà
 
 Hàm `ExpandK` của gói thực hiện thuật toán này khi số đầu vào được cho trước, với `clearBlock`, `copyBlock` và `callBlock` cho các khối của bước 3. `Expand` là trường hợp không có đầu vào nào ngoài các thanh ghi được nêu tên.
 
-::: proposition prop:rgm-macro (Macro)
+::: proposition prop:rgm-macro (Macro) {lean="none: thư viện này chưa có chương trình với macro"}
 1. Với mọi chương trình macro $M$, chương trình $\operatorname{Expand}(M)$ của @alg:rgm-expand có cùng các lần chạy trên các thanh ghi của $M$. Trên mọi đầu vào, nó dừng đúng khi $M$ dừng, và khi đó các thanh ghi mà $M$ nêu tên chứa cùng các số trong cả hai.
 2. Vậy mọi hàm bộ phận được tính bởi một chương trình macro là tính được. Nói riêng, nếu $f \colon \mathbb{N}^j \rightharpoonup \mathbb{N}$ và $g_1, \dots, g_j \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ tính được thì hàm hợp $x \mapsto f(g_1(x), \dots, g_j(x))$ cũng vậy, hàm này xác định tại $x$ khi mọi $g_i(x)$ đều xác định và $f$ xác định tại bộ các giá trị của chúng.
 :::

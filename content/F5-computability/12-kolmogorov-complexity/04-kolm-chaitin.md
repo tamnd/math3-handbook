@@ -8,7 +8,7 @@ The search of @thm:kolm-uncomputable can look through proofs instead of values o
 
 The set $\{ (n, L) : C(\mathrm{str}(n)) \le L \}$ is c.e. by @prop:kolm-from-above. By @thm:ginc-ce-sigma-one a $\Sigma_1$ formula $\eta(u, v)$ of $\mathcal{L}_A$ defines it in $\mathfrak{N}$. We fix $\eta$, and we read the sentence $\neg \eta(\bar{n}, \bar{L})$ as "$C(x) > L$" for $x = \mathrm{str}(n)$. It is true exactly when $C(x) > L$.
 
-::: theorem thm:kolm-chaitin (Chaitin's incompleteness theorem)
+::: theorem thm:kolm-chaitin (Chaitin's incompleteness theorem) {lean="none: Mathlib has no proof system for first order logic"}
 Let $T \supseteq \mathsf{Q}$ be a consistent theory in $\mathcal{L}_A$ with a c.e. set of axioms. There is a number $L_T$ such that $T$ proves no sentence $\neg \eta(\bar{n}, \bar{L})$ with $L \ge L_T$. Yet $C(x) > L_T$ for all but finitely many strings $x$.
 :::
 

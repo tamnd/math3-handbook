@@ -33,7 +33,7 @@ return d - n, n
 Left: the point $(m, n)$ carries its number $\pi(m, n) = T(m + n) + n$. The walk goes up each diagonal $m + n = d$ from $(d, 0)$ to $(0, d)$ and then jumps to $(d + 1, 0)$; the $z$-th point of the walk is the pair with the number $z$. Right: the program UnpairFst holds the point in $R_0$ and $R_2$ and takes $z$ steps of the walk, one for each unit of $R_1$.
 :::
 
-::: theorem thm:rgm-pairing-computable (The pairing is computable)
+::: theorem thm:rgm-pairing-computable (The pairing is computable) {lean="none: the proof needs programs for multiplication and division, which this library has not stated yet"}
 The pairing $\pi \colon \mathbb{N}^2 \to \mathbb{N}$ and its components $\pi_1, \pi_2 \colon \mathbb{N} \to \mathbb{N}$ are computable functions.
 :::
 
@@ -55,7 +55,7 @@ Mathlib has a different pairing, `Nat.pair`, with `Nat.pair 3 5 = 28` where $\pi
 
 F2 coded the sequence $(a_1, \dots, a_k)$ by the number $p_1^{a_1 + 1} \cdots p_k^{a_k + 1}$, with $p_i$ the $i$-th prime (@def:inc-godel-number). That code is injective, but most numbers are the code of no sequence: only $27$ of the numbers from $0$ to $200$ are. This chapter codes sequences by pairing, and every number becomes the code of exactly one sequence.
 
-::: theorem thm:rgm-sequence-coding (Sequence coding)
+::: theorem thm:rgm-sequence-coding (Sequence coding) {lean="none: the proof needs the computable pairing, which this library has not stated yet"}
 Define the code of a finite sequence of natural numbers by
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, a_2, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)) \quad (k \ge 1). $$
 1. The map $\operatorname{code}$ is a bijection from the set of finite sequences of natural numbers onto $\mathbb{N}$.

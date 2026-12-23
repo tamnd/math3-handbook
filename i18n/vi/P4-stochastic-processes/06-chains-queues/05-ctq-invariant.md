@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy và các phân phối bất biến
 source: content/P4-stochastic-processes/06-chains-queues/05-ctq-invariant.md
-source_hash: "f6d5fc6f"
+source_hash: "79eeae55"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Xích nhảy quyết định xích có quay lại một trạng thái hay không
 
 Một trạng thái $x$ là hồi quy đối với xích tối tiểu nếu tập các thời điểm $\{t : X_t = x\}$ không bị chặn hầu chắc chắn dưới $\mathbb{P}_x$. Trạng thái đó là tạm thời nếu tập này bị chặn hầu chắc chắn.
 
-::: proposition prop:ctq-recurrence (Tính hồi quy qua xích nhảy)
+::: proposition prop:ctq-recurrence (Tính hồi quy qua xích nhảy) {lean="none: chứng minh dựa vào lý thuyết hồi quy cho xích và tính Markov của xích tối tiểu, mà Lean chưa có"}
 Mỗi trạng thái hoặc hồi quy hoặc tạm thời, và nó có cùng loại đối với xích tối tiểu và đối với xích nhảy. Mọi trạng thái đều có cùng loại. Với mọi $x$,
 $$ \int_0^\infty P_t(x, x) \, dt = \frac{1}{q(x)} \sum_{n=0}^{\infty} \Pi^n(x, x) , $$ {#eq:ctq-green}
 và $x$ hồi quy khi và chỉ khi đại lượng này bằng vô cùng. Một xích hồi quy không bùng nổ. Hơn nữa $P_t(x, y) > 0$ với mọi $x, y \in S$ và mọi $t > 0$.
@@ -30,7 +30,7 @@ Phương trình $\pi Q = 0$ cho một phân phối $\pi$ có nghĩa là với m�
 $$ \sum_{x \ne y} \pi(x) q(x, y) = \pi(y) q(y) . $$ {#eq:ctq-balance}
 Viết theo $\nu(x) = \pi(x) q(x)$, phương trình này là $\nu \Pi = \nu$. Vậy $\pi Q = 0$ đúng khi và chỉ khi $\nu$ là một độ đo bất biến của xích nhảy. Độ đo $\nu$ đếm các bước nhảy, còn $\pi$ gán cho mỗi lần thăm trọng số bằng độ dài trung bình $1/q(x)$ của nó.
 
-::: theorem thm:ctq-invariant (Các phân phối bất biến và tính hồi quy dương)
+::: theorem thm:ctq-invariant (Các phân phối bất biến và tính hồi quy dương) {lean="none: chứng minh dựa vào tính Markov của xích tối tiểu, mà Lean chưa có"}
 Cho $Q$ tối giản và không bùng nổ. Các khẳng định sau tương đương.
 
 1. Có một trạng thái hồi quy dương.

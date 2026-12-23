@@ -56,7 +56,7 @@ next := Normal2{Mx: mx, My: my, Sxx: sxx/n - mx*mx, Sxy: sxy/n - mx*my, Syy: syy
 
 Viết $d_i = x_i - \bar x$, trong đó $\bar x$ là trung bình của cả $n$ giá trị $x_i$. Gọi $\hat a + \hat b \, d$ là đường bình phương tối thiểu của $y$ theo $d$ chỉ khớp trên các chỉ số thuộc $O$, và gọi $\mathrm{RSS}_O$ là tổng bình phương các [[residual|phần dư]] của nó.
 
-::: theorem thm:gmm-missing-normal (EM cho một cặp chuẩn có giá trị bị thiếu) {lean="none: the theorem is about the iterates of EM for a normal pair, and Mathlib has no EM algorithm and no conditional moments of a bivariate normal law, which define its steps"}
+::: theorem thm:gmm-missing-normal (EM cho một cặp chuẩn có giá trị bị thiếu) {lean="none: định lý nói về các bước lặp của EM cho một cặp chuẩn, và Mathlib không có thuật toán EM, cũng không có các mômen có điều kiện của một phân phối chuẩn hai chiều, vốn xác định các bước của nó"}
 Giả thiết rằng các $x_i$ với $i \in O$ không bằng nhau hết, và khởi động EM với $\tau^2 \ge 0$.
 
 1. Sau bước đầu tiên, $\mu_x = \bar x$ và $\sigma_{xx} = \frac1n \sum_i d_i^2$, và chúng giữ nguyên.

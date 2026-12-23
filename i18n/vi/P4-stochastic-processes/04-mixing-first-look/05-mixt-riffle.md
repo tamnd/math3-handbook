@@ -1,7 +1,7 @@
 ---
 title: Phép xáo bài kiểu riffle
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "58d2bb77"
+source_hash: "825fb989"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Tích thứ hai là nghịch đảo của $h = g_t \cdots g_2 g_1$. Vì các $g_
 
 Một phép xáo áp dụng một hoán vị ngẫu nhiên của các vị trí lên bộ bài. Sau $t$ lần xáo, bộ bài là bộ bài ban đầu được di chuyển bởi một tích của $t$ hoán vị độc lập có cùng phân phối. Thứ tự nhân không ảnh hưởng đến phân phối. Từ một điểm xuất phát khác, các tích được nhân với một hoán vị cố định, và đây lại là một song ánh. Vậy $d(t)$ và $s(t)$ là các khoảng cách trong bổ đề, cho phép xáo kiểu riffle và cho phép xáo ngược của nó.
 
-::: proposition prop:mixt-riffle-sst (Xáo kiểu riffle $n$ lá bài)
+::: proposition prop:mixt-riffle-sst (Xáo kiểu riffle $n$ lá bài) {lean="none: chứng minh cần cận thời gian trộn đầy đủ theo một thời điểm đạt phân phối dừng mạnh, mà Lean chưa có"}
 Viết các bit mà một lá bài nhận được trong các lần xáo ngược $1, \ldots, t$ thành một xâu độ dài $t$. Cho $\tau$ là thời điểm đầu tiên mà $n$ xâu đôi một khác nhau. Khi đó $\tau$ là một thời điểm đạt phân phối dừng mạnh cho phép xáo ngược. Với phép xáo kiểu riffle và phép xáo ngược của nó, và với $n \ge 2$,
 $$ d(t) \le s(t) = \mathbb{P}(\tau > t) = 1 - \prod_{k = 1}^{n - 1} \Big( 1 - \frac{k}{2^t} \Big)^+ \le \binom n2 2^{-t} . $$
 :::
@@ -59,7 +59,7 @@ Vì sao bốn lần xáo đầu dường như không làm gì? Một dãy đi l�
 
 Một lần xáo kiểu riffle làm số dãy đi lên tăng nhiều nhất gấp đôi, vì nó cắt mỗi dãy thành nhiều nhất hai phần. Vậy sau 4 lần xáo có nhiều nhất 16 dãy. Nhưng trong một bộ 52 lá có phân phối đều, hai số $c$ và $c + 1$ nằm sai thứ tự với xác suất $\frac12$, nên trung bình có $26.5$ dãy đi lên. Tỉ lệ các thứ tự có nhiều nhất 16 dãy là $4.67 \cdot 10^{-7}$. Do đó $d(4) > 0.999999$. Số dãy đi lên là một bản ghi đầy đủ về những gì các lần xáo đã làm:
 
-::: proposition prop:mixt-bayer-diaconis (Bayer và Diaconis)
+::: proposition prop:mixt-bayer-diaconis (Bayer và Diaconis) {lean="none: công thức Bayer-Diaconis cần phép đếm các thứ tự theo số dãy đi lên, một chứng minh tổ hợp dài mà Lean chưa có"}
 Sau $k$ lần xáo kiểu riffle $n$ lá bài, mỗi thứ tự có $r$ dãy đi lên có xác suất
 $$ \frac{1}{2^{nk}} \binom{2^k + n - r}{n} . $$
 Nếu $a(n, r)$ là số thứ tự của $n$ lá bài có $r$ dãy đi lên thì

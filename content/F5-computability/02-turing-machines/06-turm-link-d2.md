@@ -6,7 +6,7 @@ title: "Link: finite automata"
 
 This section links the chapter to the [[finite-automaton|finite automata]] of D2 (@def:tfm-automaton), and the rest of the volume does not depend on it. An automaton reads a word one letter at a time, from left to right, and keeps nothing but its state. A Turing machine can do the same: it reads the letter under the head, moves right, and never looks back. So an automaton is a Turing machine whose head only moves right, and the head that can turn back is what the machine adds.
 
-::: proposition prop:turm-automaton (Automata are Turing machines that move right)
+::: proposition prop:turm-automaton (Automata are Turing machines that move right) {lean="none: this library has no link yet between Mathlib's automata and the machines of this chapter"}
 1. Let $A$ be a finite automaton over $\Sigma$ with the states $S$, the start $s_0$ and the transitions $\delta_A$. The Turing machine $M_A$ with the states $S$, the start $s_0$ and the rows $s, a \mapsto a, \mathrm{R}, \delta_A(s, a)$ for $s \in S$ and $a \in \Sigma$ has the following run. On every word $w$ it halts after $|w|$ steps, in the state in which $A$ ends on $w$.
 2. Let $M$ be a Turing machine that moves its head right in every step, and let $H$ be a set of its states. The words $w \in \Sigma^*$ on which $M$ halts in a state of $H$ form a [[regular-language|regular language]].
 :::

@@ -1,7 +1,7 @@
 ---
 title: Phép đổi biến tuyến tính
 source: content/N2-multivariable-calculus/11-change-of-variables/01-cov-linear.md
-source_hash: "89d9cb9c"
+source_hash: "afa27af4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ A1 đã chứng tỏ rằng một ma trận vuông $A$ nhân thể tích với $
 
 Câu hỏi đầu tiên là liệu $A(D)$ có thể tích hay không. Biên của nó phải có thể tích không. Bổ đề sau chứng tỏ rằng các ánh xạ không kéo giãn khoảng cách quá nhiều giữ cho các tập có thể tích không vẫn mỏng.
 
-::: lemma lem:cov-lipschitz-content-zero (Ảnh của các tập có thể tích không)
+::: lemma lem:cov-lipschitz-content-zero (Ảnh của các tập có thể tích không) {lean="none: chứng minh cần phủ một tập có thể tích không bởi các hình lập phương nhỏ, và chứng minh này dài"}
 1. Cho $Z \subseteq \mathbb{R}^n$ có thể tích không, và cho $\mathbf{g} \colon Z \to \mathbb{R}^n$ thỏa mãn $\lVert \mathbf{g}(\mathbf{x}) - \mathbf{g}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với mọi $\mathbf{x}, \mathbf{y}$ thuộc $Z$. Khi đó $\mathbf{g}(Z)$ có thể tích không.
 2. Cho $U \subseteq \mathbb{R}^n$ là tập mở, cho $\mathbf{g} \colon U \to \mathbb{R}^n$ thuộc lớp $C^1$, và cho $Z$ là một tập có thể tích không mà bao đóng của nó là một tập con compact của $U$. Khi đó $\mathbf{g}(Z)$ có thể tích không.
 :::

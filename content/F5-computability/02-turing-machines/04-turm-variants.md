@@ -8,7 +8,7 @@ The definition of @sec:turm-machine made choices: one tape, infinite in both dir
 
 The machine of D12 (@def:npc-turing-machine) has a tape with the cells $0, 1, 2, \dots$, and a move left at cell $0$ keeps the head at cell $0$. Call a machine of @def:turm-machine with such a tape a *one-way machine*. Its runs are defined as in @def:turm-configuration, with $i - 1$ replaced by $\max(i - 1, 0)$ for a move left.
 
-::: theorem thm:turm-one-way (One-way and two-way tapes)
+::: theorem thm:turm-one-way (One-way and two-way tapes) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 1. For every one-way machine $M$ there is a machine $M'$ with a two-way tape such that, on every input, $M'$ halts exactly when $M$ halts. It then has the same tape on the cells $0, 1, 2, \dots$, a marker $\triangleright$ on the cell $-1$, and blanks on the cells $-2, -3, \dots$. If $M$ halts after $t$ steps, then $M'$ halts after at most $2t + 2$ steps.
 2. For every machine $M$ with a two-way tape there is a one-way machine $M'$ such that, on every input, $M'$ halts exactly when $M$ halts, and after the same number of steps. The tape of $M'$ holds the tape of $M$ folded at cell $0$.
 :::
@@ -23,7 +23,7 @@ The machine of D12 (@def:npc-turing-machine) has a tape with the cells $0, 1, 2,
 
 A machine may use any finite alphabet, and a large alphabet saves steps and states. But two symbols suffice. Fix $\ell \ge 1$ with $2^\ell \ge |\Gamma|$ and a code $c \colon \Gamma \to \{ \sqcup, 1 \}^\ell$ that is one-to-one and has $c(\sqcup) = \sqcup^\ell$. The code of a tape replaces each cell by the block of $\ell$ cells that holds the code of its symbol.
 
-::: proposition prop:turm-two-symbols (Two symbols suffice)
+::: proposition prop:turm-two-symbols (Two symbols suffice) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 For every Turing machine $M$ with the tape alphabet $\Gamma$ there is a machine $M_2$ with the tape alphabet $\{ \sqcup, 1 \}$ with the following property. On the code of every word $w$, $M_2$ halts exactly when $M$ halts on $w$, and then with the code of the last tape of $M$. If $M$ halts after $t$ steps, $M_2$ halts after at most $(3\ell + 2)t + \ell$ steps.
 :::
 
@@ -58,7 +58,7 @@ Three tapes as one tape. Above, a machine with three tapes, its heads on the cel
 6. set $q \leftarrow p$ and go to step 3
 :::
 
-::: theorem thm:turm-multitape (One tape simulates several)
+::: theorem thm:turm-multitape (One tape simulates several) {lean="none: the proof builds a simulation of one machine by another, and it is long"}
 For every multi-tape Turing machine $M$ with $k$ tapes there is a Turing machine $M'$ with one tape that computes the same partial function. If $M$ halts after $t$ steps on an input of length $n$, then $M'$ simulates the $t$ steps and halts in at most
 $$ (t + 1)(2n + 2t + 2k + 5) + 2n + 3 $$ {#eq:turm-square-bound}
 steps, with $n$ read as $1$ when the input is empty. It then needs $O(n + t)$ more steps to write the output. So $M'$ takes $O((n + t)^2)$ steps, which is $O(t^2)$ when $t \ge n$.

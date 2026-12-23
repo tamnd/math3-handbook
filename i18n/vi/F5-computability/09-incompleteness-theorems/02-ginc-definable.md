@@ -1,7 +1,7 @@
 ---
 title: Đếm được một cách hiệu quả nghĩa là Sigma-một
 source: content/F5-computability/09-incompleteness-theorems/02-ginc-definable.md
-source_hash: "338f7dfd"
+source_hash: "92d075e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hàm `Formula` của `examples/F5/arith` thực hiện thuật toán trên các 
 Các phần của $\mathrm{Graph}_P$ cho chương trình cộng, cùng số nguyên tử $B$ trong mỗi phần. $\mathrm{Init}$ có $5$, mỗi bước của $\mathrm{inc}$ có $10$ và mỗi bước của $\mathrm{dec}$ có $12$, còn $\mathrm{Fin}$ có $3$, tổng cộng $76$.
 :::
 
-::: proposition prop:ginc-graph (Đồ thị là $\Sigma_1$)
+::: proposition prop:ginc-graph (Đồ thị là $\Sigma_1$) {lean="none: chứng minh cần hàm beta bên trong ngôn ngữ của số học, và chứng minh này dài"}
 Với mỗi chương trình thanh ghi $P$ và mỗi $k$, công thức $\mathrm{Graph}_P$ của @alg:ginc-sigma-one là $\Sigma_1$. Nó đúng trong $\mathfrak{N}$ tại $n_1, \dots, n_k, m$ khi và chỉ khi $P$ dừng trên $(n_1, \dots, n_k)$ với đầu ra $m$. Ánh xạ $P \mapsto \mathrm{Graph}_P$ tính được.
 :::
 
@@ -71,7 +71,7 @@ Với chương trình cộng trên $(2, 1)$, lần chạy mất $11$ bước. Nh
 
 ## Các tập Sigma-một
 
-::: theorem thm:ginc-ce-sigma-one (Các tập c.e. là $\Sigma_1$)
+::: theorem thm:ginc-ce-sigma-one (Các tập c.e. là $\Sigma_1$) {lean="none: chứng minh cần kết quả rằng đồ thị của các hàm đệ quy bộ phận là Sigma một, mà thư viện này chưa phát biểu"}
 Một tập $A \subseteq \mathbb{N}^k$ là c.e. khi và chỉ khi nó là $\Sigma_1$. Nó quyết định được khi và chỉ khi $A$ và phần bù của nó đều là $\Sigma_1$.
 :::
 

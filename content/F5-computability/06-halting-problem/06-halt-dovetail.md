@@ -18,7 +18,7 @@ This is **dovetailing**: the runs on all inputs advance together, each by a step
 
 The algorithm never stops; the Go function `Dovetail` stops after a given number of stages. Each stage takes finitely many steps, so every stage is reached.
 
-::: proposition prop:halt-dovetail (Dovetailing lists the domain)
+::: proposition prop:halt-dovetail (Dovetailing lists the domain) {lean="none: the proof is long and is left to a later pass"}
 For every program $P$, @alg:halt-dovetail lists each element of the domain of the function that $P$ computes exactly once, and nothing else. If $P$ halts on $x$ after $t$ steps, then $x$ is listed at stage $x + t$.
 :::
 

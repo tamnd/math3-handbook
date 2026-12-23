@@ -35,7 +35,7 @@ với $(2, 386)$ bậc tự do, và giá trị p là 0.044. Bằng chứng cho c
 
 ## Thứ bậc của một mô hình
 
-::: proposition prop:linm-interaction (Tương tác với một biến dự báo phân loại) {lean="none: Mathlib has orthogonal projections, but not design matrices built from indicators and interactions, nor the least squares fit of a line to each level"}
+::: proposition prop:linm-interaction (Tương tác với một biến dự báo phân loại) {lean="none: Mathlib có phép chiếu trực giao, nhưng không có ma trận thiết kế dựng từ các biến chỉ thị và các tương tác, cũng không có phép khớp bình phương tối thiểu một đường thẳng cho mỗi mức"}
 Cho một biến dự báo phân loại có $G$ mức với các biến chỉ thị $d_1, \ldots, d_G$, và cho biến dự báo $x$ nhận ít nhất hai giá trị trong mỗi mức.
 
 1. Ma trận thiết kế $[\mathbf{1} \ d_2 \cdots d_G \ x \ x d_2 \cdots x d_G]$ có cùng không gian cột với $[d_1 \cdots d_G \ x d_1 \cdots x d_G]$. Mô hình khớp bình phương tối thiểu của nó là đường thẳng bình phương tối thiểu của mỗi mức, khớp chỉ với dữ liệu của mức đó.
