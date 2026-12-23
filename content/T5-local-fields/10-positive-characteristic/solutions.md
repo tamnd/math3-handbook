@@ -204,6 +204,9 @@ So with $u$ also $\frac1{3u}$ is a zero. This map sends the circle $\lvert u \rv
 
 ::: solution exr:lpos-lean
 ```lean
+import Mathlib.FieldTheory.ChevalleyWarning
+import Mathlib.RingTheory.MvPolynomial.Homogeneous
+
 open MvPolynomial
 
 theorem exists_nontrivial_zero {K σ : Type*} [Field K] [Fintype K]

@@ -36,13 +36,13 @@ def symbol(p, q):
 
 
 TABLE = [[symbol(p, q) for q, _ in PLACES] for p, _ in PLACES]
-assert TABLE == [[0, 1, -1, 1, -1, -1], [-1, 0, 1, -1, -1, 1], [1, -1, 0, -1, 1, -1],
+assert TABLE == [[0, -1, 1, 1, -1, -1], [1, 0, -1, -1, -1, 1], [-1, 1, 0, -1, 1, -1],
                  [1, -1, -1, 0, -1, -1], [-1, -1, 1, -1, 0, -1], [-1, 1, -1, -1, -1, 0]]
 for i, j in itertools.combinations(range(6), 2):
     assert TABLE[i][j] == TABLE[j][i] * (-1 if i < 3 and j < 3 else 1)
 
 ALT = ("A table with six rows and six columns for t, t+1, t+2, t^2+1, t^2+t+2 and t^2+2t+2. The diagonal has zeros. The "
-       "rows are 0 1 -1 1 -1 -1, then -1 0 1 -1 -1 1, then 1 -1 0 -1 1 -1, then 1 -1 -1 0 -1 -1, then -1 -1 1 -1 0 -1, "
+       "rows are 0 -1 1 1 -1 -1, then 1 0 -1 -1 -1 1, then -1 1 0 -1 1 -1, then 1 -1 -1 0 -1 -1, then -1 -1 1 -1 0 -1, "
        "then -1 1 -1 -1 -1 0. Cells with the value 1 are filled.")
 
 
