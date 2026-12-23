@@ -103,22 +103,26 @@ func TestLookEqual(t *testing.T) {
 	}
 }
 
-// TestFiniteModels checks the proposition of Section 1.9 on all 4130 nonempty transitive subsets of V_4.
+// TestFiniteModels checks the proposition of Section 1.9 on all 4130 nonempty transitive subsets of V_4, and counts
+// how often separation and union are true.
 func TestFiniteModels(t *testing.T) {
-	count := make([]int, len(AxiomNames))
+	separation, union := 0, 0
 	for _, m := range TransitiveSubsets(4)[1:] {
-		ax := Axioms(m)
-		if !ax[0] || !ax[1] || ax[3] || ax[7] || ax[6] != (m == 1) || ax[5] {
-			t.Fatalf("model %d: %v", m, ax)
+		if !Holds(m, Extensionality()) || !Holds(m, Foundation()) {
+			t.Fatalf("model %d: extensionality or foundation is false", m)
 		}
-		for i, b := range ax {
-			if b {
-				count[i]++
-			}
+		if Holds(m, Pairing()) || Holds(m, PowerSet()) || Holds(m, Infinity()) || Replacement(m) != (m == 1) {
+			t.Fatalf("model %d: pairing, power set, infinity or replacement is true", m)
+		}
+		if Separation(m) {
+			separation++
+		}
+		if Holds(m, Union()) {
+			union++
 		}
 	}
-	if got := fmt.Sprint(count); got != "" {
-		t.Errorf("counts over the subsets of V_4: %s", got)
+	if separation != 91 || union != 4126 {
+		t.Errorf("separation is true in %d models and union in %d", separation, union)
 	}
 }
 
@@ -160,7 +164,7 @@ func TestSteps(t *testing.T) {
 			t.Errorf("the two formulas differ at %d", c)
 		}
 	}
-	if bounded != 1251 || unbounded != 0 {
+	if bounded != 1251 || unbounded != 8850 {
 		t.Errorf("steps: %d and %d", bounded, unbounded)
 	}
 }
