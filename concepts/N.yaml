@@ -11486,7 +11486,7 @@
     vi: ánh xạ bảo toàn độ đo
   forms:
     en: [measure-preserving maps, measure-preserving transformation]
-    vi: [phép biến đổi bảo toàn độ đo]
+    vi: [phép biến đổi bảo toàn độ đo, các ánh xạ bảo toàn độ đo]
   home: N16/01-measure-preserving/02-mps-systems
   prerequisites: [image-measure]
   mathlib: MeasureTheory.MeasurePreserving
@@ -11513,10 +11513,10 @@
 - id: toral-endomorphism
   term:
     en: toral endomorphism
-    vi: tự đồng cấu của hình xuyến
+    vi: tự đồng cấu của xuyến
   forms:
     en: [toral endomorphisms]
-    vi: [các tự đồng cấu của hình xuyến]
+    vi: [các tự đồng cấu của xuyến]
   home: N16/01-measure-preserving/03-mps-torus
   prerequisites: [measure-preserving-map]
   mathlib: none
@@ -11546,7 +11546,7 @@
     vi: toán tử chuyển
   forms:
     en: [transfer operators, Perron-Frobenius operator, Ruelle operator]
-    vi: [toán tử Perron-Frobenius]
+    vi: [các toán tử chuyển, toán tử Perron-Frobenius, toán tử Ruelle]
   home: N16/01-measure-preserving/05-mps-density
   prerequisites: [measure-preserving-map]
   mathlib: none
@@ -11613,27 +11613,27 @@
 - id: return-time-to-set
   term:
     en: return time to a set
-    vi: thời gian quay lại một tập hợp
+    vi: thời gian quay lại một tập
   forms:
     en: [return times to a set]
-    vi: [các thời gian quay lại một tập hợp]
+    vi: [các thời gian quay lại một tập]
   home: N16/02-recurrence/03-prc-return
   prerequisites: [sigma-algebra]
   mathlib: none
 - id: induced-transformation
   term:
     en: induced transformation
-    vi: biến đổi cảm sinh
+    vi: phép biến đổi cảm sinh
   forms:
     en: [induced transformations]
-    vi: [các biến đổi cảm sinh]
+    vi: [các phép biến đổi cảm sinh]
   home: N16/02-recurrence/03-prc-return
   prerequisites: [return-time-to-set]
   mathlib: none
 - id: kac-return-theorem
   term:
     en: Kac's return time theorem
-    vi: định lý thời gian quay lại của Kac
+    vi: định lý Kac về thời gian quay lại
   home: N16/02-recurrence/03-prc-return
   prerequisites: [return-time-to-set]
   mathlib: none
@@ -11650,10 +11650,10 @@
 - id: syndetic-set
   term:
     en: syndetic set
-    vi: tập hợp syndetic
+    vi: tập syndetic
   forms:
     en: [syndetic sets]
-    vi: [các tập hợp syndetic]
+    vi: [các tập syndetic]
   home: N16/02-recurrence/05-prc-return-bounds
   prerequisites: []
   mathlib: none
@@ -11670,20 +11670,20 @@
 - id: wandering-set
   term:
     en: wandering set
-    vi: tập hợp lang thang
+    vi: tập lang thang
   forms:
     en: [wandering sets]
-    vi: [các tập hợp lang thang]
+    vi: [các tập lang thang]
   home: N16/02-recurrence/07-prc-infinite
   prerequisites: [sigma-algebra]
   mathlib: none
 - id: conservative-map
   term:
     en: conservative map
-    vi: ánh xạ bảo toàn
+    vi: ánh xạ không tiêu tán
   forms:
     en: [conservative maps]
-    vi: [các ánh xạ bảo toàn]
+    vi: [các ánh xạ không tiêu tán]
   home: N16/02-recurrence/07-prc-infinite
   prerequisites: [wandering-set]
   mathlib: MeasureTheory.Conservative
