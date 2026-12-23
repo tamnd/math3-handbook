@@ -2,4 +2,4 @@ title: "Quasi-isometries and the Švarc-Milnor lemma"
 budget: 26
 concepts: [quasi-isometric-embedding, quasi-isometry, quasi-inverse, proper-metric-space, geometric-action, svarc-milnor-lemma, quasi-isometry-invariant, quasi-geodesic, asymptotic-cone]
 figures: [g17-qiso-opening, g17-qiso-trees, g17-qiso-lemma, g17-qiso-octagon, g17-qiso-tiling, g17-qiso-spiral, g17-qiso-cone, g17-qiso-table]
-sources: [svarc1955, milnor1968, dehn1912, poincare1882, gromov1981b, gromov1987, vandendrieswilkie1984, dyubina2000, stallings1968, dunwoody1985, tukia1988, gabai1992, cassonjungreis1994, farbmosher1998, farbmosher1999, schwartz1995, bridsonhaefliger1999, loh2017, drutukapovich2018, delaharpe2000, mathlib2026]
+sources: [svarc1955, milnor1968, dehn1911, poincare1882, gromov1981b, gromov1987, vandendrieswilkie1984, dyubina2000, stallings1968, dunwoody1985, tukia1988, gabai1992, cassonjungreis1994, farbmosher1998, farbmosher1999, schwartz1995, bridsonhaefliger1999, loh2017, drutukapovich2018, delaharpe2000, mathlib2026]

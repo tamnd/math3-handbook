@@ -1,0 +1,12 @@
+key: gowers1997
+type: article
+authors: [W. Timothy Gowers]
+title: Lower bounds of tower type for Szemerédi's uniformity lemma
+journal: Geometric and Functional Analysis
+volume: 7
+number: 2
+year: 1997
+pages: 322-337
+doi: 10.1007/pl00001621
+open: false
+note: Constructs graphs for which each regular partition has a number of parts that is at least a tower of twos whose height grows like a power of 1/ε.

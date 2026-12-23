@@ -1,0 +1,12 @@
+key: foxlovasz2017
+type: article
+authors: [Jacob Fox, László Miklós Lovász]
+title: A tight lower bound for Szemerédi's regularity lemma
+journal: Combinatorica
+volume: 37
+number: 5
+year: 2017
+pages: 911-951
+doi: 10.1007/s00493-016-3274-4
+open: false
+note: Determines the order of the height of the tower of twos in a version of the regularity lemma.

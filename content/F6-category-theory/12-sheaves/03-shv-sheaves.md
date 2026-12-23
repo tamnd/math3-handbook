@@ -71,7 +71,7 @@ The presheaf $O$ of open subsets is isomorphic to $C(-, S)$, so it is a sheaf. T
 
 If $P_A(\varnothing)$ were $A$ with $|A| \ne 1$, the empty cover by itself would make $P_A$ fail to be a sheaf. Whether $P_A$ is a sheaf with a point at $\varnothing$ depends on the connected open sets.
 
-::: proposition prop:shv-constant-connected (When the constant presheaf is a sheaf)
+::: proposition prop:shv-constant-connected (When the constant presheaf is a sheaf) {lean="none: the gluing of compatible constant families over a connected open set by a clopen argument and the converse with two disjoint open sets, with the constant presheaf as a functor on open sets, take over 150 lines"}
 Let $|A| \ge 2$. The constant presheaf $P_A$ on $X$ is a sheaf exactly when each nonempty open set of $X$ is [[top-connected-space|connected]].
 :::
 
@@ -83,7 +83,7 @@ Suppose that each nonempty open set is connected, and let $(a_i)$ be a compatibl
 
 On a discrete space the sheaf condition reduces everything to the points.
 
-::: proposition prop:shv-discrete (Sheaves on a discrete space)
+::: proposition prop:shv-discrete (Sheaves on a discrete space) {lean="none: the equivalence between sheaves on a discrete space and families of sets, with the product formula from unique gluing, is long"}
 Let $X$ be a discrete space. Restriction to the one-point sets gives an equivalence from $\mathsf{Sh}(X)$ to the category $\mathsf{Set}^X$ of the families of sets $(A_x)_{x \in X}$, and a sheaf has $F(U) \cong \prod_{x \in U} F(\{x\})$.
 :::
 
@@ -93,7 +93,7 @@ Cover $U$ by its points. Distinct points have empty intersections, and $F(\varno
 
 On the Sierpiński space, the point $0$ lies only in the open set $S$, so each cover of $S$ contains $S$. Each cover of $\{1\}$ contains $\{1\}$. A cover that contains the whole set imposes no condition, so only the empty cover of $\varnothing$ counts.
 
-::: proposition prop:shv-sierpinski (Sheaves on the Sierpiński space)
+::: proposition prop:shv-sierpinski (Sheaves on the Sierpiński space) {lean="none: the sheaf condition on the Sierpiński space and the equivalence with the category of arrows between sets are long"}
 A presheaf $F$ on the Sierpiński space $S$ is a sheaf exactly when $F(\varnothing)$ is a point. So a sheaf on $S$ is a map of sets $F(S) \to F(\{1\})$, and $\mathsf{Sh}(S)$ is equivalent to the category of the maps of sets, with commutative squares as morphisms.
 :::
 
@@ -101,7 +101,7 @@ The program confirms this. It lists the $36$ presheaves on $S$ whose sets have $
 
 On a finite space, each point $x$ has the smallest open set $U_x$, and each open set $U$ is covered by the sets $U_x$ with $x \in U$. The sheaf condition for this cover already fixes $F(U)$.
 
-::: proposition prop:shv-finite (Sheaves on a finite space)
+::: proposition prop:shv-finite (Sheaves on a finite space) {lean="none: sheaves on a finite space are functors on the least open sets of the points, and both directions and the extension are long"}
 Let $X$ be a finite space and $F$ a sheaf on $X$. For each open set $U$, the map $s \mapsto (s|_{U_x})_{x \in U}$ is a bijection from $F(U)$ onto the set of the families $(s_x)_{x \in U}$ with $s_x \in F(U_x)$ and $s_x|_{U_y} = s_y$ for all $y \in U_x$. Each functor on the sets $U_x$ with their inclusions extends in this way to a sheaf.
 :::
 

@@ -1,14 +1,14 @@
 ---
 title: "Phân tích Cartan"
 source: content/G12-lie-groups/11-noncompact-groups/03-ncss-cartan.md
-source_hash: "c41b3395"
+source_hash: "d57c0631"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta cố định một phép đối hợp Cartan $\theta$ với các không gian $\mathfrak{k}$ và $\mathfrak{p}$ của nó. Cho $K$ là nhóm con Lie liên thông của $G$ có đại số Lie $\mathfrak{k}$ (@thm:lcor-subgroup).
 
-::: theorem thm:ncss-cartan (Phân tích Cartan của một nhóm)
+::: theorem thm:ncss-cartan (Phân tích Cartan của một nhóm) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie liên thông có đại số Lie $\mathfrak{g} \ne 0$ nửa đơn.
 
 1. $K$ đóng, nó chứa tâm $Z(G)$, và ánh xạ $K \times \mathfrak{p} \to G$, $(k, X) \mapsto k\exp X$, là một vi phôi.
@@ -45,7 +45,7 @@ Vậy $G$ vi phôi với $K \times \mathbb{R}^{\dim\mathfrak{p}}$, và toàn b�
 
 Một nhóm ma trận compact $C$ bảo toàn trung bình của một tích vô hướng. Điều này đưa $C$ vào nhóm trực giao bằng một phép liên hợp, nhưng ma trận của phép liên hợp này không nhất thiết nằm trong $G$. Ta cần một trung bình ở lại bên trong nhóm.
 
-::: theorem thm:ncss-maximal-compact (Các nhóm con compact)
+::: theorem thm:ncss-maximal-compact (Các nhóm con compact) {lean="none: chứng minh cần phân tích Cartan của một nhóm, mà thư viện này chưa phát biểu"}
 Cho $C$ là một nhóm con compact của $G$. Có một $g \in G$ với $g^{-1}Cg \subseteq K$. Nếu $Z(G)$ hữu hạn thì các nhóm con compact tối đại của $G$ đúng là các nhóm $gKg^{-1}$.
 :::
 

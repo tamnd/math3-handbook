@@ -12,7 +12,7 @@ For $f \in C_c(G)$ we integrate over the coset $gH$:
 $$ f^H(gH) = \int_H f(gh) \, d\mu_H(h) . $$ {#eq:lhaa-fiber}
 Another element $gh'$ of the coset gives the same value, because $\mu_H$ is left-invariant.
 
-::: lemma lem:lhaa-fiber (Integrals over cosets)
+::: lemma lem:lhaa-fiber (Integrals over cosets) {lean="none: the proof is long and is left to a later pass"}
 The map $f \mapsto f^H$ is a linear map from $C_c(G)$ onto $C_c(G/H)$. Each $F \ge 0$ in $C_c(G/H)$ is $f^H$ for some $f \ge 0$.
 :::
 
@@ -24,7 +24,7 @@ Let $F \in C_c(G/H)$ with the support $L$. The images under $\pi$ of the open se
 
 ## The theorem
 
-::: theorem thm:lhaa-quotient-measure (Invariant measures on quotients)
+::: theorem thm:lhaa-quotient-measure (Invariant measures on quotients) {lean="none: the proof is long and is left to a later pass"}
 Let $H$ be a closed subgroup of a Lie group $G$. A $G$-invariant Radon measure $\lambda \ne 0$ on $G/H$ exists if and only if
 $$ \Delta_G(h) = \Delta_H(h) \qquad \text{for all } h \in H . $$ {#eq:lhaa-quotient-condition}
 It is then unique up to a positive factor. With a suitable factor, for all $f \in C_c(G)$ and all Borel functions $f \ge 0$ on $G$,

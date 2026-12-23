@@ -1,7 +1,7 @@
 ---
 title: "Tính một đại số Lie"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/08-gliea-computing.md
-source_hash: "47cc16cc"
+source_hash: "911f0a07"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A9 tính toán với một đại số Lie được cho bởi một cơ sở (@a
 
 Cho $S_1, \dots, S_r$ là các ma trận thực $n \times n$, và cho $G$ là nhóm gồm mọi $A \in GL(n, \mathbb{R})$ có $A^{\mathsf{T}} S_i A = S_i$ với mọi $i$. Không $S_i$ nào bắt buộc phải khả nghịch. $G$ là một nhóm con đóng, nên nó là một nhóm Lie ma trận (@thm:lgp-closed-subgroup).
 
-::: proposition prop:gliea-null-space (Đại số Lie là một không gian null)
+::: proposition prop:gliea-null-space (Đại số Lie là một không gian null) {lean="none: phát biểu dùng đại số Lie của một nhóm ma trận, mà thư viện này chưa định nghĩa"}
 Đại số Lie của $G$ là $\mathfrak{g} = \{ X \in M(n, \mathbb{R}) : X^{\mathsf{T}} S_i + S_i X = 0 \text{ với } i = 1, \dots, r \}$.
 :::
 

@@ -10,7 +10,7 @@ Let $\mu$ be invariant under conjugation, as for a random axis with a fixed angl
 $$ r_V = \frac{1}{d_V}\int_G \chi_V \, d\mu , \qquad |r_V| \le 1 . $$ {#eq:pewe-factor}
 The mean of a product of independent matrices is the product of the means. So the mean of $g_n \cdots g_1$ on $V$ is $r_V^n$.
 
-::: theorem thm:pewe-random-walk (Distance from Haar measure)
+::: theorem thm:pewe-random-walk (Distance from Haar measure) {lean="none: the proof needs the Plancherel formula for compact groups, which this library has not stated yet"}
 Let $\mu$ be a probability measure on a compact group $G$ that is invariant under conjugation, and let $n \ge 1$.
 
 1. If $\displaystyle B_n = \sum_{V \ne 1} d_V^2\,|r_V|^{2n} < \infty$, where the sum runs over the nontrivial $V \in \widehat G$, then $\mu_n$ has the density

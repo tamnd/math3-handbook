@@ -2,14 +2,14 @@
 title: Matrices of rotations
 ---
 
-::: definition def:sutw-wigner (Wigner matrix)
+::: definition def:sutw-wigner (Wigner matrix) {lean="none: the definition uses the representations V_m of SU(2), which this library has not defined yet"}
 The **Wigner matrix** $D^m(g)$ is the matrix of $g \in SU(2)$ on $V_m$ in the basis $p_0, \dots, p_m$ of @eq:sutw-basis, with rows and columns numbered from $0$:
 $$ gp_k = \sum_{j=0}^m D^m_{jk}(g) \, p_j . $$ {#eq:sutw-wigner}
 :::
 
 So $D^m(gh) = D^m(g)D^m(h)$, and $D^m(g)$ is unitary (@prop:sutw-scalar-product). By @ex:sutw-small $D^1(g) = g$. By @eq:sutw-torus-action $D^m(d(t))$ is diagonal with the entries $e^{i(m-2j)t}$. The product $d(\alpha/2)\,r(\beta)\,d(\gamma/2)$ has $a = e^{i(\alpha+\gamma)/2}\cos\frac\beta2$ and $b = -e^{i(\alpha-\gamma)/2}\sin\frac\beta2$. So each $g$ has this form with $0 \le \beta \le \pi$ and real $\alpha$ and $\gamma$. These are Euler angles of $\rho(g)$ (compare @ex:lhaa-euler). Hence $D^m_{jk}(g) = e^{i(m-2j)\alpha/2}\,D^m_{jk}(r(\beta))\,e^{i(m-2k)\gamma/2}$, and only the turns $r(\beta)$ about the $y$-axis need work.
 
-::: theorem thm:sutw-wigner-formula (The entries)
+::: theorem thm:sutw-wigner-formula (The entries) {lean="none: the statement uses Wigner matrices, which this library has not defined yet"}
 For $g$ as in @eq:sutw-element
 $$ D^m_{jk}(g) = \sqrt{(m-j)!\,j!\,(m-k)!\,k!} \; \sum_s \frac{a^{m-k-s}\,(-\bar b)^s\,\bar a^{\,j-s}\,b^{k-j+s}}{(m-k-s)!\;s!\;(j-s)!\;(k-j+s)!} , $$ {#eq:sutw-wigner-formula}
 where $s$ runs over the integers for which no factorial has a negative argument. For $r(\beta)$ put $a = \cos\frac\beta2$ and $b = -\sin\frac\beta2$.
@@ -28,7 +28,7 @@ $$ D^4\big( r(\tfrac\pi2) \big) = \begin{pmatrix} \frac14 & -\frac12 & \frac{\sq
 
 The Legendre polynomial of degree $l$ is $P_l(x) = \frac{1}{2^l\,l!}\,\frac{d^l}{dx^l}(x^2 - 1)^l$. So $P_0 = 1$, $P_1 = x$ and $P_2 = \frac12(3x^2 - 1)$.
 
-::: proposition prop:sutw-middle (Middle entries)
+::: proposition prop:sutw-middle (Middle entries) {lean="none: the statement uses Wigner matrices, which this library has not defined yet"}
 1. $D^{2l}_{ll}(r(\beta)) = P_l(\cos\beta)$.
 2. The function $P_l(z)$ on $S^2$ is in $\mathcal{H}_l$, and up to a factor it is the only element of $\mathcal{H}_l$ that all turns about the $z$-axis keep.
 :::

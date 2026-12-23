@@ -6,7 +6,7 @@ Two questions remain. Is a compact connected group determined by its root datum?
 
 ## Uniqueness
 
-::: theorem thm:ccls-uniqueness (The root datum determines the group)
+::: theorem thm:ccls-uniqueness (The root datum determines the group) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ and $G_1$ be compact connected Lie groups with maximal tori $T$ and $T_1$, and let $f \colon X_*(T) \to X_*(T_1)$ be an isomorphism of their root data.
 
 1. There is an isomorphism $\phi \colon G \to G_1$ with $\phi(T) = T_1$ whose derivative on $i\mathfrak{t}$ is $f$.
@@ -27,7 +27,7 @@ and the same holds for $q_1$. As $f$ takes $X_*(T)$ onto $X_*(T_1)$, we get $\Ps
 *Part 2.* The automorphism $\chi = \phi^{-1} \circ \phi'$ of $G$ is the identity on $T$. So $d\chi$ maps each root space to itself, and $d\chi(E_i) = c_iE_i$ with a $c_i \in \mathbb{C}$. As $d\chi$ commutes with $\sigma$, we have $d\chi(F_i) = \bar c_iF_i$. The bracket $\alpha_i^\vee$ stays fixed, so $|c_i| = 1$. The $\alpha_i$ are linearly independent on $i\mathfrak{t}$, so there is an $H \in i\mathfrak{t}$ with $e^{i\alpha_i(H)} = c_i$ for all $i$. For $t = \exp(iH)$ the maps $\operatorname{Ad}(t)$ and $d\chi$ agree on $\mathfrak{t}$, on the $E_i$ and on the $F_i$. These generate $\mathfrak{g}_{\mathbb{C}}$, so $\chi(x) = txt^{-1}$.
 :::
 
-::: corollary cor:ccls-isomorphic (Isomorphic groups)
+::: corollary cor:ccls-isomorphic (Isomorphic groups) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
 Two compact connected Lie groups are isomorphic exactly if their root data are isomorphic.
 :::
 
@@ -37,7 +37,7 @@ If $\phi \colon G \to G_1$ is an isomorphism, then $\phi(T)$ is a maximal torus 
 
 The theorem also describes the automorphisms of $G$. Let $\operatorname{Inn}(G)$ be the group of the inner automorphisms $x \mapsto gxg^{-1}$, and let $\operatorname{Aut}(R)$ be the group of the automorphisms of the root datum $R$ of $G$. It contains $W$.
 
-::: corollary cor:ccls-automorphisms (Outer automorphisms)
+::: corollary cor:ccls-automorphisms (Outer automorphisms) {lean="none: the proof needs the uniqueness theorem for root data, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group with the root datum $R$ and a base $B$ of the roots. Then
 $$ \operatorname{Aut}(G)/\operatorname{Inn}(G) \cong \operatorname{Aut}(R)/W \cong \{ f \in \operatorname{Aut}(R) : f_*(B) = B \} . $$ {#eq:ccls-outer}
 :::
@@ -50,7 +50,7 @@ For $f \in \operatorname{Aut}(R)$ let $\phi_f$ be an automorphism of $G$ with th
 
 The first step takes a semisimple complex Lie algebra to a compact group.
 
-::: corollary cor:ccls-compact-group (A compact group for each algebra)
+::: corollary cor:ccls-compact-group (A compact group for each algebra) {lean="none: the proof needs the compact real form of a complex Lie algebra, which this library has not stated yet"}
 Let $L$ be a semisimple complex Lie algebra, with $H$, $\mathfrak{u}$ and $\mathfrak{t}$ as in @thm:ccls-compact-form. There is a compact simply connected Lie group $G$ with the Lie algebra $\mathfrak{u}$, so $\mathfrak{g}_{\mathbb{C}} \cong L$. The roots of $G$ with respect to the torus with the Lie algebra $\mathfrak{t}$ are the roots of $L$ with respect to $H$.
 :::
 
@@ -58,7 +58,7 @@ Let $L$ be a semisimple complex Lie algebra, with $H$, $\mathfrak{u}$ and $\math
 By @thm:lhaa-compact-algebra there is a compact Lie group with the Lie algebra $\mathfrak{u}$, which has the center $0$. Its identity component has a compact universal covering group $G$ (@thm:ccls-weyl-finite). The roots agree by @prop:mtor-roots-a9.
 :::
 
-::: theorem thm:ccls-existence (Each root datum belongs to a group)
+::: theorem thm:ccls-existence (Each root datum belongs to a group) {lean="none: the proof is long and is left to a later pass"}
 For each root datum $(X, \Phi, X^\vee, \Phi^\vee)$ there is a compact connected Lie group whose root datum is isomorphic to it. (If $\Phi$ has a part of the type $E_6$, $E_7$, $E_8$ or $F_4$, the proof uses the theorem of Serre that A9 states without proof.)
 :::
 
@@ -74,7 +74,7 @@ If $\Phi = \emptyset$, then $\Phi^\vee = \emptyset$, and the torus $iV/2\pi iX^\
 *The group.* Let $G = \widehat G/\Gamma$. It is a connected Lie group with the Lie algebra $iV_0 \oplus \mathfrak{s}$. The image $T$ of $iV$ is isomorphic to $iV/2\pi iX^\vee$, so it is a torus. $G$ is the product of $T$ and the image of $\widetilde S$, which are both compact. So $G$ is compact, and $T$ is a maximal torus. For $H \in V$ we have $\exp(2\pi iH) = e$ in $G$ exactly if $\widehat{\exp}(2\pi iH) \in \Gamma$. This means that $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$. So $X_*(T) = X^\vee$, and $X^*(T) = X$. The roots of $G$ are those of $\widetilde S$, extended by $0$ on $V_0$. These are the elements of $\Phi$, and the coroots are those of $\Phi^\vee$.
 :::
 
-::: theorem thm:ccls-classification (Classification of compact connected Lie groups)
+::: theorem thm:ccls-classification (Classification of compact connected Lie groups) {lean="none: the proof needs the uniqueness and existence theorems for root data, which this library has not stated yet"}
 The root datum gives a bijection from the isomorphism classes of compact connected Lie groups to the isomorphism classes of root data. Let $G$ have the root datum $(X, \Phi, X^\vee, \Phi^\vee)$. Then:
 
 1. $\dim G$ is the rank of $X$ plus $|\Phi|$.
@@ -92,7 +92,7 @@ One step rests on a theorem that this handbook does not prove. For the types $E_
 
 As an example we find all compact connected groups with $\mathfrak{s} \cong \mathfrak{su}(2)$. So $\Phi = \{\pm\alpha\}$.
 
-::: proposition prop:ccls-one-root (One pair of roots)
+::: proposition prop:ccls-one-root (One pair of roots) {lean="none: the proof needs the classification by root data, which this library has not stated yet"}
 Let $k \ge 1$. A compact connected group with the Lie algebra $\mathfrak{su}(2) \oplus \mathbb{R}^k$ is isomorphic to exactly one of
 $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k - 1} . $$
 :::

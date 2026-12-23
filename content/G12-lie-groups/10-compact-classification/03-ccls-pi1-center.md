@@ -12,7 +12,7 @@ Why the loop of a coroot shrinks. Left: the path from $0$ to $\alpha^\vee$ in $i
 
 ## The coroot lattice of a simply connected group
 
-::: lemma lem:ccls-simply-connected-lattice (Cocharacters of a simply connected group)
+::: lemma lem:ccls-simply-connected-lattice (Cocharacters of a simply connected group) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 Let $\widetilde S$ be a compact simply connected Lie group with a maximal torus $T$, and let $\{\alpha_1, \dots, \alpha_\ell\}$ be a base of $\Phi$. Then $X_*(T) = \mathbb{Z}\Phi^\vee$, and $\alpha_1^\vee, \dots, \alpha_\ell^\vee$ is a basis of this lattice.
 :::
 
@@ -22,7 +22,7 @@ Let $\mathfrak{s}$ be the Lie algebra of $\widetilde S$. The group is semisimple
 
 ## The fundamental group
 
-::: theorem thm:ccls-fundamental-group (The fundamental group from coroots)
+::: theorem thm:ccls-fundamental-group (The fundamental group from coroots) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 Let $T$ be a maximal torus of a compact connected Lie group $G$. The map $H \mapsto [\ell_H]$ is a homomorphism from $X_*(T)$ onto $\pi_1(G, e)$, and its kernel is $\mathbb{Z}\Phi^\vee$. So
 $$ \pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee . $$ {#eq:ccls-pi1}
 :::
@@ -37,7 +37,7 @@ Let $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$, and let $p \colon \wideti
 *Onto.* An element of $\ker q$ is central in $\widehat G$. The center of $\widehat G$ is $\mathfrak{z} \times Z(\widetilde S)$, and $Z(\widetilde S) \subseteq T_S$ by @cor:mtor-center. So each element of $\ker q$ is $\widehat{\exp}(2\pi iH)$ with an $H \in i\mathfrak{t}$. As $q$ takes it to $e$, we have $\exp(2\pi iH) = e$ in $G$, so $H \in X_*(T)$.
 :::
 
-::: corollary cor:ccls-simply-connected (Simply connected groups)
+::: corollary cor:ccls-simply-connected (Simply connected groups) {lean="none: the statement uses the coroots of a compact Lie group, which this library has not defined yet"}
 A compact connected Lie group $G$ is simply connected exactly if $X_*(T) = \mathbb{Z}\Phi^\vee$, and also exactly if $G$ is semisimple and $X^*(T) = P$.
 :::
 
@@ -61,7 +61,7 @@ These are the groups of @thm:gsub-pi1-classical, which came from spheres and exa
 
 Let $P^\vee = \{H \in i\mathfrak{t} : \alpha(H) \in \mathbb{Z} \text{ for all } \alpha \in \Phi\}$. If $G$ is semisimple, then this is the dual lattice of $\mathbb{Z}\Phi$.
 
-::: theorem thm:ccls-center (The center from roots)
+::: theorem thm:ccls-center (The center from roots) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $T$ be a maximal torus of a compact connected Lie group $G$.
 
 1. $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$, and $H \mapsto \exp(2\pi iH)$ gives an isomorphism $P^\vee/X_*(T) \cong Z(G)$.
@@ -79,7 +79,7 @@ Let $T$ be a maximal torus of a compact connected Lie group $G$.
 
 The largest lattice $L = P$ gives $\widetilde S$, and the smallest one $L = \mathbb{Z}\Phi$ gives $\widetilde S/Z(\widetilde S)$, which has a trivial center. Different lattices can give isomorphic groups, as @prop:ccls-four-groups shows.
 
-::: proposition prop:ccls-centers (Centers of the simply connected groups)
+::: proposition prop:ccls-centers (Centers of the simply connected groups) {lean="none: the proof is long and is left to a later pass"}
 Let $\Phi$ be irreducible. The group $P/\mathbb{Z}\Phi$ is cyclic of order $n + 1$ for the type $A_n$, and of order $2$ for $B_n$ and $C_n$. For $D_n$ it is $\mathbb{Z}/4$ if $n$ is odd, and $\mathbb{Z}/2 \times \mathbb{Z}/2$ if $n$ is even. It has the order $3$ for $E_6$ and $2$ for $E_7$, and it is trivial for $E_8$, $F_4$ and $G_2$.
 :::
 

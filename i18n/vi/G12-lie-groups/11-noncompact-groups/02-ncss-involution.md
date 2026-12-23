@@ -1,7 +1,7 @@
 ---
 title: "Các phép đối hợp Cartan"
 source: content/G12-lie-groups/11-noncompact-groups/02-ncss-involution.md
-source_hash: "2ec64b62"
+source_hash: "6d71e4c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ xác định dương. Các không gian riêng của nó là $\mathfrak{k} = \{X 
 
 Dạng $\kappa_\theta$ đối xứng vì các tự đẳng cấu bảo toàn $\kappa$ (@prop:kill-iso). Ánh xạ đồng nhất là một phép đối hợp Cartan đúng khi $\kappa$ xác định âm. Khi đó $\mathfrak{p} = 0$. Theo @thm:lhaa-compact-algebra, đây là trường hợp của một đại số Lie compact.
 
-::: lemma lem:ncss-brackets (Hai phần)
+::: lemma lem:ncss-brackets (Hai phần) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\theta$ là một phép đối hợp Cartan của $\mathfrak{g}$.
 
 1. $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$, với $[\mathfrak{k}, \mathfrak{k}] \subseteq \mathfrak{k}$, $[\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p}$ và $[\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{k}$.
@@ -37,7 +37,7 @@ Cho $\theta$ là một phép đối hợp Cartan của $\mathfrak{g}$.
 
 Với các ma trận có một công thức cho $\theta$.
 
-::: proposition prop:ncss-star (Các đại số ma trận)
+::: proposition prop:ncss-star (Các đại số ma trận) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathfrak{g} \ne 0$ là một đại số Lie thực gồm các ma trận phức $n \times n$, có tâm $0$ và chứa $X^*$ cùng với mỗi $X$. Khi đó $\mathfrak{g}$ nửa đơn, và $\theta X = -X^*$ là một phép đối hợp Cartan.
 :::
 
@@ -60,7 +60,7 @@ $$ \kappa(X, X) = 4\operatorname{tr}(X^2) = 8(x^2 + y^2 - z^2) . $$ {#eq:ncss-ka
 
 Phức hóa của $\mathfrak{g}$ có một [[compact-real-form]] (@thm:ccls-compact-form). Ta xoay dạng này cho đến khi nó khớp với $\mathfrak{g}$.
 
-::: theorem thm:ncss-exists (Phép đối hợp Cartan tồn tại)
+::: theorem thm:ncss-exists (Phép đối hợp Cartan tồn tại) {lean="none: chứng minh cần dạng thực compact của một đại số Lie phức, mà thư viện này chưa phát biểu"}
 Mỗi đại số Lie nửa đơn thực $\mathfrak{g} \ne 0$ có một phép đối hợp Cartan.
 :::
 
@@ -82,7 +82,7 @@ Mỗi đại số Lie nửa đơn thực $\mathfrak{g} \ne 0$ có một phép đ
 
 Cùng một thủ thuật, bây giờ ở trong $\mathfrak{g}$, so sánh hai phép đối hợp Cartan.
 
-::: theorem thm:ncss-conjugate (Các phép đối hợp Cartan liên hợp với nhau)
+::: theorem thm:ncss-conjugate (Các phép đối hợp Cartan liên hợp với nhau) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\theta$ và $\theta'$ là các phép đối hợp Cartan của $\mathfrak{g}$. Có một $X \in \mathfrak{g}$ với $\theta' = \varphi\theta\varphi^{-1}$ trong đó $\varphi = e^{\operatorname{ad} X}$.
 :::
 
@@ -96,7 +96,7 @@ Cho $\theta$ và $\theta'$ là các phép đối hợp Cartan của $\mathfrak{g
 
 Vậy các số $\dim\mathfrak{k}$ và $\dim\mathfrak{p}$ chỉ phụ thuộc vào $\mathfrak{g}$, và theo @lem:ncss-brackets chúng là ký số của $\kappa$.
 
-::: corollary cor:ncss-compact-forms (Các dạng thực compact liên hợp với nhau)
+::: corollary cor:ncss-compact-forms (Các dạng thực compact liên hợp với nhau) {lean="none: chứng minh cần tính liên hợp của các phép đối hợp Cartan, mà thư viện này chưa phát biểu"}
 Cho $\mathfrak{u}_1$ và $\mathfrak{u}_2$ là các dạng thực compact của một đại số Lie nửa đơn phức $\mathfrak{l} \ne 0$. Có một $x \in \mathfrak{l}$ với $e^{\operatorname{ad} x}\mathfrak{u}_1 = \mathfrak{u}_2$.
 :::
 

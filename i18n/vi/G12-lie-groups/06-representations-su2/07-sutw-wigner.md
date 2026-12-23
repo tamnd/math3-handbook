@@ -1,19 +1,19 @@
 ---
 title: "Ma trận của các phép quay"
 source: content/G12-lie-groups/06-representations-su2/07-sutw-wigner.md
-source_hash: "b6dc7560"
+source_hash: "7023337d"
 translator: agent
 reviewed_by: ""
 ---
 
-::: definition def:sutw-wigner (Ma trận Wigner)
+::: definition def:sutw-wigner (Ma trận Wigner) {lean="none: định nghĩa dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 **Ma trận Wigner** $D^m(g)$ là ma trận của $g \in SU(2)$ trên $V_m$ trong cơ sở $p_0, \dots, p_m$ của @eq:sutw-basis, với các hàng và các cột đánh số từ $0$:
 $$ gp_k = \sum_{j=0}^m D^m_{jk}(g) \, p_j . $$ {#eq:sutw-wigner}
 :::
 
 Vậy $D^m(gh) = D^m(g)D^m(h)$, và $D^m(g)$ là unita (@prop:sutw-scalar-product). Theo @ex:sutw-small $D^1(g) = g$. Theo @eq:sutw-torus-action, $D^m(d(t))$ là ma trận đường chéo với các phần tử $e^{i(m-2j)t}$. Tích $d(\alpha/2)\,r(\beta)\,d(\gamma/2)$ có $a = e^{i(\alpha+\gamma)/2}\cos\frac\beta2$ và $b = -e^{i(\alpha-\gamma)/2}\sin\frac\beta2$. Vậy mỗi $g$ có dạng này với $0 \le \beta \le \pi$ và $\alpha$, $\gamma$ thực. Đây là các góc Euler của $\rho(g)$ (so sánh với @ex:lhaa-euler). Do đó $D^m_{jk}(g) = e^{i(m-2j)\alpha/2}\,D^m_{jk}(r(\beta))\,e^{i(m-2k)\gamma/2}$, và chỉ các phép xoay $r(\beta)$ quanh trục $y$ cần tính toán.
 
-::: theorem thm:sutw-wigner-formula (Các phần tử)
+::: theorem thm:sutw-wigner-formula (Các phần tử) {lean="none: phát biểu dùng ma trận Wigner, mà thư viện này chưa định nghĩa"}
 Với $g$ như trong @eq:sutw-element
 $$ D^m_{jk}(g) = \sqrt{(m-j)!\,j!\,(m-k)!\,k!} \; \sum_s \frac{a^{m-k-s}\,(-\bar b)^s\,\bar a^{\,j-s}\,b^{k-j+s}}{(m-k-s)!\;s!\;(j-s)!\;(k-j+s)!} , $$ {#eq:sutw-wigner-formula}
 ở đó $s$ chạy qua các số nguyên mà không giai thừa nào có đối số âm. Với $r(\beta)$, đặt $a = \cos\frac\beta2$ và $b = -\sin\frac\beta2$.
@@ -32,7 +32,7 @@ $$ D^4\big( r(\tfrac\pi2) \big) = \begin{pmatrix} \frac14 & -\frac12 & \frac{\sq
 
 Đa thức Legendre bậc $l$ là $P_l(x) = \frac{1}{2^l\,l!}\,\frac{d^l}{dx^l}(x^2 - 1)^l$. Vậy $P_0 = 1$, $P_1 = x$ và $P_2 = \frac12(3x^2 - 1)$.
 
-::: proposition prop:sutw-middle (Các phần tử ở giữa)
+::: proposition prop:sutw-middle (Các phần tử ở giữa) {lean="none: phát biểu dùng ma trận Wigner, mà thư viện này chưa định nghĩa"}
 1. $D^{2l}_{ll}(r(\beta)) = P_l(\cos\beta)$.
 2. Hàm $P_l(z)$ trên $S^2$ nằm trong $\mathcal{H}_l$, và sai khác một hằng số nhân, nó là phần tử duy nhất của $\mathcal{H}_l$ mà mọi phép xoay quanh trục $z$ bảo toàn.
 :::

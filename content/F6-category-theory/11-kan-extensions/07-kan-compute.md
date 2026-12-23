@@ -67,7 +67,7 @@ The function `Nats` lists the natural transformations between two functors to fi
 
 For a subgroup $H$ of a group $G$ of permutations, the function `Induced` builds $G \times_H X$ of @eq:kan-induced. It numbers the pair $(g, x)$ as $g |X| + x$ and merges the classes with a union-find structure, as in @alg:lim-coeq.
 
-::: algorithm alg:kan-induced (Induced G-set)
+::: algorithm alg:kan-induced (Induced G-set) {lean="none: the output is the induced G-set of the theorem on induced G-sets, which has no Lean form yet"}
 1. make one class for each pair $(g, x)$ in $G \times X$
 2. for each $g \in G$, $h \in H$ and $x \in X$
 3. | merge the classes of $(g h, x)$ and $(g, h \cdot x)$

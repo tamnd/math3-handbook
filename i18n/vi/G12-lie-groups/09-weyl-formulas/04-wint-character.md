@@ -1,7 +1,7 @@
 ---
 title: "Công thức đặc trưng Weyl"
 source: content/G12-lie-groups/09-weyl-formulas/04-wint-character.md
-source_hash: "3827f020"
+source_hash: "00ef4865"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ chỉ chứa các trọng trong $X^*(T)$, vì $w\rho - \rho \in \mathbb{Z}\Phi$.
 $$ e^{-\rho}A_\rho = \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) , \qquad |A_\rho|^2 = J . $$ {#eq:wint-a-rho}
 Vậy $A_\rho$ khác $0$ tại các phần tử chính quy. Với $H \in \mathfrak{t}$ và $w \in W$, ta có $A_\nu(wH) = \det(w)A_\nu(H)$. Ta gọi một hàm có tính chất này là hàm phản đối xứng.
 
-::: lemma lem:wint-alternating (Các tổng đan dấu trực giao)
+::: lemma lem:wint-alternating (Các tổng đan dấu trực giao) {lean="none: phát biểu dùng các tổng đan dấu trên nhóm Weyl, mà thư viện này chưa định nghĩa"}
 Cho $\nu, \nu' \in \rho + X^*(T)$ có giá trị dương trên mọi $\alpha_i^\vee$.
 
 1. Trung bình của $A_\nu\overline{A_{\nu'}}$ trên $T$ là $|W|$ nếu $\nu = \nu'$, và $0$ trong trường hợp còn lại.
@@ -33,7 +33,7 @@ Cho $\nu, \nu' \in \rho + X^*(T)$ có giá trị dương trên mọi $\alpha_i^\
 
 ## Công thức
 
-::: theorem thm:wint-character-formula (Công thức đặc trưng Weyl)
+::: theorem thm:wint-character-formula (Công thức đặc trưng Weyl) {lean="none: chứng minh cần công thức tích phân Weyl, mà thư viện này chưa phát biểu"}
 Cho $V$ là một biểu diễn bất khả quy của một nhóm Lie compact liên thông $G$. Có đúng một trọng $\lambda$ của $V$ sao cho $\mu \le \lambda$ với mọi trọng $\mu$ của $V$. Nó là trội và có bội $1$. Trên các phần tử chính quy của $T$
 $$ \chi_V = \frac{A_{\lambda + \rho}}{A_\rho} = \frac{\sum_{w \in W} \det(w)\, e^{w(\lambda + \rho)}}{\sum_{w \in W} \det(w)\, e^{w\rho}} . $$ {#eq:wint-character-formula}
 :::

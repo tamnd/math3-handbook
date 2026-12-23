@@ -6,13 +6,13 @@ We simplify a matrix by operations that add a row to a higher row and a column t
 
 Let $M = Z_K(\mathfrak{a})$ and $B = MAN$. For $SL(n, \mathbb{R})$ the group $M$ consists of the diagonal matrices with entries $\pm1$, and $B$ is the group of all upper triangular matrices of determinant $1$.
 
-::: definition def:ncss-parabolic (Standard parabolic subgroups)
+::: definition def:ncss-parabolic (Standard parabolic subgroups) {lean="none: the definition uses a base of the restricted root system, which this library has not defined yet"}
 Let $I$ be a subset of the base $\{\alpha_1, \dots, \alpha_r\}$, and let $\Phi_I$ be the set of the restricted roots in the span of $I$. Let
 $$ \mathfrak{q}_I = \mathfrak{g}_0 \oplus \bigoplus_{\alpha \in \Phi^+ \cup \Phi_I} \mathfrak{g}_\alpha , \qquad P_I = \{ g \in G : \operatorname{Ad}(g)\mathfrak{q}_I = \mathfrak{q}_I \} . $$ {#eq:ncss-parabolic}
 The groups $P_I$ are the **standard real parabolic subgroups** of $G$, or in short the standard parabolic subgroups.
 :::
 
-::: proposition prop:ncss-parabolic (The smallest and the largest)
+::: proposition prop:ncss-parabolic (The smallest and the largest) {lean="none: the statement uses standard parabolic subgroups, which this library has not defined yet"}
 $P_I$ is a closed subgroup with the Lie algebra $\mathfrak{q}_I$. For the empty set it is $B = MAN$, and for the whole base it is $G$.
 :::
 
@@ -28,7 +28,7 @@ For $SL(n, \mathbb{R})$ the set $I$ says which of the neighbors $t_i, t_{i + 1}$
 
 Let $\mathbb{F}$ be $\mathbb{R}$ or $\mathbb{C}$, let $G = SL(n, \mathbb{F})$, and let $B$ be the group of all upper triangular matrices in $G$. For a permutation $w$ of $1, \dots, n$ choose a matrix $\dot w \in G$ with $\dot we_j = \pm e_{w(j)}$. The set $BwB = B\dot wB$ does not depend on the signs. An *inversion* of $w$ is a pair $i < j$ with $w(i) > w(j)$, and $\ell(w)$ is the number of the inversions. For a matrix $g$ let $r_{ij}(g)$ be the rank of its corner on the *lower left*, with the rows $i, \dots, n$ and the columns $1, \dots, j$. It is $0$ for $i = n + 1$ and for $j = 0$.
 
-::: theorem thm:ncss-bruhat (Bruhat decomposition of $SL(n)$)
+::: theorem thm:ncss-bruhat (Bruhat decomposition of $SL(n)$) {lean="none: the proof is long and is left to a later pass"}
 1. $SL(n, \mathbb{F})$ is the disjoint union of the sets $BwB$ over the $n!$ permutations $w$.
 2. A matrix $g$ lies in $BwB$ exactly for the $w$ with $w(j) = i$ if and only if
 $$ r_{ij}(g) - r_{i + 1, j}(g) - r_{i, j - 1}(g) + r_{i + 1, j - 1}(g) = 1 . $$ {#eq:ncss-corners}

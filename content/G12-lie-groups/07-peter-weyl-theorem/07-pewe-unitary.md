@@ -12,7 +12,7 @@ Continuity in the operator norm would be too much to ask. In the regular represe
 
 $H$ is the orthogonal sum of closed subspaces $H_1, H_2, \dots$ if these are pairwise orthogonal and the finite sums of their elements are dense in $H$. Then each $v \in H$ is a convergent sum $\sum_j v_j$, where $v_j$ is the orthogonal projection of $v$ onto $H_j$.
 
-::: lemma lem:pewe-subspace (Finite-dimensional subspaces)
+::: lemma lem:pewe-subspace (Finite-dimensional subspaces) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 Let $H \ne \{0\}$ be a unitary representation of a compact group $G$. Then $H$ has an invariant subspace of finite dimension other than $\{0\}$.
 :::
 
@@ -26,7 +26,7 @@ Fix $v$ with $\lVert v \rVert = 1$. There is a neighborhood of $e$ on which $\op
 Write $\varphi(g) = \langle p, gq \rangle$ with $p, q$ in a representation $U$. Then $L_a\varphi$ is $g \mapsto \langle ap, gq \rangle$. So the vectors $\pi(\psi)v$, where $\psi(g) = \langle p', gq \rangle$ with $p' \in U$, are an invariant subspace of $H$. Its dimension is at most $\dim U$, and it contains $\pi(\varphi)v \ne 0$.
 :::
 
-::: theorem thm:pewe-unitary (Unitary representations of compact groups)
+::: theorem thm:pewe-unitary (Unitary representations of compact groups) {lean="none: the proof needs the Peter-Weyl theorem, which this library has not stated yet"}
 Let $H$ be a unitary representation of a compact group $G$ on a separable Hilbert space.
 
 1. $H$ is the orthogonal sum of finitely or countably many irreducible invariant subspaces of finite dimension.
