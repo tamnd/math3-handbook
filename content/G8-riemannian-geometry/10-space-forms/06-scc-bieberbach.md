@@ -2,15 +2,15 @@
 title: Bieberbach's first theorem
 ---
 
-A **flat Riemannian manifold** is a Riemannian manifold with $K = 0$. If it is complete and connected, then it is $\mathbb{R}^n/\Gamma$ for a group $\Gamma$ of maps $g(x) = Ax + a$ with $A \in O(n)$. We call $A$ the **rotation part** of $g$ and $a = g(0)$ its **translation part**. The flat tori have groups of translations. Are there groups without any translation?
+A **flat Riemannian manifold** is a Riemannian manifold with $K = 0$. If it is complete and connected, then it is $\mathbb{R}^n/\Gamma$ for a group $\Gamma$ of maps $g(x) = Ax + a$ with $A \in O(n)$. We call $A$ the *rotation part* of $g$ and $a = g(0)$ its *translation part*. The flat tori have groups of translations. Are there groups without any translation?
 
-Call $\Gamma$ **discrete** if for each $r$ only finitely many $g \in \Gamma$ have $|g(0)| \le r$. This holds for the deck group of a space form, because its action is free and the points of an orbit do not accumulate. But a discrete group may have elements with fixed points. The quotient $\mathbb{R}^n/\Gamma$ is compact exactly if there is a number $d$ such that each point of $\mathbb{R}^n$ is at most $d$ away from the orbit of $0$. The following is **Bieberbach's first theorem**.
+Call $\Gamma$ *discrete* if for each $r$ only finitely many $g \in \Gamma$ have $|g(0)| \le r$. This holds for the deck group of a space form, because its action is free and the points of an orbit do not accumulate. But a discrete group may have elements with fixed points. The quotient $\mathbb{R}^n/\Gamma$ is compact exactly if there is a number $d$ such that each point of $\mathbb{R}^n$ is at most $d$ away from the orbit of $0$. The following is **Bieberbach's first theorem**.
 
 ::: theorem thm:scc-bieberbach (Bieberbach)
 Let $\Gamma$ be a discrete group of isometries of $\mathbb{R}^n$ with compact quotient. Then the translations in $\Gamma$ form a normal subgroup $L \cong \mathbb{Z}^n$ of finite index, and $L$ contains $n$ linearly independent translations.
 :::
 
-*Plan:* if two rotation parts are close to $1$, then the commutator is much closer. Commutators of commutators come so near to the identity that they are the identity, since the group is discrete. This shows that small rotation parts commute, and then that they are $1$.
+*Plan:* if two rotation parts are close to $1$, then the commutator is much closer. Commutators of commutators come so near to the identity that they are the identity, since the group is discrete. This shows that small rotation parts commute, and then that they are $1$ (@fig:scc-bieberbach).
 
 We use the norm $|X| = \max_{|v| = 1} |Xv|$ of a matrix. It does not change if we multiply by an orthogonal matrix. Write $[g, h] = ghg^{-1}h^{-1}$. For $g(x) = Ax + a$ and $h(x) = Bx + b$ the rotation part of $[g, h]$ is $C = [A, B]$. From $C - 1 = \big((A - 1)(B - 1) - (B - 1)(A - 1)\big)A^{-1}B^{-1}$ we get
 $$ |C - 1| \le 2\,|A - 1|\,|B - 1| . $$ {#eq:scc-commutator}
@@ -25,7 +25,7 @@ Let $A, B \in O(n)$, let $A$ commute with $[A, B]$, and let $|B - 1| < \sqrt{2}$
 $[A, B] = A \cdot BA^{-1}B^{-1}$, so $A$ commutes with $A' = BAB^{-1}$. Let $V_\lambda \subseteq \mathbb{C}^n$ be the eigenspaces of $A$. They are orthogonal to each other, and $BV_\lambda$ are the eigenspaces of $A'$. Since $A$ commutes with $A'$, it maps $BV_\lambda$ to itself, so $BV_\lambda$ is the direct sum of the spaces $BV_\lambda \cap V_\mu$. Suppose that $BV_\lambda \cap V_\mu \ne 0$ with $\mu \ne \lambda$. Then there is a unit vector $v \in V_\lambda$ with $Bv \in V_\mu$. So $v \perp Bv$ and $|Bv - v| = \sqrt{2}$, a contradiction. Hence $BV_\lambda = V_\lambda$ for each $\lambda$, and $B$ commutes with $A$.
 :::
 
-::: proof of=thm:scc-bieberbach
+::: proof (Proof of @thm:scc-bieberbach)
 *Step 1. If $g, h \in \Gamma$ have $|A - 1| < \frac14$ and $|B - 1| < \frac14$, then $AB = BA$.* Let $h_0 = h$ and $h_{i+1} = [g, h_i]$, with the parts $B_i$ and $b_i$. By @eq:scc-commutator $|B_{i+1} - 1| \le \frac12|B_i - 1|$, so $|B_i - 1| \le 2^{-i-2}$. By @eq:scc-commutator-shift
 $$ |b_{i+1}| \le \tfrac14|b_i| + |B_i - 1|\,|a| + |B_{i+1} - 1|\,(|a| + |b_i|) \le \tfrac12|b_i| + 2^{-i-1}|a| . $$
 So $b_i \to 0$. Since $\Gamma$ is discrete, the $h_i$ are finitely many different elements. They converge to the identity, so $h_i = 1$ for some $i$, and $B_i = 1$. If $B_{i+1} = 1$ with $i \ge 1$, then $A$ commutes with $B_i = [A, B_{i-1}]$. By @lem:scc-frobenius it commutes with $B_{i-1}$, so $B_i = 1$. We go down to $B_1 = [A, B] = 1$.

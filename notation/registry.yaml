@@ -12334,6 +12334,25 @@ symbols:
     meaning: the displacement x -> d(x, phi(x)) of an isometry phi
     concept: axial-isometry
     volume: G8
+  # G8 Riemannian Geometry, Chapter 10
+  - latex: 'M_k^n'
+    meaning: 'the model space of dimension n and constant curvature k'
+    concept: space-form
+    volume: G8
+  - latex: '\mathrm{cs}_k'
+    meaning: 'the derivative of \mathrm{sn}_k, that is, \cos \sqrt{k} r, 1 or \cosh \sqrt{-k} r'
+    volume: G8
+  - latex: 'T_q'
+    meaning: 'the generator (z_1, z_2) -> (\zeta z_1, \zeta^q z_2) of the group of the lens space L(p, q)'
+    concept: lens-space
+    volume: G8
+  - latex: '\mathcal{I}^*'
+    meaning: 'the group of 120 unit quaternions over the 60 rotations of the icosahedron'
+    concept: poincare-sphere
+    volume: G8
+  - latex: 'K_{a,b}'
+    meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
+    volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
     meaning: the ring k[x]/(x^2) of the double point, with the class \varepsilon of x

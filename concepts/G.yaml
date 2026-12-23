@@ -8779,6 +8779,87 @@
   home: G8/08-cartan-hadamard-theorem/08-chad-infinity
   prerequisites: [hadamard-manifold, geodesic-ray]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 10: Spaces of constant curvature.
+- id: space-form
+  term:
+    en: space form
+    vi: dạng không gian
+  forms:
+    en: [space forms]
+    vi: [các dạng không gian]
+  home: G8/10-space-forms/02-scc-killing-hopf
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: killing-hopf-theorem
+  term:
+    en: Killing-Hopf theorem
+    vi: định lý Killing-Hopf
+  forms:
+    en: [theorem of Killing and Hopf]
+    vi: [định lý của Killing và Hopf]
+  home: G8/10-space-forms/02-scc-killing-hopf
+  prerequisites: [space-form, universal-cover]
+  mathlib: none
+- id: spherical-space-form
+  term:
+    en: spherical space form
+    vi: dạng không gian cầu
+  forms:
+    en: [spherical space forms]
+    vi: [các dạng không gian cầu]
+  home: G8/10-space-forms/04-scc-spherical
+  prerequisites: [space-form, killing-hopf-theorem]
+  mathlib: none
+- id: poincare-sphere
+  term:
+    en: Poincaré sphere
+    vi: mặt cầu Poincaré
+  forms:
+    en: [sphere of Poincaré]
+    vi: [mặt cầu của Poincaré]
+  home: G8/10-space-forms/05-scc-lens
+  prerequisites: [spherical-space-form, icosahedral-group]
+  mathlib: none
+- id: flat-riemannian-manifold
+  term:
+    en: flat Riemannian manifold
+    vi: đa tạp Riemann phẳng
+  forms:
+    en: [flat Riemannian manifolds, flat manifold, flat manifolds]
+    vi: [các đa tạp Riemann phẳng, đa tạp phẳng]
+  home: G8/10-space-forms/06-scc-bieberbach
+  prerequisites: [sectional-curvature]
+  mathlib: none
+- id: bieberbach-theorem-first
+  term:
+    en: "Bieberbach's first theorem"
+    vi: định lý Bieberbach thứ nhất
+  forms:
+    en: [first theorem of Bieberbach]
+    vi: [định lý thứ nhất của Bieberbach]
+  home: G8/10-space-forms/06-scc-bieberbach
+  prerequisites: [flat-riemannian-manifold]
+  mathlib: none
+- id: hantzsche-wendt-manifold
+  term:
+    en: Hantzsche-Wendt manifold
+    vi: đa tạp Hantzsche-Wendt
+  forms:
+    en: [manifold of Hantzsche and Wendt]
+    vi: [đa tạp của Hantzsche và Wendt]
+  home: G8/10-space-forms/07-scc-flat
+  prerequisites: [flat-riemannian-manifold]
+  mathlib: none
+- id: seifert-weber-space
+  term:
+    en: Seifert-Weber space
+    vi: không gian Seifert-Weber
+  forms:
+    en: [space of Seifert and Weber]
+    vi: [không gian của Seifert và Weber]
+  home: G8/10-space-forms/08-scc-hyperbolic
+  prerequisites: [space-form]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis

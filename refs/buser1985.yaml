@@ -1,0 +1,11 @@
+key: buser1985
+type: article
+authors: [Peter Buser]
+title: "A geometric proof of Bieberbach's theorems on crystallographic groups"
+journal: "L'Enseignement Mathématique"
+volume: 31
+year: 1985
+pages: 137-145
+doi: 10.5169/seals-54561
+open: true
+note: New and simpler geometric proofs that a discrete group of isometries of n-space with compact quotient contains n independent translations, and that for each n there are only finitely many such groups up to isomorphism.

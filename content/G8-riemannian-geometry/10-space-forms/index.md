@@ -18,7 +18,7 @@ After this chapter you can:
 
 - write a complete manifold of constant curvature as a quotient, and decide when two quotients are isometric;
 - solve triangles in the three geometries with one formula;
-- show that a finite group cannot act freely by isometries on a sphere;
+- rule out finite groups that cannot act freely by isometries on a sphere;
 - decide which lens spaces are isometric;
 - prove that a compact flat manifold has a flat torus as a finite cover;
 - list the compact flat surfaces, and find the point of the upper half plane that belongs to a flat torus;
@@ -27,4 +27,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1 of this book: the models, quotients by groups and flat tori. Chapters 3 and 5: rigidity of isometries, fixed point sets, Jacobi fields and local isometries for constant curvature. Chapter 6: local isometries from complete manifolds are coverings. Chapter 7: the theorem of Synge, for comparison. From G4: the double cover $SU(2) \to SO(3)$. From G5: coverings, deck transformations, the classification of surfaces and the homology of closed manifolds.
+Chapter 1 of this book: the models, quotients by groups and flat tori. Chapters 3 and 5: rigidity of isometries, fixed point sets, Jacobi fields and local isometries for constant curvature. Chapter 6: local isometries from complete manifolds are coverings. Chapter 7: the theorem of Synge, for comparison. Chapter 8: axes of isometries. From G4: the double cover $SU(2) \to SO(3)$. From G5: coverings, deck transformations, the classification of surfaces and the homology of closed manifolds.

@@ -22,7 +22,7 @@ Let $N = M \cap U$ be a set of the list and $p \in N$. For $\mathbb{H}^n$ the su
 Now let $N$ be any complete connected totally geodesic submanifold of dimension $m$, let $p \in N$ and $T = T_pN$. Its geodesics are geodesics of $M$, so $\exp_p$ of $N$ is the restriction of $\exp_p$ to $T$. By @thm:hori-hopf-rinow $N = \exp_p(T)$. So $N$ is determined by $p$ and $T$. The set of the list with $U = \mathbb{R}p \oplus T$, or $U = p + T$ for $\mathbb{R}^n$, has the same $p$ and $T$. So it is $N$.
 :::
 
-Dimension $0$ gives the points. For $m = 1$ we get the great circles, the straight lines and the hyperbolic lines, as in @prop:rgeo-model-geodesics. For $m = n - 1$ we call the subspaces **hyperplanes**.
+Dimension $0$ gives the points. For $m = 1$ we get the great circles, the straight lines and the hyperbolic lines, as in @prop:rgeo-model-geodesics. For $m = n - 1$ we call the subspaces *hyperplanes*.
 
 ## Triangles
 
@@ -48,11 +48,11 @@ $$ \sin\alpha\sin\beta\,C - \cos\alpha\cos\beta = \frac{(1 - C^2)(C - AB)}{k^2 s
 
 The term with $a - b$ in the first law is exact for small triangles too, as in @eq:chad-half. The second law has no counterpart in the plane. For $k \ne 0$ the three angles determine the sides, so there are no similar triangles.
 
+By @thm:lgb-angle-sum the angles of a triangle have the sum $\pi + k \cdot \text{area}$ (@fig:scc-models).
+
 ::: figure fig:scc-models {fig=g8-scc-models width=1.0}
 Three equilateral triangles of area $1$, in $S^2$, $\mathbb{R}^2$ and $\mathbb{H}^2$. Each is drawn in the projection from its centre in which angles at the centre are true and distances from the centre are true. The angles are $79.1°$, $60°$ and $40.9°$. The angle sum minus $\pi$ is $1$, $0$ and $-1$: it is $k$ times the area.
 :::
-
-By @thm:lgb-angle-sum the angles of a triangle have the sum $\pi + k \cdot \text{area}$ (@fig:scc-models).
 
 ::: example ex:scc-regular (Regular polygons)
 Let a regular polygon with $N$ sides in $M_k^2$, $k \ne 0$, have the angle $\theta$, the circumradius $R$, the inradius $r$ and the side $s$. The centre, a vertex and the midpoint of a side form a triangle with the angles $\frac{\pi}{N}$, $\frac{\theta}{2}$ and $\frac{\pi}{2}$. Three times @eq:scc-angle-law:

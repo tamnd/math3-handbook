@@ -6,13 +6,13 @@ title: Lens spaces and the sphere of Poincaré
 
 Let $p \ge 1$ and let $q$ be prime to $p$. With $\zeta = e^{2\pi i/p}$ the matrix
 $$ T_q(z_1, z_2) = (\zeta z_1, \zeta^q z_2) $$ {#eq:scc-lens}
-of $O(4)$ generates a cyclic group of order $p$. This is the action @eq:covr-lens-action. No power $T_q^j \ne 1$ has the eigenvalue $1$, so the [[lens-space|lens space]] $L(p, q) = S^3/\langle T_q\rangle$ is a spherical space form with $\pi_1 \cong \mathbb{Z}/p$ (@prop:covr-lens) and the volume $2\pi^2/p$. $L(1, 1)$ is $S^3$, and $L(2, 1)$ is $\mathbb{R}P^3$.
+of $O(4)$ generates a cyclic group of order $p$. This is the action @eq:covr-lens-action. No power $T_q^j \ne 1$ has the eigenvalue $1$, so the [[lens-space|lens space]] $L(p, q) = S^3/\langle T_q\rangle$ is a spherical space form with $\pi_1 \cong \mathbb{Z}/p$ (@prop:covr-lens) and the volume $2\pi^2/p$. $L(1, 1)$ is $S^3$, and $L(2, 1)$ is $\mathbb{R}P^3$. @fig:scc-lens shows a cell of $L(5, 2)$.
 
 ::: figure fig:scc-lens {fig=g8-scc-lens width=0.9}
 A cell of $L(5, 2)$: the points of $S^3$ with $|\arg z_1| \le \frac{\pi}{5}$, in stereographic projection from $(-1, 0)$. Its two caps are half great spheres. They meet in the circle $z_1 = 0$ at the angle $\frac{2\pi}{5}$. The map $T_2$ takes the lower cap to the upper one after a turn by $\frac{2}{5}$ of the full turn, so equal numbers are glued.
 :::
 
-$T_q$ adds $\frac{2\pi}{p}$ to $\arg z_1$, so the $p$ images of the cell $|\arg z_1| \le \frac{\pi}{p}$ fill $S^3$ without a common inner point (@fig:scc-lens). The form of the cell gave the name.
+$T_q$ adds $\frac{2\pi}{p}$ to $\arg z_1$, so the $p$ images of the cell $|\arg z_1| \le \frac{\pi}{p}$ fill $S^3$ without a common inner point. The form of the cell gave the name.
 
 ::: proposition prop:scc-lens-isometry (Isometric lens spaces)
 Let $q$ and $q'$ be prime to $p$. Then $L(p, q)$ and $L(p, q')$ are isometric if and only if $q' \equiv \pm q$ or $qq' \equiv \pm 1$ modulo $p$.
@@ -42,7 +42,7 @@ The torus $|z_1| = |z_2| = \frac{1}{\sqrt{2}}$ in $S^3$ is a flat square with op
 
 By @ex:rmet-su2 the group $SU(2)$ of the unit quaternions is $S^3$, and multiplication from the left by an element is an isometry. It has no fixed point if the element is not $1$. So for each finite subgroup $G$ of $SU(2)$ the quotient $S^3/G$ is a spherical space form.
 
-Let $\mathcal{I} \subset SO(3)$ be the [[icosahedral-group|group of the 60 rotations of the icosahedron]], and let $\rho \colon SU(2) \to SO(3)$ be the double cover of @thm:lgp-su2-so3. The group $\mathcal{I}^* = \rho^{-1}(\mathcal{I})$ has $120$ elements. The **Poincaré sphere** is $S^3/\mathcal{I}^*$.
+Let $\mathcal{I} \subset SO(3)$ be the group of the $60$ rotations of the icosahedron, and let $\rho \colon SU(2) \to SO(3)$ be the double cover of @thm:lgp-su2-so3. The group $\mathcal{I}^* = \rho^{-1}(\mathcal{I})$ has $120$ elements. The **Poincaré sphere** is $S^3/\mathcal{I}^*$.
 
 ::: proposition prop:scc-poincare (The Poincaré sphere)
 1. $S^3/\mathcal{I}^*$ has the homology groups of $S^3$, but its fundamental group has order $120$. Its volume is $\frac{\pi^2}{60} = 0.164493$.

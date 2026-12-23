@@ -2,7 +2,7 @@
 title: The theorem of Killing and Hopf
 ---
 
-Fix $n \ge 2$ and $k \in \mathbb{R}$. The **model space** $M_k^n$ is the sphere of radius $1/\sqrt{k}$ in $\mathbb{R}^{n+1}$ for $k > 0$, the space $\mathbb{R}^n$ for $k = 0$, and $\mathbb{H}^n$ with its metric multiplied by $1/|k|$ for $k < 0$. It is complete and simply connected, and it has the constant curvature $k$. Let $D_k = \pi/\sqrt{k}$ for $k > 0$ and $D_k = \infty$ for $k \le 0$. For each $p$ the map $\exp_p$ is a diffeomorphism from the ball of radius $D_k$ in $T_pM_k^n$ onto $M_k^n$, or onto $M_k^n$ without the point $-p$ for $k > 0$.
+Fix $n \ge 2$ and $k \in \mathbb{R}$. The *model space* $M_k^n$ is the sphere of radius $1/\sqrt{k}$ in $\mathbb{R}^{n+1}$ for $k > 0$, the space $\mathbb{R}^n$ for $k = 0$, and $\mathbb{H}^n$ with its metric multiplied by $1/|k|$ for $k < 0$. It is complete and simply connected, and it has the constant curvature $k$. Let $D_k = \pi/\sqrt{k}$ for $k > 0$ and $D_k = \infty$ for $k \le 0$. For each $p$ the map $\exp_p$ is a diffeomorphism from the ball of radius $D_k$ in $T_pM_k^n$ onto $M_k^n$, or onto $M_k^n$ without the point $-p$ for $k > 0$.
 
 ::: definition def:scc-space-form (Space form)
 A **space form** is a complete connected Riemannian manifold of dimension $n \ge 2$ with constant sectional curvature.

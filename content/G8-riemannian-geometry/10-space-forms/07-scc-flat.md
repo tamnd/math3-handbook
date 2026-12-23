@@ -7,7 +7,7 @@ title: Flat manifolds of low dimension
 ::: proposition prop:scc-flat-surfaces (Compact flat surfaces)
 Each compact connected flat surface is isometric to a flat torus or to a Klein bottle
 $$ K_{a,b} = \mathbb{R}^2/\langle \alpha, \beta \rangle , \qquad \alpha(x, y) = \big(x + \tfrac{a}{2}, -y\big) , \quad \beta(x, y) = (x, y + b) , $$ {#eq:scc-klein}
-with $a, b > 0$. The surface determines the numbers $a$ and $b$.
+with $a, b > 0$ (@fig:scc-klein). The surface determines the numbers $a$ and $b$.
 :::
 
 ::: proof
@@ -25,7 +25,7 @@ Conversely the elements of $\langle\alpha, \beta\rangle$ are the translations by
 :::
 
 ::: example ex:scc-klein (The double cover of a Klein bottle)
-The lattice $L$ of $K_{a,b}$ is spanned by $(a, 0)$ and $(0, b)$, and $\Gamma/L$ has two elements (@fig:scc-klein). So the torus of the corollary is the rectangular torus with the sides $a$ and $b$. A torus with a lattice that has no two orthogonal basis vectors, for example the hexagonal torus, covers no flat Klein bottle with two sheets. The horizontal lines give closed geodesics of the length $a$, except two of them, which have the length $\frac{a}{2}$.
+The lattice $L$ of $K_{a,b}$ is spanned by $(a, 0)$ and $(0, b)$, and $\Gamma/L$ has two elements. So the torus of the corollary is the rectangular torus with the sides $a$ and $b$. A torus with a lattice that has no two orthogonal basis vectors, for example the hexagonal torus, covers no flat Klein bottle with two sheets. The horizontal lines give closed geodesics of the length $a$, except two of them, which have the length $\frac{a}{2}$.
 :::
 
 ## Dimension 3
@@ -38,10 +38,10 @@ $$ \begin{aligned} a(x, y, z) &= \big(x + \tfrac12, -y + \tfrac12, -z\big) , \\ 
 Then $\mathbb{R}^3/\Gamma$ is a compact orientable flat manifold with the first Betti number $b_1 = 0$.
 :::
 
-It is the **Hantzsche-Wendt manifold**.
+It is the **Hantzsche-Wendt manifold** (@fig:scc-hantzsche-wendt).
 
 ::: proof
-We compute $a^2(x, y, z) = (x + 1, y, z)$, and in the same way $b^2$ and $c^2$ are the translations $e_2$ and $e_3$ by the other unit vectors. So $\Gamma$ contains $L = \mathbb{Z}^3$. Further $ab(x, y, z) = (-x + \frac12, -y, z - \frac12)$, so $ab = e_3^{-1}c$. Hence each product of two of $a$, $b$, $c$ is the third one or $1$, up to an element of $L$. The rotation parts are diagonal with the entries $\pm 1$, so they keep $L$. So $\Gamma = L \cup La \cup Lb \cup Lc$. An element of $La$ adds to $x$ a number of $\frac12 + \mathbb{Z}$, so it has no fixed point. The same holds for $Lb$ with $y$ and for $Lc$ with $z$. So $\Gamma$ acts freely. It is discrete, and the quotient is the image of a cube, so it is compact. All rotation parts have the determinant $1$, so it is orientable.
+We compute $a^2(x, y, z) = (x + 1, y, z)$, and in the same way $b^2$ and $c^2$ are the translations $e_2$ and $e_3$ by the other unit vectors. So $\Gamma$ contains $L = \mathbb{Z}^3$. Further $ab(x, y, z) = (-x + \frac12, -y, z - \frac12)$, so $ab = e_3^{-1}c$. Hence each product of two of $a$, $b$, $c$ is the third one or $1$, up to an element of $L$. The rotation parts are diagonal with the entries $\pm 1$, so they keep $L$. So $\Gamma = L \cup La \cup Lb \cup Lc$. An element of $La$ changes $x$ by some $s \in \frac12 + \mathbb{Z}$, so it has no fixed point. The same holds for $Lb$ with $y$ and for $Lc$ with $z$. So $\Gamma$ acts freely. It is discrete, and the quotient is the image of a cube, so it is compact. All rotation parts have the determinant $1$, so it is orientable.
 
 By @thm:shom-hurewicz $H_1$ is $\Gamma$ made abelian. In $\Gamma$ we have $be_1b^{-1} = e_1^{-1}$, so $2[e_1] = 0$ in $H_1$. In the same way $2[e_2] = 2[e_3] = 0$, by conjugation with $a$. Since $a^2 = e_1$, we get $4[a] = 0$, and the same for $b$ and $c$. So the generators of $H_1$ have finite order, $H_1$ is finite and $b_1 = 0$.
 :::
@@ -62,7 +62,7 @@ By @prop:rmet-flat-tori the flat tori up to isometry are the lattices up to $O(n
 3. If the isometry may change the orientation, then $z$ and $-\bar{z}$ also give the same torus.
 :::
 
-So the classes are the points of the quotient by the [[modular-group|modular group]], and $D$ is a [[fundamental-domain|fundamental domain]] (@fig:scc-moduli).
+So the classes are the points of the quotient by the modular group $SL(2, \mathbb{Z})$, and $D$ is a fundamental domain of it (@fig:scc-moduli).
 
 ::: proof
 *1.* Another basis of the same orientation is $v_2' = pv_2 + qv_1$, $v_1' = rv_2 + sv_1$ with $ps - qr = 1$, and its quotient is $\frac{pz + q}{rz + s}$. An isometry that keeps the orientation comes from a rotation that takes one lattice to the other (@prop:rmet-flat-tori). A rotation multiplies $v_1$ and $v_2$ by the same number and does not change $z$. Conversely the lattice is $v_1(\mathbb{Z} + \mathbb{Z}z)$, and the area $1 = |v_1|^2\operatorname{Im} z$ determines $|v_1|$. So $z$ determines the lattice up to a rotation.
@@ -81,7 +81,7 @@ If $w = \pm 1$, then $\Lambda_z$ contains $z'$, and with the same imaginary part
 The reduced basis of @eq:rmet-reduced gives the point in the right half $0 \le \operatorname{Re} z \le \frac12$ of $D$. This half contains one point for each torus of area $1$ without orientation.
 
 ::: figure fig:scc-moduli {fig=g8-scc-moduli width=0.7}
-The domain $D$. The arrows show how the sides are glued: by $z \mapsto z + 1$, and on the arc by $z \mapsto -\frac{1}{z}$. The point $i$ is the square torus, and $e^{i\pi/3}$ is the hexagonal torus, with its partner $e^{2\pi i/3}$. The point $0.4 + 1.8i$ is the torus of Section 10.9. Tori far up in $D$ have a very short closed geodesic. The dashed lines are images of the sides.
+The domain $D$. The arrows show how the sides are glued: by $z \mapsto z + 1$, and on the arc by $z \mapsto -\frac{1}{z}$. The point $i$ is the square torus, and $e^{i\pi/3}$ is the hexagonal torus, with its partner $e^{2\pi i/3}$. The point $0.4 + 1.8i$ is the torus of Section 10.9. Tori far up in $D$ have a short closed geodesic. The dashed lines are images of the sides.
 :::
 
 ::: check chk:scc-flat
