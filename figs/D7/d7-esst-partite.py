@@ -25,7 +25,8 @@ ALT = ("Three graphs on the vertices 1 to 6, drawn on a hexagon. The first two a
 
 @figure("d7-esst-partite", size=(FULL, 1.9), panels=3, aspect="equal", alt=ALT)
 def partite(a, b, c):
-    for d, edges, cap in ((a, LINK_X, "the link of $x$"), (b, LINK_Y, "the link of $y$"), (c, COMMON, "the common part")):
+    for d, edges, cap in ((a, LINK_X, "the link of $x$"), (b, LINK_Y, "the link of $y$"),
+                          (c, COMMON, "the common part")):
         for u, v in edges:
             mark = d is c and (u, v) in CYCLE
             d.segment(P[u], P[v], color="accent" if mark else "ink", width=1.5 if mark else 0.9)

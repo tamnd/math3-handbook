@@ -39,8 +39,8 @@ TWO = [(0, 1), (0, 2), (1, 0)]
 NOT = [(1, 1), (1, 2), (0, 0)]
 assert kind(ONE) == 1 and kind(TWO) == 2 and kind(NOT) == 0
 
-ALT = ("Two panels with three round classes at the corners of a triangle, with three vertices each and arrows from each "
-       "class to the next one outside the triangle. Left, a shaded triangle has one vertex in each class. Right, a "
+ALT = ("Two panels with three round classes at the corners of a triangle, with three vertices each and arrows from "
+       "each class to the next one outside the triangle. Left, a shaded triangle has one vertex in each class. Right, a "
        "shaded triangle has two vertices in the top class and one in the class at the lower left, which is next.")
 
 
