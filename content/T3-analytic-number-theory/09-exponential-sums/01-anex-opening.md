@@ -4,7 +4,7 @@ title: How much do the terms cancel?
 
 An **exponential sum** is a sum of the form
 $$ S = \sum_{n \in I} a_n \, e(f(n)) $$ {#eq:anex-sum}
-over the integers of an interval $I$, with complex coefficients $a_n$ and a real function $f$, its *phase*. Often all $a_n$ are 1. Then each term is a number of absolute value 1, and $|S|$ is at most the number of terms. This is the *trivial bound*.
+over the integers of an interval $I$, with complex coefficients $a_n$ and a real function $f$, its *phase*. Often all $a_n$ are 1. Then each term has absolute value 1, and $|S|$ is at most the number of terms. This is the *trivial bound*.
 
 ## Three sizes
 

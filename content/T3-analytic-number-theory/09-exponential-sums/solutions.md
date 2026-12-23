@@ -16,7 +16,7 @@ title: Solutions
 
 ::: answer chk:anex-weyl
 1. The bracket is about $\frac{3}{985}$, so the bound is $985 \cdot \sqrt{\frac{3}{985}} = \sqrt{3 \cdot 985} = 54.4$.
-2. For very small $q$, up to a small power of $N$, and for $q$ near $N^k$ or larger.
+2. For small $q$, up to a small power of $N$, and for $q$ near $N^k$ or larger.
 :::
 
 ::: answer chk:anex-van-der-corput
@@ -41,7 +41,7 @@ title: Solutions
 
 ::: answer chk:anex-complete
 1. The inverses of 1, 2, 3, 4 are 1, 3, 2, 4. So the sum is $e(\frac25) + 1 + 1 + e(\frac85) = 2 + 2 \cos \frac{4\pi}{5} = 0.382$.
-2. The sum of $e(\frac{n^2 + hn}{q})$. Completing the square turns it into a quadratic Gauss sum times a number of absolute value 1. So its size is $\sqrt q$.
+2. The sum of $e(\frac{n^2 + hn}{q})$. Completing the square turns it into a quadratic Gauss sum times a factor of absolute value 1. So its size is $\sqrt q$.
 :::
 
 ::: answer chk:anex-computing

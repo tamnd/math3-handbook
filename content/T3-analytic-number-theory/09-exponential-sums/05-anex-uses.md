@@ -51,7 +51,7 @@ Write $L = \log t$, $v = \log\log t$ and $\theta(t) = \frac{v^2}{L}$.
 *Step 3: the region.* For $t \ge t_0 + 1$ there is no zero with $\sigma \ge 1 - \frac{1}{5600} \cdot \frac{\theta(2t + 1)}{\varphi(2t + 1)}$. Let $v_1 = \log\log(2t + 1) \ge v \ge 1$. Then $\varphi(2t + 1) \le (2 + C) v_1$ and $\log(2t + 1) \le 2L$, so $\frac{\theta(2t + 1)}{\varphi(2t + 1)} \ge \frac{v_1}{(2 + C) \log(2t + 1)} \ge \frac{v}{2 (2 + C) L}$. This proves @eq:anex-littlewood for $t \ge t_0 + 1$ with a constant $c$. For $3 \le t \le t_0 + 1$ there are only finitely many zeros $\beta + i\gamma$, and $\beta < 1$ by @thm:anzr-zeta. A smaller $c$ keeps them out of the region.
 :::
 
-The constant $c$ is effective, but it is very small. The region is wider than that of @thm:anzr-zeta by the factor $\log\log t$. Vinogradov and Korobov found a wider region still (@sec:anzr-general).
+The constant $c$ is effective, but it is tiny. The region is wider than that of @thm:anzr-zeta by the factor $\log\log t$. Vinogradov and Korobov found a wider region still (@sec:anzr-general).
 
 ## The sawtooth function
 

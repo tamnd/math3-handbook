@@ -29,7 +29,7 @@ Take $U = V = \lfloor N^{2/5} \rfloor$ in @thm:anex-vaughan and let $S_1, S_2, S
 The exponent $\frac45$ comes from the balance of two terms. For $U = V = N^c$ type I costs $N^{2c}$ and type II costs $N^{1 - c/2}$. They are equal for $c = \frac25$.
 
 ::: pitfall pit:anex-log-powers
-For $N = 10^6$ the number $\log^4 N$ is 36430, and $N^{1/5}$ is 15.8. So the bound is worse than the trivial one, and it becomes better only for very large $N$.
+For $N = 10^6$ the number $\log^4 N$ is 36430, and $N^{1/5}$ is 15.8. So the bound is worse than the trivial one, and it becomes better only for much larger $N$.
 :::
 
 ## Small denominators

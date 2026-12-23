@@ -56,7 +56,7 @@ The convergents of $\alpha = \frac{\sqrt 5 - 1}{2}$ are $\frac{F_{j - 1}}{F_j}$ 
 :::
 
 ::: pitfall pit:anex-weyl-small
-For small $q$ the bound is weak, and the sum is really large. For $\alpha = \frac13$ we found $|S| \approx 0.577 N$. An irrational $\alpha$ that is extremely close to fractions with small denominators has sums nearly as large as this for some $N$.
+For small $q$ the bound is weak, and the sum is indeed large. For $\alpha = \frac13$ we found $|S| \approx 0.577 N$. An irrational $\alpha$ that is extremely close to fractions with small denominators has sums nearly as large as this for some $N$.
 :::
 
 @fig:anex-weyl shows $|S|$ for $k = 2$ and $N = 60$ as a function of $\alpha$. The peaks stand at the fractions with small denominators. At $\frac aq$ the sum has about $\frac Nq$ equal blocks of length $q$. For an odd prime $q$ a block is a quadratic Gauss sum with the size $\sqrt q$, so the height is about $\frac{N}{\sqrt q}$.

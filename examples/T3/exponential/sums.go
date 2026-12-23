@@ -8,8 +8,6 @@ import (
 	"github.com/tamnd/math3-handbook/examples/T3/arith"
 )
 
-// region sum
-
 // A Sum adds complex numbers and keeps the digits that each addition loses
 // (the method of Kahan and Neumaier, for the two parts).
 type Sum struct{ re, im, lostRe, lostIm float64 }
@@ -22,6 +20,8 @@ func (s *Sum) Add(z complex128) {
 
 // Value returns the sum with the lost digits.
 func (s *Sum) Value() complex128 { return complex(s.re+s.lostRe, s.im+s.lostIm) }
+
+// region sum
 
 func twoSum(a, b, lost float64) (sum, newLost float64) {
 	sum = a + b
@@ -64,10 +64,12 @@ func Powers(N, k int, a Angle) complex128 {
 	return s.Value()
 }
 
+// The primes of PrimeSum come from a sieve in blocks, so the memory is
+// O(sqrt N) and one block.
+
 // region prime-sum
 
-// PrimeSum returns the sum of log p * e(p a) over the primes p <= N. The
-// primes come from a sieve in blocks, so the memory is O(sqrt N) + one block.
+// PrimeSum returns the sum of log p * e(p a) over the primes p <= N.
 func PrimeSum(N int, a Angle) complex128 {
 	var s Sum
 	arith.Blocks(N, 1<<16, func(b *arith.Block) {
