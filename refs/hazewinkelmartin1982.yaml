@@ -1,0 +1,12 @@
+key: hazewinkelmartin1982
+type: article
+authors: [Michiel Hazewinkel, Clyde F. Martin]
+title: "A short elementary proof of Grothendieck's theorem on algebraic vectorbundles over the projective line"
+journal: Journal of Pure and Applied Algebra
+volume: 25
+number: 2
+year: 1982
+pages: 207-211
+doi: 10.1016/0022-4049(82)90037-8
+open: true
+note: Proves with matrices over polynomial rings that a vector bundle on the projective line over a field is a sum of line bundles.

@@ -1,7 +1,7 @@
 ---
 title: "Hàm điều hòa dưới"
 source: content/G6-riemann-surfaces/09-uniformization/02-unfm-subharmonic.md
-source_hash: "6be79249"
+source_hash: "8038f2a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $W \subseteq X$ là một tập mở. Một **hàm điều hòa dưới trê
 
 Một hàm điều hòa $u$ thỏa mãn $u_B = u$, nên nó điều hòa dưới, và một hàm $u$ điều hòa đúng khi cả $u$ lẫn $-u$ đều điều hòa dưới. Định nghĩa không nhắc tới một bản đồ cụ thể nào. Kết quả tiếp theo chứng tỏ rằng chỉ cần kiểm tra với một bản đồ tại mỗi điểm.
 
-::: proposition prop:unfm-maximum (Phép thử địa phương và nguyên lý cực đại)
+::: proposition prop:unfm-maximum (Phép thử địa phương và nguyên lý cực đại) {lean="none: chứng minh so sánh hàm với các tích phân Poisson trên mỗi đĩa bằng một nguyên lý cực đại, một lập luận dài không có trong Mathlib"}
 Cho $u$ là một hàm thực liên tục trên một tập mở $W \subseteq X$. Giả sử với mỗi $p \in W$ có một bản đồ $z$ với $z(p) = 0$ sao cho với mọi $\rho > 0$ đủ nhỏ
 $$ u(p) \leq \frac{1}{2 \pi} \int_0^{2 \pi} u(\rho e^{it}) \, dt . $$ {#eq:unfm-local-test}
 
@@ -51,7 +51,7 @@ Ta dùng phép thử địa phương. Cho $p \in W$, chẳng hạn với $\max(u
 
 Vậy $\max(x, -x) = |x|$ điều hòa dưới trên $\mathbb{C}$, và hàm $\max(0, \log(R/|z|))$ trên $\mathbb{C} \setminus \{ 0 \}$ cũng vậy. Cực tiểu của hai hàm điều hòa dưới không nhất thiết điều hòa dưới: hàm $\min(x, -x) = - |x|$ có giá trị $0$ tại $0$ và có trung bình âm trên mỗi đường tròn quanh $0$.
 
-::: proposition prop:unfm-poisson-modification (Hiệu chỉnh Poisson)
+::: proposition prop:unfm-poisson-modification (Hiệu chỉnh Poisson) {lean="none: chứng minh cần sự kiện tích phân Poisson của giá trị biên liên tục là điều hòa và liên tục tới đường tròn, mà Mathlib không có"}
 Cho $u$ là một hàm điều hòa dưới trên $W$ và $B \subset W$ là một đĩa tọa độ đóng. Mở rộng $u_B$ lên $W$ bằng cách đặt $u_B = u$ bên ngoài $B$. Khi đó $u_B$ điều hòa dưới trên $W$, điều hòa trên $\operatorname{int} B$, và $u_B \geq u$. Nếu $v$ cũng điều hòa dưới trên $W$ và $u \leq v$ thì $u_B \leq v_B$.
 :::
 

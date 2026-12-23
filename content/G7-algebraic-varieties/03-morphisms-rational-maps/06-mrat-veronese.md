@@ -6,7 +6,7 @@ A hyperplane section is easier to understand than a section with a hypersurface 
 
 Write $x^\alpha = x_0^{\alpha_0} \cdots x_n^{\alpha_n}$ for an exponent vector $\alpha = (\alpha_0, \dots, \alpha_n)$, and let $|\alpha|$ be the sum of its entries. There are $\binom{n + d}{n}$ monomials with $|\alpha| = d$. Let $N = \binom{n + d}{n} - 1$, and let the coordinates $z_\alpha$ of $\mathbb{P}^N$ have the vectors with $|\alpha| = d$ as indices.
 
-::: proposition prop:mrat-veronese (Veronese embedding)
+::: proposition prop:mrat-veronese (Veronese embedding) {lean="none: Mathlib has no Veronese map of projective spaces, and the isomorphism onto its image needs morphisms of quasi-projective varieties that Mathlib does not have"}
 Let $d \ge 1$. The map
 $$ \nu_d : \mathbb{P}^n \to \mathbb{P}^N , \qquad \nu_d([x]) = [x^\alpha]_{|\alpha| = d} $$ {#eq:mrat-veronese}
 is an isomorphism from $\mathbb{P}^n$ onto the projective variety $V$ with the equations

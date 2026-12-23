@@ -4,7 +4,7 @@ title: Affine varieties without equations
 
 A closed subset of $\mathbb{A}^n$ and its image under a change of coordinates are different sets, but they are the same space with functions. From now on an *affine variety* is a space with functions that is isomorphic to a closed subset of some $\mathbb{A}^n$ with its regular functions. Its ring is $k[X] = \mathcal{O}_X(X)$. We can now start with the ring.
 
-::: theorem thm:vspc-affine (Affine varieties and their rings)
+::: theorem thm:vspc-affine (Affine varieties and their rings) {lean="none: Mathlib has no affine variety of a reduced affine algebra as a set of points with its coordinate ring, so this theorem has no statement there"}
 Let $A$ be a [[affine-algebra|affine algebra]] over $k$ without nilpotent elements other than $0$.
 
 1. There is an affine variety $X$ with an isomorphism $\alpha : A \to k[X]$ of $k$-algebras.
@@ -24,7 +24,7 @@ So we may say "the affine variety with the ring $A$". Its points are the maximal
 
 An open subset of an affine variety is a space with functions, and it may be affine again. For $f \in k[X]$ the set $D(f)$ is affine with the ring $k[X]_f$ (@prop:mrat-affine-basis). There is a test for any space.
 
-::: proposition prop:vspc-affine-test (A test for affine spaces)
+::: proposition prop:vspc-affine-test (A test for affine spaces) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine variety of an affine algebra with its morphism epsilon, so this test has no statement there"}
 Let $U$ be a space with functions such that $A = \mathcal{O}_U(U)$ is an affine algebra. Let $Y$ be the affine variety with the ring $A$, and let $\varepsilon : U \to Y$ be the morphism that belongs to the identity $A \to \mathcal{O}_U(U)$ by @prop:vspc-to-affine. Then $U$ is affine if and only if $\varepsilon$ is an isomorphism.
 :::
 
