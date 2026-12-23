@@ -102,7 +102,7 @@ $$ \frac{2pq}{N \lvert \sin \pi(a - b) \rvert} . $$
 :::
 
 ::: solution exr:kpm-two-rotations
-Nếu $\beta = \alpha$, ánh xạ đồng nhất là một đẳng cấu, và nếu $\beta = -\alpha$, ánh xạ $x \mapsto -x$ là một đẳng cấu. Bây giờ cho hai phép quay đẳng cấu sai khác các tập không. Theo @prop:kpm-spectral-properties chúng có cùng các trị riêng, nên $\{ n\alpha \bmod 1 \} = \{ n\beta \bmod 1 \}$ với $n \in \mathbb{Z}$. Do đó có các số nguyên $k$ và $l$ với $\beta = k\alpha$ và $\alpha = l\beta$ theo môđun $1$. Khi đó $(kl - 1)\alpha$ là một số nguyên. Vì $\alpha$ là số vô tỉ, $kl = 1$, và $k = 1$ hoặc $k = -1$.
+Nếu $\beta = \alpha$, ánh xạ đồng nhất là một đẳng cấu, và nếu $\beta = -\alpha$, ánh xạ $x \mapsto -x$ là một đẳng cấu. Bây giờ cho hai phép quay đẳng cấu sai khác các tập không. Theo @prop:kpm-spectral-properties chúng có cùng các trị riêng, nên $\{ n\alpha \bmod 1 \} = \{ n\beta \bmod 1 \}$ với $n \in \mathbb{Z}$. Do đó có các số nguyên $k$ và $l$ với $\beta = k\alpha$ và $\alpha = l\beta$ theo modulo $1$. Khi đó $(kl - 1)\alpha$ là một số nguyên. Vì $\alpha$ là số vô tỉ, $kl = 1$, và $k = 1$ hoặc $k = -1$.
 :::
 
 ::: solution exr:kpm-morse-limit
@@ -131,7 +131,7 @@ Gọi hai hệ là $(X, \mathcal{B}, \mu, T)$ và $(Y, \mathcal{C}, \nu, S)$.
 :::
 
 ::: solution exr:kpm-odometer
-Với $k \ge 0$ và $0 \le j < 2^k$ đặt $u_{j,k}(x) = e^{2\pi i j r_k(x)/2^k}$, trong đó $r_k(x) = x_0 + 2x_1 + \dots + 2^{k-1}x_{k-1}$. Vì $r_k(\tau(x)) \equiv r_k(x) + 1$ theo môđun $2^k$, ta có $u_{j,k} \circ \tau = e^{2\pi i j/2^k}u_{j,k}$. Vậy mỗi căn của đơn vị có cấp $2^k$ là một trị riêng. Với $k$ cố định, $2^k$ hàm này có các trị riêng khác nhau, nên chúng độc lập tuyến tính. Chúng sinh ra không gian mọi hàm của $k$ chữ số đầu tiên, và không gian này có số chiều $2^k$. Hợp của các không gian này trù mật trong $L^2(m)$, nên $\tau$ có phổ rời rạc. Một hàm riêng với một trị riêng khác sẽ trực giao với mọi $u_{j,k}$, nên không có hàm nào như vậy.
+Với $k \ge 0$ và $0 \le j < 2^k$ đặt $u_{j,k}(x) = e^{2\pi i j r_k(x)/2^k}$, trong đó $r_k(x) = x_0 + 2x_1 + \dots + 2^{k-1}x_{k-1}$. Vì $r_k(\tau(x)) \equiv r_k(x) + 1$ theo modulo $2^k$, ta có $u_{j,k} \circ \tau = e^{2\pi i j/2^k}u_{j,k}$. Vậy mỗi căn của đơn vị có cấp $2^k$ là một trị riêng. Với $k$ cố định, $2^k$ hàm này có các trị riêng khác nhau, nên chúng độc lập tuyến tính. Chúng sinh ra không gian mọi hàm của $k$ chữ số đầu tiên, và không gian này có số chiều $2^k$. Hợp của các không gian này trù mật trong $L^2(m)$, nên $\tau$ có phổ rời rạc. Một hàm riêng với một trị riêng khác sẽ trực giao với mọi $u_{j,k}$, nên không có hàm nào như vậy.
 :::
 
 ::: solution exr:kpm-factor
@@ -153,7 +153,7 @@ Ta dùng $\sigma_f(\{a\}) = \lVert P_af \rVert^2$ từ @prop:kpm-dictionary.
 :::
 
 ::: solution exr:kpm-wiener-wintner
-1. Ta viết $1 + a_j\cos 2\pi n_jx = 1 + \frac{a_j}2(e_{n_j} + e_{-n_j})$ rồi nhân ra. Mật độ là tổng của các số hạng $\prod_{j \le J} (\frac{a_j}2)^{\lvert \varepsilon_j \rvert} \, e_n$ trên mọi $\varepsilon \in \{-1, 0, 1\}^J$, với $n = \sum \varepsilon_j3^j$. Các $\varepsilon$ khác nhau cho các $n$ khác nhau: gọi $j$ là vị trí đầu tiên mà tại đó hai trong số chúng khác nhau. Khi đó hai tổng khác nhau theo môđun $3^{j+1}$. Vậy $\hat\sigma_J(n) = \prod_j (\frac{a_j}2)^{\lvert \varepsilon_j \rvert}$ nếu $n = \sum_{j \le J} \varepsilon_j3^j$, và bằng $0$ với mọi $n$ khác. Nói riêng, khối lượng là $1$. Với $n$ cố định, hệ số này không thay đổi kể từ một $J$ nào đó. Các giới hạn tạo thành một danh sách xác định dương, nên chúng là các hệ số của một độ đo $\sigma$ theo @thm:kpm-herglotz. Như trong @prop:kpm-periodogram, các độ đo $\sigma_J$ hội tụ yếu tới $\sigma$.
+1. Ta viết $1 + a_j\cos 2\pi n_jx = 1 + \frac{a_j}2(e_{n_j} + e_{-n_j})$ rồi nhân ra. Mật độ là tổng của các số hạng $\prod_{j \le J} (\frac{a_j}2)^{\lvert \varepsilon_j \rvert} \, e_n$ trên mọi $\varepsilon \in \{-1, 0, 1\}^J$, với $n = \sum \varepsilon_j3^j$. Các $\varepsilon$ khác nhau cho các $n$ khác nhau: gọi $j$ là vị trí đầu tiên mà tại đó hai trong số chúng khác nhau. Khi đó hai tổng khác nhau theo modulo $3^{j+1}$. Vậy $\hat\sigma_J(n) = \prod_j (\frac{a_j}2)^{\lvert \varepsilon_j \rvert}$ nếu $n = \sum_{j \le J} \varepsilon_j3^j$, và bằng $0$ với mọi $n$ khác. Nói riêng, khối lượng là $1$. Với $n$ cố định, hệ số này không thay đổi kể từ một $J$ nào đó. Các giới hạn tạo thành một danh sách xác định dương, nên chúng là các hệ số của một độ đo $\sigma$ theo @thm:kpm-herglotz. Như trong @prop:kpm-periodogram, các độ đo $\sigma_J$ hội tụ yếu tới $\sigma$.
 2. Nếu $\hat\sigma(n) \ne 0$ và $J$ là vị trí cuối cùng có $\varepsilon_J \ne 0$, thì $\lvert \hat\sigma(n) \rvert \le \frac{\lvert a_J \rvert}2$ và $\lvert n \rvert \le 3^{J+1}$. Khi $\lvert n \rvert \to \infty$ ta có $J \to \infty$, nên $\hat\sigma(n) \to 0$. Theo @thm:kpm-wiener, $\sigma$ không có nguyên tử.
 3. Đặt $u_j(x) = \cos 2\pi n_jx$. Với $j \ne k$ phần 1 cho $\int u_j \, d\sigma = \frac{a_j}2$ và $\int u_ju_k \, d\sigma = \frac{a_ja_k}4$. Vậy các hàm $v_j = u_j - \frac{a_j}2$ đôi một trực giao trong $L^2(\sigma)$, với các chuẩn không lớn hơn $1$. Các $u_j$ đôi một trực giao trong $L^2(m)$, với các chuẩn không lớn hơn $1$.
 

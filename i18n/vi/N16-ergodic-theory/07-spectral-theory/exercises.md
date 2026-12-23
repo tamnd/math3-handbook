@@ -35,7 +35,7 @@ Cho $\sigma = p\delta_a + q\delta_b$ với $a \ne b$. Chứng minh phần 2 củ
 :::
 
 ::: exercise exr:kpm-two-rotations {level=2}
-Cho $\alpha, \beta$ là các số vô tỉ. Chứng minh rằng các phép quay của $\mathbb{T}$ theo $\alpha$ và $\beta$ đẳng cấu sai khác các tập không khi và chỉ khi $\beta = \alpha$ hoặc $\beta = -\alpha$ theo môđun $1$.
+Cho $\alpha, \beta$ là các số vô tỉ. Chứng minh rằng các phép quay của $\mathbb{T}$ theo $\alpha$ và $\beta$ đẳng cấu sai khác các tập không khi và chỉ khi $\beta = \alpha$ hoặc $\beta = -\alpha$ theo modulo $1$.
 :::
 
 ::: exercise exr:kpm-morse-limit {level=2}
