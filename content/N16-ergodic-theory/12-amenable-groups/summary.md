@@ -4,7 +4,7 @@ title: Summary
 
 - A Følner sequence consists of finite sets of which each step changes only a small share. A countable group has one exactly if it has an invariant mean, and exactly if it satisfies Reiter's condition.
 - Subgroups, quotients, extensions and increasing unions keep the property. All countable abelian groups are amenable, and a group that contains the free group on two letters is not.
-- A group is amenable exactly if each of its actions by homeomorphisms on a nonempty compact metric space has an invariant probability measure.
+- A countable group is amenable exactly if each of its actions by homeomorphisms on a nonempty compact metric space has an invariant probability measure.
 - The averages over each Følner sequence converge in $L^2$ to the projection on the invariant functions.
 - Pointwise convergence holds for cubes in $\mathbb{Z}^d$ and all $f \in L^1$. It fails for some sequences of intervals, and it holds for all tempered sequences.
 - Ledrappier's action of $\mathbb{Z}^2$ is mixing but not mixing of order $3$.
