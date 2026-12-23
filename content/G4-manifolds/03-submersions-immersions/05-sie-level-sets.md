@@ -18,7 +18,7 @@ So $F$ is a submersion exactly when each point of $M$ is a regular point. A poin
 
 ## The regular level set theorem
 
-::: theorem thm:sie-regular-level-set (Regular level sets)
+::: theorem thm:sie-regular-level-set (Regular level sets) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Let $F \colon M \to N$ be a smooth map, with $m = \dim M$ and $n = \dim N$, and let $c \in N$ be a regular value of $F$ with $F^{-1}(c) \ne \varnothing$. Then $S = F^{-1}(c)$ is a closed embedded submanifold of $M$ of dimension $m - n$, and for each $p \in S$
 $$ T_pS = \ker dF_p . $$ {#eq:sie-kernel}
 :::
@@ -53,7 +53,7 @@ The theorem gives a sufficient condition, not a necessary one. The function $h(x
 
 Let $M(n, \mathbb{R})$ be the space of real $n \times n$ matrices, a vector space of dimension $n^2$, and $\mathrm{Sym}(n)$ the subspace of symmetric matrices, of dimension $n(n+1)/2$. The orthogonal group $O(n)$ is the set of matrices $A$ with $A^{\mathsf{T}} A = I$.
 
-::: proposition prop:sie-orthogonal-group (The orthogonal group)
+::: proposition prop:sie-orthogonal-group (The orthogonal group) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 The orthogonal group $O(n)$ is a compact embedded submanifold of $M(n, \mathbb{R})$ of dimension $n(n-1)/2$. Its tangent space at $I$ is the space of skew matrices, $T_I O(n) = \{ B : B^{\mathsf{T}} = -B \}$.
 :::
 
@@ -71,7 +71,7 @@ The orthogonal group $O(2)$. (a) Its image under $A \mapsto (a_{11}, a_{21}, \de
 
 The determinant of a matrix in $O(n)$ is $\pm 1$. So the special orthogonal group $SO(n) = \{ A \in O(n) : \det A = 1 \}$ is open and closed in $O(n)$, and it is an embedded submanifold of $M(n, \mathbb{R})$ of the same dimension, with the same tangent space at $I$.
 
-::: proposition prop:sie-so3 (The two structures on the rotation group agree)
+::: proposition prop:sie-so3 (The two structures on the rotation group agree) {lean="none: the statement uses the Cayley atlas of the rotation group, which this library has not defined yet"}
 The smooth structure of $SO(3)$ given by the Cayley charts of @thm:smf-so3 is the structure of an embedded submanifold of $M(3, \mathbb{R}) = \mathbb{R}^9$. So it agrees with the structure from @prop:sie-orthogonal-group, of dimension $3$.
 :::
 
@@ -83,7 +83,7 @@ The special linear group $SL(n, \mathbb{R}) = \{ A : \det A = 1 \}$ is another r
 
 The same method works for the group that preserves the form $x^2 + y^2 - z^2$ of the cone above. Let $J = \operatorname{diag}(1, 1, -1)$ and $O(2, 1) = \{ A \in M(3, \mathbb{R}) : A^{\mathsf{T}} J A = J \}$.
 
-::: proposition prop:sie-lorentz (A group of the cone)
+::: proposition prop:sie-lorentz (A group of the cone) {lean="none: the proof needs the theorem on regular level sets, which this library has not stated yet"}
 The group $O(2, 1)$ is a closed embedded submanifold of $M(3, \mathbb{R})$ of dimension $3$, and it is not compact. The set $O^+(2, 1)$ of its matrices with $a_{33} \ge 1$ is open and closed in $O(2, 1)$.
 :::
 

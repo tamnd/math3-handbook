@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/04-oriented-intersection/summary.md
-source_hash: "628c1874"
+source_hash: "58cfe884"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,11 +23,11 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $-M$ | đa tạp M với định hướng ngược lại | @sec:oint-orientation |
-| $I(f, Z)$ | số giao định hướng của ánh xạ f với đa tạp con Z | @sec:oint-number |
-| $S \cdot Z$ | cùng số đó cho phép bao hàm của một đa tạp con compact S | @sec:oint-number |
+| $-M$ | đa tạp $M$ với định hướng ngược lại | @sec:oint-orientation |
+| $I(f, Z)$ | số giao định hướng của ánh xạ $f$ với đa tạp con $Z$ | @sec:oint-number |
+| $S \cdot Z$ | cùng số đó cho phép bao hàm của một đa tạp con compact $S$ | @sec:oint-number |
 | $\deg(f)$ | bậc của một ánh xạ, số nghịch ảnh của một điểm, đếm có dấu | @sec:oint-number |
-| $\operatorname{ind}_p(V)$ | chỉ số của một không điểm cô lập p của trường vectơ V | @sec:oint-index |
-| $\eta_S$ | một dạng đối ngẫu của đa tạp con S | @sec:oint-duality |
-| $e(E)$ | số Euler của một phân thớ vectơ có định hướng E | @sec:oint-duality |
-| $\operatorname{lk}(K, L)$ | số móc nối của K và L | @sec:oint-linking |
+| $\operatorname{ind}_p(V)$ | chỉ số của một không điểm cô lập $p$ của trường vectơ $V$ | @sec:oint-index |
+| $\eta_S$ | một dạng đối ngẫu của đa tạp con $S$ | @sec:oint-duality |
+| $e(E)$ | số Euler của một phân thớ vectơ có định hướng $E$ | @sec:oint-duality |
+| $\operatorname{lk}(K, L)$ | số móc nối của $K$ và $L$ | @sec:oint-linking |

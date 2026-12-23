@@ -68,8 +68,8 @@ SEC_USES = {
     (12, 6): [(6, 8), (11, 2), (11, 6), (12, 2)], (12, 7): [(11, 3), (11, 5), (11, 6), (12, 5)], (12, 8): [(12, 5)],
     (12, 9): [(12, 6)],
 }
-# Results that a section names only to compare with them.
-NAMED = {(5, 2): [(4, 3)]}
+# Results that a section names only to compare with them or in an example.
+NAMED = {(5, 2): [(4, 3)], (5, 3): [(4, 3), (4, 5)], (5, 5): [(3, 4), (4, 3)], (5, 7): [(4, 6)]}
 for uses in (SEC_USES, NAMED):   # every section uses and names only sections before it
     assert all(u < x and x[1] <= SECTIONS[x[0]] and u[1] <= SECTIONS[u[0]] for x, us in uses.items() for u in us)
 # The sections of a chapter use exactly the chapters that the chapter uses.

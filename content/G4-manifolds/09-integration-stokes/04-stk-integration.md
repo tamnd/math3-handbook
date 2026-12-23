@@ -12,7 +12,7 @@ with $+$ if $\det dG > 0$ on $U'$ and $-$ if $\det dG < 0$ on $U'$. The integral
 
 ## On a manifold
 
-::: definition def:stk-integral (Integral of a form)
+::: definition def:stk-integral (Integral of a form) {lean="none: Mathlib has no integral of a differential form over a manifold"}
 Let $M$ be an oriented manifold of dimension $n$, with or without boundary, and let $\omega$ be an $n$-form on $M$ with compact support.
 
 1. If $\operatorname{supp} \omega$ lies in the domain $U$ of a chart $x$ that is positive or negative, with the sign $\epsilon = \pm 1$, then $\int_M \omega = \epsilon \int_{x(U)} (x^{-1})^*\omega$.
@@ -24,7 +24,7 @@ This number is the **integral of a differential form** $\omega$ over $M$. For $n
 
 The sum in @eq:stk-integral-sum is finite: the compact set $\operatorname{supp} \omega$ meets only finitely many of the supports of the $\rho_\alpha$, since they form a locally finite family. Each term is an integral in one chart, by part 1. @fig:stk-partition-integral shows the sum for the area form of $S^2$ and two stereographic charts.
 
-::: theorem thm:stk-integral-well-defined (The integral is well defined)
+::: theorem thm:stk-integral-well-defined (The integral is well defined) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 The integral of @def:stk-integral does not depend on the choice of the charts and of the partition of unity. It is linear in $\omega$, and $\int_{-M} \omega = -\int_M \omega$. If $F \colon N \to M$ is a diffeomorphism that preserves the orientation, then $\int_N F^*\omega = \int_M \omega$. If $\omega$ is a nonnegative multiple of a positive volume form, then $\int_M \omega \ge 0$, and $\int_M \omega > 0$ if the multiple is positive at some point.
 :::
 
@@ -40,7 +40,7 @@ Linearity follows from the linearity in each chart. A positive chart of $M$ is a
 
 The spherical coordinates cover the sphere except for a closed half circle. A chart need not cover everything, as long as what it misses is thin. A closed set $K \subseteq M$ has measure zero if $x(K \cap U)$ has measure zero in each chart $(U, x)$, for example a compact piece of a submanifold of lower dimension.
 
-::: lemma lem:stk-null-sets (Charts that miss a set of measure zero)
+::: lemma lem:stk-null-sets (Charts that miss a set of measure zero) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 Let $(U, x)$ be a positive chart of an oriented manifold $M$ such that $K = M \setminus U$ has measure zero. Then $\int_M \omega = \int_{x(U)} (x^{-1})^*\omega$ for each $n$-form $\omega$ with compact support, where the right side may be an improper integral that converges absolutely.
 :::
 
@@ -48,7 +48,7 @@ Let $(U, x)$ be a positive chart of an oriented manifold $M$ such that $K = M \s
 Take the sum @eq:stk-integral-sum. In each chart $x_\alpha$, the set $x_\alpha(K \cap U_\alpha)$ has measure zero, so the term $\int_M \rho_\alpha \omega$ is the integral over the image of $U_\alpha \setminus K = U_\alpha \cap U$. On $U_\alpha \cap U$ change to the chart $x$, by @eq:stk-change-sign. The sum of the terms is then the integral over $x(U)$ of $(x^{-1})^*(\sum_\alpha \rho_\alpha \omega) = (x^{-1})^*\omega$.
 :::
 
-::: proposition prop:stk-sphere-area (The area of the sphere)
+::: proposition prop:stk-sphere-area (The area of the sphere) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 The area form $\omega$ of $S^2$ (@eq:dfm-area-form) has $\int_{S^2} \omega = 4\pi$ for the outward orientation.
 :::
 
@@ -63,7 +63,7 @@ The chart $\varphi_N$ gives the same number with more work. It misses only the n
 The integral as a sum over charts. (a) The sphere with the function $\rho_N$ of the partition of unity, $1$ below $z = -1/2$ and $0$ above $z = 1/2$, as a shading. (b) The size of the integrand of $\rho_N \omega$ in the chart $\varphi_N$ as a shading, supported in the disc $u^2 + v^2 \le 3$. (c) The same integrand times $r$, against $r = \sqrt{u^2 + v^2}$. The area under the curve is $1$, so the part of $\rho_N \omega$ is $2\pi$. The part of $\rho_S \omega$ in $\varphi_S$ is the same by the symmetry $z \mapsto -z$, and the sum is $4\pi$.
 :::
 
-::: proposition prop:stk-torus-area (The area of the torus)
+::: proposition prop:stk-torus-area (The area of the torus) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 Let $T$ be the torus of revolution with the radii $R > r > 0$, the image of $\psi(u, v) = \big((R + r\cos v)\cos u, \ (R + r\cos v)\sin u, \ r\sin v\big)$, with the outward normal $N$. Its area form $\mu = (i_N \, dx \wedge dy \wedge dz)|_T$ has $\int_T \mu = 4\pi^2 R r$.
 :::
 

@@ -13800,3 +13800,84 @@
   home: N20/04-rectifiable-sets/07-rcfb-continua
   prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
   mathlib: none
+# N20 Geometric Measure Theory, Chapter 5
+- id: tangent-measure
+  term:
+    en: tangent measure
+    vi: độ đo tiếp xúc
+  forms:
+    en: [tangent measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure, weak-star-convergence-measures]
+  mathlib: none
+- id: uniform-measure-geometric
+  term:
+    en: uniformly distributed measure
+    vi: độ đo phân bố đều
+  forms:
+    en: [uniformly distributed measures]
+    vi: []
+  home: N20/05-densities-marstrand/03-mdns-tangent-measures
+  prerequisites: [radon-measure]
+  mathlib: none
+- id: marstrand-density-theorem
+  term:
+    en: Marstrand's density theorem
+    vi: định lý mật độ Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/04-mdns-marstrand
+  prerequisites: [measure-density, tangent-measure, uniform-measure-geometric]
+  mathlib: none
+- id: preiss-theorem
+  term:
+    en: Preiss's theorem
+    vi: định lý Preiss
+  forms:
+    en: [theorem of Preiss]
+    vi: []
+  home: N20/05-densities-marstrand/05-mdns-uniform
+  prerequisites: [measure-density, rectifiable-set, tangent-measure]
+  mathlib: none
+- id: riesz-energy-measure
+  term:
+    en: energy of a measure
+    vi: năng lượng của độ đo
+  forms:
+    en: [energies of measures]
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [radon-measure, hausdorff-dimension]
+  mathlib: none
+- id: frostman-lemma
+  term:
+    en: Frostman's lemma
+    vi: bổ đề Frostman
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/06-mdns-frostman
+  prerequisites: [hausdorff-measure, mass-distribution-principle, weak-star-convergence-measures]
+  mathlib: none
+- id: marstrand-projection-theorem
+  term:
+    en: Marstrand's projection theorem
+    vi: định lý phép chiếu Marstrand
+  forms:
+    en: []
+    vi: []
+  home: N20/05-densities-marstrand/07-mdns-projections
+  prerequisites: [hausdorff-dimension, riesz-energy-measure]
+  mathlib: none
+- id: furstenberg-set
+  term:
+    en: Furstenberg set
+    vi: tập Furstenberg
+  forms:
+    en: [Furstenberg sets]
+    vi: []
+  home: N20/05-densities-marstrand/08-mdns-furstenberg
+  prerequisites: [hausdorff-dimension]
+  mathlib: none

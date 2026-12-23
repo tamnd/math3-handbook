@@ -61,7 +61,7 @@ If $\gamma$ lies in one chart, @eq:tlie-covector-components gives $\omega_{\gamm
 
 So the line integral of a differential along a closed curve, one with $\gamma(a) = \gamma(b)$, is $0$.
 
-::: proposition prop:tlie-angle-form (The angle form is not a differential)
+::: proposition prop:tlie-angle-form (The angle form is not a differential) {lean="none: this library has not stated it yet"}
 Let $\omega = (-y \, dx + x \, dy)/(x^2 + y^2)$ on $\mathbb{R}^2 \setminus \{0\}$, and let $\iota \colon S^1 \to \mathbb{R}^2 \setminus \{0\}$ be the inclusion.
 
 1. $\omega$ satisfies @eq:tlie-closed, and $\omega = d\theta$ on each open set where an angle function $\theta$ is smooth.

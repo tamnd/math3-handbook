@@ -1,7 +1,7 @@
 ---
 title: Mêtric Riemann
 source: content/G4-manifolds/07-tensors-lie-derivative/03-tlie-metrics.md
-source_hash: "edfcf1e3"
+source_hash: "86ec1ed4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ với các tích đối xứng của @eq:tlie-symmetric-product. Tại mỗi đi
 
 Phần lớn các mêtric trong chương này đến từ $\mathbb{R}^N$. Một vectơ tiếp xúc của một đa tạp con của $\mathbb{R}^N$ là một vectơ của $\mathbb{R}^N$, nên tích vô hướng đo được nó. Tổng quát hơn, một mêtric kéo lùi được dọc theo mỗi phép dìm (@def:sie-immersion).
 
-::: proposition prop:tlie-induced-metric (Mêtric cảm sinh)
+::: proposition prop:tlie-induced-metric (Mêtric cảm sinh) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ là một phép dìm và $h$ là một mêtric Riemann trên $N$. Khi đó $F^*h$ là một mêtric Riemann trên $M$. Đặc biệt, một đa tạp con nhúng $M \subseteq \mathbb{R}^N$ có mêtric $\iota^*\bar{g}$, trong đó $\iota^*\bar{g}(v, w) = v \cdot w$ với mọi $v, w \in T_pM \subseteq \mathbb{R}^N$. Nếu $\psi$ là nghịch đảo của một bản đồ của $M$, các thành phần của mêtric này là
 $$ g_{ij} = \frac{\partial \psi}{\partial u^i} \cdot \frac{\partial \psi}{\partial u^j} . $$ {#eq:tlie-induced-components}
 :::
@@ -35,7 +35,7 @@ Trường tensor $F^*h$ trơn và đối xứng, theo @eq:tlie-pullback-tensor. 
 
 Mêtric $\iota^*\bar{g}$ là **mêtric cảm sinh** của đa tạp con. **Mêtric tròn** của mặt cầu $S^n$ là mêtric cảm sinh từ $\mathbb{R}^{n + 1}$. Trong kinh độ và vĩ độ $(\theta, \varphi)$ nó là $\cos^2\varphi \, d\theta^2 + d\varphi^2$, theo @eq:tlie-induced-components, và đây chính là @eq:ffm-sphere của G3. Trong bản đồ chiếu nổi nó có một dạng đơn giản.
 
-::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi)
+::: proposition prop:tlie-round-metric (Mêtric tròn trong bản đồ chiếu nổi) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Trong bản đồ chiếu nổi $\varphi_N$ của @eq:smf-stereographic, với các tọa độ $(u, v)$, mêtric tròn của $S^2$ là
 $$ g = \frac{4 \, (du^2 + dv^2)}{(1 + u^2 + v^2)^2} . $$ {#eq:tlie-round-metric}
 :::
@@ -66,7 +66,7 @@ Cả hai đều là mêtric trên cùng một đa tạp, mặt xuyến $T^2$, v�
 
 Các tích trong trên một không gian vectơ tạo thành một nón lồi. Nếu $g_1$ và $g_2$ là các tích trong và $s, t \ge 0$ không đồng thời bằng $0$, thì $s g_1 + t g_2$ là một tích trong, vì $s g_1(v, v) + t g_2(v, v) > 0$ với $v \ne 0$. Một phân hoạch đơn vị tạo ra những tổng như vậy của các mêtric địa phương.
 
-::: theorem thm:tlie-metric-exists (Sự tồn tại của mêtric Riemann)
+::: theorem thm:tlie-metric-exists (Sự tồn tại của mêtric Riemann) {lean="none: thư viện này có mêtric Riemann và các phân hoạch đơn vị trơn, nhưng không có kết quả này"}
 Mọi đa tạp trơn $M$ đều có một mêtric Riemann.
 :::
 
@@ -180,7 +180,7 @@ Trên $\mathbb{R}^n$ với $\bar{g}$, ta có $d_g(p, q) = \lVert p - q \rVert$, 
 Hai đường cong trên $S^2$ với mêtric tròn, nối các điểm $p$ và $q$ ở vĩ độ $45°$ có kinh độ chênh nhau $90°$. (a) Cung của vĩ tuyến, có độ dài $\pi/(2\sqrt{2}) \approx 1.1107$, và cung của đường tròn lớn qua $p$ và $q$, có độ dài $\pi/3 \approx 1.0472$. (b) Cùng các đường cong đó trong bản đồ chiếu nổi, nơi đường tròn lớn là một cung của một đường tròn và vĩ tuyến là một cung quanh gốc tọa độ. Đường tròn lớn trông dài hơn trong bản đồ, nhưng mêtric @eq:tlie-round-metric cho nó trọng số nhỏ hơn.
 :::
 
-::: theorem thm:tlie-distance-metrizes (Khoảng cách Riemann cho tôpô)
+::: theorem thm:tlie-distance-metrizes (Khoảng cách Riemann cho tôpô) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $(M, g)$ là một đa tạp Riemann liên thông. Khi đó $d_g$ là một [[metric-space|mêtric]] trên $M$, và các tập mở của không gian mêtric $(M, d_g)$ chính là các tập mở của $M$.
 :::
 

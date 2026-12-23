@@ -4,7 +4,7 @@ title: Flows
 
 Each point $p$ has its maximal integral curve $\gamma_p$. Now let the starting point vary as well. Following all the curves for the same time $t$ moves the points of $M$ at once, as the rotation of the globe moves all its points.
 
-::: definition def:vff-flow (Flow)
+::: definition def:vff-flow (Flow) {lean="none: Mathlib has integral curves, but not the maximal flow of a vector field"}
 Let $X$ be a smooth vector field on $M$, with the maximal integral curves $\gamma_p \colon J_p \to M$. The **flow domain** of $X$ is the set
 $$ \mathcal{D} = \{ (t, p) \in \mathbb{R} \times M : t \in J_p \} , $$
 and the **maximal flow** of $X$ is the map $\theta \colon \mathcal{D} \to M$, $\theta(t, p) = \gamma_p(t)$. We call it the **flow of a vector field**, and we write $\theta_t(p) = \theta(t, p)$. For each $t$, the map $\theta_t$ is defined on the set $M_t = \{ p \in M : (t, p) \in \mathcal{D} \}$.
@@ -18,7 +18,7 @@ Two flow domains $\mathcal{D}$ in the $(t, x)$-plane. (a) The field $\partial/\p
 
 In both examples $\mathcal{D}$ is open and contains the line $t = 0$. The flow obeys a group law, as far as it is defined.
 
-::: lemma lem:vff-group-law (The group law)
+::: lemma lem:vff-group-law (The group law) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $p \in M$ and $s \in J_p$, and let $q = \theta_s(p)$. Then $J_q = J_p - s = \{ t - s : t \in J_p \}$, and $\theta_t(q) = \theta_{s + t}(p)$ for $t \in J_q$.
 :::
 
@@ -30,7 +30,7 @@ The curve $\gamma(t) = \gamma_p(s + t)$, for $t \in J_p - s$, starts at $q$, and
 
 The flow is smooth in $p$ as well as in $t$. This needs the smooth dependence of solutions on their initial values. N3 proves the continuous dependence (@thm:cmap-dependence). The smooth dependence is a theorem of N4 (@cor:dep-ck), which we state here without proof; [@lee2013, Appendix D] proves it as well.
 
-::: lemma lem:vff-smooth-dependence (Smooth dependence on the initial values)
+::: lemma lem:vff-smooth-dependence (Smooth dependence on the initial values) {lean="none: the proof is long and is left to a later pass"}
 Let $F \colon W \to \mathbb{R}^n$ be smooth on an open set $W \subseteq \mathbb{R}^n$, and let $\mathbf{x}_0 \in W$. There are an $\varepsilon > 0$, an open set $V \ni \mathbf{x}_0$ in $W$ and a smooth map $\Phi \colon (-\varepsilon, \varepsilon) \times V \to W$ such that for each $\mathbf{x} \in V$ the curve $t \mapsto \Phi(t, \mathbf{x})$ solves $\mathbf{y}' = F(\mathbf{y})$, $\mathbf{y}(0) = \mathbf{x}$.
 :::
 
@@ -38,7 +38,7 @@ The continuity of $\Phi$ already follows from @thm:cmap-dependence, applied with
 
 ## The fundamental theorem on flows
 
-::: theorem thm:vff-fundamental-flows (The fundamental theorem on flows)
+::: theorem thm:vff-fundamental-flows (The fundamental theorem on flows) {lean="none: the statement uses the maximal flow of a vector field, which this library has not defined yet"}
 Let $X$ be a smooth vector field on $M$, with the flow domain $\mathcal{D}$ and the maximal flow $\theta$.
 
 1. $\mathcal{D}$ is open in $\mathbb{R} \times M$ and contains $\{0\} \times M$, and $\theta \colon \mathcal{D} \to M$ is smooth.
