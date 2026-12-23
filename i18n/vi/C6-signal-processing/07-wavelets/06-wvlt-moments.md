@@ -1,7 +1,7 @@
 ---
 title: "Mômen triệt tiêu"
 source: content/C6-signal-processing/07-wavelets/06-wvlt-moments.md
-source_hash: "73f660ac"
+source_hash: "3e21abf6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Trên đoạn dốc của @ex:wvlt-four-taps, các chi tiết của bộ lọc b
 ::: definition def:wvlt-vanishing-moments (Mômen triệt tiêu)
 Một hàm $\psi$ có giá bị chặn có $p$ **mômen triệt tiêu** nếu
 $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{với } m = 0, 1, \dots, p - 1 . $$ {#eq:wvlt-moments}
+:::
+
+::: lean def:wvlt-vanishing-moments
 :::
 
 Khi đó $\psi$ trực giao với mọi đa thức bậc nhỏ hơn $p$, và mọi $\psi_{j, k}$ cũng vậy. Sóng con Haar có một mômen triệt tiêu, vì mômen bậc nhất của nó là $\int x \, \psi(x) \, dx = -\frac14$.

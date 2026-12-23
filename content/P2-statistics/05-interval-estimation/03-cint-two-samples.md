@@ -33,6 +33,9 @@ $$ \frac{Z}{\sqrt{V/(m+n-2)}} = \frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{S_p \sq
 for every value of the parameters. This is a pivot, decreasing in $\mu_1 - \mu_2$, and @thm:cint-pivot-interval gives the interval.
 :::
 
+::: lean thm:cint-two-sample-t
+:::
+
 For Ana's data, $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$, so $s_p = 1.647$ and the standard error is $1.647 \sqrt{\frac18 + \frac1{10}} = 0.781$. With $t_{16, 0.025} = 2.120$, the interval is $2.245 \pm 1.656 = [0.59, 3.90]$ hours. Brand A lasts longer, by somewhere between half an hour and four hours.
 
 ## Unequal variances
@@ -63,6 +66,9 @@ Let $(X_1, Y_1), \ldots, (X_n, Y_n)$ be i.i.d. pairs such that the differences $
 
 ::: proof
 The $D_i$ are an i.i.d. normal sample, and @thm:cint-t-interval applies to them.
+:::
+
+::: lean prop:cint-paired
 :::
 
 For the sleep data, $\bar d = 1.58$, $s_D = 1.230$, and the standard error is 0.389. The 95 percent interval is $1.58 \pm 2.262 \cdot 0.389 = [0.70, 2.46]$ hours, the interval of the opening. @fig:cint-paired shows why pairing helps.

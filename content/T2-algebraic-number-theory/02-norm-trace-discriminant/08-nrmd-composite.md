@@ -33,6 +33,9 @@ $$ \operatorname{Tr}_{KL/\mathbb{Q}}(xw \cdot x'w') = \sum_{h,g} \sigma_h(xx')\,
 So the trace matrix of the products is the [[kronecker-product|Kronecker product]] $A \otimes B$ of the two trace matrices $A$ and $B$, of size $k$ and $l$. We have $A \otimes B = (A \otimes I_l)(I_k \otimes B)$. The second factor is block diagonal with $k$ blocks $B$. The first is block diagonal with $l$ blocks $A$ after the same change of order of the rows and of the columns. So the determinant is $\det(A)^l\det(B)^k = d_K^{\,l}d_L^{\,k}$. This is @eq:nrmd-composite.
 :::
 
+::: lean thm:nrmd-composite
+:::
+
 The last part of the proof did not use $\gcd(d_K, d_L) = 1$. So when $[KL : \mathbb{Q}] = kl$, the products always have the discriminant $d_K^{\,l}d_L^{\,k}$, and $d_{KL}$ is a quotient of it by a square. The middle part gives more too: the number $r$ always divides $\gcd(d_K, d_L)$.
 
 ::: example ex:nrmd-i-sqrt5 (The field of i and the square root of 5)

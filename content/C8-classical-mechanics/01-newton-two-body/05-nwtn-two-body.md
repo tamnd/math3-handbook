@@ -12,6 +12,9 @@ The forces are equal and opposite, as Newton's third law says.
 The **reduced mass** of two points with the masses $m_1$ and $m_2$ is $\mu = m_1 m_2/(m_1 + m_2)$, so that $1/\mu = 1/m_1 + 1/m_2$.
 :::
 
+::: lean def:nwtn-reduced-mass
+:::
+
 The reduced mass is smaller than both masses. For a planet and the sun, $\mu$ is close to the mass of the planet.
 
 ::: theorem thm:nwtn-two-body (Reduction of the two-body problem)
@@ -26,6 +29,9 @@ and the energy is $E = \frac12 m \lvert \mathbf{X}' \rvert^2 + \frac12 \mu \lver
 A direct computation checks @eq:nwtn-bodies. Let $\mathbf{G} = -U'(r)\mathbf{x}/r$, so that @eq:nwtn-two-body says $m_1\mathbf{x}_1'' = \mathbf{G}$ and $m_2\mathbf{x}_2'' = -\mathbf{G}$. If these hold, then $m\mathbf{X}'' = \mathbf{G} - \mathbf{G} = \mathbf{0}$ and $\mathbf{x}'' = \mathbf{G}/m_1 + \mathbf{G}/m_2 = \mathbf{G}/\mu$. Conversely, if @eq:nwtn-relative holds, then by @eq:nwtn-bodies $m_1\mathbf{x}_1'' = (m_1 m_2/m) \mathbf{x}'' = \mathbf{G}$ and $m_2\mathbf{x}_2'' = -\mu\mathbf{x}'' = -\mathbf{G}$.
 
 For the energy, put @eq:nwtn-bodies into $\frac12 m_1\lvert\mathbf{x}_1'\rvert^2 + \frac12 m_2\lvert\mathbf{x}_2'\rvert^2$. The mixed terms $\pm (m_1 m_2/m) \mathbf{X}' \cdot \mathbf{x}'$ cancel, and $(m_1 m_2^2 + m_2 m_1^2)/m^2 = \mu$.
+:::
+
+::: lean thm:nwtn-two-body
 :::
 
 In the frame of the center of mass, $\mathbf{X} = \mathbf{0}$, and the two bodies run on copies of the relative orbit, scaled by $m_2/m$ and by $-m_1/m$. So the results of @sec:nwtn-central hold for $\mathbf{x}$, with $\mu$ in place of $m$.

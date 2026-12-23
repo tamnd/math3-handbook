@@ -8,6 +8,9 @@ The extension theorem gives a probability on the paths. The paths themselves the
 Let $S$ be a Polish space, $T$ a nonempty set, $(\mu_J)$ a projective family of laws on the spaces $S^J$, and $\mu$ the probability of @thm:kext-extension. On the probability space $(S^T, \mathcal{B}(S)^{\otimes T}, \mu)$ let $X_t(\omega) = \omega(t)$. The process $(X_t)_{t \in T}$ is the **canonical process** of the family.
 :::
 
+::: lean def:kext-canonical-process
+:::
+
 So the sample point $\omega$ is the path, and the coordinate $X_t = \pi_t$ reads off its value at the time $t$. @fig:kext-canonical shows the coordinate maps.
 
 ::: figure fig:kext-canonical {fig=p4-kext-canonical width=1.0 panels=2}
@@ -26,6 +29,9 @@ Let $S$ be a Polish space, $T$ a nonempty set and $(\mu_J)$ a projective family 
 For the canonical process, $(X_t)_{t \in J} = \pi_J$, so its law is $\mu \circ \pi_J^{-1} = \mu_J$ by @eq:kext-extension. The three cases are the families of @ex:kext-products, @prop:kext-gaussian-consistent and @ex:kext-markov-family.
 :::
 
+::: lean cor:kext-existence
+:::
+
 Part 1 holds for each index set, for example for a coin at each point of $[0, 1]$ (@exr:kext-uncountable-coins). Part 2 with $m = 0$ and $K(s, t) = \min(s, t)$ on $[0, \infty)$ gives a process with the finite-dimensional distributions of Brownian motion (@def:brown-brownian). @sec:kext-countable shows that it says nothing about the continuity of the paths. Part 3 gives a sequence with the right laws, and @sec:kext-ionescu shows that it is a Markov chain with the kernel $P$.
 
 ## One model for each law
@@ -39,6 +45,9 @@ Let $Y$ be a process on $(\Omega, \mathcal{F}, \mathbb{P})$ with the state space
 
 ::: proof
 The processes $Y$ and $X$ have the same finite-dimensional distributions, so $\mu_Y = \mu_X = \mu$ by @prop:kext-fdd-determine. Part 2 is the change of variables formula @thm:pexp-change-variables for the random element $Y$ of $S^T$.
+:::
+
+::: lean prop:kext-unique
 :::
 
 The uniqueness in @thm:kext-extension holds for each measurable space $E$ in place of $S$, by the same proof. Mathlib has this form as `MeasureTheory.IsProjectiveLimit.unique`, for finite measures on a product of measurable spaces. @exr:kext-lean-unique uses it.

@@ -12,6 +12,9 @@ An event is a point $(t, \mathbf{x})$ of $\mathbb{R} \times \mathbb{R}^3$: a tim
 A Galilean transformation is an affine bijection of $\mathbb{R} \times \mathbb{R}^3$ that keeps the time interval between each two events and the distance between each two simultaneous events. These maps form a group under composition, the **Galilean group**.
 :::
 
+::: lean def:nwtn-galilean-group
+:::
+
 Three kinds are easy to see. Let $\mathbf{u}, \mathbf{b} \in \mathbb{R}^3$, $s \in \mathbb{R}$ and $R \in O(3)$. The uniform motion is $g_1(t, \mathbf{x}) = (t, \mathbf{x} + \mathbf{u} t)$, the shift is $g_2(t, \mathbf{x}) = (t + s, \mathbf{x} + \mathbf{b})$, and the rotation is $g_3(t, \mathbf{x}) = (t, R\mathbf{x})$, which may also reflect.
 
 ::: proposition prop:nwtn-galilean-structure (The form of a Galilean transformation)
@@ -26,6 +29,9 @@ A map of the form @eq:nwtn-galilean is affine and keeps time intervals. For two 
 Conversely, an affine map has the form $g(t, \mathbf{x}) = (\alpha t + \mathbf{a} \cdot \mathbf{x} + s, \ B\mathbf{x} + \mathbf{u} t + \mathbf{b})$ with a $3 \times 3$ matrix $B$. If $g$ is Galilean, then $\alpha(t_2 - t_1) + \mathbf{a} \cdot (\mathbf{x}_2 - \mathbf{x}_1) = t_2 - t_1$ for all events, so $\alpha = 1$ and $\mathbf{a} = \mathbf{0}$. For simultaneous events the images are simultaneous at the distance $\lvert B(\mathbf{x}_2 - \mathbf{x}_1) \rvert$. So $\lvert B\mathbf{w} \rvert = \lvert \mathbf{w} \rvert$ for every $\mathbf{w}$, and $B$ is orthogonal.
 
 The parameters are unique: $g(0, \mathbf{0}) = (s, \mathbf{b})$, $g(t, \mathbf{0})$ has the place $\mathbf{u} t + \mathbf{b}$, and $g(0, \mathbf{x})$ the place $R\mathbf{x} + \mathbf{b}$. Finally, $g_1 \circ g_2 \circ g_3 (t, \mathbf{x}) = (t + s, R\mathbf{x} + \mathbf{b} + \mathbf{u}(t + s))$. This is $g$ exactly when the shift uses $\mathbf{b} - \mathbf{u} s$ in place of $\mathbf{b}$.
+:::
+
+::: lean prop:nwtn-galilean-structure
 :::
 
 So the group has $1 + 3 + 3 + 3 = 10$ parameters, and @exr:nwtn-galilean-dimension shows that it is a manifold of dimension 10.
@@ -68,6 +74,9 @@ Let every Galilean transformation map the solutions of @eq:nwtn-newton to soluti
 Let $g$ have the parameters of @eq:nwtn-galilean. The image of a solution is $\mathbf{y}_i(t + s) = R\mathbf{x}_i(t) + \mathbf{u} t + \mathbf{b}$. Then $\mathbf{y}_i' = R\mathbf{x}_i' + \mathbf{u}$ and $\mathbf{y}_i'' = R\mathbf{x}_i''$. Since $\mathbf{y}$ is a solution,
 $$ R \, \mathbf{F}_i(\mathbf{x}, \mathbf{x}', t) = \mathbf{F}_i(R\mathbf{x} + \mathbf{u} t + \mathbf{b}, \ R\mathbf{x}' + \mathbf{u}, \ t + s) . $$
 By @thm:exu-picard-lindelof a solution passes through each $(\mathbf{x}, \mathbf{v})$ at each time $t$, so this holds on the whole set. With $R = I$ and $\mathbf{u} = \mathbf{b} = \mathbf{0}$ we get part 1. With $R = I$, $s = 0$, $\mathbf{u} = \mathbf{0}$ and $\mathbf{b} = -\mathbf{x}_1$, the forces equal their values at the points $\mathbf{x}_j - \mathbf{x}_1$. With $t = 0$, $\mathbf{b} = \mathbf{0}$ and $\mathbf{u} = -\mathbf{v}_1$ the same holds for the velocities. This is part 2. Part 3 is the case $s = 0$, $\mathbf{u} = \mathbf{b} = \mathbf{0}$.
+:::
+
+::: lean prop:nwtn-galilean-invariance
 :::
 
 ::: example ex:nwtn-inertia (One point in empty space)

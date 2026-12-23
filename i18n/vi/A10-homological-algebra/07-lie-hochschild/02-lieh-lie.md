@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie và đại số bao của chúng"
 source: content/A10-homological-algebra/07-lie-hochschild/02-lieh-lie.md
-source_hash: "7a2842cb"
+source_hash: "8f90170d"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Môđun tầm thường $k$ cho *ánh xạ bổ sung* $\varepsilon\colon U(\math
 
 Hệ thức $yx = xy - [x, y]$ đưa mỗi tích về đúng thứ tự, với cái giá là một tích ngắn hơn. Vậy các tích có thứ tự sinh ra cả không gian. Định lý tiếp theo nói rằng không có hệ thức nào khác.
 
-::: theorem thm:lieh-pbw (Poincaré, Birkhoff và Witt)
+::: theorem thm:lieh-pbw (Poincaré, Birkhoff và Witt) {lean="none: chứng minh cần định lý Poincaré Birkhoff Witt, mà Mathlib không có"}
 Cho $x_1, \dots, x_n$ là một cơ sở của $\mathfrak{g}$. Khi đó các tích $x_1^{a_1}x_2^{a_2} \cdots x_n^{a_n}$ với $a_i \geq 0$ là một cơ sở của $U(\mathfrak{g})$.
 :::
 

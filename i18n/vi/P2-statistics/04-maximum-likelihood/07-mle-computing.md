@@ -1,7 +1,7 @@
 ---
 title: Tính ước lượng
 source: content/P2-statistics/04-maximum-likelihood/07-mle-computing.md
-source_hash: "043e6ed0"
+source_hash: "b83a9ba9"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,9 @@ Trong một họ mũ một tham số ở dạng tự nhiên, $-\ell_n''(\eta) = 
 
 ::: proof
 Sai khác một hằng số, $\ell_n(\eta) = \eta \sum_i T(x_i) - nA(\eta)$, nên $-\ell_n''(\eta) = nA''(\eta)$, không phụ thuộc vào dữ liệu. Trung bình của nó là chính nó, và $I_n(\eta) = -E_\eta \ell_n''(\eta) = nA''(\eta)$ theo @thm:mle-information-identity.
+:::
+
+::: lean prop:mle-fisher-scoring
 :::
 
 ## Tham số hình dạng của một phân phối gamma

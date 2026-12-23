@@ -1,7 +1,7 @@
 ---
 title: Nhiều người phục vụ
 source: content/P4-stochastic-processes/06-chains-queues/07-ctq-mmc.md
-source_hash: "0560ef34"
+source_hash: "503798aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ trong đó $1/\pi(0) = \sum_{k=0}^{c-1} a^k/k! + \frac{a^c}{c! \, (1 - \rho)}$. 
 Sau $n$ bước nhảy, trạng thái không vượt quá $Y_0 + n$, nên $q(Y_n) \le \lambda + \mu (Y_0 + n)$ và $R = \sum_n 1/q(Y_n) = \infty$. Theo @thm:ctq-explosion, không có sự bùng nổ. Xích tối giản, nên theo @thm:ctq-invariant, nó hồi quy dương khi và chỉ khi có một phân phối với $\pi Q = 0$. Theo @prop:mkv-birth-death-stationary, một phân phối như vậy có $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda / \mu_j$, và nó tồn tại khi và chỉ khi các tích này có tổng hữu hạn.
 
 Với $k \le c$, tích bằng $a^k / k!$. Với $c < \infty$, mỗi thừa số tiếp theo bằng $\lambda / (c \mu) = \rho$, nên tổng từ $k = c$ trở đi là $\frac{a^c}{c!} \sum_{i \ge 0} \rho^i$. Tổng này hữu hạn khi và chỉ khi $\rho < 1$, và khi đó nó bằng $\frac{a^c}{c! (1 - \rho)}$. Với $c = \infty$, tổng của mọi $a^k/k!$ là $e^a$, nên $\pi(k) = e^{-a} a^k / k!$.
+:::
+
+::: lean prop:ctq-mmc
 :::
 
 Với tổng đài hỗ trợ, $a = 2$, $c = 3$ và $\rho = \frac23$. Vậy $1/\pi(0) = 1 + 2 + 2 + \frac{8}{6} \cdot 3 = 9$, và $\pi = \frac19 (1, 2, 2, \frac43, \frac89, \ldots)$ (@fig:ctq-mmc). Với $c = 1$, mệnh đề cho phân phối hình học của @thm:mkv-mm1.
@@ -60,6 +63,9 @@ $$ \frac{1}{C(c, a)} = 1 + (1 - \rho) \frac{G_{c-1}}{a^c / c!} = 1 + (1 - \rho) 
 và đó là điều cần chứng minh.
 :::
 
+::: lean prop:ctq-erlang-c
+:::
+
 Trong công thức truy hồi, $B_k$ luôn nằm trong $(0, 1]$. Các lũy thừa và giai thừa trong @eq:ctq-erlang-c sẽ bị tràn số khi có vài trăm người phục vụ.
 
 ::: algorithm alg:ctq-erlang (Công thức Erlang và số nhân viên)
@@ -83,6 +89,9 @@ func Agents(a, p float64) int {
     return c
 }
 ```
+:::
+
+::: lean alg:ctq-erlang
 :::
 
 Với tổng đài hỗ trợ, $B_1 = \frac23$, $B_2 = \frac25$ và $B_3 = \frac{4}{19}$, nên $C(3, 2) = \frac{4/19}{9/19} = \frac49$. Mô phỏng của Mục 6.1 cho $0.4441$. Thời gian chờ trung bình là $\frac49 / (1 - \frac23) = \frac43$ phút, và mô phỏng dài cho $1.330$. Xác suất phải chờ hơn $5$ phút là $\frac49 e^{-5/3} \approx 0.0839$, và mô phỏng cho $0.0834$.

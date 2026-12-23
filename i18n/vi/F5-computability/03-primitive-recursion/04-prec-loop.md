@@ -1,7 +1,7 @@
 ---
 title: "Các chương trình LOOP"
 source: content/F5-computability/03-primitive-recursion/04-prec-loop.md
-source_hash: "b8b7331e"
+source_hash: "d8eb6570"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Một **chương trình LOOP** là một danh sách hữu hạn các lệnh trê
 4. $\mathrm{LOOP}\ R_i\ \mathrm{DO}\ Q\ \mathrm{END}$, trong đó $Q$ là một chương trình LOOP, gọi là *thân* của vòng lặp.
 
 Chương trình chạy các lệnh của nó theo thứ tự. Một vòng lặp đọc số $n$ trong $R_i$ khi nó bắt đầu và chạy thân của nó $n$ lần. Một thay đổi của $R_i$ bên trong thân không làm thay đổi $n$. Chương trình *tính* $f \colon \mathbb{N}^k \to \mathbb{N}$ khi, nếu bắt đầu với $x_1, \dots, x_k$ trong $R_1, \dots, R_k$ và $0$ trong mọi thanh ghi khác, nó kết thúc với $f(x)$ trong $R_0$, với mọi $x \in \mathbb{N}^k$.
+:::
+
+::: lean def:prec-loop-program
 :::
 
 *Độ sâu* của một chương trình là số lớn nhất các vòng lặp lồng vào nhau, và bằng $0$ với một chương trình không có vòng lặp. Mọi chương trình LOOP đều dừng, theo quy nạp trên chương trình: một lệnh không có vòng lặp là một bước, và một vòng lặp chạy một chương trình dừng một số lần cố định. Vậy một chương trình LOOP tính một hàm toàn phần với số đối số $k \ge 1$ bất kỳ.

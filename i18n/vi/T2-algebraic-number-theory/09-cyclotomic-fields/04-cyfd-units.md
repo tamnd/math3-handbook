@@ -1,7 +1,7 @@
 ---
 title: "Các đơn vị"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/04-cyfd-units.md
-source_hash: "3d9fe63d"
+source_hash: "e44e236d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Với $p \nmid a$, thương $(1 - \zeta^a)/(1 - \zeta)$ là một đơn vị the
 
 ::: definition def:cyfd-cyclotomic-unit (Đơn vị chia đường tròn)
 Ta gọi **đơn vị chia đường tròn** của $\mathbb{Q}(\zeta_p)$ là một tích của các số $\pm\zeta^k$ và các số $(1 - \zeta^a)/(1 - \zeta)$ với $p \nmid a$, và các nghịch đảo của chúng.
+:::
+
+::: lean def:cyfd-cyclotomic-unit
 :::
 
 ::: example ex:cyfd-units-five (Các đơn vị với $p = 5$)

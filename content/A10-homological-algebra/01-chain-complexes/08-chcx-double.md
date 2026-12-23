@@ -50,7 +50,7 @@ The tests of the package build $1000$ random tensor products and check $D^2 = 0$
 
 The next theorem carries most of the comparisons in this book. It says that exact rows are enough, whatever the columns are.
 
-::: theorem thm:chcx-acyclic-rows (Acyclic rows)
+::: theorem thm:chcx-acyclic-rows (Acyclic rows) {lean="none: the statement uses the acyclicity of the total complex of a double complex with acyclic rows, which Mathlib does not have"}
 Let $C$ be a double complex in an abelian category, and suppose that there are $p_0$ and $q_0$ with $C^{p,q} = 0$ for $p < p_0$ and for $q < q_0$. If every row $C^{\bullet, q}$ is exact, then $\operatorname{Tot}(C)$ is acyclic. The same holds if every column $C^{p, \bullet}$ is exact.
 :::
 
@@ -70,7 +70,7 @@ In the first column the exactness of a row says that $d_I$ is mono, and there th
 
 We turn the theorem into a comparison. For this we put a morphism of complexes into one complex that is exact when the morphism is a quasi-isomorphism.
 
-::: lemma lem:chcx-row-cone (A morphism as a complex)
+::: lemma lem:chcx-row-cone (A morphism as a complex) {lean="none: the proof is long and is left to a later pass"}
 Let $f\colon A \to B$ be a morphism of complexes in an abelian category. Let $E^i = A^{i+1} \oplus B^i$ with $d(a, b) = (-da, fa + db)$. Then $E$ is a complex, and $E$ is acyclic exactly when $f$ is a quasi-isomorphism.
 :::
 
@@ -84,7 +84,7 @@ Conversely, let $f$ be a quasi-isomorphism and $d(a, b) = 0$. Then $da = 0$ and 
 
 Chapter 2 studies this complex under the name of the cone of $f$.
 
-::: corollary cor:chcx-rows-qis (Quasi-isomorphisms on rows)
+::: corollary cor:chcx-rows-qis (Quasi-isomorphisms on rows) {lean="none: the proof needs the acyclicity of the total complex of a double complex with acyclic rows, which Mathlib does not have"}
 Let $f\colon C \to C'$ be a morphism of double complexes that satisfy the hypothesis on zeros in @thm:chcx-acyclic-rows. If $f$ is a quasi-isomorphism on every row, then $\operatorname{Tot}(f)$ is a quasi-isomorphism. The same holds for columns.
 :::
 

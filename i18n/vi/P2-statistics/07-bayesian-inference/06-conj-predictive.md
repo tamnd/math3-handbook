@@ -1,7 +1,7 @@
 ---
 title: "Dự báo"
 source: content/P2-statistics/07-bayesian-inference/06-conj-predictive.md
-source_hash: "bc3d91f5"
+source_hash: "9f1e732f"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ $$ P(Y = j \mid x) = \binom{m}{j} \frac{\mathrm{B}(a + j, b + m - j)}{\mathrm{B}
 Theo định nghĩa,
 $$ P(Y = j \mid x) = \int_0^1 \binom mj p^j (1-p)^{m-j} \frac{p^{a-1}(1-p)^{b-1}}{\mathrm{B}(a, b)} \, dp = \binom mj \frac{\mathrm{B}(a + j, b + m - j)}{\mathrm{B}(a, b)} , $$
 vì tích phân của $p^{a+j-1}(1-p)^{b+m-j-1}$ là $\mathrm{B}(a + j, b + m - j)$. Khi biết $p$, $Y$ có kỳ vọng $mp$ và phương sai $mp(1-p)$. Theo quy tắc tháp, $E(Y \mid x) = m E(p \mid x) = \frac{ma}{a+b}$. Theo công thức phương sai toàn phần, $\operatorname{Var}(Y \mid x) = m E(p(1-p) \mid x) + m^2 \operatorname{Var}(p \mid x)$. Với $E(p(1-p)) = \frac{ab}{(a+b)(a+b+1)}$ và $\operatorname{Var} p = \frac{ab}{(a+b)^2(a+b+1)}$, đây là phương sai đã nêu.
+:::
+
+::: lean prop:conj-beta-binomial-predictive
 :::
 
 So với một phân phối nhị thức với $p = \frac{a}{a+b}$, phương sai có thêm thừa số $\frac{a+b+m}{a+b+1} > 1$. Độ phân tán thêm này đến từ sự bất định về $p$. Khi $a + b \to \infty$ với kỳ vọng cố định, thừa số này dần về 1, và phân phối dự báo dần về phân phối nhị thức.

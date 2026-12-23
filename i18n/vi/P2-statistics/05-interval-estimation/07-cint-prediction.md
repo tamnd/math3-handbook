@@ -1,7 +1,7 @@
 ---
 title: Dự báo và cỡ mẫu
 source: content/P2-statistics/05-interval-estimation/07-cint-prediction.md
-source_hash: "f8651bcf"
+source_hash: "7f98d533"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ là một khoảng dự báo cho $X_{n+1}$ với mức chính xác $1 - \alpha$.
 Giá trị mới $X_{n+1}$ độc lập với $(\bar X_n, S_n^2)$, và $\bar X_n$ độc lập với $S_n^2$ (@thm:sdist-normal-sample). Vậy $X_{n+1} - \bar X_n$ có phân phối chuẩn với trung bình 0 và phương sai $\sigma^2 (1 + \frac1n)$, và nó độc lập với $\frac{(n-1)S_n^2}{\sigma^2} \sim \chi^2(n - 1)$. Theo @def:sdist-t,
 $$ \frac{X_{n+1} - \bar X_n}{S_n \sqrt{1 + 1/n}} \sim t(n - 1) , $$
 với mọi $\mu$ và $\sigma$. Biến cố $|\,\cdot\,| \le t_{n-1,\alpha/2}$ là biến cố trong phát biểu, và xác suất của nó là $1 - \alpha$.
+:::
+
+::: lean prop:cint-prediction
 :::
 
 ::: example ex:cint-sleep-prediction (Một bệnh nhân mới)

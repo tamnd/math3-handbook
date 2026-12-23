@@ -83,6 +83,9 @@ We show that on $E$ the procedure rejects no true null. Let $j$ be the place in 
 For the second claim, the Bonferroni correction rejects the hypotheses with $p_i \le \frac\alpha m$, which come first in the sorted list. Each threshold $\frac{\alpha}{m - j + 1}$ is at least $\frac{\alpha}{m}$, so Holm's procedure does not stop before it has rejected all of them.
 :::
 
+::: lean prop:hyt-holm
+:::
+
 The assumption on the $p_i$ holds by @thm:hyt-p-uniform. This is the **Holm procedure**. The proof uses no independence: the union bound holds for any events. A Go test checks the second claim on 2000 sets of random p-values with a fixed seed.
 
 ::: example ex:hyt-ten-p-values (Ten p-values)

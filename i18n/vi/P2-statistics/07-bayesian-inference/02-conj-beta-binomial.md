@@ -1,7 +1,7 @@
 ---
 title: "Beta và nhị thức"
 source: content/P2-statistics/07-bayesian-inference/02-conj-beta-binomial.md
-source_hash: "71d7051c"
+source_hash: "84879d3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $p \sim \operatorname{Beta}(a, b)$, và cho $K$ khi biết $p$ có phân ph�
 Theo @eq:conj-proportional, với $0 < p < 1$,
 $$ \pi(p \mid k) \propto p^{a-1}(1-p)^{b-1} \cdot \binom{n}{k} p^k (1-p)^{n-k} \propto p^{a+k-1}(1-p)^{b+n-k-1} . $$
 Vế phải là mật độ beta với các tham số $a + k$ và $b + n - k$, sai khác một hằng số. Hai mật độ tỉ lệ với nhau thì bằng nhau, vì tích phân của cả hai đều bằng 1. Một dãy phép thử Bernoulli có $k$ lần thành công có hàm hợp lý $p^k(1-p)^{n-k}$, khác hàm hợp lý nhị thức một thừa số $\binom nk$.
+:::
+
+::: lean thm:conj-beta-binomial
 :::
 
 Phép cập nhật cộng số lần thành công vào $a$ và số lần thất bại vào $b$. Vậy $a$ và $b$ đóng vai trò số lần thành công và thất bại trước đó, và $a + b$ là trọng lượng của tiên nghiệm tính theo đơn vị quan sát. Tiên nghiệm $\operatorname{Beta}(1, 1)$ là phân phối đều, và nó được tính như hai quan sát, mỗi loại một quan sát.
@@ -75,6 +78,9 @@ Với tiên nghiệm đều, sau $k$ lần thành công trong $n$ phép thử đ
 
 ::: proof
 Hậu nghiệm là $\operatorname{Beta}(k + 1, n - k + 1)$, với kỳ vọng $\frac{k+1}{n+2}$. Khi biết $p$ và dữ liệu, phép thử thứ $n + 1$ thành công với xác suất $p$, nên xác suất dự báo là $\int_0^1 p \, \pi(p \mid k) \, dp = E(p \mid k)$.
+:::
+
+::: lean prop:conj-rule-of-succession
 :::
 
 Sau khi 14 trong 20 hạt nảy mầm, quy tắc cho $\frac{15}{22} = 0.682$. Sau $n$ lần thành công trong $n$ phép thử, nó cho $\frac{n+1}{n+2}$, chứ không phải 1. Bài viết năm 1774 của Laplace giải bài toán này cho các phiếu rút từ một chiếc bình với một tỉ lệ phiếu trắng chưa biết [@laplace1774; @stigler1986, Chapter 3]. Quy tắc này giả định một tiên nghiệm đều, và nó chỉ tốt bằng giả định đó.

@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng"
 source: content/A10-homological-algebra/05-ext-tor/04-exto-extensions.md
-source_hash: "6756e8b7"
+source_hash: "b5699fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Dãy $\xi$ cho một cấu xạ nối $\delta\colon \operatorname{Hom}(A, A) \to
 
 Lớp là $0$ đúng khi $1_A$ đến từ $\operatorname{Hom}(A, E)$, tức là khi $\xi$ chẻ ra. Vậy $c(\xi)$ là cản trở đối với việc chẻ ra. Bổ đề tiếp theo tính nó.
 
-::: lemma lem:exto-class (Lớp tính bằng một giải thức)
+::: lemma lem:exto-class (Lớp tính bằng một giải thức) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\varepsilon\colon P \to A$ là một giải thức xạ ảnh. Cho $\lambda\colon P_0 \to E$ thỏa mãn $p\lambda = \varepsilon$, và cho $h\colon P_1 \to B$ là đồng cấu với $ih = \lambda d_1$. Khi đó $hd_2 = 0$ và $c(\xi) = -[h]$.
 :::
 
@@ -30,7 +30,7 @@ Ta có $p\lambda d_1 = \varepsilon d_1 = 0$, nên $h$ tồn tại, và $ihd_2 = 
 
 Không có các dấu của @eq:exto-ext-sign thì lớp là $+[h]$. Đây là nhân tử $\varepsilon_1 = -1$ của @eq:exto-epsilon.
 
-::: theorem thm:exto-extensions (Ext và các mở rộng)
+::: theorem thm:exto-extensions (Ext và các mở rộng) {lean="none: Mathlib có Ext cùng với lớp của một dãy khớp ngắn, nhưng không có song ánh của nhóm Ext thứ nhất với các lớp mở rộng"}
 Ánh xạ $\xi \mapsto c(\xi)$ là một song ánh từ các lớp tương đương của các mở rộng của $A$ bởi $B$ đến $\operatorname{Ext}^1(A, B)$. Các mở rộng chẻ ra đi đến $0$.
 :::
 
@@ -80,13 +80,13 @@ Trong @sec:exto-opening mở rộng $E$ là tích thớ của $0 \to \mathbb{Z} 
 
 $\operatorname{Ext}^1(A, B)$ là một nhóm, nên ta có thể cộng các mở rộng. Baer đã làm điều đó trước khi hàm tử Ext tồn tại.
 
-::: definition def:exto-baer-sum (Tổng Baer)
+::: definition def:exto-baer-sum (Tổng Baer) {lean="none: Mathlib không có tổng Baer của các mở rộng"}
 Cho $\xi$ và $\xi'$ là các mở rộng của $A$ bởi $B$ với các số hạng ở giữa $E$ và $E'$. **Tổng Baer** $\xi + \xi'$ là mở rộng với số hạng ở giữa
 $$ E'' = \{(e, e') \in E \oplus E' : pe = p'e'\} \,/\, \{(ix, -i'x) : x \in B\} , $$ {#eq:exto-baer}
 với $B \to E''$, $x \mapsto [ix, 0]$, và $E'' \to A$, $[e, e'] \mapsto pe$.
 :::
 
-::: theorem thm:exto-baer-sum (Tổng Baer)
+::: theorem thm:exto-baer-sum (Tổng Baer) {lean="none: phát biểu dùng tổng Baer của các mở rộng, mà Mathlib không có"}
 $\xi + \xi'$ là một mở rộng của $A$ bởi $B$, và $c(\xi + \xi') = c(\xi) + c(\xi')$. Vậy các lớp mở rộng lập thành một nhóm abel đẳng cấu với $\operatorname{Ext}^1(A, B)$. Mở rộng chẻ ra là phần tử không của nó, và nghịch đảo của $(E, i, p)$ là $(E, -i, p)$.
 :::
 

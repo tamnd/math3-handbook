@@ -18,6 +18,9 @@ is exact, where the maps are the inclusion, $\alpha \mapsto \alpha\mathcal{O}_K$
 We must show that each kernel is the image of the map before it. This holds at $\mathcal{O}_K^\times$, since the inclusion is injective. At $K^\times$, $\alpha\mathcal{O}_K = \mathcal{O}_K$ holds exactly when $\alpha$ and $\alpha^{-1}$ are in $\mathcal{O}_K$. At $\mathcal{I}_K$, the kernel of the last map consists of the principal fractional ideals by the definition of $\operatorname{Cl}(K)$, and the last map is surjective.
 :::
 
+::: lean prop:idfn-exact
+:::
+
 So the step from numbers to ideals loses the units, and it gains the classes. A number is known from its ideal up to a unit. An ideal comes from a number exactly when its class is $1$. The two ends of @eq:idfn-exact are the two obstacles of @sec:idfn-dedekind.
 
 ::: lemma lem:idfn-power-principal (When a power is principal)
@@ -26,6 +29,9 @@ Let $\mathfrak{a}$ be a nonzero fractional ideal and let $\mathfrak{a}^m$ be pri
 
 ::: proof
 We have $[\mathfrak{a}]^m = 1$, so the order $e$ of $[\mathfrak{a}]$ divides $m$. In a finite group $e$ also divides the order of the group. If this order is prime to $m$, then $e = 1$.
+:::
+
+::: lean lem:idfn-power-principal
 :::
 
 This is the step that the wrong proof missed. In $\mathbb{Z}[\sqrt{-5}]$ the class group has order $2$ (A7, @prop:dede-class-z-sqrt-5), and $2$ is prime to $3$. So there an ideal with a principal cube is principal, and the proof for $y^2 + 5 = x^3$ can be repaired.

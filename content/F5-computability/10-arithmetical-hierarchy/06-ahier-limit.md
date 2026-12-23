@@ -8,6 +8,9 @@ A second description of the $\Delta_2$ sets needs no oracle: a program guesses, 
 A total function $f \colon \mathbb{N} \to \mathbb{N}$ is **limit computable** if there is a total computable $g \colon \mathbb{N}^2 \to \mathbb{N}$ with $f(x) = \lim_{s \to \infty} g(x, s)$ for every $x$. A set is limit computable if its indicator function is.
 :::
 
+::: lean def:ahier-limit-computable
+:::
+
 The halting set is limit computable. Let $g(e, s) = 1$ if $P_e$ halts on $e$ within $s$ steps, and $g(e, s) = 0$ otherwise. The guess changes at most once, and its limit is $\chi_K(e)$.
 
 ::: theorem thm:ahier-limit (Limit lemma) {lean="none: the proof needs the use principle, which this library has not stated yet"}

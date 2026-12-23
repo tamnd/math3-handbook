@@ -30,6 +30,9 @@ If $f_k \ne 0$ and $\gamma^2 < 2\nu_k^2$, this is largest at $\Omega = \sqrt{\nu
 3. For each $k$ the equation @eq:sosc-forced-modes has a periodic solution with the amplitude @eq:sosc-amplitude, by the formula @eq:lsys-amplitude times $\lvert f_k\rvert$. Two solutions differ by a solution of $y'' + \gamma y' + \nu_k^2y = 0$. Its characteristic roots have negative real parts, since $\gamma > 0$ and $\nu_k^2 > 0$, so the difference tends to $0$. A periodic function that tends to $0$ is $0$, so there is only one periodic solution. The place of the maximum is part of @prop:lsys-resonance.
 :::
 
+::: lean prop:sosc-forced
+:::
+
 At resonance without friction the solution grows like $t$. In a real system the friction or the nonlinear terms stop the growth.
 
 ## Two masses

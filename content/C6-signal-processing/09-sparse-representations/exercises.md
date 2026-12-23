@@ -86,6 +86,9 @@ Repeat the experiment of @fig:sprs-recovery for $k = 1, \dots, 30$. Print the sh
 Prove in Lean that $\big( \sum_{i=1}^n x_i \big)^2 \le n \sum_{i=1}^n x_i^2$ for real numbers. Where does this chapter use the inequality?
 :::
 
+::: lean exr:sprs-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why a recording of a clap and a recording of a flute need different bases, and how one dictionary can serve for both.

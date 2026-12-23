@@ -47,6 +47,9 @@ func Generations(draw func() int, n, limit int) []int {
 ```
 :::
 
+::: lean alg:brp-simulate
+:::
+
 The table and the picture raise the questions of this chapter. What is the probability that a line dies out, and how long does it take? How large is a line that survives, and is $1.1451^n$ the right measure for it? How many men does a line have in all if it dies out? At the end of the chapter the individuals are infected people, their children are the people that they infect, and extinction is good news.
 
 ::: check chk:brp-opening

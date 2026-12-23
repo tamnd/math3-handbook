@@ -1,14 +1,14 @@
 ---
 title: "Độ dài của một giải thức"
 source: content/A10-homological-algebra/03-resolutions/07-resl-length.md
-source_hash: "bc306173"
+source_hash: "7c42c332"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Bổ đề Schanuel
 
-::: proposition prop:resl-schanuel (Bổ đề Schanuel)
+::: proposition prop:resl-schanuel (Bổ đề Schanuel) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $0 \to K \to P \to M \to 0$ và $0 \to K' \to P' \to M \to 0$ là các dãy khớp trong một phạm trù abel, với $P$ và $P'$ xạ ảnh. Khi đó $K \oplus P' \cong K' \oplus P$.
 :::
 
@@ -20,7 +20,7 @@ Tích thớ $W$ của hai toàn cấu. Hàng có màu và cột có màu là kh�
 
 ## Chiều
 
-::: definition def:resl-syzygy (Syzygy)
+::: definition def:resl-syzygy (Syzygy) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $P$ là một giải thức xạ ảnh của $M$. Đặt $\Omega_0(P) = M$, $\Omega_1(P) = \ker \varepsilon$ và $\Omega_n(P) = \ker d_{n-1}$ với $n \geq 2$. Với các môđun, $\Omega_n(P)$ là **môđun syzygy** thứ $n$ của $M$ trong giải thức $P$.
 :::
 
@@ -32,7 +32,7 @@ Các hàng $0 \to \Omega_{n+1}(P) \to P_n \to \Omega_n(P) \to 0$ là khớp vớ
 
 Vậy $\operatorname{pd} M = 0$ đúng khi $M$ là xạ ảnh, và $\operatorname{pd} 0 = 0$. Một giải thức ngắn cho một cận trên. Định lý tiếp theo nói rằng một giải thức là đủ để quyết định.
 
-::: theorem thm:resl-syzygy (Một giải thức quyết định)
+::: theorem thm:resl-syzygy (Một giải thức quyết định) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{A}$ là một phạm trù abel có đủ vật xạ ảnh, $M$ là một vật và $n \geq 0$. Các khẳng định sau tương đương.
 
 1. $\operatorname{pd} M \leq n$.
@@ -66,7 +66,7 @@ Trên $\mathbb{Z}$ ta có $\operatorname{id} \mathbb{Z} = 1$ và $\operatorname{
 
 Lấy một vành địa phương $R$ là một đại số hữu hạn chiều trên một trường $k$, với $R/\mathfrak{m} = k$ với iđêan tối đại $\mathfrak{m} = J(R)$. Một giải thức tự do $P$ với các số hạng có hạng hữu hạn là *tối tiểu* khi $d_n(P_n) \subseteq \mathfrak{m}P_{n-1}$ với mọi $n \geq 1$.
 
-::: proposition prop:resl-minimal-free (Giải thức tự do tối tiểu)
+::: proposition prop:resl-minimal-free (Giải thức tự do tối tiểu) {lean="none: phát biểu dùng các giải thức tự do tối tiểu trên một vành địa phương, mà Mathlib không có"}
 Cho $R$ là một đại số như vậy và $M$ là một môđun hữu hạn sinh.
 
 1. $M$ có một giải thức tự do tối tiểu $P$.

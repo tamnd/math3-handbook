@@ -1,7 +1,7 @@
 ---
 title: "Các phức không bị chặn"
 source: content/A10-homological-algebra/12-derived-categories/05-dcat-unbounded.md
-source_hash: "d79de0e4"
+source_hash: "de5cf251"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Theo @thm:chcx-hom-cohomology điều này nói rằng mọi cấu xạ $N \to I
 Cho $C$ là phức trên $\mathbb{Z}/4$ với $C^i = \mathbb{Z}/4$ và $d^i = 2$ với mọi $i \in \mathbb{Z}$. Các số hạng của nó là tự do. Theo @prop:chcx-not-contractible nó là acyclic, và $1_C$ không đồng luân với $0$. Vậy $C$ không K-xạ ảnh và cũng không K-nội xạ. Trong $\mathsf{D}(\mathbb{Z}/4)$ nó là một vật không, nhưng $C \otimes \mathbb{Z}/2$ có đối đồng điều ở mọi bậc. Vậy không được tính một hàm tử dẫn xuất bằng $C$.
 :::
 
-::: lemma lem:dcat-k-closure (Tính đóng)
+::: lemma lem:dcat-k-closure (Tính đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các phức K-xạ ảnh gồm các $R$-môđun đóng đối với phép dịch chuyển, tổng trực tiếp và hạng tử trực tiếp. Nếu hai vật của một tam giác phân biệt trong $\mathsf{K}(R)$ là K-xạ ảnh, thì vật thứ ba cũng vậy. Một tựa đẳng cấu giữa các phức K-xạ ảnh là một tương đương đồng luân. Điều tương tự đúng với các phức K-nội xạ, với tích thay cho tổng trực tiếp.
 :::
 
@@ -30,7 +30,7 @@ Cho $N$ là acyclic. Hàm tử $\operatorname{Hom}_{\mathsf{K}(R)}(-, N)$ gửi 
 
 ## Mọi phức môđun đều có giải thức
 
-::: theorem thm:dcat-unbounded (Giải thức không bị chặn)
+::: theorem thm:dcat-unbounded (Giải thức không bị chặn) {lean="none: chứng minh cần các giải thức K-nội xạ của các phức không bị chặn, mà Mathlib không có"}
 Cho $X$ là một phức $R$-môđun bất kỳ.
 
 1. Có một tựa đẳng cấu $P \to X$ từ một phức K-xạ ảnh có các số hạng xạ ảnh.
@@ -63,7 +63,7 @@ $$ \operatorname{Hom}_{\mathsf{D}(R)}(X, Y[n]) \cong H^n\operatorname{Hom}^\bull
 
 Phần 2 dùng việc tích của các môđun là khớp. Với các bó điều này sai, nên chứng minh này không dùng được ở đó. Khẳng định vẫn đúng, với những chứng minh khác.
 
-::: theorem thm:dcat-spaltenstein (Bó và phạm trù Grothendieck)
+::: theorem thm:dcat-spaltenstein (Bó và phạm trù Grothendieck) {lean="none: chứng minh cần các giải thức K-nội xạ của các phức không bị chặn, mà Mathlib không có"}
 1. Cho $\mathcal{O}$ là một bó vành trên một không gian. Mọi phức gồm các bó $\mathcal{O}$-môđun có một tựa đẳng cấu đến một phức K-nội xạ.
 2. Điều tương tự đúng với mọi phức trong một phạm trù Grothendieck.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Khung"
 source: content/C6-signal-processing/06-time-frequency/04-tfrq-frames.md
-source_hash: "bd13f6f2"
+source_hash: "cc9bb0bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ \varphi_1 = (1, 0) , \qquad \varphi_2 = \Big( {-\tfrac12}, \tfrac{\sqrt3}{2} 
 Cho $\mathcal{H} \neq \{0\}$ là một không gian Hilbert và $I$ là một tập đếm được. Một họ $(\varphi_n)_{n \in I}$ trong $\mathcal{H}$ là một **khung của không gian Hilbert** nếu có các số $0 < A \le B < \infty$ với
 $$ A \lVert f \rVert^2 \le \sum_{n \in I} |\langle \varphi_n, f \rangle|^2 \le B \lVert f \rVert^2 \quad \text{với mọi } f \in \mathcal{H} . $$ {#eq:tfrq-frame}
 Các số $A$ và $B$ là các cận của khung. Nếu có thể chọn $A = B$, khung là một **khung chặt**.
+:::
+
+::: lean def:tfrq-frame
 :::
 
 Một cơ sở trực chuẩn là một khung chặt với $A = 1$. Ba vectơ ở trên là một khung chặt với $A = \frac32$. Bảng của @def:tfrq-discrete-stft, với một bản ghi có chu kỳ $L$, chứa các tích trong $\langle \varphi_{m, k}, x \rangle$ với $\varphi_{m, k}[n] = \overline{w[n - mH]} \, e^{2\pi i k (n - mH)/N}$. Với các số $c[n]$ của @sec:tfrq-discrete, các vectơ này có các cận $N \min c$ và $N \max c$. Họ $e_1, \frac12 e_2, \frac13 e_3, \dots$ trong $\ell^2$ không phải là một khung, dù chỉ có $0$ trực giao với tất cả các vectơ của họ: hệ số của $e_n$ có bình phương $\frac{1}{n^2}$, nên không $A > 0$ nào thỏa mãn.

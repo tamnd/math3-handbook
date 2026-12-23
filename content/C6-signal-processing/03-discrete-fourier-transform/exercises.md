@@ -96,6 +96,9 @@ Solve $T_N x = b$ with the entries $0.9^{\lvert j-k \rvert}$ for $N = 64$, $256$
 In Mathlib the transform of `x : ZMod N → ℂ` is `ZMod.dft x`, the sum @eq:fftp-dft without a factor. Prove in Lean that the transform of the transform is $N\, x[-n]$, by the lemma `ZMod.dft_dft`. Deduce that four transforms in a row give $N^2 x$. What are the possible eigenvalues of the matrix of the transform?
 :::
 
+::: lean exr:fftp-lean
+:::
+
 ## Talk about it
 
 - A friend adds zeros to a record until it is 16 times longer and says: "Now my resolution is 16 times better." What is true in this sentence, and what is not?

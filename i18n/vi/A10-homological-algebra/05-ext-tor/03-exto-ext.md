@@ -1,7 +1,7 @@
 ---
 title: "Ext"
 source: content/A10-homological-algebra/05-ext-tor/03-exto-ext.md
-source_hash: "ff928b89"
+source_hash: "064995d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ 0 \to \operatorname{Hom}(M'', N) \to \operatorname{Hom}(M, N) \to \operatorna
 
 ## Tính cân bằng và dấu
 
-::: theorem thm:exto-ext-balance (Tính cân bằng của Ext)
+::: theorem thm:exto-ext-balance (Tính cân bằng của Ext) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $N \to I$ là một giải thức nội xạ, và cho $P \to M$ là một giải thức xạ ảnh. Khi đó
 $$ \operatorname{Hom}(M, I) \to \operatorname{Hom}^\bullet(P, I) \leftarrow \operatorname{Hom}^\bullet(P, N) $$ {#eq:exto-ext-balance}
 là các tựa đẳng cấu. Vậy $\operatorname{Ext}^i(M, N) \cong H^i(\operatorname{Hom}^\bullet(P, N)) = \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(P, N[i])$ với mọi $i$, tự nhiên theo $M$ và $N$, và các đẳng cấu giao hoán với cả hai cấu xạ $\delta$.
@@ -97,7 +97,7 @@ Một giải thức xạ ảnh của $M$ có độ dài không quá $n$ cho $\op
 Phần 2 là khẳng định đối ngẫu, với một giải thức nội xạ của $N$.
 :::
 
-::: corollary cor:exto-pid (Ext trên một miền iđêan chính)
+::: corollary cor:exto-pid (Ext trên một miền iđêan chính) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $R$ là một miền iđêan chính. Khi đó $\operatorname{Ext}_R^i(M, N) = 0$ với mọi $i \geq 2$ và mọi môđun, và mỗi môđun con của một môđun xạ ảnh là xạ ảnh.
 :::
 
@@ -109,7 +109,7 @@ Nhúng $N$ vào một môđun nội xạ $I^0$. Môđun này chia được, nên
 
 Với một nhóm hữu hạn sinh $A$, nhóm $\operatorname{Ext}^1(A, \mathbb{Z})$ là hữu hạn. Với $\mathbb{Q}$ nó rất lớn.
 
-::: proposition prop:exto-ext-q-z (Ext của các số hữu tỉ và các số nguyên)
+::: proposition prop:exto-ext-q-z (Ext của các số hữu tỉ và các số nguyên) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Có một dãy khớp $0 \to \mathbb{Q} \to \operatorname{Hom}(\mathbb{Q}, \mathbb{Q}/\mathbb{Z}) \to \operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z}) \to 0$. Nhóm $\operatorname{Ext}_{\mathbb{Z}}^1(\mathbb{Q}, \mathbb{Z})$ là một không gian vectơ trên $\mathbb{Q}$ có lực lượng continuum. Vậy nó đẳng cấu với nhóm $\mathbb{R}$.
 :::
 

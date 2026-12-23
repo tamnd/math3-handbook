@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/01-register-machines/exercises.md
-source_hash: "340f53f2"
+source_hash: "2b768edc"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,4 +98,7 @@ Dùng gói Go `examples/F5/regm`, với `go test ./F5/regm` từ `examples`, ho�
 
 ::: exercise exr:rgm-lean {level=2 lean=true}
 Mathlib mã hóa các cặp bằng `Nat.pair` và `Nat.unpair`. Chứng minh trong Lean rằng `Nat.unpair (Nat.pair 3 5) = (3, 5)`, bằng bổ đề `Nat.unpair_pair`, và rằng `Nat.pair 3 5 = 28`, bằng `decide`. Sau đó chứng minh rằng `Nat.pair` là một song ánh, từ `Nat.unpair_pair` và `Nat.pair_unpair`.
+:::
+
+::: lean exr:rgm-lean
 :::

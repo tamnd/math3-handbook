@@ -32,6 +32,9 @@ In a finite category the definition is a finite test, and `fincat` runs it.
 3. return "a monomorphism"
 :::
 
+::: lean alg:cat-mono-epi
+:::
+
 ```go file=examples/F6/fincat/fincat.go region=mono
 for g := range c.Src {
     for h := range c.Src {

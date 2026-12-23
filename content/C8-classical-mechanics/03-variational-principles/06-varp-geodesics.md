@@ -48,6 +48,9 @@ Let $E$ be a number, and let $Q_E = \{p \in Q : U(p) < E\}$, an open subset of $
 $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
 :::
 
+::: lean def:varp-jacobi-metric
+:::
+
 ::: theorem thm:varp-jacobi-metric (Motions of one energy are geodesics)
 Let $\gamma \colon [a, b] \to Q_E$ be a smooth curve with $\frac12\lvert\gamma'(t)\rvert_g^2 + U(\gamma(t)) = E$ for all $t$. Then $\gamma$ is a motion of the natural system if and only if $\gamma$ is stationary for the length of the Jacobi metric $g_E$.
 :::

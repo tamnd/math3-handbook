@@ -6,7 +6,7 @@ title: A tower of fields
 
 Let $k \subseteq L \subseteq M$ be fields, and let $M/k$ and $L/k$ be finite Galois extensions. Put $G = \operatorname{Gal}(M/k)$ and $N = \operatorname{Gal}(M/L)$. Then $N$ is normal in $G$, and $Q = G/N$ is $\operatorname{Gal}(L/k)$. The group $G$ acts on $A = M^\times$, and $A^N = L^\times$. By @thm:grco-hilbert-90 the group $H^1(N, M^\times)$ is $0$. This is the row $q = 1$ of the page, so we are in the situation of @cor:grss-inflation-restriction with $n = 2$. Recall that $\operatorname{Br}(L/k)$ is the subgroup of the Brauer group $\operatorname{Br}(k)$ of the classes that become trivial over $L$, and that it is $H^2(Q, L^\times)$ by @thm:grco-brauer.
 
-::: proposition prop:grss-brauer (Brauer groups in a tower)
+::: proposition prop:grss-brauer (Brauer groups in a tower) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 There is an exact sequence
 $$ 0 \to \operatorname{Br}(L/k) \to \operatorname{Br}(M/k) \to \operatorname{Br}(M/L)^Q \xrightarrow{\ d_3\ } H^3(Q, L^\times) \to H^3(G, M^\times) . $$ {#eq:grss-brauer}
 The first map is the inclusion, and the second one sends the class of $B$ to the class of $B \otimes_k L$. An element $x \in Q$ acts on $\operatorname{Br}(M/L)$ in this way: it sends the class of $B$ to the class of the same ring $B$, in which $a \in L$ now acts as $x^{-1}(a)$ did.

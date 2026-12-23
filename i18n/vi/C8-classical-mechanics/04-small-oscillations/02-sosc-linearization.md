@@ -1,7 +1,7 @@
 ---
 title: "Tuyến tính hóa"
 source: content/C8-classical-mechanics/04-small-oscillations/02-sosc-linearization.md
-source_hash: "e290fec4"
+source_hash: "ce2c55a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ (T_0)_{ij} = g_{ij}(0) , \qquad (U_0)_{ij} = \frac{\partial^2 U}{\partial q^i
 Các phần bậc hai của động năng và của thế năng tại $p$ là
 $$ T_2(v) = \tfrac12\, v \cdot T_0v , \qquad U_2(q) = \tfrac12\, q \cdot U_0q . $$ {#eq:sosc-quadratic}
 Hàm $L_2(q, v) = T_2(v) - U_2(q)$ là Lagrangian tuyến tính hóa tại $p$.
+:::
+
+::: lean def:sosc-quadratic-parts
 :::
 
 Ở đây $q$ và $v$ là các cột gồm $n$ số. Ma trận $T_0$ luôn xác định dương. Ma trận $U_0$ chỉ đối xứng.
@@ -37,6 +40,9 @@ $$ T_0q'' + U_0q = 0 . $$ {#eq:sosc-linear}
 
 ::: proof
 Theo @eq:lagm-natural-equations trường là $Z(q, v) = (v, a(q, v))$ với $G(q)a = -\nabla U(q) - b(q, v)$. Ở đây $G = (g_{ij})$, $\nabla U$ là cột các đạo hàm riêng, và mỗi phần tử của $b$ là một tổng các số hạng $b_{jk}(q)v^jv^k$. Đạo hàm của $b$ tại $(0, 0)$ bằng $0$, vì $b$ là bậc hai theo $v$. Lấy đạo hàm $G(q)a = -\nabla U(q) - b$ tại $(0, 0)$, nơi $a = 0$. Khi đó đạo hàm của $a$ theo hướng $(\delta q, \delta v)$ là nghiệm $\delta a$ của $G(0)\,\delta a = -U_0\,\delta q$. Vì $G(0) = T_0$, đây là @eq:sosc-first-order. Các phương trình Lagrange của $L_2$ là $\frac{d}{dt}(T_0q') = -U_0q$, tức là @eq:sosc-linear.
+:::
+
+::: lean prop:sosc-linearized
 :::
 
 Vậy ta có thể tuyến tính hóa các phương trình chuyển động, hoặc giữ phần bậc hai của $L$. Cách thứ hai ngắn hơn, vì nó không cần các phương trình chuyển động.

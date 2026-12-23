@@ -1,7 +1,7 @@
 ---
 title: Đơn cấu và toàn cấu
 source: content/F6-category-theory/01-categories/05-cat-mono-epi.md
-source_hash: "c7b519d6"
+source_hash: "13c62590"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,6 +34,9 @@ Trong một phạm trù hữu hạn, định nghĩa là một phép kiểm tra h
 1. với mỗi cặp $g \neq h$ gồm các cấu xạ có cùng nguồn và có đích là nguồn của $m$
 2. | nếu $m \circ g = m \circ h$, trả về “không phải đơn cấu”
 3. trả về “là đơn cấu”
+:::
+
+::: lean alg:cat-mono-epi
 :::
 
 ```go file=examples/F6/fincat/fincat.go region=mono

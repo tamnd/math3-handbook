@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N7-functional-analysis/00-front/01-n7-how-to-use.md
-source_hash: "0b830ba0"
+source_hash: "64c62206"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong N6 Độ đo và A2 Đại số tuyến tính nâng cao. Nó cũng dành cho những người lớn tự học. Đây là cuốn sách giải tích thứ hai của năm thứ ba, sau N6. N8 Giải tích Fourier, N15 Hàm nhiều biến phức, N16 Lý thuyết ergodic và N20 Lý thuyết độ đo hình học bắt đầu từ cuốn sách này. P6 Giải tích ngẫu nhiên, P8 Xác suất nhiều chiều, C17 Giải tích lồi, F22 Khai thác chứng minh và X6 Toán học cô đặc cũng bắt đầu từ nó.
+Cuốn sách dành cho sinh viên năm thứ ba đại học đã học xong N6 Độ đo và A2 Đại số tuyến tính nâng cao. Nó cũng dành cho những người lớn tự học. Đây là cuốn sách giải tích thứ hai của năm thứ ba, sau N6. N8 Giải tích Fourier, N15 Hàm nhiều biến phức và N16 Lý thuyết ergodic bắt đầu từ cuốn sách này, và N20 Lý thuyết độ đo hình học dùng đến nó. P6 Giải tích ngẫu nhiên, P8 Xác suất nhiều chiều, C17 Giải tích lồi, F22 Khai thác chứng minh và X6 Toán học cô đặc cũng bắt đầu từ nó.
 
 Bạn cần phần lõi của N6 và các Chương 7, 8, 9 và 12 của nó, như N6 nói trong lộ trình tới cuốn sách này. Các chương đó cho các không gian $L^p$ với bất đẳng thức Hölder, định lý hình chiếu trong $L^2$, định lý Radon-Nikodym, và biểu diễn Riesz của các phiếm hàm trên $C(K)$ bằng các độ đo. Bạn cần lộ trình giải tích của A2, các Chương 1 đến 6, 8, 9 và 13. Lộ trình đó cho không gian đối ngẫu và không gian song đối ngẫu, tích trong và toán tử liên hợp, định lý phổ cho các toán tử chuẩn tắc, cùng chuẩn và bán kính phổ của ma trận.
 

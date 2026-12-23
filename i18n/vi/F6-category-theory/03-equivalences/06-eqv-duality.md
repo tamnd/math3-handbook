@@ -1,7 +1,7 @@
 ---
 title: Các đối ngẫu
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "ed52b416"
+source_hash: "30adeb8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,6 +71,9 @@ Khi viết các tập con thành mặt nạ bit, nghịch ảnh là một vòng 
 1. với mỗi tập con $S$ của $\{0, \dots, n - 1\}$, viết thành một mặt nạ từ $0$ đến $2^n - 1$
 2. | với mỗi $i$ từ $0$ đến $m - 1$
 3. | | nếu $f(i) \in S$, đưa $i$ vào $f^{-1}(S)$
+:::
+
+::: lean alg:eqv-boolean
 :::
 
 ```go file=examples/F6/equiv/equiv.go region=boolean

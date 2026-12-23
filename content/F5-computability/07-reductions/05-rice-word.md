@@ -12,6 +12,9 @@ Let $\Sigma$ be a finite alphabet.
 3. The **word problem for semigroups** asks, for a Thue system and two words $x$ and $y$, whether $x \sim y$.
 :::
 
+::: lean def:rice-thue-system
+:::
+
 The relation $\sim$ is an equivalence relation, and $x \sim y$ implies $z x z' \sim z y z'$. So the classes of nonempty words form a semigroup under concatenation, the semigroup with generators $\Sigma$ and relations $u = v$. Every finitely presented semigroup arises this way, and $x \sim y$ says that $x$ and $y$ are the same element.
 
 ## The system of a machine

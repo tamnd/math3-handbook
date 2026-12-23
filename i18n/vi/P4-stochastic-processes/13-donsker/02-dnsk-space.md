@@ -1,7 +1,7 @@
 ---
 title: "Không gian các quỹ đạo liên tục"
 source: content/P4-stochastic-processes/13-donsker/02-dnsk-space.md
-source_hash: "d1f224a3"
+source_hash: "0b630f6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,6 +45,9 @@ Với mỗi $n$, cho $X_n$ và $Y_n$ là các phần tử ngẫu nhiên của m�
 Không gian này khả li, nên $d(X_n, Y_n)$ là một biến ngẫu nhiên. Cho $f$ bị chặn bởi $c$ và Lipschitz với hằng số $L$. Với mỗi $\varepsilon > 0$,
 $$ \lvert \mathbb{E} f(X_n) - \mathbb{E} f(Y_n) \rvert \le L \varepsilon + 2c \, \mathbb{P}\big(d(X_n, Y_n) > \varepsilon\big) . $$
 Vậy giới hạn trên của vế trái nhiều nhất là $L \varepsilon$ với mỗi $\varepsilon$, nên nó bằng $0$. Do đó $\mathbb{E} f(Y_n) \to \mathbb{E} f(X)$ với mỗi hàm Lipschitz bị chặn $f$. Đây là phần 2 của @thm:wconv-portmanteau.
+:::
+
+::: lean lem:dnsk-close
 :::
 
 ::: check chk:dnsk-space

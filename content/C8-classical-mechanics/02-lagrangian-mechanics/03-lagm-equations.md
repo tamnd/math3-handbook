@@ -27,6 +27,9 @@ $$ \frac{d}{dt}\frac{\partial T}{\partial v^i} = m\mathbf{x}'' \cdot \frac{\part
 By the chain rule $\nabla U \cdot \partial\mathbf{X}/\partial q^i = \partial U/\partial q^i$, and $\partial U/\partial v^i = 0$. Add the two results to get @eq:lagm-identity. The last statement is part 3 of @thm:lagm-dalembert, at each fixed time for a moving constraint.
 :::
 
+::: lean prop:lagm-lagrange-equations
+:::
+
 The equations @eq:lagm-lagrange are **Lagrange's equations**. They need no constraint force and no acceleration. If other forces $\mathbf{F}_1$ act that have no potential, the same proof puts $\mathbf{F}_1 \cdot \partial\mathbf{X}/\partial q^i$ on the right side.
 
 The method has four steps. Choose coordinates $q$. Compute the positions, then the velocities, then $T$ and $U$. Set $L = T - U$. Write one equation for each coordinate.

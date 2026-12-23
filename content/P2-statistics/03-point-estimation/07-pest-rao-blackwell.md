@@ -75,6 +75,9 @@ Let $T$ be a complete sufficient statistic, and let $\psi(T)$ be an unbiased est
 Let $\delta$ be any unbiased estimator of $g(\theta)$ with a finite variance, and let $\delta^* = E(\delta \mid T)$, a function of $T$. By @thm:pest-rao-blackwell, $\delta^*$ is unbiased and $\operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$. Both $\delta^*$ and $\psi(T)$ are unbiased functions of $T$, so $E_\theta\big( \delta^* - \psi(T) \big) = 0$ for all $\theta$. Completeness gives $\delta^* = \psi(T)$ with probability 1. Hence $\operatorname{Var}_\theta \psi(T) = \operatorname{Var}_\theta \delta^* \le \operatorname{Var}_\theta \delta$ for every $\theta$. If equality holds for every $\theta$, then part 3 of @thm:pest-rao-blackwell gives $\delta = \delta^* = \psi(T)$ with probability 1.
 :::
 
+::: lean thm:pest-lehmann-scheffe
+:::
+
 The theorem [@lehmann1950] gives a recipe: find a complete sufficient statistic $T$, then solve $E_\theta \psi(T) = g(\theta)$, or condition any unbiased estimator on $T$.
 
 ::: example ex:pest-umvu-cases

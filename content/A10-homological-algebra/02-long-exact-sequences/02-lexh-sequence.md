@@ -22,7 +22,7 @@ It commutes, since $f$ and $g$ are morphisms of complexes. The upper row consist
 
 To compute, we need $\delta$ in terms of cocycles. A morphism $c\colon X \to C^i$ with $dc = 0$ has a class $[c]\colon X \to H^i(C)$. After a cover every morphism $X \to H^i(C)$ is of this form, since $Z^i(C) \to H^i(C)$ is epi.
 
-::: proposition prop:lexh-delta-formula (The connecting morphism on cocycles)
+::: proposition prop:lexh-delta-formula (The connecting morphism on cocycles) {lean="none: the proof is long and is left to a later pass"}
 Let $c\colon X \to C^i$ satisfy $dc = 0$. Let $p\colon Y \to X$ be a cover, and let $b\colon Y \to B^i$ and $a\colon Y \to A^{i+1}$ satisfy
 $$ gb = cp, \qquad fa = db . $$ {#eq:lexh-chase}
 Then $da = 0$ and $\delta[c]p = [a]$. For every $c$ there are such $p$, $b$ and $a$, and these equations determine $\delta$.

@@ -4451,6 +4451,84 @@ Words of the running text:
 | sampling; sample | việc lấy mẫu; mẫu |
 | sum-free set; entropy; martingale | tập không chứa tổng, as in D1; entropy; martingale |
 
+### 5.35 Geometric measure theory (N20)
+
+These words were decided from the plan (docs/plan/73_n20.md) and compared with the front and back matter of N20, with the registry and with the pages of N6, N7, N11 and G4. They hold for the whole volume. The words of N3, N6, N7, N9, N11, A2 and G4 stay. When a chapter makes a word a registry concept, the registry term rules.
+
+These words have no firm source and wait for a native reader (#2560): current, comass, tilt excess, calibration, sub-calibration, blow-up at a point, purely unrectifiable, isodiametric, coarea, essential boundary and beta number. The first use of each in the volume has the English word in brackets.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| rectifiable; $m$-rectifiable; rectifiability | khả trường, the registry word for a curve, now for a set of any whole dimension; $m$-khả trường; tính khả trường. Chapter 4 says at the definition that the word does not speak of length only |
+| purely unrectifiable | thuần túy không khả trường |
+| current; integral current; normal current; rectifiable current | dòng, from the French courant; dòng nguyên; dòng chuẩn tắc; dòng khả trường. Never dòng điện, and dòng alone for a flow does not occur in N20 |
+| varifold; weight of a varifold | varifold, as in English; độ đo trọng lượng |
+| mass; point mass; to lose mass | khối lượng; khối lượng điểm; mất khối lượng |
+| comass; $m$-vector; simple $m$-vector | đối khối lượng; $m$-vectơ; $m$-vectơ đơn |
+| flat norm; flat convergence | chuẩn phẳng; hội tụ phẳng. The cut norm of D7 is chuẩn lát cắt |
+| slice (of a current); slicing | lát cắt của dòng; phép cắt lát |
+| density (of a measure, of a set at a point); upper, lower density | mật độ; mật độ trên, mật độ dưới |
+| perimeter; relative perimeter; set of finite perimeter | chu vi, the registry word of the school volumes, in every dimension; chu vi trong $U$; tập có chu vi hữu hạn |
+| reduced boundary; essential boundary; topological boundary | biên rút gọn; biên cốt yếu; biên tôpô |
+| boundary (of a set, of a current) | biên for both; biên của dòng when both occur |
+| blow-up (at a point) | phép phóng to, glossed once with blow-up. Phép nổ is the blow-up of G6, đồ thị thổi phồng is the blow-up of D7, and bùng nổ is the blow-up of N11 and N22 in finite time |
+| blow-up cone; tangent cone; tangent measure | nón phóng to; nón tiếp xúc; độ đo tiếp xúc |
+| approximate tangent plane | mặt phẳng tiếp xúc xấp xỉ. Mặt phẳng is used in every dimension $m$, as English uses plane; siêu phẳng for $m = n - 1$ |
+| scale; small scale; rescaled | tỉ lệ; tỉ lệ nhỏ; đổi tỉ lệ, as in N11 |
+| minimizer; perimeter minimizer; mass-minimizing | tập cực tiểu hóa, dòng cực tiểu hóa or hàm cực tiểu hóa, always with the noun; tập cực tiểu hóa chu vi, as in N11; cực tiểu hóa khối lượng |
+| minimal surface, minimal hypersurface; surface of least area | mặt cực tiểu, siêu mặt cực tiểu, with mean curvature 0; mặt có diện tích nhỏ nhất. The two are not the same, and the text keeps them apart |
+| hypersurface; hypercone; cone; vertex (of a cone) | siêu mặt; siêu nón; nón, hình nón in prose; đỉnh |
+| first variation; second variation; stationary; stable | biến phân bậc nhất; biến phân bậc hai, as in G8; dừng; ổn định |
+| excess; tilt excess | độ dôi; độ dôi nghiêng. Độ lệch is a deviation in P and S |
+| calibration; calibrated; sub-calibration | dạng định cỡ; được định cỡ; định cỡ dưới |
+| regular point; singular point; singular set | điểm chính quy; điểm kỳ dị; tập kỳ dị |
+| isoperimetric; isodiametric | đẳng chu; đẳng kính |
+| area formula; coarea formula | công thức diện tích; công thức đối diện tích |
+| level set; superlevel set | tập mức; tập trên mức |
+| null set | tập có độ đo không, as in N6. Tập không is the short form and is not used in N20 |
+| lower semicontinuous | nửa liên tục dưới, as in N7. Not bán liên tục dưới |
+| torus; ball; disc; sphere | mặt xuyến; hình cầu; hình tròn; mặt cầu, in every dimension |
+| saddle point; min-max | điểm yên ngựa; min-max |
+| free boundary; obstacle; harmonic measure; analytic capacity; removable | biên tự do; vật cản; độ đo điều hòa; dung lượng giải tích; bỏ được |
+| claim (of a preprint); preprint; stated without proof | tuyên bố; bản thảo; được phát biểu mà không chứng minh, as in D7 |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | spherical Hausdorff measure; Steiner symmetrization; isodiametric inequality | độ đo Hausdorff cầu; phép đối xứng hóa Steiner; bất đẳng thức đẳng kính |
+| 1 | derivative of a measure; density of a measure | đạo hàm của độ đo; mật độ của độ đo |
+| 1 | vector Radon measure; weak-star convergence of measures | độ đo Radon vectơ; hội tụ yếu-sao của các độ đo |
+| 2 | Rademacher's theorem; Stepanov's theorem; Kirszbraun's theorem | định lý Rademacher; định lý Stepanov; định lý Kirszbraun |
+| 2 | McShane extension; Whitney extension theorem; Whitney cubes; Lusin approximation | mở rộng McShane; định lý mở rộng Whitney; các hình lập phương Whitney; xấp xỉ Lusin |
+| 3 | Jacobian of a Lipschitz map; area formula; coarea formula | Jacobi của một ánh xạ Lipschitz; công thức diện tích; công thức đối diện tích |
+| 3 | Eilenberg's inequality; Cauchy's surface area formula | bất đẳng thức Eilenberg; công thức diện tích mặt của Cauchy |
+| 4 | rectifiable set; approximate tangent plane; purely unrectifiable set | tập khả trường; mặt phẳng tiếp xúc xấp xỉ; tập thuần túy không khả trường |
+| 4 | four-corner Cantor set; Besicovitch-Federer projection theorem | tập Cantor bốn góc; định lý phép chiếu Besicovitch-Federer |
+| 4 | beta number; Gołąb's theorem | số beta; định lý Gołąb |
+| 5 | tangent measure; uniformly distributed measure; Preiss's theorem | độ đo tiếp xúc; độ đo phân bố đều; định lý Preiss |
+| 5 | Marstrand's density theorem; Marstrand's projection theorem | định lý mật độ Marstrand; định lý phép chiếu Marstrand |
+| 5 | energy of a measure; Frostman's lemma; Furstenberg set | năng lượng của độ đo; bổ đề Frostman; tập Furstenberg |
+| 6 | BV function on a domain; set of finite perimeter; relative isoperimetric inequality | hàm BV trên một miền; tập có chu vi hữu hạn; bất đẳng thức đẳng chu tương đối |
+| 6 | reduced boundary; essential boundary; De Giorgi's structure theorem; Gauss-Green formula | biên rút gọn; biên cốt yếu; định lý cấu trúc De Giorgi; công thức Gauss-Green |
+| 7 | sharp isoperimetric inequality; Knothe map; Wulff shape | bất đẳng thức đẳng chu với hằng số tốt nhất; ánh xạ Knothe; hình Wulff |
+| 7 | Brunn-Minkowski inequality; Prékopa-Leindler inequality; Pólya-Szegő inequality | bất đẳng thức Brunn-Minkowski; bất đẳng thức Prékopa-Leindler; bất đẳng thức Pólya-Szegő |
+| 7 | symmetric decreasing rearrangement | bản sắp xếp lại giảm đối xứng, next to bản sắp xếp lại giảm of N13 |
+| 8 | comass; current; mass of a current; normal current; integral current | đối khối lượng; dòng; khối lượng của dòng; dòng chuẩn tắc; dòng nguyên |
+| 8 | constancy theorem; slice of a current; flat norm | định lý hằng số; lát cắt của dòng; chuẩn phẳng |
+| 9 | deformation theorem; Federer-Fleming compactness theorem; closure theorem | định lý biến dạng; định lý compact Federer-Fleming; định lý đóng |
+| 9 | mass-minimizing current; calibration; calibrated current; Wirtinger's inequality for forms | dòng cực tiểu hóa khối lượng; dạng định cỡ; dòng được định cỡ; bất đẳng thức Wirtinger cho dạng |
+| 10 | varifold; rectifiable varifold; stationary varifold; first variation of a varifold | varifold; varifold khả trường; varifold dừng; biến phân bậc nhất của varifold |
+| 10 | generalized mean curvature; monotonicity formula for area; tilt excess; Allard's regularity theorem | độ cong trung bình suy rộng; công thức đơn điệu cho diện tích; độ dôi nghiêng; định lý chính quy Allard |
+| 11 | perimeter minimizer; almost minimizer; blow-up cone; minimizing cone | tập cực tiểu hóa chu vi; tập gần cực tiểu hóa; nón phóng to; nón cực tiểu hóa |
+| 11 | epsilon-regularity theorem; Federer's dimension reduction; singular set of a minimizer | định lý chính quy epsilon; phép giảm số chiều Federer; tập kỳ dị của một tập cực tiểu hóa |
+| 12 | second variation of area; stable minimal hypersurface; Simons' identity; Simons cone | biến phân bậc hai của diện tích; siêu mặt cực tiểu ổn định; đồng nhất thức Simons; nón Simons |
+| 12 | sub-calibration; entire minimal graph; Bernstein problem | định cỡ dưới; đồ thị cực tiểu toàn cục; bài toán Bernstein |
+
+Volumes named in the front and back matter: N33 Bài toán biên tự do; N34 Mặt cực tiểu và lý thuyết min-max; G44 Mặt cực tiểu và độ cong vô hướng; N46 Giải tích hình học tiệm cận; N52 Độ đo điều hòa và tính khả trường.
+
 ### 5.36 Forcing (F9)
 
 These words were decided from the plan (docs/plan/74_f9.md) and compared with the front and back matter of F9, with the registry and with the pages of F2, F3, F7, N3 and G1. They hold for the whole volume. The words of those volumes stay. When a chapter makes a word a registry concept, the registry term rules.

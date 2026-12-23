@@ -10,6 +10,9 @@ The class group is finite, so finitely many ideals are responsible for all the i
 Let $S$ be a finite set of nonzero primes of $K$. An element $\alpha \in K$ is an **S-integer** if $\alpha = 0$ or $v_{\mathfrak{p}}(\alpha) \geq 0$ for every nonzero prime $\mathfrak{p} \notin S$. The set of all S-integers of $K$ is written $\mathcal{O}_{K,S}$.
 :::
 
+::: lean def:fcls-s-integers
+:::
+
 The set $\mathcal{O}_{K,S}$ is a ring, because $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ and $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$. It contains $\mathcal{O}_K$. The set $S$ may be empty, and then $\mathcal{O}_{K,S} = \mathcal{O}_K$ (@prop:idfn-divides). For $K = \mathbb{Q}$ and $S = \{(2), (5)\}$ the S-integers are the fractions $a/10^m$, the finite decimals. The next proposition says that this example is typical.
 
 ::: proposition prop:fcls-s-integers (The ring of S-integers) {lean="none: the description of the S-integers as a localization and of their class group needs a long argument that Mathlib does not have"}

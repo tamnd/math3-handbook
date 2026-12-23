@@ -1,7 +1,7 @@
 ---
 title: "Phương trình sai phân"
 source: content/C6-signal-processing/05-z-transform/03-ztrf-difference.md
-source_hash: "3d4dfbf0"
+source_hash: "5e3b6557"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ y[n] = \sum_{k=0}^{M} b_k\, x[n-k] + \sum_{j=1}^{N} a_j\, y[n-j] \qquad (n \i
 
 ::: definition def:ztrf-transfer-function (Hàm truyền)
 Cho một hệ LTI có đáp ứng xung $h$ với miền hội tụ khác rỗng. **Hàm truyền** của nó là biến đổi z $H(z) = \sum_n h[n]\, z^{-n}$ của $h$, cùng với miền hội tụ.
+:::
+
+::: lean def:ztrf-transfer-function
 :::
 
 Với hệ thức truy hồi, đặt $x = \delta$ trong @eq:ztrf-recursion rồi lấy biến đổi. Một phép làm trễ $j$ bước là một thừa số $z^{-j}$, nên

@@ -30,7 +30,7 @@ In higher dimensions there are more normal bundles, and the questions are the sa
 4. What does a family of disjoint submanifolds look like? @sec:tubn-ehresmann treats the fibres of a map.
 5. How thick can the tube be? @sec:tubn-computing finds a number for a given curve or surface.
 
-A drawing in a surface hides one thing. The two ends of a closed strip can be joined in two ways, since $\mathrm{GL}_1(\mathbb{R})$ has two components and a circle has one direction to go round. Over a sphere $S^2$ with normal vectors in a plane there are infinitely many oriented bundles, one for each Euler number (@ex:oint-clutching). The curve in a surface shows the first two members of a long list.
+A drawing in a surface hides one thing. The two ends of a closed strip can be joined in two ways, since $\mathrm{GL}_1(\mathbb{R})$ has two components and a closed strip has one seam. Over a sphere $S^2$ with normal vectors in a plane there are infinitely many oriented bundles, one for each Euler number (@ex:oint-clutching). The curve in a surface shows the first two members of a long list.
 
 ::: check chk:tubn-opening
 1. Which curves on the torus have a Möbius band as their strip?

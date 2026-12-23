@@ -1,7 +1,7 @@
 ---
 title: Giới hạn martingale
 source: content/P4-stochastic-processes/08-branching-processes/04-brp-martingale.md
-source_hash: "24475d31"
+source_hash: "d8bd5a9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Kesten và Stigum công bố **định lý Kesten-Stigum** vào năm 1966 [@kest
 ::: definition def:brp-size-biased (Phân phối thiên lệch theo kích thước)
 Cho $0 < m < \infty$. Ta gọi phân phối sau là **phân phối thiên lệch theo kích thước** của phân phối số con $(p_k)$:
 $$ \hat p_k = \frac{k p_k}{m} , \qquad k = 1, 2, \ldots $$
+:::
+
+::: lean def:brp-size-biased
 :::
 
 Với phân phối Lotka, $\hat p_1 = 0.184$ và $\hat p_2 = 0.222$. Trung bình của phân phối thiên lệch theo kích thước là $\mathbb{E}[\xi^2]/m = 3.37$. Vậy nếu bạn chọn ngẫu nhiên một người con trai trong tất cả các con trai, thì cha của anh ta có trung bình $3.37$ con trai, chứ không phải $1.15$.

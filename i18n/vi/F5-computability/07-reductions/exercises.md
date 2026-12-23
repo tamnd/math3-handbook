@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/07-reductions/exercises.md
-source_hash: "cd30fed2"
+source_hash: "1e6b9e4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,4 +61,7 @@ Dùng gói `examples/F5/reduce`.
 
 ::: exercise exr:rice-lean {level=2 lean=true}
 Chứng minh trong Lean rằng tính chất “mã trả về $0$ trên đầu vào $0$” không tính được: `¬ComputablePred fun c : Nat.Partrec.Code => (0 : ℕ) ∈ c.eval 0`. Dùng `ComputablePred.rice₂` với các mã `Code.zero` và `Code.succ`.
+:::
+
+::: lean exr:rice-lean
 :::

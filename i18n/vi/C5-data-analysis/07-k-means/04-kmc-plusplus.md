@@ -1,7 +1,7 @@
 ---
 title: "k-means++"
 source: content/C5-data-analysis/07-k-means/04-kmc-plusplus.md
-source_hash: "a4d56c4a"
+source_hash: "2a568333"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,6 +92,9 @@ $$ D(x_a)^2 \le \frac{2}{|A|} \sum_{l \in A} D(x_l)^2 + \frac{2}{|A|} \sum_{l \i
 Đặt $\Sigma = \sum_{l \in A} D(x_l)^2$. Khi đó
 $$ E \, \varphi_A(M \cup \{x_a\}) = \sum_{a \in A} \frac{D(x_a)^2}{\Sigma} \sum_{i \in A} \min \bigl( D(x_i), \lVert x_i - x_a \rVert \bigr)^2 . $$
 Thay $D(x_a)^2$ bằng cận của nó. Trong phần thứ nhất, chặn giá trị nhỏ nhất bởi $\lVert x_i - x_a \rVert^2$, và trong phần thứ hai bởi $D(x_i)^2$. Phần thứ nhất trở thành $\frac{2}{|A|} \sum_{a \in A} \sum_{i \in A} \lVert x_i - x_a \rVert^2$. Trong phần thứ hai, thừa số $\sum_{i \in A} D(x_i)^2 = \Sigma$ bị triệt tiêu, và nó trở thành $\frac{2}{|A|} \sum_{a \in A} \sum_{l \in A} \lVert x_l - x_a \rVert^2$. Theo @eq:kmc-pairs, mỗi phần bằng $2 \cdot 2 W(A)$, nên tổng không vượt quá $8 W(A)$.
+:::
+
+::: lean lem:kmc-uncovered-cluster
 :::
 
 Định lý suy ra từ các bổ đề bằng quy nạp theo số cụm tối ưu chưa có tâm. Một lần rút có thể rơi vào một cụm đã có tâm, và những lần rút phí này nhân thừa số 8 với $1 + H_{k-1}$, với số điều hòa $H_{k-1} = 1 + \frac12 + \dots + \frac{1}{k-1} \le 1 + \ln k$. Điều này cho $8 (\ln k + 2)$.

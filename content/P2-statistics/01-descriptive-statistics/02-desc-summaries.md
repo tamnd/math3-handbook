@@ -29,6 +29,9 @@ Let $g(c) = \sum_{i=1}^n \lvert x_i - c \rvert$. If $n$ is odd, $g$ has its leas
 Each term $\lvert x_i - c \rvert$ is a continuous function of $c$ with the slope $-1$ for $c < x_i$ and $+1$ for $c > x_i$. So $g$ is continuous and piecewise linear. At a point $c$ that is not a data value, its slope is $L(c) - R(c)$, where $L(c)$ is the number of values below $c$ and $R(c) = n - L(c)$ the number above $c$. The slope is negative while fewer than $\frac{n}{2}$ values lie below $c$, and positive once more than $\frac{n}{2}$ do. For odd $n$ the slope changes sign at $x_{((n+1)/2)}$, so $g$ decreases up to this point and increases after it. For even $n$ the slope is 0 between $x_{(n/2)}$ and $x_{(n/2+1)}$, so $g$ is constant there. It decreases before this interval and increases after it.
 :::
 
+::: lean prop:desc-median-minimizes
+:::
+
 @fig:desc-mean-median shows the two functions for the sleep data. The sum of squares is a parabola with its vertex at $\bar{x} = 1.58$. The sum of absolute values is a broken line with its least value on $[1.3, 1.3]$, the one point 1.3, because the two middle values are equal.
 
 ::: figure fig:desc-mean-median {fig=p2-desc-mean-median width=1}

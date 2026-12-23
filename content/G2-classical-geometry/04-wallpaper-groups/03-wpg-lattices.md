@@ -8,6 +8,9 @@ The vectors of the translations of the chessboard in @ex:wpg-chessboard are the 
 A **plane lattice** is a set $\Lambda = \mathbb{Z}\mathbf{u} + \mathbb{Z}\mathbf{v}$ of vectors, where $\mathbf{u}$ and $\mathbf{v}$ are linearly independent. The pair $\mathbf{u}, \mathbf{v}$ is a basis of $\Lambda$, and the parallelogram with the corners $0$, $\mathbf{u}$, $\mathbf{u} + \mathbf{v}$ and $\mathbf{v}$ is a [cell]{.idx} of $\Lambda$.
 :::
 
+::: lean def:wpg-lattice
+:::
+
 So $\mathbb{Z}^2$ is a plane lattice, and by @lem:wpg-discrete-translations so is the set $\Lambda$ of each discrete group with two independent translations. The set $\mathbb{Z}(1, 0) + \mathbb{Z}(\sqrt{2}, 0)$ is not a plane lattice: its vectors lie on one line and come arbitrarily close to $0$. As an abstract group a plane lattice is free abelian of rank $2$ (@def:fab-free-abelian).
 
 If $\mathbf{u}', \mathbf{v}'$ is another basis, then $\mathbf{u}' = a\mathbf{u} + b\mathbf{v}$ and $\mathbf{v}' = c\mathbf{u} + d\mathbf{v}$ with integers $a, b, c, d$, and in the same way back. The two matrices of integers are inverse to each other, so their determinants are integers with product $1$, that is $ad - bc = \pm 1$. Hence the area $|\det(\mathbf{u}, \mathbf{v})|$ of a cell does not depend on the basis. It is the [area of the lattice]{.idx}.
@@ -16,6 +19,9 @@ The group of a lattice is $H(\Lambda) = \{A \in O(2) : A\Lambda = \Lambda\}$. It
 
 ::: definition def:wpg-reduced-basis (Reduced basis)
 A **reduced basis** of a plane lattice is a basis $\mathbf{u}, \mathbf{v}$ with $\lVert \mathbf{u} \rVert \le \lVert \mathbf{v} \rVert$ and $2|\mathbf{u} \cdot \mathbf{v}| \le \lVert \mathbf{u} \rVert^2$.
+:::
+
+::: lean def:wpg-reduced-basis
 :::
 
 The basis $(1, 1)$, $(1, -1)$ of the chessboard lattice is reduced. The basis $(1, 0)$, $(1, 1)$ of $\mathbb{Z}^2$ is not, since $2 (1, 0) \cdot (1, 1) = 2 > 1$.

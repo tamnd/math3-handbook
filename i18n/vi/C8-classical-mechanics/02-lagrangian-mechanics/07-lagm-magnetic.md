@@ -1,7 +1,7 @@
 ---
 title: "Các lực phụ thuộc vào vận tốc"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/07-lagm-magnetic.md
-source_hash: "f27743c1"
+source_hash: "a227fb95"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \mathbf{E} = -\nabla\phi - \frac{\partial\mathbf{A}}{\partial t} , \qquad \ma
 Lagrangian
 $$ L(\mathbf{x}, \mathbf{v}, t) = \tfrac12 m\lvert\mathbf{v}\rvert^2 + e\,\mathbf{A}(\mathbf{x}, t) \cdot \mathbf{v} - e\,\phi(\mathbf{x}, t) $$ {#eq:lagm-charge-l}
 có các phương trình Lagrange $m\mathbf{x}'' = e(\mathbf{E} + \mathbf{x}' \times \mathbf{B})$. Hàm năng lượng của nó là $E = \frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$.
+:::
+
+::: lean prop:lagm-lorentz
 :::
 
 Bạn chứng minh phần thứ nhất trong @exr:lagm-lorentz. Với phần thứ hai, $\mathbf{v} \cdot \partial L/\partial\mathbf{v} = m\lvert\mathbf{v}\rvert^2 + e\,\mathbf{A} \cdot \mathbf{v}$, và trừ đi $L$ còn lại $\frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$. Thế vectơ vắng mặt, vì lực từ không sinh công. Vậy nếu $\mathbf{A}$ và $\phi$ không phụ thuộc vào $t$, năng lượng là hằng số theo @thm:lagm-energy.
@@ -35,6 +38,9 @@ Thế vectơ của một trường không duy nhất: $\mathbf{A} + \nabla\chi$ 
 Cho $f$ là một hàm trơn trên $Q \times J$, và cho
 $$ \tilde{L}(q, v, t) = L(q, v, t) + \frac{\partial f}{\partial t}(q, t) + \sum_{i=1}^n\frac{\partial f}{\partial q^i}(q, t)\,v^i . $$ {#eq:lagm-gauge}
 Khi đó $L$ và $\tilde{L}$ có cùng các phương trình Lagrange.
+:::
+
+::: lean prop:lagm-gauge
 :::
 
 Dọc theo một đường cong số hạng thêm vào là $\frac{d}{dt}f(q(t), t)$. Chứng minh là @exr:lagm-gauge. Với $f = e\chi(\mathbf{x}, t)$, sự thay đổi biến các thế $(\mathbf{A}, \phi)$ của @eq:lagm-charge-l thành $(\mathbf{A} + \nabla\chi, \phi - \partial\chi/\partial t)$, và theo @eq:lagm-potentials các trường giữ nguyên. Ví dụ $L = q^2v$ của @pit:lagm-partial là trường hợp cộng $f = q^3/3$ vào $L = 0$.

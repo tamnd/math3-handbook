@@ -15,6 +15,9 @@ $$ L(\mathbf{x}, \mathbf{v}, t) = \tfrac12 m\lvert\mathbf{v}\rvert^2 + e\,\mathb
 has the Lagrange equations $m\mathbf{x}'' = e(\mathbf{E} + \mathbf{x}' \times \mathbf{B})$. Its energy function is $E = \frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$.
 :::
 
+::: lean prop:lagm-lorentz
+:::
+
 You prove the first part in @exr:lagm-lorentz. For the second, $\mathbf{v} \cdot \partial L/\partial\mathbf{v} = m\lvert\mathbf{v}\rvert^2 + e\,\mathbf{A} \cdot \mathbf{v}$, and subtracting $L$ leaves $\frac12 m\lvert\mathbf{v}\rvert^2 + e\phi$. The vector potential is absent, since the magnetic force does no work. So if $\mathbf{A}$ and $\phi$ do not depend on $t$, the energy is constant by @thm:lagm-energy.
 
 Compare @eq:lagm-charge-l with @eq:lagm-frame-l. The linear term $m(\boldsymbol{\Omega} \times \mathbf{y}) \cdot \mathbf{v}$ is that of a constant field with $e\mathbf{B} = 2m\boldsymbol{\Omega}$. So the Coriolis force acts like a magnetic force.
@@ -31,6 +34,9 @@ The vector potential of a field is not unique: $\mathbf{A} + \nabla\chi$ has the
 Let $f$ be a smooth function on $Q \times J$, and let
 $$ \tilde{L}(q, v, t) = L(q, v, t) + \frac{\partial f}{\partial t}(q, t) + \sum_{i=1}^n\frac{\partial f}{\partial q^i}(q, t)\,v^i . $$ {#eq:lagm-gauge}
 Then $L$ and $\tilde{L}$ have the same Lagrange equations.
+:::
+
+::: lean prop:lagm-gauge
 :::
 
 Along a curve the added term is $\frac{d}{dt}f(q(t), t)$. The proof is @exr:lagm-gauge. With $f = e\chi(\mathbf{x}, t)$, the change turns the potentials $(\mathbf{A}, \phi)$ of @eq:lagm-charge-l into $(\mathbf{A} + \nabla\chi, \phi - \partial\chi/\partial t)$, and by @eq:lagm-potentials the fields stay the same. The example $L = q^2v$ of @pit:lagm-partial is the case $f = q^3/3$ added to $L = 0$.

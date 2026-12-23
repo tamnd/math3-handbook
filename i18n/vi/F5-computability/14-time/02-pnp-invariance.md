@@ -1,7 +1,7 @@
 ---
 title: "Tính bất biến đa thức"
 source: content/F5-computability/14-time/02-pnp-invariance.md
-source_hash: "f7dfb697"
+source_hash: "6ca24abc"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Thời gian đa thức là như nhau trên nhiều băng và trên các chương
 ::: definition def:pnp-time-class (Các lớp thời gian)
 Một máy Turing *quyết định* $A \subseteq \{ 0, 1 \}^*$ nếu nó dừng trên mọi từ $w$, với $1$ dưới đầu đọc khi $w \in A$ và $0$ khi $w \notin A$. $\mathrm{TIME}(t)$ là lớp các tập được quyết định bởi một máy một băng $M$ với $t_M(n) = O(t(n))$, và
 $$ \mathrm{P} = \bigcup_{k \ge 1} \mathrm{TIME}(n^k) . $$
+:::
+
+::: lean def:pnp-time-class
 :::
 
 ## Nhiều băng

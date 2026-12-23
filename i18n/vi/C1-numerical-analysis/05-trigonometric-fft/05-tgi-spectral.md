@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm phổ
 source: content/C1-numerical-analysis/05-trigonometric-fft/05-tgi-spectral.md
-source_hash: "e121fede"
+source_hash: "c9183d6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ D_{jl} = \frac{1}{2} (-1)^{j - l} \cot \frac{(j - l) h}{2} \quad (j \ne l), \
 Công thức thứ nhất là đạo hàm ở trên, với chỉ số $k < 0$ được lưu tại $k + N$ như trong @prop:tgi-inverse. Với ma trận, lấy các mẫu của vectơ đơn vị $e_l$. Theo tính tuyến tính, $p = \sum_l f_l S(x - x_l)$, trong đó $S$ là đa thức nội suy của $(1, 0, \dots, 0)$. Mọi hệ số của nó là $\tilde{c}_k = 1/N$, nên
 $$ S(x) = \frac{1}{N} \Bigl( \sum_{k = -n + 1}^{n - 1} e^{ikx} + \cos nx \Bigr) = \frac{1}{N} \Bigl( \frac{\sin (n - \frac{1}{2}) x}{\sin \frac{x}{2}} + \cos nx \Bigr) = \frac{1}{N} \sin nx \cot \frac{x}{2} , $$
 trong đó bước giữa lấy tổng một chuỗi hình học và bước cuối dùng $\sin (n - \frac{1}{2}) x = \sin nx \cos \frac{x}{2} - \cos nx \sin \frac{x}{2}$. Khi đó $D_{jl} = S'(x_j - x_l)$. Tại $x = mh$ với $m \ne 0$, $\sin nx = \sin \pi m = 0$ và $\cos nx = (-1)^{m}$, nên chỉ còn lại số hạng chứa $\frac{d}{dx} \sin nx$: $S'(mh) = \frac{1}{N} n (-1)^{m} \cot \frac{mh}{2} = \frac{1}{2} (-1)^{m} \cot \frac{mh}{2}$. Tại $m = 0$, $S$ là hàm chẵn, nên $S'(0) = 0$.
+:::
+
+::: lean prop:tgi-spectral-derivative
 :::
 
 Với $N = 4$, $h = \pi/2$, và @eq:tgi-spectral-matrix cho các hàng $D_{0,\cdot} = (0, \frac{1}{2}, 0, -\frac{1}{2})$ và các dịch vòng của nó. Vậy đạo hàm phổ là $(f_{j + 1} - f_{j - 1})/2$, trong khi sai phân trung tâm chia cho $2h = \pi$. Với $\sin x$, có các mẫu $(0, 1, 0, -1)$, công thức phổ cho $(1, 0, -1, 0)$, các giá trị chính xác của $\cos x$. Sai phân trung tâm cho $2/\pi$ lần các giá trị này.

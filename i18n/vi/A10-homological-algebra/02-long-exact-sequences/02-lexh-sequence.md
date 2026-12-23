@@ -1,7 +1,7 @@
 ---
 title: "Dãy khớp dài"
 source: content/A10-homological-algebra/02-long-exact-sequences/02-lexh-sequence.md
-source_hash: "ebd1a635"
+source_hash: "b98c9fd2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Nó giao hoán, vì $f$ và $g$ là các cấu xạ phức. Hàng trên gồm c�
 
 Để tính toán, ta cần $\delta$ theo các đối chu trình. Một cấu xạ $c\colon X \to C^i$ với $dc = 0$ có một lớp $[c]\colon X \to H^i(C)$. Sau một phủ, mọi cấu xạ $X \to H^i(C)$ đều có dạng này, vì $Z^i(C) \to H^i(C)$ là toàn cấu.
 
-::: proposition prop:lexh-delta-formula (Cấu xạ nối trên các đối chu trình)
+::: proposition prop:lexh-delta-formula (Cấu xạ nối trên các đối chu trình) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $c\colon X \to C^i$ thỏa $dc = 0$. Cho $p\colon Y \to X$ là một phủ, và cho $b\colon Y \to B^i$ và $a\colon Y \to A^{i+1}$ thỏa
 $$ gb = cp, \qquad fa = db . $$ {#eq:lexh-chase}
 Khi đó $da = 0$ và $\delta[c]p = [a]$. Với mọi $c$ đều có $p$, $b$ và $a$ như vậy, và các phương trình này xác định $\delta$.

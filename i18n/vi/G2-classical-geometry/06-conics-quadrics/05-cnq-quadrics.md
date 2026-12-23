@@ -1,7 +1,7 @@
 ---
 title: Mặt bậc hai trong không gian
 source: content/G2-classical-geometry/06-conics-quadrics/05-cnq-quadrics.md
-source_hash: "800865e5"
+source_hash: "fad9ef13"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ $$ q(x) = x^{\mathsf T} A x + 2 b^{\mathsf T} x + c $$
 theo $x = (x_1, x_2, x_3)$, với một ma trận đối xứng $3 \times 3$ $A \ne 0$, một vectơ $b \in \mathbb{R}^3$ và một số $c$, sai khác một thừa số khác không. Ma trận của nó là ma trận đối xứng $4 \times 4$
 $$ \hat A = \begin{pmatrix} A & b \\ b^{\mathsf T} & c \end{pmatrix} , $$
 và $q(x) = \hat x^{\mathsf T} \hat A \hat x$ với $\hat x = (x_1, x_2, x_3, 1)$. Tập $Z(q)$ các không điểm của $q$ là tập các điểm của nó.
+:::
+
+::: lean def:cnq-quadric
 :::
 
 Một ánh xạ afin $x = M x' + t$ của không gian đổi các ma trận thành $\hat M^{\mathsf T} \hat A \hat M$ và $M^{\mathsf T} A M$, bằng cùng phép tính như với @eq:cnq-change. Vậy luật quán tính Sylvester cho cùng bất biến như trong mặt phẳng. Ta chọn dấu của $q$ theo quy tắc của @sec:cnq-affine, và gọi hai ký số là cặp ký số của $q$.
@@ -68,6 +71,9 @@ Một mặt trụ và một mặt nón là hợp của các đường thẳng. H
 
 ::: definition def:cnq-ruling (Họ đường sinh thẳng)
 Một **họ đường sinh thẳng** của một mặt $S$ trong $\mathbb{R}^3$ là một họ các đường thẳng nằm trong $S$ sao cho mỗi điểm của $S$ nằm trên đúng một đường thẳng của họ.
+:::
+
+::: lean def:cnq-ruling
 :::
 
 ::: theorem thm:cnq-rulings (Hai họ đường sinh thẳng) {lean="none: thư viện này chưa phát biểu kết quả này"}

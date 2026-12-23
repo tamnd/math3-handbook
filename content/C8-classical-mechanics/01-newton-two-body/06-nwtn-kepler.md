@@ -20,6 +20,9 @@ $$ -\frac{M^2}{m} u^2 \ddot u = -U'(1/u) + \frac{M^2}{m} u^3 . $$
 Divide by $-M^2u^2/m$, and use $\frac{d}{du} U(1/u) = -U'(1/u)/u^2$. For $U = -k/r$, $U(1/u) = -ku$.
 :::
 
+::: lean prop:nwtn-binet
+:::
+
 ## The orbits are conics
 
 ::: theorem thm:nwtn-kepler-orbit (The orbits of the Kepler problem)
@@ -42,6 +45,9 @@ The motion covers the whole curve. Since $r \ge p/(1 + e)$, the energy bounds th
 For $e < 1$ the nearest and the farthest points have $r = p/(1 + e)$ and $r = p/(1 - e)$. Their sum is $2a = 2p/(1 - e^2)$, and $1 - e^2 = -2pE/k$ gives $a = -k/(2E)$.
 :::
 
+::: lean thm:nwtn-kepler-orbit
+:::
+
 On an ellipse, $\theta' = M/(mr^2) \ge M/(m r_{\max}^2) > 0$, so the point runs round the ellipse again and again. Its semi-minor axis is $b = a\sqrt{1 - e^2} = \sqrt{ap}$. The energy fixes $a$, and then the angular momentum fixes $e$. @fig:nwtn-conics shows the four kinds of orbit from one start.
 
 ::: figure fig:nwtn-conics {fig=c8-nwtn-conics width=0.75}
@@ -56,6 +62,9 @@ An elliptic orbit with the semi-major axis $a$ has the period $T = 2\pi \sqrt{m 
 
 ::: proof
 The first formula is @exr:nwtn-third-law: the area $\pi ab$ is swept at the rate $M/(2m)$ of @cor:nwtn-areal. Then put $k = G m_0 m$, or $m = \mu$ and $k = G m_1 m_2$. @sec:nwtn-kepler-equation gives a second proof.
+:::
+
+::: lean prop:nwtn-third-law
 :::
 
 ::: example ex:nwtn-running-elements (The elements of the running orbit)

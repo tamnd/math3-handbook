@@ -1,7 +1,7 @@
 ---
 title: Các câu hỏi về chương trình
 source: content/F5-computability/07-reductions/02-rice-programs.md
-source_hash: "a6cffd37"
+source_hash: "39bef584"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Tập $\mathrm{Tot} = \{ e : \varphi_e \text{ is total} \}$ thỏa mãn $K \le_1
 Theo @eq:rice-g, $\varphi_{g(e)}$ toàn phần nếu $e \in K$ và không xác định ở đâu cả nếu $e \notin K$. Vậy $e \in K \iff g(e) \in \mathrm{Tot}$, và $g$ là một phép quy dẫn một-một. @prop:rice-down và @thm:halt-halting hoàn tất chứng minh.
 :::
 
+::: lean prop:rice-totality
+:::
+
 Điều này trả lời @exr:halt-total-set. Chương 8 chỉ ra rằng $\mathrm{Tot}$ khó hơn $K$: không có phép quy dẫn nào đi từ $\mathrm{Tot}$ đến $K$.
 
 ::: proposition prop:rice-equivalence (Tính tương đương không quyết định được)
@@ -28,6 +31,9 @@ Tập $\mathrm{Eq} = \{ \pi(a, b) : \varphi_a = \varphi_b \}$ gồm các cặp c
 
 ::: proof
 Chương trình rỗng $P_0$ dừng ngay với $R_0 = 0$, nên $\varphi_0$ là hằng $0$. Theo @eq:rice-g, $\varphi_{g(e)} = \varphi_0$ đúng khi $e \in K$. Vậy $e \mapsto \pi(g(e), 0)$ quy dẫn $K$ về $\mathrm{Eq}$, và nó là đơn ánh vì $g$ và $\pi$ là đơn ánh.
+:::
+
+::: lean prop:rice-equivalence
 :::
 
 Chương trình $P_0$ trong chứng minh này tầm thường, nên ngay cả phép kiểm tra “chương trình này có tính hằng $0$ không?” cũng không thể tồn tại. Một phép kiểm tra tính tương đương sẽ trả lời câu hỏi đó khi cố định một đối số là $0$.

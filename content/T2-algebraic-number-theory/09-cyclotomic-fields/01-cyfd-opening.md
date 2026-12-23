@@ -14,6 +14,9 @@ and for $y = 0$ the formula is also true. All factors are in the ring $\mathbb{Z
 A **cyclotomic integer** is an element of a ring $\mathbb{Z}[\zeta_n]$, that is, a sum of roots of unity with integer coefficients.
 :::
 
+::: lean def:cyfd-integer
+:::
+
 ::: example ex:cyfd-factor-five (Two sums of fifth powers)
 For $p = 5$ the product of the factors with $i \neq 0$ is
 $$ \frac{x^5 + y^5}{x + y} = x^4 - x^3y + x^2y^2 - xy^3 + y^4 . $$

@@ -1,7 +1,7 @@
 ---
 title: "Sự hội tụ"
 source: content/A10-homological-algebra/08-spectral-sequences/04-spsq-convergence.md
-source_hash: "e5cac445"
+source_hash: "75aa9115"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một *bộ lọc* giảm của một vật $H$ của $\mathcal{A}$ là một chuỗi các vật con $\cdots \supseteq F^pH \supseteq F^{p+1}H \supseteq \cdots$. Nó là *hữu hạn* nếu $F^sH = H$ và $F^tH = 0$ với các số $s \leq t$ nào đó. Các thương $F^pH/F^{p+1}H$ là các *tầng* của nó. Đối đồng điều của một phức có lọc $C$ có một bộ lọc như vậy: $F^pH^n(C)$ là ảnh của $H^n(F^pC)$.
 
-::: definition def:spsq-convergence (Sự hội tụ)
+::: definition def:spsq-convergence (Sự hội tụ) {lean="none: Mathlib không có sự hội tụ của một dãy phổ về một giới hạn có lọc"}
 Cho $H^n$, với $n \in \mathbb{Z}$, là các vật với bộ lọc hữu hạn. Một dãy phổ $E$ **hội tụ** đến $H$ nếu trang giới hạn của nó tồn tại và có các đẳng cấu
 $$ E_\infty^{p,q} \cong F^pH^{p+q} / F^{p+1}H^{p+q} $$ {#eq:spsq-convergence}
 với mọi $p$ và $q$. Chúng tôi viết $E_a^{p,q} \Rightarrow H^{p+q}$, trong đó $E_a$ là trang đầu tiên hoặc một trang khác mà chúng tôi muốn nêu tên.
@@ -32,7 +32,7 @@ Vậy $H^n = 0$ với $n < 0$, và $H^0 = E_\infty^{0,0}$.
 
 Cột $p = 0$ và hàng $q = 0$ là biên của góc phần tư thứ nhất. Từ trang $2$ trở đi, không vi phân khác không nào đi đến cột này, và không vi phân khác không nào đi ra từ hàng này. Vậy $E_\infty^{0,n}$ là một vật con của $E_2^{0,n}$, và $E_\infty^{n,0}$ là một thương của $E_2^{n,0}$.
 
-::: proposition prop:spsq-edge (Các cấu xạ cạnh)
+::: proposition prop:spsq-edge (Các cấu xạ cạnh) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $E_2^{p,q} \Rightarrow H^{p+q}$ ở góc phần tư thứ nhất. Có các cấu xạ
 $$ E_2^{n,0} \to H^n \to E_2^{0,n} . $$ {#eq:spsq-edge}
 Cấu xạ thứ nhất có ảnh $F^nH^n$ và hạt nhân $B_\infty^{n,0}$. Cấu xạ thứ hai có hạt nhân $F^1H^n$ và ảnh $Z_\infty^{0,n}$. Ở đây $Z_\infty$ và $B_\infty$ thuộc về dãy bắt đầu bằng trang $E_2$.
@@ -50,7 +50,7 @@ Nếu $E_2^{p,q} = 0$ với mọi $q > 0$, thì mỗi $H^n$ có một tầng, v�
 
 Cho $E$ hội tụ đến $H$ và $E'$ đến $H'$. Một cấu xạ $f\colon E \to E'$ và các cấu xạ $h^n\colon H^n \to H'^n$ là *tương thích* nếu $h^n$ ánh xạ $F^pH^n$ vào $F^pH'^n$ với mọi $p$, và các cấu xạ của các tầng là những cấu xạ mà $f$ cảm sinh trên các trang giới hạn.
 
-::: theorem thm:spsq-mapping (So sánh các dãy phổ)
+::: theorem thm:spsq-mapping (So sánh các dãy phổ) {lean="none: phát biểu dùng sự hội tụ của một dãy phổ về một giới hạn có lọc, mà Mathlib không có"}
 Cho $f$ và $h$ tương thích, trong đó $E$ và $E'$ hội tụ đến $H$ và $H'$.
 
 1. Nếu $f_\infty$ là đơn cấu (toàn cấu) tại mọi vị trí có bậc toàn phần $n$, thì $h^n$ là đơn cấu (toàn cấu).

@@ -1,7 +1,7 @@
 ---
 title: Máy thanh ghi
 source: content/F5-computability/01-register-machines/02-rgm-machines.md
-source_hash: "e1ac3925"
+source_hash: "d8ef4e91"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Máy thanh ghi có bộ nhớ đơn giản nhất mà ta có thể hình dung: m
 Một **máy thanh ghi** có vô hạn thanh ghi $R_0, R_1, R_2, \dots$. Mỗi thanh ghi chứa một số tự nhiên, và tại mỗi thời điểm, mọi thanh ghi trừ hữu hạn thanh ghi đều chứa $0$. Máy chạy một chương trình, và nó giữ số thứ tự của lệnh tiếp theo của chương trình, mà ta gọi là $\ell$.
 :::
 
+::: lean def:rgm-machine
+:::
+
 Ta viết $R_r$ cho cả thanh ghi và số chứa trong nó. Các thanh ghi không bị chặn: một thanh ghi có thể chứa $10^{100}$ cũng như $3$, và một chương trình có thể dùng bao nhiêu thanh ghi tùy theo số thanh ghi mà nó nêu tên. Đây là việc không có cận cố định trước mà @sec:rgm-algorithms đòi hỏi ở một thuật toán. Một chương trình chỉ nêu tên hữu hạn thanh ghi, nên mỗi lần chạy dùng hữu hạn thanh ghi.
 
 ::: definition def:rgm-program (Chương trình)
@@ -24,6 +27,9 @@ Một lệnh là một trong các lệnh sau, trong đó $r$ và $k$ là các s�
 3. $\mathrm{halt}$: dừng.
 
 Một **chương trình** là một danh sách hữu hạn $I_1, I_2, \dots, I_n$ các lệnh, với $n \ge 0$. Số $j$ của $I_j$ là vị trí của nó trong danh sách, và lệnh tiếp theo sau $I_j$ là $I_{j + 1}$.
+:::
+
+::: lean def:rgm-program
 :::
 
 @fig:rgm-instructions vẽ ba lệnh thành các hộp. Một lệnh tăng có một lối ra và một lệnh giảm có hai lối ra: phép thử “$R_r$ có bằng không không?” chọn giữa hai lối ra đó. Một chương trình theo nghĩa này cũng được gọi là một chương trình thanh ghi, khi ngữ cảnh có các loại chương trình khác.
@@ -44,6 +50,9 @@ Cho $P = I_1, \dots, I_n$ là một chương trình.
 3. Nếu cấu hình $c$ không là cấu hình dừng thì một *bước* thực hiện $I_\ell$ như trong @def:rgm-program và cho cấu hình tiếp theo $c'$. Một cấu hình dừng không có cấu hình tiếp theo.
 4. *Lần chạy* của $P$ trên đầu vào $x_1, \dots, x_k$ bắt đầu từ cấu hình $c_0 = (1; 0, x_1, \dots, x_k, 0, \dots, 0)$, với đầu vào trong $R_1, \dots, R_k$ và $0$ trong mọi thanh ghi khác, và đi các bước $c_0, c_1, c_2, \dots$ chừng nào còn đi được. Lần chạy *dừng* sau $t$ bước nếu $c_t$ là cấu hình dừng. Nếu không, lần chạy là vô hạn.
 5. **Vết của một tính toán** là danh sách $c_0, c_1, \dots$ các cấu hình của một lần chạy, hữu hạn khi lần chạy dừng và vô hạn khi nó không dừng.
+:::
+
+::: lean def:rgm-configuration
 :::
 
 Một lần chạy được xác định bởi chương trình và đầu vào: mỗi cấu hình không dừng có đúng một cấu hình tiếp theo. Đây là đòi hỏi của @sec:rgm-algorithms rằng mỗi bước được xác định bởi các lệnh và dữ liệu hiện tại. Một bước nhảy tới một số không phải là số thứ tự của một lệnh là được phép, và nó làm lần chạy dừng, giống như $\mathrm{halt}$. Nói riêng, chương trình rỗng, với $n = 0$, dừng ngay trên mọi đầu vào.
@@ -92,6 +101,9 @@ Trên mọi đầu vào $x, y$, chương trình Add của @eq:rgm-add dừng sau
 
 ::: proof
 Ta đếm các bước của vòng lặp thứ nhất bằng quy nạp. Nếu cấu hình là $(1; a, b, y, 0)$ với $b > 0$ thì ba bước dẫn tới $(1; a + 1, b - 1, y, 0)$: lệnh 1 trừ, lệnh 2 cộng và lệnh 3 nhảy trở lại. Từ $(1; 0, x, y, 0)$, sau $3x$ bước cấu hình là $(1; x, 0, y, 0)$, và một bước nữa nhảy tới $(4; x, 0, y, 0)$. Tương tự, $3y$ bước dẫn từ đó tới $(4; x + y, 0, 0, 0)$, và một bước nữa nhảy tới $(7; x + y, 0, 0, 0)$, là một cấu hình dừng. Lần chạy mất $3x + 1 + 3y + 1$ bước.
+:::
+
+::: lean prop:rgm-add
 :::
 
 Trên đầu vào $3, 2$, lần chạy mất $3 \cdot 3 + 3 \cdot 2 + 2 = 17$ bước, như @fig:rgm-opening cho thấy. Phép thử `ExampleWriteTrace` của gói in ra cùng vết chạy đó, từng hàng một, và kiểm tra nó.

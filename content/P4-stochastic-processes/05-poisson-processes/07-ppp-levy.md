@@ -8,6 +8,9 @@ Claims reach an insurer at the arrival times $T_1 < T_2 < \cdots$ of a Poisson p
 Let $(N_t)$ be a Poisson process of rate $\lambda > 0$, and let $\xi_1, \xi_2, \ldots$ be independent real variables with one law $\rho$, independent of $(N_t)$. The process $X_t = \sum_{i=1}^{N_t} \xi_i$, $t \ge 0$, is a **compound Poisson process** with the rate $\lambda$ and the jump law $\rho$.
 :::
 
+::: lean def:ppp-compound
+:::
+
 ::: proposition prop:ppp-compound (Increments and characteristic function) {lean="none: the law of the compound sum needs conditioning on the count, which is not in Lean yet"}
 Let $\varphi(u) = \mathbb{E}[e^{iu\xi_1}]$. For a compound Poisson process $(X_t)$:
 
@@ -33,6 +36,9 @@ A real process $(X_t)_{t \ge 0}$ is a **Lévy process** if
 2. for $0 \le t_0 < t_1 < \cdots < t_k$ the increments $X_{t_1} - X_{t_0}, \ldots, X_{t_k} - X_{t_{k-1}}$ are independent;
 3. $X_t - X_s$ has the law of $X_{t-s}$ for $s < t$;
 4. for almost every $\omega$, the path $t \mapsto X_t(\omega)$ is continuous from the right and has limits from the left.
+:::
+
+::: lean def:ppp-levy
 :::
 
 The line $X_t = bt$, Brownian motion (@def:brown-brownian) and each compound Poisson process are Lévy processes, and so is a sum of independent ones.

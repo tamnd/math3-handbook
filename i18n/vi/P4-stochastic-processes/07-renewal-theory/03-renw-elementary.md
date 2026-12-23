@@ -1,7 +1,7 @@
 ---
 title: Định lý đổi mới sơ cấp
 source: content/P4-stochastic-processes/07-renewal-theory/03-renw-elementary.md
-source_hash: "17ed5812"
+source_hash: "2d64c608"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ func Equation(z, f func(float64) float64, h float64, n int) []float64 {
     return Z
 }
 ```
+:::
+
+::: lean alg:renw-equation
 :::
 
 Với các khoảng cách mũ có trung bình $1$, nghiệm là $U(t) = t$. Với bước $h = 0.0025$, chương trình chính xác đến sai số $4 \cdot 10^{-5}$ trên $[0, 10]$. Với chiếc đèn, các sai số ứng với $h = 0.1$, $0.05$ và $0.01$ là $0.0124$, $0.0031$ và $0.00012$, nên chúng giảm như $h^2$.

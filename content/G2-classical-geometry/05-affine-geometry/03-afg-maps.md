@@ -10,6 +10,9 @@ $$ f(P + v) = f(P) + L(v) $$
 for each point $P$ and each $v \in V$. The map $L$ is the [linear part]{.idx} of $f$.
 :::
 
+::: lean def:afg-affine-map
+:::
+
 The condition says $f(Q) - f(P) = L(Q - P)$. The affine maps $F^n \to F^m$ are the maps $x \mapsto Mx + t$ with an $m \times n$ matrix $M$ and $t = f(0)$, the matrices of @prop:affine-matrix in homogeneous coordinates. A translation $\tau_v(P) = P + v$ is affine with the linear part $I$.
 
 ::: proposition prop:afg-map-combinations (Affine maps keep affine combinations)
@@ -22,6 +25,9 @@ for all points $P_i$ and all weights with $\lambda_1 + \dots + \lambda_k = 1$.
 Let $f$ be affine. With the origin $P_1$, the point $\sum_i \lambda_i P_i$ is $P_1 + \sum_i \lambda_i (P_i - P_1)$, and $f$ sends it to $f(P_1) + \sum_i \lambda_i L(P_i - P_1) = f(P_1) + \sum_i \lambda_i \bigl(f(P_i) - f(P_1)\bigr)$, which is $\sum_i \lambda_i f(P_i)$.
 
 Conversely, let $f$ keep affine combinations. Fix a point $O$ and put $L(v) = f(O + v) - f(O)$. The point $O + tv$ is $(1 - t) O + t (O + v)$, so $f(O + tv) = (1 - t) f(O) + t f(O + v)$, and $L(tv) = t L(v)$. The point $O + u + v$ is $(O + u) + (O + v) - O$, with the weights $1$, $1$, $-1$, so $L(u + v) = L(u) + L(v)$. Thus $L$ is linear. Finally, $f(P + v) = f(O + (P - O) + v) = f(O) + L(P - O) + L(v) = f(P) + L(v)$.
+:::
+
+::: lean prop:afg-map-combinations
 :::
 
 So an affine map sends a line to a line or a point, keeps midpoints and barycentric coordinates, and sends $P + W$ to $f(P) + L(W)$, which keeps parallel subspaces parallel.
@@ -52,6 +58,9 @@ The inverse of an affine bijection keeps affine combinations, so it is affine.
 The **affine group** of $\mathcal{A}$ is the group of the affine bijections $\mathcal{A} \to \mathcal{A}$. For $\mathcal{A} = F^n$ it is $\mathrm{AGL}_n(F)$. We write its element $x \mapsto Mx + t$ as $(M, t)$, with $M \in \mathrm{GL}_n(F)$ and $t \in F^n$.
 :::
 
+::: lean def:afg-affine-group
+:::
+
 The rule $M(Nx + s) + t = MNx + (Ms + t)$ gives the product
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 This is the product of the block matrices of @prop:affine-matrix.
@@ -76,12 +85,18 @@ The shear $(x, y) \mapsto (x + y, y)$ changes lengths and right angles. What sur
 Let $A \ne B$ and let $C$, $D$ be points with $D - C = \lambda (B - A)$ for a $\lambda \in F$. The number $\lambda$ is the ratio of $CD$ to $AB$, a **ratio of parallel segments**, and we write $\lambda = \overline{CD} / \overline{AB}$.
 :::
 
+::: lean def:afg-ratio
+:::
+
 ::: proposition prop:afg-ratio-kept (Affine maps keep ratios)
 Let $f$ be an affine map with $f(A) \ne f(B)$. If $\overline{CD} / \overline{AB} = \lambda$, then $\overline{f(C) f(D)} / \overline{f(A) f(B)} = \lambda$.
 :::
 
 ::: proof
 With the linear part $L$, $f(D) - f(C) = L(D - C) = \lambda L(B - A) = \lambda \bigl( f(B) - f(A) \bigr)$.
+:::
+
+::: lean prop:afg-ratio-kept
 :::
 
 ::: check chk:afg-maps

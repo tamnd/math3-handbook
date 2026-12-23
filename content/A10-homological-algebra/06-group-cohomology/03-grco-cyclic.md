@@ -38,7 +38,7 @@ The cohomology of $C_n$ never ends. So $\mathbb{Z}$ has no projective resolution
 
 ## Free groups
 
-::: theorem thm:grco-free (Cohomology of a free group)
+::: theorem thm:grco-free (Cohomology of a free group) {lean="none: the proof is long and is left to a later pass"}
 Let $F$ be a free group on a set $S$. Then $I_F$ is a free $F$-module with the basis of all $s - 1$ with $s \in S$. So
 $$ 0 \to \bigoplus_{s \in S} \mathbb{Z}[F] \, e_s \xrightarrow{\ d\ } \mathbb{Z}[F] \xrightarrow{\ \varepsilon\ } \mathbb{Z} \to 0 , \qquad d(e_s) = s - 1 , $$ {#eq:grco-free}
 is a free resolution, $H^n(F, A) = 0$ and $H_n(F, A) = 0$ for all $n \geq 2$ and all $A$, and $H^1(F, A)$ is the cokernel of $A \to \prod_{s \in S} A$, $a \mapsto (sa - a)_s$.

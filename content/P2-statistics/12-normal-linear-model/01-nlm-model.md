@@ -39,6 +39,9 @@ and the maximum of the log likelihood is $-\frac{n}{2}\big(\ln(2\pi\hat{\sigma}^
 The log likelihood is $\ell(\mathbf{b}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{1}{2s}\lVert \mathbf{y} - X\mathbf{b} \rVert^2$ for $s > 0$. For each fixed $s$, @eq:nlm-split shows that $\ell$ is largest at $\mathbf{b} = \hat{\boldsymbol{\beta}}$, which does not depend on $s$. So we maximize the profile $\ell(\hat{\boldsymbol{\beta}}, s) = -\frac{n}{2}\ln(2\pi s) - \frac{\operatorname{RSS}}{2s}$, as in @def:mle-profile. Its derivative $-\frac{n}{2s} + \frac{\operatorname{RSS}}{2s^2}$ is positive for $s < \frac{\operatorname{RSS}}{n}$ and negative after. So the maximum is at $s = \frac{\operatorname{RSS}}{n}$, and the value there is $-\frac{n}{2}\ln(2\pi\hat{\sigma}^2) - \frac{n}{2}$.
 :::
 
+::: lean prop:nlm-mle
+:::
+
 The estimator of $\boldsymbol{\beta}$ is the same as in Chapter 10: under normal errors, least squares is maximum likelihood. The estimator of $\sigma^2$ is not $s^2 = \frac{\operatorname{RSS}}{n - p}$ but $\hat{\sigma}^2 = \frac{\operatorname{RSS}}{n}$. By @prop:ols-rss-expectation, $E\operatorname{RSS} = (n - p)\sigma^2$, so
 $$ E\hat{\sigma}^2 = \frac{n - p}{n}\sigma^2 . $$
 The bias is $-\frac{p}{n}\sigma^2$. The fit uses $p$ directions of $\mathbb{R}^n$ to follow the data, and the residuals live in the other $n - p$ directions, so they are smaller than the errors.

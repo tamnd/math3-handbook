@@ -14,7 +14,7 @@ The two filtrations of one total complex. On the left the subcomplex ${}^{I}F^2$
 
 Write $H_I^{p,q}(C)$ for the cohomology of the row $q$ at the place $(p, q)$, and $H_{II}^{p,q}(C)$ for the cohomology of the column $p$ at this place. The morphism $d_I$ acts on $H_{II}(C)$, and $d_{II}$ acts on $H_I(C)$, because the squares commute.
 
-::: theorem thm:dbcx-double (The two spectral sequences of a double complex)
+::: theorem thm:dbcx-double (The two spectral sequences of a double complex) {lean="none: Mathlib has no the two spectral sequences of a double complex"}
 Let $C$ be a double complex. The filtrations @eq:dbcx-two-filtrations give two **spectral sequences of a double complex**, with
 $$ {}^{I}E_1^{p,q} = H_{II}^{p,q}(C), \qquad {}^{I}E_2^{p,q} = H^p\big(H_{II}^{\bullet,q}(C), d_I\big) , $$ {#eq:dbcx-first}
 $$ {}^{II}E_1^{p,q} = H_I^{q,p}(C), \qquad {}^{II}E_2^{p,q} = H^p\big(H_I^{q,\bullet}(C), d_{II}\big) . $$ {#eq:dbcx-second}
@@ -38,7 +38,7 @@ Many double complexes come from chain complexes, with $C^{-p,-q} = C_{p,q}$. The
 
 ## The staircase
 
-::: proposition prop:dbcx-staircase (The differentials by a staircase)
+::: proposition prop:dbcx-staircase (The differentials by a staircase) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $x_0 \in C^{p,q}$ with $d_{II}x_0 = 0$, and let $r \geq 1$. The class of $x_0$ in ${}^{I}E_1^{p,q}$ lives to page $r$ exactly when there are $x_i \in C^{p+i,\,q-i}$ for $1 \leq i \leq r - 1$ with
 $$ d_Ix_{i-1} = (-1)^{p+i-1}\,d_{II}x_i \qquad (1 \leq i \leq r - 1) . $$ {#eq:dbcx-staircase}
 Then $d_r[x_0] = [d_Ix_{r-1}]$. In particular, if $d_Ix_0 = d_{II}y$, then $d_2[x_0] = (-1)^p[d_Iy]$.
@@ -68,7 +68,7 @@ The second sequence has ${}^{II}E_1$ with the class of $e$ at $(0, 0)$ and the c
 
 Over a field the dimensions of all pages come from ranks. For a filtered complex $C$ of finite dimension let $\rho_n(p, q)$ be the rank of the map $F^pC^n \to C^{n+1}/F^qC^{n+1}$ that $d$ induces. Then $\dim Z_r^{p,n-p} = \dim F^pC^n - \rho_n(p, p + r)$.
 
-::: proposition prop:dbcx-ranks (Pages from ranks)
+::: proposition prop:dbcx-ranks (Pages from ranks) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Write $z_r^p(n) = \dim Z_r^{p,\,n-p}$. For $r \geq 1$ and $n = p + q$,
 $$ \dim E_r^{p,q} = z_r^p(n) - z_{r-1}^{p+1}(n) - z_{r-1}^{p-r+1}(n - 1) + z_r^{p-r+1}(n - 1) . $$ {#eq:dbcx-ranks}
 :::

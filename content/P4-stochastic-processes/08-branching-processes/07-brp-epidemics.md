@@ -8,6 +8,9 @@ One infected person comes to a town. Either the disease soon disappears, or it g
 Let $n \ge 1$ and $0 \le p \le 1$. In the **Reed-Frost model** generation 0 consists of one infective person, and $n$ other people are susceptible. Each infective person infects each susceptible person with probability $p$, independently of all other pairs. The newly infected people are the infective people of the next generation, and those of the old generation are immune. The epidemic ends when a generation has no infective people. Its final size $T$ is the number of people infected in all, with the first one.
 :::
 
+::: lean def:brp-reed-frost
+:::
+
 If there are $i$ infective people, a susceptible person escapes with probability $(1 - p)^i$. The program uses this.
 
 ::: algorithm alg:brp-reed-frost (Final size of an epidemic)
@@ -32,8 +35,14 @@ func ReedFrost(n int, p float64, rng *rand.Rand) int {
 ```
 :::
 
+::: lean alg:brp-reed-frost
+:::
+
 ::: definition def:brp-reproduction (Basic reproduction number)
 The **basic reproduction number** $R_0$ is the mean number of people that one infective person infects when all others are susceptible. In the Reed-Frost model $R_0 = np$.
+:::
+
+::: lean def:brp-reproduction
 :::
 
 @fig:brp-epidemic shows the final sizes of 10 000 simulated epidemics with $n = 1000$. For $R_0 = 0.8$ about 97 percent have at most 25 cases, and the largest one has 167. For $R_0 = 2$ an epidemic either stays below 25 cases or infects about 800 people. Nothing lies between.

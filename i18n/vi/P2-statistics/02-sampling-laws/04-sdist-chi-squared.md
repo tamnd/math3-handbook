@@ -1,7 +1,7 @@
 ---
 title: Phân phối khi bình phương
 source: content/P2-statistics/02-sampling-laws/04-sdist-chi-squared.md
-source_hash: "a2b9507b"
+source_hash: "d0a44733"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,6 +23,9 @@ $$ M_V(t) = \frac{1}{2^{k/2} \, \Gamma(k/2)} \int_0^\infty x^{k/2 - 1} e^{-(1/2 
 Các đạo hàm tại 0 là $M_V'(0) = k$ và $M_V''(0) = k(k + 2)$. Vậy $\mathbb{E}[V] = k$ và $\operatorname{Var}(V) = k(k + 2) - k^2 = 2k$. Điều này khớp với kỳ vọng $\frac{a}{\lambda}$ và phương sai $\frac{a}{\lambda^2}$ của phân phối gamma (@thm:gamma-mean-variance) với $a = \frac{k}{2}$ và $\lambda = \frac12$.
 :::
 
+::: lean prop:sdist-chi-squared-mgf
+:::
+
 ::: proposition prop:sdist-chi-squared-additive (Tổng các biến khi bình phương)
 1. Nếu $U \sim \chi^2(k)$ và $V \sim \chi^2(m)$ độc lập thì $U + V \sim \chi^2(k + m)$.
 2. Nếu $Z_1, \ldots, Z_k$ độc lập và có phân phối chuẩn tắc thì $Z_1^2 + \cdots + Z_k^2 \sim \chi^2(k)$.
@@ -34,6 +37,9 @@ Với phần 1, hàm sinh mômen của tổng các biến độc lập là tích
 Với phần 2 khi $k = 1$, cho $Z$ có phân phối chuẩn tắc, với mật độ $\varphi$ và hàm phân phối $\Phi$. Với $x > 0$,
 $$ \mathbb{P}(Z^2 \le x) = \mathbb{P}(-\sqrt x \le Z \le \sqrt x) = 2\Phi(\sqrt x) - 1 . $$
 Đạo hàm là $2\varphi(\sqrt x) \cdot \frac{1}{2\sqrt x} = \frac{1}{\sqrt{2\pi}} x^{-1/2} e^{-x/2}$. Vì $\Gamma(\frac12) = \sqrt\pi$, đây là $f_1(x)$ của @eq:sdist-chi-squared-density, nên $Z^2 \sim \chi^2(1)$. Các bình phương $Z_1^2, \ldots, Z_k^2$ độc lập, vì chúng là hàm của các biến độc lập (@prop:jd-functions-independent), và phần 1 cùng phép quy nạp theo $k$ cho trường hợp tổng quát.
+:::
+
+::: lean prop:sdist-chi-squared-additive
 :::
 
 Vậy $\chi^2(k)$ là phân phối của bình phương độ dài $\lVert \mathbf{Z} \rVert^2$ của một vectơ chuẩn tắc trong $\mathbb{R}^k$. Số $k$ là số bậc tự do: số bình phương độc lập trong tổng. @fig:sdist-chi-squared cho thấy các mật độ. Với $k = 1$, mật độ vô hạn tại 0; với $k = 2$, nó là mật độ mũ $\frac12 e^{-x/2}$; và với $k \ge 3$, nó tăng từ 0 lên một đỉnh tại $x = k - 2$.
@@ -66,6 +72,9 @@ Các $\mathbf{u}_i$ trực chuẩn, nên $\lVert P\mathbf{Z} \rVert^2 = W_1^2 + 
 Vectơ $P\mathbf{Z}$ là một hàm của $(W_1, \ldots, W_r)$ và $(I - P)\mathbf{Z}$ là một hàm của $(W_{r+1}, \ldots, W_n)$. Hai nhóm biến độc lập này không có phần tử chung, nên hai hàm độc lập (@prop:jd-functions-independent). Đây là phần 2.
 
 Với phần 3, hạng của $P$ là số chiều $r$ của ảnh $L$ của nó (@def:rank). Trong cơ sở $\mathbf{u}_1, \ldots, \mathbf{u}_n$, $P$ là ma trận chéo với $r$ phần tử 1 và $n - r$ phần tử 0, và các ma trận đồng dạng có cùng vết (@prop:similar-trace). Vậy $\operatorname{tr} P = r$.
+:::
+
+::: lean thm:sdist-projection-chi-squared
 :::
 
 ## Tính hàm phân phối

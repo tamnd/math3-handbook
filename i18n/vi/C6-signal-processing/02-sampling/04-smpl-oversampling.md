@@ -1,7 +1,7 @@
 ---
 title: "Lấy mẫu vượt mức"
 source: content/C6-signal-processing/02-sampling/04-smpl-oversampling.md
-source_hash: "98642b6e"
+source_hash: "04d290cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho tốc độ bằng $1$, và cho mỗi mẫu có một sai số với độ l
 
 ::: definition def:smpl-oversampling (Lấy mẫu vượt mức)
 Cho $f$ có băng tần giới hạn trong $[-\frac W2, \frac W2]$. Lấy mẫu $f$ ở một tốc độ $F = \lambda W$ với $\lambda > 1$ là **lấy mẫu vượt mức** với thừa số $\lambda$.
+:::
+
+::: lean def:smpl-oversampling
 :::
 
 Khi $\lambda > 1$, giữa các bản sao của phổ có những khoảng trống rộng $F - W$. Khi đó hàm hộp dùng để cắt lấy một bản sao có thể có các cạnh dốc nằm trong khoảng trống, và nhân của nó giảm nhanh hơn.

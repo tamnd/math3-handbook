@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng lôgarit"
 source: content/T2-algebraic-number-theory/07-unit-theorem/02-unth-log.md
-source_hash: "c3c2062f"
+source_hash: "9ee5b7aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Như trong @def:geon-embedding, cho $\sigma_1, \dots, \sigma_{r_1}$ là các ph�
 Ta gọi **phép nhúng lôgarit** của $K$ là ánh xạ $\operatorname{Log}_K \colon K^{\times} \to \mathbb{R}^{r_1+r_2}$ với
 $$ \operatorname{Log}_K(\alpha) = \bigl( e_1\log\lvert\sigma_1(\alpha)\rvert, \dots, e_{r_1+r_2}\log\lvert\sigma_{r_1+r_2}(\alpha)\rvert \bigr) , $$
 trong đó $e_i = 1$ với một phép nhúng thực $\sigma_i$ và $e_i = 2$ với một phép nhúng phức.
+:::
+
+::: lean def:unth-log
 :::
 
 Ánh xạ này biến tích thành tổng: $\operatorname{Log}_K(\alpha\beta) = \operatorname{Log}_K(\alpha) + \operatorname{Log}_K(\beta)$. Nó không phụ thuộc vào cách chọn trong mỗi cặp, vì $\lvert\bar z\rvert = \lvert z\rvert$. Tên “phép nhúng” là theo truyền thống, nhưng ánh xạ không đơn ánh: $\alpha$ và $-\alpha$ có cùng ảnh. Theo @eq:geon-norm, tổng các tọa độ của $\operatorname{Log}_K(\alpha)$ là $\log\lvert\operatorname{N}(\alpha)\rvert$. Với một phần tử khả nghịch, tổng này là $0$. Vậy các phần tử khả nghịch đi vào
@@ -40,6 +43,9 @@ Cho $\Lambda_K = \operatorname{Log}_K(\mathcal{O}_K^{\times})$.
 1. Nếu các tọa độ của $\operatorname{Log}_K(u)$ nhiều nhất là $B$ thì $\lvert\sigma(u)\rvert \leq e^B$ với mọi phép nhúng $\sigma$ của $K$. Các liên hợp của $u$ nằm trong số các $\sigma(u)$. Theo @thm:nfld-bounded, chỉ có hữu hạn $u$ như vậy.
 2. Một căn của đơn vị có giá trị tuyệt đối $1$ tại mỗi phép nhúng, nên ảnh của nó là $0$. Nếu $\operatorname{Log}_K(u) = 0$ thì mọi liên hợp của $u$ có giá trị tuyệt đối $1$, và $u$ là một căn của đơn vị theo định lý Kronecker (@thm:nfld-kronecker).
 3. $\operatorname{Log}_K$ là một đồng cấu trên $\mathcal{O}_K^{\times}$, và các giá trị của nó nằm trong $H$. Vậy $\Lambda_K$ là một nhóm con của $H$. Theo phần 1, mọi tập bị chặn chứa hữu hạn phần tử của nó, nên nó rời rạc. @thm:geon-discrete cho các vectơ $v_1, \dots, v_s$ của $\Lambda_K \subseteq H$. Chúng độc lập tuyến tính, nên $s \leq \dim H = r$.
+:::
+
+::: lean prop:unth-discrete
 :::
 
 Nhóm $\Lambda_K$ là **dàn các phần tử khả nghịch** của $K$. Ở thời điểm này, cái tên là một lời hứa. Ta biết rằng $\Lambda_K$ có nhiều nhất $r$ hướng độc lập, nhưng nó có thể có ít hơn.

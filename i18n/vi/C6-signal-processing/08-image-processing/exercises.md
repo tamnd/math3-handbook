@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/C6-signal-processing/08-image-processing/exercises.md
-source_hash: "928918f0"
+source_hash: "4ab2212c"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,6 +94,9 @@ Tính các hình chiếu của các hình elip `Phantom` trong `examples/C6/imag
 
 ::: exercise exr:imgp-lean {level=2 lean=true}
 Chứng minh trong Lean rằng $e^{-x^2} e^{-y^2} = e^{-(x^2 + y^2)}$ với $x$ và $y$ thực. Điều này thuộc về @thm:imgp-gaussian hay thuộc về mệnh đề đảo của nó?
+:::
+
+::: lean exr:imgp-lean
 :::
 
 ## Cùng trao đổi

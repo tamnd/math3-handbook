@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại của dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/04-jor-existence.md
-source_hash: "28863722"
+source_hash: "3ee81021"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Theo @thm:jor-decomposition, $V = G_{\lambda_1} \oplus \dots \oplus G_{\lambda_k
 Bây giờ cho $J = J_{k_1}(\mu_1) \oplus \dots \oplus J_{k_s}(\mu_s)$ là một dạng Jordan bất kỳ của $T$. Nó là ma trận tam giác trên, nên $\chi_T = \chi_J = \prod_j (x - \mu_j)^{k_j}$, và suy ra phần 1. Với phần 2, $J - \lambda I$ là chéo khối, với các khối $J_{k_j}(\mu_j - \lambda)$. Một khối với $\mu_j \neq \lambda$ thì khả nghịch, và một khối với $\mu_j = \lambda$ là phép dịch $N_{k_j}$, có hạt nhân số chiều $1$. Vậy $\dim \ker (J - \lambda I)$ là số khối có trị riêng $\lambda$. Với phần 3, một đa thức $p$ triệt tiêu $J$ đúng khi nó triệt tiêu mọi khối. Đa thức tối tiểu của $J_k(\mu)$ là $(x - \mu)^k$, nên $p$ triệt tiêu $J$ đúng khi mỗi $(x - \mu_j)^{k_j}$ chia hết $p$. Đa thức chuẩn hóa $p$ bậc nhỏ nhất có tính chất này có, với mỗi $\lambda$, số mũ bằng cỡ của khối lớn nhất có trị riêng $\lambda$.
 :::
 
+::: lean thm:jor-existence
+:::
+
 ::: example ex:jor-existence (Hai dạng Jordan)
 Với $A$ của @ex:jor-four, cơ sở xích của @ex:jor-chains là một cơ sở Jordan. Với $S = [\, s_1 \mid s_2 \mid s_3 \mid s_4 \,]$, trong đó $s_1 = (1, 0, 1, 2)$, $s_2 = (0, -1, 0, -1)$, $s_3 = e_1$ và $s_4 = e_4$,
 $$ S^{-1} A S = J_3(2) \oplus J_1(2) = \begin{bmatrix} 2 & 1 & 0 & 0 \\ 0 & 2 & 1 & 0 \\ 0 & 0 & 2 & 0 \\ 0 & 0 & 0 & 2 \end{bmatrix}. $$
@@ -60,6 +63,9 @@ Trị riêng $2$ có bội đại số $4$, bội hình học $2$ (hai khối), 
 
 ::: corollary cor:jor-complex (Mọi ma trận phức đều có dạng Jordan)
 Mọi ma trận phức vuông $A$ đều đồng dạng với một ma trận Jordan: $A = S J S^{-1}$ với một ma trận phức khả nghịch $S$ và một ma trận Jordan $J$.
+:::
+
+::: lean cor:jor-complex
 :::
 
 Cơ sở Jordan còn xa mới là duy nhất. Trong @ex:jor-chains ta có thể thay $e_1$ bằng $e_1 + e_4$, hoặc bằng $2 e_1$, và được một xích khác có độ dài $3$. Thứ tự các khối cũng tùy ý. Mục 6.5 chứng minh rằng bản thân các khối không thay đổi: không kể thứ tự, chúng chỉ phụ thuộc vào $T$.

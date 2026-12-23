@@ -14,14 +14,23 @@ The ends of the chords come from the light cone. On the line $\gamma(t) = \cosh 
 An **ideal point** is a ray $\{ t \ell : t > 0 \}$ of a lightlike vector $\ell$ with $\ell_3 > 0$. The line $\gamma$ has the ideal points of $p + u$ and $p - u$, its ends.
 :::
 
+::: lean def:hyb-ideal-point
+:::
+
 The map $\kappa$ sends the ideal point of $\ell$ to the point $(\ell_1 / \ell_3, \ell_2 / \ell_3)$ of the unit circle. Two lines that do not meet can still share an end.
 
 ::: definition def:hyb-limiting-parallel (Limiting parallel)
 Two distinct lines of $\mathbf{H}^2$ are **limiting parallel** if they do not meet and have a common ideal point.
 :::
 
+::: lean def:hyb-limiting-parallel
+:::
+
 ::: definition def:hyb-ultraparallel (Ultraparallel lines)
 Two lines of $\mathbf{H}^2$ are **ultraparallel lines** if they do not meet and have no common ideal point.
+:::
+
+::: lean def:hyb-ultraparallel
 :::
 
 ::: proposition prop:hyb-two-reflections (Two lines and two reflections) {lean="none: the proof is long and is left to a later pass"}

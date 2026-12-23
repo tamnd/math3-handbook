@@ -1,7 +1,7 @@
 ---
 title: "Các số nguyên tố phân rã như thế nào"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/03-cyfd-splitting.md
-source_hash: "cfa98618"
+source_hash: "c9b6936e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ và mọi $\mathfrak{P}_i$ khác nhau với bậc thặng dư $f$.
 
 ::: proof
 Trường $L = \mathbb{Q}(\zeta_n)$ là mở rộng Galois của $\mathbb{Q}$, nên mọi nguyên tố trên $p$ có cùng $e$ và cùng $f$. Ta gọi chúng là $e_L$ và $f_L$, và $g_L$ là số các nguyên tố đó, nên $e_L f_L g_L = \varphi(n) = \varphi(p^a)\varphi(m)$. Trường này chứa $\mathbb{Q}(\zeta_{p^a})$, trong đó $p$ có chỉ số phân nhánh $\varphi(p^a)$ theo @lem:cyfd-lambda (với $p^a \leq 2$ thì chỉ số này là $1$). Nó cũng chứa $\mathbb{Q}(\zeta_m)$, trong đó $p$ có bậc thặng dư $f$ và $g$ nguyên tố theo @thm:ramk-cyclotomic. Các số $e$ và $f$ có tính nhân trong các tháp (@eq:ramk-tower-ef), và trên mỗi nguyên tố của trường nhỏ có một nguyên tố của trường lớn. Do đó $e_L \geq \varphi(p^a)$, $f_L \geq f$ và $g_L \geq g$. Tích của ba cận dưới là $\varphi(p^a)fg = \varphi(n)$. Vậy cả ba là đẳng thức.
+:::
+
+::: lean prop:cyfd-splitting
 :::
 
 ::: example ex:cyfd-splitting (Các số nguyên tố chia hết $n$)
@@ -38,6 +41,9 @@ Cho $\mathfrak{P}$ là một nguyên tố của $\mathbb{Q}(\zeta_n)$ không ch�
 
 ::: proof
 Chuẩn là $p^f$, trong đó $f$ là cấp của $p$ modulo $n$.
+:::
+
+::: lean cor:cyfd-norms
 :::
 
 Vậy các ước nguyên tố của một chuẩn từ $\mathbb{Z}[\zeta_5]$ là $5$, các số nguyên tố $p \equiv 1 \pmod 5$, và các số nguyên tố khác với số mũ ít nhất là $2$. Chẳng hạn chuẩn của $3 + \zeta_5$ là $\frac{3^5 + 1}{4} = 61$, chuẩn của $4 + \zeta_5$ là $\frac{4^5 + 1}{5} = 205 = 5 \cdot 41$, và $61$ và $41$ bằng $1$ modulo $5$.

@@ -1,7 +1,7 @@
 ---
 title: "Dãy phổ Künneth"
 source: content/A10-homological-algebra/09-double-filtered/06-dbcx-kunneth.md
-source_hash: "5623a074"
+source_hash: "b2e044b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $C$ là một phức các $R$-môđun phải phẳng và $N$ là một $R$-môđun trái. Các nhóm $H_n(C)$ không xác định $H_n(C \otimes_R N)$, nhưng chúng xác định một trang thứ hai.
 
-::: theorem thm:dbcx-kunneth (Dãy phổ Künneth)
+::: theorem thm:dbcx-kunneth (Dãy phổ Künneth) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $C$ là một phức các $R$-môđun phải phẳng với $C_q = 0$ với mọi $q < q_0$, và cho $N$ là một $R$-môđun trái. Có một dãy phổ
 $$ E^2_{p,q} = \operatorname{Tor}_p^R(H_q(C), N) \Rightarrow H_{p+q}(C \otimes_R N) , $$ {#eq:dbcx-kunneth}
 gọi là **dãy phổ Künneth**.

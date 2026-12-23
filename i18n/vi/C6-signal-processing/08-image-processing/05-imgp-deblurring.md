@@ -1,7 +1,7 @@
 ---
 title: "Khử độ nhòe"
 source: content/C6-signal-processing/08-image-processing/05-imgp-deblurring.md
-source_hash: "070c0f28"
+source_hash: "ef9d2c1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ $$ \hat f[k, l] = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} f[i, j] \, \omega_M^{ki} \, 
 Một ảnh nhòe có nhiễu là
 $$ g = h * f + w , \qquad (h * f)[i, j] = \sum_{k=0}^{M-1} \sum_{l=0}^{N-1} h[k, l] \, f[i - k, \, j - l] , $$ {#eq:imgp-blur}
 trong đó $f$ là ảnh nét, $h$ là một mặt nạ thực đã biết, gọi là *độ nhòe*, và $w$ là nhiễu. Các chỉ số quay vòng.
+:::
+
+::: lean def:imgp-blur
 :::
 
 Áp dụng cho cả hai chỉ số, định lý tích chập (@thm:tgi-convolution) biến đẳng thức này thành $\hat g = \hat h \hat f + \hat w$, một phương trình cho mỗi tần số. **Giải chập** là bài toán tìm $f$ từ $g$ và $h$. Ý tưởng đầu tiên là chia cho $\hat h$. Kết quả là $\hat f + \hat w / \hat h$. Với nhiễu trắng có độ lệch chuẩn $\sigma$, kỳ vọng của bình phương sai số là
