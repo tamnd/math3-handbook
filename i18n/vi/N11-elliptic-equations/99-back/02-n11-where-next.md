@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/N11-elliptic-equations/99-back/02-n11-where-next.md
-source_hash: "7d93ffe5"
+source_hash: "6d22a0be"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Các trị riêng của Chương 8 thuộc về các toán tử trên các miề
 
 ## N20 Lý thuyết độ đo hình học
 
-Mục 2.8 đã chứng minh một bất đẳng thức đẳng chu từ bất đẳng thức Sobolev, và Chương 11 đã tìm các mặt cực tiểu là đồ thị. N20 nghiên cứu các tập có chu vi nhỏ nhất và các mặt không phải là đồ thị. Cách làm của Mục 12.7, một ước lượng ở nơi một năng lượng đã đổi tỉ lệ là nhỏ và một cận cho độ lớn của phần còn lại, trở lại trong cột mốc của N20. Ở đó, biên của một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ trơn ngoài một tập đóng có số chiều không vượt quá $n - 8$. Sách cần N7 và G4 Đa tạp.
+Mục 2.8 đã chứng minh một bất đẳng thức đẳng chu từ bất đẳng thức Sobolev, và Chương 11 đã tìm các mặt cực tiểu là đồ thị. N20 nghiên cứu các tập có chu vi nhỏ nhất và các mặt không phải là đồ thị. Cách làm của Mục 12.7, một ước lượng ở nơi một năng lượng đã đổi tỉ lệ là nhỏ và một cận cho độ lớn của phần còn lại, trở lại trong cột mốc của N20. Ở đó, biên của một tập cực tiểu hóa chu vi trong $\mathbb{R}^n$ trơn ngoài một tập đóng có số chiều không vượt quá $n - 8$. Sách cần thêm G4 Đa tạp.
 
 ## C10 Phương trình đạo hàm riêng số
 
