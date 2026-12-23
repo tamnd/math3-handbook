@@ -1,0 +1,9 @@
+title: "Tính ergodic, trộn yếu và trộn"
+budget: 27
+concepts: [mixing-system, weakly-mixing-system, convergence-in-density, eigenfunction-of-system, van-der-corput-difference, mixing-of-order-k, cutting-and-stacking, chacon-map]
+figures: [n16-wmx-opening, n16-wmx-correlations, n16-wmx-characters, n16-wmx-density, n16-wmx-product, n16-wmx-implications, n16-wmx-chacon-towers, n16-wmx-chacon-return, n16-wmx-markov-error]
+sources: [einsiedler2011, walters1982, petersen1983, furstenberg1981, koopmanvonneumann1932, halmos1943, halmos1944, rokhlin1948, renyi1958, chacon1969, furstenberg1977, sinai1970, bunimovich1979, blumhanson1960, deljunco1978, vandercorput1931, mathlib2026]
+source: content/N16-ergodic-theory/04-mixing/chapter.yaml
+source_hash: "2462d5b9"
+translator: agent
+reviewed_by: ""

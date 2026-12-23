@@ -1,0 +1,12 @@
+key: birkhoff1936
+type: article
+authors: [Garrett Birkhoff]
+title: Lie groups simply isomorphic with no linear group
+journal: Bulletin of the American Mathematical Society
+volume: 42
+number: 12
+year: 1936
+pages: 883-888
+doi: 10.1090/S0002-9904-1936-06457-8
+open: true
+note: Shows that the quotient of the group of the upper triangular real 3 by 3 matrices with ones on the diagonal by an infinite cyclic central subgroup is not isomorphic to a linear group.
