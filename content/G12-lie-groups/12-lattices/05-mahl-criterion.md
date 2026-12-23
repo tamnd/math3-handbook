@@ -8,7 +8,7 @@ In the last two sections the group was given and we studied the quotient. Now we
 The [[space-of-lattices|**space of unimodular lattices**]] is $X_n = SL(n, \mathbb{R})/SL(n, \mathbb{Z})$. The point $g\,SL(n, \mathbb{Z})$ is the lattice $g\mathbb{Z}^n$. For $\Lambda \in X_n$ let $\ell(\Lambda)$ be the length of a shortest nonzero vector of $\Lambda$.
 :::
 
-The word *unimodular* means here that the covolume is $1$. The topology is that of the quotient: $\Lambda_k \to \Lambda$ if and only if there are bases of $\Lambda_k$ that converge to a basis of $\Lambda$. This follows from the local sections of @thm:gsub-quotient. By @thm:mahl-finite-volume the space $X_n$ has one $SL(n, \mathbb{R})$-invariant probability measure. We write $\lambda_1$ for it. A **random lattice** is a random point of $X_n$ with this law.
+The word *unimodular* means here that the covolume is $1$. The topology is that of the quotient: $\Lambda_k \to \Lambda$ if and only if there are bases of $\Lambda_k$ that converge to a basis of $\Lambda$. This follows from the local sections of @thm:gsub-quotient. By @thm:mahl-finite-volume the space $X_n$ has one $SL(n, \mathbb{R})$-invariant probability measure. We write $\lambda_1$ for it. A *random lattice* is a random point of $X_n$ with this law.
 
 The function $\ell$ is continuous. In fact, for $h \in SL(n, \mathbb{R})$ each vector $v$ satisfies $|v|/\lVert h^{-1} \rVert \le |hv| \le \lVert h \rVert |v|$. Therefore
 $$ \lVert h^{-1} \rVert^{-1}\ell(\Lambda) \le \ell(h\Lambda) \le \lVert h \rVert \, \ell(\Lambda) , $$ {#eq:mahl-ell}
@@ -26,7 +26,7 @@ $$ a_i \ge \Big( \frac{\sqrt3}{2} \Big)^{i - 1}a_1 \ge \Big( \frac{\sqrt3}{2} \B
 Since $\prod a_i = 1$, also $a_i \le s^{-(n - 1)}$. So $(k, a, n)$ is in a compact subset of $K \times A \times N$, which does not depend on $\Lambda$. Its image in $X_n$ is compact and contains $M$.
 :::
 
-This is the [[mahler-criterion|criterion of Mahler]] [@mahler1946]. In words, the lattices of a sequence in $X_n$ can leave every compact set in only one way: they contain shorter and shorter vectors. So $X_n$ is a union of the compact sets $\{ \Lambda : \ell(\Lambda) \ge r \}$, and the rest $\{ \ell < r \}$ is called the *cusp*. For $n = 2$ the reduced basis has $|v_1| = y^{-1/2}$, so
+This theorem is [[mahler-criterion|**Mahler's compactness criterion**]] [@mahler1946]. In words, the lattices of a sequence in $X_n$ can leave every compact set in only one way: they contain shorter and shorter vectors. So $X_n$ is a union of the compact sets $\{ \Lambda : \ell(\Lambda) \ge r \}$, and the rest $\{ \ell < r \}$ is called the *cusp*. For $n = 2$ the reduced basis has $|v_1| = y^{-1/2}$, so
 $$ \ell(\Lambda) = y^{-1/2} \quad \text{for the shape } x + iy \in \mathcal{F} , $$ {#eq:mahl-ell-y}
 and the cusp is the upper end of $\mathcal{F}$.
 

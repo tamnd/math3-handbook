@@ -87,7 +87,7 @@ For $h \in G$ the function $u'(g) = u(hg)$ has the same property as $u$. So $\in
 :::
 
 ::: solution exr:mahl-finite-index
-There is a continuous $f > 0$ on $G$ with $\int f \, d\mu_G < \infty$, because $G$ is a union of countably many compact sets. If $\operatorname{covol}$ is defined as in @eq:mahl-unfold, then $s(g) = \sum_{\gamma \in \Gamma} f(g\gamma)$ is finite for almost all $g\Gamma$. Let $\varphi = f/s$ where $s$ is finite, and $\varphi = 0$ elsewhere. Then $\sum_{\gamma \in \Gamma}\varphi(g\gamma) = 1$ almost everywhere, and $\operatorname{covol}(\Gamma) = \int_G \varphi \, d\mu_G$ by @eq:mahl-unfold.
+There is a continuous $f > 0$ on $G$ with $\int f \, d\mu_G < \infty$, because $G$ is a union of countably many compact sets. By @eq:mahl-unfold the sum $s(g) = \sum_{\gamma \in \Gamma} f(g\gamma)$ has a finite integral over $G/\Gamma$, so it is finite almost everywhere. Let $\varphi = f/s$ where $s$ is finite, and $\varphi = 0$ elsewhere. Then $\sum_{\gamma \in \Gamma}\varphi(g\gamma) = 1$ almost everywhere, and $\operatorname{covol}(\Gamma) = \int_G \varphi \, d\mu_G$ by @eq:mahl-unfold.
 
 Let $\Gamma$ be the disjoint union of $\Gamma'\delta_1, \dots, \Gamma'\delta_m$, and let $\psi(g) = \sum_i \varphi(g\delta_i)$. Then $\sum_{\gamma' \in \Gamma'}\psi(g\gamma') = \sum_{\gamma \in \Gamma}\varphi(g\gamma) = 1$ for almost all $g$. Hence $\operatorname{covol}(\Gamma') = \int_G \psi \, d\mu_G$. By right invariance this is $m\int_G \varphi \, d\mu_G = m\operatorname{covol}(\Gamma)$.
 :::

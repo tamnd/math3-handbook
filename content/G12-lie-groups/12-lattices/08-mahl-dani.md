@@ -4,7 +4,7 @@ title: Orbits and approximation by fractions
 
 How well can a real number $\alpha$ be approximated by fractions $p/q$? A good measure is $q\,|q\alpha - p| = q^2\,|\alpha - p/q|$. Let $\lVert x \rVert$ be the distance from the real number $x$ to the nearest integer, and let
 $$ c(\alpha) = \inf_{q \ge 1} q\,\lVert q\alpha \rVert . $$ {#eq:mahl-bad}
-The number $\alpha$ is **badly approximable** if $c(\alpha) > 0$. A rational number has $c(\alpha) = 0$, since $\lVert q\alpha \rVert = 0$ for its denominator $q$. This section turns the question into one about an orbit in $X_2$. Let
+The number $\alpha$ is called *badly approximable* if $c(\alpha) > 0$. A rational number has $c(\alpha) = 0$, since $\lVert q\alpha \rVert = 0$ for its denominator $q$. This section turns the question into one about an orbit in $X_2$. Let
 $$ \Lambda_\alpha = \begin{pmatrix} 1 & \alpha \\ 0 & 1 \end{pmatrix}\mathbb{Z}^2 = \{ (q\alpha - p, \, q) : p, q \in \mathbb{Z} \} , \qquad g_t = \begin{pmatrix} e^t & 0 \\ 0 & e^{-t} \end{pmatrix} . $$ {#eq:mahl-alpha-lattice}
 For growing $t$ the matrix $g_t$ makes the first coordinate, the error of the fraction, longer. It makes the second coordinate, the denominator, shorter. A good fraction $p/q$ is a vector that is short at a certain time.
 
@@ -51,7 +51,7 @@ For $\alpha = \frac27$ the vector with $q = 7$ and $x = 0$ has the length $7e^{-
 :::
 
 ::: figure fig:mahl-dani {fig=g12-mahl-dani width=0.95}
-The length of a shortest vector of $g_t\Lambda_\alpha$ for three numbers $\alpha$. For the golden number it stays above $0.874$ (dashed). For $\pi$ the fractions $22/7$ and $355/113$ give two deep minima. For $2/7$ the length tends to $0$.
+The length of a shortest vector of $g_t\Lambda_\alpha$ for three numbers $\alpha$. For the golden number it stays above $0.874$ (dashed). For $\pi$ the fractions $22/7$ and $355/113$ give two sharp minima. For $2/7$ the length tends to $0$.
 :::
 
 It is not known whether $\pi$ is badly approximable. For quadratic irrational numbers such as $\sqrt2$ the answer is yes, and the reason is a compact orbit (@exr:mahl-quadratic).

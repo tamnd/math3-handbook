@@ -16,8 +16,11 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\operatorname{covol}(\Gamma)$ | the covolume of a discrete subgroup | @sec:mahl-lattices |
-| $K$, $A$, $N$ | $SO(n)$, positive diagonal and unipotent upper triangular matrices | @sec:mahl-modular |
-| $a_i$, $n_{ij}$, $t_i$ | the coordinates of $g = kan$, and $t_i = a_i/a_{i + 1}$ | @sec:mahl-modular |
+| $K$ | the group $SO(n)$ | @sec:mahl-modular |
+| $A$ | the positive diagonal matrices of determinant $1$ | @sec:mahl-modular |
+| $N$ | the upper triangular matrices with $1$ on the diagonal | @sec:mahl-modular |
+| $a_i$ | the diagonal entries of $a$ in $g = kan$ | @sec:mahl-modular |
+| $t_i$ | the quotients $a_i/a_{i + 1}$ | @sec:mahl-modular |
 | $\rho(a)$ | the density $\prod_{i < j} a_i/a_j$ | @sec:mahl-modular |
 | $\tau(g)$ | the shape $v_2/v_1 = x + iy$ of a basis of the plane | @sec:mahl-modular |
 | $\mathcal{F}$ | the modular domain | @sec:mahl-modular |
@@ -26,6 +29,8 @@ title: Summary
 | $\ell(\Lambda)$ | the length of a shortest nonzero vector | @sec:mahl-criterion |
 | $\lambda_1$ | the invariant probability measure on $X_n$ | @sec:mahl-criterion |
 | $\zeta(n)$ | $\sum_{m \ge 1} m^{-n}$ | @sec:mahl-mean-value |
-| $H$, $H_{\mathbb{Z}}$ | the group of a quadratic form, and its integer points | @sec:mahl-cocompact |
+| $H$ | the group of a quadratic form $Q$ | @sec:mahl-cocompact |
+| $H_{\mathbb{Z}}$ | the integer points of $H$ | @sec:mahl-cocompact |
 | $\lVert x \rVert$, $c(\alpha)$ | the distance to the nearest integer, and $\inf_q q\,\lVert q\alpha \rVert$ | @sec:mahl-dani |
-| $\Lambda_\alpha$, $g_t$ | the lattice of $\alpha$, and $\operatorname{diag}(e^t, e^{-t})$ | @sec:mahl-dani |
+| $\Lambda_\alpha$ | the lattice of the vectors $(q\alpha - p, q)$ | @sec:mahl-dani |
+| $g_t$ | the matrix $\operatorname{diag}(e^t, e^{-t})$ | @sec:mahl-dani |

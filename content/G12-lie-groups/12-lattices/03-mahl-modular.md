@@ -15,7 +15,7 @@ Let $v_1, \dots, v_n$ be the columns of $g$. The Gram-Schmidt process gives orth
 $$ v_j = a_jk_j + \sum_{i < j} a_in_{ij}k_i . $$ {#eq:mahl-gram}
 This is $g = kan$. The factors are unique and depend continuously on $g$. Also $\det k = \pm 1$ has the sign of $\det g = 1$, so $k \in K$ and $\det a = 1$.
 
-Let $B = AN$. The group $K \times B$ acts on $G$ by $(k, b)\cdot g = kgb^{-1}$. This action is simply transitive by the first part, so there is one invariant Radon measure on $G$ up to a factor. The group $G$ is unimodular (@prop:lhaa-unimodular), so $\mu_G$ is such a measure. We show that $\rho(a) \, dk \, da \, dn$ is another one. It is invariant under $K$. Right multiplication by $n' \in N$ replaces $n$ by $nn'$. The new entry $n_{ij} + n'_{ij} + \sum_{i < l < j} n_{il}n'_{lj}$ is $n_{ij}$ plus a function of entries nearer to the diagonal in the same row, so $dn$ does not change. Right multiplication by $a' \in A$ gives $kana' = k(aa')(a'^{-1}na')$. The entry $n_{ij}$ gets the factor $a'_j/a'_i$, so $dn$ gets the factor $\rho(a')^{-1}$, and $\rho(aa') = \rho(a)\rho(a')$ cancels it.
+Let $B = AN$. The group $K \times B$ acts on $G$ by $(k, b)\cdot g = kgb^{-1}$. By the first part this action is transitive, and only the unit has a fixed point, so there is one invariant Radon measure on $G$ up to a factor. The group $G$ is unimodular (@prop:lhaa-unimodular), so $\mu_G$ is such a measure. We show that $\rho(a) \, dk \, da \, dn$ is another one. It is invariant under $K$. Right multiplication by $n' \in N$ replaces $n$ by $nn'$. The new entry $n_{ij} + n'_{ij} + \sum_{i < l < j} n_{il}n'_{lj}$ is $n_{ij}$ plus a function of entries nearer to the diagonal in the same row, so $dn$ does not change. Right multiplication by $a' \in A$ gives $kana' = k(aa')(a'^{-1}na')$. The entry $n_{ij}$ gets the factor $a'_j/a'_i$, so $dn$ gets the factor $\rho(a')^{-1}$, and $\rho(aa') = \rho(a)\rho(a')$ cancels it.
 :::
 
 The numbers $t_i = a_i/a_{i + 1}$ for $1 \le i < n$ are coordinates on $A$. They identify $A$ with the product of $n - 1$ groups $(0, \infty)$, so we can take $da = \prod_i dt_i/t_i$. In $\rho$ the number $t_l$ occurs once for each pair $i \le l < j$, so $\rho(a) = \prod_l t_l^{l(n - l)}$.
@@ -26,7 +26,7 @@ where $K$ has mass $1$. The basis is $v_1 = y^{-1/2}k_1$, $v_2 = y^{-1/2}(xk_1 +
 
 Let $\gamma = \begin{pmatrix} p & q \\ r & s \end{pmatrix} \in \Gamma$. The columns of $g\gamma$ are $pv_1 + rv_2$ and $qv_1 + sv_2$, so
 $$ \tau(g\gamma) = \frac{s\,\tau(g) + q}{r\,\tau(g) + p} . $$ {#eq:mahl-moebius}
-Thus the orbits of the maps $\tau \mapsto (s\tau + q)/(r\tau + p)$ on the half-plane are the shapes of the lattices $g\mathbb{Z}^2$. Each such $\Lambda$ has one orbit, and the problem is to choose one point in each orbit.
+Thus the orbits of the maps $\tau \mapsto (s\tau + q)/(r\tau + p)$ on the half-plane are the shapes of the lattices $g\mathbb{Z}^2$. Each such $\Lambda$ has one orbit, and the problem is to choose one point in each orbit. @fig:mahl-modular shows the choice.
 
 ::: theorem thm:mahl-modular (The modular group is a lattice) {lean="none: Mathlib has the fundamental domain, but not its finite measure"}
 Let $\mathcal{F} = \{ \tau : \operatorname{Im}\tau > 0, \; |\tau| \ge 1, \; |\operatorname{Re}\tau| \le \frac12 \}$.

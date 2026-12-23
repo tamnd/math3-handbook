@@ -16,7 +16,7 @@ $SL(n, \mathbb{R}) = \mathfrak{S} \cdot SL(n, \mathbb{Z})$. In other words, each
 :::
 
 ::: proof
-We show by induction on $n$ that each lattice $\Lambda$ of any covolume in a Euclidean space $E$ of dimension $n$ has a basis with @eq:mahl-siegel-set, whose first vector is a shortest nonzero vector of $\Lambda$. Here $a_i$, $n_{ij}$ are the numbers in @eq:mahl-gram. For $n = 1$ there is nothing to show.
+Let $\Lambda$ be a lattice of any covolume in a Euclidean space $E$ of dimension $n$. We show by induction on $n$ that $\Lambda$ has a basis with @eq:mahl-siegel-set, whose first vector is a shortest nonzero vector. Here $a_i$, $n_{ij}$ are the numbers in @eq:mahl-gram. For $n = 1$ there is nothing to show.
 
 Let $n \ge 2$, and let $v_1$ be a shortest nonzero vector, with $a_1 = |v_1|$. Let $p$ be the orthogonal projection of $E$ to $E' = v_1^\perp$. Let $w \in \Lambda$ with $p(w) \ne 0$. We add a multiple of $v_1$ to $w$ such that $w = xv_1 + p(w)$ with $|x| \le \frac12$. As $|w| \ge |v_1|$,
 $$ |p(w)|^2 = |w|^2 - x^2|v_1|^2 \ge \tfrac34|v_1|^2 . $$ {#eq:mahl-projection}
