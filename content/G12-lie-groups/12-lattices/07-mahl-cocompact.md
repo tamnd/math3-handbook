@@ -14,7 +14,7 @@ Let there be a solution other than $(0, 0, 0)$, and take one with $\max(|x|, |y|
 
 Let $Q$ be a quadratic form in $n$ variables with integer coefficients, and let
 $$ H = \{ h \in SL(n, \mathbb{R}) : Q(hx) = Q(x) \text{ for all } x \} . $$ {#eq:mahl-form-group}
-This is a closed subgroup, so it is a Lie group (@thm:gsub-closed-subgroup). It acts on $X_n$, and the stabilizer of $\mathbb{Z}^n$ is $H_{\mathbb{Z}} = H \cap SL(n, \mathbb{Z})$, the *integer points* of $H$. Most orbits of $H$ in $X_n$ are complicated, but this one is not.
+This is a closed subgroup, so it is a Lie group (@thm:gsub-closed-subgroup). It acts on $X_n$, and the stabilizer of $\mathbb{Z}^n$ is $H_{\mathbb{Z}} = H \cap SL(n, \mathbb{Z})$, the *integer points* of $H$. If $Q$ is indefinite and not degenerate, then most orbits of $H$ in $X_n$ are complicated, but this one is not.
 
 ::: lemma lem:mahl-closed-orbit (A closed orbit) {lean="none: not in Mathlib"}
 The orbit $H\mathbb{Z}^n = \{ h\mathbb{Z}^n : h \in H \}$ is a closed subset of $X_n$.
@@ -41,7 +41,13 @@ By @lem:mahl-no-zero the theorem applies to $Q = x^2 + y^2 - 3z^2$. We can take 
 
 We can see this quotient. The lines through $0$ on which $Q$ is negative are the points $(x, y, 1)$ with $x^2 + y^2 < 3$. This disk is a model of the hyperbolic plane, and $H$ acts on it by isometries. For a vector $e$ with $Q(e) > 0$ the reflection
 $$ s_e(v) = v - \frac{2B(v, e)}{Q(e)}e , \qquad B(v, w) = v_1w_1 + v_2w_2 - 3v_3w_3 , $$ {#eq:mahl-reflection}
-preserves $Q$, and $-s_e$ is in $H$. For $e = (1, -1, 0)$, $(0, 1, 0)$ and $(3, 0, 1)$ the matrix of $s_e$ has integer entries. The three mirrors are the lines $x = y$, $y = 0$ and $x = 1$ in the disk. They bound a triangle with the angles $\frac\pi4$, $\frac\pi6$ and $\frac\pi2$ (@fig:mahl-anisotropic). A search by computer shows that its images under $H_{\mathbb{Z}}$ cover the disk without overlap. We do not prove this here. The triangle stays away from the boundary of the disk, and this is the compactness of the theorem.
+preserves $Q$, and $-s_e$ is in $H$. For $e = (1, -1, 0)$, $(0, 1, 0)$ and $(3, 0, 1)$ the matrix of $s_e$ has integer entries. The three mirrors are the lines $x = y$, $y = 0$ and $x = 1$ in the disk. They bound a triangle with the angles $\frac\pi4$, $\frac\pi6$ and $\frac\pi2$ (@fig:mahl-anisotropic). Its images under $H_{\mathbb{Z}}$ cover the disk without overlap, and we prove this now. The triangle stays away from the boundary of the disk, and this is the compactness of the theorem.
+
+Let $o = (0, 0, 1)$, and let $V$ be the set of the vectors $\pm ho$ with $h \in H_{\mathbb{Z}}$ whose last coordinate is positive. For $p = (x, y, 1)$ in the disk and $v = (a, b, c)$ in $V$ we have $-B(p, v) = 3c - ax - by$. Since $a^2 + b^2 = 3c^2 - 3$ and $x^2 + y^2 < 3$, this is positive, and only finitely many $v \in V$ give a value below a given bound. So some $v \in V$ gives the smallest value.
+
+*The images cover the disk.* An element of $H_{\mathbb{Z}}$ moves this $v$ to $\pm o$. So we can take $p$ in its orbit such that $o$ gives the smallest value, which is $3$. The symmetries of the square with the corners $(\pm1, \pm1)$ keep $o$ and $V$, so we can also take $0 \le y \le x$. The vector $s_e(o) = (3, 0, 2)$ for $e = (3, 0, 1)$ is in $V$. Hence $6 - 3x \ge 3$, so $x \le 1$, and $p$ is in the triangle.
+
+*The images do not overlap.* Let $v = (a, b, c) \in V$ with $v \ne o$. Then $c \ge 2$ and $|a| + |b| \le 3c - 3$. For $c \ge 5$ this follows from $(|a| + |b|)^2 \le 2(a^2 + b^2) = 6(c^2 - 1) \le 9(c - 1)^2$. For $c = 2$ and $c = 4$ the sum $a^2 + b^2$ is $9 = 3^2 + 0^2$ and $45 = 6^2 + 3^2$, with no other squares, and for $c = 3$ it is $24$, which is not a sum of two squares. For $p$ inside the triangle we have $0 < y < x < 1$, so $ax + by < |a| + |b| \le 3c - 3$. Hence $o$ is the only vector of $V$ with the smallest value $3$. If $h \in H_{\mathbb{Z}}$ takes $p$ to another point inside the triangle, then $ho = \pm o$. So $h$ acts on the disk as a symmetry of the square, and only the identity takes a point with $0 < y < x$ to such a point.
 :::
 
 ::: figure fig:mahl-anisotropic {fig=g12-mahl-anisotropic width=0.62}

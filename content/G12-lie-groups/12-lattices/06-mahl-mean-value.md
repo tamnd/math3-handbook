@@ -27,7 +27,7 @@ Each nonzero $v \in \Lambda$ is $mw$ with exactly one $m \ge 1$ and one primitiv
 With $f = \mathbf{1}_B$ the theorem says what the opening promised. The mean number of nonzero lattice points in a Borel set $B$ is its volume, for each shape of $B$.
 
 ::: example ex:mahl-count-five (Area five)
-Let $B$ have area $5$. The mean number of nonzero points in $B$ is $5$, and the mean number of primitive points is $30/\pi^2 \approx 3.0396$. The program of Section 12.9 draws $20000$ random lattices and counts in three regions of area $5$ (@fig:mahl-count). The means agree. The three histograms are different, so the law of the number depends on the shape of $B$. For a region with $B = -B$ the numbers are even.
+Let $B$ have area $5$. The mean number of nonzero points in $B$ is $5$, and the mean number of primitive points is $30/\pi^2 \approx 3.0396$. A program with the method of Section 12.9 draws $20000$ random lattices and counts in three regions of area $5$ (@fig:mahl-count). The means agree. The three histograms are different, so the law of the number depends on the shape of $B$. For a region with $B = -B$ the numbers are even.
 :::
 
 ::: figure fig:mahl-count {fig=g12-mahl-count width=1.0}
@@ -43,7 +43,7 @@ For $r = \frac12$ this is $0.2387$, and for $r = 1$ it is $0.9549$. So only $4.5
 :::
 
 ::: pitfall pit:mahl-variance
-A finite mean does not give a finite variance. A lattice in the plane with $\ell(\Lambda) = s$ has about $1/s$ nonzero points in the unit disk, all of them multiples of one vector. By @eq:mahl-short the density of $s$ is $6s/\pi$, and $\int_0 s^{-2} \cdot s \, ds$ diverges. So for $n = 2$ the mean over a sample converges slowly for the number of all nonzero points. The number of the primitive points in a disk does not have this problem.
+A finite mean does not give a finite variance. A lattice in the plane with $\ell(\Lambda) = s$ has for small $s$ about $2/s$ nonzero points in the unit disk, all of them multiples of one vector. By @eq:mahl-short the density of $s$ is $6s/\pi$, and $\int_0 s^{-2} \cdot s \, ds$ diverges. So for $n = 2$ the mean over a sample converges slowly for the number of all nonzero points. The number of the primitive points in a disk does not have this problem.
 :::
 
 The theorem is a source of existence proofs. If $B$ has volume less than $1$, then the mean number of nonzero points in $B$ is less than $1$, so some lattice has no nonzero point in $B$. @exr:mahl-density turns this into a lower bound for the density of the best lattice packing in $\mathbb{R}^n$.

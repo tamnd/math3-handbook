@@ -131,7 +131,7 @@ Since $g_{kT}P = PS^k$, we have $(Pm, kT)(Pm', k'T) = (P(m + S^km'), (k + k')T)$
 
 Let $(v, t) \in G$. We multiply by $(0, kT)$ on the right and get $(v, t')$ with $t' = t + kT \in [0, T)$. Then we multiply by $(Pm, 0)$ and get $(v + g_{t'}Pm, t')$. We can choose $m$ such that this first entry is in $g_{t'}P[0, 1]^2$. So each coset meets the compact set $\{ (g_sPx, s) : x \in [0, 1]^2, 0 \le s \le T \}$. Hence $G/\Gamma$ is compact, and $\Gamma$ is a lattice by @exr:mahl-cocompact.
 
-It follows that $G$ is unimodular. In the group of the maps $ax + b$ each dilation makes areas of the normal subgroup larger or smaller. Here $\det g_s = 1$: one direction grows, and the other one shrinks by the same factor.
+It follows that $G$ is unimodular. In the group of the maps $ax + b$ each dilation $x \mapsto ax$ with $a \ne 1$ makes lengths in the normal subgroup larger or smaller. Here $\det g_s = 1$: one direction grows, and the other one shrinks by the same factor.
 :::
 
 ::: solution exr:mahl-cusp-measure
