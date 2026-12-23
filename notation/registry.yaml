@@ -12631,3 +12631,24 @@ symbols:
     meaning: the sparse operator of a sparse family S of cubes
     concept: sparse-family
     volume: N13
+  # N13 Harmonic Analysis, Chapter 10
+  - latex: 'A_r f'
+    meaning: the mean of f over the sphere with the center x and the radius r
+    concept: spherical-maximal-function
+    volume: N13
+  - latex: 'M_S f'
+    meaning: the spherical maximal function of f
+    concept: spherical-maximal-function
+    volume: N13
+  - latex: '\operatorname{sgn} H'
+    meaning: the signature of an invertible symmetric matrix H, the number of its positive eigenvalues minus the number of its negative ones
+    concept: stationary-phase
+    volume: N13
+  - latex: 'T_\lambda'
+    meaning: the operator with the kernel exp(i lambda phi(x, y)) a(x, y)
+    concept: oscillatory-integral
+    volume: N13
+  - latex: 'N(R)'
+    meaning: the number of integer points in the closed disc of radius R around 0
+    concept: gauss-circle-problem
+    volume: N13

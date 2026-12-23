@@ -11379,3 +11379,63 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
+- id: oscillatory-integral
+  term:
+    en: oscillatory integral
+    vi: tích phân dao động
+  forms:
+    en: [oscillatory integrals]
+    vi: [các tích phân dao động]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [critical-point]
+  mathlib: none
+- id: nonstationary-phase
+  term:
+    en: nonstationary phase
+    vi: phương pháp pha không dừng
+  forms:
+    en: [method of nonstationary phase]
+    vi: [pha không dừng]
+  home: N13/10-oscillatory-integrals/02-hos-nonstationary
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: van-der-corput-lemma
+  term:
+    en: van der Corput lemma
+    vi: bổ đề van der Corput
+  forms:
+    en: [van der Corput's lemma]
+    vi: []
+  home: N13/10-oscillatory-integrals/03-hos-van-der-corput
+  prerequisites: [oscillatory-integral]
+  mathlib: none
+- id: stationary-phase
+  term:
+    en: stationary phase
+    vi: phương pháp pha dừng
+  forms:
+    en: [method of stationary phase]
+    vi: [pha dừng]
+  home: N13/10-oscillatory-integrals/04-hos-stationary-phase
+  prerequisites: [oscillatory-integral, nonstationary-phase]
+  mathlib: none
+- id: gauss-circle-problem
+  term:
+    en: Gauss circle problem
+    vi: bài toán hình tròn Gauss
+  forms:
+    en: [circle problem]
+    vi: [bài toán hình tròn]
+  home: N13/10-oscillatory-integrals/07-hos-lattice
+  prerequisites: [poisson-summation-formula]
+  mathlib: none
+- id: spherical-maximal-function
+  term:
+    en: spherical maximal function
+    vi: hàm cực đại cầu
+  forms:
+    en: [spherical maximal functions]
+    vi: [các hàm cực đại cầu]
+  home: N13/10-oscillatory-integrals/09-hos-spherical
+  prerequisites: [hardy-littlewood-maximal-function, surface-measure]
+  mathlib: none
