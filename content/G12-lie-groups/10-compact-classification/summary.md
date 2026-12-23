@@ -7,7 +7,7 @@ title: Summary
 - $\pi_1(G) \cong X_*(T)/\mathbb{Z}\Phi^\vee$ (@thm:ccls-fundamental-group), and $Z(G) \cong \operatorname{Hom}(X^*(T)/\mathbb{Z}\Phi, U(1))$ (@thm:ccls-center).
 - An isomorphism of root systems gives an isomorphism of the Lie algebras (@thm:ccls-isomorphism). Each semisimple complex Lie algebra has a compact real form (@thm:ccls-compact-form).
 - The root datum determines the group (@thm:ccls-uniqueness), and each root datum occurs (@thm:ccls-existence). For the types $E_6$, $E_7$, $E_8$ and $F_4$ this uses Serre's theorem (@thm:dynk-serre). The dual datum exchanges the center and the fundamental group (@prop:ccls-dual-invariants).
-- @prop:ccls-table lists the simple compact groups. All others are quotients of products of them and a torus (@cor:ccls-product).
+- @prop:ccls-table lists the simple compact groups. All other compact connected groups are quotients of products of them and a torus (@cor:ccls-product).
 - $\operatorname{Aut}(\mathbb{O})$ is the compact group $G_2$, of dimension $14$ (@thm:ccls-g2).
 - The Smith normal form computes $\pi_1(G)$ and $Z(G)$ (@alg:ccls-lattice-invariants).
 
