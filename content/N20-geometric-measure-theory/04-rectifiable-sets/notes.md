@@ -6,7 +6,7 @@ title: Notes
 
 Besicovitch studied the plane sets of finite length in three papers of 1928, 1938 and 1939 [@besicovitch1928a; @besicovitch1938; @besicovitch1939]. They have the split into two parts with different behavior, tangents and projections. Federer carried the theory to all dimensions in 1947 [@federer1947], and the projection theorem has both names.
 
-Gołąb published his theorem on the length of limits in 1928. Eilenberg and Harrold studied continua of finite length in 1943 [@eilenbergharrold1943]. The proof in @sec:rcfb-continua uses the tangent lines and densities of this chapter.
+Gołąb published his theorem on the length of limits in 1929 [@golab1929]. Eilenberg and Harrold studied continua of finite length in 1943 [@eilenbergharrold1943]. The proof in @sec:rcfb-continua uses the tangent lines and densities of this chapter.
 
 Peter Jones related flatness at all scales to the length of a shortest curve in 1990 [@jones1990], and Okikiolu treated $\mathbb{R}^n$ in 1992 [@okikiolu1992]. David and Semmes built the quantitative theory [@davidsemmes1993]. The criterion of @thm:rcfb-azzam-tolsa appeared in 2015 [@tolsa2015; @azzamtolsa2015].
 

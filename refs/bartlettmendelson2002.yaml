@@ -1,0 +1,10 @@
+key: bartlettmendelson2002
+type: article
+authors: [Peter L. Bartlett, Shahar Mendelson]
+title: "Rademacher and Gaussian Complexities: Risk Bounds and Structural Results"
+journal: Journal of Machine Learning Research
+volume: 3
+year: 2002
+pages: 463-482
+open: true
+note: Bounds for the error of a learned rule by the Rademacher complexity of the class, and rules to compute the complexity of a combined class.

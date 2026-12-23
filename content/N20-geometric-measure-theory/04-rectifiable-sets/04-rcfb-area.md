@@ -14,10 +14,10 @@ $$ D(f \circ g)(u) = d^E f(g(u)) \circ Dg(u) \qquad \text{for almost every } u \
 Two Lipschitz maps that are equal on $E$ have the same derivative at almost every $x \in E$.
 :::
 
-Here $d^E f(x) \colon T_xE \to \mathbb{R}^k$ denotes this derivative, the *tangential derivative* of $f$ at $x$. Its Jacobian $J^E f(x) = J_{d^E f(x)}$ is the one of Section 3.2, computed with an orthonormal basis of $T_xE$.
+Here $d^E f(x) \colon T_xE \to \mathbb{R}^k$ denotes this derivative, the *tangential derivative* of $f$ at $x$. Its Jacobian $J^E f(x) = J_{d^E f(x)}$ is the one of @def:arco-jacobian, computed with an orthonormal basis of $T_xE$.
 
 ::: proof
-Let $G$ be the graph and $g$ its graph map. The map $f \circ g$ is Lipschitz, so it is differentiable at almost every $u$ by @thm:lipf-rademacher. The map $g$ sends null sets to null sets. So at almost every $x = g(u) \in E \cap G$ this derivative exists and $T_xE = T_xG$. For $w \in \mathbb{R}^m$ let $v = Dg(u)w \in T_xG$. Since $g(u + w) = x + v + o(|w|)$ and $f$ is Lipschitz,
+Let $G$ be the graph and $g$ its graph map. The map $f \circ g$ is Lipschitz, so it is differentiable at almost every $u$ by @thm:lipf-rademacher. The map $g$ sends null sets to null sets. Its inverse has the Lipschitz constant $1$, so it sends null sets to null sets too. So at almost every $x = g(u) \in E \cap G$ this derivative exists and $T_xE = T_xG$. For $w \in \mathbb{R}^m$ let $v = Dg(u)w \in T_xG$. Since $g(u + w) = x + v + o(|w|)$ and $f$ is Lipschitz,
 $$ f(x + v) = f(g(u + w)) + o(|w|) = f(x) + D(f \circ g)(u) w + o(|w|) . $$
 The norms of $v$ and $w$ are comparable. So $f$ is differentiable at $x$ along $x + T_xG$, with @eq:rcfb-chain. For the last claim let $h$ be the difference of the two maps. Then $h \circ g = 0$ on $g^{-1}(E)$, and $D(h \circ g) = 0$ at almost every point of this set (@exr:lipf-level).
 :::
@@ -31,9 +31,9 @@ For $h = 1$ the integrand on the right is the number of points of $E$ that $f$ m
 :::
 
 ::: proof
-Take the pieces $K_i$ of @lem:rcfb-pieces with $\varepsilon = 1$, and let $A_i = g_i^{-1}(K_i)$. A null set $Z \subset E$ adds nothing on the left. On the right it adds nothing either, because $f(Z)$ is a null set. So it is enough to prove the formula for each $K_i$ and to add. We write $g$, $A$, $K$ for $g_i$, $A_i$, $K_i$.
+Take the pieces $K_i$ of @lem:rcfb-pieces with $\varepsilon = 1$, and let $A_i = g_i^{-1}(K_i)$. A null set $Z \subset E$ adds nothing on the left. On the right it adds nothing either, because $f(Z)$ is a null set. So it is enough to prove the formula for each $K_i$ and to add. We write $g$, $A$, $K$ for $g_i$, $A_i$, $K_i$. By @thm:lipf-kirszbraun we extend $g$ to a Lipschitz map on $\mathbb{R}^m$, which changes nothing near $A$.
 
-The linear maps in @eq:rcfb-chain have the Jacobians $J(f \circ g)(u) = J^E f(g(u)) \, Jg(u)$, because $Dg(u)$ is an isomorphism onto $T_xE$. The map $g$ is injective. So the change of variables of Section 3.3, first for $g$ and then for $f \circ g$, gives
+The linear maps in @eq:rcfb-chain have the Jacobians $J(f \circ g)(u) = J^E f(g(u)) \, Jg(u)$, because $Dg(u)$ is an isomorphism onto $T_xE$. The map $g$ is injective. So @cor:arco-change, first for $g$ and then for $f \circ g$, gives
 $$ \int_K h \, J^E f \, d\mathcal{H}^m = \int_A h(g(u)) \, J(f \circ g)(u) \, du = \int_{\mathbb{R}^N} \sum_{u \in A, \, f(g(u)) = y} h(g(u)) \, d\mathcal{H}^m(y) . $$
 The last sum runs over the points $x = g(u) \in K$ with $f(x) = y$.
 :::
@@ -47,15 +47,15 @@ Let $E \subset \mathbb{R}^2$ be $1$-rectifiable with $0 < \mathcal{H}^1(E) < \in
 ::: theorem thm:rcfb-coarea (Coarea formula on rectifiable sets)
 Let $E \subset \mathbb{R}^n$ be $m$-rectifiable with finite measure on compact sets, let $1 \le k \le m$, and let $f \colon \mathbb{R}^n \to \mathbb{R}^k$ be Lipschitz. Then for every measurable $h \ge 0$ on $E$
 $$ \int_E h \, J^E f \, d\mathcal{H}^m = \int_{\mathbb{R}^k} \Big( \int_{E \cap f^{-1}(y)} h \, d\mathcal{H}^{m-k} \Big) dy . $$ {#eq:rcfb-coarea}
-If $k < m$, then $E \cap f^{-1}(y)$ is $(m - k)$-rectifiable for almost every $y \in \mathbb{R}^k$.
+Let $k < m$. Then for almost every $y \in \mathbb{R}^k$ the slice $E_y = E \cap f^{-1}(y)$ is $(m - k)$-rectifiable with finite measure on compact sets, and $T_xE_y = \ker d^E f(x)$ at $\mathcal{H}^{m-k}$-almost every $x \in E_y$.
 :::
 
 ::: proof
-*Null sets.* If $\mathcal{H}^m(Z) = 0$, then $\mathcal{H}^{m-k}(Z \cap f^{-1}(y)) = 0$ for almost every $y$, by the inequality of Eilenberg in Section 3.5.
+*Null sets.* If $\mathcal{H}^m(Z) = 0$, then $\mathcal{H}^{m-k}(Z \cap f^{-1}(y)) = 0$ for almost every $y$, by Eilenberg's inequality (@thm:arco-eilenberg).
 
-*The formula for $h = 1$.* Fix $\varepsilon > 0$ and take the pieces of @lem:rcfb-pieces. Let $F_i = f \circ g_i$ and $A_i = g_i^{-1}(K_i)$, and let
-$$ a_\varepsilon(y) = \sum_i \mathcal{H}^{m-k} \big( A_i \cap F_i^{-1}(y) \big) , \qquad b(y) = \mathcal{H}^{m-k} \big( E \cap f^{-1}(y) \big) . $$
-The coarea formula of Section 3.6 says that $a_\varepsilon$ is measurable with $\int a_\varepsilon \, dy = \sum_i \int_{A_i} JF_i \, du$. Let $q = \sqrt{1 + \varepsilon^2}$. We compare up to powers of $q$.
+*The formula for $h = 1$.* Fix $\varepsilon > 0$ and take the pieces of @lem:rcfb-pieces. Let $A_i = g_i^{-1}(K_i)$. As before we extend $g_i$ to a Lipschitz map on $\mathbb{R}^m$ without a change near $A_i$. Let $\Phi_i = f \circ g_i$ and
+$$ a_\varepsilon(y) = \sum_i \mathcal{H}^{m-k} \big( A_i \cap \Phi_i^{-1}(y) \big) , \qquad b(y) = \mathcal{H}^{m-k} \big( E \cap f^{-1}(y) \big) . $$
+The coarea formula (@thm:arco-coarea) says that $a_\varepsilon$ is measurable with $\int a_\varepsilon \, dy = \sum_i \int_{A_i} J\Phi_i \, du$. Let $q = \sqrt{1 + \varepsilon^2}$. We compare up to powers of $q$.
 
 - By @eq:rcfb-graph-map and @prop:haus-lipschitz, $a_\varepsilon \le b \le q^{m-k} a_\varepsilon$ at almost every $y$.
 - Let $L = d^E f(x)$ and $S = Dg_i(u)$ with $x = g_i(u)$. Then $J_{LS}^2 = \det(L S S^{\mathsf T} L^{\mathsf T})$. The eigenvalues of $S S^{\mathsf T}$ on $T_xE$ lie between $1$ and $q^2$. So $J_L \le J_{LS} \le q^k J_L$.
@@ -65,7 +65,19 @@ Together, $\int a_\varepsilon \, dy$ lies between $q^{-m} \int_E J^E f \, d\math
 
 *General $h$.* Apply this to measurable subsets of $E$, which have the same tangent planes by @cor:rcfb-locality. This is the case of an indicator function. Sums and increasing limits give all $h \ge 0$.
 
-*Slices.* It is enough to show that $A \cap F^{-1}(y)$ is $(m-k)$-rectifiable for almost every $y$, for a Lipschitz map $F \colon \mathbb{R}^m \to \mathbb{R}^k$ and $A = A_i$, because $g_i$ is Lipschitz. By @thm:lipf-lusin there are maps $F_j$ of class $C^1$ such that almost every point of $\mathbb{R}^m$ lies in one of the sets $\{F = F_j, \, DF = DF_j\}$. The rest is a null set, and almost all its slices are null sets. The same holds for $Z = \{JF = 0\}$, because $\int \mathcal{H}^{m-k}(Z \cap F^{-1}(y)) \, dy = \int_Z JF \, du = 0$. All other points of $F^{-1}(y)$ lie in one of the sets $\{F_j = y, \, JF_j \ne 0\}$. By the implicit function theorem these are submanifolds of class $C^1$ and of dimension $m - k$. By @thm:rcfb-c1 the slice is rectifiable.
+*Slices.* Let $k < m$. The formula for $E \cap B(0, R)$, $R = 1, 2, \dots$, has a finite left side. So for almost every $y$ the slice has finite measure on compact sets.
+
+The set $E \setminus \bigcup_i K_i$ is a null set, and so are almost all its slices. So we fix $i$ and write $g$, $A$, $K$ and $U$ for $g_i$, $A_i$, $K_i$ and $U_i$. Let $\Phi \colon \mathbb{R}^m \to \mathbb{R}^k$ be a Lipschitz map with $\Phi = f \circ g$ on $U$ (@thm:lipf-kirszbraun). By @thm:lipf-lusin there are maps $\Phi_j$ of class $C^1$ such that almost every point of $\mathbb{R}^m$ lies in one of the sets $\{\Phi = \Phi_j, \, D\Phi = D\Phi_j\}$. We leave out three subsets of $A$:
+
+- the null set of the other points;
+- the null set where @eq:rcfb-chain does not hold;
+- the set $Z = A \cap \{J\Phi = 0\}$.
+
+Almost all slices of the null sets are null sets, by @thm:arco-eilenberg. The same is true for $Z$, because $\int \mathcal{H}^{m-k}(Z \cap \Phi^{-1}(y)) \, dy = \int_Z J\Phi \, du = 0$. All other points of $A \cap \Phi^{-1}(y)$ lie in one of the sets
+$$ N_j = \{ u \in U : \Phi_j(u) = y, \ J\Phi_j(u) \ne 0 \} . $$
+By the implicit function theorem (@thm:bder-implicit-function) $N_j$ is a submanifold of class $C^1$ and of dimension $m - k$, with the tangent space $\ker D\Phi_j(u)$. The map $g$ is of class $C^1$, $Dg(u)$ is injective, and $g^{-1}$ is Lipschitz. So $g(N_j)$ is a submanifold of class $C^1$ too, and its tangent space at $x = g(u)$ is $Dg(u) \ker D\Phi_j(u)$. The map $g$ sends null sets of dimension $m - k$ to null sets. So for almost every $y$ the sets $g(N_j)$ cover almost all of $K \cap f^{-1}(y)$. By @thm:rcfb-c1 the slice is rectifiable.
+
+*Tangent planes of the slices.* Let $u$ be one of the points that we did not leave out, with $D\Phi(u) = D\Phi_j(u)$. By @eq:rcfb-chain $D\Phi(u) = d^E f(x) \circ Dg(u)$, and $Dg(u)$ is an isomorphism onto $T_xE$. So $Dg(u) \ker D\Phi(u) = \ker d^E f(x)$. This is the tangent space of $g(N_j)$ at $x$. By part 2 of @thm:rcfb-tangent it is the approximate tangent plane of the slice at almost every such point.
 :::
 
 For $k = m$ the slices are finite in each compact set for almost every $y$, and the theorem agrees with the area formula. @fig:rcfb-coarea shows a surface that is cut by the levels of a function.
@@ -79,6 +91,14 @@ With $h = (1 - x_3^2)^{-1/2}$ the left side becomes the area of the sphere, and 
 ::: figure fig:rcfb-coarea {fig=n20-rcfb-coarea width=0.9}
 (a) A surface with the levels of its height. (b) The length of the level at the height $t$ for the unit sphere. The area under this curve is the integral of $J^E f$ over the sphere, which is $\pi^2$.
 :::
+
+## Sets in an open set
+
+Later chapters work in an open set $\Omega \subset \mathbb{R}^n$. Let $E \subset \Omega$ be $m$-rectifiable with finite measure on each compact subset of $\Omega$, and let $f$ be a map on $\Omega$ that is Lipschitz on each compact subset of $\Omega$. Then @thm:rcfb-tangent, @lem:rcfb-tangential, @thm:rcfb-area and @thm:rcfb-coarea hold for $E$ and $f$, with finite measure of the slices on compact subsets of $\Omega$.
+
+Indeed $\Omega$ is the union of countably many open balls $B_1, B_2, \dots$ with closures in $\Omega$. The set $E \cap B_j$ has finite measure, and by @thm:lipf-kirszbraun there is a Lipschitz map $f_j$ on $\mathbb{R}^n$ with $f_j = f$ on $B_j$. For $x \in B_j$ the tangent plane of $E$ at $x$ and the tangential derivative depend only on $E \cap B_j$ and $f_j$. So the first two results hold in each ball. For the formulas use the disjoint parts $E \cap B_j \setminus (B_1 \cup \dots \cup B_{j-1})$, which have the same tangent planes by @cor:rcfb-locality, and add. The slice in $B_j$ is a slice of $E \cap B_j$ by $f_j$. A compact subset of $\Omega$ lies in finitely many balls.
+
+In the same way @thm:rcfb-measure in the next section holds for a Radon measure $\mu$ on $\Omega$: apply it to the measures $\mu \llcorner B_j$, and let $E$ be the union of the sets that it gives, each cut with $B_j$. On the overlaps the functions agree almost everywhere, since both are equal to $\Theta^m(\mu, x)$.
 
 ::: check chk:rcfb-area
 1. Let $E$ be a segment in the plane with the angle $\alpha$ and $f(x, y) = x$. What is $J^E f$?

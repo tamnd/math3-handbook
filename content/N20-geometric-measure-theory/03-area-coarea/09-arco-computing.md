@@ -26,7 +26,7 @@ func Area(f func(s, t float64) [3]float64, a, b, c, d float64, n int) float64 {
 }
 ```
 
-For the torus of @ex:arco-torus with $R = 2$ and $a = 1$ and $100 \times 100$ cells it returns $78.93$, against $8 \pi^2 = 78.96$. The result is the area *with multiplicity*. If the parameters run over the square $[0, 4\pi] \times [0, 2\pi]$, the program returns about twice the area.
+For the torus of @ex:arco-torus with $R = 2$ and $a = 1$ and $100 \times 100$ cells it returns $78.93$, against $8 \pi^2 = 78.96$. The result is the area *with multiplicity*. If the parameters run over the rectangle $[0, 4\pi] \times [0, 2\pi]$, the program returns about twice the area.
 
 ## Areas of level sets
 

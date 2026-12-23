@@ -68,7 +68,11 @@ So for each $k$ the interval around $\theta$ with the radius $10 \cdot 4^{-k}$ c
 
 @ex:rcfb-shadow gives a second proof that $F$ is purely unrectifiable. If a rectifiable part of $F$ had positive length, then at most one direction in $[0, \pi)$ would have a null projection, and $F$ has at least the two directions $0$ and $\frac\pi4$.
 
-@fig:rcfb-corner shows the same fact without any theorem. The four corners of a square of level $k$ belong to $F$. The square has the side $4^{-k}$ and it has at least this width in each direction. So each line has a distance of at least $\frac12 4^{-k}$ from one of the four corners.
+@fig:rcfb-corner shows why $F$ has no tangent. The four corners of a square of level $k$ belong to $F$. The square has the side $4^{-k}$ and it has at least this width in each direction. So each line has a distance of at least $\frac12 4^{-k}$ from one of the four corners.
+
+This is a statement about points, and we need one about lengths. Let $x \in F$, let $T$ be a line through $0$, and let $Q$ be the square of level $k$ that contains $x$. One corner of $Q$ has a distance of at least $\frac12 4^{-k}$ from the line $x + T$. The square of level $k + 2$ at this corner has the diameter $\sqrt2 \cdot 4^{-k-2} < 0.09 \cdot 4^{-k}$, and the part of $F$ in it has the length $4^{-k-2} \, \mathcal{H}^1(F)$. Put $r = 4^{-k}$. Then the blow-up $\eta_{x,r}(F)$ has at least the length $\frac{1}{16} \mathcal{H}^1(F)$ in the compact set
+$$ \big\{ w : |w| \le \sqrt2 , \ |P_{T^\perp} w| \ge 0.4 \big\} . $$
+This holds for every $k$, and the set does not meet $T$. If $T$ were the approximate tangent line at $x$, then these lengths would tend to $0$ by @prop:hcov-weak-limits. Hence $F$ has no approximate tangent line at any of its points.
 
 ::: figure fig:rcfb-corner {fig=n20-rcfb-corner width=0.6}
 A square of level $k$, two later stages of $F$ inside it, and a line. The strip around the line with the half width $\frac12 4^{-k}$ cannot contain all four corners in its interior. The picture is the same for every $k$.

@@ -185,7 +185,7 @@ The test of the package takes $100$ draws. For the Toeplitz family $\sigma = 3.3
 | $16$ | $1$ | $1.67$ | $1.78$ | $2.63$ |
 | $32$ | $1$ | $1.80$ | $1.85$ | $2.88$ |
 
-For the diagonal family the norm is $\sigma$ in every draw. So this family needs no logarithm for signs, though it needs one for Gaussian variables (@ex:mci-gaussian-diagonal). For the full family the ratio is bounded, by the proof of @ex:mci-gaussian-full with signs. The numbers for the Toeplitz family are close to those of the full family, and they cannot tell us if this ratio is bounded for large $n$. It is not. The mean of the norm is of the order $\sqrt{n \log n}$ by a theorem of Mark Meckes [@meckes2007], and $\sigma \le \sqrt{2n}$.
+For the diagonal family the norm is $\sigma$ in every draw. So this family needs no logarithm for signs, though it needs one for Gaussian variables (@ex:mci-gaussian-diagonal). For the full family the ratio is bounded, by the proof of @ex:mci-gaussian-full with signs. The numbers for the Toeplitz family are close to those of the full family, and they cannot tell us if the ratio for the Toeplitz family is bounded for large $n$. It is not. The mean of the norm is of the order $\sqrt{n \log n}$ by a theorem of Mark Meckes [@meckes2007], and $\sigma \le \sqrt{2n}$.
 :::
 
 ::: solution exr:mci-lean-congruence

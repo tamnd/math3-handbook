@@ -33,7 +33,7 @@ Let $E \subset \mathbb{R}^n$ be $m$-rectifiable with $\mathcal{H}^m(E \cap K) < 
 :::
 
 ::: proof
-*Step 1: a surface.* Let $G$ be the graph of a $C^1$ function $\varphi \colon U \to T^\perp$ on an open set $U \subset T$, with $|D\varphi| \le 1$. Let $g(u) = u + \varphi(u)$ and $x = g(u_0)$. By the area formula of Section 3.3 and the substitution $u = u_0 + rv$, for $\psi \in C_c(\mathbb{R}^n)$
+*Step 1: a surface.* Let $G$ be the graph of a $C^1$ function $\varphi \colon U \to T^\perp$ on an open set $U \subset T$, with $|D\varphi| \le 1$. Let $g(u) = u + \varphi(u)$ and $x = g(u_0)$. By @cor:arco-change and the substitution $u = u_0 + rv$, for $\psi \in C_c(\mathbb{R}^n)$
 $$ r^{-m} \int_G \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m(y) = \int_{\frac{U - u_0}{r}} \psi \Big( \frac{g(u_0 + rv) - g(u_0)}{r} \Big) Jg(u_0 + rv) \, dv . $$
 If $\psi = 0$ outside $B(0, R)$, then the integrand is $0$ for $|v| \ge R$, because $|g(u) - g(u')| \ge |u - u'|$. On $B(0, R)$ it converges uniformly. So for $r \to 0$ we get
 $$ r^{-m} \int_G \psi \Big( \frac{y - x}{r} \Big) d\mathcal{H}^m(y) \to \int_T \psi \big( Dg(u_0) v \big) Jg(u_0) \, dv = \int_{T_xG} \psi \, d\mathcal{H}^m . $$ {#eq:rcfb-smooth-blow-up}

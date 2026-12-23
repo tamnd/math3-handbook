@@ -59,7 +59,7 @@ The first track has 9 volumes and 3,400 pages; the second has 9 volumes and 3,75
 
 ## Phase 5: year three
 
-1. **Wave 1, the spine (11 volumes, 4,750 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 149 later volumes.
+1. **Wave 1, the spine (11 volumes, 4,750 pages):** N6 Measure, A6 Modules, G4 Manifolds, A5 Galois Theory, F6 Category Theory, G5 Algebraic Topology, N10 Dynamical Systems, C4 Optimization, F5 Computability, C3 Numerical Linear Algebra, F7 Type Theory. N6 by itself is in the closure of 159 later volumes.
 2. **Wave 2 (5 volumes, 2,050 pages):** N7 Functional Analysis, P3 Probability Theory, T4 Elliptic Curves, A8 Representations of Finite Groups, C5 Data Analysis.
 3. **Wave 3 (1 volume, 400 pages):** D4 Probabilistic Method, which needs P3.
 

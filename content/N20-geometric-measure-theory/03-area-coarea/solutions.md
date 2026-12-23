@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:arco-coarea
 1. Fubini's theorem for the indicator function of $A$, since $Jf = 1$.
-2. For the constant functions. If the right side is $0$ for $A = \mathbb{R}^n$, then $Df = 0$ almost everywhere. A Lipschitz function is absolutely continuous on each line, and on almost all lines parallel to an axis its derivative is $0$ almost everywhere. So it is constant on these lines, and by continuity on all of them.
+2. For the constant functions. If the right side is $0$ for $A = \mathbb{R}^n$, then $Df = 0$ almost everywhere. A Lipschitz function is absolutely continuous on each line, and on almost all lines parallel to an axis its derivative is $0$ almost everywhere. So it is constant on these lines, and by continuity on all lines parallel to an axis.
 3. Yes. The constant is multiplied by $\varepsilon$, and $\varepsilon \to 0$.
 :::
 
@@ -134,7 +134,7 @@ So critical values can fill an interval. Part 1 says only that most level lines 
 *One segment.* Let $S$ be a segment of length $\ell$ with the unit vector $\tau$ along it. The projection $\pi_e$ sends it to a segment of length $\ell |\tau \cdot \tau_e|$, where $\tau_e$ is a unit vector of $e^\perp$. If $\tau$ is not parallel to $e$, then $\pi_e$ is injective on $S$. So the inner integral is the length of the shadow. If $\tau$ is parallel to $e$, both are $0$, because the shadow is a point. When $e$ turns once around the circle, $\tau_e$ does too, and
 $$ \int_{S^1} \mathcal{H}^1(\pi_e(S)) \, d\sigma(e) = \ell \int_0^{2\pi} |\cos \theta| \, d\theta = 4 \ell . $$
 
-*The union.* Let $S_1, \dots, S_q$ be the segments. Outside the finite set of the common points the number of points of $\Gamma$ above $q$ is the sum of the numbers for the $S_i$. The finite set has a shadow of measure $0$ for each $e$. Add the equations for the $S_i$.
+*The union.* Let $S_1, \dots, S_j$ be the segments. Outside the finite set of the common points the number of points of $\Gamma$ above $q$ is the sum of the numbers for the $S_i$. The finite set has a shadow of measure $0$ for each $e$. Add the equations for the $S_i$.
 
 *Convex polygons.* If $\Gamma$ is the boundary of a convex polygon $K$ with inner points, the inner number is $2$ for almost every $q$ in the shadow. So $2 \int_{S^1} \mathcal{H}^1(\pi_e(K)) \, d\sigma(e) = 4\ell$. This is @eq:arco-cauchy for $n = 2$, where $\omega_1 = 2$. For other sets $\Gamma$ the integral of the shadows can be smaller, and the number of points is needed.
 :::
@@ -162,7 +162,7 @@ Equality holds for $s = 0$. So $\delta = 8h \sqrt{t(1 + q)}$ is $2h \max |Du|$.
 
 *The parametrization.* On the part with $x > 0$ we have $x' = -\frac{q \sin s}{2x}$ and $y' = q \cos s$. The four quarters of the line have equal lengths, and the total is
 $$ 4 \int_0^{s_1} \sqrt{ \frac{t \sin^2 s}{4(1 + q \cos s)} + t \cos^2 s } \; ds , $$
-with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t \ge 1$ the integral is improper at $s_1$, where $x = 0$. The substitution $s = s_1 \sin v$ removes the singularity.
+with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t > 1$ the integral is improper at $s_1$, where $x = 0$. The substitution $s = s_1 \sin v$ removes the singularity.
 
 *Numbers.* On the square $[-\frac72, \frac72]^2$ with $h = \frac1{100}$ and this $\delta$ the program of the chapter gives (rounded)
 
@@ -173,7 +173,7 @@ with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t \
 | $2$ | $0.176$ | $10.952$ | $10.950$ |
 | $4$ | $0.277$ | $13.353$ | $13.355$ |
 
-The level $t = 1$ is much worse. The line passes through the critical point $0$, where its two loops meet. Below this level the line has two parts, and above it one part. The length has an infinite slope at $t = 1$, so the mean over the levels between $t - \delta$ and $t + \delta$ in @eq:arco-strip differs much from the value at $t$.
+The level $t = 1$ is much worse. The line passes through the critical point $0$, where its two loops meet. Below this level the line has two parts, and above it one part. The length is smaller on both sides of $t = 1$, by about a multiple of $\sqrt{|t - 1|}$: at $t = 0.99$ it is smaller by $0.177$, and at $t = 1.01$ by $0.244$. So the mean over the levels between $t - \delta$ and $t + \delta$ in @eq:arco-strip is too small, by about a multiple of $\sqrt{\delta}$. A finer grid with the same $\delta$ does not help.
 :::
 
 ::: solution exr:arco-eilenberg-ball
@@ -203,7 +203,7 @@ The left side is finite. So the inner integral is an integrable function of $t \
 
 *The example.* For $0 < t < 1$ the set $\{u > t\}$ is the ball of radius $\sqrt{1 - t}$, and $V(t) = \frac{4\pi}{3} (1 - t)^{3/2}$. So $-V'(t) = 2\pi \sqrt{1 - t}$. The level set is a sphere of area $4\pi (1 - t)$, and $|Du| = 2|x| = 2\sqrt{1 - t}$ on it. The quotient is the same. For $t \ge 1$ both sides are $0$.
 
-*A flat part.* If $|\{u = t\}| = m > 0$ for some $t > 0$, then the limit of $V$ from the left at $t$ is $|\{u \ge t\}| = V(t) + m$. So $V$ jumps down by $m$, and it is not absolutely continuous. By @exr:arco-constant $Du = 0$ almost everywhere on such a level set.
+*A flat part.* If $|\{u = t\}| = m > 0$ for some $t > 0$, then the limit of $V$ from the left at $t$ is $|\{u \ge t\}| = V(t) + m$. So $V$ jumps down by $m$, and it is not absolutely continuous. By @exr:lipf-level $Du = 0$ almost everywhere on such a level set.
 :::
 
 ::: solution exr:arco-lean

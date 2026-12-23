@@ -40,7 +40,7 @@ Suppose first that such $M_i$ exist. The balls with rational centers and radii a
 
 For the converse it is enough to cover $f(\mathbb{R}^m)$ up to a null set, for one Lipschitz map $f$. By @thm:lipf-lusin there are maps $g_j$ of class $C^1$ with $|\{f \ne g_j\}| < \frac1j$. The set $Z = \bigcap_j \{f \ne g_j\}$ is a null set, so $\mathcal{H}^m(f(Z)) = 0$, and
 $$ f(\mathbb{R}^m) \subset f(Z) \cup \bigcup_j g_j(\mathbb{R}^m) . $$
-Let $g$ be one of the $g_j$. On a ball $g$ is Lipschitz, so Section 3.3 applies there. By the area formula the points where $Dg$ is not injective have an image of measure at most $\int 0 \, dx = 0$.
+Let $g$ be one of the $g_j$. On a ball $g$ is Lipschitz, so @sec:arco-area applies there. By the area formula (@thm:arco-area) the points where $Dg$ is not injective have an image of measure at most $\int 0 \, dx = 0$.
 
 Let $Dg(u)$ be injective, let $T$ be its image, and let $P$ be the orthogonal projection onto $T$. The map $P \circ g$ has an invertible derivative at $u$. By the inverse function theorem (@thm:bder-inverse-function) it maps an open neighborhood $U$ of $u$ to an open set of $T$, with an inverse $\psi$ of class $C^1$. So $g(U)$ is the graph of $(I - P) \circ g \circ \psi$, a submanifold. Countably many such $U$ cover all these points $u$.
 :::

@@ -17,10 +17,10 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $e(G)$ | the number of edges of a graph G; $e(V_i)$ counts the edges inside a set | @sec:tstb-furedi |
-| $k_s(G)$ | the number of complete subgraphs on s vertices | @sec:tstb-supersaturation |
-| $N(v)$ | the neighborhood of the vertex v | @sec:tstb-supersaturation |
-| $T_r(n)$ | the Turán graph with r parts on n vertices | @sec:tstb-supersaturation |
-| $t_r(n)$ | the number of edges of the Turán graph | @sec:tstb-majorization |
-| $t(v)$ | the number of triangles that contain the vertex v | @sec:tstb-stability |
-| $\delta(G)$ | the smallest degree of a graph G | @sec:tstb-minimum-degree |
+| $e(G)$ | the number of edges of the graph $G$; $e(V_i)$ counts the edges inside the set $V_i$ | @sec:tstb-furedi |
+| $k_s(G)$ | the number of complete subgraphs on $s$ vertices | @sec:tstb-supersaturation |
+| $N(v)$ | the neighborhood of the vertex $v$ | @sec:tstb-supersaturation |
+| $T_r(n)$ | the Turán graph with $r$ parts on $n$ vertices | @sec:tstb-supersaturation |
+| $t_r(n)$ | the number of edges of the Turán graph $T_r(n)$ | @sec:tstb-majorization |
+| $t(v)$ | the number of triangles that contain the vertex $v$ | @sec:tstb-stability |
+| $\delta(G)$ | the smallest degree of the graph $G$ | @sec:tstb-minimum-degree |

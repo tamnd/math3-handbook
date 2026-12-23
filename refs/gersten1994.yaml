@@ -1,0 +1,12 @@
+key: gersten1994
+type: article
+authors: [Stephen M. Gersten]
+title: The automorphism group of a free group is not a CAT(0) group
+journal: Proceedings of the American Mathematical Society
+volume: 121
+number: 4
+year: 1994
+pages: 999-1002
+doi: 10.1090/s0002-9939-1994-1195719-9
+open: true
+note: The group of the automorphisms of a free group of rank at least 3 contains a group that acts on no CAT(0) space geometrically.

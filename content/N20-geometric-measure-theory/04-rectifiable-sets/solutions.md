@@ -47,7 +47,7 @@ title: Answers and solutions
 :::
 
 ::: answer chk:rcfb-beta
-1. For the subsets of a line. If $E$ is not contained in a line, then $E$ contains three points that are not on one line. For a cube $Q$ that is large enough $3Q$ contains them, if we take the $2^n$ large cubes at $0$: the union $3Q$ of $Q = [0, 2^k)^n$ contains $[-2^k, 2^k]^n$. Then $\beta_E(Q) > 0$.
+1. For the subsets of a line. If $E$ is not contained in a line, then $E$ contains three points that are not on one line. Let $Q = [0, 2^k)^n$. Then $3Q$ contains the cube $[-2^k, 2^k)^n$. For large $k$ the three points are in it, and $\beta_E(Q) > 0$.
 2. For small cubes $3Q$ contains at most one point of $E$, so $\beta_E(Q) = 0$. For large cubes we have the bound of the text, whose sum over all levels is finite. Between them there are finitely many cubes with $E \cap 3Q \ne \emptyset$.
 3. Yes. The set lies on the union of two segments, which is a continuum of finite length.
 :::
@@ -159,7 +159,7 @@ The points outside the segment are countably many, so $E$ is $1$-rectifiable wit
 
 For each $k$ there is an $i$ with $|\frac{i}{k 2^k} - t| \le \frac{1}{k 2^k}$. For this point $y$ we have $|P_T(y - x)| \le \frac1k 2^{-k} = \frac1k |P_{T^\perp}(y - x)|$, and $|y - x| \le 2 \cdot 2^{-k}$. For large $k$ we have $\frac1k \le \varepsilon$ and $|y - x| < r$.
 
-2. Let $E$ be a continuum of finite length. If $E$ is one point, then $\mathcal{H}^1(E) = 0$ and there is nothing to prove in the sense of almost every point; we take $\operatorname{diam} E > 0$. At almost every $x \in E$ the line $T = T_xE$ exists, and Step 2 in the proof of @thm:rcfb-golab shows @eq:rcfb-strip for each $\varepsilon \in (0, \frac14)$ and all $r < r_0(\varepsilon)$. Let $y \in E$ with $0 < |y - x| < 2r_0$, and take $r = \frac12 |y - x|$. Then $|P_{T^\perp}(y - x)| \le \varepsilon r = \frac\varepsilon2 |y - x| < \frac18 |y - x|$. So $|P_T(y - x)| > |P_{T^\perp}(y - x)|$, and the property fails at $x$ for $\varepsilon = 1$ and $r = 2r_0$.
+2. Let $E$ be a continuum with $0 < \mathcal{H}^1(E) < \infty$. At almost every $x \in E$ the line $T = T_xE$ exists, and Step 2 in the proof of @thm:rcfb-golab shows @eq:rcfb-strip for each $\varepsilon \in (0, \frac14)$ and all $r < r_0(\varepsilon)$. Let $y \in E$ with $0 < |y - x| < 2r_0$, and take $r = \frac12 |y - x|$. Then $|P_{T^\perp}(y - x)| \le \varepsilon r = \frac\varepsilon2 |y - x| < \frac18 |y - x|$. So $|P_T(y - x)| > |P_{T^\perp}(y - x)|$, and the property fails at $x$ for $\varepsilon = 1$ and $r = 2r_0$.
 :::
 
 ::: solution exr:rcfb-density-set

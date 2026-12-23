@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Schwarz found his polyhedra around 1880 and published the example in his collected works [@schwarz1890]. It ended the hope for a definition of area by inscribed polyhedra. Integral, length and area are the three words in the title of Lebesgue's thesis of 1902 [@lebesgue1902].
+Schwarz found his polyhedra around 1880 and published the example in his collected works [@schwarz1890]. It shows that the areas of inscribed polyhedra need not converge to the area of the surface. Integral, length and area are the three words in the title of Lebesgue's thesis of 1902 [@lebesgue1902].
 
 Cauchy wrote a memoir on the lengths of curves and the areas of curved surfaces [@cauchy2009]. The formula of @sec:arco-cauchy has his name. The inequality of @sec:arco-eilenberg has the name of Samuel Eilenberg.
 

@@ -2,7 +2,7 @@
 title: Connected sets of finite length
 ---
 
-In dimension $1$ connectedness is a strong condition. A compact connected set is called a *continuum* here. A continuum of finite length has no purely unrectifiable part, and it is even one Lipschitz curve. Then we use this to minimize length.
+In dimension $1$ connectedness is a strong condition. A nonempty compact connected set is called a *continuum* here. A continuum of finite length has no purely unrectifiable part of positive length, and it is even one Lipschitz curve. Then we use this to minimize length.
 
 ::: lemma lem:rcfb-growth (Connected sets have length in each ball)
 Let $E \subset \mathbb{R}^n$ be connected, let $x \in E$ and $r > 0$, and suppose that $E \not\subset B(x, r)$. Then $\mathcal{H}^1(E \cap \overline{B}(x, r)) \ge r$. If $E$ is also compact, then $\mathcal{H}^1(E) \ge \operatorname{diam} E$.
@@ -37,11 +37,11 @@ Let $E$ be a continuum with $\mathcal{H}^1(E) < \infty$ and let $x \ne y$ be poi
 ::: proof
 By @lem:rcfb-first-path there is such a map: take a part of the curve there. By @thm:asc-arzela-ascoli the infimum $\ell$ of the constants is attained by a map $\gamma$, and $\ell > 0$. Suppose that $\gamma(s) = \gamma(t)$ for some $s < t$. Leave out the interval $(s, t)$ and stretch the rest to $[0, 1]$. The new map has the constant $\ell (1 - t + s) < \ell$, a contradiction. So $\gamma$ is injective.
 
-The length of the curve $\gamma$ is at most $\ell$. If it were smaller, then its parametrization with constant speed would have a smaller constant. So its length is $\ell$. The length of $\gamma$ on an interval $I$ is at most $\ell |I|$, and lengths add. So we have equality for each $I$. By Section 3.4 the length of an injective Lipschitz curve is the measure $\mathcal{H}^1$ of its image.
+The length of the curve $\gamma$ is at most $\ell$. If it were smaller, then its parametrization with constant speed would have a smaller constant. So its length is $\ell$. The length of $\gamma$ on an interval $I$ is at most $\ell |I|$, and lengths add. So we have equality for each $I$. By part 1 of @prop:arco-surfaces the length of an injective Lipschitz curve is the measure $\mathcal{H}^1$ of its image.
 :::
 
 ::: theorem thm:rcfb-continua (Continua of finite length)
-Let $E \subset \mathbb{R}^n$ be a compact connected set with $L = \mathcal{H}^1(E) < \infty$. Then there is a map $\gamma$ of $[0, 1]$ onto $E$ with $\gamma(0) = \gamma(1)$ and with a Lipschitz constant of at most $2L$. In particular $E$ is $1$-rectifiable, and any two different points of $E$ are joined by an injective curve of finite length in $E$.
+Let $E \subset \mathbb{R}^n$ be a nonempty compact connected set with $L = \mathcal{H}^1(E) < \infty$. Then there is a map $\gamma$ of $[0, 1]$ onto $E$ with $\gamma(0) = \gamma(1)$ and with a Lipschitz constant of at most $2L$. In particular $E$ is $1$-rectifiable, and any two different points of $E$ are joined by an injective curve of finite length in $E$.
 :::
 
 ::: proof
@@ -71,7 +71,7 @@ Let $K_j \to K$ with $K_j$ connected, and suppose that $K = A \cup B$ with disjo
 :::
 
 ::: theorem thm:rcfb-golab (Gołąb's theorem)
-Let $E_j \subset \mathbb{R}^n$ be compact connected sets that converge in the Hausdorff distance to a nonempty compact set $E$. Then $E$ is connected, and
+Let $E_j \subset \mathbb{R}^n$ be nonempty compact connected sets that converge in the Hausdorff distance to a nonempty compact set $E$. Then $E$ is connected, and
 $$ \mathcal{H}^1(E) \le \liminf_{j \to \infty} \mathcal{H}^1(E_j) . $$ {#eq:rcfb-golab}
 :::
 
@@ -106,7 +106,7 @@ Let $p_1, \dots, p_k$ be points of $\mathbb{R}^n$. Among all compact connected s
 :::
 
 ::: proof
-The segments from $p_1$ to the other points form such a set of finite length, so the infimum $\ell$ of the lengths is finite. Take sets $E_j$ with $\mathcal{H}^1(E_j) \to \ell$ and $\mathcal{H}^1(E_j) \le \ell + 1$. By @lem:rcfb-growth all $E_j$ lie in $\overline{B}(p_1, \ell + 1)$. By @lem:rcfb-blaschke a subsequence converges to a compact connected set $E$. It contains the points $p_i$, and $\mathcal{H}^1(E) \le \ell$ by @thm:rcfb-golab.
+The segments from $p_1$ to the other points form such a set of finite length, so the infimum $\ell$ of the lengths is finite. Take sets $E_j$ with $\mathcal{H}^1(E_j) \to \ell$ and $\mathcal{H}^1(E_j) \le \ell + 1$. By @lem:rcfb-growth all $E_j$ lie in $\overline{B}(p_1, \ell + 1)$. By @lem:rcfb-blaschke a subsequence converges to a compact connected set $E$. It contains the points $p_i$, and $\mathcal{H}^1(E) \le \ell$ by @thm:rcfb-golab. So $E$ is one of the sets in question, and its length is the least one.
 :::
 
 ::: example ex:rcfb-square-net (The corners of a square)
