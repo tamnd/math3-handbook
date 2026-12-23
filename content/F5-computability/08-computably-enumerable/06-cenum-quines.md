@@ -12,6 +12,9 @@ There is an $e$ with $\varphi_e(x) = e$ for every $x$.
 Let $P_b$ on $(z, x)$ output $z$, and let $f(z) = s^1_1(b, z)$. Then $\varphi_{f(z)}$ is the constant $z$, and $f$ is total and computable. By @thm:cenum-recursion, $f$ has a fixed point $e$, and $\varphi_e = \varphi_{f(e)}$ is the constant $e$.
 :::
 
+::: lean prop:cenum-quine
+:::
+
 A program that prints its own text, on no input, is a **quine**, a name that Hofstadter gave after the philosopher W. V. O. Quine [@hofstadter1979]. The program $P_e$ of @prop:cenum-quine is a quine for register programs, with the text replaced by the number. We do not print it. The program Add of Chapter 1 already has a number with $99$ digits, and $P_e$ must write $e$ in unary into $R_0$, which takes at least $e$ steps.
 
 In a language with strings the construction is short. The file `quine.go` of the package `examples/F5/ce` is drawn in @fig:cenum-quine. Its function `Quine` follows @alg:cenum-quine. It holds the text of the file as a template $s$, with a hole `%q` in the place of the template itself. It returns `fmt.Sprintf(s, s)`, which fills the hole with $s$ in quotes, with its line breaks, tabs and quotes escaped. The result is the file. The test `TestQuine` reads `quine.go` from the disk and compares it with the output of `Quine`, byte for byte.

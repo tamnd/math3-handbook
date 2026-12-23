@@ -1,7 +1,7 @@
 ---
 title: Hàm điều hòa của một xích
 source: content/P4-stochastic-processes/03-harmonic-drift/02-drift-harmonic.md
-source_hash: "3961a00d"
+source_hash: "f9febeef"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Trong suốt chương, $P$ là một ma trận chuyển trên một tập đếm
 
 ::: definition def:drift-harmonic (Hàm điều hòa của xích)
 Cho $D \subseteq S$. Một hàm $f : S \to \mathbb{R}$ là điều hòa trên $D$ nếu $\sum_y P(x, y) |f(y)| < \infty$ và $Pf(x) = f(x)$ với mỗi $x \in D$. Nếu $D = S$ thì $f$ là một **hàm điều hòa của xích** với ma trận $P$.
+:::
+
+::: lean def:drift-harmonic
 :::
 
 Với bước ngẫu nhiên đơn giản trên $\mathbb{Z}^d$, điều kiện này nói rằng $f(x)$ là trung bình các giá trị của $f$ tại $2d$ điểm lân cận của $x$. Một [[harmonic-function|hàm điều hòa]] trên một tập mở của $\mathbb{R}^d$ bằng trung bình của nó trên mỗi quả cầu nhỏ nằm trong tập đó, và điều này giải thích cái tên.
@@ -45,6 +48,9 @@ Với $x \in A$ ta có $\tau_A = 0$ và $u(x) = \varphi(x)$. Cho $x \notin A$. D
 Gọi $u_n(x)$ là chi phí trung bình trước thời điểm $n$,
 $$ u_n(x) = \mathbb{E}_x\Big[ \sum_{k < \min(\tau_A, n)} c(X_k) + \varphi(X_{\tau_A}) \mathbf{1}_{\{\tau_A < n\}} \Big] . $$
 Khi đó $u_0 = 0$. Cũng bước lập luận như trên cho $u_{n+1} = \varphi$ trên $A$ và $u_{n+1} = c + Pu_n$ ngoài $A$. Bây giờ ta có $w \ge 0 = u_0$. Nếu $w \ge u_n$ thì $w \ge \varphi = u_{n+1}$ trên $A$ và $w \ge c + Pw \ge c + Pu_n = u_{n+1}$ ngoài $A$. Vậy $w \ge u_n$ với mỗi $n$, theo quy nạp. Khi $n \to \infty$, các chi phí tăng đến chi phí toàn phần, nên $u_n \uparrow u$ theo định lý hội tụ đơn điệu, và $w \ge u$.
+:::
+
+::: lean thm:drift-minimal-solution
 :::
 
 Vậy $u$ là **nghiệm không âm nhỏ nhất** của hệ @eq:drift-system, trong số mọi nghiệm có giá trị trong $[0, \infty]$. Có hai trường hợp được gặp đi gặp lại. Với $c = 0$ và $\varphi = 1$, hàm $u$ là xác suất chạm $h(x) = \mathbb{P}_x(\tau_A < \infty)$. Với $c = 1$ và $\varphi = 0$, nó là thời gian chạm trung bình $\mathbb{E}_x[\tau_A]$. P1 đã chứng minh hai trường hợp này cho các nghiệm của hệ (@thm:first-step-analysis). Ta sẽ cần đến câu cuối của định lý, ở đó $w$ chỉ thỏa mãn các bất đẳng thức.
@@ -90,6 +96,9 @@ func HitZero(up func(x int) float64, N int) []float64 {
     return h
 }
 ```
+:::
+
+::: lean alg:drift-hitting
 :::
 
 Với bước ngẫu nhiên có $p = 0.6$, hàm $\psi(x) = 0.8^x$ dùng được, vì $0.6 \cdot 0.8 + 0.4 / 0.8 = 0.98 \le 1$. Với $N = 20$, `HitZero` và @eq:drift-truncation đặt $h(5)$ giữa $0.13142$ và $0.14145$. Với $N = 60$, hai cận chênh nhau ít hơn $1.4 \cdot 10^{-6}$.

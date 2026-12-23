@@ -91,6 +91,9 @@ func MG1(rng *rand.Rand, lambda float64, service Law, n int) (L, W float64) {
 ```
 :::
 
+::: lean alg:renw-mg1
+:::
+
 For services with the mean 1 and the arrival rate $\lambda = 0.8$, a run with a million customers from the seed 4 gives
 
 | law of the service | $\mathbb{E}[B^2]$ | $L$ by @eq:renw-pk | $L$, simulated | $\lambda W$, simulated |

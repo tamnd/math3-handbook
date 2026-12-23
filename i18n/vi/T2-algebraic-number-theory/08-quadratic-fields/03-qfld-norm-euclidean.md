@@ -1,7 +1,7 @@
 ---
 title: "Các trường ảo có phép chia"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/03-qfld-norm-euclidean.md
-source_hash: "137bbb51"
+source_hash: "dd028431"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Với $d < 0$ có ít phần tử khả nghịch. Một phần tử khả nghị
 
 ::: definition def:qfld-norm-euclidean (Trường Euclid theo chuẩn)
 Một trường bậc hai $K$ là một **trường Euclid theo chuẩn** nếu với mọi $\alpha, \beta \in \mathcal{O}_K$ mà $\beta \neq 0$ thì có $\kappa, \rho \in \mathcal{O}_K$ với $\alpha = \kappa\beta + \rho$ và $\lvert \operatorname{N}(\rho) \rvert < \lvert \operatorname{N}(\beta) \rvert$.
+:::
+
+::: lean def:qfld-norm-euclidean
 :::
 
 Ta chia cho $\beta$. Điều kiện nói rằng mọi $\xi \in K$ có một số nguyên $\kappa$ của trường với $\lvert \operatorname{N}(\xi - \kappa) \rvert < 1$. Trong một trường Euclid theo chuẩn, mọi iđêan đều là iđêan chính, vì một phần tử khác không có $\lvert \operatorname{N} \rvert$ nhỏ nhất trong iđêan chia hết các phần tử còn lại.

@@ -80,6 +80,9 @@ Part 4 of @prop:adj-galois-closure is an algorithm. For finite posets, the packa
 5. check @eq:adj-galois for all $x$ and $y$; if it fails, $G$ is not monotone and there is no lower adjoint
 :::
 
+::: lean alg:adj-galois
+:::
+
 Step 2 runs through $Q$ once and keeps a candidate. If $T_x$ has a least element, the candidate becomes this element when the loop meets it, and then stays. Step 3 checks that the candidate is below all of $T_x$. Each step takes $O(|Q|)$ comparisons per $x$, and step 5 takes $O(|P| \, |Q|)$, so the whole algorithm takes $O(|P| \, |Q|)$ time. Here is the loop.
 
 ```go file=examples/F6/galois/galois.go region=left

@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Lagrange"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/03-lagm-equations.md
-source_hash: "cb1ff5e4"
+source_hash: "055dbae7"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \frac{d}{dt}\frac{\partial\mathbf{X}}{\partial q^i} = \sum_j \frac{\partial^2
 Vậy $\partial T/\partial v^i = m\mathbf{x}' \cdot \partial\mathbf{X}/\partial q^i$ và $\partial T/\partial q^i = m\mathbf{x}' \cdot \partial\mathbf{V}/\partial q^i$, và quy tắc tích cho
 $$ \frac{d}{dt}\frac{\partial T}{\partial v^i} = m\mathbf{x}'' \cdot \frac{\partial\mathbf{X}}{\partial q^i} + m\mathbf{x}' \cdot \frac{\partial\mathbf{V}}{\partial q^i} = m\mathbf{x}'' \cdot \frac{\partial\mathbf{X}}{\partial q^i} + \frac{\partial T}{\partial q^i} . $$
 Theo quy tắc dây chuyền $\nabla U \cdot \partial\mathbf{X}/\partial q^i = \partial U/\partial q^i$, và $\partial U/\partial v^i = 0$. Cộng hai kết quả để được @eq:lagm-identity. Khẳng định cuối là phần 3 của @thm:lagm-dalembert, tại mỗi thời điểm cố định với một ràng buộc chuyển động.
+:::
+
+::: lean prop:lagm-lagrange-equations
 :::
 
 Các phương trình @eq:lagm-lagrange là các **phương trình Lagrange**. Chúng không cần lực ràng buộc và không cần gia tốc. Nếu có các lực khác $\mathbf{F}_1$ tác động mà không có thế năng, cùng chứng minh đó đặt $\mathbf{F}_1 \cdot \partial\mathbf{X}/\partial q^i$ vào vế phải.

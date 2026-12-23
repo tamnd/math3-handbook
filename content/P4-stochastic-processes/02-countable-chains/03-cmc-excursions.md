@@ -10,6 +10,9 @@ $$ E_k = \big(X_{\tau_x^{(k-1)}}, X_{\tau_x^{(k-1)} + 1}, \ldots, X_{\tau_x^{(k)
 and $L_k = \tau_x^{(k)} - \tau_x^{(k-1)}$ is its length.
 :::
 
+::: lean def:cmc-excursion
+:::
+
 Each excursion starts at $x$ and does not visit $x$ again. It takes its values in the set $W$ of the finite sequences of states, which is countable. So each $E_k$ is a random element of a countable set, and its law is a list of probabilities. Since $x$ is recurrent, all the times $\tau_x^{(k)}$ are finite with probability $1$ (@prop:markov-returns-geometric), so all the excursions are defined. @fig:cmc-excursions cuts a path of the reflected walk into its excursions from $0$.
 
 ::: figure fig:cmc-excursions {fig=p4-cmc-excursions width=1.0 panels=2}

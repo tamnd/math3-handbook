@@ -13,6 +13,9 @@ Let $K$ be a number field. There is a positive integer $T$ such that for all $a,
 $$ \lvert\operatorname{N}(ta - wb)\rvert < \lvert\operatorname{N}(b)\rvert . $$
 :::
 
+::: lean lem:fcls-hurwitz
+:::
+
 This is **Hurwitz's division lemma**. For $T = 1$ it is a division with remainder for the norm. The idea is as follows. Let $\gamma = a/b$, and write the multiples $0, \gamma, 2\gamma, \dots$ in the coordinates of an integral basis $\omega_1, \dots, \omega_n$. Their fractional parts are points of the unit cube. We cut the cube into $m^n$ equal small cubes. Among $m^n + 1$ multiples two are in the same small cube, and the difference of these two is a multiple $t\gamma$ with $1 \leq t \leq m^n$ that is close to an integer $w$. @exr:fcls-hurwitz carries this out and gives the value
 $$ T = m^n \quad \text{with} \quad m \geq C = \max_{\sigma}\sum_{i=1}^n \lvert\sigma(\omega_i)\rvert , $$ {#eq:fcls-hurwitz-constant}
 where $\sigma$ runs through the embeddings of $K$ in $\mathbb{C}$.
@@ -39,6 +42,9 @@ $$ T!\,\mathfrak{a} \subseteq (b) . $$
 Now put $\mathfrak{c} = T!\,b^{-1}\mathfrak{a}$. By the inclusion, $\mathfrak{c} \subseteq \mathcal{O}_K$, and $\mathfrak{c}$ is an ideal of $\mathcal{O}_K$. It is $\mathfrak{a}$ times an element of $K^\times$, so it is in the class of $\mathfrak{a}$. Since $b \in \mathfrak{a}$, we have $T! \in \mathfrak{c}$. So $(T!) \subseteq \mathfrak{c}$, and $\mathfrak{c}$ divides $(T!)$ (@prop:idfn-divides).
 
 By the unique factorization of ideals, $(T!)$ has only finitely many divisors. So there are only finitely many classes.
+:::
+
+::: lean prop:fcls-divisors
 :::
 
 The proof uses no volume and no discriminant. It needs only a finite basis of $\mathcal{O}_K$, the norm with its integer values, and the unique factorization of ideals. The same argument also works for the coordinate rings of smooth affine curves over finite fields.

@@ -12,6 +12,9 @@ $$ \hat q(x, y) = \frac{\pi(y) \, q(y, x)}{\pi(x)} \quad (x, y \in S) . $$
 Let $X_0 \sim \pi$ and $T > 0$. The **time reversal of the chain** on $[0, T]$ is the process $\hat X_t = \lim_{s \uparrow T - t} X_s$ for $0 \le t < T$, with $\hat X_T = X_0$.
 :::
 
+::: lean def:ctq-reversal
+:::
+
 The left limits make the path of $\hat X$ continuous from the right. At a fixed time $t$ they change nothing, since the probability of a jump at a fixed time is $0$.
 
 ::: proposition prop:ctq-reversal (The reversed chain)
@@ -24,6 +27,9 @@ The balance equation @eq:ctq-balance gives $\sum_{y \ne x} \hat q(x, y) = \sum_{
 Take states $y_0, \ldots, y_n$ and times $0 = t_0 < t_1 < \cdots < t_n < t_{n+1} = T$. As in @eq:ctq-path-weight, the path of $X$ that visits these states and jumps at $t_1, \ldots, t_n$ has the density
 $$ \pi(y_0) \prod_{k=1}^{n} q(y_{k-1}, y_k) \, \exp\Big( -\sum_{k=0}^{n} q(y_k) (t_{k+1} - t_k) \Big) . $$
 The path of $\hat X$ then visits $y_n, \ldots, y_0$ with jumps at $T - t_n < \cdots < T - t_1$. The chain with the matrix $\hat Q$ from the law $\pi$ gives this reversed path the density with $\pi(y_n) \prod_k \hat q(y_k, y_{k-1})$ in place of $\pi(y_0) \prod_k q(y_{k-1}, y_k)$ and the same exponential, since $\hat q(x) = q(x)$. By definition $\pi(y_k) \hat q(y_k, y_{k-1}) = \pi(y_{k-1}) q(y_{k-1}, y_k)$. We use this for $k = n, n - 1, \ldots, 1$, and the two densities are equal. So $\hat X$ and the chain with the matrix $\hat Q$ give the same probability to each event with finitely many jumps up to $T$. For $\hat X$ these probabilities add to $1$, since $X$ does not explode. So they add to $1$ for the other chain, and it does not explode before $T$ from the law $\pi$. Here $\pi > 0$ and $T$ is arbitrary, so $\hat Q$ is non-explosive.
+:::
+
+::: lean prop:ctq-reversal
 :::
 
 A birth and death chain with a stationary law satisfies detailed balance (@eq:mkv-detailed-balance). So a stationary M/M/c queue looks the same in both directions of time. @fig:ctq-reversal shows this for one server.
@@ -64,6 +70,9 @@ In a network (@fig:ctq-jackson) customers can also come back to an earlier stati
 
 ::: definition def:ctq-jackson (Jackson network)
 A **Jackson network** has stations $1, \ldots, N$. Station $i$ has $c_i$ servers with the service rate $\mu_i$, and it gets customers from outside as a Poisson process of rate $\alpha_i \ge 0$. A customer who is done at $i$ goes to station $j \ne i$ with the probability $r_{ij}$, and leaves the network with the probability $r_{i0} = 1 - \sum_j r_{ij}$. All arrivals, services and routes are independent. The network is open if a customer can leave from each station, perhaps after several moves.
+:::
+
+::: lean def:ctq-jackson
 :::
 
 The state is $x = (x_1, \ldots, x_N)$, the numbers of customers at the stations. We set $r_{ii} = 0$ and write $\mu_i(k) = \mu_i \min(k, c_i)$ and $e_i$ for the $i$-th unit vector. The rates are

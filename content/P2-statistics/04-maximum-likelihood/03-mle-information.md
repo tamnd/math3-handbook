@@ -35,6 +35,9 @@ $$ E_\theta S(\theta; X) = \int \frac{\partial}{\partial\theta} f(x; \theta) \, 
 where we exchange the derivative and the integral by the regularity conditions.
 :::
 
+::: lean prop:mle-score-mean-zero
+:::
+
 In the Poisson example, $E_\lambda S(\lambda; X) = \frac{E X}{\lambda} - 1 = 0$. The mean is 0 only at the true value. Under $P_3$ the score at $\lambda = 2.5$ has the mean $\frac{3}{2.5} - 1 = 0.2$ per observation.
 
 ## Fisher information
@@ -61,6 +64,9 @@ $$ \frac{\partial^2}{\partial\theta^2} \ln f = \frac{\partial}{\partial\theta} \
 Take the mean under $P_\theta$. The first term has the mean $\int f''(x; \theta) \, dx = \frac{d^2}{d\theta^2} \int f(x; \theta) \, dx = 0$, by the second exchange of derivative and integral. So $E_\theta \frac{\partial^2}{\partial\theta^2} \ln f = -E_\theta S^2 = -I(\theta)$.
 :::
 
+::: lean thm:mle-information-identity
+:::
+
 ::: example ex:mle-information-examples
 For a Bernoulli trial, $\ln f(x; p) = x \ln p + (1 - x) \ln(1 - p)$, whose second derivative is $-\frac{x}{p^2} - \frac{1-x}{(1-p)^2}$. Its mean is $-\frac1p - \frac{1}{1-p}$, so $I(p) = \frac{1}{p(1-p)}$. For the Poisson law, the second derivative is $-\frac{x}{\lambda^2}$, so $I(\lambda) = \frac{1}{\lambda}$. For $\mathcal N(\mu, \sigma^2)$ with $\sigma$ known, the second derivative in $\mu$ is the constant $-\frac{1}{\sigma^2}$, so $I(\mu) = \frac{1}{\sigma^2}$. In each case the information is the inverse of the variance of one observation, a coincidence of these three models that the next section explains.
 :::
@@ -71,6 +77,9 @@ For an i.i.d. sample, $I_n(\theta) = n \, I(\theta)$.
 
 ::: proof
 $S_n(\theta) = \sum_i S(\theta; X_i)$ is a sum of independent terms, so its variance is the sum of the variances, by @thm:variance-of-sum.
+:::
+
+::: lean prop:mle-information-additive
 :::
 
 ## Information and curvature

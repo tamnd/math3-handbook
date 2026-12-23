@@ -71,12 +71,18 @@ Let $F$ have a characteristic other than $2$ and $3$. The three medians of a tri
 $G = \tfrac13 A + \tfrac23 M$ is on the median $AM$, and $G - A = \tfrac23 (M - A) = 2 (M - G)$. The other medians are the same.
 :::
 
+::: lean prop:afg-centroid
+:::
+
 ::: proposition prop:afg-varignon (Varignon's theorem)
 Let $A$, $B$, $C$, $D$ be four points in an affine space, and let $K$, $L$, $M$, $N$ be the midpoints of $AB$, $BC$, $CD$, $DA$. Then $L - K = M - N = \tfrac12 (C - A)$. So $KLMN$ is a parallelogram, or its four points lie on one line.
 :::
 
 ::: proof
 $L - K = \tfrac12 (B + C) - \tfrac12 (A + B) = \tfrac12 (C - A)$, and $M - N = \tfrac12 (C + D) - \tfrac12 (D + A) = \tfrac12 (C - A)$.
+:::
+
+::: lean prop:afg-varignon
 :::
 
 ## Affine proofs of Euclidean theorems

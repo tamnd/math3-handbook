@@ -1,7 +1,7 @@
 ---
 title: "Giữ lại các cạnh"
 source: content/C6-signal-processing/08-image-processing/06-imgp-total-variation.md
-source_hash: "a4be02dd"
+source_hash: "2b1faccc"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Với một ảnh $u$ có $M$ hàng và $N$ cột, cho $(Du)[i, j] \in \mathbb{R
 $$ \big( u[i, j+1] - u[i, j], \; u[i+1, j] - u[i, j] \big) . $$
 Sai phân thứ nhất là $0$ ở cột cuối và sai phân thứ hai là $0$ ở hàng cuối. **Biến phân toàn phần rời rạc** của $u$ là
 $$ \operatorname{TV}(u) = \sum_{i=0}^{M-1} \sum_{j=0}^{N-1} |(Du)[i, j]| . $$ {#eq:imgp-tv}
+:::
+
+::: lean def:imgp-total-variation
 :::
 
 Với một hàng, đây là tổng của các số $|u[j+1] - u[j]|$, như trong @def:bv-variation. Một bước nhảy có độ cao $h$ có biến phân $h$, và mọi đoạn dốc đơn điệu giữa hai đầu ấy cũng vậy. Vì thế thước đo này không ưu tiên đoạn dốc. Một tổng các bình phương thì ưu tiên nó: một đoạn dốc gồm $n$ phần bằng nhau có $n \cdot (\frac hn)^2 = \frac{h^2}{n}$.

@@ -14,6 +14,9 @@ Let $V$ be a vector space over a field $F$. An **affine space** over $V$ is a no
 The elements of $\mathcal{A}$ are points, the space $V$ is the direction of $\mathcal{A}$, and the dimension of $\mathcal{A}$ is $\dim V$.
 :::
 
+::: lean def:afg-affine-space
+:::
+
 Many books write $\overrightarrow{PQ}$ for $Q - P$.
 
 ::: example ex:afg-spaces (Three affine spaces)
@@ -36,6 +39,9 @@ $$ \lambda_1 P_1 + \dots + \lambda_k P_k = O + \lambda_1 (P_1 - O) + \dots + \la
 for any point $O$.
 :::
 
+::: lean def:afg-affine-combination
+:::
+
 ::: proposition prop:afg-combination-origin (Affine combinations do not depend on the origin)
 If $\lambda_1 + \dots + \lambda_k = 1$, the point $O + \sum_i \lambda_i (P_i - O)$ is the same for each choice of $O$. If $\lambda_1 + \dots + \lambda_k = 0$, the vector $\sum_i \lambda_i (P_i - O)$ is the same for each choice of $O$.
 :::
@@ -44,6 +50,9 @@ If $\lambda_1 + \dots + \lambda_k = 1$, the point $O + \sum_i \lambda_i (P_i - O
 Let $O'$ be a second point and $u = O - O'$. By the Chasles relation, $P_i - O' = (P_i - O) + u$. So
 $$ O' + \sum_i \lambda_i (P_i - O') = O' + \Bigl( \sum_i \lambda_i \Bigr) u + \sum_i \lambda_i (P_i - O) . $$
 If the weights add up to $1$, the right side is $O' + u + \sum_i \lambda_i (P_i - O) = O + \sum_i \lambda_i (P_i - O)$. If they add up to $0$, the term with $u$ is zero, and the vector part is the same for $O$ and $O'$.
+:::
+
+::: lean prop:afg-combination-origin
 :::
 
 So a sum of points with weights of sum $0$ is a vector, such as $Q - P$, and we write it as $\sum_i \lambda_i P_i$ too. Other weighted sums need an origin.
@@ -66,8 +75,14 @@ Let $P_0, \dots, P_n$ be an affine basis of $\mathcal{A}$. Each point $X$ is an 
 Take $O = P_0$. Then $X = \sum_i \lambda_i P_i$ with $\sum_i \lambda_i = 1$ means $X - P_0 = \sum_{i \ge 1} \lambda_i (P_i - P_0)$ and $\lambda_0 = 1 - \lambda_1 - \dots - \lambda_n$. The vectors $P_i - P_0$ form a basis, so $X - P_0$ has exactly one list of coordinates $\lambda_1, \dots, \lambda_n$ in it, and $\lambda_0$ follows.
 :::
 
+::: lean thm:afg-barycentric-unique
+:::
+
 ::: definition def:afg-barycentric (Barycentric coordinates)
 The weights $(\lambda_0, \dots, \lambda_n)$ of @thm:afg-barycentric-unique are the **barycentric coordinates** of $X$ with respect to the affine basis $P_0, \dots, P_n$.
+:::
+
+::: lean def:afg-barycentric
 :::
 
 In a triangle $ABC$ the points with a coordinate $0$ form the side lines, and the points with all coordinates positive form the inside, as in @fig:afg-opening.

@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch với hữu hạn số nguyên tố ở mẫu số"
 source: content/T2-algebraic-number-theory/07-unit-theorem/07-unth-s-units.md
-source_hash: "a04543cb"
+source_hash: "1305d502"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $S$ là một tập hữu hạn các iđêan nguyên tố khác không của
 
 ::: definition def:unth-s-unit (Phần tử S-khả nghịch)
 Một **phần tử S-khả nghịch** của $K$ là một phần tử khả nghịch của vành $\mathcal{O}_{K,S}$. Đó là một phần tử $u \in K^{\times}$ với $v_{\mathfrak{p}}(u) = 0$ với mọi iđêan nguyên tố $\mathfrak{p} \notin S$. Nhóm các phần tử $S$-khả nghịch được viết là $\mathcal{O}_{K,S}^{\times}$.
+:::
+
+::: lean def:unth-s-unit
 :::
 
 Nói cách khác, iđêan $(u)$ là một tích các lũy thừa của các iđêan nguyên tố trong $S$, với các số mũ trong $\mathbb{Z}$. Với $K = \mathbb{Q}$ và $S = \{2, 3\}$, các phần tử $S$-khả nghịch là các số $\pm2^a3^b$. Với $S = \emptyset$, chúng là các phần tử khả nghịch của $K$.

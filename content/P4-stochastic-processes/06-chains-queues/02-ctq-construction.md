@@ -16,12 +16,18 @@ $$ \zeta = \lim_{n \to \infty} J_n = \sum_{n=1}^{\infty} S_n \in (0, \infty] . $
 The path explodes if $\zeta < \infty$. The Q-matrix $Q$ is explosive if $\mathbb{P}_x(\zeta < \infty) > 0$ for some $x \in S$, and non-explosive otherwise.
 :::
 
+::: lean def:ctq-explosion-time
+:::
+
 At $\zeta$ infinitely many jumps have happened, and the rates do not say where the chain should go. We stop it there (@fig:ctq-construction).
 
 ::: definition def:ctq-minimal-chain (Minimal chain)
 Let $\partial$ be a point outside $S$. The **minimal chain** with the Q-matrix $Q$ is the process
 $$ X_t = Y_n \ \text{ for } J_n \le t < J_{n+1}, \qquad X_t = \partial \ \text{ for } t \ge \zeta . $$
 Its transition matrices are $P_t(x, y) = \mathbb{P}_x(X_t = y)$ for $x, y \in S$ and $t \ge 0$.
+:::
+
+::: lean def:ctq-minimal-chain
 :::
 
 The point $\partial$ is not a state, and the matrices $P_t$ do not mention it. So the row sums can be smaller than $1$:
@@ -64,6 +70,9 @@ func Run[S any](rates Rates[S], x S, horizon float64, rng *rand.Rand, visit func
     }
 }
 ```
+:::
+
+::: lean alg:ctq-gillespie
 :::
 
 ## The Markov property {#sec:ctq-markov}

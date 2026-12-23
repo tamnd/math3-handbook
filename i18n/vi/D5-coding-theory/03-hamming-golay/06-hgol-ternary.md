@@ -1,7 +1,7 @@
 ---
 title: "Mã Golay tam phân"
 source: content/D5-coding-theory/03-hamming-golay/06-hgol-ternary.md
-source_hash: "bdbd6627"
+source_hash: "58128fc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ Mọi trọng số của $\mathcal{G}_{12}$ đều chia hết cho 3, và mỗi h
 - Trường hợp $\operatorname{wt}(u) = 3$ cho $v = 0$, nên $u = -vS = 0$ và $c = 0$.
 
 Mỗi trường hợp đều dẫn đến mâu thuẫn, nên $d = 6$. Hàng đầu tiên $(1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1)$ của $G$ có trọng số 6 và khác không tại vị trí 12. Vậy mã $\mathcal{G}_{11}$ là một mã $[11, 6, 5]_3$ theo @prop:hgol-modify. Theo @eq:hgol-ball-11, ta có $3^6 \cdot V_3(11, 2) = 3^6 \cdot 3^5 = 3^{11}$, chính là @eq:hgol-perfect-count với $t = 2$.
+:::
+
+::: lean thm:hgol-ternary-perfect
 :::
 
 ## Các trọng số

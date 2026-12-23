@@ -8,6 +8,9 @@ The fields $\mathbb{Q}(\sqrt2)$ and $\mathbb{Q}(\sqrt2, i)$ have degrees $2$ and
 A **CM field** is a number field $K$ that has no real embedding and is an extension of degree $2$ of a [[totally-real-field|totally real]] field $K^+$.
 :::
 
+::: lean def:unth-cm
+:::
+
 Every imaginary quadratic field is a CM field with $K^+ = \mathbb{Q}$. The letters stand for *complex multiplication*, a theory that starts with elliptic curves, where the imaginary quadratic fields occur. If $K^+$ has degree $m$, then $K$ has degree $2m$ and the signature $(0, m)$. So both fields have the unit rank $m - 1$.
 
 Write $K = K^+(\sqrt\delta)$ with $\delta \in K^+$. Since $K$ has no real embedding, $\delta$ is negative at every embedding of $K^+$. Let $c$ be the automorphism of $K$ over $K^+$ with $c(\sqrt\delta) = -\sqrt\delta$. For every embedding $\sigma$ of $K$ the number $\sigma(\sqrt\delta)$ is purely imaginary, and $\sigma(K^+) \subset \mathbb{R}$. So
@@ -19,6 +22,9 @@ Let $K$ be a CM field, and let $E = \mathcal{O}_K^{\times}$ and $E^+ = \mathcal{
 
 1. For every $u \in E$ the quotient $u/\bar u$ is a root of unity.
 2. The index $[E : \mu_KE^+]$ is $1$ or $2$. It is $2$ exactly when $u/\bar u$ is not a square in $\mu_K$ for some $u \in E$.
+:::
+
+::: lean prop:unth-cm
 :::
 
 The proof is @exr:unth-cm. Part 1 is Kronecker's theorem, since $u/\bar u$ has absolute value $1$ at every embedding. Part 2 studies the homomorphism $u \mapsto u/\bar u$ from $E$ to $\mu_K$. So up to a factor $2$ all units come from the real subfield and from the roots of unity. In general nothing of this kind is true. The field $\mathbb{Q}(\sqrt2, \sqrt3)$ has the unit rank $3$, and $\mathbb{Q}(\sqrt2)$ has the unit rank $1$.

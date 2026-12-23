@@ -1,7 +1,7 @@
 ---
 title: Từ, nhóm và viên gạch
 source: content/F5-computability/07-reductions/05-rice-word.md
-source_hash: "88562335"
+source_hash: "8c7d36b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $\Sigma$ là một bảng chữ cái hữu hạn.
 1. Một *hệ nửa Thue* là một tập hữu hạn các quy tắc $u \to v$, với $u$ và $v$ là các từ trên $\Sigma$. Một từ $x u y$ *viết lại* trong một bước thành $x v y$, và $x \Rightarrow^* y$ nghĩa là $y$ nhận được từ $x$ sau hữu hạn bước.
 2. Một **hệ Thue** dùng các quy tắc của nó theo cả hai chiều. Hai từ là *tương đương*, $x \sim y$, nếu có một chuỗi các bước, mỗi bước theo một quy tắc hoặc theo một quy tắc bị đảo chiều, dẫn từ $x$ tới $y$.
 3. **Bài toán từ cho nửa nhóm** hỏi, với một hệ Thue và hai từ $x$ và $y$, có $x \sim y$ hay không.
+:::
+
+::: lean def:rice-thue-system
 :::
 
 Quan hệ $\sim$ là một quan hệ tương đương, và $x \sim y$ kéo theo $z x z' \sim z y z'$. Vậy các lớp của những từ khác rỗng lập thành một nửa nhóm với phép ghép nối, nửa nhóm có các phần tử sinh $\Sigma$ và các hệ thức $u = v$. Mọi nửa nhóm có trình bày hữu hạn đều xuất hiện theo cách này, và $x \sim y$ nói rằng $x$ và $y$ là cùng một phần tử.

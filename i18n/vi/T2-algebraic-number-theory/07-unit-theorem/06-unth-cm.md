@@ -1,7 +1,7 @@
 ---
 title: "Các trường CM"
 source: content/T2-algebraic-number-theory/07-unit-theorem/06-unth-cm.md
-source_hash: "a3970bfd"
+source_hash: "146fd79d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các trường $\mathbb{Q}(\sqrt2)$ và $\mathbb{Q}(\sqrt2, i)$ có bậc $2$ v�
 
 ::: definition def:unth-cm (Trường CM)
 Ta gọi **trường CM** là một trường số $K$ không có phép nhúng thực nào và là một mở rộng bậc $2$ của một trường [[totally-real-field|hoàn toàn thực]] $K^+$.
+:::
+
+::: lean def:unth-cm
 :::
 
 Mọi trường bậc hai ảo là một trường CM với $K^+ = \mathbb{Q}$. Hai chữ cái này viết tắt *complex multiplication*, tức là phép nhân phức, một lý thuyết bắt đầu với các đường cong eliptic, nơi các trường bậc hai ảo xuất hiện. Nếu $K^+$ có bậc $m$ thì $K$ có bậc $2m$ và ký số $(0, m)$. Vậy nhóm các phần tử khả nghịch của cả hai trường có hạng $m - 1$.
@@ -23,6 +26,9 @@ Cho $K$ là một trường CM, và cho $E = \mathcal{O}_K^{\times}$ và $E^+ = 
 
 1. Với mọi $u \in E$, thương $u/\bar u$ là một căn của đơn vị.
 2. Chỉ số $[E : \mu_KE^+]$ là $1$ hoặc $2$. Nó là $2$ khi và chỉ khi $u/\bar u$ không phải là bình phương trong $\mu_K$ với một $u \in E$ nào đó.
+:::
+
+::: lean prop:unth-cm
 :::
 
 Chứng minh là @exr:unth-cm. Phần 1 là định lý Kronecker, vì $u/\bar u$ có giá trị tuyệt đối $1$ tại mọi phép nhúng. Phần 2 xét đồng cấu $u \mapsto u/\bar u$ từ $E$ tới $\mu_K$. Vậy, sai khác một nhân tử $2$, mọi phần tử khả nghịch đến từ trường con thực và từ các căn của đơn vị. Nói chung, không có điều gì như vậy đúng. Trường $\mathbb{Q}(\sqrt2, \sqrt3)$ có nhóm các phần tử khả nghịch hạng $3$, còn với $\mathbb{Q}(\sqrt2)$ hạng này là $1$.

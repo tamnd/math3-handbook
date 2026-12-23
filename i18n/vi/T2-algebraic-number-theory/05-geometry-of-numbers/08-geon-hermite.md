@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hermite"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/08-geon-hermite.md
-source_hash: "485c881b"
+source_hash: "9a1921b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Có bao nhiêu trường số có một biệt thức cho trước? Theo @eq:nrm
 
 ::: theorem thm:geon-hermite (Định lý Hermite)
 Cho $X > 0$. Chỉ có hữu hạn trường số $K \subset \mathbb{C}$ với $\lvert d_K \rvert \leq X$.
+:::
+
+::: lean thm:geon-hermite
 :::
 
 Ý tưởng là tìm một số nguyên $\alpha$ sinh ra $K$ và có các liên hợp bị chặn. Chỉ có hữu hạn số nguyên như vậy. Một phần tử sinh phải khác các liên hợp của nó, và ta ép điều này bằng một vật dài theo một hướng và mảnh theo mọi hướng khác.

@@ -1,7 +1,7 @@
 ---
 title: Các điểm tăng
 source: content/P4-stochastic-processes/11-brownian-paths/06-bpth-increase.md
-source_hash: "3b168f06"
+source_hash: "f3a3c4c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một quỹ đạo không đi lên trên bất kỳ khoảng nào. Liệu nó c�
 ::: definition def:bpth-point-of-increase (Điểm tăng)
 Một thời điểm $t > 0$ là một **điểm tăng** của hàm $f \colon [0, \infty) \to \mathbb{R}$ nếu có $\varepsilon \in (0, t]$ sao cho
 $$ f(u) \le f(t) \text{ với } u \in [t - \varepsilon, t] \qquad \text{và} \qquad f(t) \le f(v) \text{ với } v \in [t, t + \varepsilon] . $$
+:::
+
+::: lean def:bpth-point-of-increase
 :::
 
 Hầu chắc chắn một thời điểm cố định $t > 0$ không phải là điểm tăng của $B$, vì các giá trị nhỏ hơn $B_t$ xuất hiện ngay sau $t$. Như trong @ex:bpth-exceptional, điều này không loại trừ các điểm tăng ngẫu nhiên. Mục trước cũng không loại trừ chúng.
@@ -59,6 +62,9 @@ func PointsOfIncrease(b []float64) []int {
     return keep
 }
 ```
+:::
+
+::: lean alg:bpth-increase
 :::
 
 ::: example ex:bpth-increase-count (Bước ngẫu nhiên có điểm tăng hiếm đến mức nào?)

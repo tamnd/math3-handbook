@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/05-lagm-energy.md
-source_hash: "8f299d69"
+source_hash: "32700e4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ E(q, v, t) = \sum_{i=1}^n v^i\frac{\partial L}{\partial v^i}(q, v, t) - L(q, 
 trong mỗi bản đồ tự nhiên.
 :::
 
+::: lean def:lagm-energy-function
+:::
+
 Tổng là đạo hàm của $s \mapsto L(p, sv, t)$ tại $s = 1$. Trong đó không có tọa độ nào, nên $E$ là cùng một hàm trong mọi bản đồ.
 
 ::: theorem thm:lagm-energy (Sự bảo toàn năng lượng)
@@ -28,6 +31,9 @@ Vậy nếu $L$ không phụ thuộc vào $t$, thì $E$ là hằng số dọc th
 Dọc theo một chuyển động, quy tắc tích và quy tắc dây chuyền cho
 $$ \frac{dE}{dt} = \sum_i (q^i)''\frac{\partial L}{\partial v^i} + \sum_i (q^i)'\frac{d}{dt}\frac{\partial L}{\partial v^i} - \sum_i\frac{\partial L}{\partial q^i}(q^i)' - \sum_i\frac{\partial L}{\partial v^i}(q^i)'' - \frac{\partial L}{\partial t} . $$
 Tổng thứ nhất và tổng thứ tư triệt tiêu nhau. Tổng thứ hai và tổng thứ ba triệt tiêu nhau theo các phương trình Lagrange. Mỗi đường cong tích phân của $Z$ là đường nâng của một chuyển động, nên $E$ là hằng số dọc theo nó.
+:::
+
+::: lean thm:lagm-energy
 :::
 
 ::: example ex:lagm-natural-energy (Các hệ tự nhiên)

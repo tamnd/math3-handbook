@@ -20,6 +20,9 @@ $$ T_2 = \tfrac12\sum_k (y_k')^2 , \qquad U_2 = \tfrac12\sum_k \lambda_ky_k^2 , 
 and the equations $T_0q'' + U_0q = 0$ become $y_k'' = -\lambda_ky_k$ for $k = 1, \dots, n$. If $U_0$ is positive definite, all $\lambda_k$ are positive.
 :::
 
+::: lean thm:sosc-normal-modes
+:::
+
 You prove this in @exr:sosc-normal-modes. The idea is to use $x \cdot T_0y$ as the inner product. Write $T_0 = CC^{\mathsf T}$ with the Cholesky factor $C$. In the coordinates $x = C^{\mathsf T}q$ the kinetic energy is $\frac12\lVert x'\rVert^2$, and the potential energy has the symmetric matrix
 $$ A = C^{-1}U_0C^{-\mathsf T} . $$ {#eq:sosc-reduced}
 The spectral theorem (@thm:spectral-real) gives an orthonormal basis of eigenvectors of $A$, and $C^{-\mathsf T}$ takes it back to the basis $s_1, \dots, s_n$.
@@ -41,12 +44,21 @@ $$ y = \begin{cases} A\cos(\nu t - \delta) & \text{if } \lambda = \nu^2 > 0 , \\
 A **normal mode** of the linearized system is a motion $q(t) = A\cos(\nu t - \delta)\,s$ with $\nu > 0$ and $U_0s = \nu^2T_0s$, $s \ne 0$. The column $s$ is the shape of the mode.
 :::
 
+::: lean def:sosc-normal-mode
+:::
+
 ::: definition def:sosc-normal-frequency (Normal frequency)
 The numbers $\nu_k = \sqrt{\lambda_k}$ for the positive roots $\lambda_k$ of @eq:sosc-secular are the **normal frequencies** of the system at the equilibrium. Another name is characteristic frequencies.
 :::
 
+::: lean def:sosc-normal-frequency
+:::
+
 ::: definition def:sosc-zero-mode (Zero mode)
 A **zero mode** is a column $s \ne 0$ with $U_0s = 0$. Then $\lambda = 0$ is a root of @eq:sosc-secular, and $q(t) = (a + bt)s$ is a motion of the linearized system for all numbers $a$ and $b$.
+:::
+
+::: lean def:sosc-zero-mode
 :::
 
 By @eq:sosc-congruence the frequencies do not depend on the chart: if $\tilde{q} = Jq$, then $\det(U_0 - \lambda T_0) = (\det J)^2\det(\tilde{U}_0 - \lambda\tilde{T}_0)$. The period of the mode is $2\pi/\nu$.

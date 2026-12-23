@@ -10,6 +10,9 @@ We now fix the end point of Brownian motion, and then give its increments a memo
 A **Brownian bridge** is a centered Gaussian process $(X_t)_{0 \le t \le 1}$ with the covariance $\min(s, t) - st$ whose paths are almost surely continuous.
 :::
 
+::: lean def:gpr-bridge
+:::
+
 Its variance $t(1 - t)$ is $0$ at both ends and largest at $t = \frac12$. The bridge should be Brownian motion on $[0, 1]$ under the condition $B_1 = 0$. But this event has the probability $0$, and a conditional probability given one null event has no meaning of its own (@prop:cexp-borel-kolmogorov). The next result makes the statement precise in two ways. Paths are elements of $\mathbb{R}^{[0, 1]}$ with the product σ-algebra.
 
 ::: proposition prop:gpr-bridge (The bridge as conditioned Brownian motion)
@@ -32,6 +35,9 @@ It also shows that $y \mapsto Q_y(C)$ is measurable. This is @def:cexp-regular.
 3. Let $f$ be bounded on $\mathbb{R}^n$ with the Lipschitz constant $L$. By the independence, the conditional mean of $f(X_{t_1}, \ldots, X_{t_n})$ given $|B_1| \le \varepsilon$ is its mean. On this event $|B_{t_i} - X_{t_i}| = t_i |B_1| \le \varepsilon$. So the conditional mean of $f(B_{t_1}, \ldots, B_{t_n})$ differs from $\mathbb{E}[f(X_{t_1}, \ldots, X_{t_n})]$ by at most $L \varepsilon \sqrt{n}$. Now use @thm:wconv-portmanteau.
 :::
 
+::: lean prop:gpr-bridge
+:::
+
 A regular conditional law can be changed at one $y$ without any effect on its definition. The family $Q_y$ is the version that depends continuously on $y$, and part 3 shows that at $y = 0$ it agrees with the limit of conditions of positive probability (@fig:gpr-bridge).
 
 ::: figure fig:gpr-bridge {fig=p4-gpr-bridge width=1.0 panels=2}
@@ -45,6 +51,9 @@ The increments of Brownian motion over disjoint intervals are independent. For r
 ::: definition def:gpr-fbm (Fractional Brownian motion)
 Let $0 < H < 1$. A **fractional Brownian motion** with the Hurst index $H$ is a centered Gaussian process $(X_t)_{t \ge 0}$ with the covariance
 $$ K_H(s, t) = \tfrac12 \big( s^{2H} + t^{2H} - |s - t|^{2H} \big) . $$ {#eq:gpr-fbm}
+:::
+
+::: lean def:gpr-fbm
 :::
 
 ::: proposition prop:gpr-fbm (Fractional Brownian motion)
@@ -70,6 +79,9 @@ Now use @thm:gpr-existence.
 $$ \mathbb{E}[D_t D_u] = \tfrac12 \big( \mathbb{E}[D_t^2] + \mathbb{E}[D_u^2] - \mathbb{E}[(D_t - D_u)^2] \big) = \tfrac12 \big( t^{2H} + u^{2H} - |t - u|^{2H} \big) . $$
 
 3. The first claim is $\frac12(s + t - |s - t|) = \min(s, t)$. For the second, the covariance is $K_H(1, n+1) - K_H(1, n)$, which is @eq:gpr-fbm-increments. The function $x \mapsto x^{2H}$ on $[0, \infty)$ is strictly convex for $2H > 1$, linear for $2H = 1$ and strictly concave for $2H < 1$.
+:::
+
+::: lean prop:gpr-fbm
 :::
 
 For $H = 0.8$ the covariance of the first two unit increments is $\frac12(2^{1.6} - 2) \approx 0.516$, and for $H = 0.3$ it is $-0.242$. For $H = \frac12$ the finite-dimensional distributions are those of Brownian motion (@fig:gpr-fbm).

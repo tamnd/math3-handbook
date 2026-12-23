@@ -1,7 +1,7 @@
 ---
 title: Các phép đẳng cự của không gian
 source: content/G2-classical-geometry/03-space-isometries/01-isp-space.md
-source_hash: "eec298dc"
+source_hash: "b2dd9d73"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một [phép đẳng cự của không gian]{.idx} là một ánh xạ $f \colon
 
 ::: definition def:isp-orthogonal (Các nhóm trực giao của không gian)
 $O(3)$ là nhóm các ma trận trực giao cỡ $3 \times 3$, và $SO(3)$ là nhóm con của nó gồm các ma trận có định thức $1$. $E(3)$ là nhóm các phép đẳng cự của không gian.
+:::
+
+::: lean def:isp-orthogonal
 :::
 
 Một ma trận trực giao $A$ có $A^{\mathsf{T}} A = I$, nên $(\det A)^2 = 1$ và $\det A = \pm 1$.
@@ -26,6 +29,9 @@ Một ánh xạ $x \mapsto Ax + b$ với $A$ trực giao giữ nguyên khoảng 
 Ngược lại, cho $f$ là một phép đẳng cự, đặt $b = f(0)$ và $g(x) = f(x) - b$. Khi đó $g$ là một phép đẳng cự với $g(0) = 0$, nên $\lVert g(x) \rVert = \lVert x \rVert$ với mỗi $x$. Từ
 $$\lVert x - y \rVert^2 = \lVert x \rVert^2 - 2\, x \cdot y + \lVert y \rVert^2$$
 và cùng đẳng thức đó cho $g(x)$ và $g(y)$ ta được $g(x) \cdot g(y) = x \cdot y$. Vậy $g(\mathbf{e}_1)$, $g(\mathbf{e}_2)$, $g(\mathbf{e}_3)$ trực chuẩn. Gọi $A$ là ma trận trực giao có các cột này, và đặt $h = A^{\mathsf{T}} g$. Khi đó $h$ giữ nguyên tích vô hướng và giữ cố định mỗi $\mathbf{e}_i$, nên $h(x) \cdot \mathbf{e}_i = h(x) \cdot h(\mathbf{e}_i) = x \cdot \mathbf{e}_i$ với mỗi $i$. Các tọa độ của $h(x)$ và $x$ trùng nhau, nên $h(x) = x$ và $f(x) = Ax + b$. Vectơ $b$ là $f(0)$, và các cột của $A$ là $f(\mathbf{e}_i) - b$, nên cặp này là duy nhất.
+:::
+
+::: lean prop:isp-affine
 :::
 
 Vậy quy tắc $(A, b)(A', b') = (AA', Ab' + b)$ của Chương 2 cũng đúng trong không gian, và $E(3)$ là tích nửa trực tiếp của các phép tịnh tiến và $O(3)$. Một phép đẳng cự là thuận khi $\det A = 1$ và nghịch khi $\det A = -1$, như trong @def:ipl-direct.
@@ -62,8 +68,14 @@ Ma trận này trực giao với định thức $1$, và ta cũng viết $R_{\ma
 Một **phép xoắn vít** là một phép quay quanh một đường thẳng $\ell$ một góc $\theta \ne 0$, tiếp theo là một phép tịnh tiến theo một vectơ $\mathbf{t} \ne 0$ song song với $\ell$. Đường thẳng $\ell$ là trục của nó.
 :::
 
+::: lean def:isp-screw
+:::
+
 ::: definition def:isp-rotary-reflection (Phép quay phản xạ)
 Một **phép quay phản xạ** là một phép quay quanh một đường thẳng $\ell$ một góc $\theta \ne 0$, tiếp theo là phép phản xạ qua một mặt phẳng $\Pi$ vuông góc với $\ell$. Phép quay phản xạ với $\theta = \pi$ là **phép đối xứng tâm** qua điểm $C$ nơi $\ell$ cắt $\Pi$, tức là ánh xạ $x \mapsto 2C - x$.
+:::
+
+::: lean def:isp-rotary-reflection
 :::
 
 Trong định nghĩa thứ hai hai ánh xạ giao hoán với nhau, và phép quay với phép tịnh tiến trong định nghĩa thứ nhất cũng vậy. Với phép đối xứng tâm, lấy $C = 0$ và $\ell$ là trục $z$: phép quay một góc $\pi$ là $(x, y, z) \mapsto (-x, -y, z)$, và sau đó phép phản xạ qua mặt phẳng $xy$ cho $(-x, -y, -z)$.

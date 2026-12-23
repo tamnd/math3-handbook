@@ -10,11 +10,17 @@ The sun pulls a planet along the line between them. Such a force cannot turn the
 The **angular momentum** about the origin of a point of mass $m$ at $\mathbf{x}$ is $\mathbf{M} = m \, \mathbf{x} \times \mathbf{x}'$, with the [[cross-product|cross product]] of @def:cross-product. The torque of a force $\mathbf{F}$ at $\mathbf{x}$ is $\mathbf{x} \times \mathbf{F}$.
 :::
 
+::: lean def:nwtn-angular-momentum
+:::
+
 Each entry of $\mathbf{x} \times \mathbf{x}'$ is a sum of products, so the product rule holds. If $m\mathbf{x}'' = \mathbf{F}$, then, since $\mathbf{x}' \times \mathbf{x}' = \mathbf{0}$ by @prop:cross-rules,
 $$ \mathbf{M}' = m \, \mathbf{x}' \times \mathbf{x}' + m \, \mathbf{x} \times \mathbf{x}'' = \mathbf{x} \times \mathbf{F} . $$ {#eq:nwtn-torque}
 
 ::: definition def:nwtn-central-force (Central force)
 A **central force** is a field $\mathbf{F}(\mathbf{x}) = f(\lvert \mathbf{x} \rvert) \, \mathbf{x}/\lvert \mathbf{x} \rvert$ on $\mathbb{R}^3 \setminus \{\mathbf{0}\}$, with $f$ of class $C^1$ on $(0, \infty)$.
+:::
+
+::: lean def:nwtn-central-force
 :::
 
 A central force is conservative: with $U(r) = -\int_1^r f(s) \, ds$ and $r = \lvert \mathbf{x} \rvert$, $-\nabla U(r) = -U'(r) \, \mathbf{x}/r = \mathbf{F}$. Conversely, each potential energy $U(\lvert \mathbf{x} \rvert)$ of class $C^2$ gives a central force with $f = -U'$.
@@ -33,6 +39,9 @@ Let a point move in a central field. Then:
 2. By @prop:cross-orthogonal, $\mathbf{x} \cdot (\mathbf{x} \times \mathbf{x}') = 0$, so $\mathbf{x}(t) \cdot \mathbf{M} = 0$ at each time.
 
 3. This part is @exr:nwtn-central-planar.
+:::
+
+::: lean prop:nwtn-central-planar
 :::
 
 @exr:nwtn-lean-torque checks the step $\mathbf{x} \times (c\mathbf{x}) = \mathbf{0}$ in Lean. From here on let $\mathbf{M} = M\mathbf{e}_3$ with $M > 0$. The motion lies in the plane $x_3 = 0$, and $\mathbf{x} \ne \mathbf{0}$, since $\mathbf{x} \times \mathbf{x}' \ne \mathbf{0}$. So there are polar coordinates $r(t) > 0$ and $\theta(t)$ of class $C^2$ with $\mathbf{x} = r\mathbf{e}_r$, where $\mathbf{e}_r = (\cos\theta, \sin\theta, 0)$ and $\mathbf{e}_\theta = (-\sin\theta, \cos\theta, 0)$. Then
@@ -54,6 +63,9 @@ In a central field the segment from the center to the point sweeps equal areas i
 By @eq:nwtn-m-polar, $\frac12 r^2 \theta' = M/(2m)$ is constant. A time in which the angle grows by more than $2\pi$ is a sum of shorter times.
 :::
 
+::: lean cor:nwtn-areal
+:::
+
 The law holds in every central field. @fig:nwtn-areal shows it on the running orbit of @fig:nwtn-opening, with $m = 1$, $\mathbf{M} = \mathbf{x}_0 \times \mathbf{v}_0 = (0, 0, 1.2)$ and the rate $0.6$.
 
 ::: figure fig:nwtn-areal {fig=c8-nwtn-areal width=0.8}
@@ -66,6 +78,9 @@ Kepler's second law on the running orbit. Each shaded sector is swept in the tim
 For a point of mass $m$ in the central field with the potential energy $U(r)$ and the angular momentum $M > 0$, the **effective potential** is $U_{\mathrm{eff}}(r) = U(r) + M^2/(2mr^2)$.
 :::
 
+::: lean def:nwtn-effective-potential
+:::
+
 The new term is the kinetic energy $\frac12 m r^2\theta'^2$ of the turning, written by @eq:nwtn-m-polar as a function of $r$.
 
 ::: proposition prop:nwtn-effective-potential (Reduction to one degree of freedom)
@@ -76,6 +91,9 @@ the energy is $E = \frac12 m r'^2 + U_{\mathrm{eff}}(r)$, and the angle follows 
 
 ::: proof
 By @eq:nwtn-polar-velocity, the $\mathbf{e}_r$ part of $m\mathbf{x}'' = -U'(r)\mathbf{e}_r$ reads $m(r'' - r\theta'^2) = -U'(r)$. By @eq:nwtn-m-polar, $m r\theta'^2 = M^2/(mr^3)$, so $m r'' = -U'(r) + M^2/(mr^3) = -U_{\mathrm{eff}}'(r)$. Also $\lvert \mathbf{x}' \rvert^2 = r'^2 + r^2\theta'^2$, so $E = \frac12 m r'^2 + M^2/(2mr^2) + U(r)$.
+:::
+
+::: lean prop:nwtn-effective-potential
 :::
 
 So @sec:nwtn-one-degree applies to $r$. If $U_{\mathrm{eff}} = E$ at $r_{\min} < r_{\max}$, $U_{\mathrm{eff}} < E$ between them, and $U_{\mathrm{eff}}'(r_{\min}) < 0 < U_{\mathrm{eff}}'(r_{\max})$, then by @prop:nwtn-period $r$ swings between the turning points $r_{\min}$ and $r_{\max}$.

@@ -1,7 +1,7 @@
 ---
 title: Kiểm định tỉ số hợp lý
 source: content/P2-statistics/06-hypothesis-tests/06-hyt-likelihood-ratio.md
-source_hash: "dc99e438"
+source_hash: "c8fe691a"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,13 +37,16 @@ $$ \Lambda_n^{-2/n} = 1 + \frac{n (\bar x - \mu_0)^2}{(n - 1) s^2} = 1 + \frac{T
 Vì $\Lambda_n$ giảm theo $|T|$, bác bỏ khi $\Lambda_n$ nhỏ là bác bỏ khi $|T|$ lớn.
 :::
 
+::: lean prop:hyt-t-test-lrt
+:::
+
 Vậy kiểm định t, mà Student tìm ra từ phân phối của thống kê của ông, cũng suy ra từ một quy tắc tổng quát. Kiểm định t hai mẫu và kiểm định F của @sec:hyt-t-tests cũng là các kiểm định tỉ số hợp lý theo cùng cách (@exr:hyt-t-lrt).
 
 ## Định lý Wilks
 
 Trong kiểm định t, phân phối của $\Lambda_n$ là chính xác. Trong hầu hết các mô hình thì không, nhưng với $n$ lớn, phân phối của $-2 \ln \Lambda_n$ dưới $H_0$ không phụ thuộc vào mô hình.
 
-::: theorem thm:hyt-wilks (Wilks) {lean="none: rests on thm:mle-asymptotic-normal"}
+::: theorem thm:hyt-wilks (Wilks) {lean="none: dựa trên thm:mle-asymptotic-normal"}
 1. Cho $\Theta \subseteq \mathbb R$ là một khoảng mở, cho mô hình thỏa mãn các điều kiện của @thm:mle-asymptotic-normal, và cho $H_0 : \theta = \theta_0$. Dưới $\theta_0$, $-2 \ln \Lambda_n$ hội tụ theo phân phối tới $\chi^2(1)$.
 2. Cho $\Theta \subseteq \mathbb R^k$ mở, và cho $\Theta_0$ là tập mà tại đó $r$ hàm trơn của $\theta$ triệt tiêu, với các gradient độc lập. Dưới các điều kiện chính quy và với $\theta_0 \in \Theta_0$, $-2 \ln \Lambda_n$ hội tụ theo phân phối tới $\chi^2(r)$ dưới $\theta_0$.
 :::

@@ -8,6 +8,9 @@ Often not all individuals are alike. A child is not an adult, and a person in a 
 A **multitype branching process** with the types $1, \ldots, d$ has for each type $i$ a law of a random vector $\xi^{(i)} = (\xi^{(i)}_1, \ldots, \xi^{(i)}_d)$ of nonnegative integers. An individual of type $i$ has $\xi^{(i)}_j$ children of type $j$, independently of all other individuals. The row vector $Z_n \in \{0, 1, \ldots\}^d$ counts the members of each type in generation $n$. The mean matrix $M$ has the entries $M_{ij} = \mathbb{E}[\xi^{(i)}_j]$, which we assume to be finite.
 :::
 
+::: lean def:brp-multitype
+:::
+
 Given $Z_n = z$, the mean of $Z_{n+1}$ is $zM$, so $\mathbb{E}[Z_n] = Z_0 M^n$ for a fixed start. Let $q_i$ be the extinction probability from one individual of type $i$, and
 $$ f_i(s) = \mathbb{E}\Big[ \prod_{j=1}^d s_j^{\xi^{(i)}_j} \Big] , \qquad s \in [0, 1]^d . $$
 The first generation gives $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$, where $s_j = \mathbb{P}(Z_n = 0 \mid Z_0 = e_j)$ and $e_i$ is one individual of type $i$. So with $f = (f_1, \ldots, f_d)$ the iterates $f_n(0)$ increase to $q = (q_1, \ldots, q_d)$, as for one type.

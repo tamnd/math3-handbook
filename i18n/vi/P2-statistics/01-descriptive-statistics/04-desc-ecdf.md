@@ -1,7 +1,7 @@
 ---
 title: Hàm phân phối thực nghiệm
 source: content/P2-statistics/01-descriptive-statistics/04-desc-ecdf.md
-source_hash: "c6d184f0"
+source_hash: "cb639586"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,6 +54,9 @@ $$ \mathbb{E}[F_n(x)] = F(x), \qquad \operatorname{Var}(F_n(x)) = \frac{F(x) \bi
 
 ::: proof
 Các biến chỉ thị $\mathbf{1}\{X_i \le x\}$ độc lập, vì chúng là hàm của các biến độc lập, và mỗi biến bằng 1 với xác suất $F(x)$. Tổng của chúng có phân phối nhị thức với các tham số $n$ và $F(x)$, với kỳ vọng $nF(x)$ và phương sai $nF(x)(1 - F(x))$. Chia kỳ vọng cho $n$ và phương sai cho $n^2$. Cận trên đúng vì $t(1 - t) \le \frac14$ với mọi $t$.
+:::
+
+::: lean prop:desc-ecdf-moments
 :::
 
 Vậy trung bình $F_n(x)$ đúng, và độ lệch chuẩn của nó không quá $\frac{1}{2\sqrt n}$. Với 100 giá trị, $F_n(x)$ thường cách $F(x)$ không quá 0.05, và với 10000 giá trị thì không quá 0.005. Sai số lớn nhất ở chỗ $F(x)$ gần $\frac12$ và nhỏ nhất ở các đuôi, nơi cả $F$ lẫn $1 - F$ đều nhỏ.

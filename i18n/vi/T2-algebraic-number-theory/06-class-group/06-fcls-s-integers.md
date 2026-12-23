@@ -1,7 +1,7 @@
 ---
 title: "Làm cho các iđêan trở thành iđêan chính"
 source: content/T2-algebraic-number-theory/06-class-group/06-fcls-s-integers.md
-source_hash: "73845d10"
+source_hash: "1c10b444"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Nhóm lớp là hữu hạn, nên chỉ hữu hạn iđêan chịu trách nhiệ
 
 ::: definition def:fcls-s-integers (Các số S-nguyên)
 Cho $S$ là một tập hữu hạn các iđêan nguyên tố khác không của $K$. Một phần tử $\alpha \in K$ là một **số S-nguyên** nếu $\alpha = 0$ hoặc $v_{\mathfrak{p}}(\alpha) \geq 0$ với mọi iđêan nguyên tố khác không $\mathfrak{p} \notin S$. Tập mọi số S-nguyên của $K$ được viết là $\mathcal{O}_{K,S}$.
+:::
+
+::: lean def:fcls-s-integers
 :::
 
 Tập $\mathcal{O}_{K,S}$ là một vành, vì $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ và $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$. Nó chứa $\mathcal{O}_K$. Tập $S$ có thể rỗng, và khi đó $\mathcal{O}_{K,S} = \mathcal{O}_K$ (@prop:idfn-divides). Với $K = \mathbb{Q}$ và $S = \{(2), (5)\}$, các số S-nguyên là các phân số $a/10^m$, tức là các số thập phân hữu hạn. Mệnh đề tiếp theo nói rằng ví dụ này là điển hình.

@@ -8,6 +8,9 @@ A conic gives a map from points to lines. With it, the tangent lines of a conic 
 The **polar** of the point $P = [p]$ with respect to $C_S$ is the line with coordinates $[Sp]$. It is the set of points $[x]$ with $p^{\mathsf T} S x = 0$.
 :::
 
+::: lean def:pmap-polar
+:::
+
 Since $S$ is invertible, every line is the polar of exactly one point: the line $[l]$ is the polar of $[S^{-1} l]$.
 
 ::: proposition prop:pmap-polar-symmetry (Polars and tangent lines) {lean="none: this library has not stated it yet"}

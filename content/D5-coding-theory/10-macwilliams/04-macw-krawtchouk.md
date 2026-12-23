@@ -25,6 +25,9 @@ $$ A'_k = \frac{1}{|C|} \sum_{i=0}^{n} A_i K_k(i) \qquad (0 \le k \le n) . $$ {#
 Put $x = 1$ and $y = z$ in @eq:macw-identity. The right side is $|C|^{-1} \sum_i A_i (1 + (q - 1)z)^{n-i} (1 - z)^i$. Compare the coefficients of $z^k$ and use @eq:macw-generating.
 :::
 
+::: lean thm:macw-krawtchouk
+:::
+
 The same comparison in @eq:macw-word-transform, for one word $u$ of weight $i$, gives
 $$ \sum_{\operatorname{wt}(v) = k} \chi(u \cdot v) = K_k(i) $$ {#eq:macw-sphere-sum}
 for each nontrivial additive character $\chi$ of $\mathbb{F}_q$. So $K_k(i)$ is a sum of roots of unity over all words of weight $k$ (@fig:macw-krawtchouk).

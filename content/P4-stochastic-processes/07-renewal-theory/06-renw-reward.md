@@ -38,6 +38,9 @@ $$ \big( X_n, \ (Q_{S_{n-1} + s})_{0 \le s < X_n} \big) , \quad n \ge 1 , $$
 are i.i.d. The times $S_n$ are its *regeneration times*.
 :::
 
+::: lean def:renw-regenerative
+:::
+
 The age $A_t$ and the residual life $R_t$ are regenerative. So is a positive recurrent chain from $x$, drawn as a step function of the time: the cycles are its excursions (@prop:cmc-excursions-iid).
 
 ::: proposition prop:renw-regenerative (Long-run fractions of time) {lean="none: the proof rests on the renewal reward theorem, which is not in Lean yet"}

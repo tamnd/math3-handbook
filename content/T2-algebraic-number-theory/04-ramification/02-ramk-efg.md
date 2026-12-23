@@ -14,6 +14,9 @@ $$ e(\mathfrak{P}/\mathfrak{p}) = v_{\mathfrak{P}}(\mathfrak{p}\mathcal{O}_L) \g
 The **residue degree** of $\mathfrak{P}$ over $\mathfrak{p}$ is the degree $f(\mathfrak{P}/\mathfrak{p}) = [\mathcal{O}_L/\mathfrak{P} : \mathcal{O}_K/\mathfrak{p}]$.
 :::
 
+::: lean def:ramk-ef
+:::
+
 So $\operatorname{N}\mathfrak{P} = (\operatorname{N}\mathfrak{p})^{f(\mathfrak{P}/\mathfrak{p})}$. For $K = \mathbb{Q}$ and $\mathfrak{p} = p\mathbb{Z}$ we say that $\mathfrak{P}$ lies over $p$, and $f$ is the exponent in $\operatorname{N}\mathfrak{P} = p^f$. We write $e$ and $f$ when the primes are clear. The residue degree $f$ has nothing to do with a polynomial $f(x)$, which always shows its variable.
 
 In a tower $F \subseteq K \subseteq L$ with primes $\mathfrak{P}$ over $\mathfrak{p}$ over $\mathfrak{q}$ of $F$, both numbers multiply:
@@ -25,6 +28,9 @@ For $f$ this is the tower law for degrees of fields. For $e$, factor $\mathfrak{
 ::: theorem thm:ramk-fundamental (Degrees over a prime add up)
 Let $K \subseteq L$ be number fields and $\mathfrak{p}$ a prime of $K$. Let $\mathfrak{P}_1, \dots, \mathfrak{P}_g$ be the primes of $L$ over $\mathfrak{p}$, with $e_i = e(\mathfrak{P}_i/\mathfrak{p})$ and $f_i = f(\mathfrak{P}_i/\mathfrak{p})$. Then
 $$ \sum_{i=1}^{g} e_if_i = [L : K] . $$ {#eq:ramk-fundamental}
+:::
+
+::: lean thm:ramk-fundamental
 :::
 
 For $K = \mathbb{Q}$ the norm gives a proof in one line: $p^n = \operatorname{N}(p\mathcal{O}_L) = \prod \operatorname{N}\mathfrak{P}_i^{e_i} = p^{\sum e_if_i}$. In general we want the same count for the ring $\mathcal{O}_L/\mathfrak{p}\mathcal{O}_L$ as a vector space over $k = \mathcal{O}_K/\mathfrak{p}$. The difficulty is that $\mathcal{O}_L$ need not have a basis over $\mathcal{O}_K$ (compare A7, @thm:dede-steinitz). After localization at $\mathfrak{p}$ it has one.
@@ -52,6 +58,9 @@ Let $\mathfrak{a}$ be a nonzero ideal of $\mathcal{O}_K$. Then $\operatorname{N}
 Both sides are multiplicative in $\mathfrak{a}$ (@thm:idfn-norm-multiplicative), so let $\mathfrak{a} = \mathfrak{p}$ be a prime. Then the left side is $\prod \operatorname{N}\mathfrak{P}_i^{e_i} = \prod (\operatorname{N}\mathfrak{p})^{e_if_i}$. Use @eq:ramk-fundamental.
 :::
 
+::: lean cor:ramk-norm-extension
+:::
+
 ## The names of the shapes
 
 ::: definition def:ramk-splitting (Split, inert, ramified)
@@ -61,6 +70,9 @@ Let $\mathfrak{p}$ be a prime of $K$, and let $e_i$, $f_i$ and $g$ be as in @thm
 2. $\mathfrak{p}$ is an **inert prime** in $L$ if $\mathfrak{p}\mathcal{O}_L$ is a prime of $L$. Then $g = 1$, $e_1 = 1$ and $f_1 = [L : K]$.
 3. $\mathfrak{p}$ is a **ramified prime** in $L$ if some $e_i$ is greater than $1$, and it is *unramified* in $L$ if all $e_i$ are $1$.
 4. $\mathfrak{p}$ is *totally ramified* in $L$ if $g = 1$ and $e_1 = [L : K]$. Then $f_1 = 1$.
+:::
+
+::: lean def:ramk-splitting
 :::
 
 In a quadratic field these cases cover every $p$. The sum of the $e_if_i$ is $2$, so $p$ splits completely, is inert, or is totally ramified. The rule for $\mathbb{Z}[\sqrt{-5}]$ in A7, @prop:dede-quadratic-primes, now reads: $2$ and $5$ ramify, $3$ and $7$ split completely, and $11$ is inert (@fig:ramk-spec).

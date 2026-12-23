@@ -1,7 +1,7 @@
 ---
 title: Tính hệ số Chebyshev bằng FFT
 source: content/C1-numerical-analysis/05-trigonometric-fft/06-tgi-chebyshev.md
-source_hash: "a8669dc5"
+source_hash: "eb459137"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Cho $g_j = f(\cos(j\pi/n))$ với $j = 0, \dots, n$, mở rộng bởi $g_{2n - 
 
 ::: proof
 Ở đây $\omega_{2n}^{-jk} = e^{-ijk\pi/n}$. Trong tổng $G_k = \sum_{j = 0}^{2n - 1} g_j e^{-ijk\pi/n}$, ghép số hạng $j$ với số hạng $2n - j$ khi $1 \le j \le n - 1$. Vì $g_{2n - j} = g_j$ và $e^{-i(2n - j)k\pi/n} = e^{ijk\pi/n}$, mỗi cặp bằng $2 g_j \cos(jk\pi/n)$. Các số hạng không được ghép là $j = 0$, cho $g_0$, và $j = n$, cho $g_n \cos k\pi$. Vậy $G_k = 2 \sum''_{j} g_j \cos(jk\pi/n) = 2 Y_k$. So sánh với @eq:bap-coeff-sum, tức là $c_k = \frac{2}{n} Y_k$ với $c_0$ và $c_n$ bị chia đôi, ta được khẳng định.
+:::
+
+::: lean prop:tgi-chebyshev-dct
 :::
 
 Hàm Go dựng dãy chẵn, gọi FFT rồi đọc ra các phần thực:

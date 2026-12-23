@@ -1,7 +1,7 @@
 ---
 title: Quá trình chính tắc
 source: content/P4-stochastic-processes/01-kolmogorov-extension/05-kext-canonical.md
-source_hash: "be9fbf44"
+source_hash: "d77dba09"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:kext-canonical-process (Quá trình chính tắc)
 Cho $S$ là một không gian Ba Lan, $T$ là một tập khác rỗng, $(\mu_J)$ là một họ xạ ảnh các phân phối trên các không gian $S^J$, và $\mu$ là xác suất của @thm:kext-extension. Trên không gian xác suất $(S^T, \mathcal{B}(S)^{\otimes T}, \mu)$, đặt $X_t(\omega) = \omega(t)$. Quá trình $(X_t)_{t \in T}$ là **quá trình chính tắc** của họ đó.
+:::
+
+::: lean def:kext-canonical-process
 :::
 
 Vậy điểm mẫu $\omega$ chính là quỹ đạo, và tọa độ $X_t = \pi_t$ đọc ra giá trị của nó tại thời điểm $t$. @fig:kext-canonical vẽ các ánh xạ tọa độ.
@@ -30,6 +33,9 @@ Cho $S$ là một không gian Ba Lan, $T$ là một tập khác rỗng và $(\mu
 Với quá trình chính tắc, $(X_t)_{t \in J} = \pi_J$, nên phân phối của nó là $\mu \circ \pi_J^{-1} = \mu_J$ theo @eq:kext-extension. Ba trường hợp là các họ của @ex:kext-products, @prop:kext-gaussian-consistent và @ex:kext-markov-family.
 :::
 
+::: lean cor:kext-existence
+:::
+
 Phần 1 đúng với mọi tập chỉ số, chẳng hạn với một đồng xu tại mỗi điểm của $[0, 1]$ (@exr:kext-uncountable-coins). Phần 2 với $m = 0$ và $K(s, t) = \min(s, t)$ trên $[0, \infty)$ cho một quá trình có các phân phối hữu hạn chiều của chuyển động Brown (@def:brown-brownian). @sec:kext-countable cho thấy nó không nói gì về tính liên tục của các quỹ đạo. Phần 3 cho một dãy có đúng các phân phối cần có, và @sec:kext-ionescu chứng tỏ rằng đó là một xích Markov với hạch $P$.
 
 ## Một mô hình cho mỗi phân phối
@@ -43,6 +49,9 @@ Cho $Y$ là một quá trình trên $(\Omega, \mathcal{F}, \mathbb{P})$ với kh
 
 ::: proof
 Các quá trình $Y$ và $X$ có cùng các phân phối hữu hạn chiều, nên $\mu_Y = \mu_X = \mu$ theo @prop:kext-fdd-determine. Phần 2 là công thức đổi biến @thm:pexp-change-variables cho phần tử ngẫu nhiên $Y$ của $S^T$.
+:::
+
+::: lean prop:kext-unique
 :::
 
 Tính duy nhất trong @thm:kext-extension đúng với mọi không gian đo được $E$ thay cho $S$, với cùng chứng minh. Mathlib có dạng này dưới tên `MeasureTheory.IsProjectiveLimit.unique`, cho các độ đo hữu hạn trên một tích các không gian đo được. @exr:kext-lean-unique dùng nó.

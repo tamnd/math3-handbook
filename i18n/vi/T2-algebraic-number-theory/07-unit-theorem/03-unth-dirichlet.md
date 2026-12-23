@@ -1,7 +1,7 @@
 ---
 title: "Định lý Dirichlet"
 source: content/T2-algebraic-number-theory/07-unit-theorem/03-unth-dirichlet.md
-source_hash: "2bdc2987"
+source_hash: "16ea00e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ $$ \lvert\sigma_i(\beta)\rvert < \lvert\sigma_i(\alpha)\rvert \ \text{ với m�
 Bắt đầu với $\alpha_1 = 1$ và lặp lại bước này. Ta được một dãy $\alpha_1, \alpha_2, \dots$ các phần tử khác không của $\mathcal{O}_K$. Các giá trị tuyệt đối của chúng tại mỗi $\sigma_i$ với $i \neq k$ giảm dần, và chuẩn của $\alpha_2, \alpha_3, \dots$ có giá trị tuyệt đối nhiều nhất là $C$. Iđêan $(\alpha_j)$ có chuẩn $\lvert\operatorname{N}(\alpha_j)\rvert$ (@prop:idfn-norm-principal), và chỉ có hữu hạn iđêan có chuẩn nhiều nhất là $C$ (@prop:idfn-finite). Vậy $(\alpha_j) = (\alpha_l)$ với một cặp $j < l$ nào đó. Khi đó $\varepsilon = \alpha_l/\alpha_j$ là một phần tử khả nghịch, và $\lvert\sigma_i(\varepsilon)\rvert < 1$ với mọi $i \neq k$. Tích $\prod_i\lvert\sigma_i(\varepsilon)\rvert^{e_i} = \lvert\operatorname{N}(\varepsilon)\rvert$ là $1$. Vì $r \geq 1$ nên có ít nhất một chỉ số $i \neq k$, do đó $\lvert\sigma_k(\varepsilon)\rvert > 1$.
 :::
 
+::: lean lem:unth-one-large
+:::
+
 ## Hạng
 
 Bổ đề cho $r + 1$ phần tử khả nghịch, mỗi $k$ ứng với một phần tử. Trong ma trận các lôgarit của chúng, đường chéo dương và mọi phần tử khác âm. Mẫu dấu này là đủ.
@@ -43,6 +46,9 @@ $$ 0 = \sum_j a_{ij}x_j \geq \sum_j a_{ij} > 0 , $$
 một mâu thuẫn.
 :::
 
+::: lean lem:unth-dominant
+:::
+
 ::: theorem thm:unth-dirichlet (Định lý Dirichlet về các phần tử khả nghịch)
 Cho $K$ là một trường số có ký số $(r_1, r_2)$ và $r = r_1 + r_2 - 1$. Khi đó $\Lambda_K = \operatorname{Log}_K(\mathcal{O}_K^{\times})$ được sinh bởi một cơ sở của không gian vectơ thực $H$. Vậy nó tự do có hạng $r$, và
 $$ \mathcal{O}_K^{\times} \cong \mu_K \times \mathbb{Z}^r . $$
@@ -52,6 +58,9 @@ $$ \mathcal{O}_K^{\times} \cong \mu_K \times \mathbb{Z}^r . $$
 Theo @prop:unth-discrete, $\Lambda_K = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_s$ với các $v_i \in H$ độc lập tuyến tính và $s \leq r$. Nếu $r = 0$ thì $s = 0$ và không còn gì phải chứng minh. Cho $r \geq 1$. Với $k = 1, \dots, r$, cho $\varepsilon_k$ là một phần tử khả nghịch như trong @lem:unth-one-large, và cho $A$ là ma trận $r \times r$ có hàng $k$ gồm $r$ tọa độ đầu của $\operatorname{Log}_K(\varepsilon_k)$. Các phần tử của nó ngoài đường chéo là âm. Tổng của cả $r + 1$ tọa độ là $0$, nên tổng của $r$ tọa độ đầu là số đối của tọa độ cuối. Tọa độ cuối âm, vì $k \neq r + 1$. Vậy mỗi hàng của $A$ có tổng dương, và $\det A \neq 0$ theo @lem:unth-dominant. Do đó các vectơ $\operatorname{Log}_K(\varepsilon_1), \dots, \operatorname{Log}_K(\varepsilon_r)$ của $\Lambda_K$ độc lập tuyến tính. Điều này chứng tỏ $s \geq r$. Vậy $s = r$, và $v_1, \dots, v_r$ là một cơ sở của $H$.
 
 Đẳng cấu là @eq:unth-form: phần tử khả nghịch $\zeta\varepsilon_1^{k_1}\cdots\varepsilon_r^{k_r}$ đi tới $(\zeta, k_1, \dots, k_r)$, trong đó bây giờ $\operatorname{Log}_K(\varepsilon_i) = v_i$.
+:::
+
+::: lean thm:unth-dirichlet
 :::
 
 Đây là **định lý Dirichlet về các phần tử khả nghịch**. Số $r$ là *hạng của nhóm các phần tử khả nghịch* của $K$. Nó phụ thuộc vào ký số và không phụ thuộc vào điều gì khác của trường. @fig:unth-table liệt kê các trường hợp có bậc nhiều nhất là $4$.

@@ -56,6 +56,9 @@ The map that sends a function of $\mathcal{T}_N$ to its $N$ values at the points
 For real $f_j$, $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$. So the terms for $k$ and $-k$ are conjugate and their sum is real, the term $k = 0$ is real, and for even $N$ the coefficient $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ is real.
 :::
 
+::: lean thm:tgi-interpolant
+:::
+
 For real data the pair of terms $k$ and $-k$ is $2 \operatorname{Re}(\tilde{c}_k e^{ikx}) = a_k \cos kx + b_k \sin kx$ with $a_k = 2 \operatorname{Re} \tilde{c}_k$ and $b_k = -2 \operatorname{Im} \tilde{c}_k$. So $p$ is a sum of cosines and sines, with the top cosine halved in the sense that its coefficient is $\tilde{c}_n$ and not $2\tilde{c}_n$.
 
 ::: example ex:tgi-four (Four samples)

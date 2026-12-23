@@ -20,6 +20,9 @@ With $V = U/m$ and $e = E/m$ the hypotheses of @prop:phpl-period hold. So the mo
 $$ T = 2 \int_a^b \frac{dx}{\sqrt{2(e - V(x))}} = 2 \int_a^b \frac{\sqrt{m} \, dx}{\sqrt{2(E - U(x))}} = \sqrt{2m} \int_a^b \frac{dx}{\sqrt{E - U(x)}} . $$
 :::
 
+::: lean prop:nwtn-period
+:::
+
 ## The pendulum
 
 A pendulum of length $\ell$ in the gravity $g$ has the angle $q$ from the lowest position and $q'' = -(g/\ell) \sin q$. A change of the unit of time makes $g/\ell = 1$:
@@ -42,6 +45,9 @@ The swing of @eq:nwtn-pendulum with the amplitude $0 < A < \pi$ has the period $
 The swing has $E = -\cos A$, turns at $\pm A$, and $U'(\pm A) = \pm\sin A \ne 0$. By @prop:nwtn-period with $m = 1$ and the symmetry of $U$,
 $$ T(A) = 2\sqrt{2} \int_0^A \frac{dq}{\sqrt{\cos q - \cos A}} . $$
 Let $k = \sin(A/2)$. Then $\cos q - \cos A = 2(k^2 - \sin^2(q/2))$. Substitute $\sin(q/2) = k \sin\varphi$ with $0 \le \varphi \le \pi/2$. Then $\cos q - \cos A = 2k^2 \cos^2\varphi$ and $\frac12 \cos(q/2) \, dq = k \cos\varphi \, d\varphi$, with $\cos(q/2) = \sqrt{1 - k^2 \sin^2 \varphi}$. So the integrand becomes $\sqrt2 \, d\varphi / \sqrt{1 - k^2\sin^2\varphi}$, and $T(A) = 4K(k)$. The numbers come from the next paragraph.
+:::
+
+::: lean prop:nwtn-pendulum-period
 :::
 
 This is @eq:phpl-pendulum-period of N4. The numbers come from the trapezoid rule for @eq:nwtn-k with $400$ equal steps, and $200$ steps give the same printed digits. A faster method uses the arithmetic-geometric mean $M$: $K(\sin(A/2)) = \pi / (2 M(1, \cos(A/2)))$. This is a theorem of Gauss, and a test of the Go package compares both methods. For each amplitude up to $3$, five steps of the means give full double precision. The Go function `PendulumPeriod` computes $T$ in this way.

@@ -1,7 +1,7 @@
 ---
 title: Bộ cân bằng và bộ đối cân bằng
 source: content/F6-category-theory/05-limits/02-lim-equalizers.md
-source_hash: "0bab7023"
+source_hash: "7d14f16f"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Với các tập hữu hạn, quan hệ tương đương sinh bởi các cặp $
 2. với mỗi $x$ trong tập nguồn
 3. | hợp nhất các lớp của $f(x)$ và $g(x)$
 4. đánh số các lớp theo thứ tự các phần tử nhỏ nhất của chúng, và trả về lớp của mỗi phần tử
+:::
+
+::: lean alg:lim-coeq
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=coequalizer

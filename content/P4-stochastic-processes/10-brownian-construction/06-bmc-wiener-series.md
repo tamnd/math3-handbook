@@ -31,6 +31,9 @@ $$ \int_0^1 g(t) \sin(k \pi t) \, dt = \frac{1}{k \pi} \int_0^1 g'(t) \cos(k \pi
 The series $h(t) = 2 \sum_k \sin(k \pi s) \sin(k \pi t) / (k \pi)^2$ converges uniformly by the M-test, so $h$ is continuous, with $h(0) = h(1) = 0$. We may integrate it term by term. Since $\int_0^1 \sin(j \pi t) \sin(k \pi t) \, dt$ is $\frac12$ for $j = k$ and $0$ otherwise, $h$ has the same integrals against the sines as $g$. By @lem:bmc-sine-complete $g = h$.
 :::
 
+::: lean lem:bmc-sine-covariance
+:::
+
 ::: proof (Proof of @thm:bmc-wiener-series)
 *Step 1: blocks.* For $m$ with $2^n \le m < 2^{n+1}$ let
 $$ P_{n,m}(t) = \sqrt2 \sum_{k = 2^n}^{m} \xi_k \, \frac{\sin(k \pi t)}{k \pi} , \qquad \lVert P_{n,m} \rVert = \sup_{0 \le t \le 1} \lvert P_{n,m}(t) \rvert . $$
@@ -80,6 +83,9 @@ func WienerPath(xi []float64, m int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-wiener
 :::
 
 ::: example ex:bmc-half-variance (The variance that is still missing)

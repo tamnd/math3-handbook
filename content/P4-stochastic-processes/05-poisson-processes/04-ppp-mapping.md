@@ -15,6 +15,9 @@ P3 merged two Poisson processes on the line and split one by coins of a fixed bi
 2. Let $N = \sum_j N_j$. By @lem:ppp-poisson-sum, $N(A) \sim \operatorname{Poisson}(\Lambda(A))$. For disjoint $A_1, \ldots, A_k$ all the variables $N_j(A_i)$ are independent, so the sums over $j$ are independent. If $S_n$ increases to $S$ with $\Lambda(S_n) < \infty$, then $N(S_n) < \infty$ almost surely, and as in Step 2 of @thm:ppp-existence the points of all $N_j$ form one list. So $N$ is a point process.
 :::
 
+::: lean prop:ppp-restriction
+:::
+
 Part 2 extends @prop:mkv-superposition to countably many processes on any Polish space.
 
 ## Mapping
@@ -27,6 +30,9 @@ Let $N$ be a Poisson point process on $S$ with the points $X_i$ and the intensit
 
 ::: proof
 The count is $N'(A) = \sum_{i \le \kappa} \mathbf{1}_A(f(X_i)) = N(f^{-1}(A))$, with the law $\operatorname{Poisson}(\Lambda(f^{-1}(A))) = \operatorname{Poisson}(\Lambda'(A))$. If $A_1, \ldots, A_k$ are disjoint, so are $f^{-1}(A_1), \ldots, f^{-1}(A_k)$, and the counts are independent. Since $\Lambda'$ is σ-finite, there are $S_n' \uparrow S'$ with $\Lambda'(S_n') < \infty$, so $N'(S_n') < \infty$ almost surely. This proves the first claim, and the second is part 3 of @thm:ppp-existence.
+:::
+
+::: lean thm:ppp-mapping
 :::
 
 This is the **mapping theorem for Poisson processes**. Both conditions matter. The projection $(x, y) \mapsto x$ sends the homogeneous process on the plane to a set with infinitely many points in each interval, and $\Lambda'$ is infinite on each interval. If $f$ is constant on a set of positive mass, $\Lambda'$ has an atom, and several points can land at one place. The counts with multiplicity are still Poisson.
@@ -70,6 +76,9 @@ func Thin[P any](rng *rand.Rand, pts []P, p func(P) float64) (kept, rest []P) {
     return kept, rest
 }
 ```
+:::
+
+::: lean alg:ppp-thin
 :::
 
 The Go test thins the process of rate $50$ on the unit square with $p(x, y) = x$, in $10^5$ runs with seed $2$. Both intensities have the total mass $50 \int_0^1 x \, dx = 25$. The kept points have the mean count $25.004$ and the variance $24.93$, the others $25.011$ and $24.85$. The covariance of the two counts is $-0.110$, with a standard error of about $25 / \sqrt{10^5} \approx 0.08$. @fig:ppp-thinning shows one run.

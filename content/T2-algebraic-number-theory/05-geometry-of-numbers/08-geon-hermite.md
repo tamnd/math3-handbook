@@ -10,6 +10,9 @@ How many number fields have a given discriminant? By @eq:nrmd-quadratic at most 
 Let $X > 0$. There are only finitely many number fields $K \subset \mathbb{C}$ with $\lvert d_K \rvert \leq X$.
 :::
 
+::: lean thm:geon-hermite
+:::
+
 The idea is to find an integer $\alpha$ that generates $K$ and has bounded conjugates. There are only finitely many such integers. A generator must be different from its conjugates, and we force this with a body that is long in one direction and thin in all others.
 
 ::: proof

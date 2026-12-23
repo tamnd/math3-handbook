@@ -25,6 +25,9 @@ and $\hat\psi \pm t_{N-k,\alpha/2}\, s\sqrt{\sum_i c_i^2/n_i}$ is a confidence i
 $\hat\psi$ is a linear function of the normal group means, so $U = \frac{\hat\psi - \psi}{\sigma\sqrt{\sum_i c_i^2/n_i}} \sim \mathcal{N}(0, 1)$. By @thm:anova-f-null, $V = \frac{(N - k)s^2}{\sigma^2} \sim \chi^2(N - k)$ and $V$ is independent of the group means, so of $U$. Then $T = \frac{U}{\sqrt{V/(N - k)}}$ has the law $t(N - k)$ of @def:sdist-t.
 :::
 
+::: lean prop:anova-contrast-interval
+:::
+
 ## Orthogonal contrasts
 
 Two contrasts $c$ and $d$ are orthogonal when $\sum_i \frac{c_id_i}{n_i} = 0$. For equal group sizes this is the usual orthogonality of $c$ and $d$.
@@ -41,6 +44,9 @@ For a contrast $c$, let $\mathbf{v}_c$ be the vector of $\mathbb{R}^N$ with the 
 
 1. $\operatorname{Cov}(\hat\psi_c, \hat\psi_d) = \sigma^2\mathbf{v}_c^{\mathsf T}\mathbf{v}_d = 0$. The pair is normal, so the estimates are independent (@thm:sdist-mvn-independence).
 2. $\operatorname{SS}_l = \frac{(\mathbf{v}_l^{\mathsf T}\mathbf{Y})^2}{\lVert\mathbf{v}_l\rVert^2}$ is the squared length of the projection of $\mathbf{Y}$ onto the line of $\mathbf{v}_l$. The $k - 1$ orthogonal vectors $\mathbf{v}_l$ span $L$, of dimension $k - 1$. So the sum of the $\operatorname{SS}_l$ is the squared length of the projection onto $L$, which is $\operatorname{SSB}$.
+:::
+
+::: lean prop:anova-orthogonal-contrasts
 :::
 
 ::: example ex:anova-factorial-contrasts (Nitrogen and potash)
@@ -81,6 +87,9 @@ $$ (\hat\psi_c - \psi_c)^2 \le \Big(\sum_i \frac{c_i^2}{n_i}\Big) \sum_i n_i(D_i
 with equality for $c_i = n_i(D_i - \overline{D})$, which is a contrast. So
 $$ \max_c \frac{(\hat\psi_c - \psi_c)^2}{s^2\sum_i c_i^2/n_i} = \frac{\sum_i n_i(D_i - \overline{D})^2}{s^2} = (k - 1)F^* , $$
 where $F^*$ is the $F$ statistic of the data $Y_{ij} - \mu_i$. These data follow the model with all effects 0 and have the same $\operatorname{SSW}$. By @thm:anova-f-null, $F^* \sim F(k - 1, N - k)$. Every interval holds exactly when $F^* \le F_{k-1,N-k,\alpha}$.
+:::
+
+::: lean thm:anova-scheffe
 :::
 
 @fig:anova-scheffe draws the proof for three groups. The proof also shows that the $F$ test rejects $H_0$ exactly when some contrast has a Scheffé interval without 0.

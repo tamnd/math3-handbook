@@ -1,7 +1,7 @@
 ---
 title: Quá trình Ornstein-Uhlenbeck
 source: content/P4-stochastic-processes/09-gaussian-processes/04-gpr-ou.md
-source_hash: "bf89111d"
+source_hash: "1bd3a677"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một hạt nhỏ trong chất lưu bị các phân tử va chạm từ mọi ph
 ::: definition def:gpr-ou (Quá trình Ornstein-Uhlenbeck)
 Cho $\sigma > 0$ và $\lambda > 0$, và cho $T$ là $[0, \infty)$ hoặc $\mathbb{R}$. Một **quá trình Ornstein-Uhlenbeck** với phương sai $\sigma^2$ và tốc độ $\lambda$ là một quá trình Gauss quy tâm $(X_t)_{t \in T}$ với
 $$ \operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|} . $$ {#eq:gpr-ou}
+:::
+
+::: lean def:gpr-ou
 :::
 
 Quá trình này là quá trình dừng theo @prop:gpr-stationary. Nhiều sách cũng cho quá trình xuất phát tại một điểm cố định $x_0$, và khi đó nó không dừng. Trong mục này, $\mathcal{F}_s = \sigma(X_u : u \in T, u \le s)$ là quá khứ của $X$ tại thời điểm $s$. Quá trình có tính chất Markov khi với mọi $s < t$ trong $T$, phân phối có điều kiện của $X_t$ khi biết $\mathcal{F}_s$ bằng phân phối có điều kiện khi biết $X_s$.
@@ -32,6 +35,9 @@ $$ \operatorname{Cov}(W, X_u) = \sigma^2 \big( e^{-\lambda (s + h - u)} - e^{-\l
 Với $u_1, \ldots, u_n \le s$, vectơ $(W, X_{u_1}, \ldots, X_{u_n})$ là vectơ Gauss, nên $W$ độc lập với $(X_{u_1}, \ldots, X_{u_n})$ (@prop:lind-uncorrelated-independent). Các biến cố được cho bởi hữu hạn biến $X_u$ với $u \le s$ tạo thành một π-hệ sinh ra $\mathcal{F}_s$. Theo @thm:indep-pi-system, $W$ độc lập với $\mathcal{F}_s$. Phương sai của nó là $\sigma^2 (1 - 2 e^{-2 \lambda h} + e^{-2 \lambda h})$.
 
 Vì $X_s$ đo được theo $\mathcal{F}_s$ và $W$ độc lập với $\mathcal{F}_s$, phân phối có điều kiện của $X_{s+h}$ khi biết $\mathcal{F}_s$ là $\mathcal{N}(e^{-\lambda h} X_s, \sigma^2(1 - e^{-2 \lambda h}))$.
+:::
+
+::: lean prop:gpr-ou-time-change
 :::
 
 Chứng minh của phần 2 dùng việc các biến không tương quan thì độc lập. Điều này đúng vì mọi biến đều là tọa độ của cùng một vectơ Gauss. Nó sai với các biến chuẩn không có phân phối Gauss đồng thời.

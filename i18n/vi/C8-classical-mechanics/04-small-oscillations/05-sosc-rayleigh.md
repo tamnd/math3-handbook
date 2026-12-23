@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý Rayleigh"
 source: content/C8-classical-mechanics/04-small-oscillations/05-sosc-rayleigh.md
-source_hash: "e2427cb7"
+source_hash: "41557d65"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Với $x = \sum_i y_is_i$ ta có $R(x) = \sum_i\lambda_iy_i^2 \big/ \sum_iy_i^2$
 Cho $\dim S = k$. Khi đó $\dim S + \dim S_k' = n + 1$, nên $S$ và $S_k'$ có một vectơ chung $x \ne 0$. Với nó $R(x) \ge \lambda_k$. Vậy giá trị lớn nhất của $R$ trên $S$ ít nhất bằng $\lambda_k$, với dấu bằng khi $S = S_k$. Với công thức thứ hai, cho $\dim S = n - k + 1$. Khi đó $S$ và $S_k$ có một vectơ chung $x \ne 0$, và $R(x) \le \lambda_k$. Vậy giá trị nhỏ nhất trên $S$ nhiều nhất bằng $\lambda_k$, với dấu bằng khi $S = S_k'$.
 :::
 
+::: lean prop:sosc-minmax
+:::
+
 Với $T_0 = I$ câu cuối là @thm:rayleigh, và @eq:sosc-minmax là dạng thực của định lý Courant và Fischer (@thm:man-courant-fischer).
 
 Một hình dạng thử $x$ cho một cận: $\lambda_1 \le R(x)$. Cận này tốt ngay cả với một phỏng đoán thô: tại $x = s_1$ gradient bằng $0$, nên một sai số cỡ $\varepsilon$ trong hình dạng chỉ thay đổi $R$ một bội của $\varepsilon^2$.
@@ -45,6 +48,9 @@ Cho $\lambda_k$ là các nghiệm ứng với $(T_0, U_0)$.
 2. Nếu $T_0' - T_0$ và $U_0$ nửa xác định dương, thì các nghiệm $\lambda_k'$ ứng với $(T_0', U_0)$ thỏa mãn $\lambda_k' \le \lambda_k$ với mọi $k$.
 :::
 
+::: lean prop:sosc-stiffer
+:::
+
 Vậy thêm độ cứng không bao giờ hạ một tần số, và thêm khối lượng không bao giờ nâng một tần số. Chứng minh là @exr:sosc-stiffer. Trong phần 2 điều kiện về $U_0$ là cần thiết: nếu $U_0$ xác định âm, thì các $\lambda_k$ âm, và thêm khối lượng có thể đưa chúng lại gần $0$, tức là lên trên.
 
 ## Một ràng buộc
@@ -55,6 +61,9 @@ Bây giờ giữ một điểm của hệ, hoặc nối hai điểm bằng một
 Cho $n \ge 2$, và cho $\lambda_1' \le \dots \le \lambda_{n-1}'$ là các nghiệm ứng với các hạn chế của $T_2$ và $U_2$ lên một siêu phẳng $H$. Khi đó
 $$ \lambda_1 \le \lambda_1' \le \lambda_2 \le \lambda_2' \le \dots \le \lambda_{n-1}' \le \lambda_n . $$ {#eq:sosc-interlace}
 Mỗi hình dạng $s_k$ nằm trong $H$ cũng là hình dạng của một dao động chuẩn của hệ bị ràng buộc, với cùng $\lambda_k$.
+:::
+
+::: lean prop:sosc-interlace
 :::
 
 Bạn chứng minh điều này trong @exr:sosc-interlace bằng @prop:sosc-minmax. Các tần số mới nằm giữa các tần số cũ, nhưng không phải lúc nào cũng ngặt. Nếu $\lambda_k = \lambda_{k+1}$ là một nghiệm bội, thì $\lambda_k' = \lambda_k$ với mọi ràng buộc. Và nếu một dao động chuẩn đã thỏa mãn ràng buộc, thì ràng buộc không làm gì nó.

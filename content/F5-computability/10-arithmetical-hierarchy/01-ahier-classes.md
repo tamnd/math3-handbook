@@ -10,6 +10,9 @@ $$ R(x) \iff \exists y_1 \, \forall y_2 \, \exists y_3 \cdots \mathsf{Q} y_n \; 
 for all $x \in \mathbb{N}^k$. Here the $n$ quantifiers alternate, and $\mathsf{Q}$ is $\exists$ for odd $n$ and $\forall$ for even $n$. A **$\Pi_n$ relation** is one of the same form with the quantifiers starting with $\forall$. A **$\Delta_n$ relation** is one that is both $\Sigma_n$ and $\Pi_n$. A set $A \subseteq \mathbb{N}$ is an **arithmetical set** if it is $\Sigma_n$ for some $n$.
 :::
 
+::: lean def:ahier-sigma-n
+:::
+
 The classes $\Sigma_n$, $\Pi_n$ and $\Delta_n$ form the **arithmetical hierarchy** (@fig:ahier-opening). Pushing $\neg$ through the quantifiers shows that complements of $\Sigma_n$ relations are $\Pi_n$. A quantifier on a new variable, at the end or at the front, shows $\Sigma_n \cup \Pi_n \subseteq \Delta_{n + 1}$.
 
 The $\Sigma_1$ sets are the c.e. sets (@thm:cenum-equivalent-forms), and the $\Delta_1$ sets are the decidable sets (@thm:cenum-complement). The same holds on $\mathbb{N}^k$ via the pairing function (@alg:rgm-pair). A $\Sigma_0$ or $\Pi_0$ relation means a decidable relation.
@@ -27,6 +30,9 @@ Part 1: $(y, z)$ runs through $\mathbb{N}^2$ exactly when $w = \pi(y, z)$ runs t
 Part 2, from right to left: a bounded formula defines a decidable relation (@alg:pa-delta-zero), and part 1 merges each block. From left to right: let $R(x) \iff \exists y_1 \cdots \mathsf{Q} y_n \, D(x, y)$ with $D$ decidable. Then $D$ and $\neg D$ are c.e., so by @thm:ginc-ce-sigma-one there are bounded $\theta$ and $\theta'$ and blocks $u = (u_1, \dots, u_m)$ and $v = (v_1, \dots, v_l)$ with
 $$ D(x, y) \iff \mathfrak{N} \models \exists u_1 \cdots \exists u_m \, \theta(x, y, u) \iff \mathfrak{N} \models \forall v_1 \cdots \forall v_l \, \neg \theta'(x, y, v). $$
 If $\mathsf{Q}$ is $\exists$, put the $\exists u$ block with $\theta$ in place of $D$; if $\mathsf{Q}$ is $\forall$, put the $\forall v$ block with $\neg \theta'$. The new block joins the last block, and the formula has $n$ blocks. For $\Pi_n$ the proof is the same.
+:::
+
+::: lean prop:ahier-contraction
 :::
 
 Inside a formula, the bounded formula $z + z = (x + y) \cdot S(x + y) + (y + y)$ says $z = \pi(x, y)$, and it contracts a block (@fig:ahier-prefixes).
@@ -78,6 +84,9 @@ $$ \forall y < z \, \exists v \, P(x, y, v) \iff \exists s \, \forall y < z \, P
 From left to right, code the witnesses $v_0, \dots, v_{z - 1}$ as one sequence $s$ (@thm:rgm-sequence-coding). The relation $P(x, y, \operatorname{entry}(s, y + 1))$ is $\Pi_{n - 1}$ by part 1 and complements (directly when $n = 1$), and so is its $\forall y < z$ by the induction hypothesis. Also $\exists y < z \, \exists v \, P \iff \exists v \, \exists y < z \, P$, which is $\Sigma_n$ by the induction hypothesis for $\Pi_{n - 1}$. The case of $\Pi_n$ is the dual one, by complements.
 
 Part 3 follows from part 2 by complements.
+:::
+
+::: lean thm:ahier-closure
 :::
 
 ::: check chk:ahier-classes

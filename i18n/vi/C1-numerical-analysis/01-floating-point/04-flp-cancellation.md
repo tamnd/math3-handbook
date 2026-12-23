@@ -1,7 +1,7 @@
 ---
 title: Sự triệt tiêu
 source: content/C1-numerical-analysis/01-floating-point/04-flp-cancellation.md
-source_hash: "d7583692"
+source_hash: "a1616cb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Thừa số $(\lvert x \rvert + \lvert y \rvert)/\lvert x - y \rvert$ lớn khi 
 
 ::: definition def:flp-cancellation (Triệt tiêu nghiêm trọng)
 Phép trừ hai số xấp xỉ $\hat{x}$ và $\hat{y}$ cùng dấu với $\lvert x - y \rvert \ll \lvert x \rvert + \lvert y \rvert$ là một **triệt tiêu nghiêm trọng** khi các sai số của $\hat{x}$ và $\hat{y}$ lớn so với $x - y$. Khi đó các chữ số đầu của $\hat{x}$ và $\hat{y}$ trùng nhau và triệt tiêu nhau, và các chữ số còn lại phần lớn là các sai số cũ.
+:::
+
+::: lean def:flp-cancellation
 :::
 
 Trong ví dụ, $\operatorname{fl}(\cos x)$ có sai số $3.9 \cdot 10^{-17}$ và $1 - \cos x \approx 7.2 \cdot 10^{-17}$, nên @eq:flp-cancel cho phép một sai số tương đối gần 1.
@@ -60,6 +63,9 @@ $$ \hat{x}_i = x_i (1 + \rho_i) , \qquad \lvert \rho_i \rvert \le \frac{\epsilon
 Căn bậc hai tính được là $\sqrt{d (1 + \epsilon)} \, (1 + \delta_1) = \sqrt{d} \, (1 + \eta)$ với $\lvert \eta \rvert \le \epsilon_d/2 + u + O(u^2 + \epsilon_d^2)$, vì $\sqrt{1 + \epsilon} = 1 + \epsilon/2 + O(\epsilon^2)$. Các số $b$ và $\operatorname{sign}(b) \sqrt{d}$ cùng dấu, nên tổng trong @eq:flp-q có độ lớn $\lvert b \rvert + \sqrt{d}$, và tổng tính được là
 $$ \bigl( \lvert b \rvert + \sqrt{d} (1 + \eta) \bigr)(1 + \delta_2) = \bigl( \lvert b \rvert + \sqrt{d} \bigr) \Bigl( 1 + \frac{\sqrt{d}}{\lvert b \rvert + \sqrt{d}} \, \eta \Bigr) (1 + \delta_2) $$
 sai khác một dấu. Phân số không quá 1. Phép chia cho 2 là chính xác, nên $\hat{q} = q(1 + \rho)$ với $\lvert \rho \rvert \le \epsilon_d/2 + 2u + O(u^2 + \epsilon_d^2)$. Khi đó $\hat{x}_1 = (q/a)(1 + \rho)(1 + \delta_3)$ và $\hat{x}_2 = (c/q)(1 + \delta_4)/(1 + \rho)$, và cả hai sai số tương đối đều không quá $\epsilon_d/2 + 3u$ đến bậc nhất.
+:::
+
+::: lean prop:flp-quadratic-stable
 :::
 
 Khi $ac \le 0$, biệt thức cộng hai số hạng không âm và $\epsilon_d \le 2u + u^2$. Khi $0 < 4ac \le b^2/2$, @eq:flp-cancel cho $\epsilon_d \le 4u$ đến bậc nhất. Vậy các nghiệm có sai số tương đối không quá khoảng $5u$. Chỉ khi $b^2 \approx 4ac$ thì biệt thức mới bị triệt tiêu; khi đó các nghiệm ở gần một nghiệm kép, nơi mọi phương pháp đều mất chữ số (@sec:flp-conditioning). @fig:flp-quadratic cho thấy cả hai công thức với $x^2 + bx + 1$.

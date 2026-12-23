@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F5-computability/13-hilberts-tenth-problem/exercises.md
-source_hash: "9483de38"
+source_hash: "401b5be0"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Hãy dùng gói Go `examples/F5/dioph`.
 
 ::: exercise exr:mrdp-lean {level=2 lean=true}
 Trong Lean với Mathlib, hãy chứng minh `(26 : ℤ) ^ 2 - 3 * 15 ^ 2 = 1` bằng `norm_num`. Sau đó hãy dùng `Pell.pell_eq` để chứng minh đẳng thức $x_n^2 - 3 y_n^2 = 1$ với mọi cặp `Pell.xn` và `Pell.yn` với $a = 2$.
+:::
+
+::: lean exr:mrdp-lean
 :::

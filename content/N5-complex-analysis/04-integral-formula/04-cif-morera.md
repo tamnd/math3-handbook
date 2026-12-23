@@ -92,6 +92,9 @@ $$ \oint_{\partial T} F(z) \, dz = \int_\alpha^\beta \oint_{\partial T} \varphi(
 by @thm:cint-goursat for each $t$. So $F$ is holomorphic by @thm:cif-morera.
 :::
 
+::: lean prop:cif-integral-holomorphic
+:::
+
 For example, $F(z) = \int_0^1 e^{tz} \, dt$ is entire. For $z \neq 0$ it equals $(e^z - 1)/z$, so this quotient extends to an entire function with the value $1$ at $0$.
 
 ::: check chk:cif-morera

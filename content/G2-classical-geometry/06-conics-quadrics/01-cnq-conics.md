@@ -10,8 +10,14 @@ $$ |PF| = e \cdot \operatorname{dist}(P, d) $$
 is the conic with the focus $F$, the directrix $d$ and the eccentricity $e$.
 :::
 
+::: lean def:cnq-conic-focus
+:::
+
 ::: definition def:cnq-eccentricity (Eccentricity and type)
 The conic of @def:cnq-conic-focus is an ellipse when $e < 1$, a parabola when $e = 1$ and a hyperbola when $e > 1$. The number $e$ is its [[eccentricity]].
+:::
+
+::: lean def:cnq-eccentricity
 :::
 
 @fig:cnq-focus-directrix shows one conic of each type with the same focus and directrix.

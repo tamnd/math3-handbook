@@ -1,7 +1,7 @@
 ---
 title: "Vành các số nguyên là một miền Dedekind"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/02-idfn-dedekind.md
-source_hash: "9687b155"
+source_hash: "71defc95"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Vành $\mathcal{O}_K$ là [[integral-closure|bao đóng nguyên]] của $\mathbb
 Một **nguyên tố của trường số** $K$ là một iđêan nguyên tố khác không của $\mathcal{O}_K$.
 :::
 
+::: lean def:idfn-prime
+:::
+
 Vậy một nguyên tố $\mathfrak{p}$ của $\mathbb{Q}$ là một iđêan $p\mathbb{Z}$. Một “số nguyên tố” luôn là một số nguyên tố dương của $\mathbb{Z}$.
 
 ::: proposition prop:idfn-primes (Các nguyên tố và các số nguyên tố)
@@ -24,6 +27,9 @@ Cho $\mathfrak{p}$ là một nguyên tố của $K$.
 1. $\mathfrak{p}$ chứa đúng một số nguyên tố $p$, và $\mathfrak{p} \cap \mathbb{Z} = p\mathbb{Z}$.
 2. $\mathfrak{p}$ là tối đại, và $\mathcal{O}_K/\mathfrak{p}$ là một trường hữu hạn có $p^f$ phần tử, trong đó $1 \leq f \leq n$.
 3. Với mỗi số nguyên tố $p$, các nguyên tố của $K$ chứa $p$ là các nhân tử nguyên tố của iđêan $p\mathcal{O}_K$. Có ít nhất một nguyên tố như vậy, và chỉ có hữu hạn.
+:::
+
+::: lean prop:idfn-primes
 :::
 
 Chứng minh là @exr:idfn-primes. Ta nói rằng các nguyên tố trong phần 3 nằm trên $p$. Trong $\mathbb{Z}[\sqrt{-5}]$ iđêan $\mathfrak{p}_2$ là nguyên tố duy nhất nằm trên $2$, còn $\mathfrak{p}_3$ và $\mathfrak{p}_3'$ là hai nguyên tố nằm trên $3$. Chương 4 tìm các nguyên tố nằm trên $p$ trong mọi trường số.
@@ -48,6 +54,9 @@ Nói riêng $\alpha \in \mathfrak{b}$ khi và chỉ khi $v_{\mathfrak{p}}(\alpha
 Cho $\mathfrak{c} = \mathfrak{a}\mathfrak{b}^{-1}$. Nếu $\mathfrak{a} \subseteq \mathfrak{b}$, thì $\mathfrak{c} \subseteq \mathfrak{b}\mathfrak{b}^{-1} = \mathcal{O}_K$, nên $\mathfrak{c}$ là một iđêan của $\mathcal{O}_K$ và $\mathfrak{a} = \mathfrak{b}\mathfrak{c}$. Ngược lại $\mathfrak{b}\mathfrak{c} \subseteq \mathfrak{b}$. Vậy 1 và 2 tương đương. Một iđêan $\mathfrak{c}$ của $\mathcal{O}_K$ có các số mũ ít nhất bằng $0$ theo phần đầu của A7, @thm:dede-factorization, và một tích với các số mũ như vậy là một iđêan của $\mathcal{O}_K$. Điều này cho sự tương đương của 2 và 3. Phát biểu cuối cùng là trường hợp $\mathfrak{a} = \alpha\mathcal{O}_K$.
 :::
 
+::: lean prop:idfn-divides
+:::
+
 Vậy ta nói rằng $\mathfrak{b}$ chia hết $\mathfrak{a}$ khi $\mathfrak{a} \subseteq \mathfrak{b}$. Iđêan lớn hơn là ước. Bây giờ các quy tắc A7, @eq:dede-exponents, đọc giống như trong $\mathbb{Z}$: tích cộng các số mũ, tổng $\mathfrak{a} + \mathfrak{b}$ là ước chung lớn nhất, và giao $\mathfrak{a} \cap \mathfrak{b}$ là bội chung nhỏ nhất. Hai iđêan là [[coprime-ideals|nguyên tố cùng nhau]], $\mathfrak{a} + \mathfrak{b} = \mathcal{O}_K$, khi và chỉ khi không nguyên tố nào chia hết cả hai.
 
 ::: example ex:idfn-divisors-six (Mọi ước của 6)
@@ -66,6 +75,9 @@ Cho $\mathfrak{a}$ và $\mathfrak{b}$ là các iđêan khác không nguyên tố
 
 ::: proof
 Với mỗi nguyên tố $\mathfrak{p}$ một trong hai số $v_{\mathfrak{p}}(\mathfrak{a})$ và $v_{\mathfrak{p}}(\mathfrak{b})$ là $0$, và tổng của chúng là $m\,v_{\mathfrak{p}}(\mathfrak{c})$. Vậy cả hai số mũ chia hết cho $m$ với mọi $\mathfrak{p}$.
+:::
+
+::: lean prop:idfn-product-power
 :::
 
 Với các số, phát biểu này gặp hai trở ngại. Một tích nguyên tố cùng nhau $\beta\gamma = \delta^m$ cho $(\beta) = \mathfrak{a}^m$ theo mệnh đề. Nhưng $\mathfrak{a}$ có thể không có phần tử sinh, và nếu $\mathfrak{a} = (\varepsilon)$, thì $\beta$ chỉ bằng $\varepsilon^m$ sai khác một phần tử khả nghịch. Nhóm lớp trong @sec:idfn-classes đo trở ngại thứ nhất, và Chương 7 nghiên cứu trở ngại thứ hai.

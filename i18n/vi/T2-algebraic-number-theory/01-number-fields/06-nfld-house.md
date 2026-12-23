@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên có độ lớn bị chặn"
 source: content/T2-algebraic-number-theory/01-number-fields/06-nfld-house.md
-source_hash: "03c3d2f5"
+source_hash: "1483f56a"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Một số nguyên hữu tỉ có một độ lớn, là giá trị tuyệt đ�
 ::: definition def:nfld-house (Nhà)
 Cho $\alpha$ là một phần tử của một trường số, với các liên hợp $\alpha_1, \dots, \alpha_d$ trong $\mathbb{C}$. Ta định nghĩa **nhà của số nguyên đại số** $\alpha$, và của mọi số đại số, là
 $$ \operatorname{house}(\alpha) = \max_{1 \leq i \leq d} \lvert \alpha_i \rvert . $$ {#eq:nfld-house}
+:::
+
+::: lean def:nfld-house
 :::
 
 Nhiều cuốn sách vẽ nhà như một mái nhỏ trên chữ $\alpha$, và tên gọi đến từ đó. Nếu $\alpha$ nằm trong một trường số $K$ bậc $n$, thì @prop:nfld-embeddings cho thấy
@@ -29,6 +32,9 @@ Cho $\alpha$ và $\beta$ là các phần tử của một trường số $K$.
 Các phần 1 và 2 đúng với mỗi $\lvert \sigma_i(\cdot) \rvert$, và ta lấy giá trị lớn nhất trong @eq:nfld-house-embeddings. Với phần 3, tích các liên hợp của $\alpha$ là $\pm m_\alpha(0)$. Đây là một số nguyên hữu tỉ theo @prop:nfld-minimal-polynomial, và nó khác $0$, vì $m_\alpha$ bất khả quy và $\alpha \neq 0$. Vậy tích có giá trị tuyệt đối ít nhất là $1$, và một trong các nhân tử của nó cũng vậy.
 :::
 
+::: lean prop:nfld-house
+:::
+
 ## Hữu hạn số nguyên
 
 ::: theorem thm:nfld-bounded (Số nguyên có các liên hợp bị chặn)
@@ -41,6 +47,9 @@ $$ m_\alpha(x) = \prod_{i=1}^{d} (x - \alpha_i) = x^d + a_1x^{d-1} + \dots + a_d
 trong đó $(-1)^ka_k$ là tổng của mọi tích của $k$ số $\alpha_i$ với các chỉ số khác nhau. Có $\binom{d}{k}$ tích như vậy, và mỗi tích có giá trị tuyệt đối không quá $B^k$, nên
 $$ \lvert a_k \rvert \leq \binom{d}{k}B^k \qquad (1 \leq k \leq d) . $$ {#eq:nfld-coefficient-bound}
 Các $a_k$ là các số nguyên hữu tỉ theo @prop:nfld-minimal-polynomial. Vậy có hữu hạn cách chọn cho mỗi $a_k$, và hữu hạn đa thức $m_\alpha$ có bậc không quá $n$. Mỗi đa thức có không quá $n$ nghiệm.
+:::
+
+::: lean thm:nfld-bounded
 :::
 
 Mọi giả thiết đều cần thiết. Các số $\sqrt[k]{2}$ đều có nhà không quá $2$, nhưng bậc của chúng tăng. Và cận phải đúng cho mọi liên hợp: các lũy thừa của $\sqrt 2 - 1$ là vô hạn số nguyên bậc $2$ trong khoảng $(0, 1)$. Số $\alpha$ cũng phải là một số nguyên, vì có vô hạn số hữu tỉ giữa $0$ và $1$.
@@ -113,6 +122,9 @@ Cho $\alpha \neq 0$ là một số nguyên đại số mà mọi liên hợp đ�
 
 ::: proof
 Cho $K = \mathbb{Q}(\alpha)$, có bậc $n$. Các lũy thừa $\alpha, \alpha^2, \alpha^3, \dots$ là các số nguyên của $K$, nên bậc của chúng không quá $n$. Theo @prop:nfld-house, $\operatorname{house}(\alpha^k) = \operatorname{house}(\alpha)^k \leq 1$. Theo @thm:nfld-bounded với $B = 1$ có hữu hạn số nguyên như vậy. Vậy có hai lũy thừa bằng nhau, chẳng hạn $\alpha^k = \alpha^l$ với $k < l$. Vì $\alpha \neq 0$, ta được $\alpha^{l-k} = 1$.
+:::
+
+::: lean thm:nfld-kronecker
 :::
 
 Chứng minh dùng cả hai tính chất của nhà: một lũy thừa của $\alpha$ có độ lớn là lũy thừa của độ lớn của nó, và có ít số nguyên nhỏ. Ngược lại, một căn của đơn vị có nhà bằng $1$, vì mỗi liên hợp lại là một căn của đơn vị. Vậy các số nguyên có nhà bằng $1$ là các căn của đơn vị, và mọi số nguyên khác không còn lại có nhà lớn hơn $1$. Nhà đó có thể gần $1$ đến mức nào? @exr:nfld-smallest-house theo đuổi câu hỏi này.

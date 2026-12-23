@@ -8,6 +8,9 @@ By Rice's theorem, no nontrivial index set is decidable. Some index sets are sti
 A *finite function* is a partial function $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ with a finite domain. For partial functions $\theta$ and $\psi$, $\theta \subseteq \psi$ means that $\psi(x) = \theta(x)$ for each $x$ in the domain of $\theta$. A class $\mathcal{C}$ of partial computable functions of one argument is *c.e.* if its index set $\{ e : \varphi_e \in \mathcal{C} \}$ is c.e.
 :::
 
+::: lean def:cenum-index-ce
+:::
+
 ::: theorem thm:cenum-rice-shapiro (Rice-Shapiro theorem) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{C}$ be a c.e. class of partial computable functions. Then for every partial computable $\psi$,
 $$ \psi \in \mathcal{C} \iff \theta \in \mathcal{C} \text{ for some finite } \theta \subseteq \psi . $$
@@ -35,6 +38,9 @@ None of the sets $\mathrm{Tot} = \{ e : \varphi_e \text{ is total} \}$, $\overli
 
 ::: proof
 The identity is total, while no finite function is total. So the class of total functions breaks the direction from left to right, and $\mathrm{Tot}$ is not c.e. The other three classes contain the empty function, which is a finite part of every function. By the direction from right to left, a c.e. class that contains it contains every partial computable function. None of the three does, since the identity is total and has an infinite domain.
+:::
+
+::: lean prop:cenum-tot
 :::
 
 So $\mathrm{Tot}$ is neither c.e. nor co-c.e. A reduction $\mathrm{Tot} \le_m K$ would make $\mathrm{Tot}$ c.e. (@prop:cenum-union), and one to $\overline{K}$ would make it co-c.e. Neither exists, and $\mathrm{Tot}$ is harder than $K$ in the sense promised in Chapter 7. @fig:cenum-landscape places the sets of the chapter.

@@ -9,6 +9,9 @@ A dictionary of $\mathbb{K}^m$ is a matrix $A = (a_1 \ \dots \ a_N)$ whose colum
 $$ \text{minimize } \lVert x \rVert_0 \quad \text{subject to} \quad Ax = y . $$ {#eq:sprs-l0}
 :::
 
+::: lean def:sprs-dictionary
+:::
+
 The columns of a dictionary are also called its *atoms*. For $N > m$ the null space of $A$ has the dimension $N - m > 0$, so each $y$ has infinitely many representations. For example, with the columns $(1, 0)$, $(0, 1)$ and $\frac{1}{\sqrt2}(1, 1)$ the vector $(2, 2)$ has the representations $(2, 2, 0)$ and $(0, 0, 2\sqrt2)$, among others. The second one is the sparsest.
 
 In the words of @sec:tfrq-frames a dictionary is a frame. Its canonical dual frame gives the representation with the smallest Euclidean norm, which is seldom sparse.
@@ -21,11 +24,17 @@ Two representations $x$ and $z$ of the same $y$ differ by a vector of the null s
 Let $A$ be an $m \times N$ matrix with $N > m$. The **spark of a matrix** $A$ is the smallest number of linearly dependent columns of $A$. In other words, it is the smallest $\lVert v \rVert_0$ of a vector $v \ne 0$ with $Av = 0$. We write $\operatorname{spark}(A)$ for it.
 :::
 
+::: lean def:sprs-spark
+:::
+
 Any $m + 1$ columns are dependent, so $\operatorname{spark}(A) \le m + 1$. If no column is $0$, then $\operatorname{spark}(A) \ge 2$, and the value is $2$ exactly when two columns are parallel. To find it from the definition we would test all sets of columns, and there are too many of them. The next number needs only the products of pairs.
 
 ::: definition def:sprs-coherence (Mutual coherence)
 The **mutual coherence** of a dictionary $A$ is
 $$ \mu(A) = \max_{i \ne j} |\langle a_i, a_j \rangle| . $$ {#eq:sprs-coherence}
+:::
+
+::: lean def:sprs-coherence
 :::
 
 We write $\mu$ when the dictionary is fixed. By the Cauchy-Schwarz inequality (@thm:cip-cauchy-schwarz), $0 \le \mu \le 1$. For $N > m$ we have $\mu > 0$, since $\mathbb{K}^m$ holds at most $m$ orthonormal vectors. The products of all pairs are the entries of $A^* A$, so $\mu$ costs about $mN^2$ operations. In the example with three columns, $\operatorname{spark}(A) = 3$ and $\mu = \frac{1}{\sqrt2}$.
@@ -39,6 +48,9 @@ $$ |v_i| \le \frac{\mu}{1 + \mu} \, \lVert v \rVert_1 . $$ {#eq:sprs-null-vector
 Since $\langle a_i, a_i \rangle = 1$,
 $$ 0 = \langle a_i, Av \rangle = v_i + \sum_{j \ne i} \langle a_i, a_j \rangle v_j . $$
 So $|v_i| \le \mu \sum_{j \ne i} |v_j| = \mu (\lVert v \rVert_1 - |v_i|)$. Solve this for $|v_i|$.
+:::
+
+::: lean lem:sprs-null-vector
 :::
 
 ::: theorem thm:sprs-uniqueness (Unique sparse representations)
@@ -59,6 +71,9 @@ Hence $\lVert z \rVert_0 > \frac12 \operatorname{spark}(A) > \lVert x \rVert_0$.
 Part 2. Let $Av = 0$ with $v \ne 0$ and $\lVert v \rVert_0 = \operatorname{spark}(A) \le 2k$. Split the support of $v$ into two disjoint sets with at most $k$ elements each, and let $v = x - z$ with $x$ and $z$ supported on these two sets. Then $x \ne z$ and $Ax = Az$.
 
 Part 3. Let $v \ne 0$ with $Av = 0$ and $s = \lVert v \rVert_0 = \operatorname{spark}(A)$. Add @eq:sprs-null-vector over the $s$ indices of the support: $\lVert v \rVert_1 \le \frac{s \mu}{1 + \mu} \lVert v \rVert_1$. So $s \ge \frac{1 + \mu}{\mu}$. The last claim follows from parts 1 and 3.
+:::
+
+::: lean thm:sprs-uniqueness
 :::
 
 For $N = m$ the columns of a dictionary are a basis. Then every representation is unique, so the last claim holds for $\mu > 0$ too.
