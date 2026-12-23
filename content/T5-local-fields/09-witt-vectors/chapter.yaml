@@ -1,0 +1,5 @@
+title: Witt vectors
+budget: 36
+concepts: [witt-polynomial, ghost-component, witt-vector, truncated-witt-vector, verschiebung, strict-p-ring]
+figures: [t5-lwit-opening, t5-lwit-ghost, t5-lwit-carry, t5-lwit-ring, t5-lwit-frobenius, t5-lwit-perfect, t5-lwit-mixed, t5-lwit-growth, t5-lwit-tower]
+sources: [serre1979, neukirch1999, hazewinkel2009]
