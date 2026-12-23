@@ -6,7 +6,7 @@ title: Composites
 
 Let $F\colon \mathcal{A} \to \mathcal{B}$ and $G\colon \mathcal{B} \to \mathcal{C}$ be additive functors. The groups $R^iG(R^jF(A))$ do not determine $R^n(GF)(A)$, and Chapter 10 needed a spectral sequence. For the functors on derived categories there is an isomorphism. We state it for $\mathsf{K}^+$. The same proof works for $\mathsf{K}(R)$ and on the left.
 
-::: theorem thm:tdrf-composite (Derived functor of a composite)
+::: theorem thm:tdrf-composite (Derived functor of a composite) {lean="none: Mathlib has the comparison morphism for a composite of derived functors, but not the condition on adapted classes that makes it an isomorphism"}
 Let $\mathcal{L}$ be an adapted class for $F$ on $\mathsf{K}^+(\mathcal{A})$ and $\mathcal{M}$ an adapted class for $G$ on $\mathsf{K}^+(\mathcal{B})$, and suppose that $F(L) \in \mathcal{M}$ for all $L \in \mathcal{L}$. Then $\mathcal{L}$ is adapted for $GF$, and there is a canonical isomorphism
 $$ \zeta\colon \mathbf{R}(GF) \to \mathbf{R}G \circ \mathbf{R}F . $$ {#eq:tdrf-composite}
 :::
@@ -31,7 +31,7 @@ The hypothesis on a composite. The class $\mathcal{L}$ must land in $\mathcal{M}
 
 The truncations of $B = \mathbf{R}F(A)$ give a spectral sequence with the same page $2$ and the same limit as that of Grothendieck (@fig:tdrf-truncation).
 
-::: theorem thm:tdrf-spectral (Spectral sequence of the truncations)
+::: theorem thm:tdrf-spectral (Spectral sequence of the truncations) {lean="none: the statement uses the spectral sequence of the truncations of a complex, which Mathlib does not have"}
 Let $G\colon \mathcal{B} \to \mathcal{C}$ be left exact, let $\mathcal{B}$ have enough injectives, and let $B$ be a complex in $\mathcal{B}$ with $H^i(B) = 0$ for $i < 0$. There is a natural convergent first quadrant spectral sequence
 $$ E_2^{a,b} = R^aG(H^b(B)) \Rightarrow H^{a+b}(\mathbf{R}G(B)) . $$ {#eq:tdrf-spectral}
 For $B = \mathbf{R}F(A)$ with $A$ in $\mathcal{A}$, under the hypothesis of @thm:grss-grothendieck, it is $R^aG(R^bF(A)) \Rightarrow R^{a+b}(GF)(A)$.

@@ -16,7 +16,7 @@ By @thm:chcx-hom-cohomology this says that every morphism $N \to I$, or $P \to N
 Let $C$ be the complex over $\mathbb{Z}/4$ with $C^i = \mathbb{Z}/4$ and $d^i = 2$ for all $i \in \mathbb{Z}$. Its terms are free. By @prop:chcx-not-contractible it is acyclic, and $1_C$ is not homotopic to $0$. So $C$ is neither K-projective nor K-injective. In $\mathsf{D}(\mathbb{Z}/4)$ it is a zero object, but $C \otimes \mathbb{Z}/2$ has cohomology in every degree. So one may not compute a derived functor with $C$.
 :::
 
-::: lemma lem:dcat-k-closure (Closure)
+::: lemma lem:dcat-k-closure (Closure) {lean="none: the proof is long and is left to a later pass"}
 The K-projective complexes of $R$-modules are closed under shifts, direct sums and direct summands. If two objects of a distinguished triangle in $\mathsf{K}(R)$ are K-projective, so is the third one. A quasi-isomorphism between K-projective complexes is a homotopy equivalence. The same holds for K-injective complexes with products in the place of direct sums.
 :::
 
@@ -26,7 +26,7 @@ Let $N$ be acyclic. The functor $\operatorname{Hom}_{\mathsf{K}(R)}(-, N)$ sends
 
 ## Every complex of modules has a resolution
 
-::: theorem thm:dcat-unbounded (Resolutions without bounds)
+::: theorem thm:dcat-unbounded (Resolutions without bounds) {lean="none: the proof needs K-injective resolutions of unbounded complexes, which Mathlib does not have"}
 Let $X$ be any complex of $R$-modules.
 
 1. There is a quasi-isomorphism $P \to X$ from a K-projective complex with projective terms.
@@ -59,7 +59,7 @@ In particular it is a set. The K-projective complexes form a full triangulated s
 
 Part 2 uses that products of modules are exact. For sheaves this is false, so this proof does not work there. The statement is still true, with other proofs.
 
-::: theorem thm:dcat-spaltenstein (Sheaves and Grothendieck categories)
+::: theorem thm:dcat-spaltenstein (Sheaves and Grothendieck categories) {lean="none: the proof needs K-injective resolutions of unbounded complexes, which Mathlib does not have"}
 1. Let $\mathcal{O}$ be a sheaf of rings on a space. Every complex of sheaves of $\mathcal{O}$-modules has a quasi-isomorphism to a K-injective complex.
 2. The same is true for every complex in a Grothendieck category.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Chiều toàn cục"
 source: content/A10-homological-algebra/05-ext-tor/07-exto-global.md
-source_hash: "e3b1a4a3"
+source_hash: "0edcdf44"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các giải thức mà một vành cần dài đến đâu? Theo @prop:exto-dimension hai điều kiện “$\operatorname{pd} M \leq n$ với mọi $M$” và “$\operatorname{id} N \leq n$ với mọi $N$” đều nói rằng $\operatorname{Ext}_R^{n+1}$ là $0$ trên mọi cặp môđun. Vậy hai cận trên đúng trong định nghĩa tiếp theo bằng nhau.
 
-::: definition def:exto-global-dimension (Chiều toàn cục)
+::: definition def:exto-global-dimension (Chiều toàn cục) {lean="none: Mathlib không có chiều toàn cục của một vành"}
 **Chiều toàn cục** của một vành $R \neq 0$ là
 $$ \operatorname{gl.dim} R = \sup_M \operatorname{pd} M = \sup_N \operatorname{id} N \in \{0, 1, 2, \dots, \infty\} , $$ {#eq:exto-global-dimension}
 trong đó $M$ và $N$ chạy qua các $R$-môđun trái.
@@ -26,7 +26,7 @@ Ta dùng các môđun trái trong toàn bộ mục này.
 
 Auslander đã chứng minh rằng các môđun cyclic là đủ.
 
-::: theorem thm:exto-cyclic-test (Bài kiểm tra của Auslander)
+::: theorem thm:exto-cyclic-test (Bài kiểm tra của Auslander) {lean="none: phát biểu dùng chiều toàn cục của một vành, mà Mathlib không có"}
 $\operatorname{gl.dim} R = \sup_I \operatorname{pd}(R/I)$, trong đó $I$ chạy qua các iđêan trái của $R$.
 :::
 
@@ -38,7 +38,7 @@ với các $I^j$ nội xạ, và $C = N$ nếu $n = 0$. Phép dịch chuyển s�
 
 ## Các vành đa thức
 
-::: theorem thm:exto-polynomial-ring (Chiều toàn cục của một vành đa thức)
+::: theorem thm:exto-polynomial-ring (Chiều toàn cục của một vành đa thức) {lean="none: phát biểu dùng chiều toàn cục của một vành, mà Mathlib không có"}
 Cho $R \neq 0$ là một vành. Khi đó $\operatorname{gl.dim} R[x] = \operatorname{gl.dim} R + 1$, trong đó $\infty + 1 = \infty$.
 :::
 
@@ -58,7 +58,7 @@ Với $i = n$ ta được $\operatorname{Ext}_{R[x]}^{n+1}(L, X) \neq 0$. Nếu 
 
 Vậy $\operatorname{gl.dim} k[x_1, \dots, x_n] = n$ với một trường $k$, và $\operatorname{gl.dim} \mathbb{Z}[x_1, \dots, x_n] = n + 1$.
 
-::: proposition prop:exto-morita (Tính bất biến Morita)
+::: proposition prop:exto-morita (Tính bất biến Morita) {lean="none: phát biểu dùng tương đương Morita của các vành, mà Mathlib không có"}
 Các vành có các phạm trù môđun tương đương có cùng chiều toàn cục. Nói riêng, $\operatorname{gl.dim} M_r(R) = \operatorname{gl.dim} R$ với $r \geq 1$.
 :::
 

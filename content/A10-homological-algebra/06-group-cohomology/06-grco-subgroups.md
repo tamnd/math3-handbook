@@ -28,7 +28,7 @@ The first isomorphism is restriction to $H$, followed by the map of the homomorp
 Let $P \to \mathbb{Z}$ be a projective resolution over $\mathbb{Z}[G]$. To $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$ assign $\Psi(p) = \Phi(p)(1)$. This is $H$-linear, since $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$. Conversely, let $\Psi$ be $H$-linear, and put $\Phi(p)(x) = \Psi(xp)$. Then $\Phi(p)(hx) = h\Phi(p)(x)$, and $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$. The two assignments are inverse to each other, because $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$. They commute with the differentials. So the complexes $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ and $\operatorname{Hom}_H(P, B)$ are isomorphic, and the isomorphism is the one of the last claim. For homology, $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$.
 :::
 
-::: corollary cor:grco-coinduced-acyclic (Coinduced modules are acyclic)
+::: corollary cor:grco-coinduced-acyclic (Coinduced modules are acyclic) {lean="none: the proof is long and is left to a later pass"}
 The module $\operatorname{Coind}_1^GB$ of all functions $G \to B$ has $H^n = 0$ for $n \geq 1$. Each $G$-module $A$ is a submodule of $\operatorname{Coind}_1^GA$, by $a \mapsto (x \mapsto xa)$.
 :::
 
@@ -48,7 +48,7 @@ If $g$ is replaced by $gh$ with $h \in H$, then $ghf(h^{-1}g^{-1}p) = gf(g^{-1}p
 The sum over cosets for $G = C_6$ acting on functions on a hexagon, and $H = \{1, s^3\}$. Left: a function with $H$-symmetry, so opposite corners have equal values. Middle: its three translates under $1$, $s$, $s^2$. Right: their sum, which is constant. If the function was constant at the start, the sum is $3$ times this function.
 :::
 
-::: theorem thm:grco-cor-res (Restriction and corestriction)
+::: theorem thm:grco-cor-res (Restriction and corestriction) {lean="none: Mathlib has no corestriction on group cohomology in all degrees"}
 Let $H$ be a subgroup of finite index in $G$. Then $\operatorname{cor} \circ \operatorname{res}\colon H^n(G, A) \to H^n(G, A)$ is multiplication by $[G : H]$.
 :::
 
@@ -58,7 +58,7 @@ Let $f \in \operatorname{Hom}_G(P_n, A)$. Then $gf(g^{-1}p) = f(p)$ for all $g$,
 
 For a finite $G$ and $H = 1$ this is @cor:grco-annihilate again, since $H^n(1, A) = 0$ for $n \geq 1$. For a Sylow subgroup it says more. For an abelian group $M$ let $M(p)$ be the subgroup of the elements whose order is a power of $p$.
 
-::: corollary cor:grco-sylow (Sylow subgroups)
+::: corollary cor:grco-sylow (Sylow subgroups) {lean="none: the statement uses corestriction on group cohomology in all degrees, which Mathlib does not have"}
 Let $G$ be finite, $n \geq 1$, and let $P$ be a Sylow $p$-subgroup of $G$. Then $H^n(G, A)$ is the direct sum of the groups $H^n(G, A)(p)$ for the primes $p$ that divide $\lvert G \rvert$. The restriction to $P$ is injective on $H^n(G, A)(p)$. So a class is $0$ when its restrictions to one Sylow subgroup for each $p$ are $0$.
 :::
 

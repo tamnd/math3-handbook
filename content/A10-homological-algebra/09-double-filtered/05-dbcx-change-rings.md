@@ -6,7 +6,7 @@ title: Change of rings
 
 Let $f\colon R \to S$ be a homomorphism of rings. Each $S$-module is an $R$-module. We compare $\operatorname{Tor}^R$ and $\operatorname{Tor}^S$. The ring $S$ is an $R$-module on both sides. So for a right $R$-module $A$ the groups $\operatorname{Tor}_q^R(A, S)$ are right $S$-modules, and for a left $R$-module $B$ the groups $\operatorname{Ext}_R^q(S, B)$ are left $S$-modules. For $q = 0$ these are $A \otimes_R S$ and $\operatorname{Hom}_R(S, B)$, with $(sh)(t) = h(ts)$.
 
-::: theorem thm:dbcx-change-rings (Change of rings)
+::: theorem thm:dbcx-change-rings (Change of rings) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $f\colon R \to S$ be a homomorphism of rings. There are two **change of rings spectral sequences**.
 
 1. For a right $R$-module $A$ and a left $S$-module $B$,
@@ -35,7 +35,7 @@ Let $x \in R$ be a central element that is not a zero divisor, and $S = R/xR$. B
 $$ \operatorname{Tor}_0^R(A, S) = A/Ax, \qquad \operatorname{Tor}_1^R(A, S) = \{a \in A : ax = 0\} , $$
 and $\operatorname{Tor}_q^R(A, S) = 0$ for $q \geq 2$. If $A$ is an $S$-module, then both groups are $A$.
 
-::: corollary cor:dbcx-quotient (Two rows)
+::: corollary cor:dbcx-quotient (Two rows) {lean="none: the statement uses the two spectral sequences of a double complex, which Mathlib does not have"}
 Let $x$ be a central element of $R$ that is not a zero divisor, and $S = R/xR$. For $S$-modules $A$ and $B$ there are long exact sequences
 $$ \cdots \to \operatorname{Tor}_{n-1}^S(A, B) \to \operatorname{Tor}_n^R(A, B) \to \operatorname{Tor}_n^S(A, B) \xrightarrow{d^2} \operatorname{Tor}_{n-2}^S(A, B) \to \operatorname{Tor}_{n-1}^R(A, B) \to \cdots , $$ {#eq:dbcx-quotient-tor}
 $$ \cdots \to \operatorname{Ext}_S^n(A, B) \to \operatorname{Ext}_R^n(A, B) \to \operatorname{Ext}_S^{n-1}(A, B) \xrightarrow{d_2} \operatorname{Ext}_S^{n+1}(A, B) \to \operatorname{Ext}_R^{n+1}(A, B) \to \cdots . $$ {#eq:dbcx-quotient-ext}

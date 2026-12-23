@@ -1,7 +1,7 @@
 ---
 title: "Đổi vành"
 source: content/A10-homological-algebra/09-double-filtered/05-dbcx-change-rings.md
-source_hash: "1fe60066"
+source_hash: "ea0f85ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $f\colon R \to S$ là một đồng cấu vành. Mỗi $S$-môđun là một $R$-môđun. Ta so sánh $\operatorname{Tor}^R$ và $\operatorname{Tor}^S$. Vành $S$ là một $R$-môđun ở cả hai phía. Vậy với một $R$-môđun phải $A$, các nhóm $\operatorname{Tor}_q^R(A, S)$ là các $S$-môđun phải, và với một $R$-môđun trái $B$, các nhóm $\operatorname{Ext}_R^q(S, B)$ là các $S$-môđun trái. Với $q = 0$, chúng là $A \otimes_R S$ và $\operatorname{Hom}_R(S, B)$, với $(sh)(t) = h(ts)$.
 
-::: theorem thm:dbcx-change-rings (Đổi vành)
+::: theorem thm:dbcx-change-rings (Đổi vành) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $f\colon R \to S$ là một đồng cấu vành. Có hai **dãy phổ đổi vành**.
 
 1. Với một $R$-môđun phải $A$ và một $S$-môđun trái $B$,
@@ -39,7 +39,7 @@ Cho $x \in R$ là một phần tử tâm không là ước của không, và $S 
 $$ \operatorname{Tor}_0^R(A, S) = A/Ax, \qquad \operatorname{Tor}_1^R(A, S) = \{a \in A : ax = 0\} , $$
 và $\operatorname{Tor}_q^R(A, S) = 0$ với $q \geq 2$. Nếu $A$ là một $S$-môđun, thì cả hai nhóm là $A$.
 
-::: corollary cor:dbcx-quotient (Hai hàng)
+::: corollary cor:dbcx-quotient (Hai hàng) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $x$ là một phần tử tâm của $R$ không là ước của không, và $S = R/xR$. Với các $S$-môđun $A$ và $B$ có các dãy khớp dài
 $$ \cdots \to \operatorname{Tor}_{n-1}^S(A, B) \to \operatorname{Tor}_n^R(A, B) \to \operatorname{Tor}_n^S(A, B) \xrightarrow{d^2} \operatorname{Tor}_{n-2}^S(A, B) \to \operatorname{Tor}_{n-1}^R(A, B) \to \cdots , $$ {#eq:dbcx-quotient-tor}
 $$ \cdots \to \operatorname{Ext}_S^n(A, B) \to \operatorname{Ext}_R^n(A, B) \to \operatorname{Ext}_S^{n-1}(A, B) \xrightarrow{d_2} \operatorname{Ext}_S^{n+1}(A, B) \to \operatorname{Ext}_R^{n+1}(A, B) \to \cdots . $$ {#eq:dbcx-quotient-ext}

@@ -1,7 +1,7 @@
 ---
 title: "RHom và tích tensor dẫn xuất"
 source: content/A10-homological-algebra/13-total-derived-functors/04-tdrf-hom-tensor.md
-source_hash: "e9b440f6"
+source_hash: "0578cb38"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Cho $R$ là một vành. Viết $\mathsf{K}(R)$ và $\mathsf{D}(R)$ cho các phạm trù của các phức $R$-môđun trái. Với một phức $A$, hàm tử $\operatorname{Hom}^\bullet_R(A, -)$ giữ các phép dịch chuyển và các nón mà không thêm dấu, nên nó là một hàm tử tam giác $\mathsf{K}(R) \to \mathsf{D}(\mathbb{Z})$.
 
-::: definition def:tdrf-rhom (Hom dẫn xuất)
+::: definition def:tdrf-rhom (Hom dẫn xuất) {lean="none: Mathlib không có Hom dẫn xuất của các phức môđun"}
 **Hom dẫn xuất** $\mathbf{R}\operatorname{Hom}_R(A, B)$ là giá trị tại $B$ của hàm tử dẫn xuất toàn phần phải của $\operatorname{Hom}^\bullet_R(A, -)$. Vậy nó là $\operatorname{Hom}^\bullet_R(A, I)$, trong đó $B \to I$ là một tựa đẳng cấu đến một phức K-nội xạ.
 :::
 
-::: proposition prop:tdrf-rhom (Hai cách tính)
+::: proposition prop:tdrf-rhom (Hai cách tính) {lean="none: phát biểu dùng Hom dẫn xuất của các phức môđun, mà Mathlib không có"}
 1. $H^n(\mathbf{R}\operatorname{Hom}_R(A, B)) \cong \operatorname{Hom}_{\mathsf{D}(R)}(A, B[n])$. Với các môđun, đây là $\operatorname{Ext}^n_R(A, B)$.
 2. Cho $P \to A$ là một tựa đẳng cấu với $P$ là K-xạ ảnh. Khi đó $\mathbf{R}\operatorname{Hom}_R(A, B) \cong \operatorname{Hom}^\bullet_R(P, B)$. Vậy $\mathbf{R}\operatorname{Hom}_R$ là một hàm tử của cả hai biến trên $\mathsf{D}(R)$.
 :::
@@ -28,7 +28,7 @@ Cho $R$ là một vành. Viết $\mathsf{K}(R)$ và $\mathsf{D}(R)$ cho các ph�
 
 Cho $A$ là một phức $R$-môđun phải và $B$ là một phức $R$-môđun trái.
 
-::: lemma lem:tdrf-flat (Các phức K-xạ ảnh là phẳng)
+::: lemma lem:tdrf-flat (Các phức K-xạ ảnh là phẳng) {lean="none: phát biểu dùng tích tenxơ của các phức, mà Mathlib không có"}
 Cho $P$ là một phức $R$-môđun phải K-xạ ảnh, và cho $X$ là một phức $R$-môđun trái acyclic. Khi đó $P \otimes_R X$ là acyclic. Điều tương tự đúng khi đổi chỗ trái và phải.
 :::
 
@@ -38,7 +38,7 @@ $$ (P \otimes_R X)^+ \cong \operatorname{Hom}^\bullet_R(P, X^+) . $$
 Ở đây $X^+$ là một phức $R$-môđun phải acyclic và $P$ là K-xạ ảnh, nên vế phải là acyclic. Với một phức $P$ các $R$-môđun trái, dùng phần 2.
 :::
 
-::: definition def:tdrf-tensor (Tích tensor dẫn xuất)
+::: definition def:tdrf-tensor (Tích tensor dẫn xuất) {lean="none: Mathlib không có tích tenxơ dẫn xuất của các phức môđun"}
 **Tích tensor dẫn xuất** $A \otimes^{\mathbf{L}}_R B$ là $P \otimes_R B$, trong đó $P \to A$ là một tựa đẳng cấu từ một phức $R$-môđun phải K-xạ ảnh. Nó là giá trị tại $A$ của hàm tử dẫn xuất toàn phần trái của $- \otimes_R B$.
 :::
 
@@ -69,7 +69,7 @@ Tích tensor thông thường chỉ thấy hạng tử thứ nhất (@cor:exto-k
 
 ## Phép liên hợp
 
-::: theorem thm:tdrf-adjunction (Phép liên hợp dẫn xuất)
+::: theorem thm:tdrf-adjunction (Phép liên hợp dẫn xuất) {lean="none: phát biểu dùng tích tenxơ dẫn xuất của các phức môđun, mà Mathlib không có"}
 Cho $R$ và $S$ là các vành, $M$ là một phức $(S, R)$-song môđun, $N$ là một phức $R$-môđun trái và $P$ là một phức $S$-môđun trái. Có một đẳng cấu tự nhiên trong $\mathsf{D}(\mathbb{Z})$
 $$ \mathbf{R}\operatorname{Hom}_S(M \otimes^{\mathbf{L}}_R N, P) \cong \mathbf{R}\operatorname{Hom}_R(N, \mathbf{R}\operatorname{Hom}_S(M, P)) . $$ {#eq:tdrf-adjunction}
 Vậy $M \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$ là liên hợp trái của $\mathbf{R}\operatorname{Hom}_S(M, -)$.
@@ -89,7 +89,7 @@ Phép liên hợp. Song môđun $M$ đứng giữa hai vành. Một cấu xạ �
 
 Cùng lập luận đó cho một quy tắc cho mọi cặp liên hợp.
 
-::: proposition prop:tdrf-adjoint-pair (Các cặp liên hợp dẫn xuất)
+::: proposition prop:tdrf-adjoint-pair (Các cặp liên hợp dẫn xuất) {lean="none: Mathlib có phép liên hợp của các hàm tử dẫn xuất tuyệt đối, nhưng không có các hàm tử dẫn xuất trên các phạm trù dẫn xuất bị chặn trên và bị chặn dưới ở dạng này"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ là liên hợp trái của $G$. Cho $\mathcal{A}$ có đủ vật xạ ảnh và $\mathcal{B}$ có đủ vật nội xạ. Với $A$ trong $\mathsf{D}^-(\mathcal{A})$ và $B$ trong $\mathsf{D}^+(\mathcal{B})$ có một đẳng cấu tự nhiên
 $$ \operatorname{Hom}_{\mathsf{D}(\mathcal{B})}(\mathbf{L}F(A), B) \cong \operatorname{Hom}_{\mathsf{D}(\mathcal{A})}(A, \mathbf{R}G(B)) . $$ {#eq:tdrf-adjoint-pair}
 :::

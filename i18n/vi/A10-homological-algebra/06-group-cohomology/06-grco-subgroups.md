@@ -1,7 +1,7 @@
 ---
 title: "Nhóm con"
 source: content/A10-homological-algebra/06-group-cohomology/06-grco-subgroups.md
-source_hash: "069679ce"
+source_hash: "760c08b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ H^n(G, \operatorname{Coind}_H^G B) \cong H^n(H, B) , \qquad H_n(G, \mathbb{Z}
 Cho $P \to \mathbb{Z}$ là một giải thức xạ ảnh trên $\mathbb{Z}[G]$. Với $\Phi \in \operatorname{Hom}_G(P_n, \operatorname{Coind}_H^GB)$ ta gán $\Psi(p) = \Phi(p)(1)$. Ánh xạ này là $H$-tuyến tính, vì $\Phi(hp)(1) = (h\Phi(p))(1) = \Phi(p)(h) = h\Phi(p)(1)$. Ngược lại, cho $\Psi$ là $H$-tuyến tính, và đặt $\Phi(p)(x) = \Psi(xp)$. Khi đó $\Phi(p)(hx) = h\Phi(p)(x)$, và $\Phi(gp)(x) = \Psi(xgp) = (g\Phi(p))(x)$. Hai phép gán là nghịch đảo của nhau, vì $\Phi(p)(x) = (x\Phi(p))(1) = \Phi(xp)(1)$. Chúng giao hoán với các vi phân. Vậy các phức $\operatorname{Hom}_G(P, \operatorname{Coind}_H^GB)$ và $\operatorname{Hom}_H(P, B)$ đẳng cấu với nhau, và đẳng cấu này là đẳng cấu trong khẳng định cuối. Với đồng điều, $P \otimes_G (\mathbb{Z}[G] \otimes_H B) = P \otimes_H B$.
 :::
 
-::: corollary cor:grco-coinduced-acyclic (Môđun đối cảm sinh là acyclic)
+::: corollary cor:grco-coinduced-acyclic (Môđun đối cảm sinh là acyclic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Môđun $\operatorname{Coind}_1^GB$ của mọi hàm $G \to B$ có $H^n = 0$ với $n \geq 1$. Mỗi $G$-môđun $A$ là một môđun con của $\operatorname{Coind}_1^GA$, qua $a \mapsto (x \mapsto xa)$.
 :::
 
@@ -52,7 +52,7 @@ Nếu $g$ được thay bằng $gh$ với $h \in H$, thì $ghf(h^{-1}g^{-1}p) = 
 Tổng trên các lớp kề với $G = C_6$ tác động lên các hàm trên một hình lục giác, và $H = \{1, s^3\}$. Trái: một hàm có tính đối xứng $H$, nên các đỉnh đối nhau có giá trị bằng nhau. Giữa: ba ảnh dịch của nó bởi $1$, $s$, $s^2$. Phải: tổng của chúng, là một hàm hằng. Nếu hàm ban đầu là hằng, tổng là $3$ lần hàm này.
 :::
 
-::: theorem thm:grco-cor-res (Ánh xạ hạn chế và ánh xạ đối hạn chế)
+::: theorem thm:grco-cor-res (Ánh xạ hạn chế và ánh xạ đối hạn chế) {lean="none: Mathlib không có phép đối hạn chế trên đối đồng điều nhóm ở mọi bậc"}
 Cho $H$ là một nhóm con có chỉ số hữu hạn trong $G$. Khi đó $\operatorname{cor} \circ \operatorname{res}\colon H^n(G, A) \to H^n(G, A)$ là phép nhân với $[G : H]$.
 :::
 
@@ -62,7 +62,7 @@ Cho $f \in \operatorname{Hom}_G(P_n, A)$. Khi đó $gf(g^{-1}p) = f(p)$ với m�
 
 Với $G$ hữu hạn và $H = 1$, đây lại là @cor:grco-annihilate, vì $H^n(1, A) = 0$ với $n \geq 1$. Với một nhóm con Sylow, nó nói nhiều hơn. Với một nhóm abel $M$, cho $M(p)$ là nhóm con gồm các phần tử có cấp là một lũy thừa của $p$.
 
-::: corollary cor:grco-sylow (Nhóm con Sylow)
+::: corollary cor:grco-sylow (Nhóm con Sylow) {lean="none: phát biểu dùng phép đối hạn chế trên đối đồng điều nhóm ở mọi bậc, mà Mathlib không có"}
 Cho $G$ hữu hạn, $n \geq 1$, và cho $P$ là một $p$-nhóm con Sylow của $G$. Khi đó $H^n(G, A)$ là tổng trực tiếp của các nhóm $H^n(G, A)(p)$ với các số nguyên tố $p$ chia hết $\lvert G \rvert$. Ánh xạ hạn chế về $P$ là đơn ánh trên $H^n(G, A)(p)$. Vậy một lớp bằng $0$ khi các hạn chế của nó về một nhóm con Sylow cho mỗi $p$ đều bằng $0$.
 :::
 

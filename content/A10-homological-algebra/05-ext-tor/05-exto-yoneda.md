@@ -6,7 +6,7 @@ title: Longer extensions
 
 What does an element of $\operatorname{Ext}^2$ describe? Yoneda's answer is a longer exact sequence [@yoneda1954].
 
-::: definition def:exto-yoneda (Yoneda extension)
+::: definition def:exto-yoneda (Yoneda extension) {lean="none: Mathlib has no Yoneda extensions of length n"}
 Let $n \geq 1$. A **Yoneda extension** of length $n$ of $A$ by $B$ is an exact sequence
 $$ X\colon \quad 0 \to B \to X_{n-1} \to \cdots \to X_1 \to X_0 \to A \to 0 . $$ {#eq:exto-yoneda}
 A morphism $X \to X'$ is a morphism of complexes that is the identity on $A$ and $B$. Two extensions of length $n$ are *equivalent* when a chain of morphisms, in any directions, joins them.
@@ -16,7 +16,7 @@ For $n \geq 2$ the inner terms can be different although a morphism exists. So w
 
 Cut $X$ into short exact sequences $0 \to K_{j+1} \to X_j \to K_j \to 0$ for $0 \leq j < n$, with $K_0 = A$ and $K_n = B$. Each has a connecting morphism $\operatorname{Ext}^j(A, K_j) \to \operatorname{Ext}^{j+1}(A, K_{j+1})$. The *class* $c(X) \in \operatorname{Ext}^n(A, B)$ is the image of $1_A$ under all $n$ of them. For $n = 1$ this is @def:exto-class.
 
-::: lemma lem:exto-yoneda-class (The class of a longer extension)
+::: lemma lem:exto-yoneda-class (The class of a longer extension) {lean="none: the statement uses Yoneda extensions of length n, which Mathlib does not have"}
 Let $P \to A$ be a projective resolution, and let $\varphi\colon P \to X$ consist of $\varphi_j\colon P_j \to X_j$ for $j < n$ and $\varphi_n\colon P_n \to B$, commuting with the differentials and with the maps to $A$. Then $c(X) = \varepsilon_n[\varphi_n]$ with $\varepsilon_n = (-1)^{n(n+1)/2}$.
 :::
 
@@ -24,7 +24,7 @@ Let $P \to A$ be a projective resolution, and let $\varphi\colon P \to X$ consis
 Such a $\varphi$ exists by @thm:resl-comparison. Let $\bar\varphi_j\colon P_j \to K_j$ be the composite of $\varphi_j$ with $X_j \to K_j$. Then $\bar\varphi_0 = \varepsilon$ and $\bar\varphi_n = \varphi_n$. The cocycle $\bar\varphi_j \in \operatorname{Hom}^j(P, K_j)$ lifts to $\varphi_j \in \operatorname{Hom}^j(P, X_j)$, and $d(\varphi_j) = (-1)^{j+1}\varphi_jd = (-1)^{j+1}\bar\varphi_{j+1}$. So the connecting morphism sends $[\bar\varphi_j]$ to $(-1)^{j+1}[\bar\varphi_{j+1}]$. The product of the signs for $j = 0, \dots, n - 1$ is $\varepsilon_n$.
 :::
 
-::: theorem thm:exto-yoneda (Yoneda)
+::: theorem thm:exto-yoneda (Yoneda) {lean="none: the statement uses Yoneda extensions of length n, which Mathlib does not have"}
 For $n \geq 1$ the map $X \mapsto c(X)$ is a bijection from the equivalence classes of extensions of length $n$ of $A$ by $B$ to $\operatorname{Ext}^n(A, B)$.
 :::
 
@@ -55,11 +55,11 @@ The splice of two short exact sequences. The colored composite through $B$ joins
 Resolutions give a second product. Let $P \to A$ and $Q \to B$ be projective resolutions. By @thm:exto-ext-balance and @cor:resl-complex-projective
 $$ \operatorname{Ext}^p(A, B) = \operatorname{Hom}_{\mathsf{K}}(P, B[p]) \cong \operatorname{Hom}_{\mathsf{K}}(P, Q[p]), \qquad \operatorname{Ext}^q(B, C) = \operatorname{Hom}_{\mathsf{K}}(Q, C[q]) . $$ {#eq:exto-product-groups}
 
-::: definition def:exto-yoneda-product (Yoneda product)
+::: definition def:exto-yoneda-product (Yoneda product) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $\alpha \in \operatorname{Ext}^p(A, B)$ and $\beta \in \operatorname{Ext}^q(B, C)$, with $\tilde\alpha\colon P \to Q[p]$ over $\alpha$. The **Yoneda product** $\beta\alpha \in \operatorname{Ext}^{p+q}(A, C)$ is the class of $\beta[p]\,\tilde\alpha\colon P \to Q[p] \to C[p + q]$.
 :::
 
-::: proposition prop:exto-yoneda-product (Properties of the Yoneda product)
+::: proposition prop:exto-yoneda-product (Properties of the Yoneda product) {lean="none: the proof is long and is left to a later pass"}
 1. The product is additive in both factors and associative, and $1_A$ and $1_B$ are neutral.
 2. For extensions $X$ of $A$ by $B$ and $Y$ of $B$ by $C$ we have $c(Y \circ X) = c(Y)\,c(X)$, without a sign.
 :::

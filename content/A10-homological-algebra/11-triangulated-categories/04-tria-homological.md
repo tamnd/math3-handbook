@@ -46,7 +46,7 @@ The opposite category of a triangulated category is triangulated, with the inver
 
 ## Compact objects
 
-::: definition def:tria-compact (Compact objects and generators)
+::: definition def:tria-compact (Compact objects and generators) {lean="none: Mathlib has no compact objects of a triangulated category"}
 Let $\mathcal{T}$ be a triangulated category with all coproducts. An object $C$ is a **compact object** if the map
 $$ \bigoplus_i \operatorname{Hom}(C, X_i) \to \operatorname{Hom}\Bigl(C, \bigoplus_i X_i\Bigr) $$
 is bijective for each family $(X_i)$. A set $\mathcal{G}$ of objects *generates* $\mathcal{T}$ if $X = 0$ is the only object with $\operatorname{Hom}(G, X[n]) = 0$ for all $G \in \mathcal{G}$ and all $n$.
@@ -56,7 +56,7 @@ In $\mathsf{K}(\mathsf{Ab})$ we have $\operatorname{Hom}(\mathbb{Z}, X[n]) = H^n
 
 ## The group of a triangulated category
 
-::: definition def:tria-k0 (Grothendieck group)
+::: definition def:tria-k0 (Grothendieck group) {lean="none: Mathlib has no the Grothendieck group of a triangulated category"}
 Let $\mathcal{T}$ be a triangulated category whose isomorphism classes form a set. The *Grothendieck group* $K_0(\mathcal{T})$ is the abelian group with one generator $[X]$ for each isomorphism class and one relation $[Y] = [X] + [Z]$ for each distinguished triangle $X \to Y \to Z \to X[1]$.
 :::
 

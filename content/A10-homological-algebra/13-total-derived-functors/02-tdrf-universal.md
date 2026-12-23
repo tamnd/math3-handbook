@@ -20,7 +20,7 @@ So $\mathbf{R}F$ is unique up to a unique isomorphism. In the language of F6 it 
 
 ## Existence
 
-::: definition def:tdrf-adapted (Adapted class)
+::: definition def:tdrf-adapted (Adapted class) {lean="none: Mathlib has no adapted classes for a triangulated functor"}
 Let $\mathcal{L}$ be a class of objects of $\mathcal{K}$ that is closed under isomorphisms, shifts and third objects of triangles. It is an **adapted class for a functor** $F$ on the right if
 
 1. for each object $A$ of $\mathcal{K}$ there is a quasi-isomorphism $A \to L$ with $L \in \mathcal{L}$;
@@ -65,7 +65,7 @@ The recipe. Replace $A$ by an object $L$ of the adapted class, then apply $F$. I
 
 The examples that we need are the following.
 
-::: proposition prop:tdrf-classes (Four adapted classes)
+::: proposition prop:tdrf-classes (Four adapted classes) {lean="none: the statement uses adapted classes for a triangulated functor, which Mathlib does not have"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be an additive functor.
 
 1. If $\mathcal{A}$ has enough injectives, the bounded below complexes of injectives are an adapted class for $F$ on $\mathsf{K}^+(\mathcal{A})$.

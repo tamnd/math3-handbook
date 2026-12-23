@@ -16,7 +16,7 @@ The *class* of the extension $\xi$ is $c(\xi) = \delta(1_A) \in \operatorname{Ex
 
 The class is $0$ exactly when $1_A$ comes from $\operatorname{Hom}(A, E)$, that is, when $\xi$ splits. So $c(\xi)$ is the obstacle to a splitting. The next lemma computes it.
 
-::: lemma lem:exto-class (The class by a resolution)
+::: lemma lem:exto-class (The class by a resolution) {lean="none: the proof is long and is left to a later pass"}
 Let $\varepsilon\colon P \to A$ be a projective resolution. Let $\lambda\colon P_0 \to E$ satisfy $p\lambda = \varepsilon$, and let $h\colon P_1 \to B$ be the homomorphism with $ih = \lambda d_1$. Then $hd_2 = 0$ and $c(\xi) = -[h]$.
 :::
 
@@ -26,7 +26,7 @@ We have $p\lambda d_1 = \varepsilon d_1 = 0$, so $h$ exists, and $ihd_2 = \lambd
 
 Without the signs of @eq:exto-ext-sign the class is $+[h]$. This is the factor $\varepsilon_1 = -1$ of @eq:exto-epsilon.
 
-::: theorem thm:exto-extensions (Ext and extensions)
+::: theorem thm:exto-extensions (Ext and extensions) {lean="none: Mathlib has Ext with the class of a short exact sequence, but not the bijection of the first Ext group with the classes of extensions"}
 The map $\xi \mapsto c(\xi)$ is a bijection from the equivalence classes of extensions of $A$ by $B$ to $\operatorname{Ext}^1(A, B)$. The split extensions go to $0$.
 :::
 
@@ -76,13 +76,13 @@ In @sec:exto-opening the extension $E$ is the pullback of $0 \to \mathbb{Z} \xri
 
 $\operatorname{Ext}^1(A, B)$ is a group, so we can add extensions. Baer did so before the functor Ext existed.
 
-::: definition def:exto-baer-sum (Baer sum)
+::: definition def:exto-baer-sum (Baer sum) {lean="none: Mathlib has no the Baer sum of extensions"}
 Let $\xi$ and $\xi'$ be extensions of $A$ by $B$ with the middle terms $E$ and $E'$. The **Baer sum** $\xi + \xi'$ is the extension with the middle term
 $$ E'' = \{(e, e') \in E \oplus E' : pe = p'e'\} \,/\, \{(ix, -i'x) : x \in B\} , $$ {#eq:exto-baer}
 with $B \to E''$, $x \mapsto [ix, 0]$, and $E'' \to A$, $[e, e'] \mapsto pe$.
 :::
 
-::: theorem thm:exto-baer-sum (Baer sum)
+::: theorem thm:exto-baer-sum (Baer sum) {lean="none: the statement uses the Baer sum of extensions, which Mathlib does not have"}
 $\xi + \xi'$ is an extension of $A$ by $B$, and $c(\xi + \xi') = c(\xi) + c(\xi')$. So the classes of extensions form an abelian group that is isomorphic to $\operatorname{Ext}^1(A, B)$. The split extension is its zero, and the inverse of $(E, i, p)$ is $(E, -i, p)$.
 :::
 
