@@ -1,0 +1,9 @@
+title: Iđêan sai phân và biệt thức
+budget: 32
+concepts: [different-extension, discriminant-extension, hilbert-different-formula]
+figures: [t5-ldif-opening, t5-ldif-dual, t5-ldif-derivative, t5-ldif-hilbert, t5-ldif-upper, t5-ldif-exponents, t5-ldif-local-global, t5-ldif-pure, t5-ldif-finite]
+sources: [serre1979, neukirch1999, dedekind1882, hensel1897, hilbert1897, ore1926, cohen1993, mathlib2026]
+source: content/T5-local-fields/08-different-discriminant/chapter.yaml
+source_hash: "60fc3d4f"
+translator: agent
+reviewed_by: ""

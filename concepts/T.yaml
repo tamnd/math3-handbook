@@ -3230,10 +3230,10 @@
 - id: truncated-witt-vector
   term:
     en: truncated Witt vector
-    vi: vectơ Witt chặt cụt
+    vi: vectơ Witt cắt cụt
   forms:
     en: [truncated Witt vectors]
-    vi: [các vectơ Witt chặt cụt]
+    vi: [các vectơ Witt cắt cụt]
   home: T5/09-witt-vectors/03-lwit-ring
   prerequisites: [witt-vector]
   mathlib: TruncatedWittVector

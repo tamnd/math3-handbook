@@ -101,7 +101,7 @@ The number of ideals of $\mathbb{Z}[\sqrt[3]2]$ with norm at most $X$, for $X \l
 
 The count needs no list of ideals. A sieve that puts in one prime ideal after the other finds the number $a_m$ of ideals of norm $m$ for all $m \leq X$ at once.
 
-::: algorithm alg:dzet-ideal-count (The number of ideals of each norm)
+::: algorithm alg:dzet-ideal-count (The number of ideals of each norm) {lean="none: the specification of the algorithm is the count of the ideals of bounded norm with its error term, and the Lean statement leaves the error term out"}
 Input: a monic irreducible polynomial $f \in \mathbb{Z}[x]$ with a root $a$ such that $\mathbb{Z}[a]$ is the ring of integers of $K = \mathbb{Q}(a)$, and an integer $X \geq 1$. Output: the numbers $a_1, \dots, a_X$ of ideals of norm $1, \dots, X$.
 
 ```go file=examples/T2/zeta/zeta.go region=ideals

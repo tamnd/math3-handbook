@@ -1,7 +1,7 @@
 ---
 title: "Các số nguyên tố phân rã như thế nào"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/03-cyfd-splitting.md
-source_hash: "2a0df79d"
+source_hash: "cfa98618"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vậy các ước nguyên tố của một chuẩn từ $\mathbb{Z}[\zeta_5]$ l�
 
 Cho $G = (\mathbb{Z}/n\mathbb{Z})^\times$. Theo tương ứng Galois, mỗi trường con $E$ của $\mathbb{Q}(\zeta_n)$ ứng với một nhóm con $H$ của $G$, và $\operatorname{Gal}(E/\mathbb{Q}) = G/H$. Sự phân rã của $p \nmid n$ trong $E$ là một phép tính trong nhóm thương này.
 
-::: proposition prop:cyfd-subfield (Sự phân rã trong một trường con)
+::: proposition prop:cyfd-subfield (Sự phân rã trong một trường con) {lean="none: các bậc thặng dư trong trường con cố định bởi một nhóm con cần nhóm phân rã trong trường chia đường tròn, mà Mathlib không có"}
 Cho $E$ là trường con của $\mathbb{Q}(\zeta_n)$ cố định bởi $H$, và cho $p \nmid n$. Khi đó bậc thặng dư của $p$ trong $E$ là $j \geq 1$ nhỏ nhất với $p^j \in H$, trong đó $p$ thay cho lớp của nó modulo $n$.
 :::
 
@@ -70,7 +70,7 @@ Cho $p$ lẻ. Nhóm $(\mathbb{Z}/p\mathbb{Z})^\times$ là cyclic, nên $\mathbb{
 
 Với $d \mid p - 1$, cho $H$ là nhóm con cấp $f = (p-1)/d$. Chu kỳ Gauss $\eta = \sum_{h \in H}\zeta_p^h$ sinh ra trường con bậc $d$, và các liên hợp của nó là các tổng trên các lớp kề của $H$ (A5, @prop:cycl-periods-fixed). Kummer dùng chúng để định nghĩa các nhân tử nguyên tố lý tưởng của ông, vì lý do sau.
 
-::: proposition prop:cyfd-periods (Các chu kỳ modulo một nguyên tố)
+::: proposition prop:cyfd-periods (Các chu kỳ modulo một nguyên tố) {lean="none: Mathlib không có đồng dư Kummer cho các chu kỳ Gauss, và chứng minh là một phép tính dài"}
 Cho $\ell \neq p$ là một số nguyên tố, cho $f$ là cấp của nó modulo $p$, và cho $\eta$ là một chu kỳ Gauss có $f$ số hạng. Với mỗi nguyên tố $\mathfrak{P}$ của $\mathbb{Q}(\zeta_p)$ trên $\ell$, có một số nguyên $u$ với $\eta \equiv u \pmod{\mathfrak{P}}$.
 :::
 

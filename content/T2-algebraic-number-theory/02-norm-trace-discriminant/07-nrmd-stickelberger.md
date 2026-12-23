@@ -20,7 +20,7 @@ So the discriminant gives information on the roots. For a monic irreducible poly
 
 For a quadratic field $d_K \equiv 0$ or $1 \pmod 4$ by @eq:nrmd-quadratic. The same is true in every degree.
 
-::: theorem thm:nrmd-stickelberger (Stickelberger's theorem on discriminants)
+::: theorem thm:nrmd-stickelberger (Stickelberger's theorem on discriminants) {lean="none: Mathlib does not have the theorem of Stickelberger that a discriminant is 0 or 1 modulo 4, whose proof splits the determinant into even and odd permutations"}
 Let $w_1, \dots, w_n$ be a basis of $K$ over $\mathbb{Q}$ that consists of integers of $K$. Then
 $$ \operatorname{disc}(w_1, \dots, w_n) \equiv 0 \text{ or } 1 \pmod 4 . $$
 In particular $d_K \equiv 0$ or $1 \pmod 4$.

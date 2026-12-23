@@ -1,7 +1,7 @@
 ---
 title: "Các chỗ của một trường số"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/07-padl-places.md
-source_hash: "d23a1af7"
+source_hash: "e10d1892"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ là một giá trị tuyệt đối phi Archimedes trên $K$. Cho $K_{\mathfrak{
 
 Với $x \in \mathbb{Q}$, ta có $v_{\mathfrak{p}}(x) = e\,v_p(x)$ và $\operatorname{N}\mathfrak{p} = p^f$, nên $\lvert x \rvert_{\mathfrak{p}} = \lvert x \rvert_p^{ef}$. Do đó bao đóng của $\mathbb{Q}$ trong $K_{\mathfrak{p}}$ là $\mathbb{Q}_p$.
 
-::: theorem thm:padl-local-degree (Bậc địa phương)
+::: theorem thm:padl-local-degree (Bậc địa phương) {lean="none: bậc địa phương bằng e nhân f cần bổ sung đầy đủ tại một nguyên tố như một mở rộng trường của các số p-adic, và Mathlib có bổ sung đầy đủ adic nhưng không có bậc này"}
 Trường $K_{\mathfrak{p}}$ là một mở rộng của $\mathbb{Q}_p$ có bậc $ef$. Vành $\mathcal{O}_{\mathfrak{p}}$ là một $\mathbb{Z}_p$-môđun tự do hạng $ef$, và nó là bao đóng nguyên của $\mathbb{Z}_p$ trong $K_{\mathfrak{p}}$.
 :::
 
@@ -34,7 +34,7 @@ Trường $K_{\mathfrak{p}}$ là một mở rộng của $\mathbb{Q}_p$ có bậ
 
 Định lý Kummer-Dedekind phân tích một đa thức modulo $p$, và nó bỏ qua các số nguyên tố chia hết chỉ số. Trên $\mathbb{Q}_p$ không có ngoại lệ nào.
 
-::: theorem thm:padl-factors (Các nguyên tố là các nhân tử)
+::: theorem thm:padl-factors (Các nguyên tố là các nhân tử) {lean="none: chứng minh dùng công thức cho bậc địa phương, mà Mathlib không có"}
 Cho $K = \mathbb{Q}(a)$, cho $h(x)$ là đa thức tối tiểu của $a$ trên $\mathbb{Q}$, và cho $p$ là một số nguyên tố. Với mỗi nguyên tố $\mathfrak{p}$ của $K$ trên $p$, cho $h_{\mathfrak{p}}(x)$ là đa thức tối tiểu của $a \in K_{\mathfrak{p}}$ trên $\mathbb{Q}_p$. Khi đó
 $$ h(x) = \prod_{\mathfrak{p} \mid p} h_{\mathfrak{p}}(x) . $$ {#eq:padl-factors}
 Các nhân tử khác nhau và bất khả quy, và $h_{\mathfrak{p}}(x)$ có bậc $e(\mathfrak{p}/p)f(\mathfrak{p}/p)$.

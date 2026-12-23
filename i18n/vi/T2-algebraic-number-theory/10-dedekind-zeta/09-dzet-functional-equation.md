@@ -1,7 +1,7 @@
 ---
 title: "Cả mặt phẳng"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/09-dzet-functional-equation.md
-source_hash: "51986fe0"
+source_hash: "dd7bc939"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với một trường số $K$ có ký số $(r_1, r_2)$, đặt
 $$ \Lambda_K(s) = \lvert d_K\rvert^{s/2}\bigl(\pi^{-s/2}\,\Gamma(\tfrac s2)\bigr)^{r_1}\bigl((2\pi)^{-s}\,\Gamma(s)\bigr)^{r_2}\,\zeta_K(s) . $$
 Có một nhân tử cho mỗi phép nhúng thực và một nhân tử cho mỗi cặp phép nhúng phức.
 
-::: theorem thm:dzet-functional-equation (Hecke)
+::: theorem thm:dzet-functional-equation (Hecke) {lean="none: phương trình hàm của hàm zeta Dedekind cần lập luận hàm theta của Hecke, mà Mathlib không có"}
 Hàm $\zeta_K$ thác triển thành một hàm chỉnh hình trên $\mathbb{C} \setminus \{1\}$, và
 $$ \Lambda_K(s) = \Lambda_K(1 - s) . $$ {#eq:dzet-functional-equation}
 :::
@@ -43,7 +43,7 @@ Theo tích Euler, $\zeta_K$ không có không điểm nào với $\operatorname{
 
 Công thức số lớp so sánh $h_KR_K$ với $\sqrt{\lvert d_K\rvert}$. Thặng dư là thương của chúng, sai khác $w_K$ và các lũy thừa của $2$ và $\pi$, và với điều kiện dưới đây, lôgarit của nó nhỏ so với $\log\sqrt{\lvert d_K\rvert}$ [@brauer1947a].
 
-::: theorem thm:dzet-brauer-siegel (Brauer và Siegel)
+::: theorem thm:dzet-brauer-siegel (Brauer và Siegel) {lean="none: Mathlib không có định lý Brauer và Siegel"}
 Cho $K_1, K_2, \dots$ là các mở rộng Galois của $\mathbb{Q}$ có các bậc $n_i$ và các biệt thức $d_i$ sao cho $n_i/\log\lvert d_i\rvert \to 0$. Khi đó
 $$ \frac{\log(h_{K_i}R_{K_i})}{\log\sqrt{\lvert d_i\rvert}} \longrightarrow 1 . $$
 :::
