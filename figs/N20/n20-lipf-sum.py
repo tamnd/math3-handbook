@@ -49,7 +49,8 @@ def draw(one, two):
     one.label((0.8, f(0.8, 3)), "3", pos="below right", size="scriptsize", gap=2)
     one.label((0.6, f(0.6, 11)), "11", pos="above left", size="scriptsize", color="accent", gap=2)
     two.axes(-0.15, 1.15, -1.05, 1.05, xlabel="x", ylabel="", xticks=[0.5, 1], xticklabels=["", ""], yticks=[-1, 1],
-             zero="", over=0.07)
+             yticklabels=["", "1"], zero="", over=0.07)
+    two.label((0, -1), "-1", pos="right", size="footnotesize", gap=4)
     two.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
     two.label((0.5, 0), r"\frac12", pos="below right", size="footnotesize", gap=2.6)
     cuts = [-0.15] + sorted(float(q) for q in Q) + [1.15]

@@ -14,7 +14,7 @@ $$ \partial_x g = \frac{2xy^3}{(x^2 + y^2)^2} , \qquad \partial_y g = \frac{x^2 
 Since $2|xy| \le x^2 + y^2$, neither is larger than $1$ in absolute value. So $|\nabla g| \le \sqrt2$ away from $0$. By the mean value theorem $|g(p) - g(q)| \le \sqrt2 \, |p - q|$ if the segment from $p$ to $q$ does not contain $0$. The other pairs are limits of such pairs, and $g$ is continuous. So the bound holds for all $p$ and $q$.
 :::
 
-The number $\sqrt2$ is a constant for which the bound holds. It is not the smallest one: @exr:lipf-opening-constant shows that the smallest constant is $1$. @fig:lipf-opening shows the function and its slopes.
+The number $\sqrt2$ is not the smallest possible constant. By @exr:lipf-opening-constant that is $1$. @fig:lipf-opening shows the function and its slopes.
 
 ::: definition def:lipf-constant (Lipschitz constant)
 Let $A$ be a subset of a metric space with the distance $d$. A map $f \colon A \to \mathbb{R}^N$ is *Lipschitz* if there is a number $L \ge 0$ with

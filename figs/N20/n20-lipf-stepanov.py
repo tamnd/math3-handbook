@@ -64,8 +64,11 @@ ALT = ("A thick graph of separate arcs that jump between a parabola that opens u
 
 @figure("n20-lipf-stepanov", size=(FULL * 0.85, 2.5), alt=ALT)
 def draw(c):
-    c.axes(-1, 1, -0.5, 0.5, xlabel="y", ylabel="", xticks=[-1, 1], yticks=[-0.5, 0.5], yticklabels=[r"-\frac12", r"\frac12"],
+    c.axes(-1, 1, -0.5, 0.5, xlabel="", ylabel="", xticks=[-1, 1], xticklabels=["", ""], yticks=[-0.5, 0.5], yticklabels=[r"-\frac12", r"\frac12"],
            zero="", over=0.07)
+    c.label((-1, 0), "-1", pos="left", size="footnotesize", gap=4)
+    c.label((1, 0), "1", pos="below", size="footnotesize", gap=4)
+    c.label((1.07, 0), "y", pos="right", gap=2)
     c.path(list(zip(XS, U)), color="ink", width=0.6)
     c.path(list(zip(XS, V)), color="ink", width=0.6)
     for a, b, s in PIECES:

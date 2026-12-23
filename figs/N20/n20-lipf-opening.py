@@ -48,8 +48,12 @@ def draw(one, two):
     one.arrow3((0, 1, 0), (0, 1.4, 0), color="ink", width=0.6, label="y")
     one.arrow3((0, 0, 0), (0, 0, 0.75), color="ink", width=0.6, label="g")
     two.aspect = "auto"
-    two.axes(-math.pi, math.pi, -0.45, 0.45, xlabel=r"\theta", ylabel="", xticks=[-math.pi, math.pi],
-             xticklabels=[r"-\pi", r"\pi"], yticks=[-0.4, 0.4], zero="", over=0.0)
+    two.axes(-math.pi, math.pi, -0.45, 0.45, xlabel="", ylabel="", xticks=[-math.pi, math.pi], xticklabels=["", ""],
+             yticks=[-0.4, 0.4], yticklabels=["", "0.4"], zero="", over=0.06)
+    two.label((-math.pi, 0), r"-\pi", pos="above", size="footnotesize", gap=4)
+    two.label((math.pi, 0), r"\pi", pos="below", size="footnotesize", gap=4)
+    two.label((math.pi, 0), r"\theta", pos="right", gap=8)
+    two.label((0, -0.4), "-0.4", pos="right", size="footnotesize", gap=4)
     ts = np.linspace(-math.pi, math.pi, 241)
     two.curve([(t, slope(t)) for t in ts], width=1.3)
     two.segment((-math.pi, 0), (math.pi, 0), color="ink", width=1.1, dash="dashed")

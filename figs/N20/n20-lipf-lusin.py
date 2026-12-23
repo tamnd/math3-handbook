@@ -15,7 +15,7 @@ SLOPES = [1.0, -0.6, 0.5, -0.9, 0.8, -0.3]
 D = 0.3
 END = 6.6
 assert all(b - a > 2 * D for a, b in zip(CORNERS, CORNERS[1:]))
-Y0 = 0.4
+Y0 = 0.55
 
 
 def f(x):

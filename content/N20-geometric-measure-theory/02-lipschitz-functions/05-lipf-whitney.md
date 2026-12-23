@@ -64,6 +64,7 @@ On $Q^*$ we have $|\partial^\alpha \psi_Q| \le C s^{-|\alpha|}$, and $\frac1s \l
 ## The theorem
 
 For $a \in F$ let $L(a)$ be a vector in $\mathbb{R}^n$, the candidate for the gradient at $a$. Let $P_a(x) = f(a) + L(a) \cdot (x - a)$ for $x \in \mathbb{R}^n$.
+
 ::: theorem thm:lipf-whitney (Whitney's theorem for C^1)
 Let $F \subseteq \mathbb{R}^n$ be closed and nonempty, and let $f \colon F \to \mathbb{R}$ and $L \colon F \to \mathbb{R}^n$ be continuous. For a compact set $K \subseteq F$ and $t > 0$ let
 $$ \rho_K(t) = \sup \Big\{ \frac{|f(b) - f(a) - L(a) \cdot (b - a)|}{|b - a|} : a, b \in K , \; 0 < |b - a| \le t \Big\} , $$ {#eq:lipf-whitney-condition}
@@ -108,7 +109,7 @@ Let $x \ne y$ in $F$, and let $k$ be the first index at which their digits diffe
 $$ |f(x) - f(y)| \le \sum_{j \ge k} 2 \cdot 9^{-j} = \tfrac94 \cdot 9^{-k} \le \tfrac94 |x - y|^2 . $$ {#eq:lipf-cantor}
 So $\rho_F(t) \le \frac94 t$, and the condition of Whitney holds with the derivative $0$. There is a function $g \in C^1(\mathbb{R})$ with $g = f$ and $g' = 0$ on $F$.
 
-But $f$ is not constant on any part of $F$ with two points. If $x < y$, then the digit of $y$ at the index $k$ is $2$ and that of $x$ is $0$, and $f(y) - f(x) \ge 2 \cdot 9^{-k} - \sum_{j > k} 2 \cdot 9^{-j} = \tfrac74 \cdot 9^{-k} > 0$. So $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on $F$. At the two ends of a gap of length $3^{-k}$ the quotient $\frac{|f(x) - f(y)|}{|x - y|^2}$ is exactly $\frac74$.
+But $f$ is not constant on any part of $F$ with two points. If $x < y$, then the digit of $y$ at the index $k$ is $2$ and that of $x$ is $0$, and $f(y) - f(x) \ge 2 \cdot 9^{-k} - \sum_{j > k} 2 \cdot 9^{-j} = \tfrac74 \cdot 9^{-k} > 0$. So $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on $F$.
 :::
 
 The remainder must be small for all pairs of points near each other. It is not enough to have $\frac{f(b) - f(a) - L(a) \cdot (b - a)}{|b - a|} \to 0$ for $b \to a$ at each fixed $a \in F$. @exr:lipf-sequence shows the difference on a sequence of points.

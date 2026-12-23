@@ -46,7 +46,7 @@ assert all(abs(q[1] - p[1]) <= (q[0] - p[0]) * (1 + 1e-6) for p, q in zip(GRAPH,
 (a1, b1), = G[0]
 assert (height(b1) - height(a1)) / (b1 - a1) < -0.5
 assert all((height(b) - height(a)) / (b - a) > 0.5 for a, b in G[1])
-ZOOM = 25
+ZOOM = 22
 A, B = G[1][8]                                 # the first interval of G_2 in the right half
 assert math.isclose(A, 2 / 3 - E / 81)
 PART = [(x, y) for x, y in GRAPH if A - 0.0035 <= x <= B + 0.0035]
@@ -75,11 +75,12 @@ def draw(one, two):
     base = height(0.0)
     two.path([(x, y - base) for x, y in GRAPH], color="accent", width=1.1)
     x0, y0 = PART[0]
-    lift = [(0.52 + ZOOM * (x - x0), -0.33 + ZOOM * (y - y0)) for x, y in PART]
+    bottom = min(y for _, y in PART)
+    lift = [(0.55 + ZOOM * (x - x0), -0.30 + ZOOM * (y - bottom)) for x, y in PART]
     w = max(x for x, _ in lift)
     lo, hi = min(y for _, y in lift) - 0.03, max(y for _, y in lift) + 0.03
-    two.path([(0.5, lo), (w + 0.02, lo), (w + 0.02, hi), (0.5, hi)], color="muted", width=0.5, closed=True)
+    two.path([(0.53, lo), (w + 0.02, lo), (w + 0.02, hi), (0.53, hi)], color="muted", width=0.5, closed=True)
     two.path(lift, color="accent", width=1.1)
     here = (A, height(A) - base)
     two.point(here, r=1.4)
-    two.segment(here, (0.56, lo), color="muted", width=0.5)
+    two.segment(here, (0.6, lo), color="muted", width=0.5)
