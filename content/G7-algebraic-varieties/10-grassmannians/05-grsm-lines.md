@@ -24,7 +24,7 @@ The three lines of the surface $xyz = w^3$ are the sides of a triangle in the pl
 
 ## Every cubic surface contains a line
 
-::: theorem thm:grsm-lines-surfaces (Lines on surfaces)
+::: theorem thm:grsm-lines-surfaces (Lines on surfaces) {lean="none: Mathlib has no incidence variety of lines and surfaces and no theorem on the dimension of fibres, so the lines on surfaces have no statement there"}
 Let $S_d$ be the space of the forms of degree $d$ in four variables over $k$.
 
 1. For every form $F \ne 0$ of degree $3$ the surface $V(F) \subset \mathbb{P}^3$ contains a line.

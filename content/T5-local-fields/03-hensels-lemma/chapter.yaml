@@ -1,0 +1,5 @@
+title: Hensel's lemma
+budget: 34
+concepts: [hensel-factorization, primitive-zero, henselian-ring]
+figures: [t5-lhen-opening, t5-lhen-lift, t5-lhen-ends, t5-lhen-newton, t5-lhen-powers, t5-lhen-smooth, t5-lhen-node, t5-lhen-henselian, t5-lhen-recombine]
+sources: [neukirch1999, cassels1986, serre1973, hensel1897, hensel1908, frei2007, rychlik1924, krull1932, azumaya1951, nagata1962, schmidt1933, selmer1951, zassenhaus1969, lenstralenstralovasz1982, mathlib2026]

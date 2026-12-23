@@ -1,7 +1,7 @@
 ---
 title: "Giải kỳ dị của đường cong phẳng"
 source: content/G7-algebraic-varieties/09-blowing-up/04-blw-resolution.md
-source_hash: "054cfa2f"
+source_hash: "92d65d72"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ R = k[x, y]_{(x, y)} , \qquad \mathcal{O} = R/(f) , \qquad \mathcal{O}_1 = \m
 $$ \mathcal{O}_q = k[x, y_1]_{(x, y_1 - c)}/(f_1) $$
 là vành địa phương của biến đổi ngặt $f_1$ tại $q$.
 
-::: lemma lem:blw-ring (Vành của biến đổi ngặt)
+::: lemma lem:blw-ring (Vành của biến đổi ngặt) {lean="none: Mathlib has no local ring of a plane curve at a point with the ring of its strict transform, so these dimensions have no statement there"}
 1. Môđun $\mathcal{O}_1$ trên $\mathcal{O}$ được sinh bởi $1, y_1, \dots, y_1^{m - 1}$.
 2. Mọi điểm của biến đổi ngặt nằm trên gốc tọa độ đều thuộc bản đồ thứ nhất. Các địa phương hóa của $\mathcal{O}_1$ tại các iđêan tối đại của nó là các vành $\mathcal{O}_q$ của các điểm $q$ này.
 3. Ta có $\dim_k \mathcal{O}_1/\mathcal{O} = m(m - 1)/2$ và $\dim_k \mathcal{O}_1/x\mathcal{O}_1 = m$.
@@ -47,7 +47,7 @@ Cho $\mathcal{O}$ là vành địa phương tại $p$ của một đường cong
 
 Số này chỉ phụ thuộc vào vành $\mathcal{O}$. Nếu $p$ là một điểm trơn thì $\mathcal{O}$ là một vành định giá rời rạc (@thm:pcrv-dvr), và $\delta(p) = 0$.
 
-::: lemma lem:blw-delta-finite (Số này hữu hạn)
+::: lemma lem:blw-delta-finite (Số này hữu hạn) {lean="none: Mathlib has the finiteness of the integral closure only for some classes of rings, not for the local ring of a plane curve at a point"}
 Môđun $\mathcal{O}'$ trên $\mathcal{O}$ là hữu hạn sinh, và $\delta(p)$ hữu hạn.
 :::
 
@@ -58,7 +58,7 @@ Bây giờ lại cho $f$ có $s$ nhân tử. Hữu hạn phần tử sinh ra $\m
 $$ \dim \mathcal{O}'/\mathcal{O} = \dim h\mathcal{O}'/h\mathcal{O} \le \dim \mathcal{O}/h\mathcal{O} < \infty . $$
 :::
 
-::: proposition prop:blw-delta (Một phép nổ làm giảm $\delta$)
+::: proposition prop:blw-delta (Một phép nổ làm giảm $\delta$) {lean="none: Mathlib has no strict transform of a plane curve with the delta invariants of its points, so this formula has no statement there"}
 Cho $p$ là một điểm bội $m$ trên một đường cong phẳng không có nhân tử bội. Khi đó
 $$ \delta(p) = \frac{m(m - 1)}{2} + \sum_q \delta(q) , $$ {#eq:blw-delta}
 trong đó $q$ chạy qua các điểm nằm trên $p$ của biến đổi ngặt. Nói riêng, $\delta(p) = 0$ khi và chỉ khi $p$ là một điểm trơn.
@@ -70,13 +70,13 @@ Ta dùng các tọa độ của @lem:blw-ring. Phần tử $y_1$ của $Q$ là n
 
 ## Quá trình dừng lại
 
-::: definition def:blw-resolution (Giải kỳ dị)
+::: definition def:blw-resolution (Giải kỳ dị) {lean="none: Mathlib has no finite morphisms of projective curves and no smooth points of curves as varieties, so resolutions have no statement there"}
 Cho $C$ và $C'$ là các đa tạp xạ ảnh có số chiều thuần $1$, với $C'$ trơn. Một cấu xạ hữu hạn $\nu : C' \to C$ là một **phép giải kỳ dị của đường cong** $C$ nếu nó là một đẳng cấu trên tập các điểm trơn của $C$.
 :::
 
 Cho $F$ là một đường cong trong $\mathbb{P}^2$ không có nhân tử bội. Đặt $S_0 = \mathbb{P}^2$ và $C^{(0)} = V(F)$. Chừng nào $C^{(i)} \subseteq S_i$ còn có một điểm kỳ dị $p_i$, gọi $S_{i + 1}$ là phép nổ $S_i$ tại $p_i$, và gọi $C^{(i + 1)}$ là biến đổi ngặt của $C^{(i)}$. Theo @cor:blw-smooth-surface mọi điểm của $S_i$ có một lân cận là một tập con mở của một mặt phẳng. Vậy bội và $\delta$ của một điểm của $C^{(i)}$ có nghĩa. Cả hai chỉ phụ thuộc vào vành địa phương của $C^{(i)}$ tại điểm đó (@prop:pcrv-local-ring).
 
-::: theorem thm:blw-resolution (Giải kỳ dị của đường cong phẳng)
+::: theorem thm:blw-resolution (Giải kỳ dị của đường cong phẳng) {lean="none: Mathlib has no blow-ups of plane curves and no delta invariant of their points, so the resolution of plane curves has no statement there"}
 Cho $F$ là một đường cong trong $\mathbb{P}^2$ không có nhân tử bội, trên một trường đóng đại số có đặc số bất kỳ.
 
 1. Quá trình dừng lại: với một $N$ nào đó đường cong $C^{(N)}$ là trơn.
@@ -98,7 +98,7 @@ Nếu $F$ bất khả quy thì $C^{(N)}$ là một đường cong xạ ảnh tr�
 
 ## Điểm kép
 
-::: proposition prop:blw-double (Kiểu $A_n$ trở thành $A_{n - 2}$)
+::: proposition prop:blw-double (Kiểu $A_n$ trở thành $A_{n - 2}$) {lean="none: Mathlib has no strict transforms of plane curves and no types A_n of double points, so this statement is not there"}
 Cho $\operatorname{char} k \ne 2$, và cho $p$ là một điểm kiểu $A_n$ của một đường cong phẳng. Trên $p$, biến đổi ngặt có hai điểm nếu $n = 1$, và có một điểm nếu $n \ge 2$. Các điểm này trơn nếu $n \le 2$. Nếu $n \ge 3$ thì điểm đó có kiểu $A_{n - 2}$. Số $\delta(p)$ là phần nguyên của $(n + 1)/2$, và đây cũng là số phép nổ trên $p$.
 :::
 

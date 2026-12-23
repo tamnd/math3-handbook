@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ hữu tỉ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/07-mrat-rational.md
-source_hash: "34a8087e"
+source_hash: "43879bd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Phép chiếu $[x : y : z] \mapsto [x : y]$ không xác định tại $[0 : 0 : 1]$, và ở đó không có công thức nào khác giúp được. Ta vẫn muốn làm việc với nó. Trên một đa tạp bất khả quy điều này không gây hại: hai tập mở khác rỗng luôn gặp nhau, và một cấu xạ được xác định bởi các giá trị của nó trên một tập mở khác rỗng.
 
-::: definition def:mrat-rational-map (Ánh xạ hữu tỉ)
+::: definition def:mrat-rational-map (Ánh xạ hữu tỉ) {lean="none: Mathlib has no rational maps of quasi-projective varieties as classes of morphisms on open sets"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy và $Y$ là một đa tạp tựa xạ ảnh bất kỳ. Xét các cặp $(U, \varphi)$ gồm một tập mở khác rỗng $U \subseteq X$ và một cấu xạ $\varphi : U \to Y$. Hai cặp $(U, \varphi)$ và $(V, \psi)$ là tương đương nếu $\varphi = \psi$ trên $U \cap V$. Một **ánh xạ hữu tỉ** $X \dashrightarrow Y$ là một lớp tương đương các cặp như vậy. Một *hàm hữu tỉ* trên $X$ là một ánh xạ hữu tỉ $X \dashrightarrow \mathbb{A}^1$.
 :::
 
 Quan hệ này có tính bắc cầu. Nếu $\varphi = \psi$ trên $U \cap V$ và $\psi = \chi$ trên $V \cap W$ thì $\varphi = \chi$ trên $U \cap V \cap W$. Tập này trù mật trong $U \cap W$, nên $\varphi = \chi$ trên $U \cap W$ theo @prop:mrat-graph.
 
-::: definition def:mrat-domain (Miền xác định)
+::: definition def:mrat-domain (Miền xác định) {lean="none: Mathlib has no rational maps of quasi-projective varieties, so their domains of definition have no statement there"}
 Cho $\varphi : X \dashrightarrow Y$ là một ánh xạ hữu tỉ. Khi đó **miền xác định của ánh xạ hữu tỉ** này là hợp của các tập mở $U$ của *mọi* cặp $(U, \varphi_U)$ trong lớp của nó. Ta viết $\operatorname{dom} \varphi$.
 :::
 
@@ -28,13 +28,13 @@ Cho $X = V(xw - yz) \subseteq \mathbb{A}^4$, là bất khả quy: đa thức $xw
 
 ## Trường hàm
 
-::: definition def:mrat-function-field (Trường hàm)
+::: definition def:mrat-function-field (Trường hàm) {lean="none: Mathlib has no rational functions on a quasi-projective variety, so the function field as a set of classes of functions is not there"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy. Khi đó **trường hàm của đa tạp** $X$ là tập $k(X)$ các hàm hữu tỉ trên $X$, với tổng và tích của các hàm.
 :::
 
 Nó là một trường: nếu $f \ne 0$ thì $1/f$ là chính quy trên tập mở khác rỗng nơi $f$ là chính quy và khác $0$. Theo phần 3 của mệnh đề tiếp theo ta có thể tính $k(X)$ trên một tập mở afin.
 
-::: proposition prop:mrat-function-field (Tính trường hàm)
+::: proposition prop:mrat-function-field (Tính trường hàm) {lean="none: Mathlib has no function field of a quasi-projective variety, so its identification with the field of fractions of k[X] has no statement there"}
 1. Nếu $X$ là afin và bất khả quy thì $k(X)$ là trường các thương của $k[X]$.
 2. Nếu $X \subseteq \mathbb{P}^n$ là bất khả quy và xạ ảnh thì $k(X)$ là tập các thương $G/H$ của các dạng cùng bậc với $H \notin I(X)$, trong đó $G/H = G'/H'$ nếu $GH' - G'H \in I(X)$.
 3. Nếu $X$ là bất khả quy và tựa xạ ảnh và $U \subseteq X$ là mở và khác rỗng thì $k(U) = k(X)$.
@@ -52,13 +52,13 @@ Vậy $k(\mathbb{A}^n) = k(\mathbb{P}^n) = k(x_1, \dots, x_n)$, với $x_i/x_0$ 
 
 Không phải lúc nào cũng hợp được các ánh xạ hữu tỉ, vì ảnh của ánh xạ thứ nhất có thể nằm ngoài miền xác định của ánh xạ thứ hai. Một ánh xạ có ảnh trù mật không gặp vấn đề này.
 
-::: definition def:mrat-dominant (Ánh xạ hữu tỉ trội)
+::: definition def:mrat-dominant (Ánh xạ hữu tỉ trội) {lean="none: Mathlib has no rational maps of quasi-projective varieties, so dominant rational maps have no statement there"}
 Một ánh xạ hữu tỉ $\varphi : X \dashrightarrow Y$ là một **ánh xạ hữu tỉ trội** nếu ảnh của $\operatorname{dom} \varphi$ trù mật trong $Y$.
 :::
 
 Nếu $X$ bất khả quy và $\varphi$ trội thì $Y$ bất khả quy, vì nó là bao đóng của một tập bất khả quy. Với một ánh xạ hữu tỉ $\psi : Y \dashrightarrow Z$ ảnh của $\varphi$ gặp $\operatorname{dom} \psi$. Vậy hợp $\psi \circ \varphi$ xác định trên một tập con mở khác rỗng của $X$. Nếu $\psi$ cũng trội thì $\psi \circ \varphi$ cũng vậy. Lý do là ảnh của $\varphi$ gặp tập mở $\operatorname{dom} \psi$ trong một tập con trù mật, và ánh xạ liên tục $\psi$ chuyển nó thành một tập con trù mật của $Z$. Nói riêng một hàm hữu tỉ $g$ trên $Y$ có một kéo lùi $\varphi^*g = g \circ \varphi$ trong $k(X)$. Điều này cho một đồng cấu $k$-đại số $\varphi^* : k(Y) \to k(X)$. Nó là đơn ánh, vì $k(Y)$ là một trường.
 
-::: theorem thm:mrat-function-fields (Ánh xạ hữu tỉ và trường hàm)
+::: theorem thm:mrat-function-fields (Ánh xạ hữu tỉ và trường hàm) {lean="none: Mathlib has no rational maps and no function fields of quasi-projective varieties, so the bijection with homomorphisms of fields has no statement there"}
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh bất khả quy. Ánh xạ $\varphi \mapsto \varphi^*$ là một song ánh từ các ánh xạ hữu tỉ trội $X \dashrightarrow Y$ đến các đồng cấu $k$-đại số $k(Y) \to k(X)$. Nó thỏa mãn $(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$.
 :::
 
@@ -82,11 +82,11 @@ Các ánh xạ hữu tỉ trội $X \dashrightarrow Y \dashrightarrow Z$ và cá
 
 ## Đa tạp song hữu tỉ
 
-::: definition def:mrat-birational (Tương đương song hữu tỉ)
+::: definition def:mrat-birational (Tương đương song hữu tỉ) {lean="none: Mathlib has no rational maps of quasi-projective varieties and no composition of them, so birational equivalences have no statement there"}
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh bất khả quy. Một **tương đương song hữu tỉ** là một ánh xạ hữu tỉ trội $\varphi : X \dashrightarrow Y$ sao cho có một ánh xạ hữu tỉ trội $\psi : Y \dashrightarrow X$ với $\psi \circ \varphi = \mathrm{id}_X$ và $\varphi \circ \psi = \mathrm{id}_Y$ với tư cách các ánh xạ hữu tỉ. Nếu có một ánh xạ như vậy thì $X$ và $Y$ là *song hữu tỉ*.
 :::
 
-::: corollary cor:mrat-birational (Ba cách để song hữu tỉ)
+::: corollary cor:mrat-birational (Ba cách để song hữu tỉ) {lean="none: Mathlib has no rational maps and no function fields of quasi-projective varieties, so the three conditions have no statement there"}
 Với các đa tạp tựa xạ ảnh bất khả quy $X$ và $Y$ các điều sau là tương đương.
 
 1. $X$ và $Y$ là song hữu tỉ.

@@ -30,7 +30,7 @@ The sum is finite, since the zeros and poles of $f$ have no limit point by @prop
 $$ \operatorname{div}(fg) = \operatorname{div} f + \operatorname{div} g , \qquad \operatorname{div}(1/f) = - \operatorname{div} f . $$ {#eq:divl-div-product}
 So the principal divisors form a subgroup of $\operatorname{Div}(X)$.
 
-::: theorem thm:divl-principal-degree (Principal divisors have degree 0)
+::: theorem thm:divl-principal-degree (Principal divisors have degree 0) {lean="none: the proof uses the degree of a holomorphic map between compact surfaces, which Mathlib does not have"}
 Let $f$ and $g$ be nonzero meromorphic functions on the compact Riemann surface $X$.
 
 1. $\deg(\operatorname{div} f) = 0$.
@@ -62,7 +62,7 @@ By @thm:hodg-functions-exist there is a nonconstant meromorphic function $f$ on 
 
 ## The classes on the sphere
 
-::: proposition prop:divl-sphere-classes (Divisor classes on the sphere)
+::: proposition prop:divl-sphere-classes (Divisor classes on the sphere) {lean="none: divisors on the Riemann sphere need the sphere as a complex manifold, which Mathlib does not have"}
 Two divisors on $\mathbb{P}^1$ are linearly equivalent if and only if they have the same degree. So the degree is an isomorphism $\operatorname{Cl}(\mathbb{P}^1) \to \mathbb{Z}$.
 :::
 
@@ -76,7 +76,7 @@ So each divisor of degree $d$ on $\mathbb{P}^1$ is equivalent to $d \, \infty$. 
 
 On $X = \mathbb{C}/\Lambda$ points can be added. The sum of a divisor $D = \sum_a n_a \, [a]$ is the point $S(D) = \sum_a n_a a$ of $\mathbb{C}/\Lambda$.
 
-::: proposition prop:divl-torus-classes (Divisor classes on a torus)
+::: proposition prop:divl-torus-classes (Divisor classes on a torus) {lean="none: the proof needs the sum of the zeros minus the poles of an elliptic function, which Mathlib does not have"}
 A divisor $D$ on $\mathbb{C}/\Lambda$ is principal if and only if $\deg D = 0$ and $S(D) = 0$ in $\mathbb{C}/\Lambda$. The map
 $$ \mathbb{C}/\Lambda \to \operatorname{Cl}^0(\mathbb{C}/\Lambda) , \qquad a \mapsto \text{class of } [a] - [0] , $$ {#eq:divl-torus-classes}
 is an isomorphism of groups.

@@ -1,7 +1,7 @@
 ---
 title: "Các tập đóng"
 source: content/G7-algebraic-varieties/01-affine-varieties/02-avar-topology.md
-source_hash: "5cb1af14"
+source_hash: "7029fd34"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Cho $V(J) \subseteq \mathbb{A}^1$. Iđêan $J$ của $k[x]$ được sinh bởi 
 
 Trong mặt phẳng, ngoài các tập hữu hạn còn có các đường cong, và không còn gì khác (@fig:avar-closed-sets).
 
-::: proposition prop:avar-plane-closed (Các tập đóng của mặt phẳng)
+::: proposition prop:avar-plane-closed (Các tập đóng của mặt phẳng) {lean="none: Mathlib has no finiteness of V(f, g) for coprime f, g in k[x, y], which needs resultants or Bezout for plane curves"}
 1. Cho $f, g \in k[x, y]$ không có nhân tử chung nào ngoài các hằng số. Khi đó $V(f, g)$ là một tập hữu hạn.
 2. Mọi tập đóng trong $\mathbb{A}^2$ khác $\mathbb{A}^2$ là hợp của một tập hữu hạn và một tập $V(d)$ với $d \in k[x, y]$, $d \neq 0$.
 :::
@@ -59,7 +59,7 @@ Một đa tạp afin $X$ là một **đa tạp bất khả quy** nếu nó là m
 
 Đây là A7, @def:prsp-irreducible, cho tôpô Zariski. Một đường thẳng là bất khả quy, còn hai trục $V(xy) = V(x) \cup V(y)$ thì không.
 
-::: proposition prop:avar-dense (Các tập mở là trù mật)
+::: proposition prop:avar-dense (Các tập mở là trù mật) {lean="none: the Lean files state the Zariski topology, but Mathlib has no irreducibility of k^n in it as a set of points, nor the density of open sets in an irreducible variety in this form"}
 1. $\mathbb{A}^n$ là bất khả quy với mọi $n \geq 0$.
 2. Cho $X$ là một đa tạp bất khả quy và $U \subseteq X$ mở và khác rỗng. Khi đó $U$ trù mật trong $X$, và $U$ là bất khả quy. Hai tập con mở khác rỗng bất kỳ của $X$ cắt nhau.
 3. Cho $X$ và $U$ như trong phần 2. Một đa thức triệt tiêu trên $U$ thì triệt tiêu trên $X$.

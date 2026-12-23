@@ -89,13 +89,13 @@ A uniformizer of $K$ is $\pi$, and a uniformizer of $L$ is $\Pi$. The residue fi
 
 For a Galois extension with the group $G$, the ramification groups are $G_i$ in the lower numbering and $G^v$ in the upper numbering. The numbering is that of Serre's *Local Fields*: $G_0$ is the inertia group. The different is $\mathfrak{D}_{L/K}$ and the discriminant is $\mathfrak{d}_{L/K}$, as in T2.
 
-$\langle a_1, \ldots, a_n \rangle$ is the quadratic form $a_1x_1^2 + \cdots + a_nx_n^2$. The Hilbert symbol is $(a, b)$, and $(a, b)_v$ is the symbol at the place $v$ of $\mathbb{Q}$, where $v$ is a prime or $\infty$. The Hasse invariant is the product of the symbols $(a_i, a_j)$ over $i < j$. Some books take $i \le j$ and get another sign, so check the convention before you compare.
+$\langle a_1, \ldots, a_n \rangle$ is the quadratic form $a_1x_1^2 + \cdots + a_nx_n^2$. The Hilbert symbol is $(a, b)$, and $(a, b)_v$ is the symbol at the place $v$ of $\mathbb{Q}$, where $v$ is a prime or $\infty$. The Hasse invariant is the product of the symbols $(a_i, a_j)$ over $i < j$. Some books take $i \le j$ and can get another sign, so check the convention before you compare.
 
 A reference such as "T2, Section 11.4" points to a section of T2.
 
 ## The five parts
 
-Part I, Chapters 1 to 4, studies one complete field. Chapter 1 finds the absolute values of a field and proves that different ones are independent. Chapter 2 completes a field and says which fields are local fields. Chapter 3 lifts solutions and factorizations from the residue field. Chapter 4 describes the units and lists all local fields.
+Part I, Chapters 1 to 4, studies one complete field. Chapter 1 finds the absolute values of a field and proves that inequivalent ones are independent. Chapter 2 completes a field and says which fields are local fields. Chapter 3 lifts solutions and factorizations from the residue field. Chapter 4 describes the units and lists all local fields.
 
 Part II, Chapters 5 and 6, goes to finite extensions. Chapter 5 extends the absolute value and reads the sizes of the roots of a polynomial from its Newton polygon. Chapter 6 splits an extension in an unramified part, a tame part and a wild part.
 

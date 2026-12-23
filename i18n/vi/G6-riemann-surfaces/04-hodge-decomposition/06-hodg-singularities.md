@@ -1,7 +1,7 @@
 ---
 title: "Vi phân có các kỳ dị cho trước"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/06-hodg-singularities.md
-source_hash: "85f5460b"
+source_hash: "408706a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cách dựng với $n = 1$ trên xuyến vuông, dọc theo một đường nằ
 
 ## Cực điểm không có thặng dư
 
-::: theorem thm:hodg-singularities (Vi phân có các kỳ dị cho trước)
+::: theorem thm:hodg-singularities (Vi phân có các kỳ dị cho trước) {lean="none: chứng minh cần phân tích Hodge trên một mặt và bổ đề về thế vị lôgarit, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann, compact hoặc không.
 
 1. Cho $p \in X$, cho $z$ là một bản đồ tại $p$ với $z(p) = 0$, và cho $n \ge 1$. Có một hàm trơn $v$ trên $X \setminus \{ p \}$ sao cho $\tau = dv$ là một vi phân điều hòa, $\tau - d(z^{-n})$ thác triển được thành một vi phân điều hòa gần $p$, và $\tau$ có chuẩn hữu hạn bên ngoài mỗi lân cận của $p$.

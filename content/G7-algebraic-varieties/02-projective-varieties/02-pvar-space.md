@@ -42,7 +42,7 @@ The equation $x^2 = yz$ does not change its truth when we multiply $x$, $y$ and 
 
 For a subspace $W$ of $k^{n + 1}$ of dimension $r + 1$, the points of $\mathbb{P}^n$ that lie in $W$ form a *linear subspace* of $\mathbb{P}^n$ of dimension $r$. We write $\mathbb{P}(W)$ for it. It is a copy of $\mathbb{P}^r$: a basis of $W$ gives homogeneous coordinates. For $r = 0, 1, 2$ it is a point, a line and a plane, and for $r = n - 1$ a hyperplane, the zero set of one nonzero linear form. The empty set is $\mathbb{P}(0)$, of dimension $-1$. Two different points $[a]$ and $[b]$ lie on exactly one line, the line $\mathbb{P}(\operatorname{span}(a, b))$. Its points are $[sa + tb]$ with $(s, t) \ne (0, 0)$.
 
-::: proposition prop:pvar-linear (Linear subspaces meet)
+::: proposition prop:pvar-linear (Linear subspaces meet) {lean="none: Mathlib has the dimension formula for subspaces, but no linear subspaces of P^n with the projective dimension and the line through a point that meets two of them"}
 Let $L$ and $M$ be linear subspaces of $\mathbb{P}^n$ of dimensions $r$ and $s$.
 
 1. If $r + s \ge n$, then $L \cap M$ is a linear subspace of dimension at least $r + s - n$. In particular it is not empty.

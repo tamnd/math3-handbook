@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp Jacobi"
 source: content/G6-riemann-surfaces/07-abel-jacobi/04-ajac-jacobian.md
-source_hash: "0bad924a"
+source_hash: "b598b2c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này chứng minh rằng các vectơ chu kỳ lập thành một lưới, 
 
 Cho $X$ là một mặt Riemann compact giống $g$ và $\omega_1, \dots, \omega_g$ là một cơ sở của $\Omega(X)$. Với một lớp $c \in H_1(X, \mathbb{Z})$, đặt $\Pi(c) = \big( \int_c \omega_1, \dots, \int_c \omega_g \big) \in \mathbb{C}^g$. Tập $\Lambda = \{ \Pi(c) : c \in H_1(X, \mathbb{Z}) \}$ là một nhóm con của $\mathbb{C}^g$. Một *lưới* trong $\mathbb{C}^g$ là một nhóm con $\mathbb{Z} v_1 + \dots + \mathbb{Z} v_{2g}$, trong đó $v_1, \dots, v_{2g}$ độc lập tuyến tính trên $\mathbb{R}$.
 
-::: theorem thm:ajac-lattice (Lưới chu kỳ)
+::: theorem thm:ajac-lattice (Lưới chu kỳ) {lean="none: chứng minh dùng ma trận chu kỳ và các hệ thức song tuyến Riemann, mà Mathlib không có"}
 Tập $\Lambda$ là một lưới trong $\mathbb{C}^g$, và $\Pi \colon H_1(X, \mathbb{Z}) \to \Lambda$ là một đẳng cấu. Nếu $\omega_1, \dots, \omega_g$ là cơ sở chuẩn hóa ứng với một cơ sở đồng điều chính tắc có ma trận chu kỳ $Z$ thì $\Lambda = \mathbb{Z}^g + Z \mathbb{Z}^g$.
 :::
 
@@ -24,13 +24,13 @@ Trong cơ sở chuẩn hóa, $\Pi(a_k) = (\delta_{k1}, \dots, \delta_{kg})$ là 
 
 ## Đa tạp Jacobi và ánh xạ vào nó
 
-::: definition def:ajac-jacobian (Đa tạp Jacobi)
+::: definition def:ajac-jacobian (Đa tạp Jacobi) {lean="none: định nghĩa dùng lưới các chu kỳ của các vi phân chỉnh hình, mà Mathlib không có"}
 **Jacobi của một mặt Riemann compact** $X$ là nhóm thương $\operatorname{Jac} X = \mathbb{C}^g / \Lambda$. Nó còn được gọi là đa tạp Jacobi của $X$.
 :::
 
 Là một nhóm Lie thực, $\operatorname{Jac} X \cong \mathbb{R}^{2g}/\mathbb{Z}^{2g}$ compact và liên thông. Các quả cầu nhỏ trong $\mathbb{C}^g$ được ánh xạ đơn ánh vào $\operatorname{Jac} X$. Các ánh xạ ngược của chúng là các bản đồ, và các phép đổi bản đồ là phép tịnh tiến theo các phần tử của $\Lambda$. Vậy $\operatorname{Jac} X$ là một đa tạp phức số chiều $g$, và các phép toán nhóm là chỉnh hình. Ánh xạ thương $\mathbb{C}^g \to \operatorname{Jac} X$ là một ánh xạ phủ. Một cơ sở khác của $\Omega(X)$ biến đổi $\mathbb{C}^g$ bởi một ánh xạ tuyến tính khả nghịch chuyển lưới cũ thành lưới mới. Vì vậy các đa tạp Jacobi ứng với hai cơ sở đẳng cấu với nhau như các nhóm Lie phức. Khi $g = 0$, đa tạp Jacobi là một điểm.
 
-::: definition def:ajac-abel-jacobi (Ánh xạ Abel-Jacobi)
+::: definition def:ajac-abel-jacobi (Ánh xạ Abel-Jacobi) {lean="none: định nghĩa lấy tích phân các vi phân chỉnh hình dọc các đường trên mặt, và Mathlib không có dạng vi phân trên đa tạp"}
 Cho $p_0 \in X$. **Ánh xạ Abel-Jacobi của một mặt Riemann** $X$ với điểm gốc $p_0$ là
 $$ A \colon X \to \operatorname{Jac} X , \qquad A(p) = \Big( \int_{p_0}^p \omega_1 , \dots , \int_{p_0}^p \omega_g \Big) \bmod \Lambda , $$ {#eq:ajac-abel-jacobi}
 trong đó cả $g$ tích phân dùng cùng một đường đi. Với một ước $D = \sum_p n_p \, p$ trên $X$, đặt $A(D) = \sum_p n_p A(p)$.
@@ -45,7 +45,7 @@ Trong một bản đồ $z$ trên một đĩa quanh $p$, viết $\omega_j = h_j(
 $$ \big( h_1(p), \dots, h_g(p) \big) . $$ {#eq:ajac-derivative}
 Nếu $g \geq 1$ thì có một vi phân chỉnh hình khác $0$ tại $p$ (@prop:rroc-canonical), nên vectơ này khác $0$. Một ánh xạ chỉnh hình từ một mặt Riemann vào một đa tạp phức là một *phép dìm* nếu đạo hàm của nó khác $0$ tại mọi điểm. Vậy khi $g \geq 1$, ánh xạ Abel-Jacobi là một phép dìm.
 
-::: proposition prop:ajac-torus-period (Xuyến)
+::: proposition prop:ajac-torus-period (Xuyến) {lean="none: phát biểu dùng một cơ sở đồng điều chính tắc và ánh xạ Abel-Jacobi, mà Mathlib không có"}
 Cho $\operatorname{Im} \tau > 0$, cho $X = \mathbb{C}/(\mathbb{Z} + \tau\mathbb{Z})$ và cho $a$ và $b$ là các lớp của các đường đi $t \mapsto [t]$ và $t \mapsto [t\tau]$, $0 \leq t \leq 1$. Khi đó $a, b$ là một cơ sở đồng điều chính tắc, $dz$ là cơ sở chuẩn hóa của $\Omega(X)$, và $Z = (\tau)$. Đa tạp Jacobi của $X$ là $X$, và $A(p) = p - p_0$.
 :::
 

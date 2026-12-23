@@ -6,7 +6,7 @@ title: Changes of coordinates and quadrics
 
 An invertible matrix $A$ of size $n + 1$ carries lines through $0$ to lines through $0$. So it gives a bijection $[a] \mapsto [Aa]$ of $\mathbb{P}^n$, which we call a *projective map* or a *change of coordinates*.
 
-::: lemma lem:pvar-pgl (Equal projective maps)
+::: lemma lem:pvar-pgl (Equal projective maps) {lean="none: Mathlib has the projective linear group as a quotient of GL by the scalars, but not the action of a matrix on Projectivization with this criterion"}
 Two invertible matrices $A$ and $B$ give the same projective map of $\mathbb{P}^n$ exactly when $B = \lambda A$ for some $\lambda \ne 0$ in $k$.
 :::
 
@@ -24,7 +24,7 @@ The projective map $[x : y : z] \mapsto [y : z : x]$ carries the curve $x^2 = yz
 
 Let $\operatorname{char} k \ne 2$. A form $Q$ of degree $2$ in $x_0, \dots, x_n$ is $Q(x) = x^{\mathsf T}Mx$ for exactly one symmetric matrix $M$: the entry $m_{ii}$ is the coefficient of $x_i^2$, and $m_{ij}$ is half the coefficient of $x_ix_j$ (A2, @thm:form-polarization). The *rank* of $Q$ is the rank of $M$. A change of coordinates replaces $M$ by a [[congruent-matrices|congruent matrix]] $P^{\mathsf T}MP$, so it does not change the rank.
 
-::: theorem thm:pvar-quadrics (Quadrics by rank)
+::: theorem thm:pvar-quadrics (Quadrics by rank) {lean="none: Mathlib has the diagonalization of quadratic forms, but not the normal form x_0^2 + ... + x_(r-1)^2 over an algebraically closed field with the classes of quadrics in P^n"}
 Let $k$ be algebraically closed with $\operatorname{char} k \ne 2$. Let $n \ge 1$, and let $Q$ be a nonzero form of degree $2$ on $\mathbb{P}^n$, of rank $r$.
 
 1. There is an invertible matrix $P$ with $Q(Px) = x_0^2 + x_1^2 + \dots + x_{r - 1}^2$.
@@ -54,7 +54,7 @@ Let $Q = x^2 + 2xy + 4yz - 4z^2$. Complete the square: $Q = (x + y)^2 - y^2 + 4y
 
 By @thm:pvar-quadrics all conics of rank $3$ are projectively equivalent when $\operatorname{char} k \ne 2$. This answers the question of Section 1. The closures of an ellipse, a parabola and a hyperbola over $\mathbb{C}$ are one curve, seen in three pieces. A good equation for it is $xz = y^2$, because it comes with a list of all its points.
 
-::: proposition prop:pvar-conic-line (The conic as a line)
+::: proposition prop:pvar-conic-line (The conic as a line) {lean="none: the bijection from P^1 to the conic xz = y^2 is a computation with representatives in Projectivization that Mathlib does not give as a short proof"}
 The map $[s : t] \mapsto [s^2 : st : t^2]$ is a bijection from $\mathbb{P}^1$ to the conic $V(xz - y^2)$ in $\mathbb{P}^2$. This holds over every field.
 :::
 

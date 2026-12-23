@@ -4,7 +4,7 @@ title: Rational varieties
 
 The points of $\mathbb{P}^n$ are easy to list. If a variety is birational to $\mathbb{P}^n$, then almost all its points can be listed by $n$ free parameters, as for the circle.
 
-::: definition def:mrat-rational-variety (Rational variety)
+::: definition def:mrat-rational-variety (Rational variety) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so rational varieties have no statement there"}
 An irreducible quasi-projective variety $X$ is a **rational variety** if it is birational to $\mathbb{P}^n$ for some $n \ge 0$. By @cor:mrat-birational this means that $k(X)$ is a purely transcendental extension $k(t_1, \dots, t_n)$ of $k$.
 :::
 
@@ -12,7 +12,7 @@ An irreducible quasi-projective variety $X$ is a **rational variety** if it is b
 
 The lines through one point of a circle find all other points. For a quadric in space we do the same (@fig:mrat-projection).
 
-::: proposition prop:mrat-quadric (Irreducible quadrics are rational)
+::: proposition prop:mrat-quadric (Irreducible quadrics are rational) {lean="none: Mathlib has no birational equivalence of quasi-projective varieties, so the rationality of a quadric has no statement there"}
 Let $\operatorname{char} k \ne 2$, and let $X \subseteq \mathbb{P}^n$ be a quadric of rank $r \ge 3$. Then $X$ is irreducible, and it is birational to $\mathbb{P}^{n - 1}$.
 :::
 
@@ -112,7 +112,7 @@ For $\mathbb{P}^n$ the answer decides the domain: since $S$ has unique factoriza
 
 A variety $X$ is *unirational* if there is a dominant rational map $\mathbb{P}^n \dashrightarrow X$ for some $n$. For $n = 1$ this is no more general than rational.
 
-::: corollary cor:mrat-luroth (Curves with a map from the line)
+::: corollary cor:mrat-luroth (Curves with a map from the line) {lean="none: Mathlib has Luroth's theorem only for fields, not for rational maps from P^1 to a variety"}
 Let $X$ be an irreducible quasi-projective variety that is not a point. If there is a dominant rational map $\mathbb{P}^1 \dashrightarrow X$, then $X$ is birational to $\mathbb{P}^1$.
 :::
 
@@ -124,13 +124,13 @@ By @thm:mrat-function-fields there is a homomorphism $k(X) \to k(\mathbb{P}^1) =
 
 The nodal cubic $y^2 = x^3 + x^2$ has the parametrization $(t^2 - 1, t^3 - t)$ (@prop:avar-node-points). The curve $y^2 = x^3 - x$ looks similar, but it has none.
 
-::: proposition prop:mrat-cubic-not-rational (A cubic that is not rational)
+::: proposition prop:mrat-cubic-not-rational (A cubic that is not rational) {lean="none: Mathlib has no rational maps to a curve, and the proof needs the four squares lemma for polynomials, which is not there either"}
 Let $\operatorname{char} k \ne 2$. The curve $X = V(y^2 - x^3 + x) \subseteq \mathbb{A}^2$ is irreducible, and it is not rational.
 :::
 
 The proof is Fermat's descent. It produces smaller solutions of an equation from larger ones, with polynomials in the place of integers. The degree measures the size.
 
-::: lemma lem:mrat-four-squares (Four squares in a pencil)
+::: lemma lem:mrat-four-squares (Four squares in a pencil) {lean="none: the descent argument with square roots in k[t] and the degrees of p and q is a long proof that Mathlib does not give"}
 Let $\operatorname{char} k \ne 2$, and let $p, q \in k[t]$ be coprime. Suppose that $\lambda p + \mu q$ is a square in $k[t]$ for four different points $[\lambda : \mu] \in \mathbb{P}^1$. Then $p$ and $q$ are constant.
 :::
 
