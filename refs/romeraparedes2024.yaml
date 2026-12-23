@@ -1,0 +1,12 @@
+key: romeraparedes2024
+type: article
+authors: [Bernardino Romera-Paredes, Mohammadamin Barekatain, Alexander Novikov, Matej Balog, M. Pawan Kumar, Emilien Dupont, Francisco J. R. Ruiz, Jordan S. Ellenberg, Pengming Wang, Omar Fawzi, Pushmeet Kohli, Alhussein Fawzi]
+title: "Mathematical discoveries from program search with large language models"
+journal: Nature
+volume: 625
+number: 7995
+year: 2024
+pages: "468-475"
+doi: 10.1038/s41586-023-06924-6
+open: true
+note: Among other results, a new lower bound for the growth rate of cap sets, found with a computer search over programs.
