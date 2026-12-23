@@ -1,7 +1,7 @@
 ---
 title: "Số đạo hàm này là cần thiết"
 source: content/G9-differential-topology/01-sard-theorem/05-msrd-sharp.md
-source_hash: "ef292564"
+source_hash: "6f77e394"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các độ dốc tiến tới $0$. Nhân tử $1/(n + 1)$ trong $\ell_n$ có hai
 
 Thương $s_{n+1}/s_n = \frac{2(n + 3)}{3(n + 1)}$ lớn hơn $1$ khi $n < 3$, bằng $1$ khi $n = 3$ và nhỏ hơn $1$ khi $n > 3$. Vậy độ dốc lớn nhất là $s_3 = s_4 = 160/81$.
 
-::: lemma lem:msrd-cantor-function (Một hàm đi lên trên một tập Cantor)
+::: lemma lem:msrd-cantor-function (Một hàm đi lên trên một tập Cantor) {lean="none: Mathlib có tập Cantor, nhưng không có hàm nào thuộc loại này"}
 Có một hàm tăng $g \colon \mathbb{R} \to [0, 1]$ thuộc lớp $C^1$ với $g(C) = K$ và $g'(x) = 0$ với mỗi $x \in C$.
 :::
 
@@ -48,7 +48,7 @@ Hàm $g$ giữa hai tập Cantor. Các thanh dưới trục ngang là các kho�
 
 ## Một hàm trên mặt phẳng
 
-::: theorem thm:msrd-whitney-example (Trên mặt phẳng, một đạo hàm là không đủ)
+::: theorem thm:msrd-whitney-example (Trên mặt phẳng, một đạo hàm là không đủ) {lean="none: Mathlib không có ví dụ nào thuộc loại này"}
 Hàm $f(x, y) = g(x) + g(y)$ trên $\mathbb{R}^2$ thuộc lớp $C^1$. Mỗi điểm của $C \times C$ là điểm tới hạn, và $f(C \times C) = [0, 2]$. Vậy tập các giá trị tới hạn của $f$ không có độ đo không.
 :::
 

@@ -20,7 +20,7 @@ The slopes go to $0$. The factor $1/(n + 1)$ in $\ell_n$ has two effects: $C$ ha
 
 The quotient $s_{n+1}/s_n = \frac{2(n + 3)}{3(n + 1)}$ is more than $1$ for $n < 3$, equal to $1$ for $n = 3$ and less than $1$ for $n > 3$. So the largest slope is $s_3 = s_4 = 160/81$.
 
-::: lemma lem:msrd-cantor-function (A function that climbs on a Cantor set)
+::: lemma lem:msrd-cantor-function (A function that climbs on a Cantor set) {lean="none: Mathlib has the Cantor set, and no function of this kind"}
 There is an increasing function $g \colon \mathbb{R} \to [0, 1]$ of class $C^1$ with $g(C) = K$ and $g'(x) = 0$ for each $x \in C$.
 :::
 
@@ -44,7 +44,7 @@ The function $g$ between two Cantor sets. The bars under the horizontal axis are
 
 ## A function on the plane
 
-::: theorem thm:msrd-whitney-example (One derivative is not enough on the plane)
+::: theorem thm:msrd-whitney-example (One derivative is not enough on the plane) {lean="none: Mathlib has no example of this kind"}
 The function $f(x, y) = g(x) + g(y)$ on $\mathbb{R}^2$ is of class $C^1$. Each point of $C \times C$ is critical, and $f(C \times C) = [0, 2]$. So the critical values of $f$ do not have measure zero.
 :::
 

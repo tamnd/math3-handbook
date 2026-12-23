@@ -1,7 +1,7 @@
 ---
 title: "Tập nhỏ và ánh xạ Cᵏ"
 source: content/G9-differential-topology/01-sard-theorem/02-msrd-small-sets.md
-source_hash: "895dc368"
+source_hash: "a23cd711"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ G4 phát biểu sự kiện thứ hai cho các ánh xạ trơn (@prop:pou-mini-s
 
 ## Các lát cắt
 
-::: lemma lem:msrd-slices (Lát cắt theo nhiều biến)
+::: lemma lem:msrd-slices (Lát cắt theo nhiều biến) {lean="MeasureTheory.Measure.measure_prod_null"}
 Cho $r, q \geq 1$, và cho $S \subseteq \mathbb{R}^r \times \mathbb{R}^q$ là hợp đếm được của các tập compact. Giả sử với mỗi $u \in \mathbb{R}^r$ lát cắt $S_u = \{ v : (u, v) \in S \}$ có độ đo không trong $\mathbb{R}^q$. Khi đó $S$ có độ đo không trong $\mathbb{R}^{r+q}$.
 :::
 
@@ -31,7 +31,7 @@ Một tập mở của $\mathbb{R}^m$ là hợp đếm được của các quả
 
 ## Phép đếm các khối lập phương
 
-::: lemma lem:msrd-cubes (Phép đếm các khối lập phương)
+::: lemma lem:msrd-cubes (Phép đếm các khối lập phương) {lean="none: Mathlib có một cận cho độ đo Hausdorff của ảnh qua một ánh xạ Hölder, nhưng không có phát biểu nào ở dạng này"}
 Cho $m, n, k \geq 1$ là các số nguyên với $kn \geq m$. Cho $A \subseteq \mathbb{R}^m$ là một tập bị chặn và $f \colon A \to \mathbb{R}^n$ là một ánh xạ. Giả sử với mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho
 $$ |f(x) - f(y)| \leq \varepsilon |x - y|^k \qquad \text{với mọi } x, y \in A \text{ mà } |x - y| < \delta . $$ {#eq:msrd-cubes}
 Khi đó $f(A)$ có độ đo không trong $\mathbb{R}^n$.
