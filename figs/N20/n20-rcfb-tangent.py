@@ -52,7 +52,6 @@ for r in RADII:
     main = np.linalg.norm(np.diff(arc(r), axis=0), axis=1).sum()
     SHARES.append(small / (small + main))
     assert 1.95 * r < main < 2.2 * r
-print(SHARES)
 assert SHARES[0] > 1.5 * SHARES[1] > 4 * SHARES[2] > 0
 assert max(abs(arc(r)[:, 1]).max() / r for r in RADII[1:]) < 0.2
 ALT = ("Three discs of the same size with the same center x. In (a) a curve bends upward on both sides of x and many small "

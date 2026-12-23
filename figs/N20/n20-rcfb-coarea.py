@@ -52,6 +52,7 @@ def draw(one, two):
     s = np.linspace(-math.pi / 2, math.pi / 2, 121)
     pts = [(math.sin(a), 2 * math.pi * math.cos(a)) for a in s]
     two.path(pts, color=None, closed=True, fill=tint("accent", 0.85), layer=1)
-    two.axes(-1, 1, 0, 7, xlabel="t", ylabel="", xticks=[-1, 1], yticks=[2 * math.pi], yticklabels=[r"2\pi"], over=0.15)
+    two.axes(-1, 1, 0, 7, xlabel="t", ylabel="", xticks=[-1, 1], over=0.15)
     two.path(pts, color="accent", width=1.3)
+    two.label((0, 2 * math.pi), r"2\pi", pos="above right", gap=3)
     two.label((0.42, 2.6), r"\pi^2", pos="center")
