@@ -3,7 +3,7 @@ title: Exercises
 ---
 
 ::: exercise exr:qfrm-multiplication {level=1}
-Let $(X, \mu)$ be a σ-finite measure space and $g \ge 0$ measurable. Let $q(u) = \int g |u|^2 \, d\mu$ on $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Show that $q$ is closed, and that its operator is $M_g$ on its maximal domain $\{ u : g u \in L^2 \}$. Show that $C = \{ u \in L^2 : u = 0 \text{ where } g > n, \text{ for some } n \}$ is a form core.
+Let $\mu$ be σ-finite on $X$ and $g \ge 0$ measurable. Let $q(u) = \int g |u|^2 \, d\mu$ on $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Show that $q$ is closed, and that its operator is $M_g$ on its maximal domain $\{ u : g u \in L^2 \}$. Show that $C = \{ u \in L^2 : u = 0 \text{ where } g > n, \text{ for some } n \}$ is a form core.
 :::
 
 ::: exercise exr:qfrm-c1-closure {level=1}
@@ -37,7 +37,7 @@ For real $\alpha$, let $q(u) = \int_0^\infty |u'|^2 + \alpha |u(0)|^2$ on $H^1(0
 :::
 
 ::: exercise exr:qfrm-form-sum {level=2}
-Let $q_1$ and $q_2$ be closed forms bounded below by $m_1$ and $m_2$. Show that $q = q_1 + q_2$ on $Q(q_1) \cap Q(q_2)$ is closed and bounded below by $m_1 + m_2$. If $Q(q_1) \cap Q(q_2)$ is dense, the operator of $q$ is the *form sum* $A_1 \dotplus A_2$ of the operators $A_1$ and $A_2$ of $q_1$ and $q_2$. Show that $A_1 + A_2 \subset A_1 \dotplus A_2$. Let $V \ge 0$ be a measurable function on $\mathbb{R}^n$ that is integrable on bounded sets. Show that $-\Delta \dotplus M_V$ is defined, although $D(-\Delta) \cap D(M_V)$ may be $\{0\}$.
+Let $q_1 \ge m_1$ and $q_2 \ge m_2$ be closed forms with operators $A_1$ and $A_2$. Show that $q = q_1 + q_2$ on $Q(q_1) \cap Q(q_2)$ is closed and bounded below by $m_1 + m_2$. If $Q(q_1) \cap Q(q_2)$ is dense, the operator of $q$ is the *form sum* $A_1 \dotplus A_2$. Show that $A_1 + A_2 \subset A_1 \dotplus A_2$. Let $V \ge 0$ be a measurable function on $\mathbb{R}^n$ that is integrable on bounded sets. Show that $-\Delta \dotplus M_V$ is defined, although $D(-\Delta) \cap D(M_V)$ may be $\{0\}$.
 :::
 
 ::: exercise exr:qfrm-ball {level=3}
@@ -89,7 +89,7 @@ Let `V` be a real Hilbert space and `B : V →L[ℝ] V →L[ℝ] ℝ` a bounded 
 
 ## Talk about it
 
-- Explain to a classmate why a form needs fewer derivatives than its operator, and why this makes forms the natural way to set boundary conditions.
-- The Dirichlet condition is in the form domain, and the Neumann condition comes out of the operator. Discuss which boundary conditions can be put into a form domain, and which ones must be natural.
-- The L-shape has a domain that is not in $H^2$, and its finite element eigenvalue converges slowly. Discuss how one could see the corner from the numbers only, without the exact value.
-- Project: build a `Grid` for the square $(-1, 1)^2$ with a slit from the center to the middle of one side, compute its first eigenvalue with `FirstEigenvalue`, and measure the rate. Which exponent replaces $\frac23$?
+- Explain to a classmate why a form needs fewer derivatives than its operator.
+- Which boundary conditions can be put into a form domain, and which ones must be natural?
+- How could one see the corner of the L-shape from the finite element numbers, without the exact value?
+- Project: build a `Grid` for the square $(-1, 1)^2$ with a slit from the center to the middle of one side, and measure the rate of `FirstEigenvalue`. Which exponent replaces $\frac23$?
