@@ -1,3 +1,4 @@
 # The labels of figs/N12/n12-trid-opening.py in Vietnamese.
 '(a)~the trace and its first terms': '(a)~vết và các số hạng đầu'
 '(b)~$\log_{10}$ of the errors': '(b)~$\log_{10}$ của các sai số'
+'$\log_{10} \mathrm{error}$': '$\log_{10} \text{sai số}$'

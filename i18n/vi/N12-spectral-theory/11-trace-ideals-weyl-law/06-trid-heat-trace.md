@@ -19,14 +19,14 @@ Với $t > 0$, $e^{t\Delta_U}$ thuộc lớp vết với $\operatorname{tr} e^{t
 Trên ảnh của phép chiếu phổ của $-\Delta_U$ ứng với $(-\infty, \lambda)$, $\lVert e^{t\Delta_U} u \rVert \ge e^{-t\lambda} \lVert u \rVert$. Một toán tử compact chỉ có thể bị chặn dưới như thế trên một không gian con hữu hạn chiều, nên ảnh này hữu hạn chiều, $\sigma_{ess}(-\Delta_U) = \emptyset$, và @cor:essp-compact-resolvent áp dụng được.
 :::
 
-Một cận dưới cần nhân của một hình lập phương. Trên $I = (-r, r)$, các hàm riêng là $\varphi_k(x) = r^{-1/2} \sin(k\pi (x + r)/(2r))$ với các trị riêng $(k\pi/(2r))^2$, và như trong @ex:spub-heat-interval, $e^{t\Delta_I}$ có nhân liên tục $p_I(t, x, y) = \sum_k e^{-t\lambda_k} \varphi_k(x) \varphi_k(y)$. Trên hình lập phương $Q = I^n$, các tích của các $\varphi_k$ là một cơ sở trực chuẩn gồm các hàm riêng (@lem:psv-cube), nên $p_Q(t, x, y) = \prod_i p_I(t, x_i, y_i)$.
+Để có một cận dưới, ta cần nhân nhiệt của một hình lập phương. Trên $I = (-r, r)$, các hàm riêng là $\varphi_k(x) = r^{-1/2} \sin(k\pi (x + r)/(2r))$ với các trị riêng $(k\pi/(2r))^2$, và như trong @ex:spub-heat-interval, $e^{t\Delta_I}$ có nhân liên tục $p_I(t, x, y) = \sum_k e^{-t\lambda_k} \varphi_k(x) \varphi_k(y)$. Trên hình lập phương $Q = I^n$, các tích của các $\varphi_k$ là một cơ sở trực chuẩn gồm các hàm riêng (@lem:psv-cube), nên $p_Q(t, x, y) = \prod_i p_I(t, x_i, y_i)$.
 
 ::: lemma lem:trid-interval-kernel (Nhân tại tâm của một hình lập phương)
 Ta có $p_I(t, 0, 0) = (4\pi t)^{-1/2} \sum_{j \in \mathbb{Z}} (-1)^j e^{-j^2 r^2/t}$, và $p_Q(t, 0, 0) \ge (4\pi t)^{-n/2} (1 - 2n e^{-r^2/t})$.
 :::
 
 ::: proof
-Vì $\varphi_k(0)^2$ bằng $1/r$ khi $k$ lẻ và bằng $0$ khi $k$ chẵn nên $p_I(t, 0, 0) = \frac{1}{2r} \sum_{k \text{ lẻ}} e^{-ak^2}$ với $a = \pi^2 t/(4r^2)$, tổng lấy trên mọi số lẻ $k \in \mathbb{Z}$. Tổng này là $\vartheta(a/\pi) - \vartheta(4a/\pi)$ với $\vartheta(s) = \sum_{m \in \mathbb{Z}} e^{-\pi m^2 s}$. Áp dụng @thm:psum-theta cho cả hai số hạng. Vì $\pi/a = 4r^2/t$ nên
+Vì $\varphi_k(0)^2$ bằng $1/r$ khi $k$ lẻ và bằng $0$ khi $k$ chẵn nên $p_I(t, 0, 0) = \frac{1}{2r} \sum_{k \text{ lẻ}} e^{-ak^2}$ với $a = \pi^2 t/(4r^2)$, tổng lấy trên mọi số lẻ $k \in \mathbb{Z}$. Tổng này là $\vartheta(a/\pi) - \vartheta(4a/\pi)$ với $\vartheta(s) = \sum_{m \in \mathbb{Z}} e^{-\pi m^2 s}$. Áp dụng @thm:psum-theta cho cả hai số hạng. Vì $\pi^2/a = 4r^2/t$ nên
 $$ \sum_{k \text{ lẻ}} e^{-ak^2} = \sqrt{\frac{\pi}{a}} \Big( \sum_{m} e^{-4m^2 r^2/t} - \frac12 \sum_{j} e^{-j^2 r^2/t} \Big) = \frac{r}{\sqrt{\pi t}} \sum_{j} (-1)^j e^{-j^2 r^2/t} , $$
 bởi vì tổng thứ nhất là phần của tổng thứ hai ứng với $j$ chẵn. Đây là công thức cần chứng minh. Tổng này là $1 - 2e^{-r^2/t} + 2(e^{-4r^2/t} - e^{-9r^2/t}) + \cdots$ với các số hạng giảm dần, nên nó ít nhất bằng $1 - 2e^{-r^2/t}$. Bất đẳng thức Bernoulli $(1 - s)^n \ge 1 - ns$ với $s \le 1$ chặn dưới $p_Q(t, 0, 0) = p_I(t, 0, 0)^n$; với $s > 1$, cận này âm nên vẫn đúng.
 :::
@@ -58,10 +58,10 @@ nhờ $|\{d < \rho\}| \le M\rho$ khi $\rho \le \rho_0$, $|\{d < \rho\}| \le |U|$
 :::
 
 ::: figure fig:trid-cubes {fig=n12-trid-cubes width=0.8}
-Một hình elip và, tại một số điểm $x$, hình vuông có tâm $x$ và nửa đường chéo $d(x)$. Đường nét đứt cách biên một khoảng $\sqrt{2t}$, với $t = 0.03$. Bên ngoài đường ấy, cận của @lem:trid-interval-kernel kém, trên một dải có độ đo khoảng $|\partial U| \sqrt{2t}$.
+Một hình elip và, tại một số điểm $x$, hình vuông có tâm $x$ và nửa đường chéo $d(x)$. Đường nét đứt cách biên một khoảng $\sqrt{2t}$, với $t = 0.03$. Bên ngoài đường ấy, tức là trên một dải có độ đo khoảng $|\partial U| \sqrt{2t}$, cận của @lem:trid-interval-kernel rất yếu.
 :::
 
-Với một miền phẳng có biên trơn từng khúc, $M$ xấp xỉ $|\partial U|$, và sai số có cùng bậc với số hạng thứ hai đúng $-|\partial U| / (8\sqrt{\pi t})$.
+Với một miền phẳng có biên trơn từng khúc, $M$ xấp xỉ $|\partial U|$, và sai số có cùng bậc với số hạng thứ hai thực sự $-|\partial U| / (8\sqrt{\pi t})$.
 
 ::: check chk:trid-heat-trace
 1. Với khoảng $(0, L)$, chứng minh rằng vết nhiệt không quá $L/\sqrt{4\pi t}$ với mọi $t > 0$.

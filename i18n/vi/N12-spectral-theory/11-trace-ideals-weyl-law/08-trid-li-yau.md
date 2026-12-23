@@ -30,7 +30,7 @@ $$ \sum_{k \le N} \lambda_k \ge \frac{n}{n + 2} \, 4\pi^2 \, \omega_n^{-2/n} \, 
 Đây là **bất đẳng thức Berezin-Li-Yau** [@liyau1983]; Berezin đã chứng minh một dạng đối ngẫu tương đương từ năm 1972 [@berezin1972] (@exr:trid-liyau1983). Hằng số này là tốt nhất: theo định luật Weyl, $\lambda_k \sim 4\pi^2 (k / (\omega_n |U|))^{2/n}$, và lấy tổng ta được @eq:trid-li-yau với $\sim$ thay cho $\ge$ (@fig:trid-li-yau).
 
 ::: figure fig:trid-li-yau {fig=n12-trid-li-yau width=0.95}
-Tổng $\sum_{k \le N} \lambda_k$ (nét liền) so với @eq:trid-li-yau (nét đứt): (a) $2N^2/\pi$ với hình vuông cạnh $\pi$, (b) $2N^2$ với hình tròn đơn vị.
+Tổng $\sum_{k \le N} \lambda_k$ (nét liền) so với @eq:trid-li-yau (nét đứt): (a) cận $2N^2/\pi$ với hình vuông cạnh $\pi$, (b) cận $2N^2$ với hình tròn đơn vị.
 :::
 
 Vì $\lambda_N$ ít nhất bằng trung bình cộng của $\lambda_1, \ldots, \lambda_N$ nên @eq:trid-li-yau chặn dưới $\lambda_N$ bởi $\frac{n}{n + 2}$ nhân với giá trị tiệm cận của nó theo định luật Weyl. Pólya phỏng đoán rằng có thể bỏ thừa số này:

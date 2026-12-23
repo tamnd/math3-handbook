@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các trị riêng Dirichlet của hình vuông $Q = (0, \pi)^2$ là các số $j^2 + k^2$ với $j, k \ge 1$ (@ex:qfrm-box). Đếm các trị riêng nhỏ hơn $\lambda$ chính là đếm các điểm nguyên trong một phần tư hình tròn, và số đếm này không có công thức đóng. Một số đếm được làm trơn thì có.
+Các trị riêng Dirichlet của hình vuông $Q = (0, \pi)^2$ là các số $j^2 + k^2$ với $j, k \ge 1$ (@ex:qfrm-box). Đếm các trị riêng nhỏ hơn $\lambda$ chính là đếm các điểm nguyên trong một phần tư hình tròn, và số đếm này không có công thức đóng. Số đếm đã được làm trơn thì có.
 
 ::: example ex:trid-square-trace (Vết nhiệt của hình vuông)
 Với $0 < t \le 1$,

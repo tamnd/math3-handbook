@@ -39,7 +39,7 @@ Hình tròn đơn vị. (a) Hàm đếm $N(\lambda)$ với $\lambda/4$ (nét đ�
 Cho $U$ là hợp của các hình tròn rời nhau $D_k$ có bán kính $1/k$ và tâm $(2k, 0)$, $k \ge 1$. Tập này không bị chặn, biên của nó có độ dài vô hạn, và $|U| = \sum_k \pi / k^2 = \pi^3/6$. Vậy @eq:trid-weyl cho $N(\lambda) \sim \pi^2 \lambda / 24$. Để kiểm tra trực tiếp điều này, nhận xét rằng $D_k$ có các trị riêng của $D_1$ nhân với $k^2$, nên $N_U(\lambda) = \sum_k N_{D_1}(\lambda / k^2)$. Theo @prop:trid-heat-upper với $t = 1/\mu$, $N_{D_1}(\mu) \le e^{t\mu} Z_{D_1}(t) \le e\mu/4$, nên các số hạng của $\sum_k N_{D_1}(\lambda/k^2)/\lambda$ không quá $e/(4k^2)$. Vì $N_{D_1}(\mu)/\mu \to 1/4$ nên định lý hội tụ bị trội cho $N_U(\lambda)/\lambda \to \sum_k 1/(4k^2) = \pi^2/24$.
 :::
 
-Với một miền bị chặn có biên trơn mà các quỹ đạo bi-a tuần hoàn lập thành một tập có độ đo không,
+Với một miền bị chặn có biên trơn mà trong đó các quỹ đạo bi-a tuần hoàn lập thành một tập có độ đo không,
 $$ N(\lambda) = \frac{\omega_n |U|}{(2\pi)^n} \lambda^{n/2} - \frac{\omega_{n-1} |\partial U|}{4 (2\pi)^{n-1}} \lambda^{(n-1)/2} + o(\lambda^{(n-1)/2}) , $$
 đây là một định lý của Ivrii [@ivrii1980]. Với hình tròn, số hạng thứ hai là $-\sqrt\lambda/2$, như trong @fig:trid-karamata.
 

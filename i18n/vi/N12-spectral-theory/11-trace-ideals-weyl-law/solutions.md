@@ -79,7 +79,7 @@ Với $s = \pi t/L^2$, $\sum_{k \ge 1} e^{-t\pi^2 k^2/L^2} = \frac12 (\vartheta(
 Viết $s_n = s_n(A)$. *Một cận.* Với $D$ compact và $M \ge 1$, đặt $\sigma_k = \sum_{m \le k} \langle x_m, D y_m \rangle$ và $\tau_k = \sum_{m \le k} s_m(D)$, nên $|\sigma_k| \le \tau_k$ theo @eq:trid-ky-fan-sup. Phép lấy tổng từng phần và $s_m - s_{m+1} \ge 0$ cho
 $$ \Big| \sum_{m \le M} s_m \langle x_m, D y_m \rangle \Big| = \Big| \sum_{m < M} (s_m - s_{m+1}) \sigma_m + s_M \sigma_M \Big| \le \sum_{m < M} (s_m - s_{m+1}) \tau_m + s_M \tau_M = \sum_{m \le M} s_m s_m(D) . $$
 
-*Toán tử $AB$ thuộc lớp vết.* Cho $(u_n)$, $(v_n)$ là các họ trực chuẩn gồm $k$ vectơ và $C = \sum_{n \le k} \langle v_n, \cdot \rangle u_n$, nên $\lVert C \rVert \le 1$ và $s_m(BC) \le s_m(B)$. Khi đó $\sum_{n \le k} \langle v_n, AB u_n \rangle = \sum_m s_m \langle x_m, BC y_m \rangle$. Cận trên với $D = BC$ và bất đẳng thức Hölder cho các dãy cho $\sum_{n \le k} s_n(AB) \le \sum_m s_m s_m(B) \le \lVert A \rVert_{\mathcal{S}_p} \lVert B \rVert_{\mathcal{S}_q}$ theo @eq:trid-ky-fan-sup.
+*Toán tử $AB$ thuộc lớp vết.* Cho $(u_n)$, $(v_n)$ là các họ trực chuẩn gồm $k$ vectơ và $C = \sum_{n \le k} \langle v_n, \cdot \rangle u_n$, nên $\lVert C \rVert \le 1$ và $s_m(BC) \le s_m(B)$. Khi đó $\sum_{n \le k} \langle v_n, AB u_n \rangle = \sum_m s_m \langle x_m, BC y_m \rangle$. Cận ở trên với $D = BC$ và bất đẳng thức Hölder cho các dãy cho $\sum_{n \le k} s_n(AB) \le \sum_m s_m s_m(B) \le \lVert A \rVert_{\mathcal{S}_p} \lVert B \rVert_{\mathcal{S}_q}$ theo @eq:trid-ky-fan-sup.
 
 *Công thức.* Đặt $A_N = \sum_{n \le N} s_n \langle x_n, \cdot \rangle y_n$. Khi đó $A_N B = \sum_{n \le N} s_n \langle B^* x_n, \cdot \rangle y_n$ có vết $\sum_{n \le N} s_n \langle x_n, B y_n \rangle$. Các giá trị kỳ dị của $A - A_N$ là $s_{N+1}, s_{N+2}, \ldots$, nên bước trước cho $\lVert (A - A_N) B \rVert_{\mathcal{S}_1} \le (\sum_{n > N} s_n^p)^{1/p} \lVert B \rVert_{\mathcal{S}_q} \to 0$. Với $|\operatorname{tr} T| \le \lVert T \rVert_{\mathcal{S}_1}$, $\operatorname{tr}(AB) = \sum_n s_n \langle x_n, B y_n \rangle$, và cận ở trên với $D = B$ và $M \to \infty$ cho $|\operatorname{tr}(AB)| \le \sum_n s_n s_n(B) \le \lVert A \rVert_{\mathcal{S}_p} \lVert B \rVert_{\mathcal{S}_q}$.
 :::
@@ -103,7 +103,7 @@ Các trị riêng là $(j\pi/a)^2 + (k\pi/b)^2$, nên vết là $Z_a(t) Z_b(t)$ 
 :::
 
 ::: solution exr:trid-images
-Tịnh tiến $x + r$ một đoạn $2r$ làm hàm sin đổi theo thừa số $(-1)^k$, và hàm sin là lẻ đối với mỗi không điểm của nó; từ đó có các tính đối xứng và chu kỳ $4r$. Cố định $y \in I$ và gọi chuỗi đã cho là $h(x)$; chuỗi hội tụ đều, nên $h$ liên tục, và nó triệt tiêu tại $\pm r$. Thế $x \mapsto x - 4rj$ trong các số hạng loại thứ nhất và $x \mapsto 2r - 4rj - x$ trong các số hạng loại thứ hai. Vì $K_t$ chẵn, $\varphi_k$ có chu kỳ $4r$ và $\varphi_k(2r - x) = -\varphi_k(x)$, các số hạng trở thành các tích phân của $K_t(x - y) \varphi_k(x)$ trên các khoảng $I + 4rj$ và $(r, 3r) + 4rj$, các khoảng này lát kín $\mathbb{R}$:
+Tịnh tiến $x + r$ một đoạn $2r$ làm hàm sin được nhân với thừa số $(-1)^k$, và hàm sin là lẻ đối với mỗi không điểm của nó; từ đó có các tính đối xứng và chu kỳ $4r$. Cố định $y \in I$ và gọi chuỗi đã cho là $h(x)$; chuỗi hội tụ đều, nên $h$ liên tục, và nó triệt tiêu tại $\pm r$. Thế $x \mapsto x - 4rj$ trong các số hạng loại thứ nhất và $x \mapsto 2r - 4rj - x$ trong các số hạng loại thứ hai. Vì $K_t$ chẵn, $\varphi_k$ có chu kỳ $4r$ và $\varphi_k(2r - x) = -\varphi_k(x)$, các số hạng trở thành các tích phân của $K_t(x - y) \varphi_k(x)$ trên các khoảng $I + 4rj$ và $(r, 3r) + 4rj$, các khoảng này lát kín $\mathbb{R}$:
 $$ \int_I h(x) \varphi_k(x) \, dx = \int_{\mathbb{R}} K_t(x - y) \varphi_k(x) \, dx = e^{-t\lambda_k} \varphi_k(y) , $$
 theo công thức đã cho với $a = k\pi/(2r)$. Vậy $h$ và $p_I(t, \cdot, y)$ có cùng các hệ số trong cơ sở trực chuẩn $(\varphi_k)$ của $L^2(I)$, và cả hai liên tục, nên chúng trùng nhau. Tại $x = y = 0$, các số hạng là $K_t(2rm)$ với dấu $(-1)^m$, và đó là công thức của @lem:trid-interval-kernel.
 :::
@@ -152,7 +152,7 @@ theorem trace_nonneg_of_eigenvalues {E : Type*} [NormedAddCommGroup E]
   simpa using Finset.sum_nonneg fun i (_ : i ∈ Finset.univ) => hpos i
 ```
 
-Sau phép viết lại, đích là một tổng các trị riêng, được ép kiểu sang $\mathbb{R}$, không âm, và `simpa` bỏ phép ép kiểu đó. Một phép chiếu trực giao $P$ là đối xứng với các trị riêng $0$ và $1$, nên định lý cho $\operatorname{tr} P \ge 0$. Công thức vết cho $\operatorname{tr} P = n$, số các trị riêng bằng $1$, như trong @exr:trid-projection.
+Sau phép viết lại, mục tiêu là chứng minh rằng một tổng các trị riêng, được ép kiểu sang $\mathbb{R}$, là không âm, và `simpa` bỏ phép ép kiểu đó. Một phép chiếu trực giao $P$ là đối xứng với các trị riêng $0$ và $1$, nên định lý cho $\operatorname{tr} P \ge 0$. Công thức vết cho $\operatorname{tr} P = n$, số các trị riêng bằng $1$, như trong @exr:trid-projection.
 
 Mã này đã được kiểm tra bằng Lean 4.36.0 và Mathlib.
 :::
