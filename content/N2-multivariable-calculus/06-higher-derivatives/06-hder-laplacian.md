@@ -37,7 +37,7 @@ What does $\Delta u = 0$ say about the values of $u$? Take a point $\mathbf{a}$ 
 The five point stencil on a grid of step $h$. The value at the centre gets the weight $-4$ and each of the four neighbours the weight $1$; the weighted sum divided by $h^2$ approximates the Laplacian at the centre. For a harmonic function the value at the centre is close to the average of the four neighbours.
 :::
 
-::: proposition prop:hder-five-point (The five point formula)
+::: proposition prop:hder-five-point (The five point formula) {lean="none: the proof needs Taylor's formula of order three along each axis, and it is long"}
 Let $u$ be of class $C^4$ on an open set $U \subseteq \mathbb{R}^2$ that contains the square of centre $\mathbf{a}$ and half side $h$. Let $M$ bound $|u_{xxxx}|$ and $|u_{yyyy}|$ on this square. Then
 $$ \Big| \frac{u(\mathbf{a} + h\mathbf{e}_1) + u(\mathbf{a} - h\mathbf{e}_1) + u(\mathbf{a} + h\mathbf{e}_2) + u(\mathbf{a} - h\mathbf{e}_2) - 4u(\mathbf{a})}{h^2} - \Delta u(\mathbf{a}) \Big| \le \frac{M h^2}{6} . $$
 :::

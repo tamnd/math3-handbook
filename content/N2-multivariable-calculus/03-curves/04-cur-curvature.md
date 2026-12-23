@@ -26,7 +26,7 @@ Two unit speed parametrizations differ by $s \mapsto \pm s + c$, so they have th
 
 The arc length parameter is rarely explicit (@pit:cur-arc-length-explicit), so we need the curvature in terms of the given parameter. In $\mathbb{R}^3$ the cross product gives a formula, and a plane curve is a space curve with third coordinate 0.
 
-::: proposition prop:curvature-plane-formula (Curvature from any parameter)
+::: proposition prop:curvature-plane-formula (Curvature from any parameter) {lean="none: the proof needs the reparametrization by arc length, which this library has not stated yet"}
 Let $\boldsymbol{\gamma}$ be a regular curve of class $C^2$ in $\mathbb{R}^3$. Its curvature is
 $$ \kappa = \frac{\lVert \boldsymbol{\gamma}' \times \boldsymbol{\gamma}'' \rVert}{\lVert \boldsymbol{\gamma}' \rVert^3} . $$ {#eq:cur-curvature-space}
 For a plane curve $\boldsymbol{\gamma}(t) = (x(t), y(t))$ this is

@@ -17,7 +17,7 @@ The rank $m$ is the largest possible rank of an $m \times n$ matrix. It means th
 
 The words "regular value near $\mathbf{a}$" are justified by continuity. If $D\mathbf{F}(\mathbf{a})$ has rank $m$, then some $m$ of its columns form a matrix with a nonzero determinant. This determinant is a polynomial in the entries of $D\mathbf{F}(\mathbf{x})$ (@thm:det-formula), so it is a continuous function of $\mathbf{x}$, and it stays nonzero on a ball around $\mathbf{a}$. So all the points near $\mathbf{a}$ are regular points too.
 
-::: corollary cor:inv-level-set-graph (Level sets near regular points)
+::: corollary cor:inv-level-set-graph (Level sets near regular points) {lean="none: the statement chooses m of the n coordinates and puts them last, and this library states the implicit function theorem only for a given split of the coordinates"}
 Let $U \subseteq \mathbb{R}^n$ be open, let $\mathbf{F} \colon U \to \mathbb{R}^m$ be of class $C^1$ with $m < n$, and let $\mathbf{a}$ be a regular point of $\mathbf{F}$ with $\mathbf{F}(\mathbf{a}) = \mathbf{c}$. Let $S = \{\mathbf{x} \in U : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$. Then there are $m$ of the coordinates and an open set $W$ with $\mathbf{a} \in W$ such that the points of $S$ in $W$ form the graph of a $C^1$ map. This map gives these $m$ coordinates as functions of the other $n - m$.
 :::
 
