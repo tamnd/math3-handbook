@@ -6,7 +6,7 @@ title: Deformations
 
 Let $A$ be an algebra over $k$ and $M$ an $A$-bimodule. A **square zero extension** of $A$ by $M$ is an algebra $E$ with a surjective homomorphism $p\colon E \to A$, whose kernel is $M$ with $M \cdot M = 0$, such that $p(e)m = em$ and $mp(e) = me$ for $e \in E$ and $m \in M$. Equivalence is an isomorphism that is the identity on $M$ and on $A$. The extension *splits* when a homomorphism of algebras $s\colon A \to E$ has $ps = 1$.
 
-::: theorem thm:lieh-square-zero (Square zero extensions and $HH^2$)
+::: theorem thm:lieh-square-zero (Square zero extensions and $HH^2$) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 Choose a linear section $s$ of $p$ and put $f(a, b) = s(a)s(b) - s(ab) \in M$. The map $E \mapsto [f]$ is a bijection from the equivalence classes of square zero extensions of $A$ by $M$ to $HH^2(A, M)$. An extension splits exactly when its class is $0$.
 :::
 
@@ -24,13 +24,13 @@ since $h(a)h(b) = 0$. This is $f + bh$. Two extensions with $f' = f + bh$ are eq
 
 ## Products that depend on a parameter
 
-::: definition def:lieh-deformation (Deformation)
+::: definition def:lieh-deformation (Deformation) {lean="none: Mathlib has no first order deformations of an algebra"}
 A **first order deformation** of $A$ is an associative product on $A[t]/(t^2) = A \oplus At$ that is bilinear over $k[t]/(t^2)$ and is the product of $A$ modulo $t$. Two of them are *equivalent* when a $k[t]/(t^2)$-linear bijection $A[t]/(t^2) \to A[t]/(t^2)$ that is the identity modulo $t$ carries one product to the other. In the same way a *formal deformation* is a product on the power series $A[[t]]$ over $k[[t]]$.
 :::
 
 A bilinear product over $k[t]/(t^2)$ is known by its values on $A$. They are $a \ast b = ab + t\,m_1(a, b)$, as in @eq:lieh-opening.
 
-::: theorem thm:lieh-deformation (First order deformations and $HH^2$)
+::: theorem thm:lieh-deformation (First order deformations and $HH^2$) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 The map that takes $\ast$ to the class of $m_1$ is a bijection from the equivalence classes of first order deformations of $A$ to $HH^2(A)$.
 :::
 
@@ -53,7 +53,7 @@ The multiplication tables of $k[x]/(x^2)$, of its deformation with $x^2 = t$, an
 Suppose that a product $\ast$ on $A[t]/(t^{n+1})$ is associative, with the maps $m_1, \dots, m_n$. Read the same formula modulo $t^{n+2}$. The *associator* $(a \ast b) \ast c - a \ast (b \ast c)$ is then $t^{n+1}o(a, b, c)$ with
 $$ o(a, b, c) = \sum_{i=1}^{n} \big( m_i(m_{n+1-i}(a, b), c) - m_i(a, m_{n+1-i}(b, c)) \big) . $$ {#eq:lieh-obstruction}
 
-::: theorem thm:lieh-obstruction (The obstruction class)
+::: theorem thm:lieh-obstruction (The obstruction class) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 The map $o$ is a cocycle in $C^3(A, A)$. A bilinear map $m_{n+1}$ makes $\ast + t^{n+1}m_{n+1}$ associative modulo $t^{n+2}$ exactly when $bm_{n+1} = o$. So the deformation extends to $A[t]/(t^{n+2})$ exactly when the **obstruction class** $[o] \in HH^3(A)$ is $0$.
 :::
 
@@ -67,7 +67,7 @@ since each of the five products of $a, b, c, d$ comes twice, with opposite signs
 The five products of four elements. Each side of the pentagon is one use of the associative law, and its label is the associator that measures the failure. The sum around the pentagon, with signs, is @eq:lieh-pentagon.
 :::
 
-::: corollary cor:lieh-rigid (Rigid algebras)
+::: corollary cor:lieh-rigid (Rigid algebras) {lean="none: the statement uses Hochschild cohomology, which Mathlib does not have"}
 If $HH^2(A) = 0$, then every formal deformation of $A$ is equivalent to the product of $A[[t]]$ with all $m_i = 0$. If $HH^3(A) = 0$, then every first order deformation extends to a formal deformation.
 :::
 
@@ -81,7 +81,7 @@ So $M_2(k)$ does not move, and no separable algebra does.
 
 Let $A$ have finite dimension over $k$, with the Jacobson radical $J = \operatorname{rad} A$. Then $J$ is nilpotent (@thm:jrad-artinian-nilpotent), and $A/J$ is semisimple.
 
-::: theorem thm:lieh-wedderburn (Wedderburn's principal theorem)
+::: theorem thm:lieh-wedderburn (Wedderburn's principal theorem) {lean="none: the proof needs Wedderburn's principal theorem, which Mathlib does not have"}
 Let $A$ be an algebra of finite dimension with $A/J$ separable. Then $A$ has a subalgebra $S$ with $A = S \oplus J$ as vector spaces. So $S \cong A/J$.
 :::
 

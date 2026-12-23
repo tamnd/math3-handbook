@@ -64,6 +64,9 @@ $$ E_\eta e^{sT} = \int h(x) \, e^{(\eta + s) T(x) - A(\eta)} \, dx = e^{A(\eta 
 because the last integral is the total mass of the law with the parameter $\eta + s$. So the moment generating function $M(s) = e^{A(\eta + s) - A(\eta)}$ of $T$ is finite near $s = 0$ (@def:mgf). Then $M$ has derivatives of all orders at 0, and so does $A(\eta + s) = A(\eta) + \ln M(s)$. By @thm:mgf-moments, $E_\eta T = M'(0) = A'(\eta)$ and $E_\eta T^2 = M''(0) = A''(\eta) + A'(\eta)^2$. So $\operatorname{Var}_\eta T = A''(\eta) \ge 0$, and $A$ is convex.
 :::
 
+::: lean prop:pest-expfam-moments
+:::
+
 ::: figure fig:pest-expfam {fig=p2-pest-expfam width=0.75}
 The log-normalizer $A(\eta) = e^\eta$ of the Poisson model in natural form. At $\eta = \ln 2$, the parameter of $\operatorname{Poisson}(2)$, the tangent line has the slope $A'(\ln 2) = 2$, the mean of the law. The curvature $A''(\ln 2) = 2$ is the variance.
 :::

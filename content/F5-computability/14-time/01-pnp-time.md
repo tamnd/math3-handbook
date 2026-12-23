@@ -10,6 +10,9 @@ $$ t_M(n) = \max \{ t_M(w) : w \in \Sigma^*, \ |w| = n \} . $$
 2. A register program with arithmetic has the instructions of @def:rgm-program and four more: $\mathrm{add}(i, j, k)$ sets $R_i$ to $R_j + R_k$, $\mathrm{sub}(i, j, k)$ to $R_j \mathbin{\dot -} R_k$, $\mathrm{half}(i, j)$ to $\lfloor R_j / 2 \rfloor$ and $\mathrm{mul}(i, j, k)$ to $R_j R_k$. The *unit cost* of a run is the number of instructions it carries out, other than $\mathrm{halt}$. Its *logarithmic cost* charges each such instruction $1$ plus the binary length $\ell(R)$ of each register argument, counted with repetition and before the instruction, where $\ell(0) = 0$ and $\ell(x) = \lfloor \log_2 x \rfloor + 1$ for $x \ge 1$.
 :::
 
+::: lean def:pnp-time
+:::
+
 The time complexity is a worst case. Succ of @prop:turm-binary-successor adds $1$ to a number in binary. It takes $2n + 2$ steps on each word of length $n$ other than $1^n$, and $2n + 3$ on $1^n$, also for $n = 0$, so $t_{\mathrm{Succ}}(n) = 2n + 3$. The machine Pal of @prop:turm-palindromes takes $(n + 1)(n + 2)/2 + 1$ steps on each palindrome of length $n$ and fewer on other words, so this is $t_{\mathrm{Pal}}(n)$. `TestWorst` checks both for $n \le 10$.
 
 A number $x$ has length $x$ in unary and $\ell(x)$ in binary, so the $7xy$ steps of the multiplication program of @sec:rgm-computable are exponential in binary. From now on numbers are in binary.

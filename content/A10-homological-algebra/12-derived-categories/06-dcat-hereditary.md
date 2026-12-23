@@ -6,13 +6,13 @@ title: When cohomology is enough
 
 A complex of abelian groups is the sum of its cohomology groups, each in its degree. The reason is a property of $\mathbb{Z}$ that Chapter 5 has expressed as $\operatorname{Ext}^2 = 0$.
 
-::: definition def:dcat-hereditary (Hereditary ring)
+::: definition def:dcat-hereditary (Hereditary ring) {lean="none: the definition is left to a later pass, with the results that use it"}
 A ring $R$ is a (left) **hereditary ring** if every submodule of a projective left $R$-module is projective.
 :::
 
 If $K \subseteq P$ with $P$ projective, then $K$ is projective exactly when $\operatorname{pd}(P/K) \leq 1$ (@thm:resl-syzygy). Every module is such a quotient. So $R$ is hereditary exactly when $\operatorname{Ext}_R^2(M, N) = 0$ for all $M$ and $N$ (@prop:exto-dimension). Fields and principal ideal domains are hereditary. The rings $\mathbb{Z}/4$ and $k[x, y]$ are not.
 
-::: theorem thm:dcat-hereditary (Complexes over a hereditary ring)
+::: theorem thm:dcat-hereditary (Complexes over a hereditary ring) {lean="none: the proof is long and is left to a later pass"}
 Let $R$ be hereditary, and let $X$ and $Y$ be complexes of $R$-modules.
 
 1. $X \cong \bigoplus_i H^i(X)[-i]$ in $\mathsf{D}(R)$.
@@ -60,7 +60,7 @@ Step 3 changes the basis of $L^{i-1}$. This does no harm to the step before, bec
 
 Now let $\mathcal{A}$ be any abelian category with enough injectives or projectives. How far is a complex from the sum of its cohomology?
 
-::: proposition prop:dcat-two-degrees (The class of a complex)
+::: proposition prop:dcat-two-degrees (The class of a complex) {lean="none: the proof is long and is left to a later pass"}
 Let $m \geq 1$, and let $X$ be a complex with $H^0(X) = A$, $H^m(X) = B$ and no other cohomology.
 
 1. The third morphism of the truncation triangle of $X$ is a class $e(X) \in \operatorname{Hom}(B[-m], A[1]) = \operatorname{Ext}^{m+1}(B, A)$. The complex $X$ is isomorphic to $A \oplus B[-m]$ in $\mathsf{D}(\mathcal{A})$ exactly when $e(X) = 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Chọn tiên nghiệm"
 source: content/P2-statistics/07-bayesian-inference/07-conj-priors.md
-source_hash: "5ecdd674"
+source_hash: "367ca968"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Cho $\phi = g(\theta)$ với $g$ trơn và đơn điệu ngặt, với $g' \ne 0
 Viết $\theta = h(\phi)$ với $h = g^{-1}$. Hàm log hợp lý theo $\phi$ là $\ell(h(\phi))$, nên hàm điểm của nó là $\ell'(h(\phi)) h'(\phi)$. Thông tin là phương sai của hàm điểm, nên $I_\phi(\phi) = I_\theta(h(\phi)) h'(\phi)^2$, và
 $$ \sqrt{I_\phi(\phi)} = \sqrt{I_\theta(h(\phi))} \, |h'(\phi)| . $$
 Vế phải là mật độ của $\phi = g(\theta)$ khi $\theta$ có mật độ $\sqrt{I_\theta}$, theo công thức đổi biến cho mật độ. Cả hai vế có thể phi chính quy; khi đó đẳng thức đúng như một đẳng thức giữa các hàm.
+:::
+
+::: lean prop:conj-jeffreys-invariant
 :::
 
 ::: example ex:conj-jeffreys-cases (Ba tiên nghiệm Jeffreys)

@@ -1,7 +1,7 @@
 ---
 title: "Phá sản trong thời gian liên tục"
 source: content/P4-stochastic-processes/12-continuous-martingales/01-ctm-opening.md
-source_hash: "5533b391"
+source_hash: "8210c078"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ func Exit(rng *rand.Rand, mu, a, b, h float64) (t float64, top bool) {
     }
 }
 ```
+:::
+
+::: lean alg:ctm-exit
 :::
 
 Với $h = \frac{1}{50}$ và hạt giống $2$, tỉ lệ các lần bán trong $40000$ lần chạy là $0.3305$, và thời gian trung bình là $2.0091$. Với $a = b = 1$ và $\mu = 0$, khi các giá trị chính xác là $\frac12$ và $1$, hạt giống $1$ cho $0.5013$ và $1.0057$. Trong mỗi lần chạy, thời gian tính được dài hơn giá trị đúng một lượng nhỏ hơn $h$. Ở đây, xác suất để một bước vượt qua cả hai đầu mút là không đáng kể.

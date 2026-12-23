@@ -14,6 +14,9 @@ $$ \big\lvert \lvert \hat h(\omega) \rvert - 1 \big\rvert \le \delta_p \ \text{ 
 The interval $[0, \omega_p]$ is the **passband**, $[\omega_s, \pi]$ is the [stopband]{.idx}, and $(\omega_p, \omega_s)$ is the [transition band]{.idx}. A filter that passes the low frequencies and stops the high ones is a **low-pass filter**.
 :::
 
+::: lean def:fltr-specification
+:::
+
 For real $h$ the gain is even, so the interval $[0, \pi]$ says everything. In the transition band we ask for nothing (@fig:fltr-specification).
 
 A [high-pass filter]{.idx} has its passband at the end $\pi$ and its stopband at $0$. A [band-pass filter]{.idx} has a passband between two stopbands. The filter for the telephone is a high-pass filter with the stopband $[0, 0.025\pi]$ and the passband $[0.075\pi, \pi]$. Its transition band is $0.05\pi$ wide.

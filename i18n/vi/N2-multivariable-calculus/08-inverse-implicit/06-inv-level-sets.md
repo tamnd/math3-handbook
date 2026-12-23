@@ -1,7 +1,7 @@
 ---
 title: Tập mức và không gian tiếp xúc
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "4d5128cf"
+source_hash: "fb8bab07"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,6 +60,9 @@ $$ \boldsymbol{\gamma}'(0) = \big(\mathbf{p}, \ D\boldsymbol{\varphi}(\mathbf{b}
 Vậy $\mathbf{v}$ là một vectơ tiếp xúc. Việc đánh số lại các tọa độ không làm thay đổi lập luận, vì nó hoán vị các tọa độ của $\mathbf{v}$ và các cột của $D\mathbf{F}(\mathbf{a})$ theo cùng một cách.
 
 Hạt nhân của một ma trận cỡ $m \times n$ có hạng $m$ có số chiều $n - m$, theo định lý hạng và số khuyết (@thm:rank-nullity-maps).
+:::
+
+::: lean prop:tangent-space-kernel
 :::
 
 Hạt nhân gồm các vectơ trực giao với mọi hàng của $D\mathbf{F}(\mathbf{a})$, tức là với các gradient $\nabla F_1(\mathbf{a}), \dots, \nabla F_m(\mathbf{a})$. Với một phương trình, $T_{\mathbf{a}}S$ là mặt phẳng trực giao với $\nabla F(\mathbf{a})$, như trong Chương 5 (@prop:chain-gradient-level-set). Tập $\mathbf{a} + T_{\mathbf{a}}S$ là mặt phẳng tiếp xúc, hoặc đường tiếp tuyến khi $n - m = 1$. Khi $S$ là đồ thị của một hàm hai biến, đây là mặt phẳng tiếp xúc của Chương 4 (@def:tangent-plane).

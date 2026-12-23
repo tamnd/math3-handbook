@@ -1,7 +1,7 @@
 ---
 title: Nhóm abel từ các quan hệ
 source: content/A6-modules/04-pid-modules-at-work/02-pidm-abelian.md
-source_hash: "4888d8ab"
+source_hash: "175953b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các $d_i$ còn lại là các nhân tử bất biến của @cor:snf-abelian-gr
 
 Theo @cor:snf-abelian-groups, phần 3, một nhóm abel hữu hạn là tổng trực tiếp của các nhóm cyclic có cấp là lũy thừa nguyên tố, và các cấp này được xác định bởi nhóm. Vậy các nhóm abel cấp $p^e$ tương ứng với các phân hoạch của $e$, và với $n = p_1^{e_1} \cdots p_s^{e_s}$, ta chọn một phân hoạch cho mỗi số nguyên tố.
 
-::: proposition prop:pidm-count-360 (Các nhóm abel cấp 360)
+::: proposition prop:pidm-count-360 (Các nhóm abel cấp 360) {lean="none: phép đếm cần phép phân loại các nhóm abel hữu hạn cùng tính duy nhất và một phép đếm các phân hoạch, một lập luận dài mà Lean chưa có"}
 Sai khác đẳng cấu, có đúng sáu nhóm abel cấp $360 = 2^3 \cdot 3^2 \cdot 5$. Các nhân tử bất biến của chúng là
 $$ [360], \quad [3, 120], \quad [2, 180], \quad [6, 60], \quad [2, 2, 90], \quad [2, 6, 30] , $$
 và số phần tử cấp $2$ và cấp $3$ của chúng, theo thứ tự này, là $(1, 2)$, $(1, 8)$, $(3, 2)$, $(3, 8)$, $(7, 2)$ và $(7, 8)$. Vậy hai số này phân biệt được sáu nhóm.

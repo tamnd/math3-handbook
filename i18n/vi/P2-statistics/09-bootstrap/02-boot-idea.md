@@ -1,7 +1,7 @@
 ---
 title: Ý tưởng bootstrap
 source: content/P2-statistics/09-bootstrap/02-boot-idea.md
-source_hash: "f4260c2c"
+source_hash: "26320510"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,6 +76,9 @@ Trên dữ liệu ngẫu nhiên, $\operatorname{Var} \hat G_B(x) = \operatorname
 Khi biết dữ liệu, các hàm chỉ thị $\mathbf{1}\{\hat\theta_b^* - \hat\theta \le x\}$ là các biến Bernoulli độc lập với tham số $G_n(x)$. Vậy $B \hat G_B(x)$ có phân phối nhị thức với $B$ phép thử, điều này cho kỳ vọng và phương sai có điều kiện, và $p(1 - p) \le \frac14$. Công thức phương sai toàn phần (@thm:total-variance) cho
 $$ \operatorname{Var} \hat G_B(x) = E\big[\operatorname{Var}(\hat G_B(x) \mid \text{dữ liệu})\big] + \operatorname{Var}\big(E(\hat G_B(x) \mid \text{dữ liệu})\big) , $$
 đó chính là công thức cuối.
+:::
+
+::: lean prop:boot-mc-error
 :::
 
 Số hạng thứ nhất không phụ thuộc vào $B$, và số hạng thứ hai giảm như $\frac1B$. Vậy một khi $B$ lớn so với $n$, lấy thêm mẫu lấy lại không giúp gì: sai số thống kê chiếm ưu thế.

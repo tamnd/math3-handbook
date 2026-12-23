@@ -44,6 +44,9 @@ is a confidence set with the asymptotic level $1 - \alpha$.
 By the delta method, the limit law is $\mathcal N(0, g'(\theta)^2 v(\theta)) = \mathcal N(0, 1)$. The variable $\sqrt n\bigl(g(\hat\theta_n) - g(\theta)\bigr)$ is then an approximate pivot, and the probability of the event tends to $1 - \alpha$ as in @thm:cint-wald-asymptotic. Since $g$ is strictly increasing, the set is the interval with the ends $g^{-1}\bigl(g(\hat\theta_n) \pm \frac{z_{\alpha/2}}{\sqrt n}\bigr)$, cut to the range of $g$.
 :::
 
+::: lean prop:cint-variance-stabilizing
+:::
+
 A map $g$ with this property is a **variance-stabilizing transformation**. Two cases are classical.
 
 - For a Poisson mean, $v(\lambda) = \lambda$ and $g(\lambda) = 2\sqrt\lambda$. The interval is $\bigl(\sqrt{\bar X} \pm \frac{z_{\alpha/2}}{2\sqrt n}\bigr)^2$. For the horse kicks it is $(0.781 \pm 0.069)^2 = [0.507, 0.723]$, shifted a little to the right of the Wald interval.

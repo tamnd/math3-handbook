@@ -1,7 +1,7 @@
 ---
 title: Luật lôgarit lặp
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "8318f830"
+source_hash: "04abcb4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,6 +93,9 @@ func Peaks(x []float64, d float64) []float64 {
     return out
 }
 ```
+:::
+
+::: lean alg:bpth-lil
 :::
 
 Với $d = \frac1{16}$ và $2^{21}$ bước, đồng hồ đạt tới $\log t = 2^{17}$. Các thương lớn nhất $B_t / \psi(t)$ trên các khối $2^j \le \log t < 2^{j+1}$, từ hạt giống Go $1$, với $j = 4, 8, 12$ và $16$ là:

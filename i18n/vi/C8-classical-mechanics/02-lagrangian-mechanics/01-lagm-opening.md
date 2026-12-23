@@ -1,7 +1,7 @@
 ---
 title: "Ràng buộc và cấu hình"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/01-lagm-opening.md
-source_hash: "e8f48f5f"
+source_hash: "8c1e180b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,12 +17,18 @@ Cho $W \subseteq \mathbb{R}^d$ mở, cho $\mathbf{g} = (g_1, \dots, g_k) \colon 
 $$ \mathbf{g}(\mathbf{x}(t)) = \mathbf{c} \qquad \text{tại mọi thời điểm } t . $$ {#eq:lagm-constraint}
 :::
 
+::: lean def:lagm-holonomic-constraint
+:::
+
 Tại một giá trị chính quy, các gradient $\nabla g_1(\mathbf{x}), \dots, \nabla g_k(\mathbf{x})$ độc lập tuyến tính tại mỗi điểm của tập mức. Vậy không phương trình nào của ràng buộc lặp lại một phương trình khác, ngay cả ở cấp một.
 
 ::: definition def:lagm-configuration-space (Không gian cấu hình)
 Tập gọi là **không gian cấu hình** của một hệ với ràng buộc @eq:lagm-constraint là $Q = \mathbf{g}^{-1}(\mathbf{c})$. Theo @thm:sie-regular-level-set nó là một [[embedded-submanifold|đa tạp con nhúng]] của $\mathbb{R}^d$ có số chiều $n = d - k$, với các không gian tiếp xúc
 $$ T_{\mathbf{x}}Q = \{ \mathbf{v} \in \mathbb{R}^d : \nabla g_j(\mathbf{x}) \cdot \mathbf{v} = 0 \text{ với } j = 1, \dots, k \} . $$ {#eq:lagm-tangent}
 Nếu không có ràng buộc, $Q$ là một tập mở của $\mathbb{R}^d$. Số $n$ là số bậc tự do của hệ.
+:::
+
+::: lean def:lagm-configuration-space
 :::
 
 ::: example ex:lagm-spaces (Bốn không gian cấu hình)
@@ -38,6 +44,9 @@ Trong phần 4 ta không viết các phương trình giữa các vị trí. Đi�
 
 ::: definition def:lagm-generalized-coordinates (Tọa độ suy rộng)
 Các **tọa độ suy rộng** của một hệ với không gian cấu hình $Q$ là các tọa độ $q = (q^1, \dots, q^n)$ của một [[smooth-chart|bản đồ trơn]] của $Q$. Với một chuyển động trong bản đồ ta viết $q(t)$, và $q'(t)$ cho các vận tốc suy rộng. Nghịch đảo của bản đồ là một ánh xạ $\mathbf{x} = \mathbf{X}(q)$ vào $\mathbb{R}^d$, và các vectơ $\partial \mathbf{X}/\partial q^i$ lập thành một cơ sở của $T_{\mathbf{x}}Q$.
+:::
+
+::: lean def:lagm-generalized-coordinates
 :::
 
 Khẳng định cuối đúng vì $\mathbf{X}$ là phép nhúng bao hàm của $Q$ viết trong một bản đồ. Phép nhúng bao hàm là một phép dìm, và vi phân của nó đưa các vectơ tọa độ đến $\partial\mathbf{X}/\partial q^i$. @fig:lagm-pendulums cho thấy các tọa độ của ba con lắc. Ta đo các góc từ vị trí thấp nhất, và trục thứ ba hướng lên trên:

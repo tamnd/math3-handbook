@@ -35,7 +35,7 @@ The dual statement holds with all arrows reversed. If $\mathcal{A}$ has enough p
 
 Many complexes of large modules have small cohomology. An injective resolution of $\mathbb{Z}$ is an example. Is it better to work with all modules or with the finitely generated ones? Over a Noetherian ring both choices give the same answer.
 
-::: proposition prop:dcat-finitely-generated (Small resolutions)
+::: proposition prop:dcat-finitely-generated (Small resolutions) {lean="none: the proof is long and is left to a later pass"}
 Let $R$ be left Noetherian.
 
 1. Let $X$ be a complex of $R$-modules with $H^i(X) = 0$ for $i > m$, and let all $H^i(X)$ be finitely generated. There is a complex $P$ of finitely generated free modules with $P^i = 0$ for $i > m$, and a quasi-isomorphism $P \to X$.

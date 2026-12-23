@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức của một đa thức"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/04-nrmd-polynomial.md
-source_hash: "d0fb8c1a"
+source_hash: "672d2e04"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ $$ \operatorname{disc}(1, a, \dots, a^{n-1}) = \prod_{i < j} (a_i - a_j)^2 = \op
 Các phép nhúng được cho bởi $\sigma_i(a) = a_i$ (@prop:nfld-embeddings). Vậy ma trận của @prop:nrmd-square có phần tử $a_i^{\,j-1}$ ở hàng $i$ và cột $j$. Đây là một ma trận Vandermonde, với định thức $\prod_{i<j}(a_j - a_i)$, và bình phương của nó là $\operatorname{disc} f$.
 
 Với đẳng thức cuối cùng, $f(x) = \prod_j (x - a_j)$ cho $f'(a_i) = \prod_{j \ne i}(a_i - a_j)$. Theo @eq:nrmd-absolute, $\operatorname{N}(f'(a)) = \prod_i f'(a_i)$ là tích của $a_i - a_j$ trên mọi cặp có thứ tự $i \neq j$. Hai thứ tự của một cặp cho $-(a_i - a_j)^2$, và có $n(n-1)/2$ cặp.
+:::
+
+::: lean prop:nrmd-power-basis
 :::
 
 Với $n = 2$ và $f(x) = x^2 + bx + c$ biệt thức là $b^2 - 4c$ quen thuộc. Với $n = 3$ và $x^3 + ax^2 + bx + c$, A5, @prop:cgal-cubic-formula, cho $a^2b^2 - 4b^3 - 4a^3c - 27c^2 + 18abc$.
@@ -71,6 +74,9 @@ for i := range w {
 }
 return Det(m)
 ```
+:::
+
+::: lean alg:nrmd-discriminant
 :::
 
 Vết của một phần tử $c_0 + c_1a + \dots + c_{n-1}a^{n-1}$ là $\sum_i c_i\operatorname{Tr}(a^i)$, nên chương trình tính $n$ vết của các lũy thừa một lần. Các phép thử cho $-23$, $2869$ và các biệt thức khác của chương này.

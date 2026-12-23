@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi z"
 source: content/C6-signal-processing/05-z-transform/02-ztrf-transform.md
-source_hash: "8b15b26e"
+source_hash: "35a516f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Hai chuỗi của Mục 5.1 hội tụ trên hai phần khác nhau của mặt p
 Cho $x$ là một tín hiệu. **Biến đổi z** của nó là
 $$ X(z) = \sum_{n \in \mathbb{Z}} x[n]\, z^{-n} , $$ {#eq:ztrf-transform}
 xác định tại mỗi $z \in \mathbb{C} \setminus \{0\}$ mà tại đó tổng hội tụ tuyệt đối. **Miền hội tụ** của $x$ là tập con mở lớn nhất của $\mathbb{C} \setminus \{0\}$ mà trên đó tổng hội tụ tuyệt đối.
+:::
+
+::: lean def:ztrf-z-transform
 :::
 
 Tín hiệu $x = (3, 0, 1)$ tại các thời điểm $-1, 0, 1$ có $X(z) = 3z + \frac1z$. Miền hội tụ của mọi tín hiệu hữu hạn là $\mathbb{C} \setminus \{0\}$.
@@ -85,6 +88,9 @@ Phần (a) là @exr:ztrf-shift. Với (b), $\sum_n c^n x[n] z^{-n} = \sum_n x[n]
 (e) Cho $z \in A_x \cap A_y$. Vì mọi số hạng đều không âm, ta được lấy tổng theo thứ tự bất kỳ:
 $$ \sum_n \sum_k |x[k]\, y[n-k]|\, |z|^{-n} = \Big( \sum_k |x[k]| |z|^{-k} \Big) \Big( \sum_m |y[m]| |z|^{-m} \Big) < \infty . $$
 Vậy tổng bên trong hữu hạn với mỗi $n$, và cũng phép đổi thứ tự ấy, khi bỏ các dấu giá trị tuyệt đối, cho $X(z) Y(z)$.
+:::
+
+::: lean prop:ztrf-rules
 :::
 
 Phần (e) biến một tích chập thành một tích, như @eq:ltis-product-rule làm trên đường tròn, nhưng nó cũng dùng được cho những tín hiệu tăng lên.

@@ -1,7 +1,7 @@
 ---
 title: "Các vật acyclic"
 source: content/A10-homological-algebra/04-derived-functors/04-drvf-acyclic.md
-source_hash: "3f19737a"
+source_hash: "9a8a53b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Các giải thức nội xạ thuận tiện cho chứng minh và bất tiện cho tính toán. Một nhóm abel nội xạ như $\mathbb{Q}$ hay $\mathbb{Q}/\mathbb{Z}$ còn nhỏ, nhưng trên một vành nhóm hoặc với các bó, các vật nội xạ là lớn. Ta cần ít hơn tính nội xạ.
 
-::: definition def:drvf-acyclic (Vật acyclic)
+::: definition def:drvf-acyclic (Vật acyclic) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $\mathcal{A}$ có đủ vật nội xạ, và cho $F\colon \mathcal{A} \to \mathcal{B}$ khớp trái. Một vật $Q$ của $\mathcal{A}$ là một **vật acyclic đối với một hàm tử** $F$, hay $F$-acyclic, khi $R^iF(Q) = 0$ với mọi $i > 0$.
 :::
 
 Các vật nội xạ là acyclic đối với mọi $F$. Nếu $0 \to A \to Q \to C \to 0$ là khớp và $Q$ là $F$-acyclic, thì cứ ba số hạng của @eq:drvf-long có một số hạng là $0$ ở các bậc dương. Vậy $R^iF(C) \cong R^{i+1}F(A)$ với $i \geq 1$, và $R^1F(A)$ là đối hạt nhân của $F(Q) \to F(C)$. Ta lặp lại điều này và hạ bậc từng bước. Phương pháp này gọi là **dịch chuyển số chiều**.
 
-::: proposition prop:drvf-shifting (Dịch chuyển số chiều)
+::: proposition prop:drvf-shifting (Dịch chuyển số chiều) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $n \geq 1$, và cho $0 \to A \to Q^0 \to \cdots \to Q^{n-1} \to C \to 0$ là khớp với các vật $F$-acyclic $Q^0, \dots, Q^{n-1}$. Khi đó $R^iF(C) \cong R^{i+n}F(A)$ với mọi $i \geq 1$, và $R^nF(A)$ đẳng cấu với đối hạt nhân của $F(Q^{n-1}) \to F(C)$.
 :::
 
@@ -28,7 +28,7 @@ Một dãy khớp dài với các số hạng acyclic $Q^j$, được cắt thà
 
 ## Mọi giải thức acyclic đều dùng được
 
-::: lemma lem:drvf-acyclic-complex (Phức acyclic gồm các vật acyclic)
+::: lemma lem:drvf-acyclic-complex (Phức acyclic gồm các vật acyclic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $C$ là một phức acyclic bị chặn dưới, với các số hạng $C^i$ là $F$-acyclic. Khi đó $F(C)$ là acyclic.
 :::
 
@@ -36,7 +36,7 @@ Cho $C$ là một phức acyclic bị chặn dưới, với các số hạng $C^
 Các dãy $0 \to Z^i(C) \to C^i \to Z^{i+1}(C) \to 0$ là khớp. Với $i$ nhỏ, $Z^i(C) = 0$. Nếu $Z^i(C)$ là $F$-acyclic, thì $Z^{i+1}(C)$ cũng vậy, vì $R^jF(Z^{i+1}(C))$ nằm giữa $R^jF(C^i) = 0$ và $R^{j+1}F(Z^i(C)) = 0$ trong @eq:drvf-long. Vậy mọi $Z^i(C)$ là $F$-acyclic, và $0 \to F(Z^i(C)) \to F(C^i) \to F(Z^{i+1}(C)) \to 0$ là khớp với mọi $i$. Vậy hạt nhân của $F(C^i) \to F(C^{i+1})$ là $F(Z^i(C))$, và nó là ảnh của $F(C^{i-1})$.
 :::
 
-::: theorem thm:drvf-acyclic (Các giải thức acyclic tính hàm tử dẫn xuất)
+::: theorem thm:drvf-acyclic (Các giải thức acyclic tính hàm tử dẫn xuất) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F$ khớp trái và cho $\mathcal{A}$ có đủ vật nội xạ. Cho $A \to Q$ là một giải thức của $A$ gồm các vật $F$-acyclic, tức là một tựa đẳng cấu với $Q^i = 0$ với $i < 0$ và mọi $Q^i$ là $F$-acyclic. Cho $A \to I$ là một giải thức nội xạ. Mỗi cấu xạ nâng $\varphi\colon Q \to I$ của $1_A$ cảm sinh các đẳng cấu $H^i(F(Q)) \cong H^i(F(I)) = R^iF(A)$ với mọi $i$, và các đẳng cấu này không phụ thuộc vào $\varphi$.
 :::
 
@@ -52,7 +52,7 @@ Các môđun $E(M)$ của @ex:drvf-c2 là acyclic đối với hàm tử lấy p
 
 ## Hợp thành với một hàm tử khớp
 
-::: proposition prop:drvf-exact-composite (Hợp thành với một hàm tử khớp)
+::: proposition prop:drvf-exact-composite (Hợp thành với một hàm tử khớp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ khớp trái, và cho $\mathcal{A}$ có đủ vật nội xạ.
 
 1. Nếu $E\colon \mathcal{B} \to \mathcal{C}$ là khớp, thì $R^i(EF) \cong E(R^iF)$ với mọi $i$.

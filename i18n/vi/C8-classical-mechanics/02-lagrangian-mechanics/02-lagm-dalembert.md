@@ -1,7 +1,7 @@
 ---
 title: "Nguyên lý d'Alembert"
 source: content/C8-classical-mechanics/02-lagrangian-mechanics/02-lagm-dalembert.md
-source_hash: "e39732a3"
+source_hash: "ff155364"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,12 +16,18 @@ Ta viết $\mathbf{x} \in \mathbb{R}^d$ cho tất cả các vị trí cùng lúc
 Cho $Q \subseteq \mathbb{R}^d$ là không gian cấu hình của một hệ. Một **dịch chuyển ảo** tại vị trí $\mathbf{x} \in Q$ là một [[tangent-vector-manifold|vectơ tiếp xúc]] $\mathbf{w} \in T_{\mathbf{x}}Q$.
 :::
 
+::: lean def:lagm-virtual-displacement
+:::
+
 Một dịch chuyển ảo là vận tốc của một đường cong trong $Q$ đi qua $\mathbf{x}$ (@prop:sie-tangent-subspace). Nó không nhất thiết là vận tốc của chuyển động. Nó nói hệ có thể chuyển động như thế nào nếu nó chuyển động lúc này, và các sách cũ viết $\delta\mathbf{x}$ cho nó.
 
 ::: definition def:lagm-ideal-constraint (Ràng buộc lý tưởng)
 Cho $\mathbf{x}(t)$ là một đường cong trơn trong $Q$. Lực gọi là **lực ràng buộc** dọc theo nó là
 $$ \mathbf{R}(t) = m\mathbf{x}''(t) - \mathbf{F}(\mathbf{x}(t), \mathbf{x}'(t), t) . $$ {#eq:lagm-constraint-force}
 Ràng buộc là một ràng buộc lý tưởng dọc theo đường cong khi $\mathbf{R}(t)$ không sinh công trên các dịch chuyển ảo: $\mathbf{R}(t) \cdot \mathbf{w} = 0$ với mọi $t$ và mọi $\mathbf{w} \in T_{\mathbf{x}(t)}Q$. Khi đó đường cong là một chuyển động của hệ với ràng buộc lý tưởng.
+:::
+
+::: lean def:lagm-ideal-constraint
 :::
 
 Lực $\mathbf{R}$ là cái phải cộng thêm vào $\mathbf{F}$ để các phương trình Newton $m\mathbf{x}'' = \mathbf{F} + \mathbf{R}$ đúng. Một thanh với các khớp quay tự do và một đường ray trơn nhẵn là lý tưởng. Một đường ray có ma sát thì không, vì ma sát hướng ngược với vận tốc, vốn tiếp xúc với $Q$. Cũng có thể tạo ra một ràng buộc bằng các lò xo mạnh giữ hệ ở gần $Q$. Trong giới hạn các lò xo mạnh vô hạn, một chuyển động xuất phát trên $Q$ với một vận tốc tiếp xúc với $Q$ tuân theo một ràng buộc lý tưởng [@arnold1989, §17].
@@ -41,6 +47,9 @@ $$ (m\mathbf{x}'' - \mathbf{F}) \cdot \mathbf{w} = 0 \qquad \text{với mọi d�
 Cho đường cong thỏa mãn 1. Theo @eq:lagm-constraint-force, $m\mathbf{x}'' - \mathbf{F} = \mathbf{R}$, và $\mathbf{R} \cdot \mathbf{w} = 0$ với mỗi $\mathbf{w} \in T_{\mathbf{x}(t)}Q$ theo @def:lagm-ideal-constraint. Đây là 2. Ngược lại, cho 2 đúng, và đặt $\mathbf{R} = m\mathbf{x}'' - \mathbf{F}$. Khi đó các phương trình Newton đúng với lực $\mathbf{F} + \mathbf{R}$, và $\mathbf{R}$ không sinh công trên các dịch chuyển ảo. Đây là 1.
 
 Các vectơ $\partial\mathbf{X}/\partial q^i$ nằm trong $T_{\mathbf{x}(t)}Q$, nên 2 cho 3. Chúng lập thành một cơ sở theo @def:lagm-generalized-coordinates, và vế trái của @eq:lagm-dalembert tuyến tính theo $\mathbf{w}$. Vậy 3 cho 2.
+:::
+
+::: lean thm:lagm-dalembert
 :::
 
 Phần 2 của định lý là **nguyên lý d'Alembert**. Nó không có lực nào chưa biết. Trong hình vẽ @fig:lagm-dalembert, $\mathbf{F}$ và $m\mathbf{x}''$ không nhất thiết tiếp xúc với $Q$ hay vuông góc với nó, nhưng hiệu của chúng thì vuông góc. Với $m\mathbf{x}'' = \mathbf{0}$ nguyên lý mô tả sự cân bằng: các lực đã biết không sinh công trên một dịch chuyển ảo nào.
@@ -67,6 +76,9 @@ $$ f(\mathbf{y}) = \mathbf{R} \cdot (\mathbf{y} - \mathbf{a}) - (K + 1)\lvert \m
 có một cực đại địa phương trên $Q$ tại $\mathbf{a}$, và $\nabla f(\mathbf{a}) = \mathbf{R}$. Theo @thm:lagrange-several-constraints, $\mathbf{R} = \sum_j \lambda_j \nabla g_j(\mathbf{a})$ với các $\lambda_j$ duy nhất.
 
 Lấy đạo hàm $g_i(\mathbf{x}(t)) = c_i$ hai lần: $\nabla g_i \cdot \mathbf{x}'' + \mathbf{x}' \cdot D^2 g_i \, \mathbf{x}' = 0$. Thay $\mathbf{x}'' = m^{-1}(\mathbf{F} + \sum_j \lambda_j \nabla g_j)$. Đây là @eq:lagm-multiplier-system. Với các số $z_i$, không đồng thời bằng $0$, cho $\mathbf{n} = \sum_i z_i \nabla g_i \ne \mathbf{0}$. Khi đó $\sum_{i,j} z_i z_j \nabla g_i \cdot m^{-1}\nabla g_j = \mathbf{n} \cdot m^{-1}\mathbf{n} > 0$, nên ma trận xác định dương.
+:::
+
+::: lean prop:lagm-constraint-force
 :::
 
 ::: example ex:lagm-tension (Lực căng của một con lắc)

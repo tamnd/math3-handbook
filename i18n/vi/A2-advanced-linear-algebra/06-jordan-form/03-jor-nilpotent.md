@@ -1,7 +1,7 @@
 ---
 title: Toán tử lũy linh
 source: content/A2-advanced-linear-algebra/06-jordan-form/03-jor-nilpotent.md
-source_hash: "6171c8a4"
+source_hash: "05209850"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,6 +55,9 @@ $$ \sum_{i=1}^{s} (k_i + 1) + t = \dim W + (s + t) = \dim N(V) + \dim \ker N = n
 theo định lý hạng và số khuyết. Vậy chỉ cần chứng tỏ chúng độc lập. Giả sử
 $$ \sum_{i=1}^{s} \sum_{j=0}^{k_i} a_{ij} N^j u_i + \sum_{l=1}^{t} c_l z_l = 0. $$
 Áp dụng $N$. Các số hạng với $j = k_i$ và các $z_l$ đi tới $0$, và phần còn lại là $\sum_i \sum_{j < k_i} a_{ij} N^j w_i = 0$. Đây là các vectơ của cơ sở xích của $W$, nên $a_{ij} = 0$ với $j < k_i$. Phần còn lại là $\sum_i a_{i k_i} N^{k_i} u_i + \sum_l c_l z_l = 0$, một tổ hợp của một cơ sở của $\ker N$. Vậy mọi hệ số đều bằng $0$.
+:::
+
+::: lean thm:jor-nilpotent-structure
 :::
 
 Chứng minh này là một thuật toán, nhưng có một cách nhanh hơn để biết độ dài của các xích, mà không cần cơ sở nào. Hãy viết các xích thành các cột điểm, cạnh nhau, xích dài nhất trước. Đặt vectơ đầu tiên của mỗi xích, tức vectơ riêng, ở hàng trên cùng. Khi đó $N$ dời mỗi điểm lên một hàng, và đưa các điểm của hàng trên cùng về $0$.

@@ -1,7 +1,7 @@
 ---
 title: Đường song song
 source: content/G2-classical-geometry/10-hyperboloid/06-hyb-parallels.md
-source_hash: "cebd0b9e"
+source_hash: "29d65ccb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,14 +18,23 @@ Các đầu mút của các dây cung đến từ nón ánh sáng. Trên đườ
 Một **điểm lý tưởng** là một tia $\{ t \ell : t > 0 \}$ của một vectơ kiểu ánh sáng $\ell$ với $\ell_3 > 0$. Đường thẳng $\gamma$ có các điểm lý tưởng của $p + u$ và $p - u$, là các đầu mút của nó.
 :::
 
+::: lean def:hyb-ideal-point
+:::
+
 Ánh xạ $\kappa$ gửi điểm lý tưởng của $\ell$ tới điểm $(\ell_1 / \ell_3, \ell_2 / \ell_3)$ của đường tròn đơn vị. Hai đường thẳng không gặp nhau vẫn có thể có chung một đầu mút.
 
 ::: definition def:hyb-limiting-parallel (Song song giới hạn)
 Hai đường thẳng phân biệt của $\mathbf{H}^2$ là **song song giới hạn** nếu chúng không gặp nhau và có một điểm lý tưởng chung.
 :::
 
+::: lean def:hyb-limiting-parallel
+:::
+
 ::: definition def:hyb-ultraparallel (Các đường thẳng siêu song song)
 Hai đường thẳng của $\mathbf{H}^2$ là **các đường thẳng siêu song song** nếu chúng không gặp nhau và không có điểm lý tưởng chung.
+:::
+
+::: lean def:hyb-ultraparallel
 :::
 
 ::: proposition prop:hyb-two-reflections (Hai đường thẳng và hai phép phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}

@@ -52,6 +52,9 @@ $$ \mathbb{E}[F_n(x)] = F(x), \qquad \operatorname{Var}(F_n(x)) = \frac{F(x) \bi
 The indicators $\mathbf{1}\{X_i \le x\}$ are independent, as functions of independent variables, and each one is 1 with the probability $F(x)$. Their sum is binomial with the parameters $n$ and $F(x)$, with the mean $nF(x)$ and the variance $nF(x)(1 - F(x))$. Divide the mean by $n$ and the variance by $n^2$. The bound holds because $t(1 - t) \le \frac14$ for every $t$.
 :::
 
+::: lean prop:desc-ecdf-moments
+:::
+
 So $F_n(x)$ is right on average, and its standard deviation is at most $\frac{1}{2\sqrt n}$. With 100 values, $F_n(x)$ is typically within 0.05 of $F(x)$, and with 10000 values within 0.005. The error is largest where $F(x)$ is near $\frac12$ and smallest in the tails, where both $F$ and $1 - F$ are small.
 
 ::: theorem thm:desc-ecdf-pointwise (Convergence at each point)

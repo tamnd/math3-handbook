@@ -42,6 +42,9 @@ func Exit(rng *rand.Rand, mu, a, b, h float64) (t float64, top bool) {
 ```
 :::
 
+::: lean alg:ctm-exit
+:::
+
 With $h = \frac{1}{50}$ and seed $2$, the fraction of the sales in $40000$ runs is $0.3305$, and the mean time is $2.0091$. For $a = b = 1$ and $\mu = 0$, where the exact values are $\frac12$ and $1$, seed $1$ gives $0.5013$ and $1.0057$. The time is too long by less than $h$ in each run. A step that crosses both ends has a negligible probability here.
 
 So the mean time is still close to $2$. @prop:ctm-wald gives both numbers exactly. The proof stops two martingales at $\tau$, and this chapter builds the theory for it. It then asks what the path does after a random time, and it reflects the path at such a time. This gives the law of the maximum, of the passage times and of the last zero.

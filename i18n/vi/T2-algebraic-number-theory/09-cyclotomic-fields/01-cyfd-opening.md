@@ -1,7 +1,7 @@
 ---
 title: "Chứng minh năm 1847"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/01-cyfd-opening.md
-source_hash: "236d2a4f"
+source_hash: "52a6ee82"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ và với $y = 0$ công thức cũng đúng. Mọi nhân tử nằm trong vành 
 
 ::: definition def:cyfd-integer (Số nguyên chia đường tròn)
 Ta gọi **số nguyên chia đường tròn** là một phần tử của một vành $\mathbb{Z}[\zeta_n]$, tức là một tổng các căn của đơn vị với hệ số nguyên.
+:::
+
+::: lean def:cyfd-integer
 :::
 
 ::: example ex:cyfd-factor-five (Hai tổng của các lũy thừa bậc năm)

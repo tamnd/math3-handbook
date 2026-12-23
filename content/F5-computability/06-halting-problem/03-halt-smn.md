@@ -9,6 +9,9 @@ For all $m, n \ge 1$ there is a primitive recursive function $s^m_n \colon \math
 $$ \varphi^{(n)}_{s^m_n(e, a)}(y) \simeq \varphi^{(m + n)}_e(a, y). $$ {#eq:halt-smn}
 :::
 
+::: lean thm:halt-smn
+:::
+
 The program $P_{s^m_n(e, a)}$ is $P_e$ with its first $m$ inputs fixed to $a$. It is built in three parts.
 
 ::: algorithm alg:halt-smn (Fix the first inputs)

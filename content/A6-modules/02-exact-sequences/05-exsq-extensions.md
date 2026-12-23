@@ -18,7 +18,7 @@ Equivalence asks for more than $E \cong E'$. The isomorphism must be the identit
 
 ## The extensions of ℤ/p by ℤ/p
 
-::: proposition prop:exsq-zp-extensions (Extensions of ℤ/p by ℤ/p)
+::: proposition prop:exsq-zp-extensions (Extensions of ℤ/p by ℤ/p) {lean="none: the classification needs a count of all equivalence classes of extensions, a long case analysis that is not in Lean yet"}
 Let $p$ be a prime. There are exactly $p$ classes of extensions of $\mathbb{Z}/p$ by $\mathbb{Z}/p$ as $\mathbb{Z}$-modules. One class is split, with middle module $\mathbb{Z}/p \oplus \mathbb{Z}/p$. The other $p - 1$ classes all have middle module $\mathbb{Z}/p^2$.
 :::
 

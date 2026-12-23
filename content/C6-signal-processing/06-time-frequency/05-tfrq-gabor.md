@@ -10,6 +10,9 @@ $$ g_{na, mb}(t) = e^{2\pi i m b t} \, g(t - na) , \qquad n, m \in \mathbb{Z} . 
 If it is a frame of $L^2(\mathbb{R})$, it is a **Gabor frame**.
 :::
 
+::: lean def:tfrq-gabor
+:::
+
 There is one atom for each cell of area $ab$ in the plane of time and frequency (@fig:tfrq-lattice). For $ab < 1$ the atoms are dense, and we expect a surplus. Gabor's own choice was $ab = 1$.
 
 ::: figure fig:tfrq-lattice {fig=c6-tfrq-lattice width=0.95}

@@ -1,7 +1,7 @@
 ---
 title: "Điểm bất động và đệ quy"
 source: content/F5-computability/05-lambda-calculus/05-lcalc-fixed-points.md
-source_hash: "ee21991d"
+source_hash: "50c6303a"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \mathsf{Y} = \lambda f.\, (\lambda x.\, f (x x))(\lambda x.\, f (x x)). $$ {#
 Đặt $W = \lambda x.\, F (x x)$. Khi đó $\mathsf{Y} F \to_\beta W W \to_\beta F (W W)$, và $F (\mathsf{Y} F) \to_\beta F (W W)$. Vậy $\mathsf{Y} F$ và $F (\mathsf{Y} F)$ có chung kết quả rút gọn $F (W W)$, và $F (\mathsf{Y} F) =_\beta \mathsf{Y} F$.
 :::
 
+::: lean thm:lcalc-fixed-point
+:::
+
 Một hạng thức đóng $Z$ với $Z F =_\beta F (Z F)$ cho mọi $F$ là một **tổ hợp tử điểm bất động**. $\mathsf{Y}$ là tổ hợp tử của Curry.
 
 ::: proposition prop:lcalc-y-combinator (Hai tổ hợp tử điểm bất động)
@@ -27,6 +30,9 @@ Một hạng thức đóng $Z$ với $Z F =_\beta F (Z F)$ cho mọi $F$ là m�
 ::: proof
 1. Đặt $V = \lambda x.\, f (x x)$, để $\mathsf{Y} = \lambda f.\, V V$, và đặt $W = V[g/f]$. Bằng quy nạp theo độ dài của dãy rút gọn, mọi kết quả rút gọn của $\mathsf{Y} g$ là $(\lambda f.\, f^k (V V))\, g$ hoặc $g^k (W W)$ với một $k \ge 0$ nào đó. Không hạng thức nào trong số này là $g (\mathsf{Y} g)$.
 2. $\Theta F = A A F \to_\beta (\lambda f.\, f (A A f)) F \to_\beta F (A A F) = F (\Theta F)$.
+:::
+
+::: lean prop:lcalc-y-combinator
 :::
 
 @fig:lcalc-y vẽ cả hai.

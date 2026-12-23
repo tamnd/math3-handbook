@@ -78,6 +78,9 @@ Run @alg:tfrq-griffin-lim for the moduli of $x[n] = \cos \frac{\pi n^2}{64}$ (pe
 State and prove in Lean 4 with Mathlib that the squares of the three inner products of $(x, y)$ with the vectors @eq:tfrq-mercedes add up to $\frac32 (x^2 + y^2)$. The lemma `Real.sq_sqrt` helps.
 :::
 
+::: lean exr:tfrq-lean
+:::
+
 ## Talk about it
 
 - Explain to a friend why a musical score is a picture of time and frequency, and why it does not break Heisenberg's bound.

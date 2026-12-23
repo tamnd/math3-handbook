@@ -16,6 +16,9 @@ $$ T_2(v) = \tfrac12\, v \cdot T_0v , \qquad U_2(q) = \tfrac12\, q \cdot U_0q . 
 The function $L_2(q, v) = T_2(v) - U_2(q)$ is the linearized Lagrangian at $p$.
 :::
 
+::: lean def:sosc-quadratic-parts
+:::
+
 Here $q$ and $v$ are columns of $n$ numbers. The matrix $T_0$ is always positive definite. The matrix $U_0$ is only symmetric.
 
 Let $\tilde{q} = \chi(q)$ be another chart with $\chi(0) = 0$, and let $J = D\chi(0)$. Then
@@ -33,6 +36,9 @@ $$ T_0q'' + U_0q = 0 . $$ {#eq:sosc-linear}
 
 ::: proof
 By @eq:lagm-natural-equations the field is $Z(q, v) = (v, a(q, v))$ with $G(q)a = -\nabla U(q) - b(q, v)$. Here $G = (g_{ij})$, $\nabla U$ is the column of the partial derivatives, and each entry of $b$ is a sum of terms $b_{jk}(q)v^jv^k$. The derivative of $b$ at $(0, 0)$ is $0$, since $b$ is quadratic in $v$. Differentiate $G(q)a = -\nabla U(q) - b$ at $(0, 0)$, where $a = 0$. The derivative of $a$ in the direction $(\delta q, \delta v)$ is then the solution $\delta a$ of $G(0)\,\delta a = -U_0\,\delta q$. Since $G(0) = T_0$, this is @eq:sosc-first-order. The Lagrange equations of $L_2$ are $\frac{d}{dt}(T_0q') = -U_0q$, which is @eq:sosc-linear.
+:::
+
+::: lean prop:sosc-linearized
 :::
 
 So we can linearize the equations of motion, or keep the quadratic part of $L$. The second way is shorter, since it needs no equations of motion.

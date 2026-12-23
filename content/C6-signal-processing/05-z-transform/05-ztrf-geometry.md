@@ -38,6 +38,9 @@ Let $0 < \omega_0 < \pi$ and $0 < r < 1$. The **notch filter** at $\omega_0$ wit
 $$ H(z) = \frac{1 - 2\cos\omega_0\, z^{-1} + z^{-2}}{1 - 2r\cos\omega_0\, z^{-1} + r^2 z^{-2}} . $$ {#eq:ztrf-notch}
 :::
 
+::: lean def:ztrf-notch
+:::
+
 Its first tap is $1$, so the gain far from $\omega_0$ is only near $1$.
 
 ::: example ex:ztrf-notch (The notch at 50 Hz)
@@ -56,6 +59,9 @@ The notch at 50 Hz for 8000 samples per second. (a) The gain for $r = 0.99$ (sol
 An **all-pass filter** is a stable filter with $|\hat h(\omega)| = 1$ for all $\omega$.
 :::
 
+::: lean def:ztrf-all-pass
+:::
+
 The delay $z^{-1}$ is one. Others pair a pole $p$ with a zero at $1/\bar p$, the mirror image of $p$ in the unit circle.
 
 ::: proposition prop:ztrf-all-pass (All-pass filters)
@@ -66,6 +72,9 @@ is a causal all-pass filter. Its pole is $p$, and for $p \ne 0$ its zero is $1/\
 (b) $|H_p(z)| < 1$ for $|z| > 1$, and $|H_p(z)| > 1$ for $|z| < 1$ with $z \ne 0, p$.
 
 (c) The group delay of $H_p$ is $\tau(\omega) = \dfrac{1 - |p|^2}{|e^{i\omega} - p|^2} > 0$.
+:::
+
+::: lean prop:ztrf-all-pass
 :::
 
 The proof is @exr:ztrf-all-pass. On the circle $\bar z = z^{-1}$, so $|z^{-1} - \bar p| = |\bar z - \bar p| = |z - p| = |1 - p z^{-1}|$. By @eq:ltis-inversion an all-pass filter keeps the energy of every signal in $\ell^2$. For $p = 0.5$ the delay is $3$ samples at the frequency $0$ and $\frac13$ sample at $\pi$, so slow waves come later than fast ones.

@@ -1,7 +1,7 @@
 ---
 title: "Bình phương tối thiểu tổng quát"
 source: content/P2-statistics/12-normal-linear-model/04-nlm-gls.md
-source_hash: "dfab77aa"
+source_hash: "1cfdcf49"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,6 +51,9 @@ vì $V^{-1/2}V^{-1/2} = V^{-1}$. Nó cực tiểu hóa $\lVert \mathbf{y}^* - X^
 2. Theo @thm:ols-moments trong mô hình đã làm trắng, ma trận hiệp phương sai là $\sigma^2(X^{*\mathsf T}X^*)^{-1} = \sigma^2(X^{\mathsf T}V^{-1}X)^{-1}$.
 3. Thống kê này là tổng bình phương phần dư của mô hình đã làm trắng chia cho $n - p$, nó không chệch theo @prop:ols-rss-expectation.
 4. Nếu $\boldsymbol{\varepsilon}$ có phân phối chuẩn thì $\boldsymbol{\varepsilon}^* = V^{-1/2}\boldsymbol{\varepsilon}$ cũng vậy (@thm:sdist-mvn-affine), với ma trận hiệp phương sai $\sigma^2 I_n$. Hãy áp dụng @thm:ols-normal-inference cho mô hình đã làm trắng.
+:::
+
+::: lean thm:nlm-aitken
 :::
 
 Mọi $L$ khả nghịch với $LL^{\mathsf T} = V$ cũng làm trắng được: $L^{-1}\boldsymbol{\varepsilon}$ có ma trận hiệp phương sai $\sigma^2 L^{-1}VL^{-\mathsf T} = \sigma^2 I_n$, và chứng minh vẫn đúng. Một chương trình dùng [[cholesky-factorization|thừa số Cholesky]] của @thm:cholesky, vốn là ma trận tam giác và rẻ để tính, thay cho căn bậc hai đối xứng.

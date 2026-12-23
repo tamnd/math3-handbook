@@ -84,6 +84,9 @@ Let $D$ be Jordan measurable and let $f$ be bounded on $D$ and continuous at eac
 Let $\mathbf{a}$ be a point of $Q$. If $\mathbf{a}$ is an interior point of $D$, then $f_D = f$ on a ball around $\mathbf{a}$, so $f_D$ is continuous at $\mathbf{a}$. If $\mathbf{a}$ is not in the closure of $D$, then $f_D = 0$ on a ball around $\mathbf{a}$, so again $f_D$ is continuous there. The other points of $Q$ lie in $\partial D$, which has content zero. Now apply @thm:mult-integrable-content-zero.
 :::
 
+::: lean prop:mult-continuous-region
+:::
+
 ::: proposition prop:volume-additive (Additivity over regions)
 Let $D_1$ and $D_2$ be Jordan measurable, and suppose that $D_1 \cap D_2$ has content zero. Then $D_1 \cup D_2$ is Jordan measurable. If $f$ is bounded on $D_1 \cup D_2$ and integrable on $D_1$ and on $D_2$, then
 $$ \int_{D_1 \cup D_2} f = \int_{D_1} f + \int_{D_2} f . $$

@@ -48,6 +48,9 @@ $$ \sqrt{I_\phi(\phi)} = \sqrt{I_\theta(h(\phi))} \, |h'(\phi)| . $$
 The right side is the density of $\phi = g(\theta)$ when $\theta$ has the density $\sqrt{I_\theta}$, by the change of variables formula for densities. Both sides may be improper; the identity holds as an identity of functions.
 :::
 
+::: lean prop:conj-jeffreys-invariant
+:::
+
 ::: example ex:conj-jeffreys-cases (Three Jeffreys priors)
 1. Bernoulli. $I(p) = \frac{1}{p(1-p)}$, so $\pi_J(p) \propto p^{-1/2}(1-p)^{-1/2}$. This is the proper law $\operatorname{Beta}(\frac12, \frac12)$, and after $k$ successes in $n$ trials the posterior is $\operatorname{Beta}(k + \frac12, n - k + \frac12)$ (@fig:conj-jeffreys).
 2. Normal mean with a known $\sigma$. $I(\mu) = \frac{1}{\sigma^2}$ is constant, so $\pi_J$ is the flat prior of @ex:conj-flat-normal.

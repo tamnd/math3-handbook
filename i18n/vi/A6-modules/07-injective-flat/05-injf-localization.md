@@ -1,7 +1,7 @@
 ---
 title: Địa phương hóa môđun
 source: content/A6-modules/07-injective-flat/05-injf-localization.md
-source_hash: "0915f29d"
+source_hash: "dfa3a118"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Vậy $\mathbb{Q} \otimes M \cong S^{-1}M$ với $S = \mathbb{Z} \setminus \{0\}
 $$ \mathbb{Z}_{(p)} \otimes \mathbb{Z}/n \cong (\mathbb{Z}/n)_{(p)} \cong \mathbb{Z}/p^e . $$ {#eq:injf-zp-zn}
 Điều này cho các địa phương hóa của mỗi nhóm abel hữu hạn từ các nhân tử bất biến của nó.
 
-::: algorithm alg:injf-localize (Địa phương hóa một nhóm abel hữu hạn)
+::: algorithm alg:injf-localize (Địa phương hóa một nhóm abel hữu hạn) {lean="none: chứng minh cần địa phương hóa của một nhóm cyclic hữu hạn tại một số nguyên tố và việc theo dõi các nhân tử bất biến, mà Mathlib không có"}
 Đầu vào: các nhân tử bất biến $d_1 \mid d_2 \mid \dots \mid d_k$ của một nhóm abel hữu hạn $A$, và một số nguyên tố $p$. Đầu ra: các nhân tử bất biến của $A_{(p)}$.
 
 1. với mỗi $i$: $e_i \gets$ số mũ của $p$ trong $d_i$

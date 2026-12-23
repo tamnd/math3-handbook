@@ -1,7 +1,7 @@
 ---
 title: "Cực đại và các luật arcsin"
 source: content/P4-stochastic-processes/13-donsker/05-dnsk-uses.md
-source_hash: "8a46c6ec"
+source_hash: "28ef3ac2"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,6 +113,9 @@ func Functionals(w []float64) (top, positive, last float64) {
     return top, positive / n, last / n
 }
 ```
+:::
+
+::: lean alg:dnsk-functionals
 :::
 
 Với các bước ngẫu nhiên có các bước $E - 1$, $20000$ lần chạy cho mỗi $n$ với hạt giống $2$ cho các tỉ lệ và các trung bình sau.

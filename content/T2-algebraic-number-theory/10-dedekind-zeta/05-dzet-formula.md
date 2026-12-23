@@ -12,6 +12,9 @@ $$ \zeta_K(s) = \sum_{\mathfrak{a}} \frac{1}{(\operatorname{N}\mathfrak{a})^s} =
 where $\mathfrak{a}$ runs through the nonzero ideals of $\mathcal{O}_K$ and $a_m$ is the number of ideals of norm $m$.
 :::
 
+::: lean def:dzet-zeta
+:::
+
 By @thm:dzet-ideal-count we have $a_1 + \dots + a_m = I_K(m) \leq C'm$ for some constant $C'$. So the series converges for $\operatorname{Re} s > 1$, and it converges absolutely, because $a_m \geq 0$. For $K = \mathbb{Q}$ it is the zeta function $\zeta(s)$.
 
 ::: proposition prop:dzet-euler (Euler product) {lean="none: Mathlib has no Euler product over the prime ideals for the Dedekind zeta function, and the proof is long"}
@@ -36,6 +39,9 @@ This is the **analytic class number formula**.
 The first $m$ coefficients of $\zeta_K$ have the sum $I_K(m)$. By @thm:dzet-ideal-count there is a constant $C$ with
 $$ \lvert I_K(m) - h_K\kappa_Km\rvert \leq C\,m^{1-1/n} \qquad \text{for all } m \geq 1 . $$
 Here $0 \leq 1 - \frac1n < 1$. So @thm:dzet-tauberian-easy applies with $c = h_K\kappa_K$ and $b = 1 - \frac1n$. The number $h_K\kappa_K$ is positive, and it is the right side of @eq:dzet-class-number-formula.
+:::
+
+::: lean thm:dzet-class-number-formula
 :::
 
 @fig:dzet-parts shows where each factor comes from. The left side is built from the prime ideals. The right side contains the invariants of the field from Chapters 1 to 7.

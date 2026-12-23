@@ -12,7 +12,7 @@ is the kernel of the homomorphism
 $$ \Delta\colon \prod_n M_n \to \prod_n M_n, \qquad \Delta(x)_n = x_n - f_n(x_{n+1}) . $$ {#eq:drvf-delta-lim}
 So $\lim$ is a left exact functor. It is not exact. The group $\mathbb{Z}$ maps onto every $\mathbb{Z}/p^n$. As a map from the constant tower $\mathbb{Z}$ to the tower $\mathbb{Z}/p^n$ this is epi, but on limits it is $\mathbb{Z} \to \mathbb{Z}_p$, where $\mathbb{Z}_p = \lim \mathbb{Z}/p^n$ is the ring of the $p$-adic integers. It is not onto, since $\mathbb{Z}_p$ is uncountable: there are $p$ ways to lift an element of $\mathbb{Z}/p^n$ to $\mathbb{Z}/p^{n+1}$.
 
-::: theorem thm:drvf-lim (The derived functors of the limit of a tower)
+::: theorem thm:drvf-lim (The derived functors of the limit of a tower) {lean="none: Mathlib has no the derived functors of the limit of a tower"}
 The category of towers of $R$-modules has enough injectives. The **first derived functor of the limit** is $R^1\lim M_n = \operatorname{coker} \Delta$, and $R^i\lim = 0$ for $i \geq 2$. If all transition maps $f_n$ are onto, then $R^1\lim M_n = 0$.
 :::
 
@@ -46,7 +46,7 @@ The images of the $M_k$ in $M_n$ form a descending chain, and the condition says
 The images of $M_k$ in $M_0$ for two towers. Left: the maps of $\cdots \to \mathbb{Z} \to \mathbb{Z}$ are multiplications by $2$, and the images $2^k\mathbb{Z}$ shrink forever. Right: the maps of $\cdots \to \mathbb{Z}/8 \to \mathbb{Z}/8$ are multiplications by $2$. The images become $0$ after three steps, and the Mittag-Leffler condition holds.
 :::
 
-::: proposition prop:drvf-mittag-leffler (Mittag-Leffler)
+::: proposition prop:drvf-mittag-leffler (Mittag-Leffler) {lean="none: the statement uses the derived functors of the limit of a tower, which Mathlib does not have"}
 If a tower $M$ satisfies the Mittag-Leffler condition, then $R^1\lim M_n = 0$.
 :::
 
@@ -63,7 +63,7 @@ If two subgroups $L' \subseteq L$ of $\mathbb{Z}^r$ have the same rank, then the
 
 ## Towers of complexes
 
-::: theorem thm:drvf-milnor (Milnor exact sequence)
+::: theorem thm:drvf-milnor (Milnor exact sequence) {lean="none: the statement uses the derived functors of the limit of a tower, which Mathlib does not have"}
 Let $\cdots \to C_2 \to C_1 \to C_0$ be a tower of complexes of $R$-modules whose transition maps are onto in each degree. For each $i$ there is an exact sequence
 $$ 0 \to R^1\lim H^{i-1}(C_n) \to H^i(\lim C_n) \to \lim H^i(C_n) \to 0 . $$ {#eq:drvf-milnor}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Chương trình phổ dụng
 source: content/F5-computability/06-halting-problem/02-halt-universal.md
-source_hash: "46e81804"
+source_hash: "17eede60"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ $$ \Phi_k(e, x_1, \dots, x_k) \simeq \varphi^{(k)}_e(x_1, \dots, x_k). $$
 Một chương trình tính $\Phi_k$ là một *chương trình phổ dụng*. Ta viết $\Phi$ thay cho $\Phi_1$.
 :::
 
+::: lean def:halt-universal
+:::
+
 ::: theorem thm:halt-universal (Hàm phổ dụng tính được)
 Với mỗi $k \ge 1$, hàm phổ dụng $\Phi_k$ tính được. Vậy có một chương trình $U_k$ mà, khi được cho $e$ và $x \in \mathbb{N}^k$, dừng đúng khi $P_e$ dừng trên $x$, và khi đó cho cùng đầu ra.
 :::
 
 ::: proof
 Theo @thm:murec-normal-form, $\Phi_k(e, x) \simeq U(\mu s \, [\, T_k(e, x, s) \,])$, với $T_k$ và $U$ đệ quy nguyên thủy; hàm đầu ra $U$ này không phải là chương trình $U_k$. Vế phải được dựng bằng phép hợp và một phép cực tiểu hóa từ các hàm đệ quy nguyên thủy của $(e, x)$, nên nó là một hàm đệ quy bộ phận $k + 1$ đối số (@def:murec-partial-recursive). Theo @thm:murec-recursive-computable, nó tính được.
+:::
+
+::: lean thm:halt-universal
 :::
 
 Một chương trình phổ dụng cũng có thể thực hiện lần lượt từng lệnh, như một máy tính.

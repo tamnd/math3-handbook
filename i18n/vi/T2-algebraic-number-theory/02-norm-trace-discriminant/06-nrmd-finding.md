@@ -1,7 +1,7 @@
 ---
 title: "Tìm một cơ sở nguyên"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/06-nrmd-finding.md
-source_hash: "e492e5c1"
+source_hash: "ecba5eb3"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ $$ z a^{n-1-j} = \frac{c_ja^{n-1}}{p} + \frac{a^n}{p}\bigl(c_{j+1} + c_{j+2}a + 
 Vì $p$ chia hết mọi hệ số của $f(x)$ trừ hệ số đầu tiên, phương trình $f(a) = 0$ cho $a^n/p \in \mathbb{Z}[a]$. Vậy $y = c_ja^{n-1}/p$ nằm trong $\mathcal{O}_K$, và chuẩn của nó là một số nguyên. Nhưng $\operatorname{N}(a)$ là $f(0)$ sai khác dấu, và $p$ chia hết $f(0)$ đúng một lần. Vậy
 $$ \operatorname{N}(y) = \frac{c_j^n \operatorname{N}(a)^{n-1}}{p^n} $$
 có $p^{n-1}$ ở tử số và $p^n$ ở mẫu số, và $p$ không chia hết $c_j$. Đây không phải là một số nguyên, mâu thuẫn.
+:::
+
+::: lean lem:nrmd-eisenstein
 :::
 
 Bổ đề thường được dùng sau một phép tịnh tiến. Với mọi số nguyên $c$ ta có $\mathbb{Z}[a] = \mathbb{Z}[a - c]$, và $a - c$ là một nghiệm của $f(x + c)$.

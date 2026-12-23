@@ -1,7 +1,7 @@
 ---
 title: "Các nguyên tố trên một nguyên tố"
 source: content/T2-algebraic-number-theory/04-ramification/02-ramk-efg.md
-source_hash: "a207617e"
+source_hash: "1ed17ab5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ $$ e(\mathfrak{P}/\mathfrak{p}) = v_{\mathfrak{P}}(\mathfrak{p}\mathcal{O}_L) \g
 Còn **bậc thặng dư** của $\mathfrak{P}$ trên $\mathfrak{p}$ là bậc $f(\mathfrak{P}/\mathfrak{p}) = [\mathcal{O}_L/\mathfrak{P} : \mathcal{O}_K/\mathfrak{p}]$.
 :::
 
+::: lean def:ramk-ef
+:::
+
 Vậy $\operatorname{N}\mathfrak{P} = (\operatorname{N}\mathfrak{p})^{f(\mathfrak{P}/\mathfrak{p})}$. Với $K = \mathbb{Q}$ và $\mathfrak{p} = p\mathbb{Z}$, ta nói rằng $\mathfrak{P}$ nằm trên $p$, và $f$ là số mũ trong $\operatorname{N}\mathfrak{P} = p^f$. Ta viết $e$ và $f$ khi các nguyên tố đã rõ. Bậc thặng dư $f$ không liên quan gì tới một đa thức $f(x)$, vì đa thức luôn được viết kèm biến của nó.
 
 Trong một tháp $F \subseteq K \subseteq L$ với các nguyên tố $\mathfrak{P}$ trên $\mathfrak{p}$ trên $\mathfrak{q}$ của $F$, cả hai số đều nhân với nhau:
@@ -29,6 +32,9 @@ Với $f$, đây là công thức tháp cho bậc của các trường. Với $e
 ::: theorem thm:ramk-fundamental (Các bậc trên một nguyên tố cộng lại)
 Cho $K \subseteq L$ là các trường số và $\mathfrak{p}$ là một nguyên tố của $K$. Cho $\mathfrak{P}_1, \dots, \mathfrak{P}_g$ là các nguyên tố của $L$ trên $\mathfrak{p}$, với $e_i = e(\mathfrak{P}_i/\mathfrak{p})$ và $f_i = f(\mathfrak{P}_i/\mathfrak{p})$. Khi đó
 $$ \sum_{i=1}^{g} e_if_i = [L : K] . $$ {#eq:ramk-fundamental}
+:::
+
+::: lean thm:ramk-fundamental
 :::
 
 Với $K = \mathbb{Q}$, chuẩn cho một chứng minh trong một dòng: $p^n = \operatorname{N}(p\mathcal{O}_L) = \prod \operatorname{N}\mathfrak{P}_i^{e_i} = p^{\sum e_if_i}$. Trong trường hợp tổng quát, ta muốn đếm như vậy cho vành $\mathcal{O}_L/\mathfrak{p}\mathcal{O}_L$ như một không gian vectơ trên $k = \mathcal{O}_K/\mathfrak{p}$. Khó khăn là $\mathcal{O}_L$ không nhất thiết có một cơ sở trên $\mathcal{O}_K$ (so sánh với A7, @thm:dede-steinitz). Sau khi địa phương hóa tại $\mathfrak{p}$ thì nó có.
@@ -56,6 +62,9 @@ Cho $\mathfrak{a}$ là một iđêan khác không của $\mathcal{O}_K$. Khi đ�
 Cả hai vế có tính nhân theo $\mathfrak{a}$ (@thm:idfn-norm-multiplicative), nên cho $\mathfrak{a} = \mathfrak{p}$ là một nguyên tố. Khi đó vế trái là $\prod \operatorname{N}\mathfrak{P}_i^{e_i} = \prod (\operatorname{N}\mathfrak{p})^{e_if_i}$. Hãy dùng @eq:ramk-fundamental.
 :::
 
+::: lean cor:ramk-norm-extension
+:::
+
 ## Tên của các dạng
 
 ::: definition def:ramk-splitting (Phân rã, trơ, phân nhánh)
@@ -65,6 +74,9 @@ Cho $\mathfrak{p}$ là một nguyên tố của $K$, và cho $e_i$, $f_i$ và $g
 2. $\mathfrak{p}$ là một **số nguyên tố trơ** trong $L$ nếu $\mathfrak{p}\mathcal{O}_L$ là một nguyên tố của $L$. Khi đó $g = 1$, $e_1 = 1$ và $f_1 = [L : K]$.
 3. $\mathfrak{p}$ là một **số nguyên tố phân nhánh** trong $L$ nếu có $e_i$ lớn hơn $1$, và nó *không phân nhánh* trong $L$ nếu mọi $e_i$ đều là $1$.
 4. $\mathfrak{p}$ *phân nhánh hoàn toàn* trong $L$ nếu $g = 1$ và $e_1 = [L : K]$. Khi đó $f_1 = 1$.
+:::
+
+::: lean def:ramk-splitting
 :::
 
 Trong một trường bậc hai, các trường hợp này bao gồm mọi $p$. Tổng của các $e_if_i$ là $2$, nên $p$ phân rã hoàn toàn, trơ, hoặc phân nhánh hoàn toàn. Quy tắc cho $\mathbb{Z}[\sqrt{-5}]$ trong A7, @prop:dede-quadratic-primes, bây giờ đọc là: $2$ và $5$ phân nhánh, $3$ và $7$ phân rã hoàn toàn, còn $11$ trơ (@fig:ramk-spec).

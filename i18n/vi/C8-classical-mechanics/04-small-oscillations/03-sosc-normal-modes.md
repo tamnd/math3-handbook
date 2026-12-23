@@ -1,7 +1,7 @@
 ---
 title: "Các dao động chuẩn"
 source: content/C8-classical-mechanics/04-small-oscillations/03-sosc-normal-modes.md
-source_hash: "6463d545"
+source_hash: "4491baea"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ s_j \cdot T_0s_k = \begin{cases} 1 & \text{nếu } j = k , \\ 0 & \text{nếu
 Các số $\lambda_k$ là các nghiệm của @eq:sosc-secular kể cả bội. Với $q = \sum_k y_ks_k$ các phần bậc hai là
 $$ T_2 = \tfrac12\sum_k (y_k')^2 , \qquad U_2 = \tfrac12\sum_k \lambda_ky_k^2 , $$ {#eq:sosc-diagonal}
 và các phương trình $T_0q'' + U_0q = 0$ trở thành $y_k'' = -\lambda_ky_k$ với $k = 1, \dots, n$. Nếu $U_0$ xác định dương, thì mọi $\lambda_k$ đều dương.
+:::
+
+::: lean thm:sosc-normal-modes
 :::
 
 Bạn chứng minh điều này trong @exr:sosc-normal-modes. Ý tưởng là dùng $x \cdot T_0y$ làm tích trong. Viết $T_0 = CC^{\mathsf T}$ với nhân tử Cholesky $C$. Trong các tọa độ $x = C^{\mathsf T}q$ động năng là $\frac12\lVert x'\rVert^2$, và thế năng có ma trận đối xứng
@@ -45,12 +48,21 @@ $$ y = \begin{cases} A\cos(\nu t - \delta) & \text{nếu } \lambda = \nu^2 > 0 ,
 Một **dao động chuẩn** của hệ tuyến tính hóa là một chuyển động $q(t) = A\cos(\nu t - \delta)\,s$ với $\nu > 0$ và $U_0s = \nu^2T_0s$, $s \ne 0$. Cột $s$ là hình dạng của dao động chuẩn.
 :::
 
+::: lean def:sosc-normal-mode
+:::
+
 ::: definition def:sosc-normal-frequency (Tần số chuẩn)
 Các số $\nu_k = \sqrt{\lambda_k}$ với các nghiệm dương $\lambda_k$ của @eq:sosc-secular là các **tần số chuẩn** của hệ tại vị trí cân bằng. Một tên khác là tần số đặc trưng.
 :::
 
+::: lean def:sosc-normal-frequency
+:::
+
 ::: definition def:sosc-zero-mode (Dao động không)
 Một **dao động không** là một cột $s \ne 0$ với $U_0s = 0$. Khi đó $\lambda = 0$ là một nghiệm của @eq:sosc-secular, và $q(t) = (a + bt)s$ là một chuyển động của hệ tuyến tính hóa với mọi số $a$ và $b$.
+:::
+
+::: lean def:sosc-zero-mode
 :::
 
 Theo @eq:sosc-congruence các tần số không phụ thuộc vào bản đồ: nếu $\tilde{q} = Jq$, thì $\det(U_0 - \lambda T_0) = (\det J)^2\det(\tilde{U}_0 - \lambda\tilde{T}_0)$. Chu kỳ của dao động chuẩn là $2\pi/\nu$.

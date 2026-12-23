@@ -1,7 +1,7 @@
 ---
 title: Định lý Ionescu-Tulcea suy từ định lý Kolmogorov
 source: content/P4-stochastic-processes/01-kolmogorov-extension/07-kext-ionescu.md
-source_hash: "6139a005"
+source_hash: "41a66e2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \mathbb{P}(A' \cap \{X_{n+1} \in B\}) = \int_A P_n(x, B) \, \lambda_n(dx) = \
 Đây là phần 2.
 
 *Bước 4: các xích.* Với $P_n(x, \cdot) = P(x_n, \cdot)$, @eq:kext-it-fdd chính là @eq:mkv-fdd, và phần 2 cho @eq:mkv-chain.
+:::
+
+::: lean thm:kext-ionescu-tulcea
 :::
 
 Ionescu-Tulcea chứng minh định lý mà không cần điều kiện nào trên $E$ [@ionescutulcea1949], bằng cách lấy tích phân theo từng tọa độ một thay cho các tập compact. P3 đã phát biểu dạng tổng quát này. Trường hợp Ba Lan bao gồm các tập đếm được của Chương 2, đường thẳng thực và $\mathbb{R}^d$. Ngược lại, với $S = \mathbb{R}$ và $T = \mathbb{N}$, định lý này cho định lý mở rộng, vì theo @thm:cexp-regular-exists mỗi $\lambda_{n+1}$ tách thành $\lambda_n$ và một hạch $P_n$ (@exr:kext-extension-from-it). Sự tách này đúng trên mọi không gian Ba Lan, nhưng P3 không chứng minh điều đó.

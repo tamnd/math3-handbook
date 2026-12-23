@@ -12,6 +12,9 @@ A series $a_0 + a_1 + a_2 + \cdots$ in $\mathbb{Q}_p$ converges exactly when $a_
 If the series converges, the differences $a_n$ of the partial sums tend to $0$. Conversely $\lvert a_m + \dots + a_n \rvert \leq \max(\lvert a_m \rvert, \dots, \lvert a_n \rvert)$, so the partial sums are a Cauchy sequence. The bound for the sum follows in the same way. For the last claim, both double sums differ from the finite sum over $k, j < n$ by at most $\max_{m \geq n}\varepsilon_m$, and this tends to $0$.
 :::
 
+::: lean lem:padl-terms
+:::
+
 Over the real numbers the harmonic series shows that this is false. So a power series $a_0 + a_1x + a_2x^2 + \cdots$ with $a_n \to 0$ converges for every $x \in \mathbb{Z}_p$. It converges uniformly, so it is a continuous function on $\mathbb{Z}_p$. How many zeros can it have? A polynomial of degree $N$ has at most $N$. For a power series the largest coefficients take the place of the degree.
 
 ::: theorem thm:padl-strassmann (Strassmann) {lean="none: Mathlib does not have the theorem of Strassmann, whose proof needs Weierstrass preparation for power series"}

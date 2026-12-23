@@ -8,6 +8,9 @@ The pattern of @fig:wpg-opening repeats in two independent directions. Its group
 A **wallpaper group** is a discrete subgroup $G$ of $E(2)$ whose translation subgroup contains two translations with linearly independent vectors.
 :::
 
+::: lean def:wpg-wallpaper-group
+:::
+
 Let $G$ be a wallpaper group. The orbit of $O$ under $T$ is the set $\Lambda$, so each disc holds only finitely many vectors of $\Lambda$. By @lem:wpg-discrete-translations, $\Lambda$ is a plane lattice, the lattice of $G$. The group of the chessboard in @ex:wpg-chessboard is a wallpaper group. A frieze group is not one, since its vectors lie on one line. The finite groups of @thm:ipl-leonardo are not wallpaper groups either.
 
 ::: theorem thm:wpg-ten-point-groups (The ten point groups) {lean="none: the proof is long and is left to a later pass"}
@@ -33,12 +36,18 @@ The groups made from $T$ and $G_0$ in this way are the simplest ones. For them, 
 A wallpaper group $G$ is **symmorphic** if there is a point $P$ such that for each $A$ in $G_0$, some element of $G$ with the linear part $A$ fixes $P$.
 :::
 
+::: lean def:wpg-symmorphic
+:::
+
 ::: proposition prop:wpg-symmorphic-split (Symmorphic groups split)
 Let $G$ be symmorphic, with the point $P$ as in the definition, and let $G_P$ be the stabilizer of $P$. Then $p$ maps $G_P$ isomorphically onto $G_0$, and $G$ is the semidirect product $T \rtimes G_P$.
 :::
 
 ::: proof
 An isometry that fixes $P$ and has the linear part $I$ is the identity, so $p$ is injective on $G_P$. It is onto $G_0$ by the definition. Let $g \in G$, and let $h \in G_P$ have the same linear part. Then $p(gh^{-1}) = I$, so $gh^{-1} \in T$ and $g \in T G_P$. Also $T \cap G_P = \{1\}$, since a translation with a fixed point is the identity, and $T$ is normal by @prop:wpg-exact-sequence. So $G = T \rtimes G_P$ by @def:sdp-semidirect.
+:::
+
+::: lean prop:wpg-symmorphic-split
 :::
 
 ::: example ex:wpg-symmorphic (Symmorphic and not symmorphic)

@@ -1,7 +1,7 @@
 ---
 title: Tính nhất quán
 source: content/C1-numerical-analysis/11-multistep-methods/03-lmm-consistency.md
-source_hash: "ae00b53d"
+source_hash: "f47edb6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ với mọi $n$ mà $t_{n + k} \le T$, và $\omega(kh) \to 0$ khi $h \to 0$.
 Theo @eq:lmm-constants, $C_0 = \sum_j \alpha_j = \rho(1)$ và $C_1 = \sum_j j \alpha_j - \sum_j \beta_j = \rho'(1) - \sigma(1)$. Vậy phần 1 là @thm:lmm-order-conditions với $p = 1$. Với phần 2, viết $t = t_n$ và
 $$ y(t + jh) = y(t) + jh \, y'(t) + \int_0^{jh} \big( y'(t + s) - y'(t) \big) \, ds , \qquad y'(t + jh) = y'(t) + r_j , $$
 trong đó tích phân có độ lớn không quá $jh \, \omega(kh)$ và $\lvert r_j \rvert \le \omega(kh)$. Đặt các biểu thức này vào @eq:lmm-operator. Các số hạng chứa $y(t)$ và $h y'(t)$ có các thừa số $C_0 = 0$ và $C_1 = 0$, và phần còn lại không quá $\sum_j (j \lvert \alpha_j \rvert h + \lvert \beta_j \rvert h) \, \omega(kh)$. Cuối cùng $y'$ liên tục trên khoảng đóng, nên nó [[uniform-continuity|liên tục đều]], và $\omega(\delta) \to 0$ khi $\delta \to 0$.
+:::
+
+::: lean prop:lmm-consistency
 :::
 
 Phần 2 chỉ đòi hỏi $y \in C^{1}$, và điều này đúng mỗi khi $f$ liên tục. Đó là dạng ta dùng trong chứng minh sự hội tụ: các sai số địa phương là $o(h)$, nên tổng của chúng trên $(T - t_0)/h$ bước tiến về 0.

@@ -63,6 +63,9 @@ func Equation(z, f func(float64) float64, h float64, n int) []float64 {
 ```
 :::
 
+::: lean alg:renw-equation
+:::
+
 For exponential gaps of mean $1$ the solution is $U(t) = t$. With the step $h = 0.0025$ the program is right to within $4 \cdot 10^{-5}$ on $[0, 10]$. For the lamp the errors for $h = 0.1$, $0.05$ and $0.01$ are $0.0124$, $0.0031$ and $0.00012$, so they fall like $h^2$.
 
 ## Fluctuations of the count

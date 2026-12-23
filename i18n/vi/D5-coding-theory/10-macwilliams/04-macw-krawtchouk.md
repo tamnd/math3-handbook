@@ -1,7 +1,7 @@
 ---
 title: "Đa thức Krawtchouk"
 source: content/D5-coding-theory/10-macwilliams/04-macw-krawtchouk.md
-source_hash: "e17924e6"
+source_hash: "3637c06f"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ $$ A'_k = \frac{1}{|C|} \sum_{i=0}^{n} A_i K_k(i) \qquad (0 \le k \le n) . $$ {#
 
 ::: proof
 Đặt $x = 1$ và $y = z$ trong @eq:macw-identity. Vế phải là $|C|^{-1} \sum_i A_i (1 + (q - 1)z)^{n-i} (1 - z)^i$. So sánh các hệ số của $z^k$ và dùng @eq:macw-generating.
+:::
+
+::: lean thm:macw-krawtchouk
 :::
 
 Cũng phép so sánh đó trong @eq:macw-word-transform, áp dụng cho một từ $u$ có trọng số $i$, cho

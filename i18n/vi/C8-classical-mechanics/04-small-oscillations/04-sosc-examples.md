@@ -1,7 +1,7 @@
 ---
 title: "Các con lắc, một chuỗi và một phân tử"
 source: content/C8-classical-mechanics/04-small-oscillations/04-sosc-examples.md
-source_hash: "f9570aa0"
+source_hash: "99ad1050"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,6 +53,9 @@ $$ U = \tfrac12k\sum_{j=0}^{n}(q_{j+1} - q_j)^2 , \qquad mq_j'' = k(q_{j-1} - 2q
 Các tần số chuẩn của chuỗi là
 $$ \nu_j = 2\sqrt{\frac{k}{m}}\,\sin\frac{j\pi}{2(n + 1)} , \qquad j = 1, \dots, n , $$ {#eq:sosc-chain-frequencies}
 và hình dạng của dao động chuẩn $j$ có các phần tử $\sin\frac{ij\pi}{n + 1}$, $i = 1, \dots, n$.
+:::
+
+::: lean prop:sosc-chain
 :::
 
 Bạn chứng minh điều này trong @exr:sosc-chain. Các hình dạng là các sóng sin, lấy mẫu tại các khối lượng. Mọi tần số nằm dưới $2\sqrt{k/m}$. Với $j$ cố định và $n$ lớn, chúng gần với $\sqrt{k/m}\,j\pi/(n + 1)$, như đối với một sợi dây đàn.

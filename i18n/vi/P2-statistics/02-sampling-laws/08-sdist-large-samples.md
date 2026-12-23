@@ -1,7 +1,7 @@
 ---
 title: Mẫu lớn
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "fed150a2"
+source_hash: "30241a91"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,6 +52,9 @@ $$ S_n^2 = \frac{n}{n - 1} \Big(\frac1n \sum_{i=1}^n X_i^2 - \overline{X}_n^2\Bi
 Các biến $X_i^2$ là i.i.d. với kỳ vọng hữu hạn $\sigma^2 + \mu^2$. Theo luật mạnh (@thm:strong-law), $\frac1n\sum_i X_i^2 \to \sigma^2 + \mu^2$ và $\overline{X}_n \to \mu$ hầu chắc chắn. Vậy $S_n^2 \to \sigma^2$ hầu chắc chắn, do đó cũng theo xác suất (@prop:as-implies-probability). Vì $|\sqrt u - 1| \le |u - 1|$ với $u \ge 0$, ta cũng có $\frac{S_n}{\sigma} \xrightarrow{\mathbb{P}} 1$. Phần 3 của @thm:sdist-slutsky cho $\frac{Z_n}{S_n/\sigma} \xrightarrow{d} Z$, và tỉ số này chính là trung bình chuẩn hóa Student.
 :::
 
+::: lean cor:sdist-studentized-mean
+:::
+
 Hệ quả này là lý do khiến các khoảng $t$ và các kiểm định $t$ dùng được cho nhiều phân phối khác ngoài phân phối chuẩn. Với $n$ lớn, các điểm của $t(n - 1)$ và của $\mathcal{N}(0, 1)$ gần nhau (@cor:sdist-t-limit), và cả hai đều mô tả tốt trung bình chuẩn hóa Student. Hệ quả không nói gì về tốc độ. @fig:sdist-slutsky cho thấy với dữ liệu lệch, tốc độ có thể chậm.
 
 ::: figure fig:sdist-slutsky {fig=p2-sdist-slutsky width=1}
@@ -78,6 +81,9 @@ $$ \sqrt n\big(g(Y_n) - g(\theta)\big) = \big(g'(\theta) + r(Y_n)\big) \cdot \sq
 và phần 2 của @thm:sdist-slutsky, với thừa số $g'(\theta) + r(Y_n) \xrightarrow{\mathbb{P}} g'(\theta)$, cho giới hạn $g'(\theta)W$ với $W \sim \mathcal{N}(0, \tau^2)$. Theo @thm:normal-affine, $g'(\theta)W \sim \mathcal{N}(0, g'(\theta)^2\tau^2)$.
 :::
 
+::: lean prop:sdist-delta-method
+:::
+
 Gần $\theta$, đồ thị của $g$ gần với tiếp tuyến của nó, và một phân phối hẹp quanh $\theta$ chỉ “nhìn thấy” phần này của đồ thị. Tiếp tuyến là một ánh xạ tuyến tính, biến một phân phối chuẩn thành một phân phối chuẩn với độ lệch chuẩn nhân với $|g'(\theta)|$.
 
 ::: example ex:sdist-rate (Ước lượng một cường độ)
@@ -90,7 +96,7 @@ Với $n = 50$ thời gian chờ và trung bình 4 phút, ước lượng là 0.
 
 Cùng ý tưởng đó cho phân phối của một phân vị mẫu khi mẫu lớn. Cho $F$ là hàm phân phối của phân phối, và cho $\xi_p = F^{-1}(p)$ là phân vị bậc $p$ của nó (@def:quantile-function). Phân vị mẫu $\hat\xi_p$ là thống kê thứ tự $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn) {lean="none: Mathlib has no limit law of the sample quantile; needs the central limit theorem for binomial laws whose parameter changes with n"}
+::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn) {lean="none: Mathlib không có phân phối giới hạn của phân vị mẫu; chứng minh cần định lý giới hạn trung tâm cho các phân phối nhị thức có tham số thay đổi theo n"}
 Cho $X_1, X_2, \ldots$ là i.i.d. với hàm phân phối $F$, cho $0 < p < 1$, và cho $F$ có một mật độ $f$ liên tục và dương tại $\xi_p$. Khi đó
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

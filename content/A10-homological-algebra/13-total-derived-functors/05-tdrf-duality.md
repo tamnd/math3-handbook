@@ -8,7 +8,7 @@ For a complex $X$ of left $R$-modules let
 $$ X^\vee = \mathbf{R}\operatorname{Hom}_R(X, R) . $$ {#eq:tdrf-dual}
 It is a complex of right $R$-modules, with $(\xi r)(x) = \xi(x)r$. In the same way a complex of right modules has a dual of left modules. For a finitely generated projective module, $P^\vee$ is the dual module in degree $0$. The rules of finite-dimensional linear algebra extend to perfect complexes (@def:dcat-perfect).
 
-::: theorem thm:tdrf-perfect-dual (Duals of perfect complexes)
+::: theorem thm:tdrf-perfect-dual (Duals of perfect complexes) {lean="none: the statement uses perfect complexes, which Mathlib does not have"}
 Let $P$ be a perfect complex of left $R$-modules.
 
 1. $P^\vee$ is a perfect complex of right $R$-modules, and there is a natural isomorphism $P \to P^{\vee\vee}$ in $\mathsf{D}(R)$.
@@ -44,7 +44,7 @@ Duality is a mirror at degree $0$. The complex $P$ of $\mathbb{Z}/n$ is in the d
 
 Let $\varphi\colon R \to S$ be a homomorphism of rings. A complex of $S$-modules is a complex of $R$-modules by $\varphi$, and this restriction $\mathsf{D}(S) \to \mathsf{D}(R)$ is exact. In the other direction we have $S \otimes^{\mathbf{L}}_R -$.
 
-::: proposition prop:tdrf-base-change (Projection formula and base change)
+::: proposition prop:tdrf-base-change (Projection formula and base change) {lean="none: the statement uses the derived tensor product of complexes of modules, which Mathlib does not have"}
 1. $S \otimes^{\mathbf{L}}_R -\colon \mathsf{D}(R) \to \mathsf{D}(S)$ is left adjoint to the restriction, and it sends perfect complexes to perfect complexes.
 2. The **projection formula in the derived category** holds: for $M$ in $\mathsf{D}(S^{\mathrm{op}})$ and $A$ in $\mathsf{D}(R)$
 $$ M \otimes^{\mathbf{L}}_S (S \otimes^{\mathbf{L}}_R A) \cong M \otimes^{\mathbf{L}}_R A . $$ {#eq:tdrf-projection}

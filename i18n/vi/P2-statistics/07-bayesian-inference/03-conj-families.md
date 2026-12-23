@@ -1,7 +1,7 @@
 ---
 title: "Các họ liên hợp"
 source: content/P2-statistics/07-bayesian-inference/03-conj-families.md
-source_hash: "2c1a7845"
+source_hash: "25445c78"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $\lambda \sim \operatorname{Gamma}(a, b)$ với hình dạng $a$ và cườn
 ::: proof
 1. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i e^{-\lambda} \lambda^{x_i} \propto \lambda^{a+s-1}e^{-(b+n)\lambda}$, là mật độ gamma với hình dạng $a + s$ và cường độ $b + n$, sai khác một hằng số.
 2. $\pi(\lambda \mid x) \propto \lambda^{a-1}e^{-b\lambda} \prod_i \lambda e^{-\lambda x_i} = \lambda^{a+n-1}e^{-(b+s)\lambda}$.
+:::
+
+::: lean prop:conj-gamma-poisson
 :::
 
 Với dữ liệu Poisson, hình dạng đếm các biến cố và cường độ đếm các đơn vị phơi nhiễm. Kỳ vọng hậu nghiệm là $\frac{a+s}{b+n} = w_n \bar x + (1 - w_n)\frac ab$ với $w_n = \frac{n}{b+n}$, lại là một trung bình có trọng số của kỳ vọng tiên nghiệm và giá trị ước lượng hợp lý cực đại.
@@ -60,6 +63,9 @@ $$ \pi(\mu \mid x) \propto \exp\Big( -\frac{(\mu - \mu_0)^2}{2\tau_0^2} - \frac{
 Số mũ bằng $-\frac12$ nhân với một tam thức bậc hai theo $\mu$ có hệ số bậc cao nhất $\frac{1}{\tau_0^2} + \frac{n}{\sigma^2} = \frac{1}{\tau_n^2}$ và hệ số bậc nhất $-2\big(\frac{\mu_0}{\tau_0^2} + \frac{n\bar x}{\sigma^2}\big) = -\frac{2\mu_n}{\tau_n^2}$. Phép bù bình phương cho $-\frac{(\mu - \mu_n)^2}{2\tau_n^2}$ cộng một hằng số. Đây là số mũ của mật độ $\operatorname{N}(\mu_n, \tau_n^2)$.
 :::
 
+::: lean thm:conj-normal-normal
+:::
+
 Nghịch đảo của một phương sai là một độ chính xác. Định lý nói rằng các độ chính xác cộng lại: độ chính xác hậu nghiệm bằng độ chính xác tiên nghiệm cộng với độ chính xác $\frac{n}{\sigma^2}$ của $\bar x$. Kỳ vọng hậu nghiệm là trung bình của $\mu_0$ và $\bar x$ với trọng số là các độ chính xác của chúng.
 
 ::: example ex:conj-rice (Các bao gạo)
@@ -82,6 +88,9 @@ Các cặp ở trên đều là trường hợp riêng của một định lý. 
 Với $\nu \in \mathbb{R}^k$ và $n_0 > 0$ sao cho $c(\nu, n_0) = \int \exp(\eta \cdot \nu - n_0 A(\eta)) \, d\eta < \infty$, đặt
 $$ \pi(\eta \mid \nu, n_0) = \frac{\exp(\eta \cdot \nu - n_0 A(\eta))}{c(\nu, n_0)} . $$
 Khi biết các giá trị độc lập $x_1, \dots, x_n$ từ mô hình, hậu nghiệm là $\pi(\eta \mid \nu + \sum_i T(x_i), \, n_0 + n)$. Vậy họ này liên hợp.
+:::
+
+::: lean thm:conj-expfam-conjugate
 :::
 
 Chứng minh là @exr:conj-expfam. Tiên nghiệm đóng vai trò $n_0$ quan sát trước đó với tổng $\nu$ của thống kê đủ. Dữ liệu đi vào hậu nghiệm chỉ qua $\sum_i T(x_i)$, thống kê đủ của @prop:pest-expfam-sufficient. Với mô hình Bernoulli theo tham số $p$, tiên nghiệm của định lý trở thành một phân phối beta (@exr:conj-expfam).

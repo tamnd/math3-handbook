@@ -27,6 +27,9 @@ $$ \operatorname{RSS}_0 = \lVert(I - P_0)\mathbf{Y}\rVert^2 = \lVert(P_1 - P_0)\
 Let $\mathbf{Z} = \frac{\mathbf{Y} - \boldsymbol\mu}{\sigma}$. As $\boldsymbol\mu \in V_0 \subset V_1$, both projections send $\boldsymbol\mu$ to 0, so $\operatorname{RSS}_0 - \operatorname{RSS}_1 = \sigma^2\lVert(P_1 - P_0)\mathbf{Z}\rVert^2$ and $\operatorname{RSS}_1 = \sigma^2\lVert(I - P_1)\mathbf{Z}\rVert^2$. The spaces $L$ and $V_1^{\perp}$ are orthogonal. By @thm:sdist-projection-chi-squared the two squared lengths are independent $\chi^2(p_1 - p_0)$ and $\chi^2(N - p_1)$, and $F$ has the law of @def:sdist-f.
 :::
 
+::: lean prop:anova-nested-models
+:::
+
 For the one-way model, $V_1$ is the span of the indicators and $V_0$ is the line of $\mathbf{1}$, which is the model of $H_0$. Then $\operatorname{RSS}_1 = \operatorname{SSW}$, $\operatorname{RSS}_0 = \operatorname{SST}$, and the statistic is the $F$ of @thm:anova-f-null. The share $\frac{\operatorname{SSB}}{\operatorname{SST}}$ is the $R^2$ of @prop:ols-r2-decomposition: for Lan's data, $\frac{85}{133} = 0.64$.
 
 ::: example ex:anova-minh-nested (The interaction as a model comparison)

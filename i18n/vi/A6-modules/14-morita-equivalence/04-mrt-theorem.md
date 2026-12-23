@@ -1,7 +1,7 @@
 ---
 title: Định lý Morita
 source: content/A6-modules/14-morita-equivalence/04-mrt-theorem.md
-source_hash: "252d6067"
+source_hash: "ac15d075"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \mu_M \colon P \otimes_S \operatorname{Hom}_R(P, M) \to M, \ p \otimes f \map
 
 ## Định lý
 
-::: theorem thm:mrt-morita (Định lý Morita)
+::: theorem thm:mrt-morita (Định lý Morita) {lean="none: định lý Morita cho một môđun sinh xạ ảnh không có trong Mathlib"}
 Cho $P$ là một [[progenerator]] của $R\text{-Mod}$ và $S = \operatorname{End}_R(P)^{\mathrm{op}}$. Khi đó các ánh xạ $\mu$ và $\nu$ của @eq:mrt-unit-counit là các đẳng cấu tự nhiên $TH \to 1$ và $1 \to HT$. Vậy $H = \operatorname{Hom}_R(P, -)$ và $T = P \otimes_S -$ là các tương đương, với $\eta = \mu^{-1}$ và $\varepsilon = \nu^{-1}$ trong @def:mrt-equivalence. Vậy $R$ và $S$ tương đương Morita với nhau. Nếu $R$ là một đại số trên một vành giao hoán $k$, thì chúng tương đương Morita với nhau trên $k$.
 :::
 
@@ -36,7 +36,7 @@ Nếu $R$ là một $k$-đại số, thì $E$ và $S$ là các $k$-đại số, 
 
 Với $P = Re$ cho một lũy đẳng đầy đủ $e$, @prop:mrt-full-idempotent cho $S = eRe$ và $H(M) \cong eM$.
 
-::: corollary cor:mrt-corner (Vành góc)
+::: corollary cor:mrt-corner (Vành góc) {lean="none: chứng minh dựa vào định lý Morita, mà Lean chưa có"}
 Cho $e$ là một lũy đẳng đầy đủ của $R$. Khi đó $R$ và $eRe$ tương đương Morita với nhau, với $M \mapsto eM$ và $N \mapsto Re \otimes_{eRe} N$.
 :::
 

@@ -8,6 +8,9 @@ The model of lines through the origin works for every vector space over every fi
 The **projective space** $\mathbf{P}(V)$ is the set of the subspaces of dimension $1$ of $V$. Its points are these subspaces. Its lines are the subspaces of dimension $2$, and a point lies on a line when it is contained in it. If $V$ has dimension $n + 1$, then $\mathbf{P}(V)$ has dimension $n$, and $\mathbf{P}^n(F)$ is $\mathbf{P}(F^{n+1})$.
 :::
 
+::: lean def:rpp-projective-space
+:::
+
 A point of $\mathbf{P}^2(F)$ is the set of the multiples $\lambda v$ of a nonzero vector $v = (x, y, z)$. We write it $[x : y : z]$. These are the homogeneous coordinates of A1 (@def:homogeneous-coordinates), now over any field. They are defined up to a common factor: $[x : y : z] = [\lambda x : \lambda y : \lambda z]$ for each $\lambda \ne 0$, and $[0 : 0 : 0]$ is not a point. The real projective plane $\mathbb{RP}^2$ is $\mathbf{P}^2(\mathbb{R})$, the model of @sec:rpp-perspective.
 
 ## Lines as points of the dual
@@ -46,6 +49,9 @@ The points $[x : y : z]$ with $z \ne 0$ have a unique representative with $z = 1
 
 ::: definition def:rpp-affine-chart (Affine chart)
 The **affine chart** $z \ne 0$ of $\mathbf{P}^2(F)$ is the map $F^2 \to \mathbf{P}^2(F)$, $(x, y) \mapsto [x : y : 1]$. Its image is the complement of the line $z = 0$, which is the line at infinity of the chart. The charts $x \ne 0$ and $y \ne 0$ are defined in the same way.
+:::
+
+::: lean def:rpp-affine-chart
 :::
 
 The chart maps the line $ax + by + c = 0$ of $F^2$ into the line $[a : b : c]$, which has one more point $[b : -a : 0]$ on the line at infinity. Parallel lines of $F^2$ have proportional $(a, b)$, so they share this point. So the plane $\mathbf{P}^2(F)$ is the extended plane of $F^2$ from @def:rpp-point-at-infinity. The three charts cover $\mathbf{P}^2(F)$, since a point has at least one nonzero coordinate, so no point of $\mathbf{P}^2(F)$ is special.

@@ -1,7 +1,7 @@
 ---
 title: Đổi mới có thưởng và các quá trình tái sinh
 source: content/P4-stochastic-processes/07-renewal-theory/06-renw-reward.md
-source_hash: "059e5311"
+source_hash: "083e59aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Nhiều phần thưởng tăng theo thời gian, chẳng hạn thời gian mà m
 Cho $(Q_t)_{t \ge 0}$ là một quá trình nhận giá trị trong một không gian đo được $E$, với $(t, \omega) \mapsto Q_t(\omega)$ đo được. Nó là một **quá trình tái sinh** nếu có một quá trình đổi mới $(S_n)$ sao cho các chu kỳ
 $$ \big( X_n, \ (Q_{S_{n-1} + s})_{0 \le s < X_n} \big) , \quad n \ge 1 , $$
 là i.i.d. Các thời điểm $S_n$ là các *thời điểm tái sinh* của nó.
+:::
+
+::: lean def:renw-regenerative
 :::
 
 Tuổi $A_t$ và thời gian còn lại $R_t$ là các quá trình tái sinh. Một xích hồi quy dương xuất phát từ $x$, vẽ như một hàm bậc thang của thời gian, cũng vậy: các chu kỳ là các chuyến đi của nó (@prop:cmc-excursions-iid).

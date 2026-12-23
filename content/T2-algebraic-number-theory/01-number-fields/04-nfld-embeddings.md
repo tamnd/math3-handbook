@@ -17,6 +17,9 @@ $$ \prod_{i=1}^{n} (x - \sigma_i(\alpha)) = m_\alpha(x)^{n/d} . $$ {#eq:nfld-cha
 2. Let $P(x)$ be the product on the left. Write $\alpha = u(\theta)$ with $u \in \mathbb{Q}[x]$. Then $P(x) = \prod_i (x - u(\theta_i))$ is symmetric in the roots of $f$, so its coefficients are in $\mathbb{Q}$ (A5, @cor:splf-symmetric-roots). Each root $\sigma_i(\alpha)$ of $P$ is a root of $m_\alpha$, since $m_\alpha(\sigma_i(\alpha)) = \sigma_i(m_\alpha(\alpha)) = 0$. Let $g$ be a monic irreducible factor of $P$ in $\mathbb{Q}[x]$. It has a common root with $m_\alpha$, and both are irreducible, so $g = m_\alpha$. Then $P$ is a power of $m_\alpha$, and the degrees give the exponent $n/d$.
 :::
 
+::: lean prop:nfld-embeddings
+:::
+
 The roots of $m_\alpha$ in $\mathbb{C}$ are the *conjugates* of $\alpha$. By part 2 the numbers $\sigma_1(\alpha), \dots, \sigma_n(\alpha)$ are the conjugates of $\alpha$, each $n/d$ times. In particular $K = \mathbb{Q}(\alpha)$ exactly when the numbers $\sigma_i(\alpha)$ are all different. The polynomial in @eq:nfld-char-poly is also the characteristic polynomial of the multiplication by $\alpha$ on $K$. To see it, choose a basis of $K$ over $\mathbb{Q}(\alpha)$. Then $K$ is a direct sum of $n/d$ copies of $\mathbb{Q}(\alpha)$, and on each copy the characteristic polynomial is $m_\alpha$ (A5, @prop:fext-operator-minpoly). So the trace and the norm of $\alpha$ are
 $$ \operatorname{Tr}(\alpha) = \sum_{i=1}^{n} \sigma_i(\alpha), \qquad \operatorname{N}(\alpha) = \prod_{i=1}^{n} \sigma_i(\alpha) . $$ {#eq:nfld-trace-norm}
 Chapter 2 puts these two numbers to work.
@@ -37,6 +40,9 @@ If $\sigma$ is an embedding of $K$, then so is $\overline{\sigma}$, with $\overl
 Let $r_1$ be the number of real embeddings of $K$, and let $r_2$ be the number of pairs of complex embeddings. The pair $(r_1, r_2)$ is the **signature of a number field** $K$, and
 $$ r_1 + 2r_2 = n . $$ {#eq:nfld-signature}
 A **totally real field** is a number field with $r_2 = 0$, and a *totally complex field* is one with $r_1 = 0$.
+:::
+
+::: lean def:nfld-signature
 :::
 
 The definition uses no primitive element. But it can be read from one: $\sigma_i$ is real exactly when $\theta_i$ is real, since $\sigma_i(K) = \mathbb{Q}(\theta_i)$. So $r_1$ is the number of real roots of $f$, for every choice of $\theta$. @fig:nfld-signature shows how to read it from a graph.

@@ -1,7 +1,7 @@
 ---
 title: "Tựa đẳng cấu"
 source: content/A10-homological-algebra/01-chain-complexes/05-chcx-quasi-isomorphisms.md
-source_hash: "883136b1"
+source_hash: "904f67ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $P$ là $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ ở các bậc $-1$ và $0$,
 
 Phức $P$ là môđun $\mathbb{Z}/2$ ở một dạng khác, với các số hạng tự do. Chương 3 dựng một $P$ như vậy cho mọi môđun.
 
-::: proposition prop:chcx-not-contractible (Một phức acyclic không co rút được)
+::: proposition prop:chcx-not-contractible (Một phức acyclic không co rút được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Phức $C$ của @eq:chcx-periodic, với $C^i = \mathbb{Z}/4$ và $d^i = 2$ với mọi $i \in \mathbb{Z}$, là acyclic và không co rút được.
 :::
 
@@ -36,7 +36,7 @@ Phức $\mathbb{Z}/4$ với mọi ánh xạ là $2$, và ảnh của nó qua $- 
 
 ## Những hàm tử nào giữ các tựa đẳng cấu
 
-::: proposition prop:chcx-exact-functors (Hàm tử khớp)
+::: proposition prop:chcx-exact-functors (Hàm tử khớp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ là một hàm tử khớp giữa các phạm trù abel. Khi đó $H^i(F(C)) \cong F(H^i(C))$, tự nhiên theo phức $C$, và $F$ giữ các tựa đẳng cấu và các phức acyclic.
 :::
 

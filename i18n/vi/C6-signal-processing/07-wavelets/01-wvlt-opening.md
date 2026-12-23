@@ -1,7 +1,7 @@
 ---
 title: "Trung bình và hiệu"
 source: content/C6-signal-processing/07-wavelets/01-wvlt-opening.md
-source_hash: "814360c4"
+source_hash: "3bf339bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ x[2k] = \frac{a[k] + d[k]}{\sqrt2} , \qquad x[2k + 1] = \frac{a[k] - d[k]}{\s
 Ánh xạ $x \mapsto (a, d)$ là một ánh xạ unita từ $\ell^2(\mathbb{Z})$ lên $\ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$.
 :::
 
+::: lean prop:wvlt-haar-step
+:::
+
 Ma trận $\frac{1}{\sqrt2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}$ tác động lên mỗi cặp, và nó trực giao. Các chi tiết là nội dung của @exr:wvlt-haar-step.
 
 ::: example ex:wvlt-haar (Năng lượng của tín hiệu khối)
@@ -40,6 +43,9 @@ Trên đường thẳng, trung bình trên một khoảng là tích trong với 
 
 ::: definition def:wvlt-haar (Sóng con Haar)
 Cho $\varphi = \mathbf{1}_{[0, 1)}$. **Sóng con Haar** là $\psi = \mathbf{1}_{[0, 1/2)} - \mathbf{1}_{[1/2, 1)}$. Các hàm Haar là các hàm $\psi_{j, k}(x) = 2^{j/2} \psi(2^j x - k)$ với $j, k \in \mathbb{Z}$.
+:::
+
+::: lean def:wvlt-haar
 :::
 
 Hàm $\psi_{j, k}$ sống trên khoảng nhị phân $[k 2^{-j}, (k + 1) 2^{-j})$. Trên hai nửa của khoảng này nó có các giá trị $2^{j/2}$ và $-2^{j/2}$. N7 đã dùng các hàm Haar với $j \ge 0$ trên $[0, 1]$, cùng với hằng số $1$. Trên cả đường thẳng thì không cần hằng số này.

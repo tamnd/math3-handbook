@@ -1,7 +1,7 @@
 ---
 title: "Đếm các điểm dàn"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/03-dzet-counting.md
-source_hash: "90c3acf4"
+source_hash: "8d500328"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Sai số đến từ biên, nên biên không được quá hoang dã. Với $x 
 
 ::: definition def:dzet-lipschitz-boundary (Biên Lipschitz)
 Một tập bị chặn $D \subset \mathbb{R}^n$ có một **biên Lipschitz** nếu có hữu hạn ánh xạ $\varphi_1, \dots, \varphi_J \colon [0,1]^{n-1} \to \mathbb{R}^n$ mà các ảnh của chúng cùng nhau chứa biên $\partial D$. Các ánh xạ phải là ánh xạ Lipschitz: có một hằng số $L$ với $\lVert \varphi_j(x) - \varphi_j(y) \rVert \leq L\lVert x - y \rVert$ với mọi $j$ và mọi $x, y$.
+:::
+
+::: lean def:dzet-lipschitz-boundary
 :::
 
 Với $n = 1$, hình lập phương $[0,1]^0$ là một điểm, và điều kiện nói rằng $\partial D$ hữu hạn. Một đĩa có biên Lipschitz với $J = 1$ và $\varphi_1(x) = (\cos 2\pi x, \sin 2\pi x)$. Mỗi đa giác cũng vậy, với một ánh xạ cho mỗi cạnh.
@@ -41,6 +44,9 @@ $$ tL\,\frac{\sqrt{n-1}}{k} \leq 2L\sqrt{n-1} = \delta . $$
 Trong một tập có đường kính nhiều nhất là $\delta$, mỗi tọa độ nhận các giá trị trong một khoảng có độ dài $\delta$. Các phần nguyên của những giá trị này là nhiều nhất $\delta + 2$ số nguyên khác nhau. Vậy tập đó gặp nhiều nhất $(\delta + 2)^n$ ô. Do đó
 $$ N_2 - N_1 \leq J \cdot k^{n-1} \cdot (\delta + 2)^n \leq J(\delta + 2)^n\,t^{n-1} , $$
 và $C = J(\delta + 2)^n$ không phụ thuộc vào $t$.
+:::
+
+::: lean thm:dzet-lattice-count
 :::
 
 @fig:dzet-count cho thấy chứng minh. Định lý không có điều kiện nào về vị trí của $0$, và $D$ không nhất thiết lồi. Với $t$ nhỏ, cận có thể sai: nếu $0 \in D$ thì $0 \in tD$ với mọi $t$, nhưng với $n \geq 2$ vế phải tiến tới $0$.

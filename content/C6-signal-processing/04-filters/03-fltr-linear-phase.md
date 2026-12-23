@@ -13,6 +13,9 @@ Let $h$ be a real signal with $h[n] = 0$ outside $0 \le n \le M$. The filter is 
 | antisymmetric | type III | type IV |
 :::
 
+::: lean def:fltr-linear-phase
+:::
+
 Take the factor $e^{-i\omega M/2}$ out of the response. For symmetric taps the terms $n$ and $M - n$ join to cosines, and for antisymmetric taps to sines:
 $$ \hat h(\omega) = e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \cos \big( (n - \tfrac M2)\, \omega \big) \qquad \text{(symmetric)}, $$ {#eq:fltr-symmetric}
 $$ \hat h(\omega) = i\, e^{-i\omega M/2} A(\omega), \quad A(\omega) = \sum_{n=0}^{M} h[n] \sin \big( (\tfrac M2 - n)\, \omega \big) \qquad \text{(antisymmetric)}. $$ {#eq:fltr-antisymmetric}

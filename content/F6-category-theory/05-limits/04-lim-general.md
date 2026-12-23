@@ -116,6 +116,9 @@ The package `finlim` stores a diagram of finite sets as a functor from a finite 
 6. | | | fill the entry at $k + 1$
 :::
 
+::: lean alg:lim-finset
+:::
+
 ```go file=examples/F6/finlim/finlim.go region=limit
 var fill func(k int)
 fill = func(k int) { // the entries x_0, ..., x_{k-1} are fixed and compatible
@@ -149,6 +152,9 @@ The search uses @prop:lim-set, so its answer still needs a check against @def:li
 1. for each cone $q$ over $D$ with the apex $\{0, \dots, t - 1\}$
 2. | count the maps $u$ from the apex to $L$ with $p_i \circ u = q_i$ for each object $i$
 3. | if the count is not $1$, report that $(L, p)$ is not a limit
+:::
+
+::: lean alg:lim-check
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=check

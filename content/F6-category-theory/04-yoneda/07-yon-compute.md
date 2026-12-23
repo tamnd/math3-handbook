@@ -15,6 +15,9 @@ The function `Check` tests the laws of @def:yon-presheaf on the tables. The comp
 4. for each composable pair $f$, $g$, check $F(g \circ f)(i) = F(f)(F(g)(i))$ for each $i$
 :::
 
+::: lean alg:yon-presheaves
+:::
+
 ```go file=examples/F6/yoneda/yoneda.go region=presheaf
 for f := range C.Src { // F(f) goes from F(y) to F(x) for f: x → y
     x, y := C.Src[f], C.Tgt[f]
@@ -61,6 +64,9 @@ The function `Yoneda` builds the transformation $\alpha^e$ of @thm:yon-lemma fro
 3. | | send $h$ to $F(h)(e)$
 :::
 
+::: lean alg:yon-nat
+:::
+
 ```go file=examples/F6/yoneda/yoneda.go region=yoneda
 for y := 0; y < C.Objects; y++ {
     alpha[y] = []int{}
@@ -81,6 +87,9 @@ The function `Elements` builds the category of @def:yon-elements. Each morphism 
 2. for each object $(x, i)$ and each morphism $f \colon y \to x$ of $\mathcal{C}$
 3. | add a morphism $(y, F(f)(i)) \to (x, i)$ over $f$
 4. the composite of the morphisms over $g$ and $f$ is the morphism over $g \circ f$ with the target of $g$
+:::
+
+::: lean alg:yon-elements
 :::
 
 ```go file=examples/F6/yoneda/yoneda.go region=elements

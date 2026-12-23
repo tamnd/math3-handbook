@@ -1,7 +1,7 @@
 ---
 title: "Tính chất phổ dụng"
 source: content/A10-homological-algebra/13-total-derived-functors/02-tdrf-universal.md
-source_hash: "4acf02fa"
+source_hash: "aa395457"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy $\mathbf{R}F$ là duy nhất sai khác một đẳng cấu duy nhất. Tro
 
 ## Sự tồn tại
 
-::: definition def:tdrf-adapted (Lớp tương thích)
+::: definition def:tdrf-adapted (Lớp tương thích) {lean="none: Mathlib không có các lớp tương thích cho một hàm tử tam giác"}
 Cho $\mathcal{L}$ là một lớp các vật của $\mathcal{K}$ đóng dưới các đẳng cấu, các phép dịch chuyển và các vật thứ ba của tam giác. Nó là một **lớp tương thích với một hàm tử** $F$ ở bên phải nếu
 
 1. với mỗi vật $A$ của $\mathcal{K}$ có một tựa đẳng cấu $A \to L$ với $L \in \mathcal{L}$;
@@ -69,7 +69,7 @@ Cách làm. Thay $A$ bằng một vật $L$ của lớp tương thích, rồi á
 
 Các ví dụ mà ta cần là như sau.
 
-::: proposition prop:tdrf-classes (Bốn lớp tương thích)
+::: proposition prop:tdrf-classes (Bốn lớp tương thích) {lean="none: phát biểu dùng các lớp tương thích cho một hàm tử tam giác, mà Mathlib không có"}
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ là một hàm tử cộng tính.
 
 1. Nếu $\mathcal{A}$ có đủ vật nội xạ, thì các phức vật nội xạ bị chặn dưới là một lớp tương thích với $F$ trên $\mathsf{K}^+(\mathcal{A})$.

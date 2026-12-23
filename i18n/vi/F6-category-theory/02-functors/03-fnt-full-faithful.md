@@ -1,7 +1,7 @@
 ---
 title: Hàm tử trung thành và hàm tử đầy
 source: content/F6-category-theory/02-functors/03-fnt-full-faithful.md
-source_hash: "c2196cef"
+source_hash: "767ef4c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,6 +69,9 @@ Với các phạm trù hữu hạn, định nghĩa là một phép kiểm tra tr
 2. | gọi $I$ là tập các $F(f)$ với $f \colon x \to y$
 3. | nếu hai cấu xạ $x \to y$ có cùng ảnh, $F$ không trung thành
 4. | nếu $I$ có ít phần tử hơn $\mathcal{D}(F(x), F(y))$, $F$ không đầy
+:::
+
+::: lean alg:fnt-full-faithful
 :::
 
 ```go file=examples/F6/functors/functors.go region=faithful

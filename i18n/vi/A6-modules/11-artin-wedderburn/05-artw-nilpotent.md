@@ -1,7 +1,7 @@
 ---
 title: Vành Artin không có iđêan lũy linh
 source: content/A6-modules/11-artin-wedderburn/05-artw-nilpotent.md
-source_hash: "20e704b3"
+source_hash: "4d245e9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một iđêan trái $I$ là *lũy linh* khi $I^m = 0$ với một $m$ nào đó,
 
 Điều ngược lại cần một lũy đẳng nằm trong mỗi iđêan trái tối tiểu.
 
-::: lemma lem:artw-brauer (Bổ đề Brauer)
+::: lemma lem:artw-brauer (Bổ đề Brauer) {lean="none: bổ đề Brauer cần một linh hóa tử và một lập luận cực tiểu qua nhiều bước, một lập luận dài mà Lean chưa có"}
 Cho $L$ là một iđêan trái tối tiểu của một vành $R$ với $L^2 \neq 0$. Khi đó $L = Re$ với một lũy đẳng $e \in L$.
 :::
 

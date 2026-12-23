@@ -4,7 +4,7 @@ title: Tables
 
 ## Coprime orders
 
-::: proposition prop:grss-coprime (Coprime orders)
+::: proposition prop:grss-coprime (Coprime orders) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 Let $N$ and $Q = G/N$ be finite groups of coprime orders. For each $G$-module $A$ and each $n \geq 1$ there is a split exact sequence
 $$ 0 \to H^n(Q, A^N) \xrightarrow{\ \operatorname{inf}\ } H^n(G, A) \xrightarrow{\ \operatorname{res}\ } H^n(N, A)^Q \to 0 . $$ {#eq:grss-coprime}
 :::
@@ -25,7 +25,7 @@ The computer can make such tables for a cyclic normal subgroup and a cyclic quot
 
 If the orders are not coprime, the differentials matter. Let $N$ be abelian. Then $Q$ acts on $N$ by $xn = gng^{-1}$ for $g \in G$ over $x$, and $G$ is an extension of $N$ by $Q$. By @thm:grco-extensions it has a class $c \in H^2(Q, N)$. A homomorphism $\varphi\colon N \to A$ of $Q$-modules gives a class $\varphi_\ast c \in H^2(Q, A)$.
 
-::: proposition prop:grss-transgression (The transgression of an extension)
+::: proposition prop:grss-transgression (The transgression of an extension) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 Let $N$ be abelian, and let $A$ be a $Q$-module. The transgression $d_2\colon H^1(N, A)^Q \to H^2(Q, A)$ is the map
 $$ \operatorname{Hom}_Q(N, A) \to H^2(Q, A) , \qquad \varphi \mapsto -\varphi_\ast c . $$ {#eq:grss-transgression}
 :::

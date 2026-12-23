@@ -9,6 +9,9 @@ The **canonical embedding of a number field** $K$ is the map $j_K \colon K \to \
 $$ j_K(\alpha) = \bigl( \sigma_1(\alpha), \dots, \sigma_{r_1}(\alpha), \operatorname{Re}\sigma_{r_1+1}(\alpha), \operatorname{Im}\sigma_{r_1+1}(\alpha), \dots, \operatorname{Re}\sigma_{r_1+r_2}(\alpha), \operatorname{Im}\sigma_{r_1+r_2}(\alpha) \bigr) . $$
 :::
 
+::: lean def:geon-embedding
+:::
+
 The number of coordinates is $r_1 + 2r_2 = n$. The map is additive and injective. Another order of the embeddings permutes the coordinates, and another choice in a pair changes the sign of an imaginary part. None of this changes a volume.
 
 We write a point of $\mathbb{R}^n$ as $(x_1, \dots, x_{r_1}, z_1, \dots, z_{r_2})$ with real $x_i$ and complex $z_k$, where $z_k$ stands for two real coordinates. By @eq:nfld-trace-norm the norm of $\alpha$ is a function of the point $j_K(\alpha) = (x_1, \dots, z_{r_2})$. The two embeddings of a pair give the factor $z_k\bar z_k$, so
@@ -27,6 +30,9 @@ Let $M$ be the complex matrix with one row $(\sigma(\alpha_1), \dots, \sigma(\al
 $$ \det M = \pm(-2i)^{r_2}\det A, \qquad \lvert\det A\rvert = 2^{-r_2}\lvert\det M\rvert . $$ {#eq:geon-det}
 
 By @prop:nrmd-square, $(\det M)^2$ is the discriminant of $\alpha_1, \dots, \alpha_n$. Let $\omega_1, \dots, \omega_n$ be an integral basis, and $\alpha_k = \sum_l c_{kl}\omega_l$. Then the discriminant is $\det(c_{kl})^2d_K$ by @prop:nrmd-change, and $\lvert\det(c_{kl})\rvert = \operatorname{N}\mathfrak{a}$ by @prop:idfn-norm-determinant. So $\lvert\det M\rvert = \sqrt{\lvert d_K\rvert} \cdot \operatorname{N}\mathfrak{a}$.
+:::
+
+::: lean thm:geon-covolume
 :::
 
 So the square root of the discriminant, which Chapter 2 defined with traces, is a volume up to a power of $2$. The square of @eq:geon-det for $\mathcal{O}_K$ is $d_K = (-4)^{r_2}(\det A)^2$. It shows again that the sign of $d_K$ is $(-1)^{r_2}$.

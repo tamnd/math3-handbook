@@ -1,7 +1,7 @@
 ---
 title: Phương trình tiến và phương trình lùi
 source: content/P4-stochastic-processes/06-chains-queues/04-ctq-kolmogorov.md
-source_hash: "46546ba4"
+source_hash: "61d1ff5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ P_t = \sum_{n=0}^{\infty} e^{-\theta t} \frac{(\theta t)^n}{n!} K^n . $$ {#eq
 Các phần tử $K(x, x) = 1 - q(x)/\theta$ và $K(x, y) = q(x, y)/\theta$ không âm, và các hàng của $K$ có tổng bằng $1$. Gọi $u_t$ là vế phải của @eq:ctq-uniformization. Nó không âm, có các tổng hàng bằng $1$ và $u_0 = I$. Các phần tử của $K^n$ không vượt quá $1$, nên ta có thể lấy đạo hàm từng số hạng của chuỗi lũy thừa:
 $$ \frac{d}{dt} u_t = -\theta u_t + \theta \sum_{n=1}^{\infty} e^{-\theta t} \frac{(\theta t)^{n-1}}{(n-1)!} K^n = \theta (K - I) u_t = Q u_t . $$
 Các tốc độ bị chặn loại trừ sự bùng nổ, theo @prop:ctq-nonexplosion. Vậy $u_t = P_t$ theo @prop:ctq-uniqueness.
+:::
+
+::: lean prop:ctq-uniformization
 :::
 
 Xích thời gian rời rạc với ma trận $K$ là **xích đều hóa**. Nếu $N$ là một quá trình Poisson cường độ $\theta$ độc lập, thì xích này sau $N_t$ bước có phân phối của $X_t$. Công thức này cũng tốt cho việc tính toán: các số hạng không âm, nên không có gì triệt tiêu nhau. Nếu ta dừng tổng sau $n$ số hạng, sai số trong mỗi hàng không vượt quá xác suất có ít nhất $n$ tiếng reo.

@@ -1,7 +1,7 @@
 ---
 title: Tập đếm được một cách hiệu quả
 source: content/F5-computability/08-computably-enumerable/01-cenum-sets.md
-source_hash: "d9798570"
+source_hash: "9028f954"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một chương trình dừng trên các phần tử của một tập và chạy
 
 ::: definition def:cenum-ce (Tập đếm được một cách hiệu quả)
 Một tập $A \subseteq \mathbb{N}$ là một **tập đếm được một cách hiệu quả**, hay tập c.e., nếu $A = W_e$ với một $e$ nào đó, tức là nếu $A$ là miền xác định của một hàm bộ phận tính được một biến. Một tập $A \subseteq \mathbb{N}^k$ là c.e. nếu nó là miền xác định của một hàm bộ phận tính được $k$ biến.
+:::
+
+::: lean def:cenum-ce
 :::
 
 Các sách cũ nói đếm được đệ quy, hay r.e. F2 dùng từ *tập liệt kê được* cho một tập mà một chương trình có thể liệt kê, và @thm:cenum-equivalent-forms chứng tỏ rằng đây là cùng một khái niệm. Theo định nghĩa, $W_0, W_1, W_2, \dots$ là một danh sách mọi tập c.e., mỗi tập xuất hiện nhiều lần. Một chương trình $P_e$ với $W_e = A$ trả lời “có” trên các phần tử của $A$ và không trả lời gì trên các số khác.
@@ -23,6 +26,9 @@ Với một tập $A \subseteq \mathbb{N}$, các điều sau là tương đươn
 2. $A$ là tập giá trị của một hàm bộ phận tính được.
 3. $A = \emptyset$, hoặc $A$ là tập giá trị của một hàm toàn phần tính được.
 4. $A = \{ x : \exists y \, R(x, y) \}$ với một quan hệ quyết định được $R \subseteq \mathbb{N}^2$.
+:::
+
+::: lean thm:cenum-equivalent-forms
 :::
 
 Dạng 3 là một cỗ máy in: một chương trình lần lượt in $f(0), f(1), f(2), \dots$ in ra đúng các phần tử của $A$. Nó có thể in chúng theo thứ tự bất kỳ và nhiều lần. Dạng 4 nói rằng mỗi phần tử có một bằng chứng $y$ mà một chương trình có thể kiểm tra.
@@ -57,12 +63,18 @@ Nếu $A$ và $B$ là c.e., thì $A \cup B$ và $A \cap B$ cũng vậy. Nếu $f
 Cho $A = W_a$ và $B = W_b$. Với $A \cap B$, chạy $P_a$ trên $x$ rồi chạy $P_b$ trên $x$. Với $A \cup B$, chạy $P_a$ và $P_b$ trên $x$ luân phiên, mỗi lần một bước, và dừng ngay khi một trong hai lần chạy dừng. Với $f^{-1}(B)$, tính $f(x)$ và chạy $P_b$ trên nó. Một phép quy dẫn là một hàm $f$ như vậy (@def:rice-many-one).
 :::
 
+::: lean prop:cenum-union
+:::
+
 ::: proposition prop:cenum-projection (Phép chiếu)
 Nếu $R \subseteq \mathbb{N}^2$ là c.e., thì $\{ x : \exists y \, R(x, y) \}$ là c.e.
 :::
 
 ::: proof
 Chứng minh của $1 \Rightarrow 4$ dùng được cho các tập cặp, nên $R(x, y) \iff \exists s \, Q(x, y, s)$ với một $Q$ quyết định được. Khi đó $\exists y \, R(x, y) \iff \exists z \, Q(x, \pi_1(z), \pi_2(z))$, và quan hệ $Q(x, \pi_1(z), \pi_2(z))$ giữa $x$ và $z$ là quyết định được. Áp dụng dạng 4.
+:::
+
+::: lean prop:cenum-projection
 :::
 
 Một phép tìm kiếm trên một bằng chứng giữ cho tập là c.e., còn một phép tìm kiếm trên mọi $y$ để tìm một phản ví dụ thì không, như @sec:cenum-rice-shapiro chứng tỏ. Theo @exr:murec-graph, miền xác định và đồ thị của một hàm bộ phận tính được là c.e. Ngược lại, một hàm có đồ thị c.e. là tính được (@exr:cenum-graph).

@@ -12,6 +12,9 @@ $$ A \lVert f \rVert^2 \le \sum_{n \in I} |\langle \varphi_n, f \rangle|^2 \le B
 The numbers $A$ and $B$ are frame bounds. If $A = B$ is possible, the frame is a **tight frame**.
 :::
 
+::: lean def:tfrq-frame
+:::
+
 An orthonormal basis is a tight frame with $A = 1$. The three vectors above are a tight frame with $A = \frac32$. The table of @def:tfrq-discrete-stft, for a record of period $L$, holds the inner products $\langle \varphi_{m, k}, x \rangle$ with $\varphi_{m, k}[n] = \overline{w[n - mH]} \, e^{2\pi i k (n - mH)/N}$. With the numbers $c[n]$ of @sec:tfrq-discrete these vectors have the bounds $N \min c$ and $N \max c$. The family $e_1, \frac12 e_2, \frac13 e_3, \dots$ in $\ell^2$ is not a frame, although only $0$ is orthogonal to all of it: the coefficient of $e_n$ has the square $\frac{1}{n^2}$, so no $A > 0$ works.
 
 ## The frame operator

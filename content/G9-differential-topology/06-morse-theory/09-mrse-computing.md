@@ -22,7 +22,7 @@ Output: the critical points with their indices. Test: $c_0 - c_1 + c_2 = 0$.
 $$ |T(m) - m| \leq |T(m) - T(q)| + |q - m| \leq \tfrac12 R + R . $$
 So the second test drops no critical point. If $|T(m) - m| \leq \frac32 R$, then $T$ maps the disc into itself, since $|T(x) - m| \leq \frac12 \cdot 3R + \frac32 R$. So by the contraction principle there is exactly one critical point $p$ in the disc, and the error is halved in each step. The Hessian has no eigenvalue $0$ in the disc, so its index is the same at $p$ and at $m$.
 
-*Why it ends.* Let $f$ be a Morse function that is not constant. Then $\nabla f$ and $s$ have no common zero. So the maximum of $|\nabla f|/B$ and $s/(6L)$ has a positive minimum on the torus, and squares with a smaller $R$ are not cut again. The function $\cos x$ has circles of critical points, and the program stops with an error.
+*Why it ends.* Let $f$ be a Morse function. Then $\nabla f$ and $s$ have no common zero. So the maximum of $|\nabla f|/B$ and $s/(6L)$ has a positive minimum on the torus, and squares with a smaller $R$ are not cut again. The function $\cos x$ has circles of critical points, and the program stops with an error.
 
 ```go file=examples/G9/morse/trig.go region=critical
 // CriticalPoints returns all critical points of f on the torus. It fails if

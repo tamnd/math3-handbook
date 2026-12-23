@@ -10,6 +10,9 @@ $$ Rf(\varphi, s) = \int_{-\infty}^{\infty} f(s\theta + t\theta^\perp) \, dt . $
 For fixed $\varphi$ the function $Rf(\varphi, \cdot)$ is the *projection* of $f$ at the angle $\varphi$.
 :::
 
+::: lean def:imgp-radon
+:::
+
 The line consists of the points $x$ with $\langle x, \theta \rangle = s$. By @thm:fub-fubini, in the coordinates $(s, t)$, the integral exists for each $\varphi$ and almost every $s$, and the projection is in $L^1(\mathbb{R})$. The angles $\varphi$ and $\varphi + \pi$ give the same lines, so $0 \le \varphi < \pi$ is enough.
 
 ::: example ex:imgp-discs (One disc and two discs)

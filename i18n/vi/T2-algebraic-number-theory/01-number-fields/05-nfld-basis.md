@@ -1,7 +1,7 @@
 ---
 title: "Một cơ sở nguyên"
 source: content/T2-algebraic-number-theory/01-number-fields/05-nfld-basis.md
-source_hash: "b02eabef"
+source_hash: "822f6c90"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các số nguyên của $\mathbb{Q}(\sqrt d)$ là các tổng $a + b\omega$ vớ
 
 ::: definition def:nfld-integral-basis (Cơ sở nguyên)
 Một **cơ sở nguyên** của một trường số $K$ là một danh sách $\omega_1, \dots, \omega_n$ các số nguyên của $K$ sao cho mỗi $\alpha \in \mathcal{O}_K$ là $a_1\omega_1 + \dots + a_n\omega_n$ với đúng một cách chọn $a_1, \dots, a_n \in \mathbb{Z}$.
+:::
+
+::: lean def:nfld-integral-basis
 :::
 
 Vậy một cơ sở nguyên là một cơ sở của nhóm abel $\mathcal{O}_K$. Một cơ sở của $K$ trên $\mathbb{Q}$ gồm các số nguyên không nhất thiết là cơ sở nguyên. Danh sách $1, \sqrt{-3}$ là một cơ sở của $\mathbb{Q}(\sqrt{-3})$, nhưng $(1 + \sqrt{-3})/2$ không phải là một tổ hợp của nó với hệ số nguyên.
@@ -30,6 +33,9 @@ Khi đó $\mathcal{O}_K$ đẳng cấu với một nhóm con của $\mathbb{Z}^n
 Cho $\omega_1, \dots, \omega_n$ là một cơ sở nguyên. Một hệ thức giữa các $\omega_i$ với hệ số hữu tỉ cho một hệ thức với hệ số nguyên, sau khi nhân với một mẫu số chung. Vậy các $\omega_i$ độc lập trên $\mathbb{Q}$, và $n$ phần tử độc lập tạo thành một cơ sở của $K$.
 :::
 
+::: lean thm:nfld-integral-basis
+:::
+
 Chứng minh cho nhiều hơn phát biểu. Đơn ánh $T$ đưa $e_1, \dots, e_n$ đến các vectơ độc lập, và những vectơ này sinh ra một nhóm con có chỉ số hữu hạn trong $\mathbb{Z}^n$. Vậy các tổng của các $e_i$ với hệ số nguyên có chỉ số hữu hạn trong $\mathcal{O}_K$, và chỉ có hữu hạn mẫu số là có thể. Chương 2 biến điều này thành một thuật toán, với định thức của ma trận $(\operatorname{Tr}(e_ie_j))$ làm thước đo.
 
 ::: corollary cor:nfld-ideal-rank (Các iđêan là tự do hạng $n$)
@@ -38,6 +44,9 @@ Cho $I$ là một iđêan khác không của $\mathcal{O}_K$. Khi đó $I$ là m
 
 ::: proof
 Theo @prop:nfld-fractions, iđêan $I$ chứa một số nguyên dương $m$, nên $m\mathcal{O}_K \subseteq I \subseteq \mathcal{O}_K$. Là một nhóm con của một nhóm tự do hạng $n$, $I$ tự do với một hạng $r \leq n$. Nó chứa $m\mathcal{O}_K$, tự do hạng $n$, nên $r = n$. Thương $\mathcal{O}_K/I$ là một thương của $\mathcal{O}_K/m\mathcal{O}_K$, và nhóm này đẳng cấu với $(\mathbb{Z}/m\mathbb{Z})^n$, có $m^n$ phần tử.
+:::
+
+::: lean cor:nfld-ideal-rank
 :::
 
 ::: example ex:nfld-ideal-basis (Một cơ sở của một iđêan)
@@ -56,6 +65,9 @@ Với một trường bậc hai, $1, \omega$ là một cơ sở nguyên, và vì
 
 ::: definition def:nfld-power-basis (Cơ sở nguyên lũy thừa)
 Một **cơ sở nguyên lũy thừa** của $K$ là một cơ sở nguyên có dạng $1, \alpha, \dots, \alpha^{n-1}$. Nó tồn tại khi và chỉ khi $\mathcal{O}_K = \mathbb{Z}[\alpha]$ với một $\alpha \in \mathcal{O}_K$ nào đó. Một trường có một cơ sở như vậy được gọi là đơn sinh.
+:::
+
+::: lean def:nfld-power-basis
 :::
 
 Hai điều kiện trùng nhau vì lý do sau. Nếu $\mathcal{O}_K = \mathbb{Z}[\alpha]$, thì $\alpha$ sinh ra $K$, và đa thức tối tiểu của nó là monic bậc $n$ với hệ số nguyên. Phép chia cho đa thức này viết mỗi phần tử của $\mathbb{Z}[\alpha]$ bằng các lũy thừa đến $\alpha^{n-1}$.

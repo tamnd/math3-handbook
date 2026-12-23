@@ -1,7 +1,7 @@
 ---
 title: Luật quán tính Sylvester
 source: content/A2-advanced-linear-algebra/10-forms/04-form-inertia.md
-source_hash: "b07674d8"
+source_hash: "02477c71"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,6 +27,9 @@ Cho $Q$ là một dạng toàn phương trên một không gian thực $V$ có s
 Sắp xếp cơ sở sao cho $d_1, \dots, d_p > 0$ và $d_{p+1}, \dots, d_n \le 0$. Với $u = \sum_k x_kv_k$ ta có $Q(u) = \sum_k d_kx_k^2$. Trên $U = \operatorname{span}(v_1, \dots, v_p)$ số này dương với $u \neq 0$, nên số chiều lớn nhất ít nhất là $p$. Bây giờ cho $W$ là một không gian con trên đó $Q$ xác định dương, và cho $N = \operatorname{span}(v_{p+1}, \dots, v_n)$. Mỗi $u$ trong $N$ có $Q(u) = \sum_{k > p} d_kx_k^2 \le 0$. Vậy $W \cap N = 0$, và
 $$ \dim W \le n - \dim N = p . $$
 Điều này chứng minh khẳng định cho $n_+$. Áp dụng nó cho $-Q$ để được $n_-$. Trong một cơ sở trực giao, căn được sinh bởi các $v_k$ với $d_k = 0$, nên $n_0 = \dim \operatorname{rad} B$.
+:::
+
+::: lean thm:form-sylvester
 :::
 
 @fig:form-sylvester vẽ hai cơ sở trực giao cho $x^2 - y^2$. Mỗi cơ sở có một vectơ với $Q > 0$ và một vectơ với $Q < 0$.

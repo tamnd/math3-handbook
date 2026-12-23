@@ -1,7 +1,7 @@
 ---
 title: "Đáp ứng xung"
 source: content/C6-signal-processing/01-lti-systems/02-ltis-impulse.md
-source_hash: "4744a8f0"
+source_hash: "2dfeb1b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Ta biết một ánh xạ tuyến tính trên một không gian hữu hạn chi�
 
 ::: definition def:ltis-impulse-response (Xung đơn vị, đáp ứng xung)
 **Xung đơn vị** là tín hiệu $\delta$ với $\delta[0] = 1$ và $\delta[n] = 0$ khi $n \ne 0$. **Đáp ứng xung** của một hệ LTI $T$, xác định trên một không gian chứa $\delta$, là tín hiệu $h = T\delta$.
+:::
+
+::: lean def:ltis-impulse-response
 :::
 
 Trung bình cộng của ba số kề nhau có $h[n] = \frac13$ với $n = -1, 0, 1$ và $h[n] = 0$ với các $n$ khác. Bộ lọc đệ quy xuất phát từ trạng thái nghỉ, nên $h[n] = 0$ khi $n < 0$ và $h[0] = 0.1$. Sau thời điểm $0$ đầu vào bằng $0$, nên $h[n] = 0.1 \cdot 0.9^n$ với $n \ge 0$. Tổng các mẫu này bằng $1$.

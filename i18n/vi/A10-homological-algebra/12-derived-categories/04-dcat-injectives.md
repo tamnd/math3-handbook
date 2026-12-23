@@ -1,7 +1,7 @@
 ---
 title: "Các phức nội xạ và xạ ảnh"
 source: content/A10-homological-algebra/12-derived-categories/04-dcat-injectives.md
-source_hash: "c7d2e230"
+source_hash: "dece9be1"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Khẳng định đối ngẫu đúng với mọi mũi tên đảo chiều. Nếu
 
 Nhiều phức gồm các môđun lớn có đối đồng điều nhỏ. Một giải thức nội xạ của $\mathbb{Z}$ là một ví dụ. Nên làm việc với mọi môđun hay với các môđun hữu hạn sinh? Trên một vành Noether, cả hai lựa chọn cho cùng một câu trả lời.
 
-::: proposition prop:dcat-finitely-generated (Các giải thức nhỏ)
+::: proposition prop:dcat-finitely-generated (Các giải thức nhỏ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $R$ là vành Noether trái.
 
 1. Cho $X$ là một phức $R$-môđun với $H^i(X) = 0$ với $i > m$, và cho mọi $H^i(X)$ là hữu hạn sinh. Có một phức $P$ gồm các môđun tự do hữu hạn sinh với $P^i = 0$ với $i > m$, và một tựa đẳng cấu $P \to X$.

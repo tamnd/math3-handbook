@@ -1,7 +1,7 @@
 ---
 title: Giá trị p
 source: content/P2-statistics/06-hypothesis-tests/02-hyt-p-values.md
-source_hash: "4ab4e004"
+source_hash: "9b42f867"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ Cố định $\theta \in \Theta_0$, và đặt $G(t) = P_\theta(T \ge t)$. Vì $
 Hàm $G$ không tăng, và $G(t) \to 1$ khi $t \to -\infty$. Vậy tập $A = \{t : G(t) \le u\}$ hoặc rỗng, hoặc là một nửa đường thẳng về bên phải với đầu mút $t^* = \inf A$. Nếu $A$ rỗng, xác suất bằng 0. Nếu $t^* \in A$, thì $A = [t^*, \infty)$ và $P_\theta(T \in A) = G(t^*) \le u$. Nếu $t^* \notin A$, thì $A = (t^*, \infty)$, và $P_\theta(T > t^*)$ là giới hạn của $G(s)$ khi $s$ giảm về $t^*$ trong $A$, một giới hạn của các số không vượt quá $u$.
 
 Bây giờ cho $T$ có hàm phân phối liên tục $F$ dưới $\theta_0$, và cho $0 < u < 1$. Khi đó $G = 1 - F$ liên tục, với các giới hạn 1 và 0 tại $-\infty$ và $+\infty$. Vậy $A$ không rỗng, $A = [t^*, \infty)$ đóng, và tính liên tục cho $G(t^*) = u$, vì $G > u$ ở bên trái $t^*$. Do đó $P_{\theta_0}(p(T) \le u) = G(t^*) = u$ với mọi $u \in (0, 1)$, và đây là phân phối đều.
+:::
+
+::: lean thm:hyt-p-uniform
 :::
 
 Phần thứ hai là phép biến đổi phân vị của P1 dưới một dạng khác: $F(T)$ có phân phối đều khi $F$ liên tục (@thm:quantile-transform), và $p(T) = 1 - F(T)$. Phần thứ nhất nói rằng một kiểm định bác bỏ khi $p \le \alpha$ có mức $\alpha$ trong mọi mô hình, rời rạc hay không. @fig:hyt-p-uniform cho thấy phân phối của giá trị p dưới giả thuyết không và dưới một giả thuyết đối.

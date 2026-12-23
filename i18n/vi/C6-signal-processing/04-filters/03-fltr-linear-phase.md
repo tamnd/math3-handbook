@@ -1,7 +1,7 @@
 ---
 title: "Pha tuyến tính"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "d1081619"
+source_hash: "eb3d10ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Cho $h$ là một tín hiệu thực với $h[n] = 0$ ngoài $0 \le n \le M$. B�
 | --- | --- | --- |
 | đối xứng | loại I | loại II |
 | phản đối xứng | loại III | loại IV |
+:::
+
+::: lean def:fltr-linear-phase
 :::
 
 Hãy đưa thừa số $e^{-i\omega M/2}$ ra ngoài đáp ứng. Với các hệ số đối xứng, các số hạng $n$ và $M - n$ ghép lại thành côsin, và với các hệ số phản đối xứng thì thành sin:

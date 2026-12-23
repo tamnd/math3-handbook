@@ -8,6 +8,9 @@ The numbers $a + b\sqrt{-26}$ with rational $a$ and $b$ form a field of dimensio
 A **number field** is a field $K$ that contains $\mathbb{Q}$ and has finite dimension as a vector space over $\mathbb{Q}$. The dimension $n = [K : \mathbb{Q}]$ is the degree of $K$.
 :::
 
+::: lean def:nfld-number-field
+:::
+
 A number field of degree $2$ is a *quadratic field*, and one of degree $3$ is a *cubic field*. By A5, @thm:fext-finite-algebraic, every element $\alpha$ of $K$ is algebraic over $\mathbb{Q}$, and the degree of its minimal polynomial $m_\alpha$ divides $n$. In a cubic field this degree is $1$ or $3$, so each element outside $\mathbb{Q}$ generates the field.
 
 The definition does not put $K$ inside the complex numbers. This matters: the field $\mathbb{Q}[x]/(x^3 - 2)$ sits in $\mathbb{C}$ in three ways, and no way is better than the others. When we write $\mathbb{Q}(\sqrt[3]{2})$ or $\mathbb{Q}(i)$, we name one such copy.
@@ -46,6 +49,9 @@ Input: $f$ monic and irreducible of degree $n$, and $u, v \in \mathbb{Q}[x]$ of 
 3. | while $r_1$ is not constant: let $q$ and $r$ be the quotient and the remainder of $r_0$ by $r_1$, and replace $(r_0, t_0), (r_1, t_1)$ by $(r_1, t_1), (r, t_0 - qt_1)$
 4. | return $t_1/r_1$
 5. minimal polynomial: write $1, u, u^2, \dots$ as vectors in $\mathbb{Q}^n$, find the least $k$ with $u^k = \sum_{i < k} c_iu^i$, and return $x^k - \sum_{i < k} c_ix^i$
+:::
+
+::: lean alg:nfld-arithmetic
 :::
 
 At each moment $r_0 - t_0u$ and $r_1 - t_1u$ are multiples of $f$. This holds at the start, and step 3 keeps it. The remainders have falling degrees, and their greatest common divisor is $\gcd(f, u) = 1$, since $f$ is irreducible and $u$ has smaller degree. So the loop ends with a constant $r_1 \neq 0$, and then $t_1u = r_1$ in $K$. Step 5 stops at some $k \leq n$, and it returns the monic polynomial of least degree with the root $u(\theta)$, which is the minimal polynomial (A5, @prop:fext-minpoly-unique).

@@ -1,7 +1,7 @@
 ---
 title: Phép nghịch đảo qua đường tròn
 source: content/G2-classical-geometry/11-disc-half-plane/01-pdh-inversion.md
-source_hash: "d3a5223e"
+source_hash: "6737915e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép phản xạ qua một đường thẳng giữ cố định đường thẳ
 Cho $C$ là một đường tròn có tâm $O$ và bán kính $r$. **Phép nghịch đảo qua đường tròn** $C$ biến mỗi điểm $P \ne O$ thành điểm $P'$ trên tia từ $O$ qua $P$ với
 $$OP \cdot OP' = r^2.$$
 Ta viết $\iota_C$, hoặc $\iota_{a,r}$ khi $C$ có tâm $a$ và bán kính $r$.
+:::
+
+::: lean def:pdh-inversion
 :::
 
 Một điểm của $C$ được giữ cố định, một điểm bên trong $C$ đi ra bên ngoài, và một điểm gần $O$ đi ra rất xa. Vì cũng có $OP' \cdot OP = r^2$, nên $\iota_C(P') = P$, vậy $\iota_C \circ \iota_C$ là ánh xạ đồng nhất. Tâm không có ảnh. Ta thêm một điểm $\infty$ vào mặt phẳng và đặt $\iota_C(O) = \infty$ và $\iota_C(\infty) = O$. Khi đó $\iota_C$ là một song ánh của $\mathbb{C} \cup \{ \infty \}$.
@@ -29,6 +32,9 @@ $$\iota_{a,r}(z) = a + \frac{r^2}{\overline{z} - \overline{a}}.$$
 Ảnh là $a + t(z - a)$ với $t > 0$ và $t |z - a|^2 = r^2$. Vậy $t = r^2 / |z - a|^2$. Theo @prop:cx-conj-rules, $|z - a|^2 = (z - a)(\overline{z} - \overline{a})$, nên $t(z - a) = r^2 / (\overline{z} - \overline{a})$.
 :::
 
+::: lean prop:pdh-inversion-complex
+:::
+
 Với đường tròn đơn vị, công thức là $\iota_{0,1}(z) = 1 / \overline{z}$. Ánh xạ $s(z) = a + rz$ là một phép đồng dạng (@prop:ipl-complex-form), và
 $$\iota_{a,r} = s \circ \iota_{0,1} \circ s^{-1},$$
 vì $s(1 / \overline{w})$ với $w = (z - a)/r$ bằng $a + r^2 / (\overline{z} - \overline{a})$.
@@ -41,6 +47,9 @@ Một đường thẳng qua $O$ biến thành chính nó qua $\iota_C$. Một đ
 Một **đường tròn suy rộng** là tập các điểm $z$ của mặt phẳng với
 $$A |z|^2 + \overline{B} z + B \overline{z} + C = 0,$$
 trong đó $A$ và $C$ là số thực, $B$ là số phức và $|B|^2 > AC$. Ta thêm điểm $\infty$ khi $A = 0$.
+:::
+
+::: lean def:pdh-generalized-circle
 :::
 
 Bộ ba $(A, B, C)$ được tập hợp xác định, sai khác một thừa số thực khác $0$. Nếu $A \ne 0$, chia cho $A$. Với $|z + B/A|^2 = |z|^2 + (\overline{B} z + B \overline{z})/A + |B|^2/A^2$, phương trình trở thành
@@ -89,6 +98,9 @@ Chứng minh cũng cho thấy phép nghịch đảo kéo giãn bao nhiêu. Gần
 
 ::: definition def:pdh-orthogonal-circles (Hai đường tròn trực giao)
 Hai đường tròn gặp nhau tại một điểm $P$ là **hai đường tròn trực giao** nếu các tiếp tuyến của chúng tại $P$ vuông góc với nhau. Một đường thẳng và một đường tròn trực giao nếu đường thẳng đi qua tâm của đường tròn.
+:::
+
+::: lean def:pdh-orthogonal-circles
 :::
 
 ::: lemma lem:pdh-power-of-point (Hai đường tròn trực giao và phương tích của một điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}

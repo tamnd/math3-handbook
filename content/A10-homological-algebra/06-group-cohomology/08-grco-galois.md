@@ -20,7 +20,7 @@ So $f(\sigma) = b/\sigma(b) = \sigma(b^{-1})/b^{-1}$, and $f$ is principal.
 
 If $G$ is cyclic with generator $\sigma$, then @thm:grco-cyclic turns the theorem into this statement: an element of norm $1$ has the form $\sigma(c)/c$. This is the form of Hilbert (@thm:kumm-hilbert90). The proof is the mean value of the last sections, with the numbers $\tau(c)$ as weights. The characteristic of $k$ may divide $\lvert G \rvert$, so equal weights would not do.
 
-::: theorem thm:grco-additive (The additive group of a field)
+::: theorem thm:grco-additive (The additive group of a field) {lean="none: the proof is long and is left to a later pass"}
 Let $L/k$ be a finite Galois extension with group $G$. Then $H^n(G, L) = 0$ for all $n \geq 1$.
 :::
 
@@ -35,7 +35,7 @@ We repeat the proof of @lem:grco-average. Multiply $(df)(g_1, \dots, g_n, h) = 0
 Let $k_s$ be a separable closure of $k$, that is, the union of the finite Galois extensions of $k$ inside an algebraic closure. Let $G_k = \operatorname{Gal}(k_s/k)$. For an open normal subgroup $U$ the field $L = k_s^U$ is a finite Galois extension with the group $G_k/U$. Each element of $k_s$ lies in such a field, so $k_s$ and $k_s^\times$ are discrete modules. So by @thm:grco-profinite
 $$ H^1(G_k, k_s^\times) = 0 , \qquad H^n(G_k, k_s) = 0 \quad (n \geq 1) . $$ {#eq:grco-separable}
 
-::: corollary cor:grco-kummer (Kummer and Artin-Schreier)
+::: corollary cor:grco-kummer (Kummer and Artin-Schreier) {lean="none: the proof is long and is left to a later pass"}
 1. Let $n$ be a positive integer that is not $0$ in $k$, and let $\mu_n \subset k_s^\times$ be the group of the $n$-th roots of unity. Then $H^1(G_k, \mu_n) \cong k^\times/(k^\times)^n$. If $\mu_n \subset k$, this is an isomorphism $k^\times/(k^\times)^n \cong \operatorname{Hom}_c(G_k, \mu_n)$, which sends $a$ to $\sigma \mapsto \sigma(\sqrt[n]{a})/\sqrt[n]{a}$.
 2. Let $k$ have the characteristic $p > 0$, and let $\wp(x) = x^p - x$. Then $k/\wp(k) \cong \operatorname{Hom}_c(G_k, \mathbb{F}_p)$, and $H^n(G_k, \mathbb{F}_p) = 0$ for $n \geq 2$.
 :::

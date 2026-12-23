@@ -6,7 +6,7 @@ title: The Krull-Schmidt theorem
 
 A module of finite length splits into indecomposable modules: if $M$ is not indecomposable, then $M = N \oplus K$ with $N, K \neq 0$, and both have smaller length by @cor:flen-length-rules. The question is whether the pieces are unique. As submodules they are not: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ is the sum of two of its three lines in three ways. But the pieces are unique up to isomorphism. This is the **Krull-Schmidt theorem**.
 
-::: theorem thm:flen-krull-schmidt (Krull-Schmidt)
+::: theorem thm:flen-krull-schmidt (Krull-Schmidt) {lean="none: the Krull-Schmidt theorem is not in Mathlib"}
 Let $M$ have finite length.
 
 1. $M$ is a direct sum $M_1 \oplus \dots \oplus M_m$ of indecomposable modules, with $m \geq 0$.
@@ -15,7 +15,7 @@ Let $M$ have finite length.
 
 The proof exchanges one summand at a time (@fig:flen-exchange).
 
-::: lemma lem:flen-exchange (The exchange lemma)
+::: lemma lem:flen-exchange (The exchange lemma) {lean="none: the exchange lemma needs a long induction on the summands with local endomorphism rings, which is not in Lean yet"}
 Let $M = M_1 \oplus M' = N_1 \oplus \dots \oplus N_n$, where $\operatorname{End}_R(M_1)$ is local and each $N_j$ is indecomposable. Then there is a $j$ with $M_1 \cong N_j$ and $M = N_j \oplus M'$.
 :::
 
@@ -49,7 +49,7 @@ The series $R \supset C_2 \supset kE_{12} \supset 0$ gives $\ell(R) = 3$. On $kE
 
 ## Modules over a principal ideal domain
 
-::: proposition prop:flen-kx-indecomposable (Indecomposable modules over a principal ideal domain)
+::: proposition prop:flen-kx-indecomposable (Indecomposable modules over a principal ideal domain) {lean="none: the proof needs the primary decomposition with uniqueness for modules of finite length over a principal ideal domain, which is not in Lean yet"}
 Let $R$ be a principal ideal domain that is not a field. A module $M$ of finite length is indecomposable exactly when $M \cong R/(p^e)$ for a prime $p$ and an $e \geq 1$.
 :::
 
@@ -73,7 +73,7 @@ The matrix $A$ of @ex:flen-jordan-blocks as two Jordan blocks. The block $J_2(0)
 
 Without finite length the summands can fail to be unique. Let $R = \mathbb{Z}[\sqrt{-5}]$, let $I = (2, 1 + \sqrt{-5})$ be the ideal of @sec:proj-ideal, and let $J = (3, 1 + \sqrt{-5})$.
 
-::: proposition prop:flen-ks-fails (Unique decomposition fails over $\mathbb{Z}[\sqrt{-5}]$)
+::: proposition prop:flen-ks-fails (Unique decomposition fails over $\mathbb{Z}[\sqrt{-5}]$) {lean="none: the proof needs arithmetic in the ring ℤ[√-5] and a proof that an ideal is not principal, a long computation that is not in Lean yet"}
 1. Each nonzero ideal of a domain is an indecomposable module.
 2. $IJ = (1 + \sqrt{-5})$, so $I \oplus J \cong R \oplus IJ \cong R \oplus R$.
 3. $I$ is not isomorphic to $R$. So the module $R^2$ has two decompositions into indecomposable modules, $R \oplus R$ and $I \oplus J$, that do not match.

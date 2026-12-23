@@ -1,7 +1,7 @@
 ---
 title: "Các lớp iđêan"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/05-idfn-classes.md
-source_hash: "1b367b08"
+source_hash: "e35b6610"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ là khớp, trong đó các ánh xạ là phép bao hàm, $\alpha \mapsto \alpha
 Ta phải chứng tỏ rằng mỗi hạt nhân là ảnh của ánh xạ đứng trước. Điều này đúng tại $\mathcal{O}_K^\times$, vì phép bao hàm là đơn ánh. Tại $K^\times$, $\alpha\mathcal{O}_K = \mathcal{O}_K$ khi và chỉ khi $\alpha$ và $\alpha^{-1}$ thuộc $\mathcal{O}_K$. Tại $\mathcal{I}_K$, hạt nhân của ánh xạ cuối gồm các iđêan phân chính theo định nghĩa của $\operatorname{Cl}(K)$, và ánh xạ cuối là toàn ánh.
 :::
 
+::: lean prop:idfn-exact
+:::
+
 Vậy bước đi từ các số đến các iđêan làm mất các phần tử khả nghịch, và nó được thêm các lớp. Một số được biết từ iđêan của nó, sai khác một phần tử khả nghịch. Một iđêan đến từ một số khi và chỉ khi lớp của nó là $1$. Hai đầu của @eq:idfn-exact là hai trở ngại trong @sec:idfn-dedekind.
 
 ::: lemma lem:idfn-power-principal (Khi nào một lũy thừa là iđêan chính)
@@ -30,6 +33,9 @@ Cho $\mathfrak{a}$ là một iđêan phân khác không và cho $\mathfrak{a}^m$
 
 ::: proof
 Ta có $[\mathfrak{a}]^m = 1$, nên cấp $e$ của $[\mathfrak{a}]$ chia hết $m$. Trong một nhóm hữu hạn $e$ cũng chia hết cấp của nhóm. Nếu cấp này nguyên tố cùng nhau với $m$, thì $e = 1$.
+:::
+
+::: lean lem:idfn-power-principal
 :::
 
 Đây là bước mà chứng minh sai đã bỏ qua. Trong $\mathbb{Z}[\sqrt{-5}]$ nhóm lớp có cấp $2$ (A7, @prop:dede-class-z-sqrt-5), và $2$ nguyên tố cùng nhau với $3$. Vậy ở đó một iđêan có lập phương là iđêan chính thì là iđêan chính, và chứng minh cho $y^2 + 5 = x^3$ có thể được sửa lại.

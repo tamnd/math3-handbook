@@ -34,10 +34,16 @@ Let $P$ be irreducible and reversible. Its **spectral gap** is $\gamma = 1 - \la
 $$ \gamma_* = 1 - \lambda_* , \qquad \lambda_* = \max \{ |\lambda_j| : 2 \le j \le N \} . $$
 :::
 
+::: lean def:mixt-spectral-gap
+:::
+
 So $0 \le \gamma_* \le \gamma$. For a lazy chain all eigenvalues are nonnegative, and $\gamma_* = \gamma$. For a chain that is not lazy an eigenvalue near $-1$ can make $\gamma_*$ small although $\gamma$ is large. The walk on a cycle of even length that always moves has the eigenvalue $-1$, and $\gamma_* = 0$. Mixing is about powers of $P$, so $\gamma_*$ is the gap that counts for it. The conductance of the next section is about $\gamma$.
 
 ::: definition def:mixt-relaxation-time (Relaxation time)
 The **relaxation time** of an irreducible, aperiodic and reversible chain is $t_{\mathrm{rel}} = 1/\gamma_*$.
+:::
+
+::: lean def:mixt-relaxation-time
 :::
 
 The name comes from the decay of a mean. If $\pi(f) = 0$, then @eq:mixt-eigenbasis gives $\langle P^t f, P^t f \rangle_\pi \le \lambda_*^{2t} \langle f, f \rangle_\pi$, and $\lambda_*^t \le e^{-t/t_{\mathrm{rel}}}$. So $t_{\mathrm{rel}}$ steps shrink the deviation of $P^t f$ from its mean at least by the factor $e$, in the norm of $\langle \cdot , \cdot \rangle_\pi$. The mixing time asks for more, since it wants the law from a single start.

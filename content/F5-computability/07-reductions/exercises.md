@@ -58,3 +58,6 @@ Use the package `examples/F5/reduce`.
 ::: exercise exr:rice-lean {level=2 lean=true}
 Prove in Lean that the property "the code returns $0$ on the input $0$" is not computable: `¬ComputablePred fun c : Nat.Partrec.Code => (0 : ℕ) ∈ c.eval 0`. Use `ComputablePred.rice₂` with the codes `Code.zero` and `Code.succ`.
 :::
+
+::: lean exr:rice-lean
+:::
