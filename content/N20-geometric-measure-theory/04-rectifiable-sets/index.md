@@ -2,7 +2,11 @@
 title: Rectifiable sets
 ---
 
-A bent wire, the skin of a soap bubble and a cloud of dust all have a size. For the first two we also know a direction at almost every point: the tangent line or the tangent plane. The dust has none. This chapter asks for the sets that have both, a finite measure and a tangent plane at almost every point.
+A bent wire, the skin of a soap bubble and a cloud of dust all have a size. For the first two we also know a direction at almost every point: the tangent line or the tangent plane. The dust has none. @fig:rcfb-opening shows a curve of infinite length and three steps of the construction of such a dust. This chapter asks for the sets that have both, a finite measure and a tangent plane at almost every point.
+
+::: figure fig:rcfb-opening {fig=n20-rcfb-opening width=0.95}
+(a) The fifth stage of the Koch curve. (b) to (d) The stages $F_1$, $F_2$ and $F_3$ of the four-corner set. The set $F$ has a length between $1.34$ and $1.42$, but it contains no arc.
+:::
 
 These are the rectifiable sets. They need not be smooth, closed or connected, and yet the area and coarea formulas hold on them.
 

@@ -45,7 +45,7 @@ The length of the projection $p_\theta(F_k)$ for $k = 1, 2, 3, 4$ against the an
 :::
 
 ::: proof
-It remains to show that almost all projections are null sets. The idea is taken from [@peressimonsolomyak2003]: in a direction with a projection of positive length two pieces of $F$ would have nearly the same projection, but the projections of the pieces can overlap only in null sets.
+It remains to show that almost all projections are null sets. The idea is taken from [@peressimonsolomyak2003]. In a direction with a projection of positive length, two pieces of $F$ would have nearly the same projection. But the projections of the pieces can overlap only in null sets.
 
 For $\theta \in \mathbb{R}$ let $S_\theta = p_\theta(F)$, a compact set. Let $\Lambda$ be the set of all $\theta$ with $|S_\theta| > 0$. For each $\eta > 0$ the set $\{ \theta : |S_\theta| < \eta \}$ is open, so $\Lambda$ is a Borel set. Let $D_k$ be the set of the lower left corners of the $4^k$ squares of level $k$. The part of $F$ in such a square is $d + 4^{-k} F$ with $d \in D_k$. Its projection is $p_\theta(d) + 4^{-k} S_\theta$, a *piece of level $k$* of $S_\theta$. Any two points of $D_k$ have a distance of at most $\sqrt2$.
 
