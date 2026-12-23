@@ -1,7 +1,7 @@
 ---
 title: Luật chơi
 source: content/A5-galois-theory/03-ruler-compass/01-rcc-rules.md
-source_hash: "12c95a66"
+source_hash: "7f1ece69"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một số phức $z$ là một **số dựng được** khi có thể đi tới
 
 Mặt phẳng cần một trục thứ hai, và ta vẽ được nó. Đường thẳng qua 0 và 1 là trục thực, và đường vuông góc với nó tại 0 là trục ảo (@prop:cns-perpendiculars). Đường tròn tâm 0 đi qua 1 cắt trục ảo tại $i$ và $-i$, nên $i$ là một số dựng được. Từ một điểm $z = x + iy$, ta hạ các đường vuông góc xuống hai trục. Chúng cho các điểm $x$ và $iy$, và đường tròn tâm 0 đi qua $iy$ cho $y$ trên trục thực. Để đi ngược từ $x$ và $y$ về $z$, ta vẽ các đường vuông góc tại $x$ và tại $iy$ và lấy giao điểm của chúng. Vậy:
 
-::: proposition prop:rcc-coordinates (Tọa độ)
+::: proposition prop:rcc-coordinates (Tọa độ) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Một số phức $x + iy$ với $x, y \in \mathbb{R}$ là dựng được đúng khi các số thực $x$ và $y$ là dựng được. Một số thực dương là dựng được đúng khi nó là một độ dài dựng được theo nghĩa của S16 (@def:cns-constructible).
 :::
 

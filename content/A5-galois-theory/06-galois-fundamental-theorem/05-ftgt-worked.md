@@ -34,7 +34,7 @@ An orbit sum can fail by lying in a field smaller than $L^H$, that is, by being 
 
 ## The field of √2 and √3
 
-::: proposition prop:ftgt-v4 (The fields of Q(√2, √3))
+::: proposition prop:ftgt-v4 (The fields of Q(√2, √3)) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 Let $L = \mathbb{Q}(\sqrt 2, \sqrt 3)$ with group $V_4 = \{1, \sigma, \tau, \sigma\tau\}$, where $\sigma$ changes the sign of $\sqrt 2$ and $\tau$ that of $\sqrt 3$. Its intermediate fields are exactly the five fields
 $$ L = \mathbb{Q}(\sqrt 2 + \sqrt 3), \quad \mathbb{Q}(\sqrt 3) = L^{\langle\sigma\rangle}, \quad \mathbb{Q}(\sqrt 2) = L^{\langle\tau\rangle}, \quad \mathbb{Q}(\sqrt 6) = L^{\langle\sigma\tau\rangle}, \quad \mathbb{Q} . $$
 All five are Galois over $\mathbb{Q}$.
@@ -54,7 +54,7 @@ The proposition proves what @fig:fext-sqrt2-sqrt3-lattice of Chapter 1 could onl
 
 ## The field of the cube root of 2
 
-::: proposition prop:ftgt-s3 (The fields of Q(∛2, ω))
+::: proposition prop:ftgt-s3 (The fields of Q(∛2, ω)) {lean="none: the statement lists the intermediate fields of a concrete extension of Q, a computation Mathlib does not carry out"}
 Let $\theta = \sqrt[3]{2}$ and $L = \mathbb{Q}(\theta, \omega)$ with group $S_3 = \langle\rho, \kappa\rangle$ as in @ex:ftgt-four-groups. The six subgroups and their fixed fields are
 $$ \{1\} \leftrightarrow L, \quad \langle\kappa\rangle \leftrightarrow \mathbb{Q}(\theta), \quad \langle\rho\kappa\rangle \leftrightarrow \mathbb{Q}(\omega^2\theta), \quad \langle\rho^2\kappa\rangle \leftrightarrow \mathbb{Q}(\omega\theta), \quad \langle\rho\rangle \leftrightarrow \mathbb{Q}(\omega), \quad S_3 \leftrightarrow \mathbb{Q} . $$
 The fields $\mathbb{Q}$, $\mathbb{Q}(\omega)$ and $L$ are Galois over $\mathbb{Q}$, and the three cubic fields are not.

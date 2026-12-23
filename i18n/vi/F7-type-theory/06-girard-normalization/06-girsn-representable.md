@@ -1,7 +1,7 @@
 ---
 title: "Hệ F tính được những gì"
 source: content/F7-type-theory/06-girard-normalization/06-girsn-representable.md
-source_hash: "a96724df"
+source_hash: "f57476ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một hạng thức đóng $F : \mathrm{Nat} \to \mathrm{Nat}$ của Hệ F đ�
 
 Một hàm $f : \mathbb{N}^k \to \mathbb{N}$ là *định nghĩa được* trong Hệ F nếu một hạng thức đóng $F : \mathrm{Nat} \to \dots \to \mathrm{Nat}$ với $k$ đối số có $F\,\overline{n_1} \cdots \overline{n_k} =_\beta \overline{f(n_1, \dots, n_k)}$ với mọi đối số. Một hàm tính được là chứng minh được là toàn phần trong $\mathsf{PA}_2$ nếu có một chương trình cho nó mà $\mathsf{PA}_2$ chứng minh được là dừng trên mọi đầu vào.
 
-::: theorem thm:girsn-representable (Girard)
+::: theorem thm:girsn-representable (Girard) {lean="none: phát biểu cần tính toàn phần chứng minh được trong số học bậc hai, mà Lean không định nghĩa"}
 Một hàm $f : \mathbb{N}^k \to \mathbb{N}$ định nghĩa được trong Hệ F khi và chỉ khi nó tính được và chứng minh được là toàn phần trong $\mathsf{PA}_2$.
 :::
 
@@ -23,7 +23,7 @@ Một hàm $f : \mathbb{N}^k \to \mathbb{N}$ định nghĩa được trong Hệ 
 Phép tính có kiểu đơn giản với các số ở một kiểu chỉ định nghĩa được các đa thức mở rộng (@thm:stlc-schwichtenberg). Hệ F lặp ở mọi kiểu, và một phép lặp ở kiểu $\mathrm{Nat} \to \mathrm{Nat}$ vượt ra ngoài đệ quy nguyên thủy. Cho
 $$ \mathrm{ack} = \lambda m{:}\mathrm{Nat}.\,m\,[\mathrm{Nat} \to \mathrm{Nat}]\,G\,\mathrm{succ}, \qquad G = \lambda f{:}\mathrm{Nat} \to \mathrm{Nat}.\lambda n{:}\mathrm{Nat}.\,n\,[\mathrm{Nat}]\,f\,(f\,\overline{1}). $$
 
-::: proposition prop:girsn-ackermann (Ackermann-Péter trong Hệ F)
+::: proposition prop:girsn-ackermann (Ackermann-Péter trong Hệ F) {lean="none: chỉ phép định kiểu và các phương trình là trong tầm tay; cận trên của số bước rút gọn cần một mô hình chi phí của phép rút gọn trong System F"}
 1. Hạng thức $\mathrm{ack}$ có kiểu $\mathrm{Nat} \to \mathrm{Nat} \to \mathrm{Nat}$, và $\mathrm{ack}\,\overline{m}\,\overline{n} =_\beta \overline{A(m, n)}$ với hàm Ackermann-Péter $A$ của @def:prec-ackermann.
 2. Số bước của mọi phép rút gọn bản xóa kiểu của $\mathrm{ack}\,\overline{m}\,\overline{m}$ về dạng chuẩn tắc của nó không bị chặn bởi hàm đệ quy nguyên thủy nào của $m$. Điều tương tự đúng cho chính hạng thức đó, vì các phép rút gọn của nó có ít nhất nhiều bước như các bản xóa kiểu của chúng.
 :::

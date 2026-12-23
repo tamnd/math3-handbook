@@ -8,7 +8,7 @@ The group of an irreducible quartic is a transitive subgroup of $S_4$. There are
 
 Number the roots $1, 2, 3, 4$. In this chapter $V_4$ is the Klein four-group (@def:grp-klein-four) made of the double transpositions, $V_4 = \{e, (12)(34), (13)(24), (14)(23)\}$. It is a normal subgroup of $S_4$, since conjugation keeps the cycle type. The dihedral group $D_4$ of order 8 (@def:grp-dihedral) acts on the corners of a square. Label the corners $1, 3, 2, 4$ in turn around the square. Then $D_4 = \langle (1324), (12) \rangle$, and $C_4 = \langle (1324) \rangle$ is its rotation subgroup.
 
-::: proposition prop:cgal-transitive-s4 (The transitive subgroups of S4)
+::: proposition prop:cgal-transitive-s4 (The transitive subgroups of S4) {lean="none: the statement is a classification of subgroups of S_4 up to conjugacy, a computation left to a later pass"}
 A transitive subgroup of $S_4$ is conjugate to exactly one of
 $$ S_4 \ (24), \quad A_4 \ (12), \quad D_4 \ (8), \quad C_4 \ (4), \quad V_4 \ (4) . $$
 $S_4$, $A_4$ and $V_4$ are normal in $S_4$. $D_4$ and $C_4$ each have three conjugates.
@@ -36,7 +36,7 @@ A permutation of the roots permutes the three pairings, so it permutes the $\the
 $$ R = x^3 - bx^2 + (ac - 4d)x - (a^2d - 4bd + c^2) . $$
 For $x^4 + px^2 + qx + r$ this is $x^3 - px^2 - 4rx + 4pr - q^2$. @exr:kumm-lagrange-quartic of Chapter 8 met the same cubic, with the same roots, written there as $p - \theta_i$ for the $\theta_i$ of @thm:kumm-quartic.
 
-::: theorem thm:cgal-quartic (The group of a quartic)
+::: theorem thm:cgal-quartic (The group of a quartic) {lean="none: the case analysis by the resolvent cubic needs the transitive subgroups of S_4, and the proof is left to a later pass"}
 Let $K$ have characteristic 0, and let $f \in K[x]$ be a monic irreducible quartic with discriminant $\Delta$, resolvent cubic $R$ and group $G$. Then $R$ has distinct roots, $\Delta(R) = \Delta$, and:
 
 1. if $R$ has no root in $K$, then $G = A_4$ when $\Delta$ is a square in $K$, and $G = S_4$ otherwise;
@@ -60,7 +60,7 @@ A cubic in $K[x]$ with two roots in $K$ has its third root in $K$ too, since the
 
 Case 3 needs one more test. In $C_4$ the element $(1324)^2 = (12)(34)$ is even, and the other elements of order 4 are odd.
 
-::: proposition prop:cgal-c4-d4 (Telling C4 from D4)
+::: proposition prop:cgal-c4-d4 (Telling C4 from D4) {lean="none: the test rests on the case analysis of the group of a quartic, which is left to a later pass"}
 In case 3 of @thm:cgal-quartic, let $t \in K$ be the root of $R$. Then $\Delta$ is not a square in $K$. Call $u \in K$ good if $u = 0$, or $u$ is a square in $K$, or $u\Delta$ is a square in $K$. Then $G = C_4$ exactly when $t^2 - 4d$ and $a^2 - 4(b - t)$ are both good. This happens exactly when $f$ factors over $K(\sqrt\Delta)$.
 :::
 

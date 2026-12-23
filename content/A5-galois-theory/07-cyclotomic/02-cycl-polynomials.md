@@ -105,7 +105,7 @@ In the table every coefficient is $0$, $1$ or $-1$. The pattern lasts for a long
 The coefficients of $\Phi_n$ for $n \leq 30$, one row for each $n$, from the constant term on the left. Dark cells are $1$, light cells are $-1$ and empty cells are 0. Below, the first coefficients of $\Phi_{105}$, with the $-2$ at $x^7$ marked.
 :::
 
-::: proposition prop:cycl-phi105 (A coefficient of absolute value 2)
+::: proposition prop:cycl-phi105 (A coefficient of absolute value 2) {lean="none: the statement is a computation of the coefficients of a polynomial of degree 48, which is left to a later pass"}
 The coefficients of $\Phi_{105}$ at $x^7$ and at $x^{41}$ are both $-2$.
 :::
 

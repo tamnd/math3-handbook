@@ -67,7 +67,7 @@ A **Fermat prime** is a prime number of the form $2^{2^k} + 1$ with $k \geq 0$.
 
 For $k = 0, 1, 2, 3, 4$ the numbers $2^{2^k} + 1$ are 3, 5, 17, 257 and 65537, all prime. Fermat guessed that all such numbers are prime. Euler found that $2^{32} + 1 = 641 \cdot 6700417$. No other Fermat prime is known.
 
-::: theorem thm:rcc-polygon-necessary (Which regular polygons can be constructed: the necessary condition)
+::: theorem thm:rcc-polygon-necessary (Which regular polygons can be constructed: the necessary condition) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 If the regular $n$-gon is constructible, then
 $$ n = 2^k p_1 p_2 \cdots p_r $$
 with $k \geq 0$ and $p_1, \dots, p_r$ distinct Fermat primes.

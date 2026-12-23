@@ -1,7 +1,7 @@
 ---
 title: Các chu kỳ Gauss và đa giác đều 17 cạnh
 source: content/A5-galois-theory/07-cyclotomic/05-cycl-periods.md
-source_hash: "a5cdf08b"
+source_hash: "bea2583b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \eta_a = \sum_{h \in H} \zeta^{ah} . $$
 
 Chu kỳ $\eta_a$ chỉ phụ thuộc vào lớp kề $aH$. Với một phần tử sinh $g$ modulo $p$ và $e = (p - 1)/f$, nhóm con là $H = \langle g^e\rangle$, và các lớp kề là $g^iH$ với $0 \leq i < e$. Vậy có $e$ chu kỳ độ dài $f$, và tổng của chúng là $\zeta + \zeta^2 + \dots + \zeta^{p-1} = -1$. Với $p = 7$ và $f = 3$, hai chu kỳ là $\eta$ và $\eta'$ của @sec:cycl-galois, và với $f = 2$ chúng là ba số $2\cos(2\pi k/7)$.
 
-::: proposition prop:cycl-periods-fixed (Các chu kỳ sinh ra các trường con)
+::: proposition prop:cycl-periods-fixed (Các chu kỳ sinh ra các trường con) {lean="none: phát biểu cần tác động của nhóm Galois lên các chu kỳ Gauss, phần này dài và được để lại cho một lượt sau"}
 Cho $f \mid p - 1$ và $e = (p - 1)/f$, và cho $H$ là nhóm con cấp $f$.
 
 1. $e$ chu kỳ độ dài $f$ phân biệt, và $\sigma_b(\eta_a) = \eta_{ab}$.
@@ -107,7 +107,7 @@ Nhóm con cấp 2 là $\{1, 16\}$, với các chu kỳ $\zeta^a + \zeta^{-a} = 2
 Mười sáu căn $\zeta^a$, $\zeta = e^{2\pi i/17}$, được tô màu theo các chu kỳ chứa chúng. Trái: hai chu kỳ độ dài 8, các bình phương và các số còn lại. Giữa: bốn chu kỳ độ dài 4. Phải: tám chu kỳ độ dài 2, các cặp $\zeta^a, \zeta^{-a}$. Mỗi cách nhóm làm mịn cách nhóm trước nó.
 :::
 
-::: proposition prop:cycl-periods-17 (Các chu kỳ của 17 qua các bước bậc hai)
+::: proposition prop:cycl-periods-17 (Các chu kỳ của 17 qua các bước bậc hai) {lean="none: phát biểu là một phép tính với các chu kỳ Gauss của 17, được để lại cho một lượt sau"}
 Với các tên gọi ở trên:
 
 1. $\eta_0$ và $\eta_1$ là các nghiệm của $x^2 + x - 4$;
@@ -145,7 +145,7 @@ $$ 16\cos\frac{2\pi}{17} = -1 + \sqrt{17} + \sqrt{34 - 2\sqrt{17}} + 2\sqrt{17 +
 
 Đa giác đều 17 cạnh dựng được vì nhóm của $\mathbb{Q}(\zeta_{17})$ có cấp 16, một lũy thừa của 2. Điều tương tự đúng với mọi $n$.
 
-::: theorem thm:cycl-gauss-wantzel (Định lý Gauss-Wantzel)
+::: theorem thm:cycl-gauss-wantzel (Định lý Gauss-Wantzel) {lean="none: chứng minh dựa vào mối liên hệ giữa các bước dựng bằng thước và compa và các mở rộng bậc hai, phần này dài và được để lại cho một lượt sau"}
 Cho $n \geq 3$. Đa giác đều $n$ cạnh dựng được bằng thước và compa đúng khi $\varphi(n)$ là một lũy thừa của 2. Điều này xảy ra đúng khi $n = 2^kp_1 \cdots p_r$ với $k \geq 0$ và $p_1, \dots, p_r$ là các số nguyên tố Fermat phân biệt.
 :::
 

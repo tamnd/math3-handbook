@@ -1,7 +1,7 @@
 ---
 title: Chỉ số de Bruijn
 source: content/F7-type-theory/01-untyped-lambda/04-ulc-de-bruijn.md
-source_hash: "6b363128"
+source_hash: "38c6974b"
 translator: agent
 reviewed_by: ""
 ---
@@ -137,7 +137,7 @@ Bằng quy nạp theo $M$, cho mọi $c$ cùng lúc, vì ngưỡng thay đổi d
 
 Để in ra một hạng thức có chỉ số, mỗi $\lambda$ lại cần một tên. Gói giữ tên mà mỗi $\lambda$ từng có, như một gợi ý. Phép dịch đi và dịch về là một thuật toán.
 
-::: algorithm alg:ulc-parse (Phân tích, dịch và in ra)
+::: algorithm alg:ulc-parse (Phân tích, dịch và in ra) {lean="none: thuật toán đọc và in các chuỗi, và Lean chưa có bộ phân tích cú pháp hay bộ in cho các hạng thức"}
 1. đầu vào: một hạng thức có tên $M$ dưới dạng một xâu
 2. phân tích $M$ thành cây của nó, với các quy ước về dấu ngoặc của @sec:ulc-terms
 3. dịch cây sang chỉ số theo @def:ulc-de-bruijn, giữ danh sách $\Gamma$ các tên của các nút $\lambda$ phía trên vị trí hiện tại
@@ -227,7 +227,7 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 Phép thử `TestRoundTrip` kiểm tra, trên hai mươi hạng thức của @sec:ulc-strategies, rằng một hạng thức đã in ra được đọc lại thành chính nó và rằng phép dịch sang tên rồi dịch về cho cùng hạng thức có chỉ số.
 
-::: theorem thm:ulc-de-bruijn (Tên và chỉ số)
+::: theorem thm:ulc-de-bruijn (Tên và chỉ số) {lean="none: chỉ phần 1 là trong tầm tay; phần 2, rằng phép thế giao hoán với phép dịch de Bruijn, cần một chứng minh dài trên hai cú pháp"}
 1. Với các hạng thức có tên $M$ và $N$, $M =_\alpha N$ khi và chỉ khi $\ulcorner M \urcorner = \ulcorner N \urcorner$.
 2. Phép thế giao hoán với phép dịch: với các hạng thức có tên $M$, $N$ và một biến $x$,
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$

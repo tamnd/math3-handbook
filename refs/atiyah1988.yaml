@@ -1,0 +1,11 @@
+key: atiyah1988
+type: article
+authors: [Michael F. Atiyah]
+title: Topological quantum field theory
+journal: Publications Mathématiques de l'IHÉS
+volume: 68
+year: 1988
+pages: 175-186
+doi: 10.1007/BF02698547
+open: true
+note: Gives axioms for a topological field theory, a rule that sends closed manifolds to vector spaces and cobordisms to linear maps.

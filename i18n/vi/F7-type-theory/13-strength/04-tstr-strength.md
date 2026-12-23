@@ -1,7 +1,7 @@
 ---
 title: Độ mạnh của Lean
 source: content/F7-type-theory/13-strength/04-tstr-strength.md
-source_hash: "d96bb2a3"
+source_hash: "b15a621f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Không thể tránh các bản số không đạt tới được. Lean chứng m
 
 Viết $\mathsf{ZFC}_n$ cho ZFC cùng với tiên đề rằng có $n$ bản số không đạt tới được. Werner đánh số các vũ trụ bắt đầu từ $\mathrm{Type}_1$, với $\mathrm{Prop} : \mathrm{Type}_1$, nên $\mathrm{Type}_1$ của ông là `Type 0` của Lean. Viết $\mathrm{CIC}_n$ cho phép tính các cấu trúc quy nạp với $n$ vũ trụ $\mathrm{Type}_1, \ldots, \mathrm{Type}_n$. Werner so sánh hai thứ bậc theo cả hai chiều, với luật bài trung và hai tiên đề của lý thuyết kiểu, tiên đề mô tả (TTDA) và tiên đề chọn (TTCA) [@werner1997].
 
-::: theorem thm:tstr-werner (Tập hợp trong kiểu, kiểu trong tập hợp, theo Werner)
+::: theorem thm:tstr-werner (Tập hợp trong kiểu, kiểu trong tập hợp, theo Werner) {lean="none: phát biểu cần các mô hình của CIC trong ZFC với các bản số không đạt tới, mà Lean không định nghĩa"}
 1. Nếu $\mathsf{ZFC}_{n-1}$ phi mâu thuẫn, thì $\mathrm{CIC}_n$ với luật bài trung, TTDA và TTCA cũng phi mâu thuẫn, với $n \ge 1$.
 2. ZFC có thể được mã hóa trong $\mathrm{CIC}_3$ với luật bài trung, TTDA và TTCA.
 :::
@@ -37,7 +37,7 @@ Hai chiều của @thm:tstr-werner. Trái, các lý thuyết tập hợp $\maths
 
 Carneiro viết ra lý thuyết kiểu của Lean 3 và dựng mô hình tập hợp của nó [@carneiro2019].
 
-::: theorem thm:tstr-carneiro (Mô hình tập hợp của Lean, theo Carneiro)
+::: theorem thm:tstr-carneiro (Mô hình tập hợp của Lean, theo Carneiro) {lean="none: Lean không định nghĩa mô hình tập hợp của Lean với các bản số giới hạn mạnh"}
 Cho $\kappa_0 < \kappa_1 < \cdots$ là các bản số giới hạn mạnh, trong đó đủ nhiều bản số là không đạt tới được. Đọc `Prop` là $\{\emptyset, \{\emptyset\}\}$ và `Type u` là $V_{\kappa_u}$ cho ta một mô hình đúng đắn của mỗi phép suy dẫn trong lý thuyết kiểu của Lean 3 với ba tiên đề của nó. Vậy Lean phi mâu thuẫn nếu ZFC cùng các tiên đề rằng có $n$ bản số không đạt tới được, với mỗi $n$, là phi mâu thuẫn (Hệ quả 6.8).
 :::
 

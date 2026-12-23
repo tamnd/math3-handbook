@@ -23,4 +23,4 @@ title: Summary
 | $m(A)$ | the number of narrow cuts that cross $A$ | @sec:gend-nested |
 | $\mathcal{M}$ | the narrow cuts with the least $m(A)$ | @sec:gend-nested |
 | $T(\mathcal{E})$ | the structure tree of the set $\mathcal{E}$ of cuts | @sec:gend-tree |
-| $C \approx D$ | the edges $C$ and $D$ point at the same vertex | @sec:gend-tree |
+| $C \approx D$ | the arrows $C$ and $D$ point at the same vertex | @sec:gend-tree |

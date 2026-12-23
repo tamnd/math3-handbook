@@ -14,7 +14,7 @@ The cubic $x^3 - 2$ modulo 31, 5 and 7, with the action of $a \mapsto a^p$ on th
 
 The cycle type of a permutation is the list of the lengths of its cycles (@def:alt-cycle-type). Write the factor degrees of $\bar f$ in increasing order. This list is the *pattern* of $f$ modulo $p$. The computation above says that it is the cycle type of the Frobenius permutation of the roots of $\bar f$, listed in increasing order. **Dedekind's theorem on reduction modulo p** says that this cycle type occurs in the group of $f$.
 
-::: theorem thm:cgal-dedekind (Dedekind's theorem on reduction modulo p)
+::: theorem thm:cgal-dedekind (Dedekind's theorem on reduction modulo p) {lean="none: Dedekind's theorem on reduction modulo p is not in Mathlib, and its proof needs algebraic number theory beyond this volume"}
 Let $f \in \mathbb{Z}[x]$ be monic and separable of degree $n$, with group $G \leq S_n$ over $\mathbb{Q}$, and let $p$ be a prime that does not divide $\Delta(f)$. Then $G$ contains a permutation whose cycle type is the pattern of $f$ modulo $p$.
 :::
 
@@ -41,7 +41,7 @@ For the cyclotomic polynomial $\Phi_n$ and a prime $q \nmid n$, @thm:cycl-mod-q 
 
 A first consequence keeps a promise of A4. The polynomial $x^4 + 1$ is irreducible over $\mathbb{Q}$, and @prop:irrt-x4-plus-1 showed by hand that it is reducible modulo every prime.
 
-::: proposition prop:cgal-x4-plus-1 (Why x⁴ + 1 is reducible modulo every prime)
+::: proposition prop:cgal-x4-plus-1 (Why x⁴ + 1 is reducible modulo every prime) {lean="none: the statement rests on Dedekind's theorem on reduction modulo p, which is not in Mathlib"}
 The group of $x^4 + 1$ over $\mathbb{Q}$ is $V_4$, which has no 4-cycle. So $x^4 + 1$ is reducible modulo every odd prime $p$. Modulo 2 it is $(x + 1)^4$.
 :::
 

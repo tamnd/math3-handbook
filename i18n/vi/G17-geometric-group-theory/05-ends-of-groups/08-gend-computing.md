@@ -1,7 +1,7 @@
 ---
 title: "Tính toán và tính tiếp cận được"
 source: content/G17-geometric-group-theory/05-ends-of-groups/08-gend-computing.md
-source_hash: "a729234d"
+source_hash: "4d0adb19"
 translator: agent
 reviewed_by: ""
 ---
