@@ -29,7 +29,7 @@ On $\mathbb{A}^1$ the closed sets are the line and the finite sets. So $\dim \ma
 
 If $X$ is affine, then the irreducible closed subsets of $X$ correspond to the prime ideals of $k[X]$, and the order is reversed (@thm:avar-dictionary). So $\dim X$ is the [[krull-dimension|Krull dimension]] of the ring $k[X]$.
 
-::: theorem thm:vdim-trdeg (Dimension and function field)
+::: theorem thm:vdim-trdeg (Dimension and function field) {lean="none: Mathlib has the Krull dimension and the transcendence degree, but no function field of a quasi-projective variety that would connect them, and no catenary property of these chains"}
 Let $X$ be an irreducible quasi-projective variety.
 
 1. The dimension of $X$ is the transcendence degree of its function field: $\dim X = \operatorname{trdeg}_k k(X)$.
@@ -62,7 +62,7 @@ If $X$ is irreducible and $Y \subsetneq X$ is closed, then $\dim Y < \dim X$ (@e
 
 ## Products and cones
 
-::: proposition prop:vdim-product (Dimension of a product)
+::: proposition prop:vdim-product (Dimension of a product) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, so the dimension of a product has no statement there"}
 Let $X$ and $Y$ be nonempty quasi-projective varieties. Then $\dim(X \times Y) = \dim X + \dim Y$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.
 :::
 
@@ -70,7 +70,7 @@ Let $X$ and $Y$ be nonempty quasi-projective varieties. Then $\dim(X \times Y) =
 Let $X$ and $Y$ be irreducible, and let $W, W' \subseteq X \times Y$ be open and not empty. Then $W$ meets $U \times V$ and $W'$ meets $U' \times V'$ for some affine open sets $U, U' \subseteq X$ and $V, V' \subseteq Y$. The set $P = (U \cap U') \times (V \cap V')$ is not empty, and it is open in the two sets $U \times V$ and $U' \times V'$. These are irreducible by @thm:avar-product. So $W \cap P$ and $W' \cap P$ are nonempty open subsets of the irreducible set $P$, and they meet. Hence $X \times Y$ is irreducible. The formula for the dimension is @exr:vdim-product.
 :::
 
-::: lemma lem:vdim-cone (Dimension of the cone)
+::: lemma lem:vdim-cone (Dimension of the cone) {lean="none: Mathlib does not compare the Krull dimension of the Zariski topology on P^n with that of the affine cone in k^(n + 1)"}
 Let $X \subseteq \mathbb{P}^n$ be a projective variety, and let $C(X) \subseteq \mathbb{A}^{n + 1}$ be its affine cone, the union of $\{ 0 \}$ and the lines that belong to the points of $X$. Then $\dim C(X) = \dim X + 1$.
 :::
 

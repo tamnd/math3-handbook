@@ -21,7 +21,7 @@ The real points of the twisted cubic in the piece $x_0 = 1$, the curve $(t, t^2,
 The points of $C$ satisfy three equations of degree $2$:
 $$ Q_1 = x_0x_2 - x_1^2 , \qquad Q_2 = x_0x_3 - x_1x_2 , \qquad Q_3 = x_1x_3 - x_2^2 . $$ {#eq:pvar-three-quadrics}
 
-::: proposition prop:pvar-twisted-cubic (Equations of the twisted cubic)
+::: proposition prop:pvar-twisted-cubic (Equations of the twisted cubic) {lean="none: Mathlib has no projective closure, and the ideal of the twisted cubic needs a computation with polynomial ideals that Mathlib does not give"}
 1. $C = V(Q_1, Q_2, Q_3)$, so $C$ is a projective variety.
 2. $C$ is the projective closure of the affine curve $\{ (t, t^2, t^3) : t \in k \}$.
 3. $I(C) = (Q_1, Q_2, Q_3)$.
@@ -39,7 +39,7 @@ A plane $c_0x_0 + c_1x_1 + c_2x_2 + c_3x_3 = 0$ meets $C$ where $c_0s^3 + c_1s^2
 
 A line in $\mathbb{P}^3$ is cut out by two equations. But no two of our three quadrics are enough, and @fig:pvar-two-quadrics shows what the first and the third have in common.
 
-::: proposition prop:pvar-two-quadrics (Two of the three quadrics)
+::: proposition prop:pvar-two-quadrics (Two of the three quadrics) {lean="none: the zero sets of two of the three quadrics are a computation with points of P^3 that Mathlib does not give as a short proof"}
 $$ V(Q_1, Q_2) = C \cup \{ x_0 = x_1 = 0 \} , \quad V(Q_1, Q_3) = C \cup \{ x_1 = x_2 = 0 \} , \quad V(Q_2, Q_3) = C \cup \{ x_2 = x_3 = 0 \} . $$
 None of the three lines is contained in $C$.
 :::
@@ -66,7 +66,7 @@ Let $n \ge 1$. A finite set of $m \ge n + 1$ points of $\mathbb{P}^n$ consists o
 
 On $\mathbb{P}^1$ this says that the points are different. In $\mathbb{P}^2$ it says that no three of them are on a line. By @ex:pvar-planes-cubic any set of at least four points of the twisted cubic is in general linear position in $\mathbb{P}^3$.
 
-::: proposition prop:pvar-frames (Moving points)
+::: proposition prop:pvar-frames (Moving points) {lean="none: Mathlib has no projective maps of P^n, so the unique map that moves n + 2 points in general position has no statement there"}
 Let $n \ge 1$, and let $p_0, \dots, p_{n + 1}$ and $q_0, \dots, q_{n + 1}$ be two lists of $n + 2$ points of $\mathbb{P}^n$ in general linear position. There is exactly one projective map $T$ with $T(p_i) = q_i$ for all $i$.
 :::
 
@@ -82,7 +82,7 @@ On $\mathbb{P}^1$ the proposition says that any three different points can be mo
 
 A form of degree $2$ in $x, y, z$ has six coefficients, and one condition $Q(p) = 0$ is one linear equation for them. So five points should fix a conic. They do, with one exception.
 
-::: proposition prop:pvar-five-points (Conic through five points)
+::: proposition prop:pvar-five-points (Conic through five points) {lean="none: Mathlib has no count of the conditions that five points put on a conic, which needs the linear algebra of the space of quadratic forms in three variables"}
 Let $p_1, \dots, p_5$ be five different points of $\mathbb{P}^2$, no four of them on a line. Then there is exactly one conic through the five points: up to a constant factor there is exactly one nonzero form $Q$ of degree $2$ with $Q(p_i) = 0$ for all $i$. If no three of the points are on a line, then $Q$ is irreducible.
 :::
 

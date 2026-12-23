@@ -6,7 +6,7 @@ title: Normalization
 
 The cusp $y^2 = x^3$ has the function $t = y/x$, which is not regular at the origin. But $t^2 = x$, so $t$ satisfies an equation with the leading coefficient $1$ over the ring of the curve. Varieties on which every rational function of this kind is regular are called normal.
 
-::: definition def:vspc-normal (Normal variety)
+::: definition def:vspc-normal (Normal variety) {lean="none: Mathlib has no local rings of a variety as a space with functions, so normal varieties have no statement there"}
 An irreducible variety $X$ is a **normal variety** if for each $p \in X$ the local ring $\mathcal{O}_{X,p}$ is [[integrally-closed-domain|integrally closed]] in its field of fractions $k(X)$.
 :::
 
@@ -20,7 +20,7 @@ The map $k[x, y, z] \to k[s, t]$ with $x \mapsto s^2$, $y \mapsto st$, $z \mapst
 
 Let $A$ be an affine domain with the field of fractions $K$. To be a ring of functions, the integral closure of $A$ in $K$ must be finitely generated. A7 proves this for separable extensions (@thm:intx-finite-closure), and the next lemma supplies the separability.
 
-::: lemma lem:vspc-separable (A separable Noether normalization)
+::: lemma lem:vspc-separable (A separable Noether normalization) {lean="none: Mathlib has Noether normalization, but not one with a separable extension of fields of fractions"}
 Let $A = k[a_1, \dots, a_n]$ be an affine domain with field of fractions $K$. There are algebraically independent $y_1, \dots, y_d \in A$ such that $A$ is a finite algebra over $k[y_1, \dots, y_d]$ and $K$ is a finite separable extension of $k(y_1, \dots, y_d)$.
 :::
 
@@ -34,7 +34,7 @@ Let $e$ be the degree of $G$ and $G_e$ its part of degree $e$. The coefficient o
 For this $c$ the element $a_n$ is integral over $A'$, and it is a simple zero of $g$. So $A$ is finite over $A'$, and $K$ is finite and separable over the field of fractions of $A'$. By induction the lemma holds for $A'$, and the $y_j$ for $A'$ work for $A$. Finite algebras can be composed (@prop:intx-tower), and so can separable extensions (A5, @cor:sepn-separable-tower).
 :::
 
-::: proposition prop:vspc-finite (The integral closure of an affine domain)
+::: proposition prop:vspc-finite (The integral closure of an affine domain) {lean="none: Mathlib has the finiteness of integral closures for separable extensions of Dedekind domains, but not for affine domains over a field in general"}
 Let $A$ be an affine domain over $k$ with field of fractions $K$. The integral closure $\overline{A}$ of $A$ in $K$ is a finitely generated $A$-module. So $\overline{A}$ is an affine domain.
 :::
 
@@ -46,7 +46,7 @@ Choose $P = k[y_1, \dots, y_d]$ as in @lem:vspc-separable. The ring $P$ is Noeth
 
 A morphism $\nu : X' \to X$ of varieties is *finite* as in Chapter 4: each point of $X$ has an affine open neighbourhood $V$ for which $\nu^{-1}(V)$ is affine and its ring is a finite algebra over $k[V]$. A morphism is *dominant* if its image is dense.
 
-::: theorem thm:vspc-normalization (Normalization)
+::: theorem thm:vspc-normalization (Normalization) {lean="none: Mathlib has no normal varieties as spaces with functions and no finite morphisms of them, so the normalization has no statement there"}
 Let $X$ be an irreducible variety. There are a normal variety $\tilde{X}$ and a finite morphism $\nu : \tilde{X} \to X$, an isomorphism over a nonempty open subset of $X$, with the following property. For each dominant morphism $\varphi : Z \to X$ from a normal variety $Z$ there is exactly one morphism $\psi : Z \to \tilde{X}$ with $\varphi = \nu \circ \psi$. The pair $(\tilde{X}, \nu)$ is unique up to exactly one isomorphism over $X$.
 :::
 
@@ -84,7 +84,7 @@ Whitney's umbrella $x^2 = y^2z$ with real points and the plane over it. The two 
 
 A normal variety can have singular points, but not too many.
 
-::: proposition prop:vspc-codimension-two (Singular points of a normal variety)
+::: proposition prop:vspc-codimension-two (Singular points of a normal variety) {lean="none: Mathlib has Serre's criterion only in parts, and no singular locus of a normal variety with its dimension"}
 Let $X$ be a normal variety of dimension $n$. Then $\dim \operatorname{Sing} X \le n - 2$ or $\operatorname{Sing} X = \emptyset$. In particular a normal curve is smooth.
 :::
 

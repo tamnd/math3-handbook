@@ -1,7 +1,7 @@
 ---
 title: Bậc
 source: content/G6-riemann-surfaces/02-branched-coverings/02-brc-degree.md
-source_hash: "e3695b5b"
+source_hash: "d8bdb0db"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Trong dạng chuẩn tắc $w = z^k$, đạo hàm $k z^{k-1}$ khác $0$ khi $z \
 
 ## Bậc của một ánh xạ
 
-::: theorem thm:brc-degree (Bậc)
+::: theorem thm:brc-degree (Bậc) {lean="none: Mathlib không có dạng chuẩn tắc địa phương của một ánh xạ chỉnh hình giữa các mặt Riemann, cũng không có bậc của một ánh xạ như vậy"}
 Cho $X$ và $Y$ là các mặt Riemann compact và cho $f \colon X \to Y$ là một ánh xạ chỉnh hình khác hằng.
 
 1. Với mỗi $q \in Y$, thớ $f^{-1}(q)$ hữu hạn, và số
@@ -59,7 +59,7 @@ Một ánh xạ bậc $3$, vẽ với $X$ nằm trên $Y$. Phía trên hầu h�
 
 Các ánh xạ của Mục 2.1 có các bậc $n$, $2$, $2$ và $d$, và có các điểm phân nhánh đã tìm thấy ở đó.
 
-::: corollary cor:brc-simple-pole (Một cực điểm đơn)
+::: corollary cor:brc-simple-pole (Một cực điểm đơn) {lean="none: phát biểu nói về một ánh xạ vào mặt cầu Riemann, mà Mathlib không xem là một đa tạp phức"}
 Cho $X$ là một mặt Riemann compact có một hàm phân hình $f$ với đúng một cực điểm, cực điểm đó có cấp $1$. Khi đó $f \colon X \to \mathbb{P}^1$ là một ánh xạ song chỉnh hình.
 :::
 
@@ -73,7 +73,7 @@ Vậy một mặt compact giống $g \ge 1$ không có hàm phân hình nào v�
 
 Theo @prop:rsurf-sphere-functions, các hàm phân hình trên $\mathbb{P}^1$ là các hàm hữu tỉ. Ta viết $f = p/q$ với các đa thức $p$ và $q$ không có nghiệm chung, $q \ne 0$.
 
-::: proposition prop:brc-rational-degree (Bậc của một hàm hữu tỉ)
+::: proposition prop:brc-rational-degree (Bậc của một hàm hữu tỉ) {lean="none: một hàm hữu tỉ là một ánh xạ từ mặt cầu Riemann vào chính nó, và Mathlib không xem mặt cầu là một đa tạp phức"}
 Cho $f = p/q$ là một hàm hữu tỉ khác hằng ở dạng tối giản. Khi đó $f \colon \mathbb{P}^1 \to \mathbb{P}^1$ có bậc $\max(\deg p, \deg q)$.
 :::
 

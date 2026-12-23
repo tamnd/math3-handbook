@@ -22,7 +22,7 @@ Let $\omega$ be a meromorphic differential that is not $0$, and let $\omega = f 
 
 In another chart $g = f / w'$, and $w'$ is holomorphic and not $0$ at $p$. So the order does not depend on the chart. The order is finite: if $f$ were $0$ near $p$, the set of points near which $\omega$ is $0$ would be open and not empty. By @prop:rsurf-identity in charts it would also be closed, and $\omega$ would be $0$ on the connected surface $X$. In the same way, the zeros of $\omega$ have no limit point. So on a compact $X$ there are finitely many zeros and poles.
 
-::: proposition prop:sdf-quotient (Quotient of two differentials)
+::: proposition prop:sdf-quotient (Quotient of two differentials) {lean="none: the proof that the quotient of two differentials does not depend on the chart and is meromorphic on the whole surface is long and is not in Mathlib"}
 Let $\omega$ and $\eta$ be meromorphic differentials on $X$ with $\eta \neq 0$. There is exactly one meromorphic function $\varphi$ on $X$ with $\omega = \varphi \, \eta$. If $\omega \neq 0$, then $\operatorname{ord}_p \omega = \operatorname{ord}_p \varphi + \operatorname{ord}_p \eta$ at each point.
 :::
 
@@ -44,7 +44,7 @@ Let $h$ be a polynomial with distinct roots, of degree $2g + 1$ or $2g + 2$ with
 $$ y^2 = h(x) , \qquad v^2 = k(u) = u^{2g + 2} \, h(1/u) , \qquad u = \frac{1}{x} , \quad v = \frac{y}{x^{g + 1}} . $$ {#eq:sdf-hyperelliptic-charts}
 The polynomial $k$ again has distinct roots, and $X$ has genus $g$ (@prop:brc-hyperelliptic-genus).
 
-::: proposition prop:sdf-hyperelliptic-differentials (Differentials on $y^2 = h(x)$)
+::: proposition prop:sdf-hyperelliptic-differentials (Differentials on $y^2 = h(x)$) {lean="none: the proof needs the charts of y² = h(x) and the genus, which Mathlib does not have"}
 The differentials
 $$ \frac{dx}{y} , \quad \frac{x \, dx}{y} , \quad \dots , \quad \frac{x^{g - 1} \, dx}{y} $$ {#eq:sdf-hyperelliptic-differentials}
 on $X$ are holomorphic and linearly independent. For $j \geq g$ the differential $x^j \, dx/y$ has a pole over $x = \infty$.
@@ -62,7 +62,7 @@ Let $C \subset \mathbb{P}^2$ be a smooth projective plane curve of degree $d$, g
 $$ \frac{dx}{f_y} = - \frac{dy}{f_x} $$ {#eq:sdf-plane-form}
 where both denominators are not $0$. For a polynomial $P(x, y)$ let $\omega_P$ be the differential on the affine part that is $P \, dx/f_y$ where $f_y \neq 0$ and $- P \, dy/f_x$ where $f_x \neq 0$. By smoothness these two sets cover the affine part. Neither $f_x$ nor $f_y$ is $0$ on all of $C$ when $d \geq 2$. For example, if $f_y$ were, the irreducible $F$ would divide $F_Y$, which has lower degree, so $F_Y = 0$. Then $F$ would be a polynomial in $X$ and $Z$, and $(0 : 1 : 0)$ would be a singular point of $C$.
 
-::: theorem thm:sdf-plane-curve-differentials (Differentials on a smooth plane curve)
+::: theorem thm:sdf-plane-curve-differentials (Differentials on a smooth plane curve) {lean="none: the proof needs the complex manifold structure on a smooth plane curve, which Mathlib does not have"}
 Let $C$ be a smooth projective plane curve of degree $d \geq 3$. For each polynomial $P(x, y)$ of degree at most $d - 3$, $\omega_P$ extends to a holomorphic differential on $C$. If $P \neq 0$, then $\omega_P \neq 0$. So the $\omega_P$ form a vector space of dimension $(d - 1)(d - 2)/2$ in $\Omega(C)$.
 :::
 

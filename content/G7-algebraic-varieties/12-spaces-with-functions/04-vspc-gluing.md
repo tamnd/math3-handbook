@@ -4,13 +4,13 @@ title: Gluing
 
 ## Prevarieties
 
-::: definition def:vspc-prevariety (Prevariety)
+::: definition def:vspc-prevariety (Prevariety) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine open subsets of them as affine varieties, so prevarieties have no statement there"}
 A **prevariety** is a space with functions that is a union of finitely many affine open subsets.
 :::
 
 An open subset is called affine if it is an affine variety with the functions of the whole space. Every quasi-projective variety is a prevariety: it has a finite cover by affine open sets.
 
-::: lemma lem:vspc-prevariety (First properties)
+::: lemma lem:vspc-prevariety (First properties) {lean="none: Mathlib has no prevarieties as spaces with functions, so these first properties have no statement there"}
 Let $X$ be a prevariety.
 
 1. The affine open sets are a basis of the topology of $X$, and points are closed.
@@ -37,7 +37,7 @@ $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{and} \quad 
 
 The condition @eq:vspc-triple says that the way from page $i$ to page $l$ over page $j$ gives the same point as the direct way. The **gluing of varieties** along these data is the prevariety of the next theorem.
 
-::: theorem thm:vspc-gluing (Gluing)
+::: theorem thm:vspc-gluing (Gluing) {lean="none: Mathlib has gluing of schemes, but not of prevarieties as spaces with functions with the data of the book"}
 Let gluing data with @eq:vspc-inverse and @eq:vspc-triple be given.
 
 1. There are a prevariety $X$ and maps $\psi_i : X_i \to X$ such that each $\psi_i$ is an isomorphism onto an open subset of $X$, the sets $\psi_i(X_i)$ cover $X$, $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, and $\psi_i = \psi_j \circ \varphi_{ij}$ on $U_{ij}$.
@@ -71,7 +71,7 @@ The three pages of $\mathbb{P}^2$, drawn with real points. Each page misses one 
 
 A product of affine varieties is an affine variety, and its closed sets are more than the products of closed sets. For prevarieties we glue products of affine pieces.
 
-::: proposition prop:vspc-products (Products of prevarieties)
+::: proposition prop:vspc-products (Products of prevarieties) {lean="none: Mathlib has products of schemes, but not of prevarieties as spaces with functions with the universal property of the book"}
 Let $X$ and $Y$ be prevarieties. There is exactly one structure of a prevariety on the set $X \times Y$ of pairs with the following property. The projections to $X$ and $Y$ are morphisms, and for any morphisms $\alpha : T \to X$ and $\beta : T \to Y$ of a space with functions $T$ the map $(\alpha, \beta) : T \to X \times Y$ is a morphism. If $U \subseteq X$ and $V \subseteq Y$ are affine open sets, then $U \times V$ is an affine open subset with the ring $k[U] \otimes_k k[V]$. If $X$ and $Y$ are irreducible, then $X \times Y$ is irreducible.
 :::
 
@@ -89,11 +89,11 @@ For quasi-projective $X$ and $Y$ this is the product of Chapter 3. That product 
 
 On the line with two origins, the two inclusions of $\mathbb{A}^1$ agree outside $t = 0$, but not at $0$. So two morphisms can agree on a dense set and be different. The next definition excludes this.
 
-::: definition def:vspc-variety (Variety)
+::: definition def:vspc-variety (Variety) {lean="none: Mathlib has no products of prevarieties as spaces with functions, which separated prevarieties need"}
 A prevariety $X$ is a **separated prevariety** if the diagonal $\Delta_X = \{ (p, p) : p \in X \}$ is a closed subset of $X \times X$. An **abstract variety**, or shortly a variety, is a separated prevariety.
 :::
 
-::: proposition prop:vspc-separated (What separation gives)
+::: proposition prop:vspc-separated (What separation gives) {lean="none: Mathlib has no products of prevarieties and no separated prevarieties, so these statements have no statement there"}
 1. Let $X$ be a variety, $T$ a space with functions, and $\alpha, \beta : T \to X$ morphisms. The set where $\alpha = \beta$ is closed in $T$. If $T$ is a prevariety, then the graph of $\alpha$ is closed in $T \times X$.
 2. Let $X$ be the gluing of $X_1, \dots, X_r$. Then $X$ is separated if and only if for all $i, j$ the set
 $$ \Gamma_{ij} = \{ (p, \varphi_{ij}(p)) : p \in U_{ij} \} $$ {#eq:vspc-graph}
