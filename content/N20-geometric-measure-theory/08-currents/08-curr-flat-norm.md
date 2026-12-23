@@ -21,13 +21,13 @@ Two facts follow. If $\mathbf{F}(T) = 0$, then $T = 0$, so $\mathbf{F}$ is a nor
 For the $k$ circles of @fig:curr-opening the discs are a filling, so the flat norm of their sum is at most $\frac{\pi}{k}$. For the tentacles the filling has the volume $\frac{\pi}{k^3}$.
 
 ::: example ex:curr-parallel (Two parallel segments)
-Let $T = [\![(0, 0), (1, 0)]\!] - [\![(0, h), (1, h)]\!]$ with $h > 0$. Keep everything: the price is $2$. Or let $B$ be the rectangle between the segments. Then $A$ consists of the two short sides, and the price is $h + 2h$. So $\mathbf{F}_{\mathbb{Z}}(T) \le \min(2, 3h)$, while $\mathbf{M}(T) = 2$ for each $h$.
+Let $T = [\![(0, 0), (1, 0)]\!] - [\![(0, h), (1, h)]\!]$ with $h > 0$. Keep everything: the price is $2$. Or let $B$ be the rectangle between the segments. Then $A$ consists of the two short sides (@fig:curr-flat), and the price is $h + 2h$. So $\mathbf{F}_{\mathbb{Z}}(T) \le \min(2, 3h)$, while $\mathbf{M}(T) = 2$ for each $h$.
 
 The number $3h$ is not the exact value. Replace each short side by an arc of a circle of radius $1$ that bends into the rectangle, for $h < 1$. The angle of an arc is $\varphi = 2 \arcsin \frac h2$. The two arcs have the length $2\varphi$, and the area of $B$ falls by $\varphi - \sin \varphi$. The price is $h + \varphi + \sin \varphi$. For $h = \frac12$ this is $1.489$, less than $3h = 1.5$.
 :::
 
 ::: figure fig:curr-flat {fig=n20-curr-flat width=0.95}
-(a) Two parallel segments with opposite directions. $B$ is the rectangle, and $A$ is the pair of short sides. (b) The same with arcs of radius $1$. They save more area than they add length.
+(a) Two parallel segments with opposite directions. $B$ is the rectangle, and $A$ is the pair of short sides. (b) The same with arcs of radius $1$.
 :::
 
 ## Codimension 1
@@ -47,10 +47,10 @@ $$ |Du|(B) = \int_{-\infty}^\infty |D\mathbf{1}_{\{u > t\}}|(B) \, dt = \sum_{j 
 With $B = \mathbb{R}^n$ this is the formula for the mass. The sum is finite, so each $E_j$ has finite perimeter.
 :::
 
-So the layers do not cancel, although their boundaries may overlap. For a closed curve in the plane, $u$ is the winding number.
+So the layers do not cancel, although their boundaries may overlap. For a closed curve in the plane, $u$ is the winding number (@fig:curr-codim-one).
 
 ::: figure fig:curr-codim-one {fig=n20-curr-codim-one width=0.95}
-(a) A closed curve with a small loop inside. The winding number is $1$ between the loops and $2$ in the small loop. (b) The two sets $E_1$ and $E_2$. Their boundaries together are the curve.
+(a) A closed curve with a small loop inside. The winding number is $1$ between the loops and $2$ in the small loop. (b) The sets $E_1$ and $E_2$.
 :::
 
 The flat norm becomes a problem for functions too. Let $T$ be as in the theorem. If $T = A + \partial B$ with $B = [\![\mathbb{R}^n]\!] \llcorner v$, then the price is $|D(u - v)|(\mathbb{R}^n) + \int |v| \, dx$. So $\mathbf{F}(T)$ is the infimum of this sum over the functions $v \in BV(\mathbb{R}^n)$ with compact support.

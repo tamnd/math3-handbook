@@ -148,6 +148,9 @@ symbols:
     concept: vector-length
     volume: A1
     local:
+      - scope: N20/08-currents
+        meaning: 'the comass of an m-covector \varphi, as \lVert \varphi \rVert, and the mass norm of an m-vector \xi, as \lVert \xi \rVert'
+        concept: comass
       - scope: T5/01-absolute-values
         meaning: the Gauss norm of a polynomial for the radius 1, the largest size of a coefficient
       - scope: A1/13-svd
@@ -4185,6 +4188,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the slice of a current T by a Lipschitz function f at the value r, as \langle T, f, r \rangle'
+        concept: slice-of-current
   # A2 Advanced Linear Algebra, Chapter 2
   - latex: 'V/W'
     meaning: the quotient of a vector space by a subspace
@@ -11000,6 +11004,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the boundary of a current T, the current \omega -> T(d\omega), as \partial T'
+        concept: geometric-current
       - scope: D7/06-set-systems
         meaning: the shadow of a family F of k-sets, the sets that arise from a member by removing one element
         concept: shadow-set-family
@@ -11354,6 +11359,7 @@ symbols:
     local:
       - scope: N20
         meaning: 'the space of the currents of dimension m on an open set U, as \mathcal{D}_m(U)'
+        concept: geometric-current
   # C5 Data Analysis, Chapter 4
   - latex: '\operatorname{df}(.)'
     meaning: the effective degrees of freedom of a linear fit, the trace of its hat matrix, as df(lambda) for ridge regression
@@ -15000,7 +15006,7 @@ symbols:
     volume: N20
     concept: spherical-measure
   - latex: '. \llcorner .'
-    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
+    meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B); also the product of a current T with a function or a form h, as T \llcorner h'
     volume: N20
   - latex: '\Theta^{.}(., .)'
     meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
@@ -15036,12 +15042,15 @@ symbols:
   - latex: '\mathbf{M}(.)'
     meaning: 'the mass of a current T, as \mathbf{M}(T)'
     volume: N20
+    concept: current-mass
   - latex: '\mathbf{F}(.)'
     meaning: 'the flat norm of a current T, as \mathbf{F}(T)'
     volume: N20
+    concept: flat-norm
   - latex: '[\![.]\!]'
     meaning: 'the current of integration over an oriented surface or a set E, as [\![E]\!]'
     volume: N20
+    concept: geometric-current
   - latex: '\mathbf{G}(., .)'
     meaning: 'the space of the m-dimensional linear subspaces of R^n, as \mathbf{G}(n, m)'
     volume: N20
@@ -15190,4 +15199,16 @@ symbols:
   - latex: '\operatorname{Tan}(\mu, x)'
     meaning: 'the set of the tangent measures of a Radon measure \mu at the point x'
     concept: tangent-measure
+    volume: N20
+  # N20 Geometric Measure Theory, Chapter 8
+  - latex: '\lVert T \rVert'
+    meaning: 'the mass measure of a current T of finite mass, a Radon measure'
+    concept: current-mass
+    volume: N20
+  - latex: 'f_\# T'
+    meaning: 'the image of a current T under a smooth or Lipschitz map f'
+    volume: N20
+  - latex: '\mathbf{F}_{\mathbb{Z}}(.)'
+    meaning: 'the flat norm of an integral current T with integral currents only, as \mathbf{F}_{\mathbb{Z}}(T)'
+    concept: flat-norm
     volume: N20

@@ -44,11 +44,11 @@ For the mass, let $\omega$ have comass at most $1$. The part $\beta_t$ of $h^*\o
 :::
 
 ::: example ex:curr-moving-segment (A moving segment)
-Let $h(t, x) = x + t e_2$ on $\mathbb{R}^2$. For $T = [\![0, e_1]\!]$ the current $Q = h_\#([\![0, 1]\!] \times T)$ has the $2$-vector $e_2 \wedge e_1$. So $Q$ is the unit square with the clockwise orientation. Its boundary contains the upper side from left to right, which is $g_\# T$, the lower side from right to left, which is $-f_\# T$, the right side down and the left side up. These two sides are $-h_\#([\![0, 1]\!] \times \partial T)$, because $\partial T = [\![e_1]\!] - [\![0]\!]$. All signs agree with @eq:curr-homotopy.
+Let $h(t, x) = x + t e_2$ on $\mathbb{R}^2$. For $T = [\![0, e_1]\!]$ the current $Q = h_\#([\![0, 1]\!] \times T)$ has the $2$-vector $e_2 \wedge e_1$. So $Q$ is the unit square with the clockwise orientation. Its boundary contains the upper side from left to right, which is $g_\# T$, the lower side from right to left, which is $-f_\# T$, the right side down and the left side up. These two sides are $-h_\#([\![0, 1]\!] \times \partial T)$, because $\partial T = [\![e_1]\!] - [\![0]\!]$. All signs agree with @eq:curr-homotopy and @fig:curr-homotopy.
 :::
 
 ::: figure fig:curr-homotopy {fig=n20-curr-homotopy width=0.95}
-(a) A curve $T$ moves to $g_\# T$. It sweeps out $Q = h_\#([\![0, 1]\!] \times T)$, and its end points sweep out the two sides. The arrows show $\partial Q$, a clockwise curve. (b) The cone over a closed curve $T$ with the vertex $a$. The surface has the boundary $T$.
+(a) A curve $T$ moves to $g_\# T$. It sweeps out $Q = h_\#([\![0, 1]\!] \times T)$, and its end points sweep out the two sides. The arrows show $\partial Q$, a clockwise curve. (b) The cone over a closed curve $T$ with the vertex $a$.
 :::
 
 In the *affine homotopy* $h(t, x) = (1 - t) f(x) + t g(x)$ let $f$ and $g$ have derivatives of norm at most $L$ on $\operatorname{supp} T$. Then $\lVert D_x h \rVert \le L$ there, and

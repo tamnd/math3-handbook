@@ -17,11 +17,11 @@ The second term removes the old boundary. For the sign let $f$ be smooth. By @eq
 ::: example ex:curr-disc-slices (Slices of a disc)
 Let $D$ be the unit disc in $\mathbb{R}^2$, $T = [\![D]\!]$ and $f(x, y) = x$. Let $|r| < 1$ and $s = \sqrt{1 - r^2}$. The boundary of $T \llcorner \{x \le r\}$ consists of an arc of the circle and of the chord at $x = r$, with the outer normal $e_1$. The arc is $(\partial T) \llcorner \{x \le r\}$. So
 $$ \langle T, f, r \rangle = [\![(r, -s), (r, s)]\!] , \qquad \int_{-1}^1 \mathbf{M}(\langle T, f, r \rangle) \, dr = \int_{-1}^1 2 \sqrt{1 - r^2} \, dr = \pi = \mathbf{M}(T) . $$
-The chord runs up. The arc runs from $(r, s)$ over the left side to $(r, -s)$, so $\langle \partial T, f, r \rangle = [\![(r, -s)]\!] - [\![(r, s)]\!]$. This is minus the boundary of the chord.
+In @fig:curr-slice the chord runs up. The arc runs from $(r, s)$ over the left side to $(r, -s)$, so $\langle \partial T, f, r \rangle = [\![(r, -s)]\!] - [\![(r, s)]\!]$. This is minus the boundary of the chord.
 :::
 
 ::: figure fig:curr-slice {fig=n20-curr-slice width=0.95}
-(a) The disc, cut at $x = r$. The boundary of the left part is the arc, which belongs to $\partial [\![D]\!]$, and the chord, which is the slice. (b) The length of the slice as a function of $r$.
+(a) The disc, cut at $x = r$. The chord is the slice, and the arc belongs to $\partial [\![D]\!]$. (b) The length of the slice as a function of $r$.
 :::
 
 ::: theorem thm:curr-slicing (Slicing) {lean="none: Mathlib has no currents"}
