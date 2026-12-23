@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng cyclic bậc p^n"
 source: content/T5-local-fields/09-witt-vectors/08-lwit-artin-schreier.md
-source_hash: "817bcfd5"
+source_hash: "3feb34c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Cho $K$ là một trường có đặc số $p$, $n \geq 1$ và $a \in W_n(K)$.
 ::: proof
 *Phần 1.* Phương trình là $F(y) = y + a$. Theo @ex:lwit-s-one, thành phần với chỉ số $i$ là
 $$ y_i^p = y_i + a_i + Q_i(y_0, \dots, y_{i - 1}, a_0, \dots, a_{i - 1}) . $$
-Ta giải lần lượt theo $y_0, y_1, \ldots$ Mỗi đa thức $x^p - x - c$ có đạo hàm $-1$, nên các nghiệm của nó nằm trong $K_s$. Nếu $\wp(y) = \wp(y')$ thì $u = y' - y$ thỏa mãn $F(u) = u$, nên $u_i^p = u_i$ và $u \in W_n(\mathbb{F}_p)$. Như vậy ta được mọi nghiệm. Các nghiệm này có các thành phần trong $K(y)$, nên $K(y)$ không phụ thuộc vào cách chọn. Với một tự đẳng cấu $\sigma$ của $K_s$ trên $K$, vectơ $\sigma(y)$ cũng là một nghiệm, và $\sigma(K(y)) = K(y)$. Do đó $K(y)/K$ là mở rộng Galois. Đặt $\sigma(y) = y + u_\sigma$. Vì $\sigma$ giữ cố định $\mathbb{Z}/p^n$, ta có $\sigma\tau(y) = y + u_\sigma + u_\tau$. Nếu $u_\sigma = 0$ thì $\sigma$ giữ cố định mọi $y_i$, nên ánh xạ này là đơn ánh.
+Ta giải lần lượt theo $y_0, y_1, \ldots$ Mỗi đa thức $x^p - x - c$ có đạo hàm $-1$, nên các nghiệm của nó nằm trong $K_s$. Nếu $\wp(y) = \wp(y')$ thì $u = y' - y$ thỏa mãn $F(u) = u$, nên $u_i^p = u_i$ và $u \in W_n(\mathbb{F}_p)$. Như vậy ta được mọi nghiệm. Các nghiệm này có các thành phần trong $K(y)$, nên $K(y)$ không phụ thuộc vào cách chọn. Với một tự đẳng cấu $\sigma$ của $K_s$ trên $K$, vectơ $\sigma(y)$ cũng là một nghiệm, và $\sigma(K(y)) = K(y)$. Do đó $K(y)/K$ là mở rộng Galois. Đặt $\sigma(y) = y + u_\sigma$. Vì $\sigma$ giữ cố định $\mathbb{Z}/p^n$, ta có $\sigma\tau(y) = y + u_\sigma + u_\tau$. Nếu $u_\sigma = 0$ thì $\sigma$ giữ cố định mọi $y_i$, nên ánh xạ $\sigma \mapsto u_\sigma$ là đơn ánh.
 
 *Phần 2.* Ảnh của nhóm Galois là một nhóm con của $\mathbb{Z}/p^n$. Nhóm con này khác toàn bộ nhóm khi và chỉ khi nó nằm trong $p\mathbb{Z}/p^n$, tức là tập các $u$ có $u_0 = 0$. Thành phần thứ nhất của $\sigma(y) - y$ là $\sigma(y_0) - y_0$. Do đó bậc nhỏ hơn $p^n$ khi và chỉ khi $y_0 \in K$. Vì $y_0^p - y_0 = a_0$ và các nghiệm của $x^p - x - a_0$ là các phần tử $y_0 + c$ với $c \in \mathbb{F}_p$, điều này có nghĩa là $a_0 \in \wp(K)$.
 
