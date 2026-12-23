@@ -1,0 +1,12 @@
+key: cwikel1977
+type: article
+authors: [Michael Cwikel]
+title: Weak type estimates for singular values and the number of bound states of Schrödinger operators
+journal: Annals of Mathematics
+volume: 106
+number: 1
+year: 1977
+pages: 93-100
+doi: 10.2307/1971160
+open: false
+note: Proves a weak type bound for the singular values of f(x)g(-i∇) and from it the bound of the number of bound states by the integral of |V|^{3/2} in three dimensions.
