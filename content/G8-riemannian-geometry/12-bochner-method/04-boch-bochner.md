@@ -29,7 +29,7 @@ Since the $n$ forms $F^*\omega_i$ are a basis, $A = 1$. So $\Gamma$ consists of 
 Compare this with Section 7.6. If $\operatorname{Ric} > 0$ everywhere, then @cor:svar-finite-group gives more: $\pi_1(M)$ is finite, and $b_1 = 0$ follows without the theorem of Hodge. The new cases are $\operatorname{Ric} \ge 0$ and $\operatorname{Ric} > 0$ at one point only. There no uniform bound $k > 0$ exists. @fig:boch-bochner shows eight cases.
 
 ::: figure fig:boch-bochner {fig=g8-boch-bochner width=1.0}
-The first Betti number of eight compact manifolds and the sign of $\operatorname{Ric}$ in a well known metric. The bars show the bound $n$ of @thm:boch-bochner, where it holds. $K$ is the Klein bottle, $HW$ the Hantzsche-Wendt manifold, $\Sigma_2$ the surface of genus $2$ and $N$ the nilmanifold of @ex:boch-nil. There $\operatorname{Ric}$ takes both signs.
+The first Betti number of eight compact manifolds and the sign of $\operatorname{Ric}$ in a well known metric. The bars show the bound $n$ of @thm:boch-bochner, where it holds. $K$ is the Klein bottle, $HW$ the Hantzsche-Wendt manifold, $\Sigma_2$ the surface of genus $2$ and $N$ the nilmanifold of @ex:boch-nil. With $dx$, $dy$ and $\theta$ orthonormal, $\operatorname{Ric}$ on $N$ has the eigenvalues $-\frac12$, $-\frac12$ and $\frac12$.
 :::
 
 ::: example ex:boch-list (Eight manifolds)

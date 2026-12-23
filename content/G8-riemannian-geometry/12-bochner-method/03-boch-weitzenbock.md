@@ -51,7 +51,7 @@ The first sum on the right is $(\nabla^*\nabla\omega)(e_j)$. By @eq:boch-commute
 $$ -\sum_i \langle R(e_i, e_j) e_i, \omega^\sharp \rangle = \sum_i \langle R(e_i, e_j) \omega^\sharp, e_i \rangle = \operatorname{Ric}(e_j, \omega^\sharp) . $$ {#eq:boch-ricci-term}
 :::
 
-To test the sign, take $dz$ on $S^2$. By @ex:lcc-sphere-curvature and @ex:stk-cap $\operatorname{Hess} z = -z g$, since the restriction of a linear function to $S^2$ has the second derivative $-z$ along each great circle. So $\nabla_X dz = -z \langle X, \cdot \rangle$, and $\nabla^*\nabla dz = \sum_i e_i(z) \, e^i = dz$. With $\operatorname{Ric}(dz) = dz$ the sum is $2 \, dz$, as in @eq:boch-dz.
+To test the sign, take $dz$ on $S^2$. We have $\operatorname{Hess} z = -z g$, since the restriction of a linear function to $S^2$ has the second derivative $-z$ along each great circle. So $\nabla_X dz = -z \langle X, \cdot \rangle$, and $\nabla^*\nabla dz = \sum_i e_i(z) \, e^i = dz$. By @ex:lcc-sphere-curvature $K = 1$, so $\operatorname{Ric}(dz) = dz$. The sum is $2 \, dz$, as in @eq:boch-dz.
 
 The two sides of @eq:boch-weitzenbock are of a different kind. The left side is $0$ for harmonic forms, which topology provides. On the right, $\nabla^*\nabla$ is never negative, and the last term is curvature.
 

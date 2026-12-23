@@ -4,7 +4,7 @@ title: The first eigenvalue
 
 The method also works for functions: we integrate @eq:boch-functions for an eigenfunction. A number $\lambda$ is an *eigenvalue* of $-\Delta$ on a compact connected $M$ if there is a smooth $f \ne 0$ with $-\Delta f = \lambda f$. By @prop:boch-adjoint
 $$ \lambda \int_M f^2 \, dV_g = (\delta \, df, f) = \int_M |\nabla f|^2 \, dV_g . $$ {#eq:boch-rayleigh}
-So $\lambda \ge 0$, and $\lambda = 0$ holds only for the constants. The least positive eigenvalue is $\lambda_1$.
+So $\lambda \ge 0$, and $\lambda = 0$ holds only for the constants. The least positive eigenvalue is $\lambda_1$. It exists on each compact $M$, but we do not prove this. In each example below we find it.
 
 ## The estimate
 
@@ -52,7 +52,7 @@ If equality holds in @thm:boch-lichnerowicz, then an eigenfunction satisfies @eq
 :::
 
 ::: figure fig:boch-obata {fig=g8-boch-obata width=0.95}
-(a) The function $f = z$ on the unit sphere has $\operatorname{Hess} f = -f g$. The level lines are drawn at equal distances $\frac{\pi}{8}$ from $p$. The geodesics from $p$ are orthogonal to them and meet again at $q$. (b) Along each of these geodesics $f = \cos t$, and the field $J$ has the length $\sin t$.
+(a) The function $f = z$ on the unit sphere has $\operatorname{Hess} f = -f g$. The level lines are drawn at the distances $\frac{\pi}{8}, \frac{2\pi}{8}, \dots, \frac{7\pi}{8}$ from $p$. The geodesics from $p$ are orthogonal to them and meet again at $q$. (b) Along each of these geodesics $f = \cos t$, and the field $J$ has the length $\sin t$.
 :::
 
 Why is $\mathbb{R}P^n$ with $K = k$ excluded? There a geodesic from $p$ returns to $p$ after the length $\rho$. So $f(p)$ would be $1$ and $-1$.
@@ -72,7 +72,7 @@ Let $-\Delta f = \lambda f$ with $\lambda \ne \mu_j$ for all $j$. For $h \in V_j
 ::: example ex:boch-sphere-spectrum (The eigenvalues of $S^n$)
 Let $P$ be a homogeneous polynomial of degree $l$ on $\mathbb{R}^{n+1}$ with $\sum \partial_i^2 P = 0$. For a unit vector $v \perp x$ the second derivative of $P(\cos t \, x + \sin t \, v)$ at $t = 0$ is $\operatorname{Hess} P(v, v) - lP(x)$. The second derivative of $P$ in the direction $x$ is $l(l-1)P(x)$. Sum over an orthonormal basis of $T_xS^n$:
 $$ \Delta P = -l(l-1)P - nlP = -l(l+n-1)P \qquad \text{on } S^n . $$ {#eq:boch-sphere-spectrum}
-These functions suffice. On the homogeneous polynomials of degree $d$ let $\langle P, Q \rangle$ be the number that results if the operator $P(\partial_0, \dots, \partial_n)$ acts on $Q$. Different monomials are orthogonal, and $\langle P, P \rangle > 0$ for $P \ne 0$. We have $\langle |x|^2 P, Q \rangle = \langle P, \sum \partial_i^2 Q \rangle$. So each $Q$ is a sum of a harmonic polynomial and $|x|^2 P$ with $P$ of degree $d - 2$. On $S^n$ $|x|^2 = 1$, and by induction each polynomial is a sum of harmonic ones there. The polynomials are dense in $C(S^n)$ by @thm:sw-stone-weierstrass. So by @lem:boch-spectrum the eigenvalues are $l(l+n-1)$, $l = 0, 1, 2, \dots$, and $\lambda_1 = n$.
+These functions suffice. On the homogeneous polynomials of degree $d$ let $\langle P, Q \rangle$ be the number that results if the operator $P(\partial_0, \dots, \partial_n)$ acts on $Q$. Different monomials are orthogonal, and $\langle P, P \rangle > 0$ for $P \ne 0$. We have $\langle |x|^2 P, Q \rangle = \langle P, \sum \partial_i^2 Q \rangle$. So each $Q$ is a sum of a harmonic polynomial and $|x|^2 P$ with $P$ of degree $d - 2$. On $S^n$ $|x|^2 = 1$, and by induction each polynomial is a sum of harmonic ones there. The polynomials are dense in $C(S^n)$ by @thm:sw-stone-weierstrass. For each $l$ the real part of $(x_0 + ix_1)^l$ is harmonic and not $0$. So by @lem:boch-spectrum the eigenvalues are $l(l+n-1)$, $l = 0, 1, 2, \dots$, and $\lambda_1 = n$.
 :::
 
 ::: example ex:boch-five (Five spaces)

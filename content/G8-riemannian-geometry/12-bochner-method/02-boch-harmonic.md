@@ -60,7 +60,7 @@ The planned volume G15 proves the stated part. We say in each case whether we us
 ::: example ex:boch-torus (Flat tori)
 Let $T = \mathbb{R}^n/\Lambda$ be a flat torus, and $x^i$ the coordinates of $\mathbb{R}^n$. The forms $dx^I = dx^{i_1} \wedge \dots \wedge dx^{i_k}$ are parallel, so all derivatives fall on the coefficients. By @lem:boch-d, @eq:boch-codifferential and the rule $i_{e_j}(dx^i \wedge \alpha) + dx^i \wedge i_{e_j}\alpha = \delta_{ij} \alpha$
 $$ \Delta_H \Big( \sum_I f_I \, dx^I \Big) = -\sum_I (\Delta f_I) \, dx^I . $$ {#eq:boch-flat}
-Hence $\omega$ is harmonic exactly if each $f_I$ is constant. So $\dim \mathcal{H}^k(T) = \binom{n}{k}$. This is $b_k(T)$ by @prop:drc-torus, and here the theorem of Hodge is checked.
+Hence $\omega$ is harmonic exactly if each $f_I$ is constant. So $\dim \mathcal{H}^k(T) = \binom{n}{k}$. We can check the theorem of Hodge in two cases. For $n = 2$ this number is $b_k(T)$ by @prop:drc-torus. For $k = 1$ it is $n$, and $b_1(T) = \dim \operatorname{Hom}(\mathbb{Z}^n, \mathbb{R}) = n$ by @prop:coh-h1-hom and @thm:drc-de-rham.
 :::
 
 ::: example ex:boch-spheres (Spheres)

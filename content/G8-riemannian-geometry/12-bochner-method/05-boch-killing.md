@@ -59,7 +59,7 @@ Flow lines of Killing fields. (a) The sphere has a space of dimension $3$. Here 
 - On $S^2$ the Killing fields are the rotation fields (@thm:tlie-killing-sphere). Each has a zero, so none is parallel except $0$. Here $\operatorname{Ric} > 0$.
 - A torus of revolution has the Killing fields $c \, \partial_u$ (@ex:tlie-killing-tori). They are not parallel. This is no contradiction, since $K$ is positive on the outer half.
 - On the flat torus they are parallel, as the theorem says.
-- A compact connected surface $\Sigma$ with $K < 0$ has no Killing field except $0$, and $\operatorname{Iso}(\Sigma)$ is finite. This holds for each genus $\ge 2$ with a hyperbolic metric (@ex:scc-octagon), and for each other metric with $K < 0$.
+- A compact connected surface $\Sigma$ with $K < 0$ has no Killing field except $0$, and $\operatorname{Iso}(\Sigma)$ is finite. This holds for each genus $\ge 2$ with a hyperbolic metric (@cor:scc-genus), and for each other metric with $K < 0$.
 :::
 
 The finite group can be large, and it depends on the metric. A manifold with $\operatorname{Ric} < 0$ can still have many local isometries: $\mathbb{H}^n$ has as many Killing fields as $S^n$. They do not go down to a compact quotient.

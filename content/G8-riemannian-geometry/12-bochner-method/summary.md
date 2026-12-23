@@ -6,9 +6,9 @@ title: Summary
 - On a compact $M$ a form is harmonic exactly if it is closed and coclosed (@prop:boch-closed-coclosed). It is the only shortest form of its class (@prop:boch-shortest). Each class has one (@thm:boch-hodge, existence stated).
 - $\Delta_H\omega = \nabla^*\nabla\omega + \operatorname{Ric}(\omega)$ for $1$-forms (@thm:boch-weitzenbock). So $\frac12 \Delta|\omega|^2 = |\nabla\omega|^2 - \langle \Delta_H\omega, \omega \rangle + \operatorname{Ric}(\omega^\sharp, \omega^\sharp)$ (@cor:boch-formula).
 - Let $M$ be compact and connected with $\operatorname{Ric} \ge 0$. Then harmonic $1$-forms are parallel and $b_1 \le n$, with equality only for flat tori. If $\operatorname{Ric} > 0$ at one point, then $b_1 = 0$ (@thm:boch-bochner). The nilmanifold of @ex:boch-nil has no metric with $\operatorname{Ric} \ge 0$.
-- With $\operatorname{Ric} \le 0$ Killing fields are parallel. If $\operatorname{Ric} < 0$ at one point, $\operatorname{Iso}(M)$ is finite (@thm:boch-killing).
-- If $\operatorname{Ric} \ge (n-1)k > 0$, then $\lambda \ge nk$ for each eigenvalue $\lambda > 0$ of $-\Delta$ (@thm:boch-lichnerowicz), with equality only for the sphere of radius $1/\sqrt{k}$ (@thm:boch-obata).
-- For $k$-forms the curvature term is $\sum \lambda_\alpha |\Xi_\alpha\omega|^2$ (@prop:boch-forms). If the curvature operator is nonnegative, and positive at one point, then $b_k = 0$ for $0 < k < n$ (@thm:boch-meyer). $\mathbb{C}P^n$ with $n \ge 2$ has $K > 0$ and a parallel $2$-form.
+- Let $M$ be compact and connected with $\operatorname{Ric} \le 0$. Then Killing fields are parallel. If $\operatorname{Ric} < 0$ at one point, $\operatorname{Iso}(M)$ is finite (@thm:boch-killing).
+- If $M$ is compact with $\operatorname{Ric} \ge (n-1)k > 0$, then $\lambda \ge nk$ for each eigenvalue $\lambda > 0$ of $-\Delta$ (@thm:boch-lichnerowicz), with equality only for the sphere of radius $1/\sqrt{k}$ (@thm:boch-obata).
+- For $k$-forms the curvature term is $\sum \lambda_\alpha |\Xi_\alpha\omega|^2$ (@prop:boch-forms). If $M$ is compact and connected and the curvature operator is nonnegative, and positive at one point, then $b_k = 0$ for $0 < k < n$ (@thm:boch-meyer). $\mathbb{C}P^n$ with $n \ge 2$ has $K > 0$ and a parallel $2$-form.
 
 ## Symbols
 

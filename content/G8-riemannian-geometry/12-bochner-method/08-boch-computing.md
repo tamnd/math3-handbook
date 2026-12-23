@@ -55,7 +55,7 @@ For the unit sphere with $h = 0.02$ the program gives $\lambda_1 = 2$ up to $10^
 On the long spheroid the first eigenfunction depends only on the height. On the flat one there are two independent ones, with $m = 1$ (@fig:boch-eigenvalue). Among the three only the sphere reaches the bound, as @thm:boch-obata says.
 
 ::: figure fig:boch-eigenvalue {fig=g8-boch-eigenvalue width=1.0}
-First eigenfunctions on the spheroids with $c = 0.5$, $1$ and $2$, with level lines at $0$ (thick) and at multiples of $\frac14$ of the maximum. The numbers are $\lambda_1$.
+First eigenfunctions on the spheroids with $c = 0.5$, $1$ and $2$, with level lines at $0$ (thick) and at multiples of $\frac14$ of the maximum. The function is positive on the blue part. The numbers are $\lambda_1$.
 :::
 
 ## A harmonic form on a torus
@@ -66,8 +66,8 @@ Now let a metric with the entries $E, F, G$ be given on $\mathbb{R}^2/\mathbb{Z}
 Input: the metric, numbers $a, b$, and a grid of $N \times N$ points.
 
 1. A $1$-form is a number for each edge, its integral over the edge. A function has a value at each node, and $df$ is the difference at the two ends. The form $\omega_0 = a \, dx + b \, dy$ is closed: the sum around each square is $0$.
-2. Let $\|\omega\|^2$ be the sum over the nodes of $\sqrt{EG - F^2} \, |\omega|^2 / N^2$, where $|\omega|^2$ is the mean over the four pairs of edges at the node. Let $\delta$ be the adjoint of $d$ on the grid.
-3. Solve $\delta \, df = -\delta\omega_0$ by the method of conjugate gradients. Return $\omega_0 + df$.
+2. Let $\|\omega\|^2$ be the sum over the nodes of $\sqrt{EG - F^2} \, |\omega|^2 / N^2$, where $|\omega|^2$ is the mean over the four pairs of edges at the node. The components of $\omega$ are the numbers of the edges times $N$. Let $\delta$ be the adjoint of $d$ on the grid.
+3. Solve $\delta \, df = -\delta\omega_0$ by the method of conjugate gradients, until the error of the equation is below a given tolerance. Return $\omega_0 + df$.
 :::
 
 ```go file=examples/G8/bochner/harmonic.go region=harmonic
@@ -104,7 +104,7 @@ The sum around each square stays $0$ for every $f$. The result is the shortest f
 As a test take the torus with the bump of @ex:hori-bump and the class of $dx$ (@fig:boch-torus-form). There $\|dx\|^2 = 1.06471$. The harmonic form $\eta$ has $\|\eta\|^2 = 1.00117$ for $N = 32$ and $1.00030$ for $N = 64$. The exact value is $1$. To see this let $\eta'$ be the harmonic form in the class of $dy$. The reflection $x \mapsto -x$ and the exchange of $x$ and $y$ are isometries, so $(\eta, \eta') = 0$ and $\|\eta\| = \|\eta'\|$. The form $\star\eta$ is harmonic (@exr:boch-star), orthogonal to $\eta$, and as long as $\eta$. So $\star\eta = \pm\eta'$, and $\|\eta\|^2 = \int \eta \wedge \star\eta = \pm\int \eta \wedge \eta' = \pm\int dx \wedge dy = 1$.
 
 ::: figure fig:boch-torus-form {fig=g8-boch-torus-form width=0.9}
-(a) The torus with a bump as a graph over the unit square. (b) Level lines of $x$ (dashed) and of $x + f$, where $\eta = dx + df$ is the harmonic form in the class of $dx$. Along these lines $\eta = 0$. They go around the bump.
+(a) The torus with a bump as a graph over the unit square. (b) Level lines of $x$ (dashed) and of $x + f$, where $\eta = dx + df$ is the harmonic form in the class of $dx$. We have $\eta(v) = 0$ for each tangent vector $v$ of a line. They go around the bump.
 :::
 
 In dimension $2$ the star of a $1$-form is a rotation by $90°$. It does not change if we multiply the metric by $e^{2v}$. So the harmonic $1$-forms depend only on angles. In other dimensions this is false.

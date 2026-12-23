@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G8-riemannian-geometry/00-front/01-g8-how-to-use.md
-source_hash: "ee77b49a"
+source_hash: "103ba9a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Hodge về các dạng điều hòa là một định lý như vậy. Một định lý khác nói rằng các phép đẳng cự của một đa tạp tạo thành một nhóm Lie. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Bảy chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục này cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là G11 Các lớp đặc trưng, C8 Cơ học cổ điển, G17 Lý thuyết nhóm hình học và G41 Hình học so sánh. Ngoài ra còn có G31 Đa tạp hyperbolic chiều 3, G12 Nhóm Lie và G15 Hình học phức. Không mục nào về sau của cuốn sách này dùng một mục “Liên kết”.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác. Định lý Hodge về các dạng điều hòa là một định lý như vậy. Một định lý khác nói rằng các phép đẳng cự của một đa tạp tạo thành một nhóm Lie. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Sáu chương kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục này cho thấy chỗ chương đó gặp một cuốn sách ngoài bao đóng. Các cuốn đó là G11 Các lớp đặc trưng, C8 Cơ học cổ điển, G17 Lý thuyết nhóm hình học và G41 Hình học so sánh. Ngoài ra còn có G31 Đa tạp hyperbolic chiều 3 và G12 Nhóm Lie. Không mục nào về sau của cuốn sách này dùng một mục “Liên kết”.
 
 ## Cách đọc
 
@@ -111,7 +111,7 @@ Phần II, các Chương 4 đến 6, là về độ cong và tính đầy đủ.
 
 Phần III, các Chương 7 đến 9, đi từ độ cong đến tôpô. Chương 7 chứng minh cột mốc bằng biến phân bậc hai của độ dài. Chương 8 chứng minh định lý Cartan-Hadamard cho độ cong không bao giờ dương, và tìm xem nó nói gì về nhóm cơ bản. Chương 9 so sánh các tam giác với tam giác của một không gian mô hình, và chứng minh một định lý mặt cầu.
 
-Phần IV, các Chương 10 đến 12, có ba chủ đề mà bạn có thể đọc theo thứ tự bất kỳ. Chương 10 liệt kê các không gian có độ cong không đổi. Chương 11 nghiên cứu các không gian có một phép đối xứng tại mỗi điểm. Nó cũng dùng Chương 8. Chương 12 đếm các dạng điều hòa và các trường Killing bằng phương pháp Bochner.
+Phần IV, các Chương 10 đến 12, có ba chủ đề. Chương 10 liệt kê các không gian có độ cong không đổi. Chương 11 nghiên cứu các không gian có một phép đối xứng tại mỗi điểm. Nó cũng dùng Chương 8. Chương 12 đếm các dạng điều hòa và các trường Killing bằng phương pháp Bochner, và nó dùng các đa tạp phẳng của Chương 10. Bạn có thể đọc Chương 11 và Chương 12 theo thứ tự nào cũng được.
 
 ## Các lộ trình đọc
 
@@ -119,8 +119,8 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 
 - Cột mốc: các Mục 1.1 đến 1.3, 1.5, 1.6, 2.1 đến 2.5, 2.7 và 3.1 đến 3.5. Sau đó đọc các Mục 4.1 đến 4.4, 4.6, 5.1 đến 5.4, 6.1 đến 6.3, 6.6, 7.1, 7.2 và 7.6.
 - Lộ trình đến G11 Các lớp đặc trưng: các Chương 1 và 2, và các Mục 3.1 đến 3.5, 4.1 đến 4.4 và 4.6 đến 4.9.
-- Lộ trình đến G20 Dòng hình học và G41 Hình học so sánh: các Chương 1 đến 9 và 12.
-- Lộ trình đến N21 Vận tải tối ưu: các Chương 1 đến 7. Cho N34 Mặt cực tiểu và lý thuyết min-max và cho G44 Mặt cực tiểu và độ cong vô hướng, hãy đọc cả Chương 12.
+- Lộ trình đến G20 Dòng hình học và G41 Hình học so sánh: các Chương 1 đến 10 và 12.
+- Lộ trình đến N21 Vận tải tối ưu: các Chương 1 đến 7. Cho N34 Mặt cực tiểu và lý thuyết min-max và cho G44 Mặt cực tiểu và độ cong vô hướng, hãy đọc cả các Mục 12.1 đến 12.3 và 12.6 đến 12.8.
 - Lộ trình đến G30 Dàn và tính cứng và G31 Đa tạp hyperbolic chiều 3: các Chương 1 đến 8, 10 và 11.
 - Lộ trình đến C15 Thuyết tương đối rộng: các Chương 1 đến 5, và các Mục 6.1 đến 6.3 và 7.1 đến 7.3.
 - Một khóa học một học kỳ: các Mục 1.1 đến 1.8, 2.1 đến 2.5, 2.7, 2.8 và 3.1 đến 3.7 cho các công cụ. Tiếp theo là các Mục 4.1 đến 4.6, 4.8, 5.1 đến 5.7, 6.1 đến 6.4, 6.6 và 6.7. Cuối cùng là các Mục 7.1 đến 7.3, 7.6 đến 7.8 và 8.1 đến 8.3.
