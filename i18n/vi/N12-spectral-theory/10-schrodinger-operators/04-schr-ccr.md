@@ -33,7 +33,7 @@ $$ \# \{ k : |k| = N \} = \binom{N + n - 1}{n - 1} . $$ {#eq:schr-oscillator-mul
 Chứng minh là @exr:schr-oscillator-n, làm như trong phép chứng minh @prop:spub-oscillator.
 
 ::: example ex:schr-degeneracy-three (Sự suy biến trong $\mathbb{R}^3$)
-Với $n = 3$, bội của $2N + 3$ là $\binom{N + 2}{2} = \frac{(N + 1)(N + 2)}{2}$: các mức $3, 5, 7, 9$ có các bội $1, 3, 6, 10$ (@fig:schr-degeneracy). Ta có $\varphi_0(x_1)\varphi_0(x_2)\varphi_0(x_3) = \pi^{-3/4} e^{-|x|^2/2}$. Theo @ex:schr-first-hermite, mức $5$ được sinh bởi $x_j e^{-|x|^2/2}$ với $j = 1, 2, 3$, và mức $7$ bởi $(2x_j^2 - 1) e^{-|x|^2/2}$ và $x_i x_j e^{-|x|^2/2}$ với $i < j$. Các phép quay giao hoán với $H$ và bảo toàn mỗi không gian riêng. Dưới tác động của chúng, mức $7$ tách theo $6 = 5 + 1$: các đa thức điều hòa $x_i x_j$ và $x_1^2 - x_2^2$, $x_1^2 + x_2^2 - 2x_3^2$ bậc $2$, và $|x|^2 - \frac32$, mỗi đa thức nhân với $e^{-|x|^2/2}$. @sec:schr-radial giải thích các số $5$ và $1$.
+Với $n = 3$, bội của $2N + 3$ là $\binom{N + 2}{2} = \frac{(N + 1)(N + 2)}{2}$: các mức $3, 5, 7, 9$ có các bội $1, 3, 6, 10$ (@fig:schr-degeneracy). Ta có $\varphi_0(x_1)\varphi_0(x_2)\varphi_0(x_3) = \pi^{-3/4} e^{-|x|^2/2}$. Theo @ex:schr-first-hermite, mức $5$ được sinh bởi $x_j e^{-|x|^2/2}$ với $j = 1, 2, 3$, và mức $7$ bởi $(2x_j^2 - 1) e^{-|x|^2/2}$ và $x_i x_j e^{-|x|^2/2}$ với $i < j$. Các phép quay giao hoán với $H$ và bảo toàn mỗi không gian riêng. Dưới tác động của chúng, mức $7$ tách theo $6 = 5 + 1$: các đa thức điều hòa bậc $2$, gồm $x_i x_j$, $x_1^2 - x_2^2$ và $x_1^2 + x_2^2 - 2x_3^2$, cùng với $|x|^2 - \frac32$, mỗi đa thức nhân với $e^{-|x|^2/2}$. @sec:schr-radial giải thích các số $5$ và $1$.
 :::
 
 ::: figure fig:schr-degeneracy {fig=n12-schr-degeneracy width=0.95}

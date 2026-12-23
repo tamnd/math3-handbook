@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Theo @thm:schr-hydrogen, các trị riêng của $\tau_\ell$ với $v(r) = -1/r$ là $-1/(4n^2)$ với $n \ge \ell + 1$. Ta kiểm tra điều này bằng tính toán. Cắt $(0, \infty)$ thành $(0, R)$, đặt $u(0) = u(R) = 0$, và thay $-u''$ tại $r_j = jh$ bằng tỉ sai phân $(2u_j - u_{j-1} - u_{j+1})/h^2$. Ta được một ma trận đối xứng ba đường chéo, và phép đếm Sturm của @sec:essp-computing tìm ra các trị riêng của nó.
+Theo @thm:schr-hydrogen, các trị riêng của $\tau_\ell$ với $v(r) = -1/r$ là $-1/(4n^2)$ với $n \ge \ell + 1$. Ta kiểm tra điều này bằng tính toán. Cắt ngắn $(0, \infty)$ còn $(0, R)$, đặt $u(0) = u(R) = 0$, và thay $-u''$ tại $r_j = jh$ bằng tỉ sai phân $(2u_j - u_{j-1} - u_{j+1})/h^2$. Ta được một ma trận đối xứng ba đường chéo, và phép đếm Sturm của @sec:essp-computing tìm ra các trị riêng của nó.
 
 ::: algorithm alg:schr-radial-eigen (Các trị riêng xuyên tâm của hiđrô)
 1. đầu vào: $\ell \ge 0$, bước $h$, độ dài $R$ và chỉ số $k \ge 0$
@@ -56,7 +56,7 @@ for k := 0; k < n; k++ {
 }
 ```
 
-Phép kiểm thử của gói chương trình lấy tổng $\varphi_m \varphi_n$ bằng một tổng Riemann với bước $0.01$ trên $[-14, 14]$, và tìm được ma trận đơn vị với $m, n \le 30$ tới $10^{-12}$. Tổng này chính xác như vậy vì các hàm dưới dấu tích phân trơn và rất nhỏ ở hai đầu.
+Phép kiểm thử của gói chương trình lấy tổng $\varphi_m \varphi_n$ bằng một tổng Riemann với bước $0.01$ trên $[-14, 14]$, và tìm được ma trận đơn vị với $m, n \le 30$, với độ chính xác $10^{-12}$. Tổng này chính xác như vậy vì các hàm dưới dấu tích phân trơn và rất nhỏ ở hai đầu.
 
 ::: check chk:schr-computing
 1. Vì sao $R$ phải tăng theo cỡ $n^2$ để tính mức $n$ với một độ chính xác cố định?

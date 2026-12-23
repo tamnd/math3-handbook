@@ -9,7 +9,7 @@ title: Summary
 - $-\Delta - 1/|x| \ge -\frac14$, with the ground state $e^{-|x|/2}$ (@prop:schr-ground-state). The eigenvalues are $-1/(4n^2)$ with the multiplicities $n^2$, and the essential spectrum is $[0, \infty)$ (@thm:schr-hydrogen).
 - An eigenvector satisfies $2\langle \psi, -\Delta\psi \rangle = \langle \psi, (x \cdot \nabla V) \psi \rangle$ (@thm:schr-virial), and a homogeneous potential of degree $-\beta$, $0 < \beta < \frac32$, has no eigenvalue in $[0, \infty)$ (@cor:schr-no-positive).
 - $-\Delta - Z/|x| \ge -Z^2/4$; the constants of Kato's theorem give a worse bound for $V \in L^2 + L^\infty$, and the Lieb-Thirring inequality bounds the sum of the negative eigenvalues (@sec:schr-stability).
-- Finite differences and Sturm bisection give the levels of hydrogen with the error $h^2/(64n^4)$ (@alg:schr-radial-eigen), and a three-term recurrence gives the Hermite functions (@alg:schr-hermite).
+- Finite differences and Sturm bisection give the levels of hydrogen, for $\ell = 0$ with the error $h^2/(64n^4)$ (@alg:schr-radial-eigen), and a three-term recurrence gives the Hermite functions (@alg:schr-hermite).
 
 ## Symbols
 

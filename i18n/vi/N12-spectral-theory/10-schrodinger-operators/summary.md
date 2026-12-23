@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N12-spectral-theory/10-schrodinger-operators/summary.md
-source_hash: "f41808b6"
+source_hash: "4d32a514"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 - Ta có $-\Delta - 1/|x| \ge -\frac14$, với trạng thái cơ bản $e^{-|x|/2}$ (@prop:schr-ground-state). Các trị riêng là $-1/(4n^2)$ với các bội $n^2$, và phổ cốt yếu là $[0, \infty)$ (@thm:schr-hydrogen).
 - Một vectơ riêng thỏa mãn $2\langle \psi, -\Delta\psi \rangle = \langle \psi, (x \cdot \nabla V) \psi \rangle$ (@thm:schr-virial), và một thế thuần nhất bậc $-\beta$, $0 < \beta < \frac32$, không có trị riêng nào trong $[0, \infty)$ (@cor:schr-no-positive).
 - Ta có $-\Delta - Z/|x| \ge -Z^2/4$; các hằng số của định lý Kato cho một cận kém hơn với $V \in L^2 + L^\infty$, và bất đẳng thức Lieb-Thirring chặn tổng của các trị riêng âm (@sec:schr-stability).
-- Sai phân hữu hạn và phép chia đôi Sturm cho các mức của hiđrô với sai số $h^2/(64n^4)$ (@alg:schr-radial-eigen), và một hệ thức truy hồi ba số hạng cho các hàm Hermite (@alg:schr-hermite).
+- Sai phân hữu hạn và phép chia đôi Sturm cho các mức của hiđrô, với sai số $h^2/(64n^4)$ khi $\ell = 0$ (@alg:schr-radial-eigen), và một hệ thức truy hồi ba số hạng cho các hàm Hermite (@alg:schr-hermite).
 
 ## Ký hiệu
 

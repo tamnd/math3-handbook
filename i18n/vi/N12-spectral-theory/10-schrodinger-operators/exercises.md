@@ -19,7 +19,7 @@ Tìm bội của trị riêng $2N + 2$ của $-\Delta + |x|^2$ trên $L^2(\mathb
 :::
 
 ::: exercise exr:schr-helium-ion {level=1}
-Ion heli He$^+$ có một electron và một hạt nhân có điện tích $2$. Dùng @eq:schr-product, chứng minh trực tiếp rằng $e^{-|x|}$ là nghiệm của $-\Delta f - 2f/|x| = -f$ trên $\mathbb{R}^3 \setminus \{0\}$. Sau đó sửa phép thế trong phép chứng minh @prop:schr-ground-state để chứng minh $-\Delta - 2/|x| \ge -1$, và so sánh với phép đổi tỉ lệ ở cuối @sec:schr-hydrogen.
+Ion heli He$^+$ có một electron và một hạt nhân có điện tích $2$. Dùng @eq:schr-product, chứng minh trực tiếp rằng $e^{-|x|}$ là nghiệm của $-\Delta f - 2f/|x| = -f$ trên $\mathbb{R}^3 \setminus \{0\}$. Sau đó điều chỉnh phép thế trong phép chứng minh @prop:schr-ground-state để chứng minh $-\Delta - 2/|x| \ge -1$, và so sánh với phép đổi tỉ lệ ở cuối @sec:schr-hydrogen.
 :::
 
 ::: exercise exr:schr-mehler-trace {level=2}
@@ -31,7 +31,7 @@ Chứng minh @prop:schr-oscillator-n. Chứng minh rằng các $\varphi_k$ lập
 :::
 
 ::: exercise exr:schr-heisenberg {level=2}
-Với một vectơ đơn vị $f \in \mathcal{S}(\mathbb{R})$, đặt $\langle x^2 \rangle = \lVert x f \rVert^2$ và $\langle p^2 \rangle = \lVert f' \rVert^2$. Chứng minh rằng trong trạng thái $\varphi_n$ cả hai bằng $n + \frac12$, bằng cách viết $x$ và $\frac{d}{dx}$ qua $a$ và $a^*$. Suy ra rằng $\langle x^2 \rangle \langle p^2 \rangle \ge \frac14$ đúng trong mọi $\varphi_n$, với đẳng thức chỉ khi $n = 0$, và so sánh với @thm:uncp-heisenberg.
+Với một vectơ đơn vị $f \in \mathcal{S}(\mathbb{R})$, đặt $\langle x^2 \rangle = \lVert x f \rVert^2$ và $\langle p^2 \rangle = \lVert f' \rVert^2$. Chứng minh rằng trong trạng thái $\varphi_n$ cả hai bằng $n + \frac12$, bằng cách viết $x$ và $\frac{d}{dx}$ qua $a$ và $a^*$. Suy ra rằng $\langle x^2 \rangle \langle p^2 \rangle \ge \frac14$ đúng trong mọi $\varphi_n$, với dấu bằng chỉ khi $n = 0$, và so sánh với @thm:uncp-heisenberg.
 :::
 
 ::: exercise exr:schr-harmonic-dimension {level=2}
@@ -95,7 +95,7 @@ Pauli [@pauli1926] giải hiđrô bằng vectơ Runge-Lenz, trong cơ học ma t
 
 1. Trong cơ học cổ điển, với $H = |p|^2 - 1/|x|$ và các phương trình Hamilton $\dot x = 2p$, $\dot p = -x/|x|^3$, chứng minh rằng $A = 2 p \times L - x/|x|$ không đổi dọc theo mọi quỹ đạo, và rằng $|A|^2 = 4 H |L|^2 + 1$.
 2. Trong cơ học lượng tử, với $p = -i\nabla$ và $A = p \times L - L \times p - x/|x|$, Pauli tìm ra các hệ thức $[H, A_j] = 0$, $A \cdot L = L \cdot A = 0$, $[L_j, A_k] = i \epsilon_{jkl} A_l$, $[A_j, A_k] = -4i H \epsilon_{jkl} L_l$ và $|A|^2 = 4H(|L|^2 + 1) + 1$. Hãy công nhận chúng. Trên một không gian riêng của $H$ với trị riêng $E < 0$, cho $M = A/(2\sqrt{-E})$, $K = (L + M)/2$ và $N = (L - M)/2$. Chứng minh rằng $K$ và $N$ thỏa mãn các hệ thức giao hoán của mômen động lượng, giao hoán với nhau, và có $|K|^2 = |N|^2$ và $4|K|^2 + 1 = -1/(4E)$.
-3. Dùng việc $|K|^2 = j(j + 1)$ với $2j \in \{0, 1, 2, \ldots\}$ trên một không gian bất khả quy có số chiều $2j + 1$ để được $E = -1/(4n^2)$ với $n = 2j + 1$. Giả sử không gian riêng là bất khả quy đối với cả $K$ và $N$. Chứng minh rằng số chiều của nó là $n^2$, và rằng $L = K + N$ tách nó thành các giá trị $\ell = 0, \ldots, n - 1$, như trong @thm:schr-hydrogen.
+3. Dùng việc $|K|^2 = j(j + 1)$ với $2j \in \{0, 1, 2, \ldots\}$ trên một không gian bất khả quy có số chiều $2j + 1$ để được $E = -1/(4n^2)$ với $n = 2j + 1$. Giả sử không gian riêng là bất khả quy dưới tác động chung của $K$ và $N$. Chứng minh rằng số chiều của nó là $n^2$, và rằng $L = K + N$ tách nó thành các giá trị $\ell = 0, \ldots, n - 1$, như trong @thm:schr-hydrogen.
 :::
 
 ::: exercise exr:schr-compute-radial {level=2 compute=true}

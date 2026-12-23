@@ -36,7 +36,7 @@ For $\frac32 \le \beta < 2$ the potential is not in $L^2 + L^\infty$, and the co
 
 For hydrogen, $\beta = 1$: a normalized eigenvector with the eigenvalue $E$ has $T = -E$ and $\langle \psi, V \psi \rangle = 2E$. For $\psi_{n\ell m}$ this gives the mean value $\langle 1/r \rangle = 1/(2n^2)$, without an integral. Both identities make up the **quantum virial theorem**, the analogue of the virial theorem for the time averages of a classical orbit.
 
-Without scaling there is *Kato's theorem on positive eigenvalues* [@reedsimon1978, Section XIII.13]: if $V$ is continuous outside a ball of $\mathbb{R}^n$ and $|x| V(x) \to 0$ as $|x| \to \infty$, then $-\Delta + V$ has no eigenvalues in $(0, \infty)$. The condition cannot be weakened to $|V(x)| \le C/|x|$: von Neumann and Wigner found an oscillating potential of this size with a positive eigenvalue.
+Without scaling there is *Kato's theorem on positive eigenvalues* [@reedsimon1978, Section XIII.13]: if a real $V \in L^2 + L^\infty$ on $\mathbb{R}^3$ is continuous outside a ball and $|x| V(x) \to 0$ as $|x| \to \infty$, then $-\Delta + V$ has no eigenvalues in $(0, \infty)$. The condition cannot be weakened to $|V(x)| \le C/|x|$: von Neumann and Wigner found an oscillating potential of this size with a positive eigenvalue.
 
 ::: check chk:schr-virial
 1. Check @eq:schr-virial for $\psi = x_3 e^{-|x|/4}$, the eigenvector of @ex:schr-hydrogen-states, by computing $\langle 1/r \rangle$ in it.

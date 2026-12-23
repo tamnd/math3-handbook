@@ -1,7 +1,7 @@
 ---
 title: "Công thức Mehler"
 source: content/N12-spectral-theory/10-schrodinger-operators/03-schr-mehler.md
-source_hash: "d5d09524"
+source_hash: "374fa2d1"
 translator: agent
 reviewed_by: ""
 ---

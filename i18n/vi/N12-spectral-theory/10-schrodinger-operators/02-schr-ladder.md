@@ -43,7 +43,7 @@ $$ \varphi_1(x) = \frac{\sqrt 2 \, x}{\pi^{1/4}} e^{-x^2/2} , \qquad \varphi_2(x
 Chúng khớp với @eq:schr-hermite khi $H_1 = 2x$ và $H_2 = 4x^2 - 2$.
 :::
 
-N8 cho thấy không có gì khác trong phổ. Đặt $(V f)(y) = (2\pi)^{-1/4} f(y / \sqrt{2\pi})$. Phép thế $y = \sqrt{2\pi} \, x$ cho thấy $V$ là unita trên $L^2(\mathbb{R})$ và biến $\mathcal{S}(\mathbb{R})$ lên chính nó. Với $A = -\frac{d^2}{dx^2} + 4\pi^2 x^2$, toán tử của @prop:uncp-oscillator và @prop:spub-oscillator, quy tắc đạo hàm của hàm hợp cho $V A V^{-1} = 2\pi H$ trên $\mathcal{S}(\mathbb{R})$. Theo @def:plch-hermite, $V e_n$ là một bội dương của $H_n(y) e^{-y^2/2}$ và là một vectơ đơn vị, nên $V e_n = \varphi_n$.
+N8 cho thấy không có gì khác trong phổ. Đặt $(V f)(y) = (2\pi)^{-1/4} f(y / \sqrt{2\pi})$. Phép thế $y = \sqrt{2\pi} \, x$ cho thấy $V$ là unita trên $L^2(\mathbb{R})$ và biến $\mathcal{S}(\mathbb{R})$ lên chính nó. Với $A = -\frac{d^2}{dx^2} + 4\pi^2 x^2$, toán tử của @prop:uncp-oscillator và @prop:spub-oscillator, quy tắc dây chuyền cho $V A V^{-1} = 2\pi H$ trên $\mathcal{S}(\mathbb{R})$. Theo @def:plch-hermite, $V e_n$ là một bội dương của $H_n(y) e^{-y^2/2}$ và là một vectơ đơn vị, nên $V e_n = \varphi_n$.
 
 ::: corollary cor:schr-oscillator-spectrum (Phổ của dao động tử)
 Bao đóng $\bar H$ của $H$ trên $\mathcal{S}(\mathbb{R})$ là tự liên hợp. Các $\varphi_n$ lập thành một cơ sở trực chuẩn của $L^2(\mathbb{R})$, $\bar H \varphi_n = (2n + 1) \varphi_n$, và

@@ -1,12 +1,12 @@
 ---
 title: "Định lý virial"
 source: content/N12-spectral-theory/10-schrodinger-operators/07-schr-virial.md
-source_hash: "6610a6e9"
+source_hash: "1b54b304"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho $U(\theta)$ là nhóm co giãn của @prop:ston-dilation trên $L^2(\mathbb{R}^3)$, $(U(\theta) f)(x) = e^{3\theta/2} f(e^\theta x)$, và cho $\psi_\theta = U(\theta) \psi$. Với một hàm Borel $G$, $U(\theta) M_G U(\theta)^{-1} = M_{G(e^\theta \cdot)}$, theo tính toán ở phần 3 của @prop:ston-dilation. Nén một vectơ riêng đã chuẩn hóa $\psi$ của hiđrô theo hệ số $s = e^\theta$ làm năng lượng của nó thành $E(s) = \langle \psi_\theta, H \psi_\theta \rangle = s^2 T + s \langle \psi, V \psi \rangle$, trong đó $T = \lVert \nabla \psi \rVert^2$ là động năng. Vì $\psi$ là một vectơ riêng nên $E$ dừng tại $s = 1$ (@fig:schr-virial).
+Cho $U(\theta)$ là nhóm co giãn của @prop:ston-dilation trên $L^2(\mathbb{R}^3)$, $(U(\theta) f)(x) = e^{3\theta/2} f(e^\theta x)$, và cho $\psi_\theta = U(\theta) \psi$. Với một hàm Borel $G$, $U(\theta) M_G U(\theta)^{-1} = M_{G(e^\theta \cdot)}$, theo tính toán ở phần 3 của @prop:ston-dilation. Nén một vectơ riêng đã chuẩn hóa $\psi$ của hiđrô theo hệ số $s = e^\theta$ làm năng lượng của nó đổi thành $E(s) = \langle \psi_\theta, H \psi_\theta \rangle = s^2 T + s \langle \psi, V \psi \rangle$, trong đó $T = \lVert \nabla \psi \rVert^2$ là động năng. Vì $\psi$ là một vectơ riêng nên $E$ dừng tại $s = 1$ (@fig:schr-virial).
 
 ::: figure fig:schr-virial {fig=n12-schr-virial width=0.95}
 Năng lượng $E(s)$ của một vectơ riêng được co giãn theo hệ số $s$. (a) Trạng thái cơ bản của hiđrô: $E(s) = \frac{s^2}{4} - \frac{s}{2}$, với phần động năng $\frac{s^2}{4}$ và phần thế năng $-\frac s2$ vẽ bằng nét đứt, và giá trị nhỏ nhất $-\frac14$ tại $s = 1$. (b) Trạng thái cơ bản của dao động tử $-\frac{d^2}{dx^2} + x^2$: $E(s) = \frac{s^2}{2} + \frac{1}{2s^2}$, với giá trị nhỏ nhất $1$ tại $s = 1$.
@@ -36,11 +36,11 @@ $$ \lambda \lVert \psi \rVert^2 = \Big( 1 - \frac2\beta \Big) T , \qquad \langle
 Với $M = \max_{S^2} |V|$, $|V(x)| \le M |x|^{-\beta}$. Hàm này bình phương khả tích trên $|x| < 1$ vì $2\beta < 3$, và bị chặn trên $|x| \ge 1$. Lấy đạo hàm $V(tx) = t^{-\beta} V(x)$ tại $t = 1$ thì được $x \cdot \nabla V = -\beta V$, nên @thm:schr-virial áp dụng được và cho $2T = -\beta \langle \psi, V \psi \rangle$. Khi đó $\lambda \lVert \psi \rVert^2 = T + \langle \psi, V \psi \rangle = (1 - 2/\beta) T$. Cuối cùng, $T = \int 4\pi^2 |\xi|^2 |\hat\psi(\xi)|^2 \, d\xi > 0$ với $\psi \ne 0$, và $1 - 2/\beta < 0$.
 :::
 
-Với $\frac32 \le \beta < 2$, thế không thuộc $L^2 + L^\infty$, và hệ quả này cần các phương pháp dạng của Chương 7: bất đẳng thức Hardy (@thm:krel-hardy) và định lý KLMN (@thm:krel-klmn) xác định $-\Delta + V$ như một tổng theo nghĩa của dạng.
+Với $\frac32 \le \beta < 2$, thế không thuộc $L^2 + L^\infty$, và hệ quả này cần các phương pháp dạng của Chương 7: bất đẳng thức Hardy (@thm:krel-hardy) và định lý KLMN (@thm:krel-klmn) xác định $-\Delta + V$ như một tổng dạng.
 
 Với hiđrô, $\beta = 1$: một vectơ riêng đã chuẩn hóa có trị riêng $E$ thì có $T = -E$ và $\langle \psi, V \psi \rangle = 2E$. Với $\psi_{n\ell m}$, điều này cho giá trị trung bình $\langle 1/r \rangle = 1/(2n^2)$ mà không cần tích phân nào. Hai đồng nhất thức này hợp thành **định lý virial lượng tử**, tương tự với định lý virial cho các trung bình theo thời gian của một quỹ đạo cổ điển.
 
-Khi không có phép đổi tỉ lệ, ta có *định lý Kato về các trị riêng dương* [@reedsimon1978, Section XIII.13]: nếu $V$ liên tục ở ngoài một hình cầu của $\mathbb{R}^n$ và $|x| V(x) \to 0$ khi $|x| \to \infty$ thì $-\Delta + V$ không có trị riêng nào trong $(0, \infty)$. Không thể làm yếu điều kiện này thành $|V(x)| \le C/|x|$: von Neumann và Wigner đã tìm ra một thế dao động có độ lớn như vậy với một trị riêng dương.
+Khi không có phép đổi tỉ lệ, ta có *định lý Kato về các trị riêng dương* [@reedsimon1978, Section XIII.13]: nếu hàm thực $V \in L^2 + L^\infty$ trên $\mathbb{R}^3$ liên tục ở ngoài một hình cầu và $|x| V(x) \to 0$ khi $|x| \to \infty$ thì $-\Delta + V$ không có trị riêng nào trong $(0, \infty)$. Không thể làm yếu điều kiện này thành $|V(x)| \le C/|x|$: von Neumann và Wigner đã tìm ra một thế dao động có độ lớn như vậy với một trị riêng dương.
 
 ::: check chk:schr-virial
 1. Kiểm tra @eq:schr-virial cho $\psi = x_3 e^{-|x|/4}$, vectơ riêng của @ex:schr-hydrogen-states, bằng cách tính $\langle 1/r \rangle$ trong trạng thái đó.

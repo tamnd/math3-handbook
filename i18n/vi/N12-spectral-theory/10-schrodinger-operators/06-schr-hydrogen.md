@@ -1,7 +1,7 @@
 ---
 title: "Nguyên tử hiđrô"
 source: content/N12-spectral-theory/10-schrodinger-operators/06-schr-hydrogen.md
-source_hash: "19d8b408"
+source_hash: "6b6b202b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hàm $\psi_0(x) = e^{-|x|/2}$ thuộc $H^2(\mathbb{R}^3)$ và $H \psi_0 = -\frac
 ::: proof
 *Vectơ riêng.* Ta chứng minh một điều mạnh hơn, để dùng cho @thm:schr-hydrogen. Cho $f \in C^2(\mathbb{R}^3 \setminus \{0\})$, với $f$ và $\nabla f$ bị chặn trên $0 < |x| < 1$, và sao cho $f$ và $g = -\Delta f - f/|x|$, tính trên $\mathbb{R}^3 \setminus \{0\}$, thuộc $L^2(\mathbb{R}^3)$. Ta chứng minh $f \in H^2(\mathbb{R}^3)$ và $H f = g$. Cho $\varphi \in C_c^\infty(\mathbb{R}^3)$. Hàm $\chi_\varepsilon f$ thuộc lớp $C^2$ trên $\mathbb{R}^3$, nên hai lần tích phân từng phần cho
 $$ \int \chi_\varepsilon f \, \Delta \bar\varphi \, dx = \int \big( \chi_\varepsilon \Delta f + 2 \nabla \chi_\varepsilon \cdot \nabla f + f \Delta \chi_\varepsilon \big) \bar\varphi \, dx . $$
-Hai số hạng cuối là $O(\varepsilon^{-1} \varepsilon^3)$ và $O(\varepsilon^{-2} \varepsilon^3)$. Vì $\Delta f = -g - f/|x|$ và $1/|x|$ khả tích ở gần $0$, định lý hội tụ bị trội (@thm:mct-dominated) cho, khi $\varepsilon \to 0$, $\langle H \varphi, f \rangle = \langle \varphi, g \rangle$. Vì $C_c^\infty(\mathbb{R}^3)$ là một lõi nên toán tử liên hợp của hạn chế của $H$ trên nó là $H^* = H$, do đó $f \in H^2(\mathbb{R}^3)$ và $H f = g$. Với $\psi_0$, @chk:schr-radial cho $g = -\frac14 \psi_0$, và $|\nabla \psi_0| = \frac12 \psi_0$.
+Hai số hạng cuối là $O(\varepsilon^{-1} \varepsilon^3)$ và $O(\varepsilon^{-2} \varepsilon^3)$. Vì $\Delta f = -g - f/|x|$ và $1/|x|$ khả tích ở gần $0$, định lý hội tụ bị trội (@thm:mct-dominated) cho, khi $\varepsilon \to 0$, $\langle H \varphi, f \rangle = \langle \varphi, g \rangle$. Vì $C_c^\infty(\mathbb{R}^3)$ là một lõi nên hạn chế của $H$ trên không gian này có toán tử liên hợp là $H^* = H$, do đó $f \in H^2(\mathbb{R}^3)$ và $H f = g$. Với $\psi_0$, @chk:schr-radial cho $g = -\frac14 \psi_0$, và $|\nabla \psi_0| = \frac12 \psi_0$.
 
 *Cận dưới.* Cả hai vế của bất đẳng thức liên tục theo chuẩn đồ thị của $H$, nên chỉ cần lấy $f \in C_c^\infty(\mathbb{R}^3)$. Viết $f = \psi_0 g$ với $g = e^{|x|/2} f$, một hàm Lipschitz có giá compact. Từ $\nabla \psi_0 = -\frac12 \psi_0 \, x/|x|$,
 $$ |\nabla f|^2 = e^{-r} \Big( |\nabla g|^2 - \frac{x}{2r} \cdot \nabla |g|^2 + \frac{|g|^2}{4} \Big) . $$
@@ -45,7 +45,7 @@ Tập @eq:schr-hydrogen-spectrum là **phổ của nguyên tử hiđrô**.
 
 *Bước 1.* Cho $H\psi = \lambda \psi$ với $\psi \ne 0$ và $\lambda = -\kappa^2 < 0$. Theo @lem:krel-sobolev-infinity, $\psi$ bị chặn và liên tục. Với $Y \in \mathcal{H}_\ell$, cho $u(r) = r \int_{S^2} \overline{Y(\omega)} \psi(r\omega) \, d\sigma(\omega)$. Khi đó $u$ liên tục, $|u(r)| \le C r$, và $u \in L^2(0, \infty)$ theo @prop:schr-radial-reduction. Với $w \in C_c^\infty(0, \infty)$ thực, $\varphi = r^{-1} w(r) Y(\omega)$ thuộc $C_c^\infty(\mathbb{R}^3)$, và $H\varphi = r^{-1} (\tau_\ell w) Y$ theo @eq:schr-radial với $v(r) = -1/r$. Tọa độ cực biến $\langle H\varphi, \psi \rangle = \lambda \langle \varphi, \psi \rangle$ thành
 $$ \int_0^\infty (\tau_\ell w) \, u \, dr = \lambda \int_0^\infty w u \, dr . $$
-Vậy $u'' = q u$ theo nghĩa phân bố trên $(0, \infty)$, với $q(r) = \ell(\ell + 1)/r^2 - 1/r + \kappa^2$. Hàm $F(r) = \int_1^r (r - s) q(s) u(s) \, ds$ thuộc lớp $C^2$ với $F'' = q u$, nên $(u - F)'' = 0$, và $u - F$ là hàm bậc nhất (dùng phép làm trơn). Vậy $u$ là một nghiệm lớp $C^2$ của $u'' = q u$.
+Vậy $u'' = q u$ theo nghĩa phân bố trên $(0, \infty)$, với $q(r) = \ell(\ell + 1)/r^2 - 1/r + \kappa^2$. Hàm $F(r) = \int_1^r (r - s) q(s) u(s) \, ds$ thuộc lớp $C^2$ với $F'' = q u$, nên $(u - F)'' = 0$, và $u - F$ là một đa thức bậc không quá một (dùng phép làm trơn). Vậy $u$ là một nghiệm lớp $C^2$ của $u'' = q u$.
 
 *Bước 2.* Đặt $u = r^{\ell + 1} e^{-\kappa r} v$. Khi đó $u'' = q u$ trở thành
 $$ r v'' + 2(\ell + 1 - \kappa r) v' + \big( 1 - 2\kappa(\ell + 1) \big) v = 0 . $$

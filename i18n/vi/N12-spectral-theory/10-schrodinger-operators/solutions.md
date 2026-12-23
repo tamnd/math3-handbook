@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N12-spectral-theory/10-schrodinger-operators/solutions.md
-source_hash: "695fb96f"
+source_hash: "5698d691"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $$ \int K_t(x, x) \, dx = \frac{1}{\sqrt{2\pi \sinh 2t}} \sqrt{\frac{\pi}{\tanh 
 :::
 
 ::: solution exr:schr-heisenberg
-Ta có $x = (a + a^*)/\sqrt 2$ và $\frac{d}{dx} = (a - a^*)/\sqrt 2$. Vậy $x \varphi_n = (\sqrt n \, \varphi_{n-1} + \sqrt{n+1} \, \varphi_{n+1})/\sqrt 2$ và $\varphi_n' = (\sqrt n \, \varphi_{n-1} - \sqrt{n+1} \, \varphi_{n+1})/\sqrt 2$, cả hai có bình phương chuẩn $\frac{n + (n + 1)}{2} = n + \frac12$. Tích là $(n + \frac12)^2 \ge \frac14$, với đẳng thức chỉ khi $n = 0$. Với phép biến đổi Fourier của @thm:uncp-heisenberg, $\hat{f'}(\xi) = 2\pi i \xi \hat f(\xi)$, nên $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$. Khi đó @thm:uncp-heisenberg, $\lVert x f \rVert \lVert \xi \hat f \rVert \ge \frac{1}{4\pi} \lVert f \rVert^2$, trở thành $\lVert x f \rVert \lVert f' \rVert \ge \frac12$ với $f$ đơn vị. Đẳng thức xảy ra với các hàm Gauss, và $\varphi_0$ là một hàm như thế.
+Ta có $x = (a + a^*)/\sqrt 2$ và $\frac{d}{dx} = (a - a^*)/\sqrt 2$. Vậy $x \varphi_n = (\sqrt n \, \varphi_{n-1} + \sqrt{n+1} \, \varphi_{n+1})/\sqrt 2$ và $\varphi_n' = (\sqrt n \, \varphi_{n-1} - \sqrt{n+1} \, \varphi_{n+1})/\sqrt 2$, cả hai có bình phương chuẩn $\frac{n + (n + 1)}{2} = n + \frac12$. Tích là $(n + \frac12)^2 \ge \frac14$, với dấu bằng chỉ khi $n = 0$. Với phép biến đổi Fourier của @thm:uncp-heisenberg, $\hat{f'}(\xi) = 2\pi i \xi \hat f(\xi)$, nên $\lVert f' \rVert = 2\pi \lVert \xi \hat f \rVert$. Khi đó @thm:uncp-heisenberg, $\lVert x f \rVert \lVert \xi \hat f \rVert \ge \frac{1}{4\pi} \lVert f \rVert^2$, trở thành $\lVert x f \rVert \lVert f' \rVert \ge \frac12$ với $f$ đơn vị. Đẳng thức xảy ra với các hàm Gauss, và $\varphi_0$ là một hàm như thế.
 :::
 
 ::: solution exr:schr-harmonic-dimension
@@ -102,7 +102,7 @@ Ta có $\Delta p = \sum_k \big( x_3^k \Delta' p_k + k(k - 1) x_3^{k-2} p_k \big)
 ::: solution exr:schr-ground-state
 Đặt $\Phi = r^{\ell + 1} e^{-\kappa r}$, nên $u = \Phi v$. Khi đó $u'^2 = \Phi^2 v'^2 + \Phi \Phi' (v^2)' + \Phi'^2 v^2$, và tích phân từng phần cho $\int u'^2 = \int \Phi^2 v'^2 - \int (\Phi''/\Phi) u^2$. Ở đây
 $$ \frac{\Phi''}{\Phi} = \Big( \frac{\ell + 1}{r} - \kappa \Big)^2 - \frac{\ell + 1}{r^2} = \frac{\ell(\ell + 1)}{r^2} - \frac{2\kappa(\ell + 1)}{r} + \kappa^2 , $$
-và $2\kappa(\ell + 1) = 1$, từ đó có đồng nhất thức. Vậy dạng ít nhất là $-\kappa^2 \lVert u \rVert^2$. Lấy $v = \eta(r/R)(1 - \eta(r/\varepsilon))$ với $\eta = 1$ trên $[0, 1]$ và $0$ trên $[2, \infty)$. Khi đó $\int \Phi^2 v'^2 \le C(\varepsilon^{2\ell + 1} + R^{2\ell + 1} e^{-2\kappa R}) \to 0$, nên đáy là $-\kappa^2$. Với $f = \sum_{\ell, m} r^{-1} u_{\ell m} Y_{\ell m}$, một tổng hữu hạn với $u_{\ell m} \in C_c^\infty(0, \infty)$, @prop:schr-radial-reduction cho $\langle f, H f \rangle = \sum \langle u_{\ell m}, \tau_\ell u_{\ell m} \rangle$. Vì $\tau_\ell$ là thực nên phần thực và phần ảo cộng lại với nhau, và tổng ít nhất là $-\sum_\ell \frac{1}{4(\ell + 1)^2} \lVert u_{\ell m} \rVert^2 \ge -\frac14 \lVert f \rVert^2$.
+và $2\kappa(\ell + 1) = 1$, từ đó có đồng nhất thức. Vậy dạng ít nhất là $-\kappa^2 \lVert u \rVert^2$. Lấy $v = \eta(r/R)(1 - \eta(r/\varepsilon))$ với $\eta = 1$ trên $[0, 1]$ và $0$ trên $[2, \infty)$. Khi đó $\int \Phi^2 v'^2 \le C(\varepsilon^{2\ell + 1} + R^{2\ell + 1} e^{-2\kappa R}) \to 0$, nên đáy là $-\kappa^2$. Với $f = \sum_{\ell, m} r^{-1} u_{\ell m} Y_{\ell m}$, một tổng hữu hạn với $u_{\ell m} \in C_c^\infty(0, \infty)$, @prop:schr-radial-reduction cho $\langle f, H f \rangle = \sum \langle u_{\ell m}, \tau_\ell u_{\ell m} \rangle$. Vì $\tau_\ell$ là thực nên phần thực và phần ảo cộng lại với nhau, và tổng ít nhất là $-\sum_{\ell, m} \frac{1}{4(\ell + 1)^2} \lVert u_{\ell m} \rVert^2 \ge -\frac14 \lVert f \rVert^2$.
 :::
 
 ::: solution exr:schr-laguerre
@@ -111,7 +111,7 @@ và $2\kappa(\ell + 1) = 1$, từ đó có đồng nhất thức. Vậy dạng �
 $$ u_{20} = \tfrac14 r (1 - \tfrac r4) e^{-r/4} , \quad u_{21} = \tfrac{1}{16\sqrt 3} r^2 e^{-r/4} , $$
 $$ u_{30} = \tfrac{1}{3\sqrt 6} r (1 - \tfrac r3 + \tfrac{r^2}{54}) e^{-r/6} , \quad u_{31} = \tfrac{1}{27\sqrt 3} r^2 (1 - \tfrac{r}{12}) e^{-r/6} , \quad u_{32} = \tfrac{1}{324\sqrt{15}} r^3 e^{-r/6} . $$
 Để kiểm tra tính trực giao, $(1 - \frac r4)(1 - \frac r3 + \frac{r^2}{54}) = 1 - \frac{7r}{12} + \frac{11 r^2}{108} - \frac{r^3}{216}$, và với $q = \frac{12}{5}$, $\int_0^\infty r^2 (\cdots) e^{-5r/12} \, dr = q^3 (2 - \frac72 q + \frac{22}{9} q^2 - \frac59 q^3) = q^3 (2 - 8.4 + 14.08 - 7.68) = 0$.
-3. Hàm $u_{30}$ bằng không khi $r^2 - 18r + 54 = 0$, tại $r = 9 \pm 3\sqrt 3 \approx 3.80$ và $14.20$, và $u_{31}$ bằng không tại $r = 12$. Đây là các không điểm trong hình (b) của @fig:schr-hydrogen.
+3. Hàm $u_{30}$ bằng không khi $r^2 - 18r + 54 = 0$, tại $r = 9 \pm 3\sqrt 3 \approx 3.80$ và $14.20$, và $u_{31}$ bằng không tại $r = 12$. Đây là các không điểm trong phần (b) của @fig:schr-hydrogen.
 :::
 
 ::: solution exr:schr-mean-values
