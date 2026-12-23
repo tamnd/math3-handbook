@@ -18,7 +18,7 @@ Each subgroup of $\mathrm{GL}(n, \mathbb{Z})$ is residually finite.
 Let $A \ne I$ be in $\mathrm{GL}(n, \mathbb{Z})$. Choose an integer $m$ larger than the absolute values of all entries of $A - I$. Reduction modulo $m$ is a homomorphism to the finite group $\mathrm{GL}(n, \mathbb{Z}/m)$. Some entry of $A - I$ is not $0$, so it is not $0$ modulo $m$, and $A$ does not go to $I$.
 :::
 
-So $\mathbb{Z}^n$ and $H(\mathbb{Z})$ are residually finite. For $BS(1, 2)$ reduce the maps $u \mapsto 2^ku + d$ modulo a large odd prime. For $L_2$ let the street close to a circle with many lamps. Malcev proved that each finitely generated group of matrices over any field is residually finite [@malcev1940]. We do not use this. The group must be finitely generated, as @exr:wmet-rationals shows.
+So $\mathbb{Z}^n$ and $H(\mathbb{Z})$ are residually finite. For $BS(1, 2)$ reduce the maps $u \mapsto 2^ku + d$ modulo a large odd prime. For $L_2$ let the street close to a circle with many lamps. Malcev proved that each finitely generated group of matrices over any field is residually finite [@malcev1940]. We do not use this. The group must be finitely generated: the matrices $\begin{pmatrix} 1 & q \\ 0 & 1 \end{pmatrix}$ with $q \in \mathbb{Q}$ form a group isomorphic to $\mathbb{Q}$, which is not residually finite (@exr:wmet-rationals).
 
 ::: proposition prop:wmet-free-residual (Free groups)
 Each free group $F(S)$ is residually finite.

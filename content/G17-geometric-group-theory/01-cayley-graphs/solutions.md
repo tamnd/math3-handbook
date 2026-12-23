@@ -33,7 +33,7 @@ title: Solutions
 ::: answer chk:wmet-dehn
 1. $2$. By @eq:wmet-commutator-powers two relators are enough. In the proof of @prop:wmet-area-square the word goes to $Z^2$, so one is not enough.
 2. $k$, for $k \ge 0$. In the free group $\langle a \rangle$ a product of $N$ conjugates of $a^{\pm 3}$ is $a^{3j}$ with $|j| \le N$.
-3. Yes, by @thm:wmet-word-problem with $f = \delta$.
+3. Yes, by @thm:wmet-word-problem with $f(n) = 5n + 3$.
 :::
 
 ::: answer chk:wmet-index
@@ -141,7 +141,7 @@ The program in `examples/G17/cayley/` uses @alg:wmet-ball with the normal form $
 | $x, y$ | 1 | 4 | 12 | 36 | 82 | 164 | 294 | 476 | 724 | 1052 |
 | $x, y, z$ | 1 | 6 | 22 | 54 | 106 | 190 | 318 | 502 | 754 | 1086 |
 
-The second list is larger from length $1$ on, since $z$ is a new short cut, but the ratio falls from $\frac{6}{4}$ to $\frac{1086}{1052} \approx 1.03$. Since $|z| = 4$ for $x$ and $y$, @prop:wmet-change-generators gives $C = 4$. For the balls $b$ of the first list and $b'$ of the second this means $b(n) \le b'(n) \le b(4n)$. For example the balls of radius $2$ have $17$ and $29$ elements, and $b(8) = 1793$.
+The second list is larger from length $1$ on, since $z$ is a new short cut, but the ratio is largest at length $2$, where it is $\frac{22}{12} \approx 1.83$, and then it falls to $\frac{1086}{1052} \approx 1.03$. Since $|z| = 4$ for $x$ and $y$, @prop:wmet-change-generators gives $C = 4$. For the balls $b$ of the first list and $b'$ of the second this means $b(n) \le b'(n) \le b(4n)$. For example the balls of radius $2$ have $17$ and $29$ elements, and $b(8) = 1793$.
 :::
 
 ::: solution exr:wmet-lean-heisenberg

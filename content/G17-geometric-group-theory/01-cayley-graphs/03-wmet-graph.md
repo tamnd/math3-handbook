@@ -12,7 +12,7 @@ If $s$ has order $2$, then $e_{g,s}$ goes from $g$ to $gs$, and $e_{gs,s}$ goes 
 
 A walk along $e_{g,s}$ multiplies by $s$ from the right, and a walk back by $s^{-1}$. So a word $w = x_1 \cdots x_k$ and a vertex $g$ give an edge path from $g$ through $gx_1$, $gx_1x_2$ and so on to $gw$. We say that this path *reads* $w$. Since $S$ generates $G$, the graph is connected (@prop:cos-cayley-connected).
 
-Give each edge the length $1$. The distance $d(p, q)$ of two points of $\mathrm{Cay}(G, S)$ is the least length of a path from $p$ to $q$ that is made of finitely many edges and pieces of edges. The least length exists, since the path leaves the edge of $p$ through one of its ends, follows an edge path, and enters the edge of $q$ through an end. This distance is a metric: paths can be reversed and joined.
+Give each edge the length $1$. The distance $d(p, q)$ of two points of $\mathrm{Cay}(G, S)$ is the least length of a path from $p$ to $q$ that is made of finitely many edges and pieces of edges. The least length exists, since the path either stays in one edge, or it leaves the edge of $p$ through one of its ends, follows an edge path, and enters the edge of $q$ through an end. This distance is a metric: paths can be reversed and joined.
 
 ::: definition def:wmet-geodesic-space (Geodesic space)
 Let $(X, d)$ be a metric space. A *geodesic* from $p$ to $q$ in $X$ is a map $c \colon [0, L] \to X$ with $c(0) = p$, $c(L) = q$ and $d(c(s), c(t)) = |s - t|$ for all $s, t \in [0, L]$. The space $X$ is a **geodesic metric space** if each two of its points are joined by a geodesic.

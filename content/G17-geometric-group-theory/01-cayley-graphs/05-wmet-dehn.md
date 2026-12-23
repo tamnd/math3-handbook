@@ -38,7 +38,7 @@ So $x^3y^3x^{-3}y^{-3}$ has area $9$. The lower bound comes from a larger group,
 ::: definition def:wmet-dehn-function (Dehn function)
 The **Dehn function** of the presentation is the function $\delta$ for which $\delta(n)$ is the largest area of a word $w$ in $S$ with $\ell(w) \le n$ and $w = 1$ in $G$.
 
-For functions $f, g \colon \mathbb{N} \to [0, \infty)$ we write $f \preceq g$ if there is a constant $C \ge 1$ with $f(n) \le C g(Cn + C) + Cn + C$ for all $n$.
+For functions $f, g \colon \mathbb{N} \to [0, \infty)$ we write $f \preceq g$ if there is an integer $C \ge 1$ with $f(n) \le C g(Cn + C) + Cn + C$ for all $n$.
 :::
 
 The maximum is over finitely many words. The linear term in the relation $\preceq$ is needed. The presentations $\langle a \mid \varnothing \rangle$ and $\langle a, b \mid b \rangle$ both give $\mathbb{Z}$. The first has $\delta = 0$. In the second the word $b^n$ has area $n$, since the homomorphism to $\mathbb{Z}$ that counts the letters $b$ sends each conjugate of $b^{\pm 1}$ to $\pm 1$.
@@ -53,7 +53,7 @@ By symmetry it is enough to show $\delta \preceq \delta'$. Take homomorphisms $\
 Let $w = x_1 \cdots x_n$ be a word in $S$ with $w = 1$ in $G$. Then $\alpha(w)$ has length at most $Ln$, so it is a product of at most $\delta'(Ln)$ conjugates of elements $q^{\pm 1}$. Apply $\beta$: the word $\beta(\alpha(w))$ has area at most $A \delta'(Ln)$. Now compare it with $w$. We have $\beta(\alpha(x_i)) = x_ic_i$, where $c_i$ has area at most $A$ by the rules for the area. In the product $x_1c_1x_2c_2 \cdots x_nc_n$ move the $c_i$ to the left. Each becomes a conjugate, so $\beta(\alpha(w)) = c_1' \cdots c_n' w$ with $\operatorname{Area}(c_i') \le A$. So $\operatorname{Area}(w) \le A \delta'(Ln) + An$. Since $\delta'$ is increasing, $C = \max(A, L, 1)$ is the constant that we need.
 :::
 
-The Dehn function of $\mathbb{Z}^2$ grows like $n^2$. By @prop:wmet-area-square $\delta(4n) \ge n^2$. On the other side, a word of length $n$ that names $1$ can be sorted with at most $n^2$ exchanges of neighbouring letters, and each exchange costs one relator. Chapter 4 shows that the groups with a linear Dehn function are the hyperbolic groups.
+The Dehn function of $\mathbb{Z}^2$ grows like $n^2$. By @prop:wmet-area-square $\delta(4n) \ge n^2$. On the other side, a word of length $n$ that names $1$ can be sorted with at most $n^2$ exchanges of neighbouring letters, and each exchange costs one relator. Chapter 4 shows that hyperbolic groups have a linear Dehn function, and it states the converse.
 
 ## The word problem
 
@@ -68,6 +68,8 @@ We may assume that $w$ is reduced. Take a product with $N$ factors and draw it i
 
 Now each edge lies on a face or on the outside, so there are at most $E = MN + n$ edges. We take the figure apart. If there is a face, some edge $x$ of a face lies on the outside. Let the outside word be $pxq$, and let the boundary of the face read $xv$ from the start of $x$. Then $pxq = p(xv)p^{-1} \cdot pv^{-1}q$ in $F(S)$. Delete the edge $x$ and the face. The figure that is left is connected, it has one face less, and its outside word is $pv^{-1}q$. When no face is left, the figure is a tree and its outside word is $1$ in $F(S)$. So $w$ is a product of at most $N$ conjugates $p(xv)p^{-1}$. The word $p$ runs along the outside, which passes each edge at most twice, so $\ell(p) \le 2E$. The word $xv$ is a relator or its inverse, read from another starting point. This changes $p$ by at most $M$ letters, and $2E + M \le 2n + 3MN$. The number of factors is $N$, since $N$ is the area.
 :::
+
+A function $f \colon \mathbb{N} \to \mathbb{N}$ is *computable* if an algorithm finds $f(n)$ from $n$.
 
 ::: theorem thm:wmet-word-problem (Word problem and Dehn function)
 Let $\langle S \mid R \rangle$ be a finite presentation with the Dehn function $\delta$. The word problem of $\langle S \mid R \rangle$ is solvable exactly if there is a computable function $f \colon \mathbb{N} \to \mathbb{N}$ with $\delta(n) \le f(n)$ for all $n$.
@@ -84,5 +86,5 @@ By the theorem of Novikov and Boone some finite presentation has an unsolvable w
 ::: check chk:wmet-dehn
 1. What is the area of $x^2 y x^{-2} y^{-1}$ in $\langle x, y \mid [x, y] \rangle$?
 2. In $\langle a \mid a^3 \rangle$, what is the area of $a^{3k}$?
-3. A presentation has the Dehn function $\delta(n) = 5n + 3$. Is its word problem solvable?
+3. The Dehn function of a presentation satisfies $\delta(n) \le 5n + 3$ for all $n$. Is its word problem solvable?
 :::

@@ -19,7 +19,7 @@ The balls of radius $3$ about $1$ in two Cayley graphs, with edges from $g$ to $
 :::
 
 ::: example ex:wmet-first-balls (The balls of the plane and of the free group)
-In $\mathbb{Z}^2$ with the generators $(1, 0)$ and $(0, 1)$, the point $(p, q)$ is $|p| + |q|$ steps from $0$. For $k \ge 1$ there are $4k$ points with $|p| + |q| = k$. So at most $n$ steps from $0$ there are $1 + 4(1 + 2 + \dots + n) = 2n^2 + 2n + 1$ points.
+In $\mathbb{Z}^2$ with the generators $(1, 0)$ and $(0, 1)$, the point $(p, q)$ is $|p| + |q|$ steps from $0$. For $k \ge 1$ there are $4k$ points with $|p| + |q| = k$ (@exr:wmet-plane-sphere). So at most $n$ steps from $0$ there are $1 + 4(1 + 2 + \dots + n) = 2n^2 + 2n + 1$ points.
 
 In $F_2$ the elements at $k$ steps from $1$ are the reduced words of length $k$. There are $4 \cdot 3^{k-1}$ of them for $k \ge 1$, since the first letter has $4$ choices and each later letter has $3$. So at most $n$ steps from $1$ there are $1 + 4(1 + 3 + \dots + 3^{n-1}) = 2 \cdot 3^n - 1$ elements.
 :::

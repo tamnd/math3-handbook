@@ -10,7 +10,7 @@ Let $\langle S \mid R \rangle$ be a presentation of $G$ (@def:pres-presentation)
 
 The path from $g$ that reads a word $w$ ends at $gw$. It closes exactly if $w = 1$ in $G$, that is, if $w \in \langle\langle R \rangle\rangle$. This does not depend on $g$. So each relator $r \in R$ gives a loop at each vertex $g$.
 
-Recall the *presentation complex* $K$ from @thm:svk-every-group. It has one vertex $x_0$, one circle for each letter $s \in S$, and one disc for each $r \in R$, attached along the loop $\varphi_r$ that reads $r$. Its fundamental group is $F(S)/\langle\langle R \rangle\rangle \cong G$.
+We call the space of @thm:svk-every-group the *presentation complex* $K$. It has one vertex $x_0$, one circle for each letter $s \in S$, and one disc for each $r \in R$, attached along the loop $\varphi_r$ that reads $r$. Its fundamental group is $F(S)/\langle\langle R \rangle\rangle \cong G$.
 
 ::: definition def:wmet-cayley-complex (Cayley complex)
 The **Cayley complex** $X$ of the presentation $\langle S \mid R \rangle$ is made from the Cayley graph of $G$ and $S$ by attaching one disc $D_{g,r}$ for each pair $(g, r)$ with $g \in G$ and $r \in R$. The boundary circle of $D_{g,r}$ is cut into $\ell(r)$ equal arcs, and it runs along the path from $g$ that reads $r$, one arc for each letter.

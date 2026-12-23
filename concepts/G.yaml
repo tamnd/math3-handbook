@@ -10833,7 +10833,7 @@
     en: [word lengths]
   home: G17/01-cayley-graphs/02-wmet-length
   prerequisites: [subgroup-generated, group-presentation]
-  mathlib: none
+  mathlib: Group.Generators.wordLength
 - id: word-metric
   term:
     en: word metric
@@ -10843,7 +10843,7 @@
     vi: [các mêtric từ]
   home: G17/01-cayley-graphs/02-wmet-length
   prerequisites: [word-length, metric-space]
-  mathlib: none
+  mathlib: Group.Generators.normedGroup
 - id: geodesic-metric-space
   term:
     en: geodesic metric space
