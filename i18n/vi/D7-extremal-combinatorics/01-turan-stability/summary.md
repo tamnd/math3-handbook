@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D7-extremal-combinatorics/01-turan-stability/summary.md
-source_hash: "435bfc9f"
+source_hash: "89c724b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,10 +21,10 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $e(G)$ | số cạnh của một đồ thị G; $e(V_i)$ đếm các cạnh nằm bên trong một tập | @sec:tstb-furedi |
-| $k_s(G)$ | số đồ thị con đầy đủ trên s đỉnh | @sec:tstb-supersaturation |
-| $N(v)$ | lân cận của đỉnh v | @sec:tstb-supersaturation |
-| $T_r(n)$ | đồ thị Turán có r phần trên n đỉnh | @sec:tstb-supersaturation |
-| $t_r(n)$ | số cạnh của đồ thị Turán | @sec:tstb-majorization |
-| $t(v)$ | số tam giác chứa đỉnh v | @sec:tstb-stability |
-| $\delta(G)$ | bậc nhỏ nhất của một đồ thị G | @sec:tstb-minimum-degree |
+| $e(G)$ | số cạnh của đồ thị $G$; $e(V_i)$ đếm các cạnh nằm bên trong tập $V_i$ | @sec:tstb-furedi |
+| $k_s(G)$ | số đồ thị con đầy đủ trên $s$ đỉnh | @sec:tstb-supersaturation |
+| $N(v)$ | lân cận của đỉnh $v$ | @sec:tstb-supersaturation |
+| $T_r(n)$ | đồ thị Turán có $r$ phần trên $n$ đỉnh | @sec:tstb-supersaturation |
+| $t_r(n)$ | số cạnh của đồ thị Turán $T_r(n)$ | @sec:tstb-majorization |
+| $t(v)$ | số tam giác chứa đỉnh $v$ | @sec:tstb-stability |
+| $\delta(G)$ | bậc nhỏ nhất của đồ thị $G$ | @sec:tstb-minimum-degree |

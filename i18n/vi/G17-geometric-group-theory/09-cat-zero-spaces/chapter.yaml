@@ -1,0 +1,9 @@
+title: "Không gian CAT(0) và các nhóm tác động lên chúng"
+budget: 27
+concepts: [cat-zero-space, cn-inequality, circumcentre-cat-zero, link-condition, translation-length, semisimple-isometry, flat-strip-theorem, flat-torus-theorem, cat-zero-group]
+figures: [g17-catz-opening, g17-catz-cn, g17-catz-centre, g17-catz-cones, g17-catz-links, g17-catz-axis, g17-catz-strip, g17-catz-torus]
+sources: [alexandrov1951, bruhattits1972, gromollwolf1971, lawsonyau1972, gromov1987, alexanderbishop1990, gersten1994, kapovichleeb1996, piggottruanewalsh2010, haettelkielakschwer2016, jeong2023, openai2026f, gardam2021, bridsonhaefliger1999, drutukapovich2018, mathlib2026]
+source: content/G17-geometric-group-theory/09-cat-zero-spaces/chapter.yaml
+source_hash: "9ec944c5"
+translator: agent
+reviewed_by: ""
