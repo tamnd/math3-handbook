@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ bạn có thể tính độ cong của một đa tạp Riemann, và bạn biết nhiều cách mà độ cong kiểm soát toàn bộ không gian. Bạn biết độ cong Ricci dương làm gì với nhóm cơ bản, và độ cong thiết diện không dương làm gì với phủ phổ dụng. Bạn có thể so sánh một tam giác với một tam giác trong một không gian mô hình, và liệt kê các không gian có độ cong không đổi. Bạn đã thấy ba phương pháp để đi từ nhỏ đến lớn: các trường Jacobi, biến phân bậc hai và công thức Bochner. Các kỹ năng này mở ra nhiều con đường.
+Giờ bạn có thể tính độ cong của một đa tạp Riemann, và bạn biết nhiều cách mà độ cong kiểm soát toàn bộ không gian. Bạn biết độ cong Ricci dương làm gì với nhóm cơ bản, và độ cong thiết diện không dương làm gì với phủ phổ dụng. Bạn có thể so sánh một tam giác với một tam giác trong một không gian mô hình, và liệt kê các không gian có độ cong hằng. Bạn đã thấy ba phương pháp để đi từ nhỏ đến lớn: các trường Jacobi, biến phân bậc hai và công thức Bochner. Các kỹ năng này mở ra nhiều con đường.
 
 ## G11 Các lớp đặc trưng
 

@@ -2632,6 +2632,7 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+
 # T3 Analytic Number Theory, Chapter 5
 - id: prime-number-theorem-progressions
   term:
@@ -2733,3 +2734,109 @@
     vi: [công thức tường minh của Riemann]
   home: T3/07-explicit-formula/05-anxf-explicit
   prerequisites: [perron-formula, chebyshev-function, riemann-zeta-function]
+
+# T5 Local Fields, Chapter 1
+- id: valued-field
+  term:
+    en: valued field
+    vi: trường định giá
+  forms:
+    en: [valued fields]
+    vi: [các trường định giá]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field]
+- id: place-of-field
+  term:
+    en: place of a field
+    vi: chỗ của một trường
+  forms:
+    en: [places of a field]
+    vi: [các chỗ của một trường]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field, valued-field]
+- id: residue-field-valued
+  term:
+    en: residue field of a valued field
+    vi: trường thặng dư của một trường định giá
+  forms:
+    en: [residue fields of valued fields]
+    vi: [các trường thặng dư của trường định giá]
+  home: T5/01-absolute-values/04-labs-valuation
+  prerequisites: [valued-field, valuation-ring]
+- id: weak-approximation-theorem
+  term:
+    en: weak approximation theorem
+    vi: định lý xấp xỉ yếu
+  forms:
+    en: [weak approximation]
+    vi: [xấp xỉ yếu]
+  home: T5/01-absolute-values/05-labs-approximation
+  prerequisites: [place-of-field]
+  mathlib: AbsoluteValue.denseRange_algebraMap_pi
+- id: gauss-norm
+  term:
+    en: Gauss norm
+    vi: chuẩn Gauss
+  forms:
+    en: [Gauss norms]
+    vi: [các chuẩn Gauss]
+  home: T5/01-absolute-values/07-labs-gauss-norm
+  prerequisites: [valued-field, polynomial-content]
+  mathlib: Polynomial.gaussNorm
+- id: ostrowski-complete-fields
+  term:
+    en: Ostrowski's theorem on complete fields
+    vi: định lý Ostrowski về các trường đầy đủ
+  forms:
+    en: [theorem of Ostrowski on complete fields]
+    vi: [định lý Ostrowski cho trường đầy đủ]
+  home: T5/01-absolute-values/08-labs-archimedean
+  prerequisites: [valued-field, completion, ostrowski-theorem]
+# T5 Local Fields, Chapter 2
+- id: uniformizer-expansion
+  term:
+    en: expansion in a uniformizer
+    vi: khai triển theo phần tử đơn trị hóa
+  forms:
+    en: [expansions in a uniformizer, expansion in the uniformizer]
+    vi: [các khai triển theo phần tử đơn trị hóa]
+  home: T5/02-completions/04-lcmp-expansion
+  prerequisites: [uniformizer, completion, p-adic-expansion]
+- id: formal-laurent-series
+  term:
+    en: formal Laurent series
+    vi: chuỗi Laurent hình thức
+  forms:
+    en: [field of formal Laurent series]
+    vi: [trường các chuỗi Laurent hình thức]
+  home: T5/02-completions/05-lcmp-laurent
+  prerequisites: [adic-completion, discrete-valuation]
+  mathlib: LaurentSeries
+- id: local-field
+  term:
+    en: local field
+    vi: trường địa phương
+  forms:
+    en: [local fields]
+    vi: [các trường địa phương]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [locally-compact, discrete-valuation, finite-field, completion]
+  mathlib: IsNonarchimedeanLocalField
+- id: normalized-absolute-value
+  term:
+    en: normalized absolute value
+    vi: giá trị tuyệt đối chuẩn hóa
+  forms:
+    en: [normalized absolute values]
+    vi: [các giá trị tuyệt đối chuẩn hóa]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [local-field, absolute-value-on-field]
+- id: global-field
+  term:
+    en: global field
+    vi: trường toàn cục
+  forms:
+    en: [global fields]
+    vi: [các trường toàn cục]
+  home: T5/02-completions/08-lcmp-global
+  prerequisites: [number-field, finite-field]

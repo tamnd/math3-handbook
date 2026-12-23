@@ -142,6 +142,8 @@ symbols:
     concept: vector-length
     volume: A1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm of a polynomial for the radius 1, the largest size of a coefficient
       - scope: A1/13-svd
         meaning: the spectral norm of a matrix, its largest singular value
       - scope: N2
@@ -387,6 +389,8 @@ symbols:
         meaning: the normal law with a given mean and variance
       - scope: T3/07-explicit-formula
         meaning: 'the number of nontrivial zeros up to a height, as N(T) for zeta(s) and N(T, \chi) for L(s, \chi)'
+      - scope: N13/10-oscillatory-integrals
+        meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -823,6 +827,8 @@ symbols:
         meaning: 'the quadratic form of the Klein quadric in the Plücker coordinates of a line'
       - scope: N11/11-quasilinear-equations
         meaning: a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu
+      - scope: N13/10-oscillatory-integrals
+        meaning: a sum of squares of the coordinates with signs
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1262,6 +1268,8 @@ symbols:
         meaning: the order of the moment in the Kolmogorov-Chentsov condition
       - scope: N11/04-l2-regularity
         meaning: the exponent pi/omega of the corner function in a sector with the angle omega
+      - scope: N13/12-kakeya
+        meaning: the ratio of the heart to the triangle in one step of the tree of Perron
 
   # S22 Chapter 11
 
@@ -1352,6 +1360,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: T5
+        meaning: the absolute value of an element x of a valued field
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
         scope: F1
       - meaning: the number of elements of a finite set, as |A|; for a real number it is the absolute value
@@ -2663,6 +2673,8 @@ symbols:
         meaning: the deficiency subspaces K_+ = ker(A* - i) and K_- = ker(A* + i) of a symmetric operator A
       - scope: G13/10-smooth-morphisms
         meaning: 'a canonical divisor K_X of a smooth scheme over a field'
+      - scope: T5/02-completions
+        meaning: the completion of a field K at a place v, as K_v
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -3025,6 +3037,8 @@ symbols:
         meaning: a stopping time
       - scope: G7/09-blowing-up
         meaning: the map of a blow-up onto the variety that is blown up
+      - scope: N13
+        meaning: the surface measure on a hypersurface
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -3559,6 +3573,8 @@ symbols:
     concept: box
     volume: N2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the valuation of an element x of a nonarchimedean valued field, minus the logarithm of its size
       - scope: A7/10-valuations-dedekind
         meaning: the value of a nonzero element of a field under a valuation v, with v(0) = \infty
   - latex: '\int_{.} .'
@@ -4326,6 +4342,8 @@ symbols:
     concept: multiplicative-order
     volume: T1
     local:
+      - scope: T5/01-absolute-values
+        meaning: the exponent of an irreducible polynomial P in a rational function f, as ord_P(f), and the order of f at infinity
       - scope: G7/06-plane-curves
         meaning: the order of a function or a form G at a smooth point p of a curve, as ord_p(G)
       - scope: G7/07-bezout-theorem
@@ -5740,6 +5758,8 @@ symbols:
         meaning: the objective of the lasso, F(b) = ||y - X b||^2/(2n) + lambda ||b||_1
       - scope: N9/10-conservation-laws
         meaning: the flux between two cells with the values a and b
+      - scope: N13/10-oscillatory-integrals
+        meaning: the integral of e^{it^2} over [0, u], as F(u)
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -5812,6 +5832,8 @@ symbols:
         meaning: the ideal of the polynomials that vanish at every point of a set X in affine n-space, as I(X)
       - scope: T2/04-ramification
         meaning: the inertia group of a prime P in a Galois extension, as I(P)
+      - scope: N13/10-oscillatory-integrals
+        meaning: the oscillatory integral with the parameter lambda, as I(lambda)
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
@@ -5828,6 +5850,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: T5/01-absolute-values
+        meaning: the closed disc with center a and radius r in a valued field, as D(a, r)
       - scope: F7/12-lean-kernel
         meaning: the axioms of a declaration d of Lean, the axioms that its closure under dependencies uses
       - scope: C5/07-k-means
@@ -8493,6 +8517,8 @@ symbols:
         meaning: the I-adic completion of a module M, as \hat{M}
       - scope: P4/09-gaussian-processes
         meaning: the mean \hat m_y and the covariance \hat K of a process given its noisy values
+      - scope: T5/02-completions
+        meaning: the completion of a field K with an absolute value, as \hat K
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -8650,6 +8676,8 @@ symbols:
     local:
       - scope: N8
         meaning: the Abel mean of the Fourier series of f, the convolution P_r * f with the Poisson kernel
+      - scope: N13/10-oscillatory-integrals
+        meaning: the mean of f over the sphere with the center x and the radius r
   - latex: 'Mf'
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
@@ -8959,6 +8987,8 @@ symbols:
     concept: imaginary-quadratic-order
     volume: T4
     local:
+      - scope: T5
+        meaning: the valuation ring of a nonarchimedean valued field K, the elements of size at most 1, as \mathcal{O}_K
       - scope: T2/11-p-adic-numbers
         meaning: the closed unit ball of the completion of a number field K at a prime p, the integral closure of Z_p in it
       - scope: G13
@@ -10314,6 +10344,8 @@ symbols:
     meaning: the number of vertices of a graph H, as v_H
     volume: D4
     local:
+      - scope: T5
+        meaning: the discrete valuation of a field K with the value group Z, as v_K
       - scope: C8/10-liouville-arnold
         meaning: a basis vector v_j of the stabilizer, a discrete subgroup of R^n
       - scope: A9
@@ -10365,12 +10397,16 @@ symbols:
     concept: positive-definite-kernel
     volume: C5
     local:
+      - scope: T5/01-absolute-values
+        meaning: the field of the Laurent series over a field k with finitely many negative exponents, as k((t))
       - scope: A7/02-localization
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: A7/12-flatness
         meaning: the residue field of a prime p, A_p/pA_p
       - scope: G7
         meaning: the function field of an irreducible variety X over k
+      - scope: T5
+        meaning: the field of the formal Laurent series over a field k, as k((t))
   - latex: '\mathcal{H}_{.}'
     meaning: the reproducing kernel Hilbert space of a kernel k, as H_k
     concept: reproducing-kernel-hilbert-space
@@ -10632,6 +10668,8 @@ symbols:
     local:
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
+      - scope: T5
+        meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -10888,6 +10926,8 @@ symbols:
         meaning: the space of the scale j
       - scope: N13/05-littlewood-paley
         meaning: the smooth partial sum of a Fourier series at the frequencies up to 2^j
+      - scope: N13/12-kakeya
+        meaning: the vertex of the thin triangle T_j of a tree of Perron
   # D5 Coding Theory, Chapter 7
   - latex: '\operatorname{RS}_q[n, k]'
     meaning: the Reed-Solomon code with n points and dimension k over F_q
@@ -11455,6 +11495,9 @@ symbols:
     meaning: the supremum norm of a holomorphic vector or matrix function on the polydisc of radius r
     concept: cauchy-kovalevskaya-theorem
     volume: N9
+    local:
+      - scope: T5/01-absolute-values
+        meaning: the Gauss norm for the radius r, the largest size of a term of a polynomial when x has the size r
   # N9 Partial Differential Equations, Chapter 2
   - latex: 'J_t'
     meaning: the Jacobian determinant det D phi_t of the flow of a vector field
@@ -11556,6 +11599,14 @@ symbols:
     meaning: the size-biased law k p_k / m of the offspring distribution
     concept: size-biased-law
     volume: P4
+  # T5 Local Fields, Chapter 1
+  - latex: 'D^{-}(., .)'
+    meaning: the open disc with center a and radius r in a valued field, as D^-(a, r)
+    volume: T5
+  - latex: '\mathfrak{m}_K'
+    meaning: the maximal ideal of the valuation ring of a nonarchimedean valued field K, the elements of size less than 1
+    concept: valued-field
+    volume: T5
   # A7 Commutative Algebra, Chapter 10
   - latex: 'v_{\mathfrak{p}}(.)'
     meaning: the exponent of a nonzero prime p of a Dedekind domain in a nonzero element or fractional ideal, the discrete valuation with the ring A_p
@@ -12088,6 +12139,9 @@ symbols:
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
     volume: C6
+    local:
+      - scope: N13/11-restriction
+        meaning: the restriction of the Fourier transform of f to a surface
   - latex: '\theta^\perp'
     meaning: 'the direction (-sin phi, cos phi) of the lines at the angle phi of the Radon transform'
     concept: radon-transform
@@ -12538,6 +12592,51 @@ symbols:
   - latex: '\delta_\varphi'
     meaning: the displacement x -> d(x, phi(x)) of an isometry phi
     concept: axial-isometry
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 9
+  - latex: 'M_k^2'
+    meaning: the model plane of curvature k, the complete simply connected surface with constant curvature k
+    concept: geodesic-hinge
+    volume: G8
+  - latex: 'D_k'
+    meaning: the diameter of the model plane of curvature k, pi/sqrt(k) for k > 0 and infinity otherwise
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\mathrm{cs}_k'
+    meaning: the derivative of the function sn_k
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\mathrm{md}_k'
+    meaning: the integral of the function sn_k from 0
+    concept: hessian-comparison-theorem
+    volume: G8
+  - latex: '\operatorname{side}_k(a, b, \alpha)'
+    meaning: the distance of the ends of a hinge in the model plane of curvature k with the sides a and b and the angle \alpha
+    concept: geodesic-hinge
+    volume: G8
+  - latex: '\angle_k(a, b, c)'
+    meaning: the angle opposite the side c in the triangle of the model plane of curvature k with the sides a, b, c
+    concept: toponogov-theorem
+    volume: G8
+  - latex: '\Gamma_x'
+    meaning: the initial vectors of the shortest geodesics from the point x to a fixed point
+    concept: critical-point-distance-function
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 10
+  - latex: 'M_k^n'
+    meaning: 'the model space of dimension n and constant curvature k'
+    concept: space-form
+    volume: G8
+  - latex: 'T_q'
+    meaning: 'the generator (z_1, z_2) -> (\zeta z_1, \zeta^q z_2) of the group of the lens space L(p, q)'
+    concept: lens-space
+    volume: G8
+  - latex: '\mathcal{I}^*'
+    meaning: 'the group of 120 unit quaternions over the 60 rotations of the icosahedron'
+    concept: poincare-sphere
+    volume: G8
+  - latex: 'K_{a,b}'
+    meaning: 'the flat Klein bottle whose double cover is the rectangular torus with the sides a and b'
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'
@@ -13280,6 +13379,50 @@ symbols:
   - latex: '\mathcal{I}\mathcal{O}_T'
     meaning: the ideal sheaf of the inverse image of a closed subscheme under a morphism from T
     volume: G13
+  # N13 Harmonic Analysis, Chapter 10
+  - latex: 'M_S f'
+    meaning: the spherical maximal function of f
+    concept: spherical-maximal-function
+    volume: N13
+  - latex: '\operatorname{sgn} H'
+    meaning: the signature of an invertible symmetric matrix H, the number of its positive eigenvalues minus the number of its negative ones
+    concept: stationary-phase
+    volume: N13
+  - latex: 'T_\lambda'
+    meaning: the operator with the kernel exp(i lambda phi(x, y)) a(x, y)
+    concept: oscillatory-integral
+    volume: N13
+  - latex: '\sigma^j'
+    meaning: the piece of the surface measure of the sphere at the frequencies of size 2^j
+    concept: spherical-maximal-function
+    volume: N13
+  # N13 Harmonic Analysis, Chapter 11
+  - latex: 'Eg'
+    meaning: the extension of a function g on a surface
+    concept: extension-operator-fourier
+    volume: N13
+  - latex: '\check\mu'
+    meaning: the inverse transform of a measure \mu
+    concept: extension-operator-fourier
+    volume: N13
+  # T5 Local Fields, Chapter 2
+  - latex: '|K^\times|'
+    meaning: the value group of a field K with an absolute value, the group of the numbers |x| with x nonzero in K
+    volume: T5
+  - latex: '\sum_{i \geq m} s_i\pi^i'
+    meaning: the expansion of an element of a complete field in a uniformizer pi, with digits s_i from a set of representatives of the residue field
+    concept: uniformizer-expansion
+    volume: T5
+  - latex: '|x|_K'
+    meaning: the normalized absolute value of a local field K, q^{-v_K(x)} with q the number of elements of the residue field
+    concept: normalized-absolute-value
+    volume: T5
+  - latex: 'U_K'
+    meaning: the group of the units of the ring of integers of a field K with a discrete valuation
+    volume: T5
+  - latex: 'U_K^{(n)}'
+    meaning: the group of the units of the ring of integers that are 1 modulo the n-th power of a uniformizer
+    volume: T5
   # N16 Ergodic Theory, Chapter 3
   - latex: 'A_N f'
     meaning: 'the average of f over the first N points of the orbit of a point'
