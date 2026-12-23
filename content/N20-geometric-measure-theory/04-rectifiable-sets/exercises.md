@@ -57,7 +57,7 @@ Let $E \subset \mathbb{R}^2$ be the union of all circles with rational centers a
 :::
 
 ::: exercise exr:rcfb-projection-length {level=2 compute=true}
-Compute the length of the projection of $F_6$ in the directions $(1, q)$ for $q = 1, \dots, 8$. Besides $q = 2$ there is one $q$ for which the length is the same at all stages up to $6$. Find it, and find the length of the projection of $F$ in this direction.
+Compute the length of the projection of $F_6$ in the directions $(1, q)$ for $q = 1, \dots, 8$. Besides $q = 2$ there is one $q$ for which the length is the same at all stages from $1$ to $6$. Find it, and find the length of the projection of $F$ in this direction.
 :::
 
 ::: exercise exr:rcfb-half {level=2}

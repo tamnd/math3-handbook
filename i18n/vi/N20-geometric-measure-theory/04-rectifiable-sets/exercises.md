@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/exercises.md
-source_hash: "0ad732b5"
+source_hash: "7323ce51"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Cho $E \subset \mathbb{R}^2$ là hợp của mọi đường tròn có tâm hữ
 :::
 
 ::: exercise exr:rcfb-projection-length {level=2 compute=true}
-Tính độ dài của hình chiếu của $F_6$ theo các hướng $(1, q)$ với $q = 1, \dots, 8$. Ngoài $q = 2$ còn có một $q$ mà độ dài như nhau ở mọi bước cho đến bước $6$. Tìm số đó, và tìm độ dài của hình chiếu của $F$ theo hướng này.
+Tính độ dài của hình chiếu của $F_6$ theo các hướng $(1, q)$ với $q = 1, \dots, 8$. Ngoài $q = 2$ còn có một $q$ mà độ dài như nhau ở mọi bước từ $1$ đến $6$. Tìm số đó, và tìm độ dài của hình chiếu của $F$ theo hướng này.
 :::
 
 ::: exercise exr:rcfb-half {level=2}

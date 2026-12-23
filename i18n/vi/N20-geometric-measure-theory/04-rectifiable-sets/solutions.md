@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N20-geometric-measure-theory/04-rectifiable-sets/solutions.md
-source_hash: "9a17433c"
+source_hash: "99b48246"
 translator: agent
 reviewed_by: ""
 ---
@@ -147,7 +147,7 @@ Hàm `Length(6, 1, q)` của gói cho các số sau.
 
 Với $q = 8$, độ dài là $0.7442$ ở mỗi bước từ $1$ đến $6$. Ta tìm hình chiếu của $F$ theo hướng này. Cho $e_j, f_j \in \{0, 1\}$ và $a_j = 3e_j$, $b_j = 3f_j$. Khi đó ta có
 $$ x + 8y = 3 \sum_{j \ge 1} (e_j + 8 f_j) 4^{-j} = 6 f_1 + 3 \sum_{j \ge 1} (e_j + 2 f_{j+1}) 4^{-j} , $$
-vì $8 \cdot 4^{-j} = 2 \cdot 4^{-(j-1)}$. Các chữ số $e_j + 2f_{j+1}$ nhận mọi giá trị trong $\{0, 1, 2, 3\}$, và chúng không phụ thuộc vào $f_1$. Vậy ảnh của $F$ là $[0, 3] \cup [6, 9]$, có độ dài $6$. Hình chiếu có độ dài $\frac{6}{\sqrt{65}} = 0.7442$. Các bước có độ dài ít nhất bằng số này vì $F \subset F_k$, và bước $1$ có độ dài $\frac{24}{4 \sqrt{65}} = \frac{6}{\sqrt{65}}$. Vì các bước giảm dần, mọi bước đều có độ dài này.
+vì $8 \cdot 4^{-j} = 2 \cdot 4^{-(j-1)}$. Các chữ số $e_j + 2f_{j+1}$ nhận mọi giá trị trong $\{0, 1, 2, 3\}$, và chúng không phụ thuộc vào $f_1$. Vậy ảnh của $F$ là $[0, 3] \cup [6, 9]$, có độ dài $6$. Hình chiếu có độ dài $\frac{6}{\sqrt{65}} = 0.7442$. Các bước có độ dài ít nhất bằng số này vì $F \subset F_k$, và bước $1$ có độ dài $\frac{24}{4 \sqrt{65}} = \frac{6}{\sqrt{65}}$. Vì các bước giảm dần, mọi bước từ bước $1$ trở đi đều có độ dài này.
 :::
 
 ::: solution exr:rcfb-half
