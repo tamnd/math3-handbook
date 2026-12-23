@@ -2250,7 +2250,7 @@ D4 Chapter 3 (the second moment method) chose these words. The registry gives ph
 | spread; samples; true value | độ phân tán; mẫu; giá trị thực |
 | 4-set (of vertices); k-set; spans a copy | tập 4 đỉnh; tập $k$ phần tử; sinh ra một bản sao |
 | clique of size k; color class; branch and bound | clique có $k$ đỉnh; lớp màu; nhánh và cận |
-| densest part; dense part; pendant edge | phần đặc nhất; phần đặc; cạnh treo |
+| densest part; dense part; pendant edge | phần dày nhất; phần dày; cạnh treo |
 | small subgraphs; automorphism; overlap | đồ thị con nhỏ; tự đẳng cấu; phần giao |
 | binomial law; normal law; Poisson law | phân phối nhị thức; phân phối chuẩn; phân phối Poisson |
 | central limit theorem; method of moments; Janson inequalities | định lý giới hạn trung tâm; phương pháp mômen; các bất đẳng thức Janson |
@@ -2322,7 +2322,7 @@ D4 Chapter 8 (correlation inequalities) chose these words. The registry gives t�
 |---|---|
 | positively correlated; negatively correlated; gap | tương quan dương; tương quan âm; khoảng chênh |
 | joins; meets (of two families); supermodular | họ các hợp; họ các giao; siêu môđula |
-| intersecting family; maximal intersecting family | họ giao nhau; họ giao nhau cực đại |
+| intersecting family; maximal intersecting family | họ giao nhau; họ giao nhau tối đại |
 | disjoint occurrence; certify; inequality of van den Berg and Kesten | sự xảy ra rời nhau; chứng nhận; bất đẳng thức van den Berg-Kesten |
 | uniform spanning tree; chord; kite | cây khung ngẫu nhiên đều; dây cung; cánh diều |
 | Ising model; positive coupling; distributive lattice; join-irreducible | mô hình Ising; tương tác dương; dàn phân phối; bất khả quy đối với hợp |
