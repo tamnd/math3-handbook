@@ -1,0 +1,12 @@
+key: erdos1964a
+type: article
+authors: [P. Erdős]
+title: On extremal problems of graphs and generalized graphs
+journal: Israel Journal of Mathematics
+volume: 2
+number: 3
+year: 1964
+pages: 183-190
+doi: 10.1007/BF02759942
+open: false
+note: Proves that a k-uniform hypergraph with more than n^{k - 1/t^{k-1}} edges contains the complete k-partite hypergraph with t vertices in each class.

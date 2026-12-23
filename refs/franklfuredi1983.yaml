@@ -1,0 +1,12 @@
+key: franklfuredi1983
+type: article
+authors: [P. Frankl, Z. Füredi]
+title: A new generalization of the Erdős-Ko-Rado theorem
+journal: Combinatorica
+volume: 3
+number: 3-4
+year: 1983
+pages: 341-349
+doi: 10.1007/BF02579190
+open: false
+note: Determines the extremal number of the 3-uniform hypergraph with the edges 123, 124, 345 for many vertices.
