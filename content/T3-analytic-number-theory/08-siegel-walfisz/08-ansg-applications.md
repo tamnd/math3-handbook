@@ -29,7 +29,7 @@ $$ R(n) = \sum_{p < n} \mu(n - p)^2 = \sum_{d < \sqrt n} \mu(d) \; \# \{ p < n :
 *The factor.* The product $S(n)$ is at least the product over all primes, which is $0.373956\dots$ Now $\operatorname{li}(n) \sim \frac{n}{\log n}$, and with $A = 2$ the main term wins for large $n$.
 :::
 
-The factor of $p = 2$ is $\frac12$. So an even number has about twice as many ways as an odd one, before the other primes count. All powers of $10$ have the factor $S(10) = 0.787275$. The number $10^6 + 3$ is a prime, and its factor is $0.373956$. @fig:ansg-prime-squarefree shows all $n \le 2000$.
+The factor of $p = 2$ is $\frac12$. So an even number has about twice as many ways as an odd one, before the other primes count. All powers of $10$ have the factor $S(10) = 0.787275$. The number $10^6 + 3$ is a prime, and its factor is $0.373956$. @fig:ansg-prime-squarefree shows all $n \le 1200$.
 
 | $n$ | $10^3$ | $10^4$ | $10^5$ | $10^6$ | $10^6 + 3$ |
 |---|---|---|---|---|---|
@@ -37,7 +37,7 @@ The factor of $p = 2$ is $\frac12$. So an even number has about twice as many wa
 | $S(n) \operatorname{li}(n)$ | $139.0$ | $980.2$ | $7580.5$ | $61900.7$ | $29402.9$ |
 
 ::: figure fig:ansg-prime-squarefree {fig=t3-ansg-prime-squarefree width=0.95}
-The number of ways to write $n \le 2000$ as a prime plus a squarefree number (points), and the main term $S(n) \operatorname{li}(n)$ (crosses, for every 17th $n$). The two large bands are the even and the odd numbers. The factors of $3$ and $5$ split them further.
+The number of ways to write $n \le 1200$ as a prime plus a squarefree number (points), and the main term $S(n) \operatorname{li}(n)$ (crosses, for every 17th $n$). The two large bands are the even and the odd numbers. The factors of $3$ and $5$ split them further.
 :::
 
 The proof gives no $n_0$ from which on $R(n) > 0$, because it uses @thm:ansg-siegel-walfisz with the exponent $4A$. The computer finds $R(n) > 0$ for all $n$ from $3$ to $2000$.
