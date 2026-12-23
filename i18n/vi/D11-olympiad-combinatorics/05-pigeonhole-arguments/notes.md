@@ -22,7 +22,7 @@ Esther Klein hỏi về năm điểm và một tứ giác lồi ở Budapest và
 
 Chương 6 tính các tổng bằng cách đếm chúng theo hai cách, bước đã làm cho các giá trị trung bình của Mục 2 hoạt động. Chương 9 dùng giá trị trung bình của các bậc trong đồ thị, và Chương 10 quay lại các điểm ở vị trí tổng quát, đa giác lồi và diện tích. Phương pháp xác suất là một giá trị trung bình ở dạng khác: nếu giá trị trung bình của một đại lượng trên các lựa chọn ngẫu nhiên nhỏ hơn 1, thì có một lựa chọn làm nó bằng 0.
 
-Bổ đề Blichfeldt và định lý Minkowski đúng trong mọi số chiều, với một lưới có thể tích 1 và thừa số $2^n$ thay cho 4. Chúng là những định lý đầu tiên của hình học các số, với các ứng dụng vào tổng các bình phương, vào các đơn vị của trường số và vào các lưới của mật mã học hiện đại. Định lý Erdős, Ginzburg và Ziv đúng trong mọi nhóm abel hữu hạn có $n$ phần tử, và cùng câu hỏi đó cho lưới các cặp số dư theo môđun $n$ đã được C. Reiher giải quyết năm 2007.
+Bổ đề Blichfeldt và định lý Minkowski đúng trong mọi số chiều, với một dàn có thể tích 1 và thừa số $2^n$ thay cho 4. Chúng là những định lý đầu tiên của hình học các số, với các ứng dụng vào tổng các bình phương, vào các đơn vị của trường số và vào các dàn của mật mã học hiện đại. Định lý Erdős, Ginzburg và Ziv đúng trong mọi nhóm abel hữu hạn có $n$ phần tử, và cùng câu hỏi đó cho lưới các cặp số dư theo môđun $n$ đã được C. Reiher giải quyết năm 2007.
 
 ## Sách khác
 

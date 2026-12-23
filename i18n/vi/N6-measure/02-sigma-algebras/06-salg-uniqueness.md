@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất của độ đo
 source: content/N6-measure/02-sigma-algebras/06-salg-uniqueness.md
-source_hash: "269e4950"
+source_hash: "87124b28"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,10 +36,10 @@ $$ \mu(E) = \lim_n \mu(E \cap X_n) = \lim_n \nu(E \cap X_n) = \nu(E) . $$
 
 ## Độ đo trên đường thẳng
 
-@fig:salg-uniqueness cho thấy trường hợp quan trọng nhất. Với một độ đo hữu hạn $\mu$ trên $\mathcal{B}(\mathbb{R})$, đặt $F(x) = \mu((-\infty, x])$. Khung bên phải vẽ một hàm $F$ như vậy: nó tăng, và một khối lượng điểm làm nó nhảy. Độ đo của $(a, b]$ là độ tăng $F(b) - F(a)$ của đồ thị.
+@fig:salg-uniqueness cho thấy trường hợp quan trọng nhất. Với một độ đo hữu hạn $\mu$ trên $\mathcal{B}(\mathbb{R})$, đặt $F(x) = \mu((-\infty, x])$. Khung (b) vẽ một hàm $F$ như vậy: nó tăng, và một khối lượng điểm làm nó nhảy. Độ đo của $(a, b]$ là độ tăng $F(b) - F(a)$ của đồ thị.
 
 ::: figure fig:salg-uniqueness {fig=n6-salg-uniqueness width=0.95}
-Bên trái: ba nửa đường thẳng $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. Chúng tạo thành một π-hệ sinh ra các tập Borel. Bên phải: hàm $F(x) = \mu((-\infty, x])$ của một độ đo có một phần trơn và một khối lượng điểm, tại đó $F$ nhảy. Độ đo của $(a, b]$ là độ tăng $F(b) - F(a)$.
+(a) Ba nửa đường thẳng $(-\infty, x_1]$, $(-\infty, x_2]$, $(-\infty, x_3]$. Chúng tạo thành một π-hệ sinh ra các tập Borel. (b) Hàm $F(x) = \mu((-\infty, x])$ của một độ đo có một phần trơn và một khối lượng điểm, tại đó $F$ nhảy. Độ đo của $(a, b]$ là độ tăng $F(b) - F(a)$.
 :::
 
 ::: corollary cor:salg-line (Độ đo trên đường thẳng)

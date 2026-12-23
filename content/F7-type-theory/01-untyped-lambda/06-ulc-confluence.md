@@ -79,7 +79,7 @@ Rule 3 for $(\lambda x.M) N$ keeps the redex, and rule 4 contracts it. A term $N
 ::: proof
 1. By induction on the size of $M$, with rules 1, 2 and 3.
 2. For the first claim, induct on the step $M \to_\beta N$. A step at the root is rule 4 with $M \Rightarrow M$ and $N \Rightarrow N$ from part 1. A step inside a term is rule 2 or 3, with part 1 for the part that does not change. For the second claim, induct on the rules of $\Rightarrow$. In rule 4, the induction hypothesis gives $M \twoheadrightarrow_\beta M'$ and $N \twoheadrightarrow_\beta N'$, so $(\lambda x.M) N \twoheadrightarrow_\beta (\lambda x.M') N' \to_\beta M'[x := N']$. The other rules are similar.
-3. By induction on the rules of $M \Rightarrow M'$, with the substitution lemma @thm:ulc-substitution-lemma in the case of rule 4. @exr:ulc-triangle-proof asks for the details.
+3. By induction on the rules of $M \Rightarrow M'$, with the substitution lemma (@thm:ulc-substitution-lemma) in the case of rule 4. @exr:ulc-triangle-proof asks for the details.
 :::
 
 ::: lean lem:ulc-parallel
@@ -93,7 +93,7 @@ One parallel reduct of a term is special: the one that contracts all of its rede
 
 ::: definition def:ulc-development (Complete development)
 The **complete development** $M^*$ of a term $M$ is defined by recursion on $M$:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ if } M \text{ is not a } \lambda\text{-abstraction}. \end{gathered} $$
 :::
 
 ::: lean def:ulc-development

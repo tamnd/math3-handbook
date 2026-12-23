@@ -77,7 +77,7 @@ Các bình phương modulo $7$ là $1, 2, 4$ với tổng $7$, và các lớp kh
 :::
 
 ::: solution exr:dzet-euler-five
-Vành các số nguyên là $\mathbb{Z}[\sqrt[3]2]$. Modulo $5$ ta có $x^3 - 2 = (x - 3)(x^2 + 3x + 4)$, và nhân tử thứ hai có biệt thức $-7 \equiv 3$, không phải là một bình phương. Vậy có hai nguyên tố, với các chuẩn $5$ và $25$, và nhân tử là $(1 - 5^{-s})^{-1}(1 - 25^{-s})^{-1}$. Số nguyên tố $2$ rẽ nhánh hoàn toàn, với nhân tử $(1 - 2^{-s})^{-1}$. Các lập phương modulo $7$ là $0, 1, -1$, nên $x^3 - 2$ không có nghiệm ở đó và là bất khả quy. Nhân tử là $(1 - 343^{-s})^{-1}$.
+Vành các số nguyên là $\mathbb{Z}[\sqrt[3]2]$. Modulo $5$ ta có $x^3 - 2 = (x - 3)(x^2 + 3x + 4)$, và nhân tử thứ hai có biệt thức $-7 \equiv 3$, không phải là một bình phương. Vậy có hai nguyên tố, với các chuẩn $5$ và $25$, và nhân tử là $(1 - 5^{-s})^{-1}(1 - 25^{-s})^{-1}$. Số nguyên tố $2$ phân nhánh hoàn toàn, với nhân tử $(1 - 2^{-s})^{-1}$. Các lập phương modulo $7$ là $0, 1, -1$, nên $x^3 - 2$ không có nghiệm ở đó và là bất khả quy. Nhân tử là $(1 - 343^{-s})^{-1}$.
 :::
 
 ::: solution exr:dzet-half-plane
@@ -95,11 +95,11 @@ Cho $\sigma = \operatorname{Re} s > 1$. Tổng của $(\operatorname{N}\mathfrak
 ::: solution exr:dzet-minus-163
 Ta có $\chi(p) = -1$ với $p \leq 37$, nên với $m \leq 40$, giá trị $\chi(m)$ là $1$ hoặc $-1$ tùy theo $m$ có một số chẵn hay một số lẻ các ước nguyên tố, kể cả bội. Chuỗi là
 $$ 1 - \tfrac12 - \tfrac13 + \tfrac14 - \tfrac15 + \tfrac16 - \tfrac17 - \tfrac18 + \tfrac19 + \tfrac1{10} - \tfrac1{11} - \tfrac1{12} - \cdots = \frac{\pi}{\sqrt{163}} = 0.246\ldots . $$
-Thặng dư nhỏ vì biệt thức lớn và $h_K = 1$. Nói theo các iđêan: mọi số nguyên tố nhỏ quán tính, nên các iđêan duy nhất có chuẩn nhỏ hơn $41$ là $(1), (2), \dots, (6)$.
+Thặng dư nhỏ vì biệt thức lớn và $h_K = 1$. Nói theo các iđêan: mọi số nguyên tố nhỏ trơ, nên các iđêan duy nhất có chuẩn nhỏ hơn $41$ là $(1), (2), \dots, (6)$.
 :::
 
 ::: solution exr:dzet-quadratic
-Cả hai vế là các tích Euler hội tụ tuyệt đối với $\operatorname{Re} s > 1$, nên ta so sánh các nhân tử tại $p$. Ở vế phải, nó là $(1 - p^{-s})^{-1}(1 - \chi_d(p)p^{-s})^{-1}$. Nếu $p$ phân rã thì có hai nguyên tố có chuẩn $p$, và $\chi_d(p) = 1$. Cả hai vế là $(1 - p^{-s})^{-2}$. Nếu $p$ quán tính thì có một nguyên tố có chuẩn $p^2$, và $\chi_d(p) = -1$. Cả hai vế là $(1 - p^{-2s})^{-1}$. Nếu $p$ rẽ nhánh thì có một nguyên tố có chuẩn $p$, và $\chi_d(p) = 0$. Cả hai vế là $(1 - p^{-s})^{-1}$.
+Cả hai vế là các tích Euler hội tụ tuyệt đối với $\operatorname{Re} s > 1$, nên ta so sánh các nhân tử tại $p$. Ở vế phải, nó là $(1 - p^{-s})^{-1}(1 - \chi_d(p)p^{-s})^{-1}$. Nếu $p$ phân rã thì có hai nguyên tố có chuẩn $p$, và $\chi_d(p) = 1$. Cả hai vế là $(1 - p^{-s})^{-2}$. Nếu $p$ trơ thì có một nguyên tố có chuẩn $p^2$, và $\chi_d(p) = -1$. Cả hai vế là $(1 - p^{-2s})^{-1}$. Nếu $p$ phân nhánh thì có một nguyên tố có chuẩn $p$, và $\chi_d(p) = 0$. Cả hai vế là $(1 - p^{-s})^{-1}$.
 :::
 
 ::: solution exr:dzet-disc
@@ -152,13 +152,13 @@ Các hệ số có tính nhân. Vì $2$ không phải là một lập phương m
 ::: solution exr:dzet-perlis
 1. Vì $\left(\frac{-1}{p}\right)\left(\frac2p\right) = \left(\frac{-2}{p}\right)$ nên một trong $2, -2, -1$ là một bình phương modulo $p$. Nếu $\pm2 = u^2$ thì $u^8 = 16$. Nếu $-1 = i^2$ thì $(1 + i)^2 = 2i$ và $(1 + i)^8 = 16$. Vậy $16 = t^8$ modulo $p$. Với $p \nmid 6$, các biệt thức của $x^8 - 3$ và $x^8 - 48$ nguyên tố cùng nhau với $p$, nên @thm:ramk-kummer-dedekind áp dụng được cho $\mathbb{Z}[\alpha]$ và cho $\mathbb{Z}[\beta]$. Modulo $p$ ta có $x^8 - 48 = t^8\bigl((x/t)^8 - 3\bigr)$. Vậy các nhân tử bất khả quy của hai đa thức tương ứng với nhau, với cùng các bậc.
 
-2. *Số nguyên tố $3$.* Cả hai đa thức đều là đa thức Eisenstein tại $3$. Vậy $3$ rẽ nhánh hoàn toàn trong $K$ và trong $L$.
+2. *Số nguyên tố $3$.* Cả hai đa thức đều là đa thức Eisenstein tại $3$. Vậy $3$ phân nhánh hoàn toàn trong $K$ và trong $L$.
 
-*Số nguyên tố $2$ trong $K$.* Đa thức $(x + 1)^8 - 3$ có hệ số tự do $-2$, và mọi hệ số nằm giữa hệ số đầu và hệ số cuối là chẵn. Nó là một đa thức Eisenstein tại $2$, nên $2$ rẽ nhánh hoàn toàn trong $K$.
+*Số nguyên tố $2$ trong $K$.* Đa thức $(x + 1)^8 - 3$ có hệ số tự do $-2$, và mọi hệ số nằm giữa hệ số đầu và hệ số cuối là chẵn. Nó là một đa thức Eisenstein tại $2$, nên $2$ phân nhánh hoàn toàn trong $K$.
 
-*Số nguyên tố $2$ trong $L$.* Theo cùng cách đó, $(x + 1)^4 - 3$ cho thấy $2$ rẽ nhánh hoàn toàn trong $M$. Cho $\mathfrak{q}$ là nguyên tố trên $2$. Số $\pi = b - 1$ là một nghiệm của đa thức này, chuẩn của nó là $\pm2$, và $(\pi) = \mathfrak{q}$. Từ $3 = (1 + \pi)^4$ ta được
+*Số nguyên tố $2$ trong $L$.* Theo cùng cách đó, $(x + 1)^4 - 3$ cho thấy $2$ phân nhánh hoàn toàn trong $M$. Cho $\mathfrak{q}$ là nguyên tố trên $2$. Số $\pi = b - 1$ là một nghiệm của đa thức này, chuẩn của nó là $\pm2$, và $(\pi) = \mathfrak{q}$. Từ $3 = (1 + \pi)^4$ ta được
 $$ \pi^4 = 2(1 - 2\pi - 3\pi^2 - 2\pi^3) , $$
-và $2$ là $\pi^4$ nhân một phần tử khả nghịch tại $\mathfrak{q}$, nên $2/\pi^4 \equiv 1 \pmod{\pi^2}$. Do đó $u = 2b/\pi^4 \equiv b = 1 + \pi \pmod{\pi^2}$. Vì $\beta^2 = 2\alpha^2 = 2b$ nên trường $M$ nằm trong $L$, và $L = M(\beta) = M(\sqrt u)$ với $\sqrt u = \beta/\pi^2$. Bậc là $[L : M] = 2$. Cho $\mathfrak{Q}$ là một nguyên tố của $L$ trên $\mathfrak{q}$, với chỉ số rẽ nhánh $e$ trên $\mathfrak{q}$. Số $u - 1 = (\sqrt u - 1)(\sqrt u + 1)$ có định giá $1$ tại $\mathfrak{q}$, nên nó có định giá $e$ tại $\mathfrak{Q}$. Một trong hai nhân tử nằm trong $\mathfrak{Q}$, và nhân tử kia cũng vậy, vì chúng hơn kém nhau $2$. Vậy $e \geq 2$. Khi đó $\mathfrak{Q}$ là nguyên tố duy nhất trên $\mathfrak{q}$, và bậc thặng dư của nó là $1$.
+và $2$ là $\pi^4$ nhân một phần tử khả nghịch tại $\mathfrak{q}$, nên $2/\pi^4 \equiv 1 \pmod{\pi^2}$. Do đó $u = 2b/\pi^4 \equiv b = 1 + \pi \pmod{\pi^2}$. Vì $\beta^2 = 2\alpha^2 = 2b$ nên trường $M$ nằm trong $L$, và $L = M(\beta) = M(\sqrt u)$ với $\sqrt u = \beta/\pi^2$. Bậc là $[L : M] = 2$. Cho $\mathfrak{Q}$ là một nguyên tố của $L$ trên $\mathfrak{q}$, với chỉ số phân nhánh $e$ trên $\mathfrak{q}$. Số $u - 1 = (\sqrt u - 1)(\sqrt u + 1)$ có định giá $1$ tại $\mathfrak{q}$, nên nó có định giá $e$ tại $\mathfrak{Q}$. Một trong hai nhân tử nằm trong $\mathfrak{Q}$, và nhân tử kia cũng vậy, vì chúng hơn kém nhau $2$. Vậy $e \geq 2$. Khi đó $\mathfrak{Q}$ là nguyên tố duy nhất trên $\mathfrak{q}$, và bậc thặng dư của nó là $1$.
 
 3. Theo phần 1 và phần 2, các nhân tử Euler của $\zeta_K$ và $\zeta_L$ bằng nhau tại mỗi số nguyên tố. Vậy $\zeta_K = \zeta_L$. Giả sử $K$ và $L$ đẳng cấu. Khi đó $K$ chứa một nghiệm của $x^8 - 48$. Nghiệm này là thực, vì $K \subset \mathbb{R}$, nên nó là $\pm\beta$. Khi đó $\sqrt2 = \beta/\alpha$ nằm trong $K$. Trường $M$ không chứa $\sqrt2$. Nếu có thì $M = \mathbb{Q}(\sqrt2, \sqrt3)$ sẽ là Galois trên $\mathbb{Q}$, nhưng nghiệm $ib$ của $x^4 - 3$ không nằm trong $M \subset \mathbb{R}$. Vậy $M(\sqrt2) = K = M(\sqrt b)$, vì $[K : M] = 2$ và $\alpha = \sqrt b$. Hai mở rộng bậc hai $M(\sqrt2)$ và $M(\sqrt b)$ chỉ bằng nhau nếu $2b$ là một bình phương trong $M$. Nhưng khi đó $\beta \in M$ và $L = M$. Đây là một mâu thuẫn.
 :::

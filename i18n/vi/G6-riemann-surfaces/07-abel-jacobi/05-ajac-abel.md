@@ -76,7 +76,7 @@ trước hết với cơ sở $\omega_1, \dots, \omega_g$, rồi với mọi $\o
 *Bước 3. Phép hiệu chỉnh.* Theo @cor:hodg-dbar, có một hàm trơn $G$ trên $X$ với $\bar\partial G = \eta$. Đặt $f = e^{-G} \psi$. Bên ngoài giá của $D$, hàm này trơn và khác $0$, và $\bar\partial f = e^{-G} (\bar\partial\psi - \psi \, \bar\partial G) = 0$. Vậy $f$ chỉnh hình ở đó. Gần một điểm $p$ của giá, $z^{-D(p)} f = e^{-G} u$ bị chặn và chỉnh hình khi $z \neq 0$, nên nó chỉnh hình tại $p$ theo @thm:laur-riemann-removable. Nó khác $0$ tại $p$. Vậy $f$ có cấp $D(p)$ tại $p$, và $\operatorname{div} f = D$.
 :::
 
-Lưới xuất hiện ở Bước 1: đường đi $\gamma_0$ thay đổi $\psi$ mà không thay đổi ước. Một chứng minh cũ hơn cho điều kiện đủ lấy một vi phân loại ba có các thặng dư $D(p)$ (@thm:hodg-singularities) và hiệu chỉnh các chu kỳ của nó, để nó trở thành $df/f$ (@eq:sdf-residue-log). @exr:ajac-reciprocity trình bày chứng minh này.
+Dàn xuất hiện ở Bước 1: đường đi $\gamma_0$ thay đổi $\psi$ mà không thay đổi ước. Một chứng minh cũ hơn cho điều kiện đủ lấy một vi phân loại ba có các thặng dư $D(p)$ (@thm:hodg-singularities) và hiệu chỉnh các chu kỳ của nó, để nó trở thành $df/f$ (@eq:sdf-residue-log). @exr:ajac-reciprocity trình bày chứng minh này.
 
 ::: example ex:ajac-abel-torus (Hai trường hợp)
 1. Trên $\mathbb{P}^1$, đa tạp Jacobi là một điểm, và mỗi ước bậc $0$ là ước chính. Trên $\mathbb{C}/\Lambda$, định lý chính là @prop:divl-torus-classes.

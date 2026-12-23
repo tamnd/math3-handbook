@@ -13,7 +13,11 @@ from s2money import money_row
 PURSE = (50, 20, 10, 10, 5, 2, 1)
 
 
-@figure("s2-money-count", size=(FULL, 1.3))
+ALT = ("A row of money from the biggest piece to the smallest: a 50 note, a 20 note, and the coins 10, 10, 5, 2 and "
+       "1. Under them, the running totals read 50, 70, 80, 90, 95, 97 and 98.")
+
+
+@figure("s2-money-count", size=(FULL, 1.3), alt=ALT)
 def count(c):
     kid(c)
     totals = list(accumulate(PURSE))

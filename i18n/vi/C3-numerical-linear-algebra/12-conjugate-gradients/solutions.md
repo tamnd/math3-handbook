@@ -75,7 +75,7 @@ $\tfrac12 \cdot 11 \cdot \ln(2 \cdot 10^{6}) = 79.8$. Với $\ln(11/9) = 0.20067
 :::
 
 ::: solution exr:cgm-outliers-m
-Dùng $q(x) = \prod_{i} (1 - x/\lambda_i) \, p^{*}_{k - m}(x)$ trên $m$ giá trị ngoại lai $\lambda_i$. Mỗi thừa số nằm trong $(0, 1)$ trên $[a, b]$, nên chặn là $1/T_{k - m}(\gamma)$.
+Dùng $q(x) = \prod_{i} (1 - x/\lambda_i) \, p^{*}_{k - m}(x)$ trên $m$ giá trị ngoại lai $\lambda_i$. Mỗi thừa số nằm trong $(0, 1)$ trên $[a, b]$, nên cận là $1/T_{k - m}(\gamma)$.
 :::
 
 ::: solution exr:cgm-small-outlier
@@ -121,7 +121,7 @@ Viết hệ thức truy hồi được tính như quá trình Lanczos chính xá
 :::
 
 ::: solution exr:cgm-compute
-`CG` với `PoissonKappa` và `ChebyshevBound` cho các đường cong. Số bước xấp xỉ tăng gấp đôi theo $m$, như $\sqrt{\kappa}$: 42, 83 và 166 với ba lưới đầu tiên, như trong @fig:cgm-opening. Chặn cần khoảng $1.8$ lần số bước đó.
+`CG` với `PoissonKappa` và `ChebyshevBound` cho các đường cong. Số bước xấp xỉ tăng gấp đôi theo $m$, như $\sqrt{\kappa}$: 42, 83 và 166 với ba lưới đầu tiên, như trong @fig:cgm-opening. Cận cần khoảng $1.8$ lần số bước đó.
 :::
 
 ::: solution exr:cgm-lean

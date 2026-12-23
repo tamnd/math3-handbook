@@ -21,7 +21,7 @@ Sau chương này bạn có thể:
 - mô tả một hình học như một tập cùng với một nhóm, và tìm các bất biến của một nhóm;
 - đặt các nhóm Euclid, đồng dạng, afin và xạ ảnh vào một dãy, và chuyển một chứng minh xuống theo dãy;
 - đồng nhất một không gian thuần nhất $X$ với $G / G_x$, cho $\mathrm{E}^2$, $S^2$ và $\mathbf{H}^2$;
-- tính khoảng cách trong mô hình Klein bằng một nửa logarit của một tỉ số kép, và giải thích vì sao mặt phẳng eliptic và mặt phẳng Euclid khớp với cùng sơ đồ đó;
+- tính khoảng cách trong mô hình Klein bằng một nửa lôgarit của một tỉ số kép, và giải thích vì sao mặt phẳng eliptic và mặt phẳng Euclid khớp với cùng sơ đồ đó;
 - chứng minh rằng mỗi phần tử của $\mathrm{O}(B)$, với một dạng $B$ có ký số $(3, 0)$ hoặc $(2, 1)$, là tích của nhiều nhất ba phép phản xạ của $B$, và chứng minh định lý Cartan-Dieudonné;
 - viết một chương trình phân tích một phép đẳng cự của $\mathrm{E}^2$, $S^2$ hoặc $\mathbf{H}^2$ thành các phép phản xạ.
 

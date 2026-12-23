@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2kit import child
 
 
-@figure("s2-meet-friends", size=(HALF + 0.4, 1.3))
+ALT = ("Three children side by side with their names under them: Lan, with two buns, Ben, in a cap, and Kim, with a "
+       "bow.")
+
+
+@figure("s2-meet-friends", size=(HALF + 0.4, 1.3), alt=ALT)
 def meet(c):
     kid(c)
     for k, name in enumerate(("Lan", "Ben", "Kim")):

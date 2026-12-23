@@ -15,3 +15,9 @@
 '5 km': '5 km'
 'TAXI': 'TAXI'
 'km': 'km'
+alt:
+  s8-iro-find: 'Một bảng có đầu vào từ 1 đến 5 và đầu ra 5, 9, 13, 17 và 21. Các cung ghi +1 ở trên nối mỗi đầu vào với đầu vào kế tiếp, và các cung ghi +4 ở dưới nối mỗi đầu ra với đầu ra kế tiếp. Bên phải ghi: nhân 4, rồi +1.'
+  s8-iro-back: 'Hàng trên, chạy xuôi: 10 đi vào máy nhân 3, 30 đi ra rồi vào máy +1, và 31 đi ra. Hàng dưới, chạy ngược, các máy và mũi tên vẽ nét đứt, đi từ phải sang trái: 31 đi vào máy trừ 1, 30 đi ra rồi vào máy chia 3, và 10 đi ra.'
+  s8-iro-taxi: 'Ở trên: một chiếc taxi trên đường, có các cột mốc từ 0 km đến 5 km. Ở dưới: một bảng có km 1, 2, 3, 4, 5 và giá cước 5, 7, 9, 11, 13 ở ngay dưới. Bên phải ghi: nhân 2, rồi +3.'
+  s8-iro-game: 'Bên trái: một tấm thẻ úp ghi quy tắc của tớ, có dấu chấm hỏi. Bên phải: một bảng có đầu vào 1, 2, 5 và 10, và đầu ra 4, 7 và 16 ở dưới ba số đầu. Dưới 10 là một ô trống nét đứt.'
+  s8-iro-practice: (a) 4 đi vào máy +5, rồi máy nhân 2, và một dấu chấm hỏi đi ra. (b) Một bảng có đầu vào 1, 2, 3, 4, 10 và đầu ra 3, 7, 11, rồi hai ô trống nét đứt dưới 4 và 10. (c) 4 đi qua ba cỗ máy, nhân 2, +3 và nhân 10, và một dấu chấm hỏi đi ra.

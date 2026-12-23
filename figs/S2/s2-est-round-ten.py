@@ -10,7 +10,11 @@ from s2kit import check, hop, line_with_ticks
 SCALE = 0.4
 
 
-@figure("s2-est-round-ten", size=(FULL * 0.85, 1.5))
+ALT = ("A number line from 40 to 50 with a tick at each one and the numbers 40, 45 and 50; a dashed line goes up "
+       "from 45. A dot at 43 has an arrow back to 40, and a dot at 47 has an arrow on to 50.")
+
+
+@figure("s2-est-round-ten", size=(FULL * 0.85, 1.5), alt=ALT)
 def round_ten(c):
     kid(c)
     X = line_with_ticks(c, 40, 50, SCALE, 1, every=5, arrows="")

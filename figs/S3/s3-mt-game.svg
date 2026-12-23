@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.36pt" height="183.34pt" viewBox="0 0 183.36 183.34">
 <!-- figure s3-mt-game from figs/S3/s3-mt-game.py, function game; fig:mt-game -->
-<metadata id="m3-figure">{"name": "s3-mt-game", "source": "figs/S3/s3-mt-game.py", "function": "game", "labels": ["fig:mt-game"], "sha256": "0c8e6b3eb4bcb2f0e4ea9d52cab42a0896c458e163b41ba669909dfb4fe16a4a"}</metadata>
+<metadata id="m3-figure">{"name": "s3-mt-game", "source": "figs/S3/s3-mt-game.py", "function": "game", "labels": ["fig:mt-game"], "sha256": "e09019e5fcb5c8f0c90c896190fb9d80e3ee721832f4d78ada97cf028982abff", "alt": "A board of 4 rows of 4 squares. Top row: 24, a dark counter, 45, 32. Second row: a white counter, 54, 21, 28. Third row: 18, two dark counters, 15. Bottom row: two white counters, 36, 48. The counters hide the numbers under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

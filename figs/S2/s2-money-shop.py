@@ -10,7 +10,10 @@ from s2money import tag
 ITEMS = (("ball", 46), ("book", 38), ("kite", 75), ("cap", 29))
 
 
-@figure("s2-money-shop", size=(FULL, 0.9))
+ALT = ("Four price tags in a row with a name under each: ball 46, book 38, kite 75 and cap 29.")
+
+
+@figure("s2-money-shop", size=(FULL, 0.9), alt=ALT)
 def shop(c):
     kid(c)
     for i, (name, price) in enumerate(ITEMS):

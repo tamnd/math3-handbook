@@ -18,7 +18,7 @@ Mười hai chương của cuốn sách này, với tên rút gọn, trong các 
 
 Khi học xong cuốn sách, bạn có thể:
 
-- tính chuẩn của các dãy, các hàm và các toán tử, và quyết định một không gian định chuẩn có đầy đủ, khả li, lồi chặt hay lồi đều hay không;
+- tính chuẩn của các dãy, các hàm và các toán tử, và quyết định một không gian định chuẩn có đầy đủ, khả li, lồi ngặt hay lồi đều hay không;
 - tìm điểm gần nhất của một không gian con đóng của một không gian Hilbert, khai triển một hàm theo một cơ sở trực chuẩn, và giải một bài toán biên dạng yếu bằng định lý Lax-Milgram;
 - xác định không gian đối ngẫu của $c_0$, $\ell^p$, $L^p$ và $C(K)$, và chứng minh rằng $\ell^1$, $L^1$ và $C[0, 1]$ không phản xạ;
 - mở rộng một phiếm hàm bằng định lý Hahn-Banach, tách các tập lồi bằng một siêu phẳng đóng, và xây dựng một giới hạn Banach;

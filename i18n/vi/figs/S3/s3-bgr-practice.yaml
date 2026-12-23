@@ -4,3 +4,5 @@
 'fish': 'cá'
 'bird': 'chim'
 'Our pets': 'Vật nuôi của chúng mình'
+alt:
+  s3-bgr-practice: Một biểu đồ cột có tiêu đề Vật nuôi của chúng mình. Thang chia bên trái từ 0 đến 10, bước 2, mỗi vạch có một đường kẻ ngang. Cột chó cao tới 8, cột mèo tới 6; cột cá dừng ở giữa 2 và 4, còn cột chim dừng ở giữa 4 và 6.

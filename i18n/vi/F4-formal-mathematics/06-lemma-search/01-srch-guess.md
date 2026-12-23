@@ -36,7 +36,7 @@ Dạng thứ nhất in ra phát biểu cùng tên của các giả thiết. Dạ
 
 ## Các tên đi theo họ
 
-Khi một tên tồn tại, các tên lân cận của nó cũng thường tồn tại, chỉ khác một từ. Bất đẳng thức chặt $\ln x < x - 1$ đúng với $x > 0$ và $x \ne 1$, và tên đi theo: `lt` thay cho `le`, và thêm một giả thiết.
+Khi một tên tồn tại, các tên lân cận của nó cũng thường tồn tại, chỉ khác một từ. Bất đẳng thức ngặt $\ln x < x - 1$ đúng với $x > 0$ và $x \ne 1$, và tên đi theo: `lt` thay cho `le`, và thêm một giả thiết.
 
 ```lean
 #check Real.log_lt_sub_one_of_pos

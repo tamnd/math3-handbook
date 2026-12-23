@@ -1,2 +1,4 @@
 # The labels of figs/N6/n6-salg-uniqueness.py in Vietnamese.
 '(a)~half-lines $(-\infty, x]$': '(a)~các nửa đường thẳng $(-\infty, x]$'
+alt:
+  n6-salg-uniqueness: '(a) Ba mũi tên chỉ sang trái, xuất phát từ các chấm x1, x2, x3, mũi sau dài hơn mũi trước. (b) Đồ thị của F: nó tăng trơn từ 0, nhảy từ một vòng tròn rỗng lên một chấm đặc ngay bên phải trục đứng, rồi chững lại gần 1. Một dấu ngoặc giữa các độ cao tại a và b ghi mu((a, b]) = F(b) trừ F(a).'

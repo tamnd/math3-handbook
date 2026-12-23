@@ -50,7 +50,7 @@ $$ P\Big( \big\lvert \lVert f(x) \rVert^2 - \lVert x \rVert^2 \big\rvert \ge \va
 Với $k$ chẵn, đuôi của $\chi^2(k)$ là một tổng hữu hạn, $P(Q > x) = e^{-x/2} \sum_{j < k/2} (x/2)^j / j!$. Hàm `ChiTail` tính đuôi hai phía chính xác theo cách này, và @fig:jll-chi so sánh nó với cận.
 
 ::: figure fig:jll-chi {fig=c5-jll-chi width=1}
-Xác suất chính xác $P(\lvert Q/k - 1 \rvert \ge \varepsilon)$ với $Q \sim \chi^2(k)$ và $k$ chẵn từ 2 đến 400 (nét liền), và cận @eq:jll-chi-tail (nét đứt), với $\varepsilon = 0.25$ và $\varepsilon = 0.5$, trên thang logarit. Mỗi cận nằm trên đuôi chính xác của nó.
+Xác suất chính xác $P(\lvert Q/k - 1 \rvert \ge \varepsilon)$ với $Q \sim \chi^2(k)$ và $k$ chẵn từ 2 đến 400 (nét liền), và cận @eq:jll-chi-tail (nét đứt), với $\varepsilon = 0.25$ và $\varepsilon = 0.5$, trên thang lôgarit. Mỗi cận nằm trên đuôi chính xác của nó.
 :::
 
 Bảng cho đuôi $P(\lvert Q/k - 1 \rvert \ge 0.5)$, chính xác và theo cận.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="159.98pt" viewBox="0 0 373.62 159.98">
 <!-- figure s8-drw-practice from figs/S8/s8-drw-reading.py, function practice; fig:drw-practice -->
-<metadata id="m3-figure">{"name": "s8-drw-practice", "source": "figs/S8/s8-drw-reading.py", "function": "practice", "labels": ["fig:drw-practice"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-practice", "source": "figs/S8/s8-drw-reading.py", "function": "practice", "labels": ["fig:drw-practice"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "(a) A grid with input 0 to 6 and output 0 to 20: a line through dots at 2, 5, 8, 11, 14, 17 and 20. (b) A grid with input 1 to 5: P is filled purple dots at 2, 4, 6, 8, 10; Q is rings at 1, 2, 4, 7, 11; R is small black dots at 4, 7, 10, 13, 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156.5pt" height="177.73pt" viewBox="0 0 156.5 177.73">
 <!-- figure s16-cir-opening from figs/S16/s16-cir-figs.py, function opening; fig:cir-opening -->
-<metadata id="m3-figure">{"name": "s16-cir-opening", "source": "figs/S16/s16-cir-figs.py", "function": "opening", "labels": ["fig:cir-opening"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-opening", "source": "figs/S16/s16-cir-figs.py", "function": "opening", "labels": ["fig:cir-opening"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "Dây AB ở gần đáy một đường tròn. C1, C2 và C3 trên cung phía trên, mỗi điểm được nối với A và B, có một cung tại mỗi điểm; D trên cung phía dưới được nối với A và B, có một cung rộng hơn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

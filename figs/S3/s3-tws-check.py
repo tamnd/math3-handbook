@@ -12,7 +12,12 @@ FWD = [r"\times 3", "- 7"]
 BACK = [r"\div 3", "+ 7"]
 
 
-@figure("s3-tws-check", size=(FULL, 2.0))
+ALT = ("Two rows of machines. Top row, forward: 6 goes into a machine marked times 3 and 18 comes out; 18 goes into "
+       "a machine marked minus 7 and 11 comes out at the right. Bottom row, back, with dashed machines and arrows "
+       "to the left: 11 goes into plus 7 and 18 comes out; 18 goes into divide by 3 and 6 comes out at the left.")
+
+
+@figure("s3-tws-check", size=(FULL, 2.0), alt=ALT)
 def work_back(c):
     kid(c)
     check("forward", [6 * 3, 6 * 3 - 7], [18, 11])

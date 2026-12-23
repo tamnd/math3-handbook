@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.54pt" height="119.25pt" viewBox="0 0 374.54 119.25">
 <!-- figure s2-col-which-way from figs/S2/s2-col-which-way.py, function which_way; fig:col-which-way -->
-<metadata id="m3-figure">{"name": "s2-col-which-way", "source": "figs/S2/s2-col-which-way.py", "function": "which_way", "labels": ["fig:col-which-way"], "sha256": "6471a04d6a5f2fc2d8b0569e34a9d7e634a2cd95bea12dcd6fa908491fe7edbb"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-which-way", "source": "figs/S2/s2-col-which-way.py", "function": "which_way", "labels": ["fig:col-which-way"], "sha256": "b6b6c7c1bdb38eeeabca0ad14be34b917fd2ec28779abf6ed986b872445d0a68", "alt": "Three panels. (a) Count up: a short line with a hop +2 from 298 to 300. (b) A nearby hundred: a line with marks 46, 145 and 146, a big hop +100 above it from 46 to 146, and a small hop −1 below it back to 145. (c) Columns: 527 plus 386 with carried 1s over the hundreds and the tens, and 913 under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

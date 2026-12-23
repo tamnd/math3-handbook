@@ -13,7 +13,13 @@ PARTS = (("(a)", 300, 400, 10, {"A": 320, "B": 370, "C": 390}, (300, 400), 2.3),
          ("(b)", 0, 1000, 100, {"D": 300, "E": 650, "F": 900}, (0, 500, 1000), 0.0))
 
 
-@figure("s2-count-practice", size=(FULL, 2.0))
+ALT = ("Two number lines, one over the other, with arrows pointing down to ticks. (a) From 300 to 400 with 10 equal "
+       "spaces and only the ends numbered: A points to the 2nd tick after 300, B to the 7th and C to the 9th. (b) "
+       "From 0 to 1000 with 10 equal spaces and the numbers 0, 500 and 1000: D points to the 3rd tick, E half way "
+       "between the 6th and 7th ticks, and F to the 9th tick.")
+
+
+@figure("s2-count-practice", size=(FULL, 2.0), alt=ALT)
 def practice(c):
     kid(c)
     for name, lo, hi, step, marks, named, y in PARTS:

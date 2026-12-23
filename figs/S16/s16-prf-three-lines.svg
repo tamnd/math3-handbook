@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.24pt" height="125.74pt" viewBox="0 0 138.24 125.74">
 <!-- figure s16-prf-three-lines from figs/S16/s16-prf-logic.py, function three_lines; fig:prf-three-lines -->
-<metadata id="m3-figure">{"name": "s16-prf-three-lines", "source": "figs/S16/s16-prf-logic.py", "function": "three_lines", "labels": ["fig:prf-three-lines"], "sha256": "6563e660ebf99d5f7d38542729035e84ba535c296d46c53f9a52775bb371745a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-prf-three-lines", "source": "figs/S16/s16-prf-logic.py", "function": "three_lines", "labels": ["fig:prf-three-lines"], "sha256": "b95d69b04bbb0e3697235dffa614363fca3417cfda6a0c953c912a9eb0327030", "alt": "Three lines through O: AD horizontal, A on the left; BE from B at the upper left to E at the lower right; FC from F at the lower left to C at the upper right. Angle AOB is marked 40 degrees and angle BOC 75 degrees; no other angle is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

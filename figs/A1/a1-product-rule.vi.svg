@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.11pt" height="137.18pt" viewBox="0 0 371.11 137.18">
 <!-- figure a1-product-rule from figs/A1/a1-product-rule.py, function product; fig:product-rule -->
-<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "2597229cdf109a7cd04de458b3a2d3d0d533ab5209bfcf88e5e89587674daadd"}</metadata>
+<metadata id="m3-figure">{"name": "a1-product-rule", "source": "figs/A1/a1-product-rule.py", "function": "product", "labels": ["fig:product-rule"], "sha256": "4ed7edcd3eb5abdffe6c1455fc5a733a0e61c45be6aba7f73ad631e0f8cdede9", "alt": "Ba lưới từ gốc tọa độ. (a) Hình vuông đơn vị tô màu, ghi 1. (b) Một hình bình hành nghiêng sang phải, đáy 1 và cao 2, ghi 2. (c) Một hình bình hành xiên lớn hơn, ghi 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

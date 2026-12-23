@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mục này dành cho bạn đọc của G6 Mặt Riemann. Các chương sau không phụ thuộc vào nó. Từ “rẽ nhánh” đến từ lý thuyết các mặt, và công thức $\sum e_if_i = [L : K]$ có một công thức song sinh ở đó.
+Mục này dành cho bạn đọc của G6 Mặt Riemann. Các chương sau không phụ thuộc vào nó. Từ “phân nhánh” đến từ lý thuyết các mặt, và công thức $\sum e_if_i = [L : K]$ có một công thức song sinh ở đó.
 
 ## Điểm và nguyên tố {#sec:ramk-link-branched link=G6}
 
@@ -28,13 +28,13 @@ Hai lý thuyết giống nhau ở các chỗ sau.
 | ở trên | các điểm của thớ | các nguyên tố $\mathfrak{P}$ trên $\mathfrak{p}$ |
 | số địa phương | bội $e_p$ | $e(\mathfrak{P}/\mathfrak{p})$ và $f(\mathfrak{P}/\mathfrak{p})$ |
 | tổng | $\sum e_p = n$ với $X$ và $Y$ compact (@thm:brc-degree) | $\sum ef = n$ (@thm:ramk-fundamental) |
-| ngoại lệ | hữu hạn điểm rẽ nhánh, nếu $Y$ compact | hữu hạn nguyên tố rẽ nhánh |
+| ngoại lệ | hữu hạn điểm rẽ nhánh, nếu $Y$ compact | hữu hạn nguyên tố phân nhánh |
 | trọng số của chúng | $e_p - 1$ | số mũ của $\mathfrak{P}$ trong $\mathfrak{D}_{L/K}$ |
 
 Hàng cuối so sánh hai công thức. Công thức Riemann-Hurwitz (@thm:brc-riemann-hurwitz) là
 $$ 2g(X) - 2 = n\,(2g(Y) - 2) + \sum_{p \in X}(e_p - 1) . $$
-Với các trường số, @cor:ramk-tower nói, sau khi lấy logarit, rằng
+Với các trường số, @cor:ramk-tower nói, sau khi lấy lôgarit, rằng
 $$ \log\lvert d_L \rvert = n\log\lvert d_K \rvert + \log\operatorname{N}\mathfrak{D}_{L/K} . $$ {#eq:ramk-log-tower}
 Vậy $\log\lvert d_K \rvert$ đóng vai trò của $2g - 2$, và iđêan sai phân đóng vai trò của các điểm phân nhánh. Trên $\mathbb{C}$ trọng số luôn là $e_p - 1$, vì đặc số của trường thặng dư là $0$. @thm:ramk-different-exponent cho thấy các trường số khác đi ở đâu, cụ thể là tại các nguyên tố mà đặc số của trường thặng dư chia hết $e$.
 
-Mặt cầu không có phủ không rẽ nhánh nào bậc $n \geq 2$ mà liên thông. Theo công thức, phủ đó sẽ cần $2g(X) - 2 = -2n \leq -4$. Cũng như vậy, $\mathbb{Q}$ không có mở rộng không rẽ nhánh nào bậc $n \geq 2$, như Chương 5 chứng minh. Trong phép so sánh này, $\mathbb{Q}$ là mặt cầu.
+Mặt cầu không có phủ không phân nhánh nào bậc $n \geq 2$ mà liên thông. Theo công thức, phủ đó sẽ cần $2g(X) - 2 = -2n \leq -4$. Cũng như vậy, $\mathbb{Q}$ không có mở rộng không phân nhánh nào bậc $n \geq 2$, như Chương 5 chứng minh. Trong phép so sánh này, $\mathbb{Q}$ là mặt cầu.

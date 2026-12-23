@@ -41,8 +41,8 @@ Cho $\nu$ và $\nu'$ không đáng kể, và cho $p$ là một đa thức có $p
 
 Các chứng minh là @exr:secd-negligible-rules. Các quy tắc này hợp với những kẻ tấn công hiệu quả. Một số đa thức lần thử, mỗi lần có cơ hội không đáng kể, thành công với xác suất không đáng kể theo cận hợp.
 
-::: pitfall pit:secd-common-bound (Một chặn cho mọi số hạng)
-Quy tắc 3 cần chặn chung $\nu$. Cho $\mu_i(\lambda) = 1$ nếu $\lambda = i$, và $0$ nếu không. Mỗi $\mu_i$ không đáng kể, vì nó bằng 0 từ $i + 1$ trở đi. Nhưng $\sum_{i \le \lambda} \mu_i(\lambda) = 1$ với mỗi $\lambda$. Do đó một lập luận lai có $p(\lambda)$ bước cần cùng một kẻ tấn công cho mọi bước. Chỉ số ngẫu nhiên trong @cor:secd-many-samples cho kẻ tấn công ấy.
+::: pitfall pit:secd-common-bound (Một cận cho mọi số hạng)
+Quy tắc 3 cần cận chung $\nu$. Cho $\mu_i(\lambda) = 1$ nếu $\lambda = i$, và $0$ nếu không. Mỗi $\mu_i$ không đáng kể, vì nó bằng 0 từ $i + 1$ trở đi. Nhưng $\sum_{i \le \lambda} \mu_i(\lambda) = 1$ với mỗi $\lambda$. Do đó một lập luận lai có $p(\lambda)$ bước cần cùng một kẻ tấn công cho mọi bước. Chỉ số ngẫu nhiên trong @cor:secd-many-samples cho kẻ tấn công ấy.
 :::
 
 ::: definition def:secd-one-secure (An toàn cho một thông điệp)
@@ -63,7 +63,7 @@ là không đáng kể. Bộ phân biệt thấy một xâu, từ một trong ha
 3. Nếu $\Delta(X_\lambda, Y_\lambda)$ không đáng kể, thì $X$ và $Y$ không phân biệt được về mặt tính toán.
 :::
 
-Chứng minh là @exr:secd-indist-equivalence, và nó nêu rõ từng chặn. Quy tắc 1 cho phép một chuỗi có độ dài cố định. Với một chuỗi dài ra theo $\lambda$, hãy dùng @cor:secd-many-samples: nếu các thuật toán hiệu quả lấy mẫu được $X$ và $Y$, thì $p(\lambda)$ bản sao độc lập của $X$ và của $Y$ cũng không phân biệt được. Mệnh đề đảo của quy tắc 3 sai nếu có các bộ sinh giả ngẫu nhiên, như Chương 2 chỉ ra.
+Chứng minh là @exr:secd-indist-equivalence, và nó nêu rõ từng cận. Quy tắc 1 cho phép một chuỗi có độ dài cố định. Với một chuỗi dài ra theo $\lambda$, hãy dùng @cor:secd-many-samples: nếu các thuật toán hiệu quả lấy mẫu được $X$ và $Y$, thì $p(\lambda)$ bản sao độc lập của $X$ và của $Y$ cũng không phân biệt được. Mệnh đề đảo của quy tắc 3 sai nếu có các bộ sinh giả ngẫu nhiên, như Chương 2 chỉ ra.
 
 Thực tế có một độ dài khóa cố định, và ở đó một phát biểu về $\lambda$ lớn không giúp được gì. Một phát biểu cụ thể nêu các con số. Một sơ đồ có độ an toàn 128 bit nếu mỗi cuộc tấn công có chi phí $t$ có lợi thế không quá khoảng $t/2^{128}$, trong đó $t$ đếm các bước, chẳng hạn một lần thử một khóa. Khi đó một cuộc tấn công với $2^{40}$ bước có lợi thế không quá khoảng $2^{-88}$. Ta phát biểu mỗi chứng minh sao cho đọc được cả hai dạng từ nó: với thời gian và lợi thế chính xác, rồi với các từ hiệu quả và không đáng kể.
 

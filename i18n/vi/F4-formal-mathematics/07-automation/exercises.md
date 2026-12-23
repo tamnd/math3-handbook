@@ -105,7 +105,7 @@ inductive F4.Od : ℕ → Prop
   | step (n : ℕ) : F4.Od n → F4.Od (n + 2)
 ```
 
-Chứng tỏ rằng `aesop` không chứng minh được `F4.Od 5`, và đọc thông báo của nó. Làm cho nó thành công bằng mệnh đề `(add safe constructors F4.Od)`, và đọc kịch bản mà `aesop?` in ra. Vì sao một hàm tạo của vị từ này là một quy tắc an toàn?
+Chứng tỏ rằng `aesop` không chứng minh được `F4.Od 5`, và đọc thông báo của nó. Làm cho nó thành công bằng mục `(add safe constructors F4.Od)`, và đọc kịch bản mà `aesop?` in ra. Vì sao một hàm tạo của vị từ này là một quy tắc an toàn?
 :::
 
 ::: exercise exr:auto-omega-shadows {level=4 source=pugh1991}

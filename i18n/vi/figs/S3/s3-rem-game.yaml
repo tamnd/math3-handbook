@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-rem-game.py in Vietnamese.
 '(a)~the turn': '(a)~lượt chơi'
 '(b)~the track': '(b)~đường đua'
+alt:
+  s3-rem-game: '(a) lượt chơi: một tấm thẻ ghi 23 và một con xúc xắc 4 chấm, bên dưới ghi 23 chia 4 bằng 5 r 3. (b) đường đua: một hàng 16 ô đánh số từ 0 đến 15; một bước nhảy ghi 3 đi từ ô 4 đến ô 7, nơi có một quân cờ.'

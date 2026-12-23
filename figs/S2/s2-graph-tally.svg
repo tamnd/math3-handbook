@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.94pt" height="140.14pt" viewBox="0 0 243.94 140.14">
 <!-- figure s2-graph-tally from figs/S2/s2-graph-tally.py, function chart; fig:pic-tally -->
-<metadata id="m3-figure">{"name": "s2-graph-tally", "source": "figs/S2/s2-graph-tally.py", "function": "chart", "labels": ["fig:pic-tally"], "sha256": "9aaf8c24eb180c6d6ca8d020a5dae4f895d73c1d4b4d5b3a6c8ac0057d382540"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-tally", "source": "figs/S2/s2-graph-tally.py", "function": "chart", "labels": ["fig:pic-tally"], "sha256": "dd67a205f8b8c39aaab419b50981bc645270403744910d10dbd684bd728bb284", "alt": "A table with three columns, Fruit, Tally and Number. Apple: a group of 4 marks crossed by a fifth, then 2 marks, number 7. Banana: one crossed group of 5, number 5. Orange: 3 marks, number 3. Grapes: one crossed group of 5 and 1 mark, number 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

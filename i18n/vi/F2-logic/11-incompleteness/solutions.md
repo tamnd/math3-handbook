@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-logic/11-incompleteness/solutions.md
-source_hash: "3da7f5d3"
+source_hash: "03406a9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ reviewed_by: ""
 1. Theo phần 1 của @prop:pa-numerals, $\mathsf{Q} \vdash \bar{n} + \bar{n} = \overline{2n}$. Với các quy tắc cho đẳng thức, $\mathsf{Q} \vdash y = \bar{n} + \bar{n} \leftrightarrow y = \overline{2n}$ với một biến $y$, và ${\forall}\mathrm{I}$ cho khẳng định.
 2. Đây là phần 4 của @prop:pa-numerals.
 3. Dùng một dãy $a_0, \dots, a_{x + 1}$ với $a_i = F_i$:
-$$ \exists c \, \exists d \; \Bigl( B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \wedge B(c, d, x, y) \Bigr) . $$
+$$ \begin{aligned} \exists c \, \exists d \; \Bigl( &B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \\ &\wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \\ &\wedge B(c, d, x, y) \Bigr) . \end{aligned} $$
 :::
 
 ::: solution exr:inc-formula-codes

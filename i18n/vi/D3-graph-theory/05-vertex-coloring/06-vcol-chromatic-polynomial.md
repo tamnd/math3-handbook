@@ -74,7 +74,7 @@ Cho $G$ có $n \ge 1$ đỉnh và $m$ cạnh, và viết $P(G, k) = \sum_{i=0}^{
 ::: proof
 Dùng quy nạp theo $m$. Nếu $m = 0$, thì $P(G, k) = k^n$, và cả ba khẳng định đều đúng. Cho $m \ge 1$ và cho $e$ là một cạnh. Đồ thị $G - e$ có $n$ đỉnh và $m - 1$ cạnh. Đồ thị $G/e$ có $n - 1 \ge 1$ đỉnh và nhiều nhất $m - 1$ cạnh. Theo giả thiết quy nạp, $P(G - e, k) = k^n - (m - 1) k^{n-1} + \dots$ và $P(G/e, k) = k^{n-1} - \dots$. Trừ như trong @eq:vcol-deletion-contraction cho $c_n = 1$ và $c_{n-1} = -(m - 1) - 1 = -m$.
 
-Về dấu, hệ số của $k^i$ trong $P(G - e, k)$ có dấu $(-1)^{n-i}$ hoặc bằng không. Hệ số của $k^i$ trong $P(G/e, k)$ có dấu $(-1)^{n-1-i}$ hoặc bằng không, nên số đối của nó có dấu $(-1)^{n-i}$ hoặc bằng không. Tổng của hai số cùng dấu có dấu đó. Cả hai số hạng tự do đều bằng không, nên $c_0 = 0$.
+Về dấu, hệ số của $k^i$ trong $P(G - e, k)$ có dấu $(-1)^{n-i}$ hoặc bằng không. Hệ số của $k^i$ trong $P(G/e, k)$ có dấu $(-1)^{n-1-i}$ hoặc bằng không, nên số đối của nó có dấu $(-1)^{n-i}$ hoặc bằng không. Tổng của hai số cùng dấu có dấu đó. Cả hai hạng tử tự do đều bằng không, nên $c_0 = 0$.
 :::
 
 Vậy đa thức sắc độ không có nghiệm âm. Với $x < 0$, mọi số hạng $c_i x^i$ có dấu $(-1)^{n-i} (-1)^i = (-1)^n$ hoặc bằng không, và số hạng $x^n$ khác không. Vậy $(-1)^n P(G, x) > 0$. Số thành phần liên thông là số $i$ nhỏ nhất với $c_i \ne 0$ (@exr:vcol-components).

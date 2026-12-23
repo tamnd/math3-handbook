@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhóm $E(\mathbb{F}_q)$ là hữu hạn và abel, nên theo @thm:fab-structure nó là một tích của các nhóm cyclic. Chương 2 đã hứa rằng hai nhân tử là đủ. Mục này chứng minh điều đó, rồi tìm cấp của các điểm thật nhanh nhờ chặn Hasse.
+Nhóm $E(\mathbb{F}_q)$ là hữu hạn và abel, nên theo @thm:fab-structure nó là một tích của các nhóm cyclic. Chương 2 đã hứa rằng hai nhân tử là đủ. Mục này chứng minh điều đó, rồi tìm cấp của các điểm thật nhanh nhờ cận Hasse.
 
 ## Hai nhân tử cyclic
 
@@ -34,7 +34,7 @@ Lấy $n = n_1$. Mọi $P, Q \in E[n_1]$ đều nằm trong $E(\mathbb{F}_q)$, n
 
 ## Cấp trong khoảng Hasse
 
-Để tìm cấp của một điểm $P \in E(\mathbb{F}_q)$, ta cần một bội $M$ với $MP = O$. Định lý Lagrange cho $M = \#E(\mathbb{F}_q)$, số mà có thể ta chưa biết. Chặn Hasse cho ta biết nó nằm ở đâu. Đặt $W = \lfloor 2\sqrt{q} \rfloor$. *Khoảng Hasse* là $[q + 1 - W, q + 1 + W]$, và nó chứa $2W + 1$ số nguyên. Các bước nhỏ và bước lớn (@alg:ord-bsgs) tìm trong khoảng này với khoảng $2\sqrt{2W} \approx 4q^{1/4}$ bước.
+Để tìm cấp của một điểm $P \in E(\mathbb{F}_q)$, ta cần một bội $M$ với $MP = O$. Định lý Lagrange cho $M = \#E(\mathbb{F}_q)$, số mà có thể ta chưa biết. Cận Hasse cho ta biết nó nằm ở đâu. Đặt $W = \lfloor 2\sqrt{q} \rfloor$. *Khoảng Hasse* là $[q + 1 - W, q + 1 + W]$, và nó chứa $2W + 1$ số nguyên. Các bước nhỏ và bước lớn (@alg:ord-bsgs) tìm trong khoảng này với khoảng $2\sqrt{2W} \approx 4q^{1/4}$ bước.
 
 ::: algorithm alg:ecff-order (Cấp của một điểm trong khoảng Hasse)
 Đầu vào: một đường cong eliptic $E$ trên $\mathbb{F}_q$ và một điểm $P \in E(\mathbb{F}_q)$.

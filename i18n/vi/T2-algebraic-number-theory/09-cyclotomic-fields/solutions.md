@@ -75,11 +75,11 @@ Các liên hợp của $1 - \zeta_7$ là $1 - \zeta_7^a$ với $1 \leq a \leq 6$
 :::
 
 ::: solution exr:cyfd-disc-fifteen
-Ở đây $\varphi(15) = 8$. Công thức cho $\frac{15^8}{3^{8/2} \cdot 5^{8/4}} = \frac{3^8 \cdot 5^8}{3^4 \cdot 5^2} = 3^4 \cdot 5^6 = 81 \cdot 15625 = 1265625$ với dấu $(-1)^4 = 1$. Cách thứ hai dùng $\mathbb{Q}(\zeta_3)$ có biệt thức $-3$ và bậc $2$, và $\mathbb{Q}(\zeta_5)$ có biệt thức $125$ và bậc $4$. Vậy biệt thức là $(-3)^4 \cdot 125^2 = 81 \cdot 15625$. Các số nguyên tố rẽ nhánh là $3$ và $5$.
+Ở đây $\varphi(15) = 8$. Công thức cho $\frac{15^8}{3^{8/2} \cdot 5^{8/4}} = \frac{3^8 \cdot 5^8}{3^4 \cdot 5^2} = 3^4 \cdot 5^6 = 81 \cdot 15625 = 1265625$ với dấu $(-1)^4 = 1$. Cách thứ hai dùng $\mathbb{Q}(\zeta_3)$ có biệt thức $-3$ và bậc $2$, và $\mathbb{Q}(\zeta_5)$ có biệt thức $125$ và bậc $4$. Vậy biệt thức là $(-3)^4 \cdot 125^2 = 81 \cdot 15625$. Các số nguyên tố phân nhánh là $3$ và $5$.
 :::
 
 ::: solution exr:cyfd-split-five
-Cấp của $2$ modulo $5$ là $4$, nên $2$ là quán tính, và nguyên tố duy nhất trên nó là $(2)$ có chuẩn $16$. Vì $11 \equiv 1 \pmod 5$, số nguyên tố $11$ phân rã hoàn toàn, thành bốn nguyên tố có chuẩn $11$. Theo @ex:cyfd-factor-five, phần tử $2 + \zeta_5$ có chuẩn $11$. Vậy các liên hợp $2 + \zeta_5$, $2 + \zeta_5^2$, $2 + \zeta_5^3$ và $2 + \zeta_5^4$ của nó sinh ra các nguyên tố có chuẩn $11$. Nhóm Galois tác động bắc cầu lên bốn nguyên tố, nên mỗi nguyên tố xuất hiện một lần.
+Cấp của $2$ modulo $5$ là $4$, nên $2$ là trơ, và nguyên tố duy nhất trên nó là $(2)$ có chuẩn $16$. Vì $11 \equiv 1 \pmod 5$, số nguyên tố $11$ phân rã hoàn toàn, thành bốn nguyên tố có chuẩn $11$. Theo @ex:cyfd-factor-five, phần tử $2 + \zeta_5$ có chuẩn $11$. Vậy các liên hợp $2 + \zeta_5$, $2 + \zeta_5^2$, $2 + \zeta_5^3$ và $2 + \zeta_5^4$ của nó sinh ra các nguyên tố có chuẩn $11$. Nhóm Galois tác động bắc cầu lên bốn nguyên tố, nên mỗi nguyên tố xuất hiện một lần.
 :::
 
 ::: solution exr:cyfd-forty-nine
@@ -144,8 +144,8 @@ Với $r \neq 0$, ta đặt $s = rt$, và tổng bên trong là $\chi(r)\psi(r)J
 :::
 
 ::: solution exr:cyfd-quadratic-subfield
-1. Nhóm Galois là cyclic có cấp chẵn $p - 1$. Vậy nó có đúng một nhóm con chỉ số $2$, và có đúng một trường con bậc hai $E = \mathbb{Q}(\sqrt d)$ với $d \neq 1$ không có nhân tử bình phương. Một số nguyên tố $\ell \neq p$ không rẽ nhánh trong $\mathbb{Q}(\zeta_p)$, nên nó không rẽ nhánh trong $E$. Theo @thm:ramk-discriminant, chỉ $p$ chia hết $d_E$. Vậy $d_E$ lẻ, và $d_E = d \equiv 1 \pmod 4$. Ước nguyên tố duy nhất của $d$ là $p$, nên $d = p$ hoặc $d = -p$. Đúng một trong hai số này bằng $1$ modulo $4$, và đó là $p^*$.
-2. Nhóm $(\mathbb{Z}/8\mathbb{Z})^\times$ là tích của hai nhóm cấp $2$, nên nó có ba nhóm con chỉ số $2$. Chỉ $2$ có thể rẽ nhánh trong các trường con. Vậy $d$ không có ước nguyên tố lẻ, và $d$ là $-1$, $2$ hoặc $-2$. Vì có ba trường con, cả ba số đều xuất hiện. Các trường con là $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt2)$ và $\mathbb{Q}(\sqrt{-2})$.
+1. Nhóm Galois là cyclic có cấp chẵn $p - 1$. Vậy nó có đúng một nhóm con chỉ số $2$, và có đúng một trường con bậc hai $E = \mathbb{Q}(\sqrt d)$ với $d \neq 1$ không có ước chính phương. Một số nguyên tố $\ell \neq p$ không phân nhánh trong $\mathbb{Q}(\zeta_p)$, nên nó không phân nhánh trong $E$. Theo @thm:ramk-discriminant, chỉ $p$ chia hết $d_E$. Vậy $d_E$ lẻ, và $d_E = d \equiv 1 \pmod 4$. Ước nguyên tố duy nhất của $d$ là $p$, nên $d = p$ hoặc $d = -p$. Đúng một trong hai số này bằng $1$ modulo $4$, và đó là $p^*$.
+2. Nhóm $(\mathbb{Z}/8\mathbb{Z})^\times$ là tích của hai nhóm cấp $2$, nên nó có ba nhóm con chỉ số $2$. Chỉ $2$ có thể phân nhánh trong các trường con. Vậy $d$ không có ước nguyên tố lẻ, và $d$ là $-1$, $2$ hoặc $-2$. Vì có ba trường con, cả ba số đều xuất hiện. Các trường con là $\mathbb{Q}(i)$, $\mathbb{Q}(\sqrt2)$ và $\mathbb{Q}(\sqrt{-2})$.
 :::
 
 ::: solution exr:cyfd-two-forms

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.85pt" height="166.88pt" viewBox="0 0 374.85 166.88">
 <!-- figure s8-ltr-practice from figs/S8/s8-ltr-sticks.py, function practice; fig:ltr-practice -->
-<metadata id="m3-figure">{"name": "s8-ltr-practice", "source": "figs/S8/s8-ltr-sticks.py", "function": "practice", "labels": ["fig:ltr-practice"], "sha256": "9053305f61f0a2c69d162516478151645914da656d684f4e5b600d308186aead"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-practice", "source": "figs/S8/s8-ltr-sticks.py", "function": "practice", "labels": ["fig:ltr-practice"], "sha256": "13ec42cdf34e525d841c6fb54cdf32e5b7ef6ab06006be8a208cfee53f91accf", "alt": "(a) Rows of 1, 2 and 3 triangles made of sticks, pointing up and down in turn, with neighbours sharing a stick. (b) Gardens labelled 1 bed, 2 beds and 3 beds: a row of dark beds in the middle, with one ring of light paving stones all round. The gardens are 3, 4 and 5 squares long and 3 squares high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

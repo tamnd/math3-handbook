@@ -8,8 +8,8 @@ reviewed_by: ""
 
 - CG lấy vectơ của $\mathcal{K}_k(A, b)$ có sai số nhỏ nhất theo chuẩn năng lượng $\lVert x \rVert_A$. Nó là quá trình Lanczos kèm một phân tích $L D L^{\mathsf T}$ của $J_k$, và các hướng của nó liên hợp (@thm:cgm-lanczos-cg, @prop:cgm-conjugate-directions).
 - Sai số là $p_k(A) e_0$ với $p_k \in \mathcal{P}_k^0$ tốt nhất theo chuẩn có trọng số của @eq:cgm-weighted, nên bài toán trên các trị riêng chặn được nó (@eq:cgm-minmax).
-- Trên $[a, b]$, đa thức Chebyshev dịch chuyển giải bài toán min-max với giá trị $1/T_k(\gamma) = 2/(\sigma^{k} + \sigma^{-k})$ (@thm:cgm-chebyshev-minmax, @prop:cgm-cosh-form). Điều này cho chặn $2\sigma^{k}$ và khoảng $\tfrac12 \sqrt{\kappa} \ln(2/\varepsilon)$ bước (@cor:cgm-kappa-bound, @prop:cgm-steps).
-- Một giá trị ngoại lai lớn tốn một bước, và một giá trị ngoại lai nhỏ tốn thêm vài bước (@thm:cgm-outlier). Các cụm và các giá trị Ritz hội tụ về các trị riêng biên làm cho CG nhanh hơn chặn (@prop:cgm-cluster).
+- Trên $[a, b]$, đa thức Chebyshev dịch chuyển giải bài toán min-max với giá trị $1/T_k(\gamma) = 2/(\sigma^{k} + \sigma^{-k})$ (@thm:cgm-chebyshev-minmax, @prop:cgm-cosh-form). Điều này cho cận $2\sigma^{k}$ và khoảng $\tfrac12 \sqrt{\kappa} \ln(2/\varepsilon)$ bước (@cor:cgm-kappa-bound, @prop:cgm-steps).
+- Một giá trị ngoại lai lớn tốn một bước, và một giá trị ngoại lai nhỏ tốn thêm vài bước (@thm:cgm-outlier). Các cụm và các giá trị Ritz hội tụ về các trị riêng biên làm cho CG nhanh hơn cận (@prop:cgm-cluster).
 - Trong số học dấu phẩy động, các vectơ Lanczos mất tính trực giao và CG cần nhiều bước hơn. Nó hoạt động như CG chính xác trên một ma trận lớn hơn có các trị riêng gần các trị riêng của $A$ (@thm:cgm-greenbaum).
 - Tổng của $\alpha_j \lVert r_j \rVert^{2}$ qua $d$ bước tiếp theo ước lượng từ dưới chuẩn năng lượng của sai số (@thm:cgm-error-estimate). Riêng phần dư có thể đánh lừa ta tới một thừa số $\sqrt{\kappa}$ (@eq:cgm-stop).
 - CGNR, hay CGLS, chạy CG trên hệ phương trình chuẩn mà không lập $A^{\mathsf T} A$, với tốc độ của $\kappa(A)^{2}$. LSQR dùng phép đưa về dạng hai đường chéo Golub-Kahan và cho cùng các bước lặp trong số học chính xác (@thm:cgm-lsqr-cgls).

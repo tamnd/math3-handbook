@@ -10,7 +10,12 @@ from s3kit import check
 STEP, R = 0.5, 0.17
 
 
-@figure("s3-arr-practice", size=(FULL, 2.6), panels=4, cols=2)
+ALT = ("Four groups of round counters, in two rows of panels. (a) top left: 2 rows of 6. (b) top right: 3 rows, "
+       "with 5 counters in the top row, 3 in the middle row and 5 in the bottom row, lined up at the left. (c) "
+       "bottom left: 4 rows of 4. (d) bottom right: 3 rows of 2.")
+
+
+@figure("s3-arr-practice", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
 def practice(a, b, c, d):
     for p in (a, b, c, d):
         kid(p)

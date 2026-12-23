@@ -55,7 +55,7 @@ Tam giác có các đỉnh $A(1, 0)$, $B(3, 0)$, $C(1, 2)$ đi tới tam giác $
 :::
 
 ::: exercise exr:mov-fixed {level=1}
-Tìm tất cả các điểm cố định của mỗi phép biến đổi.
+Tìm tất cả các điểm bất động của mỗi phép biến đổi.
 
 1. Phép trượt theo $(2, 0)$.
 2. Phép lật qua đường thẳng $y = x$.
@@ -129,7 +129,7 @@ Thứ tự của hai phép lật có quan trọng không?
 :::
 
 ::: exercise exr:mov-turn-fixed {level=3}
-Hãy chứng minh rằng một phép quay tâm $O$ góc $\theta$, với $0^\circ < \theta < 360^\circ$, có đúng một điểm cố định. Hãy chứng minh rằng một phép trượt theo $(a, b)$ khác $(0, 0)$ không có điểm cố định nào.
+Hãy chứng minh rằng một phép quay tâm $O$ góc $\theta$, với $0^\circ < \theta < 360^\circ$, có đúng một điểm bất động. Hãy chứng minh rằng một phép trượt theo $(a, b)$ khác $(0, 0)$ không có điểm bất động nào.
 :::
 
 ::: exercise exr:mov-flip-antidiagonal {level=3}
@@ -144,5 +144,5 @@ Tìm tất cả các phép đối xứng của một tam giác đều. Hãy gi�
 
 - Bạn của bạn nói rằng một phép lật là một phép quay nửa vòng của trang giấy trong không gian, nên một phép lật là một loại phép quay. Điều gì đúng trong câu này, và vì sao một phép lật không phải là một phép quay của chương này? Hãy dùng chiều quay.
 - Một phép quay một vòng có phải là một phép biến đổi không? Nó giữ cố định những điểm nào? Nó có phải là cùng một phép biến đổi với phép trượt theo $(0, 0)$ không?
-- Bản in 1 đi tới bản in 4 của @fig:mov-opening bằng một phép lật qua một đường thẳng nằm ngang rồi một phép trượt dọc theo đường thẳng đó. Phép biến đổi này là một phép trượt, một phép lật hay một phép quay? Hãy trao đổi về các điểm cố định và chiều quay của nó.
+- Bản in 1 đi tới bản in 4 của @fig:mov-opening bằng một phép lật qua một đường thẳng nằm ngang rồi một phép trượt dọc theo đường thẳng đó. Phép biến đổi này là một phép trượt, một phép lật hay một phép quay? Hãy trao đổi về các điểm bất động và chiều quay của nó.
 - Dự án nhỏ: hãy tự làm một con dấu từ một củ khoai tây hoặc một cục tẩy, với một hình không có phép đối xứng nào. Hãy in một đường viền bằng nó. Chỉ dùng phép trượt cho đường viền thứ nhất, phép trượt và phép lật cho đường viền thứ hai, và phép quay nửa vòng cho đường viền thứ ba. Cho một bạn cùng nhóm xem các đường viền của bạn, và nhờ bạn ấy gọi tên mỗi phép biến đổi.

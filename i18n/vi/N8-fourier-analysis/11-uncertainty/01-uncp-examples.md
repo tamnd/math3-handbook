@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nếu $g(x) = f(\delta x)$ với $\delta > 0$, thì $\hat g(\xi) = \delta^{-1} \hat f(\xi/\delta)$ (@prop:ftr-rules). Vậy phép co giãn làm một bên hẹp lại theo đúng thừa số làm bên kia rộng ra. Với hàm Gauss đây là tích các độ rộng của @fig:uncp-opening. Nhưng một hàm khác có thể hẹp ở cả hai bên. Để loại trừ điều này, ta cần một cận trên mọi hàm.
 
-Độ rộng theo nghĩa chặt nhất là độ dài của một khoảng mà ở ngoài nó hàm bằng $0$. Với cách đo này không hàm nào hẹp ở cả hai bên, vì một lý do đến từ giải tích phức.
+Độ rộng theo nghĩa chặt chẽ nhất là độ dài của một khoảng mà ở ngoài nó hàm bằng $0$. Với cách đo này không hàm nào hẹp ở cả hai bên, vì một lý do đến từ giải tích phức.
 
 ::: proposition prop:uncp-compact-support (Biến đổi của các hàm có giá compact) {lean="none: Mathlib has no entire extension of the transform of a function with compact support"}
 Cho $f \in L^1(\mathbb{R})$ bằng $0$ hầu khắp nơi ngoài $[-R, R]$.

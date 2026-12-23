@@ -1,2 +1,4 @@
 # The labels of figs/G3/g3-geo-shooting.py in Vietnamese.
 '$\text{step}$': '$\text{bước}$'
+alt:
+  g3-geo-shooting: '(a) Mặt xuyến với hai chấm p và q; các đường thử màu xám, một số nét đứt, xuất phát từ p, vài đường quấn quanh ống, và một đường đậm tới q. (b) Độ lệch theo thang lôgarit với các vạch 1, 10 mũ âm 4, âm 8 và âm 12, theo bước từ 0 đến 7: quanh 1 ở các bước 0 đến 3, nhô lên ở bước 1, rồi giảm ngày càng nhanh tới khoảng 10 mũ âm 14.'

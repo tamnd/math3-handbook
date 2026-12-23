@@ -9,8 +9,8 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:kam-opening
-1. $\varphi = \varphi_0 + \nu t$ và $I' = \varepsilon\sin\varphi$. Vậy $I = I_0 + \frac\varepsilon\nu\bigl( \cos\varphi_0 - \cos(\varphi_0 + \nu t) \bigr)$ với $\nu \ne 0$, và thay đổi nhiều nhất là $2\varepsilon/\lvert\nu\rvert$ với mọi $t$. Chặn $\varepsilon t$ là tồi với $t$ lớn.
-2. Ở đây $\varphi_2$ không đổi và $I_2' = \varepsilon\sin\varphi_2$ cũng không đổi. Tác dụng tăng tỉ lệ với $t$, và chặn đạt được với $\varphi_2 = \pi/2$. Vectơ tần số $(1, 0)$ là cộng hưởng.
+1. $\varphi = \varphi_0 + \nu t$ và $I' = \varepsilon\sin\varphi$. Vậy $I = I_0 + \frac\varepsilon\nu\bigl( \cos\varphi_0 - \cos(\varphi_0 + \nu t) \bigr)$ với $\nu \ne 0$, và thay đổi nhiều nhất là $2\varepsilon/\lvert\nu\rvert$ với mọi $t$. Cận $\varepsilon t$ là tồi với $t$ lớn.
+2. Ở đây $\varphi_2$ không đổi và $I_2' = \varepsilon\sin\varphi_2$ cũng không đổi. Tác dụng tăng tỉ lệ với $t$, và cận đạt được với $\varphi_2 = \pi/2$. Vectơ tần số $(1, 0)$ là cộng hưởng.
 3. Viết chuỗi theo các lũy thừa của $u = \varepsilon t$. Theo công thức Taylor theo $u$, sai số sau lũy thừa bậc $k$ nhiều nhất là $u^{k + 1}/(k + 1)!$. Với $u = 1$ và $k = 6$ giá trị này là $1/5040$. Vậy bảy số hạng là đủ.
 :::
 
@@ -112,13 +112,13 @@ Do đó $\lvert z_1 + z_2\alpha\rvert \ge \frac2{3 + \sqrt5}\cdot\frac1{\lvert z
 $$ x_1'' + x_1 = -2\nu_1x_0'' - x_0^3 = 2\nu_1A\cos s - A^3\bigl( \tfrac34\cos s + \tfrac14\cos3s \bigr) . $$
 Số hạng với $\cos s$ triệt tiêu với $\nu_1 = \frac38A^2$. Phương trình $x_1'' + x_1 = -\frac14A^3\cos3s$ có nghiệm $\frac1{32}A^3\cos3s$. Với $x_1(0) = x_1'(0) = 0$ ta được $x_1 = \frac1{32}A^3(\cos3s - \cos s)$.
 
-*Các chặn.* Năng lượng $\frac12x'^2 + \frac12x^2 + \frac14\varepsilon x^4$ không đổi, nên
+*Các cận.* Năng lượng $\frac12x'^2 + \frac12x^2 + \frac14\varepsilon x^4$ không đổi, nên
 $$ x'^2 = (A^2 - x^2)\bigl( 1 + \tfrac12\varepsilon(A^2 + x^2) \bigr) . $$
 Với $x = A\sin u$ điều này cho $u'^2 = 1 + w$ với $w = \frac12\delta(1 + \sin^2u) \ge 0$. Một chu kỳ ứng với việc $u$ tăng thêm $2\pi$. Vậy $2\pi/\nu = \int_0^{2\pi}(1 + w)^{-1/2}\,du$, và $1/\nu$ là trung bình của $(1 + w)^{-1/2}$ theo $u$. Các trung bình của $\sin^2u$ và $\sin^4u$ là $\frac12$ và $\frac38$. Vậy trung bình của $w$ là $\frac34\delta$, và trung bình của $w^2$ là $\frac14\delta^2(1 + 1 + \frac38) = \frac{19}{32}\delta^2$.
 
-Hàm $(1 + w)^{-1/2}$ là lồi. Theo bất đẳng thức Jensen $1/\nu \ge (1 + \frac34\delta)^{-1/2}$, nên $\nu \le \sqrt{1 + \frac34\delta} \le 1 + \frac38\delta$. Với chặn kia ta dùng $(1 + w)^{-1/2} \le 1 - \frac12w + \frac38w^2$ với $w \ge 0$, theo công thức Taylor. Do đó
+Hàm $(1 + w)^{-1/2}$ là lồi. Theo bất đẳng thức Jensen $1/\nu \ge (1 + \frac34\delta)^{-1/2}$, nên $\nu \le \sqrt{1 + \frac34\delta} \le 1 + \frac38\delta$. Với cận kia ta dùng $(1 + w)^{-1/2} \le 1 - \frac12w + \frac38w^2$ với $w \ge 0$, theo công thức Taylor. Do đó
 $$ \frac1\nu \le 1 - y , \qquad y = \tfrac38\delta - \tfrac{57}{256}\delta^2 . $$
-Vì $1/\nu > 0$, ta có $y < 1$, và $\nu \ge 1/(1 - y) \ge 1 + y$. Hai chặn cho $\nu = 1 + \frac38\delta + O(\delta^2)$ với tần số thật.
+Vì $1/\nu > 0$, ta có $y < 1$, và $\nu \ge 1/(1 - y) \ge 1 + y$. Hai cận cho $\nu = 1 + \frac38\delta + O(\delta^2)$ với tần số thật.
 :::
 
 ::: solution exr:kam-rope
@@ -128,7 +128,7 @@ Sự thay đổi phải chậm so với một lần đu. Chu kỳ là $2\pi\sqrt
 :::
 
 ::: solution exr:kam-averaging
-*Một chặn cho một hàm có trung bình $0$.* Cho $h(t)$ có chu kỳ $2\pi$ và trung bình $0$, với $\lvert h\rvert \le M$. Khi đó $\lvert\int_0^th\rvert \le \pi M$ với mọi $t$. Thật vậy ta có thể lấy $0 \le t \le 2\pi$. Với $t \le \pi$ chặn là hiển nhiên, và với $t > \pi$ tích phân bằng $-\int_t^{2\pi}h$.
+*Một cận cho một hàm có trung bình $0$.* Cho $h(t)$ có chu kỳ $2\pi$ và trung bình $0$, với $\lvert h\rvert \le M$. Khi đó $\lvert\int_0^th\rvert \le \pi M$ với mọi $t$. Thật vậy ta có thể lấy $0 \le t \le 2\pi$. Với $t \le \pi$ cận là hiển nhiên, và với $t > \pi$ tích phân bằng $-\int_t^{2\pi}h$.
 
 Cho $g = f - \bar f$ và $G(x, t) = \int_0^tg(x, s)\,ds$. Khi đó $\lvert g\rvert \le 2B$ và $\lVert\partial_xg\rVert \le 2L$, và cả hai có trung bình $0$ theo $t$. Vậy $\lvert G\rvert \le 2\pi B$ và $\lVert\partial_xG\rVert \le 2\pi L$.
 
@@ -154,7 +154,7 @@ $$ 0 = \int_0^{2\pi}(P_\tau Q_\varphi + PQ_{\varphi\tau})\,d\varphi = \int_0^{2\
 $$ J_*' = \varepsilon g - \frac\varepsilon\nu\,g\,\nu + O(\varepsilon^2) = O(\varepsilon^2) . $$
 Chọn $a < a'' < a'$ và $b' < b'' < b$. Trên tập compact $a'' \le I \le b''$, $0 \le \tau \le 1$ có các hằng số với $\lvert J_*'\rvert \le C_1\varepsilon^2$ và $\lvert I - J_*\rvert \le C_2\varepsilon$. Vậy chừng nào nghiệm còn ở trong tập này và $t \le 1/\varepsilon$,
 $$ \lvert I(t) - I(0)\rvert \le C_1\varepsilon^2t + 2C_2\varepsilon \le (C_1 + 2C_2)\varepsilon = C\varepsilon . $$
-Chọn $\varepsilon_0$ với $C\varepsilon_0 < \min(a' - a'', b'' - b')$. Khi đó nghiệm không thể đến $I = a''$ hoặc $I = b''$. Nó ở lại trong một tập compact, nên nó tồn tại cho đến thời điểm $1/\varepsilon$, và chặn đúng ở đó.
+Chọn $\varepsilon_0$ với $C\varepsilon_0 < \min(a' - a'', b'' - b')$. Khi đó nghiệm không thể đến $I = a''$ hoặc $I = b''$. Nó ở lại trong một tập compact, nên nó tồn tại cho đến thời điểm $1/\varepsilon$, và cận đúng ở đó.
 :::
 
 ::: solution exr:kam-diophantine-measure

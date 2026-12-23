@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.06pt" height="117.12pt" viewBox="0 0 372.06 117.12">
 <!-- figure s2-est-undo from figs/S2/s2-est-undo.py, function undo; fig:est-undo -->
-<metadata id="m3-figure">{"name": "s2-est-undo", "source": "figs/S2/s2-est-undo.py", "function": "undo", "labels": ["fig:est-undo"], "sha256": "f7b1504d84c71cd2cbd6e05e48aca2148c7d8dcf7e4a31f5b8f309e572885c66"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-undo", "source": "figs/S2/s2-est-undo.py", "function": "undo", "labels": ["fig:est-undo"], "sha256": "5df61831752b2be68a27dec364cefa7834e45873d247723b3a7f55eb066110fb", "alt": "Two rows of three boxes joined by arrows. (a) 604, an arrow −278 to 326, then a coloured arrow +278 back to 604. (b) 468, an arrow +357 to 825, then a coloured arrow −357 back to 468."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,3 +1,5 @@
 # The labels of figs/S3/s3-tws-practice.py in Vietnamese.
 'Ben': 'Ben'
 'Kim': 'Kim'
+alt:
+  s3-tws-practice: 'Bốn sơ đồ đoạn thẳng. (a) 4 phần bằng nhau, mỗi phần 9, trên cả đoạn có dấu ngoặc và dấu chấm hỏi. (b) 6 phần bằng nhau, phần nào cũng có dấu chấm hỏi, trên cả đoạn ghi 42. (c) Ben: một đoạn 8; Kim, ở dưới: 4 phần, mỗi phần 8, dưới đoạn của Kim có dấu ngoặc và dấu chấm hỏi. (d) 3 phần, mỗi phần 7, và một phần ngắn hơn ghi 5, trên cả đoạn có dấu chấm hỏi.'

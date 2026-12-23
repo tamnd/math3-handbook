@@ -2,3 +2,5 @@
 (a)~the basis of $\mathbb{R}^3$: (a)~cơ sở của $\mathbb{R}^3$
 (b)~the images in $\mathbb{R}^2$: (b)~các ảnh trong $\mathbb{R}^2$
 (c)~the matrix: (c)~ma trận
+alt:
+  a1-matrix-columns: (a) Các trục x, y, z với các mũi tên e1, e2, e3 dọc theo chúng. (b) Các trục của mặt phẳng với các mũi tên T e1 chếch xuống bên phải, T e2 dọc trục ngang, và T e3 thẳng lên. (c) Một ma trận tô màu với các hàng 1 2 0 và âm 1 0 3, các cột ghi T e1, T e2, T e3.

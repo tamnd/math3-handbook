@@ -70,7 +70,7 @@ return count
 
 Với $f = (1, 0, 1, 0, 0, 1, 1, 0)$, ba lượt cho $(1, 1, 1, 1, 1, -1, 1, 1)$, rồi $(2, 2, 0, 0, 2, 0, 0, -2)$, rồi $W_3 f = (4, 2, 0, -2, 0, 2, 0, 2)$.
 
-## Một bước đi ngẫu nhiên
+## Một bước ngẫu nhiên
 
 Một người đi bộ trên $\mathbb{Z}/N\mathbb{Z}$ xuất phát tại $0$. Ở mỗi bước, người đó đứng yên với xác suất $\frac12$, và di chuyển thêm $1$ hoặc $-1$ với xác suất $\frac14$ cho mỗi khả năng. Cho $p_n(x)$ là xác suất người đó ở $x$ sau $n$ bước. Phải mất bao lâu thì mọi vị trí có khả năng gần như nhau?
 

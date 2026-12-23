@@ -24,7 +24,11 @@ check("tile 50", kind(50), CORE[1])
 check("hidden tiles", "".join(kind(m) for m in (6, 7, 8)), "WDL")
 
 
-@figure("s8-nxt-game", size=(FULL, 1.2))
+ALT_NXT_GAME = ("A row of 6 tiles numbered 1 to 6: dark, light, white, dark, light, white. After them, a closed "
+                "book covers the rest of the row. On the far right is 50 with a question mark.")
+
+
+@figure("s8-nxt-game", size=(FULL, 1.2), alt=ALT_NXT_GAME)
 def game(c):
     kid(c)
     s = 0.62
@@ -43,7 +47,12 @@ def game(c):
 SHAPES = "TCCS"
 
 
-@figure("s8-nxt-practice", size=(FULL, 1.1), panels=2, ratios=(1, 1.2))
+ALT_NXT_PRACTICE = ("(a) Shapes: triangle, circle, circle, square, triangle, circle, circle, square, then three "
+                    "dots. (b) Tiles under a card: dark, light, white, dark, light, then a grey card covering 3 "
+                    "tiles, then white, dark, light, white.")
+
+
+@figure("s8-nxt-practice", size=(FULL, 1.1), panels=2, ratios=(1, 1.2), alt=ALT_NXT_PRACTICE)
 def practice(a, b):
     kid(a)
     for i in range(8):

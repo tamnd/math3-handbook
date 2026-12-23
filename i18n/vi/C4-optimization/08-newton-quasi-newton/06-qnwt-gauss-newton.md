@@ -63,18 +63,18 @@ Cho $J \in \mathbb{R}^{N \times n}$ và $r \in \mathbb{R}^N$ với $J^{\mathsf T
 $$ d(\lambda) = -(J^{\mathsf T} J + \lambda I)^{-1} J^{\mathsf T} r . $$ {#eq:qnwt-lm}
 1. $d(\lambda)$ là điểm cực tiểu duy nhất của $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$.
 2. $d(\lambda)$ cực tiểu hóa $\lVert J d + r \rVert^2$ trên hình cầu $\lVert d \rVert \le \lVert d(\lambda) \rVert$.
-3. $\lVert d(\lambda) \rVert$ giảm chặt theo $\lambda$, và $\lambda d(\lambda) \to -J^{\mathsf T} r$ khi $\lambda \to \infty$. Nếu $J$ có hạng cột đầy đủ, $d(\lambda)$ tiến tới bước Gauss-Newton khi $\lambda \to 0$.
+3. $\lVert d(\lambda) \rVert$ giảm ngặt theo $\lambda$, và $\lambda d(\lambda) \to -J^{\mathsf T} r$ khi $\lambda \to \infty$. Nếu $J$ có hạng cột đầy đủ, $d(\lambda)$ tiến tới bước Gauss-Newton khi $\lambda \to 0$.
 :::
 
 ::: proof
-(1) Hàm $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$ là một hàm bậc hai với ma trận $J^{\mathsf T} J + \lambda I$, có các trị riêng không nhỏ hơn $\lambda > 0$. Vậy nó lồi chặt, và gradient $2 (J^{\mathsf T} J + \lambda I) d + 2 J^{\mathsf T} r$ của nó chỉ bằng không tại $d(\lambda)$.
+(1) Hàm $\lVert J d + r \rVert^2 + \lambda \lVert d \rVert^2$ là một hàm bậc hai với ma trận $J^{\mathsf T} J + \lambda I$, có các trị riêng không nhỏ hơn $\lambda > 0$. Vậy nó lồi ngặt, và gradient $2 (J^{\mathsf T} J + \lambda I) d + 2 J^{\mathsf T} r$ của nó chỉ bằng không tại $d(\lambda)$.
 
 (2) Cho $\lVert d \rVert \le \lVert d(\lambda) \rVert$. Theo (1),
 $$ \lVert J d + r \rVert^2 \ge \lVert J d(\lambda) + r \rVert^2 + \lambda \bigl( \lVert d(\lambda) \rVert^2 - \lVert d \rVert^2 \bigr) \ge \lVert J d(\lambda) + r \rVert^2 . $$
 
 (3) Theo @thm:spectral-real, $J^{\mathsf T} J = Q \operatorname{diag}(\theta_1, \dots, \theta_n) Q^{\mathsf T}$ với $Q$ trực giao và mọi $\theta_i \ge 0$. Đặt $c = Q^{\mathsf T} J^{\mathsf T} r \ne 0$. Khi đó
 $$ \lVert d(\lambda) \rVert^2 = \sum_{i=1}^n \frac{c_i^2}{(\theta_i + \lambda)^2} , \qquad \lambda d(\lambda) = -Q \operatorname{diag}\Bigl( \frac{\lambda}{\theta_i + \lambda} \Bigr) c . $$
-Mỗi số hạng của tổng giảm theo $\lambda$, giảm chặt khi $c_i \ne 0$. Khi $\lambda \to \infty$, $\lambda d(\lambda) \to -Q c = -J^{\mathsf T} r$. Với hạng cột đầy đủ mọi $\theta_i > 0$, và $d(\lambda) \to -Q \operatorname{diag}(1/\theta_i) c = -(J^{\mathsf T} J)^{-1} J^{\mathsf T} r$.
+Mỗi số hạng của tổng giảm theo $\lambda$, giảm ngặt khi $c_i \ne 0$. Khi $\lambda \to \infty$, $\lambda d(\lambda) \to -Q c = -J^{\mathsf T} r$. Với hạng cột đầy đủ mọi $\theta_i > 0$, và $d(\lambda) \to -Q \operatorname{diag}(1/\theta_i) c = -(J^{\mathsf T} J)^{-1} J^{\mathsf T} r$.
 :::
 
 Theo (2), $d(\lambda)$ là bước vùng tin cậy của @sec:qnwt-modified cho mô hình $\frac12 \lVert J d + r \rVert^2$ với bán kính $\lVert d(\lambda) \rVert$. Phương pháp điều khiển $\lambda$ thay cho bán kính. Theo (3), $\lambda$ lớn cho một bước ngắn gần với bước gradient $-\nabla f / \lambda$, và $\lambda$ nhỏ cho bước Gauss-Newton. **Phương pháp Levenberg-Marquardt** đi các bước @eq:qnwt-lm. Nó giảm $\lambda_k$ sau một bước làm giảm $f$, và nó tăng $\lambda_k$ rồi thử lại sau một bước không làm được điều đó.

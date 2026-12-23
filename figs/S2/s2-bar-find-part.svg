@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="86.01pt" viewBox="0 0 376.97 86.01">
 <!-- figure s2-bar-find-part from figs/S2/s2-bar-find-part.py, function find_part; fig:bar-find-part -->
-<metadata id="m3-figure">{"name": "s2-bar-find-part", "source": "figs/S2/s2-bar-find-part.py", "function": "find_part", "labels": ["fig:bar-find-part"], "sha256": "2b9336dd4636014367f5d44378646598cd60753105892907204ee05d081d27eb"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-find-part", "source": "figs/S2/s2-bar-find-part.py", "function": "find_part", "labels": ["fig:bar-find-part"], "sha256": "781b627bd35c5b3bd61c9da1277d12f36d98bee381bd2e4c9faa4844807388ac", "alt": "Two bars, each with a brace over it. (a) Stickers: the whole 500 is over a bar cut into a shaded part 326 and a part with a question mark. (b) Marbles: the whole 81 is over a bar cut into a shaded part with a question mark and a part 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

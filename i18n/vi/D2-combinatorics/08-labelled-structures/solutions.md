@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:lbl-constructions
 1. Theo @eq:lbl-product có $\binom{5}{1} \cdot 1 \cdot 3! = 30$. Mỗi đối tượng là một nhãn đơn cùng với một hoán vị vòng của bốn nhãn còn lại.
 2. Các hệ số của $1/(2 - \exp x)$ cho 75. Các số toàn ánh là $1, 14, 36, 24$, với tổng 75.
-3. Chúng tạo thành $\operatorname{SET}_2(\operatorname{CYC}(\mathcal{Z}))$, với chuỗi $\frac12 \bigl( \log \frac{1}{1 - x} \bigr)^2$. Hệ số của $x^4$ là $\frac12 \bigl( \frac23 + \frac14 \bigr) = \frac{11}{24}$, nên có 11: 8 hoán vị có một 3-chu trình và một điểm cố định, và 3 hoán vị có hai 2-chu trình.
+3. Chúng tạo thành $\operatorname{SET}_2(\operatorname{CYC}(\mathcal{Z}))$, với chuỗi $\frac12 \bigl( \log \frac{1}{1 - x} \bigr)^2$. Hệ số của $x^4$ là $\frac12 \bigl( \frac23 + \frac14 \bigr) = \frac{11}{24}$, nên có 11: 8 hoán vị có một 3-chu trình và một điểm bất động, và 3 hoán vị có hai 2-chu trình.
 :::
 
 ::: answer chk:lbl-exponential
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lbl-trees
 1. Hệ số của $x^3$ trong $\exp T$ là $\frac32 + 1 + \frac16 = \frac83$, nên $t_4 = 4! \cdot \frac83 = 64 = 4^3$.
-2. Các điểm tuần hoàn là 1, 2, 3, tạo thành một 3-chu trình, và điểm cố định 6. Cây của 1 chứa 4 và 5, với 4 là con của 1 và 5 là con của 4. Các cây của 2, 3 và 6 là các đỉnh đơn.
+2. Các điểm tuần hoàn là 1, 2, 3, tạo thành một 3-chu trình, và điểm bất động 6. Cây của 1 chứa 4 và 5, với 4 là con của 1 và 5 là con của 4. Các cây của 2, 3 và 6 là các đỉnh đơn.
 3. Một rừng gồm ba đỉnh đơn. Sáu rừng có một cạnh, với 3 cách chọn cạnh và 2 cách chọn gốc của nó, và một đỉnh đơn. Chín rừng là các cây có gốc. Tổng cộng là $16 = 4^2$.
 :::
 
@@ -66,7 +66,7 @@ reviewed_by: ""
 ::: solution exr:lbl-cycles-three
 1. $A = \exp(x + x^2/2 + x^3/3)$, nên $A' = (1 + x + x^2) A$ theo @lem:smb-exp-log. Hệ số của $x^n/n!$ cho hệ thức truy hồi.
 2. $1, 1, 2, 6, 18, 66, 276, 1212$.
-3. Một hoán vị của $[5]$ có một 4-chu trình có một điểm cố định, nên có $5 \cdot 3! = 30$ hoán vị như vậy, và có $4! = 24$ chu trình độ dài năm. Vậy $a_5 = 120 - 30 - 24 = 66$.
+3. Một hoán vị của $[5]$ có một 4-chu trình có một điểm bất động, nên có $5 \cdot 3! = 30$ hoán vị như vậy, và có $4! = 24$ chu trình độ dài năm. Vậy $a_5 = 120 - 30 - 24 = 66$.
 :::
 
 ::: solution exr:lbl-blocks-two-three
@@ -77,7 +77,7 @@ reviewed_by: ""
 
 ::: solution exr:lbl-no-fixed-maps
 1. Mỗi $i$ có $n - 1$ cách chọn $f(i) \ne i$, nên có $(n - 1)^n$.
-2. Một điểm cố định là một chu trình độ dài 1 trong tập các chu trình cây. Các chu trình độ dài 1 tạo thành $\operatorname{CYC}_1(\mathcal{T})$, với chuỗi $T$. Vậy các ánh xạ không có điểm cố định tạo thành $\operatorname{SET}$ của các chu trình còn lại, với chuỗi $\exp \bigl( \log \frac{1}{1 - T} - T \bigr) = \exp(-T)/(1 - T)$.
+2. Một điểm bất động là một chu trình độ dài 1 trong tập các chu trình cây. Các chu trình độ dài 1 tạo thành $\operatorname{CYC}_1(\mathcal{T})$, với chuỗi $T$. Vậy các ánh xạ không có điểm bất động tạo thành $\operatorname{SET}$ của các chu trình còn lại, với chuỗi $\exp \bigl( \log \frac{1}{1 - T} - T \bigr) = \exp(-T)/(1 - T)$.
 3. Với $T = x + x^2 + \frac32 x^3 + \dots$, ta được $\exp(-T) = 1 - x - \frac12 x^2 - \frac23 x^3 + \dots$ và $1/(1 - T) = 1 + x + 2x^2 + \frac92 x^3 + \dots$. Tích là $1 + 0 \cdot x + \frac12 x^2 + \frac43 x^3 + \dots$, cho $0, 1, 8$ với $n = 1, 2, 3$.
 :::
 

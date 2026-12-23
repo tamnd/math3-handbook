@@ -24,7 +24,12 @@ for v in ((1, 2, 3), (-2, 0.5, 4), (0, -1, 1)):
 NAMES = [r"\mathbf{e}_1", r"\mathbf{e}_2", r"\mathbf{e}_3"]
 
 
-@figure("a1-matrix-columns", size=(FULL, 1.9), panels=3, view=(-55, 18), share=False, ratios=(1, 1.1, 0.9))
+ALT = ("(a) Axes x, y, z with arrows e1, e2, e3 along them. (b) Plane axes with arrows T e1, down and to the right, "
+       "T e2, along the horizontal axis, and T e3, straight up. (c) A shaded matrix with rows 1 2 0 and minus 1 0 "
+       "3, its columns labelled T e1, T e2, T e3.")
+
+
+@figure("a1-matrix-columns", size=(FULL, 1.9), panels=3, view=(-55, 18), share=False, ratios=(1, 1.1, 0.9), alt=ALT)
 def matrix_columns(a, b, c):
     a.axes3(length=1.5, labels=("x", "y", "z"))
     for e, name, where in zip(E, NAMES, ("below", "below right", "left"), strict=True):

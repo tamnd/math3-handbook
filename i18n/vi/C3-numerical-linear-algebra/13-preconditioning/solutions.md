@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pcd-next
-1. Một sự trao đổi thông tin toàn cục ở mỗi bước, điều làm cho chặn trên $\kappa$ không phụ thuộc vào số miền con.
+1. Một sự trao đổi thông tin toàn cục ở mỗi bước, điều làm cho cận cho $\kappa$ không phụ thuộc vào số miền con.
 2. Nó là một ánh xạ tuyến tính cố định, đối xứng xác định dương khi phép làm trơn đối xứng và hội tụ.
 3. Jacobi, các bộ tiền điều kiện đa thức và các nghịch đảo xấp xỉ thưa.
 :::
@@ -99,11 +99,11 @@ $M^{-1/2} A M^{-1/2}$ đối xứng, nên $A x = \lambda M x$ có các vectơ ri
 :::
 
 ::: solution exr:pcd-van-der-sluis
-Chứng minh nằm trong bài. Tính xác định dương cho $\lvert \hat{a}_{ij} \rvert < 1$ và $\lambda_{\min}(B) > 0$. Chặn trên số phần tử khác không trong một hàng cho $\lVert \hat{A} \rVert_\infty \le q$.
+Chứng minh nằm trong bài. Tính xác định dương cho $\lvert \hat{a}_{ij} \rvert < 1$ và $\lambda_{\min}(B) > 0$. Cận cho số phần tử khác không trong một hàng cho $\lVert \hat{A} \rVert_\infty \le q$.
 :::
 
 ::: solution exr:pcd-meijerink
-Việc bỏ các phần tử ngoài đường chéo giữ nguyên tính trội ngặt. Cho $S$ chéo trội ngặt với $a = s_{11} > 0$ và các phần tử của phần bù Schur $t_{ij} = s_{ij} - s_{i1} s_{1j} / a$. Khi đó $t_{ii} - \sum_{j \ne i} \lvert t_{ij} \rvert \ge s_{ii} - \sum_{j \ne i, 1} \lvert s_{ij} \rvert - \lvert s_{i1} \rvert \sum_{j \ne 1} \lvert s_{1j} \rvert / a$. Tổng cuối nhỏ hơn $a$, nên chặn này ít nhất bằng $s_{ii} - \sum_{j \ne i} \lvert s_{ij} \rvert > 0$. Với $i \ne j$, $s_{i1} s_{1j} \ge 0$, nên $t_{ij} \le s_{ij} \le 0$ và phần bù Schur lại là một ma trận Z. Vậy mọi phần tử trụ đều dương, và các dấu của ma trận Z được chuyển sang $L$ và $U$.
+Việc bỏ các phần tử ngoài đường chéo giữ nguyên tính trội ngặt. Cho $S$ chéo trội ngặt với $a = s_{11} > 0$ và các phần tử của phần bù Schur $t_{ij} = s_{ij} - s_{i1} s_{1j} / a$. Khi đó $t_{ii} - \sum_{j \ne i} \lvert t_{ij} \rvert \ge s_{ii} - \sum_{j \ne i, 1} \lvert s_{ij} \rvert - \lvert s_{i1} \rvert \sum_{j \ne 1} \lvert s_{1j} \rvert / a$. Tổng cuối nhỏ hơn $a$, nên cận này ít nhất bằng $s_{ii} - \sum_{j \ne i} \lvert s_{ij} \rvert > 0$. Với $i \ne j$, $s_{i1} s_{1j} \ge 0$, nên $t_{ij} \le s_{ij} \le 0$ và phần bù Schur lại là một ma trận Z. Vậy mọi phần tử trụ đều dương, và các dấu của ma trận Z được chuyển sang $L$ và $U$.
 :::
 
 ::: solution exr:pcd-saddle-three

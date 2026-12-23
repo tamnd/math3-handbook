@@ -46,7 +46,7 @@ $$ d'(s) = f(s, \alpha(s)) - \alpha'(s) > 0 . $$
 Nếu $d(t_0) = 0$, điều này cho $d > 0$ trên một khoảng $(t_0, t_0 + \delta)$. Nếu $d(t_0) > 0$, điều đó cũng đúng theo tính liên tục. Giả sử $d$ có một không điểm trong $(t_0, t_1)$, và cho $s$ là không điểm nhỏ nhất sau $t_0 + \delta/2$. Nó tồn tại, vì tập không điểm của $d$ là đóng. Khi đó $d > 0$ trên $(t_0, s)$ và $d(s) = 0$, nên $d'(s) = \lim_{h \to 0^+} (d(s) - d(s - h))/h \le 0$. Điều này mâu thuẫn với $d'(s) > 0$.
 :::
 
-Chứng minh không cần điều kiện Lipschitz, vì các bất đẳng thức là chặt. Một vùng nằm giữa một hàng rào dưới ở bên dưới và một hàng rào trên ở bên trên là một [phễu]{.idx}: một nghiệm đi vào nó thì ở lại trong nó. Một vùng nằm giữa một hàng rào trên ở bên dưới và một hàng rào dưới ở bên trên là một [phản phễu]{.idx}: các nghiệm rời khỏi nó qua cả hai hàng rào. Các tên này là của cuốn sách của Hubbard và West [@hubbard1991].
+Chứng minh không cần điều kiện Lipschitz, vì các bất đẳng thức là ngặt. Một vùng nằm giữa một hàng rào dưới ở bên dưới và một hàng rào trên ở bên trên là một [phễu]{.idx}: một nghiệm đi vào nó thì ở lại trong nó. Một vùng nằm giữa một hàng rào trên ở bên dưới và một hàng rào dưới ở bên trên là một [phản phễu]{.idx}: các nghiệm rời khỏi nó qua cả hai hàng rào. Các tên này là của cuốn sách của Hubbard và West [@hubbard1991].
 
 ## Ví dụ xuyên suốt
 

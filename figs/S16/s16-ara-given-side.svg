@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.84pt" height="85.96pt" viewBox="0 0 374.84 85.96">
 <!-- figure s16-ara-given-side from figs/S16/s16-ara-bolyai.py, function given_side; fig:ara-given-side -->
-<metadata id="m3-figure">{"name": "s16-ara-given-side", "source": "figs/S16/s16-ara-bolyai.py", "function": "given_side", "labels": ["fig:ara-given-side"], "sha256": "97f3f26cc9b654c7b87eecb65862a33a3770eb1836433c7301e8737cddb91f6a"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-given-side", "source": "figs/S16/s16-ara-bolyai.py", "function": "given_side", "labels": ["fig:ara-given-side"], "sha256": "456ad939a2115ea80751d1aa2204b7d67dcc5ea3a2245b137a897a43643bb1d9", "alt": "(a) Two shaded half-rectangles, stacked, then side by side. (b) The rectangle ABCD and the dashed parallelogram ABEF, F on DC, E beyond C, AF marked c. (c) ABEF with AF marked c, and a tilted rectangle on AF below it, with a right-angle mark at A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

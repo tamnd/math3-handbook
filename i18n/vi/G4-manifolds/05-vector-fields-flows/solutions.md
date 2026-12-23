@@ -89,7 +89,7 @@ $$ X\big( Y(fg) \big) = X(f \, Yg + g \, Yf) = (Xf)(Yg) + f \, X(Yg) + (Xg)(Yf) 
 :::
 
 ::: solution exr:vff-s3-frame
-1. Viết $X_i = A_i \mathbf{x}$. Mỗi ma trận $A_i$ phản xứng và trực giao, và $A_1 A_2 = A_3$, $A_2 A_3 = A_1$, $A_3 A_1 = A_2$, như bạn có thể kiểm tra bằng phép nhân. Với $A$ phản xứng, $\mathbf{x} \cdot A\mathbf{x} = 0$, nên mỗi $X_i$ tiếp xúc với $S^3$, và nó trơn trên $S^3$ theo @prop:vff-restriction. Vì $A_i$ trực giao, $\lVert X_i \rVert = \lVert \mathbf{x} \rVert = 1$. Với $i \ne j$, $A_i\mathbf{x} \cdot A_j\mathbf{x} = -\mathbf{x} \cdot A_i A_j \mathbf{x}$, và $A_i A_j = \pm A_k$ phản xứng, nên tích này bằng $0$. Ba vectơ trực chuẩn trong không gian $3$ chiều $T_pS^3$ là một cơ sở.
+1. Viết $X_i = A_i \mathbf{x}$. Mỗi ma trận $A_i$ phản đối xứng và trực giao, và $A_1 A_2 = A_3$, $A_2 A_3 = A_1$, $A_3 A_1 = A_2$, như bạn có thể kiểm tra bằng phép nhân. Với $A$ phản đối xứng, $\mathbf{x} \cdot A\mathbf{x} = 0$, nên mỗi $X_i$ tiếp xúc với $S^3$, và nó trơn trên $S^3$ theo @prop:vff-restriction. Vì $A_i$ trực giao, $\lVert X_i \rVert = \lVert \mathbf{x} \rVert = 1$. Với $i \ne j$, $A_i\mathbf{x} \cdot A_j\mathbf{x} = -\mathbf{x} \cdot A_i A_j \mathbf{x}$, và $A_i A_j = \pm A_k$ phản đối xứng, nên tích này bằng $0$. Ba vectơ trực chuẩn trong không gian $3$ chiều $T_pS^3$ là một cơ sở.
 2. $D(B\mathbf{x}) = B$ và $D(A\mathbf{x}) = A$, nên @eq:vff-bracket-coordinates cho $B A\mathbf{x} - A B\mathbf{x}$.
 3. Chuyển vị của $A_1 A_2 = A_3$ là $A_2 A_1 = -A_3$. Vậy $[X_1, X_2] = (A_2 A_1 - A_1 A_2)\mathbf{x} = -2A_3\mathbf{x} = -2X_3$. Tương tự $[X_2, X_3] = -2X_1$ và $[X_3, X_1] = -2X_2$. Sai khác thừa số $-1$, đây là các quy tắc $[i, j] = 2k$ của các quaternion $i$, $j$, $k$, và Chương 12 gặp lại chúng như các trường bất biến trái trên $S^3$.
 :::
@@ -97,7 +97,7 @@ $$ X\big( Y(fg) \big) = X(f \, Yg + g \, Yf) = (Xf)(Yg) + f \, X(Yg) + (Xg)(Yf) 
 ::: solution exr:vff-linear-growth
 Cho $\gamma \colon J \to \mathbb{R}^n$ là một đường cong tích phân cực đại, và giả sử $b = \sup J < \infty$. Với $0 \le t < b$, đặt $u(t) = 1 + \lVert \gamma(t) \rVert$. Từ $\gamma(t) = \gamma(0) + \int_0^t X(\gamma(r)) \, dr$,
 $$ u(t) \le u(0) + C \int_0^t u(r) \, dr = U(t) . $$
-Khi đó $U' = Cu \le CU$, nên $(e^{-Ct} U)' \le 0$, và $u(t) \le U(t) \le u(0) e^{Ct} \le u(0) e^{Cb}$. Vậy $\gamma(t)$ nằm trong quả cầu đóng bán kính $u(0)e^{Cb}$ với $0 \le t < b$, một tập compact. Điều này mâu thuẫn với @prop:vff-escape. Vậy $\sup J = \infty$. Trường $-X$ thỏa cùng chặn đó, và các đường cong của nó là $t \mapsto \gamma(-t)$, nên cũng có $\inf J = -\infty$.
+Khi đó $U' = Cu \le CU$, nên $(e^{-Ct} U)' \le 0$, và $u(t) \le U(t) \le u(0) e^{Ct} \le u(0) e^{Cb}$. Vậy $\gamma(t)$ nằm trong quả cầu đóng bán kính $u(0)e^{Cb}$ với $0 \le t < b$, một tập compact. Điều này mâu thuẫn với @prop:vff-escape. Vậy $\sup J = \infty$. Trường $-X$ thỏa cùng cận đó, và các đường cong của nó là $t \mapsto \gamma(-t)$, nên cũng có $\inf J = -\infty$.
 :::
 
 ::: solution exr:vff-reparametrize

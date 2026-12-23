@@ -29,7 +29,7 @@ Cho $\lambda > \omega$ là một số thứ tự giới hạn. Khi đó $V_\lamb
 :::
 
 ::: proof
-Ta đi qua từng tiên đề. Tiên đề mở rộng và tiên đề chính quy đúng trong mỗi tập bắc cầu: hai phần tử của $V_\lambda$ có cùng các phần tử trong $V_\lambda$ thì có cùng các phần tử, vì $V_\lambda$ bắc cầu.
+Ta đi qua từng tiên đề. Tiên đề ngoại diên và tiên đề chính quy đúng trong mỗi tập bắc cầu: hai phần tử của $V_\lambda$ có cùng các phần tử trong $V_\lambda$ thì có cùng các phần tử, vì $V_\lambda$ bắc cầu.
 
 Tiên đề tách: nếu $x \in V_\lambda$ và $y \subseteq x$ thì $\operatorname{rank}(y) \le \operatorname{rank}(x) < \lambda$, nên $y \in V_\lambda$. Tiên đề cặp, tiên đề hợp và tiên đề tập lũy thừa: theo @prop:cum-rank-properties, các tập $\{x, y\}$, $\bigcup x$ và $\mathcal{P}(x)$ có hạng lần lượt không quá $\max(\operatorname{rank}(x), \operatorname{rank}(y)) + 1$, $\operatorname{rank}(x)$ và $\operatorname{rank}(x) + 1$. Mỗi hạng đó nhỏ hơn $\lambda$, vì $\lambda$ là một số thứ tự giới hạn. Tiên đề vô hạn: $\omega \in V_{\omega + 1} \subseteq V_\lambda$. Tiên đề chọn: một hàm chọn trên $x \in V_\lambda$ là một tập các cặp gồm các phần tử của $x$ và các phần tử của các phần tử đó. Vậy hạng của nó không quá $\operatorname{rank}(x) + 2$, và nó thuộc $V_\lambda$.
 

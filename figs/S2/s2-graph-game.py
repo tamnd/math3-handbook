@@ -10,7 +10,11 @@ from s2kit import check
 ROLLS = (3, 4, 2, 5, 3, 3)
 
 
-@figure("s2-graph-game", size=(HALF, 3.0))
+ALT = ("Six rows, one for each face of a die from 1 to 6, with tally marks on the right. Face 1 has 3 marks, face 2 "
+       "has 4, face 3 has 2, face 4 has 4 marks crossed by a fifth, face 5 has 3 and face 6 has 3.")
+
+
+@figure("s2-graph-game", size=(HALF, 3.0), alt=ALT)
 def game(c):
     kid(c)
     check("rolls", sum(ROLLS), 20)

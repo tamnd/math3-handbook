@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:dep-gronwall
 1. @thm:dep-gronwall với $\alpha = 2$ và $\beta = 3$ cho $u(t) \le 2e^{3t}$, nên $u(1) \le 2e^3 \approx 40.2$.
 2. Giả thiết là $u(t) \le 0 + \int_0^t (u(s) + 1) \, ds$, nên $C = 0$, $L = 1$ và $\varepsilon = 1$, và $u(t) \le e^t - 1$.
-3. $u(t) = C e^{L(t - a)}$ thỏa giả thiết với dấu bằng và bằng với chặn.
+3. $u(t) = C e^{L(t - a)}$ thỏa giả thiết với dấu bằng và bằng với cận.
 :::
 
 ::: answer chk:dep-continuous
@@ -39,8 +39,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dep-one-step
-1. Cấp là $2$. Theo @eq:dep-global-error chặn giảm theo hệ số $10^2 = 100$.
-2. Chặn @eq:dep-global-error với $p = 1$, $C = 2$ và $\Lambda = 2$ là $\frac{2h}{2}(e^2 - 1) = (e^2 - 1)h \approx 6.4h$.
+1. Cấp là $2$. Theo @eq:dep-global-error cận giảm theo hệ số $10^2 = 100$.
+2. Cận @eq:dep-global-error với $p = 1$, $C = 2$ và $\Lambda = 2$ là $\frac{2h}{2}(e^2 - 1) = (e^2 - 1)h \approx 6.4h$.
 3. Nó so sánh các giá trị cuối của các lần chạy với $n$, $2n$ và $4n$ bước. Nếu sai số xấp xỉ $\mathbf{C}h^p$ thì hai hiệu có tỉ số $2^p$, và nghiệm chính xác triệt tiêu.
 :::
 
@@ -59,7 +59,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:dep-gronwall-2u
-@thm:dep-gronwall với $\alpha = 1$ và $\beta = 2$ cho $u(t) \le e^{2t}$. Hàm $u = e^{2t}$ cho dấu bằng, vì $1 + \int_0^t 2e^{2s} \, ds = e^{2t}$. Hàm $u = 0$ thỏa giả thiết, vì $0 \le 1$. Định lý chỉ cho một chặn trên.
+@thm:dep-gronwall với $\alpha = 1$ và $\beta = 2$ cho $u(t) \le e^{2t}$. Hàm $u = e^{2t}$ cho dấu bằng, vì $1 + \int_0^t 2e^{2s} \, ds = e^{2t}$. Hàm $u = 0$ thỏa giả thiết, vì $0 \le 1$. Định lý chỉ cho một cận trên.
 :::
 
 ::: solution exr:dep-variational-square
@@ -102,7 +102,7 @@ Nghiệm chính xác là $e^t$, nên $\tau(t, h) = e^{t + h} - e^t - he^t = e^t(
 :::
 
 ::: solution exr:dep-heun-global
-$\Phi(t, y, h) = \tfrac12\big(-y - (y - hy)\big) = -y(1 - \tfrac12 h)$, nên $\Lambda = 1 - \tfrac12 h \le 1$, và ta có thể lấy $\Lambda = 1$. Nghiệm chính xác là $e^{-t}$, và $\tau(t, h) = e^{-t}\big(e^{-h} - 1 + h - \tfrac12 h^2\big)$. Theo định lý Taylor $|e^{-h} - 1 + h - \tfrac12 h^2| \le \tfrac16 h^3$, nên $|\tau| \le \tfrac16 h^3$, với $p = 2$ và $C = \tfrac16$. Chặn tại $t = 1$ là $\tfrac{h^2}{6}(e - 1) \approx 2.9 \cdot 10^{-3}$ với $h = 0.1$. Phương pháp cho $y_{10} = 0.905^{10} = 0.368541$, và $e^{-1} = 0.367879$, nên sai số thật là $6.6 \cdot 10^{-4}$, khoảng một phần tư của chặn.
+$\Phi(t, y, h) = \tfrac12\big(-y - (y - hy)\big) = -y(1 - \tfrac12 h)$, nên $\Lambda = 1 - \tfrac12 h \le 1$, và ta có thể lấy $\Lambda = 1$. Nghiệm chính xác là $e^{-t}$, và $\tau(t, h) = e^{-t}\big(e^{-h} - 1 + h - \tfrac12 h^2\big)$. Theo định lý Taylor $|e^{-h} - 1 + h - \tfrac12 h^2| \le \tfrac16 h^3$, nên $|\tau| \le \tfrac16 h^3$, với $p = 2$ và $C = \tfrac16$. Cận tại $t = 1$ là $\tfrac{h^2}{6}(e - 1) \approx 2.9 \cdot 10^{-3}$ với $h = 0.1$. Phương pháp cho $y_{10} = 0.905^{10} = 0.368541$, và $e^{-1} = 0.367879$, nên sai số thật là $6.6 \cdot 10^{-4}$, khoảng một phần tư của cận.
 :::
 
 ::: solution exr:dep-damped
@@ -118,7 +118,7 @@ Phép thử `TestOrderRoot` của gói `rk` thực hiện cả hai phép tính. 
 :::
 
 ::: solution exr:dep-lean
-Khẳng định thứ nhất là chặn của Mathlib với $\delta = 1$, $K = 2$ và $\varepsilon = 0$; `gronwallBound_ε0` tính chặn ra $e^{2x}$. Khẳng định thứ hai áp dụng `discrete_gronwall` với các dãy hằng $c_k = h$ và $b_k = C$. Tệp đã được kiểm tra với Mathlib.
+Khẳng định thứ nhất là cận của Mathlib với $\delta = 1$, $K = 2$ và $\varepsilon = 0$; `gronwallBound_ε0` tính cận ra $e^{2x}$. Khẳng định thứ hai áp dụng `discrete_gronwall` với các dãy hằng $c_k = h$ và $b_k = C$. Tệp đã được kiểm tra với Mathlib.
 
 ```lean
 open Set Real
@@ -152,13 +152,13 @@ Hệ cho $(y, y')$ có ma trận $A(t) = \begin{bmatrix} 0 & 1 \\ -q & -p \end{b
 ::: solution exr:dep-variable-steps
 Như trong chứng minh của @thm:dep-global-error, $e_{k+1} \le (1 + h_k \Lambda) e_k + C h_k^{p+1} \le (1 + h_k\Lambda) e_k + C h^p h_k$. Ta khẳng định $e_k \le (Ch^p/\Lambda)(e^{\Lambda(t_k - t_0)} - 1)$. Điều này đúng với $k = 0$. Nếu nó đúng với $k$ thì
 $$ e_{k+1} \le \frac{Ch^p}{\Lambda} \Big( (1 + h_k\Lambda)\big(e^{\Lambda(t_k - t_0)} - 1\big) + h_k \Lambda \Big) = \frac{Ch^p}{\Lambda} \Big( (1 + h_k\Lambda) e^{\Lambda(t_k - t_0)} - 1 \Big) , $$
-và $1 + h_k \Lambda \le e^{h_k \Lambda}$ cho khẳng định với $k + 1$. Một bộ giải thích nghi chọn các bước thay đổi, và chặn chỉ phụ thuộc vào bước lớn nhất.
+và $1 + h_k \Lambda \le e^{h_k \Lambda}$ cho khẳng định với $k + 1$. Một bộ giải thích nghi chọn các bước thay đổi, và cận chỉ phụ thuộc vào bước lớn nhất.
 :::
 
 ::: solution exr:dep-gronwall-paper
 Với $M > 0$, @cor:dep-gronwall-affine với $C = 0$, $L = M$ và $\varepsilon = A$ cho
 $$ z(x) \le \frac{A}{M}\big(e^{M(x - x_0)} - 1\big) . $$
-Vì $e^{s} - 1 = \int_0^s e^r \, dr \le s e^s$ với $s \ge 0$, biểu thức này không quá $A (x - x_0) e^{M(x - x_0)} \le A h e^{Mh}$, đó là bổ đề. Với $M = 0$ giả thiết cho trực tiếp $z(x) \le A(x - x_0) \le Ah$. Chặn của hệ quả tốt hơn, với hệ số $(1 - e^{-Mh})/(Mh) < 1$ tại $x = x_0 + h$.
+Vì $e^{s} - 1 = \int_0^s e^r \, dr \le s e^s$ với $s \ge 0$, biểu thức này không quá $A (x - x_0) e^{M(x - x_0)} \le A h e^{Mh}$, đó là bổ đề. Với $M = 0$ giả thiết cho trực tiếp $z(x) \le A(x - x_0) \le Ah$. Cận của hệ quả tốt hơn, với hệ số $(1 - e^{-Mh})/(Mh) < 1$ tại $x = x_0 + h$.
 
 Với một tham số, đặt $\mathbf{q} = (\mathbf{x}(t; \mu + \Delta\mu) - \mathbf{x}(t; \mu))/\Delta\mu$, và cho $\mathbf{z}$ là nghiệm của @eq:dep-parameter-variational. Các phương trình tích phân của chúng khác nhau một số hạng nhỏ khi $\Delta\mu$ nhỏ, như trong Bước 1 của chứng minh @thm:dep-differentiable. Vậy $z = \lVert \mathbf{q} - \mathbf{z} \rVert$ thỏa giả thiết của bổ đề với một $A$ nhỏ, và bổ đề làm cho nó nhỏ trên cả khoảng. Vậy đạo hàm theo tham số tồn tại và là nghiệm của phương trình biến phân.
 :::

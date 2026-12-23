@@ -59,7 +59,7 @@ Chứng minh @thm:ipm-short-step. Để chứng minh $x_+ > 0$ và $s_+ > 0$, vi
 :::
 
 ::: exercise exr:ipm-frisch {level=4 source=frisch1955}
-Năm 1955 R. Frisch đề xuất giải quy hoạch tuyến tính bằng thế vị logarit, tức là hàm mục tiêu cộng một bội của $\sum_i \log (b_i - a_i^{\mathsf T} x)$ [@frisch1955].
+Năm 1955 R. Frisch đề xuất giải quy hoạch tuyến tính bằng thế vị lôgarit, tức là hàm mục tiêu cộng một bội của $\sum_i \log (b_i - a_i^{\mathsf T} x)$ [@frisch1955].
 
 1. Với bài toán "cực đại hóa $\langle c, x \rangle$ với ràng buộc $Ax \le b$", chứng minh rằng điểm cực đại của $\langle c, x \rangle + \mu \sum_i \log (b_i - a_i^{\mathsf T} x)$ là điểm $x^*(1/\mu)$ của đường trung tâm của bài toán "cực tiểu hóa $-\langle c, x \rangle$".
 2. Frisch di chuyển theo gradient của thế vị. Với bài toán "cực tiểu hóa $x$ trên $[0, 1]$", chứng minh rằng đạo hàm cấp hai của $t x + \varphi(x)$ tại $x^*(t)$ xấp xỉ $t^2$ khi $t$ lớn. Một bước gradient cần độ dài bước nào ở đó, và vì sao phương pháp Newton không cần lựa chọn như vậy?
@@ -67,11 +67,11 @@ Năm 1955 R. Frisch đề xuất giải quy hoạch tuyến tính bằng thế v
 :::
 
 ::: exercise exr:ipm-fiacco-mccormick {level=4 source=fiacco1968}
-A. Fiacco và G. McCormick nghiên cứu các dãy bài toán không ràng buộc trong cuốn sách năm 1968 của họ [@fiacco1968], với hàm chắn nghịch đảo $B(x) = -\sum_i 1/g_i(x)$ cũng như với logarit.
+A. Fiacco và G. McCormick nghiên cứu các dãy bài toán không ràng buộc trong cuốn sách năm 1968 của họ [@fiacco1968], với hàm chắn nghịch đảo $B(x) = -\sum_i 1/g_i(x)$ cũng như với lôgarit.
 
 1. Chứng minh rằng $B$ lồi trên $\{ g_i < 0 \}$ khi mỗi $g_i$ lồi.
 2. Với bài toán "cực tiểu hóa $x$ trên $[0, 1]$", cho $x_r$ cực tiểu hóa $x + r B(x)$. Chứng minh rằng $x_r \approx \sqrt r$ khi $r \to 0$, trong khi điểm cực tiểu của $x + r \varphi(x)$ xấp xỉ $r$.
-3. Chứng minh rằng $r / g_i(x_r)^2$ ước lượng các nhân tử, và giải thích vì sao logarit cho cận tốt hơn cho khe đối ngẫu.
+3. Chứng minh rằng $r / g_i(x_r)^2$ ước lượng các nhân tử, và giải thích vì sao lôgarit cho cận tốt hơn cho khe đối ngẫu.
 :::
 
 ::: exercise exr:ipm-diet-compute {level=2 compute=true}
@@ -79,11 +79,11 @@ Chạy @alg:ipm-primal-dual trên bài toán khẩu phần của Chương 5 ở 
 :::
 
 ::: exercise exr:ipm-barrier-counts-compute {level=2 compute=true}
-Lấy một quy hoạch tuyến tính ngẫu nhiên "cực tiểu hóa $\langle c, x \rangle$ với ràng buộc $Ax \le b$" với $m = 100$ bất đẳng thức theo $n = 50$ biến và một điểm chấp nhận được chặt đã biết. Chạy phương pháp hàm chắn @alg:ipm-barrier từ $t_0 = 1$ đến khe đối ngẫu $10^{-6}$ với $\kappa = 2$, $10$, $50$ và $100$. Đếm số lần định tâm và số bước Newton, và vẽ khe đối ngẫu $m/t$ theo tổng số bước Newton. Giá trị $\kappa$ nào tốt nhất, và kết quả này so với cận của @thm:ipm-self-concordant-newton như thế nào?
+Lấy một quy hoạch tuyến tính ngẫu nhiên "cực tiểu hóa $\langle c, x \rangle$ với ràng buộc $Ax \le b$" với $m = 100$ bất đẳng thức theo $n = 50$ biến và một điểm chấp nhận được ngặt đã biết. Chạy phương pháp hàm chắn @alg:ipm-barrier từ $t_0 = 1$ đến khe đối ngẫu $10^{-6}$ với $\kappa = 2$, $10$, $50$ và $100$. Đếm số lần định tâm và số bước Newton, và vẽ khe đối ngẫu $m/t$ theo tổng số bước Newton. Giá trị $\kappa$ nào tốt nhất, và kết quả này so với cận của @thm:ipm-self-concordant-newton như thế nào?
 :::
 
 ::: exercise exr:ipm-lean-neg-log {level=2 lean=true}
-Hàm chắn của $(0, \infty)$ lồi ngặt. Chứng minh điều đó trong Lean từ tính lõm ngặt của logarit, `strictConcaveOn_log_Ioi`.
+Hàm chắn của $(0, \infty)$ lồi ngặt. Chứng minh điều đó trong Lean từ tính lõm ngặt của lôgarit, `strictConcaveOn_log_Ioi`.
 ```lean
 import Mathlib
 theorem ipm_neg_log_strictConvex :

@@ -15,7 +15,7 @@ A sum over all $n \in \mathbb{Z}$ without further words converges absolutely, so
 ## A tone goes in, the same tone comes out
 
 Here are the three smoothers side by side:
-$$ y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \qquad y[n] = 0.9\, y[n-1] + 0.1\, x[n] . $$ {#eq:ltis-three}
+$$ \begin{gathered} y[n] = \frac{x[n-1] + x[n] + x[n+1]}{3}, \qquad y[n] = \frac{x[n-1] + 2 x[n] + x[n+1]}{4}, \\[4pt] y[n] = 0.9\, y[n-1] + 0.1\, x[n] . \end{gathered} $$ {#eq:ltis-three}
 The third line gives $y[n]$ only when $y[n-1]$ is known. For a record from the time $0$ we start from rest, with $y[n] = 0$ for $n < 0$, and compute $y[0], y[1], \dots$ in turn.
 
 Put the tone $x[n] = e^{i\omega n}$ into the second smoother. Here $\omega$ is the frequency in radians per sample. Because $x[n-1] = e^{-i\omega} x[n]$ and $x[n+1] = e^{i\omega} x[n]$,
