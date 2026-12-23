@@ -9445,6 +9445,47 @@
     vi: [các dạng thực]
   home: G12/01-lie-groups-and-algebras/07-gliea-complex
   prerequisites: [lie-algebra, complexification]
+- id: lie-correspondence
+  term:
+    en: Lie correspondence
+    vi: tương ứng Lie
+  home: G12/04-lie-correspondence/01-lcor-opening
+  prerequisites: [lie-algebra-of-group, lie-group-homomorphism, simply-connected-space]
+  mathlib: none
+- id: universal-covering-group
+  term:
+    en: universal covering group
+    vi: nhóm phủ phổ dụng
+  forms:
+    en: [universal covering groups]
+    vi: [các nhóm phủ phổ dụng]
+  home: G12/04-lie-correspondence/03-lcor-universal-cover
+  prerequisites: [universal-cover, lie-group, lie-group-homomorphism]
+  mathlib: none
+- id: integration-of-homomorphism
+  term:
+    en: integration of a Lie algebra homomorphism
+    vi: tích phân của đồng cấu đại số Lie
+  home: G12/04-lie-correspondence/04-lcor-integrate
+  prerequisites: [lie-algebra-homomorphism, lie-group-homomorphism, simply-connected-space]
+  mathlib: none
+- id: lie-third-theorem
+  term:
+    en: "Lie's third theorem"
+    vi: định lý thứ ba của Lie
+  home: G12/04-lie-correspondence/05-lcor-third
+  prerequisites: [lie-algebra-of-group, simply-connected-space, solvable-lie-algebra, semidirect-product-lie-group]
+  mathlib: none
+- id: spin-group
+  term:
+    en: spin group
+    vi: nhóm spin
+  forms:
+    en: [spin groups]
+    vi: [các nhóm spin]
+  home: G12/04-lie-correspondence/06-lcor-spin
+  prerequisites: [universal-covering-group, spin-double-cover, special-orthogonal-group]
+  mathlib: none
 - id: quasi-compact-morphism
   term:
     en: quasi-compact morphism
@@ -9925,6 +9966,52 @@
   home: G12/03-closed-subgroups/08-gsub-polar
   prerequisites: [lie-group, polar-decomposition]
   mathlib: none
+- id: left-haar-measure
+  term:
+    en: left Haar measure
+    vi: độ đo Haar trái
+  forms:
+    en: [left Haar measures]
+    vi: [các độ đo Haar trái]
+  home: G12/05-haar-measure/02-lhaa-existence
+  prerequisites: [lie-group, haar-measure, radon-measure]
+  mathlib: MeasureTheory.Measure.haarMeasure
+- id: modular-function
+  term:
+    en: modular function
+    vi: hàm modula
+  forms:
+    en: [modular functions]
+    vi: [các hàm modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [left-haar-measure, adjoint-representation-of-group]
+  mathlib: MeasureTheory.Measure.modularCharacterFun
+- id: unimodular-group
+  term:
+    en: unimodular group
+    vi: nhóm đơn modula
+  forms:
+    en: [unimodular groups]
+    vi: [các nhóm đơn modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [modular-function]
+  mathlib: none
+- id: weil-integration-formula
+  term:
+    en: Weil's integration formula
+    vi: công thức tích phân Weil
+  home: G12/05-haar-measure/05-lhaa-quotients
+  prerequisites: [left-haar-measure, quotient-manifold-lie]
+  mathlib: none
+- id: compact-lie-algebra
+  term:
+    en: compact Lie algebra
+    vi: đại số Lie compact
+  forms:
+    en: [compact Lie algebras]
+    vi: [các đại số Lie compact]
+  home: G12/05-haar-measure/06-lhaa-averaging
+  prerequisites: [lie-algebra, killing-form, inner-product]
 - id: invertible-sheaf
   term:
     en: invertible sheaf
@@ -10269,4 +10356,104 @@
     vi: [dạng của một lược đồ, các dạng của một lược đồ]
   home: G13/11-flat-morphisms/09-flm-galois
   prerequisites: [galois-descent, fibre-product-of-schemes]
+  mathlib: none
+- id: functor-of-points
+  term:
+    en: functor of points
+    vi: hàm tử điểm
+  forms:
+    en: [functors of points]
+    vi: [các hàm tử điểm]
+  home: G13/12-functor-of-points/02-fop-yoneda
+  prerequisites: [scheme, yoneda-lemma, representable-functor]
+  mathlib: CategoryTheory.yoneda
+- id: zariski-sheaf-functor
+  term:
+    en: Zariski sheaf
+    vi: bó Zariski
+  forms:
+    en: [Zariski sheaves]
+    vi: [các bó Zariski]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: AlgebraicGeometry.Scheme.zariskiTopology
+- id: open-subfunctor
+  term:
+    en: open subfunctor
+    vi: hàm tử con mở
+  forms:
+    en: [open subfunctors]
+    vi: [các hàm tử con mở]
+  home: G13/12-functor-of-points/03-fop-zariski
+  prerequisites: [functor-of-points]
+  mathlib: CategoryTheory.MorphismProperty.presheaf
+- id: grassmannian-scheme
+  term:
+    en: Grassmannian scheme
+    vi: lược đồ Grassmann
+  forms:
+    en: [Grassmannian schemes]
+    vi: [các lược đồ Grassmann]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, grassmannian-variety]
+  mathlib: Module.Grassmannian.functor
+- id: projective-bundle
+  term:
+    en: projective bundle
+    vi: phân thớ xạ ảnh
+  forms:
+    en: [projective bundles]
+    vi: [các phân thớ xạ ảnh]
+  home: G13/12-functor-of-points/04-fop-grassmannian
+  prerequisites: [functor-of-points, invertible-sheaf, locally-free-sheaf]
+  mathlib: none
+- id: tangent-space-of-functor
+  term:
+    en: tangent space of a functor
+    vi: không gian tiếp xúc của một hàm tử
+  forms:
+    en: [tangent spaces of functors]
+    vi: [các không gian tiếp xúc của hàm tử]
+  home: G13/12-functor-of-points/05-fop-tangent
+  prerequisites: [functor-of-points, dual-numbers-ring, zariski-tangent-space]
+  mathlib: none
+- id: group-scheme
+  term:
+    en: group scheme
+    vi: lược đồ nhóm
+  forms:
+    en: [group schemes]
+    vi: [các lược đồ nhóm]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [functor-of-points, group]
+  mathlib: CategoryTheory.GrpObj
+- id: roots-of-unity-scheme
+  term:
+    en: scheme of n-th roots of unity
+    vi: lược đồ các căn bậc n của đơn vị
+  forms:
+    en: [schemes of n-th roots of unity]
+    vi: [các lược đồ căn bậc n của đơn vị]
+  home: G13/12-functor-of-points/06-fop-groups
+  prerequisites: [group-scheme]
+  mathlib: none
+- id: hilbert-functor
+  term:
+    en: Hilbert functor
+    vi: hàm tử Hilbert
+  forms:
+    en: [Hilbert functors]
+    vi: [các hàm tử Hilbert]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [functor-of-points, flat-family, hilbert-polynomial]
+  mathlib: none
+- id: fine-moduli-space
+  term:
+    en: fine moduli space
+    vi: không gian moduli mịn
+  forms:
+    en: [fine moduli spaces]
+    vi: [các không gian moduli mịn]
+  home: G13/12-functor-of-points/07-fop-moduli
+  prerequisites: [representable-functor, universal-element]
   mathlib: none

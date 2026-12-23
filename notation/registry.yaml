@@ -150,6 +150,10 @@ symbols:
         meaning: the Euclidean norm of a vector of R^n, and the operator norm of a linear map or a matrix
       - scope: G6/04-hodge-decomposition
         meaning: the norm of a square integrable 1-form
+      - scope: T3/09-exponential-sums
+        meaning: the distance from a real number x to the nearest integer
+      - scope: T5/05-extensions
+        meaning: a norm on a vector space over a valued field
   - latex: 'A\mathbf{x}'
     meaning: the matrix-vector product, the combination of the columns of A with the entries of x as weights
     concept: matrix-vector-product
@@ -346,6 +350,8 @@ symbols:
         meaning: the binary code of a Tanner graph G, as C(G)
       - scope: G7/02-projective-varieties
         meaning: the affine cone over a projective variety X, as C(X)
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the constant of the theorem of Siegel, which the proof does not compute'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -743,6 +749,10 @@ symbols:
         meaning: the resolvent (z - A)^{-1}
       - scope: N13/07-bmo
         meaning: the diagonal part R(b, f) of a product, the sum of the products of the pieces with nearly equal frequencies
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the number of representations of n as a prime plus a squarefree number, as R(n)'
+      - scope: G12/05-haar-measure
+        meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1382,6 +1392,8 @@ symbols:
         scope: N6/09-radon-nikodym
       - meaning: the greatest absolute value of an entry of an integer vector z, as |z|
         scope: C8/11-perturbation-kam
+      - scope: G12/05-haar-measure
+        meaning: 'the measure |omega| of a differential form omega of top degree without zeros'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1498,6 +1510,8 @@ symbols:
         meaning: 'the natural logarithm; for a complex z outside the negative axis its principal value'
       - scope: G12/02-exponential-map
         meaning: 'the inverse of the exponential map near the identity element, and the matching power series'
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic logarithm of a principal unit u of a complete field, the sum of its series, as log u
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -1667,6 +1681,8 @@ symbols:
         meaning: the residue degree of a prime P of L over the prime p = P \cap K of K, as f(P/p)
       - scope: N12
         meaning: the Borel functional calculus of a normal or self-adjoint operator A applied to f
+      - scope: T5/05-extensions
+        meaning: the residue degree of an extension of valued fields, the degree of the residue fields, as f(L/K)
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -1745,6 +1761,9 @@ symbols:
     meaning: a divides b
     concept: divides
     volume: F1
+    local:
+      - scope: T5/05-extensions
+        meaning: the place w of L extends the place v of K, as w | v
   - latex: '. \nmid .'
     meaning: a does not divide b
     concept: divides
@@ -1809,6 +1828,8 @@ symbols:
         meaning: 'the diagonal of a prevariety X in the product of X with itself'
       - scope: G13
         meaning: 'the diagonal morphism of an S-scheme X to the fibre product of X with X over S'
+      - scope: G12/05-haar-measure
+        meaning: 'the modular function Delta_G of a Lie group G, mu_G(Ag) = Delta_G(g) mu_G(A)'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -1845,6 +1866,8 @@ symbols:
     local:
       - scope: G13/03-schemes-and-gluing
         meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
+      - scope: T5/04-complete-dvrs
+        meaning: the Teichmüller representative of an element a of the residue field of a complete field
   - latex: 'A/{\sim}'
     meaning: the quotient set of a set by an equivalence relation
     concept: quotient-set
@@ -2163,6 +2186,8 @@ symbols:
         meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
       - scope: T3/07-explicit-formula
         meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
+      - scope: T3/09-exponential-sums
+        meaning: the Kloosterman sum, as S(a, b; q)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2491,6 +2516,8 @@ symbols:
         meaning: the projective space of a vector space W, the set of the lines through 0 in W
       - scope: G7
         meaning: the linear subspace of projective n-space that belongs to a subspace W of k^(n+1), as \mathbb{P}(W)
+      - scope: G13/12-functor-of-points
+        meaning: the projective bundle of the invertible quotients of a locally free sheaf, as \mathbb{P}(\mathcal{E})
   - latex: '\sigma(.)'
     meaning: the σ-algebra generated by a family of sets
     concept: sigma-algebra
@@ -2516,6 +2543,8 @@ symbols:
         meaning: the spectrum of a closed operator A
       - scope: N11/12-elliptic-systems
         meaning: 'the stress of an elastic body with the displacement u, as \sigma(u)'
+      - scope: G12/04-lie-correspondence
+        meaning: 'the unit quaternion with positive real part over a rotation A by less than 180 degrees, as \sigma(A)'
   - latex: '\mathcal{B}(.)'
     meaning: the σ-algebra of the Borel sets, generated by the intervals
     concept: sigma-algebra
@@ -2535,6 +2564,8 @@ symbols:
         meaning: 'the exponential map of a Lie group, from its Lie algebra to the group'
       - scope: G12/02-exponential-map
         meaning: 'the exponential map of a Lie group, from its Lie algebra to the group; e^A is used for matrices and linear maps'
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic exponential, the sum of the series of x^n/n! for x of large valuation
   - latex: '\ln .'
     meaning: the natural logarithm, the inverse of exp
     concept: natural-logarithm
@@ -3437,6 +3468,8 @@ symbols:
         meaning: the length of a module M, the length of a composition series
       - scope: G12/02-exponential-map
         meaning: 'the power series of log w/(w - 1) in powers of w - 1, also at a linear map'
+      - scope: G12/05-haar-measure
+        meaning: 'the line l(p, phi) of the plane with x_1 cos(phi) + x_2 sin(phi) = p'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3699,6 +3732,8 @@ symbols:
         meaning: the weight w(p) of a point p of a compact Riemann surface, the sum of its gaps minus g(g + 1)/2
       - scope: N13/09-weights
         meaning: the weight w(E) of a set E, the integral of the weight w over E
+      - scope: G12/04-lie-correspondence
+        meaning: 'the winding number of a closed path in SL(2, R), as w(\gamma)'
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -4823,6 +4858,8 @@ symbols:
         meaning: the probability that an individual has k children
       - scope: G7/10-grassmannians
         meaning: 'a Plücker coordinate of a subspace, as p_I, or of a line, as p_{ij}'
+      - scope: G13/12-functor-of-points
+        meaning: the Plücker coordinate of an index set I, as p_I
   # D2 Combinatorics, Chapter 12
   - latex: '[w^{-1}]'
     meaning: the formal residue, the coefficient of w^(-1) in a formal Laurent series, as [w^{-1}] F(w)
@@ -4980,6 +5017,12 @@ symbols:
         meaning: the spectral measure of the vector x, as mu_x
       - scope: N16/02-recurrence
         meaning: the measure mu on A, divided by mu(A), as mu_A
+      - scope: T5/04-complete-dvrs
+        meaning: the group of the m-th roots of 1 in a field K, as mu_m(K)
+      - scope: G12/05-haar-measure
+        meaning: 'a left Haar measure mu_G on a Lie group G, with total mass 1 if G is compact'
+      - scope: G13/12-functor-of-points
+        meaning: the scheme of n-th roots of unity, as mu_n
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5048,6 +5091,10 @@ symbols:
         meaning: the strain, the symmetric part of the gradient of a displacement u, as e(u)
       - scope: T3/04-characters-l-functions
         meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T3/09-exponential-sums
+        meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T5/05-extensions
+        meaning: the ramification index of an extension of valued fields, the index of the value group of K in that of L, as e(L/K)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
     meaning: the formula on the right is derivable by natural deduction from the set on the left
@@ -5159,6 +5206,8 @@ symbols:
         meaning: the class number of the quadratic field with discriminant d
       - scope: P4/12-continuous-martingales
         meaning: 'the joint density of the maximum and the end value, or the radial function of the recurrence proof'
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the class number of a discriminant D, as h(D)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -5659,6 +5708,8 @@ symbols:
         meaning: the first constant of Lamé, the factor of the divergence in the stress
       - scope: N16/03-ergodic-theorems
         meaning: 'the top Lyapunov exponent of a product of matrices along an orbit'
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the residue at 1 of a product of L-functions'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -5768,6 +5819,8 @@ symbols:
         meaning: the flux between two cells with the values a and b
       - scope: N13/10-oscillatory-integrals
         meaning: the integral of e^{it^2} over [0, u], as F(u)
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the product of four L-functions'
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -5801,6 +5854,8 @@ symbols:
         scope: P2/06-hypothesis-tests
       - scope: C3
         meaning: the epsilon-pseudospectrum Lambda_epsilon(A), the set of z with ||(zI - A)^(-1)|| > 1/epsilon
+      - scope: T3/09-exponential-sums
+        meaning: 'the parts of the von Mangoldt function up to U and above U, as \Lambda_{\le U} and \Lambda_{> U}'
   # P2 Statistics, Chapter 4
   - latex: 'L_n(.)'
     meaning: the likelihood of a sample of size n, the joint density or mass function of the data as a function of the parameter
@@ -6293,6 +6348,8 @@ symbols:
         meaning: the Fourier transform of a function on the plane, as \hat f(\xi), and in Section 8.5 the discrete Fourier transform of an image, as \hat f[k, l]
       - scope: T3/02-zeta-critical-strip
         meaning: the Fourier transform of an integrable function f on the real line, the integral of f(x) e^{-2 pi i x xi} dx
+      - scope: T3/09-exponential-sums
+        meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -6347,6 +6404,8 @@ symbols:
         meaning: the difference operator with the step h, as L_h
       - scope: G12/03-closed-subgroups
         meaning: 'the line of slope a through (0, 0) on the torus R^2/Z^2, as L_a'
+      - scope: T5/05-extensions
+        meaning: the completion of a field L at the place w, as L_w
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -6432,6 +6491,8 @@ symbols:
         meaning: the quadratic Cremona transformation of the projective plane
       - scope: G12
         meaning: 'the Killing form of a Lie algebra, tr(ad X ad Y)'
+      - scope: T3/08-siegel-walfisz
+        meaning: 'the constant in the exponent of the error terms of the theorems on primes in progressions'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -6686,6 +6747,8 @@ symbols:
         meaning: the ramification index e_p of a morphism of curves at the point p
       - scope: N16
         meaning: the wave e^(2 pi i k.x) on the torus, for an integer vector k, as e_k
+      - scope: T5/04-complete-dvrs
+        meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -7628,6 +7691,8 @@ symbols:
         meaning: the step alpha_k of the subgradient method at step k
       - scope: A8/07-burnside-paqb
         meaning: the companion c(zeta^j) of an average alpha = c(zeta) of roots of unity, as alpha_j
+      - scope: G13/12-functor-of-points
+        meaning: the kernel of the Frobenius map of the additive group scheme where p = 0, as alpha_p
   # F6 Category Theory, Chapter 11
   - latex: '\operatorname{Lan}_{.} .'
     meaning: the left Kan extension of a functor F along a functor K
@@ -7782,6 +7847,8 @@ symbols:
         meaning: the continuous functions that are linear on each triangle of a triangulation and 0 on the boundary
       - scope: N11/11-quasilinear-equations
         meaning: the continuous functions that are linear on each triangle of a mesh and have the given boundary values, as V_g
+      - scope: G12/04-lie-correspondence
+        meaning: 'the homogeneous polynomials of degree m in two variables, a representation of SU(2) of dimension m + 1, as V_m'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
@@ -8863,6 +8930,8 @@ symbols:
     volume: C4
     local:
       - scope: T3/06-zero-free-regions
+        meaning: 'the exceptional zero'
+      - scope: T3/08-siegel-walfisz
         meaning: 'the exceptional zero'
   - latex: '\beta_2'
     meaning: the weight of the mean of the squares of the gradients in Adam
@@ -10342,6 +10411,8 @@ symbols:
     local:
       - scope: C5/05-classification
         meaning: the prior probability of class k
+      - scope: G13/12-functor-of-points
+        meaning: the projection to the coordinates in the index set
   - latex: '\ell_c(.)'
     meaning: the complete-data log-likelihood of the data and the latent variables
     concept: complete-data-likelihood
@@ -10472,6 +10543,9 @@ symbols:
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
     volume: A8
+    local:
+      - scope: G12/05-haar-measure
+        meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -10595,6 +10669,8 @@ symbols:
         meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$, as h_K
       - scope: N16/04-mixing
         meaning: 'the height of tower n of Chacon''s map, as h_n'
+      - scope: G13/12-functor-of-points
+        meaning: the functor of points of a scheme X, which sends T to the set of the morphisms from T to X, as h_X
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -13473,3 +13549,69 @@ symbols:
     meaning: 'the length of the levels of tower n of Chacon''s map'
     concept: chacon-map
     volume: N16
+  # T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
+  - latex: 'b(.)'
+    meaning: the coefficients of a product of four L-functions, as b(n)
+    concept: siegel-theorem-l-functions
+    volume: T3
+    local:
+      - scope: T3/09-exponential-sums
+        meaning: 'the sawtooth function, the fractional part of x minus 1/2'
+  # T5 Local Fields, Chapter 5
+  - latex: 'D_w'
+    meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
+    volume: T5
+  - latex: '\mathbb{C}_p'
+    meaning: the p-adic complex numbers, the completion of an algebraic closure of Q_p
+    concept: p-adic-complex-numbers
+    volume: T5
+  # G12 Lie Groups, Chapter 4
+  - latex: '\mathcal{D}^{\mathfrak{h}}'
+    meaning: 'the left-invariant distribution of the subalgebra \mathfrak{h}'
+    volume: G12
+  - latex: '\widetilde{G}'
+    meaning: 'the universal covering group of a connected Lie group G'
+    concept: universal-covering-group
+    volume: G12
+  - latex: '\widetilde{F}'
+    meaning: 'the integral of a homomorphism on the universal covering group'
+    volume: G12
+  - latex: '\mathrm{Spin}(.)'
+    meaning: 'the spin group, the universal covering group of SO(n), as \mathrm{Spin}(n)'
+    concept: spin-group
+    volume: G12
+  - latex: '\varphi_{\mathbb{C}}'
+    meaning: 'the complex linear extension of a homomorphism \varphi of real Lie algebras'
+    volume: G12
+  # G12 Lie Groups, Chapter 5
+  - latex: 'dg'
+    meaning: 'integration by a left Haar measure on a group G, as in the integral of f(g) dg'
+    volume: G12
+  - latex: 'j(.)'
+    meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
+    volume: G12
+  # G13 Schemes, Chapter 12
+  - latex: '\operatorname{Gr}(r, n)'
+    meaning: the Grassmannian scheme over the integers, whose points over T are the submodules of \mathcal{O}_T^n that are locally direct summands of rank r
+    concept: grassmannian-scheme
+    volume: G13
+  - latex: 'T_xF'
+    meaning: the tangent space of a functor F at a point x with values in the field k
+    concept: tangent-space-of-functor
+    volume: G13
+  - latex: '\mathbb{G}_a'
+    meaning: the additive group scheme, whose points in a ring A are the elements of A
+    concept: group-scheme
+    volume: G13
+  - latex: '\mathbb{G}_m'
+    meaning: the multiplicative group scheme, whose points in a ring A are the units of A
+    concept: group-scheme
+    volume: G13
+  - latex: '\operatorname{GL}_n'
+    meaning: the group scheme of the invertible matrices of size n
+    concept: group-scheme
+    volume: G13
+  - latex: '\operatorname{Hilb}^P'
+    meaning: the part of the Hilbert scheme for the Hilbert polynomial P
+    concept: hilbert-functor
+    volume: G13
