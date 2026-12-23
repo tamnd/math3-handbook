@@ -53,23 +53,27 @@ func (s *Search) place(ones, top, pairs int, cut []int) {
 	s.eachRow(cut, func(row uint32, next []int) {
 		c := bits.OnesCount32(row)
 		p := pairs - c*(c-1)/2
-		if c > top || p < 0 || ones+c+rest(r-1, p, c) <= s.Ones {
-			return
+		if c <= top && p >= 0 && ones+c+rest(r-1, p, c) > s.Ones {
+			s.rows = append(s.rows, row)
+			s.place(ones+c, c, p, next)
+			s.rows = s.rows[:len(s.rows)-1]
 		}
-		for _, old := range s.rows {
-			if bits.OnesCount32(row&old) > 1 {
-				return
-			}
-		}
-		s.rows = append(s.rows, row)
-		s.place(ones+c, c, p, next)
-		s.rows = s.rows[:len(s.rows)-1]
 	})
 	// endregion
 }
 
-// eachRow calls f for each row that takes a first piece of each class, the longest pieces first, together with the
-// ends of the finer classes.
+// fits says if the row shares at most one column of ones with each earlier row.
+func (s *Search) fits(row uint32) bool {
+	for _, old := range s.rows {
+		if bits.OnesCount32(row&old) > 1 {
+			return false
+		}
+	}
+	return true
+}
+
+// eachRow calls f for each row that fits and takes a first piece of each class, the longest pieces first, together with
+// the ends of the finer classes.
 func (s *Search) eachRow(cut []int, f func(row uint32, next []int)) {
 	var rec func(i int, row uint32, next []int)
 	rec = func(i int, row uint32, next []int) {
@@ -80,6 +84,9 @@ func (s *Search) eachRow(cut []int, f func(row uint32, next []int)) {
 		a, b := cut[i], cut[i+1]
 		for k := b - a; k >= 0; k-- {
 			piece := uint32(1<<uint(k)-1) << uint(a)
+			if !s.fits(row | piece) {
+				continue
+			}
 			n := next
 			if 0 < k && k < b-a {
 				n = append(append([]int(nil), next...), a+k)

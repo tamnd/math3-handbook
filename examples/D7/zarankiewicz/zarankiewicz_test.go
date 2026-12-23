@@ -11,7 +11,7 @@ func free(rows []uint32, n int) bool {
 		for _, s := range rows[:i] {
 			c := 0
 			for j := 0; j < n; j++ {
-				if r>>uint(j)&s>>uint(j)&1 == 1 {
+				if (r&s)>>uint(j)&1 == 1 {
 					c++
 				}
 			}
@@ -24,8 +24,8 @@ func free(rows []uint32, n int) bool {
 }
 
 func TestSearch(t *testing.T) {
-	want := []int{0, 1, 3, 6, 9, 12, 16, 21, 24}
-	for n := 1; n <= 8; n++ {
+	want := []int{0, 1, 3, 6, 9, 12, 16, 21, 24, 29, 34}
+	for n := 1; n <= 10; n++ {
 		s := Search{M: n, N: n}
 		s.Run()
 		bound := int(math.Floor(float64(n) / 2 * (1 + math.Sqrt(float64(4*n-3))) + 1e-9))
