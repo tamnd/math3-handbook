@@ -57,7 +57,7 @@ def heisenberg(c):
         for s in (X, Y):
             h = mul(g, s)
             if h in BALL:
-                c.path([at(g), at(h)], color="muted" if s == X else "light", width=0.45 if s == X else 0.6)
+                c.path([at(g), at(h)], color="muted", width=0.7 if s == X else 0.3)
     order = sorted(BALL, key=lambda g: float(c.camera.depth(at(g))))
     for g in order:
         if g not in WAY:
