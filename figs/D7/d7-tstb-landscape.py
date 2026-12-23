@@ -51,10 +51,10 @@ def landscape(c):
     c.path([(15, 10), (25, 0)], color="series2", width=style.CURVE, dash="dashed")
     c.curve([(12.5 * k / 100, efps(12.5 * k / 100)) for k in range(101)]
             + [(12.5 + 12.5 * k / 100, efps(12.5 + 12.5 * k / 100)) for k in range(1, 101)], color="series1")
-    c.label((16.6, 8.4), "25-m", pos="right", color="series2")
+    c.label((17.2, 8.4), "25-m", pos="right", color="series2")
     c.label((7.0, 3.5), "m/2", pos="above left", color="series1")
     c.label((16.4, efps(16.4)), r"m-\frac{m^2}{25}", pos="below left", color="series1")
-    marks = {20: ("A", "above right"), 21: ("B", "below left"), 25: ("C", "above right")}
+    marks = {20: ("A", "below left"), 21: ("B", "below left"), 25: ("C", "above right")}
     for m, d in enumerate(D):
         c.point((m, d), r=2.6 if m in marks else 1.7)
     for m, (t, pos) in marks.items():
