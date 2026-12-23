@@ -35,7 +35,7 @@ For probability measures $\nu$ and $\mu$ on one measurable space,
 $$ d_{TV}(\nu, \mu)^2 \le \tfrac12 D(\nu \Vert \mu) . $$ {#eq:lsi-pinsker}
 :::
 
-**Pinsker's inequality** follows from the variational formula, if we put the indicator of a set in the place of $f$.
+**Pinsker's inequality** follows from the variational formula, if we put a multiple of the indicator of a set in the place of $f$.
 
 ::: proof
 Let $A$ be a measurable set, $p = \mu(A)$ and $s = \nu(A) - p$. If $s < 0$, take the complement of $A$. So let $s \ge 0$. For $\lambda \ge 0$ use @eq:lsi-variational with $f = \lambda \mathbf{1}_A$. By @lem:lln-hoeffding-lemma for the variable $\mathbf{1}_A - p$, whose values lie in an interval of length $1$,
@@ -44,7 +44,7 @@ So $D(\nu \Vert \mu) \ge \lambda s - \lambda^2/8$. For $\lambda = 4s$ the right 
 :::
 
 ::: example ex:lsi-coins (Two coins)
-A fair coin and a coin that shows heads with probability $0.6$ have the relative entropy $D = \log 2 + 0.6 \log 0.6 + 0.4 \log 0.4 = 0.0201$. For one toss the bound $\sqrt{D/2}$ of Pinsker's inequality is $0.1003$, and the true distance is $0.1$. For $10$ tosses the relative entropy is $10D$. The bound is $0.317$, and the true distance is $0.256$. So for each test that sees $10$ tosses, the probabilities of the answer "biased" for the two coins differ by at most this distance.
+A fair coin and a coin that shows heads with probability $0.6$ are given. The relative entropy of the second law with respect to the first one is $D = \log 2 + 0.6 \log 0.6 + 0.4 \log 0.4 = 0.0201$. For one toss the bound $\sqrt{D/2}$ of Pinsker's inequality is $0.1003$, and the true distance is $0.1$. For $10$ tosses the relative entropy is $10D$. The bound is $0.317$, and the true distance is $0.256$. So for each test that sees $10$ tosses, the probabilities of the answer "biased" for the two coins differ by at most this distance.
 :::
 
 ::: check chk:lsi-relative

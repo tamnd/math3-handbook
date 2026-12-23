@@ -30,7 +30,7 @@ which is the inequality in @eq:lsi-efron-stein. For independent $U$ and $U'$ wit
 In @fig:lsi-opening the variance is $\frac34$ and the sum is $\frac32$. For a sum $u_1(X_1) + \cdots + u_n(X_n)$ the two sides are equal (@exr:lsi-sum).
 
 ::: example ex:lsi-eigenvalue (The largest eigenvalue)
-Let $R$ be a random symmetric matrix. Its entries $r_{ij}$ with $i \le j$ are independent with values in $[-K, K]$. Let $Z = \lambda_1(R)$ be the largest eigenvalue, the maximum of $v^{\mathsf T} R v$ over the unit vectors $v$ (@thm:spectral-real). Replace $r_{ij}$ by a copy $r_{ij}'$ and call the new matrix $R'$. If $v$ is a unit eigenvector for $\lambda_1(R)$, then
+Let $R$ be a random symmetric matrix. Its entries $r_{ij}$ with $i \le j$ are independent with values in $[-K, K]$. Let $Z = \lambda_1(R)$ be the largest eigenvalue, the maximum of $v^{\mathsf T} R v$ over the unit vectors $v$ (@thm:spectral-real). Replace $r_{ij}$ by an independent copy $r_{ij}'$, call the new matrix $R'$, and let $Z' = \lambda_1(R')$. If $v$ is a unit eigenvector for $\lambda_1(R)$, then
 $$ \lambda_1(R) - \lambda_1(R') \le v^{\mathsf T} (R - R') v = \begin{cases} 2 (r_{ij} - r_{ij}') v_i v_j & (i < j) , \\ (r_{ii} - r_{ii}') v_i^2 & (i = j) . \end{cases} $$
 By symmetry $\frac12 \mathbb{E} (Z - Z')^2 = \mathbb{E} \big( (Z - Z')^+ \big)^2$, where $a^+ = \max(a, 0)$. Since $\lvert r_{ij} - r_{ij}' \rvert \le 2K$, for each $R$ the sum of the numbers $\big( (Z - Z')^+ \big)^2$ over $i \le j$ is at most
 $$ \sum_{i < j} 16 K^2 v_i^2 v_j^2 + \sum_i 4K^2 v_i^4 \le 8K^2 \Big( \sum_i v_i^2 \Big)^2 = 8K^2 . $$

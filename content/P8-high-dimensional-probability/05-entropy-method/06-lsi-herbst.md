@@ -16,7 +16,7 @@ Then $\mathbb{E} e^{\lambda(Z - \mathbb{E}Z)} \le e^{\lambda^2 v/2}$ for $\lambd
 For the law with the density $e^{\lambda Z} / F(\lambda)$ the mgf of $Z$ is $s \mapsto F(\lambda + s)/F(\lambda)$. By @thm:mgf-moments its derivatives at $s = 0$ give $F'(\lambda) = \mathbb{E}[Z e^{\lambda Z}]$ and $F''(\lambda) = \mathbb{E}[Z^2 e^{\lambda Z}]$. So @eq:lsi-herbst-identity is correct, and the hypothesis says that $K(\lambda) = \frac1\lambda \log F(\lambda)$ has $K'(\lambda) \le \frac v2$ for $\lambda > 0$. For $\lambda \to 0$, $K(\lambda)$ tends to the derivative of $\log F$ at $0$, which is $\mathbb{E}Z$. Therefore $K(\lambda) \le \mathbb{E}Z + \frac{v\lambda}{2}$, and this is the bound for the mgf. By @thm:chernoff-bound the probability is at most $e^{\lambda^2v/2 - \lambda t}$. Take $\lambda = t/v$.
 :::
 
-@fig:lsi-herbst shows $K(\lambda)$ for three functions in Gauss space.
+@fig:lsi-herbst shows $K(\lambda)$ for three functions in Gauss space, with $Z - \mathbb{E}Z$ in the place of $Z$.
 
 ::: figure fig:lsi-herbst {fig=p8-lsi-herbst width=0.8 panels=1}
 The function $K(\lambda) = \frac1\lambda \log \mathbb{E} e^{\lambda(Z - \mathbb{E}Z)}$ for three $1$-Lipschitz functions $Z$ of a Gaussian vector. Dashed: one coordinate, which gives the bound $\frac\lambda2$ exactly. Solid: the absolute value of one coordinate. Dotted: the largest of $10$ coordinates.
