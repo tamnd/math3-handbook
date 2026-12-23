@@ -55,6 +55,8 @@ $$ \left(\frac{t^2 + 1}{t^3 - t + 1}\right) = \left(\frac{t^3 - t + 1}{t^2 + 1}\
 This agrees with @ex:lpos-two-cubics, where $t^2 + 1$ is inert.
 :::
 
+The table of @fig:lpos-reciprocity has the symbols for all pairs of small degree over $\mathbb{F}_3$.
+
 ::: figure fig:lpos-reciprocity {fig=t5-lpos-reciprocity width=0.8}
 The symbols $\left(\frac PQ\right)$ over $\mathbb{F}_3$ for the monic irreducible polynomials of degree $1$ and $2$. $P$ gives the row and $Q$ the column. The table is symmetric except in the block of the degrees $1$ and $1$. There a sign changes at the diagonal.
 :::

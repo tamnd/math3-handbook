@@ -13,14 +13,15 @@ title: Summary
 
 ## Symbols
 
+In this chapter $A = \mathbb{F}_q[t]$ and $F = \mathbb{F}_q(t)$.
+
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $A$, $F$ | the ring $\mathbb{F}_q[t]$ and its fraction field $\mathbb{F}_q(t)$ | chapter page |
 | $\lvert a \rvert$ | the number $q^{\deg a}$ for a polynomial $a \neq 0$ | chapter page |
-| $\wp(y)$ | the element $y^p - y$ | @sec:lpos-artin-schreier |
+| $\wp(y)$ | the map $y \mapsto y^p - y$ | @sec:lpos-artin-schreier |
 | $c_0$ | a fixed element of $\mathbb{F}_q$ with the trace $1$ | @sec:lpos-artin-schreier |
 | $\left(\frac ab\right)$ | the quadratic symbol for polynomials | @sec:lpos-reciprocity |
-| $\chi(c)$ | $1$ for a square $c$ in $\mathbb{F}_q^\times$, and $-1$ otherwise | @sec:lpos-reciprocity |
+| $\chi(c)$ | $1$ if $c \in \mathbb{F}_q^\times$ is a square, and $-1$ if not | @sec:lpos-reciprocity |
 | $\operatorname{Res}(P, Q)$ | the resultant | @sec:lpos-reciprocity |
 | $Z(u)$ | the zeta function of $\mathbb{F}_q[t]$ as a series in $u$ | @sec:lpos-zeta |
 | $L(u, g)$ | the L-function of the extension by $\sqrt g$ | @sec:lpos-zeta |

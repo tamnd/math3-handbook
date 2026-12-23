@@ -2349,7 +2349,7 @@ symbols:
     volume: D1
     local:
       - scope: T5/10-positive-characteristic
-        meaning: 'for c in F_q nonzero and q odd, 1 if c is a square in F_q and -1 if not'
+        meaning: '1 if c in F_q^x is a square, and -1 if not, for odd q'
       - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
         scope: T1/06-sums-of-squares
       - meaning: the Euler characteristic V - E + F of a triangulation, of a regular region or of a compact surface
@@ -13624,6 +13624,9 @@ symbols:
   - latex: '\wp'
     meaning: the map y -> F(y) - y on Witt vectors over a ring of characteristic p; for the length 1 it is y -> y^p - y
     volume: T5
+    local:
+      - scope: T5/10-positive-characteristic
+        meaning: 'the map y -> y^p - y on a field of characteristic p'
   - latex: 'K^\flat'
     meaning: the tilt of a perfectoid field K
     volume: T5

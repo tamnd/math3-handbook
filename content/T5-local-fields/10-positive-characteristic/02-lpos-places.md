@@ -2,7 +2,7 @@
 title: The places of the rational function field
 ---
 
-By @thm:labs-rational-places the places of $F = \mathbb{F}_q(t)$ are the monic irreducible polynomials $P$ and the place $\infty$. For $P$ of degree $d$ the residue field $A/(P)$ has $q^d$ elements, and $F_P \cong \mathbb{F}_{q^d}((X))$ with $P$ in the place of $X$ (@ex:lcdv-completion-function-field). At $\infty$ the residue field is $\mathbb{F}_q$, and $\frac1t$ is a uniformizer. We call $d$ the **degree** of the place $P$, and $\infty$ has the degree $1$.
+By @thm:labs-rational-places the places of $F = \mathbb{F}_q(t)$ are the monic irreducible polynomials $P$ and the place $\infty$. For $P$ of degree $d$ the residue field $A/(P)$ has $q^d$ elements, and $F_P \cong \mathbb{F}_{q^d}((X))$ with $P$ in the place of $X$ (@ex:lcdv-completion-function-field). At $\infty$ the residue field is $\mathbb{F}_q$, and $\frac1t$ is a uniformizer. We call $d$ the *degree* of the place $P$, and $\infty$ has the degree $1$.
 
 All places are of the same kind. The substitution $t \mapsto \frac1t$ is an automorphism of $F$, and it exchanges $\infty$ with the place $t$. So $\infty$ is special only because we have chosen the ring $A$. For $\mathbb{Q}$ no automorphism exchanges the real place with a prime.
 

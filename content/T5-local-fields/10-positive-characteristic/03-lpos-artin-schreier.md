@@ -22,7 +22,7 @@ A perfect field has no inseparable extension, and $K$ comes as near to this as a
 
 For $y \in \bar K$ we write $\wp(y) = y^p - y$. In characteristic $p$ this is a homomorphism of additive groups with the kernel $\mathbb{F}_p$. By @prop:kumm-artin-schreier the cyclic extensions of $K$ of degree $p$ are the fields $K(y)$ with $\wp(y) = a$, where $a \in K$ is not in $\wp(K)$. The element $y + b$ with $b \in K$ generates the same field and belongs to $a + \wp(b)$. So we look for a simple representative in each class of $K/\wp(K)$.
 
-We fix an element $c_0 \in \mathbb{F}_q$ with $\operatorname{Tr}_{\mathbb{F}_q/\mathbb{F}_p}(c_0) = 1$. For $q = p$ we take $c_0 = 1$. An element of $K$ is called **reduced** if it has the form
+We fix an element $c_0 \in \mathbb{F}_q$ with $\operatorname{Tr}_{\mathbb{F}_q/\mathbb{F}_p}(c_0) = 1$. For $q = p$ we take $c_0 = 1$. An element of $K$ is called *reduced* if it has the form
 $$ a = jc_0 + \sum_{m > 0,\ p \nmid m} a_mt^{-m} , \qquad 0 \leq j < p , \quad a_m \in \mathbb{F}_q , $$ {#eq:lpos-reduced}
 with finitely many $a_m \neq 0$.
 
@@ -54,7 +54,7 @@ and the next terms are divisible by $y^{-2}$. Further $p \nmid r$, since $-mr \e
 :::
 
 ::: example ex:lpos-three-right-sides (Three right sides)
-Let $K = \mathbb{F}_2((t))$. The elements $t^{-1}$ and $t^{-3}$ are reduced. So $y^2 + y = t^{-1}$ has the break $1$ and the exponent $2$, and $y^2 + y = t^{-3}$ has the break $3$ and the exponent $4$. The element $t^{-2}$ is not reduced. We have $\wp(t^{-1}) = t^{-2} + t^{-1}$, so $t^{-2}$ is equivalent to $t^{-1}$. The equation $y^2 + y = t^{-2}$ gives the first field again, with $y + t^{-1}$ in the place of $y$.
+Let $K = \mathbb{F}_2((t))$. The elements $t^{-1}$ and $t^{-3}$ are reduced. So $y^2 + y = t^{-1}$ has the break $1$ and the exponent $2$, and $y^2 + y = t^{-3}$ has the break $3$ and the exponent $4$. The element $t^{-2}$ is not reduced. We have $\wp(t^{-1}) = t^{-2} + t^{-1}$, so $t^{-2}$ is equivalent to $t^{-1}$. The equation $y^2 + y = t^{-2}$ gives the first field again, with $y + t^{-1}$ in the place of $y$. A longer reduction is in @fig:lpos-reduction.
 :::
 
 ::: figure fig:lpos-reduction {fig=t5-lpos-reduction width=0.95}
@@ -75,7 +75,7 @@ The element $t^{-m}$ is reduced, and different $m$ give different breaks.
 
 Over a finite extension $K$ of $\mathbb{Q}_p$ this cannot happen. Let $L/K$ be totally ramified and cyclic of degree $p$ with the break $m$. By Hilbert's formula and the bound of @thm:ldif-exponent
 $$ (p - 1)(m + 1) = d(L/K) \leq p - 1 + v_L(p) = p - 1 + pe_K , \qquad \text{so} \qquad m \leq \frac{p\,e_K}{p - 1} . $$ {#eq:lpos-break-bound}
-For $K = \mathbb{Q}_p$ and odd $p$ only $m = 1$ is left, and for $K = \mathbb{Q}_2$ the breaks are $1$ and $2$. If $e_K$ grows, the bound goes to infinity. In characteristic $p$ we have $e_K = v_K(p) = \infty$, and there is no bound.
+For $K = \mathbb{Q}_p$ and odd $p$ only $m = 1$ is left, and for $K = \mathbb{Q}_2$ the breaks are $1$ and $2$. If $e_K$ grows, the bound goes to infinity. In characteristic $p$ we have $e_K = v_K(p) = \infty$, and there is no bound. In @fig:lpos-breaks both cases are side by side.
 
 ::: figure fig:lpos-breaks {fig=t5-lpos-breaks width=0.95}
 The breaks of the totally ramified cyclic extensions of degree $p$, for $p = 2$, $3$ and $5$. The filled squares are the breaks over $\mathbb{Q}_p$, and the open circles the breaks over $\mathbb{F}_p((t))$. The circles go on without end and leave out the multiples of $p$. The break $2$ for $\mathbb{Q}_2$ is a multiple of $p$.

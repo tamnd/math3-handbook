@@ -28,7 +28,7 @@ In general there are $\frac{q^2 - q}2$ monic irreducible polynomials of degree $
 **What is new?** The field $F$ has characteristic $p$, and $x \mapsto x^p$ is a homomorphism. Three facts follow at once.
 
 1. $\mathbb{F}_q((t))$ has an element without a $p$-th root whose adjunction gives an inseparable extension.
-2. The equation $y^p - y = a$ takes the place of $y^p = a$, and it has infinitely many essentially different right sides.
+2. The equation $y^p - y = a$ takes the place of $y^p = a$, and infinitely many right sides give different fields.
 3. The series $\sum \frac{x^n}{n!}$ makes no sense, and there is no logarithm. We saw in @sec:lcdv-units that the group of units with $u \equiv 1$ is much larger than a lattice.
 
 ::: example ex:lpos-seven-or-more (Seven quadratic extensions, or infinitely many)

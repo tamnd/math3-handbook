@@ -4,7 +4,7 @@ title: Enough variables
 
 A homogeneous linear equation in two unknowns has a nontrivial solution over each field. For equations of higher degree the number of unknowns also helps, but how many are enough depends on the field. Over $\mathbb{R}$ no number is enough for $x_1^2 + \dots + x_n^2 = 0$. In this section we show that finite fields need little, and $\mathbb{F}_q((t))$ needs only a bit more.
 
-A **form** of degree $d \geq 1$ is a homogeneous polynomial of this degree. Each form has the zero $(0, \dots, 0)$, and we call every other zero nontrivial.
+A *form* of degree $d \geq 1$ is a homogeneous polynomial of this degree. Each form has the zero $(0, \dots, 0)$, and we call every other zero nontrivial.
 
 ::: definition def:lpos-cr (The property $C_r$)
 Let $r \geq 0$ be a whole number. A field $k$ is a **$C_r$ field** if for each $d \geq 1$ each form of degree $d$ over $k$ in more than $d^r$ variables has a nontrivial zero in $k$.

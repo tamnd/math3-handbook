@@ -21,7 +21,7 @@ The second statement is clear from the degree $4$. For the first we write $h = x
 - *All three are odd.* Each is $1$ or $-1$ modulo $4$. If an even number of them is $-1$, then $xyz \equiv 1$ and $x + y + z \equiv 3$. If an odd number of them is $-1$, then $xyz \equiv -1$ and $x + y + z \equiv 1$. In both cases the product is $-1$. So $h \equiv -1 + 3 - 3 = -1$.
 :::
 
-Three blocks give a form in nine variables, and two copies of it with the factors $1$ and $4$ give $18$ variables:
+Three blocks give a form in nine variables, and two copies of it with the factors $1$ and $4$ give $18$ variables (@fig:lpos-terjanian):
 $$ \begin{aligned} f(x_1, \dots, x_9) &= h(x_1, x_2, x_3) + h(x_4, x_5, x_6) + h(x_7, x_8, x_9) , \\ F(x_1, \dots, x_{18}) &= f(x_1, \dots, x_9) + 4f(x_{10}, \dots, x_{18}) . \end{aligned} $$ {#eq:lpos-terjanian}
 
 ::: theorem thm:lpos-terjanian (Terjanian's form)
