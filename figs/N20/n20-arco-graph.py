@@ -40,7 +40,7 @@ ALT = ("A saddle surface over the unit square, which is drawn with dashed lines 
        "surface over the center of each cell.")
 
 
-@figure("n20-arco-graph", size=(FULL * 0.75, 2.6), view=(-60, 24), alt=ALT)
+@figure("n20-arco-graph", size=(FULL * 0.75, 2.6), view=(140, 34), alt=ALT)
 def draw(one):
     for i, c in enumerate(CENTERS):
         one.polygon3([flat(c, c[0] + s * e, c[1] + t * e) for s, t in ((-1, -1), (1, -1), (1, 1), (-1, 1))],
@@ -50,9 +50,9 @@ def draw(one):
     for k in range(N + 1):
         one.path([(k / N, t, u(k / N, t)) for t in s], color="ink", width=0.7)
         one.path([(t, k / N, u(t, k / N)) for t in s], color="ink", width=0.7)
-    for p, q in (((0, 0), (1, 0)), ((1, 0), (1, 1))):
+    for p, q in (((0, 0), (0, 1)), ((0, 1), (1, 1))):
         one.path([(*p, 0), (*q, 0)], color="muted", width=0.5, dash="dashed")
-    for p in ((0, 0), (1, 0), (1, 1)):
+    for p in ((0, 0), (0, 1), (1, 1)):
         one.path([(*p, 0), (*p, u(*p))], color="muted", width=0.5, dash="dashed")
-    one.label((0.5, 0, 0), "x", pos="below left", size="footnotesize", gap=3)
-    one.label((1, 0.5, 0), "y", pos="below right", size="footnotesize", gap=3)
+    one.label((0.5, 1, 0), "x", pos="below", size="footnotesize", gap=3)
+    one.label((0, 0.5, 0), "y", pos="below right", size="footnotesize", gap=3)

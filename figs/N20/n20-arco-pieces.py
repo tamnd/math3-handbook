@@ -45,7 +45,7 @@ ALT = ("Two panels. (a) A rectangle in the plane of r and theta, cut into 4 by 6
        "agrees with it.")
 
 
-@figure("n20-arco-pieces", size=(FULL * 0.95, 2.6), panels=2, share=False, ratios=(2, 3), alt=ALT)
+@figure("n20-arco-pieces", size=(FULL * 0.95, 3.1), panels=2, share=False, ratios=(1, 2), alt=ALT)
 def draw(one, two):
     for n, c in enumerate(CELLS):
         k = 0.65 if (n // NT + n) % 2 else 0.85
@@ -53,13 +53,13 @@ def draw(one, two):
         (r0, t0), (r1, t1) = around(c)[0], around(c)[2]
         arc = np.linspace(t0, t1, 9)
         two.region([f(r0, t) for t in arc] + [f(r1, t) for t in arc[::-1]], color="accent", k=k)
-        two.path([linear(c, *p) for p in around(c)], closed=True, color="ink", width=0.5, dash="dashed")
+        two.path([linear(c, *p) for p in around(c)], closed=True, color="ink", width=0.7, dash="dashed")
     one.axes(0, 2, 0, math.pi / 2, xlabel="r", ylabel=r"\theta", xticks=(1, 2), yticks=(math.pi / 4, math.pi / 2),
              yticklabels=(r"\frac{\pi}{4}", r"\frac{\pi}{2}"), over=0.25)
     two.axes(0, 2, 0, 2, xlabel="x", ylabel="y", xticks=(1, 2), yticks=(1, 2), over=0.25)
     for i in range(NR + 1):
         one.segment((1 + i * DR, 0), (1 + i * DR, math.pi / 2), color="accent", width=0.6)
-        two.path([f(1 + i * DR, t) for t in np.linspace(0, math.pi / 2, 41)], color="accent", width=0.6)
+        two.path([f(1 + i * DR, t) for t in np.linspace(0, math.pi / 2, 41)], color="accent", width=0.4)
     for j in range(NT + 1):
         one.segment((1, j * DT), (2, j * DT), color="accent", width=0.6)
-        two.segment(f(1, j * DT), f(2, j * DT), color="accent", width=0.6)
+        two.segment(f(1, j * DT), f(2, j * DT), color="accent", width=0.4)

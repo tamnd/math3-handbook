@@ -46,7 +46,7 @@ def area(p):
 
 
 CASES = []
-for d, turn, value in (((0, 0, 1), 0, 1), ((1, 1, 0), 0, 2), ((1, 1, 1), 15, 3)):
+for d, turn, value in (((0, 0, 1), 0, 1), ((1, 1, 0), 320, 2), ((1, 1, 1), 90, 3)):
     m = frame(d, turn)
     assert np.allclose(m @ m.T, np.eye(3)) and math.isclose(np.linalg.det(m), 1)
     shadow = hull([(m @ c)[:2] for c in CORNERS])

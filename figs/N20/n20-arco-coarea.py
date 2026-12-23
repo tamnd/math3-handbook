@@ -49,11 +49,15 @@ def draw(one, two):
     for t in LEVELS:
         p = quarter(t)
         outer = quarter(t + WIDTH)
-        for a, b in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
-            one.path(p * (a, b), color="accent", width=1.2)
-            two.region(np.concatenate([p, outer[::-1]]) * (a, b), color="accent", k=0.25)
-            two.path(p * (a, b), color="ink", width=0.4)
-            two.path(outer * (a, b), color="ink", width=0.4)
+        if t < 1:                       # two rings, each cut along the axis
+            inner, outer = ([np.concatenate([q, (q * (1, -1))[::-1]]) * (a, 1) for a in (1, -1)] for q in (p, outer))
+        else:                           # the upper and the lower half
+            inner, outer = ([np.concatenate([q, (q * (-1, 1))[::-1]]) * (1, b) for b in (1, -1)] for q in (p, outer))
+        for q, w in zip(inner, outer):
+            one.path(q, color="accent", width=1.2)
+            two.region(np.concatenate([q, w[::-1]]), color="accent", k=0.25)
+            two.path(q, color="ink", width=0.4)
+            two.path(w, color="ink", width=0.4)
     for sign in (1, -1):
         one.label((sign, 0), r"\frac14", pos="center", size="footnotesize")
     one.label((1, 1), "1", pos="above", size="footnotesize", gap=3)
