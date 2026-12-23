@@ -2266,6 +2266,8 @@ symbols:
         meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
       - scope: T3/09-exponential-sums
         meaning: the Kloosterman sum, as S(a, b; q)
+      - scope: G9/02-transversality
+        meaning: the curve of the points of rank 1 of a map f between surfaces, as S(f)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2997,6 +2999,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: the norm of B (A - i mu)^(-1) for a relatively bounded B, as c(mu)
       - scope: G8/07-second-variation
         meaning: the cut distance in the direction of the unit vector \xi, as c(\xi)
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
@@ -4345,6 +4349,8 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: an analytic family of operators of type (A), as T(beta)
       - scope: G7/05-tangent-spaces-of-varieties
         meaning: the Taylor series of a function f in local parameters at a smooth point of a variety, as T(f)
       - scope: D11/08-colouring-tiling
@@ -5245,6 +5251,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: the anharmonic oscillator -d^2/dx^2 + x^2 + beta x^4, as H(beta)
       - scope: G8/08-cartan-hadamard-theorem
         meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
       - scope: C4/04-lagrange-duality
@@ -14151,6 +14159,21 @@ symbols:
   - latex: 'q_h'
     meaning: the Robin form with the parameter h on H^1(0, 1)
     volume: N12
+  - latex: 'A \dotplus B'
+    meaning: the form sum of two semibounded self-adjoint operators, the operator of the sum of their closed forms on the intersection of the form domains
+    volume: N12
+  # N12 Spectral Theory, Chapter 7
+  - latex: 'P_\Gamma'
+    meaning: the Riesz projection of a closed operator for a circle Gamma in its resolvent set
+    concept: riesz-projection
+    volume: N12
+  - latex: 'H_\alpha'
+    meaning: the point interaction -d^2/dx^2 + alpha delta on the real line
+    concept: delta-potential
+    volume: N12
+  - latex: 'H_L'
+    meaning: the Dirichlet Laplacian of the box (-L, L), extended by -1 times the identity on the functions supported outside it
+    volume: N12
   # N16 Ergodic Theory, Chapter 5
   - latex: 'R_a'
     meaning: 'the rotation of a compact group by its element a, as R_a(x) = ax'
@@ -14281,6 +14304,24 @@ symbols:
     meaning: 'the octonions, the real algebra of dimension 8 with a multiplicative norm'
     concept: octonions
     volume: G12
+  # G9 Differential Topology, Chapter 2
+  - latex: '\nu_Z'
+    meaning: the normal bundle of a submanifold Z in a manifold
+    volume: G9
+  - latex: 'D_c\nu_Z'
+    meaning: the set of the vectors of length less than c in the normal bundle of a submanifold Z
+    volume: G9
+  - latex: 'd_r(., .)'
+    meaning: the distance of two smooth maps f and g with their derivatives up to the order r, as d_r(f, g)
+    volume: G9
+  - latex: 'J^r(M, N)'
+    meaning: the manifold of the r-jets of smooth maps from M to N
+    concept: jet-of-map
+    volume: G9
+  - latex: 'j^r f'
+    meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
+    concept: jet-of-map
+    volume: G9
   # G12 Lie Groups, Chapter 11
   - latex: '\kappa_\theta'
     meaning: 'the form -\kappa(X, \theta Y) of a Cartan involution, an inner product'

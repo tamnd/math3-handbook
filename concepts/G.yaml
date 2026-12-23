@@ -11055,3 +11055,70 @@
     vi: [các phép nhúng Whitney đóng]
   home: G9/01-sard-theorem/07-msrd-whitney
   prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]
+# G9 Differential Topology, Chapter 2: transversality.
+- id: whitney-approximation-theorem
+  term:
+    en: Whitney approximation theorem
+    vi: định lý xấp xỉ Whitney
+  home: G9/02-transversality/03-trnv-approximation
+  prerequisites: [smooth-retraction, smooth-partition-of-unity, tubular-neighbourhood]
+- id: transversality-homotopy-theorem
+  term:
+    en: transversality homotopy theorem
+    vi: định lý đồng luân hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transverse-maps, smooth-homotopy, sard-theorem]
+- id: transversality-extension-theorem
+  term:
+    en: transversality extension theorem
+    vi: định lý mở rộng hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transversality-homotopy-theorem]
+- id: stable-class-of-maps
+  term:
+    en: stable class of maps
+    vi: lớp ánh xạ ổn định
+  forms:
+    en: [stable classes of maps, stable class]
+    vi: [các lớp ánh xạ ổn định, lớp ổn định]
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [smooth-map-of-manifolds]
+- id: strong-c1-topology
+  term:
+    en: strong $C^1$ topology
+    vi: tô pô $C^1$ mạnh
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [stable-class-of-maps]
+- id: jet-of-map
+  term:
+    en: jet of a map
+    vi: jet của một ánh xạ
+  forms:
+    en: [jets of maps, jet, jets]
+    vi: [các jet của ánh xạ, jet]
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [smooth-map-of-manifolds]
+- id: jet-transversality-theorem
+  term:
+    en: jet transversality theorem
+    vi: định lý hoành cho jet
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [jet-of-map, transverse-maps, sard-theorem]
+- id: fold-point
+  term:
+    en: fold point
+    vi: điểm gấp
+  forms:
+    en: [fold points, fold, folds]
+    vi: [các điểm gấp]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [jet-of-map, critical-point-smooth-map]
+- id: cusp-point
+  term:
+    en: cusp point
+    vi: điểm lùi
+  forms:
+    en: [cusp points]
+    vi: [các điểm lùi]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [fold-point]

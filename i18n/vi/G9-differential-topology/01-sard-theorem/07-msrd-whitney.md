@@ -1,7 +1,7 @@
 ---
 title: "Mọi đa tạp là một tập đóng trong một không gian Euclid"
 source: content/G9-differential-topology/01-sard-theorem/07-msrd-whitney.md
-source_hash: "0bb9df7a"
+source_hash: "85e15b11"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một phép dìm đơn ánh và là ánh xạ riêng thì là một phép nhúng
 
 Với một vectơ đơn vị $a \in S^{N-1}$, gọi $\pi_a(x) = x - (x \cdot a)a$ là phép chiếu của $\mathbb{R}^N$ lên siêu phẳng $a^\perp \cong \mathbb{R}^{N-1}$. "Hầu hết mọi hướng" nghĩa là mọi $a$ nằm ngoài một tập có độ đo không trong $S^{N-1}$.
 
-::: lemma lem:msrd-projection (Phép chiếu theo hầu hết mọi hướng)
+::: lemma lem:msrd-projection (Phép chiếu theo hầu hết mọi hướng) {lean="none: Mathlib có phép nhúng của một đa tạp compact vào một không gian Euclid nào đó, nhưng không có phép chiếu xuống số chiều thấp hơn"}
 Cho $M$ là một đa tạp trơn $n$ chiều và $F \colon M \to \mathbb{R}^N$ là một phép dìm.
 
 1. Nếu $N \geq 2n + 1$ thì với hầu hết mọi hướng $a$, ánh xạ $\pi_a \circ F$ là một phép dìm.
@@ -44,7 +44,7 @@ Miền xác định có số chiều $2n < N - 1$. Vậy ảnh có độ đo kh�
 
 ## Định lý
 
-::: theorem thm:msrd-whitney (Định lý nhúng Whitney)
+::: theorem thm:msrd-whitney (Định lý nhúng Whitney) {lean="none: Mathlib chỉ có phép nhúng của một đa tạp compact vào một không gian Euclid nào đó (exists_embedding_euclidean_of_compact)"}
 Cho $M$ là một đa tạp trơn $n$ chiều, compact hoặc không compact. Khi đó có một phép nhúng trơn của $M$ vào $\mathbb{R}^{2n+1}$ có ảnh đóng, và một phép dìm của $M$ vào $\mathbb{R}^{2n}$.
 :::
 

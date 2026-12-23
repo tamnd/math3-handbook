@@ -16,7 +16,7 @@ A proper injective immersion is an embedding with a closed image (@thm:sie-prope
 
 For a unit vector $a \in S^{N-1}$ let $\pi_a(x) = x - (x \cdot a)a$ be the projection of $\mathbb{R}^N$ to the hyperplane $a^\perp \cong \mathbb{R}^{N-1}$. "Almost every direction" means all $a$ outside a set of measure zero in $S^{N-1}$.
 
-::: lemma lem:msrd-projection (Projections along almost every direction)
+::: lemma lem:msrd-projection (Projections along almost every direction) {lean="none: Mathlib has the embedding of a compact manifold in some Euclidean space, and no projection to a lower dimension"}
 Let $M$ be a smooth $n$-manifold and $F \colon M \to \mathbb{R}^N$ an immersion.
 
 1. If $N \geq 2n + 1$, then for almost every direction $a$ the map $\pi_a \circ F$ is an immersion.
@@ -40,7 +40,7 @@ The domain has dimension $2n < N - 1$. So the image has measure zero.
 
 ## The theorem
 
-::: theorem thm:msrd-whitney (Whitney's embedding theorem)
+::: theorem thm:msrd-whitney (Whitney's embedding theorem) {lean="none: Mathlib has the embedding of a compact manifold in some Euclidean space only (exists_embedding_euclidean_of_compact)"}
 Let $M$ be a smooth $n$-manifold, compact or not. Then there is a smooth embedding of $M$ in $\mathbb{R}^{2n+1}$ with a closed image, and an immersion of $M$ in $\mathbb{R}^{2n}$.
 :::
 

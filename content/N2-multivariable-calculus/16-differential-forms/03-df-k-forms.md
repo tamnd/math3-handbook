@@ -31,13 +31,13 @@ There are $\binom{n}{k}$ increasing lists of length $k$, so a $k$-form on $\math
 
 The symbol $\wedge$ in $dx \wedge dy$ is a product of forms. For indices $j_1, \dots, j_k$ in any order, let $dx_{j_1} \wedge \dots \wedge dx_{j_k}$ be given by @eq:df-dx-list with the rows $j_1, \dots, j_k$ in this order. If two indices are equal, the matrix has two equal rows and the form is 0. If not, sort the rows into increasing order; each exchange of two rows changes the sign. So $dx_{j_1} \wedge \dots \wedge dx_{j_k} = \pm dx_I$, where $I$ is the sorted list.
 
-::: definition def:wedge-product (Wedge product)
+::: definition def:wedge-product (Wedge product) {lean="none: Mathlib has the wedge product only for alternating maps without a topology, not for continuous alternating maps"}
 Let $\alpha = \sum_I a_I \, dx_I$ be a $k$-form and $\beta = \sum_J b_J \, dx_J$ an $l$-form on $U$. Their **wedge product** is the $(k + l)$-form
 $$ \alpha \wedge \beta = \sum_{I} \sum_{J} a_I b_J \; dx_{i_1} \wedge \dots \wedge dx_{i_k} \wedge dx_{j_1} \wedge \dots \wedge dx_{j_l} . $$ {#eq:df-wedge}
 For a function $f$, $f \wedge \beta = f \beta$.
 :::
 
-::: proposition prop:df-wedge-rules (Rules for the wedge product)
+::: proposition prop:df-wedge-rules (Rules for the wedge product) {lean="none: the statement uses the wedge product of forms, which this library has not defined yet"}
 Let $\alpha$ be a $k$-form, $\beta$ an $l$-form and $\gamma$ an $m$-form on $U$.
 
 1. The product is linear in each factor, and $(\alpha \wedge \beta) \wedge \gamma = \alpha \wedge (\beta \wedge \gamma)$.

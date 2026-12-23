@@ -2,7 +2,7 @@
 title: The theorem
 ---
 
-::: theorem thm:msrd-morse-sard (Morse-Sard theorem)
+::: theorem thm:msrd-morse-sard (Morse-Sard theorem) {lean="none: Mathlib has the theorem for equal dimensions only (MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero)"}
 Let $M$ and $N$ be smooth manifolds of dimensions $m$ and $n$. Let $f \colon M \to N$ be a map of class $C^k$ with an integer $k \geq \max(m - n + 1, 1)$. Then the set of the critical values of $f$ has measure zero in $N$.
 :::
 
@@ -19,7 +19,7 @@ The rank of $df_p$ at a critical point can be any number $r < n$ with $r \leq m$
 
 ## Points of rank zero
 
-::: proposition prop:msrd-rank-zero (Points where the differential is zero)
+::: proposition prop:msrd-rank-zero (Points where the differential is zero) {lean="none: Mathlib has no theorem of Morse and Sard for different dimensions"}
 Let $m \geq n \geq 1$ and $k \geq m - n + 1$. Let $U \subseteq \mathbb{R}^m$ be open, $f \colon U \to \mathbb{R}^n$ of class $C^k$, and let $A$ be the set of the points $p \in U$ with $Df(p) = 0$. Then $f(A)$ has measure zero.
 :::
 

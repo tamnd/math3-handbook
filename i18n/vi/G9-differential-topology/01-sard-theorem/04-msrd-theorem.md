@@ -1,12 +1,12 @@
 ---
 title: "Định lý"
 source: content/G9-differential-topology/01-sard-theorem/04-msrd-theorem.md
-source_hash: "8e498bb4"
+source_hash: "1ced40a2"
 translator: agent
 reviewed_by: ""
 ---
 
-::: theorem thm:msrd-morse-sard (Định lý Morse-Sard)
+::: theorem thm:msrd-morse-sard (Định lý Morse-Sard) {lean="none: Mathlib chỉ có định lý cho trường hợp hai số chiều bằng nhau (MeasureTheory.addHaar_image_eq_zero_of_det_fderivWithin_eq_zero)"}
 Cho $M$ và $N$ là các đa tạp trơn có số chiều $m$ và $n$. Cho $f \colon M \to N$ là một ánh xạ thuộc lớp $C^k$ với một số nguyên $k \geq \max(m - n + 1, 1)$. Khi đó tập các giá trị tới hạn của $f$ có độ đo không trong $N$.
 :::
 
@@ -23,7 +23,7 @@ Hạng của $df_p$ tại một điểm tới hạn có thể là một số b�
 
 ## Các điểm có hạng không
 
-::: proposition prop:msrd-rank-zero (Các điểm có vi phân bằng không)
+::: proposition prop:msrd-rank-zero (Các điểm có vi phân bằng không) {lean="none: Mathlib không có định lý Morse-Sard cho hai số chiều khác nhau"}
 Cho $m \geq n \geq 1$ và $k \geq m - n + 1$. Cho $U \subseteq \mathbb{R}^m$ là một tập mở, $f \colon U \to \mathbb{R}^n$ thuộc lớp $C^k$, và gọi $A$ là tập các điểm $p \in U$ với $Df(p) = 0$. Khi đó $f(A)$ có độ đo không.
 :::
 

@@ -1,0 +1,12 @@
+key: benderwu1969
+type: article
+authors: [Carl M. Bender, Tai Tsun Wu]
+title: Anharmonic oscillator
+journal: Physical Review
+volume: 184
+number: 5
+year: 1969
+pages: 1231-1260
+doi: 10.1103/PhysRev.184.1231
+open: false
+note: Computes the Rayleigh-Schrödinger coefficients of the ground state of the quartic anharmonic oscillator to high order by a recursion, finds their factorial growth, and studies the singularities of the energy in the complex plane of the coupling.

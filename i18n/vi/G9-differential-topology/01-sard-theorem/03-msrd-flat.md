@@ -1,7 +1,7 @@
 ---
 title: "Các hàm triệt tiêu trên một tập"
 source: content/G9-differential-topology/01-sard-theorem/03-msrd-flat.md
-source_hash: "c1c83fa0"
+source_hash: "74ef49f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong trường hợp tổng quát, một tập là sự pha trộn của hai lo
 
 Cho $B \subseteq \mathbb{R}^d$ là một quả cầu compact có bán kính dương và $U \subseteq \mathbb{R}^m$ là một tập mở. Một phép nhúng $C^1$ của $B$ vào $U$ là một ánh xạ $\psi \colon B \to U$ mở rộng được thành một đơn ánh thuộc lớp $C^1$ trên một lân cận của $B$, với các đạo hàm là đơn ánh.
 
-::: lemma lem:msrd-flat (Bổ đề phân tách của Morse)
+::: lemma lem:msrd-flat (Bổ đề phân tách của Morse) {lean="none: Mathlib không có bổ đề phân tách nào thuộc loại này"}
 Cho $m, k \geq 0$ là các số nguyên, cho $U \subseteq \mathbb{R}^m$ là một tập mở và $A \subseteq U$ là một tập con bất kỳ. Khi đó có một tập đếm được $A_0$ và nhiều nhất đếm được các tập $A_1, A_2, \dots$ với $A = A_0 \cup A_1 \cup A_2 \cup \cdots$. Với mỗi $i \geq 1$ có một phép nhúng $C^1$ $\psi_i \colon B_i \to U$ của một quả cầu compact $B_i$ có số chiều $m_i$ với $1 \leq m_i \leq m$ và $A_i \subseteq \psi_i(B_i)$. Các tập $A_i$ và các phép nhúng $\psi_i$ có tính chất sau. Cho $f \colon U \to \mathbb{R}$ thuộc lớp $C^k$ và $f = 0$ trên $A$. Khi đó với mỗi $i$ và mỗi $\varepsilon > 0$ có một $\delta > 0$ sao cho
 $$ |f(\psi_i(x))| \leq \varepsilon |x - y|^k \qquad \text{với mọi } x, y \in B_i \text{ mà } \psi_i(y) \in A_i \text{ và } |x - y| < \delta . $$ {#eq:msrd-flat}
 :::
