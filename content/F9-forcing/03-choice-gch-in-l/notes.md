@@ -16,4 +16,4 @@ Chapters 6 and 8 often start from a model of GCH, and @thm:gchl-consistency give
 
 The books [@kunen2011, Sections II.6, III.5 and III.7] and [@jech2003, Chapters 9, 13 and 15] treat all subjects of this chapter. The book [@devlin1984] is about $\mathbf{L}$ from the first page to the last.
 
-Mathlib has clubs as `IsClub`, and the cardinals $\mathfrak{c}$ and $\aleph_1$ as `Cardinal.continuum` and `Cardinal.aleph 1` [@mathlib2026]. GCH can be stated there in one line. The class $\mathbf{L}$ and Suslin trees are not there yet.
+Mathlib has clubs as `IsClub` and stationary sets as `IsStationary`, and the cardinals $\mathfrak{c}$ and $\aleph_1$ as `Cardinal.continuum` and `Cardinal.aleph 1` [@mathlib2026]. GCH can be stated there in one line. The class $\mathbf{L}$ and Suslin trees are not there yet.
