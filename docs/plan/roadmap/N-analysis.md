@@ -25,7 +25,7 @@ Shelf N holds analysis: calculus, real and complex analysis, measure and integra
 | N17 | Calculus of Variations | graduate | | N11 | 400 |
 | N18 | Nonlinear Dispersive and Wave Equations | research | | N22 | 450 |
 | N19 | Microlocal Analysis | graduate | | N11, N13, G4 | 400 |
-| N20 | Geometric Measure Theory | graduate | | N7, G4 | 400 |
+| N20 | Geometric Measure Theory | graduate | | N11, G4 | 400 |
 | N21 | Optimal Transport | research | | N17, P3, G8 | 400 |
 | N22 | Evolution Equations | graduate | | N11, N13 | 450 |
 | N23 | Special Functions, Asymptotics and Approximation | graduate | | N4, N8 | 450 |
@@ -512,10 +512,10 @@ code: N20
 title: Geometric Measure Theory
 slug: geometric-measure-theory
 level: graduate
-prereqs: [N7, G4]
+prereqs: [N11, G4]
 pages: 400
 msc: [28A, 26B, 49Q]
-status: planned
+status: writing
 ```
 
 **Why read it.** To find a surface of least area with a given boundary, you must allow surfaces with singularities, and you need a theory of k-dimensional area for rough sets. Geometric measure theory gives it, and it proves that minimizers are smooth except on a small set.
@@ -1387,7 +1387,7 @@ Classes 39, 40 and 44 are the thinnest. Class 39 has two chapters in N25 (linear
 ## Changes from the first roadmap
 
 - **Levels.** The six levels of levels.md replace the old levels 1 to 5. N1 and N2 are year 1. N3 Real Analysis, N4 Ordinary Differential Equations and N5 Complex Analysis are year 2. N6 Measure, N7 Functional Analysis and N10 Dynamical Systems are year 3. N8 Fourier Analysis and N9 Partial Differential Equations are year 4. The old level 4 volumes N11 to N17 are graduate. The old level 5 volumes N19 Microlocal Analysis and N20 Geometric Measure Theory move down to graduate, because their content is textbook material that a graduate course teaches. N21 Optimal Transport stays at the top as a research volume.
-- **Prerequisites.** N1 takes [F1] (05_year_one.md), so N3 drops F1, which is now redundant, and takes [N1]. N6 takes [N2, G1] in place of [G1], because Lebesgue measure in ℝ^n uses the change of variables of N2. N20 takes [N7, G4] in place of [N17, G4], so that geometric measure theory does not wait for the calculus of variations. All other old prerequisites stay.
+- **Prerequisites.** N1 takes [F1] (05_year_one.md), so N3 drops F1, which is now redundant, and takes [N1]. N6 takes [N2, G1] in place of [G1], because Lebesgue measure in ℝ^n uses the change of variables of N2. N20 takes [N11, G4] in place of [N17, G4], so that geometric measure theory does not wait for the calculus of variations. The last step of its milestone uses the theorem of De Giorgi, Nash and Moser and the estimates of Schauder, which are in N11. All other old prerequisites stay.
 - **N3.** The chapters change. N1 now holds the Riemann integral, uniform convergence and power series, and N2 holds the inverse and implicit function theorems in ℝ^n, so N3 works in metric and normed spaces and ends with Stone-Weierstrass and Arzelà-Ascoli. Lebesgue's criterion for Riemann integrability has its home in N3, chapter 12, as 05_year_one.md requires.
 - **N5.** The chapters are reordered so that the Riemann mapping theorem is the milestone.
 - **N18.** Retitled from Evolution Equations to Nonlinear Dispersive and Wave Equations, and split. The linear theory, semigroups, Strichartz estimates and the first results on Navier-Stokes go to the new graduate volume N22 Evolution Equations. Fluid equations go to N30 Mathematical Fluid Dynamics and kinetic equations to N31 Kinetic Theory. N18 keeps the code and is now research, with prerequisite [N22].

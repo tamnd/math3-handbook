@@ -1,0 +1,9 @@
+key: tao2009
+type: book
+authors: [Terence Tao]
+title: "Poincaré's Legacies, Part I: Pages from Year Two of a Mathematical Blog"
+publisher: American Mathematical Society
+year: 2009
+doi: 10.1090/mbk/066
+open: false
+note: "Chapter 2 is a course on ergodic theory with the proof of Furstenberg's theorem."

@@ -1,0 +1,11 @@
+key: marton1986
+type: article
+authors: [Katalin Marton]
+title: A simple proof of the blowing-up lemma
+journal: IEEE Transactions on Information Theory
+volume: 32
+year: 1986
+pages: 445-446
+doi: 10.1109/TIT.1986.1057176
+open: false
+note: Two pages that bound a transportation cost by relative entropy with a coupling, coordinate by coordinate.

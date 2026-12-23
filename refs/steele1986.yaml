@@ -1,0 +1,11 @@
+key: steele1986
+type: article
+authors: [J. Michael Steele]
+title: An Efron-Stein inequality for nonsymmetric statistics
+journal: The Annals of Statistics
+volume: 14
+year: 1986
+pages: 753-758
+doi: 10.1214/aos/1176349952
+open: true
+note: Extends the inequality of Efron and Stein to functions that are not symmetric.

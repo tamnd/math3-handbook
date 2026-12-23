@@ -1,0 +1,9 @@
+title: "Định lý hồi quy bội Furstenberg"
+budget: 35
+concepts: [upper-density, upper-banach-density, multiple-recurrence, furstenberg-correspondence, weakly-mixing-extension, compact-extension, conditionally-almost-periodic, szemeredi-theorem]
+figures: [n16-fmr-opening, n16-fmr-density, n16-fmr-correspondence, n16-fmr-two-cases, n16-fmr-tower, n16-fmr-kronecker, n16-fmr-compact-extension, n16-fmr-proof, n16-fmr-behrend]
+sources: [behrend1946, bergelsonleibman1996, einsiedler2011, erdosturan1936, furstenberg1977, furstenberg1981, furstenbergkatznelson1978, furstenbergkatznelsonornstein1982, gowers2001, greentao2008, hostkra2005, kelleymeka2023, mathlib2026, roth1953, szemeredi1975, tao2009, varnavides1959]
+source: content/N16-ergodic-theory/11-multiple-recurrence/chapter.yaml
+source_hash: "bc122b8d"
+translator: agent
+reviewed_by: ""
