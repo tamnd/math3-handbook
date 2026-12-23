@@ -46,7 +46,7 @@ For the second statement use $A(x) = c \sqrt x + (\psi(x) - x)$. The last two te
 
 If the Riemann hypothesis is false, then step 1 is already a contradiction, since $I$ would have a pole with $\sigma > \frac12$. Step 2 is needed if it is true.
 
-For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.956$ and $0.711$. At the integers up to $1100$ its largest size is $0.7049$, at $x = 222$. This is no bound for all $x$. In 1914 Littlewood proved that there are arbitrarily large $x$ with $\psi(x) - x > c \sqrt x \log\log\log x$, and also such $x$ with $\psi(x) - x < -c \sqrt x \log\log\log x$, for a constant $c > 0$ [@littlewood1914], [@ingham1932, Chapter 5]. We do not prove this.
+For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.956$ and $0.711$. For integers in $[10, 1100]$ its largest size is $0.7049$, at $x = 222$. This is no bound for all $x$. In 1914 Littlewood proved that there are arbitrarily large $x$ with $\psi(x) - x > c \sqrt x \log\log\log x$, and also such $x$ with $\psi(x) - x < -c \sqrt x \log\log\log x$, for a constant $c > 0$ [@littlewood1914], [@ingham1932, Chapter 5]. We do not prove this.
 
 ::: figure fig:anxf-oscillation {fig=t3-anxf-oscillation width=0.95}
 The quotient $\frac{\psi(x) - x}{\sqrt x}$ for $10 \le x \le 10^6$ on a logarithmic axis. The dashed lines are at $\pm \frac{1}{|\rho_1|} = \pm 0.0707$. By the theorem the curve comes back to every neighborhood of these lines, or goes past them, on both sides for ever.
