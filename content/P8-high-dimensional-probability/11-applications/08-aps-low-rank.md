@@ -19,7 +19,7 @@ The second part is @thm:aps-escape-recovery. For $r = 0$ the descent cone is $\{
 Let $n_1 = n_2 = 100$ and $r = 1$. The table has $10{,}000$ entries. The bound is $3 \cdot 199 = 597$, and for $t = 3$ the number $m = 754$ is enough with a probability of more than $0.988$. In @sec:mci-uses the data are single entries of a table. That problem needs a condition on $X$, since most entries say nothing about a table with one large entry. Gaussian measurements treat all matrices of one rank alike.
 :::
 
-The escape theorem gives a number of measurements that is enough. For Gaussian matrices this number is nearly necessary too. The right number has a square inside the mean.
+The escape theorem says how many measurements are enough. For Gaussian matrices nearly as many are necessary. The right number has a square inside the mean.
 
 ::: definition def:aps-statistical-dimension (Statistical dimension) {lean="none: not in Mathlib"}
 Let $D \subseteq \mathbb{R}^n$ be a closed convex cone, and let $\Pi_D y$ be the point of $D$ nearest to $y$. The **statistical dimension** of $D$ is $\operatorname{sd}(D) = \mathbb{E} \lvert \Pi_D g \rvert^2$.

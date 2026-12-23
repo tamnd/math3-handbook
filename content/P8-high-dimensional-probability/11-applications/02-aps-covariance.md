@@ -32,7 +32,7 @@ $$ f(t) = \sqrt{\frac{n \log 9}{N}} + \frac{t}{\sqrt N} + \frac{n \log 9 + t^2}{
 So $\mathbb{E} Y \le f(0) + \int_0^\infty 2e^{-t^2} f'(t) \, dt = f(0) + \sqrt{\frac{\pi}{N}} + \frac2N$. The right side is at most $3.26 \sqrt{n/N} + 4.2 \, n/N$, and $C = 34$ is enough.
 :::
 
-For a fixed accuracy $\eta \le 1$, a number of samples of the order $K^4 n / \eta^2$ is enough. A Gaussian vector needs this order in $n$ and $\eta$.
+For a fixed accuracy $\eta \le 1$, a sample of the order $K^4 n / \eta^2$ is enough. A Gaussian vector needs this order in $n$ and $\eta$.
 
 ::: proposition prop:aps-covariance-lower (The order is right) {lean="none: not in Mathlib"}
 Let $X$ be a standard Gaussian vector in $\mathbb{R}^n$. There is a universal constant $c > 0$ such that for all $n \ge 1$ and $N \ge 1$

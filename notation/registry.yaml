@@ -1023,6 +1023,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: P8/11-applications
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P8/02-random-vectors
         meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
@@ -2333,6 +2335,8 @@ symbols:
     concept: euler-constant
     volume: N1
     local:
+      - scope: P8/11-applications
+        meaning: 'the gap between the first two eigenvalues of \Sigma'
       - scope: P4/04-mixing-first-look
         meaning: 'the spectral gap of a reversible chain; \gamma_* is the absolute spectral gap'
       - scope: C3/12-conjugate-gradients
@@ -6714,6 +6718,8 @@ symbols:
         meaning: the sum of a real character over the divisors of n, as r(n)
       - scope: G12/06-representations-su2
         meaning: 'the element of SU(2) over the turn by \beta about the y-axis, as r(\beta)'
+      - scope: P8/11-applications
+        meaning: 'the effective rank of the matrix \Sigma, its trace over its norm, as r(\Sigma)'
       - scope: P8/07-matrix-concentration
         meaning: 'the effective rank of a positive semidefinite matrix V, its trace over its norm, as r(V)'
   - latex: '\operatorname{BetaBin}(.)'
@@ -8938,6 +8944,8 @@ symbols:
     concept: halting-set
     volume: F5
     local:
+      - scope: P8/11-applications
+        meaning: 'a bound for the tails of the projections, or for the length, of a random vector X'
       - scope: C3/13-preconditioning
         meaning: 'the saddle point matrix'
       - scope: N7
@@ -14923,3 +14931,15 @@ symbols:
   - latex: '\hom(., .)'
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
     volume: D7
+  # P8 High-Dimensional Probability, Chapter 11
+  - latex: '\Sigma_N'
+    meaning: 'the estimate of the matrix \Sigma of the second moments from a sample of N points'
+    volume: P8
+  - latex: 'D_x'
+    meaning: 'the descent cone of a norm at the point x'
+    concept: descent-cone
+    volume: P8
+  - latex: '\operatorname{sd}(.)'
+    meaning: 'the statistical dimension of a closed convex cone, as \operatorname{sd}(D)'
+    concept: statistical-dimension
+    volume: P8

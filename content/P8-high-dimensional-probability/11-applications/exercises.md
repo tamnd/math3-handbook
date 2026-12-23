@@ -72,7 +72,7 @@ Let $X = U \operatorname{diag}(\sigma_k) V^{\mathsf T}$ have the rank $r \ge 1$,
 :::
 
 ::: exercise exr:aps-coupons {level=3}
-Let $X = \sqrt n \, e_J$ as in @ex:aps-basis, $n \ge 10$ and $N \le \frac12 n \log n$. Show that $\mathbb{E} \lVert \Sigma_N - I \rVert \ge 0.6$. So a number of samples of a smaller order than $n \log n$ is not enough in @thm:aps-covariance-general.
+Let $X = \sqrt n \, e_J$ as in @ex:aps-basis, $n \ge 10$ and $N \le \frac12 n \log n$. Show that $\mathbb{E} \lVert \Sigma_N - I \rVert \ge 0.6$. So a sample of a smaller order than $n \log n$ is not enough in @thm:aps-covariance-general.
 :::
 
 ::: exercise exr:aps-noise {level=3}

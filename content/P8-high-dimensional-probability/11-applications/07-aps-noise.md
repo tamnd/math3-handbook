@@ -30,7 +30,7 @@ because $e^{-u} \le (2eu)^{-1/2}$ for $u > 0$. Finally $a_m \ge \sqrt{2m/\pi}$, 
 For $m \le n$ the kernel is almost surely a random subspace of the dimension $n - m$, and all its directions are equally likely. The set $T$ need not be convex or symmetric. The bound is about the mean. A single subspace can meet $T$ in a longest segment, as in @fig:aps-section, but this is rare when $w(T)$ is much smaller than $\Delta(T) \sqrt m$.
 
 ::: figure fig:aps-section {fig=p8-aps-section width=0.85 panels=2}
-(a) A thin convex set and its longest chords in two directions. (b) The length of the longest chord in the direction $(\cos\theta, \sin\theta)$ against $\theta$, for $\theta$ from $0$ to $\pi$. The dashed line is the mean for a uniform direction, $S1$, and the maximum is the diameter $S2$.
+(a) A thin convex set and its longest chords in two directions. (b) The length of the longest chord in the direction $(\cos\theta, \sin\theta)$ against $\theta$, for $\theta$ from $0$ to $\pi$. The dashed line is the mean for a uniform direction, $1.47$, and the maximum is the diameter $3.35$.
 :::
 
 ::: example ex:aps-l1-ball (Sections of the $\ell^1$ ball)

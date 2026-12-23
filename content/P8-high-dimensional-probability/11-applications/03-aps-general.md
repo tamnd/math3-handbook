@@ -19,7 +19,7 @@ and $\lVert \mathbb{E} Y^2 \rVert \le K^2 r \lVert \Sigma \rVert^2$.
 The error $\Sigma_N - \Sigma$ is the sum of $N$ independent copies of $\frac1N Y$. Their norms are at most $\frac1N K^2 r \lVert \Sigma \rVert$, and the sum of their mean squares has a norm of at most $\frac1N K^2 r \lVert \Sigma \rVert^2$. So @cor:mci-expectation gives @eq:aps-covariance-general.
 :::
 
-Here the dimension is inside a logarithm, and $r$ has its old place. In the worst case $r = n$, and a number of samples of the order $K^2 n \log n$ is enough. The next example shows that the logarithm is needed.
+Here the dimension is inside a logarithm, and $r$ has its old place. In the worst case $r = n$, and a sample of the order $K^2 n \log n$ is enough. The next example shows that the logarithm is needed.
 
 ::: example ex:aps-basis (The scaled basis)
 Let $X = \sqrt n \, e_J$ with $J$ uniform on $\{1, \ldots, n\}$. Then $\lvert X \rvert^2 = n = \mathbb{E} \lvert X \rvert^2$, so $K = 1$, and $\Sigma = I$ has $r = n$. If the value $j$ occurs $N_j$ times in the sample, then $\Sigma_N$ is diagonal with the entries $\frac nN N_j$, and
@@ -27,10 +27,10 @@ $$ \lVert \Sigma_N - I \rVert = \max_j \Big\lvert \frac nN N_j - 1 \Big\rvert . 
 One value that does not occur makes the error at least $1$. To see all values is the problem of the coupon collector, which needs about $n \log n$ samples (@ex:rmn-coupon). For $n = 100$ this is $461$. With $N = 300$ samples at least one value is missing in $99.5$ percent of $10{,}000$ runs of the program, with $N = 461$ in $63.9$ percent, and with $N = 1{,}000$ in $0.4$ percent.
 :::
 
-A Gaussian vector in the same dimension has a much smaller error, as @fig:aps-basis shows. The basis vector has the same $\Sigma$, but it is far from sub-Gaussian. In @thm:aps-covariance it has $K^2 = n/\log(n + 1)$, and the bound asks for more than $n^2$ samples.
+@fig:aps-basis compares the scaled basis with a Gaussian vector, which has the same $\Sigma$. With $N = 5n$ samples the error of the basis grows with $n$, and the error of the Gaussian vector stays below $1.09$. In @thm:aps-covariance the basis vector has $K^2 = n/\log(n + 1)$, and the bound asks for more than $n^2$ samples.
 
 ::: figure fig:aps-basis {fig=p8-aps-basis width=0.75}
-The error $\lVert \Sigma_N - I \rVert$ in the dimension $n = 100$ against $N/n$. Solid: the scaled basis vector $\sqrt n \, e_J$. Dashed: the standard Gaussian vector. Each line joins means of $20$ samples. The dotted horizontal line has the height $1$.
+The error $\lVert \Sigma_N - I \rVert$ for $N = 5n$ samples against $n$, on a logarithmic scale. Solid: the scaled basis vector $\sqrt n \, e_J$. Dashed: the standard Gaussian vector, for $n$ up to $1{,}000$. Each line joins means of $20$ samples. The dotted horizontal line has the height $2/\sqrt5 + \frac15 = 1.09$, the value of $2\sqrt{n/N} + n/N$.
 :::
 
 The bound of the length can also fail. Then one can cut the vector at a large length and estimate the rest in another way, or ask for more moments (@exr:aps-four-moments).

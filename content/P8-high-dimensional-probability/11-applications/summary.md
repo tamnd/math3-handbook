@@ -8,14 +8,15 @@ title: Summary
 - The effective rank replaces the dimension if the spread is in few directions (@thm:aps-effective-rank).
 - A vector is recovered exactly when the kernel of $A$ meets its descent cone only in $0$ (@prop:aps-kernel). For a Gaussian $A$ a little more than $w(T)^2$ measurements are enough (@thm:aps-escape-recovery).
 - For $s$-sparse vectors $w(T)^2$ is about $2s \log(n/s)$ (@lem:aps-descent-width), and for matrices of rank $r$ it is at most $3r(n_1 + n_2 - r)$ (@prop:aps-low-rank).
-- A random matrix with a number of rows of the order $s \log(en/s)$ almost keeps the length of all $s$-sparse vectors (@thm:aps-isometry). Then one matrix recovers all of them (@thm:aps-isometry-recovery).
+- A random matrix with about $s \log(en/s)$ rows, up to a constant, almost keeps the length of all $s$-sparse vectors (@thm:aps-isometry). Then one matrix recovers all of them (@thm:aps-isometry-recovery).
 - A random section of codimension $m$ of a bounded set has a mean diameter of the order $w(T)/\sqrt m$ at most (@thm:aps-section), and this bounds the error with noise (@cor:aps-noise).
 
 ## Symbols
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\Sigma$, $\Sigma_N$ | the matrix of the second moments, and its estimate from a sample of $N$ points | @sec:aps-opening |
+| $\Sigma$ | the matrix of the second moments | @sec:aps-opening |
+| $\Sigma_N$ | the estimate of $\Sigma$ from a sample of $N$ points | @sec:aps-opening |
 | $K$ | a bound for the tails of the projections, or for the length, of $X$ | @sec:aps-covariance |
 | $r(\Sigma)$ | the effective rank, $\operatorname{tr} \Sigma / \lVert \Sigma \rVert$ | @sec:aps-general |
 | $\gamma$ | the gap between the first two eigenvalues | @sec:aps-components |

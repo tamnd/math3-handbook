@@ -10,7 +10,7 @@ The ellipse $\langle x, \Sigma^{-1} x \rangle = 4$ of a Gaussian vector in the p
 
 The second question of the chapter has fewer data than unknowns. We know $m$ linear measurements of a vector in $\mathbb{R}^n$, and $m$ is much smaller than $n$. If the vector has few nonzero coordinates, then a convex program finds it from the measurements.
 
-Both answers use a matrix with independent random rows that almost keeps the lengths of the vectors of a set. For the first question the set is the whole sphere. For the second one it is a small part of the sphere, and Gordon's theorem turns the width of this part into a number of measurements.
+Both answers use a matrix with independent random rows that almost keeps the lengths of the vectors of a set. For the first question the set is the whole sphere. For the second one it is a small part of the sphere, and Gordon's theorem turns the width of this part into the number of measurements that is enough.
 
 ## Goals
 
