@@ -46,11 +46,19 @@ The times $0, \dots, n - 1$ for $n = 23$ and the blocks of length $q = 5$, for e
 A measure $\mu \in M(X, T)$ with $h_\mu(T) = h(T)$ is a **measure of maximal entropy**.
 :::
 
-The supremum need not be attained: there are continuous maps of compact metric spaces without a measure of maximal entropy [@walters1982].
+The supremum need not be attained.
+
+::: example ex:kse-no-maximum (A system without a measure of maximal entropy)
+For $n \ge 2$ let $X_n$ be the set of the sequences of $0$s and $1$s without $n$ successive $1$s, with a metric of diameter at most $1$. Let $X$ consist of a fixed point $p$ and one copy of each $X_n$. In the copy of $X_n$ divide the distances by $n$. Each point of it has the distance $\frac1n$ from $p$, and points of the copies of $X_n$ and $X_m$ with $n \ne m$ have the distance $\frac1n + \frac1m$. Then $X$ is a compact metric space, and the shifts of the copies give a continuous map $T$ with $T(p) = p$.
+
+*The topological entropy is $\log 2$.* Take the words of length $kn$ with a $0$ at each of the places $n, 2n, \dots, kn$ and free symbols at the other places. They belong to sequences of $X_n$, and there are $2^{k(n-1)}$ of them. So $h(T) \ge (1 - \frac1n) \log 2$ for each $n$. Conversely, let $\varepsilon > 0$. The copies with $\frac1n < \varepsilon$ stay in the ball of radius $\varepsilon$ around $p$. In each of the finitely many other copies at most $c \, 2^k$ points are enough to be $\varepsilon$-close to each orbit for $k$ steps, with $c$ independent of $k$. So $h(T) \le \log 2$.
+
+*No measure has this entropy.* Let $\nu$ be invariant. If $\nu = \delta_p$, its entropy is $0$. Else $a = \nu(X_n) > 0$ for some $n$. Let $\nu_n$ be the restriction to $X_n$, divided by $a$. The first symbol gives a generator of $X_n$ with two cells, and at most $2^n - 1$ words of length $n$ occur. By @prop:kse-rate $h_{\nu_n}(T) \le \frac1n \log(2^n - 1) < \log 2$. By @exr:kse-affine and @thm:kse-variational $h_\nu(T) \le a h_{\nu_n}(T) + (1 - a) \log 2 < \log 2$.
+:::
 
 ## Subshifts of finite type
 
-Let $A$ be an irreducible matrix of $0$s and $1$s with the rows $i = 1, \dots, k$. The space $\Sigma_A$ of @def:symb-sft consists of the one-sided sequences $x$ with $A_{x_n x_{n+1}} = 1$ for all $n$. Its topological entropy is $\log \lambda$, where $\lambda$ is the Perron value of $A$ (@thm:chao-sft-entropy). Which measure has this entropy? By @thm:man-perron-frobenius there are vectors $r > 0$ and $l > 0$ with $Ar = \lambda r$ and $lA = \lambda l$. We scale them so that $\sum_i l_i r_i = 1$, and put
+Let $A$ be an irreducible matrix of $0$s and $1$s with the rows $i = 1, \dots, k$. The space $\Sigma_A$ of @def:symb-sft consists of the one-sided sequences $x$ with $A_{x_n x_{n+1}} = 1$ for all $n$. Its topological entropy is $\log \lambda$, where $\lambda$ is the Perron value of $A$ (@thm:chao-sft-entropy). Which measure has this entropy? By @thm:man-perron-frobenius for $A$ and its transpose there are vectors $r > 0$ and $l > 0$ with $Ar = \lambda r$ and $lA = \lambda l$. We scale them so that $\sum_i l_i r_i = 1$, and put
 $$ P_{ij} = \frac{A_{ij} r_j}{\lambda r_i} , \qquad \pi_i = l_i r_i . $$ {#eq:kse-parry}
 The rows of $P$ have the sum $1$ because $Ar = \lambda r$, and $\pi P = \pi$ because $lA = \lambda l$.
 
@@ -69,7 +77,7 @@ because the differences decrease. For each $i$ with $\nu(i) > 0$ the numbers $\f
 $$ -\sum_{i,j} \nu(ij) \log \frac{\nu(ij)}{\nu(i)} \le -\sum_{i,j} \nu(ij) \log P_{ij} = \log \lambda + \sum_{i,j} \nu(ij) (\log r_i - \log r_j) = \log \lambda . $$ {#eq:kse-parry-two}
 The last sum is $0$, since $\nu(i) = \sum_j \nu(ij)$ and, as $\nu$ is invariant, $\nu(j) = \sum_i \nu(ij)$.
 
-Now let $h_\nu(\sigma) = \log \lambda$. Then both inequalities are equalities. Equality in @eq:kse-parry-two gives $\nu(ij) = \nu(i) P_{ij}$ for all $i, j$. So the vector of the $\nu(i)$ is stationary for $P$. The matrix $P$ is irreducible, so this vector is $\pi$. Equality in @eq:kse-parry-one says that all differences are equal. The difference $H(\xi_0^n) - H(\xi_0^{n-1})$ is the entropy of $x_n$ given $x_0, \dots, x_{n-1}$, and by part 4 of @thm:kse-entropy-rules the conditional law of $x_n$ depends on $x_{n-1}$ only. So the cylinder of $x_0 \dots x_n$ has the measure $\pi_{x_0} P_{x_0 x_1} \cdots P_{x_{n-1} x_n}$, and $\nu$ is the Parry measure. For the Parry measure itself all inequalities are equalities.
+Now let $h_\nu(\sigma) = \log \lambda$. Then both inequalities are equalities. Equality in @eq:kse-parry-two gives $\nu(ij) = \nu(i) P_{ij}$ for all $i, j$. So the vector of the $\nu(i)$ is stationary for $P$. The matrix $P$ is irreducible, so this vector is $\pi$ (@thm:man-perron-frobenius). Equality in @eq:kse-parry-one says that all differences are equal. The difference $H(\xi_0^n) - H(\xi_0^{n-1})$ is the entropy of $x_n$ given $x_0, \dots, x_{n-1}$, and by part 4 of @thm:kse-entropy-rules the conditional law of $x_n$ depends on $x_{n-1}$ only. So the cylinder of $x_0 \dots x_n$ has the measure $\pi_{x_0} P_{x_0 x_1} \cdots P_{x_{n-1} x_n}$, and $\nu$ is the Parry measure. For the Parry measure itself all inequalities are equalities.
 :::
 
 ::: example ex:kse-golden-shift (The golden mean shift)

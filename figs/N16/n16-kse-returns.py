@@ -1,7 +1,7 @@
 """N16, Chapter 8, fig:kse-returns. The numbers (log2 R_n)/n for a random sequence of a Markov shift.
 
 The sequence has 10^6 symbols (seed 1). R_n is the first return of the word of n symbols at a starting place. The
-program draws five starting places and the mean over the 5000 places 0, 100, 200, ..., for n from 1 to 16. It asserts that the mean at
+program draws the starting places 0, 1000, 2000, 3000, 4000 and the mean over the 5000 places 0, 100, 200, ..., for n from 1 to 16. It asserts that the mean at
 n = 16 is within 0.06 bits of the entropy 0.5575, and that no more than 2 percent of the places have no return.
 """
 
@@ -34,17 +34,17 @@ for n in range(1, LAST + 1):
     assert len(good) >= 0.98 * STARTS, (n, len(good))
     MEAN.append((n, sum(good) / len(good)))
 assert abs(RATE - 0.5575) < 5e-5 and abs(MEAN[-1][1] - RATE) < 0.06, MEAN
-PATHS = [[(n, rate(i, n)) for n in range(1, LAST + 1)] for i in (900, 1900, 2900, 3900, 4900)]
-assert all(v is not None and v <= 1.05 for p in PATHS for _, v in p), PATHS
+PATHS = [[(n, rate(i, n)) for n in range(1, LAST + 1)] for i in (0, 1000, 2000, 3000, 4000)]
+assert all(v is not None and v <= 2.6 for p in PATHS for _, v in p), PATHS
 
 ALT = ("Five thin curves against n from 1 to 16 that jump up and down around a level line at 0.5575, and a thick "
-       "curve of the mean that rises from below and comes near the line.")
+       "curve of the mean that rises from below and stays a little below the line.")
 
 
 @figure("n16-kse-returns", size=(FULL * 0.85, 2.5), aspect="auto", alt=ALT)
 def returns(c):
-    c.axes(0, 16.8, 0, 1.08, xlabel="n", ylabel=r"\tfrac1n \log_2 R_n", xticks=[3, 6, 9, 12, 15],
-           yticks=[0.25, 0.5, 0.75, 1], yticklabels=["0.25", "0.50", "0.75", "1.00"], over=0.0)
+    c.axes(0, 16.8, 0, 2.7, xlabel="n", ylabel=r"\tfrac1n \log_2 R_n", xticks=[3, 6, 9, 12, 15],
+           yticks=[0.5, 1, 1.5, 2, 2.5], yticklabels=["0.5", "1.0", "1.5", "2.0", "2.5"], over=0.0)
     for p in PATHS:
         c.polyline(p, color="muted", width=0.5)
     c.segment((0, RATE), (LAST, RATE), color="ink", width=0.8, dash="dashed")

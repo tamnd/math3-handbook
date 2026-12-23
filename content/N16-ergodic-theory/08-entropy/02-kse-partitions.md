@@ -72,7 +72,7 @@ $$ H(\xi \vee \eta) \le H(\xi) + H(\eta) , $$ {#eq:kse-subadditive}
 with equality exactly if $\xi$ and $\eta$ are independent, when both entropies are finite. Parts 2, 3 and 4 also give
 $$ H(\xi \mid \mathcal{A}) \le H(\eta \mid \mathcal{A}) + H(\xi \mid \eta) . $$ {#eq:kse-triangle}
 
-Is there another formula for information? Shannon asked for a function of a finite probability vector that is continuous and that grows with $k$ for the vector $(\frac1k, \dots, \frac1k)$. The third condition is the rule @eq:kse-chain for a choice in two steps. He proved that only the multiples of $H$ satisfy the three conditions [@shannon1948].
+Is there another formula for information? Shannon asked for a function of a finite probability vector that is continuous and that grows with $k$ for the vector $(\frac1k, \dots, \frac1k)$. The third condition is the rule @eq:kse-chain for a choice in two steps. He proved that only the positive multiples of $H$ satisfy the three conditions [@shannon1948].
 
 ::: check chk:kse-partitions
 1. Compute $H(\xi)$, $H(\eta)$ and $H(\xi \vee \eta)$ in bits for the partitions of @fig:kse-join. Are the partitions independent?

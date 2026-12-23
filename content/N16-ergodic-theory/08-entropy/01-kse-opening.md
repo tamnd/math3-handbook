@@ -2,7 +2,7 @@
 title: Two kinds of coin
 ---
 
-Let $\sigma$ be the shift on the two-sided sequences. Take the [[bernoulli-shift|Bernoulli shift]] for $(\frac12, \frac12)$ and the one for $(\frac13, \frac13, \frac13)$. Is there an isomorphism between them (@def:mps-factor)?
+Let $\sigma$ be the shift on the two-sided sequences. Take the [[bernoulli-shift|Bernoulli shift]] for $(\frac12, \frac12)$ and the one for $(\frac13, \frac13, \frac13)$. Are they isomorphic modulo null sets, in the sense of @eq:kpm-isomorphic?
 
 The tools of the earlier chapters do not decide this. Both systems are ergodic and mixing (@thm:wmx-mixing-examples). Both have countable Lebesgue spectrum, so they are spectrally isomorphic (@thm:kpm-lebesgue).
 
