@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.82pt" height="113.09pt" viewBox="0 0 361.82 113.09">
 <!-- figure f9-gchl-line-tree from figs/F9/f9-gchl-line-tree.py, function line_tree; no label -->
-<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": [], "sha256": "7a1649eb0d1fcdd926fafaa0863f9c1e28bf7681a6403058bd035438f241de99", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
+<metadata id="m3-figure">{"name": "f9-gchl-line-tree", "source": "figs/F9/f9-gchl-line-tree.py", "function": "line_tree", "labels": [], "sha256": "7fd04e89c4c601de4f4c47cb1c981cba2668f0b43ef2db0561037386c4a2f600", "alt": "Left, a horizontal line K at the bottom. Above it are six bars for closed intervals: two in the lowest row, three in the next row, each inside one of the two, and one in the third row, inside one of the three. Lines join each bar to the next larger one. Right, a tree with a node x that has two successors y and y'. Two thick paths go through them, up to the points b and b' of a horizontal line at the top, with b on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -110,40 +110,40 @@
 <use xlink:href="#glyph-0-0" x="4.814" y="108.714"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="66.156" y="76.211"/>
+<use xlink:href="#glyph-1-0" x="13.517" y="82.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="68.1" y="77.664"/>
+<use xlink:href="#glyph-2-0" x="15.461" y="84.414"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="141.828" y="76.25"/>
+<use xlink:href="#glyph-1-0" x="105.64" y="82.981"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="143.772" y="77.703"/>
+<use xlink:href="#glyph-2-1" x="107.584" y="84.433"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="49.705" y="51.56"/>
+<use xlink:href="#glyph-1-0" x="23.387" y="58.319"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="51.649" y="53.013"/>
+<use xlink:href="#glyph-2-2" x="25.331" y="59.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="78.109" y="50.649"/>
+<use xlink:href="#glyph-1-0" x="59.578" y="58.299"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="80.053" y="52.102"/>
+<use xlink:href="#glyph-2-3" x="61.522" y="59.752"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="134.04" y="50.688"/>
+<use xlink:href="#glyph-1-0" x="115.51" y="58.319"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="135.984" y="52.141"/>
+<use xlink:href="#glyph-2-4" x="117.454" y="59.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="43.577" y="25.982"/>
+<use xlink:href="#glyph-1-0" x="31.626" y="33.607"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="45.521" y="27.435"/>
+<use xlink:href="#glyph-2-5" x="33.57" y="35.06"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="350.961" y="18.222"/>

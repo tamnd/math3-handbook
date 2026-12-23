@@ -153,7 +153,7 @@ import Mathlib
 open Cardinal
 
 example (I : Type) (hI : #I = ℵ₁) (A : I → Set ℕ) (h : ∀ x : Set ℕ, ∃ i, A i = x) :
-    𝔠 = ℵ₁ := by
+    (𝔠 : Cardinal.{0}) = ℵ₁ := by
   apply le_antisymm
   · have h1 : #(Set ℕ) ≤ #I := mk_le_of_surjective h
     rwa [mk_set, mk_nat, two_power_aleph0, hI] at h1

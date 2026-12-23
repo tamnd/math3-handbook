@@ -3,7 +3,7 @@
 from mhb.figlib import FULL, figure, tint
 
 # Closed intervals in the order in which they are chosen: (left, right).
-I = [(0.2, 2.6), (3.0, 4.4), (0.5, 1.3), (1.6, 2.3), (3.3, 4.0), (0.75, 1.05)]
+I = [(0.2, 2.6), (3.0, 4.4), (0.5, 1.3), (1.8, 2.4), (3.3, 4.0), (0.75, 1.05)]
 
 
 def inside(j, i):                              # is I[j] contained in the interior of I[i]?
