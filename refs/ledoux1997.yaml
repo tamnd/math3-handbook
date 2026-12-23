@@ -1,0 +1,11 @@
+key: ledoux1997
+type: article
+authors: [Michel Ledoux]
+title: On Talagrand's deviation inequalities for product measures
+journal: ESAIM: Probability and Statistics
+volume: 1
+year: 1997
+pages: 63-87
+doi: 10.1051/ps:1997103
+open: true
+note: Proves deviation inequalities on product spaces with the tensorization of entropy and differential inequalities for the mgf.
