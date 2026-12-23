@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:anzr-classical
-1. For a zero, $\cos(\gamma \log p)$ would have to be near $-1$ for most primes. The function at the height $2\gamma$ measures $\cos(2\gamma \log p)$, which would then be near $1$, like at the pole. Without this term we have only $1 + \cos\theta \ge 0$, and this gives $\frac{1}{\delta + 1 - \beta} \le \frac1\delta + \dots$, which is always true.
+1. For a zero near $\sigma = 1$, $\cos(\gamma \log p)$ would have to be near $-1$ for most primes. The function at the height $2\gamma$ measures $\cos(2\gamma \log p)$, which would then be near $1$, like at the pole. Without this term we have only $1 + \cos\theta \ge 0$, and this gives $\frac{1}{\delta + 1 - \beta} \le \frac1\delta + \dots$, which is always true.
 2. It says $\frac{3}{\delta + 1 - \beta} < \frac3\delta + 32(\dots)$. This is true for all $\beta < 1$, so we learn nothing. We need $a_1 > a_0$.
 3. Now $M = O(\sqrt{\log|t|})$ with $R = \frac12$. So the width is a constant over $\sqrt{\log|t|}$.
 :::

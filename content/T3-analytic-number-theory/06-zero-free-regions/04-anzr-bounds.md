@@ -10,7 +10,7 @@ A region without zeros is useful only with bounds for $\frac{\zeta'}{\zeta}$ and
 | $\lvert \zeta(1 + it) \rvert^{-1}$ | $1.568$ | $3.067$ | $3.205$ |
 | $\log(T + 2)$ | $2.485$ | $4.625$ | $6.910$ |
 
-The numbers grow more slowly than $\log T$. We prove the order $\log|t|$, also a little to the left of the line. For this we go down only half of the way to the edge of the region, since $\frac{\zeta'}{\zeta}$ is unbounded near a zero.
+The numbers stay below $\log T$. We prove the order $\log|t|$, also a little to the left of the line. For this we go down only half of the way to the edge of the region, since $\frac{\zeta'}{\zeta}$ is unbounded near a zero.
 
 ::: proposition prop:anzr-bounds (Bounds in the classical region)
 Let $0 < c \le \frac1{16}$ be a constant for which @thm:anzr-zeta holds. For $|t| \ge 2$ and $\sigma \ge 1 - \frac{c}{2 \log(|t| + 2)}$,

@@ -46,7 +46,7 @@ If there is one, then $\chi$ is real, the zero is simple, and no other real zero
 Let $1 < q \le Q$. Since $2q \le 2Q < Q^2$, we have $\frac{c}{2 \log Q} < \frac{c}{\log 2q}$. So a zero as in @eq:anzr-page is in the region of @thm:anzr-characters for the modulus $q$. Hence $\chi$ is real, and the zero is simple and the only one of $L(s, \chi)$. For $q = 1$ the function is $\zeta(s)$, which has no real zero in the region. Suppose that two different characters modulo $q_1$ and $q_2$ had such zeros. By @thm:anzr-landau one of them is at most $1 - \frac{c}{\log(q_1 q_2)} \le 1 - \frac{c}{2 \log Q}$, because $q_1 q_2 \le Q^2$. This is a contradiction.
 :::
 
-So a theorem about all moduli up to $Q$ has at most one bad primitive character. The bad moduli are then the multiples of its modulus $q_1$. With a smaller constant, the exceptional moduli grow faster than any fixed power (@exr:anzr-powers). To see that $q_1$ is large, one needs a bound for a single zero.
+So a theorem about all moduli up to $Q$ has at most one bad primitive character. The bad moduli are then the multiples of its modulus $q_1$. With a small enough constant, each exceptional modulus is greater than a given power of the one before (@exr:anzr-powers). To see that $q_1$ is large, one needs a bound for a single zero.
 
 ::: check chk:anzr-rare
 1. Can two different moduli $q_1$ and $q_2$ both be exceptional because of the same primitive character?
