@@ -1,0 +1,9 @@
+title: "Định lý phổ cho toán tử tự liên hợp bị chặn"
+budget: 28
+concepts: [spectral-measure, borel-functional-calculus, projection-valued-measure, bounded-spectral-theorem, cyclic-vector-operator, pure-point-spectrum, absolutely-continuous-spectrum, singular-continuous-spectrum]
+figures: [n12-spbd-opening, n12-spbd-riesz, n12-spbd-pvm, n12-spbd-multiplication, n12-spbd-cyclic, n12-spbd-types, n12-spbd-cantor, n12-spbd-hermite, n12-spbd-quadrature]
+sources: [hilbert1906, riesznagy1955, vonneumann1930, stone1932, reedsimon1972, schmudgen2012, teschl2014, rudin1991, herglotz1911, lanczos1950, golub1969, mathlib2026]
+source: content/N12-spectral-theory/03-bounded-spectral-theorem/chapter.yaml
+source_hash: "0c923830"
+translator: agent
+reviewed_by: ""

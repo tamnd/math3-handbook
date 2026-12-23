@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ đường chỉnh hình"
 source: content/G6-riemann-surfaces/05-divisors-line-bundles/04-divl-bundles.md
-source_hash: "7f9ddefe"
+source_hash: "0df16ffe"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Khi đó $s_i' = \lambda_i s_i$ chuyển các lát cắt thành các lát cắt 
 
 Cho $D$ là một ước trên mặt compact $X$. Một phương trình địa phương của $D$ trên một tập mở $U$ là một hàm phân hình $f_U \neq 0$ trên $U$ với $\operatorname{ord}_p f_U = D(p)$ với mỗi $p \in U$. Trên một đĩa bản đồ có tâm tại $p$ không chứa điểm nào khác có $D \neq 0$, hàm $z^{D(p)}$ là một phương trình như vậy. Vậy $X$ có một phủ bởi các tập mở $U_i$ với các phương trình địa phương $f_i$.
 
-::: definition def:divl-bundle-of-divisor (Phân thớ đường O(D))
+::: definition def:divl-bundle-of-divisor (Phân thớ đường O(D)) {lean="none: Mathlib không có phân thớ đường của một ước trên một mặt Riemann"}
 **Phân thớ đường của ước** $D$ là phân thớ đường $O(D)$ với các hàm chuyển
 $$ g_{ij} = \frac{f_i}{f_j} $$ {#eq:divl-bundle-of-divisor}
 trong đó $f_i$ là các phương trình địa phương của $D$ trên các tập $U_i$ của một phủ.
@@ -46,7 +46,7 @@ trong đó $f_i$ là các phương trình địa phương của $D$ trên các t
 
 Thương $f_i/f_j$ có cấp $0$ tại mọi điểm của $U_i \cap U_j$, nên nó chỉnh hình và không có không điểm, và @eq:divl-cocycle đúng. Các phương trình địa phương khác trên cùng phủ đó là $f_i' = \lambda_i f_i$ với $\lambda_i$ chỉnh hình không có không điểm, và @eq:divl-isomorphic chứng tỏ phân thớ là như cũ, sai khác một đẳng cấu. Hai phủ có một phủ chung mịn hơn. Vậy lớp của $O(D)$ chỉ phụ thuộc vào $D$. Khi cộng các ước thì các phương trình địa phương nhân với nhau, nên $O(D) \otimes O(E) \cong O(D + E)$ và $O(D)^{-1} \cong O(-D)$.
 
-::: theorem thm:divl-bundle-divisor (Ước và phân thớ của chúng)
+::: theorem thm:divl-bundle-divisor (Ước và phân thớ của chúng) {lean="none: phát biểu dùng phân thớ đường của một ước, mà Mathlib không có"}
 Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 
 1. Ánh xạ gửi một hàm phân hình $f$ tới lát cắt $s_i = f f_i$ là một đẳng cấu tuyến tính. Nó đi từ không gian các hàm phân hình trên $X$ lên không gian các lát cắt phân hình của $O(D)$. Với $f \neq 0$, lát cắt đó có ước $\operatorname{div} f + D$. Vậy các lát cắt chỉnh hình của $O(D)$ tương ứng với $L(D)$.
@@ -62,7 +62,7 @@ Cho $D$ và $E$ là các ước trên mặt Riemann compact $X$.
 
 Hàm $f = 1$ cho lát cắt có các tọa độ $f_i$ và có ước $D$. Vậy mỗi ước là ước của một lát cắt, và mỗi ước chính là ước của một lát cắt của phân thớ tầm thường. Mọi phân thớ đường chỉnh hình trên $X$ đều xuất hiện theo cách này:
 
-::: theorem thm:divl-meromorphic-section (Sự tồn tại của lát cắt phân hình)
+::: theorem thm:divl-meromorphic-section (Sự tồn tại của lát cắt phân hình) {lean="none: Mathlib không có định lý rằng mỗi phân thớ đường chỉnh hình trên một mặt compact có một lát cắt phân hình"}
 Mọi phân thớ đường chỉnh hình trên một mặt Riemann compact đều có một lát cắt phân hình khác $0$.
 :::
 
@@ -74,7 +74,7 @@ Cho $(U_i, z_i)$ là các bản đồ của một tập bản đồ của $X$. M
 $$ g_{ij} = \frac{dz_j}{dz_i} . $$ {#eq:divl-canonical-bundle}
 Chúng chỉnh hình và không có không điểm, và quy tắc dây chuyền chính là quy tắc @eq:divl-cocycle. Thớ của $K_X$ tại $p$ là không gian các đối vectơ kiểu $(1, 0)$ tại $p$.
 
-::: proposition prop:divl-canonical-bundle (Các lát cắt của phân thớ chính tắc)
+::: proposition prop:divl-canonical-bundle (Các lát cắt của phân thớ chính tắc) {lean="none: phát biểu dùng phân thớ đường của một ước, mà Mathlib không có"}
 Các lát cắt chỉnh hình của $K_X$ là các vi phân chỉnh hình trên $X$, và các lát cắt phân hình là các vi phân phân hình. Nếu $X$ compact và $K = \operatorname{div} \omega$ với một vi phân phân hình khác không $\omega$ thì $K_X \cong O(K)$ và $\dim \Omega(X) = l(K)$.
 :::
 

@@ -8,7 +8,7 @@ This section computes $\int_X \theta \wedge \eta$ from the periods of $\theta$ a
 
 Let $X$ be a compact Riemann surface of genus $g$ with a canonical homology basis $a_1, b_1, \dots, a_g, b_g$. For a closed $1$-form $\theta$ write $A_i(\theta) = \int_{a_i} \theta$ and $B_i(\theta) = \int_{b_i} \theta$. These are the *A-periods* and the *B-periods* of $\theta$.
 
-::: theorem thm:ajac-bilinear (Riemann's bilinear relations)
+::: theorem thm:ajac-bilinear (Riemann's bilinear relations) {lean="none: the proof integrates differentials over a canonical basis and uses the theorem of Stokes on the cut surface, and Mathlib has no differential forms on a manifold"}
 1. For closed complex $1$-forms $\theta$ and $\eta$ on $X$,
 $$ \int_X \theta \wedge \eta = \sum_{i=1}^g \big( A_i(\theta) B_i(\eta) - B_i(\theta) A_i(\eta) \big) . $$ {#eq:ajac-bilinear}
 2. For $\omega, \omega' \in \Omega(X)$ the sum $\sum_i \big( A_i(\omega) B_i(\omega') - B_i(\omega) A_i(\omega') \big)$ is $0$.
@@ -42,7 +42,7 @@ A part of the boundary of the cut surface $P$, with the sides $a_i$, $b_i$, $a_i
 
 ## The period matrix
 
-::: proposition prop:ajac-normalized (The normalized basis)
+::: proposition prop:ajac-normalized (The normalized basis) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 The map $\Omega(X) \to \mathbb{C}^g$, $\omega \mapsto (A_1(\omega), \dots, A_g(\omega))$, is an isomorphism. So $\Omega(X)$ has exactly one basis $\omega_1, \dots, \omega_g$ with
 $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 :::
@@ -51,13 +51,13 @@ $$ A_k(\omega_j) = \int_{a_k} \omega_j = \delta_{kj} . $$ {#eq:ajac-normalized}
 If all $A_i(\omega)$ are $0$, the left side of @eq:ajac-positivity is $0$, so $\omega = 0$. Hence the map is injective, and both spaces have the dimension $g$ (@thm:hodg-dimension).
 :::
 
-::: definition def:ajac-period-matrix (Period matrix)
+::: definition def:ajac-period-matrix (Period matrix) {lean="none: the definition uses the periods of holomorphic differentials over a canonical basis, which Mathlib does not have"}
 Let $\omega_1, \dots, \omega_g$ be the normalized basis @eq:ajac-normalized for a canonical homology basis of $X$. The **period matrix** of $X$ for this homology basis is the $g \times g$ matrix $Z$ with the entries $Z_{kj} = B_k(\omega_j) = \int_{b_k} \omega_j$.
 :::
 
 The first index is the cycle, and the second is the differential. In practice we start with any basis $\omega'_1, \dots, \omega'_g$ of $\Omega(X)$ and compute the matrices $\mathcal{A} = (A_k(\omega'_j))$ and $\mathcal{B} = (B_k(\omega'_j))$. If $\omega_j = \sum_i \omega'_i M_{ij}$ is the normalized basis, then $\mathcal{A} M = I$, so $M = \mathcal{A}^{-1}$ and $Z = \mathcal{B} \mathcal{A}^{-1}$.
 
-::: proposition prop:ajac-symmetric (Symmetry)
+::: proposition prop:ajac-symmetric (Symmetry) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 The period matrix is symmetric, $Z_{kj} = Z_{jk}$.
 :::
 
@@ -65,7 +65,7 @@ The period matrix is symmetric, $Z_{kj} = Z_{jk}$.
 Part 2 of @thm:ajac-bilinear for $\omega_k$ and $\omega_j$ says $0 = \sum_i (\delta_{ik} Z_{ij} - Z_{ik} \delta_{ij}) = Z_{kj} - Z_{jk}$.
 :::
 
-::: proposition prop:ajac-positive (Positive imaginary part)
+::: proposition prop:ajac-positive (Positive imaginary part) {lean="none: the proof uses the bilinear relations of Riemann, which Mathlib does not have"}
 The real symmetric matrix $\operatorname{Im} Z$ is positive definite.
 :::
 
@@ -91,7 +91,7 @@ On the curve $c_k$ of @eq:ajac-circle we have $dx = - r_k \sin \varphi \, d\varp
 $$ \int_{c_k} \frac{x^{j-1} \, dx}{y} = i \int_0^{2\pi} \frac{x^{j-1}}{s_k(x)} \, d\varphi , \qquad x = m_k + r_k \cos \varphi . $$ {#eq:ajac-circle-period}
 The integrand is a holomorphic function of $w = e^{i \varphi}$ in a ring around the unit circle. For such functions the trapezoidal rule with $n$ equal steps has an error that falls geometrically in $n$.
 
-::: algorithm alg:ajac-periods (Period matrix of $y^2 = h(x)$)
+::: algorithm alg:ajac-periods (Period matrix of $y^2 = h(x)$) {lean="none: the proof that the method is correct needs error bounds for the quadrature along the cycles, which Mathlib does not have"}
 Input: the distinct roots $e_1, \dots, e_N$ of $h$, with $N = 2g + 1$ or $2g + 2$, numbered as in Section 7.2, and an even number $n$ of nodes. It is so large that the choice in step 1 follows the continuous root $s_k$.
 
 Output: the matrices $\mathcal{A}$ and $\mathcal{B}$ for the differentials $x^{j-1} dx/y$, and $Z$.

@@ -8,7 +8,7 @@ On a Riemann surface lengths of tangent vectors have no meaning, but angles do, 
 
 On an oriented inner product space of dimension $n$ the [[hodge-star]] maps $\Lambda^k V$ to $\Lambda^{n - k} V$ (@def:wedge-hodge-star). For $n = 2$ and $k = 1$, let $e_1, e_2$ be a positive orthonormal basis. Then $\star e_1 = e_2$ and $\star e_2 = - e_1$: the star is the rotation by $+\pi/2$. This needs angles and an orientation, and no lengths (@fig:sdf-star).
 
-::: definition def:sdf-star (Star operator)
+::: definition def:sdf-star (Star operator) {lean="none: Mathlib has no differential forms on a manifold, so it has no star operator on them"}
 Let $X$ be a Riemann surface. The *star operator* maps a $1$-form $\omega$ on $X$ to the $1$-form $\star \omega$ that is, in each chart $z = x + iy$,
 $$ \star (P \, dx + Q \, dy) = - Q \, dx + P \, dy . $$ {#eq:sdf-star}
 By @prop:sdf-star-conformal it does not depend on the chart.
@@ -17,7 +17,7 @@ By @prop:sdf-star-conformal it does not depend on the chart.
 So $\star dx = dy$ and $\star dy = - dx$, $\star \star = -1$, and $\star$ is linear over the smooth functions. By linearity
 $$ \star dz = dy - i \, dx = - i \, dz , \qquad \star d\bar{z} = dy + i \, dx = i \, d\bar{z} . $$ {#eq:sdf-star-dz}
 
-::: proposition prop:sdf-star-conformal (The star depends only on the complex structure)
+::: proposition prop:sdf-star-conformal (The star depends only on the complex structure) {lean="none: the statement uses the star operator on forms on a surface, which Mathlib does not have"}
 1. The form $\star \omega$ of @eq:sdf-star is the same in all charts. It is $- i \, \omega^{1,0} + i \, \omega^{0,1}$.
 2. For a holomorphic map $F \colon X \to Y$, $F^*(\star \omega) = \star F^* \omega$.
 3. Let $m$ be a Riemannian metric on $X$ that is $\lambda \, (dx^2 + dy^2)$ with a function $\lambda > 0$ in each chart. The Hodge star of $m$ on covectors is $\star$.
@@ -40,14 +40,14 @@ For a real function $f$ in a chart, $\star df = - f_y \, dx + f_x \, dy$. So $d 
 Let $\omega = P \, dx + Q \, dy$ and $\eta = R \, dx + S \, dy$ be $1$-forms, with complex coefficients. Then $\star \bar{\eta} = - \bar{S} \, dx + \bar{R} \, dy$, and
 $$ \omega \wedge \star \bar{\eta} = (P \bar{R} + Q \bar{S}) \, dx \wedge dy . $$ {#eq:sdf-pointwise}
 
-::: definition def:sdf-inner-product (Inner product of 1-forms)
+::: definition def:sdf-inner-product (Inner product of 1-forms) {lean="none: the definition integrates 2-forms over the surface, and Mathlib has no differential forms on a manifold"}
 Let $X$ be a Riemann surface. For smooth $1$-forms $\omega$ and $\eta$ on $X$ with compact support,
 $$ \langle \omega, \eta \rangle = \int_X \omega \wedge \star \bar{\eta} , \qquad \| \omega \| = \sqrt{\langle \omega, \omega \rangle} . $$ {#eq:sdf-inner-product}
 :::
 
 If $X$ is compact, every form has compact support, and the inner product is defined for all smooth $1$-forms on $X$. By @eq:sdf-pointwise it is linear in $\omega$, $\langle \eta, \omega \rangle = \overline{\langle \omega, \eta \rangle}$, and $\langle \omega, \omega \rangle$ is locally the integral of $(|P|^2 + |Q|^2) \, dx \wedge dy$. Charts are positive, so $\langle \omega, \omega \rangle \geq 0$. It is $0$ only for $\omega = 0$, since the integrand is continuous. So this is an inner product on the space of smooth $1$-forms with compact support. Chapter 4 completes it. For a real function $f$ with compact support in a chart, $\| df \|^2 = \int (f_x^2 + f_y^2) \, dx \, dy$, the Dirichlet integral. The star keeps the inner product, $\langle \star \omega, \star \eta \rangle = \langle \omega, \eta \rangle$, since it takes $(P, Q)$ to $(-Q, P)$.
 
-::: theorem thm:sdf-positivity (Positivity)
+::: theorem thm:sdf-positivity (Positivity) {lean="none: the statement uses the inner product of 1-forms on a surface, which Mathlib does not have"}
 Let $\omega$ be a smooth $1$-form of type $(1, 0)$ with compact support on a Riemann surface $X$. Then
 $$ \| \omega \|^2 = i \int_X \omega \wedge \bar{\omega} . $$ {#eq:sdf-positivity}
 If $X$ is compact and $\omega \neq 0$ is a holomorphic differential on $X$, then $i \int_X \omega \wedge \bar{\omega} > 0$.
@@ -59,7 +59,7 @@ The form $\bar{\omega}$ has type $(0, 1)$, so $\star \bar{\omega} = i \bar{\omeg
 
 In a chart, with $\omega = f \, dz$, @eq:sdf-area gives $i \, \omega \wedge \bar{\omega} = 2 |f|^2 \, dx \wedge dy$.
 
-::: proposition prop:sdf-orthogonal (Orthogonality of the types)
+::: proposition prop:sdf-orthogonal (Orthogonality of the types) {lean="none: the statement uses the inner product of 1-forms on a surface, which Mathlib does not have"}
 Let $\omega$ have type $(1, 0)$ and $\eta$ type $(0, 1)$, both smooth with compact support on $X$. Then $\langle \omega, \eta \rangle = 0$. In particular, on a compact surface the holomorphic differentials are orthogonal to the *antiholomorphic* differentials, the forms $\bar{\theta}$ with $\theta \in \Omega(X)$.
 :::
 
