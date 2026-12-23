@@ -30,8 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:tcd-tour
-1. The tour along the sides has the length $4$, and it is the shortest: each other tour uses both diagonals and has the length $2 + 2\sqrt2$. The sum of the squares is $4$. So here also the constant of @lem:tcd-squares is attained.
-2. In the detours. The walk returns the same way, and it can meet a point $x_j$ with $j \in J$ again.
+The tour along the sides has the length $4$, and it is the shortest: each other tour uses both diagonals and has the length $2 + 2\sqrt2$. The sum of the squares is $4$. So here also the constant of @lem:tcd-squares is attained.
 :::
 
 ::: answer chk:tcd-limits
@@ -53,8 +52,7 @@ title: Solutions
 :::
 
 ::: solution exr:tcd-one-point-set
-1. By @ex:tcd-one-point, $d_T(X, A)^2 = d_H(X, y)$ is a sum of $n$ independent bits that are $1$ with the probability $1 - \frac1m$. So the product is $m^{-n} \big( \frac1m + ( 1 - \frac1m ) e^{1/4} \big)^n \le \big( \frac1m e^{1/4} \big)^n < 1$, because $e^{1/4} < 1.29 < 2 \le m$.
-2. The event is $d_T(X, A) \ge \sqrt s$, so the bound is $m^n e^{-s/4}$. It is at least $(m e^{-1/4})^n > 1$, so it is useless.
+By @ex:tcd-one-point, $d_T(X, A)^2 = d_H(X, y)$ is a sum of $n$ independent bits that are $1$ with the probability $1 - \frac1m$. So the product is $m^{-n} \big( \frac1m + ( 1 - \frac1m ) e^{1/4} \big)^n \le \big( \frac1m e^{1/4} \big)^n < 1$, because $e^{1/4} < 1.29 < 2 \le m$.
 :::
 
 ::: solution exr:tcd-maximum
@@ -113,7 +111,7 @@ $$ \lvert P - Q \rvert^2 = \lvert P - p \rvert^2 + \lvert p - Q \rvert^2 - 2 \la
 2. Take a best packing for $y$. It has a place for each item $i$ with $x_i = y_i$. Pack the other items as in part 1. Their total weight is $w = \sum_i x_i \mathbf{1}_{x_i \ne y_i}$, so they need at most $2w + 1$ new bins.
 3. The function $B$ is Borel, because $\{ B \le k \}$ is a finite union of closed sets, one for each way to distribute the items. Let $A = \{ B \le a \}$ be nonempty, $B(x) \ge a + 1 + t$ and $y \in A$. By part 2 we have $2\sum_i x_i \mathbf{1}_{x_i \ne y_i} \ge t$. The vector $2x$ has a length of at most $2b\sqrt n$, and it is not $0$. So $d_T(x, A) \ge \frac t{2b\sqrt n}$, and @cor:tcd-borel gives
 $$ \mathbb{P}(B(X) \le a) \, \mathbb{P}(B(X) \ge a + 1 + t) \le e^{-t^2/(16b^2n)} . $$
-Take $a = M$ and $a = M - 1 - t$, and add the two tails. A change of one item changes $B$ by at most $1$, so bounded differences give a window of the order $\sqrt n$. The new window has the order $1 + b\sqrt n$, which is better for small $b$.
+Take $a = M$ and $a = M - 1 - t$, and add the two tails.
 :::
 
 ::: solution exr:tcd-tour-mean
@@ -166,7 +164,7 @@ Without the hypothesis $X_k \ge \delta$ one needs a bound for the number of the 
 | $300$ | $0.293$ | $0.305$ | $0.69$ | $2$ | $0.141$ |
 
 2. The products are in the third and in the last column. For bits with the probability $\frac1{10}$ the point $0$ has the probability $0.349$. Only the set with $100$ points contains it.
-3. All products are below $1$, as the theorem says. For the uniform law the product is near $\mathbb{P}(A)$ if $A$ is not small, because then each point is near the random set and the mean of $e^{d_T^2/4}$ is near $1$. So the inequality is far from sharp for these sets.
+3. All products are below $1$, as the theorem says. For the uniform law the product is near $\mathbb{P}(A)$ if $A$ is not small. So the inequality is far from sharp for these sets.
 :::
 
 ::: solution exr:tcd-lean-patterns

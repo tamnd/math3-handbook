@@ -85,6 +85,8 @@ func LeastNorm(us [][]float64, tol float64) (lower, upper float64) {
 	}
 }
 
+// endregion
+
 // Distance returns the convex distance from x to the finite set a, which is
 // not empty, with an error of at most 1e-9.
 func Distance(x []int, a [][]int) float64 {
@@ -95,8 +97,6 @@ func Distance(x []int, a [][]int) float64 {
 	_, d := LeastNorm(us, 1e-9)
 	return d
 }
-
-// endregion
 
 // Hamming returns the least number of coordinates in which x and a point of a
 // differ.

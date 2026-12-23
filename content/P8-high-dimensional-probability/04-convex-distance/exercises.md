@@ -11,10 +11,7 @@ Let $x = (1, 1, 1)$ and $A = \{(0, 1, 1), (1, 0, 1)\}$ in $\{0, 1\}^3$.
 :::
 
 ::: exercise exr:tcd-one-point-set {level=1}
-Let $X$ be uniform on $\{1, \ldots, m\}^n$ with $m \ge 2$, and let $A = \{y\}$.
-
-1. Compute $\mathbb{P}(A) \, \mathbb{E} \, e^{d_T(X, A)^2/4}$. Check that it is less than $1$.
-2. Which bound does @eq:tcd-talagrand give for $\mathbb{P}(d_H(X, y) \ge s)$ with $0 \le s \le n$? Is it useful?
+Let $X$ be uniform on $\{1, \ldots, m\}^n$ with $m \ge 2$, and let $A = \{y\}$. Compute $\mathbb{P}(A) \, \mathbb{E} \, e^{d_T(X, A)^2/4}$. Check that it is less than $1$.
 :::
 
 ::: exercise exr:tcd-maximum {level=1}

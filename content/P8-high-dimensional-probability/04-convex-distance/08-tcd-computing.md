@@ -72,18 +72,9 @@ func LeastNorm(us [][]float64, tol float64) (lower, upper float64) {
         }
     }
 }
-
-// Distance returns the convex distance from x to the finite set a, which is
-// not empty, with an error of at most 1e-9.
-func Distance(x []int, a [][]int) float64 {
-    us := make([][]float64, len(a))
-    for j, y := range a {
-        us[j] = Pattern(x, y)
-    }
-    _, d := LeastNorm(us, 1e-9)
-    return d
-}
 ```
+
+The function `Distance` applies this to the patterns of a point $x$ and a set $A$.
 
 *Why it works.* The returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. The number $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$ is the $s$ for which $v + s(u_p - u_q)$ is shortest. So each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
 

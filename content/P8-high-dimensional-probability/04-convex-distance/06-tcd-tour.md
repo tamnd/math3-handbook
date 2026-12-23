@@ -50,6 +50,5 @@ The search need not find the shortest tour, so the lengths in @fig:tcd-tour are 
 Jillian Beardwood, John Halton and John Hammersley proved more about the size. For independent uniform points $T(X)/\sqrt N$ converges to a constant with probability $1$ [@beardwood1959]. No formula for the constant is known.
 
 ::: check chk:tcd-tour
-1. Let $N = 4$ and let the points be the corners of the square. Find $T(x)$ and the sum of the squares of the steps.
-2. Where does the proof of @thm:tcd-tour use that a walk can pass through a point more than once?
+Let $N = 4$ and let the points be the corners of the square. Find $T(x)$ and the sum of the squares of the steps.
 :::
