@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.75pt" height="147.04pt" viewBox="0 0 270.75 147.04">
 <!-- figure p8-lsi-dual from figs/P8/p8-lsi-dual.py, function dual; fig:lsi-dual -->
-<metadata id="m3-figure">{"name": "p8-lsi-dual", "source": "figs/P8/p8-lsi-dual.py", "function": "dual", "labels": ["fig:lsi-dual"], "sha256": "3abf5bcae04d49f7c9fedcaf8cc022a588d8dce5cbb93ef1814e46118b779222", "alt": "Over p from 0 to 1 a dashed line rises from 0 to 2. A solid curve starts below 0, touches the line at p = 1/2, has its maximum 1.43 at p = 0.88, marked by a dot, and ends at 1.31."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-dual", "source": "figs/P8/p8-lsi-dual.py", "function": "dual", "labels": ["fig:lsi-dual"], "sha256": "be9e8941cee0ae25a3c2effc11f37c2f89d430eaef9c5ec7ccf727020259e61c", "alt": "Over p from 0 to 1 a dashed line rises from 0 to 2. A solid curve starts below 0, touches the line at p = 1/2, has its maximum 1.43 at p = 0.88, marked by a dot and a thin vertical line, and ends at 1.31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

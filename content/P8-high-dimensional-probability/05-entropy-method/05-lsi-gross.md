@@ -2,7 +2,7 @@
 title: Logarithmic Sobolev inequalities
 ---
 
-By @thm:lsi-tensorization an inequality for a single sign gives one on the cube, and the central limit theorem then carries it to Gauss space. As in @sec:lsi-poincare, $\varepsilon^{(i)}$ is $\varepsilon$ with the $i$-th sign flipped, so the constants are not the ones for an independent copy.
+By @thm:lsi-tensorization an inequality for a single sign gives one on the cube, and the central limit theorem then carries it to Gauss space.
 
 ::: lemma lem:lsi-two-points (One random sign) {lean="none: planned; not in Mathlib"}
 Let $\varepsilon_1$ be a random sign and $f : \{-1, 1\} \to \mathbb{R}$. Then

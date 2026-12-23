@@ -23,7 +23,7 @@ where $\nu$ runs through all probability measures. The supremum is attained for 
 @exr:lsi-variational proves this from @thm:lsi-entropy-dual. @fig:lsi-dual shows the expression under the supremum for the laws on two points.
 
 ::: figure fig:lsi-dual {fig=p8-lsi-dual width=0.75 panels=1}
-Laws $\nu$ on two points, with $\mu = (\frac12, \frac12)$ and $f = (2, 0)$. The horizontal axis is the mass $p$ of the first point. Dashed: $\int f \, d\nu = 2p$. Solid: $2p - D(\nu \Vert \mu)$. The dot is the maximum $\log \frac{e^2 + 1}{2} = 1.434$, at $p = \frac{e^2}{e^2 + 1} = 0.881$.
+Laws $\nu$ on two points, with $\mu = (\frac12, \frac12)$ and $f = (2, 0)$. The horizontal axis is the mass $p$ of the first point. Dashed: $\int f \, d\nu = 2p$. Solid: $2p - D(\nu \Vert \mu)$. The dot is the maximum $\log \frac{e^2 + 1}{2} = 1.434$, at $p = \frac{e^2}{e^2 + 1} = 0.881$ (thin line).
 :::
 
 The [[total-variation-distance|total variation distance]] of two laws on any measurable space is

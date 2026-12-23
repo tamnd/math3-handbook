@@ -45,8 +45,7 @@ title: Solutions
 :::
 
 ::: answer chk:lsi-computing
-1. $\operatorname{Ent}(f^2) = 2^{-n} n \log 2$. For $\Delta$ the vertex gives $n$ and each of its $n$ neighbors gives $1$, so $\frac12 \Delta = n2^{-n}$.
-2. The entropy depends only on $f^2$, and the two functions have the same squares.
+The entropy depends only on $f^2$, and the two functions have the same squares.
 :::
 
 ## Exercises
@@ -123,7 +122,7 @@ example (f : ℝ → ℝ) (hf : Measurable f) :
 
 ::: solution exr:lsi-best-constant
 1. For the indicator the quotient is $\frac14 \log 4 = 0.347$. For the three values of $s$ it is $0.389$, $0.496$ and $0.49996$.
-2. The best one of $200{,}000$ random functions had the quotient $0.4998$. Its four values were $1$, $0.968$, $0.942$ and $0.911$. The large values are at functions that are nearly constant.
+2. Take $200{,}000$ random functions with the value $1$ at one vertex and independent uniform values in $[-1, 1]$ at the others. The best one had the quotient $0.4998$. Its four values were $1$, $0.968$, $0.942$ and $0.911$. The large values are at functions that are nearly constant.
 3. By @thm:lsi-cube the quotient is at most $\frac12$. For $1 + sf$ with $\mathbb{E}f = 0$ the solution of @exr:lsi-poincare-from-log gives $\operatorname{Ent} = 2s^2 \operatorname{Var} f + O(s^3)$. For $f = x_1 + x_2$ we have $\operatorname{Var} f = 2$ and $\Delta = 8s^2$, so the quotient tends to $\frac12$. The supremum is $\frac12$. It is not a maximum, because in @lem:lsi-two-points there is equality only for equal values.
 :::
 

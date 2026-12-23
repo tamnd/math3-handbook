@@ -7,7 +7,7 @@ $$ W_1(\nu, \mu) = \inf_\pi \int d(x, y) \, d\pi(x, y) . $$ {#eq:lsi-w1}
 @fig:lsi-coupling shows a plan with the least cost.
 
 ::: figure fig:lsi-coupling {fig=p8-lsi-coupling width=0.95 panels=2}
-Two laws on the points $1, \ldots, 5$ with $d(x, y) = \lvert x - y \rvert$. Left: the masses of $\nu$ (left bar of each pair) and of $\mu$ (right bar). Right: a coupling with the least cost $W_1(\nu, \mu) = 0.75$. The area of the disc at $(x, y)$ is the mass that goes from $x$ to $y$, and the mass on the diagonal stays.
+Two laws on the points $1, \ldots, 5$ with $d(x, y) = \lvert x - y \rvert$. Left: the masses of $\nu$ (left bar of each pair) and of $\mu$ (right bar). Right: a coupling with the least cost $W_1(\nu, \mu) = 0.75$. The area of the disc at $(x, y)$ is the mass that goes from $x$ to $y$, and the mass on the diagonal (thin line) stays.
 :::
 
 ::: proposition prop:lsi-transport-concentration (From transportation cost to concentration) {lean="none: planned for finite sets only"}
@@ -17,7 +17,7 @@ Let $f$ be measurable, $1$-Lipschitz and integrable for $\mu$. Then for $\lambda
 $$ \int e^{\lambda(f - \int f d\mu)} \, d\mu \le e^{\lambda^2 v/2} , \qquad \mu\Big( f \ge \int f \, d\mu + t \Big) \le e^{-t^2/(2v)} . $$ {#eq:lsi-transport-tail}
 :::
 
-A bound like @eq:lsi-transport is a **transportation cost inequality**. Its two sides can be compared because the variational formula turns relative entropy into an exponential mean.
+A bound like @eq:lsi-transport is a **transportation cost inequality**.
 
 ::: proof
 Let $\lambda > 0$, and let $f$ first be bounded. For a coupling $\pi$ we have $\int f \, d\nu - \int f \, d\mu = \int (f(x) - f(y)) \, d\pi \le \int d \, d\pi$. The infimum over $\pi$ and the inequality $2\sqrt{ab} \le a + b$ give
@@ -41,12 +41,12 @@ The proof moves one coordinate after the other. In each step it keeps as much of
 $$ \pi_p(B) = \int \mathbf{1}_B(x, x) \min(p(x), 1) \, d\mu_i(x) + \frac1a \iint \mathbf{1}_B(x, y) (p(x) - 1)^+ (1 - p(y))^+ \, d\mu_i(x) \, d\mu_i(y) . $$
 For $a = 0$ leave out the second term. The first marginal has the density $\min(p, 1) + (p - 1)^+ = p$, and the second one has the density $\min(p, 1) + (1 - p)^+ = 1$. The mass with $x \ne y$ is at most $a$.
 
-*All coordinates.* Let $D(\nu \Vert \mu) < \infty$, let $h$ be the density of $\nu$, and let $h_k(x_1, \ldots, x_k)$ be its mean over the other coordinates for $\mu$. Under $\nu$ we have $h_{k-1} > 0$ with probability $1$. There the function $p_k = h_k / h_{k-1}$ of $x_k$ is a density for $\mu_k$. It is the density of the law of $x_k$ under $\nu$ for given $x_1, \ldots, x_{k-1}$. Build a random pair $(X, Y)$ step by step: for given $X_1, \ldots, X_{k-1}$ and $Y_1, \ldots, Y_{k-1}$, the pair $(X_k, Y_k)$ has the law $\pi_{p_k}$. Then $X$ has the law $\nu$. The law of $Y_k$ is $\mu_k$ for each past, so $Y$ has the law $\mu$. Let $D_k$ be the relative entropy of $p_k \mu_k$ with respect to $\mu_k$, a function of $X_1, \ldots, X_{k-1}$. By @thm:lsi-pinsker, $\mathbb{P}(X_k \ne Y_k) \le \mathbb{E} \sqrt{D_k/2}$, and the Cauchy-Schwarz inequality gives
+*All coordinates.* Let $D(\nu \Vert \mu) < \infty$, let $h$ be the density of $\nu$, and let $h_k(x_1, \ldots, x_k)$ be its mean over the other coordinates for $\mu$. Put $p_k = h_k / h_{k-1}$ where $0 < h_{k-1} < \infty$, and $p_k = 1$ elsewhere. As a function of $x_k$ this is a density for $\mu_k$. Under $\nu$ we have $0 < h_{k-1} < \infty$ with probability $1$, and $p_k$ is the density of the law of $x_k$ under $\nu$ for given $x_1, \ldots, x_{k-1}$. Build a random pair $(X, Y)$ step by step: for given $X_1, \ldots, X_{k-1}$ and $Y_1, \ldots, Y_{k-1}$, the pair $(X_k, Y_k)$ has the law $\pi_{p_k}$. Then $X$ has the law $\nu$. The law of $Y_k$ is $\mu_k$ for each past, so $Y$ has the law $\mu$. Let $D_k$ be the relative entropy of $p_k \mu_k$ with respect to $\mu_k$, a function of $X_1, \ldots, X_{k-1}$. By @thm:lsi-pinsker, $\mathbb{P}(X_k \ne Y_k) \le \mathbb{E} \sqrt{D_k/2}$, and the Cauchy-Schwarz inequality gives
 $$ \mathbb{E} \, d(X, Y) \le \sum_{k=1}^n c_k \, \mathbb{E} \sqrt{D_k/2} \le \Big( \sum_{k=1}^n c_k^2 \Big)^{1/2} \Big( \frac12 \sum_{k=1}^n \mathbb{E} D_k \Big)^{1/2} . $$
 Finally $\log h(X) = \sum_k \log p_k(X_k)$, because $h_0 = 1$ and $h_n = h$. The mean of the term $k$ is $\mathbb{E} D_k$, so $\sum_k \mathbb{E} D_k = D(\nu \Vert \mu)$.
 :::
 
-A function with bounded differences $c_i$ is $1$-Lipschitz for the metric $d$. So @prop:lsi-transport-concentration with $v = \frac14 \sum c_i^2$ proves @thm:lsi-bounded-differences a second time. The coupling also works for dependent variables, if the law of $X_k$ changes little with the past [@marton1996].
+A function with bounded differences $c_i$ is $1$-Lipschitz for the metric $d$. So, for separable metric spaces $S_i$ and $c_i > 0$, @prop:lsi-transport-concentration with $v = \frac14 \sum c_i^2$ proves @thm:lsi-bounded-differences a second time. The coupling also works for dependent variables, if the law of $X_k$ changes little with the past [@marton1996].
 
 For Euclidean spaces the square of the distance is a better cost. Let $W_2(\nu, \mu)^2$ be the infimum of $\int \lvert x - y \rvert^2 d\pi$ over the couplings $\pi$.
 

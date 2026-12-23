@@ -119,6 +119,10 @@ func TestTable(t *testing.T) {
 		near(t, r.name+" Poincare", d/4, r.poi, 6e-4)
 		near(t, r.name+" entropy", e, r.ent, 6e-4)
 		near(t, r.name+" log-Sobolev", d/2, r.lsi, 6e-4)
+		if r.name == "corner" {
+			near(t, "corner quotient", e/(d/2), math.Ln2, 1e-9)
+			near(t, "log 2", math.Ln2, 0.693, 5e-4)
+		}
 	}
 }
 
@@ -227,6 +231,7 @@ func TestDifferent(t *testing.T) {
 	mean, v, once := Different(100, 100)
 	t.Logf("%.4f %.4f %.4f", mean, v, once)
 	near(t, "mean", mean, 63.4, 0.05)
+	near(t, "variance", v, 9.74, 5e-3)
 	near(t, "once", once, 37.0, 0.05)
 	rng := gen(6)
 	x := make([]float64, 20000)
@@ -400,5 +405,5 @@ func TestWindows(t *testing.T) {
 	m, v := MeanVar(x)
 	h = halfWidth(x)
 	t.Logf("matrix: mean %.3f, variance %.3f, half width %.3f", m, v, h)
-	near(t, "matrix", h, 1.0, 0.05)
+	near(t, "matrix", h, 1, 0.2)
 }

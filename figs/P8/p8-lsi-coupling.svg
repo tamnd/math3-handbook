@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="162.33pt" viewBox="0 0 374.29 162.33">
 <!-- figure p8-lsi-coupling from figs/P8/p8-lsi-coupling.py, function coupling; fig:lsi-coupling -->
-<metadata id="m3-figure">{"name": "p8-lsi-coupling", "source": "figs/P8/p8-lsi-coupling.py", "function": "coupling", "labels": ["fig:lsi-coupling"], "sha256": "8edb731e1a2fab8d83f2137732cf3b3e261f595e758133e28501a1a55f471b13", "alt": "Two panels. (a) Pairs of bars at the points 1 to 5. The left bars, nu, fall from 0.35 to 0.1. The right bars, mu, are 0.1, then three times 0.25, then 0.15. (b) A grid with x and y from 1 to 5. Discs on or above the diagonal show the mass that goes from x to y."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-coupling", "source": "figs/P8/p8-lsi-coupling.py", "function": "coupling", "labels": ["fig:lsi-coupling"], "sha256": "a01f2af95a922333c70407cfcdb72972cbc168a83ab1eacc7f01fb49c2531361", "alt": "Two panels. (a) Pairs of bars at the points 1 to 5. The left bars, nu, fall from 0.35 to 0.1. The right bars, mu, are 0.1, then three times 0.25, then 0.15. (b) A grid with x and y from 1 to 5. Discs on or above the thin diagonal line show the mass that goes from x to y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

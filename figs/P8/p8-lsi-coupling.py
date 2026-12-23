@@ -36,7 +36,7 @@ assert np.all(np.abs(np.subtract.outer(F, F)) <= D) and math.isclose(F @ NU - F 
 
 ALT = ("Two panels. (a) Pairs of bars at the points 1 to 5. The left bars, nu, fall from 0.35 to 0.1. The right bars, "
        "mu, are 0.1, then three times 0.25, then 0.15. (b) A grid with x and y from 1 to 5. Discs on or above the "
-       "diagonal show the mass that goes from x to y.")
+       "thin diagonal line show the mass that goes from x to y.")
 
 
 @figure("p8-lsi-coupling", size=(FULL, 2.3), panels=2, share=False, aspect="auto", ratios=(1.35, 1), alt=ALT)

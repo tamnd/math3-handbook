@@ -12,7 +12,7 @@ Input: the values $f(x)$ for the $2^n$ vertices $x$ of the cube.
 3. Return $\operatorname{Var} f = m_2 - m_1^2$, $\operatorname{Ent}(f^2) = q - m_2 \log m_2$, and $\Delta$.
 :::
 
-The algorithm needs about $n 2^n$ operations. In Go the change of the bit $i$ is the operation `x^(1<<i)`.
+The algorithm needs about $n 2^n$ operations.
 
 ```go file=examples/P8/entropy/entropy.go region=cube
 // Cube takes the table of a function f on {-1, 1}^n. The bit i of an index x
@@ -46,24 +46,23 @@ The tests check @eq:lsi-cube-poincare and @eq:lsi-cube for $600$ random function
 | $\varepsilon_1 \varepsilon_2 \cdots \varepsilon_n$ | $1$ | $10$ | $0$ | $20$ |
 | $32 \cdot \mathbf{1}_{\varepsilon = (1, \ldots, 1)}$ | $0.999$ | $5$ | $6.931$ | $10$ |
 
-Linear functions are the good case for the variance. The indicator of a vertex is nearly as good for the entropy: the quotient $0.693$ is $\log 2$ for every $n$.
+Linear functions are the good case for the variance. The indicator of a vertex is nearly as good for the entropy. With the factor $2^{n/2}$ its entropy is $n \log 2$ and the bound is $n$, so the quotient is $\log 2 = 0.693$ for every $n$.
 
 ## The methods compared
 
 Chapters 3 to 5 give four ways to a window that contains $f(X)$ with a probability of at least $0.95$. The next table has the half widths of these windows for four functions. The window lies around the mean or, for the convex distance, around the median.
 
-| Function | Bounded differences | Rotation, @thm:cms-gauss | Convex distance | Entropy | Simulation |
+| Function | Bounded differences | Rotation, @thm:cms-gauss | Convex distance | This chapter | Simulation |
 | --- | --- | --- | --- | --- | --- |
 | sum of $10^4$ signs, divided by $100$ | $2.72$ | | $8.37$ | $2.72$ | $1.96$ |
 | largest of $1{,}000$ Gaussian variables | | $4.27$ | | $2.72$ | $0.7$ |
 | longest chain of $10^4$ points | $136$ | | $67.5$ | $38.9$ | $8$ |
-| $\lambda_1$ of a $100 \times 100$ matrix of signs | $193$ | | $11.8$ | $8.9$ | $1.0$ |
+| $\lambda_1$ of a $100 \times 100$ matrix of signs | $193$ | | $11.8$ | $8.9$ | about $1$ |
 
 An empty place means that the method does not apply. The entries come from @thm:lsi-bounded-differences, @thm:cms-gauss, @thm:tcd-convex, @cor:tcd-increasing, @exr:tcd-eigenvalue, @thm:lsi-herbst and @thm:lsi-self-bounding. For the matrix, each entry of the symmetric matrix changes $\lambda_1$ by at most $2$. The entry $8.9$ is from Chebyshev's inequality. In @ex:lsi-eigenvalue with $K = 1$ a copy of a sign is equal to the sign with probability $\frac12$, so the bound for the variance is $4$ in place of $8$.
 
-In no row is another bound smaller than the one by entropy, but in the last three rows all bounds are far from the simulation. For the matrix we used only the variance. For the probability $0.99$ in place of $0.95$, Chebyshev's inequality gives $20$ and the convex distance $13.8$.
+In no row is another bound smaller than the one of this chapter, but in the last three rows all bounds are far from the simulation. For the matrix and the probability $0.99$, Chebyshev's inequality gives $20$ and the convex distance $13.8$.
 
 ::: check chk:lsi-computing
-1. Compute $\operatorname{Ent}(f^2)$ and $\frac12 \Delta$ for the indicator of one vertex of $\{-1, 1\}^n$.
-2. Why is $\operatorname{Ent}(f^2)$ the same number in the first two rows of the first table?
+Why is $\operatorname{Ent}(f^2)$ the same number in the first two rows of the first table?
 :::

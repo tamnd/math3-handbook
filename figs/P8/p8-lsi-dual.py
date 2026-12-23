@@ -28,7 +28,7 @@ assert math.isclose(VALS.max(), TOP, abs_tol=1e-7) and math.isclose(GRID[VALS.ar
 CURVE = [(p, value(p)) for p in np.linspace(0, 1, 201)]
 
 ALT = ("Over p from 0 to 1 a dashed line rises from 0 to 2. A solid curve starts below 0, touches the line at p = 1/2, "
-       "has its maximum 1.43 at p = 0.88, marked by a dot, and ends at 1.31.")
+       "has its maximum 1.43 at p = 0.88, marked by a dot and a thin vertical line, and ends at 1.31.")
 
 
 @figure("p8-lsi-dual", size=(WIDE * 0.9, 2.1), aspect="auto", alt=ALT)

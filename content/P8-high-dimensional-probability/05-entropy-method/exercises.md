@@ -85,7 +85,7 @@ Let $S_1, \ldots, S_n$ be finite sets with metrics $d_i$. Let each law $\mu_i$ o
 :::
 
 ::: exercise exr:lsi-convex-potential {level=3}
-Let $\mu$ be a law on $\mathbb{R}$ with the density $p = e^{-V}$, where $V$ is twice continuously differentiable and $V'' \ge \kappa > 0$. Let $F$ be its distribution function, and let $T = F^{-1} \circ \Phi$. So $T(g_1)$ has the law $\mu$.
+Let $\mu$ be a law on $\mathbb{R}$ with the density $p = e^{-V}$, where $V$ is twice continuously differentiable and $V'' \ge \kappa > 0$. Let $F$ be its distribution function and $\Phi$ the one of $N(0, 1)$, and let $T = F^{-1} \circ \Phi$. So $T(g_1)$ has the law $\mu$.
 
 1. Let $y \in \mathbb{R}$ and $b = V'(y)/\sqrt\kappa$. Show that $1 - F(y) \le \frac{p(y)}{\sqrt\kappa} \cdot \frac{1 - \Phi(b)}{\varphi(b)}$ and $F(y) \le \frac{p(y)}{\sqrt\kappa} \cdot \frac{\Phi(b)}{\varphi(b)}$. Here $\varphi = \Phi'$.
 2. Show that $(1 - \Phi)/\varphi$ is decreasing. Deduce that $0 < T' \le \kappa^{-1/2}$. Hint: for $y = T(x)$ treat $b \ge x$ and $b \le x$ separately.

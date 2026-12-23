@@ -9,7 +9,7 @@ Let $Y \ge 0$ be an integrable random variable. Its **entropy functional** is
 $$ \operatorname{Ent}(Y) = \mathbb{E}[Y \log Y] - \mathbb{E}Y \, \log \mathbb{E}Y . $$ {#eq:lsi-entropy}
 :::
 
-Since $y \log y \ge -\frac1e$, the first mean exists, and it can be $+\infty$. From $\log x \le x - 1$ we get $y \log \frac ym \ge y - m$ for $y \ge 0$ and $m > 0$. For $m = \mathbb{E}Y$ the mean of this inequality is $\operatorname{Ent}(Y) \ge 0$. Equality holds only if $Y$ is constant with probability $1$. The entropy scales like the mean: $\operatorname{Ent}(cY) = c \operatorname{Ent}(Y)$ for $c \ge 0$. @fig:lsi-entropy shows it for a variable with two values.
+Since $y \log y \ge -\frac1e$, the first mean exists, and it can be $+\infty$. From $\log x \le x - 1$ we get $y \log \frac ym \ge y - m$ for $y \ge 0$ and $m > 0$. If $\mathbb{E}Y = 0$, then $Y = 0$ with probability $1$, and $\operatorname{Ent}(Y) = 0$. For $m = \mathbb{E}Y > 0$ the mean of this inequality is $\operatorname{Ent}(Y) \ge 0$. Equality holds only if $Y$ is constant with probability $1$. The entropy scales like the mean: $\operatorname{Ent}(cY) = c \operatorname{Ent}(Y)$ for $c \ge 0$. @fig:lsi-entropy shows it for a variable with two values.
 
 ::: figure fig:lsi-entropy {fig=p8-lsi-entropy width=0.72 panels=1}
 The curve $y \log y$ and the chord between its points at $y = 0.2$ and $y = 2$. If $Y$ has these two values with probability $\frac12$ each, then $\operatorname{Ent}(Y)$ is the vertical gap at the mean $1.1$ (thick segment). It is $0.427$.
@@ -37,8 +37,6 @@ Write $\operatorname{Ent}^{(i)}(Y)$ for the entropy over $X_i$ only, with the ot
 Let $Y = f(X) \ge 0$ be integrable. Then
 $$ \operatorname{Ent}(Y) \le \sum_{i=1}^n \mathbb{E} \operatorname{Ent}^{(i)}(Y) . $$ {#eq:lsi-tensorization}
 :::
-
-The proof of @thm:lsi-efron-stein split $Z - \mathbb{E}Z$ into steps. Here we split the variable $T$ of the dual formula.
 
 ::: proof
 Let $T$ be a bounded function of $X$ with $\mathbb{E}e^T = 1$. With the means $\mathbb{E}_k$ over $X_{k+1}, \ldots, X_n$ put

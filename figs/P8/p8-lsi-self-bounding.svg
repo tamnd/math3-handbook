@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.16pt" height="150.81pt" viewBox="0 0 301.16 150.81">
 <!-- figure p8-lsi-self-bounding from figs/P8/p8-lsi-self-bounding.py, function tails; fig:lsi-self-bounding -->
-<metadata id="m3-figure">{"name": "p8-lsi-self-bounding", "source": "figs/P8/p8-lsi-self-bounding.py", "function": "tails", "labels": ["fig:lsi-self-bounding"], "sha256": "9c820faf6e9558cd63daf3bfa871af7e02f21462019009705ec976c36ea00898", "alt": "Over x from 28 to 92, on a logarithmic scale, a narrow solid peak at the mean 58 falls to about one in ten thousand near 49 and near 70. A wide dashed curve with its top 1 at the mean falls to about one thousandth near 32 and near 89."}</metadata>
+<metadata id="m3-figure">{"name": "p8-lsi-self-bounding", "source": "figs/P8/p8-lsi-self-bounding.py", "function": "tails", "labels": ["fig:lsi-self-bounding"], "sha256": "ae7df73fc46b0c0a142d10de435e0e24457f8265cfa826ff29d44ab774a6ef3d", "alt": "Over x from 28 to 92, on a logarithmic scale, a narrow solid peak at the mean 58 falls to about one in ten thousand near 49 and near 70. A wide dashed curve with its top 1 at the mean falls to about one thousandth near 32 and near 89."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

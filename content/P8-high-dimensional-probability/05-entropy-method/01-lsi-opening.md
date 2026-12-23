@@ -17,7 +17,7 @@ If $Z_i$ is a square integrable function of the coordinates $X_j$ with $j \ne i$
 $$ \operatorname{Var} Z \le \sum_{i=1}^n \mathbb{E} ( Z - Z_i )^2 . $$ {#eq:lsi-leave-out}
 :::
 
-The proof of this **Efron-Stein inequality** lets the coordinates be known one after another. It writes $Z - \mathbb{E}Z$ as a sum of $n$ steps that are orthogonal, and compares each step with one variance.
+The proof of this **Efron-Stein inequality** lets the coordinates be known one after another.
 
 ::: proof
 Let $\mathbb{E}_k$ be the mean over $X_{k+1}, \ldots, X_n$, with $X_1, \ldots, X_k$ fixed. So $\mathbb{E}_n Z = Z$ and $\mathbb{E}_0 Z = \mathbb{E}Z$. Put $D_k = \mathbb{E}_k Z - \mathbb{E}_{k-1} Z$. Then $Z - \mathbb{E}Z = D_1 + \cdots + D_n$. The mean of $D_k$ over $X_k$ is $0$, and $D_j$ does not contain $X_k$ if $j < k$. So $\mathbb{E} D_j D_k = 0$ for $j < k$, and $\operatorname{Var} Z = \sum \mathbb{E} D_k^2$.
@@ -32,16 +32,16 @@ In @fig:lsi-opening the variance is $\frac34$ and the sum is $\frac32$. For a su
 ::: example ex:lsi-eigenvalue (The largest eigenvalue)
 Let $R$ be a random symmetric matrix. Its entries $r_{ij}$ with $i \le j$ are independent with values in $[-K, K]$. Let $Z = \lambda_1(R)$ be the largest eigenvalue, the maximum of $v^{\mathsf T} R v$ over the unit vectors $v$ (@thm:spectral-real). Replace $r_{ij}$ by a copy $r_{ij}'$ and call the new matrix $R'$. If $v$ is a unit eigenvector for $\lambda_1(R)$, then
 $$ \lambda_1(R) - \lambda_1(R') \le v^{\mathsf T} (R - R') v = \begin{cases} 2 (r_{ij} - r_{ij}') v_i v_j & (i < j) , \\ (r_{ii} - r_{ii}') v_i^2 & (i = j) . \end{cases} $$
-By symmetry $\frac12 \mathbb{E} (Z - Z')^2 = \mathbb{E} \big( (Z - Z')^+ \big)^2$, where $a^+ = \max(a, 0)$. Since $\lvert r_{ij} - r_{ij}' \rvert \le 2K$, the sum in @eq:lsi-efron-stein is at most
-$$ \mathbb{E} \Big( \sum_{i < j} 16 K^2 v_i^2 v_j^2 + \sum_i 4K^2 v_i^4 \Big) \le 8K^2 \, \mathbb{E} \Big( \sum_i v_i^2 \Big)^2 = 8K^2 . $$
-So $\operatorname{Var} \lambda_1(R) \le 8K^2$ for matrices of every size.
+By symmetry $\frac12 \mathbb{E} (Z - Z')^2 = \mathbb{E} \big( (Z - Z')^+ \big)^2$, where $a^+ = \max(a, 0)$. Since $\lvert r_{ij} - r_{ij}' \rvert \le 2K$, for each $R$ the sum of the numbers $\big( (Z - Z')^+ \big)^2$ over $i \le j$ is at most
+$$ \sum_{i < j} 16 K^2 v_i^2 v_j^2 + \sum_i 4K^2 v_i^4 \le 8K^2 \Big( \sum_i v_i^2 \Big)^2 = 8K^2 . $$
+Take means. By @eq:lsi-efron-stein, $\operatorname{Var} \lambda_1(R) \le 8K^2$ for matrices of every size.
 :::
 
 Now take $n$ independent uniform points in the unit square. An increasing chain is a set of these points in which, of any two points, one has both coordinates larger. Let $L_n$ be the largest size of an increasing chain, and let $Z_i$ be this size without the point $i$. Then $L_n - Z_i$ is $0$ or $1$, and it can be $1$ only if the point $i$ is in a fixed largest chain. So
 $$ \sum_{i=1}^n (L_n - Z_i) \le L_n , \qquad \operatorname{Var} L_n \le \sum_{i=1}^n \mathbb{E} (L_n - Z_i)^2 \le \mathbb{E} L_n . $$ {#eq:lsi-chain}
 For $n = 10^4$ the mean in $2{,}000$ samples was $192$. So the standard deviation is about $14$ at most, and in the samples it was $4.0$.
 
-A bound for the variance gives only $\mathbb{P}(\lvert Z - \mathbb{E}Z \rvert \ge t) \le t^{-2} \operatorname{Var} Z$. For exponential tails we need a bound for $\mathbb{E} e^{\lambda Z}$. Is there a quantity like the variance that is also at most the sum of its means over single coordinates, and that controls $\mathbb{E} e^{\lambda Z}$?
+A bound for the variance gives only $\mathbb{P}(\lvert Z - \mathbb{E}Z \rvert \ge t) \le t^{-2} \operatorname{Var} Z$. For exponential tails we need a bound for $\mathbb{E} e^{\lambda Z}$. Is there a quantity that adds up like the variance and controls $\mathbb{E} e^{\lambda Z}$?
 
 ::: check chk:lsi-opening
 1. Let $f(X) = X_1 X_2$ with independent random signs $X_1$, $X_2$. Compute both sides of @eq:lsi-efron-stein.

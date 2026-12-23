@@ -3,7 +3,7 @@
 For n = 1000 the program draws 20000 random permutations with a fixed seed, finds the length L_n by patience sorting,
 and counts the samples with L_n <= x and L_n >= x. The bounds are exp(-m h((x - m)/m)) with h(u) = (1 + u) log(1 + u)
 - u and the mean m of the samples. The scale is the logarithm to the base 10. The program checks that the bounds are
-above the shares.
+above the shares, and it checks the readings of the alt text.
 """
 
 import math
@@ -41,6 +41,9 @@ def bound(x):
 LOW = [(x, math.log10((SAMPLE <= x).mean())) for x in range(SAMPLE.min(), math.floor(M) + 1)]
 HIGH = [(x, math.log10((SAMPLE >= x).mean())) for x in range(math.ceil(M), SAMPLE.max() + 1)]
 assert all(y <= bound(x) for x, y in LOW + HIGH)
+TAIL = dict(LOW + HIGH)
+assert all(math.isclose(TAIL[x], -4, abs_tol=0.5) for x in (49, 70))
+assert all(math.isclose(bound(x), -3, abs_tol=0.1) for x in (32, 89))
 X0, X1, BOT = 28, 92, -4.5
 
 ALT = ("Over x from 28 to 92, on a logarithmic scale, a narrow solid peak at the mean 58 falls to about one in "

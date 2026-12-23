@@ -13,13 +13,13 @@ Then $\mathbb{E} e^{\lambda(Z - \mathbb{E}Z)} \le e^{\lambda^2 v/2}$ for $\lambd
 :::
 
 ::: proof
-By @thm:mgf-moments, $F$ is differentiable with $F'(\lambda) = \mathbb{E}[Z e^{\lambda Z}]$. So @eq:lsi-herbst-identity is correct, and the hypothesis says that $H(\lambda) = \frac1\lambda \log F(\lambda)$ has $H'(\lambda) \le \frac v2$ for $\lambda > 0$. For $\lambda \to 0$, $H(\lambda)$ tends to the derivative of $\log F$ at $0$, which is $\mathbb{E}Z$. Therefore $H(\lambda) \le \mathbb{E}Z + \frac{v\lambda}{2}$, and this is the bound for the mgf. By @thm:chernoff-bound the probability is at most $e^{\lambda^2v/2 - \lambda t}$. Take $\lambda = t/v$.
+For the law with the density $e^{\lambda Z} / F(\lambda)$ the mgf of $Z$ is $s \mapsto F(\lambda + s)/F(\lambda)$. By @thm:mgf-moments its derivatives at $s = 0$ give $F'(\lambda) = \mathbb{E}[Z e^{\lambda Z}]$ and $F''(\lambda) = \mathbb{E}[Z^2 e^{\lambda Z}]$. So @eq:lsi-herbst-identity is correct, and the hypothesis says that $K(\lambda) = \frac1\lambda \log F(\lambda)$ has $K'(\lambda) \le \frac v2$ for $\lambda > 0$. For $\lambda \to 0$, $K(\lambda)$ tends to the derivative of $\log F$ at $0$, which is $\mathbb{E}Z$. Therefore $K(\lambda) \le \mathbb{E}Z + \frac{v\lambda}{2}$, and this is the bound for the mgf. By @thm:chernoff-bound the probability is at most $e^{\lambda^2v/2 - \lambda t}$. Take $\lambda = t/v$.
 :::
 
-@fig:lsi-herbst shows $H(\lambda)$ for three functions in Gauss space.
+@fig:lsi-herbst shows $K(\lambda)$ for three functions in Gauss space.
 
 ::: figure fig:lsi-herbst {fig=p8-lsi-herbst width=0.8 panels=1}
-The function $H(\lambda) = \frac1\lambda \log \mathbb{E} e^{\lambda(Z - \mathbb{E}Z)}$ for three $1$-Lipschitz functions $Z$ of a Gaussian vector. Dashed: one coordinate, which gives the bound $\frac\lambda2$ exactly. Solid: the absolute value of one coordinate. Dotted: the largest of $10$ coordinates.
+The function $K(\lambda) = \frac1\lambda \log \mathbb{E} e^{\lambda(Z - \mathbb{E}Z)}$ for three $1$-Lipschitz functions $Z$ of a Gaussian vector. Dashed: one coordinate, which gives the bound $\frac\lambda2$ exactly. Solid: the absolute value of one coordinate. Dotted: the largest of $10$ coordinates.
 :::
 
 ::: theorem thm:lsi-herbst (Gaussian concentration with the best constant) {lean="none: rests on thm:lsi-gauss"}
@@ -50,12 +50,12 @@ $$ \mathbb{P}\big( f(X) - \mathbb{E} f(X) \ge t \big) \le \exp\Big( - \frac{2t^2
 ::: proof
 Let $U$ be a random variable with values in an interval of length $\ell$, and let $\psi(\lambda) = \log \mathbb{E} e^{\lambda U}$. By @eq:lsi-herbst-identity
 $$ \frac{\operatorname{Ent}(e^{\lambda U})}{\mathbb{E} e^{\lambda U}} = \lambda \psi'(\lambda) - \psi(\lambda) = \int_0^\lambda s \, \psi''(s) \, ds . $$
-The number $\psi''(s)$ is the variance of $U$ for the law with the density $e^{sU} / \mathbb{E}e^{sU}$. A variable with values in an interval of length $\ell$ has at most the variance $\ell^2/4$. So the quotient is at most $\lambda^2 \ell^2 / 8$ for $\lambda > 0$.
+By the formulas for $F'$ and $F''$ in the proof of @lem:lsi-herbst, $\psi''(s)$ is the variance of $U$ for the law with the density $e^{sU} / \mathbb{E}e^{sU}$. It is at most $\ell^2/4$, because the distance of $U$ from the midpoint of the interval is at most $\ell/2$. So the quotient is at most $\lambda^2 \ell^2 / 8$ for $\lambda > 0$.
 
 The function $f$ is bounded, because $\lvert f(x) - f(y) \rvert \le \sum c_i$. Let $Z = f(X)$. For fixed $X_j$, $j \ne i$, the values of $Z$ lie in an interval of length $c_i$. So $\operatorname{Ent}^{(i)}(e^{\lambda Z}) \le \frac18 \lambda^2 c_i^2 \, \mathbb{E}^{(i)} e^{\lambda Z}$. Take means and sum over $i$. By @thm:lsi-tensorization the hypothesis of @lem:lsi-herbst holds with $v = \frac14 \sum c_i^2$.
 :::
 
-@prop:mart-azuma gave this with $\frac{t^2}{2 \sum c_i^2}$ in the exponent, four times less. For the sum of $n$ random signs, $c_i = 2$ and the exponent is $\frac{t^2}{2n}$. This is the exponent of the normal law with the same variance, so again no larger constant is possible.
+@prop:mart-azuma gave this with $\frac{t^2}{2 \sum c_i^2}$ in the exponent, four times less. For the sum of $n$ random signs, $c_i = 2$ and the exponent is $\frac{t^2}{2n}$. For $t = s \sqrt n$ this is $\frac{s^2}{2}$, the exponent of the normal law. By the central limit theorem no larger constant is possible for all $n$.
 
 ::: check chk:lsi-herbst
 1. What does @thm:lsi-herbst give for the largest of $n$ standard normal variables? For which $t$ is the bound for one tail below $0.01$?

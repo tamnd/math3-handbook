@@ -2,7 +2,7 @@
 title: Functions that bound themselves
 ---
 
-For the longest increasing chain @thm:lsi-bounded-differences with $c_i = 1$ gives a window of the order $\sqrt n$. But by @eq:lsi-chain the standard deviation is at most $\sqrt{\mathbb{E}L_n}$, which is much smaller. Here the changes $Z - Z_i$ are $1$ only for a few points. The next inequality for the entropy keeps all changes, and it does not replace them by a maximum.
+For the longest increasing chain @thm:lsi-bounded-differences with $c_i = 1$ gives a window of the order $\sqrt n$. But by @eq:lsi-chain the standard deviation is at most $\sqrt{\mathbb{E}L_n}$, which is much smaller.
 
 ::: theorem thm:lsi-modified (Modified logarithmic Sobolev inequality) {lean="none: rests on thm:lsi-tensorization"}
 Let $Z = f(X)$, and for each $i$ let $Z_i$ be a real measurable function of the coordinates $X_j$ with $j \ne i$. Put $\phi(u) = e^u - 1 - u$. If $\lambda \in \mathbb{R}$ and $\mathbb{E} e^{\lambda Z} < \infty$, then
@@ -33,7 +33,7 @@ With $h(u) = (1 + u) \log(1 + u) - u$ for $u \ge -1$,
 $$ \mathbb{P}(Z \ge m + t) \le e^{-m h(t/m)} \quad (t \ge 0) , \qquad \mathbb{P}(Z \le m - t) \le e^{-m h(-t/m)} \le e^{-t^2/(2m)} \quad (0 \le t \le m) . $$ {#eq:lsi-self-bounding-tails}
 :::
 
-The right side of @eq:lsi-poisson-mgf is the logarithm of the same mean for a Poisson variable with the mean $m$. So the tails of $Z$ satisfy the bounds that hold for this Poisson variable.
+The right side of @eq:lsi-poisson-mgf is the logarithm of the same mean for a Poisson variable with the mean $m$.
 
 ::: proof
 The function $\phi$ is convex with $\phi(0) = 0$, so $\phi(-\lambda u) \le u \, \phi(-\lambda)$ for $0 \le u \le 1$. With $Z_i = f_i(X)$, @thm:lsi-modified and the second part of @eq:lsi-self-bounding give
@@ -57,10 +57,10 @@ For $n = 10^4$ take $m = 192.3$, the mean of the samples. The bounds in @eq:lsi-
 Tails of the length $L_n$ for $n = 1{,}000$ points, on a logarithmic scale. Solid: the shares of $20{,}000$ samples with $L_n \le x$ (left of the mean) and with $L_n \ge x$ (right of the mean). Dashed: the bounds of @eq:lsi-self-bounding-tails with the mean $58.2$ of the samples.
 :::
 
-The entropy method also treats suprema of sums. The next theorem has the form of Bennett's inequality, with the variance and the mean of the supremum in the place of the variance. We state it without a proof.
+The entropy method also treats suprema of sums. We state the next theorem without a proof.
 
 ::: theorem thm:lsi-bousquet (Bousquet's inequality) {lean="none: not in Mathlib; the statement is quoted"}
-Let $X_1, \ldots, X_n$ be independent with the same law, and let $\mathcal{F}$ be a countable set of measurable functions with $\mathbb{E}f(X_1) = 0$ and $f \le 1$. Let $\sigma^2 < \infty$ be at least the variance of $f(X_1)$ for each $f \in \mathcal{F}$. Put $Z = \sup_{f \in \mathcal{F}} \sum_{i=1}^n f(X_i)$ and $v = n\sigma^2 + 2\mathbb{E}Z$, with $v > 0$. Then for $t \ge 0$
+Let $X_1, \ldots, X_n$ be independent with the same law, and let $\mathcal{F} \ne \emptyset$ be a countable set of measurable functions with $\mathbb{E}f(X_1) = 0$ and $f \le 1$. Let $\sigma^2 < \infty$ be at least the variance of $f(X_1)$ for each $f \in \mathcal{F}$. Put $Z = \sup_{f \in \mathcal{F}} \sum_{i=1}^n f(X_i)$ and $v = n\sigma^2 + 2\mathbb{E}Z$, with $v > 0$. Then for $t \ge 0$
 $$ \mathbb{P}(Z \ge \mathbb{E}Z + t) \le e^{-v h(t/v)} . $$ {#eq:lsi-bousquet}
 :::
 
