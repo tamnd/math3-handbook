@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - phát biểu và chứng minh định lý đệ quy siêu hạn, và chỉ ra chỗ nó dùng tiên đề thay thế;
 - định nghĩa các hàm trên số thứ tự bằng đệ quy với ba trường hợp;
 - chứng minh rằng một hàm chuẩn tắc có các điểm bất động lớn tùy ý, và tìm điểm bất động đầu tiên của $\alpha \mapsto \omega + \alpha$;
-- dựng phép co Mostowski của một quan hệ mở rộng hữu hạn, bằng tay và bằng một chương trình;
+- dựng phép co Mostowski của một quan hệ ngoại diên hữu hạn, bằng tay và bằng một chương trình;
 - đọc đệ quy bị chặn dưới tốt và hàm chuẩn tắc trong Mathlib.
 
 ## Kiến thức cần có

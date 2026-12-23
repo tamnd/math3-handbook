@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:dede-class-group
 1. Iđêan $PQ = (1 + \sqrt{-5})$ là iđêan chính. Iđêan $PQQ' = 3P$ thì không. Trong nhóm lớp, ba nhân tử thuộc lớp của $P$ cho lớp của $P$.
 2. Lớp của $Q$ có cấp $2$, nên $Q^2$ là iđêan chính. Chuẩn của nó là $9$. Số $2 - \sqrt{-5}$ có chuẩn $9$ và nằm trong $Q$, vì $2 \equiv -1 \pmod 3$. Nó không nằm trong $Q'$, vì $2 \not\equiv 1 \pmod 3$. Vậy $(2 - \sqrt{-5})$ là một tích các iđêan nguyên tố có chuẩn chia hết $9$ và không chia hết cho $Q'$, nên nó bằng $Q^2$.
-3. Lưới $\mathbb{Z}[i]$ có diện tích $1$, nên $N(J) \le 2/\sqrt 3 < 2$. Do đó $J = \mathbb{Z}[i]$ trong mọi lớp, và nhóm lớp là tầm thường.
+3. Dàn $\mathbb{Z}[i]$ có diện tích $1$, nên $N(J) \le 2/\sqrt 3 < 2$. Do đó $J = \mathbb{Z}[i]$ trong mọi lớp, và nhóm lớp là tầm thường.
 :::
 
 ::: answer chk:dede-modules

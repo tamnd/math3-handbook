@@ -1,7 +1,7 @@
 ---
 title: "Các phép tính"
 source: content/G5-algebraic-topology/10-cup-products/03-cup-computations.md
-source_hash: "7e155198"
+source_hash: "33bc5988"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Mục này tính tích cup trên các phức Delta của Mục 6.3, nhờ phần
 ## Mặt xuyến
 
 Lấy phức Delta của mặt xuyến $T$ từ @prop:shom-torus: một đỉnh $v$, các cạnh $a$, $b$, $c$ và các tam giác $\sigma$, $\tau$ của @fig:cup-torus-delta, với
-$$ \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \qquad \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . $$
+$$ \begin{gathered} \sigma = [(0,0), (1,0), (1,1)] , \quad (d_0 \sigma, d_1 \sigma, d_2 \sigma) = (b, c, a) , \\ \tau = [(0,0), (0,1), (1,1)] , \quad (d_0 \tau, d_1 \tau, d_2 \tau) = (a, c, b) . \end{gathered} $$
 Vậy $\partial \sigma = \partial \tau = a + b - c$. Với một đơn hình $2$ chiều, cạnh trước là $d_2$ và cạnh sau là $d_0$. Cạnh trước và cạnh sau của $\sigma$ là $a$ và $b$, còn của $\tau$ là $b$ và $a$.
 
 ::: figure fig:cup-torus-delta {fig=g5-cup-torus-delta width=0.8}

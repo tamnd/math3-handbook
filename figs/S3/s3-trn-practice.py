@@ -10,7 +10,11 @@ from s3kit import check
 ARRAYS = ((2, 8, 16), (4, 5, 20), (3, 6, 18), (1, 7, 7))
 
 
-@figure("s3-trn-practice", size=(FULL, 2.6), panels=4, cols=2)
+ALT = ("Four arrays of counters in frames, in two rows of panels. (a) top left: 2 rows of 8. (b) top right: 4 rows "
+       "of 5. (c) bottom left: 3 rows of 6. (d) bottom right: 1 row of 7.")
+
+
+@figure("s3-trn-practice", size=(FULL, 2.6), panels=4, cols=2, alt=ALT)
 def practice(*panels):
     for p, (r, k, n) in zip(panels, ARRAYS):
         kid(p)

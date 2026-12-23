@@ -58,14 +58,14 @@ Mỗi bước cập nhật chỉ có thể làm giảm $F$. Phương pháp hội
 @fig:rgl-coordinate so sánh các phương pháp trên các mẫu rượu vang. Sai số là $F(b_k) - F^*$ sau $k$ lượt quét, xuất phát từ $b_0 = 0$. Phương pháp gradient gần kề dùng bước $1/L$, trong đó $L = 3.09$ là trị riêng lớn nhất của $X^{\mathsf T} X / n$. Trị riêng nhỏ nhất là 0.060.
 
 ::: figure fig:rgl-coordinate {fig=c5-rgl-coordinate width=0.85}
-Sai số $F(b_k) - F^*$ của lasso trên các mẫu rượu vang huấn luyện sau $k$ lượt quét từ $b_0 = 0$, trên thang logarit. Hạ theo tọa độ với $\lambda = 0.03$ (nét liền) và $\lambda = 0.003$ (nét đứt), và phương pháp gradient gần kề với $\lambda = 0.003$ và bước $1/L$ (nét chấm).
+Sai số $F(b_k) - F^*$ của lasso trên các mẫu rượu vang huấn luyện sau $k$ lượt quét từ $b_0 = 0$, trên thang lôgarit. Hạ theo tọa độ với $\lambda = 0.03$ (nét liền) và $\lambda = 0.003$ (nét đứt), và phương pháp gradient gần kề với $\lambda = 0.003$ và bước $1/L$ (nét chấm).
 :::
 
 Với $\lambda = 0.03$, phương pháp hạ theo tọa độ có sai số dưới $10^{-11}$ sau 14 lượt quét. Với $\lambda = 0.003$ nó chậm hơn: nhiều hệ số khác không hơn, trong đó có cặp tương quan độ axit cố định và khối lượng riêng, và một bước chính xác theo một biến trong cặp làm mất đi một phần bước theo biến kia. Sai số là $1.2 \cdot 10^{-9}$ sau 30 lượt quét và dưới $10^{-11}$ sau 37 lượt. Phương pháp gradient gần kề, với cùng chi phí cho mỗi bước, vẫn có sai số trên $10^{-4}$ sau 40 bước.
 
 ## Khởi động ấm
 
-Ta hiếm khi chỉ muốn một trọng số. Đường đi là một danh sách các trọng số từ $\lambda_{\max}$, trọng số nhỏ nhất có nghiệm bằng 0 (@sec:rgl-path), xuống tới $\lambda_{\max}/1000$, gồm 100 trọng số cách đều nhau trên thang logarit. Mỗi lần giải bắt đầu từ nghiệm của trọng số trước đó, như trong @alg:prox-lasso-path. Các trọng số gần nhau có nghiệm gần nhau, nên mỗi lần giải chỉ cần ít lượt quét. Phương thức `Path` của `cd.go` làm việc này với dung sai $10^{-12}$, và tại mỗi trọng số trong 100 trọng số, kết quả của nó thỏa @eq:rgl-kkt với sai số không quá $10^{-8}$.
+Ta hiếm khi chỉ muốn một trọng số. Đường đi là một danh sách các trọng số từ $\lambda_{\max}$, trọng số nhỏ nhất có nghiệm bằng 0 (@sec:rgl-path), xuống tới $\lambda_{\max}/1000$, gồm 100 trọng số cách đều nhau trên thang lôgarit. Mỗi lần giải bắt đầu từ nghiệm của trọng số trước đó, như trong @alg:prox-lasso-path. Các trọng số gần nhau có nghiệm gần nhau, nên mỗi lần giải chỉ cần ít lượt quét. Phương thức `Path` của `cd.go` làm việc này với dung sai $10^{-12}$, và tại mỗi trọng số trong 100 trọng số, kết quả của nó thỏa @eq:rgl-kkt với sai số không quá $10^{-8}$.
 
 ::: check chk:rgl-coordinate
 1. Với các cột chuẩn hóa, $b = 0$ và $\lambda = 0.1$, bước cập nhật đầu tiên của một cột có $x_j^{\mathsf T} y / n = 0.3$ là gì?

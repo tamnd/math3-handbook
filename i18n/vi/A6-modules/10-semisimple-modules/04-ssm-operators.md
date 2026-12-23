@@ -45,7 +45,7 @@ $$ m' = \sum_{i=1}^r e_i p_i' \, p_i^{e_i - 1} \prod_{j \neq i} p_j^{e_j} . $$ {
 4. trả về $m$, $r$, và $g = 1$ hay không
 :::
 
-Các nhân tử bất biến đến từ dạng Smith của $xI - A$ trên $\mathbb{Q}[x]$, ma trận biểu diễn $V_A$ (@thm:canf-presentation). Hàm `Test` trong `examples/A6/semisimple` làm theo thuật toán này, với các nhân tử bất biến của gói `canonical` của A4:
+Các nhân tử bất biến đến từ dạng Smith của $xI - A$ trên $\mathbb{Q}[x]$, ma trận trình bày $V_A$ (@thm:canf-presentation). Hàm `Test` trong `examples/A6/semisimple` làm theo thuật toán này, với các nhân tử bất biến của gói `canonical` của A4:
 
 ```go file=examples/A6/semisimple/semisimple.go region=test
 m = Monic(ds[len(ds)-1]) // the minimal polynomial is the last invariant factor

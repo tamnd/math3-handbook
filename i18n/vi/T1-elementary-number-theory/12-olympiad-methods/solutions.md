@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-elementary-number-theory/12-olympiad-methods/solutions.md
-source_hash: "4044c4f5"
+source_hash: "59377dd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Với $y$ cố định, $x$ là một nghiệm của $t^2 - 3yt + y^2 + 1 = 0$. 
 :::
 
 ::: solution exr:oly-vieta-k4
-Các cặp là $(2, 0), (8, 2), (30, 8), (112, 30), (418, 112), (1560, 418)$. Một bước nhảy đưa $(x, y)$ với $x > y > 0$ tới $(y, 4y - x)$, và chứng minh của @prop:oly-imo1988 cho thấy $4y - x < y$, nên mọi cặp đều đi xuống tới một cặp có phần tử 0, và cặp đó phải là $(2, 0)$. Cặp tiếp theo sau $(x, y)$ là $(4x - y, x)$.
+Các cặp là $(2, 0)$, $(8, 2)$, $(30, 8)$, $(112, 30)$, $(418, 112)$, $(1560, 418)$. Một bước nhảy đưa $(x, y)$ với $x > y > 0$ tới $(y, 4y - x)$, và chứng minh của @prop:oly-imo1988 cho thấy $4y - x < y$, nên mọi cặp đều đi xuống tới một cặp có phần tử 0, và cặp đó phải là $(2, 0)$. Cặp tiếp theo sau $(x, y)$ là $(4x - y, x)$.
 :::
 
 ::: solution exr:oly-markov-primes

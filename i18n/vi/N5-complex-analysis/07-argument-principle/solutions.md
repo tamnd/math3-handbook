@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:argp-rouche
 1. Trên $|z| = 1$, $|z^4 + 3| \le 4 < 6 = |6z|$, nên đa thức có số không điểm trong $\mathbb{D}$ bằng số không điểm của $6z$, tức là một. Trên $|z| = 2$, $|6z + 3| \le 15 < 16 = |z^4|$, nên nó có bốn không điểm trong $D(0, 2)$.
 2. Trên $|z| = 1$, $|z^6 + z - 1| \le 3 < 5 = |{-5z^4}|$. Vậy có bốn không điểm trong $\mathbb{D}$.
-3. Với $f(z) = z$ và $g(z) = 2z$, $|f - g| = 1 = |f|$ trên đường tròn, nên bất đẳng thức chặt không đúng. Khi đổi vai trò, $|g - f| = 1 < 2 = |g|$, và định lý áp dụng được. Cả hai hàm đều có một không điểm trong $\mathbb{D}$.
+3. Với $f(z) = z$ và $g(z) = 2z$, $|f - g| = 1 = |f|$ trên đường tròn, nên bất đẳng thức ngặt không đúng. Khi đổi vai trò, $|g - f| = 1 < 2 = |g|$, và định lý áp dụng được. Cả hai hàm đều có một không điểm trong $\mathbb{D}$.
 :::
 
 ::: answer chk:argp-open-mapping
@@ -71,7 +71,7 @@ Với $\cos(\pi z)$, $f'/f = -\pi \tan(\pi z)$. Nó có các cực điểm đơn
 :::
 
 ::: solution exr:argp-quintic
-Trên $|z| = 1/2$, $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$, nên có một không điểm trong $D(0, 1/2)$. Trên $|z| = 3/2$, $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$, nên có một không điểm trong $D(0, 3/2)$. Trên $|z| = 2$, $|15 z + 1| \le 31 < 32 = |z^5|$, nên cả năm không điểm nằm trong $D(0, 2)$. Không có không điểm nào nằm trên ba đường tròn, vì các bất đẳng thức là chặt. Vậy bốn không điểm nằm trong hình vành khăn $3/2 < |z| < 2$. Môđun của chúng là $1.96$ và $1.98$, mỗi giá trị hai lần.
+Trên $|z| = 1/2$, $|z^5 + 1| \le 1 + 1/32 < 7.5 = |15 z|$, nên có một không điểm trong $D(0, 1/2)$. Trên $|z| = 3/2$, $|z^5 + 1| \le 7.6 + 1 < 22.5 = |15 z|$, nên có một không điểm trong $D(0, 3/2)$. Trên $|z| = 2$, $|15 z + 1| \le 31 < 32 = |z^5|$, nên cả năm không điểm nằm trong $D(0, 2)$. Không có không điểm nào nằm trên ba đường tròn, vì các bất đẳng thức là ngặt. Vậy bốn không điểm nằm trong hình vành khăn $3/2 < |z| < 2$. Môđun của chúng là $1.96$ và $1.98$, mỗi giá trị hai lần.
 :::
 
 ::: solution exr:argp-exp-power
@@ -79,8 +79,8 @@ Cho $f(z) = 3z^n$ và $g(z) = 3z^n - e^z$. Trên $|z| = 1$, $|f - g| = |e^z| = e
 :::
 
 ::: solution exr:argp-injective-entire
-1. Một hàm đơn ánh thì không là hằng. Theo @thm:argp-open-mapping, $f(\mathbb{D})$ mở. Giả sử $g(z) = f(1/z)$ có một điểm bất thường cốt yếu tại $0$. Theo @thm:laur-casorati-weierstrass, $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ trù mật trong $\mathbb{C}$, nên nó giao với tập mở $f(\mathbb{D})$. Khi đó $f(z) = f(w)$ với $|z| > 1 > |w|$, trái với tính đơn ánh.
-2. Vậy $g$ có một điểm bất thường bỏ được hoặc một cực điểm tại $0$. Nếu nó bỏ được, $f$ bị chặn ngoài $\mathbb{D}$ và trên $\bar{\mathbb{D}}$, nên $f$ là hằng theo @thm:cif-liouville, điều không thể xảy ra. Vậy $f$ có một cực điểm tại $\infty$, và nó là một đa thức theo @thm:laur-entire-polynomial. Nếu bậc $d$ của nó ít nhất là $2$, thì $f - f(0)$ có $d$ không điểm đếm theo cấp. Tính đơn ánh chỉ để lại không điểm $0$, với cấp $d \ge 2$, nên $f'(0) = 0$, trái với @prop:argp-univalent-derivative. Vậy $d = 1$.
+1. Một hàm đơn ánh thì không là hằng. Theo @thm:argp-open-mapping, $f(\mathbb{D})$ mở. Giả sử $g(z) = f(1/z)$ có một điểm kỳ dị cốt yếu tại $0$. Theo @thm:laur-casorati-weierstrass, $g(\{ 0 < |z| < 1 \}) = f(\{ |z| > 1 \})$ trù mật trong $\mathbb{C}$, nên nó giao với tập mở $f(\mathbb{D})$. Khi đó $f(z) = f(w)$ với $|z| > 1 > |w|$, trái với tính đơn ánh.
+2. Vậy $g$ có một điểm kỳ dị bỏ được hoặc một cực điểm tại $0$. Nếu nó bỏ được, $f$ bị chặn ngoài $\mathbb{D}$ và trên $\bar{\mathbb{D}}$, nên $f$ là hằng theo @thm:cif-liouville, điều không thể xảy ra. Vậy $f$ có một cực điểm tại $\infty$, và nó là một đa thức theo @thm:laur-entire-polynomial. Nếu bậc $d$ của nó ít nhất là $2$, thì $f - f(0)$ có $d$ không điểm đếm theo cấp. Tính đơn ánh chỉ để lại không điểm $0$, với cấp $d \ge 2$, nên $f'(0) = 0$, trái với @prop:argp-univalent-derivative. Vậy $d = 1$.
 :::
 
 ::: solution exr:argp-open-z2
@@ -102,7 +102,7 @@ Nhân với $e^{z}$: các nghiệm là các không điểm của $g(z) = e^{\lam
 :::
 
 ::: solution exr:argp-principle-direct
-Cho $f$ phân hình gần $\bar D(c, r)$ không có không điểm hay cực điểm trên $C(c, r)$. Các không điểm và các cực điểm là cô lập, nên chỉ hữu hạn trong số đó nằm trong $\bar D(c, r)$, và có $r' > r$ sao cho không có điểm nào nằm trong $r \le |z - c| < r'$. Cho $a_j$ là các không điểm và $b_k$ là các cực điểm trong $D(c, r)$, lặp lại theo cấp của chúng. Khi đó $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ có các điểm bất thường bỏ được tại các điểm này, và sau khi bỏ chúng đi, $g$ chỉnh hình và không có không điểm trên $D(c, r')$. Theo @eq:argp-log-rules,
+Cho $f$ phân hình gần $\bar D(c, r)$ không có không điểm hay cực điểm trên $C(c, r)$. Các không điểm và các cực điểm là cô lập, nên chỉ hữu hạn trong số đó nằm trong $\bar D(c, r)$, và có $r' > r$ sao cho không có điểm nào nằm trong $r \le |z - c| < r'$. Cho $a_j$ là các không điểm và $b_k$ là các cực điểm trong $D(c, r)$, lặp lại theo cấp của chúng. Khi đó $g = f \prod_k (z - b_k) / \prod_j (z - a_j)$ có các điểm kỳ dị bỏ được tại các điểm này, và sau khi bỏ chúng đi, $g$ chỉnh hình và không có không điểm trên $D(c, r')$. Theo @eq:argp-log-rules,
 $$ \frac{f'}{f} = \frac{g'}{g} + \sum_j \frac{1}{z - a_j} - \sum_k \frac{1}{z - b_k} . $$
 Hàm $g'/g$ chỉnh hình trên $D(c, r')$, nên tích phân của nó trên $C(c, r)$ bằng $0$ theo @thm:cint-cauchy-disc. Với $|a - c| < r$, $\oint_{C(c, r)} dz/(z - a) = 2\pi i$, vì $C(c, r)$ có chỉ số $1$ đối với $a$. Vậy tích phân của $f'/f$ bằng $2\pi i$ nhân với số không điểm trừ số cực điểm.
 :::

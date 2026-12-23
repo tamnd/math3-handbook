@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.73pt" height="188.59pt" viewBox="0 0 311.73 188.59">
 <!-- figure s8-drw-read from figs/S8/s8-drw-reading.py, function read; fig:drw-read -->
-<metadata id="m3-figure">{"name": "s8-drw-read", "source": "figs/S8/s8-drw-reading.py", "function": "read", "labels": ["fig:drw-read"], "sha256": "c183082a95024c878fa87f722f5f43a8344a4868c8b2762fa76f9387a44f1d4a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-read", "source": "figs/S8/s8-drw-reading.py", "function": "read", "labels": ["fig:drw-read"], "sha256": "9a675a226d3ad352b122d514a2e98755f7505c0ffcf3eece0511a40874b57c82", "alt": "A line graph with km 0 to 8 across and fare 0 to 20 up. Dots on the line go from (0, 3) to (8, 19), 2 higher for each km. A solid guide goes up from 6 km to the line and across to 15. A dashed guide goes from 11 across to the line and down to 4 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -49,7 +49,9 @@ title: Solutions
 :::
 
 ::: solution exr:msf-catenoid-isothermal
-1. We have $\mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0)$ and $\mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1)$. So $E = a^2\cosh^2(z/a)$, $F = 0$ and $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Then $E = G$ exactly when $a = 1$.
+1. We have
+$$ \begin{gathered} \mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0) , \\ \mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1) . \end{gathered} $$
+So $E = a^2\cosh^2(z/a)$, $F = 0$ and $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Then $E = G$ exactly when $a = 1$.
 2. With $z = av$ the chart is $a(\cosh v\cos u, \cosh v\sin u, v)$, the chart $\mathbf{c}$ of @exr:msf-catenoid-harmonic times $a$. So $E = G = a^2\cosh^2 v$ and $F = 0$.
 3. The chart $\mathbf{x}(u, \zeta(v))$ has $E = \rho(\zeta)^2$, $F = 0$ and $G = (1 + \rho'(\zeta)^2)\zeta'^2$. It is isothermal when $\zeta' = \rho(\zeta)/\sqrt{1 + \rho'(\zeta)^2}$.
 :::

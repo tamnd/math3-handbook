@@ -28,13 +28,13 @@ reviewed_by: ""
 
 ::: answer chk:secd-distinguish
 1. $\Delta(X, Y) = \frac12(3 \cdot \frac1{12} + \frac14) = \frac14$. Một bộ phân biệt tốt nhất chỉ trả về 1 trên giá trị 4.
-2. Khoảng cách đúng là $0.256150$. Chặn từ lập luận lai là một chặn trên, và không nhất thiết phải đạt được.
+2. Khoảng cách đúng là $0.256150$. Cận từ lập luận lai là một cận trên, và không nhất thiết phải đạt được.
 3. Một bộ phân biệt cho một bản sao với lợi thế $2^{-20}/2^{10} = 2^{-30}$, và nó còn lấy thêm $2^{10} - 1$ mẫu.
 :::
 
 ::: answer chk:secd-efficient
 1. Nó không hiệu quả, vì $\log_2 \lambda$ vượt mỗi số mũ cố định. Cũng vì lý do đó, nghịch đảo nhỏ hơn $\lambda^{-c}$ ngay khi $\log_2 \lambda \ge c$, nên nó không đáng kể.
-2. Không. Với $c = 6$, chặn $\lambda^{-6}$ sai tại mọi lũy thừa của 2 lớn hơn 1, nên không có $\lambda_0$ nào.
+2. Không. Với $c = 6$, cận $\lambda^{-6}$ sai tại mọi lũy thừa của 2 lớn hơn 1, nên không có $\lambda_0$ nào.
 3. Mỗi bước viết một ký tự, nên các thuật toán hiệu quả $\mathrm{Enc}$ và $\mathcal{A}$ chỉ đọc và viết được các xâu có độ dài đa thức.
 :::
 
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:secd-game-hopping
-1. Nó cho $q(q-1)/2^{65}$, khoảng $1/2$. Chặn này ít có ích, vì khi đó hai trò chơi có thể khác nhau tới một nửa.
+1. Nó cho $q(q-1)/2^{65}$, khoảng $1/2$. Cận này ít có ích, vì khi đó hai trò chơi có thể khác nhau tới một nửa.
 2. Hiệu không quá $2^{-80} + 0 + 2^{-80} + 2^{-79} = 2^{-78}$.
 3. Nó lớn gấp 100 lần. Khi bình phương $\delta$, $\log(1/\delta)$ tăng gấp đôi, và số lần chạy cũng vậy.
 :::
@@ -132,7 +132,7 @@ Giờ cho hệ mã có độ mật hoàn hảo. Với một khóa cố định, 
 2. Cho $\mathcal{D}$ là một bộ phân biệt hiệu quả cho các ảnh. Cho $\mathcal{D}'(1^\lambda, z) = \mathcal{D}(1^\lambda, f(1^\lambda, z))$. Thời gian của nó không quá tổng hai đa thức của $f$ và $\mathcal{D}$, nên nó hiệu quả. Lợi thế của nó giữa $X$ và $Y$ là lợi thế của $\mathcal{D}$ giữa các ảnh, và nó không đáng kể. Các ảnh là các xâu có độ dài đa thức, vì $f$ không có thời gian để viết nhiều hơn.
 3. Với mỗi $\lambda$, @prop:secd-tv-optimal chặn lợi thế của mọi $\mathcal{D}$ bởi $\Delta(X_\lambda, Y_\lambda)$. Quy tắc 1 của @prop:secd-negligible-rules áp dụng được.
 
-Với một chuỗi gồm $\lambda$ bước, bất đẳng thức tam giác cho một tổng gồm $\lambda$ hàm. Mỗi hàm không đáng kể, nhưng các $\lambda_0$ của chúng có thể lớn dần từ bước này sang bước khác, như trong @pit:secd-common-bound. Ta cần một chặn chung, chẳng hạn từ một bộ phân biệt lấy một bước ngẫu nhiên.
+Với một chuỗi gồm $\lambda$ bước, bất đẳng thức tam giác cho một tổng gồm $\lambda$ hàm. Mỗi hàm không đáng kể, nhưng các $\lambda_0$ của chúng có thể lớn dần từ bước này sang bước khác, như trong @pit:secd-common-bound. Ta cần một cận chung, chẳng hạn từ một bộ phân biệt lấy một bước ngẫu nhiên.
 :::
 
 ::: solution exr:secd-approximate-secrecy
@@ -149,7 +149,7 @@ Với $\lvert \mathcal{K} \rvert = 2^{128}$ và $\lvert \mathcal{M} \rvert = 2^{
 
 ::: hint exr:secd-unicity
 1. Một khóa sai cho một từ phân phối đều, từ này có nghĩa với xác suất $2^{rn}/26^n$. Kỳ vọng là tuyến tính, nên không cần tính độc lập của các khóa.
-2. Bỏ $-1$ và lấy lôgarit cơ số 2: chặn là $2^{\log_2 26! - n(\log_2 26 - r)}$, và $-1$ làm cho bất đẳng thức là ngặt. Với $\log_2 26! = 88.38$ và $\log_2 26 = 4.700$, bạn được $n_0 = 88.38/3.200 = 27.6$, vậy 28 chữ cái.
+2. Bỏ $-1$ và lấy lôgarit cơ số 2: cận là $2^{\log_2 26! - n(\log_2 26 - r)}$, và $-1$ làm cho bất đẳng thức là ngặt. Với $\log_2 26! = 88.38$ và $\log_2 26 = 4.700$, bạn được $n_0 = 88.38/3.200 = 27.6$, vậy 28 chữ cái.
 3. $n_0 = 168.5$, vậy 169 chữ cái. Văn bản của chương này có 541.
 4. Đệm dùng một lần có $26^n$ khóa, nên $\log_2 26^n - n(\log_2 26 - r) = rn$ tăng theo $n$. Với $r > 0$, không độ dài nào là đủ. Về điểm yếu, hãy để ý rằng hai khóa chỉ khác nhau ở các chữ cái không có trong văn bản giải mã bản mã thành cùng một từ. Trong 28 chữ cái, nhiều chữ cái vắng mặt. Vậy ước lượng nên đếm các văn bản chứ không đếm các khóa.
 :::

@@ -79,7 +79,7 @@ Một phương trình $y' + p(x) y = q(x) y^m$ với một số thực $m \ne 0,
 Cho $f$ thỏa mãn các điều kiện của @thm:picard-lindelof, và cho $y$ và $z$ là các nghiệm trên $[x_0, x_0 + h]$ với $y(x_0) = y_0$ và $z(x_0) = z_0$.
 
 1. Chứng minh rằng $|y(x) - z(x)| \le |y_0 - z_0|\, e^{L(x - x_0)}$.
-2. Chứng minh với $y' = y$ rằng không thể cải thiện chặn này.
+2. Chứng minh với $y' = y$ rằng không thể cải thiện cận này.
 3. Với $y' = y - x$ các nghiệm đi qua $(0, 1)$ và $(0, 1.001)$ đã biết từ @ex:ode-linear-direction. Tại $x = 10$ chúng cách nhau bao xa?
 :::
 

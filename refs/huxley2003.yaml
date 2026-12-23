@@ -1,12 +1,12 @@
 key: huxley2003
 type: article
-authors: [M. N. Huxley]
-title: Exponential sums and lattice points III
+authors: [Martin N. Huxley]
+title: "Exponential sums and lattice points III"
 journal: Proceedings of the London Mathematical Society
 volume: 87
 number: 3
 year: 2003
 pages: 591-609
-doi: 10.1112/s0024611503014485
+doi: 10.1112/S0024611503014485
 open: false
-note: The error in the circle problem with the exponent 131/208 of the radius, up to a power of the logarithm.
+note: Proves the exponent 131/416 in the divisor problem and in the circle problem, up to a power of the logarithm. For the circle this is the exponent 131/208 of the radius.

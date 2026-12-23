@@ -97,7 +97,7 @@ Phép tính chỉ dùng hai số nguyên. Các bước đó cũng dùng được
 
 ## Thứ tự của các nghiệm dương
 
-Với $\beta, \beta' \in \Phi^+$ ta viết $\beta \preceq \beta'$ nếu ta có thể đi đến $\beta'$ từ $\beta$ bằng cách cộng các nghiệm đơn, mỗi lần một nghiệm, với một nghiệm ở mỗi bước. Số bước được phép bằng không. Đây là một [[partial-order|thứ tự bộ phận]] trên $\Phi^+$. Nó phản xạ và bắc cầu theo định nghĩa, và nó phản xứng vì mỗi bước làm chiều cao tăng thêm $1$. Vì cùng lý do đó $\beta'$ phủ $\beta$ khi và chỉ khi $\beta' - \beta \in \Delta$. Vậy biểu đồ Hasse (@def:hasse-diagram) có các chiều cao làm các tầng, và phần 2 của @prop:rsys-add-simple nói rằng mọi nghiệm nằm trên một nghiệm đơn. @fig:rsys-heights-g2 vẽ biểu đồ này cho $G_2$.
+Với $\beta, \beta' \in \Phi^+$ ta viết $\beta \preceq \beta'$ nếu ta có thể đi đến $\beta'$ từ $\beta$ bằng cách cộng các nghiệm đơn, mỗi lần một nghiệm, với một nghiệm ở mỗi bước. Số bước được phép bằng không. Đây là một [[partial-order|thứ tự bộ phận]] trên $\Phi^+$. Nó phản xạ và bắc cầu theo định nghĩa, và nó phản đối xứng vì mỗi bước làm chiều cao tăng thêm $1$. Vì cùng lý do đó $\beta'$ phủ $\beta$ khi và chỉ khi $\beta' - \beta \in \Delta$. Vậy biểu đồ Hasse (@def:hasse-diagram) có các chiều cao làm các tầng, và phần 2 của @prop:rsys-add-simple nói rằng mọi nghiệm nằm trên một nghiệm đơn. @fig:rsys-heights-g2 vẽ biểu đồ này cho $G_2$.
 
 ::: figure fig:rsys-heights-g2 {fig=a9-rsys-heights-g2 width=0.5}
 Biểu đồ Hasse của các nghiệm dương của $G_2$, với chiều cao ở bên trái. Mỗi đường được ghi nghiệm đơn được cộng vào.

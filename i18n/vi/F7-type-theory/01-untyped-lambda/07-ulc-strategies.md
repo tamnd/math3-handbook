@@ -1,7 +1,7 @@
 ---
 title: Các chiến lược
 source: content/F7-type-theory/01-untyped-lambda/07-ulc-strategies.md
-source_hash: "dbd6d07f"
+source_hash: "a5c34dec"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ Ta không chứng minh định lý này ở đây. Chứng minh thông thường
 `ExampleReduce_twenty` chạy cả hai chiến lược trên hai mươi hạng thức, với nhiều nhất $50$ bước. Bảng cho số bước của thứ tự chuẩn tắc (NO) và của thứ tự áp dụng (AO), với một gạch ngang khi không có dạng chuẩn tắc trong vòng $50$ bước, và dạng chuẩn tắc. Ở đây $B = \lambda x.\lambda y.\lambda z.x(y z)$ và $Y = \lambda f.(\lambda x.f(x x))(\lambda x.f(x x))$, với $I$, $K$ và $S$ như trong @sec:ulc-beta-eta.
 
 | | Hạng thức | NO | AO | Dạng chuẩn tắc |
-|---|---|---|---|---|
+|---|-----------|---|---|-----------|
 | 1 | $(\lambda x.x x)((\lambda y.y)z)$ | 3 | 2 | $z z$ |
 | 2 | $(\lambda x.x((\lambda y.y)x))((\lambda z.z)w)$ | 4 | 3 | $w w$ |
 | 3 | $(\lambda x.y)\,\Omega$ | 1 | - | $y$ |

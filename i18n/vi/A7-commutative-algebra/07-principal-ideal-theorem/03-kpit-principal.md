@@ -41,7 +41,7 @@ Cho $A = k[u, v]_{(u, v)}/(u^2 v)$, với phần tử $u + v$ đóng vai trò c�
 Hãy so sánh với $k[u, v]_{(u, v)}$, phần tử $v$ và $\mathfrak{q} = (u)$. Ở đó $\mathfrak{q}^{(n)} + (v) = (u^n, v)$ giảm mãi không dừng. Thương theo $(v)$ có độ dài vô hạn, vì $\mathfrak{m}$ không tối tiểu trên $(v)$.
 :::
 
-Trong một miền nguyên, chặn này đạt được.
+Trong một miền nguyên, cận này đạt được.
 
 ::: proposition prop:kpit-principal-prime (Iđêan nguyên tố chính có độ cao một)
 Cho $A$ là một miền Noether và $x \neq 0$ là một phần tử không khả nghịch. Mọi iđêan nguyên tố tối tiểu trên $(x)$ đều có độ cao $1$. Đặc biệt, một iđêan nguyên tố chính khác không của $A$ có độ cao $1$.

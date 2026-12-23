@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.15pt" height="107.89pt" viewBox="0 0 371.15 107.89">
 <!-- figure s16-pgm-exercises from figs/S16/s16-pgm-midpoints.py, function exercises; fig:pgm-exercises -->
-<metadata id="m3-figure">{"name": "s16-pgm-exercises", "source": "figs/S16/s16-pgm-midpoints.py", "function": "exercises", "labels": ["fig:pgm-exercises"], "sha256": "e6ccf49178b36e8bf3941ca7b418fa76d07f27cf2ef0e0dacd8e462f38ea54ce"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-exercises", "source": "figs/S16/s16-pgm-midpoints.py", "function": "exercises", "labels": ["fig:pgm-exercises"], "sha256": "f6b2d86853263f140c62f2364ac3b09321db23e447f15bbac94d8f406079f4ac", "alt": "(a) Triangle ABC: M on BC with one tick on BM and MC; the median AM with P halfway, two ticks; the line BP meets AC at Q. (b) Square ABCD with E, F, G, H on its sides, one tick on AE, BF, CG, DH; EFGH shaded. (c) A quadrilateral with dashed diagonals and the shaded PKRL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,7 +26,7 @@ Trường $\mathbf{f}(t, \mathbf{x}) = A(t)\mathbf{x} + \mathbf{b}(t)$ liên t�
 $$ \lVert \mathbf{f}(t, \mathbf{x}) - \mathbf{f}(t, \mathbf{y}) \rVert = \lVert A(t)(\mathbf{x} - \mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert \qquad (t \in K) . $$
 Vậy $\mathbf{f}$ Lipschitz địa phương theo $\mathbf{x}$, và theo @thm:exu-maximal có đúng một nghiệm cực đại với $\mathbf{x}(t_0) = \boldsymbol{\xi}$. Mỗi nghiệm là một thu hẹp của nó. Vì $\lVert \mathbf{f}(t, \mathbf{x}) \rVert \le \lVert \mathbf{b}(t) \rVert + \lVert A(t) \rVert \, \lVert \mathbf{x} \rVert$, trường có tăng trưởng tuyến tính, và @prop:exu-linear-growth nói rằng nghiệm cực đại tồn tại trên toàn bộ $J$.
 
-Với chặn, cho $t \ge t_0$. Dạng tích phân của phương trình cho
+Với cận, cho $t \ge t_0$. Dạng tích phân của phương trình cho
 $$ \lVert \mathbf{x}(t) \rVert \le \lVert \boldsymbol{\xi} \rVert + \int_{t_0}^t \lVert \mathbf{b}(s) \rVert \, ds + \int_{t_0}^t \lVert A(s) \rVert \, \lVert \mathbf{x}(s) \rVert \, ds . $$
 Hai số hạng đầu tạo thành một hàm tăng theo $t$, nên phần cuối của @thm:dep-gronwall cho @eq:lvar-bound. Với $t < t_0$, áp dụng cùng lập luận cho $\mathbf{y}(s) = \mathbf{x}(t_0 - s)$, là nghiệm của hệ với $-A(t_0 - s)$ và $-\mathbf{b}(t_0 - s)$.
 :::
@@ -54,7 +54,7 @@ Khi $t \to 1$, $Q_1(t) \to \infty$. Vậy nghiệm tồn tại trên toàn bộ 
 :::
 
 ::: example ex:lvar-airy (Phương trình Airy)
-Phương trình $y'' = t y$ của @ex:foe-airy có các hệ số $p_1 = 0$ và $p_0 = -t$, liên tục trên $\mathbb{R}$. Vậy mỗi nghiệm tồn tại với mọi $t \in \mathbb{R}$. Chặn @eq:lvar-bound với chuẩn $\lVert (y, y') \rVert = \max(|y|, |y'|)$ và $\lVert A(t) \rVert = \max(1, |t|)$ cho $|y(t)| \le C e^{t^2/2}$ với $|t| \ge 1$. Tăng trưởng thực sự của các hàm Airy giống như $e^{\frac23 t^{3/2}}$, nhỏ hơn nhiều. Chặn của bất đẳng thức Grönwall thường cách xa sự thật, nhưng nó đủ để loại trừ sự bùng nổ.
+Phương trình $y'' = t y$ của @ex:foe-airy có các hệ số $p_1 = 0$ và $p_0 = -t$, liên tục trên $\mathbb{R}$. Vậy mỗi nghiệm tồn tại với mọi $t \in \mathbb{R}$. Cận @eq:lvar-bound với chuẩn $\lVert (y, y') \rVert = \max(|y|, |y'|)$ và $\lVert A(t) \rVert = \max(1, |t|)$ cho $|y(t)| \le C e^{t^2/2}$ với $|t| \ge 1$. Tăng trưởng thực sự của các hàm Airy giống như $e^{\frac23 t^{3/2}}$, nhỏ hơn nhiều. Cận của bất đẳng thức Grönwall thường cách xa sự thật, nhưng nó đủ để loại trừ sự bùng nổ.
 :::
 
 ::: check chk:lvar-global

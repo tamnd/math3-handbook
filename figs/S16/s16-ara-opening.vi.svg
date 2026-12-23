@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.14pt" height="104.61pt" viewBox="0 0 190.14 104.61">
 <!-- figure s16-ara-opening from figs/S16/s16-ara-basics.py, function opening; fig:ara-opening -->
-<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-opening", "source": "figs/S16/s16-ara-basics.py", "function": "opening", "labels": ["fig:ara-opening"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "(a) Một hình chữ L gồm ba hình vuông đơn vị tô màu, hai hình nằm cạnh nhau và một hình đặt trên hình bên trái, giữa các hình có nét đứt; một cạnh đáy ghi 1. (b) Một hình vuông lớn hơn tô màu, bên trong có dấu chấm hỏi, cạnh ghi căn bậc hai của 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

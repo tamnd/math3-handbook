@@ -12,7 +12,7 @@ Năm 1753, Daniel Bernoulli khẳng định rằng mọi chuyển động của 
 
 Các đa thức điều hòa trên mặt cầu bắt nguồn từ thiên văn học. Legendre và Laplace cần chúng trong những năm 1780 để tính lực hút của các vật gần như hình cầu. Bài báo của Laplace khai triển thế vị thành chuỗi của @sec:psv-sphere [@laplace1785].
 
-Weyl chứng minh luật của @sec:psv-weyl năm 1912, bằng các bất đẳng thức giữa các trị riêng của các toán tử tích phân [@weyl1912]. Tên bài báo của ông nêu một lý do cho câu hỏi này, đó là lý thuyết bức xạ trong một hốc. Ở đó người ta phải đếm các sóng có tần số dưới một ngưỡng cho trước. Năm 1920, Courant chứng minh lại định lý bằng công thức min-max, kèm một chặn cho sai số [@courant1920]. Chứng minh bằng các hình lập phương trong chương này đi theo ý tưởng của ông. Bài giảng năm 1966 của Kac hỏi liệu người ta có thể nghe ra hình dạng của một cái trống hay không [@kac1966]. Gordon, Webb và Wolpert đã tìm ra hai cái trống có cùng các âm [@gordonwebbwolpert1992].
+Weyl chứng minh luật của @sec:psv-weyl năm 1912, bằng các bất đẳng thức giữa các trị riêng của các toán tử tích phân [@weyl1912]. Tên bài báo của ông nêu một lý do cho câu hỏi này, đó là lý thuyết bức xạ trong một hốc. Ở đó người ta phải đếm các sóng có tần số dưới một ngưỡng cho trước. Năm 1920, Courant chứng minh lại định lý bằng công thức min-max, kèm một cận cho sai số [@courant1920]. Chứng minh bằng các hình lập phương trong chương này đi theo ý tưởng của ông. Bài giảng năm 1966 của Kac hỏi liệu người ta có thể nghe ra hình dạng của một cái trống hay không [@kac1966]. Gordon, Webb và Wolpert đã tìm ra hai cái trống có cùng các âm [@gordonwebbwolpert1992].
 
 ## Đi tiếp từ đây
 

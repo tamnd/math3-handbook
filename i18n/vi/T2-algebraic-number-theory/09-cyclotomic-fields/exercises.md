@@ -11,7 +11,7 @@ Chứng tỏ rằng chuẩn của $1 - \zeta_7$ là $7$, và $7$ là một đơn
 :::
 
 ::: exercise exr:cyfd-disc-fifteen {level=1}
-Chứng tỏ rằng biệt thức của $\mathbb{Q}(\zeta_{15})$ là $1265625$, một lần với @eq:cyfd-discriminant và một lần với @eq:nrmd-composite. Những số nguyên tố nào rẽ nhánh?
+Chứng tỏ rằng biệt thức của $\mathbb{Q}(\zeta_{15})$ là $1265625$, một lần với @eq:cyfd-discriminant và một lần với @eq:nrmd-composite. Những số nguyên tố nào phân nhánh?
 :::
 
 ::: exercise exr:cyfd-split-five {level=1}
@@ -75,7 +75,7 @@ Chứng minh @prop:cyfd-jacobi. Với (c) và (d), nhân hai tổng Gauss và go
 ::: exercise exr:cyfd-quadratic-subfield {level=3}
 Không dùng tổng Gauss trong bài tập này.
 
-1. Cho $p$ là một số nguyên tố lẻ. Chứng tỏ rằng $\mathbb{Q}(\zeta_p)$ có đúng một trường con bậc hai $E$. Dùng các số nguyên tố rẽ nhánh để chứng tỏ rằng $E = \mathbb{Q}(\sqrt{p^*})$ với $p^* = (-1)^{(p-1)/2}p$.
+1. Cho $p$ là một số nguyên tố lẻ. Chứng tỏ rằng $\mathbb{Q}(\zeta_p)$ có đúng một trường con bậc hai $E$. Dùng các số nguyên tố phân nhánh để chứng tỏ rằng $E = \mathbb{Q}(\sqrt{p^*})$ với $p^* = (-1)^{(p-1)/2}p$.
 2. Tìm ba trường con bậc hai của $\mathbb{Q}(\zeta_8)$ theo cùng cách.
 :::
 

@@ -17,7 +17,11 @@ assert np.linalg.norm(W) == 2 * 1.5 == 3
 O = np.zeros(3)
 
 
-@figure("a1-cross-area", size=(2.7, 2.6), view=(-55, 32))
+ALT = ("Axes x, y, z. Arrows u along the x axis and v in the floor span a shaded parallelogram marked area 3. The "
+       "arrow u cross v = (0, 0, 3) rises along the z axis, with a right-angle mark at its foot.")
+
+
+@figure("a1-cross-area", size=(2.7, 2.6), view=(-55, 32), alt=ALT)
 def cross_area(c):
     c.axes3((3.4, 2.6, 3.6))
     c.polygon3([O, U, U + V, V], k=0.85, opacity=0.85, edge="accent")

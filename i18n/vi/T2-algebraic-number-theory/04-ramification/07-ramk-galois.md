@@ -13,7 +13,7 @@ Trong một trường bậc hai, mọi nguyên tố trên $p$ có cùng $e$ và 
 Cho $L/K$ là một mở rộng Galois của các trường số với nhóm $G$. Với $\sigma \in G$ ta có $\sigma(\mathcal{O}_L) = \mathcal{O}_L$, vì $\sigma$ giữ nguyên các đa thức monic trên $\mathbb{Z}$. Nếu $\mathfrak{P}$ là một nguyên tố của $L$ trên $\mathfrak{p}$ thì $\sigma\mathfrak{P}$ cũng vậy, vì $\sigma$ cố định các phần tử của $\mathfrak{p}$.
 
 ::: theorem thm:ramk-transitive (Các nguyên tố trên một nguyên tố là liên hợp)
-Cho $L/K$ là một mở rộng Galois với nhóm $G$, và cho $\mathfrak{p}$ là một nguyên tố của $K$. Với hai nguyên tố $\mathfrak{P}$ và $\mathfrak{P}'$ bất kỳ của $L$ trên $\mathfrak{p}$ có $\sigma \in G$ với $\sigma\mathfrak{P} = \mathfrak{P}'$. Mọi nguyên tố trên $\mathfrak{p}$ có cùng chỉ số rẽ nhánh $e$ và cùng bậc thặng dư $f$. Nếu số các nguyên tố này là $g$ thì
+Cho $L/K$ là một mở rộng Galois với nhóm $G$, và cho $\mathfrak{p}$ là một nguyên tố của $K$. Với hai nguyên tố $\mathfrak{P}$ và $\mathfrak{P}'$ bất kỳ của $L$ trên $\mathfrak{p}$ có $\sigma \in G$ với $\sigma\mathfrak{P} = \mathfrak{P}'$. Mọi nguyên tố trên $\mathfrak{p}$ có cùng chỉ số phân nhánh $e$ và cùng bậc thặng dư $f$. Nếu số các nguyên tố này là $g$ thì
 $$ efg = [L : K] . $$ {#eq:ramk-efg}
 :::
 
@@ -44,11 +44,11 @@ Cho $k = \mathcal{O}_K/\mathfrak{p}$ và $\ell = \mathcal{O}_L/\mathfrak{P}$. M�
 Cho $D = D(\mathfrak{P})$ và $I = I(\mathfrak{P})$, và cho $e$ và $f$ là các số của $\mathfrak{P}$ trên $\mathfrak{p}$.
 
 1. Đồng cấu $D \to \operatorname{Gal}(\ell/k)$ là toàn ánh. Vậy $\lvert D \rvert = ef$, $\lvert I \rvert = e$, và $D/I$ là cyclic cấp $f$.
-2. Nguyên tố $\mathfrak{P} \cap L^D$ có chỉ số rẽ nhánh $1$ và bậc thặng dư $1$ trên $\mathfrak{p}$, và $\mathfrak{P}$ là nguyên tố duy nhất của $L$ trên nó.
-3. Nguyên tố $\mathfrak{P} \cap L^D$ quán tính trong $L^I$, với bậc thặng dư $f$, và $\mathfrak{P} \cap L^I$ rẽ nhánh hoàn toàn trong $L$, với chỉ số rẽ nhánh $e$.
+2. Nguyên tố $\mathfrak{P} \cap L^D$ có chỉ số phân nhánh $1$ và bậc thặng dư $1$ trên $\mathfrak{p}$, và $\mathfrak{P}$ là nguyên tố duy nhất của $L$ trên nó.
+3. Nguyên tố $\mathfrak{P} \cap L^D$ trơ trong $L^I$, với bậc thặng dư $f$, và $\mathfrak{P} \cap L^I$ phân nhánh hoàn toàn trong $L$, với chỉ số phân nhánh $e$.
 :::
 
-Chứng minh là @exr:ramk-decomposition, với lời giải đầy đủ. @fig:ramk-tower cho thấy kết quả. Trên đường đi lên từ $K$ tới $L$, nguyên tố $\mathfrak{P}$ nhận ba số của nó lần lượt từng số một. Trước hết là số các nguyên tố, sau đó là bậc thặng dư, rồi đến sự rẽ nhánh.
+Chứng minh là @exr:ramk-decomposition, với lời giải đầy đủ. @fig:ramk-tower cho thấy kết quả. Trên đường đi lên từ $K$ tới $L$, nguyên tố $\mathfrak{P}$ nhận ba số của nó lần lượt từng số một. Trước hết là số các nguyên tố, sau đó là bậc thặng dư, rồi đến sự phân nhánh.
 
 ::: figure fig:ramk-tower {fig=t2-ramk-tower width=0.95}
 Bên trái: tháp của trường cố định của nhóm phân rã và của nhóm quán tính của $\mathfrak{P}$, với $e$ và $f$ của mỗi bậc. Bên phải: nguyên tố trên $2$ trong trường phân rã của $x^3 - 2$. Ở đây $g = 1$, $f = 2$ và $e = 3$.
@@ -92,7 +92,7 @@ Theo @eq:ramk-conjugate-groups, điều kiện với mọi $\mathfrak{P}$ nói r
 :::
 
 ::: check chk:ramk-galois
-1. Một mở rộng Galois của $\mathbb{Q}$ có bậc $6$, và $p$ rẽ nhánh trong đó. Liệt kê các bộ ba $(e, f, g)$ mà @eq:ramk-efg cho phép.
+1. Một mở rộng Galois của $\mathbb{Q}$ có bậc $6$, và $p$ phân nhánh trong đó. Liệt kê các bộ ba $(e, f, g)$ mà @eq:ramk-efg cho phép.
 2. Cho $L = \mathbb{Q}(i, \sqrt5)$. Tìm $D$ và $I$ với các nguyên tố trên $2$ và trên $5$.
 3. Với $p = 7$ trong @ex:ramk-s3, $L^D$ là gì, và $7$ phân tích như thế nào trong đó?
 :::

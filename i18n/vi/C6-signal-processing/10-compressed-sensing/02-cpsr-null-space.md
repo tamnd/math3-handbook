@@ -36,7 +36,7 @@ Cho
 $$ A = \begin{pmatrix} 1 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix} , \qquad B = \begin{pmatrix} 1 & 0 & 2 \\ 0 & 1 & 1 \end{pmatrix} . $$
 Không gian null của $A$ gồm các bội của $h = (1, 1, -1)$. Một thành phần có độ lớn $1$, và một nửa của chuẩn 1 là $\frac32$. Vậy $A$ có tính chất không gian null cấp $1$. Nó không có tính chất này ở cấp $2$, vì $2 \ge \frac32$. Chẳng hạn, $(1, 1, 0)$ và $(0, 0, 1)$ có cùng dữ liệu, và vectơ thứ hai có chuẩn 1 nhỏ hơn.
 
-Không gian null của $B$ gồm các bội của $h = (2, 1, -1)$. Thành phần đầu có độ lớn $2$, và một nửa của chuẩn 1 cũng là $2$. Vậy bất đẳng thức chặt không đúng, và $B$ không có tính chất cấp $1$. Vectơ $(2, 0, 0)$ là một nghiệm của theo đuổi cơ sở đối với dữ liệu của nó, nhưng $(0, -1, 1)$ là một nghiệm khác.
+Không gian null của $B$ gồm các bội của $h = (2, 1, -1)$. Thành phần đầu có độ lớn $2$, và một nửa của chuẩn 1 cũng là $2$. Vậy bất đẳng thức ngặt không đúng, và $B$ không có tính chất cấp $1$. Vectơ $(2, 0, 0)$ là một nghiệm của theo đuổi cơ sở đối với dữ liệu của nó, nhưng $(0, -1, 1)$ là một nghiệm khác.
 :::
 
 Trong mặt phẳng, ta có thể nhìn thấy tính chất này. @fig:cpsr-null-space vẽ trường hợp một ma trận có một hàng.

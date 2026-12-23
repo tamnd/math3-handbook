@@ -24,7 +24,7 @@ Cho $f \in F[x]$ có bậc $n \geq 1$. Các điều sau là tương đương:
 ::: proof
 Phần 2 và phần 3 tương đương theo @thm:rquo-prime-maximal, và một trường là một miền nguyên.
 
-Giả sử $f$ bất khả quy, và cho $g \notin (f)$. Một ước đơn khởi của $f$ là $1$ hoặc là một bội hằng của $f$, nên ước chung lớn nhất $d$ của $f$ và $g$ (@def:minp-gcd) là $1$ hoặc là $f$ chia cho hệ số cao nhất của nó. Trường hợp thứ hai không thể xảy ra, vì $f$ không chia hết $g$. Vậy $d = 1$, và theo @prop:minp-bezout có $s$ và $t$ trong $F[x]$ với
+Giả sử $f$ bất khả quy, và cho $g \notin (f)$. Một ước monic của $f$ là $1$ hoặc là một bội hằng của $f$, nên ước chung lớn nhất $d$ của $f$ và $g$ (@def:minp-gcd) là $1$ hoặc là $f$ chia cho hệ số cao nhất của nó. Trường hợp thứ hai không thể xảy ra, vì $f$ không chia hết $g$. Vậy $d = 1$, và theo @prop:minp-bezout có $s$ và $t$ trong $F[x]$ với
 $$ sf + tg = 1 . $$
 Trong $F[x]/(f)$ lớp của $sf$ bằng không, nên $\bar t \bar g = \bar 1$. Vậy mỗi lớp khác không đều có nghịch đảo, và $F[x]/(f)$ là một trường.
 
@@ -95,7 +95,7 @@ Các bảng của $\mathbb{F}_4 = \mathbb{F}_2[x]/(x^2 + x + 1)$, với $\alpha$
 ::: example ex:rquo-f8 (Một trường có tám phần tử)
 Đa thức $x^3 + x + 1$ trên $\mathbb{F}_2$ có giá trị 1 tại 0 và tại 1, và nó có bậc 3, nên nó bất khả quy. Trong $\mathbb{F}_8 = \mathbb{F}_2[x]/(x^3 + x + 1)$ quy tắc là $\alpha^3 = \alpha + 1$. Các lũy thừa của $\alpha$ là
 $$ 1, \ \alpha, \ \alpha^2, \ \alpha^3 = \alpha + 1, \ \alpha^4 = \alpha^2 + \alpha, \ \alpha^5 = \alpha^2 + \alpha + 1, \ \alpha^6 = \alpha^2 + 1, $$
-và $\alpha^7 = \alpha^3 + \alpha = 1$. Bảy lũy thừa này là bảy phần tử khác không. Vậy nhóm các phần tử khả nghịch của $\mathbb{F}_8$ là nhóm xyclic cấp 7, sinh bởi $\alpha$, và các tích trở nên dễ tính: $\alpha^i \alpha^j = \alpha^{i + j}$ với $i + j$ lấy modulo 7. Chẳng hạn, $(\alpha^2 + 1)^{-1} = \alpha^{-6} = \alpha$, và thật vậy $\alpha(\alpha^2 + 1) = \alpha^3 + \alpha = 1$.
+và $\alpha^7 = \alpha^3 + \alpha = 1$. Bảy lũy thừa này là bảy phần tử khác không. Vậy nhóm các phần tử khả nghịch của $\mathbb{F}_8$ là nhóm cyclic cấp 7, sinh bởi $\alpha$, và các tích trở nên dễ tính: $\alpha^i \alpha^j = \alpha^{i + j}$ với $i + j$ lấy modulo 7. Chẳng hạn, $(\alpha^2 + 1)^{-1} = \alpha^{-6} = \alpha$, và thật vậy $\alpha(\alpha^2 + 1) = \alpha^3 + \alpha = 1$.
 :::
 
 ::: example ex:rquo-f9 (Một trường có chín phần tử)
@@ -139,12 +139,12 @@ for r.Deg() >= m {
 }
 ```
 
-Mỗi lượt của vòng lặp xóa số hạng cao nhất của $r$, nên $\deg r$ giảm và vòng lặp kết thúc. Cuối cùng $f = qg + r$ với $\deg r < m$. Chẳng hạn, trên $\mathbb{F}_3$ thuật toán cho
+Mỗi lượt của vòng lặp xóa hạng tử cao nhất của $r$, nên $\deg r$ giảm và vòng lặp kết thúc. Cuối cùng $f = qg + r$ với $\deg r < m$. Chẳng hạn, trên $\mathbb{F}_3$ thuật toán cho
 $$ x^4 + 1 = (x^2 + 2)(x^2 + 1) + 2 . $$
 Vậy trong $\mathbb{F}_9$ ta có $\alpha^4 + 1 = 2$, phù hợp với $\alpha^4 = 1$.
 
 ::: algorithm alg:rquo-quotient-field (Nghịch đảo trong $\mathbb{F}_p[x]/(f)$)
-1. chạy thuật toán Euclid mở rộng trên $a$ và $f$, để được $d$, $s$ và $t$ với $sa + tf = d$ và $d$ đơn khởi
+1. chạy thuật toán Euclid mở rộng trên $a$ và $f$, để được $d$, $s$ và $t$ với $sa + tf = d$ và $d$ monic
 2. nếu $\deg d \geq 1$
 3. | trả về “không có nghịch đảo”: $d$ là một nhân tử chung của $a$ và $f$
 4. trả về số dư của $s$ khi chia cho $f$
@@ -160,7 +160,7 @@ return q.Reduce(s), true // d = 1, so s a = 1 modulo f
 
 Nếu $d$ có bậc ít nhất 1 thì $a$ và $f / d$ có bậc nhỏ hơn $\deg f$, và $a \cdot (f/d)$ là một bội của $f$. Vậy $\bar a$ là một ước của không. Kiểu `Quotient` cũng dựng các bảng, tìm cấp của một phần tử, và kiểm tra xem thương có phải là một trường không.
 
-Các phép thử của gói kiểm tra rằng các thương cho $\mathbb{F}_4$, $\mathbb{F}_8$, $\mathbb{F}_9$ và $\mathbb{F}_{25}$ là các trường, và $\mathbb{F}_2[x]/(x^2 + 1)$ có một ước của không. Chúng cũng kiểm tra @prop:rquo-irreducible-maximal với mọi $f$ đơn khởi bậc nhiều nhất 3 trên $\mathbb{F}_2$, $\mathbb{F}_3$ và $\mathbb{F}_5$.
+Các phép thử của gói kiểm tra rằng các thương cho $\mathbb{F}_4$, $\mathbb{F}_8$, $\mathbb{F}_9$ và $\mathbb{F}_{25}$ là các trường, và $\mathbb{F}_2[x]/(x^2 + 1)$ có một ước của không. Chúng cũng kiểm tra @prop:rquo-irreducible-maximal với mọi $f$ monic bậc nhiều nhất 3 trên $\mathbb{F}_2$, $\mathbb{F}_3$ và $\mathbb{F}_5$.
 
 ::: check chk:rquo-adjoin
 1. $x^2 + 1$ có bất khả quy trên $\mathbb{F}_7$ không? $\mathbb{Z}[i]/(7)$ có phải là một trường không?

@@ -82,7 +82,7 @@ title: Solutions
 1. By part 1 of @prop:pa-numerals, $\mathsf{Q} \vdash \bar{n} + \bar{n} = \overline{2n}$. With the rules for equality, $\mathsf{Q} \vdash y = \bar{n} + \bar{n} \leftrightarrow y = \overline{2n}$ for a variable $y$, and ${\forall}\mathrm{I}$ gives the claim.
 2. This is part 4 of @prop:pa-numerals.
 3. Use a sequence $a_0, \dots, a_{x + 1}$ with $a_i = F_i$:
-$$ \exists c \, \exists d \; \Bigl( B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \wedge B(c, d, x, y) \Bigr) . $$
+$$ \begin{aligned} \exists c \, \exists d \; \Bigl( &B(c, d, 0, 0) \wedge B(c, d, \bar{1}, \bar{1}) \\ &\wedge \forall i < x \; \exists u < S(c) \; \exists w < S(c) \; \bigl( B(c, d, i, u) \wedge B(c, d, S(i), w) \wedge B(c, d, S(S(i)), u + w) \bigr) \\ &\wedge B(c, d, x, y) \Bigr) . \end{aligned} $$
 :::
 
 ::: solution exr:inc-formula-codes

@@ -90,7 +90,7 @@ Theo @ex:ftgt-compositum, $L = \mathbb{Q}(\sqrt 2, \sqrt 3, \sqrt 5)$ có bậc 
 
 Viết $G$ dưới dạng không gian vectơ $\mathbb{F}_2^3$. Một nhóm con chỉ số 2 là hạt nhân của một đồng cấu toàn ánh $G \to \mathbb{Z}/2$, và các đồng cấu này là 7 dạng tuyến tính khác không trên $\mathbb{F}_2^3$. Vậy có 7 nhóm con chỉ số 2, và $L$ có 7 trường con bậc hai. Các số $\sqrt d$ với $d = 2, 3, 5, 6, 10, 15, 30$ là tích của các số $\sqrt 2$, $\sqrt 3$, $\sqrt 5$, nên chúng nằm trong $L$. Không có thương nào của hai số $d$ trong số này là số chính phương, nên bảy trường $\mathbb{Q}(\sqrt d)$ phân biệt, và chúng là tất cả các trường con bậc hai.
 
-Bài kiểm thử `TestExerciseThreeQuadratics` đưa cho `Correspondence` các nghiệm $\pm\sqrt 2, \pm\sqrt 3, \pm\sqrt 5$ và ba phép đổi dấu. Nó tìm ra 16 nhóm con: 1 nhóm cấp 1, 7 nhóm cấp 2, 7 nhóm cấp 4 và 1 nhóm cấp 8. Với 7 nhóm con cấp 4, nó tìm ra các phần tử sinh có đa thức tối tiểu $x^2 + bx + c$. Phần không chính phương của các số $b^2 - 4c$ đúng là 2, 3, 5, 6, 10, 15 và 30.
+Bài kiểm thử `TestExerciseThreeQuadratics` đưa cho `Correspondence` các nghiệm $\pm\sqrt 2, \pm\sqrt 3, \pm\sqrt 5$ và ba phép đổi dấu. Nó tìm ra 16 nhóm con: 1 nhóm cấp 1, 7 nhóm cấp 2, 7 nhóm cấp 4 và 1 nhóm cấp 8. Với 7 nhóm con cấp 4, nó tìm ra các phần tử sinh có đa thức tối tiểu $x^2 + bx + c$. Phần không có ước chính phương của các số $b^2 - 4c$ đúng là 2, 3, 5, 6, 10, 15 và 30.
 :::
 
 ::: solution exr:ftgt-zeta8

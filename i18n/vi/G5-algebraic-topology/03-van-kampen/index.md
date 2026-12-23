@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - tính toán trong tích tự do và tích tự do hỗn hợp, với các từ rút gọn và các phép trình bày;
 - phát biểu định lý Seifert-van Kampen cho một phủ bởi các tập mở, và kiểm tra các giả thiết của nó;
-- tìm nhóm cơ bản của một đồ thị liên thông từ một cây cực đại;
+- tìm nhóm cơ bản của một đồ thị liên thông từ một cây tối đại;
 - tìm nhóm của một không gian dựng từ một đồ thị bằng cách dán các đĩa, và đặc biệt là của mỗi mặt cho bởi một từ;
 - phân biệt các nhóm bằng abel hóa của chúng, bằng tay và bằng gói Go `freegroup`;
 - tính nhóm của phần bù của một đường tròn và của nút ba lá trong $\mathbb{R}^3$.

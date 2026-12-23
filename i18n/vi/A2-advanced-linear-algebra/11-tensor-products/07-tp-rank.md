@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cách nhân ở trường phổ thông nhân hai ma trận $n \times n$ bằng $n^3$ phép nhân và $n^3 - n^2$ phép cộng. Năm 1969 Strassen tìm ra một cách nhân hai ma trận $2 \times 2$ bằng bảy phép nhân thay cho tám, và dùng nó để nhân các ma trận $n \times n$ với khoảng $n^{2.81}$ phép tính [@strassen1969]. Mục này cho thấy phát hiện của ông là một khẳng định về hạng của một tensor có ba thừa số, và mọi chặn cho một hạng như vậy cho một chặn cho chi phí của phép nhân ma trận.
+Cách nhân ở trường phổ thông nhân hai ma trận $n \times n$ bằng $n^3$ phép nhân và $n^3 - n^2$ phép cộng. Năm 1969 Strassen tìm ra một cách nhân hai ma trận $2 \times 2$ bằng bảy phép nhân thay cho tám, và dùng nó để nhân các ma trận $n \times n$ với khoảng $n^{2.81}$ phép tính [@strassen1969]. Mục này cho thấy phát hiện của ông là một khẳng định về hạng của một tensor có ba thừa số, và mọi cận cho một hạng như vậy cho một cận cho chi phí của phép nhân ma trận.
 
 ## Ánh xạ song tuyến tính như tensor
 
@@ -86,16 +86,16 @@ Vì $r \ge m^2$, điều này cho $C(k) \le (1 + sk)\, r^k = (1 + s \log_m n)\, 
 
 Điều này biến một câu hỏi về mọi cỡ $n$ thành một câu hỏi về hạng của các tensor cố định. Hạng của $\langle 2, 2, 2 \rangle$ đúng bằng 7 [@winograd1971]. Hạng của $\langle 3, 3, 3 \rangle$ chưa được biết, và một hạng bằng 21 hoặc nhỏ hơn sẽ vượt qua $\log_2 7$.
 
-Các chặn cho $\omega$ sau năm 1979 dùng các tensor là giới hạn của các tensor có hạng nhỏ, như tensor $t$ của @eq:tp-w-tensor. @fig:tp-omega-bounds cho thấy kỷ lục theo năm. Chặn $\omega < 2.3755$ của Coppersmith và Winograd từ năm 1990 đứng vững hai mươi năm, và chặn $\omega < 2.371552$ là từ năm 2024 [@vassilevskawilliams2024]. Liệu $\omega = 2$ hay không vẫn là câu hỏi mở.
+Các cận cho $\omega$ sau năm 1979 dùng các tensor là giới hạn của các tensor có hạng nhỏ, như tensor $t$ của @eq:tp-w-tensor. @fig:tp-omega-bounds cho thấy kỷ lục theo năm. Cận $\omega < 2.3755$ của Coppersmith và Winograd từ năm 1990 đứng vững hai mươi năm, và cận $\omega < 2.371552$ là từ năm 2024 [@vassilevskawilliams2024]. Liệu $\omega = 2$ hay không vẫn là câu hỏi mở.
 
 ::: figure fig:tp-omega-bounds {fig=a2-tp-omega-bounds width=0.85}
-Các chặn trên cho $\omega$ theo năm công bố, từ $\log_2 7 \approx 2.807$ của Strassen năm 1969 tới $2.371552$ năm 2024. Mỗi chấm là một chặn đã công bố, và đường bậc thang là chặn tốt nhất được biết ở mỗi năm. Cạnh dưới ở mức 2 là chặn dưới, và đường nét đứt ở mức 3 là cách nhân phổ thông. Danh sách các bài báo nằm trong tệp dữ liệu cạnh chương trình vẽ hình.
+Các cận trên cho $\omega$ theo năm công bố, từ $\log_2 7 \approx 2.807$ của Strassen năm 1969 tới $2.371552$ năm 2024. Mỗi chấm là một cận đã công bố, và đường bậc thang là cận tốt nhất được biết ở mỗi năm. Cạnh dưới ở mức 2 là cận dưới, và đường nét đứt ở mức 3 là cách nhân phổ thông. Danh sách các bài báo nằm trong tệp dữ liệu cạnh chương trình vẽ hình.
 :::
 
-Các hằng số ẩn trong những chặn này lớn đến mức các phương pháp đó chỉ có lợi với các ma trận lớn hơn rất nhiều so với mọi máy tính có thể chứa. Phương pháp Strassen là ngoại lệ, và nó phải trả giá về độ chính xác. Sai số làm tròn của nó chỉ bị chặn theo $\|A\|\,\|B\|$, nên một phần tử nhỏ của $AB$ có thể mất hết các chữ số của nó [@higham2002, Chapter 23]. Chương 14 quay lại với sai số của số dấu phẩy động.
+Các hằng số ẩn trong những cận này lớn đến mức các phương pháp đó chỉ có lợi với các ma trận lớn hơn rất nhiều so với mọi máy tính có thể chứa. Phương pháp Strassen là ngoại lệ, và nó phải trả giá về độ chính xác. Sai số làm tròn của nó chỉ bị chặn theo $\|A\|\,\|B\|$, nên một phần tử nhỏ của $AB$ có thể mất hết các chữ số của nó [@higham2002, Chapter 23]. Chương 14 quay lại với sai số của số dấu phẩy động.
 
 ::: check chk:tp-rank
 1. Hãy tính $AB$ với $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$ và $B = \begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}$ bằng bảy tích của @prop:tp-strassen.
-2. Một thuật toán nhân các ma trận $3 \times 3$ bằng 23 phép nhân sẽ cho chặn trên nào cho $\omega$? Nó có tốt hơn $\log_2 7$ không?
+2. Một thuật toán nhân các ma trận $3 \times 3$ bằng 23 phép nhân sẽ cho cận trên nào cho $\omega$? Nó có tốt hơn $\log_2 7$ không?
 3. Vì sao chứng minh của @thm:tp-rank-omega cần cho phép các phần tử của ma trận không giao hoán?
 :::

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Trên đường thẳng $\mathbb{C}$, tập không điểm của các đa thức là các tập hữu hạn và toàn bộ đường thẳng. Trên $\operatorname{Spec} A$, tập không điểm của các phần tử đóng vai trò tương tự. Chúng tạo thành các tập đóng của một tôpô, và ta chỉ cần vài từ ngữ về tôpô.
 
-Một tôpô trên một tập $X$ là một cách chọn các tập con của $X$, gọi là tập đóng, tuân theo ba quy tắc. Các tập $\emptyset$ và $X$ là đóng. Mọi giao của các tập đóng, với số lượng bất kỳ, là đóng. Hợp của hai tập đóng là đóng. Phần bù của các tập đóng là các tập mở. Bao đóng của một tập con $Y$ là giao của mọi tập đóng chứa $Y$, tức là tập đóng nhỏ nhất chứa $Y$. Một tập con $Y$ là trù mật khi bao đóng của nó là $X$. Một ánh xạ $g : X \to X'$ giữa hai không gian như vậy là liên tục khi tạo ảnh ngược của mọi tập đóng là đóng. Một tập con $Y$ của $X$ có tôpô riêng của nó, với các tập đóng là các tập $Y \cap F$ với $F$ đóng trong $X$. Mục 1.8 nối các từ ngữ này với G1.
+Một tôpô trên một tập $X$ là một cách chọn các tập con của $X$, gọi là tập đóng, tuân theo ba quy tắc. Các tập $\emptyset$ và $X$ là đóng. Mọi giao của các tập đóng, với số lượng bất kỳ, là đóng. Hợp của hai tập đóng là đóng. Phần bù của các tập đóng là các tập mở. Bao đóng của một tập con $Y$ là giao của mọi tập đóng chứa $Y$, tức là tập đóng nhỏ nhất chứa $Y$. Một tập con $Y$ là trù mật khi bao đóng của nó là $X$. Một ánh xạ $g : X \to X'$ giữa hai không gian như vậy là liên tục khi nghịch ảnh ngược của mọi tập đóng là đóng. Một tập con $Y$ của $X$ có tôpô riêng của nó, với các tập đóng là các tập $Y \cap F$ với $F$ đóng trong $X$. Mục 1.8 nối các từ ngữ này với G1.
 
 Với một tập con $S$ của một vành $A$, đặt
 $$ V(S) = \{ \mathfrak{p} \in \operatorname{Spec} A : S \subseteq \mathfrak{p} \} , $$ {#eq:prsp-zero-set}
@@ -91,7 +91,7 @@ $$ (\varphi^*)^{-1}(V(I)) = V(\varphi(I)B) , \qquad (\varphi^*)^{-1}(D(f)) = D(\
 :::
 
 ::: proof
-Tạo ảnh ngược của một iđêan nguyên tố là nguyên tố (A4, @exr:rquo-preimage-prime), nên $\varphi^*$ là một ánh xạ giữa các phổ. Với một iđêan nguyên tố $\mathfrak{q}$ của $B$, $I \subseteq \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(I) \subseteq \mathfrak{q}$. Vì $\mathfrak{q}$ là một iđêan, điều này xảy ra đúng khi iđêan $\varphi(I)B$ nằm trong $\mathfrak{q}$. Đó là đẳng thức thứ nhất. Đẳng thức thứ hai suy ra, vì $f \notin \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(f) \notin \mathfrak{q}$. Tạo ảnh ngược của mọi tập đóng là đóng, nên $\varphi^*$ liên tục.
+Nghịch ảnh ngược của một iđêan nguyên tố là nguyên tố (A4, @exr:rquo-preimage-prime), nên $\varphi^*$ là một ánh xạ giữa các phổ. Với một iđêan nguyên tố $\mathfrak{q}$ của $B$, $I \subseteq \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(I) \subseteq \mathfrak{q}$. Vì $\mathfrak{q}$ là một iđêan, điều này xảy ra đúng khi iđêan $\varphi(I)B$ nằm trong $\mathfrak{q}$. Đó là đẳng thức thứ nhất. Đẳng thức thứ hai suy ra, vì $f \notin \varphi^{-1}(\mathfrak{q})$ đúng khi $\varphi(f) \notin \mathfrak{q}$. Nghịch ảnh ngược của mọi tập đóng là đóng, nên $\varphi^*$ liên tục.
 
 Với phần 2, chứng minh của @cor:prsp-radical-primes cho thấy $\mathfrak{q} \mapsto \pi^{-1}(\mathfrak{q})$ là một song ánh từ $\operatorname{Spec}(A/I)$ lên $V(I)$. Nó liên tục theo phần 1. Theo định lý tương ứng, một tập đóng của $\operatorname{Spec}(A/I)$ có dạng $V(J/I)$ với một iđêan $J \supseteq I$. Ảnh của nó là tập các iđêan nguyên tố chứa $J$, tức là $V(J) = V(I) \cap V(J)$. Vậy song ánh này biến các tập đóng thành các tập đóng của $V(I)$, và nó là một phép đồng phôi.
 :::

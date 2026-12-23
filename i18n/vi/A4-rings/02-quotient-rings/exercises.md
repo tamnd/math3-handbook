@@ -52,8 +52,8 @@ Chứng minh @prop:rquo-third-isomorphism. Trước hết chứng minh rằng $J
 ::: exercise exr:rquo-preimage-prime {level=2}
 Cho $\varphi : R \to S$ là một đồng cấu của các vành giao hoán.
 
-1. Chứng minh rằng tạo ảnh của một iđêan nguyên tố của $S$ là một iđêan nguyên tố của $R$.
-2. Chứng minh rằng nếu $\varphi$ là toàn ánh thì tạo ảnh của một iđêan tối đại của $S$ là một iđêan tối đại của $R$.
+1. Chứng minh rằng nghịch ảnh của một iđêan nguyên tố của $S$ là một iđêan nguyên tố của $R$.
+2. Chứng minh rằng nếu $\varphi$ là toàn ánh thì nghịch ảnh của một iđêan tối đại của $S$ là một iđêan tối đại của $R$.
 3. Dùng phần 1 để chứng minh rằng $\{f \in \mathbb{Z}[x] : f(i) \in (2 + i)\}$ là một iđêan nguyên tố của $\mathbb{Z}[x]$.
 :::
 
@@ -82,7 +82,7 @@ Chứng minh rằng iđêan $(2, x)$ của $\mathbb{Z}[x]$ không phải là iđ
 :::
 
 ::: exercise exr:rquo-kronecker {level=4 source=kronecker1887}
-Kronecker dựng nghiệm của các đa thức bằng cách tính toán với đa thức đồng thời modulo một số nguyên tố và modulo một đa thức, mà không có sẵn một trường chứa nghiệm cho trước. Cho $p$ là một số nguyên tố và $f \in \mathbb{Z}[x]$ là một đa thức đơn khởi mà phép rút gọn $\bar f$ modulo $p$ của nó bất khả quy trên $\mathbb{F}_p$, có bậc $n$.
+Kronecker dựng nghiệm của các đa thức bằng cách tính toán với đa thức đồng thời modulo một số nguyên tố và modulo một đa thức, mà không có sẵn một trường chứa nghiệm cho trước. Cho $p$ là một số nguyên tố và $f \in \mathbb{Z}[x]$ là một đa thức monic mà phép rút gọn $\bar f$ modulo $p$ của nó bất khả quy trên $\mathbb{F}_p$, có bậc $n$.
 
 1. Chứng minh rằng $\mathbb{Z}[x]/(p, f) \cong \mathbb{F}_p[x]/(\bar f)$. Suy ra rằng $(p, f)$ là một iđêan tối đại của $\mathbb{Z}[x]$, và thương là một trường có $p^n$ phần tử.
 2. Chứng minh rằng $\mathbb{Z}[i]/(p) \cong \mathbb{F}_p[x]/(x^2 + 1)$.
@@ -95,13 +95,13 @@ Bài tập này tìm các iđêan nguyên tố của $\mathbb{Z}[x]$. Cho $P$ l�
 
 1. Chứng minh rằng $P \cap \mathbb{Z}$ là một iđêan nguyên tố của $\mathbb{Z}$, nên nó là $(0)$ hoặc $(p)$ với một số nguyên tố $p$.
 2. Chứng minh rằng mọi iđêan của $\mathbb{F}_p[x]$ đều là $(g)$ với một $g$ nào đó. Gợi ý: lấy một phần tử khác không có bậc nhỏ nhất và chia cho nó.
-3. Giả sử $P \cap \mathbb{Z} = (p)$. Dùng phần 2, @thm:rquo-correspondence và @prop:rquo-irreducible-maximal để chứng minh rằng $P = (p)$, hoặc $P = (p, f)$ với $f$ đơn khởi và bất khả quy modulo $p$. Những iđêan nào trong số này là tối đại?
+3. Giả sử $P \cap \mathbb{Z} = (p)$. Dùng phần 2, @thm:rquo-correspondence và @prop:rquo-irreducible-maximal để chứng minh rằng $P = (p)$, hoặc $P = (p, f)$ với $f$ monic và bất khả quy modulo $p$. Những iđêan nào trong số này là tối đại?
 4. Giả sử $P \cap \mathbb{Z} = (0)$ và $P \neq (0)$. Chấp nhận sự kiện, từ bổ đề Gauss ở Chương 5, rằng $P = (f)$ với một đa thức $f$ bất khả quy trong $\mathbb{Z}[x]$ và có bậc ít nhất 1. Chứng minh rằng $P$ không tối đại. Gợi ý: tìm một số nguyên tố $p$ sao cho $(p, f)$ là một iđêan thực sự.
 :::
 
 ::: exercise exr:rquo-compute-tables {level=2 compute=true}
-Viết một chương trình nhận một số nguyên tố $p$ và một đa thức đơn khởi $f$ trên $\mathbb{F}_p$, in ra các bảng của phép cộng và phép nhân của $\mathbb{F}_p[x]/(f)$, và kiểm tra xem mọi phần tử khác không có nghịch đảo hay không. Bạn có thể dùng gói `examples/A4/fpoly`.
+Viết một chương trình nhận một số nguyên tố $p$ và một đa thức monic $f$ trên $\mathbb{F}_p$, in ra các bảng của phép cộng và phép nhân của $\mathbb{F}_p[x]/(f)$, và kiểm tra xem mọi phần tử khác không có nghịch đảo hay không. Bạn có thể dùng gói `examples/A4/fpoly`.
 
 1. Chạy nó cho $x^2 + 1$ với $p = 2, 3, 5, 7, 11, 13$. Với những $p$ nào thì thương là một trường? So sánh với @exr:rquo-kronecker.
-2. Chạy nó cho tám đa thức đơn khởi bậc 3 trên $\mathbb{F}_2$. Những đa thức nào cho trường?
+2. Chạy nó cho tám đa thức monic bậc 3 trên $\mathbb{F}_2$. Những đa thức nào cho trường?
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.66pt" height="177.63pt" viewBox="0 0 149.66 177.63">
 <!-- figure s16-cop-opening from figs/S16/s16-cop-figs.py, function opening; fig:cop-opening -->
-<metadata id="m3-figure">{"name": "s16-cop-opening", "source": "figs/S16/s16-cop-figs.py", "function": "opening", "labels": ["fig:cop-opening"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-opening", "source": "figs/S16/s16-cop-figs.py", "function": "opening", "labels": ["fig:cop-opening"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "Grid: x-axis minus 3 to 3, y-axis minus 1 to 6. Shaded triangle with A at 6 on the y-axis, B at minus 2 and C at 3 on the x-axis. H at 1 on the y-axis, G and O on a dashed line rising right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

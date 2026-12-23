@@ -61,7 +61,7 @@ Với $\operatorname{diag}(3, \frac13)$, $W^u(0)$ là trục $x$ và $W^s(0)$ l�
 ::: solution exr:stm-conjugate-sets
 1. Nếu $f^k(x) \to p$ thì $g^k(h(x)) = h(f^k(x)) \to h(p)$ theo tính liên tục của $h$. Chiều ngược lại dùng $h^{-1}$, ánh xạ này liên hợp $g$ với $f$. Kết quả cho các tập không ổn định suy ra từ $h \circ f^{-1} = g^{-1} \circ h$.
 2. $h(f(x, y)) = (2x, \, \frac12 y + x^2 - 4c x^2)$ và $A h(x, y) = (2x, \, \frac12 y - \frac c2 x^2)$. Chúng bằng nhau khi $1 - 4c = -\frac c2$, tức là $c = \frac27$.
-3. Với $A$, $W^s(0)$ là trục $y$ và $W^u(0)$ là trục $x$. Các tạo ảnh của chúng dưới $h$ là $W^s(0) = \{ x = 0 \}$ và $W^u(0) = \{ y = \frac27 x^2 \}$.
+3. Với $A$, $W^s(0)$ là trục $y$ và $W^u(0)$ là trục $x$. Các nghịch ảnh của chúng dưới $h$ là $W^s(0) = \{ x = 0 \}$ và $W^u(0) = \{ y = \frac27 x^2 \}$.
 :::
 
 ::: solution exr:stm-henon-tangents
@@ -179,5 +179,5 @@ theorem stmF_iterate (k : ℕ) (p : ℝ × ℝ) :
 ::: solution exr:stm-perron-paper
 1. Perron nghiên cứu $x' = Bx + g(t, x)$ trong đó $g(t, x)$ nhỏ so với $\lVert x \rVert$ gần $0$, đều theo $t$. Nếu $B$ có $k$ trị riêng với phần thực âm và không có trị riêng nào trên trục ảo, các nghiệm dần tới $0$ tạo thành một họ có $k$ tham số, là các phần ổn định ban đầu.
 2. Ông viết các nghiệm dưới dạng điểm bất động của một phương trình tích phân, phương trình này tích phân phần ổn định theo chiều tiến từ thời điểm ban đầu và phần không ổn định theo chiều lùi từ vô cùng. Đây là @eq:stm-perron-flow, và ông giải nó bằng phương pháp xấp xỉ liên tiếp.
-3. Bước ánh xạ co của @thm:stm-stable-manifold-flows chỉ dùng một chặn cho hằng số Lipschitz của $G$ theo $z$, và đúng khi chặn này đúng đều theo $t$. Kết luận trở thành một tập ổn định phụ thuộc vào thời điểm ban đầu. Với mỗi $t_0$, các nghiệm xuất phát tại thời điểm $t_0$ và dần tới $0$ xuất phát trên đồ thị của một ánh xạ $\psi_{t_0}$ từ $E^s$ vào $E^u$. Bước tính trơn qua ánh xạ thời gian một cần một hệ ôtônôm.
+3. Bước ánh xạ co của @thm:stm-stable-manifold-flows chỉ dùng một cận cho hằng số Lipschitz của $G$ theo $z$, và đúng khi cận này đúng đều theo $t$. Kết luận trở thành một tập ổn định phụ thuộc vào thời điểm ban đầu. Với mỗi $t_0$, các nghiệm xuất phát tại thời điểm $t_0$ và dần tới $0$ xuất phát trên đồ thị của một ánh xạ $\psi_{t_0}$ từ $E^s$ vào $E^u$. Bước tính trơn qua ánh xạ thời gian một cần một hệ ôtônôm.
 :::

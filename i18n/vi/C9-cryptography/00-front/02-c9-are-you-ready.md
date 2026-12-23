@@ -26,7 +26,7 @@ Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. 
 ## Xác suất
 
 8. Một thông điệp $m$ bằng 0 với xác suất 0.7 và bằng 1 với xác suất 0.3. Một bit khóa $k$ độc lập với $m$, và nó bằng 1 với xác suất 0.4. Bạn thấy $c = m \oplus k = 1$. Tìm xác suất để $m = 1$.
-9. Tung một đồng xu cân đối 100 lần, và gọi $X$ là số lần ra mặt ngửa. Bất đẳng thức Chebyshev cho chặn nào đối với $\mathbb{P}(|X - 50| \ge 10)$?
+9. Tung một đồng xu cân đối 100 lần, và gọi $X$ là số lần ra mặt ngửa. Bất đẳng thức Chebyshev cho cận nào đối với $\mathbb{P}(|X - 50| \ge 10)$?
 10. Hai phân phối trên $\{1, 2, 3\}$ có các xác suất $(\frac12, \frac14, \frac14)$ và $(\frac13, \frac13, \frac13)$. Tìm khoảng cách biến phân toàn phần của chúng.
 11. Một thuật toán thành công với xác suất $\frac14$ trong mỗi lần chạy, và các lần chạy độc lập với nhau. Trung bình nó cần bao nhiêu lần chạy cho đến lần thành công đầu tiên? Xác suất để cả 8 lần chạy đầu đều thất bại là bao nhiêu?
 

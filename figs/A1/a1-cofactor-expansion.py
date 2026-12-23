@@ -32,7 +32,11 @@ assert MINORS == [-2, -5, -20]
 assert sum((-1) ** j * A[0][j] * MINORS[j] for j in range(3)) == leibniz(A) == -59
 
 
-@figure("a1-cofactor-expansion", size=(FULL, 1.55), panels=3)
+ALT = ("Three copies of the matrix. Each shades row 1 and one column, column 1, 2 and 3 in turn, with the shared "
+       "corner entry darker. Under them: (a) +2 times minus 2, (b) minus 1 times minus 5, (c) +3 times minus 20.")
+
+
+@figure("a1-cofactor-expansion", size=(FULL, 1.55), panels=3, alt=ALT)
 def expansion(*cs):
     for j, c in enumerate(cs):
         c.view(-0.4, 3.4, -3.3, 0.4)

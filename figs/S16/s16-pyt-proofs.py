@@ -57,7 +57,12 @@ def mid(p, q):
     return (A(p) + A(q)) / 2
 
 
-@figure("s16-pyt-opening", size=(3.0, 1.9))
+ALT_PYT_OPENING = ("A right triangle with a right-angle mark at the bottom left. The left side is labelled 3, the "
+                   "bottom side 4 and the sloping side 5. 12 dots are spaced evenly round it, one at each corner, "
+                   "cutting the sides into 3, 4 and 5 equal pieces.")
+
+
+@figure("s16-pyt-opening", size=(3.0, 1.9), alt=ALT_PYT_OPENING)
 def opening(c):
     C, Aa, B = A((0, 0)), A((4, 0)), A((0, 3))
     assert abs(dist(C, Aa) ** 2 + dist(C, B) ** 2 - dist(Aa, B) ** 2) < TOL
@@ -86,7 +91,12 @@ def right_triangle():
     return Pa, Pb, Pc, Ph
 
 
-@figure("s16-pyt-similar", size=(5.0, 1.6), panels=2, ratios=(1.0, 1.16))
+ALT_PYT_SIMILAR = ("(a) Right triangle ABC on the base AB, right angle at C; AC is b, BC a. A dashed height h from "
+                   "C to H; braces mark q under AH and p under HB. Arcs: blue at A, orange at B. (b) Triangles ACH "
+                   "and CBH apart, right angles at H; the arc at C is orange in ACH, blue in CBH.")
+
+
+@figure("s16-pyt-similar", size=(5.0, 1.6), panels=2, ratios=(1.0, 1.16), alt=ALT_PYT_SIMILAR)
 def similar(a, b):
     Pa, Pb, Pc, Ph = right_triangle()
     # the angle ACH equals the angle B, and the angle HCB equals the angle A
@@ -163,7 +173,13 @@ def euclid_frame(c, P):
         c.point(P[k], k, pos=p)
 
 
-@figure("s16-pyt-euclid", size=(5.0, 2.9), panels=2)
+ALT_PYT_EUCLID = ("(a) Right triangle ABC, hypotenuse AB horizontal, C above. Squares ABDE below, ACFG at the upper "
+                  "left, BCMN at the upper right. A dashed line from C through H on AB to L on ED. Triangles GAB "
+                  "and CAE shaded. (b) Square ACFG and rectangle AHLE in one colour, square BCMN and rectangle HBDL "
+                  "in another.")
+
+
+@figure("s16-pyt-euclid", size=(5.0, 2.9), panels=2, alt=ALT_PYT_EUCLID)
 def euclid(a, b):
     P = euclid_points()
     a.polygon([P["G"], P["A"], P["B"]], fill=tint("series1", 0.75), color="series1")
@@ -176,7 +192,12 @@ def euclid(a, b):
     euclid_frame(b, P)
 
 
-@figure("s16-pyt-garfield", size=(4.6, 2.0), panels=2)
+ALT_PYT_GARFIELD = ("(a) Trapezoid PQVU, P and Q at the bottom, right angles at P and Q, Z on PQ. PU is a, PZ b, ZQ "
+                    "a, QV b; UZ and ZV are c, with a right angle at Z. (b) A square with sides split into a and b; "
+                    "four right triangles at its corners around a tilted square of side c, with a dashed diagonal.")
+
+
+@figure("s16-pyt-garfield", size=(4.6, 2.0), panels=2, alt=ALT_PYT_GARFIELD)
 def garfield(a, b):
     la, lb = 1.5, 2.0
     lc = float(np.hypot(la, lb))

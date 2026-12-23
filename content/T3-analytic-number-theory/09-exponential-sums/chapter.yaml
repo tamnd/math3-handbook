@@ -1,0 +1,5 @@
+title: Exponential sums
+budget: 34
+concepts: [exponential-sum, kusmin-landau-inequality, weyl-differencing, weyl-inequality-sums, van-der-corput-inequality, vaughan-identity, type-i-sum, type-ii-sum, kloosterman-sum]
+figures: [t3-anex-opening, t3-anex-minima, t3-anex-differencing, t3-anex-weyl, t3-anex-exponents, t3-anex-sawtooth, t3-anex-divisor-error, t3-anex-type-sums, t3-anex-kloosterman]
+sources: [titchmarsh1986, davenport2000, iwanieckowalski2004, vaughan1980, weyl1916, vandercorput1921, vandercorput1922]

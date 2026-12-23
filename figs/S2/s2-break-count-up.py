@@ -14,7 +14,11 @@ def X(n):
     return (n - 36) * 0.2
 
 
-@figure("s2-break-count-up", size=(WIDE, 1.3))
+ALT = ("An empty number line with marks at 38, 40, 60 and 62. Three hops go to the right: a small hop +2 from 38 to "
+       "40, a big hop +20 from 40 to 60, and a small hop +2 from 60 to 62.")
+
+
+@figure("s2-break-count-up", size=(WIDE, 1.3), alt=ALT)
 def count_up(c):
     kid(c)
     open_line(c, X(35), X(65))

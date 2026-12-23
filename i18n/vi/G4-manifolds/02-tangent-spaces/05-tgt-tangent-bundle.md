@@ -1,7 +1,7 @@
 ---
 title: Phân thớ tiếp xúc
 source: content/G4-manifolds/02-tangent-spaces/05-tgt-tangent-bundle.md
-source_hash: "0f753c00"
+source_hash: "5ac22154"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,14 +25,14 @@ Cho $M$ là một đa tạp trơn $n$ chiều. Khi đó $TM$ có đúng một t�
 :::
 
 ::: proof
-Ta kiểm tra các điều kiện của bổ đề bản đồ @thm:smf-chart-lemma cho các bản đồ tự nhiên của mọi bản đồ trơn của $M$.
+Ta kiểm tra các điều kiện của bổ đề bản đồ (@thm:smf-chart-lemma) cho các bản đồ tự nhiên của mọi bản đồ trơn của $M$.
 
 1. Mỗi $\tilde{\varphi}$ là đơn ánh, với ảnh mở $\varphi(U) \times \mathbb{R}^n$ trong $\mathbb{R}^{2n}$.
 2. Với hai bản đồ, $\tilde{\varphi}\big( \pi^{-1}(U) \cap \pi^{-1}(V) \big) = \varphi(U \cap V) \times \mathbb{R}^n$, là một tập mở.
 3. Cho $\tau = \psi \circ \varphi^{-1}$ là ánh xạ chuyển của hai bản đồ $(x^i)$ và $(\tilde{x}^j)$. Theo @eq:tgt-change-components, các thành phần thay đổi theo ma trận Jacobi của $\tau$, nên
 $$ \tilde{\psi} \circ \tilde{\varphi}^{-1}(\mathbf{x}, \mathbf{v}) = \big( \tau(\mathbf{x}), \, D\tau(\mathbf{x}) \mathbf{v} \big) . $$ {#eq:tgt-bundle-transition}
 Các phần tử của $D\tau(\mathbf{x})$ trơn theo $\mathbf{x}$, nên ánh xạ này trơn.
-4. $M$ được phủ bởi một họ đếm được các miền bản đồ, vì nó đếm được thứ hai, và các tạo ảnh của chúng phủ $TM$.
+4. $M$ được phủ bởi một họ đếm được các miền bản đồ, vì nó đếm được thứ hai, và các nghịch ảnh của chúng phủ $TM$.
 5. Cho $\xi \ne \eta$ trong $TM$. Nếu $\pi(\xi) = \pi(\eta)$ thì có một miền bản đồ chứa cả hai. Nếu không, vì $M$ Hausdorff nên $\pi(\xi)$ và $\pi(\eta)$ nằm trong hai miền bản đồ rời nhau $U$ và $V$, và khi đó $\pi^{-1}(U)$ và $\pi^{-1}(V)$ rời nhau.
 
 Vậy $TM$ là một đa tạp tôpô $2n$ chiều, và các bản đồ tự nhiên tạo thành một tập bản đồ trơn. Trong bản đồ tự nhiên và $\varphi$, biểu diễn địa phương của $\pi$ là $(\mathbf{x}, \mathbf{v}) \mapsto \mathbf{x}$, một ánh xạ trơn.

@@ -56,19 +56,19 @@ Cho $f \in A[x]$ monic với $f(b) = 0$. Vậy $b$ đại số trên $K$, và $m
 
 ## Trường bậc hai
 
-Cho $d \neq 0, 1$ là một số nguyên không có nhân tử bình phương. Mọi phần tử của $\mathbb{Q}(\sqrt d)$ có dạng $x = r + s\sqrt d$ với $r$ và $s$ hữu tỉ. Số liên hợp của nó là $\bar x = r - s\sqrt d$, còn vết và chuẩn của nó là
+Cho $d \neq 0, 1$ là một số nguyên không có ước chính phương. Mọi phần tử của $\mathbb{Q}(\sqrt d)$ có dạng $x = r + s\sqrt d$ với $r$ và $s$ hữu tỉ. Số liên hợp của nó là $\bar x = r - s\sqrt d$, còn vết và chuẩn của nó là
 $$ t = x + \bar x = 2r , \qquad n = x\bar x = r^2 - ds^2 . $$ {#eq:intx-trace-norm}
 Vậy $x$ là nghiệm của $X^2 - tX + n$. Với $s \neq 0$, đây là đa thức tối tiểu của nó trên $\mathbb{Q}$. Cho đến hết chứng minh của @prop:intx-quadratic, chữ $n$ chỉ chuẩn này, không chỉ một bậc.
 
 ::: proposition prop:intx-quadratic (Số nguyên của trường bậc hai)
-Cho $d \neq 0, 1$ không có nhân tử bình phương. Bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(\sqrt d)$ là
+Cho $d \neq 0, 1$ không có ước chính phương. Bao đóng nguyên của $\mathbb{Z}$ trong $\mathbb{Q}(\sqrt d)$ là
 $$ \mathcal{O} = \begin{cases} \mathbb{Z}[\sqrt d] & \text{nếu } d \equiv 2, 3 \pmod 4, \\ \mathbb{Z}\bigl[\tfrac{1 + \sqrt d}{2}\bigr] & \text{nếu } d \equiv 1 \pmod 4. \end{cases} $$ {#eq:intx-quadratic}
 :::
 
 ::: proof
-Trường hợp $d \equiv 0 \pmod 4$ không xảy ra, vì $d$ không có nhân tử bình phương. Với $d \equiv 1 \pmod 4$, số $(1 + \sqrt d)/2$ có $t = 1$ và $n = (1 - d)/4$, nên nó là nghiệm của đa thức monic hệ số nguyên $X^2 - X + (1 - d)/4$. Số $\sqrt d$ là nghiệm của $X^2 - d$. Vậy vành ở vế phải của @eq:intx-quadratic là nguyên, theo phần 3 của @prop:intx-tower.
+Trường hợp $d \equiv 0 \pmod 4$ không xảy ra, vì $d$ không có ước chính phương. Với $d \equiv 1 \pmod 4$, số $(1 + \sqrt d)/2$ có $t = 1$ và $n = (1 - d)/4$, nên nó là nghiệm của đa thức monic hệ số nguyên $X^2 - X + (1 - d)/4$. Số $\sqrt d$ là nghiệm của $X^2 - d$. Vậy vành ở vế phải của @eq:intx-quadratic là nguyên, theo phần 3 của @prop:intx-tower.
 
-Ngược lại, cho $x = r + s\sqrt d$ nguyên trên $\mathbb{Z}$. Nếu $s = 0$, thì $x$ là một số hữu tỉ nguyên trên $\mathbb{Z}$, nên $x \in \mathbb{Z}$ theo @prop:intx-ufd-normal. Nếu $s \neq 0$, @lem:intx-minpoly cho $t, n \in \mathbb{Z}$. Đặt $w = 2s$, khi đó $4n = t^2 - dw^2$ và $dw^2 \in \mathbb{Z}$. Viết $w = u/v$ dưới dạng tối giản với $v > 0$. Khi đó $v^2$ chia hết $du^2$, nên $v^2$ chia hết $d$, và $v = 1$ vì $d$ không có nhân tử bình phương. Vậy $t, w \in \mathbb{Z}$ với
+Ngược lại, cho $x = r + s\sqrt d$ nguyên trên $\mathbb{Z}$. Nếu $s = 0$, thì $x$ là một số hữu tỉ nguyên trên $\mathbb{Z}$, nên $x \in \mathbb{Z}$ theo @prop:intx-ufd-normal. Nếu $s \neq 0$, @lem:intx-minpoly cho $t, n \in \mathbb{Z}$. Đặt $w = 2s$, khi đó $4n = t^2 - dw^2$ và $dw^2 \in \mathbb{Z}$. Viết $w = u/v$ dưới dạng tối giản với $v > 0$. Khi đó $v^2$ chia hết $du^2$, nên $v^2$ chia hết $d$, và $v = 1$ vì $d$ không có ước chính phương. Vậy $t, w \in \mathbb{Z}$ với
 $$ t^2 \equiv d w^2 \pmod 4 . $$
 Các số chính phương đồng dư với $0$ hoặc $1$ modulo $4$. Nếu $d \equiv 2, 3 \pmod 4$ và $w$ lẻ, thì $t^2 \equiv d$ là không thể. Vậy $w$ chẵn, kéo theo $t$ chẵn, và $x = t/2 + (w/2)\sqrt d \in \mathbb{Z}[\sqrt d]$. Nếu $d \equiv 1 \pmod 4$, thì $t^2 \equiv w^2$, nên $t \equiv w \pmod 2$, và
 $$ x = \frac{t + w\sqrt d}{2} = \frac{t - w}{2} + w \cdot \frac{1 + \sqrt d}{2} \in \mathbb{Z}\Bigl[\frac{1 + \sqrt d}{2}\Bigr] . $$

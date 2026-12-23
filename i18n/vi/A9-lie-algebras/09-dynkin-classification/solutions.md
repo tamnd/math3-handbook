@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A9-lie-algebras/09-dynkin-classification/solutions.md
-source_hash: "2b023822"
+source_hash: "72008e18"
 translator: agent
 reviewed_by: ""
 ---
@@ -243,13 +243,13 @@ Cho $I \neq 0$ là một iđêan. Nó là một tổng các không gian trọng 
 
 ::: solution exr:dynk-gabriel
 1. Cho $K_1 = \ker f$ và $K_2 = \ker(g \circ f)$. Khi đó $K_1 \subseteq K_2$. Chọn $A$ và $B$ với $K_2 = K_1 \oplus A$ và $V_1 = K_2 \oplus B$. Ánh xạ $f$ đơn ánh trên $A \oplus B$, và $f(A) \subseteq \ker g$. Nếu $b \in B$ và $g(f(b)) = 0$, thì $b \in K_2$ và $b = 0$. Vậy $g$ đơn ánh trên $f(B)$, và $f(B) \cap \ker g = 0$. Chọn $C$ với $\ker g = f(A) \oplus C$ và $D$ với $V_2 = \ker g \oplus f(B) \oplus D$. Khi đó $g$ đơn ánh trên $f(B) \oplus D$. Chọn $F$ với $V_3 = g(f(B)) \oplus g(D) \oplus F$. Vậy biểu diễn là tổng trực tiếp của sáu biểu diễn
-$$ K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \quad 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . $$
+$$ \begin{gathered} K_1 \to 0 \to 0, \quad A \to f(A) \to 0, \quad B \to f(B) \to g(f(B)), \\ 0 \to C \to 0, \quad 0 \to D \to g(D), \quad 0 \to 0 \to F . \end{gathered} $$
 Mọi ánh xạ trong đó mà không bắt buộc phải là $0$ là các đẳng cấu. Một cơ sở của $K_1$, $A$, $B$, $C$, $D$ hoặc $F$ tách mỗi biểu diễn này thành các bản sao của một biểu diễn trong bảng.
 
 2. Trong mỗi biểu diễn trong sáu biểu diễn ấy các không gian có số chiều $0$ hoặc $1$. Giả sử một biểu diễn trong đó là một tổng trực tiếp của hai biểu diễn. Khi đó mỗi đỉnh có không gian $k$ thuộc về một trong hai hạng tử. Nếu hai đỉnh như vậy được nối, thì ánh xạ giữa chúng khác $0$, nên chúng thuộc về cùng một hạng tử. Các đỉnh có không gian $k$ nối tiếp nhau không có chỗ trống. Vậy mọi đỉnh ấy thuộc về một hạng tử, và hạng tử kia là $0$. Các nghiệm dương của $A_3$ là $\varepsilon_i - \varepsilon_j = \alpha_i + \dots + \alpha_{j-1}$ với $i < j \leq 4$. Các hệ số của chúng là sáu vectơ số chiều.
 
 3. Bây giờ cho $f \colon V_1 \to V_2$ và $g \colon V_3 \to V_2$. Đặt $P = f(V_1)$, $Q = g(V_3)$ và $J = P \cap Q$. Chọn $P'$, $Q'$ và $R$ với $P = J \oplus P'$, $Q = J \oplus Q'$ và $V_2 = J \oplus P' \oplus Q' \oplus R$. Chọn trong $V_1$ một phần bù của $\ker f$. Ánh xạ $f$ gửi nó đẳng cấu lên $J \oplus P'$, nên nó là $A_1 \oplus A_2$ với $f(A_1) = J$ và $f(A_2) = P'$. Tương tự $V_3 = \ker g \oplus B_1 \oplus B_2$ với $g(B_1) = J$ và $g(B_2) = Q'$. Vậy biểu diễn là tổng của
-$$ \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \quad A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . $$
+$$ \begin{gathered} \ker f \to 0 \leftarrow 0, \quad 0 \to 0 \leftarrow \ker g, \quad 0 \to R \leftarrow 0, \\ A_2 \to P' \leftarrow 0, \quad 0 \to Q' \leftarrow B_2, \quad A_1 \to J \leftarrow B_1 . \end{gathered} $$
 Mọi ánh xạ là đẳng cấu ở những nơi cả hai không gian khác $0$. Trong biểu diễn cuối cùng ta lấy một cơ sở của $J$ và các nghịch ảnh của nó trong $A_1$ và $B_1$. Ta được các bản sao của sáu biểu diễn có các vectơ số chiều của bảng. Chúng không phân tích được theo lập luận của phần 2.
 :::
 

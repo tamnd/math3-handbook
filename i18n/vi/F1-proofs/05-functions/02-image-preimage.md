@@ -1,7 +1,7 @@
 ---
 title: Ảnh và nghịch ảnh
 source: content/F1-proofs/05-functions/02-image-preimage.md
-source_hash: "a53c9c03"
+source_hash: "aec5ac56"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Cho $f \colon A \to B$ và cho $T$, $U$ là các tập con của $B$. Khi đó
 
 ::: proof
 Ta chứng minh phần 1 bằng một chuỗi phép tương đương, như ở @sec:set-algebra. Với mỗi $a \in A$,
-$$ a \in f^{-1}(T \cup U) \iff f(a) \in T \cup U \iff f(a) \in T \text{ hoặc } f(a) \in U \iff a \in f^{-1}(T) \text{ hoặc } a \in f^{-1}(U) . $$
+$$ \begin{aligned} a \in f^{-1}(T \cup U) &\iff f(a) \in T \cup U \iff f(a) \in T \text{ hoặc } f(a) \in U \\ &\iff a \in f^{-1}(T) \text{ hoặc } a \in f^{-1}(U) . \end{aligned} $$
 Phát biểu cuối nói rằng $a \in f^{-1}(T) \cup f^{-1}(U)$. Vậy hai tập có cùng các phần tử. Phần 2 chứng minh y như vậy, với “và” thay cho “hoặc”. Với phần 3, $a \in f^{-1}(B \setminus T)$ nghĩa là $f(a) \notin T$, tức là $a \notin f^{-1}(T)$. Với phần 4, lấy $a \in f^{-1}(T)$. Khi đó $f(a) \in T \subseteq U$, nên $a \in f^{-1}(U)$.
 :::
 

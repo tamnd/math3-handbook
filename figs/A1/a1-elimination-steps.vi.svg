@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="154.01pt" viewBox="0 0 377.49 154.01">
 <!-- figure a1-elimination-steps from figs/A1/a1-elimination-steps.py, function elimination_steps; fig:elimination-steps -->
-<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "9504f1946ee75fd260954e4d074c1cdc58c2e8021963c82e825ef6583782d07a"}</metadata>
+<metadata id="m3-figure">{"name": "a1-elimination-steps", "source": "figs/A1/a1-elimination-steps.py", "function": "elimination_steps", "labels": ["fig:elimination-steps"], "sha256": "d8aa68dececf2923e8a7b0acaccf6167c0b9d647649ccf7005c70e6fac6d53a3", "alt": "Ba hình hộp có các trục nhỏ, mỗi hộp có ba mặt phẳng đi qua một chấm, một mặt tô màu và hai mặt xám. (a) Các mặt phẳng nghiêng theo những hướng khác nhau. (b) đã khử cột 1: hai mặt xám chạy dọc phương x, một mặt gần như dựng đứng, một mặt gần như nằm ngang. (c) dạng bậc thang: mặt dựng đứng đã chuyển thành nằm ngang."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

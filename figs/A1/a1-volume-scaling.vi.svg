@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="146.2pt" viewBox="0 0 378.1 146.2">
 <!-- figure a1-volume-scaling from figs/A1/a1-volume-scaling.py, function scaling; fig:volume-scaling -->
-<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "d689dd2de6d0d9ac286873c259e82d5c332bdd46b52f59104834d7910d14fcff"}</metadata>
+<metadata id="m3-figure">{"name": "a1-volume-scaling", "source": "figs/A1/a1-volume-scaling.py", "function": "scaling", "labels": ["fig:volume-scaling"], "sha256": "cf09ef0391535d6038a60668d94e1a7c323f02cbe2fc13d36f6375e4cc1e0f51", "alt": "(a) Lưới ô vuông, hình tròn đơn vị tô màu tâm ở gốc tọa độ, và một ô vuông đơn vị màu xám ghi 1 ở phần tư trên bên phải. (b) Lưới xiên, một hình elip nghiêng tô màu tâm ở gốc tọa độ, và một hình bình hành xám ghi 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

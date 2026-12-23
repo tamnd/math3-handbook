@@ -16,7 +16,7 @@ Phần (a) của hình vẽ phát biểu này bằng ba mũi tên. Mũi tên $S 
 
 ## Vành đa thức
 
-Cho $R = \mathbb{Z}$, cho $S = \mathbb{Z}/7$, cho $\psi \colon \mathbb{Z} \to \mathbb{Z}/7$ là phép rút gọn modulo $7$, và cho $s = 3$. A4 đã chứng minh rằng có đúng một đồng cấu vành $\Phi \colon \mathbb{Z}[x] \to \mathbb{Z}/7$ trùng với $\psi$ trên các hằng số và biến $x$ thành $3$ (A4, @prop:pring-universal). Đó là phép thế giá trị tại $3$, theo sau là phép rút gọn:
+Cho $R = \mathbb{Z}$, cho $S = \mathbb{Z}/7$, cho $\psi \colon \mathbb{Z} \to \mathbb{Z}/7$ là phép rút gọn modulo $7$, và cho $s = 3$. A4 đã chứng minh rằng có đúng một đồng cấu vành $\Phi \colon \mathbb{Z}[x] \to \mathbb{Z}/7$ trùng với $\psi$ trên các hằng số và biến $x$ thành $3$ (A4, @prop:pring-universal). Đó là phép lấy giá trị tại $3$, theo sau là phép rút gọn:
 $$ \Phi(x^2 + 1) = 3^2 + 1 = 10 = 3 \text{ trong } \mathbb{Z}/7 . $$
 Một lần nữa giá trị là bắt buộc. Một đồng cấu vành bảo toàn tổng và tích, nên giá trị của nó tại $a_0 + a_1 x + \dots + a_m x^m$ được xác định ngay khi biết các giá trị của nó tại các hằng số và tại $x$. Phần (b) vẽ phát biểu này thành một tam giác, với phép nhúng $\mathbb{Z} \to \mathbb{Z}[x]$, đồng cấu $\psi$ cho trước và $\Phi$ nét đứt.
 

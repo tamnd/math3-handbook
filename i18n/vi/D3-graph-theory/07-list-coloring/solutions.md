@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:lcol-voigt
 1. Lấy $w = 1$, $x_1 = a$, $x_2 = 3$, $x_3 = b$, $y_1 = 5$, $y_2 = 6$ và $y_3 = 2$. Đỉnh $x_1$ kề với $u$, đỉnh lúc này mang màu $b$, nên nó có thể nhận $a$. Tương tự, $x_3$ có thể nhận $b$.
-2. Nếu không có cạnh đó, $u$ và $v$ có thể nhận cùng một màu. Không có bộ phận nào được dựng cho một cặp như vậy, và khi đó mọi bộ phận đều có cách tô màu.
+2. Nếu không có cạnh đó, $u$ và $v$ có thể nhận cùng một màu. Không có khối ghép nào được dựng cho một cặp như vậy, và khi đó mọi khối ghép đều có cách tô màu.
 3. Định hướng chu trình 4 đỉnh theo vòng. Mỗi đỉnh có bậc ra 1. Các đồ thị con Euler là tập rỗng và toàn bộ chu trình, cả hai đều chẵn, và không có cái nào lẻ. Vậy danh sách cỡ 2 là đủ.
 :::
 
@@ -98,7 +98,7 @@ Bài báo chứng minh khẳng định của @thm:lcol-thomassen với cùng hai
 :::
 
 ::: solution exr:lcol-voigt-paper
-Đồ thị của Voigt có 238 đỉnh, còn $H$ có 86 đỉnh. Cả hai đều ép một cặp màu xấu lên một vài đỉnh và gắn vào một bộ phận thất bại với cặp màu đó.
+Đồ thị của Voigt có 238 đỉnh, còn $H$ có 86 đỉnh. Cả hai đều ép một cặp màu xấu lên một vài đỉnh và gắn vào một khối ghép thất bại với cặp màu đó.
 :::
 
 ::: solution exr:lcol-galvin-paper

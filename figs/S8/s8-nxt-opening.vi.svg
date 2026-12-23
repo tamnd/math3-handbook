@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="25.72pt" viewBox="0 0 377.57 25.72">
 <!-- figure s8-nxt-opening from figs/S8/s8-nxt-beads.py, function opening; fig:nxt-opening -->
-<metadata id="m3-figure">{"name": "s8-nxt-opening", "source": "figs/S8/s8-nxt-beads.py", "function": "opening", "labels": ["fig:nxt-opening"], "sha256": "dbc15270287e3ab2bdb2930098cb033b9c43fe162e3eee0a6c6569f97d9a076b"}</metadata>
+<metadata id="m3-figure">{"name": "s8-nxt-opening", "source": "figs/S8/s8-nxt-beads.py", "function": "opening", "labels": ["fig:nxt-opening"], "sha256": "395339fdb04f0264e57f5eaabda8844f2eb514f4ac1704488b434fedf3b0a284", "alt": "Một sợi dây có 11 hạt xếp thành hàng, theo thứ tự tím, tím, trắng, cứ lặp lại như thế, cuối cùng là hai hạt tím. Sau đó là một vòng tròn nét đứt có dấu chấm hỏi, và sợi dây tiếp tục bằng một đường nét đứt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

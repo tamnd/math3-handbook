@@ -11,7 +11,12 @@ S = 0.0118
 N = 430
 
 
-@figure("s2-count-line-1000", size=(FULL, 1.85))
+ALT = ("Top: a number line from 0 to 1000 with a tick at each hundred and a dot at 430. Bottom: dashed lines open "
+       "out the part from 400 to 500 into a long line with a tick at each ten, 400, 410, up to 500, and a dot at "
+       "430.")
+
+
+@figure("s2-count-line-1000", size=(FULL, 1.85), alt=ALT)
 def zoom(c):
     kid(c)
     top = line_with_ticks(c, 0, 1000, S, 100, y=2.2, size="footnotesize")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.93pt" height="108.37pt" viewBox="0 0 237.93 108.37">
 <!-- figure s3-bts-tens from figs/S3/s3-bts-tens.py, function tens; fig:bts-tens -->
-<metadata id="m3-figure">{"name": "s3-bts-tens", "source": "figs/S3/s3-bts-tens.py", "function": "tens", "labels": ["fig:bts-tens"], "sha256": "6aaf320844dd1746e2b4ff8bc22f816e41b31f67d412b8fdbce1259fe62fbd4b"}</metadata>
+<metadata id="m3-figure">{"name": "s3-bts-tens", "source": "figs/S3/s3-bts-tens.py", "function": "tens", "labels": ["fig:bts-tens"], "sha256": "4a9e7ef472e4332f43446cc539eb09d39e7bb13138d3d10e9badd41749ed4698", "alt": "Three frames side by side, each with 4 upright rods of ten, and the number 40 under each frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

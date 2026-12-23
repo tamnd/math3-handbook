@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Con lắc @eq:exu-pendulum, $x_1' = x_2$, $x_2' = -\sin x_1$, không có nghiệm biểu diễn được bằng các hàm sơ cấp. Dù vậy, ta vẫn thấy được vị trí thấp nhất của nó là ổn định. Năng lượng $E(\mathbf{x}) = \frac12 x_2^2 + 1 - \cos x_1$ không đổi dọc theo mỗi nghiệm, vì
 $$ \frac{d}{dt} E(\mathbf{x}(t)) = x_2 x_2' + \sin x_1 \, x_1' = -x_2 \sin x_1 + x_2 \sin x_1 = 0 . $$
-Gần gốc tọa độ, $E$ dương trừ tại $\mathbf{0}$, và các đường mức nhỏ của nó là các đường cong kín bao quanh $\mathbf{0}$. Một nghiệm xuất phát trên một đường mức nhỏ ở lại trên đường mức đó, nên nó ở gần $\mathbf{0}$. Ý tưởng của Lyapunov là giữ lại lập luận này và bỏ phần vật lý đi. Mọi hàm có cực tiểu chặt tại điểm cân bằng và không tăng dọc theo các nghiệm đều làm được cùng việc đó.
+Gần gốc tọa độ, $E$ dương trừ tại $\mathbf{0}$, và các đường mức nhỏ của nó là các đường cong kín bao quanh $\mathbf{0}$. Một nghiệm xuất phát trên một đường mức nhỏ ở lại trên đường mức đó, nên nó ở gần $\mathbf{0}$. Ý tưởng của Lyapunov là giữ lại lập luận này và bỏ phần vật lý đi. Mọi hàm có cực tiểu ngặt tại điểm cân bằng và không tăng dọc theo các nghiệm đều làm được cùng việc đó.
 
 ## Đạo hàm dọc theo các nghiệm
 
@@ -44,7 +44,7 @@ Cho $\mathbf{p}$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\
 ::: lean def:lyap-function
 :::
 
-Điều kiện 1 nói rằng $V$ có một cực tiểu chặt tại $\mathbf{p}$ với giá trị $0$. Một hàm có cực tiểu chặt tại $\mathbf{p}$ trở thành một hàm $V$ như vậy khi ta trừ đi giá trị của nó tại $\mathbf{p}$, và $\dot V$ không thay đổi.
+Điều kiện 1 nói rằng $V$ có một cực tiểu ngặt tại $\mathbf{p}$ với giá trị $0$. Một hàm có cực tiểu ngặt tại $\mathbf{p}$ trở thành một hàm $V$ như vậy khi ta trừ đi giá trị của nó tại $\mathbf{p}$, và $\dot V$ không thay đổi.
 
 ::: theorem thm:lyap-stability (Định lý ổn định Lyapunov)
 Cho $\mathbf{f}$ thuộc lớp $C^1$ trên tập mở $W \subseteq \mathbb{R}^n$, và cho $\mathbf{p} \in W$ là một điểm cân bằng của $\mathbf{x}' = \mathbf{f}(\mathbf{x})$. Nếu $\mathbf{f}$ có một hàm Lyapunov tại $\mathbf{p}$, thì $\mathbf{p}$ là một điểm cân bằng ổn định.

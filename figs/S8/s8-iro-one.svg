@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="87.41pt" viewBox="0 0 377.76 87.41">
 <!-- figure s8-iro-one from figs/S8/s8-iro-machines.py, function one; fig:iro-one -->
-<metadata id="m3-figure">{"name": "s8-iro-one", "source": "figs/S8/s8-iro-machines.py", "function": "one", "labels": ["fig:iro-one"], "sha256": "f30089c393e1ef4ca3b8657dfe7623e194a7f833202e6e486dddc948433841af"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-one", "source": "figs/S8/s8-iro-machines.py", "function": "one", "labels": ["fig:iro-one"], "sha256": "850cffc1ff3a6cef474136ddf940fd50f920697d7d840b8f5e4b6c39b8aaaea7", "alt": "Two number machines side by side, each with an arrow in on the left and an arrow out on the right. (a) The machine shows times 4: 5 goes in and 20 comes out. (b) The machine shows +7: 5 goes in and 12 comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

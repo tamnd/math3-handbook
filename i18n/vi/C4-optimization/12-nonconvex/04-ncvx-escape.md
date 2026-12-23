@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Trên @eq:ncvx-saddle, phương pháp hạ gradient từ một điểm xuất phát ngẫu nhiên đã đến được một điểm cực tiểu. Mục này phát biểu định lý tổng quát, đưa ra một phương pháp thoát khỏi điểm yên ngựa trong một số bước bị chặn, và chỉ ra rằng điểm yên ngựa hút phương pháp Newton.
 
-## Điểm xuất phát ngẫu nhiên tránh được yên ngựa chặt
+## Điểm xuất phát ngẫu nhiên tránh được yên ngựa ngặt
 
 J. D. Lee, M. Simchowitz, M. I. Jordan và B. Recht đã chứng minh điều này năm 2016 [@lee2016].
 
-::: theorem thm:ncvx-saddle-measure-zero (Phương pháp hạ gradient tránh được yên ngựa chặt)
-Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$ với gradient L-Lipschitz, và cho $0 < t < 1/L$. Cho $x^*$ là một điểm yên ngựa chặt của $f$. Tập các điểm xuất phát $x_0$ mà từ đó phương pháp hạ gradient với bước $t$ hội tụ về $x^*$ có độ đo Lebesgue không. Nếu các điểm tới hạn của $f$ là cô lập, thì với một điểm xuất phát được chọn ngẫu nhiên theo một mật độ xác suất, các điểm lặp hội tụ về một điểm yên ngựa chặt với xác suất $0$.
+::: theorem thm:ncvx-saddle-measure-zero (Phương pháp hạ gradient tránh được yên ngựa ngặt)
+Cho $f \colon \mathbb{R}^n \to \mathbb{R}$ thuộc lớp $C^2$ với gradient L-Lipschitz, và cho $0 < t < 1/L$. Cho $x^*$ là một điểm yên ngựa ngặt của $f$. Tập các điểm xuất phát $x_0$ mà từ đó phương pháp hạ gradient với bước $t$ hội tụ về $x^*$ có độ đo Lebesgue không. Nếu các điểm tới hạn của $f$ là cô lập, thì với một điểm xuất phát được chọn ngẫu nhiên theo một mật độ xác suất, các điểm lặp hội tụ về một điểm yên ngựa ngặt với xác suất $0$.
 :::
 
 Kế hoạch chứng minh gồm ba bước, với ánh xạ $g(x) = x - t \nabla f(x)$ của một bước.
@@ -77,7 +77,7 @@ $$ O \Big( \frac{L \big( f(x_0) - f_{\inf} \big)}{\varepsilon^2} \log^4 \Big( \f
 bước.
 :::
 
-Sai khác một thừa số logarit, đây là số bước của @thm:ncvx-gd-stationary, vốn chỉ hứa hẹn một gradient nhỏ, và số chiều chỉ xuất hiện qua thừa số logarit.
+Sai khác một thừa số lôgarit, đây là số bước của @thm:ncvx-gd-stationary, vốn chỉ hứa hẹn một gradient nhỏ, và số chiều chỉ xuất hiện qua thừa số lôgarit.
 
 ## Phương pháp Newton đi đến điểm yên ngựa
 

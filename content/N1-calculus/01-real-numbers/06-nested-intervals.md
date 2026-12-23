@@ -8,7 +8,7 @@ Bisection traps $\sqrt{2}$ in shorter and shorter intervals, each inside the one
 
 ::: definition def:reals-interval (Interval)
 Let $a \le b$ be real numbers. The bounded **interval** sets with ends $a$ and $b$ are
-$$ [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \quad [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . $$
+$$ \begin{gathered} [a, b] = \{ x : a \le x \le b \}, \quad (a, b) = \{ x : a < x < b \}, \\[4pt] [a, b) = \{ x : a \le x < b \}, \quad (a, b] = \{ x : a < x \le b \} . \end{gathered} $$
 The first is closed, the second is open, and the length of each is $b - a$. The unbounded intervals are the rays
 $$ [a, \infty) = \{ x : x \ge a \}, \quad (a, \infty) = \{ x : x > a \}, \quad (-\infty, b] = \{ x : x \le b \}, \quad (-\infty, b) = \{ x : x < b \}, $$
 and $(-\infty, \infty) = \mathbb{R}$.

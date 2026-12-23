@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.29pt" height="112.89pt" viewBox="0 0 310.29 112.89">
 <!-- figure s16-cns-arithmetic from figs/S16/s16-cns-figs.py, function arithmetic; fig:cns-arithmetic -->
-<metadata id="m3-figure">{"name": "s16-cns-arithmetic", "source": "figs/S16/s16-cns-figs.py", "function": "arithmetic", "labels": ["fig:cns-arithmetic"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-arithmetic", "source": "figs/S16/s16-cns-figs.py", "function": "arithmetic", "labels": ["fig:cns-arithmetic"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Các tia gốc O qua A, B và qua C, X; AC và BX được vẽ. Nhãn: OX bằng bc chia a. (b) Nửa đường tròn trên AB; AH ghi a, HB ghi 1; HC, ghi căn bậc hai của a, vuông góc với AB; CA, CB được vẽ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,7 +44,12 @@ def ext(c, p, q, a=0.15, b=0.15, **kw):
 T = (P(0.9, 1.6), P(0, 0), P(2.4, 0))   # A, B, C
 
 
-@figure("s16-pgm-midpoint", size=(4.4, 1.7), panels=2)
+ALT_PGM_MIDPOINT = ("(a) Triangle ABC, A at the top, with M on AB and N on AC; one tick on AM and MB, two on AN and "
+                    "NC; segment MN. (b) MN is extended past N to P, with three ticks on MN and NP. Triangles AMN "
+                    "and NCP are shaded; segment CP and a dashed segment MC.")
+
+
+@figure("s16-pgm-midpoint", size=(4.4, 1.7), panels=2, alt=ALT_PGM_MIDPOINT)
 def midpoint(a, b):
     A, B, C = T
     M, N = mid(A, B), mid(A, C)
@@ -77,7 +82,12 @@ def midpoint(a, b):
     check("CP = MB", dist(C, Pt), dist(M, B))
 
 
-@figure("s16-pgm-intercepts", size=(3.2, 2.0))
+ALT_PGM_INTERCEPTS = ("Three parallel lines l1, l2, l3, one above the other. Line t at the left crosses them at A1, "
+                      "A2, A3, one tick on each piece. Line s at the right crosses them at B1, B2, B3, two ticks on "
+                      "each piece. Segment A1B3 crosses l2 at X.")
+
+
+@figure("s16-pgm-intercepts", size=(3.2, 2.0), alt=ALT_PGM_INTERCEPTS)
 def intercepts(c):
     d = P(1.0, 0.25)                         # the direction of the parallel lines
     A1, A2, A3 = P(0.3, 1.8), P(0.6, 0.95), P(0.9, 0.1)
@@ -107,7 +117,12 @@ def intercepts(c):
     check("A1X = XB3", dist(A1, X), dist(X, B3))
 
 
-@figure("s16-pgm-divide", size=(3.0, 1.5))
+ALT_PGM_DIVIDE = ("A horizontal segment AB. A ray from A rises to the right through P1, P2, P3, one tick on each "
+                  "step. Segment P3B is solid; dashed segments from P2 and P1, in the same direction, meet AB at Q2 "
+                  "and Q1.")
+
+
+@figure("s16-pgm-divide", size=(3.0, 1.5), alt=ALT_PGM_DIVIDE)
 def divide(c):
     A, B = P(0, 0), P(2.7, 0)
     u = P(0.62, 0.38)
@@ -135,7 +150,12 @@ def divide(c):
     check("Q1Q2 = AB/3", dist(Qs[0], Qs[1]), dist(A, B) / 3)
 
 
-@figure("s16-pgm-varignon", size=(2.8, 1.8))
+ALT_PGM_VARIGNON = ("A convex quadrilateral ABCD, A at the bottom left, the letters going anticlockwise. The "
+                    "midpoints P, Q, R, S of AB, BC, CD, DA form a shaded quadrilateral PQRS. The dashed diagonal "
+                    "AC crosses it.")
+
+
+@figure("s16-pgm-varignon", size=(2.8, 1.8), alt=ALT_PGM_VARIGNON)
 def varignon(c):
     A, B, C, D = P(0, 0), P(2.4, 0.2), P(2.0, 1.6), P(0.3, 1.2)
     M = [mid(A, B), mid(B, C), mid(C, D), mid(D, A)]
@@ -151,7 +171,12 @@ def varignon(c):
     check("SR = AC/2", dist(M[3], M[2]), dist(A, C) / 2)
 
 
-@figure("s16-pgm-exercises", size=(5.3, 1.6), panels=3)
+ALT_PGM_EXERCISES = ("(a) Triangle ABC: M on BC with one tick on BM and MC; the median AM with P halfway, two "
+                     "ticks; the line BP meets AC at Q. (b) Square ABCD with E, F, G, H on its sides, one tick on "
+                     "AE, BF, CG, DH; EFGH shaded. (c) A quadrilateral with dashed diagonals and the shaded PKRL.")
+
+
+@figure("s16-pgm-exercises", size=(5.3, 1.6), panels=3, alt=ALT_PGM_EXERCISES)
 def exercises(a, b, c):
     A, B, C = P(0.6, 1.5), P(0, 0), P(2.0, 0)
     M = mid(B, C)

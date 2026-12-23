@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-graph-uneven.py in Vietnamese.
 'apple': 'táo'
 'banana': 'chuối'
+alt:
+  s2-graph-uneven: Hai hàng quả, không có lưới ô. Hàng táo có 5 quả táo đặt cách xa nhau, trải hết chiều ngang. Hàng chuối ở dưới có 6 quả chuối xếp sát nhau, và kết thúc sớm hơn nhiều so với hàng táo.

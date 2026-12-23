@@ -54,23 +54,23 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \operatorname{disc}(e_1v_1, \dots, e_n
 vì $v_1, \dots, v_n$ là một cơ sở nguyên. Với phát biểu cuối cùng, hãy lấy $w_i = a^{i-1}$.
 :::
 
-::: corollary cor:nrmd-squarefree (Biệt thức không có nhân tử bình phương)
-Cho $w_1, \dots, w_n$ là một cơ sở của $K$ gồm các số nguyên của $K$. Nếu $\operatorname{disc}(w_1, \dots, w_n)$ không có nhân tử bình phương, thì $w_1, \dots, w_n$ là một cơ sở nguyên. Tổng quát hơn, bình phương chỉ số của dàn của nó chia hết $\operatorname{disc}(w_1, \dots, w_n)$.
+::: corollary cor:nrmd-squarefree (Biệt thức không có ước chính phương)
+Cho $w_1, \dots, w_n$ là một cơ sở của $K$ gồm các số nguyên của $K$. Nếu $\operatorname{disc}(w_1, \dots, w_n)$ không có ước chính phương, thì $w_1, \dots, w_n$ là một cơ sở nguyên. Tổng quát hơn, bình phương chỉ số của dàn của nó chia hết $\operatorname{disc}(w_1, \dots, w_n)$.
 :::
 
 ::: proof
-Phát biểu thứ hai là @eq:nrmd-index. Nếu biệt thức không có nhân tử bình phương, thì ước chính phương duy nhất của nó là $1$, nên chỉ số bằng $1$.
+Phát biểu thứ hai là @eq:nrmd-index. Nếu biệt thức không có ước chính phương lớn hơn 1, thì ước chính phương duy nhất của nó là $1$, nên chỉ số bằng $1$.
 :::
 
 ::: example ex:nrmd-squarefree (Hai vành đầy đủ)
-Với một nghiệm $a$ của $x^3 - x - 1$, biệt thức $-23$ không có nhân tử bình phương. Vậy $1, a, a^2$ là một cơ sở nguyên của $\mathbb{Q}(a)$, và $d_K = -23$. Với một nghiệm $a$ của $x^5 - x - 1$, biệt thức là $2869 = 19 \cdot 151$. Vậy $\mathcal{O}_K = \mathbb{Z}[a]$, và $d_K = 2869$. Không phải kiểm tra số nguyên nào.
+Với một nghiệm $a$ của $x^3 - x - 1$, biệt thức $-23$ không có ước chính phương. Vậy $1, a, a^2$ là một cơ sở nguyên của $\mathbb{Q}(a)$, và $d_K = -23$. Với một nghiệm $a$ của $x^5 - x - 1$, biệt thức là $2869 = 19 \cdot 151$. Vậy $\mathcal{O}_K = \mathbb{Z}[a]$, và $d_K = 2869$. Không phải kiểm tra số nguyên nào.
 
-Điều kiện này là đủ, nhưng không cần. Biệt thức $-4$ của $\mathbb{Z}[i]$ có nhân tử bình phương, vậy mà $\mathbb{Z}[i]$ là vành các số nguyên của $\mathbb{Q}(i)$.
+Điều kiện này là đủ, nhưng không cần. Biệt thức $-4$ của $\mathbb{Z}[i]$ có ước chính phương lớn hơn 1, vậy mà $\mathbb{Z}[i]$ là vành các số nguyên của $\mathbb{Q}(i)$.
 :::
 
 Định lý giới hạn những gì có thể bị thiếu. Với $\mathbb{Z}[\sqrt[3]{10}]$ ta có $2700 = 2^2 \cdot 3^3 \cdot 5^2$, nên chỉ số chia hết $2 \cdot 3 \cdot 5 = 30$. Số nguyên $b$ cho thấy nó là một bội của $3$. Mục tiếp theo loại trừ các số nguyên tố $2$ và $5$.
 
-::: pitfall pit:nrmd-index-field (Một nhân tử bình phương không chứng minh gì)
+::: pitfall pit:nrmd-index-field (Một ước chính phương không chứng minh gì)
 Một số chính phương chia hết $\operatorname{disc}\mathbb{Z}[a]$ chỉ nói rằng một vành lớn hơn là có thể. Biệt thức của $\mathbb{Z}[\sqrt[3]{2}]$ là $-108 = -3 \cdot 6^2$, nhưng chỉ số bằng $1$. Nhân tử đó có thể thuộc về chính $d_K$.
 :::
 

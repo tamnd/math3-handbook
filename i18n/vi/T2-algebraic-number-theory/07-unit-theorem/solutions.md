@@ -91,7 +91,7 @@ Phần 2. Với một hệ phần tử khả nghịch cơ bản, các $w_i$ sinh
 :::
 
 ::: solution exr:unth-minus-23
-1. Theo @prop:nrmd-trinomial với $n = 3$, biệt thức của $x^3 - x - 1$ là $-(27 - 4) = -23$. Nó không có nhân tử bình phương, nên $\mathcal{O}_K = \mathbb{Z}[a]$ và $d_K = -23$ (@cor:nrmd-squarefree). Từ $a^3 - a = 1$ ta được $a(a^2 - 1) = 1$, nên $a^2 - 1 = a^{-1}$.
+1. Theo @prop:nrmd-trinomial với $n = 3$, biệt thức của $x^3 - x - 1$ là $-(27 - 4) = -23$. Nó không có ước chính phương, nên $\mathcal{O}_K = \mathbb{Z}[a]$ và $d_K = -23$ (@cor:nrmd-squarefree). Từ $a^3 - a = 1$ ta được $a(a^2 - 1) = 1$, nên $a^2 - 1 = a^{-1}$.
 2. Phần tử khả nghịch $\varepsilon$ là thực và không phải $\pm1$, nên nó có bậc $3$. Vì $d_K < 0$ nên các liên hợp kia là $z$ và $\bar z$, và $\varepsilon\lvert z\rvert^2$ là chuẩn. Nó dương, nên nó là $1$ và $\lvert z\rvert = \varepsilon^{-1/2}$. Vết là $s = \varepsilon + 2\operatorname{Re}z \geq \varepsilon - 2\varepsilon^{-1/2} > 1 - 2 = -1$. Nó là một số nguyên, nên $s \geq 0$.
 
 Đa thức $g$ có $\varepsilon$ là nghiệm thực duy nhất, nên $g(y) < 0$ với $y < \varepsilon$ thực và $g(y) > 0$ với $y > \varepsilon$. Bây giờ $g(1) = t - s < 0$, nên $t \leq s - 1$. Với $a^3 - 1 = a$ ta được

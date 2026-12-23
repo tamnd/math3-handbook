@@ -58,7 +58,7 @@ Với $r = 1$ đây là @eq:bsdm-l-prime, và với $G_0(x) = e^{-x}$ nó bao g�
 3. $S \gets 0$
 4. với $n = 1, \dots, M$ mà $a_n \ne 0$:
 5. | $x \gets 2\pi n/\sqrt{N}$
-6. | $S \gets S + (a_n/n)\,G_r(x)$, với $G_r(x)$ tính bằng quy tắc Simpson sau phép đổi biến $t = e^u$
+6. | $S \gets S + (a_n/n)\,G_r(x)$, với $G_r(x)$ tính bằng công thức Simpson sau phép đổi biến $t = e^u$
 7. trả về $2S$, chính là $L^{(r)}(E, 1)/r!$ khi $L$ triệt tiêu với cấp ít nhất $r$
 :::
 

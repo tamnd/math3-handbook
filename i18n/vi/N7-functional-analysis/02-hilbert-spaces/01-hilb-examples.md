@@ -42,7 +42,7 @@ Tích phân tồn tại, vì $f'$ và $g'$ nằm trong $L^2[0, 1]$.
 Cho $f(x) = x (1 - x)$. Khi đó $f'(x) = 1 - 2x$ và $\lVert f \rVert^2 = \int_0^1 (1 - 2x)^2 \, dx = \frac13$. Cho $g(x) = \sin \pi x$. Khi đó $g'(x) = \pi \cos \pi x$, nên $\lVert g \rVert^2 = \frac{\pi^2}{2}$, và $\langle f, g \rangle = \int_0^1 \pi (1 - 2x) \cos \pi x \, dx = \frac{4}{\pi}$. Số này gần $\lVert f \rVert \lVert g \rVert = \frac{\pi}{\sqrt6} \approx 1.283$, nên hai hàm gần như cùng hướng.
 :::
 
-Chuẩn của $H_0^1$ kiểm soát các giá trị của $f$. Với $f = x(1 - x)$ chặn dưới đây cho $\frac14 = f(\frac12) \le \frac{1}{2 \sqrt3} \approx 0.289$.
+Chuẩn của $H_0^1$ kiểm soát các giá trị của $f$. Với $f = x(1 - x)$ cận nêu dưới đây cho $\frac14 = f(\frac12) \le \frac{1}{2 \sqrt3} \approx 0.289$.
 
 ::: proposition prop:hilb-h01 (Không gian $H_0^1$)
 1. Dạng $\langle f, g \rangle = \int_0^1 f' g'$ là một tích trong trên $H_0^1$.
@@ -54,13 +54,13 @@ Chuẩn của $H_0^1$ kiểm soát các giá trị của $f$. Với $f = x(1 - x
 Theo @thm:ldiff-ftc, mỗi $f \in H_0^1$ thỏa mãn $f(x) = \int_0^x f'$, vì $f(0) = 0$.
 
 1. Dạng này song tuyến tính và đối xứng, và $\langle f, f \rangle \ge 0$. Nếu $\langle f, f \rangle = 0$, thì $f' = 0$ hầu khắp nơi, nên $f(x) = \int_0^x f' = 0$ với mọi $x$.
-2. Ta có $f(a) = \int_0^a f'$ và $f(a) = -\int_a^1 f'$. Bất đẳng thức Cauchy-Schwarz trong $L^2$ cho $f(a)^2 \le a \int_0^a f'^2$ và $f(a)^2 \le (1 - a) \int_a^1 f'^2$. Với $0 < a < 1$, chia chặn thứ nhất cho $a$ và chặn thứ hai cho $1 - a$, rồi cộng lại:
+2. Ta có $f(a) = \int_0^a f'$ và $f(a) = -\int_a^1 f'$. Bất đẳng thức Cauchy-Schwarz trong $L^2$ cho $f(a)^2 \le a \int_0^a f'^2$ và $f(a)^2 \le (1 - a) \int_a^1 f'^2$. Với $0 < a < 1$, chia cận thứ nhất cho $a$ và cận thứ hai cho $1 - a$, rồi cộng lại:
 $$ f(a)^2 \Big( \frac1a + \frac{1}{1 - a} \Big) \le \int_0^1 f'^2 , \qquad \text{nên} \qquad f(a)^2 \le a (1 - a) \lVert f \rVert^2 . $$
-Tại $a = 0$ và $a = 1$ cả hai vế đều bằng $0$. Lấy tích phân chặn này theo $a \in [0, 1]$, với $\int_0^1 a (1 - a) \, da = \frac16$.
+Tại $a = 0$ và $a = 1$ cả hai vế đều bằng $0$. Lấy tích phân cận này theo $a \in [0, 1]$, với $\int_0^1 a (1 - a) \, da = \frac16$.
 3. Cho $(f_n)$ là một dãy Cauchy trong $H_0^1$. Khi đó $(f_n')$ là một dãy Cauchy trong $L^2[0, 1]$, và nó có một giới hạn $g$ theo @thm:lsp-riesz-fischer. Vì $L^2[0, 1] \subseteq L^1[0, 1]$, ta có thể đặt $f(x) = \int_0^x g$. Bất đẳng thức Cauchy-Schwarz cho $|f_n(x) - f(x)| \le \int_0^1 |f_n' - g| \le \lVert f_n' - g \rVert_2$, nên $f_n \to f$ đều, và $f(1) = \lim f_n(1) = 0$. Theo @thm:ldiff-ftc, $f$ liên tục tuyệt đối với $f' = g$ hầu khắp nơi. Vậy $f \in H_0^1$, và $\lVert f_n - f \rVert = \lVert f_n' - g \rVert_2 \to 0$.
 :::
 
-Chặn tại điểm trong phần 2 là tốt nhất: @sec:hilb-riesz tìm, với mỗi $a$, một hàm đạt dấu bằng.
+Cận tại điểm trong phần 2 là tốt nhất: @sec:hilb-riesz tìm, với mỗi $a$, một hàm đạt dấu bằng.
 
 ## Từ $\mathbb{C}^n$ đến số chiều vô hạn
 
@@ -68,6 +68,6 @@ Trong $\mathbb{C}^n$ mỗi không gian con đều đóng, mỗi phiếm hàm tuy
 
 ::: check chk:hilb-examples
 1. Tìm $\lVert x \rVert$ trong $\ell^2$ với $x = (2^{-k})_{k \ge 1}$, và $\langle x, y \rangle$ với $y = (1, 0, 0, \ldots)$.
-2. Tìm $\lVert f \rVert$ trong $H_0^1$ với $f(x) = x$ trên $[0, \frac12]$ và $f(x) = 1 - x$ trên $[\frac12, 1]$. Kiểm tra chặn của phần 2 của @prop:hilb-h01 tại $a = \frac12$.
+2. Tìm $\lVert f \rVert$ trong $H_0^1$ với $f(x) = x$ trên $[0, \frac12]$ và $f(x) = 1 - x$ trên $[\frac12, 1]$. Kiểm tra cận của phần 2 của @prop:hilb-h01 tại $a = \frac12$.
 3. Vì sao $f(x) = x$ không nằm trong $H_0^1$?
 :::

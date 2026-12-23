@@ -12,7 +12,11 @@ U = 0.15
 W = blocks_width(0, 5, 12, u=U)
 
 
-@figure("s2-break-ten-steps", size=(FULL, 1.6), panels=3)
+ALT = ("Three groups of blocks side by side. (a) 52: 5 rods and 2 small cubes. (b) 4 tens, 12 ones: 4 rods and 12 "
+       "small cubes, 10 of them white. (c) Take away 17: the same blocks with 1 rod and 7 small cubes crossed out.")
+
+
+@figure("s2-break-ten-steps", size=(FULL, 1.6), panels=3, alt=ALT)
 def steps(a, b, c):
     for p in (a, b, c):
         kid(p)

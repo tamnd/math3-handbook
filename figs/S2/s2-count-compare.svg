@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="53.16pt" viewBox="0 0 377.37 53.16">
 <!-- figure s2-count-compare from figs/S2/s2-count-compare.py, function compare; fig:count-compare -->
-<metadata id="m3-figure">{"name": "s2-count-compare", "source": "figs/S2/s2-count-compare.py", "function": "compare", "labels": ["fig:count-compare"], "sha256": "2d95818d3957157e2af7b00fdc3e1ba667f5d4725d796960e80368b820bdad88"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-compare", "source": "figs/S2/s2-count-compare.py", "function": "compare", "labels": ["fig:count-compare"], "sha256": "09b620838fe394bbf5584bd176533abddc9ed9f66bb64e32c3d5c282fcc27b31", "alt": "Two groups of blocks side by side. (a) 389: 3 flats, 8 rods and 9 small cubes. (b) 412: 4 flats, 1 rod and 2 small cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,11 @@ U = 0.45
 SHAPES = ((2, 5), (4, 3), (3, 6))
 
 
-@figure("s3-arr-grid", size=(FULL, 1.7), panels=3, ratios=(5, 3, 6))
+ALT = ("Three blocks of squares side by side. (a) A wide block, 2 rows of 5 squares. (b) A tall block, 4 rows of 3 "
+       "squares. (c) A dark bar of chocolate, 3 rows of 6 pieces, with a small raised square in each piece.")
+
+
+@figure("s3-arr-grid", size=(FULL, 1.7), panels=3, ratios=(5, 3, 6), alt=ALT)
 def grid(*panels):
     for p, (r, k) in zip(panels, SHAPES):
         kid(p)
