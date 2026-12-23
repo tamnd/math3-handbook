@@ -68,7 +68,7 @@ Isomorphic varieties have the same number of points if the isomorphism and its i
 
 Let $u, v \in k[t]$ be polynomials, not both constant. The map $t \mapsto (u(t), v(t))$ sends the line to the plane. What is the equation of its image? We need the condition on $(a, b)$ that the polynomials $u(t) - a$ and $v(t) - b$ have a common root. The resultant of A5, @def:splf-resultant, tests this.
 
-::: proposition prop:avar-implicit (The implicit equation)
+::: proposition prop:avar-implicit (The implicit equation) {lean="none: Mathlib has the resultant of two polynomials, but not that its zero set is the image of a parametrized curve"}
 Let $u, v \in k[t]$ be nonconstant, and let
 $$ R(x, y) = \operatorname{Res}_t(u(t) - x, \, v(t) - y) \in k[x, y] . $$ {#eq:avar-implicit}
 Then $V(R)$ is the image of the map $\varphi(t) = (u(t), v(t))$. So the image is closed. There are an irreducible polynomial $F$, a constant $c \neq 0$ and an $e \geq 1$ with $R = cF^e$, and $I(\varphi(\mathbb{A}^1)) = (F)$.

@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp xạ ảnh là đầy đủ"
 source: content/G7-algebraic-varieties/03-morphisms-rational-maps/05-mrat-complete.md
-source_hash: "b537f08b"
+source_hash: "e74ddf85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong tôpô Zariski mọi đa tạp là compact theo nghĩa các phủ mở, kể cả $\mathbb{A}^1$. Vậy khái niệm này không phân biệt $\mathbb{A}^1$ với $\mathbb{P}^1$. Tôpô học có một cách mô tả khác về các không gian compact: $K$ là compact khi và chỉ khi với mọi không gian $Y$ phép chiếu $K \times Y \to Y$ chuyển các tập đóng thành các tập đóng. Cách này dùng được cho các đa tạp.
 
-::: definition def:mrat-complete (Đa tạp đầy đủ)
+::: definition def:mrat-complete (Đa tạp đầy đủ) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which the definition of a complete variety needs"}
 Một đa tạp tựa xạ ảnh $X$ là một **đa tạp đầy đủ** nếu với mọi đa tạp tựa xạ ảnh $Y$ phép chiếu $X \times Y \to Y$ chuyển các tập đóng thành các tập đóng.
 :::
 
@@ -22,7 +22,7 @@ Hai tập đóng trên đường thẳng với tọa độ $y$, và các ảnh c
 
 ## Định lý
 
-::: theorem thm:mrat-complete (Đa tạp xạ ảnh là đầy đủ)
+::: theorem thm:mrat-complete (Đa tạp xạ ảnh là đầy đủ) {lean="none: Mathlib has no product of quasi-projective varieties and no elimination theory, which the main theorem of elimination needs"}
 Cho $X$ là một đa tạp xạ ảnh và $Y$ là một đa tạp tựa xạ ảnh. Nếu $Z \subseteq X \times Y$ là đóng thì ảnh của nó qua phép chiếu $X \times Y \to Y$ là đóng trong $Y$.
 :::
 
@@ -48,7 +48,7 @@ Chứng minh là một phương pháp khử. Ảnh là tập không điểm chun
 
 ## Hệ quả
 
-::: corollary cor:mrat-image (Ảnh của một đa tạp xạ ảnh)
+::: corollary cor:mrat-image (Ảnh của một đa tạp xạ ảnh) {lean="none: Mathlib has no completeness of projective varieties, so the closed image of a projective variety has no statement there"}
 Cho $X$ là một đa tạp xạ ảnh và $\varphi : X \to Y$ là một cấu xạ đến một đa tạp tựa xạ ảnh. Khi đó $\varphi(X)$ là đóng trong $Y$.
 :::
 
@@ -56,7 +56,7 @@ Cho $X$ là một đa tạp xạ ảnh và $\varphi : X \to Y$ là một cấu x
 Đồ thị của $\varphi$ là đóng trong $X \times Y$ theo @prop:mrat-graph, và $\varphi(X)$ là ảnh của nó trong $Y$.
 :::
 
-::: corollary cor:mrat-constant (Hàm chính quy trên một đa tạp xạ ảnh)
+::: corollary cor:mrat-constant (Hàm chính quy trên một đa tạp xạ ảnh) {lean="none: Mathlib has no regular functions on projective varieties and no completeness theorem, so their constancy has no statement there"}
 Cho $X$ là một đa tạp xạ ảnh và $f \in \mathcal{O}_X(X)$. Nếu $X$ bất khả quy, hoặc chỉ cần liên thông, thì $f$ là hằng. Nói chung $f$ là hằng trên mỗi thành phần liên thông của $X$.
 :::
 
@@ -64,7 +64,7 @@ Cho $X$ là một đa tạp xạ ảnh và $f \in \mathcal{O}_X(X)$. Nếu $X$ b
 Coi $f$ là một cấu xạ $X \to \mathbb{A}^1 \subseteq \mathbb{P}^1$. Theo @cor:mrat-image ảnh là đóng trong $\mathbb{P}^1$, và nó không chứa điểm ở vô cực. Các tập con đóng của $\mathbb{P}^1$ khác $\mathbb{P}^1$ là hữu hạn, nên ảnh là hữu hạn. Nếu $X$ liên thông thì ảnh liên thông, nên nó là một điểm. Một không gian bất khả quy là liên thông. Với khẳng định cuối cùng, hãy áp dụng điều này cho các thành phần liên thông. Mỗi thành phần là một hợp của một số trong hữu hạn thành phần bất khả quy, nên nó đóng trong $X$ và là xạ ảnh.
 :::
 
-::: corollary cor:mrat-affine-projective (Afin và xạ ảnh)
+::: corollary cor:mrat-affine-projective (Afin và xạ ảnh) {lean="none: Mathlib has no completeness of projective varieties and no morphisms to affine varieties as sets of points, so this corollary has no statement there"}
 Một cấu xạ từ một đa tạp xạ ảnh bất khả quy đến một đa tạp afin là hằng. Một đa tạp tựa xạ ảnh vừa xạ ảnh vừa afin là một tập hữu hạn.
 :::
 

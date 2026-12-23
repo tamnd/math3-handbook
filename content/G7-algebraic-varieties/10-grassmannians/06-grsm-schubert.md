@@ -20,7 +20,7 @@ We keep this flag fixed. For $W \in \mathrm{Gr}(r, n)$ the numbers $\dim (W \cap
 Let $0 < r < n$, and let $I \subset \{ 0, \dots, n - 1 \}$ have $r$ elements. The **Schubert cell** $C_I$ is the set of all $W \in \mathrm{Gr}(r, n)$ for which the numbers $i$ with $W \cap E_i \ne W \cap E_{i + 1}$ are the elements of $I$. The closure $X_I$ of $C_I$ in $\mathrm{Gr}(r, n)$ is a **Schubert variety**.
 :::
 
-::: theorem thm:grsm-cells (Cells of the Grassmannian)
+::: theorem thm:grsm-cells (Cells of the Grassmannian) {lean="none: Mathlib has no reduced echelon form of subspaces and no Grassmannian as a variety, so the cells and their dimensions have no statement there"}
 Let $0 < r < n$, and let $I = \{ i_1 < \dots < i_r \}$ be a subset of $\{ 0, \dots, n - 1 \}$.
 
 1. $W \in C_I$ if and only if the pivots of the reduced echelon matrix of $W$ are in the columns $I$. The cell $C_I$ is a closed subset of the chart $G_I$. It is isomorphic to $\mathbb{A}^{d(I)}$, where $d(I)$ is the number of the pairs $(i, j)$ with $i \in I$, $j \notin I$ and $i < j$.
@@ -70,7 +70,7 @@ The cell of a line $L$ says how $L$ lies with respect to this flag. For example,
 
 For the last column we need the closures. Write $J \ge I$ if $j_l \ge i_l$ for all $l$, where the elements of both sets are in increasing order. For subsets with two elements of $\{ 0, 1, 2, 3 \}$ this is the order in @fig:grsm-cells, with the larger sets below.
 
-::: proposition prop:grsm-closure (Closures of cells)
+::: proposition prop:grsm-closure (Closures of cells) {lean="none: Mathlib has no Zariski topology on the Grassmannian, so the closures of the Schubert cells have no statement there"}
 1. For every set $I$ the union of the cells $C_J$ with $J \ge I$ is closed in $\mathrm{Gr}(r, n)$. It consists of the points with $p_J = 0$ for all $J$ that do not satisfy $J \ge I$. It contains $X_I$.
 2. For $\mathrm{Gr}(2, 4)$ this union is equal to $X_I$.
 :::

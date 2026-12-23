@@ -6,7 +6,7 @@ title: Two skew lines
 
 Let $l$ and $m$ be two skew lines on a smooth cubic surface $S$. They exist by @cor:cubs-skew. A line that meets both is called a *transversal* of $l$ and $m$.
 
-::: proposition prop:cubs-transversals (Lines that meet two skew lines)
+::: proposition prop:cubs-transversals (Lines that meet two skew lines) {lean="none: the Lean files state the configuration of the 27 lines, but the lines of a smooth cubic surface that meet two skew lines need the five planes theorem, which is not there"}
 Exactly five lines of $S$ meet both $l$ and $m$. No two of these five lines meet each other.
 :::
 
@@ -32,7 +32,7 @@ For a point $q = ([x : y], [z : w])$ of $\mathbb{P}^1 \times \mathbb{P}^1$, the 
 $$ F(\sigma x, \sigma y, \tau z, \tau w) = \sigma\tau \, \big( \sigma P(x, y, z, w) + \tau R(x, y, z, w) \big) . $$ {#eq:cubs-third-point}
 The zeros $\tau = 0$ and $\sigma = 0$ are the points on $l$ and $m$. The third zero is $[\sigma : \tau] = [R : -P]$.
 
-::: theorem thm:cubs-rational (Smooth cubic surfaces are rational)
+::: theorem thm:cubs-rational (Smooth cubic surfaces are rational) {lean="none: Mathlib has no morphisms of a cubic surface to P^1 x P^1 and no birational equivalence of varieties, so this theorem has no statement there"}
 Let $S$ be a smooth cubic surface with two skew lines $l$, $m$ in the coordinates above.
 
 1. There is a morphism $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ with $\varphi([x : y : z : w]) = ([x : y], [z : w])$ outside $l$ and $m$.

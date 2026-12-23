@@ -1,7 +1,7 @@
 ---
 title: "Các đường cong có bội"
 source: content/G7-algebraic-varieties/06-plane-curves/02-pcrv-curves.md
-source_hash: "42176490"
+source_hash: "8bfe0fe0"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Khi nào tập $V(F)$ xác định đường cong? Theo @prop:avar-hypersurface,
 $$ I(V(F)) = (F_1F_2 \cdots F_r) . $$ {#eq:pcrv-ideal}
 Vậy một đường cong không có nhân tử bội được xác định bởi các điểm của nó, và $V(F)$ có các thành phần $V(F_1), \dots, V(F_r)$. Mỗi thành phần có số chiều $1$ (@thm:vdim-hypersurface).
 
-::: proposition prop:pcrv-finite-singular (Có ít điểm kỳ dị)
+::: proposition prop:pcrv-finite-singular (Có ít điểm kỳ dị) {lean="none: Mathlib has no finiteness of the common zeros of two coprime plane curves, which needs resultants or Bezout's theorem"}
 Cho $F$ là một đường cong không có nhân tử bội. Khi đó $V(F)$ chỉ có hữu hạn điểm kỳ dị.
 :::
 

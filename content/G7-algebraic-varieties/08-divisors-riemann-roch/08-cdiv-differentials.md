@@ -8,7 +8,7 @@ We want to find the canonical class on a given curve. On $\mathbb{P}^1$ the form
 
 A *derivation* of $k(C)$ is a $k$-linear map $\delta : k(C) \to k(C)$ with $\delta(fg) = f\delta(g) + g\delta(f)$. An example on the line is $d/dt$. The derivations form a vector space over $k(C)$.
 
-::: lemma lem:cdiv-derivations (Derivations of the function field)
+::: lemma lem:cdiv-derivations (Derivations of the function field) {lean="none: Mathlib has derivations, but not that the derivations of a function field of transcendence degree 1 form a space of dimension 1, which needs a separating transcendental element"}
 The space of the derivations of $k(C)$ has dimension $1$ over $k(C)$.
 :::
 
@@ -24,7 +24,7 @@ A **rational differential** on $C$ is a $k(C)$-linear map from the space of the 
 
 By the lemma the rational differentials form a vector space of dimension $1$ over $k(C)$. We have $d(fg) = f \, dg + g \, df$, and $dc = 0$ for $c \in k$. If $dx \ne 0$, then every rational differential is $f \, dx$ with exactly one $f \in k(C)$. In characteristic $0$, $dx \ne 0$ for every $x$ that is not constant, since $k(C)$ is separable over $k(x)$. In characteristic $p > 0$, $d(x^p) = px^{p - 1}dx = 0$.
 
-::: lemma lem:cdiv-uniformizer-differential (Differentials at a point)
+::: lemma lem:cdiv-uniformizer-differential (Differentials at a point) {lean="none: Mathlib has no Taylor series in a uniformizer at a point of a curve, so the differential of f in terms of dt has no statement there"}
 Let $t$ be a uniformizer at $p \in C$.
 
 1. $dt \ne 0$.
@@ -55,7 +55,7 @@ Let $\omega = h \, dt$ at $p$. If $h$ has a pole of order $N$ at $p$, then $t^Nh
 Let $\operatorname{char} k = 0$. The **residue of a rational differential** $\omega = h \, dt$ at $p$ is $\operatorname{Res}_p\omega = a_{-1}$, the coefficient of $t^{-1}$ in the Laurent series of $h$ in a uniformizer $t$ at $p$.
 :::
 
-::: lemma lem:cdiv-residue (The residue does not depend on $t$)
+::: lemma lem:cdiv-residue (The residue does not depend on $t$) {lean="none: Mathlib has Laurent series, but not the invariance of the residue under a change of the variable s = c_1 t + c_2 t^2 + ..."}
 Let $\operatorname{char} k = 0$. Let $s = c_1t + c_2t^2 + \dots \in k[[t]]$ with $c_1 \ne 0$, and let $s'$ be its derivative. If the Laurent series $h = \sum a_nt^n$ and $\sum b_ns^n$ satisfy $h = s' \sum b_ns^n$, then $a_{-1} = b_{-1}$.
 :::
 
@@ -65,7 +65,7 @@ The derivative of a Laurent series in $t$ has no term $t^{-1}$. For $n \ne -1$ w
 
 Let $s$ be another uniformizer in $\mathcal{O}_{C,p}$. By @lem:cdiv-uniformizer-differential $ds = s'dt$, so the lemma shows that $\operatorname{Res}_p\omega$ is well defined. It is $0$ if $\omega$ is regular at $p$. The lemma also allows a series $s$ that is not a function on $C$. We need this in the next proof.
 
-::: proposition prop:cdiv-residues (Residue theorem)
+::: proposition prop:cdiv-residues (Residue theorem) {lean="none: Mathlib has no residues of rational differentials at the points of a curve, so the residue theorem has no statement there"}
 Let $\operatorname{char} k = 0$. For every rational differential $\omega$ on a smooth projective curve $C$ we have $\sum_{p \in C}\operatorname{Res}_p\omega = 0$.
 :::
 
@@ -83,7 +83,7 @@ as Laurent series in $s$. Both sides are compatible with multiplication by power
 *End.* The right side of @eq:cdiv-trace-residue is the coefficient of $s^{-1}$ in @eq:cdiv-trace-series, the sum of the numbers $e_pb_{-e_p}^{(p)}$. On the left, $ds = e\tau^{e - 1}\tau'dt$. So $h \, ds$ belongs to the series $\sum_jeb_j\tau^{j + e - 1}$ in $\tau$, and by @lem:cdiv-residue its residue is the coefficient with $j = -e$. This is $eb_{-e}$.
 :::
 
-::: proposition prop:cdiv-canonical (Differentials give the canonical class)
+::: proposition prop:cdiv-canonical (Differentials give the canonical class) {lean="none: Mathlib has no residues of rational differentials at the points of a curve and no duality of repartitions, so this statement is not there"}
 Let $\operatorname{char} k = 0$, and let $\omega \ne 0$ be a rational differential on $C$. The map
 $$ r \mapsto \sum_{p \in C}\operatorname{Res}_p(r_p \, \omega) $$ {#eq:cdiv-residue-pairing}
 is a nonzero element of $\Omega$, and its divisor in the sense of @lem:cdiv-form-divisor is $\operatorname{div}\omega$. So $\operatorname{div}\omega$ is a canonical divisor, and every canonical divisor is of this form.
@@ -103,7 +103,7 @@ What fails if $\operatorname{char} k = p > 0$? In @lem:cdiv-residue we divided b
 
 The next theorem holds in every characteristic, and its proof does not use differentials.
 
-::: theorem thm:cdiv-plane-genus (Genus of a smooth plane curve)
+::: theorem thm:cdiv-plane-genus (Genus of a smooth plane curve) {lean="none: Mathlib has no Riemann-Roch theorem and no differentials on plane curves with their divisors, so the genus formula has no statement there"}
 Let $F$ be a smooth form of degree $d \ge 1$ in three variables, let $C = V(F) \subseteq \mathbb{P}^2$, and let $H$ be a line section of $C$. The genus of $C$ is
 $$ g = \frac{(d - 1)(d - 2)}{2} , $$ {#eq:cdiv-plane-genus}
 and $(d - 3)H$ is a canonical divisor.
@@ -131,7 +131,7 @@ The genus of a smooth plane curve of degree $d$ is the number of the monomials $
 
 The curve $y^2 = x^5 - 1$ with $\operatorname{char} k \ne 2, 5$ has genus $2$. So it is not isomorphic to a smooth plane curve.
 
-::: proposition prop:cdiv-plane-differentials (Differentials on a plane curve)
+::: proposition prop:cdiv-plane-differentials (Differentials on a plane curve) {lean="none: Mathlib has no differentials on plane curves with their divisors, so the differential dx/f_y has no statement there"}
 Let $C = V(F)$ be as in @thm:cdiv-plane-genus, and suppose that $z$ does not divide $F$. Let $f(x, y) = F(x, y, 1)$ and $H_\infty = \operatorname{div} z$. Then $f_x \, dx = -f_y \, dy$ on $C$, and the differential
 $$ \omega = \frac{dx}{f_y} = -\frac{dy}{f_x} $$ {#eq:cdiv-plane-differential}
 has the divisor $(d - 3)H_\infty$. The differentials without poles are the $h\omega$, where $h$ is a polynomial in $x$ and $y$ of degree at most $d - 3$.

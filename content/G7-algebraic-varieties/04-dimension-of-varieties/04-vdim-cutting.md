@@ -10,7 +10,7 @@ Cut the sphere $x^2 + y^2 + z^2 = 1$ with a plane, with a surface of degree $2$ 
 The sphere $x^2 + y^2 + z^2 = 1$ cut by surfaces of degree $1$, $2$ and $3$: $z = \tfrac{3}{10}$, $z^2 = \tfrac14$ and $4z^3 - 3z = \tfrac12(4x^3 - 3x)$. In a real picture the plane $z = 2$ misses the sphere. Over $\mathbb{C}$ it cuts the curve $x^2 + y^2 = -3$ out of it.
 :::
 
-::: theorem thm:vdim-hypersurface (Cutting with a hypersurface)
+::: theorem thm:vdim-hypersurface (Cutting with a hypersurface) {lean="none: Mathlib has Krull's principal ideal theorem, but not its form for the components of V(f) in an irreducible variety with their dimension r - 1"}
 1. Let $X$ be an irreducible quasi-projective variety of dimension $r$ and $f \in \mathcal{O}_X(X)$ with $f \ne 0$. Then each component of $V(f) = \{ p \in X : f(p) = 0 \}$ has dimension $r - 1$. If $X$ is affine, then $V(f)$ is empty only if $f$ is a unit of $k[X]$.
 2. Let $X \subseteq \mathbb{P}^n$ be an irreducible projective variety of dimension $r$, and let $F$ be a form of degree at least $1$ that does not vanish on all of $X$. If $r \ge 1$, then $X \cap V(F)$ is not empty and has pure dimension $r - 1$. If $r = 0$, then it is empty.
 :::
@@ -25,7 +25,7 @@ The sphere $x^2 + y^2 + z^2 = 1$ cut by surfaces of degree $1$, $2$ and $3$: $z 
 
 The proof of part 1 needs that all maximal chains of primes in $k[X]$ have the same length. The principal ideal theorem says that $W$ is as *large* as possible below $X$. Only the equal length of the chains turns this into the number $\dim W$.
 
-::: corollary cor:vdim-many-equations (Several equations)
+::: corollary cor:vdim-many-equations (Several equations) {lean="none: Mathlib has the height bound of Krull, but not its form for the components of V(f_1, ..., f_m) in an irreducible variety"}
 Let $X$ be irreducible of dimension $r$.
 
 1. If $X$ is quasi-projective and $f_1, \dots, f_m \in \mathcal{O}_X(X)$, then every component of $V(f_1, \dots, f_m) \subseteq X$ has dimension at least $r - m$.
@@ -46,7 +46,7 @@ In linear algebra two subspaces of dimensions $r$ and $s$ in $k^n$ meet in dimen
 Two finite subsets of a line, drawn as subsets $X$ and $Y$ of the two axes. The points of $X \times Y$ on the diagonal belong to the points of $X \cap Y$.
 :::
 
-::: theorem thm:vdim-intersection (Dimension of an intersection)
+::: theorem thm:vdim-intersection (Dimension of an intersection) {lean="none: Mathlib has no reduction to the diagonal for varieties and no dimension of a product, so the dimension of an intersection has no statement there"}
 Let $X$ and $Y$ be irreducible closed subsets of $\mathbb{A}^n$, or of $\mathbb{P}^n$, with $\dim X = r$ and $\dim Y = s$.
 
 1. Every component of $X \cap Y$ has dimension at least $r + s - n$.

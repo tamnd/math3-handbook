@@ -6,7 +6,7 @@ title: Six points of the plane
 
 We keep the two skew lines $l$ and $m$ of $S$, the coordinates of @sec:cubs-rational and the forms $P$ and $R$. The morphism $\varphi : S \to \mathbb{P}^1 \times \mathbb{P}^1$ sends each transversal $n_i$ of $l$ and $m$ to one point $q_i$. Nothing else is contracted.
 
-::: proposition prop:cubs-contraction (The map to the quadric is a blow-up)
+::: proposition prop:cubs-contraction (The map to the quadric is a blow-up) {lean="none: Mathlib has no blow-up of P^1 x P^1 at points, so the map from the cubic surface to the quadric has no statement there"}
 1. The points $q_1, \dots, q_5$ are the common zeros of $P$ and $R$. Two of them never have the same first component or the same second component.
 2. Near each $q_i$, in affine coordinates of the two factors, $P$ and $R$ are local parameters at $q_i$.
 3. $\varphi$ is the blow-up of $\mathbb{P}^1 \times \mathbb{P}^1$ at $q_1, \dots, q_5$, with the exceptional curves $n_1, \dots, n_5$.
@@ -36,7 +36,7 @@ We say that six different points of $\mathbb{P}^2$ are six **points in general p
 
 @fig:cubs-six-points shows an example. The cubic forms in $u_0, u_1, u_2$ have $10$ coefficients. Each point gives one linear condition.
 
-::: lemma lem:cubs-dimension (Cubics through six points)
+::: lemma lem:cubs-dimension (Cubics through six points) {lean="none: Mathlib does not count the conditions that six points in general position put on cubic forms, which needs the linear algebra of the space of cubic forms in three variables"}
 Let $p_1, \dots, p_6$ be six points in general position for cubics. The cubic forms that vanish at all six points form a vector space $W$ of dimension $4$.
 :::
 
@@ -46,7 +46,7 @@ The conic through the five points $p_i$ with $i \ne j$ does not contain $p_j$ (@
 
 A basis $G_0, \dots, G_3$ of $W$ gives a rational map $\mathbb{P}^2 \dashrightarrow \mathbb{P}^3$, $u \mapsto [G_0(u) : \dots : G_3(u)]$. Another basis changes it by a projective map of $\mathbb{P}^3$.
 
-::: theorem thm:cubs-six-points (Cubic surfaces and six points)
+::: theorem thm:cubs-six-points (Cubic surfaces and six points) {lean="none: Mathlib has no blow-up of P^2 at six points and no rational maps given by cubics, so this theorem has no statement there"}
 1. Let $S$ be a smooth cubic surface. There are six points of $\mathbb{P}^2$ in general position for cubics such that $S$ is isomorphic to the blow-up of $\mathbb{P}^2$ at these points. The rational map $\mathbb{P}^2 \dashrightarrow S$ is given by a basis of the space $W$ of the cubics through them.
 2. Conversely let $p_1, \dots, p_6$ be six points in general position for cubics. Then a basis of $W$ defines an isomorphism from the blow-up of $\mathbb{P}^2$ at $p_1, \dots, p_6$ to a smooth cubic surface.
 3. The $27$ lines are the images of three kinds of curves. There are the $6$ exceptional curves $a_i$ over $p_i$, and the strict transforms $c_{ij}$ of the $15$ lines through $p_i$ and $p_j$. And there are the strict transforms $b_j$ of the $6$ conics through the five points $p_i$ with $i \ne j$.

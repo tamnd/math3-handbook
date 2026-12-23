@@ -6,7 +6,7 @@ title: Completeness
 
 The definition of Chapter 3 needs only products, so it works for every variety. A variety $X$ is *complete* if for every variety $Y$ the projection $X \times Y \to Y$ sends closed sets to closed sets. It is enough to test affine varieties $Y$: a subset of $Y$ is closed if its intersection with each set of an affine open cover is closed in that set. So for quasi-projective $X$ this is the old definition, and projective varieties are complete (@thm:mrat-complete).
 
-::: proposition prop:vspc-complete (Images of complete varieties)
+::: proposition prop:vspc-complete (Images of complete varieties) {lean="none: Mathlib has no complete varieties as spaces with functions, so their closed subsets and images have no statement there"}
 Let $X$ be a complete variety.
 
 1. Every closed subset of $X$ is complete.
@@ -30,7 +30,7 @@ Heisuke Hironaka found complete smooth varieties of dimension $3$ that are not p
 
 For smooth curves there is no difference at all.
 
-::: proposition prop:vspc-curves (Complete smooth curves are projective)
+::: proposition prop:vspc-curves (Complete smooth curves are projective) {lean="none: Mathlib has no complete varieties as spaces with functions and no smooth projective curves as such varieties, so this statement is not there"}
 Let $C$ be a complete irreducible smooth variety of dimension $1$. Then $C$ is isomorphic to a smooth projective curve.
 :::
 
