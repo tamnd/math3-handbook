@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Here $C$ is the middle thirds Cantor set, $\nu$ is its natural measure when no other measure has this name, and $s = \log 2/\log 3$ if we speak of $C$.
+Here $C$ is the middle thirds Cantor set. In exercises about $C$, $\nu$ is its natural measure and $s = \log 2/\log 3$.
 
 ::: exercise exr:mdns-three-radii {level=1}
 Compute $q(0, r) = \nu(\overline{B}(0, r))/(2r)^s$ for $r = \frac19$, $\frac29$ and $\frac13$. Give exact values and four decimals.
@@ -33,7 +33,7 @@ Let $\nu$ be $s$-uniform on $\mathbb{R}^n$ with $s > 0$, and let $S$ be its supp
 :::
 
 ::: exercise exr:mdns-lower-upper {level=2}
-Show that $\Theta_*^s(\mathcal{H}^s \llcorner C, x) \le 4^{-s}$ for $\nu$-almost every $x$. By which factor at least do the upper and the lower density differ there? Use points with many digits $0$ in a row after the place $m$, and $r$ a little less than $\frac23 \cdot 3^{-m}$.
+Show that $\Theta_*^s(\mathcal{H}^s \llcorner C, x) \le 4^{-s}$ for $\nu$-almost every $x$. By which factor at least do the upper and the lower density differ there? Use points with many digits $0$ in a row after the place $m$.
 :::
 
 ::: exercise exr:mdns-sum-uniform {level=2}
@@ -71,7 +71,7 @@ Show that $\nu(\overline{B}(x, r)) \le 4 r^s$ for all $x \in \mathbb{R}$ and $r 
 :::
 
 ::: exercise exr:mdns-plane-lines {level=3}
-Let $\nu$ be $1$-uniform on $\mathbb{R}^2$ with the constant $c$ and the support $S$. Show that $S$ is a line and $\nu = \frac c2 \mathcal{H}^1 \llcorner S$. You can go as follows, with $0 \in S$.
+Let $\nu$ be $1$-uniform on $\mathbb{R}^2$ with the constant $c$ and the support $S$. Show that $S$ is a line and $\nu = \frac c2 \mathcal{H}^1 \llcorner S$. Let $0 \in S$.
 
 1. Let $S$ lie in no line. Let $I(t) = \int e^{-t|z|^2} d\nu(z)$. Show that $\int e^{-t|z|^2} e^{2t z \cdot y} \, d\nu(z) = e^{t|y|^2} I(t)$ for $y \in S$. Expand for $t \to 0$ and find a vector $b$ and a symmetric matrix $M \ge 0$ with trace $1$ such that $2 b \cdot y + y \cdot My = |y|^2$ for all $y \in S$.
 2. Conclude that $S$ lies in a parabola or in two parallel lines.
@@ -83,7 +83,7 @@ Let $A \subset \mathbb{R}$ be compact and $0 < s \le 1$ with $\mathcal{H}^s_\inf
 :::
 
 ::: exercise exr:mdns-lean {level=3 lean=true}
-In Lean with Mathlib, let `μ` be a measure on a metric space `X`, and let `μ U ≤ b * Metric.ediam U ^ d` for all sets `U` of diameter at most `ε`, where `ε > 0` and `b` is neither `0` nor `⊤`. Prove `μ E ≤ b * μH[d] E` for every set `E`, and `d ≤ dimH E` if `μ E ≠ 0`.
+Work in Lean with Mathlib. Let `μ` be a measure on a metric space `X`. Let `μ U ≤ b * Metric.ediam U ^ d` for all sets `U` of diameter at most `ε`, where `ε > 0` and `b` is neither `0` nor `⊤`. Prove `μ E ≤ b * μH[d] E` for every set `E`, and `d ≤ dimH E` if `μ E ≠ 0`.
 :::
 
 ::: exercise exr:mdns-lines-in-space {level=4 source=mattila1995}
@@ -98,7 +98,7 @@ Let $A \subset \mathbb{R}^3$ be compact, and for a unit vector $e \in S^2$ let $
 ## Talk about it
 
 1. A friend says: "For a fractal the mass of a ball is $r^s$, up to a constant." For which sets is this true, and what does Marstrand's theorem add?
-2. The four-corner set and a segment both have dimension $1$. List three measurements of this chapter that tell them apart.
-3. Compare the proof of Frostman's lemma with traffic on a network of roads. What are the capacities, and what is a cover?
+2. The four-corner set and a segment both have dimension $1$. Which measurements of this chapter tell them apart?
+3. Compare Frostman's lemma with traffic on roads. What are the capacities, and what is a cover?
 
-Project: take a point set from an image, such as the stars on a map or the cities of a country. Give each point the same mass, plot the mass of balls against the radius with logarithms, and look for a slope. Over which scales does the slope make sense?
+Project: take a point set from an image. Give each point the same mass, plot the mass of balls against the radius with logarithms, and look for a slope. Over which scales does the slope make sense?

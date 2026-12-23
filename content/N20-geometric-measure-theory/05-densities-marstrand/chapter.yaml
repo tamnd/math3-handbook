@@ -1,0 +1,5 @@
+title: "Densities and Marstrand's theorem"
+budget: 38
+concepts: [tangent-measure, uniform-measure-geometric, marstrand-density-theorem, preiss-theorem, riesz-energy-measure, frostman-lemma, marstrand-projection-theorem, furstenberg-set]
+figures: [n20-mdns-opening, n20-mdns-point, n20-mdns-tangent, n20-mdns-center, n20-mdns-touching, n20-mdns-light-cone, n20-mdns-frostman, n20-mdns-projection, n20-mdns-exceptional]
+sources: [marstrand1954, marstrand1964, preiss1987, kowalskipreiss1987, kaufman1968, frostman1935, besicovitch1938, orponenshmerkin2023, orponenshmerkin2026, renwang2023, wangzahl2025, davies1971, mattila1995, mattila2015, delellis2008, falconer2014, mathlib2026]
