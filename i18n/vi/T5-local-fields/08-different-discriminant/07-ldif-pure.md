@@ -1,14 +1,14 @@
 ---
 title: "Các trường thuần túy có bậc nguyên tố"
 source: content/T5-local-fields/08-different-discriminant/07-ldif-pure.md
-source_hash: "c3f6a7c9"
+source_hash: "ad1656d5"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong T2, ta đã khá vất vả mới tìm được các số nguyên của $\mathbb{Q}(\sqrt[3]m)$. Với $\sqrt[5]m$ hoặc $\sqrt[7]m$, việc tìm một cơ sở nguyên cần một phép tính dài. Nhưng bây giờ biệt thức lại dễ tính, và ta tính được cùng một lúc cho mọi số nguyên tố lẻ.
 
-::: theorem thm:ldif-pure (Biệt thức của các trường thuần túy có bậc nguyên tố)
+::: theorem thm:ldif-pure (Biệt thức của các trường thuần túy có bậc nguyên tố) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $p$ là một số nguyên tố lẻ, và cho $m > 1$ là một số nguyên không chia hết cho lũy thừa bậc $p$ của bất kỳ số nguyên tố nào. Đặt $E = \mathbb{Q}(\sqrt[p]m)$. Khi đó $[E : \mathbb{Q}] = p$ và
 $$ d_E = (-1)^{\frac{p - 1}2}\, p^s \prod_{q \mid m,\ q \neq p} q^{p - 1} , \qquad s = \begin{cases} 2p - 1 & \text{nếu } p \mid m , \\ p - 2 & \text{nếu } p \nmid m \text{ và } m^{p - 1} \equiv 1 \pmod{p^2} , \\ p & \text{trong các trường hợp khác.} \end{cases} $$ {#eq:ldif-pure}
 :::

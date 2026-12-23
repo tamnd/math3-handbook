@@ -1,14 +1,14 @@
 ---
 title: "Tất cả các trường địa phương"
 source: content/T5-local-fields/04-complete-dvrs/09-lcdv-classification.md
-source_hash: "94a79118"
+source_hash: "ea8b0532"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta đã gặp hai họ trường địa phương: $\mathbb{Q}_p$ cùng các mở rộng hữu hạn của nó, và $\mathbb{F}_q((t))$. Không còn trường địa phương nào khác.
 
-::: theorem thm:lcdv-classification (Phân loại các trường địa phương)
+::: theorem thm:lcdv-classification (Phân loại các trường địa phương) {lean="none: Mathlib có trường địa phương, nhưng không có sự phân loại của chúng"}
 Cho $K$ là một trường địa phương với trường thặng dư $\mathbb{F}_q$ có đặc số $p$.
 
 1. Nếu $K$ có đặc số $0$ thì $K$ là một mở rộng hữu hạn của $\mathbb{Q}_p$. Bậc của nó là $e_Kf$ với $q = p^f$.

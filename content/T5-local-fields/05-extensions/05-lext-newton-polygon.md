@@ -12,7 +12,7 @@ The **Newton polygon** of $g(x)$ is the lower border of the convex hull of the p
 
 The slopes increase from left to right, and the lengths have the sum $n$. The end points of the sides are called *vertices*. Each vertex is one of the points $(i, v(a_i))$.
 
-::: theorem thm:lext-newton-polygon (Sides and roots)
+::: theorem thm:lext-newton-polygon (Sides and roots) {lean="none: the proof needs the slopes of the Newton polygon, which Mathlib does not have"}
 Let $L$ be an extension of $K$ in which $g(x)$ is a product of linear factors, with an absolute value that extends the one of $K$. If the Newton polygon of $g(x)$ has a side of slope $-m$ and length $l$, then exactly $l$ roots of $g(x)$ in $L$ have the valuation $m$, counted with multiplicity. All roots have a valuation of this kind.
 :::
 
@@ -26,7 +26,7 @@ Let $h$ be the function on $[0, n]$ with $h(n - i) = s_i$ that is linear between
 
 The theorem does not need a complete field. If $K$ is complete, the polygon also tells how $g(x)$ factors over $K$.
 
-::: corollary cor:lext-slopes (One factor for each slope)
+::: corollary cor:lext-slopes (One factor for each slope) {lean="none: the proof needs the theorem on sides and roots, which this library has not stated yet"}
 Let $K$ be complete, and let the polygon of $g(x)$ have the sides with the slopes $-m_1, \dots, -m_r$ and the lengths $l_1, \dots, l_r$. Then $g = a_n g_1 \cdots g_r$ with monic polynomials $g_j \in K[x]$ of degree $l_j$, and all roots of $g_j(x)$ have the valuation $m_j$. In particular, the polygon of an irreducible polynomial has only one side.
 :::
 
@@ -46,7 +46,7 @@ The Newton polygon of $x^3 + 2x^2 + 2x + 8$ over $\mathbb{Q}_2$. The side of slo
 The polygon of $x^2 - 1$ over $\mathbb{Q}_p$ has one side of slope $0$, and the polynomial is reducible. The polygon sees only the valuations of the roots. The next proposition looks at their residue classes too.
 :::
 
-::: corollary cor:lext-product (The polygon of a product)
+::: corollary cor:lext-product (The polygon of a product) {lean="none: the statement uses the sides of a Newton polygon, which Mathlib does not have"}
 Let $g, h \in K[x]$ with $g(0)h(0) \neq 0$. The sides of the Newton polygon of $g(x)h(x)$ are the sides of the two polygons, in the order of their slopes. Two sides of the same slope are joined to one side.
 :::
 
@@ -71,7 +71,7 @@ Let the valuation of $K$ be discrete with $v = v_K$, and let $S$ be a side of sl
 $$ r(y) = \sum_{j = 0}^{l/e} \overline{\pi^{jh - v(a_{i_0})}a_{i_0 + je}} \; y^j \in k[y] . $$ {#eq:lext-residual}
 The class of $\pi^{jh - v(a_{i_0})}a_{i_0 + je}$ is not $0$ exactly when the point of $a_{i_0 + je}$ lies on $S$. So $r(y)$ has degree $l/e$, and $r(0) \neq 0$.
 
-::: proposition prop:lext-residual (Roots on one side)
+::: proposition prop:lext-residual (Roots on one side) {lean="none: the statement uses the sides of a Newton polygon, which Mathlib does not have"}
 Let $K$ be complete with a discrete valuation, and let $\alpha_1, \dots, \alpha_l$ be the roots of $g(x)$ of valuation $m = \frac he$. Let $\beta_i \in \bar k$ be the class of $\alpha_i^e/\pi^h$ in the residue field of $\bar K$.
 
 1. We have $\prod_{i = 1}^{l}(y - \beta_i) = c\,r(y)^e$ with a constant $c \in k^\times$.

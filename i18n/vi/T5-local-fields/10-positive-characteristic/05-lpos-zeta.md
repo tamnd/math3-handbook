@@ -1,7 +1,7 @@
 ---
 title: "Một hàm zeta có dạng phân thức"
 source: content/T5-local-fields/10-positive-characteristic/05-lpos-zeta.md
-source_hash: "de49acdc"
+source_hash: "7033c083"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Với $n = 2$, ta được $N_2 = \frac{q^2 - q}2$. Tổng quát, $N_n = \frac{q
 Cho $q$ lẻ, và cho $g \in A$ là một đa thức không có nhân tử bình phương, có bậc $n \geq 1$ và hệ số cao nhất $c$. Sự phân rã của các chỗ trong $F(\sqrt g)$ được chứa trong một hàm duy nhất,
 $$ L(u, g) = \sum_{a \text{ monic}} \left(\frac ga\right)u^{\deg a} = \prod_P \frac1{1 - \left(\frac gP\right)u^{\deg P}} . $$ {#eq:lpos-l}
 
-::: proposition prop:lpos-zeta (Hàm L là một đa thức)
+::: proposition prop:lpos-zeta (Hàm L là một đa thức) {lean="none: Mathlib không có hàm L của các đặc trưng của vành đa thức"}
 1. Hàm $L(u, g)$ là một đa thức theo $u$ có các hệ số nguyên và có bậc không vượt quá $n - 1$.
 2. Nếu $n$ chẵn thì $1 - \chi(c)u$ là ước của $L(u, g)$.
 :::

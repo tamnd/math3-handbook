@@ -8,7 +8,7 @@ By the primitive element theorem (@thm:sepn-primitive-element) $L = K(a)$. Let $
 $$ h(x) = h_1(x) \cdots h_g(x) , $$ {#eq:lext-local-factors}
 with monic irreducible $h_j \in K_v[x]$. They are different, because $h(x)$ is separable.
 
-::: theorem thm:lext-tensor (Places over $v$)
+::: theorem thm:lext-tensor (Places over $v$) {lean="none: Mathlib has the places of a number field and their completions, but not the decomposition of the tensor product"}
 Let $K$, $v$ and $L = K(a)$ be as above.
 
 1. For each $j$ there is exactly one place $w_j$ of $L$ over $v$ with an isomorphism $K_v[x]/(h_j) \cong L_{w_j}$ over $K_v$ that maps $x$ to $a$. The places $w_1, \dots, w_g$ are different, and they are all the places of $L$ over $v$.
@@ -29,7 +29,7 @@ In particular, $\sum_{w \mid v} [L_w : K_v] = [L : K]$.
 
 For $K = \mathbb{Q}$ and $v = p$ this is @thm:padl-factors. Here it holds for all fields with an absolute value. For $K = \mathbb{Q}$ and $v = \infty$ the factors $h_j(x)$ have degree $1$ or $2$, and we get the real places and the complex places of a number field.
 
-::: corollary cor:lext-local-norm (Local degrees, norms and traces)
+::: corollary cor:lext-local-norm (Local degrees, norms and traces) {lean="none: the proof needs the decomposition of the tensor product into completions, which Mathlib does not have"}
 Let $y \in L$.
 
 1. The norm and the trace are $N_{L/K}(y) = \prod_{w \mid v} N_{L_w/K_v}(y)$ and $\operatorname{Tr}_{L/K}(y) = \sum_{w \mid v} \operatorname{Tr}_{L_w/K_v}(y)$.

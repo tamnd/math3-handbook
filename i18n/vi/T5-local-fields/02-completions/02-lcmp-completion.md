@@ -1,7 +1,7 @@
 ---
 title: "Phép bổ sung đầy đủ giữ lại những gì"
 source: content/T5-local-fields/02-completions/02-lcmp-completion.md
-source_hash: "938ec080"
+source_hash: "133615b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $K$ là một trường có giá trị tuyệt đối, và gọi $\hat K$ l�
 
 Phép bổ sung đầy đủ có thể làm thay đổi nhiều. Nhóm giá trị của $\mathbb{Q}$ với giá trị tuyệt đối thông thường là nhóm đếm được các số hữu tỉ dương, còn nhóm giá trị của bổ sung đầy đủ $\mathbb{R}$ là nhóm tất cả các số thực dương. Trong trường hợp phi Archimedes, không xuất hiện giá trị mới nào, và cũng không xuất hiện lớp thặng dư mới nào.
 
-::: proposition prop:lcmp-invariants (Nhóm giá trị và trường thặng dư của bổ sung đầy đủ)
+::: proposition prop:lcmp-invariants (Nhóm giá trị và trường thặng dư của bổ sung đầy đủ) {lean="none: Mathlib có bổ sung đầy đủ của một trường có giá trị tuyệt đối, nhưng không có nhóm giá trị và trường thặng dư của nó"}
 Giả sử giá trị tuyệt đối của $K$ là phi Archimedes.
 
 1. $\hat K$ có cùng nhóm giá trị với $K$: với mỗi $x \in \hat K$ khác 0 và mỗi $a \in K$ có $\lvert x - a \rvert < \lvert x \rvert$, ta có $\lvert a \rvert = \lvert x \rvert$.
@@ -54,7 +54,7 @@ Giả sử $a_n \to x$ và $b_n \to y$. Khi đó $a_n + b_n \to x + y$ và $a_nb
 Theo cách dựng, ảnh nằm trong bao đóng của $\sigma(K)$. Vì $\hat\sigma$ bảo toàn khoảng cách, ảnh là một không gian đầy đủ, nên nó đóng trong $L$. Nó chứa $\sigma(K)$, nên nó là toàn bộ bao đóng.
 :::
 
-::: corollary cor:lcmp-recognize (Cách nhận ra một bổ sung đầy đủ)
+::: corollary cor:lcmp-recognize (Cách nhận ra một bổ sung đầy đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $L$ là một trường đầy đủ và $K$ là một trường con trù mật, với giá trị tuyệt đối của $L$. Khi đó phép bao hàm thác triển thành một đẳng cấu $\hat K \cong L$ bảo toàn giá trị tuyệt đối.
 :::
 

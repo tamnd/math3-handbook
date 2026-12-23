@@ -11122,6 +11122,39 @@
     vi: [các điểm lùi]
   home: G9/02-transversality/08-trnv-generic
   prerequisites: [fold-point]
+- id: mod-2-intersection-number
+  term:
+    en: intersection number modulo 2
+    vi: số giao modulo 2
+  forms:
+    en: [intersection numbers modulo 2]
+    vi: [các số giao modulo 2]
+  home: G9/03-intersection-mod-2/02-mint-number
+  prerequisites: [transverse-maps, smooth-homotopy, mod-2-degree]
+- id: one-sided-curve
+  term:
+    en: one-sided curve
+    vi: đường cong một phía
+  forms:
+    en: [one-sided curves]
+    vi: [các đường cong một phía]
+  home: G9/03-intersection-mod-2/04-mint-self
+  prerequisites: [mod-2-intersection-number, normal-bundle]
+- id: mod-2-winding-number
+  term:
+    en: winding number modulo 2
+    vi: số vòng quấn modulo 2
+  forms:
+    en: [winding numbers modulo 2]
+    vi: [các số vòng quấn modulo 2]
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, mod-2-degree]
+- id: separation-theorem-for-hypersurfaces
+  term:
+    en: separation theorem for hypersurfaces
+    vi: định lý tách cho siêu mặt
+  home: G9/03-intersection-mod-2/05-mint-separation
+  prerequisites: [mod-2-intersection-number, jordan-brouwer-separation, simply-connected-space]
 # G17 Geometric Group Theory, Chapter 1: Cayley graphs and the word metric.
 - id: word-length
   term:

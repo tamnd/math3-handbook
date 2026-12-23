@@ -90,7 +90,7 @@ The same two numbers decide if two forms are equivalent, by @thm:lqfm-classifica
 
 A zero in $\mathbb{Q}_p$ has infinitely many digits, so we ask for the first digits. When is a solution of a congruence good enough?
 
-::: proposition prop:lqfm-lifting (From a congruence to a zero)
+::: proposition prop:lqfm-lifting (From a congruence to a zero) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 Let $a_1, \dots, a_n \in \mathbb{Z}_p$ have the valuation $0$ or $1$, let $Q = \langle a_1, \dots, a_n \rangle$, and put $m = 3$ if $p$ is odd and $m = 5$ if $p = 2$. Let $x \in \mathbb{Z}_p^n$ with $Q(x) \equiv 0 \pmod{p^m}$, and let $x_j$ be a unit. Then there is a $\xi \in \mathbb{Z}_p$ with $\xi \equiv x_j \pmod{p^{m - 2}}$ such that $Q$ is $0$ if we replace $x_j$ by $\xi$.
 
 So $Q$ is isotropic over $\mathbb{Q}_p$ if and only if the congruence $Q(x) \equiv 0 \pmod{p^m}$ has a solution with a coordinate that is a unit.

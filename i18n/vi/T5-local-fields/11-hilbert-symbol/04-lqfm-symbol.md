@@ -1,7 +1,7 @@
 ---
 title: "Ký hiệu Hilbert"
 source: content/T5-local-fields/11-hilbert-symbol/04-lqfm-symbol.md
-source_hash: "c2e46ded"
+source_hash: "c7f142c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Trên $\mathbb{C}$, ký hiệu luôn bằng $1$. Trên $\mathbb{R}$, nó bằng 
 
 Nếu $a$ không phải là một bình phương thì $z^2 - ax^2$ là chuẩn của $z + x\sqrt a$ từ trường $K(\sqrt a)$.
 
-::: proposition prop:lqfm-norm (Ký hiệu là một điều kiện về chuẩn)
+::: proposition prop:lqfm-norm (Ký hiệu là một điều kiện về chuẩn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường có đặc số khác $2$, và cho $a, b \in K^\times$. Phương trình $z^2 = ax^2 + by^2$ có một nghiệm không tầm thường trong $K$ khi và chỉ khi $b$ là chuẩn của một phần tử của $K(\sqrt a)^\times$. Nếu $a$ là một bình phương thì $K(\sqrt a) = K$, chuẩn là ánh xạ đồng nhất, và cả hai phát biểu đều đúng với mỗi $b$.
 :::
 
@@ -39,7 +39,7 @@ Quy tắc cuối cùng là quy tắc thứ hai với $b = a$, vì $-a^2$ và $-1
 
 Nhóm $N_a$ chứa mọi bình phương $c^2 = N(c)$. Với một trường địa phương $K$, ta biết độ lớn của nhóm này.
 
-::: theorem thm:lqfm-symbol (Ký hiệu Hilbert nhân tính theo từng biến và không suy biến)
+::: theorem thm:lqfm-symbol (Ký hiệu Hilbert nhân tính theo từng biến và không suy biến) {lean="none: chứng minh cần chỉ số của các bình phương và các nhóm chuẩn của các mở rộng bậc hai, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$. Với mọi $a, a', b, b' \in K^\times$, ta có
 $$ (a, bb') = (a, b)(a, b') , \qquad (aa', b) = (a, b)(a', b) . $$ {#eq:lqfm-bimultiplicative}
 Nếu $a$ không phải là một bình phương thì có một $b \in K^\times$ với $(a, b) = -1$. Trong trường hợp này, $N_a$ là một nhóm con chỉ số $2$ của $K^\times$.
@@ -57,7 +57,7 @@ Nếu ta định nghĩa một dấu bằng @eq:lqfm-symbol trên $\mathbb{Q}$ th
 
 Nhóm $K^\times/K^{\times 2}$ là một không gian vectơ trên $\mathbb{F}_2$. Số chiều của nó là $2$ nếu $q$ lẻ, và là $d + 2$ nếu $K$ là một mở rộng của $\mathbb{Q}_2$ có bậc $d$ (@cor:lcdv-square-classes, và @prop:padl-squares cho $\mathbb{Q}_p$). Ta viết các giá trị $1$ và $-1$ thành $0$ và $1$ trong $\mathbb{F}_2$. Khi đó ký hiệu là một dạng song tuyến tính đối xứng trên không gian này, và định lý nói rằng dạng đó không suy biến. Từ đây, đại số tuyến tính cho hai điều mà ta sẽ dùng về sau.
 
-::: corollary cor:lqfm-duality (Ký hiệu cho trước)
+::: corollary cor:lqfm-duality (Ký hiệu cho trước) {lean="none: chứng minh cần tính không suy biến của ký hiệu Hilbert, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số khác $2$.
 
 1. Cho $a, a' \in K^\times$ sao cho $a$, $a'$ và $aa'$ đều không phải là bình phương. Khi đó với mọi cặp dấu $s, s' \in \{1, -1\}$, có một $x \in K^\times$ sao cho $(a, x) = s$ và $(a', x) = s'$.

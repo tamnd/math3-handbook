@@ -8,7 +8,7 @@ For $a, b \in \mathbb{Q}^\times$ we have a sign $(a, b)_v$ for each place $v$. T
 The symbols $(a, b)_v$ for eight pairs. A filled box is the value $-1$. No other place has the value $-1$ for these pairs. The number of filled boxes in each row is even.
 :::
 
-::: theorem thm:lhmk-product-formula (Product formula)
+::: theorem thm:lhmk-product-formula (Product formula) {lean="none: the proof needs the formulas for the Hilbert symbol together with quadratic reciprocity, which this library has not stated yet"}
 Let $a, b \in \mathbb{Q}^\times$. Then $(a, b)_v = 1$ for all places $v$ except finitely many, and
 $$ \prod_v (a, b)_v = 1 . $$ {#eq:lhmk-product-formula}
 The product goes over all primes and $v = \infty$.
@@ -41,7 +41,7 @@ The symbols of two primes $p$ and $\ell$. The places $p$ and $\ell$ show the two
 2. The pair $(-1, -21)$. The four signs at $\infty$, $2$, $3$ and $7$ are $-1$. So $x^2 + z^2 = -21y^2$ has no zero at four places.
 :::
 
-::: corollary cor:lhmk-one-place (One place is free)
+::: corollary cor:lhmk-one-place (One place is free) {lean="none: the proof needs the product formula for the Hilbert symbol, which this library has not stated yet"}
 Let $Q$ be a form of rank $3$ over $\mathbb{Q}$. The number of places $v$ such that $Q$ has no zero in $\mathbb{Q}_v$ is finite and even. If $Q$ has a zero in $\mathbb{Q}_v$ for all places $v$ except perhaps one, then it has a zero at this place too.
 :::
 

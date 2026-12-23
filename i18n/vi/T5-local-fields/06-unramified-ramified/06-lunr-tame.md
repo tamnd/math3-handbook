@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hiền"
 source: content/T5-local-fields/06-unramified-ramified/06-lunr-tame.md
-source_hash: "6584e386"
+source_hash: "f54bf6ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $K$ là một trường đầy đủ với một định giá rời rạc v�
 
 Ta nói gọn là *hiền*. Mỗi mở rộng không phân nhánh đều là hiền. Một mở rộng không phải là hiền được gọi là *hoang dã*, và Chương 7 đo xem nó hoang dã đến mức nào.
 
-::: theorem thm:lunr-tame (Mở rộng hiền phân nhánh hoàn toàn)
+::: theorem thm:lunr-tame (Mở rộng hiền phân nhánh hoàn toàn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường đầy đủ với một định giá rời rạc, và cho $e \geq 1$ không chia hết cho đặc số thặng dư.
 
 1. Với mỗi phần tử đơn trị hóa $\pi'$ của $K$ và mỗi nghiệm $\Pi$ của $x^e - \pi'$, trường $K(\Pi)$ phân nhánh hoàn toàn bậc $e$ trên $K$.
@@ -28,7 +28,7 @@ Phần 1 đúng vì $x^e - \pi'$ là một đa thức Eisenstein. Với phần 2
 
 Nói bằng lời: ta nhân phần tử đơn trị hóa với một phần tử khả nghịch chính sao cho lũy thừa bậc $e$ của nó nằm trong $K$. Ta làm được như vậy vì mỗi phần tử khả nghịch chính có một căn bậc $e$. Khi $p \mid e$, điều này sai, và do đó định lý cũng sai: $\mathbb{Q}_2(\sqrt3)$ không được sinh bởi căn bậc hai của một phần tử đơn trị hóa.
 
-::: corollary cor:lunr-tame-count (Số các mở rộng hiền)
+::: corollary cor:lunr-tame-count (Số các mở rộng hiền) {lean="none: chứng minh cần mô tả các mở rộng phân nhánh hiền qua các căn của phần tử đơn trị hóa, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương với $k = \mathbb{F}_q$, và cho $e$ nguyên tố cùng nhau với $q$. Đặt $g = \gcd(e, q - 1)$. Các mở rộng phân nhánh hoàn toàn bậc $e$ được chia thành $g$ lớp đẳng cấu trên $K$. Mỗi lớp gồm $\frac eg$ trường con của $\bar K$, nên có tất cả $e$ trường con.
 :::
 
@@ -44,7 +44,7 @@ Do đó số lớp là chỉ số của $k^{\times e}$ trong nhóm cyclic $k^\ti
 
 ## Nhóm Galois
 
-::: proposition prop:lunr-tame-group (Hai phần tử sinh và một hệ thức)
+::: proposition prop:lunr-tame-group (Hai phần tử sinh và một hệ thức) {lean="none: chứng minh cần mô tả các mở rộng phân nhánh hiền qua các căn của phần tử đơn trị hóa, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương với $k = \mathbb{F}_q$, và cho $L/K$ là một mở rộng Galois hiền hữu hạn với $e = e(L/K)$ và $f = f(L/K)$. Đặt $I = \operatorname{Gal}(L/L_0)$, và cho $\Pi$ là một phần tử đơn trị hóa của $L$.
 
 1. Lớp của $\frac{\sigma(\Pi)}\Pi$ trong $\ell^\times$ là như nhau với mọi phần tử đơn trị hóa $\Pi$. Lớp này cho một đơn cấu $\theta \colon I \to \ell^\times$. Do đó $I$ là nhóm cyclic cấp $e$, và $e$ là ước của $q^f - 1$.
@@ -82,7 +82,7 @@ Nếu $p \equiv 3 \pmod 4$ thì $\mathbb{Q}_p(i)$ không phân nhánh bậc $2$.
 
 Các mở rộng hiền hữu hạn cũng cùng nằm trong một trường, là hợp của chúng.
 
-::: proposition prop:lunr-maximal-tame (Mở rộng hiền cực đại)
+::: proposition prop:lunr-maximal-tame (Mở rộng hiền cực đại) {lean="none: chứng minh cần mô tả các mở rộng phân nhánh hiền qua các căn của phần tử đơn trị hóa, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương với một phần tử đơn trị hóa $\pi$. Mỗi mở rộng hiền hữu hạn của $K$ trong $\bar K$ nằm trong một trường $K_r(\sqrt[m]\pi)$ với $p \nmid m$ và $m \mid q^r - 1$. Các trường này là mở rộng hiền và là mở rộng Galois của $K$. Do đó hợp của mọi mở rộng hiền hữu hạn là trường
 $$ K^{ur}(\sqrt[m]\pi \text{ với mọi } m \text{ sao cho } p \nmid m) . $$ {#eq:lunr-maximal-tame}
 :::

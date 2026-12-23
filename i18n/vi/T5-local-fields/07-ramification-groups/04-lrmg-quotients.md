@@ -1,14 +1,14 @@
 ---
 title: "Các nhóm thương"
 source: content/T5-local-fields/07-ramification-groups/04-lrmg-quotients.md
-source_hash: "72a0b1fd"
+source_hash: "01572f1e"
 translator: agent
 reviewed_by: ""
 ---
 
 Dãy các nhóm phân nhánh là một bản sao của một phần của lọc của nhóm các phần tử khả nghịch của $L$. Ánh xạ tương ứng là $\sigma \mapsto \frac{\sigma(\Pi)}\Pi$. Trong @prop:lunr-tame-group, ta đã dùng ánh xạ này cho các mở rộng phân nhánh hiền, và ở đó chỉ cần xét lớp modulo $\Pi$. Bây giờ ta đi qua mọi mức. Nhắc lại rằng $U_L^{(0)} = U_L$, $U_L/U_L^{(1)} \cong \ell^\times$, và $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ với $i \geq 1$ (@prop:lcdv-filtration).
 
-::: theorem thm:lrmg-quotients (Các nhóm thương của dãy)
+::: theorem thm:lrmg-quotients (Các nhóm thương của dãy) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi $i \geq 0$, ánh xạ
 $$ \theta_i \colon G_i/G_{i + 1} \to U_L^{(i)}/U_L^{(i + 1)} , \qquad \sigma \mapsto \frac{\sigma(\Pi)}\Pi , $$ {#eq:lrmg-theta}
 là một đồng cấu đơn ánh. Nó không phụ thuộc vào cách chọn phần tử đơn trị hóa $\Pi$. Do đó $G_0/G_1$ đẳng cấu với một nhóm con của $\ell^\times$, và với $i \geq 1$, nhóm $G_i/G_{i + 1}$ đẳng cấu với một nhóm con của nhóm cộng $\ell$.
@@ -28,7 +28,7 @@ Phần tử $\tau(\Pi)$ là một phần tử đơn trị hóa. Do đó thừa s
 
 Với $i \geq 1$, đẳng cấu $U_L^{(i)}/U_L^{(i + 1)} \cong \ell$ biến lớp của $1 + a\Pi^i$ thành lớp của $a$. Đẳng cấu này phụ thuộc vào $\Pi$. Khi viết $\theta_i(\sigma) \in \ell$, ta đã chọn một phần tử đơn trị hóa.
 
-::: corollary cor:lrmg-structure (Cấp của các nhóm)
+::: corollary cor:lrmg-structure (Cấp của các nhóm) {lean="none: chứng minh cần các đơn ánh từ các thương của dãy vào các nhóm đơn vị, mà thư viện này chưa phát biểu"}
 Gọi $p$ là đặc số của $k$.
 
 1. Nếu $p = 0$ thì $G_1 = 1$, và $G_0$ là nhóm cyclic.
@@ -46,7 +46,7 @@ Nếu $p = 0$ thì nhóm cộng $\ell$ không có nhóm con hữu hạn nào ngo
 
 Do đó cấp của $G_0/G_1$ là phần của $e$ nguyên tố cùng nhau với $p$, và cấp của $G_1$ là lũy thừa của $p$ trong $e$.
 
-::: corollary cor:lrmg-solvable (Các nhóm Galois trên một trường địa phương đều giải được)
+::: corollary cor:lrmg-solvable (Các nhóm Galois trên một trường địa phương đều giải được) {lean="none: chứng minh cần cấu trúc của các nhóm phân nhánh, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương. Khi đó nhóm Galois của mỗi mở rộng Galois hữu hạn của $K$ là một [[solvable-group|nhóm giải được]].
 :::
 

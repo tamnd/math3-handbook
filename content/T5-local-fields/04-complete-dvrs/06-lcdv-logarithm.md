@@ -26,7 +26,7 @@ converges, and it defines the **p-adic exponential**. For $\mathbb{Q}_p$ it is d
 The valuations $n\,v(x) - v(n)$ of the terms $x^n/n$ against $n$. Left: $\mathbb{Q}_5$ with $v(x) = 1$. The first term has the least valuation, and no other term reaches it. Right: $\mathbb{Q}_2$ with $v(x) = 1$. The terms $n = 1$ and $n = 2$ both have the valuation $1$, and they can cancel.
 :::
 
-::: theorem thm:lcdv-log-exp (Logarithm and exponential)
+::: theorem thm:lcdv-log-exp (Logarithm and exponential) {lean="none: Mathlib has no p-adic logarithm and no p-adic exponential"}
 1. $\log: U_K^{(1)} \to K$ is a continuous homomorphism: $\log(uw) = \log u + \log w$.
 2. For each integer $n > \frac e{p - 1}$ the logarithm is an isomorphism of topological groups $U_K^{(n)} \to \mathfrak{m}_K^n$, and its inverse is $\exp$. For $u \in U_K^{(n)}$ we have $v(\log u) = v(u - 1)$.
 3. The kernel of $\log$ on $U_K^{(1)}$ is the group of roots of unity in $K$ whose order is a power of $p$.

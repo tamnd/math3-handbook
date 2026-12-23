@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm"
 source: content/T5-local-fields/03-hensels-lemma/04-lhen-roots.md
-source_hash: "e1b34325"
+source_hash: "2523cbaf"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Số chữ số đúng $v_2(\xi - a_n)$ của các bước Newton cho $P(x)$, v�
 
 ## Căn của đơn vị
 
-::: proposition prop:lhen-roots-of-unity (Các căn của đơn vị có cấp nguyên tố cùng nhau với $p$)
+::: proposition prop:lhen-roots-of-unity (Các căn của đơn vị có cấp nguyên tố cùng nhau với $p$) {lean="none: chứng minh cần bổ đề Hensel trên một trường địa phương tổng quát, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương mà trường thặng dư có $q$ phần tử và có đặc số $p$. Phương trình $x^{q - 1} = 1$ có $q - 1$ nghiệm trong $K$, mỗi lớp khác không modulo $\mathfrak{m}$ có một nghiệm. Chúng là tất cả các căn của đơn vị trong $K$ có cấp nguyên tố cùng nhau với $p$.
 :::
 

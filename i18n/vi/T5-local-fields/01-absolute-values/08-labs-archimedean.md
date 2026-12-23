@@ -1,7 +1,7 @@
 ---
 title: "Trường đầy đủ với một giá trị tuyệt đối Archimedes"
 source: content/T5-local-fields/01-absolute-values/08-labs-archimedean.md
-source_hash: "696407c6"
+source_hash: "a6fac460"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Có thể làm yếu bất đẳng thức tam giác đến mức nào? Bổ đề sau trả lời câu hỏi này.
 
-::: lemma lem:labs-factor-two (Hệ số hai)
+::: lemma lem:labs-factor-two (Hệ số hai) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường, và cho $x \mapsto \lvert x \rvert$ là một hàm từ $K$ vào các số thực $\geq 0$ sao cho $\lvert x \rvert = 0$ khi và chỉ khi $x = 0$, sao cho $\lvert xy \rvert = \lvert x \rvert \lvert y \rvert$, và
 $$ \lvert x + y \rvert \leq 2\max(\lvert x \rvert, \lvert y \rvert) $$ {#eq:labs-factor-two}
 với mọi $x, y \in K$. Khi đó $\lvert x + y \rvert \leq \lvert x \rvert + \lvert y \rvert$ với mọi $x, y$. Vậy hàm này là một giá trị tuyệt đối.
@@ -28,7 +28,7 @@ Ngược lại, mọi giá trị tuyệt đối đều thỏa mãn @eq:labs-fact
 
 ## Định lý thứ hai của Ostrowski
 
-::: theorem thm:labs-archimedean (Định lý Ostrowski về các trường đầy đủ)
+::: theorem thm:labs-archimedean (Định lý Ostrowski về các trường đầy đủ) {lean="none: Mathlib chỉ có định lý Ostrowski cho các trường định chuẩn là đại số trên số thực"}
 Cho $K$ là một trường đầy đủ với một giá trị tuyệt đối Archimedes. Khi đó có một đẳng cấu trường $\sigma$ từ $K$ lên $\mathbb{R}$ hoặc lên $\mathbb{C}$ và một số $s$ với $0 < s \leq 1$ sao cho
 $$ \lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s \quad \text{với mọi } x \in K . $$ {#eq:labs-archimedean}
 :::
@@ -67,7 +67,7 @@ Khi $n \to \infty$, vế phải hội tụ tới $1$. Vậy $f(z_1) \leq m$, và
 
 Vậy một trường đầy đủ với giá trị tuyệt đối Archimedes không thể lớn hơn $\mathbb{C}$. Chẳng hạn, không có giá trị tuyệt đối nào trên $\mathbb{C}(t)$ thác triển giá trị tuyệt đối thông thường của $\mathbb{C}$. Nếu có một giá trị như vậy thì theo Bước 3, bổ sung đầy đủ sẽ đại số trên $\mathbb{R}$, nhưng $t$ siêu việt.
 
-::: corollary cor:labs-archimedean-embedding (Các chỗ Archimedes là các phép nhúng)
+::: corollary cor:labs-archimedean-embedding (Các chỗ Archimedes là các phép nhúng) {lean="none: chứng minh cần định lý Ostrowski về các trường đầy đủ, mà Mathlib không có"}
 Cho $\lvert x \rvert$ là một giá trị tuyệt đối Archimedes trên một trường $K$. Khi đó có một phép nhúng $\sigma \colon K \to \mathbb{C}$ và một $s$ với $0 < s \leq 1$ sao cho $\lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s$ với mọi $x \in K$.
 :::
 

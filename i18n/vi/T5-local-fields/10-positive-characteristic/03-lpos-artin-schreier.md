@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng bậc p"
 source: content/T5-local-fields/10-positive-characteristic/03-lpos-artin-schreier.md
-source_hash: "2b2f03c5"
+source_hash: "d764ff28"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong mục này, $K = \mathbb{F}_q((t))$ với $q = p^f$. Với $n$ nguyên t�
 
 ## Mở rộng không tách được
 
-::: proposition prop:lpos-inseparable (Một mở rộng không tách được)
+::: proposition prop:lpos-inseparable (Một mở rộng không tách được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Trường $K$ có đúng một mở rộng không tách được bậc $p$ trong $\bar K$. Mở rộng đó là $K(\sqrt[p]t) = \mathbb{F}_q((\sqrt[p]t))$, và nó gồm các căn bậc $p$ của mọi phần tử của $K$.
 :::
 
@@ -30,7 +30,7 @@ Ta cố định một phần tử $c_0 \in \mathbb{F}_q$ với $\operatorname{Tr
 $$ a = jc_0 + \sum_{m > 0,\ p \nmid m} a_mt^{-m} , \qquad 0 \leq j < p , \quad a_m \in \mathbb{F}_q , $$ {#eq:lpos-reduced}
 trong đó chỉ có hữu hạn $a_m \neq 0$.
 
-::: theorem thm:lpos-artin-schreier (Các mở rộng cyclic bậc $p$)
+::: theorem thm:lpos-artin-schreier (Các mở rộng cyclic bậc $p$) {lean="none: Mathlib không có lý thuyết Artin-Schreier cho các trường chuỗi Laurent"}
 Cho $K = \mathbb{F}_q((t))$.
 
 1. Mỗi lớp của $K/\wp(K)$ chứa đúng một phần tử rút gọn.
@@ -69,7 +69,7 @@ Phép rút gọn của $a = t^{-6} + t^{-4} + t^{-1} + 1$ trên $\mathbb{F}_2$. 
 Cấp của cực điểm của $a$ là điểm nhảy chỉ khi nó nguyên tố cùng nhau với $p$. Với $a = t^{-p^2}$, phần tử rút gọn là $t^{-1}$, và điểm nhảy là $1$. Trên một trường thặng dư không hoàn chỉnh, hệ số $a_{-pm}$ có thể không có căn bậc $p$. Khi đó phép rút gọn dừng lại sớm hơn, và định lý không còn đúng.
 :::
 
-::: corollary cor:lpos-infinitely-many (Vô số mở rộng)
+::: corollary cor:lpos-infinitely-many (Vô số mở rộng) {lean="none: chứng minh cần sự phân loại các mở rộng Artin-Schreier, mà thư viện này chưa phát biểu"}
 Trường $K$ có vô số mở rộng cyclic bậc $p$ trong $\bar K$. Với mỗi $m \geq 1$ thỏa mãn $p \nmid m$, có một mở rộng như vậy với điểm nhảy $m$.
 :::
 

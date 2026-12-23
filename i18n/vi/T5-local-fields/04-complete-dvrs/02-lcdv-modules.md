@@ -1,14 +1,14 @@
 ---
 title: "Môđun trên một vành đầy đủ"
 source: content/T5-local-fields/04-complete-dvrs/02-lcdv-modules.md
-source_hash: "3f755ffd"
+source_hash: "8cbc1bbf"
 translator: agent
 reviewed_by: ""
 ---
 
 Vành $\mathcal{O}_K$ là một [[discrete-valuation-ring|vành định giá rời rạc]]: các iđêan của nó là $0$ và các lũy thừa $\pi^n\mathcal{O}_K$ (@thm:dede-dvr). Nói riêng, nó là một miền iđêan chính. Trên một vành đầy đủ thuộc loại này, một câu hỏi về môđun thường có thể được trả lời modulo $\pi$.
 
-::: lemma lem:lcdv-generators (Nâng các phần tử sinh)
+::: lemma lem:lcdv-generators (Nâng các phần tử sinh) {lean="none: Mathlib chỉ có bổ đề Nakayama cho môđun hữu hạn sinh"}
 Cho $M$ là một $\mathcal{O}_K$-môđun với $\bigcap_n \pi^nM = 0$. Cho $m_1, \dots, m_r \in M$ là các phần tử có lớp sinh ra $M/\pi M$ trên $k$. Khi đó $m_1, \dots, m_r$ sinh ra $M$. Nếu các lớp này là một cơ sở của $M/\pi M$, và $\pi m = 0$ chỉ xảy ra khi $m = 0$, thì $m_1, \dots, m_r$ là một cơ sở của $M$.
 :::
 
@@ -32,7 +32,7 @@ Xét $M = K$. Khi đó $\pi M = M$, nên $M/\pi M = 0$ được sinh bởi tập
 
 Áp dụng đầu tiên của ta là cho chính vành $\mathcal{O}_K$.
 
-::: proposition prop:lcdv-over-qp (Các trường địa phương chứa $\mathbb{Q}_p$)
+::: proposition prop:lcdv-over-qp (Các trường địa phương chứa $\mathbb{Q}_p$) {lean="none: chứng minh cần bao đóng của các số hữu tỉ trong một trường địa phương và cấu trúc môđun trên các số nguyên p-adic, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường địa phương có đặc số $0$, và giả sử $k$ có $q = p^f$ phần tử. Khi đó bao đóng của $\mathbb{Q}$ trong $K$ là $\mathbb{Q}_p$, và $\mathcal{O}_K$ là một $\mathbb{Z}_p$-môđun tự do có hạng $e_Kf$. Nói riêng, $K$ là một mở rộng hữu hạn của $\mathbb{Q}_p$ có bậc $d = e_Kf$.
 :::
 
@@ -48,7 +48,7 @@ Mỗi phần tử của $K$ là một phần tử của $\mathcal{O}_K$ chia cho
 
 Cho $B$ là một vành chứa $\mathcal{O}_K$, với một phần tử $\Pi$ là ước của $\pi$. Khi nào các tích của chữ số và lũy thừa của $\Pi$ mô tả được $B$?
 
-::: proposition prop:lcdv-larger-ring (Một cơ sở từ các chữ số và các lũy thừa)
+::: proposition prop:lcdv-larger-ring (Một cơ sở từ các chữ số và các lũy thừa) {lean="none: chứng minh cần bổ đề nâng các phần tử sinh, mà thư viện này chưa phát biểu"}
 Cho $B$ là một vành giao hoán chứa $\mathcal{O}_K$, sao cho $\pi$ không phải là ước của không trong $B$ và $\bigcap_n \pi^nB = 0$. Cho $\Pi \in B$ sao cho $\Pi^eB = \pi B$ với một số nguyên $e \geq 1$. Giả sử các lớp của $w_1, \dots, w_f \in B$ là một cơ sở của $B/\Pi B$ trên $k$. Khi đó $ef$ phần tử
 $$ w_i\Pi^j , \qquad 1 \leq i \leq f , \quad 0 \leq j < e , $$ {#eq:lcdv-basis}
 là một cơ sở của $B$ trên $\mathcal{O}_K$.
