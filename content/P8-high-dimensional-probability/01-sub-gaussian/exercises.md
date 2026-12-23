@@ -31,7 +31,7 @@ Prove the remaining parts of @prop:sgv-psi1: (3) gives (1), (1) gives (2), (2) g
 :::
 
 ::: exercise exr:sgv-poisson-lower {level=2}
-Let $X$ have the Poisson law with mean $\mu$. Show that $\mathbb{P}(X \le \mu - t) \le e^{-t^2/(2\mu)}$ for $0 \le t \le \mu$. The upper tail is heavier (@prop:sgv-poisson). Compare the bound with the exact value $1.1 \cdot 10^{-5}$ of $\mathbb{P}(X \le 60)$ for $\mu = 100$.
+Let $X$ have the Poisson law with mean $\mu > 0$. Show that $\mathbb{P}(X \le \mu - t) \le e^{-t^2/(2\mu)}$ for $0 \le t \le \mu$. The upper tail is heavier (@prop:sgv-poisson). Compare the bound with the exact value $1.1 \cdot 10^{-5}$ of $\mathbb{P}(X \le 60)$ for $\mu = 100$.
 :::
 
 ::: exercise exr:sgv-nonnegative {level=2}
@@ -59,7 +59,7 @@ Let $S = \sum_i a_i\varepsilon_i$ with independent random signs.
 ::: exercise exr:sgv-boosting {level=3}
 A randomized program answers a question with yes or no. Its answer is right with probability $\frac{1}{2} + \delta$, where $0 < \delta < \frac{1}{2}$. Run it $N$ times independently, with $N$ odd, and take the majority of the answers.
 
-1. Show that the majority is wrong with a probability of at most $e^{-2\delta^2N}$. How many runs are enough for an error of at most $\varepsilon$?
+1. Show that the majority is wrong with a probability of at most $e^{-2\delta^2N}$. Let $0 < \eta < 1$. How many runs are enough for an error of at most $\eta$?
 2. Show that the majority is right with a probability of at most $\frac{1}{2} + \delta\sqrt{N}$. So the order $\delta^{-2}$ in part 1 is necessary.
 :::
 
@@ -72,7 +72,7 @@ Let $\xi$ be 1 with probability $p$ and 0 with probability $1 - p$, where $0 < p
 :::
 
 ::: exercise exr:sgv-best-constant {level=4 source=latalaoleszkiewicz1994}
-Let $S = \sum_{i=1}^n a_i\varepsilon_i$ with independent random signs. Prove that $\mathbb{E}|S| \ge \frac{1}{\sqrt{2}}|a|$, and that the constant $\frac{1}{\sqrt{2}}$ is the best one. Write $f(\varepsilon) = |\sum_i a_i\varepsilon_i|$ as a combination of the products $w_A(\varepsilon) = \prod_{i \in A}\varepsilon_i$, and study the operator $Lf(\varepsilon) = \frac{1}{2}\sum_i (f(\varepsilon) - f(\varepsilon^{(i)}))$, where $\varepsilon^{(i)}$ is $\varepsilon$ with the sign of the coordinate $i$ changed.
+Let $S = \sum_{i=1}^n a_i\varepsilon_i$ with independent random signs. Prove that $\mathbb{E}|S| \ge \frac{1}{\sqrt{2}}|a|$, and that the constant $\frac{1}{\sqrt{2}}$ is the best one. For $x \in \{-1, 1\}^n$ write $f(x) = |\sum_i a_ix_i|$ as a combination of the products $w_A(x) = \prod_{i \in A}x_i$, and study the operator $Lf(x) = \frac{1}{2}\sum_i (f(x) - f(x^{(i)}))$, where $x^{(i)}$ is $x$ with the sign of the coordinate $i$ changed.
 :::
 
 ::: exercise exr:sgv-ratio {level=2 compute=true}

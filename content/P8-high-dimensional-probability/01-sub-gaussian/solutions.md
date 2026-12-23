@@ -21,12 +21,12 @@ title: Solutions
 
 ::: answer chk:sgv-sums
 1. The sum is Gaussian with variance $n$, so its norm is $\sqrt{8n/3}$. The bound is $\sqrt{\frac{16}{3} \cdot n \cdot \frac{8}{3}}$. It is too large by the factor $\frac{4}{\sqrt{3}} \approx 2.3$.
-2. For $X_1 = X_2 = \varepsilon$ the square of the norm of the sum is $4\lVert \varepsilon \rVert_{\psi_2}^2$, and the sum of the squares is $2\lVert \varepsilon \rVert_{\psi_2}^2$.
+2. For $X_1 = X_2 = \varepsilon_1$ the square of the norm of the sum is $4\lVert \varepsilon_1 \rVert_{\psi_2}^2$, and the sum of the squares is $2\lVert \varepsilon_1 \rVert_{\psi_2}^2$.
 :::
 
 ::: answer chk:sgv-psi1
 1. $X/\mu$ has the exponential law with mean 1, so $\lVert X \rVert_{\psi_1} = 2\mu$. By @lem:sgv-product $\lVert \sqrt{X} \rVert_{\psi_2} = \sqrt{2\mu}$.
-2. $\lVert gh \rVert_{\psi_1} \le \frac{8}{3}$, so $\mathbb{P}(|gh| \ge t) \le 2e^{-3t/8}$.
+2. $\lVert gg' \rVert_{\psi_1} \le \frac{8}{3}$, so $\mathbb{P}(|gg'| \ge t) \le 2e^{-3t/8}$.
 :::
 
 ::: answer chk:sgv-bernstein
@@ -119,11 +119,11 @@ For the upper tail only two moments are assumed. A variable with the density $3x
 :::
 
 ::: solution exr:sgv-gaussian-max
-Let $L = \sqrt{2\log N}$, $Z_N = \max_{i \le N} g_i$ and $0 < \varepsilon < 1$. By @prop:sgv-maximum $\mathbb{E}[Z_N] \le L$. For the lower bound let $u = (1 - \varepsilon)L$. The density of $g$ decreases on $[u, u + 1]$, so $\mathbb{P}(g \ge u) \ge \frac{1}{\sqrt{2\pi}}e^{-(u + 1)^2/2}$. Since $N = e^{L^2/2}$,
-$$ N\,\mathbb{P}(g \ge u) \ge \frac{1}{\sqrt{2\pi}}\exp\Big(\frac{L^2}{2}\big(1 - (1 - \varepsilon)^2\big) - (1 - \varepsilon)L - \frac{1}{2}\Big) \to \infty . $$
+Let $L = \sqrt{2\log N}$, $Z_N = \max_{i \le N} g_i$ and $0 < \eta < 1$. By @prop:sgv-maximum $\mathbb{E}[Z_N] \le L$. For the lower bound let $u = (1 - \eta)L$. The density of $g$ decreases on $[u, u + 1]$, so $\mathbb{P}(g \ge u) \ge \frac{1}{\sqrt{2\pi}}e^{-(u + 1)^2/2}$. Since $N = e^{L^2/2}$,
+$$ N\,\mathbb{P}(g \ge u) \ge \frac{1}{\sqrt{2\pi}}\exp\Big(\frac{L^2}{2}\big(1 - (1 - \eta)^2\big) - (1 - \eta)L - \frac{1}{2}\Big) \to \infty . $$
 By independence $\mathbb{P}(Z_N < u) = (1 - \mathbb{P}(g \ge u))^N \le e^{-N\,\mathbb{P}(g \ge u)} \to 0$. On the event $Z_N < u$ we use $Z_N \ge g_1 \ge -|g_1|$. So
 $$ \mathbb{E}[Z_N] \ge u\,\mathbb{P}(Z_N \ge u) - \mathbb{E}|g_1| . $$
-Divide by $L$. The lower limit of $\mathbb{E}[Z_N]/L$ is at least $1 - \varepsilon$, and this holds for each $\varepsilon$.
+Divide by $L$. The lower limit of $\mathbb{E}[Z_N]/L$ is at least $1 - \eta$, and this holds for each $\eta$.
 :::
 
 ::: solution exr:sgv-khinchin-l1
@@ -132,7 +132,7 @@ Divide by $L$. The lower limit of $\mathbb{E}[Z_N]/L$ is at least $1 - \varepsil
 :::
 
 ::: solution exr:sgv-boosting
-1. Let $S$ be the number of right answers. The majority is wrong if $S \le \frac{N}{2}$, that is, if $S$ is below its mean by at least $\delta N$. Hoeffding's inequality gives $e^{-2(\delta N)^2/N} = e^{-2\delta^2N}$. This is at most $\varepsilon$ for $N \ge \frac{1}{2\delta^2}\log\frac{1}{\varepsilon}$. For $\delta = 0.1$ and $\varepsilon = 10^{-6}$ that is $N = 691$. The exact error is then $5.4 \cdot 10^{-8}$.
+1. Let $S$ be the number of right answers. The majority is wrong if $S \le \frac{N}{2}$, that is, if $S$ is below its mean by at least $\delta N$. Hoeffding's inequality gives $e^{-2(\delta N)^2/N} = e^{-2\delta^2N}$. This is at most $\eta$ for $N \ge \frac{1}{2\delta^2}\log\frac{1}{\eta}$. For $\delta = 0.1$ and $\eta = 10^{-6}$ that is $N = 691$. The exact error is then $5.4 \cdot 10^{-8}$.
 2. Let $N = 2m + 1$, and let $f(x)$ be the probability that the majority is right if one answer is right with probability $x$. Then $f(x) = \sum_{k > m} \binom{N}{k}x^k(1 - x)^{N - k}$. In the derivative all terms except one cancel in pairs, and $f'(x) = N\binom{2m}{m}\big(x(1 - x)\big)^m \le N\binom{2m}{m}4^{-m}$. Let $w_m = \binom{2m}{m}4^{-m} = \prod_{k=1}^m \frac{2k - 1}{2k}$. Then
 $$ (2m + 1)\,w_m^2 = \prod_{k=1}^m \frac{(2k - 1)(2k + 1)}{(2k)^2} \le 1 , $$
 so $f'(x) \le N/\sqrt{N} = \sqrt{N}$. By symmetry $f(\frac{1}{2}) = \frac{1}{2}$, and the mean value theorem gives $f(\frac{1}{2} + \delta) \le \frac{1}{2} + \delta\sqrt{N}$. To be right with probability $\frac{3}{4}$, the majority needs $N \ge \frac{1}{16\delta^2}$.
@@ -152,18 +152,18 @@ Let $\ell = \log\frac{1 - p}{p} \ne 0$. Then $1 - 2p = \tanh\frac{\ell}{2}$, so 
 $$ \log\mathbb{E}[e^{\lambda(\xi - p)}] = -\lambda p + \frac{\ell}{2} + \frac{s}{2} + \log\frac{\cosh(s/2)}{\cosh(\ell/2)} = \frac{\lambda}{2}\tanh\frac{\ell}{2} + \log\frac{\cosh(s/2)}{\cosh(\ell/2)} . $$
 By the choice of $c$ we have $\frac{\lambda}{2}\tanh\frac{\ell}{2} = 2c\ell\lambda$, and $c\lambda^2 - 2c\ell\lambda = cs^2 - c\ell^2$. So the claim says $G(s) \ge G(\ell)$ for the even function $G(s) = cs^2 - \log\cosh\frac{s}{2}$. For $s > 0$
 $$ G'(s) = \frac{s}{2}\Big(4c - \frac{\tanh(s/2)}{s}\Big) . $$
-The function $\tanh$ is concave on $[0, \infty)$ with $\tanh 0 = 0$, so $\frac{\tanh(s/2)}{s}$ decreases strictly. It equals $4c$ at $s = |\ell|$. So $G$ decreases on $[0, |\ell|]$ and increases after it, and its minimum is $G(|\ell|) = G(\ell)$. At $s = \ell$, that is, $\lambda = 2\ell$, there is equality, so no smaller constant will do.
+The function $\tanh$ is strictly concave on $[0, \infty)$ with $\tanh 0 = 0$, so $\frac{\tanh(s/2)}{s}$ decreases strictly. It equals $4c$ at $s = |\ell|$. So $G$ decreases on $[0, |\ell|]$ and increases after it, and its minimum is $G(|\ell|) = G(\ell)$. At $s = \ell$, that is, $\lambda = 2\ell$, there is equality, so no smaller constant will do.
 
 For $S$ with the law $\operatorname{Bin}(n, p)$ this gives $\mathbb{P}(S - np \ge t) \le \exp(-\frac{t^2}{4c(p)n})$. For $p = 0.01$ we have $c = 0.0533$, so the exponent of Hoeffding is multiplied by $\frac{0.125}{0.0533} \approx 2.3$.
 :::
 
 ::: solution exr:sgv-best-constant
-The products $w_A$ for $A \subseteq \{1, \ldots, n\}$ are orthonormal: $\mathbb{E}[w_Aw_B] = 1$ if $A = B$ and 0 otherwise. There are $2^n$ of them, so they are a basis of the space of functions on $\{-1, 1\}^n$. Write $f = \sum_A \hat f(A)\,w_A$. If $i \in A$, then $w_A(\varepsilon^{(i)}) = -w_A(\varepsilon)$, and otherwise the two are equal. So $Lw_A = |A|\,w_A$, where $|A|$ is the number of elements, and
+Let $\mathbb{E}[f]$ be the mean of $f(\varepsilon_1, \ldots, \varepsilon_n)$. The products $w_A$ for $A \subseteq \{1, \ldots, n\}$ are orthonormal: $\mathbb{E}[w_Aw_B] = 1$ if $A = B$ and 0 otherwise. There are $2^n$ of them, so they are a basis of the space of functions on $\{-1, 1\}^n$. Write $f = \sum_A \hat f(A)\,w_A$. If $i \in A$, then $w_A(x^{(i)}) = -w_A(x)$, and otherwise the two are equal. So $Lw_A = |A|\,w_A$, where $|A|$ is the number of elements, and
 $$ \mathbb{E}[f\,Lf] = \sum_A |A|\,\hat f(A)^2 . $$
-The function $f(\varepsilon) = |\sum_i a_i\varepsilon_i|$ is even, so $\hat f(A) = 0$ if $|A|$ is odd. For the other $A \ne \emptyset$ we have $|A| \ge 2$. Since $\hat f(\emptyset) = \mathbb{E}[f]$,
+The function $f(x) = |\sum_i a_ix_i|$ is even, so $\hat f(A) = 0$ if $|A|$ is odd. For the other $A \ne \emptyset$ we have $|A| \ge 2$. Since $\hat f(\emptyset) = \mathbb{E}[f]$,
 $$ \mathbb{E}[f\,Lf] \ge 2\sum_{A \ne \emptyset} \hat f(A)^2 = 2\big(\mathbb{E}[f^2] - \mathbb{E}[f]^2\big) . $$
-Now we bound $Lf$ from above. With $S = \sum_i a_i\varepsilon_i$ the triangle inequality gives
-$$ \sum_{i=1}^n f(\varepsilon^{(i)}) = \sum_{i=1}^n |S - 2a_i\varepsilon_i| \ge |nS - 2S| \ge (n - 2)f(\varepsilon) , $$
+Now we bound $Lf$ from above. With $s = \sum_i a_ix_i$ the triangle inequality gives
+$$ \sum_{i=1}^n f(x^{(i)}) = \sum_{i=1}^n |s - 2a_ix_i| \ge |ns - 2s| \ge (n - 2)f(x) , $$
 so $Lf \le \frac{1}{2}(nf - (n - 2)f) = f$. Since $f \ge 0$, this gives $\mathbb{E}[f\,Lf] \le \mathbb{E}[f^2]$. Together $\mathbb{E}[f^2] \ge 2\,\mathbb{E}[f^2] - 2\,\mathbb{E}[f]^2$, that is, $\mathbb{E}[f]^2 \ge \frac{1}{2}\,\mathbb{E}[f^2] = \frac{1}{2}|a|^2$.
 
 For $a = (1, 1)$ we have $\mathbb{E}|\varepsilon_1 + \varepsilon_2| = 1$ and $|a| = \sqrt{2}$, so there is equality. The proof is from [@latalaoleszkiewicz1994].

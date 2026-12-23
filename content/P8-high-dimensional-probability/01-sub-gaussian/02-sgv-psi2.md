@@ -2,9 +2,9 @@
 title: Four ways to say it
 ---
 
-A light tail can be described in four ways: by the tail itself, by the growth of the moments, by the mean of $\exp(X^2/s^2)$, and by the moment generating function. The tail goes into a union bound, the moments measure the size of a sum, and the moment generating function turns a sum into a product. This section shows that the four say the same, up to constants that we write down.
+A light tail can be described by the tail itself, by the growth of the moments, by the mean of $\exp(X^2/s^2)$ and, if the mean is 0, by the moment generating function. The tail goes into a union bound, the moments measure the size of a sum, and the moment generating function turns a sum into a product. The four say the same, up to constants that we write down.
 
-One of the four has to be the definition. We take the third, because it gives a norm.
+We take the third as the definition, because it gives a norm.
 
 ::: definition def:sgv-psi2 (The sub-Gaussian norm)
 Let $X$ be a real random variable. The **sub-Gaussian norm** of $X$ is
@@ -12,7 +12,7 @@ $$ \lVert X \rVert_{\psi_2} = \inf\Big\{ s > 0 : \mathbb{E}\exp\Big(\frac{X^2}{s
 with the value $\infty$ if there is no such $s$. We call $X$ sub-Gaussian if $\lVert X \rVert_{\psi_2} < \infty$.
 :::
 
-The index stands for the function $\psi_2(x) = e^{x^2} - 1$, since the condition says $\mathbb{E}\,\psi_2(|X|/s) \le 1$. The number 2 is a convention. Any other number larger than 1 gives a norm that differs by a constant factor.
+The index stands for the function $\psi_2(x) = e^{x^2} - 1$, since the condition says $\mathbb{E}\,\psi_2(|X|/s) \le 1$. The number 2 is a convention. Any other number larger than 1 gives a norm that differs by at most a constant factor.
 
 The infimum is attained when it is positive and finite. Put $K = \lVert X \rVert_{\psi_2}$ and let $s$ decrease to $K$. Then $\exp(X^2/s^2)$ increases to $\exp(X^2/K^2)$, so monotone convergence (@thm:mct-monotone) gives
 $$ \mathbb{E}\exp\Big(\frac{X^2}{K^2}\Big) \le 2 . $$ {#eq:sgv-attained}
@@ -31,12 +31,12 @@ Let $X$ be a random variable. For $K > 0$ consider the statements
 If one of the first three holds with $K$, then the next one holds with a constant times $K$: (3) gives (1) with $K$, (1) gives (2) with $\sqrt{2}\,K$, and (2) gives (3) with $2\sqrt{e}\,K$. Also, (1) gives (3) with $\sqrt{3}\,K$. If $\mathbb{E}[X] = 0$, then (3) gives (4) with $K$. If (4) holds with $K$, then $\mathbb{E}[X] = 0$, and (1) holds with $2K$ and (3) with $\frac{4}{\sqrt{3}}K$.
 :::
 
-The proof goes around the circle (3), (1), (2), (3), and it then connects (4) with (3). Only the step from (3) to (4) needs $\mathbb{E}[X] = 0$. There the linear term of the exponential series must vanish, and the inequality $e^x \le x + e^{x^2}$ makes this visible.
+The proof goes around the circle (3), (1), (2), (3), and it then connects (4) with (3). In the step from (3) to (4) the inequality $e^x \le x + e^{x^2}$ shows why the mean must be 0.
 
 ::: proof
 (3) gives (1). Markov's inequality for $\exp(X^2/K^2)$ gives $\mathbb{P}(|X| \ge t) \le e^{-t^2/K^2}\,\mathbb{E}\exp(X^2/K^2) \le 2e^{-t^2/K^2}$.
 
-(1) gives (2). Integrate the tail, as @exr:sgv-tails-moments asks. The result is $\mathbb{E}|X|^p \le 2\,\Gamma(\frac{p}{2} + 1)\,K^p$, and this is at most $(K\sqrt{p})^p$ for $p \ge 2$ and at most $(K\sqrt{2p})^p$ for $1 \le p < 2$.
+(1) gives (2). Integrate the tail, as @exr:sgv-tails-moments asks. The result is $\mathbb{E}|X|^p \le 2\,\Gamma(\frac{p}{2} + 1)\,K^p$, and this is at most $(K\sqrt{p})^p$ for $p \ge 2$. For $1 \le p < 2$ we have $\lVert X \rVert_{L^p} \le \lVert X \rVert_{L^2} \le K\sqrt{2} \le K\sqrt{2p}$.
 
 (2) gives (3). Let $s = 2\sqrt{e}\,K$. The terms of the exponential series are nonnegative, so the series and the mean can be exchanged (@thm:mct-monotone). With (2) for the exponents $2k$ and with $k! \ge (k/e)^k$,
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . $$
@@ -55,7 +55,7 @@ Let $|\lambda| K > 1$. Then $\lambda X = (\lambda K)(X/K) \le \frac{1}{2}\lambda
 
 (4) gives (1). By Chernoff's bound (@thm:chernoff-bound) $\mathbb{P}(X \ge t) \le e^{K^2\lambda^2 - \lambda t}$ for $\lambda \ge 0$. The best choice $\lambda = t/(2K^2)$ gives $e^{-t^2/(4K^2)}$. The same holds for $-X$, and the two tails together give (1) with $2K$.
 
-(4) gives (3). Let $g$ be a standard Gaussian variable that is independent of $X$. For fixed $x$ we have $\mathbb{E}[e^{axg}] = e^{a^2x^2/2}$. So we can compute $\mathbb{E}[e^{aXg}]$ in two orders with Tonelli's theorem:
+(4) gives (3). Let $g$ be a standard Gaussian variable that is independent of $X$, if necessary on a larger probability space. For fixed $x$ we have $\mathbb{E}[e^{axg}] = e^{a^2x^2/2}$. So we can compute $\mathbb{E}[e^{aXg}]$ in two orders with Tonelli's theorem:
 $$ \mathbb{E}\big[e^{a^2X^2/2}\big] = \mathbb{E}\big[e^{aXg}\big] \le \mathbb{E}\big[e^{K^2a^2g^2}\big] = (1 - 2K^2a^2)^{-1/2} \qquad (2K^2a^2 < 1) . $$
 Here $\mathbb{E}[e^{bg^2}] = \frac{1}{\sqrt{2\pi}}\int e^{-(1 - 2b)x^2/2}\,dx = (1 - 2b)^{-1/2}$ for $b < \frac{1}{2}$. Choose $a^2 = 3/(8K^2)$. Then the right side is $(1/4)^{-1/2} = 2$, and the left side is $\mathbb{E}\exp(X^2/s^2)$ with $s^2 = 2/a^2 = \frac{16}{3}K^2$.
 :::

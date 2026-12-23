@@ -7669,7 +7669,7 @@ symbols:
     volume: F6
     local:
       - scope: P8/01-sub-gaussian
-        meaning: a random sign
+        meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
         meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group

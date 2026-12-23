@@ -2,7 +2,7 @@
 
 Panel (a): cosh(l), the bound exp(l^2/2), and exp(K^2 l^2) with K^2 = 1/log 2, the bound from the norm. Panel (b): the
 variable 1 + e with the values 0 and 2, the norm K = 2/sqrt(log 3) and the mean 1. Its moment generating function
-(1 + exp(2l))/2 is above exp(K^2 l^2) for 0 < l < 0.317. The program finds the crossing and checks the order.
+(1 + exp(2l))/2 is above exp(K^2 l^2) for 0 < l < 0.3175. The program finds the crossing and checks the order.
 """
 
 import math
@@ -55,7 +55,7 @@ def centring(a, b):
     b.curve(cut(bound, fine, TOPB), color="series3", width=1.0, dash="dotted")
     b.curve(cut(shifted, fine, TOPB), color="series1")
     b.point((CROSS, bound(CROSS)), color="ink", r=1.6)
-    b.label((CROSS, bound(CROSS)), r"\lambda = 0.317", pos="below right", size="footnotesize")
+    b.label((CROSS, bound(CROSS)), r"\lambda = 0.3175", pos="below right", size="footnotesize")
     b.label((-0.36, bound(-0.36)), r"e^{K^2\lambda^2}", pos="right", size="footnotesize", color="series3", gap=4)
     b.label((-0.06, shifted(-0.06)), r"\frac{1}{2}(1 + e^{2\lambda})", pos="below right", size="footnotesize",
             color="series1")

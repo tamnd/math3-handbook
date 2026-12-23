@@ -2,7 +2,7 @@
 title: Bernstein's inequality
 ---
 
-The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ for $|\lambda| \le \frac{1}{K}$ explains the two regimes. Chernoff's method wants $\lambda$ proportional to the deviation $t$. For small $t$ this $\lambda$ is allowed, and the result is $e^{-ct^2}$. For large $t$ the best allowed value is the end of the interval, which does not depend on $t$, and the result is $e^{-ct}$.
+The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ only for $|\lambda| \le \frac{1}{K}$ explains the two regimes of @sec:sgv-opening. Chernoff's method wants $\lambda$ proportional to the deviation $t$. For small $t$ this $\lambda$ is allowed, and the result is $e^{-ct^2}$. For large $t$ the best allowed value is the end of the interval, which does not depend on $t$, and the result is $e^{-ct}$.
 
 ## Sub-exponential terms
 
@@ -23,7 +23,7 @@ If $t \le 2V/M$, then $\lambda = t/(2V)$ is allowed, and the exponent is $-t^2/(
 For the second bound apply the first one to the variables $a_iX_i$ with $a_i \ne 0$ and to $-a_iX_i$, whose norms are at most $|a_i|K$.
 :::
 
-The two terms are equal at $t = 2V/M$, which is $2nK$ for $n$ terms with the same norm $K$. So the bell reaches out to about $\sqrt{n}$ standard deviations. If the moment generating function is known, a direct estimate gives better constants.
+The two terms are equal at $t = 2V/M$, which is $2nK$ for $n$ terms with the same norm $K$. If each term has a variance of the order $K^2$, the bell reaches out to about $\sqrt{n}$ standard deviations. If the moment generating function is known, a direct estimate gives better constants.
 
 ::: example ex:sgv-chi-squared (The chi-squared law)
 Let $Y = g_1^2 + \cdots + g_n^2$ with independent standard Gaussian variables. Then $Y$ has the chi-squared law with $n$ degrees of freedom (@def:cl-chi-squared), with the mean $n$ and the variance $2n$. For $0 \le \lambda \le \frac{1}{4}$
@@ -55,7 +55,7 @@ Let $D = \sigma^2 + Mt/3$ and $\lambda = t/D$. Then $\lambda M/3 < 1$ and $1 - \
 $$ \frac{\lambda^2\sigma^2}{2(1 - \lambda M/3)} - \lambda t = \frac{\lambda^2D}{2} - \lambda t = \frac{t^2}{2D} - \frac{t^2}{D} = -\frac{t^2}{2D} . $$
 :::
 
-For small $t$ the bound is close to $e^{-t^2/(2\sigma^2)}$, with the true variance and the best constant 2. For large $t$ it is close to $e^{-3t/(2M)}$. The theorem for $-X_i$ bounds the lower tail.
+The bound is close to $e^{-t^2/(2\sigma^2)}$ for small $t$ and to $e^{-3t/(2M)}$ for large $t$. The theorem for $-X_i$ bounds the lower tail.
 
 ::: check chk:sgv-bernstein
 1. Let $X_i = \xi_i - 1$ for $n$ independent exponential variables $\xi_i$ with mean 1. For which $t$ does @eq:sgv-bernstein with $\lVert X_i \rVert_{\psi_1} \le 4$ use the term $t/(2M)$?

@@ -32,15 +32,15 @@ $$ \mathbb{P}\Big(\Big|\sum_{i=1}^n a_iX_i\Big| \ge t\Big) \le 2\exp\Big(-\frac{
 Let $V = \sum_i K_i^2$. By Chernoff's bound and @eq:sgv-sum-mgf, $\mathbb{P}(S \ge t) \le e^{V\lambda^2 - \lambda t}$ for each $\lambda \ge 0$. The exponent is smallest at $\lambda = t/(2V)$, where it equals $-t^2/(4V)$. The variables $-X_i$ satisfy the same hypotheses, and the two tails add up to the second bound. For the third bound, $a_iX_i$ has mean 0 and a norm of at most $|a_i|K$, and $\sum_i a_i^2K^2 = K^2|a|^2$.
 :::
 
-How good is the constant? For the coins of @sec:sgv-opening, $2H - 1000$ is a sum of 1,000 random signs with $K^2 = 1/\log 2$. The bound for $\mathbb{P}(2H - 1000 \ge 200)$ is $e^{-10\log 2} = 2^{-10} \approx 9.8 \cdot 10^{-4}$. The exponent is smaller than the exponent 20 of P1 by the factor $\frac{2}{\log 2} \approx 2.9$. When this matters, use the moment generating function of the given variable.
+How good is the constant? For the coins of @sec:sgv-opening, $2H - 1000$ is a sum of 1,000 random signs with $K^2 = 1/\log 2$. The bound for $\mathbb{P}(2H - 1000 \ge 200)$ is $e^{-10\log 2} = 2^{-10} \approx 9.8 \cdot 10^{-4}$. The exponent is smaller than the exponent 20 of P1 by the factor $\frac{2}{\log 2} \approx 2.9$.
 
-For a random sign $\mathbb{E}[e^{\lambda\varepsilon}] = \cosh\lambda \le e^{\lambda^2/2}$, because $(2k)! \ge 2^k\,k!$ in the exponential series. So (4) holds with $K^2 = \frac{1}{2}$, and the proof gives the best exponent:
+For a random sign $\mathbb{E}[e^{\lambda\varepsilon_1}] = \cosh\lambda \le e^{\lambda^2/2}$, because $(2k)! \ge 2^k\,k!$ in the exponential series. So (4) holds with $K^2 = \frac{1}{2}$, and the proof gives the best exponent:
 $$ \mathbb{P}\Big(\Big|\sum_i a_i\varepsilon_i\Big| \ge t\Big) \le 2e^{-t^2/(2|a|^2)} , \qquad \Big\lVert \sum_i a_i\varepsilon_i \Big\rVert_{\psi_2} \le \sqrt{\tfrac{8}{3}}\,|a| . $$ {#eq:sgv-signs}
-The number $\sqrt{8/3}$ cannot be smaller here. For $a = (1, \ldots, 1)/\sqrt{n}$ the sum converges in law to a standard Gaussian variable, whose norm is $\sqrt{8/3}$.
+The number $\sqrt{8/3}$ cannot be smaller here. For $a = (1, \ldots, 1)/\sqrt{n}$ the sums converge in law to a standard Gaussian variable $g$. Let $s$ be a bound for all their norms. For each $m$ the function $x \mapsto \min(e^{x^2/s^2}, m)$ is bounded and continuous, and its mean is at most 2 for each sum, so also for $g$. Let $m \to \infty$. Then $\mathbb{E}\exp(g^2/s^2) \le 2$, so $s \ge \sqrt{8/3}$.
 
 ## The moments of a sum
 
-For a Gaussian variable all norms $\lVert \cdot \rVert_{L^p}$ are comparable. This is so for every sum of independent sub-Gaussian variables, uniformly in the number of terms and in the coefficients.
+For a Gaussian variable with mean 0 all norms $\lVert \cdot \rVert_{L^p}$ are comparable. This is also so for the sums $\sum_i a_iX_i$ of independent variables with mean 0, variance 1 and sub-Gaussian norms of at most $K$, uniformly in the number of terms and in the coefficients.
 
 ::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums) {lean="none: not in Mathlib"}
 Let $X_1, \ldots, X_n$ be independent with $\mathbb{E}[X_i] = 0$, $\mathbb{E}[X_i^2] = 1$ and $\lVert X_i \rVert_{\psi_2} \le K$. Let $a \in \mathbb{R}^n$ and $S = \sum_i a_iX_i$. Then

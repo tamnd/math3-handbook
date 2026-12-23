@@ -50,7 +50,7 @@ func LogBinomialTail(n, k int, p float64) float64 {
 ```
 :::
 
-An error of $10^{-13}$ in $l_j$ is a relative error of $10^{-13}$ in the probability. The test compares the result $1.3642 \cdot 10^{-10}$ for 600 heads with a sum of exact integers. The Poisson tail uses the same function, and its infinite sum stops when the terms are smaller than $e^{-45}$ times the largest one. The tail of the chi-squared law with an even number of degrees of freedom is a finite Poisson sum.
+The test compares the result for 600 heads with a sum of exact integers. The Poisson tail uses the same function, and the tail of the chi-squared law with an even number of degrees of freedom is a finite Poisson sum.
 
 | law and event | exact | Bennett | Bernstein | Hoeffding |
 | --- | --- | --- | --- | --- |
@@ -58,11 +58,11 @@ An error of $10^{-13}$ in $l_j$ is a relative error of $10^{-13}$ in the probabi
 | 600 dice, at least 140 sixes | $1.7 \cdot 10^{-5}$ | $2.0 \cdot 10^{-4}$ | $2.1 \cdot 10^{-4}$ | $4.8 \cdot 10^{-3}$ |
 | Poisson with mean 100, at least 150 | $1.9 \cdot 10^{-6}$ | $2.0 \cdot 10^{-5}$ | $2.2 \cdot 10^{-5}$ | none |
 
-For fair coins Hoeffding's inequality is the best. For dice the variance $\frac{5}{36}$ is smaller than $\frac{1}{4}$, and the bounds that use it win by a factor of about 20.
+Hoeffding's inequality is the best one for coins and the worst one for dice.
 
 ## A norm by bisection
 
-For a law on finitely many points, $F(s) = \mathbb{E}\exp(X^2/s^2)$ is a finite sum, and it decreases in $s$. If $m$ is the largest value of $|X|$, then $F(2m) \le e^{1/4} < 2$, so the norm is in $(0, 2m]$. The program halves this interval 60 times.
+For a law on finitely many points, $F(s) = \mathbb{E}\exp(X^2/s^2)$ is a finite sum, and it decreases in $s$. If $m$ is the largest value of $|X|$, then $F(2m) \le e^{1/4} < 2$, and the program starts with the interval $(0, 2m]$.
 
 ::: algorithm alg:sgv-psi2 (The norm of a finite law by bisection)
 ```go file=examples/P8/tails/tails.go region=psi2

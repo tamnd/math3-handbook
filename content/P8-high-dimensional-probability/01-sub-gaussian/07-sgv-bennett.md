@@ -31,7 +31,7 @@ To see this, let $f(u) = (6 + 2u)h(u) - 3u^2$. Then $f(0) = f'(0) = 0$, and $f''
 
 ## The Poisson law
 
-For a centred Poisson variable @eq:sgv-bennett-mgf is an equality, so the Poisson law is the test case for the theorem.
+A centred Poisson variable is not bounded, so the theorem does not apply to it. But the formula @eq:sgv-bennett-mgf holds for it with $\sigma^2 = \mu$ and $M = 1$, and with equality. So the Poisson law is the test case for the bound.
 
 ::: proposition prop:sgv-poisson (The tail of the Poisson law) {lean="none: not in Mathlib"}
 Let $X$ have the Poisson law with mean $\mu > 0$, and let $k \ge \mu$ be an integer with $k \ge 1$. Then
@@ -39,11 +39,9 @@ $$ \frac{1}{e\sqrt{k}}\exp\Big(-\mu\,h\Big(\frac{k}{\mu} - 1\Big)\Big) \le \math
 :::
 
 ::: proof
-The moment generating function is $\mathbb{E}[e^{\lambda(X - \mu)}] = \exp(\mu(e^\lambda - 1 - \lambda))$. This is @eq:sgv-bennett-mgf with $\sigma^2 = \mu$ and $M = 1$, so the end of the last proof gives the upper bound with $u = \frac{k - \mu}{\mu}$. For the lower bound, one term is enough. By @thm:stirling the ratio $k!/(\sqrt{2\pi k}\,(k/e)^k)$ decreases in $k$. So it is at most its value $e/\sqrt{2\pi}$ at $k = 1$, and $k! \le e\sqrt{k}\,(k/e)^k$. Therefore
+The moment generating function is $\mathbb{E}[e^{\lambda(X - \mu)}] = \exp(\mu(e^\lambda - 1 - \lambda))$. This is the right side of @eq:sgv-bennett-mgf with $\sigma^2 = \mu$ and $M = 1$, so the end of the last proof gives the upper bound with $u = \frac{k - \mu}{\mu}$. For the lower bound, one term is enough. By @thm:stirling the ratio $k!/(\sqrt{2\pi k}\,(k/e)^k)$ decreases in $k$. So it is at most its value $e/\sqrt{2\pi}$ at $k = 1$, and $k! \le e\sqrt{k}\,(k/e)^k$. Therefore
 $$ \mathbb{P}(X = k) = \frac{e^{-\mu}\mu^k}{k!} \ge \frac{1}{e\sqrt{k}}\exp\Big(k - \mu - k\log\frac{k}{\mu}\Big) = \frac{1}{e\sqrt{k}}\exp\Big(-\mu\,h\Big(\frac{k}{\mu} - 1\Big)\Big) . $$
 :::
-
-So for the Poisson law Bennett's bound loses at most the factor $e\sqrt{k}$.
 
 ::: example ex:sgv-poisson (Half as many again)
 A server gets 100 requests in a second on average, with a Poisson law. How probable are 150 or more? Bennett gives $e^{-100h(1/2)} = 2.0 \cdot 10^{-5}$. Bernstein's bound with $\sigma^2 = 100$ and $M = 1$ gives $e^{-2500/(2 \cdot 116.7)} = 2.2 \cdot 10^{-5}$. The exact probability is $1.9 \cdot 10^{-6}$. The Gaussian tail with the same variance, $2.9 \cdot 10^{-7}$, is too small.
@@ -72,10 +70,10 @@ The union bound over $n$ vertices and two tails gives the claim. If $d \ge 6\del
 2. @exr:sgv-sparse-degrees proves this with Chebyshev's inequality for the number of vertices with degree $k$.
 :::
 
-So the degrees are nearly equal when $d$ is large against $\log n$. For a constant $d$ they are not: there are isolated vertices, and vertices with more than ten times the mean degree, if $n$ is large. For $n = 1000$ and $d = 5$ the mean number of isolated vertices is $1000\,(1 - p)^{999} = 6.65$, and the mean number of vertices with a degree of at least 13 is $1.96$. @fig:sgv-degrees compares two graphs with 1,000 vertices.
+For a constant $d$ and a large $n$ there are isolated vertices, and vertices with more than ten times the mean degree. For $n = 1000$ and $d = 5$ the mean number of isolated vertices is $1000\,(1 - p)^{999} = 6.65$, and the mean number of vertices with a degree of at least 13 is $1.96$. @fig:sgv-degrees compares two graphs with 1,000 vertices.
 
 ::: figure fig:sgv-degrees {fig=p8-sgv-degrees width=1.0 panels=2}
-The degrees of two random graphs with 1,000 vertices, divided by the mean $d$. Each dot is one vertex. (a) $p = \frac{1}{2}$, so $d = 499.5$: all degrees are within 15 percent of the mean. (b) $d = 5$: the degrees run from 0 to more than twice the mean.
+The degrees of two random graphs with 1,000 vertices, divided by the mean $d$. Each dot is one vertex, and the dashed line is at 1. (a) $p = \frac{1}{2}$, so $d = 499.5$: all degrees are within 15 percent of the mean. (b) $d = 5$: the degrees run from 0 to more than twice the mean.
 :::
 
 ::: check chk:sgv-bennett

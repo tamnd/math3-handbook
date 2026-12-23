@@ -2,7 +2,7 @@
 title: The largest of N variables
 ---
 
-Each of 1,000 suppliers has a score that is a standard Gaussian variable. A score of 3 looks like a success, but the best of 1,000 equal suppliers has $3.24$ on average. How large is the maximum of $N$ variables on average? The moment generating function answers it, and independence is not needed.
+Each of 1,000 suppliers has a score that is a standard Gaussian variable. A score of 3 looks like a success, but the best of 1,000 independent suppliers of this kind has $3.24$ on average. How large is the maximum of $N$ variables on average? The moment generating function answers it, and independence is not needed.
 
 ## Maxima and the moment generating function
 
@@ -12,7 +12,7 @@ $$ \mathbb{E}\Big[\max_{i \le N} X_i\Big] \le \sigma\sqrt{2\log N} . $$
 If the hypothesis holds for all $\lambda \in \mathbb{R}$, then also $\mathbb{E}[\max_{i \le N}|X_i|] \le \sigma\sqrt{2\log(2N)}$.
 :::
 
-The proof puts the maximum into an exponential function, where it can be replaced by a sum. The sum is a bad bound for a maximum, but after the logarithm the loss is only $\log N$.
+The proof bounds the largest exponential by the sum of all, and after the logarithm the loss is only $\log N$.
 
 ::: proof
 Let $Z = \max_i X_i$ and $\lambda > 0$. Jensen's inequality and $e^{\lambda Z} \le \sum_i e^{\lambda X_i}$ give
@@ -20,7 +20,7 @@ $$ e^{\lambda\,\mathbb{E}[Z]} \le \mathbb{E}[e^{\lambda Z}] \le \sum_{i=1}^N \ma
 For $N \ge 2$ take $\lambda = \sqrt{2\log N}/\sigma$. For $N = 1$ let $\lambda \to 0$. The second claim is the first one for the $2N$ variables $X_1, -X_1, \ldots, X_N, -X_N$.
 :::
 
-The hypothesis holds for Gaussian variables with mean 0 and variances of at most $\sigma^2$. By @thm:sgv-equivalence it holds with $\sigma^2 = 2K^2$ for variables with mean 0 and $\lVert X_i \rVert_{\psi_2} \le K$. The union bound controls the tail in the same way: for $t \ge 0$
+The hypothesis holds for Gaussian variables with mean 0 and variances of at most $\sigma^2$ (@prop:mgf-normal). By @thm:sgv-equivalence it holds with $\sigma^2 = 2K^2$ for variables with mean 0 and $\lVert X_i \rVert_{\psi_2} \le K$. The union bound controls the tail in the same way: for $t \ge 0$
 $$ \mathbb{P}\Big(\max_{i \le N} X_i \ge \sigma\sqrt{2\log N} + t\Big) \le N\exp\Big(-\frac{(\sigma\sqrt{2\log N} + t)^2}{2\sigma^2}\Big) \le e^{-t^2/(2\sigma^2)} . $$ {#eq:sgv-maximum-tail}
 
 For independent Gaussian variables the constant is right.
@@ -29,7 +29,7 @@ For independent Gaussian variables the constant is right.
 Let $g_1, g_2, \ldots$ be independent standard Gaussian variables. Then $\mathbb{E}[\max_{i \le N} g_i]/\sqrt{2\log N}$ tends to 1 as $N \to \infty$.
 :::
 
-The upper bound is @prop:sgv-maximum. For the lower bound, let $u = (1 - \varepsilon)\sqrt{2\log N}$. The mean number of the $g_i$ above $u$ is $N\,\mathbb{P}(g \ge u)$, which is of the order $N^{1 - (1 - \varepsilon)^2}$ up to smaller factors, and this tends to infinity. By independence the probability that no $g_i$ is above $u$ then tends to 0. @exr:sgv-gaussian-max asks for the details.
+The upper bound is @prop:sgv-maximum. For the lower bound, let $0 < \eta < 1$ and $u = (1 - \eta)\sqrt{2\log N}$. The mean number of the $g_i$ above $u$ is $N\,\mathbb{P}(g \ge u)$, which is of the order $N^{1 - (1 - \eta)^2}$ up to smaller factors, and this tends to infinity. By independence the probability that no $g_i$ is above $u$ then tends to 0. @exr:sgv-gaussian-max asks for the details.
 
 The limit is slow. The Go function `GaussianMaximum` integrates the tail of the maximum, and @fig:sgv-maxima draws the result.
 
@@ -59,10 +59,10 @@ The variables with $\lVert X \rVert_\psi < \infty$ form a vector space, and $\lV
 :::
 
 ::: proof
-The proof of part 1 of @prop:sgv-norm works for each convex increasing function, so we have a norm. Only $X = 0$ has the norm 0: $\psi(\mathbb{E}|X|/s) \le 1$ for all $s > 0$ gives $\mathbb{E}|X| \le s\,\psi^{-1}(1)$ for all $s > 0$. For the maximum let $K > 0$ and $Z = \max_i|X_i|$. As in @eq:sgv-attained, $\mathbb{E}\,\psi(|X_i|/K) \le 1$. Since $\psi$ is increasing, $\psi(Z/K) \le \sum_i \psi(|X_i|/K)$, and Jensen's inequality gives $\psi(\mathbb{E}[Z]/K) \le \mathbb{E}\,\psi(Z/K) \le N$.
+The proof of part 1 of @prop:sgv-norm works for each convex increasing function. Put $\psi(x) = 0$ for $x < 0$. Then $\psi$ is convex on $\mathbb{R}$, because it is increasing with $\psi(0) = 0$. Convexity also gives $\psi(x) \ge x\,\psi(1)$ for $x \ge 1$, so a variable with a finite norm is integrable, and Jensen's inequality (@prop:lsp-jensen) applies. Only $X = 0$ has the norm 0: $\psi(\mathbb{E}|X|/s) \le 1$ for all $s > 0$ gives $\mathbb{E}|X| \le s\,\psi^{-1}(1)$ for all $s > 0$. For the maximum let $K > 0$ and $Z = \max_i|X_i|$. As in @eq:sgv-attained, $\mathbb{E}\,\psi(|X_i|/K) \le 1$. Since $\psi$ is increasing, $\psi(Z/K) \le \sum_i \psi(|X_i|/K)$, and Jensen's inequality gives $\psi(\mathbb{E}[Z]/K) \le \mathbb{E}\,\psi(Z/K) \le N$.
 :::
 
-So the mean of the maximum is at most $KN^{1/p}$ for bounded $p$-th moments, $K\log(N + 1)$ for exponential tails, and $K\sqrt{\log(N + 1)}$ for sub-Gaussian tails. No bound of this form can be better.
+So the mean of the maximum is at most $KN^{1/p}$ for bounded $p$-th moments, $K\log(N + 1)$ for exponential tails, and $K\sqrt{\log(N + 1)}$ for sub-Gaussian tails.
 
 ::: example ex:sgv-disjoint (The bound is attained)
 Divide the probability space into $N$ events $A_1, \ldots, A_N$ of probability $\frac{1}{N}$, and let $X_i = \psi^{-1}(N)\,\mathbf{1}_{A_i}$. Then $\mathbb{E}\,\psi(X_i) = \frac{1}{N} \cdot N = 1$, so $\lVert X_i \rVert_\psi = 1$. Exactly one of the variables is not 0, so the maximum is always $\psi^{-1}(N)$.

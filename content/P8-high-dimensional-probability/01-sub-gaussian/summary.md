@@ -16,7 +16,7 @@ title: Summary
 | --- | --- | --- |
 | $\lVert X \rVert_{\psi_2}$ | the sub-Gaussian norm of $X$ | @sec:sgv-psi2 |
 | $C$, $c$ | a large and a small universal constant | @sec:sgv-psi2 |
-| $\varepsilon$ | a random sign | @sec:sgv-examples |
+| $\varepsilon$ | with an index, independent random signs | @sec:sgv-examples |
 | $g$ | a standard Gaussian variable | @sec:sgv-examples |
 | $\lVert X \rVert_{\psi_1}$ | the sub-exponential norm of $X$ | @sec:sgv-psi1 |
 | $G(n, p)$ | the random graph on $n$ vertices with edge probability $p$ | @sec:sgv-bennett |

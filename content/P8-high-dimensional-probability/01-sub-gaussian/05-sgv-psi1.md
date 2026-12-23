@@ -2,7 +2,7 @@
 title: The square of a Gaussian
 ---
 
-The length of a Gaussian vector is a sum of squares. But the square of a standard Gaussian variable $g$ is not sub-Gaussian. Its tail is $\mathbb{P}(g^2 \ge t) = \mathbb{P}(|g| \ge \sqrt{t})$, which falls like $e^{-t/2}$. Its moment generating function $(1 - 2\lambda)^{-1/2}$ is infinite for $\lambda \ge \frac{1}{2}$. So statement (4) of @thm:sgv-equivalence cannot hold for all $\lambda$. What can hold for small $\lambda$?
+The square of the length of a Gaussian vector is a sum of squares. But the square of a standard Gaussian variable $g$ is not sub-Gaussian. Its tail is $\mathbb{P}(g^2 \ge t) = \mathbb{P}(|g| \ge \sqrt{t})$, which falls like $e^{-t/2}$. Its moment generating function $(1 - 2\lambda)^{-1/2}$ is infinite for $\lambda \ge \frac{1}{2}$. So statement (4) of @thm:sgv-equivalence cannot hold for all $\lambda$. What can hold for small $\lambda$?
 
 ## The second norm
 
@@ -39,8 +39,6 @@ Take the mean. The term $\lambda X$ has the mean 0, and $\mathbb{E}[e^u - 1] \le
 The other steps are in the solution of @exr:sgv-psi1-proof.
 :::
 
-So a sub-exponential variable has the same bound as a sub-Gaussian one, but only for $|\lambda| \le \frac{1}{K}$. This produces the two regimes of @sec:sgv-opening.
-
 ## Squares and products
 
 ::: lemma lem:sgv-product (Squares and products) {lean="none: Mathlib has no Orlicz norm"}
@@ -60,5 +58,5 @@ Every sub-Gaussian variable is sub-exponential, since $\lVert X \rVert_{\psi_1} 
 
 ::: check chk:sgv-psi1
 1. Let $X$ have the exponential law with mean $\mu$. Find $\lVert X \rVert_{\psi_1}$ and $\lVert \sqrt{X} \rVert_{\psi_2}$.
-2. Let $g$ and $h$ be independent standard Gaussian variables. Bound $\lVert gh \rVert_{\psi_1}$ and $\mathbb{P}(|gh| \ge t)$.
+2. Let $g$ and $g'$ be independent standard Gaussian variables. Bound $\lVert gg' \rVert_{\psi_1}$ and $\mathbb{P}(|gg'| \ge t)$.
 :::
