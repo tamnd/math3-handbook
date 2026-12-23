@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.03pt" height="153.04pt" viewBox="0 0 358.03 153.04">
 <!-- figure n13-hrs-schrodinger from figs/N13/n13-hrs-schrodinger.py, function schrodinger; no label -->
-<metadata id="m3-figure">{"name": "n13-hrs-schrodinger", "source": "figs/N13/n13-hrs-schrodinger.py", "function": "schrodinger", "labels": [], "sha256": "8a94dc7b77fa7f1567c7acb0257f8cac8805d3f3997fe6f6e8ddea6a607cb659", "alt": "Two maps with x to the right and t from 0 to 4 upward. Left: a dark spot at x = 0, t = 0 that gets wider and paler. Right: two dark spots at x = -6 and x = 6 for t = 0 run to the middle, cross at t = 2 with narrow stripes, and go apart."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hrs-schrodinger", "source": "figs/N13/n13-hrs-schrodinger.py", "function": "schrodinger", "labels": [], "sha256": "a745fa60f35e421f0a7804731102c2b05687ed78521a87f6abcffea04ba09789", "alt": "Two maps with x to the right and t from 0 to 4 upward. Left: a dark spot at x = 0, t = 0 that gets wider and paler. Right: two dark spots at x = -6 and x = 6 for t = 0 run to the middle. From t = 1 on there is a fan of narrow stripes around x = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

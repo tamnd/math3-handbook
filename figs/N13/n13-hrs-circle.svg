@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.75pt" height="147.95pt" viewBox="0 0 346.75 147.95">
 <!-- figure n13-hrs-circle from figs/N13/n13-hrs-circle.py, function circle; no label -->
-<metadata id="m3-figure">{"name": "n13-hrs-circle", "source": "figs/N13/n13-hrs-circle.py", "function": "circle", "labels": [], "sha256": "c4baef85d8c6314d3cbe2f2970df7c833bce283d49a1083770bb845f76f4eef3", "alt": "Left: a circle around 0 with 12 points on it, and a dashed circle of the same size around the point m = (7, 1). They meet at the points (3, 4) and (4, -3), and these two points form a parallelogram with 0 and m. Right: the same 12 points, joined in opposite pairs by six lines through the center."}</metadata>
+<metadata id="m3-figure">{"name": "n13-hrs-circle", "source": "figs/N13/n13-hrs-circle.py", "function": "circle", "labels": [], "sha256": "f03d056a9e78d27cbf7a4fa9d1def11f0aa6dd09ecde1782aef539ed839fa66d", "alt": "Left: a circle around 0 with 12 points on it, and a dashed circle of the same size around the point m = (7, 1). They meet at the points (3, 4) and (4, -3), and these two points form a parallelogram with 0 and m. Right: the same 12 points, joined in opposite pairs by six lines through the center."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,13 +106,13 @@
 <use xlink:href="#glyph-0-1" x="52.087" y="71.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="84.954" y="16.665"/>
-<use xlink:href="#glyph-0-3" x="87.789" y="16.665"/>
-<use xlink:href="#glyph-0-4" x="91.492" y="16.665"/>
+<use xlink:href="#glyph-0-2" x="74.416" y="10.562"/>
+<use xlink:href="#glyph-0-3" x="77.251" y="10.562"/>
+<use xlink:href="#glyph-0-4" x="80.955" y="10.562"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="94.567" y="16.665"/>
-<use xlink:href="#glyph-0-6" x="98.27" y="16.665"/>
+<use xlink:href="#glyph-0-5" x="84.029" y="10.562"/>
+<use xlink:href="#glyph-0-6" x="87.732" y="10.562"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="114.977" y="122.593"/>

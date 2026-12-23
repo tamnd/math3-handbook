@@ -68,7 +68,7 @@ The last sum is $\lVert f \rVert_p^p$. The bracket is $2^{-j(a - a(p))}$. For $a
 For $n = 3$ the theorem covers $p \le \frac43$ and $p \ge 4$. At $p = \frac43$ the critical index is $3 \cdot \frac14 - \frac12 = \frac14$. At $p = 1$ it is $1$. For $p = 2$ every $a \ge 0$ is allowed, because $0 \le m_a \le 1$. Between $\frac43$ and $2$ we can interpolate with @thm:hip-stein, because $m_a$ is analytic in $a$. This gives $a > \frac1p - \frac12$, but not all $a > \max(a(p), 0)$.
 :::
 
-The case $a = 0$ is the multiplier $1_{\{|\xi| < 1\}}$ of the ball. A bounded multiplier on $L^p$ is a function $m$ for which $f \mapsto$ (inverse transform of $m \hat f$) is bounded on $L^p$. Is the indicator function of the ball one for some $p \ne 2$? For $n \ge 2$ it is not. The reason is a set in the plane that we build in Chapter 12.
+The case $a = 0$ is the multiplier $1_{\{|\xi| < 1\}}$ of the ball. A bounded multiplier on $L^p$ is a function $m$ for which $f \mapsto$ (inverse transform of $m \hat f$) is bounded on $L^p$. Is the indicator function of the ball one for some $p \ne 2$? For $n \ge 2$ it is not. Section 12.7 proves this with a set in the plane that contains thin triangles in many directions.
 
 ::: check chk:hrs-bochner-riesz
 1. For $n = 1$ the kernel $K_0$ is $\frac{\sin(2\pi x)}{\pi x}$. For which $p$ is $B_1^0$ bounded on $L^p(\mathbb{R})$?
