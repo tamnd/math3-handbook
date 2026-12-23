@@ -25,8 +25,8 @@ ALT = ("Points for q from 3 to 300. They spread from near 0 at the left to heigh
 
 @figure("t3-ansg-least-prime", size=(FULL * 0.95, 2.8), aspect="auto", alt=ALT)
 def least_prime(c):
-    c.axes(0, 300, 0, 14, xlabel="q", ylabel="", xticks=[50, 100, 150, 200, 250, 300], yticks=[5, 10], over=0.45,
-           yticklabels=["5000", r"10\,000"], zero="0")
-    c.points([(q, WORST[q] / 1000) for q in WORST], color="accent", r=1.2)
-    c.curve([(q, f(q) / 1000) for q in range(3, 301, 3)], color="ink", dash="dashed", width=1.1)
-    c.label((283, 13.033), "q = 283", pos="left", size="footnotesize", gap=4)
+    c.axes(0, 15, 0, 14, xlabel="q", ylabel="", xticks=[2.5, 5, 7.5, 10, 12.5, 15], yticks=[5, 10], over=0.5, zero="0",
+           xticklabels=["50", "100", "150", "200", "250", "300"], yticklabels=["5000", r"10\,000"])
+    c.points([(q / 20, WORST[q] / 1000) for q in WORST], color="accent", r=1.2)
+    c.curve([(q / 20, f(q) / 1000) for q in range(3, 301, 3)], color="ink", dash="dashed", width=1.1)
+    c.label((283 / 20, 13.033), "q = 283", pos="left", size="footnotesize", gap=4)

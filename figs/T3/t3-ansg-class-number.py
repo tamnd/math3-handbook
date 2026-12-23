@@ -18,11 +18,12 @@ ALT = (f"Points for the fundamental discriminants from -2000 to 0, with h(D) upw
 
 @figure("t3-ansg-class-number", size=(FULL * 0.95, 2.9), aspect="auto", alt=ALT)
 def class_number(c):
-    c.axes(-20, 0, 0, 10 * (TOP // 10 + 1), xlabel="D", ylabel="h(D)", xticks=[-20, -15, -10, -5, 0], origin=(-20, 0), over=0.6,
-           xticklabels=["-2000", "-1500", "-1000", "-500", "0"], yticks=range(10, TOP + 10, 10), zero="")
-    c.points([(D / 100, H[-D]) for D in NEGATIVE], color="accent", r=0.9)
-    c.curve([(-k / 5, sqrt(20 * k) / pi) for k in range(101)], color="ink", dash="dashed", width=1.1)
+    c.axes(-20, 0, 0, 20, xlabel="D", ylabel="h(D)", xticks=[-20, -15, -10, -5, 0], origin=(-20, 0), over=0.7,
+           xticklabels=["-2000", "-1500", "-1000", "-500", "0"], yticks=[k / 3 for k in range(10, 61, 10)],
+           yticklabels=[str(k) for k in range(10, 61, 10)], zero="")
+    c.points([(D / 100, H[-D] / 3) for D in NEGATIVE], color="accent", r=0.9)
+    c.curve([(-k / 5, sqrt(20 * k) / pi / 3) for k in range(101)], color="ink", dash="dashed", width=1.1)
     for D in ONE:
-        c.point((D / 100, 1), color="ink", hollow=True, r=2.4)
-        c.point((D / 100, 1), color="accent", r=0.9)
-    c.label((-1.63, 1), "-163", pos="above", size="scriptsize", gap=3.5, halo=True)
+        c.point((D / 100, 1 / 3), color="ink", hollow=True, r=2.4)
+        c.point((D / 100, 1 / 3), color="accent", r=0.9)
+    c.label((-1.63, 0), "-163", pos="below", size="footnotesize", gap=2.6)

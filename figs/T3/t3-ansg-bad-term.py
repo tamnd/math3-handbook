@@ -19,10 +19,10 @@ ALT = ("Horizontal axis x from 1 to ten to the 200, logarithmic, vertical axis f
 
 @figure("t3-ansg-bad-term", size=(FULL * 0.8, 2.5), aspect="auto", alt=ALT)
 def bad_term(c):
-    c.axes(0, 200, 0, 2, xlabel="x", ylabel="", xticks=[50, 100, 150, 200], origin=(0, 0), over=0.1, zero="",
+    c.axes(0, 4, 0, 2, xlabel="x", ylabel="", xticks=[1, 2, 3, 4], origin=(0, 0), over=0.13, zero="",
            xticklabels=[f"10^{{{k}}}" for k in (50, 100, 150, 200)], yticks=[1, 2])
-    c.segment((0, 1), (200, 1), color="ink", dash="dotted", width=1.0)
-    c.curve([(u, 1 + bad(u)) for u in U], color="series2", dash="dashed", width=1.2)
-    c.curve([(u, 1 - bad(u)) for u in U], color="series1", width=1.2)
-    c.label((40, 1 + bad(40)), r"\chi_1(a) = -1", pos="above right", size="footnotesize", gap=3)
-    c.label((40, 1 - bad(40)), r"\chi_1(a) = 1", pos="below right", size="footnotesize", gap=3)
+    c.segment((0, 1), (4, 1), color="ink", dash="dotted", width=1.0)
+    c.curve([(u / 50, 1 + bad(u)) for u in U], color="series2", dash="dashed", width=1.2)
+    c.curve([(u / 50, 1 - bad(u)) for u in U], color="series1", width=1.2)
+    c.label((0.8, 1 + bad(40)), r"\chi_1(a) = -1", pos="above right", size="footnotesize", gap=3)
+    c.label((0.8, 1 - bad(40)), r"\chi_1(a) = 1", pos="below right", size="footnotesize", gap=3)

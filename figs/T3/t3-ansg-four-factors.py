@@ -22,12 +22,12 @@ ALT = ("Bars over the numbers n up to 200, each with a circle at its top. Most n
 
 @figure("t3-ansg-four-factors", size=(FULL * 0.9, 2.5), aspect="auto", alt=ALT)
 def four_factors(c):
-    c.axes(0, 200, 0, 10, xlabel="n", ylabel="b(n)", xticks=[50, 100, 150, 200], yticks=[2, 4, 6, 8, 10], over=0.35,
-           zero="0")
+    c.axes(0, 10, 0, 10, xlabel="n", ylabel="b(n)", xticks=[2.5, 5, 7.5, 10], xticklabels=["50", "100", "150", "200"],
+           yticks=[2, 4, 6, 8, 10], over=0.4, zero="0")
     for n in range(1, N + 1):
         if b[n]:
-            c.segment((n, 0), (n, b[n]), color="muted", width=0.6)
-            c.point((n, b[n]), color="accent", hollow=True, r=1.9)
+            c.segment((n / 20, 0), (n / 20, b[n]), color="muted", width=0.6)
+            c.point((n / 20, b[n]), color="accent", hollow=True, r=1.9)
     for p in (13, 37, 61, 73):
-        c.label((p, 4), str(p), pos="above", size="scriptsize", gap=3.5)
-    c.label((169, 10), "169", pos="right", size="scriptsize", gap=3.5)
+        c.label((p / 20, 4), str(p), pos="above", size="scriptsize", gap=3.5)
+    c.label((169 / 20, 10), "169", pos="right", size="scriptsize", gap=3.5)

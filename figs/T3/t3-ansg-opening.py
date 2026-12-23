@@ -27,8 +27,8 @@ top = max(last, key=lambda a: abs(last[a]))
 assert top == 55 and abs(abs(last[top]) - 404.82) < 0.005
 ROOT = [(x, sqrt(1e5 * x) / 100) for x in np.linspace(0.01, 10, 120)]
 ALT = ("Horizontal axis x up to a million, vertical axis from -1000 to 1000. A bundle of 162 thin zigzag lines around "
-       "the axis grows wider to the right and ends between -405 and 405. One line, the class 1, is thick. Two dashed "
-       "curves, plus and minus the root of x, enclose the bundle with a wide gap.")
+       "the height 0 grows wider to the right and ends between -405 and 405. One line, the class 1, is thick. Two "
+       "dashed curves, plus and minus the root of x, enclose the bundle with a wide gap.")
 
 
 @figure("t3-ansg-opening", size=(FULL * 0.95, 3.0), aspect="auto", alt=ALT)
@@ -38,8 +38,9 @@ def opening(c):
     c.curve(ROOT, color="ink", dash="dashed", width=0.9)
     c.curve([(x, -y) for x, y in ROOT], color="ink", dash="dashed", width=0.9)
     c.curve(LINES[1], color="accent", width=1.3)
-    c.axes(0, 10, -10, 10, xlabel="x", ylabel="", xticks=[2, 4, 6, 8, 10], origin=(0, 0), over=0.35, zero="",
-           xticklabels=[r"200\,000", r"400\,000", r"600\,000", r"800\,000", r"1\,000\,000"], yticks=[-10, -5, 5, 10],
-           yticklabels=["-1000", "-500", "500", "1000"], halo=("x2", "x4", "x6", "x8", "x10"))
+    c.segment((0, 0), (10, 0), color="ink", width=0.5)
+    c.axes(0, 10, -10, 10, xlabel="x", ylabel="", xticks=[2, 4, 6, 8, 10], origin=(0, -10), over=0.35, zero="",
+           xticklabels=[r"200\,000", r"400\,000", r"600\,000", r"800\,000", r"1\,000\,000"], yticks=[-10, -5, 0, 5, 10],
+           yticklabels=["-1000", "-500", "0", "500", "1000"])
     c.label((5, 7.07), r"\sqrt{x}", pos="above left", size="footnotesize")
     c.label((5, -7.07), r"-\sqrt{x}", pos="below left", size="footnotesize")
