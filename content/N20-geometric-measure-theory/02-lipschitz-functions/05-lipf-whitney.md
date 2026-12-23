@@ -2,9 +2,9 @@
 title: Whitney's extension theorem
 ---
 
-McShane's formula extends a function with a bound for its slope. Now you want more: the extension shall have a continuous derivative. You know $f$ on a closed set $F \subset \mathbb{R}^n$, and you know at each point of $F$ what the derivative shall be. Which condition do the data satisfy if they come from a function of class $C^1$? Is it enough?
+Now the extension shall have a continuous derivative. You know $f$ on a closed set $F \subset \mathbb{R}^n$, and you know at each point of $F$ what the derivative shall be. Which condition do the data satisfy if they come from a function of class $C^1$? Is it enough?
 
-Off $F$ there is much freedom. We cut the open set $\mathbb{R}^n \setminus F$ into cubes that become small near $F$. On each cube we use the data of a point of $F$ that is not far away, and then we glue.
+We cut the open set $\mathbb{R}^n \setminus F$ into cubes that become small near $F$. On each cube we use the data of a point of $F$ that is not far away, and then we glue.
 
 ## Cubes that become small near the boundary
 
@@ -35,7 +35,7 @@ $$ |x - p_Q| \le \tfrac18 \operatorname{diam} Q + \operatorname{diam} Q + d(Q, F
 *Part 4.* Let $x \in Q^*$. By part 3 the diameter of $Q$ is between $\frac{8}{41} d(x, F)$ and $\frac87 d(x, F)$. The ratio of these numbers is $\frac{41}{7} < 8$, so at most three dyadic sizes are possible. For one size $s$, each coordinate of $x$ divided by $s$ is in the interval $[m - \frac18, \, m + \frac98]$ for an integer $m$. This leaves at most two choices of $m$ for each coordinate, so at most $2^n$ cubes.
 :::
 
-The cubes of $\mathcal{W}$ are the **Whitney cubes** of $U$. The numbers $\frac54$, $6$ and $3 \cdot 2^n$ are not important. Important is that the size of a cube is comparable with its distance from $F$, and that only a bounded number of enlarged cubes meet at a point.
+The cubes of $\mathcal{W}$ are the **Whitney cubes** of $U$. Two facts are important: the size of a cube is comparable with its distance from $F$, and only a bounded number of enlarged cubes meet at a point.
 
 ::: example ex:lipf-point-cubes (The complement of a point in the plane)
 Let $F = \{0\} \subset \mathbb{R}^2$. The squares of side $1$ in the first quadrant are $[m, m + 1] \times [l, l + 1]$ with integers $m, l \ge 0$. The distance from $0$ is $\sqrt{m^2 + l^2}$, so @eq:lipf-whitney-size says $m^2 + l^2 \ge 2$. A square is maximal if the square of side $2$ around it fails this condition. The squares of side $2$ that fail are the three squares nearest to $0$, with the indices $(0, 0)$, $(1, 0)$ and $(0, 1)$. They consist of $12$ squares of side $1$, and three of these fail too. So $9$ squares are left in this quadrant and $36$ in the plane.
@@ -103,7 +103,7 @@ with a constant $C'$ that depends only on $n$. The right side tends to $0$ for $
 So $\nabla g$ exists everywhere and is continuous on $F$ and on the open set $U$.
 :::
 
-Step 3 is the reason for the cubes. The derivative of $\varphi_Q$ is of the size $\frac{1}{d(x, F)}$, and the difference of the polynomials is smaller than $d(x, F)$. With cubes of one fixed size this would fail.
+In Step 3 the size of the cubes is what matters: the derivative of $\varphi_Q$ is of the size $\frac{1}{d(x, F)}$, and the difference of the polynomials is smaller than $d(x, F)$.
 
 ## What the condition says
 
@@ -116,16 +116,10 @@ So $\rho_F(t) \le \frac94 t$, and the condition of Whitney holds with the deriva
 
 But $f$ is not constant on any part of $F$ with two points. If $x < y$, then the digit of $y$ at the index $k$ is $2$ and that of $x$ is $0$, and
 $$ f(y) - f(x) \ge 2 \cdot 9^{-k} - \sum_{j > k} 2 \cdot 9^{-j} = \tfrac74 \cdot 9^{-k} > 0 . $$
-In particular $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on a closed set that is as large as the real line in the sense of cardinal numbers. At the two ends of a gap of length $3^{-k}$ the quotient $\frac{|f(x) - f(y)|}{|x - y|^2}$ is exactly $\frac74$.
+So $g(0) = 0$ and $g(1) = \frac14$, although $g' = 0$ on $F$. At the two ends of a gap of length $3^{-k}$ the quotient $\frac{|f(x) - f(y)|}{|x - y|^2}$ is exactly $\frac74$.
 :::
 
-The remainder must be small for all pairs of points near each other, not only for pairs with one fixed point.
-
-::: example ex:lipf-pairs (A condition at each point is not enough)
-Let $F = \{0\} \cup \{2^{-j}, \, 2^{-j} + 8^{-j} : j \ge 1\}$, let $f(2^{-j} + 8^{-j}) = 8^{-j}$ and $f = 0$ at the other points, and let $L = 0$. For each fixed $a \in F$ we have $\frac{f(b) - f(a)}{b - a} \to 0$ for $b \to a$ in $F$. Only $a = 0$ is a limit point, and $8^{-j}$ is much smaller than $2^{-j}$.
-
-But the quotient for the pair $2^{-j}$, $2^{-j} + 8^{-j}$ is $1$. So $\rho_F(t) \ge 1$ for all $t > 0$. No function of class $C^1$ is equal to $f$ on $F$. Its derivative at $0$ would be $0$, and by the mean value theorem it would be $1$ at points as close to $0$ as we like.
-:::
+The remainder must be small for all pairs of points near each other. It is not enough to have $\frac{f(b) - f(a) - L(a) \cdot (b - a)}{|b - a|} \to 0$ for $b \to a$ at each fixed $a \in F$. @exr:lipf-sequence shows the difference on a sequence of points.
 
 ::: check chk:lipf-whitney
 1. Which cubes are the Whitney cubes of the half-line $(0, \infty) \subset \mathbb{R}$?

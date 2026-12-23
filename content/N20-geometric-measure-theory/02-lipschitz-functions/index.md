@@ -4,7 +4,7 @@ title: "Lipschitz functions and Rademacher's theorem"
 
 Press a sheet of paper into a ball and open it again. The sheet has many folds, and yet it is flat near almost every one of its points. A map that stretches no distance by more than a fixed factor is like this sheet. It can have folds and corners, but at almost every point it looks like a linear map.
 
-This is the theorem of Rademacher. It makes Lipschitz maps the right maps for geometry with measures: they are easy to extend and to glue, they are stable under limits, and calculus works for them almost everywhere.
+This is the theorem of Rademacher. It makes Lipschitz maps the right maps for geometry with measures: they are easy to extend, they are stable under limits, and calculus works for them almost everywhere. For "almost" there is a reason. @fig:lipf-opening shows a function that is linear on each line through a point, but not differentiable there.
 
 ::: figure fig:lipf-opening {fig=n20-lipf-opening width=0.95}
 (a) The graph of $g(x, y) = \frac{x^2 y}{x^2 + y^2}$ over the unit disc. It consists of lines through the origin. (b) The slope of $g$ at $0$ in the direction of angle $\theta$, which is $\cos^2 \theta \sin \theta$. For a linear function with the slope $0$ at the angles $0$ and $\frac{\pi}{2}$ the curve would be the dashed line.
@@ -12,16 +12,16 @@ This is the theorem of Rademacher. It makes Lipschitz maps the right maps for ge
 
 "Almost every point" leaves a set of measure zero, and we ask about this set too. On the line every null set is the place of the corners of some Lipschitz function. In the plane this is false for real functions.
 
-Three more theorems turn Lipschitz maps into tools. A Lipschitz map on a subset extends to the whole space with the same constant. It is equal to a map of class $C^1$ outside a set of small measure. And it falls into countably many pieces on which it is almost linear, where the word "almost" has a factor $t > 1$ of your choice.
+Three more theorems turn Lipschitz maps into tools. A Lipschitz map on a subset extends with the same constant. It is equal to a map of class $C^1$ outside a set of small measure. And it falls into countably many pieces that are linear up to a factor $t > 1$ of your choice.
 
 ## Goals
 
 After this chapter you can:
 
-- extend a real Lipschitz function from any subset of a metric space, and describe all extensions;
-- extend a Lipschitz map between Euclidean spaces with the same constant, and say why the norm matters;
+- extend a real Lipschitz function from any subset of a metric space;
+- extend a Lipschitz map between Euclidean spaces with the same constant;
 - prove Rademacher's theorem in two ways, and Stepanov's theorem from it;
-- cut an open set into the cubes of Whitney, and extend a function of class $C^1$ from a closed set;
+- extend a function of class $C^1$ from a closed set with the cubes of Whitney;
 - replace a Lipschitz map by a map of class $C^1$ outside a set of small measure;
 - cut a Lipschitz map into pieces that are linear up to a factor $t$;
 - say what is known about the null set of Rademacher's theorem.

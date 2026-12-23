@@ -2,7 +2,7 @@
 title: Rademacher's theorem
 ---
 
-A Lipschitz function on the line is absolutely continuous, so it has a derivative almost everywhere. In several variables this gives the partial derivatives almost everywhere. The example of @sec:lipf-opening shows that partial derivatives are not enough at one point. We show that they are enough at almost every point.
+A Lipschitz function on the line is absolutely continuous, so it has a derivative almost everywhere. In several variables this gives the partial derivatives. By @ex:lipf-slopes they are not enough at one point. We show that they are enough at almost every point.
 
 Let $U \subseteq \mathbb{R}^n$ be open. A map $f \colon U \to \mathbb{R}^N$ is differentiable at $x \in U$ with the derivative $M$, a matrix with $N$ rows and $n$ columns, if
 $$ \lim_{y \to x} \frac{|f(y) - f(x) - M(y - x)|}{|y - x|} = 0 . $$ {#eq:lipf-differentiable}
@@ -24,7 +24,7 @@ Countably many balls $B(a, r)$ of this kind cover $U$, for instance those with r
 For the bound let $|v| = 1$. Then $|f(x + tv) - f(x)| \le L|t|$ for small $t$. Divide by $|t|$ and let $t \to 0$.
 :::
 
-This is **Rademacher's theorem**. For the integrals of the next chapters we also need that the derivative is a measurable function. We show a little more.
+This is **Rademacher's theorem**. For integrals we also need that the derivative is a measurable function.
 
 ::: lemma lem:lipf-borel (The derivative is a Borel function)
 Let $f \colon U \to \mathbb{R}^N$ be continuous on the open set $U \subseteq \mathbb{R}^n$. The set $D$ of the points of $U$ at which $f$ is differentiable is a Borel set, and $Df$ is a Borel function on $D$.
@@ -64,8 +64,6 @@ because $|B(x, 2r)|^{1/p}$ is a constant times $r^{n/p}$. By @eq:lipf-good-point
 
 This gives Rademacher's theorem again, and this time we use no result on Lipschitz functions of several variables. Let $f$ be a real function on $\mathbb{R}^n$ with the constant $L$. On each line parallel to an axis $f$ is absolutely continuous. So the partial derivative $\partial_i f$ exists at almost every point of the line, its absolute value is at most $L$, and we can integrate by parts against a test function (@thm:ldiff-ftc). The set where $\partial_i f$ exists is a Borel set, as in @lem:lipf-borel. By Tonelli's theorem (@thm:fub-tonelli) its complement is a null set, and the function $\partial_i f$ is the weak derivative. So $f \in W_{\mathrm{loc}}^{1,\infty}(\mathbb{R}^n)$, and @thm:lipf-sobolev-differentiable applies.
 
-Where did the step from lines to all directions happen? A point is good for the vector $h$ as a whole: near it $h$ is close to one constant vector in the mean. At the origin of @ex:lipf-slopes this fails, since $\nabla g$ takes the same values on every circle around $0$.
-
 ## The limits of the method
 
 The condition $p > n$ is needed.
@@ -75,15 +73,13 @@ Let $n \ge 2$, and let $\varphi(x) = \log \big( 1 + \log \frac{1}{|x|} \big)$ fo
 $$ \int_{\mathbb{R}^n} |\nabla \varphi|^n \, dx = n \omega_n \int_0^1 \frac{r^{n-1} \, dr}{r^n s^n} = n \omega_n \int_1^\infty \frac{ds}{s^n} = \frac{n \omega_n}{n - 1} , $$ {#eq:lipf-pole-energy}
 where $\omega_n$ is the measure of the unit ball. For $n = 2$ this is the function of @ex:esb-loglog with the energy $2\pi$. So $\varphi \in W^{1,n}(\mathbb{R}^n)$.
 
-Let $q_1, q_2, \dots$ be the points of $\mathbb{R}^n$ with rational coordinates. The series $u(x) = \sum_j 2^{-j} \varphi(x - q_j)$ converges in $W^{1,n}(\mathbb{R}^n)$. Each term is at least $0$, so $u \ge 2^{-j} \varphi(\cdot - q_j)$ almost everywhere for each $j$. In every ball $u$ is larger than any given number on a set of positive measure. So no function that is equal to $u$ almost everywhere is continuous at any point, and none is differentiable at any point. @exr:lipf-dense-poles has the details for $n = 2$.
+Let $q_1, q_2, \dots$ be the points of $\mathbb{R}^n$ with rational coordinates. The series $u(x) = \sum_j 2^{-j} \varphi(x - q_j)$ converges in $W^{1,n}(\mathbb{R}^n)$, and $u \ge 2^{-j} \varphi(\cdot - q_j)$ almost everywhere for each $j$. So in every ball $u$ is larger than any given number on a set of positive measure. No function that is equal to $u$ almost everywhere is continuous at any point. @exr:lipf-dense-poles has the details for $n = 2$.
 :::
-
-For $n = 1$ there is no such example: a function in $W^{1,1}$ of an interval is absolutely continuous.
 
 ## The distance function
 
 ::: example ex:lipf-distance (The distance from a closed set)
-Let $F \subset \mathbb{R}^n$ be closed, $\varnothing \ne F \ne \mathbb{R}^n$, and $d(x) = d(x, F)$. This function has the constant $1$, so it is differentiable at almost every $x$. We can say where.
+Let $F \subset \mathbb{R}^n$ be closed, $\varnothing \ne F \ne \mathbb{R}^n$, and $d(x) = d(x, F)$. This function has the constant $1$. Where is it differentiable?
 
 *Points outside $F$.* Let $x \notin F$. *The function $d$ is differentiable at $x$ if and only if $x$ has exactly one nearest point in $F$.*
 
@@ -93,9 +89,9 @@ Now let $a$ be the only nearest point of $x$, and let $a_y$ be a nearest point o
 $$ 2 (x - a_y) \cdot (y - x) + |y - x|^2 \le d(y)^2 - d(x)^2 \le 2 (x - a) \cdot (y - x) + |y - x|^2 . $$ {#eq:lipf-distance}
 So $d^2$ is differentiable at $x$ with the gradient $2(x - a)$. Since $d(x) > 0$, the root $d$ is differentiable at $x$ too.
 
-*Points of $F$.* At $x \in F$ the function $d \ge 0$ has a minimum. If $d$ is differentiable at $x$, the derivative is $0$. This is the case at almost every point of $F$.
+*Points of $F$.* Here $d \ge 0$ has a minimum. So the derivative is $0$ at each point of $F$ where it exists, which is almost every point of $F$.
 
-A result on geometry comes for free: the points of $\mathbb{R}^n$ with two or more nearest points in $F$ form a set of measure $0$.
+It follows that the points with two or more nearest points in $F$ form a set of measure $0$.
 :::
 
 ::: check chk:lipf-rademacher

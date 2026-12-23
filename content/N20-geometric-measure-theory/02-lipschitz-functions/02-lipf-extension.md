@@ -24,7 +24,7 @@ Let $x \in A$. The choice $a = x$ gives $F^+(x) \le f(x)$, and $f(a) + L \, d(x,
 The statements on $F^-$ follow from those on $F^+$ for the function $-f$.
 :::
 
-An extension with the same constant is a **McShane extension** of $f$. The formula also shows which values are possible at one point $x \notin A$. If $F^-(x) \le s \le F^+(x)$, then $f$ together with the value $s$ at $x$ has the constant $L$ on $A \cup \{x\}$, and the theorem extends it to $X$.
+An extension with the same constant is a **McShane extension** of $f$. Each number $s$ with $F^-(x) \le s \le F^+(x)$ is the value at $x$ of such an extension: apply the theorem to the data with the value $s$ at $x$.
 
 ::: example ex:lipf-three-points (Three points of the line)
 Let $A = \{0, 1, 3\}$ with the values $0$, $1$, $0$. The slopes between the points are $1$, $-\frac12$ and $0$, so $\operatorname{Lip}(f) = 1$. With $L = 1$ we get
@@ -40,7 +40,7 @@ The data of @ex:lipf-three-points (dots), the largest extension $F^+$ (upper lin
 
 Now let $f \colon A \to \mathbb{R}^N$. You can extend each coordinate. If $f$ has the constant $L$, so has each coordinate, and the extended map $F$ satisfies
 $$ |F(x) - F(y)| \le \Big( \sum_{i=1}^{N} L^2 d(x, y)^2 \Big)^{1/2} = \sqrt N \, L \, d(x, y) . $$
-Often this is enough. But the constant has become larger, and this is a fault of the method, not of the estimate.
+The constant has become larger, and this is a fault of the method, not of the estimate.
 
 ::: example ex:lipf-coordinates (Coordinates lose a factor)
 Let $A = \{0, e_1, e_2\} \subset \mathbb{R}^2$ with the unit vectors $e_1$ and $e_2$, and let $f(a) = a$. The coordinates $f_1$ and $f_2$ have the constant $1$. Their largest extensions are
@@ -48,7 +48,7 @@ $$ F_1^+(x) = \min \big( |x|, \, 1 + |x - e_1|, \, |x - e_2| \big) , \qquad F_2^
 For $|x| \le \frac12$ we have $|x - e_i| \ge \frac12 \ge |x|$, so both are equal to $|x|$. The map $(F_1^+, F_2^+)$ sends $x$ to $(|x|, |x|)$ there, and its constant is $\sqrt2$. The identity of the plane is an extension with the constant $1$.
 :::
 
-To keep the constant we must choose the coordinates together. Start with one new point $x$. We look for $y \in \mathbb{R}^N$ with $|y - f(a)| \le L|x - a|$ for all $a \in A$. This asks for a common point of closed balls in the target. The balls around the points $a$ with the same radii, up to the factor $L$, have the common point $x$.
+To keep the constant we must choose the coordinates together. For one new point $x$ we look for $y \in \mathbb{R}^N$ with $|y - f(a)| \le L|x - a|$ for all $a \in A$, a common point of closed balls. The balls around the points $a$ with the same radii, up to the factor $L$, have the common point $x$.
 
 ::: lemma lem:lipf-balls (Balls that move together)
 Let $x_i \in \mathbb{R}^n$, $y_i \in \mathbb{R}^N$ and $r_i \ge 0$ for the indices $i$ of a nonempty set $I$, finite or infinite. Suppose that
@@ -97,7 +97,7 @@ This is **Kirszbraun's theorem**.
 ::: example ex:lipf-triangle (The image of the center)
 Let $x_1, x_2, x_3$ be the corners of an equilateral triangle whose center $0$ has the distance $1$ from each. Its sides are $\sqrt3 = 1.732\ldots$ long. Let $y_1 = (0, 0)$, $y_2 = (1.5, \, 0)$ and $y_3 = (0, \, 0.8)$, with the distances $1.5$, $0.8$ and $1.7$. The map $x_i \mapsto y_i$ has a constant below $1$, so it extends with the constant $1$.
 
-Where can $0$ go? Every common point of the unit discs around the $y_i$ is allowed. The proof chooses the point that is best for the largest distance. Here it is the midpoint $(0.75, \, 0.4)$ of the longest side, which has the distance $0.85$ from all three points. So $\lambda = 0.85$. @fig:lipf-balls shows the discs.
+Where can $0$ go? Every common point of the unit discs around the $y_i$ is allowed. The proof chooses the midpoint $(0.75, \, 0.4)$ of the longest side, which has the distance $\lambda = 0.85$ from all three points. @fig:lipf-balls shows the discs.
 :::
 
 ::: figure fig:lipf-balls {fig=n20-lipf-balls width=0.95}

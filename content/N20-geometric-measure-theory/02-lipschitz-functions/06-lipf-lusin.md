@@ -2,13 +2,11 @@
 title: Lipschitz functions are nearly continuously differentiable
 ---
 
-A Lipschitz map can have a dense set of corners. Yet we can remove a set of small measure so that a map of class $C^1$ remains. So many statements on Lipschitz maps follow from the statements on smooth maps, with a countable number of exceptions of small measure.
-
-The plan has three steps. The derivative is a measurable function, so it is continuous on a large compact set. The convergence of the difference quotients is uniform on a large compact set. Then Whitney's theorem extends the map.
+We can remove a set of small measure so that a Lipschitz map becomes a map of class $C^1$. The derivative is a measurable function, so it is continuous on a large compact set. The difference quotients converge uniformly on a large compact set. Then Whitney's theorem extends the map.
 
 ## Lusin's theorem for measures
 
-N6 has theorems of this kind for one real function (@thm:mfn-lusin and @prop:rmk-lusin). We need compact sets inside a given set, and maps. Chapter 4 uses the lemma for measures that live on surfaces.
+N6 has theorems of this kind for one real function (@thm:mfn-lusin and @prop:rmk-lusin). We need compact sets inside a given set, and maps.
 
 ::: lemma lem:lipf-lusin-measure (Lusin's theorem on a set of finite measure)
 Let $\mu$ be a Borel measure on $\mathbb{R}^n$ that is finite on compact sets. Let $A \subseteq \mathbb{R}^n$ be a Borel set with $\mu(A) < \infty$, let $h \colon A \to \mathbb{R}^k$ be a Borel map, and let $\varepsilon > 0$. There is a compact set $K \subseteq A$ with $\mu(A \setminus K) < \varepsilon$ such that the restriction of $h$ to $K$ is continuous.
@@ -45,12 +43,12 @@ $$ \frac{|f(b) - f(a) - Df(a)(b - a)|}{|b - a|} \le \eta_j(a) . $$
 So $\rho_K(t) \to 0$ for $t \to 0$ in each coordinate, with $L = Df$. By @thm:lipf-whitney there is a map $g$ of class $C^1$ with $g = f$ and $Dg = Df$ on $F$. The bad set lies in $\mathbb{R}^n \setminus F$.
 :::
 
-The proof does not use the Lipschitz constant. It works for every continuous map that is differentiable at almost every point. By @thm:lipf-stepanov it is enough that $f$ is continuous and that its difference quotients are bounded near almost every point.
+The proof works for every continuous map that is differentiable at almost every point. By @thm:lipf-stepanov it is enough that the difference quotients of a continuous map are bounded near almost every point. By @thm:lipf-stepanov it is enough that $f$ is continuous and that its difference quotients are bounded near almost every point.
 
 ::: example ex:lipf-lusin (Rounding a corner)
 Let $f(x) = |x|$ on the line and $0 < \delta \le 1$. Let
 $$ g(x) = \frac{x^2 + \delta^2}{2\delta} \text{ for } |x| < \delta , \qquad g(x) = |x| \text{ for } |x| \ge \delta . $$
-At $x = \pm\delta$ the values and the derivatives fit, so $g \in C^1(\mathbb{R})$. We have $g(x) - f(x) = \frac{(\delta - |x|)^2}{2\delta} > 0$ for $|x| < \delta$. So $\{f \ne g\} = (-\delta, \delta)$ has the measure $2\delta$.
+At $x = \pm\delta$ the values and the derivatives fit, so $g \in C^1(\mathbb{R})$. We have $g(x) - f(x) = \frac{(\delta - |x|)^2}{2\delta} > 0$ for $|x| < \delta$. So $\{f \ne g\} = (-\delta, \delta)$ has the measure $2\delta$. @fig:lipf-lusin shows this for five corners.
 
 A function $g$ of class $C^1$ cannot be equal to $f$ almost everywhere. Two continuous functions that are equal almost everywhere are equal everywhere, and $f$ has a corner. So the number $\varepsilon$ in the theorem cannot be $0$.
 :::
@@ -59,9 +57,7 @@ A function $g$ of class $C^1$ cannot be equal to $f$ almost everywhere. Two cont
 A Lipschitz function with five corners (thin) and a function of class $C^1$ (thick). They are equal outside the five marked intervals, where a parabola rounds the corner as in @ex:lipf-lusin.
 :::
 
-For the function of @ex:lipf-sum with its dense corners, rounding every corner one by one needs care, since the intervals overlap. The theorem does the work: outside an open set of measure $\varepsilon$ that contains all rational numbers of $[0, 1]$, the function agrees with a function of class $C^1$.
-
-What we lose is a rate. The theorem says nothing on the size of $\nabla^2 g$ or on how the complement of $F$ looks. If the complement has small measure, it can still be dense.
+The theorem gives no bound for the second derivatives of $g$. The complement of $F$ has small measure, but it can be dense, as for the function of @ex:lipf-sum.
 
 ::: check chk:lipf-lusin
 1. Why does the proof use shells and not one compact set for all of $\mathbb{R}^n$?
