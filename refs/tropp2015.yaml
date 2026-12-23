@@ -1,0 +1,13 @@
+key: tropp2015
+type: article
+authors: [Joel A. Tropp]
+title: An introduction to matrix concentration inequalities
+journal: Foundations and Trends in Machine Learning
+volume: 8
+number: 1-2
+year: 2015
+pages: 1-230
+doi: 10.1561/2200000048
+url: https://arxiv.org/abs/1501.01571
+open: true
+note: A monograph on the subject, with the bound that has the effective rank in place of the dimension (Theorem 7.7.1).

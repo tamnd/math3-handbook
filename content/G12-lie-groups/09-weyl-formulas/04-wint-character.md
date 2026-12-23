@@ -14,7 +14,7 @@ contain only weights in $X^*(T)$, because $w\rho - \rho \in \mathbb{Z}\Phi$. So 
 $$ e^{-\rho}A_\rho = \prod_{\alpha \in \Phi^+} (1 - e^{-\alpha}) , \qquad |A_\rho|^2 = J . $$ {#eq:wint-a-rho}
 So $A_\rho$ is not $0$ at the regular elements. For $H \in \mathfrak{t}$ and $w \in W$ we have $A_\nu(wH) = \det(w)A_\nu(H)$. We call a function with this property alternating.
 
-::: lemma lem:wint-alternating (Orthogonal alternating sums)
+::: lemma lem:wint-alternating (Orthogonal alternating sums) {lean="none: the statement uses the alternating sums over the Weyl group, which this library has not defined yet"}
 Let $\nu, \nu' \in \rho + X^*(T)$ have positive values on all $\alpha_i^\vee$.
 
 1. The mean of $A_\nu\overline{A_{\nu'}}$ over $T$ is $|W|$ if $\nu = \nu'$, and $0$ otherwise.
@@ -29,7 +29,7 @@ Let $\nu, \nu' \in \rho + X^*(T)$ have positive values on all $\alpha_i^\vee$.
 
 ## The formula
 
-::: theorem thm:wint-character-formula (Weyl character formula)
+::: theorem thm:wint-character-formula (Weyl character formula) {lean="none: the proof needs the Weyl integration formula, which this library has not stated yet"}
 Let $V$ be an irreducible representation of a compact connected Lie group $G$. There is exactly one weight $\lambda$ of $V$ such that $\mu \le \lambda$ for all weights $\mu$ of $V$. It is dominant and has the multiplicity $1$. On the regular elements of $T$
 $$ \chi_V = \frac{A_{\lambda + \rho}}{A_\rho} = \frac{\sum_{w \in W} \det(w)\, e^{w(\lambda + \rho)}}{\sum_{w \in W} \det(w)\, e^{w\rho}} . $$ {#eq:wint-character-formula}
 :::

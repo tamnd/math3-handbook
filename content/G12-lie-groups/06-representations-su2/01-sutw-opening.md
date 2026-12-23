@@ -6,7 +6,7 @@ Write a quadratic form on $\mathbb{R}^3$ as $Q(v) = v^{\mathsf{T}}Sv$ with a rea
 $$ R S R^{\mathsf{T}} . $$ {#eq:sutw-turn-form}
 The symmetric matrices form a space of dimension $6$. It contains two subspaces that every rotation keeps: the line of the matrices $cI$, and the space $S_0$ of the symmetric matrices with trace $0$, of dimension $5$. Each $S$ is in a unique way a sum of two such matrices, $\frac13(\operatorname{tr} S)I$ and $S - \frac13(\operatorname{tr} S)I$.
 
-::: proposition prop:sutw-five (The five numbers do not split)
+::: proposition prop:sutw-five (The five numbers do not split) {lean="none: the proof is long and is left to a later pass"}
 The only subspaces of $S_0$ that all rotations keep are $0$ and $S_0$.
 :::
 

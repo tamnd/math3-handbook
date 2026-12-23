@@ -110,7 +110,7 @@ For $\mathcal{C}$ with one object and one morphism, this is $\mathsf{Set}$ again
 
 The category $\mathsf{Top}$ is not cartesian closed. The proof uses the quotient map $q \colon \mathbb{R} \to \mathbb{R}/\mathbb{Z}$ that collapses the integers to one point $\ast$. It is the coequalizer of the inclusion $\mathbb{Z} \to \mathbb{R}$ and the constant map $0$ (@ex:lim-coequalizers).
 
-::: proposition prop:mcc-top-not-ccc (Spaces are not cartesian closed)
+::: proposition prop:mcc-top-not-ccc (Spaces are not cartesian closed) {lean="none: the proof that the product of the quotient map with the identity of the rationals is not a quotient map builds an explicit open set that is a union of fibres, which is long"}
 The functor $- \times \mathbb{Q} \colon \mathsf{Top} \to \mathsf{Top}$ has no right adjoint, since $q \times 1_{\mathbb{Q}}$ is not a quotient map.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn phụ hợp"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/06-gliea-adjoint.md
-source_hash: "dab65c27"
+source_hash: "d68484fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ A9 có ánh xạ $\operatorname{ad} X = [X, \cdot\,]$ của một đại số Li
 
 Với $g \in G$, cho $C_g(h) = ghg^{-1}$. Đó là một tự đẳng cấu của $G$, và nó giữ cố định $e$.
 
-::: definition def:gliea-adjoint (Biểu diễn phụ hợp của nhóm Lie)
+::: definition def:gliea-adjoint (Biểu diễn phụ hợp của nhóm Lie) {lean="none: Mathlib có đại số Lie của một nhóm Lie, nhưng không có biểu diễn phụ hợp"}
 **Biểu diễn phụ hợp của nhóm Lie** $G$ là ánh xạ $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$ với $\operatorname{Ad}(g) = d(C_g)_e$.
 :::
 
@@ -24,7 +24,7 @@ Cho $R \in SO(3)$ và $\mathbf{w} \in \mathbb{R}^3$. Với mỗi $\mathbf{v}$, $
 Biểu diễn phụ hợp của $SO(3)$. (a) Vectơ $\mathbf{w}$ và một đường tròn mà trên đó các phép xoay quanh $\mathbf{w}$ di chuyển các điểm. (b) Cũng hình đó sau phép quay $R$ góc $70^\circ$ quanh trục thẳng đứng. Vectơ là $R\mathbf{w}$, và các phép xoay quanh nó là $R \, e^{t\hat{\mathbf{w}}} R^{-1}$.
 :::
 
-::: theorem thm:gliea-ad (Đạo hàm của Ad là ad)
+::: theorem thm:gliea-ad (Đạo hàm của Ad là ad) {lean="none: Mathlib không có biểu diễn phụ hợp của một nhóm Lie"}
 Cho $G$ là một nhóm Lie.
 
 1. $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$ là một đồng cấu giữa các nhóm Lie, và mỗi $\operatorname{Ad}(g)$ là một tự đẳng cấu của đại số Lie $\mathfrak{g}$.
@@ -44,7 +44,7 @@ Theo @prop:vff-lie-derivative tại $p = e$, đạo hàm của vế trái tại 
 
 Với các ma trận, phần 2 là đạo hàm của $e^{tX}Ye^{-tX}$, tức là $XY - YX$. Cho $\mathfrak{z}(\mathfrak{g}) = \{ X : [X, Y] = 0 \text{ với mọi } Y \}$ là tâm của $\mathfrak{g}$.
 
-::: corollary cor:gliea-center (Tâm và đại số Lie)
+::: corollary cor:gliea-center (Tâm và đại số Lie) {lean="none: chứng minh cần biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie liên thông.
 
 1. $\ker \operatorname{Ad} = Z(G)$. Vậy $Z(G)$ là một đa tạp con nhúng đóng và là một nhóm Lie, với đại số Lie $\mathfrak{z}(\mathfrak{g})$.

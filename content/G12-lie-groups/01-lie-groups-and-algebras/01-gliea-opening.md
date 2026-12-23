@@ -9,7 +9,7 @@ Put a box on a table. Turn it by an angle $t$ about the $x$-axis, then by $t$ ab
 Let $X = \hat{e}_1$, $Y = \hat{e}_2$ and $Z = \hat{e}_3$ be the matrices of $\mathfrak{so}(3)$ for the three axes. By @prop:lgp-so3-cross, $[X, Y] = Z$. The turns by $t$ about $x$ and $y$ are $R_x(t) = e^{tX}$ and $R_y(t) = e^{tY}$ (@prop:lgp-rodrigues). The first turn stands on the right, so the four turns together are
 $$ P(t) = R_y(-t) \, R_x(-t) \, R_y(t) \, R_x(t) . $$ {#eq:gliea-four-turns}
 
-::: proposition prop:gliea-four-turns (The angle of the four turns)
+::: proposition prop:gliea-four-turns (The angle of the four turns) {lean="none: the statement uses the angle of a rotation of space, which this library has not defined yet"}
 For $0 \le t \le \pi$, $P(t)$ is a rotation by the angle
 $$ \theta(t) = 4 \arcsin\big( \sin^2 \tfrac{t}{2} \big) $$ {#eq:gliea-angle}
 about some axis, and $P(t) = I - t^2 [X, Y] + t^3 S(t)$ with $S(t)$ bounded for $0 \le t \le 1$.

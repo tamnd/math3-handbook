@@ -1,7 +1,7 @@
 ---
 title: "Lấy tích phân một đồng cấu"
 source: content/G12-lie-groups/04-lie-correspondence/04-lcor-integrate.md
-source_hash: "62e87a34"
+source_hash: "52c534f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $G$ và $H$ là các nhóm Lie, và cho $\varphi \colon \mathfrak{g} \to \ma
 Các đồ thị trong $\mathbb{R} \times U(1)$ và trong $U(1) \times U(1)$, với các góc được vẽ theo đơn vị là một vòng đầy đủ. (a) Đồ thị của $t \mapsto e^{2\pi ict}$ với $c = 3/2$ là một nhóm con $K$ có đúng một điểm trên mỗi $t \in \mathbb{R}$. (b) Trên đường tròn, cũng đại số con ấy cho một đường cong đóng có hai điểm trên mỗi $e^{2\pi it}$. Vậy nó không phải là đồ thị của một ánh xạ từ đường tròn.
 :::
 
-::: theorem thm:lcor-integrate (Tích phân của các đồng cấu)
+::: theorem thm:lcor-integrate (Tích phân của các đồng cấu) {lean="none: chứng minh cần định lý Frobenius về đa tạp tích phân, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie đơn liên và $H$ là một nhóm Lie, với các đại số Lie $\mathfrak{g}$ và $\mathfrak{h}$. Với mỗi đồng cấu $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ giữa các đại số Lie có đúng một đồng cấu $F \colon G \to H$ giữa các nhóm Lie với $dF_e = \varphi$.
 :::
 
@@ -28,7 +28,7 @@ Cho $K$ là nhóm con Lie liên thông của $G \times H$ có đại số $\math
 
 @fig:lcor-graph cho thấy bước cần một $G$ đơn liên. Phép phủ $\pi_G$ luôn tồn tại, nhưng trên một đường tròn nó có thể có nhiều hơn một lá.
 
-::: corollary cor:lcor-simply-connected-iso (Các nhóm đơn liên có cùng đại số)
+::: corollary cor:lcor-simply-connected-iso (Các nhóm đơn liên có cùng đại số) {lean="none: chứng minh cần định lý Frobenius về đa tạp tích phân, mà Mathlib không có"}
 Cho $G$ và $H$ là các nhóm Lie đơn liên. Mỗi đẳng cấu $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ tích phân được thành một đẳng cấu $F \colon G \to H$.
 :::
 
@@ -46,7 +46,7 @@ Cho $F$ là tích phân của $\varphi$, và $F' \colon H \to G$ là tích phân
 
 Cho $G$ liên thông, với nhóm phủ phổ dụng $p \colon \widetilde G \to G$. Ta đồng nhất đại số của $\widetilde G$ với $\mathfrak{g}$ qua $dp$. Khi đó mỗi $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ tích phân được thành một đồng cấu $\widetilde F \colon \widetilde G \to H$, và câu hỏi là $\widetilde F$ có đến từ $G$ hay không.
 
-::: corollary cor:lcor-descend (Khi nào một đồng cấu đi xuống được)
+::: corollary cor:lcor-descend (Khi nào một đồng cấu đi xuống được) {lean="none: chứng minh cần định lý Frobenius về đa tạp tích phân, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie liên thông, $H$ là một nhóm Lie và $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ là một đồng cấu giữa các đại số Lie. Cho $\widetilde F \colon \widetilde G \to H$ là tích phân của nó. Có một đồng cấu $F \colon G \to H$ với $dF_e = \varphi$ đúng khi $\widetilde F(z) = e$ với mỗi $z$ trong một tập sinh của $\ker p \cong \pi_1(G, e)$. Khi đó $F$ là duy nhất, và $F \circ p = \widetilde F$.
 :::
 

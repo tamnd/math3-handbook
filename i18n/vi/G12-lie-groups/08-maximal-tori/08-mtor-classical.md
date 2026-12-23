@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển và tập kỳ dị"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "4c228df4"
+source_hash: "fe518d0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Ta cũng dùng ký hiệu $\theta_j$ cho hàm tuyến tính trên $i\mathfrak{t}$ có giá trị là góc thứ $j$ của các xuyến trong @ex:mtor-classical-tori. Vậy $e^{\theta_j}(t) = e^{i\theta_j}$.
 
-::: proposition prop:mtor-classical (Các nghiệm và các nhóm Weyl của các nhóm cổ điển)
+::: proposition prop:mtor-classical (Các nghiệm và các nhóm Weyl của các nhóm cổ điển) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $n \ge 1$, và cho $T$ như trong @ex:mtor-classical-tori. Các chỉ số $j, k$ chạy từ $1$ đến $n$.
 
 | $G$ | $\dim T$ | Các nghiệm, với $j < k$ | $\lvert\Phi\rvert$ | $\lvert W\rvert$ | Tâm |
@@ -44,7 +44,7 @@ Các nhóm $SO(2n+1)$ và $Sp(n)$ có cùng số chiều, cùng hạng và các 
 Cho $G$ là một nhóm Lie compact liên thông. Một **phần tử chính quy của nhóm compact** $G$ là một phần tử nằm trong đúng một xuyến tối đại của $G$. Các phần tử khác là [kỳ dị]{.idx}.
 :::
 
-::: lemma lem:mtor-regular (Các phần tử chính quy của một xuyến)
+::: lemma lem:mtor-regular (Các phần tử chính quy của một xuyến) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Với $x \in T$, các điều sau tương đương: $x$ chính quy; $e^\alpha(x) \ne 1$ với mọi $\alpha \in \Phi$; thành phần đơn vị của $Z_G(x)$ là $T$.
 :::
 
@@ -56,7 +56,7 @@ Cho $K$ là thành phần đơn vị của $Z_G(x)$. Theo @cor:gsub-centralizer,
 Phép xoay góc $180^\circ$ quanh trục $z$ trong $SO(3)$ là chính quy, vì nó chỉ nằm trong một xuyến tối đại. Tâm hóa tử của nó có hai thành phần (@ex:mtor-centralizer-so3). Nói chung $W$ có thể có các phần tử $w \ne e$ giữ cố định một phần tử chính quy $x$ của $T$. Nhưng không $w \ne e$ nào giữ cố định một vectơ $H \in i\mathfrak{t}$ với $\alpha(H) \ne 0$ với mọi $\alpha$, theo chứng minh của @thm:mtor-weyl-roots.
 :::
 
-::: proposition prop:mtor-singular-codimension (Tập kỳ dị có đối chiều ít nhất 3)
+::: proposition prop:mtor-singular-codimension (Tập kỳ dị có đối chiều ít nhất 3) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ là một nhóm Lie compact liên thông. Tập các phần tử kỳ dị là một hợp hữu hạn các ảnh của các đa tạp compact có số chiều $\dim G - 3$ dưới các ánh xạ trơn. Vậy nó đóng và có độ đo $0$. Nếu $G$ là một xuyến thì tập này rỗng.
 :::
 

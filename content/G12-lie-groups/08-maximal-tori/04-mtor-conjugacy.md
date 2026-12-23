@@ -4,7 +4,7 @@ title: The conjugacy theorem
 
 From here on $G$ is a compact connected Lie group, and $T$ is a maximal torus of $G$ with the Weyl group $W$.
 
-::: theorem thm:mtor-conjugacy (Maximal tori are conjugate)
+::: theorem thm:mtor-conjugacy (Maximal tori are conjugate) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ be a compact connected Lie group and $T$ a maximal torus of $G$.
 
 1. Each element of $G$ is conjugate to an element of $T$.
@@ -57,7 +57,7 @@ The map $q \colon S^2 \times S^1 \to S^3$. Left: a point $u$ of $S^2$ and its op
 
 ## First consequences
 
-::: corollary cor:mtor-exp-onto (The exponential map is onto)
+::: corollary cor:mtor-exp-onto (The exponential map is onto) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $G$ be a compact connected Lie group. Then $\exp \colon \mathfrak{g} \to G$ is onto.
 :::
 
@@ -65,7 +65,7 @@ Let $G$ be a compact connected Lie group. Then $\exp \colon \mathfrak{g} \to G$ 
 Let $x = gtg^{-1}$ with $t \in T$. By @thm:gexp-abelian $t = \exp H$ with $H \in \mathfrak{t}$. So $x = \exp(\operatorname{Ad}(g)H)$.
 :::
 
-::: corollary cor:mtor-center (The center)
+::: corollary cor:mtor-center (The center) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group. The [[center-of-group|center]] $Z(G)$ is the intersection of all maximal tori of $G$.
 :::
 

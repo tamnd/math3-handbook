@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/D1-discrete-mathematics/16-asymptotics/summary.md
-source_hash: "6871cc96"
+source_hash: "a0c1edc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,5 +22,5 @@ reviewed_by: ""
 | --- | --- | --- |
 | $O(g(n))$ | một dãy không quá một hằng số nhân với giá trị tuyệt đối của g(n) với mọi n lớn | @sec:big-o |
 | $\Omega(g(n))$ | một dãy ít nhất bằng một hằng số dương nhân với giá trị tuyệt đối của g(n) với mọi n lớn | @sec:big-o |
-| $\Theta(g(n))$ | một dãy vừa là O(g(n)) vừa là \Omega(g(n)) | @sec:big-o |
+| $\Theta(g(n))$ | một dãy vừa là $O(g(n))$ vừa là $\Omega(g(n))$ | @sec:big-o |
 | $H_{n}$ | số điều hòa thứ n, 1 + 1/2 + ... + 1/n | @sec:comparing-growth |

@@ -17,7 +17,7 @@ On the space $V_6$ of dimension $7$ the turn by $\theta = 90^\circ$ has $t = 45^
 
 ## The integral of a class function
 
-::: theorem thm:sutw-integration (Integration of class functions)
+::: theorem thm:sutw-integration (Integration of class functions) {lean="none: the proof needs the Haar measure of SU(2) in coordinates, which this library has not stated yet"}
 Each element of $SU(2)$ is conjugate to $d(t)$ for exactly one $t \in [0, \pi]$. Let $F$ be a continuous class function on $SU(2)$, and let $f(t) = F(d(t))$. Then
 $$ \int_{SU(2)} F(g) \, dg = \frac2\pi \int_0^\pi f(t)\sin^2 t \, dt . $$ {#eq:sutw-integration}
 :::
@@ -32,7 +32,7 @@ For a class function on $SO(3)$ the parameters $t = \theta/2$ and $t = \pi - \th
 
 ## Orthonormal and complete
 
-::: theorem thm:sutw-complete (The characters of $SU(2)$)
+::: theorem thm:sutw-complete (The characters of $SU(2)$) {lean="none: the statement uses the characters of the representations V_m, which this library has not defined yet"}
 1. $\displaystyle\int_{SU(2)} \chi_m\chi_n \, dg = 1$ if $m = n$, and it is $0$ if $m \ne n$.
 2. Let $F$ be a continuous class function on $SU(2)$ with $\displaystyle\int_{SU(2)} F\chi_m \, dg = 0$ for all $m \ge 0$. Then $F = 0$.
 :::
@@ -45,7 +45,7 @@ For $F = \chi_n$ this is $\frac2\pi\int_0^\pi \sin((n + 1)t)\sin((m + 1)t) \, dt
 For part 2 define $f(t) = F(d(t))$ for all real $t$. It is continuous with period $2\pi$. The matrices $d(t)$ and $d(-t)$ are conjugate by $\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, so $f$ is even. Then $h(t) = f(t)\sin t$ is odd, and its integral over a period against $\cos kt$ is $0$ for all $k \ge 0$. The integral against $\sin kt$ is twice the integral over $[0, \pi]$. By @eq:sutw-sine-coefficient this is $0$ for all $k \ge 1$. So $\int_{-\pi}^\pi h\,q \, dt = 0$ for each trigonometric polynomial $q$. By @cor:sw-trigonometric there are such $q$ that converge uniformly to $\bar h$. Hence $\int_{-\pi}^\pi |h|^2 dt = 0$ and $h = 0$. So $f(t) = 0$ if $\sin t \ne 0$, and by continuity everywhere. Each element is conjugate to some $d(t)$, so $F = 0$.
 :::
 
-::: corollary cor:sutw-multiplicity (The character knows the representation)
+::: corollary cor:sutw-multiplicity (The character knows the representation) {lean="none: the statement uses the characters of the representations V_m, which this library has not defined yet"}
 Let $V \cong \bigoplus_m a_mV_m$ be a representation of $SU(2)$ of finite dimension. Then
 $$ a_m = \int_{SU(2)} \chi_V\chi_m \, dg , \qquad \int_{SU(2)} |\chi_V|^2 dg = \sum_m a_m^2 . $$ {#eq:sutw-multiplicity}
 So two representations with the same character are isomorphic, and $V$ is irreducible exactly if the second integral is $1$.

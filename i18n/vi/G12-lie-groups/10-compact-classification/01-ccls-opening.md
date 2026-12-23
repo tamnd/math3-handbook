@@ -1,14 +1,14 @@
 ---
 title: "Bốn nhóm có cùng một đại số Lie"
 source: content/G12-lie-groups/10-compact-classification/01-ccls-opening.md
-source_hash: "0de1492c"
+source_hash: "b9cb95df"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $G_0 = SU(2) \times SU(2)$ với xuyến tối đại $T_0$ gồm các cặp $(d(s), d(t))$, trong đó $d(t) = \operatorname{diag}(e^{it}, e^{-it})$. Tâm là $\{(\pm1, \pm1)\}$, đẳng cấu với $\mathbb{Z}/2 \times \mathbb{Z}/2$. Các nhóm con của nó là nhóm con tầm thường, ba nhóm con cấp $2$, và cả tâm. Một nhóm liên thông có đại số Lie $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ là $G_0/\Gamma$ với một nhóm con rời rạc $\Gamma$ nằm trong tâm, vì $G_0$ đơn liên (@thm:lcor-universal-cover-group). Vậy $\Gamma$ là một trong năm nhóm con đó.
 
-::: proposition prop:ccls-four-groups (Các nhóm có đại số $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$)
+::: proposition prop:ccls-four-groups (Các nhóm có đại số $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$) {lean="none: chứng minh cần nhóm phủ phổ dụng, mà Mathlib không có"}
 Mỗi nhóm Lie liên thông có đại số Lie đẳng cấu với $\mathfrak{su}(2) \oplus \mathfrak{su}(2)$ thì đẳng cấu với đúng một trong các nhóm
 $$ SU(2) \times SU(2) , \quad SO(3) \times SU(2) , \quad SO(4) , \quad SO(3) \times SO(3) . $$
 :::

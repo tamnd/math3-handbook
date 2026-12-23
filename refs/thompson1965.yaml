@@ -1,0 +1,12 @@
+key: thompson1965
+type: article
+authors: [Colin J. Thompson]
+title: Inequality with applications in statistical mechanics
+journal: Journal of Mathematical Physics
+volume: 6
+number: 11
+year: 1965
+pages: 1812-1813
+doi: 10.1063/1.1704727
+open: false
+note: One of the two sources of the inequality tr exp(A + B) <= tr exp(A) exp(B).

@@ -4,7 +4,7 @@ title: No small subgroups
 
 The circle has many finite subgroups, but only $\{1\}$ stays near $1$. If $z = e^{i\theta}$ with $0 < |\theta| < 120^\circ$, then we double the angle until it is at least $120^\circ$. At that moment it is less than $240^\circ$, so the power of $z$ lies outside the arc $|\theta| < 120^\circ$. This argument works in each Lie group. A topological group is a **group with no small subgroups** if some neighborhood of $e$ contains no subgroup except $\{e\}$.
 
-::: proposition prop:gexp-no-small-subgroups (Lie groups have no small subgroups)
+::: proposition prop:gexp-no-small-subgroups (Lie groups have no small subgroups) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Each Lie group is a group with no small subgroups.
 :::
 
@@ -27,7 +27,7 @@ So neither group is a Lie group. The quotients by these small subgroups are Lie 
 
 In 1900 Hilbert asked how far Lie's theory of groups of transformations can be built without the assumption that the functions are differentiable [@hilbert1902b]. For a group that acts on itself the question is: which topological groups are Lie groups?
 
-::: theorem thm:gexp-gleason-yamabe (Gleason and Yamabe)
+::: theorem thm:gexp-gleason-yamabe (Gleason and Yamabe) {lean="none: the proof needs the structure theory of locally compact groups, which Mathlib does not have"}
 Let $G$ be a locally compact Hausdorff topological group.
 
 1. For each neighborhood $U$ of $e$ there are an open subgroup $G'$ of $G$ and a compact normal subgroup $K \subseteq U$ of $G'$ such that $G'/K$ is a Lie group.

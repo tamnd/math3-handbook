@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar trái"
 source: content/G12-lie-groups/05-haar-measure/02-lhaa-existence.md
-source_hash: "e59d9270"
+source_hash: "a1fe573f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các ảnh tịnh tiến trái của hình hộp $Q$ trong nửa mặt phẳng c
 
 Một dạng bậc $n$ không có không điểm cho một độ đo dương, trên một đa tạp có định hướng và cả trên một đa tạp không có định hướng.
 
-::: lemma lem:lhaa-density (Độ đo của một dạng)
+::: lemma lem:lhaa-density (Độ đo của một dạng) {lean="none: Mathlib không có độ đo của một dạng vi phân trên một đa tạp"}
 Cho $M$ là một đa tạp có số chiều $n$, và cho $\omega$ là một $n$-dạng trên $M$ khác $0$ tại mọi điểm.
 
 1. Có đúng một độ đo Borel $|\omega|$ trên $M$ sao cho với mỗi bản đồ $x \colon U \to \mathbb{R}^n$ với $\omega = h \, dx^1 \wedge \dots \wedge dx^n$ và mỗi tập Borel $A \subseteq U$

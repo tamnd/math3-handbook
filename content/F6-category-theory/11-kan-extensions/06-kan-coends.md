@@ -43,7 +43,7 @@ An element of the end is a family $\alpha_c \in \mathcal{D}(F(c), G(c))$. For $f
 
 ## The pointwise formula as a coend
 
-::: proposition prop:kan-coend-formula (The pointwise formula as a coend)
+::: proposition prop:kan-coend-formula (The pointwise formula as a coend) {lean="none: Mathlib has the coend as a colimit but no computation of it for sets and no link to the pointwise left Kan extension, and comparing the two colimits is long"}
 Let $K \colon \mathcal{C} \to \mathcal{D}$ and $F \colon \mathcal{C} \to \mathsf{Set}$ be functors, with $\mathcal{C}$ small and $\mathcal{D}$ locally small. Then
 $$ (\operatorname{Lan}_K F)(d) \cong \int^{c} \mathcal{D}(K(c), d) \times F(c) . $$ {#eq:kan-coend-formula}
 :::

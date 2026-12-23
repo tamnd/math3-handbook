@@ -6,7 +6,7 @@ The group $G$ is unimodular (@prop:lhaa-unimodular), so it has one Haar measure 
 
 Let $dk$ be a left Haar measure of $K$. Let $da$ and $dH$ be the Lebesgue measure of $\mathfrak{a}$, carried to $A$ by $\exp$. Let $dn$ be a Haar measure of the nilpotent group $N$, which is unimodular too.
 
-::: theorem thm:ncss-haar (Haar measure in the factors)
+::: theorem thm:ncss-haar (Haar measure in the factors) {lean="none: the proof needs the Iwasawa decomposition, which this library has not stated yet"}
 1. A Haar measure of $G$ is given by
 $$ \int_G f \, d\mu_G = \int_K \int_A \int_N f(kan) \, e^{2\rho(\log a)} \, dn \, da \, dk $$ {#eq:ncss-haar-kan}
 for all Borel functions $f \ge 0$ and for all integrable $f$.

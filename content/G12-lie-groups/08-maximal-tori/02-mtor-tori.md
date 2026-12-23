@@ -24,7 +24,7 @@ Let $T$ be the group of the diagonal matrices in $U(n)$. Then $i\mathfrak{t}$ co
 An element $t$ of a torus $T$ is a **topological generator** of $T$ if the set of its powers $t^n$, $n \in \mathbb{Z}$, is dense in $T$.
 :::
 
-::: theorem thm:mtor-kronecker (Kronecker's theorem)
+::: theorem thm:mtor-kronecker (Kronecker's theorem) {lean="none: Mathlib has no Kronecker theorem for tori"}
 Let $T$ be a torus of dimension $r$, and let $t = \exp(2\pi i\sum_j x_jH_j)$ with $x \in \mathbb{R}^r$.
 
 1. The element $t$ is a topological generator of $T$ exactly if $e^\lambda(t) \ne 1$ for each $\lambda \ne 0$ in $X^*(T)$. This holds exactly if the numbers $1, x_1, \dots, x_r$ are linearly independent over $\mathbb{Q}$.
@@ -57,7 +57,7 @@ Let $G$ be a compact Lie group. A torus in $G$ is a closed subgroup of $G$ that 
 A **maximal torus of a compact group** $G$ is a torus $T \subseteq G$ such that no torus in $G$ contains $T$ except $T$.
 :::
 
-::: proposition prop:mtor-maximal (Maximal tori and maximal abelian subalgebras)
+::: proposition prop:mtor-maximal (Maximal tori and maximal abelian subalgebras) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ be a compact Lie group.
 
 1. If $\mathfrak{a}$ is a maximal abelian subalgebra of $\mathfrak{g}$, then $\exp\mathfrak{a}$ is a maximal torus of $G$ with the Lie algebra $\mathfrak{a}$.

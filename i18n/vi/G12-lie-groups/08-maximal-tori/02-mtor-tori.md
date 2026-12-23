@@ -1,7 +1,7 @@
 ---
 title: "Các xuyến"
 source: content/G12-lie-groups/08-maximal-tori/02-mtor-tori.md
-source_hash: "24285084"
+source_hash: "e44281d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cho $T$ là nhóm các ma trận đường chéo trong $U(n)$. Khi đó $i\mathf
 Một phần tử $t$ của một xuyến $T$ là một **phần tử sinh tôpô** của $T$ nếu tập các lũy thừa $t^n$, $n \in \mathbb{Z}$, của nó trù mật trong $T$.
 :::
 
-::: theorem thm:mtor-kronecker (Định lý Kronecker)
+::: theorem thm:mtor-kronecker (Định lý Kronecker) {lean="none: Mathlib không có định lý Kronecker cho các xuyến"}
 Cho $T$ là một xuyến có số chiều $r$, và cho $t = \exp(2\pi i\sum_j x_jH_j)$ với $x \in \mathbb{R}^r$.
 
 1. Phần tử $t$ là một phần tử sinh tôpô của $T$ khi và chỉ khi $e^\lambda(t) \ne 1$ với mỗi $\lambda \ne 0$ trong $X^*(T)$. Điều này đúng khi và chỉ khi các số $1, x_1, \dots, x_r$ độc lập tuyến tính trên $\mathbb{Q}$.
@@ -61,7 +61,7 @@ Cho $G$ là một nhóm Lie compact. Một xuyến trong $G$ là một nhóm con
 Một **xuyến tối đại của nhóm compact** $G$ là một xuyến $T \subseteq G$ sao cho không xuyến nào trong $G$ chứa $T$, trừ chính $T$.
 :::
 
-::: proposition prop:mtor-maximal (Các xuyến tối đại và các đại số con abel tối đại)
+::: proposition prop:mtor-maximal (Các xuyến tối đại và các đại số con abel tối đại) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie compact.
 
 1. Nếu $\mathfrak{a}$ là một đại số con abel tối đại của $\mathfrak{g}$ thì $\exp\mathfrak{a}$ là một xuyến tối đại của $G$ với đại số Lie $\mathfrak{a}$.
