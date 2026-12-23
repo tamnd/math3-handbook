@@ -3932,3 +3932,84 @@ T5 fixed these words from its plan, before its chapters. The words of T1, T2, A5
 | definite form; indefinite form; genus of a form | dạng xác định; dạng không xác định; giống của một dạng |
 | triangular number; three-square theorem | số tam giác; định lý ba bình phương |
 | matrix algebra; quaternion algebra; division algebra | đại số ma trận; đại số quaternion; đại số chia |
+
+### 5.31 Lie groups (G12)
+
+These words were decided from the plan (docs/plan/67_g12.md), before the Vietnamese pages. They hold for the whole volume. The words of G4 Chapter 12, A9, G5, G8, N6 and N7 stay, and so does the table of section 5.21. When a chapter makes a word a registry concept, the registry term rules.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. The back matter of G4 says xuyến cực đại and A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
+| root; weight; coroot; cocharacter | nghiệm; trọng; đối nghiệm; đối đặc trưng. A solution of an equation is nghiệm của phương trình where both occur |
+| lattice; coset of a lattice; covolume; cocompact lattice | dàn; lớp kề của dàn; đối thể tích; dàn đối compact |
+| modular function $\Delta_G$; unimodular group; unimodular lattice | hàm modula; nhóm unimodular; dàn unimodular. The modular group SL(2, ℤ) stays nhóm modula, as in N5 |
+| restriction; restricted root | thu hẹp; nghiệm thu hẹp |
+| character (of a representation) | đặc trưng; characteristic of a field is đặc số |
+| representation; representative function; representative of a coset | biểu diễn; hàm biểu diễn; đại diện. A presentation of a group is trình bày |
+| Lie subgroup; Lie subalgebra | nhóm con Lie; đại số Lie con, as in A9 |
+| type of a self-dual representation; type of a Dynkin diagram | kiểu |
+| section of a bundle; leaf of a foliation | lát cắt; lá |
+| conjugate elements; conjugation of a complex algebra; conjugacy class | liên hợp; phép liên hợp phức; lớp liên hợp |
+| neutral element; identity matrix; identity component | phần tử đơn vị; ma trận đơn vị; thành phần đơn vị |
+| connected component; component of a vector | thành phần liên thông; thành phần |
+| scalar product; inner product | tích vô hướng; tích trong for a Hermitian one |
+| onto; one to one; faithful | toàn ánh; đơn ánh; trung thành |
+| turn (about an axis); rotation; boost; motion of ℝⁿ | phép xoay; phép quay; phép tăng tốc; phép dời hình |
+| integrate a homomorphism of Lie algebras; integral weight; integer point | tích phân hóa; trọng nguyên; điểm nguyên |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | compact symplectic group; identity component | nhóm symplectic compact; thành phần đơn vị |
+| 1 | semidirect product of Lie groups; Heisenberg group; Poincaré group | tích nửa trực tiếp của các nhóm Lie; nhóm Heisenberg; nhóm Poincaré |
+| 1 | adjoint representation of a Lie group; complex Lie group; real form | biểu diễn phụ hợp của nhóm Lie; nhóm Lie phức; dạng thực |
+| 2 | derivative of the exponential map; Baker-Campbell-Hausdorff formula | đạo hàm của ánh xạ mũ; công thức Baker-Campbell-Hausdorff |
+| 2 | coordinates of the first / second kind | tọa độ loại một / loại hai |
+| 2 | group with no small subgroups; locally isomorphic groups | nhóm không có nhóm con nhỏ; các nhóm đẳng cấu địa phương |
+| 3 | Lie subgroup; coset space of a Lie group; principal bundle | nhóm con Lie; không gian lớp kề của nhóm Lie; phân thớ chính |
+| 3 | Stiefel manifold; flag manifold; polar decomposition of a matrix group | đa tạp Stiefel; đa tạp cờ; phân tích cực của nhóm ma trận |
+| 4 | universal covering group; Lie correspondence; Lie's third theorem | nhóm phủ phổ dụng; tương ứng Lie; định lý thứ ba của Lie |
+| 4 | integration of a Lie algebra homomorphism; spin group | tích phân hóa đồng cấu đại số Lie; nhóm spin |
+| 5 | left Haar measure; modular function; unimodular group | độ đo Haar trái; hàm modula; nhóm unimodular |
+| 5 | Weil's integration formula; compact Lie algebra | công thức tích phân Weil; đại số Lie compact |
+| 6 | continuous representation; character of a continuous representation | biểu diễn liên tục; đặc trưng của biểu diễn liên tục |
+| 6 | harmonic polynomial; Wigner matrix; type of a self-dual representation | đa thức điều hòa; ma trận Wigner; kiểu của biểu diễn tự đối ngẫu |
+| 7 | matrix coefficient of a representation; representative function | hệ số ma trận của biểu diễn; hàm biểu diễn |
+| 7 | convolution on a compact group; regular representation on $L^2(G)$ | tích chập trên nhóm compact; biểu diễn chính quy trên $L^2(G)$ |
+| 7 | Peter-Weyl theorem; faithful / induced representation of a compact group | định lý Peter-Weyl; biểu diễn trung thành / cảm sinh của nhóm compact |
+| 8 | maximal torus of a compact group; topological generator | xuyến tối đại của nhóm compact; phần tử sinh tôpô |
+| 8 | rank of a compact Lie group; Weyl group of a maximal torus | hạng của nhóm Lie compact; nhóm Weyl của xuyến tối đại |
+| 8 | root of a compact Lie group; regular element of a compact Lie group | nghiệm của nhóm Lie compact; phần tử chính quy của nhóm Lie compact |
+| 9 | Weyl integration formula; analytically integral weight | công thức tích phân Weyl; trọng nguyên giải tích |
+| 9 | cocharacter lattice; Gelfand-Tsetlin pattern | dàn đối đặc trưng; mẫu Gelfand-Tsetlin |
+| 10 | compact real form; simple compact Lie group; octonions | dạng thực compact; nhóm Lie compact đơn; octonion |
+| 10 | root datum / dual root datum of a compact group | dữ liệu nghiệm / dữ liệu nghiệm đối ngẫu của nhóm compact |
+| 11 | Cartan involution; Cartan decomposition; Iwasawa decomposition | phép đối hợp Cartan; phân tích Cartan; phân tích Iwasawa |
+| 11 | restricted root; real rank | nghiệm thu hẹp; hạng thực |
+| 11 | standard parabolic subgroup of a semisimple Lie group | nhóm con parabolic chuẩn của nhóm Lie nửa đơn |
+| 11 | Bruhat decomposition of a real semisimple group | phân tích Bruhat của nhóm nửa đơn thực |
+| 12 | lattice in a Lie group; covolume of a discrete subgroup; Siegel set | dàn trong nhóm Lie; đối thể tích của nhóm con rời rạc; tập Siegel |
+| 12 | space of unimodular lattices; Mahler's compactness criterion | không gian các dàn unimodular; tiêu chuẩn compact Mahler |
+
+Words of the running text:
+
+| English | Vietnamese |
+|---|---|
+| structure constants; constant rank; leaf through $e$ | hằng số cấu trúc; hạng hằng; lá qua $e$ |
+| exact sequence; homotopic to a constant; closed path | dãy khớp; đồng luân với hằng; đường đóng |
+| Hilbert's fifth problem; approximate group | bài toán thứ năm của Hilbert; nhóm xấp xỉ |
+| splitting method; rotation vector; Euler angles | phương pháp tách; vectơ quay; các góc Euler |
+| left-invariant form of top degree; random rotation; random matrix | dạng bất biến trái bậc cao nhất; phép quay ngẫu nhiên; ma trận ngẫu nhiên |
+| averaging over a group; Weyl's trick; complete reducibility | lấy trung bình trên một nhóm; thủ thuật Weyl; tính hoàn toàn khả quy |
+| class function; Schur's lemma; Frobenius reciprocity | hàm lớp; bổ đề Schur; luật thuận nghịch Frobenius |
+| random walk; Laplace operator; Legendre polynomial | bước ngẫu nhiên; toán tử Laplace; đa thức Legendre |
+| dense subgroup; singular element; degree of a map | nhóm con trù mật; phần tử kỳ dị; bậc của ánh xạ |
+| central subgroup; finite cover; inner automorphism | nhóm con nằm trong tâm; phủ hữu hạn; tự đẳng cấu trong |
+| highest weight; dominant weight; alternating sum | trọng cao nhất; trọng trội; tổng đan dấu |
+| Schur polynomial; branching rule; line bundle | đa thức Schur; quy tắc rẽ nhánh; phân thớ đường thẳng |
+| maximal compact subgroup; half-plane; flat (a flat subspace) | nhóm con compact tối đại; nửa mặt phẳng; phẳng |
+| reduction of a basis; shortest vector; primitive vector | rút gọn một cơ sở; vectơ ngắn nhất; vectơ nguyên thủy |
+| badly approximable number; mean value formula; quadratic form | số xấp xỉ kém; công thức giá trị trung bình; dạng toàn phương |
