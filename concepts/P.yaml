@@ -4059,3 +4059,93 @@
     vi: [mô hình khối]
   home: P8/06-random-matrices/06-rmn-communities
   prerequisites: [independent-random-variables]
+- id: canonical-metric-process
+  term:
+    en: canonical metric of a process
+    vi: metric chính tắc của quá trình
+  forms:
+    en: [canonical metric]
+    vi: [metric chính tắc]
+  home: P8/08-gaussian-comparison/01-gcp-opening
+  prerequisites: [gaussian-process, metric-space]
+- id: gaussian-integration-by-parts
+  term:
+    en: Gaussian integration by parts
+    vi: tích phân từng phần Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-random-vector]
+- id: gaussian-interpolation
+  term:
+    en: Gaussian interpolation
+    vi: nội suy Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/02-gcp-interpolation
+  prerequisites: [gaussian-integration-by-parts]
+- id: slepian-inequality
+  term:
+    en: Slepian's inequality
+    vi: bất đẳng thức Slepian
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/03-gcp-slepian
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: sudakov-fernique-inequality
+  term:
+    en: Sudakov-Fernique inequality
+    vi: bất đẳng thức Sudakov-Fernique
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/04-gcp-sudakov-fernique
+  prerequisites: [gaussian-interpolation, canonical-metric-process]
+- id: gordon-inequality
+  term:
+    en: Gordon's inequality
+    vi: bất đẳng thức Gordon
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/05-gcp-gordon
+  prerequisites: [slepian-inequality]
+- id: chevet-inequality
+  term:
+    en: Chevet's inequality
+    vi: bất đẳng thức Chevet
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/06-gcp-matrices
+  prerequisites: [slepian-inequality]
+- id: sudakov-minoration
+  term:
+    en: Sudakov minoration
+    vi: chặn dưới Sudakov
+  forms:
+    en: []
+    vi: []
+  home: P8/08-gaussian-comparison/07-gcp-sudakov
+  prerequisites: [sudakov-fernique-inequality, covering-number]
+- id: gaussian-width
+  term:
+    en: Gaussian width
+    vi: độ rộng Gauss
+  forms:
+    en: [Gaussian widths]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gaussian-random-vector]
+- id: escape-theorem
+  term:
+    en: Gordon's escape theorem
+    vi: định lý thoát của Gordon
+  forms:
+    en: [escape theorem]
+    vi: []
+  home: P8/08-gaussian-comparison/08-gcp-width
+  prerequisites: [gordon-inequality, gaussian-width]
