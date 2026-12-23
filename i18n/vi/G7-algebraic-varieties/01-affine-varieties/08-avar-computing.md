@@ -1,7 +1,7 @@
 ---
 title: "Các trường khác và tính toán"
 source: content/G7-algebraic-varieties/01-affine-varieties/08-avar-computing.md
-source_hash: "c719b635"
+source_hash: "1413048f"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Các đa tạp đẳng cấu có cùng số điểm nếu đẳng cấu và ánh
 
 Cho $u, v \in k[t]$ là các đa thức, không cùng là hằng số. Ánh xạ $t \mapsto (u(t), v(t))$ đưa đường thẳng vào mặt phẳng. Phương trình của ảnh của nó là gì? Ta cần điều kiện trên $(a, b)$ để các đa thức $u(t) - a$ và $v(t) - b$ có một nghiệm chung. Kết thức của A5, @def:splf-resultant, kiểm tra điều này.
 
-::: proposition prop:avar-implicit (Phương trình ẩn)
+::: proposition prop:avar-implicit (Phương trình ẩn) {lean="none: Mathlib has the resultant of two polynomials, but not that its zero set is the image of a parametrized curve"}
 Cho $u, v \in k[t]$ khác hằng số, và cho
 $$ R(x, y) = \operatorname{Res}_t(u(t) - x, \, v(t) - y) \in k[x, y] . $$ {#eq:avar-implicit}
 Khi đó $V(R)$ là ảnh của ánh xạ $\varphi(t) = (u(t), v(t))$. Vậy ảnh là đóng. Có một đa thức bất khả quy $F$, một hằng số $c \neq 0$ và một $e \geq 1$ với $R = cF^e$, và $I(\varphi(\mathbb{A}^1)) = (F)$.

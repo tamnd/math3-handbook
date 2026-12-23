@@ -1,7 +1,7 @@
 ---
 title: "Không gian với các hàm"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/02-vspc-spaces.md
-source_hash: "573a425b"
+source_hash: "7e55cfc0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Ta cần hai loại ví dụ.
 - *Các đa tạp tựa xạ ảnh.* Cho $X$ là tựa xạ ảnh với các hàm chính quy của nó (@def:mrat-regular). Các điều kiện 1 và 2 đúng vì định nghĩa nói về các lân cận của các điểm. Nếu $f = G/H$ trên một tập mở thì $1/f = H/G$ ở nơi $G \ne 0$, và cùng với @lem:mrat-continuous điều này cho điều kiện 3.
 - *Các tập con.* Cho $X$ là một không gian với các hàm và $Z \subseteq X$ là một tập con bất kỳ, với tôpô con. Gọi $\mathcal{O}_Z(W)$ là tập các hàm trên $W$ mà gần mỗi điểm của $W$ là thu hẹp của các hàm chính quy trên các tập mở của $X$. Khi đó $Z$ là một không gian với các hàm. Một ánh xạ $T \to Z$ là một cấu xạ đúng khi nó là một cấu xạ vào $X$, vì các hàm trên $Z$ là các thu hẹp một cách địa phương. Với $Z$ mở ta có $\mathcal{O}_Z(W) = \mathcal{O}_X(W)$. Đây là cấu trúc mà ta dùng trên mọi tập con mở và mọi tập con đóng.
 
-::: proposition prop:vspc-same-morphisms (Các cấu xạ cũ)
+::: proposition prop:vspc-same-morphisms (Các cấu xạ cũ) {lean="none: the Lean files define spaces with functions, but Mathlib has no structure of one on a quasi-projective variety to compare the two kinds of morphisms"}
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh và $\varphi : X \to Y$ là một ánh xạ. Các điều sau tương đương.
 
 1. Ánh xạ $\varphi$ là một cấu xạ của các đa tạp theo nghĩa của @def:mrat-morphism.
@@ -47,7 +47,7 @@ Chứng minh là @exr:vspc-same-morphisms. Nói riêng, một đa tạp tựa x�
 
 Trong mục này, một đa tạp afin $Y$ là một tập con đóng của một $\mathbb{A}^n$ nào đó với các hàm chính quy của nó. Mệnh đề tiếp theo mở rộng @prop:mrat-to-affine cho mọi không gian với các hàm. Nó là lý do của điều kiện 3.
 
-::: proposition prop:vspc-to-affine (Ánh xạ vào một đa tạp afin)
+::: proposition prop:vspc-to-affine (Ánh xạ vào một đa tạp afin) {lean="none: the Lean files define spaces with functions, but Mathlib has no morphisms of them to affine varieties as sets of points, so this bijection has no statement there"}
 Cho $X$ là một không gian với các hàm và $Y \subseteq \mathbb{A}^n$ là một đa tạp afin.
 
 1. Một ánh xạ $\varphi = (\varphi_1, \dots, \varphi_n) : X \to Y$ là một cấu xạ khi và chỉ khi $\varphi_1, \dots, \varphi_n \in \mathcal{O}_X(X)$.

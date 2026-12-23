@@ -1,7 +1,7 @@
 ---
 title: "Các thành phần"
 source: content/G7-algebraic-varieties/01-affine-varieties/04-avar-components.md
-source_hash: "385b045f"
+source_hash: "62951c18"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Một **siêu mặt afin** trong $\mathbb{A}^n$ là một đa tạp $V(f)$ với
 
 Vành $k[x_1, \dots, x_n]$ là một miền phân tích duy nhất (A4, @cor:pring-z-ufd). Vậy $f = c\,f_1^{e_1} \cdots f_r^{e_r}$ với một hằng số $c \neq 0$, các số mũ $e_i \geq 1$, và các đa thức bất khả quy $f_i$, trong đó không có hai đa thức nào chỉ khác nhau một thừa số hằng số.
 
-::: proposition prop:avar-hypersurface (Các thành phần của một siêu mặt)
+::: proposition prop:avar-hypersurface (Các thành phần của một siêu mặt) {lean="none: the components of a hypersurface from the factorization of f need the Nullstellensatz for principal ideals and unique factorization in k[x_1, ..., x_n], which Mathlib does not combine"}
 Cho $f = c\,f_1^{e_1} \cdots f_r^{e_r}$ như trên.
 
 1. Các thành phần của $V(f)$ là $V(f_1), \dots, V(f_r)$. Chúng khác nhau từng đôi một, và $I(V(f_i)) = (f_i)$.
