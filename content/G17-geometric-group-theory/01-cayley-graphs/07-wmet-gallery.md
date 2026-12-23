@@ -2,7 +2,7 @@
 title: Four groups to keep
 ---
 
-Four groups return again and again in this book: $\mathbb{Z}^n$, the integer Heisenberg group, the lamplighter group and $BS(1, 2)$. For each of them we want a normal form, that is, one name for each element, and an estimate of the word length. In $\mathbb{Z}^n$ with the standard basis the element $v$ has the length $|v_1| + \dots + |v_n|$. The other three need an idea each.
+Four groups return again and again in this book: $\mathbb{Z}^n$, the integer Heisenberg group, the lamplighter group and $BS(1, 2)$. For each of them we want a normal form, that is, one name for each element, and an estimate of the word length. In $\mathbb{Z}^n$ with the standard basis the element $v$ has the length $|v_1| + \dots + |v_n|$. Each of the other three needs an idea.
 
 ## The Heisenberg group
 
@@ -29,12 +29,10 @@ Let a word have $i$ letters $x^{\pm 1}$ and $j$ letters $y^{\pm 1}$. While we re
 For the upper bound let $n = \lceil \sqrt{k} \rceil$ and $k = nm + r$ with $0 \le r < n$. If $r = 0$, take the word $x^n y^m x^{-n} y^{-m}$. The corner changes only while $p = n$, so it ends at $nm = k$. If $r > 0$, take the word $x^n y^m x^{-(n-r)} y x^{-r} y^{-(m+1)}$. One letter $y$ is read at $p = r$, so the corner ends at $nm + r = k$, and $p$ and $q$ end at $0$. The word has the length $2n + 2m + 2$, or $2n + 2m$ if $r = 0$. Since $n \le \sqrt{k} + 1$ and $m \le k/n \le \sqrt{k}$, this is at most $4\sqrt{k} + 4$. For $k = n^2$ it is $4n$.
 :::
 
-So $|z^{100}| \le 40$, although $z^{100}$ needs $100$ steps inside $\langle z \rangle$. We give this effect a name.
+So $|z^{100}| \le 40$, although $z^{100}$ needs $100$ steps inside $\langle z \rangle$.
 
 ::: definition def:wmet-distortion (Distortion)
-Let $H$ be a subgroup of $G$, with finite sets $T$ and $S$ of generators for $H$ and $G$. The **distortion of a subgroup** $H$ is the function
-$$ \Delta(n) = \max \{ |h|_T : h \in H , \ |h|_S \le n \} . $$
-The subgroup is *undistorted* if $\Delta(n) \le Cn$ for a constant $C$ and all $n$, and otherwise it is *distorted*.
+Let $H$ be a subgroup of $G$, with finite sets $T$ and $S$ of generators for $H$ and $G$. The **distortion of a subgroup** $H$ is the function $\Delta$ for which $\Delta(n)$ is the largest length $|h|_T$ of an element $h \in H$ with $|h|_S \le n$. The subgroup is *undistorted* if $\Delta(n) \le Cn$ for a constant $C$ and all $n$, and otherwise it is *distorted*.
 :::
 
 By @prop:wmet-change-generators other finite sets of generators change $\Delta$ only by constant factors, in $n$ and in the value. By @eq:wmet-heisenberg-centre the centre of the Heisenberg group has $\Delta(n) \le \frac14 n^2$, and $\Delta(4n) \ge n^2$. So its distortion is quadratic.
@@ -44,9 +42,7 @@ By @prop:wmet-change-generators other finite sets of generators change $\Delta$ 
 A street has one lamp at each integer, and a man walks on it. Its state is a pair $(A, p)$: the finite set $A \subseteq \mathbb{Z}$ of the lit lamps and the place $p \in \mathbb{Z}$ of the man. The man can switch the lamp where he stands, or take one step.
 
 ::: definition def:wmet-lamplighter (Lamplighter group)
-The **lamplighter group** $L_2$ is the set of these pairs with the product
-$$ (A, p)(B, q) = \left( A \mathbin{\triangle} (B + p), \ p + q \right) , $$
-where $\triangle$ is the symmetric difference. Its generators are $a = (\{0\}, 0)$ and $t = (\varnothing, 1)$.
+The **lamplighter group** $L_2$ is the set of these pairs with the product $(A, p)(B, q) = (A \mathbin{\triangle} (B + p), p + q)$, where $\triangle$ is the symmetric difference. Its generators are $a = (\{0\}, 0)$ and $t = (\varnothing, 1)$.
 :::
 
 Right multiplication by $a$ switches the lamp at $p$, and right multiplication by $t$ moves the man from $p$ to $p + 1$. So $L_2$ is a semidirect product of $\bigoplus_{\mathbb{Z}} \mathbb{Z}/2$ and $\mathbb{Z}$, also written $\mathbb{Z}/2 \wr \mathbb{Z}$. The elements $a_i = t^i a t^{-i} = (\{i\}, 0)$ switch one lamp each. They commute and have order $2$. The relators $a^2$ and $[a_i, a_j]$ give a presentation of $L_2$: with them each word can be sorted into a product of different $a_i$ and a power of $t$.

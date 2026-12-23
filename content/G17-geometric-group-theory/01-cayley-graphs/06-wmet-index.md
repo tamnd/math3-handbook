@@ -2,7 +2,7 @@
 title: Subgroups of finite index
 ---
 
-Seen from far away, the even integers look like all integers: each integer is at most $1$ away from an even one. This section shows that a subgroup of finite index shares the finiteness properties of the group. The Cayley complex turns the proof into a count of cells.
+Seen from far away, the even integers look like all integers. This section shows that a subgroup of finite index shares the finiteness properties of the group. The proof counts cells of the Cayley complex.
 
 ## Generators and relators
 
@@ -51,7 +51,7 @@ Two groups $G_1$ and $G_2$ are **commensurable groups** if there are subgroups $
 This is an equivalence relation. For transitivity let $H_1 \cong H_2$ for subgroups of $G_1$ and $G_2$, and $K_2 \cong K_3$ for subgroups of $G_2$ and $G_3$, all of finite index. Then $H_2 \cap K_2$ has finite index in $G_2$. Its copies in $H_1$ and in $K_3$ are isomorphic, and they have finite index in $G_1$ and $G_3$.
 
 ::: example ex:wmet-free-commensurable (Free groups)
-For $k \ge 2$ the group $F_2$ has a subgroup of index $k - 1$, for example the words in which the exponents of $a$ have a sum divisible by $k - 1$. It is free of rank $(k - 1)(2 - 1) + 1 = k$. So all free groups $F_k$ with $k \ge 2$ are commensurable. They are not commensurable with $\mathbb{Z}$. A subgroup of finite index in $\mathbb{Z}$ is infinite cyclic, and a subgroup of finite index in $F_k$ has rank at least $k$.
+For $k \ge 2$ the words in $F_2$ whose exponents of $a$ have a sum divisible by $k - 1$ form a subgroup of index $k - 1$. It is free of rank $(k - 1)(2 - 1) + 1 = k$. So all free groups $F_k$ with $k \ge 2$ are commensurable. They are not commensurable with $\mathbb{Z}$. A subgroup of finite index in $\mathbb{Z}$ is infinite cyclic, and a subgroup of finite index in $F_k$ has rank at least $k$.
 :::
 
 ::: definition def:wmet-virtually (Virtual properties)

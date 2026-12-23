@@ -36,8 +36,8 @@ So $x^3y^3x^{-3}y^{-3}$ has area $9$. The lower bound comes from a larger group,
 ## The Dehn function
 
 ::: definition def:wmet-dehn-function (Dehn function)
-The **Dehn function** of the presentation is
-$$ \delta(n) = \max \{ \operatorname{Area}(w) : w \text{ a word in } S , \ \ell(w) \le n , \ w = 1 \text{ in } G \} . $$
+The **Dehn function** of the presentation is the function $\delta$ for which $\delta(n)$ is the largest area of a word $w$ in $S$ with $\ell(w) \le n$ and $w = 1$ in $G$.
+
 For functions $f, g \colon \mathbb{N} \to [0, \infty)$ we write $f \preceq g$ if there is a constant $C \ge 1$ with $f(n) \le C g(Cn + C) + Cn + C$ for all $n$.
 :::
 
@@ -66,9 +66,7 @@ Let $w = 1$ in $G$, $\ell(w) = n$ and $\operatorname{Area}(w) = N \ge 1$. Then $
 ::: proof
 We may assume that $w$ is reduced. Take a product with $N$ factors and draw it in the plane. For each $i$ draw a stick that reads $u_i$ from a point $o$, and at its end a loop that reads $r_i^{\varepsilon_i}$ and bounds a face. The path round the whole figure reads the product. If this word is not reduced, two edges that follow each other on the outside read $x$ and $x^{-1}$. Let the first go from $a$ to $b$ and the second from $b$ to $c$. If $c \ne a$, fold them together in the plane. If $c = a$, they bound a part of the figure, or they are one edge run twice, and we cut this part off. In both cases the outside word loses the pair $xx^{-1}$, and no face is added. After finitely many steps the outside word is reduced, so it is $w$.
 
-Now each edge lies on a face or on the outside, so there are at most $E = MN + n$ edges. We take the figure apart. If there is a face, some edge $x$ of a face lies on the outside. Let the outside word be $pxq$, and let the boundary of the face read $xv$ from the start of $x$. Then
-$$ pxq = \left( p \, (xv) \, p^{-1} \right) \left( p v^{-1} q \right) \quad \text{in } F(S) . $$ {#eq:wmet-peel}
-Delete the edge $x$ and the face. The figure that is left is connected, it has one face less, and its outside word is $pv^{-1}q$. When no face is left, the figure is a tree and its outside word is $1$ in $F(S)$. So $w$ is a product of at most $N$ conjugates $p(xv)p^{-1}$. The word $p$ runs along the outside, which passes each edge at most twice, so $\ell(p) \le 2E$. The word $xv$ is a relator or its inverse, read from another starting point. This changes $p$ by at most $M$ letters, and $2E + M \le 2n + 3MN$. The number of factors is $N$, since $N$ is the area.
+Now each edge lies on a face or on the outside, so there are at most $E = MN + n$ edges. We take the figure apart. If there is a face, some edge $x$ of a face lies on the outside. Let the outside word be $pxq$, and let the boundary of the face read $xv$ from the start of $x$. Then $pxq = p(xv)p^{-1} \cdot pv^{-1}q$ in $F(S)$. Delete the edge $x$ and the face. The figure that is left is connected, it has one face less, and its outside word is $pv^{-1}q$. When no face is left, the figure is a tree and its outside word is $1$ in $F(S)$. So $w$ is a product of at most $N$ conjugates $p(xv)p^{-1}$. The word $p$ runs along the outside, which passes each edge at most twice, so $\ell(p) \le 2E$. The word $xv$ is a relator or its inverse, read from another starting point. This changes $p$ by at most $M$ letters, and $2E + M \le 2n + 3MN$. The number of factors is $N$, since $N$ is the area.
 :::
 
 ::: theorem thm:wmet-word-problem (Word problem and Dehn function)
@@ -81,7 +79,7 @@ Suppose that $f$ exists, and let $w$ be a word of length $n$. List all products 
 Now suppose that an algorithm solves the word problem. For a given $n$, use it to find all words of length at most $n$ that are $1$ in $G$. For each of them list all products as in @eq:wmet-area, in some fixed order, until the word appears. Let $f(n)$ be the largest number of factors in the products found. Then $f$ is computable and $\delta(n) \le f(n)$.
 :::
 
-By the theorem of Novikov and Boone some finite presentation has an unsolvable word problem (@thm:pres-novikov-boone, stated in A3 with no proof). Let $\delta$ be its Dehn function, and let $f$ be a computable function. Then $\delta(n) > f(n)$ for infinitely many $n$. Otherwise a change of $f$ at finitely many places would give a computable bound for $\delta$. So this group has words that are $1$, but each proof of this uses more relators than any computable function of the length allows.
+By the theorem of Novikov and Boone some finite presentation has an unsolvable word problem (@thm:pres-novikov-boone, stated in A3 with no proof). Let $\delta$ be its Dehn function, and let $f$ be a computable function. Then $\delta(n) > f(n)$ for infinitely many $n$. Otherwise a change of $f$ at finitely many places would give a computable bound for $\delta$. So no computable function of the length bounds the number of relators that prove a word to be $1$.
 
 ::: check chk:wmet-dehn
 1. What is the area of $x^2 y x^{-2} y^{-1}$ in $\langle x, y \mid [x, y] \rangle$?

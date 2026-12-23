@@ -2,7 +2,7 @@
 title: Loops and relations
 ---
 
-The relations of a group are the loops of its Cayley graph. A presentation picks some of these loops and says that they give all others. In this section we glue a disc into each loop that the presentation picks, and we show that the result has no holes.
+The relations of a group are the loops of its Cayley graph. A presentation picks some of these loops and says that they give all others. We glue a disc into each loop that it picks, and we show that the result has no holes.
 
 ## Words that close
 
@@ -58,7 +58,7 @@ With no relators, $X$ is the Cayley graph of a free group, and the theorem says 
 A group is a **finitely presented group** if it has a presentation $\langle S \mid R \rangle$ in which $S$ and $R$ are finite.
 :::
 
-Finite groups, free groups of finite rank and $\mathbb{Z}^2$ are finitely presented. The definition asks for one good presentation, but no finite set of generators is a bad choice.
+Finite groups, free groups of finite rank and $\mathbb{Z}^2$ are finitely presented. The next proposition shows that no finite set of generators is a bad choice.
 
 ::: proposition prop:wmet-fp-generators (Finitely many relators are enough)
 Let $G$ be finitely presented, and let $\langle T \mid Q' \rangle$ be a presentation of $G$ in which $T$ is finite. Then there is a finite subset $Q'' \subseteq Q'$ with $G = \langle T \mid Q'' \rangle$. In particular each finite set of generators of $G$ is part of a finite presentation.

@@ -18,7 +18,7 @@ Each subgroup of $\mathrm{GL}(n, \mathbb{Z})$ is residually finite.
 Let $A \ne I$ be in $\mathrm{GL}(n, \mathbb{Z})$. Choose an integer $m$ larger than the absolute values of all entries of $A - I$. Reduction modulo $m$ is a homomorphism to the finite group $\mathrm{GL}(n, \mathbb{Z}/m)$. Some entry of $A - I$ is not $0$, so it is not $0$ modulo $m$, and $A$ does not go to $I$.
 :::
 
-So $\mathbb{Z}^n$ and $H(\mathbb{Z})$ are residually finite. For $BS(1, 2)$ reduce the maps $u \mapsto 2^ku + d$ modulo a large odd prime. For $L_2$ let the street close to a circle with many lamps. Malcev proved that each finitely generated group of matrices over any field is residually finite [@malcev1940]. We do not prove this and do not use it. The group must be finitely generated, as @exr:wmet-rationals shows.
+So $\mathbb{Z}^n$ and $H(\mathbb{Z})$ are residually finite. For $BS(1, 2)$ reduce the maps $u \mapsto 2^ku + d$ modulo a large odd prime. For $L_2$ let the street close to a circle with many lamps. Malcev proved that each finitely generated group of matrices over any field is residually finite [@malcev1940]. We do not use this. The group must be finitely generated, as @exr:wmet-rationals shows.
 
 ::: proposition prop:wmet-free-residual (Free groups)
 Each free group $F(S)$ is residually finite.
@@ -49,7 +49,7 @@ Each finitely presented residually finite group has a solvable word problem.
 :::
 
 ::: proof
-Let $G = \langle S \mid R \rangle$ with $S$ and $R$ finite, and let $w$ be a word in $S$. Run two searches in turns, one step of each. The first lists all products of conjugates of elements $r^{\pm 1}$, and it stops if the reduced form of $w$ appears. The second runs through $m = 1, 2, \dots$ and through all families of permutations $\sigma_s \in S_m$ with $s \in S$. It checks if each relator goes to $1$, so that the family gives a homomorphism $G \to S_m$, and it stops if $w$ does not go to $1$. If $w = 1$ in $G$, only the first search stops. If $w \ne 1$, only the second stops: some finite quotient of $G$ sees $w$, and a finite group embeds in some $S_m$. So the search that stops tells the answer.
+Let $G = \langle S \mid R \rangle$ with $S$ and $R$ finite, and let $w$ be a word in $S$. Run two searches in turns, one step of each. The first lists all products of conjugates of elements $r^{\pm 1}$, and it stops if the reduced form of $w$ appears. The second runs through $m = 1, 2, \dots$ and through all families of permutations $\sigma_s \in S_m$ with $s \in S$. It checks if each relator goes to $1$, so that the family gives a homomorphism $G \to S_m$, and it stops if $w$ does not go to $1$. If $w = 1$ in $G$, only the first search stops. If $w \ne 1$, only the second stops: some finite quotient of $G$ sees $w$, and a finite group embeds in some $S_m$.
 :::
 
 McKinsey used this principle for classes of algebras in 1943 [@mckinsey1943]. It needs no bound for the Dehn function, but it also gives no estimate of the time. With @thm:pres-novikov-boone it shows that some finitely presented group is not residually finite.

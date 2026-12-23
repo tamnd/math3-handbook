@@ -8,7 +8,7 @@ A distance on a group should respect the group: if you multiply two elements fro
 
 Let $S$ be a set of generators of $G$. A word in $S$ is a finite sequence $w = x_1 x_2 \cdots x_k$ whose letters are elements $s \in S$ or their formal inverses $s^{-1}$ (@def:pres-word). Its length is $\ell(w) = k$. It names the product of its letters in $G$, and the empty word names $1$.
 
-The set $S$ may contain $1$, both $s$ and $s^{-1}$, and elements of order $2$. In each case a word may use both $s$ and $s^{-1}$ for each $s \in S$, and we count group elements, not words. So adding $1$ or an inverse $s^{-1}$ to $S$ changes no length, no distance and no ball.
+The set $S$ may contain $1$, both $s$ and $s^{-1}$, and elements of order $2$. Adding $1$ or an inverse $s^{-1}$ to $S$ changes no length, no distance and no ball.
 
 ::: definition def:wmet-word-length (Word length)
 Let $S$ be a set of generators of $G$. The **word length** $|g|_S$ of $g \in G$ is the least length of a word in $S$ that names $g$. We write $|g|$ if $S$ is clear.
@@ -52,7 +52,7 @@ Let $S = \{1\}$ and $T = \{2, 3\}$ in $\mathbb{Z}$. Then $|1|_T = 2$, $|2|_S = 2
 The ratio of the two metrics is bounded, but the difference is not: in the example $|n|_S - |n|_T$ is about $\frac23 n$. Also, $S$ and $T$ must be finite. With $T = G$ each element other than $1$ has the length $1$.
 :::
 
-By @eq:wmet-change-generators, the balls satisfy $b_T(n) \le b_S(Cn)$ and $b_S(n) \le b_T(Cn)$. So no finite set of generators makes the balls of $\mathbb{Z}^2$ grow exponentially.
+By @eq:wmet-change-generators, the balls satisfy $b_T(n) \le b_S(Cn)$ and $b_S(n) \le b_T(Cn)$.
 
 ::: check chk:wmet-length
 1. In $\mathbb{Z}$ with $S = \{0, 1, -1\}$, what is $b(3)$?
