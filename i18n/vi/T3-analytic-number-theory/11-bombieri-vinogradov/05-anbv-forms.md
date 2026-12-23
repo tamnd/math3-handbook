@@ -45,7 +45,7 @@ $$ \sum_{q \le Q} \tau(q)^k E^*(x, q) = O_{A, k}\Big( \frac{x}{(\log x)^A} \Big)
 *Bất đẳng thức Cauchy.* Ta viết $\tau(q)^k E^* = \tau(q)^k \sqrt{E^*} \cdot \sqrt{E^*}$ và dùng @thm:cauchy-schwarz:
 $$ \sum_{q \le Q} \tau(q)^k E^*(x, q) \le \Big( C_1 x L \sum_{q \le Q} \frac{\tau(q)^{2k}}{q} \Big)^{1/2} \Big( \sum_{q \le Q} E^*(x, q) \Big)^{1/2} . $$ {#eq:anbv-cauchy}
 
-*Tổng có $\tau$.* Hàm $\tau(q)^{2k}$ có tính nhân, và $\tau(p) = 2$. Vậy
+*Tổng có $\tau$.* Hàm $\tau(q)^{2k}$ là nhân tính, và $\tau(p) = 2$. Vậy
 $$ \sum_{q \le Q} \frac{\tau(q)^{2k}}{q} \le \prod_{p \le Q} \Big( 1 + \frac{4^k}{p} + \sum_{j \ge 2} \frac{(j + 1)^{2k}}{p^j} \Big) \le \exp\Big( \sum_{p \le Q} \frac{4^k}{p} + O_k(1) \Big) = O_k\big( L^{4^k} \big) . $$
 Ở đây ta đã dùng $1 + u \le e^u$ và công thức Mertens @eq:ands-mertens-second. Các số hạng có $j \ge 2$ là $O_k(p^{-2})$.
 
@@ -56,7 +56,7 @@ Với $k = 1$ và $A = 1$ ta được $B = 12$. Với các ứng dụng, một $
 
 ## Hàm Möbius
 
-Các tổng của $\mu(n)$ trong các lớp không có số hạng chính, và một định lý có cùng dạng là đúng. Vì sao nó không phải là một hệ quả? Với $\Lambda$, việc đổi từ $\chi$ sang $\chi^*$ gần như không tốn gì, vì ít số $n$ có ước chung lớn hơn 1 với $q$ là lũy thừa nguyên tố. Nhưng $\mu(n) \ne 0$ với nhiều số $n$ như vậy. Chi phí sẽ có độ lớn cỡ $y$. Vậy ta cần một công thức chính xác cho việc đổi này.
+Các tổng của $\mu(n)$ trong các lớp không có số hạng chính, và một định lý có cùng dạng là đúng. Vì sao nó không phải là một hệ quả? Với $\Lambda$, việc đổi từ $\chi$ sang $\chi^*$ gần như không tốn gì, vì trong các số $n$ có ước chung lớn hơn 1 với $q$, chỉ có ít lũy thừa nguyên tố. Nhưng $\mu(n) \ne 0$ với nhiều số $n$ như vậy. Chi phí sẽ có độ lớn cỡ $y$. Vậy ta cần một công thức chính xác cho việc đổi này.
 
 ::: lemma lem:anbv-mobius-change (Trở về đặc trưng nguyên thủy)
 Đặt $M(y, \chi) = \sum_{n \le y} \mu(n) \chi(n)$. Cho $\chi$ là một đặc trưng modulo $q$, được cảm sinh bởi đặc trưng nguyên thủy $\chi^*$ modulo $r$. Khi đó
@@ -87,7 +87,7 @@ Với $z < 2$, vế trái không vượt quá $R^2$, nên cho $z \ge 2$. Ta theo
 
 - Với $R > \sqrt z$, lấy $b_n = \mu(n)$ trong Bước 1 ở đó. Với $r = 1$, dùng $|M(y)| \le z$.
 - Các số hạng $\mu_{\le U}$ và $\mu_{\le V}$ cho nhiều nhất $2U$ với mỗi $\chi$, thay cho $T_1$.
-- Không có tổng nào chứa lôgarit, nên thiếu $T_2$.
+- Không có tổng nào chứa lôgarit, nên $T_2$ không xuất hiện.
 - Thay cho $c_k$ là $c_k' = \sum \mu(m) \mu(d)$ theo $md = k$ với $m, d \le U$, và $|c_k'| \le \tau(k)$. Với $k \le U$ ta có $\sum \tau(k) \le U(1 + \log U)$, nên cận $O(U R^{5/2} \log^2 2z)$ của Bước 5 vẫn đúng. Trong các khối, $A^2 = O(K \log^3 2z)$, nên ở đó $\log^2 2z$ trở thành $\log^{5/2} 2z$.
 - Trong $T_4$, hệ số $\Lambda(m)$ trở thành $\mu(m)$, và $A^2 \le 2M$. Cận này nhỏ hơn trước.
 

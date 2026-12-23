@@ -1,7 +1,7 @@
 ---
 title: "Trung bình bình phương"
 source: content/T3-analytic-number-theory/11-bombieri-vinogradov/06-anbv-mean-square.md
-source_hash: "c73d56cc"
+source_hash: "8b009769"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Giá trị lớn nhất trên các lớp chỉ nhìn vào lớp xấu nhất. Tr
 
 Với $x = 10^6$, ta bình phương các sai số $\pi(x; q, a) - \frac{\operatorname{li}(x)}{\varphi(q)}$ rồi cộng trên mọi lớp nguyên tố cùng nhau với $q$ và mọi $q \le Q$. Giả sử một lớp nhận các số nguyên tố của nó như nhận những quả bóng rơi ngẫu nhiên. Khi đó trung bình của bình phương vào khoảng số kỳ vọng $\frac{\pi(x)}{\varphi(q)}$. Các lớp modulo $q$ khi đó cho tổng cộng $\pi(x)$, và mọi môđun cho $Q \pi(x)$.
 
-| $Q$ | Tổng các bình phương chia cho $Q \pi(x)$ | Như vậy với $\psi$, chia cho $Q x \log x$ |
+| $Q$ | Tổng các bình phương chia cho $Q \pi(x)$ | Tương tự cho $\psi$, chia cho $Q x \log x$ |
 | --- | --- | --- |
 | 10 | 0.135 | 0.020 |
 | 32 | 0.099 | 0.036 |
@@ -20,7 +20,7 @@ Với $x = 10^6$, ta bình phương các sai số $\pi(x; q, a) - \frac{\operato
 | 316 | 0.155 | 0.136 |
 | 1000 | 0.224 | 0.208 |
 
-Các số nguyên tố được phân bố đều đặn hơn những quả bóng ngẫu nhiên. Thương tăng theo $Q$, và nó vẫn nhỏ hơn 1. Một cận với độ lớn này đúng với mọi $Q$ cho tới $x$.
+Các số nguyên tố được phân bố đều đặn hơn những quả bóng ngẫu nhiên. Trong bảng, cả hai thương đều tăng kể từ $Q = 32$, và chúng vẫn nhỏ hơn 1. Định lý tiếp theo cho một cận có độ lớn $Q x \log x$ khi $Q$ không nhỏ hơn $x$ quá nhiều.
 
 ::: theorem thm:anbv-bdh (Barban, Davenport và Halberstam)
 Cho $A > 0$. Với mọi $x \ge 3$ và $1 \le Q \le x$

@@ -54,7 +54,7 @@ Vậy khoảng trống đóng góp $O\big( \frac{x \log L}{L} \big)$. Ta cộng 
 
 Trong khoảng trống, một cận trên có độ lớn đúng là đủ, vì khoảng trống này ngắn trên thang của $\log d$.
 
-Theo @fig:anbv-titchmarsh, tổng tiến tới giới hạn một cách chậm chạp, đúng như số hạng sai số cho ta chờ đợi: $\frac{\log\log x}{\log x}$ vẫn là 0.19 với $x = 10^6$. Chứng minh chỉ cần lớp $a = 1$. Với một lớp cố định, ta có thể vượt qua $\sqrt x$, và khi đó sai số nhỏ hơn nhiều (@sec:anbv-level).
+Theo @fig:anbv-titchmarsh, tổng chia cho $x$ tiến tới giới hạn một cách chậm chạp, đúng như số hạng sai số cho ta chờ đợi: $\frac{\log\log x}{\log x}$ vẫn là 0.19 với $x = 10^6$. Chứng minh chỉ cần lớp $a = 1$. Với một lớp cố định, ta có thể vượt qua $\sqrt x$, và khi đó sai số nhỏ hơn nhiều (@sec:anbv-level).
 
 ::: figure fig:anbv-titchmarsh {fig=t3-anbv-titchmarsh width=0.85}
 Nét liền: $\frac1x \sum_{p \le x} \tau(p - 1)$ với $x$ từ $10^2$ đến $10^6$, trên một trục lôgarit. Nét đứt: giới hạn $1.9436$.

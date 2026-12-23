@@ -31,7 +31,7 @@ Bây giờ cho $x = 10^6$. Với mỗi $q \le Q$, ta lấy sai số lớn nhất
 
 Một nghìn môđun cộng lại có sai số bằng khoảng một phần ba số các số nguyên tố.
 
-Các mốc trong @fig:anbv-opening có một lý do. Sai số trong một lớp là một trung bình theo $\varphi(q)$ đặc trưng, và dưới giả thuyết, một đặc trưng đóng góp khoảng $\frac{\sqrt x}{\varphi(q)}$. Với $q > 90$, mọi chấm đều nằm trên các mốc, vì đóng góp của nhiều đặc trưng cộng dồn lại. Nếu chúng cộng lại như các số ngẫu nhiên, thì sai số trong một lớp có độ lớn không quá khoảng $\sqrt{\pi(x) / \varphi(q)}$. Số này là 44 với $q = 100$.
+Các mốc trong @fig:anbv-opening có một lý do. Sai số trong một lớp là một trung bình theo $\varphi(q)$ đặc trưng, và dưới giả thuyết, một đặc trưng đóng góp khoảng $\frac{\sqrt x}{\varphi(q)}$. Với $q > 90$, mọi chấm đều nằm phía trên các mốc, vì đóng góp của nhiều đặc trưng cộng dồn lại. Nếu chúng cộng lại như các số ngẫu nhiên, thì sai số trong một lớp có độ lớn không quá khoảng $\sqrt{\pi(x) / \varphi(q)}$. Số này là 44 với $q = 100$.
 
 ## Một môđun và nhiều môđun
 

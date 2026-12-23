@@ -25,7 +25,7 @@ Một số tác giả bỏ $\varepsilon$ và xét tổng trên $q \le x^\theta$.
 
 Nếu các sai số là ngẫu nhiên với độ lớn $\sqrt{x / q}$, thì tổng của chúng với $q \le Q$ vào khoảng $\sqrt{xQ}$. Số này nhỏ hơn $x$ với mọi $Q$ cho tới $x$ chia cho các lũy thừa của lôgarit. Vậy ta có thể hy vọng nhiều hơn $\frac12$. [[elliott-halberstam-conjecture|**Giả thuyết Elliott-Halberstam**]] nói rằng *các số nguyên tố có mức 1* [@elliotthalberstam1970]. Nói cách khác, với mỗi $\theta < 1$ cố định, tổng trên $q \le x^\theta$ là $O_{A, \theta}(x (\log x)^{-A})$.
 
-Có thể thay $x^{1 - \varepsilon}$ bằng $x (\log x)^{-B}$ không? Mô hình ngẫu nhiên cho phép điều đó, nhưng câu trả lời là không. Friedlander và Granville lấy một số nguyên $a$ và cộng các sai số $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ trên các $q \le x (\log x)^{-B}$ nguyên tố cùng nhau với $a$. Với mỗi $B > 0$ cố định, có $x$ lớn tùy ý và có $a$ để tổng này ít nhất là một hằng số dương nhân với $x$ [@friedlandergranville1989]. Trong miền như vậy, một lớp chỉ có ít số nguyên tố, số lượng cỡ một lũy thừa của $\log x$. Với mỗi $\theta < 1$ cố định, giả thuyết vẫn còn mở.
+Có thể thay $x^{1 - \varepsilon}$ bằng $x (\log x)^{-B}$ không? Mô hình ngẫu nhiên cho phép điều đó, nhưng câu trả lời là không. Friedlander và Granville lấy một số nguyên $a$ và cộng các sai số $|\psi(x; q, a) - \frac{x}{\varphi(q)}|$ trên các $q \le x (\log x)^{-B}$ nguyên tố cùng nhau với $a$. Với mỗi $B > 0$ cố định, có $x$ và $a$ lớn tùy ý để tổng này ít nhất là một hằng số dương nhân với $x$ [@friedlandergranville1989]. Trong miền như vậy, một lớp chỉ có ít số nguyên tố, số lượng cỡ một lũy thừa của $\log x$. Với mỗi $\theta < 1$ cố định, giả thuyết vẫn còn mở.
 
 ## Các môđun vượt quá căn bậc hai
 
@@ -35,7 +35,7 @@ Chưa ai chứng minh được mức nào lớn hơn $\frac12$. Nhưng có nhữ
 Các số mũ $\theta$ của $Q = x^\theta$. Tới $\frac12$: định lý Bombieri-Vinogradov. Tới $\frac12 + \frac{1}{584}$: các môđun trơn và các lớp mà Zhang cần. Tới $\frac47$: một lớp cố định và các trọng số đặc biệt. Tới 1: giả thuyết của Elliott và Halberstam. Đường bên dưới phóng to phần gần $\frac12$.
 :::
 
-Bombieri, Friedlander và Iwaniec cố định một số nguyên $a \ne 0$. Họ nghiên cứu các tổng của $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$ trên $q \le Q$ với $\gcd(a, q) = 1$, trong đó các trọng số $\lambda(q)$ có những dạng đặc biệt. Với các trọng số dễ tách thành tích, họ đạt tới $Q = x^{4/7 - \varepsilon}$. Với trọng số hằng $\lambda(q) = 1$, các sai số có thể triệt tiêu nhau, và họ đạt tới $Q = x (\log x)^{-B}$ với $B$ phụ thuộc vào $A$. Điều này cho một số hạng chính thứ hai trong bài toán của Titchmarsh, và một sai số nhỏ hơn $x$ một lũy thừa bất kỳ của $\log x$ [@bfi1986].
+Bombieri, Friedlander và Iwaniec cố định một số nguyên $a \ne 0$. Họ nghiên cứu các tổng của $\lambda(q) \big( \psi(x; q, a) - \frac{x}{\varphi(q)} \big)$ trên $q \le Q$ với $\gcd(a, q) = 1$, trong đó các trọng số $\lambda(q)$ có những dạng đặc biệt. Với các trọng số dễ tách thành tích, họ đạt tới $Q = x^{4/7 - \varepsilon}$. Với trọng số hằng $\lambda(q) = 1$, các sai số có thể triệt tiêu nhau, và họ đạt tới $Q = x (\log x)^{-B}$ với $B$ phụ thuộc vào $A$. Điều này cho một số hạng chính thứ hai trong bài toán của Titchmarsh, và một sai số nhỏ hơn $x$ một thừa số là lũy thừa bất kỳ của $\log x$ [@bfi1986].
 
 ## Khoảng cách nhỏ giữa các số nguyên tố
 

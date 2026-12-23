@@ -50,7 +50,7 @@ reviewed_by: ""
 ::: answer chk:anbv-level
 1. Cho $\varepsilon > 0$ và đặt $\varepsilon_1 = \varepsilon + \theta - \theta'$. Khi đó $x^{\theta' - \varepsilon} = x^{\theta - \varepsilon_1}$, và khẳng định cho $\theta'$ và $\varepsilon$ là khẳng định cho $\theta$ và $\varepsilon_1$.
 2. Nó chặn trung bình của các bình phương trên mọi lớp. Lớp xấu nhất của mỗi $q$ có thể có sai số lớn mà chỉ làm trung bình này thay đổi ít.
-3. Với $x^{0.99}$, tổng của các sai số lớn nhất phải là $O_A(x (\log x)^{-A})$ với mọi $A$. Với $x (\log x)^{-10}$, điều này sai.
+3. Với $x^{0.99}$, người ta phỏng đoán rằng tổng của các sai số lớn nhất là $O_A(x (\log x)^{-A})$ với mọi $A$. Với $x (\log x)^{-10}$, điều này sai.
 :::
 
 ::: answer chk:anbv-computing
@@ -142,7 +142,7 @@ $$ G = \sum_{d \le D_0} \frac{f(d)}{d} = \sum_{e \le D_0} \frac{g(e)}{e} \Big( \
 $$ \sum_e \frac{|g(e)|}{e} \log e \le W \sum_p \frac{|g(p)| \log p}{p} \le W \Big( c_1 + \sum_{p \mid n} \frac{\log p}{p} \Big) . $$
 Trong tổng cuối, các số nguyên tố $p \le L$ cho nhiều nhất $\log L + O(1)$. Có nhiều nhất $\frac{L}{\log L}$ số nguyên tố $p > L$ là ước của $n$, và mỗi số cho nhiều nhất $\frac{\log L}{L}$. Vậy sai số là $O((\log\log n)^2)$.
 
-*Gộp lại.* Ta có $R(n) = 2 \big( \frac nL + O\big( \frac{n}{L^2} \big) \big) \big( C(n) (\frac L2 - 6 \log L) + O(\log^2 L) \big) + O\big( \frac{n \log L}{L} \big)$. Vì $C(n) \le C$, đây là khẳng định. Sự hội tụ rất chậm: với số nguyên tố $n = 999983$, thương $\frac{R(n)}{n}$ là 1.958 và $C(n) = 1.944$, nhưng với $n = 10^6$ thì chúng là 0.604 và 0.494.
+*Gộp lại.* Ta có $R(n) = 2 \big( \frac nL + O\big( \frac{n}{L^2} \big) \big) \big( C(n) (\frac L2 - 6 \log L) + O(\log^2 L) \big) + O\big( \frac{n \log L}{L} \big)$. Vì $C(n) \le C$, đây chính là khẳng định cần chứng minh. Sự hội tụ rất chậm: với số nguyên tố $n = 999983$, thương $\frac{R(n)}{n}$ là 1.958 và $C(n) = 1.944$, nhưng với $n = 10^6$ thì chúng là 0.604 và 0.494.
 :::
 
 ::: solution exr:anbv-bdh-asymptotic

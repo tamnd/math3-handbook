@@ -57,7 +57,7 @@ Cho $A \ge 1$, $x \ge 3$ và $Q \le \sqrt x \, (\log x)^{-2A - 5}$. Hãy chứng
 :::
 
 ::: exercise exr:anbv-fixed-class {level=2}
-Giả sử bạn chỉ cần tổng trong @thm:anbv-bombieri-vinogradov với $a = 1$. Hãy đi lại chứng minh. Bước nào trở nên dễ hơn? Giá trị lớn nhất theo $a$ biến mất ở đâu, và vì sao ở đó nó không tốn gì?
+Giả sử bạn chỉ cần tổng trong @thm:anbv-bombieri-vinogradov với $a = 1$. Hãy đi lại từng bước của chứng minh. Bước nào trở nên dễ hơn? Giá trị lớn nhất theo $a$ biến mất ở đâu, và vì sao ở đó nó không tốn gì?
 :::
 
 ::: exercise exr:anbv-least-prime {level=3}
@@ -80,12 +80,12 @@ Gọi $V(x)$ là vế trái của @eq:anbv-bdh với $Q = x$. Hãy chứng tỏ 
 :::
 
 ::: exercise exr:anbv-gallagher {level=4 source=gallagher1968}
-Bài ngắn của Gallagher chứng minh định lý mà không cần các không điểm và không cần đồng nhất thức Vaughan.
+Bài báo ngắn của Gallagher chứng minh định lý mà không cần các không điểm và không cần đồng nhất thức Vaughan.
 
 1. Cho $L = L(s, \chi)$, và cho $G$ là một hàm bất kỳ. Hãy kiểm tra rằng $\frac{L'}{L} = \frac{L'}{L} (1 - LG)^2 + 2L'G - L' L G^2$.
 2. Cho $x \ge 3$, $1 \le z \le x$ và $G(s, \chi) = \sum_{n \le z} \mu(n) \chi(n) n^{-s}$. Hãy chứng tỏ rằng với $\operatorname{Re} s = 1 + \frac{1}{\log x}$ và $R \ge 1$
 $$ \sum_{r \le R} \frac{r}{\varphi(r)} {\sum_{\chi \bmod r}}^{\!\!*} \, |1 - L(s, \chi) G(s, \chi)|^2 = O\Big( \Big( 1 + \frac{R^2}{z} \Big) \log^5 x \Big) . $$
-3. Hãy đọc bài ngắn đó. Ông lấy tích phân của mỗi phần trong ba phần trên đường thẳng nào, và ở đó ông cần những giá trị trung bình nào? Hãy so sánh với bốn tổng của Mục 11.3.
+3. Hãy đọc bài báo đó. Ông lấy tích phân của mỗi phần trong ba phần trên đường thẳng nào, và ở đó ông cần những giá trị trung bình nào? Hãy so sánh với bốn tổng của Mục 11.3.
 :::
 
 ::: exercise exr:anbv-compute {level=2 compute=true}

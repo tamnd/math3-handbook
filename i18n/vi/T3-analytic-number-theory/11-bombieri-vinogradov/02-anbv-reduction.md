@@ -10,7 +10,7 @@ Lớp $a$ modulo $q$ là một trung bình theo các đặc trưng. Phần lớn
 
 ## Bốn đặc trưng modulo 12
 
-Đặt $\psi(y, \chi) = \sum_{n \le y} \Lambda(n) \chi(n)$. Có bốn đặc trưng modulo 12, và chỉ một trong số đó là nguyên thủy (@ex:anch-conductors). Các đặc trưng còn lại đến từ các đặc trưng nguyên thủy modulo 1, 3 và 4, như @fig:anbv-reduction cho thấy. Có bao nhiêu thay đổi nếu ta thay $\chi$ bằng đặc trưng nguyên thủy $\chi^*$ đứng sau nó?
+Đặt $\psi(y, \chi) = \sum_{n \le y} \Lambda(n) \chi(n)$. Có bốn đặc trưng modulo 12, và chỉ một trong số đó là nguyên thủy (@ex:anch-conductors). Các đặc trưng còn lại đến từ các đặc trưng nguyên thủy modulo 1, 3 và 4, như @fig:anbv-reduction cho thấy. Tổng này thay đổi bao nhiêu nếu ta thay $\chi$ bằng đặc trưng nguyên thủy $\chi^*$ đứng sau nó?
 
 ::: figure fig:anbv-reduction {fig=t3-anbv-reduction width=0.9}
 Bốn đặc trưng modulo 12, viết thành các hàng giá trị với $1 \le n \le 12$, và đặc trưng nguyên thủy cảm sinh mỗi đặc trưng đó, cùng với dẫn tử của nó. Chấm đặc là giá trị 1, chấm rỗng là giá trị $-1$, và dấu chéo nhỏ là giá trị 0. Các cột tô nền là những $n$ mà hai hàng có thể khác nhau.
@@ -98,7 +98,7 @@ $$ \psi(y, \chi) = \sum_{\substack{a \bmod r \\ \gcd(a, r) = 1}} \chi(a) \Big( \
 Còn lại các dẫn tử lớn hơn một lũy thừa của $\log x$.
 
 ::: check chk:anbv-reduction
-1. Những đặc trưng nào modulo 8 không nguyên thủy, và dẫn tử của chúng là gì?
+1. Những đặc trưng modulo 8 nào không nguyên thủy, và dẫn tử của chúng là gì?
 2. Vì sao @eq:anbv-change là một đẳng thức với đặc trưng chính?
 3. Tính $\sum_{q \le 12, \, 3 \mid q} \frac{1}{\varphi(q)}$, và so sánh nó với $\frac{1}{\varphi(3)} \sum_{k \le 4} \frac{1}{\varphi(k)}$.
 :::

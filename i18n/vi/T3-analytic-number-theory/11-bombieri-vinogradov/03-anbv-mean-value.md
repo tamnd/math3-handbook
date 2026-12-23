@@ -84,7 +84,7 @@ Với $x = 10^6$, bảng cho thấy $\sum \frac{r}{\varphi(r)} \sum^* |T_j(x)|$ 
 | 100 | 28810 | 251798 | 690145 | 2750469 | 2752864 |
 | 1000 | 628757 | 31590015 | 11065309 | 430670814 | 430173017 |
 
-Gần như tất cả nằm trong $T_4$, tổng với hai thừa số chưa biết. Vậy đồng nhất thức không làm cho tổng nhỏ đi. Nó cho tổng một dạng mà ta có một bất đẳng thức. Lệnh `go test -v ./T3/average -run TestParts -args -long` trong thư mục `examples` kiểm tra bảng này trong khoảng 90 giây thời gian tính của bộ xử lý.
+Gần như tất cả nằm trong $T_4$, tổng với hai thừa số chưa biết. Vậy đồng nhất thức không làm cho tổng nhỏ đi. Nó cho tổng một dạng mà ta có một bất đẳng thức. Lệnh `go test -v ./T3/average -run TestParts -args -long` trong thư mục `examples` kiểm tra bảng này trong khoảng 90 giây thời gian bộ xử lý.
 
 ::: pitfall pit:anbv-max-inside
 Giá trị lớn nhất theo $y$ nằm bên trong tổng theo các đặc trưng, và mỗi $\chi$ có $y$ xấu nhất của riêng nó. Một cận cho từng $y$ cố định là chưa đủ. Trong chứng minh, giá trị lớn nhất tốn một lôgarit, và lôgarit này đã có trong @thm:anls-bilinear.
@@ -93,5 +93,5 @@ Giá trị lớn nhất theo $y$ nằm bên trong tổng theo các đặc trưng
 ::: check chk:anbv-mean-value
 1. Số hạng nào trong ba số hạng của định lý là lớn nhất với $x = 10^{12}$ và $Q = 10^3$?
 2. Chứng minh dùng việc $\chi$ là nguyên thủy ở đâu?
-3. Cho $U = 1$ trong @eq:anbv-before-choice. Với những $Q$ nào cận này vẫn tốt hơn cận tầm thường $xQ^2$ một lũy thừa của $x$?
+3. Cho $U = 1$ trong @eq:anbv-before-choice. Với những $Q$ nào cận này vẫn tốt hơn cận tầm thường $xQ^2$ một thừa số là lũy thừa của $x$?
 :::
