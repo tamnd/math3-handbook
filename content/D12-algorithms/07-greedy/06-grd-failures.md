@@ -18,7 +18,7 @@ A thief can carry the weight $W$. Item $i$ has the value $v_i \ge 0$ and the wei
 
 In the fractional knapsack problem the thief may take any part $x_i \in [0, 1]$ of item $i$, for the weight $x_i w_i$ and the value $x_i v_i$. Now the same greedy rule is optimal. It takes the items in decreasing order of $v_i / w_i$, each one whole while it fits, and then the part of the next item that fills the knapsack.
 
-::: proposition prop:grd-fractional-knapsack (Fractional knapsack)
+::: proposition prop:grd-fractional-knapsack (Fractional knapsack) {lean="none: the proof is an exchange argument on fractions of items, and it is long"}
 The greedy rule by decreasing $v_i / w_i$ gives a largest value $\sum_i x_i v_i$ under the constraints $0 \le x_i \le 1$ and $\sum_i x_i w_i \le W$. It runs in $O(n \log n)$ steps.
 :::
 

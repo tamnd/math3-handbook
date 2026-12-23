@@ -1,14 +1,14 @@
 ---
 title: "Nguyên lý phản xạ"
 source: content/P4-stochastic-processes/12-continuous-martingales/06-ctm-reflection.md
-source_hash: "f426f34d"
+source_hash: "70c2bd36"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này $d = 1$. Cho $\tau$ là một thời điểm dừng. Ta đi theo quỹ đạo cho đến $\tau$, rồi phản xạ phần còn lại qua mức $B_\tau$ (@fig:ctm-reflection). Chuyển động sau $\tau$ có tính đối xứng và không phụ thuộc vào quá khứ, nên quỹ đạo mới có cùng phân phối. D1 làm điều này cho các quỹ đạo của một bước đi (@thm:reflection-principle), còn P3 làm điều đó cho một bước ngẫu nhiên (@thm:brown-walk-reflection).
 
-::: theorem thm:ctm-reflection (Nguyên lý phản xạ cho chuyển động Brown)
+::: theorem thm:ctm-reflection (Nguyên lý phản xạ cho chuyển động Brown) {lean="none: chứng minh dựa vào tính Markov mạnh của chuyển động Brown, mà Lean chưa có"}
 Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$. Khi đó quá trình phản xạ
 $$ \widetilde{B}_t = \begin{cases} B_t & \text{nếu } t \le \tau , \\ 2 B_\tau - B_t & \text{nếu } t > \tau \end{cases} $$ {#eq:ctm-reflected}
 là một chuyển động Brown. Đây là **nguyên lý phản xạ cho chuyển động Brown**.
@@ -30,7 +30,7 @@ Một quỹ đạo mô phỏng từ hạt giống numpy $32$ và quỹ đạo ph
 
 Đặt $M_t = \max_{s \le t} B_s$ và $T_a = \inf\{t \ge 0 : B_t = a\}$. Với $a \ge 0$, hai biến cố $\{M_t \ge a\}$ và $\{T_a \le t\}$ bằng nhau.
 
-::: corollary cor:ctm-maximum (Cực đại và giá trị cuối)
+::: corollary cor:ctm-maximum (Cực đại và giá trị cuối) {lean="none: chứng minh dựa vào nguyên lý phản xạ cho chuyển động Brown, mà Lean chưa có"}
 Cho $t > 0$.
 
 1. Với $a \ge 0$ và $x \le a$, ta có $\mathbb{P}(M_t \ge a, \, B_t \le x) = \mathbb{P}(B_t \ge 2a - x)$.
@@ -82,7 +82,7 @@ Với $10^5$ quỹ đạo và hạt giống $3$, tỉ lệ các quỹ đạo có
 
 ## Các thời điểm chạm mức
 
-::: proposition prop:ctm-first-passage (Các thời điểm chạm mức)
+::: proposition prop:ctm-first-passage (Các thời điểm chạm mức) {lean="none: chứng minh dựa vào phân phối đồng thời của cực đại và giá trị cuối, mà Lean chưa có"}
 1. Với $a > 0$, thời điểm $T_a$ hữu hạn hầu chắc chắn và có phân phối của $a^2 / B_1^2$. Mật độ của nó là $\frac{a}{\sqrt{2 \pi t^3}} \, e^{-a^2/(2t)}$ với $t > 0$, và $\mathbb{E}[T_a] = \infty$.
 2. Với $a \ge 0$ và $\lambda \ge 0$, ta có $\mathbb{E}[e^{-\lambda T_a}] = e^{-a \sqrt{2 \lambda}}$.
 3. Quá trình $(T_a)_{a \ge 0}$ có số gia độc lập, $T_b - T_a$ có phân phối của $T_{b-a}$ với $a < b$, và các quỹ đạo của nó tăng và liên tục trái. Quá trình $T_{a+} = \inf\{t : B_t > a\}$ là một bản sửa đổi của nó, và bản sửa đổi này là một [[levy-process|quá trình Lévy]].
@@ -108,7 +108,7 @@ Vậy $K_t$ có phân phối của $\big\lfloor \tfrac12 \lvert B_t \rvert \big\
 
 ## Không điểm cuối cùng
 
-::: proposition prop:ctm-arcsine-last-zero (Luật arcsin cho không điểm cuối cùng)
+::: proposition prop:ctm-arcsine-last-zero (Luật arcsin cho không điểm cuối cùng) {lean="none: chứng minh dựa vào phân phối đồng thời của cực đại và giá trị cuối, mà Lean chưa có"}
 Đặt $g = \sup\{t \le 1 : B_t = 0\}$. Với $0 \le s \le 1$,
 $$ \mathbb{P}(g \le s) = \frac2\pi \arcsin \sqrt s . $$ {#eq:ctm-arcsine}
 Phân phối có hàm phân phối này là **luật arcsin**. Mật độ của nó là $\frac{1}{\pi \sqrt{s (1 - s)}}$ trên $(0, 1)$, trung bình của nó là $\frac12$ và phương sai của nó là $\frac18$.

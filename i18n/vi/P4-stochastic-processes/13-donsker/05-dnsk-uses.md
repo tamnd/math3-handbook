@@ -1,7 +1,7 @@
 ---
 title: "Cực đại và các luật arcsin"
 source: content/P4-stochastic-processes/13-donsker/05-dnsk-uses.md
-source_hash: "3edc0de6"
+source_hash: "8a46c6ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Cực đại
 
-::: proposition prop:dnsk-maximum (Cực đại của một bước ngẫu nhiên)
+::: proposition prop:dnsk-maximum (Cực đại của một bước ngẫu nhiên) {lean="none: chứng minh dựa vào giới hạn của các phiếm hàm của bước ngẫu nhiên và phân phối của cực đại của chuyển động Brown, mà Lean chưa có"}
 Cho các bước độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$. Khi đó $\max_{0 \le k \le n} S_k / (\sigma \sqrt n)$ tiến tới $\lvert B_1 \rvert$ theo phân phối. Vậy với mỗi $a \ge 0$
 $$ \mathbb{P}\big(\max_{0 \le k \le n} S_k \le a \sigma \sqrt n\big) \to 2 \Phi(a) - 1 , $$
 trong đó $\Phi$ là hàm phân phối của $N(0, 1)$.
@@ -46,7 +46,7 @@ Cực đại của $\widetilde{W}_n$ trong $20000$ bước ngẫu nhiên mô ph�
 
 Bước ngẫu nhiên ở trên $0$ trong bao lâu? Đặt $A(x) = \lambda\{t \in [0, 1] : x(t) > 0\}$ như trong @ex:dnsk-functionals. Với bước ngẫu nhiên đơn giản, ta có thể đếm. Gọi $u_{2k} = \binom{2k}{k} 2^{-2k}$ là xác suất để bước ngẫu nhiên đơn giản ở tại $0$ vào thời điểm $2k$.
 
-::: lemma lem:dnsk-simple-walk (Thời gian ở trên số không của bước ngẫu nhiên đơn giản)
+::: lemma lem:dnsk-simple-walk (Thời gian ở trên số không của bước ngẫu nhiên đơn giản) {lean="none: luật arcsin rời rạc cần một chứng minh tổ hợp dài mà Lean chưa có"}
 Cho các bước là $\pm 1$, mỗi giá trị với xác suất $\frac12$. Với $0 \le k \le n$,
 $$ \mathbb{P}\big(A(\widetilde{W}_{2n}) = \tfrac kn\big) = u_{2k} \, u_{2n - 2k} . $$ {#eq:dnsk-discrete-arcsine}
 :::
@@ -61,7 +61,7 @@ $$ b_{k,n} = \frac12 \sum_{r=1}^k f_{2r} \, b_{k-r, n-r} + \frac12 \sum_{r=1}^{n
 Một bước ngẫu nhiên ở tại $0$ vào thời điểm $2k \ge 2$ thì đã có lần quay lại đầu tiên, nên $\sum_{r=1}^k f_{2r} u_{2k-2r} = u_{2k}$. Điều tương tự đúng với $n - k$. Vậy cả hai số hạng đều bằng $\frac12 u_{2k} u_{2n-2k}$.
 :::
 
-::: proposition prop:dnsk-arcsine (Các luật arcsin)
+::: proposition prop:dnsk-arcsine (Các luật arcsin) {lean="none: chứng minh dựa vào giới hạn của các phiếm hàm của bước ngẫu nhiên, mà Lean chưa có"}
 1. Thời gian $A(B)$ mà một chuyển động Brown ở trên $0$ cho đến thời điểm $1$ tuân theo luật arcsin.
 2. Cho các bước độc lập cùng phân phối với trung bình $0$ và phương sai trong $(0, \infty)$. Gọi $N_n$ là số các $k \in \{1, \ldots, n\}$ với $S_k > 0$, và gọi $L_n$ là số $k \in \{1, \ldots, n\}$ lớn nhất với $S_{k-1} S_k \le 0$. Khi đó $A(\widetilde{W}_n)$, $N_n / n$ và $L_n / n$ tiến tới luật arcsin theo phân phối.
 :::

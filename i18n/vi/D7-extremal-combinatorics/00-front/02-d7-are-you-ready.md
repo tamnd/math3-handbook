@@ -14,22 +14,22 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 1. Số cạnh lớn nhất của một đồ thị không có tam giác trên 9 đỉnh là bao nhiêu? Những đồ thị nào có nhiều cạnh như vậy?
 2. Đồ thị Turán $T_3(10)$ có bao nhiêu cạnh? Một đồ thị trên 10 đỉnh có 33 cạnh và không có $K_4$. Đó là đồ thị nào?
-3. Hãy tìm sắc số của chu trình $C_7$, của $K_{3,3}$ và của đồ thị bát diện $K_{2,2,2}$. Định lý Erdős và Simonovits nói gì về $\operatorname{ex}(n, H)$ cho mỗi đồ thị này?
-4. Một đồ thị trên $n$ đỉnh không có chu trình độ dài 4, và mỗi đỉnh có bậc 4. Hãy đếm các cặp láng giềng của một đỉnh để chỉ ra rằng $n \ge 13$.
-5. Hãy tìm các trị riêng của $K_{3,3}$ cùng số bội của chúng. Cận tỉ số nói gì về các tập độc lập của đồ thị này?
+3. Hãy tìm sắc số của chu trình $C_7$, của $K_{3,3}$ và của đồ thị bát diện $K_{2,2,2}$. Định lý Erdős-Simonovits nói gì về $\operatorname{ex}(n, H)$ cho mỗi đồ thị này?
+4. Một đồ thị trên $n$ đỉnh không có chu trình độ dài 4, và mỗi đỉnh có bậc 4. Hãy đếm các cặp láng giềng của một đỉnh để chứng minh rằng $n \ge 13$.
+5. Hãy tìm các trị riêng của $K_{3,3}$ cùng bội của chúng. Cận tỉ số nói gì về các tập độc lập của đồ thị này?
 
 ## Phương pháp xác suất
 
 6. Mỗi cạnh của $K_{10}$ được giữ lại với xác suất $1/2$, và các lựa chọn là độc lập. Số tam giác kỳ vọng là bao nhiêu? Con số này nói gì về sự tồn tại của một đồ thị có ít tam giác?
 7. Với $i = 1, \ldots, h$, cho $A_i$ là một tập có kích thước 2 và $B_i$ là một tập có kích thước 3. Giả sử $A_i \cap B_j$ rỗng khi và chỉ khi $i = j$. Số $h$ có thể lớn đến đâu, và ví dụ nào đạt cận đó?
 8. Ngưỡng để có một $K_4$ trong đồ thị ngẫu nhiên $G(n, p)$ là gì? Với $n$ lớn, $G(n, n^{-1/2})$ có chứa một $K_4$ với xác suất gần 1 không?
-9. Một đồ thị trên $n$ đỉnh có bậc trung bình $n/2$. Hãy chọn hai đỉnh một cách ngẫu nhiên, độc lập và có lặp lại. Hãy chỉ ra rằng trung bình chúng có ít nhất $n/4$ láng giềng chung.
+9. Một đồ thị trên $n$ đỉnh có bậc trung bình $n/2$. Hãy chọn hai đỉnh một cách ngẫu nhiên, độc lập và có lặp lại. Hãy chứng minh rằng trung bình chúng có ít nhất $n/4$ đỉnh kề chung.
 10. Hãy tung 1000 đồng xu cân đối, độc lập với nhau, và cho $f$ là một hàm của các kết quả. Nếu một đồng xu thay đổi, $f$ thay đổi nhiều nhất 1. Hãy chặn xác suất để $f$ lớn hơn trung bình của nó ít nhất 100.
 11. Hoa hướng dương có 3 cánh hoa là gì? Theo bổ đề của Erdős và Rado, bao nhiêu tập có kích thước 2 là đủ để có một hoa hướng dương như vậy? Hãy tìm 6 tập có kích thước 2 mà không có hoa nào như vậy.
 
 ## Phép đếm
 
-12. Hãy chỉ ra rằng mỗi cách tô các cạnh của $K_6$ bằng hai màu có một tam giác một màu. Hãy tô $K_5$ sao cho không có tam giác nào như vậy.
+12. Hãy chứng minh rằng mỗi cách tô các cạnh của $K_6$ bằng hai màu có một tam giác đơn sắc. Hãy tô $K_5$ sao cho không có tam giác nào như vậy.
 13. Trong một họ các bộ ba của $\{1, \ldots, 7\}$, mỗi cặp điểm nằm trong đúng một bộ ba. Họ này có bao nhiêu bộ ba, và bao nhiêu bộ ba trong số đó chứa điểm 1?
 
 ## Vectơ và biến ngẫu nhiên

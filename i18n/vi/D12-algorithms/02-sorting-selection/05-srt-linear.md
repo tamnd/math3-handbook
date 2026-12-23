@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp trong thời gian tuyến tính"
 source: content/D12-algorithms/02-sorting-selection/05-srt-linear.md
-source_hash: "32c5ce2a"
+source_hash: "be488d2f"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Một khóa gồm $d$ chữ số trong cơ số $b$ có dạng $x = x_{d-1} b^{d
 3. | sắp xếp các bản ghi theo chữ số $x_t$ bằng sắp xếp đếm (@alg:srt-counting-sort), với $k = b$
 :::
 
-::: proposition prop:srt-radix-correct (Sắp xếp theo cơ số là đúng)
+::: proposition prop:srt-radix-correct (Sắp xếp theo cơ số là đúng) {lean="none: chứng minh cần sắp xếp theo cơ số như một dãy các phép sắp xếp ổn định theo các chữ số, mà thư viện này chưa phát biểu"}
 Sau lượt $t$ của @alg:srt-radix-sort, các bản ghi được sắp xếp theo $t + 1$ chữ số cuối của chúng, tức là theo $x \bmod b^{t+1}$. Vậy sau $d$ lượt, chúng đã được sắp xếp. Phương pháp chạy trong $O(d(n + b))$ bước.
 :::
 
@@ -119,7 +119,7 @@ func BucketSort(a []float64) ([]float64, []int) {
 }
 ```
 
-::: proposition prop:srt-bucket-expected (Chi phí kỳ vọng của sắp xếp theo thùng)
+::: proposition prop:srt-bucket-expected (Chi phí kỳ vọng của sắp xếp theo thùng) {lean="none: thư viện này chưa có sắp xếp theo thùng, và chứng minh cần giá trị trung bình của bình phương một biến đếm nhị thức"}
 Cho $n$ khóa độc lập và phân phối đều trên $[0, 1)$, và gọi $n_i$ là số khóa trong thùng $i$. Khi đó $\mathbb{E}[n_i^2] = 2 - 1/n$ với mỗi $i$. Vậy sắp xếp theo thùng thực hiện trung bình nhiều nhất $(n - 1)/2$ phép so sánh, và nó chạy trong $O(n)$ bước kỳ vọng.
 :::
 

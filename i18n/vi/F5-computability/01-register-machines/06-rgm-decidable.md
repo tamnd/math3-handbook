@@ -1,7 +1,7 @@
 ---
 title: Tập quyết định được
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: "6b5ee9e3"
+source_hash: "325009f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mọi tập hữu hạn đều quyết định được: một chương trình c
 
 ## Tính đóng với các phép toán Boole
 
-::: theorem thm:rgm-decidable-closure (Tính đóng của các tập quyết định được)
+::: theorem thm:rgm-decidable-closure (Tính đóng của các tập quyết định được) {lean="none: chứng minh cần các macro, mà thư viện này chưa phát biểu"}
 Cho $A$ và $B$ là các tập con quyết định được của $\mathbb{N}^k$. Khi đó phần bù $\mathbb{N}^k \setminus A$, hợp $A \cup B$ và giao $A \cap B$ là quyết định được.
 :::
 

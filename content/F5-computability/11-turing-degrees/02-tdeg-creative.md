@@ -28,7 +28,7 @@ A productive set $Y$ inside $\mathbb{N}$. For each c.e. set $W_e \subseteq Y$, t
 
 So every c.e. set $D$ with $K \le_m D$ is creative, for example $K_0$. The next result finds creative sets in logic.
 
-::: proposition prop:tdeg-theory-creative (Theorems form a creative set)
+::: proposition prop:tdeg-theory-creative (Theorems form a creative set) {lean="none: Mathlib has no proof system for first order logic"}
 Let $T \supseteq \mathsf{Q}$ be a consistent theory in $\mathcal{L}_A$ with a c.e. set of axioms. Then the set $\mathrm{Thm}_T$ of codes of the theorems of $T$ is creative.
 :::
 
@@ -40,13 +40,13 @@ Let $W_e \subseteq \overline{\mathrm{Thm}_T}$. If $p(e) \in W_e$, then the code 
 
 This sharpens @thm:ginc-undecidable: by the next theorem, $\mathrm{Thm}_T$ is as hard as $K$.
 
-::: theorem thm:tdeg-myhill-creative (Myhill)
+::: theorem thm:tdeg-myhill-creative (Myhill) {lean="none: the proof is long and is left to a later pass"}
 A creative set $C$ is $1$-complete: $A \le_1 C$ for every c.e. set $A$. So for a c.e. set $C$ the following are equivalent: $C$ is creative, $K \le_m C$, and $K \le_1 C$.
 :::
 
 We first make the productive function injective. By the s-m-n theorem there is a total computable $g$ with $W_{g(e)} = W_e \cup \{ p(e) \}$. If $W_e \subseteq Y$, then by induction on $k$, $W_{g^k(e)} = W_e \cup \{ p(g^j(e)) : j < k \} \subseteq Y$ for every $k$. Each $p(g^k(e))$ lies in $Y \setminus W_{g^k(e)}$, so these values are pairwise distinct and lie in $Y \setminus W_e$.
 
-::: lemma lem:tdeg-injective (An injective productive function)
+::: lemma lem:tdeg-injective (An injective productive function) {lean="none: the proof is long and is left to a later pass"}
 Every productive set $Y$ has an injective productive function.
 :::
 

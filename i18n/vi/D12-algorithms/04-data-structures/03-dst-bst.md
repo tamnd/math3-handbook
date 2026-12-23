@@ -1,7 +1,7 @@
 ---
 title: "Cây tìm kiếm nhị phân"
 source: content/D12-algorithms/04-data-structures/03-dst-bst.md
-source_hash: "7f07ae1b"
+source_hash: "64bf9f08"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Search, Insert, Delete, Min và Successor đều đi dọc theo một đường 
 
 Chèn $n$ khóa phân biệt theo một thứ tự ngẫu nhiên, với cả $n!$ thứ tự đồng khả năng. Độ sâu của một nút là số cạnh từ gốc tới nó, và một phép tìm kiếm một khóa trong cây thăm số nút bằng độ sâu của nó cộng 1.
 
-::: proposition prop:dst-random-bst-depth (Độ sâu của một cây tìm kiếm ngẫu nhiên)
+::: proposition prop:dst-random-bst-depth (Độ sâu của một cây tìm kiếm ngẫu nhiên) {lean="none: phát biểu dùng các cây tìm kiếm dựng từ một thứ tự chèn ngẫu nhiên, mà thư viện này chưa phát biểu"}
 Giả sử các khóa $1, \dots, n$ được chèn theo một thứ tự ngẫu nhiên. Tổng độ sâu của các nút có trung bình $2(n + 1)H_n - 4n$. Vậy độ sâu trung bình của một nút là $2(1 + 1/n)H_n - 4 = 2 \ln n + O(1)$.
 :::
 

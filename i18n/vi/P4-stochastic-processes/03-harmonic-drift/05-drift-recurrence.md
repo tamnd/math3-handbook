@@ -1,7 +1,7 @@
 ---
 title: Tính hồi quy qua độ trôi
 source: content/P4-stochastic-processes/03-harmonic-drift/05-drift-recurrence.md
-source_hash: "3dbbb2eb"
+source_hash: "639b3d0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
 
 Ta nói rằng $V$ tiến ra vô cùng trên $S$ nếu tập $\{x : V(x) \le M\}$ hữu hạn với mỗi số $M$.
 
-::: proposition prop:drift-recurrence-criterion (Tính hồi quy qua độ trôi)
+::: proposition prop:drift-recurrence-criterion (Tính hồi quy qua độ trôi) {lean="none: chứng minh dựa vào mối liên hệ giữa tính hồi quy và hàm siêu điều hòa, mà Lean chưa có"}
 Cho $P$ tối giản. Cho $V : S \to [0, \infty)$ tiến ra vô cùng trên $S$, và giả sử độ trôi của $V$ không vượt quá $0$ tại mỗi trạng thái nằm ngoài một tập hữu hạn $F$. Khi đó $P$ hồi quy.
 :::
 
@@ -66,7 +66,7 @@ Bước ngẫu nhiên phản xạ là hồi quy khi $p = \frac12$ và tạm th�
 $$ p_x = \frac12 + \frac{c}{x} $$ {#eq:drift-near-half}
 và xuống với xác suất $1 - p_x$. Quy tắc này vô nghĩa tại $x = 0$, và với $x$ nhỏ nó có thể hỏng theo một cách khác. Với $c = \frac12$, nó cho $p_1 = 1$, nên bước ngẫu nhiên không bao giờ có thể quay lại từ $1$ về $0$ và sẽ không tối giản. Vì vậy ta chỉ đòi hỏi @eq:drift-near-half từ một trạng thái $x_0$ nào đó trở đi. Trong các hình và trong Go, ta dùng $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$ với $x \ge 1$. Kết quả tiếp theo không phụ thuộc vào lựa chọn này.
 
-::: proposition prop:drift-birth-death (Một bước ngẫu nhiên với lực đẩy cấp 1/x)
+::: proposition prop:drift-birth-death (Một bước ngẫu nhiên với lực đẩy cấp 1/x) {lean="none: chứng minh dựa vào các tiêu chuẩn độ trôi cho tính hồi quy và tính tạm thời trong chương này, mà Lean chưa có"}
 Cho $c \in \mathbb{R}$ và $x_0 > 2|c|$. Một xích trên $\mathbb{N}$ bước từ $0$ đến $1$, và từ $x \ge 1$ bước lên với xác suất $p_x \in (0, 1)$ và bước xuống với xác suất $1 - p_x$, trong đó $p_x = \frac12 + \frac{c}{x}$ với mọi $x \ge x_0$. Xích này hồi quy nếu $c \le \frac14$ và tạm thời nếu $c > \frac14$.
 :::
 

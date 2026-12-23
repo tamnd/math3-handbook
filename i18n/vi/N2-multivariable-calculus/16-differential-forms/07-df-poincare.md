@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Poincaré
 source: content/N2-multivariable-calculus/16-differential-forms/07-df-poincare.md
-source_hash: "53e90d4c"
+source_hash: "43d33c31"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Với $k = 1$, $K\omega(\mathbf{x}) = \int_0^1 \omega(t\mathbf{x})(\mathbf{x}) \
 Một tập hình sao đối với gốc tọa độ, một đường cong $s$ bên trong nó, và nón $C(t, u) = t \, s(u)$ trên $s$, được lấp đầy bởi các đoạn thẳng từ gốc tọa độ đến các điểm của $s$. Toán tử $K$ của @eq:df-cone biến một 2-dạng $\omega$ thành 1-dạng có tích phân dọc theo $s$ bằng tích phân của $\omega$ trên nón.
 :::
 
-::: theorem thm:poincare-lemma-forms (Bổ đề Poincaré)
+::: theorem thm:poincare-lemma-forms (Bổ đề Poincaré) {lean="none: chứng minh cần lấy đạo hàm dưới dấu tích phân cho toán tử K, và chứng minh này dài"}
 Cho $U \subseteq \mathbb{R}^n$ là tập mở và hình sao đối với $\mathbf{0}$, và cho $\omega$ là một $k$-dạng trên $U$ với $k \ge 1$. Khi đó
 $$ \omega = d(K\omega) + K(d\omega) . $$ {#eq:df-homotopy-formula}
 Đặc biệt, mỗi $k$-dạng đóng trên $U$ là khớp: $\omega = d(K\omega)$.

@@ -1,14 +1,14 @@
 ---
 title: Khai triển Karhunen-Loève
 source: content/P4-stochastic-processes/09-gaussian-processes/06-gpr-karhunen.md
-source_hash: "8907151b"
+source_hash: "2d63c8e3"
 translator: agent
 reviewed_by: ""
 ---
 
 Một vectơ Gauss với ma trận hiệp phương sai $\Sigma$ có các tọa độ độc lập trong cơ sở gồm các vectơ riêng của $\Sigma$ (@thm:spectral-real). Một quá trình trên $[0, 1]$ có cùng tính chất đó, với các hàm thay cho các vectơ và một tích phân thay cho tích ma trận. Trong mục này, $L^2$ là không gian các hàm bình phương khả tích trên $[0, 1]$.
 
-::: proposition prop:gpr-mercer (Định lý Mercer)
+::: proposition prop:gpr-mercer (Định lý Mercer) {lean="none: định lý Mercer không có trong Mathlib"}
 Cho $K$ là một hàm hiệp phương sai liên tục trên $[0, 1]$. Khi đó có hữu hạn hoặc đếm được các số $\lambda_1 \ge \lambda_2 \ge \cdots > 0$ và các hàm liên tục $e_1, e_2, \ldots$, trực chuẩn trong $L^2$, với
 $$ \int_0^1 K(s, t) \, e_k(t) \, dt = \lambda_k e_k(s) , \qquad K(s, t) = \sum_k \lambda_k e_k(s) e_k(t) , $$ {#eq:gpr-mercer}
 trong đó chuỗi hội tụ tuyệt đối và đều trên $[0, 1]^2$.
@@ -17,7 +17,7 @@ trong đó chuỗi hội tụ tuyệt đối và đều trên $[0, 1]^2$.
 Đây là định lý Mercer năm 1909 [@mercer1909]. Ta không chứng minh nó ở đây. @exr:gpr-mercer đưa ra các bước, đi từ định lý phổ cho các toán tử tự liên hợp compact. Với $s = t$ và thêm một lần lấy tích phân, @eq:gpr-mercer cho
 $$ \int_0^1 K(t, t) \, dt = \sum_k \lambda_k . $$ {#eq:gpr-trace}
 
-::: theorem thm:gpr-karhunen-loeve (Định lý Karhunen-Loève)
+::: theorem thm:gpr-karhunen-loeve (Định lý Karhunen-Loève) {lean="none: chứng minh dựa vào định lý Mercer, mà Lean chưa có"}
 Cho $K$ là một hàm hiệp phương sai liên tục trên $[0, 1]$, với $\lambda_k$ và $e_k$ như trong @prop:gpr-mercer.
 
 1. Cho $(X_t)_{0 \le t \le 1}$ là một quá trình Gauss quy tâm với hiệp phương sai $K$ và có các quỹ đạo hầu chắc chắn liên tục. Khi đó các biến

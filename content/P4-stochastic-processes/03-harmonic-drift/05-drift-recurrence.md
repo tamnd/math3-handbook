@@ -33,7 +33,7 @@ func Drift[S any](row func(x S) []Move[S], V func(x S) float64, x S) float64 {
 
 We say that $V$ tends to infinity on $S$ if the set $\{x : V(x) \le M\}$ is finite for each number $M$.
 
-::: proposition prop:drift-recurrence-criterion (Recurrence by drift)
+::: proposition prop:drift-recurrence-criterion (Recurrence by drift) {lean="none: the proof rests on the link between recurrence and superharmonic functions, which is not in Lean yet"}
 Let $P$ be irreducible. Let $V : S \to [0, \infty)$ tend to infinity on $S$, and let the drift of $V$ be at most $0$ at each state outside a finite set $F$. Then $P$ is recurrent.
 :::
 
@@ -62,7 +62,7 @@ The reflected walk is recurrent for $p = \frac12$ and transient for $p > \frac12
 $$ p_x = \frac12 + \frac{c}{x} $$ {#eq:drift-near-half}
 and down with $1 - p_x$. The rule makes no sense at $x = 0$, and for small $x$ it can fail in another way. For $c = \frac12$ it gives $p_1 = 1$, so the walk could never return from $1$ to $0$ and would not be irreducible. So we ask for @eq:drift-near-half only from some state $x_0$ on. In the figures and in Go we use $p_x = \min(\frac12 + \frac{c}{x}, \frac34)$ for $x \ge 1$. The next result does not depend on the choice.
 
-::: proposition prop:drift-birth-death (A walk with a push of order 1/x)
+::: proposition prop:drift-birth-death (A walk with a push of order 1/x) {lean="none: the proof rests on the drift criteria for recurrence and transience in this chapter, which are not in Lean yet"}
 Let $c \in \mathbb{R}$ and $x_0 > 2|c|$. A chain on $\mathbb{N}$ steps from $0$ to $1$, and from $x \ge 1$ up with the probability $p_x \in (0, 1)$ and down with $1 - p_x$, where $p_x = \frac12 + \frac{c}{x}$ for all $x \ge x_0$. The chain is recurrent if $c \le \frac14$ and transient if $c > \frac14$.
 :::
 

@@ -38,7 +38,7 @@ func (q *Heap) DecreaseKey(v, k int) {
 }
 ```
 
-::: proposition prop:dst-heap-ops (Costs of a binary min-heap)
+::: proposition prop:dst-heap-ops (Costs of a binary min-heap) {lean="none: this library has not stated the operations of a binary heap as programs with a count of their steps"}
 A binary min-heap of $n$ items does Min in $O(1)$ steps, Insert and DecreaseKey with at most $\lfloor \log_2 n \rfloor$ comparisons of keys, and ExtractMin with at most $2 \lfloor \log_2 n \rfloor$ comparisons. Each operation keeps the heap order and the array $\mathrm{pos}$ correct.
 :::
 
@@ -64,7 +64,7 @@ A **binomial heap** of $n$ keys is a list of binomial trees, at most one $B_k$ f
 
 Two heap-ordered copies of $B_k$ are linked into one $B_{k+1}$ with one comparison: the root with the larger key becomes the leftmost child of the other root. The union of two binomial heaps goes through the orders $k = 0, 1, 2, \dots$ as in the addition of two numbers in base 2. At order $k$ there are zero to three trees: one from each heap and a carry from order $k - 1$. If there are two or three trees, two of them are linked into a carry for order $k + 1$, and the remaining tree, if any, stays at order $k$.
 
-::: proposition prop:dst-binomial-union (Union of binomial heaps)
+::: proposition prop:dst-binomial-union (Union of binomial heaps) {lean="none: this library has no binomial heaps yet"}
 The union of two binomial heaps with $n_1$ and $n_2$ keys gives a binomial heap of $n_1 + n_2$ keys in $O(\log(n_1 + n_2))$ steps. So a binomial heap does Insert, Min and ExtractMin in $O(\log n)$ steps.
 :::
 

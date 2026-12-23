@@ -1,7 +1,7 @@
 ---
 title: "Tìm kiếm theo chiều sâu trong đồ thị có hướng"
 source: content/D12-algorithms/06-graph-algorithms/02-gra-dfs.md
-source_hash: "3e0bcd8f"
+source_hash: "122a795c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tìm kiếm theo chiều sâu (@alg:dfs) đi theo các cung chưa dùng xa nhấ
 6. $\quad$ đặt $t = t + 1$ và $f(u) = t$, và tô $u$ màu đen
 :::
 
-::: definition def:gra-dfs-times (Thời điểm phát hiện và thời điểm kết thúc)
+::: definition def:gra-dfs-times (Thời điểm phát hiện và thời điểm kết thúc) {lean="none: thư viện này chưa có tìm kiếm theo chiều sâu"}
 Trong một lần chạy @alg:gra-dfs-times, thời điểm phát hiện $d(u)$ và thời điểm kết thúc $f(u)$ là các giá trị được đặt ở các dòng 4 và 6. Khoảng của $u$ là $[d(u), f(u)]$. Các liên kết cha tạo thành rừng tìm kiếm, có các gốc là các đỉnh ở dòng 2. Một đỉnh $v$ là một hậu duệ của $u$ nếu đường đi theo các liên kết cha từ $v$ đi qua $u$, và khi đó $u$ là một tổ tiên của $v$. Mỗi đỉnh là hậu duệ của chính nó.
 :::
 
@@ -69,7 +69,7 @@ trong đó $ab$ là cung $(a, b)$. Các danh sách theo thứ tự bảng chữ 
 Các khoảng $[d(v), f(v)]$ của một lần tìm kiếm theo chiều sâu trên ví dụ xuyên suốt, trên một trục thời gian từ 1 tới 16. Khoảng của mỗi đỉnh nằm bên trong khoảng của nút cha của nó, và hai khoảng hoặc lồng nhau hoặc không giao nhau. Hai cây của rừng tìm kiếm có các gốc $a$ và $g$.
 :::
 
-::: lemma lem:gra-parenthesis (Bổ đề dấu ngoặc)
+::: lemma lem:gra-parenthesis (Bổ đề dấu ngoặc) {lean="none: phát biểu dùng các thời điểm phát hiện và kết thúc của một lần tìm kiếm theo chiều sâu, mà thư viện này chưa phát biểu"}
 Trong một lần tìm kiếm theo chiều sâu, hai khoảng bất kỳ $[d(u), f(u)]$ và $[d(v), f(v)]$ hoặc không giao nhau hoặc một khoảng chứa khoảng kia. Khoảng của $v$ nằm bên trong khoảng của $u$ đúng khi $v$ là một hậu duệ của $u$.
 :::
 
@@ -79,7 +79,7 @@ Cho $d(u) < d(v)$. Nếu $d(v) < f(u)$, thì $v$ được phát hiện khi $u$ �
 
 Tên gọi đến từ việc viết “$(u$” tại $d(u)$ và “$u)$” tại $f(u)$: kết quả là một biểu thức dấu ngoặc đúng quy cách. Định lý tiếp theo cho biết những đỉnh nào cuối cùng nằm dưới $u$, qua các màu tại thời điểm $d(u)$.
 
-::: theorem thm:gra-white-path (Định lý đường đi trắng)
+::: theorem thm:gra-white-path (Định lý đường đi trắng) {lean="none: phát biểu dùng các thời điểm phát hiện và kết thúc của một lần tìm kiếm theo chiều sâu, mà thư viện này chưa phát biểu"}
 Xét một lần tìm kiếm theo chiều sâu trên một đồ thị có hướng. Đỉnh $v$ là một hậu duệ của $u$ đúng khi, tại thời điểm $d(u)$, có một đường đi từ $u$ tới $v$ mà các đỉnh khác $u$ của nó đều màu trắng.
 :::
 
@@ -106,7 +106,7 @@ Trong ví dụ xuyên suốt, các cung cây là $ab, bc, bd, de, ef, gh$, các 
 Rừng tìm kiếm của ví dụ xuyên suốt với hai cây của nó. Các cung cây là nét liền màu đen. Các cung ngược $ca$, $fd$ và $hg$ là nét đứt có màu nhấn, cung xuôi $ac$ là nét chấm, và cung chéo $he$ màu xám. Mỗi đỉnh mang khoảng $d/f$ của nó.
 :::
 
-::: proposition prop:gra-back-arc (Chu trình và cung ngược)
+::: proposition prop:gra-back-arc (Chu trình và cung ngược) {lean="none: phát biểu dùng các cung ngược của một lần tìm kiếm theo chiều sâu, mà thư viện này chưa phát biểu"}
 Một đồ thị có hướng có một chu trình đúng khi một lần tìm kiếm theo chiều sâu trên nó tìm thấy một cung ngược. Điều này đúng với mọi thứ tự của các đỉnh và của các danh sách.
 :::
 

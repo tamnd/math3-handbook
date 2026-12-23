@@ -20,7 +20,7 @@ which is the lower bound. For $x \ge 1$ use $1 + x^2 \le 2x^2$ and $2 / \sqrt{2\
 
 The answer to the first question of @sec:bpth-opening is **Lévy's modulus of continuity theorem**.
 
-::: theorem thm:bpth-levy-modulus (Lévy's modulus of continuity)
+::: theorem thm:bpth-levy-modulus (Lévy's modulus of continuity) {lean="none: Lévy's modulus needs a long dyadic argument on top of the Gaussian tail bounds, which is not in Lean yet"}
 Let $B$ be a Brownian motion. Almost surely
 $$ \lim_{h \downarrow 0} \; \sup_{0 \le t \le 1 - h} \frac{\lvert B_{t+h} - B_t \rvert}{g(h)} = 1 \qquad \text{and} \qquad \lim_{h \downarrow 0} \; \sup_{\substack{0 \le s < t \le 1 \\ t - s \le h}} \frac{\lvert B_t - B_s \rvert}{g(h)} = 1 . $$
 :::

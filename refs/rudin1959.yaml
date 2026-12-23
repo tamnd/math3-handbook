@@ -1,0 +1,12 @@
+key: rudin1959
+type: article
+authors: [Walter Rudin]
+title: Some theorems on Fourier coefficients
+journal: Proceedings of the American Mathematical Society
+volume: 10
+number: 6
+year: 1959
+pages: 855-859
+doi: 10.1090/S0002-9939-1959-0116184-5
+open: true
+note: Contains the sequence of signs whose trigonometric sums stay below a constant times the square root of their length.

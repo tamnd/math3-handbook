@@ -1,7 +1,7 @@
 ---
 title: "Tính Markov mạnh"
 source: content/P4-stochastic-processes/12-continuous-martingales/05-ctm-strong-markov.md
-source_hash: "d4caa87a"
+source_hash: "226e9f59"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Sau một thời điểm cố định $s$, chuyển động Brown bắt đầu l
 
 Trong mục này và hai mục tiếp theo, $B$ là một chuyển động Brown trong $\mathbb{R}^d$ với $B_0 = 0$, nên các tọa độ của nó là các chuyển động Brown thực độc lập. Ta định nghĩa lại nó trên một biến cố không đáng kể để mọi quỹ đạo của nó liên tục. Đặt $\mathcal{F}_t = \sigma(B_u : u \le t)$. Với $x \in \mathbb{R}^d$, quá trình $x + B$ là một chuyển động Brown với điểm xuất phát $x$, và ta viết $\mathbb{P}_x$ và $\mathbb{E}_x$ nếu $B$ có điểm xuất phát $x$.
 
-::: theorem thm:ctm-strong-markov (Tính Markov mạnh)
+::: theorem thm:ctm-strong-markov (Tính Markov mạnh) {lean="none: tính Markov mạnh của chuyển động Brown có một chứng minh dài mà Lean chưa có"}
 Cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$ với $\tau < \infty$ hầu chắc chắn. Khi đó $W_t = B_{\tau + t} - B_\tau$, $t \ge 0$, là một chuyển động Brown với điểm xuất phát $0$, và nó độc lập với $\mathcal{F}_{\tau+}$.
 :::
 
@@ -38,7 +38,7 @@ Cho $g = \sup\{t \le 1 : B_t = 0\}$ với $d = 1$. Khi đó $g < 1$ hầu chắc
 
 Chương 11 chứng minh điều sau với $d = 1$. Hầu chắc chắn tập không điểm $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$ đóng và không bị chặn, nó có độ đo Lebesgue $0$, và $0$ không cô lập trong nó. Chương đó để ngỏ câu hỏi liệu một không điểm khác, tại một thời điểm ngẫu nhiên, có thể cô lập hay không.
 
-::: corollary cor:ctm-zero-set-perfect (Các không điểm không cô lập)
+::: corollary cor:ctm-zero-set-perfect (Các không điểm không cô lập) {lean="none: chứng minh dựa vào tính Markov mạnh của chuyển động Brown, mà Lean chưa có"}
 Cho $d = 1$. Hầu chắc chắn mọi điểm của $\mathcal{Z}$ đều không cô lập trong $\mathcal{Z}$. Vậy hầu chắc chắn $\mathcal{Z}$ không đếm được.
 :::
 

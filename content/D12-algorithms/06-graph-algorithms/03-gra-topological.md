@@ -64,7 +64,7 @@ func (g *Digraph) Kahn() ([]int, bool) {
 }
 ```
 
-::: proposition prop:gra-kahn (Kahn's algorithm is correct)
+::: proposition prop:gra-kahn (Kahn's algorithm is correct) {lean="none: this library has topological orders, but not Kahn's algorithm"}
 @alg:gra-kahn runs in $O(n + m)$ steps. If the graph is acyclic, it outputs all $n$ vertices in a topological order. If the graph has a cycle, no vertex of the cycle is output, and the algorithm reports a cycle.
 :::
 

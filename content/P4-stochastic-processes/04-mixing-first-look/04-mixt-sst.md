@@ -51,7 +51,7 @@ On the cycle let $U$ be a uniform state, drawn at the time $0$ and independent o
 
 Take the top card of a deck of $n$ cards and put it back at a uniformly chosen one of the $n$ places, the top included. This top-to-random shuffle is a chain on the $n!$ orders. Each order can be reached, and each order stays with probability $\frac1n$, so the chain is irreducible and aperiodic. The matrix also has column sums 1: an order can come from exactly $n$ orders, one for each place of its last moved card. So the uniform law is stationary.
 
-::: proposition prop:mixt-top-to-random (The top-to-random shuffle)
+::: proposition prop:mixt-top-to-random (The top-to-random shuffle) {lean="none: the proof needs the mixing bound by a strong stationary time, which is not in Lean yet"}
 Let $B$ be the card that starts at the bottom, and let $\tau$ be one step after the first time that $B$ is on the top. Then $\tau$ is a strong stationary time, with the law of the coupon collector's time for $n$ kinds. Hence
 $$ d(t) \le s(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} \qquad \text{and} \qquad t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil n \log n + n \log \frac1\varepsilon \Big\rceil . $$
 For $n \ge 4$ also $t_{\mathrm{mix}}(\frac14) > n \log n - 2.4 \, n$.

@@ -1,7 +1,7 @@
 ---
 title: "Điều phép chéo hóa không làm được"
 source: content/F5-computability/14-time/06-pnp-relativize.md
-source_hash: "5b17cfe4"
+source_hash: "3dd5f780"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lập luận đường chéo đã tách các tập quyết định được kh�
 
 Một *máy có lời sấm* là một máy Turing có thêm một băng thứ hai, gọi là băng truy vấn, và ba trạng thái nữa $q_?$, $q_{\mathrm{yes}}$ và $q_{\mathrm{no}}$. Mỗi lần chạy có một lời sấm $A \subseteq \{ 0, 1 \}^*$. Từ $q_?$, máy chuyển trong một bước sang $q_{\mathrm{yes}}$ nếu từ trên băng truy vấn thuộc $A$, và sang $q_{\mathrm{no}}$ nếu không. Đây chính là máy có lời sấm của @def:ahier-oracle, với một băng truy vấn thay cho $\mathrm{ask}$. $\mathrm{P}^A$ và $\mathrm{NP}^A$ là P và NP cho các máy có lời sấm với lời sấm $A$.
 
-::: theorem thm:pnp-baker-gill-solovay (Baker, Gill và Solovay; chỉ phát biểu)
+::: theorem thm:pnp-baker-gill-solovay (Baker, Gill và Solovay; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Tồn tại các tập $A$ và $B$ với $\mathrm{P}^A = \mathrm{NP}^A$ và $\mathrm{P}^B \ne \mathrm{NP}^B$ [@baker1975].
 :::
 

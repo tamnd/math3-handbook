@@ -1,18 +1,18 @@
 ---
 title: "Phương pháp ưu tiên"
 source: content/F5-computability/11-turing-degrees/06-tdeg-friedberg-muchnik.md
-source_hash: "d34319f6"
+source_hash: "2d8cbbe1"
 translator: agent
 reviewed_by: ""
 ---
 
 Các tập của Kleene và Post cần $\emptyset'$ ở mỗi bước. Để làm cho $A$ và $B$ là c.e., cách dựng phải quyết định ở mỗi giai đoạn bằng những gì nó đã tính được cho tới lúc đó, và nó không bao giờ được lấy một số ra lại. Friedberg [@friedberg1957] và Muchnik [@muchnik1956] đã tìm ra, một cách độc lập, cách làm điều này.
 
-::: theorem thm:tdeg-friedberg-muchnik (Friedberg và Muchnik)
+::: theorem thm:tdeg-friedberg-muchnik (Friedberg và Muchnik) {lean="none: chứng minh dùng phương pháp ưu tiên, và chứng minh này dài"}
 Có các tập c.e. $A$ và $B$ với $A \not\le_T B$ và $B \not\le_T A$. Vậy $\mathbf{0} < \deg(A) < \mathbf{0}'$, và điều này trả lời bài toán Post.
 :::
 
-::: definition def:tdeg-requirement (Yêu cầu và độ ưu tiên)
+::: definition def:tdeg-requirement (Yêu cầu và độ ưu tiên) {lean="none: thư viện này chưa có các cách dựng theo phương pháp ưu tiên"}
 Các *yêu cầu* là $R_{2e}$: $\chi_A \ne \varphi^B_e$, và $R_{2e + 1}$: $\chi_B \ne \varphi^A_e$, với $e \in \mathbb{N}$. $R_i$ có *độ ưu tiên cao hơn* $R_j$ nếu $i < j$. Trong cách dựng dưới đây, $R_i$ giữ một *nhân chứng* $x_i$, một số mà trên đó nó cố làm cho $\chi \ne \varphi$. Khi $R_i$ hành động, nó ghi lại *sự kiềm giữ* $r_i$, tầm sử dụng của lần chạy của nó. Một yêu cầu *được khởi tạo lại* khi nó mất nhân chứng của mình. Nó *bị tổn thương* khi nó được khởi tạo lại sau khi đã hành động.
 :::
 
@@ -54,7 +54,7 @@ for j := i + 1; j < n; j++ {
 
 Một hành động của $R_i$ giữ nguyên phép tính $\varphi^Y_e(x_i) = 0$: mọi nhân chứng về sau của các yêu cầu thấp hơn đều mới, nên chúng nằm trên $r_i$, và chỉ một yêu cầu cao hơn mới có thể đưa một số nhỏ hơn $r_i$ vào $Y$. Một số đã vào $A$ hoặc $B$ thì ở lại đó, ngay cả khi yêu cầu của nó bị tổn thương. Một cách dựng ưu tiên trong đó mỗi yêu cầu chỉ bị tổn thương hữu hạn lần dùng **tổn thương hữu hạn**, và kết quả tiếp theo cho thấy cách dựng này như vậy.
 
-::: proposition prop:tdeg-finite-injury (Tổn thương hữu hạn)
+::: proposition prop:tdeg-finite-injury (Tổn thương hữu hạn) {lean="none: thư viện này chưa có các cách dựng theo phương pháp ưu tiên"}
 Với mọi $i$, $R_i$ chỉ hành động ở hữu hạn giai đoạn, chỉ được khởi tạo lại ở hữu hạn giai đoạn, và được đáp ứng.
 :::
 

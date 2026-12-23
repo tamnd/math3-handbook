@@ -105,7 +105,7 @@ A [[convex-set|convex set]] is star-shaped with respect to each of its points. S
 
 The proof of the converse differentiates an integral along the segments from $\mathbf{c}$ with respect to the end point, a variable that is not the variable of integration.
 
-::: lemma lem:li-differentiate-under (Differentiation under the integral)
+::: lemma lem:li-differentiate-under (Differentiation under the integral) {lean="none: the proof needs a bound of the partial derivative near each point from its continuity, and it is long"}
 Let $V \subseteq \mathbb{R}^n$ be open and let $\varphi \colon [0, 1] \times V \to \mathbb{R}$ be continuous. Suppose that the partial derivative $\partial \varphi / \partial x_i$ with respect to the $i$-th coordinate of $\mathbf{x} \in V$ exists and is continuous on $[0, 1] \times V$. Then $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ has the partial derivative
 $$ \frac{\partial h}{\partial x_i}(\mathbf{x}) = \int_0^1 \frac{\partial \varphi}{\partial x_i}(t, \mathbf{x}) \, dt , $$ {#eq:li-differentiate-under}
 and this is a continuous function of $\mathbf{x}$ on $V$.
@@ -121,7 +121,7 @@ $$ \Big| \frac{h(\mathbf{x} + s\mathbf{e}_i) - h(\mathbf{x})}{s} - \int_0^1 \psi
 This proves @eq:li-differentiate-under. For the continuity, $\big| \int_0^1 \psi(t, \mathbf{y}) \, dt - \int_0^1 \psi(t, \mathbf{x}) \, dt \big| \le \varepsilon$ for $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$, by the same choice of $\delta$.
 :::
 
-::: theorem thm:poincare-lemma (Closed fields on star-shaped sets)
+::: theorem thm:poincare-lemma (Closed fields on star-shaped sets) {lean="none: the proof needs differentiation under the integral, which this library has not stated yet"}
 Let $U \subseteq \mathbb{R}^n$ be open and star-shaped with respect to $\mathbf{c}$, and let $\mathbf{F} \colon U \to \mathbb{R}^n$ be a closed field. Then $\mathbf{F}$ is conservative, and
 $$ f(\mathbf{x}) = \int_0^1 \mathbf{F}\big( \mathbf{c} + t(\mathbf{x} - \mathbf{c}) \big) \cdot (\mathbf{x} - \mathbf{c}) \, dt $$ {#eq:li-poincare}
 is a potential. It is the line integral of $\mathbf{F}$ along the segment from $\mathbf{c}$ to $\mathbf{x}$.

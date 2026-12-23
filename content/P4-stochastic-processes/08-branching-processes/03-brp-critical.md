@@ -12,7 +12,7 @@ Since $\mathbb{E}[Z_n] = 1$, the mean size of a line that is alive at time $n$ i
 
 The example becomes simple when we look at $1/(1 - f_n(0)) = n + 1$. It grows by 1 in each step. For a general critical law, $1/(1 - f_n(s))$ grows by about $\sigma^2/2$ in each step.
 
-::: lemma lem:brp-iterates (Iterates of a critical law)
+::: lemma lem:brp-iterates (Iterates of a critical law) {lean="none: the proof needs a Taylor estimate of the iterates of the generating function near 1, a long estimate that is not in Lean yet"}
 Let $m = 1$ and $0 < \sigma^2 < \infty$. Then, uniformly in $s \in [0, 1)$,
 $$ \frac1n \Big( \frac{1}{1 - f_n(s)} - \frac{1}{1 - s} \Big) \to \frac{\sigma^2}{2} \qquad (n \to \infty) . $$
 :::
@@ -31,7 +31,7 @@ Let $\varepsilon > 0$. Since $f_j(s) \ge f_j(0) \to q = 1$, there is a $J$ with 
 
 For $s = 0$ the lemma is a theorem of Kolmogorov.
 
-::: theorem thm:brp-kolmogorov-critical (Survival of a critical line)
+::: theorem thm:brp-kolmogorov-critical (Survival of a critical line) {lean="none: the proof rests on the estimate for the iterates of a critical law, which is not in Lean yet"}
 Let $m = 1$ and $0 < \sigma^2 < \infty$. Then
 $$ n \, \mathbb{P}(Z_n > 0) \to \frac{2}{\sigma^2} , \qquad \text{and so} \qquad \frac1n \, \mathbb{E}[Z_n \mid Z_n > 0] \to \frac{\sigma^2}{2} . $$
 :::
@@ -50,7 +50,7 @@ In panel (b) $407$ of the 20 000 simulated lines are alive at $n = 100$. The exa
 
 The lemma holds for all $s$, not only for $s = 0$, so it gives more than the mean. It gives the limit law of the size.
 
-::: proposition prop:brp-yaglom (Yaglom's law)
+::: proposition prop:brp-yaglom (Yaglom's law) {lean="none: the proof rests on the estimate for the iterates of a critical law, which is not in Lean yet"}
 Let $m = 1$ and $0 < \sigma^2 < \infty$. Then for each $x \ge 0$
 $$ \mathbb{P}\Big( \frac{Z_n}{n} > x \;\Big|\; Z_n > 0 \Big) \to e^{-2x/\sigma^2} : $$
 given survival to the time $n$, the scaled size $Z_n/n$ has in the limit the exponential law with the mean $\frac{\sigma^2}{2}$.

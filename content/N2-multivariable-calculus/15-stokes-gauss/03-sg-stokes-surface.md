@@ -12,13 +12,13 @@ A surface cut into four patches, each with its boundary curve, drawn a little in
 
 For the cancellation, the orientations of the patches must fit together. This needs an oriented surface, and a direction on its edge that fits the orientation.
 
-::: definition def:sg-induced-orientation (Induced orientation of the boundary)
+::: definition def:sg-induced-orientation (Induced orientation of the boundary) {lean="none: the definition uses a vector that points into a curved surface, which this library has not defined yet"}
 Let $S$ be a surface with the orientation $\mathbf{n}$, whose edge $\partial S$ is a union of finitely many piecewise $C^1$ closed curves. A direction on these curves is the **induced orientation** if, at each point $\mathbf{p}$ of $\partial S$ where the curve has a velocity $\mathbf{v} \ne \mathbf{0}$, the vector $\mathbf{n}(\mathbf{p}) \times \mathbf{v}$ points into $S$. We write $\partial S$ for the edge with this direction.
 :::
 
 For the $xy$-plane with $\mathbf{n} = \mathbf{e}_3$, the vector $\mathbf{e}_3 \times \mathbf{v} = (-v_2, v_1, 0)$ is $\mathbf{v}$ turned by a quarter turn counterclockwise, so the definition is @def:positively-oriented-boundary. For a patch on a rectangle with $\mathbf{n} = \mathbf{N}/\lVert \mathbf{N} \rVert$, the induced orientation is the direction of the boundary curve of @sec:sg-stokes-patch. In words: walk along $\partial S$ with your head in the direction of $\mathbf{n}$, and the surface is on your left. If we change $\mathbf{n}$ to $-\mathbf{n}$, the direction of $\partial S$ changes too, and both sides of Stokes's formula change their sign.
 
-::: theorem thm:stokes-surface (Stokes's theorem)
+::: theorem thm:stokes-surface (Stokes's theorem) {lean="none: the statement uses surfaces made of several patches and the induced orientation, which this library has not defined yet"}
 Let $S$ be a compact oriented surface, made of finitely many regular patches of class $C^2$ that meet only along their edges, with the orientation $\mathbf{n}$. Let its edge $\partial S$ be a union of finitely many piecewise $C^1$ closed curves, with the induced orientation. Let $\mathbf{F}$ be of class $C^1$ on an open set that contains $S$. Then
 $$ \oint_{\partial S} \mathbf{F} \cdot d\mathbf{r} = \iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} . $$ {#eq:sg-stokes}
 :::

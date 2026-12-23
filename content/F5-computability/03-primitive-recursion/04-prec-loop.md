@@ -63,7 +63,7 @@ Left, the LOOP program FactL, of depth $3$. Before pass $y$ of the outer loop, $
 
 ## LOOP computes the primitive recursive functions
 
-::: theorem thm:prec-loop (LOOP programs and primitive recursion)
+::: theorem thm:prec-loop (LOOP programs and primitive recursion) {lean="none: this library has no LOOP programs yet"}
 A function $f \colon \mathbb{N}^k \to \mathbb{N}$ is primitive recursive if and only if some LOOP program computes it.
 :::
 

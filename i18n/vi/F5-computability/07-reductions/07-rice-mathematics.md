@@ -1,7 +1,7 @@
 ---
 title: Các bài toán không quyết định được trong toán học
 source: content/F5-computability/07-reductions/07-rice-mathematics.md
-source_hash: "d203dcaf"
+source_hash: "5abfc991"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ là khả tử: $B A B B A B = 0$, và không có tích nào ngắn hơn bằng 
 Các tích $B$, $B A$, $B A B$, cho đến $B A B B A B$, mỗi bước thêm một thừa số ở bên phải. Hạng của tích giảm từ $2$ xuống $1$ rồi xuống $0$. Mỗi ma trận được vẽ thành một lưới các phần tử của nó, với các số không để trống.
 :::
 
-::: theorem thm:rice-mortality (Paterson; chỉ phát biểu)
+::: theorem thm:rice-mortality (Paterson; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Không có thuật toán nào quyết định được, với mỗi tập hữu hạn các ma trận $3 \times 3$ có phần tử nguyên, tập đó có khả tử hay không.
 :::
 

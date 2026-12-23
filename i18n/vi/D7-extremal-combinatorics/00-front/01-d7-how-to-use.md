@@ -1,33 +1,33 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D7-extremal-combinatorics/00-front/01-d7-how-to-use.md
-source_hash: "3620193d"
+source_hash: "a70630d7"
 translator: agent
 reviewed_by: ""
 ---
 
 Một đồ thị có 10 đỉnh và không có tam giác thì có nhiều nhất bao nhiêu cạnh? Câu trả lời là 25, và chỉ một đồ thị có nhiều cạnh như vậy: hai nhóm, mỗi nhóm 5 đỉnh, có mọi cạnh giữa hai nhóm và không có cạnh nào bên trong mỗi nhóm. Mantel đã chứng minh điều này năm 1907, và chứng minh chỉ dài vài dòng.
 
-Bây giờ hãy hỏi về mọi đồ thị không có tam giác, không chỉ về đồ thị lớn nhất. Trên 7 đỉnh có nhãn có $2^{21} = 2\,097\,152$ đồ thị, và $133\,501$ đồ thị trong số đó không có tam giác. Trong số này, $103\,237$ đồ thị là hai phía, tức là khoảng 77 trên 100. Với 100 đỉnh, không ai lập được một danh sách như vậy. Ở đó đồ thị lớn nhất không có tam giác có 2500 cạnh, và mỗi đồ thị trong số $2^{2500}$ đồ thị con của nó cũng không có tam giác. Có nhiều hơn thế nhiều không? Phần lớn các đồ thị đó có còn giống đồ thị lớn nhất không?
+Bây giờ hãy hỏi về mọi đồ thị không có tam giác, không chỉ về đồ thị lớn nhất. Trên 7 đỉnh có nhãn có $2^{21} = 2\,097\,152$ đồ thị, và $133\,501$ đồ thị trong số đó không có tam giác. Trong số này, $103\,237$ đồ thị là hai phía, tức là khoảng 77 trên 100. Với 100 đỉnh, không ai lập được một danh sách như vậy. Ở đó đồ thị lớn nhất không có tam giác có 2500 cạnh, và mỗi đồ thị trong số $2^{2500}$ đồ thị con của nó cũng không có tam giác. Số đồ thị không có tam giác có lớn hơn con số đó nhiều không? Phần lớn các đồ thị đó có còn giống đồ thị lớn nhất không?
 
-Cuốn sách này chứng minh câu trả lời cho $n$ lớn. Số đồ thị không có tam giác trên $n$ đỉnh là $2^{n^2/4 + o(n^2)}$. Hầu hết các đồ thị đó trở thành đồ thị hai phía sau khi ta xóa một ít cạnh. Chứng minh đặt tất cả các đồ thị này vào các container, tức là các “hộp chứa”. Số container là ít so với số đồ thị, và mỗi container có ít tam giác. Định lý tìm ra chúng đúng với mọi đồ thị cấm có hai cạnh gặp nhau. Đó là định lý container cho siêu đồ thị, cột mốc của cuốn sách này. Balogh, Morris và Samotij đã tìm ra định lý này, và Saxton và Thomason cũng vậy. @fig:d7-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
+Cuốn sách này chứng minh câu trả lời cho $n$ lớn. Số đồ thị không có tam giác trên $n$ đỉnh là $2^{n^2/4 + o(n^2)}$. Hầu hết các đồ thị đó trở thành đồ thị hai phía sau khi ta xóa một ít cạnh. Chứng minh đặt tất cả các đồ thị này vào các container, tức là các “hộp chứa”. Số container rất nhỏ so với số đồ thị, và mỗi container có ít tam giác. Định lý cho ta các container này đúng với mọi đồ thị bị cấm có hai cạnh chung một đỉnh. Đó là định lý container cho siêu đồ thị, cột mốc của cuốn sách này. Balogh, Morris và Samotij đã tìm ra định lý này, và Saxton và Thomason cũng vậy. @fig:d7-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:d7-chapter-graph {fig=d7-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 12, có ô tô màu, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng hoặc nêu tên chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ những mũi tên không được cho bởi một đường đi khác theo các mũi tên. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Chương 12, được tô nền, chứa cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng hoặc nêu tên chương thứ nhất. Điều này cũng đúng với các chương mà từ đó có một đường đi theo các mũi tên tới nó. Hình chỉ vẽ các mũi tên mà không dãy mũi tên nào khác cho được. Một chương thường chỉ cần vài mục của một chương trước, và các lộ trình đọc dưới đây có tính đến điều này.
 :::
 
 ## Vì sao nên đọc
 
 Một bài toán cực trị hỏi một đối tượng có thể lớn đến đâu nếu nó tránh một mẫu. Đối tượng đó có thể là một đồ thị không có tam giác, một họ tập hợp trong đó hai tập bất kỳ đều giao nhau, hoặc một tập các số không có ba số hạng lập thành cấp số cộng. Một câu trả lời tốt có bốn phần: một cận, một ví dụ đạt cận đó, tính duy nhất của ví dụ, và cấu trúc của mọi đối tượng ở gần cận.
 
-Các bài toán này dễ phát biểu. Các phương pháp giải chúng đến từ nhiều lĩnh vực. Một cận có thể đến từ số chiều của một không gian vectơ, từ bậc của một đa thức, từ entropy của một tập ngẫu nhiên, hoặc từ một bài toán quy hoạch nửa xác định mà máy tính giải. Bổ đề chính quy nói rằng mỗi đồ thị lớn trông giống một đồ thị ngẫu nhiên giữa một số ít nhóm đỉnh. Các nhà khoa học máy tính dùng nó để kiểm tra một đồ thị khổng lồ bằng một ít câu hỏi. Các nhà lý thuyết số dùng nó để tìm các cấp số cộng.
+Các bài toán này dễ phát biểu. Các phương pháp giải chúng đến từ nhiều lĩnh vực. Một cận có thể đến từ số chiều của một không gian vectơ, từ bậc của một đa thức, từ entropy của một tập ngẫu nhiên, hoặc từ một bài toán quy hoạch nửa xác định mà máy tính giải. Bổ đề chính quy nói rằng mỗi đồ thị lớn trông giống một đồ thị ngẫu nhiên giữa các nhóm đỉnh, với số nhóm bị chặn. Các nhà khoa học máy tính dùng nó để kiểm tra một đồ thị khổng lồ bằng một ít câu hỏi. Các nhà lý thuyết số dùng nó để tìm các cấp số cộng.
 
 Khi học xong cuốn sách, bạn có thể:
 
 - chứng minh tính ổn định cho một bài toán Turán, và dùng nó để tìm đúng đồ thị cực trị;
 - tìm số cạnh lớn nhất khi không có một đồ thị cho trước $H$, sai khác $o(n^2)$, và nói những gì đã biết nếu $H$ là đồ thị hai phía;
 - phát biểu và chứng minh bổ đề chính quy Szemerédi, và dùng nó cùng một bổ đề đếm và một bổ đề xóa bỏ;
-- chặn một họ các tập hữu hạn bằng các xích, bằng phép dịch và bằng bóng của họ;
+- chặn kích thước của một họ tập hữu hạn bằng các xích, bằng phép dịch và bằng các bóng;
 - biến một quy tắc về các tập hợp thành một phát biểu về vectơ hoặc về đa thức, và đọc ra một cận từ đó;
 - viết một bài toán về mật độ thành một bài toán quy hoạch nửa xác định, và kiểm tra chứng chỉ mà nó đưa ra;
 - đi từ một dãy đồ thị tới giới hạn của nó, và đi ngược lại bằng cách lấy mẫu;
@@ -35,7 +35,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất của chương trình sau đại học đã học xong D4 Phương pháp xác suất. Người lớn tự học ở nhà cũng dùng được sách, vì mỗi bài tập có lời giải hoặc gợi ý. D8 Tổ hợp cộng tính, D10 Lý thuyết đồ thị cấu trúc, D17 Lý thuyết Ramsey, D18 Đồ thị ngẫu nhiên, D19 Thiết kế và phân rã, và D23 Hình học liên thuộc và phương pháp đa thức bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong D4 Phương pháp xác suất. Người lớn tự học ở nhà cũng dùng được sách, vì mỗi bài tập có lời giải hoặc gợi ý. D8 Tổ hợp cộng tính, D10 Lý thuyết đồ thị cấu trúc, D17 Lý thuyết Ramsey, D18 Đồ thị ngẫu nhiên, D19 Thiết kế và phân rã, và D23 Hình học liên thuộc và phương pháp đa thức bắt đầu từ cuốn sách này.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
@@ -65,13 +65,13 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ khác hoặc cần cả một cuốn sách riêng. Các cận dưới của Gowers cho bổ đề chính quy và đường cong của Razborov cho tam giác là hai trong số đó. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó, và không chứng minh nào của cuốn sách này dùng chúng.
 
-Tổ hợp cực trị tiến rất nhanh, và một số câu trả lời còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo chưa phản biện được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
+Tổ hợp cực trị tiến rất nhanh, và một số câu trả lời còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo chưa được bình duyệt được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
 
 ## Cách đọc
 
 Hãy tính các trường hợp nhỏ trước. Hãy vẽ các đồ thị trên 5 đỉnh, hoặc viết ra các tập con của một tập bốn phần tử. Nhiều chứng minh trong cuốn sách này bắt đầu từ một danh sách như vậy. Hãy đặt ba câu hỏi cho mỗi cận.
 
-Thứ nhất, ví dụ nào đạt được nó? Nếu có một ví dụ, hãy xem từng bước của chứng minh và tìm hiểu vì sao ở đó bước ấy là một đẳng thức. Nếu không có, hãy tìm bước làm mất đi một phần.
+Thứ nhất, ví dụ nào đạt được nó? Nếu có một ví dụ, hãy xem từng bước của chứng minh và tìm hiểu vì sao với ví dụ đó bước ấy trở thành đẳng thức. Nếu không có, hãy tìm bước làm cận yếu đi.
 
 Thứ hai, các đối tượng ở gần cận trông như thế nào? Nếu tất cả đều giống ví dụ tốt nhất, bài toán là ổn định, và tính ổn định thường cho câu trả lời chính xác.
 
@@ -87,13 +87,13 @@ Một vài đối tượng trở lại trong nhiều chương. Hãy thử mỗi 
 
 ## Ký hiệu
 
-$G$ là đồ thị mà ta nghiên cứu, có $n$ đỉnh và $m$ cạnh, và $H$ là đồ thị bị cấm. $v(H)$ và $e(H)$ là số đỉnh và số cạnh của nó. “Không có $H$” nghĩa là không có đồ thị con nào đẳng cấu với $H$, và đồ thị con này không cần là đồ thị con cảm sinh. $\operatorname{ex}(n, H)$ là số cạnh lớn nhất của một đồ thị trên $n$ đỉnh không có $H$. $T_r(n)$ là đồ thị Turán có $r$ phần, và $t_r(n)$ là số cạnh của nó. $\pi(H)$ là mật độ Turán. Các chữ này giống như trong D3.
+Chữ $G$ chỉ đồ thị mà ta nghiên cứu, có $n$ đỉnh và $m$ cạnh, và $H$ là đồ thị bị cấm. Các số $v(H)$ và $e(H)$ là số đỉnh và số cạnh của nó. “Không có $H$” nghĩa là không có đồ thị con nào đẳng cấu với $H$, và đồ thị con này không cần là đồ thị con cảm sinh. Số $\operatorname{ex}(n, H)$ là số cạnh lớn nhất của một đồ thị trên $n$ đỉnh không có $H$. Đồ thị $T_r(n)$ là đồ thị Turán có $r$ phần, và $t_r(n)$ là số cạnh của nó. Số $\pi(H)$ là mật độ Turán. Các chữ này giống như trong D3.
 
-Một siêu đồ thị là $\mathcal{H}$, và nó là $k$-đều nếu mỗi cạnh có $k$ đỉnh. $[n]$ là tập $\{1, \ldots, n\}$, và $\binom{[n]}{k}$ là họ các tập con có kích thước $k$ của nó. Một họ $\mathcal{F}$ là một tập các tập hữu hạn, nên không tập nào xuất hiện hai lần trong nó.
+Một siêu đồ thị là $\mathcal{H}$, và nó là $k$-đều nếu mỗi cạnh có $k$ đỉnh. Tập $[n]$ là $\{1, \ldots, n\}$, và $\binom{[n]}{k}$ là họ các tập con có kích thước $k$ của nó. Một họ $\mathcal{F}$ là một tập các tập hữu hạn, nên không tập nào xuất hiện hai lần trong nó.
 
-$d(A, B)$ là mật độ của các cạnh giữa hai tập đỉnh, và $d(v)$ là bậc của một đỉnh. $\delta(G)$ là bậc nhỏ nhất của $G$. Một số nhỏ $\delta$ không có đối số là một tham số đi cùng $\varepsilon$. $W$ là một graphon, và $t(H, W)$ là mật độ của $H$ trong nó.
+Số $d(A, B)$ là mật độ của các cạnh giữa hai tập đỉnh, và $d(v)$ là bậc của một đỉnh. Số $\delta(G)$ là bậc nhỏ nhất của $G$. Một số nhỏ $\delta$ không có đối số là một tham số đi cùng $\varepsilon$. Hàm $W$ là một graphon, và $t(H, W)$ là mật độ của $H$ trong nó.
 
-$\log$ là lôgarit tự nhiên, và $\log_2$ có cơ số 2. $f = o(g)$ nói rằng $f/g$ tiến tới 0 khi $n \to \infty$. $f = O(g)$ nói rằng $|f| \le C g$ với một hằng số $C$.
+Ký hiệu $\log$ là lôgarit tự nhiên, và $\log_2$ có cơ số 2. Ký hiệu $f = o(g)$ nói rằng $f/g$ tiến tới 0 khi $n \to \infty$. Ký hiệu $f = O(g)$ nói rằng $|f| \le C g$ với một hằng số $C$.
 
 Một tham chiếu như “D3, Mục 8.2” chỉ tới một mục của D3.
 
@@ -101,9 +101,9 @@ Một tham chiếu như “D3, Mục 8.2” chỉ tới một mục của D3.
 
 Phần I, Chương 1 đến 3, nói về các bài toán Turán cho đồ thị. Chương 1 nghiên cứu các đồ thị ở gần cận của định lý Turán. Chương 2 tìm số hạng đầu của $\operatorname{ex}(n, H)$ cho mọi đồ thị $H$ không phải là đồ thị hai phía. Chương 3 nói về các đồ thị hai phía $H$, khi đó cấp tăng thường chưa được biết.
 
-Phần II, Chương 4 và 5, có bổ đề chính quy Szemerédi và các ứng dụng của nó. Chương 4 chia các đỉnh của một đồ thị thành các nhóm mà giữa chúng các cạnh gần như ngẫu nhiên. Chương 5 đếm các đồ thị con trong một phân hoạch như vậy. Chương chứng minh rằng một đồ thị có ít tam giác sẽ mất hết tam giác khi ta xóa một ít cạnh, và từ đó suy ra định lý Roth.
+Phần II, Chương 4 và 5, có bổ đề chính quy Szemerédi và các ứng dụng của nó. Chương 4 chia các đỉnh của một đồ thị thành các nhóm mà giữa chúng các cạnh gần như ngẫu nhiên. Chương 5 đếm các đồ thị con trong một phân hoạch như vậy. Chương chứng minh rằng với một đồ thị có ít tam giác, ta có thể xóa một ít cạnh để không còn tam giác nào, và từ đó suy ra định lý Roth.
 
-Phần III, Chương 6 đến 9, nói về các họ tập hợp. Chương 6 có các định lý cổ điển của Sperner, của Erdős, Ko và Rado, và của Kruskal và Katona. Chương 7 tìm các hoa hướng dương và nghiên cứu các họ đóng với phép hợp. Chương 8 và 9 chặn một họ bằng số chiều của một không gian vectơ hoặc đa thức.
+Phần III, Chương 6 đến 9, nói về các họ tập hợp. Chương 6 có các định lý cổ điển của Sperner, của Erdős, Ko và Rado, và của Kruskal và Katona. Chương 7 tìm các hoa hướng dương và nghiên cứu các họ đóng với phép hợp. Chương 8 và 9 chặn kích thước của một họ bằng số chiều của một không gian vectơ hoặc đa thức.
 
 Phần IV, Chương 10 đến 12, làm việc với mọi đồ thị lớn cùng một lúc. Chương 10 tìm các bất đẳng thức giữa các mật độ, với sự giúp đỡ của máy tính. Chương 11 dựng một không gian trong đó một dãy đồ thị có giới hạn. Chương 12 chứng minh định lý container và dùng nó để đếm.
 
@@ -115,5 +115,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 4 và 5. Tiếp theo là Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
 - Lộ trình tới D23 Hình học liên thuộc và phương pháp đa thức: Chương 3, 8 và 9.
 - Đồ thị dày: Chương 1, 2, 4, 5, 10 và 11.
-- Các hệ tập hợp: Chương 6 đến 9.
+- Các hệ tập: Chương 6 đến 9.
 - Một khóa học một học kỳ gồm hai nửa. Nửa thứ nhất là Mục 1.1 đến 1.5, 2.1 đến 2.4, 3.1 đến 3.4, 4.1 đến 4.4 và 5.1 đến 5.5. Tiếp theo là Mục 6.1 đến 6.7, 8.1 đến 8.5, 9.1, 9.4, 9.5 và 12.1 đến 12.6. Khóa học kết thúc bằng cột mốc và các ứng dụng đầu tiên của nó.

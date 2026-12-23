@@ -58,7 +58,7 @@ for len(M) < k {
 
 ## Bảo đảm
 
-::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii) {lean="none: Mathlib has no model of the k-means++ seeding as a random sequence of centres, over which the proof runs its induction; lem:kmc-uncovered-cluster is stated for one step"}
+::: theorem thm:kmc-plusplus (Arthur và Vassilvitskii) {lean="none: Mathlib không có mô hình của khởi tạo k-means++ như một dãy ngẫu nhiên các tâm, trên đó chứng minh chạy phép quy nạp; lem:kmc-uncovered-cluster được phát biểu cho một bước"}
 Cho $M$ là $k$ tâm của phép khởi tạo k-means++. Khi đó
 $$ E \, \varphi(M) \le 8 (\ln k + 2) \, W_k . $$
 :::

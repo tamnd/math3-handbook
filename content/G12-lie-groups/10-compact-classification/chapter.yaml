@@ -1,0 +1,5 @@
+title: The classification of compact Lie groups
+budget: 38
+concepts: [compact-real-form, compact-root-datum, dual-root-datum-compact, simple-compact-group, octonions]
+figures: [g12-ccls-opening, g12-ccls-lattices, g12-ccls-structure, g12-ccls-loop, g12-ccls-compact-form, g12-ccls-dual, g12-ccls-table, g12-ccls-fano, g12-ccls-g2]
+sources: [killing1888, cartan1894, cartan1914, weyl1925, stiefel1941, dynkin1947, chevalley1955c, borel1961, serre1966, humphreys1972, freudenthal1985, broeckertomdieck1985, baez2002, hall2015, knapp2023, mathlib2026]

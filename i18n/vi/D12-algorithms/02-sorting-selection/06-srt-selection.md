@@ -1,7 +1,7 @@
 ---
 title: "Bài toán chọn"
 source: content/D12-algorithms/02-sorting-selection/06-srt-selection.md
-source_hash: "890a36c6"
+source_hash: "dec5b06c"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ func MinMax(a []int) (lo, hi, c int) {
 }
 ```
 
-::: proposition prop:srt-min-max (Giá trị nhỏ nhất và giá trị lớn nhất)
+::: proposition prop:srt-min-max (Giá trị nhỏ nhất và giá trị lớn nhất) {lean="none: cận dưới là một lập luận đối thủ trên các phép so sánh của một thuật toán, mà thư viện này chưa có mô hình cho các thuật toán như vậy"}
 Có thể tìm cùng lúc giá trị nhỏ nhất và giá trị lớn nhất của $n \ge 2$ khóa với $\lceil 3n/2 \rceil - 2$ phép so sánh, và không phương pháp so sánh nào làm được việc đó với ít phép so sánh hơn trong trường hợp xấu nhất.
 :::
 
@@ -94,7 +94,7 @@ func RandomizedSelect(a []int, k int, rnd *rand.Rand) (int, int) {
 }
 ```
 
-::: theorem thm:srt-randomized-select (Chọn ngẫu nhiên hóa là tuyến tính khi lấy trung bình)
+::: theorem thm:srt-randomized-select (Chọn ngẫu nhiên hóa là tuyến tính khi lấy trung bình) {lean="none: chứng minh cần một cận cho chi phí kỳ vọng của một phép đệ quy với chốt ngẫu nhiên, và chứng minh này dài"}
 Với mọi đầu vào gồm $n$ khóa và mọi hạng $k$, @alg:srt-randomized-select thực hiện ít hơn $8n$ phép so sánh theo kỳ vọng.
 :::
 
@@ -173,7 +173,7 @@ Trong @fig:srt-median-of-medians, các nhóm đứng thành cột, mỗi cột �
 Bốn mươi lăm khóa trong chín nhóm năm khóa. Mỗi cột là một nhóm đã sắp xếp, và các cột theo thứ tự các trung vị của chúng, tạo thành hàng giữa. Trung vị của các trung vị $x$ nằm ở chính giữa. Các khóa của khối dưới bên trái không lớn hơn $x$, và các khóa của khối trên bên phải không nhỏ hơn $x$.
 :::
 
-::: theorem thm:srt-linear-select (Chọn trong thời gian tuyến tính)
+::: theorem thm:srt-linear-select (Chọn trong thời gian tuyến tính) {lean="none: thư viện này chưa phát biểu thuật toán trung vị của các trung vị như một chương trình có đếm số phép so sánh"}
 @alg:srt-select trả về khóa hạng $k$, và nó thực hiện $O(n)$ phép so sánh trong trường hợp xấu nhất.
 :::
 

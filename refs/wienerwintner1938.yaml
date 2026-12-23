@@ -1,0 +1,12 @@
+key: wienerwintner1938
+type: article
+authors: [Norbert Wiener, Aurel Wintner]
+title: Fourier-Stieltjes Transforms and Singular Infinite Convolutions
+journal: American Journal of Mathematics
+volume: 60
+number: 3
+year: 1938
+pages: 513-522
+doi: 10.2307/2371591
+open: false
+note: Constructs singular measures whose Fourier-Stieltjes coefficients tend to 0.

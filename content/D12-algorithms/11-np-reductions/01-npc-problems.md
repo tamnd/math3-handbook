@@ -52,7 +52,7 @@ Two encodings $e$ and $e'$ of $I$ are polynomially related if there are algorith
 
 The adjacency matrix and the list of edges are polynomially related. From the matrix, a loop over the $n^2$ entries writes the list. From the list, a loop over the edges fills the matrix, in $O(n^2 + m \log n)$ steps. Binary and unary are not polynomially related, since the unary code of $t$ has length $t$, exponential in the length of the binary code.
 
-::: proposition prop:npc-encodings (Encodings do not change polynomial time)
+::: proposition prop:npc-encodings (Encodings do not change polynomial time) {lean="none: the proof composes two machines, and Mathlib has no composition of machines with several stacks"}
 Let $e$ and $e'$ be polynomially related encodings of $I$. If an algorithm decides the problem under $e'$ in polynomial time, then an algorithm decides it under $e$ in polynomial time.
 :::
 

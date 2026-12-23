@@ -4,7 +4,7 @@ title: Optional stopping
 
 In discrete time a martingale stopped at two bounded stopping times is still a martingale (@thm:mart-optional-stopping). The approximation of @lem:ctm-dyadic carries this over.
 
-::: theorem thm:ctm-optional-stopping (Optional stopping)
+::: theorem thm:ctm-optional-stopping (Optional stopping) {lean="none: the proof needs the limit of the dyadic stopping times and uniform integrability, a long argument that is not in Lean yet"}
 Let $M$ be a martingale, let all its paths be right-continuous, and let $\sigma \le \tau \le N$ be stopping times for $(\mathcal{F}_{t+})$ with a constant $N$. Then $M_\sigma$ and $M_\tau$ are integrable, and $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ almost surely. If $\sigma$ is a stopping time for $(\mathcal{F}_t)$, then also $\mathbb{E}[M_\tau \mid \mathcal{F}_\sigma] = M_\sigma$ almost surely.
 :::
 
@@ -16,7 +16,7 @@ So $(M_{\tau_n})$ and $(M_{\sigma_n})$ are uniformly integrable by @prop:mconv-c
 
 The bound $N$ cannot go. For $\tau = \inf\{t : B_t = 1\}$ we have $B_\tau = 1$, but $\mathbb{E}[B_0] = 0$. The next corollary is the form that we use most.
 
-::: corollary cor:ctm-unbounded (A stopping time without a bound)
+::: corollary cor:ctm-unbounded (A stopping time without a bound) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 Let $M$ be a martingale, let all its paths be right-continuous, and let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$. Then $\mathbb{E}[M_{\tau \wedge t}] = \mathbb{E}[M_0]$ for all $t \ge 0$. If $\tau < \infty$ almost surely and the family $(M_{\tau \wedge t})_{t \ge 0}$ is uniformly integrable, for example bounded, then $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$.
 :::
 
@@ -28,7 +28,7 @@ Use the theorem for $0 \le \tau \wedge t \le t$. As $t \to \infty$, almost surel
 
 For $\mu = 0$ the martingale $B_t$ gives the exit probability, and $B_t^2 - t$ gives the mean time (@prop:brown-exit). With a drift the exponential martingale takes the first task, and $B_t$ the second.
 
-::: proposition prop:ctm-wald (Exit of Brownian motion with drift)
+::: proposition prop:ctm-wald (Exit of Brownian motion with drift) {lean="none: the proof rests on optional stopping in continuous time, which is not in Lean yet"}
 Let $a, b > 0$ and $\mu \ne 0$, and let $X$ and $\tau$ be as in @eq:ctm-opening. Then $\mathbb{E}[\tau] < \infty$, and
 $$ \mathbb{P}(X_\tau = a) = \frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}} , \qquad \mathbb{E}[\tau] = \frac{(a + b) \, \mathbb{P}(X_\tau = a) - b}{\mu} . $$ {#eq:ctm-drift-exit}
 For $\mu \to 0$ the two values tend to $\frac{b}{a+b}$ and $ab$.

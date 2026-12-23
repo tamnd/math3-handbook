@@ -34,7 +34,7 @@ The half graph of Section 4.5 forces irregular pairs. F19 proves that graphs wit
 
 ## P5 Information Theory, P8 High-Dimensional Probability and C4 Optimization
 
-Sections 7.7 and 7.8 used four rules of entropy, and P5 builds the full theory. Section 11.8 named random arrays that do not change when the rows and columns are exchanged. P8 has more of the inequalities that keep random objects near their means. Section 10.5 used semidefinite programs as a source of proofs, and C4 explains how they are solved and why duality gives a certificate.
+Sections 7.7 and 7.8 used four rules of entropy, and P5 builds the full theory. Section 11.8 named random arrays whose distribution does not change when the rows are permuted and the columns are permuted. P8 has more of the inequalities that keep random objects near their means. Section 10.5 used semidefinite programs as a source of proofs, and C4 explains how they are solved and why duality gives a certificate.
 
 ## Other books
 

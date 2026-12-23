@@ -1,14 +1,14 @@
 ---
 title: Miền được cắt thành nhiều mảnh
 source: content/N2-multivariable-calculus/13-green/03-green-pieces.md
-source_hash: "63ef66cd"
+source_hash: "0c0a098b"
 translator: agent
 reviewed_by: ""
 ---
 
 Nhiều miền không phải là miền sơ cấp, nhưng ta có thể cắt chúng thành hữu hạn mảnh sơ cấp. Một miền hình chữ L là hợp của hai hình chữ nhật, và một hình vành khăn là hợp của bốn phần tư.
 
-::: proposition prop:green-pieces (Định lý Green cho một miền được cắt thành nhiều mảnh)
+::: proposition prop:green-pieces (Định lý Green cho một miền được cắt thành nhiều mảnh) {lean="none: chứng minh cần định lý Green cho miền sơ cấp, mà thư viện này chưa phát biểu"}
 Cho $D$ là một tập đóng và bị chặn có biên là hợp của hữu hạn đường cong đóng $C^1$ từng khúc không cắt nhau. Giả sử $D = D_1 \cup \dots \cup D_k$, trong đó mỗi $D_i$ là một miền sơ cấp và hai mảnh gặp nhau nhiều nhất theo hữu hạn đường cong $C^1$ từng khúc nằm trên biên của chúng. Cho $\mathbf{F} = (P, Q)$ thuộc lớp $C^1$ trên một tập mở chứa $D$. Khi đó
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA . $$
 :::

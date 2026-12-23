@@ -1,7 +1,7 @@
 ---
 title: Tính Markov và luật Blumenthal
 source: content/P4-stochastic-processes/11-brownian-paths/02-bpth-blumenthal.md
-source_hash: "e08811c7"
+source_hash: "c789b02e"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $F \subseteq \mathbb{R}^m$ là một tập đóng khác rỗng, và đặt $
 
 Chứng minh dùng tính liên tục phải của các quỹ đạo ở một bước: các số gia sau $s_n$ tiến tới các số gia sau $s$. Tại $s = 0$, tương lai là toàn bộ quỹ đạo, và quá khứ tính đến $0+$ là một phần của nó. Vậy $\mathcal{F}_{0+}$ độc lập với chính nó. Đây là **luật 0-1 Blumenthal** [@blumenthal1957], mà P3 phát biểu không chứng minh (@prop:brown-blumenthal).
 
-::: theorem thm:bpth-blumenthal (Luật 0-1 Blumenthal)
+::: theorem thm:bpth-blumenthal (Luật 0-1 Blumenthal) {lean="none: chứng minh cần tính Markov của chuyển động Brown đối với bộ lọc liên tục phải, mà Lean mới chỉ có cho bộ lọc tự nhiên"}
 Cho $B$ là một chuyển động Brown. Mỗi biến cố trong $\mathcal{F}_{0+}$ có xác suất $0$ hoặc $1$. Mỗi biến ngẫu nhiên nhận giá trị trong $[-\infty, \infty]$ và đo được đối với $\mathcal{F}_{0+}$ thì hầu chắc chắn là hằng số.
 :::
 
@@ -50,7 +50,7 @@ và $\mathbb{P}(A)$ bằng $0$ hoặc $1$. Nếu $X$ đo được đối với $
 
 Để chứng tỏ một biến cố của $\mathcal{F}_{0+}$ xảy ra hầu chắc chắn, chỉ cần chứng tỏ rằng xác suất của nó dương.
 
-::: corollary cor:bpth-zeros-near-zero (Không điểm gần thời điểm 0)
+::: corollary cor:bpth-zeros-near-zero (Không điểm gần thời điểm 0) {lean="none: chứng minh dựa vào luật 0-1 Blumenthal, mà Lean chưa có"}
 Hầu chắc chắn, với mọi $\varepsilon > 0$, quỹ đạo nhận một giá trị dương, một giá trị âm và giá trị $0$ trong $(0, \varepsilon)$. Do đó nó có vô hạn không điểm trong mỗi khoảng $(0, \varepsilon)$.
 :::
 

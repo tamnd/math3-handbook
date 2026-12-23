@@ -1,7 +1,7 @@
 ---
 title: Các mặt ghép từ nhiều mảnh
 source: content/N2-multivariable-calculus/15-stokes-gauss/03-sg-stokes-surface.md
-source_hash: "260e4547"
+source_hash: "5a2f755f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Một mặt được cắt thành bốn mảnh, mỗi mảnh có đường cong 
 
 Để có sự triệt tiêu, các định hướng của các mảnh phải khớp với nhau. Điều này cần một mặt định hướng, và một chiều trên bờ của nó khớp với định hướng đó.
 
-::: definition def:sg-induced-orientation (Định hướng cảm sinh của biên)
+::: definition def:sg-induced-orientation (Định hướng cảm sinh của biên) {lean="none: định nghĩa dùng một vectơ hướng vào trong một mặt cong, mà thư viện này chưa định nghĩa"}
 Cho $S$ là một mặt với định hướng $\mathbf{n}$, có bờ $\partial S$ là hợp của hữu hạn đường cong đóng $C^1$ từng khúc. Một chiều trên các đường cong này là **định hướng cảm sinh** nếu, tại mỗi điểm $\mathbf{p}$ của $\partial S$ mà tại đó đường cong có vận tốc $\mathbf{v} \ne \mathbf{0}$, vectơ $\mathbf{n}(\mathbf{p}) \times \mathbf{v}$ hướng vào trong $S$. Ta viết $\partial S$ cho bờ với chiều này.
 :::
 
 Với mặt phẳng $xy$ và $\mathbf{n} = \mathbf{e}_3$, vectơ $\mathbf{e}_3 \times \mathbf{v} = (-v_2, v_1, 0)$ là $\mathbf{v}$ quay một phần tư vòng ngược chiều kim đồng hồ, nên định nghĩa này là @def:positively-oriented-boundary. Với một mảnh trên một hình chữ nhật và $\mathbf{n} = \mathbf{N}/\lVert \mathbf{N} \rVert$, định hướng cảm sinh là chiều của đường cong biên của @sec:sg-stokes-patch. Nói bằng lời: đi dọc theo $\partial S$ với đầu hướng theo $\mathbf{n}$, thì mặt nằm ở bên trái của bạn. Nếu ta đổi $\mathbf{n}$ thành $-\mathbf{n}$, chiều của $\partial S$ cũng đổi, và cả hai vế của công thức Stokes đổi dấu.
 
-::: theorem thm:stokes-surface (Định lý Stokes)
+::: theorem thm:stokes-surface (Định lý Stokes) {lean="none: phát biểu dùng các mặt ghép từ nhiều mảnh và định hướng cảm sinh, mà thư viện này chưa định nghĩa"}
 Cho $S$ là một mặt định hướng compact, gồm hữu hạn mảnh chính quy thuộc lớp $C^2$ chỉ gặp nhau dọc theo các cạnh của chúng, với định hướng $\mathbf{n}$. Cho bờ $\partial S$ của nó là hợp của hữu hạn đường cong đóng $C^1$ từng khúc, với định hướng cảm sinh. Cho $\mathbf{F}$ thuộc lớp $C^1$ trên một tập mở chứa $S$. Khi đó
 $$ \oint_{\partial S} \mathbf{F} \cdot d\mathbf{r} = \iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S} . $$ {#eq:sg-stokes}
 :::

@@ -8,7 +8,7 @@ Let $\lambda \colon [0, \infty) \to [0, \infty)$ be measurable, with $m(t) = \in
 
 ## Change of time
 
-::: proposition prop:ppp-time-change (Time change)
+::: proposition prop:ppp-time-change (Time change) {lean="none: the proof needs the part of the mapping theorem that says the image points are distinct, which is not in Lean yet"}
 Let $m(\infty) = \lim_{t \to \infty} m(t) \in [0, \infty]$.
 
 1. Let $(M_t)_{t \ge 0}$ be a Poisson process of rate $1$. Then $N_t = M_{m(t)}$ counts, almost surely for all $t$, the points up to $t$ of a nonhomogeneous Poisson process with the rate function $\lambda$.

@@ -13,7 +13,7 @@ The second kind is stronger, since a bad input cannot exist. The two kinds give 
 
 A record of a sequence $a_1, \dots, a_n$ of distinct numbers is an entry $a_k$ that is larger than $a_1, \dots, a_{k-1}$. The entry $a_1$ is always a record. The sequence 3 1 4 5 2 has the records 3, 4 and 5. The count rests on one fact. The entry $a_k$ is a record exactly when it is the largest of the first $k$ entries.
 
-::: theorem thm:amz-records (Records of a random permutation)
+::: theorem thm:amz-records (Records of a random permutation) {lean="none: the proof needs the probability that the k-th entry of a random permutation is a record, which this library has not stated yet"}
 Let $a_1, \dots, a_n$ be a uniform random order of $n$ distinct numbers. The expected number of records is the harmonic number $H_n = 1 + \frac{1}{2} + \dots + \frac{1}{n}$, and so it lies between $\ln(n+1)$ and $1 + \ln n$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/F5-computability/12-kolmogorov-complexity/06-kolm-uses.md
-source_hash: "a465c1d9"
+source_hash: "8849919e"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Máy Pal của Chương 2 tốn $\frac{(n + 1)(n + 2)}{2} + 1$ bước trên m�
 
 Giả sử hai lần chạy có cùng dãy lần qua tại $b$. Trên đầu vào gồm phần bên trái của đầu vào thứ nhất ghép với phần bên phải của đầu vào thứ hai, máy chạy giống lần chạy thứ nhất ở bên trái $b$ và giống lần chạy thứ hai ở bên phải $b$. Đây là bước *cắt và dán*.
 
-::: theorem thm:kolm-palindromes (Xâu đối xứng cần thời gian bậc hai trên một băng)
+::: theorem thm:kolm-palindromes (Xâu đối xứng cần thời gian bậc hai trên một băng) {lean="none: chứng minh dùng các dãy lần qua của máy một băng, và chứng minh này dài"}
 Cho $M$ là một máy Turing một băng (@def:turm-machine) với tập trạng thái $Q$, giống như Pal, dừng trên mọi từ trên $\{ 0, 1 \}$ với $1$ dưới đầu đọc nếu từ đó là xâu đối xứng và $0$ nếu không. Cho $k \ge 1$ với $2^k \ge |Q|$. Có một hằng số $c$ sao cho với mọi $n \ge 1$, một xâu đối xứng nào đó độ dài $4n$ khiến $M$ tốn ít nhất
 $$ \frac{(2n + 1) \bigl( n - 2 \log_2(n + 1) - 2 \log_2(3n + 1) - c \bigr)}{k} $$
 bước.

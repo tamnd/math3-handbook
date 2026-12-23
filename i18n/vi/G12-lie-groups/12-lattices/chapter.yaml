@@ -1,0 +1,9 @@
+title: "Dàn trong nhóm Lie: các ví dụ đầu tiên và tiêu chuẩn compact Mahler"
+budget: 31
+concepts: [lattice-in-lie-group, covolume-lie, siegel-set, space-of-lattices, mahler-criterion]
+figures: [g12-mahl-opening, g12-mahl-heisenberg, g12-mahl-modular, g12-mahl-siegel, g12-mahl-cusp, g12-mahl-shortest, g12-mahl-count, g12-mahl-anisotropic, g12-mahl-dani]
+sources: [hermite1851, minkowski1896, siegel1945b, mahler1946, macbeathrogers1958, borel1960, borelharishchandra1962, mostowtamagawa1962, raghunathan1972, dani1985, margulis1989, margulis1991, cassels1997, einsiedlerkatoklindenstrauss2006, einsiedlerward2011, mathlib2026]
+source: content/G12-lie-groups/12-lattices/chapter.yaml
+source_hash: "e3733455"
+translator: agent
+reviewed_by: ""

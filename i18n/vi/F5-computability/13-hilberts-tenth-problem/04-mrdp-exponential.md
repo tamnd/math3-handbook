@@ -1,7 +1,7 @@
 ---
 title: "Phép lũy thừa là Diophantus"
 source: content/F5-computability/13-hilberts-tenth-problem/04-mrdp-exponential.md
-source_hash: "6f95cb08"
+source_hash: "c19e45d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Các nhân chứng rất lớn. Với $a = 2$ và $k = 2$, `PellWitness` cho $y 
 
 ## Hệ số nhị thức, giai thừa và tích
 
-::: proposition prop:mrdp-binomial (Hệ số nhị thức, giai thừa, tích)
+::: proposition prop:mrdp-binomial (Hệ số nhị thức, giai thừa, tích) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các quan hệ sau là Diophantus: $m = \binom{n}{k}$; $m = x!$; $m = \prod_{k = 1}^{y} (a + b k)$ với $b \ge 1$; và $a \preceq b$, nghĩa là mỗi chữ số nhị phân $1$ của $a$ cũng là một chữ số $1$ của $b$.
 :::
 

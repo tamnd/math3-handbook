@@ -1,0 +1,12 @@
+key: hardy1920
+type: article
+authors: [G. H. Hardy]
+title: Note on a theorem of Hilbert
+journal: Mathematische Zeitschrift
+volume: 6
+number: 3-4
+year: 1920
+pages: 314-317
+doi: 10.1007/BF01199965
+open: false
+note: Proves the inequality for series that is now named after Hardy, with the constant (p/(p-1))^p, and states the integral form.

@@ -47,7 +47,7 @@ Let $X_1, \ldots, X_n$ be independent with $\mathbb{E}[X_i] = 0$, $\mathbb{E}[X_
 $$ |a| \le \lVert S \rVert_{L^p} \le 2K\sqrt{p}\,|a| \quad (p \ge 2) , \qquad (4K)^{2 - 4/p}\,|a| \le \lVert S \rVert_{L^p} \le |a| \quad (0 < p < 2) . $$
 :::
 
-We call this **Khinchin's inequality for sub-Gaussian sums**. For $p \ge 2$ the lower bound is free, and the upper bound comes from the tail of @thm:sgv-hoeffding. For $p < 2$ the upper bound is free. For the lower bound we need that $S$ is not close to 0 most of the time. The reason is that the fourth moment of $S$ is not much larger than the square of the second one.
+We call this **Khinchin's inequality for sub-Gaussian sums**. For $p \ge 2$ the lower bound is free, and the upper bound comes from the tail of @thm:sgv-hoeffding. For $p < 2$ the upper bound is free. For the lower bound we must exclude that $S$ is close to 0 most of the time. The reason is that the fourth moment of $S$ is not much larger than the square of the second one.
 
 ::: proof
 Since the $X_i$ are independent with mean 0 and variance 1, $\mathbb{E}[S^2] = \sum_i a_i^2 = |a|^2$. The norm $\lVert S \rVert_{L^p}$ increases with $p$ by Jensen's inequality. This gives the lower bound for $p \ge 2$ and the upper bound for $p < 2$.

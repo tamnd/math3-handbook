@@ -1,7 +1,7 @@
 ---
 title: "Dãy con và phép gióng hàng"
 source: content/D12-algorithms/08-dynamic-programming/03-dyp-sequences.md
-source_hash: "069e92b4"
+source_hash: "8379aa2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ for j := range a {
 
 Mảng $T$ chứa các lá trên cùng của các chồng bài của @alg:patience-sorting. Mệnh đề dưới đây đọc chúng như một bảng của một quy hoạch động.
 
-::: proposition prop:dyp-lis-patience (Các lá trên cùng là các điểm cuối nhỏ nhất)
+::: proposition prop:dyp-lis-patience (Các lá trên cùng là các điểm cuối nhỏ nhất) {lean="none: thư viện này chưa phát biểu sắp xếp patience"}
 Sau bước $j$ của @alg:dyp-lis, với mỗi $k \le L$, mục $T[k]$ là số hạng cuối nhỏ nhất của một dãy con tăng có độ dài $k$ trong $a_1, \dots, a_j$, và không tồn tại dãy con tăng nào có độ dài $L + 1$. Vậy $T[1] < T[2] < \dots < T[L]$, và đầu ra $L$ là độ dài của một dãy con tăng dài nhất.
 :::
 

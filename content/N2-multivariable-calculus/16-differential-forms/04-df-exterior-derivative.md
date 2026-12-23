@@ -26,7 +26,7 @@ The forms of each degree on $\mathbb{R}^3$, top row, and the functions and field
 
 ## Two rules
 
-::: proposition prop:df-d-product (Product rule)
+::: proposition prop:df-d-product (Product rule) {lean="none: the statement uses the wedge product of forms, which this library has not defined yet"}
 Let $\alpha$ be a $k$-form and $\beta$ an $l$-form of class $C^1$ on $U$. Then
 $$ d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^k \, \alpha \wedge d\beta . $$ {#eq:df-d-product}
 :::
