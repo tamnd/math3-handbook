@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "13848e82"
+source_hash: "eed569bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,9 @@ Cho $\mathbf{p}, \mathbf{q} \in U$ và cho $\boldsymbol{\gamma} \colon [0, 1] \t
 Điểm $\boldsymbol{\gamma}(s^*)$ nằm trong tập mở $U$, nên một quả cầu $B = B(\boldsymbol{\gamma}(s^*), r)$ nằm trong $U$. Vì $\boldsymbol{\gamma}$ liên tục, có $\delta > 0$ với $\boldsymbol{\gamma}(s) \in B$ với mọi $s \in [0, 1]$ thỏa $|s - s^*| < \delta$. Theo định nghĩa của cận trên đúng, có $s_1 \in S$ với $s_1 > s^* - \delta$, nên $\boldsymbol{\gamma}(s_1) \in B$. Bây giờ cho $s \in [0, 1]$ với $|s - s^*| < \delta$. Đi dọc theo một đường gấp khúc từ $\mathbf{p}$ đến $\boldsymbol{\gamma}(s_1)$, rồi dọc theo đoạn thẳng từ $\boldsymbol{\gamma}(s_1)$ đến $\boldsymbol{\gamma}(s)$. Đoạn thẳng nằm trong quả cầu $B$, vì một quả cầu là lồi, và do đó nằm trong $U$. Vậy $s \in S$.
 
 Nếu $s^* < 1$, điều này cho các điểm của $S$ lớn hơn $s^*$, vô lý. Vậy $s^* = 1$, và lập luận với $s = 1$ cho thấy $1 \in S$. Vậy $\mathbf{q} = \boldsymbol{\gamma}(1)$ được nối với $\mathbf{p}$ bởi một đường gấp khúc trong $U$.
+:::
+
+::: lean lem:li-polygonal
 :::
 
 Một trường $\mathbf{F}$ trên $U$ có tích phân đường độc lập với đường đi nếu $\int_{\boldsymbol{\gamma}_1} \mathbf{F} \cdot d\mathbf{r} = \int_{\boldsymbol{\gamma}_2} \mathbf{F} \cdot d\mathbf{r}$ với mọi hai đường cong trơn từng khúc $\boldsymbol{\gamma}_1$ và $\boldsymbol{\gamma}_2$ trong $U$ có cùng điểm đầu và cùng điểm cuối.
@@ -89,6 +92,9 @@ Một trường bảo toàn thuộc lớp $C^1$ là trường đóng.
 
 ::: proof
 Đây là phép tính trước @def:closed-field.
+:::
+
+::: lean prop:li-conservative-closed
 :::
 
 Tên gọi “đóng” đến từ ngôn ngữ của các dạng vi phân, mà N3 sẽ giới thiệu, và không liên quan gì đến tập đóng. Trong $\mathbb{R}^3$, với $\mathbf{F} = (P, Q, R)$, có ba điều kiện: $\partial P / \partial y = \partial Q / \partial x$, $\partial P / \partial z = \partial R / \partial x$ và $\partial Q / \partial z = \partial R / \partial y$.

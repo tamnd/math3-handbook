@@ -25,6 +25,9 @@ Let $G$ be a finite abelian group of order $N$.
 *Part 4.* The map $\chi \mapsto \chi(g)$ is a homomorphism from $\hat G$ to the group of $f$-th roots of unity. Its image is the group of $f'$-th roots of unity for some $f' \mid f$. Then $\chi(g^{f'}) = 1$ for all $\chi$, so $g^{f'} = 1$ by part 2, and $f' = f$. Each value is taken by $N/f$ characters. The product of $1 - \eta T$ over all $f$-th roots of unity $\eta$ is $1 - T^f$.
 :::
 
+::: lean lem:dzet-characters
+:::
+
 A *character modulo $m$* is a character $\chi$ of the group $(\mathbb{Z}/m\mathbb{Z})^{\times}$. We extend it to all integers: $\chi(a)$ is the value at the class of $a$ if $\gcd(a, m) = 1$, and $\chi(a) = 0$ otherwise. By part 1 there are $\varphi(m)$ of them. For example, $\chi_d$ is a character modulo $\lvert d\rvert$ by @thm:qfld-character.
 
 Let $m' \mid m$ and let $\psi$ be a character modulo $m'$. Then $\chi(a) = \psi(a)$ for $\gcd(a, m) = 1$ defines a character modulo $m$. We say that $\chi$ *comes from* $\psi$, and from the modulus $m'$. Since $(\mathbb{Z}/m\mathbb{Z})^{\times}$ maps onto $(\mathbb{Z}/m'\mathbb{Z})^{\times}$, different $\psi$ give different $\chi$. A character $\chi$ comes from $m'$ exactly when $\chi(a) = 1$ for all $a \equiv 1 \pmod{m'}$ that are prime to $m$.
@@ -36,6 +39,9 @@ Suppose that $\chi$ comes from $m_1$ and from $m_2$. Then it comes from $m_0 = \
 ::: definition def:dzet-l-function (Dirichlet L-function)
 The **Dirichlet L-function** of a character $\chi$ modulo $m$ is
 $$ L(s, \chi) = \sum_{a=1}^{\infty} \frac{\chi(a)}{a^s} . $$
+:::
+
+::: lean def:dzet-l-function
 :::
 
 The series converges absolutely for $\operatorname{Re} s > 1$. Since $\chi(ab) = \chi(a)\chi(b)$ for all $a, b$, the proof of the Euler product for $\zeta(s)$ gives there
@@ -74,6 +80,9 @@ $$ L(s, \chi) = L(s, \chi^*)\prod_{p \mid m}(1 - \chi^*(p)p^{-s}) $$
 for $\operatorname{Re} s > 1$, and by the identity theorem for $\operatorname{Re} s > 0$. At $s = 1$ no factor of the finite product is $0$, because $\lvert\chi^*(p)p^{-1}\rvert < 1$.
 :::
 
+::: lean cor:dzet-nonvanishing
+:::
+
 ::: theorem thm:dzet-dirichlet (Dirichlet's theorem on primes in progressions)
 Let $m \geq 1$ and $\gcd(a, m) = 1$. Then there is a constant $C$ with
 $$ \left\lvert \sum_{p \equiv a \, (m)} \frac{1}{p^s} - \frac{1}{\varphi(m)}\log\frac{1}{s - 1} \right\rvert \leq C \qquad \text{for } 1 < s < 2 . $$
@@ -93,6 +102,9 @@ $$ \sum_p\frac{\chi(p)}{p^s} = \ell_\chi(s) + O(1) . $$ {#eq:dzet-log-l}
 *The class of $a$.* By part 3 of @lem:dzet-characters for the element $pa^{-1}$, the sum $\sum_\chi\chi(a)^{-1}\chi(p)$ is $\varphi(m)$ for $p \equiv a \pmod m$, and it is $0$ for all other primes. So
 $$ \sum_{p \equiv a \, (m)}\frac{1}{p^s} = \frac{1}{\varphi(m)}\sum_\chi\chi(a)^{-1}\sum_p\frac{\chi(p)}{p^s} = \frac{1}{\varphi(m)}\log\frac{1}{s-1} + O(1) . $$
 The right side is not bounded for $s \to 1$. A finite sum would be bounded.
+:::
+
+::: lean thm:dzet-dirichlet
 :::
 
 The main term is the same for each class $a$. So no class is preferred, and @fig:dzet-progressions shows this for $m = 20$. That the ratios of the numbers of primes up to $x$ in two classes tend to $1$ is a deeper theorem, proved by de la Vallée Poussin [@vallee1896].

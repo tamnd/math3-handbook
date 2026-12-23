@@ -1,7 +1,7 @@
 ---
 title: "Bộ lọc thông thấp lý tưởng"
 source: content/C6-signal-processing/04-filters/02-fltr-ideal.md
-source_hash: "3aee43ee"
+source_hash: "924907cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: definition def:fltr-ideal (Bộ lọc thông thấp lý tưởng)
 Cho $0 < \omega_c < \pi$. **Bộ lọc thông thấp lý tưởng** với tần số cắt $\omega_c$ là hệ bị chặn trên $\ell^2$ nhân $\hat x$ với hàm $m$ có chu kỳ $2\pi$, trong đó $m(\omega) = 1$ khi $\lvert \omega \rvert \le \omega_c$ và $m(\omega) = 0$ khi $\omega_c < \lvert \omega \rvert \le \pi$.
+:::
+
+::: lean def:fltr-ideal
 :::
 
 Đây là một trong các hệ của @thm:ltis-multiplier. Các mẫu của đáp ứng xung của nó là các hệ số Fourier của $m$:

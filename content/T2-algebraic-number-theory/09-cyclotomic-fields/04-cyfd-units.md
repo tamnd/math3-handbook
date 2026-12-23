@@ -12,6 +12,9 @@ For $p \nmid a$ the quotient $(1 - \zeta^a)/(1 - \zeta)$ is a unit by @eq:cyfd-r
 A **cyclotomic unit** of $\mathbb{Q}(\zeta_p)$ is a product of numbers $\pm\zeta^k$ and of numbers $(1 - \zeta^a)/(1 - \zeta)$ with $p \nmid a$, and of their inverses.
 :::
 
+::: lean def:cyfd-cyclotomic-unit
+:::
+
 ::: example ex:cyfd-units-five (Units for $p = 5$)
 Let $\gamma = \frac{1 + \sqrt5}{2}$. We have $1 + e^{it} = 2\cos\frac t2 \, e^{it/2}$. With $t = \frac{2\pi}{5}$ and $2\cos\frac{\pi}{5} = \gamma$ we get $1 + \zeta_5 = \gamma e^{i\pi/5}$. Also $e^{i\pi/5} = -e^{6\pi i/5} = -\zeta_5^3$. So
 $$ 1 + \zeta_5 = -\zeta_5^3 \, \gamma . $$ {#eq:cyfd-one-plus-zeta}

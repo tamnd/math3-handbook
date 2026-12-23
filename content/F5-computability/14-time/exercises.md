@@ -76,3 +76,6 @@ Use the Go package `examples/F5/time`.
 ::: exercise exr:pnp-lean {level=2 lean=true}
 In Mathlib, show that the identity on `Bool` is computable in polynomial time with `Turing.idComputableInPolyTime`, and that its time bound is the constant polynomial $1$.
 :::
+
+::: lean exr:pnp-lean
+:::

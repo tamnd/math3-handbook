@@ -1,7 +1,7 @@
 ---
 title: Tập quyết định được
 source: content/F5-computability/01-register-machines/06-rgm-decidable.md
-source_hash: "325009f5"
+source_hash: "4b1994c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nhắc lại từ F1 rằng hàm chỉ thị $\chi_A$ của một tập con $A$ 
 
 ::: definition def:rgm-decidable (Tập quyết định được)
 Một tập con $A$ của $\mathbb{N}^k$ là một **tập quyết định được** khi hàm chỉ thị $\chi_A \colon \mathbb{N}^k \to \mathbb{N}$ của nó là tính được. Một tính chất của $k$ số là một vị từ quyết định được khi tập các bộ có tính chất đó là quyết định được.
+:::
+
+::: lean def:rgm-decidable
 :::
 
 Vậy $A$ là quyết định được khi có một chương trình dừng trên mọi đầu vào $x$, với $1$ trong $R_0$ khi $x \in A$ và $0$ khi $x \notin A$. Một chương trình như vậy quyết định $A$. Các tập quyết định được cũng được gọi là các tập tính được hay các tập đệ quy.

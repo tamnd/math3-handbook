@@ -13,6 +13,9 @@ Let $A = [a]$, $B = [b]$, $C = [c]$ and $D = [d]$ be points of a line, with $A$,
 $$(A, B; C, D) = \frac{|c\, a|\, |d\, b|}{|c\, b|\, |d\, a|}.$$
 :::
 
+::: lean def:pmap-cross-ratio
+:::
+
 ::: lemma lem:pmap-cross-ratio-coordinates (The cross ratio in a coordinate)
 The cross ratio does not depend on the vectors $a, b, c, d$ or on the basis of $W$. If a point of $L$ is $[t : 1]$ with $t \in F$, or $\infty = [1 : 0]$, then
 $$(A, B; C, D) = \frac{(c - a)(d - b)}{(c - b)(d - a)},$$
@@ -21,6 +24,9 @@ where the factors that contain $\infty$ are left out.
 
 ::: proof
 Each of $a$, $b$, $c$, $d$ occurs once in the numerator and once in the denominator. So a factor $\lambda \ne 0$ on one vector cancels. A change of basis with matrix $M$ multiplies each $|x\, y|$ by $\det M$, and these factors cancel too. For $x = (s, 1)$ and $y = (t, 1)$ we get $|x\, y| = s - t$, which gives the formula. If $a = (1, 0)$, then $|c\, a| = |d\, a| = -1$, and these two factors cancel. The other cases are the same.
+:::
+
+::: lean lem:pmap-cross-ratio-coordinates
 :::
 
 With $A = \infty$, $B = 0$ and $C = 1$, the formula gives $(\infty, 0; 1, d) = d$. So the cross ratio is the coordinate of $D$ in the coordinate system that puts $A$, $B$, $C$ at $\infty$, $0$, $1$. In particular $(A, B; C, B) = 0$ and $(A, B; C, C) = 1$.
@@ -33,6 +39,9 @@ Let $\varphi$ be a projective map of lines. Then $(\varphi A, \varphi B; \varphi
 
 ::: proof
 Compute the cross ratio of $A$, $B$, $C$, $D$ in a basis $u_1, u_2$ of $W$, and that of the images in the basis $Tu_1, Tu_2$ of $W'$. The vector $Tx$ has the same coordinates in the second basis as $x$ in the first. So the four determinants are the same.
+:::
+
+::: lean thm:pmap-cross-ratio-invariant
 :::
 
 Since $D \mapsto (A, B; C, D)$ is a coordinate on $L$, two points $D$ and $D'$ with the same cross ratio are equal.
@@ -61,6 +70,9 @@ The value $-1$ is special, because it is its own inverse.
 
 ::: definition def:pmap-harmonic (Harmonic quadruple)
 Four distinct points $A$, $B$, $C$, $D$ of a line form a **harmonic quadruple** when $(A, B; C, D) = -1$. Then $D$ is the harmonic conjugate of $C$ with respect to $A$ and $B$.
+:::
+
+::: lean def:pmap-harmonic
 :::
 
 By @thm:pmap-six-values, $(B, A; C, D) = -1$ too, so the pair $\{A, B\}$ matters, not its order. In the [[characteristic]] $2$ (@def:fld-characteristic), $-1 = 1$, and a harmonic quadruple would need $D = C$. So the definition is empty there.

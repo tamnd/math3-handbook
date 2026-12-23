@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của một biểu đồ
 source: content/F6-category-theory/05-limits/04-lim-general.md
-source_hash: "e490004c"
+source_hash: "c9ed12c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,6 +120,9 @@ Gói `finlim` lưu một biểu đồ các tập hữu hạn dưới dạng mộ
 6. | | | điền thành phần tại $k + 1$
 :::
 
+::: lean alg:lim-finset
+:::
+
 ```go file=examples/F6/finlim/finlim.go region=limit
 var fill func(k int)
 fill = func(k int) { // the entries x_0, ..., x_{k-1} are fixed and compatible
@@ -153,6 +156,9 @@ Phép tìm kiếm dùng @prop:lim-set, nên câu trả lời của nó vẫn c�
 1. với mỗi nón $q$ trên $D$ có đỉnh $\{0, \dots, t - 1\}$
 2. | đếm các ánh xạ $u$ từ đỉnh đến $L$ với $p_i \circ u = q_i$ với mỗi vật $i$
 3. | nếu số đếm khác $1$, báo rằng $(L, p)$ không phải là một giới hạn
+:::
+
+::: lean alg:lim-check
 :::
 
 ```go file=examples/F6/finlim/finlim.go region=check

@@ -1,7 +1,7 @@
 ---
 title: Xích từ các bước nhảy và các đồng hồ
 source: content/P4-stochastic-processes/06-chains-queues/02-ctq-construction.md
-source_hash: "6a308eaf"
+source_hash: "e261da11"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,18 @@ $$ \zeta = \lim_{n \to \infty} J_n = \sum_{n=1}^{\infty} S_n \in (0, \infty] . $
 Quỹ đạo bùng nổ nếu $\zeta < \infty$. Ma trận Q $Q$ được gọi là bùng nổ nếu $\mathbb{P}_x(\zeta < \infty) > 0$ với một $x \in S$ nào đó, và không bùng nổ trong trường hợp ngược lại.
 :::
 
+::: lean def:ctq-explosion-time
+:::
+
 Tại $\zeta$ đã có vô hạn bước nhảy xảy ra, và các tốc độ không cho biết xích phải đi đâu. Ta dừng xích tại đó (@fig:ctq-construction).
 
 ::: definition def:ctq-minimal-chain (Xích tối tiểu)
 Cho $\partial$ là một điểm nằm ngoài $S$. **Xích tối tiểu** với ma trận Q $Q$ là quá trình
 $$ X_t = Y_n \ \text{ với } J_n \le t < J_{n+1}, \qquad X_t = \partial \ \text{ với } t \ge \zeta . $$
 Các ma trận chuyển của nó là $P_t(x, y) = \mathbb{P}_x(X_t = y)$ với $x, y \in S$ và $t \ge 0$.
+:::
+
+::: lean def:ctq-minimal-chain
 :::
 
 Điểm $\partial$ không phải là một trạng thái, và các ma trận $P_t$ không nhắc đến nó. Vì vậy các tổng hàng có thể nhỏ hơn $1$:
@@ -68,6 +74,9 @@ func Run[S any](rates Rates[S], x S, horizon float64, rng *rand.Rand, visit func
     }
 }
 ```
+:::
+
+::: lean alg:ctq-gillespie
 :::
 
 ## Tính Markov {#sec:ctq-markov}

@@ -1,7 +1,7 @@
 ---
 title: "Iđêan và dạng"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/04-qfld-forms.md
-source_hash: "169d796f"
+source_hash: "722e991e"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ Những iđêan nào cho các dạng tương đương? Một phần tử $\lambd
 
 ::: definition def:qfld-narrow (Nhóm lớp hẹp)
 Ta gọi **nhóm lớp hẹp** $\operatorname{Cl}^+(K)$ là nhóm các iđêan phân khác không của $\mathcal{O}_K$ modulo nhóm các iđêan chính $\lambda\mathcal{O}_K$ với $\operatorname{N}(\lambda) > 0$. Cấp của nó là $h^+(d)$, còn cấp của $\operatorname{Cl}(K)$ là $h(d)$, số lớp.
+:::
+
+::: lean def:qfld-narrow
 :::
 
 Với $d < 0$, chuẩn của mọi phần tử khác không đều dương, nên $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$. Với $d > 0$, nhóm $\operatorname{Cl}(K)$ là một nhóm thương của $\operatorname{Cl}^+(K)$. Ta so sánh hai nhóm trong @prop:qfld-narrow. Trong cả hai trường hợp, $[\mathfrak{a}']^+$ là nghịch đảo của $[\mathfrak{a}]^+$, vì $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) và $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$.

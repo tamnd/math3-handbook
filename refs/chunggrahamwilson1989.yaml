@@ -1,0 +1,12 @@
+key: chunggrahamwilson1989
+type: article
+authors: [Fan R. K. Chung, Ronald L. Graham, Richard M. Wilson]
+title: Quasi-random graphs
+journal: Combinatorica
+volume: 9
+number: 4
+year: 1989
+pages: 345-362
+doi: 10.1007/bf02125347
+open: false
+note: Shows that several properties that random graphs have with large probability are equivalent for sequences of graphs, among them the number of 4-cycles, the eigenvalues and the edges inside sets of vertices.

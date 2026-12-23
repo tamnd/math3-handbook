@@ -1,7 +1,7 @@
 ---
 title: "Tích và giới hạn"
 source: content/A10-homological-algebra/06-group-cohomology/07-grco-cup.md
-source_hash: "cd708eed"
+source_hash: "bbd0e02c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $A$ và $B$ là các $G$-môđun. Trong mục này $A \otimes B$ là tích tensor trên $\mathbb{Z}$, với tác động $g(a \otimes b) = ga \otimes gb$. Tích của một phần tử bất biến của $A$ và một phần tử bất biến của $B$ là một phần tử bất biến của $A \otimes B$. **Tích cup trong đối đồng điều của nhóm** mở rộng tích này đến mọi bậc.
 
-::: definition def:grco-cup (Tích cup)
+::: definition def:grco-cup (Tích cup) {lean="none: Mathlib không có tích cup trên đối đồng điều nhóm"}
 Cho $x \in C^p(G, A)$ và $y \in C^q(G, B)$. *Tích cup* $x \cup y \in C^{p+q}(G, A \otimes B)$ của chúng là
 $$ (x \cup y)(g_1, \dots, g_{p+q}) = x(g_1, \dots, g_p) \otimes g_1 \cdots g_p \, y(g_{p+1}, \dots, g_{p+q}) . $$ {#eq:grco-cup}
 :::
@@ -19,7 +19,7 @@ Công thức này dễ dùng hơn trên các bộ của @eq:grco-bar-homogeneous
 $$ (X \cup Y)(g_0, \dots, g_{p+q}) = X(g_0, \dots, g_p) \otimes Y(g_p, \dots, g_{p+q}) . $$ {#eq:grco-cup-homogeneous}
 Vậy một đường đi được cắt tại đỉnh $g_p$ của nó. Mảnh thứ nhất đi đến $X$, và mảnh thứ hai đi đến $Y$.
 
-::: proposition prop:grco-cup-rules (Các quy tắc của tích cup)
+::: proposition prop:grco-cup-rules (Các quy tắc của tích cup) {lean="none: phát biểu dùng tích cup trên đối đồng điều nhóm, mà Mathlib không có"}
 1. $d(x \cup y) = dx \cup y + (-1)^p x \cup dy$. Vậy có một tích song tuyến tính $H^p(G, A) \times H^q(G, B) \to H^{p+q}(G, A \otimes B)$.
 2. Tích là kết hợp, và $1 \in H^0(G, \mathbb{Z})$ là phần tử đơn vị của nó.
 3. Cho $0 \to A' \to A \to A'' \to 0$ là khớp, và giả sử nó vẫn khớp sau $\otimes B$. Khi đó $\delta(x \cup y) = \delta(x) \cup y$ với $x \in H^p(G, A'')$. Nếu dãy vẫn khớp sau $B \otimes$, thì $\delta(y \cup x) = (-1)^q y \cup \delta(x)$ với $y \in H^q(G, B)$.
@@ -44,7 +44,7 @@ $$ t(Y \otimes X)\tau\Delta = (-1)^{pq}(X \otimes Y)\Delta = (-1)^{pq} X \cup Y 
 
 Cho $R$ là một vành giao hoán mà $G$ tác động lên bằng các tự đẳng cấu vành. Khi đó phép nhân $R \otimes R \to R$ làm cho $H^\ast(G, R) = \bigoplus_n H^n(G, R)$ thành một vành phân bậc, và trong đó $yx = (-1)^{pq}xy$.
 
-::: proposition prop:grco-cyclic-ring (Vành đối đồng điều của một nhóm cyclic)
+::: proposition prop:grco-cyclic-ring (Vành đối đồng điều của một nhóm cyclic) {lean="none: phát biểu dùng tích cup trên đối đồng điều nhóm, mà Mathlib không có"}
 $H^\ast(C_n, \mathbb{Z}) = \mathbb{Z}[t]/(nt)$ với một phần tử sinh $t$ bậc $2$. Với mọi $C_n$-môđun $A$ và $i \geq 1$, $x \mapsto t \cup x$ là một đẳng cấu $H^i(C_n, A) \to H^{i+2}(C_n, A)$.
 :::
 
@@ -58,13 +58,13 @@ là các đẳng cấu với $i \geq 1$, và chúng là toàn ánh với $i = 0$
 
 Một *nhóm profinite* là một giới hạn $G = \varprojlim G_i$ của các nhóm hữu hạn. Nó có tôpô trong đó các hạt nhân của các ánh xạ $G \to G_i$ và các giao hữu hạn của chúng là một cơ sở lân cận của $1$. Vậy các nhóm con chuẩn tắc mở $U$ tạo thành một cơ sở như vậy, và mỗi $G/U$ là hữu hạn. Nhóm này compact, vì nó là một tập con đóng của một tích các tập hữu hạn. Ngoài ra $G = \varprojlim G/U$: ánh xạ từ $G$ đến giới hạn này là đơn ánh, vì giao của mọi $U$ là $1$. Nó là toàn ánh, vì ảnh của nó compact và trù mật. Hai ví dụ là $\widehat{\mathbb{Z}} = \varprojlim \mathbb{Z}/n$ (@fig:grco-profinite) và nhóm Galois của một mở rộng Galois vô hạn.
 
-::: definition def:grco-discrete (Môđun rời rạc)
+::: definition def:grco-discrete (Môđun rời rạc) {lean="none: định nghĩa được để lại cho một lượt sau, cùng với các kết quả dùng nó"}
 Cho $G$ là một nhóm profinite. Một **$G$-môđun rời rạc** là một $G$-môđun $A$ trong đó nhóm con ổn định của mỗi phần tử là mở. Cho $C^n_c(G, A)$ là nhóm các hàm *liên tục* $G^n \to A$, trong đó $A$ có tôpô rời rạc. Đối đồng điều của phức $C^\bullet_c(G, A)$ với vi phân @eq:grco-cochain là $H^n(G, A)$. Tác động $G \times A \to A$ là liên tục, vì các nhóm con ổn định là mở. Vậy vi phân của một hàm liên tục là liên tục.
 :::
 
 Một môđun là rời rạc đúng khi $A = \bigcup_U A^U$ trên các $U$ chuẩn tắc mở. Với một nhóm profinite, ký hiệu $H^n(G, A)$ luôn có nghĩa này. Nếu $G$ hữu hạn, nó là ký hiệu cũ.
 
-::: theorem thm:grco-profinite (Đối đồng điều của một nhóm profinite)
+::: theorem thm:grco-profinite (Đối đồng điều của một nhóm profinite) {lean="none: phát biểu dùng đối đồng điều của các nhóm profinite với các môđun rời rạc, mà Mathlib không có"}
 Cho $G$ là một nhóm profinite và $A$ là một $G$-môđun rời rạc.
 
 1. $H^n(G, A) = \varinjlim_U H^n(G/U, A^U)$ trên các nhóm con chuẩn tắc mở $U$, với các ánh xạ hợp thành một đối xích với $G/V \to G/U$ khi $V \subseteq U$.

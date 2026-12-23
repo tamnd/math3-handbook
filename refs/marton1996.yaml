@@ -1,0 +1,11 @@
+key: marton1996
+type: article
+authors: [Katalin Marton]
+title: "Bounding d-bar-distance by informational divergence: a method to prove measure concentration"
+journal: The Annals of Probability
+volume: 24
+year: 1996
+pages: 857-866
+doi: 10.1214/aop/1039639365
+open: true
+note: Extends the coupling method to Markov chains and other dependent variables.

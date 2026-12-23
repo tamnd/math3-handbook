@@ -28,7 +28,7 @@ When you finish the book, you can:
 
 ## Who this book is for
 
-The book is for students in the third year of university who have finished N6 Measure and A2 Advanced Linear Algebra. It is also for adults who learn on their own. It is the second analysis book of the third year, after N6. N8 Fourier Analysis, N15 Several Complex Variables, N16 Ergodic Theory and N20 Geometric Measure Theory start from it. P6 Stochastic Calculus, P8 High-Dimensional Probability, C17 Convex Analysis, F22 Proof Mining and X6 Condensed Mathematics start from it too.
+The book is for students in the third year of university who have finished N6 Measure and A2 Advanced Linear Algebra. It is also for adults who learn on their own. It is the second analysis book of the third year, after N6. N8 Fourier Analysis, N15 Several Complex Variables and N16 Ergodic Theory start from it, and N20 Geometric Measure Theory uses it. P6 Stochastic Calculus, P8 High-Dimensional Probability, C17 Convex Analysis, F22 Proof Mining and X6 Condensed Mathematics start from it too.
 
 You need the core of N6 and its Chapters 7, 8, 9 and 12, as N6 says in its path to this book. These give the spaces $L^p$ with Hölder's inequality, the projection theorem in $L^2$, the Radon-Nikodym theorem, and the Riesz representation of the functionals on $C(K)$ by measures. You need the analysis path of A2, Chapters 1 to 6, 8, 9 and 13. It gives dual spaces and the double dual, inner products and adjoints, the spectral theorem for normal operators, and the norms and spectral radius of matrices.
 

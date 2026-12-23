@@ -5,7 +5,7 @@ title: Tensor products
 How does $V_m \otimes V_n$ split? We answer with explicit maps. The tensor $p \otimes q$ is the polynomial $p(z)q(w)$ in the four variables $z_1, z_2, w_1, w_2$. So $V_m \otimes V_n$ is the space of the polynomials $P(z, w)$ that are homogeneous of degree $m$ in $z$ and of degree $n$ in $w$, with $(gP)(z, w) = P(g^{-1}z, g^{-1}w)$. Let
 $$ \Omega = \frac{\partial}{\partial z_1}\frac{\partial}{\partial w_2} - \frac{\partial}{\partial z_2}\frac{\partial}{\partial w_1} . $$ {#eq:sutw-omega}
 
-::: lemma lem:sutw-omega (The operator commutes with the group)
+::: lemma lem:sutw-omega (The operator commutes with the group) {lean="none: the statement uses the operator Omega on polynomials in z and w, which this library has not defined yet"}
 $\Omega(gP) = g(\Omega P)$ for all $g \in SL(2, \mathbb{C})$ and all polynomials $P(z, w)$.
 :::
 
@@ -19,7 +19,7 @@ For $0 \le r \le \min(m, n)$ we apply $\Omega$ to $P$ exactly $r$ times and then
 $$ T_r \colon V_m \otimes V_n \to V_{m+n-2r} , \qquad (T_rP)(z) = (\Omega^rP)(z, z) . $$ {#eq:sutw-transvectant}
 By the lemma $T_r$ is a map of representations of $SU(2)$. $T_0(p \otimes q) = pq$ is the product, and $T_1(p \otimes q)$ is the Jacobian determinant of $p$ and $q$.
 
-::: theorem thm:sutw-clebsch-gordan (Tensor products)
+::: theorem thm:sutw-clebsch-gordan (Tensor products) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 The map $P \mapsto (T_0P, T_1P, \dots, T_kP)$ with $k = \min(m, n)$ is an isomorphism of representations of $SU(2)$
 $$ V_m \otimes V_n \cong V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|} . $$ {#eq:sutw-clebsch-gordan}
 :::

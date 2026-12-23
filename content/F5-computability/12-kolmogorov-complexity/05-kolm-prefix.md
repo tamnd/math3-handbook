@@ -12,6 +12,9 @@ A set $S$ of strings is *prefix-free* if no member of $S$ is a proper prefix of 
 A **prefix-free machine** is a machine whose domain is prefix-free. For such a machine $M$ let $K_M(x) = \min \{ |p| : M(p) = x \}$.
 :::
 
+::: lean def:kolm-prefix-free
+:::
+
 A prefix-free set other than $\{ \varepsilon \}$ is a prefix code in the sense of D12, and the Kraft inequality there (@prop:grd-kraft) bounds its finite parts. It passes to infinite sets.
 
 ::: proposition prop:kolm-kraft (Kraft's inequality) {lean="none: the proof is long and is left to a later pass"}
@@ -38,6 +41,9 @@ The **prefix-free complexity** of $x$ is $K(x) = K_V(x)$. The letter $K$ also na
 
 ::: definition def:kolm-omega (Halting probability)
 For a prefix-free machine $M$, let $\Omega_M = \sum_{p \in \mathrm{dom}\, M} 2^{-|p|}$. **Chaitin's $\Omega$** is $\Omega = \Omega_V$.
+:::
+
+::: lean def:kolm-omega
 :::
 
 Feed $M$ a program bit by bit from fair coin flips, and let it ask for a new bit only when it needs one. Since the domain is prefix-free, the runs that halt are disjoint events, and $\Omega_M$ is the probability that $M$ halts. So $\Omega_M$ is the *halting probability* of $M$, and $0 \le \Omega_M \le 1$ by @prop:kolm-kraft.

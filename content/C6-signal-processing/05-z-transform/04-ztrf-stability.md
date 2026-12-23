@@ -54,6 +54,9 @@ Now let all roots of $Q$ lie in the open disc. Then $G$ has $N$ zeros there and 
 (c) If the process reaches $P_0 = 1$, which has no roots, then by (b) all roots of $P_1, P_2, \dots, P_N$ lie in the open disc. If the process stops at $P_n$ with $|\gamma_n| \ge 1$, then $P_n$ has a root outside the open disc by (a). By (b) so do $P_{n+1}, \dots, P_N$.
 :::
 
+::: lean thm:ztrf-schur-cohn
+:::
+
 The numbers $\gamma_N, \dots, \gamma_1$ are the test numbers of the **Schur-Cohn test**. For real coefficients they are real. A stop says that a root lies on or outside the unit circle, and no more. For example $z - 1$ and $z - 2$ both stop at once, and $z^2 + \frac52 z + 1$ stops with $\gamma_2 = 1$, although its roots are $-\frac12$ and $-2$.
 
 ::: example ex:ztrf-schur-cohn (Three coefficients)

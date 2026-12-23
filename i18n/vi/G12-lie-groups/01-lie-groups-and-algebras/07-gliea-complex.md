@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm phức và các dạng thực"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/07-gliea-complex.md
-source_hash: "ffc026e6"
+source_hash: "885b4398"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Khi đó $X + iY \mapsto X + iY$ là một đẳng cấu từ [[complexification
 $$ X = \tfrac12 (X - X^*) + i \cdot \tfrac{1}{2i} (X + X^*) , $$ {#eq:gliea-skew-hermitian}
 và cả $X - X^*$ và $\frac1i(X + X^*)$ đều phản Hermite. $\mathfrak{gl}(n, \mathbb{R})$ là một dạng thực khác của cùng đại số đó.
 
-::: proposition prop:gliea-two-real-forms (Hai dạng thực của $\mathfrak{sl}(2, \mathbb{C})$)
+::: proposition prop:gliea-two-real-forms (Hai dạng thực của $\mathfrak{sl}(2, \mathbb{C})$) {lean="none: thư viện này có định nghĩa của dạng thực, nhưng không có kết quả này"}
 $\mathfrak{su}(2)$ và $\mathfrak{sl}(2, \mathbb{R})$ là các dạng thực của $\mathfrak{sl}(2, \mathbb{C})$, và chúng không đẳng cấu với nhau. Các dạng Killing của chúng có ký số $(0, 3)$ và $(2, 1)$.
 :::
 
@@ -44,7 +44,7 @@ Các tập mức của dạng Killing trong các tọa độ $x, y, z$ của ch�
 
 @exr:gliea-sl2-real-forms cho thấy không có dạng thực nào khác, sai khác một đẳng cấu. Các nhóm khác nhau theo cùng cách: $SU(2)$ compact còn $SL(2, \mathbb{R})$ thì không. Một dạng thực compact sẽ là công cụ chính của Chương 10.
 
-::: proposition prop:gliea-compact-complex (Các nhóm phức compact là abel)
+::: proposition prop:gliea-compact-complex (Các nhóm phức compact là abel) {lean="none: chứng minh cần biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 Một nhóm Lie phức compact liên thông là abel.
 :::
 

@@ -8,7 +8,7 @@ Let $k$ be a field, $A$ an $n \times n$ matrix and $B$ an $m \times m$ matrix ov
 $$ \operatorname{Hom}_{k[x]}(V_A, V_B) = \{ X \in k^{m \times n} : XA = BX \} . $$
 For $B = A$ this is the ring of the matrices that commute with $A$, the endomorphism ring of $V_A$ (@def:lmod-endomorphism-ring). Chapter 1 found it by solving linear equations (@alg:lmod-commutant). The structure theorem gives its dimension without solving.
 
-::: theorem thm:hadj-commuting-dimension (The matrices with $XA = BX$)
+::: theorem thm:hadj-commuting-dimension (The matrices with $XA = BX$) {lean="none: the proof needs the rational canonical form and the dimension of Hom between cyclic modules over a polynomial ring, which Mathlib does not have"}
 Let $A$ have the invariant factors $d_1 \mid \dots \mid d_s$ and $B$ the invariant factors $e_1 \mid \dots \mid e_t$. Then
 $$ \dim_k \{ X \in k^{m \times n} : XA = BX \} = \sum_{i=1}^{s} \sum_{j=1}^{t} \deg \gcd(d_i, e_j) . $$
 :::
@@ -47,7 +47,7 @@ The map $L(X) = XA - BX$ is linear on $k^{m \times n}$. Its kernel is $\operator
 
 For example, let $A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ and $B = \operatorname{diag}(1, 2)$. Then $d_1 = (x - 1)^2$, $e_1 = (x - 1)(x - 2)$ and the gcd is $x - 1$. So the solutions of $XA = BX$ form a line, spanned by $X = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$, and $XA - BX = C$ has no solution for some $C$.
 
-::: algorithm alg:hadj-commutant-dimension (The dimension of the space of $X$ with $XA = BX$)
+::: algorithm alg:hadj-commutant-dimension (The dimension of the space of $X$ with $XA = BX$) {lean="none: the proof that the method is correct rests on the dimension formula for the matrices X with XA = BX, which is not in Lean yet"}
 Input: an $n \times n$ matrix $A$ and an $m \times m$ matrix $B$ over $\mathbb{Q}$. Output: $\dim \{X : XA = BX\}$, computed in two ways.
 
 1. build the $mn \times mn$ system in the entries of $X$: $(XA - BX)_{ij} = \sum_l X_{il} A_{lj} - \sum_l B_{il} X_{lj}$

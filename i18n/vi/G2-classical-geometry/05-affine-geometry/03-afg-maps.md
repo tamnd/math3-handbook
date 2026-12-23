@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ afin
 source: content/G2-classical-geometry/05-affine-geometry/03-afg-maps.md
-source_hash: "e455bc45"
+source_hash: "c32be2f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một [[linear-map|ánh xạ tuyến tính]] giữ nguyên tổng các vectơ, v
 Một ánh xạ $f \colon \mathcal{A} \to \mathcal{B}$ là một **ánh xạ afin** nếu có một ánh xạ tuyến tính $L \colon V \to V'$ với
 $$ f(P + v) = f(P) + L(v) $$
 với mỗi điểm $P$ và mỗi $v \in V$. Ánh xạ $L$ là [phần tuyến tính]{.idx} của $f$.
+:::
+
+::: lean def:afg-affine-map
 :::
 
 Điều kiện này nói rằng $f(Q) - f(P) = L(Q - P)$. Các ánh xạ afin $F^n \to F^m$ là các ánh xạ $x \mapsto Mx + t$ với một ma trận $M$ cỡ $m \times n$ và $t = f(0)$, chính là các ma trận của @prop:affine-matrix trong tọa độ thuần nhất. Một phép tịnh tiến $\tau_v(P) = P + v$ là afin với phần tuyến tính $I$.
@@ -26,6 +29,9 @@ với mọi điểm $P_i$ và mọi trọng số với $\lambda_1 + \dots + \lam
 Cho $f$ là afin. Với gốc $P_1$, điểm $\sum_i \lambda_i P_i$ là $P_1 + \sum_i \lambda_i (P_i - P_1)$, và $f$ biến nó thành $f(P_1) + \sum_i \lambda_i L(P_i - P_1) = f(P_1) + \sum_i \lambda_i \bigl(f(P_i) - f(P_1)\bigr)$, chính là $\sum_i \lambda_i f(P_i)$.
 
 Ngược lại, cho $f$ giữ nguyên các tổ hợp afin. Cố định một điểm $O$ và đặt $L(v) = f(O + v) - f(O)$. Điểm $O + tv$ là $(1 - t) O + t (O + v)$, nên $f(O + tv) = (1 - t) f(O) + t f(O + v)$, và $L(tv) = t L(v)$. Điểm $O + u + v$ là $(O + u) + (O + v) - O$, với các trọng số $1$, $1$, $-1$, nên $L(u + v) = L(u) + L(v)$. Do đó $L$ tuyến tính. Cuối cùng, $f(P + v) = f(O + (P - O) + v) = f(O) + L(P - O) + L(v) = f(P) + L(v)$.
+:::
+
+::: lean prop:afg-map-combinations
 :::
 
 Vậy một ánh xạ afin biến một đường thẳng thành một đường thẳng hoặc một điểm, giữ nguyên trung điểm và tọa độ trọng tâm, và biến $P + W$ thành $f(P) + L(W)$, nên các không gian con song song vẫn song song.
@@ -56,6 +62,9 @@ Nghịch đảo của một song ánh afin giữ nguyên các tổ hợp afin, n
 **Nhóm afin** của $\mathcal{A}$ là nhóm các song ánh afin $\mathcal{A} \to \mathcal{A}$. Với $\mathcal{A} = F^n$, nó là $\mathrm{AGL}_n(F)$. Ta viết phần tử $x \mapsto Mx + t$ của nó là $(M, t)$, với $M \in \mathrm{GL}_n(F)$ và $t \in F^n$.
 :::
 
+::: lean def:afg-affine-group
+:::
+
 Quy tắc $M(Nx + s) + t = MNx + (Ms + t)$ cho tích
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 Đây là tích của các ma trận khối của @prop:affine-matrix.
@@ -80,12 +89,18 @@ Phép trượt $(x, y) \mapsto (x + y, y)$ làm thay đổi độ dài và góc 
 Cho $A \ne B$ và cho $C$, $D$ là các điểm với $D - C = \lambda (B - A)$ với một $\lambda \in F$. Số $\lambda$ là tỉ số của $CD$ với $AB$, một **tỉ số của hai đoạn thẳng song song**, và ta viết $\lambda = \overline{CD} / \overline{AB}$.
 :::
 
+::: lean def:afg-ratio
+:::
+
 ::: proposition prop:afg-ratio-kept (Ánh xạ afin giữ nguyên tỉ số)
 Cho $f$ là một ánh xạ afin với $f(A) \ne f(B)$. Nếu $\overline{CD} / \overline{AB} = \lambda$, thì $\overline{f(C) f(D)} / \overline{f(A) f(B)} = \lambda$.
 :::
 
 ::: proof
 Với phần tuyến tính $L$, $f(D) - f(C) = L(D - C) = \lambda L(B - A) = \lambda \bigl( f(B) - f(A) \bigr)$.
+:::
+
+::: lean prop:afg-ratio-kept
 :::
 
 ::: check chk:afg-maps

@@ -1,7 +1,7 @@
 ---
 title: "Phạm trù dẫn xuất"
 source: content/A10-homological-algebra/12-derived-categories/02-dcat-definition.md
-source_hash: "ed284d80"
+source_hash: "184e57ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Các phép cắt cụt gửi các tựa đẳng cấu đến các tựa đẳng 
 
 Với các môđun ta còn cần các tổng vô hạn.
 
-::: lemma lem:dcat-coproducts (Tổng trực tiếp)
+::: lemma lem:dcat-coproducts (Tổng trực tiếp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Tổng trực tiếp của một họ các phức $R$-môđun là đối tích trong $\mathsf{D}(R)$, và tích của các phức là tích ở đó.
 :::
 

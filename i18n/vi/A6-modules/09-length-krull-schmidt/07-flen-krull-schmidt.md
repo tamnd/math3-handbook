@@ -1,7 +1,7 @@
 ---
 title: Định lý Krull-Schmidt
 source: content/A6-modules/09-length-krull-schmidt/07-flen-krull-schmidt.md
-source_hash: "2408744a"
+source_hash: "c187be14"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một môđun có độ dài hữu hạn phân tích được thành tổng trực tiếp của các môđun không phân tích được: nếu $M$ không phải là môđun không phân tích được, thì $M = N \oplus K$ với $N, K \neq 0$, và cả hai có độ dài nhỏ hơn theo @cor:flen-length-rules. Câu hỏi là các mảnh này có duy nhất hay không. Xét như các môđun con thì không: $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ là tổng của hai trong ba đường thẳng của nó theo ba cách. Nhưng các mảnh là duy nhất sai khác một đẳng cấu. Đây là **định lý Krull-Schmidt**.
 
-::: theorem thm:flen-krull-schmidt (Krull-Schmidt)
+::: theorem thm:flen-krull-schmidt (Krull-Schmidt) {lean="none: định lý Krull-Schmidt không có trong Mathlib"}
 Cho $M$ có độ dài hữu hạn.
 
 1. Môđun $M$ là một tổng trực tiếp $M_1 \oplus \dots \oplus M_m$ của các môđun không phân tích được, với $m \geq 0$.
@@ -19,7 +19,7 @@ Cho $M$ có độ dài hữu hạn.
 
 Chứng minh trao đổi từng hạng tử một (@fig:flen-exchange).
 
-::: lemma lem:flen-exchange (Bổ đề trao đổi)
+::: lemma lem:flen-exchange (Bổ đề trao đổi) {lean="none: bổ đề trao đổi cần một phép quy nạp dài theo các hạng tử có vành tự đồng cấu địa phương, mà Lean chưa có"}
 Cho $M = M_1 \oplus M' = N_1 \oplus \dots \oplus N_n$, trong đó $\operatorname{End}_R(M_1)$ là vành địa phương và mỗi $N_j$ không phân tích được. Khi đó có một $j$ với $M_1 \cong N_j$ và $M = N_j \oplus M'$.
 :::
 
@@ -53,7 +53,7 @@ Dãy $R \supset C_2 \supset kE_{12} \supset 0$ cho $\ell(R) = 3$. Trên $kE_{12}
 
 ## Môđun trên một miền iđêan chính
 
-::: proposition prop:flen-kx-indecomposable (Các môđun không phân tích được trên một miền iđêan chính)
+::: proposition prop:flen-kx-indecomposable (Các môđun không phân tích được trên một miền iđêan chính) {lean="none: chứng minh cần phân tích nguyên sơ cùng tính duy nhất cho các môđun có độ dài hữu hạn trên một miền iđêan chính, mà Lean chưa có"}
 Cho $R$ là một miền iđêan chính không phải là trường. Một môđun $M$ có độ dài hữu hạn là không phân tích được khi và chỉ khi $M \cong R/(p^e)$ với một phần tử nguyên tố $p$ và một $e \geq 1$.
 :::
 
@@ -77,7 +77,7 @@ Ma trận $A$ của @ex:flen-jordan-blocks dưới dạng hai khối Jordan. Kh�
 
 Khi không có độ dài hữu hạn, các hạng tử có thể không duy nhất. Cho $R = \mathbb{Z}[\sqrt{-5}]$, cho $I = (2, 1 + \sqrt{-5})$ là iđêan của @sec:proj-ideal, và đặt $J = (3, 1 + \sqrt{-5})$.
 
-::: proposition prop:flen-ks-fails (Phân tích duy nhất không đúng trên $\mathbb{Z}[\sqrt{-5}]$)
+::: proposition prop:flen-ks-fails (Phân tích duy nhất không đúng trên $\mathbb{Z}[\sqrt{-5}]$) {lean="none: chứng minh cần các phép tính trong vành ℤ[√-5] và một chứng minh rằng một iđêan không chính, một phép tính dài mà Lean chưa có"}
 1. Mỗi iđêan khác không của một miền nguyên là một môđun không phân tích được.
 2. Ta có $IJ = (1 + \sqrt{-5})$, nên $I \oplus J \cong R \oplus IJ \cong R \oplus R$.
 3. Iđêan $I$ không đẳng cấu với $R$. Vậy môđun $R^2$ có hai cách phân tích thành các môđun không phân tích được, $R \oplus R$ và $I \oplus J$, không tương ứng với nhau.

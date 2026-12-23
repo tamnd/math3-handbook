@@ -11,6 +11,9 @@ Let $K$ be a number field of degree $n$, and let $w_1, \dots, w_n$ be a basis of
 $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\operatorname{Tr}(w_i w_j)\bigr)_{1 \le i, j \le n} . $$ {#eq:nrmd-disc}
 :::
 
+::: lean def:nrmd-discriminant
+:::
+
 It is a rational number. It is not zero, because the trace form of a separable extension is nondegenerate (A7, @lem:intx-trace-form). If all $w_i$ are integers of $K$, then it is in $\mathbb{Z}$, by @prop:nrmd-embeddings. The order of the $w_i$ has no influence, since a permutation changes rows and columns in the same way.
 
 For $K = \mathbb{Q}(\sqrt 5)$ and the basis $1, \omega$ with $\omega = (1 + \sqrt 5)/2$, @fig:nrmd-trace-form shows the table of traces. Here $\omega^2 = \omega + 1$ has the trace $3$, and the discriminant is $2 \cdot 3 - 1 \cdot 1 = 5$.
@@ -26,6 +29,9 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \det\bigl(\sigma_i(w_j)\bigr)^2 . $$ {
 
 ::: proof
 Let $S$ be the matrix with the entry $\sigma_i(w_j)$ in row $i$ and column $j$. The entry of $S^{\mathsf T}S$ in row $j$ and column $l$ is $\sum_i \sigma_i(w_j)\sigma_i(w_l) = \sum_i \sigma_i(w_j w_l)$. This is $\operatorname{Tr}(w_j w_l)$ by @eq:nrmd-absolute. So the discriminant is $\det(S^{\mathsf T}S) = \det(S)^2$.
+:::
+
+::: lean prop:nrmd-square
 :::
 
 The number $\det(S)$ can be irrational or not real. For $1, \sqrt 2$ it is $-2\sqrt 2$, and for $1, i$ it is $-2i$. The squares are $8$ and $-4$.
@@ -52,10 +58,16 @@ So all bases of $K$ have discriminants of the same sign. If the two bases span t
 The formula is A7, @eq:intx-disc-change. It also follows from @prop:nrmd-square, since the matrix of the $\sigma_i(v_j)$ is $S P^{\mathsf T}$. The number $\det(P)$ is rational and not zero, so its square is positive. If the two bases span the same subgroup, then $P$ and $P^{-1}$ have entries in $\mathbb{Z}$. So $\det(P)$ is $1$ or $-1$, and its square is $1$.
 :::
 
+::: lean prop:nrmd-change
+:::
+
 For example, $1, 5\sqrt 3$ is $1, \sqrt 3$ with the second element multiplied by $5$. So its discriminant is $25 \cdot 12 = 300$.
 
 ::: definition def:nrmd-field-discriminant (Discriminant of a number field)
 The **discriminant of a number field** $K$ is the discriminant of an integral basis of $K$. We write it $d_K$.
+:::
+
+::: lean def:nrmd-field-discriminant
 :::
 
 An integral basis exists by @thm:nfld-integral-basis, and any two integral bases span the same group $\mathcal{O}_K$. So $d_K$ is well defined, and it is a nonzero integer with a sign. For $K = \mathbb{Q}$ the basis is $1$ and $d_{\mathbb{Q}} = 1$. For a squarefree $d \neq 0, 1$, A7, @prop:intx-discriminant gives

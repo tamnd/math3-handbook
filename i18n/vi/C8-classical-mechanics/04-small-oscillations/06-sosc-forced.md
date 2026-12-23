@@ -1,7 +1,7 @@
 ---
 title: "Dao động cưỡng bức"
 source: content/C8-classical-mechanics/04-small-oscillations/06-sosc-forced.md
-source_hash: "0247e297"
+source_hash: "fb1e3ea7"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,9 @@ Nếu $f_k \ne 0$ và $\gamma^2 < 2\nu_k^2$, thì biên độ này lớn nhất 
 2. Theo @prop:lsys-resonance một nghiệm của phương trình với $k$ này là $f_kt\sin(\Omega t)/(2\Omega)$. Mỗi nghiệm khác sai khác nó một $A\cos(\Omega t - \delta)$, vốn bị chặn. Vậy $y_k$ không bị chặn với mọi nghiệm, và $q$ cũng vậy. Một hàm tuần hoàn liên tục thì bị chặn.
 
 3. Với mỗi $k$ phương trình @eq:sosc-forced-modes có một nghiệm tuần hoàn với biên độ @eq:sosc-amplitude, theo công thức @eq:lsys-amplitude nhân với $\lvert f_k\rvert$. Hai nghiệm sai khác nhau một nghiệm của $y'' + \gamma y' + \nu_k^2y = 0$. Các nghiệm đặc trưng của phương trình này có phần thực âm, vì $\gamma > 0$ và $\nu_k^2 > 0$, nên hiệu tiến đến $0$. Một hàm tuần hoàn tiến đến $0$ thì bằng $0$, nên chỉ có một nghiệm tuần hoàn. Vị trí của cực đại là một phần của @prop:lsys-resonance.
+:::
+
+::: lean prop:sosc-forced
 :::
 
 Tại cộng hưởng không có ma sát, nghiệm tăng như $t$. Trong một hệ thực, ma sát hoặc các số hạng phi tuyến chặn sự tăng này lại.

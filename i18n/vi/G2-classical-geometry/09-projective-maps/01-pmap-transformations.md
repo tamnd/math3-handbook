@@ -1,7 +1,7 @@
 ---
 title: Phép biến đổi xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/01-pmap-transformations.md
-source_hash: "fb5fbbb8"
+source_hash: "178f5d85"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $F$ là một [[field|trường]] và $V$ là một [[vector-space|không gi
 
 ::: definition def:pmap-projective-transformation (Phép biến đổi xạ ảnh)
 Cho $A \colon V \to V$ là một ánh xạ tuyến tính khả nghịch. Ánh xạ $f_A \colon \mathbf{P}(V) \to \mathbf{P}(V)$, $[v] \mapsto [Av]$, là **phép biến đổi xạ ảnh** của $A$. Trên $\mathbf{P}^n(F)$, ánh xạ $A$ là một ma trận khả nghịch cỡ $(n + 1) \times (n + 1)$.
+:::
+
+::: lean def:pmap-projective-transformation
 :::
 
 Ánh xạ này được định nghĩa tốt. Nếu $[v] = [w]$, thì $w = \lambda v$ với $\lambda \ne 0$, nên $Aw = \lambda Av$ và $[Aw] = [Av]$. Ngoài ra $Av \ne 0$ với $v \ne 0$, nên $[Av]$ là một điểm.
@@ -52,6 +55,9 @@ và tính độc lập cho $c_u = c_{u + w} = c_w$. Vậy mọi $c_v$ đều b�
 **Nhóm tuyến tính xạ ảnh** $\mathrm{PGL}(V)$ là thương của $\mathrm{GL}(V)$ theo nhóm con chuẩn tắc $\{\lambda I : \lambda \ne 0\}$. Ta viết $\mathrm{PGL}_{n+1}(F)$ thay cho $\mathrm{PGL}(F^{n+1})$.
 :::
 
+::: lean def:pmap-pgl
+:::
+
 Ánh xạ $A \mapsto f_A$ là một đồng cấu từ $\mathrm{GL}(V)$ lên nhóm các phép biến đổi xạ ảnh của $\mathbf{P}(V)$. Theo @prop:pmap-pgl-kernel, hạt nhân của nó là nhóm các ma trận vô hướng. Theo định lý đẳng cấu thứ nhất (@thm:hom-first-isomorphism), nhóm các phép biến đổi xạ ảnh đẳng cấu với $\mathrm{PGL}(V)$. Vậy ta xem một phần tử của $\mathrm{PGL}_3(F)$ như một ma trận được xác định sai khác một thừa số khác không, giống như tọa độ của một điểm.
 
 Với một trường hữu hạn $\mathbb{F}_q$, nhóm $\mathrm{GL}_3(\mathbb{F}_q)$ có $(q^3 - 1)(q^3 - q)(q^3 - q^2)$ phần tử: cột thứ nhất là một vectơ khác không bất kỳ, cột thứ hai tránh các bội của cột thứ nhất, và cột thứ ba tránh bao tuyến tính của hai cột đó. Hạt nhân có $q - 1$ phần tử, nên
@@ -64,6 +70,9 @@ Một phép biến đổi xạ ảnh giữ nguyên đường thẳng. Ta đặt 
 
 ::: definition def:pmap-collineation (Phép cộng tuyến)
 Một **phép cộng tuyến** của một mặt phẳng xạ ảnh là một song ánh của tập điểm của nó biến mỗi đường thẳng thành một đường thẳng.
+:::
+
+::: lean def:pmap-collineation
 :::
 
 Mọi phép biến đổi xạ ảnh của $\mathbf{P}^2(F)$ đều là một phép cộng tuyến. Điều ngược lại không đúng với một số trường. Trên $\mathbf{P}^2(\mathbb{C})$, ánh xạ $[x : y : z] \mapsto [\bar{x} : \bar{y} : \bar{z}]$ là một phép cộng tuyến, vì liên hợp của một đường thẳng $ax + by + cz = 0$ là đường thẳng $\bar{a}x + \bar{b}y + \bar{c}z = 0$. Nó không phải là ánh xạ xạ ảnh (@exr:pmap-conjugation). @sec:pmap-frames chỉ ra rằng trên $\mathbb{R}$ điều ngược lại đúng.

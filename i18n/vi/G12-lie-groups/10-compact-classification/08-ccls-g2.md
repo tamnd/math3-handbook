@@ -1,7 +1,7 @@
 ---
 title: "Các số octonion và nhóm G2"
 source: content/G12-lie-groups/10-compact-classification/08-ccls-g2.md
-source_hash: "fb2a4445"
+source_hash: "3e68d9a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Với $x$ và $y$ ảo và trực giao với nhau, đây là $x(yz) = -y(xz)$, v
 
 Một tự đẳng cấu của $\mathbb{O}$ là một song ánh tuyến tính thực $g$ với $g(xy) = g(x)g(y)$. Có bao nhiêu tự đẳng cấu? Các số octonion ảo trực chuẩn $u$, $v$, $w$ tạo thành một bộ ba cơ bản nếu $w$ cũng trực giao với $uv$. Chẳng hạn, $(e_1, e_2, e_4)$ là một bộ ba như vậy.
 
-::: lemma lem:ccls-basic-triples (Các bộ ba cơ bản)
+::: lemma lem:ccls-basic-triples (Các bộ ba cơ bản) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi bộ ba cơ bản $(u, v, w)$, có đúng một tự đẳng cấu $g$ của $\mathbb{O}$ với $g(e_1) = u$, $g(e_2) = v$ và $g(e_4) = w$.
 :::
 
@@ -62,7 +62,7 @@ Trước hết, $wb = \bar bw$ với $b \in B$, vì $w$ giao hoán với $1$ và
 
 Vậy nhóm này lớn bằng tập các bộ ba cơ bản. Ta có thể tính số chiều của tập ấy: $u$ nằm trong một mặt cầu $S^6$, rồi $v$ nằm trong một mặt cầu $S^5$, và $w$ nằm trong một mặt cầu $S^3$. Điều này cho $6 + 5 + 3 = 14$.
 
-::: theorem thm:ccls-g2 (Nhóm $G_2$)
+::: theorem thm:ccls-g2 (Nhóm $G_2$) {lean="none: phát biểu dùng cấu trúc nhóm Lie của nhóm tự đẳng cấu của các số octonion, mà thư viện này chưa định nghĩa"}
 Nhóm $\operatorname{Aut}(\mathbb{O})$ là một nhóm Lie compact, liên thông và đơn liên có số chiều $14$ với tâm tầm thường. Hệ nghiệm của nó thuộc kiểu $G_2$. Nhóm này tác động bắc cầu trên mặt cầu đơn vị $S^6$ của các số octonion ảo, và nhóm con giữ cố định một điểm của $S^6$ đẳng cấu với $SU(3)$.
 :::
 

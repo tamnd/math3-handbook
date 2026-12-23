@@ -1,7 +1,7 @@
 ---
 title: Quá trình đổi mới
 source: content/P4-stochastic-processes/07-renewal-theory/02-renw-process.md
-source_hash: "09665d44"
+source_hash: "39c8ba64"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:renw-process (Quá trình đổi mới)
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên độc lập cùng phân phối với $\mathbb{P}(X_1 > 0) = 1$ và kỳ vọng $\mu = \mathbb{E}[X_1] \in (0, \infty]$. Đặt $S_0 = 0$ và $S_n = X_1 + \cdots + X_n$. Dãy $(S_n)$ là một **quá trình đổi mới** với các khoảng cách $X_n$ và các thời điểm đổi mới $S_1, S_2, \ldots$. Quá trình đếm của nó là
 $$ N_t = \max\{n \ge 0 : S_n \le t\} \quad (t \ge 0) . $$ {#eq:renw-count}
+:::
+
+::: lean def:renw-process
 :::
 
 Trong chương này $(S_n)$ luôn là một quá trình như vậy, $X$ là một biến có phân phối của các khoảng cách, và $1/\infty = 0$. Các thời điểm và các số đếm liên hệ với nhau qua
@@ -29,6 +32,9 @@ Tỉ số $N_t / t$ cho năm chiếc đèn mô phỏng với tuổi thọ gamma 
 **Hàm đổi mới** là $U(t) = \mathbb{E}[N_t]$ với $t \ge 0$.
 :::
 
+::: lean def:renw-function
+:::
+
 Thời điểm bắt đầu $0$ không được đếm. Những cuốn sách có đếm nó thì có hàm $1 + U$. Theo @eq:renw-inverse và công thức đuôi,
 $$ U(t) = \sum_{n=1}^{\infty} \mathbb{P}(S_n \le t) . $$ {#eq:renw-series}
 
@@ -43,6 +49,9 @@ $$ U(s + h) - U(s) \le 1 + U(h) . $$ {#eq:renw-window}
 Vì $X > 0$ hầu chắc chắn nên $e^{-X} < 1$ hầu chắc chắn, và $q < 1$. Theo bất đẳng thức Markov và tính độc lập, $\mathbb{P}(N_t \ge n) = \mathbb{P}(e^{-S_n} \ge e^{-t}) \le e^t \, \mathbb{E}[e^{-S_n}] = e^t q^n$. Lấy tổng theo $n \ge 1$ để chặn $U(t)$. Đuôi của $N_t$ có dạng hình học, nên mọi mômen đều hữu hạn.
 
 Với @eq:renw-window, đặt $M = N_s + 1$, sao cho $S_M$ là thời điểm đổi mới đầu tiên sau $s$. Nếu $S_M > s + h$ thì không có lần đổi mới nào trong $(s, s + h]$. Nếu $S_M \le s + h$ thì các lần đổi mới trong $(s, s + h]$ là chính $S_M$ và một số $S_{M + k}$ với $S_{M+k} - S_M \le h$. Với mỗi $m$, biến cố $\{M = m\}$ được quyết định bởi $X_1, \ldots, X_m$, nên khi biết $M = m$, các khoảng cách $X_{m+1}, X_{m+2}, \ldots$ lại độc lập cùng phân phối với phân phối của $X$. Vậy số trung bình các chỉ số $k \ge 1$ như thế là $U(h)$, và tổng cộng không vượt quá $1 + U(h)$.
+:::
+
+::: lean prop:renw-finite
 :::
 
 Theo @eq:renw-window, không có cửa sổ nào với độ dài cho trước có thể kỳ vọng quá nhiều lần đổi mới, dù nó nằm ở đâu. Mục 7.4 cần cận này.

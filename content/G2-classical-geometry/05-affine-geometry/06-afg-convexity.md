@@ -14,14 +14,23 @@ A convex set contains each convex combination of its points.
 By induction on the number $k$ of points. Let $X = \sum_{i=1}^{k} \lambda_i P_i$ with $\lambda_i \ge 0$ and $\lambda_k < 1$, and let $s = 1 - \lambda_k$. Then $Y = \sum_{i < k} (\lambda_i / s) P_i$ is a convex combination of $k - 1$ points, so $Y \in C$, and $X = sY + (1 - s) P_k$ lies on the segment from $Y$ to $P_k$. If $\lambda_k = 1$, then $X = P_k$.
 :::
 
+::: lean prop:afg-convex-combinations
+:::
+
 ::: definition def:afg-convex-hull (Convex hull)
 The **convex hull** $\operatorname{conv} X$ of a set $X$ of points is the intersection of all convex sets that contain $X$.
+:::
+
+::: lean def:afg-convex-hull
 :::
 
 By @prop:afg-convex-combinations, $\operatorname{conv} X$ is the set of the convex combinations of points of $X$. An affine map $f$ keeps convex combinations, so $f(\operatorname{conv} X) = \operatorname{conv} f(X)$.
 
 ::: theorem thm:afg-caratheodory (Carathéodory's theorem)
 Each point of $\operatorname{conv} X$ is a convex combination of at most $n + 1$ points of $X$.
+:::
+
+::: lean thm:afg-caratheodory
 :::
 
 The proof is @exr:afg-caratheodory. Constantin Carathéodory proved the theorem in 1907 [@caratheodory1907].
@@ -38,6 +47,9 @@ $$ s = \sum_{i \in I} c_i = - \sum_{j \in J} c_j > 0 . $$
 Move the terms of $J$ to the other side and divide by $s$:
 $$ \sum_{i \in I} \frac{c_i}{s} X_i = \sum_{j \in J} \frac{-c_j}{s} X_j . $$
 Both sides are convex combinations, so the point they name lies in both convex hulls.
+:::
+
+::: lean thm:afg-radon
 :::
 
 The split of the theorem is a [Radon partition]{.idx}. @fig:afg-radon shows the three kinds of partitions of points in the plane.
@@ -58,6 +70,9 @@ Let $C_1, \dots, C_m$ be convex sets in $\mathcal{A}$ with $m \ge n + 1$. If eac
 By induction on $m$. For $m = n + 1$ the claim is the hypothesis. Let $m \ge n + 2$, and suppose the claim holds for $m - 1$ sets. For each $k$, the $m - 1$ sets other than $C_k$ have a common point $X_k$. There are $m \ge n + 2$ points $X_1, \dots, X_m$, so they are affinely dependent, and the proof of @thm:afg-radon splits the indices into two parts $I$ and $J$ with a point $X$ in $\operatorname{conv} \{ X_i : i \in I \}$ and in $\operatorname{conv} \{ X_j : j \in J \}$.
 
 We show that $X$ lies in each $C_k$. If $k \notin I$, then each $X_i$ with $i \in I$ lies in $C_k$, since $X_i$ lies in all sets except possibly $C_i$. As $C_k$ is convex, it contains $\operatorname{conv} \{ X_i : i \in I \}$, and so $X$. If $k \in I$, then $k \notin J$, and the same argument with $J$ shows $X \in C_k$.
+:::
+
+::: lean thm:afg-helly
 :::
 
 ::: figure fig:afg-helly {fig=g2-afg-helly}

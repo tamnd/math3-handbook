@@ -33,6 +33,9 @@ $$ \lvert T \rvert \, c_d \Big( \frac{\rho}{2} \Big)^d \le c_d \Big( 1 + \frac{\
 Add points of the sphere one at a time while the set stays separated. By the bound this stops, with a separated set $T$ to which no point can be added. Then each $y \in S^{d-1}$ has $\lVert y - t \rVert < \rho$ for some $t \in T$, so $T$ is a $\rho$-net.
 :::
 
+::: lean thm:jll-net
+:::
+
 @fig:jll-net shows a net of the circle.
 
 ::: figure fig:jll-net {fig=c5-jll-net width=0.9}
@@ -52,6 +55,9 @@ $$ \lVert A \rVert \le 2 \max_{t \in T} \lvert t^{\mathsf T} A t \rvert . $$
 By @thm:rayleigh, $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert$ for some unit vector $y$. Take $t \in T$ with $\lVert y - t \rVert < \frac14$. Then
 $$ y^{\mathsf T} A y - t^{\mathsf T} A t = (y - t)^{\mathsf T} A y + t^{\mathsf T} A (y - t) , $$
 and each term has the absolute value at most $\lVert y - t \rVert \, \lVert A \rVert \le \frac14 \lVert A \rVert$. So $\lVert A \rVert = \lvert y^{\mathsf T} A y \rvert \le \lvert t^{\mathsf T} A t \rvert + \frac12 \lVert A \rVert$, which gives the bound.
+:::
+
+::: lean lem:jll-net-norm
 :::
 
 ## Random matrices embed subspaces

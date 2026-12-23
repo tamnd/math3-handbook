@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/08-computably-enumerable/exercises.md
-source_hash: "0879ecef"
+source_hash: "7fedb55e"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,4 +80,7 @@ Dùng gói Go `examples/F5/ce`.
 
 ::: exercise exr:cenum-lean {level=2 lean=true}
 Trong Lean với Mathlib, chứng minh rằng một vị từ `p : ℕ → Prop` có một instance `DecidablePred`, có `REPred p` và `REPred fun n => ¬p n` là tính được. Dùng `ComputablePred.computable_iff_re_compl_re`, và cho biết đó là định lý nào của chương này.
+:::
+
+::: lean exr:cenum-lean
 :::

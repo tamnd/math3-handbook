@@ -6,7 +6,7 @@ title: Resolving a complex
 
 An injective resolution $\eta\colon M \to I$ is a quasi-isomorphism from a complex with one term. We now do the same for a complex $C$ with many terms. If we embed each $C^i$ in an injective object, the new terms bring new cohomology. So the proof adds one term at a time, and a pushout makes the correct term (@fig:resl-complex).
 
-::: lemma lem:resl-pushout (Pushout of a mono)
+::: lemma lem:resl-pushout (Pushout of a mono) {lean="none: the proof is long and is left to a later pass"}
 In an abelian category let $v\colon Y \to X$ be mono and $e\colon Y \to C$ a morphism. Let $S$ be the cokernel of $(v, -e)\colon Y \to X \oplus C$, with the morphisms $j_X\colon X \to S$ and $j_C\colon C \to S$. Then
 
 1. $j_Xv = j_Ce$, and $j_C$ is mono;
@@ -18,7 +18,7 @@ In an abelian category let $v\colon Y \to X$ be mono and $e\colon Y \to C$ a mor
 The equation in part 1 is the definition of $S$. We chase with covers (@prop:chcx-covers). Let $(x, c)$ be a pair with $j_Xx + j_Cc = 0$. After a cover it is $(vy, -ey)$ for some $y$, since $Y \to X \oplus C \to S$ is exact at $X \oplus C$. If $x = 0$, then $y = 0$, since $v$ is mono, and $c = 0$. So $j_C$ is mono. If $c = 0$, then $ey = 0$ and $x = vy$. So $\ker e \to \ker j_X$ is epi, and it is mono because $v$ is mono. For part 3, both $S/\operatorname{im} j_X$ and $C/\operatorname{im} e$ are the quotient of $X \oplus C$ by $X$ and the image of $(v, -e)$.
 :::
 
-::: theorem thm:resl-complex-injective (Injective resolution of a complex)
+::: theorem thm:resl-complex-injective (Injective resolution of a complex) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{A}$ be an abelian category with enough injectives, and let $C$ be a complex with $C^i = 0$ for all $i < m$. There is a complex $I$ of injective objects with $I^i = 0$ for $i < m$, and a quasi-isomorphism $u\colon C \to I$ that is mono in each degree.
 :::
 
@@ -41,7 +41,7 @@ Then $d^nd^{n-1} = 0$, and $u^{n+1}$ is mono. From $j_Xv = j_Ce$ we get $d^nu^n 
 
 Between bounded below complexes of injective objects, a quasi-isomorphism is a homotopy equivalence. The reason is a second form of the comparison theorem.
 
-::: lemma lem:resl-acyclic-maps (Maps from an acyclic complex)
+::: lemma lem:resl-acyclic-maps (Maps from an acyclic complex) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be an acyclic complex, and let $I$ be a complex of injective objects that is bounded below. Then every morphism $f\colon A \to I$ is homotopic to $0$.
 :::
 
@@ -49,7 +49,7 @@ Let $A$ be an acyclic complex, and let $I$ be a complex of injective objects tha
 We construct $s^i\colon A^i \to I^{i-1}$ with $f^i = ds^i + s^{i+1}d$ for all $i$. For small $i$ we have $I^i = 0$ and $I^{i-1} = 0$, and we take $s^i = 0$. Suppose that $s^i$ is given for $i \leq n$, with the equation for $i < n$. Let $g = f^n - ds^n\colon A^n \to I^n$. Then $gd = df^{n-1} - ds^nd = df^{n-1} - d(f^{n-1} - ds^{n-1}) = 0$. So $g$ is defined on $A^n/B^n(A) = A^n/Z^n(A)$, which is a subobject of $A^{n+1}$ through $d$. Since $I^n$ is injective, $g$ extends to $s^{n+1}\colon A^{n+1} \to I^n$ with $s^{n+1}d = g$.
 :::
 
-::: theorem thm:resl-injective-qis (Quasi-isomorphisms of injective complexes)
+::: theorem thm:resl-injective-qis (Quasi-isomorphisms of injective complexes) {lean="none: the proof is long and is left to a later pass"}
 Let $I$ and $J$ be complexes of injective objects that are bounded below. Then every quasi-isomorphism $f\colon I \to J$ is a homotopy equivalence.
 :::
 
@@ -57,7 +57,7 @@ Let $I$ and $J$ be complexes of injective objects that are bounded below. Then e
 The cone $E$ of $f$ has the terms $I^{i+1} \oplus J^i$. They are injective, and $E$ is bounded below. By @cor:lexh-cone-qis $E$ is acyclic, so its identity is homotopic to $0$ by @lem:resl-acyclic-maps. Hence $E$ is contractible, and $f$ is a homotopy equivalence (@thm:lexh-cone-contractible).
 :::
 
-::: proposition prop:resl-qis-hom (Maps into a complex of injective objects)
+::: proposition prop:resl-qis-hom (Maps into a complex of injective objects) {lean="none: the proof is long and is left to a later pass"}
 Let $s\colon A \to B$ be a quasi-isomorphism of complexes, and let $I$ be a complex of injective objects that is bounded below. Then the map $\operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(B, I) \to \operatorname{Hom}_{\mathsf{K}(\mathcal{A})}(A, I)$ with $g \mapsto gs$ is bijective.
 :::
 
@@ -81,7 +81,7 @@ The result is $\mathbb{Q} \to \mathbb{Q} \oplus \mathbb{Q}/\mathbb{Z} \to \mathb
 
 In $\mathcal{A}^{\mathrm{op}}$ the statements of this section say the following.
 
-::: corollary cor:resl-complex-projective (Projective resolution of a complex)
+::: corollary cor:resl-complex-projective (Projective resolution of a complex) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{A}$ be an abelian category.
 
 1. If $\mathcal{A}$ has enough projectives and $C^i = 0$ for all $i > m$, there is a complex $P$ of projective objects with $P^i = 0$ for $i > m$, and a quasi-isomorphism $P \to C$ that is epi in each degree.

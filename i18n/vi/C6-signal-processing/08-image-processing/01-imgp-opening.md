@@ -1,7 +1,7 @@
 ---
 title: "Bức ảnh là một bảng số"
 source: content/C6-signal-processing/08-image-processing/01-imgp-opening.md
-source_hash: "e21d8a3f"
+source_hash: "c8fcc2a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một bức ảnh chụp đen trắng là một bảng số, mỗi số ứng v�
 
 ::: definition def:imgp-image (Ảnh số)
 Một **ảnh số** có $M$ hàng và $N$ cột là một hàm thực $f$ trên các cặp $(i, j)$ với $0 \le i < M$ và $0 \le j < N$. Số $f[i,j]$ là mức xám ở hàng $i$, đếm từ trên xuống, và cột $j$, đếm từ trái sang. Mỗi cặp $(i, j)$ là một **điểm ảnh**.
+:::
+
+::: lean def:imgp-image
 :::
 
 Ở đây $0$ thường là màu đen, còn $1$ hoặc $255$ là màu trắng. *Biểu đồ tần số* của một ảnh đếm xem mỗi mức xám có bao nhiêu điểm ảnh. Nó không giữ lại vị trí của các điểm ảnh.
@@ -32,6 +35,9 @@ Từ trái sang phải: một bức ảnh có $64 \times 64$ điểm ảnh, trun
 Mặt nạ $h$ là tách biến nếu $h[k,l] = u[k] \, v[l]$ với hai vectơ $u$ và $v$. Bộ lọc có mặt nạ này là một **bộ lọc tách biến**.
 :::
 
+::: lean def:imgp-separable
+:::
+
 Viết dưới dạng ma trận, $h = u v^{\mathsf T}$ là một cột nhân với một hàng, như trong @fig:imgp-separable. Trung bình của $3 \times 3$ điểm ảnh có $u = v = \frac13 (1, 1, 1)$.
 
 ::: figure fig:imgp-separable {fig=c6-imgp-separable width=0.6}
@@ -40,6 +46,9 @@ Mặt nạ của bộ lọc Gauss có độ rộng $1$ là một cột nhân v�
 
 ::: proposition prop:imgp-separable (Mặt nạ tách biến có hạng 1)
 Một mặt nạ khác $0$ là tách biến khi và chỉ khi ma trận của nó có hạng $1$. Nếu $h = u v^{\mathsf T}$, bộ lọc có mặt nạ $h$ chính là bộ lọc với hàng $v^{\mathsf T}$, tiếp theo là bộ lọc với cột $u$.
+:::
+
+::: lean prop:imgp-separable
 :::
 
 Phần thứ nhất là một tính chất của ma trận. Với phần thứ hai, hãy lấy tổng theo $l$ trước trong @eq:imgp-filter:

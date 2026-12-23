@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Sudan"
 source: content/D5-coding-theory/13-list-decoding/04-ldec-sudan.md
-source_hash: "a18b4ad1"
+source_hash: "c5eba1ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Với phần 1, đặt $a = k - 1$. Với mỗi $j$ mà $0 \le j \le \ell$, có 
 Với phần 2, các ẩn là $N_k(D)$ hệ số của $Q$. Mỗi điều kiện $Q(\alpha_i, y_i) = 0$ là một phương trình tuyến tính không có hạng tử tự do. Ánh xạ tuyến tính từ các hệ số tới $n$ giá trị có hạng không quá $n$. Theo @thm:rank-nullity-maps, hạt nhân của nó có số chiều ít nhất $N_k(D) - n > 0$.
 :::
 
+::: lean prop:ldec-interpolation
+:::
+
 ::: proposition prop:ldec-divides (Nhiều vị trí trùng khớp cho một nhân tử)
 Cho $k \ge 2$, và cho $Q \ne 0$ có bậc có trọng số không quá $D$ và $Q(\alpha_i, y_i) = 0$ với mọi $i$. Nếu $\deg f < k$ và $f(\alpha_i) = y_i$ với hơn $D$ chỉ số $i$ thì $y - f(x)$ là ước của $Q(x, y)$.
 :::
@@ -50,6 +53,9 @@ Xem $Q$ là một đa thức theo $y$ với hệ số trong vành $\mathbb{F}_q[
 
 ::: definition def:ldec-sudan (Thuật toán Sudan)
 Cho $2 \le k \le n$, và cho $D$ là số nhỏ nhất với $N_k(D) > n$. **Thuật toán Sudan** cho $\operatorname{RS}_q[n, k]$ là @alg:ldec-sudan.
+:::
+
+::: lean def:ldec-sudan
 :::
 
 ::: algorithm alg:ldec-sudan (Sudan)
@@ -71,6 +77,9 @@ Theo @prop:ldec-interpolation, có một đa thức $Q$ như vậy. Cho $f$ khá
 Nếu $y - f_1, \dots, y - f_m$ là ước của $Q$ với các $f_i$ phân biệt thì các $f_i$ là $m$ nghiệm của $Q$, xem như một đa thức theo $y$ trên miền nguyên $\mathbb{F}_q[x]$. Theo @thm:pring-roots, $m \le \deg_y Q \le D/(k - 1)$.
 
 Về bán kính, cho $D \ge 1$. Theo cách chọn $D$, ta có $N_k(D - 1) \le n$, và @eq:ldec-count cho $D^2 < 2(k - 1)n$. Vậy $D < \sqrt{2n(k - 1)}$, và $D + 1 \le \lceil \sqrt{2n(k - 1)} \, \rceil$ vì $D$ là số nguyên. Với $D = 0$, bất đẳng thức cuối cũng đúng.
+:::
+
+::: lean thm:ldec-sudan
 :::
 
 ::: example ex:ldec-sudan-hand (Hai từ mã cho một từ)

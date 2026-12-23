@@ -1,14 +1,14 @@
 ---
 title: "Các đồng cấu liên tục"
 source: content/G12-lie-groups/02-exponential-map/06-gexp-continuous.md
-source_hash: "156a5f58"
+source_hash: "0cd85c6b"
 translator: agent
 reviewed_by: ""
 ---
 
 Một ánh xạ liên tục $f \colon \mathbb{R} \to \mathbb{R}$ có thể không có đạo hàm tại điểm nào cả. Nếu thêm $f(s + t) = f(s) + f(t)$ thì $f(t) = f(1) t$: trước hết điều này đúng với $t$ hữu tỉ, rồi đúng với mọi $t$ do tính liên tục. Điều tương tự xảy ra với mọi nhóm Lie. Tích biến tính liên tục thành tính trơn.
 
-::: theorem thm:gexp-continuous-smooth (Các đồng cấu liên tục thì trơn)
+::: theorem thm:gexp-continuous-smooth (Các đồng cấu liên tục thì trơn) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $F \colon G \to H$ là một đồng cấu liên tục giữa các nhóm Lie. Khi đó $F$ trơn.
 :::
 
@@ -26,7 +26,7 @@ Vế phải trơn theo $x$. Theo @prop:gexp-coordinates, các $x_i$ là tọa đ
 Cho $F \colon S^1 \to S^1$ là một đồng cấu liên tục. Khi đó $t \mapsto F(e^{it})$ là một đồng cấu liên tục $\mathbb{R} \to S^1$, nên nó là $e^{ict}$ với một $c \in \mathbb{R}$ nào đó. Giá trị của nó tại $2\pi$ là $1$, nên $c \in \mathbb{Z}$. Các đồng cấu liên tục $S^1 \to S^1$ là các lũy thừa $z \mapsto z^c$ với $c \in \mathbb{Z}$.
 :::
 
-::: corollary cor:gexp-unique-smooth (Một cấu trúc trơn)
+::: corollary cor:gexp-unique-smooth (Một cấu trúc trơn) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Một [[topological-group|nhóm tôpô]] có nhiều nhất một cấu trúc trơn làm cho nó thành một nhóm Lie với tôpô đã cho.
 :::
 

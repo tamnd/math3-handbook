@@ -1,14 +1,14 @@
 ---
 title: "Các nhóm cơ bản của các nhóm cổ điển compact"
 source: content/G12-lie-groups/03-closed-subgroups/07-gsub-pi1.md
-source_hash: "3bc25d77"
+source_hash: "a5c330dc"
 translator: agent
 reviewed_by: ""
 ---
 
 Các mặt cầu là các thương của $SU(n)$, $Sp(n)$ và $SO(n)$. Dãy khớp chuyển những gì ta biết về các mặt cầu sang các nhóm, lần lượt từng cỡ một.
 
-::: lemma lem:gsub-sphere-maps (Các ánh xạ từ mặt cầu hai chiều vào các mặt cầu)
+::: lemma lem:gsub-sphere-maps (Các ánh xạ từ mặt cầu hai chiều vào các mặt cầu) {lean="none: chứng minh cần phép xấp xỉ trơn các ánh xạ liên tục, mà Mathlib không có"}
 Cho $m \ge 3$. Mỗi ánh xạ liên tục $S^2 \to S^m$ đồng luân với một ánh xạ hằng.
 :::
 
@@ -16,7 +16,7 @@ Cho $m \ge 3$. Mỗi ánh xạ liên tục $S^2 \to S^m$ đồng luân với m�
 Ánh xạ đồng luân với một ánh xạ trơn $f$ (@prop:pou-approximation, mà G4 phát biểu không chứng minh). Vì $2 < m$, ảnh $f(S^2)$ có độ đo không trong $S^m$, theo trường hợp dễ @prop:pou-mini-sard của [[sard-theorem|định lý Sard]]. Vậy một điểm $q \in S^m$ nào đó không nằm trong ảnh. Không gian $S^m \setminus \{q\}$ đồng phôi với $\mathbb{R}^m$ qua phép chiếu nổi. Trong $\mathbb{R}^m$, mỗi ánh xạ đồng luân với một ánh xạ hằng, bằng $(x, s) \mapsto (1 - s)f(x)$.
 :::
 
-::: theorem thm:gsub-pi1-classical (Các nhóm cơ bản của các nhóm cổ điển compact)
+::: theorem thm:gsub-pi1-classical (Các nhóm cơ bản của các nhóm cổ điển compact) {lean="none: chứng minh cần dãy khớp dài của một phân thớ, mà Mathlib không có"}
 1. $SU(n)$ và $Sp(n)$ [[simply-connected-space|đơn liên]] với $n \ge 1$.
 2. $\pi_1(U(n)) \cong \mathbb{Z}$ với $n \ge 1$, và $\det \colon U(n) \to U(1)$ cảm sinh một đẳng cấu giữa các nhóm cơ bản.
 3. $\pi_1(SO(2)) \cong \mathbb{Z}$. Với $n \ge 3$, $\pi_1(SO(n)) \cong \mathbb{Z}/2$, và vòng xoay đầy đủ trong một mặt phẳng tọa độ là một vòng có lớp không tầm thường.

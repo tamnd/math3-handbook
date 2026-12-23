@@ -1,7 +1,7 @@
 ---
 title: Phép xáo bài kiểu riffle
 source: content/P4-stochastic-processes/04-mixing-first-look/05-mixt-riffle.md
-source_hash: "825fb989"
+source_hash: "ebe19b9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một lần xáo bài kiểu riffle cắt bộ bài thành hai xấp rồi để
 
 ::: definition def:mixt-riffle (Xáo bài kiểu riffle)
 Một lần **xáo bài kiểu riffle** $n$ lá gán cho mỗi vị trí của bộ bài mới một bit cân đối, một cách độc lập. Nếu có $M$ bit bằng $0$ thì $M$ lá trên cùng của bộ bài cũ là xấp thứ nhất. Chúng đi vào các vị trí có bit $0$, còn $n - M$ lá kia đi vào các vị trí có bit $1$. Bên trong mỗi xấp, thứ tự không thay đổi.
+:::
+
+::: lean def:mixt-riffle
 :::
 
 Vậy cỡ của xấp trên có phân phối nhị thức với các tham số $n$ và $\frac12$, và khi biết cỡ này, mọi cách đan xen hai xấp đều có khả năng như nhau (@fig:mixt-riffle). Mỗi danh sách trong $2^n$ danh sách bit có xác suất $2^{-n}$. Xích trên $n!$ thứ tự là tối giản, vì một lần xáo có thể đổi chỗ hai lá kề nhau bất kỳ và để yên các lá còn lại. Nó không tuần hoàn, vì dãy bit $0 \cdots 0 1 \cdots 1$ không thay đổi gì. Nó là một bước ngẫu nhiên trên nhóm các hoán vị, nên phân phối đều là dừng.
@@ -28,6 +31,9 @@ Cho $g_1, g_2, \ldots$ là các hoán vị ngẫu nhiên độc lập có cùng 
 
 ::: proof
 Tích thứ hai là nghịch đảo của $h = g_t \cdots g_2 g_1$. Vì các $g_i$ độc lập và có cùng phân phối, $h$ có phân phối của $g_1 g_2 \cdots g_t$. Vậy tích thứ hai có phân phối của $(g_1 \cdots g_t)^{-1}$. Ánh xạ $g \mapsto g^{-1}$ là một song ánh của $n!$ hoán vị. Nó hoán vị các số hạng $|\mu(g) - \frac{1}{n!}|$ của khoảng cách biến phân toàn phần, và các tỉ số $n! \, \mu(g)$ của khoảng cách tách. Vậy không khoảng cách nào thay đổi.
+:::
+
+::: lean lem:mixt-inverse
 :::
 
 Một phép xáo áp dụng một hoán vị ngẫu nhiên của các vị trí lên bộ bài. Sau $t$ lần xáo, bộ bài là bộ bài ban đầu được di chuyển bởi một tích của $t$ hoán vị độc lập có cùng phân phối. Thứ tự nhân không ảnh hưởng đến phân phối. Từ một điểm xuất phát khác, các tích được nhân với một hoán vị cố định, và đây lại là một song ánh. Vậy $d(t)$ và $s(t)$ là các khoảng cách trong bổ đề, cho phép xáo kiểu riffle và cho phép xáo ngược của nó.
@@ -113,6 +119,9 @@ func RiffleTV(n, k int) *big.Rat {
     return sum.Mul(sum, big.NewRat(1, 2))
 }
 ```
+:::
+
+::: lean alg:mixt-riffle
 :::
 
 Với $n = 52$, hàm này cho bảng của Mục 4.1. Phép thử của nó so sánh hàm với các ma trận đầy đủ của các phép xáo 4 lá và 5 lá, cho cả phép xáo xuôi và phép xáo ngược. Phần tóm tắt của bài báo nói rằng $\frac32 \log_2 n + \theta$ lần xáo là cần và đủ để trộn đều $n$ lá bài [@bayerdiaconis1992]. Với $n = 52$, số hạng đầu bằng $8.55$. Vậy với $n$ lớn, khoảng cách ở gần 1 trước thời điểm này và giảm xuống gần 0 trong một cửa sổ có độ rộng bị chặn quanh nó. Một cú sụt đột ngột như vậy có lý thuyết riêng, và P14 sẽ tiếp tục với nó.

@@ -1,7 +1,7 @@
 ---
 title: "Các hợp thành"
 source: content/A10-homological-algebra/13-total-derived-functors/03-tdrf-composites.md
-source_hash: "cca309eb"
+source_hash: "43755ca8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $F\colon \mathcal{A} \to \mathcal{B}$ và $G\colon \mathcal{B} \to \mathcal{C}$ là các hàm tử cộng tính. Các nhóm $R^iG(R^jF(A))$ không xác định $R^n(GF)(A)$, và Chương 10 đã cần một dãy phổ. Với các hàm tử trên các phạm trù dẫn xuất, có một đẳng cấu. Ta phát biểu nó cho $\mathsf{K}^+$. Cùng chứng minh đó dùng được cho $\mathsf{K}(R)$ và cho phía trái.
 
-::: theorem thm:tdrf-composite (Hàm tử dẫn xuất của một hợp thành)
+::: theorem thm:tdrf-composite (Hàm tử dẫn xuất của một hợp thành) {lean="none: Mathlib có cấu xạ so sánh cho một hợp thành của các hàm tử dẫn xuất, nhưng không có điều kiện trên các lớp tương thích làm nó thành một đẳng cấu"}
 Cho $\mathcal{L}$ là một lớp tương thích với $F$ trên $\mathsf{K}^+(\mathcal{A})$ và $\mathcal{M}$ là một lớp tương thích với $G$ trên $\mathsf{K}^+(\mathcal{B})$, và giả sử rằng $F(L) \in \mathcal{M}$ với mọi $L \in \mathcal{L}$. Khi đó $\mathcal{L}$ tương thích với $GF$, và có một đẳng cấu chính tắc
 $$ \zeta\colon \mathbf{R}(GF) \to \mathbf{R}G \circ \mathbf{R}F . $$ {#eq:tdrf-composite}
 :::
@@ -35,7 +35,7 @@ Giả thiết về một hợp thành. Lớp $\mathcal{L}$ phải rơi vào $\ma
 
 Các phép cắt cụt của $B = \mathbf{R}F(A)$ cho một dãy phổ có cùng trang $2$ và cùng giới hạn với dãy phổ Grothendieck (@fig:tdrf-truncation).
 
-::: theorem thm:tdrf-spectral (Dãy phổ của các phép cắt cụt)
+::: theorem thm:tdrf-spectral (Dãy phổ của các phép cắt cụt) {lean="none: phát biểu dùng dãy phổ của các phép cắt cụt của một phức, mà Mathlib không có"}
 Cho $G\colon \mathcal{B} \to \mathcal{C}$ là khớp trái, cho $\mathcal{B}$ có đủ vật nội xạ, và cho $B$ là một phức trong $\mathcal{B}$ với $H^i(B) = 0$ với $i < 0$. Có một dãy phổ tự nhiên hội tụ ở góc phần tư thứ nhất
 $$ E_2^{a,b} = R^aG(H^b(B)) \Rightarrow H^{a+b}(\mathbf{R}G(B)) . $$ {#eq:tdrf-spectral}
 Với $B = \mathbf{R}F(A)$, trong đó $A$ thuộc $\mathcal{A}$, dưới giả thiết của @thm:grss-grothendieck, nó là $R^aG(R^bF(A)) \Rightarrow R^{a+b}(GF)(A)$.

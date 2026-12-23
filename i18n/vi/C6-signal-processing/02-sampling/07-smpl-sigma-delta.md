@@ -1,7 +1,7 @@
 ---
 title: "Một bit là đủ"
 source: content/C6-signal-processing/02-sampling/07-smpl-sigma-delta.md
-source_hash: "fdfac598"
+source_hash: "84e58715"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Mỗi ngày bạn nợ một người bạn thêm $0.4$ đồng xu, mà bạn ch
 ::: definition def:smpl-sigma-delta (Bộ chuyển đổi sigma-delta)
 Cho $x$ là một tín hiệu thực với $|x[n]| \le 1$. **Điều chế sigma-delta** tạo ra từ nó các bit $q[n] \in \{1, -1\}$ cùng một sai số dồn $u[n]$, gọi là trạng thái, theo quy tắc
 $$ q[n] = \begin{cases} 1 & \text{nếu } u[n-1] + x[n] \ge 0 , \\ -1 & \text{nếu } u[n-1] + x[n] < 0 , \end{cases} \qquad u[n] = u[n-1] + x[n] - q[n] . $$ {#eq:smpl-sigma-delta}
+:::
+
+::: lean def:smpl-sigma-delta
 :::
 
 ::: example ex:smpl-sigma-delta-constant (Hằng số 0.4)
@@ -35,6 +38,9 @@ Cho $|x[n]| \le 1$ với mọi số nguyên $n$, và cho $|u[0]| \le 1$.
 
 1. Quy tắc @eq:smpl-sigma-delta với $n = 1, 2, 3, \dots$ cho $|u[n]| \le 1$ với mọi $n \ge 0$.
 2. Cũng có các bit $q[n]$ và các trạng thái $u[n]$ với mọi $n \le 0$, sao cho $|u[n]| \le 1$ và $u[n] = u[n-1] + x[n] - q[n]$.
+:::
+
+::: lean lem:smpl-sigma-delta-state
 :::
 
 Nếu $0 \le u[n-1] + x[n] \le 2$ thì ta trừ $1$, và nếu $-2 \le u[n-1] + x[n] < 0$ thì ta cộng $1$. Cả hai trường hợp đều cho kết quả trong $[-1, 1]$. Với phần 2, ta chạy quy tắc ngược theo thời gian. @exr:smpl-sigma-delta-state yêu cầu chứng minh.

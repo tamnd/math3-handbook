@@ -1,7 +1,7 @@
 ---
 title: Tính tới hạn
 source: content/P4-stochastic-processes/08-branching-processes/02-brp-criticality.md
-source_hash: "103a4d33"
+source_hash: "62b478c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,6 +9,9 @@ reviewed_by: ""
 ::: definition def:brp-offspring (Phân phối số con)
 Cho một quá trình phân nhánh. Phân phối $(p_k)_{k \ge 0}$ của số con $\xi$ của một cá thể là **phân phối số con** của quá trình. Ta viết
 $$ f(s) = \sum_{k=0}^{\infty} p_k s^k \quad (0 \le s \le 1) , \qquad m = f'(1) = \mathbb{E}[\xi] \in [0, \infty] , \qquad \sigma^2 = \operatorname{Var}(\xi) \text{ nếu } m < \infty . $$
+:::
+
+::: lean def:brp-offspring
 :::
 
 Trong cả chương, dòng bắt đầu với một cá thể, $Z_0 = 1$, và $p_1 < 1$. Nếu $p_1 = 1$ thì mỗi thế hệ có đúng một thành viên, và không có gì để nghiên cứu. Phép lặp thứ $n$ của $f$ là $f_n$, với $f_0(s) = s$ và $f_{n+1} = f \circ f_n$. Nó là hàm sinh của $Z_n$, và $\mathbb{E}[Z_n] = m^n$ (@prop:gf-generation-pgf). Vậy $\mathbb{P}(Z_n = 0) = f_n(0)$, và các số này tăng tới [[extinction-probability|xác suất tuyệt chủng]] $q$, nghiệm nhỏ nhất của $f(s) = s$ trong $[0, 1]$ (@thm:extinction-probability).
@@ -21,6 +24,9 @@ Vậy một thế hệ như thế rốt cuộc không còn con cháu nào sống
 Ta gọi một quá trình phân nhánh là **quá trình phân nhánh dưới tới hạn** nếu $m < 1$, **quá trình phân nhánh tới hạn** nếu $m = 1$, và **quá trình phân nhánh trên tới hạn** nếu $m > 1$.
 :::
 
+::: lean def:brp-criticality
+:::
+
 ::: theorem thm:brp-criticality (Tuyệt chủng hoặc tăng ra vô cùng)
 Cho $p_1 < 1$. Hầu chắc chắn, hoặc $Z_n = 0$ với mọi $n$ đủ lớn, hoặc $Z_n \to \infty$. Trường hợp thứ nhất có xác suất $q$. Trong trường hợp dưới tới hạn và trường hợp tới hạn, $q = 1$. Trong trường hợp trên tới hạn, $q < 1$.
 :::
@@ -29,6 +35,9 @@ Cho $p_1 < 1$. Hầu chắc chắn, hoặc $Z_n = 0$ với mọi $n$ đủ lớn
 Ta chứng tỏ rằng mỗi trạng thái $k \ge 1$ của xích là tạm thời. Nếu $p_0 > 0$, xích đi từ $k$ đến $0$ trong một bước với xác suất $p_0^k > 0$, và sau đó nó không bao giờ quay lại $k$. Nếu $p_0 = 0$ thì mỗi cá thể có ít nhất một con, nên các kích thước không bao giờ giảm. Xích rời $k$ trong một bước với xác suất $1 - p_1^k > 0$, và sau đó nó luôn ở trên $k$.
 
 Một trạng thái tạm thời chỉ được thăm hữu hạn lần, hầu chắc chắn (@prop:markov-returns-geometric). Lấy hợp của các biến cố ngoại lệ theo $k = 1, 2, \ldots$. Hầu chắc chắn, với mỗi $K$, xích chỉ ở trong $\{1, \ldots, K\}$ hữu hạn lần. Nếu nó không bao giờ bằng $0$ thì với mỗi $K$ ta có $Z_n > K$ với mọi $n$ đủ lớn, tức là $Z_n \to \infty$. Các khẳng định còn lại là @thm:extinction-probability của P1.
+:::
+
+::: lean thm:brp-criticality
 :::
 
 Vậy với mọi trung bình, không dòng nào sống mãi ở một kích thước vừa phải. Trong trường hợp tới hạn, kích thước trung bình bằng 1 ở mỗi thế hệ, thế mà dòng vẫn tuyệt chủng: một vài dòng lớn giữ cho trung bình bằng 1.
@@ -55,6 +64,9 @@ func Extinction(f func(float64) float64, tol float64) (float64, int) {
     }
 }
 ```
+:::
+
+::: lean alg:brp-extinction
 :::
 
 Với $p_0 = \frac14$ và $p_2 = \frac34$, nó trả về $0.3333$, và nghiệm đúng là $\frac13$ (@exr:brp-one-quarter). Với phân phối Lotka, nó cho $q = 0.8797$, giá trị trong bài báo của Lotka. Vậy trong 100 dòng họ, mỗi dòng có một người khởi đầu, khoảng 88 dòng tuyệt chủng, dù trung bình lớn hơn 1. Các bước đầu tiên là

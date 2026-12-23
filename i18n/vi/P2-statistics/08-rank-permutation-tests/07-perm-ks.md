@@ -1,7 +1,7 @@
 ---
 title: Kiểm định Kolmogorov-Smirnov
 source: content/P2-statistics/08-rank-permutation-tests/07-perm-ks.md
-source_hash: "0849fb2a"
+source_hash: "67b44015"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,6 +31,9 @@ và $D_n$ có phân phối của cùng biểu thức đó khi thay $F_0(X_{(i)})
 Viết $x_{(0)} = -\infty$ và $x_{(n+1)} = \infty$, với $F_0(x_{(0)}) = 0$ và $F_0(x_{(n+1)}) = 1$. Trên $[x_{(i)}, x_{(i+1)})$, hàm $F_n$ bằng $\frac in$, và $F_0$ tăng từ $F_0(x_{(i)})$ đến giới hạn trái $F_0(x_{(i+1)})$ của nó, theo tính liên tục. Vậy cận trên đúng của $|F_n - F_0|$ ở đó là số lớn hơn trong $|\frac in - F_0(x_{(i)})|$ và $|F_0(x_{(i+1)}) - \frac in|$. Mỗi đại lượng $\pm(\frac in - F_0(x_{(i)}))$ và $\pm(F_0(x_{(i+1)}) - \frac in)$ không vượt quá một số hạng của công thức, vì $F_0(x_{(i)}) - \frac in < F_0(x_{(i)}) - \frac{i-1}{n}$ và $\frac in - F_0(x_{(i+1)}) < \frac{i+1}{n} - F_0(x_{(i+1)})$. Ngược lại, mỗi số hạng của công thức là một giá trị hoặc một giới hạn trái của $F_n - F_0$ hoặc $F_0 - F_n$. Vậy $D_n$ là giá trị lớn nhất của các số hạng.
 
 Cho $U_i = F_0(X_i)$. Với $u \in (0, 1)$, cho $q = \max\{x : F_0(x) = u\}$, giá trị này tồn tại vì $F_0$ liên tục và tiến về 0 và 1. Khi đó $F_0(x) \le u$ khi và chỉ khi $x \le q$, nên $P(U_i \le u) = F_0(q) = u$: mỗi $U_i$ có phân phối đều trên $[0, 1]$, và các $U_i$ độc lập. Vì $F_0$ không giảm, $F_0(X_{(i)})$ là giá trị nhỏ thứ $i$ trong các $U_j$. Vậy $D_n$ là cùng một hàm của $U_{(1)}, \dots, U_{(n)}$ với mọi $F_0$ liên tục.
+:::
+
+::: lean thm:perm-ks-distribution-free
 :::
 
 ```go file=examples/P2/rank/ks.go region=ks

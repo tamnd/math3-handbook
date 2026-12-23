@@ -10,6 +10,9 @@ We know a linear map on a finite-dimensional space when we know it on a basis. F
 The **unit impulse** is the signal $\delta$ with $\delta[0] = 1$ and $\delta[n] = 0$ for $n \ne 0$. The **impulse response** of an LTI system $T$, defined on a space that contains $\delta$, is the signal $h = T\delta$.
 :::
 
+::: lean def:ltis-impulse-response
+:::
+
 The average of three neighbors has $h[n] = \frac13$ for $n = -1, 0, 1$ and $h[n] = 0$ for the other $n$. The recursion starts from rest, so $h[n] = 0$ for $n < 0$ and $h[0] = 0.1$. After the time $0$ the input is $0$, so $h[n] = 0.1 \cdot 0.9^n$ for $n \ge 0$. These samples add up to $1$.
 
 The shifted impulse $S^k\delta$ is $1$ at the time $k$ and $0$ elsewhere. So a finite signal is the finite sum $x = \sum_k x[k]\, S^k\delta$. Linearity and time invariance give the output, since $TS = ST$ implies $TS^{-1} = S^{-1}T$:

@@ -4,7 +4,7 @@ title: Orbits
 
 G4 sketched a proof that a manifold with a transitive action is a quotient of the group (@thm:lgp-homogeneous). With @thm:gsub-quotient we can treat each [[orbit|orbit]] of each smooth action, and complete that proof.
 
-::: proposition prop:gsub-orbit (Orbits are quotients)
+::: proposition prop:gsub-orbit (Orbits are quotients) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 Let a Lie group $G$ act smoothly on a manifold $M$. Let $x \in M$ have the orbit $Gx$ and the stabilizer $G_x$, and let
 $$ j \colon G/G_x \to M , \qquad j(gG_x) = gx . $$ {#eq:gsub-orbit-map}
 
@@ -51,7 +51,7 @@ The flags in $\mathbb{C}^3$ form a manifold of dimension $9 - 3 = 6$. The flags 
 A complete flag in $\mathbb{R}^3$. (a) A line $E_1$ in a plane $E_2$. (b) The section with the plane $z = 1$ gives a point $p$ on a line $\ell$ of the projective plane.
 :::
 
-::: proposition prop:gsub-flag (Two groups, one flag manifold)
+::: proposition prop:gsub-flag (Two groups, one flag manifold) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 Let $B$ be the group of the invertible upper triangular matrices in $GL(n, \mathbb{C})$. The map $U(n)/T^n \to GL(n, \mathbb{C})/B$, $gT^n \mapsto gB$, is a diffeomorphism.
 :::
 

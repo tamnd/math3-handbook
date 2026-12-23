@@ -1,0 +1,13 @@
+key: preisspeight2015
+type: article
+authors: [David Preiss, Gareth Speight]
+title: Differentiability of Lipschitz functions in Lebesgue null sets
+journal: Inventiones Mathematicae
+volume: 199
+number: 2
+year: 2015
+pages: 517-559
+doi: 10.1007/s00222-014-0520-5
+arxiv: "1304.6916"
+open: true
+note: For n > 1 there is a null set of R^n that contains a point of differentiability of every Lipschitz map from R^n to R^(n-1).

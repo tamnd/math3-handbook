@@ -1,0 +1,12 @@
+key: erdos1946
+type: article
+authors: [Paul Erdős]
+title: On sets of distances of n points
+journal: The American Mathematical Monthly
+volume: 53
+number: 5
+year: 1946
+pages: 248-250
+doi: 10.2307/2305092
+open: false
+note: Asks how often the same distance can occur between n points of the plane, and bounds the number of these pairs by n^{3/2}.

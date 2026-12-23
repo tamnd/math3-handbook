@@ -1,7 +1,7 @@
 ---
 title: Tính vững
 source: content/P2-statistics/04-maximum-likelihood/05-mle-consistency.md
-source_hash: "3554fc89"
+source_hash: "d0bd552b"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,6 +66,9 @@ Cho $\Theta = \{\theta_0, \theta_1, \dots, \theta_k\}$ hữu hạn, cho mô hìn
 Với mỗi $j \ge 1$, luật mạnh cho $\frac1n \big(\ell_n(\theta_j) - \ell_n(\theta_0)\big) \to M(\theta_j) - M(\theta_0) = -D(f_{\theta_0} \,\|\, f_{\theta_j})$ với xác suất 1. Giới hạn âm theo @thm:mle-gibbs và tính khả định. Vậy với mỗi $j$ có một số ngẫu nhiên $N_j$, hữu hạn với xác suất 1, với $\ell_n(\theta_j) < \ell_n(\theta_0)$ với mọi $n \ge N_j$. Với $n \ge \max_j N_j$, giá trị $\theta_0$ là cực đại duy nhất.
 :::
 
+::: lean prop:mle-consistency-finite
+:::
+
 Với một khoảng tham số, sự hội tụ tại mỗi $\theta$ cố định tự nó chưa đủ: các đường cong ngẫu nhiên có thể có một gai cao ở xa $\theta_0$. Tính lõm loại trừ điều này, và nó đúng trong nhiều mô hình, như các mô hình Bernoulli, Poisson và mũ, và mọi họ mũ theo tham số tự nhiên của nó (@prop:mle-expfam).
 
 ::: theorem thm:mle-consistency (Tính vững của MLE)
@@ -76,6 +79,9 @@ Cho $\Theta$ là một khoảng mở, cho mô hình khả định với $f(x; \t
 Cố định $\varepsilon > 0$ với $\theta_0 \pm \varepsilon \in \Theta$. Theo luật yếu (@thm:weak-law), $\frac1n \ell_n(\theta) \to M(\theta)$ theo xác suất tại ba điểm $\theta_0 - \varepsilon$, $\theta_0$ và $\theta_0 + \varepsilon$. Vì $M(\theta_0) > M(\theta_0 \pm \varepsilon)$, biến cố
 $$ A_n = \{ \ell_n(\theta_0) > \ell_n(\theta_0 - \varepsilon) \text{ và } \ell_n(\theta_0) > \ell_n(\theta_0 + \varepsilon) \} $$
 có $P_{\theta_0}(A_n) \to 1$. Trên $A_n$, lấy $\theta > \theta_0 + \varepsilon$ bất kỳ. Viết $\theta_0 + \varepsilon = t\theta_0 + (1 - t)\theta$ với $0 < t < 1$. Tính lõm cho $\ell_n(\theta_0 + \varepsilon) \ge t\,\ell_n(\theta_0) + (1-t)\,\ell_n(\theta)$. Nếu $\ell_n(\theta) \ge \ell_n(\theta_0 + \varepsilon)$ thì điều này sẽ cho $\ell_n(\theta_0 + \varepsilon) \ge \ell_n(\theta_0)$, sai trên $A_n$. Vậy $\ell_n(\theta) < \ell_n(\theta_0 + \varepsilon) < \ell_n(\theta_0)$. Điều tương tự đúng với $\theta < \theta_0 - \varepsilon$. Một hàm lõm trên một khoảng mở thì liên tục, nên $\ell_n$ có cực đại trên $[\theta_0 - \varepsilon, \theta_0 + \varepsilon]$. Cực đại đó nằm bên trong khoảng, nên nó là một cực đại địa phương, và với một hàm lõm thì nó là cực đại toàn cục. Do đó trên $A_n$ một MLE tồn tại và mọi MLE nằm trong $(\theta_0 - \varepsilon, \theta_0 + \varepsilon)$, và $P_{\theta_0}(|\hat\theta_n - \theta_0| < \varepsilon) \ge P_{\theta_0}(A_n) \to 1$.
+:::
+
+::: lean thm:mle-consistency
 :::
 
 Không có tính lõm, tính vững cần kiểm soát $\ell_n$ trên toàn bộ không gian tham số cùng một lúc. Abraham Wald chứng minh tính vững của MLE năm 1949 dưới những điều kiện tổng quát loại này [@wald1949]. Sách của Van der Vaart đưa ra các phiên bản tổng quát với chứng minh đầy đủ [@vandervaart1998].

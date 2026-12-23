@@ -11,6 +11,9 @@ Let $A, B \subseteq \mathbb{N}$.
 2. A **one-one reduction** is a many-one reduction that is injective. If there is one, we write $A \le_1 B$.
 :::
 
+::: lean def:rice-many-one
+:::
+
 The word many-one says that $f$ may send many questions to one. A one-one reduction implies a many-one reduction, so $A \le_1 B$ implies $A \le_m B$. @fig:rice-reduction draws a reduction as two boxes: the map $f$ goes first, and a decider for $B$ after it. Sets of words or of pairs are reduced in the same way, through their codes.
 
 ::: figure fig:rice-reduction {fig=f5-rice-reduction width=0.9}
@@ -31,12 +34,18 @@ The same holds for $\le_1$.
 2. $x \in A \iff f(x) \in B$ says the same as $x \notin A \iff f(x) \notin B$, so the same $f$ serves.
 :::
 
+::: lean prop:rice-transitive
+:::
+
 ::: proposition prop:rice-down (Decidability goes down)
 Let $A \le_m B$. If $B$ is decidable, so is $A$. So if $A$ is not decidable, neither is $B$.
 :::
 
 ::: proof
 Let $f$ reduce $A$ to $B$. Then $\chi_A = \chi_B \circ f$, a composition of total computable functions (@def:rgm-decidable).
+:::
+
+::: lean prop:rice-down
 :::
 
 The second sentence of @prop:rice-down is how the rest of the chapter uses reductions. To prove that $B$ is undecidable, reduce a known undecidable set, most often $K$, *to* $B$. The direction matters. A reduction of $B$ to $K$ says only that $B$ is no harder than $K$, and every decidable set has one (@exr:rice-decidable-reduces).
@@ -53,6 +62,9 @@ $K \le_1 K_0$ and $K_0 \le_1 K$.
 The first was shown above. For the second, let $P_c$ be the program of two inputs that, on $(z, y)$, ignores $y$, computes $e$ and $x$ with $z = \pi(e, x)$ and runs $\Phi(e, x)$. It is a program by @thm:halt-universal and @thm:rgm-pairing-computable. Let $f(z) = s^1_1(c, z)$. For every input $y$, $P_{f(z)}$ on $y$ does what $P_c$ does on $(z, y)$. So
 $$ f(z) \in K \iff \varphi_{f(z)}(f(z)) \downarrow \iff \Phi(e, x) \downarrow \iff z \in K_0. $$
 The function $f$ is primitive recursive by @thm:halt-smn, and it is injective by @exr:halt-smn-length.
+:::
+
+::: lean prop:rice-k-k0
 :::
 
 The proof shows the pattern that recurs in this chapter. To make questions about a set $B$ out of $K$, build from $e$ a program whose behaviour depends on whether $P_e$ halts on $e$, and let the s-m-n theorem compute its number. The program $P_{f(z)}$ does not need its own input, and only the fact that it halts or not carries the answer.

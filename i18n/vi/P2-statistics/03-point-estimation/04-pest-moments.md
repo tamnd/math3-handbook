@@ -1,7 +1,7 @@
 ---
 title: Phương pháp mômen
 source: content/P2-statistics/03-point-estimation/04-pest-moments.md
-source_hash: "2a190e21"
+source_hash: "6a0646da"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,6 +56,9 @@ Giả sử $E_\theta |X_1|^k < \infty$ với mọi $\theta$, ánh xạ mômen $\
 Cố định $\theta \in \Theta$, và cho $\hat m^{(n)}$ là vectơ của $k$ mômen mẫu đầu tiên của $X_1, \dots, X_n$. Vì $E_\theta |X_1|^j < \infty$ với $j \le k$, luật mạnh (@thm:strong-law) cho $\hat m_j^{(n)} \to \mu_j(\theta)$ hầu chắc chắn với mỗi $j$. Vậy có một biến cố $A$ với $P_\theta(A) = 1$ mà trên đó $\hat m^{(n)} \to \mu(\theta)$.
 
 Cố định một kết cục trong $A$. Điểm $\mu(\theta)$ nằm trong tập mở $U$, nên có một hình cầu quanh nó nằm trong $U$, và $\hat m^{(n)}$ nằm trong hình cầu này với mọi $n$ đủ lớn. Với những $n$ này, ước lượng là $\hat\theta_n = \mu^{-1}(\hat m^{(n)})$, theo @def:pest-method-of-moments. Vì $\mu^{-1}$ liên tục tại $\mu(\theta)$, ta được $\hat\theta_n \to \mu^{-1}(\mu(\theta)) = \theta$, như trong chứng minh của @lem:pest-continuous-map. Điều này đúng trên $A$, nên $\hat\theta_n \to \theta$ hầu chắc chắn.
+:::
+
+::: lean thm:pest-moments-consistent
 :::
 
 Với mô hình gamma, ánh xạ mômen theo kỳ vọng và phương sai là $(\alpha, \beta) \mapsto (\frac\alpha\beta, \frac{\alpha}{\beta^2})$, từ $(0, \infty)^2$ lên $(0, \infty)^2$, với ánh xạ ngược liên tục $(m, v) \mapsto (\frac{m^2}{v}, \frac mv)$. Theo các mômen gốc, ảnh là tập mở $U = \{(m_1, m_2) : m_1 > 0, \ m_2 > m_1^2\}$. Vậy $\hat\alpha$ và $\hat\beta$ vững mạnh. Một mẫu từ một phân phối liên tục rơi ra ngoài $U$ chỉ khi mọi $X_i$ bằng nhau, điều này có xác suất 0.

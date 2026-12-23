@@ -6,13 +6,13 @@ title: Acyclic objects
 
 Injective resolutions are good for proofs and bad for computations. An injective abelian group such as $\mathbb{Q}$ or $\mathbb{Q}/\mathbb{Z}$ is still small, but over a group ring or for sheaves the injective objects are large. We need less than injectivity.
 
-::: definition def:drvf-acyclic (Acyclic object)
+::: definition def:drvf-acyclic (Acyclic object) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $\mathcal{A}$ have enough injectives, and let $F\colon \mathcal{A} \to \mathcal{B}$ be left exact. An object $Q$ of $\mathcal{A}$ is an **acyclic object for a functor** $F$, or $F$-acyclic, when $R^iF(Q) = 0$ for all $i > 0$.
 :::
 
 Injective objects are acyclic for every $F$. If $0 \to A \to Q \to C \to 0$ is exact and $Q$ is $F$-acyclic, then every third term of @eq:drvf-long is $0$ in positive degrees. So $R^iF(C) \cong R^{i+1}F(A)$ for $i \geq 1$, and $R^1F(A)$ is the cokernel of $F(Q) \to F(C)$. We repeat this and lower the degree step by step. The method is called **dimension shifting**.
 
-::: proposition prop:drvf-shifting (Dimension shifting)
+::: proposition prop:drvf-shifting (Dimension shifting) {lean="none: the proof is long and is left to a later pass"}
 Let $n \geq 1$, and let $0 \to A \to Q^0 \to \cdots \to Q^{n-1} \to C \to 0$ be exact with $F$-acyclic objects $Q^0, \dots, Q^{n-1}$. Then $R^iF(C) \cong R^{i+n}F(A)$ for all $i \geq 1$, and $R^nF(A)$ is isomorphic to the cokernel of $F(Q^{n-1}) \to F(C)$.
 :::
 
@@ -24,7 +24,7 @@ A long exact sequence with acyclic terms $Q^j$, cut into short exact sequences. 
 
 ## Every acyclic resolution will do
 
-::: lemma lem:drvf-acyclic-complex (Acyclic complexes of acyclic objects)
+::: lemma lem:drvf-acyclic-complex (Acyclic complexes of acyclic objects) {lean="none: the proof is long and is left to a later pass"}
 Let $C$ be an acyclic complex that is bounded below, with $F$-acyclic terms $C^i$. Then $F(C)$ is acyclic.
 :::
 
@@ -32,7 +32,7 @@ Let $C$ be an acyclic complex that is bounded below, with $F$-acyclic terms $C^i
 The sequences $0 \to Z^i(C) \to C^i \to Z^{i+1}(C) \to 0$ are exact. For small $i$, $Z^i(C) = 0$. If $Z^i(C)$ is $F$-acyclic, then so is $Z^{i+1}(C)$, since $R^jF(Z^{i+1}(C))$ lies between $R^jF(C^i) = 0$ and $R^{j+1}F(Z^i(C)) = 0$ in @eq:drvf-long. So all $Z^i(C)$ are $F$-acyclic, and $0 \to F(Z^i(C)) \to F(C^i) \to F(Z^{i+1}(C)) \to 0$ is exact for every $i$. So the kernel of $F(C^i) \to F(C^{i+1})$ is $F(Z^i(C))$, and it is the image of $F(C^{i-1})$.
 :::
 
-::: theorem thm:drvf-acyclic (Acyclic resolutions compute derived functors)
+::: theorem thm:drvf-acyclic (Acyclic resolutions compute derived functors) {lean="none: the proof is long and is left to a later pass"}
 Let $F$ be left exact and let $\mathcal{A}$ have enough injectives. Let $A \to Q$ be a resolution of $A$ by $F$-acyclic objects, that is, a quasi-isomorphism with $Q^i = 0$ for $i < 0$ and all $Q^i$ $F$-acyclic. Let $A \to I$ be an injective resolution. Each lift $\varphi\colon Q \to I$ of $1_A$ induces isomorphisms $H^i(F(Q)) \cong H^i(F(I)) = R^iF(A)$ for all $i$, and these do not depend on $\varphi$.
 :::
 
@@ -48,7 +48,7 @@ The modules $E(M)$ of @ex:drvf-c2 are acyclic for the invariants. The mono $A \t
 
 ## Composition with an exact functor
 
-::: proposition prop:drvf-exact-composite (Composition with an exact functor)
+::: proposition prop:drvf-exact-composite (Composition with an exact functor) {lean="none: the proof is long and is left to a later pass"}
 Let $F\colon \mathcal{A} \to \mathcal{B}$ be left exact, and let $\mathcal{A}$ have enough injectives.
 
 1. If $E\colon \mathcal{B} \to \mathcal{C}$ is exact, then $R^i(EF) \cong E(R^iF)$ for all $i$.

@@ -71,6 +71,9 @@ $$ \operatorname{N}(y) = \frac{c_j^n \operatorname{N}(a)^{n-1}}{p^n} $$
 has $p^{n-1}$ in the numerator and $p^n$ in the denominator, and $p$ does not divide $c_j$. This is not an integer, a contradiction.
 :::
 
+::: lean lem:nrmd-eisenstein
+:::
+
 The lemma is often used after a shift. For every integer $c$ we have $\mathbb{Z}[a] = \mathbb{Z}[a - c]$, and $a - c$ is a root of $f(x + c)$.
 
 ::: example ex:nrmd-cube-root-10 (The field of the cube root of 10, finished)

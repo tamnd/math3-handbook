@@ -1,7 +1,7 @@
 ---
 title: "Lũy đẳng"
 source: content/D5-coding-theory/06-cyclic-codes/05-cycc-idempotent.md
-source_hash: "71919e29"
+source_hash: "04981bd8"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,10 +46,16 @@ Nếu $e'$ có cùng tính chất thì $e = e' e$, vì $e \in C$, và $e e' = e'
 Với $c = e$, ta được $e^2 = e$. Mỗi $c \in C$ bằng $ec$, nên $C$ nằm trong iđêan của $e$, và iđêan này nằm trong $C$. Nếu $ec = c$ thì $c \in C$, vì nó là một bội của $e$. Cuối cùng, cho $f$ là một lũy đẳng sinh ra $C$. Mỗi $c \in C$ bằng $uf$ với một $u$ nào đó, nên $fc = uf^2 = uf = c$. Theo tính duy nhất, $f = e$.
 :::
 
+::: lean thm:cycc-idempotent
+:::
+
 Với mã không, $e = 0$, và với toàn không gian, $e = 1$.
 
 ::: definition def:cycc-idempotent (Lũy đẳng sinh)
 Cho $\gcd(n, q) = 1$. **Lũy đẳng sinh** của một mã cyclic $C$ là lũy đẳng $e$ trong @thm:cycc-idempotent.
+:::
+
+::: lean def:cycc-idempotent
 :::
 
 ::: algorithm alg:cycc-idempotent (Lũy đẳng sinh)

@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng chính tắc"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/05-geon-embedding.md
-source_hash: "25291ce5"
+source_hash: "d09d9873"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Bây giờ cho $K$ là một trường số có bậc $n$ và ký số $(r_1, r_
 ::: definition def:geon-embedding (Phép nhúng chính tắc)
 Ta gọi **phép nhúng chính tắc của một trường số** $K$ là ánh xạ $j_K \colon K \to \mathbb{R}^n$ với
 $$ j_K(\alpha) = \bigl( \sigma_1(\alpha), \dots, \sigma_{r_1}(\alpha), \operatorname{Re}\sigma_{r_1+1}(\alpha), \operatorname{Im}\sigma_{r_1+1}(\alpha), \dots, \operatorname{Re}\sigma_{r_1+r_2}(\alpha), \operatorname{Im}\sigma_{r_1+r_2}(\alpha) \bigr) . $$
+:::
+
+::: lean def:geon-embedding
 :::
 
 Số tọa độ là $r_1 + 2r_2 = n$. Ánh xạ này cộng tính và đơn ánh. Một thứ tự khác của các phép nhúng hoán vị các tọa độ, và một lựa chọn khác trong một cặp đổi dấu một phần ảo. Không điều nào trong đó làm đổi thể tích.
@@ -31,6 +34,9 @@ Cho $M$ là ma trận phức có một hàng $(\sigma(\alpha_1), \dots, \sigma(\
 $$ \det M = \pm(-2i)^{r_2}\det A, \qquad \lvert\det A\rvert = 2^{-r_2}\lvert\det M\rvert . $$ {#eq:geon-det}
 
 Theo @prop:nrmd-square, $(\det M)^2$ là biệt thức của $\alpha_1, \dots, \alpha_n$. Cho $\omega_1, \dots, \omega_n$ là một cơ sở nguyên, và $\alpha_k = \sum_l c_{kl}\omega_l$. Khi đó biệt thức là $\det(c_{kl})^2d_K$ theo @prop:nrmd-change, và $\lvert\det(c_{kl})\rvert = \operatorname{N}\mathfrak{a}$ theo @prop:idfn-norm-determinant. Vậy $\lvert\det M\rvert = \sqrt{\lvert d_K\rvert} \cdot \operatorname{N}\mathfrak{a}$.
+:::
+
+::: lean thm:geon-covolume
 :::
 
 Vậy căn bậc hai của biệt thức, mà Chương 2 đã định nghĩa bằng các vết, là một thể tích, sai khác một lũy thừa của $2$. Bình phương của @eq:geon-det cho $\mathcal{O}_K$ là $d_K = (-4)^{r_2}(\det A)^2$. Nó lại cho thấy dấu của $d_K$ là $(-1)^{r_2}$.

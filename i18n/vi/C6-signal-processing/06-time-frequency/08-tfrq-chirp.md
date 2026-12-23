@@ -1,7 +1,7 @@
 ---
 title: "Tần số tại một thời điểm"
 source: content/C6-signal-processing/06-time-frequency/08-tfrq-chirp.md
-source_hash: "dd38c6d3"
+source_hash: "80ad51a5"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $f(t) = e^{\pi i c t^2}$.
 $$ \frac{1}{16\pi^2\sigma^2} + c^2 \sigma^2 . $$ {#eq:tfrq-ridge}
 :::
 
+::: lean prop:tfrq-chirp
+:::
+
 Vậy với một cửa sổ Gauss, giá trị lớn nhất tại mỗi thời điểm nằm trên đường thẳng $\xi = cx$ của tần số của tín hiệu chirp. Đây là lý do của phần 1. Với $t = x + s$ số mũ trở thành $\pi c t^2 - 2\pi t \xi = (\pi c x^2 - 2\pi x \xi) + \pi c s^2 - 2\pi s (\xi - cx)$, nên
 $$ |V_g f(x, \xi)| = \Big| \int_{\mathbb{R}} e^{\pi i c s^2} \, \overline{g(s)} \, e^{-2\pi i s (\xi - cx)} \, ds \Big| . $$ {#eq:tfrq-chirp-stft}
 @exr:tfrq-chirp yêu cầu chứng minh phần 2, với biến đổi của một hàm Gauss phức.
@@ -61,6 +64,9 @@ Phổ đồ phụ thuộc vào cửa sổ. Chính tín hiệu có thể làm c�
 ::: definition def:tfrq-wigner (Phân bố Wigner)
 **Phân bố Wigner** của $f \in L^2(\mathbb{R})$ là
 $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big( x - \tfrac s2 \big)} \, e^{-2\pi i s \xi} \, ds . $$ {#eq:tfrq-wigner}
+:::
+
+::: lean def:tfrq-wigner
 :::
 
 Theo bất đẳng thức Cauchy-Schwarz tích phân hội tụ, và $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$. Phép thế $s \to -s$ cho số phức liên hợp, nên $W_f$ là thực. Với tín hiệu chirp, xét một cách hình thức, tích dưới dấu tích phân là $e^{2\pi i c x s}$, và $W_f$ là hàm delta trên đường thẳng $\xi = cx$. Kết quả này hoàn toàn sắc nét, mà không cần cửa sổ nào.

@@ -1,7 +1,7 @@
 ---
 title: Đĩa Poincaré
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "2e0e7ea2"
+source_hash: "d08de66c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép chiếu nổi đưa mặt cầu sang mặt phẳng và giữ các góc (@t
 Đặt $\mathbb{D} = \{ z \in \mathbb{C} : |z| < 1 \}$. Ánh xạ $\sigma \colon \mathbf{H}^2 \to \mathbb{D}$ là
 $$\sigma(x) = \frac{x_1 + i x_2}{1 + x_3}.$$
 **Đĩa Poincaré** là $\mathbb{D}$ với khoảng cách $d(\sigma x, \sigma y) = d(x, y)$ của @def:hyb-distance, và với ảnh của các đường thẳng hyperbolic là các đường thẳng của nó.
+:::
+
+::: lean def:pdh-disc
 :::
 
 Điểm $\sigma(x)$ là nơi đoạn thẳng từ $(0, 0, -1)$ tới $x$ gặp mặt phẳng $x_3 = 0$, như trong @fig:pdh-projection. Vì $x_3 \ge 1$ và $x_1^2 + x_2^2 = x_3^2 - 1$, ta có $|\sigma(x)|^2 = (x_3 - 1)/(x_3 + 1) < 1$. Ánh xạ này là một song ánh lên $\mathbb{D}$, với ánh xạ ngược

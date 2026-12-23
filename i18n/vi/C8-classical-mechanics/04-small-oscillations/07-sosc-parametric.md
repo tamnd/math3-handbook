@@ -1,7 +1,7 @@
 ---
 title: "Cộng hưởng tham số"
 source: content/C8-classical-mechanics/04-small-oscillations/07-sosc-parametric.md
-source_hash: "ee7249f8"
+source_hash: "bc6cbfeb"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,10 +36,16 @@ Hệ cho $(q, q')$ có một ma trận với vết $0$, nên $\det M = 1$ theo c
 3. Với $\varepsilon = 0$ các nghiệm $\cos\nu t$ và $\sin(\nu t)/\nu$ cho $\operatorname{tr}M = 2\cos\nu\tau$. Số này nằm hẳn giữa $-2$ và $2$, vì $\nu\tau$ không là một bội của $\pi$. Vết phụ thuộc liên tục vào $\varepsilon$ (@thm:dep-continuous).
 :::
 
+::: lean prop:sosc-trace
+:::
+
 Đây là phép thử @thm:lvar-hill của N4. Trường hợp $\lvert\operatorname{tr}M\rvert = 2$ không được quyết định. Với $c = 0$ vết là $2$ và $q = t$ không bị chặn. Với $c = 1$ và $\tau = 2\pi$ vết cũng là $2$ và mọi nghiệm bị chặn.
 
 ::: definition def:sosc-parametric-resonance (Cộng hưởng tham số)
 Một dao động tử $q'' = -\nu^2(1 + \varepsilon p(t))q$ với $\nu > 0$ và một hàm tuần hoàn $p$ ở trong **cộng hưởng tham số** nếu nó có một nghiệm không bị chặn.
+:::
+
+::: lean def:sosc-parametric-resonance
 :::
 
 Theo phần 3, một thay đổi yếu của hệ số chỉ có thể làm điều này nếu $\nu$ gần với $j\pi/\tau$ với một $j = 1, 2, \dots$ nào đó. Với tốc độ $\Omega = 2\pi/\tau$ điều này là $\Omega \approx 2\nu/j$. Với $p = \cos\Omega t$ và $\varepsilon$ nhỏ, trường hợp mạnh nhất là $j = 1$: thay đổi hệ số với tần số gấp đôi tần số của cái đu. Một lực cộng hưởng tại $\Omega = \nu$, và chuyển động tăng như $t$. Ở đây chuyển động cần một điểm xuất phát khác $0$, rồi nó tăng theo thừa số $\lvert\rho\rvert$ trong mỗi chu kỳ.
@@ -100,6 +106,9 @@ Với $f = F$ không đổi vết là $2\cosh(2\pi\sqrt{F})$, nên khi đó $I_n
 Số hạng thứ nhất là $I_1 = 2\pi\int_0^{2\pi}f\,ds = 4\pi^2\beta$. Trong $I_2$ thừa số $h(s_2 - s_1)$ với $h(x) = x(2\pi - x)$ là một hàm chẵn của $s_2 - s_1$ khi ta kéo dài $h$ với chu kỳ $2\pi$. Vậy $I_2$ là một nửa tích phân trên cả hình vuông. Phần có $\beta^2$ là $O(\alpha^4)$, và phần có $\alpha\beta$ bằng $0$, vì tích phân của $\cos$ trên một chu kỳ bằng $0$. Phần có $\alpha^2$ là
 $$ \frac{\alpha^2}{2}\int_0^{2\pi}h(x)\int_0^{2\pi}\cos s\cos(s + x)\,ds\,dx = \frac{\pi\alpha^2}{2}\int_0^{2\pi}x(2\pi - x)\cos x\,dx = -2\pi^2\alpha^2 . $$
 Tổng là @eq:sosc-kapitza-trace. Với $\kappa < \frac12$ và $\alpha$ nhỏ, vết nhỏ hơn $2$ một chút, và với $\kappa > \frac12$ nó lớn hơn một chút. Bây giờ dùng @prop:sosc-trace.
+:::
+
+::: lean prop:sosc-kapitza
 :::
 
 ::: example ex:sosc-kapitza (Một trụ di chuyển một phần mười độ dài)

@@ -1,7 +1,7 @@
 ---
 title: Không gian étalé
 source: content/F6-category-theory/12-sheaves/05-shv-etale.md
-source_hash: "3e4d21a3"
+source_hash: "d0c00a06"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Các tập này tạo thành một cơ sở. Nếu một mầm $g$ nằm trong t
 
 Với một phép đồng phôi địa phương $p \colon E \to X$, các lát cắt $\Gamma(-, p)$ tạo thành một bó theo @prop:shv-continuous. Không gian étalé đi theo chiều ngược lại, và hai cách dựng này là nghịch đảo của nhau trên các bó.
 
-::: theorem thm:shv-etale-equivalence (Bó chính là phép đồng phôi địa phương)
+::: theorem thm:shv-etale-equivalence (Bó chính là phép đồng phôi địa phương) {lean="none: Mathlib có không gian étalé như một kiểu nhưng không có tôpô trên nó, không có chứng minh rằng phép chiếu là một phép đồng phôi địa phương và không có phép tương đương giữa bó và các phép đồng phôi địa phương"}
 Cho $X$ là một không gian.
 
 1. Với một tiền bó $F$ trên $X$, các ánh xạ $s \mapsto \hat{s}$ tạo thành một cấu xạ $F \to \Gamma(-, \pi)$, và cấu xạ này là một đẳng cấu khi và chỉ khi $F$ là một bó.

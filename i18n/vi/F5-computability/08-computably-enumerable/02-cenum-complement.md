@@ -1,7 +1,7 @@
 ---
 title: Một tập và phần bù của nó
 source: content/F5-computability/08-computably-enumerable/02-cenum-complement.md
-source_hash: "c4c84855"
+source_hash: "e2730932"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một tập có phần bù là c.e. là một **tập đối c.e.**.
 
 ::: theorem thm:cenum-complement (Định lý phần bù)
 Một tập $A \subseteq \mathbb{N}$ quyết định được khi và chỉ khi $A$ và $\overline{A}$ đều là c.e. Vậy các tập quyết định được là các tập vừa c.e. vừa đối c.e.
+:::
+
+::: lean thm:cenum-complement
 :::
 
 ::: algorithm alg:cenum-decide (Quyết định từ hai bộ liệt kê)
@@ -53,6 +56,9 @@ $K$ và $K_0$ là c.e. và không quyết định được. Vậy $\overline{K}$
 
 ::: proof
 $K$ là miền xác định của $e \mapsto \Phi(e, e)$, và $K_0$ là miền xác định của $z \mapsto \Phi(\pi_1(z), \pi_2(z))$. Cả hai hàm đều tính được theo @thm:halt-universal. Không tập nào trong hai tập quyết định được, theo @thm:halt-halting và @prop:rice-k-k0. Nếu $\overline{K}$ là c.e., @thm:cenum-complement sẽ làm $K$ quyết định được, và điều tương tự đúng với $K_0$.
+:::
+
+::: lean prop:cenum-k-ce
 :::
 
 Sự kiện $\overline{K}$ không là c.e. có một chứng minh một dòng riêng. Nếu $\overline{K} = W_a$, thì $a \in W_a \iff a \in K \iff a \notin \overline{K} \iff a \notin W_a$. Trong Mathlib, `ComputablePred.halting_problem_re` nói rằng bài toán dừng là c.e., và `ComputablePred.halting_problem_not_re` nói rằng phủ định của nó không là c.e.

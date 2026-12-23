@@ -10,6 +10,9 @@ $$ \Lambda = \mathbb{Z}v_1 + \dots + \mathbb{Z}v_n = \{ a_1v_1 + \dots + a_nv_n 
 is a **Euclidean lattice**, or for short a lattice in $\mathbb{R}^n$. The vectors $v_1, \dots, v_n$ are a *basis of the lattice* $\Lambda$.
 :::
 
+::: lean def:geon-lattice
+:::
+
 Let $B$ be the matrix with the columns $v_1, \dots, v_n$. Then $\det B \neq 0$ and $\Lambda = B\mathbb{Z}^n$. So every lattice is the image of the standard lattice $\mathbb{Z}^n$ under an invertible linear map. A lattice has many bases.
 
 ::: proposition prop:geon-bases (Two bases of a lattice) {lean="none: Mathlib has no lemma that two bases give the same lattice exactly when they differ by an integer matrix of determinant 1 or -1"}
@@ -20,6 +23,9 @@ The proof is @exr:geon-bases. By the proposition the next definition does not de
 
 ::: definition def:geon-covolume (Covolume)
 The **covolume of a lattice** $\Lambda = B\mathbb{Z}^n$ is $\operatorname{covol}(\Lambda) = \lvert\det B\rvert$.
+:::
+
+::: lean def:geon-covolume
 :::
 
 The covolume has a geometric meaning. The *cell* of a basis $v_1, \dots, v_n$ is the parallelepiped
@@ -50,6 +56,9 @@ with real numbers $t_i$ and $s$. Consider the $\gamma \in \Gamma$ with $0 \leq t
 The vectors $v_1, \dots, v_r$ are independent, because $s_0 \neq 0$. We show that they generate $\Gamma$. Let $\gamma \in \Gamma$ be as in @eq:geon-discrete-coordinates, and subtract $\lfloor s/s_0 \rfloor v_r$. The new last coordinate is in $[0, s_0)$. Then subtract integer multiples of $v_1, \dots, v_{r-1}$ so that the other coordinates come into $[0, 1)$. The result $\gamma'$ is in $\Gamma$. Its last coordinate is $0$, since a positive one would contradict the choice of $s_0$. So $\gamma' \in \Gamma \cap V$ is in $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_{r-1}$, and $\gamma$ is in $\mathbb{Z}v_1 + \dots + \mathbb{Z}v_r$.
 
 For the last sentence, $r = n$ holds exactly when $\Gamma$ spans $\mathbb{R}^n$.
+:::
+
+::: lean thm:geon-discrete
 :::
 
 ::: example ex:geon-not-discrete (A dense group)

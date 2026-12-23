@@ -82,3 +82,6 @@ Use the Go package `examples/F5/arith`.
 ::: exercise exr:ginc-lean-beta {level=2 lean=true}
 In Lean with Mathlib, prove `Nat.beta (Nat.unbeta [2, 7, 1]) 1 = 7` from `Nat.beta_unbeta_coe`. Which step of @alg:ginc-witness does `Nat.unbeta` carry out?
 :::
+
+::: lean exr:ginc-lean-beta
+:::

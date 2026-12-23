@@ -1,14 +1,14 @@
 ---
 title: "Các bổ đề trở nên ngắn"
 source: content/A10-homological-algebra/09-double-filtered/04-dbcx-uses.md
-source_hash: "ff9532bc"
+source_hash: "b4f3a206"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các hàng khớp và các cột khớp
 
-::: corollary cor:dbcx-exact (Các đường khớp trong một nửa mặt phẳng)
+::: corollary cor:dbcx-exact (Các đường khớp trong một nửa mặt phẳng) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $C$ là một phức kép.
 
 1. Nếu $C^{p,q} = 0$ với mọi $q < q_0$ và mọi cột là khớp, thì $\operatorname{Tot}^{\oplus}(C)$ là acyclic.
@@ -36,7 +36,7 @@ Bổ đề năm trên hai hàng. Các hạt nhân ở hàng $0$ và các đối 
 
 Ta thường thay mỗi số hạng của một phức bằng một giải thức. Việc này không thay đổi đối đồng điều.
 
-::: proposition prop:dbcx-resolution-each (Các giải thức ở mỗi bậc)
+::: proposition prop:dbcx-resolution-each (Các giải thức ở mỗi bậc) {lean="none: phát biểu dùng hai dãy phổ của một phức kép, mà Mathlib không có"}
 Cho $M$ là một phức, $C$ là một phức kép, và đọc $M$ như một phức kép chỉ có hàng $0$.
 
 1. Cho $C^{p,q} = 0$ với $q < 0$, và cho $\eta\colon M \to C$ là một cấu xạ của các phức kép sao cho $0 \to M^p \to C^{p,0} \to C^{p,1} \to \cdots$ là khớp với mỗi $p$. Khi đó $\eta\colon M \to \operatorname{Tot}^{\oplus}(C)$ là một tựa đẳng cấu.

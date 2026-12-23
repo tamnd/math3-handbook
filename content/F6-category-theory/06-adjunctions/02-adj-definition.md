@@ -107,6 +107,9 @@ For finite categories, @thm:adj-unit-counit turns the question "is this an adjun
 7. | check that $G(\varepsilon_y) \circ \eta_{G(y)} = 1_{G(y)}$
 :::
 
+::: lean alg:adj-triangles
+:::
+
 The last two loops are these lines of the package.
 
 ```go file=examples/F6/galois/galois.go region=triangles

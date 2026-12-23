@@ -1,7 +1,7 @@
 ---
 title: Nội suy dữ liệu tuần hoàn
 source: content/C1-numerical-analysis/05-trigonometric-fft/01-tgi-interpolation.md
-source_hash: "538f461e"
+source_hash: "17b20b8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,6 +58,9 @@ Tại $x_j$ ta có $e^{ikx_j} = \omega^{jk}$, và với $N$ chẵn còn có $\co
 Ánh xạ gửi một hàm của $\mathcal{T}_N$ đến $N$ giá trị của nó tại các điểm là tuyến tính, từ một không gian có số chiều $N$ vào $\mathbb{C}^{N}$. Ta đã chỉ ra rằng nó là toàn ánh, nên nó cũng là đơn ánh, và đa thức nội suy trong $\mathcal{T}_N$ là duy nhất.
 
 Với $f_j$ thực, $\overline{\tilde{c}_k} = \frac{1}{N} \sum_j f_j \, \omega^{jk} = \tilde{c}_{-k}$. Vậy các số hạng ứng với $k$ và $-k$ là liên hợp của nhau và tổng của chúng là thực, số hạng $k = 0$ là thực, và với $N$ chẵn, hệ số $\tilde{c}_n = \frac{1}{N} \sum_j (-1)^{j} f_j$ là thực.
+:::
+
+::: lean thm:tgi-interpolant
 :::
 
 Với dữ liệu thực, cặp số hạng $k$ và $-k$ là $2 \operatorname{Re}(\tilde{c}_k e^{ikx}) = a_k \cos kx + b_k \sin kx$ với $a_k = 2 \operatorname{Re} \tilde{c}_k$ và $b_k = -2 \operatorname{Im} \tilde{c}_k$. Vậy $p$ là một tổng các côsin và sin, trong đó côsin cao nhất bị chia đôi, theo nghĩa hệ số của nó là $\tilde{c}_n$ chứ không phải $2\tilde{c}_n$.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F5-computability/03-primitive-recursion/exercises.md
-source_hash: "dc3c0c64"
+source_hash: "c85b1460"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,4 +101,7 @@ Dùng gói Go `examples/F5/prec`, với `go test ./F5/prec` từ `examples`, ho�
 
 ::: exercise exr:prec-lean {level=2 lean=true}
 Mathlib định nghĩa hàm Ackermann-Péter là `ack`, với các bổ đề `ack_one`, `ack_two` và `ack_three` cho các hàng đầu tiên, và chứng minh `exists_lt_ack_of_nat_primrec`, dạng của @thm:prec-ackermann-dominates cho các hàm một biến. Chứng minh `ack 3 2 = 29` trong Lean từ `ack_three`. Đọc phát biểu của `exists_lt_ack_of_nat_primrec` và so sánh nó với @thm:prec-ackermann-dominates.
+:::
+
+::: lean exr:prec-lean
 :::

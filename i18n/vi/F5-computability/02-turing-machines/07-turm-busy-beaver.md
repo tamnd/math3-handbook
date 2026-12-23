@@ -1,7 +1,7 @@
 ---
 title: Hải ly bận rộn
 source: content/F5-computability/02-turing-machines/07-turm-busy-beaver.md
-source_hash: "679ff918"
+source_hash: "1d610291"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ máy với $n$ trạng thái: $64$ với $n = 1$, $20\,736$ với $n = 2$ và $1
 
 ::: definition def:turm-busy-beaver (Các hàm hải ly bận rộn)
 Cho $n \ge 1$. Xét các máy với $n$ trạng thái ở trên mà dừng khi được khởi động trong $A$ trên băng trống. Trong các máy đó, $\Sigma(n)$ là số lớn nhất các chữ số $1$ còn lại trên băng lúc dừng, và $S(n)$ là số bước lớn nhất trước khi dừng. Hàm $n \mapsto \Sigma(n)$ là **hàm hải ly bận rộn**. Chữ $\Sigma$ ở đây là một hàm của $n$, không phải bảng chữ cái đầu vào $\Sigma$ của @def:turm-machine.
+:::
+
+::: lean def:turm-busy-beaver
 :::
 
 Cả hai đều xác định với mọi $n$: máy có hàng đầu tiên đi tới $H$ dừng sau $1$ bước, và có hữu hạn máy, nên mỗi giá trị lớn nhất được lấy trên một tập hữu hạn khác rỗng. Một máy để lại $\Sigma(n)$ chữ số một thì viết mỗi chữ số đó trong một bước riêng, nên $\Sigma(n) \le S(n)$. Với một trạng thái, máy $A, \sqcup \mapsto 1, \mathrm{R}, H$ cho $\Sigma(1) = S(1) = 1$; một máy với một trạng thái mà hàng đầu tiên không đi tới $H$ thì quay lại $A$ mãi mãi, vì nó chỉ gặp các ký hiệu trống.

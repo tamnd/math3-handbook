@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từ tích và bộ cân bằng
 source: content/F6-category-theory/05-limits/05-lim-construction.md
-source_hash: "5951b882"
+source_hash: "8ee6f1f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -129,6 +129,9 @@ Phạm trù các trường không có tích của $\mathbb{F}_2$ và $\mathbb{F}
 
 ::: proof
 Một tích $P$ của $\mathbb{F}_2$ và $\mathbb{F}_3$ có các cấu xạ $P \to \mathbb{F}_2$ và $P \to \mathbb{F}_3$. Vậy đặc số của $P$ vừa là $2$ vừa là $3$, điều này không thể xảy ra. Một đối tích cần các cấu xạ từ $\mathbb{F}_2$ và $\mathbb{F}_3$ tới nó, và thất bại theo cùng cách. Một vật đầu có một cấu xạ tới $\mathbb{F}_2$ và một cấu xạ tới $\mathbb{F}_3$, còn một vật cuối có một cấu xạ từ mỗi trường đó, và điều này lại thất bại.
+:::
+
+::: lean prop:lim-fields
 :::
 
 Phạm trù các trường có cùng một đặc số $p$ có một vật đầu, đó là trường nguyên tố $\mathbb{F}_p$ (hoặc $\mathbb{Q}$ khi $p = 0$). Nó vẫn có ít tích: @exr:lim-fields-square chỉ ra rằng $\mathbb{F}_4$ và $\mathbb{F}_4$ không có tích. Vấn đề là một trường không có thương thực sự, và tích của hai trường không phải là một trường. Phạm trù $\mathsf{CRing}$, chứa các trường như một phạm trù con đầy, có mọi giới hạn, và tích $\mathbb{F}_2 \times \mathbb{F}_3$ trong đó là vành $\mathbb{Z}/6$, không phải là một trường.

@@ -4,7 +4,7 @@ title: The theorem of Peter and Weyl
 
 So far we do not know if a compact group has any irreducible representation besides the trivial one. The eigenspaces of the operators $T_k$ will give enough of them. First we show that each function in such an eigenspace is a matrix coefficient.
 
-::: lemma lem:pewe-finite (Finite-dimensional spaces of functions)
+::: lemma lem:pewe-finite (Finite-dimensional spaces of functions) {lean="none: this library has not stated it yet"}
 Let $F$ be a finite-dimensional space of continuous functions on $G$ with $R_aF \subseteq F$ for all $a \in G$. Then each $f \in F$ is a matrix coefficient of a representation of $G$ on $F$.
 :::
 
@@ -15,7 +15,7 @@ $$ f(g) = (R_gf)(e) = \langle v, R_gf \rangle . $$ {#eq:pewe-evaluation}
 
 For a compact group the **Peter-Weyl theorem** has three parts.
 
-::: theorem thm:pewe-peter-weyl (Peter and Weyl)
+::: theorem thm:pewe-peter-weyl (Peter and Weyl) {lean="none: the proof needs the spectral theorem for compact self-adjoint operators, which Mathlib does not have"}
 Let $G$ be a compact group.
 
 1. $\mathcal{R}(G)$ is dense in $C(G)$ for the maximum norm.

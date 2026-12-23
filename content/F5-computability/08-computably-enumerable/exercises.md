@@ -77,3 +77,6 @@ Use the Go package `examples/F5/ce`.
 ::: exercise exr:cenum-lean {level=2 lean=true}
 In Lean with Mathlib, prove that a predicate `p : ℕ → Prop` with a `DecidablePred` instance, `REPred p` and `REPred fun n => ¬p n` is computable. Use `ComputablePred.computable_iff_re_compl_re`, and say which theorem of this chapter it is.
 :::
+
+::: lean exr:cenum-lean
+:::

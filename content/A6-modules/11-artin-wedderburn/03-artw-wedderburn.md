@@ -52,7 +52,7 @@ So $\mathbb{H}_3 \cong M_2(\mathbb{F}_3)$. The same holds for each odd prime $p$
 
 Rieffel gave in 1965 a proof on one page that does not use semisimple modules [@rieffel1965]. Let $L$ be a nonzero left ideal of a ring $R$, and let $E = \operatorname{End}_R(L)$. Then $L$ is a left $E$-module by $f \cdot x = f(x)$. Each $r \in R$ gives the map $\lambda(r) : L \to L$, $x \mapsto rx$. It commutes with each $f \in E$, so $\lambda(r) \in \operatorname{End}_E(L)$, and $\lambda : R \to \operatorname{End}_E(L)$ is a ring homomorphism.
 
-::: proposition prop:artw-rieffel (Rieffel's theorem)
+::: proposition prop:artw-rieffel (Rieffel's theorem) {lean="none: Rieffel's proof needs a chain of steps with a two-sided ideal, a long argument that is not in Lean yet"}
 Let $R$ be a simple ring, $L$ a nonzero left ideal, and $E = \operatorname{End}_R(L)$. Then $\lambda : R \to \operatorname{End}_E(L)$ is an isomorphism of rings.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế"
 source: content/D5-coding-theory/11-assmus-mattson/02-asm-designs.md
-source_hash: "f3126a64"
+source_hash: "5a25b62c"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,6 +82,9 @@ Với một tập con $A \subseteq J$ có $m$ phần tử, có $\lambda_{i+m}$ k
 Bây giờ lấy $i = 0$ và $j = t$. Phần bù của một khối $B$ chứa $J$ khi và chỉ khi $B$ không chứa điểm nào của $J$. Vậy mỗi tập con $t$ phần tử nằm trong cùng một số $\lambda'$ phần bù. Một phần bù có ít nhất $t$ điểm, nên nó chứa một tập con $t$ phần tử nào đó, và $\lambda' \ge 1$.
 :::
 
+::: lean prop:asm-avoid
+:::
+
 Với bảy đường thẳng, $\lambda' = 7 - 2 \cdot 3 + 1 = 2$. Điều này giải thích các từ trọng số 4: chúng tạo thành một thiết kế $2$-$(7, 4, 2)$. Công thức cũng đúng cho các danh sách tập con $k$ phần tử có phần tử lặp lại, vì @thm:asm-lambda-s đúng cho chúng.
 
 ## Số khối không ít hơn số điểm
@@ -100,6 +103,9 @@ Một thiết kế $2$-$(v, k, \lambda)$ với $2 \le k < v$ có ít nhất $v$ 
 Theo @thm:asm-lambda-s, mỗi điểm nằm trong $\lambda_1 = \lambda (v - 1)/(k - 1)$ khối, và $\lambda_1 > \lambda$ vì $k < v$. Các phần tử trên đường chéo của $M M^{\mathsf T}$ bằng $\lambda_1$ và các phần tử khác bằng $\lambda$. Cho $x \in \mathbb{R}^v$ với $M^{\mathsf T} x = 0$. Khi đó
 $$ 0 = x^{\mathsf T} M M^{\mathsf T} x = (\lambda_1 - \lambda) \sum_i x_i^2 + \lambda \Bigl( \sum_i x_i \Bigr)^2 . $$ {#eq:asm-fisher}
 Cả hai số hạng đều không âm và $\lambda_1 - \lambda > 0$, nên $x = 0$. Vậy ánh xạ tuyến tính $x \mapsto M^{\mathsf T} x$ từ $\mathbb{R}^v$ vào $\mathbb{R}^b$ có không gian null $\{0\}$. Theo @thm:rank-nullity-maps, hạng của nó là $v$, và hạng không vượt quá $b$.
+:::
+
+::: lean thm:asm-fisher
 :::
 
 **Bất đẳng thức Fisher** [@fisher1940] không đúng khi $k = v$, vì một khối chứa mọi điểm là một thiết kế. Bảy đường thẳng có $b = v$, nên cận này là chặt.

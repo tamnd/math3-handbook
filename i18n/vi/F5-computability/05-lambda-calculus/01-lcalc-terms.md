@@ -1,7 +1,7 @@
 ---
 title: "Hạng thức"
 source: content/F5-computability/05-lambda-calculus/01-lcalc-terms.md
-source_hash: "e1aea734"
+source_hash: "4dc0d91b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cố định một tập vô hạn các biến $x, y, z, x', \dots$. Các **λ-h
 3. nếu $x$ là một biến và $M$ là một λ-hạng thức thì phép trừu tượng hóa $(\lambda x.\, M)$ là một λ-hạng thức.
 
 Không có λ-hạng thức nào khác. Trong chương này, “hạng thức” nghĩa là λ-hạng thức.
+:::
+
+::: lean def:lcalc-term
 :::
 
 Phép áp dụng $M N$ là $M$ áp dụng cho $N$, và $\lambda x.\, M$ là hàm gửi $x$ tới $M$. Phép áp dụng nhóm từ trái sang, nên $M N P$ là $((M N) P)$; thân của một $\lambda$ kéo dài sang phải xa nhất có thể; và $\lambda x y.\, M$ là $\lambda x.\, \lambda y.\, M$.

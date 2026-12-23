@@ -1,7 +1,7 @@
 ---
 title: Biểu diễn của quiver
 source: content/A6-modules/01-modules-over-rings/06-lmod-quivers.md
-source_hash: "2137e512"
+source_hash: "9ee87a59"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Với quiver khuyên có vô hạn biểu diễn không phân tích được: tr
 
 Một đường đi trong $Q$ là một dãy mũi tên $a_1, \dots, a_m$ với $t(a_j) = s(a_{j+1})$, viết là $a_m \cdots a_2 a_1$ giống như hợp thành của các ánh xạ. Với mỗi đỉnh $i$ còn có một đường đi $e_i$ có độ dài $0$.
 
-::: definition def:lmod-path-algebra (Đại số đường đi)
+::: definition def:lmod-path-algebra (Đại số đường đi) {lean="none: Mathlib có các đường đi trong một quiver nhưng không có đại số đường đi, vành có các đường đi làm cơ sở và phép nối làm phép nhân"}
 **Đại số đường đi** $kQ$ là không gian vectơ có cơ sở là các đường đi của $Q$. Tích của hai đường đi $q$ và $p$ là đường đi $qp$ (đi $p$ trước, rồi đến $q$) nếu $p$ kết thúc tại nơi $q$ bắt đầu, và bằng $0$ trong trường hợp ngược lại. Tổng $e_1 + \dots + e_n$ của các đường đi có độ dài $0$ là phần tử đơn vị.
 :::
 
@@ -62,7 +62,7 @@ Một đường đi trong $Q$ là một dãy mũi tên $a_1, \dots, a_m$ với $
 3. Với quiver có một đỉnh và hai khuyên $x$ và $y$, các đường đi là các từ theo $x$ và $y$, và $kQ$ là đại số tự do $k\langle x, y\rangle$. Các môđun trên nó là các không gian vectơ cùng hai ma trận không nhất thiết giao hoán. Các $k[x, y]$-môđun của @sec:lmod-concrete là các môđun trên thương của nó theo iđêan hai phía sinh bởi $xy - yx$.
 :::
 
-::: proposition prop:lmod-quiver-modules (Biểu diễn là môđun)
+::: proposition prop:lmod-quiver-modules (Biểu diễn là môđun) {lean="none: chứng minh dựa vào đại số đường đi, mà Lean chưa có"}
 Biểu diễn của $Q$ và $kQ$-môđun trái là cùng một dữ liệu. Với một biểu diễn $V$, ta gắn $M = \bigoplus_i V_i$, trong đó $e_i$ tác động như phép chiếu lên $V_i$ và một mũi tên $a$ tác động như $V_a$ trên $V_{s(a)}$ và như $0$ trên các $V_j$ khác. Với một môđun $M$, ta gắn các không gian $V_i = e_iM$, và cho $V_a$ là tác động của $a$ trên $e_{s(a)}M$. Các cấu xạ giữa các biểu diễn là các đồng cấu của $kQ$-môđun.
 :::
 

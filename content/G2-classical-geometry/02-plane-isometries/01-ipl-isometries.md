@@ -8,6 +8,9 @@ In this chapter the plane is $\mathbb{R}^2$. Its points are pairs $P = (p_1, p_2
 An **isometry of the plane** is a map $f \colon \mathbb{R}^2 \to \mathbb{R}^2$ such that $|f(P) f(Q)| = |PQ|$ for all points $P$ and $Q$.
 :::
 
+::: lean def:ipl-isometry
+:::
+
 The [translation]{.idx} by a vector $\mathbf{v}$ is the map $\tau_{\mathbf{v}}(x) = x + \mathbf{v}$. It is an isometry, since $\tau_{\mathbf{v}}(Q) - \tau_{\mathbf{v}}(P) = Q - P$. The [rotation]{.idx} about the origin by the angle $\theta$ is $x \mapsto R_\theta x$, with
 $$R_\theta = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}.$$
 The rotation about a point $P$ by $\theta$ is $\rho_{P, \theta}(x) = P + R_\theta (x - P)$. It is an isometry, because $R_\theta$ is an orthogonal matrix and so keeps lengths. The reflections in lines come in @sec:ipl-reflections. The composite $g f$ of two isometries, the map $x \mapsto g(f(x))$, is an isometry. The definition does not ask for a bijection; we prove in @thm:ipl-three-reflections that each isometry is one.
@@ -30,6 +33,9 @@ Let $f$ be an isometry of the plane.
 (3) Let $\ell$ be the line through $A$ and $B$, with $A \ne B$. Then $f(A) \ne f(B)$, since $|f(A) f(B)| = |AB| > 0$. By (2) each point of $\ell$ goes to the line through $f(A)$ and $f(B)$.
 :::
 
+::: lean lem:ipl-lines-to-lines
+:::
+
 The second tool is the perpendicular bisector.
 
 ::: lemma lem:ipl-bisector (The perpendicular bisector)
@@ -38,6 +44,9 @@ Let $P \ne Q$. The points $X$ with $|XP| = |XQ|$ form a line: the line through t
 
 ::: proof
 The equation $\lVert X - P \rVert^2 = \lVert X - Q \rVert^2$ expands to $2 X \cdot (Q - P) = \lVert Q \rVert^2 - \lVert P \rVert^2$. Since $Q - P \ne 0$, this is the equation of a line with normal vector $Q - P$. The midpoint $(P + Q)/2$ satisfies it.
+:::
+
+::: lean lem:ipl-bisector
 :::
 
 This line is the [perpendicular bisector]{.idx} of $PQ$. Now we show that the images of three points fix an isometry.
@@ -51,6 +60,9 @@ Let $A$, $B$, $C$ be three points that are not on one line.
 
 ::: proof
 We prove (2); part (1) is the case $g = \mathrm{id}$. Let $X$ be a point, and suppose that $f(X) \ne g(X)$. The distances from $f(X)$ to $f(A)$, $f(B)$, $f(C)$ are $|XA|$, $|XB|$, $|XC|$, and so are the distances from $g(X)$ to $g(A) = f(A)$, $g(B) = f(B)$, $g(C) = f(C)$. So each of the points $f(A)$, $f(B)$, $f(C)$ has the same distance from $f(X)$ and from $g(X)$. By @lem:ipl-bisector they all lie on the perpendicular bisector of $f(X)$ and $g(X)$. This contradicts @lem:ipl-lines-to-lines (2), since $A$, $B$, $C$ are not on one line.
+:::
+
+::: lean thm:ipl-three-point
 :::
 
 @fig:ipl-three-point shows the argument. The image of a fourth point $X$ lies on three circles, with centres $f(A)$, $f(B)$, $f(C)$. Two circles meet in at most two points, mirror images in the line of the centres, and the third circle picks one of them.

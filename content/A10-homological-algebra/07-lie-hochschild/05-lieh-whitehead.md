@@ -6,7 +6,7 @@ title: The lemmas of Whitehead
 
 An element of the center of $U(\mathfrak{g})$ acts on $H^q(\mathfrak{g}, M)$ through $k$ and through $M$, and the two actions agree. If one is $0$ and the other is invertible, then nothing is left.
 
-::: lemma lem:lieh-central (The use of a central element)
+::: lemma lem:lieh-central (The use of a central element) {lean="none: the proof is long and is left to a later pass"}
 Let $c$ be in the center of $U(\mathfrak{g})$ with $\varepsilon(c) = 0$, and let $M$ be a $\mathfrak{g}$-module on which $c$ acts as a bijection. Then $H^q(\mathfrak{g}, M) = 0$ for all $q \geq 0$.
 :::
 
@@ -18,7 +18,7 @@ Let $P \to k$ be a resolution by free $U$-modules. Multiplication by $c$ is a $U
 
 From here to the end of this section $k$ has characteristic $0$, $\mathfrak{g} = \mathfrak{sl}_2$, and all modules have finite dimension. A *submodule* is a subspace that $\mathfrak{g}$ maps into itself. A module $V \neq 0$ is *simple* when $0$ and $V$ are its only submodules. The Casimir element $c$ of @eq:lieh-casimir is central, and $\varepsilon(c) = 0$.
 
-::: theorem thm:lieh-casimir (The Casimir element on simple modules)
+::: theorem thm:lieh-casimir (The Casimir element on simple modules) {lean="none: the proof is long and is left to a later pass"}
 Let $V$ be a simple $\mathfrak{sl}_2$-module of finite dimension. If $V$ is not trivial, then $c$ acts on $V$ as a bijection.
 :::
 
@@ -42,7 +42,7 @@ The scalar $\tfrac12m(m + 2)$ of the Casimir element on $V(m)$. It is $0$ only f
 
 The two zeros in the degrees $1$ and $2$ of the next theorem are **Whitehead's lemmas**.
 
-::: theorem thm:lieh-whitehead (Whitehead's lemmas for $\mathfrak{sl}_2$)
+::: theorem thm:lieh-whitehead (Whitehead's lemmas for $\mathfrak{sl}_2$) {lean="none: the statement uses Lie algebra cohomology as Ext over the enveloping algebra, which Mathlib does not have"}
 Let $M$ be an $\mathfrak{sl}_2$-module of finite dimension over a field of characteristic $0$. Then $H^1(\mathfrak{sl}_2, M) = 0$ and $H^2(\mathfrak{sl}_2, M) = 0$. If $M$ is simple and not trivial, then $H^q(\mathfrak{sl}_2, M) = 0$ for all $q$.
 :::
 
@@ -58,7 +58,7 @@ the outer terms are $0$ for $q = 1, 2$, so the middle one is $0$.
 In the proof $d\colon C^2 \to C^3$ is $0$ for $M = k$, so $H^3(\mathfrak{sl}_2, k) \cong k$.
 :::
 
-::: corollary cor:lieh-reducible (Complete reducibility)
+::: corollary cor:lieh-reducible (Complete reducibility) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ have characteristic $0$, and let $W$ be a submodule of an $\mathfrak{sl}_2$-module $V$ of finite dimension. Then $V = W \oplus W'$ for a submodule $W'$. So $V$ is a direct sum of simple modules.
 :::
 

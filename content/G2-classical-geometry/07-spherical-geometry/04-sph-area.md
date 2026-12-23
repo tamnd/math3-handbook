@@ -18,6 +18,9 @@ Two great circles through a point $x$ also meet at $-x$, and they cut the sphere
 A **lune** is the region between two half great circles from a point $x$ to its antipode $-x$. Its angle is the angle $\theta$ between the two half circles at $x$, with $0 < \theta < 2\pi$.
 :::
 
+::: lean def:sph-lune
+:::
+
 ::: figure fig:sph-lune {fig=g2-sph-lune width=0.38}
 A lune with the angle $\theta$ between the north pole $N$ and the south pole $-N$. Its area is $2\theta$.
 :::
@@ -42,6 +45,9 @@ The area of the triangle is the area of $T$.
 
 ::: definition def:sph-excess (Spherical excess)
 The **spherical excess** of a triangle with the angles $A$, $B$, $C$ is $A + B + C - \pi$.
+:::
+
+::: lean def:sph-excess
 :::
 
 ::: theorem thm:sph-girard (Girard's theorem) {lean="none: the proof needs the area of a lune, which this library has not stated yet"}

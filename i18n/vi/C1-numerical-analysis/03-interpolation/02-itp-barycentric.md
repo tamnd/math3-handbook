@@ -1,7 +1,7 @@
 ---
 title: Công thức trọng tâm
 source: content/C1-numerical-analysis/03-interpolation/02-itp-barycentric.md
-source_hash: "fbcf4269"
+source_hash: "c6fc8d0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,6 +87,9 @@ $$ w_j = \frac{(-1)^{n - j}}{h^{n} \, n!} \binom{n}{j} . $$
 
 ::: proof
 $\prod_{k \ne j} (x_j - x_k) = h^{n} \prod_{k < j} (j - k) \prod_{k > j} (j - k) = h^{n} \, j! \, (-1)^{n - j} (n - j)!$.
+:::
+
+::: lean prop:itp-weights-equispaced
 :::
 
 Thừa số chung $1/(h^n n!)$ bị giản ước trong dạng thứ hai, nên các trọng số $(-1)^j \binom{n}{j}$ dùng được. Độ lớn của chúng trải từ $1$ đến khoảng $2^n/\sqrt{n}$. @sec:itp-runge chỉ ra rằng tỉ số độ lớn này là lý do các nút cách đều cho kết quả sai.

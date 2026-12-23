@@ -17,7 +17,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $W$ | the number sqrt(1 + s^2) for a graph with the slope s, its area over a unit of area | @sec:eql-opening |
-| $\mathcal{A}(u)$ | the area of the graph of a function u, as \mathcal{A}(u) | @eq:eql-area |
+| $\mathcal{A}(u)$ | the area of the graph of a function $u$ | @eq:eql-area |
 | $c$ | the number of a film between two rings, its vertical pull divided by 2 pi | @eq:eql-first-integral |
 | $\operatorname{arcosh} x$ | the inverse of cosh with values >= 0, equal to log(x + sqrt(x^2 - 1)) for x >= 1 | @eq:eql-catenoid |
 | $Q$ | a quasilinear elliptic operator with coefficients that depend on the gradient, as Qu | @def:eql-quasilinear |

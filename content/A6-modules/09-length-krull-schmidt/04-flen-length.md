@@ -35,7 +35,7 @@ Part 3 fails for $\mathbb{Z}$: multiplication by $2$ is injective and not onto. 
 
 ## Cyclic modules over a principal ideal domain
 
-::: proposition prop:flen-zn-length (The length of $R/(a)$)
+::: proposition prop:flen-zn-length (The length of $R/(a)$) {lean="none: the proof needs a composition series built from a prime factorization, a long argument that is not in Lean yet"}
 Let $R$ be a principal ideal domain, and let $a = p_1 p_2 \cdots p_t$ with the $p_i$ prime, not always different.
 
 1. $R/(a)$ has length $t$, and its composition factors are the $R/(p_i)$, each as often as it occurs in $a$.
@@ -57,7 +57,7 @@ The length $\ell(\mathbb{Z}/n) = \Omega(n)$ for $n = 1, \dots, 30$, as bars. The
 
 By part 3, all the abelian groups of order $n$ have the same length and the same composition factors. So the length does not tell $\mathbb{Z}/4$ from $\mathbb{Z}/2 \oplus \mathbb{Z}/2$.
 
-::: algorithm alg:flen-length (The length from a factorization)
+::: algorithm alg:flen-length (The length from a factorization) {lean="none: the proof that the method is correct rests on the length of a quotient of a principal ideal domain, which is not in Lean yet"}
 Input: the invariant factors $d_1, \dots, d_s \geq 1$ of a finite abelian group $G = \bigoplus \mathbb{Z}/d_i$. Output: $\ell(G)$ and the composition factors.
 
 1. $\ell \gets 0$, and $c(p) \gets 0$ for each prime $p$

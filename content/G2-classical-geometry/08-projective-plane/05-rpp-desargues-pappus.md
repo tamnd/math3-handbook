@@ -54,6 +54,9 @@ A triangle is three lines that do not pass through one point, together with thei
 A projective plane is a **Desarguesian plane** if the statement of @thm:rpp-desargues holds in it for each pair of triangles.
 :::
 
+::: lean def:rpp-desarguesian
+:::
+
 We call the statement of @thm:rpp-desargues **Desargues's theorem** also when we ask whether it holds in another plane. The Moulton plane of @ex:rpp-moulton-plane shows that it does not follow from the axioms.
 
 ::: theorem thm:rpp-moulton (The Moulton plane is not Desarguesian) {lean="none: the statement uses the Moulton plane, which this library has not defined yet"}
@@ -92,6 +95,9 @@ The computation used $s_i t_j = t_j s_i$, in the middle of the displayed identit
 
 ::: definition def:rpp-pappian (Pappian plane)
 A projective plane is Pappian if the statement of @thm:rpp-pappus holds in it for all lines $\ell \ne m$ and all such points.
+:::
+
+::: lean def:rpp-pappian
 :::
 
 ::: theorem thm:rpp-hessenberg (Hessenberg's theorem) {lean="none: the proof is long and is left to a later pass"}

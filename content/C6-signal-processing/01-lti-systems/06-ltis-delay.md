@@ -23,6 +23,9 @@ Let $\sum_n \lvert n\, h[n] \rvert < \infty$ and $\hat h(\omega) \ne 0$. The **g
 $$ \tau(\omega) = \operatorname{Re} \frac{i\, \hat h'(\omega)}{\hat h(\omega)} = \operatorname{Re} \frac{\sum_n n\, h[n]\, e^{-in\omega}}{\hat h(\omega)} . $$ {#eq:ltis-group-delay}
 :::
 
+::: lean def:ltis-group-delay
+:::
+
 The condition on $h$ allows us to differentiate the series term by term, which gives the second form. Near $\omega$ we have $\hat h = g\, e^{i\theta}$ with differentiable $g > 0$ and $\theta$. Then $\frac{i\hat h'}{\hat h} = \frac{i g'}{g} - \theta'$. So $\tau = -\theta'$, and the imaginary part is $0$ exactly where $g'(\omega) = 0$.
 
 ::: proposition prop:ltis-group-delay (The filter delays the envelope) {lean="none: the envelope bound needs a Taylor expansion of the frequency response and of a twice differentiable envelope inside the convolution sum, which has no short proof from Mathlib"}

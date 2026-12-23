@@ -1,7 +1,7 @@
 ---
 title: Suy luận khi sai số có phân phối chuẩn
 source: content/P2-statistics/10-least-squares-regression/05-ols-inference.md
-source_hash: "52ec4197"
+source_hash: "21972666"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Giả sử có mô hình của @def:ols-linear-model với sai số phân phối
 2. Ma trận mũ là ma trận chiếu lên $C(X)$, một không gian con có số chiều $p$, với $1 \le p < n$. Theo chứng minh của @prop:ols-rss-expectation, $\frac{\operatorname{RSS}}{\sigma^2} = \lVert (I - H)\mathbf{Z} \rVert^2$. Theo @thm:sdist-projection-chi-squared với $P = H$, đại lượng này có phân phối $\chi^2(n - p)$.
 3. Vì $X^{\mathsf T}H = X^{\mathsf T}$, ta có $A = AH$, nên $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = \sigma A H\mathbf{Z}$ là một hàm của $H\mathbf{Z}$. Còn $s^2$ là một hàm của $(I - H)\mathbf{Z}$. Cùng định lý đó nói rằng $H\mathbf{Z}$ và $(I - H)\mathbf{Z}$ độc lập, nên các hàm của chúng độc lập.
 4. Theo phần 1, $U = \frac{\hat\beta_j - \beta_j}{\sigma\sqrt{c_{jj}}} \sim \mathcal{N}(0, 1)$. Đặt $V = \frac{(n - p)s^2}{\sigma^2}$. Khi đó $T_j = \frac{U}{\sqrt{V/(n - p)}}$, với $U$ và $V$ độc lập theo phần 3, và $V \sim \chi^2(n - p)$ theo phần 2. Đây là phân phối $t$ của @def:sdist-t.
+:::
+
+::: lean thm:ols-normal-inference
 :::
 
 Phần 4 là dạng hồi quy của trung bình chuẩn hóa Student của một mẫu chuẩn (@cor:sdist-t-normal-sample). Tham số chưa biết $\sigma$ bị triệt tiêu, với cái giá là các đuôi nặng hơn của $t(n - p)$.
@@ -56,6 +59,9 @@ Vậy $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{q_0}$ phủ $\mu_0$ với xác s
 Số $\hat y_0 = \mathbf{x}_0^{\mathsf T}\hat{\boldsymbol{\beta}}$ là một hàm tuyến tính của một vectơ chuẩn, với kỳ vọng $\mathbf{x}_0^{\mathsf T}\boldsymbol{\beta}$ và phương sai $\sigma^2\mathbf{x}_0^{\mathsf T}(X^{\mathsf T}X)^{-1}\mathbf{x}_0$, theo @thm:sdist-mvn-affine. Nó độc lập với $s^2$, và lập luận của phần 4 của @thm:ols-normal-inference áp dụng được.
 :::
 
+::: lean prop:ols-mean-response
+:::
+
 ::: proposition prop:ols-prediction-interval (Một khoảng cho một đáp ứng mới)
 Cho $Y_0 = \mathbf{x}_0^{\mathsf T}\boldsymbol{\beta} + \varepsilon_0$, trong đó $\varepsilon_0 \sim \mathcal{N}(0, \sigma^2)$ độc lập với $\boldsymbol{\varepsilon}$. Khi đó
 $$ \frac{Y_0 - \hat y_0}{s\sqrt{1 + q_0}} \sim t(n - p) , $$
@@ -64,6 +70,9 @@ và $\hat y_0 \pm t_{n-p, \alpha/2} \, s\sqrt{1 + q_0}$ phủ $Y_0$ với xác s
 
 ::: proof
 Hiệu $Y_0 - \hat y_0 = \varepsilon_0 - (\hat y_0 - \mu_0)$ là tổng của hai biến chuẩn độc lập có kỳ vọng 0, nên nó có phân phối chuẩn với phương sai $\sigma^2 + \sigma^2 q_0$. Nó độc lập với $s^2$, vì cả $\varepsilon_0$ lẫn $\hat{\boldsymbol{\beta}}$ đều độc lập với $s^2$. Chia cho $\sigma\sqrt{1 + q_0}$ và lập luận như trước.
+:::
+
+::: lean prop:ols-prediction-interval
 :::
 
 Khoảng cho một đáp ứng mới là một [[prediction-interval|khoảng dự báo]]. Số hạng 1 thêm vào là phương sai của sai số mới. Khi $n$ tăng, $q_0$ tiến về 0, nên khoảng cho kỳ vọng co lại thành một điểm, nhưng khoảng dự báo vẫn rộng ít nhất bằng $\pm t_{n-p, \alpha/2} s$. Với một đường thẳng, $q_0 = \frac1n + \frac{(x_0 - \bar x)^2}{S_{xx}}$, theo @prop:ols-simple-formulas: cả hai khoảng đều hẹp nhất tại $\bar x$.

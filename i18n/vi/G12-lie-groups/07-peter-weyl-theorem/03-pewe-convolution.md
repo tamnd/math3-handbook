@@ -1,7 +1,7 @@
 ---
 title: "Toán tử tích chập"
 source: content/G12-lie-groups/07-peter-weyl-theorem/03-pewe-convolution.md
-source_hash: "0da92491"
+source_hash: "1718a3ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ (f * h)(g) = \int_G f(x)\,h(x^{-1}g) \, dx = \int_G f(gy^{-1})\,h(y) \, dy . 
 
 Dạng thứ hai đến từ $x = gy^{-1}$, và phép thế này bảo toàn $\mu_G$. Nếu $f, h \ge 0$ là các mật độ của hai phần tử ngẫu nhiên độc lập $g_2$ và $g_1$ của $G$ thì $f * h$ là mật độ của $g_2g_1$.
 
-::: proposition prop:pewe-convolution (Các quy tắc cho tích chập)
+::: proposition prop:pewe-convolution (Các quy tắc cho tích chập) {lean="none: thư viện này có tích chập, nhưng không có các quy tắc này"}
 Cho $f, h, k \in L^2(G)$.
 
 1. Tích phân tồn tại với mỗi $g$, hàm $f * h$ liên tục, và $\lVert f * h \rVert_\infty \le \lVert f \rVert\,\lVert h \rVert$.
@@ -60,7 +60,7 @@ Nếu $k \ge 0$ có tích phân $1$ thì $(k * h)(g)$ là một trung bình củ
 Tích chập trên đường tròn. Bên trái: một hàm $k \ge 0$ có tích phân $1$, triệt tiêu bên ngoài một cung $30^\circ$ về mỗi phía của $e$. Bên phải: một hàm bậc thang $h$ (nét đứt) và hàm liên tục $k * h$. Hai hàm chỉ khác nhau gần các bước nhảy của hàm bậc thang.
 :::
 
-::: lemma lem:pewe-narrow (Các hàm hẹp)
+::: lemma lem:pewe-narrow (Các hàm hẹp) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với $h \in C(G)$ và $\varepsilon > 0$, có một hàm liên tục $k \ge 0$ với $\int_G k \, dg = 1$ và $k(g^{-1}) = k(g)$ sao cho $\lVert k * h - h \rVert_\infty \le \varepsilon$.
 :::
 
@@ -72,7 +72,7 @@ Với $h \in C(G)$ và $\varepsilon > 0$, có một hàm liên tục $k \ge 0$ v
 
 Với $k \in C(G)$, cho $T_k \colon L^2(G) \to L^2(G)$ là toán tử $T_kh = k * h$. Một [[compact-operator|toán tử compact]] đưa mỗi dãy bị chặn đến một dãy có một dãy con hội tụ.
 
-::: lemma lem:pewe-compact (Các toán tử tích chập là compact)
+::: lemma lem:pewe-compact (Các toán tử tích chập là compact) {lean="none: Mathlib có toán tử compact, nhưng không có tính compact của các toán tử tích chập trên một nhóm compact"}
 Cho $k \in C(G)$. Khi đó các giá trị của $T_k$ là các hàm liên tục, $T_kR_a = R_aT_k$ với mọi $a \in G$, và $T_k$ là một toán tử compact. Nếu $k(g^{-1}) = \overline{k(g)}$ thì $T_k$ tự liên hợp.
 :::
 

@@ -29,6 +29,9 @@ Write $x_{(0)} = -\infty$ and $x_{(n+1)} = \infty$, with $F_0(x_{(0)}) = 0$ and 
 Let $U_i = F_0(X_i)$. For $u \in (0, 1)$, let $q = \max\{x : F_0(x) = u\}$, which exists since $F_0$ is continuous and tends to 0 and 1. Then $F_0(x) \le u$ exactly when $x \le q$, so $P(U_i \le u) = F_0(q) = u$: each $U_i$ is uniform on $[0, 1]$, and the $U_i$ are independent. Since $F_0$ is nondecreasing, $F_0(X_{(i)})$ is the $i$-th smallest of the $U_j$. So $D_n$ is the same function of $U_{(1)}, \dots, U_{(n)}$ for every continuous $F_0$.
 :::
 
+::: lean thm:perm-ks-distribution-free
+:::
+
 ```go file=examples/P2/rank/ks.go region=ks
 xs := slices.Sorted(slices.Values(x))
 n := float64(len(xs))

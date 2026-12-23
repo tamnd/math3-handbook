@@ -1,7 +1,7 @@
 ---
 title: Logic của một kiểm định
 source: content/P2-statistics/06-hypothesis-tests/01-hyt-logic.md
-source_hash: "1ae231df"
+source_hash: "92fa77fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,6 +77,9 @@ có hàm lực $\beta(\mu) = \Phi\bigl(\sqrt n\, d - z_\alpha\bigr)$, trong đó
 Dưới $P_\mu$, $\bar X_n \sim \mathcal N(\mu, \frac{\sigma^2}{n})$, nên $Z = \sqrt n\, d + W$ với $W \sim \mathcal N(0, 1)$. Khi đó
 $$ \beta(\mu) = P(W > z_\alpha - \sqrt n\, d) = 1 - \Phi(z_\alpha - \sqrt n\, d) = \Phi(\sqrt n\, d - z_\alpha) , $$
 theo tính đối xứng của $\Phi$. Vì $\Phi$ tăng nên $\beta$ cũng tăng theo $\mu$. Cận trên đúng của $\beta$ trên $\mu \le \mu_0$ là $\beta(\mu_0) = \Phi(-z_\alpha) = \alpha$.
+:::
+
+::: lean prop:hyt-power-normal
 :::
 
 Số $d$ là hiệu ứng tính theo đơn vị $\sigma$. Lực phụ thuộc vào $\mu$, $\mu_0$, $\sigma$ và $n$ chỉ qua $\sqrt n\, d$. @fig:hyt-power vẽ $\beta$ cho ba cỡ mẫu.

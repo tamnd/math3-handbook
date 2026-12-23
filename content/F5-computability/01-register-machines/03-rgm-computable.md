@@ -10,6 +10,9 @@ A program turns an input into an output when its run halts, and into nothing whe
 Let $A$ and $B$ be sets. A **partial function** $f$ from $A$ to $B$, written $f \colon A \rightharpoonup B$, is a function from a subset $\operatorname{dom} f$ of $A$ to $B$. The set $\operatorname{dom} f$ is the *domain* of $f$. For $a \in A$ we write $f(a) \downarrow$, and say that $f(a)$ is *defined*, when $a \in \operatorname{dom} f$, and $f(a) \uparrow$, and say that $f(a)$ is *undefined*, otherwise. The partial function is *total* when $\operatorname{dom} f = A$.
 :::
 
+::: lean def:rgm-partial-function
+:::
+
 A total function is a function in the sense of F1, and every function is a partial function. The empty function, with the empty domain, is a partial function too. For two expressions built from partial functions, we write $e_1 \simeq e_2$ when either both are undefined, or both are defined and equal. So $f \simeq g$ means that $f$ and $g$ have the same domain and agree on it. A composite such as $f(g(a))$ is defined when $g(a)$ is defined and $f$ is defined at $g(a)$. It is undefined otherwise.
 
 ## Computable functions
@@ -20,6 +23,9 @@ Each program, with $k$ chosen as the number of inputs, gives a partial function.
 Let $P$ be a program and $k \ge 0$. The partial function $\varphi^{(k)}_P \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ *computed by* $P$ is defined at $(x_1, \dots, x_k)$ when the run of $P$ on the input $x_1, \dots, x_k$ halts. Its value there is the number in $R_0$ at the end of the run.
 
 A partial function $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ is a **computable function** when $f = \varphi^{(k)}_P$ for some program $P$. We say then that $P$ *computes* $f$.
+:::
+
+::: lean def:rgm-computable
 :::
 
 So $P$ computes $f$ when two things hold for every input $x$: the run on $x$ halts exactly when $f(x)$ is defined, and when it halts, $R_0$ holds $f(x)$. A total function is computable when some program halts on every input with the right value. Computable functions are also called partial computable functions, and some books call them partial recursive functions, for a reason that Chapter 4 explains. We write $\varphi_P$ for $\varphi^{(k)}_P$ when $k$ is clear.

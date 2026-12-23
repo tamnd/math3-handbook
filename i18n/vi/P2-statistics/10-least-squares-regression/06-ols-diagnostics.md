@@ -1,7 +1,7 @@
 ---
 title: Chẩn đoán
 source: content/P2-statistics/10-least-squares-regression/06-ols-diagnostics.md
-source_hash: "7afb3838"
+source_hash: "2a17feeb"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,6 +80,9 @@ $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = \frac{(X^{\mathsf
 Đặt $\hat y_{(i)} = \mathbf{x}_i^{\mathsf T}\hat{\boldsymbol{\beta}}_{(i)}$, và gọi $\mathbf{y}^*$ là vectơ dữ liệu trong đó $Y_i$ được thay bằng $\hat y_{(i)}$. Tổng bình phương của $\mathbf{y}^*$ là $\sum_{j \ne i}(Y_j - \mathbf{x}_j^{\mathsf T}\mathbf{b})^2 + (\hat y_{(i)} - \mathbf{x}_i^{\mathsf T}\mathbf{b})^2$. Tại $\mathbf{b} = \hat{\boldsymbol{\beta}}_{(i)}$, tổng thứ nhất đạt cực tiểu và số hạng cuối bằng 0. Vậy $\hat{\boldsymbol{\beta}}_{(i)}$ là ước lượng bình phương tối thiểu cho $\mathbf{y}^*$, và
 $$ \hat{\boldsymbol{\beta}} - \hat{\boldsymbol{\beta}}_{(i)} = (X^{\mathsf T}X)^{-1}X^{\mathsf T}(\mathbf{Y} - \mathbf{y}^*) = (X^{\mathsf T}X)^{-1}\mathbf{x}_i(Y_i - \hat y_{(i)}) . $$
 Nhân với $\mathbf{x}_i^{\mathsf T}$ ta được $\hat Y_i - \hat y_{(i)} = h_{ii}(Y_i - \hat y_{(i)})$. Khi đó $Y_i - \hat y_{(i)} = e_i + (\hat Y_i - \hat y_{(i)}) = e_i + h_{ii}(Y_i - \hat y_{(i)})$, nên $(1 - h_{ii})(Y_i - \hat y_{(i)}) = e_i$. Nếu $h_{ii} = 1$ thì $h_{ij} = 0$ với $j \ne i$ theo chứng minh của @prop:ols-hat-value-bounds, và $H\mathbf{u} = \mathbf{u}$ với vectơ đơn vị $\mathbf{u}$ của hàng $i$. Vậy $\mathbf{u} \in C(X)$, và các cột của $X$ khi bỏ hàng $i$ phụ thuộc tuyến tính, trái với giả thiết. Do đó $h_{ii} < 1$, và ta có thể chia.
+:::
+
+::: lean lem:ols-delete-one
 :::
 
 Thay công thức thứ nhất vào định nghĩa. Vì $\mathbf{x}_i^{\mathsf T}(X^{\mathsf T}X)^{-1}X^{\mathsf T}X(X^{\mathsf T}X)^{-1}\mathbf{x}_i = h_{ii}$,

@@ -70,6 +70,9 @@ Fix $x \ne y$ in $U$, and let $r = (ax + b) \bmod p$ and $s = (ay + b) \bmod p$.
 The keys collide exactly when $r \equiv s \pmod m$. For a fixed $r$, the values $s \ne r$ in $\{0, \dots, p - 1\}$ with $s \equiv r \pmod m$ number at most $\lceil p/m \rceil - 1 \le (p + m - 1)/m - 1 = (p - 1)/m$. Each $r$ comes with $p - 1$ values of $s$, all equally likely, so the probability of a collision is at most $((p - 1)/m)/(p - 1) = 1/m$.
 :::
 
+::: lean thm:dst-universal
+:::
+
 The Go type `Universal` uses the prime $P = 2^{61} - 1$, so the keys are the integers below $2^{61}$. It computes the 128-bit product $ax$ with `math/bits` and reduces it modulo $P$ by shifts and a few subtractions, since $2^{61} \equiv 1 \pmod P$. The table draws a new pair $(a, b)$ each time it doubles. Its test runs 300000 random operations against a Go map, and a second test checks the bound of @thm:dst-universal by counting all $p(p - 1)$ functions for $p = 13$ and $m = 4$.
 
 ```go file=examples/D12/dict/hash.go region=chain-table

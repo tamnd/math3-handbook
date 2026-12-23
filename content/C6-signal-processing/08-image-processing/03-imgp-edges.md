@@ -10,6 +10,9 @@ $$ d_x = \tfrac12 \big( f[i, j+1] - f[i, j-1] \big) , \qquad d_y = \tfrac12 \big
 with the nearest pixel for an index outside the image. Its size is $|\nabla f[i,j]| = \sqrt{d_x^2 + d_y^2}$.
 :::
 
+::: lean def:imgp-gradient
+:::
+
 ## A derivative needs smoothing first
 
 Let the image have white noise with standard deviation $\sigma$. A central difference then has the standard deviation $\frac{\sigma}{\sqrt 2}$. By @eq:ltis-noise-gain a filter multiplies the variance by the sum of its squared weights. We smooth first, with a Gaussian of width $s$. The difference of the smoothed noise is close to the noise filtered with $\frac{\partial G_s}{\partial x}$, and

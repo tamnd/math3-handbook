@@ -1,7 +1,7 @@
 ---
 title: "Các hàm trên $G/H$"
 source: content/G12-lie-groups/07-peter-weyl-theorem/08-pewe-frobenius.md
-source_hash: "747d87e7"
+source_hash: "2a792da0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt cầu là một ví dụ: $S^2 = SO(3)/SO(2)$, ở đó $SO(2)$ là nhóm 
 
 ## Biểu diễn cảm sinh
 
-::: definition def:pewe-induced (Biểu diễn cảm sinh)
+::: definition def:pewe-induced (Biểu diễn cảm sinh) {lean="none: Mathlib có không gian L2 của các hàm có giá trị vectơ, nhưng không có biểu diễn cảm sinh"}
 Cho $E$ là một biểu diễn của $H$ trên một không gian có số chiều hữu hạn với một tích vô hướng bất biến. **Biểu diễn cảm sinh của một nhóm compact** $G$ từ $E$ là không gian
 $$ \operatorname{Ind}_H^G E = \{ F \in L^2(G; E) : F(gh) = h^{-1}F(g) \text{ với mỗi } h \in H \text{ và hầu hết mọi } g \} $$ {#eq:pewe-induced}
 với tác động $(L_aF)(g) = F(a^{-1}g)$. Với biểu diễn tầm thường $E = \mathbb{C}$, nó là $L^2(G/H)$.
@@ -22,7 +22,7 @@ với tác động $(L_aF)(g) = F(a^{-1}g)$. Với biểu diễn tầm thường
 
 Với một nhóm Lie $G$, các hàm trong $\operatorname{Ind}_H^G E$ là các lát cắt của một [[vector-bundle|phân thớ vectơ]]. Trong $G \times E$, đồng nhất $(gh, w)$ với $(g, hw)$ với mọi $h \in H$, và cho $[g, w]$ là lớp tương ứng. Các lớp trên lớp kề $gH$ là một bản sao của $E$, vì mỗi lớp có đúng một đại diện với thành phần thứ nhất là $g$. Theo @thm:gsub-bundle, $G \to G/H$ là một phân thớ chính, nên các bản sao này tạo thành một phân thớ vectơ trên $G/H$. Hàm $F$ cho lát cắt $gH \mapsto [g, F(g)]$. Lát cắt này được định nghĩa tốt: $[gh, F(gh)] = [gh, h^{-1}F(g)] = [g, F(g)]$.
 
-::: theorem thm:pewe-frobenius (Luật thuận nghịch Frobenius)
+::: theorem thm:pewe-frobenius (Luật thuận nghịch Frobenius) {lean="none: phát biểu dùng biểu diễn cảm sinh của các nhóm compact, mà thư viện này chưa định nghĩa"}
 Cho $H$ là một nhóm con đóng của một nhóm compact $G$, $V$ là một biểu diễn bất khả quy của $G$, và $E$ là một biểu diễn hữu hạn chiều của $H$. Với một $H$-ánh xạ $\ell \colon V \to E$, cho
 $$ (S_\ell v)(g) = \ell(g^{-1}v) . $$ {#eq:pewe-frobenius}
 Khi đó $\ell \mapsto S_\ell$ là một song ánh tuyến tính từ $\operatorname{Hom}_H(V, E)$ đến $\operatorname{Hom}_G(V, \operatorname{Ind}_H^G E)$. Vậy $V$ có bội $\dim\operatorname{Hom}_H(V, E)$ trong $\operatorname{Ind}_H^G E$. Nói riêng, $V$ xuất hiện trong $L^2(G/H)$ đúng $\dim V^H$ lần, ở đó $V^H$ là không gian các vectơ mà $H$ giữ cố định.

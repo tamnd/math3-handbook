@@ -6,7 +6,7 @@ title: A normal subgroup
 
 Let $N$ be a normal subgroup of $G$, and $Q = G/N$. By @eq:grss-opening the functor $A \mapsto A^G$ is the composite of $A \mapsto A^N$, from $G$-modules to $Q$-modules, and $B \mapsto B^Q$.
 
-::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre)
+::: theorem thm:grss-lhs (Lyndon, Hochschild, Serre) {lean="none: Mathlib has no the Lyndon Hochschild Serre spectral sequence"}
 Let $A$ be a $G$-module. The groups $H^q(N, A)$ and $H_q(N, A)$ are $Q$-modules in a natural way, and there are natural first quadrant spectral sequences
 $$ E_2^{p,q} = H^p(Q, H^q(N, A)) \Rightarrow H^{p+q}(G, A) , \qquad E^2_{p,q} = H_p(Q, H_q(N, A)) \Rightarrow H_{p+q}(G, A) . $$ {#eq:grss-lhs}
 :::
@@ -25,7 +25,7 @@ This is the **Lyndon-Hochschild-Serre spectral sequence** (@fig:grss-lhs). For c
 The second page for a normal subgroup $N$ with quotient $Q$. The lower edge has the cohomology of $Q$ with values in $A^N$, and the left edge has the invariants of $Q$ on the cohomology of $N$.
 :::
 
-::: proposition prop:grss-action-rows (The action on the rows)
+::: proposition prop:grss-action-rows (The action on the rows) {lean="none: the statement uses the Lyndon Hochschild Serre spectral sequence, which Mathlib does not have"}
 Let $x \in Q$ be the class of $g \in G$. On cochains $f\colon N^q \to A$ the action of $x$ on $H^q(N, A)$ is
 $$ (g \cdot f)(n_1, \dots, n_q) = g\, f(g^{-1}n_1g, \dots, g^{-1}n_qg) . $$ {#eq:grss-action}
 :::

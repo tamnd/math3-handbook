@@ -1,7 +1,7 @@
 ---
 title: "Các thứ tự và chỉ số"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/05-nrmd-index.md
-source_hash: "82f66504"
+source_hash: "2ea93ea7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,12 +14,18 @@ Một vành như $\mathbb{Z}[\sqrt[3]{10}]$ là một xấp xỉ tốt của $\m
 Cho $K$ là một trường số bậc $n$. Một **thứ tự trong trường số** $K$ là một vành con $R$ của $K$ hữu hạn sinh như một nhóm Abel và chứa một cơ sở của $K$ trên $\mathbb{Q}$.
 :::
 
+::: lean def:nrmd-order
+:::
+
 Mọi phần tử $b$ của một thứ tự $R$ là một số nguyên của $K$, vì $\mathbb{Z}[b] \subseteq R$ và $R$ là một nhóm hữu hạn sinh (A7, @thm:intx-integral-criteria). Vậy $R \subseteq \mathcal{O}_K$. Bản thân vành $\mathcal{O}_K$ là một thứ tự, và nó chứa mọi thứ tự khác. Vì lý do đó nó còn được gọi là **thứ tự tối đại** của $K$. Nếu $a$ là một số nguyên của $K$ với $K = \mathbb{Q}(a)$, thì $\mathbb{Z}[a]$ là một thứ tự, với cơ sở $1, a, \dots, a^{n-1}$.
 
 Một thứ tự $R$ là một nhóm con của $\mathcal{O}_K \cong \mathbb{Z}^n$ chứa $n$ phần tử độc lập tuyến tính. Vậy nó tự do có hạng $n$, và chỉ số $[\mathcal{O}_K : R]$ của các nhóm là hữu hạn (A4, @cor:snf-quotient-of-stacked).
 
 ::: definition def:nrmd-index (Chỉ số của một số nguyên)
 Cho $a$ là một số nguyên của $K$ với $K = \mathbb{Q}(a)$. *Chỉ số của $a$* là chỉ số $[\mathcal{O}_K : \mathbb{Z}[a]]$ của nhóm $\mathbb{Z}[a]$ trong $\mathcal{O}_K$. Nói bằng lời, số này là **chỉ số của một số nguyên của K**.
+:::
+
+::: lean def:nrmd-index
 :::
 
 Chỉ số bằng $1$ khi và chỉ khi $1, a, \dots, a^{n-1}$ là một cơ sở nguyên.
@@ -54,12 +60,18 @@ $$ \operatorname{disc}(w_1, \dots, w_n) = \operatorname{disc}(e_1v_1, \dots, e_n
 vì $v_1, \dots, v_n$ là một cơ sở nguyên. Với phát biểu cuối cùng, hãy lấy $w_i = a^{i-1}$.
 :::
 
+::: lean thm:nrmd-index
+:::
+
 ::: corollary cor:nrmd-squarefree (Biệt thức không có ước chính phương)
 Cho $w_1, \dots, w_n$ là một cơ sở của $K$ gồm các số nguyên của $K$. Nếu $\operatorname{disc}(w_1, \dots, w_n)$ không có ước chính phương, thì $w_1, \dots, w_n$ là một cơ sở nguyên. Tổng quát hơn, bình phương chỉ số của dàn của nó chia hết $\operatorname{disc}(w_1, \dots, w_n)$.
 :::
 
 ::: proof
 Phát biểu thứ hai là @eq:nrmd-index. Nếu biệt thức không có ước chính phương lớn hơn 1, thì ước chính phương duy nhất của nó là $1$, nên chỉ số bằng $1$.
+:::
+
+::: lean cor:nrmd-squarefree
 :::
 
 ::: example ex:nrmd-squarefree (Hai vành đầy đủ)

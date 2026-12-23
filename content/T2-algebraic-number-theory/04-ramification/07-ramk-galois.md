@@ -19,6 +19,9 @@ Suppose that $\mathfrak{P}'$ is none of the primes $\sigma\mathfrak{P}$. By the 
 Now let $\sigma\mathfrak{P} = \mathfrak{P}'$. We apply $\sigma$ to the factorization of $\mathfrak{p}\mathcal{O}_L$. The ideal $\mathfrak{p}\mathcal{O}_L$ does not change, so $\mathfrak{P}$ and $\mathfrak{P}'$ have the same exponent. Also $\sigma$ induces an isomorphism $\mathcal{O}_L/\mathfrak{P} \cong \mathcal{O}_L/\mathfrak{P}'$ that fixes $\mathcal{O}_K/\mathfrak{p}$. So the residue degrees are equal. Then @eq:ramk-fundamental is $gef = [L : K]$.
 :::
 
+::: lean thm:ramk-transitive
+:::
+
 So a prime over $5$ with $f = 1$ beside one with $f = 2$ proves that $\mathbb{Q}(\sqrt[3]{2})$ is not Galois over $\mathbb{Q}$.
 
 ## Decomposition and inertia
@@ -28,6 +31,9 @@ Let $L/K$ be Galois with the group $G$, and let $\mathfrak{P}$ be a prime of $L$
 $$ D(\mathfrak{P}) = \{\sigma \in G : \sigma\mathfrak{P} = \mathfrak{P}\} . $$
 The **inertia group of a prime** $\mathfrak{P}$ is
 $$ I(\mathfrak{P}) = \{\sigma \in G : \sigma(x) \equiv x \pmod{\mathfrak{P}} \text{ for all } x \in \mathcal{O}_L\} . $$
+:::
+
+::: lean def:ramk-decomposition
 :::
 
 An element of $I(\mathfrak{P})$ sends $\mathfrak{P}$ to $\mathfrak{P}$, so $I(\mathfrak{P}) \subseteq D(\mathfrak{P})$. By @thm:ramk-transitive the orbit of $\mathfrak{P}$ has $g$ elements, so $\lvert D(\mathfrak{P}) \rvert = \lvert G \rvert/g = ef$. For $\tau \in G$ the definitions give
@@ -42,6 +48,9 @@ Let $D = D(\mathfrak{P})$ and $I = I(\mathfrak{P})$, and let $e$ and $f$ belong 
 1. The homomorphism $D \to \operatorname{Gal}(\ell/k)$ is surjective. So $\lvert D \rvert = ef$, $\lvert I \rvert = e$, and $D/I$ is cyclic of order $f$.
 2. The prime $\mathfrak{P} \cap L^D$ has the ramification index $1$ and the residue degree $1$ over $\mathfrak{p}$, and $\mathfrak{P}$ is the only prime of $L$ over it.
 3. The prime $\mathfrak{P} \cap L^D$ is inert in $L^I$, with the residue degree $f$, and $\mathfrak{P} \cap L^I$ is totally ramified in $L$, with the ramification index $e$.
+:::
+
+::: lean prop:ramk-decomposition
 :::
 
 The proof is @exr:ramk-decomposition, with the solution in full. @fig:ramk-tower shows the result. On the way up from $K$ to $L$ the prime $\mathfrak{P}$ takes its three numbers one after the other. First comes the number of primes, then the residue degree, then the ramification.

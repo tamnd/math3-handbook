@@ -1,7 +1,7 @@
 ---
 title: Tích tensor của các ánh xạ và tích Kronecker
 source: content/A2-advanced-linear-algebra/11-tensor-products/04-tp-kronecker.md
-source_hash: "2070c42e"
+source_hash: "e9f5f318"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ và làm tương tự với cơ sở thứ hai. Khi đó ma trận của $S \oti
 Các cột của $A$ và $B$ cho $Se_j = \sum_i a_{ij} e'_i$ và $Tf_l = \sum_k b_{kl} f'_k$. Vậy
 $$ (S \otimes T)(e_j \otimes f_l) = Se_j \otimes Tf_l = \sum_{i=1}^{m} \sum_{k=1}^{p} a_{ij} b_{kl} \, e'_i \otimes f'_k. $$
 Vectơ cơ sở $e_j \otimes f_l$ có số thứ tự $(j - 1)q + l$ trong thứ tự của $V \otimes W$, và $e'_i \otimes f'_k$ có số thứ tự $(i - 1)p + k$ trong thứ tự của $V' \otimes W'$. Vậy ma trận có phần tử $a_{ij} b_{kl}$ ở hàng $(i - 1)p + k$ và cột $(j - 1)q + l$, đó chính là phần tử của $A \otimes B$.
+:::
+
+::: lean thm:tp-kronecker-matrix
 :::
 
 Cùng với @prop:tp-map-product, định lý này biến các quy tắc cho ánh xạ thành các quy tắc cho ma trận.

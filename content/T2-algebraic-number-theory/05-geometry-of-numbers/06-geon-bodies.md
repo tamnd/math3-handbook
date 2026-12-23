@@ -20,6 +20,9 @@ $$ \prod_{i=1}^{r_1} 2c_i \cdot \prod_{i=r_1+1}^{r_1+r_2} \pi c_i^2 \;\geq\; 2^{
 By @thm:geon-covolume the last number is $2^{r_1+2r_2}\operatorname{covol}(j_K(\mathfrak{a})) = 2^n\operatorname{covol}(j_K(\mathfrak{a}))$. So @cor:geon-compact gives the element.
 :::
 
+::: lean prop:geon-box
+:::
+
 The element has a norm of absolute value at most $\prod c_i \prod c_i^2$, so with the smallest product we get $\lvert\operatorname{N}(\alpha)\rvert \leq (2/\pi)^{r_2}\sqrt{\lvert d_K \rvert} \cdot \operatorname{N}\mathfrak{a}$. This is already a bound of the type that we want. But the box has the freedom to be long in one direction and thin in the others. @sec:geon-hermite uses this freedom.
 
 ## The best body for the norm
@@ -48,6 +51,9 @@ $$ v(B_{r_1,r_2+1}(t)) = \int_0^{t/2} v(B_{r_1,r_2}(t - 2\rho)) \cdot 2\pi\rho \
 By induction the volumes under the integrals are powers of $t - \lvert x \rvert$ and $t - 2\rho$ with known factors. The first step multiplies the factor by $2$ and replaces $t^n/n!$ by $t^{n+1}/(n+1)!$. The second multiplies the factor by $\frac\pi2$ and replaces $t^n/n!$ by $t^{n+2}/(n+2)!$. The start of the induction and the two integrals are in @exr:geon-volume.
 2. Let $y_1, \dots, y_n$ be the numbers $\lvert x_1 \rvert, \dots, \lvert x_{r_1} \rvert$ and each $\lvert z_k \rvert$ twice. Their sum is at most $t$, and we want $y_1 \cdots y_n \leq (t/n)^n$. From $1 + u \leq e^u$ with $u = ny_i/t - 1$ we get $ny_i/t \leq e^{ny_i/t - 1}$. The product over all $i$ is
 $$ \Bigl( \frac nt \Bigr)^n y_1 \cdots y_n \leq e^{(n/t)\sum y_i - n} \leq e^0 = 1 . $$
+:::
+
+::: lean lem:geon-volume
 :::
 
 Part 2 is the inequality between the geometric and the arithmetic mean. There is equality only when all $y_i$ are $t/n$.

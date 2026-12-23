@@ -1,7 +1,7 @@
 ---
 title: Đại số quaternion
 source: content/A6-modules/13-central-simple-algebras/01-csa-quaternions.md
-source_hash: "a9f92b29"
+source_hash: "8e853c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Chuẩn trên các quaternion thuần ảo $v = x_1 i + x_2 j + x_3 ij$. Bên tr
 
 ## Vành chia hoặc vành ma trận
 
-::: proposition prop:csa-quaternion-simple (Hai loại đại số quaternion)
+::: proposition prop:csa-quaternion-simple (Hai loại đại số quaternion) {lean="none: tâm, tính đơn và phép thử phân rã cần một phép xét trường hợp trên cơ sở chuẩn, một phép tính dài mà Lean chưa có"}
 Tâm của $(a, b)_k$ là $k$, và $(a, b)_k$ là một vành đơn. Nó là một vành chia hoặc đẳng cấu với $M_2(k)$. Nó đẳng cấu với $M_2(k)$ đúng khi $N(x) = 0$ với một $x \neq 0$ nào đó.
 :::
 

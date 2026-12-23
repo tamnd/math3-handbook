@@ -1,7 +1,7 @@
 ---
 title: Môđun liên tục Lévy
 source: content/P4-stochastic-processes/11-brownian-paths/03-bpth-modulus.md
-source_hash: "2f5f2532"
+source_hash: "e994e633"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $$ \frac{x}{1 + x^2} \, \varphi(x) \le \mathbb{P}(Z \ge x) \le \frac{\varphi(x)}
 Cận trên chính là @prop:brown-gaussian-tail. Đạo hàm của $\varphi(u)/u$ là $-\varphi(u) (1 + u^{-2})$, nên
 $$ \frac{\varphi(x)}{x} = \int_x^\infty \varphi(u) \Big(1 + \frac{1}{u^2}\Big) \, du \le \Big(1 + \frac{1}{x^2}\Big) \, \mathbb{P}(Z \ge x) , $$
 và đó là cận dưới. Với $x \ge 1$ ta dùng $1 + x^2 \le 2x^2$ và $2 / \sqrt{2\pi} < 1$.
+:::
+
+::: lean lem:bpth-tails
 :::
 
 Câu trả lời cho câu hỏi thứ nhất của @sec:bpth-opening là **định lý môđun liên tục Lévy**.

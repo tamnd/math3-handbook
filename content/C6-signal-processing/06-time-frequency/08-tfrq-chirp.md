@@ -39,6 +39,9 @@ Let $f(t) = e^{\pi i c t^2}$.
 $$ \frac{1}{16\pi^2\sigma^2} + c^2 \sigma^2 . $$ {#eq:tfrq-ridge}
 :::
 
+::: lean prop:tfrq-chirp
+:::
+
 So for a Gaussian window the largest value at each time lies on the line $\xi = cx$ of the frequency of the chirp. Here is the reason for part 1. With $t = x + s$ the exponent becomes $\pi c t^2 - 2\pi t \xi = (\pi c x^2 - 2\pi x \xi) + \pi c s^2 - 2\pi s (\xi - cx)$, so
 $$ |V_g f(x, \xi)| = \Big| \int_{\mathbb{R}} e^{\pi i c s^2} \, \overline{g(s)} \, e^{-2\pi i s (\xi - cx)} \, ds \Big| . $$ {#eq:tfrq-chirp-stft}
 @exr:tfrq-chirp asks for part 2, with the transform of a complex Gaussian.
@@ -57,6 +60,9 @@ The spectrogram depends on the window. The signal itself can serve as its window
 ::: definition def:tfrq-wigner (Wigner distribution)
 The **Wigner distribution** of $f \in L^2(\mathbb{R})$ is
 $$ W_f(x, \xi) = \int_{\mathbb{R}} f\big( x + \tfrac s2 \big) \, \overline{f\big( x - \tfrac s2 \big)} \, e^{-2\pi i s \xi} \, ds . $$ {#eq:tfrq-wigner}
+:::
+
+::: lean def:tfrq-wigner
 :::
 
 By the Cauchy-Schwarz inequality the integral converges, and $|W_f(x, \xi)| \le 2 \lVert f \rVert^2$. The substitution $s \to -s$ gives the conjugate, so $W_f$ is real. For the chirp, formally, the product under the integral is $e^{2\pi i c x s}$, and $W_f$ is the delta on the line $\xi = cx$. This is perfectly sharp, with no window at all.

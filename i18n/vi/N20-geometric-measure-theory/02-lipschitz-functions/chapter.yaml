@@ -1,0 +1,9 @@
+title: "Hàm Lipschitz và định lý Rademacher"
+budget: 36
+concepts: [mcshane-extension, kirszbraun-theorem, rademacher-theorem, stepanov-theorem, whitney-cubes, whitney-extension-theorem, lusin-property-lipschitz]
+figures: [n20-lipf-opening, n20-lipf-sum, n20-lipf-mcshane, n20-lipf-balls, n20-lipf-stepanov, n20-lipf-whitney-cubes, n20-lipf-lusin, n20-lipf-linearization, n20-lipf-null]
+sources: [rademacher1919, stepanoff1923, mcshane1934, whitney1934, kirszbraun1934, valentine1945, maly1999, preiss1990, preisspeight2015, dephilippisrindler2016, federer1969, evansgariepy2015, mattila1995, stein1970, mathlib2026]
+source: content/N20-geometric-measure-theory/02-lipschitz-functions/chapter.yaml
+source_hash: "e31e573b"
+translator: agent
+reviewed_by: ""

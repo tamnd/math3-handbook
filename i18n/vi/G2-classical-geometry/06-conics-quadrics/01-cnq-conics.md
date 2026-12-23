@@ -1,7 +1,7 @@
 ---
 title: Cônic trong mặt phẳng
 source: content/G2-classical-geometry/06-conics-quadrics/01-cnq-conics.md
-source_hash: "fe009ea9"
+source_hash: "041b83ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,8 +14,14 @@ $$ |PF| = e \cdot \operatorname{dist}(P, d) $$
 là cônic với tiêu điểm $F$, đường chuẩn $d$ và tâm sai $e$.
 :::
 
+::: lean def:cnq-conic-focus
+:::
+
 ::: definition def:cnq-eccentricity (Tâm sai và loại)
 Cônic của @def:cnq-conic-focus là một elip khi $e < 1$, một parabol khi $e = 1$ và một hypebol khi $e > 1$. Số $e$ là [[eccentricity|tâm sai]] của nó.
+:::
+
+::: lean def:cnq-eccentricity
 :::
 
 @fig:cnq-focus-directrix cho thấy một cônic của mỗi loại với cùng một tiêu điểm và đường chuẩn.

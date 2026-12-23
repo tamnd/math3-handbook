@@ -1,7 +1,7 @@
 ---
 title: "Những ứng dụng đầu tiên"
 source: content/T2-algebraic-number-theory/05-geometry-of-numbers/04-geon-first-uses.md
-source_hash: "8412156f"
+source_hash: "7c394864"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \Lambda = \{ (x, y, z, w) \in \mathbb{Z}^4 : z \equiv rx + sy, \; w \equiv sx
 Nó là hạt nhân của một đồng cấu toàn ánh $\mathbb{Z}^4 \to (\mathbb{Z}/p\mathbb{Z})^2$. Vậy theo @prop:geon-index, nó là một dàn có đối thể tích $p^2$. Với các điểm của nó
 $$ z^2 + w^2 \equiv (rx + sy)^2 + (sx - ry)^2 = (r^2 + s^2)(x^2 + y^2) \equiv -(x^2 + y^2) \pmod p , $$
 nên $p$ chia hết $x^2 + y^2 + z^2 + w^2$. Hình cầu bán kính $R$ trong $\mathbb{R}^4$ có thể tích $\frac{\pi^2}{2}R^4$ (N2, @thm:volume-ball). Với hình cầu mở có $R^2 = 2p$, đó là $2\pi^2p^2 = 19.7\ldots p^2$, và nó lớn hơn $2^4\operatorname{covol}(\Lambda) = 16p^2$. Vậy hình cầu chứa một điểm của $\Lambda$ khác $0$. Tổng bốn bình phương của nó là một bội của $p$ nằm giữa $0$ và $2p$, nên nó là $p$.
+:::
+
+::: lean prop:geon-squares
 :::
 
 ::: example ex:geon-seven (Dàn bốn bình phương với $p = 7$)

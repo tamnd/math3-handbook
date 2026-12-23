@@ -1,7 +1,7 @@
 ---
 title: Các đối ngẫu
 source: content/F6-category-theory/03-equivalences/06-eqv-duality.md
-source_hash: "ed52b416"
+source_hash: "c77085ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,6 +73,9 @@ Khi viết các tập con thành mặt nạ bit, nghịch ảnh là một vòng 
 3. | | nếu $f(i) \in S$, đưa $i$ vào $f^{-1}(S)$
 :::
 
+::: lean alg:eqv-boolean
+:::
+
 ```go file=examples/F6/equiv/equiv.go region=boolean
 out := make([]int, 1<<n)
 for S := range out {
@@ -90,7 +93,7 @@ Phép thử `TestInverseImageIsABooleanMap` lấy $f = (0, 0, 1)$ từ ba điể
 
 Với một nhóm abel hữu hạn $A$, nhóm các đặc trưng là $\widehat{A} = \operatorname{Hom}(A, \mathbb{Q}/\mathbb{Z})$, như trong @exr:fnt-character-dual.
 
-::: proposition prop:eqv-finite-abelian (Các nhóm abel hữu hạn đối ngẫu với chính chúng)
+::: proposition prop:eqv-finite-abelian (Các nhóm abel hữu hạn đối ngẫu với chính chúng) {lean="none: Mathlib cho song ánh đối ngẫu kép với từng nhóm abel hữu hạn, nhưng không có phạm trù các nhóm abel hữu hạn, không có hàm tử đối ngẫu và không có đẳng cấu đối ngẫu kép tự nhiên, và việc xây dựng chúng thì dài"}
 Hàm tử phản biến $A \mapsto \widehat{A}$ là một tương đương đối ngẫu của phạm trù các nhóm abel hữu hạn với chính nó.
 :::
 

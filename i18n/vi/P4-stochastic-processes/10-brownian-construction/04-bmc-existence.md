@@ -1,7 +1,7 @@
 ---
 title: Chuyển động Brown từ định lý Kolmogorov
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "a57a82fa"
+source_hash: "77c4aa1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,6 +65,9 @@ func LevyPath(rng *rand.Rand, n int) []float64 {
     return b
 }
 ```
+:::
+
+::: lean alg:bmc-levy
 :::
 
 Cách dựng của mục này không cho một công thức như vậy. Bù lại, nó chỉ cần các phân phối và một cận mômen, nên nó dùng được cho mọi quá trình của Mục 10.8. Hai quá trình có cùng phân phối trên không gian các hàm liên tục, vì một phân phối ở đó được xác định bởi các phân phối hữu hạn chiều của nó. Phân phối này là độ đo Wiener (@def:brown-wiener-measure).

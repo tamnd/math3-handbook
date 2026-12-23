@@ -4,7 +4,7 @@ title: The length of a resolution
 
 ## Schanuel's lemma
 
-::: proposition prop:resl-schanuel (Schanuel's lemma)
+::: proposition prop:resl-schanuel (Schanuel's lemma) {lean="none: the proof is long and is left to a later pass"}
 Let $0 \to K \to P \to M \to 0$ and $0 \to K' \to P' \to M \to 0$ be exact sequences in an abelian category, with $P$ and $P'$ projective. Then $K \oplus P' \cong K' \oplus P$.
 :::
 
@@ -16,7 +16,7 @@ The pullback $W$ of the two epis. The colored row and the colored column are exa
 
 ## Dimensions
 
-::: definition def:resl-syzygy (Syzygies)
+::: definition def:resl-syzygy (Syzygies) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $P$ be a projective resolution of $M$. Put $\Omega_0(P) = M$, $\Omega_1(P) = \ker \varepsilon$ and $\Omega_n(P) = \ker d_{n-1}$ for $n \geq 2$. For modules, $\Omega_n(P)$ is the $n$-th **syzygy module** of $M$ in the resolution $P$.
 :::
 
@@ -28,7 +28,7 @@ The **projective dimension** $\operatorname{pd} M$ is the least $n \geq 0$ such 
 
 So $\operatorname{pd} M = 0$ exactly when $M$ is projective, and $\operatorname{pd} 0 = 0$. A short resolution gives an upper bound. The next theorem says that one resolution decides.
 
-::: theorem thm:resl-syzygy (One resolution decides)
+::: theorem thm:resl-syzygy (One resolution decides) {lean="none: the proof is long and is left to a later pass"}
 Let $\mathcal{A}$ be an abelian category with enough projectives, $M$ an object and $n \geq 0$. The following are equivalent.
 
 1. $\operatorname{pd} M \leq n$.
@@ -62,7 +62,7 @@ Over $\mathbb{Z}$ we have $\operatorname{id} \mathbb{Z} = 1$ and $\operatorname{
 
 Take a local ring $R$ that is a finite dimensional algebra over a field $k$, with $R/\mathfrak{m} = k$ for the maximal ideal $\mathfrak{m} = J(R)$. A free resolution $P$ with terms of finite rank is *minimal* when $d_n(P_n) \subseteq \mathfrak{m}P_{n-1}$ for all $n \geq 1$.
 
-::: proposition prop:resl-minimal-free (Minimal free resolutions)
+::: proposition prop:resl-minimal-free (Minimal free resolutions) {lean="none: the statement uses minimal free resolutions over a local ring, which Mathlib does not have"}
 Let $R$ be such an algebra and $M$ a finitely generated module.
 
 1. $M$ has a minimal free resolution $P$.

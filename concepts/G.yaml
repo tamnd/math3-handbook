@@ -11485,6 +11485,107 @@
   home: G17/02-quasi-isometries/07-qiso-cones
   prerequisites: [set-ultrafilter, quasi-isometry]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 3: Growth and Gromov's polynomial growth theorem.
+- id: growth-function-group
+  term:
+    en: growth function of a group
+    vi: hàm tăng trưởng của một nhóm
+  forms:
+    en: [growth functions of groups, growth function]
+    vi: [các hàm tăng trưởng của các nhóm, hàm tăng trưởng]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [word-metric]
+  mathlib: none
+- id: polynomial-growth-group
+  term:
+    en: group of polynomial growth
+    vi: nhóm có tăng trưởng đa thức
+  forms:
+    en: [groups of polynomial growth, polynomial growth]
+    vi: [các nhóm có tăng trưởng đa thức, tăng trưởng đa thức]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: exponential-growth-group
+  term:
+    en: group of exponential growth
+    vi: nhóm có tăng trưởng theo hàm mũ
+  forms:
+    en: [groups of exponential growth]
+    vi: [các nhóm có tăng trưởng theo hàm mũ]
+  home: G17/03-growth/02-grow-functions
+  prerequisites: [growth-function-group]
+  mathlib: none
+- id: virtually-nilpotent-group
+  term:
+    en: virtually nilpotent group
+    vi: nhóm lũy linh ảo
+  forms:
+    en: [virtually nilpotent groups, virtually nilpotent]
+    vi: [các nhóm lũy linh ảo, lũy linh ảo]
+  home: G17/03-growth/03-grow-nilpotent
+  prerequisites: [nilpotent-group, group-index]
+  mathlib: Group.IsVirtuallyNilpotent
+- id: polycyclic-group
+  term:
+    en: polycyclic group
+    vi: nhóm đa cyclic
+  forms:
+    en: [polycyclic groups, polycyclic]
+    vi: [các nhóm đa cyclic, đa cyclic]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [solvable-group]
+  mathlib: none
+- id: milnor-wolf-theorem
+  term:
+    en: Milnor-Wolf theorem
+    vi: định lý Milnor-Wolf
+  forms:
+    en: [theorem of Milnor and Wolf]
+    vi: [định lý của Milnor và Wolf]
+  home: G17/03-growth/04-grow-solvable
+  prerequisites: [polycyclic-group, virtually-nilpotent-group, exponential-growth-group]
+  mathlib: none
+- id: harmonic-function-group
+  term:
+    en: harmonic function on a group
+    vi: hàm điều hòa trên một nhóm
+  forms:
+    en: [harmonic functions on a group, harmonic functions on groups]
+    vi: [các hàm điều hòa trên một nhóm, các hàm điều hòa trên các nhóm]
+  home: G17/03-growth/05-grow-harmonic
+  prerequisites: [cayley-graph]
+  mathlib: none
+- id: gromov-polynomial-growth-theorem
+  term:
+    en: "Gromov's polynomial growth theorem"
+    vi: định lý Gromov về tăng trưởng đa thức
+  forms:
+    en: ["Gromov's theorem on polynomial growth"]
+    vi: [định lý Gromov về các nhóm có tăng trưởng đa thức]
+  home: G17/03-growth/08-grow-gromov
+  prerequisites: [polynomial-growth-group, virtually-nilpotent-group]
+  mathlib: none
+- id: intermediate-growth
+  term:
+    en: intermediate growth
+    vi: tăng trưởng trung gian
+  forms:
+    en: [group of intermediate growth, groups of intermediate growth]
+    vi: [nhóm có tăng trưởng trung gian, các nhóm có tăng trưởng trung gian]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [polynomial-growth-group, exponential-growth-group]
+  mathlib: none
+- id: grigorchuk-group
+  term:
+    en: "Grigorchuk's group"
+    vi: nhóm Grigorchuk
+  forms:
+    en: [Grigorchuk group]
+    vi: [nhóm của Grigorchuk]
+  home: G17/03-growth/09-grow-intermediate
+  prerequisites: [finitely-generated-group]
+  mathlib: none
 - id: isotopy-of-embeddings
   term:
     en: isotopy of embeddings
@@ -11563,3 +11664,195 @@
     vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
+# G9 Differential Topology, Chapter 6: Morse theory.
+- id: nondegenerate-critical-point
+  term:
+    en: nondegenerate critical point
+    vi: điểm tới hạn không suy biến
+  forms:
+    en: [nondegenerate critical points, Morse function, Morse functions]
+    vi: [các điểm tới hạn không suy biến, hàm Morse, các hàm Morse]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [critical-point, hessian-matrix, smooth-manifold]
+- id: index-of-critical-point
+  term:
+    en: index of a critical point
+    vi: chỉ số của điểm tới hạn
+  forms:
+    en: [indices of critical points]
+    vi: [các chỉ số của điểm tới hạn]
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, quadratic-form]
+- id: morse-lemma
+  term:
+    en: Morse lemma
+    vi: bổ đề Morse
+  home: G9/06-morse-theory/02-mrse-lemma
+  prerequisites: [nondegenerate-critical-point, index-of-critical-point]
+- id: gradient-like-vector-field
+  term:
+    en: gradient-like vector field
+    vi: trường vectơ kiểu gradient
+  forms:
+    en: [gradient-like vector fields, gradient-like field, gradient-like fields]
+    vi: [các trường vectơ kiểu gradient, trường kiểu gradient, các trường kiểu gradient]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, vector-field-on-manifold]
+- id: sublevel-set-of-morse-function
+  term:
+    en: sublevel manifold
+    vi: đa tạp mức dưới
+  forms:
+    en: [sublevel manifolds]
+    vi: [các đa tạp mức dưới]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [sublevel-set, manifold-with-boundary]
+- id: descending-disc
+  term:
+    en: descending disc
+    vi: đĩa đi xuống
+  forms:
+    en: [descending discs]
+    vi: [các đĩa đi xuống]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: ascending-disc
+  term:
+    en: ascending disc
+    vi: đĩa đi lên
+  forms:
+    en: [ascending discs]
+    vi: [các đĩa đi lên]
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [gradient-like-vector-field, flow-of-vector-field]
+- id: reeb-sphere-theorem
+  term:
+    en: Reeb's sphere theorem
+    vi: định lý mặt cầu Reeb
+  home: G9/06-morse-theory/04-mrse-regular
+  prerequisites: [morse-lemma, sublevel-set-of-morse-function]
+- id: morse-inequalities
+  term:
+    en: Morse inequalities
+    vi: bất đẳng thức Morse
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [index-of-critical-point, cellular-homology, betti-number]
+- id: perfect-morse-function
+  term:
+    en: perfect Morse function
+    vi: hàm Morse hoàn hảo
+  forms:
+    en: [perfect Morse functions]
+    vi: [các hàm Morse hoàn hảo]
+  home: G9/06-morse-theory/06-mrse-inequalities
+  prerequisites: [morse-inequalities]
+- id: andreotti-frankel-theorem
+  term:
+    en: Andreotti-Frankel theorem
+    vi: định lý Andreotti-Frankel
+  home: G9/06-morse-theory/08-mrse-affine
+  prerequisites: [index-of-critical-point, cw-complex, homotopy-equivalence]
+- id: discrete-gradient
+  term:
+    en: discrete gradient
+    vi: gradient rời rạc
+  forms:
+    en: [discrete gradients]
+    vi: [các gradient rời rạc]
+  home: G9/06-morse-theory/09-mrse-computing
+  prerequisites: [cellular-chain-complex]
+# G17 Geometric Group Theory, Chapter 4: Hyperbolic groups.
+- id: slim-triangle
+  term:
+    en: slim triangle
+    vi: tam giác mỏng
+  forms:
+    en: [slim triangles]
+    vi: [các tam giác mỏng]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: gromov-hyperbolic-space
+  term:
+    en: Gromov hyperbolic space
+    vi: không gian hyperbolic theo Gromov
+  forms:
+    en: [Gromov hyperbolic spaces]
+    vi: [các không gian hyperbolic theo Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [slim-triangle]
+  mathlib: none
+- id: gromov-product
+  term:
+    en: Gromov product
+    vi: tích Gromov
+  forms:
+    en: [Gromov products]
+    vi: [các tích Gromov]
+  home: G17/04-hyperbolic-groups/02-hypg-slim
+  prerequisites: [metric-space]
+  mathlib: none
+- id: morse-lemma-quasi-geodesics
+  term:
+    en: Morse lemma for quasi-geodesics
+    vi: bổ đề Morse cho các đường tựa trắc địa
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [quasi-geodesic, gromov-hyperbolic-space]
+  mathlib: none
+- id: hyperbolic-group
+  term:
+    en: hyperbolic group
+    vi: nhóm hyperbolic
+  forms:
+    en: [hyperbolic groups]
+    vi: [các nhóm hyperbolic]
+  home: G17/04-hyperbolic-groups/03-hypg-morse
+  prerequisites: [gromov-hyperbolic-space, cayley-graph]
+  mathlib: none
+- id: dehn-presentation
+  term:
+    en: Dehn presentation
+    vi: phép trình bày Dehn
+  forms:
+    en: [Dehn presentations]
+    vi: [các phép trình bày Dehn]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: linear-isoperimetric-inequality
+  term:
+    en: linear isoperimetric inequality
+    vi: bất đẳng thức đẳng chu tuyến tính
+  forms:
+    en: [linear isoperimetric inequalities]
+    vi: [các bất đẳng thức đẳng chu tuyến tính]
+  home: G17/04-hyperbolic-groups/04-hypg-dehn
+  prerequisites: [area-of-word]
+  mathlib: none
+- id: ping-pong-lemma
+  term:
+    en: ping-pong lemma
+    vi: bổ đề bóng bàn
+  home: G17/04-hyperbolic-groups/06-hypg-ping-pong
+  prerequisites: [free-group, group-action]
+  mathlib: FreeGroup.injective_lift_of_ping_pong
+- id: gromov-boundary
+  term:
+    en: Gromov boundary
+    vi: biên Gromov
+  forms:
+    en: [Gromov boundaries]
+    vi: [các biên Gromov]
+  home: G17/04-hyperbolic-groups/07-hypg-boundary
+  prerequisites: [gromov-hyperbolic-space]
+  mathlib: none
+- id: rips-complex
+  term:
+    en: Rips complex
+    vi: phức Rips
+  forms:
+    en: [Rips complexes]
+    vi: [các phức Rips]
+  home: G17/04-hyperbolic-groups/08-hypg-common
+  prerequisites: [simplicial-complex, metric-space]
+  mathlib: none

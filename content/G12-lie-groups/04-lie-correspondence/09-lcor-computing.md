@@ -18,7 +18,7 @@ Input: rotations $A_0 = I, A_1, \dots, A_m$ such that each $A_{k-1}^TA_k$ has th
 3. Return $q_0, \dots, q_m$.
 :::
 
-::: proposition prop:lcor-lift-correct (The algorithm gives the lift)
+::: proposition prop:lcor-lift-correct (The algorithm gives the lift) {lean="none: the statement uses the covering map from SU(2) onto SO(3), which this library has not defined yet"}
 Let $A \colon [0, 1] \to SO(3)$ be a continuous path with $A(0) = I$, and let $\tilde A$ be its lift to $SU(2)$ from $1$. Let $0 = t_0 < \dots < t_m = 1$ be such that $\operatorname{tr}(A(t_{k-1})^TA(t)) > -1$ for $t_{k-1} \le t \le t_k$ and each $k$. Then @alg:lcor-lift with $A_k = A(t_k)$ gives $q_k = \tilde A(t_k)$. For each path there is such a subdivision.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Đồng nhất thức MacWilliams"
 source: content/D5-coding-theory/10-macwilliams/03-macw-identity.md
-source_hash: "cc349908"
+source_hash: "e2745ef8"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ theo hai cách. Trước hết lấy tổng theo $u$. Theo @prop:macw-code-sum, 
 Bây giờ cố định $u$ và lấy tổng theo $v$. Đặt $g(0) = x$ và $g(b) = y$ với $b \ne 0$. Khi đó $f(v) = \prod_j g(v_j)$ và $\chi(u \cdot v) = \prod_j \chi(u_j v_j)$, nên
 $$ \sum_{v \in \mathbb{F}_q^n} \chi(u \cdot v) f(v) = \prod_{j=1}^{n} \Bigl( \sum_{b \in \mathbb{F}_q} \chi(u_j b) \, g(b) \Bigr) = \bigl( x + (q - 1)y \bigr)^{n - \operatorname{wt}(u)} (x - y)^{\operatorname{wt}(u)} . $$ {#eq:macw-word-transform}
 Ở đây thừa số bằng $x + (q - 1)y$ nếu $u_j = 0$. Nếu $u_j \ne 0$ thì $u_j b$ chạy khắp $\mathbb{F}_q$ cùng với $b$. Theo @prop:macw-character-sum, các giá trị $\chi(u_j b)$ với $b \ne 0$ có tổng bằng $-1$, và thừa số bằng $x - y$. Tổng theo $u \in C$ là $W_C(x + (q - 1)y, x - y)$.
+:::
+
+::: lean thm:macw-identity
 :::
 
 Với $C = \{0\}$, công thức cho $(x + (q - 1)y)^n$, là đa thức trọng số của toàn không gian. Áp dụng phép thế hai lần cho $(qx, qy)$, và $W_C(qx, qy) = q^n W_C(x, y)$. Điều này phù hợp với $(C^{\perp})^{\perp} = C$ và $|C| \, |C^{\perp}| = q^n$.
@@ -53,6 +56,9 @@ Các số khác không của các phân bố trọng số như sau.
 2. Theo @prop:hgol-ternary-self-dual và @thm:hgol-ternary-perfect, mã này tự đối ngẫu, với các trọng số nằm trong $0, 6, 9, 12$. Nó có $3^6 = 729$ từ và không có từ nào trọng số 1 hay 2. Các hệ số của $y$ và $y^2$ trong $(1 + 2y)^{12-i} (1 - y)^i$ là $24, 6, -3, -12$ và $264, 3, -6, 66$ với $i = 0, 6, 9, 12$. Vậy
 $$ \begin{aligned} A_6 + A_9 + A_{12} &= 728 , \\ 24 + 6A_6 - 3A_9 - 12A_{12} &= 0 , \\ 264 + 3A_6 - 6A_9 + 66A_{12} &= 0 . \end{aligned} $$ {#eq:macw-g12}
 Định thức của hệ này bằng $-729$, nên hệ có một nghiệm duy nhất, và các số ở trên là nghiệm đó.
+:::
+
+::: lean prop:macw-golay-weights
 :::
 
 @exr:macw-golay-punctured tìm các trọng số của $\mathcal{G}_{23}$ và $\mathcal{G}_{11}$ theo cùng cách này.

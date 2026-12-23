@@ -1,7 +1,7 @@
 ---
 title: "Chuyển động tự do và đường trắc địa"
 source: content/C8-classical-mechanics/03-variational-principles/06-varp-geodesics.md
-source_hash: "6bf0f580"
+source_hash: "1dad80fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Giờ cho $L = \frac12\lvert v \rvert_g^2 - U$ là một hệ tự nhiên trên 
 ::: definition def:varp-jacobi-metric (Mêtric Jacobi)
 Cho $E$ là một số, và cho $Q_E = \{p \in Q : U(p) < E\}$, một tập con mở của $Q$. Ta gọi **mêtric Jacobi** của năng lượng $E$ là mêtric Riemann trên $Q_E$
 $$ g_E = 2(E - U)\,g . $$ {#eq:varp-jacobi-metric}
+:::
+
+::: lean def:varp-jacobi-metric
 :::
 
 ::: theorem thm:varp-jacobi-metric (Các chuyển động có cùng năng lượng là đường trắc địa)

@@ -4,7 +4,7 @@ title: The Weyl dimension formula
 
 The dimension of $V(\lambda)$ is $\chi_\lambda(e)$. But at $e$ the quotient of the character formula is $\frac00$. So we go to $e$ along a curve of regular elements.
 
-::: corollary cor:wint-dimension (Weyl dimension formula)
+::: corollary cor:wint-dimension (Weyl dimension formula) {lean="none: the proof needs the Weyl character formula, which this library has not stated yet"}
 Let $\lambda \in X^*(T)$ be dominant. For each scalar product on $i\mathfrak{t}^*$ that $W$ keeps,
 $$ d_{V(\lambda)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho, \alpha)}{(\rho, \alpha)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho)(\alpha^\vee)}{\rho(\alpha^\vee)} . $$ {#eq:wint-dimension}
 :::
