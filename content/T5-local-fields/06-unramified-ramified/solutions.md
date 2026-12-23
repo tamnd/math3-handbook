@@ -178,24 +178,25 @@ $$ 2q^e \cdot q^{-2e} + \sum_{j = 0}^{e - 1} 2q^{e - j - 1}(q - 1) \cdot q^{1 - 
 ```lean
 open Polynomial
 
+theorem no_root_int (z : ℤ_[2]) : z ^ 2 + z + 1 ≠ 0 := by
+  intro h
+  have hz : (PadicInt.toZMod z) ^ 2 + PadicInt.toZMod z + 1 = 0 := by
+    simpa using congrArg (PadicInt.toZMod (p := 2)) h
+  generalize PadicInt.toZMod z = w at hz
+  revert w
+  decide
+
 theorem no_root (x : ℚ_[2]) : x ^ 2 + x + 1 ≠ 0 := by
   intro h
   have hx : ‖x‖ ≤ 1 := by
     by_contra hlt
-    push_neg at hlt
+    have hlt : 1 < ‖x‖ := lt_of_not_ge hlt
     have h1 : ‖x + 1‖ ≤ ‖x‖ :=
-      (padicNormE.nonarchimedean x 1).trans (by simp [hlt.le])
+      (Padic.nonarchimedean x 1).trans (by simp [hlt.le])
     have h2 : ‖x‖ ^ 2 = ‖x + 1‖ := by
       rw [← norm_pow, show x ^ 2 = -(x + 1) by linear_combination h, norm_neg]
     nlinarith
-  have hy : (⟨x, hx⟩ : ℤ_[2]) ^ 2 + ⟨x, hx⟩ + 1 = 0 := by
-    apply Subtype.ext
-    simpa using h
-  have hz := congrArg (PadicInt.toZMod (p := 2)) hy
-  simp only [map_add, map_pow, map_one, map_zero] at hz
-  generalize PadicInt.toZMod (⟨x, hx⟩ : ℤ_[2]) = z at hz
-  revert z
-  decide
+  exact no_root_int ⟨x, hx⟩ (Subtype.ext h)
 
 theorem irreducible_cube_roots : Irreducible (X ^ 2 + X + 1 : ℚ_[2][X]) := by
   have hd : (X ^ 2 + X + 1 : ℚ_[2][X]).natDegree = 2 := by compute_degree!
