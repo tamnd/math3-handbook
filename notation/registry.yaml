@@ -2993,6 +2993,8 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: the norm of B (A - i mu)^(-1) for a relatively bounded B, as c(mu)
       - scope: G8/07-second-variation
         meaning: the cut distance in the direction of the unit vector \xi, as c(\xi)
       - meaning: the Ackermann code of a hereditarily finite set, as c(x)
@@ -4335,6 +4337,8 @@ symbols:
     concept: torsion-subgroup
     volume: A3
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: an analytic family of operators of type (A), as T(beta)
       - scope: G7/05-tangent-spaces-of-varieties
         meaning: the Taylor series of a function f in local parameters at a smooth point of a variety, as T(f)
       - scope: D11/08-colouring-tiling
@@ -5231,6 +5235,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: N12/07-perturbation-theory
+        meaning: the anharmonic oscillator -d^2/dx^2 + x^2 + beta x^4, as H(beta)
       - scope: G8/08-cartan-hadamard-theorem
         meaning: the sphere at infinity of H, the set of classes of asymptotic rays, as H(\infty)
       - scope: C4/04-lagrange-duality

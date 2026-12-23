@@ -12936,3 +12936,123 @@
   home: N16/08-entropy/09-kse-variational
   prerequisites: [markov-shift, subshift-of-finite-type, measure-of-maximal-entropy]
   mathlib: none
+- id: relatively-bounded-operator
+  term:
+    en: relatively bounded
+    vi: bị chặn tương đối
+  forms:
+    en: [relative bound, relative bounds]
+    vi: [cận tương đối]
+  home: N12/07-perturbation-theory/02-krel-relative
+  prerequisites: [unbounded-operator, graph-norm]
+  mathlib: none
+- id: kato-rellich-theorem
+  term:
+    en: Kato-Rellich theorem
+    vi: định lý Kato-Rellich
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/03-krel-kato-rellich
+  prerequisites: [relatively-bounded-operator, self-adjoint-operator, operator-core]
+  mathlib: none
+- id: kato-schrodinger-theorem
+  term:
+    en: Kato's theorem on Schrödinger operators
+    vi: định lý Kato về toán tử Schrödinger
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/03-krel-kato-rellich
+  prerequisites: [kato-rellich-theorem, sobolev-space, laplacian]
+  mathlib: none
+- id: klmn-theorem
+  term:
+    en: KLMN theorem
+    vi: định lý KLMN
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/04-krel-klmn
+  prerequisites: [relatively-bounded-operator, lax-milgram-theorem, self-adjoint-operator]
+  mathlib: none
+- id: hardy-inequality-laplacian
+  term:
+    en: Hardy's inequality for the Laplacian
+    vi: bất đẳng thức Hardy cho toán tử Laplace
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/04-krel-klmn
+  prerequisites: [sobolev-space, laplacian]
+  mathlib: none
+- id: delta-potential
+  term:
+    en: point interaction
+    vi: tương tác điểm
+  forms:
+    en: [point interactions, delta potential]
+    vi: [thế delta]
+  home: N12/07-perturbation-theory/04-krel-klmn
+  prerequisites: [klmn-theorem, sobolev-space]
+  mathlib: none
+- id: riesz-projection
+  term:
+    en: Riesz projection
+    vi: phép chiếu Riesz
+  forms:
+    en: [Riesz projections]
+    vi: [các phép chiếu Riesz]
+  home: N12/07-perturbation-theory/05-krel-riesz
+  prerequisites: [resolvent-of-operator, cauchy-integral-formula, closed-operator]
+  mathlib: none
+- id: analytic-family
+  term:
+    en: analytic family of type (A)
+    vi: họ giải tích kiểu (A)
+  forms:
+    en: [analytic families of type (A)]
+    vi: [các họ giải tích kiểu (A)]
+  home: N12/07-perturbation-theory/06-krel-analytic
+  prerequisites: [closed-operator, holomorphic-function]
+  mathlib: none
+- id: rayleigh-schrodinger-series
+  term:
+    en: Rayleigh-Schrödinger series
+    vi: chuỗi Rayleigh-Schrödinger
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/06-krel-analytic
+  prerequisites: [analytic-family, compact-resolvent, power-series]
+  mathlib: none
+- id: hellmann-feynman-theorem
+  term:
+    en: Hellmann-Feynman theorem
+    vi: định lý Hellmann-Feynman
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/06-krel-analytic
+  prerequisites: [analytic-family, self-adjoint-operator]
+  mathlib: none
+- id: norm-resolvent-convergence
+  term:
+    en: norm resolvent convergence
+    vi: hội tụ theo chuẩn của giải thức
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/08-krel-convergence
+  prerequisites: [resolvent-of-operator, self-adjoint-operator]
+  mathlib: none
+- id: strong-resolvent-convergence
+  term:
+    en: strong resolvent convergence
+    vi: hội tụ mạnh của giải thức
+  forms:
+    en: []
+    vi: []
+  home: N12/07-perturbation-theory/08-krel-convergence
+  prerequisites: [resolvent-of-operator, self-adjoint-operator]
+  mathlib: none
