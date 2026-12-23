@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="219.67pt" height="219.67pt" viewBox="0 0 219.67 219.67">
-<!-- figure t5-labs-discs from figs/T5/t5-labs-discs.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "t5-labs-discs", "source": "figs/T5/t5-labs-discs.py", "function": "plot", "labels": [], "sha256": "18b97493269c2b2abb4ca270757d44f8681dc0cabd6d94c97af67c2208ea515c", "alt": "A large circle contains three circles, and each of them contains three smaller circles with three dots. The small circles have the numbers 0 to 8, so that 0, 3 and 6 are together, then 1, 4 and 7, and 2, 5 and 8."}</metadata>
+<!-- figure t5-labs-discs from figs/T5/t5-labs-discs.py, function plot; fig:labs-discs -->
+<metadata id="m3-figure">{"name": "t5-labs-discs", "source": "figs/T5/t5-labs-discs.py", "function": "plot", "labels": ["fig:labs-discs"], "sha256": "250fa11ddd0764059d0896bcbe0eb51404a4df6f3852342893f23168d3e4b268", "alt": "A large circle contains three circles, and each of them contains three smaller circles with three dots. The small circles have the numbers 0 to 8, so that 0, 3 and 6 are together, then 1, 4 and 7, and 2, 5 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

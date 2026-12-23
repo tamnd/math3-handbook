@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.46pt" height="244.62pt" viewBox="0 0 232.46 244.62">
 <!-- figure t5-labs-archimedean from figs/T5/t5-labs-archimedean.py, function plot; fig:labs-archimedean -->
-<metadata id="m3-figure">{"name": "t5-labs-archimedean", "source": "figs/T5/t5-labs-archimedean.py", "function": "plot", "labels": ["fig:labs-archimedean"], "sha256": "3cd0f304fa9f3d037f695d41e804bdcc5038e994dd03c2c3a1b0f46c5c7abd55", "alt": "Closed curves in the plane of z round the points 1 + i and 1 - i. The levels one quarter and one half are two small ovals each. The level 1 is a figure eight that crosses itself at 1. The levels 2, 4 and 8 go round both points."}</metadata>
+<metadata id="m3-figure">{"name": "t5-labs-archimedean", "source": "figs/T5/t5-labs-archimedean.py", "function": "plot", "labels": ["fig:labs-archimedean"], "sha256": "fb899c9e2206e62aca3d74058d21b0d4612e99f69e0efc13b38350d266491669", "alt": "Closed curves in the plane of z round the points 1 + i and 1 - i. The levels one quarter and one half are two small ovals each. The level 1 is a figure eight that crosses itself at 1. The levels 2, 4 and 8 go round both points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
