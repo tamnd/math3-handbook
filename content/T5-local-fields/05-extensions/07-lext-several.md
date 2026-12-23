@@ -64,6 +64,16 @@ We factor $h(x) = x^3 - 10$ over $\mathbb{Q}_p$. The result is in @fig:lext-seve
 The places of $\mathbb{Q}(\sqrt[3]{10})$ over $p = 2, 3, 5, 7, 11$. Each box is an irreducible factor of $x^3 - 10$ over $\mathbb{Q}_p$, and its width is the degree $ef$. In each row the widths have the sum $3$.
 :::
 
+::: example ex:lext-all-places (One element at all places)
+Let $y = \sqrt[3]{10} - 2$ in $L = \mathbb{Q}(\sqrt[3]{10})$. It is a root of $(z + 2)^3 - 10 = z^3 + 6z^2 + 12z - 2$, so $N_{L/\mathbb{Q}}(y) = 2$.
+
+- Over $p \neq 2$ the coefficients are in $\mathbb{Z}_p$ and the last one is a unit. So all roots have the size $1$, and $\lvert y \rvert_w = 1$ for each $w$ over $p$.
+- Over $2$ there is one place, with the local degree $3$. So $\lvert y \rvert_w = \lvert 2 \rvert_2^{1/3} = 2^{-1/3}$, and $\lvert y \rvert_w^3 = \frac12$.
+- At the real place $\lvert y \rvert = 0.1544\dots$, and at the complex place the square of the size is $12.95\dots$. By part 2 of the corollary with $v = \infty$, the product of these two numbers is exactly $2$.
+
+So the product of all numbers $\lvert y \rvert_w^{[L_w : \mathbb{Q}_v]}$ is $\frac12 \cdot 2 = 1$. The check at the end of this section asks for a proof that this holds for every $y \neq 0$ in a number field.
+:::
+
 @prop:lext-residual makes the example a method. We factor $g(x)$ modulo $p$, and we look at the Newton polygon after a shift for each multiple root.
 
 ::: algorithm alg:lext-places (Places from Newton polygons)

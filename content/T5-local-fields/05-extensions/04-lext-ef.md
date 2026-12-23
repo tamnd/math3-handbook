@@ -54,6 +54,16 @@ $$ \mathcal{O}_L = \bigoplus_{j = 0}^{2} \bigl( \mathbb{Z}_2 \oplus \mathbb{Z}_2
 The basis $w_i\Pi^j$ of $\mathcal{O}_L$ for $L = \mathbb{Q}_2(\sqrt[3]2, \zeta)$, with $w_1 = 1$, $w_2 = \zeta$ and $\Pi = \sqrt[3]2$. The $e = 3$ rows are the levels $0$, $\frac13$, $\frac23$ of $v = v_K$. The $f = 2$ columns are a basis of $\mathbb{F}_4$ over $\mathbb{F}_2$. The next row has the level $1$, and it is $2$ times the first row.
 :::
 
+::: example ex:lext-uniformizer (Two elements on the same level)
+Let $L = \mathbb{Q}_2(\sqrt2, \sqrt3)$. We look for $e$ and for a uniformizer. The elements $\sqrt2$ and $1 + \sqrt3$ are on the level $\frac12$ of $v = v_{\mathbb{Q}_2}$, since their norms from the quadratic fields are $-2$. Neither of them gives a new level, but their quotient is a unit
+$$ u = \frac{1 + \sqrt3}{\sqrt2} , \qquad u^2 = 2 + \sqrt3 . $$
+The residue field of $\mathbb{Q}_2(\sqrt3)$ is $\mathbb{F}_2$, because $e = 2$ there. So $u^2 \equiv 1$ and hence $u \equiv 1$. We look at $u - 1$. We have $(u - 1)(u + 1) = 1 + \sqrt3$, with the valuation $\frac12$, and the two factors differ by $2$, with the valuation $1$. If the valuations of the factors were different, the smaller one would be $1$, and the sum would be larger than $\frac12$. So both are $\frac14$.
+
+Hence $4 \mid e$, and $[L : \mathbb{Q}_2] \leq 4$. So the degree is $4$, with $e = 4$, $f = 1$ and the uniformizer $\Pi = u - 1$. By @thm:lext-ef the elements $1, \Pi, \Pi^2, \Pi^3$ are a basis, and $\mathcal{O}_L = \mathbb{Z}_2[u]$. The ring $\mathbb{Z}_2[\sqrt2, \sqrt3]$ is smaller: each of its elements has the form $a + b\sqrt2 + c\sqrt3 + d\sqrt6$, and $u = \frac12(\sqrt2 + \sqrt6)$ is not of this form.
+
+The method works in general. If two elements $x$ and $y$ are on the same level, then $x/y$ is a unit. We subtract a representative of its class and get an element of $\mathfrak{m}_L$. Its level can be new.
+:::
+
 ## When $ef$ is smaller than $n$
 
 The equality $n = ef$ can fail for two reasons. The first reason is that the absolute value of $K$ has several extensions to $L$. Then they share the degree, and @sec:lext-several counts them. The second reason is deeper.
@@ -62,7 +72,7 @@ The equality $n = ef$ can fail for two reasons. The first reason is that the abs
 Let $K$ be a nonarchimedean valued field, and let $L$ be an extension of finite degree $n$ such that the absolute value of $K$ has exactly one extension to $L$. The **defect of an extension** $L/K$ is the number $\frac{n}{ef}$. The extension has no defect if this number is $1$.
 :::
 
-@thm:lext-ef says that over a complete field with a discrete valuation there is no defect. Ostrowski proved a general result, which we state without a proof and do not use: the defect is always a power of the characteristic of $k$, and it is $1$ if $k$ has characteristic $0$ [@ostrowski1935]. The next two examples show that neither of the hypotheses "complete" and "discrete" can be left out.
+@thm:lext-ef says that over a complete field with a discrete valuation there is no defect. Ostrowski proved a general result, which we state without a proof and do not use. The defect is always a power of the characteristic of $k$, and it is $1$ if $k$ has characteristic $0$ [@ostrowski1935]. The next two examples show that neither of the hypotheses "complete" and "discrete" can be left out.
 
 ::: example ex:lext-defect (A discrete valuation that is not complete)
 Let $u \in \mathbb{F}_p[[t]]$ be transcendental over $\mathbb{F}_p(t)$. Such a series exists: the elements that are algebraic over $\mathbb{F}_p(t)$ are countably many, and $\mathbb{F}_p[[t]]$ is uncountable. Let

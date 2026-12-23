@@ -46,6 +46,25 @@ The Newton polygon of $x^3 + 2x^2 + 2x + 8$ over $\mathbb{Q}_2$. The side of slo
 The polygon of $x^2 - 1$ over $\mathbb{Q}_p$ has one side of slope $0$, and the polynomial is reducible. The polygon sees only the valuations of the roots. The next proposition looks at their residue classes too.
 :::
 
+::: corollary cor:lext-product (The polygon of a product)
+Let $g, h \in K[x]$ with $g(0)h(0) \neq 0$. The sides of the Newton polygon of $g(x)h(x)$ are the sides of the two polygons, in the order of their slopes. Two sides of the same slope are joined to one side.
+:::
+
+::: proof
+The absolute value of $K$ extends to a field $L$ in which $g(x)h(x)$ is a product of linear factors: take the algebraic closure of the completion of $K$ (@cor:lext-conjugates). The roots of $g(x)h(x)$ are the roots of $g(x)$ and those of $h(x)$. By the theorem, the length of the side of slope $-m$ is the number of roots of valuation $m$, and these numbers add up.
+:::
+
+This is the theorem of Dumas [@dumas1906]. It holds over a field $K$ that is not complete, so also over $\mathbb{Q}$ with a prime $p$. It says that a factorization of a polynomial cuts its polygon in parts. Each part has end points with integer coordinates. So a side without points with integer coordinates between its ends cannot be cut, and its length is the least degree of a factor that uses it. We can use more than one prime.
+
+::: example ex:lext-two-primes (Two primes together)
+We show that $g(x) = x^5 + 6x^2 + 12x + 36$ is irreducible over $\mathbb{Q}$.
+
+- For $p = 2$ the points are $(0, 2)$, $(1, 2)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-\frac12$ and length $2$, and of slope $-\frac13$ and length $3$. Neither side can be cut. So each factor of $g(x)$ over $\mathbb{Q}$ has the degree $2$, $3$ or $5$.
+- For $p = 3$ the points are $(0, 2)$, $(1, 1)$, $(2, 1)$, $(5, 0)$. The polygon has sides of slope $-1$ and length $1$, and of slope $-\frac14$ and length $4$. So each factor over $\mathbb{Q}$ has the degree $1$, $4$ or $5$.
+
+Only the degree $5$ is possible for both primes. Over $\mathbb{Q}_2$ and over $\mathbb{Q}_3$ the polynomial is reducible, by @cor:lext-slopes. So neither prime decides without the other.
+:::
+
 ## The residual polynomial
 
 Let the valuation of $K$ be discrete with $v = v_K$, and let $S$ be a side of slope $-m$ with the left end $(i_0, v(a_{i_0}))$ and length $l$. We write $m = \frac he$ in lowest terms with $e \geq 1$. The points of $S$ with an integer first coordinate $i_0 + i$ and an integer height are those with $e \mid i$, so $e \mid l$. The *residual polynomial* of $S$ is
