@@ -1,14 +1,14 @@
 ---
 title: "Một số với các ký hiệu cho trước"
 source: content/T5-local-fields/12-hasse-minkowski/03-lhmk-given-symbols.md
-source_hash: "3721cbed"
+source_hash: "93cd3f14"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong chứng minh định lý cho bốn biến, ta sẽ cần một số hữu tỉ $x$ mà ký hiệu của nó với một vài số cố định có giá trị cho trước tại mọi chỗ. Trường địa phương $\mathbb{Q}_v$ cho biết ta muốn những dấu nào tại $v$. Có một số $x$ dùng được cho mọi chỗ cùng một lúc hay không? Công thức tích là một trở ngại. Hóa ra đó là trở ngại duy nhất.
 
-::: theorem thm:lhmk-given-symbols (Các ký hiệu cho trước)
+::: theorem thm:lhmk-given-symbols (Các ký hiệu cho trước) {lean="none: chứng minh cần công thức tích cho ký hiệu Hilbert, mà thư viện này chưa phát biểu"}
 Cho $a_1, \dots, a_m \in \mathbb{Q}^\times$, và với mỗi $i = 1, \dots, m$ và mỗi chỗ $v$, cho một dấu $s_{i,v} \in \{1, -1\}$. Tồn tại $x \in \mathbb{Q}^\times$ với
 $$ (a_i, x)_v = s_{i,v} \qquad \text{với mọi } i \text{ và mọi } v $$ {#eq:lhmk-given-symbols}
 khi và chỉ khi ba điều kiện sau đúng:
@@ -50,7 +50,7 @@ Cho $m = 1$ và $a_1 = 3$. Ta tìm $x$ sao cho $(3, x)_v = -1$ khi và chỉ khi
 Vậy $3X^2 + 385Y^2 = Z^2$ có nghiệm trong mọi trường $\mathbb{Q}_v$, trừ $\mathbb{Q}_5$ và $\mathbb{Q}_7$.
 :::
 
-::: corollary cor:lhmk-even-sets (Mỗi tập có số phần tử chẵn đều xuất hiện)
+::: corollary cor:lhmk-even-sets (Mỗi tập có số phần tử chẵn đều xuất hiện) {lean="none: chứng minh cần định lý về các ký hiệu cho trước, mà thư viện này chưa phát biểu"}
 Cho $B$ là một tập hữu hạn các chỗ của $\mathbb{Q}$ có số phần tử chẵn. Khi đó có một dạng hạng $3$ trên $\mathbb{Q}$ không có nghiệm trong $\mathbb{Q}_v$ với $v \in B$ và có nghiệm với mọi $v$ khác.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Đủ nhiều biến"
 source: content/T5-local-fields/10-positive-characteristic/07-lpos-c2.md
-source_hash: "9cc8c1c4"
+source_hash: "a96d95ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vậy mỗi dạng toàn phương ba biến trên $\mathbb{F}_q$ đều có mộ
 
 ## Chuỗi Laurent trên một trường hữu hạn
 
-::: theorem thm:lpos-lang (Định lý Lang cho chuỗi Laurent)
+::: theorem thm:lpos-lang (Định lý Lang cho chuỗi Laurent) {lean="none: Mathlib có định lý Chevalley-Warning, nhưng không có định lý Lang cho các trường chuỗi Laurent"}
 Trường $K = \mathbb{F}_q((t))$ là một trường $C_2$: mỗi dạng bậc $d$ trên $K$ có $n > d^2$ biến đều có một nghiệm không tầm thường trong $K$.
 :::
 
@@ -84,7 +84,7 @@ chỉ có nghiệm tầm thường trong $\mathbb{F}_q((t))$. Thật vậy, $x^2
 Cách xây dựng này cũng dùng được cho mọi trường địa phương và mọi bậc $d$, với dạng chuẩn của mở rộng không phân nhánh bậc $d$ và với các thừa số $1, \pi, \dots, \pi^{d - 1}$. Với $\mathbb{Q}_p$ và $d = 3$, đây là @exr:lpos-nine.
 :::
 
-::: corollary cor:lpos-five (Dạng toàn phương năm biến)
+::: corollary cor:lpos-five (Dạng toàn phương năm biến) {lean="none: chứng minh cần định lý Lang, mà Mathlib không có"}
 Mỗi dạng toàn phương có ít nhất năm biến trên $\mathbb{F}_q((t))$ đều có một nghiệm không tầm thường. Điều này đúng cả khi $q$ chẵn.
 :::
 

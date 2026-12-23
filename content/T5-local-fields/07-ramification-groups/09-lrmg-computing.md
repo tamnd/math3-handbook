@@ -8,7 +8,7 @@ Let $L/K$ be totally ramified of degree $n$, and let $g(x) = \sum_i a_ix^i$ be t
 $$ h(x) = \frac{g(\Pi x + \Pi)}{\Pi^n} = \sum_{j = 1}^n c_jx^j . $$ {#eq:lrmg-shifted}
 Its roots are the numbers $\frac{\Pi'}\Pi - 1$ for the conjugates $\Pi'$ of $\Pi$. So $0$ is a root, and it is a simple one if $L/K$ is separable. The Newton polygon of the points $(j, v_L(c_j))$ with $1 \leq j \leq n$ is the *ramification polygon* of $g(x)$.
 
-::: proposition prop:lrmg-ramification-polygon (The ramification polygon)
+::: proposition prop:lrmg-ramification-polygon (The ramification polygon) {lean="none: the statement uses the ramification polygon, which this library has not stated yet"}
 Let $L/K$ be totally ramified and separable of degree $n$.
 
 1. For $1 \leq j \leq n$

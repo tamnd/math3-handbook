@@ -1,14 +1,14 @@
 ---
 title: "Các vành đầy đủ có đặc số hỗn hợp"
 source: content/T5-local-fields/09-witt-vectors/06-lwit-mixed.md
-source_hash: "6c52f2e9"
+source_hash: "fef438b6"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong trường hợp đặc số bằng nhau, $K \cong k((t))$ theo @thm:lcdv-equal-characteristic: vành $\mathcal{O}_K$ chứa một bản sao của $k$. Trong trường hợp đặc số hỗn hợp, nó không thể chứa $k$, vì $p \neq 0$ trong $\mathcal{O}_K$. Nhưng nó chứa một bản sao của $W(k)$, và đây là vành thay thế tốt nhất. Như trước, $e_K = v_K(p)$ là chỉ số phân nhánh tuyệt đối.
 
-::: theorem thm:lwit-mixed (Đặc số hỗn hợp với trường thặng dư hoàn chỉnh)
+::: theorem thm:lwit-mixed (Đặc số hỗn hợp với trường thặng dư hoàn chỉnh) {lean="none: chứng minh cần tính chất phổ dụng của vectơ Witt, mà Mathlib không có"}
 Cho $K$ là một trường đặc số $0$, đầy đủ với một định giá rời rạc, có trường thặng dư $k$ là một trường hoàn chỉnh có đặc số $p$. Đặt $e = e_K$.
 
 1. Có đúng một đồng cấu vành $\iota: W(k) \to \mathcal{O}_K$ sao cho $\iota(x)$ nằm trong lớp $x_0$ với mọi $x \in W(k)$. Đồng cấu này là đơn ánh, và $\iota(x) = \sum_{i \geq 0} [x_i^{1/p^i}]\,p^i$ với các đại diện Teichmüller trong $\mathcal{O}_K$.

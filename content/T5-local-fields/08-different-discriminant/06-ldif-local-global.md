@@ -4,7 +4,7 @@ title: From local to global
 
 Now let $E/F$ be an extension of number fields. For a prime $\mathfrak{P}$ of $E$ over the prime $\mathfrak{p}$ of $F$ let $E_\mathfrak{P}$ and $F_\mathfrak{p}$ be the completions, with the rings of integers $\mathcal{O}_\mathfrak{P}$ and $\mathcal{O}_\mathfrak{p}$. T2 defined the different $\mathfrak{D}_{E/F}$ with the traces of $E/F$ (@def:ramk-different). We show that its exponent at $\mathfrak{P}$ depends only on the extension $E_\mathfrak{P}/F_\mathfrak{p}$.
 
-::: theorem thm:ldif-local-global (The different is local)
+::: theorem thm:ldif-local-global (The different is local) {lean="none: Mathlib has the different, but not its compatibility with completion"}
 1. For each prime $\mathfrak{P}$ of $E$ the exponent of $\mathfrak{P}$ in $\mathfrak{D}_{E/F}$ is $d(E_\mathfrak{P}/F_\mathfrak{p})$. That is, $\mathfrak{D}_{E/F}\mathcal{O}_\mathfrak{P} = \mathfrak{D}_{E_\mathfrak{P}/F_\mathfrak{p}}$.
 2. For $F = \mathbb{Q}$ we have
 $$ \lvert d_E \rvert = \prod_p p^{s_p} , \qquad s_p = \sum_{\mathfrak{P} \mid p} f(\mathfrak{P}/p)\,d(E_\mathfrak{P}/\mathbb{Q}_p) = \sum_{\mathfrak{P} \mid p} v_p(\mathfrak{d}_{E_\mathfrak{P}/\mathbb{Q}_p}) . $$ {#eq:ldif-local-global}
@@ -26,7 +26,7 @@ The theorem turns each result on complete fields into a result on number fields.
 
 To use the theorem we need the completions. If $E = \mathbb{Q}(a)$ and $h(x)$ is the minimal polynomial of $a$, they come from the factors of $h(x)$ over $\mathbb{Q}_p$. The polynomial also gives an upper bound for the exponent.
 
-::: corollary cor:ldif-factors (Factors of the polynomial)
+::: corollary cor:ldif-factors (Factors of the polynomial) {lean="none: the proof needs the local form of the different, which Mathlib does not have"}
 Let $a \in \mathcal{O}_E$ with $E = \mathbb{Q}(a)$, and let $h = h_1 \cdots h_g$ be the factorization of its minimal polynomial in monic irreducible polynomials over $\mathbb{Q}_p$. Let $L_j = \mathbb{Q}_p[x]/(h_j)$. Then
 $$ v_p(d_E) = \sum_{j = 1}^g v_p(\mathfrak{d}_{L_j/\mathbb{Q}_p}) , \qquad v_p(\operatorname{disc}h) = \sum_{j = 1}^g v_p(\operatorname{disc}h_j) + 2\sum_{i < j} v_p(\operatorname{Res}(h_i, h_j)) . $$ {#eq:ldif-factors}
 Here $\operatorname{Res}(h_i, h_j)$ is the [[resultant]] of the two polynomials.

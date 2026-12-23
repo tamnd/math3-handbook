@@ -1,14 +1,14 @@
 ---
 title: "Có bao nhiêu trường?"
 source: content/T5-local-fields/08-different-discriminant/08-ldif-finite.md
-source_hash: "7347e88d"
+source_hash: "1bb44680"
 translator: agent
 reviewed_by: ""
 ---
 
 Với mỗi số nguyên tố $p$ và mỗi bậc $n$, chỉ có hữu hạn mở rộng của $\mathbb{Q}_p$ có bậc $n$ (@thm:lunr-finitely-many). Với $\mathbb{Q}$, điều này sai: có vô số trường bậc hai. Nhưng nếu ta cố định các số nguyên tố được phép phân nhánh thì từ cận địa phương của iđêan sai phân, ta được một cận của biệt thức.
 
-::: theorem thm:ldif-finite (Các trường có các số nguyên tố phân nhánh cho trước)
+::: theorem thm:ldif-finite (Các trường có các số nguyên tố phân nhánh cho trước) {lean="none: Mathlib có tính hữu hạn của các trường số với biệt thức bị chặn, nhưng không có chặn từ các số nguyên tố phân nhánh"}
 Cho $S$ là một tập hữu hạn các số nguyên tố và $n \geq 1$. Với mọi trường số $E$ bậc $n$ không phân nhánh bên ngoài $S$, ta có
 $$ \lvert d_E \rvert \leq \prod_{p \in S} p^{\,n(1 + \lfloor \log_p n \rfloor) - 1} . $$ {#eq:ldif-finite}
 Vậy chỉ có hữu hạn trường số $E \subset \mathbb{C}$ có bậc $n$ và không phân nhánh bên ngoài $S$.

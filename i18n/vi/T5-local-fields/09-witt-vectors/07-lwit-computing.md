@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các vectơ Witt"
 source: content/T5-local-fields/09-witt-vectors/07-lwit-computing.md
-source_hash: "927b598c"
+source_hash: "1ec621f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ func Structure(p, size int, phi func(x, y Poly) Poly) ([]Poly, error) {
 
 Ở đây `Ghost(p, n, f)` là $w_n(f_0, \dots, f_n)$, và nếu thiếu $f_n$ thì nó được tính là $0$. Các kết quả lớn đến mức nào? Ta gán cho các biến $X_i$ và $Y_i$ trọng số $p^i$. Trọng số của một đơn thức là tổng các trọng số của các thừa số của nó.
 
-::: proposition prop:lwit-weight (Trọng số và bậc của $S_n$)
+::: proposition prop:lwit-weight (Trọng số và bậc của $S_n$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi đơn thức của $S_n$ đều có trọng số $p^n$. Với $n \geq 1$, hệ số của $X_0^{p^n - 1}Y_0$ trong $S_n$ là $-1$. Do đó $S_n$ có bậc $p^n$.
 :::
 

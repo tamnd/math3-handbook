@@ -1,7 +1,7 @@
 ---
 title: "Các trường sinh bởi căn của đơn vị"
 source: content/T5-local-fields/07-ramification-groups/07-lrmg-cyclotomic.md
-source_hash: "6bba5bf7"
+source_hash: "4d81092d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cho $p$ là một số nguyên tố, $\zeta$ là một căn của đơn vị có
 $$ G(m) = \{a \in (\mathbb{Z}/p^n)^\times : a \equiv 1 \pmod{p^m}\} . $$ {#eq:lrmg-congruence-group}
 Vậy $G(0) = G$ và $G(n) = 1$. Với $m > n$, ta cũng đặt $G(m) = 1$.
 
-::: proposition prop:lrmg-cyclotomic (Các nhóm phân nhánh của các trường chia đường tròn)
+::: proposition prop:lrmg-cyclotomic (Các nhóm phân nhánh của các trường chia đường tròn) {lean="none: Mathlib không có các trường chia đường tròn p-adic"}
 1. Cho $a \not\equiv 1 \pmod{p^n}$, và $p^m$ là lũy thừa lớn nhất của $p$ chia hết $a - 1$. Khi đó $i_G(\sigma_a) = p^m$.
 2. Ta có $G_u = G$ khi $-1 \leq u \leq 0$. Khi $1 \leq m \leq n$ và $p^{m - 1} - 1 < u \leq p^m - 1$, ta có $G_u = G(m)$.
 3. Ta có $\varphi_{L/\mathbb{Q}_p}(p^m - 1) = m$ với $0 \leq m \leq n$.

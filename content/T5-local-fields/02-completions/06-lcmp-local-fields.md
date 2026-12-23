@@ -50,7 +50,7 @@ With the trivial absolute value $\mathbb{Q}$ is a discrete space: the disc of ra
 
 Compactness turns infinitely many congruences into one equation.
 
-::: corollary cor:lcmp-congruences (Solutions modulo all powers)
+::: corollary cor:lcmp-congruences (Solutions modulo all powers) {lean="none: the proof is long and is left to a later pass"}
 Let $K$ be a local field and let $g_1, \ldots, g_r$ be polynomials in $m$ variables with coefficients in $\mathcal{O}_K$. They have a common zero in $\mathcal{O}_K^m$ exactly when for each $n \geq 1$ they have a common zero in $(\mathcal{O}_K/\pi^n\mathcal{O}_K)^m$.
 :::
 

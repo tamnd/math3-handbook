@@ -86,7 +86,7 @@ Suppose that each set is in $\mathrm{WF}$, and let $x$ be a nonempty set. Each m
 :::
 
 ::: solution exr:cum-omega-one
-Each relation $R \subseteq \omega \times \omega$ has rank at most $\omega + 1$, so $R \in V_{\omega + 2}$, and the set $W$ of the well-orders of $\omega$ is in $V_{\omega + 2}$. Each countable ordinal $\beta$ is the order type of some $R \in W$, and each order type of some $R \in W$ is countable. The Mostowski collapse of $R$ is an isomorphism onto $\beta$, a set of pairs of rank below $\omega_1$, so it is in $V_{\omega_1}$. So the formula "$\beta$ is the order type of $R$" has the same meaning in $V_{\omega_1}$ as in $V$. Replacement in $V_{\omega_1}$ would make the range $\omega_1$ of this map a member of $V_{\omega_1}$, but $\operatorname{rank}(\omega_1) = \omega_1$.
+Each relation $R \subseteq \omega \times \omega$ has rank at most $\omega$, so $R \in V_{\omega + 1}$, and the set $W$ of the well-orders of $\omega$ is in $V_{\omega + 2}$. Each infinite countable ordinal $\beta$ is the order type of some $R \in W$, and each order type of some $R \in W$ is infinite and countable. The Mostowski collapse of $R$ is an isomorphism onto $\beta$, a set of pairs of rank below $\omega_1$, so it is in $V_{\omega_1}$. So the formula "$\beta$ is the order type of $R$" has the same meaning in $V_{\omega_1}$ as in $V$. Replacement in $V_{\omega_1}$ would make the range $\omega_1 \setminus \omega$ of this map a member of $V_{\omega_1}$, but the rank of this range is $\omega_1$.
 :::
 
 ::: solution exr:cum-inaccessible-model

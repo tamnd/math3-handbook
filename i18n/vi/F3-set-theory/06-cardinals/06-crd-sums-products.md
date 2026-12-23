@@ -1,7 +1,7 @@
 ---
 title: Hợp và tích của các họ
 source: content/F3-set-theory/06-cardinals/06-crd-sums-products.md
-source_hash: "c5635364"
+source_hash: "2f97fcda"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Một hợp của đếm được tập đếm được như một lưới. Hàn
 
 Các aleph $\aleph_0 < \aleph_1 < \aleph_2 < \dots$ có cận trên nhỏ nhất $\aleph_\omega$, theo trường hợp 3 của @def:crd-aleph. Như một tập, $\omega_\omega$ là hợp của các tập $\omega_n$ với $n < \omega$. Vậy một tập có lực lượng $\aleph_\omega$ là một hợp của đếm được tập nhỏ hơn.
 
-Theo @prop:crd-sum-sup, $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$. Không $\aleph_n$ nào với $n$ hữu hạn có tính chất này. Nếu $\aleph_{n + 1}$ là một hợp của đếm được tập có lực lượng nhiều nhất $\aleph_n$, thì cận của hợp cho lực lượng nhiều nhất $\aleph_0 \cdot \aleph_n = \aleph_n$, điều này sai. Chương 8 đặt tên cho sự khác biệt này. Các bản số $\aleph_{n + 1}$ là chính quy, còn $\aleph_\omega$ là kỳ dị, với độ đồng cuối $\aleph_0$.
+Theo @prop:crd-sum-sup, $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$. Không $\aleph_n$ nào với $n \ge 1$ hữu hạn có tính chất này. Nếu $\aleph_{n + 1}$ là một hợp của đếm được tập có lực lượng nhiều nhất $\aleph_n$, thì cận của hợp cho lực lượng nhiều nhất $\aleph_0 \cdot \aleph_n = \aleph_n$, điều này sai. Chương 8 đặt tên cho sự khác biệt này. Các bản số $\aleph_{n + 1}$ là chính quy, còn $\aleph_\omega$ là kỳ dị, với độ đồng cuối $\aleph_0$.
 
 ::: example ex:crd-product-naturals (Một tích các số tự nhiên)
 Tích $\prod_{n \ge 1} n = 1 \cdot 2 \cdot 3 \cdots$ là lực lượng của tập các dãy $(a_1, a_2, \dots)$ với $a_n < n$. Mỗi thừa số từ $n = 2$ trở đi ít nhất là $2$, nên tích ít nhất là $\prod_{n \ge 2} 2 = 2^{\aleph_0}$. Mỗi thừa số nhiều nhất là $\aleph_0$, nên tích nhiều nhất là $\aleph_0^{\aleph_0} = 2^{\aleph_0}$. Do đó nó là $\mathfrak{c}$.

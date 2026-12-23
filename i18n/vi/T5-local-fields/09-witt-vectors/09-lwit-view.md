@@ -1,7 +1,7 @@
 ---
 title: "Nhìn xa hơn: đặc số p từ các số p-adic"
 source: content/T5-local-fields/09-witt-vectors/09-lwit-view.md
-source_hash: "9eb129a5"
+source_hash: "81cf3842"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phép dựng $W$ đưa ta từ đặc số $p$ đến đặc số $0$. Cũng có
 $$ x = (x^{(0)}, x^{(1)}, x^{(2)}, \ldots) , \qquad x^{(m)} \in \mathcal{O} , \quad (x^{(m + 1)})^p = x^{(m)} . $$ {#eq:lwit-tilt}
 Vậy $x$ là một phần tử $x^{(0)}$ cùng với một căn bậc $p$ đã chọn của nó, một căn bậc $p$ đã chọn của căn này, và cứ tiếp tục như vậy.
 
-::: proposition prop:lwit-tilt (Một vành hoàn chỉnh từ $\mathbb{C}_p$)
+::: proposition prop:lwit-tilt (Một vành hoàn chỉnh từ $\mathbb{C}_p$) {lean="none: Mathlib có tilt của một vành với định giá của nó, nhưng không có sự đồng nhất với vành của sách cho các số phức p-adic"}
 Với các phép toán
 $$ (xy)^{(m)} = x^{(m)}y^{(m)} , \qquad (x + y)^{(m)} = \lim_{j \to \infty} (x^{(m + j)} + y^{(m + j)})^{p^j} $$ {#eq:lwit-tilt-sum}
 tập $R$ là một miền nguyên và là một vành hoàn chỉnh có đặc số $p$. Hàm $\lvert x \rvert = \lvert x^{(0)} \rvert$ thỏa mãn $\lvert xy \rvert = \lvert x \rvert\lvert y \rvert$ và $\lvert x + y \rvert \leq \max(\lvert x \rvert, \lvert y \rvert)$. Ánh xạ $R \to \mathcal{O}/p\mathcal{O}$, $x \mapsto x^{(0)} + p\mathcal{O}$, là một đồng cấu vành toàn ánh.

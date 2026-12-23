@@ -12,7 +12,7 @@ A number $v$ is a break in the upper numbering if $G^v \neq G^{v + \varepsilon}$
 
 It is the same chain of groups with other labels. We have $G^{-1} = G$ and $G^0 = G_0$. The breaks in the upper numbering are the numbers $\varphi_{L/K}(t)$ for the breaks $t$ in the lower numbering. For $\mathbb{Q}_2(\zeta_8)$ they are $1$ and $2$, and for $\mathbb{Q}_3(\zeta_9)$ they are $0$ and $\frac{3 + 3}6 = 1$.
 
-::: theorem thm:lrmg-upper (The upper numbering passes to quotients)
+::: theorem thm:lrmg-upper (The upper numbering passes to quotients) {lean="none: the proof needs Herbrand's theorem, which this library has not stated yet"}
 Let $H$ be a normal subgroup of $G$. For all $v \geq -1$
 $$ (G/H)^v = G^vH/H . $$ {#eq:lrmg-upper-quotient}
 :::
@@ -34,7 +34,7 @@ The field $L = \mathbb{Q}_2(\zeta_8)$ contains $\mathbb{Q}_2(i)$, $\mathbb{Q}_2(
 Now we can find the chain of $L$ without any work in $L$. By @thm:lrmg-upper the group $G^v$ is trivial on $\mathbb{Q}_2(i)$ exactly for $v > 1$, and it is trivial on the other two fields exactly for $v > 2$. So $G^v = G$ for $v \leq 1$. For $1 < v \leq 2$ it is a subgroup that is trivial on $\mathbb{Q}_2(i)$ and not trivial on $\mathbb{Q}_2(\sqrt2)$, so it is $\{1, \sigma_5\}$. For $v > 2$ it is trivial. The inverse function has the slope $1$ up to $1$, and then the slope $2$. So $\psi(1) = 1$ and $\psi(2) = 3$, and these are the lower breaks of @ex:lrmg-zeta-eight.
 :::
 
-::: corollary cor:lrmg-infinite (Infinite extensions)
+::: corollary cor:lrmg-infinite (Infinite extensions) {lean="none: the statement uses infinite Galois groups with the upper numbering, which this library has not stated yet"}
 Let $\Omega/K$ be an infinite Galois extension such that each finite Galois extension of $K$ in $\Omega$ has a separable residue extension, and let $G = \operatorname{Gal}(\Omega/K)$. For $v \geq -1$ let $G^v$ be the set of the $\sigma \in G$ whose image in $\operatorname{Gal}(L/K)$ lies in $\operatorname{Gal}(L/K)^v$, for each finite Galois extension $L$ of $K$ in $\Omega$. Then $G^v$ is a closed normal subgroup of $G$, and its image in $\operatorname{Gal}(L/K)$ is $\operatorname{Gal}(L/K)^v$ for each such $L$.
 :::
 
@@ -50,7 +50,7 @@ So the absolute Galois group of a local field has one chain $G^v$ that contains 
 
 The numbers $\varphi_{L/K}(t)$ are fractions with a denominator that divides $\lvert G_0 \rvert$. In the examples with abelian groups we found whole numbers. This is not an accident.
 
-::: theorem thm:lrmg-hasse-arf (Theorem of Hasse and Arf)
+::: theorem thm:lrmg-hasse-arf (Theorem of Hasse and Arf) {lean="none: the book states this result without a proof"}
 Let $L/K$ be a finite Galois extension with an abelian group. Then all breaks in the upper numbering are whole numbers.
 :::
 

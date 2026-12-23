@@ -8,7 +8,7 @@ Let $L$ be an extension of a nonarchimedean valued field $K$, with an absolute v
 
 For $K$ complete and $L/K$ finite, the absolute value of $L$ is unique, so $e$ and $f$ depend only on the fields. If both valuations are discrete, with the uniformizers $\pi$ and $\Pi$, then $\pi\mathcal{O}_L = \Pi^e\mathcal{O}_L$ and $v_L(x) = e\,v_K(x)$ for $x \in K$. So $e$ is the ramification index of the prime $\mathfrak{m}_L$ over $\mathfrak{m}_K$ as in T2. We know $ef \leq n$ for a finite extension of degree $n$ (@lem:lcmp-ef-bound).
 
-::: theorem thm:lext-ef (The degree is $ef$)
+::: theorem thm:lext-ef (The degree is $ef$) {lean="none: the proof needs the expansion in a uniformizer, which this library has not stated yet"}
 Let $K$ be complete with a discrete valuation, and let $L$ be an extension of $K$ of finite degree $n$, with $e = e(L/K)$ and $f = f(L/K)$.
 
 1. The valuation of $L$ is discrete, and $n = ef$.
@@ -24,7 +24,7 @@ For part 3 we write @eq:lext-extension with valuations: $\frac1n v_K(N_{L/K}(y))
 
 In A7 the integral closure of a discrete valuation ring in a finite extension is a finitely generated module if the extension is separable (@thm:intx-finite-closure). Here we did not need this hypothesis, because $K$ is complete.
 
-::: corollary cor:lext-normalized (Normalized absolute values)
+::: corollary cor:lext-normalized (Normalized absolute values) {lean="none: the proof needs the formula n equal to ef for complete fields, which this library has not stated yet"}
 Let $K$ be a local field and $L$ a finite extension of $K$. Then $L$ is a local field, and the normalized absolute values satisfy
 $$ \lvert y \rvert_L = \lvert N_{L/K}(y) \rvert_K \quad \text{for all } y \in L . $$ {#eq:lext-normalized}
 For $x \in K$ this gives $\lvert x \rvert_L = \lvert x \rvert_K^n$.
@@ -36,7 +36,7 @@ The field $L$ is complete with a discrete valuation, and $\ell$ has $q^f$ elemen
 
 So a finite extension $L$ of a local field $K$ has two natural absolute values. One keeps the values on $K$, and the other is the factor by which multiplication changes the Haar measure (@prop:lcmp-haar). They differ by the exponent $n$.
 
-::: proposition prop:lext-tower (Towers)
+::: proposition prop:lext-tower (Towers) {lean="none: Mathlib has the tower rules for ideals of Dedekind domains, but not for extensions of valued fields"}
 Let $K \subseteq L \subseteq M$ be nonarchimedean valued fields, each with the restriction of the absolute value of $M$. If $e$ and $f$ are finite for $M/K$, then $e(M/K) = e(M/L)e(L/K)$ and $f(M/K) = f(M/L)f(L/K)$.
 :::
 

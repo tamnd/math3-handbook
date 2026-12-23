@@ -6,7 +6,7 @@ Let $K$ and $v$ be as in the last section, and let $L/K$ be a finite Galois exte
 $$ \lvert x \rvert_{\sigma w} = \lvert \sigma^{-1}(x) \rvert_w . $$ {#eq:lext-action}
 So $\lvert \sigma(x) \rvert_{\sigma w} = \lvert x \rvert_w$, and $\sigma$ extends to an isomorphism $L_w \to L_{\sigma w}$ over $K_v$. The [[decomposition-group]] of $w$ is $D_w = \{\sigma \in G : \sigma w = w\}$. For a prime ideal of a number field this is the group of T2 (@def:ramk-decomposition).
 
-::: theorem thm:lext-decomposition (The Galois group and the places)
+::: theorem thm:lext-decomposition (The Galois group and the places) {lean="none: Mathlib has the transitive action on the primes over a prime, but not the action on places and the decomposition groups of completions"}
 Let $L/K$ be a finite Galois extension with the group $G$, and let $v$ be a nontrivial place of $K$.
 
 1. The group $G$ permutes the places over $v$ transitively.

@@ -4,7 +4,7 @@ title: Several unknowns
 
 Newton's method works for a system of equations too. The derivative becomes a matrix, and its determinant takes the place of $f'(a)$. A vector $z = (z_1, \dots, z_n) \in K^n$ has the norm $\lVert z \rVert = \max \lvert z_i \rvert$.
 
-::: theorem thm:lhen-several (Hensel's lemma in several unknowns)
+::: theorem thm:lhen-several (Hensel's lemma in several unknowns) {lean="none: Mathlib has Hensel's lemma only for one unknown"}
 Let $K$ be complete, and let $F = (f_1, \dots, f_n)$ be polynomials in $\mathcal{O}[x_1, \dots, x_n]$. Let $M(x)$ be the matrix of the derivatives $\partial f_i/\partial x_j$ and $J(x) = \det M(x)$. Let $a \in \mathcal{O}^n$ with
 $$ \lVert F(a) \rVert < \lvert J(a) \rvert^2 . $$ {#eq:lhen-several}
 Then there is exactly one $\xi \in \mathcal{O}^n$ with $F(\xi) = 0$ and $\lVert \xi - a \rVert < \lvert J(a) \rvert$. It satisfies
@@ -34,7 +34,7 @@ For $n = 1$ this is @prop:lhen-newton, except that there the distance is known e
 
 A factorization $f = gh$ is a system of equations in the coefficients of $g$ and $h$. Which determinant belongs to it?
 
-::: corollary cor:lhen-resultant (Lifting with a resultant)
+::: corollary cor:lhen-resultant (Lifting with a resultant) {lean="none: the proof needs Hensel's lemma in several unknowns, which Mathlib does not have"}
 Let $K$ be complete, and let $f, g_0, h_0 \in \mathcal{O}[x]$, with $g_0$ monic and $\deg(f - g_0h_0) < \deg f$. Suppose that
 $$ \lVert f - g_0h_0 \rVert < \lvert \operatorname{Res}(g_0, h_0) \rvert^2 . $$ {#eq:lhen-resultant-condition}
 Then there are $g, h \in \mathcal{O}[x]$ with $f = gh$, with $g$ monic of the degree of $g_0$, $\deg h = \deg h_0$, and

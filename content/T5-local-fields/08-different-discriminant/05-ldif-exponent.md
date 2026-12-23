@@ -4,7 +4,7 @@ title: Which exponents are possible?
 
 Let $\ell/k$ be separable from now on. The exponent $d(L/K)$ is not free if $e$ is given. We begin with the totally ramified case, where everything can be read from the coefficients of a polynomial.
 
-::: proposition prop:ldif-eisenstein (The exponent from an Eisenstein polynomial)
+::: proposition prop:ldif-eisenstein (The exponent from an Eisenstein polynomial) {lean="none: the proof is long and is left to a later pass"}
 Let $L/K$ be totally ramified and separable of degree $n$, and let $g(x) = \sum_{i = 0}^n a_ix^i$ be the minimal polynomial of a uniformizer $\Pi$, with $a_n = 1$. Then
 $$ d(L/K) = \min_{1 \leq i \leq n} v_L(ia_i\Pi^{i - 1}) = \min_{1 \leq i \leq n} \bigl( n\,v_K(ia_i) + i - 1 \bigr) . $$ {#eq:ldif-eisenstein}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Bất biến Hasse"
 source: content/T5-local-fields/11-hilbert-symbol/06-lqfm-hasse.md
-source_hash: "63087b43"
+source_hash: "be1669f8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trên $\mathbb{Q}_2$, hạng và biệt thức không quyết định lớp củ
 
 Từ đây trở đi, $K$ là một trường địa phương có đặc số khác $2$.
 
-::: theorem thm:lqfm-hasse-invariant (Tích của các ký hiệu)
+::: theorem thm:lqfm-hasse-invariant (Tích của các ký hiệu) {lean="none: chứng minh cần bổ đề xích, mà thư viện này chưa phát biểu"}
 Cho $\langle a_1, \dots, a_n \rangle$ và $\langle b_1, \dots, b_n \rangle$ là các dạng tương đương trên một trường địa phương $K$ có đặc số khác $2$. Khi đó
 $$ \prod_{i < j}(a_i, a_j) = \prod_{i < j}(b_i, b_j) . $$ {#eq:lqfm-hasse}
 :::
@@ -42,7 +42,7 @@ Nhân tử ở giữa cần quy tắc nhân tính theo từng biến. Với dấ
 
 Bất biến của một tổng trực giao không phải là tích của các bất biến. Có một nhân tử điều chỉnh đến từ các biệt thức.
 
-::: proposition prop:lqfm-hasse-rules (Tổng và bội)
+::: proposition prop:lqfm-hasse-rules (Tổng và bội) {lean="none: chứng minh cần tính bất biến của bất biến Hasse, mà thư viện này chưa phát biểu"}
 Cho $Q$ và $Q'$ là các dạng không suy biến trên $K$, cho $Q$ có hạng $n$, và cho $c \in K^\times$. Khi đó
 $$ \varepsilon(Q \perp Q') = \varepsilon(Q)\,\varepsilon(Q')\,\bigl( d(Q), d(Q') \bigr) , $$ {#eq:lqfm-hasse-sum}
 $$ d(cQ) = c^n d(Q) , \qquad \varepsilon(cQ) = \varepsilon(Q) \cdot (c, -1)^{\frac{n(n - 1)}2} \cdot \bigl( c, d(Q) \bigr)^{n - 1} . $$ {#eq:lqfm-hasse-scale}

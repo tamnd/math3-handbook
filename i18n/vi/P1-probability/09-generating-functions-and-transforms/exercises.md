@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P1-probability/09-generating-functions-and-transforms/exercises.md
-source_hash: "e0e59479"
+source_hash: "43ac7472"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Cho phân phối số con có kỳ vọng $\mu$ và phương sai $\sigma^2$, và
 
 1. Lấy đạo hàm hai lần của $G_{n+1} = G_n \circ G$, và chứng minh rằng $v_{n+1} = \mu^2 v_n + \mu^n \sigma^2$.
 2. Hãy suy ra $v_n = \sigma^2 \mu^{n-1} (\mu^n - 1)/(\mu - 1)$ với $\mu \ne 1$, và $v_n = n \sigma^2$ với $\mu = 1$.
-3. Với $\mu = 1$ kỳ vọng vẫn bằng 1 còn phương sai tăng. Hãy giải thích điều này phù hợp với $q = 1$ như thế nào.
+3. Cho $p_1 < 1$. Với $\mu = 1$ kỳ vọng vẫn bằng 1 còn phương sai tăng. Hãy giải thích điều này phù hợp với $q = 1$ như thế nào.
 :::
 
 ::: exercise exr:gf-loaded-dice-impossible {level=3}
@@ -132,6 +132,6 @@ Năm 1873 Francis Galton hỏi về xác suất để một họ bị tuyệt t�
 ## Cùng trao đổi
 
 - Hãy giải thích cho một người bạn vì sao một đa thức có thể chứa một phân phối xác suất, và vì sao nhân hai đa thức lại cộng hai số đếm độc lập.
-- Hãy thảo luận với một người bạn: một quần thể với kỳ vọng đúng 1 con trên mỗi thành viên giữ kích thước trung bình bằng 1 ở mọi thế hệ, nhưng nó tuyệt chủng với xác suất 1. Làm sao cả hai điều đều đúng?
+- Hãy thảo luận với một người bạn: một quần thể với kỳ vọng đúng 1 con trên mỗi thành viên giữ kích thước trung bình bằng 1 ở mọi thế hệ, nhưng nếu $p_1 < 1$ thì nó tuyệt chủng với xác suất 1. Làm sao cả hai điều đều đúng?
 - Hãy thảo luận trong nhóm xem những họ nào ở nước bạn phổ biến và những họ nào hiếm. @thm:extinction-probability có giải thích vì sao một vài họ trở nên phổ biến không?
 - Dự án nhỏ: hãy chạy mô phỏng phân nhánh cho một phân phối số con do bạn chọn, vẽ tay đường cong $G$ và hình bậc thang như trong @fig:gf-extinction-fixed-point, rồi trình bày cả hai cho người khác.

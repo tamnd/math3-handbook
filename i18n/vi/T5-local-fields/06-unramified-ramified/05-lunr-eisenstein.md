@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hoàn toàn"
 source: content/T5-local-fields/06-unramified-ramified/05-lunr-eisenstein.md
-source_hash: "4d0146e6"
+source_hash: "a3b8e505"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Vậy $g(x)$ là đa thức tối tiểu của $\Pi$, và $e(L/K) = n$. Nhóm gi
 
 Cùng với mục trước, định lý này mô tả mọi mở rộng hữu hạn có mở rộng thặng dư tách được.
 
-::: corollary cor:lunr-structure (Hai bước)
+::: corollary cor:lunr-structure (Hai bước) {lean="none: chứng minh cần trường con không phân nhánh lớn nhất, mà Mathlib không có"}
 Cho $L/K$ là một mở rộng hữu hạn có mở rộng thặng dư tách được. Khi đó $L = K(a, \Pi)$, trong đó $a \in \mathcal{O}_L$ sinh ra $L_0 = K(a)$, lớp của $a$ sinh ra $\ell$ trên $k$, và $\Pi$ là một nghiệm của một đa thức Eisenstein trên $L_0$ có bậc $e(L/K)$. Ta có $\mathcal{O}_L = \mathcal{O}_K[a, \Pi]$.
 :::
 

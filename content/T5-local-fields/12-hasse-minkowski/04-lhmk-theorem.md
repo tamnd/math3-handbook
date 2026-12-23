@@ -2,7 +2,7 @@
 title: The theorem
 ---
 
-::: theorem thm:lhmk-hasse-minkowski (Hasse and Minkowski)
+::: theorem thm:lhmk-hasse-minkowski (Hasse and Minkowski) {lean="none: Mathlib has no Hasse-Minkowski theorem"}
 Let $Q$ be a quadratic form in $n \geq 1$ variables over $\mathbb{Q}$. There is an $x \in \mathbb{Q}^n$ with $x \neq 0$ and $Q(x) = 0$ if and only if for each place $v$ of $\mathbb{Q}$ there is an $x_v \in \mathbb{Q}_v^n$ with $x_v \neq 0$ and $Q(x_v) = 0$.
 :::
 

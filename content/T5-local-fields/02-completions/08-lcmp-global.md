@@ -6,7 +6,7 @@ title: Where local fields come from
 
 Let $L$ be a finite extension of $K$ of degree $n$ with a nonarchimedean absolute value, and give $K$ the restriction of it. Two numbers compare the fields. The first is $e$, the index of $\lvert K^\times \rvert$ in $\lvert L^\times \rvert$. The residue field $k$ of $K$ is a subfield of the residue field $\ell$ of $L$, and the second number is $f$, the degree of $\ell$ over $k$. At this point both could be infinite.
 
-::: lemma lem:lcmp-ef-bound (The bound $ef \leq n$)
+::: lemma lem:lcmp-ef-bound (The bound $ef \leq n$) {lean="none: the proof is long and is left to a later pass"}
 Let $L$ be a finite extension of $K$ of degree $n$, with a nonarchimedean absolute value, and let $e$ and $f$ be as above. Then $ef \leq n$. In particular $e$ and $f$ are finite.
 :::
 
@@ -20,7 +20,7 @@ Now let $z = \sum_j \bigl( \sum_i a_{ij}x_i \bigr) y_j$ with $a_{ij} \in K$, not
 
 For $K = \mathbb{Q}$ and $L$ a number field, $e$ and $f$ are the [[ramification-index-prime|ramification index]] and the [[residue-degree]] of a prime. The bound can be strict: for $\mathbb{Q}(i)$ and a place over 5 we have $e = f = 1$ and $n = 2$. The two places over 5 share the degree. Chapter 5 shows that $L$ always has at least one absolute value that extends the one of $K$, and counts them.
 
-::: corollary cor:lcmp-discrete-extension (Discrete valuations and finite residue fields)
+::: corollary cor:lcmp-discrete-extension (Discrete valuations and finite residue fields) {lean="none: the proof needs the bound ef at most n, which this library has not stated yet"}
 Let $L$ and $K$ be as in the lemma. If $K$ has a discrete valuation, then so has $L$. If the residue field of $K$ is finite, then so is the one of $L$.
 :::
 
@@ -34,7 +34,7 @@ Let $c < 1$ generate $\lvert K^\times \rvert$. For $y \in L^\times$ the power $\
 A **global field** is a number field or a finite extension of the field $\mathbb{F}_q(t)$ for a finite field $\mathbb{F}_q$.
 :::
 
-::: proposition prop:lcmp-global (Completions of global fields)
+::: proposition prop:lcmp-global (Completions of global fields) {lean="none: the proof needs the finiteness of the residue fields of a global field, which this library has not stated yet"}
 Let $F$ be a global field with a nontrivial nonarchimedean absolute value. Then the completion of $F$ is a local field.
 :::
 

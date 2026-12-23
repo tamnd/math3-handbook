@@ -1,7 +1,7 @@
 ---
 title: Bản số không đạt tới được
 source: content/F3-set-theory/10-cumulative-hierarchy/05-cum-inaccessible.md
-source_hash: "224a545c"
+source_hash: "6d8ddf1f"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một bản số $\kappa$ là một **bản số không đạt tới được** 
 ::: lean def:cum-inaccessible
 :::
 
-Bản số $\aleph_0$ chính quy và là một bản số giới hạn mạnh, nhưng nó đếm được; định nghĩa đòi hỏi nhiều hơn. Dưới giả thuyết continuum suy rộng, $2^\mu = \mu^+$, nên một bản số giới hạn mạnh là một bản số giới hạn. Không có giả thuyết đó, một bản số chính quy và là một bản số giới hạn, nhưng có thể không phải giới hạn mạnh, được gọi là *không đạt tới được yếu*.
+Bản số $\aleph_0$ chính quy và là một bản số giới hạn mạnh, nhưng nó đếm được; định nghĩa đòi hỏi nhiều hơn. Dưới giả thuyết continuum suy rộng, $2^\mu = \mu^+$ với mỗi $\mu$ vô hạn, nên mọi bản số giới hạn đều là giới hạn mạnh. Không có giả thuyết đó, một bản số không đếm được, chính quy và là một bản số giới hạn, nhưng có thể không phải giới hạn mạnh, được gọi là *không đạt tới được yếu*.
 
 *Các tầng dưới một bản số không đạt tới được thì nhỏ.* Cho $\kappa$ không đạt tới được. Ta chứng minh rằng $|V_\alpha| < \kappa$ với mỗi $\alpha < \kappa$, bằng quy nạp theo $\alpha$. Với $\alpha = 0$, tầng đó rỗng. Nếu $|V_\alpha| = \mu < \kappa$ thì $|V_{\alpha + 1}| = 2^\mu < \kappa$, vì $\kappa$ là một bản số giới hạn mạnh. Nếu $\alpha < \kappa$ là một số thứ tự giới hạn thì $V_\alpha$ là một hợp của $|\alpha| < \kappa$ tập, mỗi tập có lực lượng nhỏ hơn $\kappa$. Các lực lượng đó có một cận trên nhỏ nhất dưới $\kappa$ (@lem:cof-bounded), nên hợp có lực lượng nhỏ hơn $\kappa$ theo @thm:crd-union-bound. Mỗi $x \in V_\kappa$ nằm trong một $V_\alpha$ nào đó với $\alpha < \kappa$, nên $x \subseteq V_\alpha$ và $|x| < \kappa$. Cuối cùng, $V_\kappa$ là một hợp của $\kappa$ tập có lực lượng nhỏ hơn $\kappa$, và nó chứa $\kappa$, nên $|V_\kappa| = \kappa$.
 

@@ -10,7 +10,7 @@ Let $L = \mathbb{Q}_2(\zeta_8)$ and $M = \mathbb{Q}_2(\sqrt2)$, with $\sqrt2 = \
 
 We look for the rule that changes $3$ to $2$. The first step is a formula for the function $i_{G/H}$ of $M/K$.
 
-::: proposition prop:lrmg-quotient-function (The function of the quotient)
+::: proposition prop:lrmg-quotient-function (The function of the quotient) {lean="none: the proof needs one generator for the ring of integers, which this library has not stated yet"}
 For each $s \in G/H$
 $$ i_{G/H}(s) = \frac1{e(L/M)} \sum_{\sigma \mapsto s} i_G(\sigma) , $$ {#eq:lrmg-quotient-sum}
 where $\sigma$ runs through the elements of $G$ with the image $s$.
@@ -49,7 +49,7 @@ The orders of $G_1, G_2, G_3, G_4$ are $4, 2, 2, 1$. So $\varphi_{L/K}(1) = 1$, 
 The Herbrand function of $\mathbb{Q}_2(\zeta_8)/\mathbb{Q}_2$. The slope is $\frac1{[G_0 : G_u]}$. It changes at the breaks $u = 1$ and $u = 3$. The values there are $1$ and $2$.
 :::
 
-::: lemma lem:lrmg-herbrand-sum (The function as a sum)
+::: lemma lem:lrmg-herbrand-sum (The function as a sum) {lean="none: the proof is long and is left to a later pass"}
 For all $u \geq -1$
 $$ \varphi_{L/K}(u) + 1 = \frac1{\lvert G_0 \rvert} \sum_{\sigma \in G} \min\bigl( i_G(\sigma), u + 1 \bigr) . $$ {#eq:lrmg-min-sum}
 :::
@@ -60,7 +60,7 @@ Both sides are continuous functions of $u$. At $u = 0$ the sum counts the $\sigm
 
 ## Herbrand's theorem
 
-::: theorem thm:lrmg-herbrand (Herbrand's theorem)
+::: theorem thm:lrmg-herbrand (Herbrand's theorem) {lean="none: the proof needs the function of the quotient, which this library has not stated yet"}
 Let $H$ be a normal subgroup of $G$ with the fixed field $M$. For all $u \geq -1$ the image of $G_u$ in $G/H$ is
 $$ G_uH/H = (G/H)_{\varphi_{L/M}(u)} . $$ {#eq:lrmg-herbrand-theorem}
 :::
@@ -76,7 +76,7 @@ The rest is a chain of equivalent statements. The element $s$ lies in the image 
 
 In the example $\varphi_{L/M}$ is the function of the group $H = \{1, \sigma_7\}$, with the break $1$. So $\varphi_{L/M}(3) = 1 + \frac12(3 - 1) = 2$. This is the change from $3$ to $2$.
 
-::: proposition prop:lrmg-tower (Towers)
+::: proposition prop:lrmg-tower (Towers) {lean="none: the proof needs Herbrand's theorem, which this library has not stated yet"}
 Let $H$ be a normal subgroup of $G$ with the fixed field $M$. Then
 $$ \varphi_{L/K} = \varphi_{M/K} \circ \varphi_{L/M} , \qquad \psi_{L/K} = \psi_{L/M} \circ \psi_{M/K} . $$ {#eq:lrmg-tower}
 :::
