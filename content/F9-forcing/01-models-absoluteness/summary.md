@@ -17,13 +17,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $\varphi^M$ | the formula with all quantifiers bounded by M | @sec:absm-relativization |
+| $\varphi^M$ | the formula with all quantifiers bounded by $M$ | @sec:absm-relativization |
 | $\mathbf{V}$ | the class of all sets | @sec:absm-relativization |
 | $\mathbf{Ord}$ | the class of all ordinals | @sec:absm-relativization |
-| $\ulcorner \varphi \urcorner$ | the code of a formula | @sec:absm-relativization |
-| $\operatorname{TC}(x)$ | the transitive closure of x | @sec:absm-axioms |
-| $H(\kappa)$ | the sets with hereditary cardinality less than κ | @sec:absm-axioms |
+| $\ulcorner \varphi \urcorner$ | the code of the formula $\varphi$ | @sec:absm-relativization |
+| $\operatorname{TC}(x)$ | the transitive closure of $x$ | @sec:absm-axioms |
+| $H(\kappa)$ | the set of the sets with hereditary cardinality less than $\kappa$ | @sec:absm-axioms |
 | $\mathrm{WF}$ | the class of the well-founded sets | @sec:absm-well-founded-sets |
-| $\omega_1^M$ | the least ordinal that M calls uncountable | @sec:absm-ctm |
-| $X \preccurlyeq Y$ | X is an elementary submodel of Y | @sec:absm-elementary-submodels |
+| $\omega_1^M$ | the least ordinal that $M$ calls uncountable | @sec:absm-ctm |
+| $X \preccurlyeq Y$ | $X$ is an elementary submodel of $Y$ | @sec:absm-elementary-submodels |
 | $\delta_X$ | the ordinal $X \cap \omega_1$ | @sec:absm-elementary-submodels |
