@@ -3872,6 +3872,67 @@ These words were decided before Chapter 1. They hold for the whole volume.
 | metric; section; identity of Bianchi | mêtric; lát cắt; đồng nhất thức Bianchi |
 | submersion; immersion; embedding | phép ngập; phép dìm; phép nhúng |
 
+### 5.29 Local fields (T5)
+
+T5 fixed these words from its plan, before its chapters. The words of T1, T2, A5, A7 and A10 stay: vành định giá rời rạc, phần tử đơn trị hóa, trường thặng dư, nhóm giá trị, bổ sung đầy đủ, siêu mêtric, chỗ, dẫn tử, công thức tích, nhóm phân rã, nhóm quán tính, phần tử Frobenius, kết thức, tổng Gauss. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| absolute value; trivial; archimedean; nonarchimedean | giá trị tuyệt đối; tầm thường; Archimedes; phi Archimedes, as in T2 |
+| valued field; valuation; discrete, dense value group | trường có giá trị tuyệt đối (it can be archimedean, so not trường định giá); định giá; nhóm giá trị rời rạc, trù mật |
+| completion of a field; complete field | bổ sung đầy đủ; trường đầy đủ. An I-adic completion stays đầy đủ hóa $I$-adic |
+| an absolute value extends to a field $L$; extension of a field | giá trị tuyệt đối thác triển lên $L$; mở rộng của một trường |
+| place of a field; the place $w$ lies over $v$; bad place | chỗ của một trường; chỗ $w$ nằm trên $v$; chỗ xấu |
+| weak approximation theorem; Gauss norm | định lý xấp xỉ yếu; chuẩn Gauss |
+| disc; center; nested; isosceles rule | đĩa; tâm; lồng nhau; quy tắc tam giác cân |
+| unit; group of units; higher unit group; principal unit | phần tử khả nghịch; nhóm các phần tử khả nghịch; nhóm khả nghịch bậc cao; phần tử khả nghịch chính |
+| level of a filtration; critical level; index of a subgroup | mức; mức tới hạn; chỉ số của nhóm con |
+| formal Laurent series; expansion in a uniformizer; digit | chuỗi Laurent hình thức; khai triển theo một phần tử đơn trị hóa; chữ số |
+| set of representatives; carry; precision | hệ đại diện; số nhớ; độ chính xác |
+| local field; global field; normalized absolute value | trường địa phương; trường toàn cục; giá trị tuyệt đối chuẩn hóa |
+| Hensel's lemma for factorizations; henselian ring; to lift | bổ đề Hensel cho phân tích nhân tử; vành Hensel; nâng |
+| zero of a polynomial in one variable; zero of a system, zero of a form | nghiệm, for each of them. Không điểm stays for functions |
+| primitive zero; smooth zero; singular zero | nghiệm nguyên thủy; nghiệm trơn; nghiệm kỳ dị |
+| Teichmüller representative; coefficient field | đại diện Teichmüller; trường hệ số |
+| equal characteristic; mixed characteristic | đặc số bằng nhau; đặc số hỗn hợp, as in A10 |
+| $p$-adic logarithm; $p$-adic exponential | lôgarit $p$-adic; hàm mũ $p$-adic |
+| square class | lớp bình phương |
+| ramification index, residue degree, defect of an extension | chỉ số phân nhánh, bậc thặng dư, độ khuyết của một mở rộng |
+| Newton polygon; side; slope; residual polynomial | đa giác Newton; cạnh; hệ số góc; đa thức thặng dư |
+| Krasner's lemma; $p$-adic complex numbers; continuity of roots | bổ đề Krasner; số phức $p$-adic; tính liên tục của các nghiệm |
+| ramified; unramified; totally ramified extension | mở rộng phân nhánh; không phân nhánh; phân nhánh hoàn toàn |
+| tamely ramified; wildly ramified | phân nhánh hiền (as biên hiền); phân nhánh hoang dã |
+| maximal unramified extension; Serre's mass formula | mở rộng không phân nhánh cực đại; công thức khối lượng Serre |
+| Eisenstein polynomial | đa thức Eisenstein |
+| ramification group; inertia group; wild inertia group | nhóm phân nhánh; nhóm quán tính; nhóm quán tính hoang dã |
+| ramification break; jump of a step function | điểm nhảy phân nhánh; bước nhảy của một hàm bậc thang |
+| lower numbering; upper numbering; Herbrand function | cách đánh số dưới; cách đánh số trên; hàm Herbrand |
+| Hasse-Arf theorem | định lý Hasse-Arf |
+| different, discriminant of an extension; Hilbert's formula for the different | iđêan sai phân, biệt thức của một mở rộng; công thức Hilbert cho iđêan sai phân |
+| trace form; dual under the trace form | dạng vết; đối ngẫu theo dạng vết |
+| Witt polynomial; Witt vector; truncated Witt vector | đa thức Witt; vectơ Witt; vectơ Witt cắt cụt |
+| ghost component; ghost map | thành phần ma; ánh xạ ma. The first use gives the English word |
+| Verschiebung; Frobenius | Verschiebung, not translated, explained as phép dịch; Frobenius |
+| perfect field; perfect ring; strict $p$-ring | trường hoàn chỉnh; vành hoàn chỉnh; $p$-vành ngặt |
+| tilt; perfectoid field; Fontaine's map $\theta$ | bản nghiêng (the first use adds tilt); trường perfectoid; ánh xạ $\theta$ của Fontaine |
+| Chevalley-Warning theorem; $C_r$ field | định lý Chevalley-Warning; trường $C_r$ |
+| Carlitz module; reciprocity law for polynomials | môđun Carlitz; luật thuận nghịch cho đa thức |
+| form of degree $d$; quadratic form; rank | dạng bậc $d$; dạng toàn phương; hạng |
+| a form represents $a$; value of a form | dạng biểu diễn $a$; giá trị của dạng |
+| isotropic form; anisotropic form; isotropic vector | dạng đẳng hướng; dạng không đẳng hướng; vectơ đẳng hướng |
+| universal form; hyperbolic form; hyperbolic plane | dạng phổ dụng; dạng hyperbolic; mặt phẳng hyperbolic |
+| orthogonal sum; to split off; diagonal form | tổng trực giao; tách ra; dạng chéo |
+| Witt's cancellation theorem; Witt index | định lý giản ước Witt; chỉ số Witt |
+| Hilbert symbol; Hasse invariant; norm group | ký hiệu Hilbert; bất biến Hasse; nhóm chuẩn |
+| bimultiplicative | nhân tính theo từng biến |
+| product formula for the Hilbert symbol | công thức tích cho ký hiệu Hilbert |
+| local-global principle, Hasse principle | nguyên lý địa phương-toàn cục, nguyên lý Hasse, as in T2 and T4 |
+| Meyer's theorem; Davenport-Cassels lemma | định lý Meyer; bổ đề Davenport-Cassels |
+| equation of Lind and Reichardt | phương trình Lind-Reichardt |
+| definite form; indefinite form; genus of a form | dạng xác định; dạng không xác định; giống của một dạng |
+| triangular number; three-square theorem | số tam giác; định lý ba bình phương |
+| matrix algebra; quaternion algebra; division algebra | đại số ma trận; đại số quaternion; đại số chia |
+
 ### 5.30 Ergodic theory (N16)
 
 These words were decided before Chapter 1. They hold for the whole volume. The words of N6, N10, P3 and P4 stay: độ đo ảnh, độ đo có mật độ, hầu khắp nơi, tập không của độ đo, trung bình Birkhoff, ergodic duy nhất, tập cực tiểu, điểm hồi quy, định lý hồi quy Poincaré, phép dịch (N10 writes it for the shift; the registry has ánh xạ dịch chuyển for shift map), tập trụ, phân phối dừng, xích Markov. When a chapter makes a word a registry concept, the registry term rules.
