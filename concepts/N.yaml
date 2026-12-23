@@ -13678,6 +13678,7 @@
   home: N12/10-schrodinger-operators/07-schr-virial
   prerequisites: [schrodinger-operator, strongly-continuous-unitary-group, eigenvector]
   mathlib: none
+# N20 Geometric Measure Theory, Chapter 3
 - id: lipschitz-jacobian
   term:
     en: Jacobian of a Lipschitz map
