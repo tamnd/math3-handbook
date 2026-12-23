@@ -71,6 +71,38 @@ func TestFourPoints(t *testing.T) {
 	near(t, "square", w, 0.798, 3e-3)
 	w, _ = Width(seeded(2), other, 1000000, 0.01)
 	near(t, "other set", w, 0.829, 3e-3)
+
+	// The maximum over the other set is at least 0, so its mean is the integral
+	// of the tail probabilities over the positive numbers.
+	const h = 0.01
+	cdf := func(x float64) float64 { return 0.5 * math.Erfc(-x/math.Sqrt2) }
+	mean := 0.0
+	for y := h / 2; y < 9; y += h {
+		p := 0.0
+		for x := y - h/2; x > -9; x -= h {
+			p += h * math.Exp(-x*x/2) / math.Sqrt(2*math.Pi) * cdf((2*y-x)/math.Sqrt(3))
+		}
+		mean += h * (1 - p*cdf(y))
+	}
+	near(t, "other set, integral", mean, 0.829, 5e-4)
+}
+
+// Ten variables with a common correlation, as in the solution of the exercise.
+func TestCorrelations(t *testing.T) {
+	rng := seeded(50)
+	for i, r := range []float64{-1. / 9, 0, 0.25, 0.5, 0.75, 1} {
+		s := 0.0
+		for range 100000 {
+			g, sum, top := Gaussian(rng, 11), 0.0, math.Inf(-1)
+			for _, v := range g[:10] {
+				sum, top = sum+v, max(top, v)
+			}
+			s += math.Sqrt(1-r)*(top-sum/10) + math.Sqrt(max(0, 1+9*r)/10)*g[10]
+		}
+		t.Logf("correlation %.3f: %.4f", r, s/1e5)
+		near(t, "correlation", s/1e5, []float64{1.624, 1.544, 1.326, 1.091, 0.770, 0.002}[i], 6e-4)
+		near(t, "correlation and formula", s/1e5, math.Sqrt(1-r)*MeanMax(10), 0.0128)
+	}
 }
 
 func table() []struct {
@@ -207,7 +239,7 @@ func TestPrintedNumbers(t *testing.T) {
 	near(t, "codimension 98", mean(98), 9.87, 5e-3)
 	d := mean(98) - width
 	near(t, "difference", d, 2.74, 5e-3)
-	if p := math.Exp(-d * d / 2); p > 0.024 {
+	if p := math.Exp(-d * d / 2); d < 2.73 || p > 0.024 || math.Exp(-2.73*2.73/2) > 0.025 {
 		t.Errorf("the cap is met with the bound %v", p)
 	}
 
@@ -224,6 +256,9 @@ func TestPrintedNumbers(t *testing.T) {
 	near(t, "base", base, 0.775, 5e-4)
 	if 1000*math.Log10(base) >= -110 {
 		t.Error("the power is too large")
+	}
+	if 1/math.Sqrt(1e5) > 0.0032 || 4*math.Exp(-1.5) >= 1 {
+		t.Error("a bound in the solutions fails")
 	}
 	near(t, "singular values", math.Sqrt(1000), 31.6, 5e-2)
 	if 1-2*math.Exp(-4.5) < 0.97 {

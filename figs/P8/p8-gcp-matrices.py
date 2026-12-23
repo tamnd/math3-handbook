@@ -21,7 +21,7 @@ for m in range(100, 1301, 100):
 assert np.allclose([math.sqrt(1000) - 10, math.sqrt(1000) + 10], [21.6, 41.6], atol=0.05)
 assert 1 - 2 * math.exp(-4.5) >= 0.97
 
-ALT = ("Two solid curves that rise with m, from 0 to 26 and from 20 to 46, with a dashed curve in the middle. Dots for "
+ALT = ("Two solid curves that rise with m, from 0 to about 27 and from 20 to about 47, with a dashed curve in the middle. Dots for "
        "the largest singular values are close to the upper curve and mostly a little below it. Dots for the smallest "
        "ones are close to the lower curve and mostly a little above it.")
 

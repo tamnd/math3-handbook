@@ -26,7 +26,7 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: @prop:sgv-maximum, @prop:sgv-gaussian-maximum. Chapter 2: @eq:rvd-mean-length. Chapter 5: @thm:lsi-herbst, @thm:lsi-poincare. Chapter 6: @eq:rmn-extreme, @def:rmn-covering, @prop:rmn-packing, @prop:rmn-volume. P3: @def:lind-gaussian-vector, @prop:lind-gaussian-linear, @def:brown-gaussian-process. A1 and A2: @lem:weyl-singular, @thm:spec-square-root. N1: @thm:mean-value. N6: @thm:mct-dominated, @thm:mct-monotone, @thm:mct-parameter-derivative, @thm:fub-fubini, @prop:fub-layer-cake, @thm:lsp-riesz-fischer, @thm:rmk-haar.
+Chapter 1: @prop:sgv-maximum, @prop:sgv-gaussian-maximum. Chapter 2: @eq:rvd-mean-length. Chapter 5: @thm:lsi-herbst, @thm:lsi-poincare. Chapter 6: @eq:rmn-extreme, @def:rmn-covering, @prop:rmn-packing, @prop:rmn-volume. P3: @def:lind-gaussian-vector, @prop:lind-gaussian-linear, @def:brown-gaussian-process. A1 and A2: @lem:weyl-singular, @thm:spec-square-root. N1: @thm:mean-value. N6: @thm:mct-dominated, @thm:mct-monotone, @thm:mct-parameter-derivative, @thm:fub-fubini, @prop:fub-layer-cake, @thm:lsp-riesz-fischer. N7: @thm:hahn-norming.
 
 In this chapter $T$ is a set and $t$ a point of it. The parameter of a path is $u$, and $\tau$ is a level for a random variable. The vectors $g$ and $h$ are standard Gaussian, and $\lVert X \rVert_{L^2} = (\mathbb{E} X^2)^{1/2}$. We write $a_k$ for the mean length of a standard Gaussian vector in $\mathbb{R}^k$. The letters $C$ and $c$ are positive universal constants.
 

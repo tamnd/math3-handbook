@@ -35,7 +35,7 @@ Let $T_0$ be countable and dense for $d_Y$. Then it is dense for $d_X$, and both
 :::
 
 ::: example ex:gcp-correlation (A common correlation)
-Let $X_1, \ldots, X_n$ be centred Gaussian variables with variance $1$ and the correlation $\rho$ for each pair, $0 \le \rho \le 1$. They have the law of
+Let $(X_1, \ldots, X_n)$ be a centred Gaussian vector whose coordinates have variance $1$ and the correlation $\rho$ for each pair, $0 \le \rho \le 1$. It has the law of
 $$ \sqrt\rho \, g_0 + \sqrt{1 - \rho} \; g_i , \qquad i = 1, \ldots, n , $$ {#eq:gcp-common}
 with independent standard Gaussian variables $g_0, \ldots, g_n$. The common term has mean $0$, so $\mathbb{E} \max_i X_i = \sqrt{1 - \rho} \; \mathbb{E} \max_i g_i$. For $n = 10$ and $\rho = 0$, $\frac12$, $\frac9{10}$ this is $1.539$, $1.088$ and $0.487$. By Slepian's inequality the laws are also ordered, as in @fig:gcp-slepian.
 :::

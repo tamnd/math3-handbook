@@ -90,7 +90,7 @@ Let $K$ be the unit ball of $\ell^1$ in $\mathbb{R}^n$ and $E = \ker G$ for an $
 :::
 
 ::: exercise exr:gcp-dvoretzky {level=4 source=gordon1985}
-Let $\lVert \cdot \rVert$ be a norm on $\mathbb{R}^n$ with $\lVert x \rVert \le b \lvert x \rvert$ for all $x$, let $M = \mathbb{E} \lVert g \rVert$, and let $G$ be an $n \times k$ matrix with independent $N(0, 1)$ entries. We use without proof that $\lVert x \rVert = \max_{y \in L} \langle x, y \rangle$ for $L = \{ y : \langle x, y \rangle \le \lVert x \rVert \text{ for all } x \}$.
+Let $\lVert \cdot \rVert$ be a norm on $\mathbb{R}^n$ with $\lVert x \rVert \le b \lvert x \rvert$ for all $x$, let $M = \mathbb{E} \lVert g \rVert$, and let $G$ be an $n \times k$ matrix with independent $N(0, 1)$ entries. Let $L = \{ y : \langle x, y \rangle \le \lVert x \rVert \text{ for all } x \}$. Then $\lVert x \rVert = \max_{y \in L} \langle x, y \rangle$ by @thm:hahn-norming.
 
 1. Show that $L$ is compact, $0 \in L$ and $\lvert y \rvert \le b$ for $y \in L$.
 2. Show with @lem:gcp-product that

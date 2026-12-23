@@ -66,7 +66,7 @@ ALT = ("(a) An ellipse with 13 points in it and on it, and thin circles of radiu
 
 @figure("p8-gcp-sudakov", size=(0.95 * FULL, 1.9), panels=2, share=False, aspect="auto", alt=ALT)
 def sudakov(a, b):
-    a.view(-1.25, 1.25, -1.0, 1.0)
+    a.view(-1.25, 1.25, -0.84, 0.84)
     a.curve([(float(x), float(y)) for x, y in RIM] + [tuple(map(float, RIM[0]))], color="accent", width=1.1)
     for p in SHOW:
         a.curve([(float(p[0] + 0.2 * math.cos(t)), float(p[1] + 0.2 * math.sin(t)))

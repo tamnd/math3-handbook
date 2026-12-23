@@ -10,10 +10,10 @@ $$ w(T) = \mathbb{E} \sup_{t \in T} \langle g, t \rangle \in [0, \infty] $$ {#eq
 is the **Gaussian width** of $T$.
 :::
 
-For a unit vector $u$ the number $\sup_{s, t \in T} \langle u, s - t \rangle$ is the distance of the two supporting planes of $T$ with the normal direction $u$, as in @fig:gcp-width. By rule 3 below, $w(T)$ is half the mean of this distance for $u = g/\lvert g \rvert$, with the weight $\lvert g \rvert$.
+For a unit vector $\nu$ the number $\sup_{s, t \in T} \langle \nu, s - t \rangle$ is the distance of the two supporting planes of $T$ with the normal direction $\nu$, as in @fig:gcp-width. By rule 3 below, $w(T)$ is half the mean of this distance for $\nu = g/\lvert g \rvert$, with the weight $\lvert g \rvert$.
 
 ::: figure fig:gcp-width {fig=p8-gcp-width width=0.7}
-A convex set and its width in the direction $u$, the length of the double arrow. The dashed lines are orthogonal to $u$. They touch the set at a point $t$ with the largest $\langle u, t \rangle$ and at a point $s$ with the smallest $\langle u, s \rangle$.
+A convex set and its width in the direction $\nu$, the length of the double arrow. The dashed lines are orthogonal to $\nu$. They touch the set at a point $t$ with the largest $\langle \nu, t \rangle$ and at a point $s$ with the smallest $\langle \nu, s \rangle$.
 :::
 
 ::: proposition prop:gcp-width (Rules for the width) {lean="none: not in Mathlib"}
@@ -48,7 +48,7 @@ For the width the ball of $\ell^1$ is small. Its width has the order $\sqrt{\log
 
 ## Random subspaces that miss a set {#sec:gcp-escape}
 
-Let $E$ be a random subspace of $\mathbb{R}^n$ and $T$ a set on the sphere $S^{n-1}$. When does $E$ miss $T$? The kernel of a Gaussian $m \times n$ matrix $G$ with $m \le n$ gives such a subspace. Its dimension is $n - m$ almost surely. For an orthogonal matrix $Q$ the matrix $GQ$ has the law of $G$, and its kernel is $Q^{\mathsf T} \ker G$. So the law of $\ker G$ is invariant under rotations, as in Section 3.7. There is only one invariant law on the subspaces of a given dimension, by the uniqueness of the Haar measure of the orthogonal group (@thm:rmk-haar).
+Let $E$ be a random subspace of $\mathbb{R}^n$ and $T$ a set on the sphere $S^{n-1}$. When does $E$ miss $T$? The kernel of a Gaussian $m \times n$ matrix $G$ with $m \le n$ gives such a subspace. Its dimension is $n - m$ almost surely, since each row of $G$ is almost surely outside the span of the rows above it. For an orthogonal matrix $Q$ the matrix $GQ$ has the law of $G$, and its kernel is $Q^{\mathsf T} \ker G$. So the law of $\ker G$ is invariant under rotations, as in Section 3.7.
 
 ::: theorem thm:gcp-escape (Gordon's escape theorem) {lean="none: not in Mathlib"}
 Let $T \subseteq S^{n-1}$ be closed and nonempty, let $G$ be an $m \times n$ matrix with independent $N(0, 1)$ entries, and let $a_m = \mathbb{E} \lvert g^{(m)} \rvert$. Then
@@ -60,7 +60,7 @@ $$ \mathbb{P}( \ker G \cap T \ne \emptyset ) \le \exp\Big( - \frac{(a_m - w(T))^
 This is **Gordon's escape theorem**. The condition is on the codimension $m$, since $a_m$ is about $\sqrt m$. @fig:gcp-escape shows the smallest case.
 
 ::: figure fig:gcp-escape {fig=p8-gcp-escape width=0.55}
-A closed set $T$ on the unit sphere of $\mathbb{R}^3$, and a line through $0$ that misses it. Here $m = 2$.
+A closed set $T$ on the unit sphere of $\mathbb{R}^3$, and a line through $0$ that misses it. Here $m = 2$. The dashed part of the line is inside the sphere or behind it, and the dotted curve is the back of the equator.
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ If $T$ is not closed, use the theorem for its closure, which has the same width.
 ::: example ex:gcp-cap (A plane that misses a cap in $\mathbb{R}^{100}$)
 Let $T$ be the cap of all $x \in S^{99}$ with the angle at most $45^\circ$ to $e_1$. A point of $T$ is $x = x_1 e_1 + x'$ with $x_1 \in [\frac{1}{\sqrt2}, 1]$ and $\lvert x' \rvert \le \frac1{\sqrt2}$. So with $g = g_1 e_1 + g'$
 $$ w(T) \le \mathbb{E} \max\big( g_1, \tfrac{1}{\sqrt2} g_1 \big) + \tfrac1{\sqrt2} \, \mathbb{E} \lvert g' \rvert = \Big( 1 - \frac1{\sqrt2} \Big) \frac1{\sqrt{2\pi}} + \frac{a_{99}}{\sqrt2} = 7.13 . $$
-A random plane is the kernel of a $98 \times 100$ matrix, and $a_{98} = 9.87$. So it meets the cap with a probability of at most $e^{-2.74^2/2} \le 0.024$. The true probability is $2^{-49}$, because the squared length of the projection of $e_1$ to the plane is larger than $\frac12$ with this probability.
+A random plane is the kernel of a $98 \times 100$ matrix, and $a_{98} = 9.87$. So it meets the cap with a probability of at most $e^{-2.73^2/2} \le 0.025$. The true probability is $2^{-49}$. Indeed the squared length of the projection of $e_1$ to the plane has the law of $E_1/(E_1 + \cdots + E_{50})$ with independent exponential variables $E_k$ of mean $1$. It is larger than $\frac12$ with the probability $\mathbb{P}(E_1 > E_2 + \cdots + E_{50}) = (\mathbb{E} e^{-E_2})^{49} = 2^{-49}$.
 :::
 
 ::: check chk:gcp-width

@@ -139,13 +139,13 @@ By @thm:gcp-escape $E$ misses $T$ with a probability of at least $1 - e^{-(a_m/2
 :::
 
 ::: solution exr:gcp-dvoretzky
-1. $L$ is an intersection of closed half-spaces, and $0 \in L$. For $y \in L$ we have $\lvert y \rvert^2 = \langle y, y \rangle \le \lVert y \rVert \le b \lvert y \rvert$, so $\lvert y \rvert \le b$.
+1. $L$ is an intersection of closed half-spaces, and $0 \in L$. For $y \in L$ we have $\lvert y \rvert^2 = \langle y, y \rangle \le \lVert y \rVert \le b \lvert y \rvert$, so $\lvert y \rvert \le b$. So $L$ is closed and bounded, and it is compact.
 2. Use @lem:gcp-product for the $n \times k$ matrix $G$, with $\lvert x \rvert = 1$, $x \in \mathbb{R}^k$ and $y \in L$. Here $g \in \mathbb{R}^k$ and $h \in \mathbb{R}^n$, so $A_{xy} = \langle Gx, y \rangle + \lvert y \rvert \gamma$ and $B_{xy} = \lvert y \rvert \langle g, x \rangle + \langle h, y \rangle$. As in the proof of @thm:gcp-chevet
 $$ \mathbb{E} \max_x \lVert Gx \rVert \le \mathbb{E} \max_{x, y} B_{xy} \le \mathbb{E} ( b \lvert g \rvert + \lVert h \rVert ) \le b \sqrt k + M . $$
 For the minimum, @thm:gcp-gordon for finite sets and a limit as in the proof of @thm:gcp-gaussian-matrix give $\mathbb{E} \min_x \max_y B_{xy} \le \mathbb{E} \min_x \max_y A_{xy}$. The right side is at most $\mathbb{E} \min_x \lVert Gx \rVert + b \, \mathbb{E} \max(\gamma, 0) = \mathbb{E} \min_x \lVert Gx \rVert + b/\sqrt{2\pi}$. On the left take the $y$ with $\langle h, y \rangle = \lVert h \rVert$. Then $B_{xy} \ge \lVert h \rVert - b \lvert g \rvert$ for all $x$, so the left side is at least $M - b \sqrt k$. Since $1/\sqrt{2\pi} < 1 \le \sqrt k$, the claim follows.
 3. The functions $G \mapsto \min_x \lVert Gx \rVert$ and $G \mapsto \max_x \lVert Gx \rVert$ are $b$-Lipschitz, because $\big\lvert \lVert Gx \rVert - \lVert G'x \rVert \big\rvert \le b \lvert (G - G')x \rvert \le b \lVert G - G' \rVert_F$. By @thm:lsi-herbst with the deviation $b \sqrt k$ we have, up to a probability of $2 e^{-k/2}$,
 $$ (1 - \varepsilon) M \le M - 3b \sqrt k \le \lVert Gx \rVert \le M + 2b \sqrt k \le (1 + \varepsilon) M \qquad (\lvert x \rvert = 1) . $$
-Also $M \le b \, \mathbb{E} \lvert g \rvert \le b \sqrt n$, so $\sqrt k \le \frac\varepsilon3 \sqrt n$ and $k \le n$. By @thm:gcp-gaussian-matrix with $t = \sqrt k$ we have $(1 - \varepsilon) \sqrt n \le \lvert Gx \rvert \le (1 + \varepsilon) \sqrt n$ for all unit vectors $x$, up to a probability of $2 e^{-k/2}$. Since $4 e^{-3/2} < 1$, there is a matrix $G$ with both properties. Its range $E$ has the dimension $k$. For $z = Gx \in E$ divide the first line by the second.
+Also $M \le b \, \mathbb{E} \lvert g \rvert \le b \sqrt n$, so $\sqrt k \le \frac\varepsilon3 \sqrt n$ and $k \le n$. By @thm:gcp-gaussian-matrix with $\tau = \sqrt k$ we have $(1 - \varepsilon) \sqrt n \le \lvert Gx \rvert \le (1 + \varepsilon) \sqrt n$ for all unit vectors $x$, up to a probability of $2 e^{-k/2}$. Since $4 e^{-3/2} < 1$, there is a matrix $G$ with both properties. Its range $E$ has the dimension $k$. For $z = Gx \in E$ divide the first line by the second.
 4. $\sum_i \lvert x_i \rvert \le \sqrt n \lvert x \rvert$, so $b = \sqrt n$, and $M = n \sqrt{2/\pi}$. So $k \le \frac{2}{9\pi} \varepsilon^2 n$ is allowed. The dimension of the round sections is proportional to $n$.
 :::
 
@@ -153,7 +153,7 @@ Also $M \le b \, \mathbb{E} \lvert g \rvert \le b \sqrt n$, so $\sqrt k \le \fra
 1. The variance of $\sum_i X_i$ is $n + n(n-1) \rho \ge 0$, so $\rho \ge -\frac1{n-1} = -\frac19$, and $\rho \le 1$. For such $\rho$ let $\bar g = \frac1n \sum_i g_i$ and
 $$ X_i = \sqrt{1 - \rho} \, (g_i - \bar g) + \sqrt{\tfrac{1 + (n-1)\rho}n} \; g_0 . $$
 The variances are $(1 - \rho)(1 - \frac1n) + \frac{1 + (n-1)\rho}n = 1$, and the covariances are $-\frac{1-\rho}n + \frac{1 + (n-1)\rho}n = \rho$. Since $\bar g$ and $g_0$ have mean $0$ and are the same for all $i$, the mean of the maximum is $\sqrt{1 - \rho} \; \mathbb{E} \max_i g_i$.
-2. The formula gives $1.622$, $1.539$, $1.333$, $1.088$, $0.769$ and $0$. The maximum has a variance of at most $1$ (@thm:lsi-poincare), so the standard deviation of a mean of $100{,}000$ samples is at most $0.0032$.
+2. The formula gives $1.622$, $1.539$, $1.333$, $1.088$, $0.769$ and $0$. The maximum has a variance of at most $1$ (@thm:lsi-poincare), so the standard deviation of a mean of $100{,}000$ samples is at most $0.0032$. One run gave the estimates $1.624$, $1.544$, $1.326$, $1.091$, $0.770$ and $0.002$.
 :::
 
 ::: solution exr:gcp-lean-smooth

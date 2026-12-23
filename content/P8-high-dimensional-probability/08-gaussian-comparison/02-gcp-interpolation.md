@@ -15,7 +15,7 @@ For one standard variable the claim is $\mathbb{E} g f(g) = \mathbb{E} f'(g)$. T
 
 Now let $X$ and $Y$ be independent centred Gaussian vectors in $\mathbb{R}^n$ with the covariance matrices $\Sigma^X$ and $\Sigma^Y$. For $0 \le u \le 1$ we put
 $$ Z_u = \sqrt u \, X + \sqrt{1 - u} \; Y . $$ {#eq:gcp-path}
-This is a centred Gaussian vector with the covariance matrix $u \Sigma^X + (1 - u) \Sigma^Y$. The path goes from $Z_0 = Y$ to $Z_1 = X$, and the covariance matrix moves on a line. @fig:gcp-path shows it. The study of $\mathbb{E} f(Z_u)$ as a function of $u$ is **Gaussian interpolation**.
+This is a centred Gaussian vector with the covariance matrix $u \Sigma^X + (1 - u) \Sigma^Y$. The path goes from $Z_0 = Y$ to $Z_1 = X$. @fig:gcp-path shows it. The study of $\mathbb{E} f(Z_u)$ as a function of $u$ is **Gaussian interpolation**.
 
 ::: figure fig:gcp-path {fig=p8-gcp-path width=1.0 panels=4}
 The same $300$ samples of $Z_u = \sqrt u \, X + \sqrt{1-u} \; Y$ for $u = 0$, $\frac13$, $\frac23$ and $1$. The coordinates of $Y$ and of $X$ have variance $1$ and the correlations $-0.6$ and $0.9$. The ellipses have the equation $\langle z, \Sigma_u^{-1} z \rangle = 4$, where $\Sigma_u$ is the covariance matrix of $Z_u$.

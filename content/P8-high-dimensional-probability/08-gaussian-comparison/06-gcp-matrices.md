@@ -2,7 +2,7 @@
 title: Gaussian matrices with the right constant
 ---
 
-Let $G$ be an $m \times n$ matrix with independent $N(0, 1)$ entries. Chapter 6 bounds its singular values by nets, with constants $C$ that are not computed. Comparison gives the constant $1$. The extreme singular values are (@eq:rmn-extreme)
+Let $G$ be an $m \times n$ matrix with independent $N(0, 1)$ entries. Chapter 6 bounds its singular values by nets, with constants such as $6$ and $12$. Comparison gives the constant $1$. The extreme singular values are (@eq:rmn-extreme)
 $$ s_1(G) = \max_{\lvert x \rvert = 1} \max_{\lvert y \rvert = 1} \langle G x, y \rangle , \qquad s_n(G) = \min_{\lvert x \rvert = 1} \max_{\lvert y \rvert = 1} \langle G x, y \rangle \quad (m \ge n) , $$ {#eq:gcp-minmax}
 with $x \in \mathbb{R}^n$ and $y \in \mathbb{R}^m$. We compare the variables $\langle Gx, y \rangle$, which use $mn$ Gaussian numbers, with variables that use only $n + m$ of them.
 
@@ -23,7 +23,7 @@ We write $a_k = \mathbb{E} \lvert g^{(k)} \rvert$ for the mean length of a stand
 ::: theorem thm:gcp-gaussian-matrix (Singular values of a Gaussian matrix) {lean="none: not in Mathlib"}
 Let $G$ be an $m \times n$ matrix with independent $N(0, 1)$ entries. Then $\mathbb{E} s_1(G) \le a_m + a_n \le \sqrt m + \sqrt n$. If $m \ge n$, then
 $$ \sqrt m - \sqrt n \le a_m - a_n \le \mathbb{E} s_n(G) \le \mathbb{E} s_1(G) \le \sqrt m + \sqrt n . $$ {#eq:gcp-gaussian-matrix}
-Each of the events $s_1(G) \ge \sqrt m + \sqrt n + t$ and, for $m \ge n$, $s_n(G) \le \sqrt m - \sqrt n - t$ has at most the probability $e^{-t^2/2}$ for $t \ge 0$.
+Each of the events $s_1(G) \ge \sqrt m + \sqrt n + \tau$ and, for $m \ge n$, $s_n(G) \le \sqrt m - \sqrt n - \tau$ has at most the probability $e^{-\tau^2/2}$ for $\tau \ge 0$.
 :::
 
 ::: proof
@@ -35,13 +35,13 @@ For the lower bound we use @thm:gcp-gordon with the rows $x \in E$ and the colum
 $$ \mathbb{E} \min_{x \in E} \langle g, x \rangle + \mathbb{E} \max_{y \in F} \langle h, y \rangle = \mathbb{E} \min_{x \in E} \max_{y \in F} B_{xy} \le \mathbb{E} \min_{x \in E} \max_{y \in F} \langle Gx, y \rangle . $$ {#eq:gcp-gordon-finite}
 Let $E$ and $F$ grow as before. For each matrix $G$ the function $(x, y) \mapsto \langle Gx, y \rangle$ is uniformly continuous on the compact set $S^{n-1} \times S^{m-1}$, so the random variables converge to the ones for the full spheres. They are bounded by $\lVert G \rVert_F$, $\lvert g \rvert$ and $\lvert h \rvert$, and dominated convergence gives $-a_n + a_m \le \mathbb{E} s_n(G)$. Since $\sqrt k - a_k$ falls, $\sqrt m - a_m \le \sqrt n - a_n$, which is the first inequality in @eq:gcp-gaussian-matrix.
 
-For the tails we use $\lvert s_i(G) - s_i(G') \rvert \le \lVert G - G' \rVert \le \lVert G - G' \rVert_F$ (@lem:weyl-singular). So $s_1$ and $s_n$ are $1$-Lipschitz functions of the $mn$ entries, and @thm:lsi-herbst bounds $\mathbb{P}(s_1 \ge \mathbb{E} s_1 + t)$ and $\mathbb{P}(s_n \le \mathbb{E} s_n - t)$ by $e^{-t^2/2}$.
+For the tails we use $\lvert s_i(G) - s_i(G') \rvert \le \lVert G - G' \rVert \le \lVert G - G' \rVert_F$ (@lem:weyl-singular). So $s_1$ and $s_n$ are $1$-Lipschitz functions of the $mn$ entries, and @thm:lsi-herbst bounds $\mathbb{P}(s_1 \ge \mathbb{E} s_1 + \tau)$ and $\mathbb{P}(s_n \le \mathbb{E} s_n - \tau)$ by $e^{-\tau^2/2}$.
 :::
 
 @fig:gcp-matrices shows the singular values near the two bounds. For $m = 1{,}000$ and $n = 100$ the interval from $21.6$ to $41.6$ widened by $3$ on each side holds all singular values with a probability of at least $1 - 2 e^{-9/2} \ge 0.97$.
 
 ::: figure fig:gcp-matrices {fig=p8-gcp-matrices width=0.85}
-The extreme singular values of one Gaussian $m \times 100$ matrix for each of $13$ values of $m$ from $100$ to $1{,}300$. The solid curves are $\sqrt m + \sqrt{100}$ and $\sqrt m - \sqrt{100}$, the dashed curve is $\sqrt m$.
+The dots are the extreme singular values of one Gaussian $m \times 100$ matrix for each of $13$ values of $m$ from $100$ to $1{,}300$. The solid curves are $\sqrt m + \sqrt{100}$ and $\sqrt m - \sqrt{100}$, the dashed curve is $\sqrt m$.
 :::
 
 ## Chevet's inequality {#sec:gcp-chevet}
@@ -53,7 +53,7 @@ Let $T \subseteq \mathbb{R}^n$ and $S \subseteq \mathbb{R}^m$ be bounded and non
 $$ \mathbb{E} \sup_{x \in T, \, y \in S} \langle Gx, y \rangle \le r(S) \, \mathbb{E} \sup_{x \in T} \langle g, x \rangle + r(T) \, \mathbb{E} \sup_{y \in S} \langle h, y \rangle . $$ {#eq:gcp-chevet}
 :::
 
-This is **Chevet's inequality**. For the unit balls of two norms it bounds the mean norm of a random linear map.
+This is **Chevet's inequality**. For the unit balls of two norms it bounds the mean norm of a random linear map. For other sets a supremum on the right can be negative, and then the last estimate in the proof is not correct.
 
 ::: proof
 For finite sets $E \subseteq T$ and $F \subseteq S$ let $M = \max_{E \times F} \langle Gx, y \rangle$ and let $(x^*, y^*)$ be the first pair of a fixed list of $E \times F$ that reaches it. This pair is a function of $G$ and so independent of $\gamma$. Hence $\mathbb{E} \lvert x^* \rvert \lvert y^* \rvert \gamma = 0$ and

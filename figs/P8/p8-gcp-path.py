@@ -22,6 +22,7 @@ for u, name in ((0, "0"), (1 / 3, r"\frac13"), (2 / 3, r"\frac23"), (1, "1")):
     assert np.allclose(np.cov(z.T, bias=True), s, atol=0.2)
     inside = np.einsum("ij,jk,ik->i", z, np.linalg.inv(s), z) <= 4
     assert abs(inside.mean() - (1 - math.exp(-2))) < 0.06
+    assert abs(z).max() < 3.3
     STEPS.append((name, z, np.linalg.cholesky(s)))
 
 ALT = ("Four clouds of points with an ellipse each. For u = 0 the ellipse is long from the upper left to the lower "
@@ -31,9 +32,9 @@ ALT = ("Four clouds of points with an ellipse each. For u = 0 the ellipse is lon
 @figure("p8-gcp-path", size=(FULL, 1.55), panels=4, alt=ALT)
 def path(*panels):
     for c, (name, z, root) in zip(panels, STEPS):
-        c.scatter([tuple(p) for p in z if max(abs(p)) < 3.1], color="muted", r=0.45)
+        c.scatter([tuple(p) for p in z], color="muted", r=0.45)
         c.curve([tuple(2 * root @ (math.cos(t), math.sin(t))) for t in np.linspace(0, 2 * math.pi, 121)],
                 color="accent", width=1.1)
-        c.point((-3.1, -3.1), color="muted", r=0.01)
-        c.point((3.1, 3.1), color="muted", r=0.01)
+        c.point((-3.3, -3.3), color="muted", r=0.01)
+        c.point((3.3, 3.3), color="muted", r=0.01)
         c.caption = f"$u = {name}$"

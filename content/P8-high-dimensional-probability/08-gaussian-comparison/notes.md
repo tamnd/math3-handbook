@@ -14,7 +14,7 @@ Chapter 10 bounds suprema from above with covering numbers at all scales, and it
 
 ## Other books
 
-Chapter 7 of Vershynin's book has the same order of subjects [@vershynin2018]. Chapter 3 of the book of Michel Ledoux and Michel Talagrand treats comparison for Gaussian variables in Banach spaces [@ledouxtalagrand1991]. Chapter 2 of the book of Robert Adler and Jonathan Taylor has Gaussian processes on general sets [@adlertaylor2007].
+Chapter 7 of Vershynin's book has the same order of subjects [@vershynin2018]. Chapter 3 of the book of Michel Ledoux and Michel Talagrand treats comparison for Gaussian variables in Banach spaces [@ledouxtalagrand1991]. Chapter 2 of the book of Robert Adler and Jonathan Taylor has the comparison inequalities for suprema of Gaussian processes [@adlertaylor2007].
 
 ## Lean
 

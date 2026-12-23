@@ -1,4 +1,4 @@
-"""P8, Chapter 8, fig:gcp-width. The width of a convex set in the direction u.
+"""P8, Chapter 8, fig:gcp-width. The width of a convex set in the direction nu.
 
 The set is bounded by the curve with the support function 1 + 0.1 cos(2p) + 0.06 sin(3p) + 0.04 cos(3p), which is convex
 since h + h'' > 0. The program checks this and that the two dashed lines touch the set.
@@ -36,8 +36,8 @@ assert math.isclose(min(np.array(q) @ U for q in CURVE), LOW @ U, rel_tol=1e-3)
 assert TOP @ U <= h(A) + 1e-12
 
 ALT = ("A round convex region between two parallel dashed lines. The upper line touches it at a point t and the lower one "
-       "at a point s. An arrow u from the inside is orthogonal to the lines, and a double arrow between them is parallel "
-       "to u.")
+       "at a point s. An arrow nu from the inside is orthogonal to the lines, and a double arrow between them is parallel "
+       "to nu.")
 
 
 @figure("p8-gcp-width", size=(0.7 * FULL, 2.2), alt=ALT)
@@ -51,6 +51,6 @@ def width(c):
     c.arrow(tuple(side), tuple((TOP @ U) * U + side), color="muted", width=0.8)
     c.arrow(tuple(side), tuple((LOW @ U) * U + side), color="muted", width=0.8)
     c.arrow((0, 0), tuple(0.6 * U), color="ink", width=1.1)
-    c.label(tuple(0.6 * U), "u", pos="right")
+    c.label(tuple(0.6 * U), r"\nu", pos="right")
     c.point(tuple(TOP), "t", pos="right", color="ink", r=2.0)
     c.point(tuple(LOW), "s", pos="left", color="ink", r=2.0)
