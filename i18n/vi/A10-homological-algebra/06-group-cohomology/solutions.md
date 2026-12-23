@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:grco-h1
 1. Nhiều bằng số đồng cấu $G \to A$. Hai phần bù trong số đó chỉ liên hợp khi chúng bằng nhau, vì các đồng cấu chéo chính bằng $0$.
 2. Một đồng cấu chéo được cho bởi $a = f(s)$ với $a + sa = 0$, nên $a = (x, -x)$. Có $3$ phần bù. Theo @cor:grco-annihilate chúng tạo thành một lớp, vì $2$ khả nghịch trên $A$.
-3. Nó là lớp của $f(n) = n$ với tác động tầm thường của $\mathbb{Z}$ lên $\mathbb{R}$. Mọi đồng cấu chéo chính đều bằng $0$. Nói theo ngôn ngữ kia, một phép tịnh tiến không có điểm cố định.
+3. Nó là lớp của $f(n) = n$ với tác động tầm thường của $\mathbb{Z}$ lên $\mathbb{R}$. Mọi đồng cấu chéo chính đều bằng $0$. Nói theo ngôn ngữ kia, một phép tịnh tiến không có điểm bất động.
 :::
 
 ::: answer chk:grco-h2

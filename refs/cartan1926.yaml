@@ -1,0 +1,11 @@
+key: cartan1926
+type: article
+authors: [Élie Cartan]
+title: Sur une classe remarquable d'espaces de Riemann
+journal: Bulletin de la Société Mathématique de France
+volume: 54
+pages: 214-264
+year: 1926
+doi: 10.24033/bsmf.1105
+open: true
+note: In French. Finds the Riemannian spaces whose curvature is kept by parallel transport, and shows that they are the spaces with a symmetry at each point. The second part is in volume 55 (1927), pages 114-134.

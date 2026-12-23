@@ -1,7 +1,7 @@
 ---
 title: "Tính trộn"
 source: content/N16-ergodic-theory/04-mixing/03-wmx-mixing.md
-source_hash: "b8f9aefa"
+source_hash: "ea7240bd"
 translator: agent
 reviewed_by: ""
 ---

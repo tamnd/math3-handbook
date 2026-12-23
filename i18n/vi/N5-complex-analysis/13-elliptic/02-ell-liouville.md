@@ -1,7 +1,7 @@
 ---
 title: Các định lý Liouville
 source: content/N5-complex-analysis/13-elliptic/02-ell-liouville.md
-source_hash: "c0c2675b"
+source_hash: "3bb9ffe1"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Như @fig:ell-parallelogram-contour cho thấy, cạnh dưới là $z = a + t \o
 ::: lean lem:ell-opposite-sides
 :::
 
-::: theorem thm:ell-residue-sum (Định lý Liouville thứ hai)
+::: theorem thm:ell-residue-sum (Định lý Liouville thứ hai) {lean="none: rests on thm:res-residue-theorem"}
 Cho $f$ là hàm eliptic, và không có cực điểm nào của $f$ nằm trên $\partial P_a$. Khi đó tổng các thặng dư của $f$ tại các cực điểm của nó trong $P_a$ bằng $0$.
 :::
 
@@ -59,7 +59,7 @@ Cho $f$ là hàm eliptic, và không có cực điểm nào của $f$ nằm trê
 Theo định lý thặng dư (@thm:res-residue-theorem), $2\pi i$ nhân với tổng các thặng dư bên trong bằng $\int_{\partial P_a} f(z) \, dz$, và tích phân này bằng $0$ theo @lem:ell-opposite-sides.
 :::
 
-::: corollary cor:ell-no-order-one (Không có một cực điểm đơn duy nhất)
+::: corollary cor:ell-no-order-one (Không có một cực điểm đơn duy nhất) {lean="none: rests on thm:ell-residue-sum"}
 Không có hàm eliptic nào có đúng một cực điểm trong $P_a$ mà là cực điểm đơn.
 :::
 
@@ -80,7 +80,7 @@ Tổng trong @thm:ell-residue-sum không phụ thuộc vào $a$. Mỗi cực đi
 
 Cấp không phụ thuộc vào $a$, theo cùng lập luận như với các thặng dư. Một hằng số có cấp $0$, và theo @thm:ell-liouville-constant đó là loại hàm eliptic duy nhất có cấp $0$. Theo @cor:ell-no-order-one, không có hàm eliptic nào cấp $1$. Vậy một hàm eliptic khác hằng có cấp ít nhất $2$.
 
-::: theorem thm:ell-zeros-poles (Định lý Liouville thứ ba)
+::: theorem thm:ell-zeros-poles (Định lý Liouville thứ ba) {lean="none: rests on thm:argp-argument-principle"}
 Cho $f$ là một hàm eliptic khác hằng cấp $n$, và $c \in \mathbb{C}$. Khi đó phương trình $f(z) = c$ có đúng $n$ nghiệm trong $P_a$, mỗi nghiệm được đếm theo bội của nó.
 :::
 
@@ -92,7 +92,7 @@ trong đó $Z$ là số không điểm và $N = n$ là số cực điểm trong 
 
 ## Hệ thức Abel
 
-::: theorem thm:ell-abel (Hệ thức Abel)
+::: theorem thm:ell-abel (Hệ thức Abel) {lean="none: rests on thm:argp-argument-principle"}
 Cho $f$ là một hàm eliptic khác hằng. Cho $a_1, \dots, a_n$ là các không điểm và $b_1, \dots, b_n$ là các cực điểm của nó trong $P_a$, mỗi điểm được liệt kê số lần bằng bội của nó, và không điểm nào nằm trên $\partial P_a$. Khi đó
 $$ a_1 + \dots + a_n - (b_1 + \dots + b_n) \in \Lambda . $$ {#eq:ell-abel}
 :::

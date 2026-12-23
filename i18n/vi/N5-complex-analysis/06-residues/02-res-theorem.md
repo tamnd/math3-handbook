@@ -1,7 +1,7 @@
 ---
 title: Định lý thặng dư
 source: content/N5-complex-analysis/06-residues/02-res-theorem.md
-source_hash: "d909797f"
+source_hash: "0e54b035"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Dạng tổng quát của định lý Cauchy (@thm:cint-general) nói rằng tí
 
 ## Định lý
 
-::: theorem thm:res-residue-theorem (Định lý thặng dư)
+::: theorem thm:res-residue-theorem (Định lý thặng dư) {lean="none: Mathlib has no residue theorem for cycles"}
 Cho $U \subseteq \mathbb{C}$ mở, cho $S = \{a_1, \dots, a_k\}$ là một tập con hữu hạn của $U$, và cho $f$ chỉnh hình trên $U \setminus S$. Cho $\Gamma$ là một chu trình trong $U \setminus S$ với $n(\Gamma, w) = 0$ với mỗi $w \notin U$. Khi đó
 $$ \oint_\Gamma f(z) \, dz = 2\pi i \sum_{j=1}^{k} n(\Gamma, a_j) \operatorname{Res}(f, a_j) . $$ {#eq:res-residue-theorem}
 :::
@@ -34,7 +34,7 @@ Công thức tích phân của Chương 4 là một trường hợp đặc biệ
 
 ## Thặng dư trên mặt cầu
 
-::: theorem thm:res-sphere-sum (Tổng của mọi thặng dư)
+::: theorem thm:res-sphere-sum (Tổng của mọi thặng dư) {lean="none: rests on thm:res-residue-theorem"}
 Cho $f$ chỉnh hình trên $\mathbb{C}$ trừ tại các điểm $a_1, \dots, a_k$. Khi đó
 $$ \sum_{j=1}^{k} \operatorname{Res}(f, a_j) + \operatorname{Res}(f, \infty) = 0 . $$ {#eq:res-sphere-sum}
 :::

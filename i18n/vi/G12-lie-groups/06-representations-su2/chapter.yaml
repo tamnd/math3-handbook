@@ -1,0 +1,9 @@
+title: "Biểu diễn của SU(2) và SO(3)"
+budget: 30
+concepts: [continuous-representation, character-of-compact-group, harmonic-polynomial, wigner-matrix, self-dual-type]
+figures: [g12-sutw-opening, g12-sutw-weights, g12-sutw-characters, g12-sutw-product, g12-sutw-harmonics, g12-sutw-sum, g12-sutw-wigner, g12-sutw-types, g12-sutw-cube]
+sources: [hermite1854, schur1905, frobeniusschur1906, weyl1925, bethe1929, wigner1931, racah1942, broeckertomdieck1985, duistermaatkolk2000, kostelecrockmore2008, hall2015, mathlib2026]
+source: content/G12-lie-groups/06-representations-su2/chapter.yaml
+source_hash: "9834fd92"
+translator: agent
+reviewed_by: ""

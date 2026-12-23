@@ -100,7 +100,7 @@ Let $g^3 = g + 1$ in $\mathbb{F}_8$. Then $Z(1), \dots, Z(6)$ are $3, 6, 1, 5, 4
 
 A5 defined the register of a polynomial over $\mathbb{F}_2$. Over $\mathbb{F}_q$ the register of $f = x^m + f_{m-1} x^{m-1} + \dots + f_0$ has $m$ cells with elements of $\mathbb{F}_q$. As in @def:ffld-lfsr, a state $(s_0, \dots, s_{m-1})$ is the class of $s_0 + s_1 x + \dots + s_{m-1} x^{m-1}$ modulo $f$. One step multiplies it by $x$. So the new cell $0$ is $-f_0 s_{m-1}$, and the new cell $i \ge 1$ is $s_{i-1} - f_i s_{m-1}$. The period of a state is the least number of steps, at least 1, that brings it back. @fig:ffc-lfsr shows a register and its longest cycle.
 
-::: theorem thm:ffc-lfsr-primitive (Registers with the longest period)
+::: theorem thm:ffc-lfsr-primitive (Registers with the longest period) {lean="none: needs the order of a polynomial as the period of every state of its register; the proof is long"}
 Let $f \in \mathbb{F}_q[x]$ be monic of degree $m \ge 1$ with $f(0) \ne 0$. The following are equivalent:
 
 1. $f$ is primitive;

@@ -37,7 +37,7 @@ For each system, invertible or not, the following are equivalent.
 
 ## Markov shifts
 
-Let $P$ be a stochastic matrix with a stationary law $\pi$. The states with $\pi_i = 0$ occur with probability $0$, so only the other states matter. For words $u$ of length $a$ and $v$, and for $n \ge a$, we add the measures of all words that start with $u$ and have $v$ at the place $n$. By @eq:mps-markov this gives
+Let $P$ be a stochastic matrix with a stationary law $\pi$. The states with $\pi_i = 0$ occur with probability $0$, so only the other states matter. For a word $u$ of length $a$, a word $v$ and $n \ge a$, we add the measures of all words that start with $u$ and have $v$ at the place $n$. By @eq:mps-markov this gives
 $$ \mu([u] \cap \sigma^{-n}[v]) = \mu[u] \, (P^{n-a+1})_{u_{a-1} v_0} \, \frac{\mu[v]}{\pi_{v_0}} \qquad \text{if } \pi_{v_0} > 0 . $$ {#eq:wmx-markov-correlation}
 
 ::: theorem thm:wmx-markov (Ergodic Markov shifts)

@@ -971,6 +971,7 @@
     vi: ước lượng vững
   forms:
     en: [consistent estimators, strongly consistent, consistency of an estimator]
+    vi: [vững mạnh]
   home: P2/03-point-estimation/03-pest-consistency
   prerequisites: [estimator, convergence-in-probability, almost-sure-convergence]
 - id: method-of-moments
@@ -995,6 +996,7 @@
     vi: họ mũ
   forms:
     en: [exponential families, natural parameter, log-normalizer]
+    vi: [tham số tự nhiên, lôgarit hằng số chuẩn hóa]
   home: P2/03-point-estimation/06-pest-exponential-families
   prerequisites: [statistical-model, density, sufficient-statistic]
 - id: rao-blackwell-theorem
@@ -2508,6 +2510,7 @@
     vi: phép nghiêng mũ
   forms:
     en: [tilted law, tilted laws, tilted measure]
+    vi: [phân phối nghiêng]
   home: P3/08-large-deviations/04-ldev-tilting
   prerequisites: [change-of-probability, cumulant-generating-function]
   mathlib: MeasureTheory.Measure.tilted

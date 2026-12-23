@@ -34,7 +34,7 @@ Cho $A(x, z)$ như trên, cho $u \in H^1(U; \mathbb{R}^N)$ là một nghiệm y�
 $$ E(x_0, r) \le C \Big( \frac rR \Big)^{2\gamma} E(x_0, R) \qquad \text{với } 0 < r \le R . $$ {#eq:esy-small-energy}
 :::
 
-*Kế hoạch.* Đóng băng hệ số tại $x_0$ và tại giá trị trung bình của $u$. Sai số chỉ lớn ở nơi $u$ xa giá trị trung bình của nó, và theo @eq:esy-poincare, điều này chỉ xảy ra trên một phần nhỏ của hình cầu. Một hàm khả tích bình phương vẫn có thể tập trung toàn bộ năng lượng ở đó. Nhưng $|\nabla u|$ thuộc $L^p$ với $p > 2$, và điều này loại trừ khả năng ấy.
+*Kế hoạch.* Đóng băng hệ số tại $x_0$ và tại giá trị trung bình của $u$. Sai số chỉ lớn ở nơi $u$ xa giá trị trung bình của nó, và theo @eq:esy-poincare, điều này chỉ xảy ra trên một phần nhỏ của hình cầu. Một hàm bình phương khả tích vẫn có thể tập trung toàn bộ năng lượng ở đó. Nhưng $|\nabla u|$ thuộc $L^p$ với $p > 2$, và điều này loại trừ khả năng ấy.
 
 ::: proof
 Mọi hình cầu có tâm $x_0$, và $E(r) = E(x_0, r)$. Các hệ số $\tilde A(x) = A(x, u(x))$ đo được. Gọi $m$ là giá trị trung bình của $u$ trên $B_R$, và đặt $A_0 = A(x_0, m)$. Khi đó $-\operatorname{div}(A_0 \nabla u) = -\operatorname{div} F$ với $F = (A_0 - \tilde A) \nabla u$.

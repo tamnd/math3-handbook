@@ -89,7 +89,7 @@ $$ x_{n+1} = x_n - f(x_n) \frac{x_n - x_{n-1}}{f(x_n) - f(x_{n-1})} . $$
 
 1. Chạy bốn bước cho $x^3 - x - 1$ xuất phát từ $x_0 = 1$ và $x_1 = 2$.
 2. Chứng minh rằng gần một nghiệm đơn, $e_{n+1} \approx C e_n e_{n-1}$ với $C = f''(p)/(2 f'(p))$.
-3. Với $d_n = -\log_{10} \lvert e_n \rvert$, suy ra $d_{n+1} \approx d_n + d_{n-1}$, và chứng minh rằng bậc hội tụ là tỉ lệ vàng $(1 + \sqrt 5)/2 \approx 1.618$.
+3. Với $d_n = -\log_{10} \lvert e_n \rvert$, suy ra $d_{n+1} \approx d_n + d_{n-1}$, và chứng minh rằng bậc hội tụ là tỉ số vàng $(1 + \sqrt 5)/2 \approx 1.618$.
 :::
 
 ::: exercise exr:num-kantorovich {level=4 source=ortega2000}

@@ -43,7 +43,7 @@ $$ \max_{i, j} |a_{ij}| \le \lVert A \rVert \le \lVert A \rVert_F . $$ {#eq:rn-e
 A1 đã định nghĩa cùng số này với một giá trị lớn nhất thay cho cận trên đúng: đó là chuẩn phổ (@def:spectral-norm), và theo @thm:norm-sigma nó là giá trị kỳ dị lớn nhất $\sigma_1$ của $A$. Hai định nghĩa trùng nhau, vì A1 chứng tỏ rằng hệ số lớn nhất $\sigma_1$ đạt được tại một vectơ đơn vị. Với nhu cầu của ta, các cận @eq:rn-entry-bounds thường là đủ, và chúng không cần đến giá trị kỳ dị.
 
 ::: example ex:rn-shear-norm (Chuẩn của phép trượt)
-Với phép trượt $S$ ở trên, $S^{\mathsf T} S = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$ có các trị riêng $(3 \pm \sqrt 5)/2$. Vậy $\lVert S \rVert = \sigma_1 = \sqrt{(3 + \sqrt 5)/2} = (1 + \sqrt 5)/2 \approx 1.618$, tỉ lệ vàng; bạn có thể kiểm tra rằng $\big((1 + \sqrt 5)/2\big)^2 = (3 + \sqrt 5)/2$. Các cận @eq:rn-entry-bounds cho $1 \le \lVert S \rVert \le \sqrt 3 \approx 1.732$. @fig:rn-operator-norm cho thấy ảnh của đường tròn đơn vị, một elip có bán kính dài nhất là $\lVert S \rVert$.
+Với phép trượt $S$ ở trên, $S^{\mathsf T} S = \begin{bmatrix} 1 & 1 \\ 1 & 2 \end{bmatrix}$ có các trị riêng $(3 \pm \sqrt 5)/2$. Vậy $\lVert S \rVert = \sigma_1 = \sqrt{(3 + \sqrt 5)/2} = (1 + \sqrt 5)/2 \approx 1.618$, tỉ số vàng; bạn có thể kiểm tra rằng $\big((1 + \sqrt 5)/2\big)^2 = (3 + \sqrt 5)/2$. Các cận @eq:rn-entry-bounds cho $1 \le \lVert S \rVert \le \sqrt 3 \approx 1.732$. @fig:rn-operator-norm cho thấy ảnh của đường tròn đơn vị, một elip có bán kính dài nhất là $\lVert S \rVert$.
 :::
 
 ::: figure fig:rn-operator-norm {fig=n2-operator-norm width=0.8}

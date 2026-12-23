@@ -4,7 +4,7 @@ title: Self-dual codes and Gleason's theorem
 
 In this section $C$ is a binary self-dual code of length $n$, and all its weights are divisible by 4. Examples are $\mathcal{G}_{24}$, the extended Hamming code $[8, 4, 4]$ with $x^8 + 14x^4y^4 + y^8$, and the extended quadratic residue codes of length $p + 1$ for a prime $p \equiv 7 \pmod 8$ (@exr:cycc-qr-self-dual). By @thm:lcod-dual-dimension $n$ is even and $|C| = 2^{n/2}$.
 
-::: proposition prop:macw-invariant (Two substitutions)
+::: proposition prop:macw-invariant (Two substitutions) {lean="none: the order 192 of the group of substitutions needs a list of its elements over the complex numbers; the proof is long"}
 The weight enumerator $W_C(x, y)$ does not change under the substitutions
 $$ \sigma \colon (x, y) \mapsto \Bigl( \frac{x + y}{\sqrt 2}, \frac{x - y}{\sqrt 2} \Bigr) , \qquad \tau \colon (x, y) \mapsto (x, iy) , $$ {#eq:macw-substitutions}
 where $i^2 = -1$. They generate a group $G$ of 192 linear substitutions.
@@ -20,7 +20,7 @@ $$ \left( \frac{1}{\sqrt 2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} \begin
 So all 8 scalars occur, and $|G| = 24 \cdot 8 = 192$.
 :::
 
-::: proposition prop:macw-doubly-even-length (The length is divisible by 8)
+::: proposition prop:macw-doubly-even-length (The length is divisible by 8) {lean="none: rests on prop:macw-invariant"}
 A binary self-dual code whose weights are all divisible by 4 has a length divisible by 8.
 :::
 
@@ -30,7 +30,7 @@ By @prop:macw-invariant and @eq:macw-zeta, $W_C(x, y) = W_C(\zeta x, \zeta y) = 
 
 The next theorem describes the polynomials that are invariant under $G$. We state it without proof.
 
-::: theorem thm:macw-gleason (Gleason's theorem)
+::: theorem thm:macw-gleason (Gleason's theorem) {lean="none: the ring of the invariants of this group is not in Mathlib; the proof is long"}
 Let $\varphi = x^8 + 14x^4y^4 + y^8$ and $\xi = x^4y^4(x^4 - y^4)^4$. Let $C$ be a binary self-dual code of length $n$ whose weights are all divisible by 4. Then there are unique integers $c_0, \dots, c_m$ with $m = \lfloor n/24 \rfloor$, $c_0 = 1$ and
 $$ W_C(x, y) = \sum_{j=0}^{m} c_j \, \varphi^{n/8 - 3j} \, \xi^j . $$ {#eq:macw-gleason}
 :::
@@ -47,7 +47,7 @@ The coefficients of $\varphi^3$, of $-42\xi$ and of their sum, the weight enumer
 
 ## The minimum distance
 
-::: theorem thm:macw-mallows-sloane (Bound of Mallows and Sloane)
+::: theorem thm:macw-mallows-sloane (Bound of Mallows and Sloane) {lean="none: rests on thm:macw-gleason"}
 Let $C$ be a binary self-dual code of length $n$ whose weights are all divisible by 4. Its minimum distance satisfies
 $$ d \le 4 \Bigl\lfloor \frac{n}{24} \Bigr\rfloor + 4 . $$ {#eq:macw-mallows}
 :::

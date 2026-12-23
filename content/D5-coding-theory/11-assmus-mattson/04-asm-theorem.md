@@ -17,7 +17,7 @@ $$ (C^T)^{\perp} = D_T . $$ {#eq:asm-puncture-dual}
 
 ## The theorem
 
-::: theorem thm:asm-assmus-mattson (Assmus-Mattson theorem)
+::: theorem thm:asm-assmus-mattson (Assmus-Mattson theorem) {lean="none: needs the identities of MacWilliams for shortened codes and the solution of a Vandermonde system; the proof is long"}
 Let $C$ be an $[n, k, d]_q$ code with $k \ge 1$, and let $1 \le t < d$. Let $s$ be the number of different nonzero weights of $C^{\perp}$ that are at most $n - t$. Suppose that $s \le d - t$.
 
 1. For each $w \ge 1$, the number of codewords of $C$ of weight $w$ that are nonzero on all of $T$ is the same for all sets $T$ of $t$ positions.
@@ -63,7 +63,7 @@ The extended $[8, 4, 4]$ code is self-dual with the weights 4 and 8. For $t = 3$
 
 For $q > 2$ the theorem counts words, but a design counts supports. They agree up to a factor if words with the same support are multiples of each other.
 
-::: proposition prop:asm-qary (Designs from codes over larger fields)
+::: proposition prop:asm-qary (Designs from codes over larger fields) {lean="none: rests on thm:asm-assmus-mattson"}
 Let $C$, $d$, $t$ and $s \le d - t$ be as in @thm:asm-assmus-mattson. Let $v_0$ be the largest integer $w \le n$ with
 $$ w - \Bigl\lfloor \frac{w + q - 2}{q - 1} \Bigr\rfloor < d . $$ {#eq:asm-v0}
 Then the supports of the words of $C$ of weight $w$ form a $t$-design for each weight $w$ of $C$ with $d \le w \le v_0$. The same holds for $C^{\perp}$ and each of its weights $w$ with $t \le w \le n - t$ that satisfies @eq:asm-v0 with the minimum distance of $C^{\perp}$ in place of $d$.
