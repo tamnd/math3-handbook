@@ -68,7 +68,7 @@ For $U \in \mathfrak{k}$ the map $\operatorname{ad} U$ is skew on $\mathfrak{p}$
 :::
 
 ::: example ex:rsym-sphere-dual (Sphere and hyperbolic space)
-For $S^n = \mathrm{SO}(n + 1)/\mathrm{SO}(n)$ the elements of $\mathfrak{p}$ are $X = \begin{pmatrix} 0 & -v^{\mathsf{T}} \\ v & 0 \end{pmatrix}$ with $v \in \mathbb{R}^n$. Conjugation by $\operatorname{diag}(i, 1, \dots, 1)$ takes $iX$ to $\begin{pmatrix} 0 & v^{\mathsf{T}} \\ v & 0 \end{pmatrix}$ and keeps $\mathfrak{k}$. They belong to the Lie algebra $\mathfrak{so}(1, n)$ of the group that keeps $-x_0^2 + x_1^2 + \dots + x_n^2$. So the dual of $S^n$ is $\mathbb{H}^n$. The curves $\exp(tX)o$ are $(\cos t, v\sin t)$ and $(\cosh t, v\sinh t)$ for $|v| = 1$.
+For $S^n = \mathrm{SO}(n + 1)/\mathrm{SO}(n)$ the elements of $\mathfrak{p}$ are $X = \begin{pmatrix} 0 & -v^{\mathsf{T}} \\ v & 0 \end{pmatrix}$ with $v \in \mathbb{R}^n$. Conjugation by $\operatorname{diag}(i, 1, \dots, 1)$ takes $iX$ to $\begin{pmatrix} 0 & v^{\mathsf{T}} \\ v & 0 \end{pmatrix}$ and keeps $\mathfrak{k}$. They belong to the Lie algebra $\mathfrak{so}(1, n)$ of the group that keeps $-x_0^2 + x_1^2 + \dots + x_n^2$. So the dual of $S^n$ is $\mathbb{H}^n$. The curves $\exp(tX)o$ are $(\cos t, v\sin t)$ and $(\cosh t, v\sinh t)$ for $|v| = 1$, as in @fig:rsym-duality.
 :::
 
 ::: figure fig:rsym-duality {fig=g8-rsym-duality width=1.0}
@@ -86,7 +86,7 @@ Each simply connected symmetric space $M$ is isometric to a product $M_0 \times 
 :::
 
 ::: proof
-Let $\dim M \ge 1$, and write $M = G/K$ with the effective pair of @prop:rsym-converse. Let $T_oM = V_0 \oplus V_+ \oplus V_-$ be the sum of the eigenspaces of $\operatorname{Ric}$ with zero, positive and negative eigenvalues. As in the proof of @thm:rsym-types, these three spaces commute with each other, and that $\operatorname{ad} \mathfrak{k}$ keeps each of them. For $X, Y \in V_0$ and $U = [X, Y]$ we get $B(U, U) = B(X, [Y, U]) = 0$ from $\operatorname{Ric}(X, \cdot) = 0$, so $U = 0$. Hence for vectors with the parts $X_a, Y_a, Z_a \in V_a$
+Let $\dim M \ge 1$, and write $M = G/K$ with the effective pair of @prop:rsym-converse. Let $T_oM = V_0 \oplus V_+ \oplus V_-$ be the sum of the eigenspaces of $\operatorname{Ric}$ with zero, positive and negative eigenvalues. As in the proof of @thm:rsym-types, these three spaces commute with each other, and $\operatorname{ad} \mathfrak{k}$ keeps each of them. For $X, Y \in V_0$ and $U = [X, Y]$ we get $B(U, U) = B(X, [Y, U]) = 0$ from $\operatorname{Ric}(X, \cdot) = 0$, so $U = 0$. Hence for vectors with the parts $X_a, Y_a, Z_a \in V_a$
 $$ R(X, Y)Z = R(X_+, Y_+)Z_+ + R(X_-, Y_-)Z_- , $$ {#eq:rsym-split}
 with values in $V_+$ and $V_-$.
 

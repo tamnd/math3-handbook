@@ -29,7 +29,7 @@ The matrix $C = [V, W]$ is skew, so $\operatorname{tr}(C^2) = -\operatorname{tr}
 *Part 2.* By @thm:rsym-curvature and @eq:rsym-two the geodesic from $1$ with the velocity $V = 2X$ is $e^{tX}e^{tX} = e^{tV}$. So $\exp_1(V) = e^V$. By the spectral theorem $V \mapsto e^V$ is a bijection from $\operatorname{Sym}(n)$ onto $\mathcal{P}_n$, with the inverse $\log$. So there is exactly one geodesic from $1$ to $B$, which is $B^t$. It is the shortest, and $d(1, B) = |\log B|$ is the root of the sum of the squares $(\log \lambda_i)^2$ for the eigenvalues of $B$. The isometry given by $g = A^{1/2}$ moves this to $A$. The matrix $A^{-1/2}BA^{-1/2}$ has the eigenvalues of $A^{-1}B$. By @thm:chad-cartan-hadamard $\exp_1$ is a covering. It is injective, so $\mathcal{P}_n$ is simply connected and a Hadamard manifold.
 :::
 
-The number $\frac{1}{4}$ in the curvature comes from the factor $2$ in @eq:rsym-two.
+The number $\frac{1}{4}$ in the curvature comes from the factor $2$ in @eq:rsym-two. @fig:rsym-cone shows the space for $n = 2$.
 
 ::: figure fig:rsym-cone {fig=g8-rsym-cone width=0.85}
 The cone $\mathcal{P}_2$, with the coordinates $x = \frac{1}{2}(a_{11} - a_{22})$, $y = a_{12}$, $z = \frac{1}{2}(a_{11} + a_{22})$, so that $\det A = z^2 - x^2 - y^2$. The surface is $\det A = 1$, up to the distance $1.6$ from the matrix $1$. The curves are geodesics $e^{tV}$ from $1$. For $\operatorname{tr} V = 0$ they stay in the surface. The dashed line is $e^t \cdot 1$.

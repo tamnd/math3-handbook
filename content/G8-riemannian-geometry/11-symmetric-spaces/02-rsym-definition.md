@@ -32,6 +32,8 @@ In $\mathbb{R}^n$ two reflections in points give a translation: $2q - (2p - x) =
 Let $M$ be a symmetric space and $\gamma \colon \mathbb{R} \to M$ a geodesic that is not constant. For $t \in \mathbb{R}$ the isometry $\tau_t = s_{\gamma(t/2)} \circ s_{\gamma(0)}$ is a **transvection of a symmetric space**, along $\gamma$.
 :::
 
+@fig:rsym-transvection shows the two steps and the motion.
+
 ::: figure fig:rsym-transvection {fig=g8-rsym-transvection width=1.0}
 A transvection of the hyperbolic plane along the geodesic $\gamma$. (a) The flag at $\gamma(0)$, its image under $s_{\gamma(0)}$ (light), and then the image under $s_{\gamma(t/2)}$, for $t = 1.6$. (b) The images of the flag under $\tau_t$ for $t = -1.6, 0, 1.6$, and the orbits of three points. Only the orbit $\gamma$ is a geodesic.
 :::
