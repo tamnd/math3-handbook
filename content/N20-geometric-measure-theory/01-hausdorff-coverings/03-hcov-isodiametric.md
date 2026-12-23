@@ -68,7 +68,7 @@ Draw an equilateral triangle with side $1$, and around each corner the disc with
 :::
 
 ::: figure fig:hcov-isodiametric {fig=n20-hcov-isodiametric width=0.95}
-Six sets of diameter $1$ with their areas. The triangle of Reuleaux has the diameter $1$ in every direction, but only $90$ percent of the area of the disc.
+Six sets of diameter $1$ with their areas. The triangle of Reuleaux has the width $1$ in every direction, but only $90$ percent of the area of the disc.
 :::
 
 @fig:hcov-isodiametric compares six sets. More corners do not always help: the regular pentagon has more area than the regular hexagon.

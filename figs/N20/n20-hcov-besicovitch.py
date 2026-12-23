@@ -47,7 +47,7 @@ def draw(one, two):
             two.label(x, f"x_{i + 1}", pos=EARLIER[i][1])
         two.point(y, color="accent", r=2.0)
     two.label(Y[0], "y_1", pos=-25, color="accent", gap=5)
-    two.label(Y[1], "y_2", pos=160, color="accent", gap=5)
+    two.label(Y[1], "y_2", pos=135, color="accent", gap=7)
     two.label(Y[2], "y_3", pos=235, color="accent", gap=4)
     two.label(Y[3], "y_4 = x_4", pos=215, color="accent", gap=9)
     two.label(Y[4], "y_5 = x_5", pos="left", color="accent", gap=4)
