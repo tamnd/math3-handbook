@@ -362,6 +362,7 @@
     vi: đồ thị đơn
   forms:
     en: [simple graphs, graph, graphs]
+    vi: [đồ thị]
   home: D1/09-graphs/02-simple-graphs
   prerequisites: [set, subset]
   mathlib: SimpleGraph
@@ -516,6 +517,7 @@
     vi: đẳng cấu đồ thị
   forms:
     en: [isomorphism, isomorphic, isomorphisms]
+    vi: [đẳng cấu]
   home: D1/09-graphs/06-isomorphism
   prerequisites: [simple-graph, bijective]
   mathlib: SimpleGraph.Iso
@@ -587,6 +589,7 @@
     vi: thành phần liên thông
   forms:
     en: [connected components, component, components]
+    vi: [thành phần]
   home: D1/10-connectivity/02-connected-components
   prerequisites: [connected-graph, equivalence-class]
   mathlib: SimpleGraph.ConnectedComponent
@@ -775,6 +778,7 @@
     vi: clique
   forms:
     en: [cliques, clique number]
+    vi: [số clique]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, complete-graph, subset]
   mathlib: SimpleGraph.IsClique
@@ -784,6 +788,7 @@
     vi: tập độc lập
   forms:
     en: [independent sets, independence number]
+    vi: [số độc lập]
   home: D1/13-colorings-planar/01-vertex-colorings
   prerequisites: [simple-graph, adjacent-vertices, subset]
   mathlib: SimpleGraph.IsIndepSet

@@ -1,7 +1,7 @@
 ---
 title: "Kênh nhị phân đối xứng"
 source: content/D5-coding-theory/01-codes-channel/04-chan-channel.md
-source_hash: "f8c5103d"
+source_hash: "fb3f1804"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Hàm `Simulate` gửi $10^5$ từ dữ liệu ngẫu nhiên gồm 4 bit qua kên
 
 Các mã lặp dài hơn thất bại ít thường xuyên hơn (@fig:chan-repetition).
 
-::: proposition prop:chan-repetition (Phép lặp đưa xác suất thất bại về 0)
+::: proposition prop:chan-repetition (Phép lặp đưa xác suất thất bại về 0) {lean="none: the bound for the binomial tail and its limit are not in the module; the proof is long"}
 Cho $0 < p < 1/2$ và $n = 2m + 1$. Mã lặp độ dài $n$ với phép bỏ phiếu theo đa số thất bại với xác suất
 $$ P_n = \sum_{i=m+1}^{n} \binom{n}{i} p^i (1 - p)^{n - i} \le p \, \bigl(4p(1 - p)\bigr)^m , $$
 và $P_n \to 0$ khi $m \to \infty$.

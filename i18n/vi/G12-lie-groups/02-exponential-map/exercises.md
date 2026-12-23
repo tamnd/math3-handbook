@@ -19,7 +19,7 @@ Cho $X$ và $Y$ là các ma trận. Nhân các chuỗi lũy thừa của $e^X$ v
 :::
 
 ::: exercise exr:gexp-heisenberg {level=1}
-Cho $X$ và $Y$ là các ma trận $3 \times 3$ tam giác trên chặt. Tính $e^X e^Y$ và $e^{X + Y + \frac{1}{2}[X, Y]}$, và so sánh chúng. Chứng minh rằng $\exp$ là một song ánh từ đại số Lie này lên nhóm $\mathrm{Heis}$ các ma trận tam giác trên với các số một trên đường chéo.
+Cho $X$ và $Y$ là các ma trận $3 \times 3$ tam giác trên ngặt. Tính $e^X e^Y$ và $e^{X + Y + \frac{1}{2}[X, Y]}$, và so sánh chúng. Chứng minh rằng $\exp$ là một song ánh từ đại số Lie này lên nhóm $\mathrm{Heis}$ các ma trận tam giác trên với các số một trên đường chéo.
 :::
 
 ::: exercise exr:gexp-unitary {level=2}

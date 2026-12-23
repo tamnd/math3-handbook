@@ -1,7 +1,7 @@
 ---
 title: "Mã trên đồ thị trong thực hành"
 source: content/D5-coding-theory/12-expander-codes/07-expc-limits.md
-source_hash: "6c6ac535"
+source_hash: "f83d389a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các mã giãn nở của chương này có một bộ giải mã tuyến tính, nhưng ta mã hóa chúng bằng một ma trận, với chi phí bậc hai. D. A. Spielman đã xóa bỏ khoảng cách này. Ông ghép các đồ thị thành nhiều tầng, sao cho các chữ cái kiểm tra của một tầng bảo vệ các chữ cái kiểm tra của một tầng khác.
 
-::: proposition prop:expc-spielman (Thời gian tuyến tính cho cả hai chiều, chỉ phát biểu)
+::: proposition prop:expc-spielman (Thời gian tuyến tính cho cả hai chiều, chỉ phát biểu) {lean="none: the codes of Spielman are not in Mathlib; the book gives no proof"}
 Có một họ các mã tuyến tính nhị phân tốc độ $1/4$, với độ dài dần tới vô cùng, có các tính chất sau. Các mã có thể được dựng trong thời gian đa thức. Mã hóa và giải mã cần $O(n)$ phép toán, và bộ giải mã sửa được mọi mẫu gồm nhiều nhất $\varepsilon n$ lỗi, với một $\varepsilon > 0$ cố định nào đó.
 :::
 

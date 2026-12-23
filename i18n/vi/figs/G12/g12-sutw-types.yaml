@@ -1,0 +1,17 @@
+# The labels of figs/G12/g12-sutw-types.py in Vietnamese.
+type: kiểu
+invariant form: dạng bất biến
+map $J$: ánh xạ $J$
+integral: tích phân
+examples: ví dụ
+real: thực
+symmetric: đối xứng
+$V_m$ with even $m$,: '$V_m$ với $m$ chẵn,'
+all of $SO(3)$: 'mọi biểu diễn của $SO(3)$'
+complex: phức
+none: không có
+$\mathbb{C}$ for $U(1)$,: '$\mathbb{C}$ với $U(1)$,'
+$\mathbb{C}^3$ for $SU(3)$: '$\mathbb{C}^3$ với $SU(3)$'
+quaternionic: quaternion
+alternating: thay phiên
+$V_m$ with odd $m$: '$V_m$ với $m$ lẻ'

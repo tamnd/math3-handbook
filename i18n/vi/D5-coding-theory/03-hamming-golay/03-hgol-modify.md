@@ -1,7 +1,7 @@
 ---
 title: "Mã mới từ mã cũ"
 source: content/D5-coding-theory/03-hamming-golay/03-hgol-modify.md
-source_hash: "e37be2f9"
+source_hash: "42243b74"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cả ba mã đều tuyến tính. Đục lỗ tại vị trí $n + 1$ đảo ng�
 Mã $[7, 4, 3]$ với một ma trận sinh ở dạng hệ thống, và ba phép biến đổi. Phép mở rộng thêm cột làm cho tổng mỗi hàng bằng 0. Phép đục lỗ tại vị trí 7 xóa một cột. Phép rút ngắn tại vị trí 1 xóa cột đầu tiên và hàng duy nhất có chữ số 1 ở đó. Các ô bị xóa có màu xám.
 :::
 
-::: proposition prop:hgol-modify (Tham số của các mã mới)
+::: proposition prop:hgol-modify (Tham số của các mã mới) {lean="none: the parameters of three new codes with several cases for the dimension and the distance; the proof is long"}
 Cho $C$ là một mã $[n, k, d]_q$ với $k \ge 1$, và cho $1 \le i \le n$.
 
 1. Mã mở rộng là một mã $[n + 1, k, \widehat{d}\,]_q$ với $\widehat{d} = d$ hoặc $\widehat{d} = d + 1$.

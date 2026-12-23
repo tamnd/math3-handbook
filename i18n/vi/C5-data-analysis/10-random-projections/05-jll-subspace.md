@@ -1,7 +1,7 @@
 ---
 title: "Phép nhúng không gian con"
 source: content/C5-data-analysis/10-random-projections/05-jll-subspace.md
-source_hash: "9c75e79a"
+source_hash: "f8fe3256"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ và mỗi số hạng có giá trị tuyệt đối không quá $\lVert y - t \r
 
 ## Ma trận ngẫu nhiên nhúng các không gian con
 
-::: theorem thm:jll-subspace (Phép nhúng không gian con Gauss)
+::: theorem thm:jll-subspace (Phép nhúng không gian con Gauss) {lean="none: the proof applies the chi-squared tail bound thm:jll-chi-squared at each point of a net, and Mathlib has no chi-squared law"}
 Cho $V$ là một không gian con của $\mathbb{R}^n$ có số chiều $d$, cho $0 < \varepsilon < 1$ và $0 < \delta < 1$, và cho
 $$ m \ge \frac{24}{\varepsilon^2} \Big( d \ln 9 + \ln \frac{2}{\delta} \Big) . $$ {#eq:jll-subspace-rows}
 Cho $G$ là một ma trận $m \times n$ có các phần tử độc lập theo phân phối chuẩn tắc, và cho $S = G/\sqrt{m}$. Khi đó với xác suất ít nhất $1 - \delta$, $S$ là một $\varepsilon$-phép nhúng không gian con cho $V$.

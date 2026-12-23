@@ -1,7 +1,7 @@
 ---
 title: "Bức tranh tiệm cận"
 source: content/D5-coding-theory/04-bounds/06-cbd-asymptotic.md
-source_hash: "fda8fc55"
+source_hash: "594727ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với độ dài 100, mỗi cận là một con số. Với các mã dài, ta so
 $$ \alpha_q(\delta) = \limsup_{n \to \infty} \frac{1}{n} \log_q A_q(n, \lceil \delta n \rceil) . $$ {#eq:cbd-alpha}
 Đây là tốc độ tốt nhất mà các mã dài tùy ý với khoảng cách tương đối ít nhất $\delta$ có thể tiến gần tới. Như trước, $\theta = 1 - 1/q$, và $h_q$ là hàm entropy $q$-phân (@def:chan-entropy).
 
-::: theorem thm:cbd-asymptotic (Các cận cho mã dài)
+::: theorem thm:cbd-asymptotic (Các cận cho mã dài) {lean="none: rests on thm:chan-ball-entropy"}
 Cho $q \ge 2$ và $0 < \delta < \theta$.
 
 1. Với mọi $n \ge 1$, ta có $A_q(n, \lceil \delta n \rceil) \ge q^{(1 - h_q(\delta)) n}$. Nếu $q$ là một lũy thừa của số nguyên tố và $\delta n > 1$ thì có một mã tuyến tính độ dài $n$ trên $\mathbb{F}_q$ có khoảng cách tương đối ít nhất $\delta$. Mã này có tốc độ ít nhất $1 - h_q(\delta)$.
@@ -54,7 +54,7 @@ Với $q = 2$, cận Hamming tốt hơn cận Plotkin khi $\delta$ nhỏ, và ha
 
 Hình vẽ còn có hai cận trên nữa. Cận thứ nhất cải thiện cận Hamming với mọi $\delta$. P. Elias và L. A. Bassalygo đã tìm ra nó một cách độc lập.
 
-::: proposition prop:cbd-elias (Cận Elias-Bassalygo, chỉ phát biểu)
+::: proposition prop:cbd-elias (Cận Elias-Bassalygo, chỉ phát biểu) {lean="none: rests on prop:ldec-elias-bassalygo"}
 Cho $q \ge 2$ và $0 < \delta < \theta$. Khi đó
 $$ \alpha_q(\delta) \le 1 - h_q\bigl( \theta - \sqrt{\theta (\theta - \delta)} \bigr) . $$ {#eq:cbd-elias}
 Với $q = 2$, số trong ngoặc là $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$.
@@ -62,7 +62,7 @@ Với $q = 2$, số trong ngoặc là $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$.
 
 Chương 13 chứng minh cận này từ một cận cho số từ mã trong một quả cầu, cận đó cũng giới hạn khả năng giải mã danh sách.
 
-::: proposition prop:cbd-mrrw (Cận của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu)
+::: proposition prop:cbd-mrrw (Cận của McEliece, Rodemich, Rumsey và Welch, chỉ phát biểu) {lean="none: needs the asymptotic behaviour of the zeros of the Krawtchouk polynomials, which Mathlib does not have"}
 Với $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le h\Bigl( \frac{1}{2} - \sqrt{\delta (1 - \delta)} \Bigr) . $$ {#eq:cbd-mrrw}
 :::
@@ -110,7 +110,7 @@ Cho $C_1, C_2, \dots$ là các mã trên cùng một bảng chữ cái cố đ�
 
 Các mã như vậy gửi một tỉ lệ cố định các ký hiệu thông điệp và sửa một tỉ lệ cố định các lỗi ở mọi độ dài. Theo @thm:cbd-asymptotic, chúng tồn tại với mọi $q$. Ta còn có thể nói hơn thế: phần lớn các mã tuyến tính tạo thành những họ như vậy.
 
-::: proposition prop:cbd-random-good (Các mã tuyến tính ngẫu nhiên là tốt)
+::: proposition prop:cbd-random-good (Các mã tuyến tính ngẫu nhiên là tốt) {lean="none: rests on prop:cbd-random-linear"}
 Cho $q$ là một lũy thừa của số nguyên tố, $0 < \delta < \theta$ và $0 < \varepsilon < 1 - h_q(\delta)$. Cho $n$ đủ lớn để $k = \lfloor (1 - h_q(\delta) - \varepsilon) n \rfloor \ge 1$. Khi đó một mã $[n, k]_q$ ngẫu nhiên phân phối đều có khoảng cách tương đối ít nhất $\delta$ với xác suất ít nhất $1 - q^{-\varepsilon n}$.
 :::
 

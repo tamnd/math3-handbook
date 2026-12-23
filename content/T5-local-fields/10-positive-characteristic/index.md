@@ -10,7 +10,7 @@ The places of $\mathbb{Q}$ and of $\mathbb{F}_3(t)$ with their completions. The 
 
 Up to now the letter $K$ stood for both kinds of local fields, and most proofs did not see a difference. This chapter is about the difference. In the right column many questions become easier. The zeta function is a fraction with one pole, and the law of reciprocity follows in ten lines from a product over the roots. The Riemann hypothesis is a theorem there. But there is also something new. A field such as $\mathbb{F}_2((t))$ has infinitely many quadratic extensions, and one of them is not separable.
 
-The last three sections ask a question on equations with many unknowns. Over $\mathbb{F}_q((t))$ each form of degree $d$ in more than $d^2$ variables has a nontrivial zero. Emil Artin expected the same for $\mathbb{Q}_p$. For $d = 2$ he was right, and for $d = 4$ he was not. We show a form that proves it.
+@sec:lpos-c2 and @sec:lpos-terjanian ask a question on equations with many unknowns. Over $\mathbb{F}_q((t))$ each form of degree $d$ in more than $d^2$ variables has a nontrivial zero. Emil Artin expected the same for $\mathbb{Q}_p$. For $d = 2$ he was right, and for $d = 4$ he was not. We show a form that proves it.
 
 ## Goals
 

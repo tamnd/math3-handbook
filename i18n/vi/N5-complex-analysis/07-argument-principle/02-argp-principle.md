@@ -1,7 +1,7 @@
 ---
 title: Nguyên lý acgumen
 source: content/N5-complex-analysis/07-argument-principle/02-argp-principle.md
-source_hash: "360892a0"
+source_hash: "8f28dc9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các thặng dư của $f'/f$ là cấp của các không điểm và đối c�
 
 ## Định lý
 
-::: theorem thm:argp-argument-principle (Nguyên lý acgumen)
+::: theorem thm:argp-argument-principle (Nguyên lý acgumen) {lean="none: rests on thm:res-residue-theorem"}
 Cho $U$ mở, và cho $f$ phân hình trên $U$ và không đồng nhất bằng $0$ trên thành phần nào của $U$. Cho $\Gamma$ là một chu trình trong $U$ không đi qua không điểm nào và cực điểm nào của $f$, với $n(\Gamma, w) = 0$ với mọi $w \notin U$. Khi đó chỉ có hữu hạn không điểm và cực điểm $c$ của $f$ có $n(\Gamma, c) \ne 0$, và
 $$ \frac{1}{2\pi i} \oint_\Gamma \frac{f'(z)}{f(z)} \, dz = \sum_{a} n(\Gamma, a) \, m_a - \sum_{b} n(\Gamma, b) \, m_b , $$ {#eq:argp-principle}
 trong đó $a$ chạy qua các không điểm của $f$, $b$ chạy qua các cực điểm của nó, và $m_a$ và $m_b$ là cấp của chúng.

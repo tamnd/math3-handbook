@@ -1,7 +1,7 @@
 ---
 title: "Giải mã nói chung là khó"
 source: content/D5-coding-theory/02-linear-codes/07-lcod-hard.md
-source_hash: "83d8d848"
+source_hash: "227f7e17"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ return 0, limit, false
 
 Hàm `Agree` thực hiện phép khử Gauss trên các cột trong $I$, nên một lần đoán tốn khoảng $k^2 n$ phép toán trong $\mathbb{F}_q$.
 
-::: proposition prop:lcod-information-set-decoding (Giải mã theo tập thông tin)
+::: proposition prop:lcod-information-set-decoding (Giải mã theo tập thông tin) {lean="none: the expected number of tries over random information sets; there is no probability model of the algorithm in the module"}
 Cho $C$ là một mã $[n, k, d]_q$ với $d \ge 2t + 1$, cho $c \in C$ và cho $y = c + e$ với $w = \operatorname{wt}(e) \le t$.
 
 1. Nếu @alg:lcod-isd trả về một từ, thì từ đó là $c$. Một lần đoán $I$ trả về $c$ khi và chỉ khi $I$ là một tập thông tin và $e$ bằng không trên $I$.
@@ -73,7 +73,7 @@ Cận @eq:lcod-isd-bound là tích của các thừa số $(n - k - i)/(n - i)$ 
 
 Một bài toán quyết định thuộc lớp NP khi mỗi câu trả lời "có" có một chứng minh kiểm tra được trong thời gian đa thức. Một bài toán là NP-khó khi một thuật toán thời gian đa thức cho nó sẽ cho một thuật toán như vậy cho mọi bài toán trong NP. Chưa biết thuật toán nào như vậy cho bất kỳ bài toán NP-khó nào [@garey1979].
 
-::: proposition prop:lcod-hard (Giải mã là NP-khó)
+::: proposition prop:lcod-hard (Giải mã là NP-khó) {lean="none: Mathlib has no NP-hardness"}
 Bài toán quyết định sau đây là NP-khó. Cho một ma trận $H$ cỡ $r \times n$ trên $\mathbb{F}_2$, một cột $s \in \mathbb{F}_2^r$ và một số nguyên $w \ge 0$, có một từ $e \in \mathbb{F}_2^n$ nào với $H e^{\mathsf T} = s$ và $\operatorname{wt}(e) \le w$ không?
 :::
 

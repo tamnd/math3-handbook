@@ -1,7 +1,7 @@
 ---
 title: Đếm và tìm các không điểm
 source: content/N5-complex-analysis/07-argument-principle/06-argp-counting.md
-source_hash: "1629280a"
+source_hash: "789bb7de"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nguyên lý acgumen biến việc đếm các không điểm thành một tích 
 
 ## Tổng lũy thừa của các không điểm
 
-::: theorem thm:argp-power-sums (Tổng trên các không điểm)
+::: theorem thm:argp-power-sums (Tổng trên các không điểm) {lean="none: rests on thm:argp-argument-principle"}
 Cho $f$ và $g$ chỉnh hình trên một tập mở $U$, và cho $\gamma$ là một đường cong đóng chạy một lần quanh một miền bị chặn $D$ với $\bar D \subseteq U$. Giả sử $f$ không có không điểm trên $\gamma^*$, và cho $z_1, \dots, z_N$ là các không điểm của nó trong $D$, lặp lại theo cấp của chúng. Khi đó
 $$ \frac{1}{2\pi i} \oint_\gamma g(z) \, \frac{f'(z)}{f(z)} \, dz = \sum_{j = 1}^{N} g(z_j) . $$ {#eq:argp-sums}
 Đặc biệt, các tổng lũy thừa $s_p = z_1^p + \dots + z_N^p$ là $s_p = \frac{1}{2\pi i} \oint_\gamma z^p f'(z)/f(z) \, dz$, và $s_0 = N$.

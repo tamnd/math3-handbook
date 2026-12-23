@@ -97,6 +97,8 @@ $$ \int_{\lvert t \rvert}^{\infty} \Big(1 - \frac{\lvert t \rvert}{s}\Big) s e^{
 So $e^{-\lvert t \rvert}$ is a mixture of triangles, and the standard Cauchy law is the law of $X/S$, with $X$ as in @prop:chf-polya and $S$ gamma, independent. The figure program checks the mixture at $t = 0.5$, $1$ and $2$ with the midpoint rule.
 :::
 
+@fig:chf-polya draws four of the triangles and the mixture.
+
 ::: figure fig:chf-polya {fig=p3-chf-polya width=0.8}
 The triangle functions $(1 - \lvert t \rvert / s)_+$ for $s = 0.5$, $1$, $2$ and $4$, and their mixture $e^{-\lvert t \rvert}$ (thick) with the weight $s e^{-s}$. Each triangle is a characteristic function, so the mixture is one too.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Phân cụm phân cấp"
 source: content/C5-data-analysis/07-k-means/05-kmc-hierarchical.md
-source_hash: "d93569f2"
+source_hash: "c090c5f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ Hai dải, mỗi dải 50 điểm, và một nhóm tròn 25 điểm, được c�
 
 Độ bất tương đồng liên kết đơn của hai cụm là cạnh ngắn nhất giữa chúng trong đồ thị đầy đủ trên các điểm, với các khoảng cách $e_{il}$ làm trọng số. Thuật toán Kruskal cũng thêm cạnh ngắn nhất giữa hai thành phần ở mỗi bước (@alg:kruskal). Gower và Ross nhận thấy rằng hai phương pháp là một [@gower1969].
 
-::: theorem thm:kmc-single-mst (Gower và Ross)
+::: theorem thm:kmc-single-mst (Gower và Ross) {lean="none: Mathlib has no minimum spanning trees and no Kruskal algorithm, so no comparison with the merges of single linkage"}
 Cho các khoảng cách $e_{il}$ của các cặp điểm đôi một khác nhau. Cho $e_1, \dots, e_{n-1}$ là các cạnh mà thuật toán Kruskal thêm vào trên đồ thị đầy đủ trên các điểm với các trọng số $e_{il}$, theo thứ tự đó. Chúng tạo thành một cây khung nhỏ nhất $F_{n-1}$ theo @thm:kruskal-correct. Khi đó lần gộp thứ $t$ của liên kết đơn gộp hai cụm mà $e_t$ nối, ở độ cao bằng độ dài của nó. Vậy $k$ cụm của liên kết đơn là các thành phần của $F_{n-1}$ sau khi bỏ $k - 1$ cạnh dài nhất của nó.
 :::
 

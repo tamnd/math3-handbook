@@ -32,7 +32,7 @@ Không thể bỏ tập không đi. Dưới ánh xạ nhân đôi $x \mapsto 2x 
 
 ## Các điểm hồi quy
 
-Mỗi tập $A$ có tập không $Z$ riêng của nó. Ta muốn có một tập không dùng chung cho mọi hình cầu nhỏ, nên ta dùng một cơ sở đếm được.
+Mỗi tập $A$ có tập không $Z$ riêng của nó. Ta muốn mọi hình cầu nhỏ dùng chung một tập không, nên ta dùng một cơ sở đếm được.
 
 ::: corollary cor:prc-recurrent-points (Hầu mọi điểm là hồi quy)
 Cho $X$ là một không gian mêtric compact, cho $\mu$ là một độ đo xác suất trên các tập Borel của nó, và cho $T \colon X \to X$ là một ánh xạ Borel bảo toàn $\mu$. Với hầu mọi $x$ có các thời điểm $n_1 < n_2 < \cdots$ sao cho $T^{n_i} x \to x$.

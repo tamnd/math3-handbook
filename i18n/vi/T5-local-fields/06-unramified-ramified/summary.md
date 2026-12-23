@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T5-local-fields/06-unramified-ramified/summary.md
-source_hash: "0c16334e"
+source_hash: "ad05dc65"
 translator: agent
 reviewed_by: ""
 ---

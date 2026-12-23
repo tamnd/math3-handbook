@@ -1,7 +1,7 @@
 ---
 title: Vectơ ngẫu nhiên, Cramér-Wold và Bochner
 source: content/P3-probability-theory/06-characteristic-functions/08-chf-vectors.md
-source_hash: "bff2ac8e"
+source_hash: "779da626"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,6 +100,8 @@ Lấy $\nu$ là phân phối gamma có mật độ $s e^{-s}$ trên $(0, \infty)
 $$ \int_{\lvert t \rvert}^{\infty} \Big(1 - \frac{\lvert t \rvert}{s}\Big) s e^{-s} \, ds = \int_{\lvert t \rvert}^{\infty} (s - \lvert t \rvert) e^{-s} \, ds = e^{-\lvert t \rvert} . $$
 Vậy $e^{-\lvert t \rvert}$ là một hỗn hợp các hàm tam giác, và phân phối Cauchy chuẩn tắc là phân phối của $X/S$, với $X$ như trong @prop:chf-polya và $S$ có phân phối gamma, độc lập. Chương trình vẽ hình kiểm tra hỗn hợp tại $t = 0.5$, $1$ và $2$ bằng công thức trung điểm.
 :::
+
+@fig:chf-polya vẽ bốn hàm tam giác và hỗn hợp này.
 
 ::: figure fig:chf-polya {fig=p3-chf-polya width=0.8}
 Các hàm tam giác $(1 - \lvert t \rvert / s)_+$ với $s = 0.5$, $1$, $2$ và $4$, và hỗn hợp của chúng $e^{-\lvert t \rvert}$ (nét đậm) với trọng $s e^{-s}$. Mỗi hàm tam giác là một hàm đặc trưng, nên hỗn hợp cũng vậy.

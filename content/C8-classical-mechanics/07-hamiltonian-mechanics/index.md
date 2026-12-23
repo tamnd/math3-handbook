@@ -1,5 +1,5 @@
 ---
-title: Hamiltonian mechanics on T*Q
+title: "Hamiltonian mechanics on $T^*Q$"
 ---
 
 Why does the phase portrait of the pendulum use the angle $q$ and the momentum $p$, and not the angle and the velocity? For the pendulum of @fig:hmec-opening the two pictures differ only by the scale of the vertical axis. For most systems they differ more. A flow in the variables $(q, p)$ keeps the area of every region of states, and in the variables $(q, v)$ it need not. This chapter moves mechanics from the velocities to the momenta.

@@ -1,7 +1,7 @@
 ---
 title: Mẫu lớn
 source: content/P2-statistics/02-sampling-laws/08-sdist-large-samples.md
-source_hash: "da142175"
+source_hash: "fed150a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Với $n = 50$ thời gian chờ và trung bình 4 phút, ước lượng là 0.
 
 Cùng ý tưởng đó cho phân phối của một phân vị mẫu khi mẫu lớn. Cho $F$ là hàm phân phối của phân phối, và cho $\xi_p = F^{-1}(p)$ là phân vị bậc $p$ của nó (@def:quantile-function). Phân vị mẫu $\hat\xi_p$ là thống kê thứ tự $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn)
+::: proposition prop:sdist-quantile-asymptotic (Phân vị mẫu xấp xỉ chuẩn) {lean="none: Mathlib has no limit law of the sample quantile; needs the central limit theorem for binomial laws whose parameter changes with n"}
 Cho $X_1, X_2, \ldots$ là i.i.d. với hàm phân phối $F$, cho $0 < p < 1$, và cho $F$ có một mật độ $f$ liên tục và dương tại $\xi_p$. Khi đó
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

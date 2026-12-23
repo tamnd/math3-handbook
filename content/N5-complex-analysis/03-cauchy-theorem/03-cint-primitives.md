@@ -55,7 +55,7 @@ by the length estimate on the segment of length $|h|$. The right side tends to $
 ::: lean lem:cint-derivative-integral
 :::
 
-::: theorem thm:cint-primitive-exists (Existence of primitives)
+::: theorem thm:cint-primitive-exists (Existence of primitives) {lean="none: needs a primitive defined by integrals along polygons in a region; Mathlib has primitives only on discs"}
 Let $U$ be a region, and let $f \colon U \to \mathbb{C}$ be continuous. The following are equivalent.
 
 1. The function $f$ has a primitive on $U$.
