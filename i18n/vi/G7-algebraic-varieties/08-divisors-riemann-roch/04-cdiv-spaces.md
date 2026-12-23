@@ -1,7 +1,7 @@
 ---
 title: "Các không gian L(D)"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/04-cdiv-spaces.md
-source_hash: "050fe2e5"
+source_hash: "656f2a7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Với mọi ước $D$ và mọi điểm $p$ ta có $L(D) \subseteq L(D + p)$ v�
 Đặt $n = n_p(D)$, và cho $t$ là một phần tử đơn trị hóa tại $p$. Với $f \in L(D + p)$ hàm $t^{n + 1}f$ chính quy tại $p$. Ánh xạ $f \mapsto (t^{n + 1}f)(p)$ từ $L(D + p)$ vào $k$ là tuyến tính. Hạt nhân của nó gồm các $f$ với $\operatorname{ord}_p f \ge -n$, nên nó là $L(D)$.
 :::
 
-::: proposition prop:cdiv-bound (Một cận trên)
+::: proposition prop:cdiv-bound (Một cận trên) {lean="none: the Lean files state the step from D to D + p for L(D), but the bound by deg D + 1 needs the dimension of L(D + p)/L(D) at most 1, which needs the residue field at p equal to k"}
 Nếu $\deg D \ge -1$ thì $l(D) \le \deg D + 1$. Đặc biệt, $l(D)$ hữu hạn với mọi ước $D$.
 :::
 
@@ -103,7 +103,7 @@ Với $D = d[\infty]$ trên $\mathbb{P}^1$ và $d \ge 1$, ánh xạ là $t \maps
 
 Khi nào $\varphi_D$ là một đẳng cấu lên ảnh của nó? Có hai điều có thể gây trở ngại. Hai điểm có thể có cùng một ảnh, và ánh xạ có thể có đạo hàm $0$ tại một điểm, như $t \mapsto (t^2, t^3)$ tại $0$.
 
-::: lemma lem:cdiv-closed-embedding (Phép thử cho một phép nhúng)
+::: lemma lem:cdiv-closed-embedding (Phép thử cho một phép nhúng) {lean="none: Mathlib has no morphisms from a smooth projective curve to P^r and no criterion for isomorphisms of curves, so this test has no statement there"}
 Cho $\varphi : C \to \mathbb{P}^r$ là một cấu xạ đơn ánh. Giả sử với mỗi $p \in C$ có một hàm hữu tỉ $g$ trên $\mathbb{P}^r$ chính quy tại $\varphi(p)$ và có $\operatorname{ord}_p(\varphi^*g) = 1$. Khi đó $C' = \varphi(C)$ là một đường cong xạ ảnh trơn, và $\varphi : C \to C'$ là một đẳng cấu.
 :::
 
@@ -115,7 +115,7 @@ Cho $q \in V$, cho $\mathfrak{m}$ là iđêan tối đại của nó trong $A$, 
 Vậy môđun $B/A$ bằng $0$ sau khi địa phương hóa tại mọi iđêan tối đại của $A$, nên chính nó bằng $0$ (A7, @prop:lclz-exact-local). Khi đó $\varphi : \varphi^{-1}(V) \to V$ là một đẳng cấu. Các tập $V$ này phủ $C'$, và $\varphi$ là song ánh, nên $\varphi^{-1}$ là một cấu xạ. Đường cong $C'$ trơn và có số chiều $1$, vì nó đẳng cấu với $C$.
 :::
 
-::: proposition prop:cdiv-embedding (Phép nhúng bằng $|D|$)
+::: proposition prop:cdiv-embedding (Phép nhúng bằng $|D|$) {lean="none: Mathlib has no maps phi_D of a curve to projective space given by L(D), so the embedding by a linear system has no statement there"}
 Cho $D$ là một ước trên $C$ với
 $$ l(D - p - q) = l(D) - 2 \qquad \text{với mọi } p, q \in C , \text{ kể cả khi } p = q . $$ {#eq:cdiv-embedding}
 Khi đó $|D|$ không có điểm cơ sở, và $\varphi_D$ là một đẳng cấu từ $C$ lên một đường cong xạ ảnh trơn trong $\mathbb{P}^r$ với $r = l(D) - 1$. Các thiết diện siêu phẳng của đường cong này có bậc $\deg D$.

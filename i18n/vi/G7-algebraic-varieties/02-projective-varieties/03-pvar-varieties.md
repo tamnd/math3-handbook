@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "539ff07f"
+source_hash: "be5b3b93"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ và } [a] \i
 
 Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi về $\mathbb{A}^{n + 1}$, mà @thm:avar-dictionary có thể trả lời.
 
-::: proposition prop:pvar-cone (Iđêan và nón)
+::: proposition prop:pvar-cone (Iđêan và nón) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. Nếu $J \ne S$ là một iđêan thuần nhất thì $V_{\mathrm{aff}}(J) = C(V(J))$.
 2. Nếu $X$ là một đa tạp xạ ảnh khác rỗng thì $I(X)$ là iđêan của đa tạp afin $C(X)$.
 :::
@@ -76,7 +76,7 @@ Các tập này thỏa mãn các quy tắc cho các tập đóng. Ta có $V(1) =
 
 Mỗi mảnh $U_i$ bây giờ có hai tôpô: tôpô của một tập con của $\mathbb{P}^n$, và tôpô của $\mathbb{A}^n$ qua $\varphi_i$. Chúng là một.
 
-::: proposition prop:pvar-pieces (Các mảnh là các không gian afin)
+::: proposition prop:pvar-pieces (Các mảnh là các không gian afin) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 Mảnh afin chuẩn $U_i$ là mở trong $\mathbb{P}^n$, và $\varphi_i : U_i \to \mathbb{A}^n$ là một đồng phôi đối với các tôpô Zariski.
 :::
 

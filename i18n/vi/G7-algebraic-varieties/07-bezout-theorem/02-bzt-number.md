@@ -1,7 +1,7 @@
 ---
 title: "Số giao"
 source: content/G7-algebraic-varieties/07-bezout-theorem/02-bzt-number.md
-source_hash: "3309aa22"
+source_hash: "450f503c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Với một đường thẳng ta đã biết số này. Cho $f = y$ và $p = (a,
 $$ i_{(a, 0)}(y, g) = \text{cấp của không điểm của } g(x, 0) \text{ tại } x = a , $$ {#eq:bzt-line}
 bằng $\infty$ nếu $g(x, 0) = 0$. Sau một phép đổi tọa độ, đây là số của @prop:pcrv-lines cho một đường thẳng bất kỳ.
 
-::: proposition prop:bzt-finite (Khi nào số giao bằng không hoặc vô hạn)
+::: proposition prop:bzt-finite (Khi nào số giao bằng không hoặc vô hạn) {lean="none: the Lean files define the intersection number as a dimension over k, but its finiteness needs the Nullstellensatz for the ideal (f, g) in the local ring, which Mathlib does not give as a short proof"}
 Cho $F$ và $G$ là các dạng khác không trong $k[x, y, z]$ và $p \in \mathbb{P}^2$.
 
 1. $i_p(F, G) = 0$ khi và chỉ khi $F(p) \ne 0$ hoặc $G(p) \ne 0$.

@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của thớ"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/05-vdim-fibres.md
-source_hash: "42e318f1"
+source_hash: "30660c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vậy ảnh là $\{ a \ne 0 \} \cup \{ (0, 0) \}$. Nó trù mật. Nó không m�
 
 Phần lớn các thớ có số chiều $0 = 2 - 2$. Một số thớ đặc biệt lớn hơn. Không thớ khác rỗng nào nhỏ hơn, vì điều đó sẽ cần một số chiều âm. Các khẳng định này đúng trong trường hợp tổng quát.
 
-::: theorem thm:vdim-fibres (Định lý về số chiều của thớ)
+::: theorem thm:vdim-fibres (Định lý về số chiều của thớ) {lean="none: Mathlib has no morphisms of quasi-projective varieties as maps with the Zariski topology, so the dimension of fibres has no statement there"}
 Cho $\varphi : X \to Y$ là một cấu xạ trội của các đa tạp tựa xạ ảnh bất khả quy, với $r = \dim X$ và $s = \dim Y$. Khi đó $s \le r$.
 
 1. Với mọi $q \in \varphi(X)$, mỗi thành phần của $\varphi^{-1}(q)$ có số chiều ít nhất là $r - s$.
@@ -57,7 +57,7 @@ Một tập con $C$ của một đa tạp tựa xạ ảnh $X$ là một **tập
 
 Ảnh trong @ex:vdim-crush là xây dựng được: nó là hợp của tập mở $a \ne 0$ và tập đóng $\{ (0, 0) \}$. Kết quả tiếp theo nói rằng không ảnh nào có thể xấu hơn.
 
-::: proposition prop:vdim-image (Các ảnh là xây dựng được)
+::: proposition prop:vdim-image (Các ảnh là xây dựng được) {lean="none: Mathlib has Chevalley's theorem for finitely presented morphisms of schemes, not for morphisms of quasi-projective varieties as sets of points"}
 Cho $\varphi : X \to Y$ là một cấu xạ của các đa tạp tựa xạ ảnh. Nếu $C \subseteq X$ là xây dựng được thì $\varphi(C)$ là xây dựng được trong $Y$. Nếu $X$ và $Y$ bất khả quy và $\varphi$ là trội thì $\varphi(X)$ chứa một tập con mở khác rỗng của $Y$.
 :::
 
@@ -69,7 +69,7 @@ Mỗi thành phần của tập đóng $\varphi^{-1}(Y' \setminus V)$ có ảnh 
 
 ## Các thớ chỉ có thể nhảy lên
 
-::: corollary cor:vdim-semicontinuous (Bước nhảy của số chiều của thớ)
+::: corollary cor:vdim-semicontinuous (Bước nhảy của số chiều của thớ) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so the semicontinuity of the fibre dimension has no statement there"}
 Cho $\varphi : X \to Y$ là một cấu xạ của các đa tạp tựa xạ ảnh. Với $p \in X$ cho $e(p)$ là số chiều lớn nhất của một thành phần của thớ $\varphi^{-1}(\varphi(p))$ chứa $p$. Cho $m \ge 0$.
 
 1. Tập $\{ p \in X : e(p) \ge m \}$ là đóng trong $X$.

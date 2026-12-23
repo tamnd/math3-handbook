@@ -52,7 +52,7 @@ The curve $y^2 = x^3 - x$ in the plane $z = 1$ and the lines that join its point
 
 Cones turn a question about $\mathbb{P}^n$ into a question about $\mathbb{A}^{n + 1}$, which @thm:avar-dictionary can answer.
 
-::: proposition prop:pvar-cone (Ideals and cones)
+::: proposition prop:pvar-cone (Ideals and cones) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. If $J \ne S$ is a homogeneous ideal, then $V_{\mathrm{aff}}(J) = C(V(J))$.
 2. If $X$ is a nonempty projective variety, then $I(X)$ is the ideal of the affine variety $C(X)$.
 :::
@@ -72,7 +72,7 @@ These sets satisfy the rules for closed sets. We have $V(1) = \emptyset$ and $V(
 
 Each piece $U_i$ now has two topologies: that of a subset of $\mathbb{P}^n$, and that of $\mathbb{A}^n$ through $\varphi_i$. They are the same.
 
-::: proposition prop:pvar-pieces (The pieces are affine spaces)
+::: proposition prop:pvar-pieces (The pieces are affine spaces) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 The standard affine piece $U_i$ is open in $\mathbb{P}^n$, and $\varphi_i : U_i \to \mathbb{A}^n$ is a homeomorphism for the Zariski topologies.
 :::
 

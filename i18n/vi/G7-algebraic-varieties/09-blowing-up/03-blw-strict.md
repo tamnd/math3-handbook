@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi ngặt và nón tiếp xúc"
 source: content/G7-algebraic-varieties/09-blowing-up/03-blw-strict.md
-source_hash: "71edaf18"
+source_hash: "0e1f97f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với một đường cong trong mặt phẳng, ta tìm biến đổi ngặt b�
 $$ f(x, xy_1) = x^mf_1(x, y_1) , \qquad f_1 = f_m(1, y_1) + xf_{m + 1}(1, y_1) + x^2f_{m + 2}(1, y_1) + \cdots . $$ {#eq:blw-strict}
 Ta gọi đa thức $f_1$ là biến đổi ngặt của $f$ trong bản đồ thứ nhất. Trong bản đồ thứ hai ta chia $f(x_1y, y)$ cho $y^m$ theo cùng một cách.
 
-::: proposition prop:blw-strict (Phương trình của biến đổi ngặt)
+::: proposition prop:blw-strict (Phương trình của biến đổi ngặt) {lean="none: the strict transform in the first chart needs the factor x^m of f(x, xy) and the irreducibility of f_1, which Mathlib does not give as a short proof"}
 Cho $f \in k[x, y]$ khác không, có bội $m$ và phần thấp nhất $f_m$ tại gốc tọa độ.
 
 1. Nếu $f$ bất khả quy và không chia hết cho $x$ thì $f_1$ bất khả quy. Ta có $(fg)_1 = f_1g_1$ với mọi $g$ khác không. Nếu $f$ không có nhân tử bội thì $f_1$ cũng không có.
@@ -58,7 +58,7 @@ Với một điểm $p \in X$ khác, ta tịnh tiến $p$ về gốc tọa độ
 
 Tập $C_0X$ chứa $0$, và cùng với $v$ nó chứa mọi bội của $v$. Nó nằm trong không gian tiếp xúc $T_0X$, vì $f_* = d_0f$ nếu $d_0f \ne 0$. Với một đường cong phẳng $f$ không có nhân tử bội, mọi phần tử của $I(X)$ là các tích $gf$, và $(gf)_* = g_*f_*$. Vậy $C_0X$ là hợp các tiếp tuyến của $f$ tại gốc tọa độ.
 
-::: theorem thm:blw-tangent-cone (Tập ngoại lệ là nón tiếp xúc)
+::: theorem thm:blw-tangent-cone (Tập ngoại lệ là nón tiếp xúc) {lean="none: Mathlib has no blow-up of a variety with its exceptional set, so its comparison with the tangent cone has no statement there"}
 Cho $X \subseteq \mathbb{A}^n$ đóng với $0 \in X$, và gọi $E \subseteq \{ 0 \} \times \mathbb{P}^{n - 1}$ là tập ngoại lệ của phép nổ $X$ tại $0$.
 
 1. Ta có $E = \{ (0, [v]) : v \in C_0X, \ v \ne 0 \}$.

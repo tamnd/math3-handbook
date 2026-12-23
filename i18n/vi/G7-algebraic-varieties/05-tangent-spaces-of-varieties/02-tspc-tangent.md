@@ -1,7 +1,7 @@
 ---
 title: "Không gian tiếp xúc"
 source: content/G7-algebraic-varieties/05-tangent-spaces-of-varieties/02-tspc-tangent.md
-source_hash: "04219a16"
+source_hash: "713aaa24"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Các đường mức gần $p$ trên một đường cong $X$ trong mặt phẳn
 
 Một *phép đạo hàm tại $p$* là một ánh xạ $k$-tuyến tính $D : \mathcal{O}_{X,p} \to k$ với $D(fg) = f(p)D(g) + g(p)D(f)$. Các phép đạo hàm tại $p$ lập thành một không gian vectơ. Một ví dụ là đạo hàm theo một hướng $v$.
 
-::: theorem thm:tspc-cotangent (Vectơ tiếp xúc không cần tọa độ)
+::: theorem thm:tspc-cotangent (Vectơ tiếp xúc không cần tọa độ) {lean="none: Mathlib has the cotangent space of a local ring, but no local ring of a variety at a point to compare with the tangent space of the Lean files"}
 Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\mathfrak{m}_p$ là iđêan tối đại của $\mathcal{O}_{X,p}$.
 
 1. Các phần tuyến tính xác định một đẳng cấu $\mathfrak{m}_p/\mathfrak{m}_p^2 \to (T_pX)^*$, $g/h \mapsto d_pg/h(p)$. Nói riêng $\dim T_pX = \dim \mathfrak{m}_p/\mathfrak{m}_p^2$, chiều nhúng $\operatorname{edim} \mathcal{O}_{X,p}$ của A7 (@def:rlr-edim).

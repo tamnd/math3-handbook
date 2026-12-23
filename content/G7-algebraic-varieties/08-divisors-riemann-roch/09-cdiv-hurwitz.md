@@ -8,7 +8,7 @@ Let $\varphi : C \to C'$ be a nonconstant morphism of curves. To compare the two
 
 In this section $\operatorname{char} k = 0$. Let $\omega = f \, ds$ be a rational differential on $C'$. We put $\varphi^*\omega = \varphi^*f \cdot d(\varphi^*s)$. This does not depend on $f$ and $s$. To see this, regard $k(C')$ as a subfield of $k(C)$. If $s \in k(C')$ is not constant and $g \in k(C')$, then $g$ is algebraic over $k(s)$. The minimal polynomial of $g$ gives $dg = h \, ds$ with $h \in k(C')$, and this is the same calculation on $C'$ and on $C$.
 
-::: lemma lem:cdiv-pullback-order (Order of a pullback)
+::: lemma lem:cdiv-pullback-order (Order of a pullback) {lean="none: Mathlib has no pullbacks of rational differentials along morphisms of curves, so this formula for the order has no statement there"}
 Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of curves. Let $p \in C$, $q = \varphi(p)$, and let $\omega \ne 0$ be a rational differential on $C'$. Then
 $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega + e_p - 1 . $$ {#eq:cdiv-pullback-order}
 :::
@@ -17,7 +17,7 @@ $$ \operatorname{ord}_p(\varphi^*\omega) = e_p \cdot \operatorname{ord}_q\omega 
 Let $s$ be a uniformizer at $q$ and $\omega = f \, ds$. Let $t$ be a uniformizer at $p$ and $e = e_p$. Then $\varphi^*s = ct^e + \dots$ with $c \ne 0$, and $d(\varphi^*s) = (ect^{e - 1} + \dots)dt$ by @lem:cdiv-uniformizer-differential. Since $e \ne 0$ in $k$, this differential has order $e - 1$. And $\operatorname{ord}_p\varphi^*f = e \operatorname{ord}_qf$ by @eq:cdiv-order-pullback.
 :::
 
-::: theorem thm:cdiv-hurwitz (Hurwitz formula)
+::: theorem thm:cdiv-hurwitz (Hurwitz formula) {lean="none: Mathlib has no ramification of morphisms of smooth projective curves and no degree of canonical divisors, so the Hurwitz formula has no statement there"}
 Let $\operatorname{char} k = 0$, and let $\varphi : C \to C'$ be a nonconstant morphism of degree $n$ of smooth projective curves. Then $\varphi$ is ramified at only finitely many points, and
 $$ 2g(C) - 2 = n \, (2g(C') - 2) + \sum_{p \in C}(e_p - 1) . $$ {#eq:cdiv-hurwitz}
 :::
