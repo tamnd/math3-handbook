@@ -1,7 +1,7 @@
 ---
 title: Đường cong eliptic và luật cộng
 source: content/N5-complex-analysis/13-elliptic/05-ell-curves.md
-source_hash: "248eeaec"
+source_hash: "7949fb31"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Với $g_2$ và $g_3$ thực, ta có thể vẽ các điểm thực. @fig:ell-cu
 Các điểm thực của hai đường cong eliptic. Trái: $y^2 = 4x^3 - 4x$ có các nghiệm $-1, 0, 1$, và các điểm thực của nó tạo thành một ô van và một nhánh. Phải: $y^2 = 4x^3 + 4x$ có một nghiệm thực, và các điểm thực của nó tạo thành một mảnh. Trong cả hai trường hợp, đường cong đối xứng qua $y \mapsto -y$.
 :::
 
-::: proposition prop:ell-torus-curve (Xuyến là một đường cong)
+::: proposition prop:ell-torus-curve (Xuyến là một đường cong) {lean="none: rests on thm:ell-zeros-poles"}
 Cho $E$ là đường cong eliptic với các bất biến $g_2, g_3$ của $\Lambda$. Ánh xạ
 $$ \Phi(z) = (\wp(z), \wp'(z)) \quad (z \notin \Lambda), \qquad \Phi(0) = O $$ {#eq:ell-phi}
 được xác định tốt trên $\mathbb{C}/\Lambda$ và là một song ánh từ $\mathbb{C}/\Lambda$ lên $E$.
@@ -47,7 +47,7 @@ Với một dàn chữ nhật có $\omega_1 > 0$ và $\omega_2 \in i\mathbb{R}$,
 
 Ánh xạ $\Phi$ chuyển phép cộng của xuyến sang đường cong. Định lý tiếp theo cho các tọa độ của $\Phi(z + w)$ theo các tọa độ của $\Phi(z)$ và $\Phi(w)$.
 
-::: theorem thm:ell-addition (Định lý cộng)
+::: theorem thm:ell-addition (Định lý cộng) {lean="none: the addition theorem of the Weierstrass function is not in Mathlib; the proof is long"}
 Với $z, w \in \mathbb{C}$ sao cho $z, w, z + w \notin \Lambda$ và $\wp(z) \ne \wp(w)$,
 $$ \wp(z + w) = -\wp(z) - \wp(w) + \frac14 \left( \frac{\wp'(z) - \wp'(w)}{\wp(z) - \wp(w)} \right)^2 . $$ {#eq:ell-addition}
 :::

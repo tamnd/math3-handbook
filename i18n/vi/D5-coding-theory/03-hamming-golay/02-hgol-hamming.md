@@ -1,7 +1,7 @@
 ---
 title: "Các mã Hamming"
 source: content/D5-coding-theory/03-hamming-golay/02-hgol-hamming.md
-source_hash: "d16e47dd"
+source_hash: "98cf5fac"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $r \ge 2$, và cho $H$ là một ma trận cỡ $r \times n$ có các cột 
 
 Định nghĩa còn để lại một lựa chọn: thứ tự của các cột và vectơ được lấy trong mỗi lớp. Một cách chọn khác hoán vị các vị trí và nhân chúng với các vô hướng khác không, nên nó cho một mã tương đương (@def:lcod-equivalent). Với $r = 1$, ma trận sẽ là $[\, a \,]$ với $n = 1$, và mã sẽ là $\{0\}$. Ta loại trường hợp này.
 
-::: theorem thm:hgol-hamming-perfect (Các mã Hamming là hoàn hảo)
+::: theorem thm:hgol-hamming-perfect (Các mã Hamming là hoàn hảo) {lean="none: the dimension, the distance and the ball count of a check matrix with one column for each projective point; the proof is long"}
 Cho $r \ge 2$ và $n = (q^r - 1)/(q - 1)$. Mã $\operatorname{Ham}(r, q)$ là một mã $[n, n - r, 3]_q$, và nó hoàn hảo với bán kính 1.
 :::
 

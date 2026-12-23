@@ -1,7 +1,7 @@
 ---
 title: Tích phân eliptic và trung bình cộng-nhân
 source: content/N5-complex-analysis/13-elliptic/06-ell-integrals.md
-source_hash: "267b5279"
+source_hash: "d2d7ada8"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ nên hai giới hạn bằng nhau, và số chữ số đúng xấp xỉ tăng g
 Trung bình cộng-nhân của $\sqrt2$ và $1$. Hàng $n$ cho thấy khoảng $[b_n, a_n]$. Độ dài các khoảng là $0.414$, $0.018$, $3.3 \cdot 10^{-5}$ và $1.2 \cdot 10^{-10}$, và hàng cuối là điểm $M(\sqrt 2, 1) = 1.19814023$.
 :::
 
-::: theorem thm:ell-agm-period (Gauss)
+::: theorem thm:ell-agm-period (Gauss) {lean="none: needs the substitution of Gauss in an elliptic integral and a limit under the integral; the proof is long"}
 Với $a \ge b > 0$,
 $$ \int_0^{\pi/2} \frac{d\varphi}{\sqrt{a^2 \cos^2 \varphi + b^2 \sin^2 \varphi}} = \int_0^{\infty} \frac{dt}{\sqrt{(t^2 + a^2)(t^2 + b^2)}} = \frac{\pi}{2 M(a, b)} . $$ {#eq:ell-agm-period}
 :::

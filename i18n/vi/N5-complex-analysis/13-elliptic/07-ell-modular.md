@@ -1,7 +1,7 @@
 ---
 title: Dàn sai khác phép co giãn và nhóm modula
 source: content/N5-complex-analysis/13-elliptic/07-ell-modular.md
-source_hash: "ebb61faf"
+source_hash: "5c1c4f8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \
 Công thức cho phần ảo suy ra từ $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ và $ad - bc = 1$. Vậy $g$ ánh xạ $\mathbb{H}$ vào chính nó, và theo @thm:conf-mobius-group tác động này tôn trọng tích. Các ma trận $\pm I$ tác động như ánh xạ đồng nhất. Hai phần tử đóng vai trò đặc biệt:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
-::: proposition prop:ell-similar-lattices (Các dàn đồng dạng)
+::: proposition prop:ell-similar-lattices (Các dàn đồng dạng) {lean="none: needs a change between the bases of two lattices with the sign of the determinant; the proof is long"}
 Với $\tau, \tau' \in \mathbb{H}$, các dàn $\Lambda_\tau$ và $\Lambda_{\tau'}$ đồng dạng khi và chỉ khi $\tau' = g\tau$ với một $g \in \mathrm{SL}_2(\mathbb{Z})$ nào đó.
 :::
 
@@ -77,7 +77,7 @@ Mẫu số khác $0$ theo @prop:ell-distinct-roots. Vậy $j(c\Lambda) = j(\Lamb
 
 Hai giá trị suy ra từ tính đối xứng. Dàn vuông thỏa $i \Lambda_i = \Lambda_i$, nên $G_6(i) = i^{-6} G_6(i) = -G_6(i)$, và $g_3 = 0$. Vậy $j(i) = 1728$. Với $\rho = e^{2\pi i/3}$, $\rho \Lambda_\rho = \Lambda_\rho$, nên $G_4(\rho) = \rho^{-4} G_4(\rho)$ với $\rho^{-4} = \rho^2 \ne 1$, và $g_2 = 0$. Vậy $j(\rho) = 0$.
 
-::: theorem thm:ell-uniformization (Mọi đường cong eliptic đều đến từ một dàn)
+::: theorem thm:ell-uniformization (Mọi đường cong eliptic đều đến từ một dàn) {lean="none: the surjectivity of the modular function j is not in Mathlib; the proof is long"}
 Hàm $j$ ánh xạ $\mathbb{H}$ lên $\mathbb{C}$, và $j(\tau) = j(\tau')$ khi và chỉ khi $\tau' = g\tau$ với một $g \in \mathrm{SL}_2(\mathbb{Z})$ nào đó. Với mọi $g_2, g_3 \in \mathbb{C}$ thỏa $g_2^3 - 27 g_3^2 \ne 0$, có một dàn với các bất biến $g_2$ và $g_3$.
 :::
 

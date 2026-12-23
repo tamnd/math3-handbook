@@ -60,7 +60,7 @@ The function `Simulate` sends $10^5$ random data words of 4 bits through the cha
 
 Longer repetition codes fail less often (@fig:chan-repetition).
 
-::: proposition prop:chan-repetition (Repetition drives the failure to 0)
+::: proposition prop:chan-repetition (Repetition drives the failure to 0) {lean="none: the bound for the binomial tail and its limit are not in the module; the proof is long"}
 Let $0 < p < 1/2$ and $n = 2m + 1$. The repetition code of length $n$ with majority vote fails with probability
 $$ P_n = \sum_{i=m+1}^{n} \binom{n}{i} p^i (1 - p)^{n - i} \le p \, \bigl(4p(1 - p)\bigr)^m , $$
 and $P_n \to 0$ as $m \to \infty$.

@@ -19,7 +19,7 @@ The **Kruskal-Wallis test** rejects $H_0$ for large $H$.
 
 For $k = 2$, $H$ is the square of the standardized rank sum, $\frac{(W - E W)^2}{\operatorname{Var} W}$. In general $H$ is a rank statistic, so its null law is the same for every continuous law, and a program can compute it by permuting the ranks. Its mean and its limit are simple.
 
-::: proposition prop:perm-kruskal-wallis-limit (The mean and the limit of $H$)
+::: proposition prop:perm-kruskal-wallis-limit (The mean and the limit of $H$) {lean="none: needs the central limit theorem for samples without replacement; Mathlib does not have it"}
 Under $H_0$, with no ties, $E H = k - 1$. As every $n_i \to \infty$, $H$ converges in distribution to the [[chi-squared-distribution|chi-squared law]] $\chi^2(k - 1)$.
 :::
 

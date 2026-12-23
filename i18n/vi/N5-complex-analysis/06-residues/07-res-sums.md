@@ -1,7 +1,7 @@
 ---
 title: Tổng của chuỗi
 source: content/N5-complex-analysis/06-residues/07-res-sums.md
-source_hash: "b54b1941"
+source_hash: "84e7a146"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Trên các cạnh thẳng đứng $z = \pm (N + \frac12) + iy$. Hàm côtang có
 
 ## Tổng của hàm hữu tỉ
 
-::: theorem thm:res-series-sum (Tính tổng bằng thặng dư)
+::: theorem thm:res-series-sum (Tính tổng bằng thặng dư) {lean="none: rests on thm:res-residue-theorem"}
 Cho $f = P/Q$ là một hàm hữu tỉ với $\deg Q \ge \deg P + 2$, và cho $a_1, \dots, a_k$ là các cực điểm của nó. Khi đó
 $$ \sum_{n \in \mathbb{Z}, \, n \ne a_j} f(n) = -\sum_{j=1}^{k} \operatorname{Res}\big( \pi \cot(\pi z) f(z), a_j \big) , $$ {#eq:res-series-sum}
 trong đó tổng ở vế trái chạy trên các số nguyên không phải là cực điểm của $f$, và hội tụ tuyệt đối.

@@ -1,7 +1,7 @@
 ---
 title: "Mô hình chuẩn với kỳ vọng và phương sai chưa biết"
 source: content/P2-statistics/07-bayesian-inference/08-conj-normal-gamma.md
-source_hash: "c684d5ed"
+source_hash: "7946efa5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Trong thực tế, hiếm khi ta biết phương sai của dữ liệu chuẩn. 
 Ta nói $(\mu, \tau)$ có phân phối chuẩn-gamma $\operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$, với $\kappa_0, a_0, b_0 > 0$, nếu $\tau \sim \operatorname{Gamma}(a_0, b_0)$ và, khi biết $\tau$, $\mu \sim \operatorname{N}(\mu_0, \frac{1}{\kappa_0 \tau})$. Như vậy phương sai tiên nghiệm của $\mu$ là một bội của phương sai của dữ liệu: $\kappa_0$ đóng vai trò số quan sát trước đó đứng sau $\mu_0$. Mật độ đồng thời là
 $$ \pi(\mu, \tau) \propto \tau^{a_0 - 1} e^{-b_0 \tau} \cdot \tau^{1/2} \exp\Big( -\frac{\kappa_0 \tau (\mu - \mu_0)^2}{2} \Big) . $$
 
-::: theorem thm:conj-normal-gamma (Hậu nghiệm chuẩn-gamma)
+::: theorem thm:conj-normal-gamma (Hậu nghiệm chuẩn-gamma) {lean="none: needs a posterior law in two variables and the Student law as a mixture of normal laws; the proof is long"}
 Cho $(\mu, \tau) \sim \operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$, và cho $X_1, \dots, X_n$ độc lập có phân phối $\operatorname{N}(\mu, \frac1\tau)$ khi biết $(\mu, \tau)$. Đặt $q = \sum_i (x_i - \bar x)^2$. Khi đó:
 
 1. Khi biết dữ liệu, $(\mu, \tau) \sim \operatorname{NG}(\mu_n, \kappa_n, a_n, b_n)$ với
@@ -69,7 +69,7 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 
 Lấy tiên nghiệm phi chính quy $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, phẳng theo $\mu$ và theo $\ln \sigma$. Theo $\tau$, nó là $\pi(\mu, \tau) \propto \frac1\tau$, vì $d\sigma^2 = \tau^{-2} d\tau$ về giá trị tuyệt đối.
 
-::: corollary cor:conj-flat-t (Khoảng tin cậy Bayes là khoảng $t$)
+::: corollary cor:conj-flat-t (Khoảng tin cậy Bayes là khoảng $t$) {lean="none: rests on thm:conj-normal-gamma"}
 Với tiên nghiệm $\pi(\mu, \tau) \propto \frac1\tau$ và $n \ge 2$, khi biết dữ liệu,
 $$ \frac{\mu - \bar x}{s / \sqrt n} \sim t(n - 1) , \qquad s^2 = \frac{q}{n - 1} . $$
 Vậy khoảng tin cậy Bayes đuôi bằng nhau $1 - \alpha$ cho $\mu$ là $\bar x \pm t_{n-1, \alpha/2} \frac{s}{\sqrt n}$, khoảng $t$ của @thm:cint-t-interval.

@@ -6,7 +6,7 @@ N1 integrated rational functions with partial fractions (@thm:partial-fractions)
 
 ## The decomposition
 
-::: corollary cor:laur-partial-fractions (Partial fractions)
+::: corollary cor:laur-partial-fractions (Partial fractions) {lean="none: Mathlib has only the algebraic form for coprime factors; the step to the principal parts at the zeros is long"}
 Let $P$ and $Q$ be polynomials without common zeros, with $Q$ not constant. Let $a_1, \dots, a_k$ be the distinct zeros of $Q$, with orders $m_1, \dots, m_k$. Then there are a polynomial $S$ and numbers $A_{jn}$ with
 $$ \frac{P(z)}{Q(z)} = S(z) + \sum_{j = 1}^{k} \sum_{n = 1}^{m_j} \frac{A_{jn}}{(z - a_j)^n} . $$ {#eq:laur-partial-fractions}
 Here $S$ is the quotient in the division of $P$ by $Q$, and $\sum_n A_{jn} (z - a_j)^{-n}$ is the principal part of $P/Q$ at $a_j$. The decomposition is unique.

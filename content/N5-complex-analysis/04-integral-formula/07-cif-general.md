@@ -12,7 +12,7 @@ Recall from @eq:cint-cycle that a cycle $\Gamma$ is a formal sum of closed piece
 The region $U$ is the disc $|z| < 2.5$ (dashed) without two closed discs of radius $0.3$, drawn in grey. The cycle $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ runs counterclockwise along the large circle and clockwise along the two small ones. Its index is $1$ on the shaded set and $0$ inside the small circles and outside the large one, so it is $0$ at each point off $U$.
 :::
 
-::: theorem thm:cif-general-formula (Cauchy's theorem and formula for cycles)
+::: theorem thm:cif-general-formula (Cauchy's theorem and formula for cycles) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the formula of Cauchy"}
 Let $U$ be open, and let $\Gamma$ be a cycle in $U$ with $n(\Gamma, a) = 0$ for each $a \notin U$. Then for each $f$ holomorphic on $U$,
 $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta \quad (z \in U \setminus \Gamma^*), \qquad \oint_\Gamma f(\zeta) \, d\zeta = 0 . $$ {#eq:cif-general}
 :::

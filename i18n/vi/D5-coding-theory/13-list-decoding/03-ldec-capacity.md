@@ -1,14 +1,14 @@
 ---
 title: "Dung lượng giải mã danh sách"
 source: content/D5-coding-theory/13-list-decoding/03-ldec-capacity.md
-source_hash: "d01dc9ae"
+source_hash: "080c3ef1"
 translator: agent
 reviewed_by: ""
 ---
 
 Cận Johnson đúng cho mọi mã có một khoảng cách cho trước, và có những mã làm tốt hơn nhiều. Tỉ lệ $\rho$ lớn nhất mà với nó một mã có tốc độ $R$ vẫn có thể có các danh sách ngắn là bao nhiêu?
 
-::: theorem thm:ldec-capacity (Mã ngẫu nhiên có danh sách ngắn)
+::: theorem thm:ldec-capacity (Mã ngẫu nhiên có danh sách ngắn) {lean="none: rests on thm:chan-ball-entropy"}
 Cho $A$ có $q \ge 2$ chữ cái, cho $0 < \rho < \theta$ và $0 < \varepsilon < 1 - h_q(\rho)$. Đặt $L = \lceil 1/\varepsilon \rceil$ và $M = \lceil q^{(1 - h_q(\rho) - \varepsilon)n} \rceil$. Chọn các từ $X_1, \dots, X_M \in A^n$ một cách độc lập, mỗi từ có phân phối đều trên $A^n$. Với xác suất ít nhất $1 - 2q^{-\varepsilon n}$, mỗi quả cầu bán kính $\lfloor \rho n \rfloor$ chứa $X_i$ với nhiều nhất $L$ chỉ số $i$. Trong trường hợp này, $\{X_1, \dots, X_M\}$ là một mã giải mã được theo danh sách $(\rho, L)$ có ít nhất $M/L$ từ.
 :::
 
@@ -22,7 +22,7 @@ Bây giờ giả sử khẳng định đó đúng. Tập $C = \{X_1, \dots, X_M\
 
 Vậy với $n$ lớn, hầu hết mọi cách chọn đều cho một mã có tốc độ ít nhất $1 - h_q(\rho) - \varepsilon - (\log_q L)/n$. Ta không nhận được một mã tường minh. Mệnh đề tiếp theo nói rằng không thể có tốc độ cao hơn.
 
-::: proposition prop:ldec-capacity-converse (Trên dung lượng, có những danh sách dài)
+::: proposition prop:ldec-capacity-converse (Trên dung lượng, có những danh sách dài) {lean="none: rests on thm:chan-ball-entropy"}
 Cho $0 < \rho < \theta$ và $0 < \varepsilon \le h_q(\rho)$. Có một số $n_0$ sao cho điều sau đúng với $n \ge n_0$. Nếu $C \subseteq A^n$ có ít nhất $q^{(1 - h_q(\rho) + \varepsilon)n}$ từ thì có một quả cầu bán kính $\lfloor \rho n \rfloor$ chứa ít nhất $q^{\varepsilon n/2}$ từ mã.
 :::
 

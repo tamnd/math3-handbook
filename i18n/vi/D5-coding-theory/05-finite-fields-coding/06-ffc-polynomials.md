@@ -1,7 +1,7 @@
 ---
 title: "Đa thức trong thực hành"
 source: content/D5-coding-theory/05-finite-fields-coding/06-ffc-polynomials.md
-source_hash: "a25e3d1b"
+source_hash: "9d782723"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ r_{i-1} = Q_i r_i + r_{i+1} , \qquad s_{i+1} = s_{i-1} - Q_i s_i , \qquad t_{
 6. | trả về các hàng
 :::
 
-::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid)
+::: proposition prop:ffc-euclid-degrees (Các bậc trong thuật toán Euclid) {lean="none: an invariant of the steps of the extended Euclidean algorithm for the degrees of the cofactors; Mathlib has no such statement"}
 Cho $b \ne 0$. Khi đó $r_i = s_i a + t_i b$ với $0 \le i \le h + 1$. Nếu thêm $a \ne 0$ và $\deg a \ge \deg b$ thì
 $$ \deg t_i + \deg r_{i-1} = \deg a \qquad \text{với } 1 \le i \le h + 1 . $$
 :::

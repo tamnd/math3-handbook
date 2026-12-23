@@ -27,7 +27,7 @@ All three codes are linear. Puncturing at position $n + 1$ undoes the extension.
 The $[7, 4, 3]$ code with a generator matrix in systematic form, and the three operations. Extending adds the column that makes each row sum 0. Puncturing at position 7 deletes a column. Shortening at position 1 deletes the first column and the only row with a 1 there. Deleted cells are gray.
 :::
 
-::: proposition prop:hgol-modify (Parameters of the new codes)
+::: proposition prop:hgol-modify (Parameters of the new codes) {lean="none: the parameters of three new codes with several cases for the dimension and the distance; the proof is long"}
 Let $C$ be an $[n, k, d]_q$ code with $k \ge 1$, and let $1 \le i \le n$.
 
 1. The extended code is an $[n + 1, k, \widehat{d}\,]_q$ code with $\widehat{d} = d$ or $\widehat{d} = d + 1$.

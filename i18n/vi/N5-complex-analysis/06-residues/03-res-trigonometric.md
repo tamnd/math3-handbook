@@ -1,7 +1,7 @@
 ---
 title: Tích phân lượng giác
 source: content/N5-complex-analysis/06-residues/03-res-trigonometric.md
-source_hash: "f8d04e7e"
+source_hash: "c818646c"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một tích phân trên một chu kỳ đầy đủ của một hàm hữu tỉ theo $\cos \theta$ và $\sin \theta$ thực chất là một tích phân chu tuyến trên đường tròn đơn vị. Trên đường tròn $z = e^{i\theta}$,
 $$ \cos \theta = \frac12 \Big( z + \frac1z \Big) , \qquad \sin \theta = \frac{1}{2i} \Big( z - \frac1z \Big) , \qquad d\theta = \frac{dz}{iz} . $$ {#eq:res-circle-substitution}
 
-::: proposition prop:res-trigonometric (Tích phân lượng giác)
+::: proposition prop:res-trigonometric (Tích phân lượng giác) {lean="none: rests on thm:res-residue-theorem"}
 Cho $R(x, y)$ là một hàm hữu tỉ hai biến không có cực điểm trên đường tròn $x^2 + y^2 = 1$. Đặt
 $$ F(z) = \frac1z R\Big( \frac12 \Big( z + \frac1z \Big), \frac{1}{2i} \Big( z - \frac1z \Big) \Big) . $$
 Khi đó

@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Harnack
 source: content/N5-complex-analysis/08-harmonic/05-harm-harnack.md
-source_hash: "0a4a6324"
+source_hash: "0b1df593"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Có một chứng minh thứ hai. Trên $\mathbb{C}$, $u = \operatorname{Re} f$ 
 
 Bất đẳng thức Harnack kiểm soát các dãy tăng của hàm điều hòa.
 
-::: theorem thm:harm-harnack-principle (Nguyên lý Harnack)
+::: theorem thm:harm-harnack-principle (Nguyên lý Harnack) {lean="none: Mathlib has no theorem on locally uniform limits of harmonic functions; the proof is long"}
 Cho $U$ là một miền và $u_1 \le u_2 \le \cdots$ là các hàm điều hòa trên $U$. Khi đó hoặc $u_n \to \infty$ đều địa phương trên $U$, hoặc $u_n$ hội tụ đều địa phương trên $U$ tới một hàm điều hòa.
 :::
 

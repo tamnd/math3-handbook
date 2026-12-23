@@ -25,7 +25,7 @@ An exhaustion catches every compact set. If $K \subseteq U$ is compact, then the
 
 ## The metric
 
-::: proposition prop:rmt-metric (The metric of locally uniform convergence)
+::: proposition prop:rmt-metric (The metric of locally uniform convergence) {lean="none: needs the comparison of the metric of an exhaustion with locally uniform convergence; the proof is long"}
 Let $(K_n)$ be an exhaustion of $U$. For $f, g \in C(U)$ put
 $$ \rho(f, g) = \sum_{n = 1}^{\infty} 2^{-n} \min \big( 1, \lVert f - g \rVert_{K_n} \big) . $$ {#eq:rmt-metric}
 Then $\rho$ is a metric on $C(U)$, and $\rho(f_k, f) \to 0$ exactly when $f_k \to f$ locally uniformly on $U$.

@@ -1,7 +1,7 @@
 ---
 title: Bài toán Dirichlet trong đĩa
 source: content/N5-complex-analysis/08-harmonic/04-harm-dirichlet.md
-source_hash: "e95075a5"
+source_hash: "604a0845"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Tích phân Poisson của một hàm liên tục trên đường tròn là hàm 
 
 ## Sự tồn tại trong đĩa
 
-::: theorem thm:harm-dirichlet-disc (Nghiệm của bài toán Dirichlet trong đĩa)
+::: theorem thm:harm-dirichlet-disc (Nghiệm của bài toán Dirichlet trong đĩa) {lean="none: Mathlib does not have the limit of the Poisson integral at the boundary; the proof is long"}
 Cho $g$ liên tục trên $\mathbb{R}$ với chu kỳ $2\pi$. Đặt $u = P[g]$ trên $\mathbb{D}$ và $u(e^{i\theta}) = g(\theta)$ trên đường tròn. Khi đó $u$ điều hòa trên $\mathbb{D}$ và liên tục trên $\bar{\mathbb{D}}$. Nó là nghiệm duy nhất của bài toán Dirichlet cho $\mathbb{D}$ với các giá trị biên này.
 :::
 

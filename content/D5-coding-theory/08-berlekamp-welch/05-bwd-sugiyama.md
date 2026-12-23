@@ -4,7 +4,7 @@ title: The Euclidean algorithm of Sugiyama
 
 Euclid's algorithm on $a$ and $b$ produces small polynomials $r_i$ and $t_i$ with $r_i \equiv t_i b \pmod a$ (@prop:ffc-euclid-degrees). For $a = x^{2t}$ and $b = S$ this is a solution of the key equation, once the degrees are small enough.
 
-::: proposition prop:bwd-sugiyama-unique (All solutions of the key equation)
+::: proposition prop:bwd-sugiyama-unique (All solutions of the key equation) {lean="none: rests on thm:bwd-key-equation"}
 Let $w \le t$. The solutions of the key equation @eq:bwd-key are the pairs
 $$ (A, B) = (h\Lambda, h\Omega) , \qquad h \in \mathbb{F}_q[x] , \quad h \ne 0 , \quad \deg h \le t - w . $$
 So the solutions with the least $\deg A$ are the constant multiples of $(\Lambda, \Omega)$.
@@ -14,7 +14,7 @@ So the solutions with the least $\deg A$ are the constant multiples of $(\Lambda
 These pairs are solutions, since $\deg(h\Lambda) \le t$ and $\deg(h\Omega) < t$. Conversely let $(A, B)$ be a solution. Then $A\Omega \equiv A \Lambda S \equiv \Lambda B \pmod{x^{2t}}$. Both $A\Omega$ and $\Lambda B$ have degree less than $t + w \le 2t$, so $A\Omega = \Lambda B$. By @thm:bwd-key-equation $\Lambda$ and $\Omega$ are coprime, so $\Lambda$ divides $A$. Write $A = h\Lambda$. Then $B = h\Omega$, and $\deg h = \deg A - w \le t - w$.
 :::
 
-::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa and Namekawa)
+::: theorem thm:bwd-sugiyama (Sugiyama, Kasahara, Hirasawa and Namekawa) {lean="none: rests on prop:ffc-euclid-degrees"}
 Let $w \le t$ and $S \ne 0$. Run Euclid's algorithm @eq:ffc-euclid on $r_0 = x^{2t}$ and $r_1 = S$, and stop at the first index $i$ with $\deg r_i < t$. Then $t_i = h\Lambda$ and $r_i = h\Omega$ with a constant $h \ne 0$.
 :::
 

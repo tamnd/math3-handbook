@@ -69,7 +69,7 @@ A word over $\mathbb{F}_2$ of length 15 (top) and its transform over $\mathbb{F}
 
 The transform also measures the weight. Continue $V$ to a periodic sequence with $V_{j+n} = V_j$ for all integers $j$. Its linear complexity is the least $L \ge 0$ for which constants $c_1, \dots, c_L \in F$ exist with $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ for all integers $j$.
 
-::: proposition prop:ffc-blahut (Blahut's theorem)
+::: proposition prop:ffc-blahut (Blahut's theorem) {lean="none: needs the theory of the shortest register of a periodic sequence, which the module does not have; the proof is long"}
 Let $V$ be the transform of $v \in F^n$. The weight $\operatorname{wt}(v)$ is the linear complexity of the periodic sequence $V$.
 :::
 

@@ -16,7 +16,7 @@ These facts leave three unknown numbers. By the MacWilliams identity, $A_{12}$, 
 The number of words of each weight $i \le 55$ that the code of a projective plane of order 10 would have, with a logarithmic scale. No such plane exists, so the code does not exist either. The weight 19 gave the contradiction.
 :::
 
-::: proposition prop:asm-lam (Lam, Thiel and Swiercz)
+::: proposition prop:asm-lam (Lam, Thiel and Swiercz) {lean="none: a computer search of many hours by Lam, Thiel and Swiercz; there is no proof in Lean"}
 There is no Steiner system $S(2, 11, 111)$. So there is no projective plane of order 10.
 :::
 

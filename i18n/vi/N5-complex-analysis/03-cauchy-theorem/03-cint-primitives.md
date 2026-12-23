@@ -1,7 +1,7 @@
 ---
 title: Nguyên hàm
 source: content/N5-complex-analysis/03-cauchy-theorem/03-cint-primitives.md
-source_hash: "959beeaa"
+source_hash: "5f8a5d57"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ theo ước lượng theo độ dài trên đoạn thẳng có độ dài $|h|$.
 ::: lean lem:cint-derivative-integral
 :::
 
-::: theorem thm:cint-primitive-exists (Sự tồn tại của nguyên hàm)
+::: theorem thm:cint-primitive-exists (Sự tồn tại của nguyên hàm) {lean="none: needs a primitive defined by integrals along polygons in a region; Mathlib has primitives only on discs"}
 Cho $U$ là một miền, và cho $f \colon U \to \mathbb{C}$ liên tục. Các điều sau tương đương.
 
 1. Hàm $f$ có một nguyên hàm trên $U$.

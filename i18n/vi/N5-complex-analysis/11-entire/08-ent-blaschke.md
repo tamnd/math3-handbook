@@ -1,7 +1,7 @@
 ---
 title: Tích Blaschke
 source: content/N5-complex-analysis/11-entire/08-ent-blaschke.md
-source_hash: "472e94ca"
+source_hash: "3cdc478a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Các đường mức $|B| = 0.05$, $0.15$, $0.4$ và $0.8$ của tích Blaschke 
 
 Các tích Blaschke hữu hạn là các hàm duy nhất thuộc loại này.
 
-::: corollary cor:ent-finite-blaschke (Ánh xạ của đĩa có môđun 1 trên đường tròn)
+::: corollary cor:ent-finite-blaschke (Ánh xạ của đĩa có môđun 1 trên đường tròn) {lean="none: needs a product over the zeros in the disc and a count of the solutions; the proof is long"}
 Cho $f$ liên tục trên $\bar{\mathbb{D}}$, chỉnh hình trên $\mathbb{D}$, và $|f(z)| = 1$ với $|z| = 1$. Khi đó $f$ là một hằng số có môđun $1$ hoặc là một tích Blaschke hữu hạn. Một tích Blaschke hữu hạn bậc $n$ nhận mỗi giá trị $w \in \mathbb{D}$ đúng $n$ lần trong $\mathbb{D}$, đếm theo cấp.
 :::
 
@@ -47,7 +47,7 @@ Vậy các tích Blaschke hữu hạn là các ánh xạ từ $\mathbb{D}$ lên 
 
 Một hàm chỉnh hình bị chặn trên $\mathbb{D}$ có thể có vô hạn không điểm, nhưng chúng không thể tiến tới đường tròn quá chậm. Công thức Jensen cho điều kiện chính xác.
 
-::: theorem thm:ent-blaschke-condition (Điều kiện Blaschke)
+::: theorem thm:ent-blaschke-condition (Điều kiện Blaschke) {lean="none: infinite Blaschke products are not in Mathlib; the proof is long"}
 1. Cho $f$ chỉnh hình và bị chặn trên $\mathbb{D}$, không đồng nhất bằng $0$, và cho $a_1, a_2, \dots$ là các không điểm của nó, lặp lại theo cấp của chúng. Khi đó $\sum_n (1 - |a_n|) < \infty$.
 2. Cho $a_n \in \mathbb{D} \setminus \{0\}$ với $\sum_n (1 - |a_n|) < \infty$. Khi đó tích @eq:ent-blaschke-infinite hội tụ đều địa phương trên $\mathbb{D}$. Các không điểm của nó là $0$, với cấp $m$, và các $a_n$, và $|B| < 1$ trên $\mathbb{D}$.
 :::

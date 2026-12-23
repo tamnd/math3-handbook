@@ -63,7 +63,7 @@ When the positions pass from $n - 1$ to 0, we also call it a cyclic burst (@fig:
 A word of length 15 with nonzero letters at the positions 13, 14 and 2. It is a burst of length 5, on the positions 13, 14, 0, 1, 2. The binary code with $g = 1 + x + x^4$ detects every burst of length at most 4.
 :::
 
-::: proposition prop:cycc-burst (Cyclic codes detect bursts)
+::: proposition prop:cycc-burst (Cyclic codes detect bursts) {lean="none: needs the cyclic shifts that move a burst to the front together with the degree of the generator polynomial; the proof is long"}
 Let $C$ be a cyclic $[n, k]_q$ code. No nonzero codeword is a burst of length at most $n - k$. So $C$ detects every burst of errors of length at most $n - k$. If $1 \le k < n$, some codeword is a burst of length $n - k + 1$.
 :::
 

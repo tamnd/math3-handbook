@@ -1,7 +1,7 @@
 ---
 title: Tích phân Fresnel
 source: content/N5-complex-analysis/06-residues/08-res-fresnel.md
-source_hash: "0fe019cd"
+source_hash: "5bdfb706"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $R > 0$. Chu tuyến hình quạt chạy dọc $[0, R]$, rồi dọc cung $A
 Chu tuyến hình quạt với $R = 2$: đoạn $[0, R]$, cung từ $R$ tới $R e^{i\pi/4}$ và tia quay về $0$. Trên cung $|e^{-z^2}| = e^{-R^2 \cos 2\theta}$, bằng $e^{-4} \approx 0.018$ tại $\theta = 0$ và tăng lên $1$ tại $\theta = \frac{\pi}{4}$. Trên tia, $e^{-z^2}$ có môđun $1$.
 :::
 
-::: proposition prop:res-fresnel (Các tích phân Fresnel)
+::: proposition prop:res-fresnel (Các tích phân Fresnel) {lean="none: the Fresnel integrals are not in Mathlib; the proof is long"}
 $$ \int_0^\infty \cos(x^2) \, dx = \int_0^\infty \sin(x^2) \, dx = \frac12 \sqrt{\frac{\pi}{2}} = \sqrt{\frac{\pi}{8}} \approx 0.6267 . $$
 :::
 

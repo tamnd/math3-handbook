@@ -1,7 +1,7 @@
 ---
 title: Hàm hữu tỉ trên đường thẳng
 source: content/N5-complex-analysis/06-residues/04-res-rational.md
-source_hash: "951834fb"
+source_hash: "dc3073ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Với $f(z) = \frac{1}{1 + z^4}$, cận $\frac{\pi R}{R^4 - 1}$ của @prop:res-
 
 ## Hàm hữu tỉ
 
-::: proposition prop:res-rational (Tích phân của hàm hữu tỉ)
+::: proposition prop:res-rational (Tích phân của hàm hữu tỉ) {lean="none: rests on thm:res-residue-theorem"}
 Cho $P$ và $Q$ là các đa thức với $\deg Q \ge \deg P + 2$, và giả sử $Q$ không có không điểm thực. Khi đó
 $$ \int_{-\infty}^{\infty} \frac{P(x)}{Q(x)} \, dx = 2\pi i \sum_{\operatorname{Im} a > 0} \operatorname{Res}\Big( \frac{P}{Q}, a \Big) , $$ {#eq:res-rational}
 trong đó tổng chạy trên các không điểm của $Q$ trong nửa mặt phẳng trên.

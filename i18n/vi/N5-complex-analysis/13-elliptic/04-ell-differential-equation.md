@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân
 source: content/N5-complex-analysis/13-elliptic/04-ell-differential-equation.md
-source_hash: "f44c7614"
+source_hash: "7ae3a417"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Với một dàn có $\bar\Lambda = \Lambda$, chẳng hạn một dàn chữ nh�
 
 ## Mọi hàm eliptic đều đến từ ℘
 
-::: theorem thm:ell-rational-in-wp (Các hàm eliptic là hữu tỉ theo ℘ và ℘′)
+::: theorem thm:ell-rational-in-wp (Các hàm eliptic là hữu tỉ theo ℘ và ℘′) {lean="none: needs the zeros and poles of the Weierstrass function with their orders; the proof is long"}
 Mọi hàm eliptic $f$ đối với $\Lambda$ viết được thành
 $$ f = R_1(\wp) + \wp' \, R_2(\wp) $$ {#eq:ell-rational-in-wp}
 với các hàm hữu tỉ $R_1$ và $R_2$. Nếu $f$ chẵn, thì $f = R_1(\wp)$.

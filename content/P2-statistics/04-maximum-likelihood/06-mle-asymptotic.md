@@ -16,7 +16,7 @@ The sample mean of a law with the variance $\sigma^2$ is asymptotically normal w
 
 ## The theorem
 
-::: theorem thm:mle-asymptotic-normal (Asymptotic normality of the MLE)
+::: theorem thm:mle-asymptotic-normal (Asymptotic normality of the MLE) {lean="none: Mathlib has no asymptotic theory of the likelihood; the proof is long"}
 Assume the regularity conditions of @sec:mle-information, with $0 < I(\theta_0) < \infty$. Assume also that the third derivative $\frac{\partial^3}{\partial\theta^3} \ln f(x; \theta)$ exists, and that there are $\delta > 0$ and a function $K$ with $E_{\theta_0} K(X) < \infty$ and
 $$ \Big| \frac{\partial^3}{\partial\theta^3} \ln f(x; \theta) \Big| \le K(x) \qquad \text{for all } x \text{ and all } |\theta - \theta_0| < \delta . $$
 Let $\hat\theta_n$ be estimators with $\hat\theta_n \to \theta_0$ in probability and $P_{\theta_0}(S_n(\hat\theta_n) = 0) \to 1$. Then

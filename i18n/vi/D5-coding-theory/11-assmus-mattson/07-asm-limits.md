@@ -1,7 +1,7 @@
 ---
 title: "Mã và sự tồn tại của thiết kế"
 source: content/D5-coding-theory/11-assmus-mattson/07-asm-limits.md
-source_hash: "6e17b82a"
+source_hash: "4de34f8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các sự kiện này còn để lại ba số chưa biết. Theo đồng nhất
 Số từ có mỗi trọng số $i \le 55$ mà mã của một mặt phẳng xạ ảnh cấp 10 sẽ có, theo thang lôgarit. Không có mặt phẳng như vậy, nên mã đó cũng không tồn tại. Trọng số 19 dẫn đến mâu thuẫn.
 :::
 
-::: proposition prop:asm-lam (Lam, Thiel và Swiercz)
+::: proposition prop:asm-lam (Lam, Thiel và Swiercz) {lean="none: a computer search of many hours by Lam, Thiel and Swiercz; there is no proof in Lean"}
 Không có hệ Steiner $S(2, 11, 111)$. Vậy không có mặt phẳng xạ ảnh cấp 10.
 :::
 

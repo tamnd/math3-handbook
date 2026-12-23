@@ -1,7 +1,7 @@
 ---
 title: "Hội chứng và phương trình khóa"
 source: content/D5-coding-theory/08-berlekamp-welch/03-bwd-syndromes.md
-source_hash: "fd927b5d"
+source_hash: "311ef740"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Nó có bậc nhỏ hơn $w$, và $\Omega = 0$ khi $w = 0$. Các hội chứng l
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
 :::
 
-::: theorem thm:bwd-key-equation (Phương trình khóa được thỏa mãn)
+::: theorem thm:bwd-key-equation (Phương trình khóa được thỏa mãn) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}
 Với mọi lỗi $e$, ta có $\Lambda S \equiv \Omega \pmod{x^{2t}}$ và $\gcd(\Lambda, \Omega) = 1$. Nếu $w \le t$ thì $(\Lambda, \Omega)$ là một nghiệm của phương trình khóa.
 :::
 

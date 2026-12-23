@@ -6,7 +6,7 @@ The general form of Cauchy's theorem (@thm:cint-general) says that the integral 
 
 ## The theorem
 
-::: theorem thm:res-residue-theorem (The residue theorem)
+::: theorem thm:res-residue-theorem (The residue theorem) {lean="none: Mathlib has no residue theorem for cycles"}
 Let $U \subseteq \mathbb{C}$ be open, let $S = \{a_1, \dots, a_k\}$ be a finite subset of $U$, and let $f$ be holomorphic on $U \setminus S$. Let $\Gamma$ be a cycle in $U \setminus S$ with $n(\Gamma, w) = 0$ for each $w \notin U$. Then
 $$ \oint_\Gamma f(z) \, dz = 2\pi i \sum_{j=1}^{k} n(\Gamma, a_j) \operatorname{Res}(f, a_j) . $$ {#eq:res-residue-theorem}
 :::
@@ -30,7 +30,7 @@ The integral formula of Chapter 4 is a special case. If $f$ is holomorphic on $U
 
 ## Residues on the sphere
 
-::: theorem thm:res-sphere-sum (The sum of all residues)
+::: theorem thm:res-sphere-sum (The sum of all residues) {lean="none: rests on thm:res-residue-theorem"}
 Let $f$ be holomorphic on $\mathbb{C}$ except at the points $a_1, \dots, a_k$. Then
 $$ \sum_{j=1}^{k} \operatorname{Res}(f, a_j) + \operatorname{Res}(f, \infty) = 0 . $$ {#eq:res-sphere-sum}
 :::

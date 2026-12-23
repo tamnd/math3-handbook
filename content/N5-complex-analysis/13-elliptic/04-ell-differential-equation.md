@@ -55,7 +55,7 @@ For a lattice with $\bar\Lambda = \Lambda$, such as a rectangular lattice $\math
 
 ## Every elliptic function comes from ℘
 
-::: theorem thm:ell-rational-in-wp (Elliptic functions are rational in ℘ and ℘′)
+::: theorem thm:ell-rational-in-wp (Elliptic functions are rational in ℘ and ℘′) {lean="none: needs the zeros and poles of the Weierstrass function with their orders; the proof is long"}
 Every elliptic function $f$ for $\Lambda$ can be written as
 $$ f = R_1(\wp) + \wp' \, R_2(\wp) $$ {#eq:ell-rational-in-wp}
 with rational functions $R_1$ and $R_2$. If $f$ is even, then $f = R_1(\wp)$.

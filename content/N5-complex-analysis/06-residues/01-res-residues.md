@@ -53,7 +53,7 @@ Let $g(z) = \pi \cos \pi z$ and $h(z) = \sin \pi z$. The zeros of $h$ are the in
 
 ## Poles of higher order
 
-::: proposition prop:res-higher-pole (Residues at poles of order $m$)
+::: proposition prop:res-higher-pole (Residues at poles of order $m$) {lean="none: needs the iterated derivatives of a removable extension and the limit of these derivatives; the proof is long"}
 If $f$ has a pole of order $m$ at $a$, then
 $$ \operatorname{Res}(f, a) = \frac{1}{(m - 1)!} \lim_{z \to a} \frac{d^{m-1}}{dz^{m-1}} \big( (z - a)^m f(z) \big) . $$ {#eq:res-higher-pole}
 :::

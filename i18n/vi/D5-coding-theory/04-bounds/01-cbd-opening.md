@@ -1,7 +1,7 @@
 ---
 title: "Một mã có thể lớn đến đâu"
 source: content/D5-coding-theory/04-bounds/01-cbd-opening.md
-source_hash: "68eaea7a"
+source_hash: "ab4f2907"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với $n = 7$, mã có 16 từ là mã Hamming của A1. Với $n = 8$, đồ th
 
 Tìm kiếm trên các tập con của $2^n$ từ là vô vọng khi $n$ lớn. Ngay cả bảng với $q = 2$ cũng sớm có những ô trống. Vì vậy ta đi tìm các cận. Ba phép đổi độ dài đơn giản sau đây rất có ích.
 
-::: lemma lem:cbd-change-length (Đổi độ dài)
+::: lemma lem:cbd-change-length (Đổi độ dài) {lean="none: several inequalities from shortened and punctured codes with case splits; the proof is long"}
 Cho $q \ge 2$ và $n \ge 2$.
 
 1. Nếu $2 \le d \le n$ thì $A_q(n, d) \le A_q(n - 1, d - 1)$.

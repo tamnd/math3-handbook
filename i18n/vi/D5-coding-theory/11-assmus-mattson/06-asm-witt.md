@@ -1,14 +1,14 @@
 ---
 title: "Các thiết kế Witt và nhóm của chúng"
 source: content/D5-coding-theory/11-assmus-mattson/06-asm-witt.md
-source_hash: "8ff62a15"
+source_hash: "1a401d4b"
 translator: agent
 reviewed_by: ""
 ---
 
 Hai thiết kế có cùng tham số có thể khác nhau nhiều hơn là chỉ ở tên của các điểm. Một đẳng cấu giữa hai thiết kế là một song ánh giữa hai tập điểm, biến tập các khối của thiết kế thứ nhất thành tập các khối của thiết kế thứ hai. Một tự đẳng cấu là một đẳng cấu từ một thiết kế vào chính nó.
 
-::: theorem thm:asm-witt (Tính duy nhất của các thiết kế Witt)
+::: theorem thm:asm-witt (Tính duy nhất của các thiết kế Witt) {lean="none: the uniqueness of the Witt designs is not in Mathlib; the proof is long"}
 Hai hệ Steiner $S(5, 8, 24)$ bất kỳ đều đẳng cấu, và hai hệ Steiner $S(5, 6, 12)$ bất kỳ cũng vậy. Điều tương tự đúng với $S(4, 7, 23)$ và với $S(4, 5, 11)$.
 :::
 

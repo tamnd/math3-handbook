@@ -1,14 +1,14 @@
 ---
 title: Các miền đơn liên
 source: content/N5-complex-analysis/10-riemann-mapping/06-rmt-simply-connected.md
-source_hash: "79808c8c"
+source_hash: "4b600382"
 translator: agent
 reviewed_by: ""
 ---
 
 Chương 3 định nghĩa miền đơn liên qua đồng luân: mọi đường cong đóng đều có thể co về một điểm (@def:cint-simply-connected). Những sách khác dùng các điều kiện khác: chỉ số vòng quấn, nguyên hàm, lôgarit. Định lý ánh xạ khép kín một vòng các phép kéo theo và cho thấy tất cả các điều kiện này trùng nhau.
 
-::: theorem thm:rmt-simply-connected (Các miền đơn liên)
+::: theorem thm:rmt-simply-connected (Các miền đơn liên) {lean="none: rests on thm:rmt-riemann-mapping"}
 Với một miền $U \subseteq \mathbb{C}$ các điều kiện sau là tương đương.
 
 1. $U$ đơn liên: mọi đường cong đóng trong $U$ đều đồng luân không trong $U$.

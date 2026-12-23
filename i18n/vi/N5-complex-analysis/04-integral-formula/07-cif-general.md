@@ -1,7 +1,7 @@
 ---
 title: Công thức tổng quát
 source: content/N5-complex-analysis/04-integral-formula/07-cif-general.md
-source_hash: "9c7c9da9"
+source_hash: "ea962528"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nhắc lại từ @eq:cint-cycle rằng một chu trình $\Gamma$ là một tổ
 Miền $U$ là đĩa $|z| < 2.5$ (nét đứt) bỏ đi hai đĩa đóng bán kính $0.3$, được vẽ màu xám. Chu trình $\Gamma = C(0, 2) - C(-1, 0.6) - C(1, 0.6)$ chạy ngược chiều kim đồng hồ dọc theo đường tròn lớn và cùng chiều kim đồng hồ dọc theo hai đường tròn nhỏ. Chỉ số của nó bằng $1$ trên tập được tô và bằng $0$ bên trong các đường tròn nhỏ và bên ngoài đường tròn lớn, nên nó bằng $0$ tại mỗi điểm ngoài $U$.
 :::
 
-::: theorem thm:cif-general-formula (Định lý Cauchy và công thức Cauchy cho chu trình)
+::: theorem thm:cif-general-formula (Định lý Cauchy và công thức Cauchy cho chu trình) {lean="none: Mathlib has no cycles and no winding numbers in the plane, and no homology form of the formula of Cauchy"}
 Cho $U$ mở, và cho $\Gamma$ là một chu trình trong $U$ với $n(\Gamma, a) = 0$ với mỗi $a \notin U$. Khi đó với mỗi $f$ chỉnh hình trên $U$,
 $$ n(\Gamma, z) f(z) = \frac{1}{2\pi i} \oint_\Gamma \frac{f(\zeta)}{\zeta - z} \, d\zeta \quad (z \in U \setminus \Gamma^*), \qquad \oint_\Gamma f(\zeta) \, d\zeta = 0 . $$ {#eq:cif-general}
 :::

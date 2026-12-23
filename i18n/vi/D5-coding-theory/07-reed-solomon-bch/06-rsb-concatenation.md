@@ -1,7 +1,7 @@
 ---
 title: "Mã nối tiếp"
 source: content/D5-coding-theory/07-reed-solomon-bch/06-rsb-concatenation.md
-source_hash: "8204fa1e"
+source_hash: "189c32b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ G. D. Forney đưa ra phép nối tiếp với bài toán sau trong đầu: tìm
 
 Cùng kế hoạch đó cho các mã dài có khoảng cách tốt.
 
-::: proposition prop:rsb-zyablov (Cận Zyablov)
+::: proposition prop:rsb-zyablov (Cận Zyablov) {lean="none: rests on thm:cbd-varshamov"}
 Cho $q$ là một lũy thừa của số nguyên tố, $\theta = 1 - 1/q$ và $0 < \delta < \theta$. Cho $h_q^{-1}$ là hàm ngược của $h_q$ trên $[0, \theta]$. Với mọi $r$ thỏa $0 < r < 1 - h_q(\delta)$ và mọi $\varepsilon > 0$, tồn tại các mã nối tiếp trên $\mathbb{F}_q$ có độ dài lớn tùy ý. Các mã đó có khoảng cách tương đối ít nhất là $\delta - \varepsilon$ và tốc độ ít nhất là
 $$ r \Bigl( 1 - \frac{\delta}{h_q^{-1}(1 - r)} \Bigr) - \varepsilon . $$ {#eq:rsb-zyablov}
 :::
@@ -71,7 +71,7 @@ Với $q = 2$ và $\delta = 0.1$, giá trị tốt nhất là $0.142$, với $r$
 
 Việc tìm mã trong bằng một bảng không phải là một công thức. Năm 1972, J. Justesen đã tránh việc tìm kiếm này. Ông lấy một mã trong khác nhau cho mỗi vị trí, từ một danh sách các mã mà phần lớn là mã tốt [@justesen1972].
 
-::: proposition prop:rsb-justesen (Mã Justesen)
+::: proposition prop:rsb-justesen (Mã Justesen) {lean="none: needs the ensemble of inner codes of Justesen and entropy estimates for binomial sums; the proof is long"}
 Cho $0 < R < 1/2$. Tồn tại các mã tuyến tính nhị phân $C_1, C_2, \dots$, cho bởi các công thức tường minh, có độ dài tiến ra vô cùng và tốc độ tiến tới $R$. Với mỗi $\varepsilon > 0$, mọi mã trong số đó, trừ hữu hạn mã, có khoảng cách tương đối ít nhất là
 $$ (1 - 2R) \, h^{-1}(1/2) - \varepsilon , \qquad h^{-1}(1/2) = 0.1100\ldots $$ {#eq:rsb-justesen}
 Vậy các mã này, từ một chỉ số nào đó trở đi, tạo thành một [[asymptotically-good-codes|họ mã tốt tiệm cận]].

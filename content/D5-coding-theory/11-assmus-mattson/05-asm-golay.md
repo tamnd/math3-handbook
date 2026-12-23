@@ -18,7 +18,7 @@ The weights of the self-dual code $\mathcal{G}_{24}$ with the number of words of
 
 The supports of the words of weight 8 are called octads, and those of weight 12 dodecads. For the octads the count @eq:hgol-octads in Section 3.7 is a shorter proof, because two octads cannot share five positions. For the dodecads there is no such argument: two of them can share up to 8 positions.
 
-::: proposition prop:asm-dodecads (The dodecads)
+::: proposition prop:asm-dodecads (The dodecads) {lean="none: rests on thm:asm-assmus-mattson"}
 The supports of the 2576 words of weight 12 of $\mathcal{G}_{24}$ form a $5$-$(24, 12, 48)$ design. It has $(\lambda_0, \dots, \lambda_5) = (2576, 1288, 616, 280, 120, 48)$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Định lý phân tích Weierstrass
 source: content/N5-complex-analysis/11-entire/03-ent-weierstrass.md
-source_hash: "5b97aaab"
+source_hash: "14115956"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdot
 
 Mỗi $E_p$ có một không điểm, tại $w = 1$, và nó là không điểm đơn. Gần $w = 0$, $E_p(w)$ gần $1$ tới cấp $p + 1$, với một cận đúng trên toàn bộ đĩa đóng.
 
-::: proposition prop:ent-elementary-bound (Cận cho các nhân tử sơ cấp)
+::: proposition prop:ent-elementary-bound (Cận cho các nhân tử sơ cấp) {lean="none: needs the signs of the Taylor coefficients of an elementary factor; the proof is long"}
 Với $p \ge 0$ và $|w| \le 1$,
 $$ |1 - E_p(w)| \le |w|^{p + 1} . $$ {#eq:ent-elementary-bound}
 :::
@@ -42,7 +42,7 @@ Các giá trị $|1 - E_p(x)|$ với $p = 0$, $1$ và $2$ và $-1 \le x \le 1$, 
 
 ## Hàm nguyên với các không điểm cho trước
 
-::: theorem thm:ent-weierstrass (Định lý phân tích Weierstrass)
+::: theorem thm:ent-weierstrass (Định lý phân tích Weierstrass) {lean="none: rests on prop:ent-elementary-bound"}
 1. Cho $a_1, a_2, \dots$ là các số phức khác không với $|a_n| \to \infty$, trong đó một số có thể xuất hiện nhiều lần, và cho $m \ge 0$. Cho $p_1, p_2, \dots$ là các số nguyên $p_n \ge 0$ với
 $$ \sum_{n} \Big( \frac{r}{|a_n|} \Big)^{p_n + 1} < \infty \qquad \text{với mọi } r > 0 . $$ {#eq:ent-weierstrass-condition}
 Khi đó

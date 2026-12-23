@@ -4,7 +4,7 @@ title: List decoding capacity
 
 The Johnson bound holds for every code with a given distance, and some codes do much better. What is the largest fraction $\rho$ for which a code of rate $R$ can have short lists?
 
-::: theorem thm:ldec-capacity (Random codes have short lists)
+::: theorem thm:ldec-capacity (Random codes have short lists) {lean="none: rests on thm:chan-ball-entropy"}
 Let $A$ have $q \ge 2$ letters, let $0 < \rho < \theta$ and $0 < \varepsilon < 1 - h_q(\rho)$. Put $L = \lceil 1/\varepsilon \rceil$ and $M = \lceil q^{(1 - h_q(\rho) - \varepsilon)n} \rceil$. Choose words $X_1, \dots, X_M \in A^n$ independently, each uniform in $A^n$. With probability at least $1 - 2q^{-\varepsilon n}$, every ball of radius $\lfloor \rho n \rfloor$ contains $X_i$ for at most $L$ indices $i$. In this case $\{X_1, \dots, X_M\}$ is a $(\rho, L)$-list decodable code with at least $M/L$ words.
 :::
 
@@ -18,7 +18,7 @@ Now let the claim hold. The set $C = \{X_1, \dots, X_M\}$ has at most $L$ elemen
 
 So for large $n$ almost every choice gives a code of rate at least $1 - h_q(\rho) - \varepsilon - (\log_q L)/n$. We do not get an explicit code. The next proposition says that a higher rate is impossible.
 
-::: proposition prop:ldec-capacity-converse (Above the capacity some lists are long)
+::: proposition prop:ldec-capacity-converse (Above the capacity some lists are long) {lean="none: rests on thm:chan-ball-entropy"}
 Let $0 < \rho < \theta$ and $0 < \varepsilon \le h_q(\rho)$. There is $n_0$ such that the following holds for $n \ge n_0$. If $C \subseteq A^n$ has at least $q^{(1 - h_q(\rho) + \varepsilon)n}$ words, then some ball of radius $\lfloor \rho n \rfloor$ holds at least $q^{\varepsilon n/2}$ codewords.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Đa thức nguyên thủy và lôgarit"
 source: content/D5-coding-theory/05-finite-fields-coding/02-ffc-primitive.md
-source_hash: "83980a83"
+source_hash: "af7cd25e"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ Cho $g^3 = g + 1$ trong $\mathbb{F}_8$. Khi đó $Z(1), \dots, Z(6)$ lần lư�
 
 A5 đã định nghĩa thanh ghi của một đa thức trên $\mathbb{F}_2$. Trên $\mathbb{F}_q$, thanh ghi của $f = x^m + f_{m-1} x^{m-1} + \dots + f_0$ có $m$ ô chứa các phần tử của $\mathbb{F}_q$. Như trong @def:ffld-lfsr, một trạng thái $(s_0, \dots, s_{m-1})$ là lớp của $s_0 + s_1 x + \dots + s_{m-1} x^{m-1}$ modulo $f$. Một bước nhân nó với $x$. Vậy ô $0$ mới là $-f_0 s_{m-1}$, và ô $i \ge 1$ mới là $s_{i-1} - f_i s_{m-1}$. Chu kỳ của một trạng thái là số bước nhỏ nhất, ít nhất là 1, đưa nó trở về chính nó. @fig:ffc-lfsr cho thấy một thanh ghi và chu trình dài nhất của nó.
 
-::: theorem thm:ffc-lfsr-primitive (Thanh ghi có chu kỳ dài nhất)
+::: theorem thm:ffc-lfsr-primitive (Thanh ghi có chu kỳ dài nhất) {lean="none: needs the order of a polynomial as the period of every state of its register; the proof is long"}
 Cho $f \in \mathbb{F}_q[x]$ monic bậc $m \ge 1$ với $f(0) \ne 0$. Các điều sau tương đương:
 
 1. đa thức $f$ nguyên thủy;

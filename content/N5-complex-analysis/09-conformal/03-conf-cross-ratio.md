@@ -10,7 +10,7 @@ Let $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ be distinct. The map
 $$ S(z) = \frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)} $$ {#eq:conf-to-zero-one-inf}
 is a Möbius map with $S(z_1) = 0$, $S(z_2) = 1$ and $S(z_3) = \infty$. Its determinant is $(z_2 - z_3)(z_2 - z_1)(z_1 - z_3) \ne 0$. If one of the points is $\infty$, we drop the two factors that contain it: for $z_3 = \infty$ the map is $S(z) = \frac{z - z_1}{z_2 - z_1}$, and for $z_1 = \infty$ it is $S(z) = \frac{z_2 - z_3}{z - z_3}$.
 
-::: proposition prop:conf-three-points (Three points fix a Möbius map)
+::: proposition prop:conf-three-points (Three points fix a Möbius map) {lean="none: needs a matrix for each triple of points of the extended plane with several cases for infinity; the proof is long"}
 Let $z_1, z_2, z_3$ be distinct points of $\hat{\mathbb{C}}$, and let $w_1, w_2, w_3$ be distinct points of $\hat{\mathbb{C}}$. There is exactly one Möbius map $T$ with $T(z_j) = w_j$ for $j = 1, 2, 3$.
 :::
 

@@ -31,7 +31,7 @@ The entropy functions $h_2 = h$, $h_3$ and $h_4$ on $[0, 1]$. Each rises to its 
 
 ## The volume of a ball
 
-::: theorem thm:chan-ball-entropy (Balls and entropy)
+::: theorem thm:chan-ball-entropy (Balls and entropy) {lean="none: Mathlib has no estimate of the sums of binomial coefficients by the entropy function; the proof is long"}
 Let $q \ge 2$ and $n \ge 1$, and let $r$ be an integer with $0 \le r \le (1 - 1/q) n$. Put $x = r/n$. Then
 $$ \frac{1}{n + 1} \, q^{h_q(x) n} \le V_q(n, r) \le q^{h_q(x) n} . $$ {#eq:chan-ball-entropy}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Khi các giả định không thỏa"
 source: content/P2-statistics/12-normal-linear-model/09-nlm-robustness.md
-source_hash: "86c51acf"
+source_hash: "f027e3b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mô hình tuyến tính chuẩn đưa ra ba giả định về các sai số: k�
 
 Với mẫu lớn, phân phối chính xác quay lại dưới dạng một giới hạn. Ước lượng $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = G X^{\mathsf T}\boldsymbol{\varepsilon}$ là một tổng có trọng số của các sai số độc lập, và một định lý giới hạn trung tâm làm nó gần chuẩn khi không có trọng số đơn lẻ nào áp đảo. Các trọng số được đo bằng các [[hat-value|giá trị mũ]] $h_{ii}$.
 
-::: proposition prop:nlm-large-sample (Kiểm định F với mẫu lớn)
+::: proposition prop:nlm-large-sample (Kiểm định F với mẫu lớn) {lean="none: needs the central limit theorem for triangular arrays in several dimensions; Mathlib does not have it"}
 Giả sử các sai số độc lập và cùng phân phối với kỳ vọng 0 và phương sai hữu hạn $\sigma^2$, và thiết kế thay đổi theo $n$ sao cho $\max_i h_{ii} \to 0$ khi $n \to \infty$, với $p$ và $C$ cố định. Khi đó dưới $H_0 : C\boldsymbol{\beta} = \mathbf{0}$, thống kê $qF$ hội tụ theo phân phối về $\chi^2(q)$, và kiểm định $F$ mức $\alpha$ có xác suất bác bỏ tiến về $\alpha$.
 :::
 

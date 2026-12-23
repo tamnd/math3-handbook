@@ -1,7 +1,7 @@
 ---
 title: "Giải mã bằng cách lật bit"
 source: content/D5-coding-theory/12-expander-codes/05-expc-flipping.md
-source_hash: "c18c1c49"
+source_hash: "c294406a"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ for ; len(queue) > 0; queue = queue[1:] {
 }
 ```
 
-::: theorem thm:expc-flipping (Lật bit sửa được một tỉ lệ lỗi cố định)
+::: theorem thm:expc-flipping (Lật bit sửa được một tỉ lệ lỗi cố định) {lean="none: an invariant of the number of the unsatisfied checks for every order of the flips; the proof is long"}
 Cho $G$ là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ với $\alpha \ge 3/4$. Cho $y$ khác một từ mã $x \in C(G)$ ở nhiều nhất $\gamma n/2$ vị trí. Khi đó thuật toán lật bit kết thúc tại $x$, với mọi cách chọn các vị trí sẵn sàng.
 :::
 
@@ -79,7 +79,7 @@ Như vậy đồ thị của @ex:expc-lines sửa được mọi mẫu gồm 3 l
 
 ## Thời gian tuyến tính
 
-::: proposition prop:expc-linear-time (Chi phí của việc lật bit)
+::: proposition prop:expc-linear-time (Chi phí của việc lật bit) {lean="none: the count of the operations of the algorithm; the module has no model of its cost"}
 Cho $G$ là một đồ thị Tanner với $n$ vị trí bậc $c \ge 1$ và $m$ phép kiểm tra bậc nhiều nhất là $d$. Với mọi từ $y$, @alg:expc-flip thực hiện nhiều nhất $m$ lần lật. Nó cần $O(cn + cdm)$ phép toán. Với $c$ và $d$ cố định và $m \le cn$, số này là $O(n)$.
 :::
 

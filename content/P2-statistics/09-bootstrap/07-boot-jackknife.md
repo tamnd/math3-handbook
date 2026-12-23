@@ -87,7 +87,7 @@ The leave-one-out estimates of the sleep data. Top: the ten means, around the da
 
 @fig:boot-jackknife shows the trouble. Every leave-one-out median of the sleep data is 1.3, so $v_J = 0$, while the bootstrap standard error is 0.229. The cause is general.
 
-::: proposition prop:boot-jackknife-median (The jackknife of the median)
+::: proposition prop:boot-jackknife-median (The jackknife of the median) {lean="none: needs the law of the difference of two order statistics of a uniform sample; Mathlib does not have it"}
 Let $n = 2m$, let $\hat\theta$ be the median, and let $D = X_{(m+1)} - X_{(m)}$. Then $v_J = \frac{n-1}{4} D^2$. If the $X_i$ are uniform on $(0, 1)$, then $P(D > d) = (1 - d)^n$ for $0 \le d \le 1$, and $n v_J$ converges in law to $\frac{E^2}{4}$ with $E$ exponential with the mean 1. The correct value is the constant $\frac14$, the variance of the limit law of $\sqrt n (\hat\theta - \frac12)$.
 :::
 

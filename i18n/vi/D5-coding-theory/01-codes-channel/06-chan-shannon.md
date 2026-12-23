@@ -1,14 +1,14 @@
 ---
 title: "Định lý Shannon cho kênh nhị phân đối xứng"
 source: content/D5-coding-theory/01-codes-channel/06-chan-shannon.md
-source_hash: "145548b0"
+source_hash: "7b6dab1e"
 translator: agent
 reviewed_by: ""
 ---
 
 Phép lặp làm xác suất thất bại và tốc độ cùng nhỏ đi. Năm 1948, Shannon chỉ ra rằng sự đánh đổi này không bắt buộc [@shannon1948].
 
-::: theorem thm:chan-shannon-bsc (Định lý Shannon cho kênh nhị phân đối xứng)
+::: theorem thm:chan-shannon-bsc (Định lý Shannon cho kênh nhị phân đối xứng) {lean="none: a random code with a concentration bound; Mathlib has no channel coding theorem and the proof is long"}
 Cho $0 \le p < 1/2$ và $0 < R < 1 - h(p)$, và cho $\varepsilon > 0$. Với mọi $n$ đủ lớn, có một mã nhị phân $C$ độ dài $n$ với $2^{\lceil Rn \rceil}$ từ mã và một bộ giải mã có tính chất sau. Với mọi từ mã $c \in C$ được gửi qua kênh nhị phân đối xứng với xác suất lật $p$, bộ giải mã thất bại với xác suất nhỏ hơn $\varepsilon$.
 :::
 
@@ -34,7 +34,7 @@ Mã này có tốc độ ít nhất $R$, và xác suất thất bại của nó 
 
 Không thể vượt qua cận $1 - h(p)$. Ta phát biểu phần đảo mà không chứng minh. Chứng minh của nó dùng thông tin tương hỗ của P5 (Lý thuyết thông tin) và bất đẳng thức Fano.
 
-::: proposition prop:chan-shannon-converse (Phần đảo, chỉ phát biểu)
+::: proposition prop:chan-shannon-converse (Phần đảo, chỉ phát biểu) {lean="none: Mathlib has no mutual information of random variables and no inequality of Fano"}
 Cho $0 \le p \le 1/2$. Cho $C$ là một mã nhị phân độ dài $n$ với $2^{Rn}$ từ mã, trong đó $R > 0$, được dùng với một bộ giải mã bất kỳ trên kênh nhị phân đối xứng với xác suất lật $p$, và với mọi từ mã có khả năng như nhau. Khi đó bộ giải mã thất bại với xác suất ít nhất
 $$ 1 - \frac{1 - h(p)}{R} - \frac{1}{nR} . $$
 :::

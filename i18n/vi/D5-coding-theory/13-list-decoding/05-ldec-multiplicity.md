@@ -1,7 +1,7 @@
 ---
 title: "Các không điểm có bội cao"
 source: content/D5-coding-theory/13-list-decoding/05-ldec-multiplicity.md
-source_hash: "413ea2a4"
+source_hash: "91e664a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Một đơn thức có mặt trong một đa thức nếu hệ số của nó kh
 Bội ít nhất 3 tại một điểm. Sáu đạo hàm Hasse $Q^{[u,v]}$ với $u + v \le 2$, vẽ bằng các điểm tô đặc, phải bằng 0 tại đó. Các đạo hàm còn lại là tự do.
 :::
 
-::: proposition prop:ldec-hasse-conditions (Các điều kiện cho bội r)
+::: proposition prop:ldec-hasse-conditions (Các điều kiện cho bội r) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 Cho $Q \ne 0$ và $r \ge 1$. Bội của $Q$ tại $(a, b)$ là giá trị $u + v$ nhỏ nhất với $Q^{[u,v]}(a, b) \ne 0$. Nó ít nhất bằng $r$ khi và chỉ khi $Q^{[u,v]}(a, b) = 0$ với mọi $u, v \ge 0$ mà $u + v < r$. Đây là $r(r + 1)/2$ điều kiện tuyến tính đối với các hệ số của $Q$.
 :::
 

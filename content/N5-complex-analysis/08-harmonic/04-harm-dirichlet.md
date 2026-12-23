@@ -6,7 +6,7 @@ The Poisson integral of a continuous function on the circle is harmonic in the d
 
 ## Existence in the disc
 
-::: theorem thm:harm-dirichlet-disc (Solution of the Dirichlet problem in the disc)
+::: theorem thm:harm-dirichlet-disc (Solution of the Dirichlet problem in the disc) {lean="none: Mathlib does not have the limit of the Poisson integral at the boundary; the proof is long"}
 Let $g$ be continuous on $\mathbb{R}$ with the period $2\pi$. Put $u = P[g]$ on $\mathbb{D}$ and $u(e^{i\theta}) = g(\theta)$ on the circle. Then $u$ is harmonic on $\mathbb{D}$ and continuous on $\bar{\mathbb{D}}$. It is the only solution of the Dirichlet problem for $\mathbb{D}$ with these boundary values.
 :::
 

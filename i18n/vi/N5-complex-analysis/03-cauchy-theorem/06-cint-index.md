@@ -1,7 +1,7 @@
 ---
 title: Chỉ số của một đường cong
 source: content/N5-complex-analysis/03-cauchy-theorem/06-cint-index.md
-source_hash: "d7c6fc27"
+source_hash: "b3fedf39"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ trong đó $w$ là số vòng quấn của @def:winding-number, và chỉ số l
 
 ## Ba tính chất
 
-::: theorem thm:cint-index-integer (Các tính chất của chỉ số)
+::: theorem thm:cint-index-integer (Các tính chất của chỉ số) {lean="none: Mathlib has no winding number of a closed curve in the plane"}
 Cho $\gamma$ là một đường cong đóng trơn từng khúc.
 
 1. Với mỗi $a \notin \gamma^*$, chỉ số $n(\gamma, a)$ là một số nguyên.

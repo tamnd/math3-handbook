@@ -1,7 +1,7 @@
 ---
 title: "Cận Gilbert-Varshamov"
 source: content/D5-coding-theory/04-bounds/05-cbd-gv.md
-source_hash: "a875610d"
+source_hash: "fa6b1836"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Với $n = 10$ và $d = 5$, ta có $V_2(10, 4) = 386$, nên cận dưới là $1
 
 Nói chung mã tham lam trong chứng minh không tuyến tính. Phương pháp của Varshamov cho một mã tuyến tính. Nó chọn các cột của một ma trận kiểm tra, và @thm:lcod-columns cho biết những cách chọn nào được phép.
 
-::: theorem thm:cbd-varshamov (Cận Varshamov)
+::: theorem thm:cbd-varshamov (Cận Varshamov) {lean="none: a construction column by column with a count of the sums of few columns; the proof is long"}
 Cho $q$ là một lũy thừa của số nguyên tố, $1 \le k \le n - 1$ và $2 \le d \le n$. Nếu
 $$ V_q(n - 1, d - 2) < q^{n - k} , $$ {#eq:cbd-varshamov}
 thì có một mã $[n, k]_q$ với khoảng cách tối thiểu ít nhất là $d$.
@@ -95,7 +95,7 @@ Bảng có $p^r$ ô, và mỗi cột mới tốn khoảng $p^{r+1}$ bước. V�
 
 Chứng minh thứ ba lấy một mã ngẫu nhiên. Nó cho kết quả kém hơn cận Varshamov một chút, nhưng cho thấy phần lớn các mã tuyến tính đều tốt như vậy.
 
-::: proposition prop:cbd-random-linear (Các mã tuyến tính ngẫu nhiên)
+::: proposition prop:cbd-random-linear (Các mã tuyến tính ngẫu nhiên) {lean="none: rests on prop:lcod-random-contains"}
 Cho $q$ là một lũy thừa của số nguyên tố, $1 \le k \le n$ và $1 \le d_0 \le n$, và cho $C$ là một mã $[n, k]_q$ ngẫu nhiên phân phối đều. Khi đó
 $$ \mathbb{P}(C \text{ có khoảng cách tối thiểu nhỏ hơn } d_0) \le \frac{(q^k - 1)(V_q(n, d_0 - 1) - 1)}{q^n - 1} . $$ {#eq:cbd-random-linear}
 Vậy nếu $(q^k - 1)(V_q(n, d_0 - 1) - 1) < q^n - 1$ thì có một mã $[n, k]_q$ với khoảng cách tối thiểu ít nhất là $d_0$.

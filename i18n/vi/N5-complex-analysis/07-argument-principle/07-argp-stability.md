@@ -1,7 +1,7 @@
 ---
 title: Tính ổn định
 source: content/N5-complex-analysis/07-argument-principle/07-argp-stability.md
-source_hash: "be2208fa"
+source_hash: "87661906"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Phương trình vi phân tuyến tính $y''' + a y'' + b y' + c y = 0$ có các 
 
 ## Độ biến thiên của acgumen dọc trục ảo
 
-::: proposition prop:argp-imaginary-axis (Acgumen dọc trục ảo)
+::: proposition prop:argp-imaginary-axis (Acgumen dọc trục ảo) {lean="none: needs a continuous argument along the axis and a sum over the zeros; the proof is long"}
 Cho $p$ là một đa thức bậc $n$ không có không điểm trên trục ảo, với $L$ không điểm trong nửa mặt phẳng trái và $R$ không điểm trong nửa mặt phẳng phải, đếm theo cấp của chúng. Khi $y$ chạy từ $-\infty$ đến $\infty$, một acgumen liên tục của $p(iy)$ tăng thêm $\pi (L - R)$.
 :::
 
@@ -35,7 +35,7 @@ Với đa thức bậc ba ổn định, các không điểm của phần thực 
 Với một đa thức thực $p(z) = a_0 z^n + a_1 z^{n - 1} + \dots + a_n$ với $a_0 > 0$, ma trận Hurwitz là ma trận $n \times n$ $H$ với các phần tử $h_{ij} = a_{2j - i}$, trong đó $a_k = 0$ khi $k < 0$ và khi $k > n$. Với $n = 3$,
 $$ H = \begin{pmatrix} a_1 & a_3 & 0 \\ a_0 & a_2 & 0 \\ 0 & a_1 & a_3 \end{pmatrix} . $$
 
-::: theorem thm:argp-routh-hurwitz (Tiêu chuẩn Routh-Hurwitz, chỉ phát biểu)
+::: theorem thm:argp-routh-hurwitz (Tiêu chuẩn Routh-Hurwitz, chỉ phát biểu) {lean="none: the criterion of Routh and Hurwitz is not in Mathlib; the book gives no proof"}
 Một đa thức thực $p(z) = a_0 z^n + \dots + a_n$ với $a_0 > 0$ có mọi không điểm nằm trong nửa mặt phẳng trái khi và chỉ khi các định thức con chính góc $\Delta_1, \dots, \Delta_n$ của ma trận Hurwitz của nó đều dương.
 :::
 
@@ -45,7 +45,7 @@ Với đa thức bậc ba, $\Delta_1 = a_1$, $\Delta_2 = a_1 a_2 - a_0 a_3$ và 
 
 Trong một vòng phản hồi, một bộ khuếch đại với hệ số khuếch đại $G(s)$, một hàm hữu tỉ, đưa đầu ra của nó trở lại đầu vào. Vòng này ổn định khi $1 + G$ không có không điểm trong nửa mặt phẳng phải đóng. Nguyên lý acgumen trên các nửa đĩa lớn đưa điều này về một hình vẽ.
 
-::: theorem thm:argp-nyquist (Tiêu chuẩn Nyquist, chỉ phát biểu)
+::: theorem thm:argp-nyquist (Tiêu chuẩn Nyquist, chỉ phát biểu) {lean="none: the criterion of Nyquist is not in Mathlib; the book gives no proof"}
 Cho $G$ là một hàm hữu tỉ không có cực điểm trong $\operatorname{Re} s \ge 0$, có giới hạn hữu hạn tại $\infty$ khác $-1$. Khi đó $1 + G$ không có không điểm trong $\operatorname{Re} s \ge 0$ khi và chỉ khi đường cong đóng $G(iy)$, $-\infty \le y \le \infty$, không đi qua $-1$ và không quấn quanh $-1$.
 :::
 

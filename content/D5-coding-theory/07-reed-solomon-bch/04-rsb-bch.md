@@ -38,7 +38,7 @@ If we do not name a start, then $b = 1$. In that case $0 \notin T$, since a cose
 
 For $q - 1 = n$ the cosets have one element, and the BCH code with designed distance $\delta$ is $\operatorname{RS}_q[n, n - \delta + 1]$ by @thm:rsb-cyclic-rs, for $q \ge 3$.
 
-::: proposition prop:rsb-bch-dimension (The dimension of a BCH code)
+::: proposition prop:rsb-bch-dimension (The dimension of a BCH code) {lean="none: rests on thm:cycc-zeros"}
 Let $m$ be the order of $q$ modulo $n$. A BCH code with designed distance $\delta$ has dimension at least $n - m(\delta - 1)$. For $q = 2$, $b = 1$ and $\delta = 2t + 1 \le n$, the dimension is at least $n - mt$.
 :::
 
@@ -87,7 +87,7 @@ $$ g = 1 + x^4 + x^6 + x^7 + x^8 . $$
 The bound gives $d \ge 5$, and $g$ is a codeword of weight 5. So this is a $[15, 7, 5]$ code. For $\delta = 7$ we add $K_5$. The dimension is 5, and $g = 1 + x + x^2 + x^4 + x^5 + x^8 + x^{10}$ has weight 7. So this is a $[15, 5, 7]$ code. For length 15 and $d = 5$ the Hamming bound allows at most 270 words, and the first code has 128.
 :::
 
-::: proposition prop:rsb-hamming-bch (Hamming codes are BCH codes)
+::: proposition prop:rsb-hamming-bch (Hamming codes are BCH codes) {lean="none: rests on prop:cycc-hamming-cyclic"}
 Let $m \ge 2$ and $n = 2^m - 1$, and let $\alpha$ generate $\mathbb{F}_{2^m}^\times$. The binary BCH code of length $n$ with designed distance 3 is equivalent to $\operatorname{Ham}(m, 2)$.
 :::
 

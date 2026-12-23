@@ -1,7 +1,7 @@
 ---
 title: "Định lý Assmus-Mattson"
 source: content/D5-coding-theory/11-assmus-mattson/04-asm-theorem.md
-source_hash: "3a5e2fde"
+source_hash: "689df067"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ (C^T)^{\perp} = D_T . $$ {#eq:asm-puncture-dual}
 
 ## Định lý
 
-::: theorem thm:asm-assmus-mattson (Định lý Assmus-Mattson)
+::: theorem thm:asm-assmus-mattson (Định lý Assmus-Mattson) {lean="none: needs the identities of MacWilliams for shortened codes and the solution of a Vandermonde system; the proof is long"}
 Cho $C$ là một mã $[n, k, d]_q$ với $k \ge 1$, và cho $1 \le t < d$. Gọi $s$ là số các trọng số khác không khác nhau của $C^{\perp}$ không vượt quá $n - t$. Giả sử $s \le d - t$.
 
 1. Với mỗi $w \ge 1$, số từ mã của $C$ có trọng số $w$ khác không tại mọi vị trí của $T$ là như nhau với mọi tập $T$ gồm $t$ vị trí.
@@ -67,7 +67,7 @@ Mã mở rộng $[8, 4, 4]$ tự đối ngẫu với các trọng số 4 và 8. 
 
 Với $q > 2$, định lý đếm các từ, còn một thiết kế đếm các giá. Hai số đếm này khớp nhau sai khác một thừa số nếu các từ có cùng giá là bội của nhau.
 
-::: proposition prop:asm-qary (Thiết kế từ các mã trên trường lớn hơn)
+::: proposition prop:asm-qary (Thiết kế từ các mã trên trường lớn hơn) {lean="none: rests on thm:asm-assmus-mattson"}
 Cho $C$, $d$, $t$ và $s \le d - t$ như trong @thm:asm-assmus-mattson. Gọi $v_0$ là số nguyên $w \le n$ lớn nhất thỏa
 $$ w - \Bigl\lfloor \frac{w + q - 2}{q - 1} \Bigr\rfloor < d . $$ {#eq:asm-v0}
 Khi đó giá của các từ trọng số $w$ của $C$ tạo thành một $t$-thiết kế với mỗi trọng số $w$ của $C$ có $d \le w \le v_0$. Điều tương tự đúng cho $C^{\perp}$ và mỗi trọng số $w$ của nó có $t \le w \le n - t$ thỏa @eq:asm-v0 khi thay $d$ bằng khoảng cách tối thiểu của $C^{\perp}$.

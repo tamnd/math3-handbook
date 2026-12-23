@@ -25,7 +25,7 @@ If one code is $\{0\}$, its distance has no meaning. For $C_2 = \{0\}$ and $C_1 
 
 ## The recursion
 
-::: proposition prop:rmc-recursion (Reed-Muller codes from shorter ones)
+::: proposition prop:rmc-recursion (Reed-Muller codes from shorter ones) {lean="none: needs the split of a Boolean polynomial by its last variable and a new numbering of the points of the cube; the proof is long"}
 Let $1 \le r \le m - 1$. Then $\operatorname{RM}(r, m)$ is the code @eq:rmc-uuv for $C_1 = \operatorname{RM}(r, m - 1)$ and $C_2 = \operatorname{RM}(r - 1, m - 1)$.
 :::
 
@@ -41,7 +41,7 @@ with $g$ and $h$ in the variables $x_1, \dots, x_{m-1}$. Then $\deg g \le r$ and
 The codes $\operatorname{RM}(r, m)$ for $m \le 5$. Each code inside the triangle is the $(u \mid u + v)$ code of the two codes above it, $u$ from the right and $v$ from the left. The left side has the repetition codes and the right side the full spaces.
 :::
 
-::: theorem thm:rmc-distance (Minimum distance)
+::: theorem thm:rmc-distance (Minimum distance) {lean="none: rests on prop:rmc-recursion"}
 For $0 \le r \le m$ the minimum distance of $\operatorname{RM}(r, m)$ is $2^{m-r}$.
 :::
 
@@ -65,7 +65,7 @@ The dual code has dimension $2^m - \sum_{i \le r} \binom{m}{i} = \sum_{i \ge r+1
 
 For $m = 2r + 1$ we have $m - r - 1 = r$, so the code $\operatorname{RM}(r, 2r + 1)$ is self-dual (@def:lcod-self-dual). Examples are $\operatorname{RM}(1, 3)$ and $\operatorname{RM}(2, 5)$.
 
-::: proposition prop:rmc-extended-hamming (The extended Hamming codes)
+::: proposition prop:rmc-extended-hamming (The extended Hamming codes) {lean="none: rests on prop:hgol-modify"}
 Let $m \ge 2$. Then $\operatorname{RM}(m - 2, m)$ is the extended code of the binary Hamming code $\operatorname{Ham}(m, 2)$. The parity bit is the letter at the point 0.
 :::
 

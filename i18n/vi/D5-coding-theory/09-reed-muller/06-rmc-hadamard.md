@@ -1,7 +1,7 @@
 ---
 title: "Mã Hadamard và phép biến đổi nhanh"
 source: content/D5-coding-theory/09-reed-muller/06-rmc-hadamard.md
-source_hash: "7154873e"
+source_hash: "eff70496"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ for h := 1; h < len(F); h *= 2 {
 }
 ```
 
-::: theorem thm:rmc-fht (Phép biến đổi nhanh)
+::: theorem thm:rmc-fht (Phép biến đổi nhanh) {lean="none: needs an invariant of the rounds of the fast transform and a count of its operations; the proof is long"}
 Với một danh sách $F$ gồm $2^m$ số, @alg:rmc-fht trả về $\widehat{F}$. Thuật toán dùng $m 2^m$ phép cộng và phép trừ.
 :::
 

@@ -35,7 +35,7 @@ A homotopy in $\mathbb{C} \setminus \{0\}$ from the curve $\gamma_0(s) = (1 + 0.
 
 ## Homotopic curves give the same integral
 
-::: theorem thm:cint-homotopy (Cauchy's theorem for homotopic curves)
+::: theorem thm:cint-homotopy (Cauchy's theorem for homotopic curves) {lean="none: Mathlib has no homotopy form of the theorem of Cauchy"}
 Let $U$ be open and $f$ holomorphic on $U$. Let $\gamma_0$ and $\gamma_1$ be closed piecewise smooth curves that are homotopic in $U$. Then
 $$ \oint_{\gamma_0} f(z) \, dz = \oint_{\gamma_1} f(z) \, dz . $$ {#eq:cint-homotopy}
 :::
@@ -68,7 +68,7 @@ A region $U$ is a **simply connected region** if every closed curve in $U$ is nu
 
 Every star-shaped region is simply connected. If $U$ is star-shaped about $c$ and $\gamma$ is a closed curve in $U$, then $H(s, t) = (1 - t) \gamma(s) + t c$ lies on the segment from $\gamma(s)$ to $c$, so it lies in $U$. This covers discs, half planes, convex regions and the slit plane $\mathbb{C} \setminus (-\infty, 0]$. The image of a simply connected region under a continuous map with a continuous inverse is again simply connected: compose the homotopy with the map.
 
-::: theorem thm:cint-simply-connected (Cauchy's theorem for simply connected regions)
+::: theorem thm:cint-simply-connected (Cauchy's theorem for simply connected regions) {lean="none: rests on thm:cint-homotopy"}
 Let $U$ be a simply connected region and $f$ holomorphic on $U$. Then $\oint_\gamma f(z) \, dz = 0$ for every closed piecewise smooth curve $\gamma$ in $U$, and $f$ has a primitive on $U$.
 :::
 

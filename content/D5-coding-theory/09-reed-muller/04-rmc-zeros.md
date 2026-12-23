@@ -6,7 +6,7 @@ The distance $2^{m-r}$ is a fact about polynomials: a nonzero reduced polynomial
 
 ## Points with coordinates 0 and 1
 
-::: proposition prop:rmc-zeros (Nonzero values on the cube)
+::: proposition prop:rmc-zeros (Nonzero values on the cube) {lean="none: an induction on the number of the variables of a polynomial that is multilinear; the proof is long"}
 Let $0 \le r \le m$, and let $F$ be a field. Let $f \ne 0$ be a polynomial over $F$ in $m$ variables, of degree at most 1 in each variable and of total degree at most $r$. Then $f$ is nonzero at $2^{m-r}$ or more points of $\{0, 1\}^m$.
 :::
 
@@ -44,7 +44,7 @@ Let $f = x_1 x_2 + x_3 x_4$, with $m = 4$ and total degree 2. By @prop:rmc-zeros
 
 The definition of $\operatorname{RM}(r, m)$ makes sense over $\mathbb{F}_q$. We have $x^q = x$ for all $x \in \mathbb{F}_q$, so we may reduce each exponent to at most $q - 1$. Different reduced polynomials give different functions (@exr:rmc-dim-q). The generalized Reed-Muller code of order $r$ consists of the words $(f(x))_{x \in \mathbb{F}_q^m}$ for all polynomials $f$ of total degree at most $r$. Its length is $q^m$. For $q = 2$ it is $\operatorname{RM}(r, m)$. For $m = 1$ and $r \le q - 1$ it is the Reed-Solomon code $\operatorname{RS}_q[q, r + 1]$ of Chapter 7.
 
-::: proposition prop:rmc-grm (Distance of the generalized codes)
+::: proposition prop:rmc-grm (Distance of the generalized codes) {lean="none: the theorem of Kasami, Lin and Peterson on the generalized codes is not in Mathlib; the proof is long"}
 Let $m \ge 1$ and $0 \le r < m(q - 1)$. Write $r = a(q - 1) + b$ with integers $a \ge 0$ and $0 \le b < q - 1$. Then the generalized Reed-Muller code of order $r$ over $\mathbb{F}_q$ in $m$ variables has minimum distance
 $$ d = (q - b) \, q^{m - a - 1} . $$ {#eq:rmc-grm}
 :::

@@ -1,7 +1,7 @@
 ---
 title: Định lý Rouché
 source: content/N5-complex-analysis/07-argument-principle/03-argp-rouche.md
-source_hash: "4ced2435"
+source_hash: "1ca0fb97"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Định lý
 
-::: theorem thm:argp-rouche (Định lý Rouché)
+::: theorem thm:argp-rouche (Định lý Rouché) {lean="none: rests on thm:argp-argument-principle"}
 Cho $U$ mở, và cho $f$ và $g$ chỉnh hình trên $U$. Cho $\Gamma$ là một chu trình trong $U$ với $n(\Gamma, w) = 0$ với mọi $w \notin U$. Nếu
 $$ |f(z) - g(z)| < |f(z)| \qquad \text{với mọi } z \in \Gamma^* , $$ {#eq:argp-rouche}
 thì $\sum_a n(\Gamma, a) \, m_a(f) = \sum_a n(\Gamma, a) \, m_a(g)$, trong đó $m_a(f)$ và $m_a(g)$ là cấp của các không điểm của $f$ và $g$ tại $a$. Đặc biệt, nếu $\gamma$ chạy một lần quanh một miền bị chặn $D$ với $\bar D \subseteq U$, thì $f$ và $g$ có cùng số không điểm trong $D$.
@@ -48,7 +48,7 @@ Các không điểm của $z^5 + 3z + 1$ và các đường tròn $|z| = 1$ và 
 
 ## Các không điểm phụ thuộc liên tục vào các hệ số
 
-::: corollary cor:argp-roots-continuous (Các nghiệm di chuyển liên tục)
+::: corollary cor:argp-roots-continuous (Các nghiệm di chuyển liên tục) {lean="none: rests on thm:argp-rouche"}
 Cho $p$ là một đa thức bậc $n$ có một không điểm cấp $m$ tại $a$, và cho $\varepsilon > 0$ nhỏ hơn khoảng cách từ $a$ đến các không điểm khác của $p$. Khi đó có $\eta > 0$ sao cho mọi đa thức $q$ bậc không quá $n$ có các hệ số sai khác các hệ số của $p$ ít hơn $\eta$ có đúng $m$ không điểm trong $D(a, \varepsilon)$.
 :::
 

@@ -8,7 +8,7 @@ The mapping theorem says nothing about the boundary. This section states what ha
 
 Let $J$ be a Jordan curve. By the Jordan curve theorem (@thm:jordan-curve) its complement has two components, a bounded inside $U$ and an unbounded outside, and $J$ is the boundary of each. The complement of $U$ is $J$ together with the outside. This set is closed, connected and unbounded, so $U$ is simply connected by @ex:rmt-complement. So the inside of a Jordan curve has a Riemann map.
 
-::: theorem thm:rmt-caratheodory (Carathéodory)
+::: theorem thm:rmt-caratheodory (Carathéodory) {lean="none: the theorem of Caratheodory on the boundary is not in Mathlib; the proof is long"}
 Let $U$ be the inside of a Jordan curve $J$, and let $f \colon U \to \mathbb{D}$ be conformal. Then $f$ extends to a homeomorphism of $\bar U = U \cup J$ onto the closed disc $\bar{\mathbb{D}}$.
 :::
 
@@ -51,13 +51,13 @@ The Koebe function maps the circles $|z| = 0.2, 0.4, 0.6, 0.8$ and twelve radii 
 
 So the Koebe function is a normalized univalent map whose image contains $D(0, \frac14)$ and no larger disc about $0$. The next theorem says that this is the worst case.
 
-::: theorem thm:rmt-koebe-quarter (Koebe quarter theorem)
+::: theorem thm:rmt-koebe-quarter (Koebe quarter theorem) {lean="none: the area theorem and the bound of Bieberbach are not in Mathlib; the proof is long"}
 Let $f$ be univalent on $\mathbb{D}$ with $f(0) = 0$ and $f'(0) = 1$. Then $f(\mathbb{D}) \supseteq D(0, \frac14)$. The Koebe function shows that the constant $\frac14$ cannot be made larger.
 :::
 
 We call @thm:rmt-koebe-quarter the **Koebe quarter theorem**. Koebe proved that some constant works, and Bieberbach found the value $\frac14$. The proof uses an area estimate for the coefficients of univalent maps, and @exr:rmt-quarter leads through it. We use the theorem only in the next corollary.
 
-::: corollary cor:rmt-conformal-radius (Conformal radius and distance)
+::: corollary cor:rmt-conformal-radius (Conformal radius and distance) {lean="none: rests on thm:rmt-koebe-quarter"}
 Let $U \ne \mathbb{C}$ be simply connected, $a \in U$, $d$ the distance from $a$ to $\mathbb{C} \setminus U$, and $f$ the Riemann map of $U$ with base point $a$. Then
 $$ \frac{1}{4d} \le f'(a) \le \frac{1}{d}. $$ {#eq:rmt-conformal-radius}
 So the conformal radius $R = 1/f'(a)$ satisfies $d \le R \le 4d$.

@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Laurent
 source: content/N5-complex-analysis/05-laurent/01-laur-annulus.md
-source_hash: "51d0e413"
+source_hash: "a97080ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Tổng là một hàm hữu tỉ có cực điểm tại $1/2$ và $3$, trên ha
 Hình vành khăn $A(a; r, R)$ với $r = 1$ và $R = 3$, các đường tròn $C(a, \rho_1)$ và $C(a, \rho_2)$ với $\rho_1 = 1.5$ và $\rho_2 = 2.5$, và một điểm $z$ với $|z - a| = 2$ nằm giữa chúng. Trên đường tròn ngoài $|z - a| / |\zeta - a| = 0.8$, và trên đường tròn trong $|\zeta - a| / |z - a| = 0.75$. Cả hai tỉ số đều nhỏ hơn $1$, nên cả hai chuỗi hình học đều hội tụ.
 :::
 
-::: theorem thm:laur-laurent (Định lý Laurent)
+::: theorem thm:laur-laurent (Định lý Laurent) {lean="none: Mathlib has no Laurent expansion on an annulus"}
 Cho $f$ chỉnh hình trên hình vành khăn $A = A(a; r, R)$. Khi đó
 $$ f(z) = \sum_{n = -\infty}^{\infty} c_n (z - a)^n \quad (z \in A), \qquad c_n = \frac{1}{2\pi i} \oint_{C(a, \rho)} \frac{f(\zeta)}{(\zeta - a)^{n + 1}} \, d\zeta , $$ {#eq:laur-coefficients}
 trong đó $\rho$ là một bán kính bất kỳ với $r < \rho < R$. Các hệ số không phụ thuộc vào $\rho$. Chuỗi hội tụ tuyệt đối trên $A$, và hội tụ đều trên mỗi hình vành khăn đóng $\rho_1 \le |z - a| \le \rho_2$ với $r < \rho_1 \le \rho_2 < R$.
@@ -73,7 +73,7 @@ Công thức @eq:laur-coefficients với $n \ge 0$ trông giống công thức @
 
 ## Tính duy nhất và độ lớn của các hệ số
 
-::: proposition prop:laur-uniqueness (Tính duy nhất của chuỗi Laurent)
+::: proposition prop:laur-uniqueness (Tính duy nhất của chuỗi Laurent) {lean="none: needs the uniform convergence of a Laurent series on circles and an integration term by term; the proof is long"}
 Cho $\sum_{n \in \mathbb{Z}} b_n (z - a)^n$ hội tụ tới $f(z)$ tại mỗi điểm của hình vành khăn $A(a; r, R)$. Khi đó $b_n = c_n$ với mọi $n$, với $c_n$ như trong @eq:laur-coefficients.
 :::
 

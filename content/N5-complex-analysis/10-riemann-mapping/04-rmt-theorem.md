@@ -6,7 +6,7 @@ Riemann stated the theorem in his dissertation of 1851 and proved it with an arg
 
 ## The statement
 
-::: theorem thm:rmt-riemann-mapping (Riemann mapping theorem)
+::: theorem thm:rmt-riemann-mapping (Riemann mapping theorem) {lean="none: rests on prop:rmt-extremal and prop:rmt-onto"}
 Let $U \ne \mathbb{C}$ be a simply connected region and let $a \in U$. Then there is a unique conformal map $f$ of $U$ onto $\mathbb{D}$ with $f(a) = 0$ and $f'(a) > 0$.
 :::
 
@@ -33,7 +33,7 @@ so $e^{i\theta} = 1$ and $f_2 = T \circ f_1 = f_1$.
 
 The theorem sorts the simply connected regions. Conformal equivalence is an equivalence relation (@def:conf-equivalent, @prop:conf-inverse), and the theorem puts every simply connected region other than $\mathbb{C}$ into the class of $\mathbb{D}$.
 
-::: corollary cor:rmt-two-classes (Two classes)
+::: corollary cor:rmt-two-classes (Two classes) {lean="none: rests on thm:rmt-riemann-mapping"}
 Any two simply connected regions other than $\mathbb{C}$ are conformally equivalent. Up to conformal equivalence there are exactly two simply connected regions, $\mathbb{C}$ and $\mathbb{D}$.
 :::
 

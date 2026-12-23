@@ -8,7 +8,7 @@ Chapter 2 defined the automorphism group for binary codes (@def:lcod-automorphis
 
 For $u$ with $\gcd(u, n) = 1$ let $\mu_u$ be the permutation that moves the letter at position $i$ to the position $ui$.
 
-::: proposition prop:cycc-multiplier (Multipliers)
+::: proposition prop:cycc-multiplier (Multipliers) {lean="none: rests on thm:cycc-zeros"}
 Let $\gcd(n, q) = 1$, and let $C$ be a cyclic code of length $n$ over $\mathbb{F}_q$ with the defining set $T$.
 
 1. For $\gcd(u, n) = 1$, $\mu_u$ maps $C$ onto the cyclic code with the defining set $u^{-1} T$.
@@ -28,13 +28,13 @@ In terms of polynomials $\mu_q$ is the map $c(x) \mapsto c(x^q)$. For $\mathcal{
 
 An extended quadratic residue code has more symmetries. Write $\infty$ for the added position. It holds the sum of the other letters, so each word of the extended code has even weight. The positions are now $\mathbb{Z}/p\mathbb{Z} \cup \{\infty\}$.
 
-::: proposition prop:cycc-gleason-prange (Gleason and Prange)
+::: proposition prop:cycc-gleason-prange (Gleason and Prange) {lean="none: the action of the projective special linear group on the extended quadratic residue codes is not in Mathlib; the proof is long"}
 Let $C$ be a binary quadratic residue code of prime length $p$, and let $a, b, c, d \in \mathbb{Z}/p\mathbb{Z}$ with $ad - bc = 1$. Then the permutation $i \mapsto (a i + b)/(c i + d)$ of the positions is an automorphism of the extended code $\widehat{C}$. Here $\infty$ goes to $a/c$, a position $i$ with $ci + d = 0$ goes to $\infty$, and for $c = 0$ the position $\infty$ is fixed.
 :::
 
 We do not prove this. A proof is in [@macwilliams1977, Chapter 16]. For $c = 0$ the maps are $i \mapsto a^2 i + ab$, which come from the shift and from $\mu_u$ with $u = a^2 \in Q$. The new one is $i \mapsto -1/i$. For the twelve codes of the table in Section 6.6, `TestResidue` applies it to a basis and confirms the result.
 
-::: corollary cor:cycc-odd-distance (The minimum distance is odd)
+::: corollary cor:cycc-odd-distance (The minimum distance is odd) {lean="none: rests on prop:cycc-gleason-prange"}
 The minimum distance of a binary quadratic residue code is odd. So @thm:cycc-square-root holds for the minimum distance $d$.
 :::
 

@@ -6,7 +6,7 @@ For length 100 each bound is a number. For long codes we compare rates, and each
 $$ \alpha_q(\delta) = \limsup_{n \to \infty} \frac{1}{n} \log_q A_q(n, \lceil \delta n \rceil) . $$ {#eq:cbd-alpha}
 This is the best rate that arbitrarily long codes with relative distance at least $\delta$ can approach. As before, $\theta = 1 - 1/q$, and $h_q$ is the $q$-ary entropy function (@def:chan-entropy).
 
-::: theorem thm:cbd-asymptotic (The bounds for long codes)
+::: theorem thm:cbd-asymptotic (The bounds for long codes) {lean="none: rests on thm:chan-ball-entropy"}
 Let $q \ge 2$ and $0 < \delta < \theta$.
 
 1. For every $n \ge 1$ we have $A_q(n, \lceil \delta n \rceil) \ge q^{(1 - h_q(\delta)) n}$. If $q$ is a prime power and $\delta n > 1$, some linear code of length $n$ over $\mathbb{F}_q$ has relative distance at least $\delta$ and rate at least $1 - h_q(\delta)$.
@@ -50,7 +50,7 @@ For $q = 2$ the Hamming bound is better than the Plotkin bound for small $\delta
 
 Two more upper bounds are drawn in the figure. The first one improves the Hamming bound for every $\delta$. P. Elias and L. A. Bassalygo found it independently.
 
-::: proposition prop:cbd-elias (The Elias-Bassalygo bound, stated)
+::: proposition prop:cbd-elias (The Elias-Bassalygo bound, stated) {lean="none: rests on prop:ldec-elias-bassalygo"}
 Let $q \ge 2$ and $0 < \delta < \theta$. Then
 $$ \alpha_q(\delta) \le 1 - h_q\bigl( \theta - \sqrt{\theta (\theta - \delta)} \bigr) . $$ {#eq:cbd-elias}
 For $q = 2$ the number in the bracket is $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$.
@@ -58,7 +58,7 @@ For $q = 2$ the number in the bracket is $\frac{1}{2} (1 - \sqrt{1 - 2\delta})$.
 
 Chapter 13 proves it from a bound for the number of codewords in one ball, which also limits list decoding.
 
-::: proposition prop:cbd-mrrw (The bound of McEliece, Rodemich, Rumsey and Welch, stated)
+::: proposition prop:cbd-mrrw (The bound of McEliece, Rodemich, Rumsey and Welch, stated) {lean="none: needs the asymptotic behaviour of the zeros of the Krawtchouk polynomials, which Mathlib does not have"}
 For $0 < \delta < 1/2$,
 $$ \alpha_2(\delta) \le h\Bigl( \frac{1}{2} - \sqrt{\delta (1 - \delta)} \Bigr) . $$ {#eq:cbd-mrrw}
 :::
@@ -106,7 +106,7 @@ Let $C_1, C_2, \dots$ be codes over one fixed alphabet, whose lengths tend to in
 
 Such codes send a fixed fraction of message symbols and correct a fixed fraction of errors at every length. By @thm:cbd-asymptotic they exist for every $q$. We can say more: most linear codes form such families.
 
-::: proposition prop:cbd-random-good (Random linear codes are good)
+::: proposition prop:cbd-random-good (Random linear codes are good) {lean="none: rests on prop:cbd-random-linear"}
 Let $q$ be a prime power, $0 < \delta < \theta$ and $0 < \varepsilon < 1 - h_q(\delta)$. Let $n$ be so large that $k = \lfloor (1 - h_q(\delta) - \varepsilon) n \rfloor \ge 1$. Then a uniformly random $[n, k]_q$ code has relative distance at least $\delta$ with probability at least $1 - q^{-\varepsilon n}$.
 :::
 

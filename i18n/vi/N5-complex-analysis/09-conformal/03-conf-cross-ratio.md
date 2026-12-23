@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/N5-complex-analysis/09-conformal/03-conf-cross-ratio.md
-source_hash: "acc37e6d"
+source_hash: "bc5c8c0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $z_1, z_2, z_3 \in \hat{\mathbb{C}}$ phân biệt. Ánh xạ
 $$ S(z) = \frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)} $$ {#eq:conf-to-zero-one-inf}
 là một ánh xạ Möbius với $S(z_1) = 0$, $S(z_2) = 1$ và $S(z_3) = \infty$. Định thức của nó là $(z_2 - z_3)(z_2 - z_1)(z_1 - z_3) \ne 0$. Nếu một trong các điểm là $\infty$, ta bỏ hai nhân tử chứa nó: với $z_3 = \infty$ ánh xạ là $S(z) = \frac{z - z_1}{z_2 - z_1}$, và với $z_1 = \infty$ nó là $S(z) = \frac{z_2 - z_3}{z - z_3}$.
 
-::: proposition prop:conf-three-points (Ba điểm xác định một ánh xạ Möbius)
+::: proposition prop:conf-three-points (Ba điểm xác định một ánh xạ Möbius) {lean="none: needs a matrix for each triple of points of the extended plane with several cases for infinity; the proof is long"}
 Cho $z_1, z_2, z_3$ là các điểm phân biệt của $\hat{\mathbb{C}}$, và cho $w_1, w_2, w_3$ là các điểm phân biệt của $\hat{\mathbb{C}}$. Có đúng một ánh xạ Möbius $T$ với $T(z_j) = w_j$ với $j = 1, 2, 3$.
 :::
 

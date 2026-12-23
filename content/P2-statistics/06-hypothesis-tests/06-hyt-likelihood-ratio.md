@@ -39,7 +39,7 @@ So the t test, which Student found from the law of his statistic, also comes out
 
 In the t test the law of $\Lambda_n$ is exact. In most models it is not, but for large $n$ the law of $-2 \ln \Lambda_n$ under $H_0$ does not depend on the model.
 
-::: theorem thm:hyt-wilks (Wilks)
+::: theorem thm:hyt-wilks (Wilks) {lean="none: rests on thm:mle-asymptotic-normal"}
 1. Let $\Theta \subseteq \mathbb R$ be an open interval, let the model satisfy the conditions of @thm:mle-asymptotic-normal, and let $H_0 : \theta = \theta_0$. Under $\theta_0$, $-2 \ln \Lambda_n$ converges in law to $\chi^2(1)$.
 2. Let $\Theta \subseteq \mathbb R^k$ be open, and let $\Theta_0$ be the set where $r$ smooth functions of $\theta$ vanish, with independent gradients. Under regularity conditions and for $\theta_0 \in \Theta_0$, $-2 \ln \Lambda_n$ converges in law to $\chi^2(r)$ under $\theta_0$.
 :::

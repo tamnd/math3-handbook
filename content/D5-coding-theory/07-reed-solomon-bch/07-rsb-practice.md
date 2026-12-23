@@ -12,7 +12,7 @@ Let $C$ be an $[n, k]_q$ code and let $I \ge 1$. Write $I$ codewords $c^{(0)}, \
 
 So the letter $j$ of the codeword number $i$ goes to the position $jI + i$, for $0 \le i < I$ and $0 \le j < n$.
 
-::: proposition prop:rsb-interleave (Bursts and interleaving)
+::: proposition prop:rsb-interleave (Bursts and interleaving) {lean="none: needs the interleaving map on words with its dimension, distance and action on cyclic bursts; the proof is long"}
 Let $C$ be an $[n, k, d]_q$ code with $k \ge 1$, and let $I \ge 1$. The interleaved code of depth $I$ is an $[In, Ik, d]_q$ code. Let $1 \le b \le n$. Then a cyclic burst of length at most $Ib$ (@def:cycc-burst) changes at most $b$ letters in each of the $I$ codewords.
 :::
 

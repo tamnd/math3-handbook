@@ -1,7 +1,7 @@
 ---
 title: Phân thức đơn giản
 source: content/N5-complex-analysis/05-laurent/07-laur-partial-fractions.md
-source_hash: "22c08046"
+source_hash: "2ab1b103"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ N1 đã lấy tích phân các hàm hữu tỉ bằng phân thức đơn giản 
 
 ## Phép phân tích
 
-::: corollary cor:laur-partial-fractions (Phân thức đơn giản)
+::: corollary cor:laur-partial-fractions (Phân thức đơn giản) {lean="none: Mathlib has only the algebraic form for coprime factors; the step to the principal parts at the zeros is long"}
 Cho $P$ và $Q$ là các đa thức không có không điểm chung, với $Q$ khác hằng. Cho $a_1, \dots, a_k$ là các không điểm phân biệt của $Q$, với các cấp $m_1, \dots, m_k$. Khi đó có một đa thức $S$ và các số $A_{jn}$ với
 $$ \frac{P(z)}{Q(z)} = S(z) + \sum_{j = 1}^{k} \sum_{n = 1}^{m_j} \frac{A_{jn}}{(z - a_j)^n} . $$ {#eq:laur-partial-fractions}
 Ở đây $S$ là thương trong phép chia $P$ cho $Q$, và $\sum_n A_{jn} (z - a_j)^{-n}$ là phần chính của $P/Q$ tại $a_j$. Phép phân tích là duy nhất.

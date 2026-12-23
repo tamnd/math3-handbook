@@ -1,7 +1,7 @@
 ---
 title: Tính toán với công thức
 source: content/N5-complex-analysis/04-integral-formula/08-cif-computing.md
-source_hash: "c33a572c"
+source_hash: "48a0062c"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Các tổng trực tiếp tốn khoảng $N (m + 1)$ phép toán. Một biến �
 
 Sai số của @eq:cif-discrete có một dạng chính xác. Hệ số $a_n$ dùng chung $N$ điểm mẫu với các hệ số $a_{n + N}, a_{n + 2N}, \dots$, và tổng không thể phân biệt chúng. Hiện tượng này gọi là [sự chồng phổ]{.idx}.
 
-::: proposition prop:cif-trapezoid-error (Sai số của công thức rời rạc)
+::: proposition prop:cif-trapezoid-error (Sai số của công thức rời rạc) {lean="none: needs the exchange of a power series with the sums over the roots of unity; the proof is long"}
 Cho $f$ chỉnh hình trên $D(a, R)$, cho $0 < r < \rho < R$, và cho $M = \max_{C(a, \rho)} |f|$. Cho $f(z) = \sum_m a_m (z - a)^m$. Khi đó với $0 \le n < N$,
 $$ \tilde a_n = \sum_{j = 0}^{\infty} a_{n + jN} \, r^{jN}, \qquad |\tilde a_n - a_n| \le \frac{M}{\rho^n} \, \frac{q^N}{1 - q^N}, \quad q = \frac{r}{\rho} . $$ {#eq:cif-aliasing}
 :::

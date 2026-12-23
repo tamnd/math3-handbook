@@ -54,7 +54,7 @@ G. D. Forney introduced concatenation with this problem in mind: find codes with
 
 The same plan gives long codes with a good distance.
 
-::: proposition prop:rsb-zyablov (Zyablov bound)
+::: proposition prop:rsb-zyablov (Zyablov bound) {lean="none: rests on thm:cbd-varshamov"}
 Let $q$ be a prime power, $\theta = 1 - 1/q$ and $0 < \delta < \theta$. Let $h_q^{-1}$ be the inverse of $h_q$ on $[0, \theta]$. For every $r$ with $0 < r < 1 - h_q(\delta)$ and every $\varepsilon > 0$ there are concatenated codes over $\mathbb{F}_q$, of arbitrarily large length, with relative distance at least $\delta - \varepsilon$ and rate at least
 $$ r \Bigl( 1 - \frac{\delta}{h_q^{-1}(1 - r)} \Bigr) - \varepsilon . $$ {#eq:rsb-zyablov}
 :::
@@ -67,7 +67,7 @@ For $q = 2$ and $\delta = 0.1$ the best value is $0.142$, with $r$ near $0.318$.
 
 A table search for the inner code is not a formula. In 1972 J. Justesen avoided the search. He took a different inner code for each position, from a list of codes most of which are good [@justesen1972].
 
-::: proposition prop:rsb-justesen (Justesen codes)
+::: proposition prop:rsb-justesen (Justesen codes) {lean="none: needs the ensemble of inner codes of Justesen and entropy estimates for binomial sums; the proof is long"}
 Let $0 < R < 1/2$. There are binary linear codes $C_1, C_2, \dots$, given by explicit formulas, whose lengths go to infinity and whose rates go to $R$. For each $\varepsilon > 0$ all but finitely many of them have relative distance at least
 $$ (1 - 2R) \, h^{-1}(1/2) - \varepsilon , \qquad h^{-1}(1/2) = 0.1100\ldots $$ {#eq:rsb-justesen}
 So these codes, from some index on, are an [[asymptotically-good-codes|asymptotically good family]].

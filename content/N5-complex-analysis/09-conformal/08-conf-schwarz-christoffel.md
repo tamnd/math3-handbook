@@ -8,7 +8,7 @@ The map $z \mapsto z^{\alpha}$ opens or closes the angle at $0$, and keeps the r
 
 Let $P$ be a bounded polygon with the vertices $w_1, \dots, w_n$ in the counterclockwise order, and let $(1 - \alpha_k)\pi$ be the interior angle at $w_k$, with $-1 < \alpha_k < 1$. So $\alpha_k \pi$ is the angle by which the boundary turns at $w_k$, and $\sum_k \alpha_k = 2$, since the boundary turns once around.
 
-::: theorem thm:conf-schwarz-christoffel (Schwarz-Christoffel formula)
+::: theorem thm:conf-schwarz-christoffel (Schwarz-Christoffel formula) {lean="none: the formula of Schwarz and Christoffel is not in Mathlib; the proof is long"}
 Let $f$ be a conformal map of $\mathbb{H}$ onto the interior of $P$ that extends continuously to the real axis, with $f(x_k) = w_k$ at real points $x_1 < x_2 < \dots < x_n$, and with $f(\infty)$ on a side of $P$. Then there are constants $A \ne 0$ and $B$ with
 $$ f(z) = A \int_0^z \prod_{k=1}^n (\zeta - x_k)^{-\alpha_k} \, d\zeta + B , $$ {#eq:conf-schwarz-christoffel}
 where each power is the branch on $\mathbb{H}$ with the argument of $\zeta - x_k$ in $(0, \pi)$.

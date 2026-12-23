@@ -56,7 +56,7 @@ By a *circle in* $\hat{\mathbb{C}}$ we mean a circle in $\mathbb{C}$ or a line i
 $$ A z \bar z + \bar\beta z + \beta \bar z + D = 0 , \qquad A, D \in \mathbb{R}, \quad \beta \in \mathbb{C}, \quad |\beta|^2 > AD . $$ {#eq:conf-circle}
 For $A \ne 0$ this is the circle with the centre $-\beta/A$ and the radius $\sqrt{|\beta|^2 - AD}/|A|$, and for $A = 0$ it is a line. This is @eq:hol-circle-equation in complex form.
 
-::: theorem thm:conf-circles (Circles go to circles)
+::: theorem thm:conf-circles (Circles go to circles) {lean="none: needs the circles of the extended plane and a split of a map into simple maps; the proof is long"}
 A Möbius transformation maps each circle in $\hat{\mathbb{C}}$ onto a circle in $\hat{\mathbb{C}}$.
 :::
 

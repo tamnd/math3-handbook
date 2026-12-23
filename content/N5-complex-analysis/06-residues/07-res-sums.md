@@ -22,7 +22,7 @@ On the vertical sides $z = \pm (N + \frac12) + iy$. The cotangent has the period
 
 ## Sums of rational functions
 
-::: theorem thm:res-series-sum (Sums by residues)
+::: theorem thm:res-series-sum (Sums by residues) {lean="none: rests on thm:res-residue-theorem"}
 Let $f = P/Q$ be a rational function with $\deg Q \ge \deg P + 2$, and let $a_1, \dots, a_k$ be its poles. Then
 $$ \sum_{n \in \mathbb{Z}, \, n \ne a_j} f(n) = -\sum_{j=1}^{k} \operatorname{Res}\big( \pi \cot(\pi z) f(z), a_j \big) , $$ {#eq:res-series-sum}
 where the sum on the left runs over the integers that are not poles of $f$, and converges absolutely.

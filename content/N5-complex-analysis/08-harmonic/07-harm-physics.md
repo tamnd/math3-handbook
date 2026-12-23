@@ -53,7 +53,7 @@ $$ Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2} = \frac{1}{\pi} \operatorname{Im} 
 The Poisson kernel $Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2}$ of the upper half plane for $-3 \le x \le 3$ and the heights $y = 0.25$, $0.5$ and $1$. The peaks are $1/(\pi y) \approx 1.27$, $0.64$ and $0.32$. Each curve has the integral $1$ over $\mathbb{R}$.
 :::
 
-::: proposition prop:harm-half-plane (Dirichlet problem in the half plane)
+::: proposition prop:harm-half-plane (Dirichlet problem in the half plane) {lean="none: the Poisson integral of the half plane is not in Mathlib; the proof is long"}
 Let $g$ be continuous and bounded on $\mathbb{R}$. Then
 $$ u(x + iy) = \int_{-\infty}^{\infty} Q_y(x - t) \, g(t) \, dt = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{y \, g(t)}{(x - t)^2 + y^2} \, dt $$
 is harmonic on $\mathbb{H}$, $|u| \le \sup |g|$, and $u(z) \to g(x_0)$ as $z \to x_0 \in \mathbb{R}$ from $\mathbb{H}$.

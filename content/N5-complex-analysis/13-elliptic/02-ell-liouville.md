@@ -47,7 +47,7 @@ As @fig:ell-parallelogram-contour shows, the bottom side is $z = a + t \omega_1$
 ::: lean lem:ell-opposite-sides
 :::
 
-::: theorem thm:ell-residue-sum (Liouville's second theorem)
+::: theorem thm:ell-residue-sum (Liouville's second theorem) {lean="none: rests on thm:res-residue-theorem"}
 Let $f$ be elliptic, and let no pole of $f$ lie on $\partial P_a$. Then the sum of the residues of $f$ at its poles in $P_a$ is $0$.
 :::
 
@@ -55,7 +55,7 @@ Let $f$ be elliptic, and let no pole of $f$ lie on $\partial P_a$. Then the sum 
 By the residue theorem (@thm:res-residue-theorem), $2\pi i$ times the sum of the residues inside is $\int_{\partial P_a} f(z) \, dz$, and this integral is $0$ by @lem:ell-opposite-sides.
 :::
 
-::: corollary cor:ell-no-order-one (No single simple pole)
+::: corollary cor:ell-no-order-one (No single simple pole) {lean="none: rests on thm:ell-residue-sum"}
 No elliptic function has exactly one pole in $P_a$, a simple one.
 :::
 
@@ -76,7 +76,7 @@ The **order of an elliptic function** $f$ is the number of its poles in a fundam
 
 The order does not depend on $a$, by the same argument as for the residues. A constant has order $0$, and by @thm:ell-liouville-constant it is the only kind of elliptic function with order $0$. By @cor:ell-no-order-one there is no elliptic function of order $1$. So a nonconstant elliptic function has order at least $2$.
 
-::: theorem thm:ell-zeros-poles (Liouville's third theorem)
+::: theorem thm:ell-zeros-poles (Liouville's third theorem) {lean="none: rests on thm:argp-argument-principle"}
 Let $f$ be a nonconstant elliptic function of order $n$, and $c \in \mathbb{C}$. Then the equation $f(z) = c$ has exactly $n$ solutions in $P_a$, each counted with its multiplicity.
 :::
 
@@ -88,7 +88,7 @@ where $Z$ is the number of zeros and $N = n$ the number of poles in $P_a$, count
 
 ## Abel's relation
 
-::: theorem thm:ell-abel (Abel's relation)
+::: theorem thm:ell-abel (Abel's relation) {lean="none: rests on thm:argp-argument-principle"}
 Let $f$ be a nonconstant elliptic function. Let $a_1, \dots, a_n$ be its zeros and $b_1, \dots, b_n$ its poles in $P_a$, each listed as often as its multiplicity, with none on $\partial P_a$. Then
 $$ a_1 + \dots + a_n - (b_1 + \dots + b_n) \in \Lambda . $$ {#eq:ell-abel}
 :::

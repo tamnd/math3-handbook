@@ -4,7 +4,7 @@ title: Simply connected regions
 
 Chapter 3 defined a simply connected region by homotopy: every closed curve can be shrunk to a point (@def:cint-simply-connected). Other conditions appear in other books: winding numbers, primitives, logarithms. The mapping theorem closes a circle of implications and shows that all these conditions agree.
 
-::: theorem thm:rmt-simply-connected (Simply connected regions)
+::: theorem thm:rmt-simply-connected (Simply connected regions) {lean="none: rests on thm:rmt-riemann-mapping"}
 For a region $U \subseteq \mathbb{C}$ the following are equivalent.
 
 1. $U$ is simply connected: every closed curve in $U$ is null-homotopic in $U$.

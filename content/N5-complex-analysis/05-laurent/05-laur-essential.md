@@ -49,7 +49,7 @@ The points $z_k$ with $e^{1/z_k} = 2i$ (dots) and with $e^{1/z_k} = -1$ (hollow 
 
 In 1879 and 1880 Émile Picard proved that the example $e^{1/z}$ shows the general case. We state his theorem without proof. The proofs need tools that this book does not build, such as the modular function or the theorems of Bloch and Montel.
 
-::: theorem thm:laur-picard (Picard's great theorem)
+::: theorem thm:laur-picard (Picard's great theorem) {lean="none: the great theorem of Picard is not in Mathlib"}
 Let $f$ have an essential singularity at $a$. Then in each punctured disc about $a$ where $f$ is holomorphic, $f$ takes every complex value infinitely often, with at most one exception.
 :::
 

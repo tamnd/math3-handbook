@@ -1,14 +1,14 @@
 ---
 title: "Những mã tốt có thể viết ra được"
 source: content/D5-coding-theory/04-bounds/07-cbd-explicit.md
-source_hash: "a0e56899"
+source_hash: "d3966c89"
 translator: agent
 reviewed_by: ""
 ---
 
 Phần lớn các mã tuyến tính đều tốt, nhưng những họ mã mà ta viết ra được bằng một công thức ngắn thường không tốt. Mục này xem xét các họ đầu tiên, rồi những điều đã biết về các họ tốt hơn.
 
-::: proposition prop:cbd-hamming-not-good (Các mã Hamming không tốt)
+::: proposition prop:cbd-hamming-not-good (Các mã Hamming không tốt) {lean="none: rests on thm:hgol-hamming-perfect"}
 Cho $q$ là một lũy thừa của số nguyên tố. Với $r \ge 2$, cho $H_r$ là một ma trận mà các cột là một vectơ khác không lấy từ mỗi đường thẳng qua 0 trong $\mathbb{F}_q^r$.
 
 1. Các mã có ma trận kiểm tra $H_r$ là các mã Hamming $q$-phân. Chúng có $n = (q^r - 1)/(q - 1)$, $k = n - r$ và $d = 3$. Tốc độ của chúng dần tới 1 và khoảng cách tương đối dần tới 0.

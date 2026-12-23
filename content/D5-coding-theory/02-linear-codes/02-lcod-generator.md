@@ -20,7 +20,7 @@ A binary $[400, 200]$ code has $2^{200}$ codewords, but its generator matrix has
 
 A code has many generator matrices, one for each ordered basis. Row operations change the basis and not the code.
 
-::: theorem thm:lcod-systematic (Systematic form)
+::: theorem thm:lcod-systematic (Systematic form) {lean="none: needs a permutation of the positions that brings an information set to the front; the proof with block matrices is long"}
 Let $C$ be an $[n, k]_q$ code with $k \ge 1$. After a suitable permutation of the $n$ positions, $C$ has a generator matrix of the form $[\, I_k \mid A \,]$ with a $k \times (n - k)$ matrix $A$.
 :::
 

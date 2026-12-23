@@ -1,7 +1,7 @@
 ---
 title: Công thức Schwarz-Christoffel
 source: content/N5-complex-analysis/09-conformal/08-conf-schwarz-christoffel.md
-source_hash: "e25860a3"
+source_hash: "5680b493"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Cho $P$ là một đa giác bị chặn với các đỉnh $w_1, \dots, w_n$ theo thứ tự ngược chiều kim đồng hồ, và cho $(1 - \alpha_k)\pi$ là góc trong tại $w_k$, với $-1 < \alpha_k < 1$. Vậy $\alpha_k \pi$ là góc mà biên quay tại $w_k$, và $\sum_k \alpha_k = 2$, vì biên quay đúng một vòng.
 
-::: theorem thm:conf-schwarz-christoffel (Công thức Schwarz-Christoffel)
+::: theorem thm:conf-schwarz-christoffel (Công thức Schwarz-Christoffel) {lean="none: the formula of Schwarz and Christoffel is not in Mathlib; the proof is long"}
 Cho $f$ là một ánh xạ bảo giác từ $\mathbb{H}$ lên phần trong của $P$, thác triển liên tục tới trục thực, với $f(x_k) = w_k$ tại các điểm thực $x_1 < x_2 < \dots < x_n$, và với $f(\infty)$ nằm trên một cạnh của $P$. Khi đó có các hằng số $A \ne 0$ và $B$ sao cho
 $$ f(z) = A \int_0^z \prod_{k=1}^n (\zeta - x_k)^{-\alpha_k} \, d\zeta + B , $$ {#eq:conf-schwarz-christoffel}
 trong đó mỗi lũy thừa là nhánh trên $\mathbb{H}$ có acgumen của $\zeta - x_k$ trong $(0, \pi)$.

@@ -17,7 +17,7 @@ is the **t distribution** with $k$ degrees of freedom, also called Student's $t$
 
 The denominator $\sqrt{V/k}$ has the mean square $\mathbb{E}[\frac{V}{k}] = 1$, and it is close to 1 for a large $k$. For a small $k$ it is often small, and then $T$ is large.
 
-::: proposition prop:sdist-t-density (The density of the $t$ law)
+::: proposition prop:sdist-t-density (The density of the $t$ law) {lean="none: Mathlib has no Student law and no density of a quotient of independent variables; the proof is long"}
 The law $t(k)$ has the density
 $$ f_k(t) = \frac{\Gamma\big(\frac{k + 1}{2}\big)}{\sqrt{k\pi} \, \Gamma\big(\frac{k}{2}\big)} \Big(1 + \frac{t^2}{k}\Big)^{-(k+1)/2} , \qquad t \in \mathbb{R} . $$ {#eq:sdist-t-density}
 :::

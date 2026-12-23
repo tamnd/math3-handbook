@@ -25,7 +25,7 @@ The level curves $|B| = 0.05$, $0.15$, $0.4$ and $0.8$ of the Blaschke product $
 
 The finite Blaschke products are the only functions of this kind.
 
-::: corollary cor:ent-finite-blaschke (Maps of the disc with modulus 1 on the circle)
+::: corollary cor:ent-finite-blaschke (Maps of the disc with modulus 1 on the circle) {lean="none: needs a product over the zeros in the disc and a count of the solutions; the proof is long"}
 Let $f$ be continuous on $\bar{\mathbb{D}}$, holomorphic on $\mathbb{D}$, and $|f(z)| = 1$ for $|z| = 1$. Then $f$ is a constant of modulus $1$ or a finite Blaschke product. A finite Blaschke product of degree $n$ takes each value $w \in \mathbb{D}$ exactly $n$ times in $\mathbb{D}$, counted with order.
 :::
 
@@ -43,7 +43,7 @@ So the finite Blaschke products are the maps of $\mathbb{D}$ onto $\mathbb{D}$ t
 
 A bounded holomorphic function on $\mathbb{D}$ can have infinitely many zeros, but they cannot approach the circle too slowly. Jensen's formula gives the exact condition.
 
-::: theorem thm:ent-blaschke-condition (The Blaschke condition)
+::: theorem thm:ent-blaschke-condition (The Blaschke condition) {lean="none: infinite Blaschke products are not in Mathlib; the proof is long"}
 1. Let $f$ be holomorphic and bounded on $\mathbb{D}$, not $0$ everywhere, and let $a_1, a_2, \dots$ be its zeros, repeated by their orders. Then $\sum_n (1 - |a_n|) < \infty$.
 2. Let $a_n \in \mathbb{D} \setminus \{0\}$ with $\sum_n (1 - |a_n|) < \infty$. Then the product @eq:ent-blaschke-infinite converges locally uniformly on $\mathbb{D}$. Its zeros are $0$, of order $m$, and the $a_n$, and $|B| < 1$ on $\mathbb{D}$.
 :::

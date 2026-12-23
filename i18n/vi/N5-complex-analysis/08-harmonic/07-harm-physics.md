@@ -1,7 +1,7 @@
 ---
 title: Vật lý trong mặt phẳng
 source: content/N5-complex-analysis/08-harmonic/07-harm-physics.md
-source_hash: "1bde637d"
+source_hash: "3b8999ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$ Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2} = \frac{1}{\pi} \operatorname{Im} 
 Nhân Poisson $Q_y(x) = \frac{1}{\pi} \frac{y}{x^2 + y^2}$ của nửa mặt phẳng trên với $-3 \le x \le 3$ và các độ cao $y = 0.25$, $0.5$ và $1$. Các đỉnh là $1/(\pi y) \approx 1.27$, $0.64$ và $0.32$. Mỗi đường cong có tích phân $1$ trên $\mathbb{R}$.
 :::
 
-::: proposition prop:harm-half-plane (Bài toán Dirichlet trong nửa mặt phẳng)
+::: proposition prop:harm-half-plane (Bài toán Dirichlet trong nửa mặt phẳng) {lean="none: the Poisson integral of the half plane is not in Mathlib; the proof is long"}
 Cho $g$ liên tục và bị chặn trên $\mathbb{R}$. Khi đó
 $$ u(x + iy) = \int_{-\infty}^{\infty} Q_y(x - t) \, g(t) \, dt = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{y \, g(t)}{(x - t)^2 + y^2} \, dt $$
 điều hòa trên $\mathbb{H}$, $|u| \le \sup |g|$, và $u(z) \to g(x_0)$ khi $z \to x_0 \in \mathbb{R}$ từ $\mathbb{H}$.

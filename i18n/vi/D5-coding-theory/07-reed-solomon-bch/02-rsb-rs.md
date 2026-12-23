@@ -1,7 +1,7 @@
 ---
 title: "Mã Reed-Solomon"
 source: content/D5-coding-theory/07-reed-solomon-bch/02-rsb-rs.md
-source_hash: "f1c4a8b0"
+source_hash: "cd3a2aff"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ \{ (v_1 f(\alpha_1), \dots, v_n f(\alpha_n)) : f \in \mathbb{F}_q[x], \ \deg 
 
 Mã này tương đương với $\operatorname{RS}_q[n, k]$ theo nghĩa của @def:lcod-equivalent. Vậy nó cũng là một mã $[n, k, n - k + 1]_q$.
 
-::: theorem thm:rsb-grs-dual (Mã đối ngẫu của một mã GRS)
+::: theorem thm:rsb-grs-dual (Mã đối ngẫu của một mã GRS) {lean="none: needs the sum of the values of a polynomial over the nodes with the Lagrange weights and a count of dimensions; the proof is long"}
 Cho $1 \le k < n$, và xét mã GRS có số chiều $k$ với các điểm $\alpha_i$ và các hệ số nhân $v_i$. Mã đối ngẫu của nó là mã GRS có số chiều $n - k$ với cùng các điểm đó và các hệ số nhân
 $$ u_i = \Bigl( v_i \prod_{j \ne i} (\alpha_i - \alpha_j) \Bigr)^{-1} \qquad (1 \le i \le n) . $$ {#eq:rsb-dual-multipliers}
 :::

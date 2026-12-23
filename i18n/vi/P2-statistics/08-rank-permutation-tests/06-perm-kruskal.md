@@ -1,7 +1,7 @@
 ---
 title: Nhiều nhóm và tương quan hạng
 source: content/P2-statistics/08-rank-permutation-tests/06-perm-kruskal.md
-source_hash: "9a598724"
+source_hash: "4600fc81"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ H = \frac{12}{N(N+1)} \sum_{i=1}^k n_i \Bigl(\bar R_i - \frac{N+1}{2}\Bigr)^2
 
 Với $k = 2$, $H$ là bình phương của tổng hạng đã chuẩn hóa, $\frac{(W - E W)^2}{\operatorname{Var} W}$. Tổng quát, $H$ là một thống kê hạng, nên phân phối của nó dưới giả thuyết không là như nhau với mọi phân phối liên tục, và một chương trình có thể tính nó bằng cách hoán vị các hạng. Trung bình và giới hạn của nó đơn giản.
 
-::: proposition prop:perm-kruskal-wallis-limit (Trung bình và giới hạn của $H$)
+::: proposition prop:perm-kruskal-wallis-limit (Trung bình và giới hạn của $H$) {lean="none: needs the central limit theorem for samples without replacement; Mathlib does not have it"}
 Dưới $H_0$, khi không có giá trị nào bằng nhau, $E H = k - 1$. Khi mọi $n_i \to \infty$, $H$ hội tụ theo phân phối về [[chi-squared-distribution|phân phối khi bình phương]] $\chi^2(k - 1)$.
 :::
 

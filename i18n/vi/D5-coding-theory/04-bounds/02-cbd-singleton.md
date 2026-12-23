@@ -1,7 +1,7 @@
 ---
 title: "Cận Singleton"
 source: content/D5-coding-theory/04-bounds/02-cbd-singleton.md
-source_hash: "36d5f104"
+source_hash: "448b7662"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Một mã $(n, M, d)_q$ với $M = q^{n - d + 1}$ được gọi là mã tách �
 
 Toàn bộ không gian $\mathbb{F}_q^n$, với $d = 1$, là mã MDS. Mã lặp $[n, 1, n]_q$ cũng vậy. Với $n \ge 2$, các từ có tổng các tọa độ bằng 0 tạo thành một mã MDS $[n, n - 1, 2]_q$. Ba họ này tồn tại với mọi $q$, và ta gọi chúng là các mã MDS tầm thường. Tetracode là một ví dụ khác. Trong Chương 7, các mã Reed-Solomon cho những mã MDS có độ dài đến $q$ với mọi số chiều.
 
-::: proposition prop:cbd-mds-columns (Mã MDS và các cột)
+::: proposition prop:cbd-mds-columns (Mã MDS và các cột) {lean="none: the four conditions on columns, information sets and the check matrix need a long chain of equivalences"}
 Cho $C$ là một mã $[n, k]_q$ với $1 \le k \le n$ và ma trận sinh $G$. Các mệnh đề sau là tương đương.
 
 1. Mã $C$ là một mã MDS.
@@ -54,7 +54,7 @@ Theo @thm:lcod-columns, $d$ là số nhỏ nhất các cột phụ thuộc của
 
 Vậy $k$ ký hiệu bất kỳ của một từ mã của một mã MDS xác định $n - k$ ký hiệu còn lại. Nếu $n - k$ ký hiệu bị xóa, ở những vị trí bất kỳ, ta có thể tính lại chúng. Các hệ thống lưu trữ dùng tính chất này.
 
-::: proposition prop:cbd-mds-dual (Mã đối ngẫu của một mã MDS)
+::: proposition prop:cbd-mds-dual (Mã đối ngẫu của một mã MDS) {lean="none: rests on prop:cbd-mds-columns"}
 Cho $1 \le k \le n - 1$. Mã $C$ có tham số $[n, k]_q$ là mã MDS khi và chỉ khi $C^{\perp}$ là mã MDS.
 :::
 
@@ -64,7 +64,7 @@ Mã đối ngẫu là một mã $[n, n - k]_q$, và $1 \le n - k \le n - 1$. M�
 
 Điều kiện về $k$ là cần thiết, vì với $k = n$ thì mã đối ngẫu là $\{0\}$, và mã này không có khoảng cách tối thiểu.
 
-::: proposition prop:cbd-binary-mds (Các mã MDS nhị phân)
+::: proposition prop:cbd-binary-mds (Các mã MDS nhị phân) {lean="none: rests on thm:lcod-systematic"}
 Cho $n \ge 1$. Các mã MDS tuyến tính nhị phân độ dài $n$ là mã lặp $[n, 1, n]$, toàn bộ không gian $[n, n, 1]$ và, khi $n \ge 2$, mã trọng số chẵn $[n, n - 1, 2]$.
 :::
 
@@ -80,7 +80,7 @@ Với $n = 2$, mã lặp và mã trọng số chẵn là cùng một mã $\{00, 
 
 Với $q$ và $k$ cố định, độ dài của một mã MDS bị chặn. Giả thuyết MDS bắt nguồn từ một câu hỏi của B. Segre năm 1955. Giả thuyết nói rằng một mã MDS tuyến tính trên $\mathbb{F}_q$ với $2 \le k \le q$ có độ dài nhiều nhất là $q + 1$, trừ khi $q$ chẵn và $k = 3$ hoặc $k = q - 1$. Trong các trường hợp ngoại lệ, độ dài nhiều nhất là $q + 2$. Với $k = 1$, độ dài không bị chặn, vì có các mã lặp. Một phần lớn của giả thuyết là một định lý của S. Ball.
 
-::: proposition prop:cbd-ball-mds (Định lý Ball, chỉ phát biểu)
+::: proposition prop:cbd-ball-mds (Định lý Ball, chỉ phát biểu) {lean="none: the theorem of Ball on MDS codes is not in Mathlib; the proof is long"}
 Cho $q = p^h$ với $p$ nguyên tố và $h \ge 1$, và cho $2 \le k \le p$. Mọi mã MDS tuyến tính có số chiều $k$ trên $\mathbb{F}_q$ đều có độ dài nhiều nhất là $q + 1$.
 :::
 

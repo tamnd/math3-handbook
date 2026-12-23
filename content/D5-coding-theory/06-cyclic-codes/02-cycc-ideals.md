@@ -57,7 +57,7 @@ Let $C$ be a cyclic code of length $n$ with the generator polynomial $g$. The **
 
 It is monic of degree $n - \deg g = \dim C$. A word $c$ lies in $C$ exactly when $c(x) h(x) = 0$ in $R_n$. For this says that $gh$ divides $ch$ in $\mathbb{F}_q[x]$, and so that $g$ divides $c$.
 
-::: theorem thm:cycc-dual (The dual of a cyclic code)
+::: theorem thm:cycc-dual (The dual of a cyclic code) {lean="none: needs the reversed check polynomial and the products of its shifts with all codewords; the proof is long"}
 Let $C$ be a cyclic code of length $n$ and dimension $k$ with the check polynomial $h = h_0 + h_1 x + \dots + h_k x^k$. Put
 $$ h^*(x) = x^k h(1/x) = h_k + h_{k-1} x + \dots + h_0 x^k . $$
 Then $h_0 \ne 0$, and the dual code $C^{\perp}$ is cyclic with the generator polynomial $h_0^{-1} h^*(x)$. For $k < n$ the words $h^*, x h^*, \dots, x^{n-k-1} h^*$ are the rows of a parity check matrix of $C$.
@@ -77,7 +77,7 @@ For $g = 1 + x + x^3$ we have $h = (x + 1)(x^3 + x^2 + 1) = 1 + x + x^2 + x^4$. 
 
 ## All cyclic codes of one length
 
-::: proposition prop:cycc-count (Number of cyclic codes)
+::: proposition prop:cycc-count (Number of cyclic codes) {lean="none: rests on thm:ffc-xn-factor"}
 Let $\gcd(n, q) = 1$, and let $s$ be the number of cyclotomic cosets of $q$ modulo $n$. Then there are $2^s$ cyclic codes of length $n$ over $\mathbb{F}_q$.
 :::
 

@@ -6,7 +6,7 @@ The residues of $f'/f$ are the orders of the zeros and minus the orders of the p
 
 ## The theorem
 
-::: theorem thm:argp-argument-principle (Argument principle)
+::: theorem thm:argp-argument-principle (Argument principle) {lean="none: rests on thm:res-residue-theorem"}
 Let $U$ be open, and let $f$ be meromorphic on $U$ and not identically $0$ on any component of $U$. Let $\Gamma$ be a cycle in $U$ that passes through no zero and no pole of $f$, with $n(\Gamma, w) = 0$ for each $w \notin U$. Then only finitely many zeros and poles $c$ of $f$ have $n(\Gamma, c) \ne 0$, and
 $$ \frac{1}{2\pi i} \oint_\Gamma \frac{f'(z)}{f(z)} \, dz = \sum_{a} n(\Gamma, a) \, m_a - \sum_{b} n(\Gamma, b) \, m_b , $$ {#eq:argp-principle}
 where $a$ runs over the zeros of $f$, $b$ over its poles, and $m_a$ and $m_b$ are their orders.

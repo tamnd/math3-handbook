@@ -26,7 +26,7 @@ A monomial is in a polynomial if its coefficient is not 0. The multiplicity is p
 Multiplicity at least 3 at a point. The six Hasse derivatives $Q^{[u,v]}$ with $u + v \le 2$, drawn as filled points, must vanish there. The others are free.
 :::
 
-::: proposition prop:ldec-hasse-conditions (The conditions for multiplicity r)
+::: proposition prop:ldec-hasse-conditions (The conditions for multiplicity r) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 Let $Q \ne 0$ and $r \ge 1$. The multiplicity of $Q$ at $(a, b)$ is the least $u + v$ with $Q^{[u,v]}(a, b) \ne 0$. It is at least $r$ if and only if $Q^{[u,v]}(a, b) = 0$ for all $u, v \ge 0$ with $u + v < r$. These are $r(r + 1)/2$ linear conditions on the coefficients of $Q$.
 :::
 

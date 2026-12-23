@@ -30,7 +30,7 @@ The functions $f_n(z) = z^2 + 1/n$ have the two simple zeros $\pm i/\sqrt n$, an
 
 ## Limits of univalent functions
 
-::: corollary cor:argp-univalent-limits (Limits of univalent functions)
+::: corollary cor:argp-univalent-limits (Limits of univalent functions) {lean="none: needs the theorem of Hurwitz on a region without one point and the connectedness of that region, which Mathlib does not have"}
 Let $U$ be a region, and let $f_n$ be univalent on $U$ with $f_n \to f$ locally uniformly on $U$. Then $f$ is univalent or constant.
 :::
 

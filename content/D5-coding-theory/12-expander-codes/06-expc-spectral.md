@@ -10,7 +10,7 @@ Let $G$ be a $d$-regular graph on $N \ge 2$ vertices, without loops and double e
 $$ \lambda = \max(|\lambda_2|, |\lambda_N|) . $$ {#eq:expc-lambda}
 For sets $S$ and $T$ of vertices let $e(S, T)$ be the number of pairs $(s, t)$ with $s \in S$, $t \in T$ such that $st$ is an edge. So $e(S, S)$ is twice the number of edges inside $S$.
 
-::: lemma lem:expc-mixing (Edges between two sets)
+::: lemma lem:expc-mixing (Edges between two sets) {lean="none: needs an orthonormal basis of eigenvectors of the adjacency matrix and the second largest absolute eigenvalue; the proof is long"}
 Let $G$ be a $d$-regular graph on $N \ge 2$ vertices, and let $\lambda$ be as in @eq:expc-lambda. For all sets $S$ and $T$ of vertices
 $$ \Bigl| \, e(S, T) - \frac{d|S||T|}{N} \, \Bigr| \le \lambda \sqrt{|S||T|} . $$ {#eq:expc-mixing}
 :::
@@ -56,7 +56,7 @@ for _, check := range inner {
 }
 ```
 
-::: theorem thm:expc-tanner-distance (Rate and distance of a code on edges)
+::: theorem thm:expc-tanner-distance (Rate and distance of a code on edges) {lean="none: rests on lem:expc-mixing"}
 Let $G$ be a $d$-regular graph on $N \ge 2$ vertices with $d \ge 1$ and $\lambda$ as in @eq:expc-lambda. Let the inner code have rate $r_0 = k_0/d$ and relative distance $\delta_0 = d_0/d$, and let $n = Nd/2$. Then the Tanner code has rate at least $2r_0 - 1$, and each nonzero codeword has weight at least
 $$ n \, \delta_0 \Bigl( \delta_0 - \frac{\lambda}{d} \Bigr) . $$ {#eq:expc-tanner-distance}
 :::
@@ -85,7 +85,7 @@ A $d$-regular graph is called a Ramanujan graph if every eigenvalue other than $
 
 G. Zémor improved the decoder for these codes. He took a bipartite graph, so that the edges at the left vertices are disjoint, and also those at the right vertices. One round decodes the inner code at all left vertices, the next round at all right vertices, and so on.
 
-::: proposition prop:expc-zemor (Zémor's decoder, stated)
+::: proposition prop:expc-zemor (Zémor's decoder, stated) {lean="none: the decoder of Zemor is not in Mathlib; the book gives no proof"}
 Let $G$ be a $d$-regular bipartite graph with $N$ vertices on each side, and let $\lambda$ be its second largest eigenvalue. Let the inner code be binary with minimum distance $d_0 = \delta_0 d > 3\lambda$, and let $0 < \beta < 1$ be fixed. Then the decoder with alternating rounds corrects every pattern of at most
 $$ \beta \, \frac{\delta_0}{2} \Bigl( \frac{\delta_0}{2} - \frac{\lambda}{d} \Bigr) n $$
 errors, where $n = Nd$, in $O(\log n)$ rounds. For fixed $d$ all rounds together can be done with $O(n)$ operations.

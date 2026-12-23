@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị giãn nở hai phía"
 source: content/D5-coding-theory/12-expander-codes/03-expc-expanders.md
-source_hash: "c9c6dee7"
+source_hash: "61ed1bb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Các cận trên của tỉ số nhỏ nhất $|N(S)|/(c|S|)$ trong số các t�
 
 Các tập nhỏ có thể gặp vận rủi, như cặp vị trí trong $G_{1000}$ cho thấy. Với $n$ lớn và $c \ge 5$, điều này xảy ra với xác suất nhỏ, ngay cả với $\alpha = 3/4$.
 
-::: theorem thm:expc-random (Đồ thị ngẫu nhiên là đồ thị giãn nở)
+::: theorem thm:expc-random (Đồ thị ngẫu nhiên là đồ thị giãn nở) {lean="none: a union bound over all sets of positions in a random bipartite graph with limits; the proof is long"}
 Cho $c \ge 2$, $\beta > 0$ và $0 < \alpha < 1 - 1/c$. Tồn tại $\gamma \in (0, 1]$ có tính chất sau. Cho $m = \lceil \beta n \rceil$, và nối mỗi vị trí trong $n$ vị trí với $c$ phép kiểm tra khác nhau trong số $m$ phép kiểm tra, một cách đều và độc lập. Khi $n \to \infty$, xác suất để đồ thị này là một đồ thị giãn nở hai phía $(c, \gamma, \alpha)$ dần tới 1.
 :::
 
@@ -116,7 +116,7 @@ $$ p_s \le \Bigl[ K \Bigl( \frac{s}{n} \Bigr)^{\delta} \Bigr]^{s} , \qquad K = e
 
 Định lý không cho một đồ thị cụ thể nào, và không có phép thử nhanh nào cho tính chất @eq:expc-expansion đi kèm với nó. Người ta biết những đồ thị tường minh. Phát biểu tiếp theo là một định lý của M. Capalbo, O. Reingold, S. Vadhan và A. Wigderson, mà ta không chứng minh.
 
-::: proposition prop:expc-capalbo (Đồ thị giãn nở tường minh, chỉ phát biểu)
+::: proposition prop:expc-capalbo (Đồ thị giãn nở tường minh, chỉ phát biểu) {lean="none: the construction of Capalbo, Reingold, Vadhan and Wigderson is not in Mathlib; the book gives no proof"}
 Cho $0 < \varepsilon < 1$ và $0 < \beta \le 1$. Tồn tại $c$ và $\gamma > 0$ cùng một thuật toán có tính chất sau. Với vô hạn giá trị $n$, thuật toán dựng một đồ thị giãn nở hai phía $(c, \gamma, 1 - \varepsilon)$ có $n$ vị trí và nhiều nhất $\beta n$ phép kiểm tra. Thời gian chạy của nó là đa thức theo $n$.
 :::
 

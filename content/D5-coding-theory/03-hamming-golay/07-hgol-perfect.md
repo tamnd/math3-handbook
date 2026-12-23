@@ -4,7 +4,7 @@ title: There are no other perfect codes
 
 We have two families and two exceptions. When the size of the alphabet is a prime power, the search for more is complete.
 
-::: theorem thm:hgol-perfect-classification (Parameters of perfect codes)
+::: theorem thm:hgol-perfect-classification (Parameters of perfect codes) {lean="none: the theorem of Tietavainen and van Lint is not in Mathlib; the proof is long"}
 Let $q$ be a prime power, and let $C$ be a perfect code of length $n$ over an alphabet with $q$ letters. Suppose that $C$ is not trivial: it has at least two words, it is not the whole space, and it is not a binary repetition code of odd length up to equivalence. Then its length, number of words and minimum distance $(n, M, d)$ are those of
 
 1. a Hamming code: $n = (q^r - 1)/(q - 1)$ with $r \ge 2$, $M = q^{n-r}$ and $d = 3$;

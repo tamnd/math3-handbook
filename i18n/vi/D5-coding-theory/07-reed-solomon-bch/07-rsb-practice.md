@@ -1,7 +1,7 @@
 ---
 title: "Mã Reed-Solomon trong thực tế"
 source: content/D5-coding-theory/07-reed-solomon-bch/07-rsb-practice.md
-source_hash: "634fe994"
+source_hash: "c7a87651"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $C$ là một mã $[n, k]_q$ và cho $I \ge 1$. Viết $I$ từ mã $c^{(0)}
 
 Vậy chữ cái thứ $j$ của từ mã thứ $i$ đi tới vị trí $jI + i$, với $0 \le i < I$ và $0 \le j < n$.
 
-::: proposition prop:rsb-interleave (Cụm lỗi và phép xen kẽ)
+::: proposition prop:rsb-interleave (Cụm lỗi và phép xen kẽ) {lean="none: needs the interleaving map on words with its dimension, distance and action on cyclic bursts; the proof is long"}
 Cho $C$ là một mã $[n, k, d]_q$ với $k \ge 1$, và cho $I \ge 1$. Mã xen kẽ với độ sâu $I$ là một mã $[In, Ik, d]_q$. Cho $1 \le b \le n$. Khi đó một cụm lỗi cyclic có độ dài nhiều nhất là $Ib$ (@def:cycc-burst) làm thay đổi nhiều nhất $b$ chữ cái trong mỗi từ mã của $I$ từ mã.
 :::
 

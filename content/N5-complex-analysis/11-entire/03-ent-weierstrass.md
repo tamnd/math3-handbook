@@ -18,7 +18,7 @@ $$ E_0(w) = 1 - w , \qquad E_p(w) = (1 - w) \exp \Big( w + \frac{w^2}{2} + \cdot
 
 Each $E_p$ has one zero, at $w = 1$, and it is simple. Near $w = 0$, $E_p(w)$ is close to $1$ to the order $p + 1$, with a bound that holds on the whole closed disc.
 
-::: proposition prop:ent-elementary-bound (Bound for the elementary factors)
+::: proposition prop:ent-elementary-bound (Bound for the elementary factors) {lean="none: needs the signs of the Taylor coefficients of an elementary factor; the proof is long"}
 For $p \ge 0$ and $|w| \le 1$,
 $$ |1 - E_p(w)| \le |w|^{p + 1} . $$ {#eq:ent-elementary-bound}
 :::
@@ -38,7 +38,7 @@ The values $|1 - E_p(x)|$ for $p = 0$, $1$ and $2$ and $-1 \le x \le 1$, on a lo
 
 ## Entire functions with given zeros
 
-::: theorem thm:ent-weierstrass (Weierstrass factorization theorem)
+::: theorem thm:ent-weierstrass (Weierstrass factorization theorem) {lean="none: rests on prop:ent-elementary-bound"}
 1. Let $a_1, a_2, \dots$ be nonzero complex numbers with $|a_n| \to \infty$, where a number may occur more than once, and let $m \ge 0$. Let $p_1, p_2, \dots$ be integers $p_n \ge 0$ with
 $$ \sum_{n} \Big( \frac{r}{|a_n|} \Big)^{p_n + 1} < \infty \qquad \text{for every } r > 0 . $$ {#eq:ent-weierstrass-condition}
 Then

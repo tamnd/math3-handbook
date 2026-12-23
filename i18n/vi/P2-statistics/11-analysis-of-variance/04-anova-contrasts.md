@@ -1,7 +1,7 @@
 ---
 title: "Tương phản và so sánh bội"
 source: content/P2-statistics/11-analysis-of-variance/04-anova-contrasts.md
-source_hash: "a53d0c77"
+source_hash: "0fddddf8"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Mỗi khoảng của @prop:anova-contrast-interval có mức $1 - \alpha$, nhưn
 
 *Tukey.* Với mọi $\binom{k}{2}$ hiệu các trung bình khi các nhóm có cùng cỡ $n$, dùng phân phối của khoảng biến thiên Student hóa. Gọi $Z_1, \ldots, Z_k$ độc lập có phân phối $\mathcal{N}(0, 1)$ và $V \sim \chi^2(\nu)$ độc lập với chúng. Phân phối của $Q = \frac{\max_i Z_i - \min_i Z_i}{\sqrt{V/\nu}}$ là phân phối khoảng biến thiên Student hóa với các tham số $k$ và $\nu$, và $q_{k,\nu,\alpha}$ là điểm $\alpha$ trên của nó.
 
-::: proposition prop:anova-tukey (Các khoảng Tukey)
+::: proposition prop:anova-tukey (Các khoảng Tukey) {lean="none: the quantile of the studentized range is defined by this law; the module has no law of the studentized range"}
 Với $k$ nhóm, mỗi nhóm $n$ đơn vị, dưới mô hình chuẩn, với $s^2 = \operatorname{MSW}$ và $\nu = k(n - 1)$,
 $$ \mathbb{P}\Big(|(\overline{Y}_{i\cdot} - \overline{Y}_{j\cdot}) - (\mu_i - \mu_j)| \le q_{k,\nu,\alpha}\frac{s}{\sqrt n} \text{ với mọi } i < j\Big) = 1 - \alpha . $$
 :::

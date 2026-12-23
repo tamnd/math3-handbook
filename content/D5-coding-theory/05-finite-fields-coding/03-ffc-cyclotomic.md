@@ -35,7 +35,7 @@ The residues modulo 15 (left) and modulo 23 (right) on a circle. Each closed pat
 
 The order of $q$ modulo $n$ is the least $m \ge 1$ with $q^m \equiv 1 \pmod n$. For $n = 1$ it is 1.
 
-::: proposition prop:ffc-xn-splits (Where the polynomial splits)
+::: proposition prop:ffc-xn-splits (Where the polynomial splits) {lean="none: needs an element of order n in the extension field and the subfields of a finite field for the order of q modulo n; the proof is long"}
 Let $\gcd(n, q) = 1$, and let $m$ be the order of $q$ modulo $n$. For $k \ge 1$, $x^n - 1$ is a product of linear factors over $\mathbb{F}_{q^k}$ exactly when $m$ divides $k$. In that case $\mathbb{F}_{q^k}$ has an element $\alpha$ of order $n$, and
 $$ x^n - 1 = \prod_{i=0}^{n-1} (x - \alpha^i) . $$ {#eq:ffc-xn-linear}
 :::
@@ -50,7 +50,7 @@ Conversely, let $x^n - 1$ split over $\mathbb{F}_{q^k}$. Its derivative $n x^{n-
 
 Fix an element $\alpha$ of order $n$ in $\mathbb{F}_{q^m}$, and let $M_s$ be the minimal polynomial of $\alpha^s$ over $\mathbb{F}_q$.
 
-::: proposition prop:ffc-coset-degree (The degree is the size of the coset)
+::: proposition prop:ffc-coset-degree (The degree is the size of the coset) {lean="none: needs the minimal polynomials of the powers of an element of order n and their conjugates under the Frobenius map; the proof is long"}
 The roots of $M_s$ are the $\alpha^i$ with $i \in K_s$, each once. So $\deg M_s = |K_s|$. This number is the order of $q$ modulo $n/\gcd(n, s)$, and it divides $m$.
 :::
 
@@ -58,7 +58,7 @@ The roots of $M_s$ are the $\alpha^i$ with $i \in K_s$, each once. So $\deg M_s 
 The conjugates of $\alpha^s$ over $\mathbb{F}_q$ are $\alpha^{s}, \alpha^{qs}, \alpha^{q^2 s}, \dots$. Since $\alpha$ has order $n$, two of them are equal exactly when the exponents agree modulo $n$. So the first claim is @eq:ffc-minpoly. The size of $K_s$ is the least $d \ge 1$ with $s(q^d - 1) \equiv 0 \pmod n$. This congruence says that $n/\gcd(n, s)$ divides $q^d - 1$. It holds for $d = m$, so the least $d$ divides $m$.
 :::
 
-::: theorem thm:ffc-xn-factor (The factorization of x^n - 1)
+::: theorem thm:ffc-xn-factor (The factorization of x^n - 1) {lean="none: rests on prop:ffc-coset-degree"}
 Let $S$ contain one element of each cyclotomic coset of $q$ modulo $n$. Then
 $$ x^n - 1 = \prod_{s \in S} M_s , $$
 and the $M_s$ are distinct monic irreducible polynomials over $\mathbb{F}_q$. So the number of irreducible factors is the number of cosets.

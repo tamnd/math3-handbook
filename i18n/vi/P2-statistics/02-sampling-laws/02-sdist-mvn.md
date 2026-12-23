@@ -1,7 +1,7 @@
 ---
 title: Phân phối chuẩn nhiều chiều
 source: content/P2-statistics/02-sampling-laws/02-sdist-mvn.md
-source_hash: "f85f3c37"
+source_hash: "99bb2db1"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Vậy $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \
 
 Khi $\Sigma$ suy biến, $\mathbf{X}$ nằm trên một không gian con afin thực sự của $\mathbb{R}^p$, và nó không có mật độ. Khi $\Sigma$ xác định dương, nó có mật độ.
 
-::: proposition prop:sdist-mvn-density (Mật độ của một vectơ chuẩn)
+::: proposition prop:sdist-mvn-density (Mật độ của một vectơ chuẩn) {lean="none: Mathlib has no density of the multivariate Gaussian law; the change of variables by a square root of the covariance matrix is long"}
 Cho $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ với $\Sigma$ xác định dương. Khi đó $\mathbf{X}$ có mật độ
 $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})\Big) , \qquad \mathbf{x} \in \mathbb{R}^p . $$ {#eq:sdist-mvn-density}
 :::

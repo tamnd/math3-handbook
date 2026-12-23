@@ -1,14 +1,14 @@
 ---
 title: "Mã tự đối ngẫu và định lý Gleason"
 source: content/D5-coding-theory/10-macwilliams/05-macw-gleason.md
-source_hash: "9ab977e6"
+source_hash: "b4344384"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $C$ là một mã nhị phân tự đối ngẫu độ dài $n$, và mọi trọng số của nó đều chia hết cho 4. Các ví dụ là $\mathcal{G}_{24}$, mã Hamming mở rộng $[8, 4, 4]$ với đa thức trọng số $x^8 + 14x^4y^4 + y^8$, và các mã thặng dư bậc hai mở rộng độ dài $p + 1$ với số nguyên tố $p \equiv 7 \pmod 8$ (@exr:cycc-qr-self-dual). Theo @thm:lcod-dual-dimension, $n$ chẵn và $|C| = 2^{n/2}$.
 
-::: proposition prop:macw-invariant (Hai phép thế)
+::: proposition prop:macw-invariant (Hai phép thế) {lean="none: the order 192 of the group of substitutions needs a list of its elements over the complex numbers; the proof is long"}
 Đa thức trọng số $W_C(x, y)$ không đổi dưới các phép thế
 $$ \sigma \colon (x, y) \mapsto \Bigl( \frac{x + y}{\sqrt 2}, \frac{x - y}{\sqrt 2} \Bigr) , \qquad \tau \colon (x, y) \mapsto (x, iy) , $$ {#eq:macw-substitutions}
 trong đó $i^2 = -1$. Chúng sinh ra một nhóm $G$ gồm 192 phép thế tuyến tính.
@@ -24,7 +24,7 @@ $$ \left( \frac{1}{\sqrt 2} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix} \begin
 Vậy cả 8 phần tử vô hướng đều xuất hiện, và $|G| = 24 \cdot 8 = 192$.
 :::
 
-::: proposition prop:macw-doubly-even-length (Độ dài chia hết cho 8)
+::: proposition prop:macw-doubly-even-length (Độ dài chia hết cho 8) {lean="none: rests on prop:macw-invariant"}
 Một mã nhị phân tự đối ngẫu có mọi trọng số chia hết cho 4 thì có độ dài chia hết cho 8.
 :::
 
@@ -34,7 +34,7 @@ Theo @prop:macw-invariant và @eq:macw-zeta, ta có $W_C(x, y) = W_C(\zeta x, \z
 
 Định lý tiếp theo mô tả các đa thức bất biến dưới $G$. Ta phát biểu nó mà không chứng minh.
 
-::: theorem thm:macw-gleason (Định lý Gleason)
+::: theorem thm:macw-gleason (Định lý Gleason) {lean="none: the ring of the invariants of this group is not in Mathlib; the proof is long"}
 Đặt $\varphi = x^8 + 14x^4y^4 + y^8$ và $\xi = x^4y^4(x^4 - y^4)^4$. Cho $C$ là một mã nhị phân tự đối ngẫu độ dài $n$ có mọi trọng số chia hết cho 4. Khi đó có duy nhất các số nguyên $c_0, \dots, c_m$ với $m = \lfloor n/24 \rfloor$, $c_0 = 1$ và
 $$ W_C(x, y) = \sum_{j=0}^{m} c_j \, \varphi^{n/8 - 3j} \, \xi^j . $$ {#eq:macw-gleason}
 :::
@@ -51,7 +51,7 @@ Các hệ số của $\varphi^3$, của $-42\xi$ và của tổng của chúng, 
 
 ## Khoảng cách tối thiểu
 
-::: theorem thm:macw-mallows-sloane (Cận Mallows-Sloane)
+::: theorem thm:macw-mallows-sloane (Cận Mallows-Sloane) {lean="none: rests on thm:macw-gleason"}
 Cho $C$ là một mã nhị phân tự đối ngẫu độ dài $n$ có mọi trọng số chia hết cho 4. Khoảng cách tối thiểu của nó thỏa
 $$ d \le 4 \Bigl\lfloor \frac{n}{24} \Bigr\rfloor + 4 . $$ {#eq:macw-mallows}
 :::

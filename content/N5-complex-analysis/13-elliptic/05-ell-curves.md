@@ -23,7 +23,7 @@ For real $g_2$ and $g_3$ we can draw the real points. @fig:ell-cubic shows two c
 The real points of two elliptic curves. Left: $y^2 = 4x^3 - 4x$ has the roots $-1, 0, 1$, and its real points form an oval and a branch. Right: $y^2 = 4x^3 + 4x$ has one real root, and its real points form one piece. In both cases the curve is symmetric under $y \mapsto -y$.
 :::
 
-::: proposition prop:ell-torus-curve (The torus is a curve)
+::: proposition prop:ell-torus-curve (The torus is a curve) {lean="none: rests on thm:ell-zeros-poles"}
 Let $E$ be the elliptic curve with the invariants $g_2, g_3$ of $\Lambda$. The map
 $$ \Phi(z) = (\wp(z), \wp'(z)) \quad (z \notin \Lambda), \qquad \Phi(0) = O $$ {#eq:ell-phi}
 is well defined on $\mathbb{C}/\Lambda$ and is a bijection from $\mathbb{C}/\Lambda$ onto $E$.
@@ -43,7 +43,7 @@ For a rectangular lattice with $\omega_1 > 0$ and $\omega_2 \in i\mathbb{R}$, @f
 
 The map $\Phi$ carries the addition of the torus to the curve. The next theorem gives the coordinates of $\Phi(z + w)$ in terms of those of $\Phi(z)$ and $\Phi(w)$.
 
-::: theorem thm:ell-addition (The addition theorem)
+::: theorem thm:ell-addition (The addition theorem) {lean="none: the addition theorem of the Weierstrass function is not in Mathlib; the proof is long"}
 For $z, w \in \mathbb{C}$ with $z, w, z + w \notin \Lambda$ and $\wp(z) \ne \wp(w)$,
 $$ \wp(z + w) = -\wp(z) - \wp(w) + \frac14 \left( \frac{\wp'(z) - \wp'(w)}{\wp(z) - \wp(w)} \right)^2 . $$ {#eq:ell-addition}
 :::

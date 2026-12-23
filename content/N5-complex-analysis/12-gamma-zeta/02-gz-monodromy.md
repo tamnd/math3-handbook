@@ -8,7 +8,7 @@ title: The monodromy theorem
 
 Two paths $\gamma_0, \gamma_1 \colon [0, 1] \to U$ from $a$ to $b$ are *homotopic with fixed end points* in $U$ if there is a continuous map $H \colon [0, 1] \times [0, 1] \to U$ with $H(s, 0) = \gamma_0(s)$, $H(s, 1) = \gamma_1(s)$, $H(0, t) = a$ and $H(1, t) = b$. Each $\gamma_t = H(\cdot, t)$ is then a path from $a$ to $b$ in $U$. The closed curves of @def:cint-homotopy move their initial point, and these paths do not. In a simply connected region (@def:cint-simply-connected) any two paths with the same ends are homotopic with fixed end points. The path $\gamma_0$ followed by $\gamma_1$ backwards is a closed curve, and a null-homotopy of it can be changed into such a map $H$.
 
-::: theorem thm:gz-monodromy (Monodromy theorem)
+::: theorem thm:gz-monodromy (Monodromy theorem) {lean="none: rests on thm:gz-uniqueness"}
 Let $U$ be a region, and let $(f, D)$ be a function element with its centre $a$ in $U$. Suppose that $(f, D)$ can be continued along every path in $U$ that starts at $a$.
 
 1. Let $\gamma_0$ and $\gamma_1$ be paths in $U$ from $a$ to $b$ that are homotopic with fixed end points in $U$. Then the continuations of $(f, D)$ along $\gamma_0$ and along $\gamma_1$ end with elements that agree near $b$.

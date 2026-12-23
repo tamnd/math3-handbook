@@ -6,7 +6,7 @@ By @thm:ldec-capacity there are codes over large alphabets that allow a fraction
 
 ## Two better families
 
-::: proposition prop:ldec-parvaresh-vardy (Parvaresh and Vardy, stated)
+::: proposition prop:ldec-parvaresh-vardy (Parvaresh and Vardy, stated) {lean="none: the codes of Parvaresh and Vardy are not in Mathlib; the book gives no proof"}
 For each integer $m \ge 1$ there are families of codes of rate $R$ over growing alphabets, for $0 < R < 1/m$, that are list decoded in polynomial time from every fraction of errors below
 $$ 1 - (mR)^{m/(m+1)} . $$ {#eq:ldec-parvaresh-vardy}
 :::
@@ -23,7 +23,7 @@ Folding with $m = 4$ and $n = 16$ over $\mathbb{F}_{17}$. Four consecutive value
 
 The rate does not change. A decoder can use that the values in one column are related: they are the values of $f(x), f(\gamma x), f(\gamma^2 x), \dots$ at one point.
 
-::: proposition prop:ldec-folded (Guruswami and Rudra, stated)
+::: proposition prop:ldec-folded (Guruswami and Rudra, stated) {lean="none: the theorem of Guruswami and Rudra on folded codes is not in Mathlib; the book gives no proof"}
 Let $0 < R < 1$ and $\varepsilon > 0$. There is a family of folded Reed-Solomon codes of rate at least $R$ with list decoding from a fraction $1 - R - \varepsilon$ of errors. The time, the size of the list and the size of the alphabet are polynomial in the length.
 :::
 

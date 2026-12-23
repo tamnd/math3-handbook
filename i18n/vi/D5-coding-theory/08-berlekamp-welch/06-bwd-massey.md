@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Berlekamp-Massey"
 source: content/D5-coding-theory/08-berlekamp-welch/06-bwd-massey.md
-source_hash: "d473c2c7"
+source_hash: "e6e7c9e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Nửa thứ hai chỉ cần $w$ phương trình liên tiếp. Vậy một đoạ
 
 ## Độ phức tạp tăng như thế nào
 
-::: proposition prop:bwd-massey-length (Một thanh ghi thất bại)
+::: proposition prop:bwd-massey-length (Một thanh ghi thất bại) {lean="none: the module has no theory of the linear complexity of a finite sequence; the proof with two registers is long"}
 Giả sử một thanh ghi độ dài $L$ sinh ra $s_0, \dots, s_{M-1}$ nhưng không sinh ra $s_0, \dots, s_M$. Khi đó mọi thanh ghi sinh ra $s_0, \dots, s_M$ đều có độ dài ít nhất là $M + 1 - L$.
 :::
 
@@ -48,7 +48,7 @@ $$ s_M = -\sum_{l=1}^{L'} c'_l s_{M-l} = \sum_{l=1}^{L'} \sum_{m=1}^{L} c'_l c_m
 Vậy thanh ghi thứ nhất không thất bại tại $M$, mâu thuẫn.
 :::
 
-::: proposition prop:bwd-lc-determined (Tính duy nhất)
+::: proposition prop:bwd-lc-determined (Tính duy nhất) {lean="none: rests on prop:bwd-massey-length"}
 1. Cho $s_0, \dots, s_{M-1}$ có độ phức tạp tuyến tính $L$ với $2L \le M$. Khi đó chỉ có một thanh ghi độ dài $L$ sinh ra dãy này.
 2. Nếu hai dãy cùng độ dài có độ phức tạp tuyến tính không vượt quá $L$ và trùng nhau ở $2L$ số hạng đầu tiên thì chúng bằng nhau.
 :::
@@ -76,7 +76,7 @@ Với $2L > M$, thanh ghi không duy nhất. Dãy $1, 1, 0$ trên $\mathbb{F}_2$
 8. đầu ra: $L$ và $C$
 :::
 
-::: theorem thm:bwd-massey (Berlekamp và Massey)
+::: theorem thm:bwd-massey (Berlekamp và Massey) {lean="none: rests on prop:bwd-massey-length"}
 1. Sau mỗi bước $j$ của @alg:bwd-massey, thanh ghi độ dài $L$ với đa thức $C$ là một thanh ghi ngắn nhất cho $s_0, \dots, s_j$.
 2. Nếu $s$ là dãy các hội chứng $S_1, \dots, S_{2t}$ của một từ có $w \le t$ lỗi thì đầu ra là $L = w$ và $C = \Lambda$.
 :::

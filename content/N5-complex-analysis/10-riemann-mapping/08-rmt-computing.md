@@ -19,7 +19,7 @@ Let $U \ne \mathbb{C}$ be simply connected and $a \in U$. Start with an injectiv
 
 The point $c_n$ exists because $\mathbb{D} \setminus U_n$ is closed in $\mathbb{D}$ and not empty (if $U_n = \mathbb{D}$ we can stop). The square root $s_n$ exists by @prop:rmt-square-root: the map $\varphi_{c_n}$ is injective on $U_n$ and has no zero there, since its only zero $c_n$ is not in $U_n$.
 
-::: lemma lem:rmt-koebe-step (One step)
+::: lemma lem:rmt-koebe-step (One step) {lean="none: needs the square root branches of the iteration of Koebe, which are not in the module"}
 The step map $T_n = \varphi_{w_n} \circ s_n$ is injective on $U_n$, maps $U_n$ into $\mathbb{D}$, fixes $0$, and
 $$ |T_n'(0)| = \frac{1 + r_n}{2 \sqrt{r_n}} = 1 + \frac{(1 - \sqrt{r_n})^2}{2 \sqrt{r_n}}. $$ {#eq:rmt-koebe-step}
 :::
@@ -30,7 +30,7 @@ The first three claims follow as in the proof of @prop:rmt-onto, with $f$ replac
 
 So each step multiplies the derivative at $a$ by a factor larger than $1$, and the factor is close to $1$ only when $r_n$ is close to $1$. The Schwarz lemma gives two-sided bounds for the wanted derivative at every step.
 
-::: proposition prop:rmt-koebe-bracket (A bracket for the derivative)
+::: proposition prop:rmt-koebe-bracket (A bracket for the derivative) {lean="none: rests on lem:rmt-koebe-step"}
 Let $f$ be the Riemann map of $U$ with base point $a$. Then for every $n$
 $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 :::
@@ -39,7 +39,7 @@ $$ |F_n'(a)| \le f'(a) \le \frac{|F_n'(a)|}{r_n}. $$ {#eq:rmt-koebe-bracket}
 The map $F_n \circ f^{-1}$ sends $\mathbb{D}$ into $\mathbb{D}$ and $0$ to $0$. By the Schwarz lemma (@thm:conf-schwarz-lemma) its derivative $F_n'(a)/f'(a)$ at $0$ has modulus at most $1$. This is the left inequality. The disc $D(0, r_n)$ lies in $U_n$, so $z \mapsto f(F_n^{-1}(r_n z))$ sends $\mathbb{D}$ into $\mathbb{D}$ and $0$ to $0$. Its derivative at $0$ is $r_n f'(a) / F_n'(a)$, and the Schwarz lemma gives the right inequality.
 :::
 
-::: theorem thm:rmt-koebe-converges (Koebe's iteration converges)
+::: theorem thm:rmt-koebe-converges (Koebe's iteration converges) {lean="none: rests on prop:rmt-koebe-bracket"}
 In @alg:rmt-koebe, $r_n \to 1$. Let $\theta_n$ be an argument of $F_n'(a)$. Then $e^{-i\theta_n} F_n \to f$ locally uniformly on $U$, where $f$ is the Riemann map with base point $a$.
 :::
 

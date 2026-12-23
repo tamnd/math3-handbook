@@ -86,7 +86,7 @@ With $n = 50$ waiting times and the mean 4 minutes, the estimate is 0.25 buses p
 
 The same idea gives the law of a sample quantile for a large sample. Let $F$ be the distribution function of the law, and let $\xi_p = F^{-1}(p)$ be its quantile of the order $p$ (@def:quantile-function). The sample quantile $\hat\xi_p$ is the order statistic $X_{(\lceil np \rceil)}$ (@def:desc-order-statistics).
 
-::: proposition prop:sdist-quantile-asymptotic (The sample quantile is approximately normal)
+::: proposition prop:sdist-quantile-asymptotic (The sample quantile is approximately normal) {lean="none: Mathlib has no limit law of the sample quantile; needs the central limit theorem for binomial laws whose parameter changes with n"}
 Let $X_1, X_2, \ldots$ be i.i.d. with the distribution function $F$, let $0 < p < 1$, and let $F$ have a density $f$ that is continuous and positive at $\xi_p$. Then
 $$ \sqrt n(\hat\xi_p - \xi_p) \xrightarrow{d} \mathcal{N}\Big(0, \frac{p(1 - p)}{f(\xi_p)^2}\Big) . $$
 :::

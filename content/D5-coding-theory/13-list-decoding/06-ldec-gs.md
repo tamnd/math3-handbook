@@ -24,7 +24,7 @@ So $D \le rn - 1$ and $t \le n$.
 
 There are $nr(r + 1)/2$ equations by @prop:ldec-hasse-conditions, and more unknowns. So a solution $Q \ne 0$ exists by @thm:rank-nullity-maps.
 
-::: definition def:ldec-gs (Guruswami-Sudan algorithm)
+::: definition def:ldec-gs (Guruswami-Sudan algorithm) {lean="none: needs the Hasse derivatives of polynomials in two variables, which Mathlib does not have"}
 Let $2 \le k \le n$ and $r \ge 1$. The **Guruswami-Sudan algorithm** with multiplicity $r$ for $\operatorname{RS}_q[n, k]$ is @alg:ldec-gs.
 :::
 
@@ -49,7 +49,7 @@ Write $a = k - 1$. The integer $t^2 - na$ is at least 1, so $1 \le r \le na$. Fr
 $$ N_k(D) > \frac{(rt)^2}{2a} \ge \frac{r \cdot na(r + 1)}{2a} = \frac{nr(r + 1)}{2} . $$
 :::
 
-::: theorem thm:ldec-guruswami-sudan (Guruswami and Sudan)
+::: theorem thm:ldec-guruswami-sudan (Guruswami and Sudan) {lean="none: rests on prop:ldec-hasse-conditions"}
 Let $2 \le k \le n \le q$.
 
 1. For every $r \ge 1$ and $y \in \mathbb{F}_q^n$, the Guruswami-Sudan algorithm returns exactly the polynomials $f$ of degree less than $k$ with $f(\alpha_i) \ne y_i$ for at most $n - t$ indices $i$. There are at most $\deg_y Q \le D/(k - 1)$ of them.

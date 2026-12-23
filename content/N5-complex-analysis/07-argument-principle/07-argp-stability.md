@@ -6,7 +6,7 @@ The linear differential equation $y''' + a y'' + b y' + c y = 0$ has the solutio
 
 ## The change of argument along the imaginary axis
 
-::: proposition prop:argp-imaginary-axis (Argument along the imaginary axis)
+::: proposition prop:argp-imaginary-axis (Argument along the imaginary axis) {lean="none: needs a continuous argument along the axis and a sum over the zeros; the proof is long"}
 Let $p$ be a polynomial of degree $n$ with no zero on the imaginary axis, with $L$ zeros in the left half plane and $R$ zeros in the right half plane, counted with their orders. As $y$ runs from $-\infty$ to $\infty$, a continuous argument of $p(iy)$ increases by $\pi (L - R)$.
 :::
 
@@ -31,7 +31,7 @@ For the stable cubic the zeros of the real part $1 - 2y^2$ and of the imaginary 
 For a real polynomial $p(z) = a_0 z^n + a_1 z^{n - 1} + \dots + a_n$ with $a_0 > 0$, the Hurwitz matrix is the $n \times n$ matrix $H$ with the entries $h_{ij} = a_{2j - i}$, where $a_k = 0$ for $k < 0$ and $k > n$. For $n = 3$,
 $$ H = \begin{pmatrix} a_1 & a_3 & 0 \\ a_0 & a_2 & 0 \\ 0 & a_1 & a_3 \end{pmatrix} . $$
 
-::: theorem thm:argp-routh-hurwitz (Routh-Hurwitz criterion, stated)
+::: theorem thm:argp-routh-hurwitz (Routh-Hurwitz criterion, stated) {lean="none: the criterion of Routh and Hurwitz is not in Mathlib; the book gives no proof"}
 A real polynomial $p(z) = a_0 z^n + \dots + a_n$ with $a_0 > 0$ has all its zeros in the left half plane if and only if the leading principal minors $\Delta_1, \dots, \Delta_n$ of its Hurwitz matrix are all positive.
 :::
 
@@ -41,7 +41,7 @@ For the cubic, $\Delta_1 = a_1$, $\Delta_2 = a_1 a_2 - a_0 a_3$ and $\Delta_3 = 
 
 In a feedback loop, an amplifier with the gain $G(s)$, a rational function, feeds its output back into its input. The loop is stable when $1 + G$ has no zero in the closed right half plane. The argument principle on large half discs reduces this to a picture.
 
-::: theorem thm:argp-nyquist (Nyquist criterion, stated)
+::: theorem thm:argp-nyquist (Nyquist criterion, stated) {lean="none: the criterion of Nyquist is not in Mathlib; the book gives no proof"}
 Let $G$ be a rational function with no pole in $\operatorname{Re} s \ge 0$, with a finite limit at $\infty$ different from $-1$. Then $1 + G$ has no zero in $\operatorname{Re} s \ge 0$ if and only if the closed curve $G(iy)$, $-\infty \le y \le \infty$, does not pass through $-1$ and does not wind around $-1$.
 :::
 

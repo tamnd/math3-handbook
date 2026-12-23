@@ -20,7 +20,7 @@ For $n = 7$ the code with 16 words is the Hamming code of A1. For $n = 8$ the gr
 
 A search over subsets of $2^n$ words is hopeless for large $n$. Even the table for $q = 2$ has gaps soon. So we look for bounds. Three simple changes of length are useful.
 
-::: lemma lem:cbd-change-length (Changing the length)
+::: lemma lem:cbd-change-length (Changing the length) {lean="none: several inequalities from shortened and punctured codes with case splits; the proof is long"}
 Let $q \ge 2$ and $n \ge 2$.
 
 1. If $2 \le d \le n$, then $A_q(n, d) \le A_q(n - 1, d - 1)$.

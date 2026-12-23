@@ -12,7 +12,7 @@ Let $R > 0$. The sector contour runs along $[0, R]$, then along the arc $A_R(\th
 The sector contour with $R = 2$: the segment $[0, R]$, the arc from $R$ to $R e^{i\pi/4}$ and the ray back to $0$. On the arc $|e^{-z^2}| = e^{-R^2 \cos 2\theta}$, which is $e^{-4} \approx 0.018$ at $\theta = 0$ and rises to $1$ at $\theta = \frac{\pi}{4}$. On the ray $e^{-z^2}$ has the modulus $1$.
 :::
 
-::: proposition prop:res-fresnel (The Fresnel integrals)
+::: proposition prop:res-fresnel (The Fresnel integrals) {lean="none: the Fresnel integrals are not in Mathlib; the proof is long"}
 $$ \int_0^\infty \cos(x^2) \, dx = \int_0^\infty \sin(x^2) \, dx = \frac12 \sqrt{\frac{\pi}{2}} = \sqrt{\frac{\pi}{8}} \approx 0.6267 . $$
 :::
 

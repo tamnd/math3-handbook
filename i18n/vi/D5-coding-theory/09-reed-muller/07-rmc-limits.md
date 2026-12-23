@@ -1,7 +1,7 @@
 ---
 title: "Các mã Reed-Muller làm được gì"
 source: content/D5-coding-theory/09-reed-muller/07-rmc-limits.md
-source_hash: "f84a166a"
+source_hash: "0623b481"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Khoảng cách tối thiểu nói về mẫu lỗi xấu nhất. Trên một kê
 
 Xét kênh xóa nhị phân của @def:chan-bsc, kênh này xóa mỗi chữ cái với xác suất $p$. Mã là tuyến tính, nên bên nhận giải các phương trình tuyến tính để tìm các chữ cái bị xóa (@exr:chan-bec-linear). Thất bại duy nhất là khi hệ phương trình có nhiều hơn một nghiệm. Theo @exr:chan-shannon-bec, với mọi tốc độ dưới $1 - p$ có các mã có xác suất thất bại dần tới 0. Các mã Reed-Muller cũng làm được điều đó.
 
-::: proposition prop:rmc-capacity (Mã Reed-Muller trên kênh xóa)
+::: proposition prop:rmc-capacity (Mã Reed-Muller trên kênh xóa) {lean="none: the theorem of Kudekar and others uses sharp thresholds of monotone sets, which Mathlib does not have"}
 Cho $0 \le p < 1$. Với mỗi $m \ge 1$, chọn một bậc $r_m$ với $0 \le r_m \le m$, sao cho tốc độ của các mã $\operatorname{RM}(r_m, m)$ dần tới một số $R < 1 - p$. Gửi một từ của $\operatorname{RM}(r_m, m)$ qua kênh xóa nhị phân với xác suất xóa $p$. Khi đó xác suất để các chữ cái đến nơi không xác định được từ đó dần tới 0 khi $m \to \infty$.
 :::
 

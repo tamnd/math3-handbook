@@ -1,7 +1,7 @@
 ---
 title: Tích phân Fourier
 source: content/N5-complex-analysis/06-residues/05-res-fourier.md
-source_hash: "42df1900"
+source_hash: "ed79a0e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Gần $c$, $f(z) = \frac{b}{z - c} + g(z)$ với $g$ chỉnh hình, nên $|g| \l
 
 Một nửa đường tròn thu được một nửa thặng dư. @exr:res-small-arc xử lý các cung với các góc khác.
 
-::: proposition prop:res-dirichlet-integral (Tích phân Dirichlet)
+::: proposition prop:res-dirichlet-integral (Tích phân Dirichlet) {lean="none: the Dirichlet integral is not in Mathlib; the proof with an indented contour is long"}
 $$ \int_0^\infty \frac{\sin x}{x} \, dx = \lim_{R \to \infty} \int_0^R \frac{\sin x}{x} \, dx = \frac{\pi}{2} . $$
 :::
 

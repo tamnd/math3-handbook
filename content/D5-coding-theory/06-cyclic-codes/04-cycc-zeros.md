@@ -10,7 +10,7 @@ Let $C$ be a cyclic code of length $n$ over $\mathbb{F}_q$ with the generator po
 
 The elements $\alpha^i$ with $i \in T$ are called the zeros of $C$.
 
-::: theorem thm:cycc-zeros (Codes from their zeros)
+::: theorem thm:cycc-zeros (Codes from their zeros) {lean="none: rests on prop:ffc-coset-degree"}
 Let $\gcd(n, q) = 1$, and let $C$ be a cyclic code of length $n$ over $\mathbb{F}_q$ with the defining set $T$.
 
 1. The set $T$ is a union of cyclotomic cosets of $q$ modulo $n$, $g = \prod_{i \in T} (x - \alpha^i)$, and $\dim C = n - \lvert T \rvert$.
@@ -30,7 +30,7 @@ The defining set depends on $\alpha$. If $\alpha' = \alpha^u$ with $\gcd(u, n) =
 
 ## Hamming codes
 
-::: proposition prop:cycc-hamming-cyclic (Binary Hamming codes are cyclic)
+::: proposition prop:cycc-hamming-cyclic (Binary Hamming codes are cyclic) {lean="none: rests on thm:cycc-zeros"}
 Let $m \ge 2$, $n = 2^m - 1$, and let $\alpha$ be a generator of $\mathbb{F}_{2^m}^\times$. The binary cyclic code of length $n$ with the defining set $K_1 = \{1, 2, 4, \dots, 2^{m-1}\}$ is equivalent to $\operatorname{Ham}(m, 2)$.
 :::
 
@@ -50,7 +50,7 @@ Let $\alpha$ be a root of this $g$. Then its defining set is $K_1 = \{1, 2, 3, 4
 The exponents $i$ of the roots $\alpha^i$ of $x^{15} - 1$ (left) and of $x^{23} - 1$ (right). Filled points form the defining set of the Hamming code of length 15 and of the cyclic Golay code. The closed path multiplies by 2.
 :::
 
-::: proposition prop:cycc-golay-cyclic (The binary Golay code is cyclic)
+::: proposition prop:cycc-golay-cyclic (The binary Golay code is cyclic) {lean="none: needs an explicit permutation of the 23 positions that maps one code onto the other; it is not in the module"}
 The binary cyclic code of length 23 with the generator polynomial of @eq:cycc-golay-g is equivalent to the Golay code $\mathcal{G}_{23}$ of @def:hgol-golay.
 :::
 

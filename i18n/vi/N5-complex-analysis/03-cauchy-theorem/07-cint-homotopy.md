@@ -1,7 +1,7 @@
 ---
 title: Đồng luân
 source: content/N5-complex-analysis/03-cauchy-theorem/07-cint-homotopy.md
-source_hash: "7a1b0072"
+source_hash: "8f3ff67e"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Một đồng luân trong $\mathbb{C} \setminus \{0\}$ từ đường cong $\gam
 
 ## Các đường cong đồng luân cho cùng tích phân
 
-::: theorem thm:cint-homotopy (Định lý Cauchy cho các đường cong đồng luân)
+::: theorem thm:cint-homotopy (Định lý Cauchy cho các đường cong đồng luân) {lean="none: Mathlib has no homotopy form of the theorem of Cauchy"}
 Cho $U$ mở và $f$ chỉnh hình trên $U$. Cho $\gamma_0$ và $\gamma_1$ là các đường cong đóng trơn từng khúc đồng luân trong $U$. Khi đó
 $$ \oint_{\gamma_0} f(z) \, dz = \oint_{\gamma_1} f(z) \, dz . $$ {#eq:cint-homotopy}
 :::
@@ -72,7 +72,7 @@ Một miền $U$ là một **miền đơn liên** nếu mọi đường cong đ�
 
 Mọi miền hình sao đều đơn liên. Nếu $U$ có hình sao đối với $c$ và $\gamma$ là một đường cong đóng trong $U$, thì $H(s, t) = (1 - t) \gamma(s) + t c$ nằm trên đoạn thẳng từ $\gamma(s)$ tới $c$, nên nó nằm trong $U$. Điều này bao gồm đĩa, nửa mặt phẳng, miền lồi và mặt phẳng có vết cắt $\mathbb{C} \setminus (-\infty, 0]$. Ảnh của một miền đơn liên qua một ánh xạ liên tục có ánh xạ ngược liên tục lại là đơn liên: hợp đồng luân với ánh xạ đó.
 
-::: theorem thm:cint-simply-connected (Định lý Cauchy cho miền đơn liên)
+::: theorem thm:cint-simply-connected (Định lý Cauchy cho miền đơn liên) {lean="none: rests on thm:cint-homotopy"}
 Cho $U$ là một miền đơn liên và $f$ chỉnh hình trên $U$. Khi đó $\oint_\gamma f(z) \, dz = 0$ với mọi đường cong đóng trơn từng khúc $\gamma$ trong $U$, và $f$ có một nguyên hàm trên $U$.
 :::
 

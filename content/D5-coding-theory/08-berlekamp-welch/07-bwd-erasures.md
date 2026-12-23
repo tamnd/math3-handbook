@@ -30,7 +30,7 @@ The shorter code is in general not cyclic. To keep the decoders with syndromes, 
 
 The zeros of a BCH code over $\mathbb{F}_q$ lie in an extension field, and so do its syndromes.
 
-::: proposition prop:bwd-bch-decode (Decoding BCH codes)
+::: proposition prop:bwd-bch-decode (Decoding BCH codes) {lean="none: rests on thm:bwd-pgz, thm:bwd-sugiyama and thm:bwd-massey"}
 Let $C$ be the BCH code of length $n$ over $\mathbb{F}_q$ with the designed distance $\delta \ge 3$ and the start $b = 1$, let $\alpha$ be the element of order $n$ in its definition, and let $t = \lfloor (\delta - 1)/2 \rfloor$. If $y = c + e$ with $c \in C$ and $\operatorname{wt}(e) \le t$, then the decoders of Sections 8.4 to 8.6 find $e$ from $S_j = y(\alpha^j)$, $1 \le j \le 2t$.
 :::
 

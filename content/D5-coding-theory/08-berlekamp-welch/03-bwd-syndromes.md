@@ -29,7 +29,7 @@ The **key equation** for $S$ asks for polynomials $A \ne 0$ and $B$ over $\mathb
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
 :::
 
-::: theorem thm:bwd-key-equation (The key equation holds)
+::: theorem thm:bwd-key-equation (The key equation holds) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}
 For every error $e$ we have $\Lambda S \equiv \Omega \pmod{x^{2t}}$ and $\gcd(\Lambda, \Omega) = 1$. If $w \le t$, then $(\Lambda, \Omega)$ is a solution of the key equation.
 :::
 

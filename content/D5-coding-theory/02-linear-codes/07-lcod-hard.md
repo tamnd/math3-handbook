@@ -33,7 +33,7 @@ return 0, limit, false
 
 The function `Agree` does Gaussian elimination on the columns in $I$, so one guess costs about $k^2 n$ operations in $\mathbb{F}_q$.
 
-::: proposition prop:lcod-information-set-decoding (Information set decoding)
+::: proposition prop:lcod-information-set-decoding (Information set decoding) {lean="none: the expected number of tries over random information sets; there is no probability model of the algorithm in the module"}
 Let $C$ be an $[n, k, d]_q$ code with $d \ge 2t + 1$, let $c \in C$ and let $y = c + e$ with $w = \operatorname{wt}(e) \le t$.
 
 1. If @alg:lcod-isd returns a word, it is $c$. A guess $I$ returns $c$ exactly when $I$ is an information set and $e$ is zero on $I$.
@@ -69,7 +69,7 @@ The bound @eq:lcod-isd-bound is the product of the factors $(n - k - i)/(n - i)$
 
 A decision problem is in the class NP when each "yes" has a proof that can be checked in polynomial time. A problem is NP-hard when a polynomial time algorithm for it would give one for every problem in NP. No such algorithm is known for any NP-hard problem [@garey1979].
 
-::: proposition prop:lcod-hard (Decoding is NP-hard)
+::: proposition prop:lcod-hard (Decoding is NP-hard) {lean="none: Mathlib has no NP-hardness"}
 The following decision problem is NP-hard. Given an $r \times n$ matrix $H$ over $\mathbb{F}_2$, a column $s \in \mathbb{F}_2^r$ and an integer $w \ge 0$, is there a word $e \in \mathbb{F}_2^n$ with $H e^{\mathsf T} = s$ and $\operatorname{wt}(e) \le w$?
 :::
 

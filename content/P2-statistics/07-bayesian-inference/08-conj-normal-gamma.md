@@ -9,7 +9,7 @@ In practice the variance of normal data is rarely known. With two unknown parame
 We say that $(\mu, \tau)$ has the normal-gamma law $\operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$, with $\kappa_0, a_0, b_0 > 0$, if $\tau \sim \operatorname{Gamma}(a_0, b_0)$ and, given $\tau$, $\mu \sim \operatorname{N}(\mu_0, \frac{1}{\kappa_0 \tau})$. So the prior variance of $\mu$ is a multiple of the variance of the data: $\kappa_0$ acts as the number of earlier observations behind $\mu_0$. The joint density is
 $$ \pi(\mu, \tau) \propto \tau^{a_0 - 1} e^{-b_0 \tau} \cdot \tau^{1/2} \exp\Big( -\frac{\kappa_0 \tau (\mu - \mu_0)^2}{2} \Big) . $$
 
-::: theorem thm:conj-normal-gamma (The normal-gamma posterior)
+::: theorem thm:conj-normal-gamma (The normal-gamma posterior) {lean="none: needs a posterior law in two variables and the Student law as a mixture of normal laws; the proof is long"}
 Let $(\mu, \tau) \sim \operatorname{NG}(\mu_0, \kappa_0, a_0, b_0)$, and let $X_1, \dots, X_n$ be independent $\operatorname{N}(\mu, \frac1\tau)$ given $(\mu, \tau)$. Write $q = \sum_i (x_i - \bar x)^2$. Then:
 
 1. Given the data, $(\mu, \tau) \sim \operatorname{NG}(\mu_n, \kappa_n, a_n, b_n)$ with
@@ -65,7 +65,7 @@ func (d NormalGamma) CredibleMu(level float64) (lo, hi float64) {
 
 Take the improper prior $\pi(\mu, \sigma^2) \propto \frac{1}{\sigma^2}$, flat in $\mu$ and in $\ln \sigma$. In $\tau$ it is $\pi(\mu, \tau) \propto \frac1\tau$, since $d\sigma^2 = \tau^{-2} d\tau$ in absolute value.
 
-::: corollary cor:conj-flat-t (The credible interval is the $t$ interval)
+::: corollary cor:conj-flat-t (The credible interval is the $t$ interval) {lean="none: rests on thm:conj-normal-gamma"}
 With the prior $\pi(\mu, \tau) \propto \frac1\tau$ and $n \ge 2$, given the data,
 $$ \frac{\mu - \bar x}{s / \sqrt n} \sim t(n - 1) , \qquad s^2 = \frac{q}{n - 1} . $$
 So the $1 - \alpha$ equal-tailed credible interval for $\mu$ is $\bar x \pm t_{n-1, \alpha/2} \frac{s}{\sqrt n}$, the $t$ interval of @thm:cint-t-interval.

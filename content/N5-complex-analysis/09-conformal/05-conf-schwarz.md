@@ -27,7 +27,7 @@ The circles $|z| = 0.3, 0.6, 0.9$ (dashed) and their images under $f(z) = z \fra
 
 ## The automorphisms of the disc
 
-::: theorem thm:conf-disc-automorphisms (Automorphisms of the disc)
+::: theorem thm:conf-disc-automorphisms (Automorphisms of the disc) {lean="none: needs the lemma of Schwarz for a map and for its inverse and the case of equality; the proof is long"}
 The automorphisms of $\mathbb{D}$ are the maps
 $$ f(z) = e^{i\theta} \frac{z - a}{1 - \bar a z} , \qquad a \in \mathbb{D}, \quad \theta \in \mathbb{R} . $$ {#eq:conf-disc-automorphisms}
 In particular every automorphism of $\mathbb{D}$ is a Möbius map, and an automorphism that fixes $0$ is a turn.

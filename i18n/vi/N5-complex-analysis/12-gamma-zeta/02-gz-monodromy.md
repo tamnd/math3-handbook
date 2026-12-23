@@ -1,7 +1,7 @@
 ---
 title: Định lý đơn đạo
 source: content/N5-complex-analysis/12-gamma-zeta/02-gz-monodromy.md
-source_hash: "6248c4c0"
+source_hash: "0923f3c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Hai đường $\gamma_0, \gamma_1 \colon [0, 1] \to U$ từ $a$ tới $b$ là *đồng luân với các đầu mút cố định* trong $U$ nếu có một ánh xạ liên tục $H \colon [0, 1] \times [0, 1] \to U$ với $H(s, 0) = \gamma_0(s)$, $H(s, 1) = \gamma_1(s)$, $H(0, t) = a$ và $H(1, t) = b$. Khi đó mỗi $\gamma_t = H(\cdot, t)$ là một đường từ $a$ tới $b$ trong $U$. Các đường cong đóng của @def:cint-homotopy di chuyển điểm đầu của chúng, còn các đường này thì không. Trong một miền đơn liên (@def:cint-simply-connected), hai đường bất kỳ có cùng các đầu mút là đồng luân với các đầu mút cố định. Đường $\gamma_0$ nối tiếp bởi $\gamma_1$ đi ngược là một đường cong đóng, và một phép đồng luân không của nó có thể đổi thành một ánh xạ $H$ như vậy.
 
-::: theorem thm:gz-monodromy (Định lý đơn đạo)
+::: theorem thm:gz-monodromy (Định lý đơn đạo) {lean="none: rests on thm:gz-uniqueness"}
 Cho $U$ là một miền, và cho $(f, D)$ là một phần tử hàm có tâm $a$ trong $U$. Giả sử $(f, D)$ có thể thác triển dọc mọi đường trong $U$ xuất phát từ $a$.
 
 1. Cho $\gamma_0$ và $\gamma_1$ là các đường trong $U$ từ $a$ tới $b$ đồng luân với các đầu mút cố định trong $U$. Khi đó các thác triển của $(f, D)$ dọc $\gamma_0$ và dọc $\gamma_1$ kết thúc với các phần tử trùng nhau gần $b$.

@@ -29,7 +29,7 @@ For a region $U$ and a point $a \in U$ let
 $$ \mathcal{S}_a = \{ g \in H(U) : g \text{ is injective}, \ g(U) \subseteq \mathbb{D}, \ g(a) = 0 \} . $$ {#eq:rmt-family}
 This is the family in which the proof of the mapping theorem looks for its map. Its members are bounded by $1$, so it is normal by Montel's theorem. The next theorem finds its limits.
 
-::: theorem thm:rmt-injective-limit (Limits in the family)
+::: theorem thm:rmt-injective-limit (Limits in the family) {lean="none: rests on cor:argp-univalent-limits"}
 Let $U$ be a region, $a \in U$, and let $g_n \in \mathcal{S}_a$ converge locally uniformly to $g$. Then either $g \in \mathcal{S}_a$ or $g$ is the constant $0$. So the closure of $\mathcal{S}_a$ in $H(U)$ is $\mathcal{S}_a \cup \{ 0 \}$.
 :::
 

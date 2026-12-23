@@ -1,7 +1,7 @@
 ---
 title: Định lý Hurwitz
 source: content/N5-complex-analysis/07-argument-principle/05-argp-hurwitz.md
-source_hash: "7c34c65a"
+source_hash: "08911af2"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Các hàm $f_n(z) = z^2 + 1/n$ có hai không điểm đơn $\pm i/\sqrt n$, và
 
 ## Giới hạn của các hàm đơn diệp
 
-::: corollary cor:argp-univalent-limits (Giới hạn của các hàm đơn diệp)
+::: corollary cor:argp-univalent-limits (Giới hạn của các hàm đơn diệp) {lean="none: needs the theorem of Hurwitz on a region without one point and the connectedness of that region, which Mathlib does not have"}
 Cho $U$ là một miền, và cho $f_n$ đơn diệp trên $U$ với $f_n \to f$ đều địa phương trên $U$. Khi đó $f$ đơn diệp hoặc là hằng.
 :::
 

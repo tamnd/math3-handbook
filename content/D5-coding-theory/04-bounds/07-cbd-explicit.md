@@ -4,7 +4,7 @@ title: Good codes that one can write down
 
 Most linear codes are good, but the families that we can write down with a short formula often fail. This section looks at the first families, and then at what is known about better ones.
 
-::: proposition prop:cbd-hamming-not-good (Hamming codes are not good)
+::: proposition prop:cbd-hamming-not-good (Hamming codes are not good) {lean="none: rests on thm:hgol-hamming-perfect"}
 Let $q$ be a prime power. For $r \ge 2$ let $H_r$ be a matrix whose columns are one nonzero vector from each line through 0 in $\mathbb{F}_q^r$.
 
 1. The codes with the check matrices $H_r$ are the $q$-ary Hamming codes. They have $n = (q^r - 1)/(q - 1)$, $k = n - r$ and $d = 3$. Their rate tends to 1 and their relative distance to 0.

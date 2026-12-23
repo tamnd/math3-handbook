@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách từ độ giãn nở"
 source: content/D5-coding-theory/12-expander-codes/04-expc-distance.md
-source_hash: "09abe406"
+source_hash: "a396b338"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Cận $d$ có ý nghĩa với bộ giải mã: nó giới hạn khối lượng 
 
 Trong đồ thị ngẫu nhiên của @thm:expc-random, một phép kiểm tra có thể có bậc lớn. Ta tách các phép kiểm tra như vậy.
 
-::: proposition prop:expc-good (Mã giãn nở là tốt tiệm cận)
+::: proposition prop:expc-good (Mã giãn nở là tốt tiệm cận) {lean="none: rests on thm:expc-random"}
 Cho $0 < R < 1$. Tồn tại $\gamma > 0$ và $d$ có tính chất sau. Với mọi $n$ đủ lớn, có một đồ thị giãn nở hai phía $(5, \gamma, 3/4)$, gọi là $G$, với $n$ vị trí và các phép kiểm tra bậc nhiều nhất là $d$. Mã $C(G)$ của nó có tốc độ ít nhất là $R$. Các mã này tạo thành một họ mã tốt tiệm cận.
 :::
 
