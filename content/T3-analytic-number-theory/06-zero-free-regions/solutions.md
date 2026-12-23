@@ -131,7 +131,7 @@ and by partial summation the sum over $d > U$ is at most $\frac PU$ in absolute 
 $$ L(1, \chi) \le \frac{1 + 2 \sqrt{2P}}{\sqrt y} = \frac{1 + 4 \sqrt{\sqrt q \log q}}{\sqrt y} \le \frac{5}{A} , $$
 because $\sqrt y \ge A \sqrt{\sqrt q \log q}$ and $\sqrt q \log q \ge 1$.
 
-For $q = 163$ we have $\sqrt q \log q = 65.03$, and the primes with the sign $-1$ stop at $37$. So the statement does not apply to it. No large $q$ with this property is known.
+For $q = 163$ we have $\sqrt q \log q = 65.03$, and the primes with the sign $-1$ stop at $37$. So the statement does not apply to it.
 :::
 
 ::: solution exr:anzr-littlewood

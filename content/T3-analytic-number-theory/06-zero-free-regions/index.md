@@ -2,7 +2,7 @@
 title: Zero-free regions
 ---
 
-Section 3.3 proves that $\zeta(s)$ has no zero on the line $\sigma = 1$, and the prime number theorem follows. But the theorem says nothing about the size of its error. A zero $\rho = \beta + i\gamma$ makes a wave in $\psi(x)$ of size about $\frac{x^\beta}{|\rho|}$. So the error depends on how near the zeros come to the line. How near can we prove that they do not come?
+The function $\zeta(s)$ has no zero on the line $\sigma = 1$, and the prime number theorem follows (Chapter 3). But the theorem says nothing about the size of its error. A zero $\rho = \beta + i\gamma$ makes a wave in $\psi(x)$ of size about $\frac{x^\beta}{|\rho|}$. So the error depends on how near the zeros come to the line. How near can we prove that they do not come?
 
 ::: figure fig:anzr-opening {fig=t3-anzr-opening width=0.95}
 The first $100$ zeros in the upper half of the strip, up to the height $236.5$. The horizontal axis shows $1 - \sigma$ on a logarithmic scale, so the line $\sigma = 1$ is infinitely far to the right. No zero lies on the shaded side of the solid curve (Kadiri). The proof in this chapter reaches only the dashed curve.

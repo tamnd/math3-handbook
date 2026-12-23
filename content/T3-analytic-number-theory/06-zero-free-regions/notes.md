@@ -8,7 +8,7 @@ De la Vallée Poussin proved the prime number theorem in 1896 [@vallee1896]. In 
 
 Landau proved @thm:anzr-landau in 1918 with the product of $\zeta(s)$ and three L-functions [@landau1918b]. Page used the idea in 1935 for all moduli up to $Q$ [@page1935]. In the same year Siegel proved his theorem [@siegel1935], the subject of Chapter 8.
 
-Littlewood gained the factor $\log\log t$ in 1922. Korobov [@korobov1958] and Vinogradov [@vinogradov1958] found the region of the last row in Section 6.8 independently in 1958. The numbers @eq:anzr-kadiri and @eq:anzr-vinogradov-korobov are from Kadiri [@kadiri2005] and Ford [@ford2002b].
+Littlewood gained the factor $\log\log t$ in 1922 [@ford2002b]. Korobov [@korobov1958] and Vinogradov [@vinogradov1958] found the region of the last row in Section 6.8 independently in 1958. The numbers @eq:anzr-kadiri and @eq:anzr-vinogradov-korobov are from Kadiri [@kadiri2005] and Ford [@ford2002b].
 
 ## Where it goes
 

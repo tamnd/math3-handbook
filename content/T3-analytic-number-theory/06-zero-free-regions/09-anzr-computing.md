@@ -10,7 +10,7 @@ By @thm:argp-argument-principle the number of zeros of $\zeta$ in a rectangle th
 $$ |\zeta'(s)| \le \sum_{n < N} \frac{\log n}{n^\sigma} + N^{1 - \sigma} \Big( \frac{\log N}{|s - 1|} + \frac{1}{|s - 1|^2} \Big) + \frac{\log N}{2N^\sigma} + \frac{(|s| + \frac12)(|s| + \frac32)}{6 (\sigma + \frac12) N^{\sigma + 1/2}} . $$ {#eq:anzr-derivative-bound}
 
 ::: algorithm alg:anzr-certificate (No zero in a rectangle)
-**Input:** a rectangle in the half-plane $t \ge 1$, and a bound $\varepsilon$ for the error of one value of $\zeta$.
+**Input:** a rectangle with $\sigma \ge 0$ and $t \ge 1$, and a bound $\varepsilon$ for the error of one value of $\zeta$.
 
 1. Begin with the four sides as pieces of the boundary.
 2. For a piece with the midpoint $m$ and the half length $r$, compute $\zeta(m)$ and a bound $D$ for $|\zeta'|$ on the piece from @eq:anzr-derivative-bound.
