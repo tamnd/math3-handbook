@@ -2,7 +2,7 @@
 title: Vector measures and their limits
 ---
 
-This section adds a direction to a Radon measure. The aim is compactness: a bounded sequence of such measures has a convergent subsequence. Chapters 6, 8 and 10 begin with this step.
+This section adds a direction to a Radon measure. The aim is compactness: a bounded sequence of such measures has a convergent subsequence. Chapters 6, 9 and 10 begin with this step.
 
 ## Measures with a direction
 

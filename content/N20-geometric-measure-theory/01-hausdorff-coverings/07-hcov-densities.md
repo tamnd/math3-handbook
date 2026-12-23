@@ -12,7 +12,7 @@ $$ \Theta^{*s}(\mu, x) = \limsup_{r \to 0} \frac{\mu(\overline{B}(x, r))}{\omega
 If they are equal, then the common value $\Theta^s(\mu, x)$ is the **density of a measure** at $x$.
 :::
 
-Open balls give the same numbers, as in @sec:hcov-differentiation, and both densities are Borel functions of $x$. For a Borel set $E \subset \mathbb{R}^n$ the measure $\mathcal{H}^s \llcorner E$ is defined by $(\mathcal{H}^s \llcorner E)(B) = \mathcal{H}^s(E \cap B)$. It is a Radon measure if $\mathcal{H}^s(E \cap K) < \infty$ for every compact $K$.
+Open balls give the same numbers, as in @sec:hcov-differentiation, and both densities are Borel functions of $x$. For a Borel set $E \subset \mathbb{R}^n$ the measure $\mathcal{H}^s \llcorner E$ is defined by $(\mathcal{H}^s \llcorner E)(B) = \mathcal{H}^s(E \cap B)$. It is a Radon measure if $\mathcal{H}^s(E \cap K) < \infty$ for every compact $K$. The same holds for an $\mathcal{H}^s$-measurable set $E$ with this bound, since $E$ then differs from a Borel set by a null set.
 
 ::: example ex:hcov-segment-density (A segment and a corner)
 Let $E \subset \mathbb{R}^2$ be a segment and $\mu = \mathcal{H}^1 \llcorner E$. Here $\omega_1 r = 2r$. At an interior point a small ball cuts out a piece of length $2r$, so the density is $1$. At an end the piece has the length $r$, and the density is $\frac12$. Outside of $E$ it is $0$.

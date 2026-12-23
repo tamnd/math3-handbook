@@ -73,7 +73,7 @@ Let $\mu$ be a Radon measure on an open set $\Omega \subset \mathbb{R}^n$, and l
 
 *Step 2.* Repeat step 1 with $A \setminus F$ in the place of $A$ and the open set $U \setminus F$ in the place of $U$. The new balls are disjoint from the old ones. After $k$ rounds the rest of $A$ has at most the measure $(1 - \frac{1}{2N})^k \mu(A)$, and this tends to $0$. If the rest is a null set after some round, we stop.
 
-*Step 3.* Let $\mu(A) = \infty$. The function $f(x) = \max \big( |x|, 1/\operatorname{dist}(x, \mathbb{R}^n \setminus \Omega) \big)$, with $f(x) = |x|$ for $\Omega = \mathbb{R}^n$, is continuous on $\Omega$, and the sets $\{ f \le t \}$ are compact. So they have finite measure, and only countably many of the disjoint sets $\{ f = t \}$ can have positive measure. Choose $0 = t_0 < t_1 < t_2 < \dots$ with $t_i \to \infty$ and $\mu(\{ f = t_i \}) = 0$ for $i \ge 1$. Apply the first two steps to $A$ and $U$ in each open set $\{ t_{i-1} < f < t_i \}$, and also in $\{ f < t_1 \}$ for $i = 1$.
+*Step 3.* Let $\mu(A) = \infty$. The function $f(x) = \max \big( |x|, 1/\operatorname{dist}(x, \mathbb{R}^n \setminus \Omega) \big)$, with $f(x) = |x|$ for $\Omega = \mathbb{R}^n$, is continuous on $\Omega$, and the sets $\{ f \le t \}$ are compact. So they have finite measure, and only countably many of the disjoint sets $\{ f = t \}$ can have positive measure. Choose $0 = t_0 < t_1 < t_2 < \dots$ with $t_i \to \infty$ and $\mu(\{ f = t_i \}) = 0$ for $i \ge 1$. Apply the first two steps to $A$ and $U$ in the open set $\{ f < t_1 \}$ and in each open set $\{ t_{i-1} < f < t_i \}$ with $i \ge 2$.
 :::
 
 ::: check chk:hcov-besicovitch

@@ -146,7 +146,7 @@ Now go backwards. Suppose that $K_i$ is a closed unit ball with the center $w$. 
 ::: solution exr:hcov-different-densities
 Let $\nu = \mu / \mu(C)$. By scaling each interval of level $k$ has $\nu$ measure $2^{-k}$, and $(3^{-k})^s = 2^{-k}$. We show that $q(r) = \nu(\overline{B}(x, r)) / r^s$ has different upper and lower limits for $r \to 0$. The densities of $\mu$ are the same limits times the constant $\mu(C) / \omega_s$.
 
-*End points.* Let $x$ be an end point of an interval of level $j$. By symmetry let it be the left one. To the left of $x$ there is a gap of length at least $3^{-j}$. For $k \ge j$ the ball with radius $3^{-k}$ contains the interval of level $k$ that begins at $x$, so $q(3^{-k}) \ge 1$. For $k > j$ let $r = 2 \cdot 3^{-k-1}$. The ball contains the left half of this interval of level $k$ and only one point of the right half. Its measure is $2^{-k-1}$, so
+*End points.* Let $x$ be an end point of an interval of level $j$. By symmetry let it be the left one. To the left of $x$ there is a gap of length at least $3^{-j}$. For $k \ge j$ the ball with radius $3^{-k}$ contains the interval of level $k$ that begins at $x$, so $q(3^{-k}) \ge 1$. For $k > j$ let $r = 2 \cdot 3^{-k-1}$. The ball contains the left third of this interval of level $k$ and only one point of the right third. Its measure is $2^{-k-1}$, so
 $$ q(r) = \frac{2^{-k-1}}{2^s \cdot 2^{-k-1}} = 2^{-s} = 0.6458 . $$
 So the lower limit is at most $0.6458$, and the upper limit is at least $1$.
 

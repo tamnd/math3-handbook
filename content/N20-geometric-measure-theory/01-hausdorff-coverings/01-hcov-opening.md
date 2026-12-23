@@ -19,7 +19,7 @@ The same count works for every shape that tiles the plane. A tile of area $a$ an
 The last line needs a proof that disjoint discs can fill $D$ up to a null set $Z$. The set $Z$ costs nothing: for each $\varepsilon > 0$ small squares of total area $\varepsilon$ cover it, and their squared diameters add up to $2\varepsilon$. So the sum can come near to $4/\pi$.
 :::
 
-@fig:hcov-opening shows three of the four covers. Rounder pieces are cheaper. Can another shape beat the disc? The picture does not decide this. There are other sets that have the diameter $1$ in every direction, such as the triangle of Reuleaux in @sec:hcov-isodiametric.
+@fig:hcov-opening shows three of the four covers. Rounder pieces are cheaper. Can another shape beat the disc? The picture does not decide this. There are other sets that have the width $1$ in every direction, such as the triangle of Reuleaux in @sec:hcov-isodiametric.
 
 ## The plan
 

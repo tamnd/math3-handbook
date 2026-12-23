@@ -43,7 +43,7 @@ $$ \mathcal{S}^n_\delta(A) \le \mathcal{S}^n_\delta(Z) + \sum_j \omega_n r_j^n =
 Let $\delta \to 0$ and then $\varepsilon \to 0$ to get $\mathcal{S}^n(A) \le |A|$.
 :::
 
-This proves what N6 stated: without the constant in front, $\mathcal{H}^n$ is $2^n / \omega_n$ times Lebesgue measure. In particular the number $4/\pi$ of @sec:hcov-opening is the infimum over all covers of a disc of area $1$ by small sets. The first equality in @eq:hcov-lebesgue is special to $s = n$.
+This proves what N6 stated: without the constant in front, $\mathcal{H}^n$ is $2^n / \omega_n$ times Lebesgue measure. In particular the number $4/\pi$ of @sec:hcov-opening is the infimum over all covers of a disc of area $1$ by small sets. For $0 \le s < n$ the first equality in @eq:hcov-lebesgue fails: a ball has $\mathcal{H}^s_\infty < \infty$ and $\mathcal{H}^s = \infty$.
 
 ::: example ex:hcov-square-cover (Covering the unit square by discs)
 How do you cover the square $[0, 1]^2$ by discs whose areas add up to nearly $1$? Take a grid of small squares. The disc around a square with side $h$ has the area $\frac\pi2 h^2$, so covering all small squares costs $\frac\pi2 = 1.571$ in total.

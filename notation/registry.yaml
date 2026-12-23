@@ -382,7 +382,7 @@ symbols:
     volume: A1
     local:
       - scope: N20/01-hausdorff-coverings
-        meaning: 'the number of families of disjoint balls that the covering theorem of Besicovitch needs in R^n, as N(n)'
+        meaning: 'the count 9^n of families of disjoint balls that is enough in the covering theorem of Besicovitch in R^n, as N(n)'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -14747,12 +14747,12 @@ symbols:
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
     volume: N20
-  - latex: 'E^s'
-    meaning: 'the Steiner symmetrization of a set E in a fixed direction'
+  - latex: 'A^s'
+    meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization
     volume: N20
-  - latex: 'C_c(U; \mathbb{R}^N)'
-    meaning: 'the continuous maps with compact support from an open set U to R^N'
+  - latex: 'C_c(\Omega; \mathbb{R}^N)'
+    meaning: 'the continuous maps with compact support from an open set \Omega to R^N'
     concept: radon-vector-measure
     volume: N20
   # N20 Geometric Measure Theory, Chapter 2
