@@ -4792,6 +4792,8 @@ symbols:
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
       - scope: S7/08-around-a-circle
         meaning: the circumference of a circle
+      - scope: G9/01-sard-theorem
+        meaning: 'a Cantor set of length 0 in [0, 1] whose intervals of step n have the length 2^{-n}/(n + 1)'
   # N3 Real Analysis, Chapter 5
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
@@ -8722,6 +8724,8 @@ symbols:
         meaning: 'the subgroup of the unitary matrices of a group of matrices G'
       - scope: G12/12-lattices
         meaning: 'the group SO(n) in SL(n, R)'
+      - scope: G9/01-sard-theorem
+        meaning: the middle thirds Cantor set
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11204,6 +11208,8 @@ symbols:
         meaning: the genus of a smooth projective curve
       - scope: C6/07-wavelets
         meaning: the high-pass filter of the wavelet
+      - scope: G9/01-sard-theorem
+        meaning: 'the function of class C^1 with g(C) = K and g'' = 0 on C'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
