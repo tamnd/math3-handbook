@@ -16,7 +16,7 @@ Take the tiles of @ex:wpg-chessboard. The chessboard has quarter turns about the
 
 Next we cut a pattern into its smallest pieces.
 
-::: definition def:wpg-fundamental-domain (Fundamental domain)
+::: definition def:wpg-fundamental-domain (Fundamental domain) {lean="none: Mathlib has fundamental domains for a measure, but not domains bounded by finitely many arcs"}
 A **fundamental domain** of a wallpaper group $G$ is a closed set $D$, bounded by finitely many arcs, such that the sets $g(D)$ with $g \in G$ cover the plane. Also the interiors of $g(D)$ and $g'(D)$ are disjoint for $g \ne g'$.
 :::
 
@@ -26,7 +26,7 @@ A cell is a fundamental domain of a group whose only elements are translations, 
 Fundamental domains of p1, p2, p4m and p6m, shaded. Their areas are the area of a cell divided by $1$, $2$, $8$ and $12$.
 :::
 
-::: proposition prop:wpg-domain-area (The area of a fundamental domain)
+::: proposition prop:wpg-domain-area (The area of a fundamental domain) {lean="none: the statement uses fundamental domains bounded by finitely many arcs, which this library has not defined yet"}
 Let $D$ be a fundamental domain of a wallpaper group $G$. Then the area of $D$ is the area of $\Lambda$ divided by $\lvert G_0 \rvert$.
 :::
 
@@ -42,13 +42,13 @@ A tile for p3. (a) The rhombus $OC_1C_2C_1'$ is a fundamental domain. The side $
 
 A fundamental domain with its edges glued by the group is a surface with some special points. Conway describes this surface by a short word [@conway2008].
 
-::: definition def:wpg-orbifold-signature (Orbifold signature)
+::: definition def:wpg-orbifold-signature (Orbifold signature) {lean="none: the definition uses classes of rotation centres and of mirror lines, which this library has not defined yet"}
 The **orbifold signature** of a wallpaper group is a word with these parts, in this order. For each class of rotation centres that are not on a mirror, the order of the rotation. Then, for each class of mirror lines that bound one piece, a star $*$ followed by the orders of the rotations at the points where mirrors meet on it. Then a cross $\times$ for each class of glide reflections that turn the domain over without crossing a mirror, or $\mathrm{o}$ if there are no rotations, no mirrors and no glide reflections. Two points or two lines are in one class if an element of the group maps one onto the other.
 :::
 
 For the groups of @fig:wpg-seventeen-a the signatures are o (p1), 2222 (p2), ${*}{*}$ (pm), $\times\times$ (pg), ${*}\times$ (cm), ${*}2222$ (pmm), $22{*}$ (pmg), $22\times$ (pgg), $2{*}22$ (cmm). With rotations of order at least $3$ they are 442 (p4), ${*}442$ (p4m), $4{*}2$ (p4g), 333 (p3), ${*}333$ (p3m1), $3{*}3$ (p31m), 632 (p6) and ${*}632$ (p6m). For p4g, the quarter turns are not on a mirror, which gives the 4. The half turns lie at the corners of the mirrors, which gives ${*}2$.
 
-::: theorem thm:wpg-cost (The cost of a signature)
+::: theorem thm:wpg-cost (The cost of a signature) {lean="none: the statement uses orbifold signatures, which this library has not defined yet"}
 Give each part of a signature a cost: $2$ for $\mathrm{o}$, $1$ for $*$ and for $\times$, $(n - 1)/n$ for a digit $n$ before the first star, and $(n - 1)/(2n)$ for a digit $n$ after it. Then the signature of each wallpaper group has the total cost $2$. Conversely, each word of this kind with the cost $2$ is the signature of a wallpaper group.
 :::
 

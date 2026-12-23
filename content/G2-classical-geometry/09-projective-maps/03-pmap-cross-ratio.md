@@ -41,7 +41,7 @@ Since $D \mapsto (A, B; C, D)$ is a coordinate on $L$, two points $D$ and $D'$ w
 
 There are $24$ orders of four points. They give at most six values.
 
-::: theorem thm:pmap-six-values (Permutations of the cross ratio)
+::: theorem thm:pmap-six-values (Permutations of the cross ratio) {lean="none: this library has not stated it yet"}
 Let $A$, $B$, $C$, $D$ be four distinct points of a line with $(A, B; C, D) = \lambda$. Then $\lambda \ne 0, 1$, and
 $$(B, A; C, D) = \frac{1}{\lambda}, \qquad (A, C; B, D) = 1 - \lambda, \qquad (B, A; D, C) = (C, D; A, B) = \lambda.$$
 The $24$ orders give the six values $\lambda$, $1/\lambda$, $1 - \lambda$, $1/(1 - \lambda)$, $(\lambda - 1)/\lambda$ and $\lambda/(\lambda - 1)$.
@@ -73,7 +73,7 @@ So the midpoint is the harmonic conjugate of the point at infinity. A projective
 
 A **complete quadrangle** is a set of four points $P$, $Q$, $R$, $S$, no three on a line, with the six lines that join them. Its diagonal points are $PQ \cap RS$, $PR \cap QS$ and $PS \cap QR$.
 
-::: proposition prop:pmap-complete-quadrilateral (The harmonic property of the quadrangle)
+::: proposition prop:pmap-complete-quadrilateral (The harmonic property of the quadrangle) {lean="none: this library has not stated it yet"}
 Let $\operatorname{char} F \ne 2$, and let $PQRS$ be a complete quadrangle. Let $A = PQ \cap RS$ and $B = PS \cap QR$. The line $AB$ meets $PR$ at $C$ and $QS$ at $D$. Then $(A, B; C, D) = -1$.
 :::
 

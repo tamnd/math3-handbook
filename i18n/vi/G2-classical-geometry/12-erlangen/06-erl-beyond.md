@@ -1,14 +1,14 @@
 ---
 title: Vượt ra ngoài mặt phẳng
 source: content/G2-classical-geometry/12-erlangen/06-erl-beyond.md
-source_hash: "bb4bcfae"
+source_hash: "a7c3ff4c"
 translator: agent
 reviewed_by: ""
 ---
 
 Chứng minh của @thm:erl-three-reflections dùng hai sự kiện về dạng: mỗi vectơ $w \ne e_3$ với $B(w, w) = B(e_3, e_3)$ cho một $w - e_3$ không đẳng hướng, và $B$ xác định trên $e_3^{\perp}$. Cả hai đều sai với các dạng tổng quát. Dạng $x_1 y_1 + x_2 y_2 - x_3 y_3 - x_4 y_4$ có các mặt phẳng đẳng hướng, và một vectơ $w$ có thể có $w - e_4$ đẳng hướng. Dù vậy **định lý Cartan-Dieudonné** vẫn đúng với mọi dạng không suy biến.
 
-::: theorem thm:erl-cartan-dieudonne (Cartan và Dieudonné)
+::: theorem thm:erl-cartan-dieudonne (Cartan và Dieudonné) {lean="none: Mathlib không có định lý Cartan và Dieudonné"}
 Cho $B$ là một dạng song tuyến tính đối xứng không suy biến trên một không gian vectơ thực $V$ chiều $n$. Mỗi phần tử của $\mathrm{O}(B)$ là tích của nhiều nhất $n$ phép phản xạ của $B$.
 :::
 

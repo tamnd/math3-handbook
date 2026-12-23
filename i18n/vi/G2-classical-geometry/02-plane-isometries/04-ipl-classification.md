@@ -1,14 +1,14 @@
 ---
 title: Sự phân loại
 source: content/G2-classical-geometry/02-plane-isometries/04-ipl-classification.md
-source_hash: "5410bb16"
+source_hash: "718a8d9b"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:ipl-three-reflections, mỗi phép đẳng cự là một tích của nhiều nhất ba phép phản xạ. Trước hết ta tìm mọi tích của hai phép phản xạ.
 
-::: proposition prop:ipl-two-reflections (Hai phép phản xạ)
+::: proposition prop:ipl-two-reflections (Hai phép phản xạ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\ell$ và $m$ là các đường thẳng.
 
 1. Nếu $\ell$ và $m$ song song, cho $\mathbf{w}$ là vectơ từ một điểm của $\ell$ đến điểm gần nhất của $m$. Khi đó $\sigma_m \sigma_\ell = \tau_{2\mathbf{w}}$, phép tịnh tiến theo hai lần vectơ từ $\ell$ đến $m$.
@@ -42,7 +42,7 @@ Phép phản xạ và phép tịnh tiến giao hoán, vì $\sigma_\ell(x + \math
 Các dấu chân dọc theo trục $\ell$ của một phép đối xứng trượt $g$. Ánh xạ $g$ dời mỗi bàn chân trái đến bàn chân phải kế tiếp và mỗi bàn chân phải đến bàn chân trái kế tiếp. Ánh xạ $g^2$ là phép tịnh tiến dời mỗi bàn chân đến bàn chân kế tiếp cùng bên.
 :::
 
-::: theorem thm:ipl-chasles (Phân loại các phép đẳng cự của mặt phẳng)
+::: theorem thm:ipl-chasles (Phân loại các phép đẳng cự của mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi phép đẳng cự của mặt phẳng là đúng một trong các loại sau:
 
 1. ánh xạ đồng nhất;

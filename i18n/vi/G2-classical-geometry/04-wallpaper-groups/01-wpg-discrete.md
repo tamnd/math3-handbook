@@ -1,7 +1,7 @@
 ---
 title: Các nhóm rời rạc các phép đẳng cự
 source: content/G2-classical-geometry/04-wallpaper-groups/01-wpg-discrete.md
-source_hash: "40acab66"
+source_hash: "ca3a79b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $g$ thuộc $G$ có phần tuyến tính $A$. Theo @prop:ipl-conjugation, $g
 
 Bây giờ ta dùng điều kiện của @def:wpg-discrete. Các ảnh của $O$ qua $T$ là các điểm của $\Lambda$, nên với một nhóm $G$ rời rạc, mỗi hình tròn chỉ chứa hữu hạn vectơ của $\Lambda$.
 
-::: lemma lem:wpg-discrete-translations (Các nhóm vectơ rời rạc)
+::: lemma lem:wpg-discrete-translations (Các nhóm vectơ rời rạc) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\Lambda$ là một nhóm con của $\mathbb{R}^2$ sao cho mỗi hình tròn chỉ chứa hữu hạn điểm của $\Lambda$. Khi đó đúng một trong các điều sau xảy ra:
 
 1. $\Lambda = \{0\}$;

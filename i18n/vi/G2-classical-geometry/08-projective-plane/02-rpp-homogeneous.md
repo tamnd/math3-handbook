@@ -1,7 +1,7 @@
 ---
 title: Tọa độ thuần nhất
 source: content/G2-classical-geometry/08-projective-plane/02-rpp-homogeneous.md
-source_hash: "1401dfc0"
+source_hash: "e1ab46be"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ax + by + cz = 0.$$
 
 Tích có hướng của A1 (@def:cross-product) được định nghĩa trên mỗi trường bằng cùng công thức. Các quy tắc của nó trong @prop:cross-rules là các đồng nhất thức đa thức, nên chúng đúng trên mỗi trường. Nói riêng, $u \cdot (u \times v) = v \cdot (u \times v) = 0$, và $u \times v = 0$ khi và chỉ khi $u$ và $v$ phụ thuộc tuyến tính. Sự kiện thứ hai đúng trên mỗi trường. Nếu $u \ne 0$, chẳng hạn $u_1 \ne 0$, và $u \times v = 0$, thì $v = (v_1 / u_1) u$ theo ba phương trình $u_i v_j = u_j v_i$.
 
-::: theorem thm:rpp-join-meet (Đường nối và giao điểm)
+::: theorem thm:rpp-join-meet (Đường nối và giao điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $P = [u]$ và $Q = [v]$ là hai điểm phân biệt của $\mathbf{P}^2(F)$. Đường thẳng qua $P$ và $Q$ là $[u \times v]$. Tương tự, điểm chung của hai đường thẳng phân biệt $[l]$ và $[m]$ là $[l \times m]$.
 :::
 
@@ -34,7 +34,7 @@ Vì $P \ne Q$, các vectơ $u$ và $v$ độc lập tuyến tính, nên $u \time
 Đường thẳng qua $[1 : 0 : 1]$ và $[0 : 1 : 1]$ là $[1 : 0 : 1] \times [0 : 1 : 1] = [-1 : -1 : 1]$, đường thẳng $x + y = z$. Trong bản đồ $z = 1$, nó là $x + y = 1$. Các đường thẳng $y = 0$ và $y = z$, tức là $[0 : 1 : 0]$ và $[0 : 1 : -1]$, gặp nhau tại $[0 : 1 : 0] \times [0 : 1 : -1] = [-1 : 0 : 0] = [1 : 0 : 0]$. Hai đường thẳng song song trong bản đồ, và chúng gặp nhau tại điểm ở vô cực của các đường thẳng nằm ngang.
 :::
 
-::: theorem thm:rpp-collinear-det (Các điểm thẳng hàng)
+::: theorem thm:rpp-collinear-det (Các điểm thẳng hàng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Ba điểm $[u]$, $[v]$, $[w]$ của $\mathbf{P}^2(F)$ nằm trên một đường thẳng khi và chỉ khi [[determinant|định thức]] với các hàng $u$, $v$, $w$ bằng $0$. Một cách đối ngẫu, ba đường thẳng $[l]$, $[m]$, $[n]$ đi qua một điểm khi và chỉ khi định thức với các hàng $l$, $m$, $n$ bằng $0$.
 :::
 

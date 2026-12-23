@@ -44,7 +44,7 @@ Let $g$ in $G$ have the linear part $A$. By @prop:ipl-conjugation, $g \tau_{\mat
 
 Now we use the condition of @def:wpg-discrete. The images of $O$ under $T$ are the points of $\Lambda$, so for a discrete $G$ each disc holds only finitely many vectors of $\Lambda$.
 
-::: lemma lem:wpg-discrete-translations (Discrete groups of vectors)
+::: lemma lem:wpg-discrete-translations (Discrete groups of vectors) {lean="none: the proof is long and is left to a later pass"}
 Let $\Lambda$ be a subgroup of $\mathbb{R}^2$ such that each disc holds only finitely many points of $\Lambda$. Then exactly one of these holds:
 
 1. $\Lambda = \{0\}$;

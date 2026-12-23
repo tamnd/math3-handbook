@@ -23,7 +23,7 @@ We write the measure of an angle with the same name as the angle. The plane $\ma
 
 ## The Saccheri-Legendre theorem
 
-::: lemma lem:hax-legendre-halving (Halving an angle of a triangle)
+::: lemma lem:hax-legendre-halving (Halving an angle of a triangle) {lean="none: the proof is long and is left to a later pass"}
 For each triangle $ABC$ there is a triangle with the same angle sum, and with an angle of at most half the angle at $A$.
 :::
 
@@ -33,7 +33,7 @@ Let $M$ be the midpoint of $BC$, and let $E$ be the point with $M$ between $A$ a
 Now compare the angles of the triangle $AEC$ with those of $ABC$. Its angle at $A$ is $\angle CAM$, and its angle at $E$ is congruent to $\angle BAM$; these two add up to the angle $A$ of $ABC$. Its angle at $C$ is $\angle ACM + \angle MCE$, since $M$ is in the interior of $\angle ACE$, and this is $C + B$. So $AEC$ has the same angle sum as $ABC$. Of the two parts $\angle CAM$ and $\angle BAM$ of the angle $A$, one is at most half of it.
 :::
 
-::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre theorem)
+::: theorem thm:hax-saccheri-legendre (Saccheri-Legendre theorem) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 In a Hilbert plane with a degree measure, the angle sum of each triangle is at most $180$.
 :::
 
@@ -59,7 +59,7 @@ Saccheri quadrilaterals. (a) In the plane, a rectangle: the summit angles are ri
 
 Two triangles are similar when their three pairs of angles are congruent. A rectangle is a quadrilateral with four right angles. The next theorem uses one fact from neutral geometry that we do not prove: if one triangle has the angle sum $180$, then every triangle has the angle sum $180$ [@hartshorne2000, Chapter 7].
 
-::: theorem thm:hax-parallel-equivalents (Equivalents of Playfair's axiom)
+::: theorem thm:hax-parallel-equivalents (Equivalents of Playfair's axiom) {lean="none: the statement uses a degree measure, which this library has not defined yet"}
 In a Hilbert plane with a degree measure, these statements are equivalent.
 
 1. Playfair's axiom holds.

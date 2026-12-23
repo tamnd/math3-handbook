@@ -1,7 +1,7 @@
 ---
 title: Tỉ số kép
 source: content/G2-classical-geometry/09-projective-maps/03-pmap-cross-ratio.md
-source_hash: "f7a962aa"
+source_hash: "9fe18474"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Vì $D \mapsto (A, B; C, D)$ là một tọa độ trên $L$, hai điểm $D$ v�
 
 Bốn điểm có $24$ thứ tự. Chúng cho nhiều nhất sáu giá trị.
 
-::: theorem thm:pmap-six-values (Hoán vị của tỉ số kép)
+::: theorem thm:pmap-six-values (Hoán vị của tỉ số kép) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A$, $B$, $C$, $D$ là bốn điểm phân biệt của một đường thẳng với $(A, B; C, D) = \lambda$. Khi đó $\lambda \ne 0, 1$, và
 $$(B, A; C, D) = \frac{1}{\lambda}, \qquad (A, C; B, D) = 1 - \lambda, \qquad (B, A; D, C) = (C, D; A, B) = \lambda.$$
 $24$ thứ tự cho sáu giá trị $\lambda$, $1/\lambda$, $1 - \lambda$, $1/(1 - \lambda)$, $(\lambda - 1)/\lambda$ và $\lambda/(\lambda - 1)$.
@@ -77,7 +77,7 @@ Vậy trung điểm là điểm liên hợp điều hòa của điểm ở vô c
 
 Một **tứ đỉnh toàn phần** là một tập gồm bốn điểm $P$, $Q$, $R$, $S$, không có ba điểm nào nằm trên một đường thẳng, cùng với sáu đường thẳng nối chúng. Các điểm chéo của nó là $PQ \cap RS$, $PR \cap QS$ và $PS \cap QR$.
 
-::: proposition prop:pmap-complete-quadrilateral (Tính chất điều hòa của tứ đỉnh toàn phần)
+::: proposition prop:pmap-complete-quadrilateral (Tính chất điều hòa của tứ đỉnh toàn phần) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\operatorname{char} F \ne 2$, và cho $PQRS$ là một tứ đỉnh toàn phần. Cho $A = PQ \cap RS$ và $B = PS \cap QR$. Đường thẳng $AB$ cắt $PR$ tại $C$ và cắt $QS$ tại $D$. Khi đó $(A, B; C, D) = -1$.
 :::
 

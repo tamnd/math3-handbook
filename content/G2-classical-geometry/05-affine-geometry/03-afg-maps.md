@@ -26,7 +26,7 @@ Conversely, let $f$ keep affine combinations. Fix a point $O$ and put $L(v) = f(
 
 So an affine map sends a line to a line or a point, keeps midpoints and barycentric coordinates, and sends $P + W$ to $f(P) + L(W)$, which keeps parallel subspaces parallel.
 
-::: theorem thm:afg-maps-basis (Affine maps and bases)
+::: theorem thm:afg-maps-basis (Affine maps and bases) {lean="none: this library has not stated it yet"}
 Let $P_0, \dots, P_n$ be an affine basis of $\mathcal{A}$, and let $Q_0, \dots, Q_n$ be points of $\mathcal{B}$. There is exactly one affine map $f$ with $f(P_i) = Q_i$ for each $i$. It sends the point with the barycentric coordinates $(\lambda_0, \dots, \lambda_n)$ to $\lambda_0 Q_0 + \dots + \lambda_n Q_n$. If $\mathcal{B}$ has the dimension $n$, then $f$ is a bijection exactly when $Q_0, \dots, Q_n$ is an affine basis of $\mathcal{B}$.
 :::
 
@@ -56,7 +56,7 @@ The rule $M(Nx + s) + t = MNx + (Ms + t)$ gives the product
 $$ (M, t)(N, s) = (MN, \ Ms + t) . $$ {#eq:afg-agl-product}
 This is the product of the block matrices of @prop:affine-matrix.
 
-::: proposition prop:afg-semidirect (The affine group is a semidirect product)
+::: proposition prop:afg-semidirect (The affine group is a semidirect product) {lean="none: this library has not stated it yet"}
 The translations $T = \{ (I, t) \}$ form a normal subgroup of $\mathrm{AGL}_n(F)$, isomorphic to the additive group $F^n$. The maps $H = \{ (M, 0) \}$ that fix $0$ form a subgroup isomorphic to $\mathrm{GL}_n(F)$. So
 $$ \mathrm{AGL}_n(F) \cong F^n \rtimes \mathrm{GL}_n(F) , $$
 where $M \in \mathrm{GL}_n(F)$ acts on $F^n$ by $t \mapsto Mt$.

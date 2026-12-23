@@ -1,7 +1,7 @@
 ---
 title: Phép phối cảnh và phép xạ ảnh
 source: content/G2-classical-geometry/09-projective-maps/04-pmap-perspectivities.md
-source_hash: "0a5bc0e4"
+source_hash: "264c5015"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\ell$ và $m$ là hai đường thẳng phân biệt của một mặt ph�
 
 Phép phối cảnh là một song ánh, và nghịch đảo của nó là phép phối cảnh từ $m$ đến $\ell$ với cùng tâm. Nó giữ cố định điểm $\ell \cap m$.
 
-::: proposition prop:pmap-perspectivity-projective (Phép phối cảnh là ánh xạ xạ ảnh)
+::: proposition prop:pmap-perspectivity-projective (Phép phối cảnh là ánh xạ xạ ảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Trong $\mathbf{P}^2(F)$, mọi phép phối cảnh đều là một ánh xạ xạ ảnh giữa các đường thẳng. Vậy nó giữ nguyên tỉ số kép.
 :::
 
@@ -34,7 +34,7 @@ Một **phép xạ ảnh** từ một đường thẳng $\ell$ đến một đư
 
 Theo @prop:pmap-perspectivity-projective, mỗi phép xạ ảnh là một ánh xạ xạ ảnh giữa các đường thẳng. Điều ngược lại đến sau định lý tiếp theo, chính là @thm:pmap-frame cho một đường thẳng.
 
-::: theorem thm:pmap-three-points (Ba điểm xác định một ánh xạ giữa các đường thẳng)
+::: theorem thm:pmap-three-points (Ba điểm xác định một ánh xạ giữa các đường thẳng) {lean="none: chứng minh cần định lý mục tiêu xác định ánh xạ xạ ảnh, mà thư viện này chưa phát biểu"}
 Cho $A$, $B$, $C$ là ba điểm phân biệt của một đường thẳng $\ell$, và $A'$, $B'$, $C'$ là ba điểm phân biệt của một đường thẳng $m$. Có đúng một ánh xạ xạ ảnh $\varphi \colon \ell \to m$ với $\varphi(A) = A'$, $\varphi(B) = B'$ và $\varphi(C) = C'$. Với mỗi $X$ trên $\ell$, $\varphi(X)$ là điểm $X'$ với $(A', B'; C', X') = (A, B; C, X)$.
 :::
 
@@ -44,7 +44,7 @@ Ba điểm phân biệt của một đường thẳng tạo thành một mục t
 
 Đặc biệt, một ánh xạ xạ ảnh từ một đường thẳng lên chính nó giữ cố định ba điểm là ánh xạ đồng nhất.
 
-::: theorem thm:pmap-perspectivity-product (Ánh xạ xạ ảnh là tích của các phép phối cảnh)
+::: theorem thm:pmap-perspectivity-product (Ánh xạ xạ ảnh là tích của các phép phối cảnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $F$ có ít nhất bốn phần tử. Một ánh xạ xạ ảnh $\varphi \colon \ell \to m$ giữa hai đường thẳng phân biệt của $\mathbf{P}^2(F)$ là tích của hai phép phối cảnh. Một ánh xạ xạ ảnh từ một đường thẳng lên chính nó là tích của ba phép phối cảnh.
 :::
 

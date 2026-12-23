@@ -42,7 +42,7 @@ A spiral similarity $f$ with centre $c$, angle $30^\circ$ and ratio $0.8$. The t
 
 The similarities have a short form in complex numbers. Identify the point $(x, y)$ with $z = x + iy$. The rotation $R_\theta$ is the product with $e^{i\theta}$, and the reflection in the $x$-axis is the conjugation $z \mapsto \overline{z}$.
 
-::: proposition prop:ipl-complex-form (Similarities in complex form)
+::: proposition prop:ipl-complex-form (Similarities in complex form) {lean="none: this library has not stated it yet"}
 The direct similarities are the maps $z \mapsto az + b$ with $a \ne 0$, and the opposite similarities are the maps $z \mapsto a\overline{z} + b$ with $a \ne 0$. The ratio is $|a|$, so the isometries are the maps with $|a| = 1$. If $a \ne 1$, the map $z \mapsto az + b$ has the fixed point $b/(1 - a)$.
 :::
 

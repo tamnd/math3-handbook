@@ -38,7 +38,7 @@ Each step can be reversed, so each curve in this list is the conic of @def:cnq-c
 
 ## Two foci
 
-::: theorem thm:cnq-two-foci (Two-focus definitions)
+::: theorem thm:cnq-two-foci (Two-focus definitions) {lean="none: the proof is long and is left to a later pass"}
 Let $F_1 \ne F_2$ be points with $|F_1 F_2| = 2c$, and let $a > 0$.
 
 1. If $a > c$, the set of the points $P$ with $|PF_1| + |PF_2| = 2a$ is the ellipse with the foci $F_1$, $F_2$ and the eccentricity $c/a$.
@@ -59,7 +59,7 @@ Part 2 is the same computation with $|PF_1| = |e x - a|$ and $|PF_2| = |e x + a|
 
 Let $K$ be the double cone $x^2 + y^2 = z^2 \tan^2 \alpha$ in $\mathbb{R}^3$, with the apex $V = 0$, the $z$-axis as its axis and the half-angle $\alpha$, $0 < \alpha < \pi/2$. Let $\Pi$ be a plane that does not contain $V$, and let $\beta \in [0, \pi/2]$ be the angle between $\Pi$ and the axis. A **Dandelin sphere** of $K$ and $\Pi$ is a sphere that touches $K$ along a circle and touches $\Pi$ in a point.
 
-::: theorem thm:cnq-dandelin (Dandelin's theorem)
+::: theorem thm:cnq-dandelin (Dandelin's theorem) {lean="none: the statement uses cones and Dandelin spheres, which this library has not defined yet"}
 There is a Dandelin sphere $S$ of $K$ and $\Pi$. Let it touch $\Pi$ at $F$ and touch $K$ along a circle in the plane $\sigma$.
 
 1. If $\beta = \pi/2$, the section $\Pi \cap K$ is a circle with the centre $F$.
@@ -88,7 +88,7 @@ The eccentricity $\cos\beta / \cos\alpha$ is less than $1$ when the plane is les
 
 A tangent line of a conic is a line that meets it in a double point. @sec:cnq-five-points makes this precise (@def:cnq-tangent). Here we use one fact. Let $q$ be a polynomial of degree $2$ with the conic as its zero set. If $q$ is positive on a line through a point $P$ of the conic, except at $P$, then the line is the tangent at $P$. Indeed, $t \mapsto q(P + t v)$ is a polynomial of degree at most $2$ that is $0$ at $t = 0$ and positive elsewhere, so $t = 0$ is a double root.
 
-::: proposition prop:cnq-reflective (Reflective property)
+::: proposition prop:cnq-reflective (Reflective property) {lean="none: the proof is long and is left to a later pass"}
 1. Let $P$ be a point of an ellipse with the foci $F_1$ and $F_2$. The tangent at $P$ makes equal angles with $PF_1$ and $PF_2$.
 2. Let $P$ be a point of a parabola with the focus $F$ and the directrix $d$, and let $D$ be the foot of the perpendicular from $P$ to $d$. The tangent at $P$ bisects the angle $FPD$.
 :::

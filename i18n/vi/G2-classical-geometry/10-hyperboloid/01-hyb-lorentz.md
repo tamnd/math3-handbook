@@ -1,7 +1,7 @@
 ---
 title: Dạng Lorentz
 source: content/G2-classical-geometry/10-hyperboloid/01-hyb-lorentz.md
-source_hash: "132768c5"
+source_hash: "cdefe4dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Vậy trên mặt phẳng $x^{\perp}$, dạng Lorentz là một tích trong, v�
 
 ## Bất đẳng thức đảo chiều
 
-::: theorem thm:hyb-reverse-cauchy-schwarz (Bất đẳng thức Cauchy-Schwarz đảo chiều)
+::: theorem thm:hyb-reverse-cauchy-schwarz (Bất đẳng thức Cauchy-Schwarz đảo chiều) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $x$ có kiểu thời gian và $y$ là một vectơ bất kỳ.
 
 1. $\langle x, y \rangle^2 \ge \langle x, x \rangle \langle y, y \rangle$, với dấu bằng khi và chỉ khi $y$ là một bội của $x$.
