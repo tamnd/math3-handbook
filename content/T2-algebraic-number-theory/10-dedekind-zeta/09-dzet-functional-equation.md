@@ -10,7 +10,7 @@ For a number field $K$ with signature $(r_1, r_2)$ put
 $$ \Lambda_K(s) = \lvert d_K\rvert^{s/2}\bigl(\pi^{-s/2}\,\Gamma(\tfrac s2)\bigr)^{r_1}\bigl((2\pi)^{-s}\,\Gamma(s)\bigr)^{r_2}\,\zeta_K(s) . $$
 There is one factor for each real embedding and one for each pair of complex embeddings.
 
-::: theorem thm:dzet-functional-equation (Hecke)
+::: theorem thm:dzet-functional-equation (Hecke) {lean="none: the functional equation of the Dedekind zeta function needs the theta function argument of Hecke, which Mathlib does not have"}
 The function $\zeta_K$ extends to a holomorphic function on $\mathbb{C} \setminus \{1\}$, and
 $$ \Lambda_K(s) = \Lambda_K(1 - s) . $$ {#eq:dzet-functional-equation}
 :::
@@ -39,7 +39,7 @@ By the Euler product $\zeta_K$ has no zero with $\operatorname{Re} s > 1$. The *
 
 The class number formula compares $h_KR_K$ with $\sqrt{\lvert d_K\rvert}$. The residue is the quotient, up to $w_K$ and powers of $2$ and $\pi$, and under the condition below its logarithm is small against $\log\sqrt{\lvert d_K\rvert}$ [@brauer1947a].
 
-::: theorem thm:dzet-brauer-siegel (Brauer and Siegel)
+::: theorem thm:dzet-brauer-siegel (Brauer and Siegel) {lean="none: Mathlib does not have the theorem of Brauer and Siegel"}
 Let $K_1, K_2, \dots$ be Galois extensions of $\mathbb{Q}$ with degrees $n_i$ and discriminants $d_i$ such that $n_i/\log\lvert d_i\rvert \to 0$. Then
 $$ \frac{\log(h_{K_i}R_{K_i})}{\log\sqrt{\lvert d_i\rvert}} \longrightarrow 1 . $$
 :::

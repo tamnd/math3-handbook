@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T3-analytic-number-theory/10-large-sieve/exercises.md
-source_hash: "3311f905"
+source_hash: "da17eb8d"
 translator: agent
 reviewed_by: ""
 ---

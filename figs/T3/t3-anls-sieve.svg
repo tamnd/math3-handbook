@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.18pt" height="159.67pt" viewBox="0 0 339.18 159.67">
 <!-- figure t3-anls-sieve from figs/T3/t3-anls-sieve.py, function cells; fig:anls-sieve -->
-<metadata id="m3-figure">{"name": "t3-anls-sieve", "source": "figs/T3/t3-anls-sieve.py", "function": "cells", "labels": ["fig:anls-sieve"], "sha256": "762a9dfec066f482d19aa4c74add1549f936245e9b0805939a4e7f11f6cda229"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-sieve", "source": "figs/T3/t3-anls-sieve.py", "function": "cells", "labels": ["fig:anls-sieve"], "sha256": "762a9dfec066f482d19aa4c74add1549f936245e9b0805939a4e7f11f6cda229", "alt": "Seven rows of 15 cells with the integers from 1 to 105. In 48 cells the number stays, on a tinted ground. The other cells have a mark: a line in each of the 35 multiples of 3, a cross in 14 other multiples of 5, and a ring in 8 other multiples of 7. The multiples of 3 and of 5 fill whole columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

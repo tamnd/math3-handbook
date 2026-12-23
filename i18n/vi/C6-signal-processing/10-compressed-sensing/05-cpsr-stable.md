@@ -1,7 +1,7 @@
 ---
 title: "Nhiễu và tính thưa gần đúng"
 source: content/C6-signal-processing/10-compressed-sensing/05-cpsr-stable.md
-source_hash: "d36c13f2"
+source_hash: "5433de3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $y = Ax + e$ với một sai số $e$ có độ lớn $\lVert e \rVert \le \
 $$ \text{cực tiểu hóa } \lVert z \rVert_1 \quad \text{với ràng buộc} \quad \lVert Az - y \rVert \le \varepsilon . $$ {#eq:cpsr-noisy}
 Với $\varepsilon = 0$, đây là theo đuổi cơ sở. Số $\sigma_k(x)_1$ từ @sec:sprs-opening đo xem $x$ cách một vectơ $k$-thưa bao xa: nó là tổng độ lớn của mọi thành phần trừ $k$ thành phần lớn nhất.
 
-::: theorem thm:cpsr-stable-recovery (Khôi phục ổn định)
+::: theorem thm:cpsr-stable-recovery (Khôi phục ổn định) {lean="none: the stable recovery bound needs the robust null space property with the constants C_0 and C_1 and a block decomposition of the error, which has no short proof from Mathlib"}
 Cho $2k \le N$ và $\delta = \delta_{2k} < \sqrt2 - 1$. Cho $x \in \mathbb{K}^N$ là một vectơ bất kỳ, cho $\lVert Ax - y \rVert \le \varepsilon$, và cho $z$ là một nghiệm của @eq:cpsr-noisy. Khi đó
 $$ \lVert z - x \rVert \le C_0 \frac{\sigma_k(x)_1}{\sqrt k} + C_1 \varepsilon , $$ {#eq:cpsr-stable}
 trong đó, với $\rho = \frac{\sqrt2 \, \delta}{1 - \delta} < 1$,

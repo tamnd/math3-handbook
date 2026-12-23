@@ -1,7 +1,7 @@
 ---
 title: "Các lớp iđêan"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/05-idfn-classes.md
-source_hash: "a5d99a77"
+source_hash: "1b367b08"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Ta có $[\mathfrak{a}]^m = 1$, nên cấp $e$ của $[\mathfrak{a}]$ chia hết 
 
 Theo @prop:idfn-norm-principal một phần tử sinh của $\mathfrak{a}$ là một phần tử của $\mathfrak{a}$ có chuẩn $\pm\operatorname{N}\mathfrak{a}$. Trong một trường bậc hai ảo chỉ có hữu hạn phần tử có một chuẩn cho trước, nên một phép tìm kiếm quyết định được câu hỏi.
 
-::: algorithm alg:idfn-generator (Một phần tử sinh của một iđêan, trường hợp bậc hai ảo)
+::: algorithm alg:idfn-generator (Một phần tử sinh của một iđêan, trường hợp bậc hai ảo) {lean="none: đầu vào là dạng chuẩn Hermite của một iđêan, mà Mathlib không có"}
 Đầu vào: một iđêan khác không $\mathfrak{a}$ của $\mathcal{O}_K = \mathbb{Z}[\omega]$ ở dạng chuẩn Hermite, trong đó $\omega^2 = t\omega - m$ và $t^2 < 4m$. Đầu ra: một phần tử sinh của $\mathfrak{a}$, hoặc câu trả lời rằng không có phần tử nào.
 
 ```go file=examples/T2/ideals/ideals.go region=principal
@@ -66,7 +66,7 @@ Với $4$ lần chuẩn của $u + v\omega$ ta có $4(u^2 + tuv + mv^2) = (2u + 
 
 Phép tìm kiếm này cũng so sánh các lớp, nhờ bổ đề sau. Phép liên hợp của một trường bậc hai biến một iđêan $\mathfrak{b}$ thành một iđêan $\mathfrak{b}'$ có cùng chuẩn.
 
-::: lemma lem:idfn-conjugate (Một iđêan nhân với liên hợp của nó)
+::: lemma lem:idfn-conjugate (Một iđêan nhân với liên hợp của nó) {lean="none: Mathlib không có bổ đề rằng một iđêan nhân với liên hợp Galois của nó được sinh bởi chuẩn của nó, và chứng minh cần sự phân tích các iđêan trong một trường bậc hai"}
 Cho $K$ là một trường bậc hai và $\mathfrak{b}$ là một iđêan khác không của $\mathcal{O}_K$. Khi đó $\mathfrak{b}\mathfrak{b}' = (\operatorname{N}\mathfrak{b})$. Vậy $[\mathfrak{b}'] = [\mathfrak{b}]^{-1}$, và $\mathfrak{a} \sim \mathfrak{b}$ khi và chỉ khi $\mathfrak{a}\mathfrak{b}'$ là iđêan chính.
 :::
 
@@ -78,7 +78,7 @@ có các hệ số trong $\mathbb{Z}$, và nó nằm trong $\mathcal{O}_K$. Các
 
 ## Các iđêan nhỏ trong mỗi lớp
 
-::: proposition prop:idfn-class-bound (Các iđêan nhỏ trong một trường bậc hai ảo)
+::: proposition prop:idfn-class-bound (Các iđêan nhỏ trong một trường bậc hai ảo) {lean="none: chứng minh rút gọn một cơ sở của một iđêan trong một trường bậc hai ảo để chặn chuẩn của nó, một phép rút gọn mà Mathlib không có"}
 Cho $K$ là một trường bậc hai ảo có biệt thức $d_K$. Mỗi lớp của $\operatorname{Cl}(K)$ chứa một iđêan $\mathfrak{b}$ của $\mathcal{O}_K$ với $\operatorname{N}\mathfrak{b} \leq \sqrt{\lvert d_K \rvert/3}$. Vậy $\operatorname{Cl}(K)$ hữu hạn.
 :::
 
@@ -90,7 +90,7 @@ Vì $\alpha \in \mathfrak{a}$, iđêan $\mathfrak{b} = \alpha\mathfrak{a}^{-1}$ 
 
 Chương 6 dùng hình học của các số để chứng minh rằng $\operatorname{Cl}(K)$ hữu hạn với mọi trường số $K$.
 
-::: proposition prop:idfn-class-26 (Các lớp cho $-26$ và $-13$)
+::: proposition prop:idfn-class-26 (Các lớp cho $-26$ và $-13$) {lean="none: chứng minh là một phép tính tường minh các nhóm lớp cho -26 và -13 với nhiều đẳng thức giữa các iđêan, mà Mathlib không có"}
 1. Nhóm $\operatorname{Cl}(\mathbb{Q}(\sqrt{-26}))$ là nhóm cyclic cấp $6$. Lớp của $\mathfrak{q} = (3, 1 + \sqrt{-26})$ có cấp $3$, và lớp của $\mathfrak{t} = (2, \sqrt{-26})$ có cấp $2$. Các lớp $c$ với $c^3 = 1$ là $1$, $[\mathfrak{q}]$ và $[\mathfrak{q}'] = [\mathfrak{q}]^{-1}$.
 2. Nhóm $\operatorname{Cl}(\mathbb{Q}(\sqrt{-13}))$ có cấp $2$.
 :::

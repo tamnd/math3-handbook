@@ -1,0 +1,5 @@
+title: Unramified and totally ramified extensions
+budget: 38
+concepts: [unramified-extension, maximal-unramified-extension, totally-ramified-extension, eisenstein-polynomial, tamely-ramified-extension, serre-mass-formula]
+figures: [t5-lunr-opening, t5-lunr-residue, t5-lunr-norm-units, t5-lunr-maximal, t5-lunr-eisenstein, t5-lunr-tame, t5-lunr-finite, t5-lunr-mass, t5-lunr-cyclotomic]
+sources: [serre1979, neukirch1999, cassels1986, schonemann1846, eisenstein1850, hensel1908, krasner1966, serre1978, jonesroberts2006, mathlib2026]

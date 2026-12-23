@@ -1,7 +1,7 @@
 ---
 title: "Từ điển, spark và độ kết hợp"
 source: content/C6-signal-processing/09-sparse-representations/04-sprs-dictionary.md
-source_hash: "9ebda5b9"
+source_hash: "87a16c61"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Với $N = m$ các cột của một từ điển là một cơ sở. Khi đó m
 
 Độ kết hợp có thể nhỏ đến đâu? Nhiều vectơ đơn vị không thể gần trực giao từng đôi một.
 
-::: proposition prop:sprs-welch (Cận Welch)
+::: proposition prop:sprs-welch (Cận Welch) {lean="none: the Welch bound needs the trace and the Frobenius norm of the Gram matrix of a dictionary with a Cauchy-Schwarz bound for its eigenvalues, which has no short proof from Mathlib"}
 Một từ điển có $N \ge 2$ cột trong $\mathbb{K}^m$ thỏa mãn **cận Welch**
 $$ \mu(A) \ge \sqrt{\frac{N - m}{m (N - 1)}} . $$ {#eq:sprs-welch}
 :::

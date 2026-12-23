@@ -39,7 +39,7 @@ The lemma is strong when $y$ is a small power of $N$.
 ## Numbers without large prime factors
 
 ::: lemma lem:anls-smooth
-For every integer $k \ge 2$ there is a constant $c_k > 0$ such that for all real $x \ge 1$ at least $c_k x$ integers $n \le x$ have no prime factor above $x^{1/k}$.
+For every integer $k \ge 2$ there is a constant $c_k > 0$ such that for all real $x \ge 1$ at least $c_k x$ positive integers $n \le x$ have no prime factor above $x^{1/k}$.
 :::
 
 ::: proof
@@ -55,7 +55,7 @@ For every $\varepsilon > 0$ there is a constant $C(\varepsilon)$ such that for a
 :::
 
 ::: proof
-We may assume $\varepsilon \le 1$. Let $k = \lceil \frac2\varepsilon \rceil \ge 2$ and $x = N^2$. Then $x^{1/k} \le N^\varepsilon$. By @lem:anls-smooth at least $c_k N^2$ integers up to $N^2$ have no prime factor above $N^\varepsilon$. So @lem:anls-exceptions with $y = N^\varepsilon$ gives $B \le \frac2{c_k}$.
+We may assume $\varepsilon \le 1$. Let $k = \lceil \frac2\varepsilon \rceil \ge 2$ and $x = N^2$. Then $x^{1/k} \le N^\varepsilon$. By @lem:anls-smooth at least $c_k N^2$ positive integers up to $N^2$ have no prime factor above $N^\varepsilon$. So @lem:anls-exceptions with $y = N^\varepsilon$ gives $B \le \frac2{c_k}$.
 :::
 
 The theorem compares $n_p$ with $N^\varepsilon$ and not with $p^\varepsilon$. Intervals $(\sqrt N, N]$ repair this: the number of $p \le N$ with $n_p > p^\varepsilon$ is $O_\varepsilon(\log\log N)$ for $N \ge 3$.

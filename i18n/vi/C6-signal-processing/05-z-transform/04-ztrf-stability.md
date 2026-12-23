@@ -1,7 +1,7 @@
 ---
 title: "Xét tính ổn định mà không cần nghiệm"
 source: content/C6-signal-processing/05-z-transform/04-ztrf-stability.md
-source_hash: "5c7ec685"
+source_hash: "5af8be6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bộ lọc đệ quy $y[n] = 1.2\, y[n-1] - 0.8\, y[n-2] + 0.3\, y[n-3] + x[n]$ 
 
 ## Cực điểm bên trong đường tròn đơn vị
 
-::: theorem thm:ztrf-stability (Tính ổn định của một bộ lọc đệ quy)
+::: theorem thm:ztrf-stability (Tính ổn định của một bộ lọc đệ quy) {lean="none: the stability criterion needs the impulse responses of thm:ztrf-rational and the absolute summability of polynomials times powers, which the Lean files do not state"}
 Cho bộ lọc đệ quy @eq:ztrf-recursion với quá khứ bằng không có hàm truyền $H = B/A$ ở dạng tối giản. Nó ổn định khi và chỉ khi mọi cực điểm $p \ne 0$ của $H$ có $|p| < 1$.
 :::
 

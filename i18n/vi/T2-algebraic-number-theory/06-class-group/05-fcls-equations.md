@@ -1,7 +1,7 @@
 ---
 title: "Trở lại các phương trình"
 source: content/T2-algebraic-number-theory/06-class-group/05-fcls-equations.md
-source_hash: "c06ce937"
+source_hash: "2f82d414"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ như hầu hết các sách. Vậy ở đây biến $y$ được nâng lên lũy
 
 ## Định lý
 
-::: theorem thm:fcls-cubes (Phương trình $x^2 + d = y^3$)
+::: theorem thm:fcls-cubes (Phương trình $x^2 + d = y^3$) {lean="none: phương trình x bình phương cộng d bằng y lập phương cần sự phân tích iđêan trong một trường bậc hai ảo có số lớp nguyên tố cùng nhau với 3 và một phép xét trường hợp, mà Mathlib không có"}
 Cho $d > 1$ không có ước chính phương với $d \not\equiv 3 \pmod 4$, và cho $3 \nmid h_K$ với $K = \mathbb{Q}(\sqrt{-d})$. Khi đó phương trình $x^2 + d = y^3$ có một nghiệm nguyên khi và chỉ khi $d = 3a^2 + 1$ hoặc $d = 3a^2 - 1$ với một số nguyên dương $a$. Trong trường hợp này có đúng hai nghiệm,
 $$ x = \pm a(a^2 - 3d), \qquad y = a^2 + d . $$ {#eq:fcls-cubes-solution}
 :::
@@ -53,7 +53,7 @@ Các đường cong $x^2 + 13 = y^3$ và $x^2 + 74 = y^3$ với trục $y$ vẽ 
 
 ## Chương trình
 
-::: algorithm alg:fcls-cubes (Các nghiệm nguyên của $x^2 + d = y^3$)
+::: algorithm alg:fcls-cubes (Các nghiệm nguyên của $x^2 + d = y^3$) {lean="none: thuật toán dựa trên định lý cho x bình phương cộng d bằng y lập phương, mà chứng minh cần một phép phân tích iđêan mà Mathlib không có"}
 Đầu vào: một số nguyên $d > 1$ không có ước chính phương. Đầu ra: các nghiệm của @eq:fcls-cubes-solution với $x \geq 0$, và @thm:fcls-cubes có chứng tỏ rằng không có nghiệm nào khác hay không.
 
 ```go file=examples/T2/classgroup/classgroup.go region=cubes

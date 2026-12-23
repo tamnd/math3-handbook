@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Hensel"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/04-padl-hensel.md
-source_hash: "4fcea1d2"
+source_hash: "3ae917f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Với $f(x) = x^2 - 2$ và $a = 3$ trong $\mathbb{Z}_7$, ta có $d = 1$ và $t =
 Các chữ số trong cơ số $7$ của các xấp xỉ Newton đầu tiên của $\sqrt2 \in \mathbb{Z}_7$, với chữ số thấp nhất ở bên trái. Các ô tô đậm là các chữ số trước sai số đầu tiên. Số ô đó là $1$, $2$, $4$, $8$.
 :::
 
-::: algorithm alg:padl-newton (Một nghiệm trong $\mathbb{Z}_p$ bằng phương pháp Newton)
+::: algorithm alg:padl-newton (Một nghiệm trong $\mathbb{Z}_p$ bằng phương pháp Newton) {lean="none: đặc tả của phép lặp Newton là sự hội tụ bậc hai modulo các lũy thừa của p, và bổ đề Hensel của Mathlib chỉ cho nghiệm"}
 Đầu vào: một đa thức $f(x)$ với các hệ số nguyên, một số nguyên $a$ với @eq:padl-hensel, và $n$. Đầu ra: nghiệm $\xi$ của @thm:padl-hensel modulo $p^n$.
 
 ```go file=examples/T2/padic/padic.go region=newton
@@ -73,7 +73,7 @@ Chương trình phải chia cho $f'(a_k)$, có thể chia hết cho $p^c$ với 
 
 ## Các bình phương
 
-::: proposition prop:padl-squares (Các bình phương trong $\mathbb{Q}_p$)
+::: proposition prop:padl-squares (Các bình phương trong $\mathbb{Q}_p$) {lean="none: các lớp bình phương của các số p-adic cần bổ đề Hensel với việc xét các trường hợp tại 2, một chứng minh dài mà Mathlib không có"}
 Cho $x = p^ku$ với $k \in \mathbb{Z}$ và một phần tử khả nghịch $u \in \mathbb{Z}_p$.
 
 1. Với $p$ lẻ, $x$ là một bình phương trong $\mathbb{Q}_p$ khi và chỉ khi $k$ chẵn và $u$ là một bình phương modulo $p$.
@@ -96,7 +96,7 @@ Một nghiệm modulo $p$ là không đủ khi đạo hàm triệt tiêu. Phươ
 
 ## Các căn của đơn vị
 
-::: proposition prop:padl-roots-of-unity (Các căn bậc $(p - 1)$ của đơn vị)
+::: proposition prop:padl-roots-of-unity (Các căn bậc $(p - 1)$ của đơn vị) {lean="none: Mathlib không có phép nâng Teichmüller vào các số nguyên p-adic, và phép đếm các căn của đơn vị bậc p trừ 1 qua bổ đề Hensel thì dài"}
 Phương trình $x^{p - 1} = 1$ có đúng $p - 1$ nghiệm trong $\mathbb{Q}_p$. Chúng khả nghịch, và có đúng một nghiệm trong mỗi lớp khác không modulo $p$.
 :::
 

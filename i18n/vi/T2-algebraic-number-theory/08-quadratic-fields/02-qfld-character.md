@@ -1,7 +1,7 @@
 ---
 title: "Biệt thức và đặc trưng"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/02-qfld-character.md
-source_hash: "02cef5ed"
+source_hash: "b578af1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Các biệt thức cơ bản gần $0$ nhất là $-3, -4, -7, -8, -11$ ở phí
 
 Các biệt thức cơ bản phân tích được. Các *biệt thức nguyên tố* là $-4$, $8$, $-8$, và $q^* = (-1)^{(q-1)/2}q$ với mỗi số nguyên tố lẻ $q$, sao cho $q^* \equiv 1 \pmod 4$.
 
-::: lemma lem:qfld-prime-discriminants (Biệt thức nguyên tố)
+::: lemma lem:qfld-prime-discriminants (Biệt thức nguyên tố) {lean="none: Mathlib không có sự phân tích một biệt thức cơ bản thành các biệt thức nguyên tố"}
 Cho $t$ là số các số nguyên tố chia hết biệt thức cơ bản $d$. Khi đó $d = d_1 \cdots d_t$ với các biệt thức nguyên tố $d_i$ đôi một nguyên tố cùng nhau, và cách phân tích này là duy nhất sai khác thứ tự.
 :::
 
@@ -47,7 +47,7 @@ Nó còn được gọi là **ký hiệu Kronecker** của $d$.
 $$ \nu_{q^*}(n) = \left(\frac{n}{q}\right), \qquad \nu_{-4}(n) = \left(\frac{-1}{n}\right), \quad \nu_8(n) = \left(\frac{2}{n}\right), \quad \nu_{-8}(n) = \left(\frac{-2}{n}\right) , $$ {#eq:qfld-prime-characters}
 trong đó ba hàm cuối dành cho $n$ lẻ, và bằng $0$ với $n$ chẵn. Mỗi hàm đều có tính nhân. Theo @prop:rcp-jacobi-rules, $\nu_{q^*}(n)$ phụ thuộc vào $n$ modulo $q$. Giá trị $\nu_{-4}(n)$ là $1$ với $n \equiv 1$ và $-1$ với $n \equiv 3 \pmod 4$. Hàm $\nu_8$ bằng $1$ trên các lớp $1, 7$ modulo $8$, và $\nu_{-8}$ bằng $1$ trên các lớp $1, 3$. Trên các lớp lẻ khác chúng bằng $-1$.
 
-::: theorem thm:qfld-character (Đặc trưng có tính tuần hoàn)
+::: theorem thm:qfld-character (Đặc trưng có tính tuần hoàn) {lean="none: định lý được phát biểu qua các biệt thức nguyên tố, mà Mathlib không có"}
 Cho $d = d_1 \cdots d_t$ là một biệt thức cơ bản cùng với các biệt thức nguyên tố của nó. Khi đó với mọi $n \geq 1$
 $$ \chi_d(n) = \nu_{d_1}(n) \cdots \nu_{d_t}(n) . $$ {#eq:qfld-character-product}
 Vậy $\chi_d(n)$ chỉ phụ thuộc vào $n$ modulo $\lvert d \rvert$, và nó bằng $0$ khi và chỉ khi $\gcd(n, d) > 1$. Với $n$ và $n'$ dương thỏa mãn $n + n' \equiv 0 \pmod{\lvert d \rvert}$, ta có $\chi_d(n') = \chi_d(n)$ nếu $d > 0$, và $\chi_d(n') = -\chi_d(n)$ nếu $d < 0$.

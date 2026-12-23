@@ -29,7 +29,7 @@ Let $K$ be a positive integer. Apply @thm:anls-additive to the $RK$ points $\fra
 :::
 
 ::: exercise exr:anls-square-plus-one {level=2}
-Show that $O\big(\frac N{\log N}\big)$ integers $n \le N$ have a prime value $n^2 + 1$, for $N \ge 2$. Compare $L$ with the sum of $\frac{r_2(n)}n$.
+Show that $O\big(\frac N{\log N}\big)$ positive integers $n \le N$ have a prime value $n^2 + 1$, for $N \ge 2$. Compare $L$ with the sum of $\frac{r_2(n)}n$.
 :::
 
 ::: exercise exr:anls-two-p-plus-one {level=2}

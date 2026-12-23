@@ -1,7 +1,7 @@
 ---
 title: "Các phi thặng dư nhỏ nhất"
 source: content/T3-analytic-number-theory/10-large-sieve/07-anls-nonresidues.md
-source_hash: "629c286d"
+source_hash: "d632d1e3"
 translator: agent
 reviewed_by: ""
 ---

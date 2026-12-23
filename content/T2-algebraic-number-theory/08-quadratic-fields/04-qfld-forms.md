@@ -41,7 +41,7 @@ The **narrow class group** $\operatorname{Cl}^+(K)$ is the group of nonzero frac
 
 For $d < 0$ every norm of a nonzero element is positive, so $\operatorname{Cl}^+(K) = \operatorname{Cl}(K)$. For $d > 0$ the group $\operatorname{Cl}(K)$ is a quotient of $\operatorname{Cl}^+(K)$. We compare them in @prop:qfld-narrow. In both cases $[\mathfrak{a}']^+$ is the inverse of $[\mathfrak{a}]^+$, because $\mathfrak{a}\mathfrak{a}' = (\operatorname{N}\mathfrak{a})$ (@lem:idfn-conjugate) and $\operatorname{N}(\operatorname{N}\mathfrak{a}) > 0$.
 
-::: theorem thm:qfld-forms (Narrow classes of ideals are classes of forms)
+::: theorem thm:qfld-forms (Narrow classes of ideals are classes of forms) {lean="none: Mathlib has no binary quadratic forms with their classes under the changes of variables of determinant 1"}
 Let $d$ be a fundamental discriminant. The map $\mathfrak{a} \mapsto f_{\mathfrak{a}}$ gives a bijection from $\operatorname{Cl}^+(K)$ to the classes of forms of discriminant $d$, where for $d < 0$ only the positive definite forms are taken.
 :::
 
@@ -59,7 +59,7 @@ and $\delta/\gamma$ is the same number. Hence $\mathfrak{b} = \gamma(\mathbb{Z} 
 
 The class of $\mathfrak{a}'$ belongs to $[a, -b, c]$, since $\alpha', -\beta'$ is an oriented basis of $\mathfrak{a}'$. This form is the *opposite* of $[a, b, c]$, and it takes the same values. The next lemma says what the values mean.
 
-::: lemma lem:qfld-values (Values of a form are norms of ideals)
+::: lemma lem:qfld-values (Values of a form are norms of ideals) {lean="none: the lemma uses the binary quadratic forms attached to ideals, which Mathlib does not have"}
 Let $n$ be a positive integer. The form $f_{\mathfrak{a}}$ takes the value $n$ exactly when the narrow class of $\mathfrak{a}$ contains an ideal of $\mathcal{O}_K$ of norm $n$.
 :::
 
@@ -73,7 +73,7 @@ For a prime $p$ this is precise. If $p$ is inert, no form of discriminant $d$ ta
 
 Let $d < 0$. We now choose one form in each class.
 
-::: theorem thm:qfld-reduced (Reduced forms of negative discriminant)
+::: theorem thm:qfld-reduced (Reduced forms of negative discriminant) {lean="none: Mathlib has no reduction theory of positive definite binary quadratic forms"}
 Let $d < 0$ be a fundamental discriminant. Every class of positive definite forms of discriminant $d$ contains exactly one form $[a, b, c]$ with
 $$ \lvert b \rvert \leq a \leq c, \qquad \text{and } b \geq 0 \text{ if } \lvert b \rvert = a \text{ or } a = c . $$ {#eq:qfld-reduced}
 It satisfies $a \leq \sqrt{\lvert d \rvert/3}$. So the class number $h(d)$ is finite, and it is the number of these *reduced forms*.
@@ -99,7 +99,7 @@ The proof of existence is an algorithm. Shift $b$ into $-a < b \leq a$, exchange
 The roots $\tau = (-b + \sqrt d)/(2a)$ of the forms on the way from $[31, 45, 17]$ to $[3, -1, 7]$. A shift moves $\tau$ to the strip $\lvert \operatorname{Re}\tau \rvert \leq \frac12$, and an exchange is the map $\tau \mapsto -1/\tau$, which lifts a point under the unit circle. The process stops in the shaded region.
 :::
 
-::: algorithm alg:qfld-class-number (Class number of a negative discriminant)
+::: algorithm alg:qfld-class-number (Class number of a negative discriminant) {lean="none: the algorithm counts reduced forms, and Mathlib has no reduction theory of binary quadratic forms"}
 Input: a fundamental discriminant $d < 0$, or for the first function a positive definite form. Output: the reduced form in the class of the given form; the list of all reduced forms, whose length is $h(d)$.
 
 ```go file=examples/T2/quadratic/quadratic.go region=classnumber

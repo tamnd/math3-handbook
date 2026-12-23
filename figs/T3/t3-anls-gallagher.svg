@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.66pt" height="179.02pt" viewBox="0 0 340.66 179.02">
 <!-- figure t3-anls-gallagher from figs/T3/t3-anls-gallagher.py, function value; fig:anls-gallagher -->
-<metadata id="m3-figure">{"name": "t3-anls-gallagher", "source": "figs/T3/t3-anls-gallagher.py", "function": "value", "labels": ["fig:anls-gallagher"], "sha256": "cb2683d9faaa317743af6a886c1072420f824692fc0bbd7008def0bd6fb201fd"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-gallagher", "source": "figs/T3/t3-anls-gallagher.py", "function": "value", "labels": ["fig:anls-gallagher"], "sha256": "cb2683d9faaa317743af6a886c1072420f824692fc0bbd7008def0bd6fb201fd", "alt": "A curve with one high narrow peak and low hills at both sides. A dot marks the value f(u) near the top. A shaded band below shows the interval I around u. A dashed horizontal line over I is the mean, at about 79 percent of the value f(u). A vertical arrow goes from the dashed line up to the dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

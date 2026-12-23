@@ -1,7 +1,7 @@
 ---
 title: "Các phần tử khả nghịch cơ bản và số điều chỉnh"
 source: content/T2-algebraic-number-theory/07-unit-theorem/04-unth-regulator.md
-source_hash: "a75e4b7f"
+source_hash: "892c9438"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Chúng là cơ bản, và tính đối xứng cho một chứng minh. Tự đẳ
 Dàn các phần tử khả nghịch của trường bậc ba có biệt thức $49$ trong mặt phẳng $H$. Một phép quay góc $120^\circ$ biến nó thành chính nó. Sáu vectơ ngắn nhất ứng với $\pm a$, $\pm(1 + a)$, $\pm a(1 + a)^{-1}$ và các nghịch đảo của chúng. Ô được tô có diện tích $\sqrt3R_K$ với $R_K = 0.525\ldots$.
 :::
 
-::: proposition prop:unth-real-cubic (Các phần tử khả nghịch $a$ và $1 + a$ là cơ bản)
+::: proposition prop:unth-real-cubic (Các phần tử khả nghịch $a$ và $1 + a$ là cơ bản) {lean="none: chứng minh rằng hai phần tử khả nghịch là cơ bản cần cận Artin và các phép tính số tường minh, mà Mathlib không có"}
 Mọi phần tử khả nghịch của trường $K$ trong @ex:unth-real-cubic là $\pm a^k(1 + a)^l$ với $k, l \in \mathbb{Z}$. Vậy $R_K = 0.525\ldots$.
 :::
 

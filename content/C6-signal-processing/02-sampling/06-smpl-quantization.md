@@ -44,7 +44,7 @@ Let $D$ be a random number that is uniform on $[-\frac\Delta2, \frac\Delta2)$ an
 
 In practice $D$ comes from a random number generator, and the receiver runs the same generator with the same seed.
 
-::: theorem thm:smpl-dither (Dither makes the error independent)
+::: theorem thm:smpl-dither (Dither makes the error independent) {lean="none: the independence of the error and the input needs a computation with the law of a sum of independent variables and the uniform law modulo the step, which Mathlib does not give as a short proof"}
 Let $X$ be any real random variable, and let $D$ and $Y$ be as in @def:smpl-dither. Then the error $Y - X$ is uniform on $(-\frac\Delta2, \frac\Delta2]$ and independent of $X$.
 
 The same holds for a list of inputs with any joint law, if each has its own dither, and the dithers are independent of each other and of the whole list. Then the errors are uniform and independent of each other and of the whole list.

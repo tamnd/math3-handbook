@@ -10,7 +10,7 @@ Let $f(t) = e^{-\pi t^2}$, which is its own transform. Take two samples per seco
 
 For a signal $x$ we write $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$, a function of period $2\pi$. The numbers $x[n]$ belong to the times $\frac nF$, so the wave $e^{2\pi i \xi t}$ has the samples $e^{in\omega}$ with $\omega = \frac{2\pi \xi}{F}$. The folding frequency $\xi = \frac F2$ belongs to $\omega = \pi$.
 
-::: theorem thm:smpl-spectrum (Spectrum of the samples)
+::: theorem thm:smpl-spectrum (Spectrum of the samples) {lean="none: Mathlib has the Poisson summation formula, but not the version for the samples of f with the given decay of f and its transform, nor the second part for band-limited functions"}
 Let $F > 0$ and $x[n] = f(\frac nF)$.
 
 1. Let $f$ be continuous, and let $|f(t)|$ and $|\hat f(t)|$ both be at most $C(1 + |t|)^{-1-\eta}$ for some $C, \eta > 0$ and all real $t$. Then for every real $\omega$

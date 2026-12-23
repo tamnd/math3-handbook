@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.22pt" height="222.75pt" viewBox="0 0 241.22 222.75">
 <!-- figure t3-anls-hilbert from figs/T3/t3-anls-hilbert.py, function matrix; fig:anls-hilbert -->
-<metadata id="m3-figure">{"name": "t3-anls-hilbert", "source": "figs/T3/t3-anls-hilbert.py", "function": "matrix", "labels": ["fig:anls-hilbert"], "sha256": "31f66da3cc532ab176462187c3a666f347a2fee83f48a5fe3527c2bcef5d36d4"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-hilbert", "source": "figs/T3/t3-anls-hilbert.py", "function": "matrix", "labels": ["fig:anls-hilbert"], "sha256": "31f66da3cc532ab176462187c3a666f347a2fee83f48a5fe3527c2bcef5d36d4", "alt": "A square grid of 12 by 12 squares. The squares below the diagonal are filled, and those above it are hollow. The diagonal has small dots. The largest squares are next to the diagonal, and the size falls away from it. It falls faster where two neighbours are far apart, between the seventh and the eighth point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

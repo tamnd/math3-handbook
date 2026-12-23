@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình chứa một chuẩn"
 source: content/T2-algebraic-number-theory/07-unit-theorem/08-unth-norm-equations.md
-source_hash: "62f27433"
+source_hash: "08be3092"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ T1 mô tả các nghiệm của $x^2 - dy^2 = m$ bằng các lớp: hữu hạn 
 
 Cho $E_1 = \{ u \in \mathcal{O}_K^{\times} : \operatorname{N}(u) = 1 \}$. Đây là một nhóm con của $\mathcal{O}_K^{\times}$ có chỉ số $1$ hoặc $2$, vì các phần tử khả nghịch có chuẩn $1$ hoặc $-1$ (@prop:nrmd-units). Nếu $\operatorname{N}(\alpha) = m$ và $u \in E_1$ thì $\operatorname{N}(\alpha u) = m$. Vậy $E_1$ tác động lên các nghiệm, và ta gọi các tập $\alpha E_1$ là *các lớp*.
 
-::: proposition prop:unth-norm-equation (Các phương trình chuẩn có hữu hạn lớp)
+::: proposition prop:unth-norm-equation (Các phương trình chuẩn có hữu hạn lớp) {lean="none: số hữu hạn các lớp nghiệm của một phương trình chuẩn cần định lý Dirichlet về phần tử khả nghịch cùng với tính hữu hạn của các iđêan có chuẩn cho trước, một chứng minh dài mà Mathlib không có"}
 Cho $m \neq 0$ là một số nguyên. Các nghiệm $\alpha \in \mathcal{O}_K$ của $\operatorname{N}(\alpha) = m$ tạo thành hữu hạn lớp $\alpha E_1$. Ánh xạ $\alpha E_1 \mapsto (\alpha)$ là một song ánh từ các lớp tới các iđêan của $\mathcal{O}_K$ có chuẩn $\lvert m\rvert$ và có một phần tử sinh có chuẩn $m$.
 :::
 

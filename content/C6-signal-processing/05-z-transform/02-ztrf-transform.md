@@ -19,7 +19,7 @@ On the unit circle, $X(e^{i\omega}) = \sum_n x[n] e^{-in\omega} = \hat x(\omega)
 Absolute convergence at $z$ depends only on $|z|$, so the region is a union of circles around $0$. Two numbers $r, R \in [0, \infty]$ describe it:
 $$ r = \limsup_{n \to \infty} |x[n]|^{1/n} , \qquad \frac1R = \limsup_{n \to \infty} |x[-n]|^{1/n} . $$ {#eq:ztrf-radii}
 
-::: proposition prop:ztrf-region (The region is an annulus)
+::: proposition prop:ztrf-region (The region is an annulus) {lean="none: the annulus of convergence needs the root test for two sided Laurent series with the radii of eq:ztrf-radii, which Mathlib does not have"}
 Let $x$ be a signal, and let $r$ and $R$ be the numbers of @eq:ztrf-radii.
 
 (a) The sum @eq:ztrf-transform converges absolutely for $r < |z| < R$. It does not converge absolutely for $0 < |z| < r$, and not for $|z| > R$.
@@ -89,7 +89,7 @@ The regions in (d) and (e) can be larger than the intersection. Let $x[n] = 2^n$
 
 ## Back to the signal
 
-::: theorem thm:ztrf-inversion (Inversion of the z-transform)
+::: theorem thm:ztrf-inversion (Inversion of the z-transform) {lean="none: the inversion formula needs the circle integral of a Laurent series on an annulus term by term, which Mathlib does not give in this form"}
 Let $x$ have a nonempty region of convergence $A$. Let $\rho$ be a radius with $\{ |z| = \rho \} \subset A$, and let the circle $|z| = \rho$ run once counterclockwise. Then for every $n \in \mathbb{Z}$
 $$ x[n] = \frac{1}{2\pi i} \oint_{|z| = \rho} X(z)\, z^{n-1}\, dz . $$ {#eq:ztrf-inversion}
 If $X$ extends to a function on an open set that contains the disc $|z| \le \rho$, holomorphic except at finitely many points, then
