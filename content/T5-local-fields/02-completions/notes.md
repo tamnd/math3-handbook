@@ -18,4 +18,4 @@ In Mathlib [@mathlib2026] the completion of a field is `UniformSpace.Completion`
 
 ## Other books
 
-[@cassels1986, Chapter 4] treats completions and series in a similar order, with many exercises. [@serre1979, Chapters I and II] starts from discrete valuation rings and is short and complete. [@neukirch1999, Chapter II] has completions in Section 4 and local fields in Section 5.
+[@cassels1986, Chapters 2 and 4] treats completions and series in a similar order, with many exercises. [@serre1979, Chapters I and II] starts from discrete valuation rings and is short and complete. [@neukirch1999, Chapter II] has completions in Section 4 and local fields in Section 5.

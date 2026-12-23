@@ -6,7 +6,7 @@ This section looks ahead to N6 Measure and Integration. No later section of this
 
 ## The absolute value as a factor of measure {#sec:lcmp-n6-link link=N6}
 
-Let $K$ be a local field with $q$ elements in its residue field. Its additive group is locally compact. By a theorem of N6 it has a [[haar-measure]] $\mu$, a measure with $\mu(x + E) = \mu(E)$ for all $x \in K$ and all Borel sets $E$, and $\mu$ is unique up to a constant factor (@thm:rmk-haar). We choose the factor so that $\mu(\mathcal{O}_K) = 1$.
+Let $K$ be a local field with $q$ elements in its residue field. Its additive group is locally compact. By a theorem of N6 it has a [[haar-measure]] $\mu$, a measure with $\mu(x + E) = \mu(E)$ for all $x \in K$ and all Borel sets $E$. It is finite on compact sets and positive on nonempty open sets. With these properties $\mu$ is unique up to a constant factor (@thm:rmk-haar). We choose the factor so that $\mu(\mathcal{O}_K) = 1$.
 
 The ring $\mathcal{O}_K$ is the disjoint union of $q^n$ translates of $\pi^n\mathcal{O}_K$ (@exr:lcmp-index). They have the same measure, so $\mu(\pi^n\mathcal{O}_K) = q^{-n}$. A disc of $\mathbb{Q}_p$ with the radius $p^{-n}$ has the measure $p^{-n}$. The units have the measure $\mu(U_K) = \mu(\mathcal{O}_K) - \mu(\pi\mathcal{O}_K) = 1 - \frac1q$.
 

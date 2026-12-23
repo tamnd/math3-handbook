@@ -2650,7 +2650,7 @@
     en: [field of formal Laurent series]
     vi: [trường các chuỗi Laurent hình thức]
   home: T5/02-completions/05-lcmp-laurent
-  prerequisites: [formal-power-series, discrete-valuation]
+  prerequisites: [adic-completion, discrete-valuation]
   mathlib: LaurentSeries
 - id: local-field
   term:

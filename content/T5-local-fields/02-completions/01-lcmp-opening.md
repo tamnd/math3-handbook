@@ -34,7 +34,7 @@ A carry moves to the higher powers and never back. So the lowest digit of a sum 
 
 We used three things. There is a ring with an element $\pi$, here 7 or $t$, and the classes modulo $\pi$ form the field $\mathbb{F}_7$. An infinite sequence of digits has a limit. And the limit solves the equation. The sections below make this precise.
 
-@sec:lcmp-completion completes a field and shows that the group of values and the residue field stay the same. @sec:lcmp-series and @sec:lcmp-expansion turn digits into elements and back. @sec:lcmp-laurent builds the field without carries. @sec:lcmp-local-fields answers a question of topology: in which fields is the number of digits finite, so that every sequence of integers has a convergent subsequence? The last sections describe the multiplicative group, find the fields inside arithmetic and compute with a finite precision.
+@sec:lcmp-completion completes a field and shows that the group of values and the residue field stay the same. @sec:lcmp-series and @sec:lcmp-expansion turn digits into elements and back. @sec:lcmp-laurent builds the field without carries. @sec:lcmp-local-fields answers a question of topology: in which fields are there only finitely many different digits, so that every sequence in the ring of integers has a convergent subsequence? The last sections describe the multiplicative group, find the fields inside arithmetic and compute with a finite precision.
 
 ::: check chk:lcmp-opening
 1. Find the fifth coefficient of $\sqrt{1 + t}$ over $\mathbb{F}_7$, the one of $t^4$.

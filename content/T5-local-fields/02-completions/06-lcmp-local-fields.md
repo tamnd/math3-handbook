@@ -40,7 +40,7 @@ A **local field** is a field $K$ with a nontrivial nonarchimedean absolute value
 
 $\mathbb{Q}_p$ is a local field, and so is $\mathbb{F}_q((t))$ for each finite field $\mathbb{F}_q$, by @prop:lcmp-laurent-field. The completion of $\mathbb{F}_3(t)$ in @ex:lcmp-f9 is one, with nine elements in its residue field. The field $\mathbb{C}((t))$ is not a local field, although it is complete with a discrete valuation.
 
-The proof of completeness above works for an archimedean absolute value too. By @thm:labs-archimedean a locally compact field with such an absolute value is $\mathbb{R}$ or $\mathbb{C}$. We call these two the *archimedean local fields*.
+The step from 1 to 2 and the proof of completeness work for an archimedean absolute value too, with the disc $\lvert x \rvert \leq 1$ in place of $\mathcal{O}_K$. By @thm:labs-archimedean a locally compact field with such an absolute value is $\mathbb{R}$ or $\mathbb{C}$. We call these two the *archimedean local fields*.
 
 ::: example ex:lcmp-not-local ($\mathbb{Q}$ with two absolute values)
 With the 5-adic absolute value $\mathbb{Q}$ has a discrete valuation and the finite residue field $\mathbb{F}_5$, but it is not complete. So it is not locally compact. A sequence that shows it: let $x_n$ be the integer with $0 \leq x_n < 5^n$, $x_n \equiv 2 \pmod 5$ and $x_n^2 \equiv -1 \pmod{5^n}$. A limit in $\mathbb{Q}$ of a subsequence would be a rational square root of $-1$.

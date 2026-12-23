@@ -63,7 +63,7 @@ Replace the absolute value $\lvert x \rvert$ of $K$ by $\lvert x \rvert^s$ with 
 ::: example ex:lcmp-gaussian (Two embeddings of $\mathbb{Q}(i)$ in $\mathbb{Q}_5$)
 The polynomial $x^2 + 1$ has two roots in $\mathbb{Q}_5$, by Hensel's lemma. One is $\iota \equiv 2 \pmod 5$ and the other is $-\iota \equiv 3$. They give two homomorphisms $\sigma, \tau \colon \mathbb{Q}(i) \to \mathbb{Q}_5$ with $\sigma(i) = \iota$ and $\tau(i) = -\iota$, and so two absolute values $\lvert \sigma(x) \rvert_5$ and $\lvert \tau(x) \rvert_5$ on $\mathbb{Q}(i)$. They are not equivalent. For $x = 2 - i$ we have $\sigma(x) = 2 - \iota \equiv 0$ and $\tau(x) = 2 + \iota \equiv 4 \pmod 5$. So the first value is less than 1 and the second is 1.
 
-For both of them the image contains the dense set $\mathbb{Q}$. By @cor:lcmp-recognize the completion of $\mathbb{Q}(i)$ is $\mathbb{Q}_5$ both times. The two places have isomorphic completions, but they are two different maps into the same field.
+For both of them the image contains the dense set $\mathbb{Q}$. By @cor:lcmp-recognize the completion of $\mathbb{Q}(i)$ is $\mathbb{Q}_5$ both times. The two places have isomorphic completions, but they come from two different maps into the same field.
 :::
 
 ::: pitfall pit:lcmp-abstract (An isomorphism of fields is not enough)

@@ -69,7 +69,7 @@ The sets of all sequences $(x_n)$ with a given entry $x_N$ form a basis of the t
 2. By @prop:lcmp-invariants $\mathcal{O}_K/\pi^n\mathcal{O}_K \cong \mathcal{O}_{\hat K}/\pi^n\mathcal{O}_{\hat K}$, and $\pi^n\mathcal{O}_K = \mathfrak{m}_K^n$. So the $\mathfrak{m}_K$-adic completion of $\mathcal{O}_K$ is $\varprojlim \mathcal{O}_{\hat K}/\pi^n\mathcal{O}_{\hat K}$. Apply part 1 to $\hat K$.
 :::
 
-@fig:lcmp-limit draws the tower for $\mathbb{Z}_3$. An element of $\mathcal{O}_K$ is a path from the bottom to the top that never ends. For $K = \mathbb{Q}$ with the $p$-adic absolute value, part 2 says that the completion of the local ring $\mathbb{Z}_{(p)}$ is $\mathbb{Z}_p$.
+@fig:lcmp-limit draws the tower for $\mathbb{Z}_3$. An element of $\mathcal{O}_K$ is a path that starts at the bottom and never ends. For $K = \mathbb{Q}$ with the $p$-adic absolute value, part 2 says that the completion of the local ring $\mathbb{Z}_{(p)}$ is $\mathbb{Z}_p$.
 
 ::: figure fig:lcmp-limit {fig=t5-lcmp-limit width=0.95}
 The rings $\mathcal{O}_K/\pi^n$ for $K = \mathbb{Q}_3$ and $n = 1, 2, 3$. Each class modulo $3^n$ has three classes modulo $3^{n + 1}$ above it. The marked path is $\frac14$, with the classes 1, 7, 7 modulo 3, 9, 27 and the digits $1, 2, 0$.

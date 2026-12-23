@@ -4,7 +4,7 @@ title: Where local fields come from
 
 ## A bound for $e$ and $f$
 
-Let $L$ be a finite extension of $K$ of degree $n$ with a nonarchimedean absolute value, and give $K$ the restriction of it. Two numbers compare the fields. The first is $e$, the index of $\lvert K^\times \rvert$ in $\lvert L^\times \rvert$. The residue field $k$ of $K$ is a subfield of the residue field $\ell$ of $L$, and the second number is $f$, the degree of $\ell$ over $k$. A priori both could be infinite.
+Let $L$ be a finite extension of $K$ of degree $n$ with a nonarchimedean absolute value, and give $K$ the restriction of it. Two numbers compare the fields. The first is $e$, the index of $\lvert K^\times \rvert$ in $\lvert L^\times \rvert$. The residue field $k$ of $K$ is a subfield of the residue field $\ell$ of $L$, and the second number is $f$, the degree of $\ell$ over $k$. At this point both could be infinite.
 
 ::: lemma lem:lcmp-ef-bound (The bound $ef \leq n$)
 Let $L$ be a finite extension of $K$ of degree $n$, with a nonarchimedean absolute value, and let $e$ and $f$ be as above. Then $ef \leq n$. In particular $e$ and $f$ are finite.

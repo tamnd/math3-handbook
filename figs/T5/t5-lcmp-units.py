@@ -21,8 +21,8 @@ assert all(hypot(CENTER[a][0] - CENTER[b][0], CENTER[a][1] - CENTER[b][1]) > 2 *
            if a < b)
 
 ALT = ("Left, four annuli around the point 0 with the labels -1, 0, 1, 2 from the outside to the inside. The annulus "
-       "with the label 0 is shaded. Right, this annulus with four discs, the classes 1, 2, 3, 4. In the disc of the "
-       "class 1 are five smaller discs with the numbers 1, 6, 11, 16, 21.")
+       "with the label 0 has the darkest shade. Right, this annulus with four discs, the classes 1, 2, 3, 4. In the "
+       "disc of the class 1 are five smaller discs with the numbers 1, 6, 11, 16, 21.")
 
 
 @figure("t5-lcmp-units", size=(FULL, 2.55), aspect="equal", alt=ALT)
@@ -31,7 +31,7 @@ def plot(c):
     c.circle((0, 0), RADII[-1], color="ink", width=0.7, fill=tint("accent", 0.93))
     c.circle((0, 0), RADII[0], color="ink", width=0.7, fill=tint("accent", 0.6))
     c.circle((0, 0), RADII[1], color="ink", width=0.7, fill=tint("accent", 0.93))
-    c.circle((0, 0), RADII[2], color="ink", width=0.7, fill=tint("accent", 0.8))
+    c.circle((0, 0), RADII[2], color="ink", width=0.7, fill=tint("accent", 0.93))
     c.circle((0, 0), 0.13, color="muted", width=0.5, dash="dashed", fill="white")
     c.point((0, 0), r=1.4)
     for v, r in RADII.items():

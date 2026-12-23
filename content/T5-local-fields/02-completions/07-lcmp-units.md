@@ -58,7 +58,7 @@ Let $K = \mathbb{F}_2((t))$. In characteristic 2 we have $(\sum a_it^i)^2 = \sum
 :::
 
 ::: pitfall pit:lcmp-finite-index (A subgroup of finite index that is not open)
-In part 2 of @lem:lcmp-open-subgroups the word "closed" is needed. Let $K = \mathbb{F}_2((t))$ and let $V$ be the set of the series with finitely many terms, a subspace of the vector space $K$ over $\mathbb{F}_2$. Since $V \neq K$, there is a linear map $\lambda \colon K \to \mathbb{F}_2$ that is 0 on $V$ and not 0 on $K$: extend a basis of $V$ to a basis of $K$. The kernel of $\lambda$ is a subgroup of index 2. It contains the dense set $V$, so it is not closed.
+In part 2 of @lem:lcmp-open-subgroups the word "closed" is needed. Let $K = \mathbb{F}_2((t))$ and let $V$ be the set of the series with finitely many terms, a subspace of the vector space $K$ over $\mathbb{F}_2$. Since $V \neq K$, there is a linear map $\lambda \colon K \to \mathbb{F}_2$ that is 0 on $V$ and not 0 on $K$: extend a basis of $V$ to a basis of $K$. The kernel of $\lambda$ is a subgroup of index 2 of the additive group of $K$. It contains the dense set $V$, so it is not closed.
 :::
 
 ::: check chk:lcmp-units
