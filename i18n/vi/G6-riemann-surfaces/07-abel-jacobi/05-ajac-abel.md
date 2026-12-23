@@ -1,7 +1,7 @@
 ---
 title: "Định lý Abel"
 source: content/G6-riemann-surfaces/07-abel-jacobi/05-ajac-abel.md
-source_hash: "18bbe9ac"
+source_hash: "21ea0880"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $f$ là một hàm phân hình khác hằng trên $X$ có bậc $d$, tức l
 Các ước $f^*[t]$ của hàm $f = \wp'$ bậc $3$ trên một xuyến vuông. (a) Các giá trị $t$ chạy trên một đường đi trong mặt phẳng, từ chấm tới mũi tên. (b) Ba điểm của $f^*[t]$ di chuyển trên xuyến, mỗi điểm theo một đường cong. Đường cong nét đứt rời hình vuông ở bên phải và quay lại ở bên trái. Tổng của chúng trong nhóm của xuyến bằng $0$ tại mọi thời điểm.
 :::
 
-::: proposition prop:ajac-trace (Tổng trên một thớ là hằng)
+::: proposition prop:ajac-trace (Tổng trên một thớ là hằng) {lean="none: chứng minh dùng ánh xạ Abel-Jacobi và bậc của một ánh xạ chỉnh hình, mà Mathlib không có"}
 Với một hàm phân hình khác hằng $f$ trên $X$, điểm $A(f^*[t]) \in \operatorname{Jac} X$ như nhau với mọi $t \in \mathbb{P}^1$.
 :::
 
@@ -36,7 +36,7 @@ Vậy $A(\operatorname{div} f) = A(f^*[0]) - A(f^*[\infty]) = 0$. Theo ngôn ng�
 
 Với chiều kia, trước hết ta dựng một hàm trơn có các không điểm và cực điểm đúng như cần, rồi hiệu chỉnh nó. Đây là cách làm của Forster [@forster1981].
 
-::: lemma lem:ajac-weak-solution (Một hàm trơn ứng với một đường đi)
+::: lemma lem:ajac-weak-solution (Một hàm trơn ứng với một đường đi) {lean="none: chứng minh dựng một hàm trơn có các bước nhảy lôgarit cho trước dọc một đường từ các hàm cắt trong các bản đồ, và Mathlib không có cách dựng như vậy"}
 Cho $\gamma$ là một đường đi trên $X$ từ $q$ tới $p$. Có một hàm trơn $\psi \colon X \setminus \{p, q\} \to \mathbb{C} \setminus \{0\}$ với các tính chất sau.
 
 1. Nếu $p \neq q$ và $z$ là một bản đồ tại $p$ hoặc tại $q$ nhận giá trị $0$ ở đó thì $\psi = z u$ gần $p$ và $\psi = z^{-1} u$ gần $q$, trong đó $u$ trơn và khác $0$. Nếu $p = q$ thì $\psi$ mở rộng được thành một hàm trơn không có không điểm trên $X$.
@@ -56,7 +56,7 @@ Cho $\omega = dF$ trên $U$, với $F$ chỉnh hình. Dạng $\partial\psi/\psi 
 
 ## Định lý
 
-::: theorem thm:ajac-abel (Định lý Abel)
+::: theorem thm:ajac-abel (Định lý Abel) {lean="none: chứng minh cần ánh xạ Abel-Jacobi và phân tích Hodge, mà Mathlib không có"}
 Cho $D$ là một ước bậc $0$ trên một mặt Riemann compact $X$. Có một hàm phân hình $f$ trên $X$ với $\operatorname{div} f = D$ khi và chỉ khi $A(D) = 0$ trong $\operatorname{Jac} X$.
 :::
 
@@ -85,7 +85,7 @@ Lưới xuất hiện ở Bước 1: đường đi $\gamma_0$ thay đổi $\psi$
 
 ## Phép nhúng
 
-::: theorem thm:ajac-embedding (Phép nhúng Abel-Jacobi)
+::: theorem thm:ajac-embedding (Phép nhúng Abel-Jacobi) {lean="none: chứng minh dùng định lý Abel trên các mặt compact, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g \geq 1$. Ánh xạ Abel-Jacobi $A \colon X \to \operatorname{Jac} X$ là một phép dìm chỉnh hình đơn ánh, và nó là một phép đồng phôi lên ảnh của nó.
 :::
 

@@ -3786,9 +3786,9 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
 | Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
 | Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
-| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình tiêu biến (VMO) |
+| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình triệt tiêu (VMO) |
 | sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
-| Carleson measure; paraproduct | độ đo Carleson; paraproduct (explained at the first use as một phần của tích $fg$) |
+| Carleson measure; paraproduct | độ đo Carleson; tích para (một phần của tích $fg$) |
 | commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
 | H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
 | grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |
@@ -3871,3 +3871,181 @@ These words were decided before Chapter 1. They hold for the whole volume.
 | connection; connected | một liên thông; đa tạp liên thông |
 | metric; section; identity of Bianchi | mêtric; lát cắt; đồng nhất thức Bianchi |
 | submersion; immersion; embedding | phép ngập; phép dìm; phép nhúng |
+
+### 5.29 Local fields (T5)
+
+T5 fixed these words from its plan, before its chapters. The words of T1, T2, A5, A7 and A10 stay: vành định giá rời rạc, phần tử đơn trị hóa, trường thặng dư, nhóm giá trị, bổ sung đầy đủ, siêu mêtric, chỗ, dẫn tử, công thức tích, nhóm phân rã, nhóm quán tính, phần tử Frobenius, kết thức, tổng Gauss. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| absolute value; trivial; archimedean; nonarchimedean | giá trị tuyệt đối; tầm thường; Archimedes; phi Archimedes, as in T2 |
+| valued field; valuation; discrete, dense value group | trường có giá trị tuyệt đối (it can be archimedean, so not trường định giá); định giá; nhóm giá trị rời rạc, trù mật |
+| completion of a field; complete field | bổ sung đầy đủ; trường đầy đủ. An I-adic completion stays đầy đủ hóa $I$-adic |
+| an absolute value extends to a field $L$; extension of a field | giá trị tuyệt đối thác triển lên $L$; mở rộng của một trường |
+| place of a field; the place $w$ lies over $v$; bad place | chỗ của một trường; chỗ $w$ nằm trên $v$; chỗ xấu |
+| weak approximation theorem; Gauss norm | định lý xấp xỉ yếu; chuẩn Gauss |
+| disc; center; nested; isosceles rule | đĩa; tâm; lồng nhau; quy tắc tam giác cân |
+| unit; group of units; higher unit group; principal unit | phần tử khả nghịch; nhóm các phần tử khả nghịch; nhóm khả nghịch bậc cao; phần tử khả nghịch chính |
+| level of a filtration; critical level; index of a subgroup | mức; mức tới hạn; chỉ số của nhóm con |
+| formal Laurent series; expansion in a uniformizer; digit | chuỗi Laurent hình thức; khai triển theo một phần tử đơn trị hóa; chữ số |
+| set of representatives; carry; precision | hệ đại diện; số nhớ; độ chính xác |
+| local field; global field; normalized absolute value | trường địa phương; trường toàn cục; giá trị tuyệt đối chuẩn hóa |
+| Hensel's lemma for factorizations; henselian ring; to lift | bổ đề Hensel cho phân tích nhân tử; vành Hensel; nâng |
+| zero of a polynomial in one variable; zero of a system, zero of a form | nghiệm, for each of them. Không điểm stays for functions |
+| primitive zero; smooth zero; singular zero | nghiệm nguyên thủy; nghiệm trơn; nghiệm kỳ dị |
+| Teichmüller representative; coefficient field | đại diện Teichmüller; trường hệ số |
+| equal characteristic; mixed characteristic | đặc số bằng nhau; đặc số hỗn hợp, as in A10 |
+| $p$-adic logarithm; $p$-adic exponential | lôgarit $p$-adic; hàm mũ $p$-adic |
+| square class | lớp bình phương |
+| ramification index, residue degree, defect of an extension | chỉ số phân nhánh, bậc thặng dư, độ khuyết của một mở rộng |
+| Newton polygon; side; slope; residual polynomial | đa giác Newton; cạnh; hệ số góc; đa thức thặng dư |
+| Krasner's lemma; $p$-adic complex numbers; continuity of roots | bổ đề Krasner; số phức $p$-adic; tính liên tục của các nghiệm |
+| ramified; unramified; totally ramified extension | mở rộng phân nhánh; không phân nhánh; phân nhánh hoàn toàn |
+| tamely ramified; wildly ramified | phân nhánh hiền (as biên hiền); phân nhánh hoang dã |
+| maximal unramified extension; Serre's mass formula | mở rộng không phân nhánh cực đại; công thức khối lượng Serre |
+| Eisenstein polynomial | đa thức Eisenstein |
+| ramification group; inertia group; wild inertia group | nhóm phân nhánh; nhóm quán tính; nhóm quán tính hoang dã |
+| ramification break; jump of a step function | điểm nhảy phân nhánh; bước nhảy của một hàm bậc thang |
+| lower numbering; upper numbering; Herbrand function | cách đánh số dưới; cách đánh số trên; hàm Herbrand |
+| Hasse-Arf theorem | định lý Hasse-Arf |
+| different, discriminant of an extension; Hilbert's formula for the different | iđêan sai phân, biệt thức của một mở rộng; công thức Hilbert cho iđêan sai phân |
+| trace form; dual under the trace form | dạng vết; đối ngẫu theo dạng vết |
+| Witt polynomial; Witt vector; truncated Witt vector | đa thức Witt; vectơ Witt; vectơ Witt cắt cụt |
+| ghost component; ghost map | thành phần ma; ánh xạ ma. The first use gives the English word |
+| Verschiebung; Frobenius | Verschiebung, not translated, explained as phép dịch; Frobenius |
+| perfect field; perfect ring; strict $p$-ring | trường hoàn chỉnh; vành hoàn chỉnh; $p$-vành ngặt |
+| tilt; perfectoid field; Fontaine's map $\theta$ | bản nghiêng (the first use adds tilt); trường perfectoid; ánh xạ $\theta$ của Fontaine |
+| Chevalley-Warning theorem; $C_r$ field | định lý Chevalley-Warning; trường $C_r$ |
+| Carlitz module; reciprocity law for polynomials | môđun Carlitz; luật thuận nghịch cho đa thức |
+| form of degree $d$; quadratic form; rank | dạng bậc $d$; dạng toàn phương; hạng |
+| a form represents $a$; value of a form | dạng biểu diễn $a$; giá trị của dạng |
+| isotropic form; anisotropic form; isotropic vector | dạng đẳng hướng; dạng không đẳng hướng; vectơ đẳng hướng |
+| universal form; hyperbolic form; hyperbolic plane | dạng phổ dụng; dạng hyperbolic; mặt phẳng hyperbolic |
+| orthogonal sum; to split off; diagonal form | tổng trực giao; tách ra; dạng chéo |
+| Witt's cancellation theorem; Witt index | định lý giản ước Witt; chỉ số Witt |
+| Hilbert symbol; Hasse invariant; norm group | ký hiệu Hilbert; bất biến Hasse; nhóm chuẩn |
+| bimultiplicative | nhân tính theo từng biến |
+| product formula for the Hilbert symbol | công thức tích cho ký hiệu Hilbert |
+| local-global principle, Hasse principle | nguyên lý địa phương-toàn cục, nguyên lý Hasse, as in T2 and T4 |
+| Meyer's theorem; Davenport-Cassels lemma | định lý Meyer; bổ đề Davenport-Cassels |
+| equation of Lind and Reichardt | phương trình Lind-Reichardt |
+| definite form; indefinite form; genus of a form | dạng xác định; dạng không xác định; giống của một dạng |
+| triangular number; three-square theorem | số tam giác; định lý ba bình phương |
+| matrix algebra; quaternion algebra; division algebra | đại số ma trận; đại số quaternion; đại số chia |
+
+### 5.30 Ergodic theory (N16)
+
+These words were decided before Chapter 1. They hold for the whole volume. The words of N6, N10, P3 and P4 stay: độ đo ảnh, độ đo có mật độ, hầu khắp nơi, tập không của độ đo, trung bình Birkhoff, ergodic duy nhất, tập cực tiểu, điểm hồi quy, định lý hồi quy Poincaré, phép dịch (N10 writes it for the shift; the registry has ánh xạ dịch chuyển for shift map), tập trụ, phân phối dừng, xích Markov. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| to keep, to preserve a measure; measure-preserving map, transformation, system | bảo toàn một độ đo; ánh xạ, phép biến đổi, hệ bảo toàn độ đo |
+| conservative map; conservative, dissipative part | ánh xạ không tiêu tán; phần không tiêu tán, phần tiêu tán. Never "bảo toàn" here: it would read as measure-preserving. The first use gives the English word. N2 and N4 keep trường bảo toàn and hệ bảo toàn for a conserved energy |
+| invariant measure, set, function, density | độ đo, tập, hàm, mật độ bất biến |
+| invertible system; modulo null sets | hệ khả nghịch; sai khác một tập không |
+| standard probability space; standard system | không gian xác suất chuẩn; hệ chuẩn |
+| law (of a random variable, a chain, a return time) | phân phối |
+| toral map; toral endomorphism; cat map | ánh xạ của xuyến; tự đồng cấu của xuyến; ánh xạ con mèo. Write "xuyến" as N10 does, not "hình xuyến" |
+| rotation, translation (of the circle, of the torus) | phép quay, phép tịnh tiến |
+| Bernoulli shift; Markov shift; one-sided, two-sided | phép dịch Bernoulli; phép dịch Markov; một phía, hai phía |
+| transfer operator; Koopman operator | toán tử chuyển; toán tử Koopman |
+| skew product; product system | tích lệch; hệ tích |
+| factor (of a system); factor map; extension | nhân tử; ánh xạ nhân tử; mở rộng |
+| natural extension; history of a point | mở rộng tự nhiên; lịch sử của một điểm |
+| isomorphism of systems | đẳng cấu giữa các hệ |
+| Gauss map of continued fractions; golden map; Boole's map | ánh xạ Gauss của liên phân số; ánh xạ vàng; ánh xạ Boole |
+| baker's map; interval exchange | ánh xạ thợ làm bánh; phép hoán vị các đoạn |
+| ergodic; ergodicity; ergodic theorem | ergodic; tính ergodic; định lý ergodic |
+| mixing, strongly mixing; weakly mixing; mixing of order $k$ | trộn, trộn mạnh; trộn yếu; trộn bậc $k$. The noun is tính trộn |
+| return time to a set; mean return time; first return | thời gian quay lại một tập; thời gian quay lại trung bình; lần quay lại đầu tiên |
+| induced transformation, induced map | phép biến đổi cảm sinh, ánh xạ cảm sinh |
+| Rokhlin tower; base, level, height of a tower | tháp Rokhlin; đáy, tầng, chiều cao của tháp |
+| wandering set; syndetic set | tập lang thang; tập syndetic (the first use explains it: các khoảng hở có độ dài bị chặn) |
+| aperiodic system | hệ không tuần hoàn |
+| multiple recurrence; arithmetic progression | hồi quy bội; cấp số cộng |
+| generic point of a measure | điểm điển hình của một độ đo. "điểm tổng quát" is only the point of a scheme |
+| ergodic decomposition; ergodic component | phân tích ergodic; thành phần ergodic |
+| entropy of a system, of a partition; generating partition | entropy của một hệ, của một phân hoạch; phân hoạch sinh |
+| discrete, continuous spectrum | phổ rời rạc, phổ liên tục |
+| amenable group; Følner sequence | nhóm amenable; dãy Følner |
+
+### 5.31 Lie groups (G12)
+
+These words were decided from the plan (docs/plan/67_g12.md), before the Vietnamese pages. They hold for the whole volume. The words of G4 Chapter 12, A9, G5, G8, N6 and N7 stay, and so does the table of section 5.21. When a chapter makes a word a registry concept, the registry term rules.
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. The back matter of G4 says xuyến cực đại and A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
+| root; weight; coroot; cocharacter | nghiệm; trọng; đối nghiệm; đối đặc trưng. A solution of an equation is nghiệm của phương trình where both occur |
+| lattice; coset of a lattice; covolume; cocompact lattice | dàn; lớp kề của dàn; đối thể tích; dàn đối compact |
+| modular function $\Delta_G$; unimodular group; unimodular lattice | hàm modula; nhóm unimodular; dàn unimodular. The modular group SL(2, ℤ) stays nhóm modula, as in N5 |
+| restriction; restricted root | thu hẹp; nghiệm thu hẹp |
+| character (of a representation) | đặc trưng; characteristic of a field is đặc số |
+| representation; representative function; representative of a coset | biểu diễn; hàm biểu diễn; đại diện. A presentation of a group is trình bày |
+| Lie subgroup; Lie subalgebra | nhóm con Lie; đại số Lie con, as in A9 |
+| type of a self-dual representation; type of a Dynkin diagram | kiểu |
+| section of a bundle; leaf of a foliation | lát cắt; lá |
+| conjugate elements; conjugation of a complex algebra; conjugacy class | liên hợp; phép liên hợp phức; lớp liên hợp |
+| neutral element; identity matrix; identity component | phần tử đơn vị; ma trận đơn vị; thành phần đơn vị |
+| connected component; component of a vector | thành phần liên thông; thành phần |
+| scalar product; inner product | tích vô hướng; tích trong for a Hermitian one |
+| onto; one to one; faithful | toàn ánh; đơn ánh; trung thành |
+| turn (about an axis); rotation; boost; motion of ℝⁿ | phép xoay; phép quay; phép tăng tốc; phép dời hình |
+| integrate a homomorphism of Lie algebras; integral weight; integer point | tích phân hóa; trọng nguyên; điểm nguyên |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | compact symplectic group; identity component | nhóm symplectic compact; thành phần đơn vị |
+| 1 | semidirect product of Lie groups; Heisenberg group; Poincaré group | tích nửa trực tiếp của các nhóm Lie; nhóm Heisenberg; nhóm Poincaré |
+| 1 | adjoint representation of a Lie group; complex Lie group; real form | biểu diễn phụ hợp của nhóm Lie; nhóm Lie phức; dạng thực |
+| 2 | derivative of the exponential map; Baker-Campbell-Hausdorff formula | đạo hàm của ánh xạ mũ; công thức Baker-Campbell-Hausdorff |
+| 2 | coordinates of the first / second kind | tọa độ loại một / loại hai |
+| 2 | group with no small subgroups; locally isomorphic groups | nhóm không có nhóm con nhỏ; các nhóm đẳng cấu địa phương |
+| 3 | Lie subgroup; coset space of a Lie group; principal bundle | nhóm con Lie; không gian lớp kề của nhóm Lie; phân thớ chính |
+| 3 | Stiefel manifold; flag manifold; polar decomposition of a matrix group | đa tạp Stiefel; đa tạp cờ; phân tích cực của nhóm ma trận |
+| 4 | universal covering group; Lie correspondence; Lie's third theorem | nhóm phủ phổ dụng; tương ứng Lie; định lý thứ ba của Lie |
+| 4 | integration of a Lie algebra homomorphism; spin group | tích phân hóa đồng cấu đại số Lie; nhóm spin |
+| 5 | left Haar measure; modular function; unimodular group | độ đo Haar trái; hàm modula; nhóm unimodular |
+| 5 | Weil's integration formula; compact Lie algebra | công thức tích phân Weil; đại số Lie compact |
+| 6 | continuous representation; character of a continuous representation | biểu diễn liên tục; đặc trưng của biểu diễn liên tục |
+| 6 | harmonic polynomial; Wigner matrix; type of a self-dual representation | đa thức điều hòa; ma trận Wigner; kiểu của biểu diễn tự đối ngẫu |
+| 7 | matrix coefficient of a representation; representative function | hệ số ma trận của biểu diễn; hàm biểu diễn |
+| 7 | convolution on a compact group; regular representation on $L^2(G)$ | tích chập trên nhóm compact; biểu diễn chính quy trên $L^2(G)$ |
+| 7 | Peter-Weyl theorem; faithful / induced representation of a compact group | định lý Peter-Weyl; biểu diễn trung thành / cảm sinh của nhóm compact |
+| 8 | maximal torus of a compact group; topological generator | xuyến tối đại của nhóm compact; phần tử sinh tôpô |
+| 8 | rank of a compact Lie group; Weyl group of a maximal torus | hạng của nhóm Lie compact; nhóm Weyl của xuyến tối đại |
+| 8 | root of a compact Lie group; regular element of a compact Lie group | nghiệm của nhóm Lie compact; phần tử chính quy của nhóm Lie compact |
+| 9 | Weyl integration formula; analytically integral weight | công thức tích phân Weyl; trọng nguyên giải tích |
+| 9 | cocharacter lattice; Gelfand-Tsetlin pattern | dàn đối đặc trưng; mẫu Gelfand-Tsetlin |
+| 10 | compact real form; simple compact Lie group; octonions | dạng thực compact; nhóm Lie compact đơn; octonion |
+| 10 | root datum / dual root datum of a compact group | dữ liệu nghiệm / dữ liệu nghiệm đối ngẫu của nhóm compact |
+| 11 | Cartan involution; Cartan decomposition; Iwasawa decomposition | phép đối hợp Cartan; phân tích Cartan; phân tích Iwasawa |
+| 11 | restricted root; real rank | nghiệm thu hẹp; hạng thực |
+| 11 | standard parabolic subgroup of a semisimple Lie group | nhóm con parabolic chuẩn của nhóm Lie nửa đơn |
+| 11 | Bruhat decomposition of a real semisimple group | phân tích Bruhat của nhóm nửa đơn thực |
+| 12 | lattice in a Lie group; covolume of a discrete subgroup; Siegel set | dàn trong nhóm Lie; đối thể tích của nhóm con rời rạc; tập Siegel |
+| 12 | space of unimodular lattices; Mahler's compactness criterion | không gian các dàn unimodular; tiêu chuẩn compact Mahler |
+
+Words of the running text:
+
+| English | Vietnamese |
+|---|---|
+| structure constants; constant rank; leaf through $e$ | hằng số cấu trúc; hạng hằng; lá qua $e$ |
+| exact sequence; homotopic to a constant; closed path | dãy khớp; đồng luân với hằng; đường đóng |
+| Hilbert's fifth problem; approximate group | bài toán thứ năm của Hilbert; nhóm xấp xỉ |
+| splitting method; rotation vector; Euler angles | phương pháp tách; vectơ quay; các góc Euler |
+| left-invariant form of top degree; random rotation; random matrix | dạng bất biến trái bậc cao nhất; phép quay ngẫu nhiên; ma trận ngẫu nhiên |
+| averaging over a group; Weyl's trick; complete reducibility | lấy trung bình trên một nhóm; thủ thuật Weyl; tính hoàn toàn khả quy |
+| class function; Schur's lemma; Frobenius reciprocity | hàm lớp; bổ đề Schur; luật thuận nghịch Frobenius |
+| random walk; Laplace operator; Legendre polynomial | bước ngẫu nhiên; toán tử Laplace; đa thức Legendre |
+| dense subgroup; singular element; degree of a map | nhóm con trù mật; phần tử kỳ dị; bậc của ánh xạ |
+| central subgroup; finite cover; inner automorphism | nhóm con nằm trong tâm; phủ hữu hạn; tự đẳng cấu trong |
+| highest weight; dominant weight; alternating sum | trọng cao nhất; trọng trội; tổng đan dấu |
+| Schur polynomial; branching rule; line bundle | đa thức Schur; quy tắc rẽ nhánh; phân thớ đường thẳng |
+| maximal compact subgroup; half-plane; flat (a flat subspace) | nhóm con compact tối đại; nửa mặt phẳng; phẳng |
+| reduction of a basis; shortest vector; primitive vector | rút gọn một cơ sở; vectơ ngắn nhất; vectơ nguyên thủy |
+| badly approximable number; mean value formula; quadratic form | số xấp xỉ kém; công thức giá trị trung bình; dạng toàn phương |
