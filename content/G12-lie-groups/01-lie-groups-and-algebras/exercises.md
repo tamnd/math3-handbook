@@ -81,7 +81,7 @@ Prove in Lean that conjugation by an invertible matrix respects the commutator o
 ```lean
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.Algebra.Lie.OfAssociative
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 example {n : Type*} [Fintype n] [DecidableEq n] (g : (Matrix n n ℝ)ˣ)
     (X Y : Matrix n n ℝ) :
