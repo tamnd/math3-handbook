@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-How large is the cap $\langle \xi, u \rangle \ge \frac3{10}$ of the sphere in $\mathbb{R}^{1000}$? One could compute the zone $\lvert \xi_1 \rvert \le \frac3{10}$ and take half of the rest. But the zone has the measure $1$ up to an error of $10^{-21}$, and a float has only $16$ digits. The difference gives $1.7 \cdot 10^{-16}$, a rounding error. The next method never subtracts.
+How large is the cap $\langle \xi, u \rangle \ge \frac3{10}$ of the sphere in $\mathbb{R}^{1000}$? The zone $\lvert \xi_1 \rvert \le \frac3{10}$ has the measure $1$ up to an error of $10^{-21}$, and a float has only $16$ digits. So half of the rest gives only a rounding error, $1.7 \cdot 10^{-16}$. The next method never subtracts.
 
 ::: algorithm alg:cms-cap (The measure of a zone and of a cap)
 Input: a dimension $n \ge 2$ and a number $0 < \varepsilon \le 1$.
@@ -42,8 +42,7 @@ func Cap(n int, eps float64) float64 {
     return s
 }
 
-// start returns the measure of the band in dimension 2 or 3, with the parity
-// of n, and the difference d_4 or d_5.
+// start returns the first values b and d of the algorithm.
 func start(n int, eps float64) (band, d float64) {
     if n%2 == 0 {
         return 2 / math.Pi * math.Asin(eps), eps * math.Sqrt(1-eps*eps) / math.Pi
@@ -58,25 +57,25 @@ Divide the first formula by the second one and put $k = m - 2$:
 $$ s_{m-2} - s_m = d_m , \qquad d_m = \frac{\varepsilon (1 - \varepsilon^2)^{(m-3)/2}}{(m-2) \, J_{m-2}(\pi)} \qquad (m \ge 4) . $$ {#eq:cms-cap-step}
 The quotient $d_{m+2}/d_m$ is $(1 - \varepsilon^2) \frac{m-2}{m-1}$, and $J_2(\pi) = \frac\pi2$ and $J_3(\pi) = \frac43$ give the first values $d_4$ and $d_5$. The zone has the measure $1 - 2s_n$, so it grows by $2d_m$ in each step. For the cap we use $s_m \to 0$ (@prop:cms-cap) and add up @eq:cms-cap-step:
 $$ s_n = d_{n+2} + d_{n+4} + d_{n+6} + \cdots . $$ {#eq:cms-cap-series}
-All terms are positive, so no digits are lost. The quotients are below $1 - \varepsilon^2$, so the terms from $d$ on have at most the sum $d/\varepsilon^2$. This explains the rule for the end of the loop.
+All terms are positive. The quotients are below $1 - \varepsilon^2$, so the terms from $d$ on have at most the sum $d/\varepsilon^2$. This explains the rule for the end of the loop. The code also stops for $d \le 10^{-300}$.
 
-For $n = 1{,}000$ and $\varepsilon = \frac3{10}$ the series needs $412$ terms and gives $1.45 \cdot 10^{-22}$. The bound $e^{-n\varepsilon^2/2}$ is $2.9 \cdot 10^{-20}$. It has the right order in the exponent and loses a factor of about $200$. The tests compare the results with a numerical integral for all $n \le 50$, and with the bound on a grid.
+For $n = 1{,}000$ and $\varepsilon = \frac3{10}$ the series needs $412$ terms and gives $1.45 \cdot 10^{-22}$. The bound $e^{-n\varepsilon^2/2}$ is $2.9 \cdot 10^{-20}$. The tests compare the results with a numerical integral for all $n \le 50$.
 
 ## Four functions of one random vector
 
-No program can test all Lipschitz functions. But we can take functions with different formulas and compare their fluctuations. The function `Spread` draws standard Gaussian vectors in $\mathbb{R}^n$ and computes four functions of each: the length $\lvert x \rvert$, the largest coordinate, the scaled sum $\lVert x \rVert_1/\sqrt n$, and the distance to the cube $[-1, 1]^n$. All four are $1$-Lipschitz. The table has the mean and the standard deviation for $2{,}000$ vectors in each dimension. A sampling error of about $0.01$ in the standard deviations is normal.
+The function `Spread` draws standard Gaussian vectors in $\mathbb{R}^n$ and computes four functions of each: the length $\lvert x \rvert$, the largest coordinate, the scaled sum $\lVert x \rVert_1/\sqrt n$, and the distance to the cube $[-1, 1]^n$. All four are $1$-Lipschitz. The table has the mean and the standard deviation for $2{,}000$ vectors in each dimension.
 
 | $n$ | $\lvert g \rvert$ | $\max_i g_i$ | $\lVert g \rVert_1/\sqrt n$ | distance to $[-1, 1]^n$ |
 | --- | --- | --- | --- | --- |
 | $10$ | $3.09$, $0.708$ | $1.54$, $0.599$ | $2.52$, $0.611$ | $1.07$, $0.618$ |
-| $100$ | $9.97$, $0.713$ | $2.52$, $0.441$ | $7.97$, $0.612$ | $3.83$, $0.642$ |
-| $1{,}000$ | $31.61$, $0.707$ | $3.23$, $0.353$ | $25.23$, $0.613$ | $12.26$, $0.632$ |
+| $100$ | $9.97$, $0.713$ | $2.51$, $0.441$ | $7.97$, $0.612$ | $3.83$, $0.642$ |
+| $1{,}000$ | $31.61$, $0.707$ | $3.23$, $0.353$ | $25.22$, $0.613$ | $12.26$, $0.632$ |
 | $10{,}000$ | $100.01$, $0.717$ | $3.86$, $0.300$ | $79.80$, $0.605$ | $38.82$, $0.655$ |
 
 Three of the means grow like $\sqrt n$, and no standard deviation grows. By @exr:cms-second-moment each $1$-Lipschitz function has the variance at most $\frac{\pi^2}8$, so the standard deviation is below $1.12$. @fig:cms-lipschitz shows the values for $n = 1{,}000$.
 
 ::: figure fig:cms-lipschitz {fig=p8-cms-lipschitz width=0.95}
-The values of four $1$-Lipschitz functions of one sample of $20{,}000$ standard Gaussian vectors in $\mathbb{R}^{1000}$. From left to right: $\max_i x_i$, the distance to the cube $[-1, 1]^n$, $\lVert x \rVert_1/\sqrt n$ and $\lvert x \rvert$. The length of a typical vector is $31.6$, and each function stays in a short interval.
+The values of four $1$-Lipschitz functions of one sample of $20{,}000$ standard Gaussian vectors in $\mathbb{R}^{1000}$. From left to right: $\max_i x_i$, the distance to the cube $[-1, 1]^n$, $\lVert x \rVert_1/\sqrt n$ and $\lvert x \rvert$. Each function stays in a short interval.
 :::
 
 ::: check chk:cms-computing

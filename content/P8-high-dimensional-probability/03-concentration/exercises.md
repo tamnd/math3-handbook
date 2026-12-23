@@ -6,7 +6,7 @@ title: Exercises
 Let $n = 10{,}000$ and $\varepsilon = \frac1{20}$.
 
 1. Compute the bound of @prop:cms-cap for the cap $\langle \xi, u \rangle \ge \varepsilon$. The function `Cap` gives the measure $2.83 \cdot 10^{-7}$. By which factor is the bound too large?
-2. Compute the bound for the two caps $\lvert \langle \xi, u \rangle \rvert \ge \varepsilon$, and compare it with the bound from @eq:rvd-sphere-tail.
+2. Compare the bound for the two caps $\lvert \langle \xi, u \rangle \rvert \ge \varepsilon$ with the one from @eq:rvd-sphere-tail.
 3. For which $\varepsilon$ is the bound for one cap equal to $10^{-6}$?
 :::
 
@@ -41,7 +41,7 @@ Prove @lem:cms-median-mean.
 :::
 
 ::: exercise exr:cms-great-subspheres {level=2}
-Let $1 \le k < n$, and let $V$ be a subspace of $\mathbb{R}^n$ of dimension $n - k$. The set $S_V = V \cap S^{n-1}$ is a great subsphere of codimension $k$. An equator is the case $k = 1$.
+Let $1 \le k < n$, and let $V$ be a subspace of $\mathbb{R}^n$ of dimension $n - k$. The set $S_V = V \cap S^{n-1}$ is a great subsphere of codimension $k$.
 
 1. Show that $d(\xi, S_V) \le \sqrt2 \, d(\xi, V)$ for all $\xi \in S^{n-1}$.
 2. Prove that $\sigma_{n-1}\big( d(\xi, S_V) \ge \sqrt2 (\sqrt{k/n} + t) \big) \le e^{-nt^2/(9\pi^2)}$ for all $t \ge 0$.
@@ -94,9 +94,7 @@ $$ \mathbb{P}\big( \lvert f(g) - \mathbb{E} f(g) \rvert \ge t \big) \le \Big( \f
 :::
 
 ::: exercise exr:cms-second-moment {level=3}
-1. Let $f : \mathbb{R}^n \to \mathbb{R}$ have continuous partial derivatives with $\mathbb{E} \lvert \nabla f(g) \rvert^2 < \infty$. Prove
-$$ \operatorname{Var} f(g) \le \frac{\pi^2}8 \, \mathbb{E} \lvert \nabla f(g) \rvert^2 . $$
-Hint: $\mathbb{E}(f(g) - f(h))^2 = 2 \operatorname{Var} f(g)$ for an independent copy $h$.
+1. Let $f : \mathbb{R}^n \to \mathbb{R}$ have continuous partial derivatives with $\mathbb{E} \lvert \nabla f(g) \rvert^2 < \infty$. Prove $\operatorname{Var} f(g) \le \frac{\pi^2}8 \, \mathbb{E} \lvert \nabla f(g) \rvert^2$. Hint: $\mathbb{E}(f(g) - f(h))^2 = 2 \operatorname{Var} f(g)$ for an independent copy $h$.
 2. Show that $\operatorname{Var} f(g) \le \frac{\pi^2}8 L^2$ for every $L$-Lipschitz function $f$, also without derivatives.
 3. Compare the two sides of part 1 for $f(x) = x_1$ and for $f(x) = \lvert x \rvert^2$. Which constant would be possible?
 :::
@@ -105,12 +103,12 @@ Hint: $\mathbb{E}(f(g) - f(h))^2 = 2 \operatorname{Var} f(g)$ for an independent
 1. Let $\lvert x \rvert \ge \lvert y \rvert > 0$. Prove $\lvert y \rvert \, \big\lvert \frac x{\lvert x \rvert} - \frac y{\lvert y \rvert} \big\rvert \le \lvert x - y \rvert$. When is there equality?
 2. Let $f$ be $1$-Lipschitz on $S^{n-1}$ with $\mathbb{E} f(\theta) = 0$. Prove $\lvert f \rvert \le \sqrt2$. Conclude that the extension @eq:cms-extension is $(1 + \sqrt2)$-Lipschitz.
 3. Which constant $c$ does the proof of @thm:cms-sphere then give?
+4. Now a radial map that keeps no lengths. Let $F$ be the map in part 3 of @prop:cms-lipschitz-image. Let $a = \omega_n (2\pi)^{-n/2}$ with the volume $\omega_n$ of the unit ball. Show that $a r^n e^{-r^2/2} \le w(r)^n \le ar^n$ and that $w'(r) \le a^{1/n}$ for $r > 0$. Conclude that $F$ is $\sqrt{e/n}$-Lipschitz.
 :::
 
 ::: exercise exr:cms-two-point {level=4 source=benyamini1984}
 This exercise proves @thm:cms-sphere-isoperimetry. We write $\sigma$ for $\sigma_{n-1}$ and $A_{\le t} = \{ \xi \in S^{n-1} : d(\xi, A) \le t \}$. For a unit vector $u$ let $\rho x = x - 2 \langle x, u \rangle u$ be the reflection that sends $u$ to $-u$, and let $S_+ = \{ \xi \in S^{n-1} : \langle \xi, u \rangle \ge 0 \}$. The two-point symmetrization of a closed set $A \subseteq S^{n-1}$ is
 $$ A^u = (A \cap \rho A) \cup \big( S_+ \cap (A \cup \rho A) \big) . $$
-So for a pair $\{ x, \rho x \}$ with exactly one point in $A$, the set $A^u$ has the point on the side of $u$. For other pairs nothing changes.
 
 1. Prove that $A^u$ is closed and $\sigma(A^u) = \sigma(A)$.
 2. Prove that $\lvert x - y \rvert \le \lvert x - \rho y \rvert$ for $x, y \in S_+$. Then prove $(A^u)_{\le t} \subseteq (A_{\le t})^u$, so $\sigma((A^u)_{\le t}) \le \sigma(A_{\le t})$ for all $t \ge 0$.
@@ -143,5 +141,5 @@ example {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {x y : E}
 ## Talk about it
 
 - **Teach a classmate.** Explain why almost all points of a sphere in dimension $1{,}000$ are near the equator, although every point is far from some equator.
-- **Discuss.** A search engine describes each picture by $1{,}000$ numbers and compares pictures by a Lipschitz function of these numbers. The pictures are not Gaussian vectors. Which of the methods of this chapter could still apply, and what would you check first?
-- **Project.** Take a table of real data with at least $500$ columns. Project its rows to $m = 20$, $50$, $100$ and $200$ dimensions, and draw the histogram of the ratios of the distances. Compare the widths with @fig:cms-projection.
+- **Discuss.** A search engine describes each picture by $1{,}000$ numbers. These are not Gaussian vectors. Which methods of this chapter could still apply, and what would you check first?
+- **Project.** Take a table of real data with at least $500$ columns. Project its rows to $m = 20$, $50$ and $200$ dimensions, and compare the ratios of the distances with @fig:cms-projection.

@@ -117,11 +117,23 @@ func TestProjectionLength(t *testing.T) {
 	}
 }
 
-// The spread of the four functions of Section 3.9.
+// The table of Section 3.9: means and standard deviations of four functions.
 func TestSpread(t *testing.T) {
-	for _, n := range []int{10, 100, 1000, 10000} {
-		m, s := Spread(gen(1), n, 2000)
-		t.Logf("n = %d: mean %.3f sd %.3f", n, m, s)
+	for _, c := range []struct {
+		n        int
+		mean, sd [4]float64
+	}{
+		{10, [4]float64{3.09, 1.54, 2.52, 1.07}, [4]float64{0.708, 0.599, 0.611, 0.618}},
+		{100, [4]float64{9.97, 2.51, 7.97, 3.83}, [4]float64{0.713, 0.441, 0.612, 0.642}},
+		{1000, [4]float64{31.61, 3.23, 25.22, 12.26}, [4]float64{0.707, 0.353, 0.613, 0.632}},
+		{10000, [4]float64{100.01, 3.86, 79.80, 38.82}, [4]float64{0.717, 0.300, 0.605, 0.655}},
+	} {
+		m, s := Spread(gen(1), c.n, 2000)
+		t.Logf("n = %d: mean %.4f sd %.4f", c.n, m, s)
+		for i := range m {
+			near(t, "mean", m[i], c.mean[i], 6e-3)
+			near(t, "standard deviation", s[i], c.sd[i], 6e-4)
+		}
 	}
 }
 
@@ -138,13 +150,19 @@ func TestSubspace(t *testing.T) {
 	}
 }
 
+// The shares of exr:cms-least-dimension.
 func TestLeast(t *testing.T) {
 	rng := gen(7)
 	xs := make([][]float64, 100)
 	for i := range xs {
 		xs[i] = Gauss(rng, 1000)
 	}
-	for _, m := range []int{60, 80, 100, 120, 140, 160, 180, 200, 250} {
-		t.Logf("m = %d: share %.2f", m, Keeps(rng, xs, m, 0.2, 20))
+	shares := map[int]float64{}
+	for m := 100; m <= 220; m += 20 {
+		shares[m] = Keeps(rng, xs, m, 0.2, 20)
+		t.Logf("m = %d: share %.2f", m, shares[m])
+	}
+	if shares[120] >= 0.5 || shares[180] < 0.5 || shares[220] < 0.9 {
+		t.Errorf("shares %v", shares)
 	}
 }

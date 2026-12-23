@@ -10,7 +10,7 @@ $$ \mathbb{P}\big( \lvert f(\theta) - \mathbb{E} f(\theta) \rvert \ge t \big) \l
 and $c = \frac1{9\pi^2}$ is enough. Each of the two tails has the bound $e^{-cnt^2}$.
 :::
 
-A function on the sphere is not a function of $g$ yet. The first try is $f(x/\lvert x \rvert)$, but this function changes fast near the origin and is not Lipschitz. The factor $\lvert x \rvert$ repairs this. The function
+The function $f(x/\lvert x \rvert)$ changes fast near the origin and is not Lipschitz if $f$ is not constant. The factor $\lvert x \rvert$ repairs this. The function
 $$ F(x) = \lvert x \rvert \, f\Big( \frac{x}{\lvert x \rvert} \Big) \quad (x \ne 0) , \qquad F(0) = 0 $$ {#eq:cms-extension}
 extends $f$ to a homogeneous function on $\mathbb{R}^n$. @fig:cms-extension shows an example in the plane.
 
@@ -30,23 +30,17 @@ $$ \mathbb{E} \exp\big( \lambda \lvert g \rvert f(\theta) \big) \le e^{9\pi^2\la
 Let $m = \mathbb{E} \lvert g \rvert$. For each fixed value $\xi$ of $\theta$ Jensen's inequality (@prop:lsp-jensen) gives $\mathbb{E} \exp(\lambda \lvert g \rvert f(\xi)) \ge \exp(\lambda m f(\xi))$. By the independence and Tonelli's theorem
 $$ \mathbb{E} \exp\big( \lambda m f(\theta) \big) \le e^{9\pi^2\lambda^2/8} . $$ {#eq:cms-sphere-mgf}
 
-*The tail.* By Chernoff's bound $\mathbb{P}(f(\theta) \ge t) \le \exp(-\lambda m t + 9\pi^2\lambda^2/8)$ for $\lambda \ge 0$. The choice $\lambda = 4mt/(9\pi^2)$ gives $\exp(-2m^2t^2/(9\pi^2))$. For $n \ge 2$ we have $m^2 \ge n - 1 \ge \frac n2$ by @exr:rvd-variance-half, and for $n = 1$ we have $m^2 = \frac2\pi > \frac12$. So
-$$ \mathbb{P}(f(\theta) \ge t) \le e^{-nt^2/(9\pi^2)} . $$
-The same bound for $-f$ gives @eq:cms-sphere.
+*The tail.* By Chernoff's bound $\mathbb{P}(f(\theta) \ge t) \le \exp(-\lambda m t + 9\pi^2\lambda^2/8)$ for $\lambda \ge 0$. The choice $\lambda = 4mt/(9\pi^2)$ gives $\exp(-2m^2t^2/(9\pi^2))$. For $n \ge 2$ we have $m^2 \ge n - 1 \ge \frac n2$ by @exr:rvd-variance-half, and for $n = 1$ we have $m^2 = \frac2\pi > \frac12$. So $\mathbb{P}(f(\theta) \ge t) \le e^{-nt^2/(9\pi^2)}$. The same bound for $-f$ gives @eq:cms-sphere.
 :::
-
-As in the proof of @thm:rvd-sphere, the random length can only increase the exponential moment, so we can replace it by its mean. The proof does not have to treat the event that $\lvert g \rvert$ is small.
 
 The exponent $n$ is the right one. The function $f(\xi) = \xi_1$ has the variance $\frac1n$, so its deviations from the mean cannot be smaller than the order $1/\sqrt n$ (@exr:cms-exponent). The constant $\frac1{9\pi^2} = 0.0113$ is far from the best one. Isoperimetry gives $\frac14$ around the median (@prop:cms-half-measure).
 
-The distance along the sphere, which is the angle between $\xi$ and $\eta$, is at least $\lvert \xi - \eta \rvert$. So the theorem covers fewer functions than one with the angle. But the angle is at most $\frac\pi2 \lvert \xi - \eta \rvert$, so a function that is $1$-Lipschitz for the angle is $\frac\pi2$-Lipschitz here. Only the constant changes.
-
 ::: example ex:cms-subspace (The distance to a subspace)
-Let $V \subseteq \mathbb{R}^n$ be a subspace of dimension $k$ with $1 \le k < n$. The distance $d(\theta, V)$ is the length of the projection of $\theta$ to $V^\perp$, and it is $1$-Lipschitz. By @prop:rvd-gallery each orthonormal basis of $V^\perp$ gives $\mathbb{E} \, d(\theta, V)^2 = \frac{n-k}n$. The theorem says that $d(\theta, V)$ differs from its mean by more than a large multiple of $1/\sqrt n$ only with a small probability.
+Let $V \subseteq \mathbb{R}^n$ be a subspace of dimension $k$ with $1 \le k < n$. The distance $d(\theta, V)$ is the length of the projection of $\theta$ to $V^\perp$, and it is $1$-Lipschitz. By @prop:rvd-gallery each orthonormal basis of $V^\perp$ gives $\mathbb{E} \, d(\theta, V)^2 = \frac{n-k}n$.
 
-We can compute the mean. The projection of $g$ to $V^\perp$ is a standard Gaussian vector of $V^\perp$ with a length that we call $r$. Since $r = \lvert g \rvert \, d(\theta, V)$ with independent factors,
+We can compute the mean. The projection of $g$ to $V^\perp$ is a standard Gaussian vector of $V^\perp$, and its length is $\lvert g \rvert \, d(\theta, V)$ with independent factors. So
 $$ \mathbb{E} \, d(\theta, V) = \frac{\mathbb{E} \lvert g^{(n-k)} \rvert}{\mathbb{E} \lvert g^{(n)} \rvert} , $$ {#eq:cms-subspace-mean}
-where $g^{(j)}$ is a standard Gaussian vector in $\mathbb{R}^j$. For $n = 1{,}000$ and $k = 900$ this is $0.3155$, close to $\sqrt{0.1} = 0.3162$, and the standard deviation is $0.021$. In dimension $1{,}000$ a random point has almost the same distance to each fixed subspace of dimension $900$, and the subspace is not near.
+where $g^{(j)}$ is a standard Gaussian vector in $\mathbb{R}^j$. For $n = 1{,}000$ and $k = 900$ this is $0.3155$, close to $\sqrt{0.1} = 0.3162$, and the standard deviation is $0.021$.
 :::
 
 ::: check chk:cms-sphere

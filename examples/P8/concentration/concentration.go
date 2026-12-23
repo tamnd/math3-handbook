@@ -45,8 +45,7 @@ func Cap(n int, eps float64) float64 {
 	return s
 }
 
-// start returns the measure of the band in dimension 2 or 3, with the parity
-// of n, and the difference d_4 or d_5.
+// start returns the first values b and d of the algorithm.
 func start(n int, eps float64) (band, d float64) {
 	if n%2 == 0 {
 		return 2 / math.Pi * math.Asin(eps), eps * math.Sqrt(1-eps*eps) / math.Pi

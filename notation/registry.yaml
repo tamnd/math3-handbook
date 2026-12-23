@@ -2420,6 +2420,8 @@ symbols:
     concept: independent-set
     volume: D1
     local:
+      - scope: P8/03-concentration
+        meaning: 'the concentration function of a metric space with a probability measure'
       - scope: D12
         meaning: the inverse Ackermann function, the least k with A_k(1) >= n
       - scope: T4/04-mordell
@@ -8895,6 +8897,9 @@ symbols:
     meaning: the Hardy-Littlewood maximal function of f
     concept: hardy-littlewood-maximal-function
     volume: N6
+    local:
+      - scope: P8/03-concentration
+        meaning: 'a median of f'
   # C4 Optimization, Chapter 4
   - latex: 'q(., .)'
     meaning: the dual function of a problem, the infimum over x of the Lagrange function L(x, lambda, nu), as q(lambda, nu)
@@ -9599,6 +9604,8 @@ symbols:
     concept: seifert-van-kampen-theorem
     volume: G5
     local:
+      - scope: P8/03-concentration
+        meaning: 'the distribution function of N(0, 1)'
       - meaning: the distribution function of N(0, 1)
         scope: P3
       - scope: G5/07-exact-sequences-excision
@@ -9993,6 +10000,9 @@ symbols:
   - latex: 'A_t'
     meaning: the age at the time t
     volume: P3
+    local:
+      - scope: P8/03-concentration
+        meaning: 'the open t-neighborhood of a set A in a metric space'
   - latex: 'J_n'
     meaning: the jump times
     volume: P3
