@@ -84,7 +84,8 @@ def opening(a):
     for c, d, n0, n1 in ((0.6, 2, 2, 32), (0.2, 4, 7, 27)):
         p, q = ((math.log10(n), math.log10(c * n ** d)) for n in (n0, n1))
         a.path([p, q], color="muted", width=0.9, dash="dashed")
-        a.text((math.log10(22), math.log10(c * 22 ** d)), f"slope {d}", pos="below right", size="footnotesize", color="muted", gap=4)
+        at = (math.log10(22), math.log10(c * 22 ** d))
+        a.text(at, f"slope {d}", pos="below right", size="footnotesize", color="muted", gap=4)
     for key, color, name, pos in STYLE:
         pts = [(math.log10(n), math.log10(b)) for n, b in enumerate(B[key]) if n >= 1 and math.log10(b) <= TOP]
         a.scatter(pts, color=color, r=1.7)
