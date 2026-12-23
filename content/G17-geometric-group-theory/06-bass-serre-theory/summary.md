@@ -4,7 +4,7 @@ title: Summary
 
 - A group is free exactly if it acts freely and without inversions on a tree (@thm:bsth-free).
 - Each element of an amalgam has one normal form (@thm:bsth-amalgam-normal), and the cosets of $A$, $B$ and $C$ form a tree (@thm:bsth-amalgam-tree).
-- In an HNN extension a word that is $1$ contains a pinch (@thm:bsth-britton). So $BS(2, 3)$ is not Hopfian (@prop:bsth-not-hopfian), and the lamplighter group is not finitely presented (@ex:bsth-lamplighter).
+- In an HNN extension a word that is $1$ and has a stable letter contains a pinch (@thm:bsth-britton). So $BS(2, 3)$ is not Hopfian (@prop:bsth-not-hopfian), and the lamplighter group is not finitely presented (@ex:bsth-lamplighter).
 - The fundamental group of a graph of groups acts on the Bass-Serre tree (@thm:bsth-graph-tree). Each action on a tree without inversions arises in this way (@thm:bsth-structure).
 - A finite group fixes a vertex (@prop:bsth-finite). A subgroup of a free product is a free product of a free group and of conjugates of subgroups of the factors (@thm:bsth-kurosh).
 - $SL(2, \mathbb{Z})$ is the amalgam of $\mathbb{Z}/4$ and $\mathbb{Z}/6$ over $\mathbb{Z}/2$ (@thm:bsth-sl2). Its commutator subgroup is free of rank $2$ and has index $12$ (@cor:bsth-sl2-free).
