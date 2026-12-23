@@ -50,7 +50,7 @@ def march(f, xs, ys, c):
             for a in range(4):
                 x0, y0, f0 = corners[a]
                 x1, y1, f1 = corners[(a + 1) % 4]
-                if (f0 - c) * (f1 - c) < 0:
+                if (f0 >= c) != (f1 >= c):          # half open, so a grid value equal to c leaves no gap
                     t = (c - f0) / (f1 - f0)
                     pts.append((x0 + t * (x1 - x0), y0 + t * (y1 - y0)))
             if len(pts) == 2:
