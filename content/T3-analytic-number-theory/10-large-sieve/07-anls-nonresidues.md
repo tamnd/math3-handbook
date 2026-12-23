@@ -34,7 +34,7 @@ $$ B \le \frac{2N^2}\Psi . $$ {#eq:anls-exceptions}
 Let $\mathcal Z$ be the set of the $\Psi$ integers. It lies in $(0, N^2]$. Let $p$ be one of the $B$ primes. Then $y < n_p < p$, so $p$ divides no element of $\mathcal Z$. Each element is a product of primes up to $y$, and these are residues modulo $p$. So $\mathcal Z$ misses the class 0 and the $\frac{p - 1}2$ classes of nonresidues. With $\nu(p) = \frac{p + 1}2$ we have $\frac{\nu(p)}{p - \nu(p)} = \frac{p + 1}{p - 1} > 1$. For all other primes take $\nu = 0$. We use @thm:anls-sieve with $Q = \lfloor N \rfloor$. In $L$ we keep only the terms where $q$ is one of the $B$ primes, so $L \ge B$. Hence $\Psi \cdot B \le N^2 + N^2$.
 :::
 
-For $N = 10^5$ and $y = 100$ we have $\Psi = 8\,800\,084$, and the lemma says that at most 2272 of the 9591 primes have $n_p > 100$. The true number is 0. The lemma is strong when $y$ is a small power of $N$.
+The lemma is strong when $y$ is a small power of $N$.
 
 ## Numbers without large prime factors
 
@@ -43,7 +43,7 @@ For every integer $k \ge 2$ there is a constant $c_k > 0$ such that for all real
 :::
 
 ::: proof
-Let $u = x^{1/k}$, and let $\mathcal P$ be the set of the primes $p$ with $u^{1 - 1/k} < p \le u$. By Mertens' second formula (@thm:ands-mertens) the sum of $\frac1p$ over $\mathcal P$ tends to $-\log(1 - \frac1k) > \frac1k$ for $x \to \infty$. So it is at least $\frac1{2k}$ for $x \ge x_k$.
+Let $u = x^{1/k}$, and let $\mathcal P$ be the set of the primes $p$ with $u^{1 - 1/k} < p \le u$. By Mertens' second formula (@thm:ands-mertens) the sum of $\frac1p$ over $\mathcal P$ tends to $-\log(1 - \frac1k) > \frac1k$ for $x \to \infty$. So it is at least $\frac1{2k}$ for $x$ above some $x_k$.
 
 Take $k$ primes $q_1, \dots, q_k$ from $\mathcal P$, where the order counts and repetitions are permitted. Their product is at most $u^k = x$ and greater than $u^{k - 1}$. For each positive integer $m \le \frac x{q_1 \cdots q_k}$ the number $n = m q_1 \cdots q_k$ is at most $x$. Here $m < u$, so $n$ has no prime factor above $u$. Since $\lfloor t \rfloor \ge \frac t2$ for $t \ge 1$, the number of all tuples $(m, q_1, \dots, q_k)$ is at least
 $$ \sum_{q_1, \dots, q_k \in \mathcal P} \frac x{2 q_1 \cdots q_k} = \frac x2 \Big( \sum_{p \in \mathcal P} \frac1p \Big)^k \ge \frac x{2(2k)^k} . $$

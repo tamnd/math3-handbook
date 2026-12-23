@@ -2,7 +2,7 @@
 title: The sharp form
 ---
 
-By @lem:anls-duality we need a bound for the sum of $\big|\sum_r b_r e(n\alpha_r)\big|^2$ over $M < n \le M + N$. We multiply out and sum over $n$ first. The terms with $r = s$ give $N \sum |b_r|^2$. This is the $N$ in the constant. The other terms are
+By @lem:anls-duality we need a bound for the sum of $\big|\sum_r b_r e(n\alpha_r)\big|^2$ over $M < n \le M + N$. We multiply out and sum over $n$ first. The terms with $r = s$ give $N \sum |b_r|^2$. The other terms are
 $$ \sum_{r \ne s} b_r \overline{b_s} \sum_{n = M + 1}^{M + N} e(n(\alpha_r - \alpha_s)) , \qquad \sum_{n = M + 1}^{M + N} e(n\theta) = \frac{e((M + N + \frac12)\theta) - e((M + \frac12)\theta)}{2i \sin \pi\theta} . $$ {#eq:anls-geometric}
 The formula on the right holds for $\theta \notin \mathbb Z$: multiply by $e(\frac\theta2) - e(-\frac\theta2) = 2i \sin \pi\theta$. For small $\theta$ the denominator is about $2\pi i \theta$, so we meet sums of $b_r \overline{b_s}$ divided by a difference.
 
@@ -94,6 +94,5 @@ For $Q = 10$ there are 32 points, and the least distance is $\frac1{90}$. So for
 
 ::: check chk:anls-sharp
 1. Write part 1 of @thm:anls-hilbert for $R = 2$. For which $u_1, u_2$ is the left side largest, and what is the best constant then?
-2. Why does @thm:anls-hilbert have the constant $\frac\pi\delta$ and @eq:anls-sine the constant $\frac1\delta$?
-3. What does @cor:anls-farey give for $N = 200$ and $Q = 20$?
+2. What does @cor:anls-farey give for $N = 200$ and $Q = 20$?
 :::

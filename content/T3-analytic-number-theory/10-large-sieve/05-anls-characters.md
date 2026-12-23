@@ -29,7 +29,7 @@ Take $Q = 3$, $N = 3$ and $a_n = 1$. The primitive characters are 1 and $\chi_3$
 
 ## What the inequality says
 
-There are about a constant times $Q^2$ primitive characters with moduli up to $Q$. If $N \le Q^2$, then the theorem says that the mean of $\big|\sum a_n \chi(n)\big|^2$ is at most a constant times $\sum |a_n|^2$. This is the size of a sum with random signs. For $a_n = \Lambda(n)$ and one character only the generalized Riemann hypothesis gives such a bound. For $Q$ much smaller than $\sqrt N$ the theorem is too weak for primes, and Chapter 11 needs the bilinear form of Section 10.8.
+There are about a constant times $Q^2$ primitive characters with moduli up to $Q$. If $N \le Q^2$, then the theorem says that the mean of $\big|\sum a_n \chi(n)\big|^2$ is at most a constant times $\sum |a_n|^2$. This is the size of a sum with random signs. For $a_n = \Lambda(n)$ and a single character we know such a bound only under the generalized Riemann hypothesis, up to logarithms. For $Q$ much smaller than $\sqrt N$ the theorem is too weak for primes, and Chapter 11 needs the bilinear form of Section 10.8.
 
 The inequality is false for all characters together. Take $a_n = 1$ for the $K$ primes in $(\sqrt N, N]$ and $a_n = 0$ otherwise, and $Q = \sqrt N$. Each principal character modulo $q \le Q$ gives the term $K^2$, so together they give at least $QK^2$. The right side of @eq:anls-multiplicative is $2NK$. This is smaller for large $N$, because $K$ is about $\frac N{\log N}$. For one modulus $q$ and all its characters there is another inequality (@exr:anls-one-modulus).
 

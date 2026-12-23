@@ -48,7 +48,7 @@ Suppose that $\mathcal Z$ misses at least $\frac{p - 1}2$ classes modulo each od
 
 Let $x \ge 0$ and $y > 0$. How many primes can there be in $(x, x + y]$? For $x$ much larger than $y$ the prime number theorem does not answer this. A prime $p' > Q$ misses the class 0 modulo each $p \le Q$, so $\nu(p) = 1$, and
 $$ L = \sum_{q \le Q} \frac{\mu(q)^2}{\varphi(q)} . $$
-For $Q = 7$ this is $1 + 1 + \frac12 + \frac14 + \frac12 + \frac16 = 3.417$. So an interval of length 1000 beyond 7 has at most $\frac{1049}{3.417} = 307$ primes. We write $\pi(x; q, a)$ for the number of primes $p \le x$ with $p \equiv a \pmod q$.
+We write $\pi(x; q, a)$ for the number of primes $p \le x$ with $p \equiv a \pmod q$.
 
 ::: theorem thm:anls-brun-titchmarsh (Brun-Titchmarsh inequality)
 There is an absolute constant $C$ such that for all integers $q \ge 1$ and $a$ with $\gcd(a, q) = 1$, all real $x \ge 0$ and all $y \ge 3q$
@@ -104,7 +104,7 @@ $$ \sum_{n \le Q} \frac{\tau(n)}n \le \sum_{j \ge 0} \frac{j + 1}{2^j} \sum_{\su
 The left side is $\sum_{ab \le Q} \frac1{ab} \ge \big(\sum_{a \le \sqrt Q} \frac1a\big)^2 \ge \frac14 \log^2 Q$. So $L \ge \frac1{16} \log^2 Q$. Since $x \ge 16$, we have $Q \ge \frac12 \sqrt x \ge x^{1/4}$ and $L \ge \frac1{256} \log^2 x$. By @thm:anls-sieve the number of twin primes is at most $\sqrt x + \frac{2x}L = O\big(\frac x{\log^2 x}\big)$.
 :::
 
-Partial summation shows that the sum of $\frac1p$ over all $p$ with $p + 2$ prime converges. For all primes it diverges. We do not know if there are infinitely many of them.
+By partial summation the sum of $\frac1p$ over all $p$ with $p + 2$ prime converges. We do not know if there are infinitely many twin primes.
 
 ::: check chk:anls-sieve
 1. A set of integers in an interval of length $N$ misses one class modulo 2, 3 and 5. What does @thm:anls-sieve give for $Q = 6$?

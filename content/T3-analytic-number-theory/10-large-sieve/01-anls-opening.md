@@ -4,7 +4,7 @@ title: Many sums at the same time
 
 Let $M$ be an integer, $N \ge 1$, and let $a_n$ be complex numbers for $M < n \le M + N$. In this chapter
 $$ S(\alpha) = \sum_{n = M + 1}^{M + N} a_n \, e(n\alpha) . $$ {#eq:anls-sum}
-The function $S$ has the period 1. So a point $\alpha$ is a point on a circle of length 1.
+The function $S$ has the period 1, so $\alpha$ is a point on a circle of length 1.
 
 ## One point, all points, some points
 

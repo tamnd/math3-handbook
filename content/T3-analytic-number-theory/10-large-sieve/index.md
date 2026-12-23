@@ -21,6 +21,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From Chapter 1 we use the theorem on mean values (@thm:ands-mean-value) and Mertens' second formula (@thm:ands-mertens). Chapter 2 gives a finite sum for $\zeta(s)$ (@lem:anzf-approximation), and Chapter 4 gives Gauss sums (@thm:anch-gauss-sum). Section 10.3 needs the largest value of a quadratic form (@prop:rayleigh-quotient-extremum) and the series for the cotangent (@prop:ent-cotangent). Section 10.4 needs the Chinese remainder theorem (@thm:zn-crt-map).
+From Chapter 1 we use the theorem on mean values (@thm:ands-mean-value) and Mertens' second formula (@thm:ands-mertens). Chapter 2 gives a finite sum for $\zeta(s)$ (@lem:anzf-approximation), and Chapter 4 gives characters and Gauss sums (@thm:anch-gauss-sum). Section 10.3 needs the largest value of a quadratic form (@prop:rayleigh-quotient-extremum) and the series for the cotangent (@prop:ent-cotangent). Section 10.4 needs the Chinese remainder theorem (@thm:zn-crt-map).
 
 As before, $\lVert x \rVert$ is the distance from the real number $x$ to the nearest integer. A sum $\sum^*_{a \bmod q}$ runs over the classes modulo $q$ that are coprime to $q$, and $\sum^*_{\chi \bmod q}$ runs over the primitive characters modulo $q$.

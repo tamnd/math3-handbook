@@ -92,4 +92,4 @@ State and prove in Lean that statement 1 of @lem:anls-duality implies statement 
 
 - Why can the 32 numbers $S(\frac aq)$ not all be large? Explain it with a picture of the circle.
 - "The large sieve knows nothing about primes." Why does it still say something about them?
-- Project: take a set of classes modulo each prime up to 50 and sieve an interval. For which sets is the number that stays near the bound of @alg:anls-sieve-bound?
+- Project: sieve an interval by classes modulo the primes up to 50. For which classes is the number that stays near the bound of @alg:anls-sieve-bound?

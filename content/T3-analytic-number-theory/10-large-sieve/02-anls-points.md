@@ -6,7 +6,7 @@ Let $\delta > 0$. The real numbers $\alpha_1, \dots, \alpha_R$ are **well-spaced
 $$ \lVert \alpha_r - \alpha_s \rVert \ge \delta \quad\text{for } r \ne s . $$ {#eq:anls-spaced}
 This is a distance on the circle. The points $0.05$ and $0.95$ have the distance $0.1$ and not $0.9$. If $R \ge 2$, then the $R$ arcs between neighbours have the total length 1, so $R\delta \le 1$ and $\delta \le \frac12$. For $R = 1$ there is no condition, and then we permit every $\delta$ with $0 < \delta \le 1$.
 
-The main example is the set of all fractions $\frac aq$ with $1 \le a \le q \le Q$ and $\gcd(a, q) = 1$ (@fig:anls-farey). It is far from evenly spaced: near 0 and near $\frac12$ there are wide gaps, because a fraction with a small denominator keeps the others away.
+The main example is the set of all fractions $\frac aq$ with $1 \le a \le q \le Q$ and $\gcd(a, q) = 1$ (@fig:anls-farey). There are wide gaps near 0 and $\frac12$, because a fraction with a small denominator keeps the others away.
 
 ::: figure fig:anls-farey {fig=t3-anls-farey width=0.62}
 The 32 fractions with denominators up to 10 on a circle of length 1. A larger dot has a smaller denominator. The least distance is $\frac19 - \frac1{10} = \frac1{90}$.
@@ -46,7 +46,7 @@ $$ \frac1\delta \int_0^1 |T|^2 \, d\alpha + \int_0^1 |T \, T'| \, d\alpha . $$
 By @eq:anls-parseval the first integral is $\sum |a_n|^2$. The derivative $T'$ has the coefficients $2\pi i (n - k) a_n$, so $\int_0^1 |T'|^2 \, d\alpha \le (\pi N)^2 \sum |a_n|^2$. The inequality of Cauchy and Schwarz holds for integrals of continuous functions, as a limit of sums. It bounds the second integral by $\pi N \sum |a_n|^2$.
 :::
 
-Without the shift by $k$ the frequencies could be as large as $M + N$, and the bound would depend on $M$. For the 32 fractions and $N = 100$ we get $100\pi + 90 = 404.2$ in place of 3200. The factor $\pi$ is a defect of the method, and the next section removes it.
+Without the shift by $k$ the bound would depend on $M$. For the 32 fractions and $N = 100$ we get $100\pi + 90 = 404.2$ in place of 3200. The next section removes the factor $\pi$.
 
 ## A matrix and its transpose
 

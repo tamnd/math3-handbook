@@ -16,8 +16,7 @@ title: Solutions
 
 ::: answer chk:anls-sharp
 1. The sum is $\frac{u_1 \overline{u_2} - u_2 \overline{u_1}}{\lambda_1 - \lambda_2}$, and its absolute value is $\frac{2 |{\operatorname{Im} u_1 \overline{u_2}}|}{|\lambda_1 - \lambda_2|}$. This is at most $\frac{2 |u_1 u_2|}\delta \le \frac1\delta (|u_1|^2 + |u_2|^2)$. There is equality for $u_2 = \pm i u_1$ and $|\lambda_1 - \lambda_2| = \delta$. So the best constant is $\frac1\delta$.
-2. For small $x$ the number $\frac1{\sin \pi x}$ is near $\frac1{\pi x}$. So the factor $\pi$ is divided out.
-3. The constant is $200 + 400 = 600$.
+2. The constant is $200 + 400 = 600$.
 :::
 
 ::: answer chk:anls-sieve
@@ -31,9 +30,8 @@ title: Solutions
 :::
 
 ::: answer chk:anls-dirichlet-polynomials
-1. We have $|1 + 2^{-it}|^2 = 2 + 2\cos(t \log 2)$. The mean is 2, the sum of the squares of the coefficients.
-2. The main term is $TN$, and the error is $O(N^2)$. So the formula is asymptotic if $\frac NT \to 0$.
-3. For bounded $t$ the term $\frac{T^{1 - s}}{s - 1}$ has the size $\sqrt T$. The integral of its square over $[0, T]$ has the size $T$, so the mixed terms are only bounded by $O(T \sqrt{\log T})$. This is enough for the asymptotic formula, but not for the error $O(T)$.
+1. The main term is $TN$, and the error is $O(N^2)$. So the formula is asymptotic if $\frac NT \to 0$.
+2. For bounded $t$ the term $\frac{T^{1 - s}}{s - 1}$ has the size $\sqrt T$. The integral of its square over $[0, T]$ has the size $T$, so the mixed terms are only bounded by $O(T \sqrt{\log T})$. This is enough for the asymptotic formula, but not for the error $O(T)$.
 :::
 
 ::: answer chk:anls-nonresidues
