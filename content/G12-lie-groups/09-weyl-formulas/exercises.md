@@ -74,7 +74,7 @@ Let $j \ge 1$ and $p_j(g) = \operatorname{tr} g^j$ on $U(n)$.
 
 1. Show that $p_jA_\rho = \sum_{i=1}^n A_{\rho + j\theta_i}$, and conclude that the mean of $|p_j|^2$ is $\min(j, n)$.
 2. Show that the mean of $p_j\overline{p_k}$ is $0$ for $j \ne k$.
-3. Let $Z$ be a complex normal variable whose real and imaginary parts are independent with the mean $0$ and the variance $\frac12$. Show that $|\operatorname{tr} g|^{2k}$ has the same mean as $|Z|^{2k}$ if $n \ge k$.
+3. Let $Z$ be a complex normal variable whose real and imaginary parts are independent, each with mean $0$ and variance $\frac12$. Show that $|\operatorname{tr} g|^{2k}$ has the same mean as $|Z|^{2k}$ if $n \ge k$.
 
 Diaconis and Shahshahani [@diaconisshahshahani1994] proved that for $n \to \infty$ the traces $p_1, p_2, \dots$ become independent, and $p_j$ gets the distribution of $\sqrt j\,Z$.
 :::

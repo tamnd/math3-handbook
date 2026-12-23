@@ -54,7 +54,7 @@ By @thm:mtor-conjugacy the character is known on $G$ when it is known on $T$. So
 
 ## The order
 
-For $\mu, \lambda \in i\mathfrak{t}^*$ we write $\mu \le \lambda$ if $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ with integers $k_i \ge 0$. This is the partial order of A9. For $U(n)$ it means that the sums of all entries agree, and that $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ for each $j$. If $G$ is a torus, then $\mu \le \lambda$ only for $\mu = \lambda$.
+For $\mu, \lambda \in i\mathfrak{t}^*$ we write $\mu \le \lambda$ if $\lambda - \mu = k_1\alpha_1 + \dots + k_\ell\alpha_\ell$ with integers $k_i \ge 0$. This is the partial order of A9. For weights $\mu, \lambda \in X^*(T)$ of $U(n)$ it means that the sums of all entries agree, and that $\mu_1 + \dots + \mu_j \le \lambda_1 + \dots + \lambda_j$ for each $j$. If $G$ is a torus, then $\mu \le \lambda$ only for $\mu = \lambda$.
 
 ::: lemma lem:wint-dominant (Dominant weights and orbits)
 1. Each orbit of $W$ in $X^*(T)$ contains exactly one dominant weight.

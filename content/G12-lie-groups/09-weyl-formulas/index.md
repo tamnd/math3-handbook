@@ -8,7 +8,7 @@ Take a unitary matrix with two rows at random, and mark its trace as a point in 
 The traces of $500$ random matrices of $U(2)$, on the left, and of $U(3)$, on the right. The large circles have the radii $2$ and $3$, and the small one has the radius $1$. The mean of $|\operatorname{tr} g|^2$ is $1$ for both groups.
 :::
 
-How large is the trace on average? The mean of $|\operatorname{tr} g|^2$ is $1$ for both clouds. The mean of $|\operatorname{tr} g|^{10}$ is $42$ for $U(2)$ and $103$ for $U(3)$. Why are these averages whole numbers, and what do they count?
+How large is the trace on average? The mean of $|\operatorname{tr} g|^2$ is $1$ for both groups. The mean of $|\operatorname{tr} g|^{10}$ is $42$ for $U(2)$ and $103$ for $U(3)$. Why are these averages whole numbers, and what do they count?
 
 They count pieces of representations. To find them we need all irreducible representations of $U(n)$ and their characters. This chapter gives them for each compact connected group $G$. The tool is an integral. By Chapter 8 the conjugates of a maximal torus $T$ fill $G$. So the integral of a class function over $G$ is an integral over $T$ with a weight function (Section 9.2). For $U(n)$ this function says how the eigenvalues of a random matrix keep away from each other.
 
