@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N16-ergodic-theory/12-amenable-groups/summary.md
-source_hash: "4658efe0"
+source_hash: "86dcd4bb"
 translator: agent
 reviewed_by: ""
 ---

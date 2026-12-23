@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/N16-ergodic-theory/00-front/01-n16-how-to-use.md
-source_hash: "e0b89ebc"
+source_hash: "4dd9e687"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một thang bốn bậc. Một sao (★) là một áp dụng trực tiếp của một mục. Hai sao (★★) cần chọn một phương pháp hay dùng hai mục cùng nhau. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, nhiều bài lấy từ các bài báo gốc. Mọi bài tập đều có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Định lý hội tụ của Host và Kra và định lý Lindenstrauss cho các dãy Følner ôn hòa là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Chương 9 chứng minh các định lý của Sinai và của Ornstein từ một bổ đề được phát biểu kèm nguồn của nó. Các Chương 5, 6 và 11 kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp một cuốn sách khác: N10, T1 Lý thuyết số sơ cấp và N43. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
+Một vài định lý được phát biểu không kèm chứng minh, vì chứng minh của chúng cần những công cụ khác hoặc cần cả một cuốn sách riêng. Định lý hội tụ của Host và Kra và định lý Lindenstrauss cho các dãy Følner ôn hòa là hai định lý như vậy. Văn bản đánh dấu từng định lý đó và nói nơi tìm chứng minh của nó. Chương 9 chứng minh các định lý của Sinai và của Ornstein từ một bổ đề được phát biểu kèm nguồn của nó. Các Chương 5, 6, 8, 9, 11 và 12 kết thúc bằng một mục có tên bắt đầu bằng “Liên kết”. Mục đó cho thấy chỗ chương gặp các cuốn sách khác: N10, P3, T1 Lý thuyết số sơ cấp, D5 Lý thuyết mã, N43 và A3 Nhóm. Không mục nào về sau của cuốn sách này dùng một mục Liên kết.
 
 ## Cách đọc
 
@@ -114,14 +114,14 @@ Phần V, Chương 12, thay thời gian $\mathbb{Z}$ bằng một nhóm. Nó tì
 
 ## Các lộ trình đọc
 
-Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng, và chương trình của @fig:n16-chapter-graph kiểm tra điều này theo từng mục.
+Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng, và chương trình của @fig:n16-chapter-graph kiểm tra điều này theo từng mục. Một số nhận xét và ví dụ còn nêu tên một kết quả nằm ngoài lộ trình. Bạn có thể bỏ qua chúng.
 
-- Cột mốc: các Mục 1.1 đến 1.4, 1.6 đến 1.8, 2.6, 3.2, 3.4, 3.5 và 4.1 đến 4.6. Sau đó đọc các Mục 10.1 đến 10.4, 10.6, 10.8, 11.1 đến 11.3 và 11.5 đến 11.8.
-- Các con số: các Mục 1.1 đến 1.8, 2.5, 3.1 đến 3.6, 4.1 đến 4.5 và 5.1 đến 5.6, và Chương 6.
-- Entropy: các Mục 1.1 đến 1.8, 2.2, 2.3, 3.1, 3.2, 3.4, 3.5, 3.7 và 4.1 đến 4.6. Sau đó đọc các Mục 5.2, 6.1 đến 6.4 và 7.2, và các Chương 8 và 9.
+- Cột mốc: các Mục 1.1 đến 1.4, 1.6 đến 1.8, 2.6, 3.1, 3.2, 3.4, 3.5, 3.7 và 4.1 đến 4.6. Sau đó đọc các Mục 10.1 đến 10.4, 10.6, 10.8, 11.1 đến 11.3 và 11.5 đến 11.8.
+- Các con số: các Mục 1.1 đến 1.8, 2.2, 2.5, 3.1 đến 3.6, 4.1 đến 4.5 và 5.1 đến 5.6, và Chương 6.
+- Entropy: các Mục 1.1 đến 1.8, 2.2, 2.3, 3.1, 3.2, 3.4 đến 3.7 và 4.1 đến 4.6. Sau đó đọc các Mục 5.2, 6.1 đến 6.4 và 7.2, và các Chương 8 và 9.
 - Lộ trình tới N27 Hệ động lực trơn: các Chương 1 đến 6 và 8, và các Mục 10.1 đến 10.5.
 - Lộ trình tới N43 Lý thuyết Ramsey ergodic: cột mốc, các Mục 5.1 đến 5.6 và 7.1 đến 7.7, phần còn lại của Chương 11, và Chương 12.
-- Lộ trình tới N37: các Chương 1 và 3, và các Mục 2.5, 4.1 đến 4.5, 5.1 đến 5.6 và 7.1 đến 7.5. Sau đó đọc các Mục 12.1 đến 12.3, 12.6 và 12.7.
-- Lộ trình tới N45: các Chương 1, 3, 4, 7, 10 và 12, và các Mục 2.5, 5.1 đến 5.7, 8.1 đến 8.4 và 9.1 đến 9.5.
-- Lộ trình tới N47: các Chương 1 và 3, và các Mục 2.5, 4.1 đến 4.5, 5.1 đến 5.4 và 7.1 đến 7.5.
-- Một khóa học một học kỳ: Chương 1, và các Mục 2.1 đến 2.5, 3.1 đến 3.6, 4.1 đến 4.5, 5.1 đến 5.6 và 8.1 đến 8.5. Chương 6 có thể dùng làm một dự án.
+- Lộ trình tới N37: các Chương 1 và 3, và các Mục 2.2, 2.5, 4.1 đến 4.5, 5.1 đến 5.6 và 7.1 đến 7.5. Sau đó đọc các Mục 12.1 đến 12.3, 12.6 và 12.7.
+- Lộ trình tới N45: các Chương 1, 3, 4, 7, 10 và 12, và các Mục 2.2, 2.5, 5.1 đến 5.7, 8.1 đến 8.4 và 9.1 đến 9.5.
+- Lộ trình tới N47: các Chương 1 và 3, và các Mục 2.2, 2.5, 4.1 đến 4.5, 5.1 đến 5.4 và 7.1 đến 7.5.
+- Một khóa học một học kỳ: Chương 1, và các Mục 2.1 đến 2.5, 3.1 đến 3.7, 4.1 đến 4.5, 5.1 đến 5.6 và 8.1 đến 8.5. Chương 6 có thể dùng làm một dự án.
