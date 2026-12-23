@@ -58,7 +58,7 @@ For $q = x^2 + y^2$ on $\mathbb{R}^2$, $e_1^2 = e_2^2 = 1$ and $e_{12}^2 = -1$, 
 
 The products $e_S$ are called blades.
 
-::: algorithm alg:talg-clifford (The product of two blades)
+::: algorithm alg:talg-clifford (The product of two blades) {lean="none: the proof needs the basis of products of generators of a Clifford algebra, which is not in Lean yet"}
 Input: $a_1, \dots, a_n$ and two subsets $S$, $T$ of $\{1, \dots, n\}$. Output: $c$ with $e_S e_T = c\, e_{S \triangle T}$ in the Clifford algebra of $\sum_i a_i x_i^2$.
 
 1. $c \gets 1$

@@ -1,7 +1,7 @@
 ---
 title: Tính đại số nhóm bằng tay
 source: content/A6-modules/11-artin-wedderburn/06-artw-group-algebras.md
-source_hash: "e2d72393"
+source_hash: "08890f35"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cho $S_3$ hoán vị các tọa độ của $k^3$, và đặt $V = \{ v \in k^3 
 $$ \rho(t) = \begin{bmatrix} -1 & 1 \\ 0 & 1 \end{bmatrix} , \qquad \rho(c) = \begin{bmatrix} 0 & -1 \\ 1 & -1 \end{bmatrix} , \qquad \rho(tc) = \begin{bmatrix} 1 & 0 \\ 1 & -1 \end{bmatrix} . $$
 Hai môđun còn lại có số chiều $1$. Trên môđun tầm thường $\varepsilon(g) = 1$ với mọi $g$, và trên môđun dấu $g$ tác động như $\operatorname{sgn}(g) = \pm 1$.
 
-::: proposition prop:artw-cs3 (Đại số nhóm của $S_3$)
+::: proposition prop:artw-cs3 (Đại số nhóm của $S_3$) {lean="none: đẳng cấu cần các ma trận cụ thể cho biểu diễn hai chiều và một phép đếm số chiều, một phép tính dài mà Lean chưa có"}
 Cho $k$ là $\mathbb{Q}$, $\mathbb{R}$ hoặc $\mathbb{C}$. Ánh xạ $\theta : x \mapsto (\varepsilon(x), \operatorname{sgn}(x), \rho(x))$ là một đẳng cấu
 $$ k[S_3] \cong k \times k \times M_2(k) . $$
 Môđun tầm thường, môđun dấu và môđun $2$ chiều là các $k[S_3]$-môđun đơn, và $6 = 1^2 + 1^2 + 2^2$.
@@ -46,7 +46,7 @@ Trên $\mathbb{C}$, đây là bức tranh của @fig:artw-opening. Chứng minh 
 
 Cho $Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ là nhóm quaternion (@def:cos-quaternion), và viết $z = -1 \in Q_8$. Trong $\mathbb{R}[Q_8]$, phần tử $z$ là một vectơ cơ sở, không phải số $-1$. Nó nằm trong tâm với $z^2 = 1$, và các lũy đẳng $\tfrac{1}{2}(1 \pm z)$ tách đại số thành hai phần (@fig:artw-rq8).
 
-::: proposition prop:artw-rq8 (Đại số nhóm thực của $Q_8$)
+::: proposition prop:artw-rq8 (Đại số nhóm thực của $Q_8$) {lean="none: đẳng cấu cần biểu diễn quaternion và một phép đếm số chiều, một phép tính dài mà Lean chưa có"}
 $\mathbb{R}[Q_8] \cong \mathbb{R}^4 \times \mathbb{H}$. Vậy $\mathbb{R}[Q_8]$ có năm môđun đơn: bốn môđun có số chiều $1$, và $\mathbb{H}$ có số chiều $4$.
 :::
 
@@ -86,7 +86,7 @@ Các nhóm $D_4$ và $Q_8$. Bên trái, các cỡ $1, 1, 2, 2, 2$ của các l�
 
 Chứng minh của @thm:artw-sum-of-squares cho tâm của một đại số nhóm từ các lớp. Nó cũng dùng được trên $\mathbb{Q}$.
 
-::: algorithm alg:artw-center (Tâm của một đại số nhóm)
+::: algorithm alg:artw-center (Tâm của một đại số nhóm) {lean="none: chứng minh rằng phương pháp đúng cần sự kiện các tổng lớp tạo thành một cơ sở của tâm của đại số nhóm, mà Lean chưa có"}
 Đầu vào: bảng nhân của một nhóm hữu hạn $G$. Đầu ra: một cơ sở của tâm của $\mathbb{Q}[G]$.
 
 1. chia $G$ thành các lớp liên hợp $C_1, \dots, C_r$
@@ -118,7 +118,7 @@ return sums
 
 Với một nhóm abel $G = C_{n_1} \times \dots \times C_{n_k}$, vành $\mathbb{Q}[G]$ giao hoán, nên mọi nhân tử của nó đều là trường. Mỗi nhân tử $K$ được sinh bởi ảnh của $G$, một nhóm con hữu hạn của $K^\times$. Nhóm con này là cyclic (@prop:fab-field-cyclic), giả sử có cấp $d$, nên $K = \mathbb{Q}(\zeta)$ với một căn nguyên thủy bậc $d$ của đơn vị $\zeta \in K$. Vì $\Phi_d$ bất khả quy (@thm:cycl-irreducible), $K \cong \mathbb{Q}(\zeta_d)$. Hãy đếm các đồng cấu vành $\mathbb{Q}[G] \to \mathbb{C}$. Chúng là các đồng cấu nhóm $G \to \mathbb{C}^\times$, gửi mỗi phần tử sinh của $C_{n_i}$ thành một căn bậc $n_i$ của đơn vị. Vậy chúng tạo thành một nhóm đẳng cấu với $G$, và số đồng cấu có ảnh cấp $d$ bằng số phần tử cấp $d$. Mặt khác, mỗi đồng cấu như vậy phân tích qua đúng một trường $\mathbb{Q}(\zeta_d)$, trường này có $\varphi(d)$ phép nhúng vào $\mathbb{C}$. Vậy $\mathbb{Q}(\zeta_d)$ xuất hiện $a_d$ lần, trong đó $a_d \varphi(d)$ là số phần tử cấp $d$ trong $G$.
 
-::: algorithm alg:artw-blocks (Các khối của các đại số nhóm nhỏ)
+::: algorithm alg:artw-blocks (Các khối của các đại số nhóm nhỏ) {lean="none: chứng minh cần phép tách đại số nhóm hữu tỉ của một nhóm cyclic theo các đa thức chia đường tròn, một lập luận dài mà Lean chưa có"}
 Đầu vào: một nhóm abel $G = C_{n_1} \times \dots \times C_{n_k}$, hoặc $G = S_3$. Đầu ra: các nhân tử của $\mathbb{Q}[G]$.
 
 1. nếu $G$ abel: với mỗi $d$, đặt $a_d$ là số phần tử cấp $d$ chia cho $\varphi(d)$, và trả về các nhân tử $\mathbb{Q}(\zeta_d)^{a_d}$

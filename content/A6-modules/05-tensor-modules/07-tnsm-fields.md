@@ -6,7 +6,7 @@ title: Tensor products of fields
 
 @ex:tnsm-gaussian-mod-p and @prop:tnsm-cc share the pattern below.
 
-::: theorem thm:tnsm-fields (Tensor products with an adjoined root)
+::: theorem thm:tnsm-fields (Tensor products with an adjoined root) {lean="none: the proof needs an isomorphism from the tensor product with a field made by adjoining a root to a quotient of a polynomial ring, a long construction that is not in Lean yet"}
 Let $k \subseteq L$ be fields, $f \in k[x]$ monic of degree $n \geq 1$, and $K = k[x]/(f)$. Let $f = g_1^{e_1} \cdots g_r^{e_r}$ in $L[x]$, with the $g_i$ distinct, monic and irreducible.
 
 1. There is an isomorphism of $k$-algebras $K \otimes_k L \cong L[x]/(f)$ with $\bar x^j \otimes c \mapsto c\bar x^j$.
@@ -56,7 +56,7 @@ The powers of $\varepsilon = u \otimes 1 - 1 \otimes u$ in $K \otimes_k K$ for $
 
 For number fields, one factorization over $\mathbb{Q}$ is enough. Let $C(f)$ and $C(g)$ be the companion matrices of $f$ and $g$ (@def:rcf-companion), with characteristic polynomials $f$ and $g$ (@thm:rcf-cyclic-companion).
 
-::: lemma lem:tnsm-kronecker-sum (One generator for $K \otimes L$)
+::: lemma lem:tnsm-kronecker-sum (One generator for $K \otimes L$) {lean="none: the proof needs the root formula for a resultant and a choice that makes a polynomial squarefree, a long argument that is not in Lean yet"}
 Let $f, g \in \mathbb{Q}[x]$ be monic and irreducible, of degrees $m$ and $n$, with complex roots $\alpha_1, \dots, \alpha_m$ and $\beta_1, \dots, \beta_n$. Let $K = \mathbb{Q}[x]/(f)$, $L = \mathbb{Q}[y]/(g)$ and $s \in \mathbb{Q}$. Let $h$ be the characteristic polynomial of $C(f) \otimes I_n + s\, I_m \otimes C(g)$:
 $$ h(t) = \det\bigl(tI_{mn} - C(f) \otimes I_n - s\, I_m \otimes C(g)\bigr) = \prod_{i=1}^m \prod_{j=1}^n (t - \alpha_i - s\beta_j) . $$ {#eq:tnsm-kronecker-sum}
 If $h$ has no repeated root, then $\mathbb{Q}[t]/(h) \cong K \otimes_{\mathbb{Q}} L$ by $t \mapsto \tau = \bar x \otimes 1 + s(1 \otimes \bar y)$. This holds for all but finitely many $s$.
@@ -72,7 +72,7 @@ Irreducible polynomials over $\mathbb{Q}$ have distinct roots, as they are copri
 
 So $K \otimes_{\mathbb{Q}} L \cong \prod_i \mathbb{Q}[t]/(h_i)$ for the monic irreducible factors $h_i$ of $h$ (@thm:rcrt-crt). When $f, g \in \mathbb{Z}[x]$ and $s \in \mathbb{Z}$, $h \in \mathbb{Z}[t]$. By Gauss's lemma (@thm:pring-gauss-lemma) in the form of @prop:pring-irreducible-over-fraction-field, its monic factors in $\mathbb{Q}[t]$ have integer coefficients. So we can find each $h_i$ from approximate roots and check it exactly.
 
-::: algorithm alg:tnsm-fields (The factors of a tensor product of number fields)
+::: algorithm alg:tnsm-fields (The factors of a tensor product of number fields) {lean="none: the proof that the method is correct rests on the tensor product of fields and the generator lemma of this chapter, which are not in Lean yet"}
 Input: monic irreducible $f, g \in \mathbb{Z}[x]$ of degrees $m$ and $n$. Output: the monic irreducible factors $h_1, \dots, h_r$ of $h$, with $\mathbb{Q}[x]/(f) \otimes_{\mathbb{Q}} \mathbb{Q}[y]/(g) \cong \prod_i \mathbb{Q}[t]/(h_i)$.
 
 1. for $s = 1, 2, 3, \dots$

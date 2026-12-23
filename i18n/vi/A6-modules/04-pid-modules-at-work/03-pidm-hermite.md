@@ -1,7 +1,7 @@
 ---
 title: Dạng chuẩn Hermite
 source: content/A6-modules/04-pid-modules-at-work/03-pidm-hermite.md
-source_hash: "0a565028"
+source_hash: "28000e2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một ma trận nguyên $H$ cỡ $m \times n$ có **dạng chuẩn Hermite** khi
 
 Điều kiện 1 và 2 tạo thành một dạng bậc thang, nên các phần tử phía dưới mỗi phần tử trụ bằng $0$. Số nguyên $r$ là hạng của $H$, và các hàng khác không độc lập tuyến tính. Trên $\mathbb{Z}$, nói chung các phép biến đổi hàng không biến được một phần tử trụ thành $1$, và điều kiện 4 thay “các phần tử phía trên một phần tử trụ bằng $0$” bằng “chúng là các số dư modulo phần tử trụ”.
 
-::: theorem thm:pidm-hermite (Dạng chuẩn Hermite)
+::: theorem thm:pidm-hermite (Dạng chuẩn Hermite) {lean="none: Mathlib không có dạng chuẩn Hermite"}
 Cho $A$ là một ma trận nguyên cỡ $m \times n$.
 
 1. Tồn tại một ma trận nguyên khả nghịch $U$ sao cho $H = UA$ có dạng chuẩn Hermite.
@@ -48,7 +48,7 @@ Bước thứ hai là $R_3 - 5R_2$. Bước thứ ba đổi dấu $R_2$ và rút
 
 ## Thuật toán
 
-::: algorithm alg:pidm-hermite (Dạng chuẩn Hermite)
+::: algorithm alg:pidm-hermite (Dạng chuẩn Hermite) {lean="none: chứng minh rằng phương pháp đúng dựa vào dạng chuẩn Hermite, mà Lean chưa có"}
 Đầu vào: một ma trận nguyên $A$ cỡ $m \times n$. Đầu ra: $H$ có dạng chuẩn Hermite và một ma trận khả nghịch $U$ với $H = UA$, cùng hạng $r$.
 
 1. $H \gets A$, $U \gets I_m$, $r \gets 0$
@@ -128,7 +128,7 @@ $$ x = Q y = (-4, 3, 0) + t\,(1, -2, 1), \qquad t \in \mathbb{Z} . $$
 Trên $\mathbb{Q}$, hệ có nghiệm với mọi $b$, vì $A$ có hạng $2$. Trên $\mathbb{Z}$, vế phải $b = (1, 0)$ không cho nghiệm nào, vì $2x_1 + 4x_2 + 6x_3$ là số chẵn.
 :::
 
-::: algorithm alg:pidm-solve (Nghiệm nguyên của một hệ phương trình tuyến tính)
+::: algorithm alg:pidm-solve (Nghiệm nguyên của một hệ phương trình tuyến tính) {lean="none: phương pháp cần dạng Smith của một ma trận nguyên như một tích với các ma trận khả nghịch, mà Mathlib không có"}
 Đầu vào: một ma trận nguyên $A$ cỡ $m \times n$ và $b \in \mathbb{Z}^m$. Đầu ra: “vô nghiệm”, hoặc $x_0$ và một cơ sở $q_{r+1}, \dots, q_n$ của tập nghiệm của $Ax = 0$, như trong @eq:pidm-solutions.
 
 1. tính $D = PAQ$ bằng @alg:snf-smith, cùng hạng $r$ của nó

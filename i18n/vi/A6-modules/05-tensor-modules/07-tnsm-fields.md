@@ -1,7 +1,7 @@
 ---
 title: Tích tensor của các trường
 source: content/A6-modules/05-tensor-modules/07-tnsm-fields.md
-source_hash: "248930d5"
+source_hash: "6bf1eae4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 @ex:tnsm-gaussian-mod-p và @prop:tnsm-cc có chung khuôn mẫu dưới đây.
 
-::: theorem thm:tnsm-fields (Tích tensor với một nghiệm được ghép thêm)
+::: theorem thm:tnsm-fields (Tích tensor với một nghiệm được ghép thêm) {lean="none: chứng minh cần một đẳng cấu từ tích tensor với một trường được ghép thêm một nghiệm lên một thương của một vành đa thức, một cách dựng dài mà Lean chưa có"}
 Cho $k \subseteq L$ là các trường, $f \in k[x]$ monic bậc $n \geq 1$, và $K = k[x]/(f)$. Giả sử $f = g_1^{e_1} \cdots g_r^{e_r}$ trong $L[x]$, với các $g_i$ đôi một phân biệt, monic và bất khả quy.
 
 1. Có một đẳng cấu $k$-đại số $K \otimes_k L \cong L[x]/(f)$ với $\bar x^j \otimes c \mapsto c\bar x^j$.
@@ -60,7 +60,7 @@ Các lũy thừa của $\varepsilon = u \otimes 1 - 1 \otimes u$ trong $K \otime
 
 Với các trường số, chỉ cần một phép phân tích trên $\mathbb{Q}$. Cho $C(f)$ và $C(g)$ là các ma trận đồng hành của $f$ và $g$ (@def:rcf-companion), có đa thức đặc trưng là $f$ và $g$ (@thm:rcf-cyclic-companion).
 
-::: lemma lem:tnsm-kronecker-sum (Một phần tử sinh cho $K \otimes L$)
+::: lemma lem:tnsm-kronecker-sum (Một phần tử sinh cho $K \otimes L$) {lean="none: chứng minh cần công thức nghiệm cho kết thức và một cách chọn làm cho một đa thức không có nhân tử bình phương, một lập luận dài mà Lean chưa có"}
 Cho $f, g \in \mathbb{Q}[x]$ monic và bất khả quy, có bậc $m$ và $n$, với các nghiệm phức $\alpha_1, \dots, \alpha_m$ và $\beta_1, \dots, \beta_n$. Cho $K = \mathbb{Q}[x]/(f)$, $L = \mathbb{Q}[y]/(g)$ và $s \in \mathbb{Q}$. Cho $h$ là đa thức đặc trưng của $C(f) \otimes I_n + s\, I_m \otimes C(g)$:
 $$ h(t) = \det\bigl(tI_{mn} - C(f) \otimes I_n - s\, I_m \otimes C(g)\bigr) = \prod_{i=1}^m \prod_{j=1}^n (t - \alpha_i - s\beta_j) . $$ {#eq:tnsm-kronecker-sum}
 Nếu $h$ không có nghiệm bội thì $\mathbb{Q}[t]/(h) \cong K \otimes_{\mathbb{Q}} L$ qua $t \mapsto \tau = \bar x \otimes 1 + s(1 \otimes \bar y)$. Điều này đúng với mọi $s$ trừ hữu hạn giá trị.
@@ -76,7 +76,7 @@ Các đa thức bất khả quy trên $\mathbb{Q}$ có các nghiệm phân biệ
 
 Vậy $K \otimes_{\mathbb{Q}} L \cong \prod_i \mathbb{Q}[t]/(h_i)$ với $h_i$ chạy qua các nhân tử monic bất khả quy của $h$ (@thm:rcrt-crt). Khi $f, g \in \mathbb{Z}[x]$ và $s \in \mathbb{Z}$, ta có $h \in \mathbb{Z}[t]$. Theo bổ đề Gauss (@thm:pring-gauss-lemma) ở dạng @prop:pring-irreducible-over-fraction-field, các nhân tử monic của nó trong $\mathbb{Q}[t]$ có hệ số nguyên. Vậy ta có thể tìm mỗi $h_i$ từ các nghiệm xấp xỉ rồi kiểm tra nó một cách chính xác.
 
-::: algorithm alg:tnsm-fields (Các nhân tử của một tích tensor của các trường số)
+::: algorithm alg:tnsm-fields (Các nhân tử của một tích tensor của các trường số) {lean="none: chứng minh rằng phương pháp đúng dựa vào tích tensor của các trường và bổ đề phần tử sinh của chương này, mà Lean chưa có"}
 Đầu vào: các đa thức monic bất khả quy $f, g \in \mathbb{Z}[x]$ bậc $m$ và $n$. Đầu ra: các nhân tử monic bất khả quy $h_1, \dots, h_r$ của $h$, với $\mathbb{Q}[x]/(f) \otimes_{\mathbb{Q}} \mathbb{Q}[y]/(g) \cong \prod_i \mathbb{Q}[t]/(h_i)$.
 
 1. với $s = 1, 2, 3, \dots$

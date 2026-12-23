@@ -1,7 +1,7 @@
 ---
 title: Đại số ngoài trên một vành
 source: content/A6-modules/08-tensor-algebras/03-talg-exterior.md
-source_hash: "39c118fe"
+source_hash: "bd24e7b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Vậy các hệ số của $x \wedge y$ trong $\Lambda^2(R^3)$ là các định 
 
 ## Tổng trực tiếp và ba chuỗi
 
-::: proposition prop:talg-exterior-sum (Đại số ngoài của một tổng trực tiếp)
+::: proposition prop:talg-exterior-sum (Đại số ngoài của một tổng trực tiếp) {lean="none: Mathlib không có phép tách đại số ngoài của một tổng trực tiếp thành các tích tensor của các lũy thừa ngoài"}
 Cho $M$ và $N$ tự do có hạng hữu hạn. Khi đó với mỗi $k$,
 $$ \Lambda^k(M \oplus N) \cong \bigoplus_{i + j = k} \Lambda^i(M) \otimes \Lambda^j(N) , $$
 với $(x_1 \wedge \dots \wedge x_i) \otimes (y_1 \wedge \dots \wedge y_j) \mapsto x_1 \wedge \dots \wedge x_i \wedge y_1 \wedge \dots \wedge y_j$.
@@ -68,7 +68,7 @@ Lấy một cơ sở $e_1, \dots, e_m$ của $M$ và một cơ sở $e_{m+1}, \d
 
 Kết quả này đúng với mọi môđun $M$ và $N$ [@bourbaki1989]. Một chuỗi lũy thừa ghi lại hạng của cả ba đại số (@fig:talg-hilbert).
 
-::: proposition prop:talg-hilbert-series (Chuỗi Hilbert)
+::: proposition prop:talg-hilbert-series (Chuỗi Hilbert) {lean="none: chứng minh cần hạng của các thành phần phân bậc và các đẳng thức chuỗi lũy thừa, một phép tính dài mà Lean chưa có"}
 Cho $M$ tự do có hạng $n$. Các chuỗi lũy thừa $\sum_k (\operatorname{rank} A^k)\, t^k$ với $A^k = T^k(M)$, $S^k(M)$ và $\Lambda^k(M)$ lần lượt là
 $$ \frac{1}{1 - nt} , \qquad \frac{1}{(1 - t)^n} , \qquad (1 + t)^n . $$ {#eq:talg-hilbert}
 :::

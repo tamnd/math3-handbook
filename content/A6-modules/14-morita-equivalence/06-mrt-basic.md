@@ -14,7 +14,7 @@ A left Artinian ring $R$ is a **basic ring** when, in a decomposition $R = Re_1 
 
 A division ring is basic, with $m = 1$. So is a product $D_1 \times \dots \times D_m$ of division rings: the unit $e_i$ of $D_i$ acts as $1$ on $Re_i = D_i$ and as $0$ on $Re_j$ for $j \neq i$. The ring $M_2(k)$ is not basic: $M_2(k)E_{11} \cong M_2(k)E_{22}$, as both are the column module $k^2$.
 
-::: theorem thm:mrt-basic (The basic ring of a Morita class)
+::: theorem thm:mrt-basic (The basic ring of a Morita class) {lean="none: the proof rests on the corollary on corner rings, which is not in Lean yet"}
 Let $R = Re_1 \oplus \dots \oplus Re_m$ be left Artinian with complete orthogonal primitive idempotents $e_i$. Choose $i_1, \dots, i_s$ such that each $Re_i$ is isomorphic to exactly one $Re_{i_j}$, and put $e = e_{i_1} + \dots + e_{i_s}$. Then
 
 1. $e$ is a full idempotent, and $R \sim eRe$;
@@ -41,7 +41,7 @@ We call $eRe$ the basic ring of $R$. @exr:mrt-basic-unique shows that it does no
 Three Morita classes and their basic rings. Left: $M_2(k) \times k$ has three principal indecomposable modules, two of them isomorphic, and its basic ring $k \times k$ has two vertices. Middle: $T_2(k)$ and $kA_2$ are basic, with two vertices and one arrow. Right: $M_3(k)$ is in the class of $k$, one vertex.
 :::
 
-::: algorithm alg:mrt-basic (The basic ring of a product of matrix rings)
+::: algorithm alg:mrt-basic (The basic ring of a product of matrix rings) {lean="none: the proof that the method is correct rests on the basic ring of a Morita class, which is not in Lean yet"}
 Input: a prime $p$ and sizes $n_1, \dots, n_r$. Output: the idempotent $e$ of @thm:mrt-basic for $R = M_{n_1}(\mathbb{F}_p) \times \dots \times M_{n_r}(\mathbb{F}_p)$, and the dimensions of $R$, $ReR$ and $eRe$.
 
 1. write $R$ as the block diagonal matrices of size $n_1 + \dots + n_r$, with the basis of the matrix units of the blocks
@@ -55,7 +55,7 @@ The function `BasicAlgebra` of `examples/A6/morita` does steps 3 to 5. Step 4 is
 
 ## Brauer equivalence is Morita equivalence
 
-::: proposition prop:mrt-brauer (Brauer and Morita equivalence)
+::: proposition prop:mrt-brauer (Brauer and Morita equivalence) {lean="none: the proof rests on the Morita theorem, which is not in Lean yet"}
 Central simple algebras $A$ and $B$ over a field $k$ are Brauer equivalent exactly when they are Morita equivalent over $k$.
 :::
 

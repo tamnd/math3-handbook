@@ -26,7 +26,7 @@ Fix a vertex $q$, and let $L_q$ be the matrix $L$ with the row and the column of
 The **critical group** of $G$ is $K(G) = \mathbb{Z}^{n-1} / L_q\mathbb{Z}^{n-1}$.
 :::
 
-::: theorem thm:pidm-critical-order (The order of the critical group)
+::: theorem thm:pidm-critical-order (The order of the critical group) {lean="none: the proof needs the matrix tree theorem, which Mathlib does not have"}
 Let $G$ be a connected graph with $n \geq 2$ vertices.
 
 1. $\mathbb{Z}^n / L\mathbb{Z}^n \cong \mathbb{Z} \oplus \mathbb{Z}^{n-1}/L_q\mathbb{Z}^{n-1}$ for each vertex $q$.
@@ -46,7 +46,7 @@ For the square with a diagonal of @ex:lap-square, with the edges $12$, $23$, $34
 $$ L_4 = \begin{pmatrix} 3 & -1 & -1 \\ -1 & 2 & -1 \\ -1 & -1 & 3 \end{pmatrix}, \qquad \det L_4 = 8 , $$
 and deleting the vertex $2$ gives a different matrix with determinant $8$ as well. The entries $-1$ of $L_4$ are units, so $\Delta_1 = 1$, and $\Delta_2 = 1$ too. Indeed the minor of the rows $1, 2$ and the columns $2, 3$ is $1 + 2 = 3$, and the minor of the rows $1, 2$ and the columns $1, 2$ is $5$. So $K(G) \cong \mathbb{Z}/8$. @exr:pidm-square-diagonal finds this by moves.
 
-::: algorithm alg:pidm-critical (The critical group of a graph)
+::: algorithm alg:pidm-critical (The critical group of a graph) {lean="none: the proof that the method is correct rests on the order of the critical group, which is not in Lean yet"}
 Input: a connected graph $G$ on the vertices $1, \dots, n$, by its list of edges. Output: the invariant factors $d_i > 1$ of $K(G)$ and its order.
 
 1. build $L = D - A$ from the edges, and delete the row and the column of the vertex $n$
@@ -67,7 +67,7 @@ return st.Invariant, order
 
 ## Cycles and complete graphs
 
-::: proposition prop:pidm-cycle (The critical group of a cycle)
+::: proposition prop:pidm-cycle (The critical group of a cycle) {lean="none: the proof needs the Smith form of the reduced Laplacian of the cycle, a long computation that is not in Lean yet"}
 For $n \geq 3$, $K(C_n) \cong \mathbb{Z}/n$.
 :::
 
@@ -75,7 +75,7 @@ For $n \geq 3$, $K(C_n) \cong \mathbb{Z}/n$.
 Delete the vertex $n$ of the cycle $1, 2, \dots, n$. The matrix $L_n$ is the $(n-1) \times (n-1)$ matrix with $2$ on the diagonal, $-1$ directly above and below it, and $0$ elsewhere, since the vertices $1, \dots, n - 1$ form a path. Delete its first row and its last column. What remains is upper triangular with $-1$ on the diagonal, so it has determinant $\pm 1$, and $\Delta_{n-2} = 1$. So $d_1 = \dots = d_{n-2} = 1$. Expanding along the last row shows that the determinant $t_m$ of this tridiagonal matrix of size $m$ satisfies $t_m = 2t_{m-1} - t_{m-2}$, with $t_1 = 2$ and $t_2 = 3$, so $t_m = m + 1$ and $\det L_n = n$. Hence $d_{n-1} = n$ and $K(C_n) \cong \mathbb{Z}/n$.
 :::
 
-::: proposition prop:pidm-complete (The critical group of a complete graph)
+::: proposition prop:pidm-complete (The critical group of a complete graph) {lean="none: the proof needs the Smith form of the reduced Laplacian of the complete graph, a long computation that is not in Lean yet"}
 For $n \geq 2$, $K(K_n) \cong (\mathbb{Z}/n)^{n-2}$.
 :::
 
@@ -93,7 +93,7 @@ Left: the complete graph $K_4$, with the vertex $4$ chosen as $q$. Middle: its r
 
 The group $K(G)$ has a model by chips. Keep the vertex $q$ as a sink, which never fires and collects chips. A configuration $c \geq 0$ on the other vertices is stable when $c_v < \deg v$ for every $v \neq q$, so that no vertex other than $q$ can fire. To stabilize $c$, fire vertices $v \neq q$ with $c_v \geq \deg v$ while there are any.
 
-::: proposition prop:pidm-stabilize (Stabilization stops)
+::: proposition prop:pidm-stabilize (Stabilization stops) {lean="none: the proof that chip firing stops needs a potential argument on the graph, a long argument that is not in Lean yet"}
 Let $G$ be connected. From every configuration $c \geq 0$, every run of firings of vertices $v \neq q$ with $c_v \geq \deg v$ stops after finitely many firings.
 :::
 
@@ -103,13 +103,13 @@ Suppose that a run goes on forever. The vertices other than $q$ hold at most the
 
 The stable configuration that a run ends at does not depend on the order of the firings, and neither does the number of times each vertex fires. This is the abelian property of Dhar [@dhar1990], and we do not prove it here.
 
-::: definition def:pidm-recurrent (Recurrent configuration)
+::: definition def:pidm-recurrent (Recurrent configuration) {lean="none: the definition rests on the fact that stabilization stops, which is not in Lean yet"}
 A stable configuration $c$ on the vertices $v \neq q$ is *recurrent* when the following test succeeds: add to each $c_v$ the number of edges from $v$ to $q$, and stabilize. The test succeeds when every vertex $v \neq q$ fires exactly once.
 :::
 
 This is the burning test of Dhar. The name comes from a fire that starts at $q$. A vertex burns when it has at least as many chips as it has edges that the fire has not yet reached. The configuration $c$ is recurrent when the fire reaches every vertex.
 
-::: theorem thm:pidm-recurrent-group (The recurrent configurations)
+::: theorem thm:pidm-recurrent-group (The recurrent configurations) {lean="none: the proof rests on recurrent configurations and on the order of the critical group, which are not in Lean yet"}
 Let $G$ be connected, with a sink $q$. Each coset of $L_q\mathbb{Z}^{n-1}$ in $\mathbb{Z}^{n-1}$ contains exactly one recurrent configuration. So the number of recurrent configurations is $|K(G)| = \det L_q$.
 :::
 

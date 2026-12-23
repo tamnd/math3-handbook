@@ -10,7 +10,7 @@ A left ideal $I$ is *nilpotent* when $I^m = 0$ for some $m$, where $I^m$ is the 
 
 The converse needs an idempotent inside each minimal left ideal.
 
-::: lemma lem:artw-brauer (Brauer's lemma)
+::: lemma lem:artw-brauer (Brauer's lemma) {lean="none: Brauer's lemma needs an annihilator and a minimality argument in several steps, a long argument that is not in Lean yet"}
 Let $L$ be a minimal left ideal of a ring $R$ with $L^2 \neq 0$. Then $L = Re$ for an idempotent $e \in L$.
 :::
 

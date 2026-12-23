@@ -1,7 +1,7 @@
 ---
 title: Môđun sinh xạ ảnh
 source: content/A6-modules/14-morita-equivalence/03-mrt-progenerators.md
-source_hash: "cbebc245"
+source_hash: "88b0171c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong @thm:mrt-matrix, môđun $S E_{11}$ của $S = M_n(R)$ đã làm nên mọ
 Một $R$-môđun trái $P$ là một **môđun sinh của phạm trù môđun**, ở đây là của $R\text{-Mod}$, khi $R$ đẳng cấu với một hạng tử trực tiếp của $P^n$ với một $n \geq 1$ nào đó. Khi đó ta gọi $P$ là một môđun sinh.
 :::
 
-::: lemma lem:mrt-generator (Môđun sinh và thương)
+::: lemma lem:mrt-generator (Môđun sinh và thương) {lean="none: ba dạng của một môđun sinh cần các tổng trực tiếp của các bản sao của một môđun và một phép nâng phần tử đơn vị, một lập luận dài mà Lean chưa có"}
 Với một $R$-môđun trái $P$, các điều sau tương đương.
 
 1. $P$ là một môđun sinh.
