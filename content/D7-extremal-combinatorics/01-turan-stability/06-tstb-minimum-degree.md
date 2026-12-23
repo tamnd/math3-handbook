@@ -63,12 +63,12 @@ The right side grows with $k$, and $k \le r - 2$. So $\delta \le \left( 1 - \fra
 For the graph of @ex:tstb-join with $r = 3$ and $a = 1$ the configuration of the proof is the whole graph without two vertices: $v = c_1$, $w_1 = c_3$, $w_2 = c_4$, $S = \{c_2, z_1\}$ and $T = \{c_5, z_1\}$. Here $k = 1 = r - 2$ and $\lvert W \rvert = 6$. The bound @eq:tstb-brandt is $\delta \le \frac{5}{8} \cdot 8 = 5$, with equality.
 
 ::: pitfall pit:tstb-mean-degree (The mean degree is not enough)
-The condition is on the smallest degree and not on the mean. Take the 5-cycle with $n - 5$ further vertices, and make the graph as dense as possible without a triangle. By @prop:tstb-nonbipartite it can have about $\frac{(n-1)^2}{4}$ edges, so the mean degree is close to $\frac{n}{2}$. It is still not bipartite. One vertex of degree 2 is responsible.
+The condition is on the smallest degree and not on the mean. Let $n \ge 5$, and take $K_{p,q}$ with $p = \lfloor \frac{n-1}{2} \rfloor$ and $q = \lceil \frac{n-1}{2} \rceil$. Delete one edge $xy$, and join a new vertex $w$ to $x$ and $y$, as in @sec:tstb-opening. This graph has no triangle and $\lfloor \frac{(n-1)^2}{4} \rfloor + 1$ edges, so its mean degree is close to $\frac{n}{2}$ for large $n$. But it has a 5-cycle, so it is not bipartite. The vertex $w$ of degree 2 is responsible.
 :::
 
 ## The theorem and stability
 
-The theorem gives a second way to stability. Let $G$ have no $K_{r+1}$ and $t_r(n) - \delta n^2$ edges with a small $\delta$. We delete vertices of small degree one after the other. It is possible to show that few vertices are deleted, and that the rest satisfies the condition of @thm:tstb-aes, so the rest is exactly $r$-partite. To clean up a graph first and to use an exact theorem then is a common pattern in extremal graph theory.
+The theorem gives a second way to stability. Let $G$ have no $K_{r+1}$ and $t_r(n) - \delta n^2$ edges with a small $\delta$. We delete vertices of small degree one after the other. It is possible to show that few vertices are deleted, and that the rest satisfies the condition of @thm:tstb-aes, so the rest is exactly $r$-partite. We do not write out this step. To clean up a graph first and to use an exact theorem then is a common pattern in extremal graph theory.
 
 ::: check chk:tstb-minimum-degree
 1. A graph with 20 vertices has no $K_5$, and all its degrees are at least 15. Show that it is 4-partite.

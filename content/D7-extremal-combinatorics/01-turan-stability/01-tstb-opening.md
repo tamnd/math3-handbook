@@ -42,7 +42,7 @@ With 18 edges the first bound is 7 and the second is $18 - 12.96 = 5.04$. The se
 Graphs with 10 vertices, $m$ edges and no triangle. The dots show the largest number $D$ of deletions that such a graph needs to become bipartite, found by a search over all 12172 graphs without a triangle up to isomorphism. The line is the bound $25 - m$ of @thm:tstb-furedi, and the curve is the bound $\min(m/2,\, m - m^2/25)$ of @thm:tstb-efps. Three graphs are marked: (A) the blow-up of the pentagon with $m = 20$ and $D = 4$, (B) the graph with $m = 21$ and $D = 1$ that is built above, and (C) $K_{5,5}$ with $m = 25$ and $D = 0$.
 :::
 
-One more fact should be clear before the proofs start. Mantel's theorem does not control graphs with few edges at all: a graph with no triangle and with $m$ much smaller than $n^2$ can have a large chromatic number (@cor:vcol-triangle-free). So each theorem below needs a condition that the graph is dense: either the number of edges or the smallest degree is large.
+One more fact should be clear before the proofs start. Mantel's theorem does not control graphs with few edges at all: a graph with no triangle and with $m$ much smaller than $n^2$ can have a large chromatic number (@cor:vcol-triangle-free). So a theorem that makes such a graph bipartite, or nearly bipartite, needs a dense graph: either the number of edges or the smallest degree must be large.
 
 ::: check chk:tstb-opening
 1. Which graphs on 6 vertices with no triangle have 9 edges, and which have 8?

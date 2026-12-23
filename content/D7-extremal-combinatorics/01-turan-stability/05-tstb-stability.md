@@ -105,7 +105,7 @@ From $\left( \frac{2m}{n} - \frac{n}{2} \right)^2 \ge 0$ we get $\frac{4m^2}{n^2
 For $K_{5,5}$ with one more edge, $m = 26$ and $D = 1$. The lemma gives at least $\frac{10}{6}(26 + 1 - 25) = 3.33\ldots$ triangles, so at least 4, and the truth is 5. For the blow-up of the pentagon $m = 20$ and $D = 4$. The bound is $\frac{10}{6}(24 - 25) < 0$, as it must be for a graph with no triangle.
 :::
 
-In a graph with no triangle the lemma says $D \le \frac{n^2}{4} - m$. This is the theorem of Füredi for $r = 2$ and even $n$.
+In a graph with no triangle the lemma says $D \le \frac{n^2}{4} - m$. As $D$ and $m$ are whole numbers, $D \le \lfloor \frac{n^2}{4} \rfloor - m$. This is the theorem of Füredi for $r = 2$.
 
 ::: check chk:tstb-stability
 1. Find the distance from $K_{1,3}$ to $T_2(4)$.

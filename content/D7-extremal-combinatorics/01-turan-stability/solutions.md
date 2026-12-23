@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:tstb-bipartite-distance
 1. $\min \left( 30, 60 - \frac{4 \cdot 3600}{400} \right) = \min(30, 24) = 24$. The conjecture says $\frac{400}{25} = 16$.
 2. Let the pentagon be $0, 1, 2, 3, 4$, and let 5 be adjacent to 0. There are $m = 6$ edges, and the degrees of $0, \dots, 5$ are $3, 2, 2, 2, 2, 1$. With $e(R_v) = 6 - \sum_{u \in N(v)} d(u)$ we get $1, 1, 2, 2, 1, 3$. The mean is $\frac{10}{6}$, and the bound of the theorem is $6 - \frac{4 \cdot 36}{36} = 2$.
-3. The difference is $\frac{n^2}{4} - 2m + \frac{4m^2}{n^2} = \left( \frac{n}{2} - \frac{2m}{n} \right)^2 \ge 0$. The two numbers are equal only for $m = \frac{n^2}{4}$. So for $r = 2$ @thm:tstb-efps is at least as good as @thm:tstb-furedi, except for the floor in $t_2(n)$.
+3. The difference is $\frac{n^2}{4} - 2m + \frac{4m^2}{n^2} = \left( \frac{n}{2} - \frac{2m}{n} \right)^2 \ge 0$. The two numbers are equal only for $m = \frac{n^2}{4}$. So for $r = 2$ @thm:tstb-efps is at least as good as @thm:tstb-furedi, if we round both bounds down to whole numbers.
 :::
 
 ::: answer chk:tstb-computing
@@ -129,7 +129,7 @@ Call `Table(n)`, or go through the graphs of `TriangleFree(n)` and take the larg
 | 8 | 2 | 10 to 12 | 2 |
 | 9 | 2 | 10 to 16 | 3 |
 
-The conjecture is true for all these $n$. For $n = 9$ it allows $\frac{81}{25} = 3.24$, but no graph needs 3 deletions. For the other $n$ the whole part of $\frac{n^2}{25}$ is reached. The largest $m$ with a positive value is always $\lfloor \frac{(n-1)^2}{4} \rfloor + 1$, as @prop:tstb-nonbipartite says.
+The conjecture is true for all these $n$. For $n = 9$ it allows $\frac{81}{25} = 3.24$, but no graph needs 3 deletions. For the other $n$ the whole part of $\frac{n^2}{25}$ is reached. The largest $m$ with a positive value is, for $n \ge 5$, $\lfloor \frac{(n-1)^2}{4} \rfloor + 1$, as @prop:tstb-nonbipartite says.
 :::
 
 ::: solution exr:tstb-lean-five
@@ -177,7 +177,7 @@ The terms of degree 1 cancel, because the numbers $\lvert A_i \rvert$, the numbe
 $$ \frac{n^{r+1}}{(r+1)!} \prod_{j=1}^{r} \left( 1 - \frac{j}{x} \right) . $$
 For $j < r$ the factor is at least $1 - \frac{j}{r} = \frac{r - j}{r}$. For $j = r$ it is $1 - r \left( \frac{1}{r} - \frac{2}{n^2} \right) = \frac{2r}{n^2}$. The product is at least $\frac{(r-1)!}{r^{r-1}} \cdot \frac{2r}{n^2}$. So
 $$ k_{r+1}(G) \ge \frac{n^{r+1}}{(r+1)!} \cdot \frac{(r-1)!}{r^{r-1}} \cdot \frac{2r}{n^2} = \frac{2}{r + 1} \left( \frac{n}{r} \right)^{r-1} . $$
-For $r = 2$ this is $\frac{2}{3} \cdot \frac{n}{2} = \frac{n}{3}$ triangles. The theorem of Rademacher gives the best number $\frac{n}{2}$.
+For $r = 2$ this is $\frac{2}{3} \cdot \frac{n}{2} = \frac{n}{3}$ triangles. The theorem of Rademacher gives the best number $\frac{n}{2}$. For each $r$ and all large $n$ that $r$ divides, the graph of part 1 has the smallest number of $K_{r+1}$ [@lovaszsimonovits1983]. We do not prove this here.
 :::
 
 ::: solution exr:tstb-pentagon-map

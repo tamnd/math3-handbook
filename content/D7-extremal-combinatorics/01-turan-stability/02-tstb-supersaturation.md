@@ -53,9 +53,9 @@ $$ P = \sum_C a(C)^2 - \sum_C a(C) . $$
 Each $A$ contains $s$ of the sets $C$, so $\sum_C a(C) = s k_s$. By the inequality of Cauchy and Schwarz (@thm:cauchy-schwarz) $\sum_C a(C)^2 \ge (s k_s)^2 / k_{s-1}$. This gives
 $$ P \ge \frac{s^2 k_s^2}{k_{s-1}} - s k_s . $$
 
-For the upper bound fix $A$. A partner $B$ has one vertex $w$ outside $A$, and $w$ is adjacent to all vertices of $A$ except possibly one. If $w$ is adjacent to all of $A$, it gives $s$ partners. If it is adjacent to all but one, it gives one partner. Let $e(A)$ be the number of vertices adjacent to all of $A$. The other $n - s - e(A)$ vertices give at most one partner each, so $A$ has at most
-$$ s\, e(A) + n - s - e(A) = (s - 1)\, e(A) + n - s $$
-partners. Each complete subgraph on $s + 1$ vertices contains $s + 1$ sets $A$, so $\sum_A e(A) = (s + 1) k_{s+1}$. We get
+For the upper bound fix $A$. A partner $B$ has one vertex $w$ outside $A$, and $w$ is adjacent to all vertices of $A$ except possibly one. If $w$ is adjacent to all of $A$, it gives $s$ partners. If it is adjacent to all but one, it gives one partner. Let $c(A)$ be the number of vertices adjacent to all of $A$. The other $n - s - c(A)$ vertices give at most one partner each, so $A$ has at most
+$$ s\, c(A) + n - s - c(A) = (s - 1)\, c(A) + n - s $$
+partners. Each complete subgraph on $s + 1$ vertices contains $s + 1$ sets $A$, so $\sum_A c(A) = (s + 1) k_{s+1}$. We get
 $$ P \le (s - 1)(s + 1) k_{s+1} + (n - s) k_s . $$
 The two bounds for $P$ together give $(s^2 - 1) k_{s+1} \ge s^2 k_s^2 / k_{s-1} - n k_s$. We divide by $(s^2 - 1) k_s$.
 :::
@@ -85,7 +85,7 @@ $$ \frac{k_{s+1}}{k_s} \ge \frac{n}{s^2 - 1} \left( \frac{s(x - s + 1)}{x} - 1 \
 This is @eq:tstb-ratio for $s + 1$. The product of the ratios for $s = 2, \dots, r + 1$ and of $k_1 = n = \frac{n}{x} \cdot x$ is the bound.
 :::
 
-Let $r \ge 1$ and $\varepsilon > 0$ be fixed, and let $G$ have at least $(1 - \frac{1}{r} + \varepsilon) \frac{n^2}{2}$ edges. Then $1/x \le 1/r - \varepsilon$, so $x$ exceeds $r$ by an amount that depends only on $r$ and $\varepsilon$. By the corollary $G$ has at least $c\, n^{r+1}$ complete subgraphs on $r + 1$ vertices, with a number $c > 0$ that depends only on $r$ and $\varepsilon$. This is the largest possible order, since $n$ vertices have only $\binom{n}{r+1}$ subsets of $r + 1$ vertices. The effect has the name **supersaturation of cliques**: above the number of Turán there is not only one $K_{r+1}$, but a positive share of all possible ones. Chapter 2 proves the same for every forbidden graph.
+Let $r \ge 1$ and $\varepsilon > 0$ be fixed, and let $G$ have at least $(1 - \frac{1}{r} + \varepsilon) \frac{n^2}{2}$ edges. Then $1/x \le 1/r - \varepsilon$, so $x$ exceeds $r$ by at least an amount that depends only on $r$ and $\varepsilon$. By the corollary $G$ has at least $c\, n^{r+1}$ complete subgraphs on $r + 1$ vertices, with a number $c > 0$ that depends only on $r$ and $\varepsilon$. This is the largest possible order, since $n$ vertices have only $\binom{n}{r+1}$ subsets of $r + 1$ vertices. The effect has the name **supersaturation of cliques**: above the number of Turán there is not only one $K_{r+1}$, but a positive share of all possible ones. Chapter 2 proves the same for every forbidden graph.
 
 ::: pitfall pit:tstb-one-more (One edge and a positive share)
 Supersaturation with $c\, n^{r+1}$ copies needs $\varepsilon n^2/2$ more edges than the bound, not one. One more edge gives $\lfloor n/2 \rfloor$ triangles and not $c\, n^3$. The graph of @fig:tstb-rademacher shows that no better bound holds with one more edge.

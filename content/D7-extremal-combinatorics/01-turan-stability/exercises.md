@@ -26,7 +26,7 @@ Use @thm:tstb-efps to prove the conjecture of @rem:tstb-conjecture for graphs wi
 Let $n \ge 3$ and $0 \le q \le \lceil n/2 \rceil - 1$.
 
 1. Find a graph with $n$ vertices, $\lfloor n^2/4 \rfloor + q$ edges and exactly $q \lfloor n/2 \rfloor$ triangles. Conclude that the bound of @thm:tstb-rademacher is met for each $n \ge 3$.
-2. Let $n$ be odd. Add one edge to the smaller part of $T_2(n)$. How many triangles does this graph have?
+2. Let $n \ge 5$ be odd. Add one edge to the smaller part of $T_2(n)$. How many triangles does this graph have?
 3. For larger $q$ fewer triangles are possible. Find a graph with 6 vertices, $9 + 3$ edges and fewer than $3 \cdot 3$ triangles.
 :::
 
@@ -127,5 +127,5 @@ Let $G$ have $n$ vertices and $m > \frac{n^2}{4}$ edges. By @thm:tur-mantel it h
 - Tell a friend what stability means with $K_{5,5}$ as the example. Which graphs on 10 vertices with no triangle are close to it, and which one with 20 edges is not?
 - The proof of Rademacher deletes a vertex, the inequality of Moon and Moser counts pairs, and the theorem of Füredi builds parts. For which questions is each of these methods the best one?
 - Is the edit distance a good way to say that two graphs are similar? Find two graphs that look similar to you and have a large distance.
-- *Teach it.* Explain the proof of @thm:tstb-furedi at a blackboard with the blow-up of the pentagon. Draw the parts, and show at which vertex the inequality @eq:tstb-greedy is strict.
+- *Teach it.* Explain the proof of @thm:tstb-furedi at a blackboard with the blow-up of the pentagon. Draw the parts, and show that the inequality @eq:tstb-greedy is an equality at every vertex. The theorem allows 5 deletions, and the construction makes 4. Where does the proof lose one?
 - Project: Look for triangle-free graphs with 11 or 12 vertices that need many deletions. Start from the blow-up of the pentagon with parts of unequal size, or change a graph by small steps and keep the good changes. Compare your best numbers with $\frac{n^2}{25}$ and with the bound of @thm:tstb-efps.

@@ -2,7 +2,7 @@
 no triangle needs to become bipartite, with the bounds 25 - m and min(m/2, m - m^2/25).
 
 The values D(m) are the result of the search over all 12172 graphs without a triangle on 10 vertices; the function
-Landscape in examples/D7/stability does this search. The program checks that every value satisfies both bounds, and
+Table in examples/D7/stability does this search. The program checks that every value satisfies both bounds, and
 it computes the number of deletions for the three marked graphs: the blow-up of the pentagon, the graph made from
 K_{4,5} and K_{5,5}.
 """
@@ -47,7 +47,7 @@ ALT = ("A plot with the number m of edges from 0 to 25 across and the number of 
 
 @figure("d7-tstb-landscape", size=(FULL, 2.7), aspect="auto", alt=ALT)
 def landscape(c):
-    c.axes(0, 25, 0, 10, xlabel="m", ylabel="D", xticks=[5, 10, 15, 20, 25], yticks=[2, 4, 6, 8, 10])
+    c.axes(0, 26.5, 0, 10, xlabel="m", ylabel="D", xticks=[5, 10, 15, 20, 25], yticks=[2, 4, 6, 8, 10])
     c.path([(15, 10), (25, 0)], color="series2", width=style.CURVE, dash="dashed")
     c.curve([(12.5 * k / 100, efps(12.5 * k / 100)) for k in range(101)]
             + [(12.5 + 12.5 * k / 100, efps(12.5 + 12.5 * k / 100)) for k in range(1, 101)], color="series1")

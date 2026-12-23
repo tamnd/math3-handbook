@@ -2,7 +2,7 @@
 title: Larger degrees with r parts
 ---
 
-Zykov symmetrization proves the theorem of Turán by changing a graph step by step (@sec:tur-more-proofs). There is a second way to pass from a graph with no $K_{r+1}$ to an $r$-partite graph. Erdős found it, and it takes one pass over the vertices. It keeps the vertex set, and no degree becomes smaller. All results of this chapter below the number of Turán come from it or from a relative of it.
+Zykov symmetrization proves the theorem of Turán by changing a graph step by step (@sec:tur-more-proofs). There is a second way to pass from a graph with no $K_{r+1}$ to an $r$-partite graph. Erdős found it, and it takes one pass over the vertices. It keeps the vertex set, and no degree becomes smaller. @thm:tstb-furedi and @thm:tstb-stability come from it.
 
 Let $G$ and $H$ be graphs on the same vertex set $V$. We say that $H$ majorizes $G$ in degree, and we speak of **degree majorization**, if $d_H(v) \ge d_G(v)$ for each $v \in V$. The condition compares the degree of each vertex in the two graphs. It says nothing on whether an edge of $G$ is an edge of $H$.
 
