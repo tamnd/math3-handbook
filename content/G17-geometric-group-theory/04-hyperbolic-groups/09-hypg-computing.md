@@ -80,7 +80,7 @@ The time grows like the fourth power of the number of points. Some values:
 | the balls $B(1)$ and $B(2)$ in the octagon group | $9$, $65$ | $0$, $0$ |
 | the ball $B(3)$ in the octagon group | $457$ | $2$ |
 
-The octagon group is $\Gamma$ of @thm:qiso-octagon with the eight side pairings $t_k$ as generators. For the grids the constant grows with the diameter, as it must by @ex:hypg-lattice. A finite part of a group gives only a lower bound for the $\eta$ of the whole group. The relators have $8$ letters, so $B(2)$ still looks like a tree, and $B(3)$ does not.
+The octagon group is $\Gamma$ of @thm:qiso-octagon with the eight side pairings $t_k$ as generators. For the grids the constant grows with the diameter, as it must by @ex:hypg-lattice. A finite part of a group gives only a lower bound for the $\eta$ of the whole group. The relators have $8$ letters, so $B(2)$ still has the distances of a tree, and $B(3)$ does not.
 
 ::: check chk:hypg-computing
 1. How many sets of four points does the program check for the $65$ points of $B(2)$?

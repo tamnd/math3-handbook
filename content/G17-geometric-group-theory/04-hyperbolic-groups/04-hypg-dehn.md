@@ -85,7 +85,7 @@ A term is positive only for $e(f) = 7$, with the value $4$, and for $e(f) = 6$ a
 :::
 
 ::: figure fig:hypg-dehn {fig=g17-hypg-dehn width=1.0}
-A closed path in the graph of the octagon tiling. It bounds three octagons. Each of the two outer ones has $7$ of its $8$ edges on the path. If the eighth edge replaces these $7$, then the path moves across the octagon.
+(a) A closed path in the graph of the octagon tiling. It bounds three octagons, and each of the two outer ones has $7$ of its $8$ edges on the path. (b) The eighth edge of the right octagon replaces these $7$, so the path moves across the octagon.
 :::
 
 The same count works for each genus $g \geq 2$ and gives a run of at least $4g - 2$ of the $4g$ letters. For genus $1$ it must fail, as $\mathbb{Z}^2$ is not hyperbolic. In a large rectangle no square has more than two of its four edges on the boundary.
