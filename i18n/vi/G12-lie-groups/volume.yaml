@@ -16,10 +16,10 @@ chapters:
   - 07-peter-weyl-theorem
   - 08-maximal-tori
   - 09-weyl-formulas
-  - 10-classification
+  - 10-compact-classification
   - 11-noncompact-groups
   - 12-lattices
 source: content/G12-lie-groups/volume.yaml
-source_hash: "6de4688b"
+source_hash: "9b21ddee"
 translator: agent
 reviewed_by: ""
