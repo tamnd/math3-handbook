@@ -51,7 +51,7 @@ Phản ví dụ: một ma trận băng không chọn trụ chỉ có phần tử
 
 Với một ma trận có mẫu phần tử khác không đối xứng, chẳng hạn một ma trận xác định dương, phần lấp đầy được thấy rõ nhất trên một đồ thị. Đồ thị $G(A)$ có các đỉnh $1, \dots, n$ và một cạnh $\{i, j\}$ mỗi khi $i \ne j$ và $a_{ij} \ne 0$.
 
-::: proposition prop:dls-graph-elimination (Phép khử trên đồ thị) {lean="none: phát biểu dùng giả thiết không có số nào triệt tiêu chính xác, mà đây không phải là một tính chất của riêng ma trận"}
+::: proposition prop:dls-graph-elimination (Phép khử trên đồ thị) {lean="none: phát biểu dùng giả thiết không có số nào triệt tiêu chính xác, vốn không phải là một tính chất của riêng ma trận"}
 Cho $A$ có mẫu đối xứng, và khử ẩn $k$ trước. Trừ khi các số triệt tiêu chính xác, đồ thị của khối còn lại thu được từ $G(A)$ bằng cách xóa đỉnh $k$ và nối mọi cặp đỉnh kề của $k$ bằng một cạnh. Các cạnh mới là phần lấp đầy của bước đó.
 :::
 

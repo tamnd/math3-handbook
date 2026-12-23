@@ -39,7 +39,7 @@ Nếu $M \approx N$ thì $D_j(M) = D_j(N)$ với mọi $j$.
 Chỉ cần kiểm tra một phép biến đổi hàng; với cột cũng vậy. Một phép đổi chỗ hay một nhân tử hằng thay đổi mỗi định thức con cấp $j \times j$ nhiều nhất bởi một nhân tử hằng. Cho $N$ có được từ $M$ bằng cách cộng $q$ lần hàng $s$ vào hàng $t$. Một định thức con cấp $j \times j$ của $N$ không dùng hàng $t$, hoặc dùng cả hai hàng $s$ và $t$, bằng định thức con tương ứng của $M$. Một định thức con dùng hàng $t$ nhưng không dùng hàng $s$ bằng định thức con của $M$ cộng $q$ lần một định thức con của $M$, theo quy tắc cho một tổng trong một hàng (A1, @thm:det-unique). Trong mọi trường hợp định thức con của $N$ là một tổ hợp các định thức con của $M$ trên $F[x]$, nên $D_j(M)$ chia hết $D_j(N)$. Phép ngược cho chiều ngược lại, và cả hai đều chuẩn hóa.
 :::
 
-::: theorem thm:rcf-smith-form (Dạng Smith) {lean="none: Mathlib có dạng chuẩn Smith của một môđun con trên một miền ideal chính, nhưng không có dạng Smith của một ma trận trên F[x] với các phần tử từ các định thức con"}
+::: theorem thm:rcf-smith-form (Dạng Smith) {lean="none: Mathlib có dạng chuẩn Smith của một môđun con trên một miền iđêan chính, nhưng không có dạng Smith của một ma trận trên F[x] với các phần tử tính từ các định thức con"}
 Mọi ma trận $M$ trên $F[x]$ tương đương với đúng một ma trận ở dạng Smith. Các phần tử trên đường chéo của nó là
 $$ d_1 = D_1(M), \qquad d_j = \frac{D_j(M)}{D_{j-1}(M)} \quad (j = 2, \dots, r), $$
 trong đó $r$ là $j$ lớn nhất với $D_j(M) \neq 0$.

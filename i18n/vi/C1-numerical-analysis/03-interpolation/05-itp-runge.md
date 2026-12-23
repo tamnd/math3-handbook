@@ -94,7 +94,7 @@ return x
 
 Các trọng số cũng cho một chứng minh rằng $\Lambda_n$ chỉ tăng như $\log n$.
 
-::: proposition prop:itp-chebyshev-log (Một cận lôgarit) {lean="none: chứng minh cần một cận của một tổng các côtang bằng một lôgarit, và nó dài"}
+::: proposition prop:itp-chebyshev-log (Một cận lôgarit) {lean="none: chứng minh cần chặn một tổng các côtang bởi một lôgarit, và nó dài"}
 Với các điểm Chebyshev bậc $n \ge 1$, $\Lambda_n \le 2 \log n + 2 + 2\pi$.
 :::
 

@@ -31,7 +31,7 @@ $$ S^{-1} N S = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 0 
 Cơ sở xích của @ex:jor-chains. Mỗi mũi tên là một bước của $N = A - 2I$. Xích của $e_1$ có độ dài $3$ và xích của $e_4$ có độ dài $1$. Cả hai xích đều kết thúc trong $\ker N$, và các mũi tên cuối cùng đi tới $0$.
 :::
 
-::: lemma lem:jor-chain-independent (Một xích là độc lập) {lean="none: thư viện này chỉ chứng minh nó bên trong định lý về cơ sở xích, và chưa phát biểu nó riêng"}
+::: lemma lem:jor-chain-independent (Một xích là độc lập) {lean="none: thư viện này chỉ chứng minh kết quả này bên trong định lý về cơ sở xích, và chưa phát biểu riêng kết quả này"}
 Các vectơ của một xích độc lập tuyến tính.
 :::
 
@@ -59,7 +59,7 @@ $$ \sum_{i=1}^{s} \sum_{j=0}^{k_i} a_{ij} N^j u_i + \sum_{l=1}^{t} c_l z_l = 0. 
 
 Chứng minh này là một thuật toán, nhưng có một cách nhanh hơn để biết độ dài của các xích, mà không cần cơ sở nào. Hãy viết các xích thành các cột điểm, cạnh nhau, xích dài nhất trước. Đặt vectơ đầu tiên của mỗi xích, tức vectơ riêng, ở hàng trên cùng. Khi đó $N$ dời mỗi điểm lên một hàng, và đưa các điểm của hàng trên cùng về $0$.
 
-::: definition def:jor-dot-diagram (Biểu đồ điểm) {lean="none: biểu đồ điểm là một hình vẽ của độ dài các xích, và thư viện này cho các độ dài đó như các số, không như một biểu đồ"}
+::: definition def:jor-dot-diagram (Biểu đồ điểm) {lean="none: biểu đồ điểm là một hình vẽ độ dài các xích, và thư viện này cho các độ dài đó dưới dạng số, không dưới dạng biểu đồ"}
 Giả sử $N$ có một cơ sở xích với các xích độ dài $k_1 \geq k_2 \geq \dots \geq k_s$. **Biểu đồ điểm** của cơ sở xích này có $s$ cột điểm, thẳng hàng ở phía trên, với $k_i$ điểm ở cột $i$.
 :::
 

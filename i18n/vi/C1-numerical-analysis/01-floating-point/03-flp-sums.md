@@ -76,7 +76,7 @@ return SumPairwise(x[:m]) + SumPairwise(x[m:])
 
 Sai số làm tròn của một phép cộng có thể được tính chính xác. Một thuật toán của W. Kahan dùng điều này [@kahan1965].
 
-::: lemma lem:flp-two-sum (Sai số của một tổng thuộc hệ) {lean="none: thư viện này chưa có phép làm tròn đến số gần nhất trong một hệ cơ số 2, và riêng mô hình chuẩn không cho phát biểu này"}
+::: lemma lem:flp-two-sum (Sai số của một tổng thuộc hệ) {lean="none: thư viện này chưa có phép làm tròn đến số gần nhất trong một hệ cơ số 2, và riêng mô hình chuẩn không suy ra được phát biểu này"}
 Cho $a$ và $b$ là các số của một hệ $F$ với $\beta = 2$, và giả sử $\operatorname{fl}(a + b)$ không bị tràn. Khi đó sai số $e = a + b - \operatorname{fl}(a + b)$ thuộc $F$, và $\lvert e \rvert \le \min(\lvert a \rvert, \lvert b \rvert)$.
 :::
 

@@ -26,7 +26,7 @@ for step := 0; step < q; step++ { // y = orth(a a^T y)
 }
 ```
 
-::: proposition prop:nla-range-exact (Hạng chính xác) {lean="none: phát biểu dùng một ma trận ngẫu nhiên có các phần tử chuẩn tắc độc lập, và Mathlib không có định lý về hạng của một ma trận như vậy"}
+::: proposition prop:nla-range-exact (Hạng chính xác) {lean="none: phát biểu dùng một ma trận ngẫu nhiên có các phần tử độc lập với phân phối chuẩn tắc, và Mathlib không có định lý về hạng của một ma trận như vậy"}
 Nếu $A$ có hạng $k$ và $\Omega$ có cỡ $n \times k$ với các phần tử độc lập có phân phối chuẩn tắc, thì với xác suất 1, không gian cột của $A \Omega$ là không gian cột của $A$, và $Q Q^{\mathsf T} A = A$.
 :::
 

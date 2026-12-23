@@ -45,7 +45,7 @@ $$ b(u, v) = \tfrac{1}{2} \big( q(u + v) - q(u) - q(v) \big) . $$ {#eq:wedge-pol
 
 Với $k = 2$, cả hai loại lũy thừa đều là thương của $V \otimes V$, và nếu $1 + 1 \ne 0$ thì chúng tách nó làm hai. Cho $\tau$ là phép đổi chỗ $u \otimes v \mapsto v \otimes u$ của @exr:tp-sym-alt, và cho $\mathrm{Sym}$ và $\mathrm{Alt}$ là các tensor với $\tau t = t$ và $\tau t = -t$.
 
-::: proposition prop:wedge-tensor-square (Bình phương tensor tách làm hai) {lean="none: Mathlib không có sự tách bình phương tensor thành phần đối xứng và phần phản đối xứng"}
+::: proposition prop:wedge-tensor-square (Bình phương tensor tách làm hai) {lean="none: Mathlib không có sự tách bình phương tensor thành phần đối xứng và phần thay phiên"}
 Nếu $1 + 1 \ne 0$ trong $F$ thì $V \otimes V = \mathrm{Sym} \oplus \mathrm{Alt}$. Ánh xạ thương $V \otimes V \to \Lambda^2 V$ biến $\mathrm{Alt}$ một cách đẳng cấu lên $\Lambda^2 V$ và có hạt nhân $\mathrm{Sym}$, còn ánh xạ thương $V \otimes V \to S^2 V$ biến $\mathrm{Sym}$ một cách đẳng cấu lên $S^2 V$ và có hạt nhân $\mathrm{Alt}$. Về số chiều, $n^2 = \binom{n + 1}{2} + \binom{n}{2}$.
 :::
 

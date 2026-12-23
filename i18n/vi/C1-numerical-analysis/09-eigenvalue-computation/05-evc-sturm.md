@@ -25,7 +25,7 @@ Hệ thức truy hồi đến từ việc khai triển $\det(T_i - xI)$ theo hà
 $$ d_1 = a_1 - x , \qquad d_i = a_i - x - \frac{b_{i - 1}^{2}}{d_{i - 1}} . $$
 Dãy đổi dấu từ $q_{i - 1}$ sang $q_i$ đúng khi $d_i < 0$, nên $\nu(x)$ là số phần tử trụ âm.
 
-::: theorem thm:evc-sturm-count (Số đếm Sturm) {lean="none: chứng minh cần định lý xen kẽ Cauchy cho các ma trận con chính đầu, mà Mathlib không có"}
+::: theorem thm:evc-sturm-count (Số đếm Sturm) {lean="none: chứng minh cần định lý xen kẽ Cauchy cho các ma trận con chính góc, mà Mathlib không có"}
 Cho $T$ là ma trận ba đường chéo đối xứng thực, và cho $x$ là một số thực với $q_i(x) \ne 0$ với $i = 1, \dots, n$. Khi đó $\nu(x)$ là số trị riêng của $T$ nhỏ hơn $x$.
 :::
 
