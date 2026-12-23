@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.15pt" height="186.32pt" viewBox="0 0 369.15 186.32">
 <!-- figure n12-qfrm-fem from figs/N12/n12-qfrm-fem.py, function fem; fig:qfrm-fem -->
-<metadata id="m3-figure">{"name": "n12-qfrm-fem", "source": "figs/N12/n12-qfrm-fem.py", "function": "fem", "labels": ["fig:qfrm-fem"], "sha256": "39011511e72d0fa26ecf8accd3032885409831bb95dbf85a68df85c208c9a9e3", "alt": "Two panels. (a) The L-shape cut into small squares of side 1/4, each split by a diagonal from lower left to upper right, with dots at the 33 mesh points inside. (b) Log-log axes, mesh width from 1/128 to 1/8 across and error from 0.001 to 1 up. The square's errors fall on a straight line of slope 2. The L-shape's errors start lower than the square's but fall more slowly and end above them, along a slightly bent line whose slope drops from 1.68 towards 4/3; a short reference line of slope 4/3 and one of slope 2 are drawn."}</metadata>
+<metadata id="m3-figure">{"name": "n12-qfrm-fem", "source": "figs/N12/n12-qfrm-fem.py", "function": "fem", "labels": ["fig:qfrm-fem"], "sha256": "9183c978aaa85498f954f9a8b86a56d550d12227a5a5a15543bb38156c22bc61", "alt": "Two panels. (a) The L-shape cut into small squares of side 1/4, each split by a diagonal from lower left to upper right, with dots at the 33 mesh points inside. (b) Log-log axes, mesh width from 1/128 to 1/8 across and error from 0.001 to 1 up. The square's errors fall on a straight line of slope 2. The L-shape's errors start lower than the square's but fall more slowly and end above them, along a slightly bent line whose slope drops from 1.68 towards 4/3; a short reference line of slope 4/3 and one of slope 2 are drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -390,11 +390,11 @@
 <use xlink:href="#glyph-3-0" x="206.021" y="14.163"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-4-0" x="283.794" y="57.915"/>
+<use xlink:href="#glyph-4-0" x="279.055" y="58.197"/>
 </g>
-<path fill="none" stroke-width="0.453" stroke="#6b7280" stroke-miterlimit="10" d="M -79.53 71.37 L -77.22 71.37 " transform="matrix(0.996, 0, 0, -0.996, 363.037, 130.557)"/>
+<path fill="none" stroke-width="0.453" stroke="#6b7280" stroke-miterlimit="10" d="M -79.53 71.37 L -77.22 71.37 " transform="matrix(0.996, 0, 0, -0.996, 358.298, 130.839)"/>
 <g fill="#6b7280">
-<use xlink:href="#glyph-4-1" x="283.794" y="64.586"/>
+<use xlink:href="#glyph-4-1" x="279.055" y="64.869"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-5-0" x="288.613" y="88.065"/>
