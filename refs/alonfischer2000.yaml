@@ -1,0 +1,12 @@
+key: alonfischer2000
+type: article
+authors: [Noga Alon, Eldar Fischer, Michael Krivelevich, Mario Szegedy]
+title: "Efficient testing of large graphs"
+journal: Combinatorica
+volume: 20
+number: 4
+year: 2000
+pages: 451-476
+doi: 10.1007/s004930070001
+open: false
+note: "Cited for the removal of induced subgraphs."
