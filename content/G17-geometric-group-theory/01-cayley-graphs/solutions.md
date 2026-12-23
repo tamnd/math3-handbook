@@ -145,5 +145,51 @@ The second list is larger from length $1$ on, since $z$ is a new short cut, but 
 :::
 
 ::: solution exr:wmet-lean-heisenberg
-LEAN
+The first three theorems give the powers of the matrices, by induction. In the last step of each `simp` multiplies two matrices and compares the nine entries. The fourth theorem multiplies the powers.
+
+```lean
+import Mathlib
+
+abbrev M3 := Matrix (Fin 3) (Fin 3) ℤ
+def X : M3 := !![1, 1, 0; 0, 1, 0; 0, 0, 1]
+def Y : M3 := !![1, 0, 0; 0, 1, 1; 0, 0, 1]
+def Z : M3 := !![1, 0, 1; 0, 1, 0; 0, 0, 1]
+
+theorem X_pow (n : ℕ) : X ^ n = !![1, (n : ℤ), 0; 0, 1, 0; 0, 0, 1] := by
+  induction n with
+  | zero => ext i j; fin_cases i <;> fin_cases j <;> simp
+  | succ n ih =>
+    rw [pow_succ, ih, X]
+    ext i j; fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_three, add_comm]
+
+theorem Y_pow (n : ℕ) : Y ^ n = !![1, 0, 0; 0, 1, (n : ℤ); 0, 0, 1] := by
+  induction n with
+  | zero => ext i j; fin_cases i <;> fin_cases j <;> simp
+  | succ n ih =>
+    rw [pow_succ, ih, Y]
+    ext i j; fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_three, add_comm]
+
+theorem Z_pow (n : ℕ) : Z ^ n = !![1, 0, (n : ℤ); 0, 1, 0; 0, 0, 1] := by
+  induction n with
+  | zero => ext i j; fin_cases i <;> fin_cases j <;> simp
+  | succ n ih =>
+    rw [pow_succ, ih, Z]
+    ext i j; fin_cases i <;> fin_cases j <;>
+      simp [Matrix.mul_apply, Fin.sum_univ_three, add_comm]
+
+theorem X_pow_mul_Y_pow (n m : ℕ) :
+    X ^ n * Y ^ m = Z ^ (n * m) * Y ^ m * X ^ n := by
+  rw [X_pow, Y_pow, Z_pow]
+  ext i j; fin_cases i <;> fin_cases j <;>
+    simp [Matrix.mul_apply, Fin.sum_univ_three]
+
+theorem commutator_pow {G : Type*} [Group G] (x y z : G) (n m : ℕ)
+    (h : x ^ n * y ^ m = z ^ (n * m) * y ^ m * x ^ n) :
+    x ^ n * y ^ m * (x ^ n)⁻¹ * (y ^ m)⁻¹ = z ^ (n * m) := by
+  rw [h]; group
+```
+
+The matrices have the determinant $1$, so they lie in the group $\mathrm{GL}(3, \mathbb{Z})$. There the last theorem applies, and with the fourth one it gives $X^nY^mX^{-n}Y^{-m} = Z^{nm}$.
 :::

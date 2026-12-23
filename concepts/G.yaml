@@ -10873,7 +10873,7 @@
     vi: [có trình bày hữu hạn]
   home: G17/01-cayley-graphs/04-wmet-loops
   prerequisites: [group-presentation]
-  mathlib: none
+  mathlib: Group.IsFinitelyPresented
 - id: area-of-word
   term:
     en: area of a word
@@ -10961,7 +10961,7 @@
     vi: [hữu hạn thặng dư]
   home: G17/01-cayley-graphs/08-wmet-residual
   prerequisites: [group-index, quotient-group]
-  mathlib: none
+  mathlib: Group.ResiduallyFinite
 - id: hopfian-group
   term:
     en: Hopfian group
