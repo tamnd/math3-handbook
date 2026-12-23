@@ -43,7 +43,7 @@ ALT = ("Three falling curves over the axis of s. Each crosses the dashed level 2
 
 @figure("p8-sgv-psi2", size=(WIDE, 2.4), aspect="auto", alt=ALT)
 def psi2(c):
-    c.axes(0.4, END, 0.7, TOP, xlabel="s", ylabel="", xticks=[0.5, 1, 1.5, 2, 2.5, 3], yticks=[1, 2, 3, 4],
+    c.axes(0.4, END + 0.12, 0.7, TOP + 0.25, xlabel="s", ylabel="", xticks=[0.5, 1, 1.5, 2, 2.5, 3], yticks=[1, 2, 3, 4],
            origin=(0.4, 0.7), over=0.0, zero="")
     c.segment((0.4, 2), (END, 2), color="muted", width=0.6, dash="dashed")
     for (f, col, lo), s in zip(LAWS, NORMS):
@@ -52,6 +52,6 @@ def psi2(c):
                 color=col)
         c.point((s, 2), color=col, r=1.7)
         c.label((s, 2), f"{s:.3f}", pos="above right", size="footnotesize", color=col, gap=2.5)
-    for (f, col, lo), word, y, pos in zip(LAWS, ("uniform", "sign", "Gaussian"), (3.5, 3.5, 3.5),
+    for (f, col, lo), word, y, pos in zip(LAWS, ("uniform", "sign", "Gaussian"), (2.55, 3.5, 3.5),
                                           ("right", "right", "right")):
         c.label((solve(f, y, lo, 9), y), word, pos=pos, math=False, size="footnotesize", color=col, gap=3)
