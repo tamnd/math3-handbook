@@ -31,12 +31,11 @@ for _, d := range dense {
 }
 ```
 
-For the five demands of @ex:fpos-run the program gives the conditions of the table there: $\emptyset$, then ${\cdot}{\cdot}{\cdot}0$, ${\cdot}{\cdot}{\cdot}0{\cdot}1$, $1100{\cdot}1$, $1100{\cdot}1$ and $110001$.
+For the five demands of @ex:fpos-run the program gives the table there, from $\emptyset$ to $110001$.
 
 ## Antichains and regular open sets
 
-In a finite poset we number the conditions, and we store a set of conditions as a number whose bits say which conditions are in it. For each condition $p$ let
-$$ n(p) = \{q \in \mathbb{P} : q \perp p\} . $$
+In a finite poset we number the conditions, and we store a set of conditions as a number whose bits say which conditions are in it. For each condition $p$ let $n(p) = \{q \in \mathbb{P} : q \perp p\}$.
 
 To list the antichains, we add conditions in the order of their numbers. With an antichain $a$ we keep the set `free` of all conditions that are incompatible with each member of $a$. It is the intersection of the sets $n(p)$ for $p \in a$. The antichain is maximal if and only if `free` is empty.
 
@@ -88,7 +87,7 @@ for p := range P.Down {
 | $\operatorname{Fn}(2, 2)$ | 9 | 35 | 8 | 16 | 4 |
 | $\operatorname{Fn}(3, 2)$ | 27 | 2089 | 154 | 256 | 8 |
 
-The antichains are counted with the empty one and with those of one element. The maximal antichains of $\operatorname{Fn}(2, 2)$ are the eight of @ex:fpos-fn22. The tree of height 2 and $\operatorname{Fn}(2, 2)$ have the same number of regular open sets, as Section 4.7 predicts, although their antichains are different.
+The antichains are counted with the empty one and with those of one element. The tree of height 2 has the same completion as $\operatorname{Fn}(2, 2)$, as Section 4.7 predicts, but other antichains.
 
 In each row the number of the regular open sets is $2^a$, where $a$ is the number of the atoms. This holds for each finite poset, since a finite Boolean algebra is the algebra of all subsets of its set of atoms. For finite posets, each generic filter belongs to one atom, and all of them are in $M$. New objects come only from infinite posets.
 

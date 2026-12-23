@@ -2,7 +2,7 @@
 title: Baire category
 ---
 
-The Baire category theorem says that in a complete metric space the intersection of countably many dense open sets is dense. The lemma of Rasiowa and Sikorski says that one filter meets countably many dense sets. The two sound alike, and for one poset they are the same theorem. You can leave out this section on a first reading. Later sections that use it say so.
+The Baire category theorem says that in a complete metric space the intersection of countably many dense open sets is dense. The lemma of Rasiowa and Sikorski says that one filter meets countably many dense sets. For one poset they are the same theorem. You can leave out this section on a first reading.
 
 ## Nodes and branches
 
@@ -12,9 +12,7 @@ Let $D$ be the set of all sequences in $2^{<\omega}$ that contain a 0 with a 1 d
 A dense set of nodes in the tree $2^{<\omega}$, in colour, and the set of the branches through these nodes. At the bottom the branches are points of a line, and the coloured intervals are the sets $N_s$ for the first nodes of the set. The intervals of all nodes together form a dense open set.
 :::
 
-The space $2^\omega$ is the set of all functions $x: \omega \to 2$. It carries the topology of the [[cantor-cube]] (@def:tych-cantor-cube). For $p \in \operatorname{Fn}(\omega, 2)$ let
-$$ N_p = \{x \in 2^\omega : p \subseteq x\} . $$
-The sets $N_p$ form a basis of the topology. Two facts are used all the time. First, $q \le p$ gives $N_q \subseteq N_p$. Second, $N_p \cap N_q \ne \emptyset$ if and only if $p$ and $q$ are compatible, and then $N_p \cap N_q = N_{p \cup q}$.
+The space $2^\omega$ is the set of all functions $x: \omega \to 2$. It carries the topology of the [[cantor-cube]] (@def:tych-cantor-cube). For $p \in \operatorname{Fn}(\omega, 2)$ let $N_p = \{x \in 2^\omega : p \subseteq x\}$. The sets $N_p$ form a basis of the topology. Two facts are used all the time. First, $q \le p$ gives $N_q \subseteq N_p$. Second, $N_p \cap N_q \ne \emptyset$ if and only if $p$ and $q$ are compatible, and then $N_p \cap N_q = N_{p \cup q}$.
 
 ## The dictionary
 
@@ -34,7 +32,7 @@ Let $\mathbb{P} = \operatorname{Fn}(\omega, 2)$. For $D \subseteq \mathbb{P}$ le
 *Part 3.* The three properties of a filter hold as in Section 4.3. A condition $p$ is in $G_x \cap D$ if and only if $p \in D$ and $x \in N_p$.
 :::
 
-Now we can compare the two theorems. The space $2^\omega$ has a complete metric: $d(x, y) = 2^{-n}$ if $n$ is the first place with $x(n) \ne y(n)$. So @thm:baire-category applies to it. Let $U_0, U_1, \dots$ be dense open sets, and let $N_p$ be a basic set. By part 2 the sets $D_{U_n}$ are dense. We add the dense sets $\{p : n \in \operatorname{dom}(p)\}$ to the list. By @lem:fpos-rasiowa-sikorski some filter $G$ with $p \in G$ meets them all. Then $x = \bigcup G$ is a function from $\omega$ to $2$ with $x \in N_p$ and $x \in U_n$ for each $n$. This proves the Baire category theorem for $2^\omega$. In the other direction, part 1 turns dense sets $D_n$ into dense open sets, and a point $x$ in the intersection of the sets $U_{D_n}$ and $N_p$ gives the filter $G_x$ that the lemma asks for.
+Now we can compare the two theorems. The space $2^\omega$ has a complete metric: $d(x, y) = 2^{-n}$ if $n$ is the first place with $x(n) \ne y(n)$. So @thm:baire-category applies to it. Let $U_0, U_1, \dots$ be dense open sets, and let $N_p$ be a basic set. By part 2 the sets $D_{U_n}$ are dense. We add the dense sets $\{p : n \in \operatorname{dom}(p)\}$ to the list. By @lem:fpos-rasiowa-sikorski some filter $G$ with $p \in G$ meets them all. Then $x = \bigcup G$ is a function from $\omega$ to $2$ with $x \in N_p$ and $x \in U_n$ for each $n$. This proves the Baire category theorem for $2^\omega$. In the other direction, part 1 turns dense sets $D_n$ into dense open sets $U_{D_n}$. A point $x \in N_p$ in their intersection gives the filter $G_x$ that the lemma asks for.
 
 For a countable model we get more than the existence of a generic filter.
 
@@ -46,13 +44,13 @@ Let $M$ be a countable transitive model of ZFC. The set of all $x \in 2^\omega$ 
 By part 3 this set is the intersection of the sets $U_D$ for all dense $D \in M$. They are countable in number, and each of them is dense and open. So the intersection is residual (@prop:baire-residual-dense-open).
 :::
 
-"Most" has the sense of category here. In Section 4.1 we saw that a generic real is not like the result of coin tosses. In the sense of probability almost no real is generic. Chapter 8 treats the poset for the other sense.
+"Most" has the sense of category here. In Section 4.1 we saw that a generic real is not like the result of coin tosses. In the sense of probability almost no real is generic.
 
 ## Cantor's theorem with a poset
 
-Other constructions in steps can be read in the same way. We take one that you may know. A [[dense-linear-order]] has a third element between any two, and it has no end points if there is no first and no last element. Cantor proved that two such orders are isomorphic if they are countable. In F3 this is @exr:wo-embed-in-q.
+Other constructions in steps can be read in the same way. A [[dense-linear-order]] has a third element between any two, and it has no end points if there is no first and no last element. Cantor proved that two such orders are isomorphic if they are countable. In F3 this is @exr:wo-embed-in-q.
 
-The orders $\mathbb{Q}$ and $\mathbb{Q} \setminus \{0\}$ are an example. Suppose that we have sent $1$ to $5$ and $2$ to $6$. Where can $3/2$ go? Any number between 5 and 6 is possible. And which number can go to $-7$? Any number below 1. Each finite piece can be extended, and this is all that we need.
+The orders $\mathbb{Q}$ and $\mathbb{Q} \setminus \{0\}$ are an example. Suppose that we have sent $1$ to $5$ and $2$ to $6$. Where can $3/2$ go? Any number between 5 and 6 is possible. And which number can go to $-7$? Any number below 1. Each finite piece can be extended.
 
 ::: theorem thm:fpos-back-and-forth (Finite pieces of an isomorphism)
 Let $A$ and $B$ be nonempty countable dense linear orders without end points. Let $\mathbb{P}$ be the set of all finite functions $p$ with $\operatorname{dom}(p) \subseteq A$ and values in $B$ such that $a < a'$ gives $p(a) < p(a')$. The order is $p \le q \iff p \supseteq q$.
@@ -70,7 +68,7 @@ Let $A$ and $B$ be nonempty countable dense linear orders without end points. Le
 *Part 3.* There are countably many sets $D_a$ and $E_b$. By @lem:fpos-rasiowa-sikorski a filter $G$ with $p \in G$ meets them all.
 :::
 
-What is new, compared with the proof in F3? There the elements of $A$ and $B$ take turns in a fixed order. Now we see that the order of the steps does not matter, and that "back" and "forth" are two families of demands. Part 3 gives more than one isomorphism: each finite piece can be continued. And we can add more demands without a new proof, as long as they are dense and countable in number. @exr:fpos-two-colors does this.
+What is new, compared with the proof in F3? There the elements of $A$ and $B$ take turns. Now we see that the order of the steps does not matter. By part 3 each finite piece can be continued. And we can add more demands without a new proof, as long as they are dense and countable in number. @exr:fpos-two-colors does this.
 
 The word "countable" cannot be dropped. Let $A = \mathbb{R}$ and $B = \mathbb{R} \setminus \{0\}$. Part 1 and its proof stay true, so all sets $D_a$ and $E_b$ are dense. But no filter meets them all. Such a filter would give an isomorphism, and in $\mathbb{R}$ each nonempty bounded set has a least upper bound, while in $\mathbb{R} \setminus \{0\}$ the negative numbers have none. Which posets allow more than countably many dense sets? This is the question of Section 9.2.
 

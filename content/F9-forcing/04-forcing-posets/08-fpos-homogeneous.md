@@ -6,7 +6,7 @@ In $\operatorname{Fn}(\omega, 2)$ the values 0 and 1 play the same part. This se
 
 ## A swap
 
-Let $p = \{(0, 1), (2, 0)\}$ and $q = \{(0, 0), (2, 0), (3, 1)\}$. They are incompatible, because of the place 0. Now exchange the values 0 and 1 at the place 0, in all conditions. The condition $p$ becomes $i(p) = \{(0, 0), (2, 0)\}$, and this is compatible with $q$. The exchange $i$ changes the names of the conditions, but not the relations between them. @fig:fpos-swap shows a smaller case.
+Let $p = \{(0, 1), (2, 0)\}$ and $q = \{(0, 0), (2, 0), (3, 1)\}$. They are incompatible, because of the place 0. Now exchange the values 0 and 1 at the place 0, in all conditions. The condition $p$ becomes $i(p) = \{(0, 0), (2, 0)\}$, and this is compatible with $q$. @fig:fpos-swap shows a smaller case.
 
 ::: figure fig:fpos-swap {fig=f9-fpos-swap width=0.95}
 The exchange of 0 and 1 at the place 0 as a map of $\operatorname{Fn}(2, 2)$ to itself. The conditions $p = 1{\cdot}$ and $q = 01$ are incompatible. The image $i(p) = 0{\cdot}$ is compatible with $q$. The arrows show how the conditions move. Those that are not at the start or the end of an arrow stay where they are.

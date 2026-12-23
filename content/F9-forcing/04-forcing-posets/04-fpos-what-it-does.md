@@ -2,13 +2,13 @@
 title: What a generic object does
 ---
 
-You choose the poset, and the generic filter gives you an object that you did not have in $M$. This section shows three such objects. Then it gives four forms of the definition, so that you can take the one that fits your proof.
+This section shows three new objects that a generic filter can give. Then it gives four forms of the definition, so that you can take the one that fits your proof.
 
 In this section $M$ is a countable transitive model of ZFC. A *real* is here a function from $\omega$ to $2$, or the set $\{n : g(n) = 1\}$ that belongs to such a function $g$.
 
 ## The function of a generic filter
 
-Take $\mathbb{P} = \operatorname{Fn}(\omega, 2)$ and the filter $G$ that contains the conditions $\{(0, 1)\}$, $\{(0, 1), (1, 0)\}$, $\{(0, 1), (1, 0), (2, 0)\}$ and so on. Their union is the function $g$ with $g(0) = 1$, $g(1) = 0$, $g(2) = 0, \dots$. So we do not talk about filters, if we do not want to: we talk about the function $\bigcup G$.
+Take $\mathbb{P} = \operatorname{Fn}(\omega, 2)$ and the filter $G$ that contains the conditions $\{(0, 1)\}$, $\{(0, 1), (1, 0)\}$, $\{(0, 1), (1, 0), (2, 0)\}$ and so on. Their union is the function $g$ with $g(0) = 1$, $g(1) = 0$, $g(2) = 0, \dots$. So instead of the filter we can talk about the function $\bigcup G$.
 
 ::: proposition prop:fpos-generic-function (The function of a generic filter)
 Let $I, J \in M$ with $J \ne \emptyset$, and let $\kappa$ be an infinite cardinal of $M$. Let $\mathbb{P} = \operatorname{Fn}(I, J, \kappa)^M$, let $G$ be generic on $\mathbb{P}$ over $M$, and let $g = \bigcup G$.
@@ -32,16 +32,16 @@ If $p \in G$, then $p \subseteq g$. Now let $p \in \mathbb{P}$ with $p \subseteq
 
 **A new real.** For $I = \omega$ and $J = 2$ we get a function $g: \omega \to 2$ that is not in $M$. It meets each demand of $M$. So $\{n : g(n) = 1\}$ is the set $b$ of Section 4.1.
 
-**A map from $\omega$ onto a large ordinal.** Let $\lambda \in M$ be an infinite ordinal, and take $\operatorname{Fn}(\omega, \lambda)$. A condition is a finite list of values such as $\{(0, \omega + 1), (3, 7)\}$. Part 2 says that $g$ is a map from $\omega$ *onto* $\lambda$. Let $\lambda$ be uncountable in $M$, for example $\lambda = \omega_1^M$. There is no map from $\omega$ onto $\lambda$ in $M$. But in each transitive model that contains the elements of $M$ and $G$, there is such a map, and $\lambda$ is countable there. So the ordinal that $M$ calls $\omega_1$ is not a cardinal in the larger model. We say that $\operatorname{Fn}(\omega, \lambda)$ *collapses* $\lambda$. Finite pieces of information, taken together, can destroy a cardinal.
+**A map from $\omega$ onto a large ordinal.** Let $\lambda \in M$ be an infinite ordinal, and take $\operatorname{Fn}(\omega, \lambda)$. A condition is a finite list of values such as $\{(0, \omega + 1), (3, 7)\}$. Part 2 says that $g$ is a map from $\omega$ *onto* $\lambda$. Let $\lambda$ be uncountable in $M$, for example $\lambda = \omega_1^M$. There is no map from $\omega$ onto $\lambda$ in $M$. But in each transitive model that contains the elements of $M$ and $G$, there is such a map, and $\lambda$ is countable there. So the ordinal that $M$ calls $\omega_1$ is not a cardinal in the larger model. We say that $\operatorname{Fn}(\omega, \lambda)$ *collapses* $\lambda$.
 
 **A long list of different reals.** Let $\lambda = \omega_2^M$, the ordinal that $M$ calls $\omega_2$, and take $\operatorname{Fn}(\lambda \times \omega, 2)$. A condition decides finitely many entries in a table of zeros and ones, with a row for each $\alpha < \lambda$ and a column for each $n \in \omega$. The generic function $g: \lambda \times \omega \to 2$ fills the table. The row number $\alpha$ is the real $g_\alpha$ with $g_\alpha(n) = g(\alpha, n)$.
 
 Two rows are different. For $\alpha \ne \beta$ consider
 $$ D_{\alpha, \beta} = \{p : p(\alpha, n) \ne p(\beta, n) \text{ for some } n \text{ with } (\alpha, n), (\beta, n) \in \operatorname{dom}(p)\} . $$
-This set is in $M$. It is dense: a condition $p$ is finite, so there is a column $n$ in which $p$ decides nothing. We add the values $p(\alpha, n) = 0$ and $p(\beta, n) = 1$. So $G$ meets $D_{\alpha, \beta}$, and $g_\alpha \ne g_\beta$. We have a one-to-one map $\alpha \mapsto g_\alpha$ from $\omega_2^M$ into the set of the reals.
+This set is in $M$. It is dense: a condition $p$ is finite, so there is a column $n$ in which $p$ decides nothing. We add the values $p(\alpha, n) = 0$ and $p(\beta, n) = 1$. So $G$ meets $D_{\alpha, \beta}$, and $g_\alpha \ne g_\beta$. The map $\alpha \mapsto g_\alpha$ from $\omega_2^M$ to the reals is one-to-one.
 
 ::: pitfall
-This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $V$. In the larger model it has $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example before shows that a generic filter can destroy cardinals. For $\operatorname{Fn}(\lambda \times \omega, 2)$ the answer is good, but this needs a new idea. It comes in Chapter 6.
+This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $V$. In the larger model it has $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example before shows that a generic filter can destroy cardinals. Chapter 6 answers the question for $\operatorname{Fn}(\lambda \times \omega, 2)$.
 :::
 
 ## Four forms of the definition
@@ -90,12 +90,8 @@ Let $G$ be generic on $\mathbb{P}$ over $M$, and let $E \in M$ with $E \subseteq
 :::
 
 ::: example ex:fpos-generic-ultrafilter (Sides taken by a generic filter)
-Let $\mathbb{P}$ be the poset of the infinite subsets of $\omega$ that are in $M$, ordered by inclusion, and let $G$ be generic over $M$. Suppose that the set $a$ of the even numbers is in $G$. The set
-$$ E = \{x \in \mathbb{P} : x \subseteq a \text{ and either } 4 \mid n \text{ for all } n \in x, \text{ or } 4 \nmid n \text{ for all } n \in x\} $$
-is dense below $a$, since one of the two parts of an infinite set of even numbers is infinite. So $G$ contains some $x \in E$, and with $x$ it contains the set of the multiples of 4 or the set of the even numbers that are not multiples of 4. In the same way, for each $X \in M$ with $X \subseteq \omega$, the filter $G$ contains exactly one of the sets $X$ and $\omega \setminus X$.
+Let $\mathbb{P}$ be the poset of the infinite subsets of $\omega$ that are in $M$, ordered by inclusion, and let $G$ be generic over $M$. Suppose that the set $a$ of the even numbers is in $G$. Let $E$ be the set of all $x \in \mathbb{P}$ with $x \subseteq a$ that contain only multiples of 4 or no multiple of 4. It is dense below $a$, since one of the two parts of an infinite set of even numbers is infinite. So $G$ contains the set of the multiples of 4 or the set of the other even numbers. In the same way, for each $X \in M$ with $X \subseteq \omega$, the filter $G$ contains exactly one of the sets $X$ and $\omega \setminus X$.
 :::
-
-Part 3 says that a generic filter cannot be made larger. So different generic filters are never comparable by inclusion.
 
 ::: check chk:fpos-what-it-does
 1. Let $g: \omega \to 2$ be the function of a generic filter on $\operatorname{Fn}(\omega, 2)$. Show that $g(n) = g(n + 1) = g(n + 2)$ for infinitely many $n$.

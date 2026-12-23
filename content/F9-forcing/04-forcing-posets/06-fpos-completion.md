@@ -2,15 +2,13 @@
 title: The complete Boolean algebra of a poset
 ---
 
-The conditions of a poset are some of the things that you can say about the generic object. This section adds all other things that the conditions can say together. The result is a complete Boolean algebra, and it depends only on the poset.
+The conditions of a poset say something about the generic object. This section adds everything that they can say together. The result is a complete Boolean algebra.
 
 ## What the nine conditions can say
 
-Let $g: 2 \to 2$ be the function that $\operatorname{Fn}(2, 2)$ describes. There are four possible functions: $00$, $01$, $10$ and $11$. Each condition allows some of them:
-$$ \mathbb{1} \mapsto \{00, 01, 10, 11\}, \quad 0{\cdot} \mapsto \{00, 01\}, \quad {\cdot}1 \mapsto \{01, 11\}, \quad 01 \mapsto \{01\}, \quad \dots $$
-The nine conditions give nine of the 15 nonempty subsets of $\{00, 01, 10, 11\}$: the full set, four sets with two elements and four sets with one element. Six sets are missing. For example, $\{00, 11\}$ is the statement "the two values are equal". No condition says this. But it is what the conditions $00$ and $11$ say when they are joined by "or".
+Let $g: 2 \to 2$ be the function that $\operatorname{Fn}(2, 2)$ describes. There are four possible functions: $00$, $01$, $10$ and $11$. Each condition allows some of them. For example, $0{\cdot}$ allows $\{00, 01\}$, and $01$ allows only $\{01\}$. The nine conditions give nine of the 15 nonempty subsets of $\{00, 01, 10, 11\}$: the full set, four sets with two elements and four sets with one element. Six sets are missing. For example, $\{00, 11\}$ is the statement "the two values are equal". No condition says this, but "$00$ or $11$" does.
 
-If we add the six missing sets and the empty set, we get the algebra of all 16 subsets of a set with four elements. In it each statement has a negation, and each family of statements has a disjunction. The nine conditions are *dense* in it: each nonempty set contains the set of some condition.
+If we add the six missing sets and the empty set, we get the algebra of all 16 subsets of a set with four elements. The nine conditions are *dense* in it: each nonempty set contains the set of some condition.
 
 ## Complete Boolean algebras
 
@@ -33,12 +31,12 @@ A forcing poset $\mathbb{P}$ is a **separative poset** if for all $p, q \in \mat
 ::: example ex:fpos-separative (Separative or not)
 $\operatorname{Fn}(I, J, \kappa)$ is separative if $J$ has at least two elements. Let $p \not\supseteq q$, and take $(i, j) \in q \setminus p$. If $i \in \operatorname{dom}(p)$, then $p \perp q$. If not, then $r = p \cup \{(i, j')\}$ with $j' \ne j$ is incompatible with $q$.
 
-The poset $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ is not separative: $\mathbb{1} \not\le a$, but each condition is compatible with $a$. The poset of the infinite subsets of $\omega$ with $\subseteq$ is not separative either. Take $p = \omega$ and $q = \omega \setminus \{0\}$. Each infinite set is compatible with $q$. The condition $q$ looks stronger than $p$, but for the generic object it says nothing new.
+The poset $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ is not separative: $\mathbb{1} \not\le a$, but each condition is compatible with $a$. The poset of the infinite subsets of $\omega$ with $\subseteq$ is not separative either. Take $p = \omega$ and $q = \omega \setminus \{0\}$. Each infinite set is compatible with $q$.
 :::
 
 ## Regular open sets
 
-Where do we find a complete Boolean algebra for a given poset? The answer comes from topology. Look at the open set $U = (0, 1) \cup (1, 2)$ in $\mathbb{R}$. The point 1 is missing, but this is a gap without room. The interior of the closure of $U$ fills it: $\operatorname{int} \overline{U} = \operatorname{int} [0, 2] = (0, 2)$.
+The algebra for a given poset comes from topology. Look at the open set $U = (0, 1) \cup (1, 2)$ in $\mathbb{R}$. The point 1 is missing. The interior of the closure of $U$ fills the gap: $\operatorname{int} \overline{U} = \operatorname{int} [0, 2] = (0, 2)$.
 
 ::: figure fig:fpos-regular-open {fig=f9-fpos-regular-open width=0.85}
 Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom: the interior $(0, 2)$ of the closure. The set $U$ is not regular open, and $(0, 2)$ is the regular open set that $U$ gives.
@@ -48,8 +46,7 @@ Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom
 Let $X$ be a topological space. An open set $U \subseteq X$ is a **regular open set** if $U = \operatorname{int} \overline{U}$. We write $\operatorname{RO}(X)$ for the set of all regular open sets of $X$, ordered by inclusion.
 :::
 
-@fig:fpos-regular-open shows the example. For an open set $U$ let $\neg U = \operatorname{int}(X \setminus U)$. This is the largest open set that has no common point with $U$. So for open sets $U$ and $V$:
-$$ U \cap V = \emptyset \iff V \subseteq \neg U . $$
+@fig:fpos-regular-open shows the example. For an open set $U$ let $\neg U = \operatorname{int}(X \setminus U)$. This is the largest open set that has no common point with $U$. So for open sets $U$ and $V$ we have $U \cap V = \emptyset$ if and only if $V \subseteq \neg U$.
 
 ::: lemma lem:fpos-regular-open (Rules for open sets)
 Let $U$ and $V$ be open sets in $X$.
@@ -87,7 +84,7 @@ The other law follows from this one: $(U \vee V) \wedge (U \vee W) = \bigl( (U \
 
 ## The theorem
 
-Now let $\mathbb{P}$ be a forcing poset. The sets that are closed downward, which we called open in @def:fpos-dense, are the open sets of a topology on $\mathbb{P}$: unions and intersections of such sets are again closed downward. In the rest of the chapter $\mathbb{P}$ carries this topology, and $\operatorname{RO}(\mathbb{P})$ is the algebra of its regular open sets. For open $U$ the sets $\neg U$ and $\neg \neg U$ are easy to read:
+Now let $\mathbb{P}$ be a forcing poset. The sets that are closed downward, which we called open in @def:fpos-dense, are the open sets of a topology on $\mathbb{P}$: unions and intersections of such sets are again closed downward. From now on $\mathbb{P}$ carries this topology, and $\operatorname{RO}(\mathbb{P})$ is the algebra of its regular open sets. For open $U$ the sets $\neg U$ and $\neg \neg U$ are easy to read:
 $$ \neg U = \{q : q \perp u \text{ for all } u \in U\}, \qquad \neg \neg U = \{q : U \text{ is dense below } q\} . $$
 Indeed, $q \in \neg U$ if and only if the smallest open set $\mathord{\downarrow} q = \{r : r \le q\}$ that contains $q$ has no common element with $U$. We define
 $$ e(p) = \operatorname{int} \overline{\mathord{\downarrow} p} = \neg \neg \mathord{\downarrow} p = \{q : \text{each } r \le q \text{ is compatible with } p\} . $$
@@ -103,7 +100,7 @@ Let $\mathbb{P}$ be a forcing poset, and let $B = \operatorname{RO}(\mathbb{P})$
 3. Let $C$ be a complete Boolean algebra, and let $f: \mathbb{P} \to C^+$ have the three properties of part 1. Then there is exactly one isomorphism $h: B \to C$ with $h(e(p)) = f(p)$ for all $p \in \mathbb{P}$.
 :::
 
-The pair $(B, e)$ is the **Boolean completion** of $\mathbb{P}$. Part 3 says that it is unique up to a unique isomorphism. The proofs of parts 1 and 2 are short. Part 3 is longer. On a first reading you can go on after part 2.
+The pair $(B, e)$ is the **Boolean completion** of $\mathbb{P}$. Part 3 says that it is unique up to a unique isomorphism. The proof of part 3 is long. On a first reading you can stop after part 2.
 
 ::: proof
 *Part 1.* $B$ is a complete Boolean algebra by @prop:fpos-regular-open-algebra. Since $p \in e(p)$, the set $e(p)$ is not empty. The first property is clear from the definition of $e$ and part 1 of @lem:fpos-regular-open. If $p \perp q$, then $\mathord{\downarrow} p \cap \mathord{\downarrow} q = \emptyset$, so $e(p) \cap e(q) = \neg \neg \emptyset = \emptyset$ by part 3 of the lemma. For the third property take any $r \in b$. Then $\mathord{\downarrow} r \subseteq b$, and $e(r) \subseteq \neg \neg b = b$.
@@ -131,9 +128,9 @@ By (d) and (c), $k(h(b)) = \bigvee \{e(q) : e(q) \le b\} = b$. The roles of $e$ 
 :::
 
 ::: example ex:fpos-completions (Three completions)
-*The nine conditions.* The map from $\operatorname{Fn}(2, 2)$ to the subsets of $\{00, 01, 10, 11\}$ at the start of this section has the three properties. So the completion of $\operatorname{Fn}(2, 2)$ is the algebra with 4 atoms and 16 elements. Section 4.9 finds the same numbers by a program.
+*The nine conditions.* The map from $\operatorname{Fn}(2, 2)$ to the subsets of $\{00, 01, 10, 11\}$ at the start of this section has the three properties. So the completion of $\operatorname{Fn}(2, 2)$ is the algebra with 4 atoms and 16 elements.
 
-*The chain.* In $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ we get $e(\mathbb{1}) = e(a) = \{\mathbb{1}, a\}$. The completion has the two elements 0 and 1. The map $e$ is not one-to-one: it forgets a difference that has no meaning for generic filters.
+*The chain.* In $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ we get $e(\mathbb{1}) = e(a) = \{\mathbb{1}, a\}$. The completion has the two elements 0 and 1. The map $e$ is not one-to-one.
 
 *Finite binary conditions.* For $\operatorname{Fn}(\omega, 2)$ take $C = \operatorname{RO}(2^\omega)$ and $f(p) = \{x \in 2^\omega : p \subseteq x\}$. These sets are open and closed, so they are regular open, and they form a basis of the topology. The three properties hold, so $\operatorname{RO}(\operatorname{Fn}(\omega, 2)) \cong \operatorname{RO}(2^\omega)$.
 :::
@@ -142,7 +139,7 @@ By (d) and (c), $k(h(b)) = \bigvee \{e(q) : e(q) \le b\} = b$. The roles of $e$ 
 If $\mathbb{P} \in M$, then $M$ can build its own completion $B = \operatorname{RO}(\mathbb{P})^M$. In $M$ each subset of $B$ has a join. Seen from $V$, the algebra $B$ is countable, and a set $S \subseteq B$ that is not in $M$ need not have a join. "Dense" is absolute, but "complete" is not.
 :::
 
-The elements of $\operatorname{RO}(\mathbb{P})$ can serve as truth values. The condition $p$ decides that the statement $b$ is true if $e(p) \le b$. Scott and Solovay built forcing on this idea, and Chapter 5 comes back to it.
+The elements of $\operatorname{RO}(\mathbb{P})$ can serve as truth values: $p$ decides that $b$ is true if $e(p) \le b$. Scott and Solovay built forcing on this idea.
 
 ::: check chk:fpos-completion
 1. Which of the sets $(0, 1) \cup (2, 3)$, $\mathbb{R} \setminus \{0\}$ and $(0, 1) \cup (1, 2) \cup (3, 4)$ are regular open in $\mathbb{R}$? For the others, give $\neg \neg U$.

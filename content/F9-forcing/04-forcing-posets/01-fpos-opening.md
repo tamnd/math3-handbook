@@ -20,7 +20,7 @@ We start with the empty piece $p_0 = \emptyset$. Now we go through the list, and
 
 These are the rows of @fig:fpos-opening. After five steps we know three values of $b$. Whatever we decide later about $3, 4, 5, \dots$, the set $b$ is different from the first five sets of the list. If we go on in this way, we meet the demand "$b \ne a_n$" for each $n$. The pieces grow, and together they give a set $b$ that is not in the list. (If some $k$ is never decided, then we put it outside $b$.)
 
-This is Cantor's diagonal argument with more freedom. Cantor uses the number $n$ for the demand number $n$. We use any number that is free.
+This is Cantor's diagonal argument with more freedom: for each demand we use any number that is free.
 
 ## What is a demand?
 
@@ -42,7 +42,7 @@ One set cannot meet *all* demands. Let $b$ be any set, and let $D_b$ be the set 
 
 Now let $M$ be a countable transitive model of ZFC, in the sense of Section 1.7. The demands that are elements of $M$ are countable in number, since $M$ is countable. So there is one set $b$ that meets each demand of $M$. For each $a \in M$ with $a \subseteq \omega$ the demand $D_a$ is in $M$, since $M$ can define it from $a$. So $b \ne a$, and $b$ is a set of natural numbers that is not in $M$.
 
-What does $b$ look like? We cannot name one element of $b$, since the construction depends on a list of all demands of $M$. But we know a lot about it. The set $b$ contains 100 numbers in a row, and also a million numbers in a row, since these are demands of $M$. It misses a million numbers in a row, for the same reason. For infinitely many $m$, more than 99 percent of the numbers less than $m$ are in $b$. For infinitely many other $m$, less than 1 percent of them are in $b$. So $b$ does not look like the result of coin tosses, where you expect the share to come near to one half and to stay there. If $M$ can describe a property by a demand, then $b$ has the property. In this sense $b$ has no special features. The next sections replace the pieces by other objects, but these two ideas stay: a set of decisions that can grow, and demands that can be met from everywhere.
+What does $b$ look like? We cannot name one element of $b$, since the construction depends on a list of all demands of $M$. But we know a lot about it. The set $b$ contains 100 numbers in a row, and also a million numbers in a row, since these are demands of $M$. It misses a million numbers in a row, for the same reason. For infinitely many $m$, more than 99 percent of the numbers less than $m$ are in $b$. For infinitely many other $m$, less than 1 percent of them are in $b$. So $b$ does not look like the result of coin tosses, where you expect the share to stay near one half. Each property that $M$ can describe by a demand is a property of $b$. In this sense $b$ has no special features. The next sections replace the pieces by other objects, but these two ideas stay: a set of decisions that can grow, and demands that can be met from everywhere.
 
 ::: check chk:fpos-opening
 1. Let $a_5 = \{0, 5, 10, \dots\}$ be the next set of the list. Does the piece $p_3$ meet the demand $b \ne a_5$? If not, give an extension that does.

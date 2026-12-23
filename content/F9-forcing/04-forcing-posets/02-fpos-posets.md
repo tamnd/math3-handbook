@@ -2,7 +2,7 @@
 title: Conditions
 ---
 
-In Section 4.1 a piece was a finite function, and a longer piece decided more. This section keeps only what the construction uses: a set of objects, and a relation that says when one of them decides more than another.
+The construction of Section 4.1 uses only a set of objects and a relation that says when one of them decides more than another. This section makes such objects its subject.
 
 ## Nine pieces
 
@@ -24,18 +24,18 @@ Two conditions $p$ and $q$ are **compatible conditions** if there is an $r \in \
 
 We write $\mathbb{P}$ for the triple. Three points need attention.
 
-**The order looks down.** The relation $p \le q$ means that $p$ is stronger: $p$ knows more. A condition with more information allows fewer sets $b$, and "fewer" is a reason to call it smaller. A second look at @fig:fpos-fn22 helps: to go down is to decide more.
+**The order looks down.** The relation $p \le q$ means that $p$ is stronger: $p$ decides more. A condition with more information allows fewer sets $b$, and this is a reason to call it smaller.
 
-**Two conditions can be equal in strength.** We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. We gain some freedom, and Chapters 7 and 8 use it. The price is small: we say "a largest element" and not "the largest element", and we take care with words such as "minimal".
+**Two conditions can be equal in strength.** We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. This freedom is useful in later chapters. The price is some care with words such as "minimal".
 
-**Antichains are thinner than you may expect.** In the theory of orders, an [[antichain]] is a set of pairwise incomparable elements. In forcing the word has a stronger meaning. The conditions $0{\cdot}$ and ${\cdot}1$ are incomparable, but they are compatible, so $\{0{\cdot}, {\cdot}1\}$ is not an antichain here. In this volume *antichain* always means pairwise incompatible.
+**Antichains are thinner than you may expect.** In the theory of orders, an [[antichain]] is a set of pairwise incomparable elements. In this volume *antichain* always means pairwise incompatible, and this is more. The conditions $0{\cdot}$ and ${\cdot}1$ are incomparable but compatible, so $\{0{\cdot}, {\cdot}1\}$ is not an antichain.
 
 ::: example ex:fpos-fn22 (All antichains among nine conditions)
 Let us count the antichains in the poset of @fig:fpos-fn22, with the empty set and the sets of one element included. There is 1 empty antichain, and there are 9 with one element. Now the pairs. Two conditions are incompatible if and only if they have different values at a common place. The pairs of this kind are $\{0{\cdot}, 1{\cdot}\}$ and $\{{\cdot}0, {\cdot}1\}$, 8 pairs of a condition with one value and a condition with two values, and the 6 pairs of conditions with two values. This makes 16. An antichain with three elements is one of four sets such as $\{0{\cdot}, 10, 11\}$, or it is one of the four sets of three conditions with two values. This makes 8. The four conditions with two values form the last antichain. The total is $1 + 9 + 16 + 8 + 1 = 35$.
 
 An antichain is *maximal* if no larger set is an antichain. Eight of the 35 are maximal:
 $$ \{\mathbb{1}\}, \quad \{0{\cdot}, 1{\cdot}\}, \quad \{{\cdot}0, {\cdot}1\}, \quad \{0{\cdot}, 10, 11\}, \quad \{1{\cdot}, 00, 01\}, \quad \{{\cdot}0, 01, 11\}, \quad \{{\cdot}1, 00, 10\}, \quad \{00, 01, 10, 11\} . $$
-Their sizes are 1, 2, 2, 3, 3, 3, 3 and 4. Each of them is a way to ask questions one after the other until $b$ is known as far as we want.
+Their sizes are 1, 2, 2, 3, 3, 3, 3 and 4.
 :::
 
 ## The main family
@@ -59,7 +59,7 @@ A finite sequence of length $n$ is a function from $n = \{0, \dots, n - 1\}$ to 
 ::: example ex:fpos-infinite-sets (Infinite sets of natural numbers)
 Let $[\omega]^\omega$ be the set of all infinite subsets of $\omega$, with $a \le b$ if $a \subseteq b$. The largest element is $\omega$. A condition $a$ promises that something, which we do not name yet, happens inside $a$. A smaller set is a stronger promise.
 
-Two conditions $a$ and $b$ are compatible if and only if $a \cap b$ is infinite. The set of the even numbers and the set of the odd numbers form a maximal antichain, since each infinite set has infinite intersection with one of them. But $\{0, 2, 4, \dots\}$ and the set of the primes are also incompatible, although they have the common element 2. The poset is atomless, since each infinite set splits into two infinite sets.
+Two conditions $a$ and $b$ are compatible if and only if $a \cap b$ is infinite. The set of the even numbers and the set of the odd numbers form a maximal antichain, since each infinite set has infinite intersection with one of them. The set of the even numbers and the set of the primes are also incompatible, although 2 is in both. The poset is atomless, since each infinite set splits into two infinite sets.
 :::
 
 There is a second natural order on the same set: $a \le^* b$ if $a \setminus b$ is finite. It is reflexive and transitive, and two sets are compatible for $\le^*$ if and only if they are compatible for $\subseteq$. But $\omega \le^* \omega \setminus \{0\}$ and $\omega \setminus \{0\} \le^* \omega$. Here two different conditions are equal in strength.
@@ -76,26 +76,23 @@ Let $\mathbb{P}$ be a forcing poset. A **dense subset of the poset** $\mathbb{P}
 - Let $p \in \mathbb{P}$. $D$ is *dense below* $p$ if for each $q \le p$ there is a $d \in D$ with $d \le q$.
 :::
 
-In words: a set is dense if you can enter it from everywhere. It is open if you cannot leave it when you go on to stronger conditions. A dense set is predense, since $d \le p$ shows that $d$ and $p$ are compatible.
+A set is dense if you can enter it from everywhere, and open if you cannot leave it when you go on. A dense set is predense, since $d \le p$ shows that $d$ and $p$ are compatible.
 
 ::: example ex:fpos-dense (Dense or not)
-We look at six sets of conditions in $\operatorname{Fn}(\omega, 2)$.
+We look at five sets of conditions in $\operatorname{Fn}(\omega, 2)$.
 
 - $\{p : n \in \operatorname{dom}(p)\}$, for a fixed $n$, is open dense. If $p$ has no value at $n$, we add one.
 - $\{p : p(k) \ne a(k) \text{ for some } k \in \operatorname{dom}(p)\}$, for a fixed function $a: \omega \to 2$, is open dense. This is the demand to be different from $a$.
 - $\{p : |p| \text{ is even}\}$ is dense but not open (@exr:fpos-even-size).
-- $\{p : |p| = 1\}$ is predense but not dense. A condition with two elements has no extension in it. But each condition is compatible with a condition of one element.
+- $\{p : |p| = 1\}$ is predense but not dense. A condition with two elements has no extension in it, but it is compatible with a condition of one element.
 - $\{p : p(0) = 1\}$ is open but not predense, since the condition $\{(0, 0)\}$ is incompatible with all its members. It is dense below $\{(0, 1)\}$.
-- $\{p : 0 \notin \operatorname{dom}(p)\}$ is predense, since it contains $\mathbb{1}$. It is not dense.
 :::
 
 ::: figure fig:fpos-dense {fig=f9-fpos-dense width=0.98}
 Two sets of nodes in the tree $2^{<\omega}$, in colour. Left: the sequences that contain a 0 with a 1 directly after it. From each node a way leads down into the set, so it is dense. Right: the sequences with a 1 in one of the first two places. The node $00$, with a ring, has no extension in the set, so the set is not dense.
 :::
 
-If a set is not open, we can make it open without a real change. For $D \subseteq \mathbb{P}$ let
-$$ \mathord{\downarrow} D = \{q \in \mathbb{P} : q \le d \text{ for some } d \in D\} $$
-be the *downward closure* of $D$. It is open. It is dense if and only if $D$ is predense: "$p$ is compatible with some $d \in D$" says exactly that some extension of $p$ is below some $d \in D$. So predense sets are the sets whose downward closure is open dense.
+If a set is not open, we can make it open without a real change. For $D \subseteq \mathbb{P}$ let $\mathord{\downarrow} D = \{q \in \mathbb{P} : q \le d \text{ for some } d \in D\}$ be the *downward closure* of $D$. It is open. It is dense if and only if $D$ is predense: "$p$ is compatible with some $d \in D$" says exactly that some extension of $p$ is below some $d \in D$.
 
 The next lemma connects dense sets with antichains.
 
@@ -115,10 +112,10 @@ Let $\mathbb{P}$ be a forcing poset.
 *Part 3.* As in part 1, there is a set $A$ that is maximal among the antichains contained in $D$. We show that $A$ is predense. Let $p \in \mathbb{P}$, and take $d \in D$ with $d \le p$. If $d$ were incompatible with each $a \in A$, then $A \cup \{d\} \subseteq D$ would be a larger antichain. So some $r$ satisfies $r \le d$ and $r \le a$ with $a \in A$. Then $r \le p$, so $p$ is compatible with $a$.
 :::
 
-The proof uses the axiom of choice. For a countable poset we do not need it. We go through a list of the conditions, and we take a condition if it is incompatible with all that we took before.
+The proof uses the axiom of choice. For a countable poset we do not need it: we go through a list of the conditions, and take each one that is incompatible with all that we took before.
 
 ::: pitfall
-Do not read "dense" as "large in number". In $2^{<\omega}$ the set of the sequences that contain a million ones in a row is dense, although it has no member of length less than a million. And the set of all sequences that do not start with 00 contains three quarters of the sequences of each length $n \ge 2$, but it is not dense. What counts is that you can enter the set from everywhere.
+Do not read "dense" as "large in number". In $2^{<\omega}$ the sequences with a million ones in a row form a dense set, although none of them is short. The sequences that do not start with 00 are three quarters of all sequences of each length $n \ge 2$, but they do not form a dense set.
 :::
 
 ::: check chk:fpos-posets

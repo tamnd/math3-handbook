@@ -2,7 +2,7 @@
 title: When two posets do the same work
 ---
 
-Two posets can look different and still give the same generic objects. This section says how to compare them.
+Two posets can look different and still give the same generic objects.
 
 ## The same four ends
 
@@ -31,7 +31,7 @@ Property 1 gives also the converse of property 2: if $r$ is a common extension o
 
 *Complete but not dense.* The inclusion of $\operatorname{Fn}(E, 2)$ in $\operatorname{Fn}(\omega, 2)$, where $E$ is the set of the even numbers. No condition with an even domain is below $\{(1, 0)\}$. But each $q \in \operatorname{Fn}(\omega, 2)$ has the reduction $r = q \restriction E$. If $r' \in \operatorname{Fn}(E, 2)$ and $r' \supseteq r$, then $r' \cup q$ is a condition.
 
-*Not complete.* Let $p = \{(0, 0)\}$, and take the inclusion of $\{\mathbb{1}, p\}$ in $\operatorname{Fn}(\omega, 2)$. The condition $q = \{(0, 1)\}$ has no reduction: $p$ is an extension of $\mathbb{1}$ and of $p$, and $p \perp q$. The small poset does not know that there is something besides $p$.
+*Not complete.* Let $p = \{(0, 0)\}$, and take the inclusion of $\{\mathbb{1}, p\}$ in $\operatorname{Fn}(\omega, 2)$. The condition $q = \{(0, 1)\}$ has no reduction: $p$ is an extension of $\mathbb{1}$ and of $p$, and $p \perp q$.
 :::
 
 ## Generic filters move along
@@ -60,7 +60,7 @@ So for the inclusion of $2^{<\omega}$ in $\operatorname{Fn}(\omega, 2)$ we can u
 
 ## One countable poset
 
-There are very many countable posets. But if each condition has two incompatible extensions, then all of them do the same work.
+All countable posets in which each condition has two incompatible extensions do the same work.
 
 ::: theorem thm:fpos-countable-atomless (The countable atomless posets)
 Let $\mathbb{P}$ be a countable forcing poset in which each condition has two incompatible extensions. Then there is a dense embedding of the tree $\omega^{<\omega}$ into $\mathbb{P}$.
@@ -81,13 +81,11 @@ For the last property we show by induction on $n$ that each $p \in \mathbb{P}$ i
 If $\mathbb{P} \in M$ is countable in $M$, then the theorem is true in $M$, and $M$ has such a map $j$. With @lem:fpos-dense-embedding we see that every such poset gives the same extensions as $\omega^{<\omega}$. So a new real from $\operatorname{Fn}(\omega, 2)$ and a new function from $\operatorname{Fn}(\omega, \omega)$ come together: from one of them you can compute one of the other kind.
 
 ::: example ex:fpos-tree-code (From natural numbers to bits)
-For $\mathbb{P} = 2^{<\omega}$ we can write down a dense embedding. Let
-$$ j(k_0, k_1, \dots, k_{m - 1}) = 0^{k_0}\, 1\, 0^{k_1}\, 1 \cdots 0^{k_{m - 1}}\, 1 , $$
-where $0^k$ stands for $k$ zeros. For example, $j(2, 0, 3) = 00110001$. The values are the empty sequence and all sequences that end with 1. Each $s$ has the extension $s^\frown 1$ of this kind, so the image is dense. If two sequences of numbers differ first at the place $m$, then the two values differ at the first place where one of them has the next 1 and the other one still has 0.
+For $\mathbb{P} = 2^{<\omega}$ we can write down a dense embedding. Let $j(k_0, k_1, \dots, k_{m - 1}) = 0^{k_0}\, 1\, 0^{k_1}\, 1 \cdots 0^{k_{m - 1}}\, 1$, where $0^k$ stands for $k$ zeros. For example, $j(2, 0, 3) = 00110001$. The values are the empty sequence and all sequences that end with 1. Each $s$ has the extension $s^\frown 1$ of this kind, so the image is dense. If two sequences of numbers differ first at the place $m$, then one value has its next 1 where the other one still has 0. So the values are incompatible.
 :::
 
 ::: pitfall
-A dense subset must be dense in the *larger* poset with its own order, and incompatible conditions must stay incompatible. If you keep a subset and forget some of its order, both can fail. And two posets can give the same generic objects without a dense embedding from one to the other. Then compare their completions.
+Two posets can give the same generic objects without a dense embedding from one to the other. If you find none, compare their completions.
 :::
 
 ::: check chk:fpos-embeddings
