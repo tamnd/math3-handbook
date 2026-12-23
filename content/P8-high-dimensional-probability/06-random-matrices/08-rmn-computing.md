@@ -43,8 +43,6 @@ A net of the sphere comes from the proof of @prop:rmn-packing: add points as lon
 
 All distances are at least $\varepsilon$, so by @prop:rmn-volume the program stops with at most $(1 + 2/\varepsilon)^n$ points. The list need not be a net. If the points of the sphere that are not within $\varepsilon$ of the list have the share $\eta$ of the area, then the next $R$ draws all fail only with the probability $(1 - \eta)^R$.
 
-
-
 With $\varepsilon = \frac14$ and $R = 10{,}000$ one run gave $18$ points in the plane, $136$ in $\mathbb{R}^3$ and $808$ in $\mathbb{R}^4$. The bounds $9^n$ are $81$, $729$ and $6{,}561$. Of $10{,}000$ further random points, the first two lists covered all, and the third one left out $4$. For the $250$ columns of @ex:rmn-signs no computer can list a net. The nets of this chapter are tools of proof, and @alg:rmn-singular finds the norm without them.
 
 ::: check chk:rmn-computing

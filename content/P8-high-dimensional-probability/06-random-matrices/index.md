@@ -10,7 +10,7 @@ A matrix is a map of a whole space, and its norm is a maximum over a sphere. The
 One matrix $A$ of $1{,}000 \times 250$ random signs. (a) A histogram of the lengths $\lvert Ax \rvert$ for $250$ independent random unit vectors $x$. (b) A histogram of the $250$ singular values. The dashed lines are at $\sqrt m - \sqrt n$ and $\sqrt m + \sqrt n$, the solid line in each panel is at $\sqrt m$.
 :::
 
-The results are of the same form. A large random $m \times n$ matrix with independent light-tailed entries of variance $1$ has its singular values near the interval from $\sqrt m - \sqrt n$ to $\sqrt m + \sqrt n$. This makes tall random matrices good coordinates for a space of low dimension. It also makes noise in a table small against a signal, so that the eigenvectors of the table show the signal.
+The results are of the same form. A large random $m \times n$ matrix with independent light-tailed entries of variance $1$ and $m \ge n$ has, with a probability near $1$, all its singular values in or near the interval from $\sqrt m - \sqrt n$ to $\sqrt m + \sqrt n$. This makes tall random matrices good coordinates for a space of low dimension. It also makes noise in a table small against a signal, so that the eigenvectors of the table show the signal.
 
 ## Goals
 
