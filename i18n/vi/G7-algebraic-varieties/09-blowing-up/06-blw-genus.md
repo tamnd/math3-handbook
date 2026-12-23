@@ -1,7 +1,7 @@
 ---
 title: "Giống của một đường cong kỳ dị"
 source: content/G7-algebraic-varieties/09-blowing-up/06-blw-genus.md
-source_hash: "4dd4941f"
+source_hash: "632c91c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 Một đường cong phẳng trơn bậc $d$ có giống $(d - 1)(d - 2)/2$ (@thm:cdiv-plane-genus).
 
-::: definition def:blw-genus (Giống hình học)
+::: definition def:blw-genus (Giống hình học) {lean="none: Mathlib has no smooth projective model of a plane curve with its genus, so the geometric genus has no statement there"}
 **Giống hình học của đường cong phẳng** bất khả quy là giống của mô hình xạ ảnh trơn của nó.
 :::
 
 Mỗi điểm kỳ dị làm giảm giống, và lượng giảm do các điểm vô cùng gần xác định.
 
-::: theorem thm:blw-genus (Giống của một đường cong phẳng kỳ dị)
+::: theorem thm:blw-genus (Giống của một đường cong phẳng kỳ dị) {lean="none: Mathlib has no geometric genus of a plane curve and no infinitely near points, so this genus formula has no statement there"}
 Cho $\operatorname{char} k = 0$, và cho $F$ là một đường cong bất khả quy bậc $d$ trong $\mathbb{P}^2$. Giống hình học của nó là
 $$ g = \frac{(d - 1)(d - 2)}{2} - \sum_q \frac{m_q(m_q - 1)}{2} , $$ {#eq:blw-genus}
 trong đó $q$ chạy qua các điểm kỳ dị của $F$ và các điểm vô cùng gần của chúng, và $m_q = m_q(F)$.

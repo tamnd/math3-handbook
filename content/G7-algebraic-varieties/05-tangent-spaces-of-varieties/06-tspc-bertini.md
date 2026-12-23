@@ -15,7 +15,7 @@ Another vector $a$ for $p$ multiplies each equation by a constant. As before, fo
 $$ \sum_{j = 0}^n x_j \frac{\partial F}{\partial x_j} = d \cdot F . $$ {#eq:tspc-euler}
 For a monomial the left side counts its variables, and there are $d$ of them.
 
-::: lemma lem:tspc-chart (The tangent space in a chart)
+::: lemma lem:tspc-chart (The tangent space in a chart) {lean="none: Mathlib has no projective closure of an affine subspace, so the comparison of the projective and affine tangent spaces has no statement there"}
 Let $p \in X \cap U_0$. Then $\mathbb{T}_pX$ is the projective closure of the affine space $p + T_p(X \cap U_0)$ in $U_0 = \mathbb{A}^n$. In particular $\dim \mathbb{T}_pX = \dim T_pX$.
 :::
 
@@ -27,7 +27,7 @@ For $v_0 = 1$ these are the equations of $p + T_p(X \cap U_0)$. The equations de
 
 So $X$ is smooth at $p$ exactly when $\dim \mathbb{T}_pX = \dim_p X$, and we can test this with homogeneous coordinates. For one equation this gives the following. We call a form $F$ of degree $d \ge 1$ in $x_0, \dots, x_n$ a *smooth form* if $F$ and all its partial derivatives have no common zero in $\mathbb{P}^n$. Otherwise it is a *singular form*.
 
-::: proposition prop:tspc-smooth-form (Smooth forms)
+::: proposition prop:tspc-smooth-form (Smooth forms) {lean="none: Mathlib has no Jacobian criterion for hypersurfaces and no smooth hypersurfaces in P^n, so this criterion has no statement there"}
 Let $n \ge 1$, and let $F$ be a form of degree $d \ge 1$. Then $F$ is a smooth form exactly when $F$ has no multiple factor and the hypersurface $V(F)$ is a smooth variety. For a smooth form, $I(V(F)) = (F)$, and $V(F)$ has pure dimension $n - 1$.
 :::
 
@@ -55,7 +55,7 @@ A hyperplane $c_0x_0 + \dots + c_nx_n = 0$ of $\mathbb{P}^n$ is a point $[c_0 : 
 Plane sections of the quadric $x^2 + y^2 - z^2 = 1$. Left: a general plane cuts it in a smooth conic. Right: the tangent plane at $p$ cuts it in two lines that cross at $p$.
 :::
 
-::: theorem thm:tspc-bertini (Bertini's theorem)
+::: theorem thm:tspc-bertini (Bertini's theorem) {lean="none: Mathlib has no theorem on the dimension of fibres and no incidence varieties of hyperplanes, which Bertini's theorem needs"}
 Let $X \subseteq \mathbb{P}^n$ be a smooth irreducible projective variety of dimension $r \ge 1$. There is a nonempty open set $U \subseteq \check{\mathbb{P}}^n$ such that for every hyperplane $H \in U$ the variety $X \cap H$ is nonempty and smooth, of pure dimension $r - 1$.
 :::
 
@@ -81,7 +81,7 @@ Forms of degree $d$ on $X$ are linear forms after the Veronese embedding (@prop:
 
 The forms of degree $d$ in $x_0, \dots, x_n$, up to constant factors, are the points of a projective space $\mathbb{P}^N$ with $N = \binom{n + d}{d} - 1$. How many of them are singular?
 
-::: proposition prop:tspc-general-hypersurface (Smooth forms are general)
+::: proposition prop:tspc-general-hypersurface (Smooth forms are general) {lean="none: Mathlib has no discriminant of forms of degree d and no incidence variety of singular forms, so this statement is not there"}
 Let $n \ge 1$ and $d \ge 1$. The smooth forms are a nonempty open subset of $\mathbb{P}^N$. If $d \ge 2$, the singular forms are an irreducible closed subset of dimension $N - 1$, and they are the zero set of one polynomial in the coefficients.
 :::
 

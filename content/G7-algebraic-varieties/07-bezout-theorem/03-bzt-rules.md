@@ -47,7 +47,7 @@ $$ i_0(y^2 - x^3, x^2y) = 4 + i_0(x^3, y) = 4 + 3 = 7 . $$
 
 At a smooth point of $F$ the number is an order that we know.
 
-::: proposition prop:bzt-order (The number at a smooth point)
+::: proposition prop:bzt-order (The number at a smooth point) {lean="none: Mathlib has no local ring of a plane curve at a smooth point as a discrete valuation ring, so the comparison of i_p(F, G) with the order of G has no statement there"}
 Let $F$ and $G$ be nonzero forms, let $p$ be a smooth point of the curve $F$, and let $F_1$ be the component of $F$ through $p$.
 
 1. If $F_1$ does not divide $G$, then $i_p(F, G) = \operatorname{ord}_p(G)$, the order of the form $G$ at $p$ on $V(F_1)$.
@@ -62,7 +62,7 @@ Part 2 is contained in @prop:bzt-finite. For part 1 pass to an affine part and l
 
 If $p$ is singular on both curves, the multiplicities give a lower bound.
 
-::: proposition prop:bzt-multiplicities (Multiplicities and the intersection number)
+::: proposition prop:bzt-multiplicities (Multiplicities and the intersection number) {lean="none: Mathlib has no multiplicities of plane curves together with intersection numbers in the local ring, so this inequality and its case of equality have no statement there"}
 Let $F$ and $G$ be nonzero forms and $p \in \mathbb{P}^2$. Then
 $$ i_p(F, G) \ge m_p(F)\,m_p(G) . $$
 Equality holds if and only if $F$ and $G$ have no common tangent line at $p$.

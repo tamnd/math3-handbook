@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ đa thức"
 source: content/G7-algebraic-varieties/01-affine-varieties/05-avar-maps.md
-source_hash: "03e705cc"
+source_hash: "ee7d2cbd"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Một hệ quả là bao đóng của $\varphi(X)$ là bất khả quy khi $X$ l
 
 ## Ánh xạ là đồng cấu
 
-::: theorem thm:avar-pullback (Ánh xạ đa thức và đồng cấu)
+::: theorem thm:avar-pullback (Ánh xạ đa thức và đồng cấu) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the bijection with the homomorphisms of coordinate rings has no statement there"}
 Cho $X$ và $Y$ là các đa tạp afin. Ánh xạ $\varphi \mapsto \varphi^*$ là một song ánh từ các ánh xạ đa thức $X \to Y$ đến các đồng cấu $k$-đại số $k[Y] \to k[X]$. Một ánh xạ đa thức $\varphi$ là một đẳng cấu khi và chỉ khi $\varphi^*$ là một đẳng cấu.
 :::
 
@@ -61,7 +61,7 @@ Vậy các đa tạp đẳng cấu có các vành tọa độ đẳng cấu, v�
 
 Một ánh xạ đa thức $\varphi : X \to Y$ được gọi là trội nếu $\varphi(X)$ trù mật trong $Y$. Phép chiếu từ hypebol xuống đường thẳng là trội và không là toàn ánh.
 
-::: proposition prop:avar-pullback-properties (Kéo lùi đơn ánh và toàn ánh)
+::: proposition prop:avar-pullback-properties (Kéo lùi đơn ánh và toàn ánh) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the closure of the image and closed embeddings have no statement there"}
 Cho $\varphi : X \to Y$ là một ánh xạ đa thức giữa các đa tạp afin.
 
 1. Bao đóng của $\varphi(X)$ trong $Y$ là $V(\ker \varphi^*)$. Vậy $\varphi$ là trội khi và chỉ khi $\varphi^*$ là đơn ánh.

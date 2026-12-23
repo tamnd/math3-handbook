@@ -6,7 +6,7 @@ title: Projective varieties are complete
 
 In the Zariski topology every variety is compact in the sense of open covers, even $\mathbb{A}^1$. So this notion does not separate $\mathbb{A}^1$ from $\mathbb{P}^1$. Topology has another description of compact spaces: $K$ is compact if and only if for every space $Y$ the projection $K \times Y \to Y$ sends closed sets to closed sets. This one works for varieties.
 
-::: definition def:mrat-complete (Complete variety)
+::: definition def:mrat-complete (Complete variety) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which the definition of a complete variety needs"}
 A quasi-projective variety $X$ is a **complete variety** if for every quasi-projective variety $Y$ the projection $X \times Y \to Y$ sends closed sets to closed sets.
 :::
 
@@ -18,7 +18,7 @@ Two closed sets over the line with the coordinate $y$, and their images on it. L
 
 ## The theorem
 
-::: theorem thm:mrat-complete (Projective varieties are complete)
+::: theorem thm:mrat-complete (Projective varieties are complete) {lean="none: Mathlib has no product of quasi-projective varieties and no elimination theory, which the main theorem of elimination needs"}
 Let $X$ be a projective variety and $Y$ a quasi-projective variety. If $Z \subseteq X \times Y$ is closed, then its image under the projection $X \times Y \to Y$ is closed in $Y$.
 :::
 
@@ -44,7 +44,7 @@ The proof is a method of elimination. The image is the common zero set of all $N
 
 ## Consequences
 
-::: corollary cor:mrat-image (The image of a projective variety)
+::: corollary cor:mrat-image (The image of a projective variety) {lean="none: Mathlib has no completeness of projective varieties, so the closed image of a projective variety has no statement there"}
 Let $X$ be a projective variety and $\varphi : X \to Y$ a morphism to a quasi-projective variety. Then $\varphi(X)$ is closed in $Y$.
 :::
 
@@ -52,7 +52,7 @@ Let $X$ be a projective variety and $\varphi : X \to Y$ a morphism to a quasi-pr
 The graph of $\varphi$ is closed in $X \times Y$ by @prop:mrat-graph, and $\varphi(X)$ is its image in $Y$.
 :::
 
-::: corollary cor:mrat-constant (Regular functions on a projective variety)
+::: corollary cor:mrat-constant (Regular functions on a projective variety) {lean="none: Mathlib has no regular functions on projective varieties and no completeness theorem, so their constancy has no statement there"}
 Let $X$ be a projective variety and $f \in \mathcal{O}_X(X)$. If $X$ is irreducible, or only connected, then $f$ is constant. In general $f$ is constant on each connected component of $X$.
 :::
 
@@ -60,7 +60,7 @@ Let $X$ be a projective variety and $f \in \mathcal{O}_X(X)$. If $X$ is irreduci
 Regard $f$ as a morphism $X \to \mathbb{A}^1 \subseteq \mathbb{P}^1$. By @cor:mrat-image the image is closed in $\mathbb{P}^1$, and it does not contain the point at infinity. The closed subsets of $\mathbb{P}^1$ other than $\mathbb{P}^1$ are finite, so the image is finite. If $X$ is connected, then the image is connected, so it is one point. An irreducible space is connected. For the last statement, apply this to the connected components. Each of them is a union of some of the finitely many irreducible components, so it is closed in $X$ and projective.
 :::
 
-::: corollary cor:mrat-affine-projective (Affine and projective)
+::: corollary cor:mrat-affine-projective (Affine and projective) {lean="none: Mathlib has no completeness of projective varieties and no morphisms to affine varieties as sets of points, so this corollary has no statement there"}
 A morphism from an irreducible projective variety to an affine variety is constant. A quasi-projective variety that is both projective and affine is a finite set.
 :::
 

@@ -1,20 +1,20 @@
 ---
 title: "Phép dán"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/04-vspc-gluing.md
-source_hash: "59dfb8de"
+source_hash: "66f9e9e1"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Tiền đa tạp
 
-::: definition def:vspc-prevariety (Tiền đa tạp)
+::: definition def:vspc-prevariety (Tiền đa tạp) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine open subsets of them as affine varieties, so prevarieties have no statement there"}
 Một **tiền đa tạp** là một không gian với các hàm và là hợp của hữu hạn tập con mở afin.
 :::
 
 Một tập con mở được gọi là afin nếu nó là một đa tạp afin với các hàm của cả không gian. Mọi đa tạp tựa xạ ảnh là một tiền đa tạp: nó có một phủ hữu hạn bởi các tập mở afin.
 
-::: lemma lem:vspc-prevariety (Các tính chất đầu tiên)
+::: lemma lem:vspc-prevariety (Các tính chất đầu tiên) {lean="none: Mathlib has no prevarieties as spaces with functions, so these first properties have no statement there"}
 Cho $X$ là một tiền đa tạp.
 
 1. Các tập mở afin là một cơ sở của tôpô của $X$, và các điểm là đóng.
@@ -41,7 +41,7 @@ $$ \varphi_{ij}(U_{ij} \cap U_{il}) = U_{ji} \cap U_{jl} \quad \text{và} \quad 
 
 Điều kiện @eq:vspc-triple nói rằng đường đi từ trang $i$ đến trang $l$ qua trang $j$ cho cùng một điểm như đường đi trực tiếp. **Phép dán các đa tạp** theo dữ liệu này là tiền đa tạp của định lý tiếp theo.
 
-::: theorem thm:vspc-gluing (Phép dán)
+::: theorem thm:vspc-gluing (Phép dán) {lean="none: Mathlib has gluing of schemes, but not of prevarieties as spaces with functions with the data of the book"}
 Cho trước dữ liệu dán sao cho @eq:vspc-inverse và @eq:vspc-triple đúng.
 
 1. Có một tiền đa tạp $X$ và các ánh xạ $\psi_i : X_i \to X$ với các tính chất sau. Mỗi $\psi_i$ là một đẳng cấu lên một tập con mở của $X$, và các tập $\psi_i(X_i)$ phủ $X$. Hơn nữa $\psi_i(U_{ij}) = \psi_i(X_i) \cap \psi_j(X_j)$, và $\psi_i = \psi_j \circ \varphi_{ij}$ trên $U_{ij}$.
@@ -75,7 +75,7 @@ Ba trang của $\mathbb{P}^2$, vẽ với các điểm thực. Mỗi trang thi�
 
 Một tích của các đa tạp afin là một đa tạp afin, và các tập đóng của nó nhiều hơn các tích của các tập đóng. Với các tiền đa tạp ta dán các tích của các mảnh afin.
 
-::: proposition prop:vspc-products (Tích của các tiền đa tạp)
+::: proposition prop:vspc-products (Tích của các tiền đa tạp) {lean="none: Mathlib has products of schemes, but not of prevarieties as spaces with functions with the universal property of the book"}
 Cho $X$ và $Y$ là các tiền đa tạp. Có đúng một cấu trúc tiền đa tạp trên tập $X \times Y$ các cặp với tính chất sau. Các phép chiếu lên $X$ và $Y$ là các cấu xạ, và với mọi cấu xạ $\alpha : T \to X$ và $\beta : T \to Y$ của một không gian với các hàm $T$, ánh xạ $(\alpha, \beta) : T \to X \times Y$ là một cấu xạ. Nếu $U \subseteq X$ và $V \subseteq Y$ là các tập mở afin thì $U \times V$ là một tập con mở afin với vành $k[U] \otimes_k k[V]$. Nếu $X$ và $Y$ bất khả quy thì $X \times Y$ bất khả quy.
 :::
 
@@ -93,11 +93,11 @@ Với $X$ và $Y$ tựa xạ ảnh, đây là tích của Chương 3. Tích $P$ 
 
 Trên đường thẳng có hai gốc, hai phép nhúng của $\mathbb{A}^1$ trùng nhau bên ngoài $t = 0$, nhưng không trùng nhau tại $0$. Vậy hai cấu xạ có thể trùng nhau trên một tập trù mật mà vẫn khác nhau. Định nghĩa tiếp theo loại trừ điều này.
 
-::: definition def:vspc-variety (Đa tạp)
+::: definition def:vspc-variety (Đa tạp) {lean="none: Mathlib has no products of prevarieties as spaces with functions, which separated prevarieties need"}
 Một tiền đa tạp $X$ là một **tiền đa tạp tách** nếu đường chéo $\Delta_X = \{ (p, p) : p \in X \}$ là một tập con đóng của $X \times X$. Một **đa tạp đại số trừu tượng**, hay nói ngắn gọn là một đa tạp, là một tiền đa tạp tách.
 :::
 
-::: proposition prop:vspc-separated (Tính tách cho ta điều gì)
+::: proposition prop:vspc-separated (Tính tách cho ta điều gì) {lean="none: Mathlib has no products of prevarieties and no separated prevarieties, so these statements have no statement there"}
 1. Cho $X$ là một đa tạp, $T$ là một không gian với các hàm, và $\alpha, \beta : T \to X$ là các cấu xạ. Tập các điểm mà tại đó $\alpha = \beta$ là đóng trong $T$. Nếu $T$ là một tiền đa tạp thì đồ thị của $\alpha$ là đóng trong $T \times X$.
 2. Cho $X$ là phép dán của $X_1, \dots, X_r$. Khi đó $X$ là tách khi và chỉ khi với mọi $i, j$ tập
 $$ \Gamma_{ij} = \{ (p, \varphi_{ij}(p)) : p \in U_{ij} \} $$ {#eq:vspc-graph}
