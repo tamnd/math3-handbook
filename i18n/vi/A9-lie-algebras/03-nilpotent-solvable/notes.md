@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A9-lie-algebras/03-nilpotent-solvable/notes.md
-source_hash: "4c27a2d7"
+source_hash: "db6a09e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Jacobson đưa định lý Engel về dạng tổng quát của nó, cho các t�
 
 ## Đi tiếp từ đây
 
-Chương 4 cho các tiêu chuẩn Cartan, kiểm tra tính giải được và tính nửa đơn bằng dạng vết $\operatorname{tr}(xy)$. Một trong số đó nói rằng, trong đặc số $0$, $L$ nửa đơn khi và chỉ khi dạng Killing của nó không suy biến, và chứng minh dùng @prop:nsol-no-abelian. Chương 5 chỉ ra rằng mỗi đại số nửa đơn là một tổng trực tiếp của các iđêan đơn, chứng minh định lý Weyl về tính hoàn toàn khả quy và trở lại với định lý Levi. Chương 6 dựng các đại số con Cartan. Chúng là các đại số con lũy linh, nên định lý Engel và các không gian trọng của định lý Lie xuất hiện ở đó.
+Chương 4 cho các tiêu chuẩn Cartan, kiểm tra tính giải được và tính nửa đơn bằng dạng vết $\operatorname{tr}(xy)$. Một trong số đó nói rằng, trong đặc số $0$, $L$ nửa đơn khi và chỉ khi dạng Killing của nó không suy biến, và chứng minh dùng @prop:nsol-no-abelian. Chương 4 cũng chỉ ra rằng mỗi đại số nửa đơn là một tổng trực tiếp của các iđêan đơn. Chương 5 chứng minh định lý Weyl về tính hoàn toàn khả quy và trở lại với định lý Levi. Chương 6 dựng các đại số con Cartan. Chúng là các đại số con lũy linh, nên định lý Engel và các không gian trọng của định lý Lie xuất hiện ở đó.
 
-Trong Mathlib [@mathlib2026] hai dãy là `LieAlgebra.derivedSeries` và `LieModule.lowerCentralSeries`. Các đại số giải được và lũy linh là `LieAlgebra.IsSolvable` và `LieRing.IsNilpotent`, và căn là `LieAlgebra.radical`. @lem:nsol-ad-of-nilpotent là `LieAlgebra.isNilpotent_ad_of_isNilpotent`, và @thm:nsol-engel là `LieAlgebra.isNilpotent_iff_forall`. @thm:nsol-lie là `LieModule.exists_nontrivial_weightSpace_of_isSolvable`. Các đại số nửa đơn theo nghĩa của chương này là `LieAlgebra.HasTrivialRadical`, còn `LieAlgebra.IsSemisimple` là dạng của Chương 5, một tổng các iđêan đơn. Ngoài ra @prop:nsol-no-abelian là `LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals`. @prop:nsol-char-p và @prop:nsol-dim-three chưa có trong Mathlib.
+Trong Mathlib [@mathlib2026] hai dãy là `LieAlgebra.derivedSeries` và `LieModule.lowerCentralSeries`. Các đại số giải được và lũy linh là `LieAlgebra.IsSolvable` và `LieRing.IsNilpotent`, và căn là `LieAlgebra.radical`. @lem:nsol-ad-of-nilpotent là `LieAlgebra.isNilpotent_ad_of_isNilpotent`, và @thm:nsol-engel là `LieAlgebra.isNilpotent_iff_forall`. @thm:nsol-lie là `LieModule.exists_nontrivial_weightSpace_of_isSolvable`. Các đại số nửa đơn theo nghĩa của chương này là `LieAlgebra.HasTrivialRadical`, còn `LieAlgebra.IsSemisimple` là dạng của Chương 4, một tổng các iđêan đơn. Ngoài ra @prop:nsol-no-abelian là `LieAlgebra.hasTrivialRadical_iff_no_abelian_ideals`. @prop:nsol-char-p và @prop:nsol-dim-three chưa có trong Mathlib.
 
 ## Sách khác
 

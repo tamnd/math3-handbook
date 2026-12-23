@@ -79,7 +79,7 @@ $A = (1 - a) I + a J$, where $J$ is the matrix of ones, whose eigenvalues are 3,
 ::: solution exr:itm-gs-1d
 1. $(D - L)^{-1} = \begin{pmatrix} \frac{1}{2} & 0 & 0 \\ \frac{1}{4} & \frac{1}{2} & 0 \\ \frac{1}{8} & \frac{1}{4} & \frac{1}{2} \end{pmatrix}$ and $G_{GS} = \begin{pmatrix} 0 & \frac{1}{2} & 0 \\ 0 & \frac{1}{4} & \frac{1}{2} \\ 0 & \frac{1}{8} & \frac{1}{4} \end{pmatrix}$.
 2. Expanding along the first column, the eigenvalues are 0 and those of $\begin{pmatrix} \frac{1}{4} & \frac{1}{2} \\ \frac{1}{8} & \frac{1}{4} \end{pmatrix}$, whose trace is $\frac{1}{2}$ and determinant 0. So they are 0, 0 and $\frac{1}{2}$. The eigenvalues of $G_J$ are $\frac{\sqrt{2}}{2}$, 0 and $-\frac{\sqrt{2}}{2}$, and $(\pm\frac{\sqrt{2}}{2})^{2} = \frac{1}{2}$.
-3. The relation concerns only nonzero $\lambda$, and $\mu = 0$ would give $\lambda = 0$. The eigenvalue 0 of $G_{GS}$ has multiplicity 2: the first column is zero, because the old value of $x_1$ is never used, and the rank of $G_{GS}$ is 2.
+3. The relation concerns only nonzero $\lambda$, and $\mu = 0$ would give $\lambda = 0$. The eigenvalue 0 of $G_{GS}$ has algebraic multiplicity 2, by part 2. One zero comes from the first column, which is zero because the old value of $x_1$ is never used, and the other from the $2 \times 2$ block, whose determinant is 0. The rank of $G_{GS}$ is 2, so the eigenspace of 0 has only dimension 1.
 :::
 
 ::: solution exr:itm-sor-two

@@ -10913,6 +10913,76 @@
   home: G12/12-lattices/05-mahl-criterion
   prerequisites: [space-of-lattices, siegel-set]
   mathlib: none
+- id: cartan-involution
+  term:
+    en: Cartan involution
+    vi: phép đối hợp Cartan
+  forms:
+    en: [Cartan involutions]
+    vi: [các phép đối hợp Cartan]
+  home: G12/11-noncompact-groups/02-ncss-involution
+  prerequisites: [killing-form]
+  mathlib: none
+- id: cartan-decomposition
+  term:
+    en: Cartan decomposition
+    vi: phân tích Cartan
+  forms:
+    en: [Cartan decompositions]
+    vi: [các phân tích Cartan]
+  home: G12/11-noncompact-groups/03-ncss-cartan
+  prerequisites: [cartan-involution]
+  mathlib: none
+- id: restricted-root
+  term:
+    en: restricted root
+    vi: nghiệm hạn chế
+  forms:
+    en: [restricted roots]
+    vi: [các nghiệm hạn chế]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [cartan-involution, root-system]
+  mathlib: none
+- id: real-rank
+  term:
+    en: real rank
+    vi: hạng thực
+  forms:
+    en: [real ranks]
+    vi: [các hạng thực]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [restricted-root]
+  mathlib: none
+- id: iwasawa-decomposition
+  term:
+    en: Iwasawa decomposition
+    vi: phân tích Iwasawa
+  forms:
+    en: [Iwasawa decompositions]
+    vi: [các phân tích Iwasawa]
+  home: G12/11-noncompact-groups/05-ncss-iwasawa
+  prerequisites: [cartan-decomposition, restricted-root]
+  mathlib: none
+- id: real-parabolic-subgroup
+  term:
+    en: standard real parabolic subgroup
+    vi: nhóm con parabolic thực chuẩn
+  forms:
+    en: [standard real parabolic subgroups]
+    vi: [các nhóm con parabolic thực chuẩn]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [iwasawa-decomposition]
+  mathlib: none
+- id: bruhat-decomposition-real
+  term:
+    en: Bruhat decomposition of a real group
+    vi: phân tích Bruhat của một nhóm thực
+  forms:
+    en: [Bruhat decompositions of a real group]
+    vi: [các phân tích Bruhat của một nhóm thực]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [real-parabolic-subgroup]
+  mathlib: none
 - id: compact-real-form
   term:
     en: compact real form
@@ -10985,3 +11055,70 @@
     vi: [các phép nhúng Whitney đóng]
   home: G9/01-sard-theorem/07-msrd-whitney
   prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]
+# G9 Differential Topology, Chapter 2: transversality.
+- id: whitney-approximation-theorem
+  term:
+    en: Whitney approximation theorem
+    vi: định lý xấp xỉ Whitney
+  home: G9/02-transversality/03-trnv-approximation
+  prerequisites: [smooth-retraction, smooth-partition-of-unity, tubular-neighbourhood]
+- id: transversality-homotopy-theorem
+  term:
+    en: transversality homotopy theorem
+    vi: định lý đồng luân về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transverse-maps, smooth-homotopy, sard-theorem]
+- id: transversality-extension-theorem
+  term:
+    en: transversality extension theorem
+    vi: định lý mở rộng về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transversality-homotopy-theorem]
+- id: stable-class-of-maps
+  term:
+    en: stable class of maps
+    vi: lớp ánh xạ ổn định
+  forms:
+    en: [stable classes of maps, stable class]
+    vi: [các lớp ánh xạ ổn định, lớp ổn định]
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [smooth-map-of-manifolds]
+- id: strong-c1-topology
+  term:
+    en: strong $C^1$ topology
+    vi: tôpô $C^1$ mạnh
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [stable-class-of-maps]
+- id: jet-of-map
+  term:
+    en: jet of a map
+    vi: jet của một ánh xạ
+  forms:
+    en: [jets of maps, jet, jets]
+    vi: [các jet của ánh xạ, jet]
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [smooth-map-of-manifolds]
+- id: jet-transversality-theorem
+  term:
+    en: jet transversality theorem
+    vi: định lý hoành cho jet
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [jet-of-map, transverse-maps, sard-theorem]
+- id: fold-point
+  term:
+    en: fold point
+    vi: điểm gấp
+  forms:
+    en: [fold points, fold, folds]
+    vi: [các điểm gấp]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [jet-of-map, critical-point-smooth-map]
+- id: cusp-point
+  term:
+    en: cusp point
+    vi: điểm lùi
+  forms:
+    en: [cusp points]
+    vi: [các điểm lùi]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [fold-point]

@@ -1,0 +1,41 @@
+---
+title: Computing
+---
+
+The definition of $d_T(x, A)$ is a supremum over all prices. @prop:tcd-hull turns it into a geometric problem: find the point nearest to $0$ in the convex hull $V$ of a finite set $U \subseteq \{0, 1\}^n$. We keep a point $v = \sum_j w_j u_j$ of the hull with its weights and improve it.
+
+Each point of the hull gives two bounds, and they tell us when to stop.
+
+::: proposition prop:tcd-certify (An error bound for each point) {lean="none: it uses the convex distance"}
+Let $U = U(x, A)$ and $V = V(x, A)$, and let $v \in V$ with $v \ne 0$. Then
+$$ \frac{\min_{u \in U} \langle v, u \rangle}{\lvert v \rvert} \le d_T(x, A) \le \lvert v \rvert . $$ {#eq:tcd-certify}
+:::
+
+::: proof
+The upper bound is @prop:tcd-hull. The coordinates of $v$ are not negative, so $\alpha = v/\lvert v \rvert$ is allowed in @eq:tcd-convex-distance. It gives the lower bound.
+:::
+
+If the two bounds are equal, $v$ is the nearest point.
+
+::: algorithm alg:tcd-least-norm (The least norm in a convex hull)
+Input: vectors $u_1, \ldots, u_N$ with no negative coordinates, and a tolerance $\tau > 0$.
+
+1. Let $v$ be the shortest of the vectors. Give it the weight $1$ and the others the weight $0$.
+2. If $\lvert v \rvert \le \tau$, return the bounds $0$ and $\lvert v \rvert$.
+3. Let $u_p$ have the least value of $\langle v, u_j \rangle$ over all $j$, and let $u_q$ have the largest value over all $j$ with a positive weight $w_j$.
+4. If $\lvert v \rvert - \langle v, u_p \rangle / \lvert v \rvert \le \tau$, return the bounds $\langle v, u_p \rangle / \lvert v \rvert$ and $\lvert v \rvert$.
+5. Put $s = \min\big( w_q, \langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2 \big)$. Move the weight $s$ from $u_q$ to $u_p$, so $v$ becomes $v + s(u_p - u_q)$. Go to step 2.
+:::
+
+The function `LeastNorm` in `examples/P8/convexdist/convexdist.go` is this algorithm, and `Distance` applies it to the patterns of a point and a set.
+
+*Why it works.* The returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. So $\lvert v + s(u_p - u_q) \rvert$ decreases in $s$ from $0$ to $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$, and each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
+
+For @ex:tcd-two-points one step is enough. The start is $v = (0, 0, 1)$, with $u_p = (1, 1, 0)$ and $u_q = v$. Then $s = \min(1, \frac13)$, and the new point is $(\frac13, \frac13, \frac23)$. Both bounds are now $\sqrt{2/3}$.
+
+The tests check @eq:tcd-talagrand for all $255$ nonempty subsets of $\{0, 1\}^3$ and three laws of the bits.
+
+::: check chk:tcd-computing
+1. What does the algorithm return if $x \in A$?
+2. The hull of the patterns $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$ has the nearest point $\frac13 (1, 1, 1)$. Which bounds does @eq:tcd-certify give for $v = (\frac12, \frac12, 0)$?
+:::

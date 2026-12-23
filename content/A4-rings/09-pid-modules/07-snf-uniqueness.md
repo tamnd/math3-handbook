@@ -40,7 +40,7 @@ The elementary divisors $p^3, p^2, p^2, p$ of a module as a diagram with rows of
 :::
 
 ::: pitfall pit:snf-matrix-not-module (A matrix is not a module)
-Two presentation matrices of one module need not be equivalent. They may have different sizes, and they may differ by diagonal entries that are units, as $(2)$ and $\operatorname{diag}(1, 2)$ do. What @thm:snf-uniqueness says is that the diagonal entries that are not units, and the number of zero columns added to make the matrix square, are the same for all of them.
+Two presentation matrices of one module need not be equivalent. They may have different sizes, and they may differ by diagonal entries that are units, as $(2)$ and $\operatorname{diag}(1, 2)$ do. What @thm:snf-uniqueness says is about their Smith normal forms: the nonzero diagonal entries that are not units, each up to a unit, and the number of rows minus the rank, are the same for all of them.
 :::
 
 ::: check chk:snf-uniqueness

@@ -1,7 +1,7 @@
 ---
 title: Định lý lớn Fermat
 source: content/T1-elementary-number-theory/09-diophantine/06-dio-flt.md
-source_hash: "e13b13bd"
+source_hash: "2f53e405"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Euler xử lý $n = 3$ trong cuốn Algebra năm 1770 [@euler1770]. Chứng minh
 
 ## Kummer và các số nguyên chia đường tròn
 
-Với một số nguyên tố lẻ $p$, cho $\zeta$ là một căn phức bậc $p$ của đơn vị. Khi đó
+Với một số nguyên tố lẻ $p$, cho $\zeta \neq 1$ là một căn phức bậc $p$ của đơn vị. Khi đó
 $$
 x^p + y^p = (x + y)(x + \zeta y)(x + \zeta^2 y) \cdots (x + \zeta^{p - 1} y) .
 $$

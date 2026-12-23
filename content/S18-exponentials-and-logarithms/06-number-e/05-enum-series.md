@@ -47,7 +47,7 @@ $$ \left(1 - \frac1n\right)\cdots\left(1 - \frac{k-1}{n}\right) \ge 1 - \frac{1 
 So the terms of @prop:enum-expand for $k \le j$ are at least $\left(1 - \frac{j^2}{n}\right)\frac{1}{k!}$, and $e > a_n \ge \left(1 - \frac{j^2}{n}\right) s_j > s_j - \frac{3j^2}{n}$, since $s_j < 3$. The same holds with $j + 1$ in place of $j$. If $e$ were less than $s_{j+1}$, a large $n$ would give $\frac{3(j+1)^2}{n} < s_{j+1} - e$, which is impossible. So $e \ge s_{j+1} > s_j$.
 :::
 
-The bound $\frac{1}{j! \, j}$ shrinks fast. For $j = 10$ it is less than $0.000\,000\,03$, so ten terms give $e$ to seven decimals. Compare this with the row $a_n$, which needs $n$ near a million for six decimals (@fig:enum-race).
+The bound $\frac{1}{j! \, j}$ shrinks fast. For $j = 10$ it is less than $0.000\,000\,03$, so the eleven terms from $\frac{1}{0!}$ to $\frac{1}{10!}$ give $e$ to seven decimals. Compare this with the row $a_n$, which needs $n$ in the millions for six decimals (@fig:enum-race).
 
 | $j$ | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|

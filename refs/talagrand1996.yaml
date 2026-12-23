@@ -1,0 +1,12 @@
+key: talagrand1996
+type: article
+authors: [Michel Talagrand]
+title: A new look at independence
+journal: The Annals of Probability
+volume: 24
+number: 1
+year: 1996
+pages: 1-34
+doi: 10.1214/aop/1042644705
+open: true
+note: A survey of concentration in product spaces for a wide audience. It presents the convex distance inequality and its use for random sums, tours and increasing subsequences.
