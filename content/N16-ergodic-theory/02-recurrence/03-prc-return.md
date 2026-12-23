@@ -68,7 +68,7 @@ The induced transformation of the golden rotation on $A = [0, 0.1)$. Upper bar: 
 ::: example ex:prc-coin (Two words in coin tosses)
 Let $T$ be the shift on the sequences of fair coin tosses, and let $A$ be the cylinder of a word of three letters. The system is ergodic (@prop:mps-bernoulli-ergodic) and $\mu(A) = \frac18$. So after the word $000$ we wait $8$ tosses on average for the next $000$, and after $001$ also $8$ for the next $001$.
 
-How many tosses pass on average until the word is complete, if we start with none? For $000$ let $e_j$ be the mean number of tosses still to come if the last $j$ tosses were $0$. Then $e_0 = 1 + \frac12 e_1 + \frac12 e_0$, $e_1 = 1 + \frac12 e_2 + \frac12 e_0$ and $e_2 = 1 + \frac12 e_0$, so $e_0 = 14$. For $001$ a third zero in a row loses nothing, so the last equation becomes $e_2 = 1 + \frac12 e_2$, and $e_0 = 8$.
+How many tosses pass on average until the word is complete, if we start with none? This mean is finite, since each block of three tosses is the word with the probability $\frac18$. For $000$ let $e_j$ be the mean number of tosses still to come if the last $j$ tosses were $0$. Then $e_0 = 1 + \frac12 e_1 + \frac12 e_0$, $e_1 = 1 + \frac12 e_2 + \frac12 e_0$ and $e_2 = 1 + \frac12 e_0$, so $e_0 = 14$. For $001$ a third zero in a row loses nothing, so the last equation becomes $e_2 = 1 + \frac12 e_2$, and $e_0 = 8$.
 :::
 
 Why do $14$ and $8$ differ? The words $000$ come in groups: the next toss completes another $000$ with the probability $\frac12$, and to make up for this the other waits are long. A start at a random time is likely to be in a long gap. @exr:prc-waiting makes this exact: the mean of $r_A$ over $X$ is $\frac12 \int_A r_A (r_A + 1) \, d\mu$.

@@ -140,9 +140,9 @@ For $N \to \infty$ the sum on the left grows to $\infty$ almost everywhere. By m
 :::
 
 ::: solution exr:prc-cat-period
-We compute with matrices modulo $N$. The matrix $A$ has the trace $3$ and the determinant $1$, so $A^2 = 3A - I$. By induction each power of $A$ is in the set $R = \{ aI + bA : a, b \in \mathbb{Z}/N \}$. This set has at most $N^2$ elements, and one of them is the zero matrix. A power of $A$ is invertible, so it is not zero.
+We compute with matrices modulo $N$. The matrix $A$ has the trace $3$ and the determinant $1$, so $A^2 = 3A - I$. By induction each power of $A$ is in the set $R = \{ aI + bA : a, b \in \mathbb{Z}/N \}$. This set has at most $N^2$ elements, and one of them is the zero matrix. A power of $A$ is invertible and $N \ge 2$, so it is not zero.
 
-Let $p$ be the period. The powers $A, A^2, \dots, A^p$ are different, because $A^i = A^j$ with $i < j$ gives $A^{j-i} = I$ and so $j - i \ge p$. Hence $p \le N^2 - 1$. The proof does not use that $N$ is a prime, only that $N \ge 2$.
+Let $p$ be the period. The powers $A, A^2, \dots, A^p$ are different, because $A^i = A^j$ with $i < j$ gives $A^{j-i} = I$ and so $j - i \ge p$. Hence $p \le N^2 - 1$.
 :::
 
 ::: solution exr:prc-boshernitzan

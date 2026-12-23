@@ -33,8 +33,8 @@ def periods(c):
     for n, p in P.items():
         if n not in (124, 128, 150):
             c.point((n, p), color="accent", r=0.8)
-    for n, pos in ((124, "below"), (128, "above left"), (150, "above left")):
+    for n in (124, 128, 150):
         c.point((n, P[n]), color="ink", r=1.8)
-    c.label((150, 300), "(150, 300)", pos="above left", size="footnotesize", gap=3, halo=True)
-    c.label((128, 96), "(128, 96)", pos="above left", size="footnotesize", gap=3, halo=True)
-    c.label((124, 15), "(124, 15)", pos="above left", size="footnotesize", gap=3, halo=True)
+    # a key in the empty corner above the line 3N, so that no label covers a dot
+    c.point((14, 800), color="ink", r=1.8)
+    c.label((14, 800), r"(124, 15),\\ (128, 96),\\ (150, 300)", pos="right", size="footnotesize", gap=5)

@@ -25,7 +25,7 @@ $$ B = \bigcup_{k \ge 1} E_{kn} . $$
 If $T$ is invertible, then $T^i B' = T^{-(n - 1 - i)}B$, so the images of $B'$ are the same sets in the opposite order.
 :::
 
-Ergodicity gives the entry into $A$, however small $A$ is. The identity map has no tower of height $2$ at all. For the cyclic permutation of three points, which has atoms, a tower of height $2$ covers only two of them. Without an inverse the images $T^j B'$ need not be disjoint, and the preimages are the right floors.
+Ergodicity gives the entry into $A$, however small $A$ is. The identity map has no tower of height $2$ at all. For the cyclic permutation of three points, which has atoms, a tower of height $2$ covers only two of them. Without an inverse, $T^j B'$ is only a subset of the floor $T^{-(n-1-j)}B$, perhaps not a measurable one.
 
 For an invertible $T$ we can also cut the columns of @fig:prc-kac from the bottom into blocks of $n$ floors. In each column at most $n - 1$ floors are left over. @fig:prc-rokhlin shows this for the golden rotation, $A = [0, 0.1)$ and $n = 6$. The error set is large, because $A$ is not small.
 

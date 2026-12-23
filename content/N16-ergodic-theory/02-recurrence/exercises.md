@@ -58,7 +58,7 @@ Let $T$ keep a σ-finite measure $\mu$, and let $f > 0$ be integrable with $\sum
 :::
 
 ::: exercise exr:prc-cat-period {level=3}
-The program finds that the period of the cat map on the grid is at most $3N$ for $N \le 300$. Prove that it is at most $N^2 - 1$ if $N$ is a prime.
+The program finds that the period of the cat map on the grid is at most $3N$ for $N \le 300$. Prove that it is at most $N^2 - 1$ for each $N \ge 2$.
 :::
 
 ::: exercise exr:prc-boshernitzan {level=4 source=boshernitzan1993}

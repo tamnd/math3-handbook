@@ -2,8 +2,8 @@
 A = [0, 0.1).
 
 Panel (a) cuts each column into blocks of 6 floors from the bottom. The floors that are left over are the error set.
-Panel (b) puts the blocks side by side: the base B and its images up to T^5 B, with the error set beside. The program
-checks the widths, that 6 mu(B) + mu(E) = 1, and that mu(E) is below 5 mu(A).
+Panel (b) puts the blocks side by side: the base B' and its images up to T^5 B', with the error set beside. The program
+checks the widths, that 6 mu(B') + mu(E) = 1, and that mu(E) is below 5 mu(A).
 """
 
 import math
@@ -11,7 +11,7 @@ import math
 from mhb.figlib import FULL, figure, tint
 
 ALT = ("Left: columns of 5, 13 and 8 floors over the interval A, with blocks of six floors shaded and the floors left "
-       "over in grey. Right: a tower of six equal floors from B to T to the 5 of B, and a grey box E for the error set.")
+       "over in grey. Right: a tower of six equal floors from B prime to T to the 5 of B prime, and a grey box E for the error set.")
 GOLD = (math.sqrt(5) - 1) / 2
 A = 0.1
 CUTS = [0, A - (5 * GOLD - 3), 5 - 8 * GOLD, A]
@@ -38,7 +38,7 @@ def rokhlin(c, d):
         y = 2 * k
         d.polygon([(0, y), (BASE, y), (BASE, y + 1.3), (0, y + 1.3)], fill=tint("accent", 0.5 if k == 0 else 0.85),
                   color="accent", width=0.6)
-        name = "B" if k == 0 else "TB" if k == 1 else f"T^{k}B"
+        name = "B'" if k == 0 else "TB'" if k == 1 else f"T^{k}B'"
         d.label((0, y + 0.65), name, pos="left", gap=5, size="footnotesize")
         if k:
             d.arrow((BASE / 2, y - 0.62), (BASE / 2, y - 0.06), color="ink", width=0.6)
