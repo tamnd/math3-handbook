@@ -3242,6 +3242,8 @@ symbols:
     concept: standard-deviation
     volume: P1
     local:
+      - scope: F9
+        meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -14823,8 +14825,8 @@ symbols:
     meaning: the constructible universe, the class of all constructible sets
     concept: constructible-universe
     volume: F9
-  - latex: '\sigma'
-    meaning: 'the sentence that is true in a transitive set M only if M is a stage L_\delta with a limit ordinal \delta'
+  - latex: '\mathrm{Tr}'
+    meaning: the set of the Gödel numbers of the true sentences of arithmetic
     volume: F9
   - latex: '\mathbf{L}[.]'
     meaning: the smallest inner model N with A \cap N \in N, built with a set A as a predicate, as \mathbf{L}[A]
