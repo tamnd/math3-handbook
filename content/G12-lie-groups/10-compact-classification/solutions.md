@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:ccls-compact-form
-1. We use it twice. An irreducible root system has exactly one highest root $\theta$, and all other roots come from it by subtraction of simple roots. And for simple $L$ and $L'$ the only ideals of $L \oplus L'$ are $0$, $L$, $L'$ and $L \oplus L'$.
+1. We use it twice. An irreducible root system has exactly one highest root, so $\theta' = \varphi(\theta)$. And for simple $L$ and $L'$ the only ideals of $L \oplus L'$ are $0$, $L$, $L'$ and $L \oplus L'$.
 2. $ih$, $e - f$ and $i(e + f)$. For example $\sigma(e - f) = -f + e$ and $\sigma(i(e + f)) = -i(-f - e) = i(e + f)$.
 3. It is $\dim_{\mathbb{C}}L = 2 + 12 = 14$.
 :::

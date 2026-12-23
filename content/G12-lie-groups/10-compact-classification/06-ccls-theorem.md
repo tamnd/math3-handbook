@@ -49,11 +49,13 @@ For $f \in \operatorname{Aut}(R)$ let $\phi_f$ be an automorphism of $G$ with th
 ## Existence
 
 ::: theorem thm:ccls-existence (Each root datum belongs to a group)
-For each root datum $(X, \Phi, X^\vee, \Phi^\vee)$ there is a compact connected Lie group whose root datum is isomorphic to it.
+For each root datum $(X, \Phi, X^\vee, \Phi^\vee)$ there is a compact connected Lie group whose root datum is isomorphic to it. (If $\Phi$ has a part of the type $E_6$, $E_7$, $E_8$ or $F_4$, the proof uses the theorem of Serre that A9 states without proof.)
 :::
 
 ::: proof
-*The Lie algebra.* By @lem:ccls-datum-space $\Phi$ is a root system in its real span $E$. It is the orthogonal union of irreducible root systems (@prop:rsys-decomposition), and each of them has one of the types of @thm:dynk-root-systems. For the types $A_n$ to $D_n$ the Lie algebras $\mathfrak{sl}(n + 1, \mathbb{C})$, $\mathfrak{so}(2n + 1, \mathbb{C})$, $\mathfrak{sp}(2n, \mathbb{C})$ and $\mathfrak{so}(2n, \mathbb{C})$ have these root systems. For the five exceptional types we use Serre's theorem, which A9 states without proof (@thm:dynk-serre). The direct sum of these algebras is a semisimple Lie algebra with the root system $\Phi$.
+If $\Phi = \emptyset$, then $\Phi^\vee = \emptyset$, and the torus $iV/2\pi iX^\vee$ with $V = X^\vee \otimes \mathbb{R}$ has this datum. Let $\Phi \ne \emptyset$.
+
+*The Lie algebra.* By @lem:ccls-datum-space $\Phi$ is a root system in its real span $E$. It is the orthogonal union of irreducible root systems (@prop:rsys-decomposition), and each of them has one of the types of @thm:dynk-root-systems. For the types $A_n$ to $D_n$ the Lie algebras $\mathfrak{sl}(n + 1, \mathbb{C})$, $\mathfrak{so}(2n + 1, \mathbb{C})$, $\mathfrak{sp}(2n, \mathbb{C})$ and $\mathfrak{so}(2n, \mathbb{C})$ have these root systems. For the exceptional types we use Serre's theorem, which A9 states without proof (@thm:dynk-serre). For $G_2$ we can use the algebra of @thm:ccls-g2 in its place, whose proof does not need this section. The direct sum of these algebras is a semisimple Lie algebra with the root system $\Phi$.
 
 *The covering group.* By @cor:ccls-compact-group there is a compact simply connected group $\widetilde S$ with this complexified Lie algebra. Let $T_S$ be its maximal torus with the roots $\Phi$. Let $V = X^\vee \otimes \mathbb{R} = V_0 \oplus V_1$ as in @lem:ccls-datum-space. The space $V_1$ is the dual of $E$, so we can identify it with $i\mathfrak{t}_S$ in such a way that the elements $\alpha^\vee \in \Phi^\vee$ are the coroots. Then $\widehat G = iV_0 \times \widetilde S$ is a Lie group with the Lie algebra $iV_0 \oplus \mathfrak{s}$, and $iV$ is a maximal abelian subalgebra of it. Let $\Gamma = \{ \widehat{\exp}(2\pi iv) : v \in X^\vee \}$.
 

@@ -82,7 +82,7 @@ The roots are easy to write down. Six of them are the roots $\theta_j - \theta_k
 Left: the $12$ roots of $G_2$. The six long roots are the roots of the subgroup $SU(3)$ that fixes $u$. The six short roots are the weights on the tangent space of $S^6$. Right: the seven weights $0, \pm\theta_j$ on the imaginary octonions.
 :::
 
-This proves again that a simple complex Lie algebra of the type $G_2$ exists: it is $\mathfrak{g}_{\mathbb{C}}$. The Lie algebra $\mathfrak{g}$ of $\operatorname{Aut}(\mathbb{O})$ consists of the derivations of $\mathbb{O}$, the linear maps $D$ with $D(xy) = D(x)y + xD(y)$. The other exceptional groups are also related to the octonions, but in a less direct way [@baez2002].
+This proves without Serre's theorem that a simple complex Lie algebra of the type $G_2$ exists: it is $\mathfrak{g}_{\mathbb{C}}$. The Lie algebra $\mathfrak{g}$ of $\operatorname{Aut}(\mathbb{O})$ consists of the derivations of $\mathbb{O}$, the linear maps $D$ with $D(xy) = D(x)y + xD(y)$. The other exceptional groups are also related to the octonions, but in a less direct way [@baez2002].
 
 ::: check chk:ccls-g2
 1. Compute $(e_2e_5)e_3$ and $e_2(e_5e_3)$.

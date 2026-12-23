@@ -32,7 +32,7 @@ Let $G$ and $G_1$ be compact connected Lie groups with maximal tori $T$ and $T_1
 We need one fact about abstract root data.
 
 ::: lemma lem:ccls-datum-space (Roots in a root datum)
-Let $(X, \Phi, X^\vee, \Phi^\vee)$ be a root datum. Then $\Phi$ is a root system in its real span $E$, and $\langle\beta, \alpha^\vee\rangle$ are its integers. The space $V = X^\vee \otimes \mathbb{R}$ is the direct sum of $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ for all } \alpha \in \Phi\}$ and of the span $V_1$ of $\Phi^\vee$.
+Let $(X, \Phi, X^\vee, \Phi^\vee)$ be a root datum with $\Phi \ne \emptyset$. Then $\Phi$ is a root system in its real span $E$, and $\langle\beta, \alpha^\vee\rangle$ are its integers. The space $V = X^\vee \otimes \mathbb{R}$ is the direct sum of $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ for all } \alpha \in \Phi\}$ and of the span $V_1$ of $\Phi^\vee$.
 :::
 
 ::: proof

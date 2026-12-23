@@ -422,7 +422,7 @@ symbols:
         meaning: the number of integer points in the closed disc of radius R around 0, as N(R)
       - scope: G12/08-maximal-tori
         meaning: 'the normalizer of a subgroup, as N(T)'
-      - scope: G12/10-classification
+      - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
@@ -851,7 +851,7 @@ symbols:
         meaning: 'the transfer operator of the Gauss map for densities with respect to the Gauss measure'
       - scope: G12/09-weyl-formulas
         meaning: 'the weights with integer values on the coroots, the weight lattice of a semisimple group'
-      - scope: G12/10-classification
+      - scope: G12/10-compact-classification
         meaning: 'the lattice of the weights with integers on all coroots'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
@@ -3194,7 +3194,7 @@ symbols:
         meaning: the map of a blow-up onto the variety that is blown up
       - scope: N13
         meaning: the surface measure on a hypersurface
-      - scope: G12/10-classification
+      - scope: G12/10-compact-classification
         meaning: 'the conjugation of a complex semisimple Lie algebra over its compact real form'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
@@ -4244,7 +4244,7 @@ symbols:
         scope: G6
       - meaning: the permutations of the positions that map a binary code C onto itself
         scope: D5/02-linear-codes
-      - scope: G12/10-classification
+      - scope: G12/10-compact-classification
         meaning: 'the group of the automorphisms of a root datum R, as Aut(R)'
   - latex: 'c_g'
     meaning: conjugation by g, the map x to g x g^(-1)
@@ -13533,7 +13533,7 @@ symbols:
     meaning: 'the dual complex of a perfect complex P, the derived Hom of P into the ring'
     volume: A10
     local:
-      - scope: G12/10-classification
+      - scope: G12/10-compact-classification
         meaning: 'the lattice of the elements with integers on all roots, the dual notion of P'
   - latex: '\mathbf{R}\Gamma'
     meaning: 'the total derived functor of the sections of sheaves'

@@ -10928,7 +10928,7 @@
   forms:
     en: [compact real forms]
     vi: [các dạng thực compact]
-  home: G12/10-classification/04-ccls-compact-form
+  home: G12/10-compact-classification/04-ccls-compact-form
   prerequisites: [real-form]
   mathlib: none
 - id: compact-root-datum
@@ -10938,7 +10938,7 @@
   forms:
     en: [root data of compact groups]
     vi: [các dữ liệu nghiệm của nhóm compact]
-  home: G12/10-classification/05-ccls-root-datum
+  home: G12/10-compact-classification/05-ccls-root-datum
   prerequisites: [root-of-compact-group]
   mathlib: none
 - id: dual-root-datum-compact
@@ -10948,7 +10948,7 @@
   forms:
     en: [dual data of compact groups]
     vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
-  home: G12/10-classification/05-ccls-root-datum
+  home: G12/10-compact-classification/05-ccls-root-datum
   prerequisites: [compact-root-datum]
   mathlib: none
 - id: simple-compact-group
@@ -10958,7 +10958,7 @@
   forms:
     en: [simple compact Lie groups]
     vi: [các nhóm Lie compact đơn]
-  home: G12/10-classification/07-ccls-table
+  home: G12/10-compact-classification/07-ccls-table
   prerequisites: [compact-root-datum]
   mathlib: none
 - id: octonions
@@ -10968,6 +10968,6 @@
   forms:
     en: [octonion]
     vi: [số octonion]
-  home: G12/10-classification/08-ccls-g2
+  home: G12/10-compact-classification/08-ccls-g2
   prerequisites: []
   mathlib: none

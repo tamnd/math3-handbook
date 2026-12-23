@@ -10,7 +10,7 @@ The five subgroups of the center of $SU(2) \times SU(2)$ and the quotients by th
 
 Two of the four are $SO(4)$ and $SO(3) \times SU(2)$. Both have the fundamental group $\mathbb{Z}/2$ and a center of order $2$, but they are not isomorphic. So the Lie algebra, the center and the fundamental group together do not determine the group. What does?
 
-The answer of this chapter is a small piece of data in a lattice. A maximal torus $T$ has a lattice of characters and a lattice of closed one-parameter subgroups. In the first one lie the roots, in the second one the coroots. These two lattices with their finite sets are the root datum of $G$. We prove that the root datum determines a compact connected group, and that each root datum occurs. So a list of diagrams and lattices describes all compact connected groups.
+The answer of this chapter is a small piece of data in a lattice. A maximal torus $T$ has a lattice of characters and a lattice of closed one-parameter subgroups. In the first one lie the roots, in the second one the coroots. These two lattices with their finite sets are the root datum of $G$. We prove that the root datum determines a compact connected group, and that each root datum occurs. For four of the exceptional types, the second part rests on a theorem of Serre that A9 states without proof. So a list of diagrams and lattices describes all compact connected groups.
 
 Section 10.2 shows that a compact connected group is a torus times simple parts, divided by a finite group. Section 10.3 reads the fundamental group and the center from the lattices. Section 10.4 constructs a compact form for each semisimple complex Lie algebra. Sections 10.5 and 10.6 define the root datum and prove the classification. Section 10.7 gives the table of the simple groups. Section 10.8 constructs one exceptional group by hand: $G_2$ is the group of symmetries of the octonions, a multiplication on $\mathbb{R}^8$. In Section 10.9 a computer finds the invariants of a group from its integers.
 
@@ -29,4 +29,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapters 1 to 6, 8 and 9. From A9 Chapters 6 to 9: roots, root systems, Weyl groups and Dynkin diagrams. From A9 Chapter 11: the weight lattice. From G5 Chapter 4: covering spaces. From A4 Chapter 9: the Smith normal form.
+Chapters 1 to 6, 8 and 9. From A9 Chapter 4: the Killing form. From A9 Chapters 6 to 9: roots, root systems, Weyl groups and Dynkin diagrams. From A9 Chapter 11: the weight lattice. From G5 Chapter 4: covering spaces. From A4 Chapter 9: the Smith normal form.
