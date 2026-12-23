@@ -38,23 +38,50 @@ func upTo(T float64) (g []float64) {
 	return g
 }
 
+// must reports an error if a count is not the number of the text.
+func must(t *testing.T, name string, got, want int) {
+	t.Helper()
+	if got != want {
+		t.Errorf("%s = %d, want %d", name, got, want)
+	}
+}
+
+func same(a, b []int) bool {
+	if len(a) != len(b) {
+		return false
+	}
+	for i := range a {
+		if a[i] != b[i] {
+			return false
+		}
+	}
+	return true
+}
+
 func TestGram(t *testing.T) {
-	for n, want := range map[int]float64{-1: 9.6669, 0: 17.8456, 1: 23.1703, 2: 27.6702, 3: 31.7180, 126: 282.4547, 134: 295.5839} {
+	for n, want := range map[int]float64{-1: 9.6669, 0: 17.8456, 1: 23.1703, 2: 27.6702, 3: 31.7180, 125: 280.8025, 126: 282.4547, 127: 284.1044, 134: 295.5839} {
 		near(t, "g_n", Gram(n), want, 1e-4)
 	}
-	bad, open := GramFailures(0, int(pick(134, 647)))
-	t.Log(len(bad), open, bad)
-	if open > 0 || len(bad) < 2 || bad[0] != 126 || bad[1] != 134 {
-		t.Error("wrong failures of Gram's law", bad, open)
+	for n := -1; n <= 5; n++ {
+		t.Logf("g %d %.4f Z %.4f", n, Gram(n), zeta.HardyZ(Gram(n)))
 	}
-	if *long && len(bad) != 22 {
-		t.Error("wrong number of failures", len(bad))
+	for n := 124; n <= 128; n++ {
+		t.Logf("g %d %.4f Z %.4f", n, Gram(n), zeta.HardyZ(Gram(n)))
+	}
+	all := []int{126, 134, 195, 211, 232, 254, 288, 367, 377, 379, 397, 400, 461, 507, 518, 529, 567, 578, 595, 618, 626, 637}
+	last, want := int(pick(134, 647)), all[:2]
+	if *long {
+		want = all
+	}
+	bad, open := GramFailures(0, last)
+	if open > 0 || !same(bad, want) {
+		t.Error("wrong failures of Gram's law", bad, open)
 	}
 }
 
 func TestTuring(t *testing.T) {
-	for _, r := range [][3]float64{{200, 210, 79}, {200, 215, 79}, {200, 220, 79}, {200, 230, 79}, {300, 315, 138}, {300, 320, 138},
-		{1000, 1005, 649}, {1000, 1010, 649}, {1000, 1015, 649}, {1000, 1020, 649}, {1000, 1030, 649}} {
+	for _, r := range [][4]float64{{200, 210, 79, 79.8075}, {200, 220, 79, 79.6813}, {200, 230, 79, 79.6139}, {300, 315, 138, 138.6915}, {300, 320, 138, 138.6400},
+		{1000, 1005, 649, 650.0475}, {1000, 1010, 649, 649.8188}, {1000, 1020, 649, 649.6546}, {1000, 1030, 649, 649.5989}} {
 		if r[1] > pick(320, 1030) {
 			break
 		}
@@ -62,22 +89,27 @@ func TestTuring(t *testing.T) {
 		if !Alternate(below) || !Alternate(above) {
 			t.Error("a sign is not proved", r)
 		}
-		t.Log(r, len(below)-1, len(above)-1, UpperCount(above))
+		must(t, "sign changes", len(below)-1, int(r[2]))
+		near(t, "upper bound for the count", UpperCount(above), r[3], 1e-3)
+		t.Log(r, len(above)-1, UpperCount(above))
 	}
 	low, high := ArgumentIntegrals(heights())
-	t.Log("integral of S", low, high)
+	near(t, "least integral of S", low, -0.0594, 1e-4)
+	near(t, "largest integral of S", high, pick(high, 1.2932), 1e-4)
+	t.Log(low, high)
 }
 
 func TestAreas(t *testing.T) {
-	for _, T := range []float64{100, 200, 400} {
-		if 2*T > pick(320, 1030) {
-			break
+	for _, r := range [][3]float64{{100, 74.7301, -85.1560}, {200, 173.3337, -156.3191}, {400, 330.6240, -352.6833}} {
+		if T := r[0]; 2*T <= pick(320, 1030) {
+			p, m := Areas(T, 2*T, heights())
+			near(t, "positive area", p, r[1], 1e-3)
+			near(t, "negative area", m, r[2], 1e-3)
 		}
-		p, m := Areas(T, 2*T, heights())
-		t.Log(T, p, m, p+m, p-m)
 	}
 	p, m := Areas(100, 120, heights())
-	t.Log("100..120", p, m)
+	near(t, "positive area", p, 22.6154, 1e-3)
+	near(t, "negative area", m, -8.9243, 1e-3)
 }
 
 func TestSpacings(t *testing.T) {
@@ -100,26 +132,62 @@ func TestSpacings(t *testing.T) {
 			big++
 		}
 	}
-	t.Log(len(g), len(s), sum/float64(len(s)), s[lo], g[lo], s[hi], g[hi], small, big)
+	t.Log(len(g), sum/float64(len(s)), s[lo], g[lo], s[hi], g[hi], small, big)
+	if !*long {
+		return
+	}
+	must(t, "zeros up to 1000", len(g), 649)
+	must(t, "spacings below 0.5", small, 45)
+	must(t, "spacings above 1.5", big, 65)
+	near(t, "mean", sum/float64(len(s)), 0.998, 1e-3)
+	near(t, "least", s[lo], 0.2363, 1e-4)
+	near(t, "height of the least", g[lo], 750.656, 1e-3)
+	near(t, "largest", s[hi], 2.2014, 1e-4)
+	near(t, "height of the largest", g[hi], 650.669, 1e-3)
 }
 
 func TestLehmer(t *testing.T) {
 	z := zeta.Zeros(7005, 7005.2, 0.01)
-	top, at := 0.0, 0.0
-	for i := 0; i <= 200; i++ {
-		u := z[0] + (z[1]-z[0])*float64(i)/200
-		if v := math.Abs(zeta.HardyZ(u)); v > top {
-			top, at = v, u
-		}
+	if len(z) != 2 {
+		t.Fatal("wrong number of zeros", z)
 	}
-	t.Logf("%.7f %d %.7f at %.6f", z, len(z), top, at)
-	d := (z[1] - z[0]) * math.Log(7005/(2*math.Pi)) / (2 * math.Pi)
-	t.Log(d)
+	near(t, "first zero", z[0], 7005.06287, 1e-5)
+	near(t, "second zero", z[1], 7005.10056, 1e-5)
+	top := 0.0
+	for i := 0; i <= 200; i++ {
+		top = math.Max(top, math.Abs(zeta.HardyZ(z[0]+(z[1]-z[0])*float64(i)/200)))
+	}
+	near(t, "largest |Z|", top, 0.00397, 1e-5)
+	near(t, "spacing", Spacings(z)[0], 0.0421, 1e-4)
 }
 
 func TestMertens(t *testing.T) {
-	m, at, r := LargestMertens(int(pick(1e5, 1e6)))
-	t.Log(m, at, r)
+	m, at, r := LargestMertens(1e6)
+	must(t, "largest |M(n)|", m, 368)
+	must(t, "place", at, 926265)
+	near(t, "largest quotient", r, 0.4722, 1e-4)
+	v, l := MertensTable([]int{10, 100, 1000, 10000, 100000, 1000000})
+	t.Log(v, l)
+}
+
+func TestIntervalPrimes(t *testing.T) {
+	primes := arith.Primes(20000)
+	for _, x := range []int{1e6, 1e8} {
+		for _, theta := range []float64{0.5, 0.525, 17.0 / 30, 7.0 / 12, 0.75} {
+			h := int(math.Pow(float64(x), theta) + 1e-6)
+			n := IntervalPrimes(x, h, primes)
+			q := float64(n) * math.Log(float64(x)) / float64(h)
+			t.Logf("%d %.4f %d %d %.4f", x, theta, h, n, q)
+		}
+	}
+	p, gap, at := arith.Primes(1e6), 0, 0
+	for i := 1; i < len(p); i++ {
+		if d := p[i] - p[i-1]; d > gap {
+			gap, at = d, p[i-1]
+		}
+	}
+	must(t, "largest gap", gap, 114)
+	must(t, "largest gap after", at, 492113)
 }
 
 func TestRobin(t *testing.T) {
@@ -136,25 +204,32 @@ func TestRobin(t *testing.T) {
 			t.Error("Lagarias fails at", k)
 		}
 	}
-	t.Log(len(bad), bad)
-	t.Log(s[5040], Robin(5040, s[5040]), s[10080], Robin(10080, s[10080]))
-	near(t, "Robin 5040", Robin(5040, s[5040]), 1.0055, 1)
+	must(t, "exceptions", len(bad), 26)
+	must(t, "last exception", bad[25], 5040)
+	must(t, "σ(5040)", s[5040], 19344)
+	must(t, "σ(10080)", s[10080], 39312)
+	near(t, "Robin 5040", Robin(5040, s[5040]), 1.00556, 1e-5)
+	near(t, "Robin 10080", Robin(10080, s[10080]), 0.98582, 1e-5)
 }
 
 func TestNonresidues(t *testing.T) {
-	n := int(pick(1e5, 1e6))
-	primes := arith.Primes(n)
-	record, ratio, worst := 0, 0.0, 0
+	primes := arith.Primes(int(pick(1e5, 1e6)))
+	records := [][2]int{{3, 2}, {7, 3}, {23, 5}, {71, 7}, {311, 11}, {479, 13}, {1559, 17}, {5711, 19}, {10559, 23}, {18191, 29}, {31391, 31}, {366791, 43}}
+	record, ratio, worst, k := 0, 0.0, 0, 0
 	for _, p := range primes[1:] {
 		q := LeastNonresidue(p, primes)
 		l := math.Log(float64(p))
 		if q > record {
 			record = q
-			t.Log("record", p, q, float64(q)/(l*l))
+			if k >= len(records) || records[k] != [2]int{p, q} {
+				t.Error("wrong record", p, q)
+			}
+			k++
 		}
 		if v := float64(q) / (l * l); p > 100 && v > ratio {
 			ratio, worst = v, p
 		}
 	}
-	t.Log(ratio, worst)
+	must(t, "worst prime", worst, 479)
+	near(t, "largest quotient", ratio, 0.3413, 1e-4)
 }

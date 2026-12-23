@@ -25,6 +25,42 @@ func LargestMertens(x int) (most, at int, ratio float64) {
 	return most, at, ratio
 }
 
+// MertensTable returns the values M(x) and the largest |M(n)| for n <= x, for the numbers x in the increasing list at.
+func MertensTable(at []int) (value, largest []int) {
+	m, most, k := 0, 0, 0
+	arith.Blocks(at[len(at)-1], 1<<16, func(b *arith.Block) {
+		for i, v := range b.Mu {
+			m += v
+			most = max(most, m, -m)
+			if k < len(at) && b.Lo+i == at[k] {
+				value, largest = append(value, m), append(largest, most)
+				k++
+			}
+		}
+	})
+	return value, largest
+}
+
+// IntervalPrimes returns the number of primes p with x < p <= x+h. The list must contain the primes up to √(x+h).
+func IntervalPrimes(x, h int, primes []int) int {
+	composite := make([]bool, h+1)
+	for _, p := range primes {
+		if p*p > x+h {
+			break
+		}
+		for m := max(p*p, (x/p+1)*p); m <= x+h; m += p {
+			composite[m-x] = true
+		}
+	}
+	n := 0
+	for _, c := range composite[1:] {
+		if !c {
+			n++
+		}
+	}
+	return n
+}
+
 // DivisorSums returns the list of σ(0) = 0, σ(1), ..., σ(n), the sums of the divisors.
 func DivisorSums(n int) []int {
 	s := make([]int, n+1)

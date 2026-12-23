@@ -52,8 +52,8 @@ func UpperCount(x []float64) float64 {
 	// endregion
 }
 
-// ArgumentIntegrals returns the values of the integral of S(t) from 14 to the heights in the list, just at the
-// heights, where the integral has its local minima, and between them the local maxima at the zeros of S.
+// ArgumentIntegrals returns the least and the largest value of the integral of S(t) from 14 to the heights in the list. The
+// integral has its local minima at these heights and its local maxima at the zeros of S between them.
 func ArgumentIntegrals(heights []float64) (low, high float64) {
 	F, a := 0.0, 14.0
 	for k, g := range heights {
