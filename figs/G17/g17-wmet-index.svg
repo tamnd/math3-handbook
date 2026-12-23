@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.64pt" height="199.94pt" viewBox="0 0 364.64 199.94">
 <!-- figure g17-wmet-index from figs/G17/g17-wmet-index.py, function index_two; fig:wmet-index -->
-<metadata id="m3-figure">{"name": "g17-wmet-index", "source": "figs/G17/g17-wmet-index.py", "function": "index_two", "labels": ["fig:wmet-index"], "sha256": "5a6d2e7939a5c937aa13442c2876e93ad8b249c6ec1c19911edc0b649f7703f2", "alt": "Left: a tree that branches from a centre into crosses that get smaller. The dots change between full and open along each horizontal line and stay the same along each vertical line. Right: two vertices, H full and Ha open. A heavy arrow marked a goes from H to Ha, a thin arrow marked a goes back, and each vertex has a loop marked b."}</metadata>
+<metadata id="m3-figure">{"name": "g17-wmet-index", "source": "figs/G17/g17-wmet-index.py", "function": "index_two", "labels": ["fig:wmet-index"], "sha256": "2bef188d3f44c511b3b8d8583485b3b0f9f9deca2f383e0107db4553a732beb4", "alt": "Left: a tree that branches from a centre into crosses that get smaller. The dots change between full and open along each horizontal line and stay the same along each vertical line. Right: two vertices, H full and Ha open. A heavy arrow marked a goes from H to Ha, a thin arrow marked a goes back, and each vertex has a loop marked b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -570,13 +570,13 @@
 <path fill="#1f2328" d="M 259.87 91.71 C 259.87 89.95 258.44 88.52 256.68 88.52 C 254.93 88.52 253.5 89.95 253.5 91.71 C 253.5 93.47 254.93 94.89 256.68 94.89 C 258.44 94.89 259.87 93.47 259.87 91.71 Z"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 339.47 -87.85 C 339.47 -86.09 338.04 -84.66 336.28 -84.66 C 334.52 -84.66 333.09 -86.09 333.09 -87.85 C 333.09 -89.61 334.52 -91.04 336.28 -91.04 C 338.04 -91.04 339.47 -89.61 339.47 -87.85 Z" transform="matrix(0.999, 0, 0, -0.999, -13.732, 3.948)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="253.11" y="104.18"/>
+<use xlink:href="#glyph-2-1" x="264.351" y="94.597"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="316.606" y="104.18"/>
+<use xlink:href="#glyph-2-1" x="303.332" y="94.561"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="323.746" y="104.18"/>
+<use xlink:href="#glyph-2-2" x="310.471" y="94.561"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="287.642" y="67.735"/>
