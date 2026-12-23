@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.66pt" height="115.36pt" viewBox="0 0 358.66 115.36">
 <!-- figure f9-cstr-def-step from figs/F9/f9-cstr-def-step.py, function def_step; fig:cstr-def-step -->
-<metadata id="m3-figure">{"name": "f9-cstr-def-step", "source": "figs/F9/f9-cstr-def-step.py", "function": "def_step", "labels": ["fig:cstr-def-step"], "sha256": "24b5b3b2527bdd75e10e8e1613ea67646fe0e83439f2dff2fabe9dd0b83a8bc6", "alt": "Left, a frame A with four dots 0, 1, {1} and 2. A loop goes round 0 and 1, and the dot 2 is ringed as the parameter y. An arrow with the formula x in y leads to the right, to a frame Def(A) with 16 dots in four rows. One of these dots is ringed and has the label {0, 1}."}</metadata>
+<metadata id="m3-figure">{"name": "f9-cstr-def-step", "source": "figs/F9/f9-cstr-def-step.py", "function": "def_step", "labels": ["fig:cstr-def-step"], "sha256": "b2590b18583cebf31938874f9f722daa867cbe2be6c2fffd8d61449ef172fb31", "alt": "Left, a frame A with four dots 0, 1, {1} and 2. A loop goes round 0 and 1, and the dot 2 is ringed as the parameter y. An arrow with the formula x in y leads to the right, to a frame Def(A) with 16 dots in four rows. One of these dots is ringed and has the label {0, 1}."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,7 +142,7 @@
 <use xlink:href="#glyph-0-6" x="41.787" y="43.411"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="74.626" y="43.66"/>
+<use xlink:href="#glyph-0-7" x="78.573" y="43.66"/>
 </g>
 <g fill="#962c8d">
 <use xlink:href="#glyph-0-8" x="66.827" y="30.467"/>
@@ -208,12 +208,12 @@
 <use xlink:href="#glyph-0-14" x="305.056" y="9.254"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-5" x="324.449" y="34.531"/>
-<use xlink:href="#glyph-0-3" x="327.025" y="34.531"/>
-<use xlink:href="#glyph-0-11" x="330.711" y="34.531"/>
+<use xlink:href="#glyph-0-5" x="327.437" y="34.531"/>
+<use xlink:href="#glyph-0-3" x="330.013" y="34.531"/>
+<use xlink:href="#glyph-0-11" x="333.699" y="34.531"/>
 </g>
 <g fill="#962c8d">
-<use xlink:href="#glyph-0-4" x="333.771" y="34.531"/>
-<use xlink:href="#glyph-0-6" x="337.456" y="34.531"/>
+<use xlink:href="#glyph-0-4" x="336.758" y="34.531"/>
+<use xlink:href="#glyph-0-6" x="340.444" y="34.531"/>
 </g>
 </svg>
