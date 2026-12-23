@@ -49,7 +49,7 @@ In the reading above, $\Omega$ is well founded, since it lies in each inductive 
 The steps of Hurkens's paradox as a chain of terms. From the left: the universe $U$ and the maps $\tau$ and $\sigma$, the equation $\sigma\,(\tau\,t)\,p = t\,(\lambda y.\,p\,(\tau\,(\sigma\,y)))$, then the point $\Omega$ and the class $\Delta$. Two boxes below give $\ell_1$, "$\Omega$ lies in every inductive class", and $\ell_2$, "this is false"; both use the equation, drawn as dashed arrows. The chain ends in $\ell_2\,\ell_1 : \bot$.
 :::
 
-::: theorem thm:univ-girard (Girard)
+::: theorem thm:univ-girard (Girard) {lean="none: the closed term of the paradox in a pure type system and the proof of its type are long"}
 Let a pure type system have a sort $s$ with the axiom $s : s$ and the rule $(s, s)$. Then the type $\Pi q{:}s.\,q$ has a closed term, so in every context each type $A : s$ has a term. In λ* this term has no normal form.
 :::
 
@@ -63,7 +63,7 @@ Suppose that the term had a normal form $n$ in λ*. By subject reduction (@thm:d
 
 The checker of Chapter 7, `examples/F7/dept`, takes the sorts, axioms and rules of a system as data (@alg:dept-pts). With one sort `*` and the axiom `* : *` it is λ*, and with three sorts it is λU⁻. `univ` writes out the definitions of @eq:univ-hurkens-defs, types the result, and reduces it in normal order with a limit on the steps.
 
-::: algorithm alg:univ-hurkens (Hurkens's term with Type : Type)
+::: algorithm alg:univ-hurkens (Hurkens's term with Type : Type) {lean="none: the algorithm runs the reduction of the term of Hurkens, which is not written as a term in Lean"}
 Input: a limit $N$ on the steps and a step $K$ for the trace. Output: the types of the term, the size of the term every $K$ steps, and how the run ended.
 
 1. Expand the definitions into one closed term $P$.

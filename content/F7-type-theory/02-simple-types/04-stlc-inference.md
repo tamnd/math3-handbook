@@ -35,7 +35,7 @@ For $S = \lambda x.\lambda y.\lambda z.x z(y z)$ the variables of $x$, $y$ and $
 $$ t_1 = t_3 \to t_4, \qquad t_2 = t_3 \to t_5, \qquad t_4 = t_5 \to t_6, $$
 and $\tau(S) = t_1 \to t_2 \to t_3 \to t_6$.
 
-::: proposition prop:stlc-equations (Types are the solutions of the equations)
+::: proposition prop:stlc-equations (Types are the solutions of the equations) {lean="none: the type equations are defined on named terms with distinct bound variables, and the proof of both parts is long"}
 Let $M$ be a closed pure term whose bound variables are all different, and $\tau(M)$ and $E(M)$ as above.
 
 1. If $s$ is a unifier of $E(M)$, then $\vdash M : s(\tau(M))$.
@@ -114,7 +114,7 @@ func Unify(eqs []Equation, log *[]string) (Subst, error) {
 
 ```
 
-::: proposition prop:stlc-unification (Robinson's unification)
+::: proposition prop:stlc-unification (Robinson's unification) {lean="none: the proof of termination and of the most general unifier needs a long measure argument on the equations"}
 Steps 3 to 8 of @alg:stlc-infer stop on every finite list $E$ of type equations. If they fail, $E$ has no unifier. If they stop with $E$ empty, the substitution $\sigma$ is a most general unifier of the list that they started with.
 :::
 
@@ -128,7 +128,7 @@ If step 5 fails, then $\alpha$ occurs in $C$ and $C \ne \alpha$, so for every $s
 If the steps stop with $E$ empty, the invariant says that the unifiers of $E_0$ are the unifiers of $\bar{\sigma}$. The substitution $\sigma$ is one: $\sigma(\sigma(\alpha)) = \sigma(\alpha)$, since $\sigma(\alpha)$ contains no variable of the domain of $\sigma$. Every unifier $s$ satisfies $s(\alpha) = s(\sigma(\alpha))$ for $\alpha$ in the domain of $\sigma$, and for any other variable $\sigma(\alpha) = \alpha$. So $s(\sigma(A)) = s(A)$ for every type $A$, and $\sigma$ is most general.
 :::
 
-::: theorem thm:stlc-principal (Principal types)
+::: theorem thm:stlc-principal (Principal types) {lean="none: the proof needs the correctness of unification and of the type equations, which are not yet in Lean"}
 A closed pure term $M$ is typable exactly when @alg:stlc-infer succeeds on it, and then the output is a principal type of $M$.
 :::
 

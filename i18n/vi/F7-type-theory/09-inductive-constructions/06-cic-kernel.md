@@ -1,7 +1,7 @@
 ---
 title: "Một nhân nhỏ"
 source: content/F7-type-theory/09-inductive-constructions/06-cic-kernel.md
-source_hash: "808c9bf6"
+source_hash: "fe3528e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bước 5 là chỗ duy nhất mà nhân so sánh các kiểu, trong vùng `cic-
 5. Ngược lại, trả về $t$.
 :::
 
-::: algorithm alg:cic-defeq (Phép chuyển đổi với các bước được in ra)
+::: algorithm alg:cic-defeq (Phép chuyển đổi với các bước được in ra) {lean="none: chỉ câu trả lời có được chứng minh là đúng; việc câu trả lời không nghĩa là các hạng thức không chuyển đổi được cần tính hợp lưu, mà Lean chưa có"}
 Đầu vào: hai hạng thức $a$ và $b$. Đầu ra: $a \equiv b$ hay không, và danh sách các bước đã dùng.
 
 1. Nếu $a$ và $b$ bằng nhau sai khác tên của các biến bị buộc, trả về có.

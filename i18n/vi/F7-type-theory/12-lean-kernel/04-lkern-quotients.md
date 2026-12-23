@@ -1,7 +1,7 @@
 ---
 title: Kiểu thương trong nhân kiểm tra
 source: content/F7-type-theory/12-lean-kernel/04-lkern-quotients.md
-source_hash: "7564337d"
+source_hash: "57faaaa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Quy tắc cho `Quot.ind` dựng một chứng minh, và dù sao các chứng min
 
 Định lý sau, mà ta chỉ phát biểu, là lý do tiên đề `Quot.sound` an toàn.
 
-::: theorem thm:lkern-quot-sound (Tính đúng đắn của Quot.sound)
+::: theorem thm:lkern-quot-sound (Tính đúng đắn của Quot.sound) {lean="none: Lean không định nghĩa mô hình tập hợp của Lean"}
 Diễn giải mỗi kiểu như một tập hợp, như trong mô hình của Lean 3 trong luận án của Carneiro [@carneiro2019]. Cho $\mathrm{Quot}\,r$ là tập các lớp của quan hệ tương đương nhỏ nhất chứa $r$, cho $\mathrm{Quot.mk}\,r\,a$ là lớp của $a$, và cho $\mathrm{Quot.lift}\,f\,h$ gửi lớp của $a$ tới $f\,a$. Khi đó bốn hằng của @def:lkern-quot có đúng các kiểu của chúng, các quy tắc @eq:lkern-quot-iota đúng như những đẳng thức, và `Quot.sound` đúng. Vậy Lean với `Quot.sound` là phi mâu thuẫn nếu Lean không có nó là phi mâu thuẫn trong mô hình này.
 :::
 

@@ -17,7 +17,7 @@ A type theory has **canonicity** for `Nat` when each closed term $t : \mathrm{Na
 
 With canonicity, a function $f : \mathrm{Nat} \to \mathrm{Nat}$ is a program: reduction finds the numeral of $f\,\underline{k}$.
 
-::: theorem thm:tstr-canonicity (Canonicity of the calculus of Chapter 9)
+::: theorem thm:tstr-canonicity (Canonicity of the calculus of Chapter 9) {lean="none: the proof needs the strong normalization of the calculus, which is not yet in Lean"}
 In the calculus of @thm:cic-sn, with no axioms in the environment, each closed term $t : \mathrm{Nat}$ is definitionally equal to exactly one numeral.
 :::
 
@@ -35,7 +35,7 @@ The same proof gives the properties of closed proofs that Chapter 3 found for th
 
 Lean adds three axioms to its kernel: `propext`, `Quot.sound` and `Classical.choice` (@sec:lkern-axioms). An axiom is a constant with no rule of reduction. So the proof above fails at one step: the head $h$ can be an axiom. A term with an axiom at its head is normal, and the shape lemma does not hold for it.
 
-::: proposition prop:tstr-choice-breaks-canonicity (The axioms of Lean break canonicity)
+::: proposition prop:tstr-choice-breaks-canonicity (The axioms of Lean break canonicity) {lean="none: the statement is about the definitional equality that Lean checks, which a statement in Lean cannot express"}
 In Lean with its axioms, these closed terms of type `Nat` are not definitionally equal to a numeral:
 
 1. `Classical.choice ⟨0⟩`, where `⟨0⟩ : Nonempty Nat`;
