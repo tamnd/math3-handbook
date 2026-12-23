@@ -16,7 +16,7 @@ The twelve chapters of this book, with short titles, in frames for the four part
 
 An extremal problem asks how large an object can be if it avoids a pattern. The object can be a graph without a triangle, a family of sets in which every two sets meet, or a set of numbers without three terms in arithmetic progression. A good answer has four parts: a bound, an example that meets it, the uniqueness of the example, and the structure of all objects that come near the bound.
 
-The problems are easy to state. The methods to solve them come from many fields. A bound can come from the dimension of a vector space, from the degree of a polynomial, from the entropy of a random set, or from a semidefinite program that a computer solves. The regularity lemma says that each large graph looks like a random graph between a few groups of vertices. Computer scientists use it to test a huge graph with a few questions. Number theorists use it to find progressions.
+The problems are easy to state. The methods to solve them come from many fields. A bound can come from the dimension of a vector space, from the degree of a polynomial, from the entropy of a random set, or from a semidefinite program that a computer solves. The regularity lemma says that each large graph looks like a random graph between a bounded number of groups of vertices. Computer scientists use it to test a huge graph with a few questions. Number theorists use it to find progressions.
 
 When you finish the book, you can:
 
@@ -35,7 +35,7 @@ The book is for students in the first year of a graduate program who have finish
 
 You need these parts of earlier books.
 
-- From D4: the first moment and the set-pairs inequality in Chapter 1, and the crossing lemma in Section 2.5. You also need subgraphs of random graphs in Chapter 4, dependent random choice in Chapter 6 and bounded differences in Chapter 7. Chapter 7 of this book uses spread sets and sunflowers from Chapter 12.
+- From D4: the first moment and the set-pairs inequality in Chapter 1, and the crossing lemma in Section 2.5. You also need subgraphs of random graphs in Chapter 4, dependent random choice in Chapter 6 and bounded differences in Chapter 7. Chapter 7 of this book uses spread families and sunflowers from Chapter 12.
 - From D3: Turán's theorem and its relatives in Chapter 8, the eigenvalues of a graph in Chapter 10, and the Paley graphs in Section 11.4.
 - From D1: double counting in Chapter 1, and Ramsey's theorem in Chapter 14.
 - From A1: dimension in Chapter 5, determinants in Chapter 7, and the spectral theorem in Chapter 12.
@@ -97,7 +97,7 @@ A reference such as "D3, Section 8.2" points to a section of D3.
 
 Part I, Chapters 1 to 3, is about Turán problems for graphs. Chapter 1 studies the graphs near the bound of Turán's theorem. Chapter 2 finds the first term of $\operatorname{ex}(n, H)$ for every graph $H$ that is not bipartite. Chapter 3 is about bipartite graphs $H$, where the order of growth is often unknown.
 
-Part II, Chapters 4 and 5, has Szemerédi's regularity lemma and its uses. Chapter 4 splits the vertices of a graph into groups with nearly random edges between them. Chapter 5 counts subgraphs in such a partition. It proves that a graph with few triangles loses them all when few edges are deleted, and it derives Roth's theorem.
+Part II, Chapters 4 and 5, has Szemerédi's regularity lemma and its uses. Chapter 4 splits the vertices of a graph into groups with nearly random edges between them. Chapter 5 counts subgraphs in such a partition. It proves that a graph with few triangles can lose them all by the deletion of few edges, and it derives Roth's theorem.
 
 Part III, Chapters 6 to 9, is about families of sets. Chapter 6 has the classical theorems of Sperner, of Erdős, Ko and Rado, and of Kruskal and Katona. Chapter 7 looks for sunflowers and studies families that are closed under unions. Chapters 8 and 9 bound a family by the dimension of a space of vectors or of polynomials.
 
