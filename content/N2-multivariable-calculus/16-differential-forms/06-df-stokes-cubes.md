@@ -37,7 +37,7 @@ The unit square $I^2$ and its four faces. The face $(i, \alpha)$ fixes the coord
 
 ## The theorem
 
-::: theorem thm:stokes-cube (Stokes's theorem for cubes)
+::: theorem thm:stokes-cube (Stokes's theorem for cubes) {lean="none: the statement uses the boundary of a singular cube, which this library has not defined yet"}
 Let $k \ge 1$, let $\omega$ be a $(k - 1)$-form of class $C^1$ on $U$, and let $c$ be a singular $k$-cube in $U$. Then
 $$ \int_c d\omega = \int_{\partial c} \omega . $$ {#eq:df-stokes-cube}
 :::

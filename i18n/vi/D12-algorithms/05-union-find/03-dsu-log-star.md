@@ -1,7 +1,7 @@
 ---
 title: "Nén đường đi và cận log* n"
 source: content/D12-algorithms/05-union-find/03-dsu-log-star.md
-source_hash: "9e241dc2"
+source_hash: "bc2967ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Các hạng từ 0 tới 65536 được cắt thành các khối của $\log^{*}
 Theo @prop:dsu-rank-properties, mỗi hạng nhiều nhất bằng $\log_2 n$. Với $n \geq 2$, khối lớn nhất khi đó nhiều nhất là $\log^{*}(\log_2 n) = \log^{*} n - 1$, nên các hạng dùng nhiều nhất $\log^{*} n$ khối. Khối $j \ge 1$ chứa ít nút, theo @lem:dsu-rank-count:
 $$ \sum_{r = t(j-1)+1}^{t(j)} \frac{n}{2^r} < \frac{n}{2^{t(j-1)}} = \frac{n}{t(j)} . $$
 
-::: theorem thm:dsu-log-star (Hopcroft và Ullman)
+::: theorem thm:dsu-log-star (Hopcroft và Ullman) {lean="none: chứng minh cần chi phí của phép nén đường đi trên một dãy thao tác, mà thư viện này chưa phát biểu"}
 Dùng hợp theo hạng và nén đường đi trên $n \geq 2$ phần tử. Khi đó $m$ thao tác thăm nhiều nhất $2m(\log^{*} n + 1) + n \log^{*} n$ nút trên các đường đi tìm của chúng, nên chúng tốn $O(m \log^{*} n)$ bước.
 :::
 

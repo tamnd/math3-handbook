@@ -53,7 +53,7 @@ func (g *Digraph) FloydWarshall() ([][]int, bool) {
 }
 ```
 
-::: theorem thm:gra-floyd-warshall (Floyd-Warshall algorithm is correct)
+::: theorem thm:gra-floyd-warshall (Floyd-Warshall algorithm is correct) {lean="none: this library has not stated the Floyd-Warshall algorithm yet"}
 @alg:gra-floyd-warshall takes $O(n^3)$ steps. If the graph has no negative cycle, it returns $D(i, j) = \delta(i, j)$ for all pairs. If the graph has a negative cycle, then some $D(i, i) < 0$ at the end, and the algorithm reports it.
 :::
 

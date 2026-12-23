@@ -1,7 +1,7 @@
 ---
 title: "Sắp xếp nhanh"
 source: content/D12-algorithms/02-sorting-selection/03-srt-quicksort.md
-source_hash: "74cf8356"
+source_hash: "d24860a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Sắp xếp trộn chia mảng ở giữa mà không nhìn vào các khóa, sắ
 5. đổi chỗ $a_{i+1}$ và $a_{hi}$, và trả về $q = i + 1$
 :::
 
-::: lemma lem:srt-partition (Phân hoạch)
+::: lemma lem:srt-partition (Phân hoạch) {lean="none: thư viện này chưa phát biểu bước phân hoạch như một chương trình trên mảng có đếm số phép so sánh"}
 @alg:srt-partition hoán vị $a_{lo}, \dots, a_{hi}$ với đúng $hi - lo$ phép so sánh, và nó trả về một vị trí $q$ với
 $$
 a_k \le a_q \text{ for } lo \le k < q, \qquad a_q = x, \qquad a_k > a_q \text{ for } q < k \le hi .

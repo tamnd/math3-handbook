@@ -51,7 +51,7 @@ The Go loop counts each comparison of a pattern letter with a text letter, and t
 
 For a word $x$, let $\sigma(x)$ be the length of the longest prefix of $p$ that is a suffix of $x$ and is shorter than $p$. The matcher keeps $q = \sigma(t[0:i])$.
 
-::: theorem thm:str-kmp (Correctness and cost of the matcher)
+::: theorem thm:str-kmp (Correctness and cost of the matcher) {lean="none: this library has not stated the matcher of Knuth, Morris and Pratt as a program yet"}
 At the start of each turn $i$ of the loop of @alg:str-kmp, $q = \sigma(t[0:i])$. The algorithm reports exactly the occurrences of $p$ in $t$, and it makes at most $2n$ comparisons of letters. With the prefix function, it runs in $O(n + m)$ steps.
 :::
 

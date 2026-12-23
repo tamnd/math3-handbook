@@ -27,7 +27,7 @@ This is Coulomb's law. In SI units there is an extra constant factor. The field 
 A section through a closed surface $\partial W$, with a charge $q_1$ inside and a charge $q_2$ outside, and the field lines of each charge. Each field line of $q_1$ crosses $\partial W$ outward. Each field line of $q_2$ that meets $\partial W$ enters $W$ and leaves it again. The dashed circle is a small sphere around $q_1$, used in the proof of @prop:sg-gauss-law.
 :::
 
-::: proposition prop:sg-gauss-law (Gauss's law)
+::: proposition prop:sg-gauss-law (Gauss's law) {lean="none: the proof needs Gauss's theorem in general, which this library has not stated yet"}
 Let $W$ be a solid as in @thm:gauss-general, let $\mathbf{p}_1, \dots, \mathbf{p}_k$ be points that are not on $\partial W$, with the charges $q_1, \dots, q_k$, and let $\mathbf{E}$ be their field. Then
 $$ \iint_{\partial W} \mathbf{E} \cdot \mathbf{n} \, dS = 4\pi \sum_{\mathbf{p}_i \in W} q_i . $$ {#eq:sg-gauss-law}
 :::

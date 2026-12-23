@@ -1,7 +1,7 @@
 ---
 title: "Dãy ma trận và cây tìm kiếm"
 source: content/D12-algorithms/08-dynamic-programming/05-dyp-chains.md
-source_hash: "7990ea55"
+source_hash: "486361ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Tích của một ma trận $p \times q$ và một ma trận $q \times r$ theo c
 
 Bài toán **thứ tự nhân dãy ma trận** tìm một cách đặt ngoặc có tổng chi phí nhỏ nhất. Một cách đặt ngoặc là một cây nhị phân đầy đủ với các lá $A_1, \dots, A_n$ theo thứ tự. Theo D1, có $C_{n-1}$ cây như vậy, trong đó $C_k$ là số Catalan (@def:catalan-number, @thm:catalan-formula). Vì $C_{n-1}$ tăng như $4^n / n^{3/2}$, việc tìm qua mọi cây là vô vọng khi $n$ lớn. Gốc của cây là tích cuối cùng, $(A_1 \cdots A_k)(A_{k+1} \cdots A_n)$ với một $k$ nào đó, và hai cây con là các thứ tự cho hai phần. Đây là cùng phép tách cho hệ thức truy hồi của các số Catalan, và ở đây các bài toán con là các khoảng $i \le j$.
 
-::: proposition prop:dyp-matrix-chain (Hệ thức truy hồi cho dãy ma trận)
+::: proposition prop:dyp-matrix-chain (Hệ thức truy hồi cho dãy ma trận) {lean="none: thư viện này chưa phát biểu chi phí của một cách đặt ngoặc cho một dãy ma trận"}
 Cho $m(i, j)$ là chi phí nhỏ nhất của tích $A_i \cdots A_j$. Khi đó $m(i, i) = 0$, và với $i < j$,
 $$
 m(i, j) = \min_{i \le k < j} \bigl(m(i, k) + m(k + 1, j) + d_{i-1} d_k d_j\bigr).
@@ -64,7 +64,7 @@ Một **cây tìm kiếm nhị phân tối ưu** cho $p_1, \dots, p_n$ là một
 
 Các bài toán con lại là các khoảng. Cho $e(i, j)$ là chi phí nhỏ nhất của một cây trên các khóa $i, \dots, j$ với các trọng số $p_i, \dots, p_j$, cho $e(i, i - 1) = 0$ với cây rỗng, và cho $w(i, j) = p_i + \dots + p_j$.
 
-::: theorem thm:dyp-optimal-bst (Cây tìm kiếm nhị phân tối ưu)
+::: theorem thm:dyp-optimal-bst (Cây tìm kiếm nhị phân tối ưu) {lean="none: thư viện này chưa phát biểu chi phí kỳ vọng của một lần tìm kiếm trong cây tìm kiếm nhị phân"}
 Với $1 \le i \le j \le n$,
 $$
 e(i, j) = w(i, j) + \min_{i \le r \le j} \bigl(e(i, r - 1) + e(r + 1, j)\bigr).

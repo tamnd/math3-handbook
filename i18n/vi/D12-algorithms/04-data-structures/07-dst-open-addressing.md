@@ -1,7 +1,7 @@
 ---
 title: "Địa chỉ mở"
 source: content/D12-algorithms/04-data-structures/07-dst-open-addressing.md
-source_hash: "b94ca6f0"
+source_hash: "ef3d3eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ func (t *ProbeTable) Delete(k uint64) bool {
 
 Phép phân tích dùng một mô hình, như nối chuỗi đã có băm đều đơn giản. Với [băm đều]{.idx}, dãy dò của mỗi khóa là một hoán vị ngẫu nhiên đều của các ô, độc lập với các dãy của các khóa khác. Trong các mô phỏng của @fig:dst-probes, băm kép theo mô hình này, còn dò tuyến tính thì không.
 
-::: theorem thm:dst-open-addressing (Số lần dò kỳ vọng với địa chỉ mở)
+::: theorem thm:dst-open-addressing (Số lần dò kỳ vọng với địa chỉ mở) {lean="none: phát biểu dùng giả thiết băm đều trên các dãy dò, mà thư viện này chưa phát biểu"}
 Với băm đều, giả sử một bảng gồm $m$ ô chứa $n$ khóa, với $\alpha = n/m < 1$ và không có dấu nào. Một phép tìm kiếm một khóa không có trong bảng làm nhiều nhất $1/(1 - \alpha)$ lần dò theo kỳ vọng, và lần chèn một khóa mới cũng vậy.
 :::
 

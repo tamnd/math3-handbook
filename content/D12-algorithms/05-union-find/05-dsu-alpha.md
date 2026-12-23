@@ -36,7 +36,7 @@ and let $\Phi$ be the sum of $\phi(x)$ over all nodes. A node of rank 0 has $\ph
 $$ 0 \le \phi(x) \le \alpha \cdot \mathrm{rank}(x) - 1 . $$
 So $\Phi \geq 0$. At the start there are no nodes and $\Phi = 0$, so $\Phi$ is a potential in the sense of @def:amz-potential. The cost of an operation is 1 for a MakeSet or a link, and the number of nodes on the path for a find.
 
-::: lemma lem:dsu-potential-drop (The potential of a non-root)
+::: lemma lem:dsu-potential-drop (The potential of a non-root) {lean="none: the statement uses the potential of a node under path compression, which this library has not stated yet"}
 Let $x$ be a node that is not a root before and after a link or a find. Then $\phi(x)$ does not become larger. If $\mathrm{rank}(x) \geq 1$ and the operation changes $\mathrm{level}(x)$ or $\mathrm{iter}(x)$, then $\phi(x)$ becomes smaller by at least 1.
 :::
 
@@ -64,7 +64,7 @@ After the find, the parent of $x$ is the root, whose rank is at least $\mathrm{r
 
 So $\Phi$ drops by at least $s - (\alpha + 2)$ when $s > \alpha + 2$, and does not grow otherwise. The amortized cost of a find is at most $s - (s - \alpha - 2) = \alpha + 2$.
 
-::: theorem thm:dsu-alpha (Tarjan)
+::: theorem thm:dsu-alpha (Tarjan) {lean="none: the proof needs the potential of a non-root, which this library has not stated yet"}
 Use union by rank and path compression, and do $m$ operations MakeSet, Find and Union that contain $n$ MakeSet operations. Count 1 for each MakeSet and each link, and the number of nodes on the path for each find. Then the operations cost at most $(3\alpha(n) + 5) \, m$, and so they take $O(m \, \alpha(n))$ steps.
 :::
 

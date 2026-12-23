@@ -24,7 +24,7 @@ For $k = 1$, $K\omega(\mathbf{x}) = \int_0^1 \omega(t\mathbf{x})(\mathbf{x}) \, 
 A set that is star-shaped with respect to the origin, a curve $s$ inside it, and the cone $C(t, u) = t \, s(u)$ over $s$, filled with the segments from the origin to the points of $s$. The operator $K$ of @eq:df-cone turns a 2-form $\omega$ into the 1-form whose integral along $s$ is the integral of $\omega$ over the cone.
 :::
 
-::: theorem thm:poincare-lemma-forms (Poincaré lemma)
+::: theorem thm:poincare-lemma-forms (Poincaré lemma) {lean="none: the proof needs differentiation under the integral sign for the operator K, and it is long"}
 Let $U \subseteq \mathbb{R}^n$ be open and star-shaped with respect to $\mathbf{0}$, and let $\omega$ be a $k$-form on $U$ with $k \ge 1$. Then
 $$ \omega = d(K\omega) + K(d\omega) . $$ {#eq:df-homotopy-formula}
 In particular, each closed $k$-form on $U$ is exact: $\omega = d(K\omega)$.

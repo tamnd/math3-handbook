@@ -13,7 +13,7 @@ The reductions of the next sections start from formulas whose clauses all have t
 ::: lean def:ckl-three-sat
 :::
 
-::: theorem thm:ckl-three-sat (3-SAT is NP-complete)
+::: theorem thm:ckl-three-sat (3-SAT is NP-complete) {lean="none: the proof needs the theorem of Cook and Levin, which this library has not stated yet"}
 3-SAT is NP-complete.
 :::
 
@@ -44,7 +44,7 @@ The bound three is tight in a strong sense. C. A. Tovey showed in 1984 that 3-SA
 
 With two literals in each clause the problem is in P. 2-SAT is the restriction of CNF-SAT to clauses of at most two literals.
 
-::: proposition prop:ckl-two-sat (2-SAT is in P)
+::: proposition prop:ckl-two-sat (2-SAT is in P) {lean="none: the proof needs the implication graph of a formula and its strong components, which this library has not stated yet"}
 2-SAT is decided in $O(n + m)$ steps for $n$ variables and $m$ clauses.
 :::
 

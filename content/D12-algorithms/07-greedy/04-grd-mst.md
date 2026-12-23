@@ -6,7 +6,7 @@ title: Minimum spanning trees again
 
 D1 found a [[minimum-spanning-tree|minimum spanning tree]] of a connected weighted graph $G = (V, E)$ with $n$ vertices and $m$ edges in two greedy ways. Kruskal's algorithm (@alg:kruskal) takes the edges from the lightest up and keeps each edge that closes no cycle. Prim's algorithm (@alg:prim) grows one tree from a vertex and adds the lightest edge that leaves it. Both rest on the cut property (@thm:cut-property). Take a set of edges that lies in a minimum spanning tree and does not cross the cut of a set $S$. Then a lightest edge in the cut may be added to it. The proof of the cut property in D1 is an exchange argument. A second property is its mirror image. It tells which edges are never needed.
 
-::: proposition prop:grd-cycle-property (The cycle property)
+::: proposition prop:grd-cycle-property (The cycle property) {lean="none: this library has no minimum spanning trees yet"}
 Let $C$ be a cycle of $G$, and let $e$ be an edge of $C$ that is heavier than every other edge of $C$. Then no minimum spanning tree contains $e$.
 :::
 
@@ -16,7 +16,7 @@ Let $T$ be a spanning tree that contains $e = uv$. Removing $e$ from $T$ leaves 
 
 The cycle property gives a third greedy algorithm, the reverse of Kruskal's: take the edges from the heaviest down, and remove each edge that does not disconnect the graph. When the weights are distinct, the two properties also show that the tree is unique.
 
-::: proposition prop:grd-mst-unique (Distinct weights give one tree)
+::: proposition prop:grd-mst-unique (Distinct weights give one tree) {lean="none: this library has no minimum spanning trees yet"}
 If the weights of the edges of $G$ are pairwise distinct, then $G$ has exactly one minimum spanning tree.
 :::
 
@@ -74,7 +74,7 @@ for {
 }
 ```
 
-::: theorem thm:grd-boruvka (Borůvka's algorithm)
+::: theorem thm:grd-boruvka (Borůvka's algorithm) {lean="none: the proof needs minimum spanning trees and the cut property, which this library has not stated yet"}
 For a connected graph with distinct weights, @alg:grd-boruvka returns the minimum spanning tree. Each phase at least halves the number of components, so there are at most $\lfloor \log_2 n \rfloor$ phases, and the algorithm runs in $O(m \log n)$ steps.
 :::
 

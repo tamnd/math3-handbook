@@ -18,7 +18,7 @@ Let $G$ be a bipartite graph with the parts $U$ and $W$ and the edge set $E$. Bu
 The network of a bipartite graph with the parts $\{u_1, \dots, u_5\}$ and $\{v_1, \dots, v_5\}$ and nine edges, all arcs of capacity 1. The four edges $u_1 v_2$, $u_2 v_1$, $u_3 v_3$, $u_5 v_4$ in the accent colour form a largest matching, and the arcs with flow 1 are in the same colour. The vertices $u_2$ and $u_4$ have the single neighbour $v_1$, so no matching covers both.
 :::
 
-::: theorem thm:flw-bipartite-matching (Matchings are integral flows)
+::: theorem thm:flw-bipartite-matching (Matchings are integral flows) {lean="none: the proof needs integral maximum flows, which this library has not stated yet"}
 The largest size of a [[matching]] of $G$ equals the value of a maximum flow in $N_G$. If $f$ is an integral maximum flow, then the edges $uw$ with $f(u, w) = 1$ form a largest matching. The Ford-Fulkerson method finds one in $O(n(n + m))$ steps, for $n$ vertices and $m$ edges of $G$.
 :::
 
@@ -71,7 +71,7 @@ An augmenting path in $N_f$ is an augmenting path for the matching in the sense 
 
 A minimum cut of $N_G$ gives a smallest [[vertex-cover|vertex cover]] (@def:vertex-cover). The proof is cleaner if the arcs $(u, w)$ have a capacity larger than $|U|$, for example $n + 1$. This changes no flow of the proof of @thm:flw-bipartite-matching, since a vertex $u$ still receives at most 1 and the flows stay the same.
 
-::: proposition prop:flw-konig (Kőnig's theorem)
+::: proposition prop:flw-konig (Kőnig's theorem) {lean="none: the proof needs integral maximum flows, which this library has not stated yet"}
 In a bipartite graph, the largest size of a matching equals the least size of a vertex cover.
 :::
 

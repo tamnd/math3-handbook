@@ -50,7 +50,7 @@ The waste is plain in this example. After the shift 0 fails at its last letter, 
 
 On most texts the naive matcher is fast. A mismatch tends to come at the first or second letter, and then a shift costs one or two comparisons.
 
-::: proposition prop:str-naive-expected (The naive matcher on a random text)
+::: proposition prop:str-naive-expected (The naive matcher on a random text) {lean="none: the statement uses a random text with independent uniform letters, which this library has not stated yet"}
 Let $|\Sigma| = \sigma \ge 2$, let $p$ be any pattern of length $m$, and let the $n$ letters of $t$ be independent and uniform on $\Sigma$. Then the expected number of comparisons of @alg:str-naive is at most $\frac{\sigma}{\sigma - 1}(n - m + 1) \le 2(n - m + 1)$.
 :::
 

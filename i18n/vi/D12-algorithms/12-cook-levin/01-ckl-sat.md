@@ -1,7 +1,7 @@
 ---
 title: "Tính thỏa được"
 source: content/D12-algorithms/12-cook-levin/01-ckl-sat.md
-source_hash: "0d1b74c3"
+source_hash: "3563976e"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Phép gán $x_1 = x_2 = 1$, $x_3 = 0$ thỏa mãn nó: $x_1$ đúng trong $C_1$,
 
 Mọi hàm Boole của $n$ biến đều có một công thức CNF: lấy một mệnh đề tuyển cho mỗi phép gán mà tại đó hàm sai, với các literal mà phép gán này làm sai. Công thức này có thể có $2^n$ mệnh đề tuyển. Dù vậy, các công thức nhỏ vẫn diễn đạt được nhiều điều kiện, và đó là lý do tính thỏa được là một bài toán đầu tiên hữu ích.
 
-::: proposition prop:ckl-sat-in-np (CNF-SAT thuộc NP)
+::: proposition prop:ckl-sat-in-np (CNF-SAT thuộc NP) {lean="none: chứng minh cần một bộ kiểm chứng cho các công thức CNF dưới dạng một máy với nhiều ngăn xếp, và chứng minh này dài"}
 CNF-SAT thuộc NP.
 :::
 

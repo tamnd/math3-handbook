@@ -1,7 +1,7 @@
 ---
 title: "Mảng lcp"
 source: content/D12-algorithms/10-strings/07-str-lcp.md
-source_hash: "40c5a2f1"
+source_hash: "d1b84d04"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ So sánh các hậu tố đứng cạnh nhau từng chữ cái một mất $O(n^
 
 Với mỗi vị trí $i$ có $\mathrm{rank}[i] > 0$, cho $h(i) = \mathrm{lcp}[\mathrm{rank}[i]]$. Đây là lcp của hậu tố $s[i:]$ với hậu tố đứng ngay trước nó theo thứ tự đã sắp xếp. Đặt $h(i) = 0$ khi $\mathrm{rank}[i] = 0$.
 
-::: theorem thm:str-kasai (lcp giảm nhiều nhất một)
+::: theorem thm:str-kasai (lcp giảm nhiều nhất một) {lean="none: thư viện này có mảng lcp, nhưng không có cận rằng lcp giảm nhiều nhất một dọc theo văn bản"}
 Với $0 \le i < n - 1$, $h(i + 1) \ge h(i) - 1$. Vậy @alg:str-kasai dưới đây tính mảng lcp với nhiều nhất $3n$ phép so sánh chữ cái, trong $O(n)$ bước.
 :::
 
@@ -70,7 +70,7 @@ Phép kiểm thử Go so sánh kết quả với một phép tính trực tiếp
 
 Mảng lcp đếm các từ con phân biệt của một từ. Phép đếm vét cạn đặt cả $n(n + 1)/2$ từ con vào một tập hợp.
 
-::: proposition prop:str-distinct-substrings (Các xâu con phân biệt)
+::: proposition prop:str-distinct-substrings (Các xâu con phân biệt) {lean="none: chứng minh cần một song ánh giữa các xâu con phân biệt và các tiền tố của các hậu tố dài hơn lcp, và chứng minh này dài"}
 Một từ $s$ có độ dài $n$ có đúng $n(n + 1)/2 - \sum_{i} \mathrm{lcp}[i]$ từ con khác rỗng phân biệt.
 :::
 

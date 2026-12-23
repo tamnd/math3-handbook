@@ -1,7 +1,7 @@
 ---
 title: "Định lý luồng cực đại lát cắt cực tiểu"
 source: content/D12-algorithms/09-network-flows/04-flw-mfmc.md
-source_hash: "fc4c537e"
+source_hash: "b142574c"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Với luồng của @fig:flw-opening, phép tìm kiếm từ $s$ tới được 
 
 Với các khả năng thông qua nguyên, phương pháp Ford-Fulkerson dừng tại một luồng nguyên, theo @prop:flw-ford-fulkerson-integer, và định lý cho thấy luồng này là cực đại. Đây là **định lý tính nguyên**. Đó là lý do tại sao luồng giải được các bài toán về các đối tượng nguyên vẹn, như cặp ghép và đường đi.
 
-::: theorem thm:flw-integrality (Tính nguyên)
+::: theorem thm:flw-integrality (Tính nguyên) {lean="none: chứng minh cần trường hợp nguyên của phương pháp Ford-Fulkerson, mà thư viện này chưa phát biểu"}
 Nếu mọi khả năng thông qua của $N$ đều là số nguyên, thì $N$ có một luồng cực đại $f$ trong đó mỗi $f(u, v)$ là một số nguyên, và giá trị lớn nhất là một số nguyên. Phương pháp Ford-Fulkerson tìm được một luồng như vậy, với mọi cách chọn đường tăng.
 :::
 

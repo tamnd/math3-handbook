@@ -1,7 +1,7 @@
 ---
 title: "Cận O(m α(n))"
 source: content/D12-algorithms/05-union-find/05-dsu-alpha.md
-source_hash: "d01d86a4"
+source_hash: "1f90128d"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ và cho $\Phi$ là tổng các $\phi(x)$ trên mọi nút. Một nút hạng 0 c
 $$ 0 \le \phi(x) \le \alpha \cdot \mathrm{rank}(x) - 1 . $$
 Vậy $\Phi \geq 0$. Lúc bắt đầu không có nút nào và $\Phi = 0$, nên $\Phi$ là một thế năng theo nghĩa của @def:amz-potential. Chi phí của một thao tác là 1 với một MakeSet hoặc một phép nối, và là số nút trên đường đi với một lần tìm.
 
-::: lemma lem:dsu-potential-drop (Thế năng của một nút không phải gốc)
+::: lemma lem:dsu-potential-drop (Thế năng của một nút không phải gốc) {lean="none: phát biểu dùng thế năng của một nút dưới phép nén đường đi, mà thư viện này chưa phát biểu"}
 Cho $x$ là một nút không phải gốc cả trước và sau một phép nối hoặc một lần tìm. Khi đó $\phi(x)$ không lớn lên. Nếu $\mathrm{rank}(x) \geq 1$ và thao tác làm thay đổi $\mathrm{level}(x)$ hoặc $\mathrm{iter}(x)$, thì $\phi(x)$ nhỏ đi ít nhất 1.
 :::
 
@@ -68,7 +68,7 @@ Sau lần tìm, nút cha của $x$ là gốc, có hạng ít nhất là $\mathrm
 
 Vậy $\Phi$ giảm ít nhất $s - (\alpha + 2)$ khi $s > \alpha + 2$, và không tăng trong trường hợp còn lại. Chi phí khấu hao của một lần tìm nhiều nhất là $s - (s - \alpha - 2) = \alpha + 2$.
 
-::: theorem thm:dsu-alpha (Tarjan)
+::: theorem thm:dsu-alpha (Tarjan) {lean="none: chứng minh cần thế năng của một nút không phải gốc, mà thư viện này chưa phát biểu"}
 Dùng hợp theo hạng và nén đường đi, và thực hiện $m$ thao tác MakeSet, Find và Union, trong đó có $n$ thao tác MakeSet. Tính 1 cho mỗi MakeSet và mỗi phép nối, và số nút trên đường đi cho mỗi lần tìm. Khi đó các thao tác tốn nhiều nhất $(3\alpha(n) + 5) \, m$, và vì thế chúng mất $O(m \, \alpha(n))$ bước.
 :::
 

@@ -15,7 +15,7 @@ G4 states the second fact for smooth maps (@prop:pou-mini-sard). In charts it fo
 
 ## Slices
 
-::: lemma lem:msrd-slices (Slices in several variables)
+::: lemma lem:msrd-slices (Slices in several variables) {lean="none: a direct form of measure_prod_null of Mathlib"}
 Let $r, q \geq 1$, and let $S \subseteq \mathbb{R}^r \times \mathbb{R}^q$ be a countable union of compact sets. Suppose that for each $u \in \mathbb{R}^r$ the slice $S_u = \{ v : (u, v) \in S \}$ has measure zero in $\mathbb{R}^q$. Then $S$ has measure zero in $\mathbb{R}^{r+q}$.
 :::
 
@@ -27,7 +27,7 @@ An open set of $\mathbb{R}^m$ is a countable union of closed balls. Hence a clos
 
 ## The count of cubes
 
-::: lemma lem:msrd-cubes (Count of cubes)
+::: lemma lem:msrd-cubes (Count of cubes) {lean="none: Mathlib bounds the Hausdorff measure of the image under a Hölder map, and has no statement in this form"}
 Let $m, n, k \geq 1$ be integers with $kn \geq m$. Let $A \subseteq \mathbb{R}^m$ be bounded and $f \colon A \to \mathbb{R}^n$ a map. Suppose that for each $\varepsilon > 0$ there is a $\delta > 0$ such that
 $$ |f(x) - f(y)| \leq \varepsilon |x - y|^k \qquad \text{for all } x, y \in A \text{ with } |x - y| < \delta . $$ {#eq:msrd-cubes}
 Then $f(A)$ has measure zero in $\mathbb{R}^n$.

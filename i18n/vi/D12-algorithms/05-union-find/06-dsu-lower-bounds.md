@@ -1,7 +1,7 @@
 ---
 title: "Các biến thể và cận dưới"
 source: content/D12-algorithms/05-union-find/06-dsu-lower-bounds.md
-source_hash: "7f58be8c"
+source_hash: "50396d41"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Thừa số $\alpha(n)$ có cần thiết không, hay một phép phân tích t�
 
 Một thuật toán con trỏ giữ các tập trong các nút trỏ tới các nút khác. Mỗi phần tử có một nút, và một lần tìm phải đi theo các con trỏ từ nút của phần tử tới nút của tên tập chứa nó. Các rừng của chương này là các thuật toán con trỏ. Định lý của Tarjan cần một điều kiện gọi là tính tách được, nói đại khái rằng các nút của các tập khác nhau không trỏ tới nhau. Mọi rừng của chương này đều thỏa điều kiện đó.
 
-::: theorem thm:dsu-lower-bound (Cận dưới cho các tập rời nhau)
+::: theorem thm:dsu-lower-bound (Cận dưới cho các tập rời nhau) {lean="none: thư viện này chưa có thuật toán con trỏ tách được, cũng chưa có mô hình dò ô"}
 1. Mỗi thuật toán con trỏ tách được cho bài toán các tập rời nhau cần $\Omega(m \, \alpha(m, n))$ bước với một dãy nào đó gồm $n - 1$ lần hợp và $m \geq n$ lần tìm trên $n$ phần tử [@tarjan1979].
 2. Trong mô hình dò ô nhớ với các ô nhớ $\log_2 n$ bit, mỗi cấu trúc các tập rời nhau cần $\Omega(m \, \alpha(m, n))$ lần dò ô nhớ với một dãy nào đó gồm $m \geq n$ thao tác trên $n$ phần tử [@fredman1989].
 :::

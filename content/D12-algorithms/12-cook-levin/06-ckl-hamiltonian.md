@@ -16,7 +16,7 @@ A row traversed from left to right means $x_i = 1$, and from right to left $x_i 
 The directed graph for the single clause $C_1 = (x_1 \vee \neg x_2 \vee x_3)$, with one row of six nodes for each variable. The highlighted cycle goes right in the rows of $x_1$ and $x_3$ and left in the row of $x_2$, and visits $c_1$ by a detour from the row of $x_1$.
 :::
 
-::: lemma lem:ckl-detour (Detours return)
+::: lemma lem:ckl-detour (Detours return) {lean="none: the proof follows a Hamiltonian cycle through the graph of the gadgets, and it is long"}
 If a Hamiltonian cycle $H$ of $D_\varphi$ enters $c_j$ from a node $a$ of row $i$, then it leaves $c_j$ to the node $b$ of row $i$ that the clause $C_j$ pairs with $a$.
 :::
 
@@ -26,7 +26,7 @@ Suppose that $H$ leaves $c_j$ to another node. The arcs into $b$ come from $a$, 
 
 ## The reduction
 
-::: theorem thm:ckl-hamiltonian (Hamiltonian cycles are NP-complete)
+::: theorem thm:ckl-hamiltonian (Hamiltonian cycles are NP-complete) {lean="none: the proof needs the lemma on detours, which this library has not stated yet"}
 $\varphi$ is satisfiable if and only if $D_\varphi$ has a Hamiltonian cycle. So DIR-HAM-CYCLE is NP-complete.
 :::
 
@@ -82,7 +82,7 @@ The buffers matter. Without the buffer between the end of a row and the first pa
 
 ## From directed to undirected
 
-::: proposition prop:ckl-undirected (Directions can be removed)
+::: proposition prop:ckl-undirected (Directions can be removed) {lean="none: the proof replaces each vertex by a path of three vertices, and it is long"}
 Let $D$ be a directed graph with at least two nodes. Replace each node $v$ by a path $v_{\mathrm{in}}$, $v_{\mathrm{mid}}$, $v_{\mathrm{out}}$, and each arc $(u, v)$ by the edge $u_{\mathrm{out}} v_{\mathrm{in}}$. The graph $G$ that results has a Hamiltonian cycle if and only if $D$ has one. So HAM-CYCLE is NP-complete.
 :::
 
@@ -106,7 +106,7 @@ for v := range n {
 return h
 ```
 
-::: corollary cor:ckl-tsp (The travelling salesman problem is NP-hard)
+::: corollary cor:ckl-tsp (The travelling salesman problem is NP-hard) {lean="none: the proof needs the NP-completeness of Hamiltonian cycles, which this library has not stated yet"}
 The decision form of the [[travelling-salesman-problem|travelling salesman problem]], "is there a tour of length at most $L$?", is NP-complete.
 :::
 
