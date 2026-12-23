@@ -16,10 +16,12 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\mathbb{Z}\Phi$, $\mathbb{Z}\Phi^\vee$ | the lattices that the roots and the coroots generate | @sec:ccls-structure |
-| $P$, $P^\vee$ | the weights with integers on the coroots, and the dual notion | @sec:ccls-pi1-center |
+| $P$ | the lattice of the weights with integers on all coroots | @sec:ccls-pi1-center |
+| $P^\vee$ | the lattice of the elements with integers on all roots, the dual notion of $P$ | @sec:ccls-pi1-center |
 | $\widetilde S$ | the compact simply connected group of $\mathfrak{s}$ | @sec:ccls-structure |
 | $\ell_H$ | the loop $s \mapsto \exp(isH)$ | @sec:ccls-pi1-center |
 | $\sigma$, $\mathfrak{u}$ | the conjugation, and the compact real form | @sec:ccls-compact-form |
 | $(X, \Phi, X^\vee, \Phi^\vee)$ | a root datum | @sec:ccls-root-datum |
 | $\operatorname{Inn}(G)$, $\operatorname{Aut}(R)$ | the inner automorphisms of $G$, and the automorphisms of $R$ | @sec:ccls-theorem |
-| $\mathbb{O}$, $N(x)$ | the octonions, and the norm of $x$ | @sec:ccls-g2 |
+| $\mathbb{O}$ | the octonions | @sec:ccls-g2 |
+| $N(x)$ | the norm of an octonion $x$, the sum of the squares of its coordinates | @sec:ccls-g2 |

@@ -55,6 +55,8 @@ By @prop:ccls-simple and @thm:ccls-classification the simply connected simple gr
 For $n \ge 6$ the diagram has only one nontrivial symmetry, which exchanges the two short ends. It is the change of the sign of the last coordinate. It fixes the class of $\mathbf{e}_1$ and exchanges the other two. So there are four classes of subgroups. For $n = 4$ the diagram has three equal arms, with the fundamental weights $\mathbf{e}_1$, $\mathbf{s}$ and $\mathbf{s} - \mathbf{e}_4$ at the ends. A symmetry of order $3$ permutes them, and so the three nonzero classes. So there are three classes of subgroups.
 :::
 
+The dimensions are in @fig:ccls-table.
+
 ::: figure fig:ccls-table {fig=g12-ccls-table width=1.0}
 The simple types with rank at most $8$, by rank and dimension. The four classical families lie on the curves $n(n + 2)$, $n(2n + 1)$ and $n(2n - 1)$. The types $B_n$ and $C_n$ have the same dimension. The five exceptional types are marked with squares.
 :::

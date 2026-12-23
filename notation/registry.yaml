@@ -373,6 +373,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: G12/10-classification
+        meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -4209,6 +4211,8 @@ symbols:
     concept: automorphism
     volume: A3
     local:
+      - scope: G12/10-classification
+        meaning: 'the group of the automorphisms of a root datum R, as Aut(R)'
       - scope: A5
         meaning: the group of K-automorphisms of a field extension L/K, as Aut(L/K)
       - meaning: the group of the automorphisms of a Riemann surface X, as Aut(X)
@@ -14121,16 +14125,8 @@ symbols:
     meaning: 'a root datum: two lattices in duality with the roots and the coroots'
     concept: compact-root-datum
     volume: G12
-  - latex: '\operatorname{Aut}(R)'
-    meaning: 'the group of the automorphisms of a root datum R'
-    concept: compact-root-datum
-    volume: G12
   - latex: '\mathbb{O}'
     meaning: 'the octonions, the real algebra of dimension 8 with a multiplicative norm'
-    concept: octonions
-    volume: G12
-  - latex: 'N(x)'
-    meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
     concept: octonions
     volume: G12
   # G12 Lie Groups, Chapter 12

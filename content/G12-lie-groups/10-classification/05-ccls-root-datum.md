@@ -5,7 +5,7 @@ title: The root datum
 In Section 10.1 the coroots of $SO(4)$ and of $SO(3) \times SU(2)$ were the same vectors, but they had a different position in the lattice. We now collect the lattices, the roots and the coroots into one object. It is defined with integers and finite sets only.
 
 ::: definition def:ccls-root-datum (Root datum)
-A root datum $(X, \Phi, X^\vee, \Phi^\vee)$ consists of two free abelian groups $X$ and $X^\vee$ of finite rank, of a bilinear map $\langle\ , \ \rangle \colon X \times X^\vee \to \mathbb{Z}$ that makes each of them the dual of the other one, and of finite sets $\Phi \subseteq X$ and $\Phi^\vee \subseteq X^\vee$ with a bijection $\alpha \mapsto \alpha^\vee$, such that for all $\alpha \in \Phi$:
+Let $X$ and $X^\vee$ be free abelian groups of finite rank. Let $\langle\ , \ \rangle \colon X \times X^\vee \to \mathbb{Z}$ be a bilinear map that makes each of them the dual of the other one. Let $\Phi \subseteq X$ and $\Phi^\vee \subseteq X^\vee$ be finite sets with a bijection $\alpha \mapsto \alpha^\vee$. Then $(X, \Phi, X^\vee, \Phi^\vee)$ is a root datum if for all $\alpha \in \Phi$:
 
 1. $\langle\alpha, \alpha^\vee\rangle = 2$;
 2. $x \mapsto x - \langle x, \alpha^\vee\rangle\alpha$ maps $\Phi$ to $\Phi$, and $y \mapsto y - \langle\alpha, y\rangle\alpha^\vee$ maps $\Phi^\vee$ to $\Phi^\vee$;
@@ -60,7 +60,7 @@ For the classical groups the lattices are $\mathbb{Z}^n$, except for $SU(n)$. Th
 The rows of $SO(2n + 1)$ and $Sp(n)$ differ by an exchange of the two halves. The definition of a root datum allows this exchange in general.
 
 ::: definition def:ccls-dual-datum (Dual root datum)
-The **dual root datum of a compact group** with the root datum $(X, \Phi, X^\vee, \Phi^\vee)$ is $(X^\vee, \Phi^\vee, X, \Phi)$.
+The **dual datum of a compact group** with the root datum $(X, \Phi, X^\vee, \Phi^\vee)$ is $(X^\vee, \Phi^\vee, X, \Phi)$.
 :::
 
 So the datum of $Sp(n)$ is the dual of the datum of $SO(2n + 1)$. The data of $U(n)$ and $SO(2n)$ are their own duals. @fig:ccls-dual shows the case $n = 2$.

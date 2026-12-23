@@ -68,6 +68,8 @@ and the second one is @eq:ccls-sigma. So $\tau_i$ commutes with $\sigma$. It kee
 *Part 3.* Since $\sigma$ is conjugate-linear with $\sigma^2 = 1$, each $x$ is the sum of $\tfrac{1}{2}(x + \sigma x) \in \mathfrak{u}$ and $\tfrac{1}{2}(x - \sigma x) \in i\mathfrak{u}$. So $\mathfrak{u}$ is a real form, and its Killing form is the restriction of $\kappa$. For $x \ne 0$ in $\mathfrak{u}$ we have $\kappa(x, x) = \kappa(x, \sigma x) < 0$. So $-\kappa$ is an invariant scalar product, and $\mathfrak{u}$ is a compact Lie algebra. Next, $\sigma(ih_i) = -i\sigma(h_i) = ih_i$, so $\mathfrak{t} \subseteq \mathfrak{u}$ and $\mathfrak{t} \oplus i\mathfrak{t} = H$. An element of $\mathfrak{u}$ that commutes with $\mathfrak{t}$ is in $C_L(H) = H$ (@thm:rtsp-centralizer), and $H \cap \mathfrak{u} = \mathfrak{t}$.
 :::
 
+The case $\mathfrak{sl}(3, \mathbb{C})$ is in @fig:ccls-compact-form.
+
 ::: figure fig:ccls-compact-form {fig=g12-ccls-compact-form width=0.9}
 The map $\sigma$ on the roots of $\mathfrak{sl}(3, \mathbb{C})$. It exchanges the root spaces of $\beta$ and $-\beta$. For each pair the compact form contains a real plane, spanned by $x_\beta + \sigma x_\beta$ and $i(x_\beta - \sigma x_\beta)$. The three planes and the plane $\mathfrak{t}$ give $\dim\mathfrak{su}(3) = 8$.
 :::

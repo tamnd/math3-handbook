@@ -10896,10 +10896,10 @@
   mathlib: none
 - id: dual-root-datum-compact
   term:
-    en: dual root datum of a compact group
+    en: dual datum of a compact group
     vi: dữ liệu nghiệm đối ngẫu của nhóm compact
   forms:
-    en: [dual root data of compact groups]
+    en: [dual data of compact groups]
     vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
   home: G12/10-classification/05-ccls-root-datum
   prerequisites: [compact-root-datum]
