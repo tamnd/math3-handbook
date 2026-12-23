@@ -69,7 +69,7 @@ ALT = ("A table with the ranks 1 to 4 as columns, each one split into the Hasse 
 
 @figure("t5-lqfm-classes", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def plot(c):
-    widths = {1: 1.35, 2: 2.0, 3: 2.75, 4: 3.4}
+    widths = {1: 1.35, 2: 2.0, 3: 2.75, 4: 3.25}
     c.view(-1.5, 19.6, -4.15, 2.0)
     c.label((-0.75, 0.45), "d", pos="center", size="footnotesize", color="muted", gap=0)
     for i, d in enumerate(CL):
