@@ -48,7 +48,7 @@ Theo @thm:rotn-staircase, mỗi đường nằm ngang $K = K_0$ cắt $T_{p/q}$ 
 
 ::: algorithm alg:rotn-tongue (Các biên của một lưỡi bằng phương pháp chia đôi)
 1. đầu vào: một phân số $p/q$, một số $0 \le K \le 1$, một dung sai $\tau > 0$
-2. với $\omega$ cho trước, gọi $M(\omega)$ và $m(\omega)$ là giá trị lớn nhất và giá trị nhỏ nhất của $F_{\omega, K}^q(x) - x - p$ trên $x \in [0, 1)$, tìm trên một lưới điểm được làm mịn bằng phép tìm kiếm tỉ lệ vàng
+2. với $\omega$ cho trước, gọi $M(\omega)$ và $m(\omega)$ là giá trị lớn nhất và giá trị nhỏ nhất của $F_{\omega, K}^q(x) - x - p$ trên $x \in [0, 1)$, tìm trên một lưới điểm được làm mịn bằng phép tìm kiếm tỉ số vàng
 3. $a \leftarrow p/q - K/2\pi$, $b \leftarrow p/q + K/2\pi$; trong khi $b - a > \tau$: $c \leftarrow (a + b)/2$; nếu $M(c) \ge 0$ thì $b \leftarrow c$, ngược lại $a \leftarrow c$
 4. $\omega^- \leftarrow (a + b)/2$
 5. lặp lại bước 3 với $m$ thay cho $M$, và gọi $\omega^+$ là kết quả

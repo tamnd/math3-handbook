@@ -58,7 +58,7 @@ Trong một biểu diễn, ta lập $C = X_1^2 + X_2^2 + X_3^2$. Đây là [[cas
 
 ::: proposition prop:sutw-casimir (Phần tử Casimir và mặt cầu)
 1. $C$ tác động lên $V_m$ bởi $-\frac14m(m + 2)$, nên lên $V_{2l}$ bởi $-l(l + 1)$.
-2. Với mỗi hàm trơn $f$ trên $S^2$, $Cf = L_Sf$, ở đó $L_S$ là [[laplace-beltrami|toán tử Laplace-Beltrami]] của $S^2$ với metric của $\mathbb{R}^3$. Nói riêng, $L_Sf = -l(l + 1)f$ với $f \in \mathcal{H}_l$.
+2. Với mỗi hàm trơn $f$ trên $S^2$, $Cf = L_Sf$, ở đó $L_S$ là [[laplace-beltrami|toán tử Laplace-Beltrami]] của $S^2$ với mêtric của $\mathbb{R}^3$. Nói riêng, $L_Sf = -l(l + 1)f$ với $f \in \mathcal{H}_l$.
 :::
 
 ::: proof

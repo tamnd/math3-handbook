@@ -13,7 +13,7 @@ reviewed_by: ""
 - Nếu $1 < p < \infty$ và $f$ thuộc một $L^{p_0}$ nào đó với $1 \le p_0 \le p$, thì $\lVert f \rVert_p \le C \lVert f^\# \rVert_p$ (@thm:hbm-fefferman-stein). Vậy các cận trên $L^2$ và từ $L^\infty$ vào BMO cho các cận trên $L^p$ với $2 < p < \infty$ (@thm:hbm-interpolation).
 - Cho $1 < p < \infty$. Một độ đo trên nửa không gian thỏa mãn $\int |u|^p \, d\mu \le C \lVert f \rVert_p^p$ với mọi mở rộng Poisson khi và chỉ khi nó là một độ đo Carleson (@thm:hbm-carleson). Với $b \in \mathrm{BMO}$ độ đo $|\nabla u|^2 \, t \, dx \, dt$ là một độ đo như vậy (@thm:hbm-bmo-carleson).
 - Tích para $\Pi_b$ bị chặn trên $L^2$ với $b \in \mathrm{BMO}$ (@thm:hbm-paraproduct). Tích $bf$ là $\Pi_b f + \Pi_f b + R(b, f)$ (@prop:hbm-product).
-- Giao hoán tử $[b, T]$ bị chặn trên $L^p$ với $1 < p < \infty$ và $b \in \mathrm{BMO}$ (@thm:hbm-commutator), và với $T = H$ trên $L^2$ thì chỉ khi đó (@prop:hbm-commutator-converse). Với $b \in \mathrm{VMO}$ nó là compact (@cor:hbm-compact).
+- Hoán tử $[b, T]$ bị chặn trên $L^p$ với $1 < p < \infty$ và $b \in \mathrm{BMO}$ (@thm:hbm-commutator), và với $T = H$ trên $L^2$ thì chỉ khi đó (@prop:hbm-commutator-converse). Với $b \in \mathrm{VMO}$ nó là compact (@cor:hbm-compact).
 - @alg:hbm-seminorm tính nửa chuẩn nhị phân của một bảng, và @alg:hbm-paraproduct tính ba phần của một tích.
 
 ## Ký hiệu
@@ -30,5 +30,5 @@ reviewed_by: ""
 | $NF$ | hàm cực đại không tiếp tuyến của $F$ | @sec:hbm-carleson |
 | $\Pi_b f$ | tích para | @sec:hbm-paraproduct |
 | $R(b, f)$ | phần chéo của một tích | @sec:hbm-paraproduct |
-| $[b, T]$ | giao hoán tử của một hàm và một toán tử | @sec:hbm-commutator |
+| $[b, T]$ | hoán tử của một hàm và một toán tử | @sec:hbm-commutator |
 | $\mathrm{VMO}$ | bao đóng của $C_c^\infty$ trong BMO | @sec:hbm-commutator |

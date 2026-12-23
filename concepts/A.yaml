@@ -2351,6 +2351,7 @@
     vi: hoán vị chẵn
   forms:
     en: [even permutations, odd permutation, odd permutations]
+    vi: [hoán vị lẻ]
   home: A3/06-symmetric-alternating/03-alt-sign
   prerequisites: [permutation-sign, transposition]
 - id: alternating-group
@@ -2903,6 +2904,7 @@
     vi: đẳng cấu vành
   forms:
     en: [ring isomorphisms, isomorphic rings]
+    vi: [các vành đẳng cấu]
   home: A4/01-rings-ideals/05-rng-homomorphisms
   prerequisites: [ring-homomorphism]
   mathlib: RingEquiv
@@ -2919,7 +2921,7 @@
     vi: iđêan
   forms:
     en: [ideals, two-sided ideal, left ideal, right ideal]
-    vi: [iđêan hai phía]
+    vi: [iđêan hai phía, iđêan trái, iđêan phải]
   home: A4/01-rings-ideals/06-rng-ideals
   prerequisites: [ring, subgroup]
   mathlib: Ideal
