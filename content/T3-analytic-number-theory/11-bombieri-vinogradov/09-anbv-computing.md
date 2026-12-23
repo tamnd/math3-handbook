@@ -59,17 +59,10 @@ The sum of the largest errors for $q \le Q$, divided by $\pi(x)$. Solid: $x = 10
 | $10^4$ | 4 | 0.151 | 10 | 0.250 | 28 | 0.362 |
 | $10^5$ | 22 | 0.268 | 54 | 0.346 | 125 | 0.419 |
 | $10^6$ | 79 | 0.316 | 198 | 0.383 | 482 | 0.447 |
-R7
+| $10^7$ | 362 | 0.366 | 883 | 0.421 | 2218 | 0.478 |
 R8
 
 The measured level grows with $x$. If the sum has the size $\sqrt{xQ}$ up to logarithms, as for random errors, then $Q_s$ is about $x$ divided by a power of $\log x$, and the measured level tends to 1. LEVELSENTENCE No table can prove a level, since a level is a statement about $x \to \infty$.
-
-The last two rows are long runs. The commands are
-
-```sh
-go test ./T3/average -run TestLevel -v -level 10000000 -upto 3162
-go test ./T3/average -run TestLevel -v -level 100000000 -upto 3200 -timeout 20h
-```
 
 RUNTIMES
 

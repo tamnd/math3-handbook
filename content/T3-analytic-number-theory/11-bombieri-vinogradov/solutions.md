@@ -187,9 +187,27 @@ For the same $Q$ the share falls by a factor of about 3, which is $\sqrt{10}$. A
 :::
 
 ::: solution exr:anbv-lean
-LEANTEXT
+The difference of the sums is one sum, and we compare it term by term with the sum on the right. For $\gcd(n, q) = 1$ the step `h1` is $\chi^*(n) = \chi(n)$. Otherwise `h0` says $\chi(n) = 0$, and $|\chi^*(n)| \le 1$ is enough.
 
 ```lean
-LEANCODE
+import Mathlib
+open Finset ArithmeticFunction
+
+theorem change {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (N : ℕ) :
+    ‖∑ n ∈ Icc 1 N, (vonMangoldt n : ℂ) * χ n -
+        ∑ n ∈ Icc 1 N, (vonMangoldt n : ℂ) * χ.primitiveCharacter n‖ ≤
+      ∑ n ∈ Icc 1 N with ¬ n.Coprime q, vonMangoldt n := by
+  rw [← sum_sub_distrib, sum_filter]
+  refine (norm_sum_le _ _).trans (sum_le_sum fun n _ => ?_)
+  by_cases h : n.Coprime q
+  · have h1 : χ.primitiveCharacter n = χ n := by
+      simpa using χ.primitiveCharacter_apply_of_isCoprime
+        (Nat.isCoprime_iff_coprime.2 h)
+    rw [if_neg (not_not.2 h)]
+    exact le_of_eq (by rw [h1, sub_self, norm_zero])
+  · have h0 : χ n = 0 := χ.map_nonunit fun u => h ((ZMod.isUnit_iff_coprime n q).1 u)
+    rw [if_pos h, h0, mul_zero, zero_sub, norm_neg, norm_mul, Complex.norm_real,
+      Real.norm_of_nonneg vonMangoldt_nonneg]
+    exact mul_le_of_le_one_right vonMangoldt_nonneg (DirichletCharacter.norm_le_one _ _)
 ```
 :::

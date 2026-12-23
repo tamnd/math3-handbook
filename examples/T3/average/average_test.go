@@ -9,7 +9,7 @@ import (
 	"github.com/tamnd/math3-handbook/examples/T3/characters"
 )
 
-// The default run takes about ten seconds on one free core. With -args -long it also computes the four parts for
+// The default run takes about 20 seconds of processor time. With -args -long it also computes the four parts for
 // Q = 1000. With -args -level x -upto Q the test TestLevel prints the rows for another x.
 var (
 	long  = flag.Bool("long", false, "compute the four parts of Vaughan's identity for Q = 1000")
