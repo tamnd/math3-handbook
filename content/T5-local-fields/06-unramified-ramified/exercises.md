@@ -85,3 +85,11 @@ Write a program for @alg:lunr-roots, or use the package. List the totally ramifi
 ::: exercise exr:lunr-lean-cube-roots {level=2 lean=true}
 Prove in Lean that $x^2 + x + 1$ is irreducible over $\mathbb{Q}_2$. Then the roots generate the unramified quadratic extension.
 :::
+
+## Talk about it
+
+- Take the seven quadratic extensions of $\mathbb{Q}_2$ in @fig:lunr-opening. Which one would you call the easiest, and why? Compare your answer with $\mathbb{Q}(\sqrt5)$ and $\mathbb{Q}(i)$, where $2$ is inert and ramified.
+- A friend says that "unramified" means "without interest". Give two arguments against this, one with roots of unity and one with norms.
+- Over $\mathbb{Q}$ there are infinitely many quadratic fields, and over $\mathbb{Q}_p$ there are only finitely many. Which property of $\mathbb{Q}_p$ makes the difference? Where does the proof of @thm:lunr-finitely-many use it?
+- *Teach it.* Explain in five minutes how to read off $e$ from an Eisenstein polynomial. Use $x^3 - 2$ over $\mathbb{Q}_2$ and one picture, and let your listener test a polynomial of their own.
+- Project: make a card for each extension of $\mathbb{Q}_3$ of degree at most $3$. Write on it a polynomial, $e$, $f$, $d(L)$ and the number of automorphisms. Sort the cards in different ways, and use them to check the mass formula.
