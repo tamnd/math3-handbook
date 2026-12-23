@@ -45,7 +45,7 @@ There is a second proof. On $\mathbb{C}$, $u = \operatorname{Re} f$ for an entir
 
 Harnack's inequality controls increasing sequences of harmonic functions.
 
-::: theorem thm:harm-harnack-principle (Harnack's principle)
+::: theorem thm:harm-harnack-principle (Harnack's principle) {lean="none: Mathlib has no theorem on locally uniform limits of harmonic functions; the proof is long"}
 Let $U$ be a region and $u_1 \le u_2 \le \cdots$ harmonic functions on $U$. Then either $u_n \to \infty$ locally uniformly on $U$, or $u_n$ converges locally uniformly on $U$ to a harmonic function.
 :::
 

@@ -1,0 +1,5 @@
+# The labels of figs/N12/n12-qfrm-fem.py in Vietnamese.
+'(a)~mesh $\ell = \frac14$': '(a)~lưới $\ell = \frac14$'
+'(b)~error $\lambda_\ell - \lambda_1$': '(b)~sai số $\lambda_\ell - \lambda_1$'
+'$\text{L-shape}$': '$\text{chữ L}$'
+'$\text{square}$': '$\text{hình vuông}$'

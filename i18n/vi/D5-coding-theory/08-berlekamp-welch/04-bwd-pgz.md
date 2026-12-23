@@ -1,7 +1,7 @@
 ---
 title: "Peterson, Gorenstein và Zierler"
 source: content/D5-coding-theory/08-berlekamp-welch/04-bwd-pgz.md
-source_hash: "c3e80ad0"
+source_hash: "55d39785"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với $1 \le \nu \le t$, gọi $H_\nu$ là ma trận cỡ $\nu \times \nu$ có p
 $$ H_w \, (\Lambda_w, \dots, \Lambda_1)^{\mathsf T} = -(S_{w+1}, \dots, S_{2w})^{\mathsf T} . $$ {#eq:bwd-pgz}
 Ta không biết $w$, nhưng các ma trận cho ta biết.
 
-::: theorem thm:bwd-pgz (Số lỗi)
+::: theorem thm:bwd-pgz (Số lỗi) {lean="none: needs the factorization of the Hankel matrix of the syndromes by Vandermonde matrices; the proof is long"}
 Cho $w \le t$. Nếu $w \ge 1$ thì $H_w$ khả nghịch. Với $w < \nu \le t$, ma trận $H_\nu$ suy biến.
 :::
 

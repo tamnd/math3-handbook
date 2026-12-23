@@ -1,7 +1,7 @@
 ---
 title: "Ma trận sinh"
 source: content/D5-coding-theory/02-linear-codes/02-lcod-generator.md
-source_hash: "9e3e4320"
+source_hash: "d8d4daf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một mã nhị phân $[400, 200]$ có $2^{200}$ từ mã, nhưng ma trận sinh
 
 Một mã có nhiều ma trận sinh, mỗi cơ sở có thứ tự cho một ma trận. Các phép biến đổi hàng làm đổi cơ sở mà không làm đổi mã.
 
-::: theorem thm:lcod-systematic (Dạng hệ thống)
+::: theorem thm:lcod-systematic (Dạng hệ thống) {lean="none: needs a permutation of the positions that brings an information set to the front; the proof with block matrices is long"}
 Cho $C$ là một mã $[n, k]_q$ với $k \ge 1$. Sau một hoán vị thích hợp của $n$ vị trí, $C$ có một ma trận sinh dạng $[\, I_k \mid A \,]$ với một ma trận $A$ cỡ $k \times (n - k)$.
 :::
 

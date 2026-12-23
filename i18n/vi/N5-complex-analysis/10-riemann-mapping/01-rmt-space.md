@@ -1,7 +1,7 @@
 ---
 title: Không gian H(U)
 source: content/N5-complex-analysis/10-riemann-mapping/01-rmt-space.md
-source_hash: "844dbc7c"
+source_hash: "e8f891a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một dãy vét cạn bắt được mọi tập compact. Nếu $K \subseteq U$ 
 
 ## Mêtric
 
-::: proposition prop:rmt-metric (Mêtric của sự hội tụ đều địa phương)
+::: proposition prop:rmt-metric (Mêtric của sự hội tụ đều địa phương) {lean="none: needs the comparison of the metric of an exhaustion with locally uniform convergence; the proof is long"}
 Cho $(K_n)$ là một dãy vét cạn của $U$. Với $f, g \in C(U)$ đặt
 $$ \rho(f, g) = \sum_{n = 1}^{\infty} 2^{-n} \min \big( 1, \lVert f - g \rVert_{K_n} \big) . $$ {#eq:rmt-metric}
 Khi đó $\rho$ là một mêtric trên $C(U)$, và $\rho(f_k, f) \to 0$ khi và chỉ khi $f_k \to f$ đều địa phương trên $U$.

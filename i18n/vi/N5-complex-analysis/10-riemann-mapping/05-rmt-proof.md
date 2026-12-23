@@ -1,7 +1,7 @@
 ---
 title: Chứng minh
 source: content/N5-complex-analysis/10-riemann-mapping/05-rmt-proof.md
-source_hash: "eaef5949"
+source_hash: "cc44ebee"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ chỉnh hình và đơn ánh trên $U$ với $|g_0| \le 1$. Nó không là hằn
 
 ## Một đạo hàm lớn nhất
 
-::: proposition prop:rmt-extremal (Ánh xạ cực trị)
+::: proposition prop:rmt-extremal (Ánh xạ cực trị) {lean="none: rests on thm:rmt-injective-limit"}
 Cho $M = \sup \{ |g'(a)| : g \in \mathcal{S}_a \}$. Khi đó $0 < M < \infty$, và có $f \in \mathcal{S}_a$ với $|f'(a)| = M$.
 :::
 
@@ -37,7 +37,7 @@ Chọn $g_n \in \mathcal{S}_a$ với $|g_n'(a)| \to M$. Họ $\mathcal{S}_a$ b�
 
 ## Ánh xạ cực trị là toàn ánh
 
-::: proposition prop:rmt-onto (Ánh xạ cực trị là toàn ánh)
+::: proposition prop:rmt-onto (Ánh xạ cực trị là toàn ánh) {lean="none: needs the square root trick of Koebe with a computation of the derivative; the proof is long"}
 Cho $f \in \mathcal{S}_a$ với $|f'(a)| = M$. Khi đó $f(U) = \mathbb{D}$.
 :::
 

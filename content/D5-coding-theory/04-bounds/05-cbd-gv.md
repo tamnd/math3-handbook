@@ -56,7 +56,7 @@ For $n = 10$ and $d = 5$ we have $V_2(10, 4) = 386$, so the lower bound is $1024
 
 The greedy code of the proof is not linear in general. Varshamov's method gives a linear code. It chooses the columns of a check matrix, and @thm:lcod-columns tells which choices are allowed.
 
-::: theorem thm:cbd-varshamov (Varshamov's bound)
+::: theorem thm:cbd-varshamov (Varshamov's bound) {lean="none: a construction column by column with a count of the sums of few columns; the proof is long"}
 Let $q$ be a prime power, $1 \le k \le n - 1$ and $2 \le d \le n$. If
 $$ V_q(n - 1, d - 2) < q^{n - k} , $$ {#eq:cbd-varshamov}
 then there is an $[n, k]_q$ code with minimum distance at least $d$.
@@ -91,7 +91,7 @@ The table has $p^r$ entries, and each new column costs about $p^{r+1}$ steps. Fo
 
 A third proof takes a code at random. It gives a little less than Varshamov's bound, but it shows that most linear codes are as good.
 
-::: proposition prop:cbd-random-linear (Random linear codes)
+::: proposition prop:cbd-random-linear (Random linear codes) {lean="none: rests on prop:lcod-random-contains"}
 Let $q$ be a prime power, $1 \le k \le n$ and $1 \le d_0 \le n$, and let $C$ be a uniformly random $[n, k]_q$ code. Then
 $$ \mathbb{P}(C \text{ has minimum distance less than } d_0) \le \frac{(q^k - 1)(V_q(n, d_0 - 1) - 1)}{q^n - 1} . $$ {#eq:cbd-random-linear}
 So if $(q^k - 1)(V_q(n, d_0 - 1) - 1) < q^n - 1$, there is an $[n, k]_q$ code with minimum distance at least $d_0$.

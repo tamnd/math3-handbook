@@ -34,7 +34,7 @@ The second half needs only $w$ consecutive equations. So $M \ge 2w$ consecutive 
 
 ## How the complexity grows
 
-::: proposition prop:bwd-massey-length (A register that fails)
+::: proposition prop:bwd-massey-length (A register that fails) {lean="none: the module has no theory of the linear complexity of a finite sequence; the proof with two registers is long"}
 Suppose that a register of length $L$ generates $s_0, \dots, s_{M-1}$ but not $s_0, \dots, s_M$. Then every register that generates $s_0, \dots, s_M$ has length at least $M + 1 - L$.
 :::
 
@@ -44,7 +44,7 @@ $$ s_M = -\sum_{l=1}^{L'} c'_l s_{M-l} = \sum_{l=1}^{L'} \sum_{m=1}^{L} c'_l c_m
 So the first register does not fail at $M$, a contradiction.
 :::
 
-::: proposition prop:bwd-lc-determined (Uniqueness)
+::: proposition prop:bwd-lc-determined (Uniqueness) {lean="none: rests on prop:bwd-massey-length"}
 1. Let $s_0, \dots, s_{M-1}$ have linear complexity $L$ with $2L \le M$. Then only one register of length $L$ generates it.
 2. If two sequences of the same length have linear complexity at most $L$ and agree in the first $2L$ terms, they are equal.
 :::
@@ -72,7 +72,7 @@ The **Berlekamp-Massey algorithm** reads the terms one by one and repairs the re
 8. output $L$ and $C$
 :::
 
-::: theorem thm:bwd-massey (Berlekamp and Massey)
+::: theorem thm:bwd-massey (Berlekamp and Massey) {lean="none: rests on prop:bwd-massey-length"}
 1. After each step $j$ of @alg:bwd-massey, the register of length $L$ with the polynomial $C$ is a shortest register for $s_0, \dots, s_j$.
 2. If $s$ is the sequence of the syndromes $S_1, \dots, S_{2t}$ of a word with $w \le t$ errors, the output is $L = w$ and $C = \Lambda$.
 :::
