@@ -1,7 +1,7 @@
 ---
 title: Mệnh đề đảo và phép phản xạ
 source: content/N5-complex-analysis/08-harmonic/06-harm-reflection.md
-source_hash: "03bb1fba"
+source_hash: "5ec70e9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hàm điều hòa có tính chất giá trị trung bình. Mục này chứng mi
 
 ## Giá trị trung bình làm cho một hàm điều hòa
 
-::: theorem thm:harm-mean-value-converse (Đảo của định lý giá trị trung bình)
+::: theorem thm:harm-mean-value-converse (Đảo của định lý giá trị trung bình) {lean="none: rests on thm:harm-dirichlet-disc"}
 Cho $u$ liên tục trên một tập mở $U$ và có tính chất giá trị trung bình. Khi đó $u$ điều hòa trên $U$.
 :::
 
@@ -30,7 +30,7 @@ Cho $U$ là một miền đối xứng qua trục thực: $z \in U$ khi và ch�
 Một miền $U$ đối xứng qua trục thực. Phần trên $U^+$ và phần dưới $U^-$ là ảnh gương của nhau, và chúng gặp nhau dọc theo đoạn $I$ của trục thực, vẽ đậm. Một điểm $z \in U^+$ và điểm đối xứng $\bar z \in U^-$ của nó được đánh dấu. Hàm phản xạ tại $\bar z$ là $-v(z)$ với một hàm điều hòa $v$, và là $\overline{f(z)}$ với một hàm chỉnh hình $f$.
 :::
 
-::: theorem thm:harm-schwarz-reflection (Nguyên lý phản xạ Schwarz)
+::: theorem thm:harm-schwarz-reflection (Nguyên lý phản xạ Schwarz) {lean="none: rests on thm:harm-mean-value-converse"}
 Cho $U$, $U^+$, $U^-$ và $I$ như trên.
 
 1. Cho $v$ liên tục trên $U^+ \cup I$, điều hòa trên $U^+$, và bằng $0$ trên $I$. Khi đó hàm $V$ với $V = v$ trên $U^+ \cup I$ và $V(z) = -v(\bar z)$ trên $U^-$ điều hòa trên $U$.

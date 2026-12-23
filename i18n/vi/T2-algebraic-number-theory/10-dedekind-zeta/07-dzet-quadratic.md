@@ -1,14 +1,14 @@
 ---
 title: "Số lớp của các trường bậc hai"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/07-dzet-quadratic.md
-source_hash: "922ba835"
+source_hash: "ac774d23"
 translator: agent
 reviewed_by: ""
 ---
 
 Với một trường bậc hai, công thức trở thành một phép tính với các số nguyên. Ở đây $K$ là một trường bậc hai có biệt thức $d$ và đặc trưng $\chi_d$, và $w$, $h$ là $w_K$, $h_K$. Với $d > 0$, cho $\varepsilon > 1$ là phần tử khả nghịch cơ bản.
 
-::: proposition prop:dzet-quadratic-factorization (Hai nhân tử)
+::: proposition prop:dzet-quadratic-factorization (Hai nhân tử) {lean="none: chứng minh dùng tích Euler của hàm zeta Dedekind, mà Mathlib không có"}
 Ta có $\zeta_K(s) = \zeta(s)L(s, \chi_d)$ với $\operatorname{Re} s > 1$. Do đó
 $$ L(1, \chi_d) = \frac{2\pi h}{w\sqrt{\lvert d\rvert}} \quad (d < 0), \qquad L(1, \chi_d) = \frac{2h\log\varepsilon}{\sqrt d} \quad (d > 0) . $$ {#eq:dzet-l-one}
 :::
@@ -23,7 +23,7 @@ Các tổng riêng của $\sum\chi_d(m)/m$ với $d = -4$, $-23$ và $5$, và c�
 
 Ta mở rộng $\chi_d$ ra mọi số nguyên với chu kỳ $\lvert d\rvert$. Theo @thm:qfld-character, ta có $\chi_d(-a) = \chi_d(a)$ với $d > 0$ và $\chi_d(-a) = -\chi_d(a)$ với $d < 0$. Ta viết $e(x) = e^{2\pi ix}$. Trong mục này, $\sqrt d$ là căn dương với $d > 0$, và $\sqrt d = i\sqrt{\lvert d\rvert}$ với $d < 0$.
 
-::: theorem thm:dzet-gauss-sum (Tổng Gauss của một trường bậc hai)
+::: theorem thm:dzet-gauss-sum (Tổng Gauss của một trường bậc hai) {lean="none: giá trị của tổng Gauss của một biệt thức cơ bản cần dấu của tổng Gauss bậc hai, mà Mathlib không có"}
 Cho $d$ là một biệt thức cơ bản. Với mọi số nguyên $k$
 $$ G_d(k) = \sum_{a=1}^{\lvert d\rvert}\chi_d(a)\,e\!\left(\frac{ak}{\lvert d\rvert}\right) = \chi_d(k)\sqrt d . $$
 :::
@@ -55,7 +55,7 @@ Theo định lý Wilson, $(2q)! = (p-1)! \equiv -1$, nên $q!\,P \equiv -(-\lamb
 
 ## Một tổng hữu hạn cho số lớp
 
-::: theorem thm:dzet-finite-formula (Các công thức hữu hạn của Dirichlet)
+::: theorem thm:dzet-finite-formula (Các công thức hữu hạn của Dirichlet) {lean="none: chứng minh dùng sự phân tích hàm zeta của một trường bậc hai và tổng Gauss của đặc trưng của nó, và Mathlib không có cả hai"}
 Cho $d$ là một biệt thức cơ bản.
 
 1. Nếu $d < 0$ thì $\displaystyle h = -\frac{w}{2\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$. Vậy $\displaystyle h = -\frac{1}{\lvert d\rvert}\sum_{0 < a < \lvert d\rvert}a\,\chi_d(a)$ với $d < -4$.
@@ -87,7 +87,7 @@ Vì $\varepsilon = (1 + \sqrt5)/2$ nên ta được $h = 1$.
 2. Với $d = 229$, tổng của $228$ lôgarit cho $h\log\varepsilon = 8.137\ldots$. Phần tử khả nghịch cơ bản là $\varepsilon = (15 + \sqrt{229})/2$ với $\log\varepsilon = 2.712\ldots$. Vậy $h = 3$. Một sai số nhỏ hơn $1$ trong tổng vẫn sẽ cho thấy điều này, vì $h$ là một số nguyên.
 :::
 
-::: algorithm alg:dzet-class-number (Số lớp từ công thức hữu hạn)
+::: algorithm alg:dzet-class-number (Số lớp từ công thức hữu hạn) {lean="none: đặc tả của thuật toán là công thức số lớp hữu hạn của Dirichlet, mà Mathlib không có"}
 Đầu vào: một biệt thức cơ bản $d < 0$. Đầu ra: số lớp $h(d)$.
 
 ```go file=examples/T2/zeta/zeta.go region=classnumber

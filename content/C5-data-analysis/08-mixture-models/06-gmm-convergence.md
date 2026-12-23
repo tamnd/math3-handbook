@@ -6,7 +6,7 @@ title: Convergence and the number of components
 
 C. F. J. Wu found conditions under which the limits of EM are critical points of $\ell$ [@wu1983].
 
-::: theorem thm:gmm-wu (Wu's convergence theorem)
+::: theorem thm:gmm-wu (Wu's convergence theorem) {lean="none: Mathlib has no EM algorithm and no theory of the limit points of the iterates of a point-to-set map, the Zangwill theorem of the proof"}
 Let the parameters range over an open set $\Theta \subseteq \mathbb{R}^d$, let $f(x, z; \theta)$ be differentiable in $\theta$ for every $z$, and let $Q(\theta \mid \theta')$ be continuous in both arguments. Assume that for every $\theta' \in \Theta$ the M step has a maximizer of $Q(\cdot \mid \theta')$ in $\Theta$, and that the set $\{\theta \in \Theta : \ell(\theta) \ge \ell(\theta_0)\}$ is compact. Then every limit point $\theta^*$ of an EM sequence $\theta_0, \theta_1, \dots$ is a [[critical-point|critical point]] of $\ell$, and $\ell(\theta_t)$ increases to $\ell(\theta^*)$.
 :::
 

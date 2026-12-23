@@ -14,7 +14,7 @@ If the series converges, the differences $a_n$ of the partial sums tend to $0$. 
 
 Over the real numbers the harmonic series shows that this is false. So a power series $a_0 + a_1x + a_2x^2 + \cdots$ with $a_n \to 0$ converges for every $x \in \mathbb{Z}_p$. It converges uniformly, so it is a continuous function on $\mathbb{Z}_p$. How many zeros can it have? A polynomial of degree $N$ has at most $N$. For a power series the largest coefficients take the place of the degree.
 
-::: theorem thm:padl-strassmann (Strassmann)
+::: theorem thm:padl-strassmann (Strassmann) {lean="none: Mathlib does not have the theorem of Strassmann, whose proof needs Weierstrass preparation for power series"}
 Let $f(x) = a_0 + a_1x + a_2x^2 + \cdots$ with $a_n \in \mathbb{Q}_p$, $a_n \to 0$, and not all $a_n = 0$. Let $N$ be the last index with $\lvert a_N \rvert_p = \max_n \lvert a_n \rvert_p$. Then $f(x)$ has at most $N$ zeros in $\mathbb{Z}_p$.
 :::
 
@@ -40,7 +40,7 @@ The word "last" is necessary. For $x - x^2$ the coefficients of $x$ and $x^2$ ha
 
 The numbers $1, 9, 25, 121$ and $32761 = 181^2$ are squares, and each of them is $7$ less than a power of $2$. Are there more?
 
-::: theorem thm:padl-nagell (Ramanujan and Nagell)
+::: theorem thm:padl-nagell (Ramanujan and Nagell) {lean="none: the proof uses the theorem of Strassmann, which Mathlib does not have"}
 The equation $x^2 + 7 = 2^n$ has a solution in integers $x$ and $n$ exactly for $n = 3, 4, 5, 7, 15$. The solutions have $\lvert x \rvert = 1, 3, 5, 11, 181$.
 :::
 

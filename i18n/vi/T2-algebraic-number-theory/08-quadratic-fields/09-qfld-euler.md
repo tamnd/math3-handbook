@@ -1,7 +1,7 @@
 ---
 title: "Đa thức của Euler"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/09-qfld-euler.md
-source_hash: "2c26c606"
+source_hash: "7886ef18"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1772 Euler nhận xét rằng $x^2 - x + 41$ là một số nguyên tố v�
 
 Giá trị $n^2 + n + q$ là chuẩn của $n + \omega$ với $\omega = (1 + \sqrt{1 - 4q})/2$. Nếu mọi giá trị cho tới một cận nào đó là số nguyên tố thì các số nguyên tố nhỏ không chia hết một chuẩn nào, nên chúng trơ. Một trường không có iđêan nhỏ thì có ít lớp.
 
-::: theorem thm:qfld-rabinowitsch (Rabinowitsch)
+::: theorem thm:qfld-rabinowitsch (Rabinowitsch) {lean="none: tiêu chuẩn Rabinowitsch cần số lớp bằng một cho biệt thức 1 trừ 4q và sự phân rã của các nguyên tố nhỏ, một chứng minh dài mà Mathlib không có"}
 Cho $q \geq 2$ là một số nguyên mà $d = 1 - 4q$ là một biệt thức cơ bản. Khi đó $n^2 + n + q$ là một số nguyên tố với mọi số nguyên $0 \leq n \leq q - 2$ khi và chỉ khi $h(d) = 1$.
 :::
 
@@ -40,7 +40,7 @@ Các biệt thức cơ bản $1 - 4q$ với $q \geq 2$ và số lớp $1$ trong 
 
 Có số $q$ nào lớn hơn, với $1 - 4q$ là biệt thức cơ bản, mà $n^2 + n + q$ là một số nguyên tố với mọi $0 \leq n \leq q - 2$ không? Theo định lý, câu hỏi này hỏi về một trường khác có số lớp $1$. Câu trả lời đã mất hơn một thế kỷ, và ta phát biểu nó mà không chứng minh.
 
-::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark)
+::: theorem thm:qfld-class-number-one (Heegner, Baker, Stark) {lean="none: Mathlib không có định lý Heegner, Baker và Stark"}
 Có đúng chín trường bậc hai ảo có số lớp $1$. Biệt thức của chúng là
 $$ -3, \ -4, \ -7, \ -8, \ -11, \ -19, \ -43, \ -67, \ -163 . $$
 :::

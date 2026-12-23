@@ -6,7 +6,7 @@ By @cor:nrmd-squarefree only the primes whose square divides the discriminant ca
 
 ## The test at a prime
 
-::: proposition prop:nrmd-test (Test at a prime)
+::: proposition prop:nrmd-test (Test at a prime) {lean="none: the test needs the ring of integers modulo the lattice as a finite abelian group, which Mathlib does not package"}
 Let $w_1, \dots, w_n$ be a basis of $K$ that consists of integers of $K$, let $\Lambda$ be the subgroup that they span, and let $p$ be a prime. Then $p$ divides $[\mathcal{O}_K : \Lambda]$ exactly when one of the numbers
 $$ z = \frac{c_1w_1 + \dots + c_nw_n}{p} , \qquad 0 \le c_i < p , \quad c_i \in \mathbb{Z} \text{ not all } 0 , $$ {#eq:nrmd-test}
 is an integer of $K$.
@@ -22,7 +22,7 @@ If the test finds $z$, we can enlarge the lattice. Let $k$ be the last position 
 $$ w_k = pz - c_1w_1 - \dots - c_{k-1}w_{k-1} . $$
 So the lattice $\Lambda + \mathbb{Z}z$ has a basis in which $z$ replaces $w_k$. The matrix of this change has determinant $1/p$, so the discriminant is divided by $p^2$. This also reduces the work: it is enough to test the numbers $z$ with last nonzero coefficient $1$, and there are $1 + p + \dots + p^{n-1}$ of them.
 
-::: algorithm alg:nrmd-basis (Integral basis)
+::: algorithm alg:nrmd-basis (Integral basis) {lean="none: the algorithm rests on the test at a prime, which needs the ring of integers modulo a lattice as a finite abelian group that Mathlib does not package"}
 Input: the powers $1, a, \dots, a^{n-1}$ of an integer $a$ of $K$ with $K = \mathbb{Q}(a)$ as the list `w`, their discriminant `d`, and the primes $p$ with $p^2 \mid d$. Output: an integral basis of $K$ and $d_K$. The function `missing` returns a number $z$ with $c_k = 1$ as above and the position $k$, or nothing.
 
 ```go file=examples/T2/disc/disc.go region=basis
@@ -91,7 +91,7 @@ No other prime divides this number. So the index is $1$, *the ring of integers o
 
 A **pure cubic field** is a field $\mathbb{Q}(\sqrt[3]{m})$ with an integer $m$ that is not a cube. Cube factors of $m$ and its sign do not change the field, so let $m > 1$ be cube-free. Then $m = hk^2$ with coprime squarefree positive integers $h$ and $k$: the primes of $k$ are those that divide $m$ twice. Let $\theta = \sqrt[3]{m}$ and $\theta' = \theta^2/k$. Then $\theta'^3 = h^2k$, so $\theta'$ is an integer of the field too.
 
-::: proposition prop:nrmd-pure-cubic (Integral bases of pure cubic fields)
+::: proposition prop:nrmd-pure-cubic (Integral bases of pure cubic fields) {lean="none: the integral bases of pure cubic fields need case work modulo 9 and the discriminant of x cubed minus m, which Mathlib does not have"}
 Let $m = hk^2 > 1$ be cube-free as above, and $K = \mathbb{Q}(\theta)$ with $\theta = \sqrt[3]{m}$.
 
 1. If $m \not\equiv 1, 8 \pmod 9$, then $1, \theta, \theta^2/k$ is an integral basis, and $d_K = -27h^2k^2$.

@@ -21,7 +21,7 @@ In a solution $u_j$ and $v_j$ are not both positive, because we could subtract t
 
 How do we prove that a given $x$ solves basis pursuit? One vector $\nu \in \mathbb{R}^m$ is enough. For real $x$ let $\operatorname{sign}(x_S)$ be the vector of the signs of the entries with indices in $S$.
 
-::: proposition prop:sprs-dual-certificate (Dual certificate)
+::: proposition prop:sprs-dual-certificate (Dual certificate) {lean="none: the dual certificate needs the optimality conditions of basis pursuit as a linear program with the subgradient of the 1-norm, which Mathlib does not have"}
 Let $\mathbb{K} = \mathbb{R}$, $y = Ax$ and $S = \operatorname{supp} x$. Suppose that the columns of $A_S$ are independent, and that there is a vector $\nu \in \mathbb{R}^m$ with
 $$ A_S^{\mathsf T} \nu = \operatorname{sign}(x_S) \quad \text{and} \quad |\langle a_j, \nu \rangle| < 1 \ \text{ for } j \notin S . $$ {#eq:sprs-certificate}
 Then $x$ is the only solution of basis pursuit for $y$.
@@ -41,7 +41,7 @@ So the signs matter, and not only the support.
 
 ## Recovery from coherence
 
-::: theorem thm:sprs-basis-pursuit (Exact recovery by basis pursuit)
+::: theorem thm:sprs-basis-pursuit (Exact recovery by basis pursuit) {lean="none: the exact recovery by basis pursuit with the coherence needs the null space property from the bound on null vectors, which the Lean files state only in part"}
 Let $A$ be a dictionary over $\mathbb{R}$ or $\mathbb{C}$ with coherence $\mu > 0$, and let $k = \lVert x \rVert_0 < \frac12 \big( 1 + \frac1\mu \big)$. Then $x$ is the only solution of basis pursuit for $y = Ax$. It is also the only sparsest representation of $y$.
 :::
 

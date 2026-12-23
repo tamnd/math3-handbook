@@ -1,7 +1,7 @@
 ---
 title: "Vì sao việc tìm kiếm là khó"
 source: content/C6-signal-processing/09-sparse-representations/06-sprs-hardness.md
-source_hash: "452b7b13"
+source_hash: "65e6d81b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Câu đố như sau. Cho một tập $M$ có $m = 3q$ phần tử và một danh
 
 Cho $B$ là ma trận $m \times N$ với $b_{ij} = 1$ nếu phần tử $i$ thuộc $T_j$, và $b_{ij} = 0$ trong trường hợp còn lại. Cho $\mathbf{1}$ là vectơ gồm $m$ số một.
 
-::: proposition prop:sprs-exact-cover (Các phép phủ đúng một lần là các nghiệm thưa)
+::: proposition prop:sprs-exact-cover (Các phép phủ đúng một lần là các nghiệm thưa) {lean="none: the reduction from exact cover by triples to sparse solutions is a combinatorial construction of a matrix, and Mathlib has no exact cover problem to state it with"}
 Mọi nghiệm của $Bx = \mathbf{1}$ có $\lVert x \rVert_0 \ge q$. Có một nghiệm với $\lVert x \rVert_0 = q$ khi và chỉ khi $M$ có một phép phủ đúng một lần bằng các bộ ba của danh sách.
 :::
 

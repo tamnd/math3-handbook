@@ -1,7 +1,7 @@
 ---
 title: Định lý liên tục Lévy
 source: content/P3-probability-theory/06-characteristic-functions/05-chf-levy.md
-source_hash: "c0f483fc"
+source_hash: "a983962b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $X_n$ có phân phối chuẩn $N(0, n)$. Theo @prop:chf-basic, hàm đặc 
 | $10$ | $0.9512$ | $0.6376$ | $0.0067$ |
 | $100$ | $0.6065$ | $0.0111$ | $0.0000$ |
 
-Với mỗi $t \ne 0$ cố định, $\varphi_n(t) \to 0$, trong khi $\varphi_n(0) = 1$ với mọi $n$. Vậy các hàm đặc trưng hội tụ tại mọi điểm, nhưng giới hạn $g$, với $g(0) = 1$ và $g(t) = 0$ khi $t \ne 0$, không liên tục tại $0$. Theo phần 3 của @prop:chf-basic, $g$ không phải là một hàm đặc trưng. Thật ra các phân phối $N(0, n)$ không có dãy con nào hội tụ yếu (@prop:wconv-escape): một nửa khối lượng thoát ra $+\infty$ và một nửa thoát ra $-\infty$.
+Với mỗi $t \ne 0$ cố định, $\varphi_n(t) \to 0$, trong khi $\varphi_n(0) = 1$ với mọi $n$. Vậy các hàm đặc trưng hội tụ tại mọi điểm, nhưng giới hạn $g$, với $g(0) = 1$ và $g(t) = 0$ khi $t \ne 0$, không liên tục tại $0$. Theo phần 3 của @prop:chf-basic, $g$ không phải là một hàm đặc trưng. Thật ra các phân phối $N(0, n)$ không có dãy con nào hội tụ yếu (@prop:wconv-escape): một nửa khối lượng thoát ra $+\infty$ và một nửa thoát ra $-\infty$. @fig:chf-not-continuous vẽ các hàm $\varphi_n$ và các hàm mật độ của các phân phối đó với ba giá trị của $n$.
 
 ::: figure fig:chf-not-continuous {fig=p3-chf-not-continuous width=1.0 panels=2}
 (a) Các hàm đặc trưng $e^{-nt^2/2}$ của $N(0, n)$ với $n = 1$, $10$ và $100$. Chúng dần tới $1$ tại $t = 0$ (dấu chấm) và tới $0$ ở mọi chỗ khác (nét đứt). (b) Các hàm mật độ của cùng các phân phối đó, chúng dẹt dần khi khối lượng thoát ra.
@@ -46,7 +46,7 @@ Cận này thô, nhưng nó chỉ cần các giá trị của $\varphi$ trên $[
 | đuôi chuẩn | $0.0000$ | $0.0001$ | $0.0455$ | $0.3173$ |
 | cận chuẩn | $0.0033$ | $0.0803$ | $0.2888$ | $0.8037$ |
 
-Với $u$ nhỏ, cận này khoảng ba lần đuôi Cauchy. Các đuôi của phân phối chuẩn giảm nhanh hơn nhiều so với cận cho thấy, nhưng cận vẫn dần tới $0$ khi $u \to 0$, và đó là tất cả những gì chứng minh tiếp theo cần.
+Với $u$ nhỏ, cận này khoảng ba lần đuôi Cauchy. Các đuôi của phân phối chuẩn giảm nhanh hơn nhiều so với cận cho thấy, nhưng cận vẫn dần tới $0$ khi $u \to 0$, và đó là tất cả những gì chứng minh tiếp theo cần. @fig:chf-tail-bound cho thấy phần diện tích tạo ra cận này, và so sánh đuôi Cauchy với cận của nó.
 
 ::: figure fig:chf-tail-bound {fig=p3-chf-tail-bound width=1.0 panels=2}
 (a) Hàm $1 - e^{-\lvert t \rvert}$ của phân phối Cauchy chuẩn tắc, với phần diện tích trên $[-1, 1]$ được tô đậm. Chia cho $u = 1$, diện tích bằng $2/e = 0.7358$. (b) Đuôi Cauchy $\mathbb{P}(\lvert X \rvert > 2/u)$ (nét liền) và cận của nó (nét đứt), với $0 < u \le 2$.

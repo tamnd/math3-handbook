@@ -65,7 +65,7 @@ For $N = m$ the columns of a dictionary are a basis. Then every representation i
 
 How small can the coherence be? Many unit vectors cannot be nearly orthogonal in pairs.
 
-::: proposition prop:sprs-welch (Welch bound)
+::: proposition prop:sprs-welch (Welch bound) {lean="none: the Welch bound needs the trace and the Frobenius norm of the Gram matrix of a dictionary with a Cauchy-Schwarz bound for its eigenvalues, which has no short proof from Mathlib"}
 A dictionary with $N \ge 2$ columns in $\mathbb{K}^m$ satisfies the **Welch bound**
 $$ \mu(A) \ge \sqrt{\frac{N - m}{m (N - 1)}} . $$ {#eq:sprs-welch}
 :::

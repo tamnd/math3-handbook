@@ -88,7 +88,7 @@ The number of additions is $N \sum_i (p_i - 1)$ by the same recursion. So the co
 
 A real record has half as many numbers as a complex one, and the work can be halved too.
 
-::: proposition prop:fftp-real (Real signals)
+::: proposition prop:fftp-real (Real signals) {lean="none: the two half-length transforms for a real signal need the discrete Fourier transform on Fin N with a split into even and odd indices, which Mathlib does not have in this form"}
 Let $N$ be even and $x$ real. Put $z[n] = x[2n] + i\, x[2n+1]$ for $0 \le n < \frac N2$, with the transform $Z$ of length $\frac N2$, and $Z[\frac N2] = Z[0]$. For $0 \le k < \frac N2$ let
 $$ E[k] = \tfrac12 \big( Z[k] + \overline{Z[\tfrac N2 - k]} \big) , \qquad O[k] = \tfrac{1}{2i} \big( Z[k] - \overline{Z[\tfrac N2 - k]} \big) . $$
 Then $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ and $X[k + \frac N2] = E[k] - e^{-2\pi i k/N}\, O[k]$.

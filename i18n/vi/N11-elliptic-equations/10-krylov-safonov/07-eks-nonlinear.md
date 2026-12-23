@@ -39,7 +39,7 @@ Số mũ này là số mũ của @thm:eks-holder. Chứng minh áp dụng địn
 
 Ta có thể lặp lại cách làm này cho $\nabla u$ để đi tới $D^2 u$ không? Nếu $F$ trơn và $u$ có ba đạo hàm, thì $w = \partial_k u$ thỏa mãn $\sum F_{ij}(D^2 u) \, \partial_{ij} w = 0$. Điều này lại chỉ cho một ước lượng của $\nabla u$. Với $\partial_{kk} u$ ta lấy đạo hàm hai lần:
 $$ \sum_{i,j} F_{ij} \, \partial_{ij} (\partial_{kk} u) = - \sum_{i,j,r,s} F_{ij,rs} \, \partial_{ijk} u \, \partial_{rsk} u . $$ {#eq:eks-second}
-Vế phải chứa các đạo hàm cấp ba mà ta không kiểm soát được. Nhưng nếu $F$ lõm, thì vế phải không âm, và nếu $F$ lồi, thì vế phải không dương. Vậy mỗi $\partial_{kk} u$, và mỗi đạo hàm cấp hai theo một hướng, là một nghiệm dưới hoặc một nghiệm trên của một phương trình với các cận $a_0$ và $a_1$. Định lý @thm:eks-weak-harnack dành cho chính những hàm như vậy.
+Vế phải chứa các đạo hàm cấp ba mà ta không kiểm soát được. Nhưng nếu $F$ lõm, thì vế phải không âm, và nếu $F$ lồi, thì vế phải không dương. Vậy mỗi $\partial_{kk} u$, và mỗi đạo hàm cấp hai theo một hướng, là một nghiệm dưới hoặc một nghiệm trên của một phương trình với các cận $a_0$ và $a_1$. Đó chính là loại hàm mà @thm:eks-weak-harnack nói đến.
 
 Evans và Krylov dùng điều này năm 1982. Định lý của họ nói rằng: nếu $F$ lồi hoặc lõm với các cận @eq:eks-f-elliptic, thì một nghiệm $u \in C^2(B_1)$ thỏa mãn
 $$ \sup_{B_{1/2}} |D^2 u| + \sup_{x \ne y \in B_{1/2}} \frac{|D^2 u(x) - D^2 u(y)|}{|x - y|^\gamma} \le C \big( \sup_{B_1} |u| + |F(0)| \big) , $$ {#eq:eks-evans-krylov}

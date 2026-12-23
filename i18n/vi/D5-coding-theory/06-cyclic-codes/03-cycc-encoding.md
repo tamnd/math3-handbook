@@ -1,7 +1,7 @@
 ---
 title: "Mã hóa bằng phép chia"
 source: content/D5-coding-theory/06-cyclic-codes/03-cycc-encoding.md
-source_hash: "4389ac9a"
+source_hash: "81f952ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Khi các vị trí đi qua chỗ từ $n - 1$ sang 0, ta còn gọi nó là mộ
 Một từ độ dài 15 có các chữ cái khác không tại các vị trí 13, 14 và 2. Nó là một cụm lỗi độ dài 5, trên các vị trí 13, 14, 0, 1, 2. Mã nhị phân với $g = 1 + x + x^4$ phát hiện mọi cụm lỗi có độ dài nhiều nhất là 4.
 :::
 
-::: proposition prop:cycc-burst (Mã cyclic phát hiện cụm lỗi)
+::: proposition prop:cycc-burst (Mã cyclic phát hiện cụm lỗi) {lean="none: needs the cyclic shifts that move a burst to the front together with the degree of the generator polynomial; the proof is long"}
 Cho $C$ là một mã cyclic $[n, k]_q$. Không có từ mã khác không nào là một cụm lỗi độ dài nhiều nhất $n - k$. Vậy $C$ phát hiện mọi cụm lỗi có độ dài nhiều nhất là $n - k$. Nếu $1 \le k < n$ thì có một từ mã là cụm lỗi độ dài $n - k + 1$.
 :::
 

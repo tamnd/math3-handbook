@@ -1,7 +1,7 @@
 ---
 title: Định lý chọn Helly
 source: content/P3-probability-theory/05-weak-convergence/04-wconv-helly.md
-source_hash: "ef328c07"
+source_hash: "6e21be77"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,8 @@ Cho $\mu_n = \delta_n$, khối lượng điểm tại $n$. Hàm phân phối $F_
 
 Cho $\mu_n$ là phân phối chuẩn $N(0, n)$, với $F_n(x) = \Phi(x / \sqrt{n})$. Với mỗi $x$ cố định, $F_n(x) \to \Phi(0) = \frac12$. Tại $x = 1$ và $n = 100$, giá trị đã là $\Phi(0.1) = 0.5398$. Một nửa khối lượng dịch chuyển ra $+\infty$ và một nửa ra $-\infty$.
 :::
+
+@fig:wconv-escape vẽ các hàm phân phối của cả hai dãy.
 
 ::: figure fig:wconv-escape {fig=p3-wconv-escape width=1.0 panels=2}
 (a) Các hàm phân phối của $\delta_n$ với $n = 1$, $2$ và $4$: các bậc thang dịch sang phải, với giới hạn $0$ tại mỗi $x$. (b) Các hàm phân phối của $N(0, n)$ với $n = 1$, $10$ và $100$: chúng dẹt dần về đường thẳng ở độ cao $\frac12$ (nét đứt).
@@ -57,6 +59,8 @@ Cách chọn $n_k$ ở Bước 1 là lập luận đường chéo. Đó cũng l�
 ::: example ex:wconv-helly-sine (Các tâm đi lang thang)
 Cho $\mu_n = N(m_n, 1)$ với $m_n = 2 \sin n$. Các tâm $m_n$ lấp đầy khoảng $[-2, 2]$ một cách trù mật, nên $F_n(x) = \Phi(x - m_n)$ không có giới hạn. Chương trình vẽ hình chọn $n_1 = 1$, rồi mỗi lần chọn $n$ tiếp theo có khoảng cách $2 - m_n$ tới $2$ nhỏ hơn một nửa khoảng cách của chỉ số đã chọn trước đó. Nó tìm được $n_k = 1, 8, 33, 366, 15609$ cho năm chỉ số đầu, với $m_8 = 1.97872$ và $m_{33} = 1.99982$. Dọc theo toàn bộ dãy con như vậy, $F_{n_k}(x) \to \Phi(x - 2)$ tại mỗi $x$. Ở đây giới hạn là một hàm phân phối, vì các tâm vẫn bị chặn.
 :::
+
+@fig:wconv-helly vẽ mười hàm phân phối đầu tiên của dãy, và một dãy con hội tụ.
 
 ::: figure fig:wconv-helly {fig=p3-wconv-helly width=1.0 panels=2}
 (a) Các hàm phân phối của $N(2 \sin n, 1)$ với $n = 1, \ldots, 10$: dãy này không có giới hạn. (b) Một dãy con có các tâm tiến tới $2$, với giới hạn $\Phi(x - 2)$ (nét đứt).

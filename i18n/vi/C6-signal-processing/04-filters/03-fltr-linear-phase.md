@@ -1,7 +1,7 @@
 ---
 title: "Pha tuyến tính"
 source: content/C6-signal-processing/04-filters/03-fltr-linear-phase.md
-source_hash: "551e036c"
+source_hash: "d1081619"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $h$ thuộc loại I, cho $\hat x = 0$ ngoài dải thông, và cho $\lvert 
 $$ \lVert h * x - S^{M/2} x \rVert_2 \le \delta_p\, \lVert x \rVert_2 . $$ {#eq:fltr-delay-error}
 Đầu ra là đầu vào, muộn hơn $\frac M2$ bước, với sai số tương đối không quá $\delta_p$.
 
-::: proposition prop:fltr-four-types (Bốn loại và các không điểm của chúng)
+::: proposition prop:fltr-four-types (Bốn loại và các không điểm của chúng) {lean="none: the four types of linear-phase filters with their polynomials in cos and their forced zeros need trigonometric identities and the Chebyshev polynomials in a form that Mathlib does not give as a short proof"}
 Cho $h$ là một bộ lọc pha tuyến tính với $M + 1$ hệ số và biên độ $A$. Có một đa thức thực $p$ với các tính chất sau.
 
 (a) Loại I: $A(\omega) = p(\cos \omega)$ với $\deg p \le \frac M2$. Mọi $p$ như vậy đều xuất hiện.

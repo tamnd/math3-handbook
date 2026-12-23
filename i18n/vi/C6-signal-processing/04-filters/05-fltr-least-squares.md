@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế bằng bình phương tối thiểu"
 source: content/C6-signal-processing/04-filters/05-fltr-least-squares.md
-source_hash: "ada8c359"
+source_hash: "0d8cb3e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta cố định số hệ số và tìm bộ lọc có sai số bình phương t
 
 Cho $M = 2K$. Theo @eq:fltr-type-one, biên độ của một bộ lọc loại I là $A(\omega) = \sum_{k=0}^{K} a_k \cos k\omega$, với các số thực tự do $a_0, \dots, a_K$. Cho $D(\omega)$ là biên độ mà ta muốn, và cho $W(\omega) \ge 0$ là một trọng số cho biết một sai số tại $\omega$ được tính nặng đến đâu.
 
-::: proposition prop:fltr-least-squares (Bình phương tối thiểu có trọng số)
+::: proposition prop:fltr-least-squares (Bình phương tối thiểu có trọng số) {lean="none: the normal equations need integrals of products of cosines with a weight and the positive definiteness of the Gram matrix, which have no short proof from Mathlib"}
 Cho $D$ và $W \ge 0$ là các hàm đo được và bị chặn trên $[0, \pi]$, với $W > 0$ trên một tập có độ đo dương. Đặt
 $$ Q_{jk} = \int_0^\pi W(\omega) \cos j\omega \cos k\omega \, d\omega , \qquad b_j = \int_0^\pi W(\omega)\, D(\omega) \cos j\omega \, d\omega \qquad (0 \le j, k \le K). $$ {#eq:fltr-normal}
 Ma trận $Q$ đối xứng và xác định dương. Sai số $J(a) = \int_0^\pi W (A - D)^2\, d\omega$ có đúng một điểm cực tiểu, là nghiệm của $Qa = b$, và giá trị nhỏ nhất của nó là $\int_0^\pi W D^2\, d\omega - b^{\mathsf T} a$.

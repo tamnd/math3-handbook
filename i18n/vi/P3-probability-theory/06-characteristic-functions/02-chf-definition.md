@@ -1,7 +1,7 @@
 ---
 title: Hàm đặc trưng
 source: content/P3-probability-theory/06-characteristic-functions/02-chf-definition.md
-source_hash: "45a3e7f2"
+source_hash: "74a3b80c"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,11 +69,11 @@ Trường hợp Cauchy cần đến công thức nghịch đảo, và @ex:chf-la
 
 Cùng với @prop:chf-basic, bảng này cho thêm nhiều phân phối. Phân phối chuẩn $N(m, s^2)$ là phân phối của $m + sZ$, nên hàm đặc trưng của nó là $e^{itm - s^2 t^2/2}$. Phân phối đều trên $[a, b]$ có hàm đặc trưng $(e^{itb} - e^{ita}) / (it(b - a))$.
 
+@fig:chf-table cho thấy hai sự kiện đúng trong trường hợp tổng quát. Thứ nhất, mật độ càng trơn thì $\varphi$ giảm càng nhanh: mật độ đều có các bước nhảy và $\sin t / t$ giảm như $1/t$, trong khi mật độ chuẩn là trơn và $e^{-t^2/2}$ giảm nhanh. Thứ hai, một phân phối tập trung trên các số nguyên có $e^{2\pi i k} = 1$ với mỗi số nguyên $k$, nên $\varphi(t + 2\pi) = \varphi(t)$. Hàm đặc trưng của nó không bao giờ tiến tới $0$, và các đường cong Bernoulli và Poisson trở lại môđun $1$ tại $t = 2\pi$.
+
 ::: figure fig:chf-table {fig=p3-chf-table width=1.0 panels=2}
 Hàm đặc trưng của sáu phân phối. (a) Ba phân phối đối xứng, có hàm đặc trưng là thực: phân phối đều trên $[-1, 1]$, phân phối chuẩn tắc và phân phối Cauchy chuẩn tắc. (b) Môđun $\lvert \varphi(t) \rvert$ với phân phối Bernoulli có $p = 0.3$, phân phối Poisson có $\lambda = 2$ và phân phối mũ với kỳ vọng $1$.
 :::
-
-@fig:chf-table cho thấy hai sự kiện đúng trong trường hợp tổng quát. Thứ nhất, mật độ càng trơn thì $\varphi$ giảm càng nhanh: mật độ đều có các bước nhảy và $\sin t / t$ giảm như $1/t$, trong khi mật độ chuẩn là trơn và $e^{-t^2/2}$ giảm nhanh. Thứ hai, một phân phối tập trung trên các số nguyên có $e^{2\pi i k} = 1$ với mỗi số nguyên $k$, nên $\varphi(t + 2\pi) = \varphi(t)$. Hàm đặc trưng của nó không bao giờ tiến tới $0$, và các đường cong Bernoulli và Poisson trở lại môđun $1$ tại $t = 2\pi$.
 
 ## Tổng của các biến độc lập
 

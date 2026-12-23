@@ -58,7 +58,7 @@ So $\mathbb{P}(X_2 > X_1) = \mathbb{P}(\mathcal{N}(5, 100) > 0) = \Phi(0.5) \app
 
 When $\Sigma$ is singular, $\mathbf{X}$ lives on a proper affine subspace of $\mathbb{R}^p$, and it has no density. When $\Sigma$ is positive definite, it has one.
 
-::: proposition prop:sdist-mvn-density (The density of a normal vector)
+::: proposition prop:sdist-mvn-density (The density of a normal vector) {lean="none: Mathlib has no density of the multivariate Gaussian law; the change of variables by a square root of the covariance matrix is long"}
 Let $\mathbf{X} \sim \mathcal{N}_p(\boldsymbol{\mu}, \Sigma)$ with $\Sigma$ positive definite. Then $\mathbf{X}$ has the density
 $$ f(\mathbf{x}) = \frac{1}{(2\pi)^{p/2} \sqrt{\det \Sigma}} \exp\Big(-\frac12 (\mathbf{x} - \boldsymbol{\mu})^{\mathsf T}\Sigma^{-1}(\mathbf{x} - \boldsymbol{\mu})\Big) , \qquad \mathbf{x} \in \mathbb{R}^p . $$ {#eq:sdist-mvn-density}
 :::

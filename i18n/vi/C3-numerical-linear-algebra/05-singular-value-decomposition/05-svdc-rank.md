@@ -1,7 +1,7 @@
 ---
 title: Hạng số và xấp xỉ hạng thấp
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/05-svdc-rank.md
-source_hash: "fa4d2892"
+source_hash: "ca606835"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,11 +36,11 @@ và không ma trận nào có hạng không quá $k$ gần $A$ hơn theo chuẩn
 Hiệu $A - A_k = \sum_{j > k} \sigma_j u_j v_j^{\mathsf T}$ có các $u_j$ và $v_j$ trực chuẩn, nên tổng này là một SVD của nó, với các giá trị kỳ dị $\sigma_{k + 1} \ge \sigma_{k + 2} \ge \dots$. Theo @thm:norm-sigma, chuẩn 2 của nó là giá trị lớn nhất, $\sigma_{k + 1}$, và chuẩn Frobenius của nó là căn của tổng các bình phương. Việc không ma trận nào có hạng không quá $k$ làm tốt hơn chính là @thm:eckart-young.
 :::
 
+@fig:svdc-image cho thấy SVD cắt cụt của một bức ảnh gồm một đĩa tròn, một thanh chéo và một hình vuông. Bức ảnh có hạng 25, và các giá trị kỳ dị của nó lúc đầu giảm nhanh: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ và $\sigma_{21} / \sigma_1 = 0.027$. Hạng 5 cho thấy đĩa tròn và hình vuông, nhưng thanh chéo, vốn khác xa tích của một biên dạng cột và một biên dạng hàng, bị nhòe, với các gợn sóng xung quanh. Hạng 20 thì gần với bức ảnh.
+
 ::: figure fig:svdc-image {fig=c3-svdc-image width=0.95}
 Một bức ảnh cỡ $48 \times 48$ do chương trình vẽ, gồm một đĩa tròn, một thanh chéo và một hình vuông trên một nền có bóng, cùng SVD cắt cụt của nó với các hạng 1, 5 và 20. Các sai số tương đối $\lVert A - A_k \rVert_F / \lVert A \rVert_F$ là 0.50, 0.23 và 0.039, mỗi sai số bằng căn của tổng phần đuôi trong @eq:svdc-ak-error chia cho $\lVert A \rVert_F$.
 :::
-
-@fig:svdc-image cho thấy SVD cắt cụt của một bức ảnh. Bức ảnh có hạng 25, và các giá trị kỳ dị của nó lúc đầu giảm nhanh: $\sigma_2 / \sigma_1 = 0.39$, $\sigma_6 / \sigma_1 = 0.14$ và $\sigma_{21} / \sigma_1 = 0.027$. Hạng 5 cho thấy đĩa tròn và hình vuông, nhưng thanh chéo, vốn khác xa tích của một biên dạng cột và một biên dạng hàng, bị nhòe, với các gợn sóng xung quanh. Hạng 20 thì gần với bức ảnh.
 
 ## SVD ngẫu nhiên
 

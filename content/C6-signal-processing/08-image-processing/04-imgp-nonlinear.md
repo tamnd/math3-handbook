@@ -8,7 +8,7 @@ A filter with a mask is linear. This section treats two useful operations that a
 
 A dark photograph has most of its values in a small range near $0$. We look for an increasing function $T$ such that the values $T(f[i,j])$ fill the range from $0$ to $1$ evenly. **Histogram equalization** takes for $T(v)$ the share of the pixels with a value of at most $v$.
 
-::: proposition prop:imgp-equalization (Equal shares)
+::: proposition prop:imgp-equalization (Equal shares) {lean="none: Mathlib has no theorem that F(X) is uniform for a continuous distribution function F, and the discrete part needs counting of pixels by values that has no short statement there"}
 1. If a random variable $X$ has a continuous distribution function $F$, then $F(X)$ is uniform on $[0, 1]$.
 2. Let an image have $n$ pixels, and let $T(v)$ be $\frac1n$ times the number of pixels with a value of at most $v$. For $0 \le t \le 1$ the share of the pixels with $T(f[i,j]) \le t$ is at most $t$. It equals $t$ if $t$ is one of the values $T(f[i,j])$.
 :::
@@ -21,7 +21,7 @@ the function $T$ takes the four values $\frac{2}{16}, \frac{7}{16}, \frac{15}{16
 
 A wrong pixel spoils every mean that contains it. The [[median]] does better. The **median filter** with a window of $2r + 1$ pixels replaces each value by the middle one in the sorted window.
 
-::: proposition prop:imgp-median (What a median keeps)
+::: proposition prop:imgp-median (What a median keeps) {lean="none: Mathlib has no median of a finite list of reals as a function, so the median filter and its rules have no statement there"}
 Consider the median filter with a window of $2r + 1$ pixels.
 
 1. If $\varphi \colon \mathbb{R} \to \mathbb{R}$ is nondecreasing, then the median filter applied to $\varphi(f)$ gives $\varphi$ of the median filter applied to $f$.

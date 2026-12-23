@@ -12,7 +12,7 @@ To test $H_0 : p = p^0$ for a given vector $p^0$, put $E_i = n p_i^0$. Pearson's
 $$ G = -2 \ln \Lambda_n = 2 \sum_{i=1}^k O_i \ln \frac{O_i}{E_i} , $$
 with $0 \ln 0 = 0$.
 
-::: proposition prop:hyt-pearson-lr (Pearson's statistic approximates the likelihood ratio)
+::: proposition prop:hyt-pearson-lr (Pearson's statistic approximates the likelihood ratio) {lean="none: needs the limit law of the multinomial counts in several dimensions and the second order expansion of the logarithm; the proof is long"}
 Let all $p_i^0 > 0$. Under $H_0$, $G - X^2 \to 0$ in probability, and both $G$ and $X^2$ converge in law to $\chi^2(k-1)$.
 :::
 
@@ -30,7 +30,7 @@ The test that rejects when $X^2 > \chi^2_{k-1, \alpha}$ is Pearson's **goodness-
 
 Most models are families, not single laws. A die may be fair; the counts of the horse kicks may be Poisson with an unknown mean. Then $H_0$ says that $p = p(\theta)$ for some $\theta$ in an open set of $\mathbb R^d$, with $d < k - 1$.
 
-::: proposition prop:hyt-pearson-df (Degrees of freedom with estimated parameters)
+::: proposition prop:hyt-pearson-df (Degrees of freedom with estimated parameters) {lean="none: the regularity conditions are not listed in the statement; Mathlib has no limit law of the maximum likelihood estimate of a multinomial model"}
 Let $\hat\theta$ be the maximum likelihood estimate of $\theta$ from the counts $O_1, \ldots, O_k$, and let $E_i = n p_i(\hat\theta)$. Under $H_0$ and regularity conditions, $X^2 = \sum_i \frac{(O_i - E_i)^2}{E_i}$ converges in law to $\chi^2(k-1-d)$.
 :::
 
@@ -57,7 +57,7 @@ The function `PearsonFit` of `examples/P2/hypothesis` takes the counts, the cell
 
 A sample of $n$ units is classified by two factors, with $r$ and $c$ levels. The count $O_{ij}$ is the number of units with level $i$ of the first factor and level $j$ of the second. Let $R_i$ and $C_j$ be the row and the column totals. The null hypothesis is that the two factors are independent: $p_{ij} = a_i b_j$ for some row probabilities $a_i$ and column probabilities $b_j$.
 
-::: proposition prop:hyt-independence-test (The test of independence)
+::: proposition prop:hyt-independence-test (The test of independence) {lean="none: rests on prop:hyt-pearson-df"}
 Under independence, with all $a_i, b_j > 0$, the statistic
 $$ X^2 = \sum_{i=1}^r \sum_{j=1}^c \frac{(O_{ij} - E_{ij})^2}{E_{ij}} , \qquad E_{ij} = \frac{R_i C_j}{n} , $$
 converges in law to $\chi^2((r-1)(c-1))$.

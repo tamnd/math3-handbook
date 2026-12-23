@@ -39,7 +39,7 @@ For Ana's data, $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} = 2.712$, so $
 
 If $\sigma_1 \ne \sigma_2$, the pooled variance mixes two different things, and the exact pivot is lost. This is the problem of Behrens and Fisher, and no simple exact interval exists. The standard approximate answer is Welch's.
 
-::: proposition prop:cint-welch (Welch's interval)
+::: proposition prop:cint-welch (Welch's interval) {lean="none: the statement says that a law is close to a t law and gives no bound of the error, so it has no exact form"}
 Let the two samples be normal with the variances $\sigma_1^2$ and $\sigma_2^2$. Put $W^2 = \frac{S_1^2}{m} + \frac{S_2^2}{n}$ and
 $$ \nu = \frac{W^4}{\frac{(S_1^2/m)^2}{m - 1} + \frac{(S_2^2/n)^2}{n - 1}} . $$
 The law of $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{W}$ is close to $t(\nu)$, and $\bar X - \bar Y \pm t_{\nu, \alpha/2} W$ has a level close to $1 - \alpha$.

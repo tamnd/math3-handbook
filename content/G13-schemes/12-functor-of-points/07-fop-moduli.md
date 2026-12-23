@@ -22,7 +22,7 @@ Therefore $x^n$ is in $B$ exactly one combination of $1, \dots, x^{n - 1}$ with 
 A homomorphism $A \to A'$ sends $f$ to the polynomial of the pullback of $Z$. For any $T$ the polynomials on the affine open sets agree on smaller ones, because they are unique. So they glue to $n$ functions $c_1, \dots, c_n$ on $T$, that is, to a morphism $T \to \mathbb{A}^n$.
 :::
 
-The proof needs no Noetherian ring. For points $a_1, \dots, a_n \in A$ and $f = \prod (x - a_i)$ the number $c_i$ is the $i$-th [[elementary-symmetric-polynomial|elementary symmetric polynomial]] of the $a_j$. So the list of the points has no order, and the coordinates forget it. @fig:fop-line-points shows a family of three points.
+The proof needs no Noetherian ring. For points $a_1, \dots, a_n \in A$ and $f = \prod (x - a_i)$ the number $c_i$ is the $i$-th [[elementary-symmetric-polynomial|elementary symmetric polynomial]] of the $a_j$. So the order of the points does not matter, and the coordinates forget it. @fig:fop-line-points shows a family of three points.
 
 ::: figure fig:fop-line-points {fig=g13-fop-line-points width=0.95}
 Three points with the sum $0$ move on a line and meet at the time $t = 0$. Right: the polynomial $x^3 + c_2x - c_3$ of the three points as a point of the plane $c_1 = 0$ in $\mathbb{A}^3$. On the curve $4c_2^3 + 27c_3^2 = 0$ two of the points are equal.

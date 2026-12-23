@@ -1,7 +1,7 @@
 ---
 title: Điểm bất động và các kiểu
 source: content/N5-complex-analysis/09-conformal/06-conf-types.md
-source_hash: "eba9a10e"
+source_hash: "ab763a98"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vết tìm được hệ số nhân mà không cần các điểm bất động.
 $$ \tau^2 = \Big( \sqrt k + \frac{1}{\sqrt k} \Big)^2 = k + 2 + \frac1k . $$ {#eq:conf-trace-multiplier}
 Hai nghiệm của phương trình này theo $k$ là $k$ và $\frac1k$, các hệ số nhân tại $p$ và tại $q$.
 
-::: theorem thm:conf-types (Các kiểu ánh xạ Möbius)
+::: theorem thm:conf-types (Các kiểu ánh xạ Möbius) {lean="none: Mathlib has the types of matrices but not the normal forms up to conjugation"}
 Cho $T$ là một ánh xạ Möbius khác ánh xạ đồng nhất, với một ma trận có định thức $1$ và vết $\tau$. Khi đó $T$ thuộc đúng một trong các kiểu sau.
 
 1. Parabolic: $\tau^2 = 4$. Khi đó $T$ có một điểm bất động, và nó liên hợp với một phép tịnh tiến.

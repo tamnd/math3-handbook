@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp nhanh và dữ liệu Fourier"
 source: content/C6-signal-processing/10-compressed-sensing/08-cpsr-algorithms.md
-source_hash: "9386c207"
+source_hash: "7e8417d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong thực tế $N$ có thể là nhiều triệu. Khi đó ta không thể l�
 
 Máy chụp chọn các tần số, nên ma trận của nó gồm các hàng của ma trận Fourier. Một phép nhân với ma trận này tốn một lần biến đổi Fourier nhanh.
 
-::: proposition prop:cpsr-fourier (Tần số ngẫu nhiên, phát biểu không chứng minh)
+::: proposition prop:cpsr-fourier (Tần số ngẫu nhiên, phát biểu không chứng minh) {lean="none: the book states this result without a proof, and its proof needs chaining bounds for random processes that Mathlib does not have"}
 Có một hằng số $C$ với tính chất sau. Cho $0 < \delta < 1$ và $m \ge C \delta^{-2} k (\log N)^4$. Chọn $m$ tần số $j_1, \dots, j_m$ từ $\{0, \dots, N - 1\}$, độc lập và với xác suất bằng nhau, và cho $A$ có các phần tử $\frac{1}{\sqrt m} e^{-2\pi i j_l n/N}$ với $1 \le l \le m$ và $0 \le n < N$. Khi đó $\delta_k \le \delta$ với xác suất ít nhất $1 - N^{-(\log N)^3}$.
 :::
 
@@ -90,7 +90,7 @@ func Threshold(a [][]float64, y []float64, k, n int) []float64 {
 ```
 :::
 
-::: theorem thm:cpsr-hard-thresholding (Sai số của phương pháp lấy ngưỡng cứng lặp)
+::: theorem thm:cpsr-hard-thresholding (Sai số của phương pháp lấy ngưỡng cứng lặp) {lean="none: the error of iterative hard thresholding needs the best k-term approximation as an operator and the bound for products of sparse vectors, which the Lean files do not state"}
 Cho $3k \le N$, cho $x \in \mathbb{K}^N$ là $k$-thưa, và cho $y = Ax + e$. Khi đó các vectơ trong @eq:cpsr-hard thỏa mãn
 $$ \lVert x_{n+1} - x \rVert \le 2 \delta_{3k} \lVert x_n - x \rVert + 2 \sqrt{1 + \delta_{2k}} \, \lVert e \rVert . $$ {#eq:cpsr-hard-error}
 Nếu $\delta_{3k} < \frac12$ và $e = 0$, thì $x_n \to x$.

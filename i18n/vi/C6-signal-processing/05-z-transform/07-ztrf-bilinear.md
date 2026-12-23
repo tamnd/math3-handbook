@@ -1,7 +1,7 @@
 ---
 title: "Từ mạch điện đến bộ lọc đệ quy"
 source: content/C6-signal-processing/05-z-transform/07-ztrf-bilinear.md
-source_hash: "32fdb9ed"
+source_hash: "01004f62"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Trong thời gian liên tục, một bộ lọc ghép từ hữu hạn cuộn d�
 $$ |G(i\Omega)|^2 = \frac{1}{1 + (\Omega/\Omega_c)^{2N}} \qquad (\Omega \in \mathbb{R}) . $$ {#eq:ztrf-butterworth}
 :::
 
-::: proposition prop:ztrf-butterworth (Các cực điểm của bộ lọc Butterworth)
+::: proposition prop:ztrf-butterworth (Các cực điểm của bộ lọc Butterworth) {lean="none: the poles of the Butterworth filter come from the roots of 1 + (s / i Omega)^(2N) and the factorization of its left half plane part, which Mathlib does not give as a short proof"}
 (a) Có đúng một hàm $G$ như vậy. Với $\theta_k = \frac{(2k-1)\pi}{2N}$, các cực điểm của nó là
 $$ s_k = \Omega_c\, (-\sin\theta_k + i\cos\theta_k) , \qquad k = 1, \dots, N , $$ {#eq:ztrf-butterworth-poles}
 đó là $N$ điểm cách đều nhau một góc $\frac{\pi}{N}$ trên nửa bên trái của đường tròn $|s| = \Omega_c$.

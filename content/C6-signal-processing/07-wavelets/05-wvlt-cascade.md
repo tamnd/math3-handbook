@@ -6,7 +6,7 @@ So far the scaling function came first and gave the filter. For the construction
 $$ \hat\varphi(\xi) = m_0\Big( \frac{2\pi\xi}{2} \Big) \, m_0\Big( \frac{2\pi\xi}{4} \Big) \cdots m_0\Big( \frac{2\pi\xi}{2^n} \Big) \, \hat\varphi\Big( \frac{\xi}{2^n} \Big) . $$ {#eq:wvlt-iterate}
 For $n \to \infty$ the last factor tends to $\hat\varphi(0)$. So the filter determines $\hat\varphi$, up to this constant, as an infinite product.
 
-::: theorem thm:wvlt-cohen (From the filter to the scaling function)
+::: theorem thm:wvlt-cohen (From the filter to the scaling function) {lean="none: Cohen's condition needs the infinite product of the filter response and its convergence in L^2 of the line, which Mathlib does not have"}
 Let $h[n]$ be $0$ except for $N_1 \le n \le N_2$, let $\sum_n h[n] = \sqrt2$, and let $h$ be a conjugate mirror filter. Suppose that $m_0(\omega) \ne 0$ for $|\omega| \le \frac\pi2$. Then the product
 $$ \Phi(\xi) = \prod_{j=1}^\infty m_0\Big( \frac{2\pi\xi}{2^j} \Big) $$ {#eq:wvlt-product}
 converges for every $\xi$, and it is the transform of a function $\varphi \in L^2(\mathbb{R})$ that is $0$ outside $[N_1, N_2]$. This $\varphi$ is the scaling function of a multiresolution analysis, with the filter $h$.

@@ -1,7 +1,7 @@
 ---
 title: "Các bộ lọc không tuyến tính"
 source: content/C6-signal-processing/08-image-processing/04-imgp-nonlinear.md
-source_hash: "21718791"
+source_hash: "b21a893f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bộ lọc có mặt nạ là tuyến tính. Mục này xét hai phép toán h�
 
 Một bức ảnh chụp tối có hầu hết các giá trị nằm trong một khoảng nhỏ gần $0$. Ta tìm một hàm tăng $T$ sao cho các giá trị $T(f[i,j])$ lấp đầy đều khoảng từ $0$ đến $1$. **Cân bằng biểu đồ tần số** lấy $T(v)$ là tỉ lệ các điểm ảnh có giá trị không vượt quá $v$.
 
-::: proposition prop:imgp-equalization (Các tỉ lệ đều nhau)
+::: proposition prop:imgp-equalization (Các tỉ lệ đều nhau) {lean="none: Mathlib has no theorem that F(X) is uniform for a continuous distribution function F, and the discrete part needs counting of pixels by values that has no short statement there"}
 1. Nếu một biến ngẫu nhiên $X$ có hàm phân phối $F$ liên tục, thì $F(X)$ có phân phối đều trên $[0, 1]$.
 2. Cho một ảnh có $n$ điểm ảnh, và cho $T(v)$ là $\frac1n$ lần số điểm ảnh có giá trị không vượt quá $v$. Với $0 \le t \le 1$, tỉ lệ các điểm ảnh có $T(f[i,j]) \le t$ không vượt quá $t$. Nó bằng $t$ nếu $t$ là một trong các giá trị $T(f[i,j])$.
 :::
@@ -25,7 +25,7 @@ hàm $T$ nhận bốn giá trị $\frac{2}{16}, \frac{7}{16}, \frac{15}{16}, 1$.
 
 Một điểm ảnh sai làm hỏng mọi trung bình chứa nó. [[median|Trung vị]] làm tốt hơn. **Bộ lọc trung vị** với một cửa sổ gồm $2r + 1$ điểm ảnh thay mỗi giá trị bằng giá trị ở giữa của cửa sổ đã sắp thứ tự.
 
-::: proposition prop:imgp-median (Trung vị giữ lại những gì)
+::: proposition prop:imgp-median (Trung vị giữ lại những gì) {lean="none: Mathlib has no median of a finite list of reals as a function, so the median filter and its rules have no statement there"}
 Xét bộ lọc trung vị với một cửa sổ gồm $2r + 1$ điểm ảnh.
 
 1. Nếu $\varphi \colon \mathbb{R} \to \mathbb{R}$ là hàm không giảm, thì áp dụng bộ lọc trung vị cho $\varphi(f)$ cũng cho kết quả như áp dụng $\varphi$ cho đầu ra của bộ lọc trung vị trên $f$.

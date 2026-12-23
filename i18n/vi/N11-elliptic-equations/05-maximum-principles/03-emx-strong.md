@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Đạo hàm tại biên
 
-Một hàm điều hòa có một cực đại ở bên trong là hằng số nếu miền của nó liên thông. Hopf tìm ra cho điều này một chứng minh chỉ cần nguyên lý yếu và một hàm so sánh tốt. Chứng minh bắt đầu từ biên. Tại một điểm biên mà $u$ lớn nhất, đạo hàm theo hướng pháp tuyến ngoài không âm. Bổ đề tiếp theo, một dạng tổng quát của [[hopf-boundary-lemma|bổ đề Hopf]] trong N9, nói rằng đạo hàm này dương.
+Một hàm điều hòa có một cực đại ở bên trong là hằng số nếu miền của nó liên thông. Hopf tìm ra cho điều này một chứng minh chỉ cần nguyên lý yếu và một hàm so sánh tốt. Chứng minh bắt đầu từ biên. Tại một điểm biên mà $u$ lớn nhất, đạo hàm theo hướng pháp tuyến hướng ra ngoài không âm. Bổ đề tiếp theo, một dạng tổng quát của [[hopf-boundary-lemma|bổ đề Hopf]] trong N9, nói rằng đạo hàm này dương.
 
 ::: lemma lem:emx-hopf (Bổ đề Hopf)
 Cho $B = B_R(y)$ là một hình cầu, $x_0 \in \partial B$ và $\nu = (x_0 - y) / R$. Cho $L$ là eliptic đều ở dạng không divergence trong $B$ với các hệ số bị chặn. Cho $u$ thuộc lớp $C^2$ trên $B$ và liên tục trên $B \cup \{ x_0 \}$, với $Lu \le 0$ trong $B$ và $u(x) < u(x_0)$ với mọi $x \in B$. Giả sử một trong các điều sau đúng:
@@ -55,7 +55,7 @@ Cho $R$ là bán kính lớn nhất với $B_R(y) \cap K = \emptyset$. Khi đó 
 Với một nghiệm trên, áp dụng định lý vào $-u$. Ta phát biểu trường hợp $M = 0$.
 
 ::: corollary cor:emx-positive (Dương hoặc bằng không)
-Cho $U$ liên thông, và cho $L$ như trong @thm:emx-strong với $c$ có dấu bất kỳ. Cho $u$ thuộc lớp $C^2$ trên $U$ với $u \ge 0$ và $Lu \ge 0$. Khi đó $u > 0$ trong $U$ hoặc $u = 0$ trong $U$. Trong trường hợp thứ nhất, cho $x_0 \in \partial U$ có một hình cầu trong, và cho $u$ thuộc lớp $C^1$ trên $U \cup \{ x_0 \}$ với $u(x_0) = 0$. Khi đó đạo hàm của $u$ tại $x_0$ theo hướng pháp tuyến ngoài của hình cầu đó âm.
+Cho $U$ liên thông, và cho $L$ như trong @thm:emx-strong với $c$ có dấu bất kỳ. Cho $u$ thuộc lớp $C^2$ trên $U$ với $u \ge 0$ và $Lu \ge 0$. Khi đó $u > 0$ trong $U$ hoặc $u = 0$ trong $U$. Trong trường hợp thứ nhất, cho $x_0 \in \partial U$ có một hình cầu trong, và cho $u$ thuộc lớp $C^1$ trên $U \cup \{ x_0 \}$ với $u(x_0) = 0$. Khi đó đạo hàm của $u$ tại $x_0$ theo hướng pháp tuyến hướng ra ngoài của hình cầu đó âm.
 :::
 
 ::: proof

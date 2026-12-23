@@ -27,7 +27,7 @@ Let $G$ be a finite group with $N$ elements and $c$ conjugacy classes. Show that
 :::
 
 ::: exercise exr:pewe-cp2 {level=2}
-Let $H \cong U(2)$ be the subgroup of $SU(3)$ that keeps the line $\mathbb{C}\mathbf{e}_3$, so that $\mathbb{CP}^2 = SU(3)/H$. Let $\mathcal{P}_k$ be the space of the polynomials on $\mathbb{C}^3$ that are homogeneous of degree $k$ in $z$ and of degree $k$ in $\bar z$, and $\mathcal{H}_k$ the subspace with $\sum_i \frac{\partial^2p}{\partial z_i\partial\bar z_i} = 0$.
+Let $H \cong U(2)$ be the subgroup of $SU(3)$ that keeps the line $\mathbb{C}\mathbf{e}_3$, so that $\mathbb{CP}^2 = SU(3)/H$. Let $\mathcal{P}_k$ be the space of the polynomials on $\mathbb{C}^3$ that are homogeneous of degree $k$ in $z$ and of degree $k$ in $\bar z$, and $\mathcal{H}_k$ the subspace of the $p \in \mathcal{P}_k$ with $\sum_i \frac{\partial^2p}{\partial z_i\partial\bar z_i} = 0$.
 
 1. Show that $\mathcal{P}_k = \mathcal{H}_k \oplus |z|^2\mathcal{P}_{k-1}$ and $\dim\mathcal{H}_k = (k + 1)^3$.
 2. Show that $\dim\mathcal{P}_k^H = k + 1$.

@@ -10,7 +10,7 @@ The theorem of Gauss and Markov and the moments of @thm:ols-moments need only th
 
 For large samples the exact law comes back as a limit. The estimator $\hat{\boldsymbol{\beta}} - \boldsymbol{\beta} = G X^{\mathsf T}\boldsymbol{\varepsilon}$ is a weighted sum of the independent errors, and a central limit theorem makes it close to normal when no single weight dominates. The weights are measured by the [[hat-value|hat values]] $h_{ii}$.
 
-::: proposition prop:nlm-large-sample (The F test in large samples)
+::: proposition prop:nlm-large-sample (The F test in large samples) {lean="none: needs the central limit theorem for triangular arrays in several dimensions; Mathlib does not have it"}
 Let the errors be independent and identically distributed with mean 0 and a finite variance $\sigma^2$, and let the design change with $n$ so that $\max_i h_{ii} \to 0$ as $n \to \infty$, with $p$ and $C$ fixed. Then under $H_0 : C\boldsymbol{\beta} = \mathbf{0}$, the statistic $qF$ converges in law to $\chi^2(q)$, and the $F$ test of the level $\alpha$ has a rejection probability that tends to $\alpha$.
 :::
 

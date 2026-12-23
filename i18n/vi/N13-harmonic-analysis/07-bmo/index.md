@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 - chặn một hàm trong $L^p$ bởi hàm cực đại sharp của nó, và nội suy giữa $L^2$ và BMO;
 - quyết định một độ đo trên nửa không gian có phải là độ đo Carleson hay không, và dùng định lý nhúng;
 - chia một tích thành ba phần theo tần số, và chặn tích para trên $L^2$;
-- chặn giao hoán tử của một toán tử tích phân kỳ dị với một hàm của BMO, và quyết định trong các ví dụ nó có compact hay không;
+- chặn hoán tử của một toán tử tích phân kỳ dị với một hàm của BMO, và quyết định trong các ví dụ nó có compact hay không;
 - tính nửa chuẩn nhị phân của một bảng và độ lớn của các tập mức của nó.
 
 ## Kiến thức cần có

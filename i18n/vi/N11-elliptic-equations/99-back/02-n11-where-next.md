@@ -42,7 +42,7 @@ Trên một đa tạp compact, các ước lượng của Chương 4 và 6 đún
 
 ## P4 Quá trình ngẫu nhiên
 
-Bước đi ngẫu nhiên của Mục 10.8 có một giới hạn trong thời gian liên tục, một quá trình khuếch tán với phần tử sinh $-L$. Bất đẳng thức Harnack của Chương 10 được chứng minh lần đầu nhờ quá trình này, như một cận cho xác suất để một đường đi chạm vào một tập. P4 xây dựng chuyển động Brown, và P6 Giải tích ngẫu nhiên xây dựng các quá trình khuếch tán là nghiệm của các phương trình vi phân ngẫu nhiên.
+Bước ngẫu nhiên của Mục 10.8 có một giới hạn trong thời gian liên tục, một quá trình khuếch tán với phần tử sinh $-L$. Bất đẳng thức Harnack của Chương 10 được chứng minh lần đầu nhờ quá trình này, như một cận cho xác suất để một đường đi chạm vào một tập. P4 xây dựng chuyển động Brown, và P6 Giải tích ngẫu nhiên xây dựng các quá trình khuếch tán là nghiệm của các phương trình vi phân ngẫu nhiên.
 
 ## N32 Tính chính quy của phương trình eliptic và parabolic phi tuyến
 

@@ -13,7 +13,7 @@ Cho $H$ là một nhóm Lie. Một **phân thớ chính** với nhóm $H$ là m�
 $$ \Psi \colon N \times H \to p^{-1}(N) , \qquad p(\Psi(m, h)) = m , \quad \Psi(m, h)h' = \Psi(m, hh') . $$ {#eq:gsub-local-trivial}
 :::
 
-Vậy mỗi thớ $p^{-1}(m)$ là một quỹ đạo của $H$, và chỉ $e \in H$ có một điểm cố định trên $P$. Một ánh xạ $\Psi$ như trong định nghĩa là một [[local-trivialization|tầm thường hóa địa phương]].
+Vậy mỗi thớ $p^{-1}(m)$ là một quỹ đạo của $H$, và chỉ $e \in H$ có một điểm bất động trên $P$. Một ánh xạ $\Psi$ như trong định nghĩa là một [[local-trivialization|tầm thường hóa địa phương]].
 
 ::: theorem thm:gsub-bundle (Nhóm là một phân thớ trên thương)
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$. Khi đó $\pi \colon G \to G/H$ là một phân thớ chính với nhóm $H$, tác động lên $G$ bởi $(g, h) \mapsto gh$.

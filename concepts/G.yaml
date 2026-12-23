@@ -2589,7 +2589,7 @@
     vi: phép đẳng cự địa phương
   forms:
     en: [local isometries, locally isometric]
-    vi: []
+    vi: [đẳng cự địa phương]
   home: G3/04-first-fundamental-form/04-ffm-isometries
   prerequisites: [isometry-of-surfaces]
 - id: conformal-map-of-surfaces
@@ -8940,6 +8940,195 @@
   home: G8/10-space-forms/08-scc-hyperbolic
   prerequisites: [space-form]
   mathlib: none
+# G8 Riemannian Geometry, Chapter 11: Symmetric spaces.
+- id: symmetric-space
+  term:
+    en: symmetric space
+    vi: không gian đối xứng
+  forms:
+    en: [symmetric spaces]
+    vi: [các không gian đối xứng]
+  home: G8/11-symmetric-spaces/02-rsym-definition
+  prerequisites: [riemannian-exponential-map, homogeneous-riemannian-manifold]
+  mathlib: none
+- id: transvection-symmetric-space
+  term:
+    en: transvection of a symmetric space
+    vi: phép tịnh tiến trắc địa của một không gian đối xứng
+  forms:
+    en: [transvections of a symmetric space]
+    vi: [các phép tịnh tiến trắc địa của một không gian đối xứng]
+  home: G8/11-symmetric-spaces/02-rsym-definition
+  prerequisites: [symmetric-space, parallel-transport]
+  mathlib: none
+- id: locally-symmetric-space
+  term:
+    en: locally symmetric space
+    vi: không gian đối xứng địa phương
+  forms:
+    en: [locally symmetric spaces, locally symmetric]
+    vi: [các không gian đối xứng địa phương, đối xứng địa phương]
+  home: G8/11-symmetric-spaces/03-rsym-local
+  prerequisites: [symmetric-space, riemann-curvature-tensor]
+  mathlib: none
+- id: symmetric-pair
+  term:
+    en: symmetric pair
+    vi: cặp đối xứng
+  forms:
+    en: [symmetric pairs]
+    vi: [các cặp đối xứng]
+  home: G8/11-symmetric-spaces/04-rsym-pairs
+  prerequisites: [symmetric-space]
+  mathlib: none
+- id: lie-triple-system
+  term:
+    en: Lie triple system
+    vi: hệ bộ ba Lie
+  forms:
+    en: [Lie triple systems]
+    vi: [các hệ bộ ba Lie]
+  home: G8/11-symmetric-spaces/05-rsym-curvature
+  prerequisites: [symmetric-pair, totally-geodesic-submanifold]
+  mathlib: none
+- id: duality-symmetric-spaces
+  term:
+    en: duality of symmetric spaces
+    vi: đối ngẫu của các không gian đối xứng
+  forms:
+    en: [dual symmetric space, dual symmetric spaces]
+    vi: [không gian đối xứng đối ngẫu, các không gian đối xứng đối ngẫu]
+  home: G8/11-symmetric-spaces/06-rsym-duality
+  prerequisites: [symmetric-pair]
+  mathlib: none
+- id: affine-invariant-metric
+  term:
+    en: affine-invariant metric
+    vi: mêtric bất biến afin
+  forms:
+    en: [affine-invariant metrics]
+    vi: [các mêtric bất biến afin]
+  home: G8/11-symmetric-spaces/07-rsym-spd
+  prerequisites: [symmetric-space, positive-definite]
+  mathlib: none
+- id: rank-symmetric-space
+  term:
+    en: rank of a symmetric space
+    vi: hạng của một không gian đối xứng
+  forms:
+    en: [ranks of symmetric spaces]
+    vi: [hạng của các không gian đối xứng]
+  home: G8/11-symmetric-spaces/08-rsym-rank
+  prerequisites: [symmetric-pair]
+  mathlib: none
+- id: maximal-flat
+  term:
+    en: maximal flat
+    vi: không gian con phẳng tối đại
+  forms:
+    en: [maximal flats]
+    vi: [các không gian con phẳng tối đại]
+  home: G8/11-symmetric-spaces/08-rsym-rank
+  prerequisites: [symmetric-pair, totally-geodesic-submanifold]
+  mathlib: none
+- id: riemannian-center-of-mass
+  term:
+    en: Riemannian centre of mass
+    vi: khối tâm Riemann
+  forms:
+    en: [Riemannian centres of mass]
+    vi: [các khối tâm Riemann]
+  home: G8/11-symmetric-spaces/09-rsym-uses
+  prerequisites: [hadamard-manifold, geodesically-convex-function]
+  mathlib: none
+# G8 Riemannian Geometry, Chapter 12: Bochner's method, harmonic forms and Killing fields.
+- id: codifferential
+  term:
+    en: codifferential
+    vi: đối vi phân
+  forms:
+    en: [codifferentials]
+    vi: [các đối vi phân, toán tử đối vi phân]
+  home: G8/12-bochner-method/01-boch-opening
+  prerequisites: [exterior-derivative-on-manifold, riemannian-divergence, levi-civita-connection]
+  mathlib: none
+- id: hodge-laplacian
+  term:
+    en: Hodge Laplacian
+    vi: toán tử Laplace-Hodge
+  forms:
+    en: [Laplacian of Hodge]
+    vi: [toán tử Laplace của Hodge]
+  home: G8/12-bochner-method/01-boch-opening
+  prerequisites: [codifferential, laplace-beltrami]
+  mathlib: none
+- id: harmonic-form-riemannian
+  term:
+    en: harmonic form on a Riemannian manifold
+    vi: dạng điều hòa trên một đa tạp Riemann
+  forms:
+    en: [harmonic forms on a Riemannian manifold, harmonic forms on Riemannian manifolds]
+    vi: [các dạng điều hòa trên một đa tạp Riemann]
+  home: G8/12-bochner-method/02-boch-harmonic
+  prerequisites: [hodge-laplacian, de-rham-cohomology]
+  mathlib: none
+- id: rough-laplacian
+  term:
+    en: rough Laplacian
+    vi: toán tử Laplace thô
+  home: G8/12-bochner-method/03-boch-weitzenbock
+  prerequisites: [levi-civita-connection, riemannian-hessian]
+  mathlib: none
+- id: weitzenbock-formula
+  term:
+    en: Weitzenböck formula
+    vi: công thức Weitzenböck
+  forms:
+    en: [formula of Weitzenböck]
+    vi: [công thức của Weitzenböck]
+  home: G8/12-bochner-method/03-boch-weitzenbock
+  prerequisites: [hodge-laplacian, rough-laplacian, ricci-curvature]
+  mathlib: none
+- id: bochner-formula
+  term:
+    en: Bochner formula
+    vi: công thức Bochner
+  forms:
+    en: [formula of Bochner]
+    vi: [công thức của Bochner]
+  home: G8/12-bochner-method/03-boch-weitzenbock
+  prerequisites: [weitzenbock-formula]
+  mathlib: none
+- id: bochner-vanishing-theorem
+  term:
+    en: "Bochner's vanishing theorem"
+    vi: định lý triệt tiêu Bochner
+  forms:
+    en: [vanishing theorem of Bochner]
+    vi: [định lý triệt tiêu của Bochner]
+  home: G8/12-bochner-method/04-boch-bochner
+  prerequisites: [bochner-formula, harmonic-form-riemannian, betti-number]
+  mathlib: none
+- id: lichnerowicz-estimate
+  term:
+    en: Lichnerowicz estimate
+    vi: ước lượng Lichnerowicz
+  forms:
+    en: [estimate of Lichnerowicz]
+    vi: [ước lượng của Lichnerowicz]
+  home: G8/12-bochner-method/06-boch-eigenvalue
+  prerequisites: [bochner-formula, laplace-beltrami]
+  mathlib: none
+- id: obata-theorem
+  term:
+    en: "Obata's theorem"
+    vi: định lý Obata
+  forms:
+    en: [theorem of Obata]
+    vi: [định lý của Obata]
+  home: G8/12-bochner-method/06-boch-eigenvalue
+  prerequisites: [lichnerowicz-estimate, jacobi-field]
+  mathlib: none
 - id: sheaf-on-basis
   term:
     en: sheaf on a basis
@@ -10476,6 +10665,65 @@
   home: G12/06-representations-su2/08-sutw-types
   prerequisites: [continuous-representation, bilinear-form, dual-space]
   mathlib: none
+- id: topological-generator
+  term:
+    en: topological generator
+    vi: phần tử sinh tôpô
+  forms:
+    en: [topological generators]
+    vi: [các phần tử sinh tôpô]
+  home: G12/08-maximal-tori/02-mtor-tori
+  prerequisites: [torus, dense-subset]
+  mathlib: none
+- id: compact-maximal-torus
+  term:
+    en: maximal torus of a compact group
+    vi: xuyến cực đại của nhóm compact
+  forms:
+    en: [maximal tori of a compact group]
+    vi: [các xuyến cực đại của nhóm compact]
+  home: G12/08-maximal-tori/02-mtor-tori
+  prerequisites: [torus, lie-group]
+  mathlib: none
+- id: weyl-group-of-torus
+  term:
+    en: Weyl group of a maximal torus
+    vi: nhóm Weyl của xuyến cực đại
+  forms:
+    en: [Weyl groups of maximal tori]
+    vi: [các nhóm Weyl của xuyến cực đại]
+  home: G12/08-maximal-tori/03-mtor-weyl-group
+  prerequisites: [compact-maximal-torus, normalizer]
+  mathlib: none
+- id: lie-group-rank
+  term:
+    en: rank of a compact Lie group
+    vi: hạng của nhóm Lie compact
+  forms:
+    en: [ranks of compact Lie groups]
+    vi: [các hạng của nhóm Lie compact]
+  home: G12/08-maximal-tori/04-mtor-conjugacy
+  prerequisites: [compact-maximal-torus]
+  mathlib: none
+- id: root-of-compact-group
+  term:
+    en: root of a compact Lie group
+    vi: nghiệm của nhóm Lie compact
+  forms:
+    en: [roots of a compact Lie group]
+    vi: [các nghiệm của nhóm Lie compact]
+  home: G12/08-maximal-tori/06-mtor-roots
+  prerequisites: [compact-maximal-torus, root-system]
+  mathlib: none
+- id: regular-element-group
+  term:
+    en: regular element of a compact group
+    vi: phần tử chính quy của nhóm compact
+  forms:
+    en: [regular elements of a compact group]
+    vi: [các phần tử chính quy của nhóm compact]
+  home: G12/08-maximal-tori/08-mtor-classical
+  prerequisites: [compact-maximal-torus]
 - id: functor-of-points
   term:
     en: functor of points

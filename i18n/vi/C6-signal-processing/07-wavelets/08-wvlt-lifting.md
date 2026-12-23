@@ -1,14 +1,14 @@
 ---
 title: "Tính đối xứng và sơ đồ nâng"
 source: content/C6-signal-processing/07-wavelets/08-wvlt-lifting.md
-source_hash: "774a9e68"
+source_hash: "b1fe840c"
 translator: agent
 reviewed_by: ""
 ---
 
 Các bộ lọc của @thm:wvlt-daubechies với $p \ge 2$ không đối xứng, và các hàm trong @fig:wvlt-daubechies nghiêng về một phía. Với một ảnh thì đây là một nhược điểm. Một bộ lọc đối xứng đối xử với bên trái và bên phải như nhau, và nó có thể kéo dài một bản ghi bằng phép phản xạ tại hai đầu. Nhưng tính đối xứng và các bản dời trực chuẩn không đi cùng nhau.
 
-::: proposition prop:wvlt-symmetric (Các bộ lọc đối xứng)
+::: proposition prop:wvlt-symmetric (Các bộ lọc đối xứng) {lean="none: the case of the symmetric real conjugate mirror filter needs a computation with the Fourier series of the filter and its polynomial factors, which has no short proof from Mathlib"}
 Cho $h$ là một bộ lọc gương liên hợp thực có hữu hạn hệ số và có tổng $\sqrt2$. Nếu $h[M - n] = h[n]$ với một số nguyên $M$ nào đó và mọi $n$, thì $h$ có đúng hai hệ số khác không, và cả hai là $\frac{1}{\sqrt2}$.
 :::
 
@@ -20,7 +20,7 @@ Lối ra là dùng một cặp bộ lọc cho phần phân tích và một cặp
 $$ m_0(\omega) \, \overline{\tilde m_0(\omega)} + m_0(\omega + \pi) \, \overline{\tilde m_0(\omega + \pi)} = 1 , $$ {#eq:wvlt-two-filters}
 và đặt $g[n] = (-1)^n \overline{\tilde h[1 - n]}$ và $\tilde g[n] = (-1)^n \overline{h[1 - n]}$. Khi đó @eq:wvlt-m1 đúng với $\tilde m_0$ cho $m_1$ và với $m_0$ cho $\tilde m_1$, và cả hai phương trình của @eq:wvlt-perfect được suy ra. Với $\tilde h = h$, ta trở lại các bộ lọc gương liên hợp.
 
-::: definition def:wvlt-biorthogonal (Sóng con song trực giao)
+::: definition def:wvlt-biorthogonal (Sóng con song trực giao) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line, so biorthogonal wavelets have no short definition there"}
 Hai hàm $\psi, \tilde\psi \in L^2(\mathbb{R})$ là một cặp **sóng con song trực giao** nếu
 $$ \langle \tilde\psi_{j, k}, \psi_{j', k'} \rangle = \begin{cases} 1 & (j, k) = (j', k') , \\ 0 & \text{trong trường hợp khác} , \end{cases} \qquad f = \sum_{j, k} \langle \tilde\psi_{j, k}, f \rangle \, \psi_{j, k} \quad \text{với mọi } f \in L^2(\mathbb{R}) . $$ {#eq:wvlt-biorthogonal}
 Ở đây chuỗi hội tụ trong $L^2(\mathbb{R})$, với mọi thứ tự của các số hạng.

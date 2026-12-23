@@ -39,7 +39,7 @@ reviewed_by: ""
 
 ::: answer chk:drvf-sheaf
 1. Mọi lát cắt toàn cục của $\mathcal{G}/\mathcal{F}$ là ảnh của một lát cắt toàn cục của $\mathcal{G}$.
-2. Nó là $0$. Trên $U$, logarit chính là một logarit liên tục của $z$, và $\delta$ giao hoán với phép thu hẹp.
+2. Nó là $0$. Trên $U$, lôgarit chính là một lôgarit liên tục của $z$, và $\delta$ giao hoán với phép thu hẹp.
 3. Một lát cắt là $0$ gần $x$ chỉ khi mầm của nó tại $x$ là $0$. Lát cắt hằng $1$ của $\underline{\mathbb{Z}}$ khác $0$ gần mọi điểm.
 :::
 
