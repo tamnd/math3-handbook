@@ -134,7 +134,7 @@ Let $G = \pi_1(M)$ act on $X$ by deck transformations, with a finite generating 
 
 *Second estimate.* Let $D$ be such that each point of $X$ has a distance of at most $D$ from the orbit of $x_0$, and let $(L, C)$ be constants for the orbit map. If $d(x, x_0) \leq s$, take $g$ with $d(x, gx_0) \leq D$. Then $d(x_0, gx_0) \leq s + D$, so $|g| \leq L(s + D + C)$. So the ball of radius $s$ is covered by $b(L(s + D + C))$ balls with the volume $V(D)$, and $V(s) \leq V(D) \, b(L(s + D + C))$.
 
-Let $A$ be the largest of $\mu$, $r$, $\frac1v$, $V(D)$ and $L(D + C + 1)$. Since $b$ and $V$ are increasing, both claims follow. Milnor uses this comparison to pass from the curvature of $M$ to the growth of $\pi_1(M)$ [@milnor1968].
+Let $A$ be the largest of $\mu$, $r$, $\frac1v$, $V(D)$ and $L(D + C + 1)$. Since $b$ and $V$ are nondecreasing, both claims follow. Milnor uses this comparison to pass from the curvature of $M$ to the growth of $\pi_1(M)$ [@milnor1968].
 :::
 
 ::: solution exr:qiso-orbit-constants
