@@ -1,0 +1,11 @@
+key: myers1941
+type: article
+authors: [S. B. Myers]
+title: Riemannian manifolds with positive mean curvature
+journal: Duke Mathematical Journal
+volume: 8
+year: 1941
+pages: 401-404
+doi: 10.1215/S0012-7094-41-00832-3
+open: false
+note: Replaces the bound for the sectional curvature by one for the Ricci curvature, which was called mean curvature then.
