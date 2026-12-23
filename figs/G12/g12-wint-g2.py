@@ -15,13 +15,14 @@ from mhb.figlib import figure, tint
 B1 = np.array([1.0, 0.0])
 B2 = math.sqrt(3) * np.array([math.cos(math.radians(150)), math.sin(math.radians(150))])
 W1, W2 = 2 * B1 + B2, 3 * B1 + 2 * B2
-roots = {tuple(np.round(b, 9)) for b in (B1, B2)}
+assert np.allclose([2 * (B2 @ B1) / (B1 @ B1), 2 * (B1 @ B2) / (B2 @ B2)], [-3, -1])
+pairs = {(1, 0), (0, 1)}                # the roots m alpha_1 + n alpha_2 as pairs (m, n)
 while True:
-    more = {tuple(np.round(np.array(v) - 2 * (np.array(v) @ r) / (r @ r) * r, 9) + 0.0) for v in roots for r in (B1, B2)}
-    if more <= roots:
+    more = {q for m, n in pairs for q in ((3 * n - m, n), (m, m - n))}      # the two reflections
+    if more <= pairs:
         break
-    roots |= more
-roots = [np.array(v) for v in roots]
+    pairs |= more
+roots = [m * B1 + n * B2 for m, n in pairs]
 assert len(roots) == 12
 assert np.allclose([2 * (w @ b) / (b @ b) for w in (W1, W2) for b in (B1, B2)], [1, 0, 0, 1])
 RHO = W1 + W2

@@ -60,7 +60,8 @@ def picture(c):
         c.path([(y, x) for x, y in strip(a, wide)], closed=True, color=None, fill=fill, layer=0)
     c.path([(0, 0), (A, 0), (A, A), (0, A)], closed=True, color="ink", width=0.8)
     c.path([(0, 0), (A, A)], color="muted", width=0.5)
-    c.scatter(PTS, color="ink", r=0.75)
+    for p in PTS:
+        c.point(p, color="ink", r=0.75)
     for v, name in ((0, "0"), (math.pi, r"\pi"), (A, r"2\pi")):
         c.label((v, 0), name, pos="below", gap=4)
         c.label((0, v), name, pos="left", gap=4)

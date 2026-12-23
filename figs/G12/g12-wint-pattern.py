@@ -49,7 +49,7 @@ def picture(c):
                 u = x + PAD + (i + 0.5) * STEP
                 for j, line in enumerate((TOP, (p, q), (m,))):
                     for k, v in enumerate(line):
-                        c.label((u + 0.36 * (k - (len(line) - 1) / 2), y - 0.42 - 0.22 * j), str(v), pos="center")
+                        c.label((u + 0.3 * (k - (len(line) - 1) / 2), y - 0.42 - 0.22 * j), str(v), pos="center")
                 c.label((u, y - H + 0.15), "({}, {}, {})".format(*weight(p, q, m)), pos="center", color="muted",
                         size="footnotesize")
             x += w + PAD

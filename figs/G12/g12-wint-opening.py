@@ -31,5 +31,6 @@ def picture(l, r):
     for c, n in ((l, 2), (r, 3)):
         c.circle((0, 0), n, color="ink", width=1.0)
         c.circle((0, 0), 1, color="ink", width=0.8, layer=4)
-        c.scatter(PTS[n], color="accent", r=0.8)
+        for p in PTS[n]:
+            c.point(p, color="accent", r=0.8)
         c.caption = f"$U({n})$"
