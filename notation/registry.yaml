@@ -2009,6 +2009,8 @@ symbols:
     local:
       - scope: S7/08-around-a-circle
         meaning: is about equal to, as in a \approx b
+      - scope: G17/05-ends-of-groups
+        meaning: 'two cuts C and D that point at the same vertex of the structure tree, as C \approx D'
   - latex: '\aleph_0'
     meaning: aleph zero, the size of the natural numbers and of each countably infinite set
     concept: countably-infinite
@@ -2247,6 +2249,8 @@ symbols:
         meaning: 'the unitary group of n \times n complex matrices, as U(n)'
       - scope: P8/04-convex-distance
         meaning: 'the set of the patterns h(x, y) with y \in A, as U(x, A)'
+      - scope: G17/05-ends-of-groups
+        meaning: the set of the ends that lie in a component C of the graph X without the finite set K, as U(K, C)
   - latex: '\int_{.}^{.} .'
     meaning: the Riemann integral of f from a to b, as \int_a^b f or \int_a^b f(x) \, dx
     concept: riemann-integral
@@ -3648,6 +3652,8 @@ symbols:
         meaning: the boundary of a set A of a metric space
       - scope: G1
         meaning: the boundary of a set A of a topological space
+      - scope: G17/05-ends-of-groups
+        meaning: the set of the edges of a graph between a set A of vertices and its complement
   # N2 Multivariable Calculus, Chapter 3
   - latex: '\ell(.)'
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
@@ -4434,6 +4440,8 @@ symbols:
         meaning: the torsion of a connection on the tangent bundle, T(X, Y) = nabla_X Y - nabla_Y X - [X, Y]
       - scope: P8/04-convex-distance
         meaning: 'the length of the shortest tour through the points of x, as T(x)'
+      - scope: G17/05-ends-of-groups
+        meaning: the structure tree of a nested set of cuts, as T(\mathcal{E})
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -6620,6 +6628,8 @@ symbols:
         meaning: the integral of a rate function from 0 to t, as m(t)
       - scope: P4/09-gaussian-processes
         meaning: the mean m(t) of a process at the time t
+      - scope: G17/05-ends-of-groups
+        meaning: the number of the narrow cuts that cross a narrow cut A, as m(A)
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -7485,6 +7495,8 @@ symbols:
         meaning: the inertia ellipsoid, the points w with (I w) . w = 1
       - scope: A9/12-weyl-character-formula
         meaning: the ring of the formal sums of the e^mu with weights bounded above
+      - scope: G17/05-ends-of-groups
+        meaning: a nested set of cuts of a graph that contains the complement of each member
   - latex: '. ; . \vdash . : .'
     meaning: the judgement that a term has a type in a global environment and a context
     volume: F7
@@ -14662,3 +14674,16 @@ symbols:
   - latex: '. \triangle .'
     meaning: 'the symmetric difference of two sets, the points in exactly one of them'
     volume: N16
+  # G17 Geometric Group Theory, Chapter 5
+  - latex: '\operatorname{Ends}(.)'
+    meaning: the space of the ends of a locally finite graph X or of a finitely generated group G, as \operatorname{Ends}(X)
+    concept: ends-of-graph
+    volume: G17
+  - latex: 'A^*'
+    meaning: the complement of a set A of vertices of a graph
+    concept: narrow-cut
+    volume: G17
+  - latex: '\mathcal{M}'
+    meaning: the set of the narrow cuts that the least number of narrow cuts cross
+    concept: nested-cuts
+    volume: G17

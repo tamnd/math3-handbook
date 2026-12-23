@@ -11563,6 +11563,67 @@
     vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
+# G17 Geometric Group Theory, Chapter 5: Ends of groups.
+- id: ends-of-graph
+  term:
+    en: ends of a graph
+    vi: đầu của một đồ thị
+  forms:
+    en: [end of a graph, space of ends]
+    vi: [các đầu của một đồ thị, không gian các đầu]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [topological-graph, connected-component]
+  mathlib: SimpleGraph.end
+- id: ends-of-group
+  term:
+    en: ends of a group
+    vi: đầu của một nhóm
+  forms:
+    en: [end of a group]
+    vi: [các đầu của một nhóm]
+  home: G17/05-ends-of-groups/02-gend-graph
+  prerequisites: [ends-of-graph, cayley-graph, quasi-isometry]
+  mathlib: none
+- id: narrow-cut
+  term:
+    en: narrow cut
+    vi: lát cắt hẹp
+  forms:
+    en: [narrow cuts]
+    vi: [các lát cắt hẹp]
+  home: G17/05-ends-of-groups/05-gend-cuts
+  prerequisites: [ends-of-graph]
+  mathlib: none
+- id: nested-cuts
+  term:
+    en: nested cuts
+    vi: lát cắt lồng nhau
+  forms:
+    en: [nested cut]
+    vi: [các lát cắt lồng nhau]
+  home: G17/05-ends-of-groups/06-gend-nested
+  prerequisites: [narrow-cut]
+  mathlib: none
+- id: structure-tree
+  term:
+    en: structure tree
+    vi: cây cấu trúc
+  forms:
+    en: [structure trees]
+    vi: [các cây cấu trúc]
+  home: G17/05-ends-of-groups/07-gend-tree
+  prerequisites: [nested-cuts, tree]
+  mathlib: none
+- id: accessible-group
+  term:
+    en: accessible group
+    vi: nhóm tiếp cận được
+  forms:
+    en: [accessible groups]
+    vi: [các nhóm tiếp cận được]
+  home: G17/05-ends-of-groups/08-gend-computing
+  prerequisites: [ends-of-group]
+  mathlib: none
 # G9 Differential Topology, Chapter 6: Morse theory.
 - id: nondegenerate-critical-point
   term:

@@ -30,7 +30,7 @@ Let $\sigma = \sigma_1\sigma_2\dots$ be an infinite sequence of the digits $0$ a
 
 The graph with three rays from one point has three ends. By the theorem it is not quasi-isometric to a group. The comb of @exr:gend-comb has infinitely many ends, but most of them are isolated. So it is not quasi-isometric to a group either.
 
-A group with two infinite factors has one end. The path around a ball goes along one factor at a time.
+In a product the path around a ball goes along one factor at a time.
 
 ::: proposition prop:gend-product (Products)
 Let $G$ and $H$ be infinite finitely generated groups. Then $G \times H$ has one end.
@@ -42,7 +42,7 @@ Let $S$ and $T$ be finite generating sets of $G$ and $H$. Then $S \times \{ 1 \}
 If $|g| > n$, then we change the second coordinate from $h$ to $h_1$ by generators of $H$. The first coordinate remains $g$, so the path avoids $Q$. Then the second coordinate is $h_1$ with $|h_1| > n$, and we change the first from $g$ to $g_1$. If $|h| > n$, then we begin with the first coordinate. So the outside of $Q$ is connected. Each infinite component of the graph without $K$ contains points outside $Q$. So there is only one.
 :::
 
-The lamplighter group is not a product, but the same idea works. A lamp far away plays the role of the large coordinate.
+In the lamplighter group a lamp far away plays the role of the large coordinate.
 
 ::: example ex:gend-lamplighter (The lamplighter group has one end)
 An element of $L_2$ is a pair $(A, p)$ of the finite set $A$ of the lit lamps and the place $p$ of the man (@def:wmet-lamplighter). The generator $a$ changes the lamp at $p$, and $t^{\pm1}$ is a step to $p \pm 1$. Let $K_n$ be the set of the pairs with $A \subseteq [-n, n]$ and $|p| \leq n$. It is finite, and each finite set lies in some $K_n$. Let $q = n + 1$. We join each $(A, p)$ outside $K_n$ to $(\{ q \}, q)$ and stay outside $K_n$.

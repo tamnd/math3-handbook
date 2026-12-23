@@ -10,19 +10,13 @@ $$ U(K, C) = \{ \varepsilon \in \operatorname{Ends}(X) : \varepsilon(K) = C \} .
 A set of ends is *open* if it is a union of sets $U(K, C)$.
 :::
 
-::: lean def:gend-ends
-:::
-
-So an end answers each question "where do you go when $K$ is removed?", and its answers fit together. A ray is an infinite path $x_0, x_1, x_2, \dots$ without repeated vertices. It leaves each finite set $K$ for ever, so from some point on it stays in one component of $X \setminus K$. So each ray gives an end. For example, the two directions of the line give the two ends of $\mathbb{Z}$. The ends of $T_4$ are the infinite reduced words in the letters $a^{\pm1}, b^{\pm1}$.
+A ray is an infinite path $x_0, x_1, x_2, \dots$ without repeated vertices. It leaves each finite set $K$ for ever, so from some point on it stays in one component of $X \setminus K$. So each ray gives an end. The ends of $T_4$ are the infinite reduced words in the letters $a^{\pm1}, b^{\pm1}$.
 
 ::: proposition prop:gend-topology (The space of ends)
 Let $X$ be a locally finite graph.
 
 1. For each finite $K$ and each infinite component $C$ of $X \setminus K$ there is an end $\varepsilon$ with $\varepsilon(K) = C$. So $\operatorname{Ends}(X)$ is empty exactly if $X$ is finite.
 2. The open sets form a topology, and $\operatorname{Ends}(X)$ is compact, metrizable and totally disconnected.
-:::
-
-::: lean prop:gend-topology
 :::
 
 ::: proof
@@ -39,11 +33,11 @@ Let $\varepsilon_1, \varepsilon_2, \dots$ be a sequence of ends. The set $\mathc
 
 Local finiteness is necessary. A star with infinitely many leaves is infinite, but without its centre it has only finite components, and it has no end.
 
-By part 1, $X$ has at least $m$ ends exactly if some finite set $K$ leaves at least $m$ infinite components. If the set of ends is infinite, we say that $X$ has infinitely many ends, and we do not ask for more.
+By part 1, $X$ has at least $m$ ends exactly if some finite set $K$ leaves at least $m$ infinite components.
 
 ## Quasi-isometries
 
-A quasi-isometry need not be continuous, and it need not map a component into a component. But it moves the ends of one edge only a bounded distance apart. So it is enough to remove a slightly larger set.
+A quasi-isometry need not map a component into a component. But it moves the ends of one edge only a bounded distance apart. So it is enough to remove a slightly larger set.
 
 ::: theorem thm:gend-invariant (Quasi-isometries keep the ends)
 Let $X$ and $Y$ be locally finite graphs with the sets of vertices $V$ and $W$, and let $f \colon V \to W$ be a quasi-isometry. Then there is exactly one map $f_* \colon \operatorname{Ends}(X) \to \operatorname{Ends}(Y)$ with this property: for each end $\varepsilon$ of $X$ and each finite $K \subseteq W$ there is a finite $K' \subseteq V$ with

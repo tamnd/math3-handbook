@@ -8,7 +8,7 @@ Take a road that is infinitely long in both directions, and close a piece in the
 The Cayley graphs of $\mathbb{Z}$, $\mathbb{Z}^2$ and $F_2$ without the ball of radius $1$. The removed vertices are hollow. In $\mathbb{Z}$ two infinite parts remain, in $\mathbb{Z}^2$ one, and in $F_2$ twelve.
 :::
 
-The number of parts that stay infinite, however large the removed ball is, is the number of *ends*. It is the same for each finite generating set of a group. A finitely generated group has $0$, $1$, $2$ or infinitely many ends, and nothing in between. If there are at least two ends, then a few edges cut the Cayley graph into two infinite sides. From such cuts we construct a tree on which the group acts. This is the main theorem of the chapter, and it says that the shape of a group at infinity controls its algebra.
+The number of parts that stay infinite is the number of *ends*. It is the same for each finite generating set of a group. A finitely generated group has $0$, $1$, $2$ or infinitely many ends, and nothing in between. If there are at least two ends, then a few edges cut the Cayley graph into two infinite sides. From such cuts we construct a tree on which the group acts. This is the main theorem of the chapter.
 
 ## Goals
 
@@ -22,6 +22,6 @@ After this chapter you can:
 
 ## Prerequisites
 
-From A3 you need Cayley graphs (@def:cos-cayley-graph) and from G5 graphs, trees and free products (@def:svk-graph, @def:svk-free-product). From Chapter 1 you need the word metric (@def:wmet-word-metric) and the examples of @sec:wmet-gallery. From Chapter 2 you need quasi-isometries (@def:qiso-quasi-isometry) with their quasi-inverses (@prop:qiso-inverse), and the lemma of Švarc and Milnor (@thm:qiso-svarc-milnor). Section 5.3 uses the Cantor set (@def:cpt-cantor-set).
+You need Cayley graphs (@def:cos-cayley-graph), trees (@def:svk-graph), free products (@def:svk-free-product), the word metric (@def:wmet-word-metric) and the examples of @sec:wmet-gallery. From Chapter 2 you need quasi-isometries (@def:qiso-quasi-isometry) and the lemma of Švarc and Milnor (@thm:qiso-svarc-milnor). Section 5.3 uses the Cantor set (@def:cpt-cantor-set).
 
-In this chapter a *graph* is connected and has at least one vertex, and its edges have length $1$. It is *locally finite* if each vertex has only finitely many edges. $V$ is the set of vertices, and $d$ is the distance on $V$. Loops play no role here. For a finite generating set $S$ of a group $G$ we use the simple Cayley graph of @sec:wmet-graph, so an element of order $2$ in $S$ gives one edge and not two. The group $G$ acts on it from the left, and this action on the vertices is free.
+In this chapter a *graph* is connected and has at least one vertex, and its edges have length $1$. It is *locally finite* if each vertex has only finitely many edges. $V$ is the set of vertices, and $d$ is the distance on $V$. For a finite generating set $S$ of a group $G$ we use the simple Cayley graph of @sec:wmet-graph, so an element of order $2$ in $S$ gives one edge and not two. The group $G$ acts on it from the left, and this action on the vertices is free.

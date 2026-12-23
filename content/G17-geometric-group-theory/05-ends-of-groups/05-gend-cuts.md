@@ -2,13 +2,13 @@
 title: "Cuts"
 ---
 
-A group with more than one end has a Cayley graph with a thin place. From now on we look for the thinnest places, and we measure them by the number of edges. For a set $A \subseteq V$ let $A^* = V \setminus A$, and let $\partial A$ be the set of the edges with one end point in $A$ and the other in $A^*$. So $\partial A^* = \partial A$. For $V = G$ this is the notation of @thm:gend-two.
+A group with more than one end has a Cayley graph with a thin place. We look for the thinnest places. For a set $A \subseteq V$ let $A^* = V \setminus A$, and let $\partial A$ be the set of the edges with one end point in $A$ and the other in $A^*$. So $\partial A^* = \partial A$. For $V = G$ this is the notation of @thm:gend-two.
 
 ::: definition def:gend-cut (Cut)
 A *cut* of a graph $X$ is a set $A \subseteq V$ such that $A$ and $A^*$ are infinite and $\partial A$ is finite.
 :::
 
-In the figures we draw a cut as a line that crosses the edges of $\partial A$. The line cuts the graph into the two *sides* $A$ and $A^*$.
+The sets $A$ and $A^*$ are the *sides* of the cut. In the figures we draw a cut as a line that crosses the edges of $\partial A$.
 
 ::: proposition prop:gend-cuts-ends (Cuts and ends)
 A locally finite graph $X$ has a cut exactly if it has at least two ends.
@@ -33,22 +33,22 @@ The Cayley graph of $\mathbb{Z}$ with the generators $1$ and $2$. The narrow cut
 
 **The ladder.** For $\mathbb{Z} \times \mathbb{Z}/2$ with the generators $(1, 0)$ and $(0, 1)$ the Cayley graph is a ladder. The rungs are single edges, since $(0, 1)$ has order $2$. The two rails are paths with no common edge, so $k = 2$, and $\{ (x, i) : x \geq n \}$ is a narrow cut. By @exr:gend-ladder all others are complements of such sets.
 
-**A free product.** For $\mathbb{Z}/2 * \mathbb{Z}/3$ with the generators $c$ and $u$ the graph consists of triangles that are joined by single $c$-edges (@exr:wmet-triangle-tree). The removal of a $c$-edge leaves two infinite components. An edge of a triangle does not separate anything. So $k = 1$, and the narrow cuts are the two sides of each $c$-edge.
+**A free product.** For $\mathbb{Z}/2 * \mathbb{Z}/3$ with the generators $c$ and $u$ the graph consists of triangles that are joined by single $c$-edges (@exr:wmet-triangle-tree). The removal of a $c$-edge leaves two infinite components, and the removal of another edge leaves one. So $k = 1$, and the narrow cuts are the two sides of each $c$-edge.
 
 **The free group.** The graph of $F_2$ is a tree, and each edge separates it into two infinite sides. So $k = 1$, and each edge gives two narrow cuts.
 :::
 
-Narrow cuts have two good properties. The first one is that nothing is left over.
+A narrow cut has no unnecessary pieces.
 
 ::: proposition prop:gend-connected-sides (Connected sides)
 Let $A$ be a narrow cut of a graph $X$. Then any two vertices of $A$ are joined by a path inside $A$, and the same holds for $A^*$.
 :::
 
 ::: proof
-Remove the edges of $\partial A$. Then $A$ falls into components $D_1, D_2, \dots$, and $\partial A$ is the disjoint union of the sets $\partial D_i$. Each $\partial D_i$ contains at least one edge, since $X$ is connected. So there are only finitely many components, and one of them, say $D_1$, is infinite. The complement of $D_1$ contains $A^*$, so it is infinite, and $D_1$ is a cut. If there were a second component, then $|\partial D_1| < |\partial A|$, and $A$ would not be narrow. Since $A^*$ is narrow too, it is connected.
+Remove the edges of $\partial A$. Then $A$ falls into components $D_1, D_2, \dots$, and $\partial A$ is the disjoint union of the sets $\partial D_i$. Each $\partial D_i$ contains at least one edge, since $X$ is connected. So there are only finitely many components, and one of them, say $D_1$, is infinite. The complement of $D_1$ contains $A^*$, so it is infinite, and $D_1$ is a cut. If there were a second component, then $|\partial D_1| < |\partial A|$, and $A$ would not be narrow. Since $A^*$ is narrow too, it is also connected.
 :::
 
-So a narrow cut is determined by its boundary up to the choice of the side: without the edges of $\partial A$ the graph has exactly the two components $A$ and $A^*$. The second property says that few narrow cuts go through one place. The proof does not use that the cuts are narrow, but it needs that both sides are connected.
+So a narrow cut is determined by its boundary up to the choice of the side: without the edges of $\partial A$ the graph has exactly the two components $A$ and $A^*$. The next proof does not use that the cuts are narrow, but it needs that both sides are connected.
 
 ::: lemma lem:gend-finitely-many (Finitely many cuts through an edge)
 Let $X$ be a graph, $e$ an edge of $X$ and $k \geq 1$. There are only finitely many sets $A \subseteq V$ with $e \in \partial A$ and $|\partial A| = k$ for which $A$ and $A^*$ are connected. So each edge of $X$ lies in $\partial A$ for only finitely many narrow cuts $A$.

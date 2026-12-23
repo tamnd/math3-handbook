@@ -1,0 +1,12 @@
+key: kron2010
+type: article
+authors: [Bernhard Krön]
+title: "Cutting up graphs revisited: a short proof of Stallings' structure theorem"
+journal: Groups Complexity Cryptology
+volume: 2
+number: 2
+year: 2010
+doi: 10.1515/gcc.2010.013
+url: https://arxiv.org/abs/1003.1096
+open: true
+note: Narrow cuts with the least number of crossings are nested. This gives a structure tree and a short combinatorial proof of the theorem of Stallings.

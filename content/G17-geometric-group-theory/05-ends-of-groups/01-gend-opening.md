@@ -16,13 +16,13 @@ Let $X$ be a graph with the vertices $V$, and let $K \subseteq V$ be a finite se
 Three ends give a fourth. On the left a finite set $K$ leaves three infinite components. On the right an element $g$ of the group moves $K$ far into the first component. Around $gK$ there are three infinite components again. One of them contains $K$, and the other two lie in the first component of $X \setminus K$. So $K$ and $gK$ together leave at least four.
 :::
 
-The tree has infinitely many ends, since the number $4 \cdot 3^n$ has no bound. Could a group leave exactly three infinite components, for each large finite set? A graph can do this: join three rays at one point. But a Cayley graph looks the same from each of its vertices. @fig:gend-three shows why this makes the number $3$ impossible, and Section 5.3 has the proof.
+The tree has infinitely many ends, since the number $4 \cdot 3^n$ has no bound. Could a group leave exactly three infinite components, for each large finite set? A graph can do this: join three rays at one point. But a Cayley graph looks the same from each of its vertices, and @fig:gend-three shows why this excludes the number $3$.
 
 ::: example ex:gend-generators (Other generators)
-Take $\mathbb{Z}$ with the generators $1$ and $2$. Now the removal of the vertex $0$ does not separate the graph, since the edge from $-1$ to $1$ remains. The removal of $\{ 0, 1 \}$ does, and larger intervals leave two infinite components as before. So a single set $K$ says little. What counts is the behaviour for all large finite sets, and this does not depend on the generators.
+Take $\mathbb{Z}$ with the generators $1$ and $2$. Now the removal of the vertex $0$ does not separate the graph, since the edge from $-1$ to $1$ remains. The removal of $\{ 0, 1 \}$ does, and larger intervals leave two infinite components as before. So a single set $K$ says little. What counts is the behaviour for all large finite sets.
 :::
 
-There are two ways to cut a graph: we can remove vertices or edges. In Sections 5.2 to 5.4 we remove finite sets of vertices, since this fits the metric. From Section 5.5 on we remove finite sets of edges, since edges are easier to count. In a locally finite graph both ways see the same ends: a finite set of vertices has only finitely many edges, and a finite set of edges has only finitely many end points.
+In Sections 5.2 to 5.4 we remove finite sets of vertices, since this fits the metric. From Section 5.5 on we remove finite sets of edges, since edges are easier to count. In a locally finite graph both ways see the same ends: a finite set of vertices has only finitely many edges, and a finite set of edges has only finitely many end points.
 
 ::: check chk:gend-opening
 1. How many infinite components has the Cayley graph of $\mathbb{Z}$ with the generators $1$ and $3$ after you remove $0$, $1$ and $2$?
