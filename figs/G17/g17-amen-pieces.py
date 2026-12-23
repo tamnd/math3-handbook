@@ -42,10 +42,9 @@ def pieces(a, b):
             if w and len(w) < DEPTH:
                 c.point(POS[w], color=COLOR[w[0] if not right or w[0] == "a" else "A"], r=(2.0, 1.6, 1.1)[len(w) - 1])
         c.point((0, 0), color=COLOR["A"] if right else "ink", hollow=not right, r=2.2)
-    d = 1.12
-    a.label((d, 0.52), "W(a)", pos="center", color=COLOR["a"], size="footnotesize")
-    a.label((-d, 0.52), "W(a^{-1})", pos="center", color=COLOR["A"], size="footnotesize")
+    a.label((1.5, 0.8), "W(a)", pos="center", color=COLOR["a"], size="footnotesize")
+    a.label((-1.47, 0.82), "W(a^{-1})", pos="center", color=COLOR["A"], size="footnotesize")
     a.label((0.72, 1.35), "W(b)", pos="center", color=COLOR["b"], size="footnotesize")
     a.label((0.78, -1.35), "W(b^{-1})", pos="center", color=COLOR["B"], size="footnotesize")
-    b.label((d, 0.52), "W(a)", pos="center", color=COLOR["a"], size="footnotesize")
-    b.label((-d, 0.62), "a\\,W(a^{-1})", pos="center", color=COLOR["A"], size="footnotesize")
+    b.label((1.5, 0.8), "W(a)", pos="center", color=COLOR["a"], size="footnotesize")
+    b.label((-1.42, 0.92), "a\\,W(a^{-1})", pos="center", color=COLOR["A"], size="footnotesize")

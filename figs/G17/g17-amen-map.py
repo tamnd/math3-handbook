@@ -13,7 +13,7 @@ CLASSES = [
     ("elementary amenable", r"A_5 \wr \mathbb{Z}"),
     ("amenable", r"\mathfrak{G}"),
 ]
-RIGHT = [0.95, 1.75, 2.55, 3.45, 4.25]
+RIGHT = [1.2, 1.85, 2.6, 3.5, 4.25]
 TOP = [0.6, 1.0, 1.4, 1.8, 2.2]
 LINE = 4.55
 ALT = ("Five rectangles, each inside the next one: finite groups with the example Z/2, polynomial growth with Z squared, "
@@ -30,7 +30,7 @@ def classes(c):
         x, y = RIGHT[i], TOP[i]
         c.rounded_rect(0.06 * (4 - i), 0.06 * (4 - i), x, y, 0.08, color="series1", width=0.8)
         c.label((0.06 * (4 - i) + 0.03, y - 0.19), CLASSES[i][0], pos="right", math=False, size="footnotesize")
-        c.label(((x + RIGHT[i - 1]) / 2 if i else x / 2 + 0.12, 0.33 if i else 0.36 - 0.12), CLASSES[i][1], pos="center",
+        c.label(((x + RIGHT[i - 1]) / 2 if i else x - 0.2, 0.33 if i else y - 0.19), CLASSES[i][1], pos="center",
                 color="series1")
     c.path([(LINE, -0.1), (LINE, 2.3)], color="ink", width=1.6)
     for y0, y1, words, name in ((1.2, 2.2, "no free subgroup", "B(2, 665)"), (0.0, 1.0, "free subgroup", "F_2")):
