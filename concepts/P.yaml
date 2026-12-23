@@ -3999,7 +3999,7 @@
 - id: transportation-cost-inequality
   term:
     en: transportation cost inequality
-    vi: bất đẳng thức chi phí vận chuyển
+    vi: bất đẳng thức chi phí vận tải
   forms:
     en: [transportation cost inequalities]
     vi: []
