@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N7-functional-analysis/08-spectrum/notes.md
-source_hash: "4fdaadc6"
+source_hash: "b41f55aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,6 @@ Chương 9 chỉ ra rằng phổ của một toán tử compact là đếm đư�
 
 ## Sách khác
 
-[@brezis2011, Chapter 6] trình bày phổ của một toán tử bị chặn, phổ của một toán tử tự liên hợp nằm giữa giá trị nhỏ nhất và giá trị lớn nhất của dạng toàn phương của nó, và định lý phổ cho các toán tử tự liên hợp compact.
+[@brezis2011, Chapter 6] trình bày phổ của một toán tử bị chặn, phổ của một toán tử tự liên hợp nằm giữa cận dưới đúng và cận trên đúng của dạng toàn phương của nó, và định lý phổ cho các toán tử tự liên hợp compact.
 
 Mathlib có toán tử liên hợp của một toán tử bị chặn giữa các không gian Hilbert dưới dạng `ContinuousLinearMap.adjoint` [@mathlib2026]. Phổ của một phần tử của một đại số là `spectrum`, cùng với `resolventSet` và `resolvent`. Phổ compact theo `spectrum.isCompact`, và nằm trong đĩa đóng bán kính $\lVert a \rVert$ theo `spectrum.subset_closedBall_norm`. Đạo hàm của giải thức là `spectrum.hasDerivAt_resolvent_const_left`. Trong một đại số Banach phức, phổ khác rỗng theo `spectrum.nonempty`, được chứng minh bằng định lý Liouville như trong Mục 8.7. Bán kính phổ là `spectralRadius`, và công thức Gelfand là `spectrum.pow_nnNorm_pow_one_div_tendsto_nhds_spectralRadius`. Với một phần tử tự liên hợp của một C*-đại số, chẳng hạn một toán tử tự liên hợp trên một không gian Hilbert, `IsSelfAdjoint.mem_spectrum_eq_re` nói rằng các điểm của phổ là số thực.

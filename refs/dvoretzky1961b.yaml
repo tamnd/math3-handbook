@@ -1,0 +1,10 @@
+key: dvoretzky1961b
+type: incollection
+authors: [Aryeh Dvoretzky]
+title: Some results on convex bodies and Banach spaces
+booktitle: Proceedings of the International Symposium on Linear Spaces, Jerusalem 1960
+publisher: Jerusalem Academic Press and Pergamon
+year: 1961
+pages: 123-160
+open: false
+note: Proves that a convex body of a high dimension has a central section of a given dimension that is almost a ball.

@@ -3,7 +3,7 @@
 The node polynomial l(x) = (x - x_0) ... (x - x_11) is evaluated on [-1, 1] for the equispaced points and for the
 Chebyshev points cos(j pi/11). The plot shows log10 |l(x)|. The program checks that the largest value for the
 equispaced points is near the ends and more than 50 times the value near 0, and that for the Chebyshev points the
-largest value is 2^(1 - n) = 2^-10 (attained at the ends of the inner gaps of (x^2 - 1) U_10(x)/2^10, up to 1%).
+largest value is 2^(1 - n) = 2^-10 (attained at 0 by (x^2 - 1) U_10(x)/2^10, up to 1%).
 """
 
 import math
@@ -34,7 +34,7 @@ def logs(v):
 ALT = ("A plot over x from -1 to 1 of the size of the node polynomial on a scale of powers of ten from 10^-7 to "
        "10^-2. The black curve, for 12 equally spaced points, dips to 0 at each point; its arches are low in the "
        "middle, near 3 times 10^-5, and rise to about 6 times 10^-3 in the end gaps. The accent curve, for 12 Chebyshev points, has "
-       "arches of equal height, about 10^-3, all the way across.")
+       "arches near 10^-3 in the middle that get lower toward the ends, about 2 times 10^-4 in the end gaps.")
 
 
 def halo_axes(c, *args, **kw):

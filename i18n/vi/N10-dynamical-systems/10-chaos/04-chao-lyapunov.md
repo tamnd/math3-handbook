@@ -1,7 +1,7 @@
 ---
 title: Số mũ Lyapunov
 source: content/N10-dynamical-systems/10-chaos/04-chao-lyapunov.md
-source_hash: "d945622d"
+source_hash: "a05b7df3"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Các phép thử kiểm tra nó trên ba ánh xạ. Ánh xạ con mèo có $DF =
 
 Với một dòng, $DF$ được thay bằng đạo hàm của dòng, đạo hàm này giải phương trình biến phân của N4 dọc theo nghiệm. `LyapunovFlow` tích phân hệ và phương trình biến phân của nó cùng nhau bằng phương pháp Runge-Kutta, và nó làm một bước QR sau mỗi $\tau$ bước. Với hệ Lorenz với $h = 0.005$ và thời gian $4000$ nó cho
 $$ \lambda_1 = 0.908 , \qquad \lambda_2 = -0.0001 , \qquad \lambda_3 = -14.5745 . $$
-Các lần chạy ngắn hơn hoặc một bước lớn hơn làm $\lambda_1$ thay đổi giữa $0.90$ và $0.91$, nên chỉ hai chữ số thập phân đầu tiên của nó là chắc chắn. Số mũ ở giữa thuộc về hướng của dòng, dọc theo hướng đó hai điểm của cùng một nghiệm không lại gần nhau cũng không tách xa nhau, nên nó bằng $0$. Tổng là $-13.6667$, độ phân kỳ $-(\sigma + 1 + \beta) = -\frac{41}{3}$ của trường vectơ, như công thức Liouville đòi hỏi. Theo số mũ thứ nhất, một sai số $10^{-8}$ sẽ đạt tới $1$ sau khoảng $\log(10^8)/0.908 = 20$ đơn vị thời gian. Trong @fig:chao-opening nó mất $32$: số mũ là một trung bình dài hạn, và sự giãn dọc theo một đoạn ngắn của một nghiệm có thể khác xa nó.
+Các lần chạy ngắn hơn hoặc một bước lớn hơn làm $\lambda_1$ thay đổi giữa $0.90$ và $0.91$, nên chỉ chữ số thập phân đầu tiên của nó là chắc chắn. Số mũ ở giữa thuộc về hướng của dòng, dọc theo hướng đó hai điểm của cùng một nghiệm không lại gần nhau cũng không tách xa nhau, nên nó bằng $0$. Tổng là $-13.6667$, độ phân kỳ $-(\sigma + 1 + \beta) = -\frac{41}{3}$ của trường vectơ, như công thức Liouville đòi hỏi. Theo số mũ thứ nhất, một sai số $10^{-8}$ sẽ đạt tới $1$ sau khoảng $\log(10^8)/0.908 = 20$ đơn vị thời gian. Trong @fig:chao-opening nó mất $32$: số mũ là một trung bình dài hạn, và sự giãn dọc theo một đoạn ngắn của một nghiệm có thể khác xa nó.
 
 ::: check chk:chao-lyapunov
 1. Tìm số mũ của điểm bất động $p_\mu = 1 - 1/\mu$ của $f_\mu$, và các tham số tại đó nó bằng $0$.

@@ -54,7 +54,7 @@ The Go function `Strassen` in `examples/A2/strassen/strassen.go` follows these s
 
 Count the operations for $n = 2^k$ and the cutoff $c = 1$. Let $T(n)$ be the number of additions, subtractions and multiplications of numbers. Step 5 makes 10 sums of blocks and step 6 makes 8, each of $(n/2)^2$ entries, so
 $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
-The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only above $n = 1024$, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
+The solution is $T(n) = 7 n^{\log_2 7} - 6 n^2$. Since $\log_2 7 \approx 2.807$, this is $O(n^{2.81})$, against $2n^3 - n^2$ for the school method. The extra additions make Strassen's count the smaller one only from $n = 1024$ on, so a better plan is to stop at a cutoff. One step of Strassen's method with the school method below it takes $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ operations, fewer than $2n^3 - n^2$ as soon as $n > 15$.
 
 The count of operations is not the time. @fig:tp-strassen-speed shows the times of the two Go functions on one core, with the cutoff 64. Strassen's product is faster from $n = 1536$, and at $n = 2048$ it is 1.51 times faster, while the count of multiplications predicts $(8/7)^5 \approx 1.95$. Each sum of blocks in `Strassen` allocates a new matrix, and libraries that use the method do the sums in place.
 

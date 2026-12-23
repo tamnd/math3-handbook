@@ -21,7 +21,7 @@ The map is $g(x, y) = (x - \frac18 x, y - \frac18 (y^3 - y))$, with $Dg = I - \f
 :::
 
 ::: answer chk:ncvx-hard
-The first matrix gives $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ for all $x$, so it is positive semidefinite and copositive. The second gives $x_1^2 - 6x_1x_2 + x_2^2$, which is $-4$ at $x = (1, 1)$, so it is not copositive. For Piyavskii's algorithm, $f(0) = f(1) = \frac12$, and the sawtooth after two evaluations is $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. By @eq:ncvx-sawtooth-min its least point is $x = \frac12$, with $\ell_2 = \frac12 - 1 = -\frac12$. The third point is $\frac12$, where $f = 0$. Now both gaps have the least value $0 - \frac12 = -\frac14$ by @eq:ncvx-sawtooth-min, and the gap $0 - (-\frac14)$ is above $\varepsilon$ for any small $\varepsilon$. The method goes on, although it has found the minimizer: with $L = 2$, twice the slope of $f$, the cones lie below the graph.
+The first matrix gives $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ for all $x$, so it is positive semidefinite and copositive. The second gives $x_1^2 - 6x_1x_2 + x_2^2$, which is $-4$ at $x = (1, 1)$, so it is not copositive. For Piyavskii's algorithm, $f(0) = f(1) = \frac12$, and the sawtooth after two evaluations is $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. By @eq:ncvx-sawtooth-min its least point is $x = \frac12$, with $\ell_2 = \frac12 - 1 = -\frac12$. The third point is $\frac12$, where $f = 0$. Now both gaps have the least value $\frac14 - \frac12 = -\frac14$ by @eq:ncvx-sawtooth-min, and the gap $0 - (-\frac14)$ is above $\varepsilon$ for any small $\varepsilon$. The method goes on, although it has found the minimizer: with $L = 2$, twice the slope of $f$, the cones lie below the graph.
 :::
 
 ::: answer chk:ncvx-benign

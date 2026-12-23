@@ -1,7 +1,7 @@
 ---
 title: "Bốn biến đổi, một khuôn mẫu"
 source: content/N8-fourier-analysis/10-pontryagin-duality/01-pont-examples.md
-source_hash: "4f98641e"
+source_hash: "01882add"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Mỗi biến đổi lấy tích phân của $f$ nhân với liên hợp của m�
 | $\mathbb{Z}$ | $n$ | $e^{in\theta}$, $\theta$ trên đường tròn | $\sum_{n} f(n) e^{-in\theta}$ |
 | $\mathbb{Z}/N\mathbb{Z}$ | $j$ | $e^{2\pi i jk/N}$, $k \in \mathbb{Z}/N\mathbb{Z}$ | $\sum_{j} f(j) e^{-2\pi i jk/N}$ |
 
-Phép lấy tích phân hoặc tổng trong cột cuối không đổi khi ta thay hàm bằng một tịnh tiến của nó, tức là thay $f$ bằng $f(\cdot - h)$. Thừa số đứng trước là một lựa chọn. Với $\frac{1}{2\pi}$ cả đường tròn có độ đo $1$. Trong hàng cuối ta đếm các điểm, còn Chương 9 lấy trung bình.
+Trên mỗi nhóm, tích phân hoặc tổng của $f$ không đổi khi ta thay $f$ bằng một tịnh tiến $f(\cdot - h)$. Thừa số đứng trước là một lựa chọn. Với $\frac{1}{2\pi}$ cả đường tròn có độ đo $1$. Trong hàng cuối ta đếm các điểm, còn Chương 9 lấy trung bình.
 
 ::: example ex:pont-decay (Một hàm trên bốn nhóm)
 Lấy một hàm có đỉnh tại $0$.

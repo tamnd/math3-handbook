@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/05-cw-complexes-surfaces/solutions.md
-source_hash: "0bf5fbf5"
+source_hash: "51ce4dca"
 translator: agent
 reviewed_by: ""
 ---
@@ -147,7 +147,7 @@ Theo @prop:cw-sum-words, một tổng liên thông của các mặt trong danh s
 ::: solution exr:cw-dehn1907
 1. Các từ $x x H_g$ và $x x y y H_g$ mỗi từ có một lớp đỉnh, vì $x x$, $x x y y$ và $H_g$ có một lớp. Vậy $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ và $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$. Cả hai từ đều không định hướng được. Theo @thm:cw-classification chúng là $N_{2g+1}$ và $N_{2g+2}$. Vậy một $h$ lẻ cần dạng thứ nhất với $g = (h - 1)/2$, và một $h$ chẵn cần dạng thứ hai với $g = (h - 2)/2$. Không dạng nào khác cho $N_h$, vì các dạng khác nhau về $\chi$.
 2. Mỗi từ có một đỉnh, nên mọi chữ cái đều là phần tử sinh. Các nhóm là $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ và $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. Trong abel hóa, các hoán tử biến mất, và các quan hệ trở thành $2x = 0$ và $2(x + y) = 0$. Với cơ sở $x + y$, $y$, $c_i$, $d_i$, các abel hóa là $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ và $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, như @prop:cw-surface-groups khẳng định.
-3. Theo @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. Theo @lem:cw-twisted, $X_{x x y y} \cong K$, như sau @fig:cw-normal-form. Vậy mặt đó là $K \# M_g$.
+3. Theo @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. Theo @lem:cw-twisted, $X_{x x y y} \cong K$, như trong đoạn trước @fig:cw-normal-form. Vậy mặt đó là $K \# M_g$.
 :::
 
 ::: solution exr:cw-brahana1921
