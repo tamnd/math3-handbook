@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.45pt" height="224.63pt" viewBox="0 0 209.45 224.63">
 <!-- figure t3-anls-farey from figs/T3/t3-anls-farey.py, function circle; fig:anls-farey -->
-<metadata id="m3-figure">{"name": "t3-anls-farey", "source": "figs/T3/t3-anls-farey.py", "function": "circle", "labels": ["fig:anls-farey"], "sha256": "14987453354d1414dea6a7ef55d448fbabededf21e0aa0aaefcd1addcaba865c"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-farey", "source": "figs/T3/t3-anls-farey.py", "function": "circle", "labels": ["fig:anls-farey"], "sha256": "14987453354d1414dea6a7ef55d448fbabededf21e0aa0aaefcd1addcaba865c", "alt": "A circle with 32 dots of different sizes. The largest dots are at 0, on the right, and at one half, on the left. There are wide gaps on both sides of 0. The least distance is marked at two places with a thick arc: between one tenth and one ninth, and between eight ninths and nine tenths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

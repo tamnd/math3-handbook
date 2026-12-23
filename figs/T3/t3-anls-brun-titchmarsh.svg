@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.97pt" height="186.77pt" viewBox="0 0 318.97 186.77">
 <!-- figure t3-anls-brun-titchmarsh from figs/T3/t3-anls-brun-titchmarsh.py, function intervals; fig:anls-brun-titchmarsh -->
-<metadata id="m3-figure">{"name": "t3-anls-brun-titchmarsh", "source": "figs/T3/t3-anls-brun-titchmarsh.py", "function": "intervals", "labels": ["fig:anls-brun-titchmarsh"], "sha256": "bb5839b9eaba68f66a408bec1235dddcb905112cab3c5577908da796e9e66b61"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-brun-titchmarsh", "source": "figs/T3/t3-anls-brun-titchmarsh.py", "function": "intervals", "labels": ["fig:anls-brun-titchmarsh"], "sha256": "bb5839b9eaba68f66a408bec1235dddcb905112cab3c5577908da796e9e66b61", "alt": "Three curves that rise from near 0, for lengths up to 2000. The solid curve 2y/log y is the highest and ends at 526. The dotted curve, the number of primes up to y, ends at 303. The dashed curve, the largest number of primes in an interval near one million, is the lowest and ends at 166."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.44pt" height="190.42pt" viewBox="0 0 321.44 190.42">
 <!-- figure t3-anls-constant from figs/T3/t3-anls-constant.py, function constant; fig:anls-constant -->
-<metadata id="m3-figure">{"name": "t3-anls-constant", "source": "figs/T3/t3-anls-constant.py", "function": "constant", "labels": ["fig:anls-constant"], "sha256": "3abb4d06545bc16b598a9d08b4a058e53d8bb8e3bcb29caf33f0050672600c86"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-constant", "source": "figs/T3/t3-anls-constant.py", "function": "constant", "labels": ["fig:anls-constant"], "sha256": "3abb4d06545bc16b598a9d08b4a058e53d8bb8e3bcb29caf33f0050672600c86", "alt": "Four rising curves for N from 1 to 200. The solid curve of the best constant starts at 32 and ends at 229. Two parallel lines, dashed and dotted, lie above it, from 90 to 289 and from 101 to 300. The fourth line, with dashes and dots, is steeper and leaves the picture at the height 400 near N = 99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

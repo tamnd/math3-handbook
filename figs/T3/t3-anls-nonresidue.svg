@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.24pt" height="186.81pt" viewBox="0 0 300.24 186.81">
 <!-- figure t3-anls-nonresidue from figs/T3/t3-anls-nonresidue.py, function shares; fig:anls-nonresidue -->
-<metadata id="m3-figure">{"name": "t3-anls-nonresidue", "source": "figs/T3/t3-anls-nonresidue.py", "function": "shares", "labels": ["fig:anls-nonresidue"], "sha256": "827a6ab226373b81496b7ed3f2137e0e932681b02ffbfc591bfbe53a72d6d6f8"}</metadata>
+<metadata id="m3-figure">{"name": "t3-anls-nonresidue", "source": "figs/T3/t3-anls-nonresidue.py", "function": "shares", "labels": ["fig:anls-nonresidue"], "sha256": "827a6ab226373b81496b7ed3f2137e0e932681b02ffbfc591bfbe53a72d6d6f8", "alt": "A plot with a logarithmic vertical scale and the eleven primes from 2 to 31 at equal steps on the horizontal axis. Rings at one half, one quarter and so on lie on a falling dashed line. Filled dots lie on the rings for the first six primes. Then they fall below the line, to about one fifth of the ring at 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
