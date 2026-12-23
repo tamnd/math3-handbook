@@ -11,8 +11,8 @@ reviewed_by: ""
 Một *đa giác lồi* trong $M_k^2$ là một giao của hữu hạn nửa mặt phẳng, compact và có điểm trong. Với $k > 0$, nó còn phải nằm trong một nửa mặt cầu mở. Một khối đa diện lồi trong $M_k^3$ được định nghĩa theo cùng cách đó.
 
 ::: theorem thm:scc-gluing (Dán)
-1. Lấy hữu hạn đa giác lồi trong $M_k^2$. Ghép các cạnh của chúng thành các cặp gồm hai cạnh khác nhau, có thể thuộc cùng một đa giác, và dán hai cạnh của mỗi cặp bằng một phép đẳng cự. Cho các góc trong mỗi lớp gồm các đỉnh được dán có tổng $2\pi$. Khi đó kết quả $X$ là một mặt đóng với một mêtric có độ cong hằng $k$. Trên mỗi đa giác, nó là mêtric đã cho. $X$ có thể có nhiều thành phần.
-2. Lấy hữu hạn khối đa diện lồi trong $M_k^3$. Ghép các mặt của chúng thành các cặp gồm hai mặt khác nhau. Dán mặt $F$ của $P$ với mặt đi cặp $F'$ của $P'$ bằng một phép đẳng cự của $M_k^3$ bảo toàn định hướng. Nó biến $F$ thành $F'$, và biến $P$ sang phía của $F'$ không chứa $P'$. Cho các góc nhị diện trong mỗi lớp gồm các cạnh được dán có tổng $2\pi$. Khi đó $X$ là một đa tạp đóng có định hướng có số chiều $3$ với một mêtric có độ cong hằng $k$. Trên mỗi khối đa diện, nó là mêtric đã cho.
+1. Lấy hữu hạn đa giác lồi trong $M_k^2$. Ghép các cạnh của chúng thành các cặp gồm hai cạnh khác nhau, có thể thuộc cùng một đa giác, và dán hai cạnh của mỗi cặp bằng một phép đẳng cự. Cho các góc trong mỗi lớp gồm các đỉnh được dán có tổng $2\pi$. Khi đó kết quả $X$ là một mặt đóng với một mêtric có độ cong hằng $k$. Trên mỗi đa giác, nó là mêtric đã cho. Mặt $X$ có thể có nhiều thành phần.
+2. Lấy hữu hạn khối đa diện lồi trong $M_k^3$. Ghép các mặt của chúng thành các cặp gồm hai mặt khác nhau. Dán mặt $F$ của $P$ với mặt đi cặp $F'$ của $P'$ bằng một phép đẳng cự của $M_k^3$ bảo toàn định hướng. Nó biến $F$ thành $F'$, và biến $P$ sang phía của $F'$ không chứa $P'$. Cho các góc nhị diện trong mỗi lớp gồm các cạnh được dán có tổng $2\pi$. Khi đó $X$ là một đa tạp đóng, có định hướng, có số chiều $3$, với một mêtric có độ cong hằng $k$. Trên mỗi khối đa diện, nó là mêtric đã cho.
 
 Mỗi thành phần của $X$ là đầy đủ, nên nó là một thương của $M_k^2$ hoặc $M_k^3$.
 :::

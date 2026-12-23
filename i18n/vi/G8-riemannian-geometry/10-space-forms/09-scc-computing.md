@@ -28,7 +28,7 @@ func Pairing(k int) Mat {
 }
 ```
 
-Cho $F \colon \mathbb{H}^2 \to X$ là phủ của mặt $X$ trong @ex:scc-octagon bằng ánh xạ dán trên $P$, và gọi $\Gamma$ là nhóm biến đổi phủ của nó. Gần cạnh $s_{k+4}$, các ánh xạ $F \circ a_k$ và $F$ trùng nhau. Vậy $F \circ a_k = F$ theo @thm:rgeo-isometry-rigidity, và $a_k \in \Gamma$. Các ảnh $\gamma P$ lấp đầy $\mathbb{H}^2$, và các ảnh kề với $\gamma P$ là các $\gamma a_kP$. Một đường đi từ $o$ đến $\gamma o$ tránh các đỉnh thì đi qua hữu hạn cạnh, nên $\gamma$ là một tích của các phép ghép cạnh. Quanh một đỉnh có tám ảnh gặp nhau. Điều này cho một hệ thức có dạng của từ trong @ex:scc-octagon:
+Cho $F \colon \mathbb{H}^2 \to X$ là phủ của mặt $X$ trong @ex:scc-octagon, trùng với ánh xạ dán trên $P$, và gọi $\Gamma$ là nhóm biến đổi phủ của nó. Gần cạnh $s_{k+4}$, các ánh xạ $F \circ a_k$ và $F$ trùng nhau. Vậy $F \circ a_k = F$ theo @thm:rgeo-isometry-rigidity, và $a_k \in \Gamma$. Các ảnh $\gamma P$ lấp đầy $\mathbb{H}^2$, và các ảnh kề với $\gamma P$ là các $\gamma a_kP$. Một đường đi từ $o$ đến $\gamma o$ tránh các đỉnh thì đi qua hữu hạn cạnh, nên $\gamma$ là một tích của các phép ghép cạnh. Quanh một đỉnh có tám ảnh gặp nhau. Điều này cho một hệ thức có dạng của từ trong @ex:scc-octagon:
 $$ a_0\,a_1^{-1}\,a_2\,a_3^{-1}\,a_0^{-1}\,a_1\,a_2^{-1}\,a_3 = 1 . $$ {#eq:scc-relation}
 
 Theo @prop:chad-axis, mỗi $\gamma \ne 1$ trong $\Gamma$ có một trục. Các $a_k$ bảo toàn định hướng, nên $\gamma$ là một phép tịnh tiến dọc theo trục một độ dài $\ell$. Trục cho một đường trắc địa đóng có độ dài $\ell$ trong $X$, và mọi đường trắc địa đóng đều xuất hiện theo cách này. Trong một cơ sở có trục nằm trong một mặt phẳng tọa độ, ma trận của $\gamma$ là một phép tịnh tiến như ở trên, nên vết của nó là $1 + 2\cosh\ell$.
@@ -41,7 +41,7 @@ Theo @prop:chad-axis, mỗi $\gamma \ne 1$ trong $\Gamma$ có một trục. Các
 5. trả về các giá trị khác nhau $\ell$ theo thứ tự tăng dần
 :::
 
-Các ma trận thỏa mãn @eq:scc-relation với sai số không quá $10^{-10}$ trong mỗi phần tử. Nhưng một từ có ít chữ cái có thể cho một đường trắc địa dài. Vậy một danh sách từ hữu hạn từ không chứng minh được rằng một độ dài vắng mặt. Với nhóm này, số học giúp ta.
+Các ma trận thỏa mãn @eq:scc-relation với sai số không quá $10^{-10}$ trong mỗi phần tử. Nhưng một từ có ít chữ cái có thể cho một đường trắc địa dài. Vậy một danh sách chỉ dựa trên hữu hạn từ không chứng minh được rằng một độ dài nào đó vắng mặt. Với nhóm này, số học giúp ta.
 
 ::: proposition prop:scc-octagon-lengths (Các độ dài có thể có)
 Với mỗi $\gamma \ne 1$ trong $\Gamma$, có các số nguyên $m, n \ge 1$ với

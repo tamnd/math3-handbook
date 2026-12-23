@@ -68,7 +68,7 @@ Chứng minh rằng $H_1$ của đa tạp Hantzsche-Wendt là $(\mathbb{Z}/4)^2$
 :::
 
 ::: exercise exr:scc-opposite {level=3}
-Dán các cạnh đối diện của một đa giác đều có $N$ cạnh bằng các phép tịnh tiến, trong một hình học mà điều kiện của @thm:scc-gluing thỏa mãn.
+Dán các cạnh đối diện của một đa giác đều có $N$ cạnh bằng các phép tịnh tiến, trong một hình học mà ở đó điều kiện của @thm:scc-gluing được thỏa mãn.
 
 1. Cho $N = 4g$ với $g \ge 2$. Chứng minh rằng mọi đỉnh nằm trong một lớp. Tìm góc, bán kính ngoại tiếp và giống.
 2. Cho $N = 4g + 2$ với $g \ge 1$. Chứng minh rằng có hai lớp đỉnh. Tìm góc và giống. Điều gì xảy ra với $g = 1$?
@@ -79,7 +79,7 @@ Dán các cạnh đối diện của một đa giác đều có $N$ cạnh bằn
 :::
 
 ::: exercise exr:scc-buser {level=4 source=buser1985}
-Đưa ra một chứng minh thứ hai cho Bước 3 của @thm:scc-bieberbach, không dùng Bước 1. Giả sử $\Gamma$ có các phần tử với $0 < |A - 1| \le \frac12$, và lấy một $g$ như vậy có $|a|$ nhỏ nhất. Gọi $E$ là không gian các vectơ $x$ với $|(A - 1)x| = |A - 1|\,|x|$. Xét các $h \in \Gamma$ có $|B - 1|$ nhỏ và có $b$ gần $E$ hơn gần $E^\perp$. Lấy một $b \ne 0$ ngắn nhất, và xét $[g, h]$. Sau đó so sánh chứng minh của bạn với chứng minh hình học trong bài báo.
+Đưa ra một chứng minh thứ hai cho Bước 3 của @thm:scc-bieberbach, không dùng Bước 1. Giả sử $\Gamma$ có các phần tử với $0 < |A - 1| \le \frac12$, và lấy một $g$ như vậy có $|a|$ nhỏ nhất. Gọi $E$ là không gian các vectơ $x$ với $|(A - 1)x| = |A - 1|\,|x|$. Xét các $h \in \Gamma$ có $|B - 1|$ nhỏ và có $b$ gần $E$ hơn là gần $E^\perp$. Lấy một $b \ne 0$ ngắn nhất, và xét $[g, h]$. Sau đó so sánh chứng minh của bạn với chứng minh hình học trong bài báo.
 :::
 
 ::: exercise exr:scc-wolf {level=4 source=wolf2011}
