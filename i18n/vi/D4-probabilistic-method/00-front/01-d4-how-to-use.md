@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/D4-probabilistic-method/00-front/01-d4-how-to-use.md
-source_hash: "2b4b4061"
+source_hash: "993cfe12"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,6 +95,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Phần lõi, cho mọi bạn đọc: Chương 1 đến 4.
 - Lộ trình tới cột mốc: Chương 1, 3 và 4, Mục 8.1 và 8.2, và Chương 12.
 - Lộ trình tới đồ thị ngẫu nhiên (D18): Chương 1 đến 4, 7, 8 và 9.
-- Lộ trình tới tổ hợp cực trị (D7): Chương 1, 2, 5 và 6, và Mục 12.6 và 12.7.
+- Lộ trình tới tổ hợp cực trị (D7): Chương 1, 2, 3, 4, 6, 7 và 12, và Mục 8.1 và 8.2.
 - Lộ trình tới thuật toán (D14 và D15): Chương 1, 5, 10 và 11.
 - Một khóa học một học kỳ: Chương 1 đến 5, 7, 8 và 9.
