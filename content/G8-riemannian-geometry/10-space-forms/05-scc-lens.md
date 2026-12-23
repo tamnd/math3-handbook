@@ -12,7 +12,7 @@ of $O(4)$ generates a cyclic group of order $p$. This is the action @eq:covr-len
 (a) A cell of $L(5, 2)$: the points of $S^3$ with $|\arg z_1| \le \frac{\pi}{5}$, in stereographic projection from $(-1, 0)$. Its two caps are half great spheres. They meet in the circle $z_1 = 0$ at the angle $\frac{2\pi}{5}$. (b) The upper cap and (c) the lower cap, both seen from above. The map $T_2$ takes the lower cap to the upper one after a turn by $\frac{2}{5}$ of the full turn, so sectors with equal numbers are glued.
 :::
 
-$T_q$ adds $\frac{2\pi}{p}$ to $\arg z_1$, so the $p$ images of the cell $|\arg z_1| \le \frac{\pi}{p}$ fill $S^3$ without a common inner point. The form of the cell gave the name.
+$T_q$ adds $\frac{2\pi}{p}$ to $\arg z_1$, so the $p$ images of the cell $|\arg z_1| \le \frac{\pi}{p}$ fill $S^3$ without a common inner point.
 
 ::: proposition prop:scc-lens-isometry (Isometric lens spaces)
 Let $q$ and $q'$ be prime to $p$. Then $L(p, q)$ and $L(p, q')$ are isometric if and only if $q' \equiv \pm q$ or $qq' \equiv \pm 1$ modulo $p$.
@@ -61,7 +61,7 @@ The face of $P$ in the direction $-\mathbf{n}$ is $P \cap g_{\mathbf{n}}^{-1}P$.
 Let $\mathbf{n}$ and $\mathbf{n}'$ be neighbours, so $\mathbf{n} \cdot \mathbf{n}' = \frac{1}{\sqrt{5}}$. The dot products of $1$, $g_{\mathbf{n}}$ and $g_{\mathbf{n}'}$ are all $\cos 36°$, since $\cos^2 36° + \frac{1}{\sqrt{5}}\sin^2 36° = \cos 36°$. So the three cells at the common edge are placed symmetrically, and each has the angle $120°$.
 :::
 
-Threlfall and Seifert found this cell of the group [@seifertthrelfall1931], and Weber and Seifert compared the ways to glue a dodecahedron [@weberseifert1933].
+Threlfall and Seifert found this cell of the group [@seifertthrelfall1931], and Weber and Seifert glued dodecahedra with the turns $\frac{1}{10}$ and $\frac{3}{10}$ [@weberseifert1933].
 
 ::: check chk:scc-lens
 1. Is $L(8, 3)$ isometric to $L(8, 5)$? Is it isometric to $L(8, 1)$?

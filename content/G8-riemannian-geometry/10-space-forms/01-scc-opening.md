@@ -4,7 +4,7 @@ title: The same at each point
 
 By @thm:jac-local-isometry a manifold of constant curvature $1$, $0$ or $-1$ looks near each point like $S^n$, $\mathbb{R}^n$ or $\mathbb{H}^n$. A small creature with a ruler cannot find out where it is. In the large the manifolds differ. $S^2$ and $\mathbb{R}P^2$ have $K = 1$. The plane, the cylinder, the flat torus and the Klein bottle have $K = 0$.
 
-The dodecahedron gives examples in dimension $3$. If you look at a face from the front, the opposite face behind it is turned by $36°$. So a gluing of opposite faces needs a turn by an odd multiple of $36°$, that is, by $\frac{1}{10}$, $\frac{3}{10}$ or $\frac{5}{10}$ of a full turn, to the left or to the right. The $30$ edges then fall into classes: two edges are in one class if the gluing puts one on the other. For a manifold the angles of a class must have the sum $360°$. The function `Dodecahedron` in `examples/G8/spaceforms` counts the classes.
+The dodecahedron gives examples in dimension $3$. If you look at a face from the front, the opposite face behind it is turned by $36°$. So a gluing of opposite faces needs a turn by an odd multiple of $36°$, that is, by $\frac{1}{10}$, $\frac{3}{10}$ or $\frac{5}{10}$ of a full turn, to the left or to the right. The $30$ edges then fall into classes: two edges are in one class if a chain of gluings takes one to the other. For a manifold the angles of a class must have the sum $360°$. The function `Dodecahedron` in `examples/G8/spaceforms` counts the classes.
 
 | Turn | Classes of edges | Classes of vertices | Angle that is needed | Geometry |
 | --- | --- | --- | --- | --- |

@@ -24,10 +24,10 @@ func Pairing(k int) Mat {
 }
 ```
 
-Let $\Gamma$ be the deck group of the surface $X$ of @ex:scc-octagon. The images $\gamma P$ fill $\mathbb{H}^2$, and the neighbours of $\gamma P$ are the $\gamma a_kP$. A path from $o$ to $\gamma o$ that avoids the vertices crosses finitely many sides, so $\gamma$ is a product of side pairings. Around a vertex eight images meet. This gives the relation of @prop:cw-surface-groups:
+Let $F \colon \mathbb{H}^2 \to X$ be the covering of the surface $X$ of @ex:scc-octagon that is the gluing map on $P$, and let $\Gamma$ be its deck group. Near the side $s_{k+4}$ the maps $F \circ a_k$ and $F$ agree. So $F \circ a_k = F$ by @thm:rgeo-isometry-rigidity, and $a_k \in \Gamma$. The images $\gamma P$ fill $\mathbb{H}^2$, and the neighbours of $\gamma P$ are the $\gamma a_kP$. A path from $o$ to $\gamma o$ that avoids the vertices crosses finitely many sides, so $\gamma$ is a product of side pairings. Around a vertex eight images meet. This gives a relation of the form of the word in @ex:scc-octagon:
 $$ a_0\,a_1^{-1}\,a_2\,a_3^{-1}\,a_0^{-1}\,a_1\,a_2^{-1}\,a_3 = 1 . $$ {#eq:scc-relation}
 
-By @prop:chad-axis each $\gamma \ne 1$ in $\Gamma$ is a translation along an axis by a length $\ell$. The axis gives a closed geodesic of the length $\ell$ in $X$, and all closed geodesics arise in this way. In a basis with the axis in a coordinate plane the matrix of $\gamma$ is a translation as above, so its trace is $1 + 2\cosh\ell$.
+By @prop:chad-axis each $\gamma \ne 1$ in $\Gamma$ has an axis. The $a_k$ keep the orientation, so $\gamma$ is a translation along the axis by a length $\ell$. The axis gives a closed geodesic of the length $\ell$ in $X$, and all closed geodesics arise in this way. In a basis with the axis in a coordinate plane the matrix of $\gamma$ is a translation as above, so its trace is $1 + 2\cosh\ell$.
 
 ::: algorithm alg:scc-octagon (Short closed geodesics of the octagon surface)
 1. input: a number $w$ of letters
@@ -57,7 +57,7 @@ $$ |\sigma(\alpha)|^2 + (2\sqrt{2} - 2)\,|\sigma(\beta_0)|^2 = 1 . $$
 So $|m - n\sqrt{2}| = |\operatorname{Re}\sigma(\alpha)| \le 1$. Since $m + n\sqrt{2} = \cosh\frac{\ell}{2} > 1$, the sum and the difference of the two numbers are positive, so $m, n \ge 1$. The least value is $1 + \sqrt{2}$, and the $a_k$ have it.
 :::
 
-The first pairs that satisfy @eq:scc-lengths are, in the order of the length, the following. The program finds each of them with a word of the given number of letters. So the table is complete.
+The first pairs that satisfy @eq:scc-lengths are, in the order of the length, the following. The program finds each of them with a word of the given number of letters. It computes with $\alpha$ and $\beta/\sqrt{u}$ in integers, not with the matrices. So the table is complete.
 
 | $(m, n)$ | $(1, 1)$ | $(3, 2)$ | $(5, 3)$ | $(5, 4)$ | $(7, 5)$ | $(9, 6)$ |
 | --- | --- | --- | --- | --- | --- | --- |
