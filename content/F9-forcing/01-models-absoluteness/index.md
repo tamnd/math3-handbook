@@ -2,7 +2,7 @@
 title: Models of ZFC and absoluteness
 ---
 
-The stage $V_4$ of the cumulative hierarchy has 16 elements. If these 16 sets were the whole world, which axioms of set theory would be true? @fig:absm-opening shows an answer for one axiom. The sets $a$ and $b$ are in $V_4$, and no element of $V_4$ contains both.
+The stage $V_4$ of the cumulative hierarchy has 16 elements. If these 16 sets were the whole world, which axioms of set theory would be true? @fig:absm-opening shows an answer for one axiom. The sets $a$ and $b$ are in $V_4$, and no element of $V_4$ contains both of them.
 
 ::: figure fig:absm-opening {fig=f9-absm-opening width=0.95}
 The stages $V_0$ to $V_4$ as rows of dots. Each row contains the row below it, and the new sets of a stage are filled. The rings mark the two elements $a = V_3$ and $b = \{V_2\}$ of $V_4$. The pair $\{a, b\}$ is the hollow square above. It has the rank 4, so it lies outside $V_4$.

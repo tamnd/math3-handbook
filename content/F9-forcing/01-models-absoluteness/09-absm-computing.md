@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-A program can find out what 16 sets know. This section gives the sets numbers, evaluates formulas in them, and tests each axiom.
+A program can find out what 16 sets know. We give the sets numbers, evaluate formulas in them, and test each axiom.
 
 ## Sets as numbers
 
@@ -30,7 +30,7 @@ return ts
 ::: example ex:absm-transitive-subsets (Counting transitive sets)
 The transitive subsets of $V_1$, $V_2$, $V_3$ and $V_4$ are 2, 3, 6 and 4131 in number, with the empty set counted. For $V_3 = \{0, 1, \{1\}, 2\}$ we use the arrows $0 \to 1$, $1 \to \{1\}$, $0 \to 2$ and $1 \to 2$. The transitive subsets are
 $$ \emptyset, \quad \{0\}, \quad \{0, 1\}, \quad \{0, 1, \{1\}\}, \quad \{0, 1, 2\}, \quad V_3 . $$
-Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$ only 4131 are transitive, about one in sixteen.
+Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$, about one in sixteen is transitive.
 :::
 
 ## An evaluator for formulas

@@ -2,7 +2,7 @@
 title: Countable transitive models
 ---
 
-Forcing starts from a set $M$ that is countable, transitive and a model of the axioms that we need. This section shows where such sets come from. From here on we work in ZFC again.
+Forcing starts from a set $M$ that is countable, transitive and a model of the axioms that we need. This section builds such sets. From here on we work in ZFC again.
 
 ## Which axiom is hard?
 
@@ -81,7 +81,7 @@ Then $d \ne g(n)$ for each $n$, since $n$ is in exactly one of the two sets. So 
 The same set $P = \mathcal{P}(\omega) \cap M$ from inside and from outside. Left: the person in $M$ sees that each list $h$ in $M$ misses an element of $P$. Right: in $\mathbf{V}$ the bijection $g$, with dashed arrows, reaches all of $P$. The bijection $g$ and the diagonal set $d$ are outside the frame of $M$.
 :::
 
-@fig:absm-two-views shows the two views. This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we build a new set $d$ with more care. An arbitrary set outside $M$ can destroy the axioms when we add it to $M$: it can code a bijection from $\omega$ onto the ordinals of $M$.
+@fig:absm-two-views shows the two views. This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we choose a new set $d$ with more care, since an arbitrary one can destroy the axioms: it can code a bijection from $\omega$ onto the ordinals of $M$.
 
 ## The ordinals of a model
 

@@ -2,7 +2,7 @@
 title: The axioms in a transitive class
 ---
 
-For a transitive class each axiom becomes a question about which sets are in the class. This section gives the list of questions, and it answers them for one important family of sets, the sets $H(\kappa)$.
+For a transitive class each axiom becomes a question about which sets are in the class. This section gives the list of questions, and it answers them for the sets $H(\kappa)$.
 
 ## What transitivity gives
 

@@ -6,7 +6,7 @@ We now use the method of Section 1.2 to show that the axiom of foundation cannot
 
 ## Sets outside the stages
 
-Without foundation there can be a set $x$ with $x = \{x\}$. Its only element is $x$ itself. We look for its rank: $\operatorname{rank}(x)$ is the least ordinal larger than the rank of each element, so it would be larger than $\operatorname{rank}(x)$. So $x$ has no rank, and it is in no stage $V_\alpha$. The axioms do not say that such an $x$ exists, and they do not refute it. A guided proof of this is @exr:absm-quine-atom.
+Without foundation there can be a set $x$ with $x = \{x\}$. Its only element is $x$ itself. We look for its rank: $\operatorname{rank}(x)$ is the least ordinal larger than the rank of each element, so it would be larger than $\operatorname{rank}(x)$. So $x$ has no rank, and it is in no stage $V_\alpha$. The axioms do not refute that such an $x$ exists. A guided proof is @exr:absm-quine-atom.
 
 The stages $V_\alpha$ are defined by recursion on the ordinals (@def:cum-stage). An ordinal is defined in F3 as a transitive set that is well-ordered by $\in$. So the theory of the ordinals, recursion on them and the stages need no foundation. The same holds for the facts on the stages and the rank in @prop:cum-stage-transitive and @prop:cum-rank-properties, for sets that are in some stage.
 

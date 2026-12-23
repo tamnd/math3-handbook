@@ -10,7 +10,7 @@ Recall the stages: $V_0 = \emptyset$ and $V_{n+1} = \mathcal{P}(V_n)$ (@def:cum-
 $$ 0 = \emptyset, \quad 1 = \{0\}, \quad \{1\}, \quad 2 = \{0, 1\} , $$
 and the elements of $V_4$ are the 16 subsets of $V_3$, the dots of @fig:absm-opening.
 
-*Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal. A person in $V_4$ can tell the 16 sets apart by looking at their elements.
+*Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal.
 
 *Foundation is true in $V_4$.* Each nonempty set among the 16 has an element that is disjoint from it.
 
@@ -28,7 +28,7 @@ So pairing is true in $\mathbf{V}$ and false in $V_4$. The sentence is the same,
 
 The 16 sets are too few for mathematics. Now take a set $M$ that is countable and transitive, and in which many axioms of ZFC are true. Section 1.7 proves that for each finite list of the axioms such a set exists. A person who lives in $M$ does algebra and analysis there, and proves the theorem of Cantor: the real line is not countable.
 
-But $M$ is countable. So it contains only countably many real numbers, and from outside we can write them in one list $r_0, r_1, r_2, \dots$ The person in $M$ claims that no such list exists. Both of us are right. The words "there is no list" mean for the person that no list is an element of $M$. And our list is not in $M$.
+But $M$ is countable. So from outside we can write its real numbers in one list $r_0, r_1, r_2, \dots$ The person in $M$ claims that no such list exists. Both of us are right. The person means that no list is an element of $M$. And our list is not in $M$.
 
 What else does $M$ not know? At least one real number is missing in $M$, since we can apply Cantor's diagonal to our list. The set that $M$ calls "the set of all subsets of $\omega$" is not the true one, and the ordinal that $M$ calls $\omega_1$ is countable. But $M$ is not wrong about everything. It has the correct number $\omega$, the correct sum of two ordinals, and the correct answer to the question if a given relation is a well-order.
 

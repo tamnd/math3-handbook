@@ -2,7 +2,7 @@
 title: Recursion is absolute
 ---
 
-Many notions of set theory are defined by recursion: the rank, the sum of two ordinals, truth in a structure. The rank of $x$ is defined from the ranks of the elements of $x$. Let $M$ be transitive and $x \in M$. The computation of $\operatorname{rank}(x)$ goes down to the elements of $x$, to their elements, and so on, and it stays in $M$. If $M$ can also write down the whole computation as one set, then $M$ finds the correct value. For $x = \{\{1\}, 2\}$, this set is the function
+The rank of $x$ is defined from the ranks of the elements of $x$. Let $M$ be transitive and $x \in M$. The computation of $\operatorname{rank}(x)$ goes down to the elements of $x$, to their elements, and so on, and it stays in $M$. If $M$ can also write down the whole computation as one set, then $M$ finds the correct value. For $x = \{\{1\}, 2\}$, this set is the function
 $$ \{(0, 0), \ (1, 1), \ (\{1\}, 2), \ (2, 2)\} $$
 on $\operatorname{TC}(x)$, and $\operatorname{rank}(x) = \max(2, 2) + 1 = 3$.
 

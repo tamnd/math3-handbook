@@ -2,7 +2,7 @@
 title: Countable elementary submodels
 ---
 
-In the last section a countable submodel was a step on the way to a transitive model. It is also a tool of its own, for statements about sets of size $\aleph_1$.
+A countable submodel is also a tool of its own, for statements about sets of size $\aleph_1$.
 
 We take $H(\theta)$ in place of a stage $V_\beta$, for a regular uncountable $\theta$. By @thm:absm-h-kappa it is a model of ZFC without the power set axiom, for all axioms at the same time.
 
