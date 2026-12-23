@@ -1,0 +1,5 @@
+title: "The mean and pointwise ergodic theorems"
+budget: 29
+concepts: [invariant-sigma-algebra, mean-ergodic-theorem, dynamical-coboundary, maximal-ergodic-theorem, pointwise-ergodic-theorem, normal-number, subadditive-sequence, subadditive-ergodic-theorem, top-lyapunov-exponent]
+figures: [n16-bkh-opening, n16-bkh-mean, n16-bkh-khinchin, n16-bkh-maximal, n16-bkh-pointwise, n16-bkh-two-parts, n16-bkh-logistic, n16-bkh-kingman, n16-bkh-speed]
+sources: [einsiedler2011, walters1982, petersen1983, krengel1985, birkhoff1931, vonneumann1932a, hopf1937, hopf1954, garsia1965, khinchin1934, borel1909, kingman1968, furstenbergkesten1960, steele1989, krengel1978, wienerwintner1941, bourgain1989, viswanath2000, moore2015, mathlib2026]

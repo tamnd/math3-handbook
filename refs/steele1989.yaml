@@ -1,0 +1,12 @@
+key: steele1989
+type: article
+authors: [J. Michael Steele]
+title: 'Kingman''s subadditive ergodic theorem'
+journal: Annales de l'Institut Henri Poincaré, Probabilités et Statistiques
+volume: 25
+number: 1
+year: 1989
+pages: 93-98
+url: http://www.numdam.org/item?id=AIHPB_1989__25_1_93_0
+open: true
+note: A short proof of the subadditive ergodic theorem that cuts an orbit into blocks.

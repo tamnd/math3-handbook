@@ -1,0 +1,12 @@
+key: hopf1954
+type: article
+authors: [Eberhard Hopf]
+title: The general temporally discrete Markoff process
+journal: Journal of Rational Mechanics and Analysis
+volume: 3
+number: 1
+year: 1954
+pages: 13-45
+doi: 10.1512/iumj.1954.3.53002
+open: false
+note: Proves the maximal ergodic theorem for positive contractions of L^1.

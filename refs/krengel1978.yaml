@@ -1,0 +1,12 @@
+key: krengel1978
+type: article
+authors: [Ulrich Krengel]
+title: On the speed of convergence in the ergodic theorem
+journal: Monatshefte für Mathematik
+volume: 86
+number: 1
+year: 1978
+pages: 3-6
+doi: 10.1007/BF01300052
+open: false
+note: Shows that the ergodic theorem has no rate that holds for all continuous functions.

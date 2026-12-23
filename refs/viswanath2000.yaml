@@ -1,0 +1,12 @@
+key: viswanath2000
+type: article
+authors: [Divakar Viswanath]
+title: Random Fibonacci sequences and the number 1.13198824...
+journal: Mathematics of Computation
+volume: 69
+number: 231
+year: 2000
+pages: 1131-1155
+doi: 10.1090/S0025-5718-99-01145-X
+open: true
+note: Computes the growth rate of random Fibonacci sequences with a bound for the errors.

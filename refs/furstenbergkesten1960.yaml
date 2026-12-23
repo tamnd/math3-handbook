@@ -1,0 +1,12 @@
+key: furstenbergkesten1960
+type: article
+authors: [Harry Furstenberg, Harry Kesten]
+title: Products of random matrices
+journal: Annals of Mathematical Statistics
+volume: 31
+number: 2
+year: 1960
+pages: 457-469
+doi: 10.1214/aoms/1177705909
+open: true
+note: Proves that the norm of a product of random matrices has an exponential growth rate.

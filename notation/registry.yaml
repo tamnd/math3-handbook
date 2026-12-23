@@ -489,6 +489,8 @@ symbols:
         meaning: the Minkowski bound of $K$, as M_K
       - scope: N12
         meaning: multiplication by g on its maximal domain
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the largest of the sums S_0 f, ..., S_N f, as M_N'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -2869,6 +2871,8 @@ symbols:
         meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
       - scope: N16/02-recurrence
         meaning: the induced transformation of T on A, as T_A
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the map x -> bx mod 1 for an integer b >= 2, as T_b'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -5572,6 +5576,8 @@ symbols:
         meaning: the prime element 1 - zeta over p, where zeta is a primitive p-th root of unity
       - scope: N11/12-elliptic-systems
         meaning: the first constant of Lamé, the factor of the divergence in the stress
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the top Lyapunov exponent of a product of matrices along an orbit'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6441,6 +6447,9 @@ symbols:
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
     volume: G2
+    local:
+      - scope: N16
+        meaning: 'the sigma-algebra of the invariant sets of a system'
   # P2 Statistics, Chapter 11
   - latex: '\overline{Y}_{i\cdot}'
     meaning: the mean of the responses in group i
@@ -8647,6 +8656,8 @@ symbols:
         meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
       - scope: N11/04-l2-regularity
         meaning: the sector with the angle omega and the radius 1, as S_omega
+      - scope: N16
+        meaning: 'the sum of f over the first N points of the orbit of a point, as S_N f'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -13079,4 +13090,22 @@ symbols:
   - latex: '\widehat{T}'
     meaning: the map of the natural extension of a system with the map T
     concept: natural-extension
+    volume: N16
+  # N16 Ergodic Theory, Chapter 3
+  - latex: 'A_N f'
+    meaning: 'the average of f over the first N points of the orbit of a point'
+    concept: birkhoff-average
+    volume: N16
+  - latex: 'H^U'
+    meaning: 'the space of the vectors with Uf = f, for a contraction U of a Hilbert space'
+    concept: mean-ergodic-theorem
+    volume: N16
+  - latex: '\lVert . \rVert_{\mathbb{Z}}'
+    meaning: 'the distance of a real number to the nearest integer'
+    volume: N16
+  - latex: 'M^{(n)}(.)'
+    meaning: 'the product of n matrices along the orbit of a point, each new one from the left'
+    volume: N16
+  - latex: '\log^+ .'
+    meaning: 'the larger one of log t and 0'
     volume: N16

@@ -12116,3 +12116,93 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
+- id: invariant-sigma-algebra
+  term:
+    en: invariant σ-algebra
+    vi: σ-đại số bất biến
+  forms:
+    en: [invariant σ-algebras]
+    vi: [các σ-đại số bất biến]
+  home: N16/03-ergodic-theorems/01-bkh-opening
+  prerequisites: [measure-preserving-system, sigma-algebra]
+  mathlib: none
+- id: mean-ergodic-theorem
+  term:
+    en: mean ergodic theorem
+    vi: định lý ergodic trung bình
+  forms:
+    en: [mean ergodic theorems]
+    vi: [các định lý ergodic trung bình]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [birkhoff-average, koopman-operator]
+  mathlib: ContinuousLinearMap.tendsto_birkhoffAverage_orthogonalProjection
+- id: dynamical-coboundary
+  term:
+    en: coboundary of a system
+    vi: đối bờ của hệ
+  forms:
+    en: [coboundary, coboundaries]
+    vi: [đối bờ, các đối bờ]
+  home: N16/03-ergodic-theorems/02-bkh-mean
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: maximal-ergodic-theorem
+  term:
+    en: maximal ergodic theorem
+    vi: định lý ergodic cực đại
+  forms:
+    en: [maximal ergodic theorems]
+    vi: [các định lý ergodic cực đại]
+  home: N16/03-ergodic-theorems/04-bkh-maximal
+  prerequisites: [birkhoff-average]
+  mathlib: setIntegral_support_birkhoffMax_nonneg
+- id: pointwise-ergodic-theorem
+  term:
+    en: pointwise ergodic theorem
+    vi: định lý ergodic theo điểm
+  forms:
+    en: [Birkhoff's ergodic theorem, pointwise ergodic theorems]
+    vi: [định lý ergodic của Birkhoff]
+  home: N16/03-ergodic-theorems/05-bkh-pointwise
+  prerequisites: [birkhoff-average, invariant-sigma-algebra, maximal-ergodic-theorem]
+  mathlib: none
+- id: normal-number
+  term:
+    en: normal number
+    vi: số chuẩn tắc
+  forms:
+    en: [normal, normal numbers]
+    vi: [chuẩn tắc, các số chuẩn tắc]
+  home: N16/03-ergodic-theorems/06-bkh-ergodic
+  prerequisites: [pointwise-ergodic-theorem, ergodic-system]
+  mathlib: none
+- id: subadditive-sequence
+  term:
+    en: subadditive sequence
+    vi: dãy dưới cộng tính
+  forms:
+    en: [subadditive sequences]
+    vi: [các dãy dưới cộng tính]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: []
+  mathlib: Subadditive
+- id: subadditive-ergodic-theorem
+  term:
+    en: subadditive ergodic theorem
+    vi: định lý ergodic dưới cộng tính
+  forms:
+    en: [Kingman's subadditive ergodic theorem]
+    vi: [định lý ergodic dưới cộng tính của Kingman]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [subadditive-sequence, pointwise-ergodic-theorem]
+  mathlib: none
+- id: top-lyapunov-exponent
+  term:
+    en: top Lyapunov exponent
+    vi: số mũ Lyapunov lớn nhất
+  forms:
+    en: [top Lyapunov exponents]
+    vi: [các số mũ Lyapunov lớn nhất]
+  home: N16/03-ergodic-theorems/07-bkh-kingman
+  prerequisites: [lyapunov-exponent, subadditive-ergodic-theorem]
+  mathlib: none
