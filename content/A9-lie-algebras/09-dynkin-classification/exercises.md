@@ -78,7 +78,7 @@ Let $\Phi_l$ be the set of the $24$ long vectors in part 1 of @prop:dynk-excepti
 :::
 
 ::: exercise exr:dynk-e8 {level=3}
-In the space $E \subset \mathbb{R}^9$ of the vectors with coordinate sum $0$, let $h = \tfrac13(1, \dots, 1)$ and
+In $\mathbb{R}^9$, let $E$ be the space of the vectors with coordinate sum $0$, let $h = \tfrac13(1, \dots, 1)$ and
 $$ \Psi = \{\varepsilon_i - \varepsilon_j : i \neq j\} \cup \{\pm(h - \varepsilon_i - \varepsilon_j - \varepsilon_k) : i < j < k\} . $$
 
 1. Show that $\Psi$ has $240$ elements and is a root system. Describe it as the set of all vectors of length $\sqrt2$ in a set that is closed under sums.

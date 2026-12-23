@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A8-representations-of-finite-groups/04-character-tables/summary.md
-source_hash: "0d1a69df"
+source_hash: "9d6cf253"
 translator: agent
 reviewed_by: ""
 ---

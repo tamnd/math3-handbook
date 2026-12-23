@@ -1,7 +1,7 @@
 ---
 title: Định thức
 source: content/A1-linear-algebra/07-determinants/index.md
-source_hash: "d7fde061"
+source_hash: "e31ce754"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một ma trận biến đổi mặt phẳng. Nó đưa hình vuông đơn vị thành một hình bình hành, và đưa mọi ô vuông khác của lưới thành một bản sao của hình bình hành đó. Vì vậy ánh xạ nhân mọi diện tích với cùng một số, đó là diện tích ảnh của hình vuông đơn vị. Với ma trận $\begin{bmatrix} 3 & 1 \\ 1 & 2 \end{bmatrix}$ trong @fig:determinants-opening, số này là $3 \cdot 2 - 1 \cdot 1 = 5$. Số này còn có dấu. Nó âm khi ánh xạ lật mặt phẳng lại, như một tấm gương. Số có dấu này là định thức của ma trận.
 
 ::: figure fig:determinants-opening {fig=a1-determinants-opening width=0.95}
-Định thức là một diện tích. (a) Hình vuông đơn vị biến thành hình bình hành dựng trên các cột $(3, 1)$ và $(1, 2)$ của $A$, có diện tích $\det A = 5$. Thứ tự các cạnh vẫn ngược chiều kim đồng hồ. (b) Ma trận $B$ với các cột $(1, 2)$ và $(2, 1)$ lật mặt phẳng lại: theo chiều kim đồng hồ, ảnh của $\mathbf{e}_1$ đi sau ảnh của $\mathbf{e}_2$, và $\det B = -3$.
+Định thức là một diện tích. (a) Hình vuông đơn vị biến thành hình bình hành dựng trên các cột $(3, 1)$ và $(1, 2)$ của $A$, có diện tích $\det A = 5$. Thứ tự các cạnh vẫn ngược chiều kim đồng hồ. (b) Ma trận $B$ với các cột $(1, 2)$ và $(2, 1)$ lật mặt phẳng lại: phép quay từ ảnh của $\mathbf{e}_1$ đến ảnh của $\mathbf{e}_2$ đi theo chiều kim đồng hồ, và $\det B = -3$.
 :::
 
 Định thức là một số gắn với mỗi ma trận vuông, và nó trả lời cùng lúc nhiều câu hỏi. Ma trận có khả nghịch không? Có, khi và chỉ khi định thức của nó khác không. Ánh xạ làm thể tích thay đổi bao nhiêu lần? Bằng giá trị tuyệt đối của định thức. Ánh xạ giữ hay đảo định hướng? Dấu của định thức cho biết điều đó. Ta sẽ gặp bốn cách tính định thức: ba quy tắc về hàng, phép khử, một tổng theo các hoán vị, và khai triển theo các định thức nhỏ hơn. Các quy tắc đến trước, vì chúng giải thích ba cách còn lại. Sau đó ta chứng minh quy tắc tích $\det AB = \det A \det B$, tìm công thức cho $A^{-1}$ và cho nghiệm của $A\mathbf{x} = \mathbf{b}$, và cuối cùng trở lại với thể tích.

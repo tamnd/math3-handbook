@@ -78,7 +78,7 @@ $$ \ell'(x) = 2^{1 - n} \, \frac{\cos \theta \, \sin n \theta + n \sin \theta \c
 At $\theta_j = j \pi/n$ with $0 < j < n$ we have $\sin n \theta_j = 0$ and $\cos n \theta_j = (-1)^{j}$, so $\ell'(x_j) = 2^{1 - n} n (-1)^{j}$. As $\theta \to 0$ the fraction tends to $2n$, and as $\theta \to \pi$ it tends to $2n (-1)^{n}$. Since $w_j = 1/\ell'(x_j)$, all weights are $2^{n - 1}/n$ times $(-1)^{j} \delta_j$.
 :::
 
-The common factor cancels in the second barycentric formula @eq:itp-bary, so the weights $(-1)^{j} \delta_j$ cost nothing to compute and never overflow. The bound $2^{1 - n}$ is the arch height of @fig:itp-node-polynomial. The program makes the points from 1 down to $-1$; `ChebyshevWeights` returns $(-1)^{j} \delta_j$.
+The common factor cancels in the second barycentric formula @eq:itp-bary, so the weights $(-1)^{j} \delta_j$ cost nothing to compute and never overflow. The bound $2^{1 - n}$ is the height of the highest Chebyshev arch in @fig:itp-node-polynomial. The program makes the points from 1 down to $-1$; `ChebyshevWeights` returns $(-1)^{j} \delta_j$.
 
 ```go file=examples/C1/interp/interp.go region=chebyshev-points
 x := make([]float64, n+1)
