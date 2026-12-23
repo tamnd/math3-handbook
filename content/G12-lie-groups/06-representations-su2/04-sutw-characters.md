@@ -60,7 +60,7 @@ $$ a_m = n_m - n_{m+2} . $$ {#eq:sutw-count}
 This is @eq:sltw-multiplicity in the language of groups.
 
 ::: example ex:sutw-forms (Quadratic and cubic forms)
-The space of the quadratic forms on $\mathbb{R}^3$ with complex coefficients is $\operatorname{Sym}^2 V_2$, because $V_2$ is the space of the linear functions. The products of the weights $2, 0, -2$ have the weights $4, 2, 0, 0, -2, -4$. So the space is $V_4 \oplus V_0$, with $6 = 5 + 1$ as in @prop:sutw-five. For the cubic forms the weights $6, 4, 2, 0$ occur $1, 1, 2, 2$ times. So the space is $V_6 \oplus V_2$, and $10 = 7 + 3$.
+The space of the quadratic forms on $\mathbb{R}^3$ with complex coefficients is $\operatorname{Sym}^2 V_2$, because $V_2$ is the space of the linear functions. The products of two weight vectors with the weights $2, 0, -2$ have the weights $4, 2, 0, 0, -2, -4$. So the space is $V_4 \oplus V_0$, with $6 = 5 + 1$ as in @prop:sutw-five. For the cubic forms the weights $6, 4, 2, 0$ occur $1, 1, 2, 2$ times. So the space is $V_6 \oplus V_2$, and $10 = 7 + 3$.
 :::
 
 ::: check chk:sutw-characters
