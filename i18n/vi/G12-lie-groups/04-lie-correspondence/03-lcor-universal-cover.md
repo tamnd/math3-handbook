@@ -1,7 +1,7 @@
 ---
 title: "Nhóm phủ phổ dụng"
 source: content/G12-lie-groups/04-lie-correspondence/03-lcor-universal-cover.md
-source_hash: "9671c202"
+source_hash: "e87e040a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các đồng cấu là phép phủ
 
-::: lemma lem:lcor-covering-hom (Các đồng cấu có vi phân song ánh)
+::: lemma lem:lcor-covering-hom (Các đồng cấu có vi phân song ánh) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ và $H$ là các nhóm Lie liên thông, và cho $F \colon G \to H$ là một đồng cấu giữa các nhóm Lie sao cho $dF_e \colon \mathfrak{g} \to \mathfrak{h}$ là song ánh.
 
 1. $F$ là toàn ánh, và $\ker F$ là một nhóm con rời rạc của tâm của $G$.
@@ -32,7 +32,7 @@ Các tập mở này rời nhau: nếu $nxw = n'xw'$ thì $w^{-1}w' = n(n')^{-1}
 
 Cho $G$ là một nhóm Lie liên thông. Là một đa tạp, nó liên thông đường, liên thông đường địa phương và [[semilocally-simply-connected|nửa địa phương đơn liên]]. Vậy nó có một phủ phổ dụng $p \colon \widetilde G \to G$ theo @thm:covr-universal: một ánh xạ phủ với $\widetilde G$ đơn liên.
 
-::: theorem thm:lcor-universal-cover-group (Nhóm phủ phổ dụng)
+::: theorem thm:lcor-universal-cover-group (Nhóm phủ phổ dụng) {lean="none: Mathlib không có phủ phổ dụng của một không gian"}
 Cho $G$ là một nhóm Lie liên thông, $p \colon \widetilde G \to G$ là phủ phổ dụng của nó, và $\tilde e$ là một điểm của $\widetilde G$ với $p(\tilde e) = e$.
 
 1. Không gian tôpô $\widetilde G$ có đúng một cấu trúc nhóm Lie với phần tử đơn vị $\tilde e$ mà với nó $p$ là một đồng cấu và là một vi phôi địa phương. Vậy $dp_{\tilde e}$ là một đẳng cấu giữa các đại số Lie.
@@ -67,7 +67,7 @@ Với cấu trúc này, $p$ là một vi phôi địa phương. Ở gần mỗi 
 (a) Phép phủ phổ dụng $p(t) = e^{it}$ của đường tròn, với $\mathbb{R}$ được vẽ thành một đường xoắn ốc nằm trên đường tròn. Các điểm nằm trên $1$ là hạt nhân $2\pi\mathbb{Z}$. (b) Cũng hạt nhân ấy trên đường thẳng. Một vòng chạy $k$ lần quanh đường tròn được nâng thành một đường từ $0$ đến $2\pi k$. Sau vòng $\gamma$ với $k = 2$ và vòng $\delta$ với $k = -1$, phép nâng ở tại $4\pi - 2\pi = 2\pi$.
 :::
 
-::: proposition prop:lcor-pi1-abelian (Các nhóm cơ bản của các nhóm Lie)
+::: proposition prop:lcor-pi1-abelian (Các nhóm cơ bản của các nhóm Lie) {lean="none: Mathlib có nhóm cơ bản của một không gian, nhưng không có kết quả rằng nhóm này là abel khi không gian là một nhóm tôpô"}
 Cho $G$ là một nhóm Lie liên thông. Khi đó $\pi_1(G, e)$ giao hoán. Với hai vòng $\gamma$ và $\delta$ tại $e$, vòng $t \mapsto \gamma(t)\delta(t)$ thuộc lớp $[\gamma][\delta]$.
 :::
 

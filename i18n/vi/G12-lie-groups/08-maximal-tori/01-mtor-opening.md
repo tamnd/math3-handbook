@@ -1,14 +1,14 @@
 ---
 title: "Các góc của một phép quay"
 source: content/G12-lie-groups/08-maximal-tori/01-mtor-opening.md
-source_hash: "ca9adbf2"
+source_hash: "5cb93a24"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$. Với các góc $\theta_1, \dots, \theta_n$, cho $R(\theta_1, \dots, \theta_n)$ là ma trận với các khối $R(\theta_1), \dots, R(\theta_n)$ dọc theo đường chéo. Với cỡ lẻ, nó có thêm một khối, là số $1$, ở cuối. Vậy $R(\theta_1, \dots, \theta_n)$ nằm trong $SO(2n)$ hoặc trong $SO(2n + 1)$. Ngữ cảnh cho biết đó là nhóm nào.
 
-::: proposition prop:mtor-angles (Các góc của một phép quay)
+::: proposition prop:mtor-angles (Các góc của một phép quay) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 1. Cho $m = 2n$ hoặc $m = 2n + 1$. Với mỗi $Q \in SO(m)$ có $P \in SO(m)$ và các góc với $P^{-1}QP = R(\theta_1, \dots, \theta_n)$.
 2. Cho $m = 2n + 1$. Khi đó $R(\theta_1, \dots, \theta_n)$ và $R(\theta'_1, \dots, \theta'_n)$ liên hợp với nhau trong $SO(m)$ khi và chỉ khi các góc trùng nhau, sai khác thứ tự, dấu và các bội của $2\pi$.
 :::

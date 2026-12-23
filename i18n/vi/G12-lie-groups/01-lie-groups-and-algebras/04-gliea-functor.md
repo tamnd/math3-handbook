@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie xem như một hàm tử"
 source: content/G12-lie-groups/01-lie-groups-and-algebras/04-gliea-functor.md
-source_hash: "371eb19d"
+source_hash: "4f4b0dae"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ G4 đã cho thấy một [[lie-group-homomorphism|đồng cấu]] $F$ giữa cá
 
 Hãy lấy $\det \colon U(n) \to U(1)$. Vi phân của nó tại $I$ là $\operatorname{tr} \colon \mathfrak{u}(n) \to i\mathbb{R}$. Hạt nhân của $\det$ là $SU(n)$, và hạt nhân của $\operatorname{tr}$ là $\mathfrak{su}(n)$. Đây không phải là ngẫu nhiên. Một đồng cấu trông giống nhau ở gần mỗi điểm, như ở gần $e$.
 
-::: proposition prop:gliea-constant-rank (Các đồng cấu có hạng hằng)
+::: proposition prop:gliea-constant-rank (Các đồng cấu có hạng hằng) {lean="none: chứng minh cần định lý hạng hằng cho các đa tạp, mà Mathlib không có"}
 Cho $F \colon G \to H$ là một đồng cấu giữa các nhóm Lie, với $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$.
 
 1. $F$ có hạng bằng hạng của $\varphi$ tại mỗi điểm của $G$.
@@ -28,7 +28,7 @@ Các phép tịnh tiến là các vi phôi, nên $dF_g$ và $\varphi$ có cùng 
 
 Trường hợp $\det \colon GL(n, \mathbb{R}) \to \mathbb{R}^\times$ lại cho $SL(n, \mathbb{R})$, lần này không cần phép tính nào tại các điểm khác $I$.
 
-::: corollary cor:gliea-bijective (Các đồng cấu song ánh)
+::: corollary cor:gliea-bijective (Các đồng cấu song ánh) {lean="none: chứng minh cần định lý hạng hằng cho các đa tạp, mà Mathlib không có"}
 Cho $F \colon G \to H$ là một đồng cấu song ánh giữa các nhóm Lie, ở đó tôpô của $G$ có cơ sở đếm được. Khi đó $F$ là một đẳng cấu giữa các nhóm Lie.
 :::
 

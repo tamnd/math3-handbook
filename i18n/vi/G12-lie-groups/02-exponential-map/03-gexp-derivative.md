@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm của exp"
 source: content/G12-lie-groups/02-exponential-map/03-gexp-derivative.md
-source_hash: "d0baeacf"
+source_hash: "1df36bff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Với một đường cong các ma trận, quy tắc dây chuyền gợi ý $\fr
 
 Vận tốc $g'(t)$ của một đường cong trong $G$ nằm trong không gian tiếp xúc tại $g(t)$. Ta đưa nó về $e$ bằng một phép tịnh tiến trái. [Vận tốc trái]{.idx} của $g$ là đường cong $g^{-1} g' = d(L_{g(t)^{-1}}) \, g'(t)$ trong $\mathfrak{g}$. Với một nhóm ma trận, nó là tích của các ma trận $g(t)^{-1}$ và $g'(t)$.
 
-::: lemma lem:gexp-left-velocity (Các quy tắc cho vận tốc trái)
+::: lemma lem:gexp-left-velocity (Các quy tắc cho vận tốc trái) {lean="none: phát biểu dùng vận tốc trái của một đường cong trong một nhóm Lie, mà thư viện này chưa định nghĩa"}
 Cho $g$ và $h$ là các đường cong trơn trong $G$, xác định trên cùng một khoảng.
 
 1. Vận tốc trái của $gh$ là $\operatorname{Ad}(h^{-1})(g^{-1} g') + h^{-1} h'$.
@@ -32,7 +32,7 @@ Cho $\beta$ là chuỗi lũy thừa
 $$ \beta(z) = \frac{1 - e^{-z}}{z} = \sum_{k \ge 0} \frac{(-1)^k z^k}{(k + 1)!} = 1 - \frac{z}{2} + \frac{z^2}{6} - \frac{z^3}{24} + \cdots . $$ {#eq:gexp-beta}
 Nó hội tụ với mọi $z \in \mathbb{C}$, với $\beta(0) = 1$. Với một ánh xạ tuyến tính $A \colon \mathfrak{g} \to \mathfrak{g}$, ta viết $\beta(A)$ cho tổng của chuỗi tại $A$. Thương $(1 - e^{-A})/A$ là một tên cho nó, và $A$ không nhất thiết khả nghịch.
 
-::: theorem thm:gexp-derivative (Đạo hàm của ánh xạ mũ)
+::: theorem thm:gexp-derivative (Đạo hàm của ánh xạ mũ) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 Cho $X(t)$ là một đường cong trơn trong $\mathfrak{g}$. Vận tốc trái của $\exp X(t)$ là
 $$ \beta(\operatorname{ad} X) \, X' = X' - \tfrac{1}{2} [X, X'] + \tfrac{1}{6} [X, [X, X']] - \cdots . $$ {#eq:gexp-derivative}
 Vậy **đạo hàm của ánh xạ mũ** tại $X \in \mathfrak{g}$ là $d\exp_X = d(L_{\exp X}) \circ \beta(\operatorname{ad} X)$.
@@ -60,7 +60,7 @@ Một đường cong trong đại số Lie của các ánh xạ $x \mapsto ax + 
 
 ## Nơi exp không phải là một vi phôi địa phương
 
-::: corollary cor:gexp-regular (Các điểm chính quy của ánh xạ mũ)
+::: corollary cor:gexp-regular (Các điểm chính quy của ánh xạ mũ) {lean="none: Mathlib không có ánh xạ mũ của một nhóm Lie"}
 Cho $X \in \mathfrak{g}$. Ánh xạ $\exp$ là một vi phôi địa phương tại $X$ đúng khi không có trị riêng nào của $\operatorname{ad} X$ trên $\mathfrak{g} \otimes \mathbb{C}$ là $2\pi i k$ với một số nguyên $k \ne 0$.
 :::
 

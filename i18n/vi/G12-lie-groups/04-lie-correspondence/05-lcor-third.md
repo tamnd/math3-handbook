@@ -1,7 +1,7 @@
 ---
 title: "Định lý thứ ba của Lie"
 source: content/G12-lie-groups/04-lie-correspondence/05-lcor-third.md
-source_hash: "0b8ba740"
+source_hash: "7591be39"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mỗi đại số Lie có đến từ một nhóm Lie không? Với một đại
 
 Cho $N$ và $H$ là các nhóm Lie, với các đại số $\mathfrak{n}$ và $\mathfrak{h}$. Nếu $H$ tác động trơn lên $N$ bằng các tự đẳng cấu $\alpha_h$ thì $H$ tác động lên $\mathfrak{n}$ bởi $d(\alpha_h)_e$, và $\mathfrak{h}$ tác động lên $\mathfrak{n}$ bằng các phép suy dẫn $\delta(A)$. Đó là các dữ liệu của @prop:gliea-semidirect-algebra. Bây giờ ta bắt đầu với $\delta$.
 
-::: lemma lem:lcor-semidirect (Tích phân của một tác động bằng các phép suy dẫn)
+::: lemma lem:lcor-semidirect (Tích phân của một tác động bằng các phép suy dẫn) {lean="none: chứng minh cần phép lấy tích phân các đồng cấu đại số Lie, mà thư viện này chưa phát biểu"}
 Cho $N$ và $H$ là các nhóm Lie đơn liên, và cho $\delta \colon \mathfrak{h} \to \operatorname{Der}(\mathfrak{n})$ là một đồng cấu giữa các đại số Lie. Có một tích nửa trực tiếp $N \rtimes H$ có đại số Lie là $\mathfrak{n} \oplus \mathfrak{h}$ với móc @eq:gliea-semidirect-bracket. Nó đơn liên.
 :::
 
@@ -30,7 +30,7 @@ Mỗi nhân tử là một hàm trơn của $(h, n)$ trên $H \times n_0W$.
 
 ## Định lý
 
-::: theorem thm:lcor-lie-third (Định lý thứ ba của Lie)
+::: theorem thm:lcor-lie-third (Định lý thứ ba của Lie) {lean="none: chứng minh cần định lý Ado, mà Mathlib không có"}
 Cho $\mathfrak{g}$ là một đại số Lie thực hữu hạn chiều. Có một nhóm Lie đơn liên có đại số Lie đẳng cấu với $\mathfrak{g}$, và nó là duy nhất sai khác một đẳng cấu.
 :::
 
@@ -54,7 +54,7 @@ Chứng minh của trường hợp 2 cho nhiều hơn thế. Ở mỗi bước, 
 
 ## Mọi nhóm liên thông có cùng một đại số
 
-::: corollary cor:lcor-equivalence (Các nhóm có một đại số cho trước)
+::: corollary cor:lcor-equivalence (Các nhóm có một đại số cho trước) {lean="none: phát biểu dùng nhóm phủ phổ dụng, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie đơn liên có đại số Lie $\mathfrak{g}$.
 
 1. Nếu $\Gamma$ là một nhóm con rời rạc của tâm của $G$ thì $G/\Gamma$ là một nhóm Lie liên thông có đại số Lie đẳng cấu với $\mathfrak{g}$, và $\pi_1(G/\Gamma) \cong \Gamma$. Mỗi nhóm Lie liên thông có đại số Lie đẳng cấu với $\mathfrak{g}$ thì đẳng cấu với một trong các nhóm này.

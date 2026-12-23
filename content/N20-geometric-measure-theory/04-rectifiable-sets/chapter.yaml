@@ -1,0 +1,5 @@
+title: "Rectifiable sets"
+budget: 40
+concepts: [rectifiable-set, approximate-tangent-plane, purely-unrectifiable-set, four-corner-cantor-set, besicovitch-federer-theorem, beta-number, golab-theorem]
+figures: [n20-rcfb-opening, n20-rcfb-dense, n20-rcfb-tangent, n20-rcfb-coarea, n20-rcfb-cone, n20-rcfb-projection, n20-rcfb-corner, n20-rcfb-continua, n20-rcfb-beta]
+sources: [besicovitch1928a, besicovitch1938, besicovitch1939, federer1947, eilenbergharrold1943, golab1929, jones1990, okikiolu1992, davidsemmes1993, tolsa2015, azzamtolsa2015, peressimonsolomyak2003, delellis2008, ambrosiofuscopallara2000, mattila1995, simon1983a, federer1969, mathlib2026]

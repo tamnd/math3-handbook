@@ -1,7 +1,7 @@
 ---
 title: "Tích tensor"
 source: content/G12-lie-groups/06-representations-su2/05-sutw-clebsch-gordan.md
-source_hash: "c1d4a186"
+source_hash: "bb77fb73"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 $V_m \otimes V_n$ tách như thế nào? Ta trả lời bằng các ánh xạ tường minh. Tensor $p \otimes q$ là đa thức $p(z)q(w)$ theo bốn biến $z_1, z_2, w_1, w_2$. Vậy $V_m \otimes V_n$ là không gian các đa thức $P(z, w)$ thuần nhất bậc $m$ theo $z$ và bậc $n$ theo $w$, với $(gP)(z, w) = P(g^{-1}z, g^{-1}w)$. Cho
 $$ \Omega = \frac{\partial}{\partial z_1}\frac{\partial}{\partial w_2} - \frac{\partial}{\partial z_2}\frac{\partial}{\partial w_1} . $$ {#eq:sutw-omega}
 
-::: lemma lem:sutw-omega (Toán tử giao hoán với nhóm)
+::: lemma lem:sutw-omega (Toán tử giao hoán với nhóm) {lean="none: phát biểu dùng toán tử Omega trên các đa thức theo z và w, mà thư viện này chưa định nghĩa"}
 $\Omega(gP) = g(\Omega P)$ với mọi $g \in SL(2, \mathbb{C})$ và mọi đa thức $P(z, w)$.
 :::
 
@@ -23,7 +23,7 @@ Với $0 \le r \le \min(m, n)$, ta áp dụng $\Omega$ lên $P$ đúng $r$ lần
 $$ T_r \colon V_m \otimes V_n \to V_{m+n-2r} , \qquad (T_rP)(z) = (\Omega^rP)(z, z) . $$ {#eq:sutw-transvectant}
 Theo bổ đề, $T_r$ là một ánh xạ giữa các biểu diễn của $SU(2)$. $T_0(p \otimes q) = pq$ là tích, và $T_1(p \otimes q)$ là định thức Jacobi của $p$ và $q$.
 
-::: theorem thm:sutw-clebsch-gordan (Tích tensor)
+::: theorem thm:sutw-clebsch-gordan (Tích tensor) {lean="none: phát biểu dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 Ánh xạ $P \mapsto (T_0P, T_1P, \dots, T_kP)$ với $k = \min(m, n)$ là một đẳng cấu giữa các biểu diễn của $SU(2)$
 $$ V_m \otimes V_n \cong V_{m+n} \oplus V_{m+n-2} \oplus \dots \oplus V_{|m-n|} . $$ {#eq:sutw-clebsch-gordan}
 :::

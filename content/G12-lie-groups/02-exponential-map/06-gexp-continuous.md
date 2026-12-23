@@ -4,7 +4,7 @@ title: Continuous homomorphisms
 
 A continuous map $f \colon \mathbb{R} \to \mathbb{R}$ need not have a derivative at any point. If also $f(s + t) = f(s) + f(t)$, then $f(t) = f(1) t$: it holds for rational $t$ first, and then for all $t$ by continuity. The same happens for all Lie groups. The product turns continuity into smoothness.
 
-::: theorem thm:gexp-continuous-smooth (Continuous homomorphisms are smooth)
+::: theorem thm:gexp-continuous-smooth (Continuous homomorphisms are smooth) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $F \colon G \to H$ be a continuous homomorphism of Lie groups. Then $F$ is smooth.
 :::
 
@@ -22,7 +22,7 @@ The right side is smooth in $x$. By @prop:gexp-coordinates the $x_i$ are coordin
 Let $F \colon S^1 \to S^1$ be a continuous homomorphism. Then $t \mapsto F(e^{it})$ is a continuous homomorphism $\mathbb{R} \to S^1$, so it is $e^{ict}$ for some $c \in \mathbb{R}$. Its value at $2\pi$ is $1$, so $c \in \mathbb{Z}$. The continuous homomorphisms $S^1 \to S^1$ are the powers $z \mapsto z^c$ with $c \in \mathbb{Z}$.
 :::
 
-::: corollary cor:gexp-unique-smooth (One smooth structure)
+::: corollary cor:gexp-unique-smooth (One smooth structure) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 A [[topological-group|topological group]] has at most one smooth structure that makes it a Lie group with the given topology.
 :::
 

@@ -10,7 +10,7 @@ Let $\mathbb{H}$ be the algebra of quaternions. We multiply vectors of $\mathbb{
 $$ J(z, w) = (-\bar w, \bar z) , \qquad J^2 = -I . $$ {#eq:gliea-j}
 It is conjugate-linear: $J(\lambda v) = \bar\lambda J(v)$ for $\lambda \in \mathbb{C}$.
 
-::: proposition prop:gliea-quaternionic (Quaternionic matrices as complex matrices)
+::: proposition prop:gliea-quaternionic (Quaternionic matrices as complex matrices) {lean="none: this library has not stated it yet"}
 The real algebra $M(n, \mathbb{H})$ is isomorphic to the algebra of the matrices $B \in M(2n, \mathbb{C})$ with $BJ = JB$. The matrix $A = P + jQ$ with $P, Q \in M(n, \mathbb{C})$ corresponds to
 $$ B = \begin{pmatrix} P & -\bar Q \\ Q & \bar P \end{pmatrix} , $$ {#eq:gliea-quaternionic}
 and $A^*$ corresponds to $B^*$.
@@ -38,7 +38,7 @@ The names look alike, and the groups are not. $Sp(n)$ is compact, and its number
 
 Let $I_{p,q}$ be the diagonal matrix with $p$ entries $1$ and then $q$ entries $-1$. The groups $O(p, q)$ and $U(p, q)$ consist of the matrices over $\mathbb{R}$ with $A^{\mathsf{T}} I_{p,q} A = I_{p,q}$ and of those over $\mathbb{C}$ with $A^* I_{p,q} A = I_{p,q}$. An $S$ in a name adds $\det A = 1$.
 
-::: proposition prop:gliea-classical-dimensions (The classical groups)
+::: proposition prop:gliea-classical-dimensions (The classical groups) {lean="none: Mathlib has the classical matrix groups, but not their structure as Lie groups"}
 Let $n \ge 1$ and $m = p + q \ge 1$. Each group of the table is a [[matrix-lie-group|matrix Lie group]], with the dimension and the Lie algebra shown. The last column says when it is compact.
 
 | group | dimension | Lie algebra | compact |

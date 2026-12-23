@@ -4,7 +4,7 @@ title: The angles of a rotation
 
 Let $R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$. For angles $\theta_1, \dots, \theta_n$ let $R(\theta_1, \dots, \theta_n)$ be the matrix with the blocks $R(\theta_1), \dots, R(\theta_n)$ along the diagonal. For an odd size it has one more block, the number $1$, at the end. So $R(\theta_1, \dots, \theta_n)$ is in $SO(2n)$ or in $SO(2n + 1)$. The context tells which.
 
-::: proposition prop:mtor-angles (The angles of a rotation)
+::: proposition prop:mtor-angles (The angles of a rotation) {lean="none: the proof is long and is left to a later pass"}
 1. Let $m = 2n$ or $m = 2n + 1$. For each $Q \in SO(m)$ there are $P \in SO(m)$ and angles with $P^{-1}QP = R(\theta_1, \dots, \theta_n)$.
 2. Let $m = 2n + 1$. Then $R(\theta_1, \dots, \theta_n)$ and $R(\theta'_1, \dots, \theta'_n)$ are conjugate in $SO(m)$ exactly if the angles agree, up to their order, their signs and multiples of $2\pi$.
 :::

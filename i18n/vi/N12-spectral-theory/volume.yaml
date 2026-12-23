@@ -3,7 +3,7 @@ title: "Lý thuyết phổ"
 slug: spectral-theory
 level: graduate
 year: 5
-budget: 405
+budget: 408
 prerequisites: [N8]
 lean_lib: N12
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-trace-ideals-weyl-law
   - 12-scattering
 source: content/N12-spectral-theory/volume.yaml
-source_hash: "1ca57380"
+source_hash: "8834e719"
 translator: agent
 reviewed_by: ""

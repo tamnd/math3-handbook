@@ -1,7 +1,7 @@
 ---
 title: "Biểu diễn thực và biểu diễn quaternion"
 source: content/G12-lie-groups/06-representations-su2/08-sutw-types.md
-source_hash: "3f124162"
+source_hash: "7a768688"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Nếu không có dạng song tuyến tính bất biến $b \ne 0$ nào thì $V$ 
 
 Ở đây $b$ bất biến nếu $b(gv, gw) = b(v, w)$. Một $b$ bất biến cũng là một $G$-ánh xạ $V \to V^*$, $v \mapsto b(v, \cdot)$. Đối ngẫu $V^*$ cũng bất khả quy. Theo @prop:sutw-schur, một ánh xạ $b \ne 0$ là song ánh, nên $V \cong V^*$ là [tự đối ngẫu]{.idx}, và $b$ là duy nhất sai khác một hằng số nhân. Dạng $b'(v, w) = b(w, v)$ cũng bất biến, nên $b' = cb$, và $b'' = b$ cho $c = \pm1$. Do đó mỗi $V$ có đúng một kiểu.
 
-::: proposition prop:sutw-structure (Ý nghĩa của các kiểu)
+::: proposition prop:sutw-structure (Ý nghĩa của các kiểu) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ là một nhóm Lie compact và $V$ bất khả quy.
 
 1. $V$ có kiểu thực đúng khi có một cơ sở của $V$ trong đó mọi $g$ là các ma trận thực.
@@ -38,7 +38,7 @@ Nếu $\varepsilon = -1$ thì $J$ là ánh xạ của phần 2. Đảo lại, t�
 
 Trong phần 2, $V$ là một không gian vectơ trên các quaternion, với $J$ là phép nhân với $j$.
 
-::: proposition prop:sutw-types ($SU(2)$ và $SO(3)$)
+::: proposition prop:sutw-types ($SU(2)$ và $SO(3)$) {lean="none: phát biểu dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 $V_m$ có kiểu thực nếu $m$ chẵn, và có kiểu quaternion nếu $m$ lẻ. Vậy mọi biểu diễn bất khả quy của $SO(3)$ có kiểu thực.
 :::
 
@@ -50,7 +50,7 @@ Với $m = 2l$, không gian $V_{2l}$ là $\mathcal{H}_l$, và các đa thức đ
 
 ## Chỉ số
 
-::: theorem thm:sutw-indicator (Tích phân của $\chi(g^2)$)
+::: theorem thm:sutw-indicator (Tích phân của $\chi(g^2)$) {lean="none: chứng minh cần tính trực giao của các đặc trưng cho các nhóm compact, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie compact với độ đo $dg$ có tổng khối lượng $1$, và cho $V$ là một biểu diễn phức bất khả quy có số chiều hữu hạn. Khi đó
 $$ \int_G \chi_V(g^2) \, dg = \begin{cases} 1 & \text{với kiểu thực,} \\ 0 & \text{với kiểu phức,} \\ -1 & \text{với kiểu quaternion.} \end{cases} $$ {#eq:sutw-indicator}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/G12-lie-groups/08-maximal-tori/09-mtor-computing.md
-source_hash: "57f278ef"
+source_hash: "9350f717"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Với $U \in SU(n)$, một cơ sở trực chuẩn gồm các vectơ riêng cho 
 
 Bây giờ giả sử $G$ chỉ được cho bởi một cơ sở của đại số Lie của nó. Theo @prop:mtor-maximal, mỗi $X \in \mathfrak{g}$ nằm trong một đại số con abel tối đại $\mathfrak{t}$. Theo @eq:mtor-root-spaces, không gian null của $\operatorname{ad} X$ là $\mathfrak{t}$ nếu không nghiệm nào bằng $0$ tại $X$. Gần như mọi phần tử đều có tính chất này.
 
-::: proposition prop:mtor-random (Một phần tử ngẫu nhiên tìm ra xuyến)
+::: proposition prop:mtor-random (Một phần tử ngẫu nhiên tìm ra xuyến) {lean="none: chứng minh cần tính liên hợp của các xuyến tối đại, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông. Với mọi $X \in \mathfrak{g}$ ở ngoài một tập có độ đo $0$, các điều sau đúng. Không gian null $\mathfrak{t}$ của $\operatorname{ad} X$ là một đại số con abel tối đại, và các nghiệm đối với $\mathfrak{t}$ thỏa mãn $\alpha(X) \ne 0$, và $\alpha(X) \ne \pm\beta(X)$ với $\beta \ne \pm\alpha$.
 :::
 

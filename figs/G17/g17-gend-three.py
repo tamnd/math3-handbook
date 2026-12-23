@@ -60,4 +60,4 @@ def three(a, b):
     disc(b, g, "gK")
     edge = [(2.35, -2.6), (1.95, -1.25), (0.95, -0.62), (0.62, 0), (0.95, 0.62), (1.95, 1.25), (2.35, 2.6)]
     b.path(edge, color="muted", width=0.8, dash="dashed", smooth=True)
-    b.label((1.42, 0.98), "C", pos="above left", color="muted", gap=1)
+    b.label((2.53, 2.05), "C", pos="center", color="muted")

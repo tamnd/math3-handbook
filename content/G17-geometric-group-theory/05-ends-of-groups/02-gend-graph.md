@@ -33,7 +33,7 @@ Let $\varepsilon_1, \varepsilon_2, \dots$ be a sequence of ends. The set $\mathc
 
 Local finiteness is necessary. A star with infinitely many leaves is infinite, but without its centre it has only finite components, and it has no end.
 
-By part 1, $X$ has at least $m$ ends exactly if some finite set $K$ leaves at least $m$ infinite components.
+By part 1, and since a large $B_n$ separates $m$ given ends, $X$ has at least $m$ ends exactly if some finite set $K$ leaves at least $m$ infinite components.
 
 ## Quasi-isometries
 
@@ -82,5 +82,4 @@ So $\mathbb{Z}$ has the two ends of the line $\mathbb{R}$. For $n \geq 2$ the ou
 ::: check chk:gend-graph
 1. Which step of the proof of @prop:gend-topology fails for a star with infinitely many leaves?
 2. Give a map $f$ from the line $\mathbb{Z}$ to itself that is a quasi-isometry and maps no two neighbours to neighbours. What is $f_*$?
-3. Which spaces of ends have the graphs $T_3$ and $T_4$? Are they homeomorphic?
 :::

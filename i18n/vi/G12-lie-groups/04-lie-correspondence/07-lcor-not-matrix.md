@@ -1,7 +1,7 @@
 ---
 title: "Một nhóm không phải là nhóm ma trận"
 source: content/G12-lie-groups/04-lie-correspondence/07-lcor-not-matrix.md
-source_hash: "a075791d"
+source_hash: "7b484020"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Theo phân tích cực (@thm:gsub-polar), mỗi $g \in SL(2, \mathbb{R})$ là $R
 (a) $SL(2, \mathbb{R})$ như một xuyến đặc mở. Đường tròn ở giữa là nhóm các phép quay. (b) Một phần của nhóm phủ phổ dụng, như một hình trụ đặc vô hạn. Các điểm được đánh dấu trên trục nằm trên $I$. Chúng là hạt nhân của phép phủ, và một vòng quanh xuyến đi lên một bậc.
 :::
 
-::: theorem thm:lcor-not-matrix (Nhóm phủ phổ dụng của $SL(2, \mathbb{R})$ không phải là một nhóm ma trận)
+::: theorem thm:lcor-not-matrix (Nhóm phủ phổ dụng của $SL(2, \mathbb{R})$ không phải là một nhóm ma trận) {lean="none: phát biểu dùng nhóm phủ phổ dụng, mà Mathlib không có"}
 Cho $p \colon \widetilde G \to SL(2, \mathbb{R})$ là phép phủ phổ dụng, và cho $F \colon \widetilde G \to GL(n, \mathbb{C})$ là một đồng cấu liên tục, với $n \ge 1$ bất kỳ. Khi đó $F$ tầm thường trên $\ker p \cong \mathbb{Z}$. Vậy $F$ không phải là đơn ánh, và với mọi $n$, nhóm $\widetilde G$ không đẳng cấu, với tư cách nhóm Lie, với một nhóm con Lie nào của $GL(n, \mathbb{C})$.
 :::
 

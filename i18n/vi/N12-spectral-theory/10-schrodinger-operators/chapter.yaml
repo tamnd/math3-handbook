@@ -1,0 +1,9 @@
+title: "Các toán tử Schrödinger: dao động tử điều hòa và nguyên tử hiđrô"
+budget: 31
+concepts: [schrodinger-operator, quantum-harmonic-oscillator, creation-operator, annihilation-operator, mehler-formula, canonical-commutation-relations, hydrogen-atom-spectrum, quantum-virial-theorem, ground-state-energy, bound-state]
+figures: [n12-schr-opening, n12-schr-ladder, n12-schr-mehler, n12-schr-degeneracy, n12-schr-harmonics, n12-schr-radial, n12-schr-hydrogen, n12-schr-virial, n12-schr-computing]
+sources: [balmer1885, heisenberg1925, schrodinger1926a, schrodinger1926, pauli1926, vonneumann1931, mehler1866, liebthirring1975, reedsimon1975, reedsimon1978, teschl2014, hall2013, liebseiringer2010, mathlib2026]
+source: content/N12-spectral-theory/10-schrodinger-operators/chapter.yaml
+source_hash: "f5652c1e"
+translator: agent
+reviewed_by: ""

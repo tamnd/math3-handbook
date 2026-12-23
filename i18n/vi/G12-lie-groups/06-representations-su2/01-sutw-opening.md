@@ -1,7 +1,7 @@
 ---
 title: "Sáu số tách thành một và năm"
 source: content/G12-lie-groups/06-representations-su2/01-sutw-opening.md
-source_hash: "6b026201"
+source_hash: "3265fac9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Viết một dạng toàn phương trên $\mathbb{R}^3$ là $Q(v) = v^{\mathsf{T
 $$ R S R^{\mathsf{T}} . $$ {#eq:sutw-turn-form}
 Các ma trận đối xứng tạo thành một không gian có số chiều $6$. Nó chứa hai không gian con mà mọi phép quay giữ bất biến: đường thẳng gồm các ma trận $cI$, và không gian $S_0$ gồm các ma trận đối xứng có vết $0$, có số chiều $5$. Mỗi $S$ là tổng của hai ma trận như vậy theo một cách duy nhất, $\frac13(\operatorname{tr} S)I$ và $S - \frac13(\operatorname{tr} S)I$.
 
-::: proposition prop:sutw-five (Năm số không tách được)
+::: proposition prop:sutw-five (Năm số không tách được) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các không gian con duy nhất của $S_0$ mà mọi phép quay giữ bất biến là $0$ và $S_0$.
 :::
 

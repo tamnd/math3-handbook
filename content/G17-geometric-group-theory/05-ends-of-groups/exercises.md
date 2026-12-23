@@ -11,7 +11,7 @@ Show with finite sets of vertices, and without a theorem of this chapter, that $
 :::
 
 ::: exercise exr:gend-free-parts {level=1}
-Let $X$ be the Cayley graph of $F_r$ for a basis with $r \geq 2$ elements. How many components does $X$ have after we remove all vertices of length at most $n$? For $F_2$ show that the number is $4 \cdot 3^n$. What is it if we remove only the vertices of length less than $n$?
+Let $X$ be the Cayley graph of $F_r$ for a basis with $r \geq 2$ elements. How many components does $X$ have after we remove all vertices of length at most $n$? For $F_2$ show that the number is $4 \cdot 3^n$. What is it if we remove only the vertices of length less than $n$, for $n \geq 1$?
 :::
 
 ::: exercise exr:gend-ladder {level=1}
@@ -47,7 +47,7 @@ Let $G$ be a finitely generated group with a finitely generated normal subgroup 
 :::
 
 ::: exercise exr:gend-dunwoody {level=4 source=dunwoody1982}
-Let $X$ be a connected graph whose vertices may have infinitely many edges. Suppose that there is a set $A$ of vertices such that $\partial A$ is finite and $A$ and $A^*$ both contain a ray. Show that there is such a set $A$ that is nested with $gA$ for each automorphism $g$ of $X$. Deduce that the group of automorphisms acts on a tree with one orbit of edges.
+Let $X$ be a connected graph whose vertices may have infinitely many edges. Suppose that there is a set $A$ of vertices such that $\partial A$ is finite and $A$ and $A^*$ both contain a ray. Show that there is such a set $A$ that is nested with $gA$ for each automorphism $g$ of $X$. Deduce that the pairs $\{ gA, gA^* \}$ are the edges of a tree on which the automorphisms of $X$ act.
 :::
 
 ::: exercise exr:gend-extra-generator {level=2 compute=true}

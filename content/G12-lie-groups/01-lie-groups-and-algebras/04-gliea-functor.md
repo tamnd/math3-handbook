@@ -6,7 +6,7 @@ G4 showed that a [[lie-group-homomorphism|homomorphism]] $F$ of Lie groups gives
 
 Take $\det \colon U(n) \to U(1)$. Its differential at $I$ is $\operatorname{tr} \colon \mathfrak{u}(n) \to i\mathbb{R}$. The kernel of $\det$ is $SU(n)$, and the kernel of $\operatorname{tr}$ is $\mathfrak{su}(n)$. This is no accident. A homomorphism looks the same near each point as it does near $e$.
 
-::: proposition prop:gliea-constant-rank (Homomorphisms have constant rank)
+::: proposition prop:gliea-constant-rank (Homomorphisms have constant rank) {lean="none: the proof needs the constant rank theorem for manifolds, which Mathlib does not have"}
 Let $F \colon G \to H$ be a homomorphism of Lie groups, with $\varphi = dF_e \colon \mathfrak{g} \to \mathfrak{h}$.
 
 1. $F$ has the rank of $\varphi$ at each point of $G$.
@@ -24,7 +24,7 @@ The translations are diffeomorphisms, so $dF_g$ and $\varphi$ have the same rank
 
 The case $\det \colon GL(n, \mathbb{R}) \to \mathbb{R}^\times$ gives $SL(n, \mathbb{R})$ again, now with no calculation at points other than $I$.
 
-::: corollary cor:gliea-bijective (Bijective homomorphisms)
+::: corollary cor:gliea-bijective (Bijective homomorphisms) {lean="none: the proof needs the constant rank theorem for manifolds, which Mathlib does not have"}
 Let $F \colon G \to H$ be a bijective homomorphism of Lie groups, where the topology of $G$ has a countable base. Then $F$ is an isomorphism of Lie groups.
 :::
 

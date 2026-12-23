@@ -1,0 +1,12 @@
+key: wilson1984
+type: article
+authors: [Richard M. Wilson]
+title: "The exact bound in the Erdős-Ko-Rado theorem"
+journal: Combinatorica
+volume: 4
+number: 2-3
+year: 1984
+pages: 247-257
+doi: 10.1007/BF02579226
+open: false
+note: Shows that the sets with t fixed elements are a largest t-intersecting family for all n from (t + 1)(k - t + 1) on.

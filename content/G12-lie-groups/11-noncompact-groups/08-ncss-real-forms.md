@@ -11,7 +11,7 @@ Let $\mathbb{F}$ be $\mathbb{R}$, $\mathbb{C}$ or $\mathbb{H}$, with $d = \dim_{
 - $\mathfrak{sp}(2n, \mathbb{R})$: the $X$ with $X^TS + SX = 0$ for $S = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ in blocks of size $n$.
 - $\mathfrak{so}^*(2n)$: the $n \times n$ matrices $X$ over $\mathbb{H}$ with $X^*S + SX = 0$ for $S = j \cdot 1$.
 
-::: proposition prop:ncss-real-forms (Restricted roots of the classical groups)
+::: proposition prop:ncss-real-forms (Restricted roots of the classical groups) {lean="none: the proof is long and is left to a later pass"}
 Each algebra in the table is semisimple, and $\theta X = -X^*$ is a Cartan involution. The table shows $K$ for the connected group of matrices, the real rank, and the restricted roots. Here $i < j$, all signs occur, and the multiplicity stands after the colon. A root with multiplicity $0$ is absent.
 
 | $\mathfrak{g}$ | $K$ | rank | restricted roots |
@@ -66,7 +66,7 @@ The conjugacy classes of $SL(2, \mathbb{R})$. A matrix $g$ is drawn at the point
 
 By Chapter 5 each representation of a compact group is unitary for some inner product. For a noncompact simple group the opposite holds.
 
-::: proposition prop:ncss-no-unitary (No unitary representations of finite dimension)
+::: proposition prop:ncss-no-unitary (No unitary representations of finite dimension) {lean="none: the proof needs the differential of a continuous homomorphism of Lie groups, which Mathlib does not have"}
 Let $G$ be connected, and let $\mathfrak{g}$ be simple and not compact. Then each continuous homomorphism $\pi \colon G \to U(n)$ is trivial.
 :::
 

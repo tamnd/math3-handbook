@@ -4,14 +4,14 @@ title: Bundles and the exact sequence
 
 The map $\Psi$ of @eq:gsub-tube says more than that $G/H$ is a manifold. Over a small set of cosets, the group $G$ is a product of this set with $H$.
 
-::: definition def:gsub-principal-bundle (Principal bundle)
+::: definition def:gsub-principal-bundle (Principal bundle) {lean="none: Mathlib has fiber bundles, but not principal bundles"}
 Let $H$ be a Lie group. A **principal bundle** with the group $H$ is a smooth map $p \colon P \to M$ with a smooth right action of $H$ on $P$, such that $M$ is covered by open sets $N$ with diffeomorphisms
 $$ \Psi \colon N \times H \to p^{-1}(N) , \qquad p(\Psi(m, h)) = m , \quad \Psi(m, h)h' = \Psi(m, hh') . $$ {#eq:gsub-local-trivial}
 :::
 
 So each fiber $p^{-1}(m)$ is one orbit of $H$, and only $e \in H$ has a fixed point on $P$. A map $\Psi$ as in the definition is a [[local-trivialization|local trivialization]].
 
-::: theorem thm:gsub-bundle (The group as a bundle over the quotient)
+::: theorem thm:gsub-bundle (The group as a bundle over the quotient) {lean="none: the statement uses principal bundles, which Mathlib does not have"}
 Let $H$ be a closed subgroup of a Lie group $G$. Then $\pi \colon G \to G/H$ is a principal bundle with the group $H$, which acts on $G$ by $(g, h) \mapsto gh$.
 :::
 
@@ -31,7 +31,7 @@ The bundle $SO(3) \to S^2$ over a circle of latitude. (a) At each point $p$ of t
 
 Let $I = [0, 1]$, and let $\Pi_n = (I^n \times \{0\}) \cup (\partial I^n \times I)$, the bottom and the sides of the cube $I^{n+1}$. For $n = 0$ this is the point $0$ of $I$.
 
-::: lemma lem:gsub-homotopy-lifting (Lifting of homotopies)
+::: lemma lem:gsub-homotopy-lifting (Lifting of homotopies) {lean="none: Mathlib has the lifting of homotopies only for covering maps"}
 Let $p \colon P \to M$ be a principal bundle. Let $F \colon I^n \times I \to M$ be continuous, and let $f \colon \Pi_n \to P$ be continuous with $p \circ f = F$ on $\Pi_n$. Then there is a continuous $\tilde F \colon I^n \times I \to P$ with $p \circ \tilde F = F$ and $\tilde F = f$ on $\Pi_n$.
 :::
 
@@ -50,7 +50,7 @@ Fix the base points $e \in G$ and $e \in H$, and $o = eH \in G/H$. Let $i \colon
 Let $\gamma$ be a loop in $G/H$ at $o$. By @lem:gsub-homotopy-lifting with $n = 0$ there is a path $g$ in $G$ with $g(0) = e$ and $\pi \circ g = \gamma$. Then $g(1) \in H$, and we define
 $$ \partial \colon \pi_1(G/H, o) \to \pi_0(H) , \qquad \partial[\gamma] = \text{the component of } g(1)^{-1} . $$ {#eq:gsub-boundary}
 
-::: theorem thm:gsub-exact-sequence (The exact sequence of a quotient)
+::: theorem thm:gsub-exact-sequence (The exact sequence of a quotient) {lean="none: Mathlib has homotopy groups, but not the long exact sequence of a fibration"}
 Let $H$ be a closed subgroup of a Lie group $G$. We do not ask that $G$ or $H$ is connected. The sequence
 $$ \pi_1(H) \xrightarrow{i_*} \pi_1(G) \xrightarrow{\pi_*} \pi_1(G/H) \xrightarrow{\partial} \pi_0(H) \xrightarrow{i_*} \pi_0(G) \xrightarrow{\pi_*} \pi_0(G/H) $$ {#eq:gsub-sequence}
 is exact, and the last map is onto. The first four maps are homomorphisms of groups. If each continuous map $S^2 \to G/H$ is homotopic to a constant map, then $i_* \colon \pi_1(H) \to \pi_1(G)$ is injective.

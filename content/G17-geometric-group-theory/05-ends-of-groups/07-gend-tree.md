@@ -12,7 +12,7 @@ Let $\mathcal{E}$ be a nonempty set of cuts of a graph $X$ with these three prop
 
 A set of narrow cuts of $X$ always has the third property. Take a path from a vertex of $C$ to a vertex of $D^*$. If $C \subseteq E \subseteq D$, then the path contains an edge of $\partial E$. By @lem:gend-finitely-many there are finitely many such $E$.
 
-We think of $C$ as an arrow that points into the side $C$, and of $C^*$ as the same edge with the opposite arrow. When do two arrows $C$ and $D$ point at the same vertex? Then each of them points away from the other, so $C^* \subseteq D$, and there is no edge between them (@fig:gend-tree).
+We think of $C$ as an arrow that points into the side $C$, and of $C^*$ as the same edge with the opposite arrow. When do two arrows $C$ and $D$ point at the same vertex? Then each of them points towards the other, so $C^* \subseteq D$, and there is no edge between them (@fig:gend-tree).
 
 ::: figure fig:gend-tree {fig=g17-gend-tree width=0.95}
 From cuts to a tree. Left: three nested cuts $C, D, E$ whose arrows point into the same region. The sets $C^*$, $D^*$ and $E^*$ are disjoint, and no other cut separates two of them. Right: the three cuts are three edges with one common vertex.

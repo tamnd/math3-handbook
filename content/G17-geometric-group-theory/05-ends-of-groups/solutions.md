@@ -13,13 +13,13 @@ title: Solutions
 ::: answer chk:gend-graph
 1. The set $K$ that contains only the centre leaves infinitely many components, and all of them are finite. So an infinite $C \setminus K$ need not contain an infinite component. This step uses that there are only finitely many components.
 2. The map $f(x) = 2x$. Neighbours go to points with the distance $2$. The map $f_*$ is the identity on the two ends.
-3. Both graphs are quasi-isometric to $F_2$ (@prop:qiso-trees). So by @thm:gend-invariant and @thm:gend-number both spaces are Cantor sets, and they are homeomorphic.
 :::
 
 ::: answer chk:gend-number
 1. $F_2 \times \mathbb{Z}$ has one end by @prop:gend-product. $F_2 \times \mathbb{Z}/2$ contains $F_2$ with index $2$, so it has infinitely many ends.
 2. The set $K$ lies in one component of $X \setminus gK$. We need two others for the two new ends $\eta_1$ and $\eta_2$. If there are only two infinite components, then one new end remains, and it can be $\varepsilon$.
 3. Three: two steps of the man to the left, and then he lights the lamp at $3$. The places $5, 4, 3$ are larger than $2$, so the path stays outside $K_2$. The man needs at least two steps, and one lamp changes, so there is no shorter path.
+4. Both graphs are quasi-isometric to $F_2$ (@prop:qiso-trees). So by @thm:gend-invariant and @thm:gend-number both spaces are Cantor sets, and they are homeomorphic.
 :::
 
 ::: answer chk:gend-two
@@ -87,7 +87,7 @@ since $g^{-1}ng \in N$. So the map $f(g) = ng$ has a bounded distance from the i
 ::: solution exr:gend-no-group
 Take the line $\mathbb{Z}$, and for each $n \neq 0$ attach a path with $|n|$ edges at the vertex $n$. Outside the finite set of all points that belong to $-n, \dots, n$ and their paths there are two components. So the graph has two ends.
 
-The vertex $n \neq 0$ of the line has the valence $3$. The free end of its path has the valence $1$, and all other vertices have the valence $2$. An automorphism keeps valences and distances. So for a vertex of valence $1$ it keeps the distance to the nearest vertex of valence $3$. For the end of the path at $n$ this distance is $|n|$. So the ends of the paths at $1, 2, 3, \dots$ lie in different orbits of each group that acts.
+The vertex $n \neq 0$ of the line has the valence $3$. The free end point of its path has the valence $1$, and all other vertices have the valence $2$. An automorphism keeps valences and distances. So for a vertex of valence $1$ it keeps the distance to the nearest vertex of valence $3$. For the end point of the path at $n$ this distance is $|n|$. So the end points of the paths at $1, 2, 3, \dots$ lie in different orbits of each group that acts.
 :::
 
 ::: solution exr:gend-torsion
