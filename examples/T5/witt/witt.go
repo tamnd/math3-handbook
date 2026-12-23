@@ -91,8 +91,6 @@ func pow(p, n int) int {
 	return r
 }
 
-// region polynomials
-
 // Ghost is w_n(f_0, ..., f_n), the sum of p^i * f_i^(p^(n-i)).
 func Ghost(p, n int, f []Poly) Poly {
 	w := Poly{}
@@ -101,6 +99,8 @@ func Ghost(p, n int, f []Poly) Poly {
 	}
 	return w
 }
+
+// region polynomials
 
 // Structure returns f_0, ..., f_(size-1) with w_n(f) = phi(w_n(X), w_n(Y)).
 func Structure(p, size int, phi func(x, y Poly) Poly) ([]Poly, error) {
@@ -233,6 +233,8 @@ func (r *Ring) Components(s []int) Vec {
 	return x
 }
 
+// endregion
+
 // Add is the sum of two Witt vectors.
 func (r *Ring) Add(x, y Vec) Vec {
 	s, t := r.Value(x), r.Value(y)
@@ -241,8 +243,6 @@ func (r *Ring) Add(x, y Vec) Vec {
 	}
 	return r.Components(s)
 }
-
-// endregion
 
 // Mul is the product of two Witt vectors.
 func (r *Ring) Mul(x, y Vec) Vec {
