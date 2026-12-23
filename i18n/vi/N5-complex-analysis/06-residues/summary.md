@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Thặng dư của $f$ tại một điểm bất thường cô lập $a$ là hệ số $c_{-1}$ của chuỗi Laurent của nó, và $\oint_{C(a, r)} f \, dz = 2\pi i \operatorname{Res}(f, a)$ (@def:res-residue).
+- Thặng dư của $f$ tại một điểm kỳ dị cô lập $a$ là hệ số $c_{-1}$ của chuỗi Laurent của nó, và $\oint_{C(a, r)} f \, dz = 2\pi i \operatorname{Res}(f, a)$ (@def:res-residue).
 - Tại một cực điểm đơn, thặng dư là $\lim (z - a) f(z)$, và với $f = \frac{g}{h}$ trong đó $h$ có một không điểm đơn, nó là $\frac{g(a)}{h'(a)}$ (@prop:res-simple-pole). Tại một cực điểm cấp $m$, nó đến từ $m - 1$ đạo hàm của $(z - a)^m f$ (@prop:res-higher-pole), hoặc từ một chuỗi ngắn.
 - Định lý thặng dư (@thm:res-residue-theorem): $\oint_\Gamma f \, dz = 2\pi i \sum n(\Gamma, a) \operatorname{Res}(f, a)$. Với thặng dư tại $\infty$ (@def:res-residue-infinity), các thặng dư của một hàm hữu tỉ cộng lại bằng $0$ (@thm:res-sphere-sum).
 - Tích phân của $R(\cos \theta, \sin \theta)$ trên một chu kỳ trở thành tích phân trên đường tròn đơn vị (@prop:res-trigonometric).

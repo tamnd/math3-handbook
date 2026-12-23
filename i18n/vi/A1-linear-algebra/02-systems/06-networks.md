@@ -52,7 +52,7 @@ Propan cháy trong oxy tạo ra cacbon đioxit và nước. Một phương trìn
 
 $$ x_1\,\mathrm{C_3H_8} + x_2\,\mathrm{O_2} \longrightarrow x_3\,\mathrm{CO_2} + x_4\,\mathrm{H_2O}. $$
 
-Đếm từng nguyên tố. Cacbon: $3x_1 = x_3$. Hiđro: $8x_1 = 2x_4$. Oxy: $2x_2 = 2x_3 + x_4$. Đây là một hệ thuần nhất gồm ba phương trình bốn ẩn,
+Đếm từng nguyên tố. Cacbon: $3x_1 = x_3$. Hiđrô: $8x_1 = 2x_4$. Oxy: $2x_2 = 2x_3 + x_4$. Đây là một hệ thuần nhất gồm ba phương trình bốn ẩn,
 
 $$ \begin{bmatrix} 3 & 0 & -1 & 0 \\ 8 & 0 & 0 & -2 \\ 0 & 2 & -2 & -1 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ x_3 \\ x_4 \end{bmatrix} = \mathbf{0}, $$
 
@@ -64,7 +64,7 @@ $$ \begin{bmatrix} 3 & 0 & -1 & 0 \\ 0 & 2 & -2 & -1 \\ 0 & 0 & 8 & -6 \end{bmat
 
 $$ \mathrm{C_3H_8} + 5\,\mathrm{O_2} \longrightarrow 3\,\mathrm{CO_2} + 4\,\mathrm{H_2O}. $$
 
-Kiểm tra các nguyên tử: mỗi vế có 3 nguyên tử cacbon, 8 nguyên tử hiđro và 10 nguyên tử oxy. Mọi dạng cân bằng của phương trình đều là một bội của dạng này, vì hạng bằng 3 và có một nghiệm đặc biệt. Một phản ứng mà ma trận có hai biến tự do sẽ là hai phản ứng trộn lẫn với nhau, và các nguyên tử không đủ để xác định cách cân bằng của nó.
+Kiểm tra các nguyên tử: mỗi vế có 3 nguyên tử cacbon, 8 nguyên tử hiđrô và 10 nguyên tử oxy. Mọi dạng cân bằng của phương trình đều là một bội của dạng này, vì hạng bằng 3 và có một nghiệm đặc biệt. Một phản ứng mà ma trận có hai biến tự do sẽ là hai phản ứng trộn lẫn với nhau, và các nguyên tử không đủ để xác định cách cân bằng của nó.
 
 Phần kiểm thử của gói Go kiểm tra dạng rút gọn của cả ba hệ trong mục này, bằng số học chính xác và bằng dấu phẩy động.
 

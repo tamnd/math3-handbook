@@ -9,7 +9,7 @@ reviewed_by: ""
 Số $\omega = (1 + \sqrt{-3})/2$ không thuộc $\mathbb{Z}[\sqrt{-3}]$, nhưng nó hành xử như một số nguyên. Nó là nghiệm của $x^2 - x + 1$, một đa thức monic có hệ số nguyên, cũng như $\sqrt{-3}$ là nghiệm của $x^2 + 3$. Vành $\mathbb{Z}[\omega]$ chứa $\mathbb{Z}[\sqrt{-3}]$ với chỉ số $2$ (@fig:intx-opening). A4 đã chỉ ra rằng sự phân tích duy nhất không đúng trong vành nhỏ hơn và đúng trong vành lớn hơn. Những số nào đáng được gọi là số nguyên, và các iđêan nguyên tố của vành lớn hơn trông như thế nào khi nhìn từ các iđêan nguyên tố của vành nhỏ hơn?
 
 ::: figure fig:intx-opening {fig=a7-intx-opening width=0.6}
-Lưới $\mathbb{Z}[\omega]$ trong mặt phẳng phức, với $\omega = (1 + \sqrt{-3})/2$. Các chấm đặc tạo thành lưới con $\mathbb{Z}[\sqrt{-3}]$ có chỉ số $2$. Các chấm rỗng, chẳng hạn chính $\omega$, là các số $a + b\omega$ với $b$ lẻ.
+Dàn $\mathbb{Z}[\omega]$ trong mặt phẳng phức, với $\omega = (1 + \sqrt{-3})/2$. Các chấm đặc tạo thành dàn con $\mathbb{Z}[\sqrt{-3}]$ có chỉ số $2$. Các chấm rỗng, chẳng hạn chính $\omega$, là các số $a + b\omega$ với $b$ lẻ.
 :::
 
 Câu trả lời của chương này là tính nguyên. Một phần tử là nguyên trên một vành khi nó là nghiệm của một đa thức monic trên vành đó. Các phần tử nguyên tạo thành một vành, và một miền nguyên là đóng nguyên khi nó đã chứa mọi phần tử nguyên của trường các thương của nó. Trên một mở rộng nguyên, các iđêan nguyên tố hành xử như với $\mathbb{Z} \subset \mathbb{Z}[i]$. Mọi iđêan nguyên tố đều có một iđêan nguyên tố nằm trên nó, và các xích nâng lên được theo chiều đi lên. Khi vành cơ sở đóng nguyên, chúng cũng nâng được theo chiều đi xuống. Vì thế hai vành có cùng số chiều.

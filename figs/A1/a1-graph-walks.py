@@ -51,7 +51,12 @@ def graph(c, dx=0.0, walk=None):
     return at
 
 
-@figure("a1-graph-walks", size=(FULL, 1.9), panels=3, ratios=(2, 1.3, 1), share=False)
+ALT = ("(a) Two copies of a square graph, 1 and 2 on top, 4 and 3 below, with the diagonal 1 to 3; arrows trace 2, "
+       "1, 3, 4 and 2, 3, 1, 4. (b) A cubed, rows 4 5 5 5, 5 2 5 2, 5 5 4 5, 5 2 5 2, entry (2, 4) shaded. (c) Both "
+       "triangles shaded, each with a circular arrow.")
+
+
+@figure("a1-graph-walks", size=(FULL, 1.9), panels=3, ratios=(2, 1.3, 1), share=False, alt=ALT)
 def graph_walks(a, b, c):
     graph(a, 0.0, W24[0])
     graph(a, 2.4, W24[1])

@@ -10,7 +10,7 @@ Mục này chứng minh bổ đề năm, bổ đề con rắn và bổ đề ch�
 
 ## Săn các phần tử
 
-Một phép **săn biểu đồ** chứng minh một khẳng định về một biểu đồ giao hoán các môđun có các hàng khớp bằng cách lần theo các phần tử. Mỗi bước dùng một trong ba thao tác: áp dụng một ánh xạ và dùng một hình vuông giao hoán, dùng tính khớp để tìm một tạo ảnh, hoặc dùng việc một ánh xạ là đơn cấu hay toàn cấu. Bổ đề năm là ví dụ đầu tiên.
+Một phép **săn biểu đồ** chứng minh một khẳng định về một biểu đồ giao hoán các môđun có các hàng khớp bằng cách lần theo các phần tử. Mỗi bước dùng một trong ba thao tác: áp dụng một ánh xạ và dùng một hình vuông giao hoán, dùng tính khớp để tìm một nghịch ảnh, hoặc dùng việc một ánh xạ là đơn cấu hay toàn cấu. Bổ đề năm là ví dụ đầu tiên.
 
 ::: theorem thm:abc-five (Bổ đề năm)
 Cho $R$ là một vành, và xét một biểu đồ giao hoán các $R$-môđun
@@ -73,7 +73,7 @@ Tính khớp tại $\operatorname{coker} a$: lớp của $\delta(z)$ được g�
 @fig:abc-snake cho thấy cách dựng $\delta$, và một ví dụ trong đó $\delta$ là một đẳng cấu.
 
 ::: figure fig:abc-snake {fig=f6-abc-snake width=0.95}
-Bổ đề con rắn: một ánh xạ giữa các hàng khớp cho một dãy khớp sáu số hạng đi qua các hạt nhân và các đối hạt nhân của các ánh xạ dọc. Bên trái: các hàng $A \to B \to C \to 0$ và $0 \to A' \to B' \to C'$ với các ánh xạ dọc $a$, $b$, $c$. Ánh xạ nối $\delta \colon \ker c \to \operatorname{coker} a$ nâng $z$ lên $y$ trong $B$, gửi $y$ qua $b$ vào ảnh của $A'$, và lấy lớp của tạo ảnh trong $\operatorname{coker} a$. Bên phải: cả hai hàng đều là $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, và các ánh xạ dọc là $0$, $2$ và $0$. Mỗi nhóm trong sáu nhóm có $2$ phần tử, và $\delta$ là một đẳng cấu. Chương trình kiểm tra rằng các hình vuông giao hoán và các hàng khớp, kiểm tra rằng $\delta$ không phụ thuộc vào phần tử nâng, và kiểm tra tính khớp tại bốn vị trí bên trong của dãy.
+Bổ đề con rắn: một ánh xạ giữa các hàng khớp cho một dãy khớp sáu số hạng đi qua các hạt nhân và các đối hạt nhân của các ánh xạ dọc. Bên trái: các hàng $A \to B \to C \to 0$ và $0 \to A' \to B' \to C'$ với các ánh xạ dọc $a$, $b$, $c$. Ánh xạ nối $\delta \colon \ker c \to \operatorname{coker} a$ nâng $z$ lên $y$ trong $B$, gửi $y$ qua $b$ vào ảnh của $A'$, và lấy lớp của nghịch ảnh trong $\operatorname{coker} a$. Bên phải: cả hai hàng đều là $0 \to \mathbb{Z}/2 \to \mathbb{Z}/4 \to \mathbb{Z}/2 \to 0$, và các ánh xạ dọc là $0$, $2$ và $0$. Mỗi nhóm trong sáu nhóm có $2$ phần tử, và $\delta$ là một đẳng cấu. Chương trình kiểm tra rằng các hình vuông giao hoán và các hàng khớp, kiểm tra rằng $\delta$ không phụ thuộc vào phần tử nâng, và kiểm tra tính khớp tại bốn vị trí bên trong của dãy.
 :::
 
 Sau đây là ba ví dụ.

@@ -40,10 +40,10 @@ $$ N(r) = \lvert b \rvert^2 \, \Bigl\lvert \frac ab - q \Bigr\rvert^2 \leq N(b) 
 ::: lean prop:ufd-gaussian-euclidean
 :::
 
-Nói bằng lời: $q$ là điểm lưới gần $a/b$ nhất, và số dư bằng $b$ nhân với sai số. Sai số nằm trong một hình vuông cạnh 1 quanh $q$, nên độ dài của nó không quá $\sqrt 2 / 2$ (@fig:ufd-division-gaussian).
+Nói bằng lời: $q$ là điểm dàn gần $a/b$ nhất, và số dư bằng $b$ nhân với sai số. Sai số nằm trong một hình vuông cạnh 1 quanh $q$, nên độ dài của nó không quá $\sqrt 2 / 2$ (@fig:ufd-division-gaussian).
 
 ::: figure fig:ufd-division-gaussian {fig=a4-ufd-division-gaussian width=0.9}
-Phép chia $a = 11 + 3i$ cho $b = 1 + 8i$. Trái: thương $a/b \approx 0.54 - 1.31i$ trong mặt phẳng, và điểm lưới gần nhất $q = 1 - i$. Mọi điểm của hình vuông được tô đậm cách $q$ không quá $\sqrt 2/2$. Phải: số dư $r = a - qb = 2 - 4i$ nằm trong đĩa bán kính $\lvert b \rvert / \sqrt 2$, với $N(r) = 20 \leq 65/2$.
+Phép chia $a = 11 + 3i$ cho $b = 1 + 8i$. Trái: thương $a/b \approx 0.54 - 1.31i$ trong mặt phẳng, và điểm dàn gần nhất $q = 1 - i$. Mọi điểm của hình vuông được tô đậm cách $q$ không quá $\sqrt 2/2$. Phải: số dư $r = a - qb = 2 - 4i$ nằm trong đĩa bán kính $\lvert b \rvert / \sqrt 2$, với $N(r) = 20 \leq 65/2$.
 :::
 
 ## Phép chia trong mã

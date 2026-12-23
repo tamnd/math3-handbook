@@ -27,7 +27,7 @@ Khi đó $f \colon X \to [0, 1]$ liên tục. Hơn nữa $f \le r$ trên $\overl
 :::
 
 ::: proof
-Trước hết là hai bất đẳng thức. Cho $x \in \overline{U_r}$. Với mỗi $s \in D$ có $s > r$ ta có $x \in \overline{U_r} \subseteq U_s$, nên $f(x) \le s$. Những $s$ như vậy đến gần $r$ bao nhiêu tùy ý khi $r < 1$, nên $f(x) \le r$; khi $r = 1$ chặn này là hiển nhiên. Tiếp theo cho $x \notin U_r$. Với $s < r$ trong $D$ ta có $U_s \subseteq \overline{U_s} \subseteq U_r$, nên $x \notin U_s$. Vậy mỗi $s$ có $x \in U_s$ đều lớn hơn $r$, và $f(x) \ge r$.
+Trước hết là hai bất đẳng thức. Cho $x \in \overline{U_r}$. Với mỗi $s \in D$ có $s > r$ ta có $x \in \overline{U_r} \subseteq U_s$, nên $f(x) \le s$. Những $s$ như vậy đến gần $r$ bao nhiêu tùy ý khi $r < 1$, nên $f(x) \le r$; khi $r = 1$ cận này là hiển nhiên. Tiếp theo cho $x \notin U_r$. Với $s < r$ trong $D$ ta có $U_s \subseteq \overline{U_s} \subseteq U_r$, nên $x \notin U_s$. Vậy mỗi $s$ có $x \in U_s$ đều lớn hơn $r$, và $f(x) \ge r$.
 
 Theo @prop:tmap-subbasis-test, chỉ cần chứng minh các tập $f^{-1}([0, a))$ và $f^{-1}((b, 1])$ mở, vì các tập $[0, a)$ và $(b, 1]$ tạo thành một tiền cơ sở của $[0, 1]$. Lấy $0 < a \le 1$; với $a > 1$ tập thứ nhất là $X$. Nếu $f(x) < a$, thì theo định nghĩa của cận dưới đúng, có một $r \in D$ với $r < a$ và $x \in U_r$. Ngược lại, $x \in U_r$ với $r < a$ cho $f(x) \le r < a$. Vậy
 $$ f^{-1}([0, a)) = \bigcup_{r \in D, \, r < a} U_r , $$

@@ -16,11 +16,11 @@ Max Deuring phân loại các vành tự đồng cấu của đường cong elip
 
 ## Đi tiếp từ đây
 
-Chương 7 dùng các nhóm $E(\mathbb{F}_p)$ cho mật mã học và cho phương pháp phân tích thừa số của Lenstra, nơi chặn Hasse kiểm soát cấp của các nhóm. Chương 9 chứng minh các sự kiện của @prop:ecff-degree, khi đã có các kết quả được trích dẫn về đối ngẫu và về vi phân. Chương 10 giải thích công thức $a_p = 2A$ của Gauss bằng phép nhân phức. Ở Chương 12, các số $a_p$ với mọi số nguyên tố $p$ dựng nên hàm $L$ của một đường cong trên $\mathbb{Q}$.
+Chương 7 dùng các nhóm $E(\mathbb{F}_p)$ cho mật mã học và cho phương pháp phân tích thừa số của Lenstra, nơi cận Hasse kiểm soát cấp của các nhóm. Chương 9 chứng minh các sự kiện của @prop:ecff-degree, khi đã có các kết quả được trích dẫn về đối ngẫu và về vi phân. Chương 10 giải thích công thức $a_p = 2A$ của Gauss bằng phép nhân phức. Ở Chương 12, các số $a_p$ với mọi số nguyên tố $p$ dựng nên hàm $L$ của một đường cong trên $\mathbb{Q}$.
 
 ## Sách khác
 
-[@silverman2009, Chapter V] chứng minh chặn Hasse (Theorem V.1.1), cùng tính hữu tỉ của hàm zeta và giả thuyết Riemann cho đường cong eliptic (Section V.2). Sách cũng cho nhiều mô tả của các đường cong siêu kỳ dị (Theorem V.3.1). [@silvermantate2015, Chapter 4] đếm điểm trên trường hữu hạn ở mức của chương này, kèm phép rút gọn các đường cong trên $\mathbb{Q}$.
+[@silverman2009, Chapter V] chứng minh cận Hasse (Theorem V.1.1), cùng tính hữu tỉ của hàm zeta và giả thuyết Riemann cho đường cong eliptic (Section V.2). Sách cũng cho nhiều mô tả của các đường cong siêu kỳ dị (Theorem V.3.1). [@silvermantate2015, Chapter 4] đếm điểm trên trường hữu hạn ở mức của chương này, kèm phép rút gọn các đường cong trên $\mathbb{Q}$.
 
 Trong Mathlib [@mathlib2026], `WeierstrassCurve.baseChange` chuyển một đường cong từ $\mathbb{F}_q$ sang một mở rộng như $\mathbb{F}_{q^n}$. Với một đường cong trên một trường địa phương có rút gọn tốt, `WeierstrassCurve.localPolynomial` là đa thức $1 - aT + qT^2$ của @eq:ecff-zeta-rational cho đường cong rút gọn, và `WeierstrassCurve.localEulerFactor` là nhân tử Euler dựng từ nó.
 

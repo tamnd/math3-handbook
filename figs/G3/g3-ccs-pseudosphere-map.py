@@ -21,7 +21,7 @@ VMAX = 5.0
 
 
 def psi(s):
-    return math.acosh(math.exp(s)) - math.sqrt(1 - math.exp(-2 * s))
+    return math.acosh(max(1.0, math.exp(s))) - math.sqrt(max(0.0, 1 - math.exp(-2 * s)))
 
 
 def phi(u, v):

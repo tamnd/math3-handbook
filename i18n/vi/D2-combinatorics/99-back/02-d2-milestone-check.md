@@ -24,7 +24,7 @@ Bài kiểm tra này kiểm tra cột mốc của cuốn sách: bạn có thể 
 
 7. Gọi $t_n$ là số cách lát domino một dải $3 \times n$. Vì sao $t_n = 0$ với $n$ lẻ? Tính $t_4$ và $t_6$ từ hệ thức truy hồi $t_n = 4 t_{n-2} - t_{n-4}$, và tìm tốc độ tăng của $t_{2m}$ khi $m$ tăng.
 8. Dùng phương pháp ký hiệu để tìm hàm sinh của các hợp thành của $n$ thành các phần lẻ, và số các hợp thành đó với $n = 6$. Sau đó tìm hàm sinh của các phân hoạch của $n$ có mọi phần không quá 3, và số các phân hoạch đó với $n = 6$.
-9. Tìm hàm sinh mũ của các phép đối hợp của $[n]$, và số phép đối hợp của $[5]$. Sau đó dùng logarit của chuỗi của mọi đồ thị được gán nhãn để tìm số đồ thị liên thông được gán nhãn trên $[4]$.
+9. Tìm hàm sinh mũ của các phép đối hợp của $[n]$, và số phép đối hợp của $[5]$. Sau đó dùng lôgarit của chuỗi của mọi đồ thị được gán nhãn để tìm số đồ thị liên thông được gán nhãn trên $[4]$.
 
 ## Thứ tự và đối xứng
 

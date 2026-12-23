@@ -61,6 +61,6 @@ Trong gói examples/F2/fol kiểu `Structure` lưu một cấu trúc hữu hạn
 
 ::: check chk:fol-structures
 1. Trong $\mathfrak{A}$, hãy tính $f^{\mathfrak{A}}(f^{\mathfrak{A}}(c^{\mathfrak{A}}))$, và liệt kê các phần tử $b$ với $(b, 2) \in R^{\mathfrak{A}}$.
-2. Có bao nhiêu cấu trúc cho ngôn ngữ $\{<\}$ có miền $\{0, 1, 2\}$? Bao nhiêu trong số đó diễn giải $<$ là một thứ tự toàn phần chặt?
+2. Có bao nhiêu cấu trúc cho ngôn ngữ $\{<\}$ có miền $\{0, 1, 2\}$? Bao nhiêu trong số đó diễn giải $<$ là một thứ tự toàn phần ngặt?
 3. Có cấu trúc nào cho $\{c, f, R\}$ với miền $\varnothing$ không? Với một phần tử thì sao?
 :::

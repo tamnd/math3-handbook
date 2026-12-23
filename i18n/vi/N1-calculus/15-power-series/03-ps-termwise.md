@@ -92,7 +92,7 @@ $$ \ln 2 = \sum_{n=1}^\infty \frac{1}{n \, 2^n} = \frac12 + \frac18 + \frac{1}{2
 ::: example ex:ps-ln2 (Mười số hạng cho ln 2)
 Phần đuôi sau $N$ số hạng là
 $$ \sum_{n > N} \frac{1}{n \, 2^n} \le \frac{1}{N + 1} \sum_{n > N} \frac{1}{2^n} = \frac{1}{(N + 1) \, 2^N} . $$
-Với $N = 10$, tổng riêng là $0.693064856\dots$ và chặn là $8.88 \times 10^{-5}$. Vì $\ln 2 = 0.693147180\dots$, sai số là $8.23 \times 10^{-5}$, gần với chặn. Hai mươi số hạng cho sai số nhỏ hơn $4.6 \times 10^{-8}$.
+Với $N = 10$, tổng riêng là $0.693064856\dots$ và cận là $8.88 \times 10^{-5}$. Vì $\ln 2 = 0.693147180\dots$, sai số là $8.23 \times 10^{-5}$, gần với cận. Hai mươi số hạng cho sai số nhỏ hơn $4.6 \times 10^{-8}$.
 :::
 
 ::: pitfall pit:ps-termwise-ends

@@ -65,7 +65,7 @@ Ai phân tích được $n$ thì tính được $d$, như Bob đã làm trong F1
 - Các số nguyên tố dùng chung. Nếu hai khóa $n_1$ và $n_2$ có chung một số nguyên tố, thì $\gcd(n_1, n_2)$ để lộ nó, chỉ trong chốc lát. Các thiết bị có nguồn số ngẫu nhiên kém đã tạo ra những khóa như thế.
 - Các tin nhắn nhỏ. Với $e = 3$ và $m < n^{1/3}$, $c = m^3$ như một số nguyên, và căn bậc ba của nó là $m$. Các hệ thống thực tế độn vào mỗi tin nhắn các bit ngẫu nhiên (@pit:pc-rsa-toy).
 
-Mối đe dọa lớn nhất là một loại máy mới. Năm 1994, Shor tìm ra một thuật toán phân tích $n$ trong thời gian đa thức theo số chữ số của nó trên một máy tính lượng tử [@shor1997]. Nó tìm cấp của một phần tử khả nghịch modulo $n$, và cấp đó cho một ước, gần giống như trong @exr:prt-order-factor. Chưa có máy tính lượng tử nào gần đạt kích cỡ mà việc này cần. Dù vậy, tháng 8 năm 2024, NIST đã công bố FIPS 203, một tiêu chuẩn trao đổi khóa dựa trên lưới thay vì phân tích thừa số [@fips203].
+Mối đe dọa lớn nhất là một loại máy mới. Năm 1994, Shor tìm ra một thuật toán phân tích $n$ trong thời gian đa thức theo số chữ số của nó trên một máy tính lượng tử [@shor1997]. Nó tìm cấp của một phần tử khả nghịch modulo $n$, và cấp đó cho một ước, gần giống như trong @exr:prt-order-factor. Chưa có máy tính lượng tử nào gần đạt kích cỡ mà việc này cần. Dù vậy, tháng 8 năm 2024, NIST đã công bố FIPS 203, một tiêu chuẩn trao đổi khóa dựa trên dàn thay vì phân tích thừa số [@fips203].
 
 ::: check chk:prt-rsa
 1. Kiểm tra $d_p$, $d_q$ và $q'$ trong ví dụ ở trên.

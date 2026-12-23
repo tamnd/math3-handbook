@@ -43,7 +43,7 @@ Một phân bố $Q$ với @eq:pfs-parametrix được gọi là một *parametr
 
 *Toán tử Laplace.* Khi $n \ge 2$, hàm $\Phi$ trơn ngoài $0$. Vậy $\Delta$ là hypoelliptic. Nói riêng, một phân bố $u$ trên $U$ với $\Delta u = 0$ là một hàm điều hòa. Đây lại là bổ đề Weyl, bây giờ cho mọi phân bố.
 
-*Toán tử nhiệt.* Hàm $E$ của @eq:pfs-heat trơn khi $t \ne 0$. Gần một điểm $(x_0, 0)$ với $x_0 \ne 0$, mỗi đạo hàm của $K_t(x)$ không vượt quá $Ct^{-N} e^{-|x|^2/(4t)}$ khi $t > 0$ nhỏ, với $C$ và $N$ nào đó. Chặn này dần tới $0$ khi $t \to 0$, đều với $|x| \ge \frac{|x_0|}{2}$. Vậy mọi đạo hàm của $E$ nối liên tục với $0$, và $E$ trơn ngoài gốc tọa độ. Mỗi phân bố là nghiệm của phương trình truyền nhiệt trên một tập mở của $\mathbb{R}^n \times \mathbb{R}$ là một hàm trơn trên tập đó.
+*Toán tử nhiệt.* Hàm $E$ của @eq:pfs-heat trơn khi $t \ne 0$. Gần một điểm $(x_0, 0)$ với $x_0 \ne 0$, mỗi đạo hàm của $K_t(x)$ không vượt quá $Ct^{-N} e^{-|x|^2/(4t)}$ khi $t > 0$ nhỏ, với $C$ và $N$ nào đó. Cận này dần tới $0$ khi $t \to 0$, đều với $|x| \ge \frac{|x_0|}{2}$. Vậy mọi đạo hàm của $E$ nối liên tục với $0$, và $E$ trơn ngoài gốc tọa độ. Mỗi phân bố là nghiệm của phương trình truyền nhiệt trên một tập mở của $\mathbb{R}^n \times \mathbb{R}$ là một hàm trơn trên tập đó.
 
 *Toán tử sóng.* Giá của $W$ chứa mặt $|x| = t$, và $W$ không trơn tại đó. Theo chiều đảo trong @thm:pfs-hypoelliptic, $\Box$ không phải là hypoelliptic.
 

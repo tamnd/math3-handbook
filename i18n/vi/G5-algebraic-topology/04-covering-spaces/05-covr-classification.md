@@ -25,7 +25,7 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ phủ với $\tilde{X}$ đơn
 :::
 
 ::: proposition prop:covr-hawaiian (Bông tai Hawaii)
-Với $n \ge 1$, cho $C_n \subseteq \mathbb{R}^2$ là đường tròn bán kính $1/n$ với tâm $(1/n, 0)$, và cho $W = \bigcup_{n \ge 1} C_n$, với tôpô không gian con của $\mathbb{R}^2$. Khi đó $W$ liên thông đường và liên thông đường địa phương, nhưng không nửa địa phương đơn liên. Vậy $W$ không có không gian phủ đơn liên nào.
+Với $n \ge 1$, cho $C_n \subseteq \mathbb{R}^2$ là đường tròn bán kính $1/n$ với tâm $(1/n, 0)$, và cho $W = \bigcup_{n \ge 1} C_n$, với tôpô con của $\mathbb{R}^2$. Khi đó $W$ liên thông đường và liên thông đường địa phương, nhưng không nửa địa phương đơn liên. Vậy $W$ không có không gian phủ đơn liên nào.
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ Ba sự kiện sau được suy ra.
 
 Theo sự kiện 3, các tập $U_{[\gamma]}$ tạo thành một cơ sở của một tôpô trên $\tilde{X}$, và ta trang bị cho $\tilde{X}$ tôpô này.
 
-*Ánh xạ $p$ là một ánh xạ phủ.* Cho $U \in \mathcal{U}$. Các tập $V \in \mathcal{U}$ với $V \subseteq U$ tạo thành một cơ sở của $U$. Các tập $V_{[\gamma']}$ với các $V$ như vậy và $[\gamma'] \in U_{[\gamma]}$ nằm trong $U_{[\gamma]}$, theo sự kiện 2, và theo sự kiện 3 chúng tạo thành một cơ sở của $U_{[\gamma]}$. Song ánh $U_{[\gamma]} \to U$ của sự kiện 1 biến $V_{[\gamma']}$ lên $V$, và tạo ảnh của $V$ là hợp của các tập $V_{[\gamma']}$ với $[\gamma'] \in U_{[\gamma]}$ và $\gamma'(1) \in V$. Vậy song ánh này và nghịch đảo của nó biến tập mở thành tập mở, và nó là một phép đồng phôi. Tạo ảnh $p^{-1}(U)$ là hợp của các tập $U_{[\gamma]}$ với $\gamma(1) \in U$. Hai tập trong số đó hoặc bằng nhau hoặc rời nhau: một điểm chung $[\gamma'']$ cho $U_{[\gamma]} = U_{[\gamma'']} = U_{[\gamma']}$, theo sự kiện 2. Vậy $U$ được phủ đều, và $p$ là một ánh xạ phủ, vì $\mathcal{U}$ phủ $X$.
+*Ánh xạ $p$ là một ánh xạ phủ.* Cho $U \in \mathcal{U}$. Các tập $V \in \mathcal{U}$ với $V \subseteq U$ tạo thành một cơ sở của $U$. Các tập $V_{[\gamma']}$ với các $V$ như vậy và $[\gamma'] \in U_{[\gamma]}$ nằm trong $U_{[\gamma]}$, theo sự kiện 2, và theo sự kiện 3 chúng tạo thành một cơ sở của $U_{[\gamma]}$. Song ánh $U_{[\gamma]} \to U$ của sự kiện 1 biến $V_{[\gamma']}$ lên $V$, và nghịch ảnh của $V$ là hợp của các tập $V_{[\gamma']}$ với $[\gamma'] \in U_{[\gamma]}$ và $\gamma'(1) \in V$. Vậy song ánh này và nghịch đảo của nó biến tập mở thành tập mở, và nó là một phép đồng phôi. Nghịch ảnh $p^{-1}(U)$ là hợp của các tập $U_{[\gamma]}$ với $\gamma(1) \in U$. Hai tập trong số đó hoặc bằng nhau hoặc rời nhau: một điểm chung $[\gamma'']$ cho $U_{[\gamma]} = U_{[\gamma'']} = U_{[\gamma']}$, theo sự kiện 2. Vậy $U$ được phủ đều, và $p$ là một ánh xạ phủ, vì $\mathcal{U}$ phủ $X$.
 
 *Không gian $\tilde{X}$ đơn liên.* Đặt $\tilde{x}_0 = [c]$, lớp của đường hằng tại $x_0$. Với một đường $\gamma$ từ $x_0$ và $t \in I$, đặt $\gamma_t(s) = \gamma(t s)$. Đường $\tilde{\gamma}(t) = [\gamma_t]$ trong $\tilde{X}$ liên tục: nếu $\gamma$ biến một khoảng $J$ quanh $t_0$ vào một tập $U \in \mathcal{U}$, thì với $t \in J$, $[\gamma_t]$ nằm trong $U_{[\gamma_{t_0}]}$, và ở đó $\tilde{\gamma} = (p|_{U_{[\gamma_{t_0}]}})^{-1} \circ \gamma$. Vậy $\tilde{\gamma}$ là phép nâng của $\gamma$ từ $\tilde{x}_0$, và nó kết thúc tại $[\gamma]$. Điều này chỉ ra rằng $\tilde{X}$ liên thông đường. Nếu $\gamma$ là một vòng và phép nâng $\tilde{\gamma}$ của nó là một vòng, thì $[\gamma] = \tilde{\gamma}(1) = [c]$. Theo @prop:covr-injective, $p_* \pi_1(\tilde{X}, \tilde{x}_0)$ tầm thường, và vì $p_*$ là đơn ánh, $\tilde{X}$ đơn liên.
 
@@ -97,7 +97,7 @@ Sự phân loại cho đường tròn. (a) Một số nhóm con của $\pi_1(S^1
 :::
 
 ::: example ex:covr-classification-examples (Các không gian phủ của những không gian quen thuộc)
-Các nhóm con của $\pi_1(S^1) = \mathbb{Z}$ là $0$ và $n \mathbb{Z}$ với $n \ge 1$. Vậy mỗi không gian phủ liên thông đường của đường tròn đẳng cấu với $\mathbb{R} \to S^1$ hoặc với $z \mapsto z^n$. Với $n \ge 2$, nhóm $\pi_1(\mathbb{R}P^n) = \mathbb{Z}/2$ có hai nhóm con, nên $\mathbb{R}P^n$ có hai không gian phủ liên thông đường: chính nó và $S^n$. Các nhóm con chỉ số $k$ trong $\pi_1(T^2) = \mathbb{Z}^2$ là các lưới con chỉ số $k$, và mỗi lưới con cho một mặt xuyến với một ánh xạ phủ $k$ lá tới $T^2$. Chẳng hạn dàn sinh bởi $(2, 0)$ và $(0, 3)$ cho ánh xạ $(x, y) \mapsto (2 x, 3 y)$ của mặt phẳng, đọc trên $\mathbb{R}^2 / \mathbb{Z}^2$, với $6$ lá (@exr:covr-torus-six).
+Các nhóm con của $\pi_1(S^1) = \mathbb{Z}$ là $0$ và $n \mathbb{Z}$ với $n \ge 1$. Vậy mỗi không gian phủ liên thông đường của đường tròn đẳng cấu với $\mathbb{R} \to S^1$ hoặc với $z \mapsto z^n$. Với $n \ge 2$, nhóm $\pi_1(\mathbb{R}P^n) = \mathbb{Z}/2$ có hai nhóm con, nên $\mathbb{R}P^n$ có hai không gian phủ liên thông đường: chính nó và $S^n$. Các nhóm con chỉ số $k$ trong $\pi_1(T^2) = \mathbb{Z}^2$ là các dàn con chỉ số $k$, và mỗi dàn con cho một mặt xuyến với một ánh xạ phủ $k$ lá tới $T^2$. Chẳng hạn dàn sinh bởi $(2, 0)$ và $(0, 3)$ cho ánh xạ $(x, y) \mapsto (2 x, 3 y)$ của mặt phẳng, đọc trên $\mathbb{R}^2 / \mathbb{Z}^2$, với $6$ lá (@exr:covr-torus-six).
 :::
 
 ::: check chk:covr-classification

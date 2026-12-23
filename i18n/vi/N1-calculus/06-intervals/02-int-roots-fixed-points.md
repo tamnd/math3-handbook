@@ -23,7 +23,7 @@ vì $|x|^j \ge |x|$ khi $j \ge 1$. Khi đó $p(x) = x^n (1 + r(x))$, trong đó 
 ::: lean prop:odd-degree-root
 :::
 
-Với $x^3 - 10x^2 - 5$, chứng minh cho $S = 15$ và $M = 30$. Khi đó $p(30) = 17995 > 0$ và $p(-30) = -36005 < 0$. Chặn này còn rộng: nghiệm nằm giữa 10 và 11, vì $p(10) = -5$ và $p(11) = 116$.
+Với $x^3 - 10x^2 - 5$, chứng minh cho $S = 15$ và $M = 30$. Khi đó $p(30) = 17995 > 0$ và $p(-30) = -36005 < 0$. Cận này còn rộng: nghiệm nằm giữa 10 và 11, vì $p(10) = -5$ và $p(11) = 116$.
 
 Điểm bất động là ứng dụng thứ hai. Một ánh xạ biến một khoảng vào chính nó làm dịch chuyển hầu hết các điểm. Câu hỏi là có điểm nào đứng yên tại chỗ hay không.
 

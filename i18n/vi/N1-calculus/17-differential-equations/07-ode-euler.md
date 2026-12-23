@@ -57,7 +57,7 @@ Cuối cùng $1 + hL \le e^{hL}$, nên $(1 + hL)^k \le e^{Lkh} = e^{L(x_k - x_0)
 ::: lean prop:euler-method-error
 :::
 
-Vậy tại một điểm $x$ cố định, sai số không vượt quá một hằng số nhân với $h$: nếu bước giảm một nửa thì chặn cũng giảm một nửa. Một phương pháp có tính chất này có cấp 1. Với $y' = y$ trên $[0, 1]$ ta có $L = 1$ và $|y''| = e^x \le e$, nên chặn tại $x = 1$ là $\tfrac12 e (e - 1)\, h = 2.34\, h$. Sai số thực sự gần với $\tfrac12 e\, h = 1.36\, h$.
+Vậy tại một điểm $x$ cố định, sai số không vượt quá một hằng số nhân với $h$: nếu bước giảm một nửa thì cận cũng giảm một nửa. Một phương pháp có tính chất này có cấp 1. Với $y' = y$ trên $[0, 1]$ ta có $L = 1$ và $|y''| = e^x \le e$, nên cận tại $x = 1$ là $\tfrac12 e (e - 1)\, h = 2.34\, h$. Sai số thực sự gần với $\tfrac12 e\, h = 1.36\, h$.
 
 ## Phương pháp Heun
 
@@ -101,7 +101,7 @@ Phương trình logistic $y' = y(1 - y)$, $y(0) = 0.1$ cho cùng một bức tra
 Mỗi bước cũng thêm một sai số làm tròn khoảng $10^{-16}$ trong `float64`. Với $y' = y$, ngay cả $n = 10^9$ bước cũng cho sai số $1.359 \times 10^{-9}$ tại $x = 1$, bằng $\tfrac12 e h$ tới bốn chữ số, nên ở đây sai số làm tròn chưa có ảnh hưởng.
 
 ::: pitfall pit:ode-euler-unstable (Một bước nhỏ chưa đủ nhỏ)
-Với $y' = -20y$, $y(0) = 1$, nghiệm $e^{-20x}$ giảm nhanh. Phương pháp Euler cho $y_k = (1 - 20h)^k$. Với $h = 0.125$ đây là $(-1.5)^k$, dao động và lớn dần: $y_{8} = 25.6$ tại $x = 1$, nơi nghiệm bằng $2 \times 10^{-9}$. Các giá trị chỉ giảm khi $h < 0.1$. Chặn sai số @eq:ode-euler-bound vẫn đúng, nhưng với $L = 20$ thừa số $e^{20}$ của nó làm nó trở nên vô dụng. Những phương trình như vậy được gọi là phương trình cứng, và chúng cần các phương pháp khác (@exr:ode-euler-stability).
+Với $y' = -20y$, $y(0) = 1$, nghiệm $e^{-20x}$ giảm nhanh. Phương pháp Euler cho $y_k = (1 - 20h)^k$. Với $h = 0.125$ đây là $(-1.5)^k$, dao động và lớn dần: $y_{8} = 25.6$ tại $x = 1$, nơi nghiệm bằng $2 \times 10^{-9}$. Các giá trị chỉ giảm khi $h < 0.1$. Cận sai số @eq:ode-euler-bound vẫn đúng, nhưng với $L = 20$ thừa số $e^{20}$ của nó làm nó trở nên vô dụng. Những phương trình như vậy được gọi là phương trình cứng, và chúng cần các phương pháp khác (@exr:ode-euler-stability).
 :::
 
 ::: check chk:ode-euler

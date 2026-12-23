@@ -63,7 +63,7 @@ Lấy xích của @ex:mk-two-state với $0 < a, b \le 1$, sao cho trạng thái
 :::
 
 ::: exercise exr:erg-sqrt-n {level=2}
-1. Cho $0 \le a < b \le 1$. Chứng minh rằng số các $n$ với $m^2 \le n < (m + 1)^2$ và $\sqrt n - m \in [a, b)$ là $2m(b - a) + O(1)$, với một chặn không phụ thuộc vào $m$.
+1. Cho $0 \le a < b \le 1$. Chứng minh rằng số các $n$ với $m^2 \le n < (m + 1)^2$ và $\sqrt n - m \in [a, b)$ là $2m(b - a) + O(1)$, với một cận không phụ thuộc vào $m$.
 2. Suy ra rằng $\sqrt n$ phân bố đều modulo $1$, với $D_N^* = O(1/\sqrt N)$.
 3. Chứng minh rằng $\log n$ không phân bố đều modulo $1$.
 :::

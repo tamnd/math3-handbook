@@ -18,7 +18,12 @@ def rule(n):
 check("step 10", rule(10), 31)
 
 
-@figure("s8-grw-table", size=(FULL, 1.9))
+ALT = ("A table with two rows, step and sticks. Steps 1 to 5 have 4, 7, 10, 13 and 16 sticks, with arcs marked +3 "
+       "above, going from each step to the next. Then a column with three dots, and a tinted last column: step 10, "
+       "31 sticks, with 1 + 3 times 10 written under it.")
+
+
+@figure("s8-grw-table", size=(FULL, 1.9), alt=ALT)
 def tab(c):
     kid(c)
     w, head = 0.85, 1.6

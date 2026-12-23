@@ -119,7 +119,7 @@ for c := uint32(0); c <= s.Full(); c++ {
 Phép kiểm tra cho hai tập đóng cũng vậy, với $H(C) \cap H(D) = \varnothing$ cho các tập đóng rời nhau $C$ và $D$. @fig:sax-finite cho các số đếm mà chương trình tìm được khi $n \le 5$. Các tôpô $T_0$ trên $n$ điểm chính là các thứ tự bộ phận trên $n$ điểm, với $x \le y$ khi $x \in U_y$, và số lượng của chúng là $1, 3, 19, 219, 4231$. Số các tôpô tách điểm khỏi tập đóng là $1, 2, 5, 15, 52$. Đây là số các phân hoạch của một tập $n$ điểm, và @exr:sax-classify-compute yêu cầu bạn giải thích vì sao.
 
 ::: figure fig:sax-finite {fig=g1-sax-finite width=0.95}
-Các tôpô trên $n$ điểm với $n = 1$ đến $5$, theo thang logarit. Với mỗi $n$, các cột đếm mọi tôpô, các tôpô tách các tập đóng rời nhau, các tôpô $T_0$, các tôpô tách điểm khỏi tập đóng, và các tôpô $T_1$. Số đếm cuối cùng luôn là $1$.
+Các tôpô trên $n$ điểm với $n = 1$ đến $5$, theo thang lôgarit. Với mỗi $n$, các cột đếm mọi tôpô, các tôpô tách các tập đóng rời nhau, các tôpô $T_0$, các tôpô tách điểm khỏi tập đóng, và các tôpô $T_1$. Số đếm cuối cùng luôn là $1$.
 :::
 
 ::: check chk:sax-t-axioms

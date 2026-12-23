@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="73.01pt" viewBox="0 0 377.67 73.01">
 <!-- figure s2-head-practice from figs/S2/s2-head-practice.py, function practice; fig:head-practice -->
-<metadata id="m3-figure">{"name": "s2-head-practice", "source": "figs/S2/s2-head-practice.py", "function": "practice", "labels": ["fig:head-practice"], "sha256": "749f411e17949ba183601f926492a35433b80e3f57638b3b52832cd9ed6d377b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-practice", "source": "figs/S2/s2-head-practice.py", "function": "practice", "labels": ["fig:head-practice"], "sha256": "cb202cbcd22d30a2ef76e3b95e68e939b6451d3855a87d82280bce2eced4c8ad", "alt": "Two empty number lines, side by side. (a) From 34, a hop +20 to a dashed box A, then a hop +5 to a dashed box B. (b) From 72, a hop −30 to the left to a dashed box C, then a hop −4 to a dashed box D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

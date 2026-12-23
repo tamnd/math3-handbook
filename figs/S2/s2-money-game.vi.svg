@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="67.36pt" viewBox="0 0 377.77 67.36">
 <!-- figure s2-money-game from figs/S2/s2-money-game.py, function game; fig:money-game -->
-<metadata id="m3-figure">{"name": "s2-money-game", "source": "figs/S2/s2-money-game.py", "function": "game", "labels": ["fig:money-game"], "sha256": "7cba78d540f36f68c54ca5e46b3dbb2cd39ef2a7d9ffb3849425359ba4937fdd"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-game", "source": "figs/S2/s2-money-game.py", "function": "game", "labels": ["fig:money-game"], "sha256": "71518f8bf18ca3d09bf4504ce902a30543ea58e3c48efa667dd9f2e7e537858f", "alt": "Ba nhóm từ trái sang phải: giá, một nhãn ghi 23; đã trả, một tờ tiền 50; và tiền thừa: 27, gồm một tờ tiền 20 và các đồng xu 5 và 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

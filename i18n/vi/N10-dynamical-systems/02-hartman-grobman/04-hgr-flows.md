@@ -17,7 +17,7 @@ Dời $\mathbf{p}$ về $\mathbf{0}$ và viết $\mathbf{f}(\mathbf{x}) = B\math
 
 *Ánh xạ thời gian một là một nhiễu nhỏ của $e^B$.* Phương pháp biến thiên hằng số viết nghiệm thành
 $$ \varphi_t(\mathbf{x}) = e^{tB} \mathbf{x} + \int_0^t e^{(t - \sigma) B} \tilde F(\varphi_\sigma(\mathbf{x})) \, d\sigma . $$ {#eq:hgr-voc}
-Vậy $\varphi_1 = e^B + R$, trong đó $R$ là tích phân tại $t = 1$. Cho $\beta = \lVert B \rVert$. Chặn của $\tilde F$ cho $\lVert R \rVert_\infty \le e^{\beta} \lVert \tilde F \rVert_\infty$. Bất đẳng thức Grönwall (@thm:dep-gronwall) chỉ ra rằng $\varphi_\sigma$ có hằng số Lipschitz $e^{\sigma(\beta + \delta)}$, nên $R$ có hằng số Lipschitz $\delta e^{2\beta + \delta}$. Hằng số này nhỏ tùy ý khi $\delta$ nhỏ.
+Vậy $\varphi_1 = e^B + R$, trong đó $R$ là tích phân tại $t = 1$. Cho $\beta = \lVert B \rVert$. Cận của $\tilde F$ cho $\lVert R \rVert_\infty \le e^{\beta} \lVert \tilde F \rVert_\infty$. Bất đẳng thức Grönwall (@thm:dep-gronwall) chỉ ra rằng $\varphi_\sigma$ có hằng số Lipschitz $e^{\sigma(\beta + \delta)}$, nên $R$ có hằng số Lipschitz $\delta e^{2\beta + \delta}$. Hằng số này nhỏ tùy ý khi $\delta$ nhỏ.
 
 *$e^B$ là hyperbolic.* Theo @prop:hgr-time-one, các trị riêng $e^{\mu}$ của nó có $|e^\mu| = e^{\operatorname{Re} \mu} \ne 1$.
 

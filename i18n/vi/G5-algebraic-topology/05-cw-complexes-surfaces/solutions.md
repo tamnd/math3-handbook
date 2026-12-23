@@ -51,7 +51,7 @@ Các ô tích là các tích của một ô của đường tròn thứ nhất v
 :::
 
 ::: solution exr:cw-genus-two-word
-Theo @prop:cw-sum-words, $M_2 \cong X_w$ với $w = a b a^{-1} b^{-1} c d c^{-1} d^{-1}$. Đánh số các đỉnh $v_0, \ldots, v_7$. Chữ cái $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$. Chữ cái $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Chữ cái $c$ dán $v_4$ với $v_7$ và $v_5$ với $v_6$, còn $d$ dán $v_5$ với $v_0$ và $v_6$ với $v_7$. Vậy cả tám đỉnh nằm trong một lớp, và $\chi = 1 - 4 + 1 = -2$. Cây cực đại là một đỉnh duy nhất, nên
+Theo @prop:cw-sum-words, $M_2 \cong X_w$ với $w = a b a^{-1} b^{-1} c d c^{-1} d^{-1}$. Đánh số các đỉnh $v_0, \ldots, v_7$. Chữ cái $a$ dán $v_0$ với $v_3$ và $v_1$ với $v_2$. Chữ cái $b$ dán $v_1$ với $v_4$ và $v_2$ với $v_3$. Chữ cái $c$ dán $v_4$ với $v_7$ và $v_5$ với $v_6$, còn $d$ dán $v_5$ với $v_0$ và $v_6$ với $v_7$. Vậy cả tám đỉnh nằm trong một lớp, và $\chi = 1 - 4 + 1 = -2$. Cây tối đại là một đỉnh duy nhất, nên
 $$ \pi_1(M_2) \cong \langle a, b, c, d \mid a b a^{-1} b^{-1} c d c^{-1} d^{-1} \rangle . $$
 :::
 
@@ -146,7 +146,7 @@ Theo @prop:cw-sum-words, một tổng liên thông của các mặt trong danh s
 
 ::: solution exr:cw-dehn1907
 1. Các từ $x x H_g$ và $x x y y H_g$ mỗi từ có một lớp đỉnh, vì $x x$, $x x y y$ và $H_g$ có một lớp. Vậy $\chi(x x H_g) = 1 - (1 + 2g) + 1 = 1 - 2g$ và $\chi(x x y y H_g) = 1 - (2 + 2g) + 1 = -2g$. Cả hai từ đều không định hướng được. Theo @thm:cw-classification chúng là $N_{2g+1}$ và $N_{2g+2}$. Vậy một $h$ lẻ cần dạng thứ nhất với $g = (h - 1)/2$, và một $h$ chẵn cần dạng thứ hai với $g = (h - 2)/2$. Không dạng nào khác cho $N_h$, vì các dạng khác nhau về $\chi$.
-2. Mỗi từ có một đỉnh, nên mọi chữ cái đều là phần tử sinh. Các nhóm là $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ và $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. Trong abel hóa, các giao hoán tử biến mất, và các quan hệ trở thành $2x = 0$ và $2(x + y) = 0$. Với cơ sở $x + y$, $y$, $c_i$, $d_i$, các abel hóa là $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ và $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, như @prop:cw-surface-groups khẳng định.
+2. Mỗi từ có một đỉnh, nên mọi chữ cái đều là phần tử sinh. Các nhóm là $\langle x, c_i, d_i \mid x^2 \prod [c_i, d_i] \rangle$ và $\langle x, y, c_i, d_i \mid x^2 y^2 \prod [c_i, d_i] \rangle$. Trong abel hóa, các hoán tử biến mất, và các quan hệ trở thành $2x = 0$ và $2(x + y) = 0$. Với cơ sở $x + y$, $y$, $c_i$, $d_i$, các abel hóa là $\mathbb{Z}^{2g} \oplus \mathbb{Z}/2$ và $\mathbb{Z}^{2g+1} \oplus \mathbb{Z}/2$, như @prop:cw-surface-groups khẳng định.
 3. Theo @prop:cw-sum-words, $X_{x x y y H_g} \cong X_{x x y y} \# X_{H_g}$. Theo @lem:cw-twisted, $X_{x x y y} \cong K$, như sau @fig:cw-normal-form. Vậy mặt đó là $K \# M_g$.
 :::
 

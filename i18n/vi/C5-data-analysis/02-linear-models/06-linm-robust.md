@@ -102,7 +102,7 @@ với dấu bằng tại $r = r_0$.
 
 Đặt $r_0 = r_i^t$ và $r = y_i - x_i^{\mathsf T} \beta$, và cộng theo $i$. Tổng các vế phải là một hàm $G(\beta)$ với $F \le G$ ở mọi nơi và $F(\beta^t) = G(\beta^t)$. Sai khác một hằng số, $G(\beta)$ là $\frac12 \sum_i w_i (y_i - x_i^{\mathsf T} \beta)^2$, nên $\beta^{t+1}$ cực tiểu hóa $G$. Khi đó
 $$ F(\beta^{t+1}) \le G(\beta^{t+1}) \le G(\beta^t) = F(\beta^t) . $$
-Mọi $w_i > 0$ và $X$ có hạng $p$, nên $G$ lồi chặt và $\beta^{t+1}$ là điểm cực tiểu duy nhất của nó. Nếu $F(\beta^{t+1}) = F(\beta^t)$, thì $G(\beta^t) = G(\beta^{t+1})$, nên $\beta^t$ cũng cực tiểu hóa $G$, và $\beta^t = \beta^{t+1}$.
+Mọi $w_i > 0$ và $X$ có hạng $p$, nên $G$ lồi ngặt và $\beta^{t+1}$ là điểm cực tiểu duy nhất của nó. Nếu $F(\beta^{t+1}) = F(\beta^t)$, thì $G(\beta^t) = G(\beta^{t+1})$, nên $\beta^t$ cũng cực tiểu hóa $G$, và $\beta^t = \beta^{t+1}$.
 :::
 
 ::: lean thm:linm-irls-descent

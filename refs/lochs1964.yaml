@@ -1,0 +1,12 @@
+key: lochs1964
+type: article
+authors: [Gustav Lochs]
+title: "Vergleich der Genauigkeit von Dezimalbruch und Kettenbruch"
+journal: "Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg"
+volume: 27
+number: 1-2
+year: 1964
+pages: 142-144
+doi: 10.1007/bf02993063
+open: false
+note: Compares the number of decimals of a number with the number of digits of its continued fraction.

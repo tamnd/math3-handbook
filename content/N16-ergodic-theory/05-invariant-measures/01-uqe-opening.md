@@ -19,7 +19,7 @@ Let $F(x, y) = (x + \alpha, y + 2x + \alpha)$ on $\mathbb{T}^2$. Then $F^n(0, 0)
 
 Let $g(x, y) = 1$ if $\log_{10} d \le y < \log_{10}(d + 1)$ and $g(x, y) = 0$ if not. Up to the first term, the share of the digit $d$ is the average $A_N g$ along the orbit of $(0, 0)$. If $F$ is ergodic for $m$, then @thm:bkh-birkhoff gives the limit $\int g \, dm = \log_{10}(1 + \frac1d)$ at almost every point. It does not say that $(0, 0)$ is one of these points.
 
-For the doubling map this gap is real. It is ergodic for $m$, but the point $0$ follows a measure of its own, the [[dirac-measure|Dirac measure]] $\delta_0$. The skew product $F$ is different, because it keeps no other measure than $m$.
+For the doubling map this gap is real. It is ergodic for $m$, but the point $0$ follows a measure of its own, the [[dirac-measure|Dirac measure]] $\delta_0$. The skew product $F$ is different, because it keeps no other probability measure than $m$.
 
 Recall from N10 that $T$ is [[uniquely-ergodic|uniquely ergodic]] if it has exactly one invariant integral, and that the averages of each continuous function then converge uniformly (@thm:erg-unique-uniform). @sec:uqe-skew proves that $F$ is of this kind, and @sec:uqe-weyl proves the law for the leading digits.
 

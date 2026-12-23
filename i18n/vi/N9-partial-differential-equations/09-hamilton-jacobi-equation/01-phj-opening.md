@@ -15,7 +15,7 @@ Hàm $d_K$ là Lipschitz với hằng số $1$. Nếu $x \notin K$ và $d_K$ kh�
 :::
 
 ::: proof
-Chặn Lipschitz là @prop:ms-distance-to-set-lipschitz. Nó cho $|\nabla d_K(x)| \le 1$ tại mỗi điểm khả vi.
+Cận Lipschitz là @prop:ms-distance-to-set-lipschitz. Nó cho $|\nabla d_K(x)| \le 1$ tại mỗi điểm khả vi.
 
 Cho $y$ là một điểm gần nhất, đặt $r = |x - y| = d_K(x) > 0$ và $e = \frac{x - y}{r}$. Với $0 < h < r$, điểm $x - he$ cách $y$ một khoảng $r - h$, nên $d_K(x - he) \le r - h$. Do đó $d_K(x) - d_K(x - he) \ge h$. Chia cho $h$ rồi cho $h \to 0$, ta được $\nabla d_K(x) \cdot e \ge 1$. Theo bất đẳng thức Cauchy-Schwarz, $|\nabla d_K(x)| \ge 1$, nên nó bằng $1$, và dấu bằng trong bất đẳng thức đó cho $\nabla d_K(x) = e$. Vậy gradient xác định $y = x - re$.
 :::

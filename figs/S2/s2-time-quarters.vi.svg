@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.8pt" height="99.06pt" viewBox="0 0 381.8 99.06">
 <!-- figure s2-time-quarters from figs/S2/s2-time-quarters.py, function quarters; fig:time-quarters -->
-<metadata id="m3-figure">{"name": "s2-time-quarters", "source": "figs/S2/s2-time-quarters.py", "function": "quarters", "labels": ["fig:time-quarters"], "sha256": "4fba9f304b3e7599058153c92b518f78d01fa6ae8c6a8dae44b210f05d7be846"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-quarters", "source": "figs/S2/s2-time-quarters.py", "function": "quarters", "labels": ["fig:time-quarters"], "sha256": "ce214b516f8ce7e6f7466887c0fb7abc532406f6438906481d82f022df49b496", "alt": "Bốn mặt đồng hồ xếp thành hàng. (a) 3 giờ đúng: kim dài ở số 12, kim ngắn ở số 3. (b) 3 giờ 15 phút: kim dài ở số 3, kim ngắn qua số 3 một chút. (c) 3 giờ rưỡi: kim dài ở số 6, kim ngắn ở giữa số 3 và số 4. (d) 4 giờ kém 15 phút: kim dài ở số 9, kim ngắn gần số 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

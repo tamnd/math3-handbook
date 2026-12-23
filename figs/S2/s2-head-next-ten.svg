@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="68.35pt" viewBox="0 0 377.67 68.35">
 <!-- figure s2-head-next-ten from figs/S2/s2-head-next-ten.py, function nextten; fig:head-next-ten -->
-<metadata id="m3-figure">{"name": "s2-head-next-ten", "source": "figs/S2/s2-head-next-ten.py", "function": "nextten", "labels": ["fig:head-next-ten"], "sha256": "b473abb9f0e33e7c68e9aea31ba1213c40f2d1bde28d65369ca18120dfedf5b6"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-next-ten", "source": "figs/S2/s2-head-next-ten.py", "function": "nextten", "labels": ["fig:head-next-ten"], "sha256": "a25d10944e98ffc5cd2c2ee5a16670c199cf0515c7913f47977309f3f18f37a5", "alt": "Two empty number lines, side by side. (a) A hop +2 from 38 to 40, then a hop +3 from 40 to 43. (b) A hop +4 from 196 to 200, then a hop +3 from 200 to 203."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

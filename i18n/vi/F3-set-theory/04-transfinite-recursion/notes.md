@@ -14,7 +14,7 @@ Cuốn sách năm 1914 của Hausdorff [@hausdorff1914] trình bày quy nạp si
 
 John von Neumann cho định lý đệ quy dạng hiện đại của nó năm 1928 [@vonneumann1928]. Ông chứng minh, với tiên đề thay thế, rằng một hàm trên các số thứ tự được xác định bởi một quy tắc cho mỗi giá trị từ các giá trị trước đó. Chứng minh của ông ghép các hàm xác định trên các đoạn đầu, như các xấp xỉ của @thm:tfr-recursion. Lịch sử tiên đề thay thế của Kanamori [@kanamori2012] chỉ ra rằng chứng minh cần tiên đề thay thế ở các tầng giới hạn, nơi các mảnh phải được gom vào một tập.
 
-Andrzej Mostowski chứng minh định lý phép co như Định lý 3 của một bài báo năm 1949 về một mệnh đề không quyết định được của số học [@mostowski1949]. Nó trở thành công cụ tiêu chuẩn để thay một mô hình bị chặn dưới tốt và mở rộng của lý thuyết tập hợp bằng một mô hình bắc cầu.
+Andrzej Mostowski chứng minh định lý phép co như Định lý 3 của một bài báo năm 1949 về một mệnh đề không quyết định được của số học [@mostowski1949]. Nó trở thành công cụ tiêu chuẩn để thay một mô hình bị chặn dưới tốt và ngoại diên của lý thuyết tập hợp bằng một mô hình bắc cầu.
 
 ## Đi tiếp từ đây
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.48pt" height="201.59pt" viewBox="0 0 357.48 201.59">
 <!-- figure s16-pyt-euclid from figs/S16/s16-pyt-proofs.py, function euclid; fig:pyt-euclid -->
-<metadata id="m3-figure">{"name": "s16-pyt-euclid", "source": "figs/S16/s16-pyt-proofs.py", "function": "euclid", "labels": ["fig:pyt-euclid"], "sha256": "7a96869ec1693589d6ea5552f5aba2b104998934a1a069a0a7185a61d879c35e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-euclid", "source": "figs/S16/s16-pyt-proofs.py", "function": "euclid", "labels": ["fig:pyt-euclid"], "sha256": "35f48506f54d76cc2c77af718ff2274808ac8b696a3b53942bc6e9247f4ae4cf", "alt": "(a) Right triangle ABC, hypotenuse AB horizontal, C above. Squares ABDE below, ACFG at the upper left, BCMN at the upper right. A dashed line from C through H on AB to L on ED. Triangles GAB and CAE shaded. (b) Square ACFG and rectangle AHLE in one colour, square BCMN and rectangle HBDL in another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -183,7 +183,7 @@ Lấy điểm đối xứng của $B$ qua $\ell$: gọi $H$ là chân đường 
 ::: solution exr:iso-heron-reflection
 Cho $H$ và $B'$ như trong gợi ý. Đường thẳng $\ell$ vuông góc với $BB'$ tại trung điểm $H$ của nó, nên nó là đường trung trực của $BB'$, và $XB = XB'$ với mỗi $X$ của $\ell$ (@thm:iso-perp-bisector). Hai điểm $A$ và $B'$ nằm ở hai phía khác nhau của $\ell$, nên đoạn thẳng $AB'$ cắt $\ell$ tại một điểm $X_0$ (Tiên đề 3). Với mọi $X$ của $\ell$,
 $$AX + XB = AX + XB' \ge AB' = AX_0 + X_0B' = AX_0 + X_0B,$$
-và bất đẳng thức là chặt trừ khi $X$ nằm trên đoạn thẳng $AB'$, tức là trừ khi $X = X_0$. Vậy $X_0$ là điểm tốt nhất. Tại $X_0$, hai đường thẳng $X_0A$ và $X_0B$ tạo với $\ell$ hai góc bằng nhau: góc tới bằng góc phản xạ.
+và bất đẳng thức là ngặt trừ khi $X$ nằm trên đoạn thẳng $AB'$, tức là trừ khi $X = X_0$. Vậy $X_0$ là điểm tốt nhất. Tại $X_0$, hai đường thẳng $X_0A$ và $X_0B$ tạo với $\ell$ hai góc bằng nhau: góc tới bằng góc phản xạ.
 :::
 
 ::: hint exr:iso-median-half-sum

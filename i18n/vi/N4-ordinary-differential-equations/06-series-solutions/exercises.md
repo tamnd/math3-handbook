@@ -27,7 +27,7 @@ Tìm các điểm kỳ dị trong $\mathbb{R}$, chứng tỏ rằng chúng chín
 :::
 
 ::: exercise exr:frob-radius {level=1}
-Không giải phương trình, hãy tìm một chặn dưới cho bán kính hội tụ của các nghiệm chuỗi tại điểm đã cho, từ @thm:frob-analytic.
+Không giải phương trình, hãy tìm một cận dưới cho bán kính hội tụ của các nghiệm chuỗi tại điểm đã cho, từ @thm:frob-analytic.
 
 1. $(4 - t^2) y'' + t y = 0$ tại $0$, và tại $1$.
 2. $(1 + t^3) y'' + y = 0$ tại $0$.
@@ -69,7 +69,7 @@ Với $\lambda = 2$, tức là $n = 1$, phương trình Legendre có nghiệm $P
 Cho $A$ là một ma trận hằng $n \times n$.
 
 1. Chứng tỏ rằng @eq:frob-system-recurrence cho $\mathbf{x}_k = A^k \mathbf{x}_0 / k!$.
-2. Trong chứng minh của @thm:frob-analytic, chứng tỏ rằng $M = \lVert A \rVert$ dùng được với mọi $r > 0$. Cho $r \to \infty$ trong chặn $\lVert \mathbf{x}(t) \rVert \le C(|t|)$, và suy ra $\lVert e^{tA} \mathbf{x}_0 \rVert \le e^{\lVert A \rVert |t|} \lVert \mathbf{x}_0 \rVert$.
+2. Trong chứng minh của @thm:frob-analytic, chứng tỏ rằng $M = \lVert A \rVert$ dùng được với mọi $r > 0$. Cho $r \to \infty$ trong cận $\lVert \mathbf{x}(t) \rVert \le C(|t|)$, và suy ra $\lVert e^{tA} \mathbf{x}_0 \rVert \le e^{\lVert A \rVert |t|} \lVert \mathbf{x}_0 \rVert$.
 :::
 
 ::: exercise exr:frob-j0-compute {level=2 compute=true}
@@ -98,7 +98,7 @@ Cho $x > 0$.
 1. Lấy đạo hàm @eq:frob-generating theo $z$, và suy ra hệ thức đầu của @eq:frob-bessel-three-term với $\nu$ nguyên.
 2. Đặt $z = e^{i\theta}$ trong @eq:frob-generating, và chứng minh tích phân Bessel
 $$ J_n(x) = \frac{1}{\pi} \int_0^{\pi} \cos(n\theta - x \sin\theta) \, d\theta , \qquad n \ge 0 . $$
-Biện minh cho việc đổi thứ tự tổng và tích phân bằng chặn $|J_n(x)| \le \frac{(x/2)^n}{n!} e^{x^2/4}$.
+Biện minh cho việc đổi thứ tự tổng và tích phân bằng cận $|J_n(x)| \le \frac{(x/2)^n}{n!} e^{x^2/4}$.
 3. Suy ra $|J_n(x)| \le 1$ với mọi $n$ và $x$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.63pt" height="140.58pt" viewBox="0 0 279.63 140.58">
 <!-- figure s2-count-thousand from figs/S2/s2-count-thousand.py, function thousand; fig:count-thousand -->
-<metadata id="m3-figure">{"name": "s2-count-thousand", "source": "figs/S2/s2-count-thousand.py", "function": "thousand", "labels": ["fig:count-thousand"], "sha256": "38ca518c222a963517ece22dfa3034b6d503938c186e8f2452b06fc213a582f8"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-thousand", "source": "figs/S2/s2-count-thousand.py", "function": "thousand", "labels": ["fig:count-thousand"], "sha256": "dd8eb5280e2e4d99e6db560b8a7a7131754d5c050562a4c78a7e39e1ca5c61ce", "alt": "(a) Ten flats stacked one on top of the other, drawn in 3D. (b) A big cube of a thousand, as wide and deep as one flat and as tall as the stack of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

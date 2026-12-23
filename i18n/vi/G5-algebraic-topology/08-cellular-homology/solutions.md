@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:cell-degree
 1. Theo @prop:cell-antipodal, các bậc là $(-1)^2 = 1$, $(-1)^3 = -1$ và $(-1)^4 = 1$. Các ánh xạ xuyên tâm đối của $S^1$ và $S^3$ đồng luân với ánh xạ đồng nhất, qua các phép quay $x \mapsto e^{i \pi t} x$. Ánh xạ xuyên tâm đối của $S^2$ thì không, vì bậc của nó là $-1$.
-2. Các tạo ảnh là $(0, 0, 1)$ và $(0, 0, -1)$. Gần điểm thứ nhất, $f$ là ánh xạ đồng nhất, với bậc địa phương $1$. Gần điểm thứ hai, $f$ là phép đối xứng $x_2 \mapsto -x_2$, với bậc địa phương $-1$. Tổng bằng $0$, và đó là $\deg f$, vì $f$ không chạm tới nửa mặt cầu dưới mở (phần 3 của @thm:cell-degree-properties).
+2. Các nghịch ảnh là $(0, 0, 1)$ và $(0, 0, -1)$. Gần điểm thứ nhất, $f$ là ánh xạ đồng nhất, với bậc địa phương $1$. Gần điểm thứ hai, $f$ là phép đối xứng $x_2 \mapsto -x_2$, với bậc địa phương $-1$. Tổng bằng $0$, và đó là $\deg f$, vì $f$ không chạm tới nửa mặt cầu dưới mở (phần 3 của @thm:cell-degree-properties).
 3. Nếu $f$ không có điểm bất động thì $\deg f = (-1)^3 = -1$ theo @prop:cell-antipodal. Nếu $f(x) \neq -x$ với mọi $x$ thì $\deg f = 1$. Không bậc nào bằng $0$.
 :::
 
@@ -47,7 +47,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:cell-power-map
-1. Điểm $1$ có $k$ tạo ảnh $e^{2 \pi i j / k}$. Gần mỗi tạo ảnh, $f_k$ là một phép đồng phôi lên một cung quanh $1$ và giữ nguyên hướng, nên mỗi bậc địa phương bằng $1$, và $\deg f_k = k$.
+1. Điểm $1$ có $k$ nghịch ảnh $e^{2 \pi i j / k}$. Gần mỗi nghịch ảnh, $f_k$ là một phép đồng phôi lên một cung quanh $1$ và giữ nguyên hướng, nên mỗi bậc địa phương bằng $1$, và $\deg f_k = k$.
 2. Trên đường tròn, $z^{-1} = \bar{z}$, nên $z^k = \bar{z}^{-k} = f_{-k}(r(z))$. Do đó $\deg f_k = \deg f_{-k} \cdot \deg r = (-k)(-1) = k$, theo phần 1 và phần 6 của @thm:cell-degree-properties.
 3. Ánh xạ $f_0$ là hằng, nên nó không toàn ánh và có bậc $0$. Theo phần 5 của @thm:cell-degree-properties, $\deg S f_k = k$ với mọi $k$.
 :::
@@ -60,7 +60,7 @@ reviewed_by: ""
 
 ::: solution exr:cell-s2-s1
 1. Ô $1$ chiều $e^0 \times e^1$ là một vòng tại đỉnh duy nhất, nên $d_1 = 0$. Ô $2$ chiều $e^2 \times e^0$ được dán bởi một ánh xạ hằng, nên $d_2 = 0$.
-2. Ô $3$ chiều $e^2 \times e^1$ chỉ có thể gặp $e^2 \times e^0$. Một điểm của ô mở này có hai tạo ảnh $(x, \pm 1)$ trong $\partial (D^2 \times D^1)$. Phép đối xứng $t \mapsto -t$ đổi chỗ chúng, có bậc $-1$ và không làm thay đổi ánh xạ dán. Theo @eq:cell-symmetric, các bậc địa phương triệt tiêu nhau, và $d_3 = 0$.
+2. Ô $3$ chiều $e^2 \times e^1$ chỉ có thể gặp $e^2 \times e^0$. Một điểm của ô mở này có hai nghịch ảnh $(x, \pm 1)$ trong $\partial (D^2 \times D^1)$. Phép đối xứng $t \mapsto -t$ đổi chỗ chúng, có bậc $-1$ và không làm thay đổi ánh xạ dán. Theo @eq:cell-symmetric, các bậc địa phương triệt tiêu nhau, và $d_3 = 0$.
 3. Mọi biên đều bằng $0$, nên $H_k(S^2 \times S^1) \cong \mathbb{Z}$ với $k = 0, 1, 2, 3$, và $\chi = 1 - 1 + 1 - 1 = 0$.
 :::
 
@@ -72,7 +72,7 @@ reviewed_by: ""
 
 ::: solution exr:cell-rp3
 1. Theo @prop:cell-rpn, phức là $\mathbb{Z} \xleftarrow{0} \mathbb{Z} \xleftarrow{2} \mathbb{Z} \xleftarrow{0} \mathbb{Z}$, và $H_* = \mathbb{Z}, \mathbb{Z}/2, 0, \mathbb{Z}$. Không gian thấu kính với $m = 2$ và $n = 2$ là $\mathbb{R}P^3$, và @sec:cell-computations cho cùng danh sách đó.
-2. Cho $q \colon \mathbb{R}P^3 \to \mathbb{R}P^3 / \mathbb{R}P^2$. Vì $d_3 = 0$ và $H_3(\mathbb{R}P^2) = 0$, ánh xạ $j_3$ là một đẳng cấu, và $q_*$ ánh xạ $H_3(\mathbb{R}P^3)$ đẳng cấu lên $H_3$ của mặt cầu thương. Vậy $\deg p = \pm \deg (q \circ p)$. Ánh xạ $q \circ p$ thỏa mãn $q \circ p \circ a = q \circ p$. Một điểm của ô $3$ chiều mở có hai tạo ảnh $\pm x$, và bậc địa phương tại $x$ là một $\varepsilon = \pm 1$ nào đó. Trên $S^3$, ánh xạ xuyên tâm đối có bậc $1$, nên theo @eq:cell-symmetric cả hai bậc địa phương đều là $\varepsilon$, và $\deg (q \circ p) = 2 \varepsilon$.
+2. Cho $q \colon \mathbb{R}P^3 \to \mathbb{R}P^3 / \mathbb{R}P^2$. Vì $d_3 = 0$ và $H_3(\mathbb{R}P^2) = 0$, ánh xạ $j_3$ là một đẳng cấu, và $q_*$ ánh xạ $H_3(\mathbb{R}P^3)$ đẳng cấu lên $H_3$ của mặt cầu thương. Vậy $\deg p = \pm \deg (q \circ p)$. Ánh xạ $q \circ p$ thỏa mãn $q \circ p \circ a = q \circ p$. Một điểm của ô $3$ chiều mở có hai nghịch ảnh $\pm x$, và bậc địa phương tại $x$ là một $\varepsilon = \pm 1$ nào đó. Trên $S^3$, ánh xạ xuyên tâm đối có bậc $1$, nên theo @eq:cell-symmetric cả hai bậc địa phương đều là $\varepsilon$, và $\deg (q \circ p) = 2 \varepsilon$.
 3. Trên $S^2$, ánh xạ xuyên tâm đối có bậc $-1$, nên hai bậc địa phương là $\varepsilon$ và $-\varepsilon$, và tổng bằng $0$. Đây là biên $d_3 = 0$ của @fig:cell-rpn-boundary.
 :::
 
@@ -96,7 +96,7 @@ reviewed_by: ""
 
 ::: solution exr:cell-surface-degree
 1. Đỉnh $(1, 1)$ được giữ cố định, và khung $1$ chiều $S^1 \times \{ 1 \} \cup \{ 1 \} \times S^1$ được ánh xạ vào chính nó.
-2. Đặt $\Phi(s, t) = (e^{2 \pi i s}, e^{2 \pi i t})$ trên hình vuông $[0, 1]^2$, và cho $q$ co khung $1$ chiều lại. Lấy $k, l \ne 0$. Một điểm $\Phi(s_0, t_0)$ của ô mở có $|k l|$ tạo ảnh $(s, t)$ trong hình vuông mở với $k s \equiv s_0$ và $l t \equiv t_0$ modulo $1$. Gần mỗi tạo ảnh, $q \circ f$ là ánh xạ tuyến tính $(s, t) \mapsto (k s, l t)$ trong các tọa độ này. Bậc địa phương của nó là dấu của $k l$, vì một phép co giãn dương đồng luân với ánh xạ đồng nhất và một phép đối xứng có bậc $-1$. Vậy $f_2(e) = |k l| \operatorname{sign}(k l) \, e = k l \, e$. Nếu $k$ hoặc $l$ bằng $0$ thì $f$ ánh xạ $T^2$ vào khung $1$ chiều, và $f_2 = 0$. Vì $j_2 [T^2] = e$ ở cả hai phía và $j_2$ giao hoán với $f$, ta có $f_* [T^2] = k l [T^2]$.
+2. Đặt $\Phi(s, t) = (e^{2 \pi i s}, e^{2 \pi i t})$ trên hình vuông $[0, 1]^2$, và cho $q$ co khung $1$ chiều lại. Lấy $k, l \ne 0$. Một điểm $\Phi(s_0, t_0)$ của ô mở có $|k l|$ nghịch ảnh $(s, t)$ trong hình vuông mở với $k s \equiv s_0$ và $l t \equiv t_0$ modulo $1$. Gần mỗi nghịch ảnh, $q \circ f$ là ánh xạ tuyến tính $(s, t) \mapsto (k s, l t)$ trong các tọa độ này. Bậc địa phương của nó là dấu của $k l$, vì một phép co giãn dương đồng luân với ánh xạ đồng nhất và một phép đối xứng có bậc $-1$. Vậy $f_2(e) = |k l| \operatorname{sign}(k l) \, e = k l \, e$. Nếu $k$ hoặc $l$ bằng $0$ thì $f$ ánh xạ $T^2$ vào khung $1$ chiều, và $f_2 = 0$. Vì $j_2 [T^2] = e$ ở cả hai phía và $j_2$ giao hoán với $f$, ta có $f_* [T^2] = k l [T^2]$.
 3. Ánh xạ $(z, w) \mapsto (z^d, w)$ có bậc $d$. Một ánh xạ $S^2 \to T^2$ có bậc $0$ nhờ phép nâng lên $\mathbb{R}^2$ trong @sec:cell-degree.
 :::
 
@@ -150,7 +150,7 @@ Dạng thứ hai là đối hạt nhân trừ đi hạt nhân. Lấy tổng qua 
 :::
 
 ::: solution exr:cell-lens
-1. Cho $f$ là ánh xạ dán của ô $(2k - 1)$ chiều, hợp với phép co về ô $(2k - 2)$ chiều. Theo phần 3 của @prop:cw-lens, $f(x, u) = q \Phi_k(x)$ với $u \le 0$ và $f(x, u) = q \Phi_k(\rho(x))$ với $u \ge 0$. Đặt $g(x, u) = (\rho(x), -u)$. Khi đó $f = f \circ g$ gần mỗi điểm của nửa mặt cầu trên. Một điểm của ô mở có một tạo ảnh $p$ với $u < 0$ và một tạo ảnh $g^{-1}(p)$ với $u > 0$. Lập luận của @eq:cell-symmetric chỉ dùng $f = f \circ g$ gần điểm đó, nên hai bậc địa phương sai khác nhau thừa số $\deg g$. Ở đây $\rho$ tuyến tính phức nên đồng luân với ánh xạ đồng nhất, và $u \mapsto -u$ là một phép đối xứng. Vậy $\deg g = -1$, và $d_{2k-1} = 0$.
+1. Cho $f$ là ánh xạ dán của ô $(2k - 1)$ chiều, hợp với phép co về ô $(2k - 2)$ chiều. Theo phần 3 của @prop:cw-lens, $f(x, u) = q \Phi_k(x)$ với $u \le 0$ và $f(x, u) = q \Phi_k(\rho(x))$ với $u \ge 0$. Đặt $g(x, u) = (\rho(x), -u)$. Khi đó $f = f \circ g$ gần mỗi điểm của nửa mặt cầu trên. Một điểm của ô mở có một nghịch ảnh $p$ với $u < 0$ và một nghịch ảnh $g^{-1}(p)$ với $u > 0$. Lập luận của @eq:cell-symmetric chỉ dùng $f = f \circ g$ gần điểm đó, nên hai bậc địa phương sai khác nhau thừa số $\deg g$. Ở đây $\rho$ tuyến tính phức nên đồng luân với ánh xạ đồng nhất, và $u \mapsto -u$ là một phép đối xứng. Vậy $\deg g = -1$, và $d_{2k-1} = 0$.
 2. $H_*(L(m, r)) = \mathbb{Z}, \mathbb{Z}/m, 0, \mathbb{Z}$. Với số chiều $5$ và $m = 3$, $H_* = \mathbb{Z}, \mathbb{Z}/3, 0, \mathbb{Z}/3, 0, \mathbb{Z}$.
 3. $H_1(L(m, r)) = \mathbb{Z}/m$ và $H_1(\mathbb{R}P^3) = \mathbb{Z}/2$, nên chúng trùng nhau chỉ khi $m = 2$. Vì $m \ge 2$, $H_1 \neq 0 = H_1(S^3)$.
 :::

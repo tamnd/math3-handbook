@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.14pt" height="148.53pt" viewBox="0 0 372.14 148.53">
 <!-- figure s3-tws-practice from figs/S3/s3-tws-practice.py, function practice; fig:tws-practice -->
-<metadata id="m3-figure">{"name": "s3-tws-practice", "source": "figs/S3/s3-tws-practice.py", "function": "practice", "labels": ["fig:tws-practice"], "sha256": "1fccc7ac689da6d3578296d9193e68597d22ab070a3d80767a1fc0b6bd988ace"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-practice", "source": "figs/S3/s3-tws-practice.py", "function": "practice", "labels": ["fig:tws-practice"], "sha256": "a6a5bf91b76f78f032babedb9d1339017611ddbd458982782052ff1e383e31cd", "alt": "Bốn sơ đồ đoạn thẳng. (a) 4 phần bằng nhau, mỗi phần 9, trên cả đoạn có dấu ngoặc và dấu chấm hỏi. (b) 6 phần bằng nhau, phần nào cũng có dấu chấm hỏi, trên cả đoạn ghi 42. (c) Ben: một đoạn 8; Kim, ở dưới: 4 phần, mỗi phần 8, dưới đoạn của Kim có dấu ngoặc và dấu chấm hỏi. (d) 3 phần, mỗi phần 7, và một phần ngắn hơn ghi 5, trên cả đoạn có dấu chấm hỏi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

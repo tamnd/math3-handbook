@@ -54,7 +54,7 @@ Cho $X$ và $Y$ là các không gian Fréchet với các họ $(p_k)$ và $(q_l)
 
 Các chứng minh của Chương 5 vẫn đúng khi thay các hình cầu bằng các tập cơ sở, và ta không lặp lại chúng. Trong chứng minh của @thm:omap-open-mapping, bước 1 áp dụng định lý Baire trong $Y$ cho bao đóng của các tập $n \, T(V)$, với một tập cơ sở lồi và cân $V$ tại $0$. Bước 2 chỉ dùng tính đầy đủ của $X$. Với phần 2, các tập
 $$ F_n = \{ x \in X : q_l(T_j x) \le n \text{ với mọi } j \} $$
-là đóng và phủ $X$. Theo định lý Baire, một trong chúng chứa một tập cơ sở, và điều này cho chặn cần tìm, như trong @thm:baire-uniform-boundedness.
+là đóng và phủ $X$. Theo định lý Baire, một trong chúng chứa một tập cơ sở, và điều này cho cận cần tìm, như trong @thm:baire-uniform-boundedness.
 
 G1 đã hứa rằng N7 sẽ lấy $C(K)$ làm một ví dụ cơ bản về không gian Banach, với định lý Baire đứng sau các định lý chính của nó. @thm:lcvx-frechet-baire cho thấy cùng định lý đó đứng sau các dạng Fréchet, cho $C(\mathbb{R})$, $C^\infty[0, 1]$ và các không gian của mục sau.
 

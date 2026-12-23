@@ -106,7 +106,7 @@ Cực tiểu tại $t = 0$ cho $g'(0) = 0$ với mọi $E$. Ma trận $D = U^{\m
 ::: solution exr:mcp-svt-trace
 Viết $a_i = \sigma_i(A)$ và $s_i = \sigma_i(Z)$. Theo bất đẳng thức vết, $\langle A, Z \rangle \le \sum_i a_i s_i$, nên
 $$ \tfrac12 \lVert A - Z \rVert_F^2 + \lambda \lVert Z \rVert_* = \tfrac12 \big( \lVert A \rVert_F^2 - 2 \langle A, Z \rangle + \lVert Z \rVert_F^2 \big) + \lambda \sum_i s_i \ge \sum_i \Big( \tfrac12 (a_i - s_i)^2 + \lambda s_i \Big) . $$
-Số hạng $i$ đạt nhỏ nhất trên $s_i \ge 0$ tại $s_i = \max(a_i - \lambda, 0) = S_\lambda(a_i)$. Các giá trị này giảm theo $i$, nên chúng là các giá trị kỳ dị của một ma trận, và cận dưới đúng với mọi $Z$. $\mathcal{D}_\lambda(A)$ có các giá trị kỳ dị này và các vectơ kỳ dị của $A$, nên $\langle A, \mathcal{D}_\lambda(A) \rangle = \sum_i a_i S_\lambda(a_i)$, và nó đạt cận dưới. Hàm mục tiêu là tổng của một hàm lồi chặt và một hàm lồi, nên điểm cực tiểu của nó là duy nhất.
+Số hạng $i$ đạt nhỏ nhất trên $s_i \ge 0$ tại $s_i = \max(a_i - \lambda, 0) = S_\lambda(a_i)$. Các giá trị này giảm theo $i$, nên chúng là các giá trị kỳ dị của một ma trận, và cận dưới đúng với mọi $Z$. $\mathcal{D}_\lambda(A)$ có các giá trị kỳ dị này và các vectơ kỳ dị của $A$, nên $\langle A, \mathcal{D}_\lambda(A) \rangle = \sum_i a_i S_\lambda(a_i)$, và nó đạt cận dưới. Hàm mục tiêu là tổng của một hàm lồi ngặt và một hàm lồi, nên điểm cực tiểu của nó là duy nhất.
 :::
 
 ::: solution exr:mcp-soft-impute-rate

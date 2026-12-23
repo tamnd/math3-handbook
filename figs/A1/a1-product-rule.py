@@ -26,7 +26,11 @@ def shoelace(P):
 assert [round(shoelace(P), 12) for P in SHAPES] == [1, 2, 3]
 
 
-@figure("a1-product-rule", size=(FULL, 1.95), panels=3)
+ALT = ("Three grids from the origin. (a) The shaded unit square, marked 1. (b) A parallelogram leaning right, base "
+       "1 and height 2, marked 2. (c) A larger slanted parallelogram, marked 3.")
+
+
+@figure("a1-product-rule", size=(FULL, 1.95), panels=3, alt=ALT)
 def product(*cs):
     for c, P, area in zip(cs, SHAPES, (1, 2, 3), strict=True):
         c.view(-0.4, 2.6, -0.4, 3.0)

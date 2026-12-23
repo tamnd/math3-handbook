@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Các Chương 4 và 6 đã tạm thừa nhận một số sự kiện về những ánh xạ như vậy, và chương này chứng minh phần lớn chúng. Bậc của một đẳng giống tách được đếm số phần tử của hạt nhân của nó. Các công thức Vélu dựng một đẳng giống có hạt nhân hữu hạn cho trước, và mọi đẳng giống đều có một đẳng giống đối ngẫu.
 
-Khi có các sự kiện mà nó trích dẫn, đẳng giống đối ngẫu hoàn tất chứng minh chặn Hasse. Vành tự đồng cấu của một đường cong là $\mathbb{Z}$, hoặc một order trong một trường bậc hai ảo, hoặc một order trong một đại số quaternion. Cặp ghép Weil buộc các căn của đơn vị phải nằm trong mọi trường chứa $E[n]$.
+Khi có các sự kiện mà nó trích dẫn, đẳng giống đối ngẫu hoàn tất chứng minh cận Hasse. Vành tự đồng cấu của một đường cong là $\mathbb{Z}$, hoặc một order trong một trường bậc hai ảo, hoặc một order trong một đại số quaternion. Cặp ghép Weil buộc các căn của đơn vị phải nằm trong mọi trường chứa $E[n]$.
 
 ## Mục tiêu
 

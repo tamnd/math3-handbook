@@ -41,7 +41,7 @@ và mệnh đề tiếp theo cho thấy $\eta \mapsto \eta + \frac1\eta$ ánh x�
 1. $J(z) - J(w) = (z - w) \big( 1 - \frac{1}{zw} \big)$.
 2. Theo phần 1, $J$ đơn ánh trên $|z| > 1$ và trên $0 < |z| < 1$, vì ở đó $zw = 1$ là không thể với $z \ne w$. Đạo hàm $1 - \frac{1}{z^2}$ của nó chỉ triệt tiêu tại $\pm 1$. Cho $w \in \mathbb{C}$. Các nghiệm của $J(z) = w$ là các nghiệm của $z^2 - wz + 1 = 0$, có tích bằng $1$. Nếu một nghiệm $e^{it}$ nằm trên đường tròn đơn vị, thì $w = 2 \cos t \in [-2, 2]$. Vậy với $w \notin [-2, 2]$, một nghiệm nằm ngoài đường tròn và một nghiệm nằm trong.
 3. Với $z = r e^{it}$, $J(z) = (r + \frac1r) \cos t + i (r - \frac1r) \sin t$. Một đường elip có các bán trục này có các tiêu điểm $\pm c$ với $c^2 = (r + \frac1r)^2 - (r - \frac1r)^2 = 4$.
-4. Với $r < 1$ và $-\pi < t < 0$, cả $r - \frac1r$ và $\sin t$ đều âm, nên $\operatorname{Im} J(z) > 0$. Mỗi điểm của $\mathbb{H}$ có một tạo ảnh trong $\mathbb{D}$ theo phần 2, và tạo ảnh đó nằm ở nửa dưới theo quy tắc dấu này.
+4. Với $r < 1$ và $-\pi < t < 0$, cả $r - \frac1r$ và $\sin t$ đều âm, nên $\operatorname{Im} J(z) > 0$. Mỗi điểm của $\mathbb{H}$ có một nghịch ảnh trong $\mathbb{D}$ theo phần 2, và nghịch ảnh đó nằm ở nửa dưới theo quy tắc dấu này.
 :::
 
 ::: lean prop:conf-joukowski

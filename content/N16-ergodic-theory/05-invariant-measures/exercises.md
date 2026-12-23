@@ -7,7 +7,7 @@ Let $T$ be a permutation of a finite set $X$. Find $M(X, T)$ and its ergodic mea
 :::
 
 ::: exercise exr:uqe-three-ergodic {level=1}
-Name three ergodic measures of the doubling map. Which two of them are mutually singular?
+Name three ergodic measures of the doubling map. Which pairs of them are mutually singular?
 :::
 
 ::: exercise exr:uqe-fibonacci-word {level=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.46pt" height="122.47pt" viewBox="0 0 332.46 122.47">
 <!-- figure s16-pyt-acute-obtuse from figs/S16/s16-pyt-uses.py, function acute_obtuse; fig:pyt-acute-obtuse -->
-<metadata id="m3-figure">{"name": "s16-pyt-acute-obtuse", "source": "figs/S16/s16-pyt-uses.py", "function": "acute_obtuse", "labels": ["fig:pyt-acute-obtuse"], "sha256": "3049557248572b21c631d8a92ae3b4d8d4c1ba30507de83d2e806263105aa355"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-acute-obtuse", "source": "figs/S16/s16-pyt-uses.py", "function": "acute_obtuse", "labels": ["fig:pyt-acute-obtuse"], "sha256": "c3e314c27c9e46687e2b8f115e9d02453470348368b2977621244ff797ade7c5", "alt": "Triangles ABC, A at the top, B at the right; AB is c, CA b. (a) C at the bottom left; a dashed height y from A to H on CB, right-angle mark; braces mark x on CH and a on CB. (b) H is left of C, on BC extended; dashed AH is y, dashed HC is x, right angle at H; CB is a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,7 +32,7 @@ Tiêu chuẩn Kummer nói rằng $p$ không chính quy nếu một $B_k$ nào đ
 Cho $k$ chẵn với $2 \leq k \leq p - 3$. Khi đó $C_{p-k} \neq 0$ khi và chỉ khi $p$ chia hết tử số của $B_k$.
 :::
 
-Herbrand chứng minh rằng $C_{p-k} \neq 0$ kéo theo tính chia hết [@herbrand1932]. Ribet chứng minh chiều ngược lại [@ribet1976]. Ông dùng các dạng modular để dựng một mở rộng không rẽ nhánh của $\mathbb{Q}(\zeta_p)$. Với $p = 37$, ta có $k = 32$, nên có một lớp cấp $37$ mà trên đó $\sigma_a$ tác động như phép nhân với $a^5$. Định lý được phát biểu mà không chứng minh.
+Herbrand chứng minh rằng $C_{p-k} \neq 0$ kéo theo tính chia hết [@herbrand1932]. Ribet chứng minh chiều ngược lại [@ribet1976]. Ông dùng các dạng modular để dựng một mở rộng không phân nhánh của $\mathbb{Q}(\zeta_p)$. Với $p = 37$, ta có $k = 32$, nên có một lớp cấp $37$ mà trên đó $\sigma_a$ tác động như phép nhân với $a^5$. Định lý được phát biểu mà không chứng minh.
 
 ## Phương trình Catalan
 

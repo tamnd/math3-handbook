@@ -58,7 +58,7 @@ The counts of $a$ and $b$ in $\zeta^n(a)$ and $\zeta^n(b)$ for the Fibonacci sub
 :::
 
 ::: check chk:uqe-substitutions
-1. Is the substitution $0 \to 01$, $1 \to 1$ primitive? Which sequences have all their finite words in its language?
+1. Is the substitution $0 \to 01$, $1 \to 1$ primitive? Which two-sided sequences have all their finite words among the words that occur in some $\zeta^n(a)$?
 2. In the system of the Fibonacci substitution each $b$ has the neighbors $a$ and $a$. Find $\mu([ab])$, $\mu([ba])$ and $\mu([aa])$ from this.
 3. In the Thue-Morse system, what is $\mu([0110])$? Use that $\mu([011]) = \frac16$.
 :::

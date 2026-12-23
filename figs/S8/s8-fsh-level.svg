@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="163.09pt" viewBox="0 0 369.82 163.09">
 <!-- figure s8-fsh-level from figs/S8/s8-fsh-level.py, function levels; fig:fsh-level -->
-<metadata id="m3-figure">{"name": "s8-fsh-level", "source": "figs/S8/s8-fsh-level.py", "function": "levels", "labels": ["fig:fsh-level"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-level", "source": "figs/S8/s8-fsh-level.py", "function": "levels", "labels": ["fig:fsh-level"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "(a) Towers labelled Kim: 7, Ben: 3, Mai: 6 and Sam: 4. The top 2 cubes of Kim's tower and the top cube of Mai's are ringed. Arrows take them to dashed empty places on top of Ben's tower and Sam's. (b) Four towers, each labelled 5, reach a dashed line at 5; the moved cubes are ringed on Ben's and Sam's."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

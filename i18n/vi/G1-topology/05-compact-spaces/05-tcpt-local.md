@@ -58,7 +58,7 @@ Mặt cầu đóng và bị chặn trong $\mathbb{R}^{n + 1}$, nên nó compact 
 ::: lean prop:tcpt-sphere
 :::
 
-@fig:tcpt-sphere vẽ ánh xạ này khi $n = 2$. Các điểm của mặt phẳng ở xa $0$ đi tới các điểm của mặt cầu ở gần $N$, nên điểm ở vô cùng đi tới $N$. Khi $n = 2$, đây là mặt cầu Riemann của giải tích phức.
+@fig:tcpt-sphere vẽ ánh xạ này khi $n = 2$. Các điểm của mặt phẳng ở xa $0$ đi tới các điểm của mặt cầu ở gần $N$, nên điểm ở vô cực đi tới $N$. Khi $n = 2$, đây là mặt cầu Riemann của giải tích phức.
 
 ::: figure fig:tcpt-sphere {fig=g1-tcpt-sphere width=0.8}
 Phép chiếu nổi từ cực bắc $N$. Đường thẳng đi qua $N$ và một điểm $t$ của mặt phẳng cắt mặt cầu tại thêm một điểm $\tau(t)$. Các đường tròn bán kính $1/2$, $1$ và $2$ tâm $0$ đi tới các đường tròn trên mặt cầu ngày càng gần $N$.

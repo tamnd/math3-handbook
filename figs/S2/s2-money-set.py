@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s2money import money_row
 
 
-@figure("s2-money-set", size=(FULL, 1.3), panels=2, ratios=(1, 1.3))
+ALT = ("(a) Coins: four round coins, 1, 2, 5 and 10, each a little bigger than the one before. (b) Notes: three "
+       "notes, 20, 50 and 100.")
+
+
+@figure("s2-money-set", size=(FULL, 1.3), panels=2, ratios=(1, 1.3), alt=ALT)
 def money_set(a, b):
     for c in (a, b):
         kid(c)

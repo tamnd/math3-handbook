@@ -11,7 +11,11 @@ from s2money import money_row, tag
 CHANGE = (20, 5, 2)
 
 
-@figure("s2-money-game", size=(FULL, 1.2))
+ALT = ("Three groups from left to right: price, a tag reading 23; paid, a 50 note; and change: 27, a 20 note and "
+       "the coins 5 and 2.")
+
+
+@figure("s2-money-game", size=(FULL, 1.2), alt=ALT)
 def game(c):
     kid(c)
     check("change", 23 + sum(CHANGE), 50)

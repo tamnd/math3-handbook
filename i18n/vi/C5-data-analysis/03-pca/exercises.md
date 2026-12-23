@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C5-data-analysis/03-pca/exercises.md
-source_hash: "c3f23fec"
+source_hash: "2345b732"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,11 +56,11 @@ Cho $1 \le p < \infty$ và $\operatorname{rank} B \le k$. Hãy chứng minh $\lV
 
 ::: exercise exr:eym-torgerson {level=3}
 1. Hãy chứng tỏ các điểm $Y = Q_r \Lambda_r^{1/2}$ của @thm:eym-torgerson có trung bình 0, tức là $\mathbf{1}^{\mathsf T} Y = 0$.
-2. Bốn điểm tạo thành một chu trình, trong đó các điểm kề nhau cách nhau 1 và các điểm đối diện cách nhau 2. Hãy kiểm tra rằng đây là một metric. Hãy viết $D$, tính $B$ và các trị riêng của nó, và kết luận rằng không có các điểm nào trong bất kỳ $\mathbb{R}^k$ nào có các khoảng cách này.
+2. Bốn điểm tạo thành một chu trình, trong đó các điểm kề nhau cách nhau 1 và các điểm đối diện cách nhau 2. Hãy kiểm tra rằng đây là một mêtric. Hãy viết $D$, tính $B$ và các trị riêng của nó, và kết luận rằng không có các điểm nào trong bất kỳ $\mathbb{R}^k$ nào có các khoảng cách này.
 :::
 
 ::: exercise exr:eym-direction-stability {level=3}
-Hãy chứng minh khẳng định thứ hai của @thm:eym-direction-stability. Hãy dùng định lý Weyl @cor:man-weyl để chứng tỏ $\lambda_k(S) \ge \lambda_k(\Sigma) - \lVert S - \Sigma \rVert_2$, và suy ra $\delta \ge g / 2$ khi $\lVert S - \Sigma \rVert_2 \le g / 2$. Sau đó cho $p = 2$ và $\Sigma = \operatorname{diag}(1, 0)$. Với mỗi $\varepsilon > 0$, hãy tìm $S$ với $\lVert S - \Sigma \rVert_2 = \frac12 + \varepsilon$ mà hướng thứ nhất của nó vuông góc với hướng thứ nhất của $\Sigma$. Vậy điều kiện $\lVert S - \Sigma \rVert_2 \le g / 2$ không thể làm yếu đi được.
+Hãy chứng minh khẳng định thứ hai của @thm:eym-direction-stability. Hãy dùng định lý Weyl (@cor:man-weyl) để chứng tỏ $\lambda_k(S) \ge \lambda_k(\Sigma) - \lVert S - \Sigma \rVert_2$, và suy ra $\delta \ge g / 2$ khi $\lVert S - \Sigma \rVert_2 \le g / 2$. Sau đó cho $p = 2$ và $\Sigma = \operatorname{diag}(1, 0)$. Với mỗi $\varepsilon > 0$, hãy tìm $S$ với $\lVert S - \Sigma \rVert_2 = \frac12 + \varepsilon$ mà hướng thứ nhất của nó vuông góc với hướng thứ nhất của $\Sigma$. Vậy điều kiện $\lVert S - \Sigma \rVert_2 \le g / 2$ không thể làm yếu đi được.
 :::
 
 ::: exercise exr:eym-mirsky-gauge {level=4 source=mirsky1960}

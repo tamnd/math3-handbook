@@ -63,7 +63,7 @@ Trường phân rã của $(x^2 - 2)(x^2 - 3)$ là $\mathbb{Q}(\sqrt 2, \sqrt 3)
 :::
 
 ::: solution exr:splf-sum-squares
-Với $x^2 + y^2 + z^2$, số hạng cao nhất $x^2$ cho $b = (2, 0, 0)$, và $x^2 + y^2 + z^2 - e_1^2 = -2e_2$. Vậy $x^2 + y^2 + z^2 = e_1^2 - 2e_2$. Với $x^2y^2 + x^2z^2 + y^2z^2$, số hạng cao nhất $x^2y^2$ có $a = (2, 2, 0)$ và $b = (0, 2, 0)$. Vì $e_2^2 = \sum x^2y^2 + 2xyz(x + y + z)$, đáp số là $e_2^2 - 2e_1e_3$.
+Với $x^2 + y^2 + z^2$, hạng tử cao nhất $x^2$ cho $b = (2, 0, 0)$, và $x^2 + y^2 + z^2 - e_1^2 = -2e_2$. Vậy $x^2 + y^2 + z^2 = e_1^2 - 2e_2$. Với $x^2y^2 + x^2z^2 + y^2z^2$, hạng tử cao nhất $x^2y^2$ có $a = (2, 2, 0)$ và $b = (0, 2, 0)$. Vì $e_2^2 = \sum x^2y^2 + 2xyz(x + y + z)$, đáp số là $e_2^2 - 2e_1e_3$.
 
 Với $x^3 - 4x^2 + x + 6$, $e_1 = 4$ và $e_2 = 1$, nên tổng các bình phương của các nghiệm là $16 - 2 = 14$. Với các nghiệm $-1, 2, 3$: $1 + 4 + 9 = 14$.
 :::

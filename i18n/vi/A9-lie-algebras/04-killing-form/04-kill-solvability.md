@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Từ đây trở đi $k$ là một trường con của $\mathbb{C}$. Ta hỏi khi nào một đại số Lie $L$ các toán tử là giải được. Định lý Lie nói rằng một $L$ giải được là tam giác trên $\mathbb{C}$. Trong một cơ sở tam giác hóa, một phần tử của $[L, L]$ là tam giác chặt, nên tích của nó với mọi phần tử của $L$ có vết $0$. Tiêu chuẩn Cartan nói rằng các vết bằng không này là đủ.
+Từ đây trở đi $k$ là một trường con của $\mathbb{C}$. Ta hỏi khi nào một đại số Lie $L$ các toán tử là giải được. Định lý Lie nói rằng một $L$ giải được là tam giác trên $\mathbb{C}$. Trong một cơ sở tam giác hóa, một phần tử của $[L, L]$ là tam giác ngặt, nên tích của nó với mọi phần tử của $L$ có vết $0$. Tiêu chuẩn Cartan nói rằng các vết bằng không này là đủ.
 
 ## Bổ đề vết
 
@@ -23,7 +23,7 @@ Ta có thể lấy $V \neq 0$. Theo @thm:minp-jordan-chevalley, $x = s + n$ vớ
 $$ [s, E_{ij}] = (a_i - a_j)E_{ij}, \qquad [y, E_{ij}] = (f(a_i) - f(a_j))E_{ij} . $$ {#eq:kill-test}
 Vì $f$ tuyến tính, $f(a_i) - f(a_j) = f(a_i - a_j)$ chỉ phụ thuộc vào số $a_i - a_j$. Bằng phép nội suy có một đa thức $r \in \mathbb{C}[t]$ với $r(a_i - a_j) = f(a_i - a_j)$ với mọi $i$ và $j$. Trường hợp $i = j$ cho $r(0) = 0$. Theo @eq:kill-test, $\operatorname{ad} y = r(\operatorname{ad} s)$.
 
-*Toán tử $y$ nằm trong $M$.* Ta có $\operatorname{ad} x = \operatorname{ad} s + \operatorname{ad} n$. Ánh xạ $\operatorname{ad} s$ chéo hóa được theo @eq:kill-test, và $\operatorname{ad} n$ lũy linh theo @lem:nsol-ad-of-nilpotent. Chúng giao hoán, vì $[\operatorname{ad} s, \operatorname{ad} n] = \operatorname{ad}[s, n] = 0$. Vậy đây là phân tích Jordan-Chevalley của $\operatorname{ad} x$, và $\operatorname{ad} s = p(\operatorname{ad} x)$ với một đa thức $p$. Áp dụng cả hai vế cho $x$. Vì $[s, x] = 0$ và $[x, x] = 0$, ta được $0 = p(0)x$. Nếu $x = 0$, không có gì phải chứng minh, còn nếu không thì $p(0) = 0$. Vậy $\operatorname{ad} y = r(p(\operatorname{ad} x))$ là một đa thức theo $\operatorname{ad} x$ không có số hạng tự do. Vì $x \in M$, $\operatorname{ad} x$ đưa $B$ vào $A \subseteq B$, và mỗi lũy thừa $(\operatorname{ad} x)^j$ với $j \ge 1$ cũng vậy. Do đó $[y, B] \subseteq A$, và $y \in M$.
+*Toán tử $y$ nằm trong $M$.* Ta có $\operatorname{ad} x = \operatorname{ad} s + \operatorname{ad} n$. Ánh xạ $\operatorname{ad} s$ chéo hóa được theo @eq:kill-test, và $\operatorname{ad} n$ lũy linh theo @lem:nsol-ad-of-nilpotent. Chúng giao hoán, vì $[\operatorname{ad} s, \operatorname{ad} n] = \operatorname{ad}[s, n] = 0$. Vậy đây là phân tích Jordan-Chevalley của $\operatorname{ad} x$, và $\operatorname{ad} s = p(\operatorname{ad} x)$ với một đa thức $p$. Áp dụng cả hai vế cho $x$. Vì $[s, x] = 0$ và $[x, x] = 0$, ta được $0 = p(0)x$. Nếu $x = 0$, không có gì phải chứng minh, còn nếu không thì $p(0) = 0$. Vậy $\operatorname{ad} y = r(p(\operatorname{ad} x))$ là một đa thức theo $\operatorname{ad} x$ không có hạng tử tự do. Vì $x \in M$, $\operatorname{ad} x$ đưa $B$ vào $A \subseteq B$, và mỗi lũy thừa $(\operatorname{ad} x)^j$ với $j \ge 1$ cũng vậy. Do đó $[y, B] \subseteq A$, và $y \in M$.
 
 *Vết.* Bằng phép nội suy $y$ là một đa thức theo $s$, nên $y$ giao hoán với $n$, và $ny$ lũy linh với vết $0$. Giả thiết cho
 $$ 0 = \operatorname{tr}(xy) = \operatorname{tr}(sy) = \sum_{i=1}^{m} a_i f(a_i) . $$
@@ -73,7 +73,7 @@ Cho $L$ là một đại số Lie giải được trên $k \subseteq \mathbb{C}$
 :::
 
 ::: proof
-Ta có thể lấy $V \neq 0$. Ảnh của $L$ trong $\mathfrak{gl}(V)$ giải được theo @prop:nsol-solvable-closed. Trong một cơ sở của $V$ nó là một đại số Lie các ma trận trên $k$. Cho $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ là không gian sinh phức của nó. Dãy dẫn xuất của $L'$ gồm các không gian sinh phức của các số hạng của dãy dẫn xuất của ảnh, nên $L'$ giải được. Theo @cor:nsol-triangular có một ma trận phức khả nghịch $P$ sao cho mọi ma trận của $P^{-1}L'P$ là tam giác trên. Hoán tử của hai ma trận tam giác trên là tam giác trên chặt. Vậy với $x \in [L, L]$ và $y \in L$, ma trận $P^{-1}x_Vy_VP$ là tích của một ma trận tam giác trên chặt và một ma trận tam giác trên. Đường chéo của nó bằng $0$, và $\beta_V(x, y) = 0$. Khẳng định cuối là điều này với $V = L$, cùng với @cor:kill-solvable-killing.
+Ta có thể lấy $V \neq 0$. Ảnh của $L$ trong $\mathfrak{gl}(V)$ giải được theo @prop:nsol-solvable-closed. Trong một cơ sở của $V$ nó là một đại số Lie các ma trận trên $k$. Cho $L' \subseteq \mathfrak{gl}_m(\mathbb{C})$ là không gian sinh phức của nó. Dãy dẫn xuất của $L'$ gồm các không gian sinh phức của các số hạng của dãy dẫn xuất của ảnh, nên $L'$ giải được. Theo @cor:nsol-triangular có một ma trận phức khả nghịch $P$ sao cho mọi ma trận của $P^{-1}L'P$ là tam giác trên. Hoán tử của hai ma trận tam giác trên là tam giác trên ngặt. Vậy với $x \in [L, L]$ và $y \in L$, ma trận $P^{-1}x_Vy_VP$ là tích của một ma trận tam giác trên ngặt và một ma trận tam giác trên. Đường chéo của nó bằng $0$, và $\beta_V(x, y) = 0$. Khẳng định cuối là điều này với $V = L$, cùng với @cor:kill-solvable-killing.
 :::
 
 Trên $\mathfrak{b}_2$ dạng $\kappa$ triệt tiêu trên $[L, L] \times L$, đúng như phải thế, nhưng không triệt tiêu trên $L \times L$. Vậy một đại số giải được có thể có $\kappa \neq 0$. Mọi đại số lũy linh có $\kappa = 0$ (@exr:kill-heisenberg).

@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-bar-find-part.py in Vietnamese.
 '(a)~stickers': '(a)~hình dán'
 '(b)~marbles': '(b)~viên bi'
+alt:
+  s2-bar-find-part: 'Hai đoạn thẳng, mỗi đoạn có một dấu ngoặc ở trên. (a) Hình dán: tổng thể 500 ở trên một đoạn chia thành phần tô màu 326 và một phần có dấu chấm hỏi. (b) Viên bi: tổng thể 81 ở trên một đoạn chia thành phần tô màu có dấu chấm hỏi và phần 27.'

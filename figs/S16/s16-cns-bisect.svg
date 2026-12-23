@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.52pt" height="144.54pt" viewBox="0 0 276.52 144.54">
 <!-- figure s16-cns-bisect from figs/S16/s16-cns-figs.py, function bisect; fig:cns-bisect -->
-<metadata id="m3-figure">{"name": "s16-cns-bisect", "source": "figs/S16/s16-cns-figs.py", "function": "bisect", "labels": ["fig:cns-bisect"], "sha256": "d2ebb0e6c0bd89fcede17a9031131637af8a96881bc4bfac47e9cf36c0d57170"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cns-bisect", "source": "figs/S16/s16-cns-figs.py", "function": "bisect", "labels": ["fig:cns-bisect"], "sha256": "b0f043d78f254487473b280e44151afaa028304e5f25adcbabed4aaf1f21d4ba", "alt": "(a) Segment AB; arcs cross at P above, Q below; PQ is perpendicular to AB at M, one tick on AM and MB. (b) Angle at A; an arc cuts the arms at C and B, dashed CB; small arcs cross at D; ray AD meets CB at M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

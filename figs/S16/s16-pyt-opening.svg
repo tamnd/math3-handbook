@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.14pt" height="130.59pt" viewBox="0 0 167.14 130.59">
 <!-- figure s16-pyt-opening from figs/S16/s16-pyt-proofs.py, function opening; fig:pyt-opening -->
-<metadata id="m3-figure">{"name": "s16-pyt-opening", "source": "figs/S16/s16-pyt-proofs.py", "function": "opening", "labels": ["fig:pyt-opening"], "sha256": "7a96869ec1693589d6ea5552f5aba2b104998934a1a069a0a7185a61d879c35e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-opening", "source": "figs/S16/s16-pyt-proofs.py", "function": "opening", "labels": ["fig:pyt-opening"], "sha256": "35f48506f54d76cc2c77af718ff2274808ac8b696a3b53942bc6e9247f4ae4cf", "alt": "A right triangle with a right-angle mark at the bottom left. The left side is labelled 3, the bottom side 4 and the sloping side 5. 12 dots are spaced evenly round it, one at each corner, cutting the sides into 3, 4 and 5 equal pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

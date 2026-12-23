@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các hàm, các độ đo, delta và giá trị chính của $1/x$ đều cho các ánh xạ tuyến tính trên các hàm thử, với một chặn trên mỗi tập compact.
+Các hàm, các độ đo, delta và giá trị chính của $1/x$ đều cho các ánh xạ tuyến tính trên các hàm thử, với một cận ứng với mỗi tập compact.
 
 ::: definition def:lcvx-distribution (Phân bố)
 Một **phân bố Schwartz** trên $\Omega$ là một phiếm hàm tuyến tính $u$ trên $C_c^\infty(\Omega)$ với tính chất sau. Với mỗi tập compact $K \subseteq \Omega$ có một hằng số $C$ và một số nguyên $m \ge 0$ với
@@ -14,7 +14,7 @@ $$ |\langle u, \varphi \rangle| \le C \, p_m(\varphi) \qquad (\varphi \in \mathc
 Ở đây $\langle u, \varphi \rangle$ là giá trị của $u$ tại $\varphi$, và $p_m$ là chuẩn @eq:lcvx-pm. Các phân bố trên $\Omega$ lập thành không gian vectơ $\mathcal{D}'(\Omega)$.
 :::
 
-Theo @prop:lcvx-continuity, chặn này nói rằng $u$ liên tục trên mỗi không gian Fréchet $\mathcal{D}_K$. Một cách tương đương, $\langle u, \varphi_j \rangle \to \langle u, \varphi \rangle$ với mỗi dãy $\varphi_j \to \varphi$ trong $\mathcal{D}(\Omega)$. Thật vậy, nếu chặn không đúng trên $K$, có các $\varphi_m \in \mathcal{D}_K$ với $|\langle u, \varphi_m \rangle| > m \, p_m(\varphi_m)$. Khi đó $\theta_m = \varphi_m / (m \, p_m(\varphi_m))$ có $p_k(\theta_m) \le 1/m$ với $k \le m$, nên $\theta_m \to 0$, trong khi $|\langle u, \theta_m \rangle| > 1$.
+Theo @prop:lcvx-continuity, cận này nói rằng $u$ liên tục trên mỗi không gian Fréchet $\mathcal{D}_K$. Một cách tương đương, $\langle u, \varphi_j \rangle \to \langle u, \varphi \rangle$ với mỗi dãy $\varphi_j \to \varphi$ trong $\mathcal{D}(\Omega)$. Thật vậy, nếu cận không đúng trên $K$, có các $\varphi_m \in \mathcal{D}_K$ với $|\langle u, \varphi_m \rangle| > m \, p_m(\varphi_m)$. Khi đó $\theta_m = \varphi_m / (m \, p_m(\varphi_m))$ có $p_k(\theta_m) \le 1/m$ với $k \le m$, nên $\theta_m \to 0$, trong khi $|\langle u, \theta_m \rangle| > 1$.
 
 ## Hàm và độ đo
 
@@ -51,7 +51,7 @@ tồn tại, nó bằng $\int_0^\infty \frac{\varphi(x) - \varphi(-x)}{x} \, dx$
 ::: proof
 Phép đổi biến $x \mapsto -x$ trên $(-\infty, -\varepsilon]$ cho
 $$ \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx = \int_\varepsilon^R \frac{\varphi(x) - \varphi(-x)}{x} \, dx . $$
-Theo định lý giá trị trung bình, $|\varphi(x) - \varphi(-x)| \le 2 x \sup |\varphi'|$. Vậy hàm dưới dấu tích phân bị chặn bởi $2 \sup |\varphi'|$, và giới hạn tồn tại với chặn đã nêu, tức là @eq:lcvx-distribution-bound với $C = 2 R$ và $m = 1$.
+Theo định lý giá trị trung bình, $|\varphi(x) - \varphi(-x)| \le 2 x \sup |\varphi'|$. Vậy hàm dưới dấu tích phân bị chặn bởi $2 \sup |\varphi'|$, và giới hạn tồn tại với cận đã nêu, tức là @eq:lcvx-distribution-bound với $C = 2 R$ và $m = 1$.
 :::
 
 Phân bố này là **giá trị chính của 1/x**. @fig:lcvx-principal-value minh họa ý tưởng: gần khoảng trống, các giá trị lớn ở hai bên gần như triệt tiêu nhau.
@@ -62,7 +62,7 @@ Trái: đồ thị của $1/x$ sau khi bỏ khoảng $(-\varepsilon, \varepsilon
 
 ## Cấp của một phân bố
 
-Trong @eq:lcvx-distribution-bound, số nguyên $m$ có thể phụ thuộc vào $K$. Một phân bố có cấp không quá $m$ nếu chặn đúng với $m$ này trên mỗi $K$, với $C$ phụ thuộc vào $K$. Khi đó **cấp của phân bố** là số $m$ nhỏ nhất như vậy, hoặc $\infty$. Giá trị chính của $1/x$ có cấp không quá $1$.
+Trong @eq:lcvx-distribution-bound, số nguyên $m$ có thể phụ thuộc vào $K$. Một phân bố có cấp không quá $m$ nếu cận đúng với $m$ này trên mỗi $K$, với $C$ phụ thuộc vào $K$. Khi đó **cấp của phân bố** là số $m$ nhỏ nhất như vậy, hoặc $\infty$. Giá trị chính của $1/x$ có cấp không quá $1$.
 
 Với một tập compact $K \subseteq \Omega$ và $s > 0$ với $K_{2 s} \subseteq \Omega$, hàm $\chi = \mathbf{1}_{K_s} * \rho_s$ là một hàm thử với $0 \le \chi \le 1$, $\chi = 1$ trên $K$ và giá nằm trong $K_{2 s}$, theo phần 1 của @thm:lcvx-mollifier-density. Ta gọi nó là một hàm cắt.
 
@@ -72,7 +72,7 @@ Với một tập compact $K \subseteq \Omega$ và $s > 0$ với $K_{2 s} \subse
 :::
 
 ::: proof
-Phần 1 là các chặn ở trên. Trong phần 2, nếu $K \subseteq [-N, N]$ thì $|\langle u, \varphi \rangle| \le N \, p_N(\varphi)$ trên $\mathcal{D}_K$. Giả sử $u$ có cấp không quá $m$, với hằng số $C$ trên $[k - 1, k + 1]$ với $k = m + 1$. Đặt $\theta(x) = \chi(x) \, x^k / k!$ với một hàm cắt $\chi$ có $\chi = 1$ gần $0$ và giá nằm trong $(-1, 1)$. Với $0 < r \le 1$, hàm thử $\varphi_r(x) = r^k \theta((x - k)/r)$ có giá nằm trong $(k - 1, k + 1)$, nên $\langle u, \varphi_r \rangle = \theta^{(k)}(0) = 1$. Các đạo hàm cấp $j \le m$ của nó là $r^{k - j} \theta^{(j)}((x - k)/r)$, nên $p_m(\varphi_r) \le r \, p_m(\theta)$. Khi đó $1 \le C r \, p_m(\theta)$ với mọi $r$, điều này sai.
+Phần 1 là các cận ở trên. Trong phần 2, nếu $K \subseteq [-N, N]$ thì $|\langle u, \varphi \rangle| \le N \, p_N(\varphi)$ trên $\mathcal{D}_K$. Giả sử $u$ có cấp không quá $m$, với hằng số $C$ trên $[k - 1, k + 1]$ với $k = m + 1$. Đặt $\theta(x) = \chi(x) \, x^k / k!$ với một hàm cắt $\chi$ có $\chi = 1$ gần $0$ và giá nằm trong $(-1, 1)$. Với $0 < r \le 1$, hàm thử $\varphi_r(x) = r^k \theta((x - k)/r)$ có giá nằm trong $(k - 1, k + 1)$, nên $\langle u, \varphi_r \rangle = \theta^{(k)}(0) = 1$. Các đạo hàm cấp $j \le m$ của nó là $r^{k - j} \theta^{(j)}((x - k)/r)$, nên $p_m(\varphi_r) \le r \, p_m(\theta)$. Khi đó $1 \le C r \, p_m(\theta)$ với mọi $r$, điều này sai.
 :::
 
 ## Giá của một phân bố

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.14pt" height="168.94pt" viewBox="0 0 236.14 168.94">
 <!-- figure s3-csq-game from figs/S3/s3-csq-game.py, function game; fig:csq-game -->
-<metadata id="m3-figure">{"name": "s3-csq-game", "source": "figs/S3/s3-csq-game.py", "function": "game", "labels": ["fig:csq-game"], "sha256": "67f557b7146517484e0b9417607362e8f36992956caee55b37915aaef14bcc5f"}</metadata>
+<metadata id="m3-figure">{"name": "s3-csq-game", "source": "figs/S3/s3-csq-game.py", "function": "game", "labels": ["fig:csq-game"], "sha256": "aced61f875337754d212e3d0487d171549b76b62e0297a8e41ee1fd92dd1d34b", "alt": "A 10 by 10 grid with four rectangles, each with its area on a white tag; a key at the right shows dark for Lan and light for Ben. Dark: 3 rows of 4 at the top left, tag 12, and 2 rows of 5 lower on the left, tag 10. Light: a column of 6 at the right edge, tag 6, and a 4 by 4 square near the middle, tag 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

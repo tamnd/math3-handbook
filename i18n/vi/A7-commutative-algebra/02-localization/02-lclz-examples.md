@@ -15,7 +15,7 @@ Cho $f \in A$ và $S = \{1, f, f^2, \dots\}$. Vành $A_f = S^{-1}A$ là địa p
 ::: lean def:lclz-away
 :::
 
-Nếu $f$ lũy linh, với $f^n = 0$, thì $0 \in S$ và $A_f = 0$. @exr:lclz-nilpotent chứng minh chiều ngược lại. Vành $A_f$ cũng có một biểu diễn bằng cách thêm một biến.
+Nếu $f$ lũy linh, với $f^n = 0$, thì $0 \in S$ và $A_f = 0$. @exr:lclz-nilpotent chứng minh chiều ngược lại. Vành $A_f$ cũng có một trình bày bằng cách thêm một biến.
 
 ::: proposition prop:lclz-away-quotient (Nghịch đảo một phần tử)
 Với $f \in A$ có một đẳng cấu $A[x]/(fx - 1) \to A_f$, trùng với ánh xạ chính tắc trên $A$ và biến $x$ thành $1/f$.

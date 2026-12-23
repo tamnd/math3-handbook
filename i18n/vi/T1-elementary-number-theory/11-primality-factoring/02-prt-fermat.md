@@ -56,7 +56,7 @@ Một hợp số $n$ là số Carmichael khi và chỉ khi $n$ không có ước
 ::: proof
 Theo @prop:ord-carmichael-formula, $\lambda_C(n)$ là bội chung nhỏ nhất của các $\lambda_C(p^e)$ trên các lũy thừa nguyên tố $p^e$ chia hết đúng $n$. Vậy $\lambda_C(n) \mid n - 1$ khi và chỉ khi mỗi $\lambda_C(p^e)$ chia hết $n - 1$.
 
-Cho $n$ chẵn. Một hợp số chẵn $n$ chia hết cho 4 hoặc cho một số nguyên tố lẻ $p$, và khi đó $\lambda_C(4) = 2$, $\lambda_C(2^e) = 2^{e-2}$ với $e \geq 3$, hoặc $\lambda_C(p^e) = p^{e-1}(p - 1)$ là số chẵn. Vậy $\lambda_C(n)$ chẵn và không chia hết số lẻ $n - 1$, và $n$ không phải là số Carmichael. Điều kiện Korselt cũng không thỏa, vì $n$ có ước chính phương, hoặc $p - 1$ chẵn và không chia hết $n - 1$.
+Cho $n$ chẵn. Một hợp số chẵn $n$ chia hết cho 4 hoặc cho một số nguyên tố lẻ $p$, và khi đó $\lambda_C(4) = 2$, $\lambda_C(2^e) = 2^{e-2}$ với $e \geq 3$, hoặc $\lambda_C(p^e) = p^{e-1}(p - 1)$ là số chẵn. Vậy $\lambda_C(n)$ chẵn và không chia hết số lẻ $n - 1$, và $n$ không phải là số Carmichael. Điều kiện Korselt cũng không thỏa, vì $n$ có ước chính phương lớn hơn 1, hoặc $p - 1$ chẵn và không chia hết $n - 1$.
 
 Cho $n$ lẻ. Mỗi $\lambda_C(p^e) = p^{e-1}(p - 1)$ chia hết $n - 1$ khi và chỉ khi $e = 1$ và $p - 1 \mid n - 1$, vì $p \mid n$ không thể chia hết $n - 1$.
 :::

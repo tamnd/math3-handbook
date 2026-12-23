@@ -3039,10 +3039,10 @@
 - id: strict-derivative
   term:
     en: strict derivative
-    vi: đạo hàm chặt
+    vi: đạo hàm ngặt
   forms:
     en: [strictly differentiable, strict differentiability, strict derivatives]
-    vi: [khả vi chặt]
+    vi: [khả vi ngặt]
   home: N3/11-banach-derivatives/05-bder-c1
   prerequisites: [frechet-derivative]
   mathlib: HasStrictFDerivAt
@@ -3702,16 +3702,16 @@
 - id: isolated-singularity
   term:
     en: isolated singularity
-    vi: điểm bất thường cô lập
+    vi: điểm kỳ dị cô lập
   forms:
     en: [isolated singularities, singularity, singularities]
-    vi: [các điểm bất thường cô lập]
+    vi: [các điểm kỳ dị cô lập]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [holomorphic-function, isolated-point]
 - id: removable-singularity
   term:
     en: removable singularity
-    vi: điểm bất thường bỏ được
+    vi: điểm kỳ dị bỏ được
   forms:
     en: [removable singularities, removable]
     vi: [bỏ được]
@@ -3730,10 +3730,10 @@
 - id: essential-singularity
   term:
     en: essential singularity
-    vi: điểm bất thường cốt yếu
+    vi: điểm kỳ dị cốt yếu
   forms:
     en: [essential singularities]
-    vi: [các điểm bất thường cốt yếu]
+    vi: [các điểm kỳ dị cốt yếu]
   home: N5/05-laurent/03-laur-classification
   prerequisites: [isolated-singularity, laurent-series]
 - id: principal-part
@@ -5134,7 +5134,7 @@
 - id: strict-lyapunov-function
   term:
     en: strict Lyapunov function
-    vi: hàm Lyapunov chặt
+    vi: hàm Lyapunov ngặt
   forms:
     en: [strict Lyapunov functions]
   home: N4/10-lyapunov/03-lyap-asymptotic
@@ -7615,10 +7615,10 @@
 - id: strictly-convex-space
   term:
     en: strictly convex space
-    vi: không gian lồi chặt
+    vi: không gian lồi ngặt
   forms:
     en: [strictly convex spaces]
-    vi: [các không gian lồi chặt]
+    vi: [các không gian lồi ngặt]
   home: N7/01-banach-spaces/05-bsp-convexity
   prerequisites: [normed-space, convex-set]
   mathlib: StrictConvexSpace
@@ -9905,7 +9905,6 @@
     vi: luật Weyl
   forms:
     en: ["Weyl law"]
-    vi: [định luật Weyl]
   home: N9/07-separation-eigenfunctions/08-psv-weyl
   prerequisites: [domain-monotonicity, dirichlet-eigenvalue]
   mathlib: none
@@ -12585,4 +12584,84 @@
     vi: []
   home: N16/05-invariant-measures/07-uqe-substitutions
   prerequisites: [substitution-on-words, minimal-set, uniquely-ergodic]
+  mathlib: none
+- id: gauss-map-continued-fractions
+  term:
+    en: Gauss map of continued fractions
+    vi: phép biến đổi Gauss của liên phân số
+  forms:
+    en: [map of Gauss]
+    vi: [phép biến đổi của Gauss]
+  home: N16/06-continued-fraction-digits/01-gkm-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: gauss-measure
+  term:
+    en: Gauss measure
+    vi: độ đo Gauss
+  forms:
+    en: [measure of Gauss]
+    vi: [độ đo của Gauss]
+  home: N16/06-continued-fraction-digits/03-gkm-gauss-measure
+  prerequisites: [gauss-map-continued-fractions, transfer-operator]
+  mathlib: none
+- id: bounded-distortion
+  term:
+    en: bounded distortion
+    vi: độ méo bị chặn
+  forms:
+    en: [distortion]
+    vi: [độ méo]
+  home: N16/06-continued-fraction-digits/04-gkm-ergodic
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: khinchin-constant
+  term:
+    en: Khinchin's constant
+    vi: hằng số Khinchin
+  forms:
+    en: [constant of Khinchin]
+    vi: [hằng số của Khinchin]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: levy-constant
+  term:
+    en: Lévy's constant
+    vi: hằng số Lévy
+  forms:
+    en: [constant of Lévy]
+    vi: [hằng số của Lévy]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: gauss-kuzmin-theorem
+  term:
+    en: Gauss-Kuzmin theorem
+    vi: định lý Gauss-Kuzmin
+  forms:
+    en: [theorem of Gauss and Kuzmin]
+    vi: [định lý của Gauss và Kuzmin]
+  home: N16/06-continued-fraction-digits/06-gkm-kuzmin
+  prerequisites: [gauss-measure, transfer-operator]
+  mathlib: none
+- id: badly-approximable-number
+  term:
+    en: badly approximable number
+    vi: số xấp xỉ kém
+  forms:
+    en: [badly approximable]
+    vi: [xấp xỉ kém]
+  home: N16/06-continued-fraction-digits/08-gkm-exceptions
+  prerequisites: [gauss-map-continued-fractions]
+  mathlib: none
+- id: khinchin-approximation-theorem
+  term:
+    en: Khinchin's theorem on approximation
+    vi: định lý Khinchin về xấp xỉ
+  forms:
+    en: [theorem of Khinchin on approximation]
+    vi: [định lý của Khinchin về xấp xỉ]
+  home: N16/06-continued-fraction-digits/07-gkm-borel-bernstein
+  prerequisites: [bounded-distortion, levy-constant]
   mathlib: none

@@ -26,7 +26,7 @@ Các Chương 7 đến 9 đã dựng lý thuyết số chiều của một vành
 
 ## G25 Hình học liên thuộc và tòa nhà
 
-G25 nghiên cứu các hình học của điểm và đường thẳng và các tòa nhà của Tits. Chương 12 của nó dựng cây của $\mathrm{SL}_2$ trên một trường có định giá rời rạc, cây có các đỉnh là các lớp lưới trên vành định giá rời rạc của Chương 10. Cột mốc của nó là định lý Feit-Higman về các đa giác suy rộng. Nó cũng cần G2 Hình học cổ điển.
+G25 nghiên cứu các hình học của điểm và đường thẳng và các tòa nhà của Tits. Chương 12 của nó dựng cây của $\mathrm{SL}_2$ trên một trường có định giá rời rạc, cây có các đỉnh là các lớp dàn trên vành định giá rời rạc của Chương 10. Cột mốc của nó là định lý Feit-Higman về các đa giác suy rộng. Nó cũng cần G2 Hình học cổ điển.
 
 ## A13 K-lý thuyết đại số
 

@@ -5,3 +5,8 @@
 'out': 'ra'
 'input': 'đầu vào'
 'output': 'đầu ra'
+alt:
+  s8-iro-opening: Một cái hộp các-tông đóng kín, mặt trước có dấu chấm hỏi. Bên trái, dưới chữ vào, là các thẻ 3 và 10 với mũi tên đi vào hộp. Bên phải, dưới chữ ra, là các mũi tên từ hộp đi tới các thẻ 7 và 21.
+  s8-iro-one: 'Hai cỗ máy số đặt cạnh nhau, mỗi máy có một mũi tên đi vào bên trái và một mũi tên đi ra bên phải. (a) Máy ghi nhân 4: 5 đi vào và 20 đi ra. (b) Máy ghi +7: 5 đi vào và 12 đi ra.'
+  s8-iro-two: Hai hàng, mỗi hàng có hai cỗ máy nối với nhau bằng mũi tên. (a) 3 đi vào máy nhân 2, 6 đi ra rồi đi vào máy +1, và 7 đi ra. (b) 3 đi vào máy +1, 4 đi ra rồi đi vào máy nhân 2, và 8 đi ra.
+  s8-iro-table: 'Ở trên: hai cỗ máy nối thành hàng, nhân 3 rồi +1; 1 đi vào, 3 đi qua giữa hai máy, và 4 đi ra. Ở dưới: một bảng có đầu vào 1, 2, 3, 4, 5 và đầu ra 4, 7, 10, 13, 16 ở ngay dưới. Cột có 1 và 4 được tô màu.'
