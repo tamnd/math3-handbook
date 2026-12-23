@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.09pt" height="122.35pt" viewBox="0 0 281.09 122.35">
 <!-- figure a3-act-cauchy-tuples from figs/A3/a3-act-cauchy-tuples.py, function tuples; fig:act-cauchy-tuples -->
-<metadata id="m3-figure">{"name": "a3-act-cauchy-tuples", "source": "figs/A3/a3-act-cauchy-tuples.py", "function": "tuples", "labels": ["fig:act-cauchy-tuples"], "sha256": "9638c90ab2351f6d6e96794a42da395926e91b383a64c7094079588a60ca4870", "alt": "Two pentagons of five slots. The left one holds a1, a2, a3, a4, a5 in order round the pentagon, with the product a1 a2 a3 a4 a5 = e written under it. A curved arrow labelled turn leads to the right one, which holds a2, a3, a4, a5, a1 in the same slots, with a2 a3 a4 a5 a1 = e under it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-act-cauchy-tuples", "source": "figs/A3/a3-act-cauchy-tuples.py", "function": "tuples", "labels": ["fig:act-cauchy-tuples"], "sha256": "056afd9ee947e1ca6e0585f19de4ab783d831f1c61431acba0d5d54fa620a47f", "alt": "Two pentagons of five slots. The left one holds a1, a2, a3, a4, a5 in order round the pentagon, with the product a1 a2 a3 a4 a5 = e written under it. A straight arrow labelled turn leads to the right one, which holds a2, a3, a4, a5, a1 in the same slots, with a2 a3 a4 a5 a1 = e under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

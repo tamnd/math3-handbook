@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.19pt" height="121.44pt" viewBox="0 0 374.19 121.44">
 <!-- figure f2-inc-beta from figs/F2/f2-inc-beta.py, function beta; fig:inc-beta -->
-<metadata id="m3-figure">{"name": "f2-inc-beta", "source": "figs/F2/f2-inc-beta.py", "function": "beta", "labels": ["fig:inc-beta"], "sha256": "db61834f4248bbb2cd50ae8f9ef89d4dc1b25c98a4560c24bec3fb254e20ef27", "alt": "Left: a box with c = 763101 and d = 6. Five arrows lead from it to five boxes on the right, one for each i from 0 to 4. Box i shows the division by the modulus 1 + (i + 1) d, which is 7, 13, 19, 25, 31, and the remainder beta(c, d, i), which is 3, 1, 4, 1, 5."}</metadata>
+<metadata id="m3-figure">{"name": "f2-inc-beta", "source": "figs/F2/f2-inc-beta.py", "function": "beta", "labels": ["fig:inc-beta"], "sha256": "96c328c64e01ccb0c8db8ae3c56ce2300ce28e69045bd4251e077ff0159dd618", "alt": "Left: a box with c = 763101 and d = 6. Five arrows lead from it to five lines of text on the right, one for each i from 0 to 4. Line i shows the division by the modulus 1 + (i + 1) d, which is 7, 13, 19, 25, 31, and the remainder beta(c, d, i), which is 3, 1, 4, 1, 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
