@@ -22,7 +22,9 @@ ALT = ("A wave on the interval from -1 to 1. It has one wide hill in the middle 
 @figure("n13-hos-cancel", size=(FULL * 0.9, 2.0), aspect="auto", alt=ALT)
 def cancel(c):
     c.region([(-ZONE, -1), (ZONE, -1), (ZONE, 1), (-ZONE, 1)])
-    c.axes(-1.03, 1.03, -1.1, 1.15, xlabel="x", ylabel="", xticks=[-0.5, 0.5], xticklabels=["-0.5", "0.5"], yticks=[-1, 1], zero="",
-           halo=("x-0.5", "x0.5", "y1"), over=0.12)
+    c.axes(-1.1, 1.1, -1.1, 1.2, xlabel="x", ylabel="", xticks=[-1, 1], yticks=[-1, 1], zero="", bare=("x-1", "x1", "y1"), over=0.12)
     c.curve(PTS, color="accent", width=1.1)
     c.brace((ZONE, -1.12), (-ZONE, -1.12), r"2\lambda^{-1/2}")
+    c.label((-1, 0), "-1", pos="below left", size="footnotesize", gap=2.6)
+    c.label((1, 0), "1", pos="below right", size="footnotesize", gap=2.6)
+    c.label((0, 1), "1", pos="above left", size="footnotesize", gap=2.6)
