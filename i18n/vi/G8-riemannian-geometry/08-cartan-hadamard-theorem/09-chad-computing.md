@@ -1,7 +1,7 @@
 ---
 title: "Tính toán trong một đa tạp Hadamard"
 source: content/G8-riemannian-geometry/08-cartan-hadamard-theorem/09-chad-computing.md
-source_hash: "0f525e5a"
+source_hash: "06f6d5e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trong $\mathbb{H}^2$, mọi khoảng cách đều có công thức dạng đóng
 
 Đặt $z = (0, 0, 1)$, và cho $x$ và $y$ cách nó các khoảng $a$ và $b$, với góc $\gamma$ giữa chúng. Khi đó $-\langle x, y \rangle_L$ là
 $$ \cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma . $$ {#eq:chad-law}
-Trừ $\cosh(a - b)$ ở cả hai vế và dùng $\cosh u - 1 = 2 \sinh^2 \frac{u}{2}$ và $1 - \cos \gamma = 2 \sin^2 \frac{\gamma}{2}$. Kết quả chỉ có các số hạng dương:
+Trừ $\cosh(a - b)$ ở cả hai vế và dùng $\cosh u - 1 = 2 \sinh^2 \frac{u}{2}$ và $1 - \cos \gamma = 2 \sin^2 \frac{\gamma}{2}$. Kết quả không có số hạng âm nào:
 $$ \sinh^2 \tfrac{c}{2} = \sinh^2 \tfrac{a - b}{2} + \sinh a \sinh b \sin^2 \tfrac{\gamma}{2} . $$ {#eq:chad-half}
 Để tính góc, đặt $s = \frac{1}{2}(a + b + c)$. Từ @eq:chad-law ta được $2 \sin^2 \frac{\gamma}{2} \sinh a \sinh b = \cosh c - \cosh(a - b) = 2 \sinh(s - a) \sinh(s - b)$. Theo cùng cách đó, $2 \cos^2 \frac{\gamma}{2} \sinh a \sinh b = \cosh(a + b) - \cosh c = 2 \sinh s \sinh(s - c)$. Thương là
 $$ \tan^2 \tfrac{\gamma}{2} = \frac{\sinh(s - a) \sinh(s - b)}{\sinh s \sinh(s - c)} . $$ {#eq:chad-tangent}

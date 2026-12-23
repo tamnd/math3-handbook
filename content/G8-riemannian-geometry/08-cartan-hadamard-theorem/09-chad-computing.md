@@ -8,7 +8,7 @@ In $\mathbb{H}^2$ all distances have closed formulas. We use the hyperboloid wit
 
 Put $z = (0, 0, 1)$, and let $x$ and $y$ be at the distances $a$ and $b$ with the angle $\gamma$ between them. Then $-\langle x, y \rangle_L$ is
 $$ \cosh c = \cosh a \cosh b - \sinh a \sinh b \cos \gamma . $$ {#eq:chad-law}
-Subtract $\cosh(a - b)$ on both sides and use $\cosh u - 1 = 2 \sinh^2 \frac{u}{2}$ and $1 - \cos \gamma = 2 \sin^2 \frac{\gamma}{2}$. The result has only positive terms:
+Subtract $\cosh(a - b)$ on both sides and use $\cosh u - 1 = 2 \sinh^2 \frac{u}{2}$ and $1 - \cos \gamma = 2 \sin^2 \frac{\gamma}{2}$. The result has no negative terms:
 $$ \sinh^2 \tfrac{c}{2} = \sinh^2 \tfrac{a - b}{2} + \sinh a \sinh b \sin^2 \tfrac{\gamma}{2} . $$ {#eq:chad-half}
 For the angle let $s = \frac{1}{2}(a + b + c)$. From @eq:chad-law we get $2 \sin^2 \frac{\gamma}{2} \sinh a \sinh b = \cosh c - \cosh(a - b) = 2 \sinh(s - a) \sinh(s - b)$. In the same way $2 \cos^2 \frac{\gamma}{2} \sinh a \sinh b = \cosh(a + b) - \cosh c = 2 \sinh s \sinh(s - c)$. The quotient is
 $$ \tan^2 \tfrac{\gamma}{2} = \frac{\sinh(s - a) \sinh(s - b)}{\sinh s \sinh(s - c)} . $$ {#eq:chad-tangent}
