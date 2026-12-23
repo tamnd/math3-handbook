@@ -48,7 +48,7 @@ ALT = ("A graph of the smallest shadow of m triples for m from 0 to 35. The 36 p
 
 @figure("d7-sset-kruskal-katona", size=(FULL, 2.6), alt=ALT)
 def shadow(c):
-    c.axes(0, 37, 0, 23, xlabel="m", ylabel="", xticks=[1, 4, 10, 20, 35], yticks=[3, 6, 10, 15, 21])
+    c.axes(0, 37, 0, 23, xlabel="m", ylabel="\\partial_3(m)", xticks=[1, 4, 10, 20, 35], yticks=[3, 6, 10, 15, 21])
     c.curve(CURVE, color="accent", width=1.1)
     for m, v in enumerate(VALUES):
         c.point((m, v), r=2.5 if m in MEET else 1.5, color="accent" if m in MEET else "ink")

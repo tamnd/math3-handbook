@@ -32,7 +32,7 @@ def at(p, r):
 def arc(c, first, r, color, label, where):
     pts = [at(first - 0.2 + i * (K - 0.6) / 40, r) for i in range(41)]
     c.path(pts, color=color, width=2.2)
-    c.label(at(where, r + 0.17), label, pos="center", color=color, size="footnotesize")
+    c.label(at(where, r), label, pos="center", color=color, size="footnotesize")
 
 
 ALT = ("Two circles with eight numbered places. Left, the arc A along the places 1, 2, 3, and around it two pairs of "
@@ -48,11 +48,11 @@ def circle(a, b):
             c.point(at(p, 1.0), r=2.6 if p == mark else 1.9, color="series1" if p == mark else "ink")
             c.label(at(p, 0.8), str(p), pos="center", size="footnotesize")
         c.caption = cap
-    arc(a, 1, 1.16, "ink", "A", 2)
-    arc(a, 7, 1.42, "series1", "L_1", 7.6)
-    arc(a, 2, 1.42, "series1", "R_1", 3.4)
-    arc(a, 8, 1.68, "series2", "L_2", 8.6)
-    arc(a, 3, 1.68, "series2", "R_2", 4.4)
+    arc(a, 1, 1.16, "ink", "A", 0.45)
+    arc(a, 7, 1.42, "series1", "L_1", 6.45)
+    arc(a, 2, 1.42, "series1", "R_1", 4.52)
+    arc(a, 8, 1.68, "series2", "L_2", 7.52)
+    arc(a, 3, 1.68, "series2", "R_2", 5.48)
     for i, s in enumerate((1, 2, 3)):
         c = b
         pts = [at(s - 0.2 + j * (K - 0.6) / 40, 1.16 + 0.2 * i) for j in range(41)]
