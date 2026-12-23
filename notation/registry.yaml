@@ -2394,6 +2394,8 @@ symbols:
         meaning: 'the least distance of an eigenvalue from the others'
       - scope: P8/11-applications
         meaning: 'the gap between the first two eigenvalues of \Sigma'
+      - scope: D7/09-polynomial-method
+        meaning: 'the limit of the rates c(n)^{1/n} for the largest cap sets in \mathbb{F}_3^n'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2486,6 +2488,8 @@ symbols:
         meaning: the degree of a divisor on a curve, the sum of its coefficients times the degrees of the residue fields
       - scope: G9/04-oriented-intersection
         meaning: the degree of a continuous map from a compact oriented manifold to a connected oriented manifold, the number of preimages of a point with signs
+      - scope: D7/09-polynomial-method
+        meaning: 'the total degree of a polynomial in several variables; the zero polynomial has degree 0 in the theorem of Chevalley'
   # D1 Discrete Mathematics, Chapter 12
   - latex: '\nu(.)'
     meaning: the largest size of a matching of G
@@ -2706,6 +2710,8 @@ symbols:
         meaning: 'the modular domain |tau| >= 1, |Re tau| <= 1/2 in the upper half-plane'
       - scope: D7/06-set-systems
         meaning: a family of finite sets, often of subsets of [n]
+      - scope: D7/09-polynomial-method
+        meaning: 'a family of subsets of [n]; \mathcal{F}_a is the family of its members with a points'
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -5373,6 +5379,8 @@ symbols:
         meaning: 'the set M(X, T) of the Borel probability measures on X that T keeps'
       - scope: T8
         meaning: 'the Mahler measure of a polynomial P, as M(P)'
+      - scope: D7/09-polynomial-method
+        meaning: 'the number of monomials in n variables with exponents at most 2 and total degree at most 2n/3, as M(n)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -6052,6 +6060,8 @@ symbols:
         meaning: 'a maximal torus of a compact Lie group'
       - scope: N12/10-schrodinger-operators
         meaning: the kinetic energy of an eigenvector psi, the square of the norm of grad psi
+      - scope: D7/09-polynomial-method
+        meaning: 'the polynomial T(x, y, z) that is not 0 exactly for x + y + z = 0 in \mathbb{F}_3^n, and in the section on sunflowers the one that is 0 if some point lies in exactly two of three sets'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -6126,6 +6136,8 @@ symbols:
         meaning: 'the number 2 \zeta(3) - \zeta(2) = 0.7592, the factor in the Gauss-Kuzmin theorem'
       - scope: G12/11-noncompact-groups
         meaning: 'a Cartan involution of a real semisimple Lie algebra'
+      - scope: D7/09-polynomial-method
+        meaning: 'the smallest value 2.75510... of u^{-2/3}(1 + u + u^2) for 0 < u \le 1'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -12232,6 +12244,8 @@ symbols:
     local:
       - scope: A10
         meaning: 'an abelian category'
+      - scope: D7/09-polynomial-method
+        meaning: 'the ten triples in [6] without a sunflower with three petals'
   # A9 Lie Algebras, Chapter 7
   - latex: '\alpha^\vee'
     meaning: the coroot 2 alpha/(alpha, alpha) of a root alpha in a Euclidean space
@@ -15288,4 +15302,16 @@ symbols:
     volume: D7
   - latex: '\mathcal{F}_S'
     meaning: 'the link of the set S in the family F: the sets A minus S for the members A that contain S'
+    volume: D7
+  # D7 Extremal Combinatorics, Chapter 9
+  - latex: 'c(.)'
+    meaning: 'the largest number of points of a cap set in \mathbb{F}_3^n, as c(n)'
+    concept: cap-set
+    volume: D7
+  - latex: 'w_{.}(.)'
+    meaning: 'the weight of the element a of a finite set S in a field: the product of 1/(a - b) for b in S different from a, as w_S(a)'
+    concept: combinatorial-nullstellensatz
+    volume: D7
+  - latex: 'F^A'
+    meaning: 'the vector space of all functions from a finite set A to a field F'
     volume: D7
