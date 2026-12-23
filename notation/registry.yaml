@@ -270,6 +270,8 @@ symbols:
         meaning: parallel transport along a curve c for a connection on a vector bundle, as P_c
       - scope: A10/03-resolutions
         meaning: 'the term of degree -n of a projective resolution, as P_n'
+      - scope: N16/04-mixing
+        meaning: 'the part of a stochastic matrix P with the rows and columns in a set S of states, as P_S'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -2821,6 +2823,8 @@ symbols:
         meaning: the braid group on n strands, the fundamental group of the space of n points in the plane
       - scope: A9
         meaning: the root system of rank n of so(2n + 1)
+      - scope: N16/04-mixing
+        meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -5350,6 +5354,8 @@ symbols:
         meaning: 'the test numbers of Schur and Cohn'
       - scope: G8/03-geodesics-exponential-map
         meaning: the geodesic with the velocity v at the time 0, as gamma_v
+      - scope: N16/04-mixing
+        meaning: 'the upper limit of the modulus of the means of the inner products of u_{n+h} and u_n, as \gamma_h'
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -7791,6 +7797,8 @@ symbols:
         meaning: the largest value of the barrier, the height in the measure estimate
       - scope: T3/06-zero-free-regions
         meaning: 'the bound for log|f(s)/f(s_0)| in the local formula'
+      - scope: N16/04-mixing
+        meaning: 'the integer matrix of a map of the torus'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -9851,6 +9859,8 @@ symbols:
         meaning: "a Lie group that acts on the configuration space; also the sum of m_i x_i . x_i'"
       - scope: A10
         meaning: 'an additive functor; in the chapters on the cohomology of groups, a group'
+      - scope: N16/04-mixing
+        meaning: 'the set of the invertible maps of [0, 1) that keep Lebesgue measure'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -10488,6 +10498,8 @@ symbols:
         meaning: 'the taps of the learning filter at the time n'
       - scope: T2/06-class-group
         meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$, as h_K
+      - scope: N16/04-mixing
+        meaning: 'the height of tower n of Chacon''s map, as h_n'
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -13205,4 +13217,9 @@ symbols:
     volume: N16
   - latex: '\log^+ .'
     meaning: 'the larger one of log t and 0'
+    volume: N16
+  # N16 Ergodic Theory, Chapter 4
+  - latex: 'w_n'
+    meaning: 'the length of the levels of tower n of Chacon''s map'
+    concept: chacon-map
     volume: N16
