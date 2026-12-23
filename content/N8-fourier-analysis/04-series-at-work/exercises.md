@@ -109,7 +109,7 @@ Hurwitz wrote his proof with real series. Let a simple closed curve of length $L
 ::: exercise exr:fwrk-counts-compute {level=2 compute=true}
 Use the program of @alg:fwrk-equidistribution with $\alpha = \sqrt2$.
 
-1. Count the fractional parts of $n\sqrt2$, $n \le N$, in $[0, \frac12)$ for $N = 1000$ and $N = 10^6$. Check the counts $501$ and $500002$ with integers, as Section 4.4 explains.
+1. Count the fractional parts of $n\sqrt2$, $n \le N$, in $[0, \frac12)$ for $N = 1000$ and $N = 10^6$. Check the counts $501$ and $500002$ with integers: the fractional part of $n\sqrt2$ is in $[0, \frac12)$ exactly when $\lfloor 2n\sqrt2 \rfloor = \lfloor \sqrt{8n^2} \rfloor$ is even.
 2. Sort the fractional parts $x_{(1)} \le \dots \le x_{(N)}$ and compute $D_N = \max_i \max\big( \frac iN - x_{(i)}, x_{(i)} - \frac{i - 1}{N} \big)$ for $N = 10^2, 10^3, \dots, 10^6$. This is the largest error of the counts over the intervals $[0, t)$. Tabulate $N D_N / \log N$.
 :::
 

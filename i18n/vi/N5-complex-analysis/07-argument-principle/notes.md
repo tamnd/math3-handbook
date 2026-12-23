@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/N5-complex-analysis/07-argument-principle/notes.md
-source_hash: "1b5dcb56"
+source_hash: "9c6594ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cauchy đã đếm các nghiệm của một phương trình bên trong một đường cong đóng vào những năm 1830, bằng phép tính thặng dư và phép tính chỉ số của ông. Phép đếm bằng tích phân của $f'/f$ là cùng ý tưởng đó dưới dạng của @thm:argp-argument-principle.
 
-Eugène Rouché nghiên cứu cùng câu hỏi cho chuỗi Lagrange, chuỗi viết một nghiệm của $z = a + t \varphi(z)$ dưới dạng một chuỗi lũy thừa theo $t$. Trong công trình năm 1862 của mình, ông chứng minh rằng hai hàm với $|g| < |f|$ trên một đường cong đóng có cùng số không điểm bên trong nó [@rouche1862]. Ông cần điều này để quyết định chuỗi cho nghiệm nào của phương trình.
+Eugène Rouché nghiên cứu cùng câu hỏi cho chuỗi Lagrange, chuỗi viết một nghiệm của $z = a + t \varphi(z)$ dưới dạng một chuỗi lũy thừa theo $t$. Trong công trình năm 1862 của mình, ông chứng minh rằng nếu $|g| < |f|$ trên một đường cong đóng thì $f$ và $f + g$ có cùng số không điểm bên trong nó [@rouche1862]. Ông cần điều này để quyết định chuỗi cho nghiệm nào của phương trình.
 
 Adolf Hurwitz chứng minh định lý của mình năm 1889, trong một bài báo về các không điểm của hàm Bessel [@hurwitz1889]. Ông tìm các không điểm của hàm Bessel như giới hạn của các không điểm của những đa thức hội tụ tới các hàm đó. Năm 1895 kỹ sư Aurel Stodola hỏi ông khi nào mọi nghiệm của một đa thức thực có phần thực âm, một câu hỏi đến từ việc điều khiển tua bin. Hurwitz trả lời bằng các định thức của @thm:argp-routh-hurwitz [@hurwitz1895]. Edward Routh đã tìm ra một quy tắc tương đương năm 1877 bằng cách đếm với các dãy Sturm.
 

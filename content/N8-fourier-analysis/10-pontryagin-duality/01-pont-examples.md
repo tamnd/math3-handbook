@@ -13,7 +13,7 @@ Each transform integrates $f$ against the conjugate of a wave:
 | $\mathbb{Z}$ | $n$ | $e^{in\theta}$, $\theta$ in the circle | $\sum_{n} f(n) e^{-in\theta}$ |
 | $\mathbb{Z}/N\mathbb{Z}$ | $j$ | $e^{2\pi i jk/N}$, $k \in \mathbb{Z}/N\mathbb{Z}$ | $\sum_{j} f(j) e^{-2\pi i jk/N}$ |
 
-The integral or sum in the last column does not change when $f$ is replaced by a translate $f(\cdot - h)$. The factor in front is a choice. With $\frac{1}{2\pi}$ the whole circle has measure $1$. In the last row we count the points, while Chapter 9 takes the mean.
+On each group the integral or sum of $f$ does not change when $f$ is replaced by a translate $f(\cdot - h)$. The factor in front is a choice. With $\frac{1}{2\pi}$ the whole circle has measure $1$. In the last row we count the points, while Chapter 9 takes the mean.
 
 ::: example ex:pont-decay (One function on four groups)
 Take a function with a peak at $0$.

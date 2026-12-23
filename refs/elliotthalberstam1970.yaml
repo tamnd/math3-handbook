@@ -1,0 +1,9 @@
+key: elliotthalberstam1970
+type: inproceedings
+authors: [Peter D. T. A. Elliott, Heini Halberstam]
+title: A conjecture in prime number theory
+booktitle: "Symposia Mathematica, Vol. IV (INDAM, Rome, 1968/69)"
+year: 1970
+pages: 59-72
+open: false
+note: Asks for primes in progressions on average with moduli much larger than the square root of x.

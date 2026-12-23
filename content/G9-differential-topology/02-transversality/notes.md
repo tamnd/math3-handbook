@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Whitney's paper of 1936 [@whitney1936] made embeddings and approximation by smooth maps into tools for all manifolds. Thom's paper of 1954 [@thom1954] uses maps transverse to a submanifold to study which homology classes are submanifolds, and to compute cobordism groups. This is why the theorem of @sec:trnv-theorem often carries his name. Pontryagin had used preimages of regular values in homotopy theory before, and his book [@pontryagin1959] is an account of this method. Chapter 8 comes back to both.
+Whitney's paper of 1936 [@whitney1936] made embeddings and approximation by smooth maps into tools for all manifolds. Thom's paper of 1954 [@thom1954] uses maps transverse to a submanifold to study which homology classes are represented by submanifolds, and to compute cobordism groups. This is why the theorem of @sec:trnv-theorem often carries his name. Pontryagin had used preimages of regular values in homotopy theory before, and his book [@pontryagin1959] is an account of this method. Chapter 8 comes back to both.
 
 Whitney's paper of 1955 [@whitney1955] treats maps of the plane into the plane and finds the folds and the cusps. Thom's paper of 1956 [@thom1956] looks at the singularities of maps in all dimensions by means of jets.
 

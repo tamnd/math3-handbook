@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hartman-Grobman"
 source: content/N4-ordinary-differential-equations/09-linearization/04-lzn-hartman-grobman.md
-source_hash: "a99fe6e6"
+source_hash: "8c6790c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Một liên hợp biến một nghiệm dần tới $\mathbf{p}$ thành một ng
 1. mọi nghiệm ở gần đều dần tới $\mathbf{p}$ (mọi phần thực âm), mọi nghiệm đều rời đi (mọi phần thực dương), hay một số dần tới $\mathbf{p}$ và một số rời đi (cả hai dấu), và
 2. số chiều của các tập điểm mà nghiệm của chúng dần tới $\mathbf{p}$ khi $t \to \infty$ hoặc khi $t \to -\infty$. Đây là ảnh của $E^s$ và $E^u$ qua một phép đồng phôi, nên chúng là các đa tạp tôpô có số chiều $\dim E^s$ và $\dim E^u$.
 
-Liên hợp quên đi mọi thứ mà một phép đồng phôi có thể uốn cong. Một điểm nút ổn định và một điểm tiêu ổn định là liên hợp tôpô: ánh xạ $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$, quay mỗi đường tròn một góc phụ thuộc vào bán kính, có thể tháo các đường xoắn ốc, và @exr:lzn-sinks-conjugate thực hiện điều này. Tốc độ tiến tới cũng bị mất. Trong số chiều một, $x' = -x$ và $x' = -2x$ liên hợp qua $h(x) = x |x|$, vì $h(e^{-t} x) = e^{-2t} h(x)$. Nghịch đảo của $h$ không khả vi tại $0$, và không liên hợp nào có thể khả vi với nghịch đảo khả vi, vì đạo hàm của nó tại $0$ sẽ đưa tốc độ $-1$ thành tốc độ $-2$. Hai hệ trơn có thể chỉ liên hợp qua một phép đồng phôi không khả vi, nên nói chung không thể cải thiện định lý thành một liên hợp trơn.
+Liên hợp quên đi mọi thứ mà một phép đồng phôi có thể uốn cong. Một điểm nút ổn định và một điểm tiêu ổn định là liên hợp tôpô: ánh xạ $\mathbf{y} \mapsto R(\theta(|\mathbf{y}|))\mathbf{y}$, quay mỗi đường tròn một góc phụ thuộc vào bán kính, có thể tháo các đường xoắn ốc, và @exr:lzn-sinks-conjugate thực hiện điều này. Tốc độ tiến tới cũng bị mất. Trong số chiều một, $x' = -x$ và $x' = -2x$ liên hợp qua $h(x) = x |x|$, vì $h(e^{-t} x) = e^{-2t} h(x)$. Nghịch đảo của $h$ không khả vi tại $0$, và không liên hợp nào có thể khả vi với nghịch đảo khả vi, vì đạo hàm của nó tại $0$ sẽ đưa tốc độ $-1$ thành tốc độ $-2$. Hai hệ trơn có thể chỉ liên hợp qua các phép đồng phôi không phải là vi phôi, nên nói chung không thể cải thiện định lý thành một liên hợp trơn.
 
 ## Một ví dụ
 
