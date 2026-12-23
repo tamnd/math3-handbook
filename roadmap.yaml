@@ -1362,7 +1362,7 @@ volumes:
     budget: 400
     prerequisites: [G4, G5]
     msc: ["57R", "58E"]
-    status: planned
+    status: writing
   - code: G10
     title: Homotopy Theory
     slug: homotopy-theory
@@ -1432,9 +1432,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G5]
+    prerequisites: [G3, G5, N7]
     msc: ["20F", "57M"]
-    status: planned
+    status: writing
   - code: G18
     title: Low-Dimensional Topology
     slug: low-dimensional-topology

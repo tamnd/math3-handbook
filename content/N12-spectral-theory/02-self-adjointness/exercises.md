@@ -71,7 +71,6 @@ Let $A$ be closed and densely defined, and let $A^* A$ have the domain $\{ x \in
 :::
 
 ::: exercise exr:sadj-punctured-laplacian {level=3}
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Let $A = -\Delta$ on $C_c^\infty(\mathbb{R}^3 \setminus \{0\})$ and $\omega = \frac{1 - i}{\sqrt 2}$. Show that $u(x) = \frac{e^{-\omega |x|}}{|x|}$ lies in $L^2(\mathbb{R}^3)$ and in $\ker(A^* - i)$. Deduce that $A$ is not essentially self-adjoint, although $-\Delta$ on $C_c^\infty(\mathbb{R}^3)$ is (@prop:sadj-laplacian). Use that $\Delta \frac{f(r)}{r} = \frac{f''(r)}{r}$ for $r = |x| > 0$.
 :::
 

@@ -16,7 +16,7 @@ Each term is again a function of class $C^1$ along the segment, and the same rul
 $$ \varphi''(t) = \sum_{i=1}^{n} h_i \sum_{j=1}^{n} h_j \, \partial_j \partial_i f(\mathbf{a} + t\mathbf{h}) = \mathbf{h}^{\mathsf T} H_f(\mathbf{a} + t\mathbf{h}) \, \mathbf{h} . $$ {#eq:hder-second-along-segment}
 So the second derivative along a line is the quadratic form of the Hessian matrix, evaluated at the direction of the line. @fig:hder-taylor-segment shows $\varphi$ for one function and one segment.
 
-::: theorem thm:taylor-second-order-rn (Taylor's formula of order two)
+::: theorem thm:taylor-second-order-rn (Taylor's formula of order two) {lean="none: Mathlib has Taylor's formula with an integral remainder, but not the form with a point c on the segment for a function of several variables"}
 Let $U \subseteq \mathbb{R}^n$ be open, let $f \colon U \to \mathbb{R}$ be of class $C^2$, and let $\mathbf{a}, \mathbf{a} + \mathbf{h} \in U$ with $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$.
 
 1. There is a point $\mathbf{c}$ on the segment $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ with

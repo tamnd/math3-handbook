@@ -26,7 +26,7 @@ Hàm dán của $TS^2$ trong Mục 6.7 quay hai vòng, và $\chi(S^2) = 2$. G11 
 
 ## G12 Nhóm Lie
 
-Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến cực đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
+Chương 12 đã tìm đại số Lie của một nhóm Lie, ánh xạ mũ, các nhóm con đóng và phủ kép $SU(2) \to SO(3)$. G12 nghiên cứu các nhóm Lie compact, các xuyến tối đại và các nghiệm của chúng, và các biểu diễn của chúng. G12 cần G4, G5, A9 Đại số Lie và N7 Giải tích hàm.
 
 ## G16 Hình học symplectic
 

@@ -1,7 +1,7 @@
 ---
 title: Công thức Taylor cấp hai
 source: content/N2-multivariable-calculus/06-higher-derivatives/04-hder-taylor.md
-source_hash: "4326c558"
+source_hash: "a34fb05b"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Mỗi số hạng lại là một hàm thuộc lớp $C^1$ dọc theo đoạn th
 $$ \varphi''(t) = \sum_{i=1}^{n} h_i \sum_{j=1}^{n} h_j \, \partial_j \partial_i f(\mathbf{a} + t\mathbf{h}) = \mathbf{h}^{\mathsf T} H_f(\mathbf{a} + t\mathbf{h}) \, \mathbf{h} . $$ {#eq:hder-second-along-segment}
 Vậy đạo hàm cấp hai dọc theo một đường thẳng là dạng toàn phương của ma trận Hesse, tính tại hướng của đường thẳng. @fig:hder-taylor-segment vẽ $\varphi$ cho một hàm và một đoạn thẳng.
 
-::: theorem thm:taylor-second-order-rn (Công thức Taylor cấp hai)
+::: theorem thm:taylor-second-order-rn (Công thức Taylor cấp hai) {lean="none: Mathlib có công thức Taylor với phần dư dạng tích phân, nhưng không có dạng với một điểm c trên đoạn thẳng cho hàm nhiều biến"}
 Cho $U \subseteq \mathbb{R}^n$ mở, $f \colon U \to \mathbb{R}$ thuộc lớp $C^2$, và $\mathbf{a}, \mathbf{a} + \mathbf{h} \in U$ với $[\mathbf{a}, \mathbf{a} + \mathbf{h}] \subseteq U$.
 
 1. Tồn tại một điểm $\mathbf{c}$ trên đoạn thẳng $[\mathbf{a}, \mathbf{a} + \mathbf{h}]$ sao cho

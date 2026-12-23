@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/G5-algebraic-topology/99-back/02-g5-where-next.md
-source_hash: "2c3e8d39"
+source_hash: "0971820d"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ G16 nghiên cứu các đa tạp mang một dạng symplectic, một dạng bậ
 
 ## G17 Lý thuyết nhóm hình học
 
-Chương 3 trình bày một nhóm bằng phần tử sinh và hệ thức, và Mục 4.6 tìm các không gian phủ của một bó đường tròn dưới dạng các đồ thị. G17 bắt đầu từ đó. Nó xem một nhóm hữu hạn sinh như một không gian mêtric qua đồ thị Cayley của nhóm. Chứng minh trong Mục 4.6 rằng mỗi nhóm con của một nhóm tự do là tự do là kết quả đầu tiên thuộc loại này. G17 chỉ cần cuốn sách này.
+Chương 3 trình bày một nhóm bằng phần tử sinh và hệ thức, và Mục 4.6 tìm các không gian phủ của một bó đường tròn dưới dạng các đồ thị. G17 bắt đầu từ đó. Nó xem một nhóm hữu hạn sinh như một không gian mêtric qua đồ thị Cayley của nhóm. Chứng minh trong Mục 4.6 rằng mỗi nhóm con của một nhóm tự do là tự do là kết quả đầu tiên thuộc loại này. G17 cần cuốn sách này, G3 và N7.
 
 ## G27 Số chiều và continuum
 
