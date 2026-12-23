@@ -42,7 +42,7 @@ If $\xi$ is a gradient-like field for $f$, we can choose $\Phi$ such that the cu
 ::: proof
 Let $\xi$ be a gradient-like field, or any field with $\xi f > 0$ on $W$, for example a gradient. On a neighbourhood of $W$ we have $\xi f > 0$, and there we put $\eta = \xi/(\xi f)$. Then $\eta f = 1$: along $\eta$ the value of $f$ grows with speed $1$.
 
-*Part 1 for $\partial X \cap W = \emptyset$.* Take a smooth function $\beta \colon X \to [0, 1]$ with compact support inside this neighbourhood, with $\beta = 1$ on a neighbourhood of $W$. The field $\beta\eta$, continued by $0$, has compact support in $X \setminus \partial X$. So it is complete (@thm:vff-compact-complete). Let $\sigma_t$ be its flow. While a curve is in $W$, the value of $f$ grows with speed $1$. So the curve from $q \in f^{-1}(a)$ stays in $W$ for $0 \leq t \leq b - a$, and backwards the curve from $p \in W$ reaches the level $a$ after the time $f(p) - a$. Hence
+*Part 1 for $\partial X \cap W = \emptyset$.* Take a smooth function $\beta \colon X \to [0, 1]$ with $\beta = 1$ on a neighbourhood of $W$. Let its support be compact and lie inside this neighbourhood and inside $X \setminus \partial X$. The field $\beta\eta$, continued by $0$, has compact support in $X \setminus \partial X$. So it is complete (@thm:vff-compact-complete). Let $\sigma_t$ be its flow. While a curve is in $W$, the value of $f$ grows with speed $1$. So the curve from $q \in f^{-1}(a)$ stays in $W$ for $0 \leq t \leq b - a$, and backwards the curve from $p \in W$ reaches the level $a$ after the time $f(p) - a$. Hence
 $$ \Phi(q, t) = \sigma_{t-a}(q) , \qquad \Phi^{-1}(p) = \bigl( \sigma_{a - f(p)}(p), f(p) \bigr) $$ {#eq:mrse-phi}
 are smooth maps that are inverse to each other.
 
@@ -50,7 +50,7 @@ are smooth maps that are inverse to each other.
 
 *The retraction.* Let $r_s(p) = p$ for $p \in X_a$ and $r_s(\Phi(q, t)) = \Phi(q, (1 - s)t + sa)$. The two formulas agree on $f^{-1}(a)$, and $X_a$ and $W$ are closed. So $r_s$ is continuous. It is the identity for $s = 0$, it fixes $X_a$, and $r_1$ maps $X_b$ to $X_a$.
 
-*Part 2.* Choose $\beta$ with compact support in $U$. Along the flow $\sigma_t$ of $\beta\eta$ the value of $f$ grows with a speed in $[0, 1]$. So $\sigma_{b-a}$ maps $X_a$ into $X_b$. Backwards, a point of $W$ loses the value with speed $1$ until it is on the level $a$, and then $f$ does not grow. So $\sigma_{a-b}$ maps $X_b$ into $X_a$. Hence $\sigma_{b-a}(X_a) = X_b$.
+*Part 2.* Choose $\beta$ as before, with its support in $U$ too. Along the flow $\sigma_t$ of $\beta\eta$ the value of $f$ grows with a speed in $[0, 1]$. So $\sigma_{b-a}$ maps $X_a$ into $X_b$. Backwards, a point of $W$ loses the value with speed $1$ until it is on the level $a$, and then $f$ does not grow. So $\sigma_{a-b}$ maps $X_b$ into $X_a$. Hence $\sigma_{b-a}(X_a) = X_b$.
 :::
 
 The compactness of $W$ is needed. Take out one point $q$ of a level between $a$ and $b$. There is still no critical point, but the flow line that ends at $q$ does not reach the level $b$. @fig:mrse-flow (a) shows $W$ with its flow lines.
