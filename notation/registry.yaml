@@ -10523,6 +10523,8 @@ symbols:
     local:
       - scope: C8/05-symmetry-noether
         meaning: the degree of a homogeneous potential energy; also the constant of the Kepler potential
+      - scope: T5
+        meaning: 'the residue field \mathcal{O}_K/\mathfrak{m}_K of a valued field K'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation

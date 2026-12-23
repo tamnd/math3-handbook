@@ -21,7 +21,7 @@ title: Summary
 | $v_K$ | the valuation of $K$ with the value group $\mathbb{Z}$ | @sec:labs-valuation |
 | $\mathcal{O}_K$ | the valuation ring $\lvert x \rvert \leq 1$ | @sec:labs-valuation |
 | $\mathfrak{m}_K$ | the maximal ideal $\lvert x \rvert < 1$ | @sec:labs-valuation |
-| $k$, $\bar x$ | the residue field $\mathcal{O}_K/\mathfrak{m}_K$, and the class of $x$ in it | @sec:labs-valuation |
+| $k$ | the residue field $\mathcal{O}_K/\mathfrak{m}_K$ of a valued field $K$ | @sec:labs-valuation |
 | $\operatorname{ord}_P(f)$ | the exponent of $P$ in $f$ | @sec:labs-rational-functions |
 | $\operatorname{ord}_\infty(f)$ | the degree of the denominator minus the degree of the numerator | @sec:labs-rational-functions |
 | $\lVert g \rVert_r$ | the Gauss norm for the radius $r$ | @sec:labs-gauss-norm |
