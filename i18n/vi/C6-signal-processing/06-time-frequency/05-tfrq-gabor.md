@@ -1,7 +1,7 @@
 ---
 title: "Khung gồm các cửa sổ đã dời"
 source: content/C6-signal-processing/06-time-frequency/05-tfrq-gabor.md
-source_hash: "6e74a291"
+source_hash: "9f8983c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Dàn của một hệ Gabor với cửa sổ Gauss $g_\sigma$, $\sigma = \frac{1
 
 Với các cửa sổ có giá bị chặn, ta tính được chính xác toán tử khung.
 
-::: theorem thm:tfrq-painless (Cửa sổ có giá ngắn)
+::: theorem thm:tfrq-painless (Cửa sổ có giá ngắn) {lean="none: the painless Gabor expansion needs the Fourier series of a function on an interval of length 1/b and Parseval on L^2 of the line, which Mathlib does not combine"}
 Cho $a, b > 0$, cho $g$ bị chặn và đo được, và cho $g = 0$ ở ngoài một khoảng có độ dài $\frac1b$. Đặt $G(t) = \sum_{n \in \mathbb{Z}} |g(t - na)|^2$. Khi đó với mọi $f \in L^2(\mathbb{R})$
 $$ \sum_{n, m \in \mathbb{Z}} |\langle g_{na, mb}, f \rangle|^2 = \frac1b \int_{\mathbb{R}} G(t) \, |f(t)|^2 \, dt . $$ {#eq:tfrq-painless}
 Vậy hệ Gabor là một khung với các cận $A$, $B$ khi và chỉ khi $bA \le G \le bB$ hầu khắp nơi. Trong trường hợp này $\Phi^* \Phi$ là phép nhân với $\frac1b G$, và khung đối ngẫu là hệ Gabor của $\tilde g = b \, \frac gG$ với cùng các bước.
@@ -46,7 +46,7 @@ $$ G(t) = \cos^2 \pi t + \cos^2 \pi \big( t - \tfrac12 \big) = \cos^2 \pi t + \s
 Vậy các hàm $e^{2\pi i m t} g(t - \frac n2)$ tạo thành một khung chặt với $A = 1$. Mỗi hàm có bình phương của chuẩn bằng $\int \cos^2 \pi t \, dt = \frac12$. Cửa sổ liên tục, $\hat g(\xi) = \frac{2 \cos \pi \xi}{\pi (1 - 4\xi^2)}$, và cả hai độ phân tán hữu hạn: $\Delta(g) = 0.1808$ và $\Delta(\hat g) = \frac12$. Tích $0.0904$ của chúng gần với cận $\frac{1}{4\pi} = 0.0796$. Cái giá phải trả là một sự dư thừa: $ab = \frac12$, nên có hai nguyên tử cho mỗi ô có diện tích $1$.
 :::
 
-::: proposition prop:tfrq-smooth-tight (Khung chặt trơn)
+::: proposition prop:tfrq-smooth-tight (Khung chặt trơn) {lean="none: the existence of a smooth window with compact support and a tight Gabor frame needs smooth partitions of unity for the sum of squares, which has no short proof from Mathlib"}
 Cho $a, b > 0$ với $ab < 1$. Có một cửa sổ $g$ khả vi vô hạn, có giá compact, mà hệ Gabor của nó với các bước $a$, $b$ là một khung chặt.
 :::
 

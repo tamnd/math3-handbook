@@ -75,7 +75,7 @@ Let $\theta = \sqrt[3]{2}$, $\omega = \zeta_3$ and $L = \mathbb{Q}(\theta, \omeg
 
 The decomposition groups also tell the shape in fields that are not Galois. This is useful for a field $E$ inside its Galois closure.
 
-::: proposition prop:ramk-split-subfield (Complete splitting in a subfield)
+::: proposition prop:ramk-split-subfield (Complete splitting in a subfield) {lean="none: the criterion for a subfield needs a count of primes by double cosets of the Galois group, which Mathlib does not have"}
 Let $L/K$ be Galois with the group $G$, let $K \subseteq E \subseteq L$, and let $H = \operatorname{Gal}(L/E)$. A prime $\mathfrak{p}$ of $K$ splits completely in $E$ exactly when $D(\mathfrak{P}) \subseteq H$ for every prime $\mathfrak{P}$ of $L$ over $\mathfrak{p}$. If $L$ is the Galois closure of $E$ over $K$, then $\mathfrak{p}$ splits completely in $E$ exactly when it splits completely in $L$.
 :::
 

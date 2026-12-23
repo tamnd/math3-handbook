@@ -1,7 +1,7 @@
 ---
 title: "Mật độ"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/08-dzet-density.md
-source_hash: "a7c84fcb"
+source_hash: "327d40b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Tập mọi số nguyên tố có mật độ $1$, và một tập hữu hạn c
 
 A5 dùng *mật độ tự nhiên*. Đây là giới hạn, nếu nó tồn tại, của tỉ lệ các số nguyên tố $p \leq x$ nằm trong $A$. Hai khái niệm khớp nhau theo một chiều.
 
-::: proposition prop:dzet-natural-density (Mật độ tự nhiên cho mật độ Dirichlet)
+::: proposition prop:dzet-natural-density (Mật độ tự nhiên cho mật độ Dirichlet) {lean="none: chứng minh bằng phép lấy tổng từng phần dùng mật độ tự nhiên của một tập các số nguyên tố, mà Mathlib không có"}
 Nếu một tập $A$ các số nguyên tố có mật độ tự nhiên $\delta$ thì nó có mật độ Dirichlet $\delta$.
 :::
 
@@ -33,7 +33,7 @@ Ta chia cho $\log\frac{1}{s-1}$ và cho $s$ dần tới $1$. Khi đó vế trái
 
 ## Các nguyên tố bậc 1
 
-::: lemma lem:dzet-degree-one (Các nguyên tố có bậc thặng dư 1)
+::: lemma lem:dzet-degree-one (Các nguyên tố có bậc thặng dư 1) {lean="none: tổng trên các nguyên tố có bậc thặng dư 1 cần tích Euler của hàm zeta Dedekind, mà Mathlib không có"}
 Cho $K$ là một trường số, và cho $n_1(p)$ là số các iđêan nguyên tố của $K$ trên $p$ có bậc thặng dư $1$. Khi đó với $1 < s < 2$
 $$ \sum_p\frac{n_1(p)}{p^s} = \log\frac{1}{s-1} + O(1) . $$
 :::
@@ -46,7 +46,7 @@ Các số hạng với $k = 1$ và bậc thặng dư $1$ cho tổng của bổ �
 
 Bổ đề đúng với mỗi trường số, Galois hay không. Trung bình theo các số nguyên tố, một đa thức bất khả quy trên $\mathbb{Q}$ có một nghiệm modulo $p$.
 
-::: theorem thm:dzet-split-density (Các số nguyên tố phân rã hoàn toàn)
+::: theorem thm:dzet-split-density (Các số nguyên tố phân rã hoàn toàn) {lean="none: chứng minh dùng tổng trên các nguyên tố có bậc thặng dư 1, tổng này cần một tích Euler mà Mathlib không có"}
 Cho $K$ là một mở rộng Galois của $\mathbb{Q}$ có bậc $n$. Các số nguyên tố phân rã hoàn toàn trong $K$ có mật độ Dirichlet $1/n$.
 :::
 
@@ -64,7 +64,7 @@ Tỉ lệ các số nguyên tố phân rã hoàn toàn trong $N$ số nguyên t�
 
 ## Các số nguyên tố xác định trường
 
-::: corollary cor:dzet-bauer (Bauer)
+::: corollary cor:dzet-bauer (Bauer) {lean="none: chứng minh dùng mật độ của các số nguyên tố phân rã hoàn toàn, mà Mathlib không có"}
 Cho $K$ và $L$ là các mở rộng Galois hữu hạn của $\mathbb{Q}$ trong $\mathbb{C}$. Nếu mọi số nguyên tố phân rã hoàn toàn trong $K$, trừ hữu hạn số, phân rã hoàn toàn trong $L$ thì $L \subseteq K$. Vậy $K = L$ khi và chỉ khi các số nguyên tố phân rã hoàn toàn trong $K$ và trong $L$ là như nhau, trừ hữu hạn số.
 :::
 

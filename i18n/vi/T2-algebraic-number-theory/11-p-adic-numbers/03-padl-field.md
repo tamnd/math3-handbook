@@ -1,7 +1,7 @@
 ---
 title: "Trường các số p-adic"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/03-padl-field.md
-source_hash: "26d094f9"
+source_hash: "f2e50f8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Không gian $\mathbb{Q}_p$ đầy đủ và $\mathbb{Z}_p$ đóng trong nó. V�
 
 ## Các chữ số
 
-::: theorem thm:padl-expansion (Khai triển p-adic)
+::: theorem thm:padl-expansion (Khai triển p-adic) {lean="none: Mathlib không có song ánh giữa các dãy chữ số và các số nguyên p-adic, và song ánh này cần một cách dựng bằng giới hạn"}
 Mỗi dãy chữ số $a_0, a_1, a_2, \dots$ trong $\{0, 1, \dots, p - 1\}$ cho một phần tử
 $$ x = a_0 + a_1p + a_2p^2 + \cdots $$ {#eq:padl-expansion}
 của $\mathbb{Z}_p$. Mỗi phần tử của $\mathbb{Z}_p$ có đúng một khai triển như vậy. Hai phần tử $x, y \in \mathbb{Z}_p$ thỏa mãn $\lvert x - y \rvert_p \leq p^{-k}$ khi và chỉ khi $k$ chữ số đầu của chúng trùng nhau.
@@ -76,7 +76,7 @@ Chuỗi @eq:padl-expansion là **khai triển p-adic** của $x$. Một $x \in \
 - Giới hạn $\xi$ của @sec:padl-opening nằm trong $\mathbb{Q}_7$ và có các chữ số $3, 1, 2, 6, 1, 2, \dots$ từ hàng thấp nhất trở đi.
 :::
 
-::: proposition prop:padl-periodic (Số hữu tỉ)
+::: proposition prop:padl-periodic (Số hữu tỉ) {lean="none: mệnh đề được phát biểu qua các chữ số p-adic, và Mathlib không có khai triển p-adic"}
 Một phần tử của $\mathbb{Z}_p$ là một số hữu tỉ khi và chỉ khi dãy các chữ số của nó tuần hoàn từ một hàng nào đó trở đi.
 :::
 

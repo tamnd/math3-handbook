@@ -1,14 +1,14 @@
 ---
 title: "Hai phương trình"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/08-idfn-equations.md
-source_hash: "9bb6ef0f"
+source_hash: "ed2b2d86"
 translator: agent
 reviewed_by: ""
 ---
 
 Ta trở lại với các phương trình của @sec:idfn-opening. Bây giờ chứng minh có dạng đúng: phân tích các iđêan, lấy một căn bậc ba ở đó, và hỏi lớp của nó.
 
-::: proposition prop:idfn-two-equations (Hai phương trình)
+::: proposition prop:idfn-two-equations (Hai phương trình) {lean="none: hai phương trình Diophantus cần các nhóm lớp của các trường bậc hai cho -5 và -26, mà Mathlib không tính"}
 1. Phương trình $y^2 + 5 = x^3$ không có nghiệm nguyên.
 2. Cho $x, y$ là các số nguyên với $y^2 + 26 = x^3$. Khi đó $(y + \sqrt{-26}) = \mathfrak{a}^3$ với một iđêan $\mathfrak{a}$ của $\mathbb{Z}[\sqrt{-26}]$ có chuẩn $x$, và $\mathfrak{a}$ thuộc lớp của $(1)$, $\mathfrak{q}$ hoặc $\mathfrak{q}'$. Các nghiệm mà $\mathfrak{a}$ là iđêan chính là $(35, 207)$ và $(35, -207)$. Với $(3, 1)$ và $(3, -1)$ iđêan $\mathfrak{a}$ là $\mathfrak{q}$ và $\mathfrak{q}'$.
 :::

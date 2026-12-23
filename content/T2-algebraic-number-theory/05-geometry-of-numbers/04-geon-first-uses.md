@@ -32,7 +32,7 @@ In two dimensions the ratio of the volumes is $\frac{\pi}{2} = 1.57\ldots$, and 
 
 ## Linear forms
 
-::: proposition prop:geon-linear-forms (Minkowski's theorem on linear forms)
+::: proposition prop:geon-linear-forms (Minkowski's theorem on linear forms) {lean="none: the theorem of Minkowski on linear forms needs the volume of a box under a linear map and a compactness argument, which Mathlib does not package"}
 Let $L_i(x) = \sum_j a_{ij}x_j$ for $i = 1, \dots, n$ be linear forms with real coefficients and $D = \det(a_{ij}) \neq 0$. Let $c_1, \dots, c_n$ be positive numbers with $c_1c_2 \cdots c_n \geq \lvert D \rvert$. Then there is $x \in \mathbb{Z}^n$, $x \neq 0$, with
 $$ \lvert L_1(x) \rvert \leq c_1, \qquad \lvert L_i(x) \rvert < c_i \quad (i = 2, \dots, n) . $$
 :::
@@ -41,7 +41,7 @@ This is **Minkowski's theorem on linear forms**. The set of all $x \in \mathbb{R
 
 Dirichlet's theorem on approximation (T1, @prop:cfr-dirichlet) follows at once. T1 proves it with the pigeonhole principle or continued fractions, for one number. The method of this section treats several numbers together.
 
-::: corollary cor:geon-dirichlet (Dirichlet's theorem for several numbers)
+::: corollary cor:geon-dirichlet (Dirichlet's theorem for several numbers) {lean="none: the proof uses the theorem of Minkowski on linear forms, which Mathlib does not have"}
 Let $x_1, \dots, x_m$ be real numbers and $N \geq 1$ an integer. There are integers $q, p_1, \dots, p_m$ with $1 \leq q \leq N^m$ and $\lvert qx_i - p_i \rvert < \frac1N$ for all $i$.
 :::
 

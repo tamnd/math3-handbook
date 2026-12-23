@@ -20,7 +20,7 @@ If the center moves to $a$, the projection moves by $\langle a, \theta \rangle$.
 
 ## Projections and the Fourier transform
 
-::: theorem thm:imgp-fourier-slice (Fourier slice theorem)
+::: theorem thm:imgp-fourier-slice (Fourier slice theorem) {lean="none: the Fourier slice theorem needs a rotation of the plane as a change of variables and Fubini for the Fourier transform of the projection, which has no short proof from Mathlib"}
 Let $f \in L^1(\mathbb{R}^2)$. For every angle $\varphi$ and every $\sigma \in \mathbb{R}$ the Fourier transform of the projection is
 $$ \int_{-\infty}^{\infty} Rf(\varphi, s) \, e^{-2\pi i s \sigma} \, ds = \hat f(\sigma \theta) . $$ {#eq:imgp-fourier-slice}
 :::
@@ -34,7 +34,7 @@ So the projections determine $\hat f$, and with it $f$ almost everywhere (@cor:f
 $$ (B_w f)(x) = \int_0^\pi \int_{-\infty}^{\infty} |\sigma| \, w(\sigma) \, \hat f(\sigma\theta) \, e^{2\pi i \sigma \langle x, \theta \rangle} \, d\sigma \, d\varphi . $$ {#eq:imgp-back-projection}
 By the slice theorem $B_w f$ depends only on $Rf$. The inner integral filters the projection at the angle $\varphi$ with the response $|\sigma| \, w(\sigma)$, and takes the result at $s = \langle x, \theta \rangle$. The outer integral adds the values over all lines through $x$. Together this is **filtered back-projection**.
 
-::: theorem thm:imgp-filtered-back-projection (Filtered back-projection)
+::: theorem thm:imgp-filtered-back-projection (Filtered back-projection) {lean="none: the filtered back-projection formula needs the Fourier slice theorem and Fourier inversion in polar coordinates, which Mathlib does not give in this form"}
 Let $f \in L^1(\mathbb{R}^2)$.
 
 1. Let $w \colon \mathbb{R} \to \mathbb{C}$ be measurable and even with $\int |\sigma| \, |w(\sigma)| \, d\sigma < \infty$. Then the double integral @eq:imgp-back-projection converges absolutely for every $x$, and $B_w f = W * f$ with the bounded continuous function

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t5-lpos-breaks from figs/T5/t5-lpos-breaks.py, function plot; fig:lpos-breaks -->
-<metadata id="m3-figure">{"name": "t5-lpos-breaks", "source": "figs/T5/t5-lpos-breaks.py", "function": "plot", "labels": ["fig:lpos-breaks"], "sha256": "41b1570b8a9cf1250fb407a078216845a14029c54fdba1e1660dbee1aac5628a", "alt": "Three pairs of rows over the numbers 1 to 12. For Q_2 there are squares at 1 and 2, for Q_3 and Q_5 only at 1. For F_2((t)) there are open circles at the odd numbers, for F_3((t)) at the numbers that are not multiples of 3, and for F_5((t)) at those that are not multiples of 5. The circles go on to the right."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lpos-breaks", "source": "figs/T5/t5-lpos-breaks.py", "function": "plot", "labels": ["fig:lpos-breaks"], "sha256": "3efa37473005288c0c5fabfbfc72207b2e8d331bf5d25079b2793e9f751db4fd", "alt": "Three pairs of rows over the numbers 1 to 12. For Q_2 there are squares at 1 and 2, for Q_3 and Q_5 only at 1. For F_2((t)) there are open circles at the odd numbers, for F_3((t)) at the numbers that are not multiples of 3, and for F_5((t)) at those that are not multiples of 5. The circles go on to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,12 +63,16 @@
 </g>
 </g>
 </defs>
-<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -20.41 L 74.21 -20.41 L 74.21 -11 L 67.81 -11 Z M 67.81 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.5 -20.41 L 98.93 -20.41 L 98.93 -11 L 92.5 -11 Z M 92.5 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -78.75 L 74.21 -78.75 L 74.21 -69.34 L 67.81 -69.34 Z M 67.81 -78.75 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -137.08 L 74.21 -137.08 L 74.21 -127.67 L 67.81 -127.67 Z M 67.81 -137.08 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
-<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 71.01 -170.51 L 71.01 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
-<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 95.7 -170.51 L 95.7 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -20.41 L 74.21 -20.41 L 74.21 -11 L 67.81 -11 Z M 67.81 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.5 -20.41 L 98.93 -20.41 L 98.93 -11 L 92.5 -11 Z M 92.5 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -78.75 L 74.21 -78.75 L 74.21 -69.34 L 67.81 -69.34 Z M 67.81 -78.75 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 67.81 -137.08 L 74.21 -137.08 L 74.21 -127.67 L 67.81 -127.67 Z M 67.81 -137.08 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 71.01 -170.51 L 71.01 -137.08 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 71.01 -127.67 L 71.01 -78.75 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 71.01 -69.34 L 71.01 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 71.01 -11 L 71.01 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 95.7 -170.51 L 95.7 -20.41 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
+<path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 95.7 -11 L 95.7 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 120.42 -170.51 L 120.42 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 145.11 -170.51 L 145.11 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 169.8 -170.51 L 169.8 -4.48 " transform="matrix(0.995, 0, 0, -0.995, -1.306, 2.544)"/>

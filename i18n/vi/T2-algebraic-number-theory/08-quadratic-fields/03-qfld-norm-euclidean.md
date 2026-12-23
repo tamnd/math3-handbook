@@ -1,7 +1,7 @@
 ---
 title: "Các trường ảo có phép chia"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/03-qfld-norm-euclidean.md
-source_hash: "439f1a3e"
+source_hash: "137bbb51"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Cho $d < 0$. Khi đó $\operatorname{N}(\xi - \kappa) = \lvert \xi - \kappa \rve
 Các số nguyên của $\mathbb{Q}(\sqrt{-11})$ ở bên trái và của $\mathbb{Q}(\sqrt{-15})$ ở bên phải, với các đĩa đơn vị quanh chúng. Ở bên trái các đĩa phủ mặt phẳng. Ở bên phải còn lại những khe nhỏ, và điểm được đánh dấu của trường nằm trong một khe như vậy.
 :::
 
-::: theorem thm:qfld-norm-euclidean (Các trường ảo Euclid theo chuẩn)
+::: theorem thm:qfld-norm-euclidean (Các trường ảo Euclid theo chuẩn) {lean="none: năm trường bậc hai ảo Euclid theo chuẩn cần một lập luận phủ cho mỗi trường và một phản ví dụ cho mọi trường khác, mà Mathlib không có"}
 Một trường bậc hai ảo là Euclid theo chuẩn khi và chỉ khi biệt thức của nó là $-3$, $-4$, $-7$, $-8$ hoặc $-11$.
 :::
 

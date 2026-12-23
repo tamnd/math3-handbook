@@ -48,7 +48,7 @@ wherever the denominator is not $0$.
 
 A stable filter multiplies $\hat x$ by a continuous function. Which functions are possible when we ask only for a bounded system on $\ell^2$? A function is in $L^\infty$ of the circle if it is measurable, has the period $2\pi$, and is bounded outside a null set. Its norm $\lVert m \rVert_\infty$ is the [[essential-supremum]] of $\lvert m \rvert$.
 
-::: theorem thm:ltis-multiplier (LTI systems on $\ell^2$ are multiplications)
+::: theorem thm:ltis-multiplier (LTI systems on $\ell^2$ are multiplications) {lean="none: Mathlib has the Fourier basis of L^2 of the circle, but not the bounded LTI systems on l^2 as multipliers by L^infinity functions with the equality of norms"}
 (a) Let $m \in L^\infty$ of the circle. For $x \in \ell^2$ let $T_m x$ be the signal with the transform $m\, \hat x$. Then $T_m$ is a bounded LTI system on $\ell^2$, and $\lVert T_m \rVert = \lVert m \rVert_\infty$.
 
 (b) Every bounded LTI system $T$ on $\ell^2$ is $T_m$ for exactly one $m \in L^\infty$, namely $m = \hat h$ with $h = T\delta$.
@@ -74,7 +74,7 @@ For $h \in \ell^1$, the norm of the filter on $\ell^2$ is $\max_\omega \lvert \h
 
 By @thm:ltis-multiplier we may choose any bounded $m$, even one with a jump. Then $h \notin \ell^1$, because the transform of a signal in $\ell^1$ is continuous.
 
-::: proposition prop:ltis-hilbert-filter (The discrete Hilbert filter)
+::: proposition prop:ltis-hilbert-filter (The discrete Hilbert filter) {lean="none: the Fourier series of the discrete Hilbert filter and its norm as a system on l^2 need a computation with Fourier coefficients on the circle that Mathlib does not give as a short proof"}
 Let $h[n] = \frac{2}{\pi n}$ for odd $n$ and $h[n] = 0$ for even $n$. Then $h \in \ell^2$, and $\hat h(\omega) = -i$ for $0 < \omega < \pi$ and $\hat h(\omega) = i$ for $-\pi < \omega < 0$. The system $x \mapsto x * h$ on $\ell^2$ is bounded with the norm $1$. It keeps the energy of every signal, and applied twice it gives $-x$. It is not stable.
 :::
 

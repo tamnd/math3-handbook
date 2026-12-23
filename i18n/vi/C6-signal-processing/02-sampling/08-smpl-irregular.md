@@ -1,7 +1,7 @@
 ---
 title: "Dải tần và thời điểm không đều"
 source: content/C6-signal-processing/02-sampling/08-smpl-irregular.md
-source_hash: "565672be"
+source_hash: "77ebecdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một đài phát thanh dùng các tần số từ $910$ đến $930$ kHz. Tốc
 
 Một tín hiệu thực còn có dải tần của nó ở các tần số âm. Vì vậy ta xét một hàm có biến đổi bằng $0$ ở ngoài $[-b, -a] \cup [a, b]$. Lấy mẫu nó ở một tốc độ dưới $2b$ là **lấy mẫu thông dải**.
 
-::: proposition prop:smpl-bandpass (Lấy mẫu thông dải)
+::: proposition prop:smpl-bandpass (Lấy mẫu thông dải) {lean="none: the bandpass sampling formula needs the sampling theorem for functions with a spectrum in two bands, which Mathlib does not have"}
 Cho $0 \le a < b$, cho $B = b - a$, và cho $\frac aB$ là một số nguyên. Cho $f \in L^2(\mathbb{R})$ liên tục với $\hat f(\xi) = 0$ tại hầu hết $\xi$ ở ngoài $[-b, -a] \cup [a, b]$. Khi đó với $F = 2B$ và mọi $t$ thực
 $$ f(t) = \sum_n f(n/F)\, k(t - n/F) \quad \text{với } k(t) = \frac1B \big( b \operatorname{sinc}(2bt) - a \operatorname{sinc}(2at) \big) , $$ {#eq:smpl-bandpass}
 và các tổng trên $|n| \le N$ hội tụ đều theo $t$.
@@ -40,7 +40,7 @@ Bây giờ băng tần lại là $[-\frac W2, \frac W2]$, và các mẫu nằm t
 
 Với một hàm liên tục $h$, cho $m_j = \frac{t_j + t_{j+1}}{2}$, và cho $Vh$ là hàm có $Vh(t) = h(t_j)$ khi $m_{j-1} \le t < m_j$. Cho $P_W$ là bộ lọc lý tưởng cho băng tần $[-\frac W2, \frac W2]$ (@def:smpl-prefilter).
 
-::: theorem thm:smpl-irregular (Phép lặp cho các mẫu không đều)
+::: theorem thm:smpl-irregular (Phép lặp cho các mẫu không đều) {lean="none: the iteration needs the Paley-Wiener space, the projection P_W and the Wirtinger inequality for uneven samples, none of which Mathlib has in this form"}
 Cho $f$ liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$. Cho $t_{j+1} - t_j \le \delta$ với mọi $j$, trong đó $\delta W < 1$. Đặt $f_0 = 0$ và
 $$ f_{k+1} = f_k + P_W V(f - f_k) \qquad (k \ge 0) . $$ {#eq:smpl-iteration}
 Khi đó $\lVert f - f_k \rVert \le (\delta W)^k\, \lVert f \rVert$, và $|f(t) - f_k(t)| \le \sqrt W\, (\delta W)^k\, \lVert f \rVert$ với mọi $t$. Chuẩn ở đây là chuẩn của $L^2(\mathbb{R})$.

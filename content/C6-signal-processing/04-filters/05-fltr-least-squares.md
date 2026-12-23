@@ -6,7 +6,7 @@ We fix the number of taps and ask for the filter with the smallest mean square e
 
 Let $M = 2K$. By @eq:fltr-type-one the amplitude of a type I filter is $A(\omega) = \sum_{k=0}^{K} a_k \cos k\omega$, with free real numbers $a_0, \dots, a_K$. Let $D(\omega)$ be the amplitude that we want, and let $W(\omega) \ge 0$ be a weight that says how much an error at $\omega$ counts.
 
-::: proposition prop:fltr-least-squares (Weighted least squares)
+::: proposition prop:fltr-least-squares (Weighted least squares) {lean="none: the normal equations need integrals of products of cosines with a weight and the positive definiteness of the Gram matrix, which have no short proof from Mathlib"}
 Let $D$ and $W \ge 0$ be bounded measurable functions on $[0, \pi]$, with $W > 0$ on a set of positive measure. Put
 $$ Q_{jk} = \int_0^\pi W(\omega) \cos j\omega \cos k\omega \, d\omega , \qquad b_j = \int_0^\pi W(\omega)\, D(\omega) \cos j\omega \, d\omega \qquad (0 \le j, k \le K). $$ {#eq:fltr-normal}
 The matrix $Q$ is symmetric and positive definite. The error $J(a) = \int_0^\pi W (A - D)^2\, d\omega$ has exactly one minimizer, the solution of $Qa = b$, and its smallest value is $\int_0^\pi W D^2\, d\omega - b^{\mathsf T} a$.

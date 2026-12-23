@@ -1,7 +1,7 @@
 ---
 title: "Đổi tốc độ lấy mẫu"
 source: content/C6-signal-processing/02-sampling/09-smpl-rate.md
-source_hash: "817b8855"
+source_hash: "26ae1b4c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $M \ge 1$ là một số nguyên và $x$ là một tín hiệu. **Giảm m�
 
 Cả hai ánh xạ đều tuyến tính, nhưng chúng không bất biến theo thời gian khi $M \ge 2$ (@def:ltis-lti). Nếu bạn dời $x$ đi một bước, $\downarrow_2 x$ nhận nửa kia của các giá trị. Tích chập $h * x$ trong mệnh đề tiếp theo là tích chập của @def:ltis-convolution.
 
-::: proposition prop:smpl-resampling (Các quy tắc khi đổi tốc độ)
+::: proposition prop:smpl-resampling (Các quy tắc khi đổi tốc độ) {lean="none: the rules need the discrete time Fourier transform of l^1 signals as a function on the circle with its sums over the M branches, which the Lean files do not develop"}
 Cho $M \ge 1$, và cho $x \in \ell^1$. Với mọi $\omega$ thực:
 
 1. $\widehat{\uparrow_M x}(\omega) = \hat x(M\omega)$.

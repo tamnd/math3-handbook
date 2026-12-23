@@ -14,7 +14,7 @@ An **S-unit** of $K$ is a unit of the ring $\mathcal{O}_{K,S}$. That is an eleme
 
 In other words, the ideal $(u)$ is a product of powers of the primes in $S$, with exponents in $\mathbb{Z}$. For $K = \mathbb{Q}$ and $S = \{2, 3\}$ the $S$-units are the numbers $\pm2^a3^b$. For $S = \emptyset$ they are the units of $K$.
 
-::: theorem thm:unth-s-units (The unit theorem for S-units)
+::: theorem thm:unth-s-units (The unit theorem for S-units) {lean="none: Mathlib does not have the theorem on S-units, whose proof extends the unit theorem by the primes in S"}
 Let $K$ be a number field of signature $(r_1, r_2)$ and $S$ a finite set of nonzero primes of $\mathcal{O}_K$. Then
 $$ \mathcal{O}_{K,S}^{\times} \cong \mu_K \times \mathbb{Z}^{r_1+r_2-1+\lvert S\rvert} . $$
 :::
@@ -51,7 +51,7 @@ Let $x = \pm2^a$ and $y = \pm2^b$ with $x + y = 1$. If both are positive, then b
 $$ (\tfrac12, \tfrac12), \quad (2, -1), \quad (-1, 2) . $$
 :::
 
-::: proposition prop:unth-two-three (The case $S = \{2, 3\}$)
+::: proposition prop:unth-two-three (The case $S = \{2, 3\}$) {lean="none: the 21 solutions for the primes 2 and 3 need a full case analysis that Mathlib does not have"}
 The equation $x + y = 1$ has exactly $21$ solutions $(x, y)$ in $S$-units of $\mathbb{Q}$ for $S = \{2, 3\}$. They come from the four equations
 $$ 1 + 1 = 2, \qquad 1 + 2 = 3, \qquad 1 + 3 = 4, \qquad 1 + 8 = 9 $$
 when we divide by one of the terms and change signs.
@@ -61,7 +61,7 @@ The proof is @exr:unth-two-three. After removing common factors, one must solve 
 
 For larger fields and sets $S$ such elementary arguments do not suffice. But the finiteness is general.
 
-::: theorem thm:unth-s-unit-equation (Finiteness, stated without proof)
+::: theorem thm:unth-s-unit-equation (Finiteness, stated without proof) {lean="none: the finiteness of the S-unit equations needs the theory of Baker or of Schmidt, which Mathlib does not have"}
 Let $K$ be a number field and $S$ a finite set of nonzero primes of $\mathcal{O}_K$. The equation $x + y = 1$ has only finitely many solutions in $S$-units of $K$.
 :::
 

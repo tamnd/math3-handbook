@@ -1,7 +1,7 @@
 ---
 title: "Nén một bức ảnh"
 source: content/C6-signal-processing/08-image-processing/07-imgp-jpeg.md
-source_hash: "1cd3f087"
+source_hash: "1700d412"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $64$ khối $c_k c_l^{\mathsf T}$, với $k$ từ trên xuống dưới và $l$ 
 
 Ta muốn phần lớn năng lượng của một khối ngẫu nhiên nằm trong ít hệ số.
 
-::: theorem thm:imgp-karhunen-loeve (Cơ sở tốt nhất tính theo trung bình)
+::: theorem thm:imgp-karhunen-loeve (Cơ sở tốt nhất tính theo trung bình) {lean="none: the best basis on average needs the Ky Fan maximum principle for the eigenvalues of a covariance matrix, which Mathlib does not have"}
 Cho $X$ là một vectơ ngẫu nhiên trong $\mathbb{R}^N$ có kỳ vọng $0$ và mômen cấp hai hữu hạn. Cho ma trận hiệp phương sai $\Sigma$ của nó có các trị riêng $\lambda_1 \ge \dots \ge \lambda_N$ với các vectơ riêng trực chuẩn $e_1, \dots, e_N$. Với mọi cơ sở trực chuẩn $g_1, \dots, g_N$ và mọi $k \le N$,
 $$ \sum_{i=1}^{k} \mathbb{E} \langle g_i, X \rangle^2 \le \lambda_1 + \dots + \lambda_k , $$ {#eq:imgp-kl}
 với dấu bằng cho mọi $k$ nếu $g_i = e_i$ với mọi $i$.

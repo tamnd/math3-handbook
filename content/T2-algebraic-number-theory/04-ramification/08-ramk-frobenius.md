@@ -23,7 +23,7 @@ An element $\sigma$ of $G$ with @eq:ramk-frobenius is in $D(\mathfrak{P})$, beca
 
 A5 defined the Frobenius class of $p$ for a polynomial, with @thm:cgal-dedekind. Its class is the Frobenius class of this section, by the following argument. That proof takes the roots $\beta_i$ of $\bar f$ in any order. If $\beta_i$ is replaced by $\beta_{\rho(i)}$, then $T$ becomes $\rho^{-1}T$ and $\pi$ becomes $\rho^{-1}\pi\rho$. So $\tau_0^{-1}\pi\tau_0$ stays the same, and the order does not matter. Let $a_1, \dots, a_n$ be the roots of $f(x)$. Take a prime $\mathfrak{P}$ over $p$, and let $\beta_i$ be the class of $a_i$ modulo $\mathfrak{P}$. Then the product over $G$ in that proof reduces modulo $\mathfrak{P}$ to the product over the same set $G$. So $T = G$ there, and we can take $\tau_0 = 1$. The class of $p$ is then the class of the permutation $\pi$ with $\beta_i^p = \beta_{\pi(i)}$, and by @eq:ramk-frobenius this is $\operatorname{Frob}_{\mathfrak{P}}$ as a permutation of the roots. Here is the theorem in the language of this chapter.
 
-::: proposition prop:ramk-cycles (Cycles and factors)
+::: proposition prop:ramk-cycles (Cycles and factors) {lean="none: the cycle type of the Frobenius on the roots needs the link between the factors of the polynomial modulo p and its splitting field, which Mathlib does not have"}
 Let $f(x) \in \mathbb{Z}[x]$ be monic with distinct roots, let $L$ be its splitting field, and let $p$ be a prime that does not divide $\operatorname{disc} f$. Then $p$ is unramified in $L$. For every prime $\mathfrak{P}$ of $L$ over $p$, the element $\operatorname{Frob}_{\mathfrak{P}}$ permutes the roots of $f$ in cycles. The lengths of the cycles are the degrees of the irreducible factors of $f$ modulo $p$.
 :::
 
@@ -35,7 +35,7 @@ By @eq:ramk-frobenius, $\operatorname{Frob}_{\mathfrak{P}}(a_i) = a_j$ exactly w
 
 If $f(x)$ is irreducible with a root $a$, then $p$ does not divide the index of $a$. So by @thm:ramk-kummer-dedekind the cycle lengths are also the residue degrees of the primes over $p$ in $\mathbb{Q}(a)$. For a cubic polynomial this gives an algorithm that needs no factorization. A Frobenius element fixes a root for each root of $f$ in $\mathbb{F}_p$, and these are the roots of $\gcd(x^p - x, f)$.
 
-::: algorithm alg:ramk-frobenius (Frobenius cycles for a cubic)
+::: algorithm alg:ramk-frobenius (Frobenius cycles for a cubic) {lean="none: the algorithm reads the cycles of the Frobenius from the factors modulo p, a link that Mathlib does not have"}
 Input: a monic cubic polynomial $f$ over $\mathbb{Z}$, and a prime $p$ that does not divide $\operatorname{disc} f$. Output: the lengths of the cycles of a Frobenius element of $p$ on the roots of $f$.
 
 ```go file=examples/T2/splitting/splitting.go region=frobenius

@@ -1,7 +1,7 @@
 ---
 title: "Công thức số lớp"
 source: content/T2-algebraic-number-theory/10-dedekind-zeta/05-dzet-formula.md
-source_hash: "30021786"
+source_hash: "ad7efe0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ trong đó $\mathfrak{a}$ chạy qua các iđêan khác không của $\mathcal{O
 
 Theo @thm:dzet-ideal-count, ta có $a_1 + \dots + a_m = I_K(m) \leq C'm$ với một hằng số $C'$ nào đó. Vậy chuỗi hội tụ với $\operatorname{Re} s > 1$, và nó hội tụ tuyệt đối, vì $a_m \geq 0$. Với $K = \mathbb{Q}$, nó là hàm zeta $\zeta(s)$.
 
-::: proposition prop:dzet-euler (Tích Euler)
+::: proposition prop:dzet-euler (Tích Euler) {lean="none: Mathlib không có tích Euler trên các iđêan nguyên tố cho hàm zeta Dedekind, và chứng minh thì dài"}
 Với $\operatorname{Re} s > 1$
 $$ \zeta_K(s) = \prod_{\mathfrak{p}} \frac{1}{1 - (\operatorname{N}\mathfrak{p})^{-s}} , $$
 trong đó $\mathfrak{p}$ chạy qua các iđêan nguyên tố khác không của $\mathcal{O}_K$. Tích hội tụ tuyệt đối, và $\zeta_K(s) \neq 0$.

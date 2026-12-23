@@ -20,7 +20,7 @@ Let $f = \sum_j x_j g_j$ with an orthonormal basis $g_1, \dots, g_N$. By Parseva
 
 The error is small when the entries decay. The sum of the sizes measures this decay.
 
-::: theorem thm:sprs-stechkin (Stechkin's bound)
+::: theorem thm:sprs-stechkin (Stechkin's bound) {lean="none: the bound needs the k largest entries of a vector and a comparison of their tail with the 1-norm, which has no short proof from Mathlib"}
 Let $x \in \mathbb{K}^N$ and $1 \le k \le N$. Then
 $$ \sigma_k(x) \le \frac{\lVert x \rVert_1}{2 \sqrt k} . $$ {#eq:sprs-stechkin}
 :::
