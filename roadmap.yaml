@@ -1947,7 +1947,7 @@ volumes:
     budget: 400
     prerequisites: [D4]
     msc: ["05D", "05C"]
-    status: planned
+    status: writing
   - code: D8
     title: Additive Combinatorics
     slug: additive-combinatorics
