@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú và lịch sử"
 source: content/N16-ergodic-theory/07-spectral-theory/notes.md
-source_hash: "414b3b1e"
+source_hash: "ec4cb71f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Năm 1931, Koopman chuyển một dòng thành một nhóm các toán tử unita [@koopman1931]. Một năm sau, ông và von Neumann mô tả tính trộn yếu bằng việc không có trị riêng [@koopmanvonneumann1932]. Halmos và von Neumann chứng minh @thm:kpm-halmos-von-neumann năm 1942 [@halmosvonneumann1942]. Herglotz tìm ra @thm:kpm-herglotz năm 1911, cho các chuỗi lũy thừa có phần thực dương [@herglotz1911]. Về @thm:kpm-wiener, hãy xem cuốn sách của Wiener [@wiener1933].
 
-Năm 1927, Wiener nghiên cứu phổ của một dãy qua các tương quan của nó [@wiener1927]. Trong phần thứ hai của cùng bài báo đó, Mahler xét dãy cho tính chẵn lẻ của các chữ số và tìm ra các quy tắc @eq:kpm-morse-rules [@mahler1927]. Năm 1938, Wiener và Wintner dựng các độ đo kỳ dị có các hệ số dần tới $0$ [@wienerwintner1938]. Kakutani nghiên cứu các phép dịch của các dãy kiểu Thue-Morse năm 1967 [@kakutani1967].
+Năm 1927, Wiener nghiên cứu phổ của một dãy qua các tương quan của nó [@wiener1927]. Trong phần thứ hai của cùng bài báo đó, Mahler xét dãy cho tính chẵn lẻ của số các chữ số một trong cơ số $2$, và ông tìm ra các quy tắc @eq:kpm-morse-rules [@mahler1927]. Năm 1938, Wiener và Wintner dựng các độ đo kỳ dị có các hệ số dần tới $0$ [@wienerwintner1938]. Kakutani nghiên cứu các phép dịch của các dãy kiểu Thue-Morse năm 1967 [@kakutani1967].
 
 ## Đi tiếp đến đâu
 
