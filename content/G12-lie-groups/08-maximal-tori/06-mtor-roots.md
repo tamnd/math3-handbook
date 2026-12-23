@@ -55,7 +55,7 @@ Fix a scalar product on $\mathfrak{g}$ that $\operatorname{Ad}(G)$ keeps, and le
 $$ (H, H') = -B(H, H') , $$ {#eq:mtor-form}
 which is a scalar product, and $W$ keeps it. For $\alpha \in \Phi$ let $H_\alpha \in i\mathfrak{t}$ be the element with $(H_\alpha, H) = \alpha(H)$ for all $H \in i\mathfrak{t}$. The [coroot]{.idx} of $\alpha$ and the reflection of $\alpha$ are
 $$ \alpha^\vee = \frac{2H_\alpha}{(H_\alpha, H_\alpha)} , \qquad s_\alpha(H) = H - \alpha(H)\alpha^\vee . $$ {#eq:mtor-coroot}
-So $\alpha(\alpha^\vee) = 2$, and $s_\alpha$ is the orthogonal reflection in the plane $\alpha = 0$.
+So $\alpha(\alpha^\vee) = 2$, and $s_\alpha$ is the orthogonal reflection in the hyperplane $\alpha = 0$.
 
 ::: theorem thm:mtor-su2-root (The homomorphism $SU(2) \to G$ of a root)
 Let $\alpha \in \Phi$.
