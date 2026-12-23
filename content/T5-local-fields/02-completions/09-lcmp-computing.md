@@ -90,7 +90,7 @@ Let $u = 1 + t + t^2$ in $\mathbb{F}_2[[t]]$. In characteristic 2 the step is $w
 @fig:lcmp-inverse compares the algorithm with the method that finds one digit in each step.
 
 ::: figure fig:lcmp-inverse {fig=t5-lcmp-inverse width=0.8}
-The number of correct digits of $\frac13$ in $\mathbb{Z}_5$ after each step, on a logarithmic scale. The points on the steep line belong to @alg:lcmp-inverse. Those on the lower curve belong to the other method.
+The number of correct digits of $\frac13$ in $\mathbb{Z}_5$ after each step, on a logarithmic scale. Both methods start with $w = 2$. The points on the straight line belong to @alg:lcmp-inverse, and those on the lower curve to the method that finds one digit in each step.
 :::
 
 For 1,000 digits the doubling needs 10 steps. The last step has two multiplications of elements with 1,000 digits, and all steps before it together cost less than the last one. For $x = \pi^mu$ we store $m$ and the digits of $u$. Then $x^{-1} = \pi^{-m}u^{-1}$ has as many known digits as $x$.

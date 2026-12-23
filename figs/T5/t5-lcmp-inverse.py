@@ -38,7 +38,7 @@ ALT = ("A chart with the step 0 to 6 on the horizontal axis and the number of co
 def plot(c):
     c.view(-1.3, 7.3, -1.35, 6.9)
     for k in range(7):
-        c.segment((0, k), (6.4, k), color="light", width=0.4)
+        c.segment((0, k), (6.0, k), color="light", width=0.4)
         c.label((-0.2, k), str(2 ** k), pos="left", size="scriptsize", gap=0)
         c.label((k, -0.4), str(k), pos="center", size="scriptsize", gap=0)
     c.segment((0, 0), (6.5, 0), color="ink", width=0.6)
@@ -52,6 +52,6 @@ def plot(c):
     for p in b[2:]:
         c.point(p, color="muted", r=2.0)
     c.label((6.15, 6.0), "64", pos="right", size="scriptsize", color="accent", gap=0)
-    c.label((6.15, 2.55), "7", pos="right", size="scriptsize", color="muted", gap=0)
+    c.label((6.15, log2(7)), "7", pos="right", size="scriptsize", color="muted", gap=0)
     c.text((3.2, -1.1), "step", size="footnotesize", gap=0)
     c.text((0.1, 6.7), "correct digits", pos="right", size="footnotesize", gap=0)
