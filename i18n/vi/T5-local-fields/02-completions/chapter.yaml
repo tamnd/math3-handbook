@@ -1,0 +1,9 @@
+title: Bổ sung đầy đủ
+budget: 32
+concepts: [formal-laurent-series, uniformizer-expansion, local-field, normalized-absolute-value, global-field]
+figures: [t5-lcmp-opening, t5-lcmp-completion, t5-lcmp-series, t5-lcmp-limit, t5-lcmp-laurent, t5-lcmp-compact, t5-lcmp-units, t5-lcmp-global, t5-lcmp-inverse]
+sources: [hensel1897, hensel1908, hahn1907, kurschak1913, artinwhaples1945, serre1979, cassels1986, neukirch1999, mathlib2026]
+source: content/T5-local-fields/02-completions/chapter.yaml
+source_hash: "ddaca54f"
+translator: agent
+reviewed_by: ""
