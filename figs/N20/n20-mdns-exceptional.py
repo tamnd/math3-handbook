@@ -27,7 +27,7 @@ ALT = ("Three graphs over u from 0 to 1. The highest is the straight line u of K
        "slope 1. The third, the sharp bound, is 0 up to 0.63 and then rises with slope 2. It meets the second at u = 1 at the height 0.738.")
 
 
-@figure("n20-mdns-exceptional", size=(FULL * 0.78, 2.4), aspect="auto", alt=ALT)
+@figure("n20-mdns-exceptional", size=(FULL * 0.8, 2.4), aspect="auto", alt=ALT)
 def draw(c):
     c.axes(0, 1, 0, 1, xlabel="u", ylabel="", xticks=[ALPHA - 1, ALPHA / 2, 1], xticklabels=["0.2619", "0.6309", "1"],
            yticks=[2 - ALPHA, 1], yticklabels=["0.7381", "1"], over=0.08)

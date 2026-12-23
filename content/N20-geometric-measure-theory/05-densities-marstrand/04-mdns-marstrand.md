@@ -24,7 +24,7 @@ Let $\nu$ be $s$-uniform with the constant $c$, and let $0 \in \operatorname{sup
 $$ b(r) = \frac{1}{c r^s} \int_{\overline{B}(0, r)} z \, d\nu(z) . $$ {#eq:mdns-center}
 If $\nu$ lives on one side of a hyperplane through $0$, then $b(r)$ points to this side, as in @fig:mdns-center. The uniformity bounds $b(r) \cdot y$ for the points $y$ of the support.
 
-::: figure fig:mdns-center {fig=n20-mdns-center width=0.95}
+::: figure fig:mdns-center {fig=n20-mdns-center width=0.9}
 (a) A measure on one side of a line, with its center of mass $b(r)$. (b) The two balls in the proof of @lem:mdns-half-space. The shells lie outside the smaller balls with the radius $r - |y|$.
 :::
 
@@ -77,7 +77,7 @@ If $s < n$, then the left side tends to $\infty$, but $\nu(Q)$ is finite. If $s 
 Now $\tau$ is $s$-uniform and one-sided. Take a blow-up $\sigma$ of $\tau$ at $0$. It is $s$-uniform by @lem:mdns-uniform-blow-up, and by @lem:mdns-half-space its support lies in $e^\perp$. A ball of $\mathbb{R}^n$ around a point of $e^\perp$ meets $e^\perp$ in a ball of $e^\perp$ with the same radius. So $\sigma$ is an $s$-uniform measure on a space that is isometric to $\mathbb{R}^{n-1}$. By the induction hypothesis $s \in \{1, \dots, n - 1\}$.
 :::
 
-::: figure fig:mdns-touching {fig=n20-mdns-touching width=0.95}
+::: figure fig:mdns-touching {fig=n20-mdns-touching width=0.9}
 (a) A ball around $p$ that contains no point of the support in its interior and touches the support at $y$. (b) After a blow-up at $y$ the ball becomes a half-space without points of the support.
 :::
 

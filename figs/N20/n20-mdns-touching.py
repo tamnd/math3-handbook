@@ -20,7 +20,7 @@ ALT = ("Two panels. (a) A shaded disc around p with radius R. A curve below the 
        "a ray that goes down from 0.")
 
 
-@figure("n20-mdns-touching", size=(FULL * 0.88, 2.2), panels=2, share=False, ratios=[1, 1], alt=ALT)
+@figure("n20-mdns-touching", size=(FULL * 0.9, 2.2), panels=2, share=False, ratios=[1, 1], alt=ALT)
 def draw(one, two):
     one.region([(math.cos(a), 1 + math.sin(a)) for a in np.linspace(0, 2 * math.pi, 120)], color="light", k=0.5)
     one.circle((0, 1), 1, color="muted", width=0.8)

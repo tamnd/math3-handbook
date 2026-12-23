@@ -13,7 +13,7 @@ $$ \dim_H \{ \theta \in [0, \pi) : \dim_H p_\theta(A) < u \} \le \max(2u - \dim_
 
 This is a theorem in the preprint of Ren and Wang [@renwang2023]. It rests on their theorem on Furstenberg sets below and on the methods of Orponen and Shmerkin [@orponenshmerkin2023; @orponenshmerkin2026]. An older bound for $\dim_H A > 1$ is $\max(u + 1 - \dim_H A, 0)$, which [@renwang2023] attributes to Peres and Schlag. @fig:mdns-exceptional compares the three.
 
-::: figure fig:mdns-exceptional {fig=n20-mdns-exceptional width=0.95}
+::: figure fig:mdns-exceptional {fig=n20-mdns-exceptional width=0.8}
 Three upper bounds for the dimension of the set of the directions with $\dim_H p_\theta(A) < u$, for $\dim_H A = \log 4/\log 3 = 1.2619$. The sharp bound is $0$ up to $u = \frac12 \dim_H A = 0.6309$.
 :::
 

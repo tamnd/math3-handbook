@@ -35,7 +35,7 @@ because $\mu_\theta(\overline{B}(p_\theta(x), r))$ is the measure $\mu$ of the p
 *Dimension above $1$.* The product $C \times C$ of two middle thirds Cantor sets is the attractor of four similarities with the ratio $\frac13$. Its dimension is $\log 4/\log 3 = 1.2619$. So almost every projection has positive length. But $p_0(C \times C) = C$ has the dimension $0.6309$. For $\theta = \frac{\pi}{4}$ the projection is $\frac{1}{\sqrt2} (C + C)$. Since $\frac{x + y}{2}$ with $x, y \in C$ can have all digits $0$, $1$, $2$ in base $3$, we get $C + C = [0, 2]$, and the projection is an interval of length $\sqrt2$. @fig:mdns-projection shows both directions.
 :::
 
-::: figure fig:mdns-projection {fig=n20-mdns-projection width=0.95}
+::: figure fig:mdns-projection {fig=n20-mdns-projection width=0.65}
 The third stage of $C \times C$ and its projections. For $\theta = 0$ the shadow is a stage of the Cantor set, and for $\theta = \frac{\pi}{4}$ it is an interval.
 :::
 

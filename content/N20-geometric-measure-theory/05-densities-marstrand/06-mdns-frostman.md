@@ -31,7 +31,7 @@ $$ \mu(Q) = \mu(I_i) \, \frac{\ell(Q)^n}{\ell(I_i)^n} \le \ell(I_i)^s \Big( \fra
 By part 1 no load can be larger than the cost of a cover, and here both are equal. @fig:mdns-frostman shows an example for $s = 1$ in the plane. Another order can change the load of a square, but not the sum.
 
 ::: figure fig:mdns-frostman {fig=n20-mdns-frostman width=0.95}
-(a) A set of squares with the side $\frac18$, and the load of each in units of $\frac18$, for $s = 1$. The squares with thick lines are full. (b) The capacities in the same units, level by level. The total load $\frac78$ is the sum of the sides of the full squares $\frac12 + \frac14 + \frac18$.
+(a) A set of squares with the side $\frac18$, and the load of each in units of $\frac18$, for $s = 1$. The thick lines show the largest full squares. (b) The load and the capacity of each square, level by level. The total load $\frac78$ is the sum of the sides $\frac12 + \frac14 + \frac18$ of the largest full squares.
 :::
 
 ## Frostman's lemma

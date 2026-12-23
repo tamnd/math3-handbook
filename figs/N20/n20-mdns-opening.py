@@ -44,7 +44,7 @@ ALT = ("A curve over the axis log to the base 3 of r, from -4 to 0. In each inte
        "0.6458 to the lower level 0.4170, and then rises again with many small steps. Two dashed lines show the levels.")
 
 
-@figure("n20-mdns-opening", size=(FULL * 0.92, 2.1), aspect="auto", alt=ALT)
+@figure("n20-mdns-opening", size=(FULL * 0.95, 2.1), aspect="auto", alt=ALT)
 def draw(c):
     c.axes(-4, 0, 0.35, 0.68, xlabel=r"\log_3 r", ylabel="q(0, r)", xticks=[-4, -3, -2, -1, 0], yticks=[0.4, 0.5, 0.6],
            origin=(-4.15, 0.35), over=0.03, zero="")

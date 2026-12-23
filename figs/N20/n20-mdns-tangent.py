@@ -56,7 +56,7 @@ ALT = ("Two panels. (a) A curve with a corner. Small circles mark a smooth point
        "bars on the axis from 0 to 3: the Cantor set with the factor 1, 2 and 3. The first and the third row agree up to 1.")
 
 
-@figure("n20-mdns-tangent", size=(FULL * 0.98, 2.2), panels=2, share=False, ratios=[1, 1.25], alt=ALT)
+@figure("n20-mdns-tangent", size=(FULL * 0.95, 2.2), panels=2, share=False, ratios=[1, 1.25], alt=ALT)
 def draw(one, two):
     for f in (left, right):
         one.path([f(t) for t in np.linspace(0, 1.45, 60)], color="accent", width=1.3)

@@ -30,7 +30,7 @@ ALT = ("Two panels. (a) A square with a grid of 8 by 8. Sixteen marked squares f
        "(b) A tree with four levels. The root has 7 of 8. The next level has 4 of 4, 2 of 4 and 1 of 4. Full squares have thick frames.")
 
 
-@figure("n20-mdns-frostman", size=(FULL * 0.98, 2.35), panels=2, share=False, ratios=[1, 1.6], alt=ALT)
+@figure("n20-mdns-frostman", size=(FULL * 0.95, 2.35), panels=2, share=False, ratios=[1, 1.6], alt=ALT)
 def draw(one, two):
     for k in range(9):
         w, col = (0.8, "ink") if k in (0, 8) else (0.35, "light")

@@ -36,7 +36,7 @@ ALT = ("64 tiny squares in groups of four, the third stage of the product of two
        "thick interval without gaps, the shadow in the direction pi/4.")
 
 
-@figure("n20-mdns-projection", size=(FULL * 0.62, 2.9), alt=ALT)
+@figure("n20-mdns-projection", size=(FULL * 0.65, 2.9), alt=ALT)
 def draw(c):
     off = 1.02
     base = (off / R2, -off / R2)
