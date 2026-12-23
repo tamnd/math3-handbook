@@ -9,7 +9,7 @@ title: Summary
 - With $(1 - \frac{1}{r} + \varepsilon) \frac{n^2}{2}$ edges the parts can have size $c \log n$ (@thm:esst-log), and a random graph shows that the order $\log n$ is the best one (@prop:esst-log-sharp).
 - The join of a $C_4$-free graph and a matching contains no octahedron, so $\operatorname{ex}(n, K_{2,2,2})$ is at least $\frac{n^2}{4}$ plus a constant times $n^{3/2}$ (@thm:esst-octahedron).
 - For $K_4^{(3)}$ Turán's construction and de Caen's double count give $\frac{5}{9} \le \pi(K_4^{(3)}) \le \frac{2}{3}$ (@prop:esst-turan-construction and @thm:esst-decaen). The exact value is open.
-- No $k$-uniform hypergraph has a density strictly between 0 and $k!/k^k$ (@cor:esst-jump). For graphs every number in $[0, 1)$ is a jump. For $k \ge 3$ this is false, and it is open whether $\frac{2}{9}$ is a jump for $k = 3$.
+- No $k$-uniform hypergraph has a Turán density strictly between 0 and $k!/k^k$ (@cor:esst-jump). For graphs every number in $[0, 1)$ is a jump. For $k \ge 3$ this is false, and it is open whether $\frac{2}{9}$ is a jump for $k = 3$.
 - A search for one small $m$ and the average with rounding (@alg:esst-average) give $\pi(K_4^{(3)}) < 0.6260$ from $\operatorname{ex}(7, K_4^{(3)}) = 23$.
 
 ## Symbols

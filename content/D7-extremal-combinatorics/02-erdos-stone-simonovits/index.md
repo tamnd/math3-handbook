@@ -18,7 +18,7 @@ After this chapter you can:
 
 - define the Turán density of a hypergraph, and bound it from one small case by averaging;
 - prove that a density above the Turán density gives a positive part of all possible copies;
-- prove Erdős's theorem on complete $k$-partite hypergraphs, and deduce that a blow-up has the same density as the hypergraph;
+- prove Erdős's theorem on complete $k$-partite hypergraphs, and deduce that a blow-up has the same Turán density as the hypergraph;
 - prove the Erdős-Stone theorem, also with parts of size $c \log n$, and show that this size has the right order;
 - find the second term of $\operatorname{ex}(n, K_{2,2,2})$ from below;
 - prove $5/9 \le \pi(K_4^{(3)}) \le 2/3$, and say what is known and what is open for hypergraphs with 3 vertices in each edge.

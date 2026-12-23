@@ -10,13 +10,13 @@ Let $\mathcal{H}$ be a $k$-uniform hypergraph with the vertices $1, \dots, h$, a
 
 So $\mathcal{H}(t)$ has $ht$ vertices and $t^k e(\mathcal{H})$ edges, and it contains $\mathcal{H} = \mathcal{H}(1)$. The blow-up of $K_{r+1}$ is the graph $K_{r+1}(t)$ from before. The hypergraph with $k$ vertices and one edge has the blow-up $K^{(k)}(t)$. No edge of $\mathcal{H}(t)$ has two vertices in the same class.
 
-@cor:esst-partite-zero says that the blow-ups of one edge have density 0, as the edge itself. The next theorem says the same for every hypergraph.
+@cor:esst-partite-zero says that the blow-ups of one edge have Turán density 0, as the edge itself. The next theorem says the same for every hypergraph.
 
-::: theorem thm:esst-blowup (A blow-up has the same density)
+::: theorem thm:esst-blowup (A blow-up has the same Turán density)
 Let $k \ge 2$, let $\mathcal{H}$ be a $k$-uniform hypergraph with at least one edge, and let $t \ge 1$. Then $\pi(\mathcal{H}(t)) = \pi(\mathcal{H})$.
 :::
 
-The plan of the proof: above the density of $\mathcal{H}$ there are many copies of $\mathcal{H}$. Their vertex sets form a dense hypergraph whose edges have $h$ vertices. This hypergraph contains $K^{(h)}(t)$. A copy of $\mathcal{H}$ sits on each edge of $K^{(h)}(t)$, but the copies may use the classes in different orders. A random coloring of the vertices makes all orders equal before we start.
+The plan of the proof: above the Turán density of $\mathcal{H}$ there are many copies of $\mathcal{H}$. Their vertex sets form a dense hypergraph whose edges have $h$ vertices. This hypergraph contains $K^{(h)}(t)$. A copy of $\mathcal{H}$ sits on each edge of $K^{(h)}(t)$, but the copies may use the classes in different orders. A random coloring of the vertices makes all orders equal before we start.
 
 ::: proof
 Every $\mathcal{H}$-free hypergraph is $\mathcal{H}(t)$-free, since $\mathcal{H}(t)$ contains $\mathcal{H}$. So $\pi(\mathcal{H}) \le \pi(\mathcal{H}(t))$.
@@ -65,12 +65,12 @@ $$ \pi(H) = 1 - \frac{1}{\chi(H) - 1} . $$ {#eq:esst-chromatic}
 This is @thm:tur-erdos-simonovits, which D3 derived from the theorem of Erdős and Stone in the same way. Now its proof is complete. It is often called the Erdős-Stone-Simonovits theorem.
 
 ::: example ex:esst-densities (Three graphs)
-1. The 5-cycle has chromatic number 3, so $\pi(C_5) = \frac{1}{2}$. The pentagon with a new vertex joined to all five has chromatic number 4 and density $\frac{2}{3}$.
-2. The octahedron has density $\frac{1}{2}$. So has $K_3(100)$, a graph with 300 vertices and 30 000 edges.
-3. The icosahedron has 12 vertices and 30 edges. It has a vertex whose neighbors form a 5-cycle, so 3 colors are not enough. Four colors are enough. Give the top vertex color 4, the upper 5-cycle the colors 1, 2, 1, 2, 3, the lower 5-cycle the colors 3, 4, 3, 4, 2, and the bottom vertex color 1. Here the lower vertex number $i$ is adjacent to the upper vertices $i$ and $i + 1$, counted modulo 5. So the chromatic number is 4, and the density is $\frac{2}{3}$.
+1. The 5-cycle has chromatic number 3, so $\pi(C_5) = \frac{1}{2}$. The pentagon with a new vertex joined to all five has chromatic number 4 and Turán density $\frac{2}{3}$.
+2. The octahedron has Turán density $\frac{1}{2}$. So has $K_3(100)$, a graph with 300 vertices and 30 000 edges.
+3. The icosahedron has 12 vertices and 30 edges. It has a vertex whose neighbors form a 5-cycle, so 3 colors are not enough. Four colors are enough. Give the top vertex color 4, the upper 5-cycle the colors 1, 2, 1, 2, 3, the lower 5-cycle the colors 3, 4, 3, 4, 2, and the bottom vertex color 1. Here the lower vertex number $i$ is adjacent to the upper vertices $i$ and $i + 1$, counted modulo 5. So the chromatic number is 4, and the Turán density is $\frac{2}{3}$.
 :::
 
-For hypergraphs with $k \ge 3$ there is no formula like @eq:esst-chromatic. The blow-up theorem still compares densities: if a blow-up of $\mathcal{H}'$ contains $\mathcal{H}$, then $\pi(\mathcal{H}) \le \pi(\mathcal{H}')$. But no analog of Turán's theorem is known that gives the densities to start from. @sec:esst-tetrahedron shows how much is open.
+For hypergraphs with $k \ge 3$ there is no formula like @eq:esst-chromatic. The blow-up theorem still compares Turán densities: if a blow-up of $\mathcal{H}'$ contains $\mathcal{H}$, then $\pi(\mathcal{H}) \le \pi(\mathcal{H}')$. But no analog of Turán's theorem is known that gives the densities to start from. @sec:esst-tetrahedron shows how much is open.
 
 ::: check chk:esst-blowup
 1. How many vertices and edges does $\mathcal{H}(3)$ have if $\mathcal{H}$ is the 3-uniform hypergraph with the edges $123$ and $124$ on 4 vertices?

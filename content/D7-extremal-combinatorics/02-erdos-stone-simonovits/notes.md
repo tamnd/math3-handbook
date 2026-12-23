@@ -12,7 +12,7 @@ Erdős proved the theorem on complete $k$-partite hypergraphs in 1964 [@erdos196
 
 ## Where it goes
 
-Chapter 3 studies $\operatorname{ex}(n, H)$ for bipartite graphs, where the density is 0 and says nothing about the order. Chapter 5 gives a second proof of the theorem of Erdős and Stone from the regularity lemma, and it shows the removal lemma. Chapter 10 introduces flag algebras, which turn the averages of @sec:esst-density into a method for a computer. The bounds for $K_4^{(3)}$ below $0.57$ come from this method.
+Chapter 3 studies $\operatorname{ex}(n, H)$ for bipartite graphs, where the Turán density is 0 and says nothing about the order. Chapter 5 gives a second proof of the theorem of Erdős and Stone from the regularity lemma, and it shows the removal lemma. Chapter 10 introduces flag algebras, which turn the averages of @sec:esst-density into a method for a computer. The bounds for $K_4^{(3)}$ below $0.57$ come from this method.
 
 ## Other books
 

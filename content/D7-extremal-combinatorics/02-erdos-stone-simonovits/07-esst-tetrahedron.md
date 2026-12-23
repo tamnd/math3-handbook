@@ -81,7 +81,7 @@ Razborov proved $\pi(K_4^{(3)}) \le 0.561666$ with his method of flag algebras [
 
 Both numbers are above $\frac{5}{9} = 0.5555\dots$, so Turán's conjecture stays open.
 
-Some other densities are known. The Fano plane is the 3-uniform hypergraph of the 7 lines in @fig:fmm-fano. Split the vertices into two halves, and take all triples that meet both halves. This hypergraph has a density that tends to $1 - 2 \cdot \frac{1}{8} = \frac{3}{4}$. It does not contain the Fano plane, since each coloring of the 7 points with two colors has a line of one color (@prop:fmm-m3). De Caen and Füredi proved that this is best: the Fano plane has Turán density $\frac{3}{4}$ [@decaenfuredi2000]. We state this without proof.
+Some other Turán densities are known. The Fano plane is the 3-uniform hypergraph of the 7 lines in @fig:fmm-fano. Split the vertices into two halves, and take all triples that meet both halves. This hypergraph has a density that tends to $1 - 2 \cdot \frac{1}{8} = \frac{3}{4}$. It does not contain the Fano plane, since each coloring of the 7 points with two colors has a line of one color (@prop:fmm-m3). De Caen and Füredi proved that this is best: the Fano plane has Turán density $\frac{3}{4}$ [@decaenfuredi2000]. We state this without proof.
 
 ::: check chk:esst-tetrahedron
 1. Which triples in $\{x, y\} \cup \{z, w\}$ with $x, y \in V_2$ and $z, w \in V_0$ are edges of Turán's construction?

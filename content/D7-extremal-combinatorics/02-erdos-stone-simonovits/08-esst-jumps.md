@@ -2,7 +2,7 @@
 title: Jumps
 ---
 
-The Turán density of a graph is one of the numbers $0, \frac{1}{2}, \frac{2}{3}, \frac{3}{4}, \dots$ by @eq:esst-chromatic. No graph has a density in the open interval from $0$ to $\frac{1}{2}$. Is there such a gap for hypergraphs?
+The Turán density of a graph is one of the numbers $0, \frac{1}{2}, \frac{2}{3}, \frac{3}{4}, \dots$ by @eq:esst-chromatic. No graph has a Turán density in the open interval from $0$ to $\frac{1}{2}$. Is there such a gap for hypergraphs?
 
 ::: corollary cor:esst-jump (The first gap)
 Let $k \ge 2$, and let $\mathcal{H}$ be a $k$-uniform hypergraph with at least one edge. Then either $\pi(\mathcal{H}) = 0$ or $\pi(\mathcal{H}) \ge \frac{k!}{k^k}$. The first case holds exactly when $\mathcal{H}$ is $k$-partite.
@@ -50,7 +50,7 @@ Suppose that $\pi(\mathcal{F}) = \alpha + \varepsilon$ with $0 < \varepsilon < c
 For graphs every number in $[0, 1)$ is a jump. This follows from the theorem of Erdős and Stone, and it is @exr:esst-graph-jumps. Erdős conjectured that the same holds for every $k \ge 3$. This is false. We state three results without proof.
 
 - Frankl and Rödl proved that for $k \ge 3$ and each integer $l > 2k$ the number $1 - \frac{1}{l^{k-1}}$ is not a jump for $k$ [@franklrodl1984]. For $k = 3$ and $l = 7$ this is $\frac{48}{49}$.
-- Baber and Talbot proved that for $k = 3$ every number in $[0.2299, 0.2316)$ is a jump, and every number in $[0.2871, \frac{8}{27})$ [@babertalbot2011]. These are jumps above $\frac{2}{9}$. The number $0.2871$ is their upper bound for the density of $K_4^{(3)}$ minus an edge, which is at least $\frac{2}{7} \approx 0.2857$ by @exr:esst-minus-edge.
+- Baber and Talbot proved that for $k = 3$ every number in $[0.2299, 0.2316)$ is a jump, and every number in $[0.2871, \frac{8}{27})$ [@babertalbot2011]. These are jumps above $\frac{2}{9}$. The number $0.2871$ is their upper bound for the Turán density of $K_4^{(3)}$ minus an edge, which is at least $\frac{2}{7} \approx 0.2857$ by @exr:esst-minus-edge.
 - Füredi, Pikhurko and Simonovits proved that the hypergraph with the edges $abc$, $ade$, $bde$, $cde$ has Turán density $\frac{4}{9}$ [@furedipikhurko2003].
 
 It is open whether $\frac{2}{9}$ is a jump for $k = 3$. If it is, there is a second gap directly above $\frac{2}{9}$. @prop:esst-jump-zero says nothing about $\frac{2}{9}$ itself.

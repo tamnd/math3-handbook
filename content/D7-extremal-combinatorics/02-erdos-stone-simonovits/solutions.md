@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:esst-jumps
 1. It is the open interval from 0 to $\frac{5!}{5^5} = \frac{120}{3125} = 0.0384$.
-2. No for $0.09$: by @prop:esst-jump-zero the number 0 is a jump for $k = 4$ with $c = \frac{3}{32} = 0.09375$, and @prop:esst-jump-gap excludes all densities between 0 and $c$. The number $0.1$ is above $\frac{3}{32}$, and the results of this section do not decide the question.
+2. No for $0.09$: by @prop:esst-jump-zero the number 0 is a jump for $k = 4$ with $c = \frac{3}{32} = 0.09375$, and @prop:esst-jump-gap excludes all Turán densities between 0 and $c$. The number $0.1$ is above $\frac{3}{32}$, and the results of this section do not decide the question.
 3. Then the definition holds for every $\alpha$. By @eq:esst-mean some set of $m$ vertices has density at least $\alpha + \varepsilon > \alpha$. The number of edges is whole, so the density is one of finitely many numbers above $\alpha$. The smallest of them gives a $c$ for this $m$.
 :::
 
@@ -61,7 +61,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:esst-three-densities
-The Petersen graph has chromatic number 3: it contains a 5-cycle, and the outer 5-cycle and the inner one have a common proper coloring with 3 colors. For example, color the outer vertices $1, 2, 1, 2, 3$ in order, and the inner vertices at the same places $2, 1, 3, 3, 2$. The inner vertex at place $i$ is adjacent to the places $i + 2$ and $i - 2$, and the five inner edges join the colors $2,3$ and $1,3$ and $3,2$ and $3,2$ and $2,1$. So its density is $\frac{1}{2}$. The cube is bipartite, so its density is 0. The graph $K_7$ has density $1 - \frac{1}{6} = \frac{5}{6}$.
+The Petersen graph has chromatic number 3: it contains a 5-cycle, and the outer 5-cycle and the inner one have a common proper coloring with 3 colors. For example, color the outer vertices $1, 2, 1, 2, 3$ in order, and the inner vertices at the same places $2, 1, 3, 3, 2$. The inner vertex at place $i$ is adjacent to the places $i + 2$ and $i - 2$, and the five inner edges join the colors $2,3$ and $1,3$ and $3,2$ and $3,2$ and $2,1$. So its Turán density is $\frac{1}{2}$. The cube is bipartite, so its Turán density is 0. The graph $K_7$ has Turán density $1 - \frac{1}{6} = \frac{5}{6}$.
 
 For each $\varepsilon > 0$ and all large $n$, a graph with $n$ vertices and density at least $\frac{1}{2} + \varepsilon$, $\varepsilon$ or $\frac{5}{6} + \varepsilon$ contains the Petersen graph, the cube or $K_7$.
 :::
@@ -84,7 +84,7 @@ The Turán density of $K^{(3)}(a)$ is 0 by @cor:esst-partite-zero. The two numbe
 ::: solution exr:esst-c4-quotient
 1. The quotients are $\frac{4}{6} \approx 0.667$, $\frac{6}{10} = 0.6$, $\frac{7}{15} \approx 0.467$, $\frac{9}{21} \approx 0.429$ and $\frac{11}{28} \approx 0.393$. They fall.
 2. The bound is $\lfloor \frac{(n+1) \operatorname{ex}(n, C_4)}{n - 1} \rfloor$. From $n = 4$: $\lfloor 20/3 \rfloor = 6$, which is met. From $n = 5$: $\lfloor 36/4 \rfloor = 9$, and the truth is 7. From $n = 6$: $\lfloor 49/5 \rfloor = 9$, which is met. From $n = 7$: $\lfloor 72/6 \rfloor = 12$, and the truth is 11.
-3. $\operatorname{ex}(9, C_4) \le \lfloor 99/7 \rfloor = 14$, and $\pi(C_4) \le \frac{11}{28}$. The true density is 0, since $C_4$ is bipartite. Averages from one small case do not show this.
+3. $\operatorname{ex}(9, C_4) \le \lfloor 99/7 \rfloor = 14$, and $\pi(C_4) \le \frac{11}{28}$. The true Turán density is 0, since $C_4$ is bipartite. Averages from one small case do not show this.
 :::
 
 ::: solution exr:esst-bipartite
@@ -131,7 +131,7 @@ So $9e \le \left( 3(n - 2) - (n - 3) + \frac{n-2}{2} \right) \binom{n}{2} = \fra
 
 ::: solution exr:esst-linear
 1. Each edge contains 3 pairs, and no pair is counted two times. So $3 e(\mathcal{G}) \le \binom{n}{2}$. In the Fano plane each two points lie on exactly one line, so equality holds: $7 = \frac{7 \cdot 6}{6}$.
-2. By @cor:esst-jump it is enough to show that the Fano plane is not 3-partite. Suppose that $V_1$ is one of three classes such that each line has one point in each class. Each point is on 3 lines, and each line has exactly one point in $V_1$. So the number of lines is $3 \lvert V_1 \rvert$. But 7 is not a multiple of 3. So the density is at least $\frac{2}{9}$. A small number of edges in $\mathcal{H}$ does not make $\pi(\mathcal{H})$ small. What counts is how $\mathcal{H}$ can be split.
+2. By @cor:esst-jump it is enough to show that the Fano plane is not 3-partite. Suppose that $V_1$ is one of three classes such that each line has one point in each class. Each point is on 3 lines, and each line has exactly one point in $V_1$. So the number of lines is $3 \lvert V_1 \rvert$. But 7 is not a multiple of 3. So the Turán density is at least $\frac{2}{9}$. A small number of edges in $\mathcal{H}$ does not make $\pi(\mathcal{H})$ small. What counts is how $\mathcal{H}$ can be split.
 :::
 
 ::: solution exr:esst-search-six

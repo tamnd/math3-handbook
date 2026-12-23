@@ -30,7 +30,7 @@ These are the numbers $t_3(4), \dots, t_3(9)$, so rounding loses nothing here.
 For $K_4^{(3)}$ start with 3 for $n = 4$. The chain is $3, 7, 14, 24, 38, 57$ for $n = 4, \dots, 9$. For $n = 5$ and $n = 6$ it meets Turán's construction, so $\operatorname{ex}(6, K_4^{(3)}) = 14$. For $n = 7$ the construction has only 23 edges. A search shows that 23 is the true value. If we start again from $\operatorname{ex}(7, K_4^{(3)}) = 23$, the chain is $23, 36, 54, 77$ for $n = 7, \dots, 10$, and it meets the construction for $n = 8$ and $n = 9$. For $n = 10$ the construction has 75 edges.
 :::
 
-The chain that starts with 23 also gives a bound for the density. For $N = 1000$ the program returns $U_N/\binom{N}{3} < 0.6260$. So one search on 7 vertices, which has 35 triples, and arithmetic with whole numbers prove $\pi(K_4^{(3)}) < 0.6260$. This is less than de Caen's $\frac{2}{3}$. The chain that starts with 3 stays above $\frac{2}{3}$ for all $n$ up to 10 000.
+The chain that starts with 23 also gives a bound for the Turán density. For $N = 1000$ the program returns $U_N/\binom{N}{3} < 0.6260$. So one search on 7 vertices, which has 35 triples, and arithmetic with whole numbers prove $\pi(K_4^{(3)}) < 0.6260$. This is less than de Caen's $\frac{2}{3}$. The chain that starts with 3 stays above $\frac{2}{3}$ for all $n$ up to 10 000.
 
 ## The search
 

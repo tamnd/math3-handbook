@@ -42,7 +42,7 @@ $$ \frac{(k! - 1)^t}{2 \, (k - 1)!} \; n^{k - 1 - 1/t^{k-2}} > n^{(k-1) - 1/t^{k
 because $(k! - 1)^t \ge (k! - 1)^2 > 2 \, (k-1)!$ for $k \ge 3$. Let $n \ge n_0(k, t) = \max(n_1, n_0(k-1, t))$. Then $\mathcal{G}_T$ contains $K^{(k-1)}(t)$ by the induction hypothesis. Its vertices are not in $T$, since an edge $S$ of $\mathcal{G}_T$ contains no vertex of $T$, and each vertex of $K^{(k-1)}(t)$ lies in an edge. So $T$ and the $k - 1$ classes of $K^{(k-1)}(t)$ are $k$ disjoint classes of size $t$. Each set with one vertex in each class is $S \cup \{x\}$ for an edge $S$ of $\mathcal{G}_T$ and an $x \in T$, so it is an edge of $\mathcal{G}$.
 :::
 
-::: corollary cor:esst-partite-zero (Partite hypergraphs have density 0)
+::: corollary cor:esst-partite-zero (Partite hypergraphs have Turán density 0)
 Let $\mathcal{H}$ be a $k$-partite $k$-uniform hypergraph with at least one edge. Then $\pi(\mathcal{H}) = 0$. For each $\varepsilon > 0$ and $t \ge 1$, every $k$-uniform hypergraph on $n$ vertices with at least $\varepsilon n^k$ edges contains $K^{(k)}(t)$ when $n$ is large enough in terms of $k$, $t$ and $\varepsilon$.
 :::
 
