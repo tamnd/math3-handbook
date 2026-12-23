@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:oar-addition
 1. $2 + \omega = \omega$, $\omega + 2$ is already in normal form, and $(\omega + 2) + \omega = \omega + (2 + \omega) = \omega \cdot 2$.
 2. For example $\alpha = \omega + 1$ and $\beta = \omega + 2$: both $\alpha + \omega$ and $\beta + \omega$ are $\omega \cdot 2$. Any two different ordinals $\omega \cdot n + k$ and $\omega \cdot n + k'$ with $n \ge 1$ work in the same way.
-3. Draw the first copy of $\omega$ at $1 - \tfrac{1}{n + 1}$ in $[0, \tfrac{1}{2})$ and the second in $[\tfrac{1}{2}, 1)$. The point $(1, 0)$, the first point of the second copy, has the whole first copy below it and no point immediately below it. It stands for the ordinal $\omega$.
+3. Draw the first copy of $\omega$ at the points $\tfrac{1}{2} \bigl( 1 - \tfrac{1}{n + 1} \bigr)$ in $[0, \tfrac{1}{2})$ and the second in $[\tfrac{1}{2}, 1)$. The point $(1, 0)$, the first point of the second copy, has the whole first copy below it and no point immediately below it. It stands for the ordinal $\omega$.
 :::
 
 ::: answer chk:oar-multiplication

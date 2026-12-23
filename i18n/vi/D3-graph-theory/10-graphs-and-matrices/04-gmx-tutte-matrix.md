@@ -1,7 +1,7 @@
 ---
 title: Ma trận Tutte
 source: content/D3-graph-theory/10-graphs-and-matrices/04-gmx-tutte-matrix.md
-source_hash: "09f2b8e3"
+source_hash: "1fd812ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Ta chỉ chứng minh cận dưới. Cho $M$ là một cặp ghép cực đại,
 
 Một quân domino phủ hai ô kề nhau của một bàn cờ. Một cách lát bàn cờ $m \times n$ bằng domino là một cặp ghép hoàn hảo của đồ thị lưới $P_m \square P_n$: mỗi quân domino là một cạnh giữa hai ô. Với $m = 2$, cột bên trái chứa một quân domino dọc hoặc hai quân nằm ngang, nên số cách lát $f(n)$ thỏa $f(n) = f(n - 1) + f(n - 2)$, với $f(1) = 1$ và $f(2) = 2$. Đây là các số Fibonacci, và $f(5) = 8$. @fig:gmx-dominoes cho thấy tám cách lát.
 
-Với các bàn cờ rộng hơn, người ta không biết hệ thức truy hồi ngắn nào như vậy. P. W. Kasteleyn, và độc lập với ông là H. N. V. Temperley và M. E. Fisher, đã tìm ra một công thức tích [@kasteleyn1961; @temperley1961].
+Với mỗi $m$ cố định, các số này thỏa mãn một hệ thức truy hồi tuyến tính theo $n$, chẳng hạn $f(n) = 4f(n - 2) - f(n - 4)$ với $m = 3$, nhưng các hệ thức truy hồi trở nên dài khi $m$ tăng. P. W. Kasteleyn, và độc lập với ông là H. N. V. Temperley và M. E. Fisher, đã tìm ra một công thức tích cho mọi $m$ và $n$ [@kasteleyn1961; @temperley1961].
 
 ::: theorem thm:gmx-kasteleyn (Công thức Kasteleyn) {lean="none: needs Pfaffians and plane graphs, which Mathlib does not have"}
 Số cách lát một bàn cờ $m \times n$ bằng domino là

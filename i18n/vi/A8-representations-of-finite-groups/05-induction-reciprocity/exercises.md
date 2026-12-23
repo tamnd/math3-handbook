@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A8-representations-of-finite-groups/05-induction-reciprocity/exercises.md
-source_hash: "eafd9319"
+source_hash: "2b8227f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Cho $W$ là một biểu diễn của $H$ và $V$ là một biểu diễn của 
 :::
 
 ::: exercise exr:indr-rank-reciprocity {level=2}
-Cho $G$ tác động bắc cầu lên $X$ và lên $Y$, với các đặc trưng hoán vị $\pi_X$ và $\pi_Y$, và cho $H$ giữ cố định một điểm của $X$. Chứng minh rằng $\langle \pi_X, \pi_Y \rangle$ là số quỹ đạo của $G$ trên $X \times Y$, và cũng là số quỹ đạo của $H$ trên $Y$. Tính nó cho $S_4$ trên các điểm và trên các cạnh.
+Cho $G$ tác động bắc cầu lên $X$ và lên $Y$, với các đặc trưng hoán vị $\pi_X$ và $\pi_Y$, và cho $H$ là nhóm con ổn định của một điểm của $X$. Chứng minh rằng $\langle \pi_X, \pi_Y \rangle$ là số quỹ đạo của $G$ trên $X \times Y$, và cũng là số quỹ đạo của $H$ trên $Y$. Tính nó cho $S_4$ trên các điểm và trên các cạnh.
 :::
 
 ::: exercise exr:indr-dihedral {level=2}

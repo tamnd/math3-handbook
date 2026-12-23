@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A4-rings/08-modules/exercises.md
-source_hash: "d0b0e9b0"
+source_hash: "46eb8093"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,6 +122,6 @@ Dùng gói `examples/A4/zmodule`.
 ## Cùng trao đổi
 
 - Một không gian vectơ có cơ sở, và các không gian con của nó có phần bù. Một môđun trên $\mathbb{Z}$ có thể không có cả hai thứ đó. Thảo luận với một người bạn xem những chứng minh nào của A1 dùng phép chia cho một vô hướng khác không, và những chứng minh nào vẫn đúng trên $\mathbb{Z}$.
-- Định lý về hạng đi từ $R$ sang một trường $R/\mathfrak{m}$. Giải thích cho một người bạn vì sao cùng ý tưởng đó không phân biệt được $\mathbb{Z}/4$ với $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ modulo $2\mathbb{Z}$, và công cụ nào khác thì làm được.
+- Định lý về hạng đi từ $R$ sang một trường $R/\mathfrak{m}$. Giải thích cho một người bạn vì sao cùng ý tưởng đó không phân biệt được $\mathbb{Z}/4$ với $\mathbb{Z}/2$ modulo $2\mathbb{Z}$, và công cụ nào khác thì làm được.
 - Các ma trận đồng dạng cho các môđun đẳng cấu $V_A \cong V_B$. Trao đổi về cách điều này biến câu hỏi “$A$ và $B$ có đồng dạng không?” thành một câu hỏi về môđun.
 - Một dự án nhỏ: với mỗi $n$ đến $30$, đếm các môđun con của $\mathbb{Z}/n \oplus \mathbb{Z}/n$ bằng tìm kiếm, và so sánh các số đếm với số ước của $n$.

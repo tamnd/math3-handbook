@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-set-theory/10-cumulative-hierarchy/solutions.md
-source_hash: "789b6144"
+source_hash: "b82aa0ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Giả sử mỗi tập thuộc $\mathrm{WF}$, và cho $x$ là một tập khác 
 :::
 
 ::: solution exr:cum-omega-one
-Mỗi quan hệ $R \subseteq \omega \times \omega$ có hạng không quá $\omega + 1$, nên $R \in V_{\omega + 2}$, và tập $W$ các thứ tự tốt trên $\omega$ thuộc $V_{\omega + 2}$. Mỗi số thứ tự đếm được $\beta$ là kiểu thứ tự của một $R \in W$ nào đó, và mỗi kiểu thứ tự của một $R \in W$ là đếm được. Phép co Mostowski của $R$ là một đẳng cấu lên $\beta$, một tập các cặp có hạng nhỏ hơn $\omega_1$, nên nó thuộc $V_{\omega_1}$. Vậy công thức “$\beta$ là kiểu thứ tự của $R$” có cùng nghĩa trong $V_{\omega_1}$ như trong $V$. Tiên đề thay thế trong $V_{\omega_1}$ sẽ làm cho ảnh $\omega_1$ của ánh xạ này là một phần tử của $V_{\omega_1}$, nhưng $\operatorname{rank}(\omega_1) = \omega_1$.
+Mỗi quan hệ $R \subseteq \omega \times \omega$ có hạng không quá $\omega$, nên $R \in V_{\omega + 1}$, và tập $W$ các thứ tự tốt trên $\omega$ thuộc $V_{\omega + 2}$. Mỗi số thứ tự vô hạn đếm được $\beta$ là kiểu thứ tự của một $R \in W$ nào đó, và mỗi kiểu thứ tự của một $R \in W$ là vô hạn đếm được. Phép co Mostowski của $R$ là một đẳng cấu lên $\beta$, một tập các cặp có hạng nhỏ hơn $\omega_1$, nên nó thuộc $V_{\omega_1}$. Vậy công thức “$\beta$ là kiểu thứ tự của $R$” có cùng nghĩa trong $V_{\omega_1}$ như trong $V$. Tiên đề thay thế trong $V_{\omega_1}$ sẽ làm cho ảnh $\omega_1 \setminus \omega$ của ánh xạ này là một phần tử của $V_{\omega_1}$, nhưng hạng của ảnh này là $\omega_1$.
 :::
 
 ::: solution exr:cum-inaccessible-model

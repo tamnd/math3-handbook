@@ -77,7 +77,7 @@ A cell holds one problem, which is not both boy-heavy and boy-light. So the tabl
 The table of 21 girls and 21 boys in the proof of @prop:php-common-problem. A shaded cell holds a problem solved by at least three boys. Each row needs at least 11 shaded cells, and then on average a column has only 10 white cells. Each column needs at least 11 cells with problems solved by three girls, and these must be white.
 :::
 
-The figure shows the count. The count of the rows shows that more than half of the table is shaded, and the count of the columns shows that more than half is white. The number 21 is large enough, with nothing to spare: with $2 \cdot 6 = 12$ cells for the light problems of a row, at least $21 - 10 = 11$ cells remain, and $11 > 21/2$.
+The figure shows the count. The count of the rows shows that more than half of the table is shaded, and the count of the columns shows that more than half is white. The number 21 is large enough, with nothing to spare: with at most $5 \cdot 2 = 10$ cells for the light problems of a row, at least $21 - 10 = 11$ cells remain, and $11 > 21/2$.
 
 The proof did not average directly. It found, in each row, a lower bound by a small pigeonhole step: six problems that each cover two boys cover only twelve boys. Then it added the bounds over the rows. This shape, a local count added up, returns in the double counting of Chapter 6.
 

@@ -1,7 +1,7 @@
 ---
 title: Siêu đồ thị và k-SAT
 source: content/D4-probabilistic-method/05-local-lemma/03-lll-property-b.md
-source_hash: "acb653a3"
+source_hash: "73b70df8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ thì công thức thỏa được.
 :::
 
 ::: proof
-Gán cho mỗi biến giá trị 0 hoặc 1, một cách độc lập và đều. Với một mệnh đề tuyển $C$, cho $A_C$ là biến cố $C$ bị vi phạm. Chỉ một phép gán cho $k$ biến của $C$ vi phạm nó, nên $\mathbb{P}(A_C) = 2^{-k}$. Theo @lem:lll-variables, các biến cố của những mệnh đề tuyển không có biến chung tạo thành một đồ thị phụ thuộc của các biến cố có bậc không vượt quá $d$, và @eq:lll-ksat chính là @eq:lll-symmetric với $p = 2^{-k}$. Theo @cor:lll-symmetric, có một phép gán không vi phạm mệnh đề tuyển nào.
+Gán cho mỗi biến giá trị 0 hoặc 1, một cách độc lập và đều. Với một mệnh đề tuyển $C$, cho $A_C$ là biến cố $C$ bị vi phạm. Chỉ một phép gán cho $k$ biến của $C$ vi phạm nó, nên $\mathbb{P}(A_C) = 2^{-k}$. Biến cố $A_C$ được xác định bởi các biến của $C$. Theo @lem:lll-variables, đồ thị nối hai biến cố khi hai mệnh đề tuyển của chúng có biến chung là một đồ thị phụ thuộc của các biến cố. Các bậc của nó không vượt quá $d$, và @eq:lll-ksat chính là @eq:lll-symmetric với $p = 2^{-k}$. Theo @cor:lll-symmetric, có một phép gán không vi phạm mệnh đề tuyển nào.
 :::
 
 Một công thức có $m < 2^k$ mệnh đề tuyển thì thỏa được theo cận hợp, vì số trung bình các mệnh đề tuyển bị vi phạm là $m 2^{-k} < 1$. @thm:lll-ksat cho phép số mệnh đề tuyển tùy ý. Điều kiện của nó thỏa mãn khi mỗi biến nằm trong không quá $2^k/(ek)$ mệnh đề tuyển (@exr:lll-ksat-variable-degree).

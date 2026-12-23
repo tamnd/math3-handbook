@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển kép Francis
 source: content/C3-numerical-linear-algebra/07-qr-algorithm/05-qra-francis.md
-source_hash: "7d30fb32"
+source_hash: "65ef643d"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Các dịch chuyển có thể lặp vòng. Ma trận dịch chuyển vòng, v�
 
 Nếu sau 10 hoặc 20 bước trên khối hiện tại vẫn chưa có phần tử nào bị hạ bậc, **dịch chuyển ngoại lệ** phá vỡ vòng lặp. Với $w = \lvert h_{m, m - 1} \rvert + \lvert h_{m - 1, m - 2} \rvert$ và $h = h_{mm} + 0.75 w$, nó lấy
 $$ s = 2 h , \qquad t = h^{2} + 0.4375 \, w^{2} , $$ {#eq:qra-exceptional}
-là các trị riêng của ma trận có các hàng $(h, -0.4375 w)$ và $(w, h)$. Các hằng số này đến từ EISPACK và dựa trên kinh nghiệm. Ngay cả với chúng vẫn chưa có chứng minh hội tụ nào, nhưng thất bại thì hiếm.
+là vết và định thức của ma trận có các hàng $(h, -0.4375 w)$ và $(w, h)$. Các hằng số này đến từ EISPACK và dựa trên kinh nghiệm. Ngay cả với chúng vẫn chưa có chứng minh hội tụ nào, nhưng thất bại thì hiếm.
 
 ## Thuật toán
 

@@ -93,7 +93,7 @@ The matrix is $\begin{pmatrix} \binom{n+1}{2} & 1 \\ \binom{n+2}{3} & n \end{pma
 :::
 
 ::: hint exr:lgv-binomial-determinants
-Take the sources $(0, -a_i)$ and the sinks $(b_j, -b_j)$. A path between them has $b_j$ steps E and $a_i - b_j$ steps N. Both lists are in southeast order. If $b_i \le a_i$ for all $i$, the family of paths that first go north and then east does not meet.
+Take the sources $(0, -a_i)$ and the sinks $(b_j, -b_j)$. A path between them has $b_j$ steps E and $a_i - b_j$ steps N. Both lists are in southeast order. If $b_i \le a_i$ for all $i$, the family of paths that first go east and then north does not meet.
 :::
 
 ::: hint exr:lgv-calissons

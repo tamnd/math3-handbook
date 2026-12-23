@@ -30,7 +30,7 @@ title: Solutions
 ::: answer chk:lexh-ses-cone
 1. It is $0$. The quotient $B/f(A)$ is quasi-isomorphic to $\operatorname{cone}(f)$, and this is acyclic.
 2. $\theta = rds = rsd = 0$, so $\delta = 0$ in the abelian case.
-3. For $A = 0$ the cylinder is $B$. For $B = 0$ it is $\operatorname{cone}(1_A)[-1]$ up to the signs: the terms are $A^i \oplus A^{i+1}$ and $d(a, a') = (da - a',\ -da')$. It is contractible, since it is homotopy equivalent to $B = 0$.
+3. For $A = 0$ the cylinder is $B$. For $B = 0$ it is $\operatorname{cone}(1_A)$ up to the order of the terms and a sign: the terms are $A^i \oplus A^{i+1}$ and $d(a, a') = (da - a',\ -da')$. It is contractible, since it is homotopy equivalent to $B = 0$.
 :::
 
 ::: answer chk:lexh-rotation

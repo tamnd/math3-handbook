@@ -26,7 +26,7 @@ Let $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ and $x = (3, 
 (a) The product of two spaces with 5 points each, the set $A = \{(1, 3), (3, 1), (5, 5)\}$ and the point $x = (3, 3)$. (b) The vectors $(1, 0)$, $(0, 1)$, $(1, 1)$ of the coordinates in which the points of $A$ differ from $x$, their convex hull, and the shortest segment from 0 to it, of length $1/\sqrt{2} \approx 0.7071$. The Hamming distance from $x$ to $A$ is 1.
 :::
 
-The convex distance is large when every choice of weights on the coordinates leaves $x$ far from $A$. The next lemma proves one direction of this.
+The convex distance is large exactly when some choice of weights on the coordinates, a vector of length 1, leaves $x$ far from $A$. The next lemma proves one direction of this.
 
 ::: lemma lem:expo-weights (Weights give lower bounds) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 Let $A \subseteq \Omega$ be nonempty, $x \in \Omega$, and let $a \in \mathbb{R}^N$ have $a_i \ge 0$ for each $i$ and $|a| = 1$. Then
