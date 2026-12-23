@@ -8,7 +8,7 @@ The area form $\sigma$ of $S^2$ spans $H^2(S^2)$. The projective plane $\mathbb{
 
 Let $\pi \colon S^n \to \mathbb{R}P^n$ be the quotient map, a local diffeomorphism that is two to one, with $\pi \circ a = \pi$ for $a(p) = -p$. A $k$-form $\eta$ on $S^n$ is invariant if $a^*\eta = \eta$. Since $\pi \circ a = \pi$, each pullback $\pi^*\omega$ is invariant. Conversely each invariant form $\eta$ is $\pi^*\omega$ for one form $\omega$ on $\mathbb{R}P^n$. Near $[p]$, $\pi$ has a local inverse through $p$ and one through $-p$, and $\eta$ gives the same form through both since $a^*\eta = \eta$.
 
-::: lemma lem:drc-invariant (Invariant classes)
+::: lemma lem:drc-invariant (Invariant classes) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 The map $\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ is one to one, and its image is the space of the classes $c$ with $a^*c = c$.
 :::
 
@@ -16,7 +16,7 @@ The map $\pi^* \colon H^k(\mathbb{R}P^n) \to H^k(S^n)$ is one to one, and its im
 Let $\pi^*\omega = d\eta$ for a form $\eta$ on $S^n$. Then $\pi^*\omega = a^*\pi^*\omega = d(a^*\eta)$ too, so $\pi^*\omega = d\bar{\eta}$ with $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$. The form $\bar{\eta}$ is invariant, so $\bar{\eta} = \pi^*\lambda$. Then $\pi^*(\omega - d\lambda) = 0$, and $\omega = d\lambda$ since $\pi$ is a local diffeomorphism. So $\pi^*$ is one to one. Each class $\pi^*[\omega]$ is invariant. If $a^*[\eta] = [\eta]$, then $\bar{\eta} = \frac{1}{2}(\eta + a^*\eta)$ is closed and invariant, and $[\bar{\eta}] = [\eta]$. So $[\eta] = \pi^*[\omega]$ for the form $\omega$ with $\pi^*\omega = \bar{\eta}$.
 :::
 
-::: proposition prop:drc-projective (Projective spaces)
+::: proposition prop:drc-projective (Projective spaces) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $n \ge 1$. Then $H^0(\mathbb{R}P^n) \cong \mathbb{R}$, and $H^k(\mathbb{R}P^n) = 0$ for $0 < k < n$. The top group $H^n(\mathbb{R}P^n)$ is $\mathbb{R}$ for $n$ odd and $0$ for $n$ even.
 :::
 
@@ -30,7 +30,7 @@ So $b_0 = 1$ and $b_1 = b_2 = 0$ for $\mathbb{R}P^2$, and $\chi(\mathbb{R}P^2) =
 
 The projective spaces show a pattern. $\mathbb{R}P^n$ is orientable exactly when $n$ is odd, and that is when $H^n(\mathbb{R}P^n) \ne 0$. The integral gives the reason in one direction.
 
-::: theorem thm:drc-top-cohomology (Top degree cohomology)
+::: theorem thm:drc-top-cohomology (Top degree cohomology) {lean="none: the statement uses de Rham cohomology, which Mathlib does not have"}
 Let $M$ be a compact connected manifold of dimension $n \ge 1$ without boundary.
 1. If $M$ is oriented, the integral gives an isomorphism $H^n(M) \to \mathbb{R}$, $[\omega] \mapsto \int_M \omega$.
 2. If $M$ is not orientable, then $H^n(M) = 0$.

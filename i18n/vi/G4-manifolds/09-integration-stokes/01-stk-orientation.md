@@ -1,7 +1,7 @@
 ---
 title: Định hướng
 source: content/G4-manifolds/09-integration-stokes/01-stk-orientation.md
-source_hash: "f2a71fa6"
+source_hash: "e758e352"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Mọi tập con mở của một đa tạp định hướng được đều đ�
 
 Dải Möbius mở $E_1$ của @ex:vbd-mobius-band là thương của mặt phẳng theo $(t, v) \sim (t + 2\pi, -v)$. Cho $q \colon \mathbb{R}^2 \to E_1$ là ánh xạ thương, một vi phôi địa phương, và đặt $\tau(t, v) = (t + 2\pi, -v)$. Khi đó $q \circ \tau = q$, và $\det d\tau = -1$.
 
-::: proposition prop:stk-mobius (Dải Möbius)
+::: proposition prop:stk-mobius (Dải Möbius) {lean="none: thư viện này có định hướng của đa tạp, nhưng không có kết quả này"}
 Dải Möbius mở $E_1$ không định hướng được.
 :::
 
@@ -64,7 +64,7 @@ Cùng lập luận đó đúng cho mỗi thương theo một nhóm các vi phôi
 Ánh xạ xuyên tâm đối của $S^2$ đảo ngược định hướng. (a) Một tam giác nhỏ $p_1 p_2 p_3$ gần cực bắc, được đi theo ngược chiều kim đồng hồ khi nhìn từ bên ngoài, và ảnh của nó $-p_1, -p_2, -p_3$ gần cực nam, được đi theo cùng chiều kim đồng hồ khi nhìn từ bên ngoài. (b) Cùng hai tam giác đó nhìn từ phía trên cực bắc và từ phía dưới cực nam, với chiều quay của chúng.
 :::
 
-::: proposition prop:stk-projective (Tính định hướng được của $\mathbb{R}P^n$)
+::: proposition prop:stk-projective (Tính định hướng được của $\mathbb{R}P^n$) {lean="none: phát biểu dùng cấu trúc trơn của không gian xạ ảnh, mà thư viện này chưa định nghĩa"}
 Với $n \ge 1$, $\mathbb{R}P^n$ định hướng được khi và chỉ khi $n$ lẻ.
 :::
 

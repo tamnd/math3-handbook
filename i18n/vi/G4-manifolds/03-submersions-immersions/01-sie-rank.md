@@ -1,7 +1,7 @@
 ---
 title: Hạng của một ánh xạ trơn
 source: content/G4-manifolds/03-submersions-immersions/01-sie-rank.md
-source_hash: "eb56c3bd"
+source_hash: "7d499399"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Hai đầu của khoảng chạy vào điểm $\beta(0) = (0, 0)$, vì $\beta(t)
 
 Hạng có thể giảm tại một điểm, như tại bốn điểm của mặt xuyến, nhưng nó không thể giảm ở gần một điểm.
 
-::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng)
+::: proposition prop:sie-rank-semicontinuous (Ở gần, hạng chỉ có thể tăng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ trơn và $\operatorname{rank}_p F = r$. Khi đó $p$ có một lân cận $U$ sao cho $\operatorname{rank}_q F \ge r$ với mọi $q \in U$. Nói riêng, nếu $F$ là một phép dìm hoặc một phép ngập tại $p$ thì nó cũng vậy trên một lân cận của $p$.
 :::
 

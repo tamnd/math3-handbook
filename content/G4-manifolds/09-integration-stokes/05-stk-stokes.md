@@ -6,7 +6,7 @@ The fundamental theorem of calculus says that $\int_a^b f'(t) \, dt = f(b) - f(a
 $$ \int_M df = \int_{\partial M} f . $$
 Stokes's theorem says the same for every dimension.
 
-::: theorem thm:stk-stokes (Stokes's theorem)
+::: theorem thm:stk-stokes (Stokes's theorem) {lean="none: Mathlib has no Stokes theorem on manifolds"}
 Let $M$ be an oriented manifold of dimension $n \ge 1$ with boundary, and give $\partial M$ the boundary orientation. For each $(n - 1)$-form $\omega$ on $M$ with compact support,
 $$ \int_M d\omega = \int_{\partial M} \omega . $$ {#eq:stk-stokes}
 If $\partial M$ is empty, the right side is $0$.
@@ -36,7 +36,7 @@ The cube $[0, 1]^3$ and the solid cylinder are not smooth submanifolds with boun
 
 ## First consequences
 
-::: proposition prop:stk-exact-zero (Exact forms integrate to zero)
+::: proposition prop:stk-exact-zero (Exact forms integrate to zero) {lean="none: the statement uses the integral of a form over a manifold, which this library has not defined yet"}
 Let $M$ be a compact oriented manifold without boundary, of dimension $n$. If $\omega = d\eta$ is an exact $n$-form, then $\int_M \omega = 0$. If $M$ has a boundary and $\eta$ is a closed $(n - 1)$-form on $M$, then $\int_{\partial M} \eta = 0$.
 :::
 
@@ -46,7 +46,7 @@ Both are @eq:stk-stokes: in the first case $\partial M$ is empty, and in the sec
 
 The area form $\omega$ of $S^2$ is closed (@prop:dfm-area-form-closed), and $\int_{S^2} \omega = 4\pi$ (@prop:stk-sphere-area). So $\omega$ is not exact, as Chapter 8 promised. In the same way @eq:stk-angle-integral gives a second proof that $d\theta$ on $S^1$ is not exact, and $d\theta \wedge d\varphi$ on $T^2$ is not exact since its integral is $4\pi^2$. The integral of an $n$-form over a compact oriented manifold without boundary depends only on the form up to an exact form. Chapter 10 makes this into a statement about de Rham cohomology.
 
-::: proposition prop:stk-no-retraction (No retraction onto the boundary)
+::: proposition prop:stk-no-retraction (No retraction onto the boundary) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 Let $M$ be a compact orientable manifold with a nonempty boundary. There is no smooth map $r \colon M \to \partial M$ with $r(p) = p$ for each $p \in \partial M$.
 :::
 

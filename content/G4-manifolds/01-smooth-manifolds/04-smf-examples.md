@@ -30,7 +30,7 @@ The group $SO(3)$ lies in $\mathrm{GL}_3(\mathbb{R})$, but it is not open there:
 
 ## Graphs
 
-::: proposition prop:smf-graph-charts (Graphs of smooth maps)
+::: proposition prop:smf-graph-charts (Graphs of smooth maps) {lean="none: this library has not stated it yet"}
 Let $U \subseteq \mathbb{R}^n$ be open and $f \colon U \to \mathbb{R}^k$ smooth. Its graph
 $$ \Gamma(f) = \{ (\mathbf{x}, f(\mathbf{x})) : \mathbf{x} \in U \} \subseteq \mathbb{R}^{n+k} $$
 with the subspace topology is a topological $n$-manifold, and the one chart $\pi(\mathbf{x}, \mathbf{y}) = \mathbf{x}$ is a smooth atlas of it.
@@ -78,7 +78,7 @@ By @prop:smf-graph-charts, each $\gamma_i^\pm$ is a homeomorphism onto $B^n$.
 
 The two atlases have a common feature. Each chart is the restriction to $S^n$ of a smooth map on an open set of $\mathbb{R}^{n+1}$, and each inverse chart is smooth as a map into $\mathbb{R}^{n+1}$. This is enough for compatibility.
 
-::: lemma lem:smf-ambient-charts (Charts that come from the ambient space)
+::: lemma lem:smf-ambient-charts (Charts that come from the ambient space) {lean="none: this library has not stated it yet"}
 Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace topology. Let $(U, \varphi)$ and $(V, \psi)$ be charts of $M$ such that $\varphi^{-1}$ and $\psi^{-1}$ are smooth as maps into $\mathbb{R}^N$. Suppose also that $\varphi$ and $\psi$ are restrictions of smooth maps $\Phi$ and $\Psi$ defined on open sets $O_\varphi \supseteq U$ and $O_\psi \supseteq V$ of $\mathbb{R}^N$. Then the two charts are smoothly compatible.
 :::
 
@@ -86,7 +86,7 @@ Let $M \subseteq \mathbb{R}^N$ be a topological $n$-manifold with the subspace t
 On the open set $\varphi(U \cap V)$ we have $\psi \circ \varphi^{-1} = \Psi \circ \varphi^{-1}$, since $\varphi^{-1}$ takes its values in $U \cap V \subseteq O_\psi$. This is a composition of smooth maps, so it is smooth. Exchange the two charts for the other transition map.
 :::
 
-::: theorem thm:smf-sphere (One smooth structure on the sphere)
+::: theorem thm:smf-sphere (One smooth structure on the sphere) {lean="none: Mathlib has the stereographic atlas of the sphere, but not the graph charts"}
 The stereographic charts and the graph charts of $S^n$ together form a smooth atlas. So the stereographic atlas and the graph atlas define the same smooth structure on $S^n$, the standard smooth structure.
 :::
 

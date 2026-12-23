@@ -1,7 +1,7 @@
 ---
 title: Phân thớ vectơ
 source: content/G4-manifolds/06-vector-bundles/02-vbd-definition.md
-source_hash: "ad6c675d"
+source_hash: "d24fa2d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -251,7 +251,7 @@ Cho $\pi \colon E \to M$ và $\pi' \colon E' \to M'$ là các phân thớ vectơ
 
 Trong các tầm thường hóa địa phương trên $U$, một đồng cấu phân thớ trên $M$ có dạng $(p, v) \mapsto (p, A(p) v)$ với một ánh xạ trơn $A$ từ $U$ vào tập các ma trận cỡ $k' \times k$.
 
-::: lemma lem:vbd-fibrewise-iso (Đẳng cấu trên các thớ)
+::: lemma lem:vbd-fibrewise-iso (Đẳng cấu trên các thớ) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một đồng cấu phân thớ $F \colon E \to E'$ trên $M$ là đẳng cấu tuyến tính trên mỗi thớ thì là một đẳng cấu phân thớ.
 :::
 
@@ -261,7 +261,7 @@ $F$ là một song ánh, và nghịch đảo của nó tuyến tính trên mỗi
 
 Hai đối chu trình trên cùng một phủ cho các phân thớ đẳng cấu khi $g'_{\alpha\beta} = \lambda_\alpha \, g_{\alpha\beta} \, \lambda_\beta^{-1}$ với các ánh xạ trơn $\lambda_\alpha \colon U_\alpha \to \mathrm{GL}(k, \mathbb{R})$: các ánh xạ $[\alpha, p, v] \mapsto [\alpha, p, \lambda_\alpha(p) v]$ khớp với nhau thành một đẳng cấu. Một phân thớ $E$ với các tầm thường hóa $\Phi_\alpha$ đẳng cấu với phân thớ mà @thm:vbd-cocycle dựng từ các hàm chuyển của nó, qua $\xi \mapsto [\alpha, \pi(\xi), \Phi_{\alpha, \pi(\xi)}(\xi)]$. Vậy phân thớ đó là duy nhất sai khác một đẳng cấu.
 
-::: proposition prop:vbd-mobius (Phân thớ Möbius)
+::: proposition prop:vbd-mobius (Phân thớ Möbius) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Phủ $S^1$ bởi $U_1 = S^1 \setminus \{ (1, 0) \}$ và $U_2 = S^1 \setminus \{ (-1, 0) \}$. Phần giao của chúng là hợp của nửa trên mở $A$ và nửa dưới mở $B$ của đường tròn. Đặt
 $$ g_{12} = 1 \ \text{trên } A , \qquad g_{12} = -1 \ \text{trên } B , $$ {#eq:vbd-mobius-cocycle}
 với $g_{21} = g_{12}^{-1} = g_{12}$ và $g_{11} = g_{22} = 1$. Đây là một đối chu trình, và phân thớ của nó là dải Möbius $E_1$: các ánh xạ @eq:vbd-mobius-chart với $t_0 = 0$ và $t_0 = -\pi$ là các tầm thường hóa địa phương có hàm chuyển này. Đối chu trình hằng $1$ cho mặt trụ $E_0$. Hai phân thớ này không đẳng cấu.

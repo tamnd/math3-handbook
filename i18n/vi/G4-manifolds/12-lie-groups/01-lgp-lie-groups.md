@@ -1,7 +1,7 @@
 ---
 title: Nhóm Lie
 source: content/G4-manifolds/12-lie-groups/01-lgp-lie-groups.md
-source_hash: "9444dbb8"
+source_hash: "65f1fbed"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Trên $S^1$, ánh xạ $L_{e^{is}}$ là phép quay một góc $s$. Trên $\mathr
 
 Các phép tịnh tiến cho một khung của phân thớ tiếp xúc. Chọn một cơ sở $v_1, \dots, v_n$ của $T_eG$ và đặt $E_k(g) = d(L_g)_e v_k$. Trên nhóm afin, với $v_1 = \partial/\partial a$ và $v_2 = \partial/\partial b$ tại $(1, 0)$, cách này cho $E_1 = a \, \partial/\partial a$ và $E_2 = a \, \partial/\partial b$.
 
-::: proposition prop:lgp-orientable (Nhóm Lie là khả song)
+::: proposition prop:lgp-orientable (Nhóm Lie là khả song) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $G$ là một nhóm Lie với một cơ sở $v_1, \dots, v_n$ của $T_eG$. Các trường $E_k(g) = d(L_g)_e v_k$ trơn, và chúng là một cơ sở của $T_gG$ tại mỗi điểm $g$. Vậy $G$ khả song, và nói riêng là định hướng được.
 :::
 

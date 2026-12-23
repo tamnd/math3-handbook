@@ -1,7 +1,7 @@
 ---
 title: Phép nhúng
 source: content/G4-manifolds/03-submersions-immersions/03-sie-embeddings.md
-source_hash: "70c98eb0"
+source_hash: "88b0ce4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai điều kiện này độc lập với nhau. Điểm lùi $t \mapsto (t^2, t
 
 Hình số tám $\beta(t) = (\sin 2t, \sin t)$ của @ex:sie-figure-eight, trên khoảng $(-\pi, \pi)$, là một phép dìm đơn ánh. Ảnh $E$ của nó là cả đường cong, với gốc tọa độ $\beta(0) = (0, 0)$ là điểm tự cắt. Khi $t \to \pm\pi$, điểm $\beta(t)$ quay lại gốc tọa độ theo nhánh kia.
 
-::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng)
+::: proposition prop:sie-figure-eight (Hình số tám không phải là phép nhúng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Phép dìm đơn ánh $\beta \colon (-\pi, \pi) \to \mathbb{R}^2$, $\beta(t) = (\sin 2t, \sin t)$, không phải là một phép nhúng trơn.
 :::
 
@@ -38,7 +38,7 @@ Trong hình, nghịch ảnh của mỗi đĩa quanh gốc tọa độ gồm ba m
 
 Mặt xuyến $T^2 = S^1 \times S^1 \subseteq \mathbb{C}^2$ là một đa tạp có số chiều $2$. Một đường thẳng có hệ số góc vô tỉ quấn quanh nó và không bao giờ khép lại, như @fig:sie-dense-line cho thấy.
 
-::: proposition prop:sie-dense-line (Đường thẳng trù mật)
+::: proposition prop:sie-dense-line (Đường thẳng trù mật) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $\alpha$ là một số vô tỉ và cho $\gamma \colon \mathbb{R} \to T^2$, $\gamma(t) = \big( e^{2\pi i t}, e^{2\pi i \alpha t} \big)$. Khi đó $\gamma$ là một phép dìm đơn ánh, ảnh của nó trù mật trong $T^2$, và $\gamma$ không phải là một phép nhúng trơn.
 :::
 

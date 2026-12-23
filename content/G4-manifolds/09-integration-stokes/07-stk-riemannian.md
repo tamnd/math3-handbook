@@ -6,7 +6,7 @@ The sphere of radius $r$ in the spherical chart has the induced metric $g = r^2 
 
 ## The Riemannian volume form
 
-::: definition def:stk-riemannian-volume (Riemannian volume form)
+::: definition def:stk-riemannian-volume (Riemannian volume form) {lean="none: this library has orientations and volume forms, but not the Riemannian volume form"}
 Let $(M, g)$ be an oriented Riemannian manifold of dimension $n \ge 1$ (@def:tlie-riemannian-metric). Its **Riemannian volume form** $dV_g$ is the $n$-form with $dV_g(e_1, \dots, e_n) = 1$ for each positive orthonormal basis of each tangent space. The volume of $M$ is $\operatorname{Vol}(M) = \int_M dV_g$, and a function $f$ with compact support has the integral $\int_M f \, dV_g$.
 :::
 
@@ -26,7 +26,7 @@ With the metric $\frac{1}{2} \operatorname{tr}(A^{\mathsf T} B)$, for which $\ha
 
 On $\mathbb{R}^n$ the divergence measures how a flow changes the volume: $\mathcal{L}_X \mathrm{vol} = (\operatorname{div} X) \, \mathrm{vol}$ (@prop:dfm-divergence-free). On a Riemannian manifold we take this as the definition.
 
-::: definition def:stk-divergence (Divergence and the Laplace-Beltrami operator)
+::: definition def:stk-divergence (Divergence and the Laplace-Beltrami operator) {lean="none: the definition uses the Lie derivative, which this library has not defined yet"}
 Let $(M, g)$ be an oriented Riemannian manifold, and let $X$ be a vector field on $M$. The **divergence on a Riemannian manifold** of $X$ is the function $\operatorname{div} X$ with
 $$ \mathcal{L}_X dV_g = (\operatorname{div} X) \, dV_g . $$ {#eq:stk-divergence}
 The **Laplace-Beltrami operator** takes a function $f$ to $\Delta f = \operatorname{div}(\operatorname{grad} f)$.
@@ -36,7 +36,7 @@ By Cartan's formula (@thm:dfm-cartan), $\mathcal{L}_X dV_g = d(i_X dV_g) + i_X(d
 $$ \operatorname{div} X = \frac{1}{\sqrt{g}} \sum_{i} \frac{\partial (\sqrt{g} X^i)}{\partial x^i} , \qquad \Delta f = \frac{1}{\sqrt{g}} \sum_{i, j} \frac{\partial}{\partial x^i} \Big( \sqrt{g} \, g^{ij} \frac{\partial f}{\partial x^j} \Big) . $$ {#eq:stk-divergence-chart}
 On $\mathbb{R}^n$ these are the divergence and the [[laplacian|Laplacian]] of N2. The formulas do not use the orientation, so the divergence and $\Delta$ are defined on every Riemannian manifold.
 
-::: theorem thm:stk-divergence (The divergence theorem on a Riemannian manifold)
+::: theorem thm:stk-divergence (The divergence theorem on a Riemannian manifold) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 Let $(M, g)$ be a compact oriented Riemannian manifold with boundary. Let $\partial M$ have the induced metric, the boundary orientation and the outward unit normal $N$. For each vector field $X$ on $M$,
 $$ \int_M (\operatorname{div} X) \, dV_g = \int_{\partial M} \langle X, N \rangle \, dV_{\partial M} . $$ {#eq:stk-divergence-theorem}
 :::
@@ -59,7 +59,7 @@ The field flows into the cap through its edge and is compressed there, since the
 
 ## Green's identities
 
-::: proposition prop:stk-green-identities (Green's identities)
+::: proposition prop:stk-green-identities (Green's identities) {lean="none: the proof needs the Stokes theorem on manifolds, which Mathlib does not have"}
 Let $(M, g)$ be a compact oriented Riemannian manifold with boundary, with the outward unit normal $N$ on $\partial M$, and let $f$ and $h$ be smooth functions. Then
 $$ \int_M \big( f \, \Delta h + \langle \operatorname{grad} f, \operatorname{grad} h \rangle \big) \, dV_g = \int_{\partial M} f \, \langle \operatorname{grad} h, N \rangle \, dV_{\partial M} , $$ {#eq:stk-green-first}
 $$ \int_M (f \, \Delta h - h \, \Delta f) \, dV_g = \int_{\partial M} \big( f \, \langle \operatorname{grad} h, N \rangle - h \, \langle \operatorname{grad} f, N \rangle \big) \, dV_{\partial M} . $$

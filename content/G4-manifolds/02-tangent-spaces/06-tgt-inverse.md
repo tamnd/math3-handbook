@@ -6,7 +6,7 @@ N2 proved the inverse function theorem for maps between open sets of $\mathbb{R}
 
 ## The theorem
 
-::: theorem thm:tgt-inverse-function (Inverse function theorem for manifolds)
+::: theorem thm:tgt-inverse-function (Inverse function theorem for manifolds) {lean="none: Mathlib has the inverse function theorem only for maps of normed spaces"}
 Let $F \colon M \to N$ be a smooth map between manifolds of the same dimension $n$, and let $p \in M$. If $dF_p \colon T_pM \to T_{F(p)}N$ is an isomorphism, then there are open sets $U \ni p$ and $V \ni F(p)$ such that $F|_U \colon U \to V$ is a diffeomorphism.
 :::
 
@@ -20,7 +20,7 @@ A local diffeomorphism need not be one to one. The map $\theta \mapsto (\cos\the
 
 ## The double cover of the projective plane
 
-::: proposition prop:tgt-double-cover (The sphere covers the projective plane twice)
+::: proposition prop:tgt-double-cover (The sphere covers the projective plane twice) {lean="none: the statement uses the smooth structure of the projective plane, which this library has not defined yet"}
 The quotient map $\pi \colon S^2 \to \mathbb{R}P^2$ is a local diffeomorphism. Each point $[\mathbf{x}]$ has exactly two preimages $\pm\mathbf{x}/\lVert \mathbf{x} \rVert$. Each affine chart domain $U_i = \{ x^i \ne 0 \}$ has the preimage $\{ x^i > 0 \} \cup \{ x^i < 0 \}$, two open hemispheres, and $\pi$ maps each hemisphere diffeomorphically onto $U_i$.
 :::
 
@@ -44,7 +44,7 @@ The double cover $S^2 \to \mathbb{R}P^2$. (a) Two small discs on $S^2$ about the
 
 Chapter 1 used two facts that it did not prove. The first is that the dimension of a smooth manifold is well defined. The second is that no point of a manifold with boundary is both an interior point and a boundary point. Both follow from the linear algebra of the differential.
 
-::: theorem thm:tgt-invariance (Invariance of dimension and of the boundary)
+::: theorem thm:tgt-invariance (Invariance of dimension and of the boundary) {lean="none: this library has not stated it yet"}
 1. If a nonempty open set of $\mathbb{R}^m$ is diffeomorphic to an open set of $\mathbb{R}^n$, then $m = n$. So a nonempty smooth manifold has one dimension.
 2. Let $M$ be a smooth manifold with boundary. No point of $M$ is both an interior point and a boundary point. So $M$ is the disjoint union of $\operatorname{Int} M$ and $\partial M$.
 :::

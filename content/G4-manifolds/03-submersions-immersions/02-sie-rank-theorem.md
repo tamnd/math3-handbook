@@ -6,7 +6,7 @@ A linear map of rank $r$ is, in suitable bases, the map $(x^1, \dots, x^m) \maps
 
 ## The statement
 
-::: theorem thm:sie-rank-theorem (Rank theorem)
+::: theorem thm:sie-rank-theorem (Rank theorem) {lean="none: Mathlib has no constant rank theorem"}
 Let $F \colon M \to N$ be a smooth map between manifolds of the dimensions $m$ and $n$, of constant rank $r$ on a neighbourhood of a point $p$. Then there are a chart $(U, \varphi)$ of $M$ at $p$ and a chart $(V, \psi)$ of $N$ at $F(p)$ with $F(U) \subseteq V$ and
 $$ \psi \circ F \circ \varphi^{-1}(x^1, \dots, x^r, x^{r+1}, \dots, x^m) = (x^1, \dots, x^r, 0, \dots, 0) . $$ {#eq:sie-rank-form}
 :::
@@ -38,7 +38,7 @@ Let $Z \subseteq \mathbb{R}^n$ be the image of the chart of $N$ at $F(p)$ from S
 
 An immersion has the constant rank $m$, and a submersion the constant rank $n$. So the theorem applies to them with no extra hypothesis, and gives their local forms.
 
-::: corollary cor:sie-local-forms (Local forms of immersions and submersions)
+::: corollary cor:sie-local-forms (Local forms of immersions and submersions) {lean="none: the proof needs the inverse function theorem for manifolds, which Mathlib does not have"}
 Let $F \colon M \to N$ be smooth, with $m = \dim M$ and $n = \dim N$, and let $p \in M$.
 
 1. If $F$ is an immersion at $p$, there are charts at $p$ and $F(p)$ in which $F$ is $(x^1, \dots, x^m) \mapsto (x^1, \dots, x^m, 0, \dots, 0)$.

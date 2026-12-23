@@ -1,7 +1,7 @@
 ---
 title: Kéo lùi
 source: content/G4-manifolds/08-forms-on-manifolds/03-dfm-pullback.md
-source_hash: "0f63f94c"
+source_hash: "e4372a2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Thu hẹp của một dạng lên một đa tạp con là một phép kéo lùi.
 
 Trong ví dụ tọa độ cực, thừa số $r$ là định thức Jacobi của $F$. Điều này đúng với mọi dạng bậc cao nhất.
 
-::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất)
+::: proposition prop:dfm-top-pullback (Kéo lùi của một dạng bậc cao nhất) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $F \colon M \to N$ là một ánh xạ trơn giữa các đa tạp $n$ chiều, với các bản đồ $(x^j)$ trên $M$ và $(y^i)$ trên $N$. Khi đó
 $$ F^*\big( g \, dy^1 \wedge \dots \wedge dy^n \big) = (g \circ F) \, \det\Big( \frac{\partial F^i}{\partial x^j} \Big) \, dx^1 \wedge \dots \wedge dx^n . $$ {#eq:dfm-top-pullback}
 :::
