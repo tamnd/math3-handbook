@@ -234,7 +234,7 @@ In Lean we write the norm as a sum of four squares, and `ring` checks the identi
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

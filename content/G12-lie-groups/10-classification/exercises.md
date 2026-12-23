@@ -78,7 +78,7 @@ Show that the norm of quaternions is multiplicative. Conclude that a product of 
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 
