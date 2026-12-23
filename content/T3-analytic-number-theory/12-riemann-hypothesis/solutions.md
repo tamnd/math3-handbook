@@ -28,7 +28,7 @@ title: Solutions
 :::
 
 ::: answer chk:anrh-short
-1. In Step 2, for the upper limit $1 - \eta$ of the integral. Near $\sigma = 1$ the density estimate allows $\log^6 T$ zeros. A zero with $\beta_\rho$ very close to 1 contributes $x^{\beta_\rho - 1} \approx 1$, and this does not tend to $0$.
+1. In Step 2, for the upper limit $1 - \eta$ of the integral. Near $\sigma = 1$ the density estimate allows $\log^6 T$ zeros. A zero with $\beta_\rho$ close enough to 1 contributes $x^{\beta_\rho - 1} \approx 1$, and this does not tend to $0$.
 2. From $1 - \frac1A$ we get $\theta > \frac{7}{12}$ and $\theta > \frac{17}{30}$.
 3. $1 - \frac{0.1}{6.4} = \frac{63}{64} = 0.984375$.
 :::
@@ -123,7 +123,7 @@ Let $\eta = \min(\sigma - \frac12, \frac12)$ and $1 \le t \le T$. By Mellin inve
 $$ D(s) = \sum_{n = 1}^\infty \frac{d_k(n)}{n^s} \, e^{-n/N} = \frac{1}{2\pi i} \int_{2 - i\infty}^{2 + i\infty} \Gamma(w) \, \zeta(s + w)^k N^w \, dw . $$
 Move the line to $\operatorname{Re} w = -\eta$, where $\operatorname{Re}(s + w) \ge \frac12$. The pole at $w = 0$ gives $\zeta(s)^k$. The pole of $\zeta^k$ at $w = 1 - s$ gives $O(N e^{-t})$, because $\Gamma$ decays like $e^{-\pi |\operatorname{Im} w|/2}$ up to a power. On the new line $\zeta(s + w) = O_\varepsilon((t + |w| + 1)^\varepsilon)$ by the Lindelöf hypothesis and @prop:anrh-growth-exponent. So $\zeta(s)^k = D(s) + E(s)$ with $E(s) = O_\varepsilon(N^{-\eta} T^\varepsilon + N e^{-t})$.
 
-For $N = T^{1/4}$ we get $\int_1^T |E|^2 \, dt = O(T^{1 - \eta/2 + 2\varepsilon} + T^{1/2}) = o(T)$. The mean value theorem @thm:anls-mean-value gives
+For $N = T^{1/4}$ we get $\int_1^T |E|^2 \, dt = O(T^{1 - \eta/2 + 2\varepsilon} + T^{1/2}) = o(T)$. Now @thm:anls-mean-value gives
 $$ \int_1^T |D(\sigma + it)|^2 \, dt = \sum_{n = 1}^\infty \frac{d_k(n)^2}{n^{2\sigma}} \, e^{-2n/N} (T + O(n)) . $$
 Since $d_k(n) = O_\varepsilon(n^\varepsilon)$, the terms with $O(n)$ add up to $O(N^{1 + \varepsilon}) = o(T)$. The other part is $T \big( \sum d_k(n)^2 n^{-2\sigma} + o(1) \big)$, because the series converges for $2\sigma > 1$. The inequality of Cauchy and Schwarz for $D \bar E$ finishes the proof.
 :::

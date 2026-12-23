@@ -59,15 +59,15 @@ The signs come with a bound for the error of the Euler-Maclaurin formula. The ro
 
 The mean distance of the zeros near the height $t$ is about $\frac{2\pi}{\log(t/2\pi)}$. We normalize:
 $$ \delta_n = (\gamma_{n+1} - \gamma_n) \, \frac{1}{2\pi} \log \frac{\gamma_n}{2\pi} . $$ {#eq:anrh-spacing}
-For the 649 zeros up to 1 000 the mean of $\delta_n$ is 0.998. The least value is 0.236, at $\gamma_n = 750.656$, and the largest is 2.201, at $\gamma_n = 650.669$. Only 45 of the 648 values are below $\frac12$. For independent random points about 255 would be expected there. Zeros seem to repel each other.
+For the 649 zeros up to 1 000 the mean of $\delta_n$ is 0.998. The least value is 0.236, at $\gamma_n = 750.656$, and the largest is 2.201, at $\gamma_n = 650.669$. Only 45 of the 648 values are below $\frac12$. For independent random points about 255 would be expected there. Zeros seem to repel each other (@fig:anrh-spacing).
 
 ::: figure fig:anrh-spacing {fig=t3-anrh-spacing width=0.9}
 The normalized spacings $\delta_n$ of the first 1 000 zeros. Solid curve: the density $\frac{32}{\pi^2} u^2 e^{-4u^2/\pi}$. It is Wigner's formula for the nearest neighbors of eigenvalues of random Hermitian matrices, a good approximation of the exact law. Dashed curve: $e^{-u}$ for independent points.
 :::
 
-The curve in @fig:anrh-spacing is for neighbors. The density @eq:anrh-pair-density counts all pairs of zeros, so it is a different function.
+The solid curve is for neighbors. The density @eq:anrh-pair-density counts all pairs of zeros, so it is a different function.
 
-Two zeros can be very close. Lehmer found in 1956 that $Z(t)$ has zeros at $7005.06287$ and $7005.10056$ [@lehmer1956]. Between them $|Z(t)|$ stays below $0.00397$, and the normalized spacing is 0.0421. If the curve had turned back a little earlier, two zeros would be missing on the line.
+Two zeros can be much closer. Lehmer found in 1956 that $Z(t)$ has zeros at $7005.06287$ and $7005.10056$ [@lehmer1956]. Between them $|Z(t)|$ stays below $0.00397$, and the normalized spacing is 0.0421. If the curve had turned back a little earlier, two zeros would be missing on the line.
 
 ::: check chk:anrh-computing
 1. Why is $x_m = 1005$ not enough for the proof?
