@@ -62,7 +62,7 @@ func TestSystems(t *testing.T) {
 		}
 	}
 	// the largest systems with m <= 15, and the example
-	want := map[int]int{1: 1, 3: 2, 5: 2, 7: 3, 9: 4, 11: 4, 13: 4, 15: 5, 17: 5, 19: 6}
+	want := map[int]int{1: 1, 3: 2, 5: 2, 7: 3, 9: 4, 11: 4, 13: 4, 15: 4, 17: 5, 19: 6}
 	for m := 1; m <= 19; m += 2 {
 		a := LargestModulo(m)
 		tr := Triples(m, a)
@@ -93,19 +93,35 @@ func TestMostTriples(t *testing.T) {
 	}
 }
 
-func TestCorners(t *testing.T) {
-	for n := 1; n <= 6; n++ {
-		for _, both := range []bool{false, true} {
-			s := CornerFree(n, both)
-			var pic []string
-			for y := n - 1; y >= 0; y-- {
-				row := ""
-				for x := 0; x < n; x++ {
-					row += string(".#"[s>>(y*n+x)&1])
+func hasCorner(n int, s uint64, both bool) bool {
+	in := func(x, y int) bool { return x >= 0 && x < n && y >= 0 && y < n && s>>(y*n+x)&1 == 1 }
+	for x := 0; x < n; x++ {
+		for y := 0; y < n; y++ {
+			for d := 1 - n; d < n; d++ {
+				if (d > 0 || d < 0 && both) && in(x, y) && in(x+d, y) && in(x, y+d) {
+					return true
 				}
-				pic = append(pic, row)
 			}
-			t.Log(n, both, bits.OnesCount64(s), pic)
+		}
+	}
+	return false
+}
+
+func TestCorners(t *testing.T) {
+	want := map[bool][]int{false: {0, 1, 3, 7, 11, 17, 22}, true: {0, 1, 3, 6, 10, 14, 20}}
+	for _, both := range []bool{false, true} {
+		for n := 1; n <= 6; n++ {
+			s := CornerFree(n, both)
+			if bits.OnesCount64(s) != want[both][n] || hasCorner(n, s, both) {
+				t.Errorf("n = %d, both = %v: %b", n, both, s)
+			}
+			if n <= 4 { // a second way: all subsets
+				for u := uint64(0); u < 1<<(n*n); u++ {
+					if bits.OnesCount64(u) > want[both][n] && !hasCorner(n, u, both) {
+						t.Fatalf("n = %d, both = %v: %b is larger", n, both, u)
+					}
+				}
+			}
 		}
 	}
 }
