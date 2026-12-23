@@ -27,7 +27,7 @@ The strong maximal function of @thm:hmx-strong is bounded for $p > 1$. The diffe
 There is a similar set for differentiation.
 
 ::: definition def:hkk-nikodym (Nikodym set) {lean="none: Mathlib has no Nikodym sets"}
-A **[[nikodym-set]]** is a set $N \subseteq [0, 1]^2$ of area $1$ with the following property. For each $x \in N$ there is a line $\ell_x$ with $\ell_x \cap N = \{x\}$.
+A **Nikodym set** is a set $N \subseteq [0, 1]^2$ of area $1$ with the following property. For each $x \in N$ there is a line $\ell_x$ with $\ell_x \cap N = \{x\}$.
 :::
 
 Nikodym proved in 1927 that such sets exist [@nikodym1927]. We state this without proof. It has a strange consequence. Take a compact set $F \subset N$ of area larger than $\frac12$, and let $x \in F$. A segment of $\ell_x$ around $x$ of length $r$ meets $F$ only in $x$. Rectangles around this segment whose width goes to $0$ contain less and less of $F$: for each $\eta > 0$, the thin ones meet $F$ only within the distance $\eta$ of $x$. So the means of $1_F$ over them tend to $0$, although $1_F(x) = 1$. The theorem of Lebesgue is false at every point of $F$ for thin rectangles in all directions. By @cor:hmx-strong-differentiation this cannot happen for two directions.

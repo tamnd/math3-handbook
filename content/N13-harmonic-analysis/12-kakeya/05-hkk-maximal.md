@@ -9,7 +9,7 @@ $$ T_\delta^e(a) = \big\{ a + te + v : |t| \le \tfrac12 , \ v \perp e , \ |v| \l
 This is the tube with the center $a$, the direction $e$, the length $1$ and the width $\delta$. In the plane it is a rectangle of area $\delta$. In $\mathbb{R}^n$ its measure is $c_n \delta^{n-1}$. The tubes for $e$ and $-e$ are the same.
 
 ::: definition def:hkk-maximal (Kakeya maximal function) {lean="none: Mathlib has no maximal function over tubes"}
-For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the **[[kakeya-maximal-function]]** is the function on the sphere
+For $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ the **Kakeya maximal function** is the function on the sphere
 $$ K_\delta f(e) = \sup_{a \in \mathbb{R}^n} \frac{1}{|T_\delta^e(a)|} \int_{T_\delta^e(a)} |f(x)| \, dx \qquad (e \in S^{n-1}) . $$ {#eq:hkk-maximal}
 :::
 

@@ -61,7 +61,7 @@ func TestAreaBelowBound(t *testing.T) {
 		if want, ok := area[k]; ok {
 			near(t, "area", a, want, 0.0005)
 		}
-		if k <= 8 {
+		if k <= 10 {
 			near(t, "equal steps", relative(Equal(k)), 2/float64(k+2), 1e-9)
 		}
 		near(t, "bound for equal steps", Bound(Equal(k)), 2/float64(k+2), 1e-12)

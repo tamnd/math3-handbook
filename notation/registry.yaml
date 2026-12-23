@@ -1233,6 +1233,8 @@ symbols:
         meaning: the order of the moment in the Kolmogorov-Chentsov condition
       - scope: N11/04-l2-regularity
         meaning: the exponent pi/omega of the corner function in a sector with the angle omega
+      - scope: N13/12-kakeya
+        meaning: the ratio of the heart to the triangle in one step of the tree of Perron
 
   # S22 Chapter 11
 
@@ -10569,6 +10571,8 @@ symbols:
         meaning: the space of the scale j
       - scope: N13/05-littlewood-paley
         meaning: the smooth partial sum of a Fourier series at the frequencies up to 2^j
+      - scope: N13/12-kakeya
+        meaning: the vertex of the thin triangle T_j of a tree of Perron
   # D5 Coding Theory, Chapter 7
   - latex: '\operatorname{RS}_q[n, k]'
     meaning: the Reed-Solomon code with n points and dimension k over F_q

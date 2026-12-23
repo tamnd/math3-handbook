@@ -10,7 +10,7 @@ In one dimension the cut of the frequencies to an interval is bounded on $L^p$ f
 Let $n \ge 2$, $1 \le p \le \infty$, and let $B$ be the unit ball of $\mathbb{R}^n$. The function $1_B$ is an $L^p$ multiplier if and only if $p = 2$.
 :::
 
-This is the **[[ball-multiplier-theorem]]** [@fefferman1971]. By rule 4 of @prop:hml-rules it holds for each ball. The proof has three steps. A ball in $\mathbb{R}^n$ leads to a disc. A large disc looks like a half-plane near each point of its boundary, so a bound for the disc gives one bound for the half-planes of all directions together. The tree shows that there is no such bound.
+This is the **ball multiplier theorem** [@fefferman1971]. By rule 4 of @prop:hml-rules it holds for each ball. The proof has three steps. A ball in $\mathbb{R}^n$ leads to a disc. A large disc looks like a half-plane near each point of its boundary, so a bound for the disc gives one bound for the half-planes of all directions together. The tree shows that there is no such bound.
 
 ## From the ball to half-planes
 

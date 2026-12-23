@@ -34,10 +34,10 @@ Let $T$ be a triangle, $k \ge 1$ and $\frac12 < \alpha < 1$. Divide the base of 
 $$ \Big| \bigcup_{j=1}^{2^k} T_j \Big| \le \big( \alpha^{2k} + 2(1 - \alpha) \big) \, |T| . $$ {#eq:hkk-perron}
 :::
 
-The union is a **[[perron-tree]]**. In step $i$ we join neighbors into groups of $2^i$ thin triangles. The hearts of two neighbor groups are two halves of one triangle, so the lemma applies to them.
+The union is a **Perron tree**. In step $i$ we join pairs of neighbor groups, and get groups of $2^i$ thin triangles. The hearts of two neighbor groups are two halves of one triangle, so the lemma applies to them.
 
 ::: proof
-Let $T_m^{(i)}$, $m = 1, \dots, 2^{k-i}$, be the triangles over the parts of the base of $T$ that we get by a division into $2^{k-i}$ equal parts. Each of them is the union of $2^i$ thin triangles. We show by induction on $i$: the thin triangles of $T_m^{(i)}$ can be translated so that their union contains a translate $H_m^{(i)}$ of $\alpha^i \, T_m^{(i)}$. All their bases are in the base of this heart, the left end of this base is the left end of the base of $T_m^{(i)}$, and the total area outside the hearts $H_1^{(i)}, H_2^{(i)}, \dots$ is at most
+Let $T_m^{(i)}$, $m = 1, \dots, 2^{k-i}$, be the triangles over the parts of the base of $T$ that we get by a division into $2^{k-i}$ equal parts. Each of them is the union of $2^i$ thin triangles. We show by induction on $i$: the thin triangles of $T_m^{(i)}$ can be translated so that their union contains a translate $H_m^{(i)}$ of $\alpha^i \, T_m^{(i)}$. All their bases are in the base of this heart, and the left end of this base is the left end of the base of $T_m^{(i)}$. The total area outside the hearts $H_1^{(i)}, H_2^{(i)}, \dots$ is at most
 $$ \sum_{l=0}^{i-1} 2(1 - \alpha)^2 \, \alpha^{2l} \, |T| . $$ {#eq:hkk-ears}
 For $i = 0$ the hearts are the thin triangles, and nothing is outside.
 

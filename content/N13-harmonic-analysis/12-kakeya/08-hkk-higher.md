@@ -5,7 +5,7 @@ title: More dimensions
 ## The conjecture
 
 ::: definition def:hkk-conjecture (Kakeya set conjecture) {lean="none: a conjecture, and Mathlib has no Besicovitch sets"}
-The **[[kakeya-set-conjecture]]** in $\mathbb{R}^n$ says that each compact set with a unit segment in every direction has Hausdorff dimension $n$.
+The **Kakeya set conjecture** in $\mathbb{R}^n$ says that each compact set with a unit segment in every direction has Hausdorff dimension $n$.
 :::
 
 For $n = 2$ this is @thm:hkk-davies. In more dimensions the overlap argument of Córdoba is too weak, because there are many more tubes at a small angle to a given one. But a simple count still gives half of the way. The union of tubes through one point is a *bush* (@fig:hkk-bush). Away from this point the tubes of a bush are almost disjoint. So if many tubes meet at a point, their union is large, and if few tubes meet at each point, the union is large too.
