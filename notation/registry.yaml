@@ -5426,6 +5426,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: T5/09-witt-vectors
+        meaning: Fontaine's map from W(R) to the valuation ring of C_p
       - scope: C4/12-nonconvex
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point

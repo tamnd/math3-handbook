@@ -26,6 +26,5 @@ title: Summary
 | $F$ | the Frobenius of the ring of Witt vectors | @sec:lwit-frobenius |
 | $[a]$ | the Witt vector with the components a, 0, 0 and so on | @sec:lwit-frobenius |
 | $\wp$ | the map that takes y to F(y) - y | @sec:lwit-artin-schreier |
-| $\operatorname{Tr}$ | the trace on Witt vectors over a cyclic extension | @sec:lwit-artin-schreier |
 | $\theta$ | the map of Fontaine from W(R) to the valuation ring of the p-adic complex numbers | @sec:lwit-view |
 | $K^\flat$ | the tilt of a perfectoid field K | @sec:lwit-view |
