@@ -9762,3 +9762,50 @@
   home: G12/03-closed-subgroups/08-gsub-polar
   prerequisites: [lie-group, polar-decomposition]
   mathlib: none
+- id: left-haar-measure
+  term:
+    en: left Haar measure
+    vi: độ đo Haar trái
+  forms:
+    en: [left Haar measures]
+    vi: [các độ đo Haar trái]
+  home: G12/05-haar-measure/02-lhaa-existence
+  prerequisites: [lie-group, haar-measure, radon-measure]
+  mathlib: MeasureTheory.Measure.haarMeasure
+- id: modular-function
+  term:
+    en: modular function
+    vi: hàm modula
+  forms:
+    en: [modular functions]
+    vi: [các hàm modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [left-haar-measure, adjoint-representation-of-group]
+  mathlib: MeasureTheory.Measure.modularCharacterFun
+- id: unimodular-group
+  term:
+    en: unimodular group
+    vi: nhóm đơn modula
+  forms:
+    en: [unimodular groups]
+    vi: [các nhóm đơn modula]
+  home: G12/05-haar-measure/03-lhaa-modular
+  prerequisites: [modular-function]
+  mathlib: none
+- id: weil-integration-formula
+  term:
+    en: Weil's integration formula
+    vi: công thức tích phân Weil
+  home: G12/05-haar-measure/05-lhaa-quotients
+  prerequisites: [left-haar-measure, quotient-manifold-lie]
+  mathlib: none
+- id: compact-lie-algebra
+  term:
+    en: compact Lie algebra
+    vi: đại số Lie compact
+  forms:
+    en: [compact Lie algebras]
+    vi: [các đại số Lie compact]
+  home: G12/05-haar-measure/06-lhaa-averaging
+  prerequisites: [lie-algebra, killing-form, inner-product]
+  mathlib: none

@@ -731,6 +731,8 @@ symbols:
         meaning: the resolvent (z - A)^{-1}
       - scope: N13/07-bmo
         meaning: the diagonal part R(b, f) of a product, the sum of the products of the pieces with nearly equal frequencies
+      - scope: G12/05-haar-measure
+        meaning: 'the turn R(n, theta) of R^3 about the unit vector n by the angle theta'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1360,6 +1362,8 @@ symbols:
         scope: N6/09-radon-nikodym
       - meaning: the greatest absolute value of an entry of an integer vector z, as |z|
         scope: C8/11-perturbation-kam
+      - scope: G12/05-haar-measure
+        meaning: 'the measure |omega| of a differential form omega of top degree without zeros'
   - latex: '\arg .'
     meaning: the principal argument of a nonzero complex number, in the interval -\pi < \arg z \le \pi
     concept: principal-argument
@@ -1783,6 +1787,8 @@ symbols:
         meaning: 'the diagonal of a prevariety X in the product of X with itself'
       - scope: G13
         meaning: 'the diagonal morphism of an S-scheme X to the fibre product of X with X over S'
+      - scope: G12/05-haar-measure
+        meaning: 'the modular function Delta_G of a Lie group G, mu_G(Ag) = Delta_G(g) mu_G(A)'
   - latex: '. \sim .'
     meaning: two elements are equivalent under an equivalence relation
     concept: equivalence-relation
@@ -3389,6 +3395,8 @@ symbols:
         meaning: the length of a module M, the length of a composition series
       - scope: G12/02-exponential-map
         meaning: 'the power series of log w/(w - 1) in powers of w - 1, also at a linear map'
+      - scope: G12/05-haar-measure
+        meaning: 'the line l(p, phi) of the plane with x_1 cos(phi) + x_2 sin(phi) = p'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4909,6 +4917,8 @@ symbols:
         meaning: the Neumann eigenvalue number k, in increasing order with repetition, as \mu_k
       - scope: N12
         meaning: the spectral measure of the vector x, as mu_x
+      - scope: G12/05-haar-measure
+        meaning: 'a left Haar measure mu_G on a Lie group G, with total mass 1 if G is compact'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -10315,6 +10325,9 @@ symbols:
     meaning: the number of paths from the empty diagram to lambda in Young's lattice, as f^lambda
     concept: young-diagram
     volume: A8
+    local:
+      - scope: G12/05-haar-measure
+        meaning: 'the integral f^H of a function f on a group G over the cosets gH of a closed subgroup H'
   # A8 Representations of Finite Groups, Chapter 9
   - latex: 'S^\lambda'
     meaning: the Specht module of S_n for the partition lambda, spanned by the polytabloids of shape lambda, as S^lambda
@@ -13085,4 +13098,11 @@ symbols:
     volume: G12
   - latex: '\mathfrak{p}'
     meaning: 'the space of the Hermitian matrices in the Lie algebra of a group of matrices G'
+    volume: G12
+  # G12 Lie Groups, Chapter 5
+  - latex: 'dg'
+    meaning: 'integration by a left Haar measure on a group G, as in the integral of f(g) dg'
+    volume: G12
+  - latex: 'j(.)'
+    meaning: 'the density of a left Haar measure in coordinates of the first kind, as j(X)'
     volume: G12

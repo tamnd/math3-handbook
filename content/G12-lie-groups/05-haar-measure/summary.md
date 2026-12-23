@@ -21,4 +21,4 @@ title: Summary
 | $j(X)$ | the density of $\mu_G$ in coordinates of the first kind | @sec:lhaa-formulas |
 | $f^H$ | the integral of $f$ over the cosets $gH$ | @sec:lhaa-quotients |
 | $\ell(p, \varphi)$ | the line $x_1\cos\varphi + x_2\sin\varphi = p$ | @sec:lhaa-quotients |
-| $V^G$ | the vectors of $V$ that $G$ fixes | @sec:lhaa-averaging |
+| $V^G$ | the invariant vectors of a representation $V$ of $G$ | @sec:lhaa-averaging |
