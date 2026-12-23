@@ -1,0 +1,12 @@
+key: lickorish1962
+type: article
+authors: [W. B. R. Lickorish]
+title: A representation of orientable combinatorial 3-manifolds
+journal: Annals of Mathematics
+volume: 76
+number: 3
+year: 1962
+pages: 531-540
+doi: 10.2307/1970373
+open: false
+note: Writes each orientation preserving homeomorphism of a closed surface, up to isotopy, as a product of twists along curves, and gets each closed orientable 3-manifold from the sphere by surgery on a link.
