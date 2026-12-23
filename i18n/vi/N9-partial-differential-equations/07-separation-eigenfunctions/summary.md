@@ -11,7 +11,7 @@ reviewed_by: ""
 - Các đa thức điều hòa bậc $l$ trên mặt cầu có số chiều $2l + 1$ và trị riêng $l(l+1)$ (@prop:psv-dimension), và chúng là đầy đủ (@thm:psv-spherical-harmonics). Tích phân Poisson trên hình cầu bằng $\sum r^l Y_l$ (@prop:psv-laplace-series).
 - Trên mọi tập mở bị chặn có một hệ trực chuẩn đầy đủ gồm các hàm riêng trong không gian năng lượng. Chúng trơn ở bên trong, và $\lambda_k \to \infty$ (@thm:psv-eigenfunctions). Trên một tập liên thông, $\lambda_1$ là trị riêng đơn và $\varphi_1$ không có không điểm (@prop:psv-first).
 - Chuỗi $\sum c_k e^{-\lambda_k t} \varphi_k$ giải phương trình truyền nhiệt với mọi dữ kiện trong $L^2(U)$, trơn khi $t > 0$, và suy giảm như $e^{-\lambda_1 t}$ (@prop:psv-heat-general).
-- Số $\lambda_k$ là một min-max của thương Rayleigh (@thm:psv-minmax). Vậy tập lớn hơn có các trị riêng nhỏ hơn (@cor:psv-monotone), và mỗi hàm thử nghiệm cho một chặn trên của $\lambda_1$.
+- Số $\lambda_k$ là một min-max của thương Rayleigh (@thm:psv-minmax). Vậy tập lớn hơn có các trị riêng nhỏ hơn (@cor:psv-monotone), và mỗi hàm thử nghiệm cho một cận trên của $\lambda_1$.
 - Nếu biên là một tập có độ đo không thì $N(\lambda) \lambda^{-n/2} \to \frac{\omega_n |U|}{(2\pi)^n}$ (@thm:psv-weyl).
 - Ma trận năm điểm cùng phép lặp nghịch đảo tính được $\lambda_1$ (@alg:psv-inverse-iteration). Một góc lõm hoặc một biên cong làm sai số lớn hơn.
 

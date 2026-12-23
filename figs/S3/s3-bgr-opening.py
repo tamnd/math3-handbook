@@ -11,7 +11,12 @@ from s3kit import apple, check
 ROWS = [("apple", 6, 0.18, 0.5), ("banana", 9, 0.18, 0.5), ("mango", 4, 0.3, 0.75), ("orange", 7, 0.18, 0.5)]
 
 
-@figure("s3-bgr-opening", size=(WIDE, 1.8))
+ALT = ("A picture graph with 4 rows, each with a fruit name at the left and a row of round fruits, all drawn alike: "
+       "apple 6, banana 9, mango 4 and orange 7. The mangoes are drawn much bigger and further apart than the other "
+       "fruits.")
+
+
+@figure("s3-bgr-opening", size=(WIDE, 1.8), alt=ALT)
 def opening(c):
     kid(c)
     votes = 0

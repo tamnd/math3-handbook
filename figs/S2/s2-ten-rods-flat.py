@@ -10,7 +10,11 @@ from s2kit import check, flat, rod
 U = 0.2
 
 
-@figure("s2-ten-rods-flat", size=(WIDE, 1.75), panels=2, ratios=(1.25, 1))
+ALT = ("(a) Ten tens: 10 rods standing side by side with gaps between them. (b) A hundred: the same 10 rods pushed "
+       "together, making one square flat.")
+
+
+@figure("s2-ten-rods-flat", size=(WIDE, 1.75), panels=2, ratios=(1.25, 1), alt=ALT)
 def ten_rods(a, b):
     kid(a)
     kid(b)

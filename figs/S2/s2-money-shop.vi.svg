@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.89pt" height="60.17pt" viewBox="0 0 347.89 60.17">
 <!-- figure s2-money-shop from figs/S2/s2-money-shop.py, function shop; fig:money-shop -->
-<metadata id="m3-figure">{"name": "s2-money-shop", "source": "figs/S2/s2-money-shop.py", "function": "shop", "labels": ["fig:money-shop"], "sha256": "8bea3f83b69735178ae8513de863153121dc26dd97ce547e4d4fcf6d97a67b64"}</metadata>
+<metadata id="m3-figure">{"name": "s2-money-shop", "source": "figs/S2/s2-money-shop.py", "function": "shop", "labels": ["fig:money-shop"], "sha256": "6af21c692d62c16e29d5a028ed1d21ad81ec3ee6e68ac85236c7602d9ae6b512", "alt": "Bốn nhãn giá xếp thành hàng, dưới mỗi nhãn ghi tên món đồ: quả bóng 46, quyển sách 38, con diều 75 và cái mũ 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

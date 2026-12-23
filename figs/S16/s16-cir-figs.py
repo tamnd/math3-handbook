@@ -78,7 +78,11 @@ def circle_points(cv, pts, color="ink"):
         cv.point(on(deg), name, pos=deg, color=color, lcolor="ink")
 
 
-@figure("s16-cir-opening", size=(3.2, 2.6))
+ALT_CIR_OPENING = ("The chord AB near the bottom of a circle. C1, C2 and C3 on the arc above are each joined to A "
+                   "and B, with an arc at each; D on the arc below is joined to A and B, with a wider arc.")
+
+
+@figure("s16-cir-opening", size=(3.2, 2.6), alt=ALT_CIR_OPENING)
 def opening(c):
     cs = [(150, "C_1"), (95, "C_2"), (35, "C_3")]
     d = 270
@@ -101,7 +105,11 @@ def opening(c):
     circle_points(c, [(a, "A"), (b, "B"), (d, "D")] + cs)
 
 
-@figure("s16-cir-chord", size=(4.5, 2.1), panels=2)
+ALT_CIR_CHORD = ("(a) Chord AB below centre O; OA, OB, arc at O; dashed OM perpendicular to AB at M, one tick on AM "
+                 "and MB. (b) AB extended past B to Y outside; X on AB; dashed OX, OY.")
+
+
+@figure("s16-cir-chord", size=(4.5, 2.1), panels=2, alt=ALT_CIR_CHORD)
 def chord(p, q):
     Pa, Pb = on(210), on(330)
     M = (Pa + Pb) / 2
@@ -136,7 +144,12 @@ def chord(p, q):
     q.caption = r"$X$ inside, $Y$ outside"
 
 
-@figure("s16-cir-three-points", size=(2.65, 2.4))
+ALT_CIR_THREE_POINTS = ("The triangle ABC with the lines m and n crossing AB and BC at right angles at their "
+                        "midpoints; one tick marks each half of AB, two each half of BC. m and n meet at O, and a "
+                        "dashed circle about O passes through A, B and C.")
+
+
+@figure("s16-cir-three-points", size=(2.65, 2.4), alt=ALT_CIR_THREE_POINTS)
 def three_points(c):
     Pa, Pb, Pc = on(150), on(255), on(15)
     Mab, Mbc = (Pa + Pb) / 2, (Pb + Pc) / 2
@@ -160,7 +173,12 @@ def three_points(c):
     circle_points(c, [(150, "A"), (255, "B"), (15, "C")])
 
 
-@figure("s16-cir-tangent", size=(4.5, 2.1), panels=2)
+ALT_CIR_TANGENT = ("(a) Line l touches the circle about O at its lowest point P, with a right-angle mark; dashed OQ "
+                   "to Q on l. (b) Slanted l cuts the circle at P and Q; OP, OQ; dashed OF perpendicular to l; one "
+                   "tick on PF and FQ.")
+
+
+@figure("s16-cir-tangent", size=(4.5, 2.1), panels=2, alt=ALT_CIR_TANGENT)
 def tangent(a, b):
     P = on(270)
     Q = A((0.9, -1.0))
@@ -197,7 +215,12 @@ def tangent(a, b):
     b.caption = r"$\ell$ not perpendicular"
 
 
-@figure("s16-cir-equal-tangents", size=(3.2, 2.2))
+ALT_CIR_EQUAL_TANGENTS = ("A circle with centre O and a point P far to the right. The tangents PA and PB, one tick "
+                          "each, touch the circle at A above and B below, where the radii OA and OB have "
+                          "right-angle marks. Dashed segments join O to P and A to B.")
+
+
+@figure("s16-cir-equal-tangents", size=(3.2, 2.2), alt=ALT_CIR_EQUAL_TANGENTS)
 def equal_tangents(c):
     P = A((2.4, 0.0))
     t = math.degrees(math.acos(1 / 2.4))
@@ -220,7 +243,11 @@ def equal_tangents(c):
     circle_points(c, [(t, "A"), (-t, "B")])
 
 
-@figure("s16-cir-inscribed", size=(5.3, 2.0), panels=3)
+ALT_CIR_INSCRIBED = ("(a) O on CB; CA, OA drawn; angles at A and C marked x, angle AOB 2x. (b) AB and radii OA, OB, "
+                     "OC; base angles of OAB, OAC, OBC marked z, y, x. (c) Radii OA, OB and dashed diameter CD.")
+
+
+@figure("s16-cir-inscribed", size=(5.3, 2.0), panels=3, alt=ALT_CIR_INSCRIBED)
 def inscribed(a, b, c):
     # (a) O on the arm CB.
     C, B, Pa = on(225), on(45), on(120)
@@ -282,7 +309,12 @@ def inscribed(a, b, c):
     c.caption = "centre outside"
 
 
-@figure("s16-cir-far-side", size=(2.2, 2.4))
+ALT_CIR_FAR_SIDE = ("A circle about O with the chord AB below O and C on the circle below AB. CA and CB, with an "
+                    "arc at C, and the radii OA and OB are drawn. The dashed diameter CD, D at the top, crosses AB "
+                    "at X.")
+
+
+@figure("s16-cir-far-side", size=(2.2, 2.4), alt=ALT_CIR_FAR_SIDE)
 def far_side(c):
     Pa, B, C, D = on(205), on(335), on(285), on(105)
     assert side(C, Pa, B) != side(O, Pa, B)
@@ -302,7 +334,11 @@ def far_side(c):
     circle_points(c, [(205, "A"), (335, "B"), (285, "C"), (105, "D")])
 
 
-@figure("s16-cir-same-arc", size=(4.5, 2.1), panels=2)
+ALT_CIR_SAME_ARC = ("(a) The chord AB, with C and D above it each joined to A and B, an arc at C and at D. (b) The "
+                    "diameter AB through the centre O, with C above joined to A and B and a right-angle mark at C.")
+
+
+@figure("s16-cir-same-arc", size=(4.5, 2.1), panels=2, alt=ALT_CIR_SAME_ARC)
 def same_arc(p, q):
     Pa, Pb, C, D = on(215), on(325), on(125), on(55)
     assert abs(ang(C, Pa, Pb) - ang(D, Pa, Pb)) < 1e-9
@@ -327,7 +363,11 @@ def same_arc(p, q):
     q.caption = "a semicircle"
 
 
-@figure("s16-cir-cyclic", size=(4.5, 2.2), panels=2)
+ALT_CIR_CYCLIC = ("(a) ABCD on a circle, A left, C right, arcs at A and C. (b) A circle through A, B, D, C outside "
+                  "right; dashed AC and BD cross at M; AC meets the circle at C'; BC', DC' drawn; arcs at C' and C.")
+
+
+@figure("s16-cir-cyclic", size=(4.5, 2.2), panels=2, alt=ALT_CIR_CYCLIC)
 def cyclic(p, q):
     Pa, Pb, Pc, Pd = on(195), on(285), on(5), on(120)
     assert abs(ang(Pa, Pb, Pd) + ang(Pc, Pb, Pd) - 180) < 1e-9
@@ -357,7 +397,11 @@ def cyclic(p, q):
     q.caption = "the converse"
 
 
-@figure("s16-cir-tangent-chord", size=(2.65, 2.4))
+ALT_CIR_TANGENT_CHORD = ("Circle about O, A at the bottom, horizontal tangent at A, T to the right. Inscribed ABC, "
+                         "B right, C upper left; OA, OB dashed. Arcs at angle TAB and at C; angle OAB marked z.")
+
+
+@figure("s16-cir-tangent-chord", size=(2.65, 2.4), alt=ALT_CIR_TANGENT_CHORD)
 def tangent_chord(c):
     Pa, Pb, C = on(270), on(20), on(150)
     T = A((1.35, -1.0))
@@ -379,7 +423,12 @@ def tangent_chord(c):
     circle_points(c, [(270, "A"), (20, "B"), (150, "C")])
 
 
-@figure("s16-cir-power", size=(5.3, 2.0), panels=3)
+ALT_CIR_POWER = ("(a) Chords AB and CD cross at P; dashed AC, DB; arcs at A and D. (b) Lines from P outside cut the "
+                 "circle at C, D and A, B; dashed AD and CB cross. (c) PT touches at T; a line from P cuts at A, B; "
+                 "dashed TA, TB.")
+
+
+@figure("s16-cir-power", size=(5.3, 2.0), panels=3, alt=ALT_CIR_POWER)
 def power(a, b, c):
     Pa, Pb, Pc, Pd = on(160), on(-10), on(75), on(250)
     P = intersect_lines(Pa, Pb - Pa, Pc, Pd - Pc)
@@ -430,7 +479,12 @@ def power(a, b, c):
     c.caption = "a tangent and a secant"
 
 
-@figure("s16-cir-all-isosceles", size=(2.65, 2.7))
+ALT_CIR_ALL_ISOSCELES = ("ABC in a circle, A on top; two equal arcs at A; the bisector runs to P on the circle. A "
+                         "dashed vertical through P is perpendicular to BC. PB, PC drawn; E on AB extended past B, "
+                         "F on AC.")
+
+
+@figure("s16-cir-all-isosceles", size=(2.65, 2.7), alt=ALT_CIR_ALL_ISOSCELES)
 def all_isosceles(c):
     Pa, Pb, Pc = on(115), on(205), on(-25)
     assert abs(dist(Pa, Pb) - dist(Pa, Pc)) > 0.1

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.98pt" height="110.94pt" viewBox="0 0 313.98 110.94">
 <!-- figure s2-graph-opening from figs/S2/s2-graph-opening.py, function opening; fig:pic-opening -->
-<metadata id="m3-figure">{"name": "s2-graph-opening", "source": "figs/S2/s2-graph-opening.py", "function": "opening", "labels": ["fig:pic-opening"], "sha256": "76e51cab36d12d4a3216d8b5104bb9b09c80e3e1682dd1cb3901600cc2df2729"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-opening", "source": "figs/S2/s2-graph-opening.py", "function": "opening", "labels": ["fig:pic-opening"], "sha256": "f2eaba66e3109c21bfd865dc9e459e7ab1550269a5ac0f2960ce88c074a5563e", "alt": "21 fruits scattered in a jumble over the board, with no order: 7 apples, 5 bananas, 3 oranges and 6 bunches of grapes."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 0.07 6 L 32 6 L 32 42 L 0.07 42 Z M 0.07 6 "/>

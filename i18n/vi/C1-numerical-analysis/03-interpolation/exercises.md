@@ -90,7 +90,7 @@ $$ f'(x_k) - p_n'(x_k) = \frac{f^{(n + 1)}(\xi)}{(n + 1)!} \, \ell'(x_k) . $$
 :::
 
 ::: exercise exr:itp-clamped-system {level=3}
-1. Chứng minh rằng hệ của spline có ràng buộc đầu mút, với các hàng đầu mút của @sec:itp-splines, là trội đường chéo chặt, nên spline có ràng buộc đầu mút tồn tại và duy nhất.
+1. Chứng minh rằng hệ của spline có ràng buộc đầu mút, với các hàng đầu mút của @sec:itp-splines, là trội đường chéo ngặt, nên spline có ràng buộc đầu mút tồn tại và duy nhất.
 2. Chứng minh rằng spline có ràng buộc đầu mút của một đa thức bậc ba $f$ với $\alpha = f'(a)$ và $\beta = f'(b)$ chính là $f$.
 :::
 

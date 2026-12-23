@@ -1,7 +1,7 @@
 ---
 title: "Các kiểu Π"
 source: content/F7-type-theory/07-dependent-types/02-dept-pi.md
-source_hash: "842a2883"
+source_hash: "1a53a24f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Với các kiểu phụ thuộc, một kiểu có thể chứa biến, nên bên
 
 ::: definition def:dept-pi (Kiểu Π)
 Cho $\Gamma \vdash A : \mathrm{Type}$, và cho $B$ là một kiểu trong ngữ cảnh $\Gamma, x : A$. **Kiểu Π** $\Pi x{:}A.B$ là kiểu của các hàm gửi mỗi $a : A$ tới một hạng thức của $B[x := a]$. Các quy tắc hình thành, đưa vào và khử của nó là
-$$ \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \qquad \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} $$
+$$ \begin{gathered} \dfrac{\Gamma \vdash A : \mathrm{Type} \quad \Gamma, x : A \vdash B : \mathrm{Type}}{\Gamma \vdash \Pi x{:}A.B : \mathrm{Type}}\ \Pi\mathrm{F} \qquad \dfrac{\Gamma, x : A \vdash b : B}{\Gamma \vdash \lambda x{:}A.b : \Pi x{:}A.B}\ \Pi\mathrm{I} \\[8pt] \dfrac{\Gamma \vdash f : \Pi x{:}A.B \quad \Gamma \vdash a : A}{\Gamma \vdash f\,a : B[x := a]}\ \Pi\mathrm{E} \end{gathered} $$
 và quy tắc tính toán của nó là quy tắc β $(\lambda x{:}A.b)\,a \to_\beta b[x := a]$. Biến $x$ bị buộc trong $B$ và trong $b$.
 :::
 

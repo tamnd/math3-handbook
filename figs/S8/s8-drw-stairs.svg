@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.53pt" height="201.44pt" viewBox="0 0 268.53 201.44">
 <!-- figure s8-drw-stairs from figs/S8/s8-drw-graphs.py, function stairs; fig:drw-stairs -->
-<metadata id="m3-figure">{"name": "s8-drw-stairs", "source": "figs/S8/s8-drw-graphs.py", "function": "stairs", "labels": ["fig:drw-stairs"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-stairs", "source": "figs/S8/s8-drw-graphs.py", "function": "stairs", "labels": ["fig:drw-stairs"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "A grid with input 0 to 5 across and output 0 to 16 up. Six dots at (0, 1), (1, 4), (2, 7), (3, 10), (4, 13) and (5, 16) lie on a dashed straight line. A staircase goes from dot to dot: each stair is 1 across and then 3 up, and each rise is labelled 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

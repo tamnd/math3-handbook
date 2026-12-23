@@ -23,7 +23,7 @@ reviewed_by: ""
 | $\mathfrak{sl}_n$ | các ma trận có vết $0$ | @sec:lalg-classical |
 | $\mathfrak{so}(V, \beta)$, $\mathfrak{so}_n$ | đại số Lie trực giao | @sec:lalg-classical |
 | $\mathfrak{sp}(V, \beta)$, $\mathfrak{sp}_{2n}$ | đại số Lie symplectic | @sec:lalg-classical |
-| $\mathfrak{b}_n$, $\mathfrak{n}_n$ | các ma trận tam giác trên và tam giác trên chặt | @sec:lalg-classical |
+| $\mathfrak{b}_n$, $\mathfrak{n}_n$ | các ma trận tam giác trên và tam giác trên ngặt | @sec:lalg-classical |
 | $e$, $h$, $f$ | cơ sở chính tắc của $\mathfrak{sl}_2$, với $[h, e] = 2e$, $[h, f] = -2f$ và $[e, f] = h$ | @sec:lalg-classical |
 | $\hat{\mathbf{v}}$ | ma trận của $\mathfrak{so}_3$ với $\hat{\mathbf{v}} \mathbf{w} = \mathbf{v} \times \mathbf{w}$ | @sec:lalg-classical |
 | $L/I$ | đại số Lie thương | @sec:lalg-ideals |

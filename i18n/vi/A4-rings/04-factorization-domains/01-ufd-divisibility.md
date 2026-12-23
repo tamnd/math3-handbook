@@ -53,7 +53,7 @@ Chứng minh dùng luật giản ước. Trong một vành có ước của khô
 
 ::: example ex:ufd-associates (Phần tử liên kết trong ba vành)
 1. Trong $\mathbb{Z}$ các phần tử khả nghịch là $\pm 1$, nên các phần tử liên kết của $n$ là $n$ và $-n$. Mỗi lớp khác không có đúng một phần tử dương.
-2. Trong $F[x]$ trên một trường $F$, các phần tử khả nghịch là các hằng số khác không (A2, Chương 5). Vậy các phần tử liên kết của $f$ là các tích $cf$ với $c \neq 0$. Mỗi lớp khác không có đúng một phần tử đơn khởi.
+2. Trong $F[x]$ trên một trường $F$, các phần tử khả nghịch là các hằng số khác không (A2, Chương 5). Vậy các phần tử liên kết của $f$ là các tích $cf$ với $c \neq 0$. Mỗi lớp khác không có đúng một phần tử monic.
 3. Trong $\mathbb{Z}[i]$ các phần tử khả nghịch là $1$, $i$, $-1$ và $-i$ (@prop:idom-units-norm). Vậy $z$ có bốn phần tử liên kết $z$, $iz$, $-z$ và $-iz$. Phép nhân với $i$ quay mặt phẳng một phần tư vòng, nên bốn phần tử liên kết tạo thành một hình vuông quanh $0$ (@fig:ufd-associates). Đúng một trong số chúng nằm trong góc phần tư $\operatorname{Re} z > 0$, $\operatorname{Im} z \geq 0$.
 :::
 
@@ -61,7 +61,7 @@ Chứng minh dùng luật giản ước. Trong một vành có ước của khô
 Bốn phần tử liên kết của $3 + 2i$ trong $\mathbb{Z}[i]$: $3 + 2i$, $i(3 + 2i) = -2 + 3i$, $-3 - 2i$ và $2 - 3i$. Chúng là các đỉnh của một hình vuông tâm $0$. Góc phần tư được tô đậm chứa đúng một phần tử liên kết của mỗi số nguyên Gauss khác không.
 :::
 
-Trong mỗi vành này, ta chọn một dạng chuẩn cho mỗi lớp các phần tử liên kết: số nguyên dương, đa thức đơn khởi, số nguyên Gauss trong góc phần tư được tô đậm. Khi đó một phát biểu như “phân tích là duy nhất sai khác các phần tử liên kết” trở thành “phân tích thành các dạng chuẩn là duy nhất, sai khác một phần tử khả nghịch đứng trước”.
+Trong mỗi vành này, ta chọn một dạng chuẩn cho mỗi lớp các phần tử liên kết: số nguyên dương, đa thức monic, số nguyên Gauss trong góc phần tư được tô đậm. Khi đó một phát biểu như “phân tích là duy nhất sai khác các phần tử liên kết” trở thành “phân tích thành các dạng chuẩn là duy nhất, sai khác một phần tử khả nghịch đứng trước”.
 
 ## Ước chung lớn nhất
 
@@ -90,6 +90,6 @@ Các mục sau chỉ ra rằng ước chung lớn nhất tồn tại trong các 
 ::: check chk:ufd-divisibility
 1. Liệt kê các phần tử liên kết của $2 - i$ trong $\mathbb{Z}[i]$, và tìm phần tử nằm trong góc phần tư $\operatorname{Re} z > 0$, $\operatorname{Im} z \geq 0$.
 2. $1 + i$ có chia hết $3 + 5i$ trong $\mathbb{Z}[i]$ không? $2 + i$ có chia hết nó không?
-3. Trong $\mathbb{Q}[x]$, những phần tử nào liên kết với $2x^2 - 4$? Phần tử nào là đơn khởi?
+3. Trong $\mathbb{Q}[x]$, những phần tử nào liên kết với $2x^2 - 4$? Phần tử nào là monic?
 4. Chứng minh rằng $(1 + i) = (1 - i)$ như các iđêan của $\mathbb{Z}[i]$.
 :::

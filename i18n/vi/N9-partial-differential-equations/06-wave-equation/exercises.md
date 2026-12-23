@@ -61,7 +61,7 @@ Trong $\mathbb{R}^3$ với tốc độ $c$, cho $g$ và $h$ bằng $0$ bên ngo�
 Chứng minh @prop:pwv-decay.
 
 1. Gọi $S$ là phần của $\partial B(x, t)$ nằm trong $B(0, a)$. Chứng minh rằng diện tích của nó không quá $4\pi a^2$. Xem $S$ như một chỏm cầu với góc $\theta_0$ tại $x$, và xét riêng các trường hợp $\theta_0 \le \frac\pi2$ và $\theta_0 > \frac\pi2$.
-2. Suy ra chặn khi $t \ge a$ và khi $t < a$.
+2. Suy ra cận khi $t \ge a$ và khi $t < a$.
 3. Chứng minh khẳng định cuối bằng @eq:pwv-radial.
 :::
 

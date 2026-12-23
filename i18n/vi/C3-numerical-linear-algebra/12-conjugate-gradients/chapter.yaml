@@ -1,4 +1,4 @@
-title: Phương pháp gradient liên hợp và chặn Chebyshev
+title: Phương pháp gradient liên hợp và cận Chebyshev
 budget: 28
 concepts: [energy-norm, conjugate-directions, cgnr, lsqr]
 figures: [c3-cgm-opening, c3-cgm-conjugate, c3-cgm-chebyshev-scaled, c3-cgm-equioscillation, c3-cgm-rate, c3-cgm-outliers, c3-cgm-superlinear, c3-cgm-finite, c3-cgm-greenbaum, c3-cgm-estimate, c3-cgm-lsqr]

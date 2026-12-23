@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.19pt" height="98.66pt" viewBox="0 0 365.19 98.66">
 <!-- figure s8-pzr-hands from figs/S8/s8-pzr-rules.py, function hands; fig:pzr-hands -->
-<metadata id="m3-figure">{"name": "s8-pzr-hands", "source": "figs/S8/s8-pzr-rules.py", "function": "hands", "labels": ["fig:pzr-hands"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-hands", "source": "figs/S8/s8-pzr-rules.py", "function": "hands", "labels": ["fig:pzr-hands"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Bốn ô hình, mỗi người là một chấm tròn, và mỗi cặp người được nối bằng một đoạn thẳng. (a) 2 người, 1 đoạn. (b) 3 người thành hình tam giác, 3 đoạn. (c) 4 người thành hình thoi, 6 đoạn kể cả hai đường chéo. (d) 5 người thành hình ngũ giác, 10 đoạn tạo thành ngôi sao bên trong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,7 +72,7 @@
 <path clip-rule="nonzero" d="M 331 20 L 364.16 20 L 364.16 82 L 331 82 Z M 331 20 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 341 18 L 364.16 18 L 364.16 48 L 341 48 Z M 341 18 "/>
+<path clip-rule="nonzero" d="M 341 19 L 364.16 19 L 364.16 48 L 341 48 Z M 341 19 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 42.29 -5.89 L 42.29 -70.07 " transform="matrix(0.997, 0, 0, -0.997, -12.569, 2.283)"/>

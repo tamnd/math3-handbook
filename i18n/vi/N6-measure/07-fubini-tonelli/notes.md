@@ -14,7 +14,7 @@ Guido Fubini mở rộng điều này năm 1907 cho mọi hàm khả tích, tron
 
 Wacław Sierpiński dựng tập của @sec:fub-counterexamples năm 1920 [@sierpinski1920]. Dưới giả thuyết continuum, nó chỉ ra rằng các lát cắt đo được và các tích phân lặp hữu hạn không làm cho một tập đo được trong mặt phẳng. Không có giả thuyết continuum, các tiên đề thông thường của lý thuyết tập hợp không quyết định được một tập như vậy có tồn tại hay không.
 
-Émile Borel chứng minh năm 1909 rằng hầu hết mọi số đều chuẩn tắc [@borel1909], và nhờ đó mở đầu việc nghiên cứu các dãy vô hạn phép thử độc lập. Các chữ số của @thm:fub-binary-digits cho một mô hình của các phép thử như vậy trên $[0, 1)$ với độ đo Lebesgue. Cuốn sách năm 1933 của Kolmogorov [@kolmogorov1933] dựng các xác suất trên không gian các dãy vô hạn từ các phân phối hữu hạn chiều của chúng. Nasrollah Etemadi đưa ra chứng minh ngắn của @thm:fub-strong-law năm 1981 [@etemadi1981]. Nó chỉ cần tính độc lập đôi một, và Mathlib theo chứng minh này.
+Émile Borel chứng minh năm 1909 rằng hầu hết mọi số đều chuẩn tắc [@borel1909], và nhờ đó mở đầu việc nghiên cứu các dãy vô hạn phép thử độc lập. Các chữ số của @thm:fub-binary-digits cho một mô hình của các phép thử như vậy trên $[0, 1)$ với độ đo Lebesgue. Cuốn sách năm 1933 của Kolmogorov [@kolmogorov1933] dựng các xác suất trên không gian các dãy vô hạn từ các phân phối hữu hạn chiều của chúng. Nasrollah Etemadi đưa ra chứng minh ngắn của @thm:fub-strong-law năm 1981 [@etemadi1981]. Nó chỉ cần tính độc lập từng đôi, và Mathlib theo chứng minh này.
 
 ## Đi tiếp từ đây
 

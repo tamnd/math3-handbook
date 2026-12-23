@@ -61,7 +61,7 @@ $$ \mu\{|f| \ge t\} \le \frac1t \int |f| \, d\mu . $$
 Hàm đơn giản $t \mathbf{1}_{\{|f| \ge t\}}$ không vượt quá $|f|$, nên tích phân $t \, \mu\{|f| \ge t\}$ của nó không vượt quá $\int |f| \, d\mu$.
 :::
 
-Đây là **bất đẳng thức Markov cho độ đo**. Trường hợp một xác suất là bất đẳng thức của P1, và N3 đã dùng cùng chặn này cho các hàm bậc thang (@eq:leb-chebyshev).
+Đây là **bất đẳng thức Markov cho độ đo**. Trường hợp một xác suất là bất đẳng thức của P1, và N3 đã dùng cùng cận này cho các hàm bậc thang (@eq:leb-chebyshev).
 
 ::: proposition prop:lint-finite-ae (Hàm khả tích hữu hạn hầu khắp nơi)
 Nếu $f$ khả tích thì $\mu\{|f| = \infty\} = 0$.
@@ -89,5 +89,5 @@ Vậy ta có thể thay đổi một hàm khả tích trên một tập không, 
 ::: check chk:lint-integrable
 1. Tìm $f^+$ và $f^-$ cho $f(x) = x^3 - x$ trên $[-2, 2]$.
 2. Hàm $f(x) = 1/x$ có khả tích trên $[1, \infty)$ với độ đo Lebesgue không? Còn $1/x^2$ thì sao?
-3. Cho $\int |f| \, dm = 5$. Hãy cho một chặn trên của $m\{|f| \ge 10\}$.
+3. Cho $\int |f| \, dm = 5$. Hãy cho một cận trên của $m\{|f| \ge 10\}$.
 :::

@@ -2,3 +2,5 @@
 (a)~the system: (a)~hệ ban đầu
 (b)~column 1 cleared: (b)~đã khử cột 1
 (c)~echelon form: (c)~dạng bậc thang
+alt:
+  a1-elimination-steps: 'Ba hình hộp có các trục nhỏ, mỗi hộp có ba mặt phẳng đi qua một chấm, một mặt tô màu và hai mặt xám. (a) Các mặt phẳng nghiêng theo những hướng khác nhau. (b) đã khử cột 1: hai mặt xám chạy dọc phương x, một mặt gần như dựng đứng, một mặt gần như nằm ngang. (c) dạng bậc thang: mặt dựng đứng đã chuyển thành nằm ngang.'

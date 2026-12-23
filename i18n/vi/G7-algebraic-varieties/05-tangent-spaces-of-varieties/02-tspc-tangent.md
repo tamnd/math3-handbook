@@ -59,7 +59,7 @@ Cho $X \subseteq \mathbb{A}^n$ là một đa tạp afin, $p \in X$, và cho $\ma
 
 *Phần 1, toàn ánh.* Hàm $x_i - p_i$ biến thành tọa độ thứ $i$ của $k^n$, thu hẹp trên $T_pX$. Mỗi dạng tuyến tính trên không gian con $T_pX$ là một tổ hợp của các dạng này.
 
-*Phần 1, đơn ánh.* Cho $g/h$ biến thành $0$. Khi đó $d_pg$ triệt tiêu trên $T_pX$. Một dạng tuyến tính triệt tiêu trên các không điểm chung của $W$ thì nằm trong $W$ (A2, @prop:dual-annihilator-match). Vậy $d_pg = d_pf$ với một $f \in I(X)$ nào đó. Đa thức $g - f$ không có số hạng hằng và không có số hạng tuyến tính tại $p$. Vậy nó là một tổng các tích của hai đa thức triệt tiêu tại $p$. Vì $f = 0$ trong $\mathcal{O}_{X,p}$, ta được $g/h \in \mathfrak{m}_p^2$.
+*Phần 1, đơn ánh.* Cho $g/h$ biến thành $0$. Khi đó $d_pg$ triệt tiêu trên $T_pX$. Một dạng tuyến tính triệt tiêu trên các không điểm chung của $W$ thì nằm trong $W$ (A2, @prop:dual-annihilator-match). Vậy $d_pg = d_pf$ với một $f \in I(X)$ nào đó. Đa thức $g - f$ không có hạng tử tự do và không có số hạng tuyến tính tại $p$. Vậy nó là một tổng các tích của hai đa thức triệt tiêu tại $p$. Vì $f = 0$ trong $\mathcal{O}_{X,p}$, ta được $g/h \in \mathfrak{m}_p^2$.
 
 *Phần 2.* Công thức của $D_v$ là quy tắc thương. Một cách viết khác là $D_v(\varphi) = \ell_v(\varphi - \varphi(p))$ với $\varphi \in \mathcal{O}_{X,p}$, trong đó $\ell_v$ là giá trị của dạng tuyến tính ở phần 1 tại $v$. Vậy $D_v$ được xác định đúng đắn và tuyến tính. Viết $\varphi = \varphi(p) + \alpha$ và $\psi = \psi(p) + \beta$ với $\alpha, \beta \in \mathfrak{m}_p$. Khi đó $\varphi\psi - \varphi(p)\psi(p) = \varphi(p)\beta + \psi(p)\alpha + \alpha\beta$, và $\ell_v(\alpha\beta) = 0$. Đó là quy tắc của một phép đạo hàm.
 

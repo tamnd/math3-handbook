@@ -3,3 +3,5 @@
 'Lan': 'Lan'
 'Ben': 'Ben'
 'Kim': 'Kim'
+alt:
+  s3-bgr-books: Một biểu đồ cột có tiêu đề Sách chúng mình đã đọc, các cột của Lan, Ben và Kim từ trái sang phải. Thang chia bên trái từ 0 đến 14, bước 2, mỗi vạch có một đường kẻ ngang. Cột của Lan cao tới 12, cột của Kim tới 10, còn cột của Ben dừng ở giữa đường 6 và đường 8.

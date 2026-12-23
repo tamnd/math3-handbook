@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.38pt" height="202.63pt" viewBox="0 0 208.38 202.63">
 <!-- figure s8-chc-race from figs/S8/s8-chc-dice.py, function race; fig:chc-race -->
-<metadata id="m3-figure">{"name": "s8-chc-race", "source": "figs/S8/s8-chc-dice.py", "function": "race", "labels": ["fig:chc-race"], "sha256": "cf462268d99c40a31439447dd391b6ed57288c10c4a37ca057b0fc08b95983a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-chc-race", "source": "figs/S8/s8-chc-dice.py", "function": "race", "labels": ["fig:chc-race"], "sha256": "f74bc3383064fd47570f982f1068802a743d6b5ec1e7dcf75978919f577b126d", "alt": "A race grid with 11 rows for the sums 2 to 12, 5 columns, and a red finish line on the right. A counter marks each horse: 3, 4, 10 and 11 in column 1, 5 and 9 in column 2, 6 and 8 in column 3, and 7 in column 4. Rows 2 and 12 have no counter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

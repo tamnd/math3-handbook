@@ -120,7 +120,7 @@ Một ô vượt qua phép thử với $n_{\max}$ bước có thể không vư�
 :::
 
 ::: solution exr:jul-two-methods-compute
-Thời gian thoát chạm tới mọi ô biên của lưới, vì nó kiểm tra mọi ô, nhưng nó không phân biệt được một ô gần $J_c$ với một ô chứa một điểm của tập đó. Phép lặp ngược đặt mọi điểm nằm đúng trên $J_c$ sai khác sai số làm tròn, nhưng tỉ lệ ô biên mà nó chạm tới tăng chậm theo số điểm, như chương trình của @fig:jul-inverse kiểm tra. Với cả $c = -1$ lẫn con thỏ, nó chạm tới sau cùng những chỗ hẹp nơi các phần của $K_c$ gặp nhau: điểm bất động $\alpha$ nơi hai hoặc ba phần tiếp xúc, và các tạo ảnh của nó. Với $c = -1$, điểm này là $\alpha = (1 - \sqrt5)/2$.
+Thời gian thoát chạm tới mọi ô biên của lưới, vì nó kiểm tra mọi ô, nhưng nó không phân biệt được một ô gần $J_c$ với một ô chứa một điểm của tập đó. Phép lặp ngược đặt mọi điểm nằm đúng trên $J_c$ sai khác sai số làm tròn, nhưng tỉ lệ ô biên mà nó chạm tới tăng chậm theo số điểm, như chương trình của @fig:jul-inverse kiểm tra. Với cả $c = -1$ lẫn con thỏ, nó chạm tới sau cùng những chỗ hẹp nơi các phần của $K_c$ gặp nhau: điểm bất động $\alpha$ nơi hai hoặc ba phần tiếp xúc, và các nghịch ảnh của nó. Với $c = -1$, điểm này là $\alpha = (1 - \sqrt5)/2$.
 :::
 
 ::: solution exr:jul-lean

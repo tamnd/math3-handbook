@@ -11,7 +11,11 @@ TOP = [(i, j) for i in range(2) for j in range(5)]
 FOOT = [(i, j) for i in range(2, 4) for j in range(2)]
 
 
-@figure("s3-mile-area", size=(FULL, 1.6))
+ALT = ("A shape made of equal squares: 2 rows of 5 squares on top, and under them 2 rows of 2 squares, lined up at "
+       "the left, so the shape looks like an L upside down.")
+
+
+@figure("s3-mile-area", size=(FULL, 1.6), alt=ALT)
 def area(c):
     kid(c)
     check("squares", cells(c, TOP + FOOT, u=0.4), 14)

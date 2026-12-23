@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $X$ là một không gian định chuẩn. Với $f \in X^*$, $f \ne 0$, và một số thực $c$, tập $H = \{ x : f(x) = c \}$ là một siêu phẳng đóng. Nó cắt $X$ thành hai nửa không gian $f \le c$ và $f \ge c$. Siêu phẳng tách hai tập $A$ và $B$ nếu $f \le c$ trên $A$ và $f \ge c$ trên $B$. Nó tách chặt hai tập đó nếu $\sup_A f < c < \inf_B f$. Mục này chứng minh rằng các tập lồi rời nhau có thể được tách, dưới một điều kiện mở hoặc một điều kiện compact. Công cụ là phiếm hàm Minkowski.
+Cho $X$ là một không gian định chuẩn. Với $f \in X^*$, $f \ne 0$, và một số thực $c$, tập $H = \{ x : f(x) = c \}$ là một siêu phẳng đóng. Nó cắt $X$ thành hai nửa không gian $f \le c$ và $f \ge c$. Siêu phẳng tách hai tập $A$ và $B$ nếu $f \le c$ trên $A$ và $f \ge c$ trên $B$. Nó tách ngặt hai tập đó nếu $\sup_A f < c < \inf_B f$. Mục này chứng minh rằng các tập lồi rời nhau có thể được tách, dưới một điều kiện mở hoặc một điều kiện compact. Công cụ là phiếm hàm Minkowski.
 
 ## Một điểm và một tập lồi mở
 
@@ -39,11 +39,11 @@ $$ f(a) < c \le f(b) \qquad \text{với mọi } a \in A , \ b \in B . $$
 Một đĩa mở $A$, vẽ với biên nét đứt, và một tam giác đóng $B$. Đường thẳng $f = c$ với $f(x, y) = x + 0.3 y$ và $c = 0.25$ tách chúng: $f < c$ trên $A$ và $f > c$ trên $B$.
 :::
 
-Định lý không cần tính compact, và hai tập có thể có khoảng cách $0$. Chẳng hạn, nửa mặt phẳng mở $y < 0$ và nửa mặt phẳng đóng $y \ge 0$ được tách bởi $f(x, y) = y$ và $c = 0$, nhưng không tách chặt.
+Định lý không cần tính compact, và hai tập có thể có khoảng cách $0$. Chẳng hạn, nửa mặt phẳng mở $y < 0$ và nửa mặt phẳng đóng $y \ge 0$ được tách bởi $f(x, y) = y$ và $c = 0$, nhưng không tách ngặt.
 
-## Tách chặt
+## Tách ngặt
 
-::: theorem thm:hahn-separation-strict (Tách chặt)
+::: theorem thm:hahn-separation-strict (Tách ngặt)
 Cho $A$ và $B$ là hai tập con lồi khác rỗng rời nhau của một không gian định chuẩn $X$, cho $A$ đóng, và cho $B$ compact. Khi đó có một $f \in X^*$ với $\sup_A f < \inf_B f$.
 :::
 
@@ -53,13 +53,13 @@ Hàm $d(x) = \operatorname{dist}(x, A)$ có $|d(x) - d(y)| \le \lVert x - y \rVe
 Đặt $U = A + B(0, \delta)$ là tập các điểm $a + u$ với $a \in A$ và $\lVert u \rVert < \delta$. Tập này mở, vì là hợp của các hình cầu mở. Nó lồi, vì là tổng của hai tập lồi. Nó rời $B$, vì mỗi điểm của $U$ có khoảng cách $< \delta$ tới $A$. Theo @thm:hahn-separation-open, có $f \in X^*$ và $c$ với $f(a) + f(u) < c \le f(b)$ với mọi $a \in A$, $\lVert u \rVert < \delta$ và $b \in B$. Như trong chứng minh đó, $f \ne 0$. Cận trên đúng của $f(u)$ trên $\lVert u \rVert < \delta$ là $\delta \lVert f \rVert$. Vậy $\sup_A f \le c - \delta \lVert f \rVert < c \le \inf_B f$.
 :::
 
-Cả hai điều kiện của định lý đều quan trọng. @fig:hahn-strict cho thấy một trường hợp mà chúng thỏa, và một trường hợp hai tập đóng mà không đường thẳng nào tách chặt được.
+Cả hai điều kiện của định lý đều quan trọng. @fig:hahn-strict cho thấy một trường hợp mà chúng thỏa, và một trường hợp hai tập đóng mà không đường thẳng nào tách ngặt được.
 
 ::: figure fig:hahn-strict {fig=n7-hahn-strict width=0.95}
 Bên trái: tập lồi đóng $y \ge \frac12 (x + 0.4)^2 + 0.8$ và một đĩa compact. Một dải có độ rộng dương nằm giữa chúng, đi qua hai điểm gần nhau nhất. Bên phải: các tập lồi đóng $x y \ge 1$ với $x > 0$, và $y \le 0$. Chúng rời nhau, nhưng khoảng cách giữa chúng là $0$, và chỉ có đường thẳng $y = 0$ tách chúng.
 :::
 
-Trong hình bên phải của @fig:hahn-strict, cho $f(x, y) = \alpha x + \beta y$ bị chặn trên trên nửa mặt phẳng $y \le 0$. Khi đó $\alpha = 0$ và $\beta \ge 0$. Vậy $\sup f = 0$ trên nửa mặt phẳng, và $\inf f = 0$ trên tập kia, dọc theo các điểm $(x, 1/x)$ khi $x \to \infty$. Do đó không phiếm hàm nào tách chặt hai tập này.
+Trong hình bên phải của @fig:hahn-strict, cho $f(x, y) = \alpha x + \beta y$ bị chặn trên trên nửa mặt phẳng $y \le 0$. Khi đó $\alpha = 0$ và $\beta \ge 0$. Vậy $\sup f = 0$ trên nửa mặt phẳng, và $\inf f = 0$ trên tập kia, dọc theo các điểm $(x, 1/x)$ khi $x \to \infty$. Do đó không phiếm hàm nào tách ngặt hai tập này.
 
 ::: corollary cor:hahn-closed-convex (Tập lồi đóng)
 Cho $A$ là một tập con lồi đóng khác rỗng của một không gian định chuẩn $X$, và cho $x_0 \in X$ với $x_0 \notin A$. Khi đó có một $f \in X^*$ với $\sup_A f < f(x_0)$. Vậy $A$ là giao của các nửa không gian đóng $\{ f \le c \}$ chứa nó.
@@ -135,6 +135,6 @@ Phép kiểm tra ở bước 4 dùng một dung sai tương đối $10^{-12}$, v
 
 ::: check chk:hahn-separation
 1. Tìm mọi $c$ để đường thẳng $2 x + y = c$ tách đĩa đơn vị mở khỏi điểm $(2, 1)$.
-2. Chứng minh rằng hai tập con lồi đóng khác rỗng rời nhau của $\mathbb{R}$ luôn tách chặt được. Vì sao điều này sai trong $\mathbb{R}^2$?
+2. Chứng minh rằng hai tập con lồi đóng khác rỗng rời nhau của $\mathbb{R}$ luôn tách ngặt được. Vì sao điều này sai trong $\mathbb{R}^2$?
 3. Trong chứng minh của @thm:hahn-separation-strict, ta dùng tính compact của $B$ ở đâu?
 :::

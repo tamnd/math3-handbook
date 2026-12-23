@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.14pt" height="137.13pt" viewBox="0 0 366.14 137.13">
 <!-- figure s16-cir-inscribed from figs/S16/s16-cir-figs.py, function inscribed; fig:cir-inscribed -->
-<metadata id="m3-figure">{"name": "s16-cir-inscribed", "source": "figs/S16/s16-cir-figs.py", "function": "inscribed", "labels": ["fig:cir-inscribed"], "sha256": "cda10c46342c2fd641db6dade8e534d85f8aa735dbe76e4c21f063958d5f7410"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cir-inscribed", "source": "figs/S16/s16-cir-figs.py", "function": "inscribed", "labels": ["fig:cir-inscribed"], "sha256": "daa010fb641088867b0abba7d405004cc6e8e43eb875195849efc1960ae77b29", "alt": "(a) O trên CB; CA, OA được vẽ; góc tại A và C ghi x, góc AOB ghi 2x. (b) AB và các bán kính OA, OB, OC; góc ở đáy của OAB, OAC, OBC ghi z, y, x. (c) Bán kính OA, OB và đường kính nét đứt CD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

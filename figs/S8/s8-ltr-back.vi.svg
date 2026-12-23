@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="65.83pt" viewBox="0 0 377.47 65.83">
 <!-- figure s8-ltr-back from figs/S8/s8-ltr-letter.py, function back; fig:ltr-back -->
-<metadata id="m3-figure">{"name": "s8-ltr-back", "source": "figs/S8/s8-ltr-letter.py", "function": "back", "labels": ["fig:ltr-back"], "sha256": "f0c461aa5b92472e77f012f4bff959fdc86d018a33caae04d9626308babeb916"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-back", "source": "figs/S8/s8-ltr-letter.py", "function": "back", "labels": ["fig:ltr-back"], "sha256": "798c5c870a099ecf10609b5e4804e2d8184612faf7528a8f0057050b9be5255e", "alt": "Một tia số có ghi 0, 4, 7, 10, 13 và 16. Các chấm ở 7, 10, 13 và 16 được nối bằng các bước nhảy +3 phía trên tia số. Một bước nhảy màu xám trừ 3 phía dưới tia số lùi từ 7 về một vòng tròn ở 4, ghi bước 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -54,7 +54,7 @@
 <path clip-rule="nonzero" d="M 364 24 L 376.72 24 L 376.72 41 L 364 41 Z M 364 24 "/>
 </clipPath>
 <clipPath id="clip-2">
-<path clip-rule="nonzero" d="M 92 20 L 174 20 L 174 65.66 L 92 65.66 Z M 92 20 "/>
+<path clip-rule="nonzero" d="M 92 20 L 173 20 L 173 65.66 L 92 65.66 Z M 92 20 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 6.89 -35.8 L 374.72 -35.8 " transform="matrix(0.997, 0, 0, -0.997, -1.84, -2.853)"/>

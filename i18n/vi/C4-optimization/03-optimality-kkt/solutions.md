@@ -13,7 +13,7 @@ Cực tiểu hóa $-xy$ với ràng buộc $x + y - 4 \le 0$, $-x \le 0$ và $-y
 :::
 
 ::: answer chk:kkt-unconstrained
-Gradient $(3x^2 - 3, \ 2y)$ bằng không tại $(1, 0)$ và $(-1, 0)$. Ma trận Hesse là ma trận đường chéo với các phần tử $6x$ và $2$. Tại $(1, 0)$ các trị riêng $6$ và $2$ đều dương, nên đây là một điểm cực tiểu địa phương chặt. Tại $(-1, 0)$ chúng là $-6$ và $2$, nên đây là một điểm yên ngựa. Điểm cực tiểu địa phương không phải là toàn cục, vì $f(x, 0) \to -\infty$ khi $x \to -\infty$.
+Gradient $(3x^2 - 3, \ 2y)$ bằng không tại $(1, 0)$ và $(-1, 0)$. Ma trận Hesse là ma trận đường chéo với các phần tử $6x$ và $2$. Tại $(1, 0)$ các trị riêng $6$ và $2$ đều dương, nên đây là một điểm cực tiểu địa phương ngặt. Tại $(-1, 0)$ chúng là $-6$ và $2$, nên đây là một điểm yên ngựa. Điểm cực tiểu địa phương không phải là toàn cục, vì $f(x, 0) \to -\infty$ khi $x \to -\infty$.
 :::
 
 ::: answer chk:kkt-convex-set
@@ -25,7 +25,7 @@ Ràng buộc là $g = 2 - x - y \le 0$. Điều kiện dừng là $(2x, 2y) + \l
 :::
 
 ::: answer chk:kkt-second-order
-Điều kiện dừng tại $(0, 0)$ là $(0, 2) + \nu (0, -c) = 0$, nên $\nu^* = 2/c$. Ma trận Hesse của hàm Lagrange là ma trận đường chéo với các phần tử $-2 + 2\nu^* = -2 + 4/c$ và $2$. Không gian tiếp tuyến của ràng buộc được sinh bởi $(1, 0)$, nên ma trận Hesse rút gọn là $-2 + 4/c$. Nó dương khi $c < 2$, và khi đó gốc tọa độ là một điểm cực tiểu địa phương chặt. Trên ràng buộc $y = x^2/c$, nên $f = x^4/c^2 + (2/c - 1) x^2$. Với $c = 2$ hàm này là $x^4/4$, nên gốc tọa độ vẫn là một điểm cực tiểu chặt, dù phép thử không cho kết luận. Với $c > 2$ nó không phải là một điểm cực tiểu.
+Điều kiện dừng tại $(0, 0)$ là $(0, 2) + \nu (0, -c) = 0$, nên $\nu^* = 2/c$. Ma trận Hesse của hàm Lagrange là ma trận đường chéo với các phần tử $-2 + 2\nu^* = -2 + 4/c$ và $2$. Không gian tiếp tuyến của ràng buộc được sinh bởi $(1, 0)$, nên ma trận Hesse rút gọn là $-2 + 4/c$. Nó dương khi $c < 2$, và khi đó gốc tọa độ là một điểm cực tiểu địa phương ngặt. Trên ràng buộc $y = x^2/c$, nên $f = x^4/c^2 + (2/c - 1) x^2$. Với $c = 2$ hàm này là $x^4/4$, nên gốc tọa độ vẫn là một điểm cực tiểu ngặt, dù phép thử không cho kết luận. Với $c > 2$ nó không phải là một điểm cực tiểu.
 :::
 
 ::: answer chk:kkt-convex
@@ -47,7 +47,7 @@ Viết $g_1 = x^2 + y^2 - 1$ và $g_2 = -y$. Tại $(1, 0)$ cả hai đều tíc
 :::
 
 ::: solution exr:kkt-saddle-line
-Có. Trên đường thẳng $y = 0$, $f = x^2 \ge 0$, nên $(0, 0)$ thậm chí là một điểm cực tiểu toàn cục chặt. Ma trận Hesse của $f$ là ma trận đường chéo với các phần tử $2$ và $-2$, là ma trận không xác định. Nhưng $\nabla f(0, 0) = 0$ cho $\nu^* = 0$, nên $H$ là ma trận Hesse của $f$, và nón tới hạn là đường thẳng $d_2 = 0$. Trên đó $d^{\mathsf T} H d = 2 d_1^2 > 0$ với $d \ne 0$, và phần 2 của @thm:kkt-second-order áp dụng được.
+Có. Trên đường thẳng $y = 0$, $f = x^2 \ge 0$, nên $(0, 0)$ thậm chí là một điểm cực tiểu toàn cục ngặt. Ma trận Hesse của $f$ là ma trận đường chéo với các phần tử $2$ và $-2$, là ma trận không xác định. Nhưng $\nabla f(0, 0) = 0$ cho $\nu^* = 0$, nên $H$ là ma trận Hesse của $f$, và nón tới hạn là đường thẳng $d_2 = 0$. Trên đó $d^{\mathsf T} H d = 2 d_1^2 > 0$ với $d \ne 0$, và phần 2 của @thm:kkt-second-order áp dụng được.
 :::
 
 ::: solution exr:kkt-triangle

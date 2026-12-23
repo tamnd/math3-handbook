@@ -1,7 +1,7 @@
 ---
 title: Tính đường trắc địa bằng máy
 source: content/G3-curves-and-surfaces/08-geodesics/08-geo-numeric.md
-source_hash: "3cf8e163"
+source_hash: "2f36c01f"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Các phép kiểm thử so chương trình với những đáp án ta đã biế
 Hàm `Shoot` của chương trình thực hiện các bước này. Phép kiểm thử bắn trên mặt xuyến với $A = 2$ và $R = 0.8$ từ $\mathbf{p} = \mathbf{x}(0, 0.3)$ đến $\mathbf{q} = \mathbf{x}(1.5, 2.0)$, với $400$ bước và $\delta = 10^{-6}$. Giá trị đoán $\mathbf{w} = (1.5, 1.7)$ là kém, và bước Newton đầu tiên vượt quá xa tới $(0.0147, 14.32)$, nhưng sau bảy bước nó dừng tại $\mathbf{w} = (0.687829470, 3.442596155)$, và đường trắc địa lệch khỏi $\mathbf{q}$ một khoảng $6.7 \times 10^{-15}$ trong bản đồ. Độ dài của nó là tốc độ $\sqrt{E u_0'^2 + G v_0'^2} = 3.346648$. @fig:geo-shooting cho thấy các lần thử và độ lệch. Trong các bước cuối, số chữ số đúng tăng khoảng gấp đôi sau mỗi bước, như phương pháp Newton hứa hẹn gần một nghiệm đơn.
 
 ::: figure fig:geo-shooting {fig=g3-geo-shooting width=1.0}
-Phương pháp bắn trên mặt xuyến với $A = 2$ và $R = 0.8$ từ $\mathbf{p} = \mathbf{x}(0, 0.3)$ đến $\mathbf{q} = \mathbf{x}(1.5, 2.0)$. Trái: các đường trắc địa trên $[0, 1]$ với các vận tốc ban đầu mà phương pháp Newton thử, từ giá trị đoán $\mathbf{w} = \mathbf{q} - \mathbf{p}$ trong bản đồ. Đường cuối cùng trúng $\mathbf{q}$. Phải: độ lệch trong bản đồ trên thang lũy thừa của $10$, theo bước của phương pháp Newton. Máy tính đã kiểm tra rằng phương pháp kết thúc tại giá trị của chương trình Go với sai số $10^{-8}$, với độ lệch dưới $10^{-12}$.
+Phương pháp bắn trên mặt xuyến với $A = 2$ và $R = 0.8$ từ $\mathbf{p} = \mathbf{x}(0, 0.3)$ đến $\mathbf{q} = \mathbf{x}(1.5, 2.0)$. (a) Các đường trắc địa trên $[0, 1]$ với các vận tốc ban đầu mà phương pháp Newton thử, từ giá trị đoán $\mathbf{w} = \mathbf{q} - \mathbf{p}$ trong bản đồ. Đường cuối cùng trúng $\mathbf{q}$. (b) Độ lệch trong bản đồ trên thang lũy thừa của $10$, theo bước của phương pháp Newton. Máy tính đã kiểm tra rằng phương pháp kết thúc tại giá trị của chương trình Go với sai số $10^{-8}$, với độ lệch dưới $10^{-12}$.
 :::
 
 Phương pháp bắn tìm ra một đường trắc địa, không phải đường ngắn nhất. Các điểm của mặt xuyến được nối bởi vô số đường trắc địa, quấn quanh ống hoặc quanh trục theo những cách khác nhau, và giá trị đoán quyết định phương pháp Newton tìm ra đường nào. Nếu giá trị đoán kém, phương pháp có thể không hội tụ chút nào (@exr:geo-shooting-compute).

@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:eccr-attacks
 1. Với $m = 2^{80}$, nó lưu khoảng $2^{80}$ điểm và thực hiện đến khoảng $2^{81}$ phép toán nhóm.
-2. Nó giải 10 logarit trong một nhóm cấp 2, mỗi logarit cho một chữ số của $k$ modulo $2^{10}$, và một logarit trong một nhóm cấp $q$.
+2. Nó giải 10 lôgarit trong một nhóm cấp 2, mỗi lôgarit cho một chữ số của $k$ modulo $2^{10}$, và một lôgarit trong một nhóm cấp $q$.
 3. Đồng dư thức $6k \equiv 72 \pmod{105}$ chỉ xác định $k$ modulo 35, vì $\gcd(6, 105) = 3$. Kiểm tra ba ứng viên sẽ chọn ra giá trị đúng.
 :::
 
@@ -121,7 +121,7 @@ Trước lượt đầu, $(R_0, R_1) = (O, P) = (m_LP, (m_L + 1)P)$. Giả sử 
 ::: solution exr:eccr-pohlig-proof
 $G$ có cấp $n$, nên $H = (n/q)G$ có cấp $q$. Đặt $K_j = k_0 + k_1q + \dots + k_{j-1}q^{j-1}$. Vì $k \equiv K_e \pmod{q^e}$ và $j + 1 \leq e$, ta có $k - K_j = k_jq^j + uq^{j+1}$ với một số nguyên $u$. Khi đó
 $$ \frac{n}{q^{j+1}}(Q - K_jG) = \frac{n}{q^{j+1}}(k - K_j)G = k_j \frac{n}{q}G + u\,nG = k_jH . $$
-Vì $0 \leq k_j < q$ và $H$ có cấp $q$, điểm $k_jH$ xác định $k_j$. Vậy lần lượt có $k_0, k_1, \dots, k_{e-1}$, mỗi số từ một logarit trong $\langle H \rangle$, và chúng cho $k \bmod q^e$. Các modulus $q^e$ ứng với các số nguyên tố $q \mid n$ nguyên tố cùng nhau và có tích bằng $n$. Vậy định lý phần dư Trung Hoa cho $k \bmod n$.
+Vì $0 \leq k_j < q$ và $H$ có cấp $q$, điểm $k_jH$ xác định $k_j$. Vậy lần lượt có $k_0, k_1, \dots, k_{e-1}$, mỗi số từ một lôgarit trong $\langle H \rangle$, và chúng cho $k \bmod q^e$. Các modulus $q^e$ ứng với các số nguyên tố $q \mid n$ nguyên tố cùng nhau và có tích bằng $n$. Vậy định lý phần dư Trung Hoa cho $k \bmod n$.
 :::
 
 ::: solution exr:eccr-ecm-proof
@@ -137,11 +137,11 @@ Vì $1 \leq k < N$ và $N$ là cấp của $G$, $X = kG \neq O$, và $x(X) \bmod
 ::: solution exr:eccr-supersingular
 (a) $\mathbb{F}_q^\times$ là nhóm cyclic cấp $q - 1 = 2^m - 1$. Với $m$ lẻ, $2^m \equiv 2 \pmod 3$, nên $3 \nmid q - 1$. Vậy phép lập phương là một song ánh của $\mathbb{F}_q^\times$, và nó giữ cố định 0.
 
-(b) Ánh xạ $y \mapsto y^2 + y$ cộng tính trên $\mathbb{F}_2$, với hạt nhân $\{0, 1\}$. Vậy ảnh của nó có $q/2$ phần tử, và mỗi giá trị trong ảnh có hai tạo ảnh. Vết thỏa mãn $\operatorname{Tr}(y^2) = \operatorname{Tr}(y)$, nên $\operatorname{Tr}(y^2 + y) = 0$ và ảnh nằm trong hạt nhân của $\operatorname{Tr}$. Vết là một đa thức khác không bậc $2^{m-1} < q$, nên nó không đồng nhất bằng 0, và hạt nhân của nó có $q/2$ phần tử. Vậy ảnh đúng bằng hạt nhân.
+(b) Ánh xạ $y \mapsto y^2 + y$ cộng tính trên $\mathbb{F}_2$, với hạt nhân $\{0, 1\}$. Vậy ảnh của nó có $q/2$ phần tử, và mỗi giá trị trong ảnh có hai nghịch ảnh. Vết thỏa mãn $\operatorname{Tr}(y^2) = \operatorname{Tr}(y)$, nên $\operatorname{Tr}(y^2 + y) = 0$ và ảnh nằm trong hạt nhân của $\operatorname{Tr}$. Vết là một đa thức khác không bậc $2^{m-1} < q$, nên nó không đồng nhất bằng 0, và hạt nhân của nó có $q/2$ phần tử. Vậy ảnh đúng bằng hạt nhân.
 
 (c) Theo (b), $x$ cho hai điểm khi $\operatorname{Tr}(x^3) = 0$ và không cho điểm nào trong trường hợp còn lại. Theo (a), $x^3$ chạy khắp $\mathbb{F}_q$ khi $x$ chạy khắp trường này. Vậy có $2 \cdot q/2 = q$ điểm afin, và $\#E(\mathbb{F}_q) = q + 1$. Đường cong không kỳ dị, vì đạo hàm riêng theo $y$ là $2y + 1 = 1 \neq 0$. Vết Frobenius của nó là $q + 1 - \#E(\mathbb{F}_q) = 0$, và $2 \mid 0$, nên $E$ siêu kỳ dị.
 
-(d) Cấp $N$ của một điểm cơ sở chia hết $q + 1$, số này chia hết $q^2 - 1$. Vậy cặp ghép Weil chuyển bài toán logarit trong $E(\mathbb{F}_q)$ vào $\mathbb{F}_{q^2}^\times$ [@washington2008, Chapter 5]. Ở đó phương pháp tính chỉ số (index calculus) chạy trong thời gian dưới mũ, nên đường cong này cho độ an toàn kém xa so với kích thước của nó gợi ý.
+(d) Cấp $N$ của một điểm cơ sở chia hết $q + 1$, số này chia hết $q^2 - 1$. Vậy cặp ghép Weil chuyển bài toán lôgarit trong $E(\mathbb{F}_q)$ vào $\mathbb{F}_{q^2}^\times$ [@washington2008, Chapter 5]. Ở đó phương pháp tính chỉ số (index calculus) chạy trong thời gian dưới mũ, nên đường cong này cho độ an toàn kém xa so với kích thước của nó gợi ý.
 :::
 
 ::: solution exr:eccr-ecm-fixed-order

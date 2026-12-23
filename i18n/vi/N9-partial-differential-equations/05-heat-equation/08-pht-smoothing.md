@@ -32,7 +32,7 @@ vì $u_s = \Delta u$. Hàm $F$ liên tục trên $\mathbb{R}^n \times [0, T]$ v�
 
 Cố định $x$ và $0 < t \le T$, và với $0 \le s < t$ đặt $G(s) = \int K_{t-s}(x - y) v(y, s) \, dy$. Tích phân lấy trên hình cầu $|y - x_0| \le 3r$, và hàm dưới dấu tích phân có đạo hàm liên tục theo $s$. Vậy theo @thm:mct-parameter-derivative
 $$ G'(s) = \int_{\mathbb{R}^n} \big( -\Delta K_{t-s}(x - y) \, v + K_{t-s}(x - y) \, v_s \big) \, dy = \int_{\mathbb{R}^n} K_{t-s}(x - y) F(y, s) \, dy . $$
-Ở bước cuối, ta chuyển toán tử Laplace sang $v$ bằng hai lần tích phân từng phần, không có số hạng biên vì $v = 0$ gần mép hình cầu. Ta có $G(0) = 0$. Khi $s \to t$, chặn @eq:pht-near-far cho hàm bị chặn, liên tục đều $v$ cho $G(s) \to v(x, t)$. Hàm $G'$ bị chặn bởi $\sup |F|$. Vậy
+Ở bước cuối, ta chuyển toán tử Laplace sang $v$ bằng hai lần tích phân từng phần, không có số hạng biên vì $v = 0$ gần mép hình cầu. Ta có $G(0) = 0$. Khi $s \to t$, cận @eq:pht-near-far cho hàm bị chặn, liên tục đều $v$ cho $G(s) \to v(x, t)$. Hàm $G'$ bị chặn bởi $\sup |F|$. Vậy
 $$ v(x, t) = \int_0^t \int_{\mathbb{R}^n} K_{t-s}(x - y) F(y, s) \, dy \, ds . $$ {#eq:pht-representation}
 
 Bước 2. Đặt $K(z, \tau) = K_\tau(z)$ khi $\tau > 0$ và $K(z, \tau) = 0$ khi $\tau \le 0$. Hàm này trơn trên $\mathbb{R}^n \times \mathbb{R}$ bỏ đi gốc tọa độ. Chỉ các điểm $(z, 0)$ với $z \ne 0$ là cần lý giải. Gần một điểm như vậy, mỗi đạo hàm khi $\tau > 0$ là một tổng hữu hạn các số hạng $q(z) \tau^{-l} e^{-|z|^2/(4\tau)}$ với các đa thức $q$ và các số mũ $l$. Các số hạng này dần tới $0$ khi $\tau \to 0$ (@lem:tay-exp-small).

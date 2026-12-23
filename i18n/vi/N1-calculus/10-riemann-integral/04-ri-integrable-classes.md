@@ -29,7 +29,7 @@ vì tổng này rút gọn. Cho $\varepsilon > 0$, theo tính chất Archimedes 
 Hàm tăng $f(x) = 0.3 + 0.3x + 0.15x^2$ trên $[0, 3]$ với sáu đoạn con có độ rộng $h = 0.5$. Trên mỗi đoạn con, dải nằm giữa hình chữ nhật dưới và hình chữ nhật trên có chiều cao $f(x_k) - f(x_{k-1})$. Khi dời sang phải, các dải xếp chồng thành một cột rộng $h$ và cao $f(b) - f(a) = 2.25$, nên $U - L = 2.25 \cdot 0.5 = 1.125$.
 :::
 
-Chứng minh cho ta một chặn dùng được: với $n$ đoạn con bằng nhau, tổng dưới và tổng trên của một hàm đơn điệu cách nhau không quá $(b - a)|f(b) - f(a)|/n$, nên mỗi tổng cũng cách tích phân không quá chừng đó. Với $x^2$ trên $[0, 1]$, chặn này là $\tfrac1n$, như trong @ex:ri-x-squared.
+Chứng minh cho ta một cận dùng được: với $n$ đoạn con bằng nhau, tổng dưới và tổng trên của một hàm đơn điệu cách nhau không quá $(b - a)|f(b) - f(a)|/n$, nên mỗi tổng cũng cách tích phân không quá chừng đó. Với $x^2$ trên $[0, 1]$, cận này là $\tfrac1n$, như trong @ex:ri-x-squared.
 
 Chứng minh không hề dùng tính liên tục. Một hàm đơn điệu có thể có bước nhảy, và có thể nhảy vô hạn lần.
 
@@ -53,7 +53,7 @@ $$ U(f, P_n) - L(f, P_n) = \sum_{k=1}^{n} (M_k - m_k) \, h < \frac{\varepsilon}{
 và @thm:riemann-criterion cho kết quả.
 :::
 
-@fig:ri-continuous-integrable minh họa chứng minh. Mỗi hộp trên một đoạn con chứa phần đồ thị trên đoạn con đó, và chiều cao $M_k - m_k$ của hộp nhỏ hơn chặn đã cho. Các hộp có tổng độ rộng $b - a$, nên tổng diện tích của chúng nhỏ hơn chặn đó nhân với $b - a$.
+@fig:ri-continuous-integrable minh họa chứng minh. Mỗi hộp trên một đoạn con chứa phần đồ thị trên đoạn con đó, và chiều cao $M_k - m_k$ của hộp nhỏ hơn cận đã cho. Các hộp có tổng độ rộng $b - a$, nên tổng diện tích của chúng nhỏ hơn cận đó nhân với $b - a$.
 
 ::: figure fig:ri-continuous-integrable {fig=n1-continuous-integrable width=0.8}
 Hàm $f(x) = 1 + 0.8x - 0.35x^2 + 0.04x^3$ trên $[0, 4]$ với tám đoạn con có độ rộng $\delta = 0.5$. Trên mỗi đoạn con, hộp $[x_{k-1}, x_k] \times [m_k, M_k]$ chứa đồ thị. Vì $|f(x) - f(y)| \le 0.8|x - y|$ trên $[0, 4]$, mỗi hộp có chiều cao nhỏ hơn $0.4$, thấp hơn vạch $\varepsilon = 0.5$ ở bên phải.
@@ -62,7 +62,7 @@ Hàm $f(x) = 1 + 0.8x - 0.35x^2 + 0.04x^3$ trên $[0, 4]$ với tám đoạn con
 ::: example ex:ri-how-many-pieces (Bao nhiêu đoạn con là đủ)
 Cho $f(x) = x^2$ trên $[0, 3]$, và giả sử ta muốn $U - L < 0.01$. Với $x, y \in [0, 3]$,
 $$ |x^2 - y^2| = |x + y| \, |x - y| \le 6 |x - y| . $$
-Chứng minh đòi hỏi $|f(x) - f(y)| < 0.01/3$ khi $|x - y| < \delta$, nên $\delta = 0.01/18$ dùng được. Khi đó $n > 3/\delta = 5400$ đoạn con là đủ. Hàm này tăng, nên chứng minh của @thm:monotone-integrable cũng áp dụng được, và nó cho độ chênh $3 \cdot 9/n$, nhỏ hơn $0.01$ khi $n > 2700$. Chặn cho hàm liên tục thô hơn, vì nó không dùng thứ tự của các giá trị.
+Chứng minh đòi hỏi $|f(x) - f(y)| < 0.01/3$ khi $|x - y| < \delta$, nên $\delta = 0.01/18$ dùng được. Khi đó $n > 3/\delta = 5400$ đoạn con là đủ. Hàm này tăng, nên chứng minh của @thm:monotone-integrable cũng áp dụng được, và nó cho độ chênh $3 \cdot 9/n$, nhỏ hơn $0.01$ khi $n > 2700$. Cận cho hàm liên tục thô hơn, vì nó không dùng thứ tự của các giá trị.
 :::
 
 Hai định lý này bao quát hầu hết các hàm của một giáo trình nhập môn: đa thức, $\sqrt x$, và các hàm $\exp$, $\ln$, $\sin$ và $\cos$ của Chương 16 trên các khoảng đóng trong miền xác định của chúng. Chúng còn kết hợp được với các quy tắc của mục sau. Một hàm liên tục trừ tại hữu hạn bước nhảy thì khả tích (@exr:ri-finitely-many-discontinuities), và một hàm bậc thang cũng vậy (@exr:ri-step-functions).

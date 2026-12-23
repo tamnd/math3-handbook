@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.55pt" height="104.13pt" viewBox="0 0 209.55 104.13">
 <!-- figure s16-pll-alternate-proof from figs/S16/s16-pll-neutral.py, function alternate_proof; fig:pll-alternate-proof -->
-<metadata id="m3-figure">{"name": "s16-pll-alternate-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "alternate_proof", "labels": ["fig:pll-alternate-proof"], "sha256": "e2dd07ea419bbc468bea0f6953f7213383932d031a5f2b2dca06312707aa4332"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-alternate-proof", "source": "figs/S16/s16-pll-neutral.py", "function": "alternate_proof", "labels": ["fig:pll-alternate-proof"], "sha256": "4b83c438fd440915083d9b1707f66897c1102ea133c513f80a488d8dd7869421", "alt": "Hai đường thẳng m và l gặp nhau tại R ở tận bên phải; m đi qua S ở trên bên trái và Q, còn l đi qua P ở thấp hơn. Một cát tuyến nối P và Q, và tam giác PQR được tô màu. Các cung tô màu đánh dấu góc SQP, ở ngoài tam giác, và góc QPR, ở trong tam giác."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

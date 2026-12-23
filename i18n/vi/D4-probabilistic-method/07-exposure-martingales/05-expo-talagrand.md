@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bất đẳng thức hiệu bị chặn cho các cửa sổ cỡ $\sqrt{N}$ với $N$ biến. Bất đẳng thức Talagrand đặt trọng số lên các tọa độ, và với các hàm có chứng nhận, nó cho các cửa sổ cỡ căn bậc hai của giá trị.
+Bất đẳng thức hiệu bị chặn cho các cửa sổ cỡ $\sqrt{N}$ với $N$ biến. Bất đẳng thức Talagrand đặt trọng số lên các tọa độ, và với các hàm có chứng chỉ, nó cho các cửa sổ cỡ căn bậc hai của giá trị.
 
 ## Khoảng cách lồi
 
@@ -90,28 +90,28 @@ với $q = \mathbb{P}(A)/\mathbb{P}'(B) \in (0, 1]$, vì $q (2 - q) = 1 - (1 - q
 
 Bất đẳng thức nói rằng với một tập có xác suất $1/2$, hầu như mọi điểm đều ở trong một khoảng cách lồi bị chặn tới tập đó: $\mathbb{P}(d_T(\xi, A) \ge t) \le 2 e^{-t^2/4}$. Cận này không chứa $N$. Khoảng cách Hamming cần bán kính $\sqrt{N}$ cho cùng khẳng định đó (@thm:expo-cube).
 
-## Hàm có chứng nhận
+## Hàm có chứng chỉ
 
 Khoảng cách lồi phát huy tác dụng với những hàm mà các giá trị lớn có bằng chứng nhỏ.
 
-::: definition def:expo-certifiable (Hàm có chứng nhận)
-Một hàm $f \colon \Omega \to \{0, 1, 2, \dots\}$ là một **hàm có chứng nhận** nếu với mọi $y \in \Omega$ và mọi số nguyên $s \ge 1$ với $f(y) \ge s$, có một tập $I \subseteq [N]$ với $|I| \le s$ sao cho $f(z) \ge s$ với mọi $z \in \Omega$ thỏa $z_i = y_i$ với mọi $i \in I$.
+::: definition def:expo-certifiable (Hàm có chứng chỉ)
+Một hàm $f \colon \Omega \to \{0, 1, 2, \dots\}$ là một **hàm có chứng chỉ** nếu với mọi $y \in \Omega$ và mọi số nguyên $s \ge 1$ với $f(y) \ge s$, có một tập $I \subseteq [N]$ với $|I| \le s$ sao cho $f(z) \ge s$ với mọi $z \in \Omega$ thỏa $z_i = y_i$ với mọi $i \in I$.
 :::
 
 ::: lean def:expo-certifiable
 :::
 
-Các tọa độ của $y$ trong $I$ chứng nhận rằng $f \ge s$, bất kể các tọa độ khác ra sao. Độ dài của một dãy con tăng dài nhất là một hàm có chứng nhận: $s$ số hạng của một dãy con tăng chứng nhận rằng độ dài ít nhất là $s$. Số cạnh của $G(n, p)$ là một hàm có chứng nhận, với chứng nhận là $s$ cặp của $s$ cạnh.
+Các tọa độ của $y$ trong $I$ chứng nhận rằng $f \ge s$, bất kể các tọa độ khác ra sao. Độ dài của một dãy con tăng dài nhất là một hàm có chứng chỉ: $s$ số hạng của một dãy con tăng chứng nhận rằng độ dài ít nhất là $s$. Số cạnh của $G(n, p)$ là một hàm có chứng chỉ, với chứng chỉ là $s$ cặp của $s$ cạnh.
 
-::: theorem thm:expo-certifiable (Sự tập trung của hàm có chứng nhận) {lean="none: rests on thm:expo-talagrand"}
-Cho $f$ là một hàm có chứng nhận, với $|f(x) - f(x')| \le 1$ mỗi khi $x$ và $x'$ khác nhau ở một tọa độ, và đặt $X = f(\xi)$. Với mỗi số nguyên $b \ge 1$ và mỗi $t > 0$,
+::: theorem thm:expo-certifiable (Sự tập trung của hàm có chứng chỉ) {lean="none: rests on thm:expo-talagrand"}
+Cho $f$ là một hàm có chứng chỉ, với $|f(x) - f(x')| \le 1$ mỗi khi $x$ và $x'$ khác nhau ở một tọa độ, và đặt $X = f(\xi)$. Với mỗi số nguyên $b \ge 1$ và mỗi $t > 0$,
 $$ \mathbb{P}\big( X \le b - t\sqrt{b} \big) \, \mathbb{P}(X \ge b) \le e^{-t^2/4} . $$ {#eq:expo-certifiable}
 :::
 
 ::: proof
 Đặt $A = \{x : f(x) \le b - t\sqrt{b}\}$. Nếu $\mathbb{P}(A) = 0$ thì không có gì phải chứng minh, nên ta giả sử $\mathbb{P}(A) > 0$. Ta chứng minh rằng $f(y) \ge b$ kéo theo $d_T(y, A) \ge t$. Khi đó $\mathbb{P}(X \ge b) \le \mathbb{P}(d_T(\xi, A) \ge t)$, và @thm:expo-talagrand cho @eq:expo-certifiable.
 
-Cho $f(y) \ge b$, và cho $I$ là một chứng nhận với $s = b$. Nếu $I = \emptyset$ thì $f \ge b$ ở mọi nơi và $A = \emptyset$, điều này sai. Vậy $I \ne \emptyset$. Đặt $a_i = 1/\sqrt{|I|}$ với $i \in I$ và $a_i = 0$ với $i \notin I$, sao cho $|a| = 1$. Cho $z \in A$, và gọi $z'$ là điểm trùng với $y$ trên $I$ và trùng với $z$ ngoài $I$. Khi đó $f(z') \ge b$. Hai điểm $z'$ và $z$ khác nhau ở $k$ tọa độ $i \in I$ có $y_i \ne z_i$, nên $f(z') \le f(z) + k$. Do đó $k \ge b - f(z) \ge t\sqrt{b}$, và
+Cho $f(y) \ge b$, và cho $I$ là một chứng chỉ với $s = b$. Nếu $I = \emptyset$ thì $f \ge b$ ở mọi nơi và $A = \emptyset$, điều này sai. Vậy $I \ne \emptyset$. Đặt $a_i = 1/\sqrt{|I|}$ với $i \in I$ và $a_i = 0$ với $i \notin I$, sao cho $|a| = 1$. Cho $z \in A$, và gọi $z'$ là điểm trùng với $y$ trên $I$ và trùng với $z$ ngoài $I$. Khi đó $f(z') \ge b$. Hai điểm $z'$ và $z$ khác nhau ở $k$ tọa độ $i \in I$ có $y_i \ne z_i$, nên $f(z') \le f(z) + k$. Do đó $k \ge b - f(z) \ge t\sqrt{b}$, và
 $$ \sum_{i : y_i \ne z_i} a_i = \frac{k}{\sqrt{|I|}} \ge \frac{t \sqrt{b}}{\sqrt{b}} = t , $$
 vì $|I| \le b$. Điều này đúng với mỗi $z \in A$, nên @lem:expo-weights cho $d_T(y, A) \ge t$.
 :::
@@ -134,6 +134,6 @@ Cả hai đuôi đều có thang đo $\sqrt{m}$, không phải $\sqrt{N}$. Cửa
 
 ::: check chk:expo-talagrand
 1. Cho $A = \{y\}$ chỉ gồm một điểm. Hãy chứng minh rằng $d_T(x, A) = \sqrt{d_H(x, y)}$.
-2. Số đỉnh cô lập của $G(n, p)$, xem như một hàm của $N$ biến chỉ báo của các cặp, có phải là một hàm có chứng nhận không?
-3. Gọi $X$ là số lần ra mặt ngửa trong $N$ lần tung một đồng xu cân đối, xem như một hàm của các lần tung. Hàm này có phải là hàm có chứng nhận không, và @cor:expo-median cho gì với nó?
+2. Số đỉnh cô lập của $G(n, p)$, xem như một hàm của $N$ biến chỉ báo của các cặp, có phải là một hàm có chứng chỉ không?
+3. Gọi $X$ là số lần ra mặt ngửa trong $N$ lần tung một đồng xu cân đối, xem như một hàm của các lần tung. Hàm này có phải là hàm có chứng chỉ không, và @cor:expo-median cho gì với nó?
 :::

@@ -9,7 +9,7 @@ System F has no base types, yet it can define Booleans, numbers, pairs, sums and
 ::: definition def:sysf-encoding (Encodings of data)
 The types of Booleans, natural numbers, products, sums, lists and the empty type are
 $$ \mathrm{Bool} = \forall X.X \to X \to X, \qquad \mathrm{Nat} = \forall X.(X \to X) \to X \to X, \qquad \bot = \forall X.X, $$
-$$ A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \qquad \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, $$
+$$ \begin{gathered} A \times B = \forall X.(A \to B \to X) \to X, \qquad A + B = \forall X.(A \to X) \to (B \to X) \to X, \\ \mathrm{List}\,A = \forall X.(A \to X \to X) \to X \to X, \end{gathered} $$
 where $X$ is not free in $A$ or $B$. The constructors are the terms $\mathrm{true}$, $\mathrm{false}$, the numerals $\overline{n} = \Lambda X.\lambda f{:}X \to X.\lambda x{:}X.f^n x$, $\mathrm{succ}$, $\mathrm{pair}$, $\mathrm{inl}$, $\mathrm{inr}$, $\mathrm{nil}$ and $\mathrm{cons}$ of the library below. These are the **impredicative encodings** of the data types.
 :::
 

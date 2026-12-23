@@ -80,7 +80,7 @@ Tích các trị riêng bằng $\det A$ (theo quy tắc tích, $\det A = \det Q 
 Đường cong $ax^2 + 2xy + cy^2 = 1$ ứng với mỗi điểm $(a, c)$. Phía trên nhánh phải của $ac = 1$, dạng có hai trị riêng dương, và đường cong là một elip. Giữa hai nhánh, các trị riêng trái dấu, và đường cong là một hypebol. Phía dưới nhánh trái, cả hai trị riêng đều âm, và không có điểm nào thỏa mãn phương trình. Trên các nhánh, một trị riêng bằng 0. Điểm $(2, 2)$ là cái bát của @fig:quadratic-surfaces, và $(1, 1)$ là cái máng của nó.
 :::
 
-Trong không gian, cùng lập luận đó phân loại các mặt $\mathbf{x}^{\mathsf T}A\mathbf{x} = 1$. Ba trị riêng dương cho một [ellipsoid]{.idx}, với các bán trục $1/\sqrt{\lambda_k}$ theo phương các vectơ riêng. Hai trị riêng dương và một trị riêng âm cho một hypeboloit một tầng, còn một trị riêng dương và hai trị riêng âm cho một hypeboloit hai tầng. Trong cơ học, quán tính của một vật rắn là một ma trận đối xứng cỡ $3 \times 3$, và các trục chính của nó là các trục mà vật quay quanh chúng không bị lắc.
+Trong không gian, cùng lập luận đó phân loại các mặt $\mathbf{x}^{\mathsf T}A\mathbf{x} = 1$. Ba trị riêng dương cho một [ellipsoid]{.idx}, với các bán trục $1/\sqrt{\lambda_k}$ theo phương các vectơ riêng. Hai trị riêng dương và một trị riêng âm cho một hyperboloid một tầng, còn một trị riêng dương và hai trị riêng âm cho một hyperboloid hai tầng. Trong cơ học, quán tính của một vật rắn là một ma trận đối xứng cỡ $3 \times 3$, và các trục chính của nó là các trục mà vật quay quanh chúng không bị lắc.
 
 ::: check chk:sym-principal
 1. Viết $3x^2 - 2xy + 3y^2$ dưới dạng $\mathbf{x}^{\mathsf T}A\mathbf{x}$, tìm các trục chính của nó, và gọi tên đường cong $3x^2 - 2xy + 3y^2 = 1$.

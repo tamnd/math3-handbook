@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Phương pháp kỳ vọng có điều kiện lần lượt cố định các lựa chọn ngẫu nhiên độc lập mà không làm giảm trung bình có điều kiện, và kết thúc tại một điểm với $X \ge \mathbb{E} X$.
-- Nó tìm một lát cắt với ít nhất $m/2$ cạnh trong thời gian $O(n + m)$, và một phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề của một công thức $k$-SAT. Nó tìm một phép tô màu $K_n$ với nhiều nhất $\binom{n}{k} 2^{1 - \binom{k}{2}}$ bản sao $K_k$ đơn sắc.
+- Nó tìm một lát cắt với ít nhất $m/2$ cạnh trong thời gian $O(n + m)$, và một phép gán thỏa ít nhất $(1 - 2^{-k}) m$ mệnh đề tuyển của một công thức $k$-SAT. Nó tìm một phép tô màu $K_n$ với nhiều nhất $\binom{n}{k} 2^{1 - \binom{k}{2}}$ bản sao $K_k$ đơn sắc.
 - Nếu $\sum_A 2^{-\lvert A \rvert} < 1/2$, Breaker thắng trò chơi Maker-Breaker bằng cách chiếm một điểm có trọng số lớn nhất trong hàm thế $\Phi$.
 - Một hàm ước lượng bi quan chặn xác suất có điều kiện của một biến cố xấu và không tăng với một lựa chọn nào đó. Cùng với các mômen mũ, nó cho một phép tô màu tất định $m$ tập trên $n$ điểm với mọi tổng nhỏ hơn $\sqrt{2 n \ln(2m)}$.
 - Tính chẵn lẻ của $b$ bit cho $2^b - 1$ bit độc lập từng đôi trên $2^b$ điểm, và các đa thức bậc nhỏ hơn $k$ trên $\mathbb{F}_p$ cho $p$ biến độc lập $k$-bộ trên $p^k$ điểm.

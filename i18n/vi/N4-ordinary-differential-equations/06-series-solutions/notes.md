@@ -14,7 +14,7 @@ Friedrich Wilhelm Bessel nghiên cứu tích phân của $\cos(n\theta - x \sin\
 
 Năm 1866, Lazarus Fuchs đặt câu hỏi phương trình tuyến tính nào có các nghiệm mà tất cả đều trở thành hữu hạn gần một điểm kỳ dị sau khi nhân với một lũy thừa của $t - t_0$ [@fuchs1866]. Ông thấy rằng các hệ số phải có cực điểm với cấp bị chặn tại đó, điều mà với một phương trình cấp hai chính là điều kiện của @def:frob-regular-singular. Các lũy thừa có thể có là các nghiệm của một phương trình đại số, đó là phương trình chỉ số của @def:frob-indicial.
 
-Georg Frobenius đưa ra một phương pháp trực tiếp năm 1873 [@frobenius1873]. Ông lập một chuỗi theo $t$ và một số mũ biến thiên $r$ mà ảnh của nó qua phương trình là một số hạng duy nhất $F(r) \, t^r$. Ông chứng minh rằng chuỗi hội tụ đều theo $r$, và ông thu được các nghiệm có logarit bằng cách lấy đạo hàm theo $r$ tại một nghiệm bội, như ở cuối @sec:frob-method và trong @exr:frob-frobenius-paper.
+Georg Frobenius đưa ra một phương pháp trực tiếp năm 1873 [@frobenius1873]. Ông lập một chuỗi theo $t$ và một số mũ biến thiên $r$ mà ảnh của nó qua phương trình là một số hạng duy nhất $F(r) \, t^r$. Ông chứng minh rằng chuỗi hội tụ đều theo $r$, và ông thu được các nghiệm có lôgarit bằng cách lấy đạo hàm theo $r$ tại một nghiệm bội, như ở cuối @sec:frob-method và trong @exr:frob-frobenius-paper.
 
 Chuyên khảo năm 1922 của Watson tập hợp lý thuyết về các hàm Bessel [@watson1922]. Sách bắt đầu từ hàm sinh @eq:frob-generating, chứng minh tích phân Bessel, và bàn về các không điểm, các dạng tiệm cận và các bảng trong khoảng 800 trang.
 
@@ -22,7 +22,7 @@ Chuyên khảo năm 1922 của Watson tập hợp lý thuyết về các hàm Be
 
 Chương 7 đặt phương trình Legendre và phương trình Bessel với các điều kiện ở cả hai đầu của một khoảng, và Chương 8 chứng minh định lý so sánh Sturm đã dùng trong @sec:frob-bessel-zeros. Ở đó tính trực giao của @thm:frob-legendre-orthogonal và của @exr:frob-hermite-orthogonal trở thành một trường hợp của tính trực giao của các hàm riêng của một bài toán Sturm-Liouville, và các không điểm của $J_\nu$ trở thành các trị riêng.
 
-N5 xét cùng các phương trình đó với biến phức. Một nghiệm tại một điểm thường được thác triển dọc theo mỗi đường đi tránh các điểm kỳ dị, và bán kính của @ex:frob-radius là khoảng cách tới điểm kỳ dị gần nhất trong mặt phẳng phức. Đi vòng quanh một điểm kỳ dị chính quy nhân $t^r$ với $e^{2\pi i r}$ và cộng một bội của $2\pi i$ vào $\ln t$, điều này giải thích các số mũ và các logarit của chương này.
+N5 xét cùng các phương trình đó với biến phức. Một nghiệm tại một điểm thường được thác triển dọc theo mỗi đường đi tránh các điểm kỳ dị, và bán kính của @ex:frob-radius là khoảng cách tới điểm kỳ dị gần nhất trong mặt phẳng phức. Đi vòng quanh một điểm kỳ dị chính quy nhân $t^r$ với $e^{2\pi i r}$ và cộng một bội của $2\pi i$ vào $\ln t$, điều này giải thích các số mũ và các lôgarit của chương này.
 
 N9 tách biến các phương trình Laplace, phương trình nhiệt và phương trình sóng trong tọa độ cầu và tọa độ trụ, điều này cho phương trình Legendre và phương trình Bessel, và khai triển các nghiệm theo các hàm $P_n$ và $J_n(j_{n,k} r)$. N23 chứng minh các dạng tiệm cận @eq:frob-airy-plus, @eq:frob-airy-minus và @eq:frob-bessel-asymptotic, và bàn về các chuỗi phân kỳ tại một điểm kỳ dị không chính quy.
 

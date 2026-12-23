@@ -47,7 +47,7 @@ The coordinates $U$ and $V$ of @ex:jd-min-max-cdf are independent and uniform, s
 $$ \mathbb{P}(X \in B_1, Y \in B_2) = \sum_{x \in B_1 \cap S_1} \sum_{y \in B_2 \cap S_2} p_X(x) \, p_Y(y) = \mathbb{P}(X \in B_1) \, \mathbb{P}(Y \in B_2) . $$
 
 2. Assume independence. For a rectangle, the iterated integral of a product splits into a product of two integrals:
-$$ \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx = \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) = \mathbb{P}(a < X \le b, c < Y \le d) . $$
+$$ \begin{aligned} \int_a^b \!\! \int_c^d f_X(x) f_Y(y) \, dy \, dx &= \int_a^b f_X \cdot \int_c^d f_Y = \mathbb{P}(a < X \le b) \, \mathbb{P}(c < Y \le d) \\ &= \mathbb{P}(a < X \le b, c < Y \le d) . \end{aligned} $$
 So $f_X(x) f_Y(y)$ satisfies @def:joint-density. Conversely, let $f = g(x) h(y)$ be a joint density, and put $c = \int h$. The total volume is $\int g \cdot \int h = 1$, so $\int g = 1/c$. By @prop:jd-marginal-density, $f_X(x) = g(x) \int h = c\,g(x)$ and $f_Y(y) = h(y) / c$. Then
 $$ F_{X,Y}(x, y) = \int_{-\infty}^x g \cdot \int_{-\infty}^y h = \int_{-\infty}^x f_X \cdot \int_{-\infty}^y f_Y = F_X(x) F_Y(y) , $$
 and @thm:jd-independence-criterion gives independence.

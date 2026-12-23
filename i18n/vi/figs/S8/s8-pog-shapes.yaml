@@ -3,3 +3,9 @@
 '(b)~three corners of a square': '(b)~ba đỉnh của một hình vuông'
 '(a)~Kim''s ships': '(a)~các con tàu của Kim'
 '(b)~Kim''s shots': '(b)~các phát bắn của Kim'
+alt:
+  s8-pog-shapes: Hai lưới ô vuông, ngang từ 0 đến 6 và lên từ 0 đến 4. (a) Một hình chữ nhật được tô màu có các đỉnh ở (1, 1), (5, 1), (5, 3) và (1, 3); cạnh đáy ghi 4, cạnh bên trái ghi 2. (b) Các chấm ở (2, 1), (4, 1) và (4, 3), nối bằng các cạnh nét liền. Các cạnh nét đứt dẫn tới một vòng tròn nét đứt có dấu chấm hỏi, ở phía trên (2, 1) và ngang hàng với (4, 3).
+  s8-pog-move: Một lưới ô vuông, ngang từ 0 đến 8 và lên từ 0 đến 6. Một hình tam giác màu xám có các đỉnh (1, 1), (3, 1) và (1, 4). Ba mũi tên nét đứt giống hệt nhau đi từ các đỉnh đó tới các đỉnh (5, 2), (7, 2) và (5, 5) của một hình tam giác màu tím có cùng hình dạng.
+  s8-pog-between: Một lưới ô vuông, ngang từ 0 đến 6 và lên từ 0 đến 5. Chấm A nằm giữa 2 và 3 theo chiều ngang, ở lên 1. B ở ngang 1, giữa 3 và 4 theo chiều lên. C nằm giữa 4 và 5 theo chiều ngang và giữa 2 và 3 theo chiều lên. Các đường nét đứt đi từ A, B và C tới các trục. Một đường nét đứt nối hai chấm đen ở (1, 4) và (5, 4), trên đó có M ở (3, 4).
+  s8-pog-ships: 'Hai lưới ô vuông, mỗi chiều từ 0 đến 6. (a) Các con tàu của Kim, được tô màu: một tàu 3 điểm ở (1, 5), (2, 5), (3, 5); một tàu 1 điểm ở (2, 2); một tàu 2 điểm ở (5, 1) và (5, 2). (b) Các phát bắn của Kim: dấu nhân ở (4, 2) và (4, 3), và các vòng tròn ở (1, 1), (2, 5), (3, 3), (5, 2) và (5, 5).'
+  s8-pog-practice: Một lưới ô vuông, ngang từ 0 đến 8 và lên từ 0 đến 6, có sáu chấm ghi chữ. A ở ngang 2, lên 5. B ở ngang 5, lên 2. C nằm trên trục đứng ở 4. D nằm trên trục ngang ở 6. E nằm giữa 3 và 4 theo chiều ngang, ở lên 3. F ở ngang 7, lên 6.

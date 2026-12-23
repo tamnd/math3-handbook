@@ -32,7 +32,7 @@ Nếu $u_t \ge \Delta u$ thì điều tương tự đúng với cực tiểu tha
 :::
 
 ::: proof
-Cả hai giá trị lớn nhất đều tồn tại, vì $\overline{U_T}$ và $\Gamma_T$ compact. Kế hoạch: làm cho bất đẳng thức trở thành chặt bằng một thay đổi nhỏ của $u$, xét một điểm lớn nhất, rồi bỏ thay đổi đó đi.
+Cả hai giá trị lớn nhất đều tồn tại, vì $\overline{U_T}$ và $\Gamma_T$ compact. Kế hoạch: làm cho bất đẳng thức trở thành ngặt bằng một thay đổi nhỏ của $u$, xét một điểm lớn nhất, rồi bỏ thay đổi đó đi.
 
 Cho $\varepsilon > 0$ và $v(x, t) = u(x, t) - \varepsilon t$. Khi đó $v_t - \Delta v = u_t - \Delta u - \varepsilon < 0$ trên $U_T$. Giả sử $v$ đạt giá trị lớn nhất trên $\overline{U_T}$ tại một điểm $(x_0, t_0) \in U_T$. Hàm $v(\cdot, t_0)$ đạt cực đại trên tập mở $U$ tại $x_0$, nên mỗi $v_{x_i x_i}(x_0, t_0) \le 0$, và $\Delta v(x_0, t_0) \le 0$. Với $t < t_0$ ta có $v(x_0, t) \le v(x_0, t_0)$, nên các tỉ sai phân bên trái đều $\ge 0$, và $v_t(x_0, t_0) \ge 0$. Gộp lại, $v_t - \Delta v \ge 0$ tại điểm này, mâu thuẫn.
 

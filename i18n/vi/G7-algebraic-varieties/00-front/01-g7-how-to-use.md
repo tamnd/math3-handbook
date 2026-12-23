@@ -52,7 +52,7 @@ Bạn không cần đa tạp trơn, bó, phạm trù, giải tích phức hay h�
 - Từ A2: Mục 2.2 cho không gian thương, các Mục 3.1 đến 3.4 cho không gian đối ngẫu, và Chương 10 cho các dạng toàn phương. Hãy đọc cả Chương 11 cho tích tensor, và các Mục 12.1 đến 12.5 cho lũy thừa ngoài và tọa độ Plücker.
 - Từ A3: tác động của nhóm trong Chương 4, dùng cho các Chương 11 và 12.
 
-Bao đóng của cuốn sách này cũng chứa A1, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g7-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu. @sec:g7-recall liệt kê những gì cuốn sách nhắc lại từ các tập trước.
+Bao đóng của cuốn sách này cũng chứa A1, F1, F3, N1 và N3, và các tập phổ thông trừ S22. Hãy làm bài kiểm tra @sec:g7-are-you-ready trước. Bài mất khoảng 45 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu. @sec:g7-recall liệt kê những gì cuốn sách nhắc lại từ các cuốn sách trước.
 
 ## Một chương diễn ra thế nào
 

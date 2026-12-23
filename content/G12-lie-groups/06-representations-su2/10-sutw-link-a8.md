@@ -16,7 +16,7 @@ The group $G$ of the rotations of a cube has $24$ elements: the identity, $6$ tu
 | $V_6$ | $7$ | $-1$ | $1$ | $-1$ | $3$ |
 | $V_8$ | $9$ | $1$ | $0$ | $1$ | $4$ |
 
-By @cor:chor-multiplicity the mean of $\chi^2$ is the sum of the squares of the multiplicities. For the values $1$, $2$, $3$ this sum shows the number of parts, and all parts are different. So $V_2$ stays irreducible (@thm:chor-irreducibility), like $V_0$, $V_4$ has two parts and $V_6$ has three. The parts of $V_4 = \mathcal{H}_2$ are the span of $x^2 - y^2$ and $y^2 - z^2$ and the span of $xy$, $yz$ and $zx$, so $5 = 2 + 3$.
+By @cor:chor-multiplicity the mean of $\chi^2$ is the sum of the squares of the multiplicities. For the values $1$, $2$, $3$ this sum shows the number of parts, and all parts are different. So $V_2$, like $V_0$, stays irreducible (@thm:chor-irreducibility), $V_4$ has two parts and $V_6$ has three. The parts of $V_4 = \mathcal{H}_2$ are the span of $x^2 - y^2$ and $y^2 - z^2$ and the span of $xy$, $yz$ and $zx$, so $5 = 2 + 3$.
 
 For $V_8$ the value $4$ can mean four different parts or one part twice. The mean of $\chi$ is the dimension of the space of the fixed vectors. For $V_8$ it is $\frac{1}{24}(9 + 6 + 0 + 9) = 1$, so one part has the multiplicity $1$, and there are four different parts. The fixed vector in $V_8 = \mathcal{H}_4$ is
 $$ x^4 + y^4 + z^4 - \tfrac35(x^2 + y^2 + z^2)^2 , $$ {#eq:sutw-cube}

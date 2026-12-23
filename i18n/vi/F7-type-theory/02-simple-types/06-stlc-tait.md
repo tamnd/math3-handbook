@@ -1,7 +1,7 @@
 ---
 title: Phương pháp của Tait
 source: content/F7-type-theory/02-simple-types/06-stlc-tait.md
-source_hash: "bb954146"
+source_hash: "aef9b378"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Nếu $P \to_\beta P'$, thì $P[x := N] \to_\beta P'[x := N]$ với mọi hạng
 :::
 
 ::: proof
-Bằng quy nạp theo định nghĩa của $\to_\beta$. Với một bước tại gốc, $P = (\lambda y.Q) R$ và $P' = Q[y := R]$, với $y$ được đổi tên để $y \ne x$ và $y \notin \operatorname{FV}(N)$. Khi đó $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, hạng thức bước tới $Q[x := N][y := R[x := N]]$, và đây là $Q[y := R][x := N] = P'[x := N]$ theo bổ đề thế @thm:ulc-substitution-lemma. Một bước bên trong một phần của $P$ trở thành một bước bên trong cùng phần đó của $P[x := N]$, theo giả thiết quy nạp.
+Bằng quy nạp theo định nghĩa của $\to_\beta$. Với một bước tại gốc, $P = (\lambda y.Q) R$ và $P' = Q[y := R]$, với $y$ được đổi tên để $y \ne x$ và $y \notin \operatorname{FV}(N)$. Khi đó $P[x := N] = (\lambda y.Q[x := N])(R[x := N])$, hạng thức bước tới $Q[x := N][y := R[x := N]]$, và đây là $Q[y := R][x := N] = P'[x := N]$ theo bổ đề thế (@thm:ulc-substitution-lemma). Một bước bên trong một phần của $P$ trở thành một bước bên trong cùng phần đó của $P[x := N]$, theo giả thiết quy nạp.
 :::
 
 ::: lean lem:stlc-subst-step

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T2-algebraic-number-theory/06-class-group/solutions.md
-source_hash: "18a0dc81"
+source_hash: "aaf2ed6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcls-finite
-1. Với $\mathbb{Q}(\sqrt{-11})$ ta có $d_K = -11$ và $M_K = \frac2\pi\sqrt{11} = 2.111\ldots$. Đa thức $t^2 - t + 3$ của $\frac12(1 + \sqrt{-11})$ không có nghiệm modulo $2$, nên $2$ là quán tính, và không có iđêan nào có chuẩn $2$. Vậy $\mathcal{O}_K$ là iđêan duy nhất dưới cận. Với $\mathbb{Q}(\sqrt{13})$ ta có $M_K = \frac12\sqrt{13} = 1.802\ldots < 2$.
+1. Với $\mathbb{Q}(\sqrt{-11})$ ta có $d_K = -11$ và $M_K = \frac2\pi\sqrt{11} = 2.111\ldots$. Đa thức $t^2 - t + 3$ của $\frac12(1 + \sqrt{-11})$ không có nghiệm modulo $2$, nên $2$ là trơ, và không có iđêan nào có chuẩn $2$. Vậy $\mathcal{O}_K$ là iđêan duy nhất dưới cận. Với $\mathbb{Q}(\sqrt{13})$ ta có $M_K = \frac12\sqrt{13} = 1.802\ldots < 2$.
 2. Khi đó $\mathfrak{c}$ nằm trong lớp $c^{-1}$. Mỗi lớp là nghịch đảo của một lớp, nên khi $c$ chạy qua mọi lớp, $c^{-1}$ cũng vậy. Vậy các iđêan nhỏ vẫn gặp mọi lớp.
 3. Cấp chia hết $4$ và $6$, nên nó chia hết $2$. Nó là $1$ hoặc $2$.
 :::
@@ -34,8 +34,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcls-equations
-1. Các số có dạng $3a^2 \pm 1$ đến $30$ là $2, 4, 11, 13, 26, 28$. Các số $4$ và $28$ có nhân tử bình phương, $11 \equiv 3 \pmod 4$, và $26$ có số lớp $6$. Vậy câu trả lời là $d = 2$ và $d = 13$.
-2. Nó được dùng hai lần. Vành các số nguyên là $\mathbb{Z}[\sqrt{-d}]$ chỉ khi $d$ không có nhân tử bình phương. Và một số nguyên tố lẻ chia hết cả hai thừa số sẽ có bình phương chia hết $d$.
+1. Các số có dạng $3a^2 \pm 1$ đến $30$ là $2, 4, 11, 13, 26, 28$. Các số $4$ và $28$ có ước chính phương lớn hơn 1, $11 \equiv 3 \pmod 4$, và $26$ có số lớp $6$. Vậy câu trả lời là $d = 2$ và $d = 13$.
+2. Nó được dùng hai lần. Vành các số nguyên là $\mathbb{Z}[\sqrt{-d}]$ chỉ khi $d$ không có ước chính phương. Và một số nguyên tố lẻ chia hết cả hai thừa số sẽ có bình phương chia hết $d$.
 3. Vành là $\mathbb{Z}[i]$ với $h_K = 1$. Như trước, $y$ lẻ và các thừa số nguyên tố cùng nhau. Các phần tử khả nghịch giờ là $\pm1$ và $\pm i$, và tất cả đều là lập phương, vì $i = (-i)^3$. Vậy lại có $b(3a^2 - b^2) = 1$. Với $b = 1$ ta được $3a^2 = 2$, điều không thể xảy ra. Với $b = -1$ ta được $3a^2 = 0$. Vậy $a = 0$, và nghiệm duy nhất là $(0, 1)$.
 :::
 
@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fcls-minus-6
-Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-6}]$, $d_K = -24$ và $M_K = \frac2\pi\sqrt{24} = 3.118\ldots$. Các số nguyên tố $2$ và $3$ chia hết $d_K$, nên chúng rẽ nhánh, và các phần tử sinh là các lớp của $\mathfrak{p}_2 = (2, \sqrt{-6})$ và $\mathfrak{p}_3 = (3, \sqrt{-6})$.
+Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-6}]$, $d_K = -24$ và $M_K = \frac2\pi\sqrt{24} = 3.118\ldots$. Các số nguyên tố $2$ và $3$ chia hết $d_K$, nên chúng phân nhánh, và các phần tử sinh là các lớp của $\mathfrak{p}_2 = (2, \sqrt{-6})$ và $\mathfrak{p}_3 = (3, \sqrt{-6})$.
 
 *Các quan hệ.* $\mathfrak{p}_2^2 = (2)$ và $\mathfrak{p}_3^2 = (3)$. Số $\sqrt{-6}$ có chuẩn $6$ và nằm trong cả hai iđêan nguyên tố, nên $(\sqrt{-6}) = \mathfrak{p}_2\mathfrak{p}_3$. Vậy $[\mathfrak{p}_3] = [\mathfrak{p}_2]$, và $h_K \leq 2$.
 
@@ -66,13 +66,13 @@ Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-6}]$, $d_K = -24$ và $M_K = \frac2\pi
 :::
 
 ::: solution exr:fcls-minus-two
-Số $2$ không có nhân tử bình phương và $2 \not\equiv 3 \pmod 4$. Số lớp của $\mathbb{Q}(\sqrt{-2})$ là $1$, vì $M_K < 2$. Và $2 = 3 \cdot 1^2 - 1$, nên $a = 1$. Khi đó $y = 1 + 2 = 3$ và $x = \pm1(1 - 6) = \mp5$. Không có nghiệm nào khác.
+Số $2$ không có ước chính phương và $2 \not\equiv 3 \pmod 4$. Số lớp của $\mathbb{Q}(\sqrt{-2})$ là $1$, vì $M_K < 2$. Và $2 = 3 \cdot 1^2 - 1$, nên $a = 1$. Khi đó $y = 1 + 2 = 3$ và $x = \pm1(1 - 6) = \mp5$. Không có nghiệm nào khác.
 
 Chứng minh trong T1 là cùng chứng minh đó với các số thay cho các iđêan. Vành $\mathbb{Z}[\sqrt{-2}]$ có tính phân tích duy nhất, nên các thừa số nguyên tố cùng nhau của một lập phương là các lập phương, sai khác các phần tử khả nghịch, và không cần bước với $\mathfrak{a}$. Phương trình $b(3a^2 - 2b^2) = 1$ thì giống hệt.
 :::
 
 ::: solution exr:fcls-minus-163
-Ở đây $d_K = -163$ và $M_K = \frac2\pi\sqrt{163}$. Vì $163 < 169$ và $\pi > 3$, ta có $M_K < \frac23 \cdot 13 < 9$. Vậy chỉ cần tìm các iđêan nguyên tố có chuẩn nhiều nhất là $8$. Chúng nằm trên $2$, $3$, $5$ và $7$. Đa thức tối tiểu của $\omega = \frac12(1 + \sqrt{-163})$ là $t^2 - t + 41$. Với $t = 0, 1, 2, 3, 4, 5, 6$, các giá trị của nó là $41, 41, 43, 47, 53, 61, 71$. Không giá trị nào chia hết cho $2$, $3$, $5$ hoặc $7$. Vậy đa thức không có nghiệm modulo các số nguyên tố này, và chúng là quán tính (@thm:ramk-kummer-dedekind). Các chuẩn của chúng là $4$, $9$, $25$ và $49$. Iđêan nguyên tố duy nhất có chuẩn nhiều nhất là $8$ là iđêan chính $(2)$. Theo @prop:fcls-generators, $h_K = 1$.
+Ở đây $d_K = -163$ và $M_K = \frac2\pi\sqrt{163}$. Vì $163 < 169$ và $\pi > 3$, ta có $M_K < \frac23 \cdot 13 < 9$. Vậy chỉ cần tìm các iđêan nguyên tố có chuẩn nhiều nhất là $8$. Chúng nằm trên $2$, $3$, $5$ và $7$. Đa thức tối tiểu của $\omega = \frac12(1 + \sqrt{-163})$ là $t^2 - t + 41$. Với $t = 0, 1, 2, 3, 4, 5, 6$, các giá trị của nó là $41, 41, 43, 47, 53, 61, 71$. Không giá trị nào chia hết cho $2$, $3$, $5$ hoặc $7$. Vậy đa thức không có nghiệm modulo các số nguyên tố này, và chúng là trơ (@thm:ramk-kummer-dedekind). Các chuẩn của chúng là $4$, $9$, $25$ và $49$. Iđêan nguyên tố duy nhất có chuẩn nhiều nhất là $8$ là iđêan chính $(2)$. Theo @prop:fcls-generators, $h_K = 1$.
 :::
 
 ::: solution exr:fcls-generators
@@ -81,7 +81,7 @@ Chứng minh trong T1 là cùng chứng minh đó với các số thay cho các 
 :::
 
 ::: solution exr:fcls-minus-21
-Vì $-21 \equiv 3 \pmod 4$, ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-21}]$, $d_K = -84$ và $M_K = \frac2\pi\sqrt{84} = 5.834\ldots$. Các số nguyên tố $2$ và $3$ rẽ nhánh, với $\mathfrak{p}_2 = (2, 1 + \sqrt{-21})$ và $\mathfrak{p}_3 = (3, \sqrt{-21})$. Vì $-21 \equiv 2^2 \pmod 5$, số nguyên tố $5$ phân rã thành $\mathfrak{p}_5 = (5, 2 + \sqrt{-21})$ và $\mathfrak{p}_5' = (5, 2 - \sqrt{-21})$.
+Vì $-21 \equiv 3 \pmod 4$, ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{-21}]$, $d_K = -84$ và $M_K = \frac2\pi\sqrt{84} = 5.834\ldots$. Các số nguyên tố $2$ và $3$ phân nhánh, với $\mathfrak{p}_2 = (2, 1 + \sqrt{-21})$ và $\mathfrak{p}_3 = (3, \sqrt{-21})$. Vì $-21 \equiv 2^2 \pmod 5$, số nguyên tố $5$ phân rã thành $\mathfrak{p}_5 = (5, 2 + \sqrt{-21})$ và $\mathfrak{p}_5' = (5, 2 - \sqrt{-21})$.
 
 *Các quan hệ.* $\mathfrak{p}_2^2 = (2)$ và $\mathfrak{p}_3^2 = (3)$. Số $2 + \sqrt{-21}$ có chuẩn $25$, nằm trong $\mathfrak{p}_5$ và không chia hết cho $5$. Vậy $(2 + \sqrt{-21}) = \mathfrak{p}_5^2$, và $[\mathfrak{p}_5'] = [\mathfrak{p}_5]^{-1} = [\mathfrak{p}_5]$. Số $3 + \sqrt{-21}$ có chuẩn $30$. Vậy iđêan của nó là tích của $\mathfrak{p}_2$, $\mathfrak{p}_3$ và một trong hai iđêan nguyên tố trên $5$. Vậy $[\mathfrak{p}_5] = [\mathfrak{p}_2][\mathfrak{p}_3]$. Nhóm gồm $1$, $[\mathfrak{p}_2]$, $[\mathfrak{p}_3]$ và $[\mathfrak{p}_2\mathfrak{p}_3]$, và mọi bình phương là $1$.
 
@@ -97,7 +97,7 @@ Ta có $\omega^2 - \omega + 12 = 0$, $\operatorname{N}(x + y\omega) = x^2 + xy +
 :::
 
 ::: solution exr:fcls-minus-146
-Số $146 = 2 \cdot 73$ không có nhân tử bình phương và $146 \equiv 2 \pmod 4$. Số lớp $16$ không chia hết cho $3$. Vậy @thm:fcls-cubes áp dụng được. Ta có $146 = 3 \cdot 49 - 1$, nên $a = 7$. Khi đó $y = 49 + 146 = 195$ và $x = \pm7(49 - 438) = \mp2723$. Vậy các nghiệm nguyên là $(\pm2723, 195)$. Kiểm tra: $2723^2 + 146 = 7414729 + 146 = 7414875 = 195^3$.
+Số $146 = 2 \cdot 73$ không có ước chính phương và $146 \equiv 2 \pmod 4$. Số lớp $16$ không chia hết cho $3$. Vậy @thm:fcls-cubes áp dụng được. Ta có $146 = 3 \cdot 49 - 1$, nên $a = 7$. Khi đó $y = 49 + 146 = 195$ và $x = \pm7(49 - 438) = \mp2723$. Vậy các nghiệm nguyên là $(\pm2723, 195)$. Kiểm tra: $2723^2 + 146 = 7414729 + 146 = 7414875 = 195^3$.
 :::
 
 ::: solution exr:fcls-cbrt-2
@@ -107,7 +107,7 @@ Số nguyên tố duy nhất không vượt quá cận là $2$, và $x^3 - 2 \eq
 :::
 
 ::: solution exr:fcls-sqrt-82
-1. Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{82}]$, $d_K = 328$ và $M_K = \frac12\sqrt{328} = 9.055\ldots$. Số nguyên tố $2$ rẽ nhánh. Vì $82 \equiv 1 \pmod 3$, số nguyên tố $3$ phân rã thành $\mathfrak{p}_3$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{82})$. Vì $82 \equiv 2 \pmod 5$ và $82 \equiv 5 \pmod 7$ không phải là các số chính phương, $5$ và $7$ là quán tính, với các chuẩn $25$ và $49$. Vậy các phần tử sinh là các lớp của $\mathfrak{p}_2$, $\mathfrak{p}_3$ và $\mathfrak{p}_3'$, và $[\mathfrak{p}_3'] = [\mathfrak{p}_3]^{-1}$.
+1. Ta có $\mathcal{O}_K = \mathbb{Z}[\sqrt{82}]$, $d_K = 328$ và $M_K = \frac12\sqrt{328} = 9.055\ldots$. Số nguyên tố $2$ phân nhánh. Vì $82 \equiv 1 \pmod 3$, số nguyên tố $3$ phân rã thành $\mathfrak{p}_3$ và $\mathfrak{p}_3' = (3, 1 - \sqrt{82})$. Vì $82 \equiv 2 \pmod 5$ và $82 \equiv 5 \pmod 7$ không phải là các số chính phương, $5$ và $7$ là trơ, với các chuẩn $25$ và $49$. Vậy các phần tử sinh là các lớp của $\mathfrak{p}_2$, $\mathfrak{p}_3$ và $\mathfrak{p}_3'$, và $[\mathfrak{p}_3'] = [\mathfrak{p}_3]^{-1}$.
 
  Số $1 + \sqrt{82}$ có chuẩn $-81$. Nó nằm trong $\mathfrak{p}_3$ và không chia hết cho $3$, nên $(1 + \sqrt{82}) = \mathfrak{p}_3^4$. Số $10 + \sqrt{82} = 9 + (1 + \sqrt{82})$ có chuẩn $18$. Nó cũng nằm trong $\mathfrak{p}_3$ và không chia hết cho $3$, nên $(10 + \sqrt{82}) = \mathfrak{p}_2\mathfrak{p}_3^2$. Vậy $[\mathfrak{p}_2] = [\mathfrak{p}_3]^{-2}$. Vậy $[\mathfrak{p}_3]$ sinh ra nhóm, và lũy thừa bậc bốn của nó là $1$.
 2. Chỉ cần chứng tỏ rằng $\mathfrak{p}_3^2$ không phải là iđêan chính. Chuẩn của nó là $n = 9$. Số $\varepsilon = 9 + \sqrt{82} = 18.05\ldots$ có chuẩn $81 - 82 = -1$, nên nó là một phần tử khả nghịch. Nếu $\mathfrak{p}_3^2$ là iđêan chính, nó có một phần tử sinh $\gamma = x + y\sqrt{82}$ với $2\lvert y\rvert\sqrt{82} < 2\sqrt{9\varepsilon}$. Vậy $\lvert y\rvert < \sqrt{9 \cdot 18.06/82} < 1.41$, và $y \in \{-1, 0, 1\}$. Với $y = \pm1$ ta cần $x^2 = 82 \pm 9$, tức là $91$ hoặc $73$, và đó không phải là các số chính phương. Với $y = 0$ ta được $x^2 = 9$ và $\gamma = \pm3$. Nhưng $(3) = \mathfrak{p}_3\mathfrak{p}_3'$ khác với $\mathfrak{p}_3^2$. Vậy $\mathfrak{p}_3^2$ không phải là iđêan chính, cấp của $[\mathfrak{p}_3]$ là $4$, và $\operatorname{Cl}(K)$ là nhóm cyclic cấp $4$.
@@ -167,7 +167,7 @@ Vậy chuẩn là $-69/-3 = 23$.
 | giả thuyết | | $0.440$ | $0.240$ | $0.163$ |
 
  Các tỉ lệ vẫn thấp hơn các giá trị của giả thuyết, và từ $10^3$ đến $10^4$ cả ba đều tăng. Điều này không mâu thuẫn với giả thuyết, nhưng nó cũng không phải là chứng minh.
-3. Cho $D = \lvert d_K\rvert$, và cho $p$ là số nguyên tố nhỏ nhất chia hết $d_K$. Nó rẽ nhánh, nên $(p) = \mathfrak{p}^2$ với một iđêan nguyên tố $\mathfrak{p}$ có chuẩn $p$. Ta chứng tỏ rằng $\mathfrak{p}$ không phải là iđêan chính. Khi đó $[\mathfrak{p}]$ có cấp $2$, và $h_K$ chẵn. Một phần tử sinh $\frac12(x + y\sqrt{d_K})$ sẽ cho $x^2 + Dy^2 = 4p$. Trường hợp $y = 0$ không thể xảy ra, vì $4p$ không phải là số chính phương. Vậy $D \leq 4p$. Cho $q > p$ là một ước nguyên tố khác của $d_K$. Nếu $p = 2$, thì $d_K$ là một bội của $4q$ với $q \geq 3$, nên $D \geq 12 > 8$. Nếu $p \geq 3$, thì $q \geq 5$, nên $D \geq pq \geq 5p > 4p$. Cả hai trường hợp mâu thuẫn với $D \leq 4p$.
+3. Cho $D = \lvert d_K\rvert$, và cho $p$ là số nguyên tố nhỏ nhất chia hết $d_K$. Nó phân nhánh, nên $(p) = \mathfrak{p}^2$ với một iđêan nguyên tố $\mathfrak{p}$ có chuẩn $p$. Ta chứng tỏ rằng $\mathfrak{p}$ không phải là iđêan chính. Khi đó $[\mathfrak{p}]$ có cấp $2$, và $h_K$ chẵn. Một phần tử sinh $\frac12(x + y\sqrt{d_K})$ sẽ cho $x^2 + Dy^2 = 4p$. Trường hợp $y = 0$ không thể xảy ra, vì $4p$ không phải là số chính phương. Vậy $D \leq 4p$. Cho $q > p$ là một ước nguyên tố khác của $d_K$. Nếu $p = 2$, thì $d_K$ là một bội của $4q$ với $q \geq 3$, nên $D \geq 12 > 8$. Nếu $p \geq 3$, thì $q \geq 5$, nên $D \geq pq \geq 5p > 4p$. Cả hai trường hợp mâu thuẫn với $D \leq 4p$.
 
  Vậy với $p = 2$, số các ước nguyên tố của $d_K$ chi phối tình hình, và tỉ lệ của các trường có số lớp chẵn tiến tới $1$. Giả thuyết nói về phần của nhóm lớp mà không quy tắc nào như vậy giải thích được.
 :::
@@ -176,11 +176,11 @@ Vậy chuẩn là $-69/-3 = 23$.
 Chương trình là `Group` trong @alg:fcls-class-group, được gọi với một cỡ tìm kiếm tăng gấp đôi cho đến khi nhóm hữu hạn và có cấp mà `Classes` cho. Có $243$ trường, $122$ trường ảo (kể cả $d = -1$) và $121$ trường thực. Mọi nhóm là nhóm cyclic, trừ $37$ trường hợp sau.
 
 | Nhóm | $d$ |
-| --- | --- |
-| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195, -190, -177, -133, -130, -102, -93, -85, -78, -70, -57, -42, -33, -30, -21, 130, 170, 195$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154, -145, -141, -138, -114, -77, -69, -66, -65$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186, -182, -174, -170, -129, -110$ |
-| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185, -161$ |
+| --- | --------- |
+| $\mathbb{Z}/2 \times \mathbb{Z}/2$ | $-195$, $-190$, $-177$, $-133$, $-130$, $-102$, $-93$, $-85$, $-78$, $-70$, $-57$, $-42$, $-33$, $-30$, $-21$, $130$, $170$, $195$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/4$ | $-154$, $-145$, $-141$, $-138$, $-114$, $-77$, $-69$, $-66$, $-65$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/6$ | $-186$, $-182$, $-174$, $-170$, $-129$, $-110$ |
+| $\mathbb{Z}/2 \times \mathbb{Z}/8$ | $-185$, $-161$ |
 | $\mathbb{Z}/2 \times \mathbb{Z}/2 \times \mathbb{Z}/2$ | $-165, -105$ |
 
 Các cấp được kiểm tra bằng các dạng rút gọn của Chương 8, trong hàm `ClassNumber` của gói `quadratic`. Hai chương trình không có đoạn mã chung nào, và chúng khớp nhau với cả $243$ trường. Phép thử `TestTable` của gói `classgroup` lặp lại điều này.

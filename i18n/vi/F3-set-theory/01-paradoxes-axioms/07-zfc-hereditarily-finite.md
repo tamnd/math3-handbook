@@ -79,7 +79,7 @@ Hai ánh xạ $c$ và $d$ là các phép đệ quy trên cây và trên bit.
 2. decode($n$): đặt $x = \emptyset$; với mỗi $i$ mà bit $i$ của $n$ bằng 1: thêm decode($i$) vào $x$; trả về $x$
 :::
 
-Gói examples/F3/hfset lưu một tập dưới dạng một `Tree`, lát cắt các phần tử của nó, và một mã dưới dạng một `*big.Int`, vì các mã tăng rất nhanh. Đặt một bit đã được đặt thì không làm gì, nên một phần tử được liệt kê hai lần chỉ được tính một lần, đúng như tiên đề mở rộng đòi hỏi.
+Gói examples/F3/hfset lưu một tập dưới dạng một `Tree`, lát cắt các phần tử của nó, và một mã dưới dạng một `*big.Int`, vì các mã tăng rất nhanh. Đặt một bit đã được đặt thì không làm gì, nên một phần tử được liệt kê hai lần chỉ được tính một lần, đúng như tiên đề ngoại diên đòi hỏi.
 
 ```go file=examples/F3/hfset/hfset.go region=encode
 n := new(big.Int)
@@ -147,7 +147,7 @@ Mỗi tiên đề của ZFC trừ tiên đề vô hạn đều đúng trong $\ma
 ::: proof
 Ta dùng @lem:zfc-stages và @thm:zfc-ackermann. Các phần tử của các tập hữu hạn di truyền là hữu hạn di truyền, và một tập hữu hạn $x \subseteq \mathrm{HF}$ thuộc $\mathrm{HF}$: mỗi phần tử nằm trong một $H_{n}$ nào đó, lấy $n$ lớn hơn tất cả chúng, và khi đó $x \subseteq H_n$, nên $x \in H_{n+1}$.
 
-*Mở rộng.* Nếu $x, y \in \mathrm{HF}$ có cùng các phần tử hữu hạn di truyền, thì chúng có cùng các phần tử, vì mọi phần tử của chúng đều hữu hạn di truyền. Vậy $x = y$.
+*Ngoại diên.* Nếu $x, y \in \mathrm{HF}$ có cùng các phần tử hữu hạn di truyền, thì chúng có cùng các phần tử, vì mọi phần tử của chúng đều hữu hạn di truyền. Vậy $x = y$.
 
 *Tách.* Với $x \in \mathrm{HF}$ và một công thức $\varphi$, tập $\{y \in x : \varphi(y) \text{ holds in } \mathrm{HF}\}$ là một tập con hữu hạn của $\mathrm{HF}$, nên nó thuộc $\mathrm{HF}$.
 

@@ -133,7 +133,7 @@ Số `c = -(μ / ν)` chính là nhân tử $\lambda$. Trong $\mathbb{R}^n$, án
 
 ::: solution exr:lag-second-order
 1. Đặt $\varphi(t) = f(\boldsymbol{\gamma}(t))$. Dùng quy tắc dây chuyền hai lần, $\varphi''(0) = \mathbf{v} \cdot H_f(\mathbf{a}) \mathbf{v} + \nabla f(\mathbf{a}) \cdot \boldsymbol{\gamma}''(0)$. Tương tự, $g(\boldsymbol{\gamma}(t)) = c$ cho $0 = \mathbf{v} \cdot H_g(\mathbf{a}) \mathbf{v} + \nabla g(\mathbf{a}) \cdot \boldsymbol{\gamma}''(0)$. Trừ $\lambda$ lần đẳng thức thứ hai khỏi đẳng thức thứ nhất. Các số hạng chứa $\boldsymbol{\gamma}''(0)$ triệt tiêu, vì $\nabla f(\mathbf{a}) = \lambda \nabla g(\mathbf{a})$, và $H_f - \lambda H_g = H_L$.
-2. $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{v} = \lambda \nabla g(\mathbf{a}) \cdot \mathbf{v} = 0$, vì $\nabla g(\mathbf{a}) \cdot \mathbf{v}$ là đạo hàm của $g(\boldsymbol{\gamma}(t)) = c$. Vậy $\varphi'(0) = 0$ và $\varphi''(0) < 0$, và tiêu chuẩn đạo hàm cấp hai của N1 cho một cực đại địa phương chặt.
+2. $\varphi'(0) = \nabla f(\mathbf{a}) \cdot \mathbf{v} = \lambda \nabla g(\mathbf{a}) \cdot \mathbf{v} = 0$, vì $\nabla g(\mathbf{a}) \cdot \mathbf{v}$ là đạo hàm của $g(\boldsymbol{\gamma}(t)) = c$. Vậy $\varphi'(0) = 0$ và $\varphi''(0) < 0$, và tiêu chuẩn đạo hàm cấp hai của N1 cho một cực đại địa phương ngặt.
 3. Ở đây $\lambda = \tfrac12$, $H_f = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, $H_g = 2I$, nên $H_L = \begin{pmatrix} -1 & 1 \\ 1 & -1 \end{pmatrix}$. Vận tốc là $\mathbf{v} = (-1, 1)$, và $\mathbf{v} \cdot H_L \mathbf{v} = -4$. Tính trực tiếp, $f(\boldsymbol{\gamma}(t)) = 2\cos(\pi/4 + t)\sin(\pi/4 + t) = \sin(\pi/2 + 2t) = \cos 2t$, hàm có đạo hàm cấp hai tại 0 bằng $-4$.
 :::
 

@@ -26,7 +26,7 @@ Cho $A$ và $B$ là các ma trận cỡ $n \times n$ trên một trường $F$. 
 3, 4 và 5. Các ma trận tương đương có cùng dạng chuẩn Smith, theo @prop:snf-minors. Các ma trận có cùng dạng chuẩn Smith $D$ đều tương đương với $D$, nên tương đương với nhau. Dạng chuẩn Smith của $xI - A$ là $\operatorname{diag}(1, \dots, 1, d_1, \dots, d_s)$ với $n - s$ số một, nên nó được xác định bởi các nhân tử bất biến và cỡ $n$.
 :::
 
-Ta gọi các nhân tử bất biến $d_1, \dots, d_s$ của $A$ là **các bất biến đồng dạng** của nó. Định lý nói rằng chúng tạo thành một danh sách đầy đủ các bất biến cho tính đồng dạng. Hai ma trận đồng dạng khi và chỉ khi danh sách của chúng trùng nhau, và mỗi danh sách $d_1 \mid \dots \mid d_s$ các đa thức đơn khởi có bậc ít nhất $1$ với $\deg d_1 + \dots + \deg d_s = n$ đều xuất hiện, là danh sách của $C(d_1) \oplus \dots \oplus C(d_s)$. Vậy các lớp đồng dạng của các ma trận cỡ $n \times n$ trên $F$ tương ứng một đối một với các danh sách như vậy.
+Ta gọi các nhân tử bất biến $d_1, \dots, d_s$ của $A$ là **các bất biến đồng dạng** của nó. Định lý nói rằng chúng tạo thành một danh sách đầy đủ các bất biến cho tính đồng dạng. Hai ma trận đồng dạng khi và chỉ khi danh sách của chúng trùng nhau, và mỗi danh sách $d_1 \mid \dots \mid d_s$ các đa thức monic có bậc ít nhất $1$ với $\deg d_1 + \dots + \deg d_s = n$ đều xuất hiện, là danh sách của $C(d_1) \oplus \dots \oplus C(d_s)$. Vậy các lớp đồng dạng của các ma trận cỡ $n \times n$ trên $F$ tương ứng một đối một với các danh sách như vậy.
 
 Đa thức đặc trưng và đa thức tối tiểu không đủ. Chúng là $d_1 \cdots d_s$ và $d_s$ (@sec:canf-cayley-hamilton), và các danh sách khác nhau có thể có chung cả hai.
 
@@ -50,7 +50,7 @@ Cho $F \subseteq E$ là các trường, và cho $A$ và $B$ là các ma trận c
 :::
 
 ::: proof
-1. Cho $D = P(xI - A)Q$ là dạng chuẩn Smith trên $F[x]$, với $P$ và $Q$ khả nghịch trên $F[x]$. Nghịch đảo của $P$ và $Q$ có các phần tử trong $F[x] \subseteq E[x]$, nên $P$ và $Q$ cũng khả nghịch trên $E[x]$. Các phần tử trên đường chéo của $D$ đơn khởi, và mỗi phần tử chia hết phần tử tiếp theo trong $F[x]$, nên cũng trong $E[x]$. Vậy $D$ là một dạng chuẩn Smith của $xI - A$ trên $E[x]$. Theo @prop:snf-minors, nó là dạng duy nhất có các phần tử đơn khởi.
+1. Cho $D = P(xI - A)Q$ là dạng chuẩn Smith trên $F[x]$, với $P$ và $Q$ khả nghịch trên $F[x]$. Nghịch đảo của $P$ và $Q$ có các phần tử trong $F[x] \subseteq E[x]$, nên $P$ và $Q$ cũng khả nghịch trên $E[x]$. Các phần tử trên đường chéo của $D$ monic, và mỗi phần tử chia hết phần tử tiếp theo trong $F[x]$, nên cũng trong $E[x]$. Vậy $D$ là một dạng chuẩn Smith của $xI - A$ trên $E[x]$. Theo @prop:snf-minors, nó là dạng duy nhất có các phần tử monic.
 
 2. Nếu $A$ và $B$ đồng dạng trên $F$, chúng đồng dạng trên $E$ với cùng $S$. Ngược lại, nếu chúng đồng dạng trên $E$, thì theo @thm:canf-similarity trên $E$, chúng có cùng các nhân tử bất biến trên $E$. Theo phần 1, đó là các nhân tử bất biến của chúng trên $F$, và @thm:canf-similarity trên $F$ cho thấy chúng đồng dạng trên $F$.
 :::

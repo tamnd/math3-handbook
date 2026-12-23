@@ -23,7 +23,7 @@ Trong Lean, hãy chứng minh bằng `decide` rằng tập các cặp $(x, y) \i
 :::
 
 ::: exercise exr:ecff-no-twenty {level=1}
-Hãy chứng minh rằng không có đường cong eliptic nào trên $\mathbb{F}_{11}$ có 20 điểm. Chặn Hasse cho phép những số điểm nào?
+Hãy chứng minh rằng không có đường cong eliptic nào trên $\mathbb{F}_{11}$ có 20 điểm. Cận Hasse cho phép những số điểm nào?
 :::
 
 ::: exercise exr:ecff-char-two {level=1}
@@ -43,7 +43,7 @@ Hãy chạy @alg:ecff-order cho $P = (0, 1)$ trên $y^2 = x^3 + x + 1$ trên $\m
 :::
 
 ::: exercise exr:ecff-all-f5 {level=2}
-Hãy đếm các điểm của $y^2 = x^3 + ax + b$ trên $\mathbb{F}_5$ với cả 25 cặp $(a, b)$. Những cặp nào không cho đường cong eliptic? Những số điểm nào xuất hiện, và có phải mọi số điểm mà chặn Hasse cho phép đều xuất hiện, như @thm:ecff-deuring dự đoán?
+Hãy đếm các điểm của $y^2 = x^3 + ax + b$ trên $\mathbb{F}_5$ với cả 25 cặp $(a, b)$. Những cặp nào không cho đường cong eliptic? Những số điểm nào xuất hiện, và có phải mọi số điểm mà cận Hasse cho phép đều xuất hiện, như @thm:ecff-deuring dự đoán?
 :::
 
 ::: exercise exr:ecff-37a-compute {level=2 compute=true}
@@ -51,7 +51,7 @@ Hãy chạy `Traces` từ `examples/T4/ecfp` trên $y^2 + y = x^3 - x$ với m�
 :::
 
 ::: exercise exr:ecff-degree-form {level=3}
-Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$. (a) Chứng minh rằng $\deg(r\varphi - s) = qr^2 - ars + s^2$ với mọi số nguyên $r$ và $s$. (b) Suy ra $qx^2 - axy + y^2 \ge 0$ với mọi số thực $x$ và $y$. (c) Suy ra chặn Hasse từ (b), không dùng @eq:ecff-cauchy-schwarz.
+Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$. (a) Chứng minh rằng $\deg(r\varphi - s) = qr^2 - ars + s^2$ với mọi số nguyên $r$ và $s$. (b) Suy ra $qx^2 - axy + y^2 \ge 0$ với mọi số thực $x$ và $y$. (c) Suy ra cận Hasse từ (b), không dùng @eq:ecff-cauchy-schwarz.
 :::
 
 ::: exercise exr:ecff-families {level=3}
@@ -67,11 +67,11 @@ Cho $p \equiv 3 \pmod 4$ và $E : y^2 = x^3 - x$ trên $\mathbb{F}_p$. Chứng m
 :::
 
 ::: exercise exr:ecff-supersingular-counts {level=3}
-Cho $p \ge 5$ và $E$ là một đường cong siêu kỳ dị trên $\mathbb{F}_p$. Tìm $\#E(\mathbb{F}_{p^n})$ với $n$ lẻ và với $n$ chẵn. Chứng minh rằng $E(\mathbb{F}_{p^n})$ đạt dấu bằng trong chặn Hasse trên $\mathbb{F}_{p^n}$ khi và chỉ khi $n$ chẵn.
+Cho $p \ge 5$ và $E$ là một đường cong siêu kỳ dị trên $\mathbb{F}_p$. Tìm $\#E(\mathbb{F}_{p^n})$ với $n$ lẻ và với $n$ chẵn. Chứng minh rằng $E(\mathbb{F}_{p^n})$ đạt dấu bằng trong cận Hasse trên $\mathbb{F}_{p^n}$ khi và chỉ khi $n$ chẵn.
 :::
 
 ::: exercise exr:ecff-hasse1936 {level=4 source=hasse1936}
-Hasse phát biểu định lý của ông dưới dạng giả thuyết Riemann cho hàm zeta [@hasse1936]. Bài tập này cho thấy một chặn yếu trên mọi mở rộng sẽ cho chặn đầy đủ. Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$, và cho $\alpha$, $\beta$ là các nghiệm của $T^2 - aT + q$, không dùng chặn Hasse. Giả sử có một hằng số $C$ sao cho $|\#E(\mathbb{F}_{q^n}) - q^n - 1| \le Cq^{n/2}$ với mọi $n \ge 1$. (a) Chứng minh rằng chuỗi $\sum_{n \ge 1} (\alpha^n + \beta^n) T^n$ hội tụ với số phức $|T| < q^{-1/2}$. (b) Chứng minh rằng trên miền đó nó bằng $\alpha T/(1 - \alpha T) + \beta T/(1 - \beta T)$, và suy ra $|\alpha|, |\beta| \le \sqrt{q}$. (c) Suy ra $|\alpha| = |\beta| = \sqrt{q}$ và $a^2 \le 4q$.
+Hasse phát biểu định lý của ông dưới dạng giả thuyết Riemann cho hàm zeta [@hasse1936]. Bài tập này cho thấy một cận yếu trên mọi mở rộng sẽ cho cận đầy đủ. Cho $E$ là một đường cong eliptic trên $\mathbb{F}_q$ với vết $a$, và cho $\alpha$, $\beta$ là các nghiệm của $T^2 - aT + q$, không dùng cận Hasse. Giả sử có một hằng số $C$ sao cho $|\#E(\mathbb{F}_{q^n}) - q^n - 1| \le Cq^{n/2}$ với mọi $n \ge 1$. (a) Chứng minh rằng chuỗi $\sum_{n \ge 1} (\alpha^n + \beta^n) T^n$ hội tụ với số phức $|T| < q^{-1/2}$. (b) Chứng minh rằng trên miền đó nó bằng $\alpha T/(1 - \alpha T) + \beta T/(1 - \beta T)$, và suy ra $|\alpha|, |\beta| \le \sqrt{q}$. (c) Suy ra $|\alpha| = |\beta| = \sqrt{q}$ và $a^2 \le 4q$.
 :::
 
 ::: exercise exr:ecff-deuring1941 {level=4 source=deuring1941}

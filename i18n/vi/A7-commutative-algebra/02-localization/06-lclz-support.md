@@ -22,7 +22,7 @@ Môđun $k[x]/(x)$ trên $k[x]$ “sống” tại điểm $(x)$: tại mọi i�
 ::: lean def:lclz-support
 :::
 
-Theo @prop:lclz-exact-local, $M = 0$ đúng khi $\operatorname{Supp} M$ rỗng. Với một môđun xyclic $A/I$, linh hóa tử là $I$. Theo @eq:lclz-quotient, $(A/I)_{\mathfrak{p}} = A_{\mathfrak{p}}/IA_{\mathfrak{p}}$, và theo @lem:lclz-ideals môđun này bằng $0$ đúng khi $I$ giao với $A \setminus \mathfrak{p}$, tức là khi $I \not\subseteq \mathfrak{p}$. Vậy
+Theo @prop:lclz-exact-local, $M = 0$ đúng khi $\operatorname{Supp} M$ rỗng. Với một môđun cyclic $A/I$, linh hóa tử là $I$. Theo @eq:lclz-quotient, $(A/I)_{\mathfrak{p}} = A_{\mathfrak{p}}/IA_{\mathfrak{p}}$, và theo @lem:lclz-ideals môđun này bằng $0$ đúng khi $I$ giao với $A \setminus \mathfrak{p}$, tức là khi $I \not\subseteq \mathfrak{p}$. Vậy
 $$ \operatorname{Supp}(A/I) = V(I) . $$ {#eq:lclz-supp-cyclic}
 
 ::: theorem thm:lclz-support (Giá của một môđun hữu hạn sinh)

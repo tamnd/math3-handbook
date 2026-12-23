@@ -12,7 +12,11 @@ from s2kit import NAMES, check, tint
 ROLL = (2, 5, 4)
 
 
-@figure("s2-game-biggest", size=(WIDE, 1.35), panels=2, ratios=(1, 1.2))
+ALT = ("(a) Roll three dice: the dice show 2, 5 and 4. (b) Make the biggest number: three boxes headed hundreds, "
+       "tens and ones hold the digits 5, 4 and 2.")
+
+
+@figure("s2-game-biggest", size=(WIDE, 1.35), panels=2, ratios=(1, 1.2), alt=ALT)
 def game(a, b):
     kid(a)
     kid(b)

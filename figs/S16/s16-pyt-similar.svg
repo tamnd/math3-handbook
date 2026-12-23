@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.37pt" height="108.14pt" viewBox="0 0 332.37 108.14">
 <!-- figure s16-pyt-similar from figs/S16/s16-pyt-proofs.py, function similar; fig:pyt-similar -->
-<metadata id="m3-figure">{"name": "s16-pyt-similar", "source": "figs/S16/s16-pyt-proofs.py", "function": "similar", "labels": ["fig:pyt-similar"], "sha256": "7a96869ec1693589d6ea5552f5aba2b104998934a1a069a0a7185a61d879c35e"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pyt-similar", "source": "figs/S16/s16-pyt-proofs.py", "function": "similar", "labels": ["fig:pyt-similar"], "sha256": "35f48506f54d76cc2c77af718ff2274808ac8b696a3b53942bc6e9247f4ae4cf", "alt": "(a) Right triangle ABC on the base AB, right angle at C; AC is b, BC a. A dashed height h from C to H; braces mark q under AH and p under HB. Arcs: blue at A, orange at B. (b) Triangles ACH and CBH apart, right angles at H; the arc at C is orange in ACH, blue in CBH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

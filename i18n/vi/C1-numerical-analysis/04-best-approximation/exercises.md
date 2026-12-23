@@ -35,11 +35,11 @@ Dùng @thm:bap-equioscillation để xác định mỗi khẳng định có đú
 :::
 
 ::: exercise exr:bap-strict-convex {level=2}
-Một chuẩn là lồi chặt nếu $\lVert u \rVert = \lVert v \rVert = 1$ và $u \ne v$ kéo theo $\lVert \frac{1}{2}(u + v) \rVert < 1$.
+Một chuẩn là lồi ngặt nếu $\lVert u \rVert = \lVert v \rVert = 1$ và $u \ne v$ kéo theo $\lVert \frac{1}{2}(u + v) \rVert < 1$.
 
-1. Chứng minh rằng với một chuẩn lồi chặt, xấp xỉ tốt nhất từ một không gian con hữu hạn chiều là duy nhất.
-2. Chứng minh rằng chuẩn 2 là lồi chặt.
-3. Chứng minh rằng chuẩn max trên $C[0, 1]$ không lồi chặt, với $u = 1$ và $v = x$.
+1. Chứng minh rằng với một chuẩn lồi ngặt, xấp xỉ tốt nhất từ một không gian con hữu hạn chiều là duy nhất.
+2. Chứng minh rằng chuẩn 2 là lồi ngặt.
+3. Chứng minh rằng chuẩn max trên $C[0, 1]$ không lồi ngặt, với $u = 1$ và $v = x$.
 :::
 
 ::: exercise exr:bap-nonhaar {level=2}

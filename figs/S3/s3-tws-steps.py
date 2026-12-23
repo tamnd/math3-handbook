@@ -12,7 +12,12 @@ H = 0.6
 Y2 = -1.9
 
 
-@figure("s3-tws-steps", size=(FULL, 2.4))
+ALT = ("Two bars of the same length, one over the other. Step 1: 3 equal parts, each 6, with a brace and a question "
+       "mark over the whole. Step 2: 18 over the whole; the bar is cut into a part of 7, labelled used, and a "
+       "longer part with a question mark, labelled remain.")
+
+
+@figure("s3-tws-steps", size=(FULL, 2.4), alt=ALT)
 def steps(c):
     kid(c)
     check("bought", 3 * 6, 18)

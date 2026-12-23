@@ -8,7 +8,11 @@ from mhb.figlib.school import kid
 from s3kit import LINE, berry, check
 
 
-@figure("s3-rem-opening", size=(2.6, 1.3))
+ALT = ("A box of strawberries in 3 rows: 5 in the top row, 5 in the middle row and 3 in the bottom row, lined up at "
+       "the left.")
+
+
+@figure("s3-rem-opening", size=(2.6, 1.3), alt=ALT)
 def opening(c):
     kid(c)
     n = 0

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.94pt" height="137.07pt" viewBox="0 0 276.94 137.07">
 <!-- figure s16-cop-slopes from figs/S16/s16-cop-figs.py, function slopes; fig:cop-slopes -->
-<metadata id="m3-figure">{"name": "s16-cop-slopes", "source": "figs/S16/s16-cop-figs.py", "function": "slopes", "labels": ["fig:cop-slopes"], "sha256": "47e9f2a9e43729e18e9b7ff5d0fb3a0607945c3365c477dff0dd52ab076b4038"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cop-slopes", "source": "figs/S16/s16-cop-figs.py", "function": "slopes", "labels": ["fig:cop-slopes"], "sha256": "fdeadbc882420dddd824c8a44523e3253b4435a651f0ed30b47be63fa69e56bb", "alt": "(a) Two parallel rising lines, each with a dashed slope triangle marked 2 across, 1 up. (b) Rising and falling lines perpendicular at P. Shaded PQR, Q above R, QR marked m1 minus m2; a dashed horizontal joins P to QR."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

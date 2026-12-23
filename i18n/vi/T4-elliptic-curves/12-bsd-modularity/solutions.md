@@ -102,7 +102,7 @@ Với $A + B = C$ và $ABC = (abc)^p$, biểu thức này bằng $16(abc)^{2p}$.
 :::
 
 ::: solution exr:bsdm-compute
-Gọi `Partial` một lần cho mỗi đường cong với 61 cận, lấy logarit, và dùng công thức hệ số góc $\sum(u_i - \bar{u})(v_i - \bar{v})/\sum(u_i - \bar{u})^2$ với $u_i = \log\log X_i$ và $v_i = \log P_E(X_i)$. Trên $10^3 \le X \le 10^6$ các hệ số góc là $-0.027$, $1.042$, $1.970$ và $3.089$. Trên 9 cận từ 10 tới $10^3$, với các giá trị của @fig:bsdm-opening, chúng là $0.093$, $1.129$, $2.440$ và $3.839$. Khoảng lớn hơn cho các hệ số góc gần với hạng hơn. Với $X$ nhỏ, vài nhân tử đầu tiên chiếm ưu thế, và hằng số $C_E$ làm nhòe hệ số góc.
+Gọi `Partial` một lần cho mỗi đường cong với 61 cận, lấy lôgarit, và dùng công thức hệ số góc $\sum(u_i - \bar{u})(v_i - \bar{v})/\sum(u_i - \bar{u})^2$ với $u_i = \log\log X_i$ và $v_i = \log P_E(X_i)$. Trên $10^3 \le X \le 10^6$ các hệ số góc là $-0.027$, $1.042$, $1.970$ và $3.089$. Trên 9 cận từ 10 tới $10^3$, với các giá trị của @fig:bsdm-opening, chúng là $0.093$, $1.129$, $2.440$ và $3.839$. Khoảng lớn hơn cho các hệ số góc gần với hạng hơn. Với $X$ nhỏ, vài nhân tử đầu tiên chiếm ưu thế, và hằng số $C_E$ làm nhòe hệ số góc.
 :::
 
 ::: solution exr:bsdm-l-eleven

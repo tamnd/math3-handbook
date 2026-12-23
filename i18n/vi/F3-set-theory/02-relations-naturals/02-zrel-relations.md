@@ -15,7 +15,7 @@ Với mọi tập $A$ và $B$ có đúng một tập mà các phần tử của 
 :::
 
 ::: proof
-Cho $a \in A$ và $b \in B$. Khi đó $\{a\}$ và $\{a, b\}$ là các tập con của $A \cup B$, nên chúng là phần tử của $\mathcal{P}(A \cup B)$. Vậy $(a, b) = \{\{a\}, \{a, b\}\}$ là một tập con của $\mathcal{P}(A \cup B)$, và là một phần tử của $\mathcal{P}(\mathcal{P}(A \cup B))$. Tiên đề tách với công thức $\exists a \in A \; \exists b \in B \; z = (a, b)$ cắt ra từ tập này các phần tử $z$ là cặp loại đó. Theo tiên đề mở rộng, chỉ có một tập như vậy.
+Cho $a \in A$ và $b \in B$. Khi đó $\{a\}$ và $\{a, b\}$ là các tập con của $A \cup B$, nên chúng là phần tử của $\mathcal{P}(A \cup B)$. Vậy $(a, b) = \{\{a\}, \{a, b\}\}$ là một tập con của $\mathcal{P}(A \cup B)$, và là một phần tử của $\mathcal{P}(\mathcal{P}(A \cup B))$. Tiên đề tách với công thức $\exists a \in A \; \exists b \in B \; z = (a, b)$ cắt ra từ tập này các phần tử $z$ là cặp loại đó. Theo tiên đề ngoại diên, chỉ có một tập như vậy.
 :::
 
 ::: lean prop:zrel-product-set
@@ -29,7 +29,7 @@ $$ A \times B = \{z \in \mathcal{P}(\mathcal{P}(A \cup B)) : \exists a \in A \; 
 ::: lean def:zrel-product
 :::
 
-Chứng minh dùng năm tiên đề: tiên đề cặp và tiên đề hợp cho $A \cup B$, tiên đề tập lũy thừa hai lần, tiên đề tách một lần, và tiên đề mở rộng cho tính duy nhất. @fig:zrel-product-inside cho thấy các kích thước trong một trường hợp nhỏ. Tập $\mathcal{P}(\mathcal{P}(A \cup B))$ rất lớn, còn tích chỉ là một phần nhỏ của nó.
+Chứng minh dùng năm tiên đề: tiên đề cặp và tiên đề hợp cho $A \cup B$, tiên đề tập lũy thừa hai lần, tiên đề tách một lần, và tiên đề ngoại diên cho tính duy nhất. @fig:zrel-product-inside cho thấy các kích thước trong một trường hợp nhỏ. Tập $\mathcal{P}(\mathcal{P}(A \cup B))$ rất lớn, còn tích chỉ là một phần nhỏ của nó.
 
 ::: figure fig:zrel-product-inside {fig=f3-zrel-product-inside width=0.95}
 Tích nằm trong một tập lũy thừa kép, với $A = \{a, b\}$ và $B = \{c\}$. Trái: tám tập con của $A \cup B = \{a, b, c\}$; bốn tập tô màu nhấn xuất hiện trong các cặp. Phải: $\mathcal{P}(\mathcal{P}(A \cup B))$ có $2^8 = 256$ phần tử. Tiên đề tách giữ lại hai phần tử là các cặp $(a, c)$ và $(b, c)$, và bỏ đi các tập như $\{\{a\}\}$, là cặp $(a, a)$ nhưng có $a \notin B$.

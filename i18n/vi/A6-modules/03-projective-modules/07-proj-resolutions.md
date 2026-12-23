@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Giải thức của một môđun
 
-Một biểu diễn @eq:proj-presentation mô tả một môđun bằng các phần tử sinh và các quan hệ. Bản thân các quan hệ lại có các quan hệ của chúng, và cứ thế tiếp tục. Tiếp tục như vậy ta được một giải thức.
+Một trình bày @eq:proj-presentation mô tả một môđun bằng các phần tử sinh và các quan hệ. Bản thân các quan hệ lại có các quan hệ của chúng, và cứ thế tiếp tục. Tiếp tục như vậy ta được một giải thức.
 
 ::: definition def:proj-resolution (Giải thức xạ ảnh)
 Một **giải thức xạ ảnh** của một $R$-môđun trái $M$ là một dãy khớp
@@ -52,20 +52,20 @@ for i := range a {
 }
 ```
 
-Các phép thử giải $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/4$ với ma trận $A$ của @ex:proj-presentations, trong đó $d_1$ là ma trận vuông với $|\det d_1| = 8$, bằng cấp của môđun. Chúng cũng giải $\mathbb{Z}/2$, được biểu diễn bởi hàng $(2\ 4)$, và môđun không, được biểu diễn bởi $(2\ 3)$, trong đó $d_1 = (\pm 1)$. Trên $\mathbb{Q}[x]$, hàng $(x^2\ x^3)$ biểu diễn $\mathbb{Q}[x]/(x^2)$, và phép thử tìm được $d_1 = (x^2)$ sai khác một phần tử khả nghịch.
+Các phép thử giải $\mathbb{Z}^2/A\mathbb{Z}^2 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/4$ với ma trận $A$ của @ex:proj-presentations, trong đó $d_1$ là ma trận vuông với $|\det d_1| = 8$, bằng cấp của môđun. Chúng cũng giải $\mathbb{Z}/2$, được trình bày bởi hàng $(2\ 4)$, và môđun không, được trình bày bởi $(2\ 3)$, trong đó $d_1 = (\pm 1)$. Trên $\mathbb{Q}[x]$, hàng $(x^2\ x^3)$ trình bày $\mathbb{Q}[x]/(x^2)$, và phép thử tìm được $d_1 = (x^2)$ sai khác một phần tử khả nghịch.
 
 ## Hai biến
 
 Trên $R = k[x, y]$, môđun $k = R/(x, y)$, trên đó $x$ và $y$ tác động bằng $0$, cần một giải thức dài hơn.
 
 ::: theorem thm:proj-koszul (Giải thức Koszul)
-Cho $R = k[x, y]$ với $k$ là một trường, và cho $\varepsilon: R \to k$ biến mỗi đa thức thành số hạng tự do của nó. Dãy
+Cho $R = k[x, y]$ với $k$ là một trường, và cho $\varepsilon: R \to k$ biến mỗi đa thức thành hạng tử tự do của nó. Dãy
 $$ 0 \to R \xrightarrow{d_2} R^2 \xrightarrow{d_1} R \xrightarrow{\varepsilon} k \to 0, \qquad d_2(r) = \begin{pmatrix} -yr \\ xr \end{pmatrix}, \quad d_1\begin{pmatrix} a \\ b \end{pmatrix} = xa + yb , $$ {#eq:proj-koszul}
 là khớp. Vậy nó là một giải thức tự do của $k$ có độ dài $2$.
 :::
 
 ::: proof
-Ánh xạ $\varepsilon$ là toàn ánh, và hạt nhân của nó là tập các đa thức có số hạng tự do bằng $0$, tức là iđêan $(x, y) = \operatorname{im} d_1$. Ánh xạ $d_2$ là đơn ánh, vì $xr = 0$ kéo theo $r = 0$ trong miền nguyên $R$. Ngoài ra $d_1d_2(r) = -xyr + yxr = 0$, nên $\operatorname{im} d_2 \subseteq \ker d_1$. Ngược lại, giả sử $xa + yb = 0$. Vành $R$ là một miền phân tích duy nhất (@thm:pring-ufd), và $y$ là một phần tử nguyên tố không chia hết $x$. Vì $y$ chia hết $xa = -yb$, nó chia hết $a$: $a = yc$. Khi đó $xyc = -yb$ cho $b = -xc$, và $(a, b) = (yc, -xc) = d_2(-c)$.
+Ánh xạ $\varepsilon$ là toàn ánh, và hạt nhân của nó là tập các đa thức có hạng tử tự do bằng $0$, tức là iđêan $(x, y) = \operatorname{im} d_1$. Ánh xạ $d_2$ là đơn ánh, vì $xr = 0$ kéo theo $r = 0$ trong miền nguyên $R$. Ngoài ra $d_1d_2(r) = -xyr + yxr = 0$, nên $\operatorname{im} d_2 \subseteq \ker d_1$. Ngược lại, giả sử $xa + yb = 0$. Vành $R$ là một miền phân tích duy nhất (@thm:pring-ufd), và $y$ là một phần tử nguyên tố không chia hết $x$. Vì $y$ chia hết $xa = -yb$, nó chia hết $a$: $a = yc$. Khi đó $xyc = -yb$ cho $b = -xc$, và $(a, b) = (yc, -xc) = d_2(-c)$.
 :::
 
 @fig:proj-koszul minh họa giải thức trên các đơn thức. Iđêan $\ker \varepsilon = (x, y)$ không phải iđêan chính, vì một phần tử sinh sẽ chia hết cả $x$ lẫn $y$ và do đó là một hằng số khác không. Vậy $P_1$ cần có hạng $2$; phần chung của $xR$ và $yR$ chính là cái mà $d_2$ ghi lại.

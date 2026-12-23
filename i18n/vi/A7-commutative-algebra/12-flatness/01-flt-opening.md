@@ -33,7 +33,7 @@ là khớp: nếu $xf = -yg$ thì $y$ chia hết $f$ theo tính phân tích duy 
 @fig:flt-map cho thấy các khái niệm của chương liên hệ với nhau như thế nào.
 
 ::: figure fig:flt-map {fig=a7-flt-map width=0.95}
-Các phép kéo theo mà chương này chứng minh. Hàng trên: với một môđun có biểu diễn hữu hạn, xạ ảnh, tự do địa phương và phẳng là như nhau. Hàng dưới: một đồng cấu vành phẳng trung thành là phẳng, và một đồng cấu phẳng có tính đi xuống. Với các vành địa phương Noether, tính đi xuống cho công thức chiều. Một đồng cấu địa phương phẳng là phẳng trung thành.
+Các phép kéo theo mà chương này chứng minh. Hàng trên: với một môđun có trình bày hữu hạn, xạ ảnh, tự do địa phương và phẳng là như nhau. Hàng dưới: một đồng cấu vành phẳng trung thành là phẳng, và một đồng cấu phẳng có tính đi xuống. Với các vành địa phương Noether, tính đi xuống cho công thức chiều. Một đồng cấu địa phương phẳng là phẳng trung thành.
 :::
 
 ::: check chk:flt-opening

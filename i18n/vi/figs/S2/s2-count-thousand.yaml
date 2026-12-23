@@ -1,3 +1,5 @@
 # The labels of figs/S2/s2-count-thousand.py in Vietnamese.
 '(a)~ten flats': '(a)~mười tấm'
 '(b)~a thousand': '(b)~một nghìn'
+alt:
+  s2-count-thousand: (a) Mười tấm xếp chồng lên nhau, vẽ dạng khối. (b) Một khối lập phương lớn một nghìn, rộng và sâu bằng một tấm, cao bằng chồng mười tấm.

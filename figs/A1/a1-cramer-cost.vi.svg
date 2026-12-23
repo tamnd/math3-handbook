@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.87pt" height="178.73pt" viewBox="0 0 325.87 178.73">
 <!-- figure a1-cramer-cost from figs/A1/a1-cramer-cost.py, function cramer_cost; fig:cramer-cost -->
-<metadata id="m3-figure">{"name": "a1-cramer-cost", "source": "figs/A1/a1-cramer-cost.py", "function": "cramer_cost", "labels": ["fig:cramer-cost"], "sha256": "f647ea7b31bf7d61e9fbf40499e6a9daee90f30c5c7b8d51623ff01573337baa"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cramer-cost", "source": "figs/A1/a1-cramer-cost.py", "function": "cramer_cost", "labels": ["fig:cramer-cost"], "sha256": "18ed99dd3059440dbc976d22d380259a258c8e25b1e7b69e54ee77173d2a7615", "alt": "Thang lôgarit: trục ngang n từ 2 đến 256, mỗi vạch gấp đôi; trục đứng giây từ 10 mũ âm 7 đến 10. Đường phần bù đại số, n giai thừa, vọt lên tới khoảng 20 tại n = 11. Đường Cramer lên tới khoảng 4 tại n = 256, đường phép khử tới khoảng 0.015. Các đường nét đứt ghi n mũ 4 và n mũ 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

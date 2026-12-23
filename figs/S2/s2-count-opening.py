@@ -11,7 +11,11 @@ from s2kit import check, line_with_ticks
 N = 735
 
 
-@figure("s2-count-opening", size=(FULL, 2.75), panels=2, cols=1)
+ALT = ("(a) 735 caps: 7 bags marked 100, 3 cups marked 10 and 5 loose caps. (b) How far to 1000: a number line from "
+       "0 to 1000 with a tick at each hundred, a dot at 735 and a flag at 1000.")
+
+
+@figure("s2-count-opening", size=(FULL, 2.75), panels=2, cols=1, alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

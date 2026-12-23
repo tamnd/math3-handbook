@@ -23,7 +23,7 @@ Ta chứng minh một vài phần; các phần còn lại tương tự, và @exr
 Tính khả li không chuyển sang không gian con, còn tính chuẩn tắc và tính chất Lindelöf không chuyển sang tích. Một lập luận đếm cho thấy cả ba điều đó. Nó so sánh các tập con của một tập rời rạc đóng với các tập con của một tập đếm được trù mật.
 
 ::: theorem thm:sax-jones (Bổ đề Jones)
-Cho $X$ là một không gian chuẩn tắc khả li, và cho $D$ là một tập con đóng của $X$ có tôpô không gian con là rời rạc. Khi đó $2^{|D|} \le 2^{\aleph_0}$. Nói riêng, $|D| < \mathfrak{c}$.
+Cho $X$ là một không gian chuẩn tắc khả li, và cho $D$ là một tập con đóng của $X$ có tôpô con là rời rạc. Khi đó $2^{|D|} \le 2^{\aleph_0}$. Nói riêng, $|D| < \mathfrak{c}$.
 :::
 
 ::: proof
