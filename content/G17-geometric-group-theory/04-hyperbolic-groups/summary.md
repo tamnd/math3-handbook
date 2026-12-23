@@ -18,6 +18,6 @@ title: Summary
 | --- | --- | --- |
 | $N_r(A)$ | the points at distance at most $r$ from $A$ | @sec:hypg-slim |
 | $(y \mid z)_o$ | the Gromov product of $y$ and $z$ at $o$ | @sec:hypg-slim |
-| $E(g)$ | the elements that carry a power of $g$ to a power of $g$ | @sec:hypg-subgroups |
+| $E(g)$ | the group of all $x$ with $xg^mx^{-1} = g^n$ for some integers $m, n$ that are not $0$ | @sec:hypg-subgroups |
 | $\partial X$, $\partial G$ | the boundary of a hyperbolic space or group | @sec:hypg-boundary |
 | $P_r(Y)$ | the Rips complex with the vertex set $Y$ | @sec:hypg-common |

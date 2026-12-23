@@ -71,7 +71,7 @@ def outline(m):
     for k in range(N):
         z, w = act(m, CORNERS[k]), act(m, CORNERS[k + 1])
         size = abs(z - w)
-        n = 16 if size > 0.3 else 8 if size > 0.1 else 3 if size > 0.03 else 1
+        n = 12 if size > 0.3 else 6 if size > 0.1 else 2 if size > 0.03 else 1
         pts += geodesic(z, w, n)[:-1]
     return xy(pts)
 

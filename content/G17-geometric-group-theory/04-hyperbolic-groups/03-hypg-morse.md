@@ -44,7 +44,7 @@ For all $\delta \geq 0$, $L \geq 1$ and $C \geq 0$ there is a number $R$ such th
 ::: proof
 Take the path $c$ of @lem:hypg-taming. Let $D$ be the largest distance of a point of $[p, q]$ from the image of $c$, and let $x$ be a point with this distance.
 
-*A bound for $D$.* Let $y \in [p, x]$ have the distance $2D$ from $x$, or let $y = p$ if $d(p, x) < 2D$. Let $y'$ be a point of $c$ with $d(y, y') \leq D$, and $y' = p$ if $y = p$. Take $z \in [x, q]$ and $z'$ in the same way. We go from $y$ on a geodesic to $y'$, then along $c$ to $z'$, then on a geodesic to $z$. This path stays outside the open ball of radius $D$ around $x$: for $c$ this is the choice of $D$, and for $y \neq p$ the points of $[y, y']$ have a distance of at least $2D - D$ from $x$. Since $d(y', z') \leq 6D$, its length is at most $\Lambda = 2D + 6k_1D + k_2$. Let $N$ be the least integer with $N \geq 0$ and $2^N \geq \Lambda$. Since $\Lambda \geq k_2 \geq 1$, we have $N \leq \log_2 \Lambda + 1$. By @lem:hypg-exponential
+*A bound for $D$.* Let $y \in [p, x]$ have the distance $2D$ from $x$, or let $y = p$ if $d(p, x) < 2D$. Let $y'$ be a point of $c$ with $d(y, y') \leq D$, and $y' = p$ if $y = p$. Take $z \in [x, q]$ and $z'$ in the same way. We go from $y$ on a geodesic to $y'$, then along $c$ to $z'$, then on a geodesic to $z$. This path stays outside the open ball of radius $D$ around $x$. For $c$ this is the choice of $D$, and for $y \neq p$ the points of $[y, y']$ have a distance of at least $2D - D$ from $x$. Since $d(y', z') \leq 6D$, its length is at most $\Lambda = 2D + 6k_1D + k_2$. Let $N$ be the least integer with $N \geq 0$ and $2^N \geq \Lambda$. Since $\Lambda \geq k_2 \geq 1$, we have $N \leq \log_2 \Lambda + 1$. By @lem:hypg-exponential
 $$ D \leq \delta \bigl( \log_2( (6k_1 + 2)D + k_2 ) + 1 \bigr) + \tfrac12 . $$ {#eq:hypg-morse-bound}
 The right side grows more slowly than $D$. So $D$ is bounded by a number $D_0$ that depends only on $\delta, L, C$.
 
@@ -127,6 +127,6 @@ $$ d(c(a), c(b)) = h(b) \geq r - 2\delta + m(k - 4\delta) \geq \bigl( 1 - \tfrac
 
 ::: check chk:hypg-morse
 1. Let $\delta = 0$. What does @eq:hypg-morse-bound say about a continuous quasi-geodesic in a tree?
-2. In a tree, what does @thm:hypg-local-geodesic say for a very small $k$?
+2. In a tree, what does @thm:hypg-local-geodesic say for a small $k$?
 3. The path that runs $n$ times around a circle of length $1$ is a $\frac12$-local geodesic, and the circle is hyperbolic. Why does @thm:hypg-local-geodesic not apply?
 :::

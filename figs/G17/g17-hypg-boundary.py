@@ -57,8 +57,8 @@ for n in range(1, 5):
                for v in LEVELS[n])
 ALT = ("Left: a tree in a circle. Four edges leave the middle vertex 1 and end at a, b and their inverses, three more "
        "edges leave each of these, and so on up to the circle, which is drawn as many short arcs. A coloured way leads "
-       "from 1 to a point of the circle. Right: four rows of intervals. The first has 4 intervals, and in each next row "
-       "three shorter intervals lie under each interval. One interval in each row is coloured, each under the one "
+       "from 1 to a point of the circle. Right: four rows of intervals. The first has 4 intervals, and in each next "
+       "row three shorter intervals lie under each interval. One interval in each row is coloured, each under the one "
        "before.")
 
 
@@ -80,7 +80,7 @@ def boundary(a, b):
     a.path(xy([place(RAY[:n]) for n in range(6)] + [tip]), color="accent", width=1.8)
     a.point((0, 0), "1", pos="above left", r=1.8)
     names = ("a", "b", "a^{-1}", "b^{-1}")
-    for k, pos in enumerate(("below", "right", "above", "left")):
+    for k, pos in enumerate(("below left", "below right", "below right", "above left")):
         p = place((k,))
         a.point((p.real, p.imag), names[k], pos=pos, r=1.5, size="footnotesize")
     a.point((tip.real, tip.imag), color="accent", r=2.0)

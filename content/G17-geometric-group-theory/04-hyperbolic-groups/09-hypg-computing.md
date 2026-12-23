@@ -40,7 +40,7 @@ func Dehn(w, r string, run int) (string, int) {
 }
 ```
 
-For the surface group take $r = $ `abABcdCD` and `run` $= 5$. A test makes $1000$ random products of conjugates of $r$ and $r^{-1}$, and each becomes empty. By @lem:hypg-surface-dehn this holds even for `run` $= 6$, and the test confirms it.
+For the surface group the relator $r$ is `abABcdCD`, and `run` is $5$. A test makes $1000$ random products of conjugates of $r$ and $r^{-1}$, and each becomes empty. By @lem:hypg-surface-dehn this holds even for `run` $= 6$, and the test confirms it.
 
 ::: algorithm alg:hypg-four-points (The constant of the condition with four points)
 Input: the distances between the points of a finite metric space. Output: the least $\eta$ in @eq:hypg-four-sums.

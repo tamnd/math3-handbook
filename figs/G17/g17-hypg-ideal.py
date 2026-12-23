@@ -65,7 +65,7 @@ def ideal(a, b):
     b.view(-1.12, 1.12, -1.12, 1.12)
     b.circle((0, 0), 1.0, color="muted", width=0.8)
     edges = [[disc(z) for z in FLOOR], [disc(z) for z in WALL], [disc(-z.conjugate()) for z in WALL]]
-    b.path(xy(edges[0][::-1] + edges[2] + edges[1][::-1]), color=None, closed=True, fill=tint("accent", 0.88))
+    b.path(xy(edges[0][::-1] + edges[1] + edges[2][::-1]), color=None, closed=True, fill=tint("accent", 0.88))
     for e in edges:
         b.path(xy(e), color="ink", width=1.1)
     for z, name, pos in ((disc(-1 + 0j), "-1", "below left"), (disc(1 + 0j), "1", "below right"),

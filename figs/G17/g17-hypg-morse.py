@@ -42,7 +42,7 @@ LONG = np.concatenate([[0], np.cumsum(STEP)])
 GAP = np.abs(LONG[:, None] - LONG[None, :])
 with np.errstate(divide="ignore"):
     D = dist(WAY[:, None], WAY[None, :])
-assert np.all(GAP <= 2.7 * D + 1) and np.max(np.abs(H)) < 1
+assert np.all(GAP <= 2 * D + 1) and np.max(np.abs(H)) < 1
 
 ROUND = np.exp(1j * np.linspace(math.pi, 0, 3001))
 LENGTH = [float(np.sum(dist(math.tanh(d / 2) * ROUND[:-1], math.tanh(d / 2) * ROUND[1:]))) for d in (1, 2, 3)]

@@ -115,9 +115,10 @@ def xy(pts):
 def opening(a, b, c):
     a.view(-5.6, 5.6, -5.0, 6.2)
     b.view(-4.7, 4.7, -4.4, 5.0)
-    c.view(-1.04, 1.04, -1.04, 1.04)
+    c.view(-1.18, 1.18, -1.09, 1.27)
     for z in PLANE[1:]:
         a.path(xy(capsule(PLANE[0], z)), color=None, closed=True, fill=tint("accent", 0.75))
+    for z in PLANE[1:]:
         a.path(xy([PLANE[0], z]), color="ink", width=1.1)
     a.path(xy(PLANE[1:]), color="ink", width=1.1)
     a.path(xy([OUT[0], OUT[-1]]), color="accent", width=2.4)
@@ -139,9 +140,9 @@ def opening(a, b, c):
         c.path(xy(geodesic(DISC[z], DISC[w])), color="ink", width=1.1)
     for panel, pts, sides in ((a, PLANE, ("above", "below", "below")),
                               (b, [place(v) for v in ENDS], ("above", "below", "below")),
-                              (c, DISC, ("below", "below right", "below left"))):
+                              (c, DISC, ("above", "below left", "below right"))):
         for p, name, pos in zip(pts, "xyz", sides):
-            panel.point((p.real, p.imag), name, pos=pos, r=1.8)
+            panel.point((p.real, p.imag), name, pos=pos, r=1.8, gap=6 if panel is c else None)
     a.caption = "the plane"
     b.caption = "a tree"
     c.caption = "the disc model"

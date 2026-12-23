@@ -102,7 +102,11 @@ def axis(m):
     foot = half / (1 + math.sqrt(1 - abs(half) ** 2)) if abs(half) > 1e-12 else 0j
     u = (q - foot) / (1 - foot.conjugate() * q)
     assert abs(shift(foot, -u) - p) < 1e-9
-    return lambda s: shift(foot, math.tanh(s / 2) * u), lambda s, t: shift(shift(foot, math.tanh(s / 2) * u), 1j * u * t)
+
+    def on(s):
+        return shift(foot, math.tanh(s / 2) * u)
+
+    return on, lambda s, t: shift(on(s), 1j * u * t)
 
 
 def turn(f, s):
@@ -142,8 +146,8 @@ for z in FIRST[40:121]:
     assert min(abs(w - q) for q in SECOND) < 0.02
 assert abs(act(U, FU(-STEP / 2)) - FU(STEP / 2)) < 1e-9
 ALT = ("A disc with the pale lines of a tiling by octagons. Two coloured arcs run from edge to edge of the disc and do "
-       "not meet; arrows on them show the directions of the motions u and v. At both ends of the arc of u a shaded part "
-       "of the disc is cut off by an arc at a right angle.")
+       "not meet; arrows on them show the directions of the motions u and v. At both ends of the arc of u a shaded "
+       "part of the disc is cut off by an arc at a right angle.")
 
 
 @figure("g17-hypg-axes", size=(WIDE, 2.9), alt=ALT)

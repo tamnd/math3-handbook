@@ -1,7 +1,7 @@
 """G17, Chapter 4, fig:hypg-density.
 
-One bar for each theorem on random groups of density d with m >= 2 generators. The statements and the bounds are those of
-the survey of Ollivier (2005), Section I, and of the papers of Zuk and Kotowski. The bars are drawn to one scale from
+One bar for each theorem on random groups of density d with m >= 2 generators. The statements and the bounds are those
+of the survey of Ollivier (2005), Section I, and of the papers of Zuk and Kotowski. The bars are drawn to one scale from
 d = 0 to d = 1. Below the last bar is the axis. The unit of the drawing is one centimetre.
 """
 

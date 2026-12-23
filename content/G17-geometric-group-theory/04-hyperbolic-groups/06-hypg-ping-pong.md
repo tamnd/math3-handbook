@@ -35,7 +35,7 @@ Let $G$ be a hyperbolic group, let $g \in G$ have infinite order, let $x \in G$ 
 :::
 
 ::: proof
-Fix $\delta$, and let $R$ be a number of @thm:hypg-morse that holds for the quasi-geodesics $s \mapsto g^{\lfloor s \rfloor}$ and $s \mapsto h^{\lfloor s \rfloor}$.
+Fix $\delta$, and let $R$ be the number from @thm:hypg-morse for the quasi-geodesics $s \mapsto g^{\lfloor s \rfloor}$ and $s \mapsto h^{\lfloor s \rfloor}$.
 
 *The numbers $(g^i \mid h^j)_1$ with $i, j \neq 0$ are bounded.* Suppose not. Then they are unbounded for some fixed signs of $i$ and $j$. Say both are positive, as the other cases are alike. Let $l \geq 0$. Choose $i, j > 0$ such that $(g^i \mid h^j)_1$ is larger than $|h^{j'}|$ for all $j' \leq l$ and larger than $2|x| + |g^l| + R + 2\delta$. Then $j > l$, since $(g^i \mid h^j)_1 \leq |h^j|$. The quasi-geodesic $x, xg, \dots, xg^j$ passes through $xg^l$, so some $u \in [x, xg^j]$ is within $R$ of $xg^l$. In the quadrilateral $1, x, xg^j, h^j$ two sides have the length $|x|$, since $h^j = xg^jx^{-1}$. So $u$ is within $|x| + 2\delta$ of some $u' \in [1, h^j]$. Now $|u'| \leq |x| + 2\delta + R + |xg^l| < (g^i \mid h^j)_1$. By @lem:hypg-product $u'$ is within $4\delta$ of a point of $[1, g^i]$, which is within $R$ of a power of $g$. So $xg^l$ is within $T_0 = 2R + |x| + 6\delta$ of $\langle g \rangle$.
 
