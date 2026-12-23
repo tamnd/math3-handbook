@@ -18,7 +18,8 @@ title: Summary
 | --- | --- | --- |
 | $s_p$ | the symmetry at $p$ | @sec:rsym-definition |
 | $\tau_t$ | the transvection by $t$ along a geodesic | @sec:rsym-definition |
-| $\mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p}$ | the eigenspaces of the involution of a symmetric pair | @sec:rsym-pairs |
+| $\mathfrak{k}$ | the Lie algebra of the subgroup $K$ of a symmetric pair $(G, K)$ | @sec:rsym-pairs |
+| $\mathfrak{p}$ | the eigenspace of the involution of a symmetric pair for the eigenvalue $-1$ | @sec:rsym-pairs |
 | $X^*$ | the Killing field of $X \in \mathfrak{g}$ | @sec:rsym-curvature |
 | $\mathfrak{g}^*$ | the Lie algebra $\mathfrak{k} \oplus i\mathfrak{p}$ of the dual pair | @sec:rsym-duality |
 | $\mathcal{P}_n$, $\mathcal{P}_n^1$ | the positive definite matrices, and those with determinant $1$ | @sec:rsym-spd |

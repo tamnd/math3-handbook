@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:rsym-local
-1. No. $R(-u, -v)(-w) = -R(u, v)w$ holds for each tensor of this kind. An even number of vectors in all gives no condition.
+1. No. $R$ takes three vectors to one, so the four signs cancel, and there is no condition.
 2. $M$ is not simply connected, since $\pi_1(L(5, 1)) \cong \mathbb{Z}/5$. The map $L$ keeps the curvature.
 3. No. It is locally symmetric, but its fundamental group is not abelian, against @exr:rsym-abelian.
 :::
@@ -93,7 +93,7 @@ The maps $A \mapsto A^{-1}$ and $A \mapsto CAC^{\mathsf{T}}$ are isometries by @
 :::
 
 ::: solution exr:rsym-closed-geodesics
-Write $M = G/K$ as in @prop:rsym-converse. The group $G$ is compact, since $M$ and $K$ are and $G$ is locally a product of both by @lem:rsym-quotient. Let $X \in \mathfrak{p}$ be a unit vector, and let $T$ be the closure of $\{\exp(tX)\}$ in $G$. It is a compact connected abelian group, and a Lie group by the proof of @thm:lgp-closed-subgroup. Since $\sigma(\exp tX) = \exp(-tX)$, we have $\sigma(a) = a^{-1}$ for all $a \in T$. So the Lie algebra of $T$ lies in $\mathfrak{p}$. It is abelian and contains $X$, and the rank is $1$, so it is $\mathbb{R}X$. So $T$ is a compact connected group of dimension $1$, a circle, and $\exp(tX) = e$ for some $t > 0$. Hence $\exp(tX)o$ is a closed geodesic.
+Write $M = G/K$ as in @prop:rsym-converse. The group $G$ is compact by @prop:hori-isometry-compact. Let $X \in \mathfrak{p}$ be a unit vector, and let $T$ be the closure of $\{\exp(tX)\}$ in $G$. It is a compact connected abelian group, and a Lie group by the proof of @thm:lgp-closed-subgroup. Since $\sigma(\exp tX) = \exp(-tX)$, we have $\sigma(a) = a^{-1}$ for all $a \in T$. So the Lie algebra of $T$ lies in $\mathfrak{p}$. It is abelian and contains $X$, and the rank is $1$, so it is $\mathbb{R}X$. So $T$ is a compact connected group of dimension $1$, a circle, and $\exp(tX) = e$ for some $t > 0$. Hence $\exp(tX)o$ is a closed geodesic.
 
 Let $Y$ be another unit vector in $\mathfrak{p}$. The lines $\mathbb{R}X$ and $\mathbb{R}Y$ are maximal abelian. By @thm:rsym-maximal-flats there is a $k \in K$ with $\mathrm{Ad}(k)X = \pm Y$. So $k$ takes the one geodesic to the other, perhaps with the reverse direction, and the periods are equal. For geodesics from other points use that $G$ is transitive.
 :::

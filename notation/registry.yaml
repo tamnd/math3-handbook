@@ -290,6 +290,8 @@ symbols:
     concept: vector-space
     volume: A1
     local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the positive definite symmetric real n x n matrices with the affine-invariant metric
       - scope: C3/11-gmres
         meaning: the set P_k^0 of the real polynomials p of degree at most k with p(0) = 1
       - scope: N9/07-separation-eigenfunctions
@@ -4466,6 +4468,9 @@ symbols:
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
     volume: T1
+    local:
+      - scope: G8/11-symmetric-spaces
+        meaning: the symmetry of a symmetric space at the point p
   - latex: 'n\#'
     meaning: the primorial, the product of the primes p at most n
     concept: primorial
@@ -5958,6 +5963,8 @@ symbols:
         scope: N7
       - scope: G7
         meaning: the dual variety of an irreducible projective variety X, the closure of the set of its tangent hyperplanes
+      - scope: G8/11-symmetric-spaces
+        meaning: the Killing field on G/K of an element X of the Lie algebra of G
   # P2 Statistics, Chapter 10
   - latex: 'S_{xx}'
     meaning: the sum of the squared deviations of the x values from their mean
@@ -12398,6 +12405,31 @@ symbols:
   - latex: '\delta_\varphi'
     meaning: the displacement x -> d(x, phi(x)) of an isometry phi
     concept: axial-isometry
+    volume: G8
+  # G8 Riemannian Geometry, Chapter 11
+  - latex: '\tau_t'
+    meaning: the transvection of a symmetric space by t along a geodesic
+    concept: transvection-symmetric-space
+    volume: G8
+  - latex: '\mathfrak{k}'
+    meaning: the Lie algebra of the subgroup K of a symmetric pair (G, K), the eigenspace of the involution for the eigenvalue 1
+    concept: symmetric-pair
+    volume: G8
+  - latex: '\mathfrak{p}'
+    meaning: the eigenspace of the involution of a symmetric pair for the eigenvalue -1, the tangent space of G/K
+    concept: symmetric-pair
+    volume: G8
+  - latex: '\mathfrak{g}^*'
+    meaning: the Lie algebra k + i p of the dual of a symmetric pair with the Lie algebra k + p
+    concept: duality-symmetric-spaces
+    volume: G8
+  - latex: '\mathcal{P}_n^1'
+    meaning: the positive definite symmetric real n x n matrices with determinant 1
+    concept: affine-invariant-metric
+    volume: G8
+  - latex: '\mathfrak{a}'
+    meaning: a maximal abelian subspace of the part p of a symmetric pair
+    concept: rank-symmetric-space
     volume: G8
   # G13 Schemes, Chapter 1
   - latex: 'k[\varepsilon]'

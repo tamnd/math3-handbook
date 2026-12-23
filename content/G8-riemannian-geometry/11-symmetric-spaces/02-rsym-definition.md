@@ -58,8 +58,7 @@ So parallel transport along a geodesic is the derivative of a motion of the whol
 ## Two families of examples
 
 ::: example ex:rsym-group (Compact groups)
-Let $G$ be a connected Lie group with a bi-invariant metric. Each compact connected Lie group has one (@prop:rmet-biinvariant). The inversion $s_e(x) = x^{-1}$ has the derivative $-1$ at $e$. For $h \in G$ we have $x^{-1} = h^{-1} (x h^{-1})^{-1}$. So the derivative of $s_e$ at $h$ is the derivative of a right translation, then $-1$ on $T_eG$, then the derivative of a left translation. Hence $s_e$ is an isometry. The symmetry at $g$ is $s_g(x) = g \, x^{-1} g$.
-The curve $\gamma(t) = \exp(tX)$ is a geodesic, since $\nabla_X X = \frac{1}{2}[X, X] = 0$ (@prop:lcc-biinvariant). The transvections along it are $\tau_t(x) = \exp(\frac{t}{2}X) \, x \exp(\frac{t}{2}X)$.
+Let $G$ be a connected Lie group with a bi-invariant metric. Each compact connected Lie group has one (@prop:rmet-biinvariant). The inversion $s_e(x) = x^{-1}$ has the derivative $-1$ at $e$. For $h \in G$ we have $x^{-1} = h^{-1} (x h^{-1})^{-1}$. So the derivative of $s_e$ at $h$ is the derivative of a right translation, then $-1$ on $T_eG$, then the derivative of a left translation. Hence $s_e$ is an isometry. The symmetry at $g$ is $s_g(x) = g \, x^{-1} g$. The curve $\gamma(t) = \exp(tX)$ is a geodesic, since $\nabla_X X = \frac{1}{2}[X, X] = 0$ (@prop:lcc-biinvariant). The transvections along it are $\tau_t(x) = \exp(\frac{t}{2}X) \, x \exp(\frac{t}{2}X)$.
 :::
 
 ::: example ex:rsym-cpn (Complex projective space)

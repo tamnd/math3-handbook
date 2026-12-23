@@ -13,8 +13,7 @@ Let $\mathcal{P}_n$ be the set of the positive definite symmetric $n \times n$ m
 $$ |V|_A^2 = \operatorname{tr} \big( (A^{-1} V)^2 \big) = \operatorname{tr} \big( (A^{-1/2} V A^{-1/2})^2 \big) , $$
 which is positive for $V \ne 0$. For $n = 1$ this is the metric $\frac{dx^2}{x^2}$ of $(0, \infty)$, and the distance from $x$ to $y$ is $|\log \frac{y}{x}|$.
 
-The map $S(A) = A^{-1}$ takes $\mathcal{P}_n$ to itself. It has one fixed point: $A^2 = 1$ and $A > 0$ give $A = 1$. Its derivative at $A$ is $dS_A(V) = -A^{-1} V A^{-1}$, and $|dS_A(V)|_{A^{-1}}^2 = \operatorname{tr} \big( (V A^{-1})^2 \big) = |V|_A^2$.
-So $S$ is an isometry, and at the point $1$ its derivative is $V \mapsto -V$. Matrix inversion turns this space round at $1$, as $x \mapsto \frac{1}{x}$ does on $(0, \infty)$.
+The map $S(A) = A^{-1}$ takes $\mathcal{P}_n$ to itself. It has one fixed point: $A^2 = 1$ and $A > 0$ give $A = 1$. Its derivative at $A$ is $dS_A(V) = -A^{-1} V A^{-1}$, and $|dS_A(V)|_{A^{-1}}^2 = \operatorname{tr} \big( (V A^{-1})^2 \big) = |V|_A^2$. So $S$ is an isometry, and at the point $1$ its derivative is $V \mapsto -V$. Matrix inversion turns this space round at $1$, as $x \mapsto \frac{1}{x}$ does on $(0, \infty)$.
 :::
 
 How strong is the condition? Let a surface have an isometry with derivative $-1$ at each of its points. If $m$ is the middle of a shortest geodesic from $x$ to $y$, the isometry at $m$ exchanges $x$ and $y$. So the Gauss curvature is the same at $x$ and $y$. A surface of this kind has constant curvature.
