@@ -1,0 +1,12 @@
+key: bourgaingamburd2008
+type: article
+authors: [Jean Bourgain, Alex Gamburd]
+title: On the spectral gap for finitely-generated subgroups of SU(2)
+journal: Inventiones mathematicae
+volume: 171
+number: 1
+year: 2008
+pages: 83-121
+doi: 10.1007/s00222-007-0072-z
+open: false
+note: Proves the spectral gap for free subgroups of SU(2) whose generators satisfy a noncommutative diophantine property, in particular for generators with algebraic entries.
