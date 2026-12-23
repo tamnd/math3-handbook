@@ -22,7 +22,7 @@ So $h(u) = D^2 + u^2$, which is @eq:catz-strip. If $D = 0$, then $c = c'$. Let $
 *The strip.* For $\lambda \in [0, 1]$ let $c_\lambda(t)$ be the point at the fraction $\lambda$ of $[c(t), c'(t)]$. Let $\Phi(t, \lambda D) = c_\lambda(t)$. We show first that $\Phi$ makes no distance larger. Let $p = (s, \lambda D)$ and $q = (t, \mu D)$. By @eq:catz-strip the triangle $c(s), c(t), c'(t)$ has the comparison triangle $(s, 0), (t, 0), (t, D)$. So $d(c(s), \Phi(q)) \leq |(s, 0) - q|$, and in the same way $d(c'(s), \Phi(q)) \leq |(s, D) - q|$. The point $\Phi(p)$ lies at the fraction $\lambda$ of $[c(s), c'(s)]$. With @eq:catz-fraction and @eq:catz-stewart we get $d(\Phi(p), \Phi(q)) \leq |p - q|$.
 
 Now let $\lambda < \mu$. The straight line through $p$ and $q$ meets the two boundary lines in points $P = (s_0, 0)$ and $Q = (t_0, D)$, in the order $P, p, q, Q$. Hence
-$$ |P - Q| = d(\Phi(P), \Phi(Q)) \leq d(\Phi(P), \Phi(p)) + d(\Phi(p), \Phi(q)) + d(\Phi(q), \Phi(Q)) \leq |P - p| + |p - q| + |q - Q| = |P - Q| . $$
+$$ \begin{aligned} |P - Q| = d(\Phi(P), \Phi(Q)) &\leq d(\Phi(P), \Phi(p)) + d(\Phi(p), \Phi(q)) + d(\Phi(q), \Phi(Q)) \\ &\leq |P - p| + |p - q| + |q - Q| = |P - Q| . \end{aligned} $$
 All inequalities are equalities, so $d(\Phi(p), \Phi(q)) = |p - q|$. For $\lambda = \mu$ this follows by continuity.
 
 *The smallest convex set.* The isometry $\Phi$ maps segments to geodesics, and these are unique in $X$. So the image of the strip is convex. A convex set that contains $c$ and $c'$ contains all segments $[c(t), c'(t)]$, and so the whole image.
