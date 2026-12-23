@@ -46,7 +46,7 @@ def draw(a, b):
         a.segment(P[i], P[j], color="accent", width=1.8, dash="dashed")
     for i, (x, y) in P.items():
         a.circle((1.27 * x, 1.27 * y), 0.13, color="accent", width=style.VECTOR)
-        a.circle((x, y), R, color="ink", fill="FFFFFF", width=style.VECTOR)
+        a.circle((x, y), R, color="ink", fill="white", width=style.VECTOR)
         a.label((x, y), str(i), pos="center", size="footnotesize")
         b.point((x, y), r=2.6)
         b.label((1.17 * x, 1.17 * y), str(i), pos="center")
