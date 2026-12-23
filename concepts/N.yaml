@@ -6001,7 +6001,7 @@
 - id: golden-mean-shift
   term:
     en: golden mean shift
-    vi: phép dịch tỉ lệ vàng
+    vi: phép dịch tỉ số vàng
   forms:
     en: [golden mean shifts]
   home: N10/08-symbolic-dynamics/03-symb-sft
