@@ -14772,3 +14772,15 @@ symbols:
   - latex: 'F^-'
     meaning: 'the smallest extension of real data with a given Lipschitz constant'
     volume: N20
+  # N20 Geometric Measure Theory, Chapter 4
+  - latex: 'T_xE'
+    meaning: 'the approximate tangent plane of a set E at x'
+    concept: approximate-tangent-plane
+    volume: N20
+  - latex: 'J^E f'
+    meaning: 'the Jacobian of f along the approximate tangent planes of E'
+    volume: N20
+  - latex: '\beta_E(Q)'
+    meaning: 'the beta number of a set E in a dyadic cube Q'
+    concept: beta-number
+    volume: N20

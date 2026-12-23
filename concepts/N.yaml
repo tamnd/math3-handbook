@@ -13577,3 +13577,74 @@
   home: N20/02-lipschitz-functions/06-lipf-lusin
   prerequisites: [rademacher-theorem, whitney-extension-theorem]
   mathlib: none
+# N20 Geometric Measure Theory, Chapter 4
+- id: rectifiable-set
+  term:
+    en: rectifiable set
+    vi: tập khả trường
+  forms:
+    en: [rectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/02-rcfb-definition
+  prerequisites: [hausdorff-measure, lipschitz-map]
+  mathlib: none
+- id: approximate-tangent-plane
+  term:
+    en: approximate tangent plane
+    vi: mặt phẳng tiếp xúc xấp xỉ
+  forms:
+    en: [approximate tangent planes]
+    vi: []
+  home: N20/04-rectifiable-sets/03-rcfb-tangent
+  prerequisites: [rectifiable-set, weak-star-convergence-measures]
+  mathlib: none
+- id: purely-unrectifiable-set
+  term:
+    en: purely unrectifiable set
+    vi: tập thuần túy không khả trường
+  forms:
+    en: [purely unrectifiable sets]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [rectifiable-set]
+  mathlib: none
+- id: four-corner-cantor-set
+  term:
+    en: four-corner Cantor set
+    vi: tập Cantor bốn góc
+  forms:
+    en: [four-corner set]
+    vi: []
+  home: N20/04-rectifiable-sets/01-rcfb-opening
+  prerequisites: [cantor-set, hausdorff-measure]
+  mathlib: none
+- id: besicovitch-federer-theorem
+  term:
+    en: Besicovitch-Federer projection theorem
+    vi: định lý phép chiếu Besicovitch-Federer
+  forms:
+    en: [projection theorem of Besicovitch and Federer]
+    vi: []
+  home: N20/04-rectifiable-sets/06-rcfb-unrectifiable
+  prerequisites: [purely-unrectifiable-set, orthogonal-projection]
+  mathlib: none
+- id: beta-number
+  term:
+    en: beta number
+    vi: số beta
+  forms:
+    en: [beta numbers]
+    vi: []
+  home: N20/04-rectifiable-sets/08-rcfb-beta
+  prerequisites: [dyadic-cube, rectifiable-set]
+  mathlib: none
+- id: golab-theorem
+  term:
+    en: Gołąb's theorem
+    vi: định lý Gołąb
+  forms:
+    en: [theorem of Gołąb]
+    vi: []
+  home: N20/04-rectifiable-sets/07-rcfb-continua
+  prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
+  mathlib: none

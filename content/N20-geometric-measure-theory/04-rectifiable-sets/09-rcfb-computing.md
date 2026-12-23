@@ -133,7 +133,7 @@ The table has the length of the projection of $F_k$ in four directions.
 The first row is $2^{-k}$, the second is $\sqrt2 \, (\frac34)^k$, and the last is $\frac{3}{\sqrt5}$ at each stage. The mean over all angles goes down slowly. For the stages $1$ to $6$ it is $1.050$, $0.928$, $0.844$, $0.779$, $0.726$ and $0.683$.
 :::
 
-By @thm:rcfb-four-corner the lengths tend to $|p_\theta(F)| = 0$ for almost every $\theta$, and so the mean tends to $0$ by dominated convergence. The theorem gives no speed, and the table suggests that the speed is small.
+By @thm:rcfb-four-corner the lengths tend to $|p_\theta(F)| = 0$ for almost every $\theta$, and so the mean tends to $0$ by dominated convergence (@thm:mct-dominated). The theorem gives no speed, and the table suggests that the speed is small.
 
 ::: check chk:rcfb-computing
 1. Why does @alg:rcfb-beta put each point into nine lists?

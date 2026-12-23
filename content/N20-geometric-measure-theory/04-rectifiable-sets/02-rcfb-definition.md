@@ -27,7 +27,7 @@ Let $q_1, q_2, \dots$ be the points of $\mathbb{Q}^2$, and let $S_j$ be a segmen
 
 ## Compact pieces
 
-Two facts from measure theory are used all the time. Let $E$ be measurable with $\mathcal{H}^m(E) < \infty$. Then the measure $\mathcal{H}^m \llcorner E$ is a Radon measure (@sec:hcov-densities), and it is inner regular. So $E$ contains disjoint compact sets $K_1, K_2, \dots$ with $\mathcal{H}^m(E \setminus \bigcup_i K_i) = 0$. For σ-finite measure we apply this to countably many pieces. In particular, up to a null set a measurable set of σ-finite measure is a Borel set.
+Two facts from measure theory are used all the time. Let $E$ be measurable with $\mathcal{H}^m(E) < \infty$. Then the measure $\mathcal{H}^m \llcorner E$ is a Radon measure (@sec:hcov-densities), and it is inner regular (@prop:rmk-inner-finite). So $E$ contains disjoint compact sets $K_1, K_2, \dots$ with $\mathcal{H}^m(E \setminus \bigcup_i K_i) = 0$. For σ-finite measure we apply this to countably many pieces. In particular, up to a null set a measurable set of σ-finite measure is a Borel set.
 
 Let $M \subset \mathbb{R}^n$, and suppose that each $x \in M$ has an open neighborhood $W$ such that $M \cap W$ is the graph of a function $\varphi \colon U \to T^\perp$ of class $C^1$. Here $T \in \mathbf{G}(n, m)$, and $U \subset T$ is open. Then $M$ is an $m$-dimensional *submanifold of class $C^1$*. The *tangent space* $T_xM$ is the graph of $D\varphi$ at the point below $x$. We can take $T = T_xM$ and then a smaller $U$, on which $|D\varphi| \le \varepsilon$ for a given $\varepsilon > 0$.
 
