@@ -37,7 +37,7 @@ def plot(c):
         c.circle((x, y), r, color="accent", width=0.9, fill=tint("accent", 0.9))
     for x, y, r in TWO:
         c.circle((x, y), r, color="accent", width=0.6, fill=tint("accent", 0.6))
-    c.label((-0.8, 0.8), r"\mathcal{O}_K", pos="center", size="footnotesize", gap=0)
+    c.label((-0.88, 0.86), r"\mathcal{O}_K", pos="center", size="footnotesize", gap=0)
     c.rounded_rect(2.3, -0.75, 4.5, 0.75, 0.12, color="ink", width=0.9)
     for x, y in GRID:
         c.circle((x, y), R, color="accent", width=0.9, fill=tint("accent", 0.9))
