@@ -6959,6 +6959,8 @@ symbols:
         meaning: the hyperbolic metric of the disc or of the half plane, as m_{\mathbb{D}} and m_H
       - scope: C6/07-wavelets
         meaning: the transforms of h and g, divided by the root of 2, as m_0 and m_1
+      - scope: G12/11-noncompact-groups
+        meaning: the multiplicity m_α of a restricted root α, the dimension of its root space
   - latex: '\operatorname{Tr}_{.}(.)'
     meaning: the field trace of β, the trace of multiplication by β
     concept: field-trace
@@ -14279,20 +14281,10 @@ symbols:
     meaning: 'the octonions, the real algebra of dimension 8 with a multiplicative norm'
     concept: octonions
     volume: G12
-  - latex: 'f^\lambda'
-    meaning: 'the number of paths from the empty diagram to \lambda in Young''s lattice'
-    volume: A8
-    local:
-      - scope: G12/09-weyl-formulas
-        meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
   # G12 Lie Groups, Chapter 11
   - latex: '\kappa_\theta'
     meaning: 'the form -\kappa(X, \theta Y) of a Cartan involution, an inner product'
     concept: cartan-involution
-    volume: G12
-  - latex: 'm_\alpha'
-    meaning: 'the multiplicity of a restricted root, the dimension of its root space'
-    concept: restricted-root
     volume: G12
   - latex: '\mathfrak{a}^+'
     meaning: 'a chamber of the restricted roots in \mathfrak{a}'
