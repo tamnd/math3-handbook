@@ -1,0 +1,12 @@
+key: nelson1959
+type: article
+authors: [Edward Nelson]
+title: Analytic Vectors
+journal: Annals of Mathematics
+volume: 70
+number: 3
+year: 1959
+pages: 572-615
+doi: 10.2307/1970331
+open: false
+note: Proves that a symmetric operator with a dense set of analytic vectors is essentially self-adjoint, and gives two essentially self-adjoint operators on a common invariant domain that commute there but whose spectral projections do not commute.

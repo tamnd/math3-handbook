@@ -26,7 +26,7 @@ Part 3 follows from @eq:anxf-imprimitive, with the constant function $1$ in the 
 
 *Perron.* Since $|\chi(n) \Lambda(n)| \le \Lambda(n)$, the error in Perron's formula with $b = 1 + \frac{1}{\log x}$ is not larger than in @ex:anxf-psi-perron. For $T \le x$ this is $O\big( \frac{x \log^2 x}{T} \big)$. The step from $\psi_0(x, \chi)$ to $\psi(x, \chi)$ costs $O(\log x)$, which is smaller.
 
-*The height.* By @eq:anxf-unit-interval-l there are $O(\log qT)$ zeros with $T - 1 \le |\gamma_\rho| \le T + 2$. As in @lem:anxf-good-heights we find a $T_1 \in [T, T + 1]$ that has a distance of at least $\frac{c}{\log qT}$ from all numbers $|\gamma_\rho|$. By @eq:anxf-local-sum-l then $\frac{L'}{L}(s, \chi) = O(\log^2 qT)$ for $t = \pm T_1$ and $\sigma \ge -\frac12$. The two horizontal sides give $O\big( \frac{x \log^2(qT)}{T \log x} \big)$.
+*The height.* By @eq:anxf-unit-interval-l there are $O(\log qT)$ zeros with $T - 1 \le |\gamma_\rho| \le T + 2$. As in @lem:anxf-good-heights we find a $T_1 \in [T, T + 1]$ that has a distance of at least $\frac{c}{\log qT}$ from all numbers $|\gamma_\rho|$. By @eq:anxf-local-sum-l then $\frac{L'}{L}(s, \chi) = O(\log^2 qT)$ for $t = \pm T_1$ and $\sigma \ge -\frac12$ (for $\sigma \ge 2$ it is bounded). The two horizontal sides give $O\big( \frac{x \log^2(qT)}{T \log x} \big)$.
 
 *The left side.* Every zero has a distance of at least $\frac12$ from the line $\sigma = -\frac12$. So $\frac{L'}{L} = O(\log(q(|t| + 2)))$ there, and the integral is $O\big( x^{-1/2} \log(qT) \log T \big)$.
 
@@ -39,7 +39,7 @@ $$ \Big| \frac{x^\rho - 1}{\rho} \Big| = \Big| \int_1^x u^{\rho - 1} \, du \Big|
 There are $O(\log q)$ such zeros. For the other zeros with $|\gamma_\rho| \le 1$ we have $\frac{1}{|\rho|} \le 2$, so the sum of these $\frac1\rho$ is also $O(\log q)$.
 :::
 
-The proof of part 2 answers the question about the zero near $0$. For $\rho = 1 - \beta_1$ the two large terms $-\frac{x^\rho}{\rho}$ and $\frac1\rho$ cancel up to $2 \sqrt x$. But the exceptional zero $\beta_1$ itself stays in the sum. Its term $-\frac{x^{\beta_1}}{\beta_1}$ has almost the size of $x$. Chapter 8 must live with this term.
+So for the zero $\rho = 1 - \beta_1$ near $0$ the two large terms $-\frac{x^\rho}{\rho}$ and $\frac1\rho$ cancel up to $2 \sqrt x$. But the exceptional zero $\beta_1$ itself stays in the sum. Its term $-\frac{x^{\beta_1}}{\beta_1}$ has almost the size of $x$. Chapter 8 must live with this term.
 
 For a primitive character there is also an exact formula. For $\chi_{-4}$, which is odd, the trivial zeros are $-1, -3, -5, \dots$, and
 $$ \psi_0(x, \chi_{-4}) = - \sum_\rho \frac{x^\rho}{\rho} - \frac{L'}{L}(0, \chi_{-4}) + \tfrac12 \log \frac{x + 1}{x - 1} , \qquad \frac{L'}{L}(0, \chi_{-4}) = 0.7832\ldots $$ {#eq:anxf-minus-four}

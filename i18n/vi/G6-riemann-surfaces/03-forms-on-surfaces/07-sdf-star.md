@@ -1,7 +1,7 @@
 ---
 title: "Toán tử sao và tích trong"
 source: content/G6-riemann-surfaces/03-forms-on-surfaces/07-sdf-star.md
-source_hash: "ffa200e2"
+source_hash: "b3428dc7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên một mặt Riemann, độ dài của vectơ tiếp xúc không có ý ngh
 
 Trên một không gian tích trong có định hướng số chiều $n$, [[hodge-star|toán tử sao Hodge]] biến $\Lambda^k V$ vào $\Lambda^{n - k} V$ (@def:wedge-hodge-star). Với $n = 2$ và $k = 1$, cho $e_1, e_2$ là một cơ sở trực chuẩn dương. Khi đó $\star e_1 = e_2$ và $\star e_2 = - e_1$: toán tử sao là phép quay một góc $+\pi/2$. Điều này cần góc và định hướng, không cần độ dài (@fig:sdf-star).
 
-::: definition def:sdf-star (Toán tử sao)
+::: definition def:sdf-star (Toán tử sao) {lean="none: Mathlib không có dạng vi phân trên đa tạp, nên không có toán tử sao trên chúng"}
 Cho $X$ là một mặt Riemann. *Toán tử sao* biến một $1$-dạng $\omega$ trên $X$ thành $1$-dạng $\star \omega$ mà trong mỗi bản đồ $z = x + iy$ là
 $$ \star (P \, dx + Q \, dy) = - Q \, dx + P \, dy . $$ {#eq:sdf-star}
 Theo @prop:sdf-star-conformal, nó không phụ thuộc vào bản đồ.
@@ -21,7 +21,7 @@ Theo @prop:sdf-star-conformal, nó không phụ thuộc vào bản đồ.
 Vậy $\star dx = dy$ và $\star dy = - dx$, $\star \star = -1$, và $\star$ tuyến tính trên các hàm trơn. Theo tính tuyến tính,
 $$ \star dz = dy - i \, dx = - i \, dz , \qquad \star d\bar{z} = dy + i \, dx = i \, d\bar{z} . $$ {#eq:sdf-star-dz}
 
-::: proposition prop:sdf-star-conformal (Toán tử sao chỉ phụ thuộc vào cấu trúc phức)
+::: proposition prop:sdf-star-conformal (Toán tử sao chỉ phụ thuộc vào cấu trúc phức) {lean="none: phát biểu dùng toán tử sao trên các dạng trên một mặt, mà Mathlib không có"}
 1. Dạng $\star \omega$ của @eq:sdf-star là như nhau trong mọi bản đồ. Nó bằng $- i \, \omega^{1,0} + i \, \omega^{0,1}$.
 2. Với một ánh xạ chỉnh hình $F \colon X \to Y$, ta có $F^*(\star \omega) = \star F^* \omega$.
 3. Cho $m$ là một mêtric Riemann trên $X$ mà trong mỗi bản đồ có dạng $\lambda \, (dx^2 + dy^2)$ với một hàm $\lambda > 0$. Toán tử sao Hodge của $m$ trên các đối vectơ chính là $\star$.
@@ -44,14 +44,14 @@ Với một hàm thực $f$ trong một bản đồ, $\star df = - f_y \, dx + f
 Cho $\omega = P \, dx + Q \, dy$ và $\eta = R \, dx + S \, dy$ là các $1$-dạng với hệ số phức. Khi đó $\star \bar{\eta} = - \bar{S} \, dx + \bar{R} \, dy$, và
 $$ \omega \wedge \star \bar{\eta} = (P \bar{R} + Q \bar{S}) \, dx \wedge dy . $$ {#eq:sdf-pointwise}
 
-::: definition def:sdf-inner-product (Tích trong của các 1-dạng)
+::: definition def:sdf-inner-product (Tích trong của các 1-dạng) {lean="none: định nghĩa lấy tích phân các 2-dạng trên mặt, và Mathlib không có dạng vi phân trên đa tạp"}
 Cho $X$ là một mặt Riemann. Với các $1$-dạng trơn $\omega$ và $\eta$ có giá compact trên $X$,
 $$ \langle \omega, \eta \rangle = \int_X \omega \wedge \star \bar{\eta} , \qquad \| \omega \| = \sqrt{\langle \omega, \omega \rangle} . $$ {#eq:sdf-inner-product}
 :::
 
 Nếu $X$ compact thì mọi dạng đều có giá compact, và tích trong được định nghĩa cho mọi $1$-dạng trơn trên $X$. Theo @eq:sdf-pointwise, nó tuyến tính theo $\omega$, $\langle \eta, \omega \rangle = \overline{\langle \omega, \eta \rangle}$, và về mặt địa phương $\langle \omega, \omega \rangle$ là tích phân của $(|P|^2 + |Q|^2) \, dx \wedge dy$. Các bản đồ đều dương, nên $\langle \omega, \omega \rangle \geq 0$. Nó chỉ bằng $0$ khi $\omega = 0$, vì hàm dưới dấu tích phân liên tục. Vậy đây là một tích trong trên không gian các $1$-dạng trơn có giá compact. Chương 4 làm đầy đủ không gian này. Với một hàm thực $f$ có giá compact trong một bản đồ, $\| df \|^2 = \int (f_x^2 + f_y^2) \, dx \, dy$, tức là tích phân Dirichlet. Toán tử sao bảo toàn tích trong, $\langle \star \omega, \star \eta \rangle = \langle \omega, \eta \rangle$, vì nó biến $(P, Q)$ thành $(-Q, P)$.
 
-::: theorem thm:sdf-positivity (Tính dương)
+::: theorem thm:sdf-positivity (Tính dương) {lean="none: phát biểu dùng tích trong của các 1-dạng trên một mặt, mà Mathlib không có"}
 Cho $\omega$ là một $1$-dạng trơn kiểu $(1, 0)$ có giá compact trên một mặt Riemann $X$. Khi đó
 $$ \| \omega \|^2 = i \int_X \omega \wedge \bar{\omega} . $$ {#eq:sdf-positivity}
 Nếu $X$ compact và $\omega \neq 0$ là một vi phân chỉnh hình trên $X$ thì $i \int_X \omega \wedge \bar{\omega} > 0$.
@@ -63,7 +63,7 @@ Dạng $\bar{\omega}$ có kiểu $(0, 1)$, nên theo @prop:sdf-star-conformal th
 
 Trong một bản đồ, với $\omega = f \, dz$, đẳng thức @eq:sdf-area cho $i \, \omega \wedge \bar{\omega} = 2 |f|^2 \, dx \wedge dy$.
 
-::: proposition prop:sdf-orthogonal (Tính trực giao của các kiểu)
+::: proposition prop:sdf-orthogonal (Tính trực giao của các kiểu) {lean="none: phát biểu dùng tích trong của các 1-dạng trên một mặt, mà Mathlib không có"}
 Cho $\omega$ có kiểu $(1, 0)$ và $\eta$ có kiểu $(0, 1)$, cả hai đều trơn và có giá compact trên $X$. Khi đó $\langle \omega, \eta \rangle = 0$. Nói riêng, trên một mặt compact, các vi phân chỉnh hình trực giao với các vi phân *phản chỉnh hình*, tức là các dạng $\bar{\theta}$ với $\theta \in \Omega(X)$.
 :::
 

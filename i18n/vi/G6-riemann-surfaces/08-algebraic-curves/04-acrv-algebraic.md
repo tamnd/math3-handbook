@@ -1,7 +1,7 @@
 ---
 title: "Ảnh là đại số"
 source: content/G6-riemann-surfaces/08-algebraic-curves/04-acrv-algebraic.md
-source_hash: "256b829a"
+source_hash: "d4af03bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Cho $n \geq 1$. Một **đường cong đại số xạ ảnh trơn** trong $\ma
 
 Với $n = 1$, điều kiện thứ hai là rỗng, và $C = \mathbb{P}^1$ là trường hợp duy nhất. Một đường cong phẳng xạ ảnh trơn của @def:rsurf-projective-curve là một ví dụ với $n = 2$, vì nó liên thông theo @prop:brc-plane-curve-genus.
 
-::: lemma lem:acrv-curve-surface (Một đường cong trơn là một mặt)
+::: lemma lem:acrv-curve-surface (Một đường cong trơn là một mặt) {lean="none: chứng minh cần các bản đồ trên một đường cong xạ ảnh trơn theo định lý hàm ẩn, và Mathlib không có cấu trúc đa tạp phức trên không gian xạ ảnh"}
 Một đường cong đại số xạ ảnh trơn $C$ là một mặt Riemann compact, trên đó gần mỗi điểm có một thương $X_j/X_k$ các tọa độ là một bản đồ. Phép bao hàm $C \to \mathbb{P}^n$ là một phép nhúng.
 :::
 
@@ -35,7 +35,7 @@ Theo @thm:implicit-function, dùng như trong chứng minh của @thm:rsurf-affi
 
 Cho $\varphi \colon X \to \mathbb{P}^n$ chỉnh hình và không là hằng, đặt $C = \varphi(X)$, và cho $L_0, L_1$ là hai dạng tuyến tính theo các $X_j$. Nếu $L_0$ không triệt tiêu trên toàn bộ $C$, thương $L_1/L_0$ cho một hàm phân hình $f = (L_1/L_0) \circ \varphi$ trên $X$. Đó là phép chiếu $C$ xuống $\mathbb{P}^1$ từ không gian con $L_0 = L_1 = 0$. Nếu $C$ không gặp không gian con này, phép chiếu thỏa mãn một phương trình có bậc tốt nhất có thể.
 
-::: lemma lem:acrv-projection (Phương trình của một phép chiếu)
+::: lemma lem:acrv-projection (Phương trình của một phép chiếu) {lean="none: chứng minh dùng bậc của một ánh xạ chỉnh hình và các hàm đối xứng của một thớ, mà Mathlib không có"}
 Cho $\varphi$, $C$, $L_0$, $L_1$ như trên, và giả sử $L_0$ không bằng $0$ trên toàn bộ $C$, và $L_0$ và $L_1$ không có không điểm chung trên $C$. Khi đó $f$ không là hằng. Gọi $d$ là bậc của nó. Với mỗi dạng tuyến tính $M$, có một đa thức thuần nhất
 $$ G = M^d + c_1(L_0, L_1) \, M^{d - 1} + \dots + c_d(L_0, L_1) , $$ {#eq:acrv-projection}
 với $c_j$ thuần nhất bậc $j$ theo hai biến, triệt tiêu trên $C$. Nếu $L_0(q) \neq 0$ tại một điểm $q \in \mathbb{P}^n$, và $p_1, \dots, p_d$ là các điểm của thớ $f^{-1}(t)$ trên $t = (L_1/L_0)(q)$, lặp lại theo bội, thì
@@ -56,7 +56,7 @@ Một phép chiếu có thể tạo ra điểm kỳ dị. (a) Đường bậc ba
 
 ## Định lý
 
-::: theorem thm:acrv-algebraic (Mặt Riemann compact là đường cong đại số)
+::: theorem thm:acrv-algebraic (Mặt Riemann compact là đường cong đại số) {lean="none: chứng minh dùng các phép nhúng vào không gian xạ ảnh bởi các ước rất dồi dào, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact.
 
 1. Với mỗi ánh xạ chỉnh hình $\varphi \colon X \to \mathbb{P}^n$ không là hằng, $\varphi(X)$ là tập các không điểm chung của các đa thức thuần nhất triệt tiêu trên nó.
@@ -86,7 +86,7 @@ Theo @lem:acrv-curve-surface, $C$ là một mặt Riemann với các thương t�
 
 Chứng minh không dùng bao đóng của một tập không điểm afin nào. Nó cũng đúng khi $C$ nằm trong một siêu phẳng. Với $n = 1$, không có gì để chọn trong phần 2.
 
-::: corollary cor:acrv-rational-functions (Các hàm trên đường cong)
+::: corollary cor:acrv-rational-functions (Các hàm trên đường cong) {lean="none: chứng minh dùng định lý rằng một mặt Riemann compact là một đường cong đại số, mà Mathlib không có"}
 Cho $X$ được nhúng vào $\mathbb{P}^n$ thành $C$. Mỗi hàm phân hình trên $C$ là thu hẹp của một thương $R/S$ của hai đa thức thuần nhất cùng bậc, trong đó $S$ không bằng $0$ trên toàn bộ $C$.
 :::
 
@@ -96,7 +96,7 @@ Cho $L_0$, $L_1$, $f$ và $d$ như trong chứng minh phần 2 tại một đi�
 
 Với $n = 2$, phương trình có thể viết tường minh.
 
-::: lemma lem:acrv-plane-image (Các phép nhúng vào mặt phẳng)
+::: lemma lem:acrv-plane-image (Các phép nhúng vào mặt phẳng) {lean="none: chứng minh dùng định lý rằng một mặt Riemann compact là một đường cong đại số và phương trình của một phép chiếu, mà Mathlib không có"}
 Cho $\varphi \colon X \to \mathbb{P}^2$ là một phép nhúng của một mặt Riemann compact, và cho $L_0, L_1$ và $d$ như trong @lem:acrv-projection. Khi đó $\varphi(X)$ là một đường cong phẳng xạ ảnh trơn bậc $d$.
 :::
 

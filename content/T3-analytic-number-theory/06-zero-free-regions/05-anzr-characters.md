@@ -91,7 +91,7 @@ The function $L(\frac12 + it, \chi_{-163})$ has its first zero at $t = 0.2029$, 
 |---|---|---|---|---|---|---|---|
 | $L(\sigma, \chi_{-163})$ | $0.0685$ | $0.0677$ | $0.0739$ | $0.1020$ | $0.1439$ | $0.1933$ | $0.2461$ |
 
-The least value is about $0.067$. Section 6.9 proves that the function has no zero on $[\frac12, 1]$.
+The least value is about $0.067$. Section 6.9 shows, up to rounding, that the function has no zero on $[\frac12, 1]$.
 :::
 
 ## Bounds for characters

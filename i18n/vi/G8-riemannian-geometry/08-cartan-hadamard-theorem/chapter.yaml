@@ -1,0 +1,9 @@
+title: "Định lý Cartan-Hadamard"
+budget: 29
+concepts: [cartan-hadamard-theorem, hadamard-manifold, geodesically-convex-function, cartan-fixed-point-theorem, axial-isometry, flat-strip-lemma, preissmann-theorem, sphere-at-infinity]
+figures: [g8-chad-opening, g8-chad-cover, g8-chad-convex, g8-chad-triangle, g8-chad-centre, g8-chad-axis, g8-chad-strip, g8-chad-preissmann, g8-chad-infinity]
+sources: [hadamard1898, vonmangoldt1881, cartan1928, preissmann1943, byers1970, milnor1968, gromollwolf1971, lawsonyau1972, bridson1999, docarmo1992, bridsonhaefliger1999, petersen2016, lee2018, mathlib2026]
+source: content/G8-riemannian-geometry/08-cartan-hadamard-theorem/chapter.yaml
+source_hash: "c0d4cbae"
+translator: agent
+reviewed_by: ""

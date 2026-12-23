@@ -161,7 +161,7 @@ The term with $n = x$, if there is one, is $-\frac{T_1 - 1}{2\pi} \Lambda(x)$. F
 - $-\frac{\zeta'}{\zeta}(2 - it) = \sum \Lambda(n) n^{-2} n^{it}$, and $\int (xn)^{it} dt$ is at most $\frac{2}{\log x}$. The sum is $O_x(1)$.
 - $\frac{\Gamma'}{\Gamma}(2 - it) = \log(2 - it) + O(\frac1t)$ by @eq:anzf-digamma. The rest gives $O(\log T)$. We integrate $\log(2 - it) \, x^{it}$ by parts. The boundary terms are $O_x(\log T)$, and the new integral is at most $\frac{1}{\log x} \int_1^{T_1} \frac{dt}{t}$.
 
-So the left side is $O_x(\log T)$. Going from $T_1$ back to $T$ costs $O(\log T)$ terms of size at most $x$, and $\frac{T_1 - T + 1}{2\pi} \Lambda(x) = O_x(1)$. This proves the formula. For $T = 1000$ and $x = 5$ the real part of the sum is $-252.1$, and $-\frac{1000}{2\pi} \log 5 = -256.2$. For $x = 6$ it is $4.8$.
+So the left side is $O_x(\log T)$. Going from $T_1$ back to $T$ costs $O(\log T)$ terms of size at most $x$, and $\frac{T_1 - T - 1}{2\pi} \Lambda(x) = O_x(1)$. This proves the formula. For $T = 1000$ and $x = 5$ the real part of the sum is $-252.1$, and $-\frac{1000}{2\pi} \log 5 = -256.1$. For $x = 6$ it is $4.8$.
 :::
 
 ::: solution exr:anxf-half-plane
@@ -214,7 +214,7 @@ Notes for the reading. An account in English is in [@edwards1974, Chapter 3].
 
 1. From Hadamard's paper of 1893 he takes the product of $\xi(s)$ over the zeros, and with it the convergence of $\sum |\rho|^{-2}$. He proves that the number of zeros with $T \le \gamma_\rho \le T + 1$ is $O(\log T)$. This is our @lem:anxf-unit-interval, with the same idea: the real part of the sum over the zeros at $\sigma = 2$.
 2. He does not move a line to the left past the zeros. He puts the sum over the zeros for $\frac{\zeta'}{\zeta}(s)$ into the integral and integrates term by term. The term $\frac{1}{s - \rho} + \frac1\rho = \frac{s}{\rho(s - \rho)}$ gives $\frac{x^\rho}{\rho}$ by the integral of @lem:anxf-perron-kernel with $s - \rho$ in place of $s$. The hard part is the exchange of the sum and the limit $T \to \infty$, and there he needs the number of zeros in short intervals. Our proof needs the same number for the good heights. It gives an error term for each $T$ at once.
-3. The same way gives a formula for $\sum_{n \le x} \Lambda(n) n^{-r}$ with a parameter $r \ge 0$. The terms are $\frac{x^{1 - r}}{1 - r}$, $-\frac{x^{\rho - r}}{\rho - r}$, $\frac{x^{-2k - r}}{2k + r}$ and $-\frac{\zeta'}{\zeta}(r)$. Now $\int_0^\infty n^{-r} \, dr = \frac{1}{\log n}$. So the integral over $r$ turns the left side into $\sum_{n \le x} \frac{\Lambda(n)}{\log n}$, which counts a prime power $p^k$ with the weight $\frac1k$. The terms on the right become Riemann's logarithmic integrals. The number of primes then follows by Möbius inversion.
+3. The same way gives a formula for $\sum_{n \le x} \Lambda(n) n^{-r}$ with a parameter $r \ge 0$, $r \neq 1$. The terms are $\frac{x^{1 - r}}{1 - r}$, $-\frac{x^{\rho - r}}{\rho - r}$, $\frac{x^{-2k - r}}{2k + r}$ and $-\frac{\zeta'}{\zeta}(r)$. Now $\int_0^\infty n^{-r} \, dr = \frac{1}{\log n}$. So the integral over $r$ turns the left side into $\sum_{n \le x} \frac{\Lambda(n)}{\log n}$, which counts a prime power $p^k$ with the weight $\frac1k$. The terms on the right become Riemann's logarithmic integrals. The number of primes then follows by Möbius inversion.
 :::
 
 ::: solution exr:anxf-compute

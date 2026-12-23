@@ -4,7 +4,7 @@ title: Summary
 
 - The integral of $\frac{y^s}{s}$ over a vertical segment is near $0$ for $y < 1$ and near $1$ for $y > 1$ (@lem:anxf-perron-kernel). So Perron's formula finds a sum of coefficients from the Dirichlet series, with an error (@thm:anxf-perron). For a weight of class $C^2$ the integral converges absolutely (@prop:anxf-mellin-inversion).
 - $N(T)$ is $\frac{T}{2\pi} \log \frac{T}{2\pi e} + \frac78 + S(T) + O(\frac1T)$ (@thm:anxf-riemann-von-mangoldt), and $S(T) = O(\log T)$ (@prop:anxf-s-bound). For $L(s, \chi)$ see @thm:anxf-count-l.
-- An interval of length $1$ contains $O(\log T)$ heights (@lem:anxf-unit-interval). Near $s$ the function $\frac{\zeta'}{\zeta}$ is the sum over the near zeros (@prop:anxf-local-sum), and at good heights it is $O(\log^2 T)$ (@lem:anxf-good-heights).
+- An interval of length $1$ contains $O(\log T)$ heights (@lem:anxf-unit-interval). Also $\frac{\zeta'}{\zeta}$ is the sum over the near zeros plus $O(\log T)$ (@prop:anxf-local-sum), and at good heights it is $O(\log^2 T)$ (@lem:anxf-good-heights).
 - $\psi_0(x)$ is $x$ minus the sum of $\frac{x^\rho}{\rho}$ minus small terms (@thm:anxf-explicit). With a smooth weight the sum converges absolutely (@thm:anxf-smooth).
 - A region without zeros gives an error term (@prop:anxf-region-to-error). The classical region gives $O(x e^{-c \sqrt{\log x}})$ for $\psi$, $\pi$ and $M$ (@thm:anxf-prime-number-error).
 - For a character $\chi \neq \chi_0$ there is no term $x$, and the constants do not depend on $q$ (@thm:anxf-explicit-l).

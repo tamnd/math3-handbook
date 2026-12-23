@@ -15,11 +15,11 @@ If they hold, then $\pi(x) = \operatorname{li}(x) + O(\sqrt x \log x)$ for $x \g
 :::
 
 ::: proof
-*From 1 to 2.* Take $T = x$ and $\eta = \frac12$ in part 1 of @prop:anxf-region-to-error. The statement for $\pi(x)$ follows by @prop:anpt-transfer with $E(x) = \sqrt x \log^2 x$, because $\int_2^x \frac{dt}{\sqrt t} \le 2 \sqrt x$. The step from 2 to 3 is clear.
+*From 1 to 2.* Take $T = x$ and $\eta = \frac12$ in part 1 of @prop:anxf-region-to-error. The statement for $\pi(x)$ follows by @prop:anpt-transfer with $E(x) = \sqrt x \log^2 x$, because $\int_2^x \frac{dt}{\sqrt t} \le 2 \sqrt x$. Statement 2 gives 3, since $\log^2 x = O_\varepsilon(x^\varepsilon)$.
 
 *From 3 to 1.* For $\sigma > 1$ the integral formula @eq:ands-integral-formula for $\psi(x)$ and $\int_1^\infty x^{-s} dx = \frac{1}{s - 1}$ give
 $$ - \frac{\zeta'(s)}{s \, \zeta(s)} - \frac{1}{s - 1} = \int_1^\infty \big( \psi(x) - x \big) x^{-s - 1} \, dx . $$ {#eq:anxf-difference-integral}
-By 3 the integral converges absolutely and uniformly on $\sigma \ge \frac12 + 2\varepsilon$ for each $\varepsilon > 0$. So the right side is holomorphic for $\sigma > \frac12$ (@prop:cif-integral-holomorphic). By @thm:cif-identity the left side has no pole there. But it has a pole at every zero of $\zeta(s)$. So $\zeta(s)$ has no zero with $\sigma > \frac12$, and by symmetry none with $0 < \sigma < \frac12$.
+By 3 the integral converges absolutely and uniformly on $\sigma \ge \frac12 + 2\varepsilon$ for each $\varepsilon > 0$. So the right side is holomorphic for $\sigma > \frac12$ (@prop:cif-integral-holomorphic, @thm:cif-weierstrass). By @thm:cif-identity the left side has no pole there. But it has a pole at every zero of $\zeta(s)$. So $\zeta(s)$ has no zero with $\sigma > \frac12$, and by symmetry none with $0 < \sigma < \frac12$.
 :::
 
 Under the hypothesis one can also give constants. Schoenfeld proved that it implies $|\psi(x) - x| \le \frac{1}{8\pi} \sqrt x \log^2 x$ for $x \ge 73.2$ [@schoenfeld1976]. At $x = 10^6$ this bound is $7594$, and the true error is $413$.
@@ -44,15 +44,15 @@ $$ I(s) = \int_1^\infty A(x) \, x^{-s - 1} \, dx = \frac{c}{s - \frac12} + \frac
 For the second statement use $A(x) = c \sqrt x + (\psi(x) - x)$. The last two terms of @eq:anxf-landau-integral change their signs, and the rest is the same.
 :::
 
-If the Riemann hypothesis is false, then step 1 is already a contradiction, since $I$ would have a pole with $\sigma > \frac12$. In this case the difference is even larger, by the last theorem. Step 2 is needed for the case that the hypothesis is true.
+If the Riemann hypothesis is false, then step 1 is already a contradiction, since $I$ would have a pole with $\sigma > \frac12$. Step 2 is needed if it is true.
 
-For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.956$ and $0.711$. This is no bound for all $x$. In 1914 Littlewood proved that there are arbitrarily large $x$ with $\psi(x) - x > c \sqrt x \log\log\log x$, and also such $x$ with $\psi(x) - x < -c \sqrt x \log\log\log x$, for a constant $c > 0$ [@littlewood1914], [@ingham1932, Chapter 5]. We do not prove this here.
+For $10 \le x \le 10^6$ the quotient in @fig:anxf-oscillation stays between $-0.956$ and $0.711$. For integers in $[10, 1100]$ its largest size is $0.7049$, at $x = 222$. This is no bound for all $x$. In 1914 Littlewood proved that there are arbitrarily large $x$ with $\psi(x) - x > c \sqrt x \log\log\log x$, and also such $x$ with $\psi(x) - x < -c \sqrt x \log\log\log x$, for a constant $c > 0$ [@littlewood1914], [@ingham1932, Chapter 5]. We do not prove this.
 
 ::: figure fig:anxf-oscillation {fig=t3-anxf-oscillation width=0.95}
 The quotient $\frac{\psi(x) - x}{\sqrt x}$ for $10 \le x \le 10^6$ on a logarithmic axis. The dashed lines are at $\pm \frac{1}{|\rho_1|} = \pm 0.0707$. By the theorem the curve comes back to every neighborhood of these lines, or goes past them, on both sides for ever.
 :::
 
-For the number of primes there is a second effect. The sum $\psi(x)$ also counts the squares of primes, and $\pi(x)$ does not. This lowers $\pi(x)$ by about $\frac{\sqrt x}{\log x}$ against $\operatorname{li}(x)$. The waves, divided by $\log x$, have the same order, but for small $x$ they are smaller. So $\pi(x) < \operatorname{li}(x)$ in all tables. Littlewood's theorem says that $\pi(x) - \operatorname{li}(x)$ is also larger than $c \frac{\sqrt x}{\log x} \log\log\log x$ for arbitrarily large $x$, and smaller than the negative of this for others. So the sign changes infinitely often.
+For the number of primes there is a second effect. The sum $\psi(x)$ also counts the squares of primes, and $\pi(x)$ does not. This lowers $\pi(x)$ by about $\frac{\sqrt x}{\log x}$ against $\operatorname{li}(x)$. The waves, divided by $\log x$, have the same order, but for small $x$ they are smaller. So $\pi(x) < \operatorname{li}(x)$ in all tables from $x = 8$ on. Littlewood's theorem says that $\pi(x) - \operatorname{li}(x)$ is also larger than $c \frac{\sqrt x}{\log x} \log\log\log x$ for arbitrarily large $x$, and smaller than the negative of this for others. So the sign changes infinitely often.
 
 ## Progressions
 
@@ -69,7 +69,7 @@ $$ |\psi(x, \chi)| \le \sqrt x \sum_{|\gamma_\rho| \le x} \frac{1}{|\rho|} + O(\
 Here $\log qx \le 2 \log x$. The mean over the $\varphi(q)$ characters has the same bound.
 :::
 
-The main term is larger than the error only if $q$ is smaller than about $\frac{\sqrt x}{\log^2 x}$. Chapter 11 proves without a hypothesis that this is true for most $q$ in this range.
+The main term is larger than the error only if $q$ is smaller than about $\frac{\sqrt x}{\log^2 x}$. Chapter 11 proves without a hypothesis that it is larger for most $q$ up to $\frac{\sqrt x}{\log^B x}$, with a constant $B$.
 
 ::: check chk:anxf-riemann
 1. Suppose that $\psi(x) = x + O(x^{0.6})$. What follows for the zeros?

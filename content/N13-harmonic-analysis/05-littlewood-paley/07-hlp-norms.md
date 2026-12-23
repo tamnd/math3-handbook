@@ -18,7 +18,7 @@ Let $t = \frac{1}{2R}$. The symbol $\hat\Phi(t \xi)$ is $1$ for $|\xi| \le 2R$. 
 Let $\frac1r = 1 - \frac1p + \frac1q$. By @cor:hip-young $\lVert f * \Phi_t \rVert_q \le \lVert \Phi_t \rVert_r \lVert f \rVert_p$, and $\lVert \Phi_t \rVert_r = t^{-n(1 - 1/r)} \lVert \Phi \rVert_r = (2R)^{n(1/p - 1/q)} \lVert \Phi \rVert_r$. The norms $\lVert \Phi \rVert_r$ are at most $\lVert \Phi \rVert_1 + \lVert \Phi \rVert_\infty$. For the derivatives, $\partial^\beta (f * \Phi_t) = f * \partial^\beta \Phi_t$ and $\lVert \partial^\beta \Phi_t \rVert_1 = (2R)^{|\beta|} \lVert \partial^\beta \Phi \rVert_1$.
 :::
 
-The proposition applies to $\Delta_j f$ and $\Delta_{<j} f$ with $R = 2^{j+1}$ and $R = 2^j$. So for the piece $\Delta_j f$ a derivative of order $1$ costs at most a factor $C 2^j$. For $0 < \gamma < 1$ let
+The proposition applies to $\Delta_j f$ and $\Delta_{<j} f$ with $R = 2^{j+1}$ and $R = 2^j$. So for the piece $\Delta_j f$ a derivative of order $1$ costs at most a factor $C 2^j$. For $\gamma > 0$ let
 $$ [f]_\gamma = \sup_{x \ne y} \frac{|f(x) - f(y)|}{|x - y|^\gamma} , $$ {#eq:hlp-holder-seminorm}
 and let $C^{0,\gamma}$ be the space of the bounded functions with $[f]_\gamma < \infty$, with the norm $\lVert f \rVert_\infty + [f]_\gamma$.
 

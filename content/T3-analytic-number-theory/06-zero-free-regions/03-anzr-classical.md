@@ -8,7 +8,7 @@ The proof of @thm:gz-no-zeros-line cleared the line $\sigma = 1$ with
 $$ 3 + 4 \cos\theta + \cos 2\theta = 2 (1 + \cos\theta)^2 \ge 0 . $$ {#eq:anzr-angle}
 For $\sigma > 1$ we have $-\operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) = \sum_n \Lambda(n) n^{-\sigma} \cos(t \log n)$. So @eq:anzr-angle with $\theta = t \log n$ gives, for all real $t$,
 $$ -3 \, \frac{\zeta'}{\zeta}(\sigma) - 4 \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) - \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + 2it) \ge 0 . $$ {#eq:anzr-three-four-one}
-The case of equality matters (@fig:anzr-trigonometric): a zero of $\zeta$ needs $\cos(\gamma \log p)$ near $-1$ for most primes, and then $\cos(2\gamma \log p)$ is near $1$.
+The case of equality matters (@fig:anzr-trigonometric): a zero near $\sigma = 1$ needs $\cos(\gamma \log p)$ near $-1$ for most primes, and then $\cos(2\gamma \log p)$ is near $1$.
 
 ::: figure fig:anzr-trigonometric {fig=t3-anzr-trigonometric width=0.8}
 The sum $3 + 4\cos\theta + \cos 2\theta$ (solid) and its parts $3$ (dotted), $4\cos\theta$ (dashed) and $\cos 2\theta$ (dash-dotted). The sum is $0$ only at $\theta = \pi$.
