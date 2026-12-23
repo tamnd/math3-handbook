@@ -38,8 +38,7 @@ ALT = ("Six unit squares in two rows of three. Each is cut by vertical and horiz
        "5 pi squared twice, 8 pi squared and 10 pi squared twice.")
 
 
-@figure("n12-qfrm-dirichlet-square", size=(FULL * 0.8, 3.3), panels=6, cols=3, aspect="equal", share=False,
-        alt=ALT)
+@figure("n12-qfrm-dirichlet-square", size=(FULL * 0.8, 3.3), panels=6, cols=3, aspect="equal", share=False, alt=ALT)
 def dirichlet_square(*cs):
     for c, (j, k) in zip(cs, MODES):
         for a in range(j):
