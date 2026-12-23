@@ -81,13 +81,13 @@ The extended polynomials are the functions $\mathbb{N}^k \to \mathbb{N}$, for al
 
 Without rule 3 these are the polynomials with natural coefficients. With it, a function can take a different polynomial on each of finitely many regions cut out by tests for zero, as $\operatorname{ifzero}(n_1, n_2, n_1 \cdot n_2)$, which is $n_2$ if $n_1 = 0$ and $n_1 n_2$ otherwise.
 
-::: theorem thm:stlc-schwichtenberg (Schwichtenberg)
+::: theorem thm:stlc-schwichtenberg (Schwichtenberg) {lean="none: the proof needs the normal forms of all closed terms from numerals to numerals and the extended polynomials, which is long"}
 A function $\mathbb{N}^k \to \mathbb{N}$ is definable at $N$ in the simply typed λ-calculus exactly when it is an extended polynomial.
 :::
 
 We state the theorem without proof [@schwichtenberg1975]. One direction is @exr:stlc-extended: the three terms above, with the constants and the projections, give every extended polynomial. The other direction takes a closed normal term of the type $N \to \cdots \to N \to N$ and reads off the function from its form, by an analysis of normal terms of the kind in @lem:stlc-closed-normal. One consequence needs only the statement.
 
-::: proposition prop:stlc-no-predecessor (No predecessor)
+::: proposition prop:stlc-no-predecessor (No predecessor) {lean="none: the proof needs the theorem of Schwichtenberg, which is not yet in Lean"}
 The predecessor, with $\operatorname{pred}(0) = 0$ and $\operatorname{pred}(n + 1) = n$, is not definable at $N$. Nor is $n \mapsto 2^n$.
 :::
 

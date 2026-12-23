@@ -73,7 +73,7 @@ The rational points $\gamma/\bar\gamma$ of the unit circle for the Gaussian inte
 
 In characteristic $p$ the method of Kummer fails for degree $p$. There is no primitive $p$-th root of unity, since $x^p - 1 = (x - 1)^p$. For example $\mathbb{F}_4$ is cyclic of degree 2 over $\mathbb{F}_2$, but it is not $\mathbb{F}_2(\sqrt a)$, since $0$ and $1$ are their own square roots. The additive form of the theorem takes over.
 
-::: proposition prop:kumm-artin-schreier (Artin-Schreier extensions)
+::: proposition prop:kumm-artin-schreier (Artin-Schreier extensions) {lean="none: Mathlib has no Artin-Schreier theory"}
 Let $K$ be a field of characteristic $p > 0$.
 
 1. If $L/K$ is Galois and cyclic of degree $p$, then $L = K(\beta)$ with $\beta^p - \beta \in K$.

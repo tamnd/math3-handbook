@@ -8,7 +8,7 @@ This section proves the theorem that A3 stated in its Section 10.3: a polynomial
 
 A radical tower need not end in a Galois extension, as $\mathbb{Q}(\sqrt[3]{2})$ shows. The first step adds the conjugates.
 
-::: proposition prop:kumm-radical-galois-closure (The normal closure of a radical extension)
+::: proposition prop:kumm-radical-galois-closure (The normal closure of a radical extension) {lean="none: the construction of a Galois closure that is again a radical extension is long and left to a later pass"}
 Let $K$ have characteristic 0 and let $R/K$ be a radical extension. Then there is a radical extension $M/K$ with $R \subseteq M$ and $M/K$ Galois. Moreover, $M$ may be chosen to contain a primitive $n$-th root of unity for any given $n \geq 1$.
 :::
 
@@ -26,7 +26,7 @@ So a normal closure of a radical extension (@def:sepn-normal-closure) lies insid
 
 ## The theorem
 
-::: theorem thm:kumm-criterion (Galois's criterion)
+::: theorem thm:kumm-criterion (Galois's criterion) {lean="none: Mathlib proves only the direction from solvable by radicals to a solvable group, and the converse is left to a later pass"}
 Let $K$ be a field of characteristic 0, let $f \in K[x]$ be nonconstant, and let $L$ be a splitting field of $f$ over $K$. Then $f$ is solvable by radicals over $K$ exactly when $\operatorname{Gal}(L/K)$ is solvable.
 :::
 

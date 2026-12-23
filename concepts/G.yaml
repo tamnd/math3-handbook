@@ -11997,3 +11997,163 @@
   home: G17/09-cat-zero-spaces/08-catz-groups
   prerequisites: [cat-zero-space, geometric-action]
   mathlib: none
+# G9 Differential Topology, Chapter 7: Handle decompositions.
+- id: handle-of-index
+  term:
+    en: handle of index $\lambda$
+    vi: quai chỉ số $\lambda$
+  forms:
+    en: [handles of index $\lambda$]
+    vi: [các quai chỉ số $\lambda$]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [manifold-with-boundary, index-of-critical-point]
+- id: attaching-sphere
+  term:
+    en: attaching sphere
+    vi: mặt cầu dán
+  forms:
+    en: [attaching spheres]
+    vi: [các mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: belt-sphere
+  term:
+    en: belt sphere
+    vi: mặt cầu đai
+  forms:
+    en: [belt spheres]
+    vi: [các mặt cầu đai]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [handle-of-index]
+- id: framing-of-attaching-sphere
+  term:
+    en: framing of an attaching sphere
+    vi: khung pháp của mặt cầu dán
+  forms:
+    en: [framings of an attaching sphere]
+    vi: [các khung pháp của mặt cầu dán]
+  home: G9/07-handle-decompositions/02-hndl-handles
+  prerequisites: [attaching-sphere, normal-bundle, tubular-neighbourhood]
+- id: handle-decomposition
+  term:
+    en: handle decomposition
+    vi: phân tích quai
+  forms:
+    en: [handle decompositions]
+    vi: [các phân tích quai]
+  home: G9/07-handle-decompositions/03-hndl-morse
+  prerequisites: [handle-of-index, gradient-like-vector-field, morse-lemma]
+- id: handle-chain-complex
+  term:
+    en: handle chain complex
+    vi: phức xích quai
+  forms:
+    en: [handle chain complexes]
+    vi: [các phức xích quai]
+  home: G9/07-handle-decompositions/05-hndl-complex
+  prerequisites: [handle-decomposition, relative-homology, oriented-intersection-number, belt-sphere]
+- id: handle-slide
+  term:
+    en: handle slide
+    vi: phép trượt quai
+  forms:
+    en: [handle slides]
+    vi: [các phép trượt quai]
+  home: G9/07-handle-decompositions/06-hndl-slides
+  prerequisites: [handle-chain-complex, isotopy-of-embeddings]
+- id: heegaard-splitting
+  term:
+    en: Heegaard splitting
+    vi: phép tách Heegaard
+  forms:
+    en: [Heegaard splittings]
+    vi: [các phép tách Heegaard]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [handle-decomposition, surface-classification-theorem]
+- id: surgery-on-sphere
+  term:
+    en: surgery on a sphere
+    vi: phẫu thuật trên một mặt cầu
+  forms:
+    en: [surgeries on spheres]
+    vi: [các phẫu thuật trên mặt cầu]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [framing-of-attaching-sphere, handle-of-index]
+- id: trace-of-surgery
+  term:
+    en: trace of a surgery
+    vi: vết của phẫu thuật
+  forms:
+    en: [traces of surgeries]
+    vi: [vết của các phẫu thuật]
+  home: G9/07-handle-decompositions/08-hndl-low
+  prerequisites: [surgery-on-sphere]
+- id: cobordism
+  term:
+    en: cobordism
+    vi: cobordism
+  forms:
+    en: [cobordisms]
+    vi: [các cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [manifold-with-boundary, boundary-orientation]
+- id: cobordism-group
+  term:
+    en: cobordism group
+    vi: nhóm cobordism
+  forms:
+    en: [cobordism groups]
+    vi: [các nhóm cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism, abelian-group]
+- id: cobordism-ring
+  term:
+    en: cobordism ring
+    vi: vành cobordism
+  forms:
+    en: [cobordism rings]
+    vi: [các vành cobordism]
+  home: G9/08-cobordism/02-cobd-groups
+  prerequisites: [cobordism-group, graded-ring]
+- id: framed-submanifold
+  term:
+    en: framed submanifold
+    vi: đa tạp con có khung
+  forms:
+    en: [framed submanifolds]
+    vi: [các đa tạp con có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [embedded-submanifold, normal-bundle]
+- id: framed-cobordism
+  term:
+    en: framed cobordism
+    vi: cobordism có khung
+  forms:
+    en: [framed cobordisms]
+    vi: [các cobordism có khung]
+  home: G9/08-cobordism/04-cobd-framed
+  prerequisites: [framed-submanifold, cobordism]
+- id: thom-space
+  term:
+    en: Thom space
+    vi: không gian Thom
+  forms:
+    en: [Thom spaces]
+    vi: [các không gian Thom]
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [vector-bundle, one-point-compactification]
+- id: pontryagin-thom-construction
+  term:
+    en: Pontryagin-Thom construction
+    vi: phép dựng Pontryagin-Thom
+  home: G9/08-cobordism/05-cobd-thom
+  prerequisites: [thom-space, tubular-neighbourhood, tautological-bundle]
+- id: signature-of-manifold
+  term:
+    en: signature of a manifold
+    vi: ký số của đa tạp
+  forms:
+    en: [signatures of manifolds]
+    vi: [ký số của các đa tạp]
+  home: G9/08-cobordism/06-cobd-numbers
+  prerequisites: [signature, intersection-form]

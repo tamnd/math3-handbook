@@ -1,7 +1,7 @@
 ---
 title: Mô hình Kripke
 source: content/F7-type-theory/03-curry-howard/06-cuho-kripke.md
-source_hash: "791ecd6c"
+source_hash: "46618b02"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Quy tắc RAA không đúng đắn đối với các mô hình Kripke: mô hình
 
 Chương trình thử mọi mô hình nhỏ. Nó lấy các thứ tự là các cây có gốc $w_0$, điều này là đủ theo @exr:cuho-unravel, và nó lấy $V$ được cho bởi một tập thế giới đóng lên trên cho mỗi biến.
 
-::: algorithm alg:cuho-kripke (Tìm một phản mô hình)
+::: algorithm alg:cuho-kripke (Tìm một phản mô hình) {lean="none: thuật toán liệt kê mọi mô hình cây có nhiều nhất m thế giới, và phép liệt kê này dài khi viết bằng Lean"}
 Đầu vào: một công thức $A$ và một số $m$. Đầu ra: một mô hình Kripke có thứ tự là một cây với nhiều nhất $m$ thế giới và gốc của nó không cưỡng bức $A$, với ít thế giới nhất có thể, hoặc câu trả lời rằng không có mô hình nào như thế.
 
 1. Với $n = 1, 2, \dots, m$:

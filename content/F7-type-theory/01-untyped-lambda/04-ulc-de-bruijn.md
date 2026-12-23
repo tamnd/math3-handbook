@@ -133,7 +133,7 @@ By induction on $M$, for all $c$ at once, since the cutoff changes under $\lambd
 
 To print a term with indices, each $\lambda$ needs a name again. The package keeps the name that each $\lambda$ had, as a hint. The translation back and forth is one algorithm.
 
-::: algorithm alg:ulc-parse (Parse, translate and print)
+::: algorithm alg:ulc-parse (Parse, translate and print) {lean="none: the algorithm reads and prints strings, and no parser or printer for terms is written in Lean yet"}
 1. input: a named term $M$ as a string
 2. parse $M$ into its tree, with the conventions on brackets of @sec:ulc-terms
 3. translate the tree to indices by @def:ulc-de-bruijn, keeping the list $\Gamma$ of the names of the $\lambda$ nodes above the current place
@@ -223,7 +223,7 @@ func outside(m *Term, d int, env []string) map[string]bool {
 
 The test `TestRoundTrip` checks, on the twenty terms of @sec:ulc-strategies, that a printed term reads back as itself and that the translation to names and back gives the same term with indices.
 
-::: theorem thm:ulc-de-bruijn (Names and indices)
+::: theorem thm:ulc-de-bruijn (Names and indices) {lean="none: only part 1 is in reach; part 2, that substitution commutes with the de Bruijn translation, needs a long proof over the two syntaxes"}
 1. For named terms $M$ and $N$, $M =_\alpha N$ if and only if $\ulcorner M \urcorner = \ulcorner N \urcorner$.
 2. Substitution commutes with the translation: for named terms $M$, $N$ and a variable $x$,
 $$ \ulcorner M[x := N] \urcorner = \mathrm{shift}^{-1}_0\big(\ulcorner M \urcorner_{x}[0 := \mathrm{shift}^1_0(\ulcorner N \urcorner)]\big). $$

@@ -1,7 +1,7 @@
 ---
 title: UIP và tiên đề K
 source: content/F7-type-theory/11-identity-types/04-idty-uip.md
-source_hash: "e91f4607"
+source_hash: "74a1dd12"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ UIP by based path induction refused: in Id.rec.{1} α x (λ(z : α). λ(q : Id �
 
 Một chứng minh thất bại không phải là một chứng minh cho sự thất bại. Hofmann và Streicher đã đưa ra một chứng minh như vậy bằng một mô hình [@hofmann1998]. Một mô hình của một lý thuyết kiểu diễn giải mỗi kiểu như một đối tượng toán học và mỗi hạng thức như một phần tử của đối tượng đó, sao cho mọi quy tắc đều đúng. Một khẳng định sai trong một mô hình thì không có chứng minh nào bằng các quy tắc. **Mô hình grupoit** của họ diễn giải một kiểu như một grupoit, một hạng thức như một vật của grupoit đó, và $\mathrm{Id}_A(a, b)$ như tập các mũi tên từ $a$ tới $b$.
 
-::: theorem thm:idty-hofmann-streicher (Mô hình grupoit, theo Hofmann và Streicher)
+::: theorem thm:idty-hofmann-streicher (Mô hình grupoit, theo Hofmann và Streicher) {lean="none: Lean không định nghĩa mô hình groupoid của lý thuyết kiểu"}
 Lý thuyết kiểu Martin-Löf nội hàm, với các kiểu Π, các kiểu Σ, các kiểu đồng nhất và một vũ trụ, có một mô hình trong đó mỗi kiểu đóng là một grupoit và mỗi hạng thức đóng $a : A$ là một vật của grupoit đó. Các phần tử của $\mathrm{Id}_A(a, b)$ là các mũi tên từ $a$ tới $b$, với $\mathrm{refl}_a$ là mũi tên đồng nhất và J được định nghĩa bởi cấu trúc grupoit. Trong mô hình này có thể lấy vũ trụ là grupoit của các tập hợp và các song ánh, khi đó $\mathrm{Id}(\mathrm{Bool}, \mathrm{Bool})$ có hai phần tử khác nhau. Vậy UIP và tiên đề K không chứng minh được từ các quy tắc [@hofmann1998].
 :::
 

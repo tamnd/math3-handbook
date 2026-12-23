@@ -24,7 +24,7 @@ The three roots of $x^3 - 3x - 1$ are $2\cos 20^\circ$, $2\cos 140^\circ$ and $2
 Left: the angle of $60^\circ$ at 0, with the point $e^{i\pi/3}$ on the unit circle, and its third, $20^\circ$, with $e^{i\pi/9}$. Right: the graph of $x^3 - 3x - 1$ with its three real roots $2\cos 20^\circ \approx 1.879$, $2\cos 140^\circ \approx -1.532$ and $2\cos 260^\circ \approx -0.347$. None of them is rational, so all have degree 3.
 :::
 
-::: theorem thm:rcc-trisection (The angle of 60 degrees cannot be trisected)
+::: theorem thm:rcc-trisection (The angle of 60 degrees cannot be trisected) {lean="none: the proof rests on the link between the steps of ruler and compass and quadratic extensions, which is long and left to a later pass"}
 The angle of $60^\circ$ is constructible, but the angle of $20^\circ$ is not. So no construction with ruler and compass trisects every angle.
 :::
 

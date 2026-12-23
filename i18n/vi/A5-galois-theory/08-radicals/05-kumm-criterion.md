@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn Galois
 source: content/A5-galois-theory/08-radicals/05-kumm-criterion.md
-source_hash: "be351e21"
+source_hash: "39dc07e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này chứng minh định lý mà A3 đã phát biểu trong Mục 10.3: m
 
 Một tháp căn không nhất thiết kết thúc ở một mở rộng Galois, như $\mathbb{Q}(\sqrt[3]{2})$ cho thấy. Bước đầu tiên là thêm các liên hợp.
 
-::: proposition prop:kumm-radical-galois-closure (Bao đóng chuẩn tắc của một mở rộng căn)
+::: proposition prop:kumm-radical-galois-closure (Bao đóng chuẩn tắc của một mở rộng căn) {lean="none: phép dựng một bao đóng Galois vẫn là mở rộng căn thức dài và được để lại cho một lượt sau"}
 Cho $K$ có đặc số 0 và cho $R/K$ là một mở rộng căn. Khi đó có một mở rộng căn $M/K$ với $R \subseteq M$ và $M/K$ là Galois. Hơn nữa, có thể chọn $M$ chứa một căn nguyên thủy bậc $n$ của đơn vị với mọi $n \geq 1$ cho trước.
 :::
 
@@ -30,7 +30,7 @@ Vậy một bao đóng chuẩn tắc của một mở rộng căn (@def:sepn-nor
 
 ## Định lý
 
-::: theorem thm:kumm-criterion (Tiêu chuẩn Galois)
+::: theorem thm:kumm-criterion (Tiêu chuẩn Galois) {lean="none: Mathlib chỉ chứng minh chiều từ giải được bằng căn thức sang nhóm giải được, và chiều ngược lại được để lại cho một lượt sau"}
 Cho $K$ là một trường có đặc số 0, cho $f \in K[x]$ khác hằng, và cho $L$ là một trường phân rã của $f$ trên $K$. Khi đó $f$ giải được bằng căn thức trên $K$ đúng khi $\operatorname{Gal}(L/K)$ giải được.
 :::
 

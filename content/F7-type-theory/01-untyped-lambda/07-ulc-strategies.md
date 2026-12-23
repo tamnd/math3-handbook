@@ -69,7 +69,7 @@ Two strategies in two reduction graphs. Left, the graph of $(\lambda x.x x)((\la
 
 Applicative order fails on $(\lambda x.y)\,\Omega$ because it reduces an argument that the function then deletes. Normal order never does this: it contracts a redex only when no redex to its left could delete it or copy it. This is the idea of the next theorem.
 
-::: theorem thm:ulc-normalization (Normalization)
+::: theorem thm:ulc-normalization (Normalization) {lean="none: the proof needs the standardization theorem, which is long and not yet in Lean"}
 If $M$ has a normal form $N$, then the reduction of $M$ in normal order is finite and ends at $N$.
 :::
 

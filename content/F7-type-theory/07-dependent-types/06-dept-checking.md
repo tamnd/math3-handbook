@@ -20,7 +20,7 @@ A judgement that needs the conversion rule. The expected type is normalized by a
 
 A pure type system is functional if $s : s'$ and $s : s''$ give $s' = s''$, and rules $(s_1, s_2, s_3)$ and $(s_1, s_2, s_3')$ give $s_3 = s_3'$. The conclusion of the conversion rule has the same term as its premise, so a checker must know where to use it, and it must decide $A \equiv B$. The theorem below solves the second problem, and bidirectional checking the first.
 
-::: theorem thm:dept-decidable (Deciding conversion)
+::: theorem thm:dept-decidable (Deciding conversion) {lean="none: the proof needs the confluence of beta reduction on all terms and the normalization of typed terms, which are long"}
 1. The steps of @def:dept-conversion are confluent, and $A \equiv B$ holds exactly when $A$ and $B$ reduce to a common term.
 2. If $A$ and $B$ are strongly normalizing, then $A \equiv B$ holds exactly when their normal forms are equal up to the names of bound variables. So conversion is decidable on strongly normalizing terms.
 3. In a functional pure type system whose typed terms are strongly normalizing, such as each corner of the λ-cube, the judgement $\Gamma \vdash t : A$ is decidable.
@@ -72,7 +72,7 @@ For part 2, a normal term is a λ, a pair, a sort, a Π-type, a Σ-type, or a ne
 
 A term that is not normal needs annotations: in $(\lambda x.\,x)\,\mathrm{zero}$ the head λ can only be checked, but $(\lambda x.\,x : \mathrm{Nat} \to \mathrm{Nat})\,\mathrm{zero}$ infers $\mathrm{Nat}$.
 
-::: algorithm alg:dept-check (Bidirectional checking for Π and Σ)
+::: algorithm alg:dept-check (Bidirectional checking for Π and Σ) {lean="none: the terms in Lean have no Sigma types, no pairs and no signature"}
 Input: a signature, a context, and $c$ with a type $A$, or $e$. Output: success or the type of $e$, with a log of the modes, or the first rule that fails.
 
 1. To check $c \Leftarrow A$: if $c$ is a λ and $A$ a Π-type, or $c$ a pair and $A$ a Σ-type, use the rule of @eq:dept-check. Otherwise infer $c \Rightarrow A'$ and test $A' \equiv A$.
@@ -132,7 +132,7 @@ dept: Vec zero and Vec (succ zero) are not convertible
 
 **Normalization by evaluation** gives a term a meaning in the host language and reads it back as a normal term. A λ becomes a Go closure, so the host language does each β-step. A value is a closure, a pair, a sort, a Π-type or Σ-type, or a neutral value with a variable at its head.
 
-::: algorithm alg:dept-nbe (Normalization by evaluation)
+::: algorithm alg:dept-nbe (Normalization by evaluation) {lean="none: the evaluation into closures needs a domain of values, which is not yet defined in Lean"}
 Input: a term $t$ and a value for each free variable. Output: the normal form of $t$.
 
 1. Evaluate. A variable gets its value, and a defined constant the value of its definition. A λ becomes a closure that evaluates the body with its argument added. For $f\,a$, call the closure of $f$ on the value of $a$, or build a neutral application if $f$ gives no closure. Projections are alike, and an annotation $(c : A)$ evaluates as $c$.
@@ -186,7 +186,7 @@ fst ((λz. z), w) a  ⇝  a
 Normalization by evaluation of $(\lambda f\,x.\,f\,(f\,x))\,(\lambda y.\,\mathrm{succ}\,y)$. Evaluation gives a closure. The read back calls it on a fresh variable $x$, which gives the neutral value $\mathrm{succ}\,(\mathrm{succ}\,x)$, and reads that back under $\lambda x$.
 :::
 
-::: proposition prop:dept-nbe (Normalization by evaluation is correct)
+::: proposition prop:dept-nbe (Normalization by evaluation is correct) {lean="none: the proof needs a model of normalization by evaluation, which is long"}
 Let $t$ be a strongly normalizing term. Then @alg:dept-nbe on $t$, with each free variable sent to itself as a neutral value, terminates and returns the normal form of $t$ up to the names of bound variables.
 :::
 

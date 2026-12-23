@@ -4,13 +4,13 @@ title: Cut elimination
 
 This section proves Gentzen's Hauptsatz, the main theorem of his paper [@gentzen1935]. The proof is a program that removes cuts one at a time, and it shows the cost: a derivation can grow exponentially.
 
-::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen)
+::: theorem thm:cutel-hauptsatz (Hauptsatz, Gentzen) {lean="none: the proof of cut elimination by induction on the cut formula and the heights is long"}
 If a sequent is derivable in LJ + Cut, it is derivable in LJ.
 :::
 
 The theorem is **cut elimination**. Its heart is a lemma about one cut whose premises have no cut. We measure a formula $D$ by its number $|D|$ of connectives, and a derivation $d$ by its height $h(d)$ (@def:cutel-height).
 
-::: lemma lem:cutel-cut (One cut)
+::: lemma lem:cutel-cut (One cut) {lean="none: the proof that removes one cut by induction on the cut formula and the heights is long"}
 If $d_1$ derives $\Gamma \Rightarrow D$ and $d_2$ derives $\Gamma, D \Rightarrow C$ in LJ, then $\Gamma \Rightarrow C$ is derivable in LJ.
 :::
 
@@ -118,7 +118,7 @@ func elim(d1, d2 *Deriv, steps *int) *Deriv {
 }
 ```
 
-::: algorithm alg:cutel-eliminate (Eliminate the cuts)
+::: algorithm alg:cutel-eliminate (Eliminate the cuts) {lean="none: the algorithm needs the removal of one cut, lem:cutel-cut, which is not yet in Lean"}
 Input: a derivation $d$ in LJ + Cut. Output: a derivation in LJ of the same end sequent, and a record of each cut.
 
 1. Replace the derivation of each premise of the last rule of $d$ by its result under this algorithm, so that the premises have no cut.
@@ -172,7 +172,7 @@ all with distinct atoms. The sequent $\Gamma_n \Rightarrow q_n$ is derivable: fr
 $$ \dfrac{L_1 \qquad \dfrac{L_2 \qquad \dfrac{\vdots}{\Gamma_n, q_1, q_2 \Rightarrow q_n}}{\Gamma_n, q_1 \Rightarrow q_n}\ \mathrm{Cut}}{\Gamma_n \Rightarrow q_n}\ \mathrm{Cut} $$
 where $L_i$ derives $\Gamma_n, q_1, \ldots, q_{i-1} \Rightarrow q_i$ with $\mathrm{L}{\vee}$ on $a_i \vee b_i$, and in the branch of $a_i$ with $\mathrm{L}{\to}$ on $q_{i-1} \to a_i \to q_i$ and on $a_i \to q_i$, over three axioms; the branch of $b_i$ is the same. The top of the right column is the axiom $\Gamma_n, q_1, \ldots, q_n \Rightarrow q_n$.
 
-::: proposition prop:cutel-growth (Growth of cut elimination)
+::: proposition prop:cutel-growth (Growth of cut elimination) {lean="none: the count of the rules that the algorithm makes needs the cut elimination algorithm, which is not yet in Lean"}
 The derivation $D_n$ has $n$ cuts and $12n + 1$ rules. The cut-free derivation that @alg:cutel-eliminate makes from it has $10 \cdot 2^n - 9$ rules.
 :::
 

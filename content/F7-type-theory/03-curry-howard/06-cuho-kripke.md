@@ -69,7 +69,7 @@ The rule RAA is not sound for Kripke models: the model above forces $\neg\neg p$
 
 The program tries all small models. It takes the orders to be trees with the root $w_0$, which is enough by @exr:cuho-unravel, and it takes $V$ to be given by a set of worlds for each variable, closed upwards.
 
-::: algorithm alg:cuho-kripke (Search for a countermodel)
+::: algorithm alg:cuho-kripke (Search for a countermodel) {lean="none: the algorithm lists all tree models with at most m worlds, and this enumeration is long to write in Lean"}
 Input: a formula $A$ and a number $m$. Output: a Kripke model whose order is a tree with at most $m$ worlds and whose root does not force $A$, with the fewest worlds possible, or the answer that none exists.
 
 1. For $n = 1, 2, \dots, m$:

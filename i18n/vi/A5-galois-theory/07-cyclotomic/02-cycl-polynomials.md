@@ -1,7 +1,7 @@
 ---
 title: Các đa thức chia đường tròn
 source: content/A5-galois-theory/07-cyclotomic/02-cycl-polynomials.md
-source_hash: "cfe81d2c"
+source_hash: "8675f603"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Trong bảng, mọi hệ số đều là $0$, $1$ hoặc $-1$. Quy luật này k
 Các hệ số của $\Phi_n$ với $n \leq 30$, mỗi hàng ứng với một $n$, bắt đầu từ hệ số tự do ở bên trái. Ô đậm là $1$, ô nhạt là $-1$ và ô trống là 0. Bên dưới là các hệ số đầu tiên của $\Phi_{105}$, với hệ số $-2$ tại $x^7$ được đánh dấu.
 :::
 
-::: proposition prop:cycl-phi105 (Một hệ số có giá trị tuyệt đối 2)
+::: proposition prop:cycl-phi105 (Một hệ số có giá trị tuyệt đối 2) {lean="none: phát biểu là phép tính các hệ số của một đa thức bậc 48, được để lại cho một lượt sau"}
 Các hệ số của $\Phi_{105}$ tại $x^7$ và tại $x^{41}$ đều bằng $-2$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hàm đệ quy nguyên thủy đối chiếu với điểm bất động có canh"
 source: content/F7-type-theory/09-inductive-constructions/04-cic-recursion.md
-source_hash: "98761fb7"
+source_hash: "1c910cdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ fix add (n m : nat) {struct m} : nat := match m with O => n | S k => S (add n k)
 
 với lời gọi `add n k` trên `k`, một phần của `m`.
 
-::: definition def:cic-guard (Điều kiện canh)
+::: definition def:cic-guard (Điều kiện canh) {lean="none: các hạng thức trong Lean không có điểm bất động và không có match"}
 Lấy một điểm bất động $\mathrm{fix}\,f\,(x_1 : A_1) \cdots (x_k : A_k) : B := t$ với đối số đệ quy $x_i$, trong đó $A_i$ là một kiểu quy nạp $T\,\vec{p}$. Lấy một nhánh của một `match` trên $x_i$ hoặc trên một hạng thức nhỏ hơn $x_i$ về mặt cấu trúc. Một biến được gắn với một đối số đệ quy trong nhánh đó nhỏ hơn $x_i$ về mặt cấu trúc, và biến như vậy áp dụng vào các đối số cũng thế. Điểm bất động thỏa mãn **điều kiện canh** khi mỗi lần xuất hiện của $f$ trong $t$ được áp dụng vào ít nhất $i$ đối số, và đối số thứ $i$ của nó nhỏ hơn $x_i$ về mặt cấu trúc. Điểm bất động bước tới thân của nó, với $f$ được thay bằng chính điểm bất động, chỉ khi đối số thứ $i$ của nó là một hàm tạo áp dụng vào các đối số.
 :::
 
@@ -24,7 +24,7 @@ Một điểm bất động có thể mở ra bất cứ lúc nào thì sẽ m�
 Hai điểm bất động trên `nat`. Ở trên, `add` gọi chính nó trên `k`, biến mà `match` trên `m` gắn trong nhánh `S k`, nên lời gọi vượt qua phép canh. Ở dưới, `f` gọi chính nó trên `S k`, vốn không phải là một phần của `m`, và nhân từ chối nó. Nếu không có phép canh, `f 1` sẽ mở ra mãi mãi.
 :::
 
-::: proposition prop:cic-recursor-guard (Hàm đệ quy nguyên thủy và điểm bất động có canh)
+::: proposition prop:cic-recursor-guard (Hàm đệ quy nguyên thủy và điểm bất động có canh) {lean="none: các hạng thức trong Lean không có điểm bất động và không có match"}
 1. Với mỗi kiểu quy nạp chấp nhận được $T$ không có chỉ số, $T.\mathrm{rec}$ định nghĩa được bằng một điểm bất động có canh và một `match`, và các quy tắc ι của nó đúng theo chuyển đổi.
 2. Ngược lại, mỗi điểm bất động thỏa mãn điều kiện canh của Giménez đều viết được bằng các hàm đệ quy nguyên thủy [@gimenez1995].
 :::

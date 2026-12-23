@@ -4,7 +4,7 @@ title: The Abel-Ruffini theorem
 
 The group of the general polynomial is $S_n$, and A3 proved that $S_n$ is solvable exactly when $n \leq 4$. Galois's criterion joins the two facts.
 
-::: theorem thm:quin-abel-ruffini (The Abel-Ruffini theorem)
+::: theorem thm:quin-abel-ruffini (The Abel-Ruffini theorem) {lean="none: Mathlib does not compute the Galois group of the general polynomial over the field of symmetric functions, and the computation is left to a later pass"}
 Let $K$ be a field of characteristic 0 and let $n \geq 5$. Then the general polynomial of degree $n$ over $K$ is not solvable by radicals over $K(s_1, \dots, s_n)$.
 :::
 

@@ -6005,3 +6005,58 @@
     vi: [dừng bị chặn]
   home: F5/14-time/03-pnp-feasible
   prerequisites: [halting-problem, time-complexity]
+# F9 Chapter 1: models of ZFC and absoluteness
+- id: relativization
+  term:
+    en: relativization
+    vi: sự tương đối hóa
+  forms:
+    en: [relativizations, relativized, relativize]
+    vi: [tương đối hóa]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [zfc]
+- id: inner-model
+  term:
+    en: inner model
+    vi: mô hình trong
+  forms:
+    en: [inner models]
+    vi: [các mô hình trong]
+  home: F9/01-models-absoluteness/02-absm-relativization
+  prerequisites: [relativization, transitive-set]
+- id: hereditary-cardinality
+  term:
+    en: hereditary cardinality
+    vi: bản số di truyền
+  forms:
+    en: [hereditarily countable]
+    vi: [đếm được di truyền]
+  home: F9/01-models-absoluteness/03-absm-axioms
+  prerequisites: [transitive-closure]
+- id: absolute-formula
+  term:
+    en: absolute formula
+    vi: công thức tuyệt đối
+  forms:
+    en: [absolute formulas, absoluteness, upward absolute, downward absolute]
+    vi: [tính tuyệt đối, tuyệt đối đi lên, tuyệt đối đi xuống]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [relativization]
+- id: set-theory-delta-zero-formula
+  term:
+    en: Δ₀ formula of set theory
+    vi: công thức Δ₀ của lý thuyết tập hợp
+  forms:
+    en: [$\Delta_0$ formulas of set theory, $\Delta_0$ formula of set theory, Δ₀ formulas of set theory]
+    vi: [công thức $\Delta_0$ của lý thuyết tập hợp]
+  home: F9/01-models-absoluteness/04-absm-delta-zero
+  prerequisites: [zfc, transitive-set]
+- id: countable-transitive-model
+  term:
+    en: countable transitive model
+    vi: mô hình bắc cầu đếm được
+  forms:
+    en: [countable transitive models]
+    vi: [các mô hình bắc cầu đếm được]
+  home: F9/01-models-absoluteness/07-absm-ctm
+  prerequisites: [relativization, transitive-set, elementary-substructure, mostowski-collapse, zf-reflection-principle]
