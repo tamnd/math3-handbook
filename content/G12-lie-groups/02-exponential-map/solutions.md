@@ -160,7 +160,7 @@ Let $\mathfrak{h}$ be a subalgebra and $X, Y \in \mathfrak{h}$. The algebra $\ma
 :::
 
 ::: solution exr:gexp-borel
-*The case $G = \mathbb{R}$.* Let $V$ be a neighborhood of $e$ in $H$. By continuity of $(g, h) \mapsto gh^{-1}$ there is an open neighborhood $V_0$ of $e$ with $V_0 V_0^{-1} \subseteq V$. The topology of $H$ has a countable basis, so countably many of the translates $V_0 h$ cover $H$, say $V_0 h_1, V_0 h_2, \dots$ The sets $E_m = F^{-1}(V_0 h_m)$ are Borel sets and cover $\mathbb{R}$. So one of them has positive Lebesgue measure. For $s, t \in E_m$,
+*The case $G = \mathbb{R}$.* Let $V$ be a neighborhood of $e$ in $H$. By continuity of $(g, h) \mapsto gh^{-1}$ there is an open neighborhood $V_0$ of $e$ with $V_0 V_0^{-1} \subseteq V$. The topology of $H$ has a countable basis, so countably many of the translates $V_0 h$ cover $H$, say $V_0 h_1, V_0 h_2, \dots$ The sets $B_m = F^{-1}(V_0 h_m)$ are Borel sets and cover $\mathbb{R}$. So one of them has positive Lebesgue measure. For $s, t \in B_m$,
 $$ F(s - t) = F(s) F(t)^{-1} \in V_0 h_m h_m^{-1} V_0^{-1} \subseteq V . $$
 By @exr:omeas-steinhaus the differences $s - t$ contain an interval around $0$. So $F$ is continuous at $0$. Since $F(t_0 + t) = F(t_0) F(t)$, it is continuous everywhere.
 

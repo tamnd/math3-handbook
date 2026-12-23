@@ -26,4 +26,4 @@ After this chapter you can:
 
 ## Prerequisites
 
-Chapter 1: the maps $\operatorname{Ad}$ and $\operatorname{ad}$, semidirect products and the Heisenberg group. G4, Chapter 12: one-parameter subgroups, the exponential map near $0$, and the rotation groups. From A1, the [[matrix-exponential|matrix exponential]] and eigenvalues. From A2, the spectral theorem for normal matrices. From N1, power series. The exercise on Borel measurable homomorphisms uses the [[lebesgue-measure|Lebesgue measure]] on $\mathbb{R}$ from N6.
+Chapter 1: the maps $\operatorname{Ad}$ and $\operatorname{ad}$ (@def:gliea-adjoint, @thm:gliea-ad), semidirect products (@def:gliea-semidirect) and the Heisenberg group (@eq:gliea-heisenberg). G4, Chapter 12: one-parameter subgroups, the exponential map near $0$, and the rotation groups. From A1, the [[matrix-exponential|matrix exponential]] and eigenvalues. From A2, the spectral theorem for normal matrices. From N1, power series. The exercise on Borel measurable homomorphisms uses the [[lebesgue-measure|Lebesgue measure]] on $\mathbb{R}$ from N6.

@@ -51,7 +51,7 @@ The formula $\frac{d}{dt} e^{X(t)} = e^{X(t)} X'(t)$ holds if $[X(t), X'(t)] = 0
 :::
 
 ::: figure fig:gexp-derivative {fig=g12-gexp-derivative width=1.0}
-A curve in the Lie algebra of the maps $x \mapsto ax + b$ (left) and its image under $\exp$ (right). At the marked point the solid arrow on the right is the velocity of $\exp X(t)$. The dashed arrow is $d(L_{\exp X}) X'$, which the wrong chain rule would give.
+A curve in the Lie algebra of the maps $x \mapsto ax + b$ (left) and its image under $\exp$ (right). The coordinates $x$ and $a$ point up. At the marked point the solid arrow on the right is the velocity of $\exp X(t)$. The dashed arrow is $d(L_{\exp X}) X'$, which the wrong chain rule would give.
 :::
 
 ## Where exp is not a local diffeomorphism
@@ -67,13 +67,13 @@ By the theorem and the inverse function theorem (@thm:tgt-inverse-function), $\e
 ::: example ex:gexp-axb (The maps $ax + b$)
 Let $G$ be the group of the maps $x \mapsto ax + b$ with $a > 0$, and write $(x, y)$ for the element $x \, \partial/\partial a + y \, \partial/\partial b$ of $\mathfrak{g} = T_{(1, 0)} G$. By @eq:lgp-affine the one-parameter subgroup $(a(t), b(t))$ of $(x, y)$ solves $a' = ax$ and $b' = ay$. So $a = e^{tx}$, and
 $$ \exp(x, y) = \Big( e^x, \; y \, \frac{e^x - 1}{x} \Big) , $$ {#eq:gexp-axb}
-where the quotient is $1$ at $x = 0$. The bracket is $[(x, y), (x', y')] = (0, xy' - yx')$, so $\operatorname{ad}(x, y)$ has the eigenvalues $0$ and $x$. They are real, so $\exp$ is a local diffeomorphism everywhere.
+where the quotient is $1$ at $x = 0$. The bracket is $[(x, y), (x', y')] = (0, xy' - yx')$ (@ex:gliea-ad-affine), so $\operatorname{ad}(x, y)$ has the eigenvalues $0$ and $x$. They are real, so $\exp$ is a local diffeomorphism everywhere.
 :::
 
 ::: example ex:gexp-su2 (Spheres in $\mathfrak{su}(2)$)
 Take the basis $X_1, X_2, X_3$ of $\mathfrak{su}(2)$ with the brackets @eq:lgp-so3-brackets, and let $X = \sum a_i X_i$ with $\theta = |\mathbf{a}| > 0$. Then $\operatorname{ad} X$ is the map $\mathbf{y} \mapsto \mathbf{a} \times \mathbf{y}$, with the eigenvalues $0$ and $\pm i\theta$. So $\exp$ is not a local diffeomorphism exactly at the spheres $\theta = 2\pi k$ with $k = 1, 2, \dots$. The matrix satisfies $X^2 = -\frac{\theta^2}{4} I$, and the series of $e^X$ gives
 $$ \exp X = \cos\tfrac{\theta}{2} \, I + \tfrac{2}{\theta} \sin\tfrac{\theta}{2} \, X . $$ {#eq:gexp-su2}
-The whole sphere $\theta = 2\pi$ goes to the point $-I$ (@fig:gexp-singular). The vectors along the sphere are in the kernel of $d\exp_X$. The radius through $X$ is part of a one-parameter subgroup, which has a velocity other than $0$. So $d\exp_X$ has rank $1$ there. On the open ball $\theta < 2\pi$ the map is a bijection onto $SU(2) \setminus \{-I\}$. The trace gives $\theta$, and then @eq:gexp-su2 gives $X$. As it is a local diffeomorphism at each point of the ball, it is a diffeomorphism.
+The whole sphere $\theta = 2\pi$ goes to the point $-I$ (@fig:gexp-singular). The vectors along the sphere are in the kernel of $d\exp_X$. The radius through $X$ is part of a one-parameter subgroup, which has a velocity other than $0$. So $d\exp_X$ has rank $1$ there. On the open ball $\theta < 2\pi$ the map is a bijection onto $SU(2) \setminus \{-I\}$. The trace of $g = \exp X$ gives $\theta$. The matrix $g - \cos\tfrac{\theta}{2} \, I$ is skew-Hermitian with trace $0$, and by @eq:gexp-su2 it gives $X$. As it is a local diffeomorphism at each point of the ball, it is a diffeomorphism.
 :::
 
 ::: figure fig:gexp-singular {fig=g12-gexp-singular width=1.0}

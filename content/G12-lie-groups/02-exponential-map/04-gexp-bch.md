@@ -2,7 +2,7 @@
 title: The formula of Baker, Campbell and Hausdorff
 ---
 
-We look for $Z$ with $\exp Z = \exp X \exp Y$. The plan is to follow the curve $\exp(sX) \exp(sY)$ from $s = 0$ to $s = 1$. The last section turns its velocity into a differential equation for $Z(s)$ that contains only brackets.
+We look for $Z$ with $\exp Z = \exp X \exp Y$. The plan is to follow the curve $\exp(sX) \exp(sY)$ from $s = 0$ to $s = 1$. The previous section turns its velocity into a differential equation for $Z(s)$ that contains only brackets.
 
 ## A norm that fits the bracket
 
@@ -46,7 +46,7 @@ Here $\ell(w) \cdot (w - 1)/\log w = 1$ is used as an identity of power series i
 The integral contains $X$, $Y$ and $\operatorname{ad}$, and nothing else of the group. The condition is sufficient, not necessary. For $\mathfrak{so}(3)$ it says that the two angles together are less than $\ln 2$, which is $39.7^\circ$. For matrices with the operator norm it is $|X| + |Y| < \frac{1}{2} \ln 2$ (@fig:gexp-domain).
 
 ::: figure fig:gexp-domain {fig=g12-gexp-domain width=0.8}
-The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer line for a norm with $C = 1$, and below the inner line for a norm with $C = 2$. The dashed lines are the pairs for which the bound of @thm:gexp-dynkin for the error after degree $10$ is $0.1$ and $0.01$, for $C = 1$. The marked point is the pair of @ex:gexp-small-turns.
+The norms $(|X|, |Y|)$ for which the text proves convergence: below the outer line for a norm with $C = 1$, and below the inner line for a norm with $C = 2$. The dashed and the dotted line are the pairs for which the bound of @thm:gexp-dynkin for the error after degree $10$ is $0.1$ and $0.01$, for $C = 1$. The marked point is the pair of @ex:gexp-small-turns.
 :::
 
 ## Dynkin's series
@@ -98,7 +98,7 @@ Let $\mathfrak{g}$ be a [[nilpotent-lie-algebra|nilpotent Lie algebra]], and let
 2. The products $(X * Y) * Z$ and $X * (Y * Z)$ are polynomials. For small $X$, $Y$, $Z$ they are small and have the same image under $\exp$, so they are equal. Then the polynomials are equal. The element $0$ is neutral, and $-X$ is the inverse of $X$. So $(\mathfrak{g}, *)$ is a Lie group, and $\exp$ is a homomorphism by part 1. The map $\operatorname{ad} X$ is nilpotent, and all its eigenvalues are $0$. So $\exp$ is a local diffeomorphism by @cor:gexp-regular. Its image contains a neighborhood of $e$. By @lem:lgp-generated it is $G$ if $G$ is connected.
 :::
 
-For the Heisenberg algebra $c = 2$, and $X * Y = X + Y + \frac{1}{2} [X, Y]$ exactly.
+For the Heisenberg algebra (@eq:gliea-heisenberg) $c = 2$, and $X * Y = X + Y + \frac{1}{2} [X, Y]$ exactly.
 
 ## The Lie algebra determines the group near e
 
@@ -116,7 +116,7 @@ Let $\varphi \colon \mathfrak{g} \to \mathfrak{h}$ be an isomorphism. Take a nor
 Conversely, let $f \colon U \to V$ be as in the definition. Then $f(e) = f(e)^2$, so $f(e) = e$. For $g \in U$ we have $f \circ L_g = L_{f(g)} \circ f$ near $e$. So with $\varphi = df_e$ the field $X^L$ on $U$ is $f$-related to $\varphi(X)^L$. By item 4 of @thm:vff-bracket-jacobi, $\varphi([X, Y]) = [\varphi(X), \varphi(Y)]$, and $\varphi$ is bijective because $f$ is a diffeomorphism.
 :::
 
-So $SU(2)$ and $SO(3)$ are locally isomorphic, and so are $T^n$ and $\mathbb{R}^n$. They are not isomorphic. Chapter 4 asks which groups belong to a given Lie algebra.
+So $SU(2)$ and $SO(3)$ are locally isomorphic, and so are $T^n$ and $\mathbb{R}^n$. For $n \ge 1$ the groups of each pair are not isomorphic. Chapter 4 asks which groups belong to a given Lie algebra.
 
 ::: check chk:gexp-bch
 1. Compute $X * Y$ up to degree $2$ for $X = tE$ and $Y = tF$ in $\mathfrak{sl}(2, \mathbb{R})$.

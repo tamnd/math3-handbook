@@ -2,7 +2,7 @@
 title: Abelian groups
 ---
 
-Suppose first that the brackets vanish. Two facts from Chapter 1 are used in the whole chapter. For $g \in G$ and $X \in \mathfrak{g}$ we have $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, and
+Suppose first that the brackets vanish. Two facts from Chapter 1 are used in the whole chapter (@thm:gliea-ad, @eq:gliea-ad-exp). For $g \in G$ and $X \in \mathfrak{g}$ we have $g \exp(X) g^{-1} = \exp(\operatorname{Ad}(g) X)$, and
 $$ \operatorname{Ad}(\exp X) = e^{\operatorname{ad} X} , \qquad \operatorname{ad} X(Y) = [X, Y] . $$ {#eq:gexp-ad}
 
 ::: lemma lem:gexp-commuting (Commuting elements)
@@ -48,7 +48,7 @@ Let $G$ be a connected abelian Lie group of dimension $n$.
 :::
 
 ::: proof
-1. The Lie algebra of an abelian group has the bracket $0$, so $\exp$ is a homomorphism by @lem:gexp-commuting. Its image is a subgroup that contains a neighborhood of $e$ (@prop:lgp-exp-local). By @lem:lgp-generated it is $G$. Near $0$ the map $\exp$ is a diffeomorphism. Since $\exp(X_0 + X) = \exp(X_0) \exp(X)$, it is one near each $X_0$. In particular it is injective near $0$, so $\Gamma$ is discrete.
+1. The Lie algebra of an abelian group has the bracket $0$ (@cor:gliea-center), so $\exp$ is a homomorphism by @lem:gexp-commuting. Its image is a subgroup that contains a neighborhood of $e$ (@prop:lgp-exp-local). By @lem:lgp-generated it is $G$. Near $0$ the map $\exp$ is a diffeomorphism. Since $\exp(X_0 + X) = \exp(X_0) \exp(X)$, it is one near each $X_0$. In particular it is injective near $0$, so $\Gamma$ is discrete.
 2. Let $v_1, \dots, v_k$ be the vectors of @lem:gexp-discrete for $\Gamma$, and complete them to a basis $v_1, \dots, v_n$ of $\mathfrak{g}$. The map
 $$ (e^{2\pi i t_1}, \dots, e^{2\pi i t_k}, t_{k + 1}, \dots, t_n) \longmapsto \exp(t_1 v_1 + \dots + t_n v_n) $$
 is well defined, since $\exp v_i = e$ for $i \le k$. It is a homomorphism onto $G$. It is injective, because $\sum t_i v_i \in \Gamma$ means that $t_i \in \mathbb{Z}$ for $i \le k$ and $t_i = 0$ for $i > k$. Both $(t_i) \mapsto (e^{2\pi i t_1}, \dots, t_n)$ and $\exp$ are local diffeomorphisms, so the map is one too. A bijective local diffeomorphism is a diffeomorphism.

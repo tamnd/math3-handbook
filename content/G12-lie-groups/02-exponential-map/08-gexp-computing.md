@@ -69,9 +69,9 @@ The formula for $\beta(2B)$ is the identity $1 - e^{-2z} = (1 + e^{-z})(1 - e^{-
 
 ## Splitting methods
 
-Let $A, B \in \mathfrak{g}$. Suppose that $\exp(tA)$ and $\exp(tB)$ are easy to compute, but $\exp(t(A + B))$ is not. A splitting method takes $n$ steps of length $h = \frac{1}{n}$ and uses one of the products
+Let $A, B \in \mathfrak{g}$. Suppose that $\exp(tA)$ and $\exp(tB)$ have closed forms, but $\exp(t(A + B))$ has none. A splitting method takes $n$ steps of length $h = \frac{1}{n}$ and uses one of the products
 $$ P_h = \exp(hA) \exp(hB) , \qquad S_h = \exp(\tfrac{h}{2} A) \exp(hB) \exp(\tfrac{h}{2} A) $$ {#eq:gexp-splitting}
-in each step. The powers $P_h^n$ tend to $\exp(A + B)$: this is the [[lie-product-formula|Lie product formula]] (@eq:lgp-lie-product). The series gives the speed.
+in each step. The powers $P_h^n$ tend to $\exp(A + B)$. For matrices this is the [[lie-product-formula|Lie product formula]] (@eq:lgp-lie-product). The next proposition proves it for each Lie group and gives the speed.
 
 ::: proposition prop:gexp-splitting (The error of a splitting method)
 For $h = \frac{1}{n}$ and $n \to \infty$,
@@ -86,7 +86,7 @@ By @eq:gexp-low, $\log P_h = h(A + B) + \frac{h^2}{2} [A, B] + O(h^3)$. Since $(
 So a second method with almost the same cost has an error of order $h^2$ in place of $h$. Take the two turns by $90^\circ$ for $\exp A$ and $\exp B$. After $1$, $2$, $4$, $8$ and $16$ steps the first method misses the rotation $\exp(A + B)$ by the angles $62.35^\circ$, $29.18^\circ$, $14.34^\circ$, $7.14^\circ$ and $3.57^\circ$. The second misses it by $18.63^\circ$, $4.38^\circ$, $1.08^\circ$, $0.27^\circ$ and $0.07^\circ$ (@fig:gexp-splitting).
 
 ::: figure fig:gexp-splitting {fig=g12-gexp-splitting width=0.85}
-The angle between the result of a splitting method and $\exp(A + B)$, against the number $n$ of steps, with logarithmic scales. The upper line has the slope $-1$ and the lower line the slope $-2$.
+The angle between the result of a splitting method and $\exp(A + B)$, against the number $n$ of steps, with logarithmic scales. The pale lines have the slopes $-1$ and $-2$, which the two errors approach for large $n$.
 :::
 
 ::: check chk:gexp-computing

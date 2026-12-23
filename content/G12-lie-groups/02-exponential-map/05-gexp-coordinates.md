@@ -2,7 +2,7 @@
 title: Coordinates
 ---
 
-The exponential map gives charts of $G$ that fit the product. In a basis $E_1, \dots, E_n$ of $\mathfrak{g}$, the numbers $(x_1, \dots, x_n)$ are the **coordinates of the first kind** of $\exp(x_1 E_1 + \dots + x_n E_n)$, and the **coordinates of the second kind** of $\exp(x_1 E_1) \exp(x_2 E_2) \cdots \exp(x_n E_n)$. Both are coordinates only near $e$.
+The exponential map gives charts of $G$ that fit the product. In a basis $E_1, \dots, E_n$ of $\mathfrak{g}$, the numbers $(x_1, \dots, x_n)$ are the **coordinates of the first kind** of $\exp(x_1 E_1 + \dots + x_n E_n)$, and the **coordinates of the second kind** of $\exp(x_1 E_1) \exp(x_2 E_2) \cdots \exp(x_n E_n)$. In general both are coordinates only near $e$.
 
 ::: proposition prop:gexp-coordinates (Coordinates of the first and second kind)
 Let $\mathfrak{g} = V_1 \oplus \dots \oplus V_k$ as a vector space. Then the map $\Psi(X_1 + \dots + X_k) = \exp X_1 \exp X_2 \cdots \exp X_k$ with $X_i \in V_i$ is a diffeomorphism from a neighborhood of $0$ onto a neighborhood of $e$. The case $k = 1$ gives coordinates of the first kind, and $k = n$ those of the second kind.
