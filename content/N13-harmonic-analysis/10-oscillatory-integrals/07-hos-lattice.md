@@ -6,7 +6,7 @@ title: Lattice points
 
 Let $N(R)$ be the number of the points $k \in \mathbb{Z}^2$ with $|k| \le R$. Around each point put a square with side $1$. The squares have the total area $N(R)$. They lie in the disc of radius $R + \frac{\sqrt2}{2}$, and they cover the disc of radius $R - \frac{\sqrt2}{2}$. So
 $$ |N(R) - \pi R^2| \le \pi \big( \sqrt2 \, R + \tfrac12 \big) . $$ {#eq:hos-gauss-bound}
-@fig:hos-lattice shows the case $R = 10$. The question for the best exponent of the error is the **Gauss circle problem**.
+@fig:hos-lattice shows the case $R = 10$. The question for the best exponent of the error is the Gauss circle problem.
 
 ::: figure fig:hos-lattice {fig=n13-hos-lattice width=0.5}
 The $317$ integer points in the disc of radius $10$. The area of the disc is $314.16$.
