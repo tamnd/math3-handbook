@@ -15,7 +15,7 @@ So this method cannot exclude a real zero of a real character near $1$. It can e
 We need @lem:anzr-local for all $L(s, \chi)$ with one constant.
 
 ::: lemma lem:anzr-near-zeros (The local formula for L-functions)
-There is an absolute constant $C_1 \ge 12$ with the following property. Let $\chi$ be a character modulo $q \ge 1$, let $t$ be real, and put $s_0 = \frac{17}{16} + it$ and $\mathcal{L} = \log(q (|t| + 2))$. Let $E_0 = 1$ if $\chi = \chi_0$ and $E_0 = 0$ otherwise. Then for $|s - s_0| \le \frac18$, if $s \neq 1$ is not a zero of $L(s, \chi)$,
+There is an absolute constant $C_1 \ge 12$ with the following property. Let $\chi$ be a character modulo $q \ge 1$, let $t$ be real, and put $s_0 = \frac{17}{16} + it$ and $\mathcal{L} = \log(q (|t| + 2))$. Let $E_0 = 1$ if $\chi = \chi_0$ and $E_0 = 0$ otherwise. Then for $|s - s_0| \le \frac18$, if $s$ is not a zero of $L(s, \chi)$, and $s \neq 1$ for $\chi = \chi_0$,
 $$ \Big| \frac{L'}{L}(s, \chi) + \frac{E_0}{s - 1} - \sum_{|\rho - s_0| \le 1/4} \frac{1}{s - \rho} \Big| \le C_1 \mathcal{L} , $$ {#eq:anzr-near-zeros}
 where $\rho$ runs over the zeros of $L(s, \chi)$.
 :::
@@ -23,7 +23,7 @@ where $\rho$ runs over the zeros of $L(s, \chi)$.
 ::: proof
 First let $\chi \neq \chi_0$. In the disc $|s - s_0| \le \frac12$ we have $\sigma \ge \frac{9}{16}$ and $|s| \le |t| + 3$. By @eq:anch-l-tail, $|L(s, \chi)| \le \frac{q |s|}{\sigma} \le 2q (|t| + 3)$. Moreover $\frac{1}{|L(s_0, \chi)|} \le \sum_n n^{-17/16} \le 17$. So we can take $M = \log(34 q (|t| + 3))$ in @lem:anzr-local. This is at most a constant times $\mathcal{L}$, since $\mathcal{L} \ge \log 2$.
 
-For $\chi = \chi_0$ use $f(s) = (s - 1) \zeta(s)$, which is entire. By @cor:anzf-polynomial-growth its absolute value in the disc is at most a constant times a power of $|t| + 2$, and $|f(s_0)| \ge \frac{1}{16} \cdot \frac{1}{17}$. So the formula holds for $\frac{f'}{f} = \frac{\zeta'}{\zeta} + \frac{1}{s - 1}$. In $\sigma > 0$ the zeros of $L(s, \chi_0)$ are those of $\zeta(s)$, and by @eq:anch-l-induced
+For $\chi = \chi_0$ use $f(s) = (s - 1) \zeta(s)$, which is entire. By @cor:anzf-polynomial-growth, and by continuity at heights below $1$, its absolute value in the disc is at most a constant times a power of $|t| + 2$. Moreover $|f(s_0)| \ge \frac{1}{16} \cdot \frac{1}{17}$. So the formula holds for $\frac{f'}{f} = \frac{\zeta'}{\zeta} + \frac{1}{s - 1}$. In $\sigma > 0$ the zeros of $L(s, \chi_0)$ are those of $\zeta(s)$, and by @eq:anch-l-induced
 $$ \frac{L'}{L}(s, \chi_0) = \frac{\zeta'}{\zeta}(s) + \sum_{p \mid q} \frac{\log p}{p^s - 1} . $$ {#eq:anzr-principal}
 For $\sigma \ge \frac{15}{16}$ the last sum is at most $\sum_{p \mid q} \frac{\log p}{2^{15/16} - 1} \le 1.1 \log q$. Now take the larger constant.
 :::
@@ -127,7 +127,7 @@ The **generalized Riemann hypothesis** says: for every $q \ge 1$ and every chara
 The case $q = 1$ is the [[riemann-hypothesis|Riemann hypothesis]]. The condition $0 < \sigma < 1$ leaves out the trivial zeros and the zeros on $\sigma = 0$ of characters that are not primitive. In the open strip $L(s, \chi)$ and $L(s, \chi^*)$ have the same zeros. So it is enough to ask for primitive characters. Under the hypothesis there are no exceptional zeros. A theorem that uses it says so.
 
 ::: check chk:anzr-characters
-1. Which of the five steps in the proof of @thm:anzr-characters is not needed for $q = 5$?
+1. Which of the five cases after the choice in the proof of @thm:anzr-characters is not needed for $q = 5$?
 2. Let $\beta_1$ be an exceptional zero for the modulus $q$. Is it a zero for a character modulo $3q$? Is it exceptional there?
 3. Why does the generalized Riemann hypothesis need no statement about the point $s = \frac12$?
 :::

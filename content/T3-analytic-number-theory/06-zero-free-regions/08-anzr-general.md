@@ -37,7 +37,7 @@ In each row the hypotheses hold for $t \ge t_0$ with a suitable $t_0$: for large
 
 Vinogradov and Korobov found in 1958 a method for exponential sums that leads to
 $$ |\zeta(\sigma + it)| \le A \, t^{B (1 - \sigma)^{3/2}} (\log t)^{2/3} \qquad \big( \tfrac12 \le \sigma \le 1 , \ t \ge 3 \big) . $$ {#eq:anzr-richert}
-Ford proved it with $A = 76.2$ and $B = 4.45$ [@ford2002]. We state this without proof. For $1 - \sigma \le \theta(t)$ the power of $t$ is at most $e^{B \log\log t}$. So $\varphi(t) = (B + 1) \log\log t + C$ works, and @thm:anzr-general-region gives the last row of the table. Here also Ford has a number: $\zeta(s) \neq 0$ for
+Ford proved it with $A = 76.2$ and $B = 4.45$ [@ford2002]. We state this without proof. For $\sigma \ge 1$ use @prop:anzf-near-one. For $0 \le 1 - \sigma \le \theta(t)$ the power of $t$ is at most $e^{B \log\log t}$. So $\varphi(t) = (B + 1) \log\log t + C$ works, and @thm:anzr-general-region gives the last row of the table. Here also Ford has a number: $\zeta(s) \neq 0$ for
 $$ \sigma \ge 1 - \frac{1}{57.54 \, (\log|t|)^{2/3} (\log\log|t|)^{1/3}} , \qquad |t| \ge 3 $$ {#eq:anzr-vinogradov-korobov}
 [@ford2002b]. Nobody has found a better shape since 1958. The three widths are compared in @fig:anzr-regions.
 

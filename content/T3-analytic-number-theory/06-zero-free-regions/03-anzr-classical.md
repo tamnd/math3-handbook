@@ -4,7 +4,7 @@ title: The classical region for zeta
 
 ## The angle inequality
 
-In Section 3.3 the line $\sigma = 1$ was cleared with
+The proof of @thm:gz-no-zeros-line cleared the line $\sigma = 1$ with
 $$ 3 + 4 \cos\theta + \cos 2\theta = 2 (1 + \cos\theta)^2 \ge 0 . $$ {#eq:anzr-angle}
 For $\sigma > 1$ we have $-\operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) = \sum_n \Lambda(n) n^{-\sigma} \cos(t \log n)$. So @eq:anzr-angle with $\theta = t \log n$ gives, for all real $t$,
 $$ -3 \, \frac{\zeta'}{\zeta}(\sigma) - 4 \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + it) - \operatorname{Re} \frac{\zeta'}{\zeta}(\sigma + 2it) \ge 0 . $$ {#eq:anzr-three-four-one}
