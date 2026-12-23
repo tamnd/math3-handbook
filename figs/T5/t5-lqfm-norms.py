@@ -50,8 +50,8 @@ def plot(c):
     for b, p in PLACE.items():
         c.circle(p, 0.21, color="ink", width=0.8, fill="white")
         c.label(p, str(b), pos="center", size="footnotesize", gap=0)
-    spots = {5: (-1.36, 1.0, "left"), 2: (1.36, 1.0, "right"), 14: (0.95, -1.27, "center"),
-             6: (-0.72, -0.62, "center"), 10: (0.0, 0.52, "center"), 7: (0.72, -0.62, "center"),
-             3: (0.62, 0.78, "center")}
+    spots = {5: (-0.53, 1.3, "left"), 2: (0.53, 1.3, "right"), 14: (0.87, -1.2, "center"),
+             6: (-1.2, -0.693, "center"), 10: (0.0, 0.52, "center"), 7: (1.2, -0.693, "center"),
+             3: (-0.44, 0.9, "center")}
     for a, (x, y, pos) in spots.items():
         c.label((x, y), rf"\sqrt{{{a}}}", pos=pos, size="scriptsize", color="accent", gap=0, halo=True)

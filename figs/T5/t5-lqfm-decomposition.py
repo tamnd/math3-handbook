@@ -7,7 +7,7 @@ B(e_i, f_i) = 1/2, all other products are 0, and Q is 0 on the span of the e_i.
 import itertools
 from fractions import Fraction
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import FULL, figure
 
 M = 3
 
@@ -34,14 +34,13 @@ ALT = ("Four boxes in a row, with the sign of the orthogonal sum between them. T
 
 @figure("t5-lqfm-decomposition", size=(FULL, 1.75), alt=ALT)
 def plot(c):
-    c.view(-1.6, 14.8, -2.35, 2.9)
+    c.view(-1.6, 13.6, -2.35, 2.9)
     w, step = 1.35, 4.0
     c.region([(-1.35, 0.92), (2 * step + 1.35, 0.92), (2 * step + 1.35, 1.72), (-1.35, 1.72)], color="accent", k=0.7)
     for i in range(M + 1):
         x = step * i
         last = i == M
-        c.rounded_rect(x - w, -1.75, x + w, 1.95, 0.15, color="accent" if last else "ink", width=0.9,
-                       fill=tint("accent", 0.7) if last else None)
+        c.rounded_rect(x - w, -1.75, x + w, 1.95, 0.15, color="accent" if last else "ink", width=0.9)
         c.label((x, 2.45), "Q_0" if last else "H", pos="center", size="small", gap=0)
         if i < M:
             c.label((x + step / 2, 0), r"\perp", pos="center", gap=0)
