@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T3-analytic-number-theory/00-front/01-t3-how-to-use.md
-source_hash: "74ab4268"
+source_hash: "ff0c4eef"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,6 +111,6 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Cột mốc: Mục 1.1 đến 1.6, 2.1 đến 2.6, 2.8, 3.1, 3.2, 4.1 đến 4.8 và 5.1 đến 5.4. Tiếp theo là Mục 6.1 đến 6.7, 7.2 đến 7.7, 8.2, 8.3, 8.5 và 8.6. Phần cuối là Mục 9.1, 9.2, 9.6, 10.1 đến 10.3, 10.5, 10.8 và 11.1 đến 11.4.
 - Lộ trình tới T9 Phương pháp sàng: lộ trình của cột mốc, cùng Mục 1.7, 1.8, 10.4, 10.6, 10.7 và 11.5 đến 11.8.
 - Lộ trình tới T7 Dạng modula: Mục 1.1 đến 1.6, 2.1 đến 2.5, 4.1 đến 4.7, 7.2, 9.1, 9.2 và 9.8.
-- Lộ trình tới T18 Hàm zeta Riemann: Mục 1.1 đến 1.7, 2.1 đến 2.8, 3.1, 3.2, 4.1 đến 4.8 và 5.1 đến 5.4. Tiếp theo là Mục 6.1 đến 6.8, 7.2 đến 7.8, 9.1, 9.2, 9.4 và 9.5. Phần cuối là Mục 10.1 đến 10.3, 10.6, 12.1 và 12.3 đến 12.6.
+- Lộ trình tới T18 Hàm zeta Riemann: Mục 1.1 đến 1.8, 2.1 đến 2.8, 3.1 đến 3.4, 3.6, 3.8, 4.1 đến 4.8 và 5.1 đến 5.4. Tiếp theo là Mục 6.1 đến 6.8, 7.2 đến 7.8, 9.1, 9.2, 9.4 và 9.5. Phần cuối là Mục 10.1 đến 10.3, 10.6 và 12.1 đến 12.6.
 - Lộ trình tới T19 Phương pháp đường tròn: lộ trình của cột mốc cho tới Mục 8.6, và Mục 9.1 đến 9.3, 9.6 và 9.7.
 - Một khóa học một học kỳ: Chương 1 đến 3, và Mục 4.1 đến 4.8, 5.1 đến 5.6, 6.1 đến 6.4 và 7.1 đến 7.6. Khóa học kết thúc bằng định lý số nguyên tố có số hạng sai số.
