@@ -4565,6 +4565,13 @@ Words that need a choice:
 | relativization; relativized to $M$ | sự tương đối hóa; tương đối hóa về $M$ |
 | constructible (in the sense of Gödel); constructible universe | xây dựng được; vũ trụ xây dựng được. The constructible sets of G7 are another notion, and Chapter 2 says so once. Kiến thiết is the word for constructive mathematics |
 | definable; definable from ordinals | định nghĩa được; định nghĩa được từ số thứ tự |
+| definable over $A$; with parameters; without parameters | định nghĩa được trên $A$; với tham số; không có tham số |
+| a formula picks (a subset); a formula names (a set) | chọn ra; chỉ ra, or gọi tên when the name is a thing by itself (Section 2.8) |
+| order of construction | bậc xây dựng, with the English in brackets the first time |
+| hierarchy: cumulative; constructible | phân cấp tích lũy, the word of the registry; phân cấp xây dựng được. Phân tầng is not used |
+| to reflect (a formula); reflection; reflection principle | phản chiếu; sự phản chiếu; nguyên lý phản chiếu |
+| true in $M$; truth in $M$; relation of truth | đúng trong $M$; tính đúng trong $M$; quan hệ thỏa mãn |
+| almost universal (class) | hầu như phổ dụng, with the English in brackets the first time |
 | level (of $V$, of $L$, of a tree); rank; height | tầng, for all three; hạng; chiều cao |
 | tree in set theory; branch; cofinal branch | cây trong lý thuyết tập hợp; nhánh; nhánh đồng cuối. Cây alone is the tree of set theory after the definition; it is not the tree of graph theory |
 | condensation lemma | bổ đề cô đặc. Phép co stays the collapse of Mostowski |
@@ -4654,6 +4661,14 @@ Words of the running text:
 | upward closed; to extend (a condition); to decide (a formula) | đóng lên trên; mở rộng; quyết định |
 | ultrapower; Łoś's theorem | siêu lũy thừa; định lý Łoś |
 | predecessors (in a well-founded relation) | các phần tử đứng trước |
+| hereditarily finite set | tập hữu hạn di truyền |
+| arithmetical set; sentence of arithmetic; Gödel number; standard model | tập số học; câu của số học; số Gödel; mô hình chuẩn của số học |
+| code (of a formula); assignment; connective; conjunction; disjunction | mã; phép gán; phép nối; hội; tuyển |
+| witness; to obey the rules up to $n$ | nhân chứng; tuân theo các quy tắc đến $n$ |
+| axiom of dependent choice; axiom of countable choice | tiên đề chọn phụ thuộc; tiên đề chọn đếm được |
+| tuple; entry; cell, block (of the algorithm of Section 2.9); twins | bộ; thành phần; ô, khối; phần tử song sinh |
+| class function; automorphism; homogeneous forcing | hàm lớp; tự đẳng cấu; forcing thuần nhất |
+| the theory ZF without the power set axiom; the axioms of ZF without the power set axiom | lý thuyết ZF không có tiên đề tập lũy thừa; các tiên đề của ZF, trừ tiên đề tập lũy thừa |
 | Polish space; clopen set | không gian Ba Lan; tập vừa đóng vừa mở |
 | proof assistant; library; repository | trợ lý chứng minh; thư viện; kho mã |
 

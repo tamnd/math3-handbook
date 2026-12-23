@@ -1,0 +1,6 @@
+# The labels of figs/F9/f9-cstr-opening.py in Vietnamese.
+'formula': 'công thức'
+'true for': 'đúng với'
+'false for': 'sai với'
+alt:
+  f9-cstr-opening: "Tám hàng. Mỗi hàng có bốn chấm bên trái cho 0, 1, {1} và 2, một công thức ở giữa, và bốn chấm bên phải. Các chấm tô đặc bên trái, tính từ trên xuống, là: không có chấm nào; 0; 0 và 1; 1; {1}; 2; 1 và 2; 1 và {1}. Các chấm bên phải được tô ngược lại. Hàng cuối có một dấu hỏi thay cho công thức."
