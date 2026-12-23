@@ -32,7 +32,7 @@ For each $S$, @thm:spc-ncut-relaxation gives $\lambda_2(L_{\mathrm{sym}}) \le \o
 
 The hard half rounds a vector to a set by a threshold. A vector $y$ and a number $t$ give the level set $\{ i : y_i > t \}$. As $t$ falls, the level sets grow one vertex at a time in the order of the entries.
 
-::: proposition prop:spc-sweep (A good level set)
+::: proposition prop:spc-sweep (A good level set) {lean="none: Mathlib has no volume or conductance of a vertex set of a weighted graph, and no sweep over the level sets of a vector"}
 Let $y \in \mathbb{R}^n$ with $y \ge 0$, $y \ne 0$ and $\operatorname{vol} \{ i : y_i > 0 \} \le \operatorname{vol} V / 2$. Then some level set $S_t = \{ i : y_i^2 > t \}$ with $0 \le t < \max_i y_i^2$ has $\varphi(S_t) \le \sqrt{2 R(y)}$, where $R$ is the Rayleigh quotient of @eq:spc-lambda2.
 :::
 

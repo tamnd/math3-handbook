@@ -100,7 +100,7 @@ Two strips of 50 points each and a round group of 25 points, cut into three clus
 
 The single linkage dissimilarity of two clusters is the shortest edge between them in the complete graph on the points, with the distances $e_{il}$ as weights. Kruskal's algorithm also adds the shortest edge between two components at each step (@alg:kruskal). Gower and Ross saw that the two methods are the same [@gower1969].
 
-::: theorem thm:kmc-single-mst (Gower and Ross)
+::: theorem thm:kmc-single-mst (Gower and Ross) {lean="none: Mathlib has no minimum spanning trees and no Kruskal algorithm, so no comparison with the merges of single linkage"}
 Let the distances $e_{il}$ of the pairs of points be distinct. Let $e_1, \dots, e_{n-1}$ be the edges that Kruskal's algorithm adds on the complete graph on the points with the weights $e_{il}$, in this order. They form a minimum spanning tree $F_{n-1}$ by @thm:kruskal-correct. Then merge $t$ of single linkage joins the two clusters that $e_t$ joins, at the height of its length. So the $k$ clusters of single linkage are the components of $F_{n-1}$ with its $k - 1$ longest edges removed.
 :::
 

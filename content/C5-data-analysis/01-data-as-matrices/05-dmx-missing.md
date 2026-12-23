@@ -8,7 +8,7 @@ Real tables have holes. Of the 398 cars of Auto MPG, 6 have no horsepower in the
 
 Let $R \in \{0, 1\}^{n \times p}$ record the holes, with $r_{ij} = 1$ when $x_{ij}$ is observed. Think of the rows of $X$ and of $R$ as random. Split $X$ into the observed part $X_{\mathrm{obs}}$ and the missing part $X_{\mathrm{mis}}$.
 
-::: definition def:dmx-missing-mechanisms (Mechanisms of missing data)
+::: definition def:dmx-missing-mechanisms (Mechanisms of missing data) {lean="none: MAR asks for the law of R given the part X_obs of the data that R itself selects, and Mathlib has no conditional law given such a random part of a vector"}
 A table with **missing data** has entries that were not observed, recorded by $R$. The values are
 
 1. missing completely at random (MCAR) if the law of $R$ does not depend on $X$;
