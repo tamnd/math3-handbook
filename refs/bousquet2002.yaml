@@ -1,0 +1,11 @@
+key: bousquet2002
+type: article
+authors: [Olivier Bousquet]
+title: A Bennett concentration inequality and its application to suprema of empirical processes
+journal: Comptes Rendus. Mathématique
+volume: 334
+year: 2002
+pages: 495-500
+doi: 10.1016/S1631-073X(02)02292-6
+open: true
+note: Proves Bennett's inequality for the supremum of an empirical process with the constant of the case of one function.
