@@ -136,7 +136,7 @@ func TestDensity(t *testing.T) {
 	if chi > 4.5 {
 		t.Errorf("an error of %.2f standard deviations", chi)
 	}
-	// Two exact numbers of the text: the share of y < 1/2 on the lines
+	// Two exact numbers: the share of y < 1/2 on the lines
 	// x = 0.05 and x = 0.95.
 	low := func(x float64) float64 { return (x/2 + 0.125) / (x + 0.5) }
 	near(t, "share on x = 0.05", low(0.05), 0.2727, 5e-5)

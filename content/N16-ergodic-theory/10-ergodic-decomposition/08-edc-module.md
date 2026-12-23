@@ -26,7 +26,7 @@ Let $H$ be a bounded measurable function on $X \times X$, and let $f \in L^2(\mu
 $$ (H * f)(x) = \int H(x, x') \, f(x') \, d\mu_x(x') . $$ {#eq:edc-convolution}
 :::
 
-Only the values of $H$ on $X \times_Y X$ matter. For $H = 1$ we get $\mathbb{E}[f \mid \mathcal{Y}]$. For the map $F$ of @ex:edc-skew over its first coordinate and $H = e^{2\pi i(y - y')}$, the function $H * f$ is $e^{2\pi i y} \int_0^1 f(x, t) \, e^{-2\pi i t} \, dt$, one term of a Fourier series on each circle.
+Only the values of $H$ on $X \times_Y X$ matter. For $H = 1$ we get $\mathbb{E}[f \mid \mathcal{Y}]$. For the map of @ex:edc-skew over its first coordinate and $H = e^{2\pi i(y - y')}$, the function $H * f$ is $e^{2\pi i y} \int_0^1 f(x, t) \, e^{-2\pi i t} \, dt$, one term of a Fourier series on each circle.
 
 ::: proposition prop:edc-convolution (Rules for the convolution)
 Let $\lVert H \rVert_\infty$ be the norm of $H$ in $L^\infty(\lambda)$.
@@ -81,5 +81,5 @@ By part 3 of @prop:edc-convolution $U^n F = H * (U^n g)$. For $x \in B$ and $\lv
 ::: check chk:edc-module
 1. Let $\mathcal{Y} = \{\emptyset, X\}$. What do @eq:edc-cs and @eq:edc-convolution say?
 2. Let $\mathcal{Y} = \mathcal{B}$. What is $H * f$?
-3. Let $H = e^{2\pi i (y - y')}$ and $F(x, y) = (x + \alpha, y + x)$ as in @ex:edc-skew. Show that $H$ is invariant, and find $g$ with $H * g = e^{2\pi i y}$.
+3. Let $H = e^{2\pi i (y - y')}$ and take the map $(x, y) \mapsto (x + \alpha, y + x)$ of @ex:edc-skew. Show that $H$ is invariant, and find $g$ with $H * g = e^{2\pi i y}$.
 :::

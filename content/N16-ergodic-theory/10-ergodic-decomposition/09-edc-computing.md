@@ -45,7 +45,7 @@ The cat map on the $5 \times 5$ grid. Points with the same mark lie on one cycle
 
 For a measure on the square we can estimate. Let $\mathcal{Y}$ be the σ-algebra of the first coordinate. Cut the square into narrow vertical strips. The histogram of the points in the strip of $x$ is an estimate of $\mu_x$. It has two errors. If a strip has $n$ points, then the share of the points in a cell of probability $p$ has the standard deviation $\sqrt{p(1 - p) / n}$. Also the strip mixes the measures $\mu_{x'}$ of all its lines.
 
-@fig:edc-histogram shows this for $10^5$ points of the density $x + y$ of @ex:edc-density, with ten strips and ten cells. For this density the law on a strip is exactly the conditional measure of its middle line, so we see only the first error. For the map of @sec:edc-opening the exact measure is uniform on each circle. With $10^5$ uniform points and ten strips the share of the lower half in each strip differs from $\frac12$ by less than $0.02$.
+@fig:edc-histogram shows this for $10^5$ points of the density $x + y$ of @ex:edc-density, with ten strips and ten cells. For this density the law on a strip is exactly the conditional measure of its middle line, so we see only the first error.
 
 ::: figure fig:edc-histogram {fig=n16-edc-histogram width=0.95 panels=2}
 Conditional measures from $10^5$ points of the density $x + y$, in the first strip (left) and the last strip (right) of ten. The bars are the histograms, and the lines are the exact densities of $\mu_x$ on the middle line of the strip.

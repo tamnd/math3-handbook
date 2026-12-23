@@ -10,7 +10,7 @@ $$ \lambda(W) = \int_Y (\mu_y \times \mu'_y)(W) \, d\nu(y) $$ {#eq:edc-relative}
 on $X \times X'$. For two copies of one system and $\mathcal{Y} = \pi^{-1}\mathcal{C}$ we write $\mu \times_{\mathcal{Y}} \mu$.
 :::
 
-For $W = A \times A'$ the function $y \mapsto \mu_y(A) \, \mu'_y(A')$ is measurable, and the π-λ theorem gives the measurability for each $W$. @fig:edc-relative shows an example.
+For $W = A \times A'$ the function $y \mapsto \mu_y(A) \, \mu'_y(A')$ is measurable, and the π-λ theorem gives the measurability for each $W$. If the systems and $S$ are invertible, $\lambda$ is a joining in the sense of @def:orn-joining. See part 3 below, and @exr:edc-common-factor for two systems. @fig:edc-relative shows an example.
 
 ::: figure fig:edc-relative {fig=n16-edc-relative width=0.95 panels=2}
 Left: a system over a factor $Y$ with three points. The bars are the weights of the points of $X$. Right: the measure $\mu \times_{\mathcal{Y}} \mu$. Over each point of $Y$ there is one block, and the measure on it is the product of $\mu_y$ with itself. Outside the blocks the measure is $0$.
@@ -30,7 +30,7 @@ and $\lambda$ is the only measure with this property.
 ::: proof
 *Part 1.* By @eq:edc-relative the left side is $\int_Y \int f \, d\mu_y \int g \, d\mu_y \, d\nu(y)$. Since $\nu = \pi_*\mu$ and $\mu_x = \mu_{\pi(x)}$, this is the right side. For $f = 1_A$ and $g = 1_B$ we get the values of $\lambda$ on the sets $A \times B$. These form a π-system that generates the σ-algebra of $X \times X$, so the values determine $\lambda$.
 
-*Part 2.* The right side is the integral of $H$ for a measure on $X \times X$. For $H = 1_{A \times B}$ its value is $\int 1_A \, \mathbb{E}[1_B \mid \mathcal{Y}] \, d\mu = \int \mathbb{E}[1_A \mid \mathcal{Y}] \, \mathbb{E}[1_B \mid \mathcal{Y}] \, d\mu$. So the measure is $\lambda$ by part 1.
+*Part 2.* The inner integral is measurable in $x$ for $H = 1_{A \times B}$, and by the π-λ theorem for each $H$. So the right side is the integral of $H$ for a measure on $X \times X$. For $H = 1_{A \times B}$ its value is $\int 1_A \, \mathbb{E}[1_B \mid \mathcal{Y}] \, d\mu = \int \mathbb{E}[1_A \mid \mathcal{Y}] \, \mathbb{E}[1_B \mid \mathcal{Y}] \, d\mu$. So the measure is $\lambda$ by part 1.
 
 *Part 3.* Put $g = 1$ or $f = 1$ in @eq:edc-relative-integral. For the invariance, $\mathcal{Y}$ is invariant by @thm:edc-factors, and @prop:edc-equivariance gives
 $$ \int f(Tx) \, g(Tx') \, d\lambda = \int \big( \mathbb{E}[f \mid \mathcal{Y}] \, \mathbb{E}[g \mid \mathcal{Y}] \big) \circ T \, d\mu = \int f(x) \, g(x') \, d\lambda . $$
@@ -39,7 +39,7 @@ So $T \times T$ keeps the measure of each set $A \times B$. Use @prop:mps-pi-sys
 *Part 4.* The set is measurable, since the diagonal of the metric space $Y$ is closed. For almost every $y$ we have $\mu_y(\pi^{-1}\{y\}) = 1$, so $\mu_y \times \mu_y$ gives the measure $1$ to $X \times_Y X$. If $C = \pi^{-1}B$ and $\pi(x) = \pi(x')$, then $x \in C$ exactly if $x' \in C$.
 :::
 
-So $\mu \times_{\mathcal{Y}} \mu$ is a joining of the system with itself in the sense of @def:orn-joining. By part 4 the σ-algebra $\mathcal{Y}$ has only one copy in the product. An invariant σ-algebra $\mathcal{Y}$ of an invertible standard system has a factor map by @thm:edc-factors, up to null sets. So $\mu \times_{\mathcal{Y}} \mu$ is defined. By @eq:edc-relative-integral it depends only on $\mathcal{Y}$ and not on the choice of the factor map.
+If $T$ and $S$ are invertible, then $\mu \times_{\mathcal{Y}} \mu$ is a joining of the system with itself. By part 4 the σ-algebra $\mathcal{Y}$ has only one copy in the product. An invariant σ-algebra $\mathcal{Y}$ of an invertible standard system has a factor map by @thm:edc-factors, up to null sets. So $\mu \times_{\mathcal{Y}} \mu$ is defined. By @eq:edc-relative-integral it depends only on $\mathcal{Y}$ and not on the choice of the factor map.
 
 Apply @eq:edc-relative-integral to $g \cdot U^n f$ and its conjugate. For bounded $f, g$ and $n \in \mathbb{Z}$ this gives
 $$ \int \big\lvert \mathbb{E}[g \cdot U^n f \mid \mathcal{Y}] \big\rvert^2 \, d\mu = \int g(x) \, \overline{g(x')} \, f(T^n x) \, \overline{f(T^n x')} \, d\lambda(x, x') . $$ {#eq:edc-correlation}

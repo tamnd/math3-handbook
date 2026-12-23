@@ -22,7 +22,7 @@ Part 3 is part 2 of @thm:edc-disintegration for $f = 1_A$. We may suppose that $
 $$ \int f \circ T \, d\mu_x = \mathbb{E}[f \circ T \mid \mathcal{I}](x) = \mathbb{E}[f \mid \mathcal{I}](x) = \int f \, d\mu_x . $$
 One null set is enough for all $f \in D$. So $T_* \mu_x$ and $\mu_x$ give the same integral to each $f \in D$, hence to each $f \in C(K)$, and $T_* \mu_x = \mu_x$.
 
-*Part 2.* By @thm:bkh-birkhoff the set $N$ of the $z$ for which $A_N f(z)$ does not converge to $\mathbb{E}[f \mid \mathcal{I}](z)$ has the measure $0$. By part 1 of @lem:edc-constant, $\mu_x(N) = 0$ for almost every $x$. The function $\mathbb{E}[f \mid \mathcal{I}]$ is $\mathcal{I}$-measurable. So by part 2 of the lemma its value at $\mu_x$-almost every $z$ is its value at $x$, which is $\int f \, d\mu_x$.
+*Part 2.* By @thm:bkh-birkhoff the set $Z$ of the $z$ for which $A_N f(z)$ does not converge to $\mathbb{E}[f \mid \mathcal{I}](z)$ has the measure $0$. By part 1 of @lem:edc-constant, $\mu_x(Z) = 0$ for almost every $x$. The function $\mathbb{E}[f \mid \mathcal{I}]$ is $\mathcal{I}$-measurable. So by part 2 of the lemma its value at $\mu_x$-almost every $z$ is its value at $x$, which is $\int f \, d\mu_x$.
 
 *The parts are ergodic.* Take $x$ such that $T$ keeps $\mu_x$ and such that part 2 holds for all $f \in D$. For these $f$ the averages are bounded, so $A_N f \to \int f \, d\mu_x$ in $L^2(\mu_x)$ by dominated convergence. The set $D$ is dense in $L^2(\mu_x)$ by @thm:rmk-cc-dense, and $A_N$ is a contraction there, since $T$ keeps $\mu_x$. So $A_N f \to \int f \, d\mu_x$ in $L^2(\mu_x)$ for each $f \in L^2(\mu_x)$. Let $A = T^{-1}A$. Then $A_N 1_A = 1_A$, so $1_A = \mu_x(A)$ almost everywhere for $\mu_x$, and $\mu_x(A)$ is $0$ or $1$.
 :::

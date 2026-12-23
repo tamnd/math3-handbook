@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- On a standard space the invariant σ-algebras of an invertible system are the σ-algebras of its factors, up to null sets. The conditional expectation on an invariant σ-algebra commutes with $T$.
+- On a standard space the invariant σ-algebras of an invertible system are the σ-algebras of its invertible factors, up to null sets. The conditional expectation on an invariant σ-algebra commutes with $T$.
 - For each σ-algebra $\mathcal{Y}$ on a standard space there are measures $\mu_x$ with $\int f \, d\mu_x = \mathbb{E}[f \mid \mathcal{Y}](x)$. They are unique almost everywhere, and $T_*\mu_x = \mu_{Tx}$ if $\mathcal{Y}$ is invariant and $T$ is invertible.
 - For $\mathcal{Y} = \mathcal{I}$ almost every $\mu_x$ is invariant and ergodic. So $\mu$ is a mean of ergodic measures, in one way only.
 - $\mu \times_{\mathcal{Y}} \mu$ chooses two independent points on the same fiber. The integral of $f(x) \, g(x')$ is $\int \mathbb{E}[f \mid \mathcal{Y}] \, \mathbb{E}[g \mid \mathcal{Y}] \, d\mu$.

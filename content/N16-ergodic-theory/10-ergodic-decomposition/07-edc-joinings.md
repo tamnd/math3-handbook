@@ -2,7 +2,7 @@
 title: Disjoint systems
 ---
 
-Two systems always have one joining, the product (@def:orn-joining). For some pairs there is no other.
+Two systems always have at least one joining, the product (@def:orn-joining). For some pairs there is no other.
 
 ::: definition def:edc-disjoint (Disjoint systems)
 Two systems $(X, \mathcal{B}, \mu, T)$ and $(Y, \mathcal{C}, \nu, S)$ are **disjoint systems** if $\mu \times \nu$ is their only joining.
