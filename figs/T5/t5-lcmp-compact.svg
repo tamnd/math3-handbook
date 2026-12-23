@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="152.55pt" viewBox="0 0 378.1 152.55">
 <!-- figure t5-lcmp-compact from figs/T5/t5-lcmp-compact.py, function plot; fig:lcmp-compact -->
-<metadata id="m3-figure">{"name": "t5-lcmp-compact", "source": "figs/T5/t5-lcmp-compact.py", "function": "plot", "labels": ["fig:lcmp-compact"], "sha256": "a84a05ad024d302816a194c3797c33fce5d89a64b5c9cccf6f075503b8ee4dd7", "alt": "Left, a large disc for the ring of integers with three discs in it, each with three smaller discs. Right, a box for the ring of integers with rows of equal disjoint discs that go on without an end."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lcmp-compact", "source": "figs/T5/t5-lcmp-compact.py", "function": "plot", "labels": ["fig:lcmp-compact"], "sha256": "6d7a8d8fd2dea0b6da6850103c32e5eaa50d80cab0e656b49fe8a9387db3f48a", "alt": "Left, a large disc for the ring of integers with three discs in it, each with three smaller discs. Right, a box for the ring of integers with rows of equal disjoint discs that go on without an end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,10 +106,10 @@
 <path fill="#f3f4ea" stroke-width="0.897" stroke="#84962c" stroke-miterlimit="10" d="M 329.79 -71.09 C 329.79 -67.07 326.53 -63.81 322.5 -63.81 C 318.48 -63.81 315.22 -67.07 315.22 -71.09 C 315.22 -75.12 318.48 -78.38 322.5 -78.38 C 326.53 -78.38 329.79 -75.12 329.79 -71.09 Z M 329.79 -71.09 " transform="matrix(0.997, 0, 0, -0.997, -1.637, 2.553)"/>
 <path fill="#f3f4ea" stroke-width="0.897" stroke="#84962c" stroke-miterlimit="10" d="M 346.68 -71.09 C 346.68 -67.07 343.42 -63.81 339.4 -63.81 C 335.37 -63.81 332.11 -67.07 332.11 -71.09 C 332.11 -75.12 335.37 -78.38 339.4 -78.38 C 343.42 -78.38 346.68 -75.12 346.68 -71.09 Z M 346.68 -71.09 " transform="matrix(0.997, 0, 0, -0.997, -1.637, 2.553)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="52.844" y="20.666"/>
+<use xlink:href="#glyph-0-0" x="48.209" y="17.19"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="57.946" y="22.335"/>
+<use xlink:href="#glyph-1-0" x="53.311" y="18.859"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="349.44" y="40.968"/>
