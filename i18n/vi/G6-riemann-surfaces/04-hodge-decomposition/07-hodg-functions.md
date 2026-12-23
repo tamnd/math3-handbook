@@ -1,7 +1,7 @@
 ---
 title: "Hàm phân hình tồn tại"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/07-hodg-functions.md
-source_hash: "609384bd"
+source_hash: "6caa8962"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một vi phân phân hình có dạng $df$ với một hàm phân hình $f$ khi 
 
 ## Đếm tham số
 
-::: theorem thm:hodg-functions-exist (Sự tồn tại của hàm phân hình)
+::: theorem thm:hodg-functions-exist (Sự tồn tại của hàm phân hình) {lean="none: chứng minh cần các vi phân có kỳ dị cho trước và phép đếm các vi phân điều hòa theo giống, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g$, cho $p_1, \dots, p_k$ là các điểm phân biệt của $X$, và cho $n_1, \dots, n_k \ge 1$. Cho $V$ là không gian các hàm phân hình trên $X$ chỉnh hình ngoài $p_1, \dots, p_k$ và tại mỗi $p_i$ có một cực điểm cấp không quá $n_i$ hoặc không có cực điểm. Khi đó
 
 $$ \dim_{\mathbb{C}} V \ge n_1 + \dots + n_k + 1 - g . $$ {#eq:hodg-riemann-inequality}
@@ -38,7 +38,7 @@ Một số kết quả của Chương 2 và Chương 3, chẳng hạn @thm:sdf-d
 
 ## Điểm và bản đồ
 
-::: proposition prop:hodg-separate (Các hàm tách điểm và cho bản đồ)
+::: proposition prop:hodg-separate (Các hàm tách điểm và cho bản đồ) {lean="none: chứng minh cần các vi phân có kỳ dị cho trước trên một mặt, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact.
 
 1. Với $p \ne q$ trong $X$, có một hàm phân hình $f$ trên $X$ với $f(p) \ne f(q)$ trong $\mathbb{P}^1$.
@@ -60,7 +60,7 @@ Cho $u$ là một hàm thực trơn trên $\bar{\mathbb{D}}$, tức là thu hẹ
 
 Năng lượng không đổi dưới một phép đổi tọa độ song chỉnh hình, vì $\star$ không đổi. Không nên nhầm số $E(u)$ với không gian $E$.
 
-::: proposition prop:hodg-dirichlet-principle (Nguyên lý Dirichlet trên đĩa)
+::: proposition prop:hodg-dirichlet-principle (Nguyên lý Dirichlet trên đĩa) {lean="none: chứng minh cần công thức Green trên đĩa, và Mathlib chỉ có định lý phân kỳ trên các hộp chữ nhật"}
 Cho $g$ là một hàm thực trơn trên đường tròn đơn vị, và cho $u$ là nghiệm của bài toán Dirichlet trong $\mathbb{D}$ với giá trị biên $g$. Nếu $u$ trơn trên $\bar{\mathbb{D}}$ theo nghĩa của @def:hodg-energy thì với mỗi hàm thực trơn $v$ trên $\bar{\mathbb{D}}$ thỏa $v = g$ trên đường tròn, ta có
 
 $$ E(v) = E(u) + E(v - u) \ge E(u) , $$ {#eq:hodg-dirichlet-principle}
@@ -88,7 +88,7 @@ Năng lượng của các hàm trên đĩa có giá trị biên $\cos 2 \theta$.
 
 Định lý hình chiếu chính là nguyên lý này trên một mặt: khi $\omega$ đóng, dạng $h$ trong @thm:hodg-decomposition là dạng $\omega - df$ có chuẩn nhỏ nhất. Trên một lưới, năng lượng nhỏ nhất được đạt tới vì một lý do đơn giản, đó là chỉ có hữu hạn số chưa biết.
 
-::: algorithm alg:hodg-relax (Bài toán Dirichlet rời rạc bằng cách lấy trung bình)
+::: algorithm alg:hodg-relax (Bài toán Dirichlet rời rạc bằng cách lấy trung bình) {lean="none: chứng minh rằng phép lấy trung bình hội tụ cần một nguyên lý cực đại rời rạc và một cận co, mà Mathlib không có"}
 Đầu vào: các giá trị tại các điểm biên của một lưới hình vuông, và một dung sai. Đầu ra: một hàm trên lưới mà giá trị tại mỗi điểm trong gần với trung bình của bốn điểm kề nó.
 
 1. Bắt đầu với giá trị $0$ tại mỗi điểm trong.

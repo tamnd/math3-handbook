@@ -161,7 +161,7 @@ The term with $n = x$, if there is one, is $-\frac{T_1 - 1}{2\pi} \Lambda(x)$. F
 - $-\frac{\zeta'}{\zeta}(2 - it) = \sum \Lambda(n) n^{-2} n^{it}$, and $\int (xn)^{it} dt$ is at most $\frac{2}{\log x}$. The sum is $O_x(1)$.
 - $\frac{\Gamma'}{\Gamma}(2 - it) = \log(2 - it) + O(\frac1t)$ by @eq:anzf-digamma. The rest gives $O(\log T)$. We integrate $\log(2 - it) \, x^{it}$ by parts. The boundary terms are $O_x(\log T)$, and the new integral is at most $\frac{1}{\log x} \int_1^{T_1} \frac{dt}{t}$.
 
-So the left side is $O_x(\log T)$. Going from $T_1$ back to $T$ costs $O(\log T)$ terms of size at most $x$, and $\frac{T_1 - T + 1}{2\pi} \Lambda(x) = O_x(1)$. This proves the formula. For $T = 1000$ and $x = 5$ the real part of the sum is $-252.1$, and $-\frac{1000}{2\pi} \log 5 = -256.2$. For $x = 6$ it is $4.8$.
+So the left side is $O_x(\log T)$. Going from $T_1$ back to $T$ costs $O(\log T)$ terms of size at most $x$, and $\frac{T_1 - T - 1}{2\pi} \Lambda(x) = O_x(1)$. This proves the formula. For $T = 1000$ and $x = 5$ the real part of the sum is $-252.1$, and $-\frac{1000}{2\pi} \log 5 = -256.1$. For $x = 6$ it is $4.8$.
 :::
 
 ::: solution exr:anxf-half-plane

@@ -1,0 +1,12 @@
+key: watkins2004
+type: article
+authors: [Mark Watkins]
+title: Class numbers of imaginary quadratic fields
+journal: Mathematics of Computation
+volume: 73
+number: 246
+year: 2004
+pages: 907-938
+doi: 10.1090/S0025-5718-03-01517-5
+open: true
+note: Finds all imaginary quadratic fields with a class number of at most 100 with a computation of about seven months.

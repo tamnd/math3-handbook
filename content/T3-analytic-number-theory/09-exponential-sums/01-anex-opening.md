@@ -39,8 +39,8 @@ With $m_n = n^2$ and $a_n = 1$ the mean of $|S|^2$ is $N$. For the primes with w
 
 A bound such as $|S| \le N^{0.99}$ looks weak beside $\sqrt N$. It already proves theorems, because in many problems the sum is an error and the main term has the size $N$.
 
-- The numbers $x_1, x_2, \dots$ are spread evenly modulo 1 if $\frac1N \sum_{n \le N} e(h x_n) \to 0$ for each integer $h \neq 0$ (@lem:anex-weyl-criterion). Any bound $o(N)$ is enough.
-- By @thm:ands-divisor the error in the sum of $\tau(n)$ for $n \le x$ is $O(\sqrt x)$. It is a sum of about $\sqrt x$ terms $\{\frac xn\} - \frac12$. We reach the exponent $\frac13$.
+- The numbers $x_1, x_2, \dots$ are spread evenly modulo 1 if $\frac1N \sum_{n \le N} e(h x_n) \to 0$ for each integer $h \neq 0$ (@sec:anex-primes). Any bound $o(N)$ is enough.
+- In Chapter 1 the error in the sum of $\tau(n)$ for $n \le x$ is $O(\sqrt x)$. It is a sum of about $\sqrt x$ terms $\{\frac xn\} - \frac12$. We reach the exponent $\frac13$.
 - On the line $\sigma = \frac12$ we write $\zeta(s)$ as a sum of $n^{-1/2} e({-\frac{t}{2\pi}} \log n)$ for $n \le t$. The trivial bound gives $O(t^{1/2})$, and we reach $t^{1/6} \log t$.
 
 ::: check chk:anex-opening

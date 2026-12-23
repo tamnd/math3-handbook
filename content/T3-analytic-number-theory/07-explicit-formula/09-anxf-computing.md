@@ -56,7 +56,7 @@ for _, g := range gammas {
 return sum
 ```
 
-The table in @ex:anxf-table comes from this program. Its error term has no explicit constant, so the program proves nothing about $\psi$. With a smooth weight we get a proof. Take the mean of $\psi(x e^u)$ over $u = u_1 + \dots + u_m$, where each $u_j$ runs over $[-\delta, \delta]$. The errors in @eq:anxf-truncated are bounded here, so we may take the mean of @eq:anxf-explicit term by term. It multiplies the term of $\rho$ by $\big( \frac{\sinh \delta\rho}{\delta\rho} \big)^m$. This factor is at most $\big( \frac{\cosh \delta}{\delta |\gamma_\rho|} \big)^m$, so the zeros above the height $T$ add at most
+The table in @ex:anxf-table comes from this program. Its error term has no explicit constant, so the program proves nothing about $\psi$. With a smooth weight we get a proof. Take the mean of $\psi(x e^u)$ over $u = u_1 + \dots + u_m$, where each $u_j$ runs over $[-\delta, \delta]$. The errors in @eq:anxf-truncated are bounded here, so we may take the mean of @eq:anxf-explicit term by term. It multiplies the term of $\rho$ by $\big( \frac{\sinh \delta\rho}{\delta\rho} \big)^m$. Its modulus is at most $\big( \frac{\cosh \delta}{\delta |\gamma_\rho|} \big)^m$, so the zeros above the height $T$ add at most
 $$ x \, \Big( \frac{\cosh \delta}{\delta T} \Big)^m \, T \sum_{|\gamma_\rho| > T} \frac{1}{\gamma_\rho^2} . $$ {#eq:anxf-smooth-tail}
 The last sum is known without the zeros above $T$ (@exr:anxf-square-sum). With all zeros up to $1000$ it is less than $0.0020$.
 

@@ -1,0 +1,12 @@
+key: walfisz1936
+type: article
+authors: [Arnold Walfisz]
+title: Zur additiven Zahlentheorie. II.
+journal: Mathematische Zeitschrift
+volume: 40
+number: 1
+year: 1936
+pages: 592-607
+doi: 10.1007/BF01218882
+open: false
+note: In German. Uses Siegel's theorem to count the ways to write n as a prime plus a squarefree number, with an error smaller than n divided by each power of log n. The review in the Jahrbuch (JFM 61.1070.02) was read.
