@@ -14692,10 +14692,6 @@ symbols:
     meaning: 'the comparison of growth functions, f(n) \leq C g(Cn) for some C and all n \geq 1'
     concept: growth-function-group
     volume: G17
-  - latex: '\operatorname{Lip}(.)'
-    meaning: the least Lipschitz constant of a function f on a group, as \operatorname{Lip}(f)
-    concept: lipschitz-condition
-    volume: G17
   - latex: '\lvert \nabla . \rvert^2(.)'
     meaning: the sum of the squares of f(xs) - f(x) over the generators s of a group, as \lvert \nabla f \rvert^2(x)
     concept: harmonic-function-group
