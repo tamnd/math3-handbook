@@ -1,7 +1,7 @@
 ---
 title: "Điểm nguyên"
 source: content/N13-harmonic-analysis/10-oscillatory-integrals/07-hos-lattice.md
-source_hash: "9646eabd"
+source_hash: "3bc762c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Gọi $N(R)$ là số các điểm $k \in \mathbb{Z}^2$ có $|k| \le R$. Quanh mỗi điểm ta đặt một hình vuông cạnh $1$. Các hình vuông có tổng diện tích $N(R)$. Chúng nằm trong hình tròn bán kính $R + \frac{\sqrt2}{2}$, và chúng phủ hình tròn bán kính $R - \frac{\sqrt2}{2}$. Vậy
 $$ |N(R) - \pi R^2| \le \pi \big( \sqrt2 \, R + \tfrac12 \big) . $$ {#eq:hos-gauss-bound}
-@fig:hos-lattice vẽ trường hợp $R = 10$. Câu hỏi về số mũ tốt nhất của sai số là **bài toán hình tròn Gauss**.
+@fig:hos-lattice vẽ trường hợp $R = 10$. Câu hỏi về số mũ tốt nhất của sai số là bài toán đường tròn Gauss.
 
 ::: figure fig:hos-lattice {fig=n13-hos-lattice width=0.5}
 Có $317$ điểm nguyên trong hình tròn bán kính $10$. Diện tích của hình tròn là $314.16$.
