@@ -1,0 +1,12 @@
+key: alweisshuang2024
+type: article
+authors: [Ryan Alweiss, Brice Huang, Mark Sellke]
+title: "Improved lower bound for Frankl's union-closed sets conjecture"
+journal: The Electronic Journal of Combinatorics
+volume: 31
+number: 3
+year: 2024
+pages: "P3.35"
+doi: 10.37236/12232
+open: false
+note: Proves the constant (3 - sqrt 5)/2 with the entropy method. One inequality in one variable is checked by a computer calculation.

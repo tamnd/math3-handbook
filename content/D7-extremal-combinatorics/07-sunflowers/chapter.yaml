@@ -1,0 +1,5 @@
+title: Sunflowers
+budget: 35
+concepts: [delta-system-method, union-closed-family, union-closed-conjecture]
+figures: [d7-sunf-opening, d7-sunf-product, d7-sunf-link, d7-sunf-random-parts, d7-sunf-bounds, d7-sunf-kernel, d7-sunf-entropy, d7-sunf-inequality, d7-sunf-union-closed]
+sources: [erdosrado1960, abbottgardner1969, abbott1972, erdosszemeredi1978, franklfuredi1985, rao2020, alweiss2021, bellchueluecha2021, frankston2021, naslundsawin2017, bruhnschaudt2015, gilmer2022, chaselovett2022, boppana2023, yu2023, alweisshuang2024, jukna2011, openai2026b, bucichelee2026, mathlib2026]

@@ -5828,3 +5828,25 @@
     en: [quasirandom graphs]
   home: D7/04-regularity-lemma/07-szrl-quasirandom
   prerequisites: [edge-density, graph-spectrum]
+# D7 Chapter 7 Sunflowers
+- id: delta-system-method
+  term:
+    en: delta-system method
+    vi: phương pháp hệ delta
+  home: D7/07-sunflowers/05-sunf-delta-systems
+  prerequisites: [sunflower]
+- id: union-closed-family
+  term:
+    en: union-closed family
+    vi: họ đóng với phép hợp
+  forms:
+    en: [union-closed families]
+    vi: [các họ đóng với phép hợp]
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [power-set]
+- id: union-closed-conjecture
+  term:
+    en: union-closed sets conjecture
+    vi: giả thuyết về họ đóng với phép hợp
+  home: D7/07-sunflowers/08-sunf-union-closed
+  prerequisites: [union-closed-family]
