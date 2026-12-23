@@ -4,7 +4,7 @@ title: From cubes to balls
 
 We have the best weak bound for $M_d$. To carry it over to centred means we compare sets, since we cannot compare the functions at each point. For a cube $Q$ let $2Q$ be the cube with the same center and twice the side. Let $M_c f(x)$ be the supremum of the means of $|f|$ over the cubes with center $x$ and sides parallel to the axes. The set $\{M_c f > \alpha\}$ is open, as for balls.
 
-::: proposition prop:hmx-compare (Centred cubes and dyadic cubes)
+::: proposition prop:hmx-compare (Centred cubes and dyadic cubes) {lean="none: Mathlib has no centred maximal function on cubes"}
 Let $1 \le p < \infty$, $f \in L^p(\mathbb{R}^n)$ and $\alpha > 0$. Let $Q_1, Q_2, \dots$ be the maximal dyadic cubes on which the mean of $|f|$ is above $\alpha$. Then
 $$ \{M_c f > 4^n \alpha\} \subseteq \bigcup_j 2Q_j , \qquad |\{M_c f > 4^n \alpha\}| \le 2^n |\{M_d f > \alpha\}| . $$ {#eq:hmx-compare}
 :::
@@ -31,7 +31,7 @@ A small cube can lie across a face that belongs to dyadic cubes of all sizes. Th
 
 For $\tau \in \{0, \frac13\}^n$ let $\mathcal{D}^\tau_k$ be the set of the cubes $2^{-k} \big( j + (-1)^k \tau + [0, 1)^n \big)$ with $j \in \mathbb{Z}^n$, and let $\mathcal{D}^\tau$ be the union over all $k \in \mathbb{Z}$. Then $\mathcal{D}^0 = \mathcal{D}$.
 
-::: lemma lem:hmx-shifted-grids (Shifted grids)
+::: lemma lem:hmx-shifted-grids (Shifted grids) {lean="none: this library has the dyadic cubes, but not the shifted grids"}
 1. For each $\tau$ the cubes of $\mathcal{D}^\tau$ have the properties 1 to 4 of @prop:hmx-dyadic-cubes.
 2. For each cube $Q$ there are $\tau \in \{0, \frac13\}^n$ and $Q' \in \mathcal{D}^\tau$ with $Q \subseteq Q'$ and $\ell(Q') \le 6 \, \ell(Q)$.
 :::
@@ -52,7 +52,7 @@ By part 1, @thm:hmx-dyadic holds for each grid $\mathcal{D}^\tau$, with its maxi
 
 On the line we can also look only to the right. Let $M_+ f(x)$ be the supremum of the means of $|f|$ over the intervals $(x, x + h)$ with $h > 0$, and let $M_- f$ be the same with the intervals $(x - h, x)$. F. Riesz found that the weak bound for $M_+$ is an equality. Let $F(x) = \int_0^x |f| \, dy - \alpha x$. The mean over $(x, x + h)$ is above $\alpha$ exactly if $F(x + h) > F(x)$. Think of the graph of $F$ as a mountain range, with the sun at the far right. A point $x$ is in the shadow if a later point is higher. So $\{M_+ f > \alpha\}$ is the set in the shadow.
 
-::: lemma lem:hmx-rising-sun (Rising sun lemma)
+::: lemma lem:hmx-rising-sun (Rising sun lemma) {lean="none: Mathlib has no one-sided maximal function"}
 Let $f \in L^1(\mathbb{R})$ and $\alpha > 0$. The set $E = \{M_+ f > \alpha\}$ is open, and it is a countable union of disjoint bounded open intervals $(a_j, b_j)$ with
 $$ \int_{a_j}^{b_j} |f| \, dy = \alpha (b_j - a_j) . $$ {#eq:hmx-rising-interval}
 In particular
