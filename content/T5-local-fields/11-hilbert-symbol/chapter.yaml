@@ -1,0 +1,5 @@
+title: Quadratic forms over $\mathbb{Q}_p$ and the Hilbert symbol
+budget: 39
+concepts: [isotropic-form, universal-form, hyperbolic-form, witt-cancellation-theorem, witt-index, hilbert-symbol, hasse-invariant]
+figures: [t5-lqfm-opening, t5-lqfm-hyperbolic, t5-lqfm-decomposition, t5-lqfm-chain, t5-lqfm-table, t5-lqfm-norms, t5-lqfm-ternary, t5-lqfm-classes, t5-lqfm-quaternion]
+sources: [serre1973, cassels1978, lam2005, hilbert1897, hasse1923, hasse1924, witt1937, mathlib2026]
