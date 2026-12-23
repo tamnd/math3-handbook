@@ -733,6 +733,8 @@ symbols:
         meaning: a null event outside of which the limits of a path exist
       - scope: T2/05-geometry-of-numbers
         meaning: a lattice in $\mathbb{R}^n$
+      - scope: T3/12-riemann-hypothesis
+        meaning: 'the constant of de Bruijn and Newman'
       - scope: T2/06-class-group
         meaning: the group of all relations among generators of a class group
       - scope: G8
@@ -14015,6 +14017,29 @@ symbols:
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
     concept: bombieri-vinogradov-theorem
+    volume: T3
+  # T3 Chapter 12 The Riemann hypothesis: what is known
+  - latex: 'N(. , .)'
+    meaning: 'the number of zeros of zeta with a real part larger than sigma and a height in (0, T], as N(\sigma, T)'
+    concept: zero-density-estimate
+    volume: T3
+  - latex: 'N_0(.)'
+    meaning: 'the number of zeros of zeta with the real part 1/2 and a height in (0, T], as N_0(T)'
+    concept: riemann-hypothesis
+    volume: T3
+  - latex: '\mu_\zeta(.)'
+    meaning: 'the growth exponent of zeta on a vertical line, the least A with zeta(\sigma + it) = O(t^{A + \varepsilon})'
+    concept: convexity-bound
+    volume: T3
+  - latex: 'g_n'
+    meaning: 'the n-th Gram point, the solution t of \vartheta(t) = \pi n'
+    concept: gram-point
+    volume: T3
+  - latex: '\delta_n'
+    meaning: 'the normalized spacing of the zeros number n and n + 1 of zeta'
+    volume: T3
+  - latex: 'F(\alpha, T)'
+    meaning: 'the pair correlation function of Montgomery for the zeros up to T'
     volume: T3
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'
