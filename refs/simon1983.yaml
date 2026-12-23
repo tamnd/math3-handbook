@@ -1,0 +1,12 @@
+key: simon1983
+type: article
+authors: [Barry Simon]
+title: Some quantum operators with discrete spectrum but classically continuous spectrum
+journal: Annals of Physics
+volume: 146
+number: 1
+year: 1983
+pages: 209-220
+doi: 10.1016/0003-4916(83)90057-X
+open: false
+note: Proves that -Δ + x²y² on the plane has compact resolvent, although the classical motion can escape to infinity along the axes, and gives bounds for the number of eigenvalues.

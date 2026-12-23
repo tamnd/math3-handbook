@@ -46,6 +46,9 @@ $$ Y_l = - \frac{\Omega(X_l^{-1})}{\Lambda'(X_l^{-1})} . $$ {#eq:bwd-forney}
 The product rule (@prop:sepn-derivative-rules) gives $\Lambda' = -\sum_r X_r \prod_{m \ne r} (1 - X_m x)$. At $x = X_l^{-1}$ only the term with $r = l$ is left, so $\Lambda'(X_l^{-1}) = -X_l \prod_{m \ne l} (1 - X_m X_l^{-1})$. This is not 0, and the quotient of @eq:bwd-omega-value by it is $-Y_l$.
 :::
 
+::: lean thm:bwd-forney
+:::
+
 A common constant factor of $\Lambda$ and $\Omega$ does not matter. In @ex:bwd-key we have $\Lambda' = 10x = 3x$. For $X_1 = 3$ the inverse is 5, and $Y_1 = -\Omega(5)/\Lambda'(5) = -6/1 = 1$. For $X_2 = 4$ the inverse is 2, and $Y_2 = -3/6 = 3$.
 
 ::: algorithm alg:bwd-forney (Correction by Chien search and Forney's formula)
@@ -55,6 +58,9 @@ A common constant factor of $\Lambda$ and $\Omega$ does not matter. In @ex:bwd-k
 4. if fewer than $\deg \Lambda$ zeros were found, or if some $\Lambda'(\alpha^{-i})$ was 0: report a failure
 5. compute the $n - k$ syndromes of the new word; if one is not 0, report a failure
 6. output the new word
+:::
+
+::: lean alg:bwd-forney
 :::
 
 The new word differs from $y$ in at most $\deg \Lambda \le t$ positions. So a word that passes the step 5 is the codeword at distance at most $t$.

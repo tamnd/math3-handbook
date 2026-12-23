@@ -1,7 +1,7 @@
 ---
 title: "Đường cong xạ ảnh trơn và trường hàm của chúng"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/02-cdiv-curves.md
-source_hash: "ccbee528"
+source_hash: "44fbcb54"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,12 +12,18 @@ reviewed_by: ""
 Một **đường cong xạ ảnh trơn** là một [[projective-variety|đa tạp xạ ảnh]] bất khả quy, trơn và có số chiều $1$.
 :::
 
+::: lean def:cdiv-curve
+:::
+
 Trong chương này từ *đường cong* và chữ $C$ có nghĩa là một đường cong xạ ảnh trơn, trừ khi ta nói khác đi. Đường thẳng $\mathbb{P}^1$ là một đường cong. Theo @cor:bzt-smooth-irreducible, tập không điểm $V(F) \subseteq \mathbb{P}^2$ của một dạng trơn $F$ bậc $d \ge 1$ là một đường cong, và ta gọi nó là một *đường cong phẳng trơn* bậc $d$. Ta sẽ dùng đi dùng lại hai sự kiện. Một tập con đóng của $C$ khác $C$ là hữu hạn, theo định nghĩa của số chiều. Và hai tập con mở khác rỗng của $C$ luôn gặp nhau, vì $C$ bất khả quy.
 
 Cho $p \in C$. Vành địa phương $\mathcal{O}_{C,p}$ gồm các hàm trong $k(C)$ chính quy tại $p$. Trường các thương của nó là $k(C)$, và số chiều Krull của nó là $1$. Vì $p$ là một điểm trơn, $\mathcal{O}_{C,p}$ là một [[regular-local-ring|vành địa phương chính quy]] (@thm:tspc-cotangent). Một vành địa phương chính quy có số chiều $1$ là một [[discrete-valuation-ring|vành định giá rời rạc]] (A7, @prop:rlr-dimension-one). Vậy có một hàm $t \in \mathcal{O}_{C,p}$ sinh ra iđêan tối đại $\mathfrak{m}_p$. Mỗi hàm khác không $f \in k(C)$ có dạng $f = t^n u$ với đúng một số nguyên $n$ và đúng một phần tử khả nghịch $u$ của $\mathcal{O}_{C,p}$. Với $f \in \mathcal{O}_{C,p}$ đây là A7, @lem:dede-powers, và trong trường hợp tổng quát $f$ là thương của hai hàm như thế.
 
 ::: definition def:cdiv-order (Cấp tại một điểm)
 **Cấp tại một điểm** $p \in C$ của một hàm khác không $f \in k(C)$ là số $n$ này, viết là $\operatorname{ord}_p f$. Ta đặt $\operatorname{ord}_p 0 = \infty$. Một hàm $t$ với $\operatorname{ord}_p t = 1$ là một [[uniformizer|phần tử đơn trị hóa]] tại $p$. Nếu $n > 0$ thì $p$ là một *không điểm* cấp $n$ của $f$. Nếu $n < 0$ thì $p$ là một *cực điểm* cấp $-n$ của $f$.
+:::
+
+::: lean def:cdiv-order
 :::
 
 Cấp là một [[discrete-valuation|định giá rời rạc]], nên

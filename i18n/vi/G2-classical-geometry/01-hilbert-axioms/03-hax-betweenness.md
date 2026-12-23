@@ -1,7 +1,7 @@
 ---
 title: Thứ tự
 source: content/G2-classical-geometry/01-hilbert-axioms/03-hax-betweenness.md
-source_hash: "1bca9fa4"
+source_hash: "27baad28"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Vậy tia từ $A$ qua $B$ chứa $A$, các điểm của đoạn thẳng $AB$, 
 Tiên đề Pasch. Đường thẳng $\ell$ gặp cạnh $AB$ tại $D$ và không đi qua đỉnh nào, nên nó gặp một trong hai cạnh còn lại; ở đây nó gặp $AC$ tại $E$.
 :::
 
-::: lemma lem:hax-pasch-two-sides (Một đường thẳng gặp không cạnh nào hoặc hai cạnh)
+::: lemma lem:hax-pasch-two-sides (Một đường thẳng gặp không cạnh nào hoặc hai cạnh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $ABC$ là một tam giác và $\ell$ là một đường thẳng không đi qua đỉnh nào của nó. Khi đó $\ell$ hoặc không gặp cạnh nào trong ba cạnh, hoặc gặp đúng hai cạnh.
 :::
 
@@ -49,7 +49,7 @@ Các điểm $A$, $D$, $F$ không thẳng hàng, vì các đường thẳng $AB$
 
 Cho $\ell$ là một đường thẳng. Hai điểm $A$ và $B$ không nằm trên $\ell$ ở cùng phía đối với $\ell$ khi $A = B$ hoặc đoạn thẳng $AB$ không gặp $\ell$.
 
-::: theorem thm:hax-plane-separation (Sự phân chia mặt phẳng)
+::: theorem thm:hax-plane-separation (Sự phân chia mặt phẳng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\ell$ là một đường thẳng. “Ở cùng phía đối với $\ell$” là một quan hệ tương đương trên các điểm không nằm trên $\ell$, và nó có đúng hai lớp.
 :::
 
@@ -71,7 +71,7 @@ Có nhiều nhất hai lớp. Cho $A \not\sim B$ và $B \not\sim C$; ta chứng 
 
 Một [góc]{.idx} là hợp của hai tia có chung gốc mà không nằm trên một đường thẳng. Với ba điểm $A$, $B$, $C$ không thẳng hàng, $\angle BAC$ là hợp của tia từ $A$ qua $B$ và tia từ $A$ qua $C$. Một điểm $D$ nằm trong miền trong của $\angle BAC$ khi hai điều kiện được thỏa mãn, như trong @fig:hax-crossbar. Điểm $D$ ở cùng phía với $C$ đối với đường thẳng $AB$, và ở cùng phía với $B$ đối với đường thẳng $AC$.
 
-::: theorem thm:hax-crossbar (Định lý thanh ngang)
+::: theorem thm:hax-crossbar (Định lý thanh ngang) {lean="none: chứng minh cần sự phân chia mặt phẳng, mà thư viện này chưa phát biểu"}
 Nếu $D$ nằm trong miền trong của $\angle BAC$, thì tia từ $A$ qua $D$ gặp đoạn thẳng $BC$ tại một điểm nằm giữa $B$ và $C$.
 :::
 

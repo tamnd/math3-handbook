@@ -1,7 +1,7 @@
 ---
 title: Hạng tensor và phép nhân ma trận nhanh
 source: content/A2-advanced-linear-algebra/11-tensor-products/07-tp-rank.md
-source_hash: "ec3581bf"
+source_hash: "1faafc65"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Hàm Go `Strassen` trong `examples/A2/strassen/strassen.go` làm theo các bư�
 
 Hãy đếm số phép tính với $n = 2^k$ và ngưỡng $c = 1$. Gọi $T(n)$ là số phép cộng, phép trừ và phép nhân các số. Bước 5 làm 10 phép cộng khối và bước 6 làm 8, mỗi phép trên $(n/2)^2$ phần tử, nên
 $$ T(1) = 1, \qquad T(n) = 7\,T(n/2) + 18 \left(\frac{n}{2}\right)^{2}. $$
-Nghiệm là $T(n) = 7 n^{\log_2 7} - 6 n^2$. Vì $\log_2 7 \approx 2.807$, đây là $O(n^{2.81})$, so với $2n^3 - n^2$ của cách nhân phổ thông. Do các phép cộng thêm vào, số phép tính của Strassen chỉ nhỏ hơn khi vượt quá $n = 1024$, nên một kế hoạch tốt hơn là dừng ở một ngưỡng. Một bước của phương pháp Strassen với cách nhân phổ thông ở dưới cần $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ phép tính, ít hơn $2n^3 - n^2$ ngay khi $n > 15$.
+Nghiệm là $T(n) = 7 n^{\log_2 7} - 6 n^2$. Vì $\log_2 7 \approx 2.807$, đây là $O(n^{2.81})$, so với $2n^3 - n^2$ của cách nhân phổ thông. Do các phép cộng thêm vào, số phép tính của Strassen chỉ nhỏ hơn từ $n = 1024$ trở đi, nên một kế hoạch tốt hơn là dừng ở một ngưỡng. Một bước của phương pháp Strassen với cách nhân phổ thông ở dưới cần $7\bigl(2(n/2)^3 - (n/2)^2\bigr) + 18(n/2)^2 = \tfrac74 n^3 + \tfrac{11}{4} n^2$ phép tính, ít hơn $2n^3 - n^2$ ngay khi $n > 15$.
 
 Số phép tính không phải là thời gian. @fig:tp-strassen-speed cho thấy thời gian của hai hàm Go trên một lõi, với ngưỡng 64. Phép nhân Strassen nhanh hơn từ $n = 1536$, và tại $n = 2048$ nó nhanh hơn 1.51 lần, trong khi số phép nhân dự đoán $(8/7)^5 \approx 1.95$. Mỗi phép cộng khối trong `Strassen` cấp phát một ma trận mới, còn các thư viện dùng phương pháp này thực hiện các phép cộng tại chỗ.
 

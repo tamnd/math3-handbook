@@ -10,6 +10,9 @@ $$ \iint \big( u\psi_t + f(u)\psi_x \big) \, dx \, dt + \int_{-\infty}^\infty g(
 for every $C^1$ function $\psi$ on $\mathbb{R} \times [0, \infty)$ with compact support.
 :::
 
+::: lean def:pcs-integral-solution
+:::
+
 Many books say *weak solution*. The definition ignores changes of $u$ on a set of measure $0$. An integral solution of class $C^1$ on an open set solves the equation there: for test functions $\psi$ on this set, @eq:pcs-integral gives $\iint (u_t + f(u)_x)\psi = 0$, so the continuous function $u_t + f(u)_x$ is $0$.
 
 In practice we check the equation for $t > 0$ and the data separately. For a function $w(t)$ we write $w(t) \to c$ as $t \to 0$ *for almost all $t$* if there is a set $N \subset (0, \infty)$ of measure $0$ such that $w(t) \to c$ as $t \to 0$ with $t \notin N$.

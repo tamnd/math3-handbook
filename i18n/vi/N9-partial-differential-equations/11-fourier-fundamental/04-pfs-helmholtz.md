@@ -1,7 +1,7 @@
 ---
 title: "Các phương trình Laplace và Helmholtz"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/04-pfs-helmholtz.md
-source_hash: "e3c07e7a"
+source_hash: "e67932b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ Cho $k > 0$. Phương trình
 $$ -\Delta u - k^2 u = f $$ {#eq:pfs-helmholtz}
 trên một tập mở của $\mathbb{R}^3$ là **phương trình Helmholtz** với số sóng $k$. Cho $u$ thuộc lớp $C^1$ bên ngoài một hình cầu và $r = |x|$. **Điều kiện bức xạ Sommerfeld** là
 $$ r \Big( \frac{\partial u}{\partial r}(x) - ik \, u(x) \Big) \to 0 \qquad \text{khi } r \to \infty , \text{ đều theo hướng } \frac{x}{r} . $$ {#eq:pfs-sommerfeld}
+:::
+
+::: lean def:pfs-helmholtz
 :::
 
 Ký hiệu $4\pi^2|\xi|^2 - k^2$ triệt tiêu trên một mặt cầu. Với dấu ngược lại, trong phương trình $-\Delta u + a^2 u = \delta$ với $a > 0$, ký hiệu không có không điểm, và N8 đã tìm ra nghiệm ôn hòa duy nhất $\frac{e^{-a|x|}}{4\pi|x|}$ (@prop:tdis-helmholtz). Nếu đặt $a = \mp ik$, ta được hai ứng viên:

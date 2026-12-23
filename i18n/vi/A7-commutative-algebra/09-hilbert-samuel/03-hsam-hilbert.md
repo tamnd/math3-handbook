@@ -1,7 +1,7 @@
 ---
 title: "Định lý Hilbert"
 source: content/A7-commutative-algebra/09-hilbert-samuel/03-hsam-hilbert.md
-source_hash: "5847e75d"
+source_hash: "67d3fce0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Số đếm $2n + 1$ trên mặt nón là một đa thức theo $n$. Hilbert đ�
 
 ::: definition def:hsam-hilbert-function (Hàm Hilbert và chuỗi Hilbert)
 Cho $S$ là một vành phân bậc Noether với $S_0$ là vành Artin, và cho $M$ là một $S$-môđun phân bậc hữu hạn sinh. Khi đó **hàm Hilbert** của $M$ là $H_M(n) = \ell_{S_0}(M_n)$ với $n \ge 0$. Còn **chuỗi Hilbert** của $M$ là chuỗi lũy thừa $\operatorname{HS}_M(t) = \sum_{n \ge 0} H_M(n) t^n$.
+:::
+
+::: lean def:hsam-hilbert-function
 :::
 
 Các độ dài này là hữu hạn. Theo @prop:hsam-graded-noetherian, mỗi $M_n$ hữu hạn sinh trên vành Artin $S_0$, nên nó có độ dài hữu hạn theo A6, @cor:flen-finitely-generated và @thm:flen-finite-length.
@@ -24,6 +27,9 @@ Cho $h$ là một hàm từ các số nguyên $n \ge 0$ vào $\mathbb{Z}$, và g
 
 ::: proof
 Viết $\binom{n}{j} = n(n - 1) \cdots (n - j + 1)/j!$, một đa thức bậc $j$ theo $n$. Các đa thức $\binom{n}{0}, \dots, \binom{n}{e}$ có các bậc khác nhau $0, \dots, e$. Vậy hiệu này là $\sum_{j \le e} b_j \binom{n}{j}$ với $n$ đủ lớn, trong đó $b_j \in \mathbb{Q}$ và $b_e \ne 0$. Theo quy tắc Pascal, $\binom{n + 1}{j + 1} - \binom{n}{j + 1} = \binom{n}{j}$. Vậy $h(n) - \sum_j b_j \binom{n}{j + 1}$ là hằng với $n$ đủ lớn, và từ đó suy ra khẳng định.
+:::
+
+::: lean lem:hsam-difference
 :::
 
 ## Định lý
@@ -52,6 +58,9 @@ Theo giả thiết quy nạp, vế phải là một đa thức chia cho $(1 - t)
 *Phần 2 và 3.* Giản ước các nhân tử như trong phần 3. Nếu $c \le 0$ hoặc $g = 0$, thì chuỗi là một đa thức, nên $H_M(n) = 0$ với $n$ đủ lớn và $P_M = 0$. Cho $c \ge 1$ và $g = \sum_j g_j t^j$ với $g(1) \ne 0$. Theo @eq:hsam-free-series,
 $$ H_M(n) = \sum_j g_j \binom{n - j + c - 1}{c - 1} \qquad \text{với } n \ge \deg g . $$ {#eq:hsam-expansion}
 Mỗi hệ số nhị thức là một đa thức theo $n$ có bậc $c - 1$ với hệ số cao nhất $1/(c - 1)!$. Vậy tổng này là một đa thức có hệ số của $n^{c - 1}$ bằng $\sum_j g_j/(c - 1)! = g(1)/(c - 1)! \ne 0$. Cuối cùng, $c \le r$.
+:::
+
+::: lean thm:hsam-hilbert
 :::
 
 Đa thức $P_M$ là **đa thức Hilbert** của $M$. Hệ số cao nhất của nó là dương khi $P_M \ne 0$, vì các giá trị $H_M(n)$ không âm. Với $n$ nhỏ, các giá trị $H_M(n)$ và $P_M(n)$ có thể khác nhau. Đa thức $\binom{i + c - 1}{c - 1}$ theo $i$ bằng không với $-c < i < 0$. Vậy @eq:hsam-expansion cho thấy chúng trùng nhau với mọi $n > \deg g - c$.

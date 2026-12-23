@@ -9,6 +9,9 @@ A **parity check matrix** of an $[n, k]_q$ code $C$ with $k < n$ is an $(n - k) 
 $$ C = \{ x \in \mathbb{F}_q^n : H x^{\mathsf T} = 0 \} . $$ {#eq:lcod-check}
 :::
 
+::: lean def:lcod-parity-check
+:::
+
 Each row of $H$ is one linear equation, a parity check, that all codewords satisfy. Let $H$ be an $r \times n$ matrix of rank $r$ over $\mathbb{F}_q$. Its [[null-space|null space]] is a subspace, by the proof of @thm:null-space-subspace, which works over every field. The map $x \mapsto H x^{\mathsf T}$ has the image $\mathbb{F}_q^r$, so by @thm:rank-nullity-maps the null space has the dimension $k = n - r$. So every such $H$ is a parity check matrix of an $[n, n - r]_q$ code. We must still show that every code has one.
 
 ## From a generator matrix to a check matrix
@@ -23,6 +26,9 @@ is a parity check matrix of $C$. Every $[n, k]_q$ code with $k < n$ has a parity
 The last $n - k$ columns of $H$ form an identity matrix, so $H$ has rank $n - k$. By the count above, its null space $N$ has dimension $k$. Next, $H G^{\mathsf T} = -A^{\mathsf T} I_k + I_{n-k} A^{\mathsf T} = 0$, so each row of $G$ lies in $N$, and $C \subseteq N$. Both spaces have dimension $k$, so $C = N$.
 
 For a general code with $k \ge 1$, permute the positions to reach the form $[\, I_k \mid A \,]$ (@thm:lcod-systematic), take $H$ as above, and apply the inverse permutation to the columns of $H$. For $k = 0$ take $H = I_n$.
+:::
+
+::: lean prop:lcod-parity-from-generator
 :::
 
 ::: example ex:lcod-check-examples (Three check matrices)
@@ -54,6 +60,9 @@ Here columns at different positions count as different, even if they are equal a
 Let $c$ be a codeword of weight $w$. By @eq:lcod-column-combination, $\sum_{c_j \ne 0} c_j h_j = 0$, with all coefficients nonzero. So the $w$ columns at the positions with $c_j \ne 0$ are linearly dependent, and $\delta \le w$.
 
 Conversely, let the columns at the positions of a set $J$ with $\lvert J \rvert = \delta$ be dependent. Then there are $x_j$ for $j \in J$, not all zero, with $\sum_{j \in J} x_j h_j = 0$. Put $x_j = 0$ for $j \notin J$. The word $x$ is a nonzero codeword of weight at most $\delta$, so $w \le \delta$.
+:::
+
+::: lean thm:lcod-columns
 :::
 
 We have $d \ge 2$ exactly when no column of $H$ is zero. We have $d \ge 3$ exactly when, in addition, no column is a multiple of another column. For $q = 2$ this says that the columns are nonzero and distinct.

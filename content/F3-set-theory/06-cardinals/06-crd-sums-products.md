@@ -69,7 +69,7 @@ A union of countably many countable sets as a grid. Row $n$ lists the set $A_n$ 
 
 The alephs $\aleph_0 < \aleph_1 < \aleph_2 < \dots$ have the supremum $\aleph_\omega$, by case 3 of @def:crd-aleph. As a set, $\omega_\omega$ is the union of the sets $\omega_n$ for $n < \omega$. So a set of size $\aleph_\omega$ is a union of countably many smaller sets.
 
-By @prop:crd-sum-sup, $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$. No $\aleph_n$ with finite $n$ has this property. If $\aleph_{n + 1}$ is a union of countably many sets of size at most $\aleph_n$, then the union bound gives the size at most $\aleph_0 \cdot \aleph_n = \aleph_n$, which is false. Chapter 8 names this difference. The cardinals $\aleph_{n + 1}$ are regular, and $\aleph_\omega$ is singular, with cofinality $\aleph_0$.
+By @prop:crd-sum-sup, $\sum_{n < \omega} \aleph_n = \aleph_0 \cdot \aleph_\omega = \aleph_\omega$. No $\aleph_n$ with finite $n \ge 1$ has this property. If $\aleph_{n + 1}$ is a union of countably many sets of size at most $\aleph_n$, then the union bound gives the size at most $\aleph_0 \cdot \aleph_n = \aleph_n$, which is false. Chapter 8 names this difference. The cardinals $\aleph_{n + 1}$ are regular, and $\aleph_\omega$ is singular, with cofinality $\aleph_0$.
 
 ::: example ex:crd-product-naturals (A product of natural numbers)
 The product $\prod_{n \ge 1} n = 1 \cdot 2 \cdot 3 \cdots$ is the size of the set of sequences $(a_1, a_2, \dots)$ with $a_n < n$. Each factor from $n = 2$ on is at least $2$, so the product is at least $\prod_{n \ge 2} 2 = 2^{\aleph_0}$. Each factor is at most $\aleph_0$, so the product is at most $\aleph_0^{\aleph_0} = 2^{\aleph_0}$. Hence it is $\mathfrak{c}$.

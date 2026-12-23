@@ -1,7 +1,7 @@
 ---
 title: "Công thức tổng Poisson"
 source: content/N8-fourier-analysis/07-poisson-summation/03-psum-formula.md
-source_hash: "53d16418"
+source_hash: "e575987a"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \sum_{n \in \mathbb{Z}} f(n) = \sum_{k \in \mathbb{Z}} \hat f(k) . $$ {#eq:ps
 Cận thứ nhất làm cho $f$ khả tích. Theo @prop:psum-periodization-coefficients vế trái của @eq:psum-poisson hội tụ tuyệt đối tới một hàm liên tục $f_{\mathrm{per}}$, với các hệ số $\hat f(k)$. Theo cận thứ hai $\sum_k |\hat f(k)| < \infty$. Vậy @thm:fser-absolute-convergence áp dụng được cho hàm liên tục $f_{\mathrm{per}}$: chuỗi Fourier của nó hội tụ đều tới nó. Đây là @eq:psum-poisson, và $x = 0$ cho @eq:psum-poisson-zero.
 
 Nếu $f \in \mathcal{S}(\mathbb{R})$, thì $\hat f \in \mathcal{S}(\mathbb{R})$ theo @thm:ftr-schwartz-invariant, và cả hai hàm thỏa mãn @eq:psum-decay với $\delta = 1$.
+:::
+
+::: lean thm:psum-poisson
 :::
 
 Đẳng thức @eq:psum-poisson là **công thức tổng Poisson**. Trường hợp hàm Gauss là sự kiện mà N5 đã phát biểu cho hàm theta của nó, và Mục 7.4 trở lại với nó.
@@ -60,6 +63,9 @@ Với một ma trận thực khả nghịch cỡ $n \times n$ là $A$, tập $L 
 ::: definition def:psum-lattice-dual (Dàn đối ngẫu)
 Cho $L$ là một dàn trong $\mathbb{R}^n$. Dàn gọi là **dàn đối ngẫu** của $L$ là
 $$ L^* = \{ w \in \mathbb{R}^n : w \cdot v \in \mathbb{Z} \text{ với mọi } v \in L \} . $$ {#eq:psum-lattice-dual}
+:::
+
+::: lean def:psum-lattice-dual
 :::
 
 Với $L = A\mathbb{Z}^n$ điều kiện đặt lên $w$ là $w \cdot Am = (A^{\mathsf T} w) \cdot m \in \mathbb{Z}$ với mọi $m \in \mathbb{Z}^n$. Điều này nói rằng $A^{\mathsf T} w \in \mathbb{Z}^n$. Vậy

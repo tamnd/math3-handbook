@@ -1,14 +1,14 @@
 ---
 title: "Các vi phân của trường"
 source: content/G13-schemes/10-smooth-morphisms/04-smo-fields.md
-source_hash: "adad79c6"
+source_hash: "932303a5"
 translator: agent
 reviewed_by: ""
 ---
 
 Trường thặng dư của một điểm là một mở rộng hữu hạn sinh của trường cơ sở, và về sau ta so sánh các vi phân của nó với các vi phân của lược đồ. Khi nào $\Omega_{K/k}$ đo số tham số độc lập của $K$? Trong đặc số $p$, câu hỏi này cần sự cẩn thận: đạo hàm của $x^p - t$ là $0$.
 
-::: proposition prop:smo-fields (Vi phân của một mở rộng trường)
+::: proposition prop:smo-fields (Vi phân của một mở rộng trường) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K/k$ là một mở rộng trường hữu hạn sinh.
 
 1. Cho $k \subseteq L \subseteq K$ với $K/L$ hữu hạn và tách được. Khi đó $K \otimes_L \Omega_{L/k} \to \Omega_{K/k}$ là một đẳng cấu. Nói riêng, $\Omega_{K/L} = 0$.

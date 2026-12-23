@@ -9,12 +9,18 @@ Let $c \ge 1$, $0 < \gamma \le 1$ and $0 < \alpha < 1$. A bipartite graph with $
 $$ |N(S)| > \alpha c |S| \quad \text{for every nonempty set } S \text{ of at most } \gamma n \text{ positions.} $$ {#eq:expc-expansion}
 :::
 
+::: lean def:expc-expander
+:::
+
 For a single position this holds, since $|N(S)| = c$. For $\gamma n < 1$ the condition is empty. It cannot hold for large sets, because $|N(S)| \le m$. If $\alpha$ is near 1, almost no two edges from a small set meet.
 
 ## Unique neighbours
 
 ::: definition def:expc-unique-neighbour (Unique neighbour)
 Let $S$ be a set of positions. A **unique neighbour** of $S$ is a check that is joined to exactly one position of $S$.
+:::
+
+::: lean def:expc-unique-neighbour
 :::
 
 ::: theorem thm:expc-unique (Expansion gives unique neighbours)
@@ -25,6 +31,9 @@ Let $G$ be a $(c, \gamma, \alpha)$ bipartite expander with $\alpha \ge 1/2$. The
 Let $u$ be the number of unique neighbours of $S$ (@fig:expc-expansion shows a set with $u = 6$). The other $|N(S)| - u$ checks of $N(S)$ have at least two edges to $S$. There are $c|S|$ edges at $S$, so
 $$ c|S| \ge u + 2(|N(S)| - u) = 2|N(S)| - u . $$
 So $u \ge 2|N(S)| - c|S| > (2\alpha - 1)c|S|$ by @eq:expc-expansion. For $\alpha \ge 1/2$ this is at least 0, so $u > 0$.
+:::
+
+::: lean thm:expc-unique
 :::
 
 ::: figure fig:expc-expansion {fig=d5-expc-expansion width=0.72}

@@ -1,7 +1,7 @@
 ---
 title: Bảy nhóm diềm
 source: content/G2-classical-geometry/04-wallpaper-groups/02-wpg-frieze.md
-source_hash: "83c485bf"
+source_hash: "ecbadcd7"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Theo @prop:wpg-point-group-acts, mỗi $A$ thuộc $G_0$ biến $\Lambda$ lên $
 - Một phần tử $r(x) = S_{\pi/2}x + b$ có $r^2 = \tau_{S_{\pi/2}b + b} = \tau_{(0, 2b_2)}$. Phần tử này thuộc $T$ chỉ khi $b_2 = 0$, và khi đó $r$ là phép phản xạ qua đường thẳng đứng $x = b_1/2$.
 - Một phần tử $s(x) = S_0 x + b$ có $s^2 = \tau_{(2b_1, 0)}$, nên $2b_1$ là một số nguyên. Nếu $b_1$ là một số nguyên thì $\tau^{-b_1}s$ là phép phản xạ qua đường thẳng nằm ngang $y = b_2/2$. Nếu $b_1$ là một số nguyên cộng $1/2$ thì $s$ là một phép đối xứng trượt dọc theo đường thẳng đó, và không có phần tử nào với ma trận $S_0$ là một phép phản xạ.
 
-::: theorem thm:wpg-seven-friezes (Bảy nhóm diềm)
+::: theorem thm:wpg-seven-friezes (Bảy nhóm diềm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mỗi nhóm diềm liên hợp qua một phép đồng dạng với đúng một trong bảy nhóm của bảng. Mỗi nhóm của bảng được sinh bởi $\tau = \tau_{(1, 0)}$ và các ánh xạ ở cột cuối.
 
 | Tên | Quốc tế | Orbifold | $G_0$ | Phần tử sinh ngoài $\tau$ |

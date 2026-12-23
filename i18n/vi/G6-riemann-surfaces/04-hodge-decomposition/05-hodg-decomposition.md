@@ -1,7 +1,7 @@
 ---
 title: "Phân tích Hodge"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/05-hodg-decomposition.md
-source_hash: "58f28591"
+source_hash: "895ef4db"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,6 +110,9 @@ Trên một mặt compact liên thông có định hướng, $\ker d_0$ và $\ke
 1. Lập các ma trận $d_0$ cỡ $N_1 \times N_0$ và $d_1$ cỡ $N_2 \times N_1$, và kiểm tra rằng $d_1 d_0 = 0$.
 2. Xếp $d_1$ chồng lên $d_0^{\mathsf T}$ thành một ma trận $M$ có $N_1$ cột.
 3. Tính hạng $r$ của $M$ bằng phép khử với phân số chính xác. Trả về $N_1 - r$.
+:::
+
+::: lean alg:hodg-discrete-hodge
 :::
 
 ```go file=examples/G6/harmonic/harmonic.go region=hodge

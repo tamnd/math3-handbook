@@ -8,6 +8,9 @@ Chapter 4 embedded each normed space $X$ in its bidual by $(J x)(f) = f(x)$, and
 Let $X$ be a normed space, and let $J \colon X \to X^{**}$ be its canonical embedding. If $J$ is onto $X^{**}$, then $X$ is a **reflexive Banach space**. We also say that $X$ is reflexive.
 :::
 
+::: lean def:refl-reflexive
+:::
+
 A reflexive space is complete: $J$ is an isometric isomorphism of $X$ onto $X^{**}$, and $X^{**}$ is complete by @prop:bop-dual-complete. The definition asks that the canonical map $J$ is onto. Some other isometry of $X$ onto $X^{**}$ is not enough, as James's space at the end of this section shows.
 
 ## Reflexive spaces
@@ -26,6 +29,9 @@ $$ \Phi(\varphi_g) = \int g f \, d\mu = \varphi_g(f) = (J f)(\varphi_g) \qquad \
 By @thm:refl-lp-dual each functional on $L^p$ is some $\varphi_g$. So $\Phi = J f$.
 :::
 
+::: lean prop:refl-ellp
+:::
+
 The proof uses the duality in both directions: $(L^p)^* = L^q$ and $(L^q)^* = L^p$. Chapter 4 did the same for $\ell^p$.
 
 ## Spaces that are not reflexive
@@ -36,6 +42,9 @@ The map that sends $b \in \ell^\infty$ to the functional $\varphi_a \mapsto \sum
 
 ::: proof
 The dual of $c_0$ is $\ell^1$ through $a \mapsto \varphi_a$, and the dual of $\ell^1$ is $\ell^\infty$ (@thm:bop-dual-ell1). @ex:hahn-bidual-c0 composes the two maps and shows that $J x$ is given by $b = x$.
+:::
+
+::: lean prop:refl-c0-bidual
 :::
 
 @fig:refl-bidual shows a vector of $c_0^{**}$ outside $J(c_0)$, the sequence $\mathbf{1} = (1, 1, \ldots)$, as a limit of the vectors $s_n = e_1 + \dots + e_n$ of $c_0$. Each $s_n$ has the norm $1$. For each $a \in \ell^1$ the numbers $\varphi_a(s_n) = \sum_{k \le n} a_k$ converge to $\sum_k a_k$, the value of $\mathbf{1}$ at $\varphi_a$. But $(s_n)$ has no limit in $c_0$.
@@ -54,6 +63,9 @@ Let $X$ be a separable reflexive space. Then $X^*$ is separable.
 The bidual $X^{**} = J(X)$ is isometric to $X$, so it is separable. By @prop:hahn-dual-separable, applied to the normed space $X^*$, the space $X^*$ is separable.
 :::
 
+::: lean lem:refl-separable
+:::
+
 ::: theorem thm:refl-not-reflexive (Four spaces that are not reflexive)
 The spaces $c_0$, $\ell^1$, $L^1[0, 1]$ and $C[0, 1]$, with their usual norms, are not reflexive.
 :::
@@ -64,6 +76,9 @@ For $c_0$ this is @prop:refl-c0-bidual. The other three spaces are separable. In
 The dual of $\ell^1$ is $\ell^\infty$, and the dual of $L^1[0, 1]$ is $L^\infty[0, 1]$, by @thm:refl-l1-dual. Neither is separable, by @prop:bsp-ellinfty-nonseparable.
 
 On $C[0, 1]$, let $\operatorname{ev}_t(u) = u(t)$. For $s \ne t$ there is a continuous $u$ with $\lVert u \rVert_\infty = 1$, $u(s) = 1$ and $u(t) = -1$, so $\lVert \operatorname{ev}_s - \operatorname{ev}_t \rVert = 2$. The open balls of the radius $1$ about the $\operatorname{ev}_t$ are disjoint, and there are uncountably many of them. A dense set meets each of them, so it is not countable.
+:::
+
+::: lean thm:refl-not-reflexive
 :::
 
 The space $\ell^\infty$ is not reflexive either. Section 6.6 proves this, with $L^\infty[0, 1]$, from the theorem that a space is reflexive exactly when its dual is.

@@ -21,7 +21,7 @@ first for $b = P$ and then for all monic $b$. A constant is a square modulo each
 
 ## The law
 
-::: theorem thm:lpos-reciprocity (Reciprocity law for polynomials)
+::: theorem thm:lpos-reciprocity (Reciprocity law for polynomials) {lean="none: Mathlib has quadratic reciprocity only for the integers"}
 Let $q$ be odd, and let $P$ and $Q$ be different monic irreducible polynomials in $\mathbb{F}_q[t]$. Then
 $$ \left(\frac PQ\right)\left(\frac QP\right) = (-1)^{\frac{q - 1}2\deg P\deg Q} . $$ {#eq:lpos-reciprocity}
 :::
@@ -38,7 +38,7 @@ So the two symbols differ by the factor $(-1)^{\frac{q - 1}2\deg P\deg Q}$. This
 
 We call this the **reciprocity law for polynomials**. In $\mathbb{Z}$ the sign is $(-1)^{\frac{p - 1}2 \cdot \frac{\ell - 1}2}$ (@thm:rcp-reciprocity). The number $\frac{p - 1}2$ is replaced by $\frac{q - 1}2\deg P$, and modulo $2$ this is $\frac{\lvert P \rvert - 1}2$. So both laws have the same form, but none of the proofs for $\mathbb{Z}$ is as short.
 
-::: corollary cor:lpos-jacobi (Reciprocity for all monic polynomials)
+::: corollary cor:lpos-jacobi (Reciprocity for all monic polynomials) {lean="none: the proof needs the reciprocity law for polynomials, which this library has not stated yet"}
 Let $a, b \in A$ be monic and without a common factor. Then $\left(\frac ab\right)\left(\frac ba\right) = (-1)^{\frac{q - 1}2\deg a\deg b}$.
 :::
 

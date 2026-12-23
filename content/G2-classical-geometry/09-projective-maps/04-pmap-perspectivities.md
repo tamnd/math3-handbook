@@ -10,7 +10,7 @@ Let $\ell$ and $m$ be distinct lines of a projective plane, and $O$ a point on n
 
 The perspectivity is a bijection, and its inverse is the perspectivity from $m$ to $\ell$ with the same centre. It fixes the point $\ell \cap m$.
 
-::: proposition prop:pmap-perspectivity-projective (Perspectivities are projective)
+::: proposition prop:pmap-perspectivity-projective (Perspectivities are projective) {lean="none: the proof is long and is left to a later pass"}
 In $\mathbf{P}^2(F)$, every perspectivity is a projective map of lines. So it keeps the cross ratio.
 :::
 
@@ -30,7 +30,7 @@ A **projectivity** from a line $\ell$ to a line $m$ is a product of finitely man
 
 By @prop:pmap-perspectivity-projective each projectivity is a projective map of lines. The converse comes after the next theorem, which is @thm:pmap-frame for a line.
 
-::: theorem thm:pmap-three-points (Three points fix a map of lines)
+::: theorem thm:pmap-three-points (Three points fix a map of lines) {lean="none: the proof needs the theorem that frames fix projective maps, which this library has not stated yet"}
 Let $A$, $B$, $C$ be distinct points of a line $\ell$, and $A'$, $B'$, $C'$ distinct points of a line $m$. There is exactly one projective map $\varphi \colon \ell \to m$ with $\varphi(A) = A'$, $\varphi(B) = B'$ and $\varphi(C) = C'$. For each $X$ on $\ell$, $\varphi(X)$ is the point $X'$ with $(A', B'; C', X') = (A, B; C, X)$.
 :::
 
@@ -40,7 +40,7 @@ Three distinct points of a line form a projective frame of the line. The proof o
 
 In particular, a projective map of a line onto itself that fixes three points is the identity.
 
-::: theorem thm:pmap-perspectivity-product (Projective maps as products of perspectivities)
+::: theorem thm:pmap-perspectivity-product (Projective maps as products of perspectivities) {lean="none: the proof is long and is left to a later pass"}
 Let $F$ have at least four elements. A projective map $\varphi \colon \ell \to m$ between distinct lines of $\mathbf{P}^2(F)$ is a product of two perspectivities. A projective map of a line onto itself is a product of three.
 :::
 

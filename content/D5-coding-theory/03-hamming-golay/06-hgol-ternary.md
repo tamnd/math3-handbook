@@ -15,6 +15,9 @@ $$ S = \begin{bmatrix} 0 & 1 & 1 & 1 & 1 & 1 \\ 1 & 0 & 1 & 2 & 2 & 1 \\ 1 & 1 &
 The **extended ternary Golay code** $\mathcal{G}_{12}$ is the code over $\mathbb{F}_3$ with the generator matrix $[\, I_6 \mid S \,]$. The **ternary Golay code** $\mathcal{G}_{11}$ is $\mathcal{G}_{12}$ punctured at position 12.
 :::
 
+::: lean def:hgol-ternary-golay
+:::
+
 ::: proposition prop:hgol-ternary-self-dual (The extended ternary Golay code is self-dual)
 The matrix $S$ is symmetric, and $S S^{\mathsf T} = -I_6$ over $\mathbb{F}_3$. The code $\mathcal{G}_{12}$ is a self-dual $[12, 6]_3$ code, and all its weights are divisible by 3.
 :::
@@ -25,6 +28,9 @@ The matrix is symmetric because $\chi(-a) = \chi(a)$ for all $a$ modulo 5.
 Compute the products of the rows with the entries $0, 1, -1$ as integers. Each row has five nonzero entries, so its product with itself is 5. The product of row 0 with a row $i \ge 1$ is $\chi(0) + \dots + \chi(4) = 0$. For two rows $i \ne i'$ with $i, i' \ge 1$ the first column gives 1. The rest gives $\sum_x \chi(x) \chi(x + a)$ with $a = i - i'$. The values $\chi(0), \dots, \chi(4)$ are $0, 1, -1, -1, 1$. For $a = 1$ the sum is $0 - 1 + 1 - 1 + 0 = -1$. For $a = 2$ it is $0 - 1 - 1 + 0 + 1 = -1$. The sums for $a = 4$ and $a = 3$ are the same, by $x \mapsto x - a$. So the product of the rows is $1 - 1 = 0$. Together $S S^{\mathsf T} = 5 I$, and $5 = -1$ in $\mathbb{F}_3$.
 
 So the generator matrix $G = [\, I \mid S \,]$ has $G G^{\mathsf T} = I + S S^{\mathsf T} = 0$, and $k = 6 = 12/2$. The code is self-dual. Each nonzero letter has the square 1 in $\mathbb{F}_3$, so $c \cdot c$ is $\operatorname{wt}(c)$ modulo 3. It is 0, so 3 divides the weight.
+:::
+
+::: lean prop:hgol-ternary-self-dual
 :::
 
 ## The distances 6 and 5

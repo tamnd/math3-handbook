@@ -10,6 +10,9 @@ The lines through $0$ of Section 1 make sense in every dimension and over every 
 The **projective n-space** $\mathbb{P}^n$ over $k$ is the set of the one-dimensional subspaces of $k^{n + 1}$. For $a = (a_0, \dots, a_n) \ne 0$ in $k^{n + 1}$ we write $[a]$ or $[a_0 : \dots : a_n]$ for the line spanned by $a$. The numbers $a_0, \dots, a_n$ are homogeneous coordinates of the point $[a]$.
 :::
 
+::: lean def:pvar-space
+:::
+
 So a point has many coordinate vectors. By definition
 $$ [a] = [b] \iff b = \lambda a \text{ for some } \lambda \in k, \ \lambda \ne 0 , $$
 and $[0 : \dots : 0]$ is not a point. In $\mathbb{P}^2$ over $\mathbb{C}$ we have $[2 : 4 : 1] = [4 : 8 : 2] = [1 : 2 : \tfrac12]$. Single coordinates have no meaning, but their ratios do, and so does the statement $a_i = 0$. The space $\mathbb{P}^0$ is one point. We write $\mathbb{P}^n(K)$ for the same set over another field $K$, for example $\mathbb{R}$ or a finite field $\mathbb{F}_q$. For $n = 1$, $2$ and $3$ we often write $[s : t]$, $[x : y : z]$ and $[x : y : z : w]$.
@@ -22,6 +25,9 @@ Fix an index $i$. If $a_i \ne 0$, divide by it. The point $[a]$ then has exactly
 For $i = 0, \dots, n$ the **standard affine piece** $U_i$ is the set of the points $[a] \in \mathbb{P}^n$ with $a_i \ne 0$. The map
 $$ \varphi_i : U_i \to \mathbb{A}^n , \qquad [a_0 : \dots : a_n] \longmapsto \left( \frac{a_0}{a_i}, \dots, \frac{a_{i - 1}}{a_i}, \frac{a_{i + 1}}{a_i}, \dots, \frac{a_n}{a_i} \right) , $$
 is a bijection. Its inverse puts the number $1$ at the place $i$.
+:::
+
+::: lean def:pvar-piece
 :::
 
 Each point has some nonzero coordinate, so $\mathbb{P}^n = U_0 \cup \dots \cup U_n$. What does one piece miss? The points with $a_i = 0$. They are the lines through $0$ in a space of dimension $n$, so they form a copy of $\mathbb{P}^{n - 1}$. Unless we say something else, we identify $\mathbb{A}^n$ with $U_0$ by

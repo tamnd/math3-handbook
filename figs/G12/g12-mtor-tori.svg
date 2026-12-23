@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.07pt" height="205.06pt" viewBox="0 0 218.07 205.06">
 <!-- figure g12-mtor-tori from figs/G12/g12-mtor-tori.py, function picture; fig:mtor-tori -->
-<metadata id="m3-figure">{"name": "g12-mtor-tori", "source": "figs/G12/g12-mtor-tori.py", "function": "picture", "labels": ["fig:mtor-tori"], "sha256": "84375dc1e5b0b5ca9e8f87d5060712b5de8856e72350c9e00e01f7e8650fad1f"}</metadata>
+<metadata id="m3-figure">{"name": "g12-mtor-tori", "source": "figs/G12/g12-mtor-tori.py", "function": "picture", "labels": ["fig:mtor-tori"], "sha256": "84375dc1e5b0b5ca9e8f87d5060712b5de8856e72350c9e00e01f7e8650fad1f", "alt": "A ball with three diameters in different directions, labeled u, gu and g squared u. An arrow on the sphere leads from the end of the first diameter to the end of the second one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

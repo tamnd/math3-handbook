@@ -19,6 +19,9 @@ Let $B$ be the $12 \times 12$ matrix over $\mathbb{F}_2$ with rows and columns n
 The **extended Golay code** $\mathcal{G}_{24}$ is the binary code with the generator matrix $[\, I_{12} \mid B \,]$. The **binary Golay code** $\mathcal{G}_{23}$ is $\mathcal{G}_{24}$ punctured at position 24.
 :::
 
+::: lean def:hgol-golay
+:::
+
 The rows $1, \dots, 11$ of $B$ without the first column are the shifts of one row, so this part of $B$ is a circulant (@fig:hgol-golay-matrix).
 
 ::: figure fig:hgol-golay-matrix {fig=d5-hgol-golay-matrix width=1}
@@ -34,6 +37,9 @@ Output: the rows $g_0, \dots, g_{11}$ of $[\, I_{12} \mid B \,]$.
 4. | for $j = 0, \dots, 11$
 5. | | if exactly one of $i$, $j$ is 0, put a 1 at position $13 + j$ of $g_i$
 6. | | if $i, j \ge 1$ and $j - i$ modulo 11 is marked, put a 1 at position $13 + j$ of $g_i$
+:::
+
+::: lean alg:hgol-golay
 :::
 
 ```go file=examples/D5/golay/golay.go region=golay
@@ -73,6 +79,9 @@ The number of 1s that two rows of the circulant share depends on the differences
 - Let $i \ne i'$ with $i, i' \ge 1$. The rows share the 1 in column 0. A column $j \ge 1$ has a 1 in both rows when $x = j - i$ and $y = j - i'$ both lie in $D$, and then $x - y \equiv i' - i$. By part 1 there are 3 such columns. So the rows share $1 + 3 = 4$ positions, and the entry is 0.
 
 *Part 3.* The matrix $G = [\, I \mid B \,]$ has rank 12 and $G G^{\mathsf T} = I + B B^{\mathsf T} = I + I = 0$. So the code is self-orthogonal with $k = 12 = 24/2$, and it is self-dual. Row 0 of $G$ has weight $1 + 11 = 12$, and the other rows have weight $1 + 7 = 8$. These are divisible by 4, so all weights are, by @prop:lcod-even-weights.
+:::
+
+::: lean prop:hgol-golay-self-dual
 :::
 
 ## No word of weight 4

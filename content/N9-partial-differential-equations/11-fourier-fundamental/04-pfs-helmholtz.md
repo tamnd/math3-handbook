@@ -33,6 +33,9 @@ on an open set of $\mathbb{R}^3$ is the **Helmholtz equation** with the wave num
 $$ r \Big( \frac{\partial u}{\partial r}(x) - ik \, u(x) \Big) \to 0 \qquad \text{as } r \to \infty , \text{ uniformly in the direction } \frac{x}{r} . $$ {#eq:pfs-sommerfeld}
 :::
 
+::: lean def:pfs-helmholtz
+:::
+
 The symbol $4\pi^2|\xi|^2 - k^2$ vanishes on a sphere. The opposite sign, $-\Delta u + a^2 u = \delta$ with $a > 0$, had no zero, and N8 found the one tempered solution $\frac{e^{-a|x|}}{4\pi|x|}$ (@prop:tdis-helmholtz). If we put $a = \mp ik$, we get two candidates:
 $$ E_k(x) = \frac{e^{ik|x|}}{4\pi|x|} , \qquad \overline{E_k}(x) = \frac{e^{-ik|x|}}{4\pi|x|} . $$ {#eq:pfs-outgoing}
 With the factor $e^{-ikt}$ the first is $\frac{e^{ik(|x| - t)}}{4\pi|x|}$. Its crests move away from $0$ with the speed $1$ (@fig:pfs-helmholtz). The second gives $e^{-ik(|x| + t)}$, whose crests move to the center. A loudspeaker sends waves out. For $E_k$ we have $\partial_r E_k - ikE_k = -\frac1r E_k$, of the size $\frac{1}{r^2}$. For $\overline{E_k}$ the same expression is about $-2ik\overline{E_k}$, of the size $\frac1r$. The condition @eq:pfs-sommerfeld keeps the first and rejects the second.

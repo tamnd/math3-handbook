@@ -12,6 +12,9 @@ $$ f^{\mathrm{h}} = x_0^d \, f\!\left( \frac{x_1}{x_0}, \dots, \frac{x_n}{x_0} \
 The **dehomogenization** of a form $F \in S$ is the polynomial $F(1, x_1, \dots, x_n)$.
 :::
 
+::: lean def:pvar-homogenization
+:::
+
 In practice each monomial of $f$ gets the power of $x_0$ that brings its degree up to $d$. For $f = x_2 - x_1^2$ we get $f^{\mathrm{h}} = x_0x_2 - x_1^2$. In the plane with the letters $x, y, z$ the extra variable is $z$, and the homogenization of $y^2 - x^3 + x$ is $y^2z - x^3 + xz^2$.
 
 ::: lemma lem:pvar-homogenization (Rules for homogenization) {lean="none: the rules for homogenization and dehomogenization need the degrees of the terms of products of multivariate polynomials, which Mathlib does not give as a short proof"}
@@ -33,6 +36,9 @@ Let $f$ and $g$ be nonzero polynomials in $k[x_1, \dots, x_n]$, and let $F \ne 0
 
 ::: definition def:pvar-closure (Projective closure)
 Let $X \subseteq \mathbb{A}^n$ be an affine variety. With $\mathbb{A}^n = U_0 \subseteq \mathbb{P}^n$, the **projective closure** $\overline{X}$ of $X$ is the closure of $X$ in $\mathbb{P}^n$. The points of $\overline{X}$ with $x_0 = 0$ are the *points at infinity* of $X$.
+:::
+
+::: lean def:pvar-closure
 :::
 
 ::: theorem thm:pvar-closure (Equations of the closure) {lean="none: Mathlib has no projective closure of an affine variety and no homogenization of an ideal, so the equations of the closure have no statement there"}

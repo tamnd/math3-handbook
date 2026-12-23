@@ -14,10 +14,16 @@ $$ Q^{[u,v]}(x, y) = \sum_{i \ge u, \, j \ge v} \binom{i}{u} \binom{j}{v} q_{ij}
 So $Q^{[u,v]}(a, b)$ is the coefficient of $x^u y^v$ in $Q(x + a, y + b)$.
 :::
 
+::: lean def:ldec-hasse
+:::
+
 In one variable, $g^{[u]} = \sum_i \binom{i}{u} g_i x^{i-u}$ satisfies $u! \, g^{[u]} = g^{(u)}$, the usual $u$-th derivative. If $u! = 0$ in $F$, then $g^{(u)}$ is always 0, but $g^{[u]}$ need not be. An example is $g = x^2$ over $\mathbb{F}_2$. The formal derivative (@def:sepn-formal-derivative) is $2x = 0$, and the second derivative is 0 too. But $g^{[2]} = 1$, and this shows that the root 0 has multiplicity 2 and not more.
 
 ::: definition def:ldec-multiplicity (Multiplicity at a point)
 Let $Q \in F[x, y]$ with $Q \ne 0$. The **multiplicity at a point** $(a, b) \in F^2$ of $Q$ is the least total degree $u + v$ of a monomial $x^u y^v$ in $Q(x + a, y + b)$.
+:::
+
+::: lean def:ldec-multiplicity
 :::
 
 A monomial is in a polynomial if its coefficient is not 0. The multiplicity is positive exactly when $Q(a, b) = 0$. For example, $xy$ has multiplicity 2 at $(0, 0)$, multiplicity 1 at $(1, 0)$ and multiplicity 0 at $(1, 1)$. In @fig:ldec-multiplicity we see the conditions for multiplicity 3.
@@ -44,6 +50,9 @@ $$ Q(x, y) = \sum_{u + v \ge r} c_{uv} (x - a)^u (y - b)^v . $$
 Put $y = f(x)$. Since $f(a) = b$, the factor theorem (@prop:pring-factor-theorem) gives $f(x) - b = (x - a) h(x)$ for some $h \in F[x]$. So the term for $(u, v)$ is $c_{uv} h^v (x - a)^{u + v}$, and $u + v \ge r$.
 :::
 
+::: lean prop:ldec-composition
+:::
+
 So if $Q(x, f(x)) \ne 0$, then $a$ is a root of multiplicity at least $r$ (@def:pgr-multiplicity). The next theorem is the form of @prop:ldec-divides for multiplicities.
 
 ::: theorem thm:ldec-multiplicity (Many zeros give a factor)
@@ -52,6 +61,9 @@ Let $k \ge 2$ and $r \ge 1$. Let $Q \in \mathbb{F}_q[x, y]$, $Q \ne 0$, have wei
 
 ::: proof
 Let $g(x) = Q(x, f(x))$. It has degree at most $D$, or it is 0. By @prop:ldec-composition, $(x - \alpha_i)^r$ divides $g$ for each of the $t$ indices. The points are distinct, so these $t$ powers have no common factor in pairs, and their product divides $g$. The product has degree $rt > D$. So $g = 0$, and $y - f$ divides $Q$ as in the proof of @prop:ldec-divides.
+:::
+
+::: lean thm:ldec-multiplicity
 :::
 
 What do we gain? With $r = 1$ we need about $\sqrt{2n(k - 1)}$ agreements. Multiplicity $r$ costs $nr(r + 1)/2$ conditions. So $D$ is about $\sqrt{nr(r + 1)(k - 1)}$, and $t > D/r$ agreements are enough. Their number is about $\sqrt{(1 + 1/r) \, n(k - 1)}$. For large $r$ this is near $\sqrt{n(k - 1)}$, and we save a factor $\sqrt{2}$.

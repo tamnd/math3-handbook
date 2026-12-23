@@ -1,7 +1,7 @@
 ---
 title: Grad, rot và div
 source: content/N2-multivariable-calculus/15-stokes-gauss/07-sg-identities.md
-source_hash: "69ebeb5e"
+source_hash: "0593d86d"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $\mathbf{F} = (P, Q, R)$ thuộc lớp $C^2$ trên một tập mở $U \subs
 Theo @eq:sg-curl,
 $$ \operatorname{div} \operatorname{curl} \mathbf{F} = (R_{yx} - Q_{zx}) + (P_{zy} - R_{xy}) + (Q_{xz} - P_{yz}) . $$
 Theo định lý Schwarz, sáu số hạng triệt tiêu nhau theo từng cặp.
+:::
+
+::: lean prop:div-curl-zero
 :::
 
 Hai đồng nhất thức này khớp với các định lý tích phân. Nếu $\mathbf{F} = \nabla f$, thì lưu số của $\mathbf{F}$ quanh mỗi đường cong đóng bằng 0 theo định lý gradient (@thm:gradient-theorem). Khi đó định lý Stokes nói rằng thông lượng của $\operatorname{curl} \mathbf{F}$ qua mỗi hình tròn nhỏ bằng 0, và vì vậy $\operatorname{curl} \mathbf{F} = \mathbf{0}$ theo @prop:sg-curl-circulation. Tương tự, @eq:sg-closed-curl nói rằng thông lượng của một rot ra khỏi mỗi mặt kín bằng 0, và khi đó @eq:sg-div-limit cho $\operatorname{div} \operatorname{curl} \mathbf{F} = 0$.

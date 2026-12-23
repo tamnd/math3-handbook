@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "be5b3b93"
+source_hash: "aab06d06"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Nếu $J$ là một iđêan thuần nhất của $S$ thì $\operatorname{rad}(J)
 Cho $f \in \operatorname{rad}(J)$ khác không, với $f^m \in J$, và cho $f_d$ là phần thuần nhất có bậc cao nhất của nó. Phần bậc $dm$ của $f^m$ là $f_d^m$, nên $f_d^m \in J$ và $f_d \in \operatorname{rad}(J)$. Khi đó $f - f_d$ nằm trong $\operatorname{rad}(J)$ và có ít phần khác không hơn. Lặp lại cho đến khi không còn gì.
 :::
 
+::: lean lem:pvar-radical
+:::
+
 ## Các tập không điểm
 
 ::: definition def:pvar-variety (Đa tạp xạ ảnh)
@@ -31,6 +34,9 @@ Với một tập $T$ các dạng trong $S$, cho
 $$ V(T) = \{ p \in \mathbb{P}^n : F(p) = 0 \text{ với mọi } F \in T \} . $$
 Với một iđêan thuần nhất $J$, cho $V(J)$ là tập không điểm của mọi dạng trong $J$. Một **đa tạp xạ ảnh** trong $\mathbb{P}^n$ là một tập có dạng $V(T)$. Một **siêu mặt xạ ảnh** là một tập $V(F)$ với một dạng $F$ có bậc ít nhất $1$, khác $0$. Với một tập $X \subseteq \mathbb{P}^n$ cho
 $$ I(X) = \{ f \in S : f(a) = 0 \text{ với mọi } a \ne 0 \text{ trong } k^{n + 1} \text{ với } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-variety
 :::
 
 Nếu $J$ là iđêan sinh bởi $T$ thì $V(T) = V(J)$, như trong A4. Theo định lý cơ sở (A4, @cor:noeth-polynomials) chỉ cần hữu hạn dạng là đủ. Với $n = 2$ và một dạng bậc $1$, $2$ hoặc $3$, siêu mặt $V(F)$ là một đường thẳng, một *đường conic* hoặc một *đường cong bậc ba*. Một siêu mặt $V(Q)$ bậc $2$ là một *mặt bậc hai*. Một đa tạp có thể khả quy, như trong @def:avar-irreducible, và ta viết “bất khả quy” khi ta cần điều đó.
@@ -48,6 +54,9 @@ Một iđêan thuần nhất có hai tập không điểm, một trong $\mathbb{
 ::: definition def:pvar-cone (Nón afin)
 Cho $X$ là một đa tạp xạ ảnh trong $\mathbb{P}^n$. Ta gọi là **nón afin trên một đa tạp xạ ảnh** $X$ tập
 $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ và } [a] \in X \} . $$
+:::
+
+::: lean def:pvar-cone
 :::
 
 ::: figure fig:pvar-cone {fig=g7-pvar-cone width=0.72}
@@ -70,6 +79,9 @@ Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi v�
 
 ::: definition def:pvar-topology (Tôpô Zariski trên không gian xạ ảnh)
 Các tập đóng của $\mathbb{P}^n$ là các đa tạp xạ ảnh. Một đa tạp xạ ảnh mang tôpô của một tập con của $\mathbb{P}^n$.
+:::
+
+::: lean def:pvar-topology
 :::
 
 Các tập này thỏa mãn các quy tắc cho các tập đóng. Ta có $V(1) = \emptyset$ và $V(0) = \mathbb{P}^n$. Một không điểm chung của các dạng trong $J_1$ và trong $J_2$ là một không điểm của $J_1 + J_2$, và điều này đúng với mọi họ iđêan. Và $V(J_1) \cup V(J_2) = V(J_1J_2)$, với chứng minh của A4, @prop:noeth-variety-operations. Một dãy giảm các tập đóng cho một dãy tăng các iđêan $I(X)$, và $X = V(I(X))$, vì $X = V(T)$ với $T \subseteq I(X)$. Vậy dãy đó dừng. Do đó $\mathbb{P}^n$ là một không gian Noether, và mỗi đa tạp xạ ảnh là hợp của hữu hạn thành phần bất khả quy (A7, @thm:prsp-components). Theo @exr:pvar-irreducible-cone, một $X$ khác rỗng là bất khả quy khi và chỉ khi $C(X)$ là bất khả quy, và khi và chỉ khi $I(X)$ là một iđêan nguyên tố.

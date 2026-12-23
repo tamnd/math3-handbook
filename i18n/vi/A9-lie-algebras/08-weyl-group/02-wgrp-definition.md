@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl"
 source: content/A9-lie-algebras/08-weyl-group/02-wgrp-definition.md
-source_hash: "f1bbda1f"
+source_hash: "faf83c10"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các phép phản xạ của một hệ nghiệm bất kỳ sinh ra một nhóm.
 
 ::: definition def:wgrp-weyl-group (Nhóm Weyl)
 Theo định nghĩa, **nhóm Weyl** $W = W(\Phi)$ của một hệ nghiệm $\Phi$ trong $E$ là nhóm các ánh xạ tuyến tính của $E$ được sinh bởi các phép phản xạ $s_\alpha$ với $\alpha \in \Phi$.
+:::
+
+::: lean def:wgrp-weyl-group
 :::
 
 Vì $s_\alpha^{-1} = s_\alpha$, các phần tử của $W$ là các tích $s_{\beta_1}s_{\beta_2}\cdots s_{\beta_k}$ với $\beta_1, \dots, \beta_k \in \Phi$. Tích rỗng là $e$. Với hệ nghiệm của một đại số Lie nửa đơn, $W$ được gọi là nhóm Weyl của đại số đó.
@@ -32,6 +35,9 @@ Cho $w \in W$.
 3. Với $v \in E$ ta có
 $$ ws_\alpha w^{-1}(v) = w\bigl(w^{-1}v - \langle w^{-1}v, \alpha\rangle\alpha\bigr) = v - \langle v, w\alpha\rangle w\alpha = s_{w\alpha}(v) , $$ {#eq:wgrp-conjugate}
 trong đó phần 1 cho $\langle w^{-1}v, \alpha\rangle = \langle v, w\alpha\rangle$.
+:::
+
+::: lean prop:wgrp-finite
 :::
 
 Phần 3 nói rằng $w$ mang gương của $\alpha$ đến gương của $w\alpha$. Ta dùng công thức này trong gần như mọi chứng minh dưới đây.

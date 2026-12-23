@@ -12,6 +12,9 @@ For $0 \le \theta \le 2\pi$, the arc of the unit circle $\mathbf{c}(t) = (\cos t
 By @thm:sin-cos-derivatives the velocity is $\mathbf{c}'(t) = (-\sin t, \cos t)$, and by @prop:sin-sq-add-cos-sq its norm is $\sqrt{\sin^2 t + \cos^2 t} = 1$. The curve is of class $C^1$, so @thm:arc-length-integral gives the length $\int_0^\theta 1 \, dt = \theta$. By @prop:elem-circle the map $t \mapsto \mathbf{c}(t)$ on $[0, 2\pi)$ meets each point of the unit circle exactly once. So for $\theta = 2\pi$ the curve runs once around the circle, and its length $2\pi$ is the circumference.
 :::
 
+::: lean prop:circle-arc-length
+:::
+
 So the curve $(\cos t, \sin t)$ already has unit speed: the parameter $t$ is the arc length from $(1, 0)$. The number $t$ of @prop:elem-circle is the angle in radians in the school sense, the length of the arc that it cuts from the unit circle, as in @fig:cur-circle-arc (a). The circle of radius $r$, $(r\cos t, r\sin t)$, has the speed $r$, so its arc for the angle $\theta$ has length $r\theta$ and its circumference is $2\pi r$. The ratio of the circumference to the diameter is $\pi$ for each circle.
 
 The angle of A1 between two vectors (@def:angle) is a length too. If $\mathbf{u}$ and $\mathbf{v}$ are unit vectors in the plane at the angle $\theta \in [0, \pi]$, a rotation takes $\mathbf{u}$ to $(1, 0)$ and $\mathbf{v}$ to $(\cos\theta, \pm\sin\theta)$. So the shorter arc of the unit circle from $\mathbf{u}$ to $\mathbf{v}$ has length $\theta$.

@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "8ce6ffcf"
+source_hash: "13848e82"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Mục này hỏi những trường nào là gradient. Mọi gradient đều vư�
 
 ::: definition def:conservative-field (Trường bảo toàn)
 Cho $U \subseteq \mathbb{R}^n$ mở và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ liên tục. Trường $\mathbf{F}$ là một **trường bảo toàn** nếu có một hàm $f \colon U \to \mathbb{R}$ thuộc lớp $C^1$ với $\nabla f = \mathbf{F}$ trên $U$. Một hàm $f$ như vậy là một **hàm thế** của $\mathbf{F}$, gọi tắt là một thế. Ta cũng nói $\mathbf{F}$ là một trường gradient.
+:::
+
+::: lean def:conservative-field
 :::
 
 Nếu $f$ là một hàm thế thì $f + c$ cũng vậy, với mỗi hằng số $c$. Trên một tập mở liên thông đường, không có hàm thế nào khác. Nếu $f$ và $g$ là các hàm thế, thì $\nabla(f - g) = \mathbf{0}$, và theo @thm:gradient-theorem, $f - g$ có cùng giá trị tại hai đầu của mỗi đường cong trơn từng khúc trong $U$. Bổ đề tiếp theo cho một đường cong như vậy giữa hai điểm bất kỳ.
@@ -77,6 +80,9 @@ $$ \frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i} \quad \
 Trong mặt phẳng, với $\mathbf{F} = (P, Q)$, điều kiện là $\partial P / \partial y = \partial Q / \partial x$.
 :::
 
+::: lean def:closed-field
+:::
+
 ::: proposition prop:li-conservative-closed (Trường bảo toàn là trường đóng)
 Một trường bảo toàn thuộc lớp $C^1$ là trường đóng.
 :::
@@ -99,6 +105,9 @@ Chiều ngược lại của @prop:li-conservative-closed đúng trên các tậ
 
 ::: definition def:star-shaped (Tập hình sao)
 Một tập $U \subseteq \mathbb{R}^n$ là **hình sao** đối với một điểm $\mathbf{c} \in U$ nếu đoạn thẳng từ $\mathbf{c}$ đến $\mathbf{x}$ nằm trong $U$ với mỗi $\mathbf{x} \in U$.
+:::
+
+::: lean def:star-shaped
 :::
 
 Một [[convex-set|tập lồi]] là hình sao đối với mỗi điểm của nó. Vậy các quả cầu, các hộp và $\mathbb{R}^n$ là hình sao. Mặt phẳng bỏ đi một nửa đường thẳng, chẳng hạn $\mathbb{R}^2 \setminus \{(x, 0) : x \le 0\}$, là hình sao đối với $(1, 0)$ nhưng không lồi. Một hình vành khăn không phải là hình sao (@fig:li-star-shaped).

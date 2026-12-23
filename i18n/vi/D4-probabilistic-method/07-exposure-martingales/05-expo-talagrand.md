@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Talagrand
 source: content/D4-probabilistic-method/07-exposure-martingales/05-expo-talagrand.md
-source_hash: "2c3adea6"
+source_hash: "4ff903b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $\Omega = \{1, \dots, 5\}^2$, $A = \{(1, 3), (3, 1), (5, 5)\}$ và $x = (3, 
 (a) Tích của hai không gian, mỗi không gian có 5 điểm, tập $A = \{(1, 3), (3, 1), (5, 5)\}$ và điểm $x = (3, 3)$. (b) Các vectơ $(1, 0)$, $(0, 1)$, $(1, 1)$ chỉ các tọa độ mà tại đó các điểm của $A$ khác $x$, bao lồi của chúng, và đoạn ngắn nhất từ 0 tới bao lồi đó, có độ dài $1/\sqrt{2} \approx 0.7071$. Khoảng cách Hamming từ $x$ tới $A$ bằng 1.
 :::
 
-Khoảng cách lồi lớn khi mọi cách đặt trọng số lên các tọa độ đều để $x$ ở xa $A$. Bổ đề sau chứng minh một chiều của điều này.
+Khoảng cách lồi lớn đúng khi có một cách đặt trọng số lên các tọa độ, tức một vectơ có độ dài 1, để $x$ ở xa $A$. Bổ đề sau chứng minh một chiều của điều này.
 
 ::: lemma lem:expo-weights (Trọng số cho cận dưới) {lean="none: Cauchy-Schwarz on the convex hull; the proof is long with the API of Mathlib"}
 Cho $A \subseteq \Omega$ khác rỗng, $x \in \Omega$, và cho $a \in \mathbb{R}^N$ thỏa $a_i \ge 0$ với mỗi $i$ và $|a| = 1$. Khi đó

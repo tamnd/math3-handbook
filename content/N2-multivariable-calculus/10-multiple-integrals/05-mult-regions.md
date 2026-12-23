@@ -16,6 +16,9 @@ $$ D = \{ (x, y) : c \le y \le d, \ p(y) \le x \le q(y) \} $$
 is a region of the second type.
 :::
 
+::: lean def:mult-region-types
+:::
+
 The boundary of a region of the first type consists of the two graphs and at most two vertical segments. These have content zero by @prop:content-zero-graph, so the region is Jordan measurable, and each continuous function on it is integrable by @prop:mult-continuous-region. The same holds for the second type, shown in @fig:mult-region-type-2.
 
 ::: figure fig:mult-region-type-2 {fig=n2-region-type-2 width=0.45}

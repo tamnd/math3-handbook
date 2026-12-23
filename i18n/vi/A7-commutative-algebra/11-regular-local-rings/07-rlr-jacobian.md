@@ -2,7 +2,7 @@
 title: "Tiêu chuẩn Jacobi"
 label: sec:rlr-jacobian
 source: content/A7-commutative-algebra/11-regular-local-rings/07-rlr-jacobian.md
-source_hash: "8c2c1b55"
+source_hash: "17d8a2e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ $$ f = f(a) + \sum_{j=1}^n \frac{\partial f}{\partial x_j}(a)\, y_j + (\text{cá
 Điều này đúng với các hằng số và với các $x_j$. Nếu nó đúng với $f$ và $g$, thì nó đúng với $f + g$, và đúng với $fg$ theo quy tắc tích. Vậy nó đúng với mọi đa thức. Phép đổi biến từ $x_j$ sang $y_j$ dời $a$ về gốc tọa độ, và phần tuyến tính của $f_i$ là hàng $i$ của $J(a)$. Bây giờ áp dụng @lem:rlr-linear.
 :::
 
+::: lean lem:rlr-rank
+:::
+
 Bổ đề cho phép iđêan bất kỳ, nhưng nó cần một điểm có tọa độ trong $k$. Nó mô tả một vế của phép so sánh. Vế kia là chiều của $A$.
 
 ## Tiêu chuẩn
@@ -38,6 +41,9 @@ và $X$ chính quy tại $a$ khi và chỉ khi $\operatorname{rank} J(a) = n - d
 
 ::: proof
 Gọi $A$ là vành địa phương của $X$ tại $a$. Iđêan $I(X)$ là nguyên tố (@prop:nlst-varieties), nên $k[X]$ là một miền afin. Theo @thm:nlst-dimension, mọi xích tối đại các iđêan nguyên tố trong $k[X]$ có độ dài $d$. Một xích kết thúc tại $\mathfrak{m}_a$ và không thể làm mịn thêm là một xích tối đại, vì nó bắt đầu từ $0$ và $\mathfrak{m}_a$ là một iđêan tối đại. Vậy $\dim A = d$. Theo @lem:rlr-rank, $\operatorname{edim} A = n - \operatorname{rank} J(a)$. Bây giờ $d \le \operatorname{edim} A$ là khẳng định thứ nhất, và dấu bằng là tính chính quy.
+:::
+
+::: lean thm:rlr-jacobian
 :::
 
 Đây là **tiêu chuẩn Jacobi**. Không thể bỏ giả thiết về các $f_i$: chúng phải sinh ra toàn bộ iđêan $I(X)$, và các đa thức chỉ có tập không điểm $X$ thì chưa đủ. Phương trình $x^2 = 0$ trong $k^1$ có tập không điểm $X = \{0\}$, với chiều $0$. Đạo hàm $2x$ của nó triệt tiêu tại $0$, nên hạng là $0$ chứ không phải $n - d = 1$. Nhưng $I(X) = (x)$, và đạo hàm của $x$ là $1$. Phương trình $x^2$ mô tả vành $k[x]/(x^2)$, và vành này không chính quy. Nếu các đa thức $f_i$ có tập không điểm $X$ và có hạng $n - d$ tại $a$, thì $X$ vẫn chính quy tại $a$. Thêm chúng vào các phần tử sinh của $I(X)$ không làm giảm hạng. Chỉ có điều ngược lại là sai.
@@ -89,6 +95,9 @@ Cho $X \subseteq k^n$ như trong @thm:rlr-jacobian. Các điểm mà tại đó 
 
 ::: proof
 Theo @thm:rlr-jacobian, $X$ kỳ dị tại $a$ đúng khi $\operatorname{rank} J(a) < n - d$. Một ma trận trên một trường có hạng ít nhất $r$ đúng khi có $r$ hàng và $r$ cột tạo thành một ma trận khả nghịch, vì hạng theo hàng và hạng theo cột bằng nhau (A1, @thm:row-rank-column-rank). Vậy điều kiện trên nói rằng mọi định thức con cấp $n - d$ triệt tiêu tại $a$. Với $X = k^n$, số $n - d$ là $0$. Định thức con rỗng bằng $1$, nên không có điểm kỳ dị nào.
+:::
+
+::: lean cor:rlr-singular-locus
 :::
 
 ::: example ex:rlr-umbrella (Một đường thẳng gồm các điểm kỳ dị)

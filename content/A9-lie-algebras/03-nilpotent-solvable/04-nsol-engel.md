@@ -8,6 +8,9 @@ A single nilpotent operator $x$ on $V \ne 0$ kills a nonzero vector. If $x^m = 0
 Let $V \ne 0$ be a vector space of finite dimension over a field $k$, and let $L$ be a subalgebra of $\mathfrak{gl}(V)$ whose elements are all nilpotent operators. Then there is a vector $v \ne 0$ in $V$ with $xv = 0$ for every $x \in L$.
 :::
 
+::: lean thm:nsol-engel-common
+:::
+
 The proof goes by induction on $\dim L$. Its main step finds an ideal of codimension $1$ in $L$, as a maximal subalgebra (@fig:nsol-engel-induction).
 
 ::: proof
@@ -56,6 +59,9 @@ Let $L$ be a Lie algebra of finite dimension over a field $k$. Then $L$ is nilpo
 
 ::: proof
 If $L^n = 0$, then $(\operatorname{ad} x)^n y \in L^n = 0$ for all $x$ and $y$, as in @sec:nsol-nilpotent. For the converse we use induction on $\dim L$. If $L = 0$ there is nothing to prove. Let $L \ne 0$ and let every $\operatorname{ad} x$ be nilpotent. The maps $\operatorname{ad} x$ form a subalgebra $\operatorname{ad} L$ of $\mathfrak{gl}(L)$, the image of the homomorphism $\operatorname{ad}$ of Chapter 1, and its elements are nilpotent. By @thm:nsol-engel-common with $V = L$, there is $z \ne 0$ in $L$ with $[x, z] = 0$ for all $x$. So $Z(L) \ne 0$, and $L/Z(L)$ has smaller dimension. For $x \in L$, the map $\operatorname{ad}(x + Z(L))$ on $L/Z(L)$ is induced by $\operatorname{ad} x$, so it is nilpotent. By induction $L/Z(L)$ is nilpotent, and by @prop:nsol-center, part 2, so is $L$.
+:::
+
+::: lean thm:nsol-engel
 :::
 
 ::: pitfall

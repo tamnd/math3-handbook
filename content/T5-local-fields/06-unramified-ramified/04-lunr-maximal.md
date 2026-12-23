@@ -20,7 +20,7 @@ Let $K$ be complete with a discrete valuation, and let all fields be finite exte
 
 So the unramified extensions in a given field have a largest one.
 
-::: corollary cor:lunr-inertia-field (The largest unramified part)
+::: corollary cor:lunr-inertia-field (The largest unramified part) {lean="none: Mathlib has the inertia group of a prime, but not the largest unramified subfield of an extension of complete fields"}
 Let $L/K$ be finite with a separable residue extension $\ell/k$. There is a field $L_0$ with $K \subseteq L_0 \subseteq L$ that is unramified over $K$ and contains each unramified extension of $K$ in $L$. Its residue field is $\ell$, and
 $$ [L_0 : K] = f(L/K) , \qquad [L : L_0] = e(L/K) = e(L/L_0) , \qquad f(L/L_0) = 1 . $$ {#eq:lunr-two-steps}
 :::
@@ -35,13 +35,13 @@ Let $E \subseteq L$ be unramified over $K$. Then $EL_0$ is unramified by the pro
 Let $L = \mathbb{Q}_2(\sqrt2, \sqrt{10})$. It contains $\sqrt5$, so $L_0 = \mathbb{Q}_2(\sqrt5)$, with $e = f = 2$. The fields $\mathbb{Q}_2(\sqrt2)$ and $\mathbb{Q}_2(\sqrt{10})$ have $e = 2$ and $f = 1$, and still their composite has $f = 2$. So part 3 of the proposition has no analogue for $f = 1$. There is also no largest subfield with $f = 1$, and $L$ is the composite of $L_0$ with each of the two.
 :::
 
-::: definition def:lunr-maximal (Maximal unramified extension)
+::: definition def:lunr-maximal (Maximal unramified extension) {lean="none: the definition uses the unramified extensions of a complete field inside an algebraic closure, which this library has not stated yet"}
 The **maximal unramified extension** $K^{ur}$ of $K$ is the union of all finite unramified extensions of $K$ in $\bar K$.
 :::
 
 By part 3 of the proposition any two elements of $K^{ur}$ lie in one finite unramified extension. So $K^{ur}$ is a field, and an extension of $K$ in $\bar K$ is unramified exactly if it lies in $K^{ur}$.
 
-::: theorem thm:lunr-maximal (Residue field and Galois group)
+::: theorem thm:lunr-maximal (Residue field and Galois group) {lean="none: the statement uses the maximal unramified extension, which this library has not stated yet"}
 Let $K$ be complete with a discrete valuation. Let $\bar k$ be the residue field of $\bar K$, and let $k_s$ be the set of the elements of $\bar k$ that are separable over $k$.
 
 1. $K^{ur}/K$ is Galois. The value group of $K^{ur}$ is the value group of $K$, and the residue field is $k_s$.

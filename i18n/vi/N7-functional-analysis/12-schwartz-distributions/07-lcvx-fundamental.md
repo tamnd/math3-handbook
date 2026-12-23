@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm cơ bản"
 source: content/N7-functional-analysis/12-schwartz-distributions/07-lcvx-fundamental.md
-source_hash: "28ba064c"
+source_hash: "69df3c45"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Cho $L = \sum_{|\alpha| \le k} a_\alpha \partial^\alpha$ là một toán tử vi
 
 ::: definition def:lcvx-fundamental (Nghiệm cơ bản)
 Một **nghiệm cơ bản của toán tử vi phân** $L$ với hệ số hằng trên $\mathbb{R}^n$ là một phân bố $E \in \mathcal{D}'(\mathbb{R}^n)$ với $L E = \delta$.
+:::
+
+::: lean def:lcvx-fundamental
 :::
 
 Theo @prop:lcvx-heaviside, $H$ là một nghiệm cơ bản của $d/dx$, và $\frac12 |x|$ là một nghiệm cơ bản của $d^2/dx^2$. Nếu $L h = 0$ thì $E + h$ là một nghiệm cơ bản khác, chẳng hạn $\frac12 |x| + a x + b$ với $d^2/dx^2$.

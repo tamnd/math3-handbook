@@ -1,7 +1,7 @@
 ---
 title: "Một đám mây trong gió"
 source: content/N9-partial-differential-equations/02-transport-characteristics/01-pfo-opening.md
-source_hash: "5a639be3"
+source_hash: "4dc60f68"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ $$ u_t + b \cdot \nabla u = 0 , \qquad x \in \mathbb{R}^n , \; t > 0 . $$ {#eq:p
 
 ::: definition def:pfo-transport (Phương trình vận chuyển)
 Cho $b$ là một trường vectơ trên $\mathbb{R}^n$. Phương trình $u_t + b(x) \cdot \nabla u = 0$ cho một hàm $u(x, t)$ là **phương trình vận chuyển** với vận tốc $b$.
+:::
+
+::: lean def:pfo-transport
 :::
 
 @sec:pcl-models rút ra @eq:pfo-constant từ một định luật cân bằng. Đây là điều phương trình nói. Vế trái của @eq:pfo-constant là [[directional-derivative|đạo hàm theo hướng]] của $u$ theo hướng $(b, 1)$ của $\mathbb{R}^{n+1}$ (@prop:directional-from-gradient). Vậy phương trình nói rằng $u$ không thay đổi dọc theo các đường thẳng có hướng này. Một người quan sát xuất phát tại $\xi$ và đi với vận tốc $b$ sẽ ở tại $\xi + bt$ vào thời điểm $t$, và luôn đọc được giá trị $u(\xi, 0)$.
@@ -24,6 +27,9 @@ $$ u(x, t) = g(x - bt) . $$ {#eq:pfo-shift}
 Cho $u$ là một nghiệm, và cố định $\xi \in \mathbb{R}^n$. Theo quy tắc dây chuyền
 $$ \frac{d}{dt} u(\xi + bt, t) = b \cdot \nabla u(\xi + bt, t) + u_t(\xi + bt, t) = 0 . $$
 Vậy $u(\xi + bt, t) = u(\xi, 0) = g(\xi)$ với mọi $t \ge 0$. Với $\xi = x - bt$, đây chính là @eq:pfo-shift. Ngược lại, cho $u(x, t) = g(x - bt)$. Khi đó $u$ thuộc lớp $C^1$, $u(x, 0) = g(x)$, $\nabla u = \nabla g(x - bt)$ và $u_t = -b \cdot \nabla g(x - bt)$, nên @eq:pfo-constant đúng.
+:::
+
+::: lean prop:pfo-constant
 :::
 
 Nghiệm của một phương trình vi phân thường cấp một có một hằng số tự do. Ở đây nghiệm có một hàm tự do $g$, tức là một hằng số cho mỗi đường thẳng.

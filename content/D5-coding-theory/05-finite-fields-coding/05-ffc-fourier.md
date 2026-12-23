@@ -11,6 +11,9 @@ Let $v = (v_0, \dots, v_{n-1}) \in F^n$. Its **Fourier transform over a finite f
 $$ V_j = \sum_{i=0}^{n-1} v_i \alpha^{ij} . $$
 :::
 
+::: lean def:ffc-fourier
+:::
+
 With $v(x) = v_0 + v_1 x + \dots + v_{n-1} x^{n-1}$ this says that $V_j = v(\alpha^j)$. Since $\alpha^n = 1$, we may read the index $j$ modulo $n$.
 
 ::: theorem thm:ffc-fourier-inverse (The inverse transform)
@@ -23,12 +26,18 @@ So the transform is a bijection from $F^n$ to $F^n$.
 The sum over $j$ is $\sum_k v_k \sum_j \alpha^{(k-i)j}$. For $k = i$ the inner sum is $n$. For $k \ne i$ let $\beta = \alpha^{k-i}$. Then $\beta \ne 1$ and $\beta^n = 1$, so the inner sum is $(\beta^n - 1)/(\beta - 1) = 0$. So the double sum is $n v_i$. The formula shows that the transform is one to one, and $F^n$ is finite.
 :::
 
+::: lean thm:ffc-fourier-inverse
+:::
+
 The [[discrete-fourier-transform|discrete Fourier transform]] of A2 has $e^{-2\pi i/N}$ in place of $\alpha$ and the factor $1/\sqrt{N}$ on both sides (@def:cip-dft). That choice makes the transform unitary. Over a finite field the whole factor goes into the inverse, and there is no rounding.
 
 ::: algorithm alg:ffc-fourier (Fourier transform over a finite field)
 1. input: $v \in F^n$ and $\alpha \in F$ of order $n$
 2. for $j = 0, \dots, n - 1$: $V_j \leftarrow v(\alpha^j)$, by Horner's rule
 3. return $V$
+:::
+
+::: lean alg:ffc-fourier
 :::
 
 This takes about $n^2$ products and $n^2$ sums in $F$.
@@ -45,6 +54,9 @@ Let $U$, $V$ and $W$ be the transforms of $u$, $v$ and $w = u * v$. Then $W_j = 
 Since $\alpha^n = 1$, the number $\alpha^{kj}$ depends only on $k$ modulo $n$. So $W_j$ is the sum of $u_i v_l \alpha^{(i + l)j}$ over all pairs $i, l$, which is $U_j V_j$.
 :::
 
+::: lean prop:ffc-convolution
+:::
+
 ## Words over the small field
 
 The words of a code over $\mathbb{F}_q$ have transforms over the larger field $F$.
@@ -55,6 +67,9 @@ Let $V$ be the transform of $v \in F^n$. All letters of $v$ lie in $\mathbb{F}_q
 
 ::: proof
 The map $a \mapsto a^q$ is additive, so $V_j^q = \sum_i v_i^q \alpha^{qij}$. This is the transform of the word $v' = (v_0^q, \dots, v_{n-1}^q)$ at the index $qj$. If all $v_i$ lie in $\mathbb{F}_q$, then $v' = v$ and $V_j^q = V_{qj}$. Conversely, let $V_j^q = V_{qj}$ for all $j$. Since $\gcd(q, n) = 1$, the index $qj$ runs through all residues. So $v'$ and $v$ have the same transform, and $v' = v$ by @thm:ffc-fourier-inverse. So $v_i^q = v_i$, and $v_i \in \mathbb{F}_q$.
+:::
+
+::: lean prop:ffc-conjugate-spectrum
 :::
 
 So for a word over $\mathbb{F}_q$ the value at one index determines the values on the whole cyclotomic coset. If $V_s = 0$, then $V$ is 0 on all of $K_s$.

@@ -1,7 +1,7 @@
 ---
 title: "Iđêan phân và sự phân tích"
 source: content/A7-commutative-algebra/10-valuations-dedekind/05-dede-fractional.md
-source_hash: "0c1dfcb3"
+source_hash: "e58afde0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,10 +12,16 @@ reviewed_by: ""
 Một **iđêan phân** của $A$ là một $A$-môđun con $I$ của $K$ sao cho $aI \subseteq A$ với một $a \in A$ khác không nào đó. Nó là iđêan phân chính khi $I = \alpha A$ với một $\alpha \in K$ nào đó.
 :::
 
+::: lean def:dede-fractional
+:::
+
 Một iđêan của $A$ là một iđêan phân, với $a = 1$. Một môđun con hữu hạn sinh của $K$ là một iđêan phân: hãy lấy một mẫu số chung. Nếu $A$ là vành Noether thì điều ngược lại cũng đúng, vì $I \cong aI$ là một iđêan của $A$. Tích $IJ$ là tập các tổng hữu hạn của các tích $\alpha\beta$ với $\alpha \in I$ và $\beta \in J$. Tích, tổng và giao của hai iđêan phân cũng là iđêan phân.
 
 ::: definition def:dede-invertible (Iđêan khả nghịch)
 Một iđêan phân $I$ là một **iđêan khả nghịch** khi có một iđêan phân $J$ với $IJ = A$.
+:::
+
+::: lean def:dede-invertible
 :::
 
 Với một iđêan phân khác không $I$, đặt
@@ -28,6 +34,9 @@ Cho $I$ là một iđêan phân khả nghịch của $A$. Khi đó $I$ là một
 
 ::: proof
 Vì $1 \in II^{-1}$, có các $\alpha_i \in I$ và $\beta_i \in I^{-1}$ với $\alpha_1\beta_1 + \dots + \alpha_n\beta_n = 1$. Với $\alpha \in I$, ta có $\alpha = \sum_i (\alpha\beta_i)\alpha_i$ với $\alpha\beta_i \in A$. Vậy các $\alpha_i$ sinh ra $I$. Các ánh xạ $I \to A^n$, $\alpha \mapsto (\alpha\beta_i)_i$, và $A^n \to I$, $(c_i)_i \mapsto \sum_i c_i\alpha_i$, có hợp thành là ánh xạ đồng nhất của $I$. Vậy $I$ là một hạng tử trực tiếp của $A^n$, và nó xạ ảnh (A6, @thm:proj-equivalent).
+:::
+
+::: lean lem:dede-invertible
 :::
 
 Ngược lại, một iđêan phân khác không $I$ mà xạ ảnh thì khả nghịch. Mọi đồng cấu $f \colon I \to A$ là phép nhân với một phần tử của $I^{-1}$, vì $f(\alpha)/\alpha$ như nhau với mọi $\alpha \in I$ khác không. Vậy một cơ sở đối ngẫu (A6, @exr:proj-dual-basis) cho $\alpha_i \in I$ và $\beta_i \in I^{-1}$ với $\sum_i \alpha_i\beta_i = 1$.
@@ -46,6 +55,9 @@ Cho $\alpha \in K$ nguyên trên $A$. Khi đó $I = A[\alpha]$ là một $A$-mô
 Cho $\mathfrak{p}$ là một iđêan nguyên tố khác không và $\mathfrak{m} \supseteq \mathfrak{p}$ là một iđêan tối đại. Khi đó $J = \mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{m}^{-1}\mathfrak{m} = A$ là một iđêan, và $\mathfrak{p} = \mathfrak{m}J$. Vì $\mathfrak{p}$ là nguyên tố, $\mathfrak{m} \subseteq \mathfrak{p}$ hoặc $J \subseteq \mathfrak{p}$. Trong trường hợp thứ hai, $\mathfrak{m}^{-1}\mathfrak{p} \subseteq \mathfrak{p}$, và nhân với $\mathfrak{p}^{-1}$, ta được $\mathfrak{m}^{-1} \subseteq A$. Khi đó $A = \mathfrak{m}\mathfrak{m}^{-1} \subseteq \mathfrak{m}$, điều này sai. Vậy $\mathfrak{p} = \mathfrak{m}$ là tối đại, và $\dim A \le 1$.
 :::
 
+::: lean thm:dede-invertible
+:::
+
 Vậy các iđêan phân khác không của một miền Dedekind tạo thành một nhóm abel dưới phép nhân. Trong nhóm này, chứa nghĩa là chia hết: với các iđêan khác không $I \subseteq J$, ta có $I = JC$ với iđêan $C = J^{-1}I \subseteq A$.
 
 ## Sự phân tích duy nhất các iđêan
@@ -56,6 +68,9 @@ Cho $A$ là một miền Dedekind.
 1. Mọi iđêan khác không của $A$ là một tích $\mathfrak{p}_1 \cdots \mathfrak{p}_r$ các iđêan nguyên tố khác không với $r \ge 0$, và các nhân tử là duy nhất sai khác thứ tự.
 2. Mọi iđêan phân khác không là $I = \prod_{\mathfrak{p}} \mathfrak{p}^{n_{\mathfrak{p}}}$ lấy trên các iđêan nguyên tố khác không, với các $n_{\mathfrak{p}} \in \mathbb{Z}$ duy nhất, trong đó chỉ hữu hạn số khác $0$. Ở đây $n_{\mathfrak{p}} = v_{\mathfrak{p}}(I)$, trong đó
 $$ v_{\mathfrak{p}}(I) = \min\{v_{\mathfrak{p}}(\alpha) : \alpha \in I, \ \alpha \ne 0\} . $$ {#eq:dede-ideal-valuation}
+:::
+
+::: lean thm:dede-factorization
 :::
 
 Tích rỗng là $A$. Với một trường, $A$ là iđêan phân khác không duy nhất, và định lý không nói gì thêm.
@@ -92,12 +107,18 @@ Cho $A$ là một miền Dedekind và $\mathfrak{p}_1, \dots, \mathfrak{p}_r$ l�
 2. Sau khi nhân $I$ với một phần tử khác không của $A$, ta có thể giả sử $I \subseteq A$. Thêm vào danh sách các iđêan nguyên tố chia hết $I$, và đặt $n_i = v_{\mathfrak{p}_i}(I)$. Nếu danh sách rỗng, thì $I = A$, và $\alpha = 1$ thỏa yêu cầu. Nếu không, chọn $a_i \in \mathfrak{p}_i^{n_i}$ với $a_i \notin \mathfrak{p}_i^{n_i + 1}$. Điều này làm được, vì hai lũy thừa đó khác nhau theo sự phân tích duy nhất. Theo phần 1, có $\alpha \in A$ với $\alpha \equiv a_i \pmod{\mathfrak{p}_i^{n_i + 1}}$ với mọi $i$. Khi đó $\alpha$ nằm trong $\mathfrak{p}_i^{n_i}$ và không nằm trong $\mathfrak{p}_i^{n_i + 1}$, nên $\alpha \ne 0$ và $v_{\mathfrak{p}_i}(\alpha) = n_i$. Tại mọi iđêan nguyên tố khác, $v_{\mathfrak{p}}(\alpha) \ge 0 = v_{\mathfrak{p}}(I)$. Vậy $\alpha A \subseteq I$.
 :::
 
+::: lean prop:dede-crt
+:::
+
 ::: proposition prop:dede-two-generators (Hai phần tử sinh)
 Cho $A$ là một miền Dedekind, $I$ là một iđêan phân khác không và $\alpha \in I$ khác không. Khi đó có $\beta \in I$ với $I = \alpha A + \beta A$.
 :::
 
 ::: proof
 Chỉ có hữu hạn iđêan nguyên tố $\mathfrak{p}$ với $v_{\mathfrak{p}}(\alpha) \ne v_{\mathfrak{p}}(I)$. Theo @prop:dede-crt, có $\beta \in I$ với $v_{\mathfrak{p}}(\beta) = v_{\mathfrak{p}}(I)$ tại mỗi iđêan đó. Theo @eq:dede-exponents, $v_{\mathfrak{p}}(\alpha A + \beta A) = \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta)) = v_{\mathfrak{p}}(I)$ tại mọi iđêan nguyên tố khác không $\mathfrak{p}$. Vậy hai iđêan bằng nhau.
+:::
+
+::: lean prop:dede-two-generators
 :::
 
 Phần tử sinh thứ nhất được chọn tự do. Trong @fig:dede-two-generators, nó là $3 \in Q$.

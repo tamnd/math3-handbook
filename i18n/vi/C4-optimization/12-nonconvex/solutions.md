@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C4-optimization/12-nonconvex/solutions.md
-source_hash: "a8b21254"
+source_hash: "7f4c1eaa"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Gradient là $(2x, 3y^2)$ và ma trận Hesse là $\operatorname{diag}(2, 6y)$. 
 :::
 
 ::: answer chk:ncvx-hard
-Ma trận thứ nhất cho $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ với mọi $x$, nên nó nửa xác định dương và đồng dương. Ma trận thứ hai cho $x_1^2 - 6x_1x_2 + x_2^2$, bằng $-4$ tại $x = (1, 1)$, nên nó không đồng dương. Với thuật toán Piyavskii, $f(0) = f(1) = \frac12$, và răng cưa sau hai lần tính giá trị là $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. Theo @eq:ncvx-sawtooth-min điểm thấp nhất của nó là $x = \frac12$, với $\ell_2 = \frac12 - 1 = -\frac12$. Điểm thứ ba là $\frac12$, tại đó $f = 0$. Bây giờ cả hai khoảng có giá trị nhỏ nhất $0 - \frac12 = -\frac14$ theo @eq:ncvx-sawtooth-min, và hiệu $0 - (-\frac14)$ lớn hơn $\varepsilon$ với mọi $\varepsilon$ nhỏ. Phương pháp tiếp tục chạy, dù nó đã tìm được điểm cực tiểu: với $L = 2$, gấp đôi độ dốc của $f$, các hình nón nằm hẳn dưới đồ thị.
+Ma trận thứ nhất cho $x^{\mathsf T} D x = (x_1 - x_2)^2 \ge 0$ với mọi $x$, nên nó nửa xác định dương và đồng dương. Ma trận thứ hai cho $x_1^2 - 6x_1x_2 + x_2^2$, bằng $-4$ tại $x = (1, 1)$, nên nó không đồng dương. Với thuật toán Piyavskii, $f(0) = f(1) = \frac12$, và răng cưa sau hai lần tính giá trị là $\ell_2(x) = \max(\frac12 - 2x, \frac12 - 2(1 - x))$. Theo @eq:ncvx-sawtooth-min điểm thấp nhất của nó là $x = \frac12$, với $\ell_2 = \frac12 - 1 = -\frac12$. Điểm thứ ba là $\frac12$, tại đó $f = 0$. Bây giờ cả hai khoảng có giá trị nhỏ nhất $\frac14 - \frac12 = -\frac14$ theo @eq:ncvx-sawtooth-min, và hiệu $0 - (-\frac14)$ lớn hơn $\varepsilon$ với mọi $\varepsilon$ nhỏ. Phương pháp tiếp tục chạy, dù nó đã tìm được điểm cực tiểu: với $L = 2$, gấp đôi độ dốc của $f$, các hình nón nằm hẳn dưới đồ thị.
 :::
 
 ::: answer chk:ncvx-benign

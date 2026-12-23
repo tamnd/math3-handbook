@@ -1,7 +1,7 @@
 ---
 title: "Cấp và số Coxeter"
 source: content/A9-lie-algebras/08-weyl-group/08-wgrp-orders.md
-source_hash: "37a798e1"
+source_hash: "2bb00a24"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,6 +68,9 @@ Bây giờ @alg:wgrp-order cho các cấp. Với $E_8$ các kích thước của
 
 ::: definition def:wgrp-coxeter-number (Số Coxeter)
 Cho $\Phi$ là một hệ nghiệm bất khả quy với cơ sở nghiệm $\alpha_1, \dots, \alpha_\ell$. Theo định nghĩa, **số Coxeter của hệ nghiệm** $\Phi$ là cấp $h_W$ của phần tử $c = s_1s_2\cdots s_\ell$ của $W$.
+:::
+
+::: lean def:wgrp-coxeter-number
 :::
 
 Trong $A_2$ phần tử $c = s_1s_2$ là một phép quay góc $120^\circ$, nên $h_W = 3$ (@fig:wgrp-coxeter-element-a2).

@@ -1,7 +1,7 @@
 ---
 title: "Không gian Schwartz"
 source: content/N8-fourier-analysis/05-fourier-transform/05-ftr-schwartz.md
-source_hash: "dce455d7"
+source_hash: "21c96387"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Theo @eq:ftr-decay, đạo hàm của $f$ cho sự giảm của $\hat f$, và s�
 Ta gọi **không gian Schwartz** $\mathcal{S}(\mathbb{R}^n)$ là tập các hàm $f : \mathbb{R}^n \to \mathbb{C}$ có đạo hàm mọi cấp sao cho
 $$ \lVert f \rVert_{\alpha, \beta} = \sup_{x \in \mathbb{R}^n} \big| x^\alpha \, \partial^\beta f(x) \big| < \infty $$ {#eq:ftr-seminorm}
 với mọi đa chỉ số $\alpha$ và $\beta$. Các phần tử của nó là **các hàm giảm nhanh**. Một dãy $f_k$ hội tụ tới $f$ trong $\mathcal{S}(\mathbb{R}^n)$ khi $\lVert f_k - f \rVert_{\alpha, \beta} \to 0$ với mọi $\alpha$ và $\beta$.
+:::
+
+::: lean def:ftr-schwartz
 :::
 
 Các đại lượng $\lVert \cdot \rVert_{\alpha, \beta}$ là các nửa chuẩn Schwartz. Mỗi đại lượng là một nửa chuẩn, và cùng nhau chúng tách các hàm. N7 Chương 12 nghiên cứu tổng quát các không gian có một họ nửa chuẩn như vậy (@def:lcvx-locally-convex). Ở đây ta chỉ cần sự hội tụ của dãy mà chúng xác định. Một ánh xạ tuyến tính $T$ từ $\mathcal{S}(\mathbb{R}^n)$ vào chính nó là liên tục khi mỗi $\lVert Tf \rVert_{\alpha, \beta}$ không vượt quá một hằng số nhân với một tổng hữu hạn các nửa chuẩn của $f$. Khi đó $f_k \to f$ kéo theo $T f_k \to T f$.
@@ -42,6 +45,9 @@ $$ \lVert \hat f \rVert_{\alpha, \beta} \le (2\pi)^{|\beta| - |\alpha|} \, \lVer
 với $C = (2\pi)^{|\beta| - |\alpha|} \int (1 + |x|^2)^{-n} \, dx$. Quy tắc Leibniz viết $\partial^\alpha (x^\beta f)$ thành một tổng hữu hạn các số hạng $c \, x^{\beta'} \partial^{\alpha'} f$. Khai triển $(1 + |x|^2)^n$, vế phải không vượt quá một tổng hữu hạn các nửa chuẩn của $f$. Vậy mọi nửa chuẩn của $\hat f$ đều hữu hạn, và ánh xạ là liên tục.
 :::
 
+::: lean thm:ftr-schwartz-invariant
+:::
+
 @fig:ftr-schwartz vẽ ba hàm giảm nhanh cùng các biến đổi của chúng. Hàm Gauss là biến đổi của chính nó. Biến đổi của $x e^{-\pi x^2}$ là hàm lẻ và thuần ảo, theo các phần 3 và 4 của @prop:ftr-rules, và @exr:ftr-derivative-gaussian tính nó. Hàm làm trơn có giá compact, nhưng biến đổi của nó thì không. Một hàm khác không và biến đổi của nó không thể cùng có giá compact, vì biến đổi của một hàm có giá compact mở rộng được thành một hàm nguyên của $\xi$. Chương 11 chứng minh điều này thành định lý Paley-Wiener.
 
 ::: figure fig:ftr-schwartz {fig=n8-ftr-schwartz width=0.95}
@@ -56,6 +62,9 @@ Cho $1 \le p < \infty$. Khi đó $C_c^\infty(\mathbb{R}^n)$, và do đó $\mathc
 
 ::: proof
 Cho $f \in L^p(\mathbb{R}^n)$ và $\varepsilon > 0$. Theo @thm:lsp-dense, có một hàm liên tục $g$ có giá compact và $\lVert f - g \rVert_p < \varepsilon$. Cho $\varphi$ là một hàm làm trơn. Theo @prop:lsp-mollify, $\lVert g * \varphi_r - g \rVert_p < \varepsilon$ với $r > 0$ nhỏ. Hàm $g * \varphi_r$ có giá compact. Nó có đạo hàm mọi cấp, vì $\partial^\beta (g * \varphi_r) = g * \partial^\beta \varphi_r$ theo @thm:mct-parameter-derivative. Vậy $g * \varphi_r \in C_c^\infty(\mathbb{R}^n)$, ở khoảng cách nhỏ hơn $2\varepsilon$ tới $f$. Cuối cùng, $\mathcal{S}(\mathbb{R}^n) \subset L^p(\mathbb{R}^n)$: mỗi $f \in \mathcal{S}(\mathbb{R}^n)$ bị chặn và khả tích, và $|f|^p \le \lVert f \rVert_\infty^{p-1} |f|$.
+:::
+
+::: lean prop:ftr-schwartz-dense
 :::
 
 Mathlib có $\mathcal{S}(\mathbb{R}^n)$ dưới tên `SchwartzMap`, với các nửa chuẩn của @eq:ftr-seminorm, và có phép biến đổi như một ánh xạ tuyến tính liên tục của nó. Phần ghi chú của chương nêu các tên này.

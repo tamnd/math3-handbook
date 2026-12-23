@@ -14,6 +14,9 @@ This is the **Hamming bound**, or sphere packing bound.
 Let $C$ be a code with $M = A_q(n, d)$ words and all distances at least $d$. Suppose that a word $y$ lies in the balls of radius $t$ around two different codewords $c$ and $c'$. Then $d(c, c') \le d(c, y) + d(y, c') \le 2t \le d - 1$ by the triangle inequality, which is impossible. So the $M$ balls are disjoint, as in @fig:cbd-hamming. Each has $V_q(n, t)$ words, and together they have at most $q^n$ words.
 :::
 
+::: lean thm:cbd-hamming
+:::
+
 ::: figure fig:cbd-hamming {fig=d5-cbd-hamming width=0.7}
 The 64 binary words of length 6, with the first three bits as the row and the last three bits as the column. The 8 codewords have thick frames, and each ball of radius 1 has 7 cells with the same number. The balls cover 56 words.
 :::

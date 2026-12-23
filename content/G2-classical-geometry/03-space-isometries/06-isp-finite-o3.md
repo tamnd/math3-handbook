@@ -16,7 +16,7 @@ The determinant is a homomorphism $G \to \{1, -1\}$ with kernel $H$. Its image h
 
 The point reflection $-I$ commutes with each matrix and has determinant $-1$. It decides the structure of $G$.
 
-::: theorem thm:isp-finite-o3 (Finite subgroups of O(3))
+::: theorem thm:isp-finite-o3 (Finite subgroups of O(3)) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be a finite subgroup of $O(3)$ and $H = G \cap SO(3)$. Then exactly one of these holds.
 
 1. $G = H$, a finite subgroup of $SO(3)$.

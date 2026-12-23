@@ -10,7 +10,7 @@ On the cusp $y^2 = x^3$ over a field $k$ the quotient $t = y/x$ is a rational fu
 A scheme $X$ is a **normal scheme** if the local ring $\mathcal{O}_{X,x}$ is an integrally closed domain for each $x \in X$.
 :::
 
-::: proposition prop:mph-normal-affine (Normal schemes on affine pieces)
+::: proposition prop:mph-normal-affine (Normal schemes on affine pieces) {lean="none: the proof is long and is left to a later pass"}
 1. The scheme $\operatorname{Spec} A$ of a domain $A$ is normal exactly when $A$ is integrally closed.
 2. An integral scheme $X$ is normal exactly when $\mathcal{O}_X(U)$ is integrally closed for all members $U$ of one cover by nonempty affine open sets. Then $\mathcal{O}_X(U)$ is integrally closed for each nonempty open set $U$.
 :::
@@ -27,7 +27,7 @@ We want to add the missing functions. Over an affine open set we take the integr
 
 We begin with the second question. @thm:intx-finite-closure on finite integral closures asks for a separable extension, and over a field that is not perfect this can fail. For polynomial rings there is a way around it.
 
-::: lemma lem:mph-finite-closure (Finite closure of a polynomial ring)
+::: lemma lem:mph-finite-closure (Finite closure of a polynomial ring) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be a field, $P = k[y_1, \dots, y_d]$ a polynomial ring with the field of fractions $F$, and $L$ a finite extension of $F$. The integral closure of $P$ in $L$ is a finite $P$-module.
 :::
 
@@ -43,7 +43,7 @@ and let $E$ be its field of fractions. The elements $y_i^{1/q}$ are algebraicall
 *Conclusion.* The ring $P'$ is Noetherian and integrally closed. By @thm:intx-finite-closure the integral closure $C'$ of $P'$ in $L'$ is a finite $P'$-module, so it is a finite $P$-module. The integral closure of $P$ in $L$ is a $P$-submodule of $C'$. The ring $P$ is Noetherian, so the submodule is finitely generated.
 :::
 
-::: theorem thm:mph-normalization (Normalization)
+::: theorem thm:mph-normalization (Normalization) {lean="none: the proof is long and is left to a later pass"}
 Let $X$ be an integral scheme with the function field $K$, and let $L$ be an algebraic extension field of $K$.
 
 1. There is an integral scheme $X'$ with the function field $L$ and an integral morphism $\nu : X' \to X$ with the following property. For each nonempty affine open set $U$ of $X$ the scheme $\nu^{-1}(U)$ is the spectrum of the integral closure of $\mathcal{O}_X(U)$ in $L$. The scheme $X'$ is normal, and $\nu$ is surjective.

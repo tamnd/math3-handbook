@@ -16,10 +16,16 @@ The receiver knows the left side and wants the $X_l$ and $Y_l$. The equations ar
 The **error locator polynomial** of $e$ is $\Lambda(x) = \prod_{l=1}^{w} (1 - X_l x) = 1 + \Lambda_1 x + \dots + \Lambda_w x^w$.
 :::
 
+::: lean def:bwd-error-locator
+:::
+
 Its zeros are the inverses $X_l^{-1}$, each of them simple. For $w = 0$ we have $\Lambda = 1$.
 
 ::: definition def:bwd-error-evaluator (Error evaluator polynomial)
 The **error evaluator polynomial** of $e$ is $\Omega(x) = \sum_{l=1}^{w} Y_l X_l \prod_{m \ne l} (1 - X_m x)$.
+:::
+
+::: lean def:bwd-error-evaluator
 :::
 
 It has degree less than $w$, and $\Omega = 0$ for $w = 0$. The syndromes are the coefficients of $S(x) = S_1 + S_2 x + \dots + S_{2t} x^{2t - 1}$.
@@ -27,6 +33,9 @@ It has degree less than $w$, and $\Omega = 0$ for $w = 0$. The syndromes are the
 ::: definition def:bwd-key-equation (Key equation)
 The **key equation** for $S$ asks for polynomials $A \ne 0$ and $B$ over $\mathbb{F}_q$ with
 $$ A(x) S(x) \equiv B(x) \pmod{x^{2t}} , \qquad \deg A \le t , \quad \deg B < t . $$ {#eq:bwd-key}
+:::
+
+::: lean def:bwd-key-equation
 :::
 
 ::: theorem thm:bwd-key-equation (The key equation holds) {lean="none: needs the syndromes as power series and the coprimality of the locator and the evaluator; the proof is long"}

@@ -16,6 +16,9 @@ By @prop:kill-perp-ideal, $I^{\perp}$ is an ideal, and so is $J = I \cap I^{\per
 Let $U$ be an ideal of $I$. Then $[L, U] \subseteq [I, U] + [I^{\perp}, U] \subseteq U$, since $[I^{\perp}, U] \subseteq [I^{\perp}, I] = 0$. So $U$ is an ideal of $L$. In particular an abelian ideal of $I$ is an abelian ideal of $L$, and so it is $0$. By @prop:nsol-no-abelian, $I$ is $0$ or semisimple. The same holds for $I^{\perp}$, since $(I^{\perp})^{\perp} = I$ (@exr:form-perp-dim).
 :::
 
+::: lean lem:kill-split
+:::
+
 ::: theorem thm:kill-simple-ideals (The simple ideals of a semisimple algebra)
 Let $L$ be a semisimple Lie algebra over $k \subseteq \mathbb{C}$. Then there are ideals $L_1, \dots, L_m$ of $L$, each of them a simple Lie algebra, with
 $$ L = L_1 \oplus \dots \oplus L_m . $$
@@ -28,6 +31,9 @@ Every simple ideal of $L$ is one of the $L_i$. For $i \neq j$, $[L_i, L_j] = 0$ 
 *Uniqueness.* Let $S$ be a simple ideal of $L$. Then $[S, L]$ is an ideal of $L$ inside $S$, and it contains $[S, S] \neq 0$. So $[S, L] = S$. Now $[S, L] = [S, L_1] + \dots + [S, L_m]$, so $[S, L_i] \neq 0$ for some $i$. The ideal $S \cap L_i$ contains $[S, L_i]$, so it is not $0$. It is an ideal in $S$ and in $L_i$, and both are simple. So $S = S \cap L_i = L_i$.
 
 *The last claim.* For $i \neq j$, $[L_i, L_j] \subseteq L_i \cap L_j = 0$. So for $x \in L_i$ and $y \in L_j$ the map $\operatorname{ad} y$ sends $L$ into $L_j$, and $\operatorname{ad} x$ sends $L_j$ to $0$. Thus $\operatorname{ad} x \operatorname{ad} y = 0$, and $\kappa(x, y) = 0$.
+:::
+
+::: lean thm:kill-simple-ideals
 :::
 
 Conversely, let $L = L_1 \oplus \dots \oplus L_m$ with $m \ge 1$ and simple ideals $L_i$. As in the last part of the proof, $\kappa(L_i, L_j) = 0$ for $i \neq j$. On $L_i$, $\kappa$ is the Killing form of $L_i$, which is nondegenerate. So $\kappa$ is nondegenerate, and $L$ is semisimple.

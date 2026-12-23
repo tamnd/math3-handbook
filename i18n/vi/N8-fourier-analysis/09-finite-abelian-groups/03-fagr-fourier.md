@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên G"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/03-fagr-fourier.md
-source_hash: "cdb78694"
+source_hash: "cadeb43f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Tích $\chi\psi$ của hai đặc trưng của $G$ là một đặc trưng, và 
 
 ::: definition def:fagr-dual-group (Nhóm đối ngẫu)
 Ta gọi là **nhóm đối ngẫu của nhóm abel hữu hạn** $G$, hay nhóm đối ngẫu của nó, tập $\hat G$ các đặc trưng của $G$, với phép nhân $(\chi\psi)(x) = \chi(x)\psi(x)$.
+:::
+
+::: lean def:fagr-dual-group
 :::
 
 Theo @prop:fagr-cyclic-characters, $k \mapsto \chi_k$ là một đồng cấu song ánh từ $\mathbb{Z}/N\mathbb{Z}$ tới [[finite-dual-group|nhóm đối ngẫu]] của nó. Các đồng cấu song ánh được gọi là đẳng cấu, và $G \cong H$ có nghĩa là có một đẳng cấu từ $G$ tới $H$. Vậy đối ngẫu của $\mathbb{Z}/N\mathbb{Z}$ là một bản sao của $\mathbb{Z}/N\mathbb{Z}$. Với một nhóm $G$ tổng quát, trước hết ta đếm các đặc trưng. Chứng minh xây dựng chúng, mỗi lần thêm một phần tử.
@@ -30,6 +33,9 @@ Nếu $K \ne G$, lặp lại bước này với $K$ thay cho $H$. Các nhóm con
 Bây giờ cho $x \ne 0$ có cấp $m \ge 2$, và cho $H = \{0, x, \dots, (m - 1)x\}$. Hàm $\psi(jx) = e^{2\pi i j/m}$ là một đặc trưng của $H$ với $\psi(x) \ne 1$, và nó mở rộng được lên $G$.
 :::
 
+::: lean thm:fagr-dual-size
+:::
+
 Các hàm $G \to \mathbb{C}$ tạo thành một không gian vectơ có số chiều $|G|$. Theo @thm:fagr-orthogonality các đặc trưng là trực chuẩn trong đó, và theo @eq:fagr-dual-size số của chúng bằng số chiều. Vậy các đặc trưng tạo thành một cơ sở trực chuẩn của các hàm trên $G$.
 
 ## Biến đổi và nghịch đảo của nó
@@ -37,6 +43,9 @@ Các hàm $G \to \mathbb{C}$ tạo thành một không gian vectơ có số chi�
 ::: definition def:fagr-fourier (Biến đổi Fourier trên $G$)
 Phép **biến đổi Fourier trên nhóm abel hữu hạn** được định nghĩa như sau. Trên $G$, nó đưa một hàm $f : G \to \mathbb{C}$ tới hàm $\hat f : \hat G \to \mathbb{C}$ với
 $$ \hat f(\chi) = \langle \chi, f \rangle = \frac{1}{|G|} \sum_{x \in G} f(x) \, \overline{\chi(x)} . $$ {#eq:fagr-transform}
+:::
+
+::: lean def:fagr-fourier
 :::
 
 Trên $G = \mathbb{Z}/N\mathbb{Z}$, ta viết $\hat f(k)$ thay cho $\hat f(\chi_k)$. Khi đó $\hat f(k) = \frac1N \sum_j f(j) e^{-2\pi i jk/N}$. Theo biến đổi của A2 trong @eq:fagr-unitary, áp dụng cho vectơ các giá trị, $\hat f(k) = \frac{1}{\sqrt N} X_k$. Theo các tổng không có thừa số $A_k$ của các thuật toán, $\hat f(k) = \frac1N A_k$.
@@ -50,6 +59,9 @@ $$ f(x) = \sum_{\chi \in \hat G} \hat f(\chi) \, \chi(x) . $$ {#eq:fagr-inversio
 Các đặc trưng tạo thành một cơ sở, nên $f = \sum_\psi c_\psi \psi$ với các số $c_\psi$. Lấy tích trong với $\chi$: theo tính trực giao, $\hat f(\chi) = \langle \chi, f \rangle = \sum_\psi c_\psi \langle \chi, \psi \rangle = c_\chi$.
 :::
 
+::: lean thm:fagr-inversion
+:::
+
 ::: theorem thm:fagr-plancherel (Đẳng thức Plancherel)
 Với mọi hàm $f, g$ trên $G$
 $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G} \overline{\hat f(\chi)} \, \hat g(\chi) , \qquad \frac{1}{|G|} \sum_{x \in G} |f(x)|^2 = \sum_{\chi \in \hat G} |\hat f(\chi)|^2 . $$ {#eq:fagr-plancherel}
@@ -57,6 +69,9 @@ $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G}
 
 ::: proof
 Khai triển $f$ và $g$ bằng @eq:fagr-inversion. Vế trái là $\langle f, g \rangle = \sum_{\chi, \psi} \overline{\hat f(\chi)} \hat g(\psi) \langle \chi, \psi \rangle$, và theo tính trực giao chỉ còn các số hạng có $\psi = \chi$. Công thức thứ hai là trường hợp $g = f$.
+:::
+
+::: lean thm:fagr-plancherel
 :::
 
 ::: example ex:fagr-four (Bốn điểm)
@@ -71,6 +86,9 @@ $$ \frac{1}{|G|} \sum_{\chi \in \hat G} \overline{\chi(a)} \, \chi(x) = \begin{c
 ::: definition def:fagr-convolution (Tích chập trên $G$)
 Tích chập của hai hàm $f, g$ trên $G$ là
 $$ (f * g)(x) = \frac{1}{|G|} \sum_{y \in G} f(x - y) \, g(y) . $$ {#eq:fagr-convolution}
+:::
+
+::: lean def:fagr-convolution
 :::
 
 Như trên đường tròn (@thm:fser-convolution), nó là một trung bình của các bản tịnh tiến của $f$ với các trọng số $g(y)$.
@@ -89,6 +107,9 @@ Cho $f, g$ là các hàm trên $G$, cho $a \in G$, và cho $\chi \in \hat G$.
 3. Theo công thức nghịch đảo, $fg = \sum_\psi \hat f(\psi) \, \psi g$. Biến đổi của $\psi g$ tại $\chi$ là $\langle \chi, \psi g \rangle = \langle \chi \overline{\psi}, g \rangle = \hat g(\chi \overline{\psi})$.
 :::
 
+::: lean prop:fagr-convolution
+:::
+
 ## Đối ngẫu của đối ngẫu
 
 Một phần tử $x \in G$ cho một hàm trên $\hat G$, phép lấy giá trị $e_x(\chi) = \chi(x)$. Nó có môđun $1$, và $e_x(\chi\psi) = \chi(x)\psi(x) = e_x(\chi) e_x(\psi)$. Vậy $e_x$ là một đặc trưng của $\hat G$.
@@ -99,6 +120,9 @@ Một phần tử $x \in G$ cho một hàm trên $\hat G$, phép lấy giá tr�
 
 ::: proof
 Nó là một đồng cấu, vì $e_{x + y}(\chi) = \chi(x + y) = \chi(x)\chi(y) = e_x(\chi) e_y(\chi)$. Nếu $e_x = e_y$, thì $\chi(x - y) = 1$ với mỗi $\chi$, và phần cuối của @thm:fagr-dual-size cho $x = y$. Vậy ánh xạ là đơn ánh. Theo @eq:fagr-dual-size, dùng cho $G$ và cho $\hat G$, cả hai nhóm có $|G|$ phần tử, nên ánh xạ là song ánh.
+:::
+
+::: lean thm:fagr-double-dual
 :::
 
 Nếu ta biến đổi hai lần và đọc kết quả trên $G$, ta được

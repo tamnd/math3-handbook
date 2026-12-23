@@ -8,7 +8,7 @@ A morphism of affine schemes of finite type over a field $k$ is a projection. Le
 
 Elimination finds the closure of the image, and it leaves open which points of the closure are hit. The leading coefficients of the [[groebner-basis|Gröbner basis]] tell more. For a polynomial $g \in k[x, y]$ that contains some $x_i$, let $c_g \in k[y]$ be the coefficient of the largest monomial in $x$.
 
-::: proposition prop:mph-image-step (Leading coefficients and the image)
+::: proposition prop:mph-image-step (Leading coefficients and the image) {lean="none: the proof is long and is left to a later pass"}
 Let $I \ne (1)$ be an ideal of $k[x, y]$, and let $G$ be its reduced Gröbner basis in the lexicographic order with $x_1 > \dots > x_n > y_1 > \dots > y_m$. Let $G' = G \cap k[y]$, let $J = (G') \subseteq k[y]$, and let $h$ be the product of the $c_g$ for $g \in G \setminus G'$. Then
 $$ V(J) \cap D(h) \subseteq \pi(V(I)) \subseteq V(J) . $$ {#eq:mph-image-step}
 No $c_g$ lies in $I$.
@@ -80,7 +80,7 @@ This is @eq:mph-count, solved for $N_i$. For the line over $\mathbb{F}_2$ the pr
 
 The hyperbola over the line is quasi-finite and not finite. But it is an open piece of a finite morphism, the identity of the line. Is every quasi-finite morphism of this kind? The answer is a general form of a theorem of Zariski. It needs that $f$ is *separated*. Chapter 6 defines this word. It excludes schemes such as the line with two origins.
 
-::: theorem thm:mph-zariski (Zariski's main theorem)
+::: theorem thm:mph-zariski (Zariski's main theorem) {lean="none: Mathlib has Zariski's main theorem in a local form, but not the factorization into an open immersion and a finite morphism"}
 Let $Y$ be a Noetherian scheme and $f : X \to Y$ a separated quasi-finite morphism. Then there are an open immersion $j : X \to \overline{X}$ and a finite morphism $g : \overline{X} \to Y$ with $f = g \circ j$.
 :::
 

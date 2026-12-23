@@ -1,7 +1,7 @@
 ---
 title: "Độ đo bất kỳ"
 source: content/N13-harmonic-analysis/01-maximal-function/05-hmx-besicovitch.md
-source_hash: "7c4f0629"
+source_hash: "8258a983"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Trái: năm hình tròn có bán kính từ $1$ đến $1.3$ quanh một điểm
 
 ## Cận yếu
 
-::: theorem thm:hmx-radon (Định lý cực đại cho một độ đo Radon)
+::: theorem thm:hmx-radon (Định lý cực đại cho một độ đo Radon) {lean="none: Mathlib không có hàm cực đại cho một độ đo Radon"}
 Cho $\mu$ là một độ đo Radon trên $\mathbb{R}^n$, và cho $N_n$ là số trong @thm:hmx-besicovitch.
 
 1. Hàm $M_\mu f$ là một hàm Borel với mỗi $f \in L^1_{\mathrm{loc}}(\mu)$.

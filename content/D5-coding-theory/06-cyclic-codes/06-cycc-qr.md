@@ -20,6 +20,9 @@ For a binary code we need $2 \in Q$. When does this hold? Let $\beta$ be an elem
 Let $p \equiv \pm 1 \pmod 8$ be a prime, and let $\alpha$ have order $p$ in an extension of $\mathbb{F}_2$. A binary **quadratic residue code** of length $p$ is a binary cyclic code of length $p$ with the defining set $Q$ or $N$ with respect to $\alpha$.
 :::
 
+::: lean def:cycc-qr
+:::
+
 ::: proposition prop:cycc-qr-dimension (Dimension and equivalence) {lean="none: rests on thm:cycc-zeros"}
 Let $p \equiv \pm 1 \pmod 8$ be a prime. The sets $Q$ and $N$ are unions of cyclotomic cosets of 2 modulo $p$. The two quadratic residue codes of length $p$ have dimension $(p + 1)/2$, are equivalent, and contain the word $11 \dots 1$. Another choice of $\alpha$ gives the same two codes.
 :::

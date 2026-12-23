@@ -108,6 +108,9 @@ Input: a surface glued from squares, given by the four directed sides of each sq
 3. Compute the rank $r$ of $M$ by elimination with exact fractions. Return $N_1 - r$.
 :::
 
+::: lean alg:hodg-discrete-hodge
+:::
+
 ```go file=examples/G6/harmonic/harmonic.go region=hodge
 // HarmonicDim returns the dimension of the space of the discrete harmonic
 // 1-forms: the number of edges minus the rank of d_1 stacked on the

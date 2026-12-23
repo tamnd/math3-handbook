@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ đa thức"
 source: content/G7-algebraic-varieties/01-affine-varieties/05-avar-maps.md
-source_hash: "ee7d2cbd"
+source_hash: "123fd248"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ reviewed_by: ""
 Cho $X \subseteq \mathbb{A}^n$ và $Y \subseteq \mathbb{A}^m$ là các đa tạp afin. Một **ánh xạ đa thức giữa các đa tạp** $\varphi : X \to Y$ là một ánh xạ có dạng
 $$ \varphi(p) = (f_1(p), \dots, f_m(p)) , \qquad f_1, \dots, f_m \in k[X] , $$
 sao cho $\varphi(p) \in Y$ với mọi $p \in X$. Với một hàm $g \in k[Y]$, hàm $\varphi^*g = g \circ \varphi$ trên $X$ là **kéo lùi của hàm** đã cho theo $\varphi$. Một ánh xạ đa thức là một đẳng cấu nếu nó có một ánh xạ ngược cũng là ánh xạ đa thức.
+:::
+
+::: lean def:avar-polynomial-map
 :::
 
 Hàm $\varphi^*g$ là $p \mapsto g(f_1(p), \dots, f_m(p))$, một đa thức theo các $f_i$, nên nó nằm trong $k[X]$. Ánh xạ $\varphi^* : k[Y] \to k[X]$ là một đồng cấu các $k$-đại số, vì tổng và tích của các hàm được lập tại từng điểm. Nó đi theo chiều ngược lại (@fig:avar-pullback): ánh xạ $\varphi$ mang các điểm từ $X$ đến $Y$, và $\varphi^*$ mang các hàm từ $Y$ đến $X$. Các hàm tọa độ $y_1, \dots, y_m$ của $Y$ có các kéo lùi $\varphi^*y_i = f_i$. Với một ánh xạ đa thức thứ hai $\psi : Y \to Z$,

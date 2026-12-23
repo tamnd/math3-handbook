@@ -1,7 +1,7 @@
 ---
 title: "Mêtric bảo giác và độ cong"
 source: content/G6-riemann-surfaces/09-uniformization/07-unfm-metrics.md
-source_hash: "f737469b"
+source_hash: "8b634e1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ $$ \lambda_z = \lambda_{w} \left| \frac{dw}{dz} \right| . $$ {#eq:unfm-metric-ch
 Ta viết $m = \lambda_z \, |dz|$. *Độ dài* của một đường đi trơn từng khúc $\gamma$ là $\int_\gamma \lambda_z \, |dz|$, và *diện tích* của một tập $A$ là $\int_A \lambda_z^2 \, dx \, dy$.
 :::
 
+::: lean def:unfm-conformal-metric
+:::
+
 Theo @eq:unfm-metric-change và công thức đổi biến, với định thức Jacobi là $|dw/dz|^2$, độ dài và diện tích không phụ thuộc vào các bản đồ. Một mêtric bảo giác chính là một mêtric Riemann $\lambda_z^2 (dx^2 + dy^2)$ mà với nó mỗi bản đồ bảo toàn góc.
 
 Một ánh xạ song chỉnh hình địa phương $F \colon Y \to X$ kéo lùi $m = \lambda_w |dw|$ thành mêtric $F^* m = (\lambda_w \circ F) \left| \frac{dF}{dz} \right| |dz|$ trên $Y$. Một ánh xạ song chỉnh hình $F \colon X \to X$ là một *phép đẳng cự* của $m$ nếu $F^* m = m$.
@@ -23,6 +26,9 @@ Một ánh xạ song chỉnh hình địa phương $F \colon Y \to X$ kéo lùi 
 ::: definition def:unfm-curvature (Độ cong)
 *Độ cong* của mêtric bảo giác $m = \lambda |dz|$ là hàm
 $$ K = - \frac{\Delta \log \lambda}{\lambda^2} , \qquad \Delta = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} . $$ {#eq:unfm-curvature}
+:::
+
+::: lean def:unfm-curvature
 :::
 
 Độ cong như nhau trong mọi bản đồ, và $F^* m$ có độ cong $K \circ F$. Thật vậy, với một ánh xạ song chỉnh hình địa phương $F$, đặt $\mu = (\lambda \circ F) |F'|$. Hàm $\log |F'|$ điều hòa, và $\Delta (u \circ F) = |F'|^2 (\Delta u) \circ F$ với mỗi hàm trơn $u$. Vậy $\Delta \log \mu = |F'|^2 (\Delta \log \lambda) \circ F$, và ta chia cho $\mu^2 = |F'|^2 \, \lambda^2 \circ F$. Với một phép đổi bản đồ, đây là khẳng định thứ nhất.
@@ -55,6 +61,9 @@ Các đường trắc địa. (a) Trong $\mathbb{D}$, chúng là các đường 
 Đầu vào: các điểm $z$ và $w$ của $H$. Đầu ra: $d(z, w)$.
 1. Tính $\rho = |z - w| / |z - \bar{w}|$.
 2. Trả về $2 \operatorname{artanh} \rho$.
+:::
+
+::: lean alg:unfm-hyperbolic-distance
 :::
 
 ```go file=examples/G6/uniformize/uniformize.go region=distance

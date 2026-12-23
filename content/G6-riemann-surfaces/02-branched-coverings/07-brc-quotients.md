@@ -87,6 +87,9 @@ Under $\alpha$ the three monomials of $F$ are multiplied by $\zeta^{3 + 4}$, $\z
 The three fixed points of $\alpha$ have stabilizer $\langle \alpha \rangle$, of order $7$, and the other points have trivial stabilizer. So @eq:brc-quotient-rh reads $4 = 7 (2h - 2 + 3 \cdot \frac{6}{7}) = 14 h + 4$, and $h = 0$. The fixed points of $\beta$ are the points with $(y, z, x) = \lambda (x, y, z)$, that is $(1 : \lambda : \lambda^2)$ with $\lambda^3 = 1$. Since $F(1, \lambda, \lambda^2) = \lambda + \lambda^5 + \lambda^6$, which is $3$ for $\lambda = 1$ and $0$ for $\lambda = e^{\pm 2 \pi i / 3}$, two of them lie on $K$. So $4 = 3 (2h - 2 + 2 \cdot \frac{2}{3}) = 6 h - 2$, and $h = 1$.
 :::
 
+::: lean prop:brc-klein-automorphisms
+:::
+
 The group of order $21$ is a subgroup of the whole group of automorphisms of $K$. Klein showed that this group has order $168$ and is isomorphic to $\operatorname{PSL}(2, \mathbb{F}_7)$ [@klein1879; @elkies1999], which we state without proof. Since $168 = 84 (3 - 1)$, the Klein quartic reaches the Hurwitz bound, and by @thm:brc-hurwitz-bound its quotient is $\mathbb{P}^1$ with signature $(0; 2, 3, 7)$.
 
 ::: check chk:brc-quotients

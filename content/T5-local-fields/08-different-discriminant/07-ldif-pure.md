@@ -4,7 +4,7 @@ title: Pure fields of prime degree
 
 T2 found the integers of $\mathbb{Q}(\sqrt[3]m)$ with some effort. For $\sqrt[5]m$ or $\sqrt[7]m$ an integral basis is a long computation. The discriminant is easy now, for all odd primes at once.
 
-::: theorem thm:ldif-pure (Discriminants of pure fields of prime degree)
+::: theorem thm:ldif-pure (Discriminants of pure fields of prime degree) {lean="none: the proof is long and is left to a later pass"}
 Let $p$ be an odd prime, and let $m > 1$ be a whole number that is not divisible by the $p$-th power of a prime. Let $E = \mathbb{Q}(\sqrt[p]m)$. Then $[E : \mathbb{Q}] = p$ and
 $$ d_E = (-1)^{\frac{p - 1}2}\, p^s \prod_{q \mid m,\ q \neq p} q^{p - 1} , \qquad s = \begin{cases} 2p - 1 & \text{if } p \mid m , \\ p - 2 & \text{if } p \nmid m \text{ and } m^{p - 1} \equiv 1 \pmod{p^2} , \\ p & \text{otherwise.} \end{cases} $$ {#eq:ldif-pure}
 :::

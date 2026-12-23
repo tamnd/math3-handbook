@@ -10,6 +10,9 @@ A scratch does not hit letters at random. It spoils many neighbours at once. The
 Let $C$ be an $[n, k]_q$ code and let $I \ge 1$. Write $I$ codewords $c^{(0)}, \dots, c^{(I-1)}$ of $C$ as the rows of an $I \times n$ matrix, and read the matrix column by column. The words of length $In$ that we get form the **interleaved code** of $C$ with the depth of interleaving $I$.
 :::
 
+::: lean def:rsb-interleaved
+:::
+
 So the letter $j$ of the codeword number $i$ goes to the position $jI + i$, for $0 \le i < I$ and $0 \le j < n$.
 
 ::: proposition prop:rsb-interleave (Bursts and interleaving) {lean="none: needs the interleaving map on words with its dimension, distance and action on cyclic bursts; the proof is long"}
@@ -32,6 +35,9 @@ Interleaving to depth 8 for codewords of length 15. The letters go out column by
 1. input: codewords $c^{(0)}, \dots, c^{(I-1)}$ of length $n$
 2. for $j = 0, \dots, n - 1$ and $i = 0, \dots, I - 1$: $w_{jI + i} \leftarrow c^{(i)}_j$
 3. output: $w$
+:::
+
+::: lean alg:rsb-interleave
 :::
 
 ## Discs, printed squares and spacecraft

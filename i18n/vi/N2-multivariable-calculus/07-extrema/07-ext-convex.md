@@ -1,7 +1,7 @@
 ---
 title: Hàm lồi và phương pháp hạ gradient
 source: content/N2-multivariable-calculus/07-extrema/07-ext-convex.md
-source_hash: "239cfe26"
+source_hash: "0a5a0694"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Nhắc lại từ Chương 2 rằng một tập $C \subseteq \mathbb{R}^n$ là l
 Cho $C \subseteq \mathbb{R}^n$ là một tập lồi. Một hàm $f \colon C \to \mathbb{R}$ là **lồi** khi
 $$ f\big((1 - t)\mathbf{x} + t\mathbf{y}\big) \le (1 - t) f(\mathbf{x}) + t f(\mathbf{y}) $$ {#eq:ext-convex}
 với mọi $\mathbf{x}, \mathbf{y} \in C$ và mọi $t \in [0, 1]$. Hàm đó là **lồi ngặt** khi bất đẳng thức là ngặt với $\mathbf{x} \ne \mathbf{y}$ và $0 < t < 1$.
+:::
+
+::: lean def:convex-function-rn
 :::
 
 Điểm $(1 - t)\mathbf{x} + t\mathbf{y}$ chạy dọc đoạn thẳng từ $\mathbf{x}$ đến $\mathbf{y}$, và vế phải của @eq:ext-convex chạy dọc dây cung của đồ thị. Vậy $f$ lồi đúng khi, trên mỗi đoạn thẳng nằm trong $C$, hàm một biến $\varphi(t) = f\big(\mathbf{x} + t(\mathbf{y} - \mathbf{x})\big)$ lồi theo nghĩa của N1. @fig:ext-convex-bowl cho thấy một dây cung và một hạn chế.
@@ -37,6 +40,9 @@ Giả sử $f$ lồi, và cho $\mathbf{x}, \mathbf{y} \in C$. Vì $C$ mở và l
 Ngược lại, giả sử @eq:ext-tangent-below đúng, và cho $\mathbf{z} = (1 - t)\mathbf{x} + t\mathbf{y}$ với $t \in [0, 1]$. Áp dụng @eq:ext-tangent-below tại $\mathbf{z}$, một lần hướng về $\mathbf{x}$ và một lần hướng về $\mathbf{y}$:
 $$ f(\mathbf{x}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{x} - \mathbf{z}), \qquad f(\mathbf{y}) \ge f(\mathbf{z}) + \nabla f(\mathbf{z}) \cdot (\mathbf{y} - \mathbf{z}) . $$
 Nhân bất đẳng thức thứ nhất với $1 - t$ và bất đẳng thức thứ hai với $t$, rồi cộng lại. Vì $(1 - t)(\mathbf{x} - \mathbf{z}) + t(\mathbf{y} - \mathbf{z}) = \mathbf{0}$, kết quả là $(1 - t) f(\mathbf{x}) + t f(\mathbf{y}) \ge f(\mathbf{z})$.
+:::
+
+::: lean prop:ext-convex-tangent
 :::
 
 ::: proposition prop:ext-convex-hessian (Tính lồi và ma trận Hesse) {lean="none: chứng minh cần công thức Taylor cấp hai trong R^n, mà thư viện này chưa phát biểu"}

@@ -38,7 +38,7 @@ The number of copies of $\mathbb{Z}$ jumps at $y = 0$, where two points run toge
 
 ## Exactness
 
-::: proposition prop:lrs-exact (Images and exact sequences)
+::: proposition prop:lrs-exact (Images and exact sequences) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to Y$ be continuous.
 
 1. The functor $f^{-1}$ is exact on sheaves of abelian groups: it sends an exact sequence of sheaves on $Y$ to an exact sequence on $X$.

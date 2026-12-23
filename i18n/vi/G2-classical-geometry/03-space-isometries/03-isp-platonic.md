@@ -1,7 +1,7 @@
 ---
 title: Các khối Platon
 source: content/G2-classical-geometry/03-space-isometries/03-isp-platonic.md
-source_hash: "e80accef"
+source_hash: "ac41892f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Một khối lập phương có sáu mặt hình vuông, ba mặt tại mỗi g�
 
 Một đa diện lồi là giao bị chặn của hữu hạn nửa không gian đóng và có một điểm trong. Biên của nó gồm các đa giác lồi, gọi là các mặt. Hai mặt gặp nhau tại một cạnh hoặc một đỉnh hoặc không gặp nhau, và mỗi cạnh nằm trên đúng hai mặt. Hai mặt có một cạnh chung tạo thành một góc, gọi là góc nhị diện tại cạnh đó.
 
-::: definition def:isp-regular-polyhedron (Đa diện đều)
+::: definition def:isp-regular-polyhedron (Đa diện đều) {lean="none: định nghĩa dùng các mặt và góc nhị diện của một đa diện lồi, mà thư viện này chưa định nghĩa"}
 Một **đa diện đều** là một đa diện lồi có các tính chất sau: mọi mặt của nó là các đa giác đều bằng nhau, tại mỗi đỉnh có cùng một số mặt gặp nhau, và mọi góc nhị diện của nó bằng nhau. Một đa diện đều còn được gọi là một **khối Platon**.
 :::
 
-::: definition def:isp-schlafli (Ký hiệu Schläfli)
+::: definition def:isp-schlafli (Ký hiệu Schläfli) {lean="none: định nghĩa dùng đa diện đều, mà thư viện này chưa định nghĩa"}
 Một đa diện đều có các mặt là các $p$-giác đều, với $q$ mặt tại mỗi đỉnh, có **ký hiệu Schläfli** $\{p, q\}$.
 :::
 
@@ -50,7 +50,7 @@ Các mặt tại một đỉnh, trải phẳng ra mặt phẳng. Với $\{3, 3\}
 
 ## Năm khối tồn tại
 
-::: theorem thm:isp-five-solids (Năm đa diện đều)
+::: theorem thm:isp-five-solids (Năm đa diện đều) {lean="none: phát biểu dùng đa diện đều, mà thư viện này chưa định nghĩa"}
 Ký hiệu Schläfli của một đa diện đều là một trong $\{3, 3\}$, $\{4, 3\}$, $\{3, 4\}$, $\{5, 3\}$ và $\{3, 5\}$. Với mỗi ký hiệu này có một đa diện đều.
 :::
 
@@ -76,7 +76,7 @@ Trong khối hai mươi mặt đều, lấy đỉnh $a = (0, 1, \varphi)$. Với
 
 Đặt một điểm tại tâm của mỗi mặt của một khối lập phương. Sáu điểm đó là các đỉnh của một khối bát diện đều. Đặt một điểm tại tâm của mỗi mặt của khối bát diện đều đó, và tám điểm thu được là các đỉnh của một khối lập phương nhỏ hơn.
 
-::: definition def:isp-dual (Đa diện đối ngẫu)
+::: definition def:isp-dual (Đa diện đối ngẫu) {lean="none: định nghĩa dùng đa diện đều, mà thư viện này chưa định nghĩa"}
 **Đa diện đối ngẫu** của một đa diện đều $P$ là bao lồi của các tâm của các mặt của $P$.
 :::
 

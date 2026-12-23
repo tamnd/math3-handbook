@@ -14,12 +14,18 @@ $$ (T_k f)(x) = \int_I k(x, y) \, f(y) \, dy $$
 converges absolutely for almost every $x \in J$, and that $T_k$ is a bounded operator from $L^2(I)$ to $L^2(J)$. Then $T_k$ is the **integral operator** with the kernel $k$.
 :::
 
+::: lean def:bop-integral-operator
+:::
+
 The word kernel has two meanings in this chapter. The kernel of an integral operator is the function $k$, and the kernel of a linear map $T$ is the subspace $\ker T = \{ x : T x = 0 \}$. Section 3.2 shows that each $k \in L^2([0, 1]^2)$ gives an integral operator on $L^2[0, 1]$ (@prop:bop-kernel-bound).
 
 ::: definition def:bop-volterra (Volterra operator)
 The **Volterra operator** is the operator $V$ on $L^2[0, 1]$ with
 $$ (V f)(x) = \int_0^x f(y) \, dy . $$
 It is the integral operator with the kernel $k(x, y) = 1$ for $y < x$ and $k(x, y) = 0$ for $y \ge x$.
+:::
+
+::: lean def:bop-volterra
 :::
 
 By the Cauchy-Schwarz inequality, $|V f(x)| \le \sqrt{x} \, \lVert f \rVert$, so $V f$ is a continuous function with $V f(0) = 0$. Each application of $V$ raises the degree of a power by one:
@@ -48,6 +54,9 @@ $$ S (x_1, x_2, x_3, \ldots) = (0, x_1, x_2, \ldots) , \qquad S^* (x_1, x_2, x_3
 Each of them is a **shift operator**.
 :::
 
+::: lean def:bop-shift
+:::
+
 The right shift keeps the norm, $\lVert S x \rVert_p = \lVert x \rVert_p$, and the left shift can only make it smaller. The two maps are not inverse to each other. $S^* S = I$, but $S S^* x = (0, x_2, x_3, \ldots)$ replaces the first term by $0$. In $\ell^2$ the sums $\langle S x, y \rangle = \sum_k x_k y_{k+1} = \langle x, S^* y \rangle$ show that $S^*$ is the adjoint of $S$, as for a matrix in A2 (@def:cip-adjoint). This explains the name.
 
 ::: example ex:bop-shift-geometric (A sequence and its shifts)
@@ -60,6 +69,9 @@ The sequence $x_k = 2^{1-k}$ as bars at $k = 1, \dots, 8$, with its right shift 
 
 ::: definition def:bop-multiplication (Multiplication operator)
 Let $g \in L^\infty[0, 1]$. The **multiplication operator** $M_g$ on $L^2[0, 1]$ is $(M_g f)(x) = g(x) f(x)$. We write $M$ for $M_g$ with $g(x) = x$.
+:::
+
+::: lean def:bop-multiplication
 :::
 
 Since $|g f| \le \lVert g \rVert_\infty |f|$ almost everywhere (@def:lsp-ess-sup), $\lVert M_g f \rVert \le \lVert g \rVert_\infty \lVert f \rVert$, and $M_g$ is bounded. A multiplication operator is the analogue of a diagonal matrix, with the values $g(x)$ in place of the diagonal entries.

@@ -10,6 +10,9 @@ $$ |\langle u, \varphi \rangle| \le C \, p_m(\varphi) \qquad (\varphi \in \mathc
 Here $\langle u, \varphi \rangle$ is the value of $u$ at $\varphi$, and $p_m$ is the norm @eq:lcvx-pm. The distributions on $\Omega$ form the vector space $\mathcal{D}'(\Omega)$.
 :::
 
+::: lean def:lcvx-distribution
+:::
+
 By @prop:lcvx-continuity, the bound says that $u$ is continuous on each Fréchet space $\mathcal{D}_K$. Equivalently, $\langle u, \varphi_j \rangle \to \langle u, \varphi \rangle$ for each sequence $\varphi_j \to \varphi$ in $\mathcal{D}(\Omega)$. Indeed, if the bound fails on $K$, there are $\varphi_m \in \mathcal{D}_K$ with $|\langle u, \varphi_m \rangle| > m \, p_m(\varphi_m)$. Then $\theta_m = \varphi_m / (m \, p_m(\varphi_m))$ has $p_k(\theta_m) \le 1/m$ for $k \le m$, so $\theta_m \to 0$, while $|\langle u, \theta_m \rangle| > 1$.
 
 ## Functions and measures
@@ -26,6 +29,9 @@ Let $g \in L^1_{\mathrm{loc}}(\Omega)$ with $\int g \varphi \, dx = 0$ for each 
 Fix $j$, let $G = g \, \mathbf{1}_{K_{j+1}}$, extended by $0$, and let $0 < \varepsilon \le 1/(j (j + 1))$. For $x \in K_j$, the ball $B(x, \varepsilon)$ lies in $K_{j+1}$, and $y \mapsto \rho_\varepsilon(x - y)$ is a test function on $\Omega$. So
 $$ G * \rho_\varepsilon(x) = \int g(y) \, \rho_\varepsilon(x - y) \, dy = 0 . $$
 By @prop:ldiff-approximate-identity, $G * \rho_\varepsilon(x) \to G(x) = g(x)$ for almost every $x \in K_j$. So $g = 0$ almost everywhere on $K_j$, and on the union $\Omega$ of the $K_j$.
+:::
+
+::: lean prop:lcvx-function-determined
 :::
 
 For $a \in \Omega$, the **Dirac delta distribution** $\delta_a$ is
@@ -50,6 +56,9 @@ $$ \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx = \int_\varepsilon^R \f
 By the mean value theorem, $|\varphi(x) - \varphi(-x)| \le 2 x \sup |\varphi'|$. So the integrand is bounded by $2 \sup |\varphi'|$, and the limit exists with the stated bound, which is @eq:lcvx-distribution-bound with $C = 2 R$ and $m = 1$.
 :::
 
+::: lean prop:lcvx-principal-value
+:::
+
 This distribution is the **principal value of 1/x**. @fig:lcvx-principal-value shows the idea: near the gap, the large values on the two sides nearly cancel.
 
 ::: figure fig:lcvx-principal-value {fig=n7-lcvx-principal-value width=0.95}
@@ -71,6 +80,9 @@ For a compact $K \subseteq \Omega$ and $s > 0$ with $K_{2 s} \subseteq \Omega$, 
 Part 1 is the bounds above. In part 2, if $K \subseteq [-N, N]$, then $|\langle u, \varphi \rangle| \le N \, p_N(\varphi)$ on $\mathcal{D}_K$. Suppose that $u$ has order at most $m$, with the constant $C$ on $[k - 1, k + 1]$ for $k = m + 1$. Let $\theta(x) = \chi(x) \, x^k / k!$ for a cutoff $\chi$ with $\chi = 1$ near $0$ and support in $(-1, 1)$. For $0 < r \le 1$, the test function $\varphi_r(x) = r^k \theta((x - k)/r)$ has support in $(k - 1, k + 1)$, so $\langle u, \varphi_r \rangle = \theta^{(k)}(0) = 1$. Its derivatives of order $j \le m$ are $r^{k - j} \theta^{(j)}((x - k)/r)$, so $p_m(\varphi_r) \le r \, p_m(\theta)$. Then $1 \le C r \, p_m(\theta)$ for all $r$, which is false.
 :::
 
+::: lean prop:lcvx-order
+:::
+
 ## The support of a distribution
 
 A distribution $u$ vanishes on an open set $V \subseteq \Omega$ if $\langle u, \varphi \rangle = 0$ for each $\varphi$ with support in $V$. The **support of a distribution** $u$, written $\operatorname{supp} u$, is the closed set of the points of $\Omega$ with no open neighbourhood on which $u$ vanishes.
@@ -81,6 +93,9 @@ If $u \in \mathcal{D}'(\Omega)$ vanishes on each set of a family of open sets, t
 
 ::: proof
 Let $\varphi$ have support $K$ in the union. Each $x \in K$ has a ball $B(x, 2 r)$ inside a set of the family, and finitely many balls $B(x_l, r_l)$ cover $K$. The test functions $\eta_l(y) = \psi((y - x_l)/r_l)$ have supports inside sets of the family, and $\eta = \sum_l \eta_l$ is positive on the union $U$ of the balls. Let $\varphi_l = \varphi \, \eta_l / \eta$ on $U$ and $\varphi_l = 0$ on $\Omega \setminus K$. The formulas agree on $U \setminus K$, so $\varphi_l$ is smooth. Then $\varphi = \sum_l \varphi_l$, and $\langle u, \varphi_l \rangle = 0$.
+:::
+
+::: lean lem:lcvx-local
 :::
 
 For continuous $g$, @prop:lcvx-function-determined shows that $u_g$ vanishes on $V$ exactly when $g = 0$ on $V$. So $\operatorname{supp} u_g = \operatorname{supp} g$.

@@ -39,7 +39,7 @@ A **hyperbolic line** is a nonempty set $\mathbf{H}^2 \cap W$, where $W$ is a pl
 
 A plane through $0$ is $\{ x : a \cdot x = 0 \}$ for some $a \ne 0$. With $n = J a$ it is $n^{\perp}$, and we call $n$ a normal of the line $\mathbf{H}^2 \cap n^{\perp}$.
 
-::: proposition prop:hyb-line-normal (Normals of lines)
+::: proposition prop:hyb-line-normal (Normals of lines) {lean="none: this library has not stated it yet"}
 Let $n \ne 0$. The plane $n^{\perp}$ meets $\mathbf{H}^2$ if and only if $n$ is spacelike.
 :::
 
@@ -57,7 +57,7 @@ Let $p$ lie on $L_n$. The line $n^{\perp} \cap p^{\perp}$ holds a vector $u$ wit
 $$L_n = \{ \gamma(t) = \cosh t \, p + \sinh t \, u : t \in \mathbb{R} \},$$
 and as in @ex:hyb-distance, $d(\gamma(s), \gamma(t)) = |t - s|$. Each line is a copy of $\mathbb{R}$.
 
-::: proposition prop:hyb-unique-line (The line through two points)
+::: proposition prop:hyb-unique-line (The line through two points) {lean="none: this library has not stated it yet"}
 Through two distinct points $x$ and $y$ of $\mathbf{H}^2$ passes exactly one hyperbolic line. A normal of it is $J(x \times y)$, scaled to $\langle n, n \rangle = 1$.
 :::
 
@@ -75,7 +75,7 @@ for a unit vector $u$ of $y^{\perp}$, the direction from $y$ to $x$. On $y^{\per
 Let $x$ and $z$ be points other than $y$, with the directions $u$ and $v$ from $y$. The angle at $y$ between the segments to $x$ and to $z$ is the number $\theta$ in $[0, \pi]$ with $\cos \theta = \langle u, v \rangle$.
 :::
 
-::: theorem thm:hyb-triangle-inequality (Triangle inequality)
+::: theorem thm:hyb-triangle-inequality (Triangle inequality) {lean="none: the proof is long and is left to a later pass"}
 For points $x$, $y$, $z$ of $\mathbf{H}^2$ with $a = d(y, x)$, $b = d(y, z)$ and the angle $\theta$ at $y$,
 $$\cosh d(x, z) = \cosh a \cosh b - \sinh a \sinh b \cos \theta.$$
 So $d(x, z) \le d(x, y) + d(y, z)$, with equality exactly when $y$ lies on the line through $x$ and $z$, between them.

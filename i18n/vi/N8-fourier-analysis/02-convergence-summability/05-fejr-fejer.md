@@ -1,7 +1,7 @@
 ---
 title: "Định lý Fejér"
 source: content/N8-fourier-analysis/02-convergence-summability/05-fejr-fejer.md
-source_hash: "4d122878"
+source_hash: "5b7fc7bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 Cho $\sum_{n \ge 0} a_n$ là một chuỗi số phức với các tổng riêng $s_N = a_0 + \dots + a_N$. Ta gọi **trung bình Cesàro** cấp $N$ của chuỗi là
 $$ \sigma_N = \frac{s_0 + s_1 + \dots + s_N}{N + 1} . $$
 Chuỗi khả tổng Cesàro tới $s$ nếu $\sigma_N \to s$. Với $f$ khả tích trên đường tròn, các trung bình Cesàro của chuỗi Fourier của nó là $\sigma_N f = \frac{1}{N + 1} \sum_{k=0}^{N} S_k f$, các trung bình Fejér của $f$.
+:::
+
+::: lean def:fejr-cesaro-mean
 :::
 
 Nếu $s_N \to s$ thì $\sigma_N \to s$. Cho $\varepsilon > 0$, chọn $K$ sao cho $|s_k - s| < \varepsilon$ với $k > K$. Khi đó
@@ -21,6 +24,9 @@ và số hạng thứ nhất dần tới $0$. Chiều ngược lại không đú
 ::: definition def:fejr-fejer-kernel (Nhân Fejér)
 Với $N \ge 0$, **nhân Fejér** là
 $$ F_N(t) = \frac{D_0(t) + D_1(t) + \dots + D_N(t)}{N + 1} . $$
+:::
+
+::: lean def:fejr-fejer-kernel
 :::
 
 ::: proposition prop:fejr-fejer-formula (Nhân Fejér) {lean="none: Mathlib has no Fejér kernel"}

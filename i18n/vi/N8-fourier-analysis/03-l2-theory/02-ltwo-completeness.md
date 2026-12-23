@@ -1,7 +1,7 @@
 ---
 title: "Một chứng minh thứ hai cho tính đầy đủ"
 source: content/N8-fourier-analysis/03-l2-theory/02-ltwo-completeness.md
-source_hash: "804104c5"
+source_hash: "67c7d2c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,9 @@ Cho $f \in L^2(\mathbb{T})$.
 Phần 1: bất đẳng thức là đẳng thức thứ nhất của @eq:ltwo-projection với $P = \sigma_N f$. Phần 2 của định lý Fejér (@thm:fejr-fejer), với $p = 2$, cho $\lVert f - \sigma_N f \rVert_2 \to 0$. Phần 2 suy ra từ phần 1 và đẳng thức thứ hai của @eq:ltwo-projection. Phần 3 suy ra từ phần 2.
 :::
 
+::: lean thm:ltwo-parseval-fejer
+:::
+
 Chứng minh chỉ cần các nhân Fejér là nhân tốt (@def:fejr-good-kernel), điều mà @prop:fejr-fejer-formula chứng tỏ. Mục 8.7 của A2 đã vẽ các tổng của $|c_k|^2$ cho sóng răng cưa, luôn nằm dưới $\frac{\pi^2}{12}$ (@fig:cip-bessel-bars), và để lại cho giải tích việc chứng minh rằng chúng đạt tới giá trị đó. Phần 2 chính là chứng minh ấy.
 
 @fig:ltwo-fejer so sánh hai sai số với sóng vuông $f$. Sai số của $S_N f$ là năng lượng của các hệ số với $|n| > N$. Các hệ số của $f - \sigma_N f$ là $\frac{|n|}{N + 1} \hat f(n)$ với $|n| \le N$ và $\hat f(n)$ với $|n| > N$, nên sai số của nó lớn hơn.
@@ -43,6 +46,9 @@ $$ \frac{1}{2\pi} \int_{-\pi}^{\pi} \overline{f(\theta)} \, g(\theta) \, d\theta
 
 ::: proof
 Cận trên là bất đẳng thức Cauchy-Schwarz cho dãy, cùng với bất đẳng thức Bessel. Theo tính trực chuẩn, $\langle S_N f, S_N g \rangle = \sum_{|n| \le N} \overline{\hat f(n)} \hat g(n)$. Theo phần 1 của @thm:ltwo-parseval-fejer, $S_N f \to f$ và $S_N g \to g$ trong $L^2(\mathbb{T})$. Tích trong liên tục, theo bất đẳng thức Cauchy-Schwarz, nên vế trái dần tới $\langle f, g \rangle$.
+:::
+
+::: lean prop:ltwo-polarized
 :::
 
 @exr:ltwo-polarized suy ra @eq:ltwo-polarized từ @eq:ltwo-parseval bằng phân cực hóa, như phần 4 của @thm:hilb-parseval làm.

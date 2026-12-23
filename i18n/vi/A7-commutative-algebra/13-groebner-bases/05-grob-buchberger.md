@@ -1,7 +1,7 @@
 ---
 title: "Thuật toán Buchberger"
 source: content/A7-commutative-algebra/13-groebner-bases/05-grob-buchberger.md
-source_hash: "d30155eb"
+source_hash: "c46032c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,9 @@ Làm thế nào ta có thể kiểm tra một cơ sở Gröbner, khi $\operatorn
 ::: definition def:grob-s-polynomial (S-đa thức)
 Cố định một thứ tự đơn thức. Cho $f, g \in P$ khác không, và cho $L$ là bội chung nhỏ nhất của $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$. **S-đa thức** của $f$ và $g$ là
 $$ S(f, g) = \frac{L}{\mathrm{LT}(f)}\, f - \frac{L}{\mathrm{LT}(g)}\, g . $$ {#eq:grob-s-polynomial}
+:::
+
+::: lean def:grob-s-polynomial
 :::
 
 Cả hai tích đều có hạng tử cao nhất $L$, với hệ số $1$. Vậy $S(f, g)$ bằng $0$, hoặc đơn thức cao nhất của nó nhỏ hơn $L$. Nó nằm trong $(f, g)$, và $S(g, f) = -S(f, g)$. Với $f = x^3 - y^2$ và $g = xy^2 - x$ theo grlex, ta có $L = x^3y^2$ và
@@ -36,6 +39,9 @@ $$ \sum_{j < e} d_j\, S(p_j, p_e) = \sum_{j < e} c_j p_j - \Bigl(\sum_{j < e} d_
 
 *Phần 2.* Đơn thức $x^\delta$ là một bội chung của $\mathrm{LM}(f)$ và $\mathrm{LM}(g)$, nên $L$ chia hết nó. Vì $\mathrm{LT}(uf) = u\,\mathrm{LT}(f)$ và $\mathrm{LT}(vg) = v\,\mathrm{LT}(g)$,
 $$ S(uf, vg) = \frac{x^\delta}{\mathrm{LT}(f)}\, f - \frac{x^\delta}{\mathrm{LT}(g)}\, g = \frac{x^\delta}{L}\, S(f, g) . $$
+:::
+
+::: lean lem:grob-cancellation
 :::
 
 ## Tiêu chuẩn
@@ -66,6 +72,9 @@ $$ \mathrm{LM}(v_j a_{jl} g_l) \le v_j\,\mathrm{LM}\bigl(S(g_j, g_e)\bigr) = \ma
 Thay tổng thứ nhất trong @eq:grob-split bằng $\sum_j \sum_l b_j v_j a_{jl}\, g_l$, và gom các bội của mỗi $g_l$ lại. Kết quả là một đẳng thức có dạng @eq:grob-representation, trong đó mọi tích bằng $0$ hoặc có đơn thức cao nhất nhỏ hơn $x^\delta$. Điều này mâu thuẫn với cách chọn $x^\delta$.
 :::
 
+::: lean thm:grob-criterion
+:::
+
 Ta gọi định lý này là **tiêu chuẩn Buchberger**. Nó biến một phép kiểm tra vô hạn thành một phép kiểm tra hữu hạn. Điều kiện 3 dễ dùng hơn trong các chứng minh, vì một biểu diễn chuẩn vẫn là biểu diễn chuẩn khi danh sách dài thêm.
 
 Trong ứng dụng đầu tiên, ta chứng minh khẳng định về cầu thang. Cho $g_1 = x^3 - y^2$, $g_2 = xy^2 - x$ và $g_3 = y^4 - y^2$, theo grlex. Khi đó
@@ -90,6 +99,9 @@ Cố định một thứ tự đơn thức, và cho $f_1, \dots, f_s \in P$. Cho
 *Thủ tục đúng.* Mọi S-đa thức và mọi phần dư nằm trong $I = (f_1, \dots, f_s)$, nên $G$ luôn sinh ra $I$. Cho $g, g'$ là một cặp trong danh sách cuối cùng. Khi cặp này được xử lý, phép chia cho $S(g, g') = \sum_i q_i g_i + r$ với các phần tử $g_i$ của danh sách tại thời điểm đó. Nếu $r = 0$, đây là một biểu diễn chuẩn. Nếu $r \ne 0$, thì $r$ nằm trong danh sách cuối cùng và $\mathrm{LM}(r) \le \mathrm{LM}(S(g, g'))$, nên đây cũng là một biểu diễn chuẩn. Theo @thm:grob-criterion, $G$ là một cơ sở Gröbner của $I$.
 :::
 
+::: lean thm:grob-algorithm
+:::
+
 **Thuật toán Buchberger** ở dạng này xử lý mọi cặp. Một số cặp có thể bỏ qua, chẳng hạn khi $\mathrm{LM}(g)$ và $\mathrm{LM}(g')$ không có biến chung (@exr:grob-buchberger-thesis).
 
 ## Cơ sở rút gọn
@@ -98,6 +110,9 @@ Một cơ sở Gröbner không phải là duy nhất, vì ta có thể thêm và
 
 ::: definition def:grob-reduced (Cơ sở Gröbner rút gọn)
 Một cơ sở Gröbner $G$ là một **cơ sở Gröbner rút gọn** khi $\mathrm{LC}(g) = 1$ với mọi $g \in G$, và không hạng tử nào của $g$ chia hết cho $\mathrm{LM}(g')$ với bất kỳ $g' \in G$ nào mà $g' \ne g$.
+:::
+
+::: lean def:grob-reduced
 :::
 
 ::: theorem thm:grob-reduced (Sự tồn tại và tính duy nhất của cơ sở rút gọn)
@@ -110,6 +125,9 @@ Cho $M$ là tập các đơn thức trong $\operatorname{in}(I)$ mà không đơ
 *Sự tồn tại.* Cho $r_i$ là phần dư của $m_i$ modulo $I$, và cho $g_i = m_i - r_i \in I$. Không hạng tử nào của $r_i$ nằm trong $\operatorname{in}(I)$, nhưng $m_i$ thì có. Vậy $m_i$ xuất hiện trong $g_i$ với hệ số $1$, và $g_i \ne 0$. Đơn thức cao nhất của $g_i$ nằm trong $\operatorname{in}(I)$, và $m_i$ là đơn thức duy nhất của $g_i$ nằm trong đó. Vậy $\mathrm{LT}(g_i) = m_i$, và $\{g_1, \dots, g_s\}$ là một cơ sở Gröbner. Nó rút gọn, vì không $m_j$ nào chia hết một hạng tử của $r_i$, và không $m_j$ nào với $j \ne i$ chia hết $m_i$.
 
 *Tính duy nhất.* Cho $G$ là một cơ sở Gröbner rút gọn của $I$. Các đơn thức cao nhất của nó sinh ra $\operatorname{in}(I)$, nên chúng bao gồm $m_1, \dots, m_s$. Mọi đơn thức cao nhất của $G$ là bội của một $m_i$ nào đó. Theo định nghĩa, không $\mathrm{LM}(g)$ nào chia hết cho $\mathrm{LM}(g')$ với một $g' \in G$ khác. Vậy $G$ có đúng $s$ phần tử, với các hạng tử cao nhất $m_1, \dots, m_s$. Cho $g \in G$ có hạng tử cao nhất $m_i$, và viết $g = m_i - r$. Các hạng tử của $r$ nhỏ hơn $m_i$, nên $m_i$ không chia hết hạng tử nào trong số đó. Các $m_j$ khác cũng không chia hết hạng tử nào trong số đó, vì $G$ rút gọn. Vậy không hạng tử nào của $r$ nằm trong $\operatorname{in}(I)$, và $m_i - r = g \in I$. Theo @prop:grob-unique-remainder, $r = r_i$ và $g = g_i$.
+:::
+
+::: lean thm:grob-reduced
 :::
 
 Vậy hai iđêan bằng nhau đúng khi các cơ sở Gröbner rút gọn của chúng theo cùng một thứ tự bằng nhau. Nói riêng, $I = P$ đúng khi cơ sở rút gọn là $\{1\}$.

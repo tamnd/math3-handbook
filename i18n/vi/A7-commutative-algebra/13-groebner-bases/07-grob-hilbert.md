@@ -1,7 +1,7 @@
 ---
 title: "Hàm Hilbert từ iđêan khởi đầu"
 source: content/A7-commutative-algebra/13-groebner-bases/07-grob-hilbert.md
-source_hash: "acfa5bc0"
+source_hash: "c235d4b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một cơ sở Gröbner thay các câu hỏi về $I$ bằng các câu hỏi v�
 
 ::: definition def:grob-standard-monomial (Đơn thức chuẩn)
 Cố định một thứ tự đơn thức, và cho $I$ là một iđêan của $P$. Một **đơn thức chuẩn** của $I$ là một đơn thức của $P$ không nằm trong $\operatorname{in}(I)$.
+:::
+
+::: lean def:grob-standard-monomial
 :::
 
 Với một cơ sở Gröbner $G$, đây là các đơn thức mà không $\mathrm{LM}(g)$ nào với $g \in G$ chia hết. Theo @prop:grob-unique-remainder, mọi phần dư modulo $I$ là một tổ hợp tuyến tính của các đơn thức chuẩn.
@@ -27,6 +30,9 @@ Cố định một thứ tự đơn thức bất kỳ, và cho $I$ là một iđ
 *Phần 1.* Cho $f \in P$ có phần dư $r$ modulo $I$. Khi đó $f$ và $r$ có cùng lớp, và $r$ là một tổ hợp của các đơn thức chuẩn. Vậy các lớp của chúng sinh ra $P/I$. Cho $h \ne 0$ là một tổ hợp của các đơn thức chuẩn với hệ số trong $k$. Nếu $h \in I$, thì $\mathrm{LM}(h) \in \operatorname{in}(I)$, nhưng $\mathrm{LM}(h)$ là đơn thức chuẩn. Vậy $h \notin I$, và các lớp độc lập tuyến tính.
 
 *Phần 2.* Cho $f$ thuần nhất bậc $d$ với phần dư $r$, và cho $r_d$ là phần bậc $d$ của $r$. Phần bậc $d$ của $f - r \in I$ là $f - r_d$, và nó nằm trong $I$ vì $I$ thuần nhất. Các hạng tử của $r_d$ là các hạng tử của $r$. Theo @prop:grob-unique-remainder, $r = r_d$. Vậy các đơn thức chuẩn bậc $d$ sinh ra phần bậc $d$ của $P/I$, và theo phần 1 chúng độc lập. Số các đơn thức này là $H_{P/I}(d)$. Các đơn thức nằm ngoài iđêan đơn thức $\operatorname{in}(I)$ cho một cơ sở của $P/\operatorname{in}(I)$ (A4, @prop:noeth-standard-basis). Vậy số các đơn thức ấy ở bậc $d$ cũng là $H_{P/\operatorname{in}(I)}(d)$.
+:::
+
+::: lean prop:grob-macaulay
 :::
 
 Thứ tự không cần phải phân bậc: lex được phép dùng trong phần 2. Với cầu thang của @fig:grob-staircase, phần 1 cho $\dim_k P/I = 8$. Trong Chương 9, một phép so sánh các hạng tử ở cùng một bậc đã cho phần 2 (@sec:hsam-hilbert). Ở đó ta phải biết mọi đơn thức cao nhất trong $I$. Bây giờ một cơ sở Gröbner tìm ra chúng.

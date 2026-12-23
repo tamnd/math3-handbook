@@ -1,7 +1,7 @@
 ---
 title: "Tập chấp nhận được"
 source: content/A9-lie-algebras/09-dynkin-classification/04-dynk-admissible.md
-source_hash: "80e0e423"
+source_hash: "4886e58a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Bây giờ ta quên các độ dài và chỉ giữ lại các góc. Việc này
 Một **tập chấp nhận được** là một tập hữu hạn độc lập tuyến tính $U$ gồm các vectơ có độ dài $1$ trong một không gian euclid sao cho với mọi $u \neq v$ trong $U$
 $$ (u, v) \in \left\{0, \ -\tfrac12, \ -\tfrac{\sqrt2}{2}, \ -\tfrac{\sqrt3}{2}\right\} . $$
 Đồ thị của nó có các phần tử của $U$ làm đỉnh, với $4(u, v)^2$ cạnh giữa $u$ và $v$.
+:::
+
+::: lean def:dynk-admissible
 :::
 
 Vậy hai đỉnh được nối bằng $0$, $1$, $2$ hoặc $3$ cạnh. Cho $\alpha_1, \dots, \alpha_n$ là một cơ sở nghiệm của $\Phi$. Các vectơ $\alpha_i/|\alpha_i|$ tạo thành một tập chấp nhận được, theo (B1), @lem:rsys-obtuse và @prop:rsys-pairs. Đồ thị của nó là đồ thị Coxeter của cơ sở nghiệm.

@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ tuyến tính và chuẩn của chúng
 source: content/N2-multivariable-calculus/01-rn/04-rn-linear-maps.md
-source_hash: "9e3f178b"
+source_hash: "3fdc3065"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,6 +35,9 @@ $$ \lVert T \rVert = \sup \{ \lVert T\mathbf{x} \rVert : \mathbf{x} \in \mathbb{
 Chuẩn toán tử của một ma trận là chuẩn toán tử của ánh xạ của nó.
 :::
 
+::: lean def:operator-norm
+:::
+
 Với mỗi $\mathbf{x} \ne \mathbf{0}$, vectơ $\mathbf{x} / \lVert \mathbf{x} \rVert$ có chuẩn 1, nên $\lVert T\mathbf{x} \rVert / \lVert \mathbf{x} \rVert \le \lVert T \rVert$. Điều này cho bất đẳng thức mà ta dùng nhiều nhất:
 $$ \lVert T\mathbf{x} \rVert \le \lVert T \rVert \, \lVert \mathbf{x} \rVert \quad \text{với mọi } \mathbf{x} \text{ trong } \mathbb{R}^n . $$ {#eq:rn-operator-inequality}
 Ngược lại, nếu $\lVert T\mathbf{x} \rVert \le M \lVert \mathbf{x} \rVert$ với mọi $\mathbf{x}$ thì mỗi số trong tập của định nghĩa không vượt quá $M$, và $\lVert T \rVert \le M$. Vậy $\lVert T \rVert$ là số $M$ nhỏ nhất làm cho @eq:rn-operator-inequality đúng. Theo @prop:operator-norm-bound,
@@ -63,6 +66,9 @@ Cho $S$ và $T$ là các ánh xạ tuyến tính từ $\mathbb{R}^n$ vào $\math
 Nếu $\lVert T \rVert = 0$ thì $T\mathbf{x} = \mathbf{0}$ với mọi $\mathbf{x}$ theo @eq:rn-operator-inequality, nên $T = 0$. Phần 2 đúng vì $\lVert cT\mathbf{x} \rVert = |c| \, \lVert T\mathbf{x} \rVert$ với mọi $\mathbf{x}$. Với phần 3, $\lVert (S + T)\mathbf{x} \rVert \le \lVert S\mathbf{x} \rVert + \lVert T\mathbf{x} \rVert \le (\lVert S \rVert + \lVert T \rVert) \lVert \mathbf{x} \rVert$, và nhận xét theo chiều ngược lại sau @eq:rn-operator-inequality cho khẳng định. Với phần 4, áp dụng @eq:rn-operator-inequality hai lần: $\lVert R(T\mathbf{x}) \rVert \le \lVert R \rVert \, \lVert T\mathbf{x} \rVert \le \lVert R \rVert \, \lVert T \rVert \, \lVert \mathbf{x} \rVert$.
 :::
 
+::: lean prop:rn-operator-norm-rules
+:::
+
 Phần 1 đến 3 nói rằng chuẩn toán tử là một chuẩn trên các ma trận cỡ $m \times n$, chúng tạo thành không gian $\mathbb{R}^{mn}$. Theo @thm:norms-equivalent, nó tương đương với mọi chuẩn khác trên đó, và @eq:rn-entry-bounds cho các hằng số đối với chuẩn max của các phần tử và đối với chuẩn Frobenius. Phần 4 không có điều tương tự với hầu hết các chuẩn của $\mathbb{R}^{mn}$, và đó là lý do để ưu tiên chuẩn toán tử: Chương 5 dùng nó để chặn đạo hàm của một hàm hợp.
 
 ## Ánh xạ tuyến tính là liên tục
@@ -75,6 +81,9 @@ Nói riêng, nếu $\lVert \mathbf{x}_k - \mathbf{a} \rVert \to 0$ thì $\lVert 
 
 ::: proof
 Theo tính tuyến tính $T\mathbf{x} - T\mathbf{y} = T(\mathbf{x} - \mathbf{y})$, và @eq:rn-operator-inequality chặn chuẩn của nó. Khẳng định thứ hai suy ra từ định lý kẹp (@thm:squeeze).
+:::
+
+::: lean prop:linear-maps-continuous
 :::
 
 Một hàm với $\lVert \mathbf{f}(\mathbf{x}) - \mathbf{f}(\mathbf{y}) \rVert \le L \lVert \mathbf{x} - \mathbf{y} \rVert$ với một $L$ cố định được gọi là [Lipschitz]{.idx}, với hằng số $L$. Vậy mỗi ánh xạ tuyến tính là Lipschitz, với hằng số $\lVert T \rVert$. Theo ngôn ngữ của Chương 2, nó liên tục, thậm chí liên tục đều: với mỗi $\varepsilon > 0$, số $\delta = \varepsilon / \lVert T \rVert$ dùng được tại mọi điểm cùng lúc, khi $T \ne 0$. Trên các không gian vô hạn chiều, một ánh xạ tuyến tính có thể không liên tục, và đây là thêm một chỗ mà số chiều hữu hạn của $\mathbb{R}^n$ giúp ta.

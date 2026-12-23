@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế từ tính đối xứng"
 source: content/D5-coding-theory/11-assmus-mattson/03-asm-transitive.md
-source_hash: "34903dd4"
+source_hash: "e89d72a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một hoán vị $g \in G$ chuyển các chữ cái của một từ sang các v
 Cho $g(T) = T'$. Một tập $B \in \mathcal{S}$ chứa $T$ khi và chỉ khi $g(B)$ chứa $T'$. Vậy $T$ và $T'$ nằm trong cùng một số $\lambda$ phần tử của $\mathcal{S}$. Vì $\mathcal{S}$ khác rỗng và $w \ge t$ nên có một tập con $t$ phần tử nằm trong một phần tử của $\mathcal{S}$. Vậy $\lambda \ge 1$.
 :::
 
+::: lean thm:asm-transitive
+:::
+
 Theo ngôn ngữ của A3, nhóm $G$ tác động trên các tập con $t$ phần tử, và giả thiết nói rằng chúng tạo thành một [[orbit|quỹ đạo]]. Thứ tự của các điểm trong $T$ không đóng vai trò gì, như ví dụ tiếp theo cho thấy.
 
 Xét dạng cyclic của mã $[7, 4]$ trong @ex:cycc-seven, với các vị trí $0, 1, \dots, 6$ modulo 7. Theo @prop:cycc-multiplier, phép dịch $i \mapsto i + 1$ và phép nhân đôi $i \mapsto 2i$ biến mã thành chính nó, và cùng nhau chúng sinh ra một nhóm gồm $7 \cdot 3 = 21$ hoán vị.
@@ -31,6 +34,9 @@ Xét dạng cyclic của mã $[7, 4]$ trong @ex:cycc-seven, với các vị trí
 1. Hiệu của hai vị trí $x \ne y$ là một trong các số $\pm 1, \pm 2, \pm 3$, trong đó dấu phụ thuộc vào thứ tự của $x$ và $y$. Phép nhân đôi biến các cặp có hiệu $\pm 1$ thành các cặp có hiệu $\pm 2$, và biến các cặp này thành các cặp có hiệu $\pm 4 = \mp 3$. Vậy có một ánh xạ $i \mapsto ai$ đưa $\{x, y\}$ về một cặp $\{z, z + 1\}$, và một phép dịch đưa cặp này về $\{0, 1\}$. Nếu $g$ biến một cặp thành $\{0, 1\}$ và $h$ làm điều đó với một cặp khác thì $h^{-1} g$ biến cặp thứ nhất thành cặp thứ hai.
 
 2. Theo @thm:asm-transitive, các giá tạo thành các 2-thiết kế. Mã tương đương với mã Hamming, nên có $7, 7, 1$ từ trọng số $3, 4, 7$. Theo @eq:asm-lambda-s với $s = 0$ và $t = 2$, ta có $\lambda = b \binom{w}{2} / \binom{7}{2}$. Các số này là $7 \cdot 3/21$, $7 \cdot 6/21$ và $21/21$.
+:::
+
+::: lean prop:asm-hamming-designs
 :::
 
 Các phép dịch không đủ ở đây: chúng có ba quỹ đạo trên tập các cặp, mỗi quỹ đạo ứng với một trong các hiệu $\pm 1, \pm 2, \pm 3$. Và 21 ánh xạ không thể biến mỗi cặp có thứ tự trong 42 cặp có thứ tự thành mỗi cặp khác.

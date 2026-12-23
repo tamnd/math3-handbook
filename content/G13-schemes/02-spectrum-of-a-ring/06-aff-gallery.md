@@ -39,7 +39,7 @@ Each basic open set $D(f)$ is an affine scheme. On the line over $k$ every open 
 The plane without the origin as the union of two basic open sets. On $D(x)$ the functions may have a power of $x$ as denominator, and on $D(y)$ a power of $y$. A function on the union is in both rings, and then it has no denominator.
 :::
 
-::: proposition prop:aff-punctured (The punctured plane is not affine)
+::: proposition prop:aff-punctured (The punctured plane is not affine) {lean="none: the proof is long and is left to a later pass"}
 Let $k$ be a field, let $X = \operatorname{Spec} k[x, y]$, let $o$ be the point $(x, y)$, and let $U = X \setminus \{o\}$ with the sheaf $\mathcal{O}_U = \mathcal{O}_X|_U$.
 
 1. The restriction $k[x, y] = \Gamma(X, \mathcal{O}_X) \to \Gamma(U, \mathcal{O}_U)$ is an isomorphism.

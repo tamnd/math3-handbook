@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G12-lie-groups/04-lie-correspondence/solutions.md
-source_hash: "f9ee4689"
+source_hash: "0ff5e29d"
 translator: agent
 reviewed_by: ""
 ---
@@ -187,7 +187,7 @@ Cho $q = a + bi + cj + dk$ với $a^2 + b^2 + c^2 + d^2 = 1$. Hệ số của $i
 
 ```lean
 import Mathlib.Algebra.Quaternion
-import Mathlib.Data.Real.Basic
+import Mathlib.Basic.Real.Basic
 
 open Quaternion
 

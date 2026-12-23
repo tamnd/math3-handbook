@@ -1,7 +1,7 @@
 ---
 title: Nhóm Lorentz
 source: content/G2-classical-geometry/10-hyperboloid/03-hyb-lorentz-group.md
-source_hash: "031dc285"
+source_hash: "a2b6a974"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các chuyển động của mặt cầu là các ma trận trực giao. Các chu
 
 Điều kiện này nói rằng $\langle A x, A y \rangle = \langle x, y \rangle$ với mọi $x$ và $y$. Nó cho $\det A = \pm 1$ và $A^{-1} = J A^{\mathsf{T}} J$, nên $\mathrm{O}(2,1)$ là một nhóm con của $\mathrm{GL}(3, \mathbb{R})$ (@def:grp-general-linear). Một ma trận thuộc nhóm này khi và chỉ khi các cột $c_i$ của nó thỏa $\langle c_i, c_j \rangle = \langle e_i, e_j \rangle$.
 
-::: lemma lem:hyb-keep-sheet (Giữ nguyên tầng)
+::: lemma lem:hyb-keep-sheet (Giữ nguyên tầng) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $A$ thuộc $\mathrm{O}(2,1)$. Nếu $A$ biến một điểm của $\mathbf{H}^2$ vào $\mathbf{H}^2$, thì $A(\mathbf{H}^2) = \mathbf{H}^2$. Vậy $A$ thuộc $\mathrm{O}^+(2,1)$ khi và chỉ khi $a_{33} > 0$.
 :::
 
@@ -26,7 +26,7 @@ Hai họ ma trận làm ví dụ:
 $$R_\theta = \begin{pmatrix} \cos \theta & -\sin \theta & 0 \\ \sin \theta & \cos \theta & 0 \\ 0 & 0 & 1 \end{pmatrix}, \qquad B_t = \begin{pmatrix} \cosh t & 0 & \sinh t \\ 0 & 1 & 0 \\ \sinh t & 0 & \cosh t \end{pmatrix}.$$
 Các cột của $B_t$ thỏa $\langle c_1, c_1 \rangle = \cosh^2 t - \sinh^2 t = 1$, $\langle c_3, c_3 \rangle = -1$ và $\langle c_1, c_3 \rangle = 0$, nên $B_t$ thuộc $\mathrm{O}^+(2,1)$. Nó biến $e_3$ thành $p(t)$, và các công thức cộng cho $B_s B_t = B_{s + t}$. Vật lý gọi $B_t$ là một phép tăng tốc (boost).
 
-::: lemma lem:hyb-transitive (Nhóm đưa mỗi điểm tới mỗi điểm)
+::: lemma lem:hyb-transitive (Nhóm đưa mỗi điểm tới mỗi điểm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nhóm $\mathrm{O}^+(2,1)$ tác động trên $\mathbf{H}^2$ (@def:act-action), và quỹ đạo của $e_3$ là toàn bộ $\mathbf{H}^2$. Nhóm con ổn định của $e_3$ là nhóm các ma trận khối $\operatorname{diag}(Q, 1)$ với $Q$ thuộc $\mathrm{O}(2)$.
 :::
 
@@ -51,7 +51,7 @@ $$r_n(x) = x - 2 \langle x, n \rangle n.$$
 $$\langle r_n x, r_n y \rangle = \langle x, y \rangle - 4 \langle x, n \rangle \langle y, n \rangle + 4 \langle x, n \rangle \langle y, n \rangle \langle n, n \rangle = \langle x, y \rangle.$$
 Nó giữ cố định $n^{\perp}$ và do đó giữ cố định các điểm của $L_n$, và nó thuộc $\mathrm{O}^+(2,1)$ theo @lem:hyb-keep-sheet. Nó biến $n$ thành $-n$, nên $r_n^2 = I$ và $\det r_n = -1$.
 
-::: lemma lem:hyb-swap (Phép phản xạ đổi chỗ hai điểm)
+::: lemma lem:hyb-swap (Phép phản xạ đổi chỗ hai điểm) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Cho $x \ne y$ là hai điểm của $\mathbf{H}^2$. Khi đó $x - y$ có kiểu không gian, và với $n = (x - y) / \sqrt{\langle x - y, x - y \rangle}$, phép phản xạ $r_n$ đổi chỗ $x$ và $y$. Một điểm $z$ thỏa $d(z, x) = d(z, y)$ khi và chỉ khi nó nằm trên $L_n$.
 :::
 
@@ -65,7 +65,7 @@ Vậy $L_n$ là đường trung trực của đoạn thẳng từ $x$ tới $y$ 
 Các điểm $x = p(1.2)$ và $y = p(-0.4)$ trong mặt phẳng $x_2 = 0$. Gương của phép phản xạ đổi chỗ chúng là mặt phẳng $\langle v, x - y \rangle = 0$. Nó gặp hình vẽ theo đường thẳng qua $0$ và trung điểm $m = p(0.4)$, là ảnh gương của đường thẳng chứa $x - y$ qua đường ánh sáng $x_3 = x_1$.
 :::
 
-::: theorem thm:hyb-isometries (Các phép đẳng cự của mặt phẳng hyperbolic)
+::: theorem thm:hyb-isometries (Các phép đẳng cự của mặt phẳng hyperbolic) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi phép đẳng cự hyperbolic $f$, có đúng một ma trận $A$ trong $\mathrm{O}^+(2,1)$ với $f(x) = A x$ với mọi $x$ trong $\mathbf{H}^2$. Vậy các phép đẳng cự tạo thành một nhóm, đẳng cấu với $\mathrm{O}^+(2,1)$.
 :::
 
@@ -77,7 +77,7 @@ và $A p_1$ nằm trong $\mathbf{H}^2$, nên $A$ thuộc $\mathrm{O}^+(2,1)$. Ph
 
 Như trên mặt cầu (@thm:sph-isometries), định lý không giả thiết rằng $f$ tuyến tính.
 
-::: theorem thm:hyb-three-reflections (Ba phép phản xạ)
+::: theorem thm:hyb-three-reflections (Ba phép phản xạ) {lean="none: chứng minh cần mô tả các phép đẳng cự bằng ma trận của nhóm Lorentz, mà thư viện này chưa phát biểu"}
 Mỗi phép đẳng cự hyperbolic là tích của nhiều nhất ba phép phản xạ hyperbolic.
 :::
 

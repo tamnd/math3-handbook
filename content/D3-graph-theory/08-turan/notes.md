@@ -10,7 +10,7 @@ T. Kővári, V. T. Sós and P. Turán proved their bound in 1954 on a matrix pro
 
 ## Where it goes
 
-D7 Extremal Combinatorics proves the Erdős-Stone theorem and the stability theorem with the regularity lemma, and studies the Zarankiewicz problem and hypergraph Turán problems. There even $\pi$ of the complete 3-uniform hypergraph on four vertices is unknown. Chapter 10 gives the spectral form of Turán's theorem. D23 uses incidence geometry to bound and build graphs with no 4-cycle. D11, Chapter 9 uses Mantel and Turán in olympiad problems. Ramsey's theorem of D1, Chapter 14 asks for a clique or an independent set; Turán's theorem asks how many edges force a clique.
+D7 Extremal Combinatorics proves the stability theorem and the Erdős-Stone theorem in its first two chapters, and studies the Zarankiewicz problem and hypergraph Turán problems. There even $\pi$ of the complete 3-uniform hypergraph on four vertices is unknown. Chapter 10 gives the spectral form of Turán's theorem. D23 uses incidence geometry to bound and build graphs with no 4-cycle. D11, Chapter 9 uses Mantel and Turán in olympiad problems. Ramsey's theorem of D1, Chapter 14 asks for a clique or an independent set; Turán's theorem asks how many edges force a clique.
 
 ## Other books
 

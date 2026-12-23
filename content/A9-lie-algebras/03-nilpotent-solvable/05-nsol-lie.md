@@ -46,6 +46,9 @@ Let $V \ne 0$ be a vector space of finite dimension over $\mathbb{C}$, and let $
 Induction on $\dim L$. If $L = 0$, every $v \ne 0$ works with $\lambda = 0$. Let $\dim L \ge 1$ and let the theorem hold for smaller dimensions. Since $L$ is solvable, $[L, L] \ne L$; otherwise $L^{(i)} = L \ne 0$ for all $i$. Choose a subspace $K$ of codimension $1$ in $L$ that contains $[L, L]$. Then $K$ is an ideal, since $[L, K] \subseteq [L, L] \subseteq K$. It is solvable by @prop:nsol-solvable-closed. By induction $K$ has a common eigenvector $w$, with $aw = \lambda(a) w$ for $a \in K$. By @lem:nsol-invariance, the space $W$ of the vectors on which each $a \in K$ acts as $\lambda(a)$ is invariant under $L$, and $w \in W$. Choose $z \in L$ outside $K$, so that $L = K + \mathbb{C}z$. Since $W \ne 0$ and $\mathbb{C}$ is algebraically closed, $z|_W$ has an eigenvector $v \in W$, with $zv = cv$. Then $(a + sz)v = (\lambda(a) + sc)v$ for $a \in K$ and $s \in \mathbb{C}$.
 :::
 
+::: lean thm:nsol-lie
+:::
+
 The proof used two facts about $\mathbb{C}$: its characteristic is $0$, in the lemma, and it is algebraically closed, for the eigenvector of $z$. So it works over every algebraically closed field of characteristic $0$. @fig:nsol-lie-eigenvector shows the last step.
 
 ::: figure fig:nsol-lie-eigenvector {fig=a9-nsol-lie-eigenvector width=0.85}

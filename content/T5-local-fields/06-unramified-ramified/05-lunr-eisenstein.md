@@ -40,7 +40,7 @@ So $g(x)$ is the minimal polynomial of $\Pi$, and $e(L/K) = n$. The value group 
 
 Together with the last section this describes every finite extension with a separable residue extension.
 
-::: corollary cor:lunr-structure (Two steps)
+::: corollary cor:lunr-structure (Two steps) {lean="none: the proof needs the largest unramified subfield, which Mathlib does not have"}
 Let $L/K$ be finite with a separable residue extension. Then $L = K(a, \Pi)$, where $a \in \mathcal{O}_L$ generates $L_0 = K(a)$, its class generates $\ell$ over $k$, and $\Pi$ is a root of an Eisenstein polynomial over $L_0$ of degree $e(L/K)$. We have $\mathcal{O}_L = \mathcal{O}_K[a, \Pi]$.
 :::
 

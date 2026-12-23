@@ -1,14 +1,14 @@
 ---
 title: Định lý cơ bản
 source: content/G2-classical-geometry/05-affine-geometry/04-afg-fundamental.md
-source_hash: "aae188ca"
+source_hash: "87765198"
 translator: agent
 reviewed_by: ""
 ---
 
 Một song ánh afin biến các đường thẳng thành các đường thẳng. Trên $\mathbb{R}$, với số chiều ít nhất là $2$, điều ngược lại cũng đúng.
 
-::: theorem thm:afg-fundamental (Định lý cơ bản của hình học afin)
+::: theorem thm:afg-fundamental (Định lý cơ bản của hình học afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $n \ge 2$, và cho $f \colon \mathbb{R}^n \to \mathbb{R}^n$ là một song ánh biến mỗi đường thẳng thành một đường thẳng. Khi đó $f$ là afin.
 :::
 

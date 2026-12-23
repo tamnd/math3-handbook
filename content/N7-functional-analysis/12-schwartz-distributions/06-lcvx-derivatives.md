@@ -9,6 +9,9 @@ Let $u \in \mathcal{D}'(\Omega)$, and let $\alpha$ be a multi-index. The **deriv
 $$ \langle \partial^\alpha u , \varphi \rangle = (-1)^{|\alpha|} \langle u , \partial^\alpha \varphi \rangle \qquad (\varphi \in C_c^\infty(\Omega)) . $$ {#eq:lcvx-derivative}
 :::
 
+::: lean def:lcvx-derivative
+:::
+
 If $|\langle u, \varphi \rangle| \le C p_m(\varphi)$ on $\mathcal{D}_K$, then $|\langle \partial^\alpha u, \varphi \rangle| \le C p_{m + |\alpha|}(\varphi)$ there. So each distribution has derivatives of all orders, and $\partial^\alpha \partial^\beta u = \partial^{\alpha + \beta} u$. If $g \in C^k(\Omega)$ and $|\alpha| \le k$, then $\partial^\alpha u_g = u_{\partial^\alpha g}$, by integration by parts and Fubini's theorem.
 
 On $\mathbb{R}$, $\langle \delta', \varphi \rangle = - \varphi'(0)$, and in general $\langle \partial^\alpha \delta, \varphi \rangle = (-1)^{|\alpha|} \partial^\alpha \varphi(0)$. So by @prop:lcvx-point-support a distribution supported at $0$ is a finite sum $\sum_{|\alpha| \le m} (-1)^{|\alpha|} c_\alpha \, \partial^\alpha \delta$.
@@ -35,6 +38,9 @@ $$ \langle (\log |x|)', \varphi \rangle = - \int \log |x| \, \varphi'(x) \, dx =
 Integration by parts on $[\varepsilon, \infty)$ and on $(-\infty, -\varepsilon]$ gives
 $$ - \int_{|x| \ge \varepsilon} \log |x| \, \varphi'(x) \, dx = \log \varepsilon \, \big( \varphi(\varepsilon) - \varphi(-\varepsilon) \big) + \int_{|x| \ge \varepsilon} \frac{\varphi(x)}{x} \, dx . $$
 The first term is at most $2 \varepsilon |\log \varepsilon| \sup |\varphi'|$, which tends to $0$. The second tends to $\langle \operatorname{pv} \frac1x, \varphi \rangle$.
+:::
+
+::: lean prop:lcvx-heaviside
 :::
 
 Part 2 is @eq:lcvx-corner again. The derivative sees a jump as a delta, and a corner as a jump of the derivative (@exr:lcvx-jump).
@@ -71,6 +77,9 @@ which tends to $0$.
 Part 2. Since $n \int_0^{1/n} dx = 1$,
 $$ \Big| n \int_0^{1/n} \varphi(x) \, dx - \varphi(0) \Big| \le n \int_0^{1/n} |\varphi(x) - \varphi(0)| \, dx \le \sup_{0 \le x \le 1/n} |\varphi(x) - \varphi(0)| , $$
 which tends to $0$ because $\varphi$ is continuous.
+:::
+
+::: lean prop:lcvx-limits
 :::
 
 @fig:lcvx-delta shows part 2 and Gaussians of shrinking width (@exr:lcvx-approx-identity). @fig:lcvx-sin shows part 1: $\sin(n x)$ converges only at the multiples of $\pi$, yet the pairings tend to $0$.

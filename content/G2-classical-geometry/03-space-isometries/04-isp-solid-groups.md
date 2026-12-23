@@ -6,7 +6,7 @@ A cube can be put back in its box in $24$ ways. In this section we find the rota
 
 Let $P$ be a convex polyhedron. Its symmetry group $\operatorname{Sym}(P)$ is the group of the isometries $g$ with $g(P) = P$, as in @def:grp-symmetry, and its rotation group $\operatorname{Rot}(P)$ is the subgroup of the direct ones. A symmetry maps vertices to vertices, since the vertices are the points of $P$ that are not between two other points of $P$. So it fixes the centroid of the vertices. For the models of @thm:isp-five-solids this centroid is $0$, so each symmetry is a matrix in $O(3)$ and each rotation is a matrix in $SO(3)$.
 
-::: lemma lem:isp-conjugate (Conjugate rotations)
+::: lemma lem:isp-conjugate (Conjugate rotations) {lean="none: this library has not stated it yet"}
 If $g$ is in $SO(3)$, then $g R_{\mathbf{u}, \theta} g^{-1} = R_{g\mathbf{u}, \theta}$.
 :::
 
@@ -20,7 +20,7 @@ So conjugate rotations have the same angle, and the conjugates of a rotation are
 
 A directed edge of $P$ is an edge with a choice of a first end. A polyhedron with $E$ edges has $2E$ directed edges, and a rotation of $P$ maps directed edges to directed edges.
 
-::: proposition prop:isp-order (The order of a rotation group)
+::: proposition prop:isp-order (The order of a rotation group) {lean="none: the statement uses the edges of a convex polyhedron, which this library has not defined yet"}
 Let $P$ be a convex polyhedron with $E$ edges and with $0$ inside it. If a group $G$ of rotations of $P$ moves each directed edge to each other one, then $G = \operatorname{Rot}(P)$ and $|G| = 2E$.
 :::
 
@@ -30,7 +30,7 @@ Let $g$ in $\operatorname{Rot}(P)$ fix the directed edge from $v$ to $w$. Then $
 
 A group $G$ of rotations of $P$ moves each directed edge to each other one when it has two properties. First, it moves each vertex to each other vertex. Second, for a vertex $v$ with $q$ edges, it has a rotation about the axis through $v$ that moves the $q$ edges at $v$ in a cycle. To move the directed edge $(v, w)$ to $(v', w')$, move $v$ to $v'$, then turn about $v'$ until the image of $w$ is $w'$.
 
-::: proposition prop:isp-dual-group (A solid and its dual)
+::: proposition prop:isp-dual-group (A solid and its dual) {lean="none: the statement uses regular polyhedra, which this library has not defined yet"}
 Let $P$ be a regular polyhedron with centre $0$ and dual $P^*$. A rotation of $P$ is a rotation of $P^*$. If a group $G$ of rotations of $P$ moves each directed edge of $P$ to each other one, then $G$ does the same for $P^*$, and $\operatorname{Rot}(P) = \operatorname{Rot}(P^*)$.
 :::
 
@@ -40,7 +40,7 @@ A rotation $g$ of $P$ maps faces to faces and keeps lengths, so it maps the cent
 
 ## The tetrahedral group
 
-::: theorem thm:isp-tetrahedral (The rotations of the tetrahedron)
+::: theorem thm:isp-tetrahedral (The rotations of the tetrahedron) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 The rotation group of the tetrahedron has $12$ elements, and it is isomorphic to $A_4$. It is the **tetrahedral group** $\mathcal{T}$.
 :::
 
@@ -58,7 +58,7 @@ The axes of the tetrahedral group. (a) An axis through a vertex and the centre o
 
 ## The octahedral group
 
-::: theorem thm:isp-octahedral (The rotations of the cube)
+::: theorem thm:isp-octahedral (The rotations of the cube) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 The rotation group of the cube has $24$ elements, and it is isomorphic to $S_4$. It is also the rotation group of the octahedron. It is the **octahedral group** $\mathcal{O}$.
 :::
 
@@ -80,7 +80,7 @@ The four diagonals of the cube, the diagonal through $v_i$ marked $i$. (a) The c
 
 The dodecahedron of @thm:isp-five-solids contains the cube $(\pm 1, \pm 1, \pm 1)$, since these eight points are among its vertices. Each edge of this cube is a diagonal of a pentagonal face. @fig:isp-icosahedron-cubes shows the five cubes that we find in this way.
 
-::: theorem thm:isp-icosahedral (The rotations of the icosahedron)
+::: theorem thm:isp-icosahedral (The rotations of the icosahedron) {lean="none: the statement uses the rotation group of a polyhedron, which this library has not defined yet"}
 The rotation group of the icosahedron has $60$ elements, and it is isomorphic to $A_5$. It is also the rotation group of the dodecahedron. It is the **icosahedral group** $\mathcal{I}$.
 :::
 

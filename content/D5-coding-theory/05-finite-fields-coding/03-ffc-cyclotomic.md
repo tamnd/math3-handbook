@@ -13,6 +13,9 @@ Let $\gcd(n, q) = 1$. The **cyclotomic coset** of $q$ modulo $n$ that contains $
 $$ K_s = \{ s, qs, q^2 s, \dots \} \subseteq \mathbb{Z}/n\mathbb{Z} . $$
 :::
 
+::: lean def:ffc-cyclotomic-coset
+:::
+
 Many books write $C_s$, but in this volume $C$ is a code. Multiplication by $q$ is a permutation of $\mathbb{Z}/n\mathbb{Z}$, and the cosets are its cycles. So they partition $\mathbb{Z}/n\mathbb{Z}$. They are not the cosets of a subgroup.
 
 ::: algorithm alg:ffc-cosets (Cyclotomic cosets)
@@ -21,6 +24,9 @@ Many books write $C_s$, but in this volume $C$ is a code. Multiplication by $q$ 
 3. | $i \leftarrow s$, $K \leftarrow$ the empty list
 4. | while $i$ is not marked: mark $i$, append $i$ to $K$, $i \leftarrow q i \bmod n$
 5. | output $K$
+:::
+
+::: lean alg:ffc-cosets
 :::
 
 ::: example ex:ffc-cosets (Cosets of 2 modulo 15 and 23)

@@ -1,7 +1,7 @@
 ---
 title: "Đại số Banach"
 source: content/N7-functional-analysis/11-banach-algebras/02-gelf-algebras.md
-source_hash: "c04ad194"
+source_hash: "d7d61dd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ reviewed_by: ""
 Một **đại số Banach** là một không gian Banach phức $A$ cùng với một phép nhân $(a, b) \mapsto a b$ có tính kết hợp, song tuyến tính và thỏa mãn
 $$ \lVert a b \rVert \le \lVert a \rVert \, \lVert b \rVert \qquad (a, b \in A) . $$
 Một phần tử đơn vị của $A$ là một phần tử $1$ với $1 a = a 1 = a$ với mỗi $a$ và $\lVert 1 \rVert = 1$. Đại số được gọi là giao hoán nếu $a b = b a$ với mọi $a, b$. Một phần tử $a$ được gọi là khả nghịch nếu $a b = b a = 1$ với một $b \in A$ nào đó, và phần tử đó là nghịch đảo $a^{-1}$ của nó.
+:::
+
+::: lean def:gelf-banach-algebra
 :::
 
 Phần tử đơn vị là duy nhất: nếu $1$ và $1'$ là các phần tử đơn vị, thì $1 = 1 \cdot 1' = 1'$. Bất đẳng thức làm cho phép nhân liên tục: $\lVert a b - a' b' \rVert \le \lVert a - a' \rVert \lVert b \rVert + \lVert a' \rVert \lVert b - b' \rVert$. Trong chương này, mỗi đại số Banach đều có phần tử đơn vị, trừ khi ta nói khác. Một đại số con đóng của $A$ chứa $1$ lại là một đại số Banach.
@@ -51,6 +54,9 @@ $$ b^{-1} - a^{-1} = \big( (1 - c)^{-1} - 1 \big) a^{-1} = \sum_{n=1}^{\infty} c
 với chuẩn nhiều nhất là $\sum_{n \ge 1} q^n \lVert a^{-1} \rVert = \lVert a^{-1} \rVert q / (1 - q)$.
 :::
 
+::: lean prop:gelf-units-open
+:::
+
 Hình cầu của phần 2 có thể chạm tới tập các phần tử không khả nghịch. @fig:gelf-units minh họa điều này trong đại số các ma trận phức cỡ $2 \times 2$ với chuẩn toán tử, cho $a = \operatorname{diag}(2, 1)$, nên $\lVert a^{-1} \rVert = 1$. Hình vẽ mặt phẳng các ma trận đối xứng thực $\begin{pmatrix} 2 + s & t \\ t & 1 + s \end{pmatrix}$. Hiệu của chúng với $a$ có các trị riêng $s \pm t$, nên hình cầu là hình vuông $|s| + |t| < 1$. Các ma trận không khả nghịch thỏa mãn $(2 + s)(1 + s) = t^2$, và đường cong này chạm hình vuông tại $s = -1$, $t = 0$.
 
 ::: figure fig:gelf-units {fig=n7-gelf-units width=0.6}
@@ -73,6 +79,9 @@ Với $|z| > \lVert a \rVert$, viết $z - a = z (1 - a / z)$. Phần tử này 
 Đẳng thức giải thức @prop:sptr-resolvent-identity đúng với cùng chứng minh. Với $f \in A^*$, phần 1 của @lem:sptr-cauchy-riemann đúng cho $g(z) = f(R(z))$, với $f(R(z)^2)$ thay cho $f(R(z)^2 x)$. Giả sử $\sigma(a)$ rỗng. Khi đó chứng minh của @thm:sptr-nonempty cho $f(a^{-1}) = 0$ với mỗi $f \in A^*$. Ở đây $a^{-1} \ne 0$, vì $a a^{-1} = 1 \ne 0$. Một phiếm hàm đạt chuẩn (@exr:hahn-complex-real) cho một $f$ với $f(a^{-1}) = \lVert a^{-1} \rVert \ne 0$, mâu thuẫn.
 :::
 
+::: lean prop:gelf-spectrum
+:::
+
 ::: proposition prop:gelf-radius (Công thức Gelfand)
 Với mỗi $a \in A$,
 $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^n \rVert^{1/n} . $$
@@ -80,6 +89,9 @@ $$ r(a) = \lim_{n \to \infty} \lVert a^n \rVert^{1/n} = \inf_{n \ge 1} \lVert a^
 
 ::: proof
 Chứng minh của @prop:sptr-polynomial-mapping cho $z^n \in \sigma(a^n)$ với $z \in \sigma(a)$, nên $r(a)^n \le r(a^n) \le \lVert a^n \rVert$. Với cận kia, ta theo chứng minh của @thm:sptr-gelfand với $h(z) = z^{n+1} f(R(z))$ và $f \in A^*$. Trung bình của $h$ trên một đường tròn lớn là $f(a^n)$, nên $|f(a^n)| \le C_\rho \rho^{n+1} \lVert f \rVert$. Một phiếm hàm đạt chuẩn với $f(a^n) = \lVert a^n \rVert$ và $\lVert f \rVert = 1$ cho $\lVert a^n \rVert \le C_\rho \rho^{n+1}$ với mỗi $\rho > r(a)$.
+:::
+
+::: lean prop:gelf-radius
 :::
 
 Phổ phụ thuộc vào đại số. Trong $C(\mathbb{T})$, hàm $z$ có nghịch đảo $\overline{z}$, và phổ của nó là $\mathbb{T}$. Trong đại số đĩa, phổ của nó là $\overline{\mathbb{D}}$. Phần 3 của @exr:sptr-gelfand-ring đã chỉ ra điều này cho bao đóng của các đa thức trong $C(\mathbb{T})$, tức là đại số đĩa thu hẹp lên đường tròn, theo nguyên lý môđun cực đại. Mục 11.4 tìm thấy cùng hiện tượng đó cho $e_1$ trong $\ell^1(\mathbb{Z})$ và trong $\ell^1(\mathbb{N})$.
@@ -94,6 +106,9 @@ Cho $A$ là một đại số Banach có đơn vị, trong đó mỗi phần t�
 
 ::: proof
 Cho $a \in A$. Theo @prop:gelf-spectrum, có một $z \in \sigma(a)$. Khi đó $z - a$ không khả nghịch, nên $z - a = 0$ và $a = z 1$.
+:::
+
+::: lean thm:gelf-mazur
 :::
 
 Định lý cần vô hướng phức. Trên trường số thực, $\mathbb{C}$ là một đại số chia Banach có số chiều $2$. Mục 11.3 áp dụng định lý cho các thương của một đại số Banach giao hoán.

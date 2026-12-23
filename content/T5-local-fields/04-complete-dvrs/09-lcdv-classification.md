@@ -4,7 +4,7 @@ title: All local fields
 
 We have met two families of local fields: $\mathbb{Q}_p$ with its finite extensions, and $\mathbb{F}_q((t))$. There are no others.
 
-::: theorem thm:lcdv-classification (Classification of local fields)
+::: theorem thm:lcdv-classification (Classification of local fields) {lean="none: Mathlib has local fields, but not their classification"}
 Let $K$ be a local field with the residue field $\mathbb{F}_q$ of characteristic $p$.
 
 1. If $K$ has characteristic $0$, then $K$ is a finite extension of $\mathbb{Q}_p$. Its degree is $e_Kf$ with $q = p^f$.

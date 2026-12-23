@@ -10,10 +10,16 @@ A map that is not linear stretches different parts of space by different amounts
 Let $U$ and $V$ be open sets in $\mathbb{R}^n$. A **diffeomorphism** from $U$ onto $V$ is a bijection $\boldsymbol{\Phi} \colon U \to V$ such that $\boldsymbol{\Phi}$ is of class $C^1$ on $U$ and the inverse map $\boldsymbol{\Phi}^{-1}$ is of class $C^1$ on $V$.
 :::
 
+::: lean def:diffeomorphism
+:::
+
 ::: definition def:jacobian-determinant (Jacobian determinant)
 Let $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ be differentiable at $\mathbf{u}$. The **Jacobian determinant** of $\boldsymbol{\Phi}$ at $\mathbf{u}$ is $\det J_{\boldsymbol{\Phi}}(\mathbf{u})$, the determinant of its Jacobian matrix (@def:jacobian-matrix). When $\boldsymbol{\Phi}$ maps $(u, v)$ to $(x, y)$, we also write
 $$ \frac{\partial(x, y)}{\partial(u, v)} = \det \begin{bmatrix} \partial x / \partial u & \partial x / \partial v \\ \partial y / \partial u & \partial y / \partial v \end{bmatrix} , $$
 and in the same way in three variables.
+:::
+
+::: lean def:jacobian-determinant
 :::
 
 The Jacobian determinant of a diffeomorphism is never 0. Indeed $\boldsymbol{\Phi}^{-1}(\boldsymbol{\Phi}(\mathbf{u})) = \mathbf{u}$, so the chain rule (@thm:chain-rule-rn) gives $J_{\boldsymbol{\Phi}^{-1}}(\boldsymbol{\Phi}(\mathbf{u})) \, J_{\boldsymbol{\Phi}}(\mathbf{u}) = I$, and the determinants of the two factors have the product 1. Conversely, the inverse function theorem of Chapter 8 (@thm:inverse-function) shows how to find diffeomorphisms. Let $\boldsymbol{\Phi} \colon U \to \mathbb{R}^n$ be of class $C^1$ and one to one, with a Jacobian determinant that is never 0. Then $V = \boldsymbol{\Phi}(U)$ is open, and $\boldsymbol{\Phi}$ is a diffeomorphism from $U$ onto $V$.
@@ -94,6 +100,9 @@ Let $W$ be the interior of $D$. By the inverse function theorem, $\boldsymbol{\P
 For each $k$, let $D_k$ be the union of the cubes of the grid of side $2^{-k}$ that lie in $W$. It is compact and Jordan measurable, and by the theorem, applied to the diffeomorphism on $W$,
 $$ \int_{\boldsymbol{\Phi}(D_k)} f = \int_{D_k} (f \circ \boldsymbol{\Phi}) \, |\det J_{\boldsymbol{\Phi}}| . $$
 A cube of the grid that meets $D$ but does not lie in $W$ meets $\partial D$. So $D \setminus D_k$ lies in the cubes that meet $\partial D$, whose total volume tends to 0 as $k \to \infty$. Their images have a total volume that also tends to 0, by the estimate in the proof of @lem:cov-lipschitz-content-zero. Both integrands are bounded, so both sides tend to the two sides of @eq:cov-formula.
+:::
+
+::: lean cor:cov-boundary
 :::
 
 ## An example

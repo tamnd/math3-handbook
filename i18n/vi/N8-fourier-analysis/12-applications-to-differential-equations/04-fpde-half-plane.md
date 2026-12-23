@@ -1,7 +1,7 @@
 ---
 title: "Phương trình Laplace trong một nửa mặt phẳng"
 source: content/N8-fourier-analysis/12-applications-to-differential-equations/04-fpde-half-plane.md
-source_hash: "ac155b05"
+source_hash: "99738fb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ Cho $U = \{ (x, y) : x \in \mathbb{R}, \ y > 0 \}$ là nửa mặt phẳng trên
 ::: definition def:fpde-half-plane-kernel (Nhân Poisson cho nửa mặt phẳng)
 Ta gọi là **nhân Poisson cho nửa mặt phẳng** họ các hàm
 $$ P_y(x) = \frac{1}{\pi} \, \frac{y}{x^2 + y^2} , \qquad y > 0 , \qquad \text{với } \hat P_y(\xi) = e^{-2\pi y |\xi|} . $$ {#eq:fpde-half-plane-kernel}
+:::
+
+::: lean def:fpde-half-plane-kernel
 :::
 
 N5 viết $Q_y$ cho nhân này. Ta có $P_y > 0$, $\int P_y = \hat P_y(0) = 1$ và $P_y(x) = y^{-1} P_1(x/y)$. Vậy @lem:fpde-means áp dụng được với $\varepsilon = y$. Tích của các thừa số cho $P_y * P_{y'} = P_{y + y'}$. Với $z = x + iy$ ta có $P_y(x) = -\frac1\pi \operatorname{Im} \frac1z$, và hàm này điều hòa trên $U$. Nhân chỉ giảm như $x^{-2}$ (@fig:fpde-half-plane).

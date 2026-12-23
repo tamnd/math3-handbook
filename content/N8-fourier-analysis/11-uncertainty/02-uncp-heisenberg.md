@@ -10,6 +10,9 @@ $$ \mu(f) = \frac{1}{\lVert f \rVert^2} \int_{\mathbb{R}} x \, |f(x)|^2 \, dx , 
 If $xf \notin L^2(\mathbb{R})$, we put $\Delta(f) = \infty$.
 :::
 
+::: lean def:uncp-spread
+:::
+
 The first integral converges by the Cauchy-Schwarz inequality. A translation of $f$ changes $\mu(f)$ but not $\Delta(f)$, and a factor $e^{2\pi i \eta x}$ changes neither.
 
 ## The inequality for Schwartz functions

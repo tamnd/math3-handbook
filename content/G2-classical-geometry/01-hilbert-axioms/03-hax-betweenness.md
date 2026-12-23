@@ -31,7 +31,7 @@ So the ray from $A$ through $B$ holds $A$, the points of the segment $AB$, and t
 Pasch's axiom. The line $\ell$ meets the side $AB$ at $D$ and passes through no corner, so it meets one of the other two sides; here it meets $AC$ at $E$.
 :::
 
-::: lemma lem:hax-pasch-two-sides (A line meets zero or two sides)
+::: lemma lem:hax-pasch-two-sides (A line meets zero or two sides) {lean="none: the proof is long and is left to a later pass"}
 Let $ABC$ be a triangle and $\ell$ a line that passes through none of its corners. Then $\ell$ meets either none of the three sides or exactly two of them.
 :::
 
@@ -45,7 +45,7 @@ The points $A$, $D$, $F$ are not collinear, since the lines $AB$ and $AC$ meet o
 
 Let $\ell$ be a line. Two points $A$ and $B$ not on $\ell$ are on the same side of $\ell$ when $A = B$ or the segment $AB$ does not meet $\ell$.
 
-::: theorem thm:hax-plane-separation (Plane separation)
+::: theorem thm:hax-plane-separation (Plane separation) {lean="none: the proof is long and is left to a later pass"}
 Let $\ell$ be a line. "On the same side of $\ell$" is an equivalence relation on the points not on $\ell$, and it has exactly two classes.
 :::
 
@@ -67,7 +67,7 @@ At most two classes. Let $A \not\sim B$ and $B \not\sim C$; we show $A \sim C$. 
 
 An [angle]{.idx} is the union of two rays with a common vertex that do not lie on one line. For three points $A$, $B$, $C$ that are not collinear, $\angle BAC$ is the union of the ray from $A$ through $B$ and the ray from $A$ through $C$. A point $D$ is in the interior of $\angle BAC$ when two conditions hold, as in @fig:hax-crossbar. The point $D$ is on the same side of the line $AB$ as $C$, and on the same side of the line $AC$ as $B$.
 
-::: theorem thm:hax-crossbar (Crossbar theorem)
+::: theorem thm:hax-crossbar (Crossbar theorem) {lean="none: the proof needs plane separation, which this library has not stated yet"}
 If $D$ is in the interior of $\angle BAC$, then the ray from $A$ through $D$ meets the segment $BC$ at a point between $B$ and $C$.
 :::
 

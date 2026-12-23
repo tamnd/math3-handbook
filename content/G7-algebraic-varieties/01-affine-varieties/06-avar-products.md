@@ -10,6 +10,9 @@ The plane is the product of two lines. For varieties $X \subseteq \mathbb{A}^n$ 
 Let $X \subseteq \mathbb{A}^n$ and $Y \subseteq \mathbb{A}^m$ be affine varieties. The **product of varieties** $X \times Y$ is the set of the points $(p, q) \in \mathbb{A}^{n + m}$ with $p \in X$ and $q \in Y$, with the Zariski topology of $\mathbb{A}^{n + m}$.
 :::
 
+::: lean def:avar-product
+:::
+
 Let $x_1, \dots, x_n$ be the coordinates of $\mathbb{A}^n$ and $y_1, \dots, y_m$ those of $\mathbb{A}^m$. The set $X \times Y$ is closed in $\mathbb{A}^{n + m}$: it is the zero set of the polynomials of $I(X)$ in the $x_i$ and the polynomials of $I(Y)$ in the $y_j$. The projections to $X$ and to $Y$ are polynomial maps. A polynomial map from a variety $Z$ to $X \times Y$ is the same as a pair of polynomial maps $Z \to X$ and $Z \to Y$, since its coordinates are the coordinates of the two maps.
 
 Which functions live on $X \times Y$? From $f \in k[X]$ and $g \in k[Y]$ we get the function $(p, q) \mapsto f(p)g(q)$. Sums of such functions give all polynomial functions, since a monomial in the $x_i$ and $y_j$ is a monomial in the $x_i$ times a monomial in the $y_j$. These sums form the tensor product.

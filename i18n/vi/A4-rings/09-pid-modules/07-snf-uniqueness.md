@@ -1,7 +1,7 @@
 ---
 title: Tính duy nhất
 source: content/A4-rings/09-pid-modules/07-snf-uniqueness.md
-source_hash: "de0b7c1f"
+source_hash: "8a90ea83"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Các ước sơ cấp $p^3, p^2, p^2, p$ của một môđun dưới dạng mộ
 :::
 
 ::: pitfall pit:snf-matrix-not-module (Một ma trận không phải là một môđun)
-Hai ma trận trình bày của cùng một môđun không nhất thiết tương đương. Chúng có thể có cỡ khác nhau, và chúng có thể khác nhau bởi các phần tử khả nghịch trên đường chéo, như $(2)$ và $\operatorname{diag}(1, 2)$. Điều @thm:snf-uniqueness khẳng định là các phần tử không khả nghịch trên đường chéo, và số cột không được thêm vào để làm ma trận thành vuông, là như nhau với mọi ma trận trình bày.
+Hai ma trận trình bày của cùng một môđun không nhất thiết tương đương. Chúng có thể có cỡ khác nhau, và chúng có thể khác nhau bởi các phần tử khả nghịch trên đường chéo, như $(2)$ và $\operatorname{diag}(1, 2)$. Điều @thm:snf-uniqueness khẳng định là về các dạng chuẩn Smith của chúng: các phần tử khác không và không khả nghịch trên đường chéo, mỗi phần tử sai khác một phần tử khả nghịch, và số hàng trừ đi hạng, là như nhau với mọi ma trận trình bày.
 :::
 
 ::: check chk:snf-uniqueness

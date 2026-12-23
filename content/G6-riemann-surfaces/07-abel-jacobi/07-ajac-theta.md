@@ -11,6 +11,9 @@ Let $Z$ be a complex symmetric $g \times g$ matrix whose imaginary part is posit
 $$ \theta(z, Z) = \sum_{n \in \mathbb{Z}^g} \exp\big( \pi i \, n^{\mathsf T} Z n + 2 \pi i \, n^{\mathsf T} z \big) \qquad (z \in \mathbb{C}^g) . $$ {#eq:ajac-theta}
 :::
 
+::: lean def:ajac-theta
+:::
+
 By @prop:ajac-symmetric and @prop:ajac-positive each period matrix of a surface of genus $g \geq 1$ is allowed. For $g = 1$, $Z = (\tau)$ and $z = 0$ we get $\theta(0, \tau) = \sum_n e^{\pi i n^2 \tau}$. The theta function of N5 (@def:gz-theta) has a real argument $t > 0$ and is the value on the imaginary axis: $\sum_n e^{- \pi n^2 t} = \theta(0, it)$. So $t$ there is $-i\tau$ here.
 
 ::: proposition prop:ajac-theta-converges (Convergence)
@@ -19,6 +22,9 @@ The series @eq:ajac-theta converges absolutely and uniformly on each compact sub
 
 ::: proof
 Let $\lambda > 0$ be the smallest eigenvalue of $\operatorname{Im} Z$, and let $|\operatorname{Im} z_i| \leq \eta$ for all $i$. The absolute value of a term is $\exp( - \pi \, n^{\mathsf T} (\operatorname{Im} Z) \, n - 2 \pi \, n^{\mathsf T} \operatorname{Im} z )$. It is at most $\prod_{i=1}^g t(|n_i|)$ with $t(m) = e^{- \pi \lambda m^2 + 2 \pi \eta m}$, since $n^{\mathsf T} (\operatorname{Im} Z) \, n \geq \lambda \sum_i n_i^2$. The quotient $t(m + 1)/t(m) = e^{- \pi \lambda (2m + 1) + 2 \pi \eta}$ tends to $0$, so $\sum_m t(m)$ converges. The sum of the products over $n \in \mathbb{Z}^g$ is $\big( \sum_{m \in \mathbb{Z}} t(|m|) \big)^g < \infty$. This bound does not depend on $z$, and the uniform limit of holomorphic functions is holomorphic in each variable and continuous.
+:::
+
+::: lean prop:ajac-theta-converges
 :::
 
 The proof also bounds the error of a finite sum. The terms with some $|n_i| > N$ have a sum of absolute value at most
@@ -47,6 +53,9 @@ The function $\theta(\cdot, Z)$ is not identically $0$.
 
 ::: proof
 Replace $n$ by $-n$ for the first formula. The second holds since $e^{2 \pi i \, n^{\mathsf T} m} = 1$. For the third, the symmetry of $Z$ gives $n^{\mathsf T} Z n + 2 n^{\mathsf T} (z + Zm) = (n + m)^{\mathsf T} Z (n + m) + 2 (n + m)^{\mathsf T} z - m^{\mathsf T} Z m - 2 m^{\mathsf T} z$. Multiply by $\pi i$, take the exponential and sum over $n + m$ in place of $n$. For the last statement, integrate @eq:ajac-theta term by term over $z \in [0, 1]^g$. Only the term $n = 0$ remains, and the integral is $1$.
+:::
+
+::: lean prop:ajac-theta-periodicity
 :::
 
 The factor in @eq:ajac-quasi-periodicity is never $0$. So the set of the zeros of $\theta(\cdot, Z)$ is invariant under $\Lambda = \mathbb{Z}^g + Z\mathbb{Z}^g$, and it is well defined in $\mathbb{C}^g/\Lambda$.

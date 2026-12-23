@@ -8,7 +8,7 @@ The equation $x^2 = 2$ has the solution $3$ modulo $7$, the solution $10$ modulo
 
 Let $A \to B$ and $A \to R$ be homomorphisms of rings, let $I \subseteq R$ be an ideal with $I^2 = 0$, and let $\varphi : B \to R/I$ be a homomorphism of $A$-algebras. A *lift* of $\varphi$ is a homomorphism of $A$-algebras $\psi : B \to R$ that gives $\varphi$ modulo $I$. The ideal $I$ is a module over $R/I$, and over $B$ through $\varphi$.
 
-::: lemma lem:smo-lifts (Two lifts differ by a derivation)
+::: lemma lem:smo-lifts (Two lifts differ by a derivation) {lean="none: the proof is long and is left to a later pass"}
 If $\psi$ is a lift of $\varphi$, then $\psi' \mapsto \psi' - \psi$ is a bijection from the set of all lifts of $\varphi$ to $\operatorname{Der}_A(B, I) = \operatorname{Hom}_B(\Omega_{B/A}, I)$.
 :::
 
@@ -28,7 +28,7 @@ In the language of schemes, $T = \operatorname{Spec} R$ is a thickening of first
 A test square. The point $T_0$ goes to $X$, and its thickening $T$ goes to $S$. A lift is the diagonal arrow: it tells the small vector on $T$ where to go in $X$.
 :::
 
-::: theorem thm:smo-lifting (Infinitesimal lifting criterion)
+::: theorem thm:smo-lifting (Infinitesimal lifting criterion) {lean="none: the proof is long and is left to a later pass"}
 Let $f : X \to S$ be locally of finite presentation.
 
 1. $f$ is smooth exactly when, for each test square, every point of $T$ has an open neighbourhood $T'$ in $T$ such that $u|_{T_0 \cap T'}$ has a lift $T' \to X$.
@@ -66,7 +66,7 @@ The criterion speaks about morphisms only and not about equations. So it is usef
 
 ## Hensel's lemma
 
-::: corollary cor:smo-hensel (Hensel's lemma for smooth schemes)
+::: corollary cor:smo-hensel (Hensel's lemma for smooth schemes) {lean="none: the proof is long and is left to a later pass"}
 Let $R$ be a complete local ring with maximal ideal $\mathfrak{m}$ and residue field $\kappa$ (@def:acmp-complete-local). Let $X \to \operatorname{Spec} R$ be smooth. Then each $R$-morphism $x_0 : \operatorname{Spec}\kappa \to X$ extends to an $R$-morphism $\operatorname{Spec} R \to X$. If $X$ is étale over $R$, the extension is unique.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: các phép ngập trên ℂ"
 source: content/G13-schemes/10-smooth-morphisms/11-smo-link-g4.md
-source_hash: "a4bc3139"
+source_hash: "754aba8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này dành cho những bạn đọc đã biết các đa tạp từ G4. Kh
 
 Mọi lược đồ trong mục này có kiểu hữu hạn trên $\mathbb{C}$. Với $X = V(h_1, \dots, h_m) \subseteq \mathbb{A}^N_{\mathbb{C}}$, tập $X(\mathbb{C})$ các điểm đóng là một tập con của $\mathbb{C}^N$ và có tôpô thông thường. Một cấu xạ giữa hai lược đồ như vậy được cho bởi các đa thức, nên nó liên tục trên các điểm phức. Do đó tôpô không phụ thuộc vào phép nhúng, và ta có thể dán nó cho mọi $X$. Nếu $X$ trơn trên $\mathbb{C}$ thì $X(\mathbb{C})$ là một đa tạp phức. Với các đa tạp đại số afin, đây là Mục 5.8 của G7 (@sec:tspc-link-g4). Sau đây là khẳng định tương đối.
 
-::: proposition prop:smo-submersion (Phép ngập)
+::: proposition prop:smo-submersion (Phép ngập) {lean="none: phát biểu so sánh với các phép ngập của G4, một liên hệ được để lại cho một lượt sau"}
 Cho $f : X \to S$ là một cấu xạ của các lược đồ trơn trên $\mathbb{C}$ và $x \in X(\mathbb{C})$. Khi đó $f$ trơn tại $x$ khi và chỉ khi ánh xạ chỉnh hình $X(\mathbb{C}) \to S(\mathbb{C})$ là một phép ngập tại $x$. Trong trường hợp này, gần $x$ và trong các tọa độ địa phương thích hợp, nó là một phép chiếu $\mathbb{C}^{e + d} \to \mathbb{C}^e$, trong đó $d$ là số chiều tương đối. Nếu $f$ là étale tại $x$ thì nó là một ánh xạ song chỉnh hình từ một lân cận của $x$ lên một tập mở.
 :::
 

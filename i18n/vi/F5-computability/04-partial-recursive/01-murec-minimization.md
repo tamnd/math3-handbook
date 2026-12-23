@@ -1,12 +1,12 @@
 ---
 title: "Tìm kiếm không bị chặn"
 source: content/F5-computability/04-partial-recursive/01-murec-minimization.md
-source_hash: "c692e897"
+source_hash: "cc7fc2eb"
 translator: agent
 reviewed_by: ""
 ---
 
-Cực tiểu hóa bị chặn của Chương 3 tìm số $y \le z$ nhỏ nhất có một tính chất, và báo $z + 1$ khi không có số nào. Nó luôn dừng. Nhiều phép tìm kiếm trong toán học không có cận nào được biết trước: số $y$ nhỏ nhất với $y^2 > x$ có cận $x$, nhưng phản ví dụ nhỏ nhất cho một giả thuyết thì không có cận nào. Bỏ cận đi, và phép tìm kiếm có thể chạy mãi.
+Cực tiểu hóa bị chặn của Chương 3 tìm số $y \le z$ nhỏ nhất có một tính chất, và báo $z + 1$ khi không có số nào. Nó luôn dừng. Nhiều phép tìm kiếm trong toán học không có cận nào được biết trước: số $y$ nhỏ nhất với $y^2 > x$ có cận $x + 1$, nhưng phản ví dụ nhỏ nhất cho một giả thuyết thì không có cận nào. Bỏ cận đi, và phép tìm kiếm có thể chạy mãi.
 
 ::: definition def:murec-minimization (Phép cực tiểu hóa)
 Cho $f \colon \mathbb{N}^{k + 1} \rightharpoonup \mathbb{N}$ là một hàm bộ phận. **Phép cực tiểu hóa** của $f$ là hàm bộ phận $\mathbb{N}^k \rightharpoonup \mathbb{N}$

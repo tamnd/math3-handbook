@@ -14,6 +14,9 @@ $$ \mathfrak{n}^+ = \bigoplus_{\alpha \in \Phi^+} L_\alpha, \qquad \mathfrak{n}^
 The space $\mathfrak{b}$ is the Borel subalgebra of $\mathfrak{g}$ for $H$ and $\Delta$.
 :::
 
+::: lean def:hwm-borel
+:::
+
 Every root is positive or negative, so the root space decomposition @eq:rtsp-decomposition becomes
 $$ \mathfrak{g} = \mathfrak{n}^- \oplus H \oplus \mathfrak{n}^+ = \mathfrak{n}^- \oplus \mathfrak{b} . $$ {#eq:hwm-triangular}
 
@@ -55,10 +58,16 @@ It is $1$ at $c_i$ and $0$ at the other $c_j$. The operator $P_i(h)$ multiplies 
 Let $V$ be a $\mathfrak{g}$-module and $\lambda \in H^*$. A **highest weight vector** of weight $\lambda$ in $V$ is a nonzero vector $v \in V_\lambda$ with $xv = 0$ for all $x \in \mathfrak{n}^+$. It is also called a maximal vector.
 :::
 
+::: lean def:hwm-maximal-vector
+:::
+
 For $\mathfrak{sl}_2$ with $\Delta = \{\alpha\}$ and $\mathfrak{n}^+ = \mathbb{C}e$ these are the primitive vectors of @def:sltw-primitive.
 
 ::: definition def:hwm-highest-weight-module (Highest weight module)
 A $\mathfrak{g}$-module $V$ is a **highest weight module** of highest weight $\lambda$ if it contains a highest weight vector $v$ of weight $\lambda$ with $V = U(\mathfrak{g})v$.
+:::
+
+::: lean def:hwm-highest-weight-module
 :::
 
 By @exr:pbw-modules, $U(\mathfrak{g})v$ is the smallest submodule that contains $v$. So $v$ generates $V$.

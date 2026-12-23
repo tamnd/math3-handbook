@@ -32,8 +32,14 @@ Choose a basis $v_1, \dots, v_n$ of $V$ whose first $m$ vectors are a basis of $
 So $\omega$ is decomposable if and only if $\dim \ker \mu_\omega \ge r$, that is, if and only if the rank of $\mu_\omega$ is at most $n - r$. The entries of the matrix of $\mu_\omega$ are $0$ or the coordinates of $\omega$ up to sign. The condition on the rank says that all minors of size $n - r + 1$ of this matrix are $0$. These minors are forms in the coordinates of $\omega$, so the image is a projective variety.
 :::
 
+::: lean thm:grsm-embedding
+:::
+
 ::: definition def:grsm-variety (Grassmannian variety)
 Let $0 < r < n$. The image of the map @eq:grsm-embedding is the **Grassmannian variety** $\mathrm{Gr}(r, n)$, a projective variety in $\mathbb{P}^N$. The map itself is the **Plücker embedding**.
+:::
+
+::: lean def:grsm-variety
 :::
 
 From now on we do not distinguish a subspace $W$ and its point $[p_I(W)]$. Another basis of $k^n$ changes the coordinates $p_I$ by an invertible linear map of $\Lambda^r k^n$. So it changes the variety only by a projective map of $\mathbb{P}^N$, and every matrix $g \in \mathrm{GL}_n(k)$ gives an automorphism $W \mapsto g(W)$ of the variety $\mathrm{Gr}(r, n)$. We often use this to put a subspace into a good position.

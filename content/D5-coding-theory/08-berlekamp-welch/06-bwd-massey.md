@@ -14,6 +14,9 @@ The first $L$ terms are the initial state, and they are free. The number $c_L$ m
 The **linear complexity** of a finite sequence $s_0, \dots, s_{M-1}$ is the least $L \ge 0$ such that a register of length $L$ generates it.
 :::
 
+::: lean def:bwd-linear-complexity
+:::
+
 So $0 \le L \le M$. Only a sequence of zeros has $L = 0$. The sequence $0, 0, 0, 1$ has $L = 4$: for $L \le 3$ the equation for $j = 3$ would say $1 = 0$.
 
 The recurrence @eq:ffc-recurrence of a register with the feedback polynomial $f$ of degree $m$ has this form with $c_l = f_{m-l}$. So $C(x) = x^m f(1/x)$ is the reversed polynomial. For $f = x^4 + x + 1$ this is $C = 1 + x^3 + x^4$ (@fig:bwd-lfsr).

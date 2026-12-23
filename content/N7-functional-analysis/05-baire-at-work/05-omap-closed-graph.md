@@ -12,6 +12,9 @@ Let $X$ and $Y$ be normed spaces. The product $X \times Y$ has the norm $\lVert 
 Let $X$ and $Y$ be normed spaces, let $\operatorname{dom} T$ be a subspace of $X$, and let $T \colon \operatorname{dom} T \to Y$ be linear. The graph of $T$ is $\Gamma_T = \{ (x, T x) : x \in \operatorname{dom} T \} \subseteq X \times Y$. The operator $T$ is a **closed operator** if $\Gamma_T$ is closed in $X \times Y$.
 :::
 
+::: lean def:omap-closed-operator
+:::
+
 So $T$ is a closed operator when it has this property: if $x_n \in \operatorname{dom} T$, $x_n \to x$ and $T x_n \to y$, then $x \in \operatorname{dom} T$ and $T x = y$. A bounded operator on all of $X$ is a closed operator. Continuity asks that $T x_n$ converges and has the right limit. Closedness asks only that the limit is right if it exists.
 
 The graph norm of $T$ is $\lVert x \rVert_T = \lVert x \rVert + \lVert T x \rVert$ on $\operatorname{dom} T$. The map $x \mapsto (x, T x)$ is an isometry of $\operatorname{dom} T$ with the graph norm onto $\Gamma_T$. So if $X$ and $Y$ are Banach spaces, then $T$ is a closed operator if and only if the graph norm makes $\operatorname{dom} T$ complete. For this norm $T$ has norm at most $1$, since $\lVert T x \rVert \le \lVert x \rVert_T$. So a closed operator becomes a bounded operator when we give its domain the stronger norm.
@@ -22,6 +25,9 @@ Let $X$ and $Y$ be Banach spaces, and let $T \colon X \to Y$ be a linear map on 
 
 ::: proof
 The graph $\Gamma_T$ is a closed subspace of the Banach space $X \times Y$, so it is a Banach space. The map $\Pi (x, T x) = x$ is linear from $\Gamma_T$ onto $X$, one to one, and bounded, since $\lVert x \rVert \le \lVert x \rVert + \lVert T x \rVert$. So @thm:omap-bounded-inverse gives a bound $C$ for the norm of its inverse $x \mapsto (x, T x)$. Then $\lVert x \rVert + \lVert T x \rVert \le C \lVert x \rVert$, and $\lVert T x \rVert \le C \lVert x \rVert$.
+:::
+
+::: lean thm:omap-closed-graph
 :::
 
 This is the **closed graph theorem**. @fig:omap-closed-graph shows the proof in the plane.
@@ -46,6 +52,9 @@ Let $D f = f'$ with $\operatorname{dom} D = C^1[0, 1]$, as an operator from $C[0
 1. @exr:omap-derivative-closed asks you to prove this part.
 2. Let $f_n(x) = \sin(n x)/n$. Then $\lVert f_n \rVert_\infty \le 1/n$, and $\lVert D f_n \rVert_\infty = \lVert \cos(n x) \rVert_\infty = 1$.
 3. Let $p_n(x) = \sum_{k=0}^n x^k / k!$. Then $p_n \to e^x$ and $p_n' = p_{n-1} \to e^x$ uniformly on $[0, 1]$, but $e^x$ is not a polynomial.
+:::
+
+::: lean prop:omap-derivative-closed
 :::
 
 By part 1, the graph norm $\lVert f \rVert_\infty + \lVert f' \rVert_\infty$ of $D$ makes $C^1[0, 1]$ complete, as Section 5.3 used. @fig:omap-graph shows the functions of part 2. Small functions can have large derivatives, so $D$ is not a bounded operator. But by part 1, $D$ is a closed operator. The closed graph theorem now shows that the domain matters. No closed operator on all of $C[0, 1]$ extends $D$, since the closed graph theorem would give a bound for it, and so for $D$. Part 3 shows that a smaller domain can lose the closedness. The closure of the graph of $D$ on the polynomials is the graph of $D$ on $C^1[0, 1]$. Indeed, for $f \in C^1[0, 1]$, @thm:sw-weierstrass gives polynomials $q_n \to f'$ uniformly, and $p_n(x) = f(0) + \int_0^x q_n$ has $p_n \to f$ and $p_n' = q_n \to f'$. An operator is closable if the closure of its graph is the graph of an operator, its closure.
@@ -74,6 +83,9 @@ A symmetric linear map $T$ defined on all of a Hilbert space $H$ is bounded.
 We show that $T$ is a closed operator. Let $x_n \to x$ and $T x_n \to z$. For each $y \in H$,
 $$ \langle z, y \rangle = \lim_n \langle T x_n, y \rangle = \lim_n \langle x_n, T y \rangle = \langle x, T y \rangle = \langle T x, y \rangle . $$
 So $z = T x$, and @thm:omap-closed-graph shows that $T$ is a bounded operator.
+:::
+
+::: lean thm:omap-hellinger-toeplitz
 :::
 
 This is the **Hellinger-Toeplitz theorem**. A bounded symmetric operator is [[self-adjoint-operator|self-adjoint]]. The theorem has a consequence for physics. In quantum mechanics the position operator $(M f)(x) = x f(x)$ on $L^2(\mathbb{R})$ is symmetric on the functions with $x f \in L^2(\mathbb{R})$, and it is not a bounded operator. By the theorem, no symmetric operator on all of $L^2(\mathbb{R})$ extends it. So the operators of quantum mechanics act only on dense subspaces. N12 studies such operators: closed operators with a dense domain, their adjoints, and their spectral theory.

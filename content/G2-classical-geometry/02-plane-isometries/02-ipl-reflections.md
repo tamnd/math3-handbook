@@ -32,7 +32,7 @@ The point $x$ is fixed exactly when $(x - P) \cdot \mathbf{n} = 0$, that is, whe
 
 The reflections are the building blocks of all isometries. We write a product of maps from right to left: $\sigma_m \sigma_\ell$ applies $\sigma_\ell$ first.
 
-::: theorem thm:ipl-three-reflections (Three reflections theorem)
+::: theorem thm:ipl-three-reflections (Three reflections theorem) {lean="none: the proof is long and is left to a later pass"}
 Each isometry of the plane is a product of at most three reflections. In particular, each isometry is a bijection, and its inverse is an isometry.
 :::
 
@@ -54,7 +54,7 @@ By @thm:ipl-three-point, $g$ is the identity. Multiply $r_3 r_2 r_1 f = \mathrm{
 Three reflections move the triangle $ABC$ onto the congruent triangle $A'B'C'$. The first mirror $m_1$ is the perpendicular bisector of $AA'$. The second mirror $m_2$ passes through $A'$ and moves the image of $B$ to $B'$. The third mirror $m_3$ is the line $A'B'$, and it moves the image of $C$ to $C'$.
 :::
 
-::: corollary cor:ipl-triangles (Congruent triangles)
+::: corollary cor:ipl-triangles (Congruent triangles) {lean="none: the proof needs the three reflections theorem, which this library has not stated yet"}
 Let $ABC$ and $A'B'C'$ be triangles with $|AB| = |A'B'|$, $|BC| = |B'C'|$ and $|CA| = |C'A'|$. Then there is exactly one isometry $f$ with $f(A) = A'$, $f(B) = B'$ and $f(C) = C'$.
 :::
 

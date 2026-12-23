@@ -1,7 +1,7 @@
 ---
 title: "Không gian xạ ảnh n chiều"
 source: content/G7-algebraic-varieties/02-projective-varieties/02-pvar-space.md
-source_hash: "04ff9562"
+source_hash: "9f04546a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Các đường thẳng đi qua $0$ của Mục 1 có nghĩa với mọi số chi
 
 ::: definition def:pvar-space (Không gian xạ ảnh)
 Ta gọi là **không gian xạ ảnh n chiều** $\mathbb{P}^n$ trên $k$ tập các không gian con một chiều của $k^{n + 1}$. Với $a = (a_0, \dots, a_n) \ne 0$ trong $k^{n + 1}$ ta viết $[a]$ hoặc $[a_0 : \dots : a_n]$ cho đường thẳng sinh bởi $a$. Các số $a_0, \dots, a_n$ là các tọa độ thuần nhất của điểm $[a]$.
+:::
+
+::: lean def:pvar-space
 :::
 
 Vậy một điểm có nhiều vectơ tọa độ. Theo định nghĩa
@@ -26,6 +29,9 @@ Cố định một chỉ số $i$. Nếu $a_i \ne 0$, hãy chia cho nó. Khi đ�
 Với $i = 0, \dots, n$, ta gọi là **mảnh afin chuẩn** $U_i$ tập các điểm $[a] \in \mathbb{P}^n$ với $a_i \ne 0$. Ánh xạ
 $$ \varphi_i : U_i \to \mathbb{A}^n , \qquad [a_0 : \dots : a_n] \longmapsto \left( \frac{a_0}{a_i}, \dots, \frac{a_{i - 1}}{a_i}, \frac{a_{i + 1}}{a_i}, \dots, \frac{a_n}{a_i} \right) , $$
 là một song ánh. Ánh xạ ngược của nó đặt số $1$ vào vị trí $i$.
+:::
+
+::: lean def:pvar-piece
 :::
 
 Mỗi điểm có một tọa độ khác không nào đó, nên $\mathbb{P}^n = U_0 \cup \dots \cup U_n$. Một mảnh bỏ sót những gì? Các điểm với $a_i = 0$. Chúng là các đường thẳng đi qua $0$ trong một không gian $n$ chiều, nên chúng tạo thành một bản sao của $\mathbb{P}^{n - 1}$. Trừ khi nói khác, ta đồng nhất $\mathbb{A}^n$ với $U_0$ bởi

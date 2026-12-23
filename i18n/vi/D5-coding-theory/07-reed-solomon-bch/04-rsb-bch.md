@@ -1,7 +1,7 @@
 ---
 title: "Mã BCH"
 source: content/D5-coding-theory/07-reed-solomon-bch/04-rsb-bch.md
-source_hash: "a8c7c6c7"
+source_hash: "1029a279"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Chứng minh trong Mục 7.3 đã dùng một dãy các không điểm liên ti�
 Cho $\gcd(n, q) = 1$, và cho $\alpha$ là một phần tử cấp $n$ trong một mở rộng của $\mathbb{F}_q$. Cho $C \ne \{0\}$ là một mã cyclic độ dài $n$ trên $\mathbb{F}_q$ với tập xác định $T$ đối với $\alpha$. Nếu $T$ chứa $\delta - 1$ số mũ liên tiếp
 $$ b, \ b + 1, \ \dots, \ b + \delta - 2 \pmod n $$
 với một $b \in \mathbb{Z}$ và một $\delta$ nào đó thỏa $2 \le \delta \le n$, thì khoảng cách tối thiểu của $C$ ít nhất là $\delta$.
+:::
+
+::: lean thm:rsb-bch-bound
 :::
 
 Đây là **cận BCH**. Dãy số mũ có thể đi qua chỗ từ $n - 1$ sang 0.
@@ -38,11 +41,14 @@ $$ T = K_b \cup K_{b+1} \cup \dots \cup K_{b + \delta - 2} . $$ {#eq:rsb-bch-set
 Ở đây $K_s$ là lớp kề chia đường tròn của $q$ modulo $n$ chứa $s$.
 :::
 
+::: lean def:rsb-bch
+:::
+
 Nếu ta không nêu số mũ đầu thì $b = 1$. Trong trường hợp đó $0 \notin T$, vì một lớp kề chỉ chứa 0 khi nó là $\{0\}$. Vậy mã chứa từ $11 \cdots 1$ và khác $\{0\}$. Khoảng cách thiết kế thuộc về cách dựng chứ không thuộc về mã. Hai giá trị của $\delta$ có thể cho cùng một mã, và khoảng cách tối thiểu có thể lớn hơn $\delta$. Cận chỉ nói rằng $d \ge \delta$.
 
 Với $q - 1 = n$, các lớp kề chỉ có một phần tử. Khi đó, nếu $q \ge 3$ thì theo @thm:rsb-cyclic-rs, mã BCH với khoảng cách thiết kế $\delta$ là $\operatorname{RS}_q[n, n - \delta + 1]$.
 
-::: proposition prop:rsb-bch-dimension (Số chiều của một mã BCH) {lean="none: rests on thm:cycc-zeros"}
+::: proposition prop:rsb-bch-dimension (Số chiều của một mã BCH) {lean="none: dựa trên thm:cycc-zeros"}
 Cho $m$ là cấp của $q$ modulo $n$. Một mã BCH với khoảng cách thiết kế $\delta$ có số chiều ít nhất là $n - m(\delta - 1)$. Với $q = 2$, $b = 1$ và $\delta = 2t + 1 \le n$, số chiều ít nhất là $n - mt$.
 :::
 
@@ -91,7 +97,7 @@ $$ g = 1 + x^4 + x^6 + x^7 + x^8 . $$
 Cận cho $d \ge 5$, và $g$ là một từ mã trọng số 5. Vậy đây là một mã $[15, 7, 5]$. Với $\delta = 7$, ta thêm $K_5$. Số chiều là 5, và $g = 1 + x + x^2 + x^4 + x^5 + x^8 + x^{10}$ có trọng số 7. Vậy đây là một mã $[15, 5, 7]$. Với độ dài 15 và $d = 5$, cận Hamming cho phép nhiều nhất 270 từ, còn mã thứ nhất có 128 từ.
 :::
 
-::: proposition prop:rsb-hamming-bch (Mã Hamming là mã BCH) {lean="none: rests on prop:cycc-hamming-cyclic"}
+::: proposition prop:rsb-hamming-bch (Mã Hamming là mã BCH) {lean="none: dựa trên prop:cycc-hamming-cyclic"}
 Cho $m \ge 2$ và $n = 2^m - 1$, và cho $\alpha$ sinh ra $\mathbb{F}_{2^m}^\times$. Mã BCH nhị phân độ dài $n$ với khoảng cách thiết kế 3 tương đương với $\operatorname{Ham}(m, 2)$.
 :::
 

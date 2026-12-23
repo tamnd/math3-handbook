@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Perron"
 source: content/G6-riemann-surfaces/09-uniformization/03-unfm-perron.md
-source_hash: "f90f96b7"
+source_hash: "efb99344"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $W$ là một tập con mở liên thông của một mặt Riemann. Một *
 2. nếu $u \in \mathcal{F}$ và $B \subset W$ là một đĩa tọa độ đóng thì $u_B \in \mathcal{F}$.
 
 *Bao trên* của họ là hàm $\sup \mathcal{F}$ có giá trị $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ tại $x$.
+:::
+
+::: lean def:unfm-perron-family
 :::
 
 ::: theorem thm:unfm-perron (Phương pháp Perron) {lean="none: chứng minh cần phép hiệu chỉnh Poisson và nguyên lý Harnack, mà Mathlib không có"}

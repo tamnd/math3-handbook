@@ -82,6 +82,9 @@ Input: $q \ge 2$ and $0 < \delta < \theta$. Output: the lower bound and the uppe
 3. Return $1 - \delta$, $1 - h_q(\delta/2)$, $1 - \delta/\theta$, the right side of @eq:cbd-elias and, for $q = 2$, the right side of @eq:cbd-mrrw as upper bounds.
 :::
 
+::: lean alg:cbd-curves
+:::
+
 ```go file=examples/D5/bounds/bounds.go region=curves
 theta := 1 - 1/float64(q)
 c := Curves{
@@ -102,6 +105,9 @@ return c
 
 ::: definition def:cbd-asymptotically-good (Asymptotically good family)
 Let $C_1, C_2, \dots$ be codes over one fixed alphabet, whose lengths tend to infinity. They form an **asymptotically good family of codes** if there are numbers $R_0 > 0$ and $\delta_0 > 0$ such that every $C_i$ has rate at least $R_0$ and relative distance at least $\delta_0$.
+:::
+
+::: lean def:cbd-asymptotically-good
 :::
 
 Such codes send a fixed fraction of message symbols and correct a fixed fraction of errors at every length. By @thm:cbd-asymptotic they exist for every $q$. We can say more: most linear codes form such families.

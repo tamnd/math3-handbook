@@ -1,7 +1,7 @@
 ---
 title: Các nhóm hữu hạn gồm các phép đẳng cự
 source: content/G2-classical-geometry/03-space-isometries/06-isp-finite-o3.md
-source_hash: "bb1c38bc"
+source_hash: "6c61267e"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $G$ là một nhóm con của $O(3)$, và đặt $H = G \cap SO(3)$. Khi đ�
 
 Phép đối xứng tâm $-I$ giao hoán với mọi ma trận và có định thức $-1$. Nó quyết định cấu trúc của $G$.
 
-::: theorem thm:isp-finite-o3 (Các nhóm con hữu hạn của O(3))
+::: theorem thm:isp-finite-o3 (Các nhóm con hữu hạn của O(3)) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ là một nhóm con hữu hạn của $O(3)$ và $H = G \cap SO(3)$. Khi đó đúng một trong các điều sau xảy ra.
 
 1. $G = H$, một nhóm con hữu hạn của $SO(3)$.

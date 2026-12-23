@@ -1,7 +1,7 @@
 ---
 title: "Không gian với các hàm"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/02-vspc-spaces.md
-source_hash: "7e55cfc0"
+source_hash: "996584f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Một **không gian với các hàm** là một không gian tôpô $X$ cùng v�
 3. *Nghịch đảo.* Nếu $f \in \mathcal{O}_X(U)$ thì $D(f) = \{ p \in U : f(p) \ne 0 \}$ là mở, và $1/f \in \mathcal{O}_X(D(f))$.
 
 Các phần tử của $\mathcal{O}_X(U)$ là các *hàm chính quy* trên $U$.
+:::
+
+::: lean def:vspc-space
 :::
 
 Một *cấu xạ giữa các không gian với các hàm* $\varphi : X \to Y$ là một ánh xạ liên tục với $f \circ \varphi \in \mathcal{O}_X(\varphi^{-1}(V))$ với mọi tập mở $V \subseteq Y$ và mọi $f \in \mathcal{O}_Y(V)$. Như trước, ta viết $\varphi^*f = f \circ \varphi$. Ánh xạ đồng nhất là cấu xạ, và hợp thành của các cấu xạ cũng là cấu xạ. Một đẳng cấu là một cấu xạ song ánh mà ánh xạ ngược cũng là một cấu xạ. Theo điều kiện 2, một ánh xạ là một cấu xạ nếu các thu hẹp của nó lên các tập của một phủ mở của $X$ là các cấu xạ.

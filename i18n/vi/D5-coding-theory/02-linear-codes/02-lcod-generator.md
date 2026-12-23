@@ -1,7 +1,7 @@
 ---
 title: "Ma trận sinh"
 source: content/D5-coding-theory/02-linear-codes/02-lcod-generator.md
-source_hash: "d8d4daf9"
+source_hash: "7356d5b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Ta biết một không gian con khi biết một cơ sở của nó. Ta viết c
 
 ::: definition def:lcod-generator (Ma trận sinh)
 Một **ma trận sinh** của một mã $[n, k]_q$ $C$ với $k \ge 1$ là một ma trận $G$ cỡ $k \times n$ trên $\mathbb{F}_q$ có các hàng tạo thành một cơ sở của $C$.
+:::
+
+::: lean def:lcod-generator
 :::
 
 Vậy $C$ là [[row-space|không gian hàng]] của $G$ (@def:row-space), và $G$ có hạng $k$. Một thông điệp là một hàng $m \in \mathbb{F}_q^k$, và bộ mã hóa tính $mG$, tổ hợp của các hàng với các hệ số $m_1, \dots, m_k$. Ánh xạ này là một song ánh tuyến tính từ $\mathbb{F}_q^k$ đến $C$, vì các hàng là một cơ sở.
@@ -24,7 +27,7 @@ Một mã nhị phân $[400, 200]$ có $2^{200}$ từ mã, nhưng ma trận sinh
 
 Một mã có nhiều ma trận sinh, mỗi cơ sở có thứ tự cho một ma trận. Các phép biến đổi hàng làm đổi cơ sở mà không làm đổi mã.
 
-::: theorem thm:lcod-systematic (Dạng hệ thống) {lean="none: needs a permutation of the positions that brings an information set to the front; the proof with block matrices is long"}
+::: theorem thm:lcod-systematic (Dạng hệ thống) {lean="none: chứng minh cần một hoán vị các vị trí để đưa một tập thông tin lên đầu; phần tính với ma trận khối dài"}
 Cho $C$ là một mã $[n, k]_q$ với $k \ge 1$. Sau một hoán vị thích hợp của $n$ vị trí, $C$ có một ma trận sinh dạng $[\, I_k \mid A \,]$ với một ma trận $A$ cỡ $k \times (n - k)$.
 :::
 
@@ -63,6 +66,9 @@ Với một tập $I$ các vị trí, gọi $G_I$ là ma trận gồm các cột
 Cho $C$ là một mã $[n, k]_q$ có ma trận sinh $G$. Một tập $I$ gồm $k$ vị trí là một **tập thông tin** của $C$ khi $G_I$ khả nghịch.
 :::
 
+::: lean def:lcod-information-set
+:::
+
 Việc chọn $G$ không ảnh hưởng gì, vì mọi ma trận sinh khác là $BG$ với $B$ khả nghịch, và $(BG)_I = B G_I$. Khi $I$ là một tập thông tin, các chữ cái của một từ mã tại $I$ xác định từ mã đó: từ $c_I = m G_I$ ta được $m = c_I G_I^{-1}$ và $c = mG$. Vậy mỗi cách chọn $k$ chữ cái tại $I$ ứng với đúng một từ mã. Khi $G_I$ suy biến, có $m \ne 0$ với $m G_I = 0$, và từ mã khác không $mG$ bằng không trên toàn bộ $I$.
 
 ::: example ex:lcod-information-sets (Các tập thông tin của mã Hamming)
@@ -77,10 +83,16 @@ Theo @thm:lcod-systematic, mọi mã với $k \ge 1$ có một tập thông tin.
 Hai mã tuyến tính $C$ và $C'$ độ dài $n$ trên $\mathbb{F}_q$ là **các mã tương đương** khi $C'$ là tập các từ $(a_1 c_{\pi(1)}, \dots, a_n c_{\pi(n)})$ với $c \in C$. Ở đây $\pi$ là một hoán vị cố định của $\{1, \dots, n\}$, và $a_1, \dots, a_n \in \mathbb{F}_q$ cố định và khác không.
 :::
 
+::: lean def:lcod-equivalent
+:::
+
 Với $q = 2$, các vô hướng đều bằng 1, nên sự tương đương là một hoán vị của các vị trí. Các mã tương đương có cùng $n$, $k$ và $d$, và có cùng số từ mã với mỗi trọng số.
 
 ::: definition def:lcod-automorphism (Nhóm tự đẳng cấu)
 **Nhóm tự đẳng cấu của mã** $C$ trên $\mathbb{F}_2$ có độ dài $n$ là nhóm $\operatorname{Aut}(C)$ gồm các hoán vị của $n$ vị trí đưa $C$ lên chính nó.
+:::
+
+::: lean def:lcod-automorphism
 :::
 
 Để kiểm tra một hoán vị, chỉ cần xét các hàng của $G$, vì ảnh của $C$ được sinh ra bởi các hàng đã hoán vị và có cùng kích thước với $C$.
@@ -91,6 +103,9 @@ Với $q = 2$, các vô hướng đều bằng 1, nên sự tương đương là
 1. với mỗi hoán vị $\pi$ của $n$ vị trí
 2. | với mỗi hàng $g$ của $G$, gọi $g'$ là $g$ với các phần tử được chuyển chỗ theo $\pi$
 3. | nếu $H g'^{\mathsf T} = 0$ với mọi hàng, xuất ra $\pi$
+:::
+
+::: lean alg:lcod-automorphisms
 :::
 
 Ma trận $H$ kiểm tra một từ có thuộc $C$ hay không, như @sec:lcod-parity giải thích.

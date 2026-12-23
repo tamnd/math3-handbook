@@ -16,6 +16,9 @@ is the only codeword whose last $k$ letters are $m_0, \dots, m_{k-1}$.
 Let $\rho = x^r m \bmod g$ (@thm:pring-division). Then $g$ divides $x^r m - \rho$, whose degree is less than $n$, so $c$ is a codeword. The polynomial $\rho$ is 0 or has degree less than $r$. So the positions $r, \dots, n - 1$ hold the message. The difference of two codewords with the same last $k$ letters has degree less than $r$ or is 0. Since $g$ divides it, it is 0.
 :::
 
+::: lean prop:cycc-encoding
+:::
+
 ::: example ex:cycc-encode (A message of four bits)
 Let $g = 1 + x + x^3$ and let the message be $1011$, so $m = 1 + x^2 + x^3$. Modulo $g$ we have $x^3 = 1 + x$, $x^5 = 1 + x + x^2$ and $x^6 = 1 + x^2$. So $x^3 m = x^3 + x^5 + x^6$ has the remainder 1, and the codeword is $1001011$.
 :::
@@ -55,6 +58,9 @@ A scratch on a disk changes letters that are close together.
 
 ::: definition def:cycc-burst (Burst of errors)
 Let $e \ne 0$ be a word of length $n$, with its positions on a circle. The length of $e$ as a **burst of errors** is the least $b$ such that some $b$ consecutive positions $i, i + 1, \dots, i + b - 1$, read modulo $n$, contain all nonzero letters of $e$.
+:::
+
+::: lean def:cycc-burst
 :::
 
 When the positions pass from $n - 1$ to 0, we also call it a cyclic burst (@fig:cycc-burst).

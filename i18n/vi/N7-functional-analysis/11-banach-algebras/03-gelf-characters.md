@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng"
 source: content/N7-functional-analysis/11-banach-algebras/03-gelf-characters.md
-source_hash: "b46364bf"
+source_hash: "6b742842"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Phép lấy giá trị $f \mapsto f(s)$ tại một điểm $s$ của $K$ là m�
 Một **đặc trưng** của $A$ là một ánh xạ tuyến tính $\varphi \colon A \to \mathbb{C}$, không đồng nhất bằng $0$, với $\varphi(a b) = \varphi(a) \varphi(b)$ với mọi $a, b \in A$.
 :::
 
+::: lean def:gelf-character
+:::
+
 Trên $\ell^1(\mathbb{Z})$, ánh xạ $\varphi(x) = \sum_n x_n$ là một đặc trưng, vì tổng của tích chập @eq:gelf-convolution là tích của các tổng. Theo ngôn ngữ của $W$, đây là phép lấy giá trị tại $t = 0$. Kết quả tiếp theo chỉ ra rằng các đặc trưng bị chặn, mà không cần giả thiết liên tục nào.
 
 ::: lemma lem:gelf-character-norm (Các đặc trưng có chuẩn 1)
@@ -20,6 +23,9 @@ Cho $\varphi$ là một đặc trưng của $A$. Khi đó $\varphi(1) = 1$, $\va
 
 ::: proof
 Lấy $a$ với $\varphi(a) \ne 0$. Từ $\varphi(a) = \varphi(a 1) = \varphi(a) \varphi(1)$ ta được $\varphi(1) = 1$. Nếu $b$ khả nghịch, thì $1 = \varphi(b) \varphi(b^{-1})$, nên $\varphi(b) \ne 0$. Bây giờ $\varphi(\varphi(a) - a) = \varphi(a) - \varphi(a) = 0$, nên $\varphi(a) - a$ không khả nghịch, và $\varphi(a) \in \sigma(a)$. Theo @prop:gelf-spectrum, $|\varphi(a)| \le \lVert a \rVert$. Vậy $\lVert \varphi \rVert \le 1$, và $\varphi(1) = 1 = \lVert 1 \rVert$ cho dấu bằng.
+:::
+
+::: lean lem:gelf-character-norm
 :::
 
 ## Iđêan
@@ -43,10 +49,16 @@ Cho $a \notin J$. Tập $J + a A$ là một iđêan lớn hơn $J$, nên nó b�
 Với phần 2, cho $J_0$ là một iđêan thực sự. Các iđêan thực sự chứa $J_0$, sắp thứ tự theo quan hệ bao hàm, có tính chất là mỗi xích có một cận trên, chính là hợp của xích đó. Hợp này là iđêan thực sự, vì nó không chứa $1$. Bổ đề Zorn cho một phần tử tối đại, và đó là một iđêan tối đại. Nếu $a$ không khả nghịch, thì $a A$ là một iđêan không chứa $1$. Nó nằm trong một iđêan tối đại $\ker \varphi$, nên $\varphi(a) = 0$. Ngược lại, nếu $a$ khả nghịch, thì $\varphi(a) \ne 0$ theo chứng minh của @lem:gelf-character-norm.
 :::
 
+::: lean prop:gelf-maximal
+:::
+
 ## Không gian đặc trưng
 
 ::: definition def:gelf-character-space (Không gian đặc trưng)
 Không gian $\Delta(A)$ của $A$ gồm các đặc trưng của $A$, với tôpô yếu-sao của $A^*$ (@def:wtop-weak-star), được gọi là **không gian đặc trưng**. Theo @prop:gelf-maximal, nó song ánh với tập các iđêan tối đại, và nó cũng được gọi là **không gian các iđêan tối đại** của $A$.
+:::
+
+::: lean def:gelf-character-space
 :::
 
 Một lưới $(\varphi_\alpha)$ các đặc trưng hội tụ tới $\varphi$ trong $\Delta(A)$ đúng khi $\varphi_\alpha(a) \to \varphi(a)$ với mỗi $a \in A$. Điều này trang bị cho tập các đặc trưng của một đại số Banach giao hoán tôpô yếu-sao, và định lý Banach-Alaoglu biến nó thành một không gian compact.
@@ -59,6 +71,9 @@ Không gian đặc trưng $\Delta(A)$ là một không gian Hausdorff compact kh
 Theo @lem:gelf-character-norm, $\Delta(A)$ nằm trong hình cầu đơn vị đóng của $A^*$. Hình cầu này compact yếu-sao theo @thm:wtop-alaoglu, mà chứng minh cho vô hướng phức dùng các đĩa thay cho các khoảng. Cho $\psi$ nằm trong bao đóng yếu-sao của $\Delta(A)$. Với $a, b$ cố định, các ánh xạ $\varphi \mapsto \varphi(a b) - \varphi(a) \varphi(b)$ và $\varphi \mapsto \varphi(1)$ liên tục yếu-sao trên $A^*$. Chúng nhận các giá trị $0$ và $1$ trên $\Delta(A)$, nên chúng nhận cùng các giá trị đó tại $\psi$. Do đó $\psi$ nhân tính và $\psi(1) = 1$, nên $\psi \in \Delta(A)$. Vậy $\Delta(A)$ là một tập con đóng của một không gian compact, và nó compact. Tôpô yếu-sao là Hausdorff (Mục 7.4). Iđêan $\{0\}$ là thực sự, nên theo @prop:gelf-maximal nó nằm trong một iđêan tối đại, và có một đặc trưng.
 :::
 
+::: lean thm:gelf-compact-space
+:::
+
 ## Các đặc trưng của C(K)
 
 Với $s \in K$, đặt $\delta_s(f) = f(s)$ trên $C(K)$. Mỗi $\delta_s$ là một đặc trưng. Không có đặc trưng nào khác.
@@ -69,6 +84,9 @@ Cho $K$ là một không gian Hausdorff compact. Các đặc trưng của $C(K)$
 
 ::: proof
 Cho $\varphi$ là một đặc trưng, và $J = \ker \varphi$. Giả sử với mỗi $s \in K$ có một $f_s \in J$ với $f_s(s) \ne 0$. Các tập mở $\{ f_s \ne 0 \}$ phủ $K$, nên hữu hạn trong số chúng, ứng với $s_1, \dots, s_m$, đã phủ nó. Hàm $g = \sum_i \overline{f_{s_i}} \, f_{s_i} = \sum_i |f_{s_i}|^2$ nằm trong $J$ và dương trên $K$. Vậy $g$ khả nghịch trong $C(K)$, điều không thể xảy ra trong một iđêan thực sự. Do đó có một $s$ với $f(s) = 0$ với mỗi $f \in J$, nên $J \subseteq \ker \delta_s$. Cả hai iđêan đều tối đại, nên $J = \ker \delta_s$ và $\varphi = \delta_s$ theo @prop:gelf-maximal. Ánh xạ $s \mapsto \delta_s$ là một đồng phôi lên ảnh của nó theo @prop:wtop-dirac, và ảnh của nó là toàn bộ $\Delta(C(K))$.
+:::
+
+::: lean prop:gelf-ck-characters
 :::
 
 Vậy không gian $K$ có thể đọc ra từ đại số $C(K)$. @fig:gelf-characters vẽ bản sao của $K = [0, 1]$ trong không gian đối ngẫu. Mỗi phiếm hàm $\varphi$ được vẽ thành điểm $(\varphi(u_1), \varphi(u_2))$, với $u_1(s) = s$ và $u_2(s) = s^2$.

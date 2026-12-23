@@ -1,7 +1,7 @@
 ---
 title: "Hệ tham số"
 source: content/A7-commutative-algebra/09-hilbert-samuel/07-hsam-parameters.md
-source_hash: "b8227c4d"
+source_hash: "0e1743f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Theo định lý chiều, một vành địa phương Noether có số chiều $
 
 ::: definition def:hsam-parameters (Hệ tham số)
 Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether có số chiều $d$. Một **hệ tham số** của $A$ là một dãy gồm $d$ phần tử $x_1, \dots, x_d \in \mathfrak{m}$ sinh ra một iđêan định nghĩa của $A$.
+:::
+
+::: lean def:hsam-parameters
 :::
 
 Các phần tử này không nhất thiết sinh ra $\mathfrak{m}$. Chúng phải cắt ra điểm đóng, nên $A/(x_1, \dots, x_d)$ phải có độ dài hữu hạn. Nếu $d = 0$, dãy rỗng là hệ tham số duy nhất. Trong $k[x_1, \dots, x_r]_{(x_1, \dots, x_r)}$, các biến tạo thành một hệ tham số, và các lũy thừa $x_1^{a_1}, \dots, x_r^{a_r}$ bất kỳ với $a_i \ge 1$ cũng vậy.
@@ -26,6 +29,9 @@ Cho $(A, \mathfrak{m}, k)$ là một vành địa phương Noether có số chi�
 1. Đây là đẳng thức $\delta(A) = \dim A$ của @thm:hsam-dimension.
 2. Áp dụng phần 1 của @prop:hsam-hypersurface $i$ lần.
 3. Đặt $B = A/(x_1, \dots, x_i)$. Cho $x_1, \dots, x_d$ là một hệ tham số. Khi đó chia $B$ cho $d - i$ phần tử cho một vành có số chiều $0$, nên phần 2 cho $B$ kéo theo $0 \ge \dim B - (d - i)$. Cùng với phần 2 cho $A$, ta có $\dim B = d - i$. Ngược lại, cho $\dim B = d - i$. Theo phần 1 cho $B$, có $x_{i + 1}, \dots, x_d \in \mathfrak{m}$ với ảnh tạo thành một hệ tham số của $B$. Khi đó $A/(x_1, \dots, x_d)$ có độ dài hữu hạn, nên $x_1, \dots, x_d$ là một hệ tham số của $A$.
+:::
+
+::: lean prop:hsam-parameters-exist
 :::
 
 Theo phần 3 và @prop:hsam-hypersurface, một phần tử $f \in \mathfrak{m}$ không là ước của không là phần tử đầu tiên của một hệ tham số.

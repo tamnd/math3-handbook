@@ -12,6 +12,9 @@ The Fejér means damp every coefficient except $\hat f(0)$. A delayed mean keeps
 For $N \ge 0$ the **de la Vallée Poussin kernel** is $T_N = 2 F_{2N+1} - F_N$, where $F_N$ is the Fejér kernel.
 :::
 
+::: lean def:fwrk-vallee-poussin
+:::
+
 By part 2 of @prop:fejr-fejer-formula, the coefficients of $T_N$ are
 $$ \hat T_N(n) = \begin{cases} 1 & |n| \le N + 1 , \\ 2 - \frac{|n|}{N + 1} & N + 1 \le |n| \le 2N + 2 , \\ 0 & |n| \ge 2N + 2 . \end{cases} $$ {#eq:fwrk-vallee-poussin}
 So $T_N * f = 2 \sigma_{2N+1} f - \sigma_N f$, which is the average of the partial sums $S_k f$ for $N + 1 \le k \le 2N + 1$. This average starts late, hence the name delayed mean. @exr:fejr-vallee-poussin showed that $(T_N)$ is a sequence of good kernels with the bound $A = 3$, although $T_N$ takes negative values. @fig:fwrk-vallee-poussin compares $T_5$ with $F_5$ and with the Dirichlet kernel $D_5$.

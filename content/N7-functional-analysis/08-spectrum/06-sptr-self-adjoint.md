@@ -13,6 +13,9 @@ The **numerical range of the operator** $T$ is the set
 $$ W(T) = \{ \langle x, T x \rangle : x \in H, \ \lVert x \rVert = 1 \} . $$
 :::
 
+::: lean def:sptr-numerical-range
+:::
+
 By the Cauchy-Schwarz inequality, $W(T)$ lies in the closed disc of radius $\lVert T \rVert$. Each eigenvalue $z$ lies in $W(T)$: for a unit eigenvector $x$, $\langle x, T x \rangle = z$. If $T$ is self-adjoint, then $\langle x, T x \rangle = \langle T x, x \rangle$, which is the conjugate of $\langle x, T x \rangle$. So $W(T)$ is real.
 
 Toeplitz and Hausdorff proved that $W(T)$ is convex. For matrices this is @exr:cip-numerical-range, and @exr:sptr-toeplitz-hausdorff extends it to bounded operators. For a $2 \times 2$ matrix, $W(A)$ is a filled ellipse with the eigenvalues as foci (@exr:spec-numerical-range-normal). @fig:sptr-numerical-range shows it for
@@ -52,6 +55,9 @@ $$ a = \inf \{ \langle x, T x \rangle : \lVert x \rVert = 1 \} , \qquad b = \sup
 Then $\sigma(T) \subseteq [a, b]$, and both $a$ and $b$ lie in $\sigma(T)$. In particular, $\sigma(T)$ is real.
 :::
 
+::: lean thm:sptr-self-adjoint
+:::
+
 @exr:sptr-self-adjoint gives the proof, with the lower bound $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$.
 
 For a symmetric $2 \times 2$ matrix the numbers $a$ and $b$ are the two eigenvalues. @fig:sptr-self-adjoint shows the matrix with the rows $(2, 1)$ and $(1, 0)$. On the unit vector $x = (\cos\theta, \sin\theta)$,
@@ -74,6 +80,9 @@ $$ \langle x + y, T (x + y) \rangle - \langle x - y, T (x - y) \rangle = 2 \lang
 By the parallelogram law the left side has the modulus at most $c (\lVert x + y \rVert^2 + \lVert x - y \rVert^2) = 4 c$. If $T x \ne 0$, take $y = T x/\lVert T x \rVert$. Then $\operatorname{Re} \langle y, T x \rangle = \lVert T x \rVert \le c$. So $\lVert T \rVert \le c$.
 :::
 
+::: lean prop:sptr-numerical-norm
+:::
+
 ## Normal operators
 
 A self-adjoint operator is normal, and so is a unitary operator, with $U^* U = U U^* = I$. A normal operator shares two facts with a normal matrix.
@@ -92,6 +101,9 @@ For part 1, $\lVert T x \rVert^2 = \langle T x, T x \rangle = \langle x, T^* T x
 For part 2, let $z - T$ be one to one. By part 1, $\overline{z} - T^*$ is one to one, so the range of $z - T$ is dense by @prop:sptr-kernel-range. So $z \notin \sigma_r(T)$.
 
 For part 3, apply part 1 to the vector $T x$: $\lVert T^2 x \rVert = \lVert T^* T x \rVert$. So $\lVert T^2 \rVert = \lVert T^* T \rVert = \lVert T \rVert^2$ by @thm:sptr-adjoint. Each power of $T$ is normal, so by induction $\lVert T^{2^k} \rVert = \lVert T \rVert^{2^k}$. Along the powers $n = 2^k$, Gelfand's formula (@thm:sptr-gelfand) gives $r(T) = \lVert T \rVert$.
+:::
+
+::: lean thm:sptr-normal-radius
 :::
 
 For the self-adjoint operator $M$, this gives $r(M) = \lVert M \rVert = 1$. For $V$ it gives a test: $r(V) = 0 < 2/\pi = \lVert V \rVert$, so $V$ is not normal. The right shift is not normal either, since $S^* S = I$ and $S S^* \ne I$, and indeed it has a residual spectrum.

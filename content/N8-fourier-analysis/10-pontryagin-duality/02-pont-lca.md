@@ -8,6 +8,9 @@ A [[topological-group|topological group]] is a group with a topology for which t
 A **locally compact abelian group**, or LCA group, is an abelian topological group whose topology is Hausdorff and locally compact.
 :::
 
+::: lean def:pont-lca
+:::
+
 We write $G$ additively, with the neutral element $0$. The translate of a function $f$ on $G$ by $h \in G$ is $\tau_h f(x) = f(x - h)$.
 
 The **circle group** $\mathbb{T}$ is the group $\mathbb{R}/2\pi\mathbb{Z}$ with the quotient topology. The map $\theta \mapsto e^{i\theta}$ identifies it with the group of the complex numbers of modulus $1$ under multiplication, which is the circle group of A3 and N6. For points of $\mathbb{T}$ we add angles. For the values of a wave we use the complex number, so a map into $\mathbb{T}$ is a function with values of modulus $1$.

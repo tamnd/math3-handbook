@@ -10,6 +10,9 @@ The last proof used the multiples of one root $\alpha$. Now we take a second roo
 Let $\alpha, \beta \in \Phi$ with $\beta \neq \pm\alpha$. The **root string** of $\beta$ along $\alpha$ is the set of the roots of the form $\beta + i\alpha$ with $i \in \mathbb{Z}$.
 :::
 
+::: lean def:rtsp-string
+:::
+
 By @thm:rtsp-dim-one no $\beta + i\alpha$ is $0$, since $\beta$ is not a multiple of $\alpha$.
 
 ::: proposition prop:rtsp-string (Strings have no gaps)
@@ -30,6 +33,9 @@ Let $K$ be the sum of the spaces $L_{\beta + i\alpha}$ with $i \in \mathbb{Z}$. 
 3. Take an eigenvalue of $h$ on $V(m)$ other than $m$. By @eq:sltw-action the element $e$ maps its eigenspace onto the eigenspace of the next larger eigenvalue, since the factor there is not $0$. If $\alpha + \beta$ is a root, then the eigenvalue of $L_\beta$ is not the largest. So $\operatorname{ad} e_\alpha$ maps $L_\beta$ onto $L_{\alpha + \beta}$.
 :::
 
+::: lean prop:rtsp-string
+:::
+
 The number of roots in the string is $r + q + 1 = m + 1$. For $\mathfrak{sl}_3$ with $\alpha = \varepsilon_1 - \varepsilon_2$ and $\beta = \varepsilon_2 - \varepsilon_3$, the string is $\beta, \alpha + \beta$. So $r = 0$, $q = 1$ and $\beta(h_\alpha) = -1$, which is the value of $h_2 - h_3$ at $\operatorname{diag}(1, -1, 0)$.
 
 @fig:rtsp-string shows a longer string. It occurs in a Lie algebra of dimension $14$, called $G_2$. In its root picture there are two roots $\alpha_1$ and $\alpha_2$ such that the string of $\alpha_2$ along $\alpha_1$ has four roots.
@@ -44,6 +50,9 @@ Let $\alpha, \beta \in \Phi$. Then $\beta(h_\alpha) \in \mathbb{Z}$, and $\beta 
 
 ::: proof
 For $\beta = \pm\alpha$ the number is $\pm2$, and $\beta - \beta(h_\alpha)\alpha = -\beta$ is a root. For $\beta \neq \pm\alpha$ the number is $r - q$, and $\beta - (r - q)\alpha$ is in the string, since $-r \leq q - r \leq q$.
+:::
+
+::: lean cor:rtsp-reflection-closed
 :::
 
 In the string the root $\beta + i\alpha$ goes to $\beta + (q - r - i)\alpha$. So the map $\gamma \mapsto \gamma - \gamma(h_\alpha)\alpha$ turns each string around. In $V(m)$ this is the symmetry between the eigenvalues $k$ and $-k$.

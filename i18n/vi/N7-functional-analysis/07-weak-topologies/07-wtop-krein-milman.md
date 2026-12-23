@@ -1,7 +1,7 @@
 ---
 title: Điểm cực biên và định lý Krein-Milman
 source: content/N7-functional-analysis/07-weak-topologies/07-wtop-krein-milman.md
-source_hash: "d9491b8b"
+source_hash: "d531205e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một đa giác lồi là bao lồi của các đỉnh của nó, và một hìn
 
 ::: definition def:wtop-extreme (Điểm cực biên)
 Cho $A$ là một tập con lồi của một không gian vectơ. **Các điểm cực biên của tập lồi** $A$ là các điểm $u \in A$ có tính chất sau: nếu $u = (1 - t) y + t z$ với $y, z \in A$ và $0 < t < 1$, thì $y = z = u$. Ta viết $\operatorname{ext} A$ cho tập các điểm cực biên của $A$.
+:::
+
+::: lean def:wtop-extreme
 :::
 
 Chỉ cần kiểm tra $t = \frac12$, như trong @sec:bsp-isomorphism. Nếu $u = (1 - t) y + t z$ với $y \ne z$ và $t \le \frac12$, thì $u$ là trung điểm của $y$ và $y + 2t (z - y)$, hai điểm nằm trên đoạn thẳng từ $y$ đến $z$. Trường hợp $t > \frac12$ cũng vậy, với $y$ và $z$ đổi chỗ cho nhau.
@@ -72,6 +75,9 @@ Bước 2. Sắp thứ tự các mặt theo quan hệ bao hàm. Giao của một
 Bước 3. Gọi $A_0$ là bao đóng của $\operatorname{conv}(\operatorname{ext} A)$ trong $E$. Nó lồi, và $A_0 \subseteq A$, vì $A$ lồi và đóng trong không gian Hausdorff $E$ (@thm:tcpt-compact-closed). Giả sử $p \in A \setminus A_0$, và lấy $\psi \in \Lambda$ với $\psi(p) > \sup_{A_0} \psi$. Mặt $A_\psi$ của bước 1 là compact và lồi. Áp dụng bước 2 cho $A_\psi$ thay cho $A$, ta được một điểm cực biên $u$ của $A_\psi$. Nó là một điểm cực biên của $A$: nếu $u = (1 - t) y + t z$ với $y, z \in A$, thì $y, z \in A_\psi$, vì $A_\psi$ là một mặt của $A$, nên $y = z = u$. Do đó $u \in A_0$. Nhưng $\psi(u) = \max_A \psi \ge \psi(p) > \sup_{A_0} \psi$, điều này sai. Vậy $A_0 = A$.
 :::
 
+::: lean thm:wtop-krein-milman
+:::
+
 @fig:wtop-krein-milman minh họa các bước cho một tập trong mặt phẳng. Cùng với định lý Banach-Alaoglu, định lý này áp dụng được cho $\overline{B}_{X^*}$ với mọi không gian định chuẩn $X$. Trong một không gian phản xạ, nó áp dụng được cho $\overline{B}_X$ theo @thm:wtop-reflexive-ball.
 
 ::: figure fig:wtop-krein-milman {fig=n7-wtop-krein-milman width=0.95}
@@ -92,6 +98,9 @@ $$ \mu = a \, \frac{\mu_U}{a} + (1 - a) \, \frac{\mu_{K \setminus U}}{1 - a} , $
 và hai độ đo ở vế phải có chuẩn $1$ và khác nhau. Vậy mọi tập mở thỏa $|\mu|(U) \in \{ 0, 1 \}$. Nếu mỗi điểm của $K$ có một lân cận mở $U$ với $|\mu|(U) = 0$, thì hữu hạn lân cận trong số đó phủ $K$, và $|\mu|(K) = 0$. Vậy có một $t$ sao cho $|\mu|(U) = 1$ với mọi tập mở $U \ni t$. Độ đo $|\mu|$ chính quy ngoài (@def:rmk-radon), nên $|\mu|(\{t\}) = 1$ và $|\mu|(K \setminus \{t\}) = 0$. Do đó $\mu = \mu(\{t\}) \, \delta_t$ với $|\mu(\{t\})| = 1$.
 :::
 
+::: lean prop:wtop-extreme-ck
+:::
+
 Với vô hướng phức, cùng chứng minh đó cho thấy các điểm cực biên là các độ đo $a \, \delta_t$ với $t \in K$, $a \in \mathbb{C}$ và $|a| = 1$. Trong phần thứ nhất, $1$ là một điểm cực biên của hình tròn đơn vị đóng của $\mathbb{C}$, nên ta lại có $\mu(\{t\}) = \nu(\{t\}) = 1$.
 
 Theo @thm:wtop-alaoglu và @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ là bao đóng yếu-sao của các tổ hợp $\sum_i b_i \delta_{t_i}$ với $\sum_i |b_i| \le 1$. Vậy mỗi độ đo có dấu có biến phân toàn phần không quá $1$ là giới hạn yếu-sao của một lưới các độ đo có hữu hạn nguyên tử, như các tổng Riemann của Mục 7.4 đối với độ đo Lebesgue.
@@ -106,6 +115,9 @@ Theo @thm:wtop-alaoglu và @thm:wtop-krein-milman, $\overline{B}_{C(K)^*}$ là b
 Phần 1 suy ra từ @thm:wtop-alaoglu và @thm:wtop-krein-milman. Với $c_0$, phần 2 được chứng minh trong @sec:bsp-isomorphism, và @fig:wtop-ball-c0 nhắc lại lập luận. Trong $L^1[0, 1]$, cho $\lVert f \rVert_1 < 1$. Khi đó $f$ là trung điểm của các hàm $f + \varepsilon$ và $f - \varepsilon$, với hằng số $\varepsilon = 1 - \lVert f \rVert_1$. Cho $\lVert f \rVert_1 = 1$. Hàm $I(s) = \int_0^s |f|$ liên tục, với $I(0) = 0$ và $I(1) = 1$, nên $I(s) = \frac12$ với một $s$ nào đó. Đặt $f_1 = 2 f \mathbb{1}_{[0, s]}$ và $f_2 = 2 f \mathbb{1}_{(s, 1]}$, với các hàm chỉ thị của hai khoảng. Khi đó $\lVert f_1 \rVert_1 = \lVert f_2 \rVert_1 = 1$, $f_1 \ne f_2$, và $f = \frac12 (f_1 + f_2)$.
 
 Với phần 3, một đẳng cấu đẳng cự $V$ từ $Z$ lên $Y^*$ ánh xạ $\overline{B}_Z$ lên $\overline{B}_{Y^*}$ và bảo toàn các tổ hợp lồi. Vậy nó ánh xạ điểm cực biên thành điểm cực biên, và các phần 1 và 2 cho thấy $Z$ không là $c_0$ cũng không là $L^1[0, 1]$.
+:::
+
+::: lean prop:wtop-c0-not-dual
 :::
 
 ::: figure fig:wtop-ball-c0 {fig=n7-wtop-ball-c0 width=0.95}
@@ -126,6 +138,9 @@ Gọi $W$ là tập các $\mu \in \overline{B}_{C(K)^*}$ thỏa $\int g \, d\mu 
 Cho $h \in \mathcal{A}$ với $\lVert h \rVert_\infty \le 1$, và đặt $g = \frac14 (h + 2)$, nên $g \in \mathcal{A}$ và $\frac14 \le g \le \frac34$. Đặt $a = \int g \, d|\mu|$, nên $\frac14 \le a \le \frac34$. Các độ đo $\mu_1 = g \mu / a$ và $\mu_2 = (1 - g) \mu / (1 - a)$ có chuẩn $1$, theo @prop:radn-density-parts. Chúng nằm trong $W$, vì $\int v g \, d\mu = 0$ với $v \in \mathcal{A}$, do $v g \in \mathcal{A}$. Và $\mu = a \mu_1 + (1 - a) \mu_2$. Vì $\mu$ là điểm cực biên, $\mu_1 = \mu$, nên $(g - a) \mu = 0$ và $\int |g - a| \, d|\mu| = 0$. Do đó $|\mu|$ bằng $0$ trên tập mở $\{ g \ne a \}$, nơi $h$ khác hằng số $4 a - 2$.
 
 Với mỗi $h$ như vậy, đặt $r_h = 4 a - 2$, và gọi $P$ là tập các điểm $t$ thỏa $h(t) = r_h$ với mọi $h$ như vậy. Phần bù của $P$ là hợp của các tập mở có độ đo $|\mu|$ bằng $0$. Mỗi tập con compact của phần bù nằm trong hợp của hữu hạn tập trong số đó, nên nó có độ đo $0$, và $|\mu|(K \setminus P) = 0$ theo tính chính quy trong (@def:rmk-radon). Vậy $P$ khác rỗng. Mỗi $h$ là hằng trên $P$, và $\mathcal{A}$ tách điểm, nên $P = \{ t \}$ với một điểm $t$. Khi đó $|\mu| = \delta_t$, và $\mu = \pm \delta_t$. Nhưng $1 \in \mathcal{A}$ và $\int 1 \, d\mu = \pm 1 \ne 0$. Mâu thuẫn này cho thấy $\mathcal{A}$ trù mật.
+:::
+
+::: lean thm:wtop-de-branges
 :::
 
 Chứng minh này không tìm ra xấp xỉ nào. Nó chỉ ra rằng một phiếm hàm triệt tiêu trên $\mathcal{A}$ thì triệt tiêu trên $C(K)$, và các điểm cực biên làm cho độ đo đủ đơn giản để thấy điều này. N3 cần một không gian mêtric compact, còn chứng minh này áp dụng được trên mọi không gian Hausdorff compact.

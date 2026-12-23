@@ -1,7 +1,7 @@
 ---
 title: Đường đối cực và các định lý Pascal và Brianchon
 source: content/G2-classical-geometry/09-projective-maps/06-pmap-pascal.md
-source_hash: "cd7ed6f9"
+source_hash: "bd4ec704"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một cônic cho một ánh xạ từ điểm đến đường thẳng. Nhờ n�
 
 Vì $S$ khả nghịch, mọi đường thẳng là đường đối cực của đúng một điểm: đường thẳng $[l]$ là đường đối cực của $[S^{-1} l]$.
 
-::: proposition prop:pmap-polar-symmetry (Đường đối cực và tiếp tuyến)
+::: proposition prop:pmap-polar-symmetry (Đường đối cực và tiếp tuyến) {lean="none: thư viện này chưa phát biểu kết quả này"}
 1. Điểm $Q$ nằm trên đường đối cực của $P$ khi và chỉ khi $P$ nằm trên đường đối cực của $Q$.
 2. Nếu $P$ nằm trên $C$, đường đối cực của nó chỉ cắt $C$ tại $P$, và mọi đường thẳng khác qua $P$ cắt $C$ tại một điểm thứ hai. Vậy đường đối cực của $P$ là tiếp tuyến tại $P$.
 3. Nếu $P$ không nằm trên $C$ và đường đối cực của nó cắt $C$ tại $T_1$ và $T_2$, thì $PT_1$ và $PT_2$ là các tiếp tuyến tại $T_1$ và $T_2$.
@@ -38,7 +38,7 @@ Với đường tròn đơn vị, với $S = \operatorname{diag}(1, 1, -1)$, đ�
 
 Sáu điểm phân biệt $A, B, C, D, E, F$ của một cônic, lấy theo thứ tự này, tạo thành một hình lục giác, như trong @fig:pmap-pascal, với các cạnh $AB$, $BC$, $CD$, $DE$, $EF$ và $FA$. Các cạnh $AB$ và $DE$ là hai cạnh đối nhau, $BC$ và $EF$ cũng vậy, và $CD$ và $FA$ cũng vậy. Hai cạnh đối nhau là hai đường thẳng phân biệt, vì một đường thẳng cắt một cônic tại nhiều nhất hai điểm.
 
-::: theorem thm:pmap-pascal (Định lý Pascal)
+::: theorem thm:pmap-pascal (Định lý Pascal) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $A, B, C, D, E, F$ là sáu điểm phân biệt của một cônic xạ ảnh. Khi đó các điểm $X = AB \cap DE$, $Y = BC \cap EF$ và $Z = CD \cap FA$ nằm trên một đường thẳng.
 :::
 
@@ -60,7 +60,7 @@ Ta gọi @thm:pmap-pascal là **định lý Pascal**, và đường thẳng qua 
 
 Một đường thẳng $[l]$ tiếp xúc với $C_S$ khi $l = Sp$ với một điểm $[p]$ của $C_S$. Vì $p = S^{-1}l$, điều này nghĩa là $l^{\mathsf T} S^{-1} l = 0$. Vậy các tiếp tuyến của $C_S$ tạo thành cônic $C_{S^{-1}}$ của mặt phẳng đối ngẫu. Định lý đối ngẫu của định lý Pascal giờ đây là một định lý độc lập, được vẽ trong @fig:pmap-brianchon.
 
-::: theorem thm:pmap-brianchon (Định lý Brianchon)
+::: theorem thm:pmap-brianchon (Định lý Brianchon) {lean="none: chứng minh cần định lý Pascal và đối ngẫu cho cônic, mà thư viện này chưa phát biểu"}
 Cho $a_1, \dots, a_6$ là sáu tiếp tuyến phân biệt của một cônic xạ ảnh, và cho $V_i = a_i \cap a_{i+1}$, với $a_7 = a_1$. Khi đó các đường thẳng $V_1V_4$, $V_2V_5$ và $V_3V_6$ đi qua một điểm.
 :::
 

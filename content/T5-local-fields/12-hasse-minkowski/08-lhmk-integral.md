@@ -4,7 +4,7 @@ title: Forms over the integers
 
 The theorem of Hasse and Minkowski is on forms over a field. What remains true for whole numbers? Now "at each place" means over $\mathbb{R}$ and over the rings $\mathbb{Z}_p$. Two integral forms are equivalent over a ring $R$ if an invertible matrix with entries in $R$ takes one to the other. For binary forms T2 has the smallest examples.
 
-::: proposition prop:lhmk-genus-example (Equivalent at each place, not over the integers)
+::: proposition prop:lhmk-genus-example (Equivalent at each place, not over the integers) {lean="none: the proof needs the local equivalence of forms over the p-adic integers, which this library has not stated yet"}
 The forms
 $$ f = x^2 + xy + 6y^2 \quad \text{and} \quad g = 2x^2 + xy + 3y^2 $$
 are equivalent over $\mathbb{R}$ and over $\mathbb{Z}_p$ for each prime $p$. They are equivalent over $\mathbb{Q}$. They are not equivalent over $\mathbb{Z}$.

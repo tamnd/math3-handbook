@@ -38,6 +38,9 @@ Identify the $m \times n$ matrices over $k$ with the points of $\mathbb{A}^{mn}$
 For $0 \le r \le \min(m, n)$ the **determinantal variety** $M_r = M_r(m, n) \subseteq \mathbb{A}^{mn}$ is the set of the $m \times n$ matrices of rank at most $r$.
 :::
 
+::: lean def:vdim-determinantal
+:::
+
 How many parameters has a matrix of rank $1$ and size $2 \times 3$? It is a product $BC$ of a column $B \in k^2$ and a row $C \in k^3$. These are $5$ parameters. But $(gB)(g^{-1}C)$ is the same matrix for every $g \ne 0$. So one parameter is lost, and we expect dimension $4$ (@fig:vdim-ranks). The general proof is the same.
 
 ::: figure fig:vdim-ranks {fig=g7-vdim-ranks width=0.72}

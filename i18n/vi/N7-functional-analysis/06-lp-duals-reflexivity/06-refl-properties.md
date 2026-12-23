@@ -1,7 +1,7 @@
 ---
 title: Không gian con, không gian thương và đối ngẫu
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/06-refl-properties.md
-source_hash: "7cf0d501"
+source_hash: "528b0d6e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Các không gian phản xạ mới đến từ các không gian cũ. Mục này 
 
 ::: theorem thm:refl-subspace (Không gian con đóng)
 Cho $X$ là một không gian phản xạ, và cho $M$ là một không gian con đóng của $X$. Khi đó $M$ phản xạ.
+:::
+
+::: lean thm:refl-subspace
 :::
 
 @exr:refl-subspace chứng minh định lý này bằng @thm:hahn-norming.
@@ -24,6 +27,9 @@ Cho $X$ là một không gian phản xạ, và cho $T \colon X \to Y$ là một 
 Gọi $J_X$ và $J_Y$ là các phép nhúng chính tắc, và cho $\Psi \in Y^{**}$. Với $f \in X^*$, phiếm hàm $f \circ T^{-1}$ bị chặn trên $Y$. Vậy $\Phi(f) = \Psi(f \circ T^{-1})$ xác định một $\Phi \in X^{**}$, và $\Phi = J_X x$ với một $x \in X$ nào đó. Với $g \in Y^*$, ta có
 $$ \Psi(g) = \Psi \big( (g \circ T) \circ T^{-1} \big) = \Phi(g \circ T) = g(T x) . $$
 Vậy $\Psi = J_Y (T x)$.
+:::
+
+::: lean prop:refl-isomorphic
 :::
 
 Vậy tính phản xạ không phụ thuộc vào việc chọn một chuẩn tương đương. Các không gian $c_0$ và $\ell^1$ không đẳng cấu với bất kỳ không gian phản xạ nào, và không có chuẩn tương đương nào làm chúng phản xạ. @exr:refl-strict-not-enough cho $c_0$ một chuẩn tương đương lồi ngặt. Không gian vẫn không phản xạ, nên định lý Milman-Pettis cần tính lồi đều.
@@ -62,6 +68,9 @@ Do đó $\xi$ là ảnh của $f$ qua phép nhúng chính tắc của $X^*$, và
 Ngược lại, cho $X^*$ phản xạ, và giả sử $J(X) \ne X^{**}$. Không gian con $J(X)$ đóng, vì $X$ đầy đủ. Theo @prop:hahn-distance, có một $\xi \in X^{***}$ với $\xi = 0$ trên $J(X)$ và $\xi \ne 0$. Vì $X^*$ phản xạ, $\xi(\Phi) = \Phi(f)$ với một $f \in X^*$ nào đó và mọi $\Phi \in X^{**}$. Với mỗi $x \in X$, $0 = \xi(J x) = f(x)$. Vậy $f = 0$ và $\xi = 0$, mâu thuẫn.
 :::
 
+::: lean thm:refl-dual-reflexive
+:::
+
 Đối ngẫu của $\ell^1$ là $\ell^\infty$, và $\ell^1$ không phản xạ. Theo định lý trên và @prop:refl-isomorphic, $\ell^\infty$ không phản xạ. Tương tự, $L^\infty[0, 1]$, vốn đẳng cự với $L^1[0, 1]^*$ theo @thm:refl-l1-dual, không phản xạ. Điều này hoàn tất danh sách các không gian trong phần mở đầu. Với $\ell^\infty$ còn có một chứng minh thứ hai: nó chứa $c_0$ như một không gian con đóng.
 
 ## Không gian thương
@@ -74,6 +83,9 @@ Cho $X$ là một không gian phản xạ, và cho $M$ là một không gian con
 Gọi $\pi \colon X \to X/M$ là ánh xạ thương. Với $g \in (X/M)^*$, phiếm hàm $g \circ \pi$ nằm trong linh hóa tử $M^0$, và $\lVert g \circ \pi \rVert \le \lVert g \rVert$, vì $\lVert \pi x \rVert \le \lVert x \rVert$. Nếu $\lVert \pi x \rVert < 1$, thì $\lVert x - m \rVert < 1$ với một $m \in M$ nào đó, và $|g(\pi x)| = |(g \circ \pi)(x - m)| \le \lVert g \circ \pi \rVert$. Vậy $\lVert g \rVert = \lVert g \circ \pi \rVert$. Mỗi $f \in M^0$ bằng $g \circ \pi$ với $g(\pi x) = f(x)$, và $g$ bị chặn theo cùng ước lượng đó. Vậy $g \mapsto g \circ \pi$ là một đẳng cấu đẳng cự từ $(X/M)^*$ lên $M^0$.
 
 Linh hóa tử $M^0$ là một không gian con đóng của $X^*$. Đối ngẫu $X^*$ phản xạ theo @thm:refl-dual-reflexive, nên $M^0$ phản xạ theo @thm:refl-subspace. Theo @prop:refl-isomorphic, $(X/M)^*$ phản xạ. Không gian $X/M$ đầy đủ (@thm:bsp-quotient-banach), nên $X/M$ phản xạ theo @thm:refl-dual-reflexive.
+:::
+
+::: lean cor:refl-quotient
 :::
 
 ::: check chk:refl-properties

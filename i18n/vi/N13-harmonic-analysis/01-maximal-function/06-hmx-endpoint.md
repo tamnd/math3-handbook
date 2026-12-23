@@ -1,7 +1,7 @@
 ---
 title: "Điểm cuối và hai hàm trọng"
 source: content/N13-harmonic-analysis/01-maximal-function/06-hmx-endpoint.md
-source_hash: "6f03854b"
+source_hash: "0218809e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $f(x) = \frac{1}{x \log^2 x}$ trên $(0, \frac12)$ và $f = 0$ ở chỗ kh�
 
 Viết $\log^+ t = \max(\log t, 0)$ với $t > 0$, và $0 \cdot \log^+ 0 = 0$.
 
-::: theorem thm:hmx-llogl ($L \log L$ và hàm cực đại)
+::: theorem thm:hmx-llogl ($L \log L$ và hàm cực đại) {lean="none: Mathlib không có hàm cực đại Hardy-Littlewood"}
 Cho $f \in L^1(\mathbb{R}^n)$ bằng $0$ ngoài một hình cầu $B$. Khi đó $Mf$ khả tích trên $B$ khi và chỉ khi $|f| \log^+ |f|$ khả tích.
 :::
 
@@ -46,7 +46,7 @@ $$ \begin{aligned} \int |f| \log^+ \frac{|f|}{\alpha_0} \, dx &= \int_{\alpha_0}
 
 Một hàm trọng là một hàm $w \ge 0$ trong $L^1_{\mathrm{loc}}(\mathbb{R}^n)$. Ta viết $w(E) = \int_E w \, dx$. Chương 9 tìm các hàm trọng mà với chúng $M$ bị chặn trên $L^p$ của độ đo $w \, dx$. Nếu cho phép một hàm trọng khác ở vế phải, ta không cần điều kiện nào về $w$.
 
-::: theorem thm:hmx-weighted (Bất đẳng thức Fefferman-Stein)
+::: theorem thm:hmx-weighted (Bất đẳng thức Fefferman-Stein) {lean="none: Mathlib không có hàm cực đại Hardy-Littlewood"}
 Có một hằng số $C$ chỉ phụ thuộc vào $n$ sao cho với mỗi hàm trọng $w$, mỗi hàm đo được $f$ và mỗi $\alpha > 0$
 $$ w(\{Mf > \alpha\}) \le \frac{C}{\alpha} \int |f| \, Mw \, dx , $$ {#eq:hmx-weighted-weak}
 và với $1 < p < \infty$

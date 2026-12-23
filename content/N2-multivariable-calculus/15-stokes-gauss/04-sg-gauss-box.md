@@ -47,6 +47,9 @@ $$ E = \{ (x, y, z) : (x, y) \in D, \ \varphi(x, y) \le z \le \psi(x, y) \} , $$
 where $D$ is an elementary region of the $xy$-plane, and $\varphi \le \psi$ are continuous functions on $D$ of class $C^1$ on the interior of $D$. For the coordinates $x$ and $y$ the same holds with the roles of the letters exchanged. Also, the boundary of $E$ is made of finitely many regular surface patches.
 :::
 
+::: lean def:elementary-solid
+:::
+
 Boxes, tetrahedra, balls and solid cylinders are elementary solids. For the ball of radius $a$, the region $D$ is the disc of radius $a$, and $\psi = -\varphi = \sqrt{a^2 - x^2 - y^2}$. This function has no derivative on the circle $x^2 + y^2 = a^2$, and that is why the definition asks for derivatives only inside $D$. A solid cone is not an elementary solid, because its tip is a point inside $D$ where $\varphi$ has no derivative. The boundary of an elementary solid has three parts, shown in @fig:sg-gauss-elementary. They are the top, the graph of $\psi$; the bottom, the graph of $\varphi$; and the side wall, the set of points $(x, y, z)$ with $(x, y)$ on $\partial D$ and $\varphi \le z \le \psi$. The side wall is vertical, and it can be empty.
 
 ::: figure fig:sg-gauss-elementary {fig=n2-gauss-elementary width=0.75}

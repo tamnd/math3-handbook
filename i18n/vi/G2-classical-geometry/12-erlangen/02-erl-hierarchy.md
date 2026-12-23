@@ -1,14 +1,14 @@
 ---
 title: Thứ bậc của các hình học phẳng
 source: content/G2-classical-geometry/12-erlangen/02-erl-hierarchy.md
-source_hash: "7eb6d1e3"
+source_hash: "d38c52ee"
 translator: agent
 reviewed_by: ""
 ---
 
 Các nhóm ở bốn hàng đầu của bảng trong @sec:erl-program chứa nhau. Ý tưởng thứ hai của Klein là thứ tự này của các nhóm là một thứ tự của các hình học, trong đó các định lý chỉ đi theo một chiều.
 
-::: theorem thm:erl-hierarchy (Dãy các nhóm)
+::: theorem thm:erl-hierarchy (Dãy các nhóm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Đồng nhất $\mathbb{R}^2$ với bản đồ afin $z \ne 0$ của $\mathbb{RP}^2$ (@def:rpp-affine-chart), và đồng nhất một ánh xạ afin $x \mapsto Mx + t$ với lớp của ma trận khối có các hàng $(M, t)$ và $(0, 1)$. Khi đó
 $$\mathrm{E}(2) \subset \mathrm{Sim}(2) \subset \mathrm{AGL}_2(\mathbb{R}) \subset \mathrm{PGL}_3(\mathbb{R}),$$
 mỗi bao hàm là thực sự, và $\mathrm{AGL}_2(\mathbb{R})$ là nhóm con gồm các phép biến đổi xạ ảnh biến đường thẳng $z = 0$ lên chính nó. Mỗi bất biến của một nhóm lớn hơn, trên các hình của bản đồ, là một bất biến của mỗi nhóm nhỏ hơn.

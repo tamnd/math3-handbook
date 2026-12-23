@@ -1,7 +1,7 @@
 ---
 title: Đĩa Poincaré
 source: content/G2-classical-geometry/11-disc-half-plane/03-pdh-disc.md
-source_hash: "47164231"
+source_hash: "2e0e7ea2"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ và đường tròn đơn vị cách $0$ xa vô hạn. Khi $x$ chạy ra vô c�
 
 ## Khoảng cách và đường thẳng
 
-::: proposition prop:pdh-distance-disc (Khoảng cách trong đĩa)
+::: proposition prop:pdh-distance-disc (Khoảng cách trong đĩa) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Với $z$ và $w$ thuộc $\mathbb{D}$,
 $$\cosh d(z, w) = 1 + \frac{2 |z - w|^2}{(1 - |z|^2)(1 - |w|^2)}.$$
 :::
@@ -53,7 +53,7 @@ Các đường thẳng của $\mathbb{D}$. Qua điểm $P$ có hai đường th�
 
 ## Phép phản xạ và phép đẳng cự
 
-::: theorem thm:pdh-disc-isometric (Phép phản xạ là phép nghịch đảo)
+::: theorem thm:pdh-disc-isometric (Phép phản xạ là phép nghịch đảo) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Phép nghịch đảo $\iota$ qua đường tròn suy rộng $C_n$ biến $\mathbb{D}$ thành chính nó và giữ khoảng cách của @prop:pdh-distance-disc. Nó ứng với phép phản xạ hyperbolic qua $L_n$: $\sigma(r_n(x)) = \iota(\sigma(x))$ với mọi $x$ thuộc $\mathbf{H}^2$.
 :::
 
@@ -67,7 +67,7 @@ Vậy $f = \sigma^{-1} \iota \sigma$ là một phép đẳng cự hyperbolic, v�
 
 Theo @thm:hyb-three-reflections, mỗi phép đẳng cự của $\mathbb{D}$ là một tích của nhiều nhất ba phép nghịch đảo qua các đường tròn trực giao với đường tròn đơn vị, và do đó nó là một ánh xạ Möbius hoặc một ánh xạ phản Möbius (@thm:pdh-inversive-mobius). Các ánh xạ này giữ các góc Euclid, và chúng cũng cho các góc hyperbolic của @def:hyb-angle. Tại $e_3$, đoạn thẳng có hướng $u$ là $\cosh t \, e_3 + \sinh t \, u$, và $\sigma$ biến nó thành bán kính $\tanh(t/2) (u_1 + i u_2)$. Vậy tại $0$, góc hyperbolic giữa hai đoạn thẳng là góc Euclid của chúng. Một phép đẳng cự đưa mỗi điểm về $0$ (@lem:hyb-transitive) và giữ cả hai loại góc, nên góc hyperbolic bằng góc Euclid tại mọi điểm của $\mathbb{D}$.
 
-::: theorem thm:pdh-disc-isometries (Các phép đẳng cự của đĩa)
+::: theorem thm:pdh-disc-isometries (Các phép đẳng cự của đĩa) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Các phép đẳng cự của $\mathbb{D}$ là các ánh xạ
 $$z \mapsto e^{i\theta} \frac{z - a}{1 - \overline{a} z} \qquad \text{và} \qquad z \mapsto e^{i\theta} \frac{\overline{z} - a}{1 - \overline{a} \, \overline{z}},$$
 với $\theta$ thực và $|a| < 1$. Các ánh xạ loại thứ nhất giữ hướng.

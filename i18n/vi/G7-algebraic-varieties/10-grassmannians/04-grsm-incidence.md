@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp liên thuộc"
 source: content/G7-algebraic-varieties/10-grassmannians/04-grsm-incidence.md
-source_hash: "5c0ece93"
+source_hash: "7ef50028"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,6 +62,9 @@ Một điểm trên một đường thẳng trong một mặt phẳng là một 
 Cho $0 < r_1 < r_2 < \dots < r_m < n$. **Đa tạp cờ** $\mathrm{Fl}(r_1, \dots, r_m; n)$ là tập các xích
 $$ W_1 \subset W_2 \subset \dots \subset W_m \subset k^n , \qquad \dim W_i = r_i , $$
 xem như một tập con của $\mathrm{Gr}(r_1, n) \times \dots \times \mathrm{Gr}(r_m, n)$.
+:::
+
+::: lean def:grsm-flag
 :::
 
 Tập này đóng, nên nó là một đa tạp xạ ảnh. Để thấy điều đó, cho $\omega$ là tích ngoài của một cơ sở của $W_2$. Điều kiện $W_1 \subset W_2$ nói rằng $w \wedge \omega = 0$ với các vectơ cơ sở $w$ của $W_1$. Trên một bản đồ $G_I$ của $\mathrm{Gr}(r_1, n)$ các vectơ này là các hàng của ma trận $X$ trong @prop:grsm-charts. Vậy điều kiện được cho bởi các đa thức theo các tọa độ của bản đồ và theo $\omega$, tuyến tính theo $\omega$. Theo @prop:mrat-product đây là một tập đóng trên mỗi bản đồ. Các bản đồ lập thành một phủ mở, nên điều kiện là đóng. Các điều kiện cho những bước khác cũng như vậy.

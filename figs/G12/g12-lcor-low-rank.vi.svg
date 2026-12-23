@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.71pt" height="173.6pt" viewBox="0 0 376.71 173.6">
 <!-- figure g12-lcor-low-rank from figs/G12/g12-lcor-low-rank.py, function rows; fig:lcor-low-rank -->
-<metadata id="m3-figure">{"name": "g12-lcor-low-rank", "source": "figs/G12/g12-lcor-low-rank.py", "function": "rows", "labels": ["fig:lcor-low-rank"], "sha256": "cf73e9e0d54903eef4db2263e4ac82d486d10ea805058f3401372c1c2348d600"}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-low-rank", "source": "figs/G12/g12-lcor-low-rank.py", "function": "rows", "labels": ["fig:lcor-low-rank"], "sha256": "cf73e9e0d54903eef4db2263e4ac82d486d10ea805058f3401372c1c2348d600", "alt": "Six rows with an arrow from a group on the left to a group on the right: SU(2) to SO(3), SU(2) x SU(2) to SO(4), Sp(2) to SO(5), SU(4) to SO(6), SL(2, C) to SO(1, 3)_0 and SL(2, R) to SO(1, 2)_0. The dimensions are 3, 6, 10, 15, 6 and 3. The fundamental group of the left group is 1 in the first five rows and Z in the last row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

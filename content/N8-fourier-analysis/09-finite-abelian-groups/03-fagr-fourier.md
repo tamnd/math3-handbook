@@ -8,6 +8,9 @@ The product $\chi\psi$ of two characters of $G$ is a character, and so is $\over
 The **dual of a finite abelian group** $G$, or its dual group, is the set $\hat G$ of the characters of $G$, with the multiplication $(\chi\psi)(x) = \chi(x)\psi(x)$.
 :::
 
+::: lean def:fagr-dual-group
+:::
+
 By @prop:fagr-cyclic-characters, $k \mapsto \chi_k$ is a bijective homomorphism from $\mathbb{Z}/N\mathbb{Z}$ to its [[finite-dual-group|dual group]]. Bijective homomorphisms are called isomorphisms, and $G \cong H$ means that there is one from $G$ to $H$. So the dual of $\mathbb{Z}/N\mathbb{Z}$ is a copy of $\mathbb{Z}/N\mathbb{Z}$. For a general group $G$ we first count the characters. The proof builds them, one element at a time.
 
 ::: theorem thm:fagr-dual-size (Number of characters)
@@ -26,6 +29,9 @@ If $K \ne G$, repeat the step with $K$ in the place of $H$. The subgroups grow, 
 Now let $x \ne 0$ have the order $m \ge 2$, and let $H = \{0, x, \dots, (m - 1)x\}$. The function $\psi(jx) = e^{2\pi i j/m}$ is a character of $H$ with $\psi(x) \ne 1$, and it extends to $G$.
 :::
 
+::: lean thm:fagr-dual-size
+:::
+
 The functions $G \to \mathbb{C}$ form a vector space of dimension $|G|$. By @thm:fagr-orthogonality the characters are orthonormal in it, and by @eq:fagr-dual-size their number is the dimension. So the characters form an orthonormal basis of the functions on $G$.
 
 ## The transform and its inverse
@@ -33,6 +39,9 @@ The functions $G \to \mathbb{C}$ form a vector space of dimension $|G|$. By @thm
 ::: definition def:fagr-fourier (Fourier transform on $G$)
 The **Fourier transform on finite abelian groups** is defined as follows. On $G$ it sends a function $f : G \to \mathbb{C}$ to the function $\hat f : \hat G \to \mathbb{C}$ with
 $$ \hat f(\chi) = \langle \chi, f \rangle = \frac{1}{|G|} \sum_{x \in G} f(x) \, \overline{\chi(x)} . $$ {#eq:fagr-transform}
+:::
+
+::: lean def:fagr-fourier
 :::
 
 On $G = \mathbb{Z}/N\mathbb{Z}$ we write $\hat f(k)$ for $\hat f(\chi_k)$. Then $\hat f(k) = \frac1N \sum_j f(j) e^{-2\pi i jk/N}$. In terms of A2's transform @eq:fagr-unitary of the vector of values, $\hat f(k) = \frac{1}{\sqrt N} X_k$. In terms of the plain sums $A_k$ of the algorithms, $\hat f(k) = \frac1N A_k$.
@@ -46,6 +55,9 @@ $$ f(x) = \sum_{\chi \in \hat G} \hat f(\chi) \, \chi(x) . $$ {#eq:fagr-inversio
 The characters form a basis, so $f = \sum_\psi c_\psi \psi$ with numbers $c_\psi$. Take the inner product with $\chi$: by orthogonality $\hat f(\chi) = \langle \chi, f \rangle = \sum_\psi c_\psi \langle \chi, \psi \rangle = c_\chi$.
 :::
 
+::: lean thm:fagr-inversion
+:::
+
 ::: theorem thm:fagr-plancherel (Plancherel's identity)
 For all functions $f, g$ on $G$
 $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G} \overline{\hat f(\chi)} \, \hat g(\chi) , \qquad \frac{1}{|G|} \sum_{x \in G} |f(x)|^2 = \sum_{\chi \in \hat G} |\hat f(\chi)|^2 . $$ {#eq:fagr-plancherel}
@@ -53,6 +65,9 @@ $$ \frac{1}{|G|} \sum_{x \in G} \overline{f(x)} \, g(x) = \sum_{\chi \in \hat G}
 
 ::: proof
 Expand $f$ and $g$ by @eq:fagr-inversion. The left side is $\langle f, g \rangle = \sum_{\chi, \psi} \overline{\hat f(\chi)} \hat g(\psi) \langle \chi, \psi \rangle$, and by orthogonality only the terms with $\psi = \chi$ remain. The second formula is the case $g = f$.
+:::
+
+::: lean thm:fagr-plancherel
 :::
 
 ::: example ex:fagr-four (Four points)
@@ -67,6 +82,9 @@ $$ \frac{1}{|G|} \sum_{\chi \in \hat G} \overline{\chi(a)} \, \chi(x) = \begin{c
 ::: definition def:fagr-convolution (Convolution on $G$)
 The convolution of two functions $f, g$ on $G$ is
 $$ (f * g)(x) = \frac{1}{|G|} \sum_{y \in G} f(x - y) \, g(y) . $$ {#eq:fagr-convolution}
+:::
+
+::: lean def:fagr-convolution
 :::
 
 As on the circle (@thm:fser-convolution), it is a mean of translates of $f$ with the weights $g(y)$.
@@ -85,6 +103,9 @@ Let $f, g$ be functions on $G$, let $a \in G$, and let $\chi \in \hat G$.
 3. By inversion $fg = \sum_\psi \hat f(\psi) \, \psi g$. The transform of $\psi g$ at $\chi$ is $\langle \chi, \psi g \rangle = \langle \chi \overline{\psi}, g \rangle = \hat g(\chi \overline{\psi})$.
 :::
 
+::: lean prop:fagr-convolution
+:::
+
 ## The dual of the dual
 
 An element $x \in G$ gives a function on $\hat G$, the evaluation $e_x(\chi) = \chi(x)$. It has modulus $1$, and $e_x(\chi\psi) = \chi(x)\psi(x) = e_x(\chi) e_x(\psi)$. So $e_x$ is a character of $\hat G$.
@@ -95,6 +116,9 @@ The map $x \mapsto e_x$ is an isomorphism from $G$ to the dual group of $\hat G$
 
 ::: proof
 It is a homomorphism, since $e_{x + y}(\chi) = \chi(x + y) = \chi(x)\chi(y) = e_x(\chi) e_y(\chi)$. If $e_x = e_y$, then $\chi(x - y) = 1$ for every $\chi$, and the last part of @thm:fagr-dual-size gives $x = y$. So the map is injective. By @eq:fagr-dual-size, used for $G$ and for $\hat G$, both groups have $|G|$ elements, so the map is bijective.
+:::
+
+::: lean thm:fagr-double-dual
 :::
 
 If we transform twice and read the result on $G$, we get

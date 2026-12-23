@@ -1,14 +1,14 @@
 ---
 title: "Bổ đề Krasner"
 source: content/T5-local-fields/05-extensions/06-lext-krasner.md
-source_hash: "8a6efb06"
+source_hash: "f87f193d"
 translator: agent
 reviewed_by: ""
 ---
 
 Một hệ số của một đa thức trên $\mathbb{Q}_p$ chỉ được biết với một sai số nhỏ. Điều gì xảy ra với các nghiệm, và với trường mà một nghiệm sinh ra, nếu ta thay đổi các hệ số một chút? Đối với các nghiệm, câu trả lời là một ước lượng. Như trong Chương 3, $\lVert g \rVert$ là giá trị tuyệt đối lớn nhất của một hệ số của $g(x)$.
 
-::: lemma lem:lext-continuity (Các nghiệm phụ thuộc liên tục vào các hệ số)
+::: lemma lem:lext-continuity (Các nghiệm phụ thuộc liên tục vào các hệ số) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $M$ là một trường có giá trị tuyệt đối phi Archimedes. Cho $g, h \in M[x]$ là các đa thức bậc $n$ có hệ số cao nhất 1, và giả sử $h(x)$ là tích của các nhân tử bậc nhất trên $M$. Với mỗi nghiệm $\alpha \in M$ của $g(x)$ có một nghiệm $\beta$ của $h(x)$ thỏa mãn
 $$ \lvert \alpha - \beta \rvert \leq \bigl( \lVert g - h \rVert \cdot \max(1, \lvert \alpha \rvert)^{n - 1} \bigr)^{1/n} . $$ {#eq:lext-continuity}
 :::
@@ -41,7 +41,7 @@ Khi đó $\lvert a'' - a \rvert \leq \max(\lvert a'' - b \rvert, \lvert b - a \r
 Các phần tử liên hợp $a$, $a'$, $a''$ của $a = \sqrt[3]2$ trên $\mathbb{Q}_2$. Hai phần tử bất kỳ trong số đó cách nhau $2^{-1/3}$. Đĩa mở tâm $a$ với bán kính này không chứa phần tử liên hợp nào khác. Với mỗi phần tử đại số $b$ trong đĩa này, trường $K(b)$ chứa $K(a)$. Phần tử $a$ là phần tử duy nhất trong ba phần tử mà $K(b)$ bắt buộc phải chứa.
 :::
 
-::: proposition prop:lext-near-polynomials (Các đa thức gần nhau cho cùng các trường)
+::: proposition prop:lext-near-polynomials (Các đa thức gần nhau cho cùng các trường) {lean="none: chứng minh cần tính liên tục của các nghiệm, mà thư viện này chưa phát biểu"}
 Cho $K$ là một trường đầy đủ phi Archimedes, và cho $g \in K[x]$ là một đa thức bất khả quy, tách được, có hệ số cao nhất 1 và có bậc $n \geq 2$. Cho $a$ là một nghiệm của $g(x)$ trong $\bar K$, gọi $\rho$ là khoảng cách nhỏ nhất từ $a$ đến một nghiệm khác, và đặt $R = \max(1, \lvert a \rvert)$. Cho $h \in K[x]$ là một đa thức bậc $n$ có hệ số cao nhất 1 thỏa mãn
 $$ \lVert g - h \rVert < \frac{\rho^n}{R^{n - 1}} . $$ {#eq:lext-krasner-bound}
 Khi đó $h(x)$ bất khả quy và tách được, và nó có một nghiệm $b$ với $\lvert a - b \rvert < \rho$ và $K(b) = K(a)$.
@@ -61,7 +61,7 @@ Xét $g(x) = x^3 - 2$ trên $\mathbb{Q}_2$. Các nghiệm là $a$, $a\zeta$ và 
 Cận này là điều kiện đủ nhưng không phải là điều kiện cần. Trong @sec:lunr-tame, ta chứng tỏ rằng mọi đa thức bậc ba có đa giác Newton chỉ gồm một cạnh, với hệ số góc $-\frac13$, đều cho cùng một trường, ví dụ như $x^3 + 2x + 2$.
 :::
 
-::: corollary cor:lext-number-field (Các trường địa phương đến từ các trường số)
+::: corollary cor:lext-number-field (Các trường địa phương đến từ các trường số) {lean="none: chứng minh cần mệnh đề về các đa thức gần nhau, mà thư viện này chưa phát biểu"}
 Cho $E$ là một mở rộng của $\mathbb{Q}_p$ có bậc hữu hạn $n$. Có một trường số $F \subseteq E$ có bậc $n$ trên $\mathbb{Q}$ và trù mật trong $E$. Vậy $E$ là bổ sung đầy đủ của $F$ tại một chỗ nằm trên $p$.
 :::
 

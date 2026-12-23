@@ -27,6 +27,9 @@ for an unknown function $u$ on $U$, with a given function $F$. The **order of a 
 4. It is fully nonlinear if it is not quasilinear.
 :::
 
+::: lean def:pcl-order-linear
+:::
+
 A linear equation is semilinear, and a semilinear equation is quasilinear.
 
 ::: example ex:pcl-linearity (Four equations)

@@ -8,6 +8,9 @@ Many methods of analysis approximate an operator $T$ by simpler operators $T_n$:
 Let $X$ and $Y$ be normed spaces, and let $T_n, T \in B(X, Y)$. The sequence $(T_n)$ converges strongly to $T$ if $T_n x \to T x$ for each $x \in X$. It converges in norm to $T$ if $\lVert T_n - T \rVert \to 0$.
 :::
 
+::: lean def:omap-strong-convergence
+:::
+
 Convergence in norm gives strong convergence, since $\lVert T_n x - T x \rVert \le \lVert T_n - T \rVert \lVert x \rVert$. The converse is false. Let $L$ be the left shift $(x_1, x_2, \ldots) \mapsto (x_2, x_3, \ldots)$ on $\ell^2$. Then $\lVert L^n x \rVert^2 = \sum_{k > n} x_k^2 \to 0$ for each $x$, so $L^n \to 0$ strongly. But $L^n e_{n+1} = e_1$, so $\lVert L^n \rVert = 1$ for each $n$.
 
 ::: theorem thm:omap-banach-steinhaus (Banach-Steinhaus theorem)
@@ -25,6 +28,9 @@ If condition 1 holds, the sequence $(T_n x)$ is bounded for each $x$, and @thm:b
 Let condition 2 hold with $C = \sup_n \lVert T_n \rVert$. Let $x \in X$ and $\varepsilon > 0$, and choose $d \in D$ with $\lVert x - d \rVert < \varepsilon$. Then
 $$ \lVert T_n x - T_m x \rVert \le \lVert T_n (x - d) \rVert + \lVert T_n d - T_m d \rVert + \lVert T_m (d - x) \rVert \le 2 C \varepsilon + \lVert T_n d - T_m d \rVert . $$
 The last term is less than $\varepsilon$ for large $m$ and $n$. So $(T_n x)$ is a Cauchy sequence, and it converges since $Y$ is complete. The limit $T$ is linear, and $\lVert T x \rVert = \lim_n \lVert T_n x \rVert \le \liminf_n \lVert T_n \rVert \, \lVert x \rVert$.
+:::
+
+::: lean thm:omap-banach-steinhaus
 :::
 
 The inequality for $\lVert T \rVert$ can be strict: the powers $L^n$ of the left shift have norm $1$ and the limit $0$. The proof of 2 from 1 uses the completeness of $X$, and the proof of 1 from 2 uses the completeness of $Y$. In condition 2 the set $D$ can be replaced by a set whose linear span is dense, since the set of the $x$ for which $T_n x$ converges is a subspace. This is the form of the theorem that Banach and Steinhaus proved in 1927, and it is the **Banach-Steinhaus theorem**.
@@ -84,6 +90,9 @@ The rules $Q_n$ converge if and only if
 The rule $Q_n$ is a functional on $C[0, 1]$ with $|Q_n f| \le \sum_j |w_{n, j}| \, \lVert f \rVert_\infty$. Let $f$ be the piecewise linear function with $f(x_{n, j}) = \operatorname{sign} w_{n, j}$, constant on $[0, x_{n, 0}]$ and on $[x_{n, m_n}, 1]$. Then $\lVert f \rVert_\infty \le 1$ and $Q_n f = \sum_j |w_{n, j}|$. So $\lVert Q_n \rVert = \sum_j |w_{n, j}|$. The polynomials are dense in $C[0, 1]$ by @thm:sw-weierstrass, and @thm:omap-banach-steinhaus with $Y = \mathbb{R}$ and $T f = \int_0^1 f$ gives the result.
 :::
 
+::: lean prop:omap-quadrature
+:::
+
 If the weights are positive and $Q_n 1 = 1$, then $\sum_j |w_{n, j}| = Q_n 1 = 1$, and condition 1 holds. The Gauss rules have positive weights, and the rule with $n$ nodes is exact for the polynomials of degree less than $2n$, as Chapter 6 of C1 shows. @exr:omap-polya-1933 draws the consequence for their convergence. The closed Newton-Cotes rule with $n + 1$ nodes uses the equally spaced nodes $j/n$, and it is exact for the polynomials of degree at most $n$. So it satisfies condition 2. Its weights come from the next algorithm.
 
 ::: algorithm alg:omap-weights (Newton-Cotes weights)
@@ -137,6 +146,9 @@ The principle also applies to families that are not sequences of operators. A se
 Let $X$ be a normed space. Each weakly bounded set $A \subseteq X$ is bounded.
 :::
 
+::: lean prop:omap-weakly-bounded
+:::
+
 @exr:omap-weakly-bounded asks you to prove the proposition with the canonical embedding of $X$ into $X^{**}$. In particular, a sequence $(x_n)$ such that $f(x_n)$ converges for each $f \in X^*$ is bounded. For example, the unit vectors $e_n$ of $\ell^2$ have $f(e_n) \to 0$ for each $f \in (\ell^2)^*$, since $f(e_n) = \langle y, e_n \rangle = y_n$ for some $y \in \ell^2$ by @thm:hilb-riesz-frechet. They are bounded, as the proposition says, but no subsequence converges in norm, since $\lVert e_n - e_m \rVert = \sqrt2$ for $n \ne m$.
 
 ::: proposition prop:omap-bilinear (Separately continuous bilinear maps)
@@ -145,6 +157,9 @@ Let $X$ be a Banach space, let $Y$ and $Z$ be normed spaces, and let $b \colon X
 
 ::: proof
 For $\lVert y \rVert \le 1$ let $T_y x = b(x, y)$. For a fixed $x$, $\lVert T_y x \rVert \le \lVert b(x, \cdot) \rVert$ for all these $y$. By @thm:baire-uniform-boundedness, $C = \sup_{\lVert y \rVert \le 1} \lVert T_y \rVert$ is finite. So $\lVert b(x, y) \rVert \le C \lVert x \rVert$ for $\lVert y \rVert \le 1$, and the bound follows by scaling. Then $b(x, y) - b(x_0, y_0) = b(x - x_0, y) + b(x_0, y - y_0)$ tends to $0$ as $(x, y) \to (x_0, y_0)$.
+:::
+
+::: lean prop:omap-bilinear
 :::
 
 ::: check chk:omap-banach-steinhaus

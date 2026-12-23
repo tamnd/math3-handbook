@@ -1,7 +1,7 @@
 ---
 title: "Phương trình tựa tuyến tính"
 source: content/N9-partial-differential-equations/02-transport-characteristics/03-pfo-quasilinear.md
-source_hash: "e4633d2a"
+source_hash: "dd0e1ad2"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,18 @@ $$ x' = a(x, z) , \qquad z' = c(x, z) $$ {#eq:pfo-system}
 cho $(x(s), z(s)) \in W$.
 :::
 
+::: lean def:pfo-characteristic-system
+:::
+
 ::: lemma lem:pfo-graph (Nghiệm được tạo nên từ các đường đặc trưng)
 Cho $u$ là một nghiệm $C^1$ của @eq:pfo-quasilinear trên một tập mở $N \subseteq \mathbb{R}^n$, và cho $x(s)$ là một nghiệm của $x' = a(x, u(x))$ trong $N$. Khi đó $(x(s), u(x(s)))$ là nghiệm của hệ đặc trưng.
 :::
 
 ::: proof
 Đặt $z(s) = u(x(s))$. Khi đó $x' = a(x, z)$, và $z' = \sum_i u_{x_i}(x) \, a_i(x, u(x)) = c(x, u(x)) = c(x, z)$.
+:::
+
+::: lean lem:pfo-graph
 :::
 
 Về mặt hình học, vectơ $(a, c)$ trong $\mathbb{R}^{n+1}$ tiếp xúc với đồ thị của $u$ tại mỗi điểm của nó. Đồ thị là một mặt được dệt từ các nghiệm của hệ. Để dựng nó, hãy lấy một đường cong gồm các điểm đã biết và để hệ mang nó đi, như trong @fig:pfo-characteristics-3d.
@@ -42,6 +48,9 @@ Với $n = 2$, đây là một đường cong với một tham số $y$.
 Dữ kiện $(\gamma, g)$ là **không đặc trưng** tại $y_0 \in V$ đối với @eq:pfo-quasilinear nếu ma trận cỡ $n \times n$ có các cột
 $$ \frac{\partial \gamma}{\partial y_1}(y_0) , \; \dots , \; \frac{\partial \gamma}{\partial y_{n-1}}(y_0) , \; a\big( \gamma(y_0), g(y_0) \big) $$
 là khả nghịch.
+:::
+
+::: lean def:pfo-noncharacteristic
 :::
 
 Như vậy $n - 1$ cột đầu sinh ra không gian tiếp xúc của mặt, và hướng $a$ chỉ ra ngoài không gian đó. Giá trị $g(y_0)$ là một phần của điều kiện, vì $a$ phụ thuộc vào nó. Với một phương trình tuyến tính cấp một, một mặt đặc trưng theo nghĩa của @def:pcl-characteristic-surface là một mặt mà mọi không gian tiếp xúc của nó đều chứa $a$.

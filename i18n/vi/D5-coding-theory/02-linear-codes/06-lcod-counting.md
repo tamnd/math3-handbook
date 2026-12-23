@@ -1,7 +1,7 @@
 ---
 title: "Đếm các mã tuyến tính"
 source: content/D5-coding-theory/02-linear-codes/06-lcod-counting.md
-source_hash: "87f353e0"
+source_hash: "6271caa1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Nếu biết có bao nhiêu mã $[n, k]_q$ chứa một từ cho trước, ta c�
 
 Một mã tuyến tính độ dài $n$ và số chiều $k$ là một không gian con, và D2 đã đếm các không gian con. D2 phát biểu phép đếm cho trường $\mathbb{F}_p$ với $p$ nguyên tố (@thm:qan-subspace-count).
 
-::: theorem thm:lcod-count (Số các mã tuyến tính) {lean="none: Mathlib has no Gaussian binomial coefficient and no count of the subspaces of a given dimension"}
+::: theorem thm:lcod-count (Số các mã tuyến tính) {lean="none: Mathlib không có hệ số nhị thức Gauss, cũng không có phép đếm các không gian con có số chiều cho trước"}
 Với $0 \le k \le n$, số các mã $[n, k]_q$ là hệ số nhị thức Gauss
 $$ \binom{n}{k}_q = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k-1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k-1})} . $$ {#eq:lcod-count}
 :::
@@ -33,7 +33,7 @@ Số các mã tuyến tính nhị phân độ dài 6 với mỗi số chiều $k
 
 Lấy ngẫu nhiên một trong $\binom{n}{k}_q$ mã, mỗi mã với cùng xác suất. Đây là một [[finite-probability-space|không gian xác suất hữu hạn]] có các điểm là các mã.
 
-::: proposition prop:lcod-random-contains (Một từ cho trước trong một mã ngẫu nhiên) {lean="none: rests on thm:lcod-count"}
+::: proposition prop:lcod-random-contains (Một từ cho trước trong một mã ngẫu nhiên) {lean="none: dựa trên thm:lcod-count"}
 Cho $1 \le k \le n$, và cho $C$ là một mã $[n, k]_q$ ngẫu nhiên phân phối đều. Với mọi $v \in \mathbb{F}_q^n$ khác không,
 $$ \mathbb{P}(v \in C) = \frac{q^k - 1}{q^n - 1} . $$ {#eq:lcod-random-contains}
 :::
@@ -60,6 +60,9 @@ Cho $G$ là một ma trận cỡ $k \times n$ ngẫu nhiên phân phối đều 
 
 ::: proof
 Cho $m_i \ne 0$. Cố định mọi hàng của $G$ trừ hàng $i$ theo một cách bất kỳ, và gọi phần của chúng trong tổng là $z = \sum_{l \ne i} m_l g_l$. Khi đó $mG = x$ đúng khi và chỉ khi $g_i = m_i^{-1}(x - z)$. Vậy với mỗi cách chọn các hàng còn lại, đúng một trong $q^n$ giá trị của $g_i$ thỏa mãn. Số ma trận có $mG = x$ là $q^{(k-1)n}$, trong tổng số $q^{kn}$.
+:::
+
+::: lean prop:lcod-random-generator
 :::
 
 Hai mô hình này gần nhau. Ma trận ngẫu nhiên có hạng $k$ với xác suất

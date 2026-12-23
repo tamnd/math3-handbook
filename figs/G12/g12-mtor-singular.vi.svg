@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.74pt" height="187.56pt" viewBox="0 0 345.74 187.56">
 <!-- figure g12-mtor-singular from figs/G12/g12-mtor-singular.py, function picture; fig:mtor-singular -->
-<metadata id="m3-figure">{"name": "g12-mtor-singular", "source": "figs/G12/g12-mtor-singular.py", "function": "picture", "labels": ["fig:mtor-singular"], "sha256": "def0d8e57b3815fc5f5eb982e1fce9c78f43d5b23731f52b19b04a30137f66e7"}</metadata>
+<metadata id="m3-figure">{"name": "g12-mtor-singular", "source": "figs/G12/g12-mtor-singular.py", "function": "picture", "labels": ["fig:mtor-singular"], "sha256": "def0d8e57b3815fc5f5eb982e1fce9c78f43d5b23731f52b19b04a30137f66e7", "alt": "Left: a sphere with a dot at each pole. Right: a square with one diagonal and four other lines; three lines meet at each of two inner points and at the corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

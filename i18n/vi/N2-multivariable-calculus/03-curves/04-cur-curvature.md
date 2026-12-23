@@ -1,7 +1,7 @@
 ---
 title: Độ cong
 source: content/N2-multivariable-calculus/03-curves/04-cur-curvature.md
-source_hash: "9468156c"
+source_hash: "a9aaac17"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,9 @@ Lược độ cong của đường cong $y = x^3 - x$ với $-1.3 \le x \le 1.3$
 
 ::: definition def:osculating-circle (Đường tròn mật tiếp)
 Cho $\boldsymbol{\gamma}$ là một đường cong chính quy lớp $C^2$ trong mặt phẳng với độ cong $\kappa(t) > 0$. Cho $\mathbf{N}(t) = \mathbf{T}'/\kappa$ là vectơ đơn vị theo hướng của $\mathbf{T}'$, đạo hàm lấy theo độ dài cung. **Đường tròn mật tiếp** của $\boldsymbol{\gamma}$ tại $t$ là đường tròn có bán kính $\rho = 1/\kappa(t)$ và tâm $\boldsymbol{\gamma}(t) + \rho \, \mathbf{N}(t)$.
+:::
+
+::: lean def:osculating-circle
 :::
 
 Số $\rho = 1/\kappa$ là [bán kính cong]{.idx}, và tâm của đường tròn mật tiếp là [tâm cong]{.idx}. Tên tiếng Anh osculating circle bắt nguồn từ chữ Latin osculari, hôn. Đường tròn đi qua $\boldsymbol{\gamma}(t)$, tiếp tuyến của nó tại đó là tiếp tuyến của đường cong, và độ cong $1/\rho$ của nó bằng độ cong của đường cong. @exr:cur-osculating-contact cho thấy không đường tròn nào khác khớp với đường cong sát như vậy. Ở khoảng cách $h$ dọc theo đường cong, khoảng cách từ đường cong tới đường tròn nhiều nhất là cỡ $h^3$. Với mỗi đường tròn khác tiếp xúc với đường cong nó là cỡ $h^2$.

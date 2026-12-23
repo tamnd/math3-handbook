@@ -10,6 +10,9 @@ In both fields of @ex:ffc-bytes the byte $\texttt{02}$ is the class of $x$. It h
 A **primitive polynomial over a finite field** $\mathbb{F}_q$, of degree $m \ge 1$, is the minimal polynomial over $\mathbb{F}_q$ of a generator of the group $\mathbb{F}_{q^m}^\times$.
 :::
 
+::: lean def:ffc-primitive-polynomial
+:::
+
 Such a polynomial $f$ is monic and irreducible, and $f(0) \ne 0$. Its degree is $m$, since the powers of a generator $g$ fill $\mathbb{F}_{q^m}^\times$. The class of $x$ in $\mathbb{F}_q[x]/(f)$ is a [[multiplicative-generator|generator]], because $x \mapsto g$ gives an isomorphism with $\mathbb{F}_{q^m}$. (In A4, primitive means content 1, which is another notion.)
 
 ::: theorem thm:ffc-primitive-count (The number of primitive polynomials)
@@ -69,6 +72,9 @@ Let $g$ be a generator of $\mathbb{F}_q^\times$. For $a \ne 0$ the [[discrete-lo
 6. the product of $a$ and $b$ is $0$ if $a = 0$ or $b = 0$, and else $\mathrm{exp}[\mathrm{log}[a] + \mathrm{log}[b]]$
 :::
 
+::: lean alg:ffc-tables
+:::
+
 ```go file=examples/D5/gf/gf.go region=tables
 f.log[0] = -1 // 0 has no logarithm
 a := 1
@@ -87,6 +93,9 @@ If elements are stored by their logarithms, one more table gives sums.
 
 ::: definition def:ffc-zech (Zech logarithm)
 Let $g$ be a generator of $\mathbb{F}_q^\times$, and let $i$ be a residue modulo $q - 1$ with $g^i \ne -1$. The **Zech logarithm** $Z(i)$ is the residue modulo $q - 1$ with $g^{Z(i)} = 1 + g^i$.
+:::
+
+::: lean def:ffc-zech
 :::
 
 Exactly one residue has no Zech logarithm. It is $(q - 1)/2$ for odd $q$, since $-1$ is the element of order 2. For even $q$ it is $0$, since $-1 = 1$. For $g^j \ne -g^i$ we get

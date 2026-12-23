@@ -14,7 +14,7 @@ The curve $y^2 = x^3 + x^2$ of G7 and its scheme. Left: the points with coordina
 
 For a $k$-scheme $Y$ let $Y_0 \subseteq Y$ be the set of the closed points, with the topology of a subset. For an open set $U \subseteq Y$ put $U_0 = U \cap Y_0$.
 
-::: lemma lem:schm-closed-points (Closed points)
+::: lemma lem:schm-closed-points (Closed points) {lean="none: the proof is long and is left to a later pass"}
 Let $Y$ be a $k$-scheme of finite type over $k$.
 
 1. For $y \in Y$ and an affine open set $U$ with $y \in U$ the following are equivalent: $y$ is closed in $Y$; $y$ is closed in $U$; the homomorphism $k \to \kappa(y)$ is an isomorphism. So $Y_0$ is the set $Y(k)$ of the $k$-morphisms $\operatorname{Spec} k \to Y$.
@@ -30,7 +30,7 @@ Let $Y$ be a $k$-scheme of finite type over $k$.
 
 A function $f \in \mathcal{O}_Y(U)$ has a value $f(y) \in \kappa(y) = k$ at each $y \in U_0$. So it gives a function $f_0 : U_0 \to k$. Let $\mathcal{O}_{Y_0}(U_0)$ be the set of all these functions.
 
-::: theorem thm:schm-varieties (Prevarieties are reduced schemes)
+::: theorem thm:schm-varieties (Prevarieties are reduced schemes) {lean="none: the statement compares with the prevarieties of G7, a link that is left to a later pass"}
 Let $k$ be an algebraically closed field.
 
 1. For every reduced $k$-scheme $Y$ of finite type over $k$, the space $Y_0$ with the functions $f_0$ is a prevariety, and $\mathcal{O}_Y(U) \to \mathcal{O}_{Y_0}(U_0)$ is an isomorphism for each open set $U$. If $Y = \operatorname{Spec} A$, then $Y_0$ is the affine variety with the ring $A$.

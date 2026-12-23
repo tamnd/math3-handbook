@@ -1,7 +1,7 @@
 ---
 title: "Đồ thị có hướng và giải đấu"
 source: content/D3-graph-theory/09-directed-graphs/index.md
-source_hash: "bf71fd64"
+source_hash: "0e9e88f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm đội đấu vòng tròn: mỗi cặp đội gặp nhau một lần, và m
 Một giải đấu vòng tròn của năm đội. Một mũi tên đi từ đội thắng tới đội thua. Đội $a$ thắng ba trận và là một vua: nó tới được mỗi đội khác theo nhiều nhất hai mũi tên. Đội $e$ chỉ thắng một trận.
 :::
 
-Chương 1 đã định nghĩa đồ thị có hướng và dùng chúng để tìm các đường đi rời nhau. Chương này nghiên cứu chính chúng. Một đồ thị có hướng không có chu trình có hướng có một thứ tự tuyến tính trong đó mọi cung đều đi về phía trước. Một đồ thị có hướng tổng quát tách thành các thành phần liên thông mạnh, và các thành phần này tạo thành một đồ thị có hướng không có chu trình có hướng. Các giải đấu có đường đi Hamilton, và các giải đấu liên thông mạnh có chu trình Hamilton, cùng chu trình mọi độ dài đi qua mọi đỉnh. Landau đã tìm ra những dãy số trận thắng nào có thể xảy ra. Các đường đi có hướng dài nhất trên mọi định hướng của một đồ thị cho sắc số của nó. Định lý Euler cho đồ thị có hướng dựng nên các dãy de Bruijn, và một phép quy nạp tìm ra một tập đỉnh gần với mọi đỉnh khác trong mọi đồ thị có hướng.
+Chương 1 đã định nghĩa đồ thị có hướng và dùng chúng để tìm các đường đi rời nhau. Chương này nghiên cứu chính chúng. Một đồ thị có hướng không có chu trình có hướng có một thứ tự tuyến tính trong đó mọi cung đều đi về phía trước. Một đồ thị có hướng tổng quát tách thành các thành phần liên thông mạnh, và các thành phần này tạo thành một đồ thị có hướng không có chu trình có hướng. Các giải đấu có đường đi Hamilton, và trong một giải đấu liên thông mạnh có $n$ đỉnh, mỗi đỉnh nằm trên các chu trình có hướng với mọi độ dài từ 3 đến $n$. Landau đã tìm ra những dãy số trận thắng nào có thể xảy ra. Các đường đi có hướng dài nhất trên mọi định hướng của một đồ thị cho sắc số của nó. Định lý Euler cho đồ thị có hướng dựng nên các dãy de Bruijn, và một phép quy nạp tìm ra một tập đỉnh gần với mọi đỉnh khác trong mọi đồ thị có hướng.
 
 ## Mục tiêu
 
@@ -20,7 +20,7 @@ Học xong chương này, bạn có thể:
 
 - tìm một thứ tự tôpô của một đồ thị có hướng không có chu trình có hướng, và tìm các thành phần liên thông mạnh của một đồ thị có hướng bất kỳ bằng thuật toán Tarjan;
 - chứng minh định lý Robbins về các định hướng mạnh;
-- chứng minh rằng mọi giải đấu có một đường đi Hamilton, và một giải đấu liên thông mạnh có một chu trình mỗi độ dài đi qua mỗi đỉnh;
+- chứng minh rằng mọi giải đấu có một đường đi Hamilton, và trong một giải đấu liên thông mạnh có $n$ đỉnh, qua mỗi đỉnh có một chu trình với mỗi độ dài từ 3 đến $n$;
 - chứng minh các định lý Landau về vua và về dãy điểm, và kiểm tra một dãy;
 - chứng minh định lý Gallai-Roy và phép đếm của Stanley cho các định hướng không chu trình;
 - dựng các dãy de Bruijn từ các chu trình Euler;

@@ -48,7 +48,7 @@ $$ L = A[x_0^{\pm 1}, \dots, x_n^{\pm 1}] , \qquad A_i = A\Bigl[ \frac{x_0}{x_i}
 The $n$ quotients $x_j/x_i$ with $j \ne i$ are algebraically independent over $A$, so $A_i$ is a polynomial ring in $n$ variables. For $i \ne j$ we have $x_l/x_j = (x_l/x_i)(x_j/x_i)^{-1}$. So
 $$ A_i\Bigl[\Bigl( \frac{x_j}{x_i} \Bigr)^{-1}\Bigr] = A_j\Bigl[\Bigl( \frac{x_i}{x_j} \Bigr)^{-1}\Bigr] =: A_{ij} \qquad \text{as subrings of } L . $$ {#eq:schm-overlap}
 
-::: definition def:schm-projective-space (Projective space over a ring)
+::: definition def:schm-projective-space (Projective space over a ring) {lean="none: Mathlib has no projective space over a ring as a scheme"}
 Let $A$ be a ring and $n \ge 0$. Let $U_i = \operatorname{Spec} A_i$ for $i = 0, \dots, n$, let $U_{ij} = D(x_j/x_i) = \operatorname{Spec} A_{ij} \subseteq U_i$, and let $\varphi_{ij} : U_{ij} \to U_{ji}$ be the morphism of the identity of $A_{ij}$. The **projective n-space over a ring** $A$ is the scheme $\mathbb{P}^n_A$ that is glued from these data. It has a morphism $\mathbb{P}^n_A \to \operatorname{Spec} A$.
 :::
 
@@ -60,7 +60,7 @@ The projective plane from three affine planes. Left: the points of $\mathbb{P}^2
 
 If $A = k$ is a field, then the set $\mathbb{P}^n_k(k)$ of the $k$-morphisms $\operatorname{Spec} k \to \mathbb{P}^n_k$ is the projective space of G7. If $A = 0$, then all $U_i$ are empty, and $\mathbb{P}^n_0 = \varnothing$. For $n = 0$ there is one piece $\operatorname{Spec} A$. A homomorphism $A \to B$ gives a morphism $\mathbb{P}^n_B \to \mathbb{P}^n_A$, glued from the morphisms $\operatorname{Spec} B_i \to \operatorname{Spec} A_i$.
 
-::: proposition prop:schm-projective-functions (Functions on projective space)
+::: proposition prop:schm-projective-functions (Functions on projective space) {lean="none: the statement uses projective space over a ring as a scheme, which Mathlib does not have"}
 Let $A$ be a ring and $n \ge 0$. Then $\Gamma(\mathbb{P}^n_A, \mathcal{O}) = A$. If $n \ge 1$ and $A \ne 0$, then $\mathbb{P}^n_A$ is not affine.
 :::
 

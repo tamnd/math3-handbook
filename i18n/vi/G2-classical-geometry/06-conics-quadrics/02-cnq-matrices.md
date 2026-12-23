@@ -1,7 +1,7 @@
 ---
 title: Cônic như các phương trình bậc hai
 source: content/G2-classical-geometry/06-conics-quadrics/02-cnq-matrices.md
-source_hash: "05daeeed"
+source_hash: "2208f922"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Một cônic $q$ là một **cônic suy biến** nếu $q = \ell_1 \ell_2$ với
 
 Các cônic suy biến gồm hai đường thẳng cắt nhau $x^2 - y^2 = (x - y)(x + y)$, hai đường thẳng song song $x^2 - 1$ và đường thẳng kép $x^2$. Chúng cũng gồm $x^2 + y^2 = (x + iy)(x - iy)$, với một điểm thực duy nhất $0$, và $x^2 + 1 = (x + i)(x - i)$, không có điểm thực nào.
 
-::: proposition prop:cnq-degenerate-det (Cônic suy biến và định thức)
+::: proposition prop:cnq-degenerate-det (Cônic suy biến và định thức) {lean="none: thư viện này chưa phát biểu kết quả này"}
 Một cônic $q$ suy biến khi và chỉ khi $\det \hat A = 0$.
 :::
 

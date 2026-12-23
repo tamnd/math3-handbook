@@ -1,7 +1,7 @@
 ---
 title: "Tính tách cho ta điều gì"
 source: content/G13-schemes/06-separated-and-proper/03-vlc-consequences.md
-source_hash: "dbaccf9e"
+source_hash: "41c61630"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong mặt phẳng có hai gốc, hai tập mở afin cắt nhau theo mặt phẳng bỏ đi gốc tọa độ, và giao này không phải là afin. Trong một lược đồ tách, điều này không thể xảy ra.
 
-::: proposition prop:vlc-affine-intersection (Các tập mở afin cắt nhau theo các tập mở afin)
+::: proposition prop:vlc-affine-intersection (Các tập mở afin cắt nhau theo các tập mở afin) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $S = \operatorname{Spec} R$, và cho $X$ tách trên $S$. Nếu $U$ và $V$ là các tập mở afin của $X$ thì $U \cap V$ là afin. Vành $\mathcal{O}_X(U \cap V)$ được sinh bởi các ảnh của $\mathcal{O}_X(U)$ và $\mathcal{O}_X(V)$.
 :::
 
@@ -32,7 +32,7 @@ Cho $X$ và $Y$ là các lược đồ trên $S$. Đồ thị của một $S$-c�
 Hai đồ thị trên đường thẳng $X = \mathbb{A}^1$. Trái: đồ thị của $x \mapsto x^2$ trong tích với đường thẳng là đóng. Phải: đồ thị của phép bao hàm $X$ vào đường thẳng có hai gốc. Trên cặp có cả hai tọa độ bằng không, tích có hai điểm, và đồ thị chỉ chứa điểm phía dưới. Vòng tròn rỗng nằm trong bao đóng của đồ thị.
 :::
 
-::: proposition prop:vlc-graph (Đồ thị và bộ cân bằng là đóng)
+::: proposition prop:vlc-graph (Đồ thị và bộ cân bằng là đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $X$ và $Y$ là các lược đồ trên $S$ với $Y$ tách trên $S$, và cho $u, v : X \to Y$ là các $S$-cấu xạ.
 
 1. Đồ thị $\Gamma_u : X \to X \times_S Y$ là một phép nhúng đóng.
@@ -54,7 +54,7 @@ Phần 1 cũng cho kết quả về các lát cắt. Nếu $f : X \to S$ là tá
 
 Hai ánh xạ liên tục đến một không gian Hausdorff mà trùng nhau trên một tập trù mật thì bằng nhau. Sau đây là dạng cho các lược đồ.
 
-::: proposition prop:vlc-agree (Bằng nhau trên một tập trù mật)
+::: proposition prop:vlc-agree (Bằng nhau trên một tập trù mật) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $T$ là một lược đồ rút gọn trên $S$, cho $Y$ tách trên $S$, và cho $u, v : T \to Y$ là các $S$-cấu xạ.
 
 1. Nếu $u$ và $v$ trùng nhau trên một lược đồ con mở trù mật của $T$ thì $u = v$.

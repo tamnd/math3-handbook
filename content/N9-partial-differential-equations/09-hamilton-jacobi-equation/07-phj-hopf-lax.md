@@ -73,6 +73,9 @@ So $w = D_vf - v \cdot \nabla f$ is bounded and $\int w\varphi = 0$ for every su
 Step 3: all directions at once. Let $v_1, v_2, \dots$ be a dense sequence on the unit sphere. For almost every $x$ the gradient exists and $D_{v_k}f(x) = v_k \cdot \nabla f(x)$ for all $k$. We show that $f$ is differentiable at such an $x$. Let $Q(v, h) = \frac1h (f(x + hv) - f(x)) - v \cdot \nabla f(x)$. Then $|Q(v, h) - Q(v', h)| \le (K + |\nabla f(x)|)|v - v'|$. Let $\varepsilon > 0$. Since the sphere is compact, finitely many of the $v_k$ are such that each unit vector $v$ has one of them within the distance $\varepsilon$. For these finitely many $k$ we have $|Q(v_k, h)| < \varepsilon$ if $0 < |h| < \delta$. Hence $|Q(v, h)| \le (1 + K + |\nabla f(x)|)\varepsilon$ for all unit vectors $v$ and $0 < |h| < \delta$. This is differentiability at $x$.
 :::
 
+::: lean prop:phj-rademacher
+:::
+
 We extend the function $u$ of @thm:phj-hopf-lax to $t < 0$ by $u(x, -t) = u(x, t)$. By part 3 it is Lipschitz on $\mathbb{R}^{n+1}$. So $u$ is differentiable at almost every point of $\mathbb{R}^n \times (0, \infty)$, and the equation holds there.
 
 ::: check chk:phj-hopf-lax

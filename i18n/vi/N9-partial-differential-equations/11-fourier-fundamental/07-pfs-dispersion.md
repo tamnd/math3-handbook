@@ -1,7 +1,7 @@
 ---
 title: "Sự tán sắc"
 source: content/N9-partial-differential-equations/11-fourier-fundamental/07-pfs-dispersion.md
-source_hash: "73594dd0"
+source_hash: "8fc255b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Thay $u(x, t) = e^{i(k \cdot x - \omega t)}$ vào một phương trình với h�
 
 ::: definition def:pfs-dispersion (Hệ thức tán sắc)
 Cho $P(\partial_x, \partial_t)$ là một toán tử với hệ số hằng trên $\mathbb{R}^n \times \mathbb{R}$. **Hệ thức tán sắc** của nó là phương trình $P(ik, -i\omega) = 0$ giữa vectơ sóng $k \in \mathbb{R}^n$ và tần số $\omega$. Cho $\omega(k)$ là một nghiệm thực và khả vi của phương trình này. Với $k \ne 0$, *tốc độ pha* là $\frac{\omega(k)}{|k|}$, và *vận tốc nhóm* là gradient $\nabla\omega(k)$. Khi $n = 1$, vận tốc nhóm là $\omega'(k)$.
+:::
+
+::: lean def:pfs-dispersion
 :::
 
 Các đỉnh sóng đi theo hướng của $k$ với tốc độ pha. Ở đây $k = 2\pi\xi$ theo cách viết của phép biến đổi. @fig:pfs-dispersion cho thấy năm phương trình trên đường thẳng:
@@ -62,6 +65,9 @@ là biến đổi theo $x$ của một nghiệm trơn của @eq:pfs-klein-gordon
 Cho $u$ là một nghiệm bất kỳ có tính chất đó. Cận này khả tích trên $\mathbb{R}^n$. Vậy ta có thể lấy biến đổi của phương trình và lấy đạo hàm hai lần theo $t$ dưới dấu tích phân. Theo @prop:ftr-derivative, $\hat u_{tt} = -\omega^2\hat u$ với mỗi $\xi$, với $\hat u = \hat g$ và $\hat u_t = \hat h$ tại $t = 0$. Phương trình này có nghiệm duy nhất @eq:pfs-klein-gordon-solution, và $\hat u$ xác định $u$.
 
 *Phần 3.* Theo định lý Plancherel (@thm:plch-plancherel), năng lượng là $\frac12 \int (|\hat u_t|^2 + \omega^2|\hat u|^2) \, d\xi$. Với mỗi $\xi$, hàm dưới dấu tích phân là hằng theo $t$: theo công thức, nó bằng $\omega^2|\hat g|^2 + |\hat h|^2$ tại mỗi thời điểm.
+:::
+
+::: lean prop:pfs-klein-gordon
 :::
 
 Các đỉnh sóng đi nhanh hơn ánh sáng. Không tín hiệu nào làm được điều đó. Khi $n = 1$ và $n = 2$, đặt $v(x, y, t) = u(x, t) \cos \mu y$ với thêm một biến $y$. Khi đó $v_{tt} - v_{yy} - \Delta v = (u_{tt} - \Delta u + \mu^2 u) \cos \mu y = 0$. Vậy $v$ là nghiệm của phương trình sóng trong $n + 1$ chiều, và theo @prop:pwv-huygens, $u(x, t)$ chỉ phụ thuộc vào dữ kiện ở khoảng cách không quá $|t|$ tính từ $x$.

@@ -45,7 +45,7 @@ Let $f \in \mathbb{Z}[x]$ be monic without a multiple factor. We want its factor
 $$ f = g_1g_2 \cdots g_r \qquad \text{in } \mathbb{Z}_p[x] , $$ {#eq:lhen-local-factors}
 where each $g_i$ is irreducible. By unique factorization in $\mathbb{Q}_p[x]$, each monic factor over $\mathbb{Z}$ is the product of some of the $g_i$. We know the $g_i$ modulo $p^n$. When is this enough to know an integer coefficient?
 
-::: lemma lem:lhen-coefficient-bound (Size of the coefficients of a factor)
+::: lemma lem:lhen-coefficient-bound (Size of the coefficients of a factor) {lean="none: the proof needs bounds for the roots of a polynomial, which this library has not stated yet"}
 Let $f(x) = x^d + a_{d - 1}x^{d - 1} + \dots + a_0 \in \mathbb{Z}[x]$ and $M = \max \lvert a_i \rvert$. Then each coefficient of each monic factor of $f$ over $\mathbb{Z}$ has absolute value less than $(M + 2)^d$, if the factor has degree at least $1$.
 :::
 

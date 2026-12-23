@@ -1,7 +1,7 @@
 ---
 title: "Đại số Lie lũy linh"
 source: content/A9-lie-algebras/03-nilpotent-solvable/03-nsol-nilpotent.md
-source_hash: "adcb1e47"
+source_hash: "f71d6b2e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Cách thứ hai để lặp lại móc là lấy móc với cả $L$ ở mỗi b
 Cho $L$ là một đại số Lie. Đặt $L^0 = L$ và $L^{i+1} = [L, L^i]$ với $i \ge 0$. Dãy $L = L^0 \supseteq L^1 \supseteq L^2 \supseteq \dots$ là **dãy tâm dưới của đại số Lie** $L$.
 :::
 
+::: lean def:nsol-lower-central
+:::
+
 Như với dãy dẫn xuất, mỗi $L^i$ là một iđêan và dãy giảm. A3 viết dãy tâm dưới của một nhóm là $\gamma_1(G) = G$, $\gamma_{i+1}(G) = [G, \gamma_i(G)]$ (@def:solv-lower-central). Vậy $L^i$ ứng với $\gamma_{i+1}(G)$; chỉ số của ta bắt đầu từ $0$, như trong [@humphreys1972, Section 3.2] và trong Mathlib. @fig:nsol-lower-central-n4 vẽ dãy của $\mathfrak{n}_4$ từ @ex:nsol-n4-lower.
 
 ::: figure fig:nsol-lower-central-n4 {fig=a9-nsol-lower-central-n4 width=0.9}
@@ -20,6 +23,9 @@ Dãy tâm dưới của $\mathfrak{n}_4$ dưới dạng một bậc thang gồm 
 
 ::: definition def:nsol-nilpotent (Đại số Lie lũy linh)
 Một đại số Lie $L$ là một **đại số Lie lũy linh** khi $L^n = 0$ với một $n \ge 0$ nào đó.
+:::
+
+::: lean def:nsol-nilpotent
 :::
 
 Vậy $L$ lũy linh khi mọi móc $[x_1, [x_2, [\dots, [x_n, y] \dots]]]$ triệt tiêu. A3 gọi một nhóm là lũy linh khi nó có một dãy tâm (@def:solv-nilpotent). Tương tự, $L$ lũy linh khi và chỉ khi nó có một dãy iđêan $L = L_0 \supseteq L_1 \supseteq \dots \supseteq L_n = 0$ với $[L, L_i] \subseteq L_{i+1}$. Nếu có một dãy như thế, thì $L^i \subseteq L_i$ bằng quy nạp, và dãy tâm dưới là một dãy như thế.
@@ -65,6 +71,9 @@ Cho $L$ là một đại số Lie. Khi đó $L^{(i)} \subseteq L^i$ với mọi 
 Với $i = 0$ cả hai vế đều là $L$. Nếu $L^{(i)} \subseteq L^i$, thì $L^{(i+1)} = [L^{(i)}, L^{(i)}] \subseteq [L, L^i] = L^{i+1}$. Nếu $L^n = 0$, thì $L^{(n)} = 0$.
 :::
 
+::: lean prop:nsol-nilpotent-solvable
+:::
+
 Chiều ngược lại không đúng: $\mathfrak{b}_2$ giải được và không lũy linh. @fig:nsol-series-table liệt kê cả hai dãy cho $\mathfrak{b}_n$ và $\mathfrak{n}_n$. Dãy dẫn xuất của $\mathfrak{n}_n$ đi qua $N_1, N_2, N_4, N_8, \dots$. Thật vậy $[N_a, N_a] = N_{2a}$, vì mỗi đơn vị ma trận $E_{ij}$ có mức ít nhất $2a$ là $[E_{i,i+a}, E_{i+a,j}]$, móc của hai đơn vị ma trận trong $N_a$. Vậy dãy này giảm nhanh hơn nhiều so với dãy tâm dưới $N_1, N_2, N_3, \dots$.
 
 ::: figure fig:nsol-series-table {fig=a9-nsol-series-table width=0.95}
@@ -83,12 +92,18 @@ Cho $L$ là một đại số Lie.
 2. Cho $\pi \colon L \to L/Z(L)$ là ánh xạ thương. Như trong phần 2 của @prop:nsol-solvable-closed, $\pi(L^i) = (L/Z(L))^i$ với mọi $i$. Nếu $(L/Z(L))^n = 0$, thì $L^n \subseteq Z(L)$, và $L^{n+1} = [L, L^n] \subseteq [L, Z(L)] = 0$.
 :::
 
+::: lean prop:nsol-center
+:::
+
 Phần 1 không đúng cho các đại số giải được. Trong đại số với $[x, y] = y$, một phần tử $ax + by$ giao hoán với $x$ chỉ khi $b = 0$, và với $y$ chỉ khi $a = 0$. Vậy tâm là $0$.
 
 Trong một $L$ lũy linh, mỗi $\operatorname{ad} x$ là một toán tử lũy linh trên $L$, vì $(\operatorname{ad} x)^n y \in L^n$.
 
 ::: definition def:nsol-ad-nilpotent (Phần tử ad-lũy linh)
 Một phần tử $x$ của một đại số Lie $L$ là một **phần tử ad-lũy linh** khi $\operatorname{ad} x \colon L \to L$ là một toán tử lũy linh (A2, @def:minp-nilpotent).
+:::
+
+::: lean def:nsol-ad-nilpotent
 :::
 
 Trong $\mathfrak{b}_2$ phần tử $E_{12}$ là ad-lũy linh, vì $\operatorname{ad} E_{12}$ chuyển $E_{11}$ và $E_{22}$ thành các bội của $E_{12}$ và chuyển $E_{12}$ thành $0$. Phần tử $E_{11}$ thì không, vì $\operatorname{ad} E_{11}$ giữ nguyên $E_{12}$. Với các ma trận, lũy linh kéo theo ad-lũy linh.
@@ -105,6 +120,9 @@ $$
 $$
 
 Trong mỗi số hạng $i \ge n$ hoặc $2n - 1 - i \ge n$, nên mỗi số hạng là $0$. Một đại số con $K$ chứa $x$ thì ổn định dưới $\operatorname{ad} x$, và $\operatorname{ad}_K x$ là hạn chế của nó.
+:::
+
+::: lean lem:nsol-ad-of-nilpotent
 :::
 
 ::: example ex:nsol-ad-e12 (Cận $2n - 1$ đạt được)

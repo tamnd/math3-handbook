@@ -1,7 +1,7 @@
 ---
 title: "Sáu điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/06-cubs-six-points.md
-source_hash: "96da164a"
+source_hash: "18af780c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ Tại các điểm $q$ khác các $q_i$, ánh xạ $T \to U$ là một đẳng c
 
 ::: definition def:cubs-general (Sáu điểm ở vị trí tổng quát)
 Cho sáu điểm khác nhau của $\mathbb{P}^2$. Ta gọi chúng là **sáu điểm ở vị trí tổng quát đối với đường bậc ba** nếu không có ba điểm nào thẳng hàng và sáu điểm không cùng nằm trên một đường conic.
+:::
+
+::: lean def:cubs-general
 :::
 
 Trong @fig:cubs-six-points có một ví dụ. Các dạng bậc ba theo $u_0, u_1, u_2$ có $10$ hệ số. Mỗi điểm cho một điều kiện tuyến tính.

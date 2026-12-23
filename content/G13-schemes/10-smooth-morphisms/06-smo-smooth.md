@@ -30,7 +30,7 @@ where $f_i^D$ has the coefficients of $f_i$ after applying $D$. The matrix is in
 
 A minor that is not $0$ at one point is enough, since we can invert it.
 
-::: lemma lem:smo-minor (One minor at one point)
+::: lemma lem:smo-minor (One minor at one point) {lean="none: the proof is long and is left to a later pass"}
 Let $B = A[x_1, \dots, x_n]/(f_1, \dots, f_r)$ and $x \in \operatorname{Spec} B$. Suppose that some $r \times r$ minor of the matrix $(\partial f_i/\partial x_j)$ is not $0$ in $\kappa(x)$. Then $\operatorname{Spec} B \to \operatorname{Spec} A$ is smooth at $x$ of relative dimension $n - r$. If $B$ is standard smooth over $A$ and $b \in B$, then $B_b$ is standard smooth over $A$.
 :::
 

@@ -12,6 +12,9 @@ Every flat ring map $\varphi : A \to B$ has going down. More generally, let $\ma
 Let $\mathfrak{p}' \subseteq \mathfrak{p}$ and $\mathfrak{q}$ over $\mathfrak{p}$. By part 3 of @prop:flt-base-change, the local homomorphism $A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ is flat. By @cor:flt-local-faithful it is surjective on spectra. So some prime of $B_{\mathfrak{q}}$ lies over $\mathfrak{p}'A_{\mathfrak{p}}$. By @thm:lclz-prime-correspondence it is $\mathfrak{q}'B_{\mathfrak{q}}$ for a prime $\mathfrak{q}' \subseteq \mathfrak{q}$ of $B$. The compositions $A \to A_{\mathfrak{p}} \to B_{\mathfrak{q}}$ and $A \to B \to B_{\mathfrak{q}}$ agree. Contracting along both gives $\varphi^{-1}(\mathfrak{q}') = \mathfrak{p}'$. For a chain, apply this step first to $\mathfrak{p}_{n - 1} \subseteq \mathfrak{p}_n$ and $\mathfrak{q}_n$, then to $\mathfrak{p}_{n - 2} \subseteq \mathfrak{p}_{n - 1}$ and the new prime, and so on (@fig:flt-going-down).
 :::
 
+::: lean thm:flt-going-down
+:::
+
 ::: figure fig:flt-going-down {fig=a7-flt-going-down width=0.8}
 Going down for the flat map $k[t] \to k[x, y]$ with $t \mapsto xy$. The chain $(0) \subset (t)$ below and the prime $\mathfrak{q}_1 = (x, y)$ over $(t)$ are given. The hollow dot is a prime that going down provides, $\mathfrak{q}_0 = (0)$, and the dashed line is the new inclusion.
 :::
@@ -29,6 +32,9 @@ $$ \dim B = \dim A + \dim B/\mathfrak{m}B . $$ {#eq:flt-dimension}
 The inequality $\le$ holds for every local homomorphism of Noetherian local rings, by @prop:kpit-fibre-dimension. For $\ge$, put $d = \dim A$ and $e = \dim B/\mathfrak{m}B$. Both are finite (@cor:kpit-local-finite), and $B/\mathfrak{m}B \neq 0$ since $\mathfrak{m}B \subseteq \mathfrak{n}$. So there is a chain $\mathfrak{q}_0 \subsetneq \dots \subsetneq \mathfrak{q}_e$ of primes of $B$ that contain $\mathfrak{m}B$. The prime $\varphi^{-1}(\mathfrak{q}_0)$ contains $\mathfrak{m}$, so it is $\mathfrak{m}$. Let $\mathfrak{p}_0 \subsetneq \dots \subsetneq \mathfrak{p}_d$ be a chain of primes of $A$ of length $d$. It ends at $\mathfrak{p}_d = \mathfrak{m}$. By going down, starting from $\mathfrak{q}_0$ over $\mathfrak{p}_d$, there are primes $\mathfrak{q}'_0 \subseteq \dots \subseteq \mathfrak{q}'_{d - 1} \subseteq \mathfrak{q}_0$ with $\mathfrak{q}'_i$ over $\mathfrak{p}_i$. All inclusions are strict, because the contractions are different. Then
 $$ \mathfrak{q}'_0 \subsetneq \dots \subsetneq \mathfrak{q}'_{d - 1} \subsetneq \mathfrak{q}_0 \subsetneq \mathfrak{q}_1 \subsetneq \dots \subsetneq \mathfrak{q}_e $$
 has length $d + e$, so $\dim B \ge d + e$.
+:::
+
+::: lean prop:flt-dimension-formula
 :::
 
 @fig:flt-dimension shows the formula for the family $xy = t$.

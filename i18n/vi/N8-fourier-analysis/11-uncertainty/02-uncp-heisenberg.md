@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Heisenberg"
 source: content/N8-fourier-analysis/11-uncertainty/02-uncp-heisenberg.md
-source_hash: "feb8778b"
+source_hash: "d22aa868"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Với $f \in L^2(\mathbb{R})$, $f \ne 0$, hàm $\frac{|f|^2}{\lVert f \rVert^2}$
 Cho $f \in L^2(\mathbb{R})$ với $f \ne 0$ và $xf \in L^2(\mathbb{R})$. Trung bình và độ phân tán của $f$ là
 $$ \mu(f) = \frac{1}{\lVert f \rVert^2} \int_{\mathbb{R}} x \, |f(x)|^2 \, dx , \qquad \Delta(f) = \frac{\lVert (x - \mu(f)) f \rVert}{\lVert f \rVert} . $$ {#eq:uncp-spread}
 Nếu $xf \notin L^2(\mathbb{R})$, ta đặt $\Delta(f) = \infty$.
+:::
+
+::: lean def:uncp-spread
 :::
 
 Tích phân thứ nhất hội tụ theo bất đẳng thức Cauchy-Schwarz. Một phép tịnh tiến của $f$ thay đổi $\mu(f)$ nhưng không thay đổi $\Delta(f)$, và một thừa số $e^{2\pi i \eta x}$ không thay đổi số nào.

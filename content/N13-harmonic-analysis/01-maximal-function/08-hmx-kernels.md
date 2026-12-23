@@ -6,7 +6,7 @@ A ball mean of $f$ is a convolution with $\frac{1}{\omega_n r^n} 1_{B_r(0)}$. We
 
 For a function $k$ on $\mathbb{R}^n$ and $t > 0$ let $k_t(x) = t^{-n} k(x/t)$. This keeps the integral. A function $\psi$ is a **radial majorant** of $k$ if $|k(x)| \le \psi(x)$ and $\psi(x) = \psi_0(|x|)$ for all $x \ne 0$, with a decreasing function $\psi_0 : (0, \infty) \to [0, \infty)$.
 
-::: theorem thm:hmx-majorant (Convolutions and the maximal function)
+::: theorem thm:hmx-majorant (Convolutions and the maximal function) {lean="none: Mathlib has no Hardy-Littlewood maximal function"}
 Let $k$ be a measurable function on $\mathbb{R}^n$ with a radial majorant $\psi \in L^1(\mathbb{R}^n)$. For each $f \in L^1_{\mathrm{loc}}(\mathbb{R}^n)$ and each $x$
 $$ \sup_{t > 0} \int |k_t(y)| \, |f(x - y)| \, dy \le \lVert \psi \rVert_1 \, Mf(x) . $$ {#eq:hmx-majorant}
 In particular $\sup_{t > 0} |f * k_t| \le \lVert \psi \rVert_1 \, Mf$ wherever $Mf$ is finite.
@@ -53,7 +53,7 @@ For $1 \le p \le \infty$ and $f \in L^p(\mathbb{R}^n)$ the Poisson extension of 
 
 Does $u$ go back to $f$ at the boundary? For almost every $x$ we want the limit $f(x)$ along each path to $(x, 0)$ that does not come too close to the boundary. For $\beta > 0$ the set $\{(y, t) : |y - x| < \beta t\}$ is a cone with its tip at $(x, 0)$. A function $u$ on the half-space has the **nontangential limit** $L$ at $x$ if, for each $\beta > 0$, $u(y, t) \to L$ when $(y, t) \to (x, 0)$ inside this cone.
 
-::: theorem thm:hmx-fatou (Nontangential limits)
+::: theorem thm:hmx-fatou (Nontangential limits) {lean="none: the proof needs the bound of the Poisson extension by the maximal function, which this library has not stated yet"}
 Let $1 \le p \le \infty$, $f \in L^p(\mathbb{R}^n)$, and let $u$ be its Poisson extension.
 
 1. For each $\beta > 0$ and each $x$

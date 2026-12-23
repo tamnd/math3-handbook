@@ -18,7 +18,7 @@ Let $d = \sum_{i = 0}^{n} (-1)^ie_i$. We have $e_je_i = e_ie_{j - 1}$ for $i < j
 $$ 0 \to M \xrightarrow{d} M \otimes B \xrightarrow{d} M \otimes B \otimes B \xrightarrow{d} \cdots $$ {#eq:flm-amitsur}
 is the **Amitsur complex** of $M$ for $A \to B$. Its first two maps are $m \mapsto m \otimes 1$ and $m \otimes b \mapsto m \otimes 1 \otimes b - m \otimes b \otimes 1$.
 
-::: theorem thm:flm-amitsur (The Amitsur complex is exact)
+::: theorem thm:flm-amitsur (The Amitsur complex is exact) {lean="none: Mathlib has no Amitsur complex"}
 Let $A \to B$ be faithfully flat and $M$ an $A$-module. Then the sequence @eq:flm-amitsur is exact.
 :::
 
@@ -38,7 +38,7 @@ In particular $m \mapsto m \otimes 1$ is injective. An element $x \in M \otimes 
 
 When does a $B$-module come from $A$? For a $B$-module $N$ the two modules $N \otimes B$ and $B \otimes N$ over $B \otimes B$ are the pullbacks of $N$ under the two projections of $\operatorname{Spec} B \times_{\operatorname{Spec} A} \operatorname{Spec} B$. If $N = M \otimes B$, then both are the pullback of $M$, so they are isomorphic in a natural way.
 
-::: definition def:flm-descent-datum (Descent datum)
+::: definition def:flm-descent-datum (Descent datum) {lean="none: the definition is left to a later pass, with the results that use it"}
 Let $N$ be a $B$-module and $\varphi : N \otimes B \to B \otimes N$ an isomorphism of $B \otimes B$-modules. It gives three isomorphisms of $B \otimes B \otimes B$-modules
 $$ \varphi_{12} = \varphi \otimes \operatorname{id} : N \otimes B \otimes B \to B \otimes N \otimes B, \qquad \varphi_{23} = \operatorname{id} \otimes \varphi : B \otimes N \otimes B \to B \otimes B \otimes N $$
 and $\varphi_{13} : N \otimes B \otimes B \to B \otimes B \otimes N$, where $\varphi$ acts on the outer factors: if $\varphi(n \otimes c) = \sum_i b_i \otimes n_i$, then $\varphi_{13}(n \otimes b \otimes c) = \sum_i b_i \otimes b \otimes n_i$. If
@@ -54,7 +54,7 @@ Both sides of @eq:flm-cocycle map $(m \otimes b) \otimes b' \otimes b''$ to $b \
 Descent for $A \to B$. Below: the rings and the maps that insert a $1$. Above: a module $N$ over $B$, its two pullbacks to $B \otimes B$ with the isomorphism $\varphi$, and its three pullbacks to $B \otimes B \otimes B$. The triangle must commute. Then $N$ comes from a module $M$ over $A$.
 :::
 
-::: theorem thm:flm-descent (Faithfully flat descent for modules)
+::: theorem thm:flm-descent (Faithfully flat descent for modules) {lean="none: the proof needs the exactness of the Amitsur complex, which this library has not stated yet"}
 Let $A \to B$ be faithfully flat.
 
 1. For $A$-modules $M$ and $M'$ the map $f \mapsto f \otimes \operatorname{id}$ is a bijection from $\operatorname{Hom}_A(M, M')$ to the $B$-linear maps $M \otimes B \to M' \otimes B$ that are compatible with the canonical descent data.

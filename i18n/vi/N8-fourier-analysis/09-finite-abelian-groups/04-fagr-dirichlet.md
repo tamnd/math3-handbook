@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng Dirichlet"
 source: content/N8-fourier-analysis/09-finite-abelian-groups/04-fagr-dirichlet.md
-source_hash: "d89a7e8a"
+source_hash: "226d9a04"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Cho $q \ge 1$. Các lớp $a$ modulo $q$ với $\gcd(a, q) = 1$ tạo thành nh�
 Cho $\chi$ là một đặc trưng của $(\mathbb{Z}/q\mathbb{Z})^\times$. Hàm trên $\mathbb{Z}$, cũng được viết là $\chi$, với
 $$ \chi(n) = \begin{cases} \chi(n \bmod q) & \text{nếu } \gcd(n, q) = 1 , \\ 0 & \text{nếu không} \end{cases} $$ {#eq:fagr-dirichlet-character}
 là một **đặc trưng Dirichlet** modulo $q$.
+:::
+
+::: lean def:fagr-dirichlet-character
 :::
 
 Một [[dirichlet-character|đặc trưng Dirichlet]] có chu kỳ $q$, và $\chi(mn) = \chi(m)\chi(n)$ với mọi số nguyên $m, n$: nếu một trong hai số có ước chung với $q$ thì $mn$ cũng vậy, và cả hai vế bằng $0$. Theo @eq:fagr-dual-size, có $\varphi(q)$ đặc trưng Dirichlet modulo $q$. Đặc trưng đến từ đặc trưng tầm thường là $\chi_0$. Nó có giá trị $1$ tại các $n$ với $\gcd(n, q) = 1$ và $0$ tại các số còn lại.
@@ -43,6 +46,9 @@ trong đó $\chi$ chạy qua $\varphi(q)$ đặc trưng Dirichlet modulo $q$.
 
 ::: proof
 Nếu $\gcd(n, q) = 1$, đây là @eq:fagr-dual-orthogonality trên nhóm $G = (\mathbb{Z}/q\mathbb{Z})^\times$, cho các lớp của $a$ và $n$. Nếu $\gcd(n, q) > 1$, thì mọi $\chi(n) = 0$, và $n \equiv a$ không thể xảy ra vì $\gcd(a, q) = 1$.
+:::
+
+::: lean prop:fagr-progression
 :::
 
 Với $q = 5$ và $a = 2$, các giá trị $\overline{\chi_k(2)}$ là $1, -i, -1, i$. Tại $n = 2$ tổng là $\frac14(1 + 1 + 1 + 1) = 1$, và tại $n = 3$ tổng là $\frac14(1 - 1 + 1 - 1) = 0$.

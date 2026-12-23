@@ -16,6 +16,9 @@ Let $\Delta_h W \ge 0$ at all interior points. Then the maximum of $W$ over the 
 Let $M$ be the maximum, attained at an interior point $P$. Then $M = W(P)$ is at most the mean of the values at the four neighbors, and none of them exceeds $M$. So all four are equal to $M$. Go from $P$ to the west and repeat the argument. After at most $N - 1$ steps we reach a boundary point with the value $M$.
 :::
 
+::: lean lem:plp-discrete-maximum
+:::
+
 The five-point equations for $-\Delta u = f$ on $Q$, $u = g$ on $\partial Q$, are
 $$ -\Delta_h U = f \ \text{ at the interior points} , \qquad U = g \ \text{ at the boundary points} . $$ {#eq:plp-five-point}
 They are $(N - 1)^2$ linear equations for $(N - 1)^2$ unknowns. If $f = 0$ and $g = 0$, the lemma for $U$ and $-U$ gives $U = 0$. A square linear system whose homogeneous system has only the solution $0$ has exactly one solution for all data. On the grid, uniqueness gives existence at once.

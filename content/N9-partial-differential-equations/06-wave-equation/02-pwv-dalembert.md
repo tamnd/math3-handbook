@@ -16,6 +16,9 @@ $$ u(x, t) = \frac{g(x + ct) + g(x - ct)}{2} + \frac{1}{2c} \int_{x - ct}^{x + c
 $$ |u(x, t) - \tilde u(x, t)| \le \sup_{\mathbb{R}} |g - \tilde g| + T \sup_{\mathbb{R}} |h - \tilde h| . $$ {#eq:pwv-stability}
 :::
 
+::: lean thm:pwv-dalembert
+:::
+
 @eq:pwv-dalembert is **d'Alembert's formula**. N8 has the formula for $c = 1$ (@prop:fpde-dalembert). New here are the estimate on $[0, T]$ and, below, data that are only continuous.
 
 ::: proof
@@ -57,6 +60,9 @@ So $u$ is a limit of solutions, and it does not depend on how the data are made 
 
 ::: definition def:pwv-domains (Domain of dependence, range of influence)
 Let $t > 0$. The **domain of dependence** of the point $(x, t)$ is the interval $[x - ct, x + ct]$ of the line $t = 0$. The **range of influence** of a set $K \subseteq \mathbb{R}$ of the line $t = 0$ is the set of all $(x, t)$ with $t \ge 0$ and $|x - y| \le ct$ for some $y \in K$.
+:::
+
+::: lean def:pwv-domains
 :::
 
 @fig:pwv-domains shows both. The value $u(x, t)$ depends only on the data in the domain of dependence. If $g$ and $h$ are $0$ outside $K$, then $u = 0$ outside the range of influence of $K$. So no signal is faster than $c$.

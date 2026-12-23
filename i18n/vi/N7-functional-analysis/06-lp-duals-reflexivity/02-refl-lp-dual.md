@@ -1,7 +1,7 @@
 ---
 title: Đối ngẫu của $L^p$ với $1 < p < \infty$
 source: content/N7-functional-analysis/06-lp-duals-reflexivity/02-refl-lp-dual.md
-source_hash: "9015feb9"
+source_hash: "86496214"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ N3 đã chứng minh rằng $L^1[a, b]$ đầy đủ (@thm:leb-l1-complete), và
 
 ::: theorem thm:refl-lp-dual (Đối ngẫu của $L^p$)
 Cho $\mu$ là một độ đo, và cho $1 < p < \infty$. Với mỗi $\varphi \in L^p(\mu)^*$ có đúng một $g \in L^q(\mu)$ với $\varphi = \varphi_g$, và $\lVert g \rVert_q = \lVert \varphi \rVert$. Vậy $g \mapsto \varphi_g$ là một đẳng cấu đẳng cự từ $L^q(\mu)$ lên $L^p(\mu)^*$.
+:::
+
+::: lean thm:refl-lp-dual
 :::
 
 Ý tưởng là tính $\varphi$ trên các hàm chỉ thị. Hàm tập $\nu(A) = \varphi(\mathbf{1}_A)$ là một độ đo có dấu, và mật độ của nó đối với $\mu$ là hàm $g$. @ex:refl-volterra-density đi theo các bước này cho một phiếm hàm.

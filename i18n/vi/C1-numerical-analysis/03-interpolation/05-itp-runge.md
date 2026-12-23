@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng Runge và các điểm Chebyshev
 source: content/C1-numerical-analysis/03-interpolation/05-itp-runge.md
-source_hash: "c1785bd7"
+source_hash: "63f611fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ \ell'(x) = 2^{1 - n} \, \frac{\cos \theta \, \sin n \theta + n \sin \theta \c
 Tại $\theta_j = j \pi/n$ với $0 < j < n$, ta có $\sin n \theta_j = 0$ và $\cos n \theta_j = (-1)^{j}$, nên $\ell'(x_j) = 2^{1 - n} n (-1)^{j}$. Khi $\theta \to 0$, phân thức tiến đến $2n$, và khi $\theta \to \pi$ nó tiến đến $2n (-1)^{n}$. Vì $w_j = 1/\ell'(x_j)$, mọi trọng số bằng $2^{n - 1}/n$ nhân với $(-1)^{j} \delta_j$.
 :::
 
-Thừa số chung bị giản ước trong công thức trọng tâm thứ hai @eq:itp-bary, nên các trọng số $(-1)^{j} \delta_j$ không tốn công tính và không bao giờ bị tràn số. Cận $2^{1 - n}$ là độ cao của các vòm trong @fig:itp-node-polynomial. Chương trình tạo các điểm từ 1 xuống $-1$; `ChebyshevWeights` trả về $(-1)^{j} \delta_j$.
+Thừa số chung bị giản ước trong công thức trọng tâm thứ hai @eq:itp-bary, nên các trọng số $(-1)^{j} \delta_j$ không tốn công tính và không bao giờ bị tràn số. Cận $2^{1 - n}$ là độ cao của vòm Chebyshev cao nhất trong @fig:itp-node-polynomial. Chương trình tạo các điểm từ 1 xuống $-1$; `ChebyshevWeights` trả về $(-1)^{j} \delta_j$.
 
 ```go file=examples/C1/interp/interp.go region=chebyshev-points
 x := make([]float64, n+1)

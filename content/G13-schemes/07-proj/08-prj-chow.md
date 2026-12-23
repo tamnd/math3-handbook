@@ -6,13 +6,13 @@ title: Proper and not projective
 
 An affine scheme of finite type over a field is not projective in general, but it is an open part of a projective scheme.
 
-::: definition def:prj-quasi-projective (Quasi-projective morphism)
+::: definition def:prj-quasi-projective (Quasi-projective morphism) {lean="none: the definition uses projective morphisms, which this library has not stated yet"}
 A morphism $X \to S$ is a **quasi-projective morphism** if for some $n \ge 0$ it is the composite of a quasi-compact immersion $X \to \mathbb{P}^n_S$ and the projection.
 :::
 
 If $S$ is locally Noetherian, then so is $\mathbb{P}^n_S$, and every immersion into it is quasi-compact. In general the condition is needed: with it a quasi-projective morphism is separated and of finite type. A scheme $\operatorname{Spec} A[t_1, \dots, t_n]/J$ is quasi-projective over $A$, by $\mathbb{A}^n_A = D_+(x_0) \subseteq \mathbb{P}^n_A$.
 
-::: proposition prop:prj-quasi-proper (Quasi-projective and proper)
+::: proposition prop:prj-quasi-proper (Quasi-projective and proper) {lean="none: the statement uses quasi-projective morphisms, which this library has not stated yet"}
 A morphism $X \to S$ is projective if and only if it is quasi-projective and proper.
 :::
 

@@ -13,6 +13,9 @@ Let $C \subseteq \mathbb{R}^n$ be a cone and $k$ a real number. A function $f \c
 $$ f(t\mathbf{x}) = t^k f(\mathbf{x}) \quad \text{for all } \mathbf{x} \in C \text{ and } t > 0 . $$
 :::
 
+::: lean def:homogeneous-function
+:::
+
 On each ray $\{t\mathbf{x} : t > 0\}$ a homogeneous function of degree $k$ is a multiple of $t^k$. So its values on the unit sphere fix it everywhere: $f(\mathbf{x}) = \lVert \mathbf{x} \rVert^k f(\mathbf{x} / \lVert \mathbf{x} \rVert)$ for $\mathbf{x} \ne \mathbf{0}$.
 
 ::: example ex:chain-homogeneous-examples (Homogeneous functions)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.55pt" height="137.76pt" viewBox="0 0 369.55 137.76">
 <!-- figure g12-lcor-graph from figs/G12/g12-lcor-graph.py, function graph; fig:lcor-graph -->
-<metadata id="m3-figure">{"name": "g12-lcor-graph", "source": "figs/G12/g12-lcor-graph.py", "function": "graph", "labels": ["fig:lcor-graph"], "sha256": "202f36f1f5249789cdaa23550c573a119053e2a1d36ea738d0df8a3e0400aae3"}</metadata>
+<metadata id="m3-figure">{"name": "g12-lcor-graph", "source": "figs/G12/g12-lcor-graph.py", "function": "graph", "labels": ["fig:lcor-graph"], "sha256": "202f36f1f5249789cdaa23550c573a119053e2a1d36ea738d0df8a3e0400aae3", "alt": "On the left a strip of length 2 with three parallel segments of slope 3/2. One point of them is marked over the point 1/2. On the right a square with four pieces of the closed curve of slope 3/2. Two points are marked over 1/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

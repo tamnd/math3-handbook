@@ -8,8 +8,14 @@ When the value group is $\mathbb{Z}$, an element of the valuation ring is a unit
 A **discrete valuation ring**, or **DVR**, is the valuation ring $V = \{\alpha \in K : v(\alpha) \ge 0\}$ of a discrete valuation $v$ on a field $K$.
 :::
 
+::: lean def:dede-dvr
+:::
+
 ::: definition def:dede-uniformizer (Uniformizer)
 Let $V$ be a DVR with discrete valuation $v$. A **uniformizer** of $V$, also called a **uniformizing parameter**, is an element $\pi \in V$ with $v(\pi) = 1$.
+:::
+
+::: lean def:dede-uniformizer
 :::
 
 By part 3 of @prop:dede-value-group, the ring $V$ determines $v$, since the only automorphism of the ordered group $\mathbb{Z}$ is the identity. A field is not a DVR. The value group is $\mathbb{Z}$ and not $0$, so $v$ takes the value $-1$. So $V \ne K$, while $K$ is the field of fractions of $V$.
@@ -40,6 +46,9 @@ Now let $n$ be the largest integer with $a \in \mathfrak{m}^n$, and write $a = u
 As for a DVR, a nonzero ideal is $(\pi^n)$, where $n$ is the smallest exponent of its nonzero elements. These ideals are different, since $\pi^n \in (\pi^m)$ only for $n \ge m$.
 :::
 
+::: lean lem:dede-powers
+:::
+
 ::: figure fig:dede-dvr {fig=a7-dede-dvr width=0.8}
 The ideals of $k[[x]]$. They form one chain, $(1) \supset (x) \supset (x^2) \supset (x^3) \supset \cdots \supset 0$, and each quotient of consecutive powers has dimension $1$ over $k$. The ring has two primes, the maximal ideal $(x)$ and $0$, shown with a ring around the point.
 :::
@@ -67,6 +76,9 @@ So $\beta\mathfrak{m}$ is an ideal of $A$. Suppose that $\beta\mathfrak{m} \subs
 *3 implies 4.* This is @lem:dede-powers.
 
 *4 implies 1.* If $\mathfrak{m} = \mathfrak{m}^2$, then $\mathfrak{m} = 0$ by Nakayama's lemma (A6, @thm:jrad-nakayama), which is false. Take $\pi \in \mathfrak{m}$ with $\pi \notin \mathfrak{m}^2$. By 4, $(\pi) = \mathfrak{m}^n$ for some $n$. As $\pi$ is not a unit, $n \ge 1$, and $n \ge 2$ is excluded by the choice of $\pi$. So $\mathfrak{m} = (\pi)$, and @lem:dede-powers applies. For nonzero $a = u\pi^n$ in $A$ put $v(a) = n$. Then $v(ab) = v(a) + v(b)$, and $a, b \in (\pi^n)$ gives $a + b \in (\pi^n)$. So $v(a/b) = v(a) - v(b)$ is well defined and is a valuation on $K$, with $v(\pi) = 1$. An element $u\pi^n$ of $K$ with $u \in A^\times$ and $n \in \mathbb{Z}$ lies in $A$ exactly when $n \ge 0$. Indeed, if $n < 0$ and $u\pi^n \in A$, then $\pi^{-1} = u^{-1}\pi^{-n-1} \cdot u\pi^n \in A$, which is false, as $\pi$ is not a unit. So $A$ is the ring of $v$.
+:::
+
+::: lean thm:dede-dvr
 :::
 
 The steps from 3 to 1 use only that $\mathfrak{m}$ is principal and not zero. Therefore a Noetherian valuation ring $V$ that is not a field is a DVR: its maximal ideal is finitely generated, so it is principal by @prop:dede-valuation-local.
