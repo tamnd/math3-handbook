@@ -19,7 +19,7 @@ followed by $150$, $297$ and $462$ for $\operatorname{succ} \circ \operatorname{
 
 Let $f_0, f_1, f_2, \dots$ be the terms of arity $1$ in the order of their codes, and write $f_e$ also for the function of the term. Every unary primitive recursive function is $f_e$ for some $e$, in fact for infinitely many $e$. It has a term $t$ of arity $1$ by @def:prec-primitive-recursive, and $\operatorname{proj}^1_1 \circ t$, $\operatorname{proj}^1_1 \circ (\operatorname{proj}^1_1 \circ t)$, $\dots$ are other terms for the same function.
 
-::: theorem thm:prec-diagonal (Diagonal function)
+::: theorem thm:prec-diagonal (Diagonal function) {lean="none: the statement uses a numbering of the primitive recursive definitions, which Mathlib does not have"}
 The function $d(e) = f_e(e) + 1$ is total and computable, and it is not primitive recursive.
 :::
 

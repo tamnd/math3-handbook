@@ -6,7 +6,7 @@ One direction of the main theorem is easy: a polynomial equation can be searched
 
 ## Diophantine sets are c.e.
 
-::: theorem thm:mrdp-ce (Diophantine sets are c.e.)
+::: theorem thm:mrdp-ce (Diophantine sets are c.e.) {lean="none: Mathlib has no proof that Diophantine sets are computably enumerable"}
 Every Diophantine set $S \subseteq \mathbb{N}^n$ is c.e.
 :::
 
@@ -37,13 +37,13 @@ Each $a \in S$ is listed once $H$ reaches $\max(a, x_1, \dots, x_k)$ for one sol
 
 ## The MRDP theorem
 
-::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam)
+::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam) {lean="none: the proof needs the arithmetization of runs and the bounded quantifier theorem, which this library has not stated yet"}
 A set $S \subseteq \mathbb{N}^n$ is Diophantine if and only if it is c.e.
 :::
 
 This is the **MRDP theorem**. One direction is @thm:mrdp-ce, and @sec:mrdp-theorem proves the other. It strengthens @thm:ginc-ce-sigma-one: a c.e. set is defined by a polynomial equation, with no bounded quantifiers at all. We draw four consequences now.
 
-::: theorem thm:mrdp-tenth (Hilbert's tenth problem is unsolvable)
+::: theorem thm:mrdp-tenth (Hilbert's tenth problem is unsolvable) {lean="none: the proof needs the theorem of Matiyasevich, Robinson, Davis and Putnam, which this library has not stated yet"}
 No algorithm decides, for a polynomial $p(x_1, \dots, x_k)$ with integer coefficients, whether $p = 0$ has a solution in $\mathbb{N}^k$. No algorithm decides whether it has a solution in $\mathbb{Z}^k$.
 :::
 
@@ -55,7 +55,7 @@ The proof gives more: a single polynomial $p(e, x)$ for which no algorithm decid
 
 A polynomial $U(e, a, x_1, \dots, x_\nu)$ is a **universal Diophantine equation** if the sets $\{ a : U(e, a, x) = 0 \text{ for some } x \}$, for $e = 0, 1, 2, \dots$, are exactly the Diophantine subsets of $\mathbb{N}$. One exists. The relation $\{ (e, a) : P_e \text{ halts on } a \}$ is c.e. by @thm:halt-universal, so by @thm:mrdp-mrdp it is defined by some $U(e, a, x) = 0$, and its section at $e$ is $W_e$. So each $W_e$ is Diophantine. Each Diophantine set is c.e. by @thm:mrdp-ce, so it is $W_e$ for some $e$. Matiyasevich showed in 1975 that $\nu = 9$ unknowns suffice, at the price of a huge degree [@matiyasevich1993]. Jones wrote such equations out, among them one with $9$ unknowns and one of degree $4$ with $58$ unknowns [@jones1982].
 
-::: proposition prop:mrdp-primes (A polynomial for the primes)
+::: proposition prop:mrdp-primes (A polynomial for the primes) {lean="none: the proof needs the Diophantine form of factorials, which this library has not stated yet"}
 There is a polynomial $q(x_1, \dots, x_k)$ with integer coefficients whose positive values on $\mathbb{N}^k$ are exactly the prime numbers.
 :::
 

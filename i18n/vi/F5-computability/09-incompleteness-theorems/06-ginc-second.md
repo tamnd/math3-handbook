@@ -1,7 +1,7 @@
 ---
 title: Định lý thứ hai và định lý Löb
 source: content/F5-computability/09-incompleteness-theorems/06-ginc-second.md
-source_hash: "d282e6b4"
+source_hash: "ad53030d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $T$ là một lý thuyết như vậy. Quan hệ “$x$ mã hóa một phép suy dẫn của câu $y$ từ $T$” là quyết định được, và cho $\mathrm{Prf}_T(x, y)$ là công thức mà chứng minh của @thm:ginc-representability dựng cho nó. Viết $\Box \varphi$ thay cho $\mathrm{Prov}_T(\overline{\ulcorner \varphi \urcorner})$ (@def:inc-provability-predicate). Vậy $\mathrm{Con}_T$ là $\neg \Box \bot$.
 
-::: proposition prop:ginc-derivability (Các điều kiện suy dẫn được)
+::: proposition prop:ginc-derivability (Các điều kiện suy dẫn được) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Với mọi câu $\varphi$ và $\psi$:
 
 - D1: nếu $T \vdash \varphi$ thì $T \vdash \Box \varphi$;
@@ -36,7 +36,7 @@ Các điều kiện suy dẫn được. D1 biến một định lý của $T$ th
 
 Henkin đặt câu hỏi về một câu $H$ với $T \vdash H \leftrightarrow \Box H$, câu nói rằng “Tôi chứng minh được”. Bổ đề đường chéo cho những câu như vậy. Câu trả lời của Löb là $T$ chứng minh được chúng, và **định lý Löb** còn nói nhiều hơn [@lob1955].
 
-::: theorem thm:ginc-lob (Định lý Löb)
+::: theorem thm:ginc-lob (Định lý Löb) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Cho $T$ là một lý thuyết trong $\mathcal{L}_A$ chứa $\mathsf{PA}$ và có tập tiên đề quyết định được, và cho $\varphi$ là một câu. Nếu $T \vdash \Box \varphi \to \varphi$ thì $T \vdash \varphi$.
 :::
 

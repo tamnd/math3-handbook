@@ -1,7 +1,7 @@
 ---
 title: "Đệ quy theo toàn bộ giá trị trước"
 source: content/F5-computability/03-primitive-recursion/05-prec-course-of-values.md
-source_hash: "d12065a1"
+source_hash: "78263ce2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Với $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$, *lịch sử* của $h$ tạ
 $$ \overline{h}(x, y) = \operatorname{code}\bigl(h(x, y - 1), h(x, y - 2), \dots, h(x, 0)\bigr), $$
 với $\overline{h}(x, 0) = \operatorname{code}() = 0$. Khi đó $\operatorname{entry}(\overline{h}(x, y), i) = h(x, y - i)$ với $1 \le i \le y$. Một định nghĩa trong đó $h(x, y)$ được cho từ $x$, $y$ và $\overline{h}(x, y)$ là một định nghĩa bằng **đệ quy theo toàn bộ giá trị trước**. Theo quy nạp mạnh theo $y$, nó định nghĩa nhiều nhất một hàm, và chứng minh dưới đây chứng tỏ rằng nó định nghĩa một hàm.
 
-::: proposition prop:prec-course-of-values (Đệ quy theo toàn bộ giá trị trước)
+::: proposition prop:prec-course-of-values (Đệ quy theo toàn bộ giá trị trước) {lean="none: chứng minh cần phép mã hóa dãy, mà thư viện này chưa phát biểu"}
 Cho $g \colon \mathbb{N}^{k + 2} \to \mathbb{N}$ là đệ quy nguyên thủy, và cho $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ thỏa
 $$ h(x, y) = g\bigl(x, y, \overline{h}(x, y)\bigr) $$ {#eq:prec-course-of-values}
 với mọi $x$ và $y$. Khi đó $h$ là đệ quy nguyên thủy. Điều tương tự đúng khi không có $x$, với $g \colon \mathbb{N}^2 \to \mathbb{N}$ và $h \colon \mathbb{N} \to \mathbb{N}$.
