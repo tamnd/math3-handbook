@@ -12788,7 +12788,7 @@
 - id: cyclic-subspace-unitary
   term:
     en: cyclic subspace of a unitary operator
-    vi: không gian con xyclic của toán tử unita
+    vi: không gian con cyclic của toán tử unita
   forms:
     en: []
     vi: []
@@ -12798,7 +12798,7 @@
 - id: maximal-spectral-type
   term:
     en: maximal spectral type
-    vi: kiểu phổ cực đại
+    vi: kiểu phổ tối đại
   forms:
     en: []
     vi: []
