@@ -7797,7 +7797,7 @@ symbols:
       - scope: N11/11-quasilinear-equations
         meaning: the continuous functions that are linear on each triangle of a mesh and have the given boundary values, as V_g
       - scope: G12/04-lie-correspondence
-        meaning: 'the polynomials of degree m in two variables, a representation of SU(2) of dimension m + 1, as V_m'
+        meaning: 'the homogeneous polynomials of degree m in two variables, a representation of SU(2) of dimension m + 1, as V_m'
   - latex: '\tilde{H}_{.}'
     meaning: the (k + 1) by k upper Hessenberg matrix of the Arnoldi relation A V_k = V_{k+1} tilde H_k
     concept: arnoldi-iteration
