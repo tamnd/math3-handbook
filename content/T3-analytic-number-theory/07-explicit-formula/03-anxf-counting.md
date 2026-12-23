@@ -87,7 +87,7 @@ The constant does not depend on $q$ and $\chi$.
 :::
 
 ::: proof
-Both sides are continuous from the right, so we may assume that no zero has a height $\pm T$. Take the entire function $\xi(s, \chi)$ of @eq:anch-xi and the rectangle $-1 \le \sigma \le 2$, $|t| \le T$. By @prop:anch-zeros and @thm:anpr-line all nontrivial zeros have $0 < \sigma < 1$, so the change of the argument around the rectangle is $2\pi N(T, \chi)$. By @eq:anch-xi-reflection $\xi(s, \chi)$ is a constant times $\overline{\xi(1 - \bar s, \chi)}$. As before, the half of the path to the left of $\sigma = \frac12$ gives the same change as the right half. So $\pi N(T, \chi)$ is the change along the path from $\frac12 - iT$ to $2 - iT$ to $2 + iT$ to $\frac12 + iT$.
+Both sides are continuous from the right, so we may assume that no zero has a height $\pm T$. Take the entire function $\xi(s, \chi)$ of @eq:anch-xi and the rectangle $-1 \le \sigma \le 2$, $|t| \le T$. By @prop:anch-zeros its zeros are the nontrivial zeros, and they have $0 \le \sigma \le 1$. So the change of the argument around the rectangle is $2\pi N(T, \chi)$. By @eq:anch-xi-reflection $\xi(s, \chi)$ is a constant times $\overline{\xi(1 - \bar s, \chi)}$. As before, the half of the path to the left of $\sigma = \frac12$ gives the same change as the right half. So $\pi N(T, \chi)$ is the change along the path from $\frac12 - iT$ to $2 - iT$ to $2 + iT$ to $\frac12 + iT$.
 
 The factor $(\frac q\pi)^{(s + a)/2}$ gives $T \log \frac q\pi$. The gamma factor gives $2 \operatorname{Im} \log\Gamma(\frac14 + \frac a2 + \frac{iT}{2}) = T \log \frac T2 - T + O(1)$ by Stirling's formula. The sum of these two is $T \log \frac{qT}{2\pi e} + O(1)$.
 

@@ -56,7 +56,7 @@ For the number of primes there is a second effect. The sum $\psi(x)$ also counts
 
 ## Progressions
 
-Under the generalized Riemann hypothesis the primes are also well distributed in progressions, for all $q$ at once.
+Under the [[generalized-riemann-hypothesis|generalized Riemann hypothesis]] the primes are also well distributed in progressions, for all $q$ at once.
 
 ::: corollary cor:anxf-grh-progressions (Primes in progressions under the generalized hypothesis)
 Suppose that the generalized Riemann hypothesis holds (@def:anzr-grh). Then with an absolute constant, for $x \ge 2$, $1 \le q \le x$ and $\gcd(a, q) = 1$,

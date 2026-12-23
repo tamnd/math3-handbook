@@ -841,6 +841,8 @@ symbols:
         meaning: 'the covariance matrix of the last L input samples'
       - scope: G7/11-cubic-surfaces
         meaning: 'the part of a cubic form with degree 1 in x, y and degree 2 in z, w, for two skew lines'
+      - scope: T3/06-zero-free-regions
+        meaning: 'the radius of the disc in the local formula'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1461,6 +1463,8 @@ symbols:
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
       - scope: T3/04-characters-l-functions
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
+      - scope: T3/06-zero-free-regions
+        meaning: 'the natural logarithm; for a complex z outside the negative axis its principal value'
   - latex: '\mathrm{dB}'
     meaning: decibel, the unit of a sound level, 10 log of a ratio of intensities
     concept: decibel
@@ -1743,6 +1747,8 @@ symbols:
         meaning: the conductance of a vertex set S, w(S, complement of S) / min(vol S, vol of the complement), and of a graph, the least conductance of a set
       - scope: D5/13-list-decoding
         meaning: 'the vector in R^{qn} of a word of length n over q letters, as phi(x)'
+      - scope: T3/06-zero-free-regions
+        meaning: 'the logarithm of a bound for the size of zeta'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -2090,8 +2096,6 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
-      - scope: T3/07-explicit-formula
-        meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
       - scope: G13/02-spectrum-of-a-ring
         meaning: the set of the elements of a ring A that have no zero on a basic open set U of Spec A, as S(U)
       - scope: F5/02-turing-machines
@@ -2116,6 +2120,8 @@ symbols:
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
       - scope: A10/05-ext-tor
         meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
+      - scope: T3/07-explicit-formula
+        meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -4419,6 +4425,8 @@ symbols:
         meaning: the theta function, the sum of e^{-pi n^2 t} over the integers n
       - scope: T3/04-characters-l-functions
         meaning: the theta function of an even or an odd character, as \theta(t, \chi)
+      - scope: T3/06-zero-free-regions
+        meaning: 'the width of a strip with a bound for zeta'
   - latex: '\psi(.)'
     meaning: Chebyshev's function, the sum of Lambda(n) over n at most x
     concept: chebyshev-function
@@ -5395,6 +5403,8 @@ symbols:
         meaning: 'the Casimir element of sl_2, ef + fe + h^2/2'
       - scope: N11/11-quasilinear-equations
         meaning: the number of a film between two rings, its vertical pull divided by 2 pi
+      - scope: T3/06-zero-free-regions
+        meaning: 'the constant of the zero-free region'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -6574,6 +6584,8 @@ symbols:
         meaning: 'a connecting morphism of a long exact sequence'
       - scope: N11/09-de-giorgi-nash-moser
         meaning: the number 1 - n/q, where q is the exponent of the data
+      - scope: T3/06-zero-free-regions
+        meaning: '\sigma - 1, the distance from the line \sigma = 1'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -6676,6 +6688,8 @@ symbols:
         meaning: 'a line bundle on a variety'
       - scope: T3/04-characters-l-functions
         meaning: the logarithm of q(|t| + 2)
+      - scope: T3/06-zero-free-regions
+        meaning: 'the logarithm of q(|t| + 2)'
   - latex: 'm_n(.)'
     meaning: Lebesgue measure on the space of n-tuples of reals
     concept: lebesgue-measure
@@ -7671,6 +7685,8 @@ symbols:
         meaning: a bound for a mean oscillation or the constant of a reverse Hölder inequality
       - scope: N11/10-krylov-safonov
         meaning: the largest value of the barrier, the height in the measure estimate
+      - scope: T3/06-zero-free-regions
+        meaning: 'the bound for log|f(s)/f(s_0)| in the local formula'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -8653,6 +8669,9 @@ symbols:
     meaning: the weight of the mean of the gradients in Adam
     concept: adam-method
     volume: C4
+    local:
+      - scope: T3/06-zero-free-regions
+        meaning: 'the exceptional zero'
   - latex: '\beta_2'
     meaning: the weight of the mean of the squares of the gradients in Adam
     concept: adam-method
@@ -9462,6 +9481,8 @@ symbols:
         meaning: the density of a membrane, a function between two positive bounds
       - scope: T3/04-characters-l-functions
         meaning: a zero of L(s, \chi) in the critical strip
+      - scope: T3/06-zero-free-regions
+        meaning: 'a zero of zeta(s) or of L(s, \chi), written \rho = \beta + i\gamma'
       - scope: T3/07-explicit-formula
         meaning: 'a nontrivial zero, written \rho = \beta_\rho + i\gamma_\rho'
   - latex: 'k_i'

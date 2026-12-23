@@ -9,7 +9,7 @@ $$ |\psi(x, \chi) - \psi(x, \chi^*)| \le \sum_{p \mid q} \log x = O(\log q \log 
 - *The point $0$.* An even primitive character has $L(0, \chi) = 0$. So the function $\frac{L'}{L}(s, \chi) \frac{x^s}{s}$ has a double pole at $0$.
 - *A zero near $0$.* If $\beta_1$ is an exceptional zero (@def:anzr-exceptional), then $1 - \beta_1$ is also a zero, close to $0$. The term $\frac{x^\rho}{\rho}$ is then large, and something must cancel it.
 
-In this section the nontrivial zeros of $L(s, \chi)$ are those of the primitive character $\chi^*$. They have $0 < \beta_\rho < 1$.
+In this section the nontrivial zeros of $L(s, \chi)$ are those of the primitive character $\chi^*$. They have $0 < \beta_\rho < 1$ by @thm:anzr-characters, @thm:anpr-nonvanishing and the symmetry.
 
 ::: theorem thm:anxf-explicit-l (Explicit formula for a character)
 Let $q \ge 1$, let $\chi$ be a character modulo $q$, and let $2 \le T \le x$. The sums run over the nontrivial zeros of $L(s, \chi)$ with their orders. All constants are absolute.

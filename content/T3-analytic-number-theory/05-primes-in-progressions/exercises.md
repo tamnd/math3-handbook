@@ -112,4 +112,4 @@ Mathlib has Dirichlet's theorem as `Nat.infinite_setOfPred_prime_and_eq_mod`. Pr
 
 - Explain to a friend why the complex characters are the easy case.
 - A newspaper writes: "The primes prefer the last digits 3 and 7." What is true in this sentence, and what is false?
-- Project: choose a modulus $q$ with several squares, for example 24. Run the race of all classes, and compare the scaled differences with @prop:anpr-squares.
+- Project: choose a modulus $q$ for which 1 has many square roots, for example 24. Run the race of all classes, and compare the scaled differences with @prop:anpr-squares.

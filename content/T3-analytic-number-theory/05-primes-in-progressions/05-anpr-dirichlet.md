@@ -45,9 +45,9 @@ The powers $p^k$ with $k \ge 2$ contribute at most $\sum_p \frac{\log p}{p(p - 1
 ::: example ex:anpr-four (The proof for q = 4 in one page)
 Let $\chi = \chi_{-4}$, so $\chi(n) = 1, -1$ for $n \equiv 1, 3 \pmod 4$ and $\chi(n) = 0$ for even $n$.
 
-The series $\sum \frac{\chi(m)}{m} = 1 - \frac13 + \frac15 - \cdots$ alternates, and its terms decrease. So its sum $L$ is at least $1 - \frac13 = \frac23$. The part with $m > y$ is at most the first term that is left out, so it is at most $\frac1y$.
+The series $\sum \frac{\chi(m)}{m} = 1 - \frac13 + \frac15 - \cdots$ alternates, and its terms decrease in size. So its sum $L$ is at least $1 - \frac13 = \frac23$. The part with $m > y$ is in size at most the first omitted term, so at most $\frac1y$.
 
-The series $\sum \frac{\chi(n) \log n}{n} = -\frac{\log 3}{3} + \frac{\log 5}{5} - \cdots$ alternates too. Its terms decrease, because $\frac{\log t}{t}$ decreases for $t \ge e$. So all partial sums lie between $-\frac{\log 3}{3}$ and 0.
+The series $\sum \frac{\chi(n) \log n}{n} = -\frac{\log 3}{3} + \frac{\log 5}{5} - \cdots$ alternates too. Its terms decrease in size, because $\frac{\log t}{t}$ decreases for $t \ge e$. So all partial sums lie between $-\frac{\log 3}{3}$ and 0.
 
 Write $\log n = \sum_{d \mid n} \Lambda(d)$ and $T(x) = \sum_{d \le x} \frac{\chi(d) \Lambda(d)}{d}$. As in Step 2,
 $$ -\frac{\log 3}{3} \le \sum_{n \le x} \frac{\chi(n) \log n}{n} = L \, T(x) + R , \qquad |R| \le \sum_{d \le x} \frac{\Lambda(d)}{d} \cdot \frac dx = \frac{\psi(x)}{x} \le 4 . $$
