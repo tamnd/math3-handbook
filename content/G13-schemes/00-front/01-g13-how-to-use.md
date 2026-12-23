@@ -43,7 +43,7 @@ You do not need manifolds, derived functors, sheaf cohomology or algebraic numbe
 
 - From G7: its path to this book. This is Chapters 1 to 8, Sections 9.1 to 9.4 and Chapter 12. Read also Sections 10.1 and 10.2 on the Grassmannian, for Chapter 12.
 - From F6: Chapters 1 to 6 for functors, equivalences and dualities, the Yoneda lemma, limits and adjoint functors. Read also Chapter 9 for exact sequences in abelian categories, and Chapter 12 for sheaves, stalks and sheafification.
-- From A7: Chapters 1 to 9, Sections 10.1 to 10.6 and Chapter 11, which add only fractional ideals and the ideal class group to what G7 needs. Read also Chapter 12 on flatness, for Chapters 8, 9 and 11, and Chapter 13 on Gröbner bases, for Sections 5.9, 7.5, 7.9, 11.6 and 11.10.
+- From A7: Chapters 1 to 9, Sections 10.1 to 10.6 and Chapter 11, which add only fractional ideals and the ideal class group to what G7 needs. Read also Chapter 12 on flatness, for Chapters 8, 9 and 11, and Chapter 13 on Gröbner bases, for Sections 5.9, 7.9 and 11.10.
 - From A6: Chapter 2 for exact sequences, Chapter 3 for projective modules, Chapter 5 for tensor products of modules and of algebras, and Section 12.3 for Nakayama's lemma.
 
 The closure of this book also holds A1 to A5, F1, F3, G1, N1 and N3, and the school volumes except S22. Take the test @sec:g13-are-you-ready first. It takes about 45 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start. @sec:g13-recall lists what the first four chapters recall from the earlier volumes.
