@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.5pt" height="176.43pt" viewBox="0 0 374.5 176.43">
-<!-- figure d7-capm-rates from figs/D7/d7-capm-rates.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-rates", "source": "figs/D7/d7-capm-rates.py", "function": "draw", "labels": [], "sha256": "4dcb0b62920fc29b795d4d75aefbd94802772752f4fb0ea7dda7c8ec825639d2", "alt": "Two panels over the years. On the left, from 2000 to 2027, the upper bound is 3 until 2017 and then 2.7552, and the lower bound stays near 2.22. On the right the scale is much finer, and the lower bound has steps at 2004, 2023 and 2024. A hollow point at 2025 is a little higher."}</metadata>
+<!-- figure d7-capm-rates from figs/D7/d7-capm-rates.py, function draw; fig:capm-rates -->
+<metadata id="m3-figure">{"name": "d7-capm-rates", "source": "figs/D7/d7-capm-rates.py", "function": "draw", "labels": ["fig:capm-rates"], "sha256": "4dcb0b62920fc29b795d4d75aefbd94802772752f4fb0ea7dda7c8ec825639d2", "alt": "Two panels over the years. On the left, from 2000 to 2027, the upper bound is 3 until 2017 and then 2.7552, and the lower bound stays near 2.22. On the right the scale is much finer, and the lower bound has steps at 2004, 2023 and 2024. A hollow point at 2025 is a little higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

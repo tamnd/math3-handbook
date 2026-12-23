@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.44pt" height="103.14pt" viewBox="0 0 375.44 103.14">
-<!-- figure d7-capm-monomials from figs/D7/d7-capm-monomials.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-monomials", "source": "figs/D7/d7-capm-monomials.py", "function": "draw", "labels": [], "sha256": "afd3bfc40b669eb1d5166e5e8d72143cadb675d57473b30a090532f26db65005", "alt": "A table with three rows x, y, z and six columns. The rows are 2 0 1 1 0 1 with the sum 5, 0 0 1 0 2 0 with the sum 3, and 0 2 0 1 0 1 with the sum 4. The row of y is shaded."}</metadata>
+<!-- figure d7-capm-monomials from figs/D7/d7-capm-monomials.py, function draw; fig:capm-monomials -->
+<metadata id="m3-figure">{"name": "d7-capm-monomials", "source": "figs/D7/d7-capm-monomials.py", "function": "draw", "labels": ["fig:capm-monomials"], "sha256": "afd3bfc40b669eb1d5166e5e8d72143cadb675d57473b30a090532f26db65005", "alt": "A table with three rows x, y, z and six columns. The rows are 2 0 1 1 0 1 with the sum 5, 0 0 1 0 2 0 with the sum 3, and 0 2 0 1 0 1 with the sum 4. The row of y is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

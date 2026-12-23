@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.43pt" height="169.38pt" viewBox="0 0 366.43 169.38">
-<!-- figure d7-capm-cube from figs/D7/d7-capm-cube.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-cube", "source": "figs/D7/d7-capm-cube.py", "function": "draw", "labels": [], "sha256": "7c7df1fc5e691da695acf14e184b95b69bae280cb68e8a75fba3debb27e4d7e3", "alt": "Two drawings of a cube. In the left one three faces that meet at the top far corner are shaded. In the right one a triangle through three corners, a second triangle through three other corners and a small triangle at the last corner are shaded. In both the corner at the origin is hollow and lies on no shaded piece."}</metadata>
+<!-- figure d7-capm-cube from figs/D7/d7-capm-cube.py, function draw; fig:capm-cube -->
+<metadata id="m3-figure">{"name": "d7-capm-cube", "source": "figs/D7/d7-capm-cube.py", "function": "draw", "labels": ["fig:capm-cube"], "sha256": "7c7df1fc5e691da695acf14e184b95b69bae280cb68e8a75fba3debb27e4d7e3", "alt": "Two drawings of a cube. In the left one three faces that meet at the top far corner are shaded. In the right one a triangle through three corners, a second triangle through three other corners and a small triangle at the last corner are shaded. In both the corner at the origin is hollow and lies on no shaded piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

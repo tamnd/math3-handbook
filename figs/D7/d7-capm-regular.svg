@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.18pt" height="179.13pt" viewBox="0 0 182.18 179.13">
-<!-- figure d7-capm-regular from figs/D7/d7-capm-regular.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-regular", "source": "figs/D7/d7-capm-regular.py", "function": "draw", "labels": [], "sha256": "5a28175e8e5e2b38819ff1adf6e1983c482ed4c21683bc8add76d3ed73a2bedf", "alt": "Seven points on a circle, named 0 to 6. Each is joined to the next two on both sides, and there is one more edge from 0 to 3. Some edges are thick. They join six of the points, and each of the six points lies on exactly three thick edges."}</metadata>
+<!-- figure d7-capm-regular from figs/D7/d7-capm-regular.py, function draw; fig:capm-regular -->
+<metadata id="m3-figure">{"name": "d7-capm-regular", "source": "figs/D7/d7-capm-regular.py", "function": "draw", "labels": ["fig:capm-regular"], "sha256": "5a28175e8e5e2b38819ff1adf6e1983c482ed4c21683bc8add76d3ed73a2bedf", "alt": "Seven points on a circle, named 0 to 6. Each is joined to the next two on both sides, and there is one more edge from 0 to 3. Some edges are thick. They join six of the points, and each of the six points lies on exactly three thick edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

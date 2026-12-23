@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.16pt" height="156.01pt" viewBox="0 0 376.16 156.01">
-<!-- figure d7-capm-distribution from figs/D7/d7-capm-distribution.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-distribution", "source": "figs/D7/d7-capm-distribution.py", "function": "draw", "labels": [], "sha256": "2df9c910accf0c808ef26a39ccea2eba93405df173fd9f527c282bc52cdf616a", "alt": "Twenty-five bars for the degrees 0 to 24 in the shape of a bell with the top at 12. The bars from 0 to 8 are filled and are a small part of the whole."}</metadata>
+<!-- figure d7-capm-distribution from figs/D7/d7-capm-distribution.py, function draw; fig:capm-distribution -->
+<metadata id="m3-figure">{"name": "d7-capm-distribution", "source": "figs/D7/d7-capm-distribution.py", "function": "draw", "labels": ["fig:capm-distribution"], "sha256": "2df9c910accf0c808ef26a39ccea2eba93405df173fd9f527c282bc52cdf616a", "alt": "Twenty-five bars for the degrees 0 to 24 in the shape of a bell with the top at 12. The bars from 0 to 8 are filled and are a small part of the whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

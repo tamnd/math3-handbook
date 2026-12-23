@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.51pt" height="175.84pt" viewBox="0 0 274.51 175.84">
-<!-- figure d7-capm-nullstellensatz from figs/D7/d7-capm-nullstellensatz.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-nullstellensatz", "source": "figs/D7/d7-capm-nullstellensatz.py", "function": "draw", "labels": [], "sha256": "6ec06e897d6b8de203ba0d6d9105eacac7e5c88db681be526da2828496c936d7", "alt": "Nine points of a 3 by 3 grid with the middle point at the origin, and two circles around the origin. The small circle passes through the four points beside the origin and the large circle through the four corners. The origin lies on no circle."}</metadata>
+<!-- figure d7-capm-nullstellensatz from figs/D7/d7-capm-nullstellensatz.py, function draw; fig:capm-nullstellensatz -->
+<metadata id="m3-figure">{"name": "d7-capm-nullstellensatz", "source": "figs/D7/d7-capm-nullstellensatz.py", "function": "draw", "labels": ["fig:capm-nullstellensatz"], "sha256": "6ec06e897d6b8de203ba0d6d9105eacac7e5c88db681be526da2828496c936d7", "alt": "Nine points of a 3 by 3 grid with the middle point at the origin, and two circles around the origin. The small circle passes through the four points beside the origin and the large circle through the four corners. The origin lies on no circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

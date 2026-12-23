@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.25pt" height="231.56pt" viewBox="0 0 245.25 231.56">
-<!-- figure d7-capm-opening from figs/D7/d7-capm-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-opening", "source": "figs/D7/d7-capm-opening.py", "function": "draw", "labels": [], "sha256": "cb94f1c4be6fefcd62fe0c773d03e78c4c9d7ff5e88ff6610701bafa9ca46c48", "alt": "Nine squares in three rows and three columns, each with nine points. Twenty of the 81 points are filled. The middle square has four filled points at its corners. The four squares beside it have two each, one above and one below the middle point. The four corner squares have two each, on the left and right of the middle point."}</metadata>
+<!-- figure d7-capm-opening from figs/D7/d7-capm-opening.py, function draw; fig:capm-opening -->
+<metadata id="m3-figure">{"name": "d7-capm-opening", "source": "figs/D7/d7-capm-opening.py", "function": "draw", "labels": ["fig:capm-opening"], "sha256": "cb94f1c4be6fefcd62fe0c773d03e78c4c9d7ff5e88ff6610701bafa9ca46c48", "alt": "Nine squares in three rows and three columns, each with nine points. Twenty of the 81 points are filled. The middle square has four filled points at its corners. The four squares beside it have two each, one above and one below the middle point. The four corner squares have two each, on the left and right of the middle point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.19pt" height="133.23pt" viewBox="0 0 369.19 133.23">
-<!-- figure d7-capm-slice-rank from figs/D7/d7-capm-slice-rank.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d7-capm-slice-rank", "source": "figs/D7/d7-capm-slice-rank.py", "function": "draw", "labels": [], "sha256": "2d72e2b80c80a3be5486782dc18653f7b165585edf4bfd2016d4dc71a5270cf5", "alt": "Three cubes of 3 by 3 by 3 cells. In the first the layers from front to back have three shades, in the second the layers from left to right, and in the third the layers from bottom to top."}</metadata>
+<!-- figure d7-capm-slice-rank from figs/D7/d7-capm-slice-rank.py, function draw; fig:capm-slice-rank -->
+<metadata id="m3-figure">{"name": "d7-capm-slice-rank", "source": "figs/D7/d7-capm-slice-rank.py", "function": "draw", "labels": ["fig:capm-slice-rank"], "sha256": "2d72e2b80c80a3be5486782dc18653f7b165585edf4bfd2016d4dc71a5270cf5", "alt": "Three cubes of 3 by 3 by 3 cells. In the first the layers from front to back have three shades, in the second the layers from left to right, and in the third the layers from bottom to top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
