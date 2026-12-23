@@ -20,7 +20,7 @@ In the language of Chapter 1, $N$ is a stochastic process. Its index set is not 
 $$ L_N(f) = \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] , \qquad f \colon S \to [0, \infty] \text{ measurable} , $$ {#eq:ppp-laplace-functional}
 with $e^{-\infty} = 0$.
 
-::: proposition prop:ppp-law (The counts of disjoint sets fix the law)
+::: proposition prop:ppp-law (The counts of disjoint sets fix the law) {lean="none: the proof that the counts on finitely many sets fix the law needs a pi-system argument on the space of measures, a long argument that is not in Lean yet"}
 Let $N$ and $N'$ be point processes on $S$, perhaps on different probability spaces. The following are equivalent:
 
 1. $N$ and $N'$ have the same law;

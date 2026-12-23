@@ -18,7 +18,7 @@ The Go function `PolyaFraction` runs the urn, and `KSUniform` computes the Kolmo
 
 De Finetti's theorem says that each exchangeable sequence is such a mixture. P3 sketched the proof for values in $\{0, 1\}$ (@prop:mconv-de-finetti). Here is the form for Polish spaces. For each $\omega$, let $\Lambda_\omega$ be a law on $S$, and write $\Lambda(B)$ for the random variable $\omega \mapsto \Lambda_\omega(B)$.
 
-::: proposition prop:kext-de-finetti (De Finetti's theorem)
+::: proposition prop:kext-de-finetti (De Finetti's theorem) {lean="none: Mathlib has no exchangeable sequences and no de Finetti theorem"}
 Let $(X_n)_{n \ge 1}$ be an exchangeable sequence with values in a Polish space $S$, and let $\mathcal{E}_X$ be its exchangeable σ-algebra, defined as in @def:indep-exchangeable. Then there is a family $(\Lambda_\omega)$ of laws on $S$, with $\Lambda(B)$ measurable for $\mathcal{E}_X$ for each Borel $B$, such that for each $n$ and all Borel sets $B_1, \ldots, B_n$,
 $$ \mathbb{P}(X_1 \in B_1, \ldots, X_n \in B_n \mid \mathcal{E}_X) = \Lambda(B_1) \cdots \Lambda(B_n) \quad \text{almost surely.} $$ {#eq:kext-de-finetti}
 For almost every $\omega$, $\Lambda_\omega$ is the weak limit of the empirical laws $\frac1n \sum_{k \le n} \delta_{X_k(\omega)}$.

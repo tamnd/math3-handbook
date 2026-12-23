@@ -12,7 +12,7 @@ Một phương pháp hạch chính xác lưu ma trận Gram cỡ $n \times n$, v
 
 Một hạch trên $\mathbb{R}^p$ là bất biến với phép tịnh tiến nếu $k(x, y) = \kappa(x - y)$ với một hàm $\kappa$ nào đó, như hạch Gauss. Các hạch như vậy là trung bình của các hàm cosin.
 
-::: proposition prop:krn-bochner (Bochner) {lean="none: Mathlib has the characteristic functions of measures, but not the theorem of Bochner that every continuous positive definite function is one"}
+::: proposition prop:krn-bochner (Bochner) {lean="none: Mathlib có hàm đặc trưng của các độ đo, nhưng không có định lý Bochner rằng mọi hàm xác định dương liên tục đều là một hàm như vậy"}
 Cho $\kappa \colon \mathbb{R}^p \to \mathbb{R}$ liên tục và chẵn, với $\kappa(0) = 1$. Khi đó $k(x, y) = \kappa(x - y)$ là một hạch xác định dương khi và chỉ khi có một phân phối xác suất $P$ trên $\mathbb{R}^p$ với $\kappa(\delta) = \mathbb{E} \cos \langle w, \delta \rangle$ cho $w \sim P$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hàm Ackermann-Péter"
 source: content/F5-computability/03-primitive-recursion/06-prec-ackermann.md
-source_hash: "b85a6da8"
+source_hash: "c7c2d8d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Theo các phần 2 và 4, $A(m, n) \le A(m', n')$ mỗi khi $m \le m'$ và $n \l
 5. Theo nhận xét sau phát biểu, $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. Theo phần 4, $A(K, n) < A(K + 1, n)$, nên theo phần 2, $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. Theo phần 3, $A(K + 1, n + 1) \le A(K + 2, n)$.
 :::
 
-::: theorem thm:prec-ackermann-dominates (Hàm Ackermann-Péter trội hơn)
+::: theorem thm:prec-ackermann-dominates (Hàm Ackermann-Péter trội hơn) {lean="none: Mathlib chỉ có chặn bởi hàm Ackermann-Péter cho các hàm một biến"}
 Với mọi hàm đệ quy nguyên thủy $f \colon \mathbb{N}^k \to \mathbb{N}$ có một số $m$ sao cho $f(x) < A(m, \max x)$ với mọi $x \in \mathbb{N}^k$.
 :::
 

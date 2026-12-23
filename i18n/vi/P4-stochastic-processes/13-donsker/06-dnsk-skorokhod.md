@@ -1,7 +1,7 @@
 ---
 title: "Bước ngẫu nhiên bên trong một quỹ đạo Brown"
 source: content/P4-stochastic-processes/13-donsker/06-dnsk-skorokhod.md
-source_hash: "adee979f"
+source_hash: "90555da4"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Nếu $\xi$ chỉ có hai giá trị $u < 0 < v$ và có trung bình $0$, thời
 $$ \mathbb{P}(B_\tau = u) = \frac{v}{v - u} , \qquad \mathbb{P}(B_\tau = v) = \frac{-u}{v - u} , \qquad \mathbb{E}[\tau] = -uv . $$ {#eq:dnsk-two-levels}
 Với một phân phối tổng quát, ta lấy hai mức một cách ngẫu nhiên.
 
-::: theorem thm:dnsk-skorokhod-embedding (Phép nhúng Skorokhod)
+::: theorem thm:dnsk-skorokhod-embedding (Phép nhúng Skorokhod) {lean="none: chứng minh dựa vào định lý dừng tùy chọn và tính Markov mạnh cho chuyển động Brown, mà Lean chưa có"}
 Cho $\mu$ là một phân phối trên $\mathbb{R}$ với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$.
 
 1. Có một cặp biến ngẫu nhiên $(U, V)$, với $U < 0 < V$ hoặc $U = V = 0$, sao cho điều sau đúng. Cho $B$ là một chuyển động Brown độc lập với $(U, V)$, và đặt $\tau = \inf\{t \ge 0 : B_t \notin (U, V)\}$. Khi đó $B_\tau$ có phân phối $\mu$, và $\mathbb{E}[\tau] = \sigma^2$.
@@ -101,7 +101,7 @@ Trong $20000$ lần chạy với bước thời gian $0.01$ và hạt giống $3
 
 ## Bước ngẫu nhiên được nhúng gần với quỹ đạo
 
-::: proposition prop:dnsk-donsker-embedding (Định lý Donsker qua phép nhúng)
+::: proposition prop:dnsk-donsker-embedding (Định lý Donsker qua phép nhúng) {lean="none: chứng minh dựa vào phép nhúng Skorokhod, mà Lean chưa có"}
 Cho $\sigma^2 = 1$, và cho $B$ và $\tau_k$ như trong phần 2 của @thm:dnsk-skorokhod-embedding. Gọi $\widetilde{W}_n$ là bước ngẫu nhiên co giãn của $S_k = B_{\tau_k}$, và đặt $B^{(n)}_t = B_{nt} / \sqrt n$. Khi đó mỗi $B^{(n)}$ là một chuyển động Brown, và
 $$ \max_{0 \le t \le 1} \lvert \widetilde{W}_n(t) - B^{(n)}_t \rvert \to 0 \qquad \text{theo xác suất.} $$
 :::

@@ -8,7 +8,7 @@ A winter at Los Angeles has about 18 wet days of 90. For independent days the co
 
 Let $(X_k)$ now be a Markov chain on a countable set $S$, irreducible and positive recurrent with the stationary law $\pi$. Let $f : S \to \mathbb{R}$ have $\pi(|f|) < \infty$, and let $\bar f = f - \pi(f)$. By @thm:cmc-ergodic the average of $\bar f(X_k)$ tends to $0$. How large is the error?
 
-::: theorem thm:renw-chain-clt (Central limit theorem for Markov chains)
+::: theorem thm:renw-chain-clt (Central limit theorem for Markov chains) {lean="none: the proof rests on the fact that the excursions of a chain are independent and identically distributed, which is not in Lean yet"}
 Suppose that for one state $x$
 $$ s^2 = \mathbb{E}_x\Big[ \Big( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Big)^2 \Big] < \infty . $$ {#eq:renw-block-variance}
 Then for each initial law, as $n \to \infty$,

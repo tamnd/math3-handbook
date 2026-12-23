@@ -32,7 +32,7 @@ A program $I_1, \dots, I_n$ (@def:rgm-program) is in *normal form* if it has no 
 
 Fix a run with $s$ steps and configurations $(\ell_t; r_{0, t}, \dots, r_{m, t})$, and a base $B = 2^K$. Put each step $t$ at the place $B^t$: let $I = \sum_{t \le s} B^t$, $R_j = \sum_t r_{j, t} B^t$, let $Z_j$ have digit $1$ where $r_{j, t} > 0$, and let $L_i$ have digit $1$ where $\ell_t = i$. For a line $i$ that holds $\mathrm{dec}(r, k)$, let $M_i$ have digit $1$ where $\ell_t = i$ and $r_{r, t} > 0$, and let $X_i = L_i + Z_r - 2 M_i$.
 
-::: proposition prop:mrdp-register (Arithmetization of a run)
+::: proposition prop:mrdp-register (Arithmetization of a run) {lean="none: the proof codes a run of a register machine in digits, and it is long"}
 Let $I_1, \dots, I_n$ be a program in normal form with registers $R_0, \dots, R_m$, and let $x \in \mathbb{N}^k$, with $x_j = 0$ for $j = 0$ and $j > k$. The run on $x$ reaches line $n + 1$ exactly when there are $s$, $K$, $B$, $I$, $R_j$, $Z_j$, $L_i$, $M_i$ and $X_i$ with
 
 1. $B = 2^K$, $B / 2 > n + 1$ and $B / 2 > x_j$ for every $j$;

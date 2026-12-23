@@ -1,7 +1,7 @@
 ---
 title: "Các hàm λ-định nghĩa được"
 source: content/F5-computability/05-lambda-calculus/06-lcalc-equivalence.md
-source_hash: "505e4315"
+source_hash: "03b1902b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là **
 
 *Redex đầu* của $\lambda x_1 \cdots x_j.\, (\lambda u.\, M) N R_1 \cdots R_l$ là $(\lambda u.\, M) N$. Nó là redex trái nhất ngoài nhất, và một bước trên một redex khác vẫn để nó là redex đầu.
 
-::: lemma lem:lcalc-head (Các bước đầu)
+::: lemma lem:lcalc-head (Các bước đầu) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu $P \twoheadrightarrow_\beta \lambda x y.\, y$ thì thứ tự chuẩn đưa $P A B$ tới $B$.
 :::
 
@@ -27,7 +27,7 @@ Lấy một dãy rút gọn chuẩn tắc từ $P$ tới $\lambda x y.\, y$. M�
 Ta chứng minh rằng nếu các bước đầu đưa $P$ tới $\lambda x_1 \cdots x_j.\, x_j$ thì các bước đầu đưa $P A_1 \cdots A_j$ tới $A_j$, bằng quy nạp theo số bước và $j$. Khi không có bước nào, $j$ bước đầu cho $A_j$. Nếu $P$ không là một phép trừu tượng hóa thì redex đầu của nó là redex đầu của $P A_1 \cdots A_j$. Nếu $P = \lambda x_1.\, P_1$ thì $P A_1 \cdots A_j$ bước tới $P_1[A_1/x_1]\, A_2 \cdots A_j$. Theo @prop:lcalc-substitution, mỗi bước đầu của $P_1$ cho một bước đầu của $P_1[A_1/x_1]$, nên có thể áp dụng quy nạp. Thứ tự chuẩn đi theo các bước đầu, và điều này chứng minh bổ đề.
 :::
 
-::: proposition prop:lcalc-recursive-definable (Các hàm đệ quy là λ-định nghĩa được)
+::: proposition prop:lcalc-recursive-definable (Các hàm đệ quy là λ-định nghĩa được) {lean="none: chứng minh cần các phép tính trên số Church và hàm đứng trước, mà thư viện này chưa phát biểu"}
 Mọi hàm đệ quy bộ phận đều λ-định nghĩa được.
 :::
 
@@ -43,7 +43,7 @@ với $\Theta$ của @prop:lcalc-y-combinator. Theo @prop:lcalc-y-combinator, $\
 Nếu không có $s$ như vậy, hãy theo thứ tự chuẩn từ $\Theta Q_x S$, với $S =_\beta c_s$. Các bước đầu của nó khai triển $\Theta$, $Q_x$, $\mathsf{if}$ và $\mathsf{iszero}$, và tới $P\, (U S)\, (\Theta Q_x (\mathsf{succ}\, S))$ với $P = G x S\, (\lambda z.\, \mathsf{false})\, \mathsf{true}$. Vì $g(x, s) \ne 0$, $P \twoheadrightarrow_\beta \mathsf{false}$ theo phần 3 của @thm:lcalc-unique-normal-form, nên theo @lem:lcalc-head thứ tự chuẩn đi tiếp tới $\Theta Q_x (\mathsf{succ}\, S)$. Quá trình này không bao giờ kết thúc, nên theo @thm:lcalc-standardization, $F c_x$ không có dạng chuẩn.
 :::
 
-::: theorem thm:lcalc-equivalence (λ-định nghĩa được bằng đệ quy bộ phận)
+::: theorem thm:lcalc-equivalence (λ-định nghĩa được bằng đệ quy bộ phận) {lean="none: chứng minh cần kết quả rằng các hàm đệ quy là định nghĩa được bằng lambda, cùng một cách mã hóa các số hạng, mà thư viện này chưa phát biểu"}
 Một hàm bộ phận $f \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ là λ-định nghĩa được khi và chỉ khi nó là hàm đệ quy bộ phận. Vậy các hàm λ-định nghĩa được là các hàm tính được của Chương 1.
 :::
 

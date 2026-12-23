@@ -4,7 +4,7 @@ title: Marking and Campbell's theorem
 
 An earthquake has a time and a magnitude, and a claim to an insurer has a time and a size. Attach to each point $X_i$ a random mark $Y_i$ in a second Polish space $M$. The law of the mark may depend on the place of the point, through a probability kernel $K$ from $S$ to $M$ (@def:cexp-kernel).
 
-::: theorem thm:ppp-marking (Marking theorem)
+::: theorem thm:ppp-marking (Marking theorem) {lean="none: the marking theorem needs the Laplace functional of a Poisson process, which is not in Lean yet"}
 Let $N$ be a Poisson point process on $S$ with the points $X_i$ and the intensity $\Lambda$. Suppose that, given $\kappa, X_1, X_2, \ldots$, the marks $Y_1, Y_2, \ldots$ are conditionally independent and $Y_i$ has the law $K(X_i, \cdot)$. Then the pairs $(X_i, Y_i)$ form a Poisson point process on $S \times M$ with the intensity $\hat\Lambda$ given by
 $$ \hat\Lambda(A \times B) = \int_A K(x, B) \, \Lambda(dx) . $$ {#eq:ppp-marked-intensity}
 If $K(x, \cdot) = \nu$ for each $x$, then $\hat\Lambda = \Lambda \otimes \nu$.

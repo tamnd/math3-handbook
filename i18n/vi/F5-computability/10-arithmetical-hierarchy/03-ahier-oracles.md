@@ -1,7 +1,7 @@
 ---
 title: "Máy có lời sấm"
 source: content/F5-computability/10-arithmetical-hierarchy/03-ahier-oracles.md
-source_hash: "f107693d"
+source_hash: "6d4ad49b"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ p.Step(&c) // inc, dec and halt as in regm
 
 Một lần chạy dừng chỉ hỏi hữu hạn câu hỏi, và mọi lời sấm có cùng các câu trả lời cho cùng một lần chạy. Đây là **nguyên lý sử dụng**. Một xâu hữu hạn $\sigma = \sigma(0) \cdots \sigma(m - 1)$ gồm các chữ số $0$ và $1$ là một phần của $A$, viết $\sigma \subseteq A$, nếu $\sigma(i) = 1 \iff i \in A$ với mọi $i < m$.
 
-::: proposition prop:ahier-use (Nguyên lý sử dụng)
+::: proposition prop:ahier-use (Nguyên lý sử dụng) {lean="none: thư viện này có máy có lời sấm, nhưng không có mối liên hệ giữa các lần chạy của chúng và RecursiveIn của Mathlib"}
 Nếu $\varphi^A_e(x) = y$ thì có một $\sigma \subseteq A$ sao cho: $\varphi^B_e(x) = y$ với mọi $B$ thỏa $\sigma \subseteq B$. Hơn nữa, điều kiện “lần chạy của $e$ trên $x$ dừng trong vòng $t$ bước với đầu ra $y$, chỉ hỏi về các số nhỏ hơn độ dài của $\sigma$, và được trả lời bởi $\sigma$” là quyết định được theo $e, x, y, t, \sigma$.
 :::
 

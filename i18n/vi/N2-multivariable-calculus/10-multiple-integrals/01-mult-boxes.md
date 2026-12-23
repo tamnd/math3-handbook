@@ -1,7 +1,7 @@
 ---
 title: Tích phân trên một hộp
 source: content/N2-multivariable-calculus/10-multiple-integrals/01-mult-boxes.md
-source_hash: "3f149985"
+source_hash: "7af52aa9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Trong $\mathbb{R}^2$ thể tích là diện tích, và trong $\mathbb{R}^1$ mộ
 
 Để cắt một hộp thành các hộp nhỏ hơn, ta cắt mỗi cạnh thành các khoảng, như trong @def:ri-partition.
 
-::: definition def:box-partition (Phân hoạch của một hộp)
+::: definition def:box-partition (Phân hoạch của một hộp) {lean="none: thư viện này dùng tích phân Lebesgue của Mathlib và chưa có phân hoạch của một hộp"}
 Cho $Q = [a_1, b_1] \times \dots \times [a_n, b_n]$ là một hộp. Một **phân hoạch của hộp** $Q$ là một bộ $P = (P_1, \dots, P_n)$, trong đó mỗi $P_i$ là một phân hoạch của khoảng $[a_i, b_i]$. Nếu $P_i$ cắt $[a_i, b_i]$ thành các khoảng $I_{i,1}, \dots, I_{i,k_i}$, thì các hộp con của $P$ là các hộp
 $$ R = I_{1,j_1} \times I_{2,j_2} \times \dots \times I_{n,j_n} , $$
 mỗi hộp ứng với một cách chọn các chỉ số $j_1, \dots, j_n$. Một phân hoạch $P'$ của $Q$ là mịn hơn $P$ nếu mỗi $P'_i$ chứa mọi điểm của $P_i$.
@@ -36,7 +36,7 @@ Một phân hoạch có $k_1 k_2 \cdots k_n$ hộp con. @fig:mult-box-partition 
 Một phân hoạch của hộp $Q = [0, 3] \times [0, 2]$. Cạnh $[0, 3]$ được cắt tại $0.8$, $1.5$ và $2.3$, và cạnh $[0, 2]$ tại $0.7$ và $1.2$. Có $4 \cdot 3 = 12$ hộp con, và hộp con $[0.8, 1.5] \times [1.2, 2]$ được tô bóng.
 :::
 
-::: lemma lem:mult-volume-sum (Các thể tích cộng lại)
+::: lemma lem:mult-volume-sum (Các thể tích cộng lại) {lean="none: phát biểu dùng phân hoạch của một hộp, mà thư viện này chưa định nghĩa"}
 Cho $P$ là một phân hoạch của hộp $Q$. Khi đó tổng thể tích các hộp con của $P$ bằng $v(Q)$.
 :::
 
@@ -56,7 +56,7 @@ Tổng dưới và tổng trên của $f$ ứng với $P$ là
 $$ L(f, P) = \sum_R m_R(f) \, v(R) , \qquad U(f, P) = \sum_R M_R(f) \, v(R) , $$ {#eq:mult-sums}
 với một số hạng cho mỗi hộp con $R$ của $P$. Khi $f \ge 0$ và $n = 2$, số hạng $m_R(f) \, v(R)$ là thể tích của một cột có đáy $R$ nằm dưới đồ thị của $f$, như trong @fig:mult-riemann-boxes ở đầu chương. Vậy tổng dưới là thể tích của một khối gồm các cột nằm dưới đồ thị, và tổng trên là thể tích của một khối gồm các cột chứa miền nằm dưới đồ thị.
 
-::: lemma lem:mult-refinement (Làm mịn)
+::: lemma lem:mult-refinement (Làm mịn) {lean="none: phát biểu dùng tổng dưới và tổng trên ứng với các phân hoạch của một hộp, mà thư viện này chưa định nghĩa"}
 Cho $f \colon Q \to \mathbb{R}$ bị chặn.
 
 1. Nếu $P'$ mịn hơn $P$, thì $L(f, P) \le L(f, P')$ và $U(f, P') \le U(f, P)$.
@@ -75,7 +75,7 @@ $$ L(f, P) \le L(f, P'') \le U(f, P'') \le U(f, P') . $$
 
 Vậy mỗi tổng dưới không vượt quá mỗi tổng trên. Định nghĩa tích phân bây giờ diễn ra như trong N1.
 
-::: definition def:riemann-integral-box (Tích phân trên một hộp)
+::: definition def:riemann-integral-box (Tích phân trên một hộp) {lean="none: thư viện này dùng tích phân Lebesgue của Mathlib và chưa có tích phân dưới và tích phân trên"}
 Cho $Q$ là một hộp trong $\mathbb{R}^n$ và $f \colon Q \to \mathbb{R}$ bị chặn. Tích phân dưới của $f$ là cận trên đúng của $L(f, P)$ trên mọi phân hoạch $P$ của $Q$, và tích phân trên là cận dưới đúng của $U(f, P)$. Nếu chúng bằng nhau, $f$ khả tích trên $Q$, và giá trị chung của chúng là tích phân của $f$ trên $Q$,
 $$ \int_Q f = \int_Q f(\mathbf{x}) \, d\mathbf{x} . $$
 Với $n = 2$ ta cũng viết $\iint_Q f(x, y) \, dA$ và gọi nó là một **tích phân kép**. Với $n = 3$ ta viết $\iiint_Q f(x, y, z) \, dV$ và gọi nó là một **tích phân bội ba**. Tất cả chúng đều là các **tích phân bội**.
@@ -83,7 +83,7 @@ Với $n = 2$ ta cũng viết $\iint_Q f(x, y) \, dA$ và gọi nó là một **
 
 Theo @lem:mult-refinement, tích phân dưới không vượt quá tích phân trên. Tiêu chuẩn của N1 (@thm:riemann-criterion) vẫn đúng với cùng chứng minh.
 
-::: proposition prop:mult-riemann-criterion (Tiêu chuẩn Riemann trên một hộp)
+::: proposition prop:mult-riemann-criterion (Tiêu chuẩn Riemann trên một hộp) {lean="none: phát biểu dùng tổng dưới và tổng trên ứng với các phân hoạch của một hộp, mà thư viện này chưa định nghĩa"}
 Một hàm bị chặn $f \colon Q \to \mathbb{R}$ khả tích khi và chỉ khi với mỗi $\varepsilon > 0$ có một phân hoạch $P$ của $Q$ với $U(f, P) - L(f, P) < \varepsilon$. Khi đó $L(f, P) \le \int_Q f \le U(f, P)$ với mỗi phân hoạch $P$.
 :::
 

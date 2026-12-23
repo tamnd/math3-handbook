@@ -6,7 +6,7 @@ Now let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\si
 
 ## Finitely many times
 
-::: lemma lem:dnsk-fdd (Convergence at finitely many times)
+::: lemma lem:dnsk-fdd (Convergence at finitely many times) {lean="none: the proof needs the multivariate central limit theorem with independent increments, which is not in Lean yet"}
 1. We have $\max_{k \le n} \lvert \xi_k \rvert / (\sigma \sqrt n) \to 0$ in probability.
 2. For $t_1, \ldots, t_m \in [0, 1]$ we have $(\widetilde{W}_n(t_1), \ldots, \widetilde{W}_n(t_m)) \Rightarrow (B_{t_1}, \ldots, B_{t_m})$.
 :::
@@ -32,7 +32,7 @@ The pair $(\widetilde{W}_n(\frac12), \widetilde{W}_n(1))$ in $500$ simulated wal
 
 For tightness we need the maximum of $\lvert S_k \rvert$ in one block of steps. Kolmogorov's inequality (@thm:slaw-maximal) gives $\mathbb{P}(\max_{k \le n} \lvert S_k \rvert \ge L \sigma \sqrt n) \le L^{-2}$. This is not enough. A block of the length $\delta$ needs $L$ of the order $\varepsilon / \sqrt\delta$, so its bound is of the order $\delta / \varepsilon^2$, and the sum over $\frac1\delta$ blocks does not tend to $0$. The next lemma is better, since it uses the central limit theorem at the end of the block.
 
-::: lemma lem:dnsk-maximal (The maximum of a block)
+::: lemma lem:dnsk-maximal (The maximum of a block) {lean="none: the maximal inequality for walks has a long proof that is not in Lean yet"}
 Let the steps have the variance $1$.
 
 1. If $\lambda^2 \ge 2n$, then $\mathbb{P}\big(\max_{k \le n} \lvert S_k \rvert \ge 2 \lambda\big) \le 2 \, \mathbb{P}(\lvert S_n \rvert \ge \lambda)$.
@@ -53,7 +53,7 @@ The step has only a second moment, and still the maximum has the tail of a norma
 
 ## The theorem
 
-::: theorem thm:dnsk-donsker (Donsker's invariance principle)
+::: theorem thm:dnsk-donsker (Donsker's invariance principle) {lean="none: the proof rests on tightness in the continuous functions and on convergence at finitely many times, which are not in Lean yet"}
 Let $\xi_1, \xi_2, \ldots$ be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$, let $\widetilde{W}_n$ be the rescaled walk, and let $B$ be a Brownian motion. Then
 $$ \widetilde{W}_n \Rightarrow B \qquad \text{on } C[0, 1] . $$
 This is **Donsker's invariance principle**, also called the functional central limit theorem.
@@ -71,7 +71,7 @@ As $\delta \to 0$, $L \to \infty$, and the right side tends to $0$ by part 2 of 
 
 This proves @prop:brown-donsker. @exr:bmc-chentsov1956 proved it under the stronger condition $\mathbb{E}[\xi_1^4] < \infty$, by the moments of the increments. The word "invariance" says that the limit stays the same if we change the law of the steps.
 
-::: corollary cor:dnsk-functionals (Limits of functionals)
+::: corollary cor:dnsk-functionals (Limits of functionals) {lean="none: the proof rests on the Donsker invariance principle, which is not in Lean yet"}
 Let $h : C[0, 1] \to \mathbb{R}$ be Borel and continuous at $B$ almost surely, that is, $\mathbb{P}(B \in D_h) = 0$. Then $h(\widetilde{W}_n) \Rightarrow h(B)$, for every law of the steps with the mean $0$ and a variance in $(0, \infty)$.
 :::
 

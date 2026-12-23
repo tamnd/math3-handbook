@@ -1,7 +1,7 @@
 ---
 title: Chuyển động Brown từ định lý Kolmogorov
 source: content/P4-stochastic-processes/10-brownian-construction/04-bmc-existence.md
-source_hash: "3f5f2e98"
+source_hash: "a57a82fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ $$ \mathbb{E}[Z^{2m}] = (2m - 1)!! = 1 \cdot 3 \cdot 5 \cdots (2m - 1) . $$ {#eq
 Nếu $X_t - X_s \sim N(0, \lvert t - s \rvert)$, thì số gia có phân phối của $\lvert t - s \rvert^{1/2} Z$, và
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \lvert t - s \rvert^m . $$ {#eq:bmc-increment-moments}
 
-::: theorem thm:bmc-existence (Sự tồn tại của chuyển động Brown)
+::: theorem thm:bmc-existence (Sự tồn tại của chuyển động Brown) {lean="none: một chuyển động Brown liên tục cần định lý Kolmogorov-Chentsov, và Mathlib có IsBrownianReal nhưng không có cách dựng"}
 Có một không gian xác suất với một chuyển động Brown $(B_t)_{t \ge 0}$ sao cho $B_0 = 0$ và mọi quỹ đạo đều liên tục.
 :::
 
@@ -25,7 +25,7 @@ Mômen bậc hai là không đủ: $\mathbb{E} \lvert X_t - X_s \rvert^2 = \lver
 
 Với $\alpha = 4$ và $\beta = 1$, các quỹ đạo có các bậc Hölder nhỏ hơn $\frac14$. Các mômen bậc cao hơn cho kết quả tốt hơn.
 
-::: corollary cor:bmc-holder (Các bậc Hölder nhỏ hơn 1/2)
+::: corollary cor:bmc-holder (Các bậc Hölder nhỏ hơn 1/2) {lean="none: chứng minh dựa vào định lý Kolmogorov-Chentsov, mà Lean chưa có"}
 Cho $B$ là một chuyển động Brown. Hầu chắc chắn, với mỗi $\gamma \in (0, \frac12)$ và mỗi $T > 0$, quỹ đạo của $B$ liên tục Hölder bậc $\gamma$ trên $[0, T]$.
 :::
 

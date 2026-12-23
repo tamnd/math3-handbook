@@ -1,7 +1,7 @@
 ---
 title: "Các vị từ đệ quy nguyên thủy"
 source: content/F5-computability/03-primitive-recursion/03-prec-predicates.md
-source_hash: "f9a980ef"
+source_hash: "4f598432"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cực tiểu hóa bị chặn là một phép tìm kiếm dừng muộn nhất t
 
 ## Các quy tắc đóng
 
-::: theorem thm:prec-closure (Các quy tắc đóng)
+::: theorem thm:prec-closure (Các quy tắc đóng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $f \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ và $b \colon \mathbb{N}^k \to \mathbb{N}$ là các hàm đệ quy nguyên thủy, và cho $P, Q$ là các vị từ đệ quy nguyên thủy.
 
 1. Tổng bị chặn $\sum_{y < z} f(x, y)$ và tích bị chặn $\prod_{y < z} f(x, y)$ là các hàm đệ quy nguyên thủy của $x$ và $z$.
@@ -48,7 +48,7 @@ Với $d \ge 1$, thương và số dư của $x$ khi chia cho $d$ là
 $$ \operatorname{quot}(x, d) = \mu q \le x \, [\, x < (q + 1) \cdot d \,], \qquad \operatorname{rem}(x, d) = x \mathbin{\dot -} d \cdot \operatorname{quot}(x, d), $$
 vì $q = \operatorname{quot}(x, d)$ là số $q$ nhỏ nhất với $x < (q + 1)d$, và nó không vượt quá $x$. Với $d = 0$ các công thức này cho $x + 1$ và $x$; mọi lựa chọn cố định đều được. Với chúng, $d \ge 1$ chia hết $x$ đúng khi $\operatorname{rem}(x, d) = 0$.
 
-::: proposition prop:prec-nth-prime (Các số nguyên tố)
+::: proposition prop:prec-nth-prime (Các số nguyên tố) {lean="none: Mathlib không có chứng minh rằng số nguyên tố thứ n là đệ quy nguyên thủy"}
 Các đối tượng sau là đệ quy nguyên thủy:
 
 1. vị từ “$x$ là số nguyên tố”;
@@ -76,7 +76,7 @@ Chương 1 mã hóa một cặp bởi $\pi(m, n) = T(m + n) + n$ (@eq:rgm-pairin
 $$ \operatorname{code}() = 0, \qquad \operatorname{code}(a_1, \dots, a_k) = 1 + \pi(a_1, \operatorname{code}(a_2, \dots, a_k)), $$
 với độ dài $\operatorname{lh}(z)$ và các phần tử $\operatorname{entry}(z, i)$ (@thm:rgm-sequence-coding). Chương 1 đã chứng minh rằng các hàm này tính được. Chúng cũng là đệ quy nguyên thủy, và đó là điều Chương 4 và Chương 9 cần.
 
-::: proposition prop:prec-coding (Phép mã hóa là đệ quy nguyên thủy)
+::: proposition prop:prec-coding (Phép mã hóa là đệ quy nguyên thủy) {lean="none: chứng minh cần số nguyên tố thứ n như một hàm đệ quy nguyên thủy, mà thư viện này chưa phát biểu"}
 Phép ghép cặp $\pi$, các thành phần $\pi_1$ và $\pi_2$ của nó, hàm $\operatorname{cons}(a, z) = 1 + \pi(a, z)$, các hàm $(a_1, \dots, a_k) \mapsto \operatorname{code}(a_1, \dots, a_k)$ với mỗi $k \ge 1$, độ dài $\operatorname{lh}$ và các phần tử $\operatorname{entry}$ là đệ quy nguyên thủy.
 :::
 

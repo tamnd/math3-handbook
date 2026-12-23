@@ -1,7 +1,7 @@
 ---
 title: "Các tập chỉ số trong phân cấp"
 source: content/F5-computability/10-arithmetical-hierarchy/02-ahier-index-sets.md
-source_hash: "b8191f4d"
+source_hash: "dbd3b634"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Theo @exr:rice-k-complete, $K$ là $\Sigma_1$-đầy đủ, nên $\overline{K}$ 
 $$ \begin{aligned} e \in \mathrm{Tot} &\iff \forall x \, \exists s \, T(e, x, s), \\ e \in \mathrm{Fin} &\iff \exists n \, \forall x \, \forall s \, (x < n \vee \neg T(e, x, s)), \\ e \in \mathrm{Cof} &\iff \exists n \, \forall x \, \exists s \, (x < n \vee T(e, x, s)). \end{aligned} $$
 Vậy $\mathrm{Tot}$ là $\Pi_2$, $\mathrm{Fin}$ là $\Sigma_2$ sau khi thu gọn, và $\mathrm{Cof}$ là $\Sigma_3$.
 
-::: theorem thm:ahier-tot (Tính toàn phần là $\Pi_2$-đầy đủ)
+::: theorem thm:ahier-tot (Tính toàn phần là $\Pi_2$-đầy đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 $\mathrm{Tot}$ là $\Pi_2$-đầy đủ. Vậy $\overline{\mathrm{Tot}}$ là $\Sigma_2$-đầy đủ.
 :::
 
@@ -30,7 +30,7 @@ Cho $A$ là $\Pi_2$, với $x \in A \iff \forall y \, \exists z \, R(x, y, z)$ v
 Hàng $x$ cho thấy $\varphi_{f(x)}(y)$, số $z$ nhỏ nhất với $x \cdot z = y$, với $y = 0, \dots, 7$. Với $x = 1$, mọi phép tìm kiếm đều dừng. Với $x = 0$ và $x = 2$, phép tìm kiếm tại $y = 1$ không bao giờ dừng.
 :::
 
-::: proposition prop:ahier-fin (Tính hữu hạn là $\Sigma_2$-đầy đủ)
+::: proposition prop:ahier-fin (Tính hữu hạn là $\Sigma_2$-đầy đủ) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 $\mathrm{Fin}$ là $\Sigma_2$-đầy đủ, và $\overline{\mathrm{Fin}}$ là $\Pi_2$-đầy đủ.
 :::
 
@@ -40,7 +40,7 @@ Cho $A$ là $\Sigma_2$, với $x \in A \iff \exists y \, \forall z \, R(x, y, z)
 Nếu $x \in A$, lấy $y_0$ với $\forall z \, R(x, y_0, z)$. Với $n \ge y_0$, phép tìm kiếm cho $y_0$ không bao giờ kết thúc, nên $W_{g(x)} \subseteq \{ 0, \dots, y_0 - 1 \}$ hữu hạn. Nếu $x \notin A$, mỗi $y$ có một $z$ với $\neg R(x, y, z)$, nên $W_{g(x)} = \mathbb{N}$. Do đó $x \in A \iff g(x) \in \mathrm{Fin}$.
 :::
 
-::: proposition prop:ahier-cof (Tính đối hữu hạn)
+::: proposition prop:ahier-cof (Tính đối hữu hạn) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 $\mathrm{Cof}$ là $\Sigma_3$-đầy đủ.
 :::
 

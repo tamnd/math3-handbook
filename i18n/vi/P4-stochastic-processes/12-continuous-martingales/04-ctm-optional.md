@@ -1,14 +1,14 @@
 ---
 title: "Dừng tùy chọn"
 source: content/P4-stochastic-processes/12-continuous-martingales/04-ctm-optional.md
-source_hash: "7965bdcf"
+source_hash: "e8500ee6"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong thời gian rời rạc, một martingale xét tại hai thời điểm dừng bị chặn vẫn là một martingale (@thm:mart-optional-stopping). Phép xấp xỉ của @lem:ctm-dyadic chuyển kết quả này sang thời gian liên tục.
 
-::: theorem thm:ctm-optional-stopping (Dừng tùy chọn)
+::: theorem thm:ctm-optional-stopping (Dừng tùy chọn) {lean="none: chứng minh cần giới hạn của các thời điểm dừng nhị phân và tính khả tích đều, một lập luận dài mà Lean chưa có"}
 Cho $M$ là một martingale, cho mọi quỹ đạo của nó liên tục phải, và cho $\sigma \le \tau \le N$ là các thời điểm dừng đối với $(\mathcal{F}_{t+})$, với một hằng số $N$. Khi đó $M_\sigma$ và $M_\tau$ khả tích, và $\mathbb{E}[M_\tau \mid \mathcal{F}_{\sigma+}] = M_\sigma$ hầu chắc chắn. Nếu $\sigma$ là một thời điểm dừng đối với $(\mathcal{F}_t)$, thì ta còn có $\mathbb{E}[M_\tau \mid \mathcal{F}_\sigma] = M_\sigma$ hầu chắc chắn.
 :::
 
@@ -20,7 +20,7 @@ Vậy $(M_{\tau_n})$ và $(M_{\sigma_n})$ khả tích đều theo @prop:mconv-ce
 
 Không thể bỏ cận $N$. Với $\tau = \inf\{t : B_t = 1\}$ ta có $B_\tau = 1$, nhưng $\mathbb{E}[B_0] = 0$. Hệ quả tiếp theo là dạng mà ta dùng nhiều nhất.
 
-::: corollary cor:ctm-unbounded (Một thời điểm dừng không có cận)
+::: corollary cor:ctm-unbounded (Một thời điểm dừng không có cận) {lean="none: chứng minh dựa vào định lý dừng tùy chọn trong thời gian liên tục, mà Lean chưa có"}
 Cho $M$ là một martingale, cho mọi quỹ đạo của nó liên tục phải, và cho $\tau$ là một thời điểm dừng đối với $(\mathcal{F}_{t+})$. Khi đó $\mathbb{E}[M_{\tau \wedge t}] = \mathbb{E}[M_0]$ với mọi $t \ge 0$. Nếu $\tau < \infty$ hầu chắc chắn và họ $(M_{\tau \wedge t})_{t \ge 0}$ khả tích đều, chẳng hạn bị chặn, thì $\mathbb{E}[M_\tau] = \mathbb{E}[M_0]$.
 :::
 
@@ -32,7 +32,7 @@ Dùng định lý cho $0 \le \tau \wedge t \le t$. Khi $t \to \infty$, hầu ch�
 
 Với $\mu = 0$, martingale $B_t$ cho xác suất thoát, và $B_t^2 - t$ cho thời gian trung bình (@prop:brown-exit). Khi có độ trôi, martingale mũ đảm nhận việc thứ nhất, và $B_t$ đảm nhận việc thứ hai.
 
-::: proposition prop:ctm-wald (Chuyển động Brown có độ trôi thoát khỏi khoảng)
+::: proposition prop:ctm-wald (Chuyển động Brown có độ trôi thoát khỏi khoảng) {lean="none: chứng minh dựa vào định lý dừng tùy chọn trong thời gian liên tục, mà Lean chưa có"}
 Cho $a, b > 0$ và $\mu \ne 0$, và cho $X$ và $\tau$ như trong @eq:ctm-opening. Khi đó $\mathbb{E}[\tau] < \infty$, và
 $$ \mathbb{P}(X_\tau = a) = \frac{e^{2 \mu b} - 1}{e^{2 \mu b} - e^{-2 \mu a}} , \qquad \mathbb{E}[\tau] = \frac{(a + b) \, \mathbb{P}(X_\tau = a) - b}{\mu} . $$ {#eq:ctm-drift-exit}
 Khi $\mu \to 0$, hai giá trị này tiến tới $\frac{b}{a+b}$ và $ab$.

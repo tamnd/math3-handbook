@@ -121,7 +121,7 @@ By parts 2 and 4, $A(m, n) \le A(m', n')$ whenever $m \le m'$ and $n \le n'$.
 5. By the remark after the statement, $A(m_1, A(m_2, n)) \le A(K, A(K, n))$. By part 4, $A(K, n) < A(K + 1, n)$, so by part 2, $A(K, A(K, n)) < A(K, A(K + 1, n)) = A(K + 1, n + 1)$. By part 3, $A(K + 1, n + 1) \le A(K + 2, n)$.
 :::
 
-::: theorem thm:prec-ackermann-dominates (Ackermann-Péter dominates)
+::: theorem thm:prec-ackermann-dominates (Ackermann-Péter dominates) {lean="none: Mathlib has the bound by the Ackermann-Péter function only for functions of one argument"}
 For every primitive recursive function $f \colon \mathbb{N}^k \to \mathbb{N}$ there is a number $m$ such that $f(x) < A(m, \max x)$ for all $x \in \mathbb{N}^k$.
 :::
 

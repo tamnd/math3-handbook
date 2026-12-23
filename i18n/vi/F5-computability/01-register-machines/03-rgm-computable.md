@@ -1,7 +1,7 @@
 ---
 title: Hàm bộ phận và hàm tính được
 source: content/F5-computability/01-register-machines/03-rgm-computable.md
-source_hash: "3324010f"
+source_hash: "73f75906"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Một danh sách lệnh có các bước nhảy thì khó đọc, và một lưu
 Lưu đồ của Mult. Một hộp kiểm tra hỏi một thanh ghi có chứa $0$ hay không; mũi tên “sai” của nó trừ $1$ khỏi thanh ghi. Vòng lặp trong bên trái chuyển $R_2$ sang $R_0$ và $R_3$, vòng lặp trong bên phải chuyển $R_3$ trở lại $R_2$, và vòng lặp ngoài chạy một lần cho mỗi đơn vị của $R_1$. Các số nhỏ là các lệnh mà mỗi hộp đại diện.
 :::
 
-::: proposition prop:rgm-mult (Phép nhân)
+::: proposition prop:rgm-mult (Phép nhân) {lean="none: chứng minh theo dõi từng bước một lần chạy của chương trình, và chứng minh này dài"}
 Trên mọi đầu vào $x, y$, chương trình Mult của @eq:rgm-mult dừng sau $x(7y + 3) + 1$ bước, với $xy$ trong $R_0$.
 :::
 
@@ -62,7 +62,7 @@ Với $x \in \mathbb{N}$ và $y \ge 1$, phép chia có dư cho các số duy nh�
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 
-::: proposition prop:rgm-div (Phép chia)
+::: proposition prop:rgm-div (Phép chia) {lean="none: chứng minh theo dõi từng bước một lần chạy của chương trình, và chứng minh này dài"}
 Cho $x, y \in \mathbb{N}$. Nếu $y \ge 1$ thì lần chạy của Div của @eq:rgm-div trên $x, y$ dừng với thương $q$ của $x$ cho $y$ trong $R_0$ và số dư $s$ trong $R_3$. Nếu $y = 0$ thì lần chạy không bao giờ dừng. Vậy Div tính hàm bộ phận $(x, y) \mapsto \lfloor x / y \rfloor$, không xác định khi $y = 0$.
 :::
 

@@ -1,20 +1,20 @@
 ---
 title: "Các bậc c.e."
 source: content/F5-computability/11-turing-degrees/07-tdeg-structure.md
-source_hash: "a9811b9b"
+source_hash: "47708454"
 translator: agent
 reviewed_by: ""
 ---
 
 Các bậc c.e. nằm giữa $\mathbf{0}$ và $\mathbf{0}'$. Nếu $A$ và $B$ là c.e., thì $A \oplus B$ cũng vậy, nên phép nối của hai bậc c.e. là c.e. Friedberg và Muchnik đã chỉ ra rằng thứ tự này không tuyến tính. Phương pháp của họ, khi dùng cẩn thận hơn, cho nhiều hơn thế. Ta phát biểu ba kết quả mà không chứng minh.
 
-::: theorem thm:tdeg-sacks (Định lý trù mật của Sacks; chỉ phát biểu)
+::: theorem thm:tdeg-sacks (Định lý trù mật của Sacks; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Với các bậc c.e. $\mathbf{a} < \mathbf{b}$ có một bậc c.e. $\mathbf{c}$ với $\mathbf{a} < \mathbf{c} < \mathbf{b}$ [@sacks1964].
 :::
 
 Vậy không có bậc c.e. nhỏ nhất nằm trên $\mathbf{0}$, và giữa hai bậc c.e. bất kỳ $\mathbf{a} < \mathbf{b}$ có vô hạn bậc c.e. Chứng minh dùng các yêu cầu có thể bị tổn thương vô hạn lần. Một năm trước đó, Sacks đã chứng minh *định lý tách*: mọi bậc c.e. $\mathbf{b} > \mathbf{0}$ là phép nối của hai bậc c.e. không so sánh được nằm dưới $\mathbf{b}$ [@sacks1963].
 
-::: theorem thm:tdeg-minimal-pair (Các cặp cực tiểu; chỉ phát biểu)
+::: theorem thm:tdeg-minimal-pair (Các cặp cực tiểu; chỉ phát biểu) {lean="none: sách phát biểu kết quả này mà không chứng minh"}
 Có các bậc c.e. $\mathbf{a}, \mathbf{b} > \mathbf{0}$ sao cho $\mathbf{0}$ là bậc duy nhất nằm dưới cả hai [@lachlan1966; @yates1966].
 :::
 

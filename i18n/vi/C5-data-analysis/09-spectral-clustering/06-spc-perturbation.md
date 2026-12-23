@@ -14,7 +14,7 @@ Cố định một phân hoạch của $V$ thành các nhóm $A_1, \dots, A_k$. 
 $$ d_{\mathrm{out}} = \max_i \sum_{j \text{ in another group}} w_{ij} $$
 là trọng số lớn nhất mà một đỉnh gửi tới các nhóm khác.
 
-::: theorem thm:spc-perturbation (Các vectơ riêng gần trường hợp lý tưởng) {lean="none: Mathlib has the Laplacian matrix of a simple graph, but not the canonical angles between two subspaces or the Davis-Kahan theorem"}
+::: theorem thm:spc-perturbation (Các vectơ riêng gần trường hợp lý tưởng) {lean="none: Mathlib có ma trận Laplace của một đồ thị đơn, nhưng không có các góc chính tắc giữa hai không gian con, cũng không có định lý Davis-Kahan"}
 Trong bối cảnh này, cho mỗi nhóm liên thông trong $W_0$, và cho $Z$ có các cột $\mathbf{1}_{A_j} / \sqrt{\lvert A_j \rvert}$. Cho $\hat U$ là một ma trận $n \times k$ có các cột trực chuẩn là các vectơ riêng của $L$ ứng với $\lambda_1(L), \dots, \lambda_k(L)$. Khi đó $\lVert E \rVert \le 2 d_{\mathrm{out}}$ và $\lambda_k(L) \le \lVert E \rVert$. Nếu
 $$ \delta = \lambda_{k + 1}(L_0) - \lambda_k(L) > 0, $$
 thì các góc chính tắc giữa các không gian cột của $Z$ và $\hat U$ thỏa mãn

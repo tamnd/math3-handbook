@@ -4282,7 +4282,7 @@ Terms that the plan homes, by chapter:
 
 | Chapter | English | Vietnamese |
 |---|---|---|
-| 1 | Morse's decomposition lemma; Morse-Sard theorem; closed Whitney embedding | bổ đề phân tích của Morse; định lý Morse-Sard; phép nhúng Whitney đóng |
+| 1 | Morse's decomposition lemma; Morse-Sard theorem; closed Whitney embedding | bổ đề phân tách của Morse; định lý Morse-Sard; phép nhúng Whitney đóng |
 | 2 | Whitney approximation theorem | định lý xấp xỉ Whitney |
 | 2 | transversality homotopy theorem; transversality extension theorem | định lý đồng luân về tính hoành; định lý mở rộng về tính hoành |
 | 2 | strong $C^1$ topology; stable class of maps | tôpô $C^1$ mạnh; lớp ánh xạ ổn định |

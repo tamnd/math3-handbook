@@ -1,7 +1,7 @@
 ---
 title: Ví dụ và biểu đồ không-thời gian
 source: content/F5-computability/02-turing-machines/03-turm-examples.md
-source_hash: "560fcfcc"
+source_hash: "1f0955c6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Máy Succ có các trạng thái $\mathit{right}$, $\mathit{carry}$, $\mathit{ba
 
 $$ \begin{array}{lll} \mathit{right}, 0 \mapsto 0, \mathrm{R}, \mathit{right} & \mathit{carry}, 1 \mapsto 0, \mathrm{L}, \mathit{carry} & \mathit{back}, 0 \mapsto 0, \mathrm{L}, \mathit{back} \\ \mathit{right}, 1 \mapsto 1, \mathrm{R}, \mathit{right} & \mathit{carry}, 0 \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, 1 \mapsto 1, \mathrm{L}, \mathit{back} \\ \mathit{right}, \sqcup \mapsto \sqcup, \mathrm{L}, \mathit{carry} & \mathit{carry}, \sqcup \mapsto 1, \mathrm{L}, \mathit{back} & \mathit{back}, \sqcup \mapsto \sqcup, \mathrm{R}, h \end{array} $$ {#eq:turm-succ}
 
-::: proposition prop:turm-binary-successor (Số liền sau trong hệ nhị phân)
+::: proposition prop:turm-binary-successor (Số liền sau trong hệ nhị phân) {lean="none: chứng minh theo dõi các lần chạy của máy trên mọi đầu vào, và chứng minh này dài"}
 Cho $w$ là một từ có độ dài $n \ge 1$ trên $\{ 0, 1 \}$, biểu diễn nhị phân của một số $x$, có thể có các chữ số không ở đầu. Lần chạy của Succ trên $w$ dừng với đầu đọc ở trên ký hiệu đầu tiên của biểu diễn nhị phân của $x + 1$, có độ dài $n$, hoặc độ dài $n + 1$ khi $w = 1^n$, và với mọi ô khác trống. Nó mất $2n + 2$ bước, hoặc $2n + 3$ bước khi $w = 1^n$.
 :::
 
@@ -44,7 +44,7 @@ Một xâu đối xứng là một từ đọc ngược cũng như đọc xuôi,
 Sơ đồ trạng thái của Pal. Ở $q_0$, máy xóa ký hiệu đầu tiên và nhớ nó trong trạng thái $r_0$ hoặc $r_1$, các trạng thái này đi sang phải tới cuối. Ở $t_0$ hoặc $t_1$, nó so sánh ký hiệu cuối cùng: nếu khớp, nó xóa ký hiệu đó và đi ngược lại ở $b$, và nếu không khớp, nó xóa phần còn lại ở $x$ và viết $0$. Khi không còn ký hiệu nào, nó viết $1$. Trạng thái $f$ dịch đầu đọc lên câu trả lời và chuyển sang trạng thái dừng $h$.
 :::
 
-::: proposition prop:turm-palindromes (Các xâu đối xứng là quyết định được)
+::: proposition prop:turm-palindromes (Các xâu đối xứng là quyết định được) {lean="none: chứng minh theo dõi các lần chạy của máy trên mọi đầu vào, và chứng minh này dài"}
 Trên mọi từ $w$ trên $\{ 0, 1 \}$, máy Pal dừng với $1$ dưới đầu đọc nếu $w$ là một xâu đối xứng, với $0$ nếu không, và với mọi ô khác trống. Trên một từ độ dài $n$, lần chạy mất nhiều nhất $\frac{(n + 1)(n + 2)}{2} + 1$ bước, với dấu bằng khi $w$ là một xâu đối xứng.
 :::
 

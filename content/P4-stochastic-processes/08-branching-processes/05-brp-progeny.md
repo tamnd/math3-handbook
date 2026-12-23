@@ -35,7 +35,7 @@ Let $h_i = x_1 + \cdots + x_i$ for $0 \le i \le n$, and $h_{n + i} = h_i - 1$, s
 The condition $x_i \ge -1$ is necessary. The numbers $(-2, 1)$ have the sum $-1$. Both shifts, $(-2, 1)$ and $(1, -2)$, reach $-1$ for the first time at $n = 2$. In the proof, a step of $-2$ can jump over $-1$, so "never at $-1$ before $n$" is not the same as "never below $0$ before $n$".
 :::
 
-::: proposition prop:brp-dwass (Dwass's formula)
+::: proposition prop:brp-dwass (Dwass's formula) {lean="none: the proof needs the coding of the tree by a walk, which is not in Lean yet"}
 For each offspring distribution and each $n \ge 1$,
 $$ \mathbb{P}(N = n) = \frac1n \, \mathbb{P}(S_n = n - 1) . $$
 :::
@@ -52,7 +52,7 @@ $$ \mathbb{P}(N = 2k + 1) = \frac{1}{2k + 1} \binom{2k + 1}{k} p^k (1 - p)^{k + 
 The factor $\frac{1}{2k + 1} \binom{2k + 1}{k} = 1, 1, 2, 5, 14, \ldots$ counts the family trees with $k$ pairs of children, where the older and the younger child are told apart: each such tree has the probability $p^k (1 - p)^{k+1}$. For $p = \frac34$ the first four probabilities are $0.2500$, $0.0469$, $0.0176$ and $0.0082$. Their sum $0.3227$ is already close to $q = \frac13$: a line that dies out does so early.
 :::
 
-::: corollary cor:brp-borel (The Borel law)
+::: corollary cor:brp-borel (The Borel law) {lean="none: the proof rests on the Dwass formula, which is not in Lean yet"}
 For Poisson offspring with the mean $m > 0$,
 $$ \mathbb{P}(N = n) = e^{-mn} \, \frac{(mn)^{n-1}}{n!} , \qquad n = 1, 2, \ldots $$
 The sum of these numbers is $q$, which is 1 for $m \le 1$. For $m < 1$ the mean of $N$ is $\frac{1}{1 - m}$.

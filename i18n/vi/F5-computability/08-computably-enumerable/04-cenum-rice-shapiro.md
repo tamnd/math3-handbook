@@ -1,7 +1,7 @@
 ---
 title: Định lý Rice-Shapiro
 source: content/F5-computability/08-computably-enumerable/04-cenum-rice-shapiro.md
-source_hash: "f5fcd516"
+source_hash: "0d2eb48c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Theo định lý Rice, không tập chỉ số không tầm thường nào quy�
 Một *hàm hữu hạn* là một hàm bộ phận $\theta \colon \mathbb{N} \rightharpoonup \mathbb{N}$ có miền xác định hữu hạn. Với các hàm bộ phận $\theta$ và $\psi$, $\theta \subseteq \psi$ nghĩa là $\psi(x) = \theta(x)$ với mỗi $x$ thuộc miền xác định của $\theta$. Một lớp $\mathcal{C}$ gồm các hàm bộ phận tính được một đối số là *c.e.* nếu tập chỉ số $\{ e : \varphi_e \in \mathcal{C} \}$ của nó là tập c.e.
 :::
 
-::: theorem thm:cenum-rice-shapiro (Định lý Rice-Shapiro)
+::: theorem thm:cenum-rice-shapiro (Định lý Rice-Shapiro) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\mathcal{C}$ là một lớp c.e. gồm các hàm bộ phận tính được. Khi đó với mọi hàm bộ phận tính được $\psi$,
 $$ \psi \in \mathcal{C} \iff \theta \in \mathcal{C} \text{ for some finite } \theta \subseteq \psi . $$
 :::

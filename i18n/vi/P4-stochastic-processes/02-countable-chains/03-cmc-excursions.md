@@ -1,7 +1,7 @@
 ---
 title: Các chuyến đi
 source: content/P4-stochastic-processes/02-countable-chains/03-cmc-excursions.md
-source_hash: "9e59ffe3"
+source_hash: "db6ec345"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Mỗi chuyến đi bắt đầu tại $x$ và không thăm lại $x$. Nó nhận
 Bước ngẫu nhiên phản xạ với $p = 0.4$ xuất phát từ $0$, từ hạt giống numpy $3$. (a) $120$ bước đầu tiên, với các chuyến đi từ $0$ được tô bóng lần lượt. Một chuyến đi độ dài $1$ là một bước từ $0$ sang $0$. (b) Tần suất các độ dài của $20\,000$ chuyến đi đầu tiên của một quỹ đạo (các cột), so với phân phối của độ dài (các chấm). Hai bên chênh nhau nhiều nhất $0.01$.
 :::
 
-::: proposition prop:cmc-excursions-iid (Các chuyến đi độc lập cùng phân phối)
+::: proposition prop:cmc-excursions-iid (Các chuyến đi độc lập cùng phân phối) {lean="none: chứng minh cần tính Markov mạnh cho xích, mà Mathlib không có"}
 Cho $x$ là một trạng thái hồi quy. Dưới $\mathbb{P}_x$, các chuyến đi $E_1, E_2, \ldots$ từ $x$ độc lập, và chúng đều có phân phối của $E_1$. Nói riêng, các độ dài $L_1, L_2, \ldots$ là i.i.d. với phân phối của $\tau_x^+$.
 :::
 

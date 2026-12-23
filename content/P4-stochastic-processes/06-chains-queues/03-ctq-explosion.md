@@ -4,7 +4,7 @@ title: Explosion
 
 The mean of the holding time in $x$ is $1 / q(x)$. We compare $\zeta$ with the sum of these means along the jump chain, and set $1/0 = \infty$.
 
-::: theorem thm:ctq-explosion (Explosion and the jump chain)
+::: theorem thm:ctq-explosion (Explosion and the jump chain) {lean="none: the criterion that the sum of the inverse jump rates is infinite needs the Laplace transform of the holding times, which is not in Lean yet"}
 Let $R = \sum_{n=0}^{\infty} 1 / q(Y_n)$. For each initial law, the events $\{\zeta < \infty\}$ and $\{R < \infty\}$ differ by a null set. So the chain explodes with positive probability exactly when $R < \infty$ with positive probability.
 :::
 
@@ -18,7 +18,7 @@ $$ \mathbb{E}[e^{-\zeta}] = \prod_{n=0}^{\infty} \Big( 1 + \frac{1}{q(y_n)} \Big
 since a product of factors $1 + a_n$ with $a_n \ge 0$ is at least $1 + \sum_n a_n$. So $e^{-\zeta} = 0$ almost surely.
 :::
 
-::: proposition prop:ctq-nonexplosion (Conditions against explosion)
+::: proposition prop:ctq-nonexplosion (Conditions against explosion) {lean="none: the proof rests on the explosion criterion through the jump chain, which is not in Lean yet"}
 The chain from $x$ does not explode, almost surely, in each of these cases:
 
 1. the rates are bounded, $\sup_y q(y) < \infty$, in particular if $S$ is finite;
@@ -41,7 +41,7 @@ Eight simulated paths of the pure birth chain with the rates $n^2$ from $1$, fro
 
 The number $N_t$ in the Yule process from $1$ has a geometric law with the mean $e^t$ (@exr:ctq-yule-geometric). Its paths grow like $e^t$ with a random factor.
 
-::: proposition prop:ctq-yule (Growth of the Yule process)
+::: proposition prop:ctq-yule (Growth of the Yule process) {lean="none: the law of the Yule process needs the forward equations, which are not in Lean yet"}
 Let $N$ be the Yule process of rate $1$ from $1$. Then $e^{-t} N_t \to W$ almost surely as $t \to \infty$, where $W \sim \operatorname{Exp}(1)$.
 :::
 

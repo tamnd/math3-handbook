@@ -1,7 +1,7 @@
 ---
 title: Khe phổ
 source: content/P4-stochastic-processes/04-mixing-first-look/06-mixt-spectral.md
-source_hash: "47be3461"
+source_hash: "7a3162e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ A(x, y) = \sqrt{\pi(x)} \, P(x, y) \, \frac{1}{\sqrt{\pi(y)}} $$ {#eq:mixt-sy
 là đối xứng, vì $\sqrt{\pi(x)/\pi(y)} \, P(x, y) = \sqrt{\pi(y)/\pi(x)} \, P(y, x)$. Theo định lý phổ của A1 (@thm:spectral-real), $A$ có các trị riêng thực và một cơ sở trực chuẩn $\mathbf{q}_1, \ldots, \mathbf{q}_N$ gồm các vectơ riêng. Khi đó các hàm $f_j(x) = \mathbf{q}_j(x)/\sqrt{\pi(x)}$ thỏa mãn
 $$ P f_j = \lambda_j f_j , \qquad \langle f_i, f_j \rangle_\pi = \mathbf{1}_{\{i = j\}} . $$ {#eq:mixt-eigenbasis}
 
-::: lemma lem:mixt-eigenvalues-range (Các trị riêng nằm ở đâu)
+::: lemma lem:mixt-eigenvalues-range (Các trị riêng nằm ở đâu) {lean="none: chứng minh cần định lý phổ cho tích trong có trọng số theo phân phối dừng, mà Lean chưa có"}
 Cho $P$ tối giản và khả nghịch. Khi đó mọi trị riêng của nó đều thực và nằm trong $[-1, 1]$. Trị riêng 1 là đơn, với các hàm hằng là hàm riêng. Nếu $P$ không tuần hoàn thì $-1$ không phải là trị riêng. Nếu $P$ lười thì không có trị riêng nào âm.
 :::
 
@@ -52,7 +52,7 @@ Khai triển hàm $y \mapsto \mathbf{1}_{\{y = z\}}/\pi(z)$ theo cơ sở $f_1, 
 $$ \frac{P^t(x, z)}{\pi(z)} = \sum_{j = 1}^N \lambda_j^t f_j(x) f_j(z) = 1 + \sum_{j = 2}^N \lambda_j^t f_j(x) f_j(z) . $$ {#eq:mixt-expansion}
 Ở đây $f_1 = 1$. Với $t = 0$ và $x = z$, ta được $\sum_j f_j(x)^2 = \frac{1}{\pi(x)}$.
 
-::: theorem thm:mixt-spectral-bounds (Thời gian hồi phục và thời gian trộn)
+::: theorem thm:mixt-spectral-bounds (Thời gian hồi phục và thời gian trộn) {lean="none: chứng minh cần khai triển theo các vectơ riêng cho tích trong có trọng số, mà Lean chưa có"}
 Cho $P$ tối giản, không tuần hoàn và khả nghịch, đặt $\pi_{\min} = \min_x \pi(x)$, và cho $0 < \varepsilon < \frac12$. Khi đó
 $$ (t_{\mathrm{rel}} - 1) \log \frac{1}{2 \varepsilon} \le t_{\mathrm{mix}}(\varepsilon) \le \Big\lceil t_{\mathrm{rel}} \log \frac{1}{\varepsilon \, \pi_{\min}} \Big\rceil . $$
 :::
@@ -73,7 +73,7 @@ Hai cận khác nhau một thừa số $\log(1/\pi_{\min})$, sai khác hằng s�
 
 Hai bước ngẫu nhiên của Mục 4.3 có các trị riêng dưới dạng tường minh (@fig:mixt-spectrum).
 
-::: proposition prop:mixt-eigenvalues (Các trị riêng của chu trình và siêu lập phương)
+::: proposition prop:mixt-eigenvalues (Các trị riêng của chu trình và siêu lập phương) {lean="none: phổ của chu trình và của siêu lập phương cần các đặc trưng của nhóm, mà Lean chưa có"}
 
 1. Bước đi lười trên $\mathbb{Z}_n$, $n \ge 3$, có các trị riêng $\frac12 (1 + \cos \frac{2 \pi k}{n})$ với $k = 0, \ldots, n - 1$. Vậy $\gamma = \gamma_* = \frac12 (1 - \cos \frac{2 \pi}{n})$, và
 $$ \frac{n^2}{\pi^2} \le t_{\mathrm{rel}} \le \frac{n^2}{4} . $$
@@ -105,7 +105,7 @@ Lấy $\varepsilon = \frac14$ và các bước đi lười trên chu trình 20 t
 Với chu trình, cận dưới gần với giá trị thật, vì có ít trị riêng gần 1. Với siêu lập phương, có $20$ trị riêng bằng $\lambda_2$, và phép ghép cặp thắng. Một cận dùng tất cả các trị riêng thay cho $\lambda_*$ cho 45 (@exr:mixt-l2).
 :::
 
-::: algorithm alg:mixt-gap (Khe phổ bằng phương pháp lũy thừa)
+::: algorithm alg:mixt-gap (Khe phổ bằng phương pháp lũy thừa) {lean="none: chứng minh rằng phương pháp lũy thừa đúng cần khai triển theo các vectơ riêng, mà Lean chưa có"}
 Hàm này áp dụng lặp đi lặp lại ma trận $\frac12 (I + A)$ lên một vectơ ngẫu nhiên, với $A$ của @eq:mixt-symmetrized, và loại bỏ phần dọc theo vectơ riêng $\sqrt \pi$ của trị riêng 1. Các trị riêng của $\frac12 (I + A)$ không âm, nên vectơ quay về phía vectơ riêng của $\lambda_2$ chứ không về phía vectơ riêng của $\lambda_N$. Ước lượng của $\lambda_2$ là một [[rayleigh-quotient|thương Rayleigh]] của $A$ trên phần bù của $\sqrt \pi$, nên nó không bao giờ lớn hơn $\lambda_2$.
 
 ```go file=examples/P4/mixing/mixing.go region=gap
