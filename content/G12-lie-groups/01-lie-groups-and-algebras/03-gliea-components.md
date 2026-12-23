@@ -11,7 +11,7 @@ The first column $(a, c)$ of the matrices of two groups. (a) $O(2)$: two circles
 :::
 
 ::: definition def:gliea-identity-component (Identity component)
-The **identity component** $G_0$ of a Lie group $G$ is the [[connected-component|connected component]] of $G$ that contains $e$.
+The **identity component** $G_0$ of a Lie group $G$ is the connected component of $G$ that contains $e$.
 :::
 
 ::: proposition prop:gliea-components (Components and normal subgroups)
