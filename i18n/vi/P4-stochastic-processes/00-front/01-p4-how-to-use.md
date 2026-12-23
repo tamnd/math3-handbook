@@ -29,7 +29,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 - phân loại một quá trình phân nhánh, tính xác suất tuyệt chủng và tổng số con cháu của nó, và xấp xỉ một dịch bệnh bằng một quá trình phân nhánh;
 - dựng một quá trình Gauss từ hàm hiệp phương sai của nó, tìm độ đo phổ và khai triển Karhunen-Loève của nó, và dự báo bằng hồi quy quá trình Gauss;
 - dựng chuyển động Brown theo ba cách, và chứng minh định lý Kolmogorov-Chentsov;
-- chứng minh luật Blumenthal, môđun liên tục Lévy và luật logarit lặp cho chuyển động Brown;
+- chứng minh luật Blumenthal, môđun liên tục Lévy và luật lôgarit lặp cho chuyển động Brown;
 - dùng phép dừng tùy chọn trong thời gian liên tục, tính Markov mạnh và nguyên lý phản xạ để tính phân phối của các cực đại, các thời điểm chạm mức và các không điểm cuối cùng;
 - chứng minh nguyên lý bất biến Donsker bằng tính chặt và một lần nữa bằng phép nhúng Skorokhod, và dùng nó để tìm các phân phối giới hạn của các bước ngẫu nhiên.
 
@@ -87,9 +87,9 @@ Phần II, các Chương 2 đến 4, nghiên cứu các xích trên một tập 
 
 Phần III, các Chương 5 đến 8, nghiên cứu các bước nhảy, các hàng đợi và các quần thể. Chương 5 dựng các quá trình điểm Poisson trên các không gian tổng quát, với phép ánh xạ, phép tỉa, phép đánh dấu và định lý Campbell. Chương 6 dựng các xích thời gian liên tục trên một tập đếm được từ ma trận Q của chúng, với sự bùng nổ, định lý ergodic, các hàng đợi nhiều người phục vụ và các mạng hàng đợi. Chương 7 chứng minh các định lý đổi mới và dùng chúng cho các hàng đợi và cho định lý giới hạn trung tâm cho xích. Chương 8 nghiên cứu các quá trình phân nhánh, tính tới hạn của chúng, tổng số con cháu, trường hợp nhiều loại và các dịch bệnh.
 
-Phần IV, các Chương 9 đến 12, nghiên cứu các quá trình Gauss và chuyển động Brown. Chương 9 dựng các quá trình Gauss từ các hàm hiệp phương sai, với quá trình Ornstein-Uhlenbeck, cầu Brown, khai triển Karhunen-Loève và hồi quy quá trình Gauss. Chương 10 dựng chuyển động Brown bằng định lý Kolmogorov-Chentsov và bằng chuỗi Wiener. Chương 11 chứng minh các tính chất quỹ đạo: luật Blumenthal, môđun Lévy, luật logarit lặp và tập không điểm. Chương 12 chứng minh phép dừng tùy chọn trong thời gian liên tục, tính Markov mạnh, nguyên lý phản xạ và công thức Dynkin.
+Phần IV, các Chương 9 đến 12, nghiên cứu các quá trình Gauss và chuyển động Brown. Chương 9 dựng các quá trình Gauss từ các hàm hiệp phương sai, với quá trình Ornstein-Uhlenbeck, cầu Brown, khai triển Karhunen-Loève và hồi quy quá trình Gauss. Chương 10 dựng chuyển động Brown bằng định lý Kolmogorov-Chentsov và bằng chuỗi Wiener. Chương 11 chứng minh các tính chất quỹ đạo: luật Blumenthal, môđun Lévy, luật lôgarit lặp và tập không điểm. Chương 12 chứng minh phép dừng tùy chọn trong thời gian liên tục, tính Markov mạnh, nguyên lý phản xạ và công thức Dynkin.
 
-Phần V, Chương 13, chứng minh nguyên lý bất biến Donsker, cột mốc của cuốn sách. Nó chứng minh tính chặt trong $C[0, 1]$, đưa ra các ứng dụng của nguyên lý, dựng phép nhúng Skorokhod, và chứng minh luật logarit lặp cho các tổng.
+Phần V, Chương 13, chứng minh nguyên lý bất biến Donsker, cột mốc của cuốn sách. Nó chứng minh tính chặt trong $C[0, 1]$, đưa ra các ứng dụng của nguyên lý, dựng phép nhúng Skorokhod, và chứng minh luật lôgarit lặp cho các tổng.
 
 ## Các lộ trình đọc
 

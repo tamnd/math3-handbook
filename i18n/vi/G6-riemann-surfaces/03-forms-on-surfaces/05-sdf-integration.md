@@ -57,7 +57,7 @@ Cho $\omega$ là một $1$-dạng đóng trên $X$ và $c \in H_1(X, \mathbb{Z})
 Hai dạng $\omega$ và $\omega + dF$ có cùng các chu kỳ. Theo @thm:drc-de-rham, các chu kỳ xác định lớp của $\omega$ trong đối đồng điều de Rham với hệ số phức, và mỗi đồng cấu $H_1(X, \mathbb{Z}) \to \mathbb{C}$ là ánh xạ chu kỳ của một dạng đóng. Trên một mặt compact, nếu mọi chu kỳ của $\omega \in \Omega(X)$ đều bằng $0$ thì $\omega = dF$ với $F$ chỉnh hình trên $X$, nên $F$ là hằng số (@thm:rsurf-compact-constant) và $\omega = 0$.
 
 ::: example ex:sdf-torus-periods (Các chu kỳ của $dz$ trên một xuyến)
-Cho $X = \mathbb{C}/\Lambda$. Một đường đi kín $\gamma$ tại $[0]$ nâng lên thành một đường đi $\tilde{\gamma}$ trong $\mathbb{C}$ từ $0$ đến một $\lambda \in \Lambda$ nào đó, và $\int_\gamma dz = \int_{\tilde{\gamma}} dz = \lambda$. Mỗi $\lambda$ đều xuất hiện. Vậy tập các chu kỳ của $dz$ là lưới $\Lambda$, và ta có thể khôi phục xuyến từ vi phân chỉnh hình của nó. Ánh xạ chu kỳ là một đẳng cấu $H_1(X, \mathbb{Z}) \to \Lambda$, nên hai vòng có cùng $\lambda$ thì đồng điều với nhau (@fig:sdf-cycles).
+Cho $X = \mathbb{C}/\Lambda$. Một đường đi kín $\gamma$ tại $[0]$ nâng lên thành một đường đi $\tilde{\gamma}$ trong $\mathbb{C}$ từ $0$ đến một $\lambda \in \Lambda$ nào đó, và $\int_\gamma dz = \int_{\tilde{\gamma}} dz = \lambda$. Mỗi $\lambda$ đều xuất hiện. Vậy tập các chu kỳ của $dz$ là dàn $\Lambda$, và ta có thể khôi phục xuyến từ vi phân chỉnh hình của nó. Ánh xạ chu kỳ là một đẳng cấu $H_1(X, \mathbb{Z}) \to \Lambda$, nên hai vòng có cùng $\lambda$ thì đồng điều với nhau (@fig:sdf-cycles).
 :::
 
 ::: figure fig:sdf-cycles {fig=g6-sdf-cycles width=0.9}
@@ -72,7 +72,7 @@ $$ \int_{e_1}^\infty \frac{dx}{\sqrt{(x - e_1)(x - e_2)(x - e_3)}} = \int_0^\inf
 Với $y^2 = x^3 - x$, các nghiệm là $1, 0, -1$, và tích phân bằng $\pi/M(\sqrt{2}, 1)$. Ba bước từ $(a_0, b_0) = (\sqrt{2}, 1)$ cho $a_3 = 1.1981402348$ và $b_3 = 1.1981402347$. Vậy $M(\sqrt{2}, 1) = 1.19814023 \ldots$, tích phân bằng $2.62205755 \ldots$, và chu kỳ thực là $\varpi_1 = 5.24411510 \ldots$ (@fig:sdf-agm).
 
 ::: figure fig:sdf-agm {fig=g6-sdf-agm width=0.95}
-(a) Các điểm thực của $y^2 = x^3 - x$. Nhánh nằm trên $x \geq 1$ khép lại tại $\infty$, và tích phân của $dx/y$ dọc nhánh này là chu kỳ thực. (b) Các trung bình $a_n$ và $b_n$ xuất phát từ $a_0 = \sqrt{2}$ và $b_0 = 1$. (c) Khoảng cách $a_n - b_n$ trên thang logarit. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
+(a) Các điểm thực của $y^2 = x^3 - x$. Nhánh nằm trên $x \geq 1$ khép lại tại $\infty$, và tích phân của $dx/y$ dọc nhánh này là chu kỳ thực. (b) Các trung bình $a_n$ và $b_n$ xuất phát từ $a_0 = \sqrt{2}$ và $b_0 = 1$. (c) Khoảng cách $a_n - b_n$ trên thang lôgarit. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
 :::
 
 ::: algorithm alg:sdf-agm (Chu kỳ của một đa thức bậc ba có ba nghiệm thực) {lean="none: Mathlib không có trung bình cộng-nhân và không có liên hệ giữa nó với các tích phân eliptic"}

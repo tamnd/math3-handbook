@@ -10,7 +10,11 @@ from s3kit import check, group
 R = 0.5
 
 
-@figure("s3-eqg-one-zero", size=(FULL, 1.3), panels=3, ratios=(0.55, 1.6, 1.0))
+ALT = ("Three panels with a multiplication under each. (a) 1 times 5: one small plate with 5 cakes. (b) 5 times 1: "
+       "5 plates in a row with 1 cake on each. (c) 3 times 0: 3 empty plates.")
+
+
+@figure("s3-eqg-one-zero", size=(FULL, 1.3), panels=3, ratios=(0.55, 1.6, 1.0), alt=ALT)
 def one_zero(a, b, c):
     for p in (a, b, c):
         kid(p)

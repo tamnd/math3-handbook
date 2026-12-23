@@ -12,7 +12,12 @@ BEN = LAN - MORE
 U = 0.11
 
 
-@figure("s2-bar-opening", size=(FULL, 1.9), panels=2, ratios=(0.75, 1.25))
+ALT = ("(a) The story: Lan, with two buns, and Ben, in a cap, stand side by side; under Lan is written 52 cards and "
+       "under Ben ? cards. (b) The bar model: Lan's bar shows 52 and is longer; Ben's bar below has a question "
+       "mark, and a dashed box after it, with a brace under it, shows 17.")
+
+
+@figure("s2-bar-opening", size=(FULL, 1.9), panels=2, ratios=(0.75, 1.25), alt=ALT)
 def opening(a, b):
     kid(a)
     kid(b)

@@ -10,7 +10,11 @@ from s3kit import check
 STEP, R = 0.5, 0.17
 
 
-@figure("s3-trn-turn", size=(FULL, 2.0), panels=2, ratios=(1.5, 1))
+ALT = ("(a) 3 rows of 7: a wide array of counters in a frame. (b) 7 rows of 3: the same counters in a tall, narrow "
+       "frame.")
+
+
+@figure("s3-trn-turn", size=(FULL, 2.0), panels=2, ratios=(1.5, 1), alt=ALT)
 def turn(a, b):
     kid(a)
     kid(b)

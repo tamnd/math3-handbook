@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/solutions.md
-source_hash: "cf1b6ea1"
+source_hash: "552af31f"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:msf-catenoid-isothermal
-1. Ta có $\mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0)$ và $\mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1)$. Vậy $E = a^2\cosh^2(z/a)$, $F = 0$ và $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Khi đó $E = G$ khi và chỉ khi $a = 1$.
+1. Ta có
+$$ \begin{gathered} \mathbf{x}_u = (-a\cosh(z/a)\sin u, a\cosh(z/a)\cos u, 0) , \\ \mathbf{x}_z = (\sinh(z/a)\cos u, \sinh(z/a)\sin u, 1) . \end{gathered} $$
+Vậy $E = a^2\cosh^2(z/a)$, $F = 0$ và $G = 1 + \sinh^2(z/a) = \cosh^2(z/a)$. Khi đó $E = G$ khi và chỉ khi $a = 1$.
 2. Với $z = av$ bản đồ là $a(\cosh v\cos u, \cosh v\sin u, v)$, tức bản đồ $\mathbf{c}$ của @exr:msf-catenoid-harmonic nhân với $a$. Vậy $E = G = a^2\cosh^2 v$ và $F = 0$.
 3. Bản đồ $\mathbf{x}(u, \zeta(v))$ có $E = \rho(\zeta)^2$, $F = 0$ và $G = (1 + \rho'(\zeta)^2)\zeta'^2$. Nó đẳng nhiệt khi $\zeta' = \rho(\zeta)/\sqrt{1 + \rho'(\zeta)^2}$.
 :::
@@ -93,7 +95,7 @@ reviewed_by: ""
 ::: solution exr:msf-catenoid-proof
 1. Với $w = \sqrt{1 + \rho'^2}$, $(\rho/w)' = \rho'/w - \rho\rho'\rho''/w^3 = \rho'(w^2 - \rho\rho'')/w^3 = 0$.
 2. Hằng số là $a = \rho/w > 0$. Khi đó $\rho^2 = a^2(1 + \rho'^2)$, nên $\rho'^2 = (\rho^2 - a^2)/a^2$.
-3. Phương trình cho $\rho'' = (1 + \rho'^2)/\rho > 0$, nên $\rho'$ tăng chặt và bằng $0$ tại nhiều nhất một điểm $z_0$. Theo câu 2, $\rho = a$ đúng tại nơi $\rho' = 0$. Trên một khoảng nơi $\rho' > 0$, $dz = a \, d\rho/\sqrt{\rho^2 - a^2}$, nên $z - b = a\operatorname{arcosh}(\rho/a)$ và $\rho = a\cosh((z - b)/a)$. Nơi $\rho' < 0$ cùng phép tính cho $\rho = a\cosh((z - b')/a)$ với $z < b'$. Nếu $z_0$ tồn tại, cả hai công thức cho $\rho = a$ tại $z_0$, nên $b = b' = z_0$.
+3. Phương trình cho $\rho'' = (1 + \rho'^2)/\rho > 0$, nên $\rho'$ tăng ngặt và bằng $0$ tại nhiều nhất một điểm $z_0$. Theo câu 2, $\rho = a$ đúng tại nơi $\rho' = 0$. Trên một khoảng nơi $\rho' > 0$, $dz = a \, d\rho/\sqrt{\rho^2 - a^2}$, nên $z - b = a\operatorname{arcosh}(\rho/a)$ và $\rho = a\cosh((z - b)/a)$. Nơi $\rho' < 0$ cùng phép tính cho $\rho = a\cosh((z - b')/a)$ với $z < b'$. Nếu $z_0$ tồn tại, cả hai công thức cho $\rho = a$ tại $z_0$, nên $b = b' = z_0$.
 4. Trên mặt dây xích $r = a\cosh(z/a)$ độ cong là $K = -1/(a^2\cosh^4(z/a)) = -a^2/r^4$. Gần một điểm nơi mảnh mặt phẳng gặp mảnh mặt dây xích, $r$ vẫn bị chặn, nên $K \le -\delta < 0$ ở phía mặt dây xích, trong khi $K = 0$ ở phía mặt phẳng. Điều này mâu thuẫn với tính liên tục của $K$.
 :::
 

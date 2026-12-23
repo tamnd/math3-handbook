@@ -66,7 +66,7 @@ return nums, target
 Các phép kiểm thử kiểm tra phép quy dẫn bằng một phép tìm kiếm trên mọi tập con. Chú ý kích thước của đích: nó có $n + m$ chữ số, nên $t \ge 10^{n+m-1}$. Trên các thể hiện này bảng của Chương 8, với $O(kt)$ bước, tốn thời gian mũ. Vậy @thm:ckl-subset-sum không mâu thuẫn với thuật toán [[pseudo-polynomial-time|giả đa thức]] (@def:dyp-pseudo-polynomial). Tính khó cần các số có nhiều chữ số. Nếu các số được viết ở dạng đơn phân, hoặc bị chặn bởi một đa thức theo $k$, bảng chạy trong thời gian đa thức. @fig:ckl-pseudo-polynomial so sánh hai loại cận.
 
 ::: figure fig:ckl-pseudo-polynomial {fig=d12-ckl-pseudo-polynomial width=0.85}
-Số bước của bảng tổng tập con, $n \cdot 2^b$ với $n = 20$ số $b$ bit, so với kích thước $n b$ của đầu vào và bình phương của nó, trên thang logarit. Bảng chạy nhanh khi $b$ vào khoảng $\log_2 n$ và chậm khi $b$ tăng như $n$.
+Số bước của bảng tổng tập con, $n \cdot 2^b$ với $n = 20$ số $b$ bit, so với kích thước $n b$ của đầu vào và bình phương của nó, trên thang lôgarit. Bảng chạy nhanh khi $b$ vào khoảng $\log_2 n$ và chậm khi $b$ tăng như $n$.
 :::
 
 Các bài toán khác của chương này vẫn là NP-đầy đủ khi mọi số trong chúng đều nhỏ. Các bài toán như vậy được gọi là NP-đầy đủ theo nghĩa mạnh [@garey1979]. Tổng tập con không thuộc loại này, trừ khi $\mathrm{P} = \mathrm{NP}$, vì bảng của nó chạy trong thời gian đa thức với các số nhỏ.

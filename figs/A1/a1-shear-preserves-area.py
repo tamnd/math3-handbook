@@ -14,7 +14,12 @@ assert VT == (3.5, 2) and V[1] == VT[1] == 2
 assert det2(U, V) == det2(U, VT) == 6
 
 
-@figure("a1-shear-preserves-area", size=(3.2, 1.8))
+ALT = ("Arrows u along the bottom and v from its start span a grey parallelogram; a tinted one on u and the long "
+       "arrow v + t u shares the base. Both tips lie on one dashed line parallel to u, and a mark at the right "
+       "gives the height 2.")
+
+
+@figure("a1-shear-preserves-area", size=(3.2, 1.8), alt=ALT)
 def shear(c):
     c.view(-0.5, 7.0, -0.5, 2.6)
     c.line((-0.5, 2), (7.0, 2), color="muted", dash="dashed")

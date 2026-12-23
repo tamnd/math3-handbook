@@ -2,3 +2,5 @@
 (a)~model: (a)~mô hình
 (b)~view: (b)~góc nhìn
 (c)~screen: (c)~màn hình
+alt:
+  a1-graphics-pipeline: (a) Hình lập phương khung dây trên các trục x, y, z, các cạnh khuất vẽ nét chấm. (b) Một chấm ghi camera với các trục x, y và âm z; các tia mảnh nối nó với các đỉnh của hình lập phương, mặt gần nó nhất được tô màu. (c) Hình lập phương vẽ phối cảnh, mặt gần tô màu và lớn, mặt xa nhỏ.

@@ -2,13 +2,13 @@
 title: Siegel's theorem and the Siegel-Walfisz theorem
 ---
 
-Chapter 5 shares the primes in a fair way: each class $a$ modulo $q$ with $\gcd(a, q) = 1$ gets the part $\frac{1}{\varphi(q)}$ of them. But that theorem fixes $q$ first and then lets $x$ grow. Many problems cannot wait. They need the primes in the classes modulo $q = 1000$ or $q = \log^5 x$ at the same moment when $x$ is reached.
+Chapter 5 shares the primes in a fair way: each class $a$ modulo $q$ with $\gcd(a, q) = 1$ gets the part $\frac{1}{\varphi(q)}$ of them. But that theorem fixes $q$ first and then lets $x$ grow. Many problems cannot wait. They need the primes in the classes modulo $q = 1000$ or $q = \log^5 x$ as soon as $x$ is this large.
 
 ::: figure fig:ansg-opening {fig=t3-ansg-opening width=0.95}
 The function $\psi(x; 163, a)$ minus its share $\frac{x}{162}$, for all $162$ classes $a$ and $10^3 \le x \le 10^6$ (thin lines). The thick line is the class $a = 1$, and the dashed lines are $\pm \sqrt x$. No class leaves the dashed region here.
 :::
 
-How large may $q$ be, compared with $x$, if we want the equal share with a small error? The computation in @fig:ansg-opening is far better than what anyone can prove. The proof has one enemy, the exceptional zero of Chapter 6. Siegel found in 1935 how to push this zero away from $1$, and he paid with a constant that his proof does not let us compute.
+How large may $q$ be, compared with $x$, if we want the equal share with a small error? The computation in @fig:ansg-opening is far better than what anyone can prove. The proof has one obstacle, the exceptional zero of Chapter 6. Siegel found in 1935 how to push this zero away from $1$, but with a constant that his proof does not let us compute.
 
 ## Goals
 

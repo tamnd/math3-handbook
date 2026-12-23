@@ -13,7 +13,7 @@ Hệ số của $1/z$ trong chuỗi Laurent của một vi phân không phụ th
 ::: definition def:sdf-residue (Thặng dư của một vi phân)
 Cho $p \in X$, và cho $\omega$ là một vi phân chỉnh hình trên $U \setminus \{ p \}$ với $U$ là một lân cận của $p$. Cho $z$ là một bản đồ có tâm tại $p$ và $\omega = f(z) \, dz$ với chuỗi Laurent $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ trên $0 < |z| < r$. **Thặng dư của vi phân phân hình** $\omega$ tại $p$ là
 $$ \operatorname{Res}_p \omega = c_{-1} . $$ {#eq:sdf-residue}
-Ta dùng cùng định nghĩa này khi $p$ là một điểm bất thường cốt yếu.
+Ta dùng cùng định nghĩa này khi $p$ là một điểm kỳ dị cốt yếu.
 :::
 
 ::: proposition prop:sdf-residue-chart (Thặng dư không phụ thuộc vào bản đồ) {lean="none: Mathlib không có quy tắc đổi các hệ số Laurent dưới một phép đổi tọa độ chỉnh hình"}

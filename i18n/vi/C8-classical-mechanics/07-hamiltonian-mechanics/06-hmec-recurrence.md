@@ -28,7 +28,7 @@ Cho $D \subseteq \mathbb{R}^d$ mở và bị chặn. Cho $\Phi \colon D \to D$ �
 
 Vì $U$ là một tập mở bất kỳ, các điểm $y$ của phần 2 trù mật trong $D$. Định lý không nói rằng mọi điểm đều quay lại. Poincaré đã nói nhiều hơn: các điểm chỉ quay lại $U$ hữu hạn lần là ngoại lệ [@poincare1890, §8]. Phát biểu đó cần một độ đo của những tập không nhất thiết đo được Jordan, và N6 có nó.
 
-Chứng minh chỉ dùng thể tích, chặn $V$, và việc $\Phi$ liên tục và đơn ánh. Vậy nó cũng dùng được trên một xuyến hay một hình trụ, với thể tích của một miền chứa $D$ thay cho hình hộp.
+Chứng minh chỉ dùng thể tích, cận $V$, và việc $\Phi$ liên tục và đơn ánh. Vậy nó cũng dùng được trên một xuyến hay một hình trụ, với thể tích của một miền chứa $D$ thay cho hình hộp.
 
 ::: example ex:hmec-torus (Một phép tịnh tiến của xuyến)
 Trên xuyến vuông $\mathbb{R}^2/\mathbb{Z}^2$ có diện tích $1$ cho $\Phi(x, y) = (x + \sqrt2 - 1,\ y + \sqrt3 - 1)$. Một đĩa có bán kính $0.07$ có diện tích $0.0154$, và $1/0.0154$ nằm giữa $64$ và $65$. Vậy theo lập luận của phần 1, đĩa gặp một trong $64$ ảnh đầu tiên của nó. Thực ra nó gặp ảnh thứ $34$ của nó lần đầu tiên, như khung (a) của @fig:hmec-recurrence cho thấy. Với ánh xạ $\Phi(x, y) = (2x + y, x + y)$ của xuyến, một đĩa bị kéo dài ra, nhưng diện tích của nó giữ nguyên. Vậy nó cũng gặp một trong $64$ ảnh đầu tiên của nó.
@@ -54,7 +54,7 @@ Cả hai giả thiết đều quan trọng. Với điểm tự do $H = \frac12p^
 
 Đặt $100$ phân tử vào nửa trái của một chiếc hộp, rồi bỏ vách ngăn ở giữa đi. Chất khí lấp đầy hộp. Ta không thấy nó quay về. Nhưng các phân tử lập thành một hệ Hamilton. Giả sử các thành hộp được mô tả bằng một thế năng trơn tăng không bị chặn ở gần thành, và các lực giữa các phân tử có một thế năng trơn và bị chặn dưới. Khi đó các vị trí ứng với một năng lượng cho trước cách các thành một khoảng bị chặn dưới, và các động lượng bị chặn. Vậy hệ quả áp dụng được: gần mỗi trạng thái có mọi phân tử ở bên trái, có một trạng thái quay lại gần chính nó vô hạn lần.
 
-Không có mâu thuẫn nào, vì định lý không cho một thời gian hữu ích nào. Chặn $V/a^d$ của nó là số khối lập phương nhỏ trong một không gian có $600$ chiều. Một mô hình cho thấy cỡ của những số như vậy. Giả sử cứ mỗi giây một lần, mỗi phân tử ở bên trái với xác suất $\frac12$, độc lập với các phân tử khác. Khi đó trung bình cứ $2^{100} \approx 1.27 \times 10^{30}$ giây, hay khoảng $4 \times 10^{22}$ năm, mới có một lần tất cả ở bên trái. Con số này thuộc về mô hình tung đồng xu. Định lý không cho nó.
+Không có mâu thuẫn nào, vì định lý không cho một thời gian hữu ích nào. Cận $V/a^d$ của nó là số khối lập phương nhỏ trong một không gian có $600$ chiều. Một mô hình cho thấy cỡ của những số như vậy. Giả sử cứ mỗi giây một lần, mỗi phân tử ở bên trái với xác suất $\frac12$, độc lập với các phân tử khác. Khi đó trung bình cứ $2^{100} \approx 1.27 \times 10^{30}$ giây, hay khoảng $4 \times 10^{22}$ năm, mới có một lần tất cả ở bên trái. Con số này thuộc về mô hình tung đồng xu. Định lý không cho nó.
 
 ::: check chk:hmec-recurrence
 1. Định lý hồi quy có áp dụng được cho phép tịnh tiến $x \mapsto x + 1$ của đường thẳng không? Giả thiết nào không thỏa mãn?

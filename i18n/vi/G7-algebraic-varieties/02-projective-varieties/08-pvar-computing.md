@@ -1,7 +1,7 @@
 ---
 title: "Đếm điểm"
 source: content/G7-algebraic-varieties/02-projective-varieties/08-pvar-computing.md
-source_hash: "993fcc17"
+source_hash: "cf65c92d"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Hình này được gọi là *mặt phẳng Fano*. Đường tròn là đườn
 
 Một đường conic trên $\mathbb{F}_q$ có bao nhiêu điểm? Đường conic $xz = y^2$ có $q + 1$ điểm, vì @prop:pvar-conic-line đúng trên mọi trường. @thm:pvar-quadrics không chuyển con số này sang các đường conic hạng $3$ khác trên $\mathbb{F}_q$, vì chứng minh của nó lấy các căn bậc hai.
 
-::: proposition prop:pvar-count-conic (Các điểm của một đường conic hạng 3)
+::: proposition prop:pvar-count-conic (Các điểm của một đường conic hạng 3) {lean="none: Mathlib has the number of solutions of quadratic equations over finite fields only through Gauss sums, not the q + 1 points of a conic in P^2"}
 Cho $q$ lẻ, và cho $Q(x, y, z)$ là một dạng bậc $2$ và hạng $3$ trên $\mathbb{F}_q$. Khi đó đường conic $Q = 0$ có đúng $q + 1$ điểm trong $\mathbb{P}^2(\mathbb{F}_q)$.
 :::
 

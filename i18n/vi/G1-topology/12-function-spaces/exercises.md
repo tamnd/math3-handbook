@@ -31,7 +31,7 @@ Cho $C \subseteq \mathbb{R}^n$ lồi và $X$ là một không gian tôpô. Chứ
 :::
 
 ::: exercise exr:fsp-lean {level=2 lean=true}
-Trong Lean với Mathlib, chứng minh rằng phép định giá $C(X, Y) \times X \to Y$ liên tục khi $X$ là một không gian compact địa phương, rằng một ánh xạ liên tục $X \times Y \to Z$ cho một ánh xạ liên tục $X \to C(Y, Z)$, và chiều ngược lại khi $Y$ compact địa phương. In ra các tiên đề mà các chứng minh sử dụng.
+Trong Lean với Mathlib, chứng minh rằng phép lấy giá trị $C(X, Y) \times X \to Y$ liên tục khi $X$ là một không gian compact địa phương, rằng một ánh xạ liên tục $X \times Y \to Z$ cho một ánh xạ liên tục $X \to C(Y, Z)$, và chiều ngược lại khi $Y$ compact địa phương. In ra các tiên đề mà các chứng minh sử dụng.
 :::
 
 ::: lean exr:fsp-lean
@@ -42,7 +42,7 @@ Chứng minh rằng $C([0, 1], \mathbb{R})$ trù mật trong $\mathbb{R}^{[0, 1]
 :::
 
 ::: exercise exr:fsp-eval-rationals {level=3}
-Chứng minh rằng phép định giá $C(\mathbb{Q}, \mathbb{R}) \times \mathbb{Q} \to \mathbb{R}$ không liên tục tại $(0, 0)$ đối với tôpô compact-mở. Gợi ý: một tập con compact của $\mathbb{Q}$ có phần trong rỗng.
+Chứng minh rằng phép lấy giá trị $C(\mathbb{Q}, \mathbb{R}) \times \mathbb{Q} \to \mathbb{R}$ không liên tục tại $(0, 0)$ đối với tôpô compact-mở. Gợi ý: một tập con compact của $\mathbb{Q}$ có phần trong rỗng.
 :::
 
 ::: exercise exr:fsp-metric-r {level=3}
@@ -64,7 +64,7 @@ Hãy đọc bài báo năm 1945 của Fox. Ông đòi hỏi tính chất nào �
 :::
 
 ::: exercise exr:fsp-arens-paper {level=4 source=arens1946}
-Hãy đọc bài báo năm 1946 của Arens. Chứng minh rằng khi $X$ là không gian Hausdorff compact địa phương, tôpô compact-mở là tôpô thô nhất trên $C(X, Y)$ làm cho phép định giá liên tục, như Arens đã chứng minh.
+Hãy đọc bài báo năm 1946 của Arens. Chứng minh rằng khi $X$ là không gian Hausdorff compact địa phương, tôpô compact-mở là tôpô thô nhất trên $C(X, Y)$ làm cho phép lấy giá trị liên tục, như Arens đã chứng minh.
 :::
 
 ::: exercise exr:fsp-ascoli-paper {level=4 source=ascoli1884}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.95pt" height="104.43pt" viewBox="0 0 271.95 104.43">
 <!-- figure s3-arr-rows from figs/S3/s3-arr-rows.py, function rows; fig:arr-rows -->
-<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "a6d4eaac03c957eafc8758165c29fdbea967633af82dbf84cbe777733892fd21"}</metadata>
+<metadata id="m3-figure">{"name": "s3-arr-rows", "source": "figs/S3/s3-arr-rows.py", "function": "rows", "labels": ["fig:arr-rows"], "sha256": "c57a556ab9fa0b139202c8fed982b3cf222bb22a498bc054c4bdb08668329930", "alt": "(a) an array: 12 stamps in 3 rows of 4, lined up in rows and columns; each stamp is a small coloured square in a dashed frame. (b) not an array: 9 round buttons with two holes each, in rows of 4, 2 and 3 from top to bottom, all starting at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

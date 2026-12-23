@@ -63,10 +63,10 @@ The last bracket tends to $1$ for $q \to \infty$. So there is a $q_0(\varepsilon
 This is far from the truth. For $q = 100$ the largest of the $40$ least primes is $487$, and for $q = 163$ it is $4451$, a little more than $q \log^2 q = 4229.2$. @fig:ansg-least-prime shows this for all $q \le 300$.
 
 ::: figure fig:ansg-least-prime {fig=t3-ansg-least-prime width=0.95}
-For each $q$ from $3$ to $300$: the largest of the least primes in the classes prime to $q$ (points), and the function $q \log^2 q$ (dashed). Only a few points lie above the curve.
+For each $q$ from $3$ to $300$: the largest of the least primes in the classes prime to $q$ (points), and the function $q \log^2 q$ (dashed). $18$ of the $298$ points lie above the curve.
 :::
 
-The generalized Riemann hypothesis gives the bound $O(q^2 \log^4 q)$ with a computable constant (@cor:anxf-grh-progressions). Yu. V. Linnik proved without any hypothesis that the least prime is at most a constant times a fixed power of $q$ [@linnik1944].
+The generalized Riemann hypothesis gives for $q \ge 2$ the bound $O(q^2 \log^4 q)$ with a computable constant (@cor:anxf-grh-progressions). Yu. V. Linnik proved without any hypothesis that the least prime is at most a constant times a fixed power of $q$ [@linnik1944].
 
 ::: check chk:ansg-applications
 1. Write $n = 30$ in all ways as a prime plus a squarefree number. Compare with $S(30) \operatorname{li}(30)$, where $S(30) = 0.944731$ and $\operatorname{li}(30) = 11.98$.

@@ -102,7 +102,7 @@ Cho $A = \mathbb{F}_2[x, y]/(xy(x + y))$, vành của ba đường thẳng qua g
 ::: proposition prop:nlst-projection (Phép chiếu hữu hạn)
 Cho $k$ là một trường đóng đại số và $X \subseteq k^n$ là một đa tạp afin khác rỗng. Có các dạng tuyến tính $\ell_1, \dots, \ell_d$ theo $x_1, \dots, x_n$ sao cho ánh xạ
 $$ \pi : X \to k^d , \qquad \pi(a) = (\ell_1(a), \dots, \ell_d(a)) $$
-là toàn ánh, và mỗi điểm của $k^d$ chỉ có hữu hạn tạo ảnh.
+là toàn ánh, và mỗi điểm của $k^d$ chỉ có hữu hạn nghịch ảnh.
 :::
 
 ::: proof

@@ -48,7 +48,7 @@ Drop the hypothesis: `casesOn n z s = Nat.rec (motive := motive) z (fun k _ => s
 
 ::: solution exr:indt-add-mul
 Take
-$$ \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \qquad \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. $$
+$$ \begin{gathered} \mathit{add} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,m\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.S\,r)\,n, \\ \mathit{mul} = \lambda m{:}\mathbb{N}.\lambda n{:}\mathbb{N}.R_{\mathbb{N}}\,0\,(\lambda k{:}\mathbb{N}.\lambda r{:}\mathbb{N}.\mathit{add}\,r\,m)\,n. \end{gathered} $$
 For $\mathit{add}\,\underline{m}\,\underline{n}$ the evaluator takes two β-steps to $R\,\underline{m}\,g\,\underline{n}$. Each $S$ of $\underline{n}$ gives one ι-step and two β-steps for $g\,k\,r$, and the last $0$ gives one ι-step: $2n + 2$ β-steps and $n + 1$ ι-steps.
 
 For $\mathit{mul}\,\underline{m}\,\underline{n}$, after the first two β-steps, each $S$ of $\underline{n}$ gives one ι-step, two β-steps for the case, and then $\mathit{add}\,r\,\underline{m}$ with $r$ a recursor term. That addition takes two β-steps, $m$ ι-steps with two β-steps each, and one ι-step at $0$ that returns $r$. The last $0$ of $\underline{n}$ gives one ι-step. So there are $2 + n(2m + 4)$ β-steps and $n(m + 2) + 1$ ι-steps. `ExampleNormalize_counts` prints

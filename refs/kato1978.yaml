@@ -1,0 +1,12 @@
+key: kato1978
+type: incollection
+authors: [Tosio Kato]
+title: "Trotter's product formula for an arbitrary pair of self-adjoint contraction semigroups"
+booktitle: "Topics in Functional Analysis: Essays Dedicated to M. G. Krein on the Occasion of his 70th Birthday"
+publisher: Academic Press
+series: Advances in Mathematics Supplementary Studies
+volume: 3
+year: 1978
+pages: 185-195
+open: false
+note: Proves the product formula for two positive self-adjoint operators whose form sum is densely defined, with the limit the semigroup of the form sum.

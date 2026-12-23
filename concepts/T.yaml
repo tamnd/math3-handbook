@@ -1174,7 +1174,7 @@
 - id: hasse-bound
   term:
     en: Hasse's bound
-    vi: chặn Hasse
+    vi: cận Hasse
   forms:
     en: [Hasse bound, Hasse's theorem]
   home: T4/06-curves-finite-fields/03-ecff-hasse
@@ -1207,10 +1207,10 @@
 - id: elliptic-discrete-logarithm
   term:
     en: elliptic curve discrete logarithm problem
-    vi: bài toán logarit rời rạc trên đường cong eliptic
+    vi: bài toán lôgarit rời rạc trên đường cong eliptic
   forms:
     en: [elliptic curve discrete logarithm, ECDLP]
-    vi: [logarit rời rạc trên đường cong eliptic]
+    vi: [lôgarit rời rạc trên đường cong eliptic]
   home: T4/07-cryptography/01-eccr-dlp
   prerequisites: [discrete-logarithm, group-law-elliptic]
 - id: elliptic-diffie-hellman
@@ -1738,10 +1738,10 @@
 - id: ramification-index-prime
   term:
     en: ramification index of a prime ideal
-    vi: chỉ số rẽ nhánh của một iđêan nguyên tố
+    vi: chỉ số phân nhánh của một iđêan nguyên tố
   forms:
     en: [ramification index of a prime, ramification indices of primes]
-    vi: [chỉ số rẽ nhánh của iđêan nguyên tố]
+    vi: [chỉ số phân nhánh của iđêan nguyên tố]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [prime-of-number-field, dedekind-domain]
 - id: residue-degree
@@ -1765,19 +1765,19 @@
 - id: inert-prime
   term:
     en: inert prime
-    vi: số nguyên tố quán tính
+    vi: số nguyên tố trơ
   forms:
     en: [inert primes]
-    vi: [các số nguyên tố quán tính]
+    vi: [các số nguyên tố trơ]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime, residue-degree]
 - id: ramified-prime
   term:
     en: ramified prime
-    vi: số nguyên tố rẽ nhánh
+    vi: số nguyên tố phân nhánh
   forms:
     en: [ramified primes, totally ramified prime]
-    vi: [các số nguyên tố rẽ nhánh]
+    vi: [các số nguyên tố phân nhánh]
   home: T2/04-ramification/02-ramk-efg
   prerequisites: [ramification-index-prime]
 - id: conductor-of-order
@@ -2077,7 +2077,7 @@
     vi: dàn Euclid
   forms:
     en: [Euclidean lattices]
-    vi: [các dàn Euclid, lưới Euclid, các lưới Euclid]
+    vi: [các dàn Euclid]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [basis, linear-independence]
 - id: lattice-covolume
@@ -2086,7 +2086,7 @@
     vi: đối thể tích của dàn
   forms:
     en: [covolume, covolumes]
-    vi: [đối thể tích, đối thể tích của lưới]
+    vi: [đối thể tích]
   home: T2/05-geometry-of-numbers/02-geon-lattices
   prerequisites: [euclidean-lattice, determinant]
 - id: blichfeldt-lemma
@@ -2104,7 +2104,7 @@
     vi: định lý Minkowski về vật lồi
   forms:
     en: [Minkowski's lattice point theorem]
-    vi: [định lý điểm lưới của Minkowski]
+    vi: [định lý điểm dàn của Minkowski]
   home: T2/05-geometry-of-numbers/03-geon-minkowski
   prerequisites: [blichfeldt-lemma, convex-set]
 - id: linear-forms-theorem
@@ -2544,6 +2544,34 @@
     vi: [công thức đối xứng của Selberg]
   home: T3/03-prime-number-theorem/07-anpt-selberg
   prerequisites: [von-mangoldt-function, chebyshev-function, partial-summation]
+- id: hensel-factorization
+  term:
+    en: Hensel's lemma for factorizations
+    vi: bổ đề Hensel cho phân tích nhân tử
+  forms:
+    en: [factorization form of Hensel's lemma]
+    vi: [dạng phân tích nhân tử của bổ đề Hensel]
+  home: T5/03-hensels-lemma/02-lhen-factorization
+  prerequisites: [valuation-ring, hensel-lemma-p-adic, resultant]
+- id: primitive-zero
+  term:
+    en: primitive zero of a form
+    vi: nghiệm nguyên thủy của một dạng
+  forms:
+    en: [primitive zeros of a form, primitive zero, primitive zeros]
+    vi: [nghiệm nguyên thủy]
+  home: T5/03-hensels-lemma/06-lhen-congruences
+  prerequisites: [valuation-ring, multivariate-polynomial-ring]
+- id: henselian-ring
+  term:
+    en: henselian ring
+    vi: vành Hensel
+  forms:
+    en: [henselian rings, henselian local ring, henselian]
+    vi: [các vành Hensel]
+  home: T5/03-hensels-lemma/07-lhen-henselian
+  prerequisites: [local-ring, hensel-factorization]
+  mathlib: HenselianLocalRing
 # T3 Analytic Number Theory, Chapter 4
 - id: principal-character
   term:
@@ -2632,6 +2660,7 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+
 # T3 Analytic Number Theory, Chapter 5
 - id: prime-number-theorem-progressions
   term:
@@ -2740,7 +2769,7 @@
     vi: định lý Siegel về hàm L
   forms:
     en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
-    vi: [định lý Siegel về L(1, χ), chặn dưới của Siegel cho L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
   home: T3/08-siegel-walfisz/03-ansg-siegel
   prerequisites: [exceptional-zero, dirichlet-l-function]
 - id: ineffective-constant
@@ -2898,3 +2927,208 @@
     vi: [các đa thức Dirichlet]
   home: T3/10-large-sieve/06-anls-dirichlet-polynomials
   prerequisites: [dirichlet-series]
+
+# T5 Local Fields, Chapter 1
+- id: valued-field
+  term:
+    en: valued field
+    vi: trường có giá trị tuyệt đối
+  forms:
+    en: [valued fields]
+    vi: [các trường có giá trị tuyệt đối]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field]
+- id: place-of-field
+  term:
+    en: place of a field
+    vi: chỗ của một trường
+  forms:
+    en: [places of a field]
+    vi: [các chỗ của một trường]
+  home: T5/01-absolute-values/02-labs-definition
+  prerequisites: [absolute-value-on-field, valued-field]
+- id: residue-field-valued
+  term:
+    en: residue field of a valued field
+    vi: trường thặng dư của một trường có giá trị tuyệt đối
+  forms:
+    en: [residue fields of valued fields]
+    vi: [các trường thặng dư của trường có giá trị tuyệt đối]
+  home: T5/01-absolute-values/04-labs-valuation
+  prerequisites: [valued-field, valuation-ring]
+- id: weak-approximation-theorem
+  term:
+    en: weak approximation theorem
+    vi: định lý xấp xỉ yếu
+  forms:
+    en: [weak approximation]
+    vi: [xấp xỉ yếu]
+  home: T5/01-absolute-values/05-labs-approximation
+  prerequisites: [place-of-field]
+  mathlib: AbsoluteValue.denseRange_algebraMap_pi
+- id: gauss-norm
+  term:
+    en: Gauss norm
+    vi: chuẩn Gauss
+  forms:
+    en: [Gauss norms]
+    vi: [các chuẩn Gauss]
+  home: T5/01-absolute-values/07-labs-gauss-norm
+  prerequisites: [valued-field, polynomial-content]
+  mathlib: Polynomial.gaussNorm
+- id: ostrowski-complete-fields
+  term:
+    en: Ostrowski's theorem on complete fields
+    vi: định lý Ostrowski về các trường đầy đủ
+  forms:
+    en: [theorem of Ostrowski on complete fields]
+    vi: [định lý Ostrowski cho trường đầy đủ]
+  home: T5/01-absolute-values/08-labs-archimedean
+  prerequisites: [valued-field, completion, ostrowski-theorem]
+# T5 Local Fields, Chapter 2
+- id: uniformizer-expansion
+  term:
+    en: expansion in a uniformizer
+    vi: khai triển theo phần tử đơn trị hóa
+  forms:
+    en: [expansions in a uniformizer, expansion in the uniformizer]
+    vi: [các khai triển theo phần tử đơn trị hóa]
+  home: T5/02-completions/04-lcmp-expansion
+  prerequisites: [uniformizer, completion, p-adic-expansion]
+- id: formal-laurent-series
+  term:
+    en: formal Laurent series
+    vi: chuỗi Laurent hình thức
+  forms:
+    en: [field of formal Laurent series]
+    vi: [trường các chuỗi Laurent hình thức]
+  home: T5/02-completions/05-lcmp-laurent
+  prerequisites: [adic-completion, discrete-valuation]
+  mathlib: LaurentSeries
+- id: local-field
+  term:
+    en: local field
+    vi: trường địa phương
+  forms:
+    en: [local fields]
+    vi: [các trường địa phương]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [locally-compact, discrete-valuation, finite-field, completion]
+  mathlib: IsNonarchimedeanLocalField
+- id: normalized-absolute-value
+  term:
+    en: normalized absolute value
+    vi: giá trị tuyệt đối chuẩn hóa
+  forms:
+    en: [normalized absolute values]
+    vi: [các giá trị tuyệt đối chuẩn hóa]
+  home: T5/02-completions/06-lcmp-local-fields
+  prerequisites: [local-field, absolute-value-on-field]
+- id: global-field
+  term:
+    en: global field
+    vi: trường toàn cục
+  forms:
+    en: [global fields]
+    vi: [các trường toàn cục]
+  home: T5/02-completions/08-lcmp-global
+  prerequisites: [number-field, finite-field]
+- id: teichmuller-representative
+  term:
+    en: Teichmüller representative
+    vi: đại diện Teichmüller
+  forms:
+    en: [Teichmüller representatives]
+    vi: [các đại diện Teichmüller]
+  home: T5/04-complete-dvrs/03-lcdv-teichmuller
+  prerequisites: [valuation-ring, uniformizer, perfect-field]
+- id: equal-characteristic
+  term:
+    en: equal characteristic
+    vi: đặc số bằng nhau
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring]
+- id: mixed-characteristic
+  term:
+    en: mixed characteristic
+    vi: đặc số hỗn hợp
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring, equal-characteristic]
+- id: higher-unit-group
+  term:
+    en: higher unit group
+    vi: nhóm khả nghịch bậc cao
+  forms:
+    en: [higher unit groups]
+    vi: [các nhóm khả nghịch bậc cao]
+  home: T5/04-complete-dvrs/05-lcdv-filtration
+  prerequisites: [valuation-ring, uniformizer]
+- id: p-adic-logarithm
+  term:
+    en: p-adic logarithm
+    vi: lôgarit p-adic
+  forms:
+    en: [p-adic logarithms]
+    vi: [các lôgarit p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [higher-unit-group, mixed-characteristic]
+- id: p-adic-exponential
+  term:
+    en: p-adic exponential
+    vi: hàm mũ p-adic
+  forms:
+    en: [p-adic exponentials]
+    vi: [các hàm mũ p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [p-adic-logarithm]
+- id: ramification-index-fields
+  term:
+    en: ramification index of an extension
+    vi: chỉ số phân nhánh của một mở rộng
+  forms:
+    en: [ramification indices of extensions]
+    vi: [chỉ số phân nhánh của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [value-group, absolute-value-on-field]
+- id: residue-degree-fields
+  term:
+    en: residue degree of an extension
+    vi: bậc thặng dư của một mở rộng
+  forms:
+    en: [residue degrees of extensions]
+    vi: [bậc thặng dư của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [valuation-ring, absolute-value-on-field]
+- id: defect-of-extension
+  term:
+    en: defect of an extension
+    vi: độ khuyết của một mở rộng
+  forms:
+    en: [defects of extensions]
+    vi: [độ khuyết của các mở rộng]
+  home: T5/05-extensions/04-lext-ef
+  prerequisites: [ramification-index-fields, residue-degree-fields]
+- id: newton-polygon
+  term:
+    en: Newton polygon
+    vi: đa giác Newton
+  forms:
+    en: [Newton polygons]
+    vi: [các đa giác Newton]
+  home: T5/05-extensions/05-lext-newton-polygon
+  prerequisites: [discrete-valuation, convex-hull]
+- id: krasner-lemma
+  term:
+    en: Krasner's lemma
+    vi: bổ đề Krasner
+  home: T5/05-extensions/06-lext-krasner
+  prerequisites: [absolute-value-on-field, algebraic-closure]
+- id: p-adic-complex-numbers
+  term:
+    en: p-adic complex numbers
+    vi: số phức p-adic
+  forms:
+    en: [p-adic complex number, field of p-adic complex numbers]
+    vi: [các số phức p-adic, trường các số phức p-adic]
+  home: T5/05-extensions/09-lext-complex
+  prerequisites: [p-adic-number, completion, algebraic-closure]

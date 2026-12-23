@@ -57,7 +57,7 @@ Biểu đồ tần số ghép nhóm của 10,000 giá trị p của kiểm đị
 
 Dưới một giả thuyết đối, phân phối của giá trị p dịch về phía 0, và xác suất để $p \le 0.05$ là lực của kiểm định ở mức 0.05.
 
-Với một thống kê rời rạc, bất đẳng thức là chặt với hầu hết các $u$. Cho $X$ có phân phối nhị thức với các tham số 10 và $\frac12$. Các giá trị p $P(X \ge k)$ chỉ nhận mười một giá trị, và giá trị lớn nhất trong số đó không vượt quá 0.05 là $P(X \ge 9) = 0.0107$. Vậy một kiểm định bác bỏ khi $p \le 0.05$ có kích thước 0.0107, thấp hơn nhiều so với mức của nó. @sec:hyt-neyman-pearson quay lại khoảng cách này.
+Với một thống kê rời rạc, bất đẳng thức là ngặt với hầu hết các $u$. Cho $X$ có phân phối nhị thức với các tham số 10 và $\frac12$. Các giá trị p $P(X \ge k)$ chỉ nhận mười một giá trị, và giá trị lớn nhất trong số đó không vượt quá 0.05 là $P(X \ge 9) = 0.0107$. Vậy một kiểm định bác bỏ khi $p \le 0.05$ có kích thước 0.0107, thấp hơn nhiều so với mức của nó. @sec:hyt-neyman-pearson quay lại khoảng cách này.
 
 ## Điều mà một giá trị p không nói
 

@@ -22,8 +22,8 @@ Bên nhận biết vế trái và muốn tìm các $X_l$ và $Y_l$. Các phươn
 
 Các không điểm của nó là các nghịch đảo $X_l^{-1}$, và mỗi không điểm đều là không điểm đơn. Với $w = 0$, ta có $\Lambda = 1$.
 
-::: definition def:bwd-error-evaluator (Đa thức định giá lỗi)
-**Đa thức định giá lỗi** của $e$ là $\Omega(x) = \sum_{l=1}^{w} Y_l X_l \prod_{m \ne l} (1 - X_m x)$.
+::: definition def:bwd-error-evaluator (Đa thức tính giá trị lỗi)
+**Đa thức tính giá trị lỗi** của $e$ là $\Omega(x) = \sum_{l=1}^{w} Y_l X_l \prod_{m \ne l} (1 - X_m x)$.
 :::
 
 Nó có bậc nhỏ hơn $w$, và $\Omega = 0$ khi $w = 0$. Các hội chứng là các hệ số của $S(x) = S_1 + S_2 x + \dots + S_{2t} x^{2t - 1}$.

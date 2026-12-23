@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.3pt" height="188.86pt" viewBox="0 0 212.3 188.86">
 <!-- figure s8-pog-across from figs/S8/s8-pog-grid.py, function across; fig:pog-across -->
-<metadata id="m3-figure">{"name": "s8-pog-across", "source": "figs/S8/s8-pog-grid.py", "function": "across", "labels": ["fig:pog-across"], "sha256": "ab46d458f683bb6fafc8d1a5686d02e3dcb5269dc708cfbda3ef0269e3e5cfc1"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-across", "source": "figs/S8/s8-pog-grid.py", "function": "across", "labels": ["fig:pog-across"], "sha256": "d227c91d0a3731ec38afdcb2aea12717d6cfb59d9d1fb94656cd5016b19a8520", "alt": "A grid 0 to 5 across and 0 to 4 up, with 0 at the corner labelled origin. An arrow marked 3 across runs along the bottom from 0 to 3, and an arrow marked 2 up goes from there to a dot labelled (3, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

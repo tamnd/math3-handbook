@@ -14,7 +14,7 @@ Giờ bạn làm việc được trên một đa tạp chỉ được cho bởi 
 
 ## G8 Hình học Riemann
 
-Các mêtric của Mục 7.3 là điểm xuất phát của G8. G8 thêm liên thông Levi-Civita, tensor độ cong, các đường trắc địa và ánh xạ mũ của một mêtric. Với một mêtric bất biến trên một nhóm Lie compact, ánh xạ mũ này trùng với ánh xạ mũ của Chương 12. Dạng thể tích Riemann của Mục 9.7 và các trường Killing của Mục 7.7 trở lại, các trường Killing xuất hiện trong phương pháp Bochner dưới các chặn về độ cong. G8 cần G3, G4 và G5.
+Các mêtric của Mục 7.3 là điểm xuất phát của G8. G8 thêm liên thông Levi-Civita, tensor độ cong, các đường trắc địa và ánh xạ mũ của một mêtric. Với một mêtric bất biến trên một nhóm Lie compact, ánh xạ mũ này trùng với ánh xạ mũ của Chương 12. Dạng thể tích Riemann của Mục 9.7 và các trường Killing của Mục 7.7 trở lại, các trường Killing xuất hiện trong phương pháp Bochner dưới các cận về độ cong. G8 cần G3, G4 và G5.
 
 ## G9 Tôpô vi phân
 

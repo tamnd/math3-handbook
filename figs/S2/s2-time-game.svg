@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.65pt" height="123.36pt" viewBox="0 0 334.65 123.36">
 <!-- figure s2-time-game from figs/S2/s2-time-game.py, function later; fig:time-game -->
-<metadata id="m3-figure">{"name": "s2-time-game", "source": "figs/S2/s2-time-game.py", "function": "later", "labels": ["fig:time-game"], "sha256": "663fd97e2bde77a8f170338158770dd80f22c585bd6b2a09e00a17a36bcf7d06"}</metadata>
+<metadata id="m3-figure">{"name": "s2-time-game", "source": "figs/S2/s2-time-game.py", "function": "later", "labels": ["fig:time-game"], "sha256": "6af0c1f48f15e63f37055eea88c702854697f423ff2da8bdef04e2813b0b1673", "alt": "On the left, a clock showing 2:45, with the long hand at the 9 and the short hand near the 3. An arrow under a card reading 30 minutes later points to a second clock on the right, with the long hand at the 3 and the short hand just past the 3, and a question mark under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

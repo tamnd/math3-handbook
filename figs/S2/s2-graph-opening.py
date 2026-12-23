@@ -12,7 +12,11 @@ from s2kit import check
 COUNTS = (("apple", 7), ("banana", 5), ("orange", 3), ("grapes", 6))
 
 
-@figure("s2-graph-opening", size=(FULL, 1.6))
+ALT = ("21 fruits scattered in a jumble over the board, with no order: 7 apples, 5 bananas, 3 oranges and 6 bunches "
+       "of grapes.")
+
+
+@figure("s2-graph-opening", size=(FULL, 1.6), alt=ALT)
 def opening(c):
     kid(c)
     kinds = [k for k, n in COUNTS for _ in range(n)]

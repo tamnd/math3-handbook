@@ -43,7 +43,7 @@ Chọn một điểm uốn $O$, và chuyển phép cộng của $\mathbb{C}/\Lam
 Với $P = O$ hoặc $P = Q$, đường thẳng là tiếp tuyến. Đây là quy tắc dây cung và tiếp tuyến (@fig:acrv-chord). Quy tắc này có tính kết hợp, vì phép cộng trong $\mathbb{C}/\Lambda$ có tính kết hợp. Cách chọn điểm uốn là quan trọng: với một gốc khác, ba điểm trên một đường thẳng có tổng là hằng số $s$, và quy tắc thay đổi (@exr:acrv-origin). Trên $Y^2 Z = 4 X^3 - g_2 X Z^2 - g_3 Z^3$, điểm $(0 : 1 : 0)$ là một điểm uốn, vì $Z = 0$ cho $X^3 = 0$, và ta được quy tắc của @prop:divl-torus-cubic. Viết theo tọa độ, đó là @thm:ell-addition.
 
 ::: figure fig:acrv-chord {fig=g6-acrv-chord width=0.95}
-Phép cộng trên một đường bậc ba và trên một xuyến. (a) Các điểm thực của $y^2 = x^3 + 1$ với đường thẳng đi qua $P$, $Q$ và $R$. Đường thẳng đứng nét đứt đi qua $O$ tại vô cùng và đưa $R$ tới $P + Q$. (b) Xuyến như một hình bình hành có các cạnh được dán, với các điểm $0, u, \dots, 5u$ cho một phần tử $u$ cấp $6$. Ba điểm tô đặc ứng với $P$, $Q$ và $R$, và tổng của chúng bằng $0$. Điểm rỗng ứng với $P + Q$.
+Phép cộng trên một đường bậc ba và trên một xuyến. (a) Các điểm thực của $y^2 = x^3 + 1$ với đường thẳng đi qua $P$, $Q$ và $R$. Đường thẳng đứng nét đứt đi qua $O$ ở vô cực và đưa $R$ tới $P + Q$. (b) Xuyến như một hình bình hành có các cạnh được dán, với các điểm $0, u, \dots, 5u$ cho một phần tử $u$ cấp $6$. Ba điểm tô đặc ứng với $P$, $Q$ và $R$, và tổng của chúng bằng $0$. Điểm rỗng ứng với $P + Q$.
 :::
 
 ::: example ex:acrv-chord (Một nhóm con cấp 6)

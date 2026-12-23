@@ -21,7 +21,7 @@ Under a change of coordinates $A$ the chain rule gives $H(F \circ A) = A^{\maths
 $$ h_{F \circ A} = (\det A)^2 \; h_F \circ A , $$ {#eq:pcrv-hessian-change}
 and the Hessian curve moves together with $F$.
 
-::: theorem thm:pcrv-hessian (Flexes and the Hessian)
+::: theorem thm:pcrv-hessian (Flexes and the Hessian) {lean="none: Mathlib has the Euler identity, but not the flexes of a plane curve as points where the tangent meets with order at least 3, so their relation to the Hessian has no statement there"}
 Let $F$ be a curve of degree $d \ge 2$, and let $2(d - 1) \ne 0$ in $k$. This holds if $\operatorname{char} k = 0$ or $\operatorname{char} k > d$.
 
 1. A smooth point $p$ of $F$ is a flex if and only if $h_F(p) = 0$.
@@ -42,7 +42,7 @@ $$ F(a + tv_0) = F(a) + t\,\nabla F \cdot v_0 + \tfrac{1}{2}t^2\,v_0^{\mathsf{T}
 Hence $\gamma = 0$ means that $F$ vanishes on the tangent line at $p$ with order at least $3$, or identically.
 :::
 
-::: corollary cor:pcrv-flex (Existence of flexes)
+::: corollary cor:pcrv-flex (Existence of flexes) {lean="none: Mathlib has no flexes of plane curves and no Bezout's theorem, which the existence of a flex needs"}
 Let $F$ be a smooth curve of degree $d \ge 3$, and let $2(d - 1) \ne 0$ in $k$. Then $F$ has a flex.
 :::
 

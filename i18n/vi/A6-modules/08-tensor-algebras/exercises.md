@@ -47,7 +47,7 @@ Cho $A = \begin{bmatrix} 1 & 1 & 0 \\ 0 & 1 & 1 \\ 1 & 0 & 1 \end{bmatrix}$ trê
 :::
 
 ::: exercise exr:talg-presented-symmetric {level=2}
-Cho $M$ có ma trận biểu diễn $A = (a_{ij})$ với $n$ hàng và $k$ cột. Gọi $J$ là iđêan của $R[x_1, \dots, x_n]$ sinh bởi $k$ dạng tuyến tính $\ell_j = \sum_i a_{ij} x_i$. Chứng minh rằng $S(M) \cong R[x_1, \dots, x_n]/J$. Dùng kết quả này để tìm lại $S(\mathbb{Z}/2)$, và tìm $S(\mathbb{Z} \oplus \mathbb{Z}/3)$.
+Cho $M$ có ma trận trình bày $A = (a_{ij})$ với $n$ hàng và $k$ cột. Gọi $J$ là iđêan của $R[x_1, \dots, x_n]$ sinh bởi $k$ dạng tuyến tính $\ell_j = \sum_i a_{ij} x_i$. Chứng minh rằng $S(M) \cong R[x_1, \dots, x_n]/J$. Dùng kết quả này để tìm lại $S(\mathbb{Z}/2)$, và tìm $S(\mathbb{Z} \oplus \mathbb{Z}/3)$.
 :::
 
 ::: exercise exr:talg-fitting-generators {level=2}
@@ -75,7 +75,7 @@ Dùng `Mul` và `Fitting` của `examples/A6/algebras`, hoặc một chương tr
 
 1. In bảng $8 \times 8$ của các tích $e_S e_T$ trong $\operatorname{Cl}(\mathbb{R}^3, -x^2 - y^2 - z^2)$.
 2. Đặt $w = e_{123}$. Kiểm tra rằng $w$ giao hoán với mỗi $e_S$, rằng $w^2 = 1$, và rằng $u = (1 + w)/2$ thỏa mãn $u^2 = u$.
-3. Tìm các iđêan Fitting của nhóm có ma trận biểu diễn $\begin{bmatrix} 6 & 4 & 0 \\ 2 & 0 & 8 \end{bmatrix}$, và viết nhóm đó dưới dạng Smith.
+3. Tìm các iđêan Fitting của nhóm có ma trận trình bày $\begin{bmatrix} 6 & 4 & 0 \\ 2 & 0 & 8 \end{bmatrix}$, và viết nhóm đó dưới dạng Smith.
 :::
 
 ::: exercise exr:talg-lean {level=2 lean=true}
@@ -121,7 +121,7 @@ Clifford tìm ra cấu trúc của các đại số của $-x_1^2 - \dots - x_n^
 ::: exercise exr:talg-fitting1936 {level=4 source=fitting1936}
 Các bất biến của Fitting xác định hoàn toàn một môđun trên một miền iđêan chính, nhưng không như vậy trên các vành lớn hơn [@fitting1936]. Cho $R = k[x, y]$ với $k$ là một trường.
 
-1. Chứng minh rằng $R \oplus R/(x, y)$ có ma trận biểu diễn $\begin{bmatrix} 0 & 0 \\ x & y \end{bmatrix}$, và tìm các iđêan Fitting của nó.
+1. Chứng minh rằng $R \oplus R/(x, y)$ có ma trận trình bày $\begin{bmatrix} 0 & 0 \\ x & y \end{bmatrix}$, và tìm các iđêan Fitting của nó.
 2. So sánh với iđêan $(x, y)$ của @ex:talg-fitting-xy, và chứng minh rằng hai môđun này không đẳng cấu.
 3. Trên một miền iđêan chính, chứng minh rằng hai môđun hữu hạn sinh có cùng các iđêan Fitting thì đẳng cấu.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.22pt" height="140.68pt" viewBox="0 0 363.22 140.68">
 <!-- figure a1-planes-meet from figs/A1/a1-planes-meet.py, function planes; fig:planes-meet -->
-<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "e4fa8b14cc1be59f274b010ccb1eb77414ef7662356d66ac57f2ee088c44d3b9"}</metadata>
+<metadata id="m3-figure">{"name": "a1-planes-meet", "source": "figs/A1/a1-planes-meet.py", "function": "planes", "labels": ["fig:planes-meet"], "sha256": "b29a313a61d9447c4990418c26adc1bd403706f54f0cf4e92fdfbd32e437cae4", "alt": "Ba hình hộp, mỗi hộp có ba mặt phẳng, một mặt tô màu. (a) Các mặt phẳng cắt nhau theo các đường thẳng gặp nhau tại một chấm. (b) Một mặt tô màu nằm ngang, một mặt dựng đứng và một mặt nghiêng có chung một đường thẳng đậm. (c) Mặt nghiêng bị dời đi; các mặt cắt nhau từng đôi theo ba đường thẳng song song."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,7 +87,7 @@
 <path clip-rule="nonzero" d="M 0.02 75 L 15 75 L 15 117 L 0.02 117 Z M 0.02 75 "/>
 </clipPath>
 <clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 0.02 51 L 60 51 L 60 92 L 0.02 92 Z M 0.02 51 "/>
+<path clip-rule="nonzero" d="M 0.02 51 L 60 51 L 60 91 L 0.02 91 Z M 0.02 51 "/>
 </clipPath>
 <clipPath id="clip-6">
 <path clip-rule="nonzero" d="M 0.02 17 L 17 17 L 17 50 L 0.02 50 Z M 0.02 17 "/>
@@ -135,7 +135,7 @@
 <path clip-rule="nonzero" d="M 259 42 L 362.42 42 L 362.42 80 L 259 80 Z M 259 42 "/>
 </clipPath>
 <clipPath id="clip-21">
-<path clip-rule="nonzero" d="M 259 20 L 362.42 20 L 362.42 58 L 259 58 Z M 259 20 "/>
+<path clip-rule="nonzero" d="M 259 20 L 362.42 20 L 362.42 57 L 259 57 Z M 259 20 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 28.01 -67.83 L 28.01 -33.93 " transform="matrix(0.998, 0, 0, -0.998, -9.131, 2.182)"/>

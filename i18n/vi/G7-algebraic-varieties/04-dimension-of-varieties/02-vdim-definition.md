@@ -1,7 +1,7 @@
 ---
 title: "Số chiều của một đa tạp"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/02-vdim-definition.md
-source_hash: "8ebe2ffb"
+source_hash: "abaeedad"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Trên $\mathbb{A}^1$ các tập đóng là đường thẳng và các tập hữ
 
 Nếu $X$ là afin thì các tập con đóng bất khả quy của $X$ tương ứng với các iđêan nguyên tố của $k[X]$, và thứ tự bị đảo ngược (@thm:avar-dictionary). Vậy $\dim X$ là [[krull-dimension|chiều Krull]] của vành $k[X]$.
 
-::: theorem thm:vdim-trdeg (Số chiều và trường hàm)
+::: theorem thm:vdim-trdeg (Số chiều và trường hàm) {lean="none: Mathlib has the Krull dimension and the transcendence degree, but no function field of a quasi-projective variety that would connect them, and no catenary property of these chains"}
 Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy.
 
 1. Số chiều của $X$ là bậc siêu việt của trường hàm của nó: $\dim X = \operatorname{trdeg}_k k(X)$.
@@ -66,7 +66,7 @@ Nếu $X$ bất khả quy và $Y \subsetneq X$ là đóng thì $\dim Y < \dim X$
 
 ## Tích và nón
 
-::: proposition prop:vdim-product (Số chiều của một tích)
+::: proposition prop:vdim-product (Số chiều của một tích) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, so the dimension of a product has no statement there"}
 Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh khác rỗng. Khi đó $\dim(X \times Y) = \dim X + \dim Y$. Nếu $X$ và $Y$ bất khả quy thì $X \times Y$ bất khả quy.
 :::
 
@@ -74,7 +74,7 @@ Cho $X$ và $Y$ là các đa tạp tựa xạ ảnh khác rỗng. Khi đó $\dim
 Cho $X$ và $Y$ bất khả quy, và cho $W, W' \subseteq X \times Y$ là mở và khác rỗng. Khi đó $W$ gặp $U \times V$ và $W'$ gặp $U' \times V'$ với các tập mở afin nào đó $U, U' \subseteq X$ và $V, V' \subseteq Y$. Tập $P = (U \cap U') \times (V \cap V')$ khác rỗng, và nó mở trong hai tập $U \times V$ và $U' \times V'$. Các tập này bất khả quy theo @thm:avar-product. Vậy $W \cap P$ và $W' \cap P$ là các tập con mở khác rỗng của tập bất khả quy $P$, và chúng gặp nhau. Do đó $X \times Y$ bất khả quy. Công thức cho số chiều là @exr:vdim-product.
 :::
 
-::: lemma lem:vdim-cone (Số chiều của nón)
+::: lemma lem:vdim-cone (Số chiều của nón) {lean="none: Mathlib does not compare the Krull dimension of the Zariski topology on P^n with that of the affine cone in k^(n + 1)"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh, và cho $C(X) \subseteq \mathbb{A}^{n + 1}$ là nón afin của nó, tức là hợp của $\{ 0 \}$ và các đường thẳng thuộc về các điểm của $X$. Khi đó $\dim C(X) = \dim X + 1$.
 :::
 

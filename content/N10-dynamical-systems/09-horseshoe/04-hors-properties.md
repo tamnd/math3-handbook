@@ -7,7 +7,7 @@ A hyperbolic fixed point has a local stable and a local unstable manifold (@thm:
 ## Local stable and unstable manifolds
 
 For $\varepsilon > 0$ and a point $p$, the *local stable set* and *local unstable set* are
-$$ W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ for all } n \ge 0 \} , \qquad W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ for all } n \ge 0 \} . $$ {#eq:hors-local-sets}
+$$ \begin{gathered} W^s_\varepsilon(p) = \{ q : d(f^n(q), f^n(p)) \le \varepsilon \text{ for all } n \ge 0 \} , \\ W^u_\varepsilon(p) = \{ q : d(f^{-n}(q), f^{-n}(p)) \le \varepsilon \text{ for all } n \ge 0 \} . \end{gathered} $$ {#eq:hors-local-sets}
 
 ::: proposition prop:hors-local-manifolds (Local manifolds of a hyperbolic set)
 Let $\Lambda$ be a hyperbolic set of a $C^1$ diffeomorphism $f$. There is an $\varepsilon > 0$ such that for each $p \in \Lambda$ the set $W^s_\varepsilon(p)$ is a $C^1$ embedded disc through $p$, tangent to $E^s_p$, and $d(f^n(q), f^n(p)) \to 0$ exponentially for each $q$ in it. The same holds for $W^u_\varepsilon(p)$, with $E^u_p$ and $f^{-1}$. The discs depend continuously on $p$.

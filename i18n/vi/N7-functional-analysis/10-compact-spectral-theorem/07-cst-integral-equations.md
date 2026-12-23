@@ -1,5 +1,5 @@
 ---
-title: "Phương trình tích phân và định luật Weyl"
+title: "Phương trình tích phân và luật Weyl"
 source: content/N7-functional-analysis/10-compact-spectral-theorem/07-cst-integral-equations.md
 source_hash: "1d2c8325"
 translator: agent
@@ -35,11 +35,11 @@ Với $K$ và $g(x) = x$, nghiệm có dạng hiển. Nếu $f - \lambda K f = x
 $$ \frac{\sin(\sqrt\lambda \, x)}{\sin\sqrt\lambda} = x + \sum_{n=1}^{\infty} \frac{2 \lambda (-1)^{n+1} \sin(n \pi x)}{n \pi (n^2 \pi^2 - \lambda)} . $$
 Tại $\lambda = n^2 \pi^2$, hệ số $\langle e_n, x \rangle$ khác $0$, nên không có nghiệm, và quả thật $\sin\sqrt\lambda = 0$ tại đó.
 
-## Định luật Weyl cho sợi dây
+## Luật Weyl cho sợi dây
 
 Cho $N(t)$ là số các $\lambda \le t$ sao cho $-u'' = \lambda u$, $u(0) = u(1) = 0$ có một nghiệm $u \ne 0$. Theo @prop:cst-string, $N(t)$ là số các trị riêng $\mu_n$ của $K$ với $\mu_n \ge 1/t$.
 
-::: proposition prop:cst-weyl-string (Định luật Weyl cho sợi dây)
+::: proposition prop:cst-weyl-string (Luật Weyl cho sợi dây)
 Với $t \ge 0$, $N(t) = \lfloor \sqrt{t} / \pi \rfloor$. Nói riêng, $N(t) / \sqrt{t} \to 1/\pi$ khi $t \to \infty$.
 :::
 

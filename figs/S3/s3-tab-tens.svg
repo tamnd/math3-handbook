@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.09pt" height="154.98pt" viewBox="0 0 323.09 154.98">
 <!-- figure s3-tab-tens from figs/S3/s3-tab-tens.py, function tens; fig:tab-tens -->
-<metadata id="m3-figure">{"name": "s3-tab-tens", "source": "figs/S3/s3-tab-tens.py", "function": "tens", "labels": ["fig:tab-tens"], "sha256": "b93cece7c0eeaa145edb777a7d6d87131f4615e4d36fab1e568a38b478977a7b"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tab-tens", "source": "figs/S3/s3-tab-tens.py", "function": "tens", "labels": ["fig:tab-tens"], "sha256": "065428a323b6afe0422541efbcac1c53482f23d5ab57e1ad7d3913c8d7f6858e", "alt": "Three panels of upright rods of ten, each rod made of 10 small squares. (a) 1 rod, with 1 times 10 equals 10 under it. (b) 2 rods, with 2 times 10 equals 20. (c) 4 rods, with 4 times 10 equals 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

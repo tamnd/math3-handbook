@@ -60,7 +60,7 @@ Các hệ số của $f * h_\delta$ là $\hat f(n) \hat h_\delta(n)$. Theo @eq:f
 
 ## Tính một tích chập
 
-Lấy mẫu $f$ và $g$ tại $\theta_j = 2\pi j / M$ và áp dụng quy tắc hình thang cho @eq:fser-convolution, ta được tổng vòng $\frac{1}{M} \sum_{k} f(\theta_{j - k}) g(\theta_k)$, trong đó chỉ số $j - k$ lấy theo modulo $M$. Biến đổi rời rạc biến tổng này thành một tích, đúng như phần 2 làm với tích phân.
+Lấy mẫu $f$ và $g$ tại $\theta_j = 2\pi j / M$ và áp dụng công thức hình thang cho @eq:fser-convolution, ta được tổng vòng $\frac{1}{M} \sum_{k} f(\theta_{j - k}) g(\theta_k)$, trong đó chỉ số $j - k$ lấy theo modulo $M$. Biến đổi rời rạc biến tổng này thành một tích, đúng như phần 2 làm với tích phân.
 
 ::: algorithm alg:fser-convolution (Tích chập bằng biến đổi rời rạc)
 1. đầu vào: các hàm $f$ và $g$ trên $\mathbb{T}$, số mẫu $M$

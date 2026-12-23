@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.61pt" height="147.23pt" viewBox="0 0 213.61 147.23">
 <!-- figure s16-ctr-orthocentre from figs/S16/s16-ctr-figs.py, function orthocentre_fig; fig:ctr-orthocentre -->
-<metadata id="m3-figure">{"name": "s16-ctr-orthocentre", "source": "figs/S16/s16-ctr-figs.py", "function": "orthocentre_fig", "labels": ["fig:ctr-orthocentre"], "sha256": "a4401d1200c7f00ff2a3d3ced298990e00f14d4447df5d4b838368deaee7fc47"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ctr-orthocentre", "source": "figs/S16/s16-ctr-figs.py", "function": "orthocentre_fig", "labels": ["fig:ctr-orthocentre"], "sha256": "6c549e8c61901fd831a32590749fa6ab8899282f13665753747699f89e959dfb", "alt": "Một tam giác lớn A'B'C', C'B' ở trên, A' ở dưới, chứa ABC với A trên C'B', B trên C'A', C trên B'A'; một, hai và ba vạch đánh dấu các nửa bằng nhau. Các đường cao nét đứt, có dấu góc vuông tại A, B và C, gặp nhau tại H bên trong ABC."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,11 +42,11 @@ Cho $\varphi$ là hàm @eq:pht-flat. Chuỗi @eq:pht-tychonoff hội tụ với 
 ::: proof
 Kế hoạch như sau. Bước 1 chứng minh rằng mọi chuỗi đạo hàm hội tụ đều trên mỗi dải $|x| \le R$. Điều này cho phần 1. Các phần còn lại suy ra từ công thức và bổ đề.
 
-Bước 1. Gọi $m_k = k! \, 8^k (\frac ke)^{k/2}$ là chặn trong @eq:pht-flat-bound. Chặn này đúng với mọi $t$ thực, vì $\varphi^{(k)}(t) = 0$ khi $t \le 0$. Lấy đạo hàm một số hạng $i$ lần theo $t$ và $j$ lần theo $x$. Kết quả bằng $0$ nếu $2k < j$, và trong trường hợp còn lại, với $|x| \le R$,
+Bước 1. Gọi $m_k = k! \, 8^k (\frac ke)^{k/2}$ là cận trong @eq:pht-flat-bound. Cận này đúng với mọi $t$ thực, vì $\varphi^{(k)}(t) = 0$ khi $t \le 0$. Lấy đạo hàm một số hạng $i$ lần theo $t$ và $j$ lần theo $x$. Kết quả bằng $0$ nếu $2k < j$, và trong trường hợp còn lại, với $|x| \le R$,
 $$ \Big| \varphi^{(k+i)}(t) \, \frac{x^{2k - j}}{(2k - j)!} \Big| \le m_{k+i} \, \frac{R^{2k - j}}{(2k - j)!} . $$
 Vế phải không phụ thuộc vào $(x, t)$. Ta chứng minh bằng tiêu chuẩn tỉ số rằng tổng của nó theo $k$ hội tụ. Với $l = k + i \ge 1$,
 $$ \frac{m_{l+1}}{m_l} = 8(l + 1) \, \sqrt{\frac{l + 1}{e}} \, \Big( 1 + \frac1l \Big)^{l/2} \le 8(l + 1)^{3/2} , $$
-vì $(1 + \frac1l)^l \le e$. Vậy tỉ số của hai chặn liên tiếp không vượt quá
+vì $(1 + \frac1l)^l \le e$. Vậy tỉ số của hai cận liên tiếp không vượt quá
 $$ \frac{8(k + i + 1)^{3/2} R^2}{(2k - j + 1)(2k - j + 2)} , $$
 và đại lượng này dần tới $0$ khi $k \to \infty$.
 
@@ -85,15 +85,15 @@ Tại thời điểm $0.3$, bản thân tổng vẫn nhỏ. Sự tăng trưởng
 :::
 
 ::: figure fig:pht-tychonoff {fig=n9-pht-tychonoff width=0.85}
-Các tổng riêng của @eq:pht-tychonoff tại $t = 0.3$ theo $x$, với các số hạng đến $k = 5$, $10$, $20$ và $40$ (nét mảnh), và tổng của chuỗi (nét đậm). Thang dọc tuyến tính từ $-1$ đến $1$ và là thang logarit ở ngoài khoảng đó, theo cả hai chiều. Chỗ một đường mảnh tách khỏi đường đậm dịch sang phải khi thêm số hạng.
+Các tổng riêng của @eq:pht-tychonoff tại $t = 0.3$ theo $x$, với các số hạng đến $k = 5$, $10$, $20$ và $40$ (nét mảnh), và tổng của chuỗi (nét đậm). Thang dọc tuyến tính từ $-1$ đến $1$ và là thang lôgarit ở ngoài khoảng đó, theo cả hai chiều. Chỗ một đường mảnh tách khỏi đường đậm dịch sang phải khi thêm số hạng.
 :::
 
 Nhiệt đến từ đâu? Khi $t$ nhỏ, nghiệm dao động dữ dội ở xa, với các chỗ nóng và lạnh nằm sát nhau, và khi $t \to 0$ chúng chạy ra vô cực. Có thể nói rằng nhiệt đến từ vô cực. Một thanh thực tế thì hữu hạn, nên nghiệm này không có ý nghĩa đối với nó.
 
-Một điều kiện khác cũng có tác dụng. Năm 1944, David Widder chứng minh rằng một nghiệm $u \ge 0$ được xác định bởi giá trị ban đầu của nó, mà không cần chặn tăng trưởng nào [@widder1944]. @exr:pht-widder dẫn dắt bạn qua chứng minh.
+Một điều kiện khác cũng có tác dụng. Năm 1944, David Widder chứng minh rằng một nghiệm $u \ge 0$ được xác định bởi giá trị ban đầu của nó, mà không cần cận tăng trưởng nào [@widder1944]. @exr:pht-widder dẫn dắt bạn qua chứng minh.
 
 ::: check chk:pht-tychonoff
 1. Với $\varphi(t) = t^2$, hãy chứng minh rằng $u(x, t) = \sum_k \frac{\varphi^{(k)}(t)}{(2k)!} x^{2k}$ là một đa thức theo $x$ và $t$, và kiểm tra phương trình.
-2. Bước nào của chứng minh cần đến chặn trong @eq:pht-flat-bound không chứa $t$?
+2. Bước nào của chứng minh cần đến cận trong @eq:pht-flat-bound không chứa $t$?
 3. Hàm $v = u_x$ cũng là một nghiệm với giá trị ban đầu $0$. Giá trị $v(0, t)$ bằng bao nhiêu? Có phải $v = 0$ không?
 :::

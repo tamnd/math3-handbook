@@ -10,7 +10,7 @@ In 1977 Furstenberg found a proof in which almost no number occurs. Write the se
 
 This is ergodic theory. It studies maps that keep a measure, and it asks what almost every orbit does after a long time. The milestone of this book is Furstenberg's theorem on multiple recurrence, with the theorem of Szemerédi as its consequence.
 
-The same theory answers questions of other kinds. Take a real number and write it as a continued fraction. How often is the digit 1? Among the first 1000 digits of $\pi$ after the 3 it has the share 0.413, and for almost every number the share tends to $\log_2(4/3) = 0.4150\ldots$. Take a fair coin and a fair die with three sides, and throw each of them for ever. Is there a code that turns one of these random sequences into the other without loss? There is none, and one number, the entropy, proves it. The way to these answers is the way through this book, and @fig:n16-chapter-graph shows it.
+The same theory answers questions of other kinds. Take a real number and write it as a continued fraction. How often is the digit 1? Among the first 1000 digits of $\pi$ after the 3 it has the share 0.413, and for almost every number the share tends to $\log_2(4/3) = 0.4150\ldots$. Take a fair coin and a fair die with three sides, and throw each of them for ever. Is there a code that works by the same rule at each time, gives one symbol for each symbol, and turns one of these random sequences into the other without loss? There is none, and one number, the entropy, proves it. The way to these answers is the way through this book, and @fig:n16-chapter-graph shows it.
 
 ::: figure fig:n16-chapter-graph {fig=n16-front-chapter-graph width=0.95}
 The twelve chapters of this book, with short titles, in frames for the five parts. The shaded Chapters 1 to 4, 10 and 11 lead to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter also uses chapters from which a path of arrows reaches it. A chapter often uses only a few sections of a chapter that it uses. For example, the sections of Chapter 10 that the milestone needs use nothing from Chapters 5 to 9. Only the arrows that no other path of arrows gives are drawn.
@@ -18,7 +18,7 @@ The twelve chapters of this book, with short titles, in frames for the five part
 
 ## Why read it
 
-For most maps no formula gives the point after a million steps, and a computer loses the point after a few dozen steps. But the averages along an orbit are often simple. The share of time that the orbit spends in a region tends to a limit, and for almost every starting point this limit is the same. This is the pointwise ergodic theorem of Birkhoff. The strong law of large numbers is one case of it.
+For most maps no formula gives the point after a million steps, and a computer loses the point after a few dozen steps. But the averages along an orbit are often simple. For almost every starting point, the share of time that the orbit spends in a region tends to a limit. If the system is ergodic, this limit is the same for almost every starting point. This is the pointwise ergodic theorem of Birkhoff. The strong law of large numbers is one case of it.
 
 This change of the question makes the theory useful far from mechanics. A sequence of random variables, the digits of a number, a text and a set of integers are all orbits of a shift. So one theorem on averages gives a theorem on each of them.
 

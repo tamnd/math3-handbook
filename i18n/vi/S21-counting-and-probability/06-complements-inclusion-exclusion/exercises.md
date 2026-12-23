@@ -27,7 +27,7 @@ Các tập $A$, $B$ và $C$ có $|A| = 20$, $|B| = 15$ và $|C| = 12$. Ngoài ra
 :::
 
 ::: exercise exr:inx-d7 {level=1}
-Dùng @thm:inx-derange để tìm $D_7$. Bao nhiêu phần của các hoán vị của 7 đối tượng là hoán vị không điểm cố định? Hãy so sánh với $\frac{1}{e}$.
+Dùng @thm:inx-derange để tìm $D_7$. Bao nhiêu phần của các hoán vị của 7 đối tượng là hoán vị không điểm bất động? Hãy so sánh với $\frac{1}{e}$.
 :::
 
 ::: exercise exr:inx-lan {level=2}

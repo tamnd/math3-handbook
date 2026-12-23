@@ -20,7 +20,7 @@ Cho $n \geq 2$ có $k$ chữ số trong cơ số $b$. Có một hằng số $c$,
 Phần 1 là phép cộng ở trường học, mỗi lần một chữ số và một phần nhớ. Với phần 2, phép nhân ở trường học lập $k^2$ tích của một chữ số của $x$ với một chữ số của $y$, rồi cộng $k$ hàng đã dịch chỗ. Phép chia dài $xy < n^2$ cho $n$ tìm nhiều nhất $k + 1$ chữ số của thương. Mỗi chữ số được đoán từ các chữ số đầu, rồi được kiểm tra bằng một phép nhân và một phép trừ $k + 1$ chữ số, và Knuth chứng tỏ rằng phép đoán sai lệch nhiều nhất 2 [@knuth1997]. Vậy phần dư cũng tốn một hằng số nhân $k^2$. Với phần 3, @prop:zn-power-cost dùng nhiều nhất $2 \log_2 e$ tích modulo $n$, và $\log_2 e < \log_2 n \leq k \log_2 b$.
 :::
 
-Vậy nhân đôi số chữ số làm một lũy thừa modulo tốn kém gấp khoảng tám lần. Có những phương pháp nhân nhanh hơn. Phương pháp Karatsuba năm 1962 nhân hai số có $k$ chữ số với khoảng $k^{1.585}$ phép toán chữ số [@knuth1997], và gói `math/big` của Go dùng nó cho các số dài. Với các phép thử trong chương này, chặn của phép nhân ở trường học là đủ.
+Vậy nhân đôi số chữ số làm một lũy thừa modulo tốn kém gấp khoảng tám lần. Có những phương pháp nhân nhanh hơn. Phương pháp Karatsuba năm 1962 nhân hai số có $k$ chữ số với khoảng $k^{1.585}$ phép toán chữ số [@knuth1997], và gói `math/big` của Go dùng nó cho các số dài. Với các phép thử trong chương này, cận của phép nhân ở trường học là đủ.
 
 ## Phép chia thử
 

@@ -68,7 +68,12 @@ assert count(on_circle(SIX)) == 31
 assert count(on_circle([0, 60, 120, 180, 240, 300])) == 30
 
 
-@figure("s16-prf-opening", size=(FULL, 1.45), panels=5)
+ALT_PRF_OPENING = ("Five circles in a row, with 1, 2, 3, 4 and 5 dots on them, and lines joining every pair of "
+                   "dots. Labels below: (a) 1 region, (b) 2 regions, (c) 4 regions, (d) 8 regions, (e) 16 regions. "
+                   "In (e) the lines form a star inside a pentagon.")
+
+
+@figure("s16-prf-opening", size=(FULL, 1.45), panels=5, alt=ALT_PRF_OPENING)
 def opening(*cs):
     for c, d in zip(cs, GENERAL):
         draw(c, on_circle(d))
@@ -76,7 +81,12 @@ def opening(*cs):
         c.caption = f"{count(on_circle(d))} region{'s' if n > 1 else ''}"
 
 
-@figure("s16-prf-six-points", size=(3.6, 1.9), panels=2)
+ALT_PRF_SIX_POINTS = ("Two circles, each with 6 dots joined in pairs by lines. (a) 31 regions: the dots are "
+                      "unevenly spaced. (b) 30 regions: the dots are evenly spaced, and the three longest lines "
+                      "pass through a coloured dot at the centre.")
+
+
+@figure("s16-prf-six-points", size=(3.6, 1.9), panels=2, alt=ALT_PRF_SIX_POINTS)
 def six_points(a, b):
     draw(a, on_circle(SIX))
     a.caption = "31 regions"

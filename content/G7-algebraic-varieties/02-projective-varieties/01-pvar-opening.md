@@ -12,7 +12,7 @@ Take real numbers first, so that we can draw. The cone $K$ with the equation $x^
 
 Now join each point of a curve to $0$. We get a line of the cone.
 
-::: proposition prop:pvar-three-views (Three views of one cone)
+::: proposition prop:pvar-three-views (Three views of one cone) {lean="none: the bijections from the circle, the parabola and the hyperbola onto the lines of the real cone are a computation in R^3 that Mathlib does not state"}
 Let $\mathcal{L}$ be the set of the lines through $0$ on the real cone $x^2 + y^2 = z^2$.
 
 1. Joining a point to $0$ is a bijection from the circle to $\mathcal{L}$.

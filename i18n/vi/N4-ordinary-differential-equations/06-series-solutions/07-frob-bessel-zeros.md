@@ -18,7 +18,7 @@ Thừa số $\sqrt{x}$ không có không điểm, nên $u$ và $J_\nu$ có cùng
 
 Với @eq:frob-bessel-normal, cho $0 < \kappa < 1$ và chọn $X$ đủ lớn để $1 + (\frac14 - \nu^2)/x^2 \ge \kappa^2$ với $x \ge X$. Hàm $\sin(\kappa(x - a))$ giải $v'' + \kappa^2 v = 0$ và có các không điểm $a$ và $a + \pi/\kappa$. Với mỗi $a \ge X$, định lý so sánh với $Q_1 = \kappa^2$ cho một không điểm của $u$ trong $[a, a + \pi/\kappa]$. Do đó $J_\nu$ có vô hạn không điểm dương $j_{\nu,1} < j_{\nu,2} < \cdots$, và với $k$ lớn, khoảng cách giữa chúng không quá $\pi/\kappa$, với mỗi $\kappa < 1$.
 
-So sánh theo chiều ngược lại cho một chặn dưới. Nếu $\nu > \frac12$ thì hệ số của @eq:frob-bessel-normal nhỏ hơn $1$, và giữa hai không điểm của $u$, hàm $\sin(x - a)$ có một không điểm với mỗi $a$. Vậy hai không điểm liên tiếp của $J_\nu$ cách nhau ít nhất $\pi$. Nếu $0 \le \nu < \frac12$, cùng lập luận với vai trò đổi chỗ cho thấy chúng cách nhau nhiều nhất $\pi$. Với $\nu = \frac12$ khoảng cách đúng bằng $\pi$, theo @prop:frob-bessel-half. Trong mọi trường hợp, khoảng cách dần tới $\pi$.
+So sánh theo chiều ngược lại cho một cận dưới. Nếu $\nu > \frac12$ thì hệ số của @eq:frob-bessel-normal nhỏ hơn $1$, và giữa hai không điểm của $u$, hàm $\sin(x - a)$ có một không điểm với mỗi $a$. Vậy hai không điểm liên tiếp của $J_\nu$ cách nhau ít nhất $\pi$. Nếu $0 \le \nu < \frac12$, cùng lập luận với vai trò đổi chỗ cho thấy chúng cách nhau nhiều nhất $\pi$. Với $\nu = \frac12$ khoảng cách đúng bằng $\pi$, theo @prop:frob-bessel-half. Trong mọi trường hợp, khoảng cách dần tới $\pi$.
 
 ## Các không điểm xen kẽ nhau
 

@@ -13,7 +13,7 @@ Một đường thẳng tiếp xúc với một đường cong tại $p$ nếu n
 
 Tại $p = (1, 1, 1)$ ta được
 $$ F(p + tv) = (1 + ta)(1 + tc) - (1 + tb)^2 = t(a + c - 2b) + t^2(ac - b^2) . $$ {#eq:tspc-cone-line}
-Không có số hạng hằng, vì $p$ nằm trên $X$. Đường thẳng có một không điểm kép tại $t = 0$ khi và chỉ khi $a + c = 2b$. Các hướng này lập thành một mặt phẳng, mặt phẳng tiếp xúc tại $p$. Trong đặc số $2$ điều kiện là $a + c = 0$, và đó cũng là một mặt phẳng.
+Không có hạng tử tự do, vì $p$ nằm trên $X$. Đường thẳng có một không điểm kép tại $t = 0$ khi và chỉ khi $a + c = 2b$. Các hướng này lập thành một mặt phẳng, mặt phẳng tiếp xúc tại $p$. Trong đặc số $2$ điều kiện là $a + c = 0$, và đó cũng là một mặt phẳng.
 
 Tại đỉnh $o = (0, 0, 0)$ ta được $F(tv) = t^2(ac - b^2)$. Bây giờ mọi đường thẳng đi qua $o$ đều có ít nhất một không điểm kép, kể cả những đường thẳng rời mặt nón ngay lập tức. Vậy điều kiện chọn ra cả $k^3$ chứ không phải một mặt phẳng.
 

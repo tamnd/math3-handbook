@@ -8,7 +8,7 @@ The product of two affine varieties lies in $\mathbb{A}^n \times \mathbb{A}^m = 
 
 A column vector $a \ne 0$ of length $n + 1$ and a row vector $b \ne 0$ of length $m + 1$ have a product, the matrix $(a_ib_j)$ of rank $1$. Its entries use both points, and nothing is lost.
 
-::: proposition prop:mrat-segre (Segre embedding)
+::: proposition prop:mrat-segre (Segre embedding) {lean="none: Mathlib has no Segre map of projective spaces, and its image with the equations z_ij z_kl = z_il z_kj needs a computation that Mathlib does not give"}
 Let $N = (n + 1)(m + 1) - 1$, and let $z_{ij}$ with $0 \le i \le n$ and $0 \le j \le m$ be the coordinates of $\mathbb{P}^N$. The map
 $$ \sigma : \mathbb{P}^n \times \mathbb{P}^m \to \mathbb{P}^N , \qquad \sigma([a], [b]) = [a_ib_j]_{i, j} $$ {#eq:mrat-segre}
 is injective. Its image is the projective variety $\Sigma_{n, m}$ with the equations $z_{ij}z_{kl} = z_{il}z_{kj}$.
@@ -20,7 +20,7 @@ The map is well defined, since factors $\lambda$ of $a$ and $\mu$ of $b$ give th
 
 The map $\sigma$ is the **Segre embedding**. We use it to make $\mathbb{P}^n \times \mathbb{P}^m$ a projective variety: its closed sets and its regular functions are those of $\Sigma_{n, m}$. The next proposition says what this means in the coordinates of the two factors. Call a polynomial $F$ in $x_0, \dots, x_n, y_0, \dots, y_m$ *bihomogeneous* of degree $(d, e)$ if each of its monomials has degree $d$ in the $x_i$ and degree $e$ in the $y_j$. The equation $F = 0$ then has a meaning at the points of $\mathbb{P}^n \times \mathbb{P}^m$.
 
-::: proposition prop:mrat-product (Products of projective spaces)
+::: proposition prop:mrat-product (Products of projective spaces) {lean="none: Mathlib has no product of projective varieties with its Zariski topology and its bihomogeneous equations"}
 1. The closed subsets of $\mathbb{P}^n \times \mathbb{P}^m$ are the common zero sets of bihomogeneous polynomials.
 2. The open set $U_i \times U_j$ is isomorphic to $\mathbb{A}^n \times \mathbb{A}^m = \mathbb{A}^{n + m}$.
 3. The two projections are morphisms. A map $\varphi$ from a quasi-projective variety $Z$ to $\mathbb{P}^n \times \mathbb{P}^m$ is a morphism if and only if both of its components $Z \to \mathbb{P}^n$ and $Z \to \mathbb{P}^m$ are morphisms.
@@ -50,7 +50,7 @@ A quadric of rank $4$, drawn as $x^2 + y^2 = z^2 + 1$ in the real space $\mathbb
 
 In topology a space is Hausdorff exactly when its diagonal is closed in the product. The Zariski topology is almost never Hausdorff. But the topology of $X \times X$ is finer than the product topology, and the diagonal is closed after all.
 
-::: proposition prop:mrat-graph (Diagonal and graph)
+::: proposition prop:mrat-graph (Diagonal and graph) {lean="none: Mathlib has no product of quasi-projective varieties with its Zariski topology, which is not the product topology, so the diagonal and the graph have no statement there"}
 Let $X$ and $Y$ be quasi-projective varieties and $\varphi, \psi : X \to Y$ morphisms.
 
 1. The diagonal $\Delta_Y = \{ (q, q) : q \in Y \}$ is closed in $Y \times Y$.

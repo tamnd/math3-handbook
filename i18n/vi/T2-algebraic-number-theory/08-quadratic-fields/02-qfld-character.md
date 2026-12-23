@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ta gọi **trường bậc hai** là một trường số $K$ có bậc $2$. Nó là $\mathbb{Q}(\sqrt m)$ với đúng một số nguyên $m \neq 0, 1$ không có nhân tử bình phương. Nó là một **trường bậc hai thực** khi $m > 0$ và một **trường bậc hai ảo** khi $m < 0$. Trong mục này một số nguyên đặt tên cho trường, và một hàm của $p$ cho biết các số nguyên tố phân rã thế nào.
+Ta gọi **trường bậc hai** là một trường số $K$ có bậc $2$. Nó là $\mathbb{Q}(\sqrt m)$ với đúng một số nguyên $m \neq 0, 1$ không có ước chính phương. Nó là một **trường bậc hai thực** khi $m > 0$ và một **trường bậc hai ảo** khi $m < 0$. Trong mục này một số nguyên đặt tên cho trường, và một hàm của $p$ cho biết các số nguyên tố phân rã thế nào.
 
 ## Biệt thức đặt tên cho trường
 
@@ -14,7 +14,7 @@ Theo @ex:nfld-quadratic, các số nguyên của $\mathbb{Q}(\sqrt m)$ có cơ s
 $$ d = \begin{cases} 4m & \text{nếu } m \equiv 2, 3 \pmod 4, \\ m & \text{nếu } m \equiv 1 \pmod 4. \end{cases} $$ {#eq:qfld-disc}
 
 ::: definition def:qfld-fundamental (Biệt thức cơ bản)
-Ta gọi **biệt thức cơ bản** là biệt thức của một trường bậc hai. Vậy đó là một số nguyên $d \neq 1$ thuộc một trong hai loại: $d \equiv 1 \pmod 4$ không có nhân tử bình phương, hoặc $d = 4m$ với $m$ không có nhân tử bình phương và $m \equiv 2, 3 \pmod 4$.
+Ta gọi **biệt thức cơ bản** là biệt thức của một trường bậc hai. Vậy đó là một số nguyên $d \neq 1$ thuộc một trong hai loại: $d \equiv 1 \pmod 4$ không có ước chính phương, hoặc $d = 4m$ với $m$ không có ước chính phương và $m \equiv 2, 3 \pmod 4$.
 :::
 
 Trong cả hai trường hợp $K = \mathbb{Q}(\sqrt d)$, nên $d$ xác định $K$. Ta cũng có
@@ -35,11 +35,11 @@ Chẳng hạn $-20 = (-4) \cdot 5$, $-56 = (-7) \cdot 8$, $-84 = (-4)(-3)(-7)$ v
 
 ## Đặc trưng
 
-Theo @prop:ramk-quadratic, một số nguyên tố $p$ rẽ nhánh trong $K$ khi $p \mid d$, còn nếu không thì nó phân rã hoặc quán tính. Ta nói $p$ *phân rã* khi $p\mathcal{O}_K = \mathfrak{p}\mathfrak{p}'$ với $\mathfrak{p} \neq \mathfrak{p}'$.
+Theo @prop:ramk-quadratic, một số nguyên tố $p$ phân nhánh trong $K$ khi $p \mid d$, còn nếu không thì nó phân rã hoặc trơ. Ta nói $p$ *phân rã* khi $p\mathcal{O}_K = \mathfrak{p}\mathfrak{p}'$ với $\mathfrak{p} \neq \mathfrak{p}'$.
 
 ::: definition def:qfld-character (Đặc trưng của một trường bậc hai)
 Ta gọi **đặc trưng của trường bậc hai** có biệt thức $d$ là hàm $\chi_d$ trên các số nguyên dương với $\chi_d(1) = 1$ và $\chi_d(nn') = \chi_d(n)\chi_d(n')$, có tại các số nguyên tố $p$ các giá trị
-$$ \chi_d(p) = \begin{cases} 1 & \text{nếu } p \text{ phân rã trong } K, \\ -1 & \text{nếu } p \text{ quán tính}, \\ 0 & \text{nếu } p \text{ rẽ nhánh}. \end{cases} $$
+$$ \chi_d(p) = \begin{cases} 1 & \text{nếu } p \text{ phân rã trong } K, \\ -1 & \text{nếu } p \text{ trơ}, \\ 0 & \text{nếu } p \text{ phân nhánh}. \end{cases} $$
 Nó còn được gọi là **ký hiệu Kronecker** của $d$.
 :::
 
@@ -60,7 +60,7 @@ Cho $p \nmid d$ là lẻ. Khi đó $p$ phân rã khi và chỉ khi $d$ là một
 $$ \left(\frac{q^*}{p}\right) = \left(\frac{-1}{p}\right)^{(q-1)/2}\left(\frac qp\right) = (-1)^{\frac{p-1}{2} \cdot \frac{q-1}{2}}\left(\frac qp\right) = \left(\frac pq\right) . $$
 Trong mọi trường hợp, thừa số là $\nu_{d_i}(p)$.
 
-Cho $p = 2$ và cho $d$ lẻ. Khi đó $2$ phân rã với $d \equiv 1 \pmod 8$ và quán tính với $d \equiv 5 \pmod 8$. Trong trường hợp thứ nhất $\lvert d \rvert \equiv \pm 1 \pmod 8$, và trong trường hợp thứ hai $\lvert d \rvert \equiv \pm 3 \pmod 8$. Vậy $\chi_d(2)$ là ký hiệu Jacobi $\left(\frac{2}{\lvert d \rvert}\right) = \prod_{q \mid d}\left(\frac 2q\right) = \prod_i \nu_{d_i}(2)$. Điều này chứng minh @eq:qfld-character-product.
+Cho $p = 2$ và cho $d$ lẻ. Khi đó $2$ phân rã với $d \equiv 1 \pmod 8$ và trơ với $d \equiv 5 \pmod 8$. Trong trường hợp thứ nhất $\lvert d \rvert \equiv \pm 1 \pmod 8$, và trong trường hợp thứ hai $\lvert d \rvert \equiv \pm 3 \pmod 8$. Vậy $\chi_d(2)$ là ký hiệu Jacobi $\left(\frac{2}{\lvert d \rvert}\right) = \prod_{q \mid d}\left(\frac 2q\right) = \prod_i \nu_{d_i}(2)$. Điều này chứng minh @eq:qfld-character-product.
 
 Hàm $\nu_{d_i}(n)$ phụ thuộc vào $n$ modulo $\lvert d_i \rvert$ và bằng $0$ khi và chỉ khi $\gcd(n, d_i) > 1$, nên khẳng định thứ hai được suy ra. Với khẳng định cuối, cho $n + n'$ là một bội của $\lvert d \rvert$. Khi đó $\nu_{q^*}(n') = \left(\frac{-1}{q}\right)\nu_{q^*}(n)$, và dấu ở đây là dấu của $q^*$. Từ các bảng modulo $4$ và $8$, dấu là $-1$ đối với $\nu_{-4}$ và $\nu_{-8}$ và là $1$ đối với $\nu_8$. Vậy nó luôn là dấu của $d_i$, và tích của các dấu này là dấu của $d$.
 :::
@@ -68,7 +68,7 @@ Hàm $\nu_{d_i}(n)$ phụ thuộc vào $n$ modulo $\lvert d_i \rvert$ và bằng
 Từ nay ta viết $\chi_{d_i}$ thay cho $\nu_{d_i}$. Điều này khớp với @def:qfld-character, vì với $t = 1$ định lý nói rằng $\chi_{d_1} = \nu_{d_1}$. Vậy $\chi_d = \chi_{d_1} \cdots \chi_{d_t}$.
 
 ::: example ex:qfld-chi-23 (Trường $\mathbb{Q}(\sqrt{-23})$)
-Ở đây $\chi_{-23}(n) = \left(\frac{n}{23}\right)$. Giá trị là $1$ trên các bình phương modulo $23$, tức là các lớp $1, 2, 3, 4, 6, 8, 9, 12, 13, 16, 18$. Vậy $2$, $3$ và $13$ phân rã, $5$ và $7$ quán tính, và $23$ rẽ nhánh. Số nguyên tố $47 \equiv 1$ phân rã, còn số nguyên tố $1009 = 43 \cdot 23 + 20$ quán tính. Trong @fig:qfld-character các điểm $n$ và $23 - n$ có dấu trái nhau, vì $d < 0$.
+Ở đây $\chi_{-23}(n) = \left(\frac{n}{23}\right)$. Giá trị là $1$ trên các bình phương modulo $23$, tức là các lớp $1, 2, 3, 4, 6, 8, 9, 12, 13, 16, 18$. Vậy $2$, $3$ và $13$ phân rã, $5$ và $7$ trơ, và $23$ phân nhánh. Số nguyên tố $47 \equiv 1$ phân rã, còn số nguyên tố $1009 = 43 \cdot 23 + 20$ trơ. Trong @fig:qfld-character các điểm $n$ và $23 - n$ có dấu trái nhau, vì $d < 0$.
 :::
 
 ::: figure fig:qfld-character {fig=t2-qfld-character width=0.62}
@@ -76,7 +76,7 @@ Các giá trị của $\chi_{-23}$ trên các thặng dư modulo $23$, từ $0$ 
 :::
 
 ::: pitfall pit:qfld-kronecker (Số nguyên tố 2)
-Với $p$ lẻ, ta có thể quyết định sự phân rã bằng câu hỏi “$d$ có là một bình phương modulo $p$ không?”. Với $p = 2$ câu hỏi này vô ích, vì mọi số nguyên đều là bình phương modulo $2$. Số nguyên tố $2$ phân rã khi $d$ bằng $1$ modulo $8$. Với $d = -23 \equiv 1 \pmod 8$ nó phân rã, và với $d = -19 \equiv 5 \pmod 8$ nó quán tính.
+Với $p$ lẻ, ta có thể quyết định sự phân rã bằng câu hỏi “$d$ có là một bình phương modulo $p$ không?”. Với $p = 2$ câu hỏi này vô ích, vì mọi số nguyên đều là bình phương modulo $2$. Số nguyên tố $2$ phân rã khi $d$ bằng $1$ modulo $8$. Với $d = -23 \equiv 1 \pmod 8$ nó phân rã, và với $d = -19 \equiv 5 \pmod 8$ nó trơ.
 :::
 
 ::: check chk:qfld-character

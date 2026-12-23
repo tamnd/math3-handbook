@@ -153,7 +153,7 @@ example [CompleteSpace E] (x : ℕ → E) (h : Summable fun k => ‖x k‖) : Su
 
 ::: solution exr:nsp-riesz-best
 1. Cho $d$ là khoảng cách, và lấy $y_n \in Y$ với $\lVert v - y_n \rVert \to d$. Các $y_n$ bị chặn, và các hình cầu đóng của $Y$ là compact theo @cor:nsp-finite-dim. Một dãy con hội tụ tới một $y_0 \in Y$ nào đó, và $\lVert v - y_0 \rVert = d$. Khi đó chứng minh của bổ đề Riesz với $\lVert v - y_0 \rVert = d$ cho $\lVert x - y \rVert \ge 1$.
-2. Tập $Y$ là tạo ảnh của $\{ 0 \}$ qua một ánh xạ liên tục, nên nó đóng. Với $y \in Y$, $|\varphi(x)| = |\varphi(x - y)| \le \lVert \varphi \rVert \, \lVert x - y \rVert$, nên khoảng cách không nhỏ hơn $|\varphi(x)|/\lVert \varphi \rVert$. Ngược lại, lấy $z$ với $\lVert z \rVert \le 1$ và $\varphi(z) > \lVert \varphi \rVert - \varepsilon$. Khi đó $y = x - (\varphi(x)/\varphi(z)) z$ nằm trong $Y$, và $\lVert x - y \rVert \le |\varphi(x)|/(\lVert \varphi \rVert - \varepsilon)$.
+2. Tập $Y$ là nghịch ảnh của $\{ 0 \}$ qua một ánh xạ liên tục, nên nó đóng. Với $y \in Y$, $|\varphi(x)| = |\varphi(x - y)| \le \lVert \varphi \rVert \, \lVert x - y \rVert$, nên khoảng cách không nhỏ hơn $|\varphi(x)|/\lVert \varphi \rVert$. Ngược lại, lấy $z$ với $\lVert z \rVert \le 1$ và $\varphi(z) > \lVert \varphi \rVert - \varepsilon$. Khi đó $y = x - (\varphi(x)/\varphi(z)) z$ nằm trong $Y$, và $\lVert x - y \rVert \le |\varphi(x)|/(\lVert \varphi \rVert - \varepsilon)$.
 3. Theo @exr:nsp-dual-c0, $\lVert \varphi \rVert = \sum 2^{-k} = 1$. Cho $x \in c_0$ với $\lVert x \rVert_\infty = 1$. Khi đó $|x_k| < 1$ với $k$ lớn, nên $|\varphi(x)| \le \sum 2^{-k} |x_k| < 1$. Theo phần 2, khoảng cách từ $x$ tới $Y$ nhỏ hơn $1$.
 :::
 
@@ -172,7 +172,7 @@ example [CompleteSpace E] (x : ℕ → E) (h : Summable fun k => ‖x k‖) : Su
 :::
 
 ::: solution exr:nsp-riesz-compact
-1. Tập $N$ là tạo ảnh của $\{ 0 \}$ qua ánh xạ tuyến tính liên tục $I - T$, nên nó là một không gian con đóng.
+1. Tập $N$ là nghịch ảnh của $\{ 0 \}$ qua ánh xạ tuyến tính liên tục $I - T$, nên nó là một không gian con đóng.
 2. Nếu $x \in N$ và $\lVert x \rVert \le 1$ thì $x = Tx$ nằm trong ảnh của hình cầu đơn vị. Vậy hình cầu đơn vị đóng của $N$ là một tập con đóng của một tập compact, và nó compact.
 3. Theo @cor:nsp-compact-ball áp dụng cho không gian định chuẩn $N$, không gian $N$ hữu hạn chiều.
 4. Ánh xạ đồng nhất gửi hình cầu đơn vị vào chính nó. Hình cầu đơn vị đóng chỉ compact trong trường hợp hữu hạn chiều, theo @cor:nsp-compact-ball.

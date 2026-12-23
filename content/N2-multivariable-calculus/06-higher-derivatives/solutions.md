@@ -72,7 +72,7 @@ The product $(1 + h)(1 - k + k^2) = 1 + h - k - hk + k^2 + hk^2$ agrees up to th
 
 ::: solution exr:hder-second-counterexample
 1. For $(x, y) \ne (0, 0)$ the quotient rule gives
-$$ f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \qquad f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . $$
+$$ \begin{gathered} f_x = \frac{3x^2 y (x^2 + y^2) - x^3 y \cdot 2x}{(x^2 + y^2)^2} = \frac{x^2 y (x^2 + 3y^2)}{(x^2 + y^2)^2} , \\[6pt] f_y = \frac{x^3 (x^2 + y^2) - x^3 y \cdot 2y}{(x^2 + y^2)^2} = \frac{x^3 (x^2 - y^2)}{(x^2 + y^2)^2} . \end{gathered} $$
 At the origin $f(x, 0) = 0$ and $f(0, y) = 0$, so $f_x(0, 0) = f_y(0, 0) = 0$.
 2. Let $r^2 = x^2 + y^2$. Since $x^2 \le r^2$ and $x^2 + 3y^2 \le 3r^2$, we get $|f_x| \le |y| \cdot r^2 \cdot 3r^2 / r^4 = 3|y|$. Since $|x^2 - y^2| \le r^2$ and $x^2 \le r^2$, we get $|f_y| \le |x| \cdot x^2 \cdot r^2 / r^4 \le |x|$. Away from the origin $f_x$ and $f_y$ are quotients of continuous functions. At the origin the bounds give $f_x \to 0$ and $f_y \to 0$, the values there. So $f$ is of class $C^1$.
 3. The formula for $f_x$ has the factor $x^2$, so $f_x(0, y) = 0$ for all $y$, and $f_{xy}(0, 0) = 0$. For $x \ne 0$, $f_y(x, 0) = x^5 / x^4 = x$, and $f_y(0, 0) = 0$, so $f_y(x, 0) = x$ for all $x$ and $f_{yx}(0, 0) = 1$. By @thm:schwarz, the mixed partial derivatives cannot both be continuous at the origin.

@@ -50,7 +50,7 @@ Phép quay theo $p/q$ đẩy các điểm của một quỹ đạo lên trước
 ::: proposition prop:rotn-order (Các quỹ đạo được sắp thứ tự như với phép quay)
 Cho $F$ là một phép nâng của một đồng phôi đường tròn với $\rho(F) = \rho$, và cho $x \in \mathbb{R}$. Nếu $\rho$ vô tỉ, thì với mọi số nguyên $n_1, m_1, n_2, m_2$
 $$ F^{n_1}(x) + m_1 < F^{n_2}(x) + m_2 \iff n_1 \rho + m_1 < n_2 \rho + m_2 . $$ {#eq:rotn-order}
-Nếu $\rho = p/q$ và $F^q(x) = x + p$, điều đó vẫn đúng khi thay cả hai bất đẳng thức chặt bằng $\le$.
+Nếu $\rho = p/q$ và $F^q(x) = x + p$, điều đó vẫn đúng khi thay cả hai bất đẳng thức ngặt bằng $\le$.
 :::
 
 ::: proof

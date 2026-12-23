@@ -70,7 +70,7 @@ Hãy chứng minh phần 2 của @thm:secd-shannon. Dùng các khóa $k_m$ trong
 :::
 
 ::: exercise exr:secd-indist-equivalence {level=3}
-Hãy chứng minh @prop:secd-indist-equivalence. Với mỗi khẳng định, hãy nêu bộ phân biệt mà bạn dựng, thời gian chạy của nó, và chặn cho lợi thế của nó. Sau đó nói vì sao chứng minh của tính bắc cầu không bao quát một chuỗi gồm $\lambda$ bước.
+Hãy chứng minh @prop:secd-indist-equivalence. Với mỗi khẳng định, hãy nêu bộ phân biệt mà bạn dựng, thời gian chạy của nó, và cận cho lợi thế của nó. Sau đó nói vì sao chứng minh của tính bắc cầu không bao quát một chuỗi gồm $\lambda$ bước.
 :::
 
 ::: exercise exr:secd-approximate-secrecy {level=3}

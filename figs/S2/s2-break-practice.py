@@ -10,7 +10,12 @@ from s2kit import check, columns
 WORK = (("74", "38", "44", {}), ("61", "25", "36", {(0, 1): "5", (0, 0): "11"}), ("245", "163", "182", {(0, 1): "14"}))
 
 
-@figure("s2-break-practice", size=(FULL, 1.75), panels=3)
+ALT = ("Three subtractions in columns, side by side. (a) 74 minus 38, with 44 under the line. (b) 61 minus 25, with "
+       "the 6 crossed out to 5 and the 1 crossed out to 11, and 36 under the line. (c) 245 minus 163, with the 4 "
+       "crossed out to 14 and the 2 not changed, and 182 under the line.")
+
+
+@figure("s2-break-practice", size=(FULL, 1.75), panels=3, alt=ALT)
 def practice(a, b, c):
     right = []
     for p, (x, y, kim, crossed) in zip((a, b, c), WORK):

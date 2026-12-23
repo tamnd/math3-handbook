@@ -12,7 +12,7 @@ Chương 11 và chương này dựa trên hai định lý của Dahlquist. Chún
 | --- | --- | --- |
 | Câu hỏi | Các giá trị có hội tụ khi $h \to 0$ không? | Các giá trị có bị chặn với mọi $h$ trên các bài toán tuyến tính cứng không? |
 | Điều kiện | tính ổn định không: các nghiệm của $\rho$ (@def:lmm-zero-stable) | tính A-ổn định: các nghiệm của $\rho - z \sigma$ với mọi $\operatorname{Re} z \le 0$ (@def:stf-a-stable) |
-| Kết quả | nhất quán và có tính ổn định không tương đương với hội tụ (@thm:lmm-equivalence) | một chặn với mọi bước, không có giới hạn từ $\lambda$ |
+| Kết quả | nhất quán và có tính ổn định không tương đương với hội tụ (@thm:lmm-equivalence) | một cận với mọi bước, không có giới hạn từ $\lambda$ |
 | Điều bị cấm | bậc trên $k + 2$ với $k$ chẵn, $k + 1$ với $k$ lẻ, $k$ với các phương pháp hiện (@thm:lmm-first-barrier) | bậc trên 2, và $C > -\frac{1}{12}$ ở bậc 2 (@thm:stf-second-barrier) |
 | Điều được phép | các phương pháp Adams với mọi bậc, BDF đến $k = 6$ | phương pháp hình thang và BDF2 |
 

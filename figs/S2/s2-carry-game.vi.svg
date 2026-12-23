@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="91.52pt" viewBox="0 0 377.34 91.52">
 <!-- figure s2-carry-game from figs/S2/s2-carry-game.py, function game; fig:carry-game -->
-<metadata id="m3-figure">{"name": "s2-carry-game", "source": "figs/S2/s2-carry-game.py", "function": "game", "labels": ["fig:carry-game"], "sha256": "c90db6192664b0ebd551e310fbd5ad3cca8f99e947be42644c2ee99837bfe243"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-game", "source": "figs/S2/s2-carry-game.py", "function": "game", "labels": ["fig:carry-game"], "sha256": "2e4298dd986e1813d6ba59d5cae0326a2ce44a1c1f1a2b9a2455924a17c7e27a", "alt": "Ba nhóm khối. (a) 3 thanh và 8 khối nhỏ, bên cạnh là hai con xúc xắc ra 5 và 4. (b) 3 thanh và 17 khối nhỏ, trong đó 9 khối màu trắng. (c) 4 thanh, thanh cuối màu trắng, và 7 khối nhỏ; dòng chữ ghi nhớ: 47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

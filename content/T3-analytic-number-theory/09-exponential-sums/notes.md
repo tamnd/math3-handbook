@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-H. Weyl proved in 1916 his criterion and his inequality for polynomials [@weyl1916], and in 1921 he used the method for $\zeta(s)$ [@weyl1921]. J. E. Littlewood announced his region without zeros in 1922 [@littlewood1922]. J. G. van der Corput found his two processes in the same years [@vandercorput1921; @vandercorput1922]. R. Kusmin proved the inequality for a slow phase [@kusmin1927], and E. Landau gave it the best form [@landau1928]. The exponent $\frac13$ is older: G. Voronoi proved it for divisors in 1903 [@voronoi1903], and W. Sierpiński for the circle in 1906.
+H. Weyl proved in 1916 his criterion and his inequality for polynomials [@weyl1916], and in 1921 he used the method for $\zeta(s)$ [@weyl1921]. J. E. Littlewood announced his region without zeros in 1922 [@littlewood1922]. J. G. van der Corput found his two processes in the same years [@vandercorput1921; @vandercorput1922]. R. Kusmin proved the inequality for a slow phase [@kusmin1927], and E. Landau gave it the best form [@landau1928]. The exponent $\frac13$ is older: G. Voronoi proved it for divisors in 1903 [@voronoi1903], and W. Sierpiński for the circle in 1906 [@sierpinski1906].
 
 I. M. Vinogradov bounded the sum over primes in 1937 [@vinogradov1937]. R. C. Vaughan found the short proof forty years later [@vaughan1977]. H. D. Kloosterman introduced his sums for a problem on quadratic forms in four variables [@kloosterman1927], and A. Weil proved the best bound with algebraic geometry [@weil1948].
 

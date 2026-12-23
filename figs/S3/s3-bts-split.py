@@ -17,7 +17,12 @@ def band(c, x0, x1, y0, y1, total):
     c.label(((x0 + x1) / 2, y0 - 0.35), str(total), pos="center")
 
 
-@figure("s3-bts-split", size=(WIDE, 2.2))
+ALT = ("Three rows of base ten blocks, one under the other; each row has 3 upright rods and 2 small cubes, with 32 "
+       "at its right end. A light band behind all the rods has 90 under it, and a light band behind all the small "
+       "cubes has 6 under it.")
+
+
+@figure("s3-bts-split", size=(WIDE, 2.2), alt=ALT)
 def split(c):
     kid(c)
     low = -(ROWS - 1) * DY - 0.15

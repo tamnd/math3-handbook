@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.5pt" height="169.48pt" viewBox="0 0 328.5 169.48">
 <!-- figure a1-kernel-image from figs/A1/a1-kernel-image.py, function kernel_image; fig:kernel-image -->
-<metadata id="m3-figure">{"name": "a1-kernel-image", "source": "figs/A1/a1-kernel-image.py", "function": "kernel_image", "labels": ["fig:kernel-image"], "sha256": "06541a46556c380fc41186000e507ce10ed14b78eaa70f08721cb67677a203e3"}</metadata>
+<metadata id="m3-figure">{"name": "a1-kernel-image", "source": "figs/A1/a1-kernel-image.py", "function": "kernel_image", "labels": ["fig:kernel-image"], "sha256": "13295ba7fd57946846e14adfd888b11c0bcd727100a40124da1c1a044e6874e5", "alt": "(a) Axes x, y, z and a line labelled ker A through the origin, with an arrow on it to (1, 1, minus 1). (b) A shaded slanted plane labelled im A through the origin, holding the arrows A e1, A e2 and A e3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

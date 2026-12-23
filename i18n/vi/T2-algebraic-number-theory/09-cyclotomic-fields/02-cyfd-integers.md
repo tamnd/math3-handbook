@@ -18,7 +18,7 @@ Cho $q = p^k$ là một lũy thừa của một số nguyên tố với $q > 2$,
 $$ \Phi_q(x) = \Phi_p\bigl(x^{q/p}\bigr) = 1 + x^{q/p} + x^{2q/p} + \dots + x^{(p-1)q/p} . $$
 
 ::: lemma lem:cyfd-lambda (Nguyên tố trên $p$)
-Cho $\lambda = 1 - \zeta_q$. Khi đó $\operatorname{N}(\lambda) = p$, và $(p) = (\lambda)^m$ trong vành các số nguyên của $\mathbb{Q}(\zeta_q)$. Vậy $p$ rẽ nhánh hoàn toàn, và $(\lambda)$ là nguyên tố duy nhất trên $p$. Trường thặng dư của nó là $\mathbb{F}_p$.
+Cho $\lambda = 1 - \zeta_q$. Khi đó $\operatorname{N}(\lambda) = p$, và $(p) = (\lambda)^m$ trong vành các số nguyên của $\mathbb{Q}(\zeta_q)$. Vậy $p$ phân nhánh hoàn toàn, và $(\lambda)$ là nguyên tố duy nhất trên $p$. Trường thặng dư của nó là $\mathbb{F}_p$.
 :::
 
 ::: proof
@@ -73,12 +73,12 @@ trong đó tích lấy trên các số nguyên tố chia hết $n$.
 Với $n = 12$, trường này là trường hợp thành của $\mathbb{Q}(i)$ và $\mathbb{Q}(\sqrt{-3})$. Các biệt thức là $-4$ và $-3$, và $(-4)^2(-3)^2 = 144$. Với $n = 6$, công thức cho $-6^2/(2^2 \cdot 3) = -3$. Đây là biệt thức của $\mathbb{Q}(\zeta_3)$, đúng như phải thế.
 :::
 
-::: corollary cor:cyfd-ramified (Các số nguyên tố rẽ nhánh)
-Cho $n \not\equiv 2 \pmod 4$. Một số nguyên tố $p$ rẽ nhánh trong $\mathbb{Q}(\zeta_n)$ khi và chỉ khi $p$ chia hết $n$.
+::: corollary cor:cyfd-ramified (Các số nguyên tố phân nhánh)
+Cho $n \not\equiv 2 \pmod 4$. Một số nguyên tố $p$ phân nhánh trong $\mathbb{Q}(\zeta_n)$ khi và chỉ khi $p$ chia hết $n$.
 :::
 
 ::: proof
-Nếu $p \nmid n$ thì $p$ không rẽ nhánh theo @thm:ramk-cyclotomic. Cho $p \mid n$, và cho $q$ là lũy thừa lớn nhất của $p$ chia hết $n$. Theo giả thiết $q > 2$, nên $\varphi(q) > 1$. Số nguyên tố $p$ rẽ nhánh hoàn toàn trong $\mathbb{Q}(\zeta_q)$, nên theo @eq:ramk-tower-ef nó rẽ nhánh trong $\mathbb{Q}(\zeta_n)$.
+Nếu $p \nmid n$ thì $p$ không phân nhánh theo @thm:ramk-cyclotomic. Cho $p \mid n$, và cho $q$ là lũy thừa lớn nhất của $p$ chia hết $n$. Theo giả thiết $q > 2$, nên $\varphi(q) > 1$. Số nguyên tố $p$ phân nhánh hoàn toàn trong $\mathbb{Q}(\zeta_q)$, nên theo @eq:ramk-tower-ef nó phân nhánh trong $\mathbb{Q}(\zeta_n)$.
 :::
 
 Trong phần còn lại của chương, đôi khi một cơ sở nguyên khác với $1, \zeta, \dots, \zeta^{p-2}$ thì tốt hơn. Với $\zeta = \zeta_p$ và $p$ lẻ, hệ thức duy nhất giữa $p$ lũy thừa của $\zeta$ là $1 + \zeta + \dots + \zeta^{p-1} = 0$, sai khác một nhân tử.

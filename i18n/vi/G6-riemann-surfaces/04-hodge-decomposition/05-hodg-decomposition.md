@@ -17,7 +17,7 @@ Cho $X$ là một mặt Riemann, compact hoặc không, và cho $e \in E$ là m�
 ::: proof
 Chọn $f_n \in C^\infty_c(X)$ với $\| df_n - e \| \to 0$. Theo @prop:hodg-smooth-parts, dạng $e$ là đóng. Phủ $X$ bằng các hình vuông bản đồ $S_i$, và theo bổ đề Poincaré (@thm:drc-poincare-lemma), cho $F_i$ là một hàm trơn trên $S_i$ với $dF_i = e$. Ta có thể lấy mỗi $S_i$ nằm trong một hình vuông bản đồ lớn hơn mà trên đó $F_i$ xác định.
 
-*Một chặn trên một hình vuông.* Cho $S$ là một hình vuông cạnh $s$ trong mặt phẳng, và cho $g$ là một hàm trơn trên $\bar S$ có giá trị trung bình $c$. Khi đó
+*Một cận cho hình vuông.* Cho $S$ là một hình vuông cạnh $s$ trong mặt phẳng, và cho $g$ là một hàm trơn trên $\bar S$ có giá trị trung bình $c$. Khi đó
 $$ \int_S |g - c|^2 \, dA \le s^2 \int_S (|g_x|^2 + |g_y|^2) \, dA . $$ {#eq:hodg-poincare}
 Với $(x, y)$ và $(x', y')$ trong $S$, đi từ điểm thứ nhất đến điểm thứ hai dọc theo $(t, y)$ rồi dọc theo $(x', t)$. Theo bất đẳng thức Cauchy-Schwarz cho tích phân,
 $$ |g(x, y) - g(x', y')|^2 \le 2 s \int |g_x(t, y)|^2 \, dt + 2 s \int |g_y(x', t)|^2 \, dt . $$

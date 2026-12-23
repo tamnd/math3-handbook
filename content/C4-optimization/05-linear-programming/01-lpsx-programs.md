@@ -6,7 +6,7 @@ A linear program asks for the best value of a linear function on a set cut out b
 
 ::: definition def:lpsx-linear-program (Linear program)
 A **linear program** is a problem of the form
-$$ \text{minimize (or maximize) } \langle c, x \rangle \quad \text{subject to} \quad \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , $$
+$$ \begin{gathered} \text{minimize (or maximize) } \langle c, x \rangle \quad \text{subject to} \\ \langle a_i, x \rangle \le b_i \ (i \in I) , \quad \langle a_i, x \rangle \ge b_i \ (i \in J) , \quad \langle a_i, x \rangle = b_i \ (i \in E) , \end{gathered} $$
 with $x \in \mathbb{R}^n$ and a cost vector $c \in \mathbb{R}^n$. The finitely many constraints are given by the vectors $a_i \in \mathbb{R}^n$, the numbers $b_i$ and three disjoint finite sets $I$, $J$, $E$ of indices. **Linear programming** is the study of such problems and of the methods that solve them.
 :::
 
@@ -24,7 +24,7 @@ Let $x_{ij} \ge 0$ be the amount sent from plant $i$ to market $j$. Each plant s
 
 ::: definition def:lpsx-transportation (Transportation problem)
 Let $s_1, \dots, s_p \ge 0$ be the supplies and $d_1, \dots, d_q \ge 0$ the demands, with $\sum_i s_i = \sum_j d_j$, and let $c_{ij}$ be the unit costs. The **transportation problem** is
-$$ \text{minimize } \sum_{i, j} c_{ij} x_{ij} \quad \text{subject to} \quad \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . $$ {#eq:lpsx-transport}
+$$ \begin{gathered} \text{minimize } \sum_{i, j} c_{ij} x_{ij} \quad \text{subject to} \\ \sum_j x_{ij} = s_i \ (i = 1, \dots, p) , \quad \sum_i x_{ij} = d_j \ (j = 1, \dots, q) , \quad x \ge 0 . \end{gathered} $$ {#eq:lpsx-transport}
 :::
 
 The example has $6$ variables and $5$ equations. The equations are not independent: the sum of the two supply equations equals the sum of the three demand equations. @sec:lpsx-applications solves it. The best plan costs $350$, and @fig:lpsx-transport shows it.

@@ -14,7 +14,7 @@ Năm 1902, Hurwitz đưa ra hai chứng minh bằng chuỗi Fourier: một cho c
 
 Bohl, Sierpiński và Weyl đã độc lập chứng minh vào các năm 1909 và 1910 rằng các bội của một số vô tỉ phân bố đều modulo $1$ [@bohl1909; @sierpinski1910; @weyl1910]. Bài báo năm 1916 của Weyl định nghĩa sự phân bố đều modulo $1$ trong trường hợp tổng quát, chứng minh tiêu chuẩn bằng các tổng mũ, và xử lý các đa thức bằng phép lấy hiệu của @exr:fwrk-weyl-differencing [@weyl1916]. Định lý hiệu năm 1931 của van der Corput biến bước chuyển từ đa thức bậc $d$ sang bậc $d + 1$ thành một nguyên lý tổng quát [@kuipers1974, Chapter 1].
 
-Năm 1881, Newcomb nhận thấy những trang đầu của các bảng logarit bị mòn nhiều hơn những trang cuối, và phát biểu quy luật $\log_{10}(1 + \frac1d)$ [@newcomb1881]. Benford tìm lại nó vào năm 1938.
+Năm 1881, Newcomb nhận thấy những trang đầu của các bảng lôgarit bị mòn nhiều hơn những trang cuối, và phát biểu quy luật $\log_{10}(1 + \frac1d)$ [@newcomb1881]. Benford tìm lại nó vào năm 1938.
 
 Weierstrass trình bày hàm của ông trước Viện Hàn lâm Berlin năm 1872, và du Bois-Reymond công bố nó năm 1875 [@duboisreymond1875]. Các trung bình trễ của Mục 4.7 mang tên de la Vallée Poussin, người đã dùng chúng trong lý thuyết xấp xỉ tốt nhất bằng đa thức lượng giác.
 

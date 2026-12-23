@@ -14,7 +14,7 @@ Bổ đề địa phương của Chương 5 chỉ ra rằng các biến cố x�
 
 ## Định lý Spencer
 
-Định lý Spencer (@thm:dsc-spencer) cho một phép tô màu $n$ tập trên $n$ điểm với độ lệch cỡ $\sqrt{n}$. Thuật toán của @thm:drnd-set-balancing chỉ đạt $\sqrt{2 n \ln(2n)}$. Các thuật toán của Chương 10 đạt cỡ $\sqrt{n}$ là các bước đi ngẫu nhiên (@sec:dsc-algorithms). N. Bansal và J. Spencer đã làm cho thuật toán bước đi ngẫu nhiên của Bansal [@bansal2010] trở thành tất định [@bansalspencer2013]. Sau đó A. Levy, H. Ramadas và T. Rothvoss tìm ra một thuật toán tất định khác. Họ thay bước đi ngẫu nhiên bằng các bước được chọn với các trọng số đóng vai trò một hàm ước lượng bi quan [@levyramadasrothvoss2017].
+Định lý Spencer (@thm:dsc-spencer) cho một phép tô màu $n$ tập trên $n$ điểm với độ lệch cỡ $\sqrt{n}$. Thuật toán của @thm:drnd-set-balancing chỉ đạt $\sqrt{2 n \ln(2n)}$. Các thuật toán của Chương 10 đạt cỡ $\sqrt{n}$ là các bước ngẫu nhiên (@sec:dsc-algorithms). N. Bansal và J. Spencer đã làm cho thuật toán bước ngẫu nhiên của Bansal [@bansal2010] trở thành tất định [@bansalspencer2013]. Sau đó A. Levy, H. Ramadas và T. Rothvoss tìm ra một thuật toán tất định khác. Họ thay bước ngẫu nhiên bằng các bước được chọn với các trọng số đóng vai trò một hàm ước lượng bi quan [@levyramadasrothvoss2017].
 
 ## Tính ngẫu nhiên như một tài nguyên
 

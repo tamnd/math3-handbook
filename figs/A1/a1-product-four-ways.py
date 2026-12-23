@@ -40,7 +40,12 @@ def product_line(c, ta, tb, tab):
     cells(c, AB, at=(5.7, 0), strong=tab, name="AB")
 
 
-@figure("a1-product-four-ways", size=(FULL, 2.9), panels=4, cols=2)
+ALT = ("Each panel shows A, rows 1 2 and 3 4, times B, rows 2 0 and 1 3, with tinted cells. (a) Row 1 of A, column "
+       "1 of B, and 4 in AB, rows 4 6 and 10 12. (b) Column 2 of B and of AB. (c) Row 2 of A and of AB. (d) Column "
+       "1 of A and row 1 of B give the tinted 2 0, 6 0, plus 2 6, 4 12.")
+
+
+@figure("a1-product-four-ways", size=(FULL, 2.9), panels=4, cols=2, alt=ALT)
 def four_ways(*panels):
     for c, (words, ta, tb, tab) in zip(panels[:3], VIEWS, strict=True):
         product_line(c, ta, tb, tab)

@@ -72,7 +72,7 @@ Cho $\varepsilon > 0$. Với mọi $X$ đủ lớn, ít nhất một tỉ lệ $
 :::
 
 ::: proof
-Cố định lớp, 1 hoặc 3, và gọi $f$ là tỉ lệ các $n \leq X$ trong lớp đó có $s = 0$. Theo phần 2 của @thm:cnum-parity, $s$ chẵn. Vậy $2^s = 1$ khi $s = 0$, và $2^s \geq 4$ trong các trường hợp khác. Khi đó trung bình của $2^s$ ít nhất là $f + 4(1 - f) = 4 - 3f$. Theo định lý của Heath-Brown, nó không vượt quá $3 + 3\varepsilon$ với $X$ lớn, nên $f \geq 1/3 - \varepsilon$. Với $s = 0$, hạng bằng 0 theo chặn $r \leq s$ của @sec:tdsc-selmer, nên $n$ không là số đồng dư theo @thm:cnum-congruent-rank.
+Cố định lớp, 1 hoặc 3, và gọi $f$ là tỉ lệ các $n \leq X$ trong lớp đó có $s = 0$. Theo phần 2 của @thm:cnum-parity, $s$ chẵn. Vậy $2^s = 1$ khi $s = 0$, và $2^s \geq 4$ trong các trường hợp khác. Khi đó trung bình của $2^s$ ít nhất là $f + 4(1 - f) = 4 - 3f$. Theo định lý của Heath-Brown, nó không vượt quá $3 + 3\varepsilon$ với $X$ lớn, nên $f \geq 1/3 - \varepsilon$. Với $s = 0$, hạng bằng 0 theo cận $r \leq s$ của @sec:tdsc-selmer, nên $n$ không là số đồng dư theo @thm:cnum-congruent-rank.
 :::
 
 Dữ liệu dưới 1000 còn đi xa hơn. Trong 199 số lẻ $n < 1000$ không có ước chính phương với $n \equiv 1$ hoặc $3 \pmod 8$, chỉ 34 số qua được phép thử của Tunnell, và 165 số còn lại không là số đồng dư theo @thm:cnum-tunnell. Bảng sau tóm tắt tình trạng của một $n$ không có ước chính phương theo lớp của nó.

@@ -2,3 +2,5 @@
 '(a)~count up': '(a)~đếm thêm'
 '(b)~a nearby hundred': '(b)~số tròn trăm ở gần'
 '(c)~columns': '(c)~theo cột'
+alt:
+  s2-col-which-way: 'Ba phần. (a) Đếm thêm: một tia số ngắn với bước nhảy +2 từ 298 đến 300. (b) Số tròn trăm ở gần: một tia số có các vạch 46, 145 và 146, bước nhảy lớn +100 ở trên từ 46 đến 146, và bước nhảy nhỏ −1 ở dưới lùi về 145. (c) Theo cột: 527 cộng 386, có số 1 nhớ ở trên hàng trăm và hàng chục, dưới gạch ngang là 913.'

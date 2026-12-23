@@ -61,7 +61,7 @@ Sóng răng cưa $v(\theta) = \theta$ trên $(-\pi, \pi)$ là Lipschitz với $K
 
 ## Tiêu chuẩn của Dirichlet và Jordan
 
-Tiêu chuẩn thứ hai thay vào đó đòi hỏi biến phân bị chặn gần $\theta$. Chứng minh của nó cần một chặn cho các tích phân của $D_N$ trên các khoảng.
+Tiêu chuẩn thứ hai thay vào đó đòi hỏi biến phân bị chặn gần $\theta$. Chứng minh của nó cần một cận cho các tích phân của $D_N$ trên các khoảng.
 
 ::: lemma lem:fejr-dirichlet-integrals (Các tích phân của nhân Dirichlet bị chặn) {lean="none: Mathlib has no Dirichlet kernel"}
 Số $M = \sup \big\{ \big| \int_a^b D_N(t) \, dt \big| : N \ge 0, \ 0 \le a \le b \le \pi \big\}$ là hữu hạn.

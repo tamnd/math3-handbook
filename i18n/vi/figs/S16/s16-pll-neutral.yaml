@@ -4,3 +4,9 @@
 'Inselsberg': 'Inselsberg'
 '(a)~alternate angles': '(a)~hai góc so le trong'
 '(b)~corresponding angles': '(b)~hai góc đồng vị'
+alt:
+  s16-pll-opening: 'Một tam giác dài và hẹp được tô màu, mỗi đỉnh mang tên một ngọn núi: Brocken ở trên bên phải, Hohenhagen ở bên trái, Inselsberg ở dưới. Một cung đánh dấu mỗi góc trong ba góc; góc tại Hohenhagen lớn nhất.'
+  s16-pll-exterior-proof: Tam giác ABC, A ở trên, B ở dưới bên trái; BC kéo dài đến D bên phải. M nằm trên AC, AM và MC có một gạch. Đoạn BM kéo dài đến E ở trên bên phải, BM và ME có hai gạch. Đoạn thẳng CE. Góc BAC và góc ACE được tô màu; một cung không tô đánh dấu góc ACD.
+  s16-pll-angle-names: Hai hình, mỗi hình có đường thẳng nằm ngang l, đường thẳng m ở trên hơi nghiêng, và cát tuyến t cắt l tại P, cắt m tại Q. Tại P, góc phía trên l bên phải t được tô màu. Tại Q, (a) góc phía dưới m bên trái t, (b) góc phía trên m bên phải t.
+  s16-pll-alternate-proof: Hai đường thẳng m và l gặp nhau tại R ở tận bên phải; m đi qua S ở trên bên trái và Q, còn l đi qua P ở thấp hơn. Một cát tuyến nối P và Q, và tam giác PQR được tô màu. Các cung tô màu đánh dấu góc SQP, ở ngoài tam giác, và góc QPR, ở trong tam giác.
+  s16-pll-perpendicular: Một đường thẳng nằm ngang l với A, F và B từ trái sang phải. P ở trên F và Q ở dưới; đoạn thẳng PQ cắt l tại F theo góc vuông. AP và AQ mỗi đoạn có một gạch, và hai cung bằng nhau đánh dấu góc PAB và góc QAB.

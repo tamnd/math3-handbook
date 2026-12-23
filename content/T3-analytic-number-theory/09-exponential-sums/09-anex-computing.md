@@ -49,7 +49,7 @@ The function `arith.Blocks` is from Chapter 1.
 
 ## Good fractions
 
-The theorems need a fraction $\frac aq$ near $\alpha$, with $q$ in a good range. Euclid's algorithm for $2^{64}$ and $A$ gives the convergents of $\frac{A}{2^{64}}$. For $q < 2^{31}$ they satisfy $|\alpha - \frac aq| \le \frac{1}{q^2}$. The denominators for $\sqrt2$ are $1, 2, 5, 12, 29, 70, 169, 408, 985, \dots$ If the list has a large gap, then there are $N$ without a good $q$.
+The theorems need a fraction $\frac aq$ near $\alpha$, with $q$ in a good range. Euclid's algorithm for $2^{64}$ and $A$ gives the convergents of $\frac{A}{2^{64}}$. For $q < 2^{21}$ they satisfy $|\alpha - \frac aq| \le \frac{1}{q^2}$. The denominators for $\sqrt2$ are $1, 2, 5, 12, 29, 70, 169, 408, 985, \dots$ If the list has a large gap, then there are $N$ without a good $q$.
 
 ## The lengths in Vaughan's identity
 

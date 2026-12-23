@@ -28,10 +28,10 @@ Bắt đầu từ $3 = 2 + 1$: phép nâng cơ số cho $3 + 1$, nên $g_1 = 3$,
 Bắt đầu từ $4 = 2^2$, dãy mở đầu bằng $4, 26, 41, 60, 83, 109, 139, 173, 211$. Chẳng hạn, $26 = 2 \cdot 3^2 + 2 \cdot 3 + 2$ trở thành $2 \cdot 4^2 + 2 \cdot 4 + 2 = 42$, và $42 - 1 = 41$.
 :::
 
-@fig:pa-goodstein cho thấy các số hạng đầu của các dãy bắt đầu từ $3$ đến $6$ trên thang logarit.
+@fig:pa-goodstein cho thấy các số hạng đầu của các dãy bắt đầu từ $3$ đến $6$ trên thang lôgarit.
 
 ::: figure fig:pa-goodstein {fig=f2-pa-goodstein width=0.95}
-$12$ số hạng đầu của các dãy Goodstein bắt đầu từ $3$, $4$, $5$ và $6$, với giá trị trên thang logarit. Dãy bắt đầu từ $3$ chạm tới $0$ sau $5$ bước. Các dãy còn lại vẫn đang tăng ở bước $11$; dãy bắt đầu từ $6$ đã vượt quá hai triệu.
+$12$ số hạng đầu của các dãy Goodstein bắt đầu từ $3$, $4$, $5$ và $6$, với giá trị trên thang lôgarit. Dãy bắt đầu từ $3$ chạm tới $0$ sau $5$ bước. Các dãy còn lại vẫn đang tăng ở bước $11$; dãy bắt đầu từ $6$ đã vượt quá hai triệu.
 :::
 
 ::: algorithm alg:pa-goodstein (Một bước của dãy Goodstein)

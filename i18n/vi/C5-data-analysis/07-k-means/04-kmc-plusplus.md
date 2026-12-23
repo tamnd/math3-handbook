@@ -106,7 +106,7 @@ $$ W(C) \ge \frac{1}{2 |C|} \, |C| (|C| - q) \, \Delta^2 \ge \frac{\Delta^2}{2} 
 @fig:kmc-plusplus chạy thuật toán Lloyd 100 lần từ các điểm khởi tạo đều và 100 lần từ các điểm khởi tạo k-means++. Các điểm khởi tạo đều đạt tối ưu trong 4 lần chạy. Tỉ số trung bình của chúng so với $W^*$ là 63.56, và tệ nhất là 176.34. Các điểm khởi tạo k-means++ đạt tối ưu trong 94 lần chạy, với tỉ số trung bình 2.16 và tệ nhất 22.57. Các điểm khởi tạo của k-means++ có chi phí trung bình $4.29 W^*$ trước khi thuật toán Lloyd bắt đầu, thấp hơn nhiều so với cận $8 (\ln 9 + 2) = 33.58$ của @thm:kmc-plusplus. Các điểm khởi tạo đều có chi phí trung bình $243.65 W^*$.
 
 ::: figure fig:kmc-plusplus {fig=c5-kmc-plusplus width=0.8}
-Tỉ số $W / W^*$ của chi phí cuối cùng của thuật toán Lloyd so với tối ưu, cho 100 lần chạy từ các điểm khởi tạo đều và 100 lần chạy từ các điểm khởi tạo k-means++, trên thang logarit. Mỗi hộp trải trên nửa giữa của các tỉ số, với trung vị là một đường kẻ và các râu kéo tới tỉ số nhỏ nhất và lớn nhất. Các chấm là 100 tỉ số. Các trung vị là 57.67 và 1.
+Tỉ số $W / W^*$ của chi phí cuối cùng của thuật toán Lloyd so với tối ưu, cho 100 lần chạy từ các điểm khởi tạo đều và 100 lần chạy từ các điểm khởi tạo k-means++, trên thang lôgarit. Mỗi hộp trải trên nửa giữa của các tỉ số, với trung vị là một đường kẻ và các râu kéo tới tỉ số nhỏ nhất và lớn nhất. Các chấm là 100 tỉ số. Các trung vị là 57.67 và 1.
 :::
 
 ::: check chk:kmc-plusplus

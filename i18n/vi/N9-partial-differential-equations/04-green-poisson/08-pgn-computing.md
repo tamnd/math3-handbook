@@ -109,7 +109,7 @@ Hàm `leastSquares` giải bài toán bằng các phép phản xạ. Các cột 
 
 Kết quả tốt đến mức nào? Hàm $v$ điều hòa chính xác trên $U$ và trơn đến tận biên. Toàn bộ sai số nằm trên biên. Nếu $u$ là nghiệm thì theo @cor:plp-uniqueness
 $$ \max_{\bar U} |v - u| = \max_{\partial U} |v - g| . $$ {#eq:pgn-error-bound}
-Vậy bước 3 chặn sai số trên toàn miền, và ta không cần biết $u$. Một phương pháp dùng lưới bên trong $U$ không có chặn đơn giản như vậy. Nói cho chính xác, chương trình lấy giá trị lớn nhất trên một tập hữu hạn điểm, nên nó chỉ tìm được chặn này một cách xấp xỉ.
+Vậy bước 3 chặn sai số trên toàn miền, và ta không cần biết $u$. Một phương pháp dùng lưới bên trong $U$ không có cận đơn giản như vậy. Nói cho chính xác, chương trình lấy giá trị lớn nhất trên một tập hữu hạn điểm, nên nó chỉ tìm được cận này một cách xấp xỉ.
 
 ::: example ex:pgn-ellipsoid-green (Hàm Green của một ellipsoid)
 Cho $U$ là ellipsoid có tâm $0$ và các bán trục $1$, $0.8$ và $0.6$. Theo @thm:pgn-regular, nó có một hàm Green, vì nó lồi. Với $a = (0.3, 0, 0)$, ta cần hàm $h_a$ có các giá trị $\Phi(y - a)$ trên biên. Ta đặt $k$ điện tích trên ellipsoid lớn gấp $1.7$ lần, với $4k$ điểm trên $\partial U$. Khi đó $G(a, b) = \Phi(b - a) - h_a(b)$. Ta làm tương tự với $b = (-0.2, 0.3, 0.1)$.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.1pt" height="108.35pt" viewBox="0 0 357.1 108.35">
 <!-- figure a1-cofactor-expansion from figs/A1/a1-cofactor-expansion.py, function expansion; fig:cofactor-expansion -->
-<metadata id="m3-figure">{"name": "a1-cofactor-expansion", "source": "figs/A1/a1-cofactor-expansion.py", "function": "expansion", "labels": ["fig:cofactor-expansion"], "sha256": "0640c8ad397b17a88dff3092d6aaaf10de697aeed6237522119204293fa2d80d"}</metadata>
+<metadata id="m3-figure">{"name": "a1-cofactor-expansion", "source": "figs/A1/a1-cofactor-expansion.py", "function": "expansion", "labels": ["fig:cofactor-expansion"], "sha256": "4598ab5f6f59fa6bfcad1f230c2573eee7ed3fa6cfc27c604a6d3cea84073fc2", "alt": "Three copies of the matrix. Each shades row 1 and one column, column 1, 2 and 3 in turn, with the shared corner entry darker. Under them: (a) +2 times minus 2, (b) minus 1 times minus 5, (c) +3 times minus 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

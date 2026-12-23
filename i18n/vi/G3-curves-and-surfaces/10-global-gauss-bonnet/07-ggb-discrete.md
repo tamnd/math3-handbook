@@ -1,7 +1,7 @@
 ---
 title: Khối đa diện và lưới tam giác
 source: content/G3-curves-and-surfaces/10-global-gauss-bonnet/07-ggb-discrete.md
-source_hash: "1f8aef88"
+source_hash: "d444a2c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ func (m Mesh) DefectSum() float64 {
 }
 ```
 
-Để có các lưới kiểm thử cho mỗi giống, ta lấy mặt của một khối đặc làm từ các hình lập phương đơn vị. Khối đặc có ba hàng, mỗi hàng $2g + 1$ hình lập phương, và hàng giữa cứ cách một lại thiếu một hình lập phương, để lại $g$ lỗ vuông. Mỗi hình vuông trên mặt trở thành hai tam giác, được định hướng theo pháp tuyến ngoài.
+Để có các lưới kiểm thử cho mỗi giống, ta lấy mặt của một khối đặc làm từ các hình lập phương đơn vị. Khối đặc có ba hàng, mỗi hàng $2g + 1$ hình lập phương, và hàng giữa cứ cách một lại thiếu một hình lập phương, để lại $g$ lỗ vuông. Mỗi hình vuông trên mặt trở thành hai tam giác, được định hướng theo pháp tuyến hướng ra ngoài.
 
 ```go file=examples/G3/mesh/topology.go region=genus
 // Slab returns the closed mesh of the boundary of a solid made of unit cubes: the cells (i, j, 0) with
@@ -172,7 +172,7 @@ func Slab(g int) Mesh {
 Các bài kiểm thử của gói kiểm tra rằng mỗi lưới là đóng, rằng mỗi cạnh được hai tam giác của nó chạy qua một lần theo mỗi hướng, rằng $\chi = 2 - 2g$, và rằng các khuyết góc cộng lại bằng $2\pi\chi$. Kết quả:
 
 | $g$ | $V$ | $E$ | $F$ | $\chi$ | $\sum_i D_i$ | $2\pi\chi$ |
-|---:|---:|---:|---:|---:|---:|---:|
+|---:|---:|---:|---:|---:|-------:|-------:|
 | 0 | 16 | 42 | 28 | 2 | 12.566370614359 | 12.566370614359 |
 | 1 | 32 | 96 | 64 | 0 | 0.000000000000 | 0 |
 | 2 | 48 | 150 | 100 | -2 | -12.566370614359 | -12.566370614359 |
