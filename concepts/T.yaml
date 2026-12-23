@@ -2769,7 +2769,7 @@
     vi: định lý Siegel về hàm L
   forms:
     en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
-    vi: [định lý Siegel về L(1, χ), chặn dưới của Siegel cho L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), cận dưới của Siegel cho L(1, χ)]
   home: T3/08-siegel-walfisz/03-ansg-siegel
   prerequisites: [exceptional-zero, dirichlet-l-function]
 - id: ineffective-constant
