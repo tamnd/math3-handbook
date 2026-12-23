@@ -260,7 +260,7 @@ Ta chia cho $\pi$, và $\frac{2K}{3\pi} = \frac{c'}{3\pi}$.
 ::: solution exr:ansg-goldfeld
 Đây là một dạng với một tích phân chu tuyến. Bài báo ngắn của Goldfeld [@goldfeld1974] có nhan đề “A simple proof of Siegel's theorem”.
 
-*Hạt nhân.* Với $y > 0$, đặt $k(y) = \frac{1}{2\pi i} \int \frac{y^s}{s(s + 1) \cdots (s + 4)} \, ds$ trên đường thẳng $\sigma = 2$. Với $y < 1$, ta dời đường thẳng sang phải, và $k(y) = 0$. Với $y \ge 1$, ta dời nó sang trái và gom các thặng dư tại $0, -1, \dots, -4$:
+*Nhân của tích phân.* Với $y > 0$, đặt $k(y) = \frac{1}{2\pi i} \int \frac{y^s}{s(s + 1) \cdots (s + 4)} \, ds$ trên đường thẳng $\sigma = 2$. Với $y < 1$, ta dời đường thẳng sang phải, và $k(y) = 0$. Với $y \ge 1$, ta dời nó sang trái và gom các thặng dư tại $0, -1, \dots, -4$:
 $$ k(y) = \sum_{j = 0}^4 \frac{(-1)^j y^{-j}}{j! \, (4 - j)!} = \frac{1}{24} \Big( 1 - \frac1y \Big)^4 . $$
 
 *Các giả thiết.* Đặt $\delta = \min(\frac\varepsilon4, \frac18)$, và cho $f(s) = \sum b_n n^{-s}$ có các hệ số $b_n \ge 0$ với $b_1 = 1$. Cho $\beta \in [1 - \delta, 1)$, và
