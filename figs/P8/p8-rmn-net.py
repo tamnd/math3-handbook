@@ -51,7 +51,7 @@ while farthest(PTS)[1] >= EPS:
 K = len(PTS)
 assert min(np.linalg.norm(p - q) for p, q in itertools.combinations(PTS, 2)) >= EPS - 1e-9
 assert all(p @ p <= 1 + 1e-9 for p in PTS) and farthest(PTS)[1] < EPS
-#ASSERT
+assert K == 12
 assert EPS**-2 <= K <= (1 + 2 / EPS) ** 2
 
 ALT = ("Two panels with the same points of the unit disc. (a) Circles of radius 0.5 around the points overlap and "

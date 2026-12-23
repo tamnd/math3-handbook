@@ -24,7 +24,10 @@ for k in range(100):
         SING = s
         x = rng.standard_normal((N, N))
         LEN = np.linalg.norm(a @ (x / np.linalg.norm(x, axis=0)), axis=0)
-#ASSERT
+assert np.allclose([LEN.min(), LEN.max()], [29.8, 34.1], atol=0.05)
+assert np.allclose([SING[0], SING[-1]], [16.1, 47.0], atol=0.05)
+assert np.allclose([min(high), max(high)], [46.4, 48.0], atol=0.05)
+assert np.allclose([min(low), max(low)], [15.5, 16.4], atol=0.05)
 MID, LO, HI = math.sqrt(M), math.sqrt(M) - math.sqrt(N), math.sqrt(M) + math.sqrt(N)
 assert np.allclose([MID, LO, HI], [31.6, 15.8, 47.4], atol=0.05)
 assert math.isclose(np.sum(SING**2), M * N, rel_tol=1e-9)

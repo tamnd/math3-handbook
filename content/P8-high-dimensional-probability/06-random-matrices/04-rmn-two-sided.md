@@ -32,7 +32,7 @@ Let $A$ be as in @thm:rmn-two-sided, let $0 < \delta \le 1$ and $t \ge 0$. If $m
 $$ (1 - \delta) \lvert x \rvert \le \frac{1}{\sqrt m} \lvert Ax \rvert \le (1 + \delta) \lvert x \rvert \qquad \text{for all } x \in \mathbb{R}^n . $$ {#eq:rmn-isometry}
 :::
 
-The difference to the random projections of Chapter 3 is the word "all": there finitely many lengths are kept (@cor:cms-few-dimensions), here the lengths of a whole space of dimension $n$. Volume C5 uses such embeddings of subspaces for fast least squares. The unit circle in @fig:rmn-ellipse shows the effect for $n = 2$.
+The difference from the random projections of Chapter 3 is the word "all": there finitely many lengths are kept (@cor:cms-few-dimensions), here the lengths of a whole space of dimension $n$. Volume C5 uses such embeddings of subspaces for fast least squares. The unit circle in @fig:rmn-ellipse shows the effect for $n = 2$.
 
 ::: figure fig:rmn-ellipse {fig=p8-rmn-ellipse width=0.85 panels=2}
 The image of the unit circle under $A/\sqrt m$ for five independent $m \times 2$ Gaussian matrices $A$, with the principal axes turned back to the plane, that is, under the matrix $(\frac1m A^{\mathsf T} A)^{1/2}$. The dashed line is the unit circle. (a) $m = 10$. (b) $m = 200$.
@@ -43,7 +43,7 @@ For Gaussian entries the constants are $1$. With a probability of at least $1 - 
 The norm $K$ cannot be left out.
 
 ::: example ex:rmn-coupon (Rows from a basis)
-Let the rows be independent copies of $\sqrt n \, e_J$ with $J$ uniform on $\{1, \ldots, n\}$, as in @ex:rvd-basis. They are isotropic, and $K^2 = n/\log(n + 1)$. If $J_1, \ldots, J_m$ miss the number $k$, then $A e_k = 0$ and $s_n(A) = 0$. So $s_n(A) > 0$ needs all $n$ numbers. Each number is missed with the probability $(1 - \frac1n)^m$, and the mean number of missed ones is about $n e^{-m/n}$. It is small only if $m$ is larger than $n \log n$. No constant multiple of $n$ is enough for all isotropic laws.
+Let the rows be independent copies of $\sqrt n \, e_J$ with $J$ uniform on $\{1, \ldots, n\}$, as in @ex:rvd-basis. They are isotropic, and $K^2 = n/\log(n + 1)$. If $J_1, \ldots, J_m$ miss the number $k$, then $A e_k = 0$ and $s_n(A) = 0$. So $s_n(A) > 0$ needs all $n$ numbers. Each number is missed with the probability $(1 - \frac1n)^m$, and the mean number of missed ones is about $n e^{-m/n}$. Two numbers are both missed with the probability $(1 - \frac2n)^m \le (1 - \frac1n)^{2m}$. So the variance of the number of missed ones is at most its mean, and by Chebyshev's inequality no number is missed only with a probability of at most the inverse of the mean. For $m = an$ with a fixed $a$ this is about $e^a/n$. No constant multiple of $n$ is enough for all isotropic laws.
 :::
 
 ::: check chk:rmn-two-sided

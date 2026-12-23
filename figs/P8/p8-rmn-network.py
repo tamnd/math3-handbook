@@ -23,11 +23,12 @@ w = vec[:, -2] * np.sign(vec[:, -2] @ v)
 WRONG = int(np.sum(np.sign(w) != v))
 NOISE = np.linalg.norm(A - MEAN, 2)
 assert np.allclose(np.linalg.eigvalsh(MEAN)[[0, -3, -2, -1]], [0, 0, 40, 80], atol=1e-9)
-#ASSERT
+assert np.allclose(val[-3:], [15.2, 41.3, 81.3], atol=0.05) and math.isclose(NOISE, 15.3, abs_tol=0.05)
+assert WRONG == 0
 
 ALT = ("Three panels. (a) A square with dots without any pattern. (b) The same square after the sort: the lower left "
-       "and the upper right quarter have about three times as many dots as the other two. (c) The sorted entries rise "
-       "in an S-shaped curve from about -2 to 2, most of them near the dashed lines at -1 and 1.")
+       "and the upper right quarter have about three times as many dots as the other two. (c) The sorted entries have "
+       "two flat parts near the dashed lines at -1 and 1, with a jump between them at the middle of the axis.")
 
 
 @figure("p8-rmn-network", size=(FULL, 1.75), panels=3, share=False, aspect="auto", alt=ALT)

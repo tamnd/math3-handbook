@@ -7,9 +7,9 @@ $$ s_1(A) = \lVert A \rVert = \max_{\lvert x \rvert = 1} \lvert Ax \rvert , \qqu
 The matrix changes every length by a factor between these two numbers.
 
 ::: example ex:rmn-signs (A thousand rows of signs)
-Let $m = 1{,}000$ and $n = 250$, and let the entries of $A$ be independent random signs. Fix a unit vector $x$. The coordinates of $Ax$ are independent with the mean $0$, the variance $1$ and a bounded sub-Gaussian norm (@eq:sgv-signs), so $\lvert Ax \rvert$ differs from $\sqrt m = 31.6$ by a term of the order $1$ (@thm:rvd-norm). In the sample of @fig:rmn-opening the lengths for $250$ random unit vectors are between $@@Lmin$ and $@@Lmax$. The singular values are not concentrated in this way. They fill the interval from $@@sn$ to $@@s1$.
+Let $m = 1{,}000$ and $n = 250$, and let the entries of $A$ be independent random signs. Fix a unit vector $x$. The coordinates of $Ax$ are independent with the mean $0$, the variance $1$ and a bounded sub-Gaussian norm (@eq:sgv-signs), so $\mathbb{P}\big( \big\lvert \lvert Ax \rvert - \sqrt m \big\rvert \ge t \big) \le 2e^{-ct^2}$, where $\sqrt m = 31.6$ (@eq:rvd-norm-tail). In the sample of @fig:rmn-opening the lengths for $250$ random unit vectors are between $29.8$ and $34.1$. The singular values are not concentrated in this way. They fill the interval from $16.1$ to $47.0$.
 
-The ends of the interval are near $\sqrt m - \sqrt n = 15.8$ and $\sqrt m + \sqrt n = 47.4$. In $100$ samples $s_1(A)$ was between $@@s1lo$ and $@@s1hi$, and $s_{250}(A)$ between $@@snlo$ and $@@snhi$.
+The ends of the interval are near $\sqrt m - \sqrt n = 15.8$ and $\sqrt m + \sqrt n = 47.4$. In $100$ samples $s_1(A)$ was between $46.4$ and $48.0$, and $s_{250}(A)$ between $15.5$ and $16.4$.
 :::
 
 ::: figure fig:rmn-opening {fig=p8-rmn-opening width=1.0 panels=2}

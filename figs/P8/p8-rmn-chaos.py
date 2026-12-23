@@ -40,7 +40,7 @@ slope = (log_tail(301) - log_tail(299)) / 2
 assert math.isclose(slope, -1 / (2 * BIG), abs_tol=6e-3)
 
 ALT = ("Three graphs over t from 0 to 200. The solid curve starts at -0.8, bends down and then becomes nearly a "
-       "straight line, which ends near -11. The dashed parabola falls faster and leaves the picture near t = 100. "
+       "straight line, which ends at -12. The dashed parabola falls faster and leaves the picture near t = 100. "
        "The dotted straight line is a little above the end of the solid curve and nearly parallel to it.")
 
 

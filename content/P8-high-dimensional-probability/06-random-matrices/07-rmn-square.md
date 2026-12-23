@@ -10,7 +10,7 @@ $$ \mathbb{P}\Big( s_n(G) \le \frac{\varepsilon}{\sqrt n} \Big) \le C \varepsilo
 The constant $C = 4 \sqrt{2/\pi} = 3.19\ldots$ is enough.
 :::
 
-A net of the sphere is too expensive here. For one $x$, $\lvert Gx \rvert \le \varepsilon / \sqrt n$ is very improbable, but the net would have to be so fine that its points outnumber this gain. The proof looks at the inverse, first in one fixed direction and then in a random one.
+A net of the sphere is too expensive here. For one $x$ the event $\lvert Gx \rvert \le \varepsilon / \sqrt n$ has a small probability, but the net must be so fine that the union bound loses more than this gain. The proof looks at the inverse, first in one fixed direction and then in a random one.
 
 ::: lemma lem:rmn-inverse (The inverse in one direction) {lean="none: not in Mathlib"}
 $G$ is invertible almost surely. For a fixed unit vector $x \in \mathbb{R}^n$ the variable $1 / \lvert G^{-1} x \rvert$ has the law of $\lvert g_1 \rvert$, where $g_1$ has the law $N(0, 1)$. So for $r > 0$
@@ -42,7 +42,7 @@ $$ \lim_{n \to \infty} \mathbb{P}\big( \sqrt n \, s_n(G) \le \varepsilon \big) =
 For small $\varepsilon$ this is about $\varepsilon$, so the order in @eq:rmn-smallest is right.
 
 ::: figure fig:rmn-smallest {fig=p8-rmn-smallest width=0.85}
-The distribution function of $\sqrt n \, s_n(G)$ from $@@runs$ samples each for $n = 2$ (dotted), $n = 10$ (dashed) and $n = 100$ (solid). The thick grey line is the limit @eq:rmn-edelman. The straight line on the left is the bound $4 \sqrt{2/\pi} \, \varepsilon$.
+The distribution function of $\sqrt n \, s_n(G)$ from $2{,}000$ samples each for $n = 2$ (dotted), $n = 10$ (dashed) and $n = 100$ (solid). The thick grey line is the limit @eq:rmn-edelman. The straight line on the left is the bound $4 \sqrt{2/\pi} \, \varepsilon$.
 :::
 
 For random signs @eq:rmn-row-distance still holds if the matrix is invertible, but the distance of a sign vector to a hyperplane can be $0$ with a large probability, as after @cor:rmn-distance. Two rows of a sign matrix are equal or opposite with the probability $2^{1-n}$, so a bound that tends to $0$ with $\varepsilon$ for a fixed $n$ is false. Mark Rudelson and Roman Vershynin proved the right form.

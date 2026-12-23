@@ -29,7 +29,7 @@ for e, k in zip(RADII, SIZE):
     assert e**-2 <= k <= (1 + 2 / e) ** 2
 
 ALT = ("A graph with logarithmic axes. Over the radius from 0.125 to 1 the upper bound falls from 289 to 9 and the "
-       "lower bound from 64 to 1. Seven dots for greedy sets are between the two curves, nearer to the lower one.")
+       "lower bound from 64 to 1. Seven dots for greedy sets are between the two curves.")
 
 
 @figure("p8-rmn-volume", size=(0.72 * FULL, 1.9), aspect="auto", alt=ALT)

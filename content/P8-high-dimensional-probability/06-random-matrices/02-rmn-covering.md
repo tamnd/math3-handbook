@@ -23,7 +23,7 @@ For the first inequality, a ball of the net holds at most one point of a set wit
 In $\mathbb{R}^n$ volumes give bounds for both numbers. @fig:rmn-net shows the reason for the upper bound: around the points of a packing there are disjoint balls of half the radius.
 
 ::: figure fig:rmn-net {fig=p8-rmn-net width=0.85 panels=2}
-A set of $@@netk$ points of the unit disc with distances of at least $\varepsilon = 0.5$, to which no point can be added. (a) The discs of radius $\varepsilon$ around the points cover the unit disc, drawn with a thick line. (b) The discs of radius $\varepsilon/2$ are disjoint. They lie in the disc of radius $1 + \varepsilon/2$, drawn with a dashed line.
+A set of $12$ points of the unit disc with distances of at least $\varepsilon = 0.5$, to which no point can be added. (a) The discs of radius $\varepsilon$ around the points cover the unit disc, drawn with a thick line. (b) The discs of radius $\varepsilon/2$ are disjoint. They lie in the disc of radius $1 + \varepsilon/2$, drawn with a dashed line.
 :::
 
 ::: proposition prop:rmn-volume (Nets of the ball and of the sphere) {lean="none: a new tie would need the volume of a ball in terms of the radius"}

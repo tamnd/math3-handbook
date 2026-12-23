@@ -54,11 +54,11 @@ If $s w_i$ does not have the sign $v_i = \pm 1$, then the term number $i$ is at 
 The number of errors does not grow with $n$, for fixed $p$ and $q$. The constant is far too large for small networks: for $\mu = 0.1$ the bound is $115{,}200$ people. In a real sample the method does much better.
 
 ::: example ex:rmn-network (Four hundred people)
-Let $n = 400$, $p = 0.3$ and $q = 0.1$. The eigenvalues of $\bar A$ are $400 \cdot 0.2 = 80$ and $400 \cdot 0.1 = 40$. In the sample of @fig:rmn-network the three largest eigenvalues of $A$ are $@@l1$, $@@l2$ and $@@l3$, and the noise has the norm $\lVert E \rVert = @@noise$. The signs of the second eigenvector put $@@err$ people in the wrong group.
+Let $n = 400$, $p = 0.3$ and $q = 0.1$. The eigenvalues of $\bar A$ are $400 \cdot 0.2 = 80$ and $400 \cdot 0.1 = 40$. In the sample of @fig:rmn-network the three largest eigenvalues of $A$ are $81.3$, $41.3$ and $15.2$, and the noise has the norm $\lVert E \rVert = 15.3$. The signs of the second eigenvector give the two groups without an error. @exr:rmn-errors counts the errors for smaller $p - q$.
 :::
 
 ::: figure fig:rmn-network {fig=p8-rmn-network width=1.0 panels=3}
-One table with $n = 400$, $p = 0.3$ and $q = 0.1$. (a) The table as we see it, with a dot for each $1$. (b) The same table after a sort of the people by the entries of the second eigenvector $w$. (c) The sorted entries of $\sqrt n \, w$. The dashed lines are at $-1$ and $1$, the values for $\bar A$.
+One table with $n = 400$, $p = 0.3$ and $q = 0.1$. (a) The part of the table for the first $100$ people, with a dot for each $1$. (b) The same part after a sort of these people by the entries of the second eigenvector $w$. (c) The sorted entries of $\sqrt n \, w$ for all people. The dashed lines are at $-1$ and $1$, the values for $\bar A$.
 :::
 
 Many large networks have probabilities $p$ and $q$ that tend to $0$ as $n$ grows. For them the bound @eq:rmn-noise is too weak, since it does not use that the entries have a small variance. Chapter 7 repairs this.

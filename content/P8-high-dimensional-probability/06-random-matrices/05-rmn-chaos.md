@@ -42,11 +42,11 @@ $$ \mathbb{P}\Big( \lvert \langle X, BX \rangle \rvert \ge \frac t2 \Big) \le 2 
 The bound is Gaussian for small $t$ and exponential for large $t$. The border is at $t = K^2 \lVert A \rVert_F^2 / \lVert A \rVert$. @fig:rmn-chaos shows it.
 
 ::: figure fig:rmn-chaos {fig=p8-rmn-chaos width=0.85}
-The logarithm of $\mathbb{P}( \langle g, Ag \rangle - \mathbb{E} \langle g, Ag \rangle \ge t )$ for a standard Gaussian vector $g$ in $\mathbb{R}^{101}$ and the diagonal matrix $A$ with one entry $@@big$ and $100$ entries $1$: the solid line, from the exact law. The dashed line is $-t^2/(4 \lVert A \rVert_F^2)$, the Gaussian rate. The dotted line has the slope $-1/(2 \lVert A \rVert)$ of the exponential rate.
+The logarithm of $\mathbb{P}( \langle g, Ag \rangle - \mathbb{E} \langle g, Ag \rangle \ge t )$ for a standard Gaussian vector $g$ in $\mathbb{R}^{101}$ and the diagonal matrix $A$ with one entry $10$ and $100$ entries $1$: the solid line, from the exact law. The dashed line is $-t^2/(4 \lVert A \rVert_F^2)$, the Gaussian rate. The dotted line has the slope $-1/(2 \lVert A \rVert)$ of the exponential rate.
 :::
 
 ::: example ex:rmn-chi-squared (Back to the chi-squared law)
-Let $A = I_n$ and $X = g$. Then $\lVert A \rVert_F^2 = n$ and $\lVert A \rVert = 1$, and @eq:rmn-hanson-wright bounds $\mathbb{P}( \lvert \lvert g \rvert^2 - n \rvert \ge t )$ by $2 \exp(-c' \min(t^2/n, t))$. This is @eq:sgv-chi-squared, there with $c' = \frac18$. For a projection $P$ to a subspace of dimension $k$ the numbers are $\lVert P \rVert_F^2 = \operatorname{tr} P = k$ and $\lVert P \rVert = 1$. The bound is then that of a sum of $k$ squares, although all $n$ coordinates occur.
+Let $A = I_n$ and $X = g$. Then $\lVert A \rVert_F^2 = n$ and $\lVert A \rVert = 1$, and @eq:rmn-hanson-wright bounds $\mathbb{P}( \lvert \lvert g \rvert^2 - n \rvert \ge t )$ by $2 \exp(-c' \min(t^2/n, t))$. This is @eq:sgv-chi-squared, there with $c' = \frac18$. For the orthogonal projection $P$ to a subspace of dimension $k$ the numbers are $\lVert P \rVert_F^2 = \operatorname{tr} P = k$ and $\lVert P \rVert = 1$. The bound is then that of a sum of $k$ squares, although all $n$ coordinates occur.
 :::
 
 ::: corollary cor:rmn-distance (Distance to a subspace) {lean="none: rests on thm:rmn-hanson-wright"}
@@ -54,7 +54,7 @@ Let $X$ be as in @thm:rmn-hanson-wright, with $\mathbb{E} X_i^2 = 1$ for each $i
 $$ \mathbb{P}\big( \big\lvert \operatorname{dist}(X, E) - \sqrt k \big\rvert \ge t \big) \le 2 e^{-c t^2/K^4} . $$ {#eq:rmn-distance}
 :::
 
-With the projection $P$ to the orthogonal complement of $E$, $\operatorname{dist}(X, E)^2 = \langle X, PX \rangle$. The proof is @exr:rmn-distance. For $k = n$ it is @thm:rvd-norm. For small $k$ the theorem says little: a vector of signs has the distance $0$ to $E = \{ x_1 = x_2 \}$ with the probability $\frac12$.
+With the orthogonal projection $P$ to the orthogonal complement of $E$, $\operatorname{dist}(X, E)^2 = \langle X, PX \rangle$. The proof is @exr:rmn-distance. For $k = n$ it is @thm:rvd-norm. For small $k$ the theorem says little: a vector of signs has the distance $0$ to $E = \{ x_1 = x_2 \}$ with the probability $\frac12$.
 
 ::: check chk:rmn-chaos
 1. Show with $n = 1$ and $F(x) = x^2$ that @eq:rmn-decoupling is false for a matrix with a nonzero diagonal, if $\mathbb{E} X_1^4$ is large.

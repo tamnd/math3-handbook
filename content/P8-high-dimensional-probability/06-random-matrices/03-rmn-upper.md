@@ -16,7 +16,7 @@ $$ \sup_{x \in \mathcal N} \lvert \langle Sx, x \rangle \rvert \le \lVert S \rVe
 The idea: a unit vector where the maximum is attained has a point of the net within $\varepsilon$, and the change of each of the two vectors changes the form by at most $\varepsilon \lVert A \rVert$. @exr:rmn-net-norm asks for the proof. Part 2 is false for matrices that are not symmetric. The rotation of the plane by $90$ degrees has the norm $1$, and $\langle Sx, x \rangle = 0$ for every $x$.
 
 ::: figure fig:rmn-net-norm {fig=p8-rmn-net-norm width=0.85}
-The form $\langle Sx, x \rangle$ on the unit circle, for $x = (\cos \varphi, \sin \varphi)$ and the symmetric matrix $S$ with the rows $(@@S11, @@S12)$ and $(@@S12, @@S22)$. The dots are its values on a net with $\varepsilon = \frac14$. The upper dashed line is at $\lVert S \rVert = @@Snorm$, the lower one at the largest value on the net, $@@Snet$. The factor $2$ of the lemma is far from needed here.
+The form $\langle Sx, x \rangle$ on the unit circle, for $x = (\cos \varphi, \sin \varphi)$ and the symmetric matrix $S$ with the rows $(2, 0.8)$ and $(0.8, -1)$. The dots are its values on a net with $\varepsilon = \frac14$. The upper dashed line is at $\lVert S \rVert = 2.2$, the lower one at the largest value on the net, $2.06$. The factor $2$ of the lemma is far from needed here.
 :::
 
 ::: theorem thm:rmn-upper (The norm of a random matrix) {lean="none: the sub-Gaussian norm is not in Mathlib"}
@@ -44,7 +44,7 @@ For the $1{,}000 \times 250$ matrix of signs the two nets give up to $9^{1{,}250
 Let all entries of $A$ be equal to one random sign $\varepsilon_1$. Each entry has the same law as in @ex:rmn-signs. But $A = \varepsilon_1 e f^{\mathsf T}$ with $e = (1, \ldots, 1) \in \mathbb{R}^m$ and $f = (1, \ldots, 1) \in \mathbb{R}^n$, so $\lVert A \rVert = \lvert e \rvert \lvert f \rvert = \sqrt{mn}$ in every case. For $m = 1{,}000$ and $n = 250$ this is $500$.
 :::
 
-Talagrand's inequality gives more about the deviation. The norm of a matrix with independent entries in $[-1, 1]$ differs from its median by a term of the order $1$ (@cor:tcd-matrix-norm). That inequality does not say where the median is, and @thm:rmn-upper does.
+Talagrand's inequality gives more about the deviation. The norm of a matrix with independent entries in $[-1, 1]$ differs from its median by $t$ or more with a probability of at most $4e^{-t^2/16}$ (@cor:tcd-matrix-norm). That inequality does not say where the median is, and @thm:rmn-upper gives a bound for it.
 
 ::: check chk:rmn-upper
 1. Why does the proof choose one net for all matrices, and not a net for the given $A$?

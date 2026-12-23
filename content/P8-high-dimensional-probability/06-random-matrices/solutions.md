@@ -48,7 +48,7 @@ title: Solutions
 ::: answer chk:rmn-computing
 1. It returns $\lvert x \rvert = 1$, for each start and each $k$.
 2. $1{,}000^{-1/(4k + 2)} \ge 0.99$ means $4k + 2 \ge \log 1{,}000 / \log(1/0.99) = 687.3$, so $k \ge 172$.
-3. The lists are $1$ alone, $-1$ alone, and both points. The distance of the two points is $2 \ge 1$. Only the list of both is a net. The other lists occur if the first $R$ draws after the first point repeat it.
+3. The list holds $1$, or $-1$, or both points, whose distance is $2 \ge 1$. Only the list of both is a net. The other lists occur if the first $R$ draws after the first point repeat it.
 :::
 
 ## Exercises
@@ -125,7 +125,7 @@ This is @eq:rmn-distance with the same $c$.
 ::: solution exr:rmn-low-rank
 Let $X = \sum_{k \le r} s_k u_k v_k^{\mathsf T}$ be a singular value decomposition, where some $s_k$ can be $0$. Let $Y$ have the columns $s_k u_k$ and $Z$ the orthonormal columns $v_k$. Then $X = Y Z^{\mathsf T}$ and $\lVert Y \rVert_F = \lVert X \rVert_F \le 1$.
 
-The matrices $Y$ form the unit ball of $\mathbb{R}^{mr}$ with the norm $\lVert \cdot \rVert_F$. The matrices $Z$ are in the unit ball of $\mathbb{R}^{nr}$ with the operator norm. In the proof of @eq:rmn-volume a ball of radius $r$ has the volume $r^d v$ for every norm. So there are nets inside these two sets for the radius $\varepsilon/2$, with at most $(1 + \frac4\varepsilon)^{mr} \le (\frac5\varepsilon)^{mr}$ and $(\frac5\varepsilon)^{nr}$ points. For $X = Y Z^{\mathsf T}$ choose $Y'$ and $Z'$ in the nets. Then
+The matrices $Y$ form the unit ball of $\mathbb{R}^{mr}$ with the norm $\lVert \cdot \rVert_F$. The matrices $Z$ are in the unit ball of $\mathbb{R}^{nr}$ with the operator norm. In the proof of @eq:rmn-volume a ball of radius $\rho$ in $\mathbb{R}^d$ has the volume $\rho^d v$ for every norm. So there are nets inside these two sets for the radius $\varepsilon/2$, with at most $(1 + \frac4\varepsilon)^{mr} \le (\frac5\varepsilon)^{mr}$ and $(\frac5\varepsilon)^{nr}$ points. For $X = Y Z^{\mathsf T}$ choose $Y'$ and $Z'$ in the nets. Then
 $$ \lVert Y Z^{\mathsf T} - Y' Z'^{\mathsf T} \rVert_F \le \lVert Y - Y' \rVert_F \lVert Z \rVert + \lVert Y' \rVert_F \lVert Z - Z' \rVert < \frac\varepsilon2 + \frac\varepsilon2 . $$
 The matrices $Y' Z'^{\mathsf T}$ are in $R_r$, and there are at most $(5/\varepsilon)^{(m+n)r}$ of them.
 :::
