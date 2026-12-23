@@ -37,7 +37,7 @@ pairs. Fix such a $T$, and let $\mathcal{G}_T$ be the $(k-1)$-uniform hypergraph
 
 *Large $n$.* Since $t \ge 2$, the number $n^{1 - 1/t^{k-1}}$ tends to infinity. So there is an $n_1$, which depends on $k$ and $t$, such that for $n \ge n_1$
 $$ a - t + 1 \ge (k! - 1) \, n^{1 - 1/t^{k-1}} \qquad \text{and} \qquad \binom{n}{k-1} \ge \frac{n^{k-1}}{2 \, (k-1)!} . $$
-The right side of @eq:esst-link is then at least
+So $a - t + 1 \ge k! - 1 \ge 5$. Hence $a \ge t$, and the right side of @eq:esst-link is at least
 $$ \frac{(k! - 1)^t}{2 \, (k - 1)!} \; n^{k - 1 - 1/t^{k-2}} > n^{(k-1) - 1/t^{k-2}} , $$
 because $(k! - 1)^t \ge (k! - 1)^2 > 2 \, (k-1)!$ for $k \ge 3$. Let $n \ge n_0(k, t) = \max(n_1, n_0(k-1, t))$. Then $\mathcal{G}_T$ contains $K^{(k-1)}(t)$ by the induction hypothesis. Its vertices are not in $T$, since an edge $S$ of $\mathcal{G}_T$ contains no vertex of $T$, and each vertex of $K^{(k-1)}(t)$ lies in an edge. So $T$ and the $k - 1$ classes of $K^{(k-1)}(t)$ are $k$ disjoint classes of size $t$. Each set with one vertex in each class is $S \cup \{x\}$ for an edge $S$ of $\mathcal{G}_T$ and an $x \in T$, so it is an edge of $\mathcal{G}$.
 :::

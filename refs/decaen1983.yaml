@@ -3,6 +3,8 @@ type: article
 authors: [D. de Caen]
 title: Extension of a theorem of Moon and Moser on complete subgraphs
 journal: Ars Combinatoria
+volume: 16
 year: 1983
+pages: 5-10
 open: false
 note: The bound for the number of edges of a hypergraph without a complete hypergraph on a fixed number of vertices.

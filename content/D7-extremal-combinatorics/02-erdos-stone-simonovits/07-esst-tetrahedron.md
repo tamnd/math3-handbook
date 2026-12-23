@@ -50,7 +50,7 @@ Let $\mathcal{G}$ be a $K_4^{(3)}$-free hypergraph on $n$ vertices with $e$ edge
 
 *From below.* Let $A$ be an edge and $v$ one of the $n - 3$ other vertices. The four vertices $A \cup \{v\}$ do not form a $K_4^{(3)}$, and $A$ is an edge. So one of the three other triples in $A \cup \{v\}$ is not an edge. It contains $v$ and two vertices of $A$. Different $v$ give different triples $B$, so $\lvert P \rvert \ge (n - 3) \, e$.
 
-*Exactly.* For a pair $S$ of vertices let $d(S)$ be the number of edges that contain $S$. There are $n - 2$ triples that contain $S$, so there are $d(S) (n - 2 - d(S))$ pairs in $P$ with $A \cap B = S$. We use $\sum_S d(S) = 3e$ and the inequality $\sum_S d(S)^2 \ge (\sum_S d(S))^2 / \binom{n}{2}$ of Cauchy and Schwarz:
+*Exactly.* For a pair $S$ of vertices let $d(S)$ be the number of edges that contain $S$. There are $n - 2$ triples that contain $S$, so there are $d(S) (n - 2 - d(S))$ pairs in $P$ with $A \cap B = S$. We use $\sum_S d(S) = 3e$ and the inequality $\sum_S d(S)^2 \ge (\sum_S d(S))^2 / \binom{n}{2}$ of Cauchy and Schwarz (@thm:cauchy-schwarz-expectation):
 $$ \lvert P \rvert = \sum_S d(S) (n - 2 - d(S)) = 3 (n - 2) e - \sum_S d(S)^2 \le 3 (n - 2) e - \frac{9 e^2}{\binom{n}{2}} . $$
 Compare the two bounds and divide by $e$:
 $$ \frac{9 e}{\binom{n}{2}} \le 3 (n - 2) - (n - 3) . $$
@@ -74,7 +74,7 @@ De Caen's proof works for each $K_s^{(k)}$ [@decaen1983]. It gives $\pi(K_s^{(k)
 
 ## What is known
 
-Razborov proved $\pi(K_4^{(3)}) \le 0.561666$ with his method of flag algebras [@razborov2010]. Chapter 10 presents this method. In 2026 two preprints claimed smaller upper bounds. They are not refereed, and we use them nowhere.
+Razborov proved $\pi(K_4^{(3)}) \le 0.561666$ with his method of flag algebras [@razborov2010]. Chapter 10 presents this method. A preprint of Baber from 2012 claims the bound $0.5615$ [@baber2012]. In 2026 two more preprints claimed smaller upper bounds. We know of no refereed version of these three, and we use them nowhere.
 
 - Jeong, Park, Im, Lee and Yang claim $\pi(K_4^{(3)}) < 0.557789$, with an exact certificate and a formal proof in Lean (arXiv 2609.27495, version 1 of September 23, 2026 and version 2 of October 2, 2026) [@jeong2026].
 - Lidický and Volec report the bound $0.55753$ from a numerical computation (arXiv 2610.33850, October 24, 2026) [@lidickyvolec2026].

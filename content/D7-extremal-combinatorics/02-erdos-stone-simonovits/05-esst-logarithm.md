@@ -6,7 +6,7 @@ In @thm:esst-erdos-stone the size $t$ of the parts is fixed. If the number of ed
 
 The proof from @sec:esst-blowup does not give this. It uses hypergraphs, and there the parts have size only $(\log n)^{1/r}$, as the exponent in @thm:esst-erdos-partite shows. For graphs we can do better, because a vertex that is adjacent to all vertices of a set forms cliques with each clique inside the set. The next lemma uses this, with an idea of Nikiforov [@nikiforov2008]: the complete multipartite graph is built round disjoint cliques that we keep.
 
-We need one word. Let $\mathcal{M}$ be a set of cliques with $s$ vertices in a graph $G$. A *covered* $K_s(t)$ is a copy of $K_s(t)$ in $G$ whose vertices can be split into $t$ disjoint members of $\mathcal{M}$. Each of these cliques has one vertex in each class of the copy. For $s = 1$ a clique is one vertex, and a copy of $K_1(t)$ is a set of $t$ vertices.
+We need one word. Let $\mathcal{M}$ be a set of cliques with $s$ vertices in a graph $G$. A *covered* $K_s(t)$ is a copy of $K_s(t)$ in $G$ whose vertices can be split into $t$ disjoint members of $\mathcal{M}$, each with exactly one vertex in each class of the copy. For $s = 1$ a clique is one vertex, and a copy of $K_1(t)$ is a set of $t$ vertices.
 
 ::: lemma lem:esst-covered (Many cliques give large parts)
 Let $s \ge 1$ and $0 < \alpha \le 1$. There are $c > 0$ and $n_0$, which depend on $s$ and $\alpha$, such that the following holds for each graph $G$ on $n \ge n_0$ vertices. If $\mathcal{M}$ is a set of at least $\alpha n^s$ cliques with $s$ vertices in $G$, then $G$ has a covered $K_s(t)$ with $t \ge c \log n$.
@@ -33,7 +33,7 @@ Let $r \ge 1$ and $\varepsilon > 0$. There are $c > 0$ and $n_0$, which depend o
 :::
 
 ::: proof
-We have $\pi(K_{r+1}) = 1 - \frac{1}{r}$ and $\frac{n^2}{2} \ge \binom{n}{2}$. By @thm:esst-supersaturation the graph has at least $\delta n^{r+1}$ copies of $K_{r+1}$ for large $n$, where $\delta > 0$ depends on $r$ and $\varepsilon$, and $\delta \le 1$. Apply @lem:esst-covered with $s = r + 1$, $\alpha = \delta$ and the set $\mathcal{M}$ of all cliques with $r + 1$ vertices.
+We have $\pi(K_{r+1}) = 1 - \frac{1}{r}$ by @thm:tur-turan and @prop:tur-edge-count, and $\frac{n^2}{2} \ge \binom{n}{2}$. By @thm:esst-supersaturation the graph has at least $\delta n^{r+1}$ copies of $K_{r+1}$ for large $n$, where $\delta > 0$ depends on $r$ and $\varepsilon$, and $\delta \le 1$. Apply @lem:esst-covered with $s = r + 1$, $\alpha = \delta$ and the set $\mathcal{M}$ of all cliques with $r + 1$ vertices.
 :::
 
 A copy of $K_{r+1}(t)$ contains $K_{r+1}(t')$ for each $t' \le t$. So the theorem contains @thm:esst-erdos-stone, and its proof does not use @sec:esst-partite or @sec:esst-blowup.
@@ -54,7 +54,7 @@ since $\log n \le \frac{t}{3} \log \frac{1}{p}$. This tends to 0, and by Markov'
 So for large $n$ some graph has both properties. Take $C = 4/\log(1/p)$, which is at least $t/\log n$ for large $n$.
 :::
 
-For $r = 1$ and density $\frac{1}{2}$ we can compute both sides. @fig:esst-logarithm shows the largest $t$ that @thm:tur-kst gives for all graphs, and the smallest $t$ that some graph avoids.
+For $r = 1$ and density $\frac{1}{2}$ we can compute both sides. @fig:esst-logarithm shows the largest $t$ that @thm:tur-kst gives for all graphs. It also shows a $t$ that some graph avoids, from the mean number of copies in $G(n, \frac{1}{2})$.
 
 ::: figure fig:esst-logarithm {fig=d7-esst-logarithm width=1}
 The size $t$ of the parts against $\log_2 n$, for $n = 2^4, 2^6, \dots, 2^{40}$ and graphs with at least $\frac{1}{2} \binom{n}{2}$ edges. Lower points: the largest $t$ such that the bound of @thm:tur-kst gives a $K_{t,t}$ in each of these graphs. Upper points: the smallest $t$ such that $G(n, \frac{1}{2})$ has fewer than $\frac{1}{2}$ copies of $K_{t,t}$ on average, so that one of these graphs has none.
@@ -63,7 +63,7 @@ The size $t$ of the parts against $\log_2 n$, for $n = 2^4, 2^6, \dots, 2^{40}$ 
 How does $c$ depend on $\varepsilon$ and $r$? The proof above gives a small number. Bollobás and Erdős showed the order $\log n$ [@bollobaserdos1973], and Chvátal and Szemerédi showed that $c$ can be a constant divided by $\log(1/\varepsilon)$ for small $\varepsilon$, with a constant that does not depend on $r$ [@chvatalszemeredi1981]. We state this and do not use it.
 
 ::: pitfall pit:esst-log-hypergraph (Not for hypergraphs)
-@lem:esst-covered is false if $\mathcal{M}$ is replaced by the edges of a dense $s$-uniform hypergraph with $s \ge 3$. Then the largest $K^{(s)}(t)$ can have $t$ of order $(\log n)^{1/(s-1)}$ only. The proof breaks in the last step: a new vertex that forms edges with each $R_i$ does not form edges with the mixed sets that take vertices from different $R_i$.
+@lem:esst-covered is false if $\mathcal{M}$ is replaced by the edges of a dense $s$-uniform hypergraph with $s \ge 3$. Then the largest $K^{(s)}(t)$ can have $t$ of order $(\log n)^{1/(s-1)}$ only, by the count of @prop:esst-log-sharp in a random $s$-uniform hypergraph. The proof breaks in the last step: a new vertex that forms edges with each $R_i$ does not form edges with the mixed sets that take vertices from different $R_i$.
 :::
 
 ::: check chk:esst-logarithm

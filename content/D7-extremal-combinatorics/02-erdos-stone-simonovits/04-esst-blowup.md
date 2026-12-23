@@ -67,7 +67,7 @@ This is @thm:tur-erdos-simonovits, which D3 derived from the theorem of Erdős a
 ::: example ex:esst-densities (Three graphs)
 1. The 5-cycle has chromatic number 3, so $\pi(C_5) = \frac{1}{2}$. The pentagon with a new vertex joined to all five has chromatic number 4 and density $\frac{2}{3}$.
 2. The octahedron has density $\frac{1}{2}$. So has $K_3(100)$, a graph with 300 vertices and 30 000 edges.
-3. The icosahedron has 12 vertices and 30 edges. It is planar, and it has a vertex whose neighbors form a 5-cycle, so its chromatic number is 4. So its density is $\frac{2}{3}$.
+3. The icosahedron has 12 vertices and 30 edges. It has a vertex whose neighbors form a 5-cycle, so 3 colors are not enough. Four colors are enough. Give the top vertex color 4, the upper 5-cycle the colors 1, 2, 1, 2, 3, the lower 5-cycle the colors 3, 4, 3, 4, 2, and the bottom vertex color 1. Here the lower vertex number $i$ is adjacent to the upper vertices $i$ and $i + 1$, counted modulo 5. So the chromatic number is 4, and the density is $\frac{2}{3}$.
 :::
 
 For hypergraphs with $k \ge 3$ there is no formula like @eq:esst-chromatic. The blow-up theorem still compares densities: if a blow-up of $\mathcal{H}'$ contains $\mathcal{H}$, then $\pi(\mathcal{H}) \le \pi(\mathcal{H}')$. But no analog of Turán's theorem is known that gives the densities to start from. @sec:esst-tetrahedron shows how much is open.

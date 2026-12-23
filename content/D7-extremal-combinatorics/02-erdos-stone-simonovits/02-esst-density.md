@@ -42,7 +42,7 @@ The quotient $\operatorname{ex}(n, H)/\binom{n}{2}$ for $4 \le n \le 30$ and $H 
 :::
 
 ::: pitfall pit:esst-below-limit (The density of an extremal graph is above the limit)
-The quotient falls to $\pi(\mathcal{H})$ from above. So $\operatorname{ex}(n, \mathcal{H}) \ge \pi(\mathcal{H}) \binom{n}{k}$ for every $n \ge k$, and never less. For example $\operatorname{ex}(8, K_4) = 21 > \frac{2}{3} \cdot 28 = 18.7$. A hypergraph with density a little above $\pi(\mathcal{H})$ need not contain $\mathcal{H}$ when $n$ is small.
+The quotient falls to $\pi(\mathcal{H})$ from above. So $\operatorname{ex}(n, \mathcal{H}) \ge \pi(\mathcal{H}) \binom{n}{k}$ for every $n \ge k$, and never less. For example $\operatorname{ex}(8, K_4) = 21 > \frac{2}{3} \cdot 28 \approx 18.7$. A hypergraph with density a little above $\pi(\mathcal{H})$ need not contain $\mathcal{H}$ when $n$ is small.
 :::
 
 ## Supersaturation

@@ -1,8 +1,8 @@
 """D7, Chapter 2, fig:esst-densities. Known Turán densities for k = 2 and k = 3 in the interval from 0 to 1.
 
 The method: the upper line has the values 1 - 1/r for r = 1, ..., 12, which are all densities of graphs up to 11/12. The
-lower line has the proved values 0, 2/9, 4/9 and 3/4 and the interval from 5/9 to 0.5617 for four vertices and all
-triples. The shaded parts are the first gaps. The program checks the ends k!/k^k of the gaps.
+lower line has four of the proved values, 0, 2/9, 4/9 and 3/4, and the interval from 5/9 to 0.5617 for four vertices
+and all triples. The shaded parts are the first gaps. The program checks the ends k!/k^k of the gaps.
 """
 
 from fractions import Fraction as F
