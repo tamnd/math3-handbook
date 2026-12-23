@@ -40,7 +40,7 @@ For the well $-2 \operatorname{sech}^2 x$ of @sec:essp-opening, with $h = 10^{-3
 | $10$ | $-1.00000002$ | $0.03039448$ | $0.12083551$ |
 | $20$ | $-1.00000004$ | $0.00683327$ | $0.02731386$ |
 
-The eigenvalue below $0$ settles at $-1$: the eigenfunction $\operatorname{sech} x$ is of size $e^{-L}$ at the walls, and the error is of the order of $e^{-2L}$ until the error $O(h^2)$ of the difference quotient, here $4 \cdot 10^{-8}$, takes over. The eigenvalues above $0$ fall to $0$ like $L^{-2}$ and come closer together, as the box eigenvalues of $V = 0$ do. In the limit they fill $[0, \infty) = \sigma_{ess}$, and none of them is an eigenvalue of $H$ (@fig:essp-box). A computed eigenvalue that does not move as $L$ grows is a candidate for $\sigma_d$; one that moves like $L^{-2}$ belongs to the continuum.
+The eigenvalue below $0$ settles at $-1$. The eigenfunction $\operatorname{sech} x$ is of size $e^{-L}$ at the walls, and the error is of the order of $e^{-2L}$ until the error $O(h^2)$ of the difference quotient, here $4 \cdot 10^{-8}$, takes over. The eigenvalues above $0$ fall to $0$ like $L^{-2}$ and come closer together, as the box eigenvalues of $V = 0$ do. In the limit they fill $[0, \infty) = \sigma_{ess}$, and none of them is an eigenvalue of $H$ (@fig:essp-box). A computed eigenvalue that does not move as $L$ grows is a candidate for $\sigma_d$; one that moves like $L^{-2}$ belongs to the continuum.
 
 ::: figure fig:essp-box {fig=n12-essp-box width=0.95}
 (a) The lowest eigenvalues of $-\frac{d^2}{dx^2} - 6 \operatorname{sech}^2 x$ on $(-L, L)$ against $L \in [0.5, 12]$. Two settle at $-4$ and $-1$ (dashed); the others decrease to $0$. (b) The distances of the two lowest ones from their values at $L = 20$, on a log scale, against $L$, with the slopes $e^{-4L}$ and $e^{-2L}$ (dotted).
@@ -83,7 +83,7 @@ if inside {
 }
 ```
 
-Here $\sigma(H) \subset [\min v - 2, \max v + 2]$, since $\lVert H - M_v \rVert \le 2$. The grid can miss a band or a gap shorter than its step; @thm:essp-floquet-bloch gives the check that there are at most $p$ bands, and their ends are the eigenvalues of $H(0)$ and $H(\pi)$, where $\Delta = \pm 2$. For $v = (a, -a)$ the algorithm returns $[-\sqrt{a^2 + 4}, -|a|]$ and $[|a|, \sqrt{a^2 + 4}]$ to $10^{-12}$. For $v = (1, -\frac12, 2)$ it returns the three bands
+Here $\sigma(H) \subset [\min v - 2, \max v + 2]$, since $\lVert H - M_v \rVert \le 2$. The grid can miss a band or a gap shorter than its step. @thm:essp-floquet-bloch gives a check: there are at most $p$ bands, and their ends are the eigenvalues of $H(0)$ and $H(\pi)$, where $\Delta = \pm 2$. For $v = (a, -a)$ the algorithm returns $[-\sqrt{a^2 + 4}, -|a|]$ and $[|a|, \sqrt{a^2 + 4}]$ to $10^{-12}$. For $v = (1, -\frac12, 2)$ it returns the three bands
 $$ [-1.52101, -1.08378] , \qquad [0.44029, 1.35772] , \qquad [2.66329, 3.14350] . $$
 The same search in the variable $k$, with $\Delta = 2 \cos k + \frac{\alpha}{k} \sin k$, gives the Kronig-Penney bands. For $\alpha = 5$ they are $[1.86151, \pi]$, $[4.21275, 2\pi]$, $[6.97179, 3\pi]$ and $[9.91860, 4\pi]$ in $k$, and the gaps above $\pi$, $2\pi$, $3\pi$ and $4\pi$ have the widths $1.071$, $0.689$, $0.494$ and $0.381$.
 

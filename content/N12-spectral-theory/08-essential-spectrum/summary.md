@@ -17,7 +17,5 @@ title: Summary
 | $\sigma_d(A)$ | the discrete spectrum of A | @sec:essp-parts |
 | $\sigma_{ess}(A)$ | the essential spectrum of A | @sec:essp-parts |
 | $L^2 + L^\infty_\varepsilon$ | the V that are an L^2 function plus a function bounded by any given epsilon | @sec:essp-schrodinger |
-| $D_A$ | the domain of A with the graph norm | @sec:essp-fredholm |
-| $U$ | the Floquet-Bloch map onto L^2 of the circle with values in C^p | @sec:essp-periodic |
 | $H(\theta)$ | the p x p matrix of a periodic Jacobi operator at the quasi-momentum theta, as H(theta) | @sec:essp-periodic |
 | $\Delta(E)$ | the discriminant of a periodic Jacobi operator, the trace of the monodromy over one period, as Delta(E) | @sec:essp-periodic |

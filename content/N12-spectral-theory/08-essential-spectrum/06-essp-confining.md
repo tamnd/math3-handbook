@@ -14,7 +14,7 @@ The proof is @exr:essp-confining. The form is closed by @exr:qfrm-form-sum, appl
 $$ \int_{|x| > R} |u|^2 \, dx \le \frac{1}{m(R)} \int (V + c + 1) |u|^2 \, dx \le \frac{1}{m(R)} , \qquad m(R) = \inf_{|x| > R} (V(x) + c + 1) \to \infty . $$ {#eq:essp-tails}
 
 ::: example ex:essp-oscillators (Oscillators)
-For $V = x^2$ on $\mathbb{R}$ the theorem gives an operator $H$ with compact resolvent. It is the oscillator of @ex:sadj-oscillator: for $u \in C_c^\infty(\mathbb{R})$ an integration by parts gives $q(v, u) = \langle v, -u'' + x^2 u \rangle$ for all $v \in Q(q)$, so $H$ extends the closure of the oscillator by part 4 of @thm:qfrm-representation, and the two self-adjoint operators are equal by @prop:sadj-maximal. So $\sigma_{ess}(-\frac{d^2}{dx^2} + x^2) = \emptyset$, as the eigenvalues $2n + 1$ showed.
+For $V = x^2$ on $\mathbb{R}$ the theorem gives an operator $H$ with compact resolvent. It is the oscillator of @ex:sadj-oscillator. For $u \in C_c^\infty(\mathbb{R})$ an integration by parts gives $q(v, u) = \langle v, -u'' + x^2 u \rangle$ for all $v \in Q(q)$. So $H$ extends the closure of the oscillator by part 4 of @thm:qfrm-representation, and the two self-adjoint operators are equal by @prop:sadj-maximal. So $\sigma_{ess}(-\frac{d^2}{dx^2} + x^2) = \emptyset$, as the eigenvalues $2n + 1$ showed.
 
 For $\beta \ge 0$ the anharmonic oscillator $H(\beta)$ of @eq:krel-anharmonic is the operator of the form $\lVert u' \rVert^2 + \lVert x u \rVert^2 + \beta \lVert x^2 u \rVert^2$, which is $q$ for $V = x^2 + \beta x^4$. This $V$ tends to $\infty$, so $H(\beta)$ has compact resolvent, and its spectrum is a sequence of eigenvalues $E_0(\beta) \le E_1(\beta) \le \cdots \to \infty$. This is the fact that Chapter 7 used.
 :::

@@ -59,7 +59,7 @@ Let $p = 3$. Write out $H(\theta)$, check part 1 of @thm:essp-floquet-bloch dire
 :::
 
 ::: exercise exr:essp-weyl-form {level=4 source=weyl1909}
-Weyl [@weyl1909] studied the set of limit points of the spectrum of a bounded self-adjoint $A$, together with its eigenvalues of infinite multiplicity, and proved that it does not change when a compact self-adjoint operator is added.
+Weyl [@weyl1909] studied the set of limit points of the spectrum of a bounded self-adjoint $A$, together with its eigenvalues of infinite multiplicity. He proved that this set does not change when a compact self-adjoint operator is added.
 
 1. Show that this set is $\sigma_{ess}(A)$, and deduce Weyl's result from @thm:essp-weyl.
 2. Let $r_1, r_2, \ldots$ list the rationals in $[0, 1]$, and let $D$ be diagonal with the eigenvalues $r_j$. Show that $\sigma_{ess}(D) = \sigma_{ess}(M_x) = [0, 1]$ on $L^2(0, 1)$, although $D$ has only eigenvalues and $M_x$ has none.

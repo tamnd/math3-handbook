@@ -15,6 +15,8 @@ Then $B (A - z)^{-1}$ is compact for every $z \in \rho(A)$, since $B (A - z)^{-1
 2. Let $A$ be self-adjoint, let $B$ be relatively compact with respect to $A$, and let $C = A + B$ be self-adjoint on $D(A)$. Then $\sigma_{ess}(C) = \sigma_{ess}(A)$.
 :::
 
+This is **Weyl's theorem on the essential spectrum** [@weyl1909].
+
 ::: proof
 *Part 1.* The hypothesis is symmetric in $A$ and $C$, so it is enough to show $\sigma_{ess}(A) \subset \sigma_{ess}(C)$. Let $\lambda \in \sigma_{ess}(A)$, let $(x_n)$ be a Weyl sequence for $\lambda$ (@thm:essp-weyl-criterion), and let $K = (A - i)^{-1} - (C - i)^{-1}$. For $x \in D(A)$,
 $$ (A - i)^{-1} x - \frac{x}{\lambda - i} = \frac{1}{\lambda - i} (A - i)^{-1} (\lambda - A) x , $$
