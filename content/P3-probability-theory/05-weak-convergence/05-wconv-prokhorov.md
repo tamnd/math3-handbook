@@ -18,6 +18,8 @@ Let $\Pi$ be the family of normal laws $N(m, s^2)$ with $|m| \le 1$ and $0 < s \
 The laws $N(n, 1)$, $n \ge 0$, form a family that is not tight. For each $a$, the law $N(n, 1)$ with $n > a + 2$ gives $[-a, a]$ less than $\Phi(-2) = 0.0228$.
 :::
 
+@fig:wconv-tight shows laws of the tight family and laws of the family that is not tight.
+
 ::: figure fig:wconv-tight {fig=p3-wconv-tight width=1.0 panels=2}
 (a) The densities of nine normal laws $N(m, s^2)$ with $\lvert m \rvert \le 1$ and $s \le 1.5$, and the interval $K = [-3.94, 3.94]$ (shaded), which holds at least $0.95$ of each. (b) The densities of $N(n, 1)$ for $n = 0, \ldots, 4$: no fixed interval holds most of the mass of all of them.
 :::

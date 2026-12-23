@@ -65,11 +65,11 @@ The Cauchy case needs the inversion formula, and @ex:chf-laplace-cauchy proves i
 
 With @prop:chf-basic, the table gives more laws. The normal law $N(m, s^2)$ is the law of $m + sZ$, so its characteristic function is $e^{itm - s^2 t^2/2}$. The uniform law on $[a, b]$ has $(e^{itb} - e^{ita}) / (it(b - a))$.
 
+@fig:chf-table shows two facts that hold in general. First, the smoother the density, the faster $\varphi$ falls: the uniform density has jumps and $\sin t / t$ falls like $1/t$, while the normal density is smooth and $e^{-t^2/2}$ falls fast. Second, a law that lives on the integers has $e^{2\pi i k} = 1$ for each integer $k$, so $\varphi(t + 2\pi) = \varphi(t)$. Its characteristic function never tends to $0$, and the Bernoulli and Poisson curves return to the modulus $1$ at $t = 2\pi$.
+
 ::: figure fig:chf-table {fig=p3-chf-table width=1.0 panels=2}
 Characteristic functions of six laws. (a) Three symmetric laws, whose characteristic functions are real: the uniform law on $[-1, 1]$, the standard normal law and the standard Cauchy law. (b) The modulus $\lvert \varphi(t) \rvert$ for the Bernoulli law with $p = 0.3$, the Poisson law with $\lambda = 2$ and the exponential law with the mean $1$.
 :::
-
-@fig:chf-table shows two facts that hold in general. First, the smoother the density, the faster $\varphi$ falls: the uniform density has jumps and $\sin t / t$ falls like $1/t$, while the normal density is smooth and $e^{-t^2/2}$ falls fast. Second, a law that lives on the integers has $e^{2\pi i k} = 1$ for each integer $k$, so $\varphi(t + 2\pi) = \varphi(t)$. Its characteristic function never tends to $0$, and the Bernoulli and Poisson curves return to the modulus $1$ at $t = 2\pi$.
 
 ## Sums of independent variables
 

@@ -1,7 +1,7 @@
 ---
 title: Phép đưa về dạng hai đường chéo Golub-Kahan
 source: content/C3-numerical-linear-algebra/05-singular-value-decomposition/03-svdc-bidiagonal.md
-source_hash: "df9f54a1"
+source_hash: "cd59f2f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,8 @@ Phép rút gọn xen kẽ hai loại [[householder-reflection|phép phản xạ 
 5. | ngược lại, nếu $k = n - 1$: $f_k \leftarrow a_{k, k + 1}$
 6. $U \leftarrow P_1 \cdots P_n$ và $V \leftarrow Q_1 \cdots Q_{n - 2}$, từ các vectơ đã lưu nếu cần đến chúng
 :::
+
+@fig:svdc-bidiagonal-steps cho thấy lần lượt từng phép phản xạ trên một ma trận cỡ $6 \times 4$.
 
 ::: figure fig:svdc-bidiagonal-steps {fig=c3-svdc-bidiagonal-steps width=0.95}
 @alg:svdc-bidiagonalize trên một ma trận cỡ $6 \times 4$. Mỗi ô cho thấy ma trận sau thêm một phép phản xạ: $P_1$, $Q_1$, $P_2$, $Q_2$, $P_3$, $P_4$. Các phần tử mà phép phản xạ thay đổi được tô màu (màu nhấn), các số không mà nó tạo ra để trống và đánh dấu 0, các số không tạo ra trước đó để trống, và các phần tử mà nó giữ nguyên có màu xám.

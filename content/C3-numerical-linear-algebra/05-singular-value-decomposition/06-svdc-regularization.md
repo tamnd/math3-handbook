@@ -61,11 +61,11 @@ $$ \sum_{i = 1}^{n} \bigl( (\sigma_i y_i - c_i)^{2} + \lambda^{2} y_i^{2} \bigr)
 Each term depends on one $y_i$, and its derivative $2 \sigma_i (\sigma_i y_i - c_i) + 2 \lambda^{2} y_i$ vanishes at $y_i = \sigma_i c_i / (\sigma_i^{2} + \lambda^{2}) = \varphi_i c_i / \sigma_i$. The term is a strictly convex quadratic, so this is its minimum. Then $\sigma_i y_i - c_i = -(1 - \varphi_i) c_i$, which gives @eq:svdc-lnorms.
 :::
 
+@fig:svdc-filter compares the two filters. Tikhonov keeps the components with $\sigma_i \gg \lambda$ and multiplies those with $\sigma_i \ll \lambda$ by about $\sigma_i^{2} / \lambda^{2}$. Then the noise term $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ is about $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, which is small.
+
 ::: figure fig:svdc-filter {fig=c3-svdc-filter width=0.8}
 The filter factors as functions of $\sigma$ for $\lambda = 10^{-3}$. The truncated SVD that keeps the values $\sigma_i > \lambda$ has the step (black). Tikhonov regularization has the smooth curve (accent), equal to $\tfrac12$ at $\sigma = \lambda$, above 0.99 for $\sigma \ge 10 \lambda$ and below 0.01 for $\sigma \le \lambda / 10$.
 :::
-
-@fig:svdc-filter compares the two filters. Tikhonov keeps the components with $\sigma_i \gg \lambda$ and multiplies those with $\sigma_i \ll \lambda$ by about $\sigma_i^{2} / \lambda^{2}$. Then the noise term $\varphi_i (u_i^{\mathsf T} e) / \sigma_i$ is about $\sigma_i (u_i^{\mathsf T} e) / \lambda^{2}$, which is small.
 
 ## The L-curve
 
@@ -82,11 +82,11 @@ If $\lambda$ is too small, noise dominates, and at $\lambda = 10^{-6}$ the error
 
 After the SVD, each $\lambda$ costs $O(n)$ flops, so a fine grid is cheap. The functions `LCurve` and `Corner` carry out lines 2 to 5.
 
+In @fig:svdc-lcurve the corner gives the relative error 0.205. The best $\lambda$ on the grid, $5.37 \cdot 10^{-3}$, gives 0.162, and the best truncated SVD gives 0.157. Those two need the exact $x$, which a real problem does not have. The corner is a heuristic, and it fails when the curve has no clear corner.
+
 ::: figure fig:svdc-lcurve {fig=c3-svdc-lcurve width=0.85}
 The L-curve of the blurring problem for 601 values $\lambda = 10^{-6 + j/100}$: $\lVert x_\lambda \rVert$ against $\lVert A x_\lambda - b \rVert$, on log scales. The corner (accent) is at $\lambda = 9.77 \cdot 10^{-4}$, with residual $3.05 \cdot 10^{-3}$, $\lVert x_\lambda \rVert = 4.46$ and relative error 0.205. The hollow circle marks the $\lambda$ with the smallest error.
 :::
-
-In @fig:svdc-lcurve the corner gives the relative error 0.205. The best $\lambda$ on the grid, $5.37 \cdot 10^{-3}$, gives 0.162, and the best truncated SVD gives 0.157. Those two need the exact $x$, which a real problem does not have. The corner is a heuristic, and it fails when the curve has no clear corner.
 
 ::: check chk:svdc-regularization
 1. Why do the coefficients $\lvert u_i^{\mathsf T} b \rvert$ in @fig:svdc-picard stop falling near $5 \cdot 10^{-4}$?
