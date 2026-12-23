@@ -28,7 +28,7 @@ def filt(c):
             c.segment(POS[y], POS[x], color="accent" if on else "muted", width=1.0 if on else 0.6)
     for x, p in POS.items():
         c.point(p, r=2.3 if x in G else 1.8, color="accent" if x in G else "ink")
-    for x, side in (("p", "above left"), ("q", "above right"), ("r", "right"), ("s", "right"), ("t", "right")):
-        c.label(POS[x], x, pos=side, size="footnotesize", gap=5)
+    for x, side in (("p", "right"), ("q", "left"), ("r", "right"), ("s", "right"), ("t", "right")):
+        c.label(POS[x], x, pos=side, size="footnotesize", gap=12 if x in "pq" else 5)
     c.label(POS["1"], "\\mathbb{1}", pos="right", size="footnotesize", gap=6)
     c.label((-2.3, 2.9), "G", pos="center", size="footnotesize", color="accent")
