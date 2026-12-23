@@ -65,7 +65,11 @@ One direction is @thm:rcfb-tangent. For the other apply @thm:rcfb-measure to the
 :::
 
 ::: pitfall pit:rcfb-factor (The factor $r^{-m}$ is part of the hypothesis)
-In @eq:rcfb-flat-blow-up the measure of a ball is compared with $r^m$. A weaker hypothesis would allow any factors $c(r) > 0$ instead of $r^{-m}$, and would ask only for a limit that is a multiple of $\mathcal{H}^m \llcorner T_x$. The theorem is false then, already for $m = n = 1$: there is a singular measure on the line whose blow-ups with free factors all tend to Lebesgue measure. Section 5.3 studies limits with free factors.
+In @eq:rcfb-flat-blow-up the measure of a ball is compared with $r^m$. A weaker hypothesis would allow any factors $c(r) > 0$ instead of $r^{-m}$, and would ask only for a limit that is a multiple of $\mathcal{H}^m \llcorner T_x$. The theorem is false then, already for $m = n = 1$: there is a singular measure $\mu$ on $[0, 1]$ whose blow-ups with free factors tend to Lebesgue measure at almost every point. Section 5.3 studies limits with free factors.
+
+For $\mu$, choose the binary digits $x_k$ of $x$ independently, with $x_k = 1$ with the probability $\frac12 + \varepsilon_k$, where $\varepsilon_k = \frac{1}{4 \sqrt k}$. Let $s_n = \sum_{k \le n} \varepsilon_k^2$, which tends to $\infty$. The sum $\sum_{k \le n} \varepsilon_k (2x_k - 1)$ has the mean $2 s_n$ for $\mu$ and $0$ for Lebesgue measure, and its variance is at most $s_n$ for both. By Chebyshev's inequality it is on the wrong side of $s_n$ with probability at most $\frac{1}{s_n}$. For $n_j$ with $s_{n_j} \ge j^2$ these numbers have a finite sum. So $\mu$ and Lebesgue measure live on disjoint sets.
+
+For $\mu$-almost every $x$ and all large $k$, the digits of $x$ with the numbers from $k - 5 \log k$ to $k$ are not all equal, again since the probabilities have a finite sum. So the dyadic interval of level $k$ around $x$ and its two neighbors differ only in these digits. The quotient of their measures tends to $1$, because $\varepsilon_k \log k \to 0$. The same holds for their parts of level $k + i$, for each fixed $i$. Hence the blow-ups at $x$ become uniform.
 :::
 
 ::: check chk:rcfb-cones
