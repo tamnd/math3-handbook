@@ -13800,6 +13800,7 @@
   home: N20/04-rectifiable-sets/07-rcfb-continua
   prerequisites: [hausdorff-distance, connected-set, hausdorff-measure]
   mathlib: none
+# N20 Geometric Measure Theory, Chapter 5
 - id: tangent-measure
   term:
     en: tangent measure
