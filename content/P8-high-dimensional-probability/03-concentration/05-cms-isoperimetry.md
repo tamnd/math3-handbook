@@ -20,7 +20,7 @@ This is the **Gaussian isoperimetric inequality** of Borell and of Sudakov and T
 Three sets in the plane with $\gamma^2(A) = \frac12$ (dark) and their neighborhoods $A_{1/2}$ (light). (a) The half-plane $x_1 \le 0$: $\gamma^2(A_{1/2}) = \Phi(\frac12) = 0.691$. (b) The strip $\lvert x_1 \rvert \le 0.674$: $0.760$. (c) The two half-planes $\lvert x_1 \rvert \ge 0.674$: $0.861$.
 :::
 
-The name comes from the boundary. When $t$ is small, the measure of $A_t \setminus A$ is about $t$ times a weighted length of the boundary, or a weighted area in higher dimension. So among the sets with a given measure the half-spaces have the smallest boundary. In the same way the [[isoperimetric-inequality|isoperimetric inequality]] in the plane says that a disc has the least length of the boundary for its area.
+The name comes from the boundary. When $t$ is small, the measure of $A_t \setminus A$ is about $t$ times a weighted length of the boundary, or a weighted area in higher dimension. So among the sets with a given measure the half-spaces have the smallest boundary. In the same way the isoperimetric inequality in the plane says that a disc has the least length of the boundary for its area.
 
 ## Sets with half of the measure
 
