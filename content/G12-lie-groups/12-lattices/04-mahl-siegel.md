@@ -46,7 +46,7 @@ $$ \mu_G(\mathfrak{S}) = \prod_{i = 1}^{n - 1} \frac{1}{i(n - i)} \Big( \frac{2}
 In the coordinates of @lem:mahl-kan the integral over $\mathfrak{S}$ is a product. The integral over $K$ is $1$, and each $n_{ij}$ gives $1$. The number $t_i$ gives $\int_0^{2/\sqrt3} t^{i(n - i)} \, dt/t$, which is finite because $i(n - i) > 0$. By @thm:mahl-siegel the set $\mathfrak{S}$ meets each coset. So @lem:mahl-count gives $\operatorname{covol}(\Gamma) \le \mu_G(\mathfrak{S}) < \infty$.
 :::
 
-The exponents $i(n - i)$ come from $\rho(a)$. A long basis vector $v_n$ next to a short $v_1$ makes all $t_i$ small, and there the Haar measure of $SL(n, \mathbb{R})$ has little mass. This is the reason why the volume is finite although $X_n$ is not compact.
+The exponents $i(n - i)$ come from $\rho(a)$. Since $t_1 \cdots t_{n - 1} = a_1/a_n$, a small $a_1$ next to a large $a_n$ makes at least one $t_i$ small, and there the Haar measure of $SL(n, \mathbb{R})$ has little mass. This is the reason why the volume is finite although $X_n$ is not compact.
 
 ::: example ex:mahl-siegel-overlap (The overlap for $n = 2$)
 For $n = 2$ the conditions say that $|x| \le \frac12$ and $y \ge \frac{\sqrt3}{2}$. This strip contains $\mathcal{F}$ (@fig:mahl-siegel), and its area is $\frac{2}{\sqrt3} \approx 1.1547$. The area of $\mathcal{F}$ is $\frac\pi3 \approx 1.0472$. The points of the strip with $|\tau| < 1$ have a second copy in $\mathcal{F}$, by $\tau \mapsto -1/\tau$. So the strip counts a part $(1.1547 - 1.0472)/1.0472 \approx 10.3\%$ of all lattices twice.
