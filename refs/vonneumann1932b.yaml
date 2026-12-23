@@ -1,12 +1,11 @@
 key: vonneumann1932b
 type: article
 authors: [John von Neumann]
-title: Über einen Satz von Herrn M. H. Stone
+title: Zur Operatorenmethode in der klassischen Mechanik
 journal: Annals of Mathematics
 volume: 33
-number: 3
 year: 1932
-pages: 567-573
-doi: 10.2307/1968535
+pages: 587-642
+doi: 10.2307/1968537
 open: false
-note: In German. Shows that a weakly measurable one-parameter unitary group on a separable Hilbert space is strongly continuous, so that Stone's theorem holds under measurability alone.
+note: The method of operators in classical mechanics, after the paper of Koopman. In German.

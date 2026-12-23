@@ -1,7 +1,7 @@
 ---
 title: "Định lý Stone"
 source: content/N12-spectral-theory/05-stone-theorem/04-ston-stone.md
-source_hash: "17cb55aa"
+source_hash: "e9ecf488"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Bước 4 đã tìm ra giải thức: $(A + i)^{-1} = -i R_+$, nên với $R(z) 
 $$ R(-i) = i \int_0^\infty e^{-t} U(t) \, dt , $$ {#eq:ston-resolvent-laplace}
 dạng toán tử của @eq:ston-laplace.
 
-Vậy $A \mapsto e^{itA}$ là một song ánh giữa các toán tử tự liên hợp và các nhóm unita liên tục mạnh trên $\mathcal{H}$. Tính liên tục yếu là đủ (@exr:ston-weak-continuity), và trên một không gian khả li thì tính đo được của $t \mapsto \langle y, U(t) x \rangle$ cũng đủ, theo một định lý của von Neumann [@vonneumann1932b] mà ta không chứng minh.
+Vậy $A \mapsto e^{itA}$ là một song ánh giữa các toán tử tự liên hợp và các nhóm unita liên tục mạnh trên $\mathcal{H}$. Tính liên tục yếu là đủ (@exr:ston-weak-continuity), và trên một không gian khả li thì tính đo được của $t \mapsto \langle y, U(t) x \rangle$ cũng đủ, theo một định lý của von Neumann [@vonneumann1932c] mà ta không chứng minh.
 
 ::: check chk:ston-stone
 1. Cho $U$ là một nhóm unita liên tục mạnh với toán tử sinh $A$, và cho $V(t) = U(ct)$ với một số thực $c \ne 0$. Từ @def:ston-generator, chứng minh rằng $V$ có toán tử sinh $cA$.

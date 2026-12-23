@@ -38,7 +38,7 @@ Step 4 found the resolvent: $(A + i)^{-1} = -i R_+$, so with $R(z) = (z - A)^{-1
 $$ R(-i) = i \int_0^\infty e^{-t} U(t) \, dt , $$ {#eq:ston-resolvent-laplace}
 the operator form of @eq:ston-laplace.
 
-So $A \mapsto e^{itA}$ is a one to one correspondence between the self-adjoint operators and the strongly continuous unitary groups on $\mathcal{H}$. Weak continuity is enough (@exr:ston-weak-continuity), and on a separable space so is measurability of $t \mapsto \langle y, U(t) x \rangle$, by a theorem of von Neumann [@vonneumann1932b] that we do not prove.
+So $A \mapsto e^{itA}$ is a one to one correspondence between the self-adjoint operators and the strongly continuous unitary groups on $\mathcal{H}$. Weak continuity is enough (@exr:ston-weak-continuity), and on a separable space so is measurability of $t \mapsto \langle y, U(t) x \rangle$, by a theorem of von Neumann [@vonneumann1932c] that we do not prove.
 
 ::: check chk:ston-stone
 1. Let $U$ be a strongly continuous unitary group with generator $A$, and let $V(t) = U(ct)$ for a real $c \ne 0$. Show from @def:ston-generator that $V$ has the generator $cA$.

@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/N12-spectral-theory/05-stone-theorem/notes.md
-source_hash: "e5b7344e"
+source_hash: "1e427278"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Stone công bố định lý vào năm 1930 [@stone1930] và in chứng minh vào năm 1932 [@stone1932b]. Cuốn sách của ông trong cùng năm phát triển lý thuyết các toán tử tự liên hợp không bị chặn mà phép chứng minh cần đến [@stone1932]. Trong cùng tập của tạp chí Annals, von Neumann chứng tỏ rằng một nhóm unita đo được yếu trên một không gian khả li đã liên tục mạnh, nên tính đo được là đủ cho định lý [@vonneumann1932b]. Định lý Bochner về các hàm xác định dương cũng xuất hiện vào năm 1932 [@bochner1932], và @exr:ston-stone-announcement suy ra định lý Stone từ nó.
+Stone công bố định lý vào năm 1930 [@stone1930] và in chứng minh vào năm 1932 [@stone1932b]. Cuốn sách của ông trong cùng năm phát triển lý thuyết các toán tử tự liên hợp không bị chặn mà phép chứng minh cần đến [@stone1932]. Trong cùng tập của tạp chí Annals, von Neumann chứng tỏ rằng một nhóm unita đo được yếu trên một không gian khả li đã liên tục mạnh, nên tính đo được là đủ cho định lý [@vonneumann1932c]. Định lý Bochner về các hàm xác định dương cũng xuất hiện vào năm 1932 [@bochner1932], và @exr:ston-stone-announcement suy ra định lý Stone từ nó.
 
 Wiener chứng minh định lý về các nguyên tử trong cuốn sách của ông về tích phân Fourier, dưới dạng một phát biểu về phép biến đổi Fourier-Stieltjes của một độ đo [@wiener1933]. Ruelle dùng nó để đặc trưng các trạng thái liên kết và các trạng thái tán xạ bằng chuyển động của chúng, cho các toán tử Hamilton có một tính chất compact thuộc loại trong @exr:ston-ruelle [@ruelle1969]. Amrein và Georgescu đưa ra dạng trung bình theo thời gian cho một toán tử compact $K$ [@amreingeorgescu1973], và Enss biến định lý thành một công cụ của lý thuyết tán xạ, trong chứng minh của ông về tính đầy đủ tiệm cận cho các thế tầm ngắn [@enss1978]. Reed và Simon đặt tên định lý theo bốn tác giả này.
 

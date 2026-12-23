@@ -2,4 +2,4 @@ title: "Functional calculus and Stone's theorem"
 budget: 28
 concepts: [strongly-continuous-unitary-group, unitary-group-generator, stone-theorem, wiener-theorem-atoms, rage-theorem, trotter-product-self-adjoint]
 figures: [n12-ston-opening, n12-ston-group, n12-ston-generator, n12-ston-laplace, n12-ston-dilation, n12-ston-wiener, n12-ston-rage, n12-ston-trotter, n12-ston-split-step]
-sources: [stone1932b, stone1932, vonneumann1932b, wiener1933, ruelle1969, amreingeorgescu1973, enss1978, trotter1959, reedsimon1972, reedsimon1979, schmudgen2012, teschl2014, mathlib2026]
+sources: [stone1932b, stone1932, vonneumann1932c, wiener1933, ruelle1969, amreingeorgescu1973, enss1978, trotter1959, reedsimon1972, reedsimon1979, schmudgen2012, teschl2014, mathlib2026]

@@ -6,7 +6,7 @@ title: Smooth points
 
 Consider the circle $x^2 + y^2 = 1$ near the point $(1, 0)$, for $\operatorname{char} k \ne 2$. The functions $y$ and $x - 1$ both vanish there. On the circle $(x - 1)(x + 1) = -y^2$. So $x - 1$ is $y^2$ times the unit $-1/(x + 1)$ of the local ring, and its zero set is the tangent line. At a smooth point every function can be compared with one function in this way.
 
-::: theorem thm:pcrv-dvr (The local ring at a smooth point)
+::: theorem thm:pcrv-dvr (The local ring at a smooth point) {lean="none: Mathlib has discrete valuation rings, but no local ring of a plane curve at a smooth point to compare with them"}
 Let $F$ be a nonconstant form in $k[x, y, z]$, or let $f$ be a nonconstant polynomial in $k[x, y]$, without repeated factors. Let $C$ be the variety $V(F)$ or $V(f)$, and let $p$ be a smooth point of $C$. Then the local ring $\mathcal{O}_{C, p}$ is a discrete valuation ring. The equation of every line through $p$ other than the tangent line is a uniformizer.
 :::
 
@@ -20,7 +20,7 @@ Let $\ell = \alpha x + \beta y$ be the equation of a line that is not the tangen
 
 Let $\operatorname{ord}_p$ be the valuation of $\mathcal{O}_{C, p}$, and put $\operatorname{ord}_p(0) = \infty$. If $t$ is a uniformizer, then $\operatorname{ord}_p(g) = n$ means that $g = ut^n$ with $u(p) \ne 0$. We call $\operatorname{ord}_p(g)$ the *order* of $g$ at $p$. Orders of products add. A form is not a function on $C$, but it has an order too.
 
-::: definition def:pcrv-order (Order of a form)
+::: definition def:pcrv-order (Order of a form) {lean="none: Mathlib has no local ring of a plane curve at a smooth point as a discrete valuation ring, so the order of a form has no statement there"}
 Let $F$ be a curve without repeated factors and $p$ a smooth point of $C = V(F)$. Let $G \in k[x, y, z]$ be $0$ or a form of degree $e$. The *order* of $G$ at $p$ is $\operatorname{ord}_p(G) = \operatorname{ord}_p(G/L^e)$, where $L$ is a linear form with $L(p) \ne 0$.
 :::
 
@@ -36,7 +36,7 @@ Let $\operatorname{char} k \ne 2$ and $F = y^2z - x^3 + xz^2$, the curve of $y^2
 
 At every point, also at a singular one, we can restrict the equation to a line.
 
-::: proposition prop:pcrv-lines (Lines through a point)
+::: proposition prop:pcrv-lines (Lines through a point) {lean="none: Mathlib has no restriction of a form to a line of P^2 with the order of its zero, so the comparison with the multiplicity has no statement there"}
 Let $F$ be a curve of degree $d$, $p \in \mathbb{P}^2$, and $L$ a line through $p$. If $L$ is not a component of $F$, let $r$ be the order of the zero of the form $F|_L$ at $p$, with $r = 0$ if $F(p) \neq 0$.
 
 1. If $L$ is not a component of $F$, then $m_p(F) \le r \le d$. We have $r = m_p(F)$ exactly when $L$ is not a tangent line of $F$ at $p$.

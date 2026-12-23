@@ -1,0 +1,5 @@
+title: Oscillatory integrals and stationary phase
+budget: 31
+concepts: [oscillatory-integral, nonstationary-phase, van-der-corput-lemma, stationary-phase, spherical-maximal-function]
+figures: [n13-hos-opening, n13-hos-cancel, n13-hos-van-der-corput, n13-hos-constant, n13-hos-airy, n13-hos-sphere, n13-hos-lattice, n13-hos-lattice-error, n13-hos-spherical]
+sources: [stein1993, steinweiss1971, hormander1983, vandercorput1921, sierpinski1906, huxley2003, hormander1973, stein1976, bourgain1986, steinwainger1978, titchmarsh1986, mathlib2026]

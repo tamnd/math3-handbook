@@ -10,7 +10,7 @@ Grothendieck spoke of morphisms and not only of varieties. He defined separated 
 
 ## Where it goes
 
-Chapter 7 constructs projective schemes over a base, and all of them are proper. Chapter 9 uses the constants of @prop:vlc-constants and separated schemes with their affine covers. In Chapter 12 normal curves and their function fields become two views of one object, by @thm:vlc-extend and @exr:vlc-curves-isomorphic. Valuation rings and the theorem on domination are in Chapter 10 of A7. The topological side is Section 5.6 of G1. The varieties of this chapter are in Sections 3.5, 12.4 and 12.5 of G7.
+Chapter 7 constructs projective schemes over a base, and all of them are proper. Chapter 9 uses the constants of @prop:vlc-constants and the closed graphs of @prop:vlc-graph. By @thm:vlc-extend a proper normal curve over $k$ is determined by its function field (@exr:vlc-curves-isomorphic). Valuation rings and the theorem on domination are in Chapter 10 of A7. The topological side is Section 5.6 of G1. The varieties of this chapter are in Sections 3.5, 12.4 and 12.5 of G7.
 
 In Mathlib [@mathlib2026] the properties are `AlgebraicGeometry.IsSeparated`, `UniversallyClosed` and `IsProper`. A valuative diagram is a `ValuativeCommSq`, and `ValuativeCriterion` says that each diagram has exactly one lift. The two theorems are `IsSeparated.eq_valuativeCriterion` and `IsProper.eq_valuativeCriterion`. @prop:vlc-agree is `ext_of_isDominant_of_isSeparated`. @lem:vlc-spread is a case of `spread_out_of_isGermInjective'`, and @exr:vlc-quasi-finite is a case of `IsFinite.iff_isProper_and_locallyQuasiFinite`. We did not find @thm:vlc-extend in the library.
 

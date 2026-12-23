@@ -20,7 +20,7 @@ The map $(x, y) \mapsto (u, v) = (x, xy)$. The horizontal lines $y = c$ go to th
 
 Most fibres have the dimension $0 = 2 - 2$. Some special fibres are larger. No nonempty fibre is smaller, since this would need a negative dimension. These statements hold in general.
 
-::: theorem thm:vdim-fibres (Theorem on the dimension of fibres)
+::: theorem thm:vdim-fibres (Theorem on the dimension of fibres) {lean="none: Mathlib has no morphisms of quasi-projective varieties as maps with the Zariski topology, so the dimension of fibres has no statement there"}
 Let $\varphi : X \to Y$ be a dominant morphism of irreducible quasi-projective varieties, with $r = \dim X$ and $s = \dim Y$. Then $s \le r$.
 
 1. For every $q \in \varphi(X)$, each component of $\varphi^{-1}(q)$ has dimension at least $r - s$.
@@ -53,7 +53,7 @@ A subset $C$ of a quasi-projective variety $X$ is a **constructible set** if it 
 
 The image in @ex:vdim-crush is constructible: it is the union of the open set $a \ne 0$ and the closed set $\{ (0, 0) \}$. The next result says that no image can be worse.
 
-::: proposition prop:vdim-image (Images are constructible)
+::: proposition prop:vdim-image (Images are constructible) {lean="none: Mathlib has Chevalley's theorem for finitely presented morphisms of schemes, not for morphisms of quasi-projective varieties as sets of points"}
 Let $\varphi : X \to Y$ be a morphism of quasi-projective varieties. If $C \subseteq X$ is constructible, then $\varphi(C)$ is constructible in $Y$. If $X$ and $Y$ are irreducible and $\varphi$ is dominant, then $\varphi(X)$ contains a nonempty open subset of $Y$.
 :::
 
@@ -65,7 +65,7 @@ Each component of the closed set $\varphi^{-1}(Y' \setminus V)$ has its image in
 
 ## Fibres can only jump up
 
-::: corollary cor:vdim-semicontinuous (Jumps of the fibre dimension)
+::: corollary cor:vdim-semicontinuous (Jumps of the fibre dimension) {lean="none: Mathlib has no theorem on the dimension of fibres of morphisms of varieties, so the semicontinuity of the fibre dimension has no statement there"}
 Let $\varphi : X \to Y$ be a morphism of quasi-projective varieties. For $p \in X$ let $e(p)$ be the largest dimension of a component of the fibre $\varphi^{-1}(\varphi(p))$ that contains $p$. Let $m \ge 0$.
 
 1. The set $\{ p \in X : e(p) \ge m \}$ is closed in $X$.

@@ -1,3 +1,5 @@
 # The labels of figs/N12/n12-ston-trotter.py in Vietnamese.
 '(a)~the errors at $t = 1$': '(a)~các sai số tại $t = 1$'
 '(b)~error at $n$ over error at $2n$': '(b)~sai số tại $n$ chia cho sai số tại $2n$'
+'Lie': 'Lie'
+'Strang': 'Strang'
