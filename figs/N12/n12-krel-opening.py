@@ -51,7 +51,7 @@ def opening(a, b):
     a.function(lambda r: r * r * np.exp(-r) / 2, 0, 10, n=300, color="series3")
     a.label((0.6, -1.7), "V = -1/r", pos="right", size="scriptsize", color="series1")
     a.label((10, -0.25), "-\\tfrac14", pos="below left", size="scriptsize", color="series2")
-    a.label((2, 0.27), "density", pos="above right", size="scriptsize", color="series3")
+    a.label((2, 0.27), "\\text{density}", pos="above right", size="scriptsize", color="series3")
     b.axes(0, 3, -4, 8, xlabel="s", ylabel="", xticks=[1, 2, 3], yticks=[-4, 4, 8])
     b.function(lambda s: 1.5 / s ** 2, 0.3, 3, n=300, ymax=8, color="series1")
     b.function(lambda s: -2 / (np.sqrt(np.pi) * s), 0.3, 3, n=300, color="series2")

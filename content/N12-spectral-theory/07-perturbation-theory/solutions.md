@@ -31,7 +31,7 @@ title: Solutions
 
 ::: answer chk:krel-analytic
 1. Here $\lambda_0 = 0$, $\psi_0 = e_1$, $\lambda_1 = 1$, $\psi_1 = e_2$ and $B e_1 = e_2$. So $E_1 = \langle e_1, B e_1 \rangle = 0$ and $E_2 = -|\langle e_2, B e_1 \rangle|^2 / 1 = -1$. The exact eigenvalue is $\frac12 (1 - \sqrt{1 + 4\beta^2}) = \frac12 (1 - 1 - 2\beta^2 + 2\beta^4 - \cdots) = -\beta^2 + \beta^4 - \cdots$, with the same first terms.
-2. The radius is $\gamma$, so the series converges for real $|\beta| < \gamma$ and diverges for $|\beta| > \gamma$. It stops converging at $\beta = \pm\gamma$.
+2. The radius is $\gamma$, so the series converges for real $|\beta| < \gamma$ and diverges for $|\beta| > \gamma$. At $\beta = \pm\gamma$ it still converges, since the binomial series of $(1 + x)^{1/2}$ converges for $|x| = 1$.
 :::
 
 ::: answer chk:krel-anharmonic
@@ -132,7 +132,7 @@ $x^2 + \beta x = (x + \frac\beta2)^2 - \frac{\beta^2}{4}$. Let $(W f)(x) = f(x +
 ::: solution exr:krel-power
 Let $V = |x|^{-p}$, $V_1 = V \chi_{\{|x| < 1\}}$ and $V_2 = V - V_1$, which is bounded by $1$. By polar coordinates $\lVert V_1 \rVert_2^2 = 4\pi \int_0^1 r^{2 - 2p} \, dr$, which is finite exactly for $p < \frac32$. For $p \ge \frac32$ there is no split: if $V = W_1 + W_2$ with $\lVert W_2 \rVert_\infty = M$, then $|W_1| \ge V - M \ge \frac12 V$ on the ball where $V \ge 2M$, and $\int V^2$ diverges on every ball around $0$. So $|x|^{-p} \in L^2 + L^\infty$ exactly for $0 < p < \frac32$.
 
-For these $p$ and every real $c$, @thm:krel-kato says that $-\Delta + c |x|^{-p}$ is self-adjoint on $H^2(\mathbb{R}^3)$, essentially self-adjoint on $C_c^\infty(\mathbb{R}^3)$ and bounded below, for both signs of $c$. The case $p = 2$ is outside this range. @ex:krel-inverse-square treats it with forms: for $c < \frac14$ the attractive potential $-c/|x|^2$ gives a form sum, and for $c > \frac14$ the form is not bounded below. The relative bound sees only the size of $|x|^{-p}$, the form bound also its sign.
+For these $p$ and every real $c$, @thm:krel-kato says that $-\Delta + c |x|^{-p}$ is self-adjoint on $H^2(\mathbb{R}^3)$, essentially self-adjoint on $C_c^\infty(\mathbb{R}^3)$ and bounded below, for both signs of $c$. The case $p = 2$ is outside this range. @ex:krel-inverse-square treats it with forms: for $c < \frac14$ the attractive potential $-c/|x|^2$ gives a form sum, and for $c > \frac14$ the form is not bounded below. The relative bound and the condition of KLMN see only the size of the potential. Its sign enters through the lower bound of the form: a repulsive potential $c/|x|^2$ with $c > 0$ has a positive form, which can be added to that of $-\Delta$ for every $c$ by @exr:qfrm-form-sum.
 :::
 
 ::: solution exr:krel-half-line

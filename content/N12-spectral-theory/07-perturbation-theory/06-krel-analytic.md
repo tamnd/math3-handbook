@@ -66,5 +66,5 @@ The eigenvalues of @ex:krel-crossing against real $\beta$. (a) For $\gamma = 0$ 
 
 ::: check chk:krel-analytic
 1. Let $T(\beta) = \operatorname{diag}(0, 1) + \beta \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. Find $E_1$ and $E_2$ for the eigenvalue near $0$ from @eq:krel-second-order, and compare them with the exact eigenvalue $\frac12 (1 - \sqrt{1 + 4\beta^2})$.
-2. For the family of @ex:krel-crossing with $\gamma > 0$, at which $\beta$ does the series of $\sqrt{\beta^2 + \gamma^2}$ at $0$ stop converging on the real axis?
+2. For the family of @ex:krel-crossing with $\gamma > 0$, beyond which real $\beta$ does the series of $\sqrt{\beta^2 + \gamma^2}$ at $0$ diverge?
 :::

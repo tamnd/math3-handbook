@@ -50,7 +50,7 @@ This is **Kato's theorem on Schrödinger operators**. @exr:krel-atoms extends it
 ::: example ex:krel-hydrogen (Hydrogen)
 Split $V = -1/|x|$ at the radius $1$: $V_1 = V \chi_{\{|x| < 1\}}$ and $V_2 = V \chi_{\{|x| \ge 1\}}$ (@fig:krel-split). By polar coordinates $\lVert V_1 \rVert_2^2 = 4\pi \int_0^1 r^{-2} r^2 \, dr = 4\pi$, and $\lVert V_2 \rVert_\infty = 1$. So the hydrogen operator @eq:krel-hydrogen is essentially self-adjoint, and its closure is $-\Delta - 1/|x|$ on $H^2(\mathbb{R}^3)$.
 
-For a lower bound take the relative bound $\frac12$, that is $a \lVert V_1 \rVert_2 = 2\sqrt\pi \, a = \frac12$ in @eq:krel-kato-bound. Then $64 \pi^2 a^3 = \sqrt\pi$, so $b = \frac{2\sqrt\pi}{\sqrt\pi} + 1 = 3$, and part 3 of @thm:krel-kato-rellich gives $H \ge -\frac{3}{1/2} = -6$. The true lower bound is $-\frac14$ (Chapter 10). The method gives a bound, not the sharp constant.
+For a lower bound take the coefficient $\frac12$ of $\lVert \Delta u \rVert$, that is $a \lVert V_1 \rVert_2 = 2\sqrt\pi \, a = \frac12$ in @eq:krel-kato-bound. Then $64 \pi^2 a^3 = \sqrt\pi$, so $b = \frac{2\sqrt\pi}{\sqrt\pi} + 1 = 3$, and part 3 of @thm:krel-kato-rellich gives $H \ge -\frac{3}{1/2} = -6$. The true lower bound is $-\frac14$ (Chapter 10). The method gives a bound, not the sharp constant.
 :::
 
 ::: figure fig:krel-split {fig=n12-krel-split width=0.95}
