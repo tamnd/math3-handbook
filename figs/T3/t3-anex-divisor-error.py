@@ -26,9 +26,9 @@ for k in range(BINS):                   # the largest and the smallest value on 
     i, j = a + int(np.argmin(down[a:b - 1])), a + int(np.argmax(up[a:b]))
     PTS += sorted([(int(n[i]) + 1, float(down[i])), (int(n[j]), float(up[j]))])
 X = np.concatenate([np.linspace(0, 1500, 40), np.linspace(2000, N, 80)])
-ALT = ("A graph for x from 0 to 100000 with a dense jagged band round the axis. It mostly stays between the two solid curves "
-       "at plus and minus the fourth root of x, which reach 17.8. Many peaks go beyond them, and some go beyond the two dashed "
-       "curves at plus and minus the cube root of x, which reach 46.4. The highest peaks are near 85 at the right.")
+ALT = ("A graph for x from 0 to 100000 with a dense jagged band round the axis. Two solid curves at plus and minus the fourth "
+       "root of x reach 17.8, and the band goes well beyond them. It fills the space between two dashed curves at plus and "
+       "minus the cube root of x, which reach 46.4. Many thin peaks go beyond these too. The highest, near 85, are at the right.")
 
 
 @figure("t3-anex-divisor-error", size=(FULL, 2.5), aspect="auto", alt=ALT)
