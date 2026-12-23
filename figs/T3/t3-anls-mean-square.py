@@ -21,8 +21,9 @@ def value(x):
 
 
 assert all(abs(value(x) - v) < 0.1 for x, v in ((100, 295.6), (500, 2276.4), (1000, 5212.5)))
-one = T * np.log(T)
-two = T * (np.log(T / (2 * np.pi)) + 2 * GAMMA - 1)
+LOG = np.log(np.maximum(T, 1e-9))   # T log T has the limit 0 at T = 0
+one = T * LOG
+two = T * (LOG - np.log(2 * np.pi) + 2 * GAMMA - 1)
 assert np.abs(two - area)[T >= 50].max() < 47 and abs(one[-1] - 6907.8) < 0.1
 KEEP = slice(None, None, 125)
 ALT = ("Two curves and a dotted line that rise from 0 as T goes to 1000. The dashed curve T log T is the highest and ends at 6908. The "
