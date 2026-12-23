@@ -2,7 +2,7 @@
 title: "Bass-Serre theory"
 ---
 
-In @fig:bsth-opening three groups act on trees, and the quotient graphs below are small. The quotient graph alone does not give the group back. But if we also write the stabilizers at its vertices and edges, then we get the whole group.
+In @fig:bsth-opening three groups act on trees, and the quotient graphs below are small. The quotient graph does not give the group back. But if we also write the stabilizers at its vertices and edges, then we get the whole group.
 
 ::: figure fig:bsth-opening {fig=g17-bsth-opening width=1.0}
 Three groups act on trees. Below each tree is its quotient graph. For $D_\infty$ the hollow vertices are the middle points of the old edges.

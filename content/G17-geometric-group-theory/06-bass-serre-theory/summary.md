@@ -16,7 +16,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $G \backslash T$ | the quotient graph of the tree $T$ | @sec:bsth-opening |
-| $G_v$, $G_e$ | the stabilizers of the vertex $v$ and of the edge $e$, or their groups in a graph of groups | @sec:bsth-opening |
+| $G_v$ | the stabilizer of $v$, or the group at $v$ in a graph of groups | @sec:bsth-opening |
 | $[v, w]$, $d(v, w)$ | the reduced path from $v$ to $w$ and its length | @sec:bsth-opening |
 | $A *_C B$ | the amalgam of $A$ and $B$ over $C$ | @sec:bsth-amalgam |
 | $A *_\varphi$ | the HNN extension of $A$ by $\varphi \colon C \to D$ | @sec:bsth-hnn |
@@ -24,4 +24,4 @@ title: Summary
 | $\alpha_e$, $\omega_e$ | the maps from $G_e$ to the groups at the start and at the end of $e$ | @sec:bsth-graphs |
 | $\pi_1(\mathcal{G}, Y_0)$ | the fundamental group for the maximal tree $Y_0$ | @sec:bsth-graphs |
 | $T(\mathcal{G})$ | the Bass-Serre tree of $\mathcal{G}$ | @sec:bsth-graphs |
-| $S$, $U$ | the generators of $SL(2, \mathbb{Z})$ of the orders $4$ and $6$ | @sec:bsth-modular |
+| $S$ | the matrix of order $4$ in $SL(2, \mathbb{Z})$ with the rows $(0, -1)$ and $(1, 0)$ | @sec:bsth-modular |
