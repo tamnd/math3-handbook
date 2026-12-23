@@ -1,7 +1,7 @@
 ---
 title: "Độ phức tạp không tiền tố"
 source: content/F5-computability/12-kolmogorov-complexity/05-kolm-prefix.md
-source_hash: "2d640455"
+source_hash: "6ae281c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một **máy không tiền tố** là một máy có miền xác định không 
 
 Một tập không tiền tố khác $\{ \varepsilon \}$ là một mã tiền tố theo nghĩa của D12, và bất đẳng thức Kraft ở đó (@prop:grd-kraft) chặn các phần hữu hạn của nó. Bất đẳng thức này chuyển sang được cho các tập vô hạn.
 
-::: proposition prop:kolm-kraft (Bất đẳng thức Kraft)
+::: proposition prop:kolm-kraft (Bất đẳng thức Kraft) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Nếu $S$ là một tập không tiền tố các xâu thì $\sum_{p \in S} 2^{-|p|} \le 1$.
 :::
 
@@ -48,7 +48,7 @@ Hãy cho $M$ một chương trình từng bit một, lấy từ các lần tung 
 
 Gọi $\Omega_{M, s}$ là tổng của $2^{-|p|}$ trên các $p$ với $|p| < s$ mà trên đó $M$ dừng trong vòng $s$ bước. Các số hữu tỉ này tính được từ $s$, chúng không giảm, và giới hạn của chúng là $\Omega_M$. Vậy $\Omega_M$ được xấp xỉ từ dưới, giống như $C$ được xấp xỉ từ trên trong @prop:kolm-from-above. Với $H$, thuật toán dưới đây sắp xếp các giai đoạn theo một cách khác, với cùng các tính chất. Một số thực $\alpha$ là *tính được* nếu có một chương trình tính từ $n$ một số hữu tỉ $q_n$ với $|\alpha - q_n| \le 2^{-n}$. Với $\Omega$, các xấp xỉ từ dưới không bao giờ đi kèm một cận như vậy.
 
-::: theorem thm:kolm-omega-halting ($\Omega$ quyết định bài toán dừng)
+::: theorem thm:kolm-omega-halting ($\Omega$ quyết định bài toán dừng) {lean="none: phát biểu dùng một máy không tiền tố phổ dụng, mà thư viện này chưa phát biểu"}
 Cho $M$ là một máy không tiền tố có miền xác định không quyết định được.
 
 1. Nếu một số hữu tỉ $r$ thỏa mãn $\Omega_M - 2^{-n} \le r < \Omega_M$, thì một chương trình biết $r$ quyết định được, với mọi $p$ có $|p| \le n$, liệu $M$ có dừng trên $p$ hay không.

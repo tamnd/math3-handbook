@@ -1,7 +1,7 @@
 ---
 title: "Lược đồ và cây đệ quy của nó"
 source: content/D12-algorithms/03-divide-conquer/01-dac-pattern.md
-source_hash: "a4b1a918"
+source_hash: "ebee2307"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ func CountInversions(a []int) int {
 }
 ```
 
-::: proposition prop:dac-inversions (Nghịch thế bằng sắp xếp trộn)
+::: proposition prop:dac-inversions (Nghịch thế bằng sắp xếp trộn) {lean="none: thư viện này chưa phát biểu sắp xếp trộn có đếm nghịch thế như một chương trình có đếm số bước"}
 @alg:dac-count-inversions trả về số nghịch thế của đầu vào và sắp xếp nó trong $O(n \log n)$ bước.
 :::
 

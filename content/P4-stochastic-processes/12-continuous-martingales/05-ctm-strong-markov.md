@@ -6,7 +6,7 @@ After a fixed time $s$ a Brownian motion starts afresh. The same holds after a s
 
 In this section and the next two, $B$ is a Brownian motion in $\mathbb{R}^d$ with $B_0 = 0$, so its coordinates are independent real Brownian motions. We redefine it on a null event so that all its paths are continuous. Let $\mathcal{F}_t = \sigma(B_u : u \le t)$. For $x \in \mathbb{R}^d$ the process $x + B$ is a Brownian motion with the start $x$, and we write $\mathbb{P}_x$ and $\mathbb{E}_x$ if $B$ has the start $x$.
 
-::: theorem thm:ctm-strong-markov (Strong Markov property)
+::: theorem thm:ctm-strong-markov (Strong Markov property) {lean="none: the strong Markov property of Brownian motion has a long proof that is not in Lean yet"}
 Let $\tau$ be a stopping time for $(\mathcal{F}_{t+})$ with $\tau < \infty$ almost surely. Then $W_t = B_{\tau + t} - B_\tau$, $t \ge 0$, is a Brownian motion with the start $0$, and it is independent of $\mathcal{F}_{\tau+}$.
 :::
 
@@ -34,7 +34,7 @@ Let $g = \sup\{t \le 1 : B_t = 0\}$ for $d = 1$. Then $g < 1$ almost surely, and
 
 Chapter 11 shows for $d = 1$ that almost surely the zero set $\mathcal{Z} = \{t \ge 0 : B_t = 0\}$ is closed and unbounded and has the Lebesgue measure $0$, and that $0$ is not isolated in it. It leaves open whether another zero, at a random time, can be isolated.
 
-::: corollary cor:ctm-zero-set-perfect (No isolated zeros)
+::: corollary cor:ctm-zero-set-perfect (No isolated zeros) {lean="none: the proof rests on the strong Markov property of Brownian motion, which is not in Lean yet"}
 Let $d = 1$. Almost surely no point of $\mathcal{Z}$ is isolated in $\mathcal{Z}$. So almost surely $\mathcal{Z}$ is uncountable.
 :::
 

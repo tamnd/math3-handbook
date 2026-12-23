@@ -1,14 +1,14 @@
 ---
 title: Các định lý của một lý thuyết
 source: content/F5-computability/08-computably-enumerable/03-cenum-theories.md
-source_hash: "5665f292"
+source_hash: "6504b1a0"
 translator: agent
 reviewed_by: ""
 ---
 
 F2 đã chứng minh rằng một chương trình liệt kê được các câu bậc nhất hằng đúng (@prop:henk-listable). Mục này phát biểu lại kết quả đó, và hai hệ quả của nó, bằng ngôn ngữ của các tập c.e. Các câu được mã hóa bằng số, như trong @sec:inc-numbering. Tập các mã của câu là quyết định được, và quan hệ “$d$ mã hóa một phép suy dẫn $\sigma$ từ các giả thiết $\alpha_1, \dots, \alpha_n$” cũng vậy (@prop:inc-derivation-check).
 
-::: theorem thm:cenum-theories (Các định lý tạo thành một tập c.e.)
+::: theorem thm:cenum-theories (Các định lý tạo thành một tập c.e.) {lean="none: Mathlib không có cách đánh số các công thức, cũng không có hệ chứng minh cho logic bậc nhất"}
 Cho $T$ là một lý thuyết trong một ngôn ngữ hữu hạn có tập tiên đề là c.e. Khi đó tập $\{ \sigma : T \models \sigma \}$ các hệ quả của nó là c.e.
 :::
 
@@ -26,7 +26,7 @@ Với ngôn ngữ hữu hạn của định lý Church (@thm:rice-church), các 
 
 Một lý thuyết đầy đủ ở vị thế tốt hơn. Với mỗi câu, nó chứng minh câu đó hoặc phủ định của câu đó, và một chương trình có thể chờ điều nào đến trước.
 
-::: proposition prop:cenum-complete-decidable (Lý thuyết đầy đủ thì quyết định được)
+::: proposition prop:cenum-complete-decidable (Lý thuyết đầy đủ thì quyết định được) {lean="none: Mathlib không có cách đánh số các công thức, cũng không có hệ chứng minh cho logic bậc nhất"}
 Một lý thuyết đầy đủ trong một ngôn ngữ hữu hạn với tập tiên đề c.e. là quyết định được: tập các hệ quả của nó quyết định được.
 :::
 

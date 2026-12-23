@@ -1,7 +1,7 @@
 ---
 title: Định lý tổng quát
 source: content/N2-multivariable-calculus/13-green/04-green-general.md
-source_hash: "427b3145"
+source_hash: "75d0ea63"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Một đường tròn, biên của một hình chữ nhật và biên của mộ
 
 Có vẻ hiển nhiên rằng một đường cong đóng đơn cắt mặt phẳng thành một phần trong và một phần ngoài. Với một đường cong liên tục tổng quát, đây là một định lý khó.
 
-::: theorem thm:jordan-curve (Định lý đường cong Jordan)
+::: theorem thm:jordan-curve (Định lý đường cong Jordan) {lean="none: Mathlib không có định lý đường cong Jordan"}
 Cho $C$ là vết của một đường cong đóng đơn trong $\mathbb{R}^2$. Khi đó $\mathbb{R}^2 \setminus C$ là hợp của hai tập mở rời nhau và liên thông đường: [phần trong]{.idx} của $C$, là tập bị chặn, và [phần ngoài]{.idx} của $C$, là tập không bị chặn. Đường cong $C$ là biên của mỗi tập đó.
 :::
 
@@ -27,7 +27,7 @@ Ta không chứng minh **định lý đường cong Jordan**.
 
 Trong dạng tổng quát của định lý Green, miền $D$ là phần trong của một đường cong cùng với đường cong đó, và $\partial D$ là đường cong chạy sao cho $D$ ở bên trái. Một cách tương đương, số vòng quấn của $\partial D$ quanh mỗi điểm ở phần trong là $+1$ (@def:winding-number). Một miền cũng có thể có lỗ, mỗi lỗ là phần trong của một đường cong đóng đơn khác.
 
-::: theorem thm:green-general (Định lý Green)
+::: theorem thm:green-general (Định lý Green) {lean="none: chứng minh cần định lý đường cong Jordan và định lý Green cho miền sơ cấp, mà thư viện này chưa phát biểu"}
 Cho $C_0, C_1, \dots, C_k$ là các đường cong đóng đơn $C^1$ từng khúc không cắt nhau, sao cho $C_1, \dots, C_k$ nằm trong $C_0$ và mỗi $C_i$ với $i \ge 1$ nằm ngoài các đường cong khác $C_j$ với $j \ge 1$. Cho $D$ là tập các điểm nằm trên $C_0$ hoặc ở trong nó, và không nằm trong bất kỳ $C_i$ nào với $i \ge 1$. Cho $\mathbf{F} = (P, Q)$ thuộc lớp $C^1$ trên một tập mở chứa $D$. Khi đó
 $$ \int_{\partial D} P \, dx + Q \, dy = \iint_D \Big( \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y} \Big) \, dA , $$
 trong đó $\partial D$ gồm $C_0$ chạy ngược chiều kim đồng hồ và $C_1, \dots, C_k$ chạy theo chiều kim đồng hồ.
@@ -43,7 +43,7 @@ Một phép tính ngắn cho
 $$ \frac{\partial}{\partial x} \frac{x}{x^2 + y^2} = \frac{y^2 - x^2}{(x^2 + y^2)^2} = \frac{\partial}{\partial y} \frac{-y}{x^2 + y^2} , $$
 nên $\operatorname{curl} \mathbf{A} = 0$. Trên đường tròn $C_r$ bán kính $r$, chạy ngược chiều kim đồng hồ dưới dạng $(r\cos t, r\sin t)$, ta có $\mathbf{A} \cdot d\mathbf{r} = (\sin^2 t + \cos^2 t) \, dt$, nên $\int_{C_r} \mathbf{A} \cdot d\mathbf{r} = 2\pi$. Điều này không mâu thuẫn với định lý Green cho hình tròn, vì $\mathbf{A}$ không xác định tại tâm. Đó là lý do vì sao $\mathbf{A}$ không phải là một trường gradient (@prop:angle-form-not-exact).
 
-::: proposition prop:green-angle-field (Tích phân đường của trường góc)
+::: proposition prop:green-angle-field (Tích phân đường của trường góc) {lean="none: chứng minh cần định lý Green tổng quát và định lý đường cong Jordan, mà thư viện này chưa phát biểu"}
 Cho $C$ là một đường cong đóng đơn $C^1$ từng khúc không đi qua gốc tọa độ, chạy ngược chiều kim đồng hồ. Khi đó $\int_C \mathbf{A} \cdot d\mathbf{r} = 0$ nếu gốc tọa độ nằm ngoài $C$, và $\int_C \mathbf{A} \cdot d\mathbf{r} = 2\pi$ nếu gốc tọa độ nằm trong $C$.
 :::
 

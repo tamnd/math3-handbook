@@ -49,7 +49,7 @@ A key of $d$ digits in base $b$ has the form $x = x_{d-1} b^{d-1} + \dots + x_1 
 3. | sort the records by the digit $x_t$ with counting sort (@alg:srt-counting-sort), with $k = b$
 :::
 
-::: proposition prop:srt-radix-correct (Radix sort is correct)
+::: proposition prop:srt-radix-correct (Radix sort is correct) {lean="none: the proof needs radix sort as a sequence of stable sorts on the digits, which this library has not stated yet"}
 After the pass $t$ of @alg:srt-radix-sort, the records are sorted by their last $t + 1$ digits, that is, by $x \bmod b^{t+1}$. So after $d$ passes they are sorted. The method runs in $O(d(n + b))$ steps.
 :::
 
@@ -115,7 +115,7 @@ func BucketSort(a []float64) ([]float64, []int) {
 }
 ```
 
-::: proposition prop:srt-bucket-expected (The expected cost of bucket sort)
+::: proposition prop:srt-bucket-expected (The expected cost of bucket sort) {lean="none: this library has no bucket sort yet, and the proof needs the mean of the square of a binomial count"}
 Let $n$ keys be independent and uniform on $[0, 1)$, and let $n_i$ be the number of keys in bucket $i$. Then $\mathbb{E}[n_i^2] = 2 - 1/n$ for each $i$. So bucket sort makes on average at most $(n - 1)/2$ comparisons, and it runs in $O(n)$ expected steps.
 :::
 

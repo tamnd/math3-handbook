@@ -46,7 +46,7 @@ Final sizes of 10 000 simulated epidemics among $n = 1000$ susceptible people. E
 
 With $p = R_0/n$ the number of people that the first person infects has the law $\operatorname{Bin}(n, R_0/n)$, which is close to the Poisson law with the mean $R_0$ (@thm:poisson-limit). As long as few people have been infected, the same holds for each later infective person. Let $N$ be the total progeny of the branching process with Poisson offspring of the mean $R_0$, and let $q$ be its extinction probability.
 
-::: theorem thm:brp-epidemic (The start of an epidemic)
+::: theorem thm:brp-epidemic (The start of an epidemic) {lean="none: the coupling of the epidemic with a branching process is long and is not in Lean yet"}
 Fix $R_0 > 0$, and let $p = R_0/n$ with $n \ge R_0$. For $1 \le k \le n$
 $$ \lvert \mathbb{P}(T > k) - \mathbb{P}(N > k) \rvert \le (R_0 + R_0^2) \, \frac{k^2}{n} . $$
 So if $k_n \to \infty$ and $k_n^2 / n \to 0$, then $\mathbb{P}(T > k_n) \to 1 - q$.

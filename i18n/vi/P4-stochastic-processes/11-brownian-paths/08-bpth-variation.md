@@ -1,7 +1,7 @@
 ---
 title: Biến phân và tích phân ngẫu nhiên
 source: content/P4-stochastic-processes/11-brownian-paths/08-bpth-variation.md
-source_hash: "e8b6daad"
+source_hash: "66fd5735"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 P3 chứng minh rằng hầu chắc chắn quỹ đạo có biến phân toàn phần vô hạn trên mọi khoảng (@prop:brown-unbounded-variation). Nhờ tính độc lập của các bước, ta thu được tốc độ tăng chính xác của các tổng. Với $t \ge 0$, đặt
 $$ V_n(t) = \sum_{1 \le k \le 2^n t} \big\lvert B_{k 2^{-n}} - B_{(k-1) 2^{-n}} \big\rvert . $$
 
-::: proposition prop:bpth-infinite-variation (Tốc độ tăng của các tổng biến phân)
+::: proposition prop:bpth-infinite-variation (Tốc độ tăng của các tổng biến phân) {lean="none: giới hạn của các tổng biến phân cần luật mạnh số lớn dọc theo các mức nhị phân, một lập luận dài mà Lean chưa có"}
 Hầu chắc chắn
 $$ 2^{-n/2} \, V_n(t) \to \sqrt{\tfrac{2}{\pi}} \; t \qquad \text{với mọi } t \ge 0 . $$
 Đặc biệt, hầu chắc chắn quỹ đạo có biến phân toàn phần vô hạn trên mọi khoảng có độ dài dương.

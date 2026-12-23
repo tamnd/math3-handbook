@@ -1,7 +1,7 @@
 ---
 title: "Các chương trình LOOP"
 source: content/F5-computability/03-primitive-recursion/04-prec-loop.md
-source_hash: "85026bd1"
+source_hash: "b8b7331e"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Bên trái, chương trình LOOP FactL, có độ sâu $3$. Trước lượt $y$
 
 ## LOOP tính các hàm đệ quy nguyên thủy
 
-::: theorem thm:prec-loop (Các chương trình LOOP và đệ quy nguyên thủy)
+::: theorem thm:prec-loop (Các chương trình LOOP và đệ quy nguyên thủy) {lean="none: thư viện này chưa có các chương trình LOOP"}
 Một hàm $f \colon \mathbb{N}^k \to \mathbb{N}$ là đệ quy nguyên thủy khi và chỉ khi có một chương trình LOOP tính nó.
 :::
 

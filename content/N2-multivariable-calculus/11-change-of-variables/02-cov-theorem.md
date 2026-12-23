@@ -44,7 +44,7 @@ The proof rests on one estimate: a small cube goes to a set that lies in a sligh
 The map $\boldsymbol{\Phi}(u, v) = (u^2 - v^2, \, 2uv)$. (a) The square $C = [1, 1.4] \times [0.4, 0.8]$ with its centre $\mathbf{c} = (1.2, 0.6)$, cut into 16 small squares. (b) The image $\boldsymbol{\Phi}(C)$ is bounded by four arcs of parabolas, and the small squares go to small curved sets. The dashed parallelogram is $\boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c})(C - \mathbf{c})$, the image under the affine approximation at $\mathbf{c}$. Its area is $\det J_{\boldsymbol{\Phi}}(\mathbf{c}) \cdot 0.16 = 7.2 \cdot 0.16 = 1.152$, and the area of $\boldsymbol{\Phi}(C)$ is $1.169$. For smaller squares the two sets agree better.
 :::
 
-::: lemma lem:cov-near-parallelogram (Small cubes go to near parallelograms)
+::: lemma lem:cov-near-parallelogram (Small cubes go to near parallelograms) {lean="none: the proof needs uniform bounds on the derivative of a diffeomorphism on a compact set, and it is long"}
 Let $\boldsymbol{\Phi} \colon U \to V$ be a diffeomorphism, let $K \subseteq U$ be compact, and let $\varepsilon > 0$. Then there is a $\delta > 0$ with the following property. If $C \subseteq K$ is a cube with centre $\mathbf{c}$ and side less than $\delta$, then
 $$ \boldsymbol{\Phi}(C) \subseteq \boldsymbol{\Phi}(\mathbf{c}) + J_{\boldsymbol{\Phi}}(\mathbf{c}) \big( (1 + \varepsilon)(C - \mathbf{c}) \big) , \qquad v\big( \boldsymbol{\Phi}(C) \big) \le (1 + \varepsilon)^n \, |\det J_{\boldsymbol{\Phi}}(\mathbf{c})| \, v(C) . $$
 :::

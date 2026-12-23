@@ -1,7 +1,7 @@
 ---
 title: "Xâu và bộ so khớp ngây thơ"
 source: content/D12-algorithms/10-strings/01-str-naive.md
-source_hash: "416e9881"
+source_hash: "c13ffd5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Sự lãng phí thấy rõ trong ví dụ này. Sau khi độ dịch 0 thất b�
 
 Trên hầu hết các văn bản, bộ so khớp ngây thơ chạy nhanh. Một chỗ không khớp thường xuất hiện ở chữ cái thứ nhất hoặc thứ hai, và khi đó một độ dịch tốn một hoặc hai phép so sánh.
 
-::: proposition prop:str-naive-expected (Bộ so khớp ngây thơ trên một văn bản ngẫu nhiên)
+::: proposition prop:str-naive-expected (Bộ so khớp ngây thơ trên một văn bản ngẫu nhiên) {lean="none: phát biểu dùng một văn bản ngẫu nhiên với các chữ cái độc lập và phân phối đều, mà thư viện này chưa phát biểu"}
 Cho $|\Sigma| = \sigma \ge 2$, cho $p$ là một mẫu bất kỳ có độ dài $m$, và cho $n$ chữ cái của $t$ độc lập và phân phối đều trên $\Sigma$. Khi đó số phép so sánh kỳ vọng của @alg:str-naive nhiều nhất là $\frac{\sigma}{\sigma - 1}(n - m + 1) \le 2(n - m + 1)$.
 :::
 

@@ -38,7 +38,7 @@ A list of instructions with jumps is hard to read, and a flowchart draws the sam
 The flowchart of Mult. A test box asks whether a register holds $0$; its arrow "no" subtracts $1$ from the register. The inner loop on the left moves $R_2$ into $R_0$ and $R_3$, the inner loop on the right moves $R_3$ back into $R_2$, and the outer loop runs once for each unit of $R_1$. The small numbers are the instructions that each box stands for.
 :::
 
-::: proposition prop:rgm-mult (Multiplication)
+::: proposition prop:rgm-mult (Multiplication) {lean="none: the proof follows a run of the program step by step, and it is long"}
 On every input $x, y$, the program Mult of @eq:rgm-mult halts after $x(7y + 3) + 1$ steps, with $xy$ in $R_0$.
 :::
 
@@ -58,7 +58,7 @@ For $x \in \mathbb{N}$ and $y \ge 1$, division with remainder gives the unique $
 
 $$ \begin{array}{llcll} 1 & \mathrm{dec}(2, 5) & \quad & 6 & \mathrm{dec}(3, 1) \\ 2 & \mathrm{dec}(1, 9) & & 7 & \mathrm{inc}(2) \\ 3 & \mathrm{inc}(3) & & 8 & \mathrm{dec}(4, 6) \\ 4 & \mathrm{dec}(4, 1) & & 9 & \mathrm{halt} \\ 5 & \mathrm{inc}(0) & & & \end{array} $$ {#eq:rgm-div}
 
-::: proposition prop:rgm-div (Division)
+::: proposition prop:rgm-div (Division) {lean="none: the proof follows a run of the program step by step, and it is long"}
 Let $x, y \in \mathbb{N}$. If $y \ge 1$, the run of Div of @eq:rgm-div on $x, y$ halts with the quotient $q$ of $x$ by $y$ in $R_0$ and the remainder $s$ in $R_3$. If $y = 0$, the run never halts. So Div computes the partial function $(x, y) \mapsto \lfloor x / y \rfloor$, undefined when $y = 0$.
 :::
 

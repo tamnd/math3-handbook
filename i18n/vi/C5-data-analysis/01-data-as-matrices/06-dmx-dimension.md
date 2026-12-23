@@ -27,7 +27,7 @@ với [[gamma-function|hàm gamma]] $\Gamma$. Tỷ phần $V_d / 2^d$ của hìn
 
 Bộ mặt thứ hai liên quan đến khoảng cách giữa các điểm ngẫu nhiên. Trong số chiều cao, mọi khoảng cách đó đều gần bằng nhau.
 
-::: theorem thm:dmx-distance-concentration (Sự tập trung của khoảng cách) {lean="none: Mathlib has the laws of large numbers for one sequence, but not the limit in the dimension of the ratio of the largest and the smallest of n distances, with new coordinates for each d"}
+::: theorem thm:dmx-distance-concentration (Sự tập trung của khoảng cách) {lean="none: Mathlib có các luật số lớn cho một dãy, nhưng không có giới hạn theo số chiều của tỉ số giữa khoảng cách lớn nhất và nhỏ nhất trong n khoảng cách, với các tọa độ mới cho mỗi d"}
 Cho $\xi$ là một biến ngẫu nhiên có phương sai $\sigma^2 > 0$ và $\operatorname{E} \xi^4 < \infty$. Với mỗi $d$, cho $q$ và $x_1, \ldots, x_n$ là các vectơ ngẫu nhiên độc lập trong $\mathbb{R}^d$ mà $(n + 1)d$ tọa độ của chúng là các bản sao độc lập của $\xi$. Cho $D_{\max}$ và $D_{\min}$ là khoảng cách lớn nhất và nhỏ nhất trong các khoảng cách $\lVert x_i - q \rVert_2$. Khi đó với $n$ cố định và mọi $\varepsilon > 0$,
 $$ \lim_{d \to \infty} P\Big( \frac{D_{\max}}{D_{\min}} > 1 + \varepsilon \Big) = 0 . $$
 :::

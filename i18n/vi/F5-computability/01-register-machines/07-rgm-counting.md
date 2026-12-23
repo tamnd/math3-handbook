@@ -1,7 +1,7 @@
 ---
 title: Nhiều hàm hơn chương trình
 source: content/F5-computability/01-register-machines/07-rgm-counting.md
-source_hash: "fab09b7c"
+source_hash: "99bc8be3"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Gán cho mỗi lệnh một số:
 $$ \#\mathrm{halt} = 0, \qquad \#\mathrm{inc}(r) = 2r + 1, \qquad \#\mathrm{dec}(r, k) = 2\pi(r, k) + 2. $$
 Mọi số là số của đúng một lệnh: $0$ là halt, một số lẻ $2r + 1$ là $\mathrm{inc}(r)$, và một số chẵn $c \ge 2$ là $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$, vì $\pi$ là một song ánh. Số của chương trình $I_1, \dots, I_n$ là mã $\operatorname{code}(\# I_1, \dots, \# I_n)$ của @thm:rgm-sequence-coding.
 
-::: proposition prop:rgm-numbering (Đánh số các chương trình)
+::: proposition prop:rgm-numbering (Đánh số các chương trình) {lean="none: chứng minh cần phép mã hóa dãy, mà thư viện này chưa phát biểu"}
 Mọi số tự nhiên $e$ là số của đúng một chương trình, viết là $P_e$. Các ánh xạ $e \mapsto P_e$ và $P \mapsto$ (số của nó) được cho bởi các thuật toán.
 :::
 

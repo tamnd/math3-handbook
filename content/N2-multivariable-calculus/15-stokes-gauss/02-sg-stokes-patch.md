@@ -26,7 +26,7 @@ the first coordinate of $\mathbf{c} \times \mathbf{w}$. The other two coordinate
 ::: lean lem:sg-curl-antisymmetric
 :::
 
-::: theorem thm:stokes-patch (Stokes's theorem for a patch)
+::: theorem thm:stokes-patch (Stokes's theorem for a patch) {lean="none: the proof needs the line integral pulled back to the rectangle and the symmetry of the second derivatives of r, and it is long"}
 Let $R = [a, b] \times [c, d]$, and let $\mathbf{r}$ be a map of class $C^2$ from an open set that contains $R$ to $\mathbb{R}^3$. Let $\mathbf{F}$ be a vector field of class $C^1$ on an open set $U$ that contains $\mathbf{r}(R)$. Then
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \iint_R \operatorname{curl} \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, du \, dv . $$ {#eq:sg-stokes-patch}
 If $\mathbf{r}$ is a regular surface patch on $R$ with the image $S$, the right side is the flux $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S}$ of @def:flux-integral.
@@ -66,7 +66,7 @@ The terms with $\cos\theta$ and $\sin\theta$ integrate to 0 over $[0, 2\pi]$, so
 Now we can prove @eq:sg-curl-limit. Let $\mathbf{n}$ be a unit vector, and choose unit vectors $\mathbf{a}$ and $\mathbf{b}$ such that $\mathbf{a}$, $\mathbf{b}$, $\mathbf{n}$ are orthonormal and $\mathbf{a} \times \mathbf{b} = \mathbf{n}$. The disc $D_\rho$ of radius $\rho$ around $\mathbf{p}$ in the plane orthogonal to $\mathbf{n}$ is the image of $[0, \rho] \times [0, 2\pi]$ under
 $$ \mathbf{r}(s, \theta) = \mathbf{p} + s \cos\theta \, \mathbf{a} + s \sin\theta \, \mathbf{b} . $$
 
-::: proposition prop:sg-curl-circulation (The curl as a density of circulation)
+::: proposition prop:sg-curl-circulation (The curl as a density of circulation) {lean="none: the proof needs Stokes's theorem for a patch, which this library has not stated yet"}
 Let $\mathbf{F}$ be of class $C^1$ on an open set $U$ that contains the point $\mathbf{p}$, and let $\mathbf{n}$, $D_\rho$ and $\mathbf{r}$ be as above. Let $C_\rho$ be the boundary circle of $D_\rho$, run by $\theta \mapsto \mathbf{r}(\rho, \theta)$. Then @eq:sg-curl-limit holds.
 :::
 

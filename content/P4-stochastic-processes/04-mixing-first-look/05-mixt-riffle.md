@@ -28,7 +28,7 @@ The second product is the inverse of $h = g_t \cdots g_2 g_1$. As the $g_i$ are 
 
 A shuffle applies a random permutation of the places to the deck. After $t$ shuffles the deck is the first deck, moved by a product of $t$ independent permutations with the same law. The order in which we multiply does not matter for the law. From another start the products are multiplied by a fixed permutation, and this is again a bijection. So $d(t)$ and $s(t)$ are the distances in the lemma, for the riffle and for its inverse.
 
-::: proposition prop:mixt-riffle-sst (Riffle shuffles of $n$ cards)
+::: proposition prop:mixt-riffle-sst (Riffle shuffles of $n$ cards) {lean="none: the proof needs the full mixing bound by a strong stationary time, which is not in Lean yet"}
 Write the bits that a card gets in the inverse shuffles $1, \ldots, t$ as a string of length $t$. Let $\tau$ be the first time at which the $n$ strings are different. Then $\tau$ is a strong stationary time for the inverse shuffle. For the riffle shuffle and for its inverse, and for $n \ge 2$,
 $$ d(t) \le s(t) = \mathbb{P}(\tau > t) = 1 - \prod_{k = 1}^{n - 1} \Big( 1 - \frac{k}{2^t} \Big)^+ \le \binom n2 2^{-t} . $$
 :::
@@ -55,7 +55,7 @@ Why do the first four shuffles seem to do nothing? A rising sequence of a deck i
 
 One riffle at most doubles the number of rising sequences, because it cuts each of them into at most two. So after 4 shuffles there are at most 16. But in a uniform deck of 52 cards the numbers $c$ and $c + 1$ are in the wrong order with probability $\frac12$, so there are $26.5$ rising sequences on average. The share of the orders with at most 16 is $4.67 \cdot 10^{-7}$. Hence $d(4) > 0.999999$. The number of rising sequences is a full record of what the shuffles have done:
 
-::: proposition prop:mixt-bayer-diaconis (Bayer and Diaconis)
+::: proposition prop:mixt-bayer-diaconis (Bayer and Diaconis) {lean="none: the Bayer-Diaconis formula needs the count of orders by rising sequences, a long combinatorial proof that is not in Lean yet"}
 After $k$ riffle shuffles of $n$ cards, each order with $r$ rising sequences has the probability
 $$ \frac{1}{2^{nk}} \binom{2^k + n - r}{n} . $$
 If $a(n, r)$ is the number of orders of $n$ cards with $r$ rising sequences, then

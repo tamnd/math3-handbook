@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm cho xích
 source: content/P4-stochastic-processes/07-renewal-theory/08-renw-chain-clt.md
-source_hash: "5370b237"
+source_hash: "9dd4c433"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một mùa đông ở Los Angeles có khoảng 18 ngày mưa trong 90 ngày. N�
 
 Bây giờ cho $(X_k)$ là một xích Markov trên một tập đếm được $S$, tối giản và hồi quy dương với phân phối dừng $\pi$. Cho $f : S \to \mathbb{R}$ thỏa $\pi(|f|) < \infty$, và đặt $\bar f = f - \pi(f)$. Theo @thm:cmc-ergodic, trung bình của các $\bar f(X_k)$ tiến tới $0$. Sai số lớn đến mức nào?
 
-::: theorem thm:renw-chain-clt (Định lý giới hạn trung tâm cho xích Markov)
+::: theorem thm:renw-chain-clt (Định lý giới hạn trung tâm cho xích Markov) {lean="none: chứng minh dựa vào sự kiện các chuyến đi của một xích độc lập cùng phân phối, mà Lean chưa có"}
 Giả sử với một trạng thái $x$ nào đó
 $$ s^2 = \mathbb{E}_x\Big[ \Big( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Big)^2 \Big] < \infty . $$ {#eq:renw-block-variance}
 Khi đó với mỗi phân phối ban đầu, khi $n \to \infty$,

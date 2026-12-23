@@ -23,7 +23,7 @@ If some $m_j = \infty$, both sides are infinite. So let all $m_j$ be finite, and
 
 ## Existence and uniqueness
 
-::: theorem thm:ppp-existence (Existence of Poisson point processes)
+::: theorem thm:ppp-existence (Existence of Poisson point processes) {lean="none: the construction as a sum of independent mixed binomial processes is long and is not in Lean yet"}
 Let $\Lambda$ be a σ-finite measure on the Borel sets of a nonempty Polish space $S$.
 
 1. There is a Poisson point process with the intensity $\Lambda$.
@@ -47,7 +47,7 @@ By @lem:ppp-poisson-sum, $N(A) = \sum_j N_{B_j}(A)$ has the law $\operatorname{P
 
 Step 1 is also an algorithm. The function `PoissonNumber` draws from the Poisson law by inversion.
 
-::: algorithm alg:ppp-sample (Sampling a Poisson point process of finite mass)
+::: algorithm alg:ppp-sample (Sampling a Poisson point process of finite mass) {lean="none: the proof that the method is correct rests on the existence of Poisson point processes, which is not in Lean yet"}
 ```go file=examples/P4/pointproc/pointproc.go region=sample
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
@@ -72,7 +72,7 @@ Model the hits on London as a homogeneous Poisson process in the plane with the 
 
 ## Given the number of points
 
-::: proposition prop:ppp-conditional (The points given their number)
+::: proposition prop:ppp-conditional (The points given their number) {lean="none: the law of the points given their number needs the existence construction, which is not in Lean yet"}
 Let $N$ be a Poisson point process with the intensity $\Lambda$, let $0 < \Lambda(B) < \infty$ and $n \ge 1$. Given $N(B) = n$, the restriction $A \mapsto N(A \cap B)$ has the law of the process of $n$ independent points with the law $\Lambda(\cdot \cap B) / \Lambda(B)$.
 :::
 
@@ -92,7 +92,7 @@ Conversely, let $(N_t)$ be a Poisson process of rate $\lambda$ as in P3, with th
 
 The next formula turns statements about Poisson processes into short computations.
 
-::: proposition prop:ppp-laplace (Laplace functional of a Poisson process)
+::: proposition prop:ppp-laplace (Laplace functional of a Poisson process) {lean="none: the Laplace functional needs the existence construction and monotone limits, which are not in Lean yet"}
 A point process $N$ is a Poisson point process with the σ-finite intensity $\Lambda$ if and only if, for each measurable $f \colon S \to [0, \infty]$,
 $$ \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] = \exp\Big(-\int (1 - e^{-f}) \, d\Lambda\Big) . $$ {#eq:ppp-laplace}
 :::

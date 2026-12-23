@@ -1,14 +1,14 @@
 ---
 title: Không đâu đơn điệu
 source: content/P4-stochastic-processes/11-brownian-paths/05-bpth-nowhere.md
-source_hash: "3d8b066d"
+source_hash: "976f3bd1"
 translator: agent
 reviewed_by: ""
 ---
 
 P3 chứng minh rằng hầu hết mọi quỹ đạo không có đạo hàm tại bất kỳ thời điểm nào (@thm:brown-nowhere-differentiable). Một hàm đơn điệu có đạo hàm tại hầu hết mọi thời điểm (@thm:ldiff-monotone), nên hầu như không quỹ đạo nào đơn điệu trên một khoảng. Các không điểm gần thời điểm $0$ cho một chứng minh trực tiếp ngắn gọn, và chúng còn giúp định vị các cực đại.
 
-::: proposition prop:bpth-nowhere-monotone (Không có khoảng đơn điệu)
+::: proposition prop:bpth-nowhere-monotone (Không có khoảng đơn điệu) {lean="none: chứng minh cần một hợp đếm được trên các khoảng có đầu mút hữu tỉ và dấu của các số gia, một lập luận dài mà Lean chưa có"}
 Hầu chắc chắn quỹ đạo không đơn điệu trên bất kỳ khoảng nào có độ dài dương.
 :::
 
@@ -18,7 +18,7 @@ Cho $r \ge 0$ là một số hữu tỉ. Theo @cor:bpth-zeros-near-zero áp dụ
 
 Các thời điểm hữu tỉ là đếm được, nên một biến cố không đáng kể dùng được cho tất cả chúng, và mỗi khoảng đều chứa một thời điểm như vậy. Ý tưởng tương tự áp dụng cho các cực đại địa phương. Một thời điểm $t > 0$ là một cực đại địa phương của quỹ đạo nếu $B_u \le B_t$ với mọi $u$ trong một khoảng quanh $t$. Nó là cực đại địa phương ngặt nếu $B_u < B_t$ với mọi $u \ne t$ trong một khoảng quanh $t$.
 
-::: proposition prop:bpth-local-maxima (Các cực đại địa phương)
+::: proposition prop:bpth-local-maxima (Các cực đại địa phương) {lean="none: chứng minh cần phân phối của các cực đại trên các khoảng rời nhau, mà Lean chưa có"}
 Hầu chắc chắn mọi cực đại địa phương của quỹ đạo đều ngặt, và tập các thời điểm cực đại địa phương là đếm được và trù mật trong $[0, \infty)$. Điều tương tự đúng cho các cực tiểu địa phương.
 :::
 

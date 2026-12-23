@@ -17,7 +17,7 @@ Theo @prop:sdist-chi-squared-mgf, $Q$ có trung bình $k$ và phương sai $2k$,
 
 ## Đuôi của trung bình khi bình phương
 
-::: theorem thm:jll-chi-squared (Đuôi của trung bình khi bình phương) {lean="none: Mathlib has moment generating functions and Chernoff bounds, but not the chi-squared law or the moment generating function of the square of a normal variable"}
+::: theorem thm:jll-chi-squared (Đuôi của trung bình khi bình phương) {lean="none: Mathlib có hàm sinh mômen và cận Chernoff, nhưng không có phân phối khi bình phương hay hàm sinh mômen của bình phương một biến chuẩn"}
 Cho $Q \sim \chi^2(k)$ và $0 < \varepsilon < 1$. Khi đó
 $$ P\big( Q \ge (1 + \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , \qquad P\big( Q \le (1 - \varepsilon) k \big) \le e^{-k (\varepsilon^2/2 - \varepsilon^3/3)/2} , $$
 và do đó
@@ -66,7 +66,7 @@ Cận quá lớn, chênh một thừa số tăng theo $k$, nhưng nó giảm v�
 
 Cho $R$ là một ma trận $k \times d$ gồm các dấu ngẫu nhiên độc lập. Với một hàng $r$ của $R$, $(r^{\mathsf T} x)^2 = \sum_j x_j^2 + \sum_{j \ne l} r_j r_l x_j x_l$, và các số hạng chéo có trung bình 0, nên $\operatorname{E} \lVert Rx \rVert^2 = k \lVert x \rVert^2$. D. Achlioptas đã chứng minh rằng hàm sinh mômen của $(r^{\mathsf T} x)^2$ không vượt quá hàm sinh mômen trong trường hợp Gauss, và điều này cho cùng một đuôi trên [@achlioptas2003]. Đuôi dưới cần một lập luận riêng (@exr:jll-achlioptas, phần 3 và 4).
 
-::: proposition prop:jll-signs (Ma trận dấu) {lean="none: Mathlib has sub-Gaussian sums, but not the bound on the moments of the squared norm of R x for sign entries by those of a chi-squared variable"}
+::: proposition prop:jll-signs (Ma trận dấu) {lean="none: Mathlib có các tổng dưới Gauss, nhưng không có cận cho các mômen của bình phương chuẩn của R x khi các phần tử là dấu, bởi các mômen của một biến khi bình phương"}
 Cho $x_1, \dots, x_n \in \mathbb{R}^d$, $0 < \varepsilon < 1$ và $\beta > 0$, và cho
 $$ k \ge \frac{(4 + 2\beta) \ln n}{\varepsilon^2/2 - \varepsilon^3/3} . $$
 Cho $R$ là một ma trận $k \times d$ gồm các phần tử độc lập. Hoặc mỗi phần tử là một dấu ngẫu nhiên, hoặc mỗi phần tử bằng $\sqrt{3}$ nhân một biến nhận các giá trị $1$, $0$ và $-1$ với các xác suất $\frac16$, $\frac23$ và $\frac16$. Khi đó, với xác suất ít nhất $1 - n^{-\beta}$, ánh xạ $x \mapsto Rx/\sqrt{k}$ thỏa mãn @eq:jll-keep với mọi $i$ và $j$.

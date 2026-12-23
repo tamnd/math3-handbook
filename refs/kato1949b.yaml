@@ -1,0 +1,12 @@
+key: kato1949b
+type: article
+authors: [Tosio Kato]
+title: On the convergence of the perturbation method. I
+journal: Progress of Theoretical Physics
+volume: 4
+number: 4
+year: 1949
+pages: 514-523
+doi: 10.1143/ptp/4.4.514
+open: false
+note: Gives conditions under which the Rayleigh-Schrödinger series of an isolated eigenvalue converges, with a lower bound for its radius of convergence, by contour integrals of the resolvent.

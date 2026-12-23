@@ -23,7 +23,7 @@ The split of 24 points at the dashed line $x = x_m$, with the smallest distances
 
 In the worst case the strip holds all $n$ points, so a test of all its pairs takes $\Theta(n^2)$ steps again. The next proposition removes most of these tests.
 
-::: proposition prop:dac-strip (Seven points in the strip)
+::: proposition prop:dac-strip (Seven points in the strip) {lean="none: the proof packs points into squares of the strip, and it is long"}
 Let the points of the strip be sorted by $y$, and let $p$ be one of them. At most seven points that come after $p$ in this order have a $y$ less than $y_p + \delta$.
 :::
 
@@ -85,7 +85,7 @@ func closest(p []Point) float64 {
 }
 ```
 
-::: theorem thm:dac-closest-pair (Closest pair in $O(n \log n)$)
+::: theorem thm:dac-closest-pair (Closest pair in $O(n \log n)$) {lean="none: the proof needs the bound on the points in the strip, which this library has not stated yet"}
 @alg:dac-closest-pair, after a sort by $x$, returns the smallest distance of $n \ge 2$ points in $O(n \log n)$ steps.
 :::
 

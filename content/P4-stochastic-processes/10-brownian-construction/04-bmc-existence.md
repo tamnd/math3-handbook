@@ -7,7 +7,7 @@ $$ \mathbb{E}[Z^{2m}] = (2m - 1)!! = 1 \cdot 3 \cdot 5 \cdots (2m - 1) . $$ {#eq
 If $X_t - X_s \sim N(0, \lvert t - s \rvert)$, the increment has the law of $\lvert t - s \rvert^{1/2} Z$, and
 $$ \mathbb{E} \lvert X_t - X_s \rvert^{2m} = (2m - 1)!! \, \lvert t - s \rvert^m . $$ {#eq:bmc-increment-moments}
 
-::: theorem thm:bmc-existence (Existence of Brownian motion)
+::: theorem thm:bmc-existence (Existence of Brownian motion) {lean="none: a continuous Brownian motion needs the Kolmogorov-Chentsov theorem, and Mathlib has IsBrownianReal but no construction"}
 There is a probability space with a Brownian motion $(B_t)_{t \ge 0}$ such that $B_0 = 0$ and every path is continuous.
 :::
 
@@ -21,7 +21,7 @@ The second moment is not enough: $\mathbb{E} \lvert X_t - X_s \rvert^2 = \lvert 
 
 With $\alpha = 4$ and $\beta = 1$ the paths have the Hölder orders below $\frac14$. Higher moments do better.
 
-::: corollary cor:bmc-holder (Hölder orders below 1/2)
+::: corollary cor:bmc-holder (Hölder orders below 1/2) {lean="none: the proof rests on the Kolmogorov-Chentsov theorem, which is not in Lean yet"}
 Let $B$ be a Brownian motion. Almost surely, for each $\gamma \in (0, \frac12)$ and each $T > 0$, the path of $B$ is Hölder continuous of order $\gamma$ on $[0, T]$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Bảng bị chặn"
 source: content/F5-computability/14-time/05-pnp-cook-levin.md
-source_hash: "87a327ef"
+source_hash: "60085f13"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $M$ là một máy một chiều với $g = |\Gamma| \ge 2$ ký hiệu băng
 3. Nếu $c = (\mathord{-}, a)$ và $r = (p, e)$ với $\delta(p, e) = (b, \mathrm{L}, p')$, thì $f = (p', a)$.
 4. Trong mọi trường hợp khác, $f = c$.
 
-::: theorem thm:pnp-bounded-tableau (Bảng bị chặn)
+::: theorem thm:pnp-bounded-tableau (Bảng bị chặn) {lean="none: chứng minh dựng công thức bảng của một lần chạy, và chứng minh này dài"}
 Cho $u$ là một từ, $m \ge 0$ và $T \ge 1$ với $|u| + m \le T + 1$. Cho $\varphi$ là công thức CNF có một biến $z_{t, x, \sigma}$ với $0 \le t, x \le T$ và mỗi ký hiệu ô $\sigma$, và có các mệnh đề tuyển sau.
 
 (a) Với mỗi $t$ và $x$: mệnh đề tuyển $\bigvee_{\sigma} z_{t, x, \sigma}$, và $\neg z_{t, x, \sigma} \vee \neg z_{t, x, \tau}$ với $\sigma \ne \tau$.
@@ -37,7 +37,7 @@ Với một từ $y$, cho $h$ là số bước của $M$ trên $u y$, với $h =
 Nếu $h \le T$, cho $z_{t, x, \sigma}$ nhận giá trị đúng khi và chỉ khi ô $x$ của $R_t$ là $\sigma$. Khi đó (a) và (b) thỏa mãn, (c) thỏa mãn theo khẳng định trên, và (d) thỏa mãn vì $R_T$ là cấu hình dừng. Ngược lại, cho một phép gán thỏa $\varphi$. Theo (a), mỗi ô của mỗi hàng có đúng một ký hiệu, và theo (b), hàng $0$ là $R_0$ với từ $y$ mà nó chứa trong các ô $|u|, \dots, |u| + m - 1$. Bằng quy nạp theo $t$, hàng $t$ là $R_t$: các cửa sổ của nó có nhiều nhất một đầu đọc theo bất biến, nên (c) buộc hàng $t + 1$ là $R_{t + 1}$ theo khẳng định trên. Theo (d), $R_T$ có một ký hiệu dừng. Nếu $h > T$, thì $R_T$ là cấu hình sau $T$ bước, và đầu đọc của nó ở trên một ký hiệu có một hàng của $\delta$. Vậy $h \le T$.
 :::
 
-::: proposition prop:pnp-tableau-size (Kích thước của bảng)
+::: proposition prop:pnp-tableau-size (Kích thước của bảng) {lean="none: phát biểu dùng công thức bảng, mà thư viện này chưa phát biểu"}
 Công thức $\varphi$ của @thm:pnp-bounded-tableau có $(T + 1)^2 s$ biến và
 $$ N = (T + 1)^2 \Bigl( 1 + \frac{s(s - 1)}{2} \Bigr) + (T + 1) + T \bigl( 2 g^2 (1 + 2q) + (T - 1) g^3 (1 + 3q) \bigr) + 1 $$ {#eq:pnp-tableau-count}
 mệnh đề tuyển, và $N \le (T + 1)^2 \bigl( s^2 + g^3 (1 + 3q) \bigr)$.

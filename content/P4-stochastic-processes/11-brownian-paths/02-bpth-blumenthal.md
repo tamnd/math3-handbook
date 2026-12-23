@@ -32,7 +32,7 @@ Let $F \subseteq \mathbb{R}^m$ be closed and not empty, and let $f_k(x) = \max(0
 
 The proof uses the right-continuity of the paths in one step: the increments after $s_n$ tend to the increments after $s$. At $s = 0$ the future is the whole path, and the past up to $0+$ is a part of it. So $\mathcal{F}_{0+}$ is independent of itself. This is **Blumenthal's 0-1 law** [@blumenthal1957], which P3 states without a proof (@prop:brown-blumenthal).
 
-::: theorem thm:bpth-blumenthal (Blumenthal's 0-1 law)
+::: theorem thm:bpth-blumenthal (Blumenthal's 0-1 law) {lean="none: the proof needs the Markov property of Brownian motion for the right-continuous filtration, and Lean has it only for the natural filtration"}
 Let $B$ be a Brownian motion. Each event in $\mathcal{F}_{0+}$ has the probability $0$ or $1$. Each random variable with values in $[-\infty, \infty]$ that is measurable for $\mathcal{F}_{0+}$ is almost surely constant.
 :::
 
@@ -46,7 +46,7 @@ and $\mathbb{P}(A)$ is $0$ or $1$. If $X$ is measurable for $\mathcal{F}_{0+}$, 
 
 To show that an event of $\mathcal{F}_{0+}$ is almost sure, it is enough to show that its probability is positive.
 
-::: corollary cor:bpth-zeros-near-zero (Zeros near time 0)
+::: corollary cor:bpth-zeros-near-zero (Zeros near time 0) {lean="none: the proof rests on the Blumenthal 0-1 law, which is not in Lean yet"}
 Almost surely, for every $\varepsilon > 0$ the path takes a positive value, a negative value and the value $0$ in $(0, \varepsilon)$. So it has infinitely many zeros in each interval $(0, \varepsilon)$.
 :::
 

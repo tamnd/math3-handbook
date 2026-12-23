@@ -1,7 +1,7 @@
 ---
 title: "Phép quy dẫn thời gian đa thức"
 source: content/D12-algorithms/11-np-reductions/04-npc-reductions.md
-source_hash: "22c5c677"
+source_hash: "623d2aa1"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một phép quy dẫn $f$ từ $A$ tới $B$. Nó gửi mỗi thể hiện có c
 
 $A \le_p B$ nói rằng $A$ không khó hơn $B$, sai khác một đa thức. Hai quy tắc dưới đây làm điều này chính xác.
 
-::: theorem thm:npc-reduction-transitive (Các phép quy dẫn hợp thành được)
+::: theorem thm:npc-reduction-transitive (Các phép quy dẫn hợp thành được) {lean="none: chứng minh hợp thành hai máy, mà Mathlib không có phép hợp thành các máy với nhiều ngăn xếp"}
 Nếu $A \le_p B$ và $B \le_p C$, thì $A \le_p C$.
 :::
 
@@ -37,7 +37,7 @@ Nếu $A \le_p B$ và $B \le_p C$, thì $A \le_p C$.
 Cho $f$ và $g$ là các phép quy dẫn, được tính trong nhiều nhất $p(n)$ và $q(n)$ bước trên các đầu vào độ dài $n$, với các đa thức $p$ và $q$ có hệ số không âm. Một máy viết nhiều nhất một ký hiệu trong mỗi bước, nên $|f(x)| \le |x| + p(|x|)$. Tính $g(f(x))$ bằng cách chạy máy thứ nhất rồi máy thứ hai. Việc này mất nhiều nhất $p(n) + q(n + p(n))$ bước, một đa thức theo $n = |x|$. Và $x \in A \iff f(x) \in B \iff g(f(x)) \in C$.
 :::
 
-::: proposition prop:npc-p-closed (P và NP đóng dưới phép quy dẫn)
+::: proposition prop:npc-p-closed (P và NP đóng dưới phép quy dẫn) {lean="none: chứng minh hợp thành hai máy, mà Mathlib không có phép hợp thành các máy với nhiều ngăn xếp"}
 Cho $A \le_p B$. Nếu $B \in \mathrm{P}$, thì $A \in \mathrm{P}$. Nếu $B \in \mathrm{NP}$, thì $A \in \mathrm{NP}$.
 :::
 
@@ -91,7 +91,7 @@ Các phép thử kiểm tra cả hai mệnh đề trên mọi đồ thị có nh
 
 Một đường đi Hamilton của $G$ là một đường đi qua mỗi đỉnh một lần. Cho HAM-PATH là tập các đồ thị có một đường đi như vậy. Một đường đi là một chu trình bỏ đi cạnh khép kín của nó, nên một đỉnh mới có thể khép nó lại.
 
-::: proposition prop:npc-path-cycle (Đường đi và chu trình Hamilton)
+::: proposition prop:npc-path-cycle (Đường đi và chu trình Hamilton) {lean="none: chứng minh biến một đường đi Hamilton thành một chu trình qua đỉnh mới và ngược lại, và chứng minh này dài"}
 Với một đồ thị $G$ có $n \ge 2$ đỉnh, cho $G^+$ là $G$ cùng với một đỉnh mới $z$ nối với mọi đỉnh của $G$. Khi đó $G$ có một đường đi Hamilton khi và chỉ khi $G^+$ có một chu trình Hamilton. Vậy HAM-PATH $\le_p$ HAM-CYCLE.
 :::
 

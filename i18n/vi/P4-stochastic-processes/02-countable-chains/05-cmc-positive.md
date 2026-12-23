@@ -1,7 +1,7 @@
 ---
 title: Hồi quy dương và hồi quy không
 source: content/P4-stochastic-processes/02-countable-chains/05-cmc-positive.md
-source_hash: "40c2cba8"
+source_hash: "ecfa8897"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một trạng thái hồi quy $x$ là một **trạng thái hồi quy không** n
 
 Theo @eq:cmc-visit-fraction, một trạng thái hồi quy không được thăm vô hạn lần, nhưng với một tần suất tiến đến $0$. Định lý của mục này gắn tính hồi quy dương với các phân phối dừng.
 
-::: theorem thm:cmc-positive-recurrence (Phân phối dừng và tính hồi quy dương)
+::: theorem thm:cmc-positive-recurrence (Phân phối dừng và tính hồi quy dương) {lean="none: chứng minh cần lý thuyết hồi quy và tính Markov mạnh cho xích, mà Mathlib không có"}
 Cho $P$ tối giản. Các điều sau là tương đương.
 
 1. Có một trạng thái hồi quy dương.

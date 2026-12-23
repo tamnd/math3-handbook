@@ -1,14 +1,14 @@
 ---
 title: "Định lý Post"
 source: content/F5-computability/10-arithmetical-hierarchy/05-ahier-post.md
-source_hash: "8c3d7103"
+source_hash: "743e72c5"
 translator: agent
 reviewed_by: ""
 ---
 
 Thêm một $\exists$ ở đầu tốn đúng một bước nhảy của lời sấm.
 
-::: lemma lem:ahier-post-step (Một mức)
+::: lemma lem:ahier-post-step (Một mức) {lean="none: chứng minh cần định lý bước nhảy, mà thư viện này chưa phát biểu"}
 Cho $n \ge 0$ và $B \subseteq \mathbb{N}$. Các điều sau là tương đương:
 
 1. $B$ là $\Sigma_{n + 1}$;
@@ -26,7 +26,7 @@ $$ x \in B \iff \exists t \, \exists \sigma \, \big( D(x, t, \sigma) \wedge \for
 trong đó $\sigma$ chạy trên các xâu hữu hạn và $D(x, t, \sigma)$ nói rằng lần chạy của $e$ trên $x$, được trả lời bởi $\sigma$, dừng trong vòng $t$ bước và chỉ hỏi về các số nhỏ hơn $|\sigma|$. Nó quyết định được theo @prop:ahier-use. Từ trái sang phải, lấy $t$ là độ dài của lần chạy và $\sigma$ như trong @prop:ahier-use. Từ phải sang trái, vế thứ hai của phép hội nói rằng $\sigma \subseteq C$, nên $D$ kiểm tra lần chạy với lời sấm $C$. Bây giờ $i \in C$ và $i \notin C$ là $\Sigma_{n + 1}$. Theo @thm:ahier-closure, $B$ cũng vậy.
 :::
 
-::: theorem thm:ahier-post (Định lý Post)
+::: theorem thm:ahier-post (Định lý Post) {lean="none: chứng minh cần định lý bước nhảy, mà thư viện này chưa phát biểu"}
 Với mọi $n \ge 0$:
 
 1. $\emptyset^{(n + 1)}$ là $\Sigma_{n + 1}$-đầy đủ;
@@ -50,7 +50,7 @@ Phần 3. Theo phần 2, $B$ là $\Delta_{n + 1}$ đúng khi $B$ và $\overline{
 Định lý Post, từng mức một. Một $\exists$ đặt trước một quan hệ $\Pi_n$ cho một tập c.e. trong $\emptyset^{(n)}$, và nguyên lý sử dụng biến nó trở lại thành một quan hệ $\Sigma_{n + 1}$.
 :::
 
-::: theorem thm:ahier-proper (Phân cấp là thực sự)
+::: theorem thm:ahier-proper (Phân cấp là thực sự) {lean="none: chứng minh cần định lý Post, mà thư viện này chưa phát biểu"}
 Với mọi $n \ge 1$, tập $\emptyset^{(n)}$ là $\Sigma_n$ và không là $\Pi_n$. Vậy $\Delta_n \subsetneq \Sigma_n$, $\Sigma_n \neq \Pi_n$ và $\Sigma_n \subsetneq \Sigma_{n + 1}$.
 :::
 

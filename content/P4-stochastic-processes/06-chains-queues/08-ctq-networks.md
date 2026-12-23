@@ -34,7 +34,7 @@ A birth and death chain with a stationary law satisfies detailed balance (@eq:mk
 
 ## Burke's theorem {#sec:ctq-burke}
 
-::: lemma lem:ctq-arrivals (Arrivals in a queue)
+::: lemma lem:ctq-arrivals (Arrivals in a queue) {lean="none: the proof needs the fact that Poisson arrivals see time averages in continuous time, which is not in Lean yet"}
 Let $X$ be a birth and death chain that does not explode, with the same birth rate $\lambda_k = \lambda > 0$ in all states. Then the times of its upward jumps form a Poisson process of rate $\lambda$ that is independent of $X_0$.
 :::
 
@@ -42,7 +42,7 @@ Let $X$ be a birth and death chain that does not explode, with the same birth ra
 Build the chain with two kinds of clocks. One clock rings for births, with independent gaps of the law $\operatorname{Exp}(\lambda)$, and it does not depend on $X_0$. When the chain enters a state $k \ge 1$, a new clock with the law $\operatorname{Exp}(\mu_k)$ starts for a death. The chain jumps when the first of the two rings. By the memoryless property, at each jump time the rest of the birth clock has the law $\operatorname{Exp}(\lambda)$ and is independent of the past. So the holding time in $k$ is the minimum of independent variables with the laws $\operatorname{Exp}(\lambda)$ and $\operatorname{Exp}(\mu_k)$. It exceeds $s$, and then ends with a birth, with the probability $\int_s^\infty \lambda e^{-(\lambda + \mu_k) u} \, du = e^{-(\lambda + \mu_k) s} \frac{\lambda}{\lambda + \mu_k}$. So the holding time has the law $\operatorname{Exp}(\lambda + \mu_k)$, and it is independent of the direction of the jump. These are the rules of the minimal chain. The births come from the birth clock, which is a Poisson process (@thm:mkv-poisson-increments).
 :::
 
-::: theorem thm:ctq-burke (Burke's theorem)
+::: theorem thm:ctq-burke (Burke's theorem) {lean="none: the proof needs the Markov property of the minimal chain, which is not in Lean yet"}
 Let $X$ be a stationary M/M/c queue with the arrival rate $\lambda$, where $\rho < 1$ or $c = \infty$. Let $D_t$ be the number of departures in $(0, t]$. Then $(D_t)$ is a Poisson process of rate $\lambda$, and for each $t$ the departures $(D_s)_{s \le t}$ up to $t$ are independent of $X_t$.
 :::
 
@@ -72,7 +72,7 @@ If the network is in balance, customers pass through station $i$ at a rate $\lam
 $$ \lambda_j = \alpha_j + \sum_{i=1}^{N} \lambda_i r_{ij} \quad (j = 1, \ldots, N) . $$ {#eq:ctq-traffic}
 These are the traffic equations. In an open network they have exactly one solution. Indeed, let $R = (r_{ij})$. From each station a customer has left after $N$ moves with a positive probability. So the row sums of $R^N$ are below $1$, and $R^n \to 0$ at a geometric rate. Then $I - R$ is invertible, and $\lambda = \alpha (I - R)^{-1} = \alpha \sum_n R^n \ge 0$.
 
-::: proposition prop:ctq-jackson (Product form)
+::: proposition prop:ctq-jackson (Product form) {lean="none: the product form needs the traffic equations and a long check of the balance equations, which are not in Lean yet"}
 Let a Jackson network be open, and let the solution of @eq:ctq-traffic satisfy $0 < \lambda_i < c_i \mu_i$ for each $i$. Then the chain with the rates @eq:ctq-jackson-rates is irreducible, non-explosive and positive recurrent. Its stationary law is
 $$ \pi(x) = \prod_{i=1}^{N} \pi_i(x_i) , $$
 where $\pi_i$ is the stationary law of the M/M/$c_i$ queue with the arrival rate $\lambda_i$ and the service rate $\mu_i$.
@@ -92,7 +92,7 @@ By @eq:ctq-mmc-law, $\pi_i(k) \mu_i(k) = \lambda_i \pi_i(k - 1)$ for $k \ge 1$. 
 The total rates out of $x$ also agree. They are $\sum_i \alpha_i + \sum_i \mu_i(x_i)$ for $q$ and $\sum_i \lambda_i r_{i0} + \sum_i \mu_i(x_i)$ for $\hat q$, and the sum of @eq:ctq-traffic over $j$ gives $\sum_i \lambda_i r_{i0} = \sum_i \alpha_i$. The sum of @eq:ctq-kelly over $x \ne y$ gives $\sum_{x \ne y} \pi(x) q(x, y) = \pi(y) \hat q(y) = \pi(y) q(y)$, which is $\pi Q = 0$.
 :::
 
-::: algorithm alg:ctq-jackson (Traffic equations and product form)
+::: algorithm alg:ctq-jackson (Traffic equations and product form) {lean="none: the proof that the solver is correct needs the traffic equations and matrix inverses, which are not in Lean yet"}
 ```go file=examples/P4/queues/queues.go region=jackson
 // Traffic solves the traffic equations l[j] = alpha[j] + sum over i of l[i] r[i][j] of an open network by iteration.
 func Traffic(alpha []float64, r [][]float64) []float64 {

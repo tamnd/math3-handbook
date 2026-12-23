@@ -1,7 +1,7 @@
 ---
 title: "Định lý bất toàn của Chaitin"
 source: content/F5-computability/12-kolmogorov-complexity/04-kolm-chaitin.md
-source_hash: "3b4f506a"
+source_hash: "c710ccc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Phép tìm kiếm của @thm:kolm-uncomputable có thể duyệt qua các chứn
 
 Tập $\{ (n, L) : C(\mathrm{str}(n)) \le L \}$ là c.e. theo @prop:kolm-from-above. Theo @thm:ginc-ce-sigma-one, một công thức $\Sigma_1$ $\eta(u, v)$ của $\mathcal{L}_A$ định nghĩa nó trong $\mathfrak{N}$. Ta cố định $\eta$, và đọc câu $\neg \eta(\bar{n}, \bar{L})$ là “$C(x) > L$” với $x = \mathrm{str}(n)$. Câu này đúng khi và chỉ khi $C(x) > L$.
 
-::: theorem thm:kolm-chaitin (Định lý bất toàn của Chaitin)
+::: theorem thm:kolm-chaitin (Định lý bất toàn của Chaitin) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Cho $T \supseteq \mathsf{Q}$ là một lý thuyết nhất quán trong $\mathcal{L}_A$ có tập tiên đề c.e. Tồn tại một số $L_T$ sao cho $T$ không chứng minh câu $\neg \eta(\bar{n}, \bar{L})$ nào với $L \ge L_T$. Thế nhưng $C(x) > L_T$ với mọi xâu $x$ trừ hữu hạn xâu.
 :::
 

@@ -22,7 +22,7 @@ Number the cells by the integers, with the input in the cells $0, \dots, m - 1$.
 
 Suppose that two runs have the same crossing sequence at $b$. On the left part of the first input followed by the right part of the second, the machine runs like the first run left of $b$ and like the second right of $b$. This is the *cut-and-paste* step.
 
-::: theorem thm:kolm-palindromes (Palindromes need quadratic time on one tape)
+::: theorem thm:kolm-palindromes (Palindromes need quadratic time on one tape) {lean="none: the proof uses crossing sequences of one tape machines, and it is long"}
 Let $M$ be a one-tape Turing machine (@def:turm-machine) with the state set $Q$ that, like Pal, halts on every word over $\{ 0, 1 \}$ with $1$ under the head on a palindrome and $0$ otherwise. Let $k \ge 1$ with $2^k \ge |Q|$. There is a constant $c$ such that for every $n \ge 1$, some palindrome of length $4n$ takes $M$ at least
 $$ \frac{(2n + 1) \bigl( n - 2 \log_2(n + 1) - 2 \log_2(3n + 1) - c \bigr)}{k} $$
 steps.

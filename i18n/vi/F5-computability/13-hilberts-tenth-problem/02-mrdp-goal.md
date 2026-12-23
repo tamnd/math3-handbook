@@ -1,7 +1,7 @@
 ---
 title: "Mục tiêu của chứng minh"
 source: content/F5-computability/13-hilberts-tenth-problem/02-mrdp-goal.md
-source_hash: "f326d6f6"
+source_hash: "863d8b17"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một chiều của định lý chính là dễ: ta có thể tìm kiếm nghi�
 
 ## Các tập Diophantus là c.e.
 
-::: theorem thm:mrdp-ce (Các tập Diophantus là c.e.)
+::: theorem thm:mrdp-ce (Các tập Diophantus là c.e.) {lean="none: Mathlib không có chứng minh rằng các tập Diophantus là c.e."}
 Mọi tập Diophantus $S \subseteq \mathbb{N}^n$ đều là c.e.
 :::
 
@@ -41,13 +41,13 @@ Mỗi $a \in S$ được liệt kê ngay khi $H$ đạt tới $\max(a, x_1, \dot
 
 ## Định lý MRDP
 
-::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam)
+::: theorem thm:mrdp-mrdp (Matiyasevich, Robinson, Davis, Putnam) {lean="none: chứng minh cần phép số học hóa các lần chạy và định lý lượng từ bị chặn, mà thư viện này chưa phát biểu"}
 Một tập $S \subseteq \mathbb{N}^n$ là Diophantus khi và chỉ khi nó là c.e.
 :::
 
 Đây là **định lý MRDP**. Một chiều là @thm:mrdp-ce, và @sec:mrdp-theorem chứng minh chiều kia. Nó làm mạnh @thm:ginc-ce-sigma-one: một tập c.e. được định nghĩa bởi một phương trình đa thức, hoàn toàn không cần lượng từ bị chặn. Bây giờ ta rút ra bốn hệ quả.
 
-::: theorem thm:mrdp-tenth (Bài toán thứ mười của Hilbert không giải được)
+::: theorem thm:mrdp-tenth (Bài toán thứ mười của Hilbert không giải được) {lean="none: chứng minh cần định lý Matiyasevich, Robinson, Davis và Putnam, mà thư viện này chưa phát biểu"}
 Không có thuật toán nào quyết định, với một đa thức $p(x_1, \dots, x_k)$ có hệ số nguyên, xem $p = 0$ có nghiệm trong $\mathbb{N}^k$ hay không. Không có thuật toán nào quyết định xem nó có nghiệm trong $\mathbb{Z}^k$ hay không.
 :::
 
@@ -59,7 +59,7 @@ Chứng minh cho ta nhiều hơn thế: một đa thức duy nhất $p(e, x)$ m�
 
 Một đa thức $U(e, a, x_1, \dots, x_\nu)$ là một **phương trình Diophantus phổ dụng** nếu các tập $\{ a : U(e, a, x) = 0 \text{ for some } x \}$, với $e = 0, 1, 2, \dots$, chính là các tập con Diophantus của $\mathbb{N}$. Một đa thức như vậy tồn tại. Quan hệ $\{ (e, a) : P_e \text{ halts on } a \}$ là c.e. theo @thm:halt-universal, nên theo @thm:mrdp-mrdp nó được định nghĩa bởi một $U(e, a, x) = 0$ nào đó, và lát cắt của nó tại $e$ là $W_e$. Vậy mỗi $W_e$ là Diophantus. Mỗi tập Diophantus là c.e. theo @thm:mrdp-ce, nên nó là $W_e$ với một $e$ nào đó. Năm 1975 Matiyasevich chỉ ra rằng $\nu = 9$ ẩn là đủ, với cái giá là một bậc khổng lồ [@matiyasevich1993]. Jones đã viết ra tường minh những phương trình như vậy, trong đó có một phương trình với $9$ ẩn và một phương trình bậc $4$ với $58$ ẩn [@jones1982].
 
-::: proposition prop:mrdp-primes (Một đa thức cho các số nguyên tố)
+::: proposition prop:mrdp-primes (Một đa thức cho các số nguyên tố) {lean="none: chứng minh cần dạng Diophantus của giai thừa, mà thư viện này chưa phát biểu"}
 Có một đa thức $q(x_1, \dots, x_k)$ với hệ số nguyên mà các giá trị dương của nó trên $\mathbb{N}^k$ chính là các số nguyên tố.
 :::
 

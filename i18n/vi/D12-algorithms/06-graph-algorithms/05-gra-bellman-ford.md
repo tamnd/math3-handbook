@@ -1,7 +1,7 @@
 ---
 title: "Đường đi ngắn nhất và cung âm"
 source: content/D12-algorithms/06-graph-algorithms/05-gra-bellman-ford.md
-source_hash: "c65332d7"
+source_hash: "ba55f81a"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,7 +98,7 @@ func (g *Digraph) BellmanFord(s int) (dist, parent []int, ok bool) {
 }
 ```
 
-::: theorem thm:gra-bellman-ford (Thuật toán Bellman-Ford là đúng)
+::: theorem thm:gra-bellman-ford (Thuật toán Bellman-Ford là đúng) {lean="none: thư viện này có phép nới lỏng, nhưng không có các lượt của thuật toán Bellman-Ford"}
 Cho $G$ có $n$ đỉnh, $m$ cung và các trọng số, và cho $s$ là một đỉnh. Nếu không có chu trình âm nào tới được từ $s$, thì @alg:gra-bellman-ford trả về $D(v) = \delta(s, v)$ với mọi đỉnh $v$, và các cha cho các đường đi ngắn nhất. Nếu có một chu trình âm tới được từ $s$, thuật toán báo nó. Thuật toán mất $O(n(n + m))$ bước.
 :::
 

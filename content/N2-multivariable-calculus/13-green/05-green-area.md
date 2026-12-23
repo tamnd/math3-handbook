@@ -26,7 +26,7 @@ For $a = b = r$ this is the area $\pi r^2$ of a disc.
 
 For a polygon the line integral becomes a finite sum. Let the corners of a polygon be $\mathbf{p}_1 = (x_1, y_1), \dots, \mathbf{p}_n = (x_n, y_n)$, in counterclockwise order, and put $\mathbf{p}_{n+1} = \mathbf{p}_1$.
 
-::: proposition prop:shoelace (Shoelace formula)
+::: proposition prop:shoelace (Shoelace formula) {lean="none: the proof needs Green's theorem in general for a polygon, which this library has not stated yet"}
 If the boundary of the polygon is a simple closed curve, then
 $$ \operatorname{area} = \frac{1}{2} \sum_{i=1}^{n} \big( x_i \, y_{i+1} - x_{i+1} \, y_i \big) . $$ {#eq:green-shoelace}
 :::

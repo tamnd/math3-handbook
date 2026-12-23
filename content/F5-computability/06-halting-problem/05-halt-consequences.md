@@ -22,7 +22,7 @@ The running time of $P_e$ on $e$ is itself partial computable, with domain $K$; 
 
 Chapter 2 defined Radó's function $\Sigma(n)$, the largest number of $1$s that a machine with $n$ states leaves on the blank tape when it halts (@def:turm-busy-beaver). The search of Chapter 2 gives only lower bounds, and Lin proved them exact for $n = 3$. A search cannot do more, because it cannot tell a machine that halts late from one that never halts. The next theorem says that no method can.
 
-::: theorem thm:halt-busy-beaver (Radó)
+::: theorem thm:halt-busy-beaver (Radó) {lean="none: this library has no busy beaver function yet"}
 For every total computable function $f \colon \mathbb{N} \to \mathbb{N}$ there is an $n_0$ with $\Sigma(n) > f(n)$ for all $n \ge n_0$. In particular $\Sigma$ is not computable, and neither is $S$.
 :::
 
