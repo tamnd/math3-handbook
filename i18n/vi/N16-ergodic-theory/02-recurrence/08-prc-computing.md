@@ -1,7 +1,7 @@
 ---
 title: "Tính thời gian quay lại và cấp số cộng"
 source: content/N16-ergodic-theory/02-recurrence/08-prc-computing.md
-source_hash: "2faa19b0"
+source_hash: "d12a8eca"
 translator: agent
 reviewed_by: ""
 ---
