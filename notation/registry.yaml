@@ -8203,6 +8203,9 @@ symbols:
     meaning: the coend of a functor H on the product of the opposite of C and C
     concept: coend
     volume: F6
+    local:
+      - scope: N20/03-area-coarea
+        meaning: 'the upper integral of a function that may not be measurable, as \int^* g'
   # F6 Category Theory, Chapter 12
   - latex: '\mathsf{Open}(X)'
     meaning: the category of the open sets of a space X, with one morphism from U to V when U is contained in V
@@ -11048,6 +11051,8 @@ symbols:
         meaning: the prior probability of class k
       - scope: G13/12-functor-of-points
         meaning: the projection to the coordinates in the index set
+      - scope: N20/03-area-coarea
+        meaning: 'the orthogonal projection onto the space orthogonal to the unit vector e, as \pi_e'
   - latex: '\ell_c(.)'
     meaning: the complete-data log-likelihood of the data and the latent variables
     concept: complete-data-likelihood
@@ -14904,6 +14909,15 @@ symbols:
   - latex: '\hom(., .)'
     meaning: 'the number of maps from the vertices of a graph H to the vertices of a graph G that send edges to edges, as \hom(H, G)'
     volume: D7
+  # N20 Geometric Measure Theory, Chapter 3
+  - latex: 'J_L'
+    meaning: 'the Jacobian of a linear map L, the root of the determinant of L^{\mathsf T} L or of L L^{\mathsf T}'
+    concept: lipschitz-jacobian
+    volume: N20
+  - latex: 'Jf'
+    meaning: 'the Jacobian of a Lipschitz map f, a function on its domain'
+    concept: lipschitz-jacobian
+    volume: N20
   # N20 Geometric Measure Theory, Chapter 4
   - latex: 'T_xE'
     meaning: 'the approximate tangent plane of a set E at x'
