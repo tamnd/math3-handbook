@@ -8264,6 +8264,15 @@ symbols:
     meaning: the smooth map f is transverse to the submanifold Z
     concept: transverse-maps
     volume: G4
+  # G9 Differential Topology, Chapter 3
+  - latex: 'I_2(., .)'
+    meaning: the intersection number modulo 2 of a map f with a submanifold Z, as I_2(f, Z), or of two maps
+    concept: mod-2-intersection-number
+    volume: G9
+  - latex: 'W_2(., .)'
+    meaning: the winding number modulo 2 of a map f around a point y, as W_2(f, y)
+    concept: mod-2-winding-number
+    volume: G9
   # N6 Measure, Chapter 5
   - latex: '\int . \, d\mu'
     meaning: the integral of a function with respect to a measure mu
@@ -9732,6 +9741,9 @@ symbols:
     meaning: the product f . g of two paths, f followed by g
     concept: path-homotopy
     volume: G5
+    local:
+      - scope: G9/03-intersection-mod-2
+        meaning: the intersection number modulo 2 of two submanifolds, as S . Z
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
