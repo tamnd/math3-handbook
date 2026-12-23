@@ -67,7 +67,7 @@ là một cơ sở của $\Omega_{X/k}$ trên cả hai tập, nên $\Omega_{X/k}
 :::
 
 ::: check chk:smo-etale
-1. Phép $x \mapsto x^3 - 3x$, xem như một cấu xạ $\mathbb{A}^1_{\mathbb{C}} \to \mathbb{A}^1_{\mathbb{C}}$ là étale ở đâu? Tìm ảnh của các điểm còn lại.
+1. Phép $x \mapsto x^3 - 3x$, xem như một cấu xạ $\mathbb{A}^1_{\mathbb{C}} \to \mathbb{A}^1_{\mathbb{C}}$, là étale ở đâu? Tìm ảnh của các điểm còn lại.
 2. Cấu xạ $\operatorname{Spec}\mathbb{F}_p[x]/(x^p - x) \to \operatorname{Spec}\mathbb{F}_p$ có étale không? Còn $\mathbb{F}_p[x]/(x^p - 1)$ thì sao?
 3. Tìm tất cả các số nguyên tố $p$ mà $x^2 - x + 5$ cho một cấu xạ étale trên $\mathbb{F}_p$.
 4. Hãy cho các tọa độ étale trên $xy = 1$ và trên mặt phẳng bỏ đi gốc tọa độ, trên $k$.
