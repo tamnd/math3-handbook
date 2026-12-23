@@ -29,7 +29,7 @@ ALT = ("Three curves over the angles from 0 to 180 degrees, all with the maximum
 
 @figure("p8-rvd-angles", size=(FULL, 2.0), aspect="auto", alt=ALT)
 def angles(c):
-    c.axes(0, 180, 0, 0.13, xlabel=r"\alpha", ylabel="", xticks=[30, 60, 80, 100, 120, 150, 180], yticks=[0.05, 0.1],
+    c.axes(0, 190, 0, 0.13, xlabel=r"\alpha", ylabel="", xticks=[30, 60, 80, 100, 120, 150, 180], yticks=[0.05, 0.1],
            over=0.03)
     for x in (80, 100):
         c.helper((x, 0), (x, 0.125))
@@ -39,4 +39,4 @@ def angles(c):
         c.curve([(float(x), float(y)) for x, y in zip(xs, ys)], color=col, width=1.0)
     c.label((45, 0.0062), "n = 3", pos="above left", color="series1", size="footnotesize")
     c.label((75, 0.0155), "n = 30", pos="above left", color="series2", size="footnotesize")
-    c.label((93, 0.105), "n = 300", pos="right", color="series3", size="footnotesize")
+    c.label((101, 0.105), "n = 300", pos="right", color="series3", size="footnotesize")

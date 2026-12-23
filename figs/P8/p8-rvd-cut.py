@@ -31,7 +31,7 @@ ALT = ("One curve over the angles from 40 to 180 degrees. It falls from 1.9 at 4
 
 @figure("p8-rvd-cut", size=(FULL, 1.9), aspect="auto", alt=ALT)
 def cut(c):
-    c.axes(40, 180, 0.6, 2.0, xlabel=r"\alpha", ylabel="", xticks=[60, 90, 120, 150, 180], yticks=[1, 1.5],
+    c.axes(40, 187, 0.6, 2.0, xlabel=r"\alpha", ylabel="", xticks=[60, 90, 120, 150, 180], yticks=[1, 1.5],
            origin=(40, 0.6), over=0.03)
     c.helper((40, 1), (180, 1))
     c.helper((BEST, 0.6), (BEST, LOW))

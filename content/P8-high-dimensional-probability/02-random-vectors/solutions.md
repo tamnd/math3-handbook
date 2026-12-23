@@ -199,5 +199,5 @@ example {Ω : Type*} {mΩ : MeasurableSpace Ω} {P : Measure Ω} {n : ℕ}
   rw [h, hiso, Matrix.trace_one, Fintype.card_fin]
 ```
 
-Without `hint` the statement could fail in Lean, because the integral of a function that is not integrable has the value $0$ there.
+The hypothesis `hint` makes the proof shorter, but it follows from `hiso`. In Lean the integral of a function that is not integrable has the value $0$, and the entries on the diagonal are $1$.
 :::
