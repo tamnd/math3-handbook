@@ -61,8 +61,8 @@ assert len(crossed(DASHED)) == 9 and sorted(crossed(DASHED).count(k) for k in se
 assert len(set(WALL.values())) == 8
 ALT = ("Nine quadrilaterals in the plane. Five of them meet in the middle, and two more lie at the right and two at the "
        "left end. One more edge ends in y at the left. Coloured lines run through the squares from side to side. A "
-       "thick path from x at the right to y runs below, and a dashed path runs above. The dashed path crosses the upright "
-       "line in the middle twice.")
+       "thick path from x at the right to y runs below, and a dashed path runs above. The dashed path crosses the line "
+       "through the four upper squares twice.")
 
 
 def mid(e):
@@ -72,7 +72,7 @@ def mid(e):
 
 @figure("g17-spcc-hyperplanes", size=(WIDE, 2.55), alt=ALT)
 def hyperplanes(c):
-    c.view(-3.35, 2.35, -1.75, 1.75)
+    c.view(-3.65, 2.75, -1.75, 1.75)
     for s in SQUARES:
         c.path(list(s), color="muted", width=0.7, closed=True, fill=tint("muted", 0.9))
     colors = ["series1", "series2", "series3", "series4", "series5", "series3", "series2", "series1"]

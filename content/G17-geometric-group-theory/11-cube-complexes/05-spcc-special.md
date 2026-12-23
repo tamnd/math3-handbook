@@ -5,7 +5,7 @@ title: Special cube complexes
 In $S_\Gamma$ the hyperplanes and the letters are the same thing. For which other cube complexes can we use the hyperplanes as letters? Haglund and Wise found that four pictures must not occur (@fig:spcc-pathologies).
 
 ::: figure fig:spcc-pathologies {fig=g17-spcc-pathologies width=1.0}
-The four forbidden pictures. Edges with the same arrow are glued. (a) A hyperplane crosses itself. (b) A hyperplane has only one side. (c) A hyperplane osculates itself directly: two parallel edges start in the same vertex, the black point. (d) Two hyperplanes cross in one square, and at the black point they osculate: they have edges there that bound no common square. The strip in (c) has the fault (d) too.
+The four forbidden pictures. In (a) and (b) edges with the same arrow are glued. (a) A hyperplane crosses itself. (b) A hyperplane has only one side. (c) A hyperplane osculates itself directly: two parallel edges start in the same vertex, the black point. The arrows are the parallel edges. (d) Two hyperplanes cross in one square, and at the black point they osculate: they have edges there that bound no common square. The strip in (c) has the fault (d) too.
 :::
 
 ::: definition def:spcc-special (Special cube complex)
