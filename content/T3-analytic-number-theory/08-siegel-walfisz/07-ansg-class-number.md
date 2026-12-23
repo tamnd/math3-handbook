@@ -40,8 +40,7 @@ The class number $h(D)$ for the fundamental discriminants $-2000 \le D < 0$ (poi
 
 ## A finite list that one cannot close
 
-Up to $|D| = 10^6$ the class number is $1$ exactly for the nine numbers $D = -3, -4, -7, -8, -11, -19, -43, -67, -163$.
-By @cor:ansg-class-number the full list is finite. But the corollary does not say where to stop. After a search up to any bound there could be one more $D$ beyond it.
+Up to $|D| = 10^6$ the class number is $1$ exactly for the nine numbers $D = -3, -4, -7, -8, -11, -19, -43, -67, -163$. By @cor:ansg-class-number the full list is finite. But the corollary does not say where to stop. After a search up to any bound there could be one more $D$ beyond it.
 
 Tatuzawa's theorem comes near. If $h(D) = 1$ and $D < -4$, then $L(1, \chi_D) = \frac{\pi}{\sqrt{|D|}}$. By @thm:ansg-tatuzawa with $\varepsilon = \frac14$ this is at least $\frac{1}{64 \cdot 7776} |D|^{-1/4}$, with at most one exception. So $|D| \le (64 \cdot 7776 \, \pi)^4 < 6 \cdot 10^{24}$, and beyond this bound there is at most one $D$ with class number $1$. K. Heegner, A. Baker and H. Stark showed with other methods that it does not exist [@heegner1952; @baker1966; @stark1967].
 

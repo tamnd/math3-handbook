@@ -67,7 +67,7 @@ D. Goldfeld proved Siegel's theorem on one page. Let $\chi_1$ have the real zero
 :::
 
 ::: exercise exr:ansg-compute {level=2 compute=true}
-Find the ten smallest values of $L(1, \chi_D) \log \log |D|$ for $-10^6 \le D < -4$. Under the generalized Riemann hypothesis these numbers stay above a positive constant. What do you see?
+Find the ten smallest values of $L(1, \chi_D) \log \log |D|$ for $-10^6 \le D < -4$. What do you see?
 :::
 
 ::: exercise exr:ansg-lean {level=2 lean=true}

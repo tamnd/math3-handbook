@@ -34,6 +34,7 @@ Siegel's proof has this form, and @exr:ansg-lean writes its logical part in Lean
 
 - *A proof that there are no zeros.* If one could show that no L-function has a zero in $[1 - \delta, 1)$, then we would be in case 1. Under the generalized Riemann hypothesis even $L(1, \chi) \ge \frac{c}{\log q}$ holds with a known $c$ (@exr:ansg-grh-class-number).
 - *A zero that is there.* If one could find one character $\chi_1$ with a zero $\beta_1$ in $[1 - \delta, 1)$, then case 2 would give explicit bounds for all other characters.
+
 The bad case is a zero that may exist and that nobody can see.
 
 ## One exception at most

@@ -38,13 +38,11 @@ where $\chi$ runs over the $\varphi(q)$ characters modulo $q$. This is an averag
 
 *The principal character.* By part 3 of @thm:anxf-explicit-l and by @thm:anxf-prime-number-error we have $\psi(x, \chi_0) = \psi(x) + O(\log q \log x) = x + O\big( x e^{-\kappa_0 \sqrt L} + L^{3/2} \big)$.
 
-*The other characters.* Let $\chi \neq \chi_0$. We use @eq:anxf-explicit-l-short. Since $\log(qx) \le 2L$, its error is
-$O\big( L^2 \, x e^{-\sqrt L} + \sqrt{x L} \big) = O\big( x e^{-\kappa \sqrt L} \big)$. This also holds if $\chi$ is not primitive: the extra term $O(\log q \log x)$ of @eq:anxf-imprimitive is a part of the error.
+*The other characters.* Let $\chi \neq \chi_0$. We use @eq:anxf-explicit-l-short. Since $\log(qx) \le 2L$, its error is $O\big( L^2 \, x e^{-\sqrt L} + \sqrt{x L} \big) = O\big( x e^{-\kappa \sqrt L} \big)$. This also holds if $\chi$ is not primitive: the extra term $O(\log q \log x)$ of @eq:anxf-imprimitive is a part of the error.
 
 Its sum runs over the zeros with $|\gamma_\rho| \le T$, but without those that have $|\gamma_\rho| \le 1$ and $\beta_\rho < \frac12$. The mirror image $1 - \beta_1$ of an exceptional zero is one of the omitted zeros. The proof of @thm:anxf-explicit-l has already paid for it with $2 \sqrt x$.
 
-*The zeros that are not exceptional.* The nontrivial zeros of $L(s, \chi)$ are zeros of $L(s, \chi)$ itself, whether $\chi$ is primitive or not. So @thm:anzr-characters for the modulus $q$ applies to them. Since $q (T + 2) \le 2q T \le 2 e^{2 \sqrt L}$, we have $\log(q (|\gamma_\rho| + 2)) \le 3 \sqrt L$. Hence $\beta_\rho \le 1 - \frac{c}{3 \sqrt L}$ and $|x^\rho| \le x e^{-\frac c3 \sqrt L}$.
-By @eq:anxf-unit-interval-l there are $O(\log q (n + 2))$ zeros with $n \le |\gamma_\rho| < n + 1$. Those of the sum with $|\gamma_\rho| \le 1$ have $\frac{1}{|\rho|} \le 2$. So over the zeros of the sum
+*The zeros that are not exceptional.* The nontrivial zeros of $L(s, \chi)$ are zeros of $L(s, \chi)$ itself, whether $\chi$ is primitive or not. So @thm:anzr-characters for the modulus $q$ applies to them. Since $q (T + 2) \le 2q T \le 2 e^{2 \sqrt L}$, we have $\log(q (|\gamma_\rho| + 2)) \le 3 \sqrt L$. Hence $\beta_\rho \le 1 - \frac{c}{3 \sqrt L}$ and $|x^\rho| \le x e^{-\frac c3 \sqrt L}$. By @eq:anxf-unit-interval-l there are $O(\log q (n + 2))$ zeros with $n \le |\gamma_\rho| < n + 1$. Those of the sum with $|\gamma_\rho| \le 1$ have $\frac{1}{|\rho|} \le 2$. So over the zeros of the sum
 $$ \sum \frac{1}{|\rho|} = O\Big( \log 2q + \sum_{1 \le n \le T} \frac{\log q (n + 2)}{n} \Big) = O(L) . $$
 Together these zeros add $O\big( L x e^{-\frac c3 \sqrt L} \big) = O\big( x e^{-\kappa \sqrt L} \big)$, since $\kappa < \frac c3$.
 

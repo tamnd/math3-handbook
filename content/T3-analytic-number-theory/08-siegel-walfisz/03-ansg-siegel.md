@@ -30,9 +30,9 @@ Each factor $1 + \chi_i(p^k)$ is $0$, $1$ or $2$. So this is a Dirichlet series 
 *Part 2.* By @lem:anzr-two-characters the character $\chi_1 \chi_2$ is not principal. So the last three factors are holomorphic in $\sigma > 0$, and $\zeta(s)$ has its simple pole with the residue $1$. The three values at $1$ are positive by @thm:anpr-lower-bound.
 :::
 
-Nothing here needs that $\chi_1 \chi_2$ is primitive. For example $\chi_{-3} \chi_{-15}$ is a character modulo $45$. It is $0$ at the multiples of $3$, and elsewhere it is $\chi_5$. The exercise @exr:ansg-local-factors finds the numbers $b(p^k)$ from the Euler product.
+Nothing here needs that $\chi_1 \chi_2$ is primitive. For example $\chi_{-3} \chi_{-15}$ is a character modulo $45$. It is $0$ at the multiples of $3$, and elsewhere it is $\chi_5$. @exr:ansg-local-factors finds the numbers $b(p^k)$ from the Euler product.
 
-## Values just below 1
+## Values to the left of 1
 
 The next lemma bounds such a product from below. We expand around the point $2$, where the coefficients show their sign.
 
@@ -46,8 +46,7 @@ For $|s - 2| < 1$ we write $f(s) = \sum_{m \ge 0} a_m (2 - s)^m$. The $m$-th der
 $$ a_m = \frac{(-1)^m}{m!} f^{(m)}(2) = \frac{1}{m!} \sum_{n = 1}^\infty \frac{b_n \log^m n}{n^2} \ge 0 , \qquad a_0 = f(2) \ge 1 . $$
 Moreover $\frac{\lambda}{s - 1} = \frac{\lambda}{1 - (2 - s)} = \sum_m \lambda (2 - s)^m$. So the function $f(s) - \frac{\lambda}{s - 1}$ has the coefficients $a_m - \lambda$. Its series converges in the disc of radius $\frac43$, and by Cauchy's bound $|a_m - \lambda| \le B \big( \frac34 \big)^m$.
 
-Let $\frac78 \le s < 1$, so $1 < 2 - s \le \frac98$. Since $\frac34 \cdot \frac98 = \frac{27}{32}$, the terms with $m \ge M$ add at most $\frac{32}{5} B \big( \frac{27}{32} \big)^M$.
-In the terms with $m < M$ we drop all $a_m$ except $a_0 \ge 1$:
+Let $\frac78 \le s < 1$, so $1 < 2 - s \le \frac98$. Since $\frac34 \cdot \frac98 = \frac{27}{32}$, the terms with $m \ge M$ add at most $\frac{32}{5} B \big( \frac{27}{32} \big)^M$. In the terms with $m < M$ we drop all $a_m$ except $a_0 \ge 1$:
 $$ \sum_{m < M} (a_m - \lambda)(2 - s)^m \ge 1 - \lambda \sum_{m < M} (2 - s)^m = 1 - \lambda \, \frac{(2 - s)^M - 1}{1 - s} . $$
 Now we add $\frac{\lambda}{s - 1} = -\frac{\lambda}{1 - s}$. The $-1$ in the numerator cancels, and
 $$ f(s) \ge 1 - \frac{\lambda (2 - s)^M}{1 - s} - \frac{32}{5} B \Big( \frac{27}{32} \Big)^M . $$

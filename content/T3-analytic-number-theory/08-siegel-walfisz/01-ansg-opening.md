@@ -21,6 +21,8 @@ At $x = 1000$ there are $28$ classes without any prime power. At $x = 10^6$ all 
 
 There are $\varphi(q)$ classes. If $\varphi(q) > \pi(x) + \sqrt x$, some of them have no prime power up to $x$. So the equal share needs at least $q < x$, and the theorems stop much earlier.
 
+@fig:ansg-ranges compares four limits.
+
 - *A fixed modulus.* This is Chapter 5.
 - *A power of the logarithm.* For $q \le (\log x)^A$ with a fixed $A$ the theorem of Siegel and Walfisz gives the equal share for every class and every modulus.
 - *Up to $e^{c \sqrt{\log x}}$.* Here the proof works for all moduli, except perhaps for the multiples of one number.

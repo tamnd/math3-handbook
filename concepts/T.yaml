@@ -2733,3 +2733,31 @@
     vi: [công thức tường minh của Riemann]
   home: T3/07-explicit-formula/05-anxf-explicit
   prerequisites: [perron-formula, chebyshev-function, riemann-zeta-function]
+# T3 Chapter 8 Siegel's theorem and the Siegel-Walfisz theorem
+- id: siegel-theorem-l-functions
+  term:
+    en: Siegel's theorem on L-functions
+    vi: định lý Siegel về hàm L
+  forms:
+    en: [Siegel's theorem on L(1, χ), Siegel's lower bound for L(1, χ)]
+    vi: [định lý Siegel về L(1, χ), chặn dưới của Siegel cho L(1, χ)]
+  home: T3/08-siegel-walfisz/03-ansg-siegel
+  prerequisites: [exceptional-zero, dirichlet-l-function]
+- id: ineffective-constant
+  term:
+    en: ineffective constant
+    vi: hằng số không hữu hiệu
+  forms:
+    en: [ineffective constants]
+    vi: [các hằng số không hữu hiệu]
+  home: T3/08-siegel-walfisz/04-ansg-ineffective
+  prerequisites: [siegel-theorem-l-functions]
+- id: siegel-walfisz-theorem
+  term:
+    en: Siegel-Walfisz theorem
+    vi: định lý Siegel-Walfisz
+  forms:
+    en: [theorem of Siegel and Walfisz]
+    vi: [định lý Siegel và Walfisz]
+  home: T3/08-siegel-walfisz/06-ansg-siegel-walfisz
+  prerequisites: [siegel-theorem-l-functions, exceptional-zero, riemann-explicit-formula]

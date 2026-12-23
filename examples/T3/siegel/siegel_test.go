@@ -53,6 +53,19 @@ func TestClassNumber(t *testing.T) {
 	}
 }
 
+func TestPositiveDiscriminants(t *testing.T) {
+	least, at := math.Inf(1), 0
+	for D := 2; D <= 1000; D++ {
+		if characters.Fundamental(D) {
+			if L := real(characters.L(1, characters.Quadratic(D))); L < least {
+				least, at = L, D
+			}
+		}
+	}
+	same(t, "D with the least value", at, 437)
+	near(t, "least value", least, 0.291061, 5e-7)
+}
+
 func TestRows(t *testing.T) {
 	X := 100000
 	if *long {
