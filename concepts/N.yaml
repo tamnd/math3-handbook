@@ -12116,7 +12116,6 @@
   home: N13/09-weights/08-hwt-sharp
   prerequisites: [dyadic-cube]
   mathlib: none
-  mathlib: none
 - id: oscillatory-integral
   term:
     en: oscillatory integral
