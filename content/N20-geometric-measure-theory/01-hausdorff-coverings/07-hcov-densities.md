@@ -21,7 +21,7 @@ Now join a second segment at an end. The common point is a corner of the new cur
 :::
 
 ::: figure fig:hcov-density {fig=n20-hcov-density width=0.95}
-(a) The curve $E$ of a segment of length $2$ and a segment of length $1$, with three marked points: the end $a$, the interior point $b$ and the corner $c$. (b) The quotient $\mathcal{H}^1(E \cap \overline{B}(x, r)) / (2r)$ against $r$ for $x = a, b, c$. As $r$ goes to $0$ the values are $\frac12$, $1$ and $1$.
+(a) The curve $E$ of a segment of length $2$ and one of length $1$. The marked points are the end $a$, the interior point $b$ and the corner $c$. (b) The quotient $\mathcal{H}^1(E \cap \overline{B}(x, r)) / (2r)$ against $r$ for $x = a, b, c$. As $r$ goes to $0$ the values are $\frac12$, $1$ and $1$.
 :::
 
 ## Comparison with Hausdorff measure

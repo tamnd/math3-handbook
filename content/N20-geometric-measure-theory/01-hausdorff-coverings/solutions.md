@@ -160,7 +160,7 @@ On the other side, the gaps next to $I$ have at least the length $3^{-k}$. So fo
 
 For the other direction let sets $U_j$ cover $E$. Each $E \cap U_j$ lies in a closed segment of length at most $\operatorname{diam} U_j$. The lengths of segments that cover $E$ add up to at least $\ell$. Hence $\ell \le \mathcal{H}^1(E) \le \mathcal{S}^1(E) \le \ell$.
 
-2. Let $T \colon V \to \mathbb{R}^m$ be an isometry. A cover of $T(A)$ by balls of $\mathbb{R}^m$ with the centers $y_j$ and the radii $r_j$ gives a cover of $A$ by balls of $\mathbb{R}^n$ with the centers $T^{-1} y_j$ and the same radii. So $\mathcal{S}^m(A) \le \mathcal{S}^m(T(A))$. By @thm:hcov-lebesgue in $\mathbb{R}^m$ the right side is equal to $\mathcal{H}^m(T(A))$, and this is $\mathcal{H}^m(A)$, since $T$ is an isometry. With $\mathcal{H}^m(A) \le \mathcal{S}^m(A)$ from @prop:hcov-spherical we get equality.
+2. Let $T \colon V \to \mathbb{R}^m$ be an isometry. Let balls of $\mathbb{R}^m$ with the centers $y_j$ and the radii $r_j$ cover $T(A)$. Then the balls of $\mathbb{R}^n$ with the centers $T^{-1} y_j$ and the same radii cover $A$. So $\mathcal{S}^m(A) \le \mathcal{S}^m(T(A))$. By @thm:hcov-lebesgue in $\mathbb{R}^m$ the right side is equal to $\mathcal{H}^m(T(A))$, and this is $\mathcal{H}^m(A)$, since $T$ is an isometry. With $\mathcal{H}^m(A) \le \mathcal{S}^m(A)$ from @prop:hcov-spherical we get equality.
 :::
 
 ::: solution exr:hcov-lost-mass

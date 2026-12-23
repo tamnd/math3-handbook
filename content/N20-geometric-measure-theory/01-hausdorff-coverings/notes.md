@@ -18,6 +18,6 @@ N13 takes the covering theorem in another direction, to maximal functions for ge
 
 ## Other books
 
-[@evansgariepy2015, Chapter 1] has the covering theorems, the derivatives of Radon measures and weak convergence, and [@evansgariepy2015, Chapter 2] has Hausdorff measure and the isodiametric inequality. [@mattila1995, Chapter 2] treats covering and differentiation, and [@mattila1995, Chapter 6] density theorems for Hausdorff measures. [@federer1969, Chapter 2] is the most general treatment, for metric spaces of many kinds. The lectures [@simon1983a] prepare the theory of Chapters 8 to 11 in this book.
+[@evansgariepy2015, Chapter 1] has the covering theorems, the derivatives of Radon measures and weak convergence, and [@evansgariepy2015, Chapter 2] has Hausdorff measure and the isodiametric inequality. [@mattila1995, Chapter 2] treats covering and differentiation, and [@mattila1995, Chapter 6] density theorems for Hausdorff measures. The standard reference is the book of Federer, with general measure theory in [@federer1969, Chapter 2]. The lectures [@simon1983a] go on to currents, varifolds and their regularity.
 
 Mathlib contains Hausdorff measure, the covering theorem of Besicovitch and the derivative of measures that follows from it [@mathlib2026]. @exr:hcov-lean compares its Hausdorff measure with ours.

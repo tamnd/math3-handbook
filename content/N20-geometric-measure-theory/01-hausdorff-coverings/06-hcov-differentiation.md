@@ -14,7 +14,7 @@ $$ \overline{D}_\mu \nu(x) = \limsup_{r \to 0} \frac{\nu(\overline{B}(x, r))}{\m
 If both are equal, then their common value $D_\mu \nu(x) \in [0, \infty]$ is the **derivative of a measure** $\nu$ by the measure $\mu$ at $x$.
 :::
 
-Open balls give the same numbers. An open ball is the union of the closed balls with the same center and smaller radii, and a closed ball is the intersection of the open ones with larger radii.
+Open balls give the same numbers. An open ball is the union of the closed balls with the same center and smaller radii. A closed ball is the intersection of the open ones with larger radii.
 
 ::: lemma lem:hcov-derivative-bounds (Bounds from the quotient)
 Let $A \subset \operatorname{supp} \mu$ be any set and let $0 < \alpha < \infty$.

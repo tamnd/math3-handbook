@@ -90,7 +90,7 @@ because $\varphi$ is uniformly continuous. Hence $\nu_j \to 0$. But $|\nu_j| = |
 :::
 
 ::: figure fig:hcov-oscillation {fig=n20-hcov-oscillation width=0.95}
-(a) The densities $\sin(jx)$ of the measures $\nu_j$ for $j = 2$ and $j = 8$ on $[0, \pi]$. (b) The functions $\nu_j([0, x])$ tend to $0$, and the functions $|\nu_j|([0, x])$ tend to $\frac{2x}{\pi}$, the dashed line.
+(a) The densities $\sin(jx)$ of the measures $\nu_j$ for $j = 2$ and $j = 8$ on $[0, \pi]$. (b) The functions $\nu_j([0, x])$ tend to $0$. The functions $|\nu_j|([0, x])$ tend to $\frac{2x}{\pi}$, the dashed line.
 :::
 
 ::: check chk:hcov-vector-measures
