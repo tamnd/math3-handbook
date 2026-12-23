@@ -1,7 +1,7 @@
 ---
 title: "Định lý luân phiên Weyl"
 source: content/N12-spectral-theory/02-self-adjointness/08-sadj-weyl.md
-source_hash: "0d1d4b24"
+source_hash: "b09ed2f7"
 translator: agent
 reviewed_by: ""
 ---

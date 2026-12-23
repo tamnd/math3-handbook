@@ -174,7 +174,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 450 |
 | [G15](G-geometry.md#g15-complex-geometry) | Complex Geometry | G6, G11, N11 | 450 |
 | [G16](G-geometry.md#g16-symplectic-geometry) | Symplectic Geometry | G5, C8 | 450 |
-| [G17](G-geometry.md#g17-geometric-group-theory) | Geometric Group Theory | G5 | 400 |
+| [G17](G-geometry.md#g17-geometric-group-theory) | Geometric Group Theory | G3, G5, N7 | 400 |
 | [G18](G-geometry.md#g18-low-dimensional-topology) | Low-Dimensional Topology | G9, G17 | 450 |
 | [G19](G-geometry.md#g19-étale-cohomology) | Étale Cohomology | G14 | 450 |
 | [G25](G-geometry.md#g25-incidence-geometry-and-buildings) | Incidence Geometry and Buildings | G2, A7 | 400 |

@@ -56,7 +56,7 @@ Let $n \geq 1$, $d \in \mathbb{Q}^\times$, $r, s \geq 0$ with $r + s = n$, and l
 :::
 
 ::: proof
-*The conditions are necessary.* Condition 1 is the product formula. Condition 2 is @prop:lqfm-existence for primes. For $v = \infty$ and $n = 2$, a form with $d < 0$ is indefinite and has $\varepsilon_\infty = 1$. For condition 3 write the form over $\mathbb{R}$ as $\langle 1, \dots, 1, -1, \dots, -1 \rangle$. The symbol of a pair is $-1$ only if both entries are $-1$, and there are $s(s - 1)/2$ such pairs.
+*The conditions are necessary.* Condition 1 is the product formula. Condition 2 is @prop:lqfm-existence for primes. For $v = \infty$ and $n = 2$, a form with $d < 0$ is indefinite and has $\varepsilon_\infty = 1$. For condition 3 write the form over $\mathbb{R}$ as $\langle 1, \dots, 1, -1, \dots, -1 \rangle$. The symbol of a pair is $-1$ exactly if both entries are $-1$, and there are $s(s - 1)/2$ such pairs.
 
 *The conditions are sufficient.* We go up with $n$. We first note a fact for $n \leq 3$: the signs of $d$ and $\varepsilon_\infty$ determine $s$. For $s = 0, 1, 2, 3$ the pairs $\bigl( (-1)^s, (-1)^{s(s - 1)/2} \bigr)$ are $(1, 1)$, $(-1, 1)$, $(1, -1)$ and $(-1, -1)$, and they are different. So for $n \leq 3$ a form with the right $d$ and the right $\varepsilon_v$ has the right signature.
 

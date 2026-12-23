@@ -22,7 +22,7 @@ Section 5.6 compared volumes under a bound on the Ricci curvature, and Chapter 9
 
 ## G17 Geometric Group Theory
 
-Chapter 8 found properties of the fundamental group of a compact manifold with $K \le 0$ from the triangles of its universal cover. G17 takes the triangles as the definition. A group is a space with a distance, and hyperbolic groups are those whose triangles are thin. Its milestone is Gromov's theorem on groups of polynomial growth. G17 needs only G5, so you can read it now.
+Chapter 8 found properties of the fundamental group of a compact manifold with $K \le 0$ from the triangles of its universal cover. G17 takes the triangles as the definition. A group is a space with a distance, and hyperbolic groups are those whose triangles are thin. Its milestone is Gromov's theorem on groups of polynomial growth. G17 needs N7 as well as G3 and G5, so read N7 first if you do not know Hilbert spaces.
 
 ## G30 Lattices and Rigidity
 

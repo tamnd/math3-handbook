@@ -21,17 +21,17 @@ For $\varphi(g) = \langle v, gw \rangle$ we have $X\varphi(g) = \langle v, gXw \
 
 *The torus.* Let $H_1, \dots, H_r$ be an orthonormal basis of $i\mathfrak{t}$. The $iH_j$ are an orthonormal basis of $\mathfrak{t}$, and $\sum_j (iH_j)^2v_\lambda = -\sum_j \lambda(H_j)^2v_\lambda = -|\lambda|^2v_\lambda$.
 
-*The roots.* The complement of $\mathfrak{t}$ is the orthogonal sum of the planes $\mathfrak{g} \cap (\mathfrak{g}_\alpha \oplus \mathfrak{g}_{-\alpha})$ with $\alpha \in \Phi^+$. Take $E = Y + iZ$ and $F = -\sigma E = -Y + iZ$ as in @thm:mtor-su2-root. For the bilinear extension $B$ of the scalar product, $B(E, E) = 0$, because $\operatorname{Ad}(T)$ keeps $B$ and $2\alpha \ne 0$. So $Y \perp Z$ and $|Y| = |Z|$. The proof of the theorem gives $|Y|^2 + |Z|^2 = 2/(\alpha, \alpha)$. Hence $\sqrt{(\alpha, \alpha)}\,Y$ and $\sqrt{(\alpha, \alpha)}\,Z$ are an orthonormal basis of the plane. With $Y = \frac12(E - F)$ and $Z = \frac1{2i}(E + F)$ we get $Y^2 + Z^2 = -\frac12(EF + FE)$. Now $Ev_\lambda = 0$, because $\lambda + \alpha$ is not a weight. So $EFv_\lambda = [E, F]v_\lambda = \lambda(\alpha^\vee)v_\lambda$, and the plane contributes
+*The roots.* The orthogonal complement of $\mathfrak{t}$ is the orthogonal sum of the planes $\mathfrak{g} \cap (\mathfrak{g}_\alpha \oplus \mathfrak{g}_{-\alpha})$ with $\alpha \in \Phi^+$. Take $E = Y + iZ$ and $F = -\sigma E = -Y + iZ$ as in @thm:mtor-su2-root. For the bilinear extension $B$ of the scalar product, $B(E, E) = 0$, because $\operatorname{Ad}(T)$ keeps $B$ and $2\alpha \ne 0$. So $Y \perp Z$ and $|Y| = |Z|$. The proof of the theorem gives $|Y|^2 + |Z|^2 = 2/(\alpha, \alpha)$. Hence $\sqrt{(\alpha, \alpha)}\,Y$ and $\sqrt{(\alpha, \alpha)}\,Z$ are an orthonormal basis of the plane. With $Y = \frac12(E - F)$ and $Z = \frac1{2i}(E + F)$ we get $Y^2 + Z^2 = -\frac12(EF + FE)$. Now $Ev_\lambda = 0$, because $\lambda + \alpha$ is not a weight. So $EFv_\lambda = [E, F]v_\lambda = \lambda(\alpha^\vee)v_\lambda$, and the plane contributes
 $$ (\alpha, \alpha)(Y^2 + Z^2)v_\lambda = -\tfrac12(\alpha, \alpha)\lambda(\alpha^\vee)v_\lambda = -(\lambda, \alpha)v_\lambda . $$
 The sum over all planes is $-2(\lambda, \rho)v_\lambda$. This gives $c_\lambda$. As $\lambda$ is dominant, $(\lambda, \rho) \ge 0$. So $c_\lambda \ge |\lambda|^2$.
 :::
 
-By @thm:pewe-peter-weyl the coefficients span a dense subspace of $L^2(G)$. So the numbers $c_\lambda$ are all eigenvalues of $-\Omega$, and $V(\lambda)$ contributes $d_{V(\lambda)}^2$ to the multiplicity of $c_\lambda$.
+By @thm:pewe-peter-weyl the coefficients span a dense subspace of $L^2(G)$. So the numbers $c_\lambda$ are all the eigenvalues of $-\Omega$, and $V(\lambda)$ contributes $d_{V(\lambda)}^2$ to the multiplicity of $c_\lambda$.
 
 ::: example ex:wint-casimir ($SU(2)$ and $SU(3)$)
 Take $\langle X, Y \rangle = -2\operatorname{tr}(XY)$. Then $(\alpha, \alpha) = 1$ for each root. For $SU(2)$ and $\lambda = m\frac\alpha2$ we get $c_\lambda = \frac14(m + 1)^2 - \frac14 = \frac14m(m + 2)$, as in @prop:sutw-casimir. For $SU(3)$ and $\lambda = a\omega_1 + b\omega_2$
 $$ c_\lambda = \tfrac13(a^2 + ab + b^2) + a + b . $$ {#eq:wint-casimir-su3}
-The dimensions $3$, $8$, $6$, $10$ and $27$ have the numbers $\frac43$, $3$, $\frac{10}3$, $6$ and $8$. The smallest eigenvalue other than $0$ is $\frac43$, with the multiplicity $9 + 9 = 18$ from $V(1, 0)$ and $V(0, 1)$.
+For the representations of dimension $3$, $8$, $6$, $10$ and $27$ the number $c_\lambda$ is $\frac43$, $3$, $\frac{10}3$, $6$ and $8$. The smallest eigenvalue other than $0$ is $\frac43$, with the multiplicity $9 + 9 = 18$ from $V(1, 0)$ and $V(0, 1)$.
 :::
 
 ## The representation as a space of functions

@@ -1,0 +1,25 @@
+code: D7
+title: Tổ hợp cực trị
+slug: extremal-combinatorics
+level: graduate
+year: 5
+budget: 510
+prerequisites: [D4]
+lean_lib: D7
+chapters:
+  - 01-turan-stability
+  - 02-erdos-stone-simonovits
+  - 03-bipartite-turan
+  - 04-regularity-lemma
+  - 05-counting-removal
+  - 06-set-systems
+  - 07-sunflowers
+  - 08-linear-algebra-method
+  - 09-polynomial-method
+  - 10-flag-algebras
+  - 11-graph-limits
+  - 12-hypergraph-containers
+source: content/D7-extremal-combinatorics/volume.yaml
+source_hash: "471fd024"
+translator: agent
+reviewed_by: ""

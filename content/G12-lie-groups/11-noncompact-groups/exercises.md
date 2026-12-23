@@ -76,7 +76,7 @@ Kostant proves that the $y(k)$ fill the whole convex hull, and this for each sem
 :::
 
 ::: exercise exr:ncss-self-adjoint {level=4 source=mostow1955}
-Let $G \subseteq GL(n, \mathbb{R})$ be a connected Lie subgroup with a semisimple Lie algebra $\mathfrak{g} \ne 0$. Show that there is an $h \in GL(n, \mathbb{R})$ such that $hGh^{-1}$ contains $g^T$ with each $g$. (Look at $\mathfrak{k} \oplus i\mathfrak{p}$. You may use from Chapter 10 that a connected Lie group is compact if its Lie algebra is compact with center $0$.) Mostow proves this for all algebraic groups of real matrices that are completely reducible.
+Let $G \subseteq GL(n, \mathbb{R})$ be a connected Lie subgroup with a semisimple Lie algebra $\mathfrak{g} \ne 0$. Show that there is an $h \in GL(n, \mathbb{R})$ such that $hGh^{-1}$ contains $g^T$ with each $g$. (Look at $\mathfrak{k} \oplus i\mathfrak{p}$. Use @thm:ccls-weyl-finite.) Mostow proves this for all algebraic groups of real matrices that are completely reducible.
 :::
 
 ::: exercise exr:ncss-hexagon {level=2 compute=true}

@@ -54,7 +54,7 @@ The algebra $\mathfrak{sl}(2, \mathbb{R})$ in the coordinates of @eq:ncss-kappa-
 
 ## Existence {#sec:ncss-existence}
 
-The complexification of $\mathfrak{g}$ has a compact real form by Chapter 10. We turn this form until it fits $\mathfrak{g}$.
+The complexification of $\mathfrak{g}$ has a [[compact-real-form]] (@thm:ccls-compact-form). We turn this form until it fits $\mathfrak{g}$.
 
 ::: theorem thm:ncss-exists (Cartan involutions exist)
 Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
@@ -63,7 +63,7 @@ Each real semisimple Lie algebra $\mathfrak{g} \ne 0$ has a Cartan involution.
 *Plan:* $\mathfrak{g}$ and the compact form give two conjugations $\sigma$ and $\tau$ of $\mathfrak{g}_{\mathbb{C}}$. If they commute, $\tau$ keeps $\mathfrak{g}$ and is the involution. If not, their product $N = \sigma\tau$ is not its own inverse. It is self-adjoint, and a root of $N^2$ repairs $\tau$.
 
 ::: proof
-*The two conjugations.* Let $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. Its Killing form is the complex bilinear extension of $\kappa$, and we write $\kappa$ for it. It is not degenerate, so $\mathfrak{l}$ is semisimple. Let $\sigma(X + iY) = X - iY$ for $X, Y \in \mathfrak{g}$. By Chapter 10 there is a real subalgebra $\mathfrak{u}$ with $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ on which $\kappa$ is negative definite. Let $\tau(U + iV) = U - iV$ for $U, V \in \mathfrak{u}$. Both maps are antilinear, keep brackets and have the square $1$. If $\omega$ is one of them, then $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, so $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. The form $\langle x, y \rangle = -\kappa(x, \tau y)$ is Hermitian, and $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. So it is positive definite.
+*The two conjugations.* Let $\mathfrak{l} = \mathfrak{g}_{\mathbb{C}}$. Its Killing form is the complex bilinear extension of $\kappa$, and we write $\kappa$ for it. It is not degenerate, so $\mathfrak{l}$ is semisimple. Let $\sigma(X + iY) = X - iY$ for $X, Y \in \mathfrak{g}$. By @thm:ccls-compact-form there is a real subalgebra $\mathfrak{u}$ with $\mathfrak{l} = \mathfrak{u} \oplus i\mathfrak{u}$ on which $\kappa$ is negative definite. Let $\tau(U + iV) = U - iV$ for $U, V \in \mathfrak{u}$. Both maps are antilinear, keep brackets and have the square $1$. If $\omega$ is one of them, then $\operatorname{ad}\omega x = \omega\operatorname{ad} x\,\omega$, so $\kappa(\omega x, \omega y) = \overline{\kappa(x, y)}$. The form $\langle x, y \rangle = -\kappa(x, \tau y)$ is Hermitian, and $\langle U + iV, U + iV \rangle = -\kappa(U, U) - \kappa(V, V)$. So it is positive definite.
 
 *The operator $N$.* The map $N = \sigma\tau$ is a complex linear automorphism of $\mathfrak{l}$, and $N^{-1} = \tau\sigma$. It is self-adjoint: $\langle Nx, y \rangle = -\kappa(Nx, \tau y) = -\kappa(x, \tau\sigma\tau y) = \langle x, Ny \rangle$. So there is a basis $x_1, \dots, x_m$ of $\mathfrak{l}$ with $Nx_i = \lambda_ix_i$ and real $\lambda_i \ne 0$. For $t \in \mathbb{R}$ let $P^t$ be the linear map with $P^tx_i = |\lambda_i|^{2t}x_i$. Then $P^sP^t = P^{s + t}$, $P^1 = N^2$, and $P^t$ commutes with $N$.
 

@@ -1,0 +1,9 @@
+title: "Entropy và định lý Kolmogorov-Sinai"
+budget: 33
+concepts: [entropy-of-partition, conditional-entropy, information-function, join-of-partitions, measure-entropy, generating-partition, shannon-mcmillan-breiman-theorem, variational-principle-entropy, measure-of-maximal-entropy, parry-measure]
+figures: [n16-kse-opening, n16-kse-join, n16-kse-entropy-function, n16-kse-cat-partition, n16-kse-rate, n16-kse-smb, n16-kse-returns, n16-kse-tiling, n16-kse-variational]
+sources: [abramov1959, adler1965, breiman1957, chung1961, cornfeld1982, coverthomas2006, dinaburg1970, goodman1971, goodwyn1969, kolmogorov1958, krieger1970, mathlib2026, mcmillan1953, misiurewicz1976, ornsteinweiss1993, parry1964, petersen1983, rokhlin1967, shannon1948, shields1996, sinai1959, walters1982, wynerziv1989, zivlempel1978]
+source: content/N16-ergodic-theory/08-entropy/chapter.yaml
+source_hash: "2bf78367"
+translator: agent
+reviewed_by: ""

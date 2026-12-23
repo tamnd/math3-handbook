@@ -128,7 +128,7 @@ Divide by $L$. The lower limit of $\mathbb{E}[Z_N]/L$ is at least $1 - \eta$, an
 
 ::: solution exr:sgv-khinchin-l1
 1. Expand $S^4$. The mean of $\varepsilon_i\varepsilon_j\varepsilon_k\varepsilon_l$ is 0 unless the indices are equal in pairs. All four are equal for the terms $a_i^4$, and there are three ways to form two different pairs. So $\mathbb{E}[S^4] = \sum_i a_i^4 + 3\sum_{i \ne j} a_i^2a_j^2 = 3|a|^4 - 2\sum_i a_i^4 \le 3|a|^4$. Hölder's inequality with the exponents $\frac{3}{2}$ and 3 for $S^2 = |S|^{2/3}\,|S|^{4/3}$ gives $|a|^2 \le (\mathbb{E}|S|)^{2/3}(\mathbb{E}[S^4])^{1/3} \le (\mathbb{E}|S|)^{2/3}\,3^{1/3}|a|^{4/3}$. So $\mathbb{E}|S| \ge |a|/\sqrt{3}$.
-2. Let $n = 1$ and $a_1 = 1$. Let $X$ take the values $\pm\delta^{-1/2}$ with probability $\frac{\delta}{2}$ each, and 0 otherwise. Then $\mathbb{E}[X^2] = 1$ and $\mathbb{E}|X| = \sqrt{\delta}$. By @eq:sgv-three-points the norm is $K_\delta = \big(\delta\log(1 + \frac{1}{\delta})\big)^{-1/2}$, which tends to infinity as $\delta \to 0$. So $c(K_\delta) \le \sqrt{\delta} \to 0$. The function $c$ decreases, because a larger $K$ allows more variables, so $c(K) \to 0$.
+2. Let $n = 1$ and $a_1 = 1$. Let $X$ take the values $\pm\delta^{-1/2}$ with probability $\frac{\delta}{2}$ each, and 0 otherwise. Then $\mathbb{E}[X^2] = 1$ and $\mathbb{E}|X| = \sqrt{\delta}$. By @eq:sgv-three-points the norm is $K_\delta = \big(\delta\log(1 + \frac{1}{\delta})\big)^{-1/2}$, which tends to infinity as $\delta \to 0$. So $c(K_\delta) \le \sqrt{\delta} \to 0$. The function $c$ decreases, because a larger $K$ allows a larger class of variables, so $c(K) \to 0$.
 :::
 
 ::: solution exr:sgv-boosting

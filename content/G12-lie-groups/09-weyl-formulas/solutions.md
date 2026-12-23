@@ -23,14 +23,14 @@ title: Solutions
 :::
 
 ::: answer chk:wint-character
-1. Let $e^{\alpha/2}(d(t)) = e^{it}$. Then $\chi_V = \dfrac{e^{i(m+1)t} - e^{-i(m+1)t}}{e^{it} - e^{-it}} = e^{imt} + e^{i(m-2)t} + \dots + e^{-imt}$.
+1. We have $e^{\alpha/2}(d(t)) = e^{it}$. So $\chi_V = \dfrac{e^{i(m+1)t} - e^{-i(m+1)t}}{e^{it} - e^{-it}} = e^{imt} + e^{i(m-2)t} + \dots + e^{-imt}$.
 2. $V$ is a sum of irreducible representations, and each part with the highest weight $\lambda$ contributes $A_{\lambda + \rho}$. So $c_\nu$ is the multiplicity of the representation with the highest weight $\nu - \rho$.
 3. No. The product with $A_\rho$ is $A_{\theta_1 + \rho} - A_\rho$, and a multiplicity cannot be $-1$. The function is the difference of two characters.
 :::
 
 ::: answer chk:wint-highest-weight
 1. If $d_V = 1$, then the only weight $\lambda$ is invariant under $W$. So all $\lambda_j$ are equal, and $V(\lambda)$ is a power of the determinant. Conversely, these powers have the dimension $1$.
-2. The weights are the $\theta_i + \theta_j$ with $i < j$, each once. On $SU(4)$ we have $\theta_1 + \theta_2 + \theta_3 + \theta_4 = 0$, so $-(\theta_i + \theta_j) = \theta_k + \theta_l$ with the two other indices. The dual has the same weights, so it is isomorphic.
+2. The weights are the $\theta_i + \theta_j$ with $i < j$, each once. On $SU(4)$ we have $\theta_1 + \theta_2 + \theta_3 + \theta_4 = 0$, so $-(\theta_i + \theta_j) = \theta_k + \theta_l$ with the two other indices. The dual has the same weights, so the two representations are isomorphic.
 3. $\rho = \alpha_1 + \alpha_2$ is the largest root, so this is $V(1, 1) = \mathfrak{g}_{\mathbb{C}}$ with $\operatorname{Ad}$. The zero weight space is $\mathfrak{t}_{\mathbb{C}}$, of the dimension $2$.
 :::
 
@@ -162,7 +162,7 @@ $$ \sum_{|\lambda| = k} (f^\lambda)^2 = \langle U^k(0), U^k(0) \rangle = \langle
 :::
 
 ::: solution exr:wint-power-traces
-*Part 1.* On $T$ we have $p_j = \sum_i e^{j\theta_i}$. The group $W$ permutes the $\theta_i$, so $p_jA_\rho = \sum_{w, i} \det(w)\,e^{w\rho + jw\theta_i} = \sum_i A_{\rho + j\theta_i}$. As in the proof of @prop:wint-schur we may take $\delta = (n - 1, \dots, 1, 0)$ for $\rho$. In $\delta + j\theta_i$ the entry $n - i$ is replaced by $n - i + j$. If $n - i + j \le n - 1$, then this number is also another entry, a transposition fixes the vector, and the alternating sum is $0$. If $n - i + j \ge n$, then all entries are different, and the sum is $\pm A_\nu$ with the entries of $\nu$ in descending order. For different $i$ the $\nu$ are different, because exactly the entry $n - i$ of $\delta$ is missing. The condition $i \le j$ holds for $\min(j, n)$ values of $i$. So by @lem:wint-alternating
+*Part 1.* On $T$ we have $p_j = \sum_i e^{j\theta_i}$. The group $W$ permutes the $\theta_i$, so $p_jA_\rho = \sum_{w, i} \det(w)\,e^{w\rho + jw\theta_i} = \sum_i A_{\rho + j\theta_i}$. As in the proof of @prop:wint-schur we may take $\delta = (n - 1, \dots, 1, 0)$ for $\rho$. In $\delta + j\theta_i$ the entry $n - i$ is replaced by $n - i + j$. If $n - i + j \le n - 1$, then this number is also another entry, a transposition fixes the vector, and the alternating sum is $0$. If $n - i + j \ge n$, then all entries are different, and the sum is $\pm A_\nu$ with the entries of $\nu$ in descending order. For different $i$ the $\nu$ are different, because exactly the entry of $\delta$ with the value $n - i$ is missing. The condition $i \le j$ holds for $\min(j, n)$ values of $i$. So by @lem:wint-alternating
 $$ \int_{U(n)} |p_j|^2 \, dg = \frac{1}{|W|}\int_T |p_jA_\rho|^2 \, dt = \min(j, n) . $$
 
 *Part 2.* For $c \in U(1)$ we have $p_j(cg) = c^jp_j(g)$. So the mean $m$ of $p_j\overline{p_k}$ satisfies $m = c^{j - k}m$ for all $c \in U(1)$, and $m = 0$ for $j \ne k$.

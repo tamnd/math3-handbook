@@ -53,7 +53,6 @@ On $L^2(\mathbb{R}^2)$ let $P_k = -i \partial_k = \mathcal{F}^{-1} M_{2\pi \xi_k
 The joint spectrum of $-i\partial_1$ and $-i\partial_2$ is the plane. (a) A disc $\Omega$ and its projection $\pi_1(\Omega)$ on the $\lambda_1$ axis: $E(\Omega) \le E(\pi_1^{-1}(\pi_1(\Omega))) = E_{P_1}(\pi_1(\Omega))$. (b) The annulus $\{ 1 \le \lambda_1^2 + \lambda_2^2 \le 4 \}$, whose joint projection is $E_{-\Delta}([1, 4])$.
 :::
 
-<!-- mhb:allow W002 the standard name of the property, not a hedge -->
 Commutation on a common dense invariant domain $D$ does not suffice, even when both operators are essentially self-adjoint on $D$ [@nelson1959]. Nelson's example lives on the Riemann surface of $\sqrt z$, with $A = -i \partial_x$, $B = -i \partial_y$ and $D$ the smooth functions with compact support away from the branch point (@exr:spub-nelson). He also proved that commutation on $D$ suffices when, in addition, $A^2 + B^2$ is essentially self-adjoint on $D$.
 
 ::: check chk:spub-commuting

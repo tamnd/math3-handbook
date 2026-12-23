@@ -21,7 +21,7 @@ For a continuous class function $F$ on $G$ let
 $$ \Lambda(F) = \frac{1}{|W|}\int_T F|_T\,A_\rho\,\overline{A_{\lambda + \rho}} \, dt . $$ {#eq:wint-functional}
 By @eq:wint-class and @eq:wint-a-rho the mean of $|F|_T A_\rho|^2$ over $T$ is $|W|\,\lVert F \rVert^2$. So by the Cauchy-Schwarz inequality $|\Lambda(F)| \le \lVert F \rVert$. Let $V \in \widehat G$ have the highest weight $\mu$. Then $\chi_VA_\rho = A_{\mu + \rho}$ and $\mu \ne \lambda$, so $\Lambda(\chi_V) = 0$ by @lem:wint-alternating. By @cor:pewe-class-functions there are finite combinations $s_n$ of the $\chi_V$ with $\lVert F - s_n \rVert \to 0$. They are continuous, and $\Lambda(s_n) = 0$. So $|\Lambda(F)| = |\Lambda(F - s_n)| \le \lVert F - s_n \rVert \to 0$, and $\Lambda(F) = 0$ for every continuous $F$.
 
-Now consider the sum over the orbit
+Now consider the sum over the Weyl group
 $$ S_\lambda = \sum_{u \in W} e^{u\lambda} . $$ {#eq:wint-orbit-sum}
 It is a continuous function on $T$ that $W$ keeps. By @cor:mtor-classes it is a continuous function on the space of the conjugacy classes, so it extends to a continuous class function $F$ on $G$. The function $S_\lambda A_\rho$ is alternating with whole coefficients. We find the coefficient of $e^{\lambda + \rho}$. A product $e^{u\lambda}e^{w\rho}$ gives this term if $u\lambda = \lambda + (\rho - w\rho) \ge \lambda$. But $u\lambda \le \lambda$. So $u\lambda = \lambda$ and $w = e$. The coefficient is the number $k$ of the $u \in W$ with $u\lambda = \lambda$, and $k \ge 1$. By @lem:wint-alternating $\Lambda(F) = k \ne 0$. This is a contradiction.
 :::

@@ -12,7 +12,7 @@ reviewed_by: ""
 - Caro-Wei: $\alpha(G) \ge \sum_v 1/(\deg v + 1)$, bằng một thứ tự ngẫu nhiên. Trong phần bù, nó cho cận Turán. Motzkin-Straus: giá trị lớn nhất của $\sum_{uv \in E} x_u x_v$ trên đơn hình là $\frac{1}{2}(1 - 1/\omega)$.
 - Tính ổn định: một đồ thị không có tam giác và có $\delta > 2n/5$ là đồ thị hai phía. Đồ thị thổi phồng của $C_5$ cho thấy $2/5$ là chặt.
 - Kővári-Sós-Turán: $\operatorname{ex}(n, K_{s,t}) = O(n^{2 - 1/s})$, bằng cách đếm hai cách các hình sao. Đồ thị cực $\operatorname{ER}_p$ không có $C_4$, nên $\operatorname{ex}(n, C_4) = (\frac{1}{2} + o(1)) n^{3/2}$.
-- Erdős-Stone: $(1 - \frac{1}{r} + \varepsilon) \frac{n^2}{2}$ cạnh buộc có $K_{r+1}(t)$. Vậy $\operatorname{ex}(n, H) = (1 - \frac{1}{\chi(H) - 1} + o(1)) \frac{n^2}{2}$, và mật độ Turán là $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$. Với $H$ hai phía, bậc của $\operatorname{ex}(n, H)$ thường vẫn còn mở.
+- Erdős-Stone: $(1 - \frac{1}{r} + \varepsilon) \frac{n^2}{2}$ cạnh buộc có $K_{r+1}(t)$. Vậy $\operatorname{ex}(n, H) = (1 - \frac{1}{\chi(H) - 1} + o(1)) \frac{n^2}{2}$, và mật độ Turán là $\pi(H) = 1 - \frac{1}{\chi(H) - 1}$. Với $H$ hai phía, cấp của $\operatorname{ex}(n, H)$ thường vẫn còn mở.
 
 ## Ký hiệu
 

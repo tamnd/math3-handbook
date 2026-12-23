@@ -1,7 +1,7 @@
 ---
 title: "Lõi và miền bất biến"
 source: content/N12-spectral-theory/05-stone-theorem/05-ston-cores.md
-source_hash: "ad604130"
+source_hash: "8f1b3306"
 translator: agent
 reviewed_by: ""
 ---

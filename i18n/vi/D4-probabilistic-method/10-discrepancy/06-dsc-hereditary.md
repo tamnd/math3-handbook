@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một hệ có thể có độ lệch 0 vì một lý do dễ bị phá vỡ. Lấy một hệ bất kỳ $(T_1, \dots, T_m)$ trên $[n]$, và đặt $S_i = T_i \cup \{j + n : j \in T_i\}$ trên $[2n]$. Cho bản sao $j + n$ của mỗi điểm màu ngược lại; khi đó mọi tổng đều bằng 0. Nếu ta xóa các bản sao, hệ cũ trở lại, với độ lệch riêng của nó.
 
-Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, hạn chế $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
+Với một hệ $\mathcal{S} = (S_1, \dots, S_m)$ trên $X$ và một tập khác rỗng $J \subseteq X$, thu hẹp $\mathcal{S}|_J$ là hệ $(S_1 \cap J, \dots, S_m \cap J)$ trên $J$.
 
 ::: definition def:dsc-hereditary (Độ lệch di truyền và độ lệch tuyến tính)
 Cho $\mathcal{S} = (S_1, \dots, S_m)$ là một hệ tập trên $[n]$, với $n, m \ge 1$. Ta gọi số sau là **độ lệch di truyền** của $\mathcal{S}$:

@@ -50,7 +50,7 @@ The function $\ell$ has a maximum on $X_n$, and $1 \le \max\ell \le (4/3)^{(n - 
 The set $\{ \ell \ge 1 \}$ is closed, and it contains $\mathbb{Z}^n$. By @thm:mahl-mahler it is compact, so $\ell$ has a maximum. The upper bound is @cor:mahl-hermite. For $n = 2$ use @eq:mahl-ell-y. The smallest $y$ on $\mathcal{F}$ is $\frac{\sqrt3}{2}$, and it occurs only at the two corners.
 :::
 
-The disks of radius $\frac12\ell(\Lambda)$ around the points of $\Lambda$ do not overlap. So the corollary says that among all lattices one gives the densest packing of equal balls in $\mathbb{R}^n$ with the centers in a lattice. Compactness proves that this lattice exists, but it does not find it. @fig:mahl-shortest shows $\ell$ on $\mathcal{F}$.
+The balls of radius $\frac12\ell(\Lambda)$ around the points of $\Lambda$ do not overlap. So the corollary says that among all lattices one gives the densest packing of equal balls in $\mathbb{R}^n$ with the centers in a lattice. Compactness proves that this lattice exists, but it does not find it. @fig:mahl-shortest shows $\ell$ on $\mathcal{F}$.
 
 ::: figure fig:mahl-shortest {fig=g12-mahl-shortest width=0.72}
 Level lines of the length $\ell$ of a shortest vector on $\mathcal{F}$. The maximum $1.0746$ is at the corners. The part above each line is a neighborhood of the cusp, and the number at the right is its share of all lattices.

@@ -1,0 +1,12 @@
+key: chung1961
+type: article
+authors: [Kai Lai Chung]
+title: A note on the ergodic theorem of information theory
+journal: The Annals of Mathematical Statistics
+volume: 32
+number: 2
+year: 1961
+pages: 612-614
+doi: 10.1214/aoms/1177705069
+open: true
+note: Extends the theorem of Breiman to a countable alphabet of finite entropy.

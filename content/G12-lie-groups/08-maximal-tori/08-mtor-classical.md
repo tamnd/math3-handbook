@@ -76,7 +76,7 @@ By @thm:mtor-conjugacy each singular element is $gsg^{-1}$ with $s \in T$, and $
 Left: the singular set of $SU(2) = S^3$ has two points, which are the poles of the part of $S^3$ in the picture. Right: the maximal torus of $SU(3)$ with the angles $\theta_1$ and $\theta_2$, as a square with glued sides. The three curves are the singular elements $\theta_1 = \theta_2$, $\theta_2 = \theta_3$ and $\theta_1 = \theta_3$. They meet in the three elements of the center.
 :::
 
-The codimension $3$ matters. A set of codimension $2$ can stop a loop from shrinking to a point, as a line does in $\mathbb{R}^3$. A set of codimension $3$ cannot. Chapter 10 uses this to find the fundamental group of $G$.
+The codimension $3$ matters. A set of codimension $2$ can stop a loop from shrinking to a point, as a line does in $\mathbb{R}^3$. A set of codimension $3$ cannot. So the set of regular elements has the same fundamental group as $G$.
 
 ::: check chk:mtor-classical
 1. Which of the elements $R(\pi, 0)$ and $R(\pi, \frac\pi2)$ of $SO(5)$ are regular?

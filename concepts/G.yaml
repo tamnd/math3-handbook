@@ -10682,6 +10682,10 @@
   forms:
     en: [maximal tori of a compact group]
     vi: [các xuyến cực đại của nhóm compact]
+    vi: xuyến tối đại của nhóm compact
+  forms:
+    en: [maximal tori of a compact group]
+    vi: [các xuyến tối đại của nhóm compact]
   home: G12/08-maximal-tori/02-mtor-tori
   prerequisites: [torus, lie-group]
   mathlib: none
@@ -10692,6 +10696,10 @@
   forms:
     en: [Weyl groups of maximal tori]
     vi: [các nhóm Weyl của xuyến cực đại]
+    vi: nhóm Weyl của xuyến tối đại
+  forms:
+    en: [Weyl groups of maximal tori]
+    vi: [các nhóm Weyl của xuyến tối đại]
   home: G12/08-maximal-tori/03-mtor-weyl-group
   prerequisites: [compact-maximal-torus, normalizer]
   mathlib: none
@@ -10983,3 +10991,75 @@
   home: G12/11-noncompact-groups/07-ncss-bruhat
   prerequisites: [real-parabolic-subgroup]
   mathlib: none
+- id: compact-real-form
+  term:
+    en: compact real form
+    vi: dạng thực compact
+  forms:
+    en: [compact real forms]
+    vi: [các dạng thực compact]
+  home: G12/10-compact-classification/04-ccls-compact-form
+  prerequisites: [real-form]
+  mathlib: none
+- id: compact-root-datum
+  term:
+    en: root datum of a compact group
+    vi: dữ liệu nghiệm của nhóm compact
+  forms:
+    en: [root data of compact groups]
+    vi: [các dữ liệu nghiệm của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [root-of-compact-group]
+  mathlib: none
+- id: dual-root-datum-compact
+  term:
+    en: dual datum of a compact group
+    vi: dữ liệu nghiệm đối ngẫu của nhóm compact
+  forms:
+    en: [dual data of compact groups]
+    vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: simple-compact-group
+  term:
+    en: simple compact Lie group
+    vi: nhóm Lie compact đơn
+  forms:
+    en: [simple compact Lie groups]
+    vi: [các nhóm Lie compact đơn]
+  home: G12/10-compact-classification/07-ccls-table
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: octonions
+  term:
+    en: octonions
+    vi: các số octonion
+  forms:
+    en: [octonion]
+    vi: [số octonion]
+  home: G12/10-compact-classification/08-ccls-g2
+  prerequisites: []
+  mathlib: none
+# G9 Differential Topology, Chapter 1: Sard's theorem.
+- id: flat-decomposition-lemma
+  term:
+    en: Morse's decomposition lemma
+    vi: bổ đề phân tách của Morse
+  home: G9/01-sard-theorem/03-msrd-flat
+  prerequisites: [implicit-function, measure-zero]
+- id: morse-sard-theorem
+  term:
+    en: Morse-Sard theorem
+    vi: định lý Morse-Sard
+  home: G9/01-sard-theorem/04-msrd-theorem
+  prerequisites: [flat-decomposition-lemma, sard-theorem, critical-value-smooth-map]
+- id: closed-whitney-embedding
+  term:
+    en: closed Whitney embedding
+    vi: phép nhúng Whitney đóng
+  forms:
+    en: [closed Whitney embeddings]
+    vi: [các phép nhúng Whitney đóng]
+  home: G9/01-sard-theorem/07-msrd-whitney
+  prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]
