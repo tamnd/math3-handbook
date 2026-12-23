@@ -14,7 +14,7 @@ Let $q$ be odd, and let $g \in A$ be squarefree of degree $n \geq 1$ with the le
 1. If $P \mid g$, then there is one place of $L$ over $P$. It is ramified with $e = 2$.
 2. If $P \nmid g$ and $g$ is a square modulo $P$, then there are two places over $P$, both with $e = f = 1$.
 3. If $P \nmid g$ and $g$ is not a square modulo $P$, then there is one place over $P$, with $e = 1$ and $f = 2$.
-4. If $n$ is odd, then $\infty$ is ramified. If $n$ is even, then there are two places over $\infty$ if $c$ is a square in $\mathbb{F}_q$. If $c$ is not a square, there is one with $f = 2$.
+4. If $n$ is odd, then $\infty$ is ramified. If $n$ is even, then there are two places over $\infty$ if $c$ is a square in $\mathbb{F}_q$, and one with $f = 2$ if not.
 :::
 
 ::: proof

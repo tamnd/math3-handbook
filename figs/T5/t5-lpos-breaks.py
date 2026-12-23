@@ -24,7 +24,13 @@ ALT = ("Three pairs of rows over the numbers 1 to 12. For Q_2 there are squares 
 def plot(c):
     c.view(-1.7, 13.4, -1.0, 7.6)
     for m in range(1, LAST + 1):
-        c.segment((m, 0.0), (m, 7.4), color="light", width=0.5)
+        ends = [0.0]
+        for y, p in ((1.7, 5), (4.3, 3), (6.9, 2)):  # the grid line stops at the filled squares
+            if m in NUMBER[p]:
+                ends += [y - 0.21, y + 0.21]
+        ends.append(7.4)
+        for lo, hi in zip(ends[::2], ends[1::2]):
+            c.segment((m, lo), (m, hi), color="light", width=0.5)
         c.label((m, -0.55), str(m), pos="center", size="scriptsize", color="muted", gap=0)
     for k, p in enumerate((2, 3, 5)):
         y = 6.9 - 2.6 * k
@@ -32,7 +38,7 @@ def plot(c):
         c.label((0.2, y - 1.0), rf"\mathbb{{F}}_{p}((t))", pos="left", size="footnotesize", gap=0)
         for m in NUMBER[p]:
             c.region([(m - 0.13, y - 0.21), (m + 0.13, y - 0.21), (m + 0.13, y + 0.21), (m - 0.13, y + 0.21)],
-                     color="ink", k=1.0, edge="ink", width=0.8)
+                     color="ink", k=0.0, edge="ink", width=0.8)
         for m in SERIES[p]:
             c.point((m, y - 1.0), color="accent", hollow=True, r=2.0)
         c.label((12.85, y - 1.0), r"\cdots", pos="center", size="footnotesize", color="accent", gap=0)

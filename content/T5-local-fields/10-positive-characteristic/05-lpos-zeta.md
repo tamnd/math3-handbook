@@ -14,7 +14,7 @@ As series in $u$ both formulas are identities without a question of convergence,
 
 So the zeta function has one pole at $u = \frac1q$ and no zeros. This is enough for an exact count of the primes. Let $N_d$ be the number of the monic irreducible polynomials of degree $d$. We take $u\frac d{du}\log$ of both formulas. This gives $\sum_n q^nu^n = \sum_d dN_d\sum_{k \geq 1} u^{dk}$ with $n \geq 1$, that is,
 $$ q^n = \sum_{d \mid n} d\,N_d . $$ {#eq:lpos-count}
-For $n = 2$ we get $N_2 = \frac{q^2 - q}2$. In general $N_n = \frac{q^n}n$ up to an error of at most $\frac{2q^{n/2}}n$ (@chk:lpos-zeta). For prime numbers, an error of this size would follow from the Riemann hypothesis.
+For $n = 2$ we get $N_2 = \frac{q^2 - q}2$. In general $N_n = \frac{q^n}n$ up to an error of at most $\frac{2q^{n/2}}n$ (@chk:lpos-zeta). For the number of primes up to $x$, compared with $\int_2^x \frac{ds}{\log s}$, the Riemann hypothesis would give an error of at most a constant times $\sqrt x\log x$.
 
 ## The L-function of a quadratic extension
 
@@ -36,7 +36,7 @@ If they have a common factor, both sides are $0$. So the coefficient of $u^m$ in
 *Part 2.* Let $n$ be even. The sign in @eq:lpos-flip is then $\chi(c)^m$. So for $\varepsilon = \chi(c)$ we have $L(\varepsilon, g) = \sum_{m < n} S_m$, and this is the sum of $\left(\frac a{g_1}\right)$ over all monic $a$ with $\deg a < n$. Each nonzero class modulo $g_1$ is $c'a$ with exactly one such $a$ and one $c' \in \mathbb{F}_q^\times$, and $\left(\frac{c'}{g_1}\right) = \chi(c')^n = 1$. So $T = (q - 1)L(\varepsilon, g)$. Since $T = 0$, also $L(\varepsilon, g) = 0$.
 :::
 
-In part 2 the factor belongs to the place $\infty$. By @prop:lpos-quadratic $\infty$ splits for $\chi(c) = 1$ and is inert for $\chi(c) = -1$. The factor would be cancelled by the factor of $\infty$ in the product of Euler.
+In part 2 the factor belongs to the place $\infty$. By @prop:lpos-quadratic $\infty$ splits for $\chi(c) = 1$ and is inert for $\chi(c) = -1$. The factor would be canceled by the factor of $\infty$ in the product of Euler.
 
 ::: example ex:lpos-l-functions (Two L-functions over $\mathbb{F}_3$)
 Let $q = 3$. By part 1 a cubic $g$ has $L(u, g) = 1 + a_1u + a_2u^2$. The coefficient $a_1$ is the sum of $\chi(g(x))$ for $x \in \mathbb{F}_3$, because $\left(\frac g{t - x}\right) = \chi(g(x))$. The coefficient $a_2$ is a sum over nine polynomials. Six are products of two linear ones, and three are irreducible. We use the symbols from @ex:lpos-two-cubics.

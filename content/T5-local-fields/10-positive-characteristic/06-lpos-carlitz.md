@@ -15,7 +15,7 @@ $$ C_a(x) = a_0x + a_1C_t(x) + a_2C_t(C_t(x)) + \dots + a_n\underbrace{C_t(\cdot
 Let $a, b \in A$ and $c \in \mathbb{F}_q$.
 
 1. $C_{a + b} = C_a + C_b$, $C_{ab}(x) = C_a(C_b(x))$ and $C_c(x) = cx$.
-2. Let $a$ have the degree $n$ and the leading coefficient $a_n$. Then $C_a(x) = ax + g_1x^q + \dots + g_{n - 1}x^{q^{n - 1}} + a_nx^{q^n}$ with $g_1, \dots, g_{n - 1} \in A$.
+2. Let $a$ have the degree $n \geq 1$ and the leading coefficient $a_n$. Then $C_a(x) = ax + g_1x^q + \dots + g_{n - 1}x^{q^{n - 1}} + a_nx^{q^n}$ with $g_1, \dots, g_{n - 1} \in A$.
 3. Let $P$ be monic and irreducible of degree $d$. Then $C_P(x) \equiv x^{q^d} \pmod P$.
 :::
 
@@ -82,7 +82,7 @@ The theorem and its proof are close to the cyclotomic field. Here are both side 
 
 In the last row the sign is $(-1)^{\frac{p - 1}2}$ on the left and $(-1)^{\deg P}$ on the right.
 
-Each abelian extension of $\mathbb{Q}$ lies in a field of roots of unity. This is the theorem of Kronecker and Weber. Are the fields of Carlitz enough for $F$? No: the extensions $\mathbb{F}_{q^n}(t)$ are unramified everywhere, and the extension by $y^p - y = t$ is wildly ramified at $\infty$. Hayes showed in 1974 that the fields of the zeros of all $C_a(x)$, the constants, and the same construction with $\frac1t$ in the place of $t$ together give all abelian extensions [@hayes1974]. The book [@rosen2002, Chapter 12] treats the fields of the zeros in detail.
+Each abelian extension of $\mathbb{Q}$ lies in a field of roots of unity. This is the theorem of Kronecker and Weber. Are the fields of Carlitz enough for $F$? In them $\infty$ is tamely ramified with the residue degree $1$, which we do not prove. So the answer is no: the extensions $\mathbb{F}_{q^n}(t)$ are unramified everywhere, and the extension by $y^p - y = t$ is wildly ramified at $\infty$. Hayes showed in 1974 that the fields of the zeros of all $C_a(x)$, the constants, and the same construction with $\frac1t$ in the place of $t$ together give all abelian extensions [@hayes1974]. The book [@rosen2002, Chapter 12] treats the fields of the zeros in detail.
 
 ::: check chk:lpos-carlitz
 1. Let $q = 3$. Compute $C_{t^2 + 1}(x)$, and check part 3 of @lem:lpos-carlitz.

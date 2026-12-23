@@ -39,12 +39,12 @@ $$ d(L/K) = (p - 1)(m + 1) . $$ {#eq:lpos-different}
 *Part 1, existence.* We remove terms of $a = \sum_{i \geq -N} a_it^i$ from left to right.
 
 - Let $m > 0$ and $a_{-pm} \neq 0$. We choose $c \in \mathbb{F}_q$ with $c^p = a_{-pm}$. Then $a - \wp(ct^{-m})$ has the term $ct^{-m}$ in the place of $a_{-pm}t^{-pm}$. The other terms do not change. After finitely many steps no pole term has an order that is divisible by $p$.
-- The part $b = \sum_{i > 0} a_it^i$ is in $\wp(K)$. For $z = -\sum_{n \geq 0} b^{p^n}$ converges, and $\wp(z) = -\sum_{n \geq 1} b^{p^n} + \sum_{n \geq 0} b^{p^n} = b$.
+- The part $b = \sum_{i > 0} a_it^i$ is in $\wp(K)$. For $z = -\sum_{n \geq 0} b^{p^n}$ converges, because $v_K(b^{p^n}) \geq p^n$, and $\wp(z) = -\sum_{n \geq 1} b^{p^n} + \sum_{n \geq 0} b^{p^n} = b$.
 - Let $j$ be the trace of $a_0$. Then $a_0 - jc_0$ has the trace $0$. By the additive form of Hilbert's Theorem 90 (@thm:kumm-hilbert90) it is $z - z^p$ for some $z \in \mathbb{F}_q$, and so it is $\wp(-z)$.
 
 *Part 1, uniqueness.* The difference of two reduced elements has the form $b = jc_0 + \sum b_mt^{-m}$ with $p \nmid m$, where $j$ is a whole number. Suppose that $b = \wp(y)$ with $y \in K$. If $v_K(y) < 0$, then $v_K(b) = p\,v_K(y)$ is negative and divisible by $p$. But $b$ has no pole of such an order. So $v_K(y) \geq 0$, and $b = jc_0$. Let $\bar y$ be the class of $y$ in $\mathbb{F}_q$. Then $jc_0 = \bar y^p - \bar y$ has the trace $0$. So $p \mid j$ and $b = 0$.
 
-*Part 2.* If $b = ia$, then $iy$ is a root of $x^p - x - b$. Now let $L = K(y) = K(z)$ with $\wp(y) = a$ and $\wp(z) = b$. Let $\sigma$ be the automorphism with $\sigma(y) = y + 1$. Then $\sigma(z) = z + i$ with $i \in \mathbb{F}_p$, and $i \neq 0$ because $z \notin K$. So $z - iy$ is fixed by $\sigma$ and lies in $K$, and $b - ia = \wp(z - iy)$. The element $ia$ is equivalent to a reduced element with the pole terms $ia_mt^{-m}$ and the constant $(ij \bmod p)c_0$. In characteristic $p$ this is $ia$ itself. By uniqueness $b = ia$.
+*Part 2.* By part 1 a reduced element $a \neq 0$ is not in $\wp(K)$, so $K(y)$ is cyclic of degree $p$ by @prop:kumm-artin-schreier. If $b = ia$, then $iy$ is a root of $x^p - x - b$. Now let $L = K(y) = K(z)$ with $\wp(y) = a$ and $\wp(z) = b$. Let $\sigma$ be the automorphism with $\sigma(y) = y + 1$. Then $\sigma(z) = z + i$ with $i \in \mathbb{F}_p$, and $i \neq 0$ because $z \notin K$. So $z - iy$ is fixed by $\sigma$ and lies in $K$, and $b - ia = \wp(z - iy)$. The element $ia$ is equivalent to a reduced element with the pole terms $ia_mt^{-m}$ and the constant $(ij \bmod p)c_0$. In characteristic $p$ this is $ia$ itself. By uniqueness $b = ia$.
 
 *Part 3.* Let $a = jc_0$. Its trace is not $0$, so $x^p - x - a$ has no root in $\mathbb{F}_q$. By @prop:kumm-artin-schreier it is irreducible over $\mathbb{F}_q$. The class of $y$ is a root of it, and so the residue degree is $p$ with a separable residue extension.
 

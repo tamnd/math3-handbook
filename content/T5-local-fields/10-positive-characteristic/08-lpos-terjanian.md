@@ -74,7 +74,7 @@ In the limit the common part determines all finite extensions.
 The absolute Galois groups of $K_\infty$ and of $E_\infty$ are isomorphic as topological groups.
 :::
 
-The theorem is from 1979 [@fontainewintenberger1979]. $E_\infty$ is a purely inseparable extension of $\mathbb{F}_p((t))$, and both fields have the same absolute Galois group. So the group of $\mathbb{F}_p((t))$ is a closed subgroup of the group of $\mathbb{Q}_p$. In 2012 Scholze extended the comparison from fields to spaces, under the name of tilting [@scholze2012]. T14 has this theory. The ring $\varprojlim \mathcal{O}/p$ in @prop:lwit-tilt is its first step.
+The theorem is from 1979 [@fontainewintenberger1979]. $E_\infty$ is a purely inseparable extension of $\mathbb{F}_p((t))$, and both fields have the same absolute Galois group. So the group of $\mathbb{F}_p((t))$ is a closed subgroup of the group of $\mathbb{Q}_p$. In 2012 Scholze extended the comparison from fields to spaces, under the name of tilting [@scholze2012]. T14 has this theory. The ring $R$ of @prop:lwit-tilt is its first step.
 
 ::: check chk:lpos-terjanian
 1. Compute $h(1, 0, 0)$, $h(1, 1, 0)$, $h(1, 1, 1)$ and $h(1, 1, -1)$.
