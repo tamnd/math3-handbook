@@ -97,7 +97,7 @@ $N(T, d, \varepsilon)$ is the covering number: the least number of open balls wi
 
 $C$ and $c$ are universal constants, $C$ large and $c$ small. They can change from line to line, and they never depend on the dimension, on the law of the variables or on the set $T$. If a constant depends on something, the text says on what. A reference such as "P3, Section 7.5" points to a section of P3.
 
-A supremum over a set $T$ that is not countable needs care, since it need not be a random variable. In this book it is the supremum over a countable dense subset, or the process is separable, so that both are the same. Sections 8.1, 9.1 and 10.2 explain this rule.
+A supremum over a set $T$ that is not countable needs care, since it need not be a random variable. In this book it is the supremum over a countable dense subset, or over a countable subclass with the same supremum. A third case is a separable process, for which the choice of the dense subset has no influence. Sections 8.1, 9.1 and 10.2 explain this rule.
 
 ## The five parts
 
