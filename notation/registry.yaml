@@ -243,6 +243,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the entropy integral, the integral of the square root of log N(T, d, e) over e > 0'
       - scope: F6/10-monoidal-closed
         meaning: the unit object of a monoidal category
       - scope: G5
@@ -1086,6 +1088,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the largest value of e times the square root of log N(T, e) over all e > 0'
       - scope: D5/03-hamming-golay
         meaning: the 6 x 6 matrix of signs in the generator matrix [I | S] of the extended ternary Golay code
       - scope: C3/13-preconditioning
@@ -3022,6 +3026,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the diameter of the set T for the distance d, as \Delta(T)'
       - scope: N12/08-essential-spectrum
         meaning: the discriminant of a periodic Jacobi operator, the trace of the monodromy over one period, as Delta(E)
       - meaning: the discriminant Delta(f) of a polynomial f
@@ -4812,6 +4818,8 @@ symbols:
     meaning: the number of the distinct prime factors of n
     volume: T1
     local:
+      - scope: P8/10-chaining
+        meaning: 'the modulus of continuity of a path on a countable dense set, as \omega(\delta)'
       - meaning: the clique number of the graph G, the largest size of a clique
         scope: D3
       - meaning: the componentwise backward error omega(y) of an approximate solution y of Ax = b
