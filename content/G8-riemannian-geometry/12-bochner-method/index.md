@@ -8,7 +8,7 @@ In this chapter $R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{
 Level lines of harmonic $1$-forms $\omega$: along each line $\omega = 0$. (a) The form $2 \, dx + dy$ on the flat torus. Opposite sides of the square are glued. (b) A surface of genus $2$ in $\mathbb{R}^3$, seen from above. The lower half is the mirror image. Near the cross point the lines form a saddle: there $\omega = 0$. The second zero is below it.
 :::
 
-Harmonic forms are the shortest closed forms of their classes. The method of Bochner computes the second derivative of their length. The answer contains the Ricci curvature. If $\operatorname{Ric} \ge 0$ on a compact manifold, then each harmonic $1$-form has constant length, and there are at most $n$ independent ones. So curvature bounds a number of topology, the first Betti number. The same method treats Killing fields for $\operatorname{Ric} \le 0$, and it gives a lower bound for the first eigenvalue of the Laplace operator.
+Harmonic forms are the shortest closed forms of their classes. The method of Bochner computes the second derivative of their length. The answer contains the Ricci curvature. If $\operatorname{Ric} \ge 0$ on a compact manifold, then each harmonic $1$-form has constant length, and there are at most $n$ independent ones. So curvature bounds the first Betti number, which belongs to topology. The same method treats Killing fields for $\operatorname{Ric} \le 0$, and it gives a lower bound for the first eigenvalue of the Laplace operator.
 
 ## Goals
 

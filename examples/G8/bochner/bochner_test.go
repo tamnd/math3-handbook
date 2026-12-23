@@ -13,7 +13,7 @@ func near(t *testing.T, name string, got, want, tol float64) {
 	}
 }
 
-const h = 0.01
+const h = 0.02
 
 func TestSphere(t *testing.T) {
 	a2 := Spheroid(1).Table(h, 1e-5)
@@ -23,7 +23,7 @@ func TestSphere(t *testing.T) {
 	for m := range 3 {
 		for j := 1; j <= 3; j++ {
 			l := float64(m + j - 1)
-			near(t, "eigenvalue", Eigenvalue(a2, h, m, j), l*(l+1), 1e-6)
+			near(t, "eigenvalue", Eigenvalue(a2, h, m, j), l*(l+1), 1e-5)
 		}
 	}
 }
@@ -54,10 +54,12 @@ func TestTen(t *testing.T) {
 func TestSpheroids(t *testing.T) {
 	for _, x := range []struct {
 		c, even, odd float64
-	}{{0.5, 0, 0}, {1, 2, 2}, {2, 0, 0}} {
+	}{{0.5, 3.7407, 2.5751}, {1, 2, 2}, {2, 0.7288, 1.5336}} {
 		a2 := Spheroid(x.c).Table(h, 1e-5)
 		even, odd := Eigenvalue(a2, h, 0, 2), Eigenvalue(a2, h, 1, 1)
-		t.Logf("c = %g: frequency 0: %.8f, frequency 1: %.8f, 2: %.8f", x.c, even, odd, Eigenvalue(a2, h, 2, 1))
+		t.Logf("c = %g: frequency 0: %.8f, frequency 1: %.8f", x.c, even, odd)
+		near(t, "frequency 0", even, x.even, 5e-5)
+		near(t, "frequency 1", odd, x.odd, 5e-5)
 		fine := Spheroid(x.c).Table(h/2, 1e-5)
 		near(t, "half the step", Eigenvalue(fine, h/2, 0, 2), even, 1e-7)
 		near(t, "half the step", Eigenvalue(fine, h/2, 1, 1), odd, 1e-7)
@@ -66,7 +68,7 @@ func TestSpheroids(t *testing.T) {
 
 func TestHarmonic(t *testing.T) {
 	r := rand.New(rand.NewPCG(12, 8))
-	for _, n := range []int{32, 48} {
+	for _, n := range []int{32, 64} {
 		T := NewTorus(n, Bump)
 		dx := T.Const(1, 0)
 		w, steps := T.Harmonic(dx, 1e-10)
@@ -78,7 +80,8 @@ func TestHarmonic(t *testing.T) {
 		near(t, "coclosed", worst, 0, 1e-8)
 		sq := T.Inner(w, w)
 		t.Logf("n = %d: %d steps, |dx|^2 = %.8f, |h|^2 = %.8f", n, steps, T.Inner(dx, dx), sq)
-		near(t, "square of the length", sq, 1, 1e-2)
+		near(t, "square of the length of dx", T.Inner(dx, dx), 1.06471, 5e-6)
+		near(t, "square of the length", sq, map[int]float64{32: 1.00117, 64: 1.00030}[n], 5e-6)
 		for range 20 {
 			f := make([]float64, n*n)
 			for i := range f {

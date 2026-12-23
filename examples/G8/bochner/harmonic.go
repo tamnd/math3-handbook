@@ -81,12 +81,11 @@ func (t Torus) Inner(v, w Form) float64 {
 	return sum / float64(len(w.P))
 }
 
+// flux returns the derivative of |w|^2/2 in the numbers P and Q.
 func (t Torus) flux(w Form) Form {
 	f := Form{make([]float64, len(w.P)), make([]float64, len(w.P))}
 	for k := range w.P {
 		r, u := t.next(k)
-		// The node k has the right edge P[k] and the upper edge Q[k]. It is the right end of the edge of l
-		// and the upper end of the edge of d, which are treated from their own nodes.
 		f.P[k] += t.A[k] * w.P[k] / 2
 		f.P[k] += t.A[r] * w.P[k] / 2
 		f.Q[k] += t.C[k] * w.Q[k] / 2

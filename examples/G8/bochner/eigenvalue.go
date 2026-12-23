@@ -41,9 +41,8 @@ func (p Profile) Table(h, eps float64) []float64 {
 
 // region below
 
-// Below counts the eigenvalues less than lam for the angular frequency m. It
-// solves u” = (m^2 - lam A^2) u with u = 1, u' = m at the first pole and
-// counts the zeros of u, with the zero that can follow the end of the table.
+// Below returns the number of eigenvalues less than lam for the frequency m.
+// The slice a2 has A^2 at the times 0, h/2, h, ... and v is the derivative of u.
 func Below(a2 []float64, h, m, lam float64) int {
 	u, v, zeros := 1.0, m, 0
 	for i := 0; i+2 < len(a2); i += 2 {
