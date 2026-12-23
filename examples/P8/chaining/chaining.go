@@ -41,6 +41,7 @@ func Nets(points [][]float64) (order []int, radii []float64) {
 	next := 0
 	for {
 		order = append(order, next)
+		near[next] = 0
 		c := points[next]
 		for i, p := range points {
 			near[i] = min(near[i], Dist(p, c))

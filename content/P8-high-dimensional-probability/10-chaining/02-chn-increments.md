@@ -21,7 +21,7 @@ Then @eq:chn-increments holds with $K = \sqrt{8/3}$ (@thm:sgv-equivalence with $
 ## Four examples
 
 ::: example ex:chn-processes (Where such processes come from)
-*Gaussian processes.* For a centred Gaussian process and its canonical metric $d$ the variable $X_s - X_t$ has the law $\mathcal{N}(0, d(s, t)^2)$, and @eq:chn-exponential is an equality. For Brownian motion on $[0, 1]$ we have $d(s, t) = \sqrt{\lvert s - t \rvert}$.
+*Gaussian processes.* For a centred Gaussian process and its canonical metric $d$ the variable $X_s - X_t$ is Gaussian with the variance $d(s, t)^2$, and @eq:chn-exponential is an equality. For Brownian motion on $[0, 1]$ we have $d(s, t) = \sqrt{\lvert s - t \rvert}$.
 
 *Sums of signs.* Let $T \subset \mathbb{R}^n$ and $X_t = \sum_{i=1}^n \varepsilon_i t_i$ with independent random signs. Since $\cosh u \le e^{u^2/2}$,
 $$ \mathbb{E} e^{\lambda(X_s - X_t)} = \prod_{i=1}^n \cosh(\lambda (s_i - t_i)) \le e^{\lambda^2 \lvert s - t \rvert^2/2} . $$
@@ -48,20 +48,20 @@ This number depends only on the laws of finitely many of the variables. Is it th
 Let $U$ be uniform on $[0, 1]$. For $t \in [0, 1]$ let $X_t = 0$, and let $Y_t = 1$ if $U = t$ and $Y_t = 0$ otherwise. For each fixed $t$ we have $Y_t = X_t$ almost surely. So both processes satisfy @eq:chn-increments with every $K$, and the number @eq:chn-sup-finite is $0$ for both. But $\sup_t Y_t = 1$ for every $\omega$.
 :::
 
-A *version* of $(X_t)$ is a process $(\tilde X_t)$ on the same probability space with $\tilde X_t = X_t$ almost surely for each $t$. We need a version whose paths are determined by countably many points. Let $T_0$ be a countable dense subset of $T$. The process $(\tilde X_t)$ is a **separable process** with the separating set $T_0$ if for every $\omega$ and every $t \in T$ there are points $s_k \in T_0$ with $s_k \to t$ and $\tilde X_{s_k}(\omega) \to \tilde X_t(\omega)$. Then for every $\omega$
-$$ \sup_{t \in T} \tilde X_t = \sup_{t \in T_0} \tilde X_t , $$ {#eq:chn-separable-sup}
-and the right side is a random variable. The process $(Y_t)$ of the example is not separable, because $Y_t = 0$ on $T_0$ for all $\omega$ with $U \notin T_0$.
+A *version* of $(X_t)$ is a process $(\tilde X_t)$ on the same probability space with $\tilde X_t = X_t$ almost surely for each $t$. We need a version whose paths are determined by countably many points. Let $D$ be a countable dense subset of $T$. The process $(\tilde X_t)$ is a **separable process** with the separating set $D$ if for every $\omega$ and every $t \in T$ there are points $s_k \in D$ with $s_k \to t$ and $\tilde X_{s_k}(\omega) \to \tilde X_t(\omega)$. Then for every $\omega$
+$$ \sup_{t \in T} \tilde X_t = \sup_{t \in D} \tilde X_t , $$ {#eq:chn-separable-sup}
+and the right side is a random variable. The process $(Y_t)$ of the example is not separable, because $Y_t = 0$ on $D$ for all $\omega$ with $U \notin D$.
 
 ::: proposition prop:chn-separable (Separable versions) {lean="none: Mathlib has no separable version of a process"}
-Let $T$ have a countable dense subset $T_0$, and let $(X_t)_{t \in T}$ be continuous in probability: $X_{s_k} \to X_t$ in probability if $s_k \to t$. Then there is a version $(\tilde X_t)$ with values in $[-\infty, \infty]$ that is separable with the separating set $T_0$. If the process is centred with sub-Gaussian increments, then $\mathbb{E} \sup_{t \in T} \tilde X_t$ is the number in @eq:chn-sup-finite.
+Let $T$ have a countable dense subset $D$, and let $(X_t)_{t \in T}$ be continuous in probability: $X_{s_k} \to X_t$ in probability if $s_k \to t$. Then there is a version $(\tilde X_t)$ with values in $[-\infty, \infty]$ that is separable with the separating set $D$. If the process is centred with sub-Gaussian increments, then $\mathbb{E} \sup_{t \in T} \tilde X_t$ is the number in @eq:chn-sup-finite.
 :::
 
-A process with sub-Gaussian increments is continuous in probability, because $\mathbb{P}(\lvert X_s - X_t \rvert \ge u) \le 2 e^{-u^2/(K d(s,t))^2}$. The idea of the proof: with probability $1$ the number $X_t$ is a limit of values $X_{s_k}$ with $s_k \in T_0$. On the event of probability $0$ where it is not, we replace $X_t$ by such a limit, which may be infinite. The details are @exr:chn-separable. The section on continuity gives a condition for finite and continuous paths.
+A process with sub-Gaussian increments is continuous in probability, because $\mathbb{P}(\lvert X_s - X_t \rvert \ge u) \le 2 e^{-u^2/(K d(s,t))^2}$. The idea of the proof: with probability $1$ the number $X_t$ is a limit of values $X_{s_k}$ with $s_k \in D$. On the event of probability $0$ where it is not, we replace $X_t$ by such a limit, which may be infinite. The details are @exr:chn-separable. The section on continuity gives a condition for finite and continuous paths.
 
-From now on $\sup_{t \in T} X_t$ means the supremum of a separable version, or the supremum over $T_0$, which is the same. For $\langle g, t \rangle$ and for sums of signs with $T \subset \mathbb{R}^n$ it is the usual supremum, since these paths are continuous.
+From now on $\sup_{t \in T} X_t$ means the supremum of a separable version, or the supremum over $D$, which is the same. For $\langle g, t \rangle$ and for sums of signs with $T \subset \mathbb{R}^n$ it is the usual supremum, since these paths are continuous.
 
 ::: check chk:chn-increments
 1. Let $X_t = t g$ for $t \in \mathbb{R}$, with a standard Gaussian variable $g$. For which distance on $\mathbb{R}$ is @eq:chn-exponential an equality?
 2. The class $\mathcal{F}$ holds $f$ and $f + 1$. What is $X_{f+1} - X_f$ for the empirical process? What does this say about the distance $\lVert f - h \rVert_\infty$?
-3. In @ex:chn-bad-version, find $\mathbb{E} \sup_{t \in T_0} Y_t$ for a countable dense set $T_0$.
+3. In @ex:chn-bad-version, find $\mathbb{E} \sup_{t \in D} Y_t$ for a countable dense set $D$.
 :::
