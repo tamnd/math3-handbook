@@ -1,12 +1,12 @@
 ---
 title: "Đồ thị trên các mặt"
 source: content/D3-graph-theory/12-kuratowski/07-kur-heawood.md
-source_hash: "632faf6b"
+source_hash: "da0fccab"
 translator: agent
 reviewed_by: ""
 ---
 
-Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890], và trên mọi mặt trừ mặt cầu, cận của ông là câu trả lời chính xác. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tôpô nào ngoài các định nghĩa.
+Một đồ thị không phẳng vẫn có thể có một hình vẽ không có điểm cắt trên một mặt khác, chẳng hạn mặt xuyến. Với các cách tô màu trên các mặt như vậy, P. J. Heawood tìm ra một cận năm 1890 [@heawood1890]. Trên mọi mặt đóng trừ chai Klein, cận của ông là câu trả lời chính xác; trên chai Klein nó cho 7, nhưng 6 màu là đủ. Với mặt cầu, cận này là định lý bốn màu, điều mà lập luận của ông không chứng minh được. Mục này mô tả các hình vẽ trên mặt bằng một đối tượng tổ hợp, hệ quay. Nó không cần tôpô nào ngoài các định nghĩa.
 
 ## Hệ quay
 
@@ -100,7 +100,7 @@ $$ (h - 1)\, n \le 2m \le 6n - 12 + 12 g , \qquad \text{nên} \qquad h - 7 \le \
 vì $n \ge h$ và $12 g - 12 \ge 0$. Do đó $h^2 - 7h + 12 \le 12 g$, tức là $(h - 3)(h - 4) \le 12 g$, và $h \le H(g)$.
 :::
 
-Với $g = 0$ bước cuối không đúng, vì $12 g - 12 < 0$, và cận $H(0) = 4$ là định lý bốn màu. Vậy mặt cầu là mặt duy nhất mà lập luận của Heawood không chạm tới sự thật.
+Với $g = 0$ bước cuối không đúng, vì $12 g - 12 < 0$, và cận $H(0) = 4$ là định lý bốn màu. Vậy trong các mặt cầu với $g$ quai, trường hợp $g = 0$ là trường hợp duy nhất mà lập luận của Heawood không chạm tới sự thật.
 
 ::: corollary cor:kur-k7-torus (Bảy màu trên mặt xuyến) {lean="none: needs graphs on the torus; the drawing of K_7 is explicit but long"}
 Các đồ thị trên mặt xuyến 7-tô màu được, và $K_7$ nằm trên mặt xuyến.

@@ -1,7 +1,7 @@
 ---
 title: Đa thức Chebyshev
 source: content/C1-numerical-analysis/04-best-approximation/03-bap-chebyshev.md
-source_hash: "beb2596b"
+source_hash: "25777257"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ với dấu bằng khi $p = 2^{1 - n} T_n$.
 
 Với đa thức nút, định lý cho $\lVert \ell \rVert_\infty \ge 2^{-n}$ với mọi $n + 1$ nút trong $[-1, 1]$. Dấu bằng xảy ra với các không điểm của $T_{n + 1}$, khi đó $\ell = 2^{-n} T_{n + 1}$. Với các nút này, @thm:itp-error cho
 $$ \lVert f - p_n \rVert_\infty \le \frac{\lVert f^{(n + 1)} \rVert_\infty}{2^{n} (n + 1)!} , $$ {#eq:bap-chebyshev-nodes}
-cận tốt nhất có dạng này. Các điểm cực trị $\eta_j$ của Chương 3 cho $\lVert \ell \rVert_\infty = 2^{1 - n}$, kém hơn 2 lần, tức là mất chưa đến một bit. Với các nút cách đều, $\lVert \ell \rVert_\infty$ lớn hơn một thừa số tăng theo hàm mũ của $n$; với $n = 4$, thừa số đó đã là $0.1135/0.0625 = 1.8$. Một phản ví dụ: định lý chỉ nói về chuẩn max. Theo chuẩn 2 trên $[-1, 1]$ với $w = 1$, đa thức monic có chuẩn nhỏ nhất là một bội của đa thức Legendre $P_n$, theo @prop:bap-unique-2-norm.
+cận tốt nhất có dạng này. Các điểm cực trị $\eta_j$ của Chương 3 cho $\lVert \ell \rVert_\infty \le 2^{1 - n}$, kém hơn không quá 2 lần, tức là mất không quá một bit. Với các nút cách đều, $\lVert \ell \rVert_\infty$ lớn hơn một thừa số tăng theo hàm mũ của $n$; với $n = 4$, thừa số đó đã là $0.1135/0.0625 = 1.8$. Một phản ví dụ: định lý chỉ nói về chuẩn max. Theo chuẩn 2 trên $[-1, 1]$ với $w = 1$, đa thức monic có chuẩn nhỏ nhất là một bội của đa thức Legendre $P_n$, theo @prop:bap-unique-2-norm.
 
 ::: pitfall pit:bap-chebyshev-leading
 Bản thân đa thức $T_n$ không phải là monic: hệ số cao nhất của nó là $2^{n - 1}$. Khẳng định "$T_n$ là đa thức nhỏ nhất trên $[-1, 1]$" là sai khi phát biểu như vậy, vì $\lVert T_n \rVert_\infty = 1$ và đa thức không nhỏ hơn. Tính chất cực tiểu so sánh các đa thức monic, hay tương đương, các đa thức có cùng hệ số cao nhất.

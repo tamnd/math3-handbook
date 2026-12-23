@@ -1,7 +1,7 @@
 ---
 title: "Ba bình phương"
 source: content/T5-local-fields/12-hasse-minkowski/06-lhmk-three-squares.md
-source_hash: "37867882"
+source_hash: "ebe685e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $n \geq 1$ là một số nguyên. Khi đó $n = x^2 + y^2 + z^2$ có nghi�
 
 Đây là [[three-square-theorem|định lý ba bình phương]]. T1 đã phát biểu nó (@prop:sqs-three-squares) và chứng minh rằng điều kiện này là cần (@prop:sqs-three-squares-obstruction). Bây giờ ta có thể chứng minh chiều khó. Định lý Hasse-Minkowski cho các số hữu tỉ $x, y, z$. Bổ đề sau biến chúng thành các số nguyên.
 
-::: lemma lem:lhmk-davenport-cassels (Davenport và Cassels)
+::: lemma lem:lhmk-davenport-cassels (Davenport và Cassels) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $Q$ là một dạng toàn phương xác định dương $k$ biến trên $\mathbb{Q}$ với $Q(x) \in \mathbb{Z}$ với mọi $x \in \mathbb{Z}^k$. Giả sử với mỗi $x \in \mathbb{Q}^k$, có $y \in \mathbb{Z}^k$ với
 $$ Q(x - y) < 1 . $$ {#eq:lhmk-near}
 Nếu $Q$ biểu diễn một số nguyên $n \geq 1$ trên $\mathbb{Q}$ thì nó biểu diễn $n$ trên $\mathbb{Z}$.
@@ -66,7 +66,7 @@ và $x' = -(43, 15, 15) + 14(4, 1, 1) = (13, -1, -1)$. Quả thật, $169 + 1 + 
 Bây giờ ta dùng @lem:lhmk-davenport-cassels. Dạng $Q$ xác định dương và có giá trị nguyên trên $\mathbb{Z}^3$. Với $x \in \mathbb{Q}^3$, chọn $y \in \mathbb{Z}^3$ với $\lvert x_i - y_i \rvert \leq \frac12$ với mỗi $i$. Khi đó $Q(x - y) \leq \frac34 < 1$. Vậy $Q$ biểu diễn $n$ trên $\mathbb{Z}$.
 :::
 
-::: corollary cor:lhmk-triangular (Ba số tam giác)
+::: corollary cor:lhmk-triangular (Ba số tam giác) {lean="none: chứng minh cần định lý ba bình phương, mà thư viện này chưa phát biểu"}
 Mỗi số nguyên $n \geq 0$ là tổng của ba số tam giác $\frac{m(m + 1)}2$ với $m \geq 0$.
 :::
 

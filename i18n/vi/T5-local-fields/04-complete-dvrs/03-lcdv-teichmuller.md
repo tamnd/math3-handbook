@@ -1,7 +1,7 @@
 ---
 title: "Đại diện Teichmüller"
 source: content/T5-local-fields/04-complete-dvrs/03-lcdv-teichmuller.md
-source_hash: "406e1473"
+source_hash: "baa2fd6b"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Phần tử $[a]$ được gọi là **đại diện Teichmüller** của $a$. T
 $$ x = \sum_{i \geq 0} [a_i]\pi^i , \qquad a_i \in k , $$ {#eq:lcdv-teichmuller-digits}
 với đúng một dãy $a_0, a_1, a_2, \ldots$
 
-::: corollary cor:lcdv-teichmuller-finite (Trường thặng dư hữu hạn)
+::: corollary cor:lcdv-teichmuller-finite (Trường thặng dư hữu hạn) {lean="none: chứng minh cần giới hạn của các lũy thừa x mũ q mũ n, mà thư viện này chưa phát biểu"}
 Cho $k$ là một trường hữu hạn có $q$ phần tử. Khi đó các $[a]$ với $a \neq 0$ là $q - 1$ căn của đơn vị trong $K$ có cấp nguyên tố cùng nhau với $p$. Với mỗi $x \in \mathcal{O}_K$ trong lớp $a$, ta có $[a] = \lim x^{q^n}$.
 :::
 

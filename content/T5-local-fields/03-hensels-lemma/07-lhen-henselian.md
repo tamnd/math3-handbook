@@ -12,7 +12,7 @@ The lifted root is unique in every local ring. If $b$ and $b + h$ are roots with
 
 Every complete local ring is henselian by @prop:acmp-hensel of A7. The valuation ring of a complete field is henselian by @prop:lhen-newton, for a dense value group too. The ring $\mathbb{Z}_{(p)}$ is not henselian. The polynomial $x^2 + x + p$ has the simple roots $0$ and $-1$ modulo $p$. It has no rational root, because its discriminant $1 - 4p$ is negative.
 
-::: theorem thm:lhen-henselian (Forms of the henselian property)
+::: theorem thm:lhen-henselian (Forms of the henselian property) {lean="none: Mathlib has henselian local rings with the form for simple roots, but not the other forms of the theorem"}
 Let $K$ be a field with a nonarchimedean absolute value and with the valuation ring $\mathcal{O}$. The following are equivalent.
 
 1. $\mathcal{O}$ is henselian.
@@ -53,7 +53,7 @@ So each result of this chapter that follows from Newton's condition for one unkn
 
 ## A henselian ring that is not complete
 
-::: proposition prop:lhen-algebraic (Algebraic $p$-adic integers)
+::: proposition prop:lhen-algebraic (Algebraic $p$-adic integers) {lean="none: the proof is long and is left to a later pass"}
 Let $A$ be the set of all elements of $\mathbb{Z}_p$ that are algebraic over $\mathbb{Q}$. Then $A$ is a henselian discrete valuation ring with maximal ideal $pA$ and residue field $\mathbb{F}_p$, and $A$ is not complete.
 :::
 

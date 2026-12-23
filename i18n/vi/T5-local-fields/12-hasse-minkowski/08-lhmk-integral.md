@@ -1,14 +1,14 @@
 ---
 title: "Dạng trên các số nguyên"
 source: content/T5-local-fields/12-hasse-minkowski/08-lhmk-integral.md
-source_hash: "159b4fb5"
+source_hash: "8b476bba"
 translator: agent
 reviewed_by: ""
 ---
 
 Định lý Hasse-Minkowski nói về các dạng trên một trường. Điều gì còn đúng với các số nguyên? Bây giờ “tại mỗi chỗ” có nghĩa là trên $\mathbb{R}$ và trên các vành $\mathbb{Z}_p$. Hai dạng có hệ số nguyên tương đương trên một vành $R$ nếu một ma trận khả nghịch với các hệ số trong $R$ biến dạng này thành dạng kia. Với các dạng hai biến, T2 có những ví dụ nhỏ nhất.
 
-::: proposition prop:lhmk-genus-example (Tương đương tại mỗi chỗ nhưng không tương đương trên các số nguyên)
+::: proposition prop:lhmk-genus-example (Tương đương tại mỗi chỗ nhưng không tương đương trên các số nguyên) {lean="none: chứng minh cần sự tương đương địa phương của các dạng trên các số nguyên p-adic, mà thư viện này chưa phát biểu"}
 Các dạng
 $$ f = x^2 + xy + 6y^2 \quad \text{và} \quad g = 2x^2 + xy + 3y^2 $$
 tương đương trên $\mathbb{R}$ và trên $\mathbb{Z}_p$ với mỗi số nguyên tố $p$. Chúng tương đương trên $\mathbb{Q}$. Chúng không tương đương trên $\mathbb{Z}$.

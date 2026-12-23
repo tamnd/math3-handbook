@@ -15,7 +15,7 @@ They depend only on $u$ modulo $8$:
 
 The value of $e$ is $0$ on the subgroup $\{1, 5\}$ and $1$ outside of it. The value of $o$ is $0$ on the subgroup $\{1, 7\}$ and $1$ outside of it. Both subgroups have index $2$. So modulo $2$ we have $e(uw) = e(u) + e(w)$ and $o(uw) = o(u) + o(w)$.
 
-::: theorem thm:lqfm-formulas (Formulas for the Hilbert symbol)
+::: theorem thm:lqfm-formulas (Formulas for the Hilbert symbol) {lean="none: the proof needs the square classes of a local field, which this library has not stated yet"}
 1. Let $K$ be a local field whose residue field has an odd number $q$ of elements. Let $a = \pi^\alpha u$ and $b = \pi^\beta w$ with $\alpha, \beta \in \mathbb{Z}$ and units $u, w$. Then
 $$ (a, b) = (-1)^{\alpha\beta\frac{q - 1}2} \left( \frac u\pi \right)^\beta \left( \frac w\pi \right)^\alpha . $$ {#eq:lqfm-odd}
 2. Let $K = \mathbb{Q}_2$, and let $a = 2^\alpha u$ and $b = 2^\beta w$ with units $u, w \in \mathbb{Z}_2^\times$. Then
@@ -81,7 +81,7 @@ In general $(a, a)$ is not $1$. The correct rules are $(a, -a) = 1$ and $(a, a) 
 
 For $\mathbb{Q}_p$ we do not need the theorem of Chapter 7. The formulas can be found from the squares, and they show that the symbol is multiplicative.
 
-::: proposition prop:lqfm-direct (A direct proof for $\mathbb{Q}_p$)
+::: proposition prop:lqfm-direct (A direct proof for $\mathbb{Q}_p$) {lean="none: the proof needs the unit forms and the squares of the p-adic numbers, which this library has not stated yet"}
 The formula @eq:lqfm-odd for a local field with odd $q$ and the formula @eq:lqfm-two for $\mathbb{Q}_2$ follow from @prop:lqfm-norm, @prop:lqfm-unimodular and the description of the squares. For $\mathbb{Q}_p$ this is @prop:padl-squares. They imply the statement of @thm:lqfm-symbol for these fields.
 :::
 

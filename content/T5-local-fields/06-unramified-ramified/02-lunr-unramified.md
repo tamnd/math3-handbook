@@ -10,7 +10,7 @@ If $k$ is perfect, for example finite, then the second condition holds always. B
 
 Such an extension is easy to construct. Take a separable irreducible polynomial over $k$ and lift its coefficients to $\mathcal{O}_K$ in any way. The surprise is that the choice of the lift has no influence on the field.
 
-::: theorem thm:lunr-unramified (Unramified extensions and residue fields)
+::: theorem thm:lunr-unramified (Unramified extensions and residue fields) {lean="none: Mathlib has unramified algebras, but not the lift of a residue extension to an unramified extension"}
 Let $K$ be complete with a discrete valuation and the residue field $k$.
 
 1. For each finite separable extension $\ell/k$ there is an unramified extension $L/K$ whose residue field is isomorphic to $\ell$ over $k$.
@@ -32,7 +32,7 @@ A homomorphism $\sigma \colon L \to M$ over $K$ is given by a root $b = \sigma(a
 
 The theorem says that the unramified extensions of $K$ and the separable extensions of $k$ are the same, with all their homomorphisms. Here are the consequences that we use most.
 
-::: corollary cor:lunr-galois (Uniqueness and automorphisms)
+::: corollary cor:lunr-galois (Uniqueness and automorphisms) {lean="none: the proof needs the correspondence between unramified extensions and residue extensions, which Mathlib does not have"}
 Let $L$ and $L'$ be finite unramified extensions of $K$ with the residue fields $\ell$ and $\ell'$.
 
 1. $L$ and $L'$ are isomorphic over $K$ if and only if $\ell$ and $\ell'$ are isomorphic over $k$.

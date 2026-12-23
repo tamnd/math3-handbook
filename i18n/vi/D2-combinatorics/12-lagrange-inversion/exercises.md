@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/D2-combinatorics/12-lagrange-inversion/exercises.md
-source_hash: "9d2d8edf"
+source_hash: "7d173702"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,5 +110,5 @@ R. M. Corless và các đồng tác giả đặt tên cho hàm W Lambert và t�
 :::
 
 ::: exercise exr:lgi-progeny {level=4 source=dwass1969}
-Đọc bài báo của Dwass và bài báo năm 1949 của Otter [@otter1949]. Chứng minh @eq:lgi-critical cho một phân phối số con tới hạn có phương sai hữu hạn từ định lý giới hạn địa phương. Sau đó chứng tỏ rằng một quá trình siêu tới hạn, với điều kiện tuyệt chủng, là một quá trình dưới tới hạn với hàm sinh xác suất của số con $\phi(qw)/q$, trong đó $q$ là xác suất tuyệt chủng.
+Đọc bài báo của Dwass và bài báo năm 1949 của Otter [@otter1949]. Chứng minh @eq:lgi-critical cho một phân phối số con tới hạn có phương sai hữu hạn $\sigma^2 > 0$ mà không tập trung trên một lưới $d\mathbb{Z}$ với $d > 1$, từ định lý giới hạn địa phương. Sau đó chứng tỏ rằng một quá trình siêu tới hạn có $p_0 > 0$, với điều kiện tuyệt chủng, là một quá trình dưới tới hạn với hàm sinh xác suất của số con $\phi(qw)/q$, trong đó $q$ là xác suất tuyệt chủng.
 :::

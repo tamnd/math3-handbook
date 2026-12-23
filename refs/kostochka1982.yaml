@@ -1,0 +1,12 @@
+key: kostochka1982
+type: article
+authors: [A. V. Kostochka]
+title: A class of constructions for Turán's (3,4)-problem
+journal: Combinatorica
+volume: 2
+number: 2
+year: 1982
+pages: 187-192
+doi: 10.1007/BF02579317
+open: false
+note: Gives many hypergraphs without a complete hypergraph on 4 vertices that have as many edges as Turán's construction.

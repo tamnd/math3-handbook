@@ -1,14 +1,14 @@
 ---
 title: "Vành hoàn chỉnh"
 source: content/T5-local-fields/09-witt-vectors/05-lwit-perfect.md
-source_hash: "9b5eca1e"
+source_hash: "a2781c29"
 translator: agent
 reviewed_by: ""
 ---
 
 Một vành $A$ có đặc số $p$ là *hoàn chỉnh* nếu ánh xạ Frobenius $a \mapsto a^p$ là song ánh trên $A$. Khi đó mỗi $a \in A$ có đúng một căn bậc $p^n$ trong $A$, ký hiệu là $a^{1/p^n}$. Các trường hoàn chỉnh có đặc số $p$ là hoàn chỉnh theo nghĩa này. Vành các đa thức trên $\mathbb{F}_p$ theo $t$, $t^{1/p}$, $t^{1/p^2}, \ldots$ cũng vậy. Với các vành như thế, ta biết rõ vành $W(A)$.
 
-::: theorem thm:lwit-perfect (Vectơ Witt trên một vành hoàn chỉnh)
+::: theorem thm:lwit-perfect (Vectơ Witt trên một vành hoàn chỉnh) {lean="none: Mathlib có vectơ Witt của một trường hoàn thiện như một vành định giá rời rạc, nhưng không có trường hợp một vành hoàn thiện"}
 Cho $A$ là một vành hoàn chỉnh có đặc số $p$.
 
 1. Phần tử $p$ không phải là ước của không trong $W(A)$.
@@ -26,13 +26,13 @@ Với phần 4, đặt $b = x_i^{1/p^i}$. Khi đó $V^i[x_i] = V^iF^i([b]) = p^i
 
 Lấy giới hạn, ta được $x = \sum_{i \geq 0} [x_i^{1/p^i}]p^i$. Đây chính là các tọa độ trong @eq:lwit-coordinates. Ta đặt tên cho các vành có ba tính chất này của $W(A)$.
 
-::: definition def:lwit-strict (p-vành ngặt)
+::: definition def:lwit-strict (p-vành ngặt) {lean="none: thư viện này chưa có p-vành ngặt"}
 Một vành $B$ là một **p-vành ngặt** nếu $p$ không phải là ước của không trong $B$, ánh xạ $B \to \varprojlim B/p^nB$ là song ánh, và $B/pB$ là một vành hoàn chỉnh có đặc số $p$.
 :::
 
 Vậy $W(A)$ là một $p$-vành ngặt với mỗi vành hoàn chỉnh $A$ có đặc số $p$. Ta sẽ chứng tỏ rằng không có $p$-vành ngặt nào khác, và rằng ta có thể nâng các ánh xạ. Để dùng về sau, ta xét vành đích với một lọc tổng quát hơn.
 
-::: theorem thm:lwit-universal (Nâng các ánh xạ lên các vectơ Witt)
+::: theorem thm:lwit-universal (Nâng các ánh xạ lên các vectơ Witt) {lean="none: Mathlib không có tính chất phổ dụng của vectơ Witt của một vành hoàn thiện"}
 Cho $A$ là một vành hoàn chỉnh có đặc số $p$. Cho $B$ là một vành với một iđêan $J$ sao cho $p \in J$ và ánh xạ $B \to \varprojlim B/J^n$ là song ánh. Cho $h: A \to B/J$ là một đồng cấu vành.
 
 1. Có đúng một đồng cấu vành $H: W(A) \to B$ sao cho $H(x)$ nằm trong lớp $h(x_0)$ modulo $J$ với mọi $x \in W(A)$.

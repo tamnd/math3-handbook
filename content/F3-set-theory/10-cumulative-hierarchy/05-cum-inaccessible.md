@@ -11,7 +11,7 @@ A cardinal $\kappa$ is an **inaccessible cardinal** if it is uncountable, regula
 ::: lean def:cum-inaccessible
 :::
 
-The cardinal $\aleph_0$ is regular and a strong limit, but it is countable; the definition asks for more. Under the generalized continuum hypothesis, $2^\mu = \mu^+$, so a strong limit is a limit cardinal. Without it, a cardinal that is regular and a limit, but maybe not a strong limit, is called *weakly inaccessible*.
+The cardinal $\aleph_0$ is regular and a strong limit, but it is countable; the definition asks for more. Under the generalized continuum hypothesis, $2^\mu = \mu^+$ for each infinite $\mu$, so every limit cardinal is a strong limit. Without it, an uncountable cardinal that is regular and a limit, but maybe not a strong limit, is called *weakly inaccessible*.
 
 *The stages below an inaccessible are small.* Let $\kappa$ be inaccessible. We show that $|V_\alpha| < \kappa$ for each $\alpha < \kappa$, by induction on $\alpha$. For $\alpha = 0$, the stage is empty. If $|V_\alpha| = \mu < \kappa$, then $|V_{\alpha + 1}| = 2^\mu < \kappa$, since $\kappa$ is a strong limit. If $\alpha < \kappa$ is a limit, then $V_\alpha$ is a union of $|\alpha| < \kappa$ sets, each of size less than $\kappa$. The sizes have a supremum below $\kappa$ (@lem:cof-bounded), so the union has size less than $\kappa$ by @thm:crd-union-bound. Each $x \in V_\kappa$ is in some $V_\alpha$ with $\alpha < \kappa$, so $x \subseteq V_\alpha$ and $|x| < \kappa$. Finally, $V_\kappa$ is a union of $\kappa$ sets of size less than $\kappa$, and it includes $\kappa$, so $|V_\kappa| = \kappa$.
 

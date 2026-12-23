@@ -1,0 +1,12 @@
+key: bollobaserdos1973
+type: article
+authors: [B. Bollobás, P. Erdős]
+title: On the structure of edge graphs
+journal: Bulletin of the London Mathematical Society
+volume: 5
+number: 3
+year: 1973
+pages: 317-321
+doi: 10.1112/blms/5.3.317
+open: false
+note: Shows that the parts in the theorem of Erdős and Stone can have size of order log n.

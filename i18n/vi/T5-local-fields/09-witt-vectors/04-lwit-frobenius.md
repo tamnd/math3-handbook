@@ -1,7 +1,7 @@
 ---
 title: "Frobenius và Verschiebung"
 source: content/T5-local-fields/09-witt-vectors/04-lwit-frobenius.md
-source_hash: "70872b2d"
+source_hash: "d3f04d96"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Từ này là tiếng Đức và có nghĩa là "phép dịch". Ta có
 $$ w_0(Vx) = 0 , \qquad w_n(Vx) = \sum_{i = 1}^{n} p^ix_{i - 1}^{p^{n - i}} = p\,w_{n - 1}(x) \quad (n \geq 1) . $$ {#eq:lwit-ghost-v}
 Để dịch sang trái, ta cần các đa thức $f_n$ với $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1})$.
 
-::: lemma lem:lwit-frobenius (Các đa thức của Frobenius)
+::: lemma lem:lwit-frobenius (Các đa thức của Frobenius) {lean="none: Mathlib có các đa thức Frobenius, nhưng không có tính duy nhất và các số hạng đầu của chúng"}
 Có đúng một dãy đa thức $f_n \in \mathbb{Z}[X_0, \dots, X_{n + 1}]$, $n \geq 0$, sao cho
 $$ w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1}) \qquad \text{với mọi } n \geq 0 . $$ {#eq:lwit-frobenius-polynomials}
 Ta có $f_0 = X_0^p + pX_1$, và $f_n \equiv X_n^p \pmod p$ với mọi $n$.

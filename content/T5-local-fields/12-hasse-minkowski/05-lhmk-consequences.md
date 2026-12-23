@@ -4,7 +4,7 @@ title: Consequences
 
 A theorem on zeros is also a theorem on values and on equivalence. We draw these conclusions for $\mathbb{Q}$ now. In this section all forms are nondegenerate.
 
-::: corollary cor:lhmk-meyer (Meyer's theorem)
+::: corollary cor:lhmk-meyer (Meyer's theorem) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 Let $Q$ be a quadratic form of rank $n \geq 5$ over $\mathbb{Q}$ that takes positive and negative values. Then $Q$ has a zero over $\mathbb{Q}$.
 :::
 
@@ -14,7 +14,7 @@ Over $\mathbb{R}$ there is a zero because $Q$ is indefinite. Over each $\mathbb{
 
 **Meyer's theorem** was known before the theorem of Hasse and Minkowski. It says that the finite places do no harm from five variables on. The bound $5$ is best: $x^2 + y^2 + z^2 - 7w^2$ is indefinite and has no zero, by @ex:lhmk-one-bad-place.
 
-::: corollary cor:lhmk-represents (Values)
+::: corollary cor:lhmk-represents (Values) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 Let $Q$ be a form over $\mathbb{Q}$ and $a \in \mathbb{Q}^\times$. Then $Q$ represents $a$ over $\mathbb{Q}$ if and only if $Q$ represents $a$ over $\mathbb{Q}_v$ for each place $v$.
 :::
 
@@ -24,7 +24,7 @@ By @cor:lqfm-represents this is a statement on the zeros of $Q \perp \langle -a 
 
 ## Equivalence
 
-::: theorem thm:lhmk-equivalence (Equivalence at all places)
+::: theorem thm:lhmk-equivalence (Equivalence at all places) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 Let $Q$ and $Q'$ be forms of the same rank over $\mathbb{Q}$. They are equivalent over $\mathbb{Q}$ if and only if they are equivalent over $\mathbb{Q}_v$ for each place $v$.
 :::
 
@@ -47,7 +47,7 @@ It is enough to know $d(Q)$ in $\mathbb{Q}^\times/\mathbb{Q}^{\times 2}$, since 
 
 There are relations between the invariants. The signs $\varepsilon_v$ have the product $1$, because they are products of symbols. The next theorem says that this is the only relation between different places.
 
-::: theorem thm:lhmk-existence (Forms with given invariants)
+::: theorem thm:lhmk-existence (Forms with given invariants) {lean="none: the proof needs the Hasse-Minkowski theorem, which Mathlib does not have"}
 Let $n \geq 1$, $d \in \mathbb{Q}^\times$, $r, s \geq 0$ with $r + s = n$, and let $\varepsilon_v \in \{1, -1\}$ for each place $v$. There is a form over $\mathbb{Q}$ of rank $n$ with discriminant $d$, signature $(r, s)$ and Hasse invariants $\varepsilon_v$ if and only if the following conditions hold:
 
 1. almost all $\varepsilon_v$ are $1$, and $\prod_v \varepsilon_v = 1$;

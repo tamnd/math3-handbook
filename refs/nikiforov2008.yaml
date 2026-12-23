@@ -1,0 +1,12 @@
+key: nikiforov2008
+type: article
+authors: [V. Nikiforov]
+title: Graphs with many r-cliques have large complete r-partite subgraphs
+journal: Bulletin of the London Mathematical Society
+volume: 40
+number: 1
+year: 2008
+pages: 23-25
+doi: 10.1112/blms/bdm093
+open: false
+note: A short proof that many cliques give complete multipartite subgraphs with parts of size of order log n.

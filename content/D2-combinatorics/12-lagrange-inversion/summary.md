@@ -8,7 +8,7 @@ title: Summary
 - The $m$-ary trees with $n$ internal nodes number $C^{(m)}_n = \frac{1}{(m - 1)n + 1}\binom{mn}{n}$, the Fuss-Catalan numbers. A uniform random plane tree comes from a uniform word and its good rotation.
 - From $T = x \, e^T$: there are $n^{n-1}$ rooted labelled trees on $[n]$, $n^{n-2}$ trees, $k \, n^{n-k-1}$ forests with the roots $1, \dots, k$, and $\binom{n-2}{d_1 - 1, \dots, d_n - 1}$ trees with the degrees $d_i$.
 - The Lagrange-Bürmann formula: $[x^n] \, H(T) = \frac{1}{n}[w^{n-1}] \, H'(w)\phi(w)^n$, and $[x^n] \, H(T)/(1 - x\phi'(T)) = [w^n] \, H(w)\phi(w)^n$. It gives the $n^n$ mappings, the connected mappings, Abel's identity and the series $W(x) = \sum_n (-n)^{n-1} x^n/n!$ of the Lambert W function.
-- The size $N$ of a Galton-Watson tree has the pgf $T = x \, \phi(T)$, and Dwass's formula $\mathbb{P}(N = n) = \frac{k}{n}\mathbb{P}(S_n = n - k)$ is Lagrange's formula. In the critical case $\mathbb{P}(N = n) \sim n^{-3/2}/(\sigma\sqrt{2\pi})$, and the geometric law conditioned on $N = n$ gives a uniform plane tree.
+- The size $N$ of a Galton-Watson tree has the pgf $T = x \, \phi(T)$, and Dwass's formula $\mathbb{P}(N = n) = \frac{k}{n}\mathbb{P}(S_n = n - k)$ is Lagrange's formula. For a critical law with a finite variance $\sigma^2 > 0$ that is not concentrated on a lattice $d\mathbb{Z}$ with $d > 1$, we have $\mathbb{P}(N = n) \sim n^{-3/2}/(\sigma\sqrt{2\pi})$. The geometric law conditioned on $N = n$ gives a uniform plane tree.
 
 ## Symbols
 

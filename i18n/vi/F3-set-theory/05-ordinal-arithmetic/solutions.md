@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-set-theory/05-ordinal-arithmetic/solutions.md
-source_hash: "410e2ec5"
+source_hash: "4fa8cec3"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:oar-addition
 1. $2 + \omega = \omega$, $\omega + 2$ đã ở dạng chuẩn, và $(\omega + 2) + \omega = \omega + (2 + \omega) = \omega \cdot 2$.
 2. Ví dụ $\alpha = \omega + 1$ và $\beta = \omega + 2$: cả $\alpha + \omega$ và $\beta + \omega$ đều là $\omega \cdot 2$. Hai số thứ tự khác nhau bất kỳ $\omega \cdot n + k$ và $\omega \cdot n + k'$ với $n \ge 1$ cũng dùng được theo cùng cách.
-3. Vẽ bản sao thứ nhất của $\omega$ tại $1 - \tfrac{1}{n + 1}$ trong $[0, \tfrac{1}{2})$ và bản sao thứ hai trong $[\tfrac{1}{2}, 1)$. Điểm $(1, 0)$, điểm đầu tiên của bản sao thứ hai, có toàn bộ bản sao thứ nhất ở dưới nó và không có điểm nào ngay dưới nó. Nó đại diện cho số thứ tự $\omega$.
+3. Vẽ bản sao thứ nhất của $\omega$ tại các điểm $\tfrac{1}{2} \bigl( 1 - \tfrac{1}{n + 1} \bigr)$ trong $[0, \tfrac{1}{2})$ và bản sao thứ hai trong $[\tfrac{1}{2}, 1)$. Điểm $(1, 0)$, điểm đầu tiên của bản sao thứ hai, có toàn bộ bản sao thứ nhất ở dưới nó và không có điểm nào ngay dưới nó. Nó đại diện cho số thứ tự $\omega$.
 :::
 
 ::: answer chk:oar-multiplication

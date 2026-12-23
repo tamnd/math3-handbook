@@ -1,14 +1,14 @@
 ---
 title: "Mở rộng không phân nhánh của trường địa phương"
 source: content/T5-local-fields/06-unramified-ramified/03-lunr-local.md
-source_hash: "dd0e6f17"
+source_hash: "d07b2f48"
 translator: agent
 reviewed_by: ""
 ---
 
 Trong mục này, $K$ là một trường địa phương và $k = \mathbb{F}_q$. Một trường hữu hạn có đúng một mở rộng với mỗi bậc, và mở rộng này được sinh bởi các căn của đơn vị. Định lý của mục trước chuyển điều này sang $K$.
 
-::: corollary cor:lunr-each-degree (Với mỗi bậc có đúng một mở rộng không phân nhánh)
+::: corollary cor:lunr-each-degree (Với mỗi bậc có đúng một mở rộng không phân nhánh) {lean="none: chứng minh cần tương ứng giữa các mở rộng không phân nhánh và các mở rộng thặng dư, mà Mathlib không có"}
 Cho $n \geq 1$.
 
 1. Trong $\bar K$ có đúng một mở rộng không phân nhánh $K_n$ của $K$ có bậc $n$. Ta có $K_n = K(\zeta)$ với mọi căn của đơn vị $\zeta$ có cấp $q^n - 1$.
@@ -57,7 +57,7 @@ và rút gọn của nó là $x^3 + x + 1$. Bản thân đa thức $x^3 + x + 1$
 
 Đặt $L = K_n$. Chuẩn của một phần tử khả nghịch của $L$ là một phần tử khả nghịch của $K$. Có phải mọi phần tử khả nghịch của $K$ đều là chuẩn không? Trong một mở rộng phân nhánh, điều này sai: trường $\mathbb{Q}_3(\sqrt3)$ có các chuẩn $a^2 - 3b^2$, và một phần tử khả nghịch có dạng này đồng dư với $1$ modulo $3$. Trong một mở rộng không phân nhánh, điều này đúng, trên từng mức của lọc.
 
-::: proposition prop:lunr-norm-units (Chuẩn của các phần tử khả nghịch trong trường hợp không phân nhánh)
+::: proposition prop:lunr-norm-units (Chuẩn của các phần tử khả nghịch trong trường hợp không phân nhánh) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $K$ là một trường địa phương và đặt $L = K_n$. Khi đó
 $$ N_{L/K}(U_L^{(i)}) = U_K^{(i)} \quad \text{với mọi } i \geq 0 . $$ {#eq:lunr-norm-units}
 Một phần tử $x \in K^\times$ là chuẩn của một phần tử của $L^\times$ khi và chỉ khi $n$ là ước của $v_K(x)$. Do đó nhóm chuẩn có chỉ số $n$ trong $K^\times$.

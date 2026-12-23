@@ -6,7 +6,7 @@ Let $K$ be complete for a discrete valuation, of characteristic $0$, with a [[pe
 $$ [a] + [b] = [a + b] + p[c] + p^2[d] + \cdots $$ {#eq:lwit-first-carry}
 with $c, d, \ldots \in k$. What is $c$?
 
-::: proposition prop:lwit-carry (The first carry)
+::: proposition prop:lwit-carry (The first carry) {lean="none: the statement uses the first carry of the opening, which this library has not stated yet"}
 Let $\alpha, \beta \in k$ be the $p$-th roots of $a$ and $b$. Then the element $c$ in @eq:lwit-first-carry is
 $$ c = - \sum_{i = 1}^{p - 1} \frac1p\binom pi\, \alpha^i\beta^{p - i} . $$ {#eq:lwit-carry}
 :::

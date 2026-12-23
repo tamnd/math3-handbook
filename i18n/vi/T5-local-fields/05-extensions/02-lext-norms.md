@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn trên một không gian vectơ"
 source: content/T5-local-fields/05-extensions/02-lext-norms.md
-source_hash: "12fa9820"
+source_hash: "4b02e9dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ $$ \lVert (x, y) \rVert' = \max(\lvert x \rvert, 3\lvert x - y \rvert) , \qquad 
 Hình vuông $\frac13\mathbb{Z}_3 \times \frac13\mathbb{Z}_3$, được các lớp modulo $3$ chia thành $81$ ô vuông. Hình cầu đơn vị của chuẩn cực đại là $\mathbb{Z}_3 \times \mathbb{Z}_3$ và gồm $9$ ô. Hình cầu đơn vị của $\lVert (x, y) \rVert'$ gồm $3$ ô với $x \in \mathbb{Z}_3$ và $x \equiv y \pmod 3$. Nó chứa hình cầu $3\mathbb{Z}_3 \times 3\mathbb{Z}_3$ (ô dưới cùng bên trái) của chuẩn cực đại.
 :::
 
-::: corollary cor:lext-unique (Nhiều nhất một cách thác triển)
+::: corollary cor:lext-unique (Nhiều nhất một cách thác triển) {lean="none: Mathlib có tính duy nhất của chuẩn phổ trong các chuẩn nhân lũy thừa, nhưng không có dạng của hệ quả cho giá trị tuyệt đối trên mọi mở rộng"}
 Cho $K$ là một trường đầy đủ có giá trị tuyệt đối, và cho $L$ là một mở rộng hữu hạn của $K$.
 
 1. Có nhiều nhất một giá trị tuyệt đối trên $L$ thác triển giá trị tuyệt đối của $K$, và $L$ đầy đủ đối với nó.

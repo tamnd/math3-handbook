@@ -8,7 +8,7 @@ All places are of the same kind. The substitution $t \mapsto \frac1t$ is an auto
 
 Now we look at quadratic extensions for odd $q$. Each of them is $F(\sqrt g)$ with a squarefree polynomial $g \in A$, because we may multiply $g$ by squares. We want to know what happens over each place. For $\mathbb{Q}(\sqrt m)$ the answer has a special case at the prime $2$. Here there is no such case.
 
-::: proposition prop:lpos-quadratic (Places in a quadratic extension)
+::: proposition prop:lpos-quadratic (Places in a quadratic extension) {lean="none: Mathlib has no places of a quadratic extension of a rational function field"}
 Let $q$ be odd, and let $g \in A$ be squarefree of degree $n \geq 1$ with the leading coefficient $c$. Let $L = F(\sqrt g)$.
 
 1. If $P \mid g$, then there is one place of $L$ over $P$. It is ramified with $e = 2$.

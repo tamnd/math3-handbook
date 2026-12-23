@@ -37,7 +37,7 @@ func Structure(p, size int, phi func(x, y Poly) Poly) ([]Poly, error) {
 
 Here `Ghost(p, n, f)` is $w_n(f_0, \dots, f_n)$, and a missing $f_n$ counts as $0$. How large are the results? Give the variables $X_i$ and $Y_i$ the weight $p^i$. The weight of a monomial is the sum of the weights of its factors.
 
-::: proposition prop:lwit-weight (Weight and degree of $S_n$)
+::: proposition prop:lwit-weight (Weight and degree of $S_n$) {lean="none: the proof is long and is left to a later pass"}
 All monomials of $S_n$ have the weight $p^n$. For $n \geq 1$ the coefficient of $X_0^{p^n - 1}Y_0$ in $S_n$ is $-1$. So $S_n$ has the degree $p^n$.
 :::
 

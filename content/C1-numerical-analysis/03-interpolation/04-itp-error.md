@@ -37,12 +37,12 @@ For $e^{x}$ on $[0, 1]$ with $n = 4$, @eq:itp-error-bound and the proposition gi
 The bound of @prop:itp-ell-equispaced comes from the end gaps. In the middle, $\lvert \ell \rvert$ is much smaller, as @fig:itp-node-polynomial shows for 12 nodes.
 
 ::: figure fig:itp-node-polynomial {fig=c1-itp-node-polynomial width=0.9}
-The size $\lvert \ell(x) \rvert$ of the node polynomial on $[-1, 1]$, on a scale of powers of ten, for 12 equally spaced nodes (black) and 12 Chebyshev points (accent). The equispaced arches rise from $3 \cdot 10^{-5}$ in the middle to $6 \cdot 10^{-3}$ in the end gaps. The Chebyshev arches all reach $2^{-10} \approx 10^{-3}$.
+The size $\lvert \ell(x) \rvert$ of the node polynomial on $[-1, 1]$, on a scale of powers of ten, for 12 equally spaced nodes (black) and 12 Chebyshev points (accent). The equispaced arches rise from $3 \cdot 10^{-5}$ in the middle to $6 \cdot 10^{-3}$ in the end gaps. The highest Chebyshev arch, in the middle, reaches $2^{-10} \approx 10^{-3}$, and the arches get lower toward the ends.
 :::
 
 Potential theory makes this exact [@trefethen2019, Chapter 12]. For $n + 1$ equispaced nodes in $[-1, 1]$ and $x$ between nodes, $\lvert \ell(x) \rvert$ behaves like $e^{n \phi(x)}$ with
 $$ \phi(x) = \frac{1}{2} \int_{-1}^{1} \log \lvert x - t \rvert \, dt = \frac{(1 + x) \log(1 + x) + (1 - x) \log(1 - x)}{2} - 1 . $$
-So $\phi(0) = -1$ and $\phi(\pm 1) = \log 2 - 1$: the end gaps beat the middle by a factor near $2^{n}$. The same formula with complex $x$ gives the region where $f$ must be analytic. Interpolation on equispaced nodes converges at $x$ when $f$ is analytic inside the level curve of $\phi$ through $x$. Runge's function has poles at $\pm i/5$, with $\phi(i/5) = \phi(0.7267)$. So its interpolants converge for $\lvert x \rvert < 0.7267$ and diverge beyond. For Chebyshev points the corresponding potential is constant on $[-1, 1]$, and all arches have the same height.
+So $\phi(0) = -1$ and $\phi(\pm 1) = \log 2 - 1$: the end gaps beat the middle by a factor near $2^{n}$. The same formula with complex $x$ gives the region where $f$ must be analytic. Interpolation on equispaced nodes converges at $x$ when $f$ is analytic inside the level curve of $\phi$ through $x$. Runge's function has poles at $\pm i/5$, with $\phi(i/5) = \phi(0.7267)$. So its interpolants converge for $\lvert x \rvert < 0.7267$ and diverge beyond. For Chebyshev points the corresponding potential is constant on $[-1, 1]$. So no arch beats another by a factor that grows exponentially with $n$, and $\lvert \ell(x) \rvert \le 2^{1 - n}$ everywhere.
 
 ::: pitfall pit:itp-error-unknown
 The bound @eq:itp-error-bound needs $\lVert f^{(n + 1)} \rVert_\infty$, which is rarely known. Do not read a small $\lVert \ell \rVert_\infty$ as a small error: the derivatives of order $n + 1$ can grow faster than $(n + 1)!$, as for Runge's function.

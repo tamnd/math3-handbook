@@ -5643,3 +5643,44 @@
     vi: thuật toán Guruswami-Sudan
   home: D5/13-list-decoding/06-ldec-gs
   prerequisites: [sudan-algorithm, point-multiplicity]
+# D7 Extremal Combinatorics
+# Chapter 2 The Erdős-Stone-Simonovits theorem
+- id: hypergraph-turan-density
+  term:
+    en: Turán density of a hypergraph
+    vi: mật độ Turán của siêu đồ thị
+  forms:
+    en: [Turán densities of hypergraphs]
+    vi: [các mật độ Turán của siêu đồ thị]
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [turan-density, uniform-hypergraph]
+- id: supersaturation
+  term:
+    en: supersaturation
+    vi: siêu bão hòa
+  home: D7/02-erdos-stone-simonovits/02-esst-density
+  prerequisites: [hypergraph-turan-density]
+- id: complete-partite-hypergraph
+  term:
+    en: complete k-partite hypergraph
+    vi: siêu đồ thị k-phần đầy đủ
+  forms:
+    en: [complete k-partite hypergraphs]
+    vi: [các siêu đồ thị k-phần đầy đủ]
+  home: D7/02-erdos-stone-simonovits/03-esst-partite
+  prerequisites: [uniform-hypergraph, complete-multipartite-graph]
+- id: erdos-stone-theorem
+  term:
+    en: Erdős-Stone theorem
+    vi: định lý Erdős-Stone
+  home: D7/02-erdos-stone-simonovits/04-esst-blowup
+  prerequisites: [supersaturation, complete-partite-hypergraph, turan-graph]
+- id: hypergraph-jump
+  term:
+    en: jump
+    vi: điểm nhảy
+  forms:
+    en: [jumps]
+    vi: [các điểm nhảy]
+  home: D7/02-erdos-stone-simonovits/08-esst-jumps
+  prerequisites: [hypergraph-turan-density]

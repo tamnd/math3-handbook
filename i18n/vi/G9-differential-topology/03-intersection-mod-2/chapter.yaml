@@ -1,0 +1,9 @@
+title: Bậc và số giao modulo 2
+budget: 28
+concepts: [mod-2-intersection-number, one-sided-curve, mod-2-winding-number, separation-theorem-for-hypersurfaces]
+figures: [g9-mint-opening, g9-mint-homotopy, g9-mint-boundary, g9-mint-mobius, g9-mint-projective, g9-mint-winding, g9-mint-odd-map, g9-mint-ray]
+sources: [guillemin1974, milnor1965, bredon1993, matousek2003, brouwer1911, brouwer1911c, brouwer1912, borsuk1933, lefschetz1926, jordan1887, samelson1969, mathlib2026]
+source: content/G9-differential-topology/03-intersection-mod-2/chapter.yaml
+source_hash: "6f314e1d"
+translator: agent
+reviewed_by: ""

@@ -166,7 +166,7 @@ theorem exists_ready {α : Type} [Finite α] (uses : α → α → Prop)
   exact hmin a ha hab
 ```
 
-The relation `Relation.TransGen uses` is transitive, and `acyclic` says that it is irreflexive. On a finite type such a relation is well founded by `Finite.wellFounded_of_trans_of_irrefl`, and `WellFounded.mono` passes this to `uses`, which is contained in it. Then `WellFounded.has_min` gives a node `b` outside `done` such that no node outside `done` uses it. This is the walk of the proof on paper, in a form that Mathlib has already done.
+The relation `Relation.TransGen uses` is transitive, and `acyclic` says that it is irreflexive. On a finite type such a relation is well founded by `Finite.wellFounded_of_trans_of_irrefl`, and `WellFounded.mono` passes this to `uses`, which is contained in it. Then `WellFounded.has_min` gives a node `b` outside `done` such that `b` uses no node outside `done`. This is the walk of the proof on paper, in a form that Mathlib has already done.
 :::
 
 ::: solution exr:blue-two-nodes

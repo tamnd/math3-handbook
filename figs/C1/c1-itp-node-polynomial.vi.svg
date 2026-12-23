@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="143.91pt" viewBox="0 0 378.1 143.91">
 <!-- figure c1-itp-node-polynomial from figs/C1/c1-itp-node-polynomial.py, function nodep; fig:itp-node-polynomial -->
-<metadata id="m3-figure">{"name": "c1-itp-node-polynomial", "source": "figs/C1/c1-itp-node-polynomial.py", "function": "nodep", "labels": ["fig:itp-node-polynomial"], "sha256": "08da2a81d0015f1a24d0ef6f2f181004e67b612b1045e16a6654818c392b892e", "alt": "A plot over x from -1 to 1 of the size of the node polynomial on a scale of powers of ten from 10^-7 to 10^-2. The black curve, for 12 equally spaced points, dips to 0 at each point; its arches are low in the middle, near 3 times 10^-5, and rise to about 6 times 10^-3 in the end gaps. The accent curve, for 12 Chebyshev points, has arches of equal height, about 10^-3, all the way across."}</metadata>
+<metadata id="m3-figure">{"name": "c1-itp-node-polynomial", "source": "figs/C1/c1-itp-node-polynomial.py", "function": "nodep", "labels": ["fig:itp-node-polynomial"], "sha256": "ce8aca9a3e6de2495895fd83cef0f87f23ac8812207742720e61ecc5e9d61179", "alt": "A plot over x from -1 to 1 of the size of the node polynomial on a scale of powers of ten from 10^-7 to 10^-2. The black curve, for 12 equally spaced points, dips to 0 at each point; its arches are low in the middle, near 3 times 10^-5, and rise to about 6 times 10^-3 in the end gaps. The accent curve, for 12 Chebyshev points, has arches near 10^-3 in the middle that get lower toward the ends, about 2 times 10^-4 in the end gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
