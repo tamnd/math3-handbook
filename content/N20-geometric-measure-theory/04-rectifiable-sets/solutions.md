@@ -187,7 +187,7 @@ theorem image_null {K d : ℝ≥0} {f : X → Y} (hf : LipschitzWith K f) (s : S
   have h0 : μH[(d : ℝ)] s = 0 := hausdorffMeasure_of_dimH_lt hd
   have h := hf.hausdorffMeasure_image_le d.coe_nonneg s
   rw [h0, mul_zero] at h
-  exact le_antisymm h (zero_le _)
+  exact le_antisymm h zero_le
 
 theorem dim_image_le {K : ℝ≥0} {f : X → Y} (hf : LipschitzWith K f) (s : Set X) :
     dimH (f '' s) ≤ dimH s := by
