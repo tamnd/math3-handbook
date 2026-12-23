@@ -44,7 +44,7 @@ Furstenberg's theorem says that this holds for each system, each $A$ with $\mu(A
 
 Let us see that it is enough. Let $d^*(E) > 0$, and take the system and the set $A$ of @thm:fmr-correspondence. If @eq:fmr-positive holds, then infinitely many terms of the sum are positive, so there is one with $n \ge 1$. By @eq:fmr-correspondence with $n_j = jn$ the set of all $a$ with $a, a + n, \dots, a + (k-1)n \in E$ has a positive upper Banach density. In particular it is not empty, and $E$ contains a progression of $k$ terms.
 
-For $k = 1$ the sum in @eq:fmr-positive is $\mu(A)$. For $k = 2$ the mean ergodic theorem gives the limit $\int \lvert P 1_A \rvert^2 \, d\mu \ge \mu(A)^2$, where $P$ is the projection to the invariant functions. From $k = 3$ on, no theorem on one power of $T$ is enough.
+For $k = 1$ the mean in @eq:fmr-positive is $\mu(A)$. For $k = 2$ the mean ergodic theorem gives the limit $\int \lvert P 1_A \rvert^2 \, d\mu \ge \mu(A)^2$, where $P$ is the projection to the invariant functions. From $k = 3$ on, no theorem on one power of $T$ is enough.
 
 Why do we ask for a positive mean, and not only for one good $n$? The proof builds the system from small pieces, and at each step it needs many good times of the piece before.
 

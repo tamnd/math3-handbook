@@ -141,7 +141,7 @@ The set of the primes contains progressions of each length [@greentao2008].
 :::
 
 ::: check chk:fmr-after
-1. List the elements of $1 + S$ up to $30$. Compare their number with $r_3(27) = 11$.
+1. List the elements of $1 + S$ up to $30$. Compare the number of those up to $27$ with $r_3(27) = 11$.
 2. Find Behrend's set for $d = 3$ and $n = 2$ by hand. Which spheres are the best?
 3. Suppose that $r_3(N) \le N (\log N)^{-c}$ for some $c > 1$ and all large $N$. For large $N$ there are at least $\frac{N}{2 \log N}$ primes up to $N$. Find a progression of three primes.
 :::
