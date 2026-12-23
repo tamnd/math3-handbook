@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="167.47pt" viewBox="0 0 302.5 167.47">
 <!-- figure t5-lcmp-inverse from figs/T5/t5-lcmp-inverse.py, function plot; fig:lcmp-inverse -->
-<metadata id="m3-figure">{"name": "t5-lcmp-inverse", "source": "figs/T5/t5-lcmp-inverse.py", "function": "plot", "labels": ["fig:lcmp-inverse"], "sha256": "371dd6b24f1b12d81ca51d2aa8c8218901c2a028657653499b5ee2889a4340c2", "alt": "A chart with the step 0 to 6 on the horizontal axis and the number of correct digits 1 to 64 on a vertical axis with equal steps for each factor 2. One row of points is 1, 2, 4, 8, 16, 32, 64 on a straight line. The other is 1, 2, 3, 4, 5, 6, 7 on a flat curve."}</metadata>
+<metadata id="m3-figure">{"name": "t5-lcmp-inverse", "source": "figs/T5/t5-lcmp-inverse.py", "function": "plot", "labels": ["fig:lcmp-inverse"], "sha256": "d311318ae9a987f81735425d6d2222d115ff03db11bc40ec7a82160db7b0398b", "alt": "A chart with the step 0 to 6 on the horizontal axis and the number of correct digits 1 to 64 on a vertical axis with equal steps for each factor 2. One row of points is 1, 2, 4, 8, 16, 32, 64 on a straight line. The other is 1, 2, 3, 4, 5, 6, 7 on a flat curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,13 +63,13 @@
 </g>
 </g>
 </defs>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -136.91 L 270.57 -136.91 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -117.33 L 270.57 -117.33 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -97.74 L 270.57 -97.74 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -78.15 L 270.57 -78.15 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -58.57 L 270.57 -58.57 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -38.98 L 270.57 -38.98 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
-<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -19.39 L 270.57 -19.39 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -136.91 L 256.74 -136.91 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -117.33 L 256.74 -117.33 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -97.74 L 256.74 -97.74 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -78.15 L 256.74 -78.15 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -58.57 L 256.74 -58.57 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -38.98 L 256.74 -38.98 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
+<path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 49.27 -19.39 L 256.74 -19.39 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 49.27 -136.91 L 274.03 -136.91 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 49.27 -136.91 L 49.27 -11.54 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
 <path fill="none" stroke-width="0.996" stroke="#84962c" stroke-miterlimit="10" d="M 49.27 -136.91 L 83.85 -117.33 L 118.43 -97.74 L 152.99 -78.15 L 187.57 -58.57 L 222.15 -38.98 L 256.74 -19.39 " transform="matrix(0.997, 0, 0, -0.997, -1.516, 1.545)"/>
@@ -136,7 +136,7 @@
 <use xlink:href="#glyph-0-3" x="264.503" y="22.959"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-8" x="261.271" y="90.327"/>
+<use xlink:href="#glyph-0-8" x="261.271" y="85.298"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="151.242" y="160.915"/>
