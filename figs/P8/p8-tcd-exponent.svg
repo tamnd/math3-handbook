@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.74pt" height="131.64pt" viewBox="0 0 220.74 131.64">
 <!-- figure p8-tcd-exponent from figs/P8/p8-tcd-exponent.py, function exponent; fig:tcd-exponent -->
-<metadata id="m3-figure">{"name": "p8-tcd-exponent", "source": "figs/P8/p8-tcd-exponent.py", "function": "exponent", "labels": ["fig:tcd-exponent"], "sha256": "7352cffa7757e8458758f971ba254a7e63dce33e36e9dc11c9387010b614d12d", "alt": "Two curves over r from 0 to 1. The dashed line falls from 2 to 1. The solid curve is constant at 1.28 up to r = 0.607, and then it falls to 1 at r = 1, where it meets the line."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-exponent", "source": "figs/P8/p8-tcd-exponent.py", "function": "exponent", "labels": ["fig:tcd-exponent"], "sha256": "d7a7eb887201bb001cd27f43e8b5f41bb2acf0b5bfac8bd4034f35af07310aac", "alt": "Two curves over r from 0 to 1. The dashed line falls from 2 to 1. The solid curve is constant at 1.28 up to r = 0.607, and then it falls to 1 at r = 1, where a dot marks the point at which it meets the line. A thin vertical line is at r = 0.607."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

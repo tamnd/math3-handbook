@@ -28,7 +28,8 @@ assert math.isclose(least(1.0), 1) and math.isclose(least(0.3), math.exp(0.25))
 assert math.isclose(CUT, 0.607, abs_tol=5e-4) and math.isclose(math.exp(0.25), 1.284, abs_tol=5e-4)
 
 ALT = ("Two curves over r from 0 to 1. The dashed line falls from 2 to 1. The solid curve is constant at 1.28 up to "
-       "r = 0.607, and then it falls to 1 at r = 1, where it meets the line.")
+       "r = 0.607, and then it falls to 1 at r = 1, where a dot marks the "
+       "point at which it meets the line. A thin vertical line is at r = 0.607.")
 
 
 @figure("p8-tcd-exponent", size=(WIDE * 0.75, 1.9), aspect="auto", alt=ALT)

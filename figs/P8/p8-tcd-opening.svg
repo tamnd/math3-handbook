@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.6pt" height="146.51pt" viewBox="0 0 370.6 146.51">
 <!-- figure p8-tcd-opening from figs/P8/p8-tcd-opening.py, function opening; fig:tcd-opening -->
-<metadata id="m3-figure">{"name": "p8-tcd-opening", "source": "figs/P8/p8-tcd-opening.py", "function": "opening", "labels": ["fig:tcd-opening"], "sha256": "fc06e8bd84c744e684a3d146129b33dedf95d2eb4bd9f80470956a296524698c", "alt": "Two panels over the number of ones from 4800 to 5200. (a) A bell curve with its top at 5000 and a small shaded tail from 5100 on. (b) Two curves that are 0 up to 5000. The solid one rises like a root to 10 at 5100 and to 14 at 5200. The dashed one rises slowly to 1.4 at 5100 and to 2.8 at 5200."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-opening", "source": "figs/P8/p8-tcd-opening.py", "function": "opening", "labels": ["fig:tcd-opening"], "sha256": "e566917cc6c1b854dde55b73ff644c42b051f4f756ec1f08457e2d2aaa70078f", "alt": "Two panels over the number of ones from 4800 to 5200. (a) A bell curve with its top at 5000 and a small shaded tail from 5100 on. (b) Two curves that are 0 up to 5000. The solid one rises like a root to 10 at 5100 and to 14 at 5200. The dashed one rises slowly to 1.4 at 5100 and to 2.8 at 5200. A thin vertical line at 5100 joins two dots on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

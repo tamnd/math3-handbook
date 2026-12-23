@@ -64,7 +64,7 @@ If a median were above $3 \sqrt n$, then $L_n \ge k$ would have at least the pro
 So $L_n$ has the order $\sqrt n$ at most, and its fluctuations have at most the order $n^{1/4}$. Bounded differences give only the order $\sqrt n$ for the fluctuations, because all $n$ points can matter. The certificate has only $L_n$ points.
 
 ::: example ex:tcd-lis (Ten thousand points)
-In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$ the upper bound in @eq:tcd-increasing is $0.025$ for $t = 67.4$, and the lower one for $t = 58.0$. So $L_n$ is in an interval of the length $125$ with a probability of at least $0.95$. In the samples, at least $95$ percent of the values are from $185$ to $201$.
+In $2{,}000$ samples with $n = 10^4$ the median of $L_n$ was $192$, and the standard deviation was $4.0$. With $M = 192$ the upper bound in @eq:tcd-increasing is below $0.025$ for $t = 67.5$, and so is the lower one for $t = 58.1$. So $L_n$ is in an interval of the length $125.6$ with a probability of at least $0.95$. In the samples, at least $95$ percent of the values are from $185$ to $201$.
 :::
 
 ::: check chk:tcd-certificate

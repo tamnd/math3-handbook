@@ -41,7 +41,7 @@ title: Solutions
 
 ::: answer chk:tcd-computing
 1. Then $0$ is one of the patterns, and it is the shortest vector. Step 2 returns the bounds $0$ and $0$.
-2. The least product is $\langle v, e_3 \rangle = 0$, so the bounds are $0$ and $\frac1{\sqrt2} = 0.707$. The true value is $\frac1{\sqrt3} = 0.577$.
+2. The least product is the one of $v$ and $(0, 0, 1)$. It is $0$, so the bounds are $0$ and $\frac1{\sqrt2} = 0.707$. The true value is $\frac1{\sqrt3} = 0.577$.
 :::
 
 ## Exercises
@@ -63,7 +63,7 @@ title: Solutions
 :::
 
 ::: solution exr:tcd-hamming
-1. $d_H(0, A) = 1$. The patterns are the unit vectors $e_1, \ldots, e_n$, and the nearest point of the hull is $\frac1n(1, \ldots, 1)$. So $d_T(0, A) = \frac1{\sqrt n}$. This is the lower bound in @eq:tcd-compare. The upper bound is $1$.
+1. $d_H(0, A) = 1$. The patterns are the $n$ unit vectors, and the nearest point of the hull is $\frac1n(1, \ldots, 1)$. So $d_T(0, A) = \frac1{\sqrt n}$. This is the lower bound in @eq:tcd-compare. The upper bound is $1$.
 2. If $d_H(x, A) \ge s$, then $d_T(x, A) \ge s/\sqrt n$ by @eq:tcd-compare. So the theorem and Markov's inequality give $e^{-s^2/(4n)}$.
 :::
 
@@ -150,9 +150,9 @@ It is positive for $\frac14 < \kappa' < \frac12$ and grows like $a^2$, so the lo
 
 ::: solution exr:tcd-passage
 1. The straight path has $n$ edges, so $T_n \le n$. A path with more than $n/\delta$ edges has a time above $n$. So only paths with at most $n/\delta$ edges matter. These are finitely many paths, and the least time is attained by one of them. All their edges are in a finite box.
-2. Take $S$ as the product of the intervals $[\delta, 1]$ over the edges of this box. The function $T_n$ is continuous there, as a minimum of finitely many sums. Let $x, y \in S$. The time of the path $\pi(x)$ for the values $y$ is at most $T_n(x) + \sum_{e \in \pi(x)} \mathbf{1}_{x_e \ne y_e}$, because a time is at most $1$. So $T_n(y) \le T_n(x) + \sum_e \alpha_e(x) \mathbf{1}_{x_e \ne y_e}$, and this is @eq:tcd-weights for $f = -T_n$. Here $\lvert \alpha(x) \rvert^2$ is the number of the edges of $\pi(x)$, so $\sigma^2 = \frac n\delta$. Now use @thm:tcd-weights and add the tails.
+2. Take $S$ as the product of the intervals $[\delta, 1]$ over the edges of this box. The function $T_n$ is continuous there, as a minimum of finitely many sums. Let $x, y \in S$. The time of the path $\pi(x)$ for the values $y$ is at most $T_n(x) + \sum_{k \in \pi(x)} \mathbf{1}_{x_k \ne y_k}$, because a time is at most $1$. So $T_n(y) \le T_n(x) + \sum_k \alpha_k(x) \mathbf{1}_{x_k \ne y_k}$, and this is @eq:tcd-weights for $f = -T_n$. Here $\lvert \alpha(x) \rvert^2$ is the number of the edges of $\pi(x)$, so $\sigma^2 = \frac n\delta$. Now use @thm:tcd-weights and add the tails.
 
-Without the hypothesis $X_e \ge \delta$ one needs a bound for the number of the edges of the best path. Harry Kesten has such bounds, and he bounded the fluctuations of $T_n$ by a martingale [@kesten1993].
+Without the hypothesis $X_k \ge \delta$ one needs a bound for the number of the edges of the best path. Harry Kesten has such bounds, and he bounded the fluctuations of $T_n$ by a martingale [@kesten1993].
 :::
 
 ::: solution exr:tcd-random-set

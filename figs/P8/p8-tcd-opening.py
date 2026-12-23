@@ -42,7 +42,7 @@ HULL = [(4800, 0.0)] + [(HALF + s, hull(HALF + s)) for s in K]
 
 ALT = ("Two panels over the number of ones from 4800 to 5200. (a) A bell curve with its top at 5000 and a small shaded "
        "tail from 5100 on. (b) Two curves that are 0 up to 5000. The solid one rises like a root to 10 at 5100 and to "
-       "14 at 5200. The dashed one rises slowly to 1.4 at 5100 and to 2.8 at 5200.")
+       "14 at 5200. The dashed one rises slowly to 1.4 at 5100 and to 2.8 at 5200. A thin vertical line at 5100 joins two dots on them.")
 
 
 @figure("p8-tcd-opening", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)

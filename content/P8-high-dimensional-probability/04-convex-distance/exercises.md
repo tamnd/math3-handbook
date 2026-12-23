@@ -115,10 +115,10 @@ Choose $p \in (0, 1)$ with $\kappa' = \kappa(1 - p) > \frac14$. Let $X_1, \ldots
 :::
 
 ::: exercise exr:tcd-passage {level=4 source=kesten1993}
-Give each edge $e$ between neighbors of the lattice $\mathbb{Z}^d$, $d \ge 2$, a random time $X_e \in [0, 1]$, independently. The time of a path is the sum of the times of its edges. Let $T_n$ be the least time of a path from $0$ to the point $(n, 0, \ldots, 0)$. This is the first passage time, and the method is from [@talagrand1995].
+Number the edges between neighbors of the lattice $\mathbb{Z}^d$, $d \ge 2$, and give the edge $k$ a random time $X_k \in [0, 1]$, independently. The time of a path is the sum of the times of its edges. Let $T_n$ be the infimum of the times of the paths from $0$ to the point $(n, 0, \ldots, 0)$. This is the first passage time, and the method is from [@talagrand1995].
 
-1. Suppose that $X_e \ge \delta > 0$ for all $e$. Show that a path with the least time exists, and that it has at most $n/\delta$ edges. So $T_n$ depends only on finitely many edges.
-2. Let $\pi(x)$ be a path with the least time for the values $x$. Show that $-T_n$ satisfies @eq:tcd-weights with $\alpha_e(x) = 1$ for $e \in \pi(x)$ and $0$ otherwise. Prove $\mathbb{P}(\lvert T_n - M \rvert \ge t) \le 4e^{-\delta t^2/(4n)}$ for a median $M$ and $t \ge 0$.
+1. Suppose that $X_k \ge \delta > 0$ for all $k$. Show that a path with the least time exists, and that it has at most $n/\delta$ edges. So $T_n$ depends only on finitely many edges.
+2. Let $\pi(x)$ be a path with the least time for the values $x$. Show that $-T_n$ satisfies @eq:tcd-weights with $\alpha_k(x) = 1$ for $k \in \pi(x)$ and $0$ otherwise. Prove $\mathbb{P}(\lvert T_n - M \rvert \ge t) \le 4e^{-\delta t^2/(4n)}$ for a median $M$ and $t \ge 0$.
 :::
 
 ::: exercise exr:tcd-random-set {level=2 compute=true}

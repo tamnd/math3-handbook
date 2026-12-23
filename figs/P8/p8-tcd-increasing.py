@@ -2,7 +2,7 @@
 
 Panel (a) draws 200 uniform points of the square with a fixed seed and one longest increasing chain, found by dynamic
 programming and checked against patience sorting. Panel (b) is the histogram of L_n in 2000 samples with n = 10^4, and
-below the axis the interval from the median - 58.0 to the median + 67.4 of the corollary. The program checks the median,
+below the axis the interval from the median - 58.1 to the median + 67.5 of the corollary. The program checks the median,
 the standard deviation, the quantiles and the three ratios sd / n^(1/6) that the text gives.
 """
 
@@ -61,7 +61,7 @@ assert math.isclose(UP, 67.4, abs_tol=0.05) and math.isclose(DOWN, 58.0, abs_tol
 
 ALT = ("Two panels. (a) 200 dots in a square and a rising chain of larger dots, joined by a line from the lower left "
        "to the upper right. (b) A narrow histogram around 192 on an axis from 120 to 270. A bar below the axis goes from "
-       "134 to 259.")
+       "134 to 259 and has a dot at 192.")
 
 
 @figure("p8-tcd-increasing", size=(FULL, 2.2), panels=2, share=False, aspect="auto", ratios=(1, 1.6), alt=ALT)

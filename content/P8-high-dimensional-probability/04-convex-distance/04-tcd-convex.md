@@ -51,14 +51,14 @@ The norm is a convex function of the $mn$ entries, by the triangle inequality. F
 The bound contains neither $m$ nor $n$. The norm itself grows: each row has the length $\sqrt n$ if the entries are signs, so $\lVert R \rVert \ge \sqrt n$.
 
 ::: example ex:tcd-signs (The matrices of the opening)
-For $m = n = 200$ and random signs, $1{,}000$ runs gave the median $27.79$ and the standard deviation $0.31$. The bound @eq:tcd-matrix-norm is $0.05$ for $t = 8.4$. So it is far from sharp here, but it has the right form: the window does not grow with $n$. @fig:tcd-norms shows four sizes.
+For $m = n = 200$ and random signs, $1{,}000$ runs gave the median $27.79$ and the standard deviation $0.31$. The bound @eq:tcd-matrix-norm is below $0.05$ for $t = 8.4$. So it is far from sharp here, but it has the right form: the window does not grow with $n$. @fig:tcd-norms shows four sizes.
 :::
 
 ## Sums of vectors with random signs
 
 Let $v_1, \ldots, v_n$ be vectors of a normed space $E$, and let $E^*$ be the space of the bounded linear functionals. The *weak variance* of the sum $\sum \varepsilon_i v_i$ is
 $$ \sigma^2 = \sup \Big\{ \sum_{i=1}^n \varphi(v_i)^2 : \varphi \in E^*, \ \lVert \varphi \rVert \le 1 \Big\} . $$ {#eq:tcd-weak-variance}
-It is the largest variance of a real variable $\varphi\big( \sum \varepsilon_i v_i \big)$ with $\lVert \varphi \rVert \le 1$.
+It is the supremum of the variances of the real variables $\varphi\big( \sum \varepsilon_i v_i \big)$ with $\lVert \varphi \rVert \le 1$.
 
 ::: corollary cor:tcd-banach (A random sum in a normed space) {lean="none: rests on thm:tcd-convex"}
 Let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, let $\sigma > 0$, and let $M$ be a median of $N = \big\lVert \sum \varepsilon_i v_i \big\rVert$. Then $\mathbb{P}(\lvert N - M \rvert \ge t) \le 4e^{-t^2/(16\sigma^2)}$ for each $t \ge 0$.

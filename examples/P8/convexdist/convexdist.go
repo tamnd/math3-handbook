@@ -121,10 +121,24 @@ func Cube(n int) [][]int {
 	return pts
 }
 
+// Distances returns the convex distances from the points of {0, 1}^n, in the
+// order of Cube, to the finite set a, with an error of at most tol.
+func Distances(n int, a [][]int, tol float64) []float64 {
+	d := make([]float64, 1<<n)
+	us := make([][]float64, len(a))
+	for k, x := range Cube(n) {
+		for j, y := range a {
+			us[j] = Pattern(x, y)
+		}
+		_, d[k] = LeastNorm(us, tol)
+	}
+	return d
+}
+
 // Product returns P(X in a) and the mean of exp(d(X, a)^2 / 4) for a random
 // point X of {0, 1}^n whose coordinates are independent and 1 with
-// probability p.
-func Product(n int, p float64, a [][]int) (prob, mean float64) {
+// probability p. The numbers d are the distances that Distances returns for a.
+func Product(n int, p float64, a [][]int, d []float64) (prob, mean float64) {
 	law := func(x []int) float64 {
 		w := 1.0
 		for _, v := range x {
@@ -139,9 +153,8 @@ func Product(n int, p float64, a [][]int) (prob, mean float64) {
 	for _, y := range a {
 		prob += law(y)
 	}
-	for _, x := range Cube(n) {
-		d := Distance(x, a)
-		mean += law(x) * math.Exp(d*d/4)
+	for k, x := range Cube(n) {
+		mean += law(x) * math.Exp(d[k]*d[k]/4)
 	}
 	return prob, mean
 }

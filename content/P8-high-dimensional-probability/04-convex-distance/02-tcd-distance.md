@@ -16,7 +16,7 @@ $$ \frac{d_H(x, A)}{\sqrt n} \le d_T(x, A) \le \sqrt{d_H(x, A)} . $$ {#eq:tcd-co
 Two more facts follow from the definition. The distance is $0$ exactly for $x \in A$, and a larger set has a smaller distance: if $A \subseteq B$ then $d_T(x, B) \le d_T(x, A)$.
 
 ::: example ex:tcd-one-point (A set with one point)
-Let $A = \{y\}$. The best prices are equal on the coordinates in which $x$ and $y$ differ and $0$ elsewhere. They reach the upper bound of @eq:tcd-compare, so $d_T(x, \{y\})^2 = d_H(x, y)$, the number of differences.
+Let $A = \{y\}$ with $y \ne x$. The best prices are equal on the coordinates in which $x$ and $y$ differ and $0$ elsewhere. They reach the upper bound of @eq:tcd-compare, so $d_T(x, \{y\})^2 = d_H(x, y)$, the number of differences. For $y = x$ both sides are $0$.
 :::
 
 ## The nearest point to the origin

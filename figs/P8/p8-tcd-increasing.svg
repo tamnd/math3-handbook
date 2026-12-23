@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.91pt" height="155.45pt" viewBox="0 0 377.91 155.45">
 <!-- figure p8-tcd-increasing from figs/P8/p8-tcd-increasing.py, function increasing; fig:tcd-increasing -->
-<metadata id="m3-figure">{"name": "p8-tcd-increasing", "source": "figs/P8/p8-tcd-increasing.py", "function": "increasing", "labels": ["fig:tcd-increasing"], "sha256": "2b5613ef10a2669ec31c259921a31f1d0419018df32c1b3a30753bfc54c56e2f", "alt": "Two panels. (a) 200 dots in a square and a rising chain of larger dots, joined by a line from the lower left to the upper right. (b) A narrow histogram around 192 on an axis from 120 to 270. A bar below the axis goes from 134 to 259."}</metadata>
+<metadata id="m3-figure">{"name": "p8-tcd-increasing", "source": "figs/P8/p8-tcd-increasing.py", "function": "increasing", "labels": ["fig:tcd-increasing"], "sha256": "282f8b092374fe10edd06f3babf13ec611b8fcca03d94ff55e5ddba6d7f95359", "alt": "Two panels. (a) 200 dots in a square and a rising chain of larger dots, joined by a line from the lower left to the upper right. (b) A narrow histogram around 192 on an axis from 120 to 270. A bar below the axis goes from 134 to 259 and has a dot at 192."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

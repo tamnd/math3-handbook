@@ -39,7 +39,8 @@ assert LOW[1] < OMEGA - 0.3
 ALT = ("A bent shaded region A in a rectangle with the horizontal axis S' and the vertical axis for the last coordinate. "
        "A point (x, omega) is on the left of A. A horizontal arrow at the height omega goes from it to a thick segment, "
        "the section of A. A second arrow goes down to the right to the leftmost point of A. On the horizontal axis a "
-       "thick segment marks the projection B, which is longer than the section.")
+       "thick segment marks the projection B, which is longer than the section. Two dashed "
+       "lines join its ends to A.")
 
 
 @figure("p8-tcd-induction", size=(WIDE * 0.9, 2.1), aspect="auto", alt=ALT)

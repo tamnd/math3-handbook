@@ -74,7 +74,7 @@ func TestInequality(t *testing.T) {
 					a = append(a, y)
 				}
 			}
-			prob, mean := Product(3, p, a)
+			prob, mean := Product(3, p, a, Distances(3, a, 1e-9))
 			if prob*mean > 1+1e-9 {
 				t.Errorf("p = %v, set %b: the product is %v", p, mask, prob*mean)
 			}
@@ -133,12 +133,13 @@ func TestRandomSets(t *testing.T) {
 		for _, i := range rng.Perm(len(pts))[:c.size] {
 			a = append(a, pts[i])
 		}
-		prob, mean := Product(10, 0.5, a)
-		low, lowMean := Product(10, 0.1, a)
+		dist := Distances(10, a, 1e-5)
+		prob, mean := Product(10, 0.5, a, dist)
+		low, lowMean := Product(10, 0.1, a, dist)
 		far, ham := 0.0, 0
-		for _, x := range pts {
-			d, h := Distance(x, a), Hamming(x, a)
-			if d < float64(h)/math.Sqrt(10)-1e-8 || d > math.Sqrt(float64(h))+1e-8 {
+		for k, x := range pts {
+			d, h := dist[k], Hamming(x, a)
+			if d < float64(h)/math.Sqrt(10)-1e-9 || d > math.Sqrt(float64(h))+1e-5 {
 				t.Errorf("d_T = %v and d_H = %d", d, h)
 			}
 			far, ham = max(far, d), max(ham, h)
@@ -153,6 +154,34 @@ func TestRandomSets(t *testing.T) {
 		if zero := Hamming(pts[0], a) == 0; zero != (c.size == 100) {
 			t.Errorf("size %d: the set contains 0: %v", c.size, zero)
 		}
+	}
+}
+
+// TestStatedBounds checks the values of t in the text: the bound is below the
+// stated probability there, and not one unit of the last digit earlier.
+func TestStatedBounds(t *testing.T) {
+	for _, c := range []struct {
+		name          string
+		bound         func(t float64) float64
+		at, unit, max float64
+	}{
+		{"cube", func(t float64) float64 { return math.Exp(-t * t) }, 2.2, 0.1, 0.01},
+		{"half", func(t float64) float64 { return 2 * math.Exp(-t*t/4) }, 4.61, 0.01, 0.01},
+		{"matrix", func(t float64) float64 { return 4 * math.Exp(-t*t/16) }, 8.4, 0.1, 0.05},
+		{"differences", func(t float64) float64 { return 2 * math.Exp(-2*t*t/1e4) }, 135.9, 0.1, 0.05},
+		{"chain, upper", func(t float64) float64 { return 2 * math.Exp(-t*t/(4*(192+t))) }, 67.5, 0.1, 0.025},
+		{"chain, lower", func(t float64) float64 { return 2 * math.Exp(-t*t/(4*192)) }, 58.1, 0.1, 0.025},
+	} {
+		if c.bound(c.at) >= c.max || c.bound(c.at-c.unit) < c.max {
+			t.Errorf("%s: %v at %v, %v before", c.name, c.bound(c.at), c.at, c.bound(c.at-c.unit))
+		}
+	}
+	root := 2 * math.Sqrt(math.Log(4))
+	near(t, "median and mean, first part", root, 2.355, 5e-4)
+	near(t, "median and mean, second part", 2/root, 0.849, 5e-4)
+	near(t, "ten bits that are 0", math.Pow(0.9, 10), 0.349, 5e-4)
+	if root+2/root >= 3.21 || math.Pow(math.E*math.E/9, 5) >= 0.38 || math.Exp(0.25) >= 1.285 {
+		t.Error("a stated bound is false")
 	}
 }
 

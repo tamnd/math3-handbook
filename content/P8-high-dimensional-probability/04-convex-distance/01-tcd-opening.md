@@ -15,10 +15,10 @@ $$ \lvert x - z \rvert = \sqrt{m \cdot \frac{k^2}{m^2}} = \frac{k}{\sqrt{n/2 + k
 For $n = 10^4$ and $k = 100$ this is $1.40$. For every $n$ and $k = \sqrt n$ it is below $\sqrt2$. @fig:tcd-opening compares the two distances.
 
 ::: figure fig:tcd-opening {fig=p8-tcd-opening width=1.0 panels=2}
-The cube $\{0, 1\}^n$ for $n = 10^4$. Left: the law of the number of ones, with the part from $5{,}100$ on shaded, which has the probability $0.023$. Right: the distance from a point with this number of ones to the set $A$ (solid) and to the smallest convex set $K$ that contains $A$ (dashed). At $5{,}100$ ones they are $10$ and $1.40$.
+The cube $\{0, 1\}^n$ for $n = 10^4$. Left: the law of the number of ones, with the part from $5{,}100$ on shaded, which has the probability $0.023$. Right: the distance from a point with this number of ones to the set $A$ (solid) and to the smallest convex set $K$ that contains $A$ (dashed). At $5{,}100$ ones (thin line, dots) they are $10$ and $1.40$.
 :::
 
-The distance from $x$ to $K$ is at least $t > 0$ only if $k \ge t \sqrt{n/2}$. This has at most the probability $e^{-t^2}$ (@thm:hoeffding), in every dimension. So nearly all points are near the convex set $K$, although some of them are far from $A$. This suggests that convex sets, and convex functions, have concentration without the dimension. The proof goes through a new distance. It is defined for all sets in all product spaces, and for convex sets in a cube it bounds the Euclidean distance.
+The distance from $x$ to $K$ is at least $t > 0$ only if $k \ge t \sqrt{n/2}$. This has at most the probability $e^{-t^2}$ (@thm:hoeffding), in every dimension. So less than $1$ percent of the points are farther than $2.2$ from the convex set $K$, although some of them are far from $A$. This suggests that convex sets, and convex functions, have concentration without the dimension. The proof goes through a new distance. It is defined for all sets in all product spaces, and for convex sets in a cube it bounds the Euclidean distance.
 
 ::: check chk:tcd-opening
 1. What is the largest Euclidean distance from a point of $\{0, 1\}^n$ to the set $A$ for $n = 10^4$, and what is the distance of the same point to $K$?

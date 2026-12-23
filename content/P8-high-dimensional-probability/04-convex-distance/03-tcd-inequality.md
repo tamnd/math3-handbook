@@ -2,7 +2,7 @@
 title: Talagrand's inequality
 ---
 
-If $\mathbb{P}(A) \ge \frac12$, then nearly all points have a bounded convex distance to $A$, for each product and each $n$. The theorem says more: it bounds an exponential moment, and it holds for sets of any probability.
+Let $A$ be a compact set with $\mathbb{P}(A) \ge \frac12$. We show that $\mathbb{P}(d_T(X, A) \ge t) \le 2e^{-t^2/4}$, for each product and each $n$. The theorem says more: it bounds an exponential moment, and it holds for sets of any probability.
 
 ::: theorem thm:tcd-talagrand (Talagrand's inequality) {lean="none: not in Mathlib; the induction needs measures on sections"}
 Let $X = (X_1, \ldots, X_n)$ have independent coordinates with values in closed sets $S_i \subseteq \mathbb{R}^d$, and let $A \subseteq S$ be nonempty and compact. Then
@@ -32,7 +32,7 @@ For $r \le e^{-1/2}$ we can take $\lambda = 0$, and for $r \ge e^{-1/2}$ we can 
 The two choices are the places where the left side is least. @exr:tcd-exponent proves the lemma, and @fig:tcd-exponent shows how close the two sides are.
 
 ::: figure fig:tcd-exponent {fig=p8-tcd-exponent width=0.62}
-The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ (solid) and the line $2 - r$ (dashed). For $r \le e^{-1/2} = 0.607$ (thin line) the least value is $e^{1/4} = 1.284$. The two curves touch at $r = 1$.
+The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ (solid) and the line $2 - r$ (dashed). For $r \le e^{-1/2} = 0.607$ (thin line) the least value is $e^{1/4} = 1.284$. The two curves touch at $r = 1$ (dot).
 :::
 
 ## The proof
