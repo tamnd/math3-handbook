@@ -17,7 +17,7 @@ The quotients by these two are $SO(3) \times SU(2)$ and $SU(2) \times SO(3)$. Th
 
 ## The same groups as lattices
 
-Write a point of $i\mathfrak{t}$ as $(x, y)$, for the pair of matrices $\operatorname{diag}(x, -x)$ and $\operatorname{diag}(y, -y)$. For a quotient $G = G_0/\Gamma$ the Lie algebra and the space $i\mathfrak{t}$ stay the same. But the cocharacter lattice $X_*(T) = \{ H \in i\mathfrak{t} : \exp(2\pi iH) = e \}$ of @eq:mtor-lattices changes, because more elements $\exp(2\pi iH)$ become $e$ in $G$. In $G_0$ we have $\exp(2\pi iH) = (d(2\pi x), d(2\pi y))$. This is $(\pm1, \pm1)$ exactly if $x, y \in \tfrac{1}{2}\mathbb{Z}$. So we get @fig:ccls-lattices and this table.
+Write a point of $i\mathfrak{t}$ as $(x, y)$, for the pair of matrices $\operatorname{diag}(x, -x)$ and $\operatorname{diag}(y, -y)$. For a quotient $G = G_0/\Gamma$ the Lie algebra and the space $i\mathfrak{t}$ stay the same. But the [[cocharacter-lattice]] $X_*(T) = \{ H \in i\mathfrak{t} : \exp(2\pi iH) = e \}$ of @def:wint-cocharacter-lattice changes, because more elements $\exp(2\pi iH)$ become $e$ in $G$. In $G_0$ we have $\exp(2\pi iH) = (d(2\pi x), d(2\pi y))$. This is $(\pm1, \pm1)$ exactly if $x, y \in \tfrac{1}{2}\mathbb{Z}$. So we get @fig:ccls-lattices and this table.
 
 | Group | $X_*(T)$ | $\pi_1(G)$ | Order of $Z(G)$ |
 |---|---|---|---|

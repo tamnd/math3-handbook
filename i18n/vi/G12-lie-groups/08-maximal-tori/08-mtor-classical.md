@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển và tập kỳ dị"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "8b5ba7b4"
+source_hash: "4c228df4"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Theo @thm:mtor-conjugacy, mỗi phần tử kỳ dị là $gsg^{-1}$ với $s \i
 Bên trái: tập kỳ dị của $SU(2) = S^3$ có hai điểm, là các cực của phần của $S^3$ trong hình. Bên phải: xuyến tối đại của $SU(3)$ với các góc $\theta_1$ và $\theta_2$, được vẽ thành một hình vuông với các cạnh được dán với nhau. Ba đường cong là các phần tử kỳ dị $\theta_1 = \theta_2$, $\theta_2 = \theta_3$ và $\theta_1 = \theta_3$. Chúng gặp nhau tại ba phần tử của tâm.
 :::
 
-Đối chiều $3$ là quan trọng. Một tập có đối chiều $2$ có thể cản một vòng co về một điểm, như một đường thẳng trong $\mathbb{R}^3$. Một tập có đối chiều $3$ thì không thể. Chương 10 dùng điều này để tìm nhóm cơ bản của $G$.
+Đối chiều $3$ là quan trọng. Một tập có đối chiều $2$ có thể cản một vòng co về một điểm, như một đường thẳng trong $\mathbb{R}^3$. Một tập có đối chiều $3$ thì không thể. Vì vậy tập các phần tử chính quy có cùng nhóm cơ bản với $G$.
 
 ::: check chk:mtor-classical
 1. Phần tử nào trong các phần tử $R(\pi, 0)$ và $R(\pi, \frac\pi2)$ của $SO(5)$ là chính quy?
