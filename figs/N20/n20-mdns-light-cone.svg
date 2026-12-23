@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.49pt" height="190.83pt" viewBox="0 0 333.49 190.83">
 <!-- figure n20-mdns-light-cone from figs/N20/n20-mdns-light-cone.py, function draw; fig:mdns-light-cone -->
-<metadata id="m3-figure">{"name": "n20-mdns-light-cone", "source": "figs/N20/n20-mdns-light-cone.py", "function": "draw", "labels": ["fig:mdns-light-cone"], "sha256": "48133157a89b611add182192239b22fa1f8f8f8f86ef747d835d7ee01f2eee2b"}</metadata>
+<metadata id="m3-figure">{"name": "n20-mdns-light-cone", "source": "figs/N20/n20-mdns-light-cone.py", "function": "draw", "labels": ["fig:mdns-light-cone"], "sha256": "48133157a89b611add182192239b22fa1f8f8f8f86ef747d835d7ee01f2eee2b", "alt": "Two panels. (a) Two rays from the origin at 45 degrees above and below the horizontal axis. A half disc sits at the origin. Around a point a of the upper ray there are two circles. The small one meets only the upper ray, and the large one meets both. (b) Three curves over r from 0 to 2.6: the mass on the upper sheet, the mass on the lower sheet, which starts at the square root of 2, and the sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
