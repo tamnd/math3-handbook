@@ -91,6 +91,6 @@ Now let $L$ be finite and tame with $e = e(L/K)$, and $L_0 = K_f$. By @thm:lunr-
 
 ::: check chk:lunr-tame
 1. How many totally ramified extensions of degree $4$ has $\mathbb{Q}_3$ in $\bar{\mathbb{Q}}_3$, and how many classes? Is one of them Galois?
-2. Let $L/K$ be a tame Galois extension of $\mathbb{Q}_2$ with $e = 7$. What can you say about $f$?
+2. Let $L/\mathbb{Q}_2$ be a finite tame Galois extension with $e = 7$. What can you say about $f$?
 3. Where does the proof of @thm:lunr-tame use that $f(L/K) = 1$?
 :::

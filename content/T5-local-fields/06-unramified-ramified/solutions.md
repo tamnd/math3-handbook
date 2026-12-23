@@ -171,7 +171,22 @@ $$ 2q^e \cdot q^{-2e} + \sum_{j = 0}^{e - 1} 2q^{e - j - 1}(q - 1) \cdot q^{1 - 
 :::
 
 ::: solution exr:lunr-compute-cubic
-@@compute@@
+For each $p$ the program goes through the Eisenstein polynomials modulo a power of $p$ that is large enough, and keeps one polynomial for each class. A class with $s$ automorphisms contains $\frac ns$ subfields.
+
+*Cubic extensions.* For $\mathbb{Q}_2$ and $\mathbb{Q}_5$ there is one class, given by $x^3 - p$, with one automorphism and $d(L) = 2$. Each of the three subfields gives the term $1$, and the sum is $3$. For $\mathbb{Q}_3$ there are the nine classes of @ex:lunr-cubic-three with $6 + 6 + 9 = 21$ subfields. The mass formula holds, because $6 \cdot \frac13 + 6 \cdot \frac19 + 9 \cdot \frac1{27} = 3$. With the unramified extension there are $4$, $22$ and $4$ subfields of degree $3$ in $\bar{\mathbb{Q}}_p$ for $p = 2, 3, 5$.
+
+*Quartic extensions of $\mathbb{Q}_2$.* There are $48$ classes. This table sorts them by the number of automorphisms.
+
+| Exponent $d(L)$ | classes with $1$ | classes with $2$ | classes with $4$ | subfields | part of the mass |
+| --- | --- | --- | --- | --- | --- |
+| $4$ | $1$ | $0$ | $0$ | $4$ | $2$ |
+| $6$ | $1$ | $2$ | $0$ | $8$ | $1$ |
+| $8$ | $2$ | $2$ | $4$ | $16$ | $\frac12$ |
+| $9$ | $0$ | $8$ | $0$ | $16$ | $\frac14$ |
+| $10$ | $0$ | $8$ | $0$ | $16$ | $\frac18$ |
+| $11$ | $0$ | $12$ | $8$ | $32$ | $\frac18$ |
+
+The number of subfields agrees with @ex:lunr-quartic-two in each row, the total is $92$, and the sum of the last column is $4$.
 :::
 
 ::: solution exr:lunr-lean-cube-roots

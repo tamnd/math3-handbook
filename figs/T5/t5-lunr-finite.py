@@ -43,7 +43,7 @@ def plot(c):
             c.label((x0 + 1, -r - 0.5), str(CELL[a, b]), pos="center", size="small", gap=0)
     for r, b in enumerate(ROWS):
         c.label((-0.4, -r - 0.5), str(b), pos="center", size="footnotesize", color="muted", gap=0)
-    c.label((-0.4, 0.28), "a", pos="center", size="footnotesize", gap=0)
+    c.label((-1.3, 0.28), r"a \bmod 8", pos="center", size="footnotesize", gap=0)
     c.label((-1.3, -2.0), r"b \bmod 16", pos="center", size="footnotesize", gap=0)
     c.brace((0, 0.62), (4, 0.62), "v(a) = 1", size="footnotesize")
     c.brace((4.35, 0.62), (8.35, 0.62), r"v(a) \geq 2", size="footnotesize")

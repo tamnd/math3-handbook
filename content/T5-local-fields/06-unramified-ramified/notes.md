@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Schönemann proved in 1846 that a polynomial of the form $(x - a)^n + pF(x)$ is irreducible if $p$ does not divide $F(a)$ [@schonemann1846]. Eisenstein published the criterion with the coefficients four years later, in a paper on the division of the lemniscate [@eisenstein1850]. In both papers it is a test. Hensel's book of 1908 has the $p$-adic fields themselves, with uniformizers and their equations [@hensel1908].
+Schönemann proved in 1846 that a polynomial of the form $(x - a)^n + pF(x)$ with $\deg F < n$ is irreducible if $p$ does not divide $F(a)$ [@schonemann1846]. Eisenstein published the criterion with the coefficients four years later, in a paper on the division of the lemniscate [@eisenstein1850]. In both papers it is a test. Hensel's book of 1908 has the $p$-adic fields themselves, with uniformizers and their equations [@hensel1908].
 
 Krasner counted the extensions of a given degree in 1966, with the lemma of @sec:lext-krasner and the measure of sets of Eisenstein polynomials [@krasner1966]. Serre found in 1978 that the weighted sum is always $n$. He gave two proofs, one with volumes of sets of polynomials and one with division algebras [@serre1978].
 
