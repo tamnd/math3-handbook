@@ -52,7 +52,7 @@ Nếu $\mathbb{P}(A) = 0$ thì không có gì phải chứng minh, vì $d_T^2 \l
 $$ p \; \mathbb{E} \, e^{d_T(X, A)^2/4} = p \big( p + (1 - p) e^{1/4} \big) \le p (2 - p) \le 1 . $$
 
 *Khoảng cách trong một tích có thêm một tọa độ.* Giả sử định lý đúng với $n$ tọa độ. Đặt $S' = S_1 \times \cdots \times S_n$, và cho $A \subseteq S' \times S_{n+1}$ là một tập compact. Với $\omega \in S_{n+1}$, đặt
-$$ A_\omega = \{ y \in S' : (y, \omega) \in A \} , \qquad B = \{ y \in S' : (y, \omega') \in A \text{ với một } \omega' \in S_{n+1} \text{ nào đó} \} . $$
+$$ A_\omega = \{ y \in S' : (y, \omega) \in A \} , \qquad B = \{ y \in S' : (y, \omega') \in A \text{ với ít nhất một } \omega' \in S_{n+1} \} . $$
 Cả hai tập đều compact, $B$ khác rỗng, và $A_\omega \subseteq B$. Ta khẳng định rằng với $x \in S'$, $\omega \in S_{n+1}$ và $0 \le \lambda \le 1$,
 $$ d_T((x, \omega), A)^2 \le (1 - \lambda)^2 + \lambda \, d_T(x, A_\omega)^2 + (1 - \lambda) \, d_T(x, B)^2 , $$ {#eq:tcd-step}
 nếu $A_\omega \ne \emptyset$. Nếu $A_\omega = \emptyset$ thì khẳng định là @eq:tcd-step với $\lambda = 0$ và không có số hạng ở giữa.

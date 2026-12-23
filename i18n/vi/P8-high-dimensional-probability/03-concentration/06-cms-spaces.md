@@ -20,7 +20,7 @@ $$ \mathbb{P}\big( d_H(X, A) \ge s \big) \le \exp\Big( -\frac{(s - \sqrt{2n\log2
 :::
 
 ::: proof
-Nếu $x$ và $y$ chỉ khác nhau ở tọa độ thứ $k$ thì $\lvert f(x) - f(y) \rvert \le 1$. Vậy khi $s > 0$, @eq:cms-cube là phần 2 của @prop:mart-azuma với $c_k = 1$, và khi $s = 0$ thì @eq:cms-cube là tầm thường. Với các tập, lấy $f(x) = d_H(x, A)$ và $\kappa = \mathbb{E} f(X)$, như trong @sec:cms-isoperimetry. Đuôi dưới cho $\frac12 \le \mathbb{P}(f(X) - \kappa \le -\kappa) \le e^{-\kappa^2/(2n)}$, nên $\kappa \le \sqrt{2n\log2}$. Đuôi trên cho @eq:cms-cube-sets.
+Nếu $x$ và $y$ chỉ khác nhau ở tọa độ thứ $k$ thì $\lvert f(x) - f(y) \rvert \le 1$. Vậy @eq:cms-cube là phần 2 của @prop:mart-azuma với $c_k = 1$ khi $s > 0$, và là một bất đẳng thức tầm thường khi $s = 0$. Với các tập, lấy $f(x) = d_H(x, A)$ và $\kappa = \mathbb{E} f(X)$, như trong @sec:cms-isoperimetry. Đuôi dưới cho $\frac12 \le \mathbb{P}(f(X) - \kappa \le -\kappa) \le e^{-\kappa^2/(2n)}$, nên $\kappa \le \sqrt{2n\log2}$. Đuôi trên cho @eq:cms-cube-sets.
 :::
 
 Khoảng cách giữa hai điểm điển hình gần bằng $\frac n2$. Nhưng với mọi tập có một nửa số điểm, gần như mọi điểm đều cách tập đó một khoảng có cỡ không quá $\sqrt n$. Hàm $f(x) = \frac12 \sum x_i$ có độ lệch chuẩn $\frac12 \sqrt n$, nên cỡ này là đúng. @exr:mart-mcdiarmid cải thiện số mũ thành $2s^2/n$.
