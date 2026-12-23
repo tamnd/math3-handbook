@@ -1,14 +1,14 @@
 ---
 title: "Khôi phục chính xác"
 source: content/C6-signal-processing/10-compressed-sensing/04-cpsr-exact.md
-source_hash: "41d5f1f6"
+source_hash: "a8928692"
 translator: agent
 reviewed_by: ""
 ---
 
 Bây giờ ta chứng minh cột mốc. Giả thiết nói về độ dài của các vectơ thưa, còn kết luận nói về chuẩn 1. Tính chất không gian null nối hai điều này với nhau.
 
-::: theorem thm:cpsr-exact-recovery (Khôi phục chính xác bằng theo đuổi cơ sở)
+::: theorem thm:cpsr-exact-recovery (Khôi phục chính xác bằng theo đuổi cơ sở) {lean="none: the exact recovery from delta_2k needs the null space property from the isometry constant with a split of the null vector into blocks of k entries, which has no short proof from Mathlib"}
 Cho $A$ là một ma trận $m \times N$ trên $\mathbb{K}$ và $2k \le N$. Nếu $\delta_{2k} < \frac13$, thì mọi vectơ $k$-thưa $x \in \mathbb{K}^N$ là nghiệm duy nhất của theo đuổi cơ sở đối với $y = Ax$.
 :::
 

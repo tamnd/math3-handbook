@@ -1,0 +1,10 @@
+key: linnik1941
+type: article
+authors: [Yuri V. Linnik]
+title: The large sieve
+journal: Comptes Rendus (Doklady) de l'Académie des Sciences de l'URSS
+volume: 30
+year: 1941
+pages: 292-294
+open: false
+note: The first large sieve. It bounds the number of integers up to X that miss many residue classes modulo each prime up to the square root of X.

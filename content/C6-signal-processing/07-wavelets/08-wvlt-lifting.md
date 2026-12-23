@@ -4,7 +4,7 @@ title: Symmetry and lifting
 
 The filters of @thm:wvlt-daubechies for $p \ge 2$ are not symmetric, and the functions in @fig:wvlt-daubechies lean to one side. For an image this is a drawback. A symmetric filter treats left and right in the same way, and it can continue a record by reflection at its ends. But symmetry and orthonormal translates do not go together.
 
-::: proposition prop:wvlt-symmetric (Symmetric filters)
+::: proposition prop:wvlt-symmetric (Symmetric filters) {lean="none: the case of the symmetric real conjugate mirror filter needs a computation with the Fourier series of the filter and its polynomial factors, which has no short proof from Mathlib"}
 Let $h$ be a real conjugate mirror filter with finitely many taps and the sum $\sqrt2$. If $h[M - n] = h[n]$ for some integer $M$ and all $n$, then $h$ has exactly two nonzero taps, and both are $\frac{1}{\sqrt2}$.
 :::
 
@@ -16,7 +16,7 @@ The way out is to use one pair of filters for the analysis and another for the s
 $$ m_0(\omega) \, \overline{\tilde m_0(\omega)} + m_0(\omega + \pi) \, \overline{\tilde m_0(\omega + \pi)} = 1 , $$ {#eq:wvlt-two-filters}
 and put $g[n] = (-1)^n \overline{\tilde h[1 - n]}$ and $\tilde g[n] = (-1)^n \overline{h[1 - n]}$. Then @eq:wvlt-m1 holds with $\tilde m_0$ for $m_1$ and with $m_0$ for $\tilde m_1$, and both equations of @eq:wvlt-perfect follow. For $\tilde h = h$ we are back at conjugate mirror filters.
 
-::: definition def:wvlt-biorthogonal (Biorthogonal wavelets)
+::: definition def:wvlt-biorthogonal (Biorthogonal wavelets) {lean="none: Mathlib has no dilation and translation operators on L^2 of the line, so biorthogonal wavelets have no short definition there"}
 Two functions $\psi, \tilde\psi \in L^2(\mathbb{R})$ are a pair of **biorthogonal wavelets** if
 $$ \langle \tilde\psi_{j, k}, \psi_{j', k'} \rangle = \begin{cases} 1 & (j, k) = (j', k') , \\ 0 & \text{otherwise} , \end{cases} \qquad f = \sum_{j, k} \langle \tilde\psi_{j, k}, f \rangle \, \psi_{j, k} \quad \text{for all } f \in L^2(\mathbb{R}) . $$ {#eq:wvlt-biorthogonal}
 Here the series converges in $L^2(\mathbb{R})$, in every order of its terms.

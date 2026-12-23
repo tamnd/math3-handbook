@@ -1,0 +1,10 @@
+key: rosen2002
+type: book
+authors: [Michael Rosen]
+title: Number Theory in Function Fields
+publisher: Springer
+series: Graduate Texts in Mathematics 210
+year: 2002
+doi: 10.1007/978-1-4757-6046-0
+open: false
+note: Begins with polynomials over a finite field and leads to zeta functions, cyclotomic function fields and Drinfeld modules.

@@ -28,7 +28,7 @@ A **half-factorial domain** is a domain with two properties. Every nonzero eleme
 
 Units are not counted as factors. Every unique factorization domain is half-factorial. The number of factors is the length of the factorization.
 
-::: theorem thm:idfn-carlitz (At most two classes)
+::: theorem thm:idfn-carlitz (At most two classes) {lean="none: the theorem of Carlitz needs a full count of the irreducible factors through the class group, which Mathlib does not have"}
 If $\operatorname{Cl}(K)$ has at most two elements, then $\mathcal{O}_K$ is a half-factorial domain. If the class group has order $2$, and if the factorization @eq:idfn-element has $a$ principal and $b$ nonprincipal primes, counted with their exponents, then every factorization of $\alpha$ has length $a + b/2$.
 :::
 

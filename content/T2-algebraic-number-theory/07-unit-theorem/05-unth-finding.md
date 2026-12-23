@@ -24,7 +24,7 @@ Is $\varepsilon$ fundamental? Let $\varepsilon_1 > 1$ be the fundamental unit. T
 
 Let $K$ be a cubic field with one real embedding. We see $K$ as a subfield of $\mathbb{R}$. The signature is $(1, 1)$, so $r = 1$ and $d_K < 0$. If a unit $u > 1$ is small, then its conjugates are small too, and the discriminant of $\mathbb{Z}[u]$ is small. But this discriminant is a multiple of $d_K$.
 
-::: lemma lem:unth-artin (Artin's bound)
+::: lemma lem:unth-artin (Artin's bound) {lean="none: the bound of Artin on the discriminant through a unit is a long real estimate that Mathlib does not have"}
 Let $K \subset \mathbb{R}$ be a cubic field with $d_K < 0$, and let $u > 1$ be a unit of $K$. Then
 $$ \lvert d_K\rvert < 4u^3 + 24 . $$
 :::
@@ -55,7 +55,7 @@ For the fields $\mathbb{Q}(\sqrt[3]m)$ we now have a complete method. Let $\thet
 $$ \frac{\theta(u - 2)}T < c < \frac{\theta(u + 2)}T . $$ {#eq:unth-column}
 The search goes through $c = 1, 2, 3, \dots$ and stops at the first unit $u > 1$ that it finds. Artin's bound proves that this unit is fundamental. First, $\lvert d_K\rvert \geq 108$ for all these fields. Indeed $\lvert d_K\rvert$ is $27h^2k^2$ or $3h^2k^2$ with $m = hk^2$. For $hk \leq 5$ the number $m$ is $2, 3, 4, 5, 9$ or $25$, and none of these is $\pm1$ modulo $9$. So the fundamental unit is $\varepsilon_1 > 21^{1/3} > 2.7$, and its coefficient $c$ is positive. If $u = \varepsilon_1^k$ with $k \geq 2$, then $u > 7$ and $\varepsilon_1 \leq \sqrt u$. For $u > 7$ we have $\sqrt u + 2 < u - 2$. By @eq:unth-column the coefficient of $\varepsilon_1$ is then smaller than that of $u$, so the search would have stopped at $\varepsilon_1$.
 
-::: algorithm alg:unth-cubic (The fundamental unit of a pure cubic field)
+::: algorithm alg:unth-cubic (The fundamental unit of a pure cubic field) {lean="none: the algorithm certifies the unit by the bound of Artin, which Mathlib does not have"}
 Input: a cube-free integer $m \geq 2$. Output: the fundamental unit $\varepsilon_1 > 1$ of $\mathbb{Q}(\sqrt[3]m)$. The program uses floating point numbers to choose candidates, and checks each norm with integers.
 
 ```go file=examples/T2/units/units.go region=cubic

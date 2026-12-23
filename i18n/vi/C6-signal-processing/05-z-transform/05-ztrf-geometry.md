@@ -1,7 +1,7 @@
 ---
 title: "Cực điểm, không điểm và hình dạng độ lợi"
 source: content/C6-signal-processing/05-z-transform/05-ztrf-geometry.md
-source_hash: "949423b0"
+source_hash: "3d5fd0c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một bản ghi cũ có tiếng ù ở 50 Hz, tần số của lưới điện. 
 
 ## Đọc độ lợi bằng một cái thước
 
-::: proposition prop:ztrf-distances (Độ lợi tính từ các khoảng cách)
+::: proposition prop:ztrf-distances (Độ lợi tính từ các khoảng cách) {lean="none: the gain and the phase from the distances to the zeros and poles need the factored transfer function on the unit circle, which has no short proof from Mathlib"}
 Cho $H = B/A$ là một bộ lọc đệ quy ổn định ở dạng tối giản, và cho $b_K$ là hệ số đầu tiên khác $0$ ở tử. Cho $\zeta_1, \dots, \zeta_{M-K}$ là các không điểm và $p_1, \dots, p_N$ là các cực điểm trong $\mathbb{C} \setminus \{0\}$, mỗi điểm được viết lặp lại một số lần bằng cấp của nó. Khi đó
 $$ |\hat h(\omega)| = |b_K|\, \frac{\prod_i |e^{i\omega} - \zeta_i|}{\prod_j |e^{i\omega} - p_j|} . $$ {#eq:ztrf-distances}
 :::

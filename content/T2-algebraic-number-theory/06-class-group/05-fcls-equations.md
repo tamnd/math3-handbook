@@ -8,7 +8,7 @@ as most books do. So here the variable $y$ is cubed, while in Chapter 3 it was $
 
 ## The theorem
 
-::: theorem thm:fcls-cubes (The equation $x^2 + d = y^3$)
+::: theorem thm:fcls-cubes (The equation $x^2 + d = y^3$) {lean="none: the equation x squared plus d equals y cubed needs the factorization of ideals in an imaginary quadratic field whose class number is prime to 3 and a case analysis, which Mathlib does not have"}
 Let $d > 1$ be squarefree with $d \not\equiv 3 \pmod 4$, and let $3 \nmid h_K$ for $K = \mathbb{Q}(\sqrt{-d})$. Then the equation $x^2 + d = y^3$ has an integer solution exactly when $d = 3a^2 + 1$ or $d = 3a^2 - 1$ for a positive integer $a$. In this case there are exactly two solutions,
 $$ x = \pm a(a^2 - 3d), \qquad y = a^2 + d . $$ {#eq:fcls-cubes-solution}
 :::
@@ -48,7 +48,7 @@ The curves $x^2 + 13 = y^3$ and $x^2 + 74 = y^3$ with the $y$-axis drawn horizon
 
 ## The program
 
-::: algorithm alg:fcls-cubes (The integer solutions of $x^2 + d = y^3$)
+::: algorithm alg:fcls-cubes (The integer solutions of $x^2 + d = y^3$) {lean="none: the algorithm rests on the theorem for x squared plus d equals y cubed, whose proof needs a factorization of ideals that Mathlib does not have"}
 Input: a squarefree integer $d > 1$. Output: the solutions of @eq:fcls-cubes-solution with $x \geq 0$, and whether @thm:fcls-cubes shows that there are no others.
 
 ```go file=examples/T2/classgroup/classgroup.go region=cubes

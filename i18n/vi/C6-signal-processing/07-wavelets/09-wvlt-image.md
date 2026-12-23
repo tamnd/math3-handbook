@@ -1,14 +1,14 @@
 ---
 title: "Hai hướng"
 source: content/C6-signal-processing/07-wavelets/09-wvlt-image.md
-source_hash: "6a35c7c2"
+source_hash: "fec22cea"
 translator: agent
 reviewed_by: ""
 ---
 
 Một ảnh là một hàm của hai biến. Ta biến đổi nó theo hướng $x$ rồi theo hướng $y$. Với một bước, ta được bốn phần tư: trung bình theo cả hai hướng, chi tiết theo một trong hai hướng, và chi tiết theo cả hai. Nói bằng các hàm:
 
-::: proposition prop:wvlt-two-dimensions (Sóng con trong mặt phẳng)
+::: proposition prop:wvlt-two-dimensions (Sóng con trong mặt phẳng) {lean="none: the wavelets in the plane need a multiresolution analysis on L^2 of the line and tensor products of Hilbert bases of L^2, which Mathlib does not have"}
 Cho $\varphi$ và $\psi$ là hàm tỉ lệ và sóng con của một giải tích đa phân giải. Các hàm
 $$ \varphi_{j, k}(x) \, \psi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \varphi_{j, l}(y) , \qquad \psi_{j, k}(x) \, \psi_{j, l}(y) , \qquad j, k, l \in \mathbb{Z} , $$ {#eq:wvlt-plane}
 là một cơ sở trực chuẩn của $L^2(\mathbb{R}^2)$.

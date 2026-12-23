@@ -12,7 +12,7 @@ Let $S$ be a finite set of nonzero primes of $K$. An element $\alpha \in K$ is a
 
 The set $\mathcal{O}_{K,S}$ is a ring, because $v_{\mathfrak{p}}(\alpha\beta) = v_{\mathfrak{p}}(\alpha) + v_{\mathfrak{p}}(\beta)$ and $v_{\mathfrak{p}}(\alpha + \beta) \geq \min(v_{\mathfrak{p}}(\alpha), v_{\mathfrak{p}}(\beta))$. It contains $\mathcal{O}_K$. The set $S$ may be empty, and then $\mathcal{O}_{K,S} = \mathcal{O}_K$ (@prop:idfn-divides). For $K = \mathbb{Q}$ and $S = \{(2), (5)\}$ the S-integers are the fractions $a/10^m$, the finite decimals. The next proposition says that this example is typical.
 
-::: proposition prop:fcls-s-integers (The ring of S-integers)
+::: proposition prop:fcls-s-integers (The ring of S-integers) {lean="none: the description of the S-integers as a localization and of their class group needs a long argument that Mathlib does not have"}
 Let $S$ be a finite set of nonzero primes of $K$.
 
 1. There is an $f \in \mathcal{O}_K$ that is contained in the primes of $S$ and in no other prime, and $\mathcal{O}_{K,S} = \mathcal{O}_K[1/f]$.
@@ -42,7 +42,7 @@ The price is a larger group of units: $2$ is now a unit. Chapter 7 shows that th
 
 The second way keeps the denominators and enlarges the field. By @thm:idfn-ideal-numbers a single ideal becomes principal in a suitable extension, which depends on the ideal. Now that we have finiteness, one extension serves for all.
 
-::: corollary cor:fcls-all-principal (All ideals of $K$ become principal)
+::: corollary cor:fcls-all-principal (All ideals of $K$ become principal) {lean="none: the proof uses the theorem that the ideals become principal in a larger field, which Mathlib does not have"}
 Let $K$ be a number field. There is an extension $L$ of $K$ with $[L : K] \leq h_K$ such that $\mathfrak{a}\mathcal{O}_L$ is principal for every ideal $\mathfrak{a}$ of $\mathcal{O}_K$.
 :::
 

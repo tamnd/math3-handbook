@@ -1,7 +1,7 @@
 ---
 title: "Tìm một hình dạng đã biết trong nhiễu"
 source: content/C6-signal-processing/01-lti-systems/07-ltis-matched.md
-source_hash: "e1baa0a3"
+source_hash: "ad93f298"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với $h \in \ell^2$, các tổng riêng lấy theo $\lvert k \rvert \le K$ là 
 
 Cho bản ghi là $s + w$, một tín hiệu đã biết cộng nhiễu trắng. Trong đầu ra $h * s + h * w$ ta muốn phần tín hiệu tại thời điểm $0$ lớn so với nhiễu.
 
-::: theorem thm:ltis-matched-filter (Bộ lọc phối hợp)
+::: theorem thm:ltis-matched-filter (Bộ lọc phối hợp) {lean="none: Mathlib has no white noise as a family of random variables with the expectation of a convolution, so the bound and its case of equality have no statement there"}
 Cho $s \in \ell^2$ với $s \ne 0$, và cho $w$ là nhiễu trắng với phương sai $\sigma^2$. Với mọi $h \in \ell^2$ mà $h \ne 0$,
 $$ \frac{\lvert (h * s)[0] \rvert^2}{\mathbb{E}\, \lvert (h * w)[0] \rvert^2} \le \frac{\lVert s \rVert_2^2}{\sigma^2} . $$ {#eq:ltis-matched-bound}
 Đẳng thức xảy ra khi và chỉ khi $h[n] = c\, \overline{s[-n]}$ với mọi $n$, với một hằng số $c \ne 0$.

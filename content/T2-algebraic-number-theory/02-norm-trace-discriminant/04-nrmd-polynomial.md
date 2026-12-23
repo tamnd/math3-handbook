@@ -35,7 +35,7 @@ The last computation uses a fact that saves work. For rational $u$ and $v$ with 
 $$ \operatorname{N}(u - va) = \prod_i (u - va_i) = v^n f(u/v) . $$ {#eq:nrmd-norm-linear}
 So norms of linear expressions in $a$ are values of $f(x)$. The same method gives the discriminant of every trinomial of this shape.
 
-::: proposition prop:nrmd-trinomial (Discriminant of a trinomial)
+::: proposition prop:nrmd-trinomial (Discriminant of a trinomial) {lean="none: Mathlib has no closed formula for the discriminant of a trinomial, and the proof through the norm of the derivative at a root is long"}
 For $n \ge 2$,
 $$ \operatorname{disc}(x^n + ax + b) = (-1)^{n(n-1)/2}\bigl( n^n b^{n-1} + (-1)^{n-1}(n-1)^{n-1}a^n \bigr) . $$ {#eq:nrmd-trinomial}
 :::

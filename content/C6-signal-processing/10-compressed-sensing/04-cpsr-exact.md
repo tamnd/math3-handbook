@@ -4,7 +4,7 @@ title: Exact recovery
 
 We now prove the milestone. The hypothesis is about lengths of sparse vectors, and the conclusion is about the 1-norm. The null space property joins the two.
 
-::: theorem thm:cpsr-exact-recovery (Exact recovery by basis pursuit)
+::: theorem thm:cpsr-exact-recovery (Exact recovery by basis pursuit) {lean="none: the exact recovery from delta_2k needs the null space property from the isometry constant with a split of the null vector into blocks of k entries, which has no short proof from Mathlib"}
 Let $A$ be an $m \times N$ matrix over $\mathbb{K}$ and $2k \le N$. If $\delta_{2k} < \frac13$, then every $k$-sparse vector $x \in \mathbb{K}^N$ is the only solution of basis pursuit for $y = Ax$.
 :::
 

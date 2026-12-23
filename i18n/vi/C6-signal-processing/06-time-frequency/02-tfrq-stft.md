@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier thời gian ngắn"
 source: content/C6-signal-processing/06-time-frequency/02-tfrq-stft.md
-source_hash: "78d2bb73"
+source_hash: "11d966e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $f, g \in L^2(\mathbb{R})$ với $\lVert g \rVert = 1$. **Phổ đồ** củ
 
 N8 làm việc với một cửa sổ Gauss, và chỉ chứng minh phép nghịch đảo cho các hàm Schwartz (@prop:uncp-stft-inversion). Thật ra mọi cửa sổ trong $L^2(\mathbb{R})$ đều dùng được, và ta còn có thể dựng lại tín hiệu bằng một cửa sổ thứ hai.
 
-::: theorem thm:tfrq-orthogonality (Năng lượng và phép nghịch đảo với hai cửa sổ)
+::: theorem thm:tfrq-orthogonality (Năng lượng và phép nghịch đảo với hai cửa sổ) {lean="none: Mathlib has the Plancherel theorem on L^2, but not the short-time Fourier transform as a map into L^2 of the plane with Fubini for the double integral, which the relations need"}
 Cho $f, u, g, h \in L^2(\mathbb{R})$.
 
 1. $V_g f$ và $V_h u$ nằm trong $L^2(\mathbb{R}^2)$, và
@@ -41,7 +41,7 @@ Vậy phổ đồ trải năng lượng $\lVert f \rVert^2$ ra trên mặt phẳ
 
 ## Hộp của một cửa sổ
 
-::: proposition prop:tfrq-box (Một giá trị thấy được gì)
+::: proposition prop:tfrq-box (Một giá trị thấy được gì) {lean="none: the time and frequency spread of one value needs the short-time Fourier transform of the Fourier transform and the spreads Delta of g and its transform, which Mathlib does not have"}
 Cho $f, g \in L^2(\mathbb{R})$ với $\lVert g \rVert = 1$, với $\Delta(g)$ và $\Delta(\hat g)$ hữu hạn, và với $\mu(g) = \mu(\hat g) = 0$.
 
 1. $V_g f(x, \xi) = e^{-2\pi i x \xi} \, V_{\hat g} \hat f(\xi, -x)$.

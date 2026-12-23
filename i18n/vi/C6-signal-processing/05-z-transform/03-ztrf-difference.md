@@ -1,7 +1,7 @@
 ---
 title: "Phương trình sai phân"
 source: content/C6-signal-processing/05-z-transform/03-ztrf-difference.md
-source_hash: "d96f23fc"
+source_hash: "3d4dfbf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cả $A$ và $B$ đều là đa thức theo $w = \frac1z$. Ta nói rằng $H = B
 $$ A(z) = \prod_{i=1}^{\ell} \Big( 1 - \frac{p_i}{z} \Big)^{m_i} , \qquad m_1 + \dots + m_\ell = N , $$ {#eq:ztrf-factored}
 với các số $p_i \ne 0$ đôi một khác nhau. Ta luôn gọi một cực điểm theo vị trí $p_i$ của nó trong mặt phẳng của $z$, không theo không điểm $\frac{1}{p_i}$ của $A$ theo biến $w$.
 
-::: theorem thm:ztrf-rational (Đáp ứng xung của các bộ lọc đệ quy)
+::: theorem thm:ztrf-rational (Đáp ứng xung của các bộ lọc đệ quy) {lean="none: the impulse responses of a recursion as sums of polynomials times powers of the poles need partial fractions for rational functions, which Mathlib does not have in this form"}
 Cho $H = B/A$ ở dạng tối giản, với $A$ như trong @eq:ztrf-factored, và cho $h$ là đáp ứng xung của bộ lọc đệ quy @eq:ztrf-recursion với quá khứ bằng không.
 
 (a) Có các đa thức $q_1, \dots, q_\ell$, trong đó $q_i$ có bậc đúng bằng $m_i - 1$, sao cho
