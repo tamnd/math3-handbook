@@ -1,0 +1,12 @@
+key: haussler1995
+type: article
+authors: [David Haussler]
+title: Sphere packing numbers for subsets of the Boolean n-cube with bounded Vapnik-Chervonenkis dimension
+journal: Journal of Combinatorial Theory, Series A
+volume: 69
+number: 2
+year: 1995
+pages: 217-232
+doi: 10.1016/0097-3165(95)90052-7
+open: false
+note: The sharp order of the packing numbers of a class of VC dimension d, which is a power d of the inverse distance with no logarithm.
