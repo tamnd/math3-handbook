@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:qfrm-multiplication {level=1}
-Cho $\mu$ là một độ đo σ-hữu hạn trên $X$ và $g \ge 0$ đo được. Cho $q(u) = \int g |u|^2 \, d\mu$ trên $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Chứng minh rằng $q$ đóng, và rằng toán tử của nó là $M_g$ trên miền xác định cực đại $\{ u : g u \in L^2 \}$. Chứng minh rằng $C = \{ u \in L^2 : u = 0 \text{ tại các điểm mà } g > n, \text{ với một số } n \}$ là một lõi của dạng.
+Cho $\mu$ là một độ đo σ-hữu hạn trên $X$ và $g \ge 0$ đo được. Cho $q(u) = \int g |u|^2 \, d\mu$ trên $Q(q) = \{ u \in L^2 : g^{1/2} u \in L^2 \}$. Chứng minh rằng $q$ đóng, và rằng toán tử của nó là $M_g$ trên miền xác định tối đại $\{ u : g u \in L^2 \}$. Chứng minh rằng $C = \{ u \in L^2 : u = 0 \text{ tại các điểm mà } g > n, \text{ với một số } n \}$ là một lõi của dạng.
 :::
 
 ::: exercise exr:qfrm-c1-closure {level=1}
