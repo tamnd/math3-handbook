@@ -14299,13 +14299,3 @@ symbols:
   - latex: 'r_{ij}(.)'
     meaning: 'the rank of the corner of a matrix with the rows i, ..., n and the columns 1, ..., j'
     volume: G12
-  - latex: 'f^\lambda'
-    meaning: 'the number of paths from the empty diagram to \lambda in Young''s lattice'
-    volume: A8
-    local:
-      - scope: G12/09-weyl-formulas
-        meaning: 'the multiplicity of V(\lambda) in a tensor power of C^n under U(n), again a number of paths'
-  - latex: 'm_\alpha'
-    meaning: 'the multiplicity of a restricted root, the dimension of its root space'
-    concept: restricted-root
-    volume: G12
