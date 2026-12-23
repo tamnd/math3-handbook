@@ -22,7 +22,7 @@ Let $M$ be a nonempty transitive class.
 3. Pairing is true in $M$ if and only if for all $a, b \in M$ there is $c \in M$ with $a \in c$ and $b \in c$.
 4. Union is true in $M$ if and only if for each $A \in M$ there is $u \in M$ with $\bigcup A \subseteq u$.
 5. Power set is true in $M$ if and only if for each $A \in M$ there is $p \in M$ with $\mathcal{P}(A) \cap M \subseteq p$.
-6. Replacement is true in $M$ if and only if this holds for each formula $\psi(x, y, \bar{p})$ and all $A, \bar{p} \in M$: if for each $x \in A$ there is exactly one $y \in M$ with $\psi^M(x, y, \bar{p})$, then some $B \in M$ contains all these $y$.
+6. Replacement is true in $M$ if and only if the following holds for each formula $\psi(x, y, \bar{p})$ and all $A, \bar{p} \in M$. If for each $x \in A$ there is exactly one $y \in M$ with $\psi^M(x, y, \bar{p})$, then some $B \in M$ contains all these $y$.
 7. If $\omega \in M$, then infinity is true in $M$. If infinity and separation are true in $M$, then $\omega \in M$.
 8. Choice is true in $M$ if and only if each set $A \in M$ of nonempty sets has a choice function $f \in M$.
 

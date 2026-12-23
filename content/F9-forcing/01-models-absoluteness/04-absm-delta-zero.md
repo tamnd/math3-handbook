@@ -38,11 +38,13 @@ We use induction on $\varphi$. An atomic formula is equal to its relativization.
 Let $\varphi(y, \bar{z})$ be $\exists x \in y\ \psi(x, y, \bar{z})$, and let $b, \bar{c} \in M$. Then $\varphi^M(b, \bar{c})$ says: there is $a \in M$ with $a \in b$ and $\psi^M(a, b, \bar{c})$. Since $M$ is transitive and $b \in M$, each $a \in b$ is in $M$. So we may leave out "$a \in M$". By the hypothesis for $\psi$, we may replace $\psi^M(a, b, \bar{c})$ by $\psi(a, b, \bar{c})$. We get: there is $a \in b$ with $\psi(a, b, \bar{c})$, and this is $\varphi(b, \bar{c})$. The formula $\forall x \in y\ \psi$ is $\neg \exists x \in y\ \neg \psi$.
 :::
 
+@fig:absm-bounded shows the reason.
+
 ::: figure fig:absm-bounded {fig=f9-absm-bounded width=0.8}
 What a $\Delta_0$ formula with the parameter $b = \{\{1\}, 2\}$ can see. Its first bounded quantifier runs over the elements of $b$, the next one over their elements, and so on. All these sets are in $\operatorname{TC}(b)$, the dashed frame. A transitive class that contains $b$ contains them all. The hollow points are other sets, which the formula never asks about.
 :::
 
-See @fig:absm-bounded. The truth of $\varphi(b)$ depends only on $b$ and on the sets in $\operatorname{TC}(b)$.
+The truth of $\varphi(b)$ depends only on $b$ and on the sets in $\operatorname{TC}(b)$.
 
 ## A list of absolute notions
 
@@ -112,7 +114,7 @@ Let $M$ be the ordinal $\omega + 2 = \{0, 1, 2, \dots, \omega, \omega + 1\}$. It
 3. *"$y$ is the power set of $x$".* The subsets of $2$ are $0$, $1$, $\{1\}$ and $2$. In $M$ there are only $0$, $1$ and $2$. So $M$ says that $3 = \{0, 1, 2\}$ is the power set of $2$. In general $M$ says that $n + 1$ is the power set of $n$.
 :::
 
-All three are $\Pi_1$ notions: "for each function …" and "for each subset …". A small model misses functions and subsets, so it can believe such a statement for lack of a counterexample. The model $\omega + 2$ satisfies few axioms. But a countable transitive model of many axioms makes the same mistakes, as Section 1.7 shows.
+All three are $\Pi_1$ notions: they start with "for each function" or "for each subset". A small model misses functions and subsets, so it can believe such a statement for lack of a counterexample. The model $\omega + 2$ satisfies few axioms. But a countable transitive model of many axioms makes the same mistakes, as Section 1.7 shows.
 
 ::: pitfall
 "$x$ is finite" looks like "$x$ is countable", but it is absolute for the transitive models of ZF without the power set axiom. If $x \in M$ is finite, then a bijection from some $n \in \omega$ onto $x$ is a finite subset of $M$, and $M$ contains its finite subsets by pairing and union. So "finite" goes down as well as up.

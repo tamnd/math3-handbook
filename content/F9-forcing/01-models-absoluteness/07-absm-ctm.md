@@ -77,11 +77,13 @@ Then $d \ne g(n)$ for each $n$, since $n$ is in exactly one of the two sets. So 
 *The bijection is outside $M$.* If $g$ were in $M$, then $d$ would be in $M$ by separation in $M$, as "$n \notin g(n)$" is a $\Delta_0$ formula with the parameter $g$. So $g \notin M$. The same argument with any function $h \in M$ from $\omega$ into $P$ gives a set $d_h \in P$ that is not a value of $h$. So $M$ is right when it says that $P$ is uncountable. It means that no function in $M$ maps $\omega$ onto $P$.
 :::
 
+@fig:absm-two-views shows the two views.
+
 ::: figure fig:absm-two-views {fig=f9-absm-two-views width=0.95}
 The same set $P = \mathcal{P}(\omega) \cap M$ from inside and from outside. Left: the person in $M$ sees that each list $h$ in $M$ misses an element of $P$. Right: in $\mathbf{V}$ the bijection $g$, with dashed arrows, reaches all of $P$. The bijection $g$ and the diagonal set $d$ are outside the frame of $M$.
 :::
 
-@fig:absm-two-views shows the two views. This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we choose a new set $d$ with more care, since an arbitrary one can destroy the axioms: it can code a bijection from $\omega$ onto the ordinals of $M$.
+This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we choose a new set $d$ with more care, since an arbitrary one can destroy the axioms: it can code a bijection from $\omega$ onto the ordinals of $M$.
 
 ## The ordinals of a model
 
@@ -125,7 +127,7 @@ Books on forcing start their proofs with the words "Let $M$ be a countable trans
 
 Each argument is a finite text, so it uses finitely many axioms in $M$. We do not print the list.
 
-This is enough to prove that $\neg$CH is consistent with ZFC. Here is the plan, which Section 5.8 carries out. Suppose that ZFC with $\neg$CH is inconsistent. The proof of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of ZFC, and $\neg$CH. The theory of forcing gives, for these $\sigma_i$, a finite list $\Lambda$ and a proof in ZFC of this statement: each countable transitive model $M$ of $\Lambda$ has an extension $M[G]$ in which $\sigma_1, \dots, \sigma_k$ and $\neg$CH are true. By @thm:absm-ctm, ZFC proves that there is such an $M$. So ZFC proves that there is a set in which $\sigma_1, \dots, \sigma_k, \neg$CH are all true. But no set is a model of sentences that lead to a contradiction. So ZFC is inconsistent.
+This is enough to prove that $\neg$CH is consistent with ZFC. Here is the plan, which Section 5.8 carries out. Suppose that ZFC with $\neg$CH is inconsistent. The proof of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of ZFC, and $\neg$CH. For these $\sigma_i$ the theory of forcing gives a finite list $\Lambda$ and a proof in ZFC. It proves that each countable transitive model $M$ of $\Lambda$ has an extension $M[G]$ in which $\sigma_1, \dots, \sigma_k$ and $\neg$CH are true. By @thm:absm-ctm, ZFC proves that there is such an $M$. So ZFC proves that there is a set in which $\sigma_1, \dots, \sigma_k, \neg$CH are all true. But no set is a model of sentences that lead to a contradiction. So ZFC is inconsistent.
 
 No step assumes that a transitive model of all of ZFC exists.
 

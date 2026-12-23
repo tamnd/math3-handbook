@@ -39,11 +39,13 @@ Let $\delta_\alpha = X_\alpha \cap \omega_1$. Then $\delta_\alpha \in X_{\alpha 
 
 The proof of part 3 uses the axiom of choice, for the $\omega_1$ many choices of a submodel. The case $\theta = \omega_1$ is allowed. In this case all elements of $H(\theta)$ are countable, so by part 1 each countable $X \preccurlyeq H(\omega_1)$ is transitive.
 
+@fig:absm-collapse shows the case $\theta = \omega_3$.
+
 ::: figure fig:absm-collapse {fig=f9-absm-collapse width=0.95}
 A countable $X \preccurlyeq H(\omega_3)$ and its collapse $M$. Upper line: the ordinals of $H(\omega_3)$, with the ordinals of $X$ as thick parts and dots. $X$ contains all ordinals below $\delta_X$, and no ordinal from $\delta_X$ up to $\omega_1$. Lower line: the ordinals of $M$. The gaps are closed, $\omega_1$ goes to $\delta_X$, and $\omega_2$ goes to the order type of $X \cap \omega_2$.
 :::
 
-In @fig:absm-collapse the ordinal $\omega_1 + \beta$ with $\beta < \delta_X$ goes to $\delta_X + \beta$. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
+In the figure the ordinal $\omega_1 + \beta$ with $\beta < \delta_X$ goes to $\delta_X + \beta$. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
 
 ## How the submodels are used
 
