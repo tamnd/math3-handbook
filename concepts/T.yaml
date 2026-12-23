@@ -2556,10 +2556,10 @@
 - id: primitive-zero
   term:
     en: primitive zero of a form
-    vi: không điểm nguyên thủy của một dạng
+    vi: nghiệm nguyên thủy của một dạng
   forms:
     en: [primitive zeros of a form, primitive zero, primitive zeros]
-    vi: [không điểm nguyên thủy]
+    vi: [nghiệm nguyên thủy]
   home: T5/03-hensels-lemma/06-lhen-congruences
   prerequisites: [valuation-ring, multivariate-polynomial-ring]
 - id: henselian-ring
