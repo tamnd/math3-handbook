@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.71pt" height="144.99pt" viewBox="0 0 270.71 144.99">
 <!-- figure f9-fpos-filter from figs/F9/f9-fpos-filter.py, function filt; fig:fpos-filter -->
-<metadata id="m3-figure">{"name": "f9-fpos-filter", "source": "figs/F9/f9-fpos-filter.py", "function": "filt", "labels": ["fig:fpos-filter"], "sha256": "f49063cf039f06d4bae97045362dc3828db34d1d07b4c66426e3365f8aa32181", "alt": "A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both p and q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, and t below r."}</metadata>
+<metadata id="m3-figure">{"name": "f9-fpos-filter", "source": "figs/F9/f9-fpos-filter.py", "function": "filt", "labels": ["fig:fpos-filter"], "sha256": "dacd6249368d908988d21c832d3d845f314472bc1f532a3012e2d0f50fb33660", "alt": "A diagram of nine conditions. The largest element 1 is at the top, p and q are below it, and r is below both p and q. A coloured region contains 1, p, q and r. Outside the region: s below q, a condition below p, and t below r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,10 +53,10 @@
 <path fill="#1f2328" d="M 259.23 139.15 C 259.23 138.16 258.43 137.36 257.44 137.36 C 256.45 137.36 255.65 138.16 255.65 139.15 C 255.65 140.14 256.45 140.95 257.44 140.95 C 258.43 140.95 259.23 140.14 259.23 139.15 Z M 259.23 139.15 "/>
 <path fill="#1f2328" d="M 5.57 139.15 C 5.57 138.16 4.77 137.36 3.78 137.36 C 2.79 137.36 1.99 138.16 1.99 139.15 C 1.99 140.14 2.79 140.95 3.78 140.95 C 4.77 140.95 5.57 140.14 5.57 139.15 Z M 5.57 139.15 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="57.457" y="52.769"/>
+<use xlink:href="#glyph-0-0" x="80.824" y="60.874"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="199.215" y="52.769"/>
+<use xlink:href="#glyph-0-1" x="176.66" y="60.695"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="137.258" y="101.217"/>
