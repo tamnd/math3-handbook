@@ -156,5 +156,41 @@ There are 78498 primes, and $78498^{-1/2} = 0.0036$. Sort the numbers $\{p\alpha
 :::
 
 ::: solution exr:anex-lean
-LEANPLACEHOLDER
+In Lean the number `1 / 0` is 0. So we state the second bound as a product, $2 \lVert \alpha \rVert \cdot |S| \le 1$, and it is also true for an integer $\alpha$. The terms $e(n\alpha)$ are the powers of $z = e(\alpha)$. The steps `h1`, `h2` and `h3` are the formula for $|z - 1|$, the bound for the sine and the bound for $|z^N - 1|$.
+
+```lean
+import Mathlib
+
+open Finset
+
+/-- The geometric sum with the phase `n * α`. The number `|α - round α|` is `‖α‖`. -/
+theorem geometric_sum_bound (α : ℝ) (N : ℕ) :
+    ‖∑ n ∈ range N, Complex.exp (Complex.I * (2 * Real.pi * α : ℝ)) ^ n‖ ≤ N ∧
+    2 * |α - round α| *
+      ‖∑ n ∈ range N, Complex.exp (Complex.I * (2 * Real.pi * α : ℝ)) ^ n‖ ≤ 1 := by
+  set z := Complex.exp (Complex.I * (2 * Real.pi * α : ℝ)) with hz
+  have hz1 : ‖z‖ = 1 := Complex.norm_exp_I_mul_ofReal _
+  constructor
+  · calc _ ≤ ∑ n ∈ range N, ‖z ^ n‖ := norm_sum_le _ _
+      _ = N := by simp [hz1]
+  · -- the distance from `z` to 1
+    have h1 : ‖z - 1‖ = 2 * |Real.sin (Real.pi * (α - round α))| := by
+      rw [hz, Complex.norm_exp_I_mul_ofReal_sub_one, mul_sub, mul_comm Real.pi (round α : ℝ),
+        Real.sin_sub_int_mul_pi, abs_mul, abs_neg_one_zpow, one_mul]
+      rw [show 2 * Real.pi * α / 2 = Real.pi * α by ring]
+      simp
+    have h2 : 2 * |α - round α| ≤ |Real.sin (Real.pi * (α - round α))| := by
+      have hr : |Real.pi * (α - round α)| ≤ Real.pi / 2 := by
+        rw [abs_mul, abs_of_pos Real.pi_pos]
+        nlinarith [abs_sub_round α, Real.pi_pos]
+      have := Real.mul_abs_le_abs_sin hr
+      rwa [abs_mul, abs_of_pos Real.pi_pos, ← mul_assoc,
+        div_mul_cancel₀ _ Real.pi_ne_zero] at this
+    have h3 : ‖∑ n ∈ range N, z ^ n‖ * ‖z - 1‖ ≤ 2 := by
+      rw [← norm_mul, geom_sum_mul]
+      calc ‖z ^ N - 1‖ ≤ ‖z ^ N‖ + ‖(1 : ℂ)‖ := norm_sub_le _ _
+        _ = 2 := by simp [hz1]; norm_num
+    rw [h1] at h3
+    nlinarith [norm_nonneg (∑ n ∈ range N, z ^ n)]
+```
 :::
