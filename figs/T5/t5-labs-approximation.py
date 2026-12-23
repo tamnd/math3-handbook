@@ -46,6 +46,6 @@ def plot(c):
         c.tick(at(F(v, 100)), (0, 1), length=7)
         c.label(at(F(v, 100)), f"0.{v}", pos="below", size="footnotesize", color="muted", gap=6)
     for x in NEAR:
-        c.point(at(x), color="accent", hollow=x != X, r=2.2)
-    c.label(at(X), r"\tfrac{2657}{5329}", pos="above", size="footnotesize", color="accent", gap=4)
+        c.point(at(x), color="ink" if x == X else "accent", hollow=x != X, r=2.8 if x == X else 2.2)
+    c.label(at(X), r"\tfrac{2657}{5329}", pos="above", size="footnotesize", gap=5)
     c.label((-0.45, y), r"\mathbb{R}", pos="left", size="footnotesize")

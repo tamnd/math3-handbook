@@ -42,17 +42,19 @@ def branches(level):
 
 @figure("t5-labs-archimedean", size=(FULL * 0.75, 3.5), alt=ALT)
 def plot(c):
-    c.view(-2.2, 4.5, -3.35, 3.5)
-    c.axes(-2.1, 4.3, -3.25, 3.3, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z")
+    c.view(-2.2, 4.75, -3.35, 3.75)
+    c.axes(-2.1, 4.3, -3.25, 3.3, xlabel=r"\operatorname{Re} z", ylabel=r"\operatorname{Im} z",
+           xticks=[-2, 2], bare="x2")
+    c.label((2, 0), "2", pos="below right", size="footnotesize", gap=2.6)
     for level in LEVELS:
         w = branches(level)
         for sign in (1, -1):
             z = 1 + sign * w
             assert np.allclose(f(z), level)
             c.curve([(p.real, p.imag) for p in z], color="accent", width=1.3 if level == 1 else 0.8)
-    for level in (1, 2, 4, 8):
-        x = 1 + math.sqrt(max(level - 1, 0))
-        if level > 1:
-            c.label((x, 0), str(level), pos="below right", size="scriptsize", color="accent", gap=1.5)
-    c.point((1, 1), r"\xi", pos="right", color="ink")
-    c.point((1, -1), r"\bar\xi", pos="right", color="ink")
+    for level in (2, 4, 8):
+        c.label((1, math.sqrt(level + 1)), str(level), pos="above", size="scriptsize", color="accent", gap=1.5)
+    for y, name in ((1, r"\xi"), (-1, r"\bar\xi")):
+        c.segment((1, y), (3.7, 2.5 * y), color="ink", width=0.5)
+        c.point((1, y), color="ink", r=1.6)
+        c.label((3.7, 2.5 * y), name, pos="right", size="footnotesize", gap=2)

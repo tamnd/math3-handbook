@@ -32,7 +32,7 @@ $$ \lvert x \rvert = \lvert \sigma(x) \rvert_\infty^s \quad \text{for all } x \i
 This is **Ostrowski's theorem on complete fields**. The heart of the proof is Step 3. There $\mathbb{R}$ lies in $K$ already, and we show that each $\xi \in K$ is a zero of a real polynomial of degree $2$. How can we find it? In $\mathbb{C}$ the element $\xi$ is a zero of $X^2 - (z + \bar z)X + z\bar z$ exactly for $z = \xi$ and $z = \bar\xi$. These polynomials are real, so we can put any $\xi \in K$ into them, even if we do not know that $K$ lies in $\mathbb{C}$. We look for the smallest value (@fig:labs-archimedean).
 
 ::: figure fig:labs-archimedean {fig=t5-labs-archimedean width=0.75}
-The function $f(z) = \lvert \xi^2 - (z + \bar z)\xi + z\bar z \rvert$ over the plane of $z$, for $K = \mathbb{C}$ and $\xi = 1 + i$. The curves are the levels $f = \frac14, \frac12, 1, 2, 4, 8$. Here $f(z) = \lvert z - \xi \rvert \lvert z - \bar\xi \rvert$, and the two zeros are $1 + i$ and $1 - i$. The proof shows that such zeros exist for every $K$.
+The function $f(z) = \lvert \xi^2 - (z + \bar z)\xi + z\bar z \rvert$ over the plane of $z$, for $K = \mathbb{C}$ and $\xi = 1 + i$. The curves are the levels $f = \frac14, \frac12, 1, 2, 4, 8$, and the thick one is $f = 1$. Here $f(z) = \lvert z - \xi \rvert \lvert z - \bar\xi \rvert$, and the two zeros are $1 + i$ and $1 - i$. The proof shows that such zeros exist for every $K$.
 :::
 
 ::: proof

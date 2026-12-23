@@ -25,7 +25,7 @@ ALT = ("Three straight lines over log2 of r: a horizontal line at height minus 1
 @figure("t5-labs-gauss-norm", size=(FULL * 0.8, 2.9), aspect="auto", alt=ALT)
 def plot(c):
     c.view(-3.5, 3.6, -3.5, 3.6)
-    c.axes(-3.2, 3.2, -3.0, 3.2, xlabel=r"\log_2 r", ylabel="")
+    c.axes(-3.2, 3.2, -3.0, 3.2, xlabel=r"\log_2 r", ylabel="", bare="0")
     for i, (a, b) in enumerate(((-3.0, 2.9), (-2.8, 2.9), (-0.95, 1.95))):
         c.segment((a, i * a - V[i]), (b, i * b - V[i]), color="muted", width=0.8, dash="dashed")
     top = [(-3.0, -1.0), *[(float(x), float(y)) for x, y in corners], (1.95, 2.9)]
