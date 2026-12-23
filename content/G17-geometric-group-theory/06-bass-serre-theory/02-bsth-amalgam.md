@@ -71,7 +71,7 @@ The tree of $\langle s \rangle *_C \langle u \rangle$ for $s^4 = u^6 = 1$ and $s
 In topology amalgams come from spaces that are glued.
 
 ::: example ex:bsth-surface-separating (A curve that separates a surface)
-Let $M_2$ be the closed surface of genus $2$, with $\pi_1(M_2) = \langle a, b, c, d \mid [a, b][c, d] \rangle$ (@prop:svk-surfaces). The curve $\gamma$ in @fig:bsth-surface cuts it into two surfaces of genus $1$ with one boundary circle. Their groups are the free groups $F(a, b)$ and $F(c, d)$, and $\gamma$ is $[a, b]$ in the first and $[c, d]^{-1}$ in the second. By van Kampen's theorem (@thm:svk-van-kampen), $\pi_1(M_2) = F(a, b) *_{\mathbb{Z}} F(c, d)$ with $[a, b] = [d, c]$. By @cor:bsth-amalgam-reduced, $a$ and $b$ generate a free group in $\pi_1(M_2)$.
+Let $M_2$ be the closed surface of genus $2$, with $\pi_1(M_2) = \langle a, b, c, d \mid [a, b][c, d] \rangle$ (@prop:svk-surfaces). The curve $\gamma$ in @fig:bsth-surface cuts it into two surfaces of genus $1$ with one boundary circle. Their groups are the free groups $F(a, b)$ and $F(c, d)$, and $\gamma$ is $[a, b]$ in the first and $[c, d]^{-1}$ in the second. By van Kampen's theorem (@thm:svk-van-kampen), $\pi_1(M_2) = F(a, b) *_{\mathbb{Z}} F(c, d)$ with $[a, b] = [d, c]$. Both maps from $\mathbb{Z}$ are injective, since a commutator $\neq 1$ in a free group has infinite order. By @cor:bsth-amalgam-reduced, $a$ and $b$ generate a free group in $\pi_1(M_2)$.
 :::
 
 ::: figure fig:bsth-surface {fig=g17-bsth-surface width=0.9}

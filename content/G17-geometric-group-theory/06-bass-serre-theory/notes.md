@@ -10,10 +10,10 @@ Serre gave a course on trees and amalgams at the Collège de France in 1968/69, 
 
 ## Where it goes
 
-Chapter 7 studies groups that contain no free group for another reason, the amenable groups. Chapter 8 has a property for unitary representations that implies property FA. G25 treats buildings, in which trees are the case of dimension $1$. N5 has the action of $SL(2, \mathbb{Z})$ on the upper half-plane, and the tree of Section 6.6 lies in it. G18 cuts $3$-manifolds along surfaces and gets splittings of their groups.
+Chapter 7 studies the amenable groups, which contain no free group of rank $2$. Chapter 8 has a property for unitary representations that implies property FA. G25 treats buildings, in which trees are the case of dimension $1$. N5 has the action of $SL(2, \mathbb{Z})$ on the upper half-plane, and the tree of Section 6.6 lies in it. G18 cuts $3$-manifolds along surfaces and gets splittings of their groups.
 
 ## Other books
 
-Serre's book treats most of this chapter. Bridson and Haefliger treat amalgams and trees in [@bridsonhaefliger1999, Chapters II.12 and III.Γ], and Druţu and Kapovich prove the theorem of Stallings in [@drutukapovich2018, Chapter 20].
+Serre's book treats most of this chapter. Bridson and Haefliger treat amalgams and trees in [@bridsonhaefliger1999, Chapters II.12 and III.Γ], and Druţu and Kapovich prove the theorem of Stallings in [@drutukapovich2018, Chapters 20 and 21].
 
 Mathlib has normal forms for amalgams as `Monoid.PushoutI.NormalWord` and for HNN extensions as `HNNExtension.NormalWord` [@mathlib2026]. Britton's lemma is `HNNExtension.ReducedWord.toList_eq_nil_of_mem_of_range`. We found no actions of groups on trees there.

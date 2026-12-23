@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:bsth-stallings
 1. Over $\{ \pm I \} \cong \mathbb{Z}/2$. It contains $F_2$ with finite index, so it has infinitely many ends.
 2. $\mathbb{Z}^2$ has one end (@prop:gend-product), so by @thm:bsth-stallings it does not split over a finite group. It is an HNN extension of $\langle a \rangle \cong \mathbb{Z}$ with $C = D = \langle a \rangle$. So it splits over $\mathbb{Z}$.
-3. The finite group over which $G$ splits is trivial only because $G$ is torsion-free. $SL(2, \mathbb{Z})$ splits over $\{ \pm I \}$. So it is not a free product, and @thm:bsth-kurosh does not apply.
+3. The finite group over which $G$ splits is trivial only because $G$ is torsion-free. $SL(2, \mathbb{Z})$ splits over $\{ \pm I \}$. It is not a free product of two nontrivial groups, since such a product has trivial centre by @exr:bsth-centre, but $-I$ is central. So @thm:bsth-kurosh does not apply.
 :::
 
 ::: answer chk:bsth-fa

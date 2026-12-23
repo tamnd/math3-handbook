@@ -5,7 +5,7 @@ title: "HNN extensions"
 Take a space $X$ and attach the ends of a cylinder to two curves $\gamma$ and $\delta$ in $X$ (@fig:bsth-hnn). There is a new loop $t$ that runs along the cylinder, and in the new space $t\gamma t^{-1}$ is homotopic to $\delta$.
 
 ::: figure fig:bsth-hnn {fig=g17-bsth-hnn width=0.95}
-Left: a space $X$ and a cylinder that joins the curves $\gamma$ and $\delta$. Right: a covering space in which the cylinders are unrolled. Each copy of $X$ gives a vertex of a tree, and each cylinder an edge.
+Left: a space $X$ and a cylinder that joins the curves $\gamma$ and $\delta$. Right: a part of a covering space in which the cylinders are unrolled. Each copy of $X$ gives a vertex of a tree, and each cylinder an edge.
 :::
 
 ::: definition def:bsth-hnn (HNN extension)

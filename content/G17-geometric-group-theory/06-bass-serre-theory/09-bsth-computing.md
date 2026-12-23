@@ -8,7 +8,7 @@ Britton's lemma and the normal form of an amalgam become programs with a stack.
 Input: a word $a^{k_0}t^{\varepsilon_1}a^{k_1} \cdots t^{\varepsilon_r}a^{k_r}$. Output: a reduced word for the same element of $BS(m, n)$.
 
 1. Begin with $a^{k_0}$, and add the pairs $t^{\varepsilon_i}a^{k_i}$ one after the other.
-2. Before each step look at the end $t^{\delta}a^k$ of the word so far. If $\delta = 1$, $\varepsilon_i = -1$ and $m$ divides $k$, then replace $t^{\delta}a^kt^{\varepsilon_i}$ by $a^{kn/m}$. If $\delta = -1$, $\varepsilon_i = 1$ and $n$ divides $k$, then replace it by $a^{km/n}$.
+2. Before each step look at the end $t^{\delta}a^k$ of the word so far. If $\delta = 1$, $\varepsilon_i = -1$ and $m$ divides $k$, then replace $t^{\delta}a^kt^{\varepsilon_i}$ by $a^{kn/m}$. If $\delta = -1$, $\varepsilon_i = 1$ and $n$ divides $k$, then replace it by $a^{km/n}$. Then join the powers of $a$ at the end.
 :::
 
 After each step the word is reduced, since only its end can contain a pinch. By @thm:bsth-britton the element is $1$ exactly if the output is $a^0$. The word of @ex:bsth-not-one does not change, and the program reduces its image under $a \mapsto a^2$ to $a^0$. The exponents can grow exponentially, for $t^rat^{-r} = a^{2^r}$ in $BS(1, 2)$.
