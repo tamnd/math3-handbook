@@ -12,7 +12,7 @@ Let $D$ be the set of all sequences in $2^{<\omega}$ that contain a 0 with a 1 d
 A dense set of nodes in the tree $2^{<\omega}$, in colour, and the set of the branches through these nodes. At the bottom the branches are points of a line, and the coloured intervals are the sets $N_s$ for the first nodes of the set. The intervals of all nodes together form a dense open set.
 :::
 
-The space $2^\omega$ is the set of all functions $x: \omega \to 2$. It carries the topology of the [[cantor-cube]] (@def:tych-cantor-cube). For $p \in \operatorname{Fn}(\omega, 2)$ let $N_p = \{x \in 2^\omega : p \subseteq x\}$. The sets $N_p$ form a basis of the topology. Two facts are used all the time. First, $q \le p$ gives $N_q \subseteq N_p$. Second, $N_p \cap N_q \ne \emptyset$ if and only if $p$ and $q$ are compatible, and then $N_p \cap N_q = N_{p \cup q}$.
+The space $2^\omega$ is the set of all functions $x: \omega \to 2$. It carries the topology of the [[cantor-cube]] (@def:tych-cantor-cube). For $p \in \operatorname{Fn}(\omega, 2)$ let $N_p = \{x \in 2^\omega : p \subseteq x\}$. The sets $N_p$ form a basis of the topology. If $q \le p$, then $N_q \subseteq N_p$. Moreover $N_p \cap N_q \ne \emptyset$ if and only if $p$ and $q$ are compatible, and then $N_p \cap N_q = N_{p \cup q}$.
 
 ## The dictionary
 
@@ -68,12 +68,12 @@ Let $A$ and $B$ be nonempty countable dense linear orders without end points. Le
 *Part 3.* There are countably many sets $D_a$ and $E_b$. By @lem:fpos-rasiowa-sikorski a filter $G$ with $p \in G$ meets them all.
 :::
 
-What is new, compared with the proof in F3? There the elements of $A$ and $B$ take turns. Now we see that the order of the steps does not matter. By part 3 each finite piece can be continued. And we can add more demands without a new proof, as long as they are dense and countable in number. @exr:fpos-two-colors does this.
+In the proof of F3 the elements of $A$ and $B$ take turns. Now we see that the order of the steps does not matter. And we can add more demands without a new proof, as long as they are dense and countable in number. @exr:fpos-two-colors does this.
 
 The word "countable" cannot be dropped. Let $A = \mathbb{R}$ and $B = \mathbb{R} \setminus \{0\}$. Part 1 and its proof stay true, so all sets $D_a$ and $E_b$ are dense. But no filter meets them all. Such a filter would give an isomorphism, and in $\mathbb{R}$ each nonempty bounded set has a least upper bound, while in $\mathbb{R} \setminus \{0\}$ the negative numbers have none. Which posets allow more than countably many dense sets? This is the question of Section 9.2.
 
 ::: pitfall
-A generic filter on this poset $\mathbb{P}$ over $M$ gives an isomorphism that is not in $M$, since $\mathbb{P}$ is atomless. But $M$ knows already that $A$ and $B$ are isomorphic, if they are countable in $M$. Forcing can add a new object of a kind that $M$ has.
+A generic filter on this poset $\mathbb{P}$ over $M$ gives an isomorphism that is not in $M$, since $\mathbb{P}$ is atomless. But $M$ knows already that $A$ and $B$ are isomorphic, if they are countable in $M$.
 :::
 
 ::: check chk:fpos-baire

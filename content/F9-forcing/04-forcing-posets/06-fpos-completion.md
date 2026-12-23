@@ -20,7 +20,7 @@ A **complete Boolean algebra** is a Boolean algebra $B$ in which each set $S \su
 
 The set $B^+$ is a forcing poset with the largest element 1. Two elements $a, b \in B^+$ are compatible if and only if $a \wedge b \ne 0$. We need one law for infinite joins:
 $$ a \wedge \bigvee S = \bigvee \{a \wedge s : s \in S\} . $$
-The left side is an upper bound of all $a \wedge s$. Let $u$ be any upper bound of them. For $s \in S$ we have $s = (a \wedge s) \vee (\neg a \wedge s) \le u \vee \neg a$. So $\bigvee S \le u \vee \neg a$, and $a \wedge \bigvee S \le a \wedge u \le u$. In particular, if $a \wedge s = 0$ for all $s \in S$, then $a \wedge \bigvee S = 0$.
+The left side is an upper bound of all $a \wedge s$. Let $u$ be any upper bound of them. For $s \in S$ we have $s = (a \wedge s) \vee (\neg a \wedge s) \le u \vee \neg a$. So $\bigvee S \le u \vee \neg a$, and $a \wedge \bigvee S \le a \wedge u \le u$.
 
 In $B^+$ the order can be read from compatibility. If $a \not\le b$, then $a \wedge \neg b$ is a nonzero element below $a$ that is incompatible with $b$. Many posets have the same property.
 
@@ -39,7 +39,7 @@ The poset $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ is not separative: $\mathbb{
 The algebra for a given poset comes from topology. Look at the open set $U = (0, 1) \cup (1, 2)$ in $\mathbb{R}$. The point 1 is missing. The interior of the closure of $U$ fills the gap: $\operatorname{int} \overline{U} = \operatorname{int} [0, 2] = (0, 2)$.
 
 ::: figure fig:fpos-regular-open {fig=f9-fpos-regular-open width=0.85}
-Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom: the interior $(0, 2)$ of the closure. The set $U$ is not regular open, and $(0, 2)$ is the regular open set that $U$ gives.
+Top: the open set $U = (0, 1) \cup (1, 2)$. Middle: its closure $[0, 2]$. Bottom: the interior $(0, 2)$ of the closure. So $U$ is not regular open.
 :::
 
 ::: definition def:fpos-regular-open (Regular open set)
@@ -136,7 +136,7 @@ By (d) and (c), $k(h(b)) = \bigvee \{e(q) : e(q) \le b\} = b$. The roles of $e$ 
 :::
 
 ::: pitfall
-If $\mathbb{P} \in M$, then $M$ can build its own completion $B = \operatorname{RO}(\mathbb{P})^M$. In $M$ each subset of $B$ has a join. Seen from $V$, the algebra $B$ is countable, and a set $S \subseteq B$ that is not in $M$ need not have a join. "Dense" is absolute, but "complete" is not.
+If $\mathbb{P} \in M$, then $M$ can build its own completion $B = \operatorname{RO}(\mathbb{P})^M$. In $M$ each subset of $B$ has a join. Seen from $\mathbf{V}$, the algebra $B$ is countable, and a set $S \subseteq B$ that is not in $M$ need not have a join. "Dense" is absolute, but "complete" is not.
 :::
 
 The elements of $\operatorname{RO}(\mathbb{P})$ can serve as truth values: $p$ decides that $b$ is true if $e(p) \le b$. Scott and Solovay built forcing on this idea.

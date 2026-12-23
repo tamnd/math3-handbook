@@ -32,9 +32,9 @@ You know the word filter from F3. A [[set-filter]] on a set $S$ (@def:club-filte
 
 In the rest of this chapter $M$ is a [[countable-transitive-model]] of ZFC. As in Section 1.7, this means a model of a finite list of axioms that is long enough for the argument (@rem:absm-finite-list). The poset $\mathbb{P}$ and its order are elements of $M$.
 
-There are two readings of "$D$ is dense": it can be true in $V$ or true in $M$. For $D \in M$ the two are the same. Indeed, "$D$ is dense in $\mathbb{P}$" is the formula $\forall p \in \mathbb{P}\ \exists d \in D\ (d \le p)$, where $d \le p$ says that the pair $(d, p)$ is an element of the relation. All quantifiers have a bound, so this is a $\Delta_0$ formula, and it is absolute for $M$ by @thm:absm-delta-zero and @prop:absm-basic-notions. In the same way the notions "forcing poset", "compatible", "antichain", "maximal antichain" (use part 2 of @lem:fpos-maximal-antichain), "predense", "open" and "filter" are absolute. But the *collection* of the dense sets is not. The model has only countably many dense subsets of $\mathbb{P}$, and $V$ can have more.
+There are two readings of "$D$ is dense": it can be true in $\mathbf{V}$ or true in $M$. For $D \in M$ the two are the same. Indeed, "$D$ is dense in $\mathbb{P}$" is the formula $\forall p \in \mathbb{P}\ \exists d \in D\ (d \le p)$, where $d \le p$ says that the pair $(d, p)$ is an element of the relation. All quantifiers have a bound, so this is a $\Delta_0$ formula, and it is absolute for $M$ by @thm:absm-delta-zero and @prop:absm-basic-notions. In the same way the notions "forcing poset", "compatible", "antichain", "maximal antichain" (use part 2 of @lem:fpos-maximal-antichain), "predense", "open" and "filter" are absolute. But the *collection* of the dense sets is not. The model has only countably many dense subsets of $\mathbb{P}$, and $\mathbf{V}$ can have more.
 
-Is $\operatorname{Fn}(I, J)$ in $M$? Let $I, J \in M$. Each finite subset of $I \times J$ is in $M$, since $M$ is closed under pairs and under unions of two sets. So $M$ and $V$ have the same finite partial functions, and $\operatorname{Fn}(I, J)^M = \operatorname{Fn}(I, J)$. For $\kappa > \omega$ this fails in general: $\operatorname{Fn}(I, J, \kappa)^M$ contains only those small partial functions that are elements of $M$.
+Is $\operatorname{Fn}(I, J)$ in $M$? Let $I, J \in M$. Each finite subset of $I \times J$ is in $M$, since $M$ is closed under pairs and under unions of two sets. So $M$ and $\mathbf{V}$ have the same finite partial functions, and $\operatorname{Fn}(I, J)^M = \operatorname{Fn}(I, J)$. For $\kappa > \omega$ this fails in general: $\operatorname{Fn}(I, J, \kappa)^M$ contains only those small partial functions that are elements of $M$.
 
 ## Existence
 
@@ -56,14 +56,14 @@ Let $M$ be a countable transitive model of ZFC, let $\mathbb{P} \in M$ be a forc
 The set of the dense subsets of $\mathbb{P}$ that are elements of $M$ is a subset of $M$, so it is countable. List it as $D_0, D_1, \dots$ and use @lem:fpos-rasiowa-sikorski.
 :::
 
-The list $D_0, D_1, \dots$ exists in $V$, and in general not in $M$. So the proof does not say that $G$ is in $M$, and usually it is not.
+The list $D_0, D_1, \dots$ exists in $\mathbf{V}$, and in general not in $M$. So the proof does not say that $G$ is in $M$, and usually it is not.
 
 ::: figure fig:fpos-run {fig=f9-fpos-run width=0.95}
-A decreasing sequence of conditions that enters five dense sets. Each oval is one dense set, and the condition $p_n$ is in the first $n$ ovals. The condition $p_4$ is equal to $p_3$, since $p_3$ is in the fourth set already. The generic filter consists of all conditions above some $p_n$.
+A decreasing sequence of conditions that enters five dense sets. The bars in the row of $D_k$ cover the conditions that are in $D_k$, and the ring marks $p_k$. The first four sets are open, so the sequence stays in them. The set $D_5$ is not open: $p_2$ is in it and $p_3$ is not.
 :::
 
 ::: example ex:fpos-run (Five demands)
-We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets: (1) the number 3 is in the domain; (2) the value 1 occurs at a place $\ge 5$; (3) the values 1, 1, 0 occur at three places in a row; (4) the condition is not a part of the function of the set of the even numbers; (5) the value 0 occurs as often as the value 1. We write a condition as a sequence of signs, with a dot at each place without a value.
+We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets $D_1, \dots, D_5$: (1) the number 3 is in the domain; (2) the value 1 occurs at a place $\ge 5$; (3) the values 1, 1, 0 occur at three places in a row; (4) the condition is not a part of the function of the set of the even numbers; (5) the value 0 occurs as often as the value 1. We write a condition as a sequence of signs, with a dot at each place without a value.
 
 | $n$ | $p_n$ | Why |
 |---|---|---|
@@ -71,10 +71,10 @@ We work in $\operatorname{Fn}(\omega, 2)$ with these five dense sets: (1) the nu
 | 1 | ${\cdot}{\cdot}{\cdot}0$ | 3 is in the domain |
 | 2 | ${\cdot}{\cdot}{\cdot}0{\cdot}1$ | the value at 5 is 1 |
 | 3 | $1100{\cdot}1$ | the block 1, 1, 0 starts at the place 0 |
-| 4 | $1100{\cdot}1$ | the value at 1 is 1, and 1 is not even |
+| 4 | $1100{\cdot}1$ | nothing to do: the value at 1 is 1, and 1 is not even |
 | 5 | $110001$ | three times 0 and three times 1 |
 
-@fig:fpos-run shows the run. The set (5) is not open, so a later step can destroy the balance. This does not matter: the filter still contains $p_5$.
+@fig:fpos-run shows the run. The set $D_5$ is not open, so a later step can destroy the balance. This does not matter: the filter still contains $p_5$.
 :::
 
 ::: example ex:fpos-misses-one (Three dense sets, and a fourth one)
@@ -99,7 +99,7 @@ Let $\mathbb{P} \in M$ be a forcing poset in which each condition has two incomp
 Suppose that $G \in M$. Then the set $D = \mathbb{P} \setminus G$ is in $M$. It is dense: let $p \in \mathbb{P}$, and let $q, r$ be incompatible extensions of $p$. The two members of a filter are always compatible, so $q$ and $r$ are not both in $G$. Hence $q \in D$ or $r \in D$. Now $G$ is generic over $M$, so $G \cap D \ne \emptyset$. But $G$ and $\mathbb{P} \setminus G$ have no common element. This is a contradiction.
 :::
 
-The demand $D$ says "be different from $G$", as in Section 4.1. The proof also shows that no filter on such a poset meets *all* dense subsets in $V$: take $V$ in place of $M$.
+The demand $D$ says "be different from $G$", as in Section 4.1. The proof also shows that no filter on such a poset meets *all* dense subsets in $\mathbf{V}$: take $\mathbf{V}$ in place of $M$.
 
 The hypothesis is needed. If $p \in \mathbb{P}$ has no two incompatible extensions, then the conditions that are compatible with $p$ form a filter that is in $M$ and meets all dense sets (@exr:fpos-minimal).
 

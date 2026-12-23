@@ -2,7 +2,7 @@
 title: What a generic object does
 ---
 
-This section shows three new objects that a generic filter can give. Then it gives four forms of the definition, so that you can take the one that fits your proof.
+This section shows three new objects that a generic filter can give. Then it gives four forms of the definition.
 
 In this section $M$ is a countable transitive model of ZFC. A *real* is here a function from $\omega$ to $2$, or the set $\{n : g(n) = 1\}$ that belongs to such a function $g$.
 
@@ -41,7 +41,7 @@ $$ D_{\alpha, \beta} = \{p : p(\alpha, n) \ne p(\beta, n) \text{ for some } n \t
 This set is in $M$. It is dense: a condition $p$ is finite, so there is a column $n$ in which $p$ decides nothing. We add the values $p(\alpha, n) = 0$ and $p(\beta, n) = 1$. So $G$ meets $D_{\alpha, \beta}$, and $g_\alpha \ne g_\beta$. The map $\alpha \mapsto g_\alpha$ from $\omega_2^M$ to the reals is one-to-one.
 
 ::: pitfall
-This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $V$. In the larger model it has $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example before shows that a generic filter can destroy cardinals. Chapter 6 answers the question for $\operatorname{Fn}(\lambda \times \omega, 2)$.
+This does not show yet that the [[continuum-hypothesis]] fails in a larger model. The set $\omega_2^M$ is a countable ordinal in $\mathbf{V}$. In the larger model it has $\omega_2^M$ many reals, but is $\omega_2^M$ still the second uncountable cardinal there? The example before shows that a generic filter can destroy cardinals. Chapter 6 answers the question for $\operatorname{Fn}(\lambda \times \omega, 2)$.
 :::
 
 ## Four forms of the definition
@@ -64,8 +64,6 @@ Let $\mathbb{P} \in M$ be a forcing poset, and let $G$ be a filter on $\mathbb{P
 
 *From 4 to 1.* Let $D \in M$ be dense. The axiom of choice is true in $M$, and so @lem:fpos-maximal-antichain is true in $M$. Its part 3 gives a set $A \in M$ with $A \subseteq D$ that is a maximal antichain in $M$. The notion is absolute, so $A$ is a maximal antichain. Take $p \in G \cap A$. Then $p \in G \cap D$.
 :::
-
-Only the last step uses choice in $M$. For the first three forms, a model of ZF is enough.
 
 The fourth form explains the word "decision". A maximal antichain $A \in M$ is a question with one answer for each $a \in A$. A generic filter contains *exactly one* element of $A$: at least one by the proposition, and at most one since two members of $A$ are incompatible. For example, the conditions $\{(5, 0)\}$ and $\{(5, 1)\}$ are the two answers to the question "what is $g(5)$?".
 

@@ -26,7 +26,7 @@ We write $\mathbb{P}$ for the triple. Three points need attention.
 
 **The order looks down.** The relation $p \le q$ means that $p$ is stronger: $p$ decides more. A condition with more information allows fewer sets $b$, and this is a reason to call it smaller.
 
-**Two conditions can be equal in strength.** We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. This freedom is useful in later chapters. The price is some care with words such as "minimal".
+**Two conditions can be equal in strength.** We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. This freedom is useful in later chapters.
 
 **Antichains are thinner than you may expect.** In the theory of orders, an [[antichain]] is a set of pairwise incomparable elements. In this volume *antichain* always means pairwise incompatible, and this is more. The conditions $0{\cdot}$ and ${\cdot}1$ are incomparable but compatible, so $\{0{\cdot}, {\cdot}1\}$ is not an antichain.
 
@@ -62,7 +62,7 @@ Let $[\omega]^\omega$ be the set of all infinite subsets of $\omega$, with $a \l
 Two conditions $a$ and $b$ are compatible if and only if $a \cap b$ is infinite. The set of the even numbers and the set of the odd numbers form a maximal antichain, since each infinite set has infinite intersection with one of them. The set of the even numbers and the set of the primes are also incompatible, although 2 is in both. The poset is atomless, since each infinite set splits into two infinite sets.
 :::
 
-There is a second natural order on the same set: $a \le^* b$ if $a \setminus b$ is finite. It is reflexive and transitive, and two sets are compatible for $\le^*$ if and only if they are compatible for $\subseteq$. But $\omega \le^* \omega \setminus \{0\}$ and $\omega \setminus \{0\} \le^* \omega$. Here two different conditions are equal in strength.
+There is a second natural order on the same set: $a \le^* b$ if $a \setminus b$ is finite. The compatible pairs are the same. But $\omega$ and $\omega \setminus \{0\}$ are now equal in strength.
 
 ## Dense sets
 
@@ -115,7 +115,7 @@ Let $\mathbb{P}$ be a forcing poset.
 The proof uses the axiom of choice. For a countable poset we do not need it: we go through a list of the conditions, and take each one that is incompatible with all that we took before.
 
 ::: pitfall
-Do not read "dense" as "large in number". In $2^{<\omega}$ the sequences with a million ones in a row form a dense set, although none of them is short. The sequences that do not start with 00 are three quarters of all sequences of each length $n \ge 2$, but they do not form a dense set.
+Do not read "dense" as "large in number". In $2^{<\omega}$ the sequences with a million ones in a row form a dense set, although none of them is short. The sequences that do not start with 00 are three quarters of all sequences of length 100, but they do not form a dense set.
 :::
 
 ::: check chk:fpos-posets

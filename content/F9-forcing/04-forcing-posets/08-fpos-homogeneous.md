@@ -38,7 +38,7 @@ Let $\mathbb{P}$ be weakly homogeneous, and let $U \subseteq \mathbb{P}$ be a no
 Take $p \in U$, and let $q \in \mathbb{P}$. There is an automorphism $i$ such that $i(p)$ and $q$ have a common extension $r$. Now $i(p) \in U$, and $U$ is open, so $r \in U$ and $r \le q$.
 :::
 
-Here is the use of it. Let $\sigma$ be a statement about the generic object that mentions no special condition, and let $U$ be the set of the conditions that guarantee $\sigma$. Automorphisms do not change $U$. So if one condition guarantees $\sigma$, then $U$ is dense, each generic filter meets $U$, and $\sigma$ holds for *all* generic filters. Chapter 5 makes the word "guarantee" precise, and Chapter 6 uses the argument.
+Let $\sigma$ be a statement about the generic object that mentions no special condition, and let $U$ be the set of the conditions that guarantee $\sigma$. Automorphisms do not change $U$. So if one condition guarantees $\sigma$, then $U$ is dense, each generic filter meets $U$, and $\sigma$ holds for *all* generic filters. Chapter 5 makes the word "guarantee" precise, and Chapter 6 uses the argument.
 
 An automorphism $i \in M$ is a dense embedding of $\mathbb{P}$ into $\mathbb{P}$. So if $G$ is generic over $M$, then $i[G]$ is generic over $M$ too (@lem:fpos-dense-embedding). For example, let $s: \omega \to 2$ be in $M$, and exchange 0 and 1 at each place $k$ with $s(k) = 1$. If $g$ is the function of a generic filter, then so is $g'$ with $g'(k) = g(k) + s(k) \bmod 2$. In particular, you can change finitely many values of a generic real, and it stays generic.
 

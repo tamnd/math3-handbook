@@ -68,7 +68,7 @@ Let $\mathbb{P}$ be a separative poset with a countable dense subset $D$. Show t
 :::
 
 ::: exercise exr:fpos-two-colors {level=3}
-Let $A$ and $B$ be nonempty countable dense linear orders without end points. In both orders each element is red or blue, and between any two elements there are a red one and a blue one. Show that there is an isomorphism from $A$ to $B$ that keeps the colors.
+Let $A$ and $B$ be nonempty countable dense linear orders without end points. In both orders each element is red or blue, and between any two elements there are a red one and a blue one. Show that there is an isomorphism from $A$ to $B$ that keeps the colours.
 :::
 
 ::: exercise exr:fpos-stone {level=4 source=stone1937}
@@ -92,6 +92,6 @@ In Mathlib, `Order.idealOfCofinals` builds an ideal that meets countably many co
 ## Talk about it
 
 - Explain to a friend why one set of natural numbers can meet all demands of a countable model, but not all demands.
-- A generic real contains a million ones in a row. Does this make it special? Compare it with the digits of $\pi$.
+- A generic real contains a million ones in a row. Does this make it special?
 - *Teach it.* Show with the nine conditions of $\operatorname{Fn}(2, 2)$ what an antichain, a dense set and a generic filter are.
 - Project: choose six demands for a set of natural numbers, and find by hand a short condition that meets all of them.

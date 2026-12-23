@@ -9,7 +9,7 @@ Two posets can look different and still give the same generic objects.
 Compare $\operatorname{Fn}(2, 2)$ with the tree of all sequences of zeros and ones of length at most 2. The first poset has nine conditions, the second has seven. The tree lacks the conditions ${\cdot}0$ and ${\cdot}1$, since it decides the place 0 first. But below each condition of both posets there is one of the four conditions $00$, $01$, $10$ and $11$. A generic filter contains one of these four, and then we know the whole filter. @fig:fpos-embedding shows the common part.
 
 ::: figure fig:fpos-embedding {fig=f9-fpos-embedding width=0.98}
-Two posets with the same dense part, in colour. Left: $\operatorname{Fn}(2, 2)$. Right: the tree of the sequences of length at most 2. The other conditions are different, but each generic filter is fixed by its element in the coloured part.
+Two posets with the same dense part, in colour. Left: $\operatorname{Fn}(2, 2)$. Right: the tree of the sequences of length at most 2.
 :::
 
 ## Two kinds of maps
@@ -78,7 +78,7 @@ Let $r_0, s_0$ be incompatible extensions of $q$, let $r_1, s_1$ be incompatible
 For the last property we show by induction on $n$ that each $p \in \mathbb{P}$ is compatible with $j(s)$ for some $s$ of length $n$. This is clear for $n = 0$. If $r$ is a common extension of $p$ and $j(s)$, then $r$ is compatible with some element of $A_s$, so $p$ is compatible with some $j(s^\frown k)$. Now let $p = p_n$, and take $s$ of length $n + 1$ such that $j(s)$ is compatible with $p_n$. Since $j(s) \in D_n$, we get $j(s) \le p_n$.
 :::
 
-If $\mathbb{P} \in M$ is countable in $M$, then the theorem is true in $M$, and $M$ has such a map $j$. With @lem:fpos-dense-embedding we see that every such poset gives the same extensions as $\omega^{<\omega}$. So a new real from $\operatorname{Fn}(\omega, 2)$ and a new function from $\operatorname{Fn}(\omega, \omega)$ come together: from one of them you can compute one of the other kind.
+If $\mathbb{P} \in M$ is countable in $M$, then the theorem is true in $M$, and $M$ has such a map $j$. With @lem:fpos-dense-embedding we see that every such poset gives the same extensions as $\omega^{<\omega}$. So a generic function on $\operatorname{Fn}(\omega, 2)$ gives one on $\operatorname{Fn}(\omega, \omega)$, and the other way round.
 
 ::: example ex:fpos-tree-code (From natural numbers to bits)
 For $\mathbb{P} = 2^{<\omega}$ we can write down a dense embedding. Let $j(k_0, k_1, \dots, k_{m - 1}) = 0^{k_0}\, 1\, 0^{k_1}\, 1 \cdots 0^{k_{m - 1}}\, 1$, where $0^k$ stands for $k$ zeros. For example, $j(2, 0, 3) = 00110001$. The values are the empty sequence and all sequences that end with 1. Each $s$ has the extension $s^\frown 1$ of this kind, so the image is dense. If two sequences of numbers differ first at the place $m$, then one value has its next 1 where the other one still has 0. So the values are incompatible.
