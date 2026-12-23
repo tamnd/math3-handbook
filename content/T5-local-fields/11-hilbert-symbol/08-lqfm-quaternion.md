@@ -66,12 +66,14 @@ As $L/K$ is unramified, $v_K(N_{L/K}(\alpha)) = 2v_L(\alpha)$. So the first term
 By @eq:lqfm-quaternion-valuation $w(x) \geq 0$ means $v_L(\alpha) \geq 0$ and $v_L(\beta) \geq 0$. The two rules show that $\mathcal{O}_D$ is a ring. The elements with $w(x) \geq 1$ are those with $v_L(\alpha) \geq 1$. Since $w(j) = 1$, they are the elements $jy$ with $w(y) \geq 0$. The quotient is $\mathcal{O}_L/\pi\mathcal{O}_L$, the residue field of $L$.
 :::
 
+@fig:lqfm-quaternion shows the levels of the basis vectors for $K = \mathbb{Q}_2$.
+
 ::: figure fig:lqfm-quaternion {fig=t5-lqfm-quaternion width=0.8}
 The basis $1, i, j, ij$ of the division algebra $\mathsf A_{5, 2}$ over $\mathbb{Q}_2$, with $i^2 = 5$ and $j^2 = 2$, and its multiples by powers of $2$. The height is the valuation $w$ of the norm. Multiplication by $j$ goes up by one level, and multiplication by $2$ goes up by two levels.
 :::
 
 ::: example ex:lqfm-quaternion-levels (Levels over $\mathbb{Q}_2$)
-In $\mathsf A_{5, 2}$ the norms of $1, i, j, ij$ are $1, -5, -2, 10$. So their levels are $0, 0, 1, 1$, as in @fig:lqfm-quaternion. The levels in an orthogonal basis do not show all of $\mathcal{O}_D$. The element $1 + i$ has the norm $1 - 5 = -4$ and the level $2$, although $1$ and $i$ have the level $0$. So $\frac{1 + i}2$ has the level $0$ and is in $\mathcal{O}_D$. This is the element $\frac{1 + \sqrt5}2$ of $\mathcal{O}_L$, with $x^2 = x + 1$. Its residue class generates the field with $4$ elements.
+In $\mathsf A_{5, 2}$ the norms of $1, i, j, ij$ are $1, -5, -2, 10$. So their levels are $0, 0, 1, 1$, as in the figure. The levels in an orthogonal basis do not show all of $\mathcal{O}_D$. The element $1 + i$ has the norm $1 - 5 = -4$ and the level $2$, although $1$ and $i$ have the level $0$. So $\frac{1 + i}2$ has the level $0$ and is in $\mathcal{O}_D$. This is the element $\frac{1 + \sqrt5}2$ of $\mathcal{O}_L$, with $x^2 = x + 1$. Its residue class generates the field with $4$ elements.
 :::
 
 In the language of Chapter 6, $D$ has the residue degree $2$ and the ramification index $2$ over $K$, and $2 \cdot 2 = 4$ is its dimension. There are fields of degree $4$ with the same two numbers. What is new in $D$ is the relation $j\alpha = \bar\alpha j$: conjugation by $j$ acts on the residue field as the Frobenius map $c \mapsto c^q$. In a field it would be the identity.

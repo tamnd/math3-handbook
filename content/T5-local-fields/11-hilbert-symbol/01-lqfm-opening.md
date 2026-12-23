@@ -8,7 +8,7 @@ It always has the solution $(0, 0, 0)$, so from now on a *zero* or a *point* is 
 
 *The real numbers.* $(\sqrt3, 0, 1)$ is a zero.
 
-*The primes $p > 3$.* We look for a zero modulo $p$ with $z = 1$. The expression $x^2$ takes $\frac{p + 1}2$ values modulo $p$, and $3 - y^2$ takes $\frac{p + 1}2$ values too. Together this is more than $p$, so there are $x$ and $y$ with $x^2 \equiv 3 - y^2$. As $3 \not\equiv 0$, one of them is a unit, and the derivative $2x$ or $2y$ is a unit. By @prop:lhen-smooth the zero lifts to $\mathbb{Z}_p$. For $p = 5$ we can take $x = 2$, $y = 2$ modulo $5$, because $4 + 4 = 8 \equiv 3$.
+*The primes $p > 3$.* We look for a zero modulo $p$ with $z = 1$. The expression $x^2$ takes $\frac{p + 1}2$ values modulo $p$, and $3 - y^2$ takes $\frac{p + 1}2$ values too. Together this is more than $p$, so there are $x$ and $y$ with $x^2 \equiv 3 - y^2$. As $3 \not\equiv 0$, one of them is a unit, and the derivative $2x$ or $2y$ is a unit. We keep the other variables, and by @prop:lhen-newton we can change this one to get a zero in $\mathbb{Z}_p$. For $p = 5$ we can take $x = 2$, $y = 2$ modulo $5$, because $4 + 4 = 8 \equiv 3$.
 
 *The prime $3$.* Let $(x, y, z)$ be a primitive zero in $\mathbb{Z}_3$. Then $x^2 + y^2 \equiv 0 \pmod 3$. The squares modulo $3$ are $0$ and $1$, so $3$ divides $x$ and $y$. Now $9$ divides $3z^2$, so $3$ divides $z$ as well. This is a contradiction, and there is no zero in $\mathbb{Q}_3$.
 

@@ -185,7 +185,45 @@ All $16$ classes occur, and $583$ of the $1000$ forms are isotropic.
 
 ::: solution exr:lqfm-lean-three-squares
 ```lean
-@@LEAN@@
+import Mathlib.NumberTheory.Padics.RingHoms
+
+theorem one_add_ne (b c : ℤ_[2]) : 1 + b ^ 2 + c ^ 2 ≠ 0 := by
+  intro h
+  have h' := congrArg (PadicInt.toZModPow 2) h
+  simp only [map_add, map_one, map_pow, map_zero] at h'
+  revert h'
+  generalize PadicInt.toZModPow 2 b = u
+  generalize PadicInt.toZModPow 2 c = v
+  revert u v
+  decide
+
+theorem all_zero (x y z : ℚ_[2]) (hy : ‖y‖ ≤ ‖x‖) (hz : ‖z‖ ≤ ‖x‖)
+    (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) : x = 0 ∧ y = 0 ∧ z = 0 := by
+  by_cases hx : x = 0
+  · subst hx
+    simp only [norm_zero, norm_le_zero_iff] at hy hz
+    exact ⟨rfl, hy, hz⟩
+  · have h1 : ‖y / x‖ ≤ 1 := by
+      rw [norm_div]; exact div_le_one_of_le₀ hy (norm_nonneg x)
+    have h2 : ‖z / x‖ ≤ 1 := by
+      rw [norm_div]; exact div_le_one_of_le₀ hz (norm_nonneg x)
+    have e : 1 + (y / x) ^ 2 + (z / x) ^ 2 = 0 := by
+      field_simp
+      linear_combination h
+    exact absurd (Subtype.ext e) (one_add_ne ⟨y / x, h1⟩ ⟨z / x, h2⟩)
+
+example (x y z : ℚ_[2]) (h : x ^ 2 + y ^ 2 + z ^ 2 = 0) :
+    x = 0 ∧ y = 0 ∧ z = 0 := by
+  rcases le_total ‖y‖ ‖x‖ with a | a
+  · rcases le_total ‖z‖ ‖x‖ with b | b
+    · exact all_zero x y z a b h
+    · obtain ⟨hz, hx, hy⟩ := all_zero z x y b (a.trans b) (by linear_combination h)
+      exact ⟨hx, hy, hz⟩
+  · rcases le_total ‖z‖ ‖y‖ with b | b
+    · obtain ⟨hy, hx, hz⟩ := all_zero y x z a b (by linear_combination h)
+      exact ⟨hx, hy, hz⟩
+    · obtain ⟨hz, hx, hy⟩ := all_zero z x y (a.trans b) b (by linear_combination h)
+      exact ⟨hx, hy, hz⟩
 ```
 The first lemma is a check of the $16$ pairs of residues modulo $4$, and `decide` does it. The second lemma divides by $x$, which has the largest absolute value, so that $\frac yx$ and $\frac zx$ are in $\mathbb{Z}_2$. The rest is a choice of the largest coordinate.
 :::

@@ -41,11 +41,11 @@ So $Q(xe + yf) = 2xyB(e, f) = xy$. The vectors $e$ and $f$ are independent, sinc
 2. If $Q$ has rank $2$ and is isotropic, then $Q \cong H$ by part 1, and $d(Q) = -1$. Now let $Q = \langle a, b \rangle$ with $ab = -c^2$. Then $Q(c, a) = ac^2 + ba^2 = a(c^2 + ab) = 0$.
 :::
 
+@fig:lqfm-hyperbolic shows $H$ over $\mathbb{R}$. The two zero lines are there over each field, and over each field they are the only zeros.
+
 ::: figure fig:lqfm-hyperbolic {fig=t5-lqfm-hyperbolic width=0.62}
 The values of the form $H = xy$ at the points $(x, y)$ with whole coordinates from $-3$ to $3$. The form is $0$ on two lines and nowhere else. The curves are $xy = 2$ and $xy = -2$. Each value $a \neq 0$ is taken, for example at $(a, 1)$.
 :::
-
-@fig:lqfm-hyperbolic shows $H$ over $\mathbb{R}$. The two zero lines are there over each field, and over each field they are the only zeros.
 
 ::: corollary cor:lqfm-represents (Values are zeros in one more variable)
 Let $Q$ be nondegenerate and $a \in K^\times$. Then $Q$ represents $a$ if and only if $Q \perp \langle -a \rangle$ is isotropic.
@@ -102,6 +102,8 @@ The number $m = m(Q)$ is the **Witt index** of $Q$, and $Q_0$ is the *anisotropi
 
 *Subspaces.* In $H^m$ the vectors with $y_1 = \dots = y_m = 0$ form a subspace of dimension $m$ on which $Q$ is $0$. Now let $W$ be a subspace of dimension $r \geq 1$ on which $Q$ is $0$. We show that $m \geq r$. Let $e_1, \dots, e_r$ be a basis of $W$. The $r$ linear forms $B(e_i, \cdot)$ on $V$ are independent, because $B$ is nondegenerate. So there is a $w$ with $B(e_1, w) = \frac12$ and $B(e_i, w) = 0$ for $i > 1$. Put $f = w - Q(w)e_1$. As in @prop:lqfm-isotropic $e_1$ and $f$ span a space with the form $H$. By @eq:lqfm-polar $B$ is $0$ on $W$, so $e_2, \dots, e_r$ are orthogonal to $e_1$ and to $f$. After $r$ such steps $Q \cong H^r \perp Q'$. By the existence part for $Q'$ and by uniqueness, $m \geq r$.
 :::
+
+@fig:lqfm-decomposition shows such a decomposition.
 
 ::: figure fig:lqfm-decomposition {fig=t5-lqfm-decomposition width=0.95}
 A form with Witt index $3$. Each of the three planes has a basis $e_i, f_i$ of zeros with $B(e_i, f_i) = \frac12$. The vectors $e_1, e_2, e_3$ span a subspace on which the form is $0$. In the last box is the anisotropic part $Q_0$.
