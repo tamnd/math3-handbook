@@ -69,7 +69,7 @@ If $f$ is Lipschitz with the constant $L$, the slopes of an explicit method are 
 
 ## The order conditions
 
-::: theorem thm:osm-order-conditions (Order conditions)
+::: theorem thm:osm-order-conditions (Order conditions) {lean="none: the proof compares Taylor expansions in h of the method and of the solution up to order 4, and it is long"}
 Let an explicit Runge-Kutta method satisfy $c_i = \sum_j a_{ij}$ for all $i$. It has order at least 1, 2 or 3 for all $f$ with enough continuous derivatives if and only if the conditions in the first one, two or four rows hold:
 $$ \begin{aligned} &\textstyle \sum_i b_i = 1 , \\ &\textstyle \sum_i b_i c_i = \frac{1}{2} , \\ &\textstyle \sum_i b_i c_i^{2} = \frac{1}{3} , \qquad \sum_{i, j} b_i a_{ij} c_j = \frac{1}{6} , \\ &\textstyle \sum_i b_i c_i^{3} = \frac{1}{4} , \quad \sum_{i, j} b_i c_i a_{ij} c_j = \frac{1}{8} , \quad \sum_{i, j} b_i a_{ij} c_j^{2} = \frac{1}{12} , \quad \sum_{i, j, k} b_i a_{ij} a_{jk} c_k = \frac{1}{24} . \end{aligned} $$ {#eq:osm-order-conditions}
 It has order at least 4 if and only if all eight conditions hold.
@@ -97,7 +97,7 @@ The four conditions of order 4 come from the four new terms of $y''''$: $f'''(f,
 
 Example: Heun's method of order 3 has $c = (0, \frac{1}{3}, \frac{2}{3})$, $a_{21} = \frac{1}{3}$, $a_{32} = \frac{2}{3}$ and $b = (\frac{1}{4}, 0, \frac{3}{4})$. The conditions hold: $\frac{1}{4} + \frac{3}{4} = 1$, $\frac{3}{4} \cdot \frac{2}{3} = \frac{1}{2}$, $\frac{3}{4} \cdot \frac{4}{9} = \frac{1}{3}$ and $b_3 a_{32} c_2 = \frac{3}{4} \cdot \frac{2}{3} \cdot \frac{1}{3} = \frac{1}{6}$.
 
-::: theorem thm:osm-rk4-order (The classical method has order 4)
+::: theorem thm:osm-rk4-order (The classical method has order 4) {lean="none: the proof compares Taylor expansions in h of the method and of the solution up to order 4, and it is long"}
 The classical Runge-Kutta method @eq:osm-rk4 has order 4.
 :::
 
@@ -109,7 +109,7 @@ All eight conditions hold, so by @thm:osm-order-conditions the order is at least
 
 ## How many stages
 
-::: proposition prop:osm-butcher-barrier (Butcher barriers)
+::: proposition prop:osm-butcher-barrier (Butcher barriers) {lean="none: the proof needs Butcher's theory of rooted trees for the order conditions, which Mathlib does not have"}
 An explicit Runge-Kutta method with $s$ stages has order at most $s$. For $p \ge 5$, an explicit method of order $p$ needs at least $p + 1$ stages [@butcher1964].
 :::
 

@@ -29,7 +29,7 @@ It has ones directly below the diagonal, the negated coefficients of $p$ in its 
 The companion matrix of $p = x^4 + a_3 x^3 + a_2 x^2 + a_1 x + a_0$. The ones below the diagonal move $e_1 \to e_2 \to e_3 \to e_4$. The last column sends $e_4$ to $-a_0 e_1 - a_1 e_2 - a_2 e_3 - a_3 e_4$.
 :::
 
-::: theorem thm:rcf-cyclic-companion (Cyclic subspaces and companion matrices)
+::: theorem thm:rcf-cyclic-companion (Cyclic subspaces and companion matrices) {lean="none: Mathlib has no companion matrix of a polynomial"}
 Let $v \neq 0$, and let $d = \deg m_{T,v}$.
 
 1. The vectors $v, Tv, \dots, T^{d-1} v$ are a basis of $Z(v)$, so $\dim Z(v) = d$.

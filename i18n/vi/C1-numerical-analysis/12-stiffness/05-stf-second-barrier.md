@@ -1,14 +1,14 @@
 ---
 title: "Rào cản Dahlquist thứ hai"
 source: content/C1-numerical-analysis/12-stiffness/05-stf-second-barrier.md
-source_hash: "c2958184"
+source_hash: "be398b76"
 translator: agent
 reviewed_by: ""
 ---
 
 Phương pháp hình thang là một phương pháp đa bước tuyến tính A-ổn định bậc 2, và BDF2 là một phương pháp khác như vậy. @fig:stf-bdf-regions gợi ý rằng các phương pháp BDF bậc cao hơn mất tính A-ổn định, và @fig:stf-adams-regions cho thấy điều tương tự với các phương pháp Adams. Năm 1963, Dahlquist chứng minh rằng đây không phải là ngẫu nhiên [@dahlquist1963]. Kết quả này là **rào cản Dahlquist thứ hai**.
 
-::: theorem thm:stf-second-barrier (Rào cản Dahlquist thứ hai)
+::: theorem thm:stf-second-barrier (Rào cản Dahlquist thứ hai) {lean="none: chứng minh cần lập luận sao bậc hoặc một ánh xạ của nửa mặt phẳng trái bởi một hàm hữu tỉ, và nó dài"}
 Cho một phương pháp đa bước tuyến tính nhất quán là A-ổn định, và cho $\rho$ và $\sigma$ không có nghiệm chung. Khi đó bậc của nó không quá 2. Nếu bậc của nó bằng 2 thì hằng số sai số $C = C_3/\sigma(1)$ của nó thỏa
 $$ C \le -\frac{1}{12} . $$ {#eq:stf-barrier-constant}
 Phương pháp hình thang có bậc 2 và $C = -\frac{1}{12}$.

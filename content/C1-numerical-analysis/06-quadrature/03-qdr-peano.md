@@ -17,7 +17,7 @@ where $E$ acts on $(x - t)_+^{m}$ as a function of $x$.
 ::: lean def:qdr-peano-kernel
 :::
 
-::: theorem thm:qdr-peano (Peano kernel theorem)
+::: theorem thm:qdr-peano (Peano kernel theorem) {lean="none: the proof needs the Peano kernel of a rule and Taylor's theorem with the integral remainder, and it is long"}
 Let $E$ be the error of a rule on $[a, b]$ with nodes in $[a, b]$ and degree of exactness at least $m$, and let $f \in C^{m + 1}[a, b]$. Then
 $$ E(f) = \int_a^b K(t) \, f^{(m + 1)}(t) \, dt . $$ {#eq:qdr-peano}
 If $K$ does not change sign on $[a, b]$, there is a $\xi \in [a, b]$ with

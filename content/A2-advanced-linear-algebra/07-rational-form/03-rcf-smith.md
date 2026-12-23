@@ -27,7 +27,7 @@ with each $d_i$ monic and $d_1 \mid d_2 \mid \dots \mid d_r$. The trailing zeros
 
 To prove that the Smith form exists and is unique, we need one invariant of the operations. For $1 \leq j \leq \min(m, k)$, let $D_j(M)$ be the monic gcd of all the $j \times j$ minors of $M$, or $0$ if all of them are $0$.
 
-::: lemma lem:rcf-minors (The gcds of the minors)
+::: lemma lem:rcf-minors (The gcds of the minors) {lean="none: Mathlib has no gcd of the minors of a matrix over a polynomial ring, the determinantal divisors"}
 If $M \approx N$, then $D_j(M) = D_j(N)$ for each $j$.
 :::
 
@@ -35,7 +35,7 @@ If $M \approx N$, then $D_j(M) = D_j(N)$ for each $j$.
 It is enough to check one row operation; columns are the same. An exchange or a constant factor changes each $j \times j$ minor at most by a constant factor. Let $N$ come from $M$ by adding $q$ times row $s$ to row $t$. A $j \times j$ minor of $N$ that does not use row $t$, or that uses both rows $s$ and $t$, equals the same minor of $M$. A minor that uses row $t$ but not row $s$ equals the minor of $M$ plus $q$ times a minor of $M$, by the rule for a sum in one row (A1, @thm:det-unique). In each case the minor of $N$ is a combination of minors of $M$ over $F[x]$, so $D_j(M)$ divides $D_j(N)$. The inverse operation gives the converse, and both are monic.
 :::
 
-::: theorem thm:rcf-smith-form (The Smith form)
+::: theorem thm:rcf-smith-form (The Smith form) {lean="none: Mathlib has the Smith normal form of a submodule over a principal ideal domain, but not the Smith form of a matrix over F[x] with its entries from the minors"}
 Each matrix $M$ over $F[x]$ is equivalent to exactly one matrix in Smith form. Its diagonal entries are
 $$ d_1 = D_1(M), \qquad d_j = \frac{D_j(M)}{D_{j-1}(M)} \quad (j = 2, \dots, r), $$
 where $r$ is the largest $j$ with $D_j(M) \neq 0$.

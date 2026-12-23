@@ -1,7 +1,7 @@
 ---
 title: Chồng phổ và độ chính xác
 source: content/C1-numerical-analysis/05-trigonometric-fft/02-tgi-aliasing.md
-source_hash: "20c2d052"
+source_hash: "cae20389"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì $9 = 1 + 8$, ta có $e^{9ix_j} = e^{ix_j} \omega^{8j} = e^{ix_j}$. Tổng qu
 
 ## Công thức chồng phổ
 
-::: theorem thm:tgi-aliasing (Công thức chồng phổ)
+::: theorem thm:tgi-aliasing (Công thức chồng phổ) {lean="none: Mathlib có chuỗi Fourier, nhưng không có liên hệ của chúng với các hệ số rời rạc của các mẫu"}
 Cho $f(x) = \sum_{k \in \mathbb{Z}} c_k e^{ikx}$ với $\sum_k \lvert c_k \rvert < \infty$, và cho $\tilde{c}_k$ là các hệ số rời rạc @eq:tgi-coefficients của các mẫu trên $N$ điểm. Khi đó
 $$ \tilde{c}_k = \sum_{m \in \mathbb{Z}} c_{k + mN} . $$ {#eq:tgi-aliasing}
 Đa thức nội suy lượng giác $p$ của $f$ thỏa mãn
@@ -45,7 +45,7 @@ Với $1/(2 - \cos x)$, các hệ số chính xác là $c_k = (2 - \sqrt{3})^{\l
 
 Tốc độ trong @fig:tgi-coefficients phụ thuộc vào việc hàm còn giải tích đến khoảng cách bao xa từ trục thực. Hàm $1/(2 - \cos z)$ có các cực gần nhất tại nơi $\cos z = 2$, tức là tại $z = \pm i a$ với $a = \log(2 + \sqrt{3}) = 1.317$. Các hệ số của nó giảm như $e^{-a \lvert k \rvert} = (2 - \sqrt{3})^{\lvert k \rvert}$.
 
-::: theorem thm:tgi-geometric (Hội tụ cấp số nhân)
+::: theorem thm:tgi-geometric (Hội tụ cấp số nhân) {lean="none: chứng minh dời đường lấy tích phân Fourier vào dải giải tích, mà Mathlib không có cho các hệ số Fourier"}
 Cho $f$ tuần hoàn chu kỳ $2\pi$ trên $\mathbb{R}$, và giả sử nó mở rộng thành một hàm giải tích trong dải $\lvert \operatorname{Im} z \rvert < a$ với $\lvert f(z) \rvert \le M$ ở đó. Khi đó
 $$ \lvert c_k \rvert \le M e^{-a \lvert k \rvert} \qquad (k \in \mathbb{Z}) , $$
 và đa thức nội suy lượng giác trên $N$ điểm thỏa mãn
@@ -68,7 +68,7 @@ Sai số lớn nhất của đa thức nội suy lượng giác trên $N$ điể
 
 Hệ số rời rạc thứ không là trung bình của các mẫu, và $2\pi \tilde{c}_0$ là [[trapezoidal-rule|công thức hình thang]] cho $\int_0^{2\pi} f \, dx = 2\pi c_0$. Với một hàm tuần hoàn, hai đầu mút là cùng một điểm, và mọi điểm có trọng số $h = 2\pi/N$. Công thức chồng phổ với $k = 0$ cho ngay sai số của nó.
 
-::: proposition prop:tgi-trapezoid-periodic (Công thức hình thang cho hàm tuần hoàn)
+::: proposition prop:tgi-trapezoid-periodic (Công thức hình thang cho hàm tuần hoàn) {lean="none: chứng minh cần công thức chồng phổ, mà thư viện này chưa phát biểu"}
 Đặt $T_N = \frac{2\pi}{N} \sum_{j = 0}^{N - 1} f(x_j)$. Với giả thiết của @thm:tgi-aliasing,
 $$ T_N - \int_0^{2\pi} f(x) \, dx = 2\pi \sum_{m \ne 0} c_{mN} . $$
 Với giả thiết của @thm:tgi-geometric, $\bigl\lvert T_N - \int_0^{2\pi} f \, dx \bigr\rvert \le 4\pi M/(e^{aN} - 1)$.

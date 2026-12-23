@@ -60,7 +60,7 @@ In A1 the product rule @thm:det-product needed elementary matrices and a separat
 
 For $k < n$ the map $\Lambda^k T$ also has a matrix, in the bases $e_S$. Its entries are the minors of the matrix of $T$. We write $A[S, T]$ for the $k \times k$ submatrix of $A$ on the rows in $S$ and the columns in $T$.
 
-::: proposition prop:wedge-compound (The matrix of $\Lambda^k A$)
+::: proposition prop:wedge-compound (The matrix of $\Lambda^k A$) {lean="none: Mathlib has the basis of an exterior power, but not the compound matrix of a matrix"}
 Let $A$ be an $m \times n$ matrix, viewed as a map $F^n \to F^m$, and $1 \le k \le \min(m, n)$. In the bases $e_T$ of $\Lambda^k F^n$ and $e_S$ of $\Lambda^k F^m$, the matrix of $\Lambda^k A$ has the entry $\det A[S, T]$ in the row $S$ and the column $T$. This $\binom{m}{k} \times \binom{n}{k}$ matrix is the $k$-th compound matrix $C_k(A)$, and $C_k(AB) = C_k(A)\, C_k(B)$.
 :::
 
@@ -76,7 +76,7 @@ For $T = \{t_1 < \dots < t_k\}$, $\Lambda^k A (e_T) = A e_{t_1} \wedge \dots \we
 
 The product rule for compound matrices contains a classical formula. Take $k$ equal to the smaller size of the product.
 
-::: corollary cor:wedge-cauchy-binet (Cauchy-Binet formula)
+::: corollary cor:wedge-cauchy-binet (Cauchy-Binet formula) {lean="none: Mathlib has no Cauchy-Binet formula for the determinant of a product of rectangular matrices"}
 Let $A$ be a $k \times n$ matrix and $B$ an $n \times k$ matrix. Then
 $$ \det(AB) = \sum_{S} \det A[\{1, \dots, k\}, S] \; \det B[S, \{1, \dots, k\}] , $$ {#eq:wedge-cauchy-binet}
 where $S$ runs over the $k$-element subsets of $\{1, \dots, n\}$. If $k > n$ the sum is empty and $\det(AB) = 0$.

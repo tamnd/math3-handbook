@@ -1,7 +1,7 @@
 ---
 title: Nhân tử bất biến và sự đồng dạng
 source: content/A2-advanced-linear-algebra/07-rational-form/04-rcf-invariant-factors.md
-source_hash: "950c3f97"
+source_hash: "977338d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $xI - B = S(xI - A)S^{-1}$. Theo A1, @thm:invertible-elementary, ma trận khả
 
 Chiều ngược lại là định lý chính của mục sau. Trước đó, ta tìm các nhân tử bất biến của các khối mà định lý dùng.
 
-::: lemma lem:rcf-companion-smith (Dạng Smith của một ma trận đồng hành)
+::: lemma lem:rcf-companion-smith (Dạng Smith của một ma trận đồng hành) {lean="none: Mathlib không có ma trận đồng hành của một đa thức"}
 Với đa thức chuẩn hóa $p$ bậc $d$, $xI - C(p) \approx \operatorname{diag}(1, \dots, 1, p)$. Vậy $C(p)$ có một nhân tử bất biến, là $p$.
 :::
 
@@ -41,7 +41,7 @@ Xóa hàng $1$ và cột $d$ của $xI - C(p)$. Phần còn lại có $-1$ trên
 
 Với một ma trận chéo khối, ma trận đặc trưng cũng là chéo khối, và các phép biến đổi trên một khối không chạm tới các khối khác. Mệnh đề sau dùng điều này.
 
-::: proposition prop:rcf-block-companion (Nhân tử bất biến của một ma trận đồng hành khối)
+::: proposition prop:rcf-block-companion (Nhân tử bất biến của một ma trận đồng hành khối) {lean="none: Mathlib không có ma trận đồng hành của một đa thức"}
 Cho $d_1 \mid d_2 \mid \dots \mid d_s$ là các đa thức chuẩn hóa bậc ít nhất $1$. Khi đó các nhân tử bất biến của $C(d_1) \oplus \dots \oplus C(d_s)$ là $d_1, \dots, d_s$.
 :::
 

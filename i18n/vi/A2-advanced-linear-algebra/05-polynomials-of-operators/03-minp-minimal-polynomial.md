@@ -1,7 +1,7 @@
 ---
 title: Đa thức tối tiểu
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/03-minp-minimal-polynomial.md
-source_hash: "a4b97bd5"
+source_hash: "e318c072"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ với $m_{T,v}(T) v = 0$. Lập luận của @lem:minp-killing, với $v$ thay c
 Dãy Krylov của $v = (1, 1, 0)$ với $A = \begin{bmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{bmatrix}$. Các vectơ $v$, $Av = (3, 2, 0)$ và $A^2 v = (8, 4, 0)$ nằm trong mặt phẳng $z = 0$, và $A^2 v = 4Av - 4v$. Vậy $m_{A,v} = (x - 2)^2$.
 :::
 
-::: proposition prop:minp-lcm (Đa thức tối tiểu từ các vectơ)
+::: proposition prop:minp-lcm (Đa thức tối tiểu từ các vectơ) {lean="none: Mathlib có đa thức tối tiểu và bội chung nhỏ nhất, nhưng không có đa thức tối tiểu như bội chung nhỏ nhất của các đa thức tối tiểu địa phương của một cơ sở"}
 Nếu $v_1, \dots, v_n$ là một cơ sở của $V$ thì $m_T$ là bội chung nhỏ nhất của $m_{T,v_1}, \dots, m_{T,v_n}$: đa thức chuẩn hóa có bậc nhỏ nhất chia hết cho từng đa thức đó.
 :::
 

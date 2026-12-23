@@ -6,7 +6,7 @@ Over $\mathbb{Q}$, @alg:jor-structure computes the Jordan form exactly: the eige
 
 Take $A_\varepsilon = \begin{bmatrix} 0 & 1 \\ \varepsilon & 0 \end{bmatrix}$. For $\varepsilon > 0$ its eigenvalues are $\pm \sqrt{\varepsilon}$, distinct, so $A_\varepsilon$ is diagonalizable with Jordan form $\operatorname{diag}(\sqrt{\varepsilon}, -\sqrt{\varepsilon})$. As $\varepsilon \to 0$, this form tends to the zero matrix. But $A_0 = J_2(0)$ is not the zero matrix and not similar to it. The forms of the $A_\varepsilon$ do not tend to the form of $A_0$. The eigenvalues also move fast: a change of size $\varepsilon$ in one entry moves them by $\sqrt{\varepsilon}$, which is much larger when $\varepsilon$ is small. For a larger block the effect is stronger.
 
-::: proposition prop:jor-perturbation (A perturbed Jordan block)
+::: proposition prop:jor-perturbation (A perturbed Jordan block) {lean="none: the proof is a computation of the characteristic polynomial by an expansion along the first column, and it is long"}
 Let $n \geq 2$, let $\varepsilon \neq 0$, and let $E$ be the $n \times n$ matrix with $1$ in entry $(n, 1)$ and $0$ elsewhere. Then
 $$ \chi_{N_n + \varepsilon E}(x) = x^n - \varepsilon. $$
 So the eigenvalues of $N_n + \varepsilon E$ are the $n$ complex $n$-th roots of $\varepsilon$, and each has absolute value $|\varepsilon|^{1/n}$.

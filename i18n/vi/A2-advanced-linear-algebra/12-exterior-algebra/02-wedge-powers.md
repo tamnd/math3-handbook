@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa ngoài
 source: content/A2-advanced-linear-algebra/12-exterior-algebra/02-wedge-powers.md
-source_hash: "fe7c373e"
+source_hash: "3d8369b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Ta đặt $\Lambda^0 V = F$ và $\Lambda^1 V = V$. Các phần tử của $\Lamb
 
 Như trong @thm:tp-universal, hai lũy thừa ngoài đẳng cấu với nhau qua đúng một đẳng cấu biến tích ngoài thành tích ngoài, nên ta có thể nói về lũy thừa ngoài.
 
-::: proposition prop:wedge-construction (Xây dựng $\Lambda^k V$)
+::: proposition prop:wedge-construction (Xây dựng $\Lambda^k V$) {lean="none: Mathlib dựng lũy thừa ngoài bên trong đại số ngoài, không như thương này của lũy thừa tensor"}
 Cho $A_k$ là không gian con của $V^{\otimes k} = V \otimes \dots \otimes V$ sinh bởi các tensor $v_1 \otimes \dots \otimes v_k$ với $v_i = v_j$ cho một cặp $i \ne j$ nào đó. Không gian thương $V^{\otimes k} / A_k$, với $v_1 \wedge \dots \wedge v_k$ được định nghĩa là lớp của $v_1 \otimes \dots \otimes v_k$, là một lũy thừa ngoài của $V$.
 :::
 

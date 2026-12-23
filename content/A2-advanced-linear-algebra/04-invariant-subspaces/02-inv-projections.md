@@ -104,7 +104,7 @@ return p, nil
 
 When $W = U^\perp$ in $\mathbb{R}^n$, the projection is the orthogonal projection of A1 (@def:orthogonal-projection). Its matrix $P$ satisfies $P^2 = P$ and $P^{\mathsf T} = P$ (A1, @prop:orth-projection-matrix). The second equation tells the orthogonal projections apart from the others.
 
-::: proposition prop:inv-orthogonal-case (Orthogonal projections)
+::: proposition prop:inv-orthogonal-case (Orthogonal projections) {lean="none: this library has no matrix form of an orthogonal projection on R to the n yet, and the proof needs the orthogonal decomposition of R to the n"}
 A projection matrix $P$ on $\mathbb{R}^n$, with $P^2 = P$, is the orthogonal projection onto its image exactly when $P^{\mathsf T} = P$.
 :::
 
@@ -122,7 +122,7 @@ An orthogonal projection never makes a vector longer: $\|v\|^2 = \|Pv\|^2 + \|v 
 
 A direct sum of many subspaces gives many projections in the same way.
 
-::: proposition prop:inv-projection-family (A family of projections)
+::: proposition prop:inv-projection-family (A family of projections) {lean="none: Mathlib has internal direct sums, but not the family of projections of a direct sum with these three properties"}
 Let $V = V_1 \oplus \dots \oplus V_k$, and let $P_j$ map each vector to its part in $V_j$. Then each $P_j$ is a projection with image $V_j$, $P_i P_j = 0$ for $i \neq j$, and $P_1 + \dots + P_k = I$.
 :::
 

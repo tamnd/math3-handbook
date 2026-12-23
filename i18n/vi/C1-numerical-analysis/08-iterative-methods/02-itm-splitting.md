@@ -1,7 +1,7 @@
 ---
 title: Phép tách và sự hội tụ
 source: content/C1-numerical-analysis/08-iterative-methods/02-itm-splitting.md
-source_hash: "49b08fa7"
+source_hash: "76a6bda2"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Phản ví dụ: $A = M - N$ với $M = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmat
 
 ## Khi nào phép lặp hội tụ
 
-::: theorem thm:itm-splitting-converges (Sự hội tụ của một phép tách)
+::: theorem thm:itm-splitting-converges (Sự hội tụ của một phép tách) {lean="none: Mathlib có công thức Gelfand trong một đại số Banach, nhưng không có dạng của nó cho các trị riêng của một ma trận và cận với rho cộng epsilon"}
 Cho $A = M - N$ là một phép tách của một ma trận khả nghịch và $G = M^{-1} N$. Phép lặp @eq:itm-splitting hội tụ đến $x^{*} = A^{-1} b$ với mọi $b$ và mọi điểm xuất phát $x_0$ khi và chỉ khi $\rho(G) < 1$. Khi đó, với mọi $\varepsilon > 0$, có một hằng số $C$ sao cho
 $$ \lVert e_k \rVert \le C (\rho(G) + \varepsilon)^{k} \lVert e_0 \rVert \qquad \text{với mọi } k . $$
 :::

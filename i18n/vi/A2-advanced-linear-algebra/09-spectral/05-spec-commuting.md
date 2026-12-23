@@ -1,7 +1,7 @@
 ---
 title: Các toán tử chuẩn tắc giao hoán
 source: content/A2-advanced-linear-algebra/09-spectral/05-spec-commuting.md
-source_hash: "ef137625"
+source_hash: "81f7bdbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 4 đã chỉ ra rằng hai toán tử chéo hóa được có một cơ
 
 ## Một cơ sở trực chuẩn cho cả một họ
 
-::: theorem thm:spec-commuting (Các toán tử chuẩn tắc giao hoán)
+::: theorem thm:spec-commuting (Các toán tử chuẩn tắc giao hoán) {lean="none: Mathlib có một cơ sở vectơ riêng chung cho các toán tử đối xứng giao hoán, nhưng không có cho các toán tử chuẩn tắc giao hoán trên một không gian phức"}
 Cho $\mathcal{F}$ là một tập các toán tử chuẩn tắc trên một không gian tích trong phức hữu hạn chiều $V$, với $ST = TS$ với mọi $S$ và $T$ trong $\mathcal{F}$. Khi đó $V$ có một cơ sở trực chuẩn gồm các vectơ là vectơ riêng của mọi toán tử trong $\mathcal{F}$. Ngược lại, các toán tử có một cơ sở trực chuẩn chung gồm các vectơ riêng thì chuẩn tắc và giao hoán với nhau.
 :::
 

@@ -45,7 +45,7 @@ Small partial sums give a small error, so terms of one sign are best added in in
 
 In recursive summation the first terms pass through almost $n$ roundings. Pairwise summation adds the terms in pairs, then the sums of the pairs in pairs, like the rounds of a tournament.
 
-::: proposition prop:flp-pairwise (Error of pairwise summation)
+::: proposition prop:flp-pairwise (Error of pairwise summation) {lean="none: the proof is long: an induction on the two halves of the sum in the standard model of this library"}
 Let $n \le 2^{r}$, and let $\hat{s}$ be the sum of $x_1, \dots, x_n$ computed by splitting the terms into two halves, summing each half in the same way, and adding the two results. If $ru < 1$, then
 $$ \hat{s} = \sum_{i = 1}^{n} x_i (1 + \theta_i) , \quad \lvert \theta_i \rvert \le \gamma_r , \qquad \lvert \hat{s} - s \rvert \le \gamma_{r} \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-pairwise}
 :::
@@ -72,7 +72,7 @@ return SumPairwise(x[:m]) + SumPairwise(x[m:])
 
 The rounding error of one addition can be computed exactly. An algorithm of W. Kahan uses this [@kahan1965].
 
-::: lemma lem:flp-two-sum (The error of a sum is in the system)
+::: lemma lem:flp-two-sum (The error of a sum is in the system) {lean="none: this library has no rounding to nearest in a binary system yet, and the standard model alone does not give the statement"}
 Let $a$ and $b$ be numbers of a system $F$ with $\beta = 2$, and let $\operatorname{fl}(a + b)$ not overflow. Then the error $e = a + b - \operatorname{fl}(a + b)$ is in $F$, and $\lvert e \rvert \le \min(\lvert a \rvert, \lvert b \rvert)$.
 :::
 
@@ -107,7 +107,7 @@ return s
 
 By a result of T. Dekker [@knuth1997, Section 4.2.2; @muller2018, Chapter 4], if $\lvert s \rvert \ge \lvert y \rvert$ then lines 4 and 5 give $c = t - (s + y)$ exactly: the error of line 4, which is in $F$ by @lem:flp-two-sum.
 
-::: theorem thm:flp-kahan (Error of compensated summation)
+::: theorem thm:flp-kahan (Error of compensated summation) {lean="none: this library has no rounding to nearest in a binary system yet, and the proof of the bound is long"}
 Let $\hat{s}$ be the sum of $x_1, \dots, x_n$ computed by @alg:flp-kahan in binary arithmetic with rounding to nearest. Then
 $$ \lvert \hat{s} - s \rvert \le \bigl( 2u + O(nu^2) \bigr) \sum_{i = 1}^{n} \lvert x_i \rvert . $$ {#eq:flp-kahan}
 :::

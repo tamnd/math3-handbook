@@ -1,7 +1,7 @@
 ---
 title: Không gian con bất biến
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/03-inv-invariant.md
-source_hash: "be00cfef"
+source_hash: "dd291c40"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cho $v \neq 0$. Đường thẳng $\operatorname{span}(v)$ bất biến dưới 
 
 Một vectơ $v$ không phải là vectơ riêng thì rời khỏi đường thẳng của nó. Khi đó mỗi không gian con bất biến chứa $v$ cũng chứa $Tv$, rồi $T^2 v$, và cứ thế. Mệnh đề tiếp theo tìm không gian con nhỏ nhất như vậy.
 
-::: proposition prop:inv-smallest-invariant (Không gian con bất biến của một vectơ)
+::: proposition prop:inv-smallest-invariant (Không gian con bất biến của một vectơ) {lean="none: thư viện này chưa phát biểu kết quả này: chứng minh cần chỉ số đầu tiên d của một phụ thuộc tuyến tính giữa các vectơ T mũ j của v"}
 Cho $V$ hữu hạn chiều, cho $v \neq 0$, và cho $d$ là chỉ số đầu tiên mà $T^d v$ thuộc $\operatorname{span}(v, Tv, \dots, T^{d-1} v)$. Khi đó $U = \operatorname{span}(v, Tv, \dots, T^{d-1} v)$ bất biến dưới $T$, có số chiều $d$, và nằm trong mọi không gian con bất biến của $T$ chứa $v$.
 :::
 

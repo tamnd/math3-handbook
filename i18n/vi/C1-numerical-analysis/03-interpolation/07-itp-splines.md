@@ -1,7 +1,7 @@
 ---
 title: Spline bậc ba
 source: content/C1-numerical-analysis/03-interpolation/07-itp-splines.md
-source_hash: "8d340ab1"
+source_hash: "fd706b83"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ s(x) = M_i \frac{(x_{i + 1} - x)^3}{6 h_i} + M_{i + 1} \frac{(x - x_i)^3}{6 h
 Hàm $s$ này liên tục và có $s''$ liên tục với mọi $M_i$. Hệ số góc tại $x_i$ từ bên phải là $d_i - h_i (2 M_i + M_{i + 1})/6$ và từ bên trái là $d_{i - 1} + h_{i - 1} (M_{i - 1} + 2 M_i)/6$. Chúng bằng nhau khi
 $$ h_{i - 1} M_{i - 1} + 2 (h_{i - 1} + h_i) M_i + h_i M_{i + 1} = 6 (d_i - d_{i - 1}), \qquad i = 1, \dots, n - 1 . $$ {#eq:itp-spline-system}
 
-::: proposition prop:itp-spline-system (Hệ phương trình spline)
+::: proposition prop:itp-spline-system (Hệ phương trình spline) {lean="none: Mathlib không có spline, các đa thức bậc ba từng khúc có hai đạo hàm liên tục"}
 Với mọi tập nút và giá trị, có đúng một spline bậc ba tự nhiên $s$ với $s(x_i) = y_i$. Các đạo hàm cấp hai $M_1, \dots, M_{n - 1}$ của nó là nghiệm của @eq:itp-spline-system với $M_0 = M_n = 0$.
 :::
 
@@ -65,7 +65,7 @@ và hệ vẫn trội đường chéo. Hàm `Spline` nhận một cờ cho trư�
 
 Spline tự nhiên có một tính chất giải thích tên gọi của nó.
 
-::: theorem thm:itp-holladay (Định lý Holladay)
+::: theorem thm:itp-holladay (Định lý Holladay) {lean="none: Mathlib không có spline, các đa thức bậc ba từng khúc có hai đạo hàm liên tục"}
 Cho $s$ là spline bậc ba tự nhiên với $s(x_i) = y_i$, $i = 0, \dots, n$, $n \ge 1$. Với mọi $g \in C^2[a, b]$ thỏa mãn $g(x_i) = y_i$,
 $$ \int_a^b s''(x)^2 \, dx \le \int_a^b g''(x)^2 \, dx , $$
 với dấu bằng chỉ khi $g = s$ [@holladay1957].

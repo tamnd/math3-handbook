@@ -1,7 +1,7 @@
 ---
 title: Ma trận không âm
 source: content/A2-advanced-linear-algebra/13-matrix-analysis/06-man-perron-frobenius.md
-source_hash: "95f319c5"
+source_hash: "d0f4bda1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Ta gọi một ma trận vuông $A \ge 0$ là một **ma trận nguyên thủy**
 
 Một ma trận nguyên thủy là bất khả quy, vì $A^m > 0$ cho một đường đi độ dài $m$ giữa hai đỉnh bất kỳ. Điều ngược lại không đúng. Phép dịch vòng $C = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ là bất khả quy, nhưng các lũy thừa của nó là $C$ và $I$, và chúng luôn có số không. Các trị riêng $1$ và $-1$ của nó có cùng độ lớn. Với một ma trận ngẫu nhiên, nguyên thủy có nghĩa là chính quy theo nghĩa của @def:regular-chain.
 
-::: lemma lem:man-irreducible-positive (Một lũy thừa dương)
+::: lemma lem:man-irreducible-positive (Một lũy thừa dương) {lean="none: chứng minh cần các đường đi trong đồ thị của một ma trận bất khả quy và một phép đếm độ dài của chúng, và nó dài"}
 Nếu một ma trận $n \times n$ $A \ge 0$ là bất khả quy, thì $(I + A)^{n - 1} > 0$.
 :::
 

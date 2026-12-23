@@ -1,14 +1,14 @@
 ---
 title: Tính chéo hóa được
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/06-minp-diagonalizable.md
-source_hash: "1175dd0c"
+source_hash: "1a11516e"
 translator: agent
 reviewed_by: ""
 ---
 
 A1 xét tính chéo hóa được bằng cách đếm vectơ riêng: một ma trận chéo hóa được khi bội hình học của mỗi trị riêng bằng bội đại số của nó (A1, @cor:eig-diagonalizable-multiplicities). Đa thức tối tiểu cho một phép thử không cần đến vectơ riêng.
 
-::: theorem thm:minp-diagonalizable (Tính chéo hóa được)
+::: theorem thm:minp-diagonalizable (Tính chéo hóa được) {lean="none: Mathlib không có toán tử chéo hóa được theo nghĩa có một cơ sở gồm các vectơ riêng"}
 Một toán tử $T$ trên một không gian hữu hạn chiều trên $F$ chéo hóa được đúng khi đa thức tối tiểu của nó tách thành các nhân tử bậc nhất trên $F$ với các nghiệm phân biệt:
 $$ m_T = (x - \lambda_1)(x - \lambda_2) \cdots (x - \lambda_k), \qquad \lambda_i \neq \lambda_j \text{ với } i \neq j. $$
 :::
@@ -36,7 +36,7 @@ Hai ma trận có cùng đa thức đặc trưng $(x - 1)^2$ và các đa thức
 
 Đa thức tối tiểu của thu hẹp $T|_U$ lên một không gian con bất biến chia hết $m_T$, vì $m_T$ triệt tiêu $T|_U$. Một ước của một tích các nhân tử phân biệt $x - \lambda_i$ lại là một tích như vậy. Điều này cho một chứng minh ngắn của một bổ đề trong Chương 4 (@lem:inv-restriction-diagonalizable).
 
-::: corollary cor:minp-restriction (Thu hẹp)
+::: corollary cor:minp-restriction (Thu hẹp) {lean="none: Mathlib có thu hẹp của một toán tử nửa đơn, nhưng không có toán tử chéo hóa được theo nghĩa có một cơ sở gồm các vectơ riêng"}
 Nếu $T$ chéo hóa được và $U$ bất biến dưới $T$ thì $T|_U$ chéo hóa được.
 :::
 

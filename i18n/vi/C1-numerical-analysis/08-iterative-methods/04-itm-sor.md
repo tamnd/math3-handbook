@@ -1,7 +1,7 @@
 ---
 title: Phương pháp giảm dư liên tiếp
 source: content/C1-numerical-analysis/08-iterative-methods/04-itm-sor.md
-source_hash: "13207c0d"
+source_hash: "e959c476"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Phản ví dụ: SOR với $\omega = 2$ không phải là một phương pháp h
 
 ## Những tham số nào có thể dùng được
 
-::: proposition prop:itm-kahan-bound (Cận của Kahan)
+::: proposition prop:itm-kahan-bound (Cận của Kahan) {lean="none: chứng minh cần định thức của ma trận SOR như tích các trị riêng tính cả bội, và nó dài"}
 Với mọi $A$ có đường chéo khác không và mọi $\omega$, $\rho(G_\omega) \ge \lvert \omega - 1 \rvert$. Vậy SOR chỉ có thể hội tụ với mọi điểm xuất phát nếu $0 < \omega < 2$.
 :::
 
@@ -64,7 +64,7 @@ $$ \det G_\omega = \frac{\det\bigl( (1 - \omega) D \bigr)}{\det D} = (1 - \omega
 
 Với các ma trận đối xứng xác định dương, điều kiện này cũng là đủ. Chứng minh là chứng minh của @prop:itm-gauss-seidel-spd với thêm một tham số.
 
-::: theorem thm:itm-ostrowski-reich (Định lý Ostrowski-Reich)
+::: theorem thm:itm-ostrowski-reich (Định lý Ostrowski-Reich) {lean="none: chứng minh cần chuẩn năng lượng của một ma trận xác định dương và bán kính phổ của một ma trận, và nó dài"}
 Nếu $A$ là ma trận thực đối xứng xác định dương và $0 < \omega < 2$ thì $\rho(G_\omega) < 1$, và SOR hội tụ với mọi điểm xuất phát.
 :::
 
@@ -84,7 +84,7 @@ Nói riêng, $q \ne 0$, nên $\lambda = p/q$ và $\lvert \lambda \rvert < 1$.
 
 Với bài toán mẫu, lập luận về mức của @prop:itm-model-rates cho một hệ thức chính xác giữa các trị riêng của SOR và của Jacobi.
 
-::: proposition prop:itm-optimal-omega (Hệ thức Young và tham số tối ưu)
+::: proposition prop:itm-optimal-omega (Hệ thức Young và tham số tối ưu) {lean="none: chứng minh cần mọi trị riêng của bài toán mẫu và hệ thức Young cho các ma trận có thứ tự nhất quán, và nó dài"}
 Xét bài toán mẫu theo thứ tự từng hàng, và cho $0 < \omega < 2$, $\omega \ne 1$.
 
 1. Một số $\lambda \ne 0$ là một trị riêng của $G_\omega$ đúng khi $(\lambda + \omega - 1)^{2} = \lambda \omega^{2} \mu^{2}$ với một trị riêng $\mu$ nào đó của $G_J$.
