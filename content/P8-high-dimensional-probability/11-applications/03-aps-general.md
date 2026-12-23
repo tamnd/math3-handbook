@@ -19,7 +19,7 @@ and $\lVert \mathbb{E} Y^2 \rVert \le K^2 r \lVert \Sigma \rVert^2$.
 The error $\Sigma_N - \Sigma$ is the sum of $N$ independent copies of $\frac1N Y$. Their norms are at most $\frac1N K^2 r \lVert \Sigma \rVert$, and the sum of their mean squares has a norm of at most $\frac1N K^2 r \lVert \Sigma \rVert^2$. So @cor:mci-expectation gives @eq:aps-covariance-general.
 :::
 
-Here the dimension is inside a logarithm, and $r$ has its old place. In the worst case $r = n$, and a sample of the order $K^2 n \log n$ is enough. The next example shows that the logarithm is needed.
+Here $r$ takes the place of the dimension, which is left only in a logarithm. In the worst case $r = n$, and a sample of the order $K^2 n \log n$ is enough. The next example shows that the logarithm is needed.
 
 ::: example ex:aps-basis (The scaled basis)
 Let $X = \sqrt n \, e_J$ with $J$ uniform on $\{1, \ldots, n\}$. Then $\lvert X \rvert^2 = n = \mathbb{E} \lvert X \rvert^2$, so $K = 1$, and $\Sigma = I$ has $r = n$. If the value $j$ occurs $N_j$ times in the sample, then $\Sigma_N$ is diagonal with the entries $\frac nN N_j$, and

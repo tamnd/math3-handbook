@@ -47,7 +47,7 @@ $$ \lVert \Sigma_N - I \rVert \le 2\delta + \delta^2 $$ {#eq:aps-gaussian}
 with this probability. For $\tau = 0$ the right side would be $0.73$ for $N = 1{,}000$ and $0.21$ for $N = 10{,}000$. One sample of each size gave the errors $0.68$ and $0.20$.
 :::
 
-In @fig:aps-covariance the error for three dimensions follows $2\sqrt{n/N} + n/N$. On the two logarithmic scales the lines have nearly the slope $-\frac12$ for large $N$: a hundred times more samples for one more digit.
+In @fig:aps-covariance the mean error for three dimensions is between $0.65$ and $1$ times $2\sqrt{n/N} + n/N$. On the two logarithmic scales the lines have nearly the slope $-\frac12$ for large $N$: a hundred times more samples for one more digit.
 
 ::: figure fig:aps-covariance {fig=p8-aps-covariance width=0.75}
 The error $\lVert \Sigma_N - I \rVert$ for standard Gaussian vectors in the dimensions $n = 10$, $40$ and $160$, from bottom to top, against $N$. Both scales are logarithmic. The dots are means of $10$ samples. The lines are $2\sqrt{n/N} + n/N$.

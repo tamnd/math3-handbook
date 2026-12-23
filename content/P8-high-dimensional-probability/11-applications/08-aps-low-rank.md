@@ -37,7 +37,7 @@ Let $f$ be a norm on $\mathbb{R}^n$, $x \in \mathbb{R}^n$, and let $A$ be an $m 
 We state this theorem of Amelunxen, Lotz, McCoy and Tropp without a proof [@amelunxen2014]. It uses the geometry of cones and not only the width. The change from failure to success takes place in an interval with a length of the order $\sqrt n$. In @fig:aps-low-rank it is seen for two ranks.
 
 ::: figure fig:aps-low-rank {fig=p8-aps-low-rank width=0.8}
-The share of $40$ random $12 \times 12$ matrices that are recovered from $m$ Gaussian measurements by the least nuclear norm, for the rank $1$ (solid) and the rank $2$ (dashed). The vertical segments are at $r(24 - r)$, the numbers of parameters $23$ and $44$. The bounds @eq:aps-low-rank are $69$ and $132$.
+The share of $40$ random $12 \times 12$ matrices that are recovered from $m$ Gaussian measurements by the least nuclear norm, for the rank $1$ (solid) and the rank $2$ (dashed). The vertical segments are at $r(24 - r)$, the numbers of parameters $23$ and $44$. The bounds @eq:aps-low-rank are $69$ and $132$. The horizontal axis starts at $10$, and a run has at most $1{,}000$ steps.
 :::
 
 ::: check chk:aps-low-rank

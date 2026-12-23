@@ -2,7 +2,7 @@
 title: The first principal component
 ---
 
-Principal component analysis looks for the direction in which the data have the largest spread. This is a unit eigenvector $v$ of $\Sigma$ for the largest eigenvalue. From the sample we compute an eigenvector $v_N$ of $\Sigma_N$. The two are near each other if the first eigenvalue of $\Sigma$ has a gap.
+Principal component analysis looks for the direction in which the data have the largest spread. This is a unit eigenvector $v$ of $\Sigma$ for the largest eigenvalue. From the sample we compute an eigenvector $v_N$ of $\Sigma_N$. The two are near each other if the error of $\Sigma_N$ is small compared with the gap after the first eigenvalue of $\Sigma$.
 
 ::: proposition prop:aps-components (Error of the first component) {lean="none: not in Mathlib"}
 Let $n \ge 2$, and let $\lambda_1 \ge \lambda_2 \ge \cdots$ be the eigenvalues of $\Sigma$, with $\gamma = \lambda_1 - \lambda_2 > 0$. Let $v$ be a unit eigenvector of $\Sigma$ for $\lambda_1$. For each unit eigenvector $v_N$ of $\Sigma_N$ for its largest eigenvalue

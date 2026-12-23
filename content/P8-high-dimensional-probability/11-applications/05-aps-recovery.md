@@ -22,7 +22,7 @@ Let $A$ be an $m \times n$ matrix. The program "minimize $f(z)$ subject to $Az =
 The proof is @exr:aps-kernel. In @fig:aps-cone the two kinds of $x$ have the angles $90$ and $180$ degrees at $x$. The first cone is easy to miss for a random line.
 
 ::: figure fig:aps-cone {fig=p8-aps-cone width=0.85 panels=2}
-The ball $\lVert z \rVert_1 \le 1$, a point $x$ on its boundary, the set $x + D_x$, shaded, and the line $x + \ker A$. Only a part of each unbounded set is drawn. (a) For $x = (1, 0)$ the line meets $x + D_x$ only in $x$. (b) For $x = (\frac12, \frac12)$ the cone is a half-plane. The line goes through the interior of the ball, and $x$ is not recovered.
+The ball $\lVert z \rVert_1 \le 1$, a point $x$ on its boundary, the set $x + D_x$, shaded, and the line $x + \ker A$. Only a part of each unbounded set is drawn. The thin lines are the axes. (a) For $x = (1, 0)$ the line meets $x + D_x$ only in $x$. (b) For $x = (\frac12, \frac12)$ the cone is a half-plane. The line goes through the interior of the ball, and $x$ is not recovered.
 :::
 
 A larger cone is harder to miss. For a Gaussian matrix the width of the cone on the sphere counts the measurements.
@@ -59,7 +59,7 @@ For $n = 1{,}000$ and $s = 10$ the bound @eq:aps-descent-width is $20 \log 100 +
 @fig:aps-success shows how the recovery starts when $m$ grows. The change from failure to success is near the best bound @eq:aps-width-tau for $w(T)^2$, and @sec:aps-low-rank says why.
 
 ::: figure fig:aps-success {fig=p8-aps-success width=0.8}
-The share of $50$ random vectors in $\mathbb{R}^{200}$ that are recovered from $m$ Gaussian measurements, for $s = 5$ (solid), $s = 10$ (dashed) and $s = 20$ (dotted). The vertical segments are at the least values of the bound @eq:aps-width-tau, $24.6$, $40.8$ and $65.8$. The horizontal axis starts at $10$.
+The share of $50$ random vectors in $\mathbb{R}^{200}$ that are recovered from $m$ Gaussian measurements, for $s = 5$ (solid), $s = 10$ (dashed) and $s = 20$ (dotted), with at most $1{,}000$ steps of @alg:aps-l1. The vertical segments are at the least values of the bound @eq:aps-width-tau, $24.6$, $40.8$ and $65.8$. The horizontal axis starts at $10$.
 :::
 
 ::: check chk:aps-recovery

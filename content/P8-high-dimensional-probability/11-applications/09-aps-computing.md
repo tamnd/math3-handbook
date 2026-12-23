@@ -31,7 +31,7 @@ Finally $\lVert x \rVert_1 \ge \lVert y \rVert_1 - d \sqrt n$.
 
 That $\lvert y - x \rvert$ tends to $0$ is a theorem of Lions and Mercier for this method, which we use without a proof [@lionsmercier1979]. The threshold $1$ in @eq:aps-soft fits vectors with coordinates of the order $1$. For other data one divides $b$ by a number first.
 
-In the program the rows of $A$ are first made orthonormal, which does not change the solutions. A random vector $x$ has $s$ random places with $N(0, 1)$ values. The matrix $A$ is Gaussian and new for each $x$. The run is a success if the last $y$ has $\lvert y - x \rvert \le 0.001 \lvert x \rvert$. Here $\eta = 10^{-5}$. For $n = 1{,}000$, $s = 10$ and $m = 160$ all ten vectors of the test were found, nine of them in fewer than $600$ steps and one in $2{,}103$. The table has $n = 200$ and $s = 10$, with $50$ vectors for each $m$ and at most $1{,}000$ steps.
+In the program the rows of $A$ are first made orthonormal, which does not change the solutions. A random vector $x$ has $s$ random places with $N(0, 1)$ values. The matrix $A$ is Gaussian and new for each $x$. The run is a success if the distance of the last $y$ from this vector is at most $0.001$ times its length. Here $\eta = 10^{-5}$. For $n = 1{,}000$, $s = 10$ and $m = 160$ all ten vectors of the test were found, nine of them in fewer than $600$ steps and one in $2{,}103$. The table has $n = 200$ and $s = 10$, with $50$ vectors for each $m$ and at most $1{,}000$ steps.
 
 | $m$ | $20$ | $30$ | $40$ | $50$ | $60$ | $70$ |
 | --- | --- | --- | --- | --- | --- | --- |
