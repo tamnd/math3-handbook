@@ -60,7 +60,7 @@ def special(a, b):
     seen = Counter(frozenset(s[2:4]) for s in ALL)
     assert sorted(seen.values()) == [1] * 14 + [2] * 5
     for number, copy, p, q, where in ALL:
-        for t in ((0.62,) if copy == 0 else (0.6, 0.76)):
+        for t in ((0.8,) if copy == 0 else (0.72, 0.88)):
             a.path([pl(mid(p, q, 0.2)), pl(mid(p, q, t))], width=1.1, arrow="->")
         if seen[frozenset((p, q))] == 1:
             a.label(pl(mid(p, q)), str(number), pos=where, color=COLOR[number], size="footnotesize", gap=3)
@@ -74,5 +74,5 @@ def special(a, b):
         b.path([six[i], six[j]], width=1.1)
     for i, p in six.items():
         b.point(p, str(i), pos=150 - 60 * i, r=2.4, color=COLOR[i], lcolor=COLOR[i])
-    a.caption = "(a)~six squares"
-    b.caption = "(b)~the crossing graph"
+    a.caption = "six squares"
+    b.caption = "the crossing graph"

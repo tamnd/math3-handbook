@@ -84,7 +84,5 @@ def completion(whole, *each):
     for v, p in PLACE.items():
         whole.label(p, str(v), pos=(225 if v < 3 else 135) if v in (0, 5) else (315 if v < 3 else 45) if v in (2, 3)
                     else ("below" if v == 1 else "above"), size="footnotesize", gap=3)
-    whole.caption = "(a)"
-    each[0].caption = "(b)~$a$"
-    each[1].caption = "$b$"
-    each[2].caption = "$c$"
+    for panel, x in zip(each, "abc"):
+        panel.caption = f"${x}$"

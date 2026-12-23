@@ -70,7 +70,7 @@ def mid(p, q, t=0.5):
 
 
 def arrows(panel, p, q, n):
-    for t in ((0.62,) if n == 1 else (0.55, 0.72)):
+    for t in ((0.8,) if n == 1 else (0.72, 0.9)):
         panel.path([mid(p, q, 0.2), mid(p, q, t)], width=1.1, arrow="->")
 
 
@@ -116,5 +116,3 @@ def pathologies(a, b, c, d):
     d.path([mid(ends[0], n), (-0.52, 0.12), mid(left, o), mid(low, right)], color="series1", width=1.8)
     d.path([mid(ends[1], n), (0.52, 0.12), mid(right, o), mid(low, left)], color="series2", width=1.8)
     d.point(n, r=3)
-    for panel, letter in zip((a, b, c, d), "abcd"):
-        panel.caption = f"({letter})"

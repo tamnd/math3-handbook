@@ -75,6 +75,6 @@ def flags(a, b, c):
     c.path([times(0.36, F[i]) for i in F], color="accent", width=1.6, closed=True)
     c.point((0, 0), r=2)
     link(c, 4)
-    a.caption = "(a)~three squares"
-    b.caption = "(b)~a solid cube"
-    c.caption = "(c)~four squares"
+    a.caption = "three squares"
+    b.caption = "a solid cube"
+    c.caption = "four squares"

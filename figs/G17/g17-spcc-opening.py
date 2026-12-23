@@ -12,8 +12,8 @@ from mhb.figlib import FULL, figure
 LETTERS = "abcd"
 EDGES = [("a", "b"), ("b", "c"), ("c", "d")]
 COLOR = dict(zip(LETTERS, ("series1", "series2", "series3", "series4")))
-STEP = 1.75                    # the distance of the left sides of two squares
-H = 1.0                        # the half height of each window
+STEP = 1.6                    # the distance of the left sides of two squares
+H = 0.95                       # the half height of each window
 
 
 def sides(k):
@@ -42,37 +42,37 @@ ALT = ("Left: four points a, b, c, d in a row, joined by three edges. Middle: th
        "circle c.")
 
 
-@figure("g17-spcc-opening", size=(FULL, 1.5), panels=3, share=True, ratios=(1.5, 5.3, 4.0), alt=ALT)
+@figure("g17-spcc-opening", size=(FULL, 1.5), panels=3, share=True, ratios=(1.0, 4.9, 3.5), alt=ALT)
 def opening(a, b, c):
-    a.view(-0.75, 0.75, -H, H)
+    a.view(-0.4, 0.6, -H, H)
     where = {x: (0, 0.72 - 0.48 * i) for i, x in enumerate(LETTERS)}
     for x, y in EDGES:
         a.path([where[x], where[y]], width=1.1)
     for x in LETTERS:
         a.point(where[x], x, pos="right", r=2, lcolor=COLOR[x])
-    b.view(-0.4, 4.9, -H, H)
+    b.view(-0.35, 4.55, -H, H)
     for k in range(3):
         s = sides(k)
         b.path([s[0][1], s[0][2], s[1][2], s[2][1]], width=1.1, closed=True)
         for i, (x, p, q) in enumerate(s):
-            b.path([middle(p, q, 0.25), middle(p, q, 0.62)], width=1.1, arrow="->")
+            b.path([middle(p, q, 0.3), middle(p, q, 0.82)], width=1.1, arrow="->")
             b.label(middle(p, q), x, pos=("below", "right", "above", "left")[i], color=COLOR[x], size="footnotesize", gap=3)
         for i, j in ((0, 2), (1, 3)):
             b.path([middle(*s[i][1:]), middle(*s[j][1:])], color=COLOR[s[i][0]], width=1.6)
-    c.view(-2.0, 2.0, -H, H)
-    big, small, flat = 0.6, 0.2, 0.55
+    c.view(-1.75, 1.75, -H, H)
+    big, small, flat = 0.5, 0.18, 0.55
     for k in range(3):
         x = 2 * big * (k - 1)
         c.path([(x + (big + small) * math.cos(t), (flat * big + small) * math.sin(t))
                 for t in (2 * math.pi * i / 80 for i in range(80))], width=0.9, closed=True)
         low = [math.radians(200 + 140 * i / 24) for i in range(25)]
-        c.path([(x + 0.36 * math.cos(t), 0.09 + 0.2 * math.sin(t)) for t in low], width=0.9)
+        c.path([(x + 0.3 * math.cos(t), 0.09 + 0.2 * math.sin(t)) for t in low], width=0.9)
         up = [math.radians(35 + 110 * i / 24) for i in range(25)]
-        c.path([(x + 0.33 * math.cos(t), -0.12 + 0.2 * math.sin(t)) for t in up], width=0.9)
+        c.path([(x + 0.27 * math.cos(t), -0.12 + 0.2 * math.sin(t)) for t in up], width=0.9)
     for x, name in ((-big, "b"), (big, "c")):
         c.path([(x + small * math.cos(t), small * math.sin(t)) for t in (2 * math.pi * i / 40 for i in range(40))],
                color=COLOR[name], width=1.8, closed=True)
-        c.label((x, 0.42), name, pos="above", color=COLOR[name], size="footnotesize")
-    a.caption = "(a)~the graph"
-    b.caption = "(b)~three squares"
-    c.caption = "(c)~three tori"
+        c.label((x, 0.36), name, pos="above", color=COLOR[name], size="footnotesize")
+    a.caption = "the graph"
+    b.caption = "three squares"
+    c.caption = "three tori"

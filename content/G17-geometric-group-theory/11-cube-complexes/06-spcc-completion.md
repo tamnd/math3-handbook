@@ -17,7 +17,7 @@ Let $X$ be a compact cube complex with $N$ vertices and a local isometry $\varph
 :::
 
 ::: figure fig:spcc-completion {fig=g17-spcc-completion width=1.0}
-(a) A complex $X$ of two squares with six vertices for the path $a, b, c$, with the letters on its edges. (b) The three letters in turn. The solid arrows are in $X$, and the dashed arrows close each longest path. A path that is one vertex gets a loop. Each letter becomes a permutation of the six vertices.
+(a) A complex $X$ of two squares with six vertices for the path $a, b, c$, with the letters on its edges. (b), (c), (d) The three letters in turn. The solid arrows are in $X$, and the dashed arrows close each longest path. A path that is one vertex gets a loop. Each letter becomes a permutation of the six vertices.
 :::
 
 ::: proof
@@ -87,6 +87,6 @@ Let $H = \langle a^2, b \rangle \leq F_2$. Its complex $X$ has two vertices $0$ 
 :::
 
 ::: check chk:spcc-completion
-1. In @fig:spcc-completion (b), write the three permutations as products of cycles. Check that those of $a$ and $b$ commute. Do those of $a$ and $c$?
+1. In @fig:spcc-completion (b), (c) and (d), write the three permutations as products of cycles. Check that those of $a$ and $b$ commute. Do those of $a$ and $c$?
 2. Let $X$ be a path of one edge with the letter $a$ and $\Gamma$ one vertex. What is the completion?
 :::
