@@ -1647,6 +1647,9 @@ symbols:
     meaning: the power set of a set, the set of its subsets
     concept: power-set
     volume: F1
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the Pinsker algebra of a system, as \mathcal{P}(T)'
   - latex: '\neg .'
     meaning: not, the negation of a statement
     concept: negation
@@ -4139,6 +4142,9 @@ symbols:
     meaning: the Jordan block of size k with eigenvalue λ
     concept: jordan-block
     volume: A2
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the set of the ergodic joinings of two measures, as J_e(\mu, \nu)'
   # A3 Groups, Chapter 1
   - latex: '\mathbb{Z}/n'
     meaning: the integers modulo n under addition
@@ -4372,6 +4378,8 @@ symbols:
         meaning: the energy whose critical points are the solutions of the equation with the power p - 1, as J(w)
       - scope: T5/03-hensels-lemma
         meaning: the determinant of the matrix of derivatives of n polynomials at the point x, as J(x)
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the set of the joinings of two measures, as J(\mu, \nu)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -5171,6 +5179,8 @@ symbols:
         meaning: the least positive eigenvalue of -\Delta on a compact Riemannian manifold, as \lambda_1
       - scope: G12/12-lattices
         meaning: 'the invariant probability measure on the space X_n of lattices, as lambda_1'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the joining on the graph of a factor map \varphi, as \lambda_\varphi'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -9915,6 +9925,8 @@ symbols:
     local:
       - scope: N16/06-continued-fraction-digits
         meaning: 'the number of digits of the continued fraction of x that n decimals of x fix, as d_n(x)'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the least mean share of differing places over the couplings of two laws of blocks of length n, as d_n(\mu, \nu)'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -10256,6 +10268,9 @@ symbols:
   - latex: '\bar d(.)'
     meaning: the largest distance between the laws from two starts
     volume: P4
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the d-bar distance of two invariant measures of a shift, as \bar d(\mu, \nu)'
   - latex: 'a(n, r)'
     meaning: the number of orders of n cards with r rising sequences
     concept: riffle-shuffle
@@ -10444,6 +10459,8 @@ symbols:
         meaning: the constant sheaf of the function field of an integral scheme
       - scope: N16/07-spectral-theory
         meaning: 'the σ-algebra of the Kronecker factor of a system'
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the σ-algebra in the definition of a Kolmogorov automorphism'
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -11793,6 +11810,9 @@ symbols:
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
+    local:
+      - scope: N16/09-ornstein-theorem
+        meaning: 'the probability that a bracket has no partner within n places, 2^{-n} times the middle binomial coefficient of n'
   - latex: 'Q_t'
     meaning: a regenerative process, or the number in a system at the time t
     concept: regenerative-process
@@ -14209,4 +14229,9 @@ symbols:
   - latex: '\widehat{H}_n'
     meaning: 'the entropy of the frequencies of the words of length n in one sequence'
     concept: entropy-of-partition
+    volume: N16
+  # N16 Ergodic Theory, Chapter 9
+  - latex: '\widehat{\mathcal{B}}'
+    meaning: 'the measure algebra of a system, the classes [B] of the measurable sets up to null sets'
+    concept: isomorphism-of-systems
     volume: N16

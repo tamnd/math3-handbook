@@ -12936,3 +12936,63 @@
   home: N16/08-entropy/09-kse-variational
   prerequisites: [markov-shift, subshift-of-finite-type, measure-of-maximal-entropy]
   mathlib: none
+- id: isomorphism-of-systems
+  term:
+    en: isomorphism of systems
+    vi: đẳng cấu của các hệ
+  forms:
+    en: [isomorphic systems, isomorphisms of systems]
+    vi: [các hệ đẳng cấu]
+  home: N16/09-ornstein-theorem/02-orn-isomorphism
+  prerequisites: [factor-of-system, measure-preserving-system]
+  mathlib: none
+- id: sliding-block-code
+  term:
+    en: sliding block code
+    vi: mã khối trượt
+  forms:
+    en: [sliding block codes]
+    vi: [các mã khối trượt]
+  home: N16/09-ornstein-theorem/04-orn-codes
+  prerequisites: [two-sided-shift, factor-of-system]
+  mathlib: none
+- id: d-bar-distance
+  term:
+    en: d-bar distance
+    vi: khoảng cách d-bar
+  forms:
+    en: [d-bar distances]
+    vi: [các khoảng cách d-bar]
+  home: N16/09-ornstein-theorem/04-orn-codes
+  prerequisites: [two-sided-shift, coupling, total-variation-distance]
+  mathlib: none
+- id: joining-of-systems
+  term:
+    en: joining of systems
+    vi: phép nối các hệ
+  forms:
+    en: [joinings of systems, ergodic joining]
+    vi: [các phép nối của các hệ, phép nối ergodic]
+  home: N16/09-ornstein-theorem/05-orn-joinings
+  prerequisites: [measure-preserving-system, coupling, factor-of-system]
+  mathlib: none
+- id: kolmogorov-automorphism
+  term:
+    en: Kolmogorov automorphism
+    vi: tự đẳng cấu Kolmogorov
+  forms:
+    en: [Kolmogorov automorphisms, K-automorphism]
+    vi: [các tự đẳng cấu Kolmogorov, K-tự đẳng cấu]
+  home: N16/09-ornstein-theorem/08-orn-k
+  prerequisites: [measure-preserving-system, mixing-system, bernoulli-shift]
+  mathlib: none
+- id: pinsker-algebra
+  term:
+    en: Pinsker algebra
+    vi: đại số Pinsker
+  forms:
+    en: [Pinsker algebras]
+    vi: [các đại số Pinsker]
+  home: N16/09-ornstein-theorem/08-orn-k
+  prerequisites: [measure-entropy, kolmogorov-automorphism]
+  mathlib: none
