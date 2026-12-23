@@ -133,7 +133,7 @@ All errors are $O(x^{3/5} \log x)$:
 
 - in the first sum $x^{1/3} \log x \sum_{m \le M} m^{-1/3} = O(x^{1/3} M^{2/3} \log x)$;
 - in the second sum at most $T(y)$, if we drop the integer part;
-- in the third term $M y^{1/3} \log x$, which is smaller.
+- in the third term $M y^{1/3} \log x$, which has the same size as in the first.
 
 The main parts are sums over $m \le M$ of $\frac1m$ and $\frac{\log m}{m}$. These are $\log M + \gamma + O(\frac1M)$ and $\frac12 \log^2 M + c_1 + O(\frac{\log 2M}{M})$ with a constant $c_1$. By partial summation $\sum_{k \le y} \frac{\tau(k)}{k} = \frac{T(y)}{y} + \int_1^y \frac{T(u)}{u^2} du = \frac12 \log^2 y + 2\gamma \log y + c_2 + O(y^{-2/3} \log 2y)$. The errors, multiplied by $x \log x$, $x$ and $x$, are again $O(x^{3/5} \log x)$.
 

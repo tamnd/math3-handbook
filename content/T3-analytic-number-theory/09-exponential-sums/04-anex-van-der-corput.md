@@ -86,6 +86,6 @@ $$ \sum_{a < n \le b} e(f(n)) = e(\tfrac18) \sum_{f'(a) \le \nu \le f'(b)} \frac
 We state this without proof and do not use it. The hypotheses and the errors are in [@titchmarsh1986, Chapter 4]. One can use the two processes in turn (@exr:anex-exponent-pairs).
 
 ::: check chk:anex-van-der-corput
-1. Let $f(n) = \frac{n^2}{2} \sqrt{10^{-4}}$ and $N = 1000$. What does @thm:anex-second-derivative give?
+1. Let $f(n) = \frac{n^2}{200}$ and $N = 1000$. What does @thm:anex-second-derivative give?
 2. In the proof of @thm:anex-kth-derivative, why do we need the bound for $k - 1$ for all $\lambda > 0$, and not only for small ones?
 :::
