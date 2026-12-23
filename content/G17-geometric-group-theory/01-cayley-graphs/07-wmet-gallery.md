@@ -15,7 +15,7 @@ We write $x = (1, 0, 0)$, $y = (0, 1, 0)$ and $z = (0, 0, 1)$.
 The product is $(p, q, r)(p', q', r') = (p + p', q + q', r + r' + pq')$. So $z$ commutes with all elements, and $[x, y] = z$, since $xy = (1, 1, 1)$ and $yx = (1, 1, 0)$. We have $(p, q, r) = z^r y^q x^p$. This is the normal form, and $x$ and $y$ generate $H(\mathbb{Z})$. The centre is $\langle z \rangle$, and the quotient by it is $\mathbb{Z}^2$. Right multiplication by $x^{\pm 1}$ changes only $p$, by $\pm 1$. Right multiplication by $y^{\pm 1}$ changes $q$ by $\pm 1$ and the corner $r$ by $\pm p$. So the corner grows with speed $p$, like an area (@fig:wmet-heisenberg).
 
 ::: figure fig:wmet-heisenberg {fig=g17-wmet-heisenberg width=0.95}
-The ball of radius $4$ about $1$ in the Heisenberg group with the generators $x$ and $y$: $135$ elements, drawn at the points $(p, q, r)$ in space. An edge goes from $g$ to $gx$ or $gy$. The edges for $x$ are level, and the edges for $y$ climb with the slope $p$. The heavy path reads $xyx^{-1}y^{-1}$ from $1$ and ends at $z$.
+The ball of radius $4$ about $1$ in the Heisenberg group with the generators $x$ and $y$: $135$ elements, drawn at the points $(p, q, r)$ in space, with a shorter unit for $r$. An edge goes from $g$ to $gx$ or $gy$. The edges for $x$ are level, and the edges for $y$ climb with the slope $p$. The heavy path reads $xyx^{-1}y^{-1}$ from $1$ and ends at $z$.
 :::
 
 ::: proposition prop:wmet-heisenberg-centre (Lengths in the centre)
@@ -39,7 +39,7 @@ By @prop:wmet-change-generators other finite sets of generators change $\Delta$ 
 
 ## The lamplighter group
 
-A street has one lamp at each integer, and a man walks on it. Its state is a pair $(A, p)$: the finite set $A \subseteq \mathbb{Z}$ of the lit lamps and the place $p \in \mathbb{Z}$ of the man. The man can switch the lamp where he stands, or take one step.
+A street has one lamp at each integer, and a man walks on it. Its state is a pair $(A, p)$: the finite set $A \subseteq \mathbb{Z}$ of the lit lamps and the place $p \in \mathbb{Z}$ of the man. The man can switch the lamp where he stands, or take one step (@fig:wmet-lamplighter).
 
 ::: definition def:wmet-lamplighter (Lamplighter group)
 The **lamplighter group** $L_2$ is the set of these pairs with the product $(A, p)(B, q) = (A \mathbin{\triangle} (B + p), p + q)$, where $\triangle$ is the symmetric difference. Its generators are $a = (\{0\}, 0)$ and $t = (\varnothing, 1)$.

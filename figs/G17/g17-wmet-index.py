@@ -51,9 +51,9 @@ def bow(p, q, rise, n=41):
     return [(p[0] + s * (q[0] - p[0]), rise * math.sin(math.pi * s)) for s in t]
 
 
-def ring(x, side, r=0.42, n=61):
-    t = np.linspace(-0.5 * math.pi, 1.5 * math.pi, n) if side > 0 else np.linspace(0.5 * math.pi, 2.5 * math.pi, n)
-    return [(x + r * math.cos(s), side * r + r * math.sin(s)) for s in t]
+def ring(x, side, r=0.32, n=61):
+    """A circle through (x, 0) that lies on its left side (side = -1) or on its right side (side = 1)."""
+    return [(x + side * r * (1 - math.cos(s)), r * math.sin(s)) for s in np.linspace(0, 2 * math.pi, n)]
 
 
 def with_tip(c, pts, at=0.56, **kw):
@@ -70,18 +70,18 @@ def index_two(a, b):
     a.label((0, 0), "1", pos=45, size="footnotesize", gap=3.5)
     a.label((1, 0), "a", pos=45, size="footnotesize", gap=2.5)
     a.label((0, 1), "b", pos=45, size="footnotesize", gap=2.5)
-    p, q = (0, 0), (1.6, 0)
+    p, q = (0, 0), (1.4, 0)
     with_tip(b, bow(p, q, 0.4), color="accent", width=1.8)
     with_tip(b, bow(q, p, -0.4), color="muted", width=0.8)
-    for x, side in ((0, -1), (1.6, -1)):
+    for x, side in ((0, -1), (1.4, 1)):
         with_tip(b, ring(x, side), color="muted", width=0.8)
     b.point(p, r=3.2)
     b.point(q, r=3.2, hollow=True)
-    b.label(p, "H", pos="left", gap=3.5)
-    b.label(q, "Ha", pos="right", gap=3.5)
-    b.label((0.8, 0.4), "a", pos="above", size="footnotesize", gap=3.5)
-    b.label((0.8, -0.4), "a", pos="below", size="footnotesize", gap=3.5)
-    for x in (0, 1.6):
-        b.label((x, -0.84), "b", pos="below", size="footnotesize", gap=3.5)
+    b.label(p, "H", pos="below", gap=5.0)
+    b.label(q, "Ha", pos="below", gap=5.0)
+    b.label((0.7, 0.4), "a", pos="above", size="footnotesize", gap=3.5)
+    b.label((0.7, -0.4), "a", pos="below", size="footnotesize", gap=3.5)
+    b.label((-0.64, 0), "b", pos="left", size="footnotesize", gap=3.5)
+    b.label((2.04, 0), "b", pos="right", size="footnotesize", gap=3.5)
     a.caption = "the ball of radius $4$"
     b.caption = "the quotient by $H$"

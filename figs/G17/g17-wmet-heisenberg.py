@@ -1,13 +1,18 @@
 """G17, Chapter 1, fig:wmet-heisenberg.
 
 The ball of radius 4 about 1 in the integer Heisenberg group with the generators x and y, drawn at the points (p, q, r)
-of the matrices with the entries p, q above the diagonal and r in the corner. The step x adds 1 to p; the step y adds 1
-to q and p to r. The heavy path reads xyx^-1y^-1 and ends at z = (0, 0, 1).
+of the matrices with the entries p, q above the diagonal and r in the corner. The unit of r is shorter
+in the picture. The step x adds 1 to p; the step y adds 1 to q and p to r. The heavy path reads xyx^-1y^-1 and ends at
+z = (0, 0, 1).
 """
 
 from mhb.figlib import FULL, Camera, figure
 
 R = 4
+
+
+def at(g):
+    return g[0], g[1], 0.5 * g[2]
 
 
 def mul(g, h):
@@ -52,14 +57,14 @@ def heisenberg(c):
         for s in (X, Y):
             h = mul(g, s)
             if h in BALL:
-                c.path([g, h], color="muted" if s == X else "light", width=0.45 if s == X else 0.6)
-    order = sorted(BALL, key=lambda g: float(c.camera.depth(g)))
+                c.path([at(g), at(h)], color="muted" if s == X else "light", width=0.45 if s == X else 0.6)
+    order = sorted(BALL, key=lambda g: float(c.camera.depth(at(g))))
     for g in order:
         if g not in WAY:
-            c.point(g, r=1.25, color="muted")
+            c.point(at(g), r=1.25, color="muted")
     for p, q in zip(WAY, WAY[1:]):
-        c.path([p, q], color="accent", width=1.8, arrow="->")
+        c.path([at(p), at(q)], color="accent", width=1.8, arrow="->")
     for g in WAY:
-        c.point(g, r=2.2, color="accent")
-    c.label(WAY[0], "1", pos="left", gap=3.0, halo=True)
-    c.label(WAY[-1], "z", pos="left", gap=3.0, halo=True)
+        c.point(at(g), r=2.2, color="accent")
+    c.label(at(WAY[0]), "1", pos="left", gap=3.0, halo=True)
+    c.label(at(WAY[-1]), "z", pos="left", gap=3.0, halo=True)

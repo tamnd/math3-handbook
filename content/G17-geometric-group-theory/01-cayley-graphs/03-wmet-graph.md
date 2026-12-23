@@ -33,11 +33,11 @@ A path from $g$ to $h$ of least length has no turning point inside an edge, so i
 The map of part 2 respects the gluing, since the end of $e_{kg,s}$ is $kgs$. It keeps lengths of paths and has an inverse, so it is an isometry. For $k \ne 1$ it moves each vertex $g$ to $kg \ne g$ and each edge $e_{g,s}$ to another edge $e_{kg,s}$.
 :::
 
-There can be many geodesics between two points. In $\mathbb{Z}^2$ with the generators $(1,0)$ and $(0,1)$ a geodesic from $(0,0)$ to $(p, q)$ with $p, q \ge 0$ is a word with $p$ letters of one kind and $q$ of the other, so there are $\binom{p+q}{p}$ of them.
+There can be many geodesics between two points. Take $\mathbb{Z}^2$ with the generators $(1,0)$ and $(0,1)$, and $p, q \ge 0$. A geodesic from $(0,0)$ to $(p, q)$ is a word with $p$ letters of one kind and $q$ of the other. So there are $\binom{p+q}{p}$ of them.
 
 ## Which graphs are Cayley graphs?
 
-Forget the labels, the directions and the loops, and join two vertices by at most one line. We call the result the *simple Cayley graph* of $G$ and $S$. For $1 \notin S$ two vertices $g, h$ are neighbours in it exactly if $g^{-1}h$ or $h^{-1}g$ lies in $S$. The next theorem recognizes these graphs by their symmetry. A group acts *simply transitively* on a set $V$ if its action is free and transitive: for each $u, v \in V$ there is exactly one $g$ in the group with $gu = v$.
+Forget the labels, the directions and the loops, and join two vertices by at most one line. We call the result the *simple Cayley graph* of $G$ and $S$. For $1 \notin S$ two vertices $g, h$ are neighbours in it exactly if $g^{-1}h$ or $h^{-1}g$ lies in $S$. The next theorem recognizes these graphs by their symmetry. A group acts freely and transitively on a set $V$ if for each $u, v \in V$ there is exactly one $g$ in the group with $gu = v$.
 
 ::: theorem thm:wmet-sabidussi (Sabidussi's theorem)
 Let $G$ be a group, and let $\Gamma$ be a connected graph with no loops and no multiple edges, in which each vertex has finitely many neighbours. The following are equivalent.
