@@ -60,7 +60,7 @@ title: Solutions
 
 ::: solution exr:rvd-cube
 1. $\mathbb{E}[U_i^2] = \int_0^1 x^2 \, dx = \frac13$, so $\mathbb{E} \lvert U \rvert^2 = \frac n3$. The coordinates are independent with the mean $0$, so $\mathbb{E}[U U^{\mathsf T}] = \frac13 I_n$, and $s = \sqrt3$.
-2. The coordinates of $sU$ are bounded by $\sqrt3$, so @thm:rvd-norm applies, and $\lvert sU \rvert$ differs from $\sqrt n$ by a bounded amount. A corner has the length $\sqrt{3n}$. So almost all the volume of $[-\sqrt3, \sqrt3]^n$ is in a thin shell around the sphere of radius $\sqrt n$, far from the corners and far from the centre.
+2. The coordinates of $sU$ are bounded by $\sqrt3$, so @thm:rvd-norm applies, and $\lvert sU \rvert - \sqrt n$ has a sub-Gaussian norm with a bound that does not depend on $n$. A corner has the length $\sqrt{3n}$. So almost all the volume of $[-\sqrt3, \sqrt3]^n$ is in a thin shell around the sphere of radius $\sqrt n$, far from the corners and far from the centre.
 :::
 
 ::: solution exr:rvd-diagonal
@@ -147,7 +147,7 @@ With $\lambda = \frac{1}{2 t^2}$ the bracket is $\sqrt e \, M \sqrt{2 \pi} \, t$
 1. Since $B$ is positive semidefinite, $b_{ij} = \sum_k w_{ki} w_{kj}$ with the matrix $W = B^{1/2}$. So $\sum a_{ij} b_{ij} = \sum_k \big( \sum_{i,j} a_{ij} w_{ki} w_{kj} \big)$, and each bracket is a value of the quadratic form of $A$.
 2. Take $g$ in the span of the $u_i$ and $s_i = \operatorname{sgn} \langle g, u_i \rangle$. By @lem:rvd-sign-identity
 $$ 1 \ge \mathbb{E} \sum_{i,j} a_{ij} s_i s_j = \frac2\pi \sum_{i,j} a_{ij} \arcsin \langle u_i, u_j \rangle . $$
-The arcsine is $\arcsin s = s + \sum_{q \ge 3, \text{ odd}} b_q s^q$ with $b_q > 0$, and the series converges for $\lvert s \rvert \le 1$. By @eq:rvd-tensor-power the matrix $(\langle u_i, u_j \rangle^q)_{i,j}$ is a matrix of inner products, so it is positive semidefinite. Part 1 shows that each term with $q \ge 3$ adds a nonnegative number. So $\sum a_{ij} \arcsin \langle u_i, u_j \rangle \ge \sum a_{ij} \langle u_i, u_j \rangle$.
+The arcsine is $\arcsin s = s + \sum_{q \ge 3, \text{ odd}} \gamma_q s^q$ with $\gamma_q > 0$, and the series converges for $\lvert s \rvert \le 1$. By @eq:rvd-tensor-power the matrix $(\langle u_i, u_j \rangle^q)_{i,j}$ is a matrix of inner products, so it is positive semidefinite. Part 1 shows that each term with $q \ge 3$ adds a nonnegative number. So $\sum a_{ij} \arcsin \langle u_i, u_j \rangle \ge \sum a_{ij} \langle u_i, u_j \rangle$.
 3. On families of $N$ vectors, $(u, v) \mapsto \sum a_{ij} \langle u_i, v_j \rangle$ is a symmetric bilinear form, and it is positive semidefinite: apply the quadratic form of $A$ to each coordinate. The inequality of Cauchy and Schwarz bounds its absolute value by the root of the product of the values at $(u, u)$ and $(v, v)$, and each is at most $\frac\pi2$ by part 2.
 :::
 
@@ -171,7 +171,22 @@ Here $S$ is a sum of $k$ squares of normal variables, with the mean $k$ and the 
 $$ \mathbb{P}\big( S > \tfrac n2 \big) \le \frac{2k \cdot 400}{81 n^2} \le \frac{k}{2n} . $$
 So the mean is at least $1 - w$ with $w = 6.5 \, \frac kn \le 0.325$. The integral is at most $2 \big( \frac{1}{1-w} - 1 \big) = \frac{2w}{1-w} \le \frac{13}{0.675} \cdot \frac kn \le 20 \, \frac kn$.
 
-*Part 4.* Let $X_1, X_2, \ldots$ be a sequence such that the law of $(X_1, \ldots, X_n)$ is invariant under rotations for each $n$. Let $\mu_n$ be the law of $r_n = \lvert (X_1, \ldots, X_n) \rvert / \sqrt n$. For a fixed value of $r_n$ the vector is $r_n \sqrt n \, \theta$. So the law of $(X_1, \ldots, X_k)$ is, up to $40k/n$, the mixture of the laws $N(0, r^2 I_k)$ with $r$ drawn from $\mu_n$. The case $k = 1$ shows that the $\mu_n$ do not lose mass at infinity, because $X_1$ is finite. So by Helly's theorem (@thm:wconv-helly) some subsequence converges to a law $\mu$ on $[0, \infty)$. In the limit the whole sequence is a mixture: draw $r$ from $\mu$, then independent variables with the law $N(0, r^2)$. The paper uses the bound in this way for finite sequences too: rotation invariance for $n$ coordinates gives an approximate mixture for $k$ of them, with an error of the order $k/n$. The bound @eq:rvd-diaconis-freedman and the proof that its order is right are cited, not proved here.
+*Part 4.* Let $X_1, X_2, \ldots$ be a sequence such that the law of $X^{(n)} = (X_1, \ldots, X_n)$ is invariant under rotations for each $n$. We show that the whole sequence is a mixture: draw $r \ge 0$ from some law $\mu$, then independent variables with the law $N(0, r^2)$.
+
+*Length and direction.* Let $\theta$ be uniform on $S^{n-1}$ and independent of $X = X^{(n)}$. By invariance $\mathbb{E} \, e^{i \langle \xi, X \rangle}$ depends only on $\lvert \xi \rvert$, so $\xi$ can be replaced by $\lvert \xi \rvert \theta$. For fixed $X$ the variable $\langle \theta, X \rangle$ has the law of $\lvert X \rvert \, \theta_1$, and for fixed $\xi$ the variable $\langle \xi, \theta \rangle$ has the law of $\lvert \xi \rvert \, \theta_1$. So
+$$ \mathbb{E} \, e^{i \langle \xi, X \rangle} = \mathbb{E} \, e^{i \lvert \xi \rvert \langle \theta, X \rangle} = \mathbb{E} \, e^{i \lvert \xi \rvert \lvert X \rvert \theta_1} = \mathbb{E} \, e^{i \langle \xi , \lvert X \rvert \theta \rangle} . $$
+By @prop:chf-vector-uniqueness, $X$ has the law of $\lvert X \rvert \, \theta$, where $\theta$ is independent of $\lvert X \rvert$. The length $0$ is allowed.
+
+*The mixture for finite $n$.* Let $\mu_n$ be the law of $r_n = \lvert X^{(n)} \rvert / \sqrt n$, and let $Z$ be a standard Gaussian vector in $\mathbb{R}^k$. Let $n > k$. For a fixed value $r$ of $r_n$, the vector $(X_1, \ldots, X_k)$ has the law of the first $k$ coordinates of $r \sqrt n \, \theta$. By Part 3 and Tonelli's theorem, for every Borel function $f$ on $\mathbb{R}^k$ with $\lvert f \rvert \le 1$
+$$ \Big\lvert \mathbb{E} f(X_1, \ldots, X_k) - \int \mathbb{E} f(rZ) \, d\mu_n(r) \Big\rvert \le \frac{40 k}{n} . $$
+
+*No mass is lost.* Take $k = 1$ and $a > 0$. If $r_n > a$ and $\lvert Z \rvert > 1$, then $r_n \lvert Z \rvert > a$, and $\mathbb{P}(\lvert Z \rvert > 1) = 0.317 > \frac14$. So the last bound, for the indicator $f$ of $\lvert x \rvert > a$, gives
+$$ \mathbb{P}(\lvert X_1 \rvert > a) \ge \tfrac14 \, \mathbb{P}(r_n > a) - \frac{40}{n} . $$
+Here $\mathbb{P}(\lvert X_1 \rvert > a) \to 0$ as $a \to \infty$, and it does not depend on $n$. So the laws $\mu_n$ are tight. By Prokhorov's theorem (@thm:wconv-prokhorov) a subsequence converges weakly to a law $\mu$ on $[0, \infty)$.
+
+*The limit.* Let $f$ be continuous with $\lvert f \rvert \le 1$. By dominated convergence $r \mapsto \mathbb{E} f(rZ)$ is continuous, and it is bounded. So along the subsequence the bound above gives $\mathbb{E} f(X_1, \ldots, X_k) = \int \mathbb{E} f(rZ) \, d\mu(r)$. The law $\mu$ does not depend on $k$, so this holds for each $k$, and it is the claim.
+
+*The paper.* Its theorem is about finite sequences: if the law of $n$ variables is invariant under rotations, the law of the first $k$ is a mixture up to an error of the order $k/n$. The second step above proves this with the constant $40$. We cite, and do not prove, the better bound @eq:rvd-diaconis-freedman and the fact that the order $k/n$ is right.
 :::
 
 ::: solution exr:rvd-greedy

@@ -12,7 +12,7 @@ Michel Goemans and David Williamson introduced the rounding of a semidefinite pr
 
 ## Where it goes
 
-Chapter 3 replaces the length $\lvert X \rvert$ by any function on the sphere or in Gauss space that does not change fast, and proves the same concentration. Chapter 6 puts independent isotropic sub-Gaussian vectors in the rows of a matrix, and uses @eq:rvd-density-bound for the least singular value. In Chapter 8 the isotropic vectors are samples, and the question is how many of them one needs to estimate $\Sigma$. Volume C4 studies the semidefinite programs of @sec:rvd-grothendieck.
+Chapter 3 proves the same concentration for other functions than the length. Chapter 6 puts independent isotropic sub-Gaussian vectors in the rows of a matrix. In Chapter 11 the vectors are samples, and the question is how many of them one needs to estimate $\Sigma$. Volume C4 studies the semidefinite programs of @sec:rvd-grothendieck.
 
 ## Other books
 

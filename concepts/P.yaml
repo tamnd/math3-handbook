@@ -3776,7 +3776,7 @@
     en: [isotropic random vectors, isotropic vector, isotropic vectors]
     vi: [vectơ đẳng hướng]
   home: P8/02-random-vectors/03-rvd-isotropic
-  prerequisites: [random-vector, covariance-matrix]
+  prerequisites: [random-vector, covariance, positive-semidefinite]
 - id: sub-gaussian-vector
   term:
     en: sub-Gaussian vector
@@ -3785,7 +3785,7 @@
     en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
     vi: [vectơ ngẫu nhiên dưới Gauss]
   home: P8/02-random-vectors/05-rvd-sub-gaussian
-  prerequisites: [sub-gaussian-random-variable, isotropic-random-vector]
+  prerequisites: [sub-gaussian-norm, random-vector]
 - id: poincare-maxwell-borel-theorem
   term:
     en: Poincaré-Maxwell-Borel theorem
@@ -3803,4 +3803,4 @@
     en: [Grothendieck inequality]
     vi: []
   home: P8/02-random-vectors/08-rvd-grothendieck
-  prerequisites: [gaussian-random-vector, semidefinite-program, tensor-product]
+  prerequisites: [gaussian-random-vector, tensor-product, hilbert-space]

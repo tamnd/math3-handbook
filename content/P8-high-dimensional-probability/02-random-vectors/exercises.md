@@ -62,7 +62,7 @@ Let $\theta$ and $\theta'$ be independent and uniform on $S^{n-1}$.
 
 1. Show that $\mathbb{E} \langle \theta, \theta' \rangle^2 = \frac1n$.
 2. Let $n \ge 3$. Show that $\frac{1}{2 \sqrt n} < \lvert \langle \theta, \theta' \rangle \rvert < \frac{2}{\sqrt n}$ with a probability of at least $0.35$.
-3. For $n = 2$ the bound @eq:rvd-density-bound does not apply. Why? Compute $\mathbb{P}\big( \lvert \langle \theta, \theta' \rangle \rvert \le \frac{1}{2 \sqrt2} \big)$.
+3. For $n = 2$ the density @eq:rvd-one-coordinate is not bounded by $c_n$. Why? Compute $\mathbb{P}\big( \lvert \langle \theta, \theta' \rangle \rvert \le \frac{1}{2 \sqrt2} \big)$.
 :::
 
 ::: exercise exr:rvd-basis-norm {level=3}

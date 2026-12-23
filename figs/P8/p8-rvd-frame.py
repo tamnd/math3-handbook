@@ -17,8 +17,9 @@ STEPS = [2 / 3 * float(X @ u) * u for u in U]
 assert np.allclose(sum(STEPS), X)
 
 ALT = ("Two panels. (a) Three arrows of length 1 from the origin to a dashed circle, at 0, 120 and 240 degrees. "
-       "(b) An arrow from the origin to x = (1.2, 0.9), and a path of three arrows from the origin: a long one along "
-       "the first axis, a short one up and to the left, and a long one up and to the right that ends at x.")
+       "(b) An arrow from the origin to x = (1.2, 0.9), and a path of three arrows from the origin to x. The first is a "
+       "long one along the first axis, the second a short one up and to the left, and the third a long one up and to "
+       "the right.")
 
 
 @figure("p8-rvd-frame", size=(WIDE, 1.9), panels=2, share=False, alt=ALT)

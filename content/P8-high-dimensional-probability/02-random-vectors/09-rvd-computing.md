@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-How do we draw a random point of the sphere or of the ball? A point of the cube $[-1, 1]^n$ is easy to draw, and one could reject the points outside the ball. In dimension $3$ the ball has $52$ percent of the volume of the cube. In dimension $10$ it has $0.25$ percent, and in dimension $20$ it has $2.5 \cdot 10^{-8}$ of it. @lem:rvd-direction gives a method for every dimension, because a Gaussian vector has a uniform direction.
+How do we draw a random point of the sphere or of the ball? A point of the cube $[-1, 1]^n$ is easy to draw, and one could reject the points outside the ball. In dimension $3$ the ball has $52$ percent of the volume of the cube, but in dimension $20$ it has only the share $2.5 \cdot 10^{-8}$. @lem:rvd-direction gives a method for every dimension.
 
 ::: algorithm alg:rvd-sphere (A random point of the sphere and of the ball)
 Input: a dimension $n \ge 1$.
@@ -38,21 +38,21 @@ func Ball(rng *rand.Rand, n int) []float64 {
 }
 ```
 
-Step 2 is correct by @lem:rvd-direction. For step 3 let $U$ be uniform in the unit ball $B$. In polar coordinates (@thm:cvar-polar) the uniform law has the density $n \rho^{n-1}$ for the length and the law $\sigma_{n-1}$ for the direction, and the two are independent. So $\mathbb{P}(\lvert U \rvert \le \rho) = \rho^n$ for $0 \le \rho \le 1$, and this is $\mathbb{P}(u^{1/n} \le \rho)$. The numbers $u^{1/n}$ are close to $1$ for large $n$, in agreement with @ex:rvd-ball-shell.
+Step 2 is correct by @lem:rvd-direction. For step 3 use polar coordinates (@thm:cvar-polar). The length and the direction of a uniform point of the ball are independent, and the direction is uniform. The length is at most $\rho$ with the probability $\rho^n = \mathbb{P}(u^{1/n} \le \rho)$. For large $n$, $u^{1/n}$ is close to $1$, as in @ex:rvd-ball-shell.
 
 ::: example ex:rvd-sample (Lengths and angles of a sample)
-The function `LengthsAndAngles` draws $2{,}000$ pairs of standard Gaussian vectors with seed $1$. For each pair it records the length of the first vector and the angle between the two.
+The function `LengthsAndAngles` draws pairs of standard Gaussian vectors with seed $1$. It records the length of the first vector and the angle between the two.
 
-| $n$ | mean length | standard deviation | least and largest | mean angle | standard deviation |
-| --- | --- | --- | --- | --- | --- |
-| $3$ | $1.604$ | $0.681$ | $0.16$, $4.21$ | $92.6^\circ$ | $39.0^\circ$ |
-| $100$ | $9.974$ | $0.713$ | $7.35$, $12.29$ | $90.0^\circ$ | $5.67^\circ$ |
-| $1{,}000$ | $31.640$ | $0.716$ | $28.64$, $34.22$ | $90.0^\circ$ | $1.79^\circ$ |
+| $n$ | pairs | mean length | standard deviation | least and largest | mean angle | standard deviation |
+| --- | --- | --- | --- | --- | --- | --- |
+| $3$ | $200{,}000$ | $1.594$ | $0.673$ | $0.04$, $5.46$ | $90.0^\circ$ | $39.1^\circ$ |
+| $100$ | $20{,}000$ | $9.974$ | $0.703$ | $7.23$, $12.93$ | $90.0^\circ$ | $5.75^\circ$ |
+| $1{,}000$ | $2{,}000$ | $31.640$ | $0.716$ | $28.64$, $34.22$ | $90.0^\circ$ | $1.79^\circ$ |
 
-The means agree with @ex:rvd-gaussian-length up to the sampling error, which is about $0.7 / \sqrt{2{,}000} = 0.016$. The standard deviation of the length stays the same, and the one of the angle falls like $1/\sqrt n$: one radian divided by $\sqrt n$ is $5.73$ degrees for $n = 100$ and $1.81$ degrees for $n = 1{,}000$.
+The mean lengths agree with @ex:rvd-gaussian-length up to the sampling error. For $N$ pairs this error has the order $0.7 / \sqrt N$, which is $0.0016$, $0.005$ and $0.016$ here. The standard deviation of the length hardly changes. For the two large dimensions the one of the angle is close to one radian divided by $\sqrt n$.
 :::
 
-For data this has a consequence. The distance of two independent standard Gaussian vectors is $\sqrt2$ times the length of such a vector, so all distances in a cloud are close to $\sqrt{2n}$. The nearest neighbour of a point is hardly nearer than the farthest one.
+The distance of two independent standard Gaussian vectors has the law of $\sqrt2 \, \lvert g \rvert$. So all distances in a cloud are close to $\sqrt{2n}$, if the number of points is small against an exponential in $n$. Then the nearest neighbour of a point is hardly nearer than the farthest one.
 
 ::: check chk:rvd-computing
 1. Why is a uniform point of the cube $[-1, 1]^n$, divided by its length, not uniform on the sphere?

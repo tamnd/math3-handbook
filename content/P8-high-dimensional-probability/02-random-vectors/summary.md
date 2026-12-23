@@ -9,7 +9,7 @@ title: Summary
 - The norm $\lVert X \rVert_{\psi_2}$ is the supremum over the projections (@def:rvd-sub-gaussian). It is bounded without $n$ for independent coordinates (@prop:rvd-product) and for the sphere (@thm:rvd-sphere). For a random vector of the basis it is $\sqrt{n/\log(n+1)}$.
 - A fixed number of coordinates of $\sqrt n \, \theta$ converges to a standard Gaussian vector (@thm:rvd-maxwell), and the error for $k$ coordinates is of the order $k/n$ (@rem:rvd-diaconis-freedman).
 - There are $e^{n \varepsilon^2/4}$ unit vectors in $\mathbb{R}^n$ with all products below $\varepsilon$ in absolute value (@prop:rvd-almost-orthogonal).
-- The signs of $\langle g, u \rangle$ and $\langle g, v \rangle$ have the mean product $\frac2\pi \arcsin \langle u, v \rangle$ (@lem:rvd-sign-identity). This gives Grothendieck's inequality with Krivine's constant (@thm:rvd-grothendieck) and the factor $0.8785$ for the largest cut (@prop:rvd-rounding).
+- The signs of $\langle g, u \rangle$ and $\langle g, v \rangle$ have the mean product $\frac2\pi \arcsin \langle u, v \rangle$ (@lem:rvd-sign-identity). This gives Grothendieck's inequality with Krivine's constant (@thm:rvd-grothendieck) and the factor $0.8786$ for the largest cut (@prop:rvd-rounding).
 
 ## Symbols
 

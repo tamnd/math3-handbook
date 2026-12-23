@@ -45,11 +45,11 @@ func TestMeanLength(t *testing.T) {
 
 // The mean of |g| in a sample against the closed form.
 func TestSampleLength(t *testing.T) {
-	for _, n := range []int{3, 100, 1000} {
-		const pairs = 2000
-		l, a := LengthsAndAngles(gen(1), n, pairs)
-		near(t, "sample mean", l.Mean, MeanLength(n), 5*math.Sqrt(VarLength(n)/pairs))
-		near(t, "sample angle", a.Mean, 90, 5*a.SD/math.Sqrt(pairs))
+	for _, c := range []struct{ n, pairs int }{{3, 200000}, {100, 20000}, {1000, 2000}} {
+		n, root := c.n, math.Sqrt(float64(c.pairs))
+		l, a := LengthsAndAngles(gen(1), n, c.pairs)
+		near(t, "sample mean", l.Mean, MeanLength(n), 5*math.Sqrt(VarLength(n))/root)
+		near(t, "sample angle", a.Mean, 90, 5*a.SD/root)
 		t.Logf("n = %d: length %.3f sd %.3f in [%.2f, %.2f]; angle %.2f sd %.2f in [%.1f, %.1f]",
 			n, l.Mean, l.SD, l.Min, l.Max, a.Mean, a.SD, a.Min, a.Max)
 	}
@@ -106,7 +106,7 @@ func TestCutFactor(t *testing.T) {
 	alpha, v := MinCutFactor()
 	near(t, "alpha", alpha, 2.3311, 5e-5)
 	near(t, "alpha in degrees", alpha*180/math.Pi, 133.56, 5e-3)
-	near(t, "factor", v, 0.87856, 1e-5)
+	near(t, "factor", v, 0.878567, 1e-6)
 	for k := 1; k <= 1000; k++ {
 		if f := CutFactor(math.Pi * float64(k) / 1000); f < v-1e-12 {
 			t.Errorf("CutFactor at %d/1000 of pi is %v, below %v", k, f, v)

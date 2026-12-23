@@ -2,7 +2,7 @@
 title: The sphere looks Gaussian
 ---
 
-Take the first $k$ coordinates of a random point of the sphere of radius $\sqrt n$. By the last section their tails are Gaussian. In fact their whole law is close to the Gaussian law: by @lem:rvd-direction the coordinates of $\sqrt n \, \theta$ are those of $g$ times $\sqrt n / \lvert g \rvert$, and this factor is close to $1$. To say how close, we compute the density.
+Take the first $k$ coordinates of a random point of the sphere of radius $\sqrt n$. By the last section their tails are sub-Gaussian. In fact their whole law is close to the Gaussian law: by @lem:rvd-direction the coordinates of $\sqrt n \, \theta$ are those of $g$ times $\sqrt n / \lvert g \rvert$, and this factor is close to $1$. To say how close, we compute the density.
 
 ::: proposition prop:rvd-coordinates (The law of some coordinates) {lean="none: the marginals of the surface measure are not in Mathlib"}
 Let $1 \le k < n$ and let $\theta$ be uniform on $S^{n-1}$. The vector $(\theta_1, \ldots, \theta_k)$ has the density
@@ -19,7 +19,7 @@ $$ I = \sigma(S^{n-k-1}) \int_{\lvert y \rvert < 1} f(y) \, (1 - \lvert y \rvert
 The inner integral is $(1 - \lvert y \rvert^2)^{n/2} J$, with $r = \rho \sqrt{1 - \lvert y \rvert^2}$. Compare the two results. The density is $(1 - \lvert y \rvert^2)^{(n - k - 2)/2}$ times $\sigma(S^{n-k-1}) / \sigma(S^{n-1})$, and @prop:cvar-sphere-area gives this ratio. For the second formula take $k = 1$ and $y = x / \sqrt n$.
 :::
 
-The exponent $\frac{n-3}{2}$ is $0$ for $n = 3$. So a coordinate of a random point of the ordinary sphere is uniform on its interval. This is the theorem of Archimedes on the areas of zones (@exr:rvd-archimedes). For larger $n$ the density approaches the bell, as @fig:rvd-sphere-density shows.
+The exponent $\frac{n-3}{2}$ is $0$ for $n = 3$. So a coordinate on the ordinary sphere is uniform. This is the theorem of Archimedes on the areas of zones (@exr:rvd-archimedes). For larger $n$ the density approaches the bell, as @fig:rvd-sphere-density shows.
 
 ::: figure fig:rvd-sphere-density {fig=p8-rvd-sphere-density width=0.9}
 The density of one coordinate of $\sqrt n \, \theta$ for $n = 3$, $5$ and $20$, and the density of $N(0, 1)$ (dashed). For $n = 3$ the coordinate is uniform on $[-\sqrt3, \sqrt3]$.
@@ -50,5 +50,5 @@ For $n \ge 3$ the density of $\langle \sqrt n \, \theta, x \rangle$ is at most $
 ::: check chk:rvd-maxwell
 1. Is there a density for the first $n$ coordinates of $\theta$, the case $k = n$? For $k = n - 1$, where is the density large?
 2. For $n = 5$ write the density of one coordinate of $\theta$ and compute $\mathbb{P}(\lvert \theta_1 \rvert \le \frac12)$.
-3. The surface of the sphere $S^{999}$ is cut by two parallel hyperplanes at a distance $0.0316$ from the centre. Which share of the surface is between them, approximately?
+3. The surface of the sphere $S^{999}$ is cut by two parallel hyperplanes on opposite sides of the centre, each at the distance $0.0316$ from it. Which share of the surface is between them, approximately?
 :::

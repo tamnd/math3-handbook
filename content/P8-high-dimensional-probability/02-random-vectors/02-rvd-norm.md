@@ -26,14 +26,14 @@ $$ \mathbb{P}\big( \big\lvert \lvert X \rvert - \sqrt n \big\rvert \ge \delta \s
 With $\delta = t / \sqrt n$ this is @eq:rvd-norm-tail. The step from tails to the norm in @thm:sgv-equivalence, from (1) to (3), costs the factor $\sqrt3$. So @eq:rvd-norm holds with $C = 5 \sqrt3 < 9$.
 :::
 
-The bound has no $n$. In the Gaussian case, $K = \sqrt{8/3}$, it has the right order but not the right number: the standard deviation is below $1$, and $C K^2$ is $23$. Chapter 5 proves $\mathbb{P}(\lvert g \rvert \ge \mathbb{E} \lvert g \rvert + t) \le e^{-t^2/2}$, with the best exponent. @fig:rvd-shell shows the densities for growing $n$. They move to the right and keep their width.
+The bound has no $n$. In the Gaussian case, $K = \sqrt{8/3}$, it has the right order but not the right number: the standard deviation is below $1$, and $C K^2$ is $23$. Chapter 5 proves $\mathbb{P}(\lvert g \rvert \ge \mathbb{E} \lvert g \rvert + t) \le e^{-t^2/2}$, with the best exponent. In @fig:rvd-shell the densities move to the right with $n$ and keep their width.
 
 ::: figure fig:rvd-shell {fig=p8-rvd-shell width=0.9}
 The density of $\lvert g \rvert$ for a standard Gaussian vector in dimension $n = 1$, $3$, $10$, $30$ and $100$. The dots on the axis are the points $\sqrt n$.
 :::
 
-The theorem controls the mean and the variance too. If $Z = \lvert X \rvert - \sqrt n$ has the norm $k = \lVert Z \rVert_{\psi_2}$, then $\mathbb{E}[Z^2] \le k^2$, because $1 + \mathbb{E}[Z^2]/k^2 \le \mathbb{E} \exp(Z^2/k^2) \le 2$. So
-$$ \sqrt n - C K^2 \le \mathbb{E} \lvert X \rvert \le (\mathbb{E} \lvert X \rvert^2)^{1/2} = \sqrt n , \qquad \operatorname{Var} \lvert X \rvert \le C K^4 . $$ {#eq:rvd-norm-mean}
+The theorem controls the mean and the variance too. By part 3 of @prop:sgv-norm the variable $Z = \lvert X \rvert - \sqrt n$ has $\mathbb{E}[Z^2] \le \lVert Z \rVert_{\psi_2}^2$. So with the constant $C$ of the theorem
+$$ \sqrt n - C K^2 \le \mathbb{E} \lvert X \rvert \le (\mathbb{E} \lvert X \rvert^2)^{1/2} = \sqrt n , \qquad \operatorname{Var} \lvert X \rvert \le \mathbb{E}[Z^2] \le C^2 K^4 . $$ {#eq:rvd-norm-mean}
 
 ::: example ex:rvd-sparse (Why the bound must depend on K)
 Let $X_i = 0$ with the probability $1 - p$ and $X_i = \pm p^{-1/2}$ with the probability $\frac p2$ each. Then $\mathbb{E}[X_i^2] = 1$, and $\lvert X \rvert^2 = N/p$ with the number $N$ of coordinates that are not $0$. For $p = \frac1n$ the length is $0$ with the probability $(1 - \frac1n)^n$, near $\frac1e$. Here $K$ grows with $n$: the condition $1 - p + p \, e^{1/(p K^2)} \le 2$ gives $K^2 = n / \log(n + 1)$, and the right side of @eq:rvd-norm is larger than $\sqrt n$.

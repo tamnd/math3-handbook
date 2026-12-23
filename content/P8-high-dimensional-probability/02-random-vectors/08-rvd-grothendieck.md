@@ -2,7 +2,7 @@
 title: Signs of Gaussians
 ---
 
-Let $A = (a_{ij})$ be a real $m \times n$ matrix. We look for signs $s_i, t_j \in \{-1, 1\}$ that make $\sum a_{ij} s_i t_j$ as large as possible. No fast method is known for this problem in general. An easier problem replaces each sign by a unit vector: maximize $\sum a_{ij} \langle u_i, v_j \rangle$ over unit vectors in a space of any dimension. This is a semidefinite program, and volume C4 solves such programs to any given precision in polynomial time. The second maximum is at least the first one, because signs are unit vectors in $\mathbb{R}^1$. How much larger can it be? Grothendieck proved that it is larger by a constant factor at most, whatever the size of the matrix. The proof uses a Gaussian vector to turn unit vectors into signs.
+Let $A = (a_{ij})$ be a real $m \times n$ matrix. We look for signs $s_i, t_j \in \{-1, 1\}$ that make $\sum a_{ij} s_i t_j$ as large as possible. No fast method is known in general. An easier problem replaces each sign by a unit vector: maximize $\sum a_{ij} \langle u_i, v_j \rangle$ over unit vectors in a space of any dimension. This is a semidefinite program, and volume C4 solves such programs to any given precision in polynomial time. Signs are unit vectors in $\mathbb{R}^1$, so the second maximum is at least the first one. Grothendieck proved that it is larger by a constant factor at most, whatever the size of the matrix. The proof uses a Gaussian vector to turn unit vectors into signs.
 
 ## The mean of a product of signs
 
@@ -21,7 +21,7 @@ For $d = 1$ we have $v = \pm u$, and both formulas hold. Let $d \ge 2$. Only the
 The two lines orthogonal to $u$ and to $v$ cut the plane into four sectors. In the shaded sectors, each with the angle $\alpha$, the signs of $\langle g, u \rangle$ and $\langle g, v \rangle$ differ. Here $\alpha = 50$ degrees, so the signs differ with the probability $\frac{50}{180} = 0.278$.
 :::
 
-Without the arcsine the identity would solve the problem at once: the signs of $\langle g, u_i \rangle$ and $\langle g, v_j \rangle$ would give, in the mean, $\frac2\pi$ times the value for the vectors. Krivine's proof removes the arcsine. It first replaces the vectors by others, $U_i$ and $V_j$, with $\langle U_i, V_j \rangle = \sin(c \langle u_i, v_j \rangle)$.
+Without the arcsine the identity would solve the problem at once: the signs of $\langle g, u_i \rangle$ and $\langle g, v_j \rangle$ would give, in the mean, $\frac2\pi$ times the value for the vectors. Krivine's proof removes the arcsine. It first replaces the vectors by other unit vectors, whose inner products are sines of multiples of the old ones.
 
 ## Grothendieck's inequality
 
@@ -70,14 +70,14 @@ So $\beta M_v \le M \le M_v$.
 ::: proof
 By @lem:rvd-sign-identity an edge $ij$ is cut with the probability $\alpha_{ij} / \pi$, where $\alpha_{ij}$ is the angle between $u_i$ and $u_j$. By the definition of $\beta$ this is at least $\beta \, \frac{1 - \cos \alpha_{ij}}{2}$, also for $\alpha_{ij} = 0$. Multiply by $w_{ij} \ge 0$ and take the sum over the edges.
 
-The derivative of $F(\alpha) = \alpha / (1 - \cos \alpha)$ has the sign of $k(\alpha) = 1 - \cos \alpha - \alpha \sin \alpha$. Here $k(0) = 0$, $k(\pi) = 2$ and $k'(\alpha) = - \alpha \cos \alpha$. So $k$ decreases on $[0, \frac\pi2]$ and increases on $[\frac\pi2, \pi]$, and it has exactly one zero $\alpha_0$ in $(0, \pi)$. There $F$ has its minimum. Bisection gives $\alpha_0 = 2.3311$ and $\beta = \frac2\pi F(\alpha_0) = 0.87856$, the lowest point in @fig:rvd-cut.
+The derivative of $F(\alpha) = \alpha / (1 - \cos \alpha)$ has the sign of $k(\alpha) = 1 - \cos \alpha - \alpha \sin \alpha$. Here $k(0) = 0$, $k(\pi) = 2$ and $k'(\alpha) = - \alpha \cos \alpha$. So $k$ decreases on $[0, \frac\pi2]$ and increases on $[\frac\pi2, \pi]$, and it has exactly one zero $\alpha_0$ in $(0, \pi)$. There $F$ has its minimum. Bisection gives $\alpha_0 = 2.3311$ and $\beta = \frac2\pi F(\alpha_0) = 0.87857$, the lowest point in @fig:rvd-cut.
 :::
 
 ::: figure fig:rvd-cut {fig=p8-rvd-cut width=0.85}
 The factor $\frac{2 \alpha}{\pi (1 - \cos \alpha)}$ for angles from $40$ to $180$ degrees. The minimum $0.8786$ is at $133.6$ degrees.
 :::
 
-For the cycle with $5$ vertices the ratio is $0.8845$ (@exr:rvd-five-cycle). Here the weights are nonnegative, so a bound for each edge is enough. In Grothendieck's inequality the $a_{ij}$ have both signs, and a bound for each term gives nothing. So the rounded mean must be exactly proportional to the vector value, and Step 1 arranges this.
+For the cycle with $5$ vertices the ratio is $0.8845$ (@exr:rvd-five-cycle). A bound for each edge is enough here, because the weights are nonnegative. In Grothendieck's inequality the $a_{ij}$ have both signs, so the proof needs Step 1.
 
 ::: check chk:rvd-grothendieck
 1. What does @lem:rvd-sign-identity say for $u = v$ and for $u = -v$?
