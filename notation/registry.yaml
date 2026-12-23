@@ -5282,6 +5282,8 @@ symbols:
     concept: graph-genus
     volume: D3
     local:
+      - scope: D7/03-bipartite-turan
+        meaning: 'the direction (1, z, ..., z^{k-1}) in F_p^k, as \gamma(z)'
       - meaning: the coverage probability of a confidence set at the parameter value theta, as gamma(theta)
         scope: P2/05-interval-estimation
       - scope: D4/02-alterations
@@ -10961,6 +10963,9 @@ symbols:
     meaning: the random Fourier features of a point x, a vector in R^D whose inner products approximate the Gaussian kernel
     concept: random-fourier-features
     volume: C5
+    local:
+      - scope: D7
+        meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
   # A8 Representations of Finite Groups, Chapter 11
   - latex: 'J_j'
     meaning: the module k[x]/((x - 1)^j) of C_p, a Jordan block of size j
@@ -14467,10 +14472,6 @@ symbols:
     meaning: 'the pairs of points of X on the same fiber of a factor map to Y'
     volume: N16
   # D7 Extremal Combinatorics, Chapter 3
-  - latex: 'z(., .; ., .)'
-    meaning: 'the Zarankiewicz function, the largest number of ones in an m by n matrix of zeros and ones without an s by t block of ones, as z(m, n; s, t)'
-    concept: zarankiewicz-function
-    volume: D7
   - latex: '\mathbb{F}_p[\sqrt d]'
     meaning: 'the field with p^2 elements x + y \sqrt d, for an odd prime p and a number d that is not a square modulo p'
     volume: D7

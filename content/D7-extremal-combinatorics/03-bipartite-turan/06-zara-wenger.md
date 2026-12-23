@@ -7,8 +7,8 @@ We want graphs with about $n^{1 + 1/k}$ edges and without $C_{2k}$. For $k = 2$ 
 ## The construction
 
 Let $p$ be a prime and $k \ge 2$. The points are the $p^k$ vectors of $\mathbb{F}_p^k$. For $z \in \mathbb{F}_p$ let
-$$ u(z) = (1, z, z^2, \dots, z^{k-1}) . $$
-A line with the direction $u(z)$ is a set $\{x + t \, u(z) : t \in \mathbb{F}_p\}$ with a point $x$. Each line has $p$ points, and through each point there is one line for each of the $p$ directions. So there are $p^{k-1}$ lines for each direction, and $p^k$ lines altogether. The graph $W_k(p)$ has the points and the lines as its vertices, and a point is adjacent to the lines through it. @fig:zara-wenger shows the lines for $k = 2$ and $p = 3$.
+$$ \gamma(z) = (1, z, z^2, \dots, z^{k-1}) . $$
+A line with the direction $\gamma(z)$ is a set $\{x + t \, \gamma(z) : t \in \mathbb{F}_p\}$ with a point $x$. Each line has $p$ points, and through each point there is one line for each of the $p$ directions. So there are $p^{k-1}$ lines for each direction, and $p^k$ lines altogether. The graph $W_k(p)$ has the points and the lines as its vertices, and a point is adjacent to the lines through it. @fig:zara-wenger shows the lines for $k = 2$ and $p = 3$.
 
 ::: figure fig:zara-wenger {fig=d7-zara-wenger width=1}
 The nine points of $\mathbb{F}_3^2$ and the lines with the directions $(1, 0)$ in (a), $(1, 1)$ in (b) and $(1, 2)$ in (c). Each panel has three lines, drawn with three styles. A line that leaves the square comes back on the opposite side. The direction $(1, 2)$ is the same as $(1, -1)$, since $2 = -1$ modulo 3. The direction $(0, 1)$ is not used.
@@ -23,16 +23,16 @@ A cycle in the graph is a closed walk in space whose steps have the given direct
 ::: proof
 The counts are above: each of the $p^k$ points has degree $p$, and so has each of the $p^k$ lines.
 
-*Independence.* Let $w_1, \dots, w_r$ be different elements of $\mathbb{F}_p$ with $r \le k$, and let $s_1 u(w_1) + \dots + s_r u(w_r) = 0$ with $s_i \in \mathbb{F}_p$. The coordinates of this equation say that $\sum_i s_i w_i^h = 0$ for $h = 0, \dots, k - 1$. So $\sum_i s_i f(w_i) = 0$ for each polynomial $f$ of degree at most $k - 1$. Take $f(X) = \prod_{l \ne i} (X - w_l)$, which has degree $r - 1$. Only the term $s_i f(w_i)$ is left, and $f(w_i) \ne 0$. So $s_i = 0$ for each $i$.
+*Independence.* Let $w_1, \dots, w_r$ be different elements of $\mathbb{F}_p$ with $r \le k$, and let $s_1 \gamma(w_1) + \dots + s_r \gamma(w_r) = 0$ with $s_i \in \mathbb{F}_p$. The coordinates of this equation say that $\sum_i s_i w_i^h = 0$ for $h = 0, \dots, k - 1$. So $\sum_i s_i f(w_i) = 0$ for each polynomial $f$ of degree at most $k - 1$. Take $f(X) = \prod_{l \ne i} (X - w_l)$, which has degree $r - 1$. Only the term $s_i f(w_i)$ is left, and $f(w_i) \ne 0$. So $s_i = 0$ for each $i$.
 
-*A cycle.* Let a cycle of length $2j$ with $2 \le j \le k$ pass through the points $x_1, \dots, x_j$ and the lines $L_1, \dots, L_j$, such that $L_i$ contains $x_i$ and $x_{i+1}$, with indices modulo $j$. Let $u(z_i)$ be the direction of $L_i$. Then $x_{i+1} - x_i = t_i \, u(z_i)$ with $t_i \ne 0$. The sum of all differences is zero:
-$$ t_1 u(z_1) + \dots + t_j u(z_j) = 0 . $$ {#eq:zara-closed}
+*A cycle.* Let a cycle of length $2j$ with $2 \le j \le k$ pass through the points $x_1, \dots, x_j$ and the lines $L_1, \dots, L_j$, such that $L_i$ contains $x_i$ and $x_{i+1}$, with indices modulo $j$. Let $\gamma(z_i)$ be the direction of $L_i$. Then $x_{i+1} - x_i = t_i \, \gamma(z_i)$ with $t_i \ne 0$. The sum of all differences is zero:
+$$ t_1 \gamma(z_1) + \dots + t_j \gamma(z_j) = 0 . $$ {#eq:zara-closed}
 The lines $L_i$ and $L_{i+1}$ are different and share the point $x_{i+1}$, so $z_i \ne z_{i+1}$ for each $i$ modulo $j$. Collect the terms of @eq:zara-closed with the same direction. There are at most $j \le k$ different directions, so by independence the sum of the $t_i$ of each direction is 0. Since no $t_i$ is 0, each value among $z_1, \dots, z_j$ occurs at least twice.
 
 *The cases.* For $j = 2$ the two values $z_1$ and $z_2$ are different, so none occurs twice. For $j = 3$ any two of the three positions are neighbors in the cyclic order, so the three values are different. For $j = 5$ there are at most two different values, since each occurs at least twice. Neighbors have different values, so the two values alternate around a cycle of 5 positions. This is impossible because 5 is odd.
 :::
 
-For $j = 4$ the values can alternate, and this really happens: $W_k(p)$ contains $C_8$ for every $k \ge 2$ (@exr:zara-eight-cycle). For $j \ge 6$ the values can be of the form $a, b, c, a, b, c$ and similar, so the argument stops there too.
+For $j = 4$ the values can alternate, and they do so: $W_k(p)$ contains $C_8$ for every $k \ge 2$ (@exr:zara-eight-cycle). For $j \ge 6$ the values can be of the form $a, b, c, a, b, c$ and similar, so the argument stops there too.
 
 ::: example ex:zara-wenger-three (Two graphs)
 For $k = 2$ and $p = 3$ there are 9 points, 9 lines, 18 vertices and 27 edges, and there is no $C_4$. In the language of @sec:zara-opening this is a matrix with 9 rows and 9 columns, 27 ones and no rectangle. The largest number is $z(9, 9; 2, 2) = 29$.

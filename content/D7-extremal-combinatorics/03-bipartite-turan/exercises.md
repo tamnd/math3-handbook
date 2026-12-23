@@ -63,7 +63,7 @@ Let $p$ be an odd prime. We say that a vertex $(A, a)$ of the norm graph has a l
 ::: exercise exr:zara-eight-cycle {level=2}
 Let $k \ge 2$ and let $p$ be a prime.
 
-1. Let $z \ne w$ be in $\mathbb{F}_p$, and let $s, t \in \mathbb{F}_p$ be different from 0. Show that $0$, $t \, u(z)$, $t \, u(z) + s \, u(w)$ and $s \, u(w)$ are the points of a cycle $C_8$ in $W_k(p)$.
+1. Let $z \ne w$ be in $\mathbb{F}_p$, and let $s, t \in \mathbb{F}_p$ be different from 0. Show that $0$, $t \, \gamma(z)$, $t \, \gamma(z) + s \, \gamma(w)$ and $s \, \gamma(w)$ are the points of a cycle $C_8$ in $W_k(p)$.
 2. Let $k \ge 4$. Show that every $C_8$ in $W_k(p)$ comes from such a parallelogram with one corner at any point $x$ in place of 0. Deduce that $W_k(p)$ has exactly $\frac{1}{8} p^{k+1} (p - 1)^3$ cycles of length 8.
 :::
 

@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:zara-wenger
 1. It has 50 vertices and 125 edges. The bound for $n = 25$ is $\frac{25}{2} (1 + \sqrt{97}) \approx 135.6$, so 135.
-2. Vectors $u(z)$ with more than $k$ different values $z$ are dependent, so the steps of a longer cycle can cancel although some directions occur only once.
+2. Vectors $\gamma(z)$ with more than $k$ different values $z$ are dependent, so the steps of a longer cycle can cancel although some directions occur only once.
 3. It has no $C_6$, since $3 \le 5$, and no $C_4$. But it has a $C_8$, so its girth is 8.
 :::
 
@@ -122,8 +122,8 @@ For equality take $n/k$ disjoint copies of $K_k$. A path stays in one copy, so i
 :::
 
 ::: solution exr:zara-eight-cycle
-1. The vectors $u(z)$ and $u(w)$ are independent, so the four points are different. From each point to the next one the step is $t \, u(z)$, $s \, u(w)$, $-t \, u(z)$, $-s \, u(w)$. So two consecutive points are on a line with an allowed direction. The two lines with the direction $u(z)$ are different, since $s \, u(w)$ is not a multiple of $u(z)$. The same holds for the other two lines. So there are four different points and four different lines, and they form a $C_8$.
-2. Let a $C_8$ have the steps $t_1 u(z_1), \dots, t_4 u(z_4)$. By the proof of @thm:zara-wenger, which needs $4 \le k$ here, each value among the $z_i$ occurs at least twice, and neighbors differ. So $z_1 = z_3$ and $z_2 = z_4$ with $z_1 \ne z_2$, and the sums $t_1 + t_3$ and $t_2 + t_4$ are 0. So the points form a parallelogram as in part 1. We choose a first point in $p^k$ ways, $(z_1, z_2)$ in $p (p - 1)$ ways and $(t_1, t_2)$ in $(p - 1)^2$ ways. Each $C_8$ occurs 8 times: with 4 first points and 2 directions of travel. So there are $\frac{1}{8} p^{k+1} (p - 1)^3$ cycles.
+1. The vectors $\gamma(z)$ and $\gamma(w)$ are independent, so the four points are different. From each point to the next one the step is $t \, \gamma(z)$, $s \, \gamma(w)$, $-t \, \gamma(z)$, $-s \, \gamma(w)$. So two consecutive points are on a line with an allowed direction. The two lines with the direction $\gamma(z)$ are different, since $s \, \gamma(w)$ is not a multiple of $\gamma(z)$. The same holds for the other two lines. So there are four different points and four different lines, and they form a $C_8$.
+2. Let a $C_8$ have the steps $t_1 \gamma(z_1), \dots, t_4 \gamma(z_4)$. By the proof of @thm:zara-wenger, which needs $4 \le k$ here, each value among the $z_i$ occurs at least twice, and neighbors differ. So $z_1 = z_3$ and $z_2 = z_4$ with $z_1 \ne z_2$, and the sums $t_1 + t_3$ and $t_2 + t_4$ are 0. So the points form a parallelogram as in part 1. We choose a first point in $p^k$ ways, $(z_1, z_2)$ in $p (p - 1)$ ways and $(t_1, t_2)$ in $(p - 1)^2$ ways. Each $C_8$ occurs 8 times: with 4 first points and 2 directions of travel. So there are $\frac{1}{8} p^{k+1} (p - 1)^3$ cycles.
 :::
 
 ::: solution exr:zara-rhombus

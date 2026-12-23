@@ -114,7 +114,7 @@ for u := 0; u < g.N; u++ {
 For $p = 3$ there are $\binom{18}{3} = 816$ triples. Of these, 232 have no common neighbor, 328 have one, and 256 have two. We can check the numbers by a count of the pairs of a vertex and three of its neighbors. By @ex:zara-norm-three their number is $8 \binom{7}{3} + 10 \binom{8}{3} = 280 + 560 = 840$, and also $328 + 2 \cdot 256 = 840$. For $p = 7$ there are 4 192 244 triples, of which 1 337 252 have no common neighbor, 676 848 have one and 2 178 144 have two. No triple has three.
 :::
 
-The graph $W_k(p)$ is made by a walk along each line. The function `step` adds the direction $u(z)$ to a point.
+The graph $W_k(p)$ is made by a walk along each line. The function `step` adds the direction $\gamma(z)$ to a point.
 
 ```go file=examples/D7/zarankiewicz/zarankiewicz.go region=lines
 next := q

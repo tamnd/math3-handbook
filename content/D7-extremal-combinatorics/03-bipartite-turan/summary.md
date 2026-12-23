@@ -22,7 +22,7 @@ title: Summary
 | $\bar X$ | the conjugate $x - y \sqrt d$ of $X = x + y \sqrt d$ | @sec:zara-norm-graph |
 | $N(X)$ | the norm $X \bar X = x^2 - d y^2$ of $X = x + y \sqrt d$ | @sec:zara-norm-graph |
 | $\theta_{k,\ell}$ | the theta graph with $\ell$ paths of length $k$ between two vertices | @sec:zara-even-cycles |
-| $u(z)$ | the direction $(1, z, \dots, z^{k-1})$ in $\mathbb{F}_p^k$ | @sec:zara-wenger |
-| $W_k(p)$ | the graph of the points of $\mathbb{F}_p^k$ and the lines with a direction $u(z)$ | @sec:zara-wenger |
+| $\gamma(z)$ | the direction $(1, z, \dots, z^{k-1})$ in $\mathbb{F}_p^k$ | @sec:zara-wenger |
+| $W_k(p)$ | the graph of the points of $\mathbb{F}_p^k$ and the lines with a direction $\gamma(z)$ | @sec:zara-wenger |
 | $u(P)$ | the number of pairs of points of $P$ at distance 1 | @sec:zara-unit-distances |
 | $u(n)$ | the largest value of $u(P)$ for $n$ points in the plane | @sec:zara-unit-distances |
