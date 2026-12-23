@@ -1,10 +1,10 @@
 """G12, Chapter 4, fig:lcor-winding.
 
-The closed path R(4 pi t) D R(-2 pi t) D^(-1) in SL(2, R) with D = diag(3, 1/3). (a) The points (a + d, c - b)/2. (b) The angle,
-lifted to the line, with the 24 steps of the algorithm.
+The closed path R(4 pi t) D R(-2 pi t) D^(-1) in SL(2, R) with D = diag(3, 1/3). (a) The points (a + d, c - b)/2. (b) The
+angle, lifted to the line, with the 24 steps of the algorithm.
 
-The program checks that the points stay outside the open unit disc, that the path is closed, that no step changes the angle by
-pi/2 or more, and that the winding number is 1.
+The program checks that the points stay outside the open unit disc, that the path is closed, that no step changes the
+angle by pi/2 or more, and that the winding number is 1.
 """
 
 import math
@@ -38,17 +38,18 @@ FINE, COARSE = lifted(480), lifted(24)
 for ps, th in (FINE, COARSE):
     assert np.isclose(ps[0], 1) and np.isclose(ps[-1], 1) and math.isclose(th[-1], 2 * math.pi)
 assert -0.5 < min(FINE[1]) < -0.2 and np.allclose(FINE[1][::20], COARSE[1])
-ALT = ("On the left the unit disc and a closed curve that runs around it once, with a loop at the start. On the right the "
-       "angle as a function of t from 0 to 1. It first falls a little below 0 and then rises to 2 pi. Dots mark 25 times.")
+ALT = ("On the left the unit disc and a closed curve that runs around it once. The curve has a small loop on the right and "
+       "one on the left, and it touches the disc there. On the right the angle as a function of t from 0 to 1. It first "
+       "falls a little below 0 and then rises to 2 pi. Dots mark 25 times.")
 
 
 @figure("g12-lcor-winding", size=(FULL, 2.5), panels=2, share=False, alt=ALT)
 def winding(l, r):
     l.circle((0, 0), 1, color="muted", width=0.5, fill=tint("ink", 0.92))
-    l.path([(-2.0, 0), (2.25, 0)], color="ink", width=0.5, arrow="->")
-    l.path([(0, -2.0), (0, 2.1)], color="ink", width=0.5, arrow="->")
-    l.label((2.25, 0), r"\tfrac12(a + d)", pos="above", gap=5, size="footnotesize")
-    l.label((0, 2.1), r"\tfrac12(c - b)", pos="right", gap=4, size="footnotesize")
+    l.path([(-3.9, 0), (4.2, 0)], color="ink", width=0.5, arrow="->")
+    l.path([(0, -5.1), (0, 5.5)], color="ink", width=0.5, arrow="->")
+    l.label((4.2, 0), r"\tfrac12(a + d)", pos="right", gap=3, size="footnotesize")
+    l.label((0, 5.5), r"\tfrac12(c - b)", pos="right", gap=4, size="footnotesize")
     l.path([(z.real, z.imag) for z in FINE[0]], color="accent", width=1.3)
     for z in COARSE[0]:
         l.point((z.real, z.imag), color="accent", r=1.3)

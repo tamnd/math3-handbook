@@ -1,7 +1,7 @@
 """G12, Chapter 4, fig:lcor-cover.
 
-(a) The line as a helix over the circle. (b) The kernel 2 pi Z on the line, with the lift of a loop that runs twice around the
-circle and then of a loop that runs once in the other sense.
+(a) The line as a helix over the circle. (b) The kernel 2 pi Z on the line, with the lift of a loop that runs twice
+around the circle and then of a loop that runs once in the other sense.
 
 The program lifts the two loops from sample points and checks that the lift ends at 4 pi and then at 2 pi.
 """
@@ -25,12 +25,12 @@ loop = lambda k: [cmath.exp(2j * math.pi * k * t) for t in np.linspace(0, 1, 60)
 first = lift(loop(2), 0.0)
 assert math.isclose(first, 4 * math.pi) and math.isclose(lift(loop(-1), first), 2 * math.pi)
 RISE, LOW = 0.85, -2.0
-ALT = ("On the left a helix above a circle. Three points of the helix, marked 0, 2 pi and 4 pi, lie on a vertical dashed line "
-       "over the point 1 of the circle. On the right a line with the points 0, 2 pi and 4 pi. An arrow leads from 0 to 4 pi "
-       "above the line, and a second arrow leads from 4 pi back to 2 pi below the line.")
+ALT = ("On the left a helix above a circle. Three points of the helix, marked 0, 2 pi and 4 pi, lie on a vertical dashed "
+       "line over the point 1 of the circle. On the right a line with the points 0, 2 pi and 4 pi. An arrow leads from 0 "
+       "to 4 pi above the line, and a second arrow leads from 4 pi back to 2 pi below the line.")
 
 
-@figure("g12-lcor-cover", size=(FULL, 2.4), panels=2, share=False, view=(-35, 22), alt=ALT)
+@figure("g12-lcor-cover", size=(FULL, 2.4), panels=2, share=False, view=(-86, 22), alt=ALT)
 def cover(l, r):
     h = lambda t: (math.cos(t), math.sin(t), RISE * t / (2 * math.pi))
     l.path([(1, 0, LOW), (1, 0, h(4 * math.pi)[2])], color="muted", width=0.5, dash="dashed")
@@ -38,8 +38,8 @@ def cover(l, r):
     ts = np.linspace(-0.9 * math.pi, 4.9 * math.pi, 330)
     l.path([h(t) for t in ts], color="accent", width=1.3)
     for t, name in ((0, "0"), (2 * math.pi, r"2\pi"), (4 * math.pi, r"4\pi")):
-        l.point(h(t), name, pos="below right", gap=3, r=2.0)
-    l.point((1, 0, LOW), "1", pos="below right", gap=3, r=2.0)
+        l.point(h(t), name, pos="right", gap=5, r=2.0)
+    l.point((1, 0, LOW), "1", pos="right", gap=5, r=2.0)
     l.path([(0, 0, -0.95), (0, 0, -1.6)], color="ink", width=0.8, arrow="->")
     l.label((0, 0, -1.27), "p", pos="left", gap=4)
     r.path([(-0.8, 0), (3.1, 0)], color="ink", width=0.8, arrow="->")

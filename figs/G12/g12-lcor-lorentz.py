@@ -56,7 +56,7 @@ def lorentz(l, r):
     r.path([(math.sinh(t), math.cosh(t)) for t in np.linspace(-1.3, 1.3, 80)], color="ink", width=0.9)
     r.path([(math.sinh(t), math.cosh(t)) for t in np.linspace(0, 0.97, 50)], color="accent", width=1.8, arrow="->")
     r.point((0, 1), "(0, 1)", pos="below left", gap=3, size="footnotesize")
-    r.point(END, "(1.18, 1.54)", pos="right", gap=6, size="footnotesize")
+    r.point(END, "(1.18, 1.54)", pos="above left", gap=4, size="footnotesize")
     p, q = 0.45, 0.45 * math.e
     r.path([(p, p), (q, q)], color="accent", width=1.4, arrow="->")
     r.path([(-1.5, 1.5), (-1.5 / math.e, 1.5 / math.e)], color="accent", width=1.4, arrow="->")

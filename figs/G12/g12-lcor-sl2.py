@@ -39,15 +39,10 @@ def sl2(l, r):
     s.surface(f, np.linspace(0, 2 * math.pi, 49), np.linspace(0, 2 * math.pi, 19), "ink", k=(0.74, 0.96))
     s.draw()
     l.path([f(a, 0, 0) for a in np.linspace(0, 2 * math.pi, 120)], closed=True, color="accent", width=1.3, dash="dashed")
-    a = math.radians(-90)
-    l.path([f(a, b) for b in np.linspace(0, 2 * math.pi, 40)], closed=True, color="ink", width=0.7,
-           fill=tint("accent", 0.8), opacity=0.8)
-    l.point(f(a, 0, 0), "I", pos="right", gap=3, r=2.0)
+    l.point(f(math.radians(-90), 0, 0), "I", pos="below", gap=5, r=2.2)
     ring = lambda z: [(RAD * math.cos(t), RAD * math.sin(t), z) for t in np.linspace(0, 2 * math.pi, 60)]
     top, low = 3.45 * STEP, -0.45 * STEP
-    front = [(RAD * math.cos(t), RAD * math.sin(t)) for t in np.linspace(math.pi, 2 * math.pi, 30)]
-    r.path([(x, y, low) for x, y in front] + [(x, y, top) for x, y in front[::-1]], closed=True, color=None,
-           fill=tint("ink", 0.92))
+    r.path([(-RAD, 0, low), (RAD, 0, low), (RAD, 0, top), (-RAD, 0, top)], closed=True, color=None, fill=tint("ink", 0.92))
     for x in (-RAD, RAD):
         r.path([(x, 0, low), (x, 0, top)], color="ink", width=0.7)
         for z0, z1 in ((low, low - 0.35), (top, top + 0.35)):
