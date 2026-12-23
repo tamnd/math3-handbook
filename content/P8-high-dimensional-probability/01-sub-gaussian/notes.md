@@ -14,8 +14,8 @@ Chapter 2 applies the two norms to the coordinates of a random vector, and Berns
 
 ## Further reading
 
-Roman Vershynin (2018) develops the two norms with many applications [@vershynin2018, Chapter 2]. Stéphane Boucheron, Gábor Lugosi and Pascal Massart (2013) treat the bounds of Hoeffding, Bennett and Bernstein and the lower tails of nonnegative sums [@boucheron2013, Chapter 2].
+Roman Vershynin develops the two norms with many applications [@vershynin2018, Chapter 2]. Stéphane Boucheron, Gábor Lugosi and Pascal Massart treat the bounds of Hoeffding, Bennett and Bernstein [@boucheron2013, Chapter 2].
 
 ## Lean
 
-Mathlib works with statement (4) of @thm:sgv-equivalence. The predicate `ProbabilityTheory.HasSubgaussianMGF X c μ` says that the moment generating function of `X` is at most $e^{c\lambda^2/2}$, so `c` is the variance proxy of @sec:sgv-c5-link. The lemma `ProbabilityTheory.HasSubgaussianMGF.measure_ge_le` is the bound for one tail, and `ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun` is @thm:sgv-hoeffding for independent sums. Hoeffding's lemma is `ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc` [@mathlib2026]. Mathlib has no norm $\lVert \cdot \rVert_{\psi_2}$ and no inequality of Bennett or Bernstein for sums.
+Mathlib works with statement (4) of @thm:sgv-equivalence. The predicate `ProbabilityTheory.HasSubgaussianMGF X c μ` says that the moment generating function of `X` is at most $e^{c\lambda^2/2}$, so `c` is a variance proxy. The lemma `ProbabilityTheory.HasSubgaussianMGF.measure_ge_le` is the bound for one tail, and `ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun` is @thm:sgv-hoeffding for independent sums. Hoeffding's lemma is `ProbabilityTheory.hasSubgaussianMGF_of_mem_Icc` [@mathlib2026]. Mathlib has no norm $\lVert \cdot \rVert_{\psi_2}$ and no inequality of Bennett or Bernstein for sums.

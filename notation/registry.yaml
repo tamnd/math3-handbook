@@ -4605,6 +4605,8 @@ symbols:
     concept: cantor-set
     volume: N3
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: a large universal constant, which can change from line to line
       - meaning: the Chernoff information of two laws
         scope: P3/08-large-deviations
       - meaning: the continuous paths
@@ -5542,6 +5544,8 @@ symbols:
     concept: givens-rotation
     volume: C3
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: a small universal constant, which can change from line to line
       - scope: N7/01-banach-spaces
         meaning: the space of the convergent real sequences, with the sup norm
       - scope: P4/03-harmonic-drift
@@ -7612,6 +7616,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: a random sign
       - scope: G13/02-spectrum-of-a-ring
         meaning: the class of x in the ring R[x]/(x^2) of dual numbers
       - scope: A8/08-symmetric-group
@@ -10838,6 +10844,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: P8/01-sub-gaussian
+        meaning: a standard Gaussian variable
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi

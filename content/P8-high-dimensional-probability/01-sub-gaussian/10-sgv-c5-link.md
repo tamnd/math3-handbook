@@ -13,4 +13,4 @@ C5 Chapter 10 uses [[sub-gaussian-random-variable|sub-Gaussian variables]] for r
 
 The proxies of independent variables add without a factor (@thm:jll-subgaussian-sum), which is @eq:sgv-sum-mgf. The norm has the triangle inequality without independence. A round trip through both rows multiplies $\sigma$ by $\frac{4}{\sqrt{3}} \approx 2.3$.
 
-The next chapters use the norm and never the proxy. A reader who has not read C5 loses nothing.
+The next chapters use the norm and never the proxy.

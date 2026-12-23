@@ -108,7 +108,7 @@ For $\lambda \ge 0$ we have $\mathbb{E}[e^{-\lambda(X - \mu)}] = \exp(\mu(e^{-\l
 ::: solution exr:sgv-nonnegative
 For $x \ge 0$ we have $e^{-x} \le 1 - x + \frac{x^2}{2}$. So for $\lambda \ge 0$
 $$ \mathbb{E}[e^{-\lambda X_i}] \le 1 - \lambda\,\mathbb{E}[X_i] + \frac{\lambda^2}{2}\,\mathbb{E}[X_i^2] \le \exp\Big(-\lambda\,\mathbb{E}[X_i] + \frac{\lambda^2}{2}\,\mathbb{E}[X_i^2]\Big) . $$
-Let $B = \sum_i \mathbb{E}[X_i^2]$. By independence and Chernoff's bound for $-\sum_i X_i$, the probability is at most $e^{\lambda^2B/2 - \lambda t}$. The choice $\lambda = t/B$ gives $e^{-t^2/(2B)}$.
+By independence and Chernoff's bound for $-\sum_i X_i$, the probability is at most $e^{\lambda^2B/2 - \lambda t}$. The choice $\lambda = t/B$ gives $e^{-t^2/(2B)}$.
 
 For the upper tail only two moments are assumed. A variable with the density $3x^{-4}$ on $[1, \infty)$ has a finite second moment and $\mathbb{P}(X \ge t) = t^{-3}$.
 :::

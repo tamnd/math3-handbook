@@ -4,8 +4,6 @@ title: Four ways to say it
 
 A light tail can be described in four ways: by the tail itself, by the growth of the moments, by the mean of $\exp(X^2/s^2)$, and by the moment generating function. The tail goes into a union bound, the moments measure the size of a sum, and the moment generating function turns a sum into a product. This section shows that the four say the same, up to constants that we write down.
 
-## The norm
-
 One of the four has to be the definition. We take the third, because it gives a norm.
 
 ::: definition def:sgv-psi2 (The sub-Gaussian norm)
@@ -20,11 +18,9 @@ The infimum is attained when it is positive and finite. Put $K = \lVert X \rVert
 $$ \mathbb{E}\exp\Big(\frac{X^2}{K^2}\Big) \le 2 . $$ {#eq:sgv-attained}
 If $\lVert X \rVert_{\psi_2} = 0$, then Markov's inequality gives $\mathbb{P}(|X| \ge t) \le 2e^{-t^2/s^2}$ for every $s > 0$, so $X = 0$ almost surely.
 
-We use one rule for constants. If a constant is a short number, a theorem of this chapter states it. If not, or if it does not matter, we write $C$ for a large and $c$ for a small universal constant. Such a constant can change from line to line, and it never depends on the law of the variables or on their number. If it depends on something, the text says on what.
+We use one rule for constants. If a constant is a short number, the theorem states it. If not, we write $C$ for a large and $c$ for a small universal constant. Such a constant can change from line to line, and it never depends on the law of the variables or on their number. If it depends on something, the text says on what.
 
-## The theorem
-
-::: theorem thm:sgv-equivalence (Four descriptions of a sub-Gaussian tail)
+::: theorem thm:sgv-equivalence (Four descriptions of a sub-Gaussian tail) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 Let $X$ be a random variable. For $K > 0$ consider the statements
 
 1. $\mathbb{P}(|X| \ge t) \le 2e^{-t^2/K^2}$ for all $t \ge 0$;
@@ -46,7 +42,7 @@ The proof goes around the circle (3), (1), (2), (3), and it then connects (4) wi
 $$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \sum_{k \ge 1} \frac{\mathbb{E}[X^{2k}]}{k!\,s^{2k}} \le 1 + \sum_{k \ge 1} \Big(\frac{e}{k}\Big)^k \Big(\frac{2kK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} \Big(\frac{2eK^2}{s^2}\Big)^k = 1 + \sum_{k \ge 1} 2^{-k} = 2 . $$
 
 (1) gives (3). Let $s > K$. Since $e^{x^2/s^2} = 1 + \int_0^{|x|} \frac{2u}{s^2}\,e^{u^2/s^2}\,du$, Tonelli's theorem (@thm:fub-tonelli) gives
-$$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \frac{2}{s^2}\int_0^\infty 2u\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$
+$$ \mathbb{E}\exp\Big(\frac{X^2}{s^2}\Big) = 1 + \int_0^\infty \frac{2u}{s^2}\,e^{u^2/s^2}\,\mathbb{P}(|X| \ge u)\,du \le 1 + \int_0^\infty \frac{4u}{s^2}\,e^{-u^2(1/K^2 - 1/s^2)}\,du = 1 + \frac{2K^2}{s^2 - K^2} . $$
 For $s = \sqrt{3}\,K$ the right side is 2.
 
 (3) gives (4) if $\mathbb{E}[X] = 0$. We show first that $e^x \le x + e^{x^2}$ for all real $x$. For $|x| \le 1$ the exponential series gives $e^x - 1 - x \le x^2 \sum_{k \ge 2} \frac{1}{k!} \le x^2 \le e^{x^2} - 1$. For $x > 1$ we have $e^x \le e^{x^2}$. For $x < -1$ we have $x + e^{x^2} \ge x + 1 + x^2 > 1 > e^x$.
@@ -64,12 +60,12 @@ $$ \mathbb{E}\big[e^{a^2X^2/2}\big] = \mathbb{E}\big[e^{aXg}\big] \le \mathbb{E}
 Here $\mathbb{E}[e^{bg^2}] = \frac{1}{\sqrt{2\pi}}\int e^{-(1 - 2b)x^2/2}\,dx = (1 - 2b)^{-1/2}$ for $b < \frac{1}{2}$. Choose $a^2 = 3/(8K^2)$. Then the right side is $(1/4)^{-1/2} = 2$, and the left side is $\mathbb{E}\exp(X^2/s^2)$ with $s^2 = 2/a^2 = \frac{16}{3}K^2$.
 :::
 
-The last step is sharp. For a standard Gaussian variable, (4) holds with $K^2 = \frac{1}{2}$, and the step gives $\lVert g \rVert_{\psi_2} \le \sqrt{8/3}$. The next section shows that this is an equality.
+The last step is sharp. For a standard Gaussian variable $g$, (4) holds with $K^2 = \frac{1}{2}$, and $\lVert g \rVert_{\psi_2} = \sqrt{8/3}$ by @ex:sgv-norms.
 
-@fig:sgv-tails compares three tails on a logarithmic scale. A sub-Gaussian tail lies below a parabola that opens downward. The exponential tail is a straight line. The tail of a Student variable bends upward, and only finitely many of its moments are finite.
+@fig:sgv-tails compares three tails on a logarithmic scale. A sub-Gaussian tail lies below a parabola that opens downward. The exponential tail is a straight line, and the tail of a Student variable bends upward.
 
 ::: figure fig:sgv-tails {fig=p8-sgv-tails width=0.8}
-The probability $\mathbb{P}(|X| \ge t)$ on a logarithmic scale for a standard Gaussian variable (lowest curve), for a variable with $|X|$ exponential with mean 1 (the line $e^{-t}$), and for a Student variable with 3 degrees of freedom (upper curve on the right). The dashed curve is $2e^{-3t^2/8}$, the bound (1) for the Gaussian variable with $K = \sqrt{8/3}$.
+The probability $\mathbb{P}(|X| \ge t)$ on a logarithmic scale for three laws. On the right, from bottom to top: a standard Gaussian variable, a variable with $|X|$ exponential with mean 1 (the line $e^{-t}$), and a Student variable with 3 degrees of freedom. The dashed curve is $2e^{-3t^2/8}$, the bound (1) for the Gaussian variable with $K = \sqrt{8/3}$.
 :::
 
 ::: pitfall pit:sgv-mgf-finite (A finite moment generating function is not enough)

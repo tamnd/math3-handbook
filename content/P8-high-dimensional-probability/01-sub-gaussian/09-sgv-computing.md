@@ -2,11 +2,11 @@
 title: Computing
 ---
 
-A bound is useful if it is not far from the truth, and for sums of coins we can compute the truth. The package `examples/P8/tails` has the exact tails, the bounds of this chapter and the norms of finite laws. Later chapters use it to test their own bounds.
+For sums of coins we can compute the exact tail and compare. The package `examples/P8/tails` has the exact tails, the bounds of this chapter and the norms of finite laws.
 
 ## Tails in logarithms
 
-The probability of 600 heads is $\binom{1000}{600}\,2^{-1000}$. The binomial coefficient is about $10^{290}$, close to the largest floating-point number, and for 2,000 tosses it overflows. The factor $2^{-1000}$ underflows soon as well. Their logarithms are ordinary numbers. So the program computes the logarithm of each term with the logarithm of the gamma function. To add the terms, it takes out the largest one:
+The probability of 600 heads is $\binom{1000}{600}\,2^{-1000}$. The binomial coefficient is about $10^{290}$, close to the largest floating-point number, and for 2,000 tosses it overflows. So the program computes the logarithm of each term with the logarithm of the gamma function. To add the terms, it takes out the largest one:
 $$ \log\sum_j e^{l_j} = L + \log\sum_j e^{l_j - L} , \qquad L = \max_j l_j . $$ {#eq:sgv-logsumexp}
 Then each term of the sum is between 0 and 1, and one of them is 1.
 
@@ -62,7 +62,7 @@ For fair coins Hoeffding's inequality is the best. For dice the variance $\frac{
 
 ## A norm by bisection
 
-For a law on finitely many points, $F(s) = \mathbb{E}\exp(X^2/s^2)$ is a finite sum, and it decreases in $s$. If $m$ is the largest value of $|X|$, then $F(2m) \le e^{1/4} < 2$, so the norm is in $(0, 2m]$. The program halves this interval 60 times. It keeps $F > 2$ at the left end and $F \le 2$ at the right end.
+For a law on finitely many points, $F(s) = \mathbb{E}\exp(X^2/s^2)$ is a finite sum, and it decreases in $s$. If $m$ is the largest value of $|X|$, then $F(2m) \le e^{1/4} < 2$, so the norm is in $(0, 2m]$. The program halves this interval 60 times.
 
 ::: algorithm alg:sgv-psi2 (The norm of a finite law by bisection)
 ```go file=examples/P8/tails/tails.go region=psi2
@@ -108,7 +108,7 @@ func orlicz(x, p []float64, e func(float64) float64) float64 {
 ```
 :::
 
-For small $s$ the exponential overflows to infinity. This does no harm, because infinity is larger than 2. For a random sign the program returns $1/\sqrt{\log 2}$, and for the three-point law it agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
+For small $s$ the exponential overflows to infinity. This does no harm, because infinity is larger than 2. For the three-point law the result agrees with @eq:sgv-three-points. A law with a density can be replaced by a law on many points: 2,000 points give the norm $0.7727$ of the uniform law on $[-1, 1]$.
 
 ::: check chk:sgv-computing
 1. Why does the program not compute $1 - \mathbb{P}(H \le 599)$ with floating-point numbers?

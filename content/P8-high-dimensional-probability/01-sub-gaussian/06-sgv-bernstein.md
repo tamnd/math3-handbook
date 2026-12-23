@@ -6,7 +6,7 @@ The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ for $|\lambda| \le \f
 
 ## Sub-exponential terms
 
-::: theorem thm:sgv-bernstein (Bernstein's inequality for sums)
+::: theorem thm:sgv-bernstein (Bernstein's inequality for sums) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $\lVert X_i \rVert_{\psi_1} \le K_i$, where $K_i > 0$. Let $V = \sum_i K_i^2$ and $M = \max_i K_i$. Then for each $t \ge 0$
 $$ \mathbb{P}\Big(\sum_{i=1}^n X_i \ge t\Big) \le \exp\Big(-\min\Big(\frac{t^2}{4V}, \frac{t}{2M}\Big)\Big) . $$ {#eq:sgv-bernstein}
 If all $K_i \le K$, then for each vector $a \in \mathbb{R}^n$ with $a \ne 0$
@@ -23,7 +23,7 @@ If $t \le 2V/M$, then $\lambda = t/(2V)$ is allowed, and the exponent is $-t^2/(
 For the second bound apply the first one to the variables $a_iX_i$ with $a_i \ne 0$ and to $-a_iX_i$, whose norms are at most $|a_i|K$.
 :::
 
-The two terms are equal at $t = 2V/M$. For $n$ terms with the same norm $K$ this is $2nK$. So the bell reaches out to deviations of the order $n$, which is $\sqrt{n}$ standard deviations. If the moment generating function is known, a direct estimate gives better constants.
+The two terms are equal at $t = 2V/M$, which is $2nK$ for $n$ terms with the same norm $K$. So the bell reaches out to about $\sqrt{n}$ standard deviations. If the moment generating function is known, a direct estimate gives better constants.
 
 ::: example ex:sgv-chi-squared (The chi-squared law)
 Let $Y = g_1^2 + \cdots + g_n^2$ with independent standard Gaussian variables. Then $Y$ has the chi-squared law with $n$ degrees of freedom (@def:cl-chi-squared), with the mean $n$ and the variance $2n$. For $0 \le \lambda \le \frac{1}{4}$
@@ -41,9 +41,9 @@ Two regimes. (a) The exponent $\min(t^2/(4V), t/(2M))$ of Bernstein's inequality
 
 ## Bounded terms with a small variance
 
-Hoeffding's inequality for bounded variables does not use the variance. For a rare event much is lost. The second theorem of Bernstein uses the variance near the mean, and the bound for the terms only far away.
+Hoeffding's inequality for bounded variables does not use the variance, and for a rare event it loses much. The second theorem of Bernstein uses the variance near the mean, and the bound for the terms only far away.
 
-::: theorem thm:sgv-bernstein-bounded (Bernstein's inequality for bounded terms)
+::: theorem thm:sgv-bernstein-bounded (Bernstein's inequality for bounded terms) {lean="none: Mathlib has no inequality of Bernstein or Bennett for sums of random variables"}
 Let $X_1, \ldots, X_n$ be independent with mean 0 and $|X_i| \le M$ almost surely, and let $\sigma^2 = \sum_i \mathbb{E}[X_i^2] > 0$. Then for each $t \ge 0$
 $$ \mathbb{P}\Big(\sum_{i=1}^n X_i \ge t\Big) \le \exp\Big(-\frac{t^2}{2(\sigma^2 + Mt/3)}\Big) . $$ {#eq:sgv-bernstein-bounded}
 :::
@@ -55,7 +55,7 @@ Let $D = \sigma^2 + Mt/3$ and $\lambda = t/D$. Then $\lambda M/3 < 1$ and $1 - \
 $$ \frac{\lambda^2\sigma^2}{2(1 - \lambda M/3)} - \lambda t = \frac{\lambda^2D}{2} - \lambda t = \frac{t^2}{2D} - \frac{t^2}{D} = -\frac{t^2}{2D} . $$
 :::
 
-For $t$ much smaller than $\sigma^2/M$ the bound is close to $e^{-t^2/(2\sigma^2)}$, with the true variance and the best constant 2. For $t$ much larger it is close to $e^{-3t/(2M)}$. The same bound holds for the lower tail, by the theorem for $-X_i$.
+For small $t$ the bound is close to $e^{-t^2/(2\sigma^2)}$, with the true variance and the best constant 2. For large $t$ it is close to $e^{-3t/(2M)}$. The theorem for $-X_i$ bounds the lower tail.
 
 ::: check chk:sgv-bernstein
 1. Let $X_i = \xi_i - 1$ for $n$ independent exponential variables $\xi_i$ with mean 1. For which $t$ does @eq:sgv-bernstein with $\lVert X_i \rVert_{\psi_1} \le 4$ use the term $t/(2M)$?

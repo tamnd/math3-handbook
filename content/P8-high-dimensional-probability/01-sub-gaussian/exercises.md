@@ -23,9 +23,7 @@ Prove "(1) gives (2)" in @thm:sgv-equivalence: if $\mathbb{P}(|X| \ge t) \le 2e^
 :::
 
 ::: exercise exr:sgv-uniform {level=2}
-Let $X$ be uniform on $[-1, 1]$, and let $z = \lVert X \rVert_{\psi_2}^{-2}$. Show that
-$$ \sum_{k \ge 1} \frac{z^k}{k!\,(2k + 1)} = 1 , $$
-and use the terms with $k \le 6$ to find $\lVert X \rVert_{\psi_2}$ with two correct decimals. Compare it with the bound for all variables with $|X| \le 1$.
+Let $X$ be uniform on $[-1, 1]$, and let $z = \lVert X \rVert_{\psi_2}^{-2}$. Show that $\sum_{k \ge 1} \frac{z^k}{k!\,(2k + 1)} = 1$, and use the terms with $k \le 6$ to find $\lVert X \rVert_{\psi_2}$ with two correct decimals. Compare it with the bound for all variables with $|X| \le 1$.
 :::
 
 ::: exercise exr:sgv-psi1-proof {level=2}
@@ -37,9 +35,7 @@ Let $X$ have the Poisson law with mean $\mu$. Show that $\mathbb{P}(X \le \mu - 
 :::
 
 ::: exercise exr:sgv-nonnegative {level=2}
-Let $X_1, \ldots, X_n$ be independent and nonnegative with $0 < \mathbb{E}[X_i^2] < \infty$. Show that for $t \ge 0$
-$$ \mathbb{P}\Big(\sum_i X_i \le \sum_i \mathbb{E}[X_i] - t\Big) \le \exp\Big(-\frac{t^2}{2\sum_i \mathbb{E}[X_i^2]}\Big) . $$
-Why can there be no such bound for the upper tail?
+Let $X_1, \ldots, X_n$ be independent and nonnegative with $0 < \mathbb{E}[X_i^2] < \infty$. Let $m = \sum_i \mathbb{E}[X_i]$ and $B = \sum_i \mathbb{E}[X_i^2]$. Show that $\mathbb{P}(\sum_i X_i \le m - t) \le e^{-t^2/(2B)}$ for $t \ge 0$. Why can there be no such bound for the upper tail?
 :::
 
 ::: exercise exr:sgv-median-of-means {level=2}
@@ -72,15 +68,11 @@ Prove part 2 of @prop:sgv-degrees. Compute the variance of the number $Y$ of ver
 :::
 
 ::: exercise exr:sgv-kearns-saul {level=3}
-Let $\xi$ be 1 with probability $p$ and 0 with probability $1 - p$, where $0 < p < 1$ and $p \ne \frac{1}{2}$. Show that
-$$ \mathbb{E}[e^{\lambda(\xi - p)}] \le e^{c(p)\lambda^2} \quad \text{for all } \lambda \in \mathbb{R} , \qquad c(p) = \frac{1 - 2p}{4\log\frac{1 - p}{p}} , $$
-and that no smaller constant will do. Hoeffding's inequality uses $c = \frac{1}{8}$ for every $p$. How does the exponent for the tail of a binomial variable improve for $p = 0.01$?
+Let $\xi$ be 1 with probability $p$ and 0 with probability $1 - p$, where $0 < p < 1$ and $p \ne \frac{1}{2}$. Show that $\mathbb{E}[e^{\lambda(\xi - p)}] \le e^{c(p)\lambda^2}$ for all $\lambda \in \mathbb{R}$, with $c(p) = \frac{1 - 2p}{4}\big/\log\frac{1 - p}{p}$, and that no smaller constant will do. Hoeffding's inequality uses $c = \frac{1}{8}$ for every $p$. How does the exponent for the tail of a binomial variable improve for $p = 0.01$?
 :::
 
 ::: exercise exr:sgv-best-constant {level=4 source=latalaoleszkiewicz1994}
-Let $S = \sum_{i=1}^n a_i\varepsilon_i$ with independent random signs. Prove that $\mathbb{E}|S| \ge \frac{1}{\sqrt{2}}|a|$, and that the constant $\frac{1}{\sqrt{2}}$ is the best one. Write $f(\varepsilon) = |\sum_i a_i\varepsilon_i|$ as a combination of the products $w_A(\varepsilon) = \prod_{i \in A}\varepsilon_i$, and study the operator
-$$ Lf(\varepsilon) = \frac{1}{2}\sum_{i=1}^n \big(f(\varepsilon) - f(\varepsilon^{(i)})\big) , $$
-where $\varepsilon^{(i)}$ is $\varepsilon$ with the sign of the coordinate $i$ changed.
+Let $S = \sum_{i=1}^n a_i\varepsilon_i$ with independent random signs. Prove that $\mathbb{E}|S| \ge \frac{1}{\sqrt{2}}|a|$, and that the constant $\frac{1}{\sqrt{2}}$ is the best one. Write $f(\varepsilon) = |\sum_i a_i\varepsilon_i|$ as a combination of the products $w_A(\varepsilon) = \prod_{i \in A}\varepsilon_i$, and study the operator $Lf(\varepsilon) = \frac{1}{2}\sum_i (f(\varepsilon) - f(\varepsilon^{(i)}))$, where $\varepsilon^{(i)}$ is $\varepsilon$ with the sign of the coordinate $i$ changed.
 :::
 
 ::: exercise exr:sgv-ratio {level=2 compute=true}

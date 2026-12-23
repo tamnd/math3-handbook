@@ -2,14 +2,14 @@
 title: Norms of known variables
 ---
 
-For a given law the norm is the solution of one equation. The function $s \mapsto \mathbb{E}\exp(X^2/s^2)$ decreases, and the norm is the place where it passes the level 2.
+For a given law the function $s \mapsto \mathbb{E}\exp(X^2/s^2)$ decreases, and the norm is the place where it passes the level 2.
 
 ::: example ex:sgv-norms (Four norms)
 1. Let $\varepsilon$ be a random sign, so $\varepsilon = \pm 1$ with probability $\frac{1}{2}$ each. Then $\varepsilon^2 = 1$, and $e^{1/s^2} = 2$ gives $\lVert \varepsilon \rVert_{\psi_2} = 1/\sqrt{\log 2} \approx 1.2011$.
 2. Let $g$ be a standard Gaussian variable. By the integral in the proof of @thm:sgv-equivalence, $\mathbb{E}\exp(g^2/s^2) = (1 - 2/s^2)^{-1/2}$ for $s^2 > 2$. This is 2 when $1 - 2/s^2 = \frac{1}{4}$, so $\lVert g \rVert_{\psi_2} = \sqrt{8/3} \approx 1.6330$. A Gaussian variable with mean 0 and variance $\sigma^2$ has the norm $\sigma\sqrt{8/3}$.
 3. Let $X$ take the values $a$ and $-a$ with probability $q$ each, and the value 0 otherwise, for $0 < q \le \frac{1}{2}$. Then $1 - 2q + 2q\,e^{a^2/s^2} = 2$ gives
 $$ \lVert X \rVert_{\psi_2} = \frac{a}{\sqrt{\log(1 + \frac{1}{2q})}} . $$ {#eq:sgv-three-points}
-4. Let $X$ be uniform on $[-1, 1]$. The equation $\int_0^1 e^{x^2/s^2}\,dx = 2$ has no solution in closed form. The program of @sec:sgv-computing gives $0.7727$, and @exr:sgv-uniform solves the equation with a series.
+4. Let $X$ be uniform on $[-1, 1]$. The equation $\int_0^1 e^{x^2/s^2}\,dx = 2$ has no solution in closed form. The program of @sec:sgv-computing gives $0.7727$ (see also @exr:sgv-uniform).
 :::
 
 Look at the third law for a small $q$. Its standard deviation is $a\sqrt{2q}$, which is much smaller than its norm: for $a = 1$ and $q = 0.05$ the two numbers are $0.316$ and $0.646$. The norm sees rare large values, and the variance hardly sees them. For $a = 1/\sqrt{2q}$ the variance is 1 for every $q$, but the norm tends to infinity as $q \to 0$. So a theorem whose constant depends on the norm needs more than a bound for the variance. The inequalities of Bernstein and Bennett later in this chapter use both. @fig:sgv-psi2 shows the first, the second and the fourth law.
@@ -20,7 +20,7 @@ The function $s \mapsto \mathbb{E}\exp(X^2/s^2)$ for the uniform law on $[-1, 1]
 
 ## It is a norm
 
-::: proposition prop:sgv-norm (Rules for the sub-Gaussian norm)
+::: proposition prop:sgv-norm (Rules for the sub-Gaussian norm) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 1. If variables that are equal almost surely are identified, then the sub-Gaussian variables on a probability space form a vector space, and $\lVert \cdot \rVert_{\psi_2}$ is a norm on it. If $|X| \le |Y|$ almost surely, then $\lVert X \rVert_{\psi_2} \le \lVert Y \rVert_{\psi_2}$.
 2. If $|X| \le M$ almost surely, then $\lVert X \rVert_{\psi_2} \le M/\sqrt{\log 2}$.
 3. $\mathbb{E}[X^2] \le \lVert X \rVert_{\psi_2}^2$.
@@ -36,7 +36,7 @@ By @eq:sgv-attained the mean of the right side is at most 2, so $\lVert X + Y \r
 4. Let $K = \lVert X \rVert_{\psi_2} > 0$ and $m = \mathbb{E}[X]$. Jensen's inequality for the convex function $x \mapsto e^{x^2/K^2}$ gives $e^{m^2/K^2} \le 2$. So the constant variable $m$ has a norm of at most $K$, and the triangle inequality gives $\lVert X - m \rVert_{\psi_2} \le 2K$.
 :::
 
-Part 4 lets us subtract the mean from a variable at the price of a factor 2. This step is called centring. The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ is false without it, as @fig:sgv-centring shows for a coin. The variable $1 + \varepsilon$ has the values 0 and 2, the mean 1 and the norm $K = 2/\sqrt{\log 3} \approx 1.908$. Near $\lambda = 0$ its moment generating function is $1 + \lambda + O(\lambda^2)$, and $e^{K^2\lambda^2}$ is only $1 + O(\lambda^2)$.
+Part 4 lets us subtract the mean at the price of a factor 2. This step is called centring. The bound $\mathbb{E}[e^{\lambda X}] \le e^{K^2\lambda^2}$ is false without it, as @fig:sgv-centring shows for a coin. The variable $1 + \varepsilon$ has the values 0 and 2, the mean 1 and the norm $K = 2/\sqrt{\log 3} \approx 1.908$. Near $\lambda = 0$ its moment generating function is $1 + \lambda + O(\lambda^2)$, and $e^{K^2\lambda^2}$ is only $1 + O(\lambda^2)$.
 
 ::: figure fig:sgv-centring {fig=p8-sgv-centring width=1.0 panels=2}
 Centring. (a) For a random sign, $\mathbb{E}[e^{\lambda\varepsilon}] = \cosh\lambda$ (solid) lies below $e^{\lambda^2/2}$ (dashed), and far below $e^{K^2\lambda^2}$ with $K^2 = 1/\log 2$ (dotted). (b) For the variable $1 + \varepsilon$ with the mean 1, the function $\frac{1}{2}(1 + e^{2\lambda})$ (solid) is above $e^{K^2\lambda^2}$ (dotted) for $0 < \lambda < 0.317$, although $K = 1.908$ is its norm.

@@ -2,7 +2,7 @@
 title: The square of a Gaussian
 ---
 
-Many quantities of this book are sums of squares, and the length of a Gaussian vector is the first of them. The square of a standard Gaussian variable $g$ is not sub-Gaussian. Its tail is $\mathbb{P}(g^2 \ge t) = \mathbb{P}(|g| \ge \sqrt{t})$, which falls like $e^{-t/2}$. Its moment generating function $(1 - 2\lambda)^{-1/2}$ is infinite for $\lambda \ge \frac{1}{2}$. So statement (4) of @thm:sgv-equivalence cannot hold for all $\lambda$. What can hold for small $\lambda$?
+The length of a Gaussian vector is a sum of squares. But the square of a standard Gaussian variable $g$ is not sub-Gaussian. Its tail is $\mathbb{P}(g^2 \ge t) = \mathbb{P}(|g| \ge \sqrt{t})$, which falls like $e^{-t/2}$. Its moment generating function $(1 - 2\lambda)^{-1/2}$ is infinite for $\lambda \ge \frac{1}{2}$. So statement (4) of @thm:sgv-equivalence cannot hold for all $\lambda$. What can hold for small $\lambda$?
 
 ## The second norm
 
@@ -12,13 +12,13 @@ $$ \lVert X \rVert_{\psi_1} = \inf\Big\{ s > 0 : \mathbb{E}\exp\Big(\frac{|X|}{s
 with the value $\infty$ if there is no such $s$. We call $X$ sub-exponential if $\lVert X \rVert_{\psi_1} < \infty$.
 :::
 
-As before, the infimum is attained when it is positive and finite. The proof of @prop:sgv-norm works again with $e^x$ in the place of $e^{x^2}$. So $\lVert \cdot \rVert_{\psi_1}$ is a norm, $\lVert X - \mathbb{E}[X] \rVert_{\psi_1} \le 2\lVert X \rVert_{\psi_1}$, and $|X| \le M$ gives $\lVert X \rVert_{\psi_1} \le M/\log 2$.
+As before, the infimum is attained when it is positive and finite. By the proof of @prop:sgv-norm with $e^x$ in the place of $e^{x^2}$, $\lVert \cdot \rVert_{\psi_1}$ is a norm, $\lVert X - \mathbb{E}[X] \rVert_{\psi_1} \le 2\lVert X \rVert_{\psi_1}$, and $|X| \le M$ gives $\lVert X \rVert_{\psi_1} \le M/\log 2$.
 
 ::: example ex:sgv-exponential (The exponential law)
-Let $X$ have the exponential law with mean 1. For $s > 1$ we get $\mathbb{E}[e^{X/s}] = \int_0^\infty e^{-x(1 - 1/s)}\,dx = \frac{s}{s - 1}$, and this is 2 for $s = 2$. So $\lVert X \rVert_{\psi_1} = 2$. The moments are $\mathbb{E}[X^p] = \Gamma(p + 1)$, so $\lVert X \rVert_{L^p}$ grows like $p/e$, and no longer like $\sqrt{p}$.
+Let $X$ have the exponential law with mean 1. For $s > 1$ we get $\mathbb{E}[e^{X/s}] = \int_0^\infty e^{-x(1 - 1/s)}\,dx = \frac{s}{s - 1}$, and this is 2 for $s = 2$. So $\lVert X \rVert_{\psi_1} = 2$. The moments are $\mathbb{E}[X^p] = \Gamma(p + 1)$, so $\lVert X \rVert_{L^p}$ grows like $p/e$.
 :::
 
-::: proposition prop:sgv-psi1 (Four descriptions of a sub-exponential tail)
+::: proposition prop:sgv-psi1 (Four descriptions of a sub-exponential tail) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 Let $X$ be a random variable. For $K > 0$ consider the statements
 
 1. $\mathbb{P}(|X| \ge t) \le 2e^{-t/K}$ for all $t \ge 0$;
@@ -43,7 +43,7 @@ So a sub-exponential variable has the same bound as a sub-Gaussian one, but only
 
 ## Squares and products
 
-::: lemma lem:sgv-product (Squares and products)
+::: lemma lem:sgv-product (Squares and products) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 Let $X$ and $Y$ be random variables on one probability space. Then
 $$ \lVert X^2 \rVert_{\psi_1} = \lVert X \rVert_{\psi_2}^2 , \qquad \lVert XY \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}\,\lVert Y \rVert_{\psi_2} , $$
 if both norms on the right are finite.
@@ -56,7 +56,7 @@ $$ \mathbb{E}\exp\Big(\frac{|XY|}{ab}\Big) \le \mathbb{E}\Big[e^{X^2/(2a^2)}\,e^
 
 The lemma needs no independence. For example, $\lVert g^2 \rVert_{\psi_1} = \frac{8}{3}$, and $\lVert g^2 - 1 \rVert_{\psi_1} \le \frac{16}{3}$ by centring.
 
-Every sub-Gaussian variable is sub-exponential, since $\lVert X \rVert_{\psi_1} = \lVert X \cdot 1 \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}/\sqrt{\log 2}$. The converse is false for the exponential law. Variables such as $g^3$ are not even sub-exponential.
+Every sub-Gaussian variable is sub-exponential, since $\lVert X \rVert_{\psi_1} = \lVert X \cdot 1 \rVert_{\psi_1} \le \lVert X \rVert_{\psi_2}/\sqrt{\log 2}$. The converse is false. Variables such as $g^3$ are not even sub-exponential.
 
 ::: check chk:sgv-psi1
 1. Let $X$ have the exponential law with mean $\mu$. Find $\lVert X \rVert_{\psi_1}$ and $\lVert \sqrt{X} \rVert_{\psi_2}$.

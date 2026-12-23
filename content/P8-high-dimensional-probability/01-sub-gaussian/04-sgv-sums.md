@@ -2,11 +2,11 @@
 title: Sums
 ---
 
-The norm of a sum of $n$ variables is at most the sum of the norms. For $n$ variables with norm 1 this gives $n$, and equality holds when all of them are equal. Independent variables with mean 0 cancel each other, and the norm of the sum is only of the order $\sqrt{n}$.
+The norm of a sum of $n$ equal variables with norm 1 is $n$. Independent variables with mean 0 cancel each other, and the norm of their sum is only of the order $\sqrt{n}$.
 
 ## The norm of a sum
 
-::: proposition prop:sgv-sum (Independent sums)
+::: proposition prop:sgv-sum (Independent sums) {lean="none: Mathlib has no Orlicz norm of a random variable, only the moment generating function"}
 Let $X_1, \ldots, X_n$ be independent sub-Gaussian variables with mean 0. Then
 $$ \Big\lVert \sum_{i=1}^n X_i \Big\rVert_{\psi_2}^2 \le \frac{16}{3} \sum_{i=1}^n \lVert X_i \rVert_{\psi_2}^2 . $$
 :::
@@ -42,12 +42,12 @@ The number $\sqrt{8/3}$ cannot be smaller here. For $a = (1, \ldots, 1)/\sqrt{n}
 
 For a Gaussian variable all norms $\lVert \cdot \rVert_{L^p}$ are comparable. This is so for every sum of independent sub-Gaussian variables, uniformly in the number of terms and in the coefficients.
 
-::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums)
+::: theorem thm:sgv-khinchin (Khinchin's inequality for sub-Gaussian sums) {lean="none: Mathlib has no inequality of Khinchin"}
 Let $X_1, \ldots, X_n$ be independent with $\mathbb{E}[X_i] = 0$, $\mathbb{E}[X_i^2] = 1$ and $\lVert X_i \rVert_{\psi_2} \le K$. Let $a \in \mathbb{R}^n$ and $S = \sum_i a_iX_i$. Then
 $$ |a| \le \lVert S \rVert_{L^p} \le 2K\sqrt{p}\,|a| \quad (p \ge 2) , \qquad (4K)^{2 - 4/p}\,|a| \le \lVert S \rVert_{L^p} \le |a| \quad (0 < p < 2) . $$
 :::
 
-We call this **Khinchin's inequality for sub-Gaussian sums**. For $p \ge 2$ the lower bound is free, and the upper bound comes from the tail of @thm:sgv-hoeffding. For $p < 2$ the upper bound is free. The lower bound needs a reason why $S$ is not close to 0 most of the time. The reason is that the fourth moment of $S$ is not much larger than the square of the second one, so $S^2$ cannot live on a small event.
+We call this **Khinchin's inequality for sub-Gaussian sums**. For $p \ge 2$ the lower bound is free, and the upper bound comes from the tail of @thm:sgv-hoeffding. For $p < 2$ the upper bound is free. For the lower bound we need that $S$ is not close to 0 most of the time. The reason is that the fourth moment of $S$ is not much larger than the square of the second one.
 
 ::: proof
 Since the $X_i$ are independent with mean 0 and variance 1, $\mathbb{E}[S^2] = \sum_i a_i^2 = |a|^2$. The norm $\lVert S \rVert_{L^p}$ increases with $p$ by Jensen's inequality. This gives the lower bound for $p \ge 2$ and the upper bound for $p < 2$.
@@ -61,7 +61,7 @@ In the last step we used the first part with $p = 4$. Solve for $\lVert S \rVert
 
 The lower constant depends on $K$ and $p$, but not on $n$ or $a$. The dependence on $K$ cannot be avoided (@exr:sgv-khinchin-l1). For random signs and $p = 1$ the best constant is $1/\sqrt{2}$, and @exr:sgv-best-constant proves it.
 
-@fig:sgv-sums shows the growth of the moments. For a sum of many signs the $L^p$ norm follows that of a Gaussian variable, which is close to $\sqrt{p/e}$ for large $p$.
+@fig:sgv-sums shows the growth of the moments. For many signs the $L^p$ norm follows that of a Gaussian variable, which is close to $\sqrt{p/e}$.
 
 ::: figure fig:sgv-sums {fig=p8-sgv-sums width=0.8}
 The norm $\lVert S_n \rVert_{L^p}/\sqrt{n}$ for a sum $S_n$ of $n$ random signs against $\sqrt{p}$, for $n = 10$ (lower dots) and $n = 100$ (upper dots). The solid curve is $\lVert g \rVert_{L^p}$ for a standard Gaussian variable $g$. The dashed line is $\sqrt{p}$, the order in the theorem.
