@@ -1,0 +1,12 @@
+key: ornsteinweiss1993
+type: article
+authors: [Donald S. Ornstein, Benjamin Weiss]
+title: Entropy and data compression schemes
+journal: IEEE Transactions on Information Theory
+volume: 39
+number: 1
+year: 1993
+pages: 78-83
+doi: 10.1109/18.179344
+open: false
+note: Reads the entropy of an ergodic source from the return times of the words in one sequence, with convergence almost everywhere.
