@@ -1,0 +1,11 @@
+key: reichardt1942
+type: article
+authors: [Hans Reichardt]
+title: Einige im Kleinen überall lösbare, im Großen unlösbare diophantische Gleichungen
+journal: Journal für die reine und angewandte Mathematik
+volume: 184
+year: 1942
+pages: 12-18
+doi: 10.1515/crll.1942.184.12
+open: false
+note: In German. Equations of the form a z^2 = x^4 - b y^4 with a solution over the real numbers and all p-adic numbers and none over the rational numbers.

@@ -3398,3 +3398,27 @@
     vi: [các bất biến Hasse]
   home: T5/11-hilbert-symbol/06-lqfm-hasse
   prerequisites: [hilbert-symbol, quadratic-form-field]
+- id: hilbert-product-formula
+  term:
+    en: product formula for the Hilbert symbol
+    vi: công thức tích cho ký hiệu Hilbert
+  home: T5/12-hasse-minkowski/02-lhmk-product-formula
+  prerequisites: [hilbert-symbol, quadratic-reciprocity]
+- id: meyer-theorem
+  term:
+    en: Meyer's theorem
+    vi: định lý Meyer
+  home: T5/12-hasse-minkowski/05-lhmk-consequences
+  prerequisites: [hasse-minkowski-theorem, isotropic-form]
+- id: davenport-cassels-lemma
+  term:
+    en: Davenport-Cassels lemma
+    vi: bổ đề Davenport-Cassels
+  home: T5/12-hasse-minkowski/06-lhmk-three-squares
+  prerequisites: [quadratic-form-field]
+- id: lind-reichardt-equation
+  term:
+    en: equation of Lind and Reichardt
+    vi: phương trình Lind-Reichardt
+  home: T5/12-hasse-minkowski/07-lhmk-failure
+  prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]

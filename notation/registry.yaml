@@ -3035,6 +3035,8 @@ symbols:
     concept: little-o-at-point
     volume: N1
     local:
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the class of (u^2 - 1)/8 modulo 2 for a unit u of Z_2, as o(u)'
       - meaning: the number of partitions of n into an odd number of distinct parts, as o(n)
         scope: D11
       - scope: T5/11-hilbert-symbol
@@ -3336,6 +3338,8 @@ symbols:
     concept: euclidean-distance
     volume: N2
     local:
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the discriminant of a nondegenerate quadratic form Q over the rational numbers, a class in Q^*/Q^{*2}, as d(Q)'
       - scope: P4/04-mixing-first-look
         meaning: 'the largest total variation distance d(t) of the law of X_t to the stationary law; \bar d(t) is that between two starts'
       - meaning: the distance between two vertices of a graph, the length of a shortest path
@@ -5166,6 +5170,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: T5/12-hasse-minkowski
+        meaning: 'the class of (u - 1)/2 modulo 2 for a unit u of Z_2, as e(u)'
       - meaning: the chosen leader of the coset with the syndrome s, as e(s)
         scope: D5/02-linear-codes
       - scope: A7/09-hilbert-samuel
@@ -13892,6 +13898,13 @@ symbols:
     local:
       - scope: A9/12-weyl-character-formula
         meaning: the sign of an element w of the Weyl group, its determinant on E, as \varepsilon(w)
+  # T5 Chapter 12
+  - latex: '\varepsilon_{.}(.)'
+    meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
+    volume: T5
+  - latex: '\mathbb{Q}_\infty'
+    meaning: 'the field of the real numbers, as the completion of the rational numbers at the place \infty'
+    volume: T5
   - latex: '\mathsf A_{a,b}'
     meaning: the quaternion algebra over K with i^2 = a and j^2 = b
     volume: T5
