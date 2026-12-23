@@ -38,7 +38,7 @@ Part 3 explains the name. For a set $x = \{x\}$ the relation $\in$ on $\{x\}$ is
 ZF without the axiom of foundation proves each axiom of ZF, relativized to $\mathrm{WF}$. If we add the axiom of choice to the theory, it proves the axiom of choice in $\mathrm{WF}$ too.
 :::
 
-This is a scheme, by the first meaning of Section 1.2: $\mathrm{WF}$ is not a set.
+This is a schema, by the first meaning of Section 1.2: $\mathrm{WF}$ is not a set.
 
 ::: proof
 $\mathrm{WF}$ is a transitive class, so we use the tests of @prop:absm-axiom-tests. The parts 2 to 6 and 8 of that proposition, extensionality in part 1, and the first sentence of part 7 do not use foundation in $\mathbf{V}$. These are the parts that we use. In each case the set that we need is a subset of $\mathrm{WF}$, and so it is an element of $\mathrm{WF}$ by part 2 of @lem:absm-wf.

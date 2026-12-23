@@ -25,7 +25,7 @@ $$ \exists y\, \Bigl( y \in M \wedge \forall z\, \bigl( z \in M \to ( z \in y \l
 
 ::: answer chk:absm-delta-zero
 1. "$z = x \cap y$" is $\forall u \in z\ (u \in x \wedge u \in y) \wedge \forall u \in x\ (u \in y \to u \in z)$. "$x$ is a singleton" is $\exists y \in x\ \forall u \in x\ (u = y)$.
-2. The statement "there is a bijection $f$ from $x$ onto $y$" is $\Sigma_1$, as "$f$ is a bijection from $x$ onto $y$" is $\Delta_0$. So it is upward absolute. It is not absolute, so by @cor:absm-sigma-one it is not $\Pi_1$ in ZFC: a countable transitive model $M$ contains infinite sets that are equinumerous in $\mathbf{V}$ and not in $M$, as $\omega$ and $\omega_1^M$.
+2. The statement "there is a bijection $f$ from $x$ onto $y$" is $\Sigma_1$, as "$f$ is a bijection from $x$ onto $y$" is $\Delta_0$. So it is upward absolute. It is not absolute, so by @cor:absm-sigma-one it is not equivalent to a $\Pi_1$ formula in ZFC, if there is a countable transitive model of ZFC: a countable transitive model $M$ contains infinite sets that are equinumerous in $\mathbf{V}$ and not in $M$, as $\omega$ and $\omega_1^M$.
 3. Yes. "$\alpha$ is a cardinal" is $\Pi_1$. If a function $f \in M$ maps an element of $\alpha$ onto $\alpha$, then $f \in N$, and it does the same there. So the statement goes down from $N$ to $M$.
 :::
 
@@ -38,7 +38,7 @@ $$ \{(0, 0), \ (1, 1), \ (\{1\}, 2), \ (\{\{1\}\}, 3), \ (x, 4)\} . $$
 
 ::: answer chk:absm-well-founded-sets
 1. $\emptyset$ is in $\mathrm{WF}$. Also $a \cap b$ is empty, since $b \ne a$, so it is in $\mathrm{WF}$. The set $a$ is not: $\{a, b\}$ has no $\in$-minimal element, since $b \in a$ and $a \in b$. The set $\{a, 1\}$ has the element $a \notin \mathrm{WF}$, and $\mathrm{WF}$ is transitive. So $\{a, 1\}$ is not in $\mathrm{WF}$.
-2. In part 2 of @lem:absm-wf, where the ranks of the elements of $x$ must form a set. All steps of the proof use that part. Replacement is needed also for the definition of the stages $V_\alpha$ by recursion on all ordinals.
+2. In part 2 of @lem:absm-wf, where the ranks of the elements of $x$ must form a set. The steps for separation, pairing, union, power set, replacement and choice use that part. Replacement is needed also for the definition of the stages $V_\alpha$ by recursion on all ordinals.
 3. We need a theory $T$ that proves each axiom of ZF in $V_\alpha$. For one $\alpha$ and all axioms, ZF without foundation does not prove that there is such a stage, if it is consistent. Such a proof would give the consistency of ZF, against Gödel's second theorem.
 :::
 
@@ -69,7 +69,7 @@ $$ \{(0, 0), \ (1, 1), \ (\{1\}, 2), \ (\{\{1\}\}, 3), \ (x, 4)\} . $$
 :::
 
 ::: solution exr:absm-code
-The code of $\{1\}$ is 2, so the code of $\{0, \{1\}\}$ is $2^0 + 2^2 = 5$. For the other direction, $20 = 2^4 + 2^2$. The code 2 belongs to $\{1\}$, and the code $4 = 2^2$ belongs to $\{\{1\}\}$. So 20 is the code of $\{\{1\}, \{\{1\}\}\}$. None of the two sets is transitive: both have the element $\{1\}$, and $1$ is not an element of them.
+The code of $\{1\}$ is 2, so the code of $\{0, \{1\}\}$ is $2^0 + 2^2 = 5$. For the other direction, $20 = 2^4 + 2^2$. The code 2 belongs to $\{1\}$, and the code $4 = 2^2$ belongs to $\{\{1\}\}$. So 20 is the code of $\{\{1\}, \{\{1\}\}\}$. Neither of the two sets is transitive: both have the element $\{1\}$, and $1$ is not an element of them.
 :::
 
 ::: solution exr:absm-natural
@@ -87,7 +87,7 @@ Such a set cannot be finite and nonempty. Let $a$ be an element of the largest r
 :::
 
 ::: solution exr:absm-onto
-"$f$ is a function" is $\Delta_0$ by @prop:absm-basic-notions. The domain and the range need three bounds for each coordinate. The rest of the formula says that each pair in $f$ goes from $a$ to $b$, that each $x \in a$ has a value, and that each $y \in b$ is a value:
+"$f$ is a function" is $\Delta_0$ by @prop:absm-basic-notions. In general, a coordinate of a pair in $f$ needs three bounds. The rest of the formula says that each pair in $f$ goes from $a$ to $b$, that each $x \in a$ has a value, and that each $y \in b$ is a value:
 $$ \forall p \in f\ \exists x \in a\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall x \in a\ \exists p \in f\ \exists y \in b\ (p = (x, y)) \ \wedge\ \forall y \in b\ \exists p \in f\ \exists x \in a\ (p = (x, y)) . $$
 Here the bounds are $a$ and $b$, since all three sets are given.
 
@@ -152,7 +152,7 @@ There are 111 such sets. By the number of elements they are:
 |---|---|---|---|---|---|---|
 | sets | 1 | 1 | 2 | 9 | 24 | 74 |
 
-Extensionality and foundation are true in all 111 sets. Separation is true in 15, union in 107, choice in 6, and replacement only in $\{0\}$. Pairing, power set and infinity are true in none. This agrees with @prop:absm-finite-models.
+Extensionality and foundation are true in all 111 sets. Separation is true in 15, union in 107, choice in 6, and replacement only in $\{0\}$. Here choice is the form with a choice function. The form for disjoint families is true in 107 of the sets. Pairing, power set and infinity are true in none. This agrees with @prop:absm-finite-models.
 
 The set $\{0\}$ satisfies the most axioms, six of the nine. The set $\{0, 1\}$ comes next with five: it lacks replacement. The function `TestSmall` in the package `examples/F9/models` checks these numbers.
 :::
@@ -176,13 +176,13 @@ The first `rw` step unfolds the pair. The next three steps give the maximum of $
 1. Let $E$ be well-founded. As extensionality is in $\Lambda$, Mostowski's theorem gives an isomorphism $\pi$ from $(M, E)$ onto $(N, \in)$ with $N$ transitive. In $(N, \in)$ the element $\pi(\omega^M)$ satisfies the formula "$x$ is a limit ordinal, and no element of $x$ is a limit ordinal". This formula is $\Delta_0$, so it is true in $\mathbf{V}$, and $\pi(\omega^M) = \omega$. So $\pi$ is an isomorphism from the set of the $n$ with $n \mathrel{E} \omega^M$ onto $\omega$.
 2. We add a new constant $c$ to the language. Let $T$ be $\Lambda$ with the sentence $c \in \omega$ and the sentences $c \ne n$ for $n = 0, 1, 2, \dots$, where we write out the definition of the number $n$. By @thm:absm-ctm, $\Lambda$ has a transitive model $M_0$. A finite part of $T$ has only finitely many of the sentences $c \ne n$. We get a model of it from $M_0$, if we give $c$ a large natural number as its value. By the compactness theorem (@thm:lsk-compactness), $T$ has a model $(M, E)$.
 
-   Let $n^M$ be the element that $(M, E)$ takes for $n$, and let $h$ be an isomorphism from the numbers of $M$ onto $\omega$. $\Lambda$ proves that the elements of $n$ are $0, \dots, n-1$. By induction on $n$ this gives $h(n^M) = n$. So the elements $n^M$ take all values in $\omega$. But $c^M \mathrel{E} \omega^M$, and $c^M$ differs from each $n^M$, so $h(c^M)$ has no place. This is a contradiction. So $M$ has the wrong natural numbers, and by part 1 the relation $E$ is not well-founded.
+   Let $n^M$ be the element that $(M, E)$ takes for $n$. Suppose that $M$ does not have the wrong natural numbers, and let $h$ be an isomorphism from the numbers of $M$ onto $\omega$. $\Lambda$ proves that the elements of $n$ are $0, \dots, n-1$. By induction on $n$ this gives $h(n^M) = n$. So the elements $n^M$ take all values in $\omega$. But $c^M \mathrel{E} \omega^M$, and $c^M$ differs from each $n^M$, so $h(c^M)$ has no place. This is a contradiction. So $M$ has the wrong natural numbers, and by part 1 the relation $E$ is not well-founded.
 :::
 
 ::: solution exr:absm-inaccessible-ctm
 Let $\kappa$ be inaccessible. By @thm:cum-inaccessible-model, $(V_\kappa, \in)$ is a model of ZFC. By @thm:lsk-downward there is a countable $N$ with $(N, \in) \preccurlyeq (V_\kappa, \in)$. All axioms of ZFC are true in $N$. The relation $\in$ is well-founded on $N$, and it is extensional there. The collapse of $N$ is a countable transitive set $M$ that is isomorphic to $(N, \in)$. So all axioms of ZFC are true in $M$.
 
-The second step takes one set $N$ for all formulas at the same time. So "all axioms of ZFC are true in $V_\kappa$" must be one sentence, about satisfaction in the set $V_\kappa$. A scheme with one theorem for each axiom is not enough here: it gives a model for each finite list, but no $N$ for all axioms. The same proof works from any $\alpha$ such that $V_\alpha$ is a model of ZFC.
+The second step takes one set $N$ for all formulas at the same time. So "all axioms of ZFC are true in $V_\kappa$" must be one sentence, about satisfaction in the set $V_\kappa$. A schema with one theorem for each axiom is not enough here: it gives a model for each finite list, but no $N$ for all axioms. The same proof works from any $\alpha$ such that $V_\alpha$ is a model of ZFC.
 :::
 
 ::: solution exr:absm-least-model

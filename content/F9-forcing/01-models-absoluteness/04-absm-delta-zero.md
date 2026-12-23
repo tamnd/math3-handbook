@@ -30,7 +30,7 @@ F2 has the same notion for arithmetic, with $x < y$ as the bound (@def:pa-delta-
 Let $M$ be a transitive class and $\varphi$ a $\Delta_0$ formula. Then $\varphi$ is absolute for $M$.
 :::
 
-This is a scheme, one theorem for each $\varphi$. Its proof uses no axiom about sets.
+This is a schema, one theorem for each $\varphi$. Its proof uses no axiom about sets.
 
 ::: proof
 We use induction on $\varphi$. An atomic formula is equal to its relativization. If $\varphi$ and $\psi$ are absolute for $M$, then so are $\neg \varphi$, $\varphi \wedge \psi$ and the other combinations, since relativization keeps the connectives.

@@ -16,7 +16,7 @@ Section 1.1 asks it for $V_4$. Section 1.2 says what "true in $M$" means, and ho
 
 After this chapter you can:
 
-- relativize a formula to a class, and tell a scheme of theorems from one theorem;
+- relativize a formula to a class, and tell a schema of theorems from one theorem;
 - turn a class model into a proof of relative consistency;
 - test each axiom of ZFC in a transitive class, and in $H(\kappa)$;
 - show that a notion is absolute with a $\Delta_0$ formula or with a recursion, and give notions that are not absolute;

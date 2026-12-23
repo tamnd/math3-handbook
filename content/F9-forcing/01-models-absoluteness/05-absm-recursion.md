@@ -15,10 +15,10 @@ Let $R$ be a well-founded and set-like relation on a class $A$, and let $G$ be a
 
 1. ZF without the power set axiom proves: there is exactly one class function $F$ with domain $A$ such that
 $$ F(x) = G(x, F \restriction \operatorname{pred}_R(x)) \quad \text{for each } x \in A . $$ {#eq:absm-recursion}
-2. Let $M$ be a transitive class in which the axioms of ZF without the power set axiom are true. Suppose that $A$, $R$ and $G$ are absolute for $M$, and that $\operatorname{pred}_R(x) \in M$ for each $x \in A \cap M$. Then $F$ is absolute for $M$: for each $x \in A \cap M$ we have $F(x) \in M$ and $F^M(x) = F(x)$.
+2. Let $M$ be a transitive class in which the axioms of ZF without the power set axiom are true. Suppose that $A$, $R$ and $G$ are given by formulas with parameters in $M$ and are absolute for $M$, and that $\operatorname{pred}_R(x) \in M$ for each $x \in A \cap M$. Then $F$ is absolute for $M$: for each $x \in A \cap M$ we have $F(x) \in M$ and $F^M(x) = F(x)$.
 :::
 
-The function $F^M$ in part 2 is the function that $M$ gets when it reads part 1 for itself. That $G$ is absolute means also that $G(x, s) \in M$ for $x, s \in M$, by @def:absm-absolute.
+The function $F^M$ in part 2 is the function that $M$ gets when it reads part 1 for itself. That $G$ is absolute means also that $G(x, s) \in M$ for $x, s \in M$, by @def:absm-absolute. The parameters must be in $M$, since $M$ uses these formulas in its own cases of replacement. On a first reading, skip the proof of part 1 and read part 2.
 
 ::: proof
 *Part 1.* We say that a set $d \subseteq A$ is *closed* if $\operatorname{pred}_R(y) \subseteq d$ for each $y \in d$. An *approximation* is a function $s$ whose domain $d$ is a closed set and which has $s(y) = G(y, s \restriction \operatorname{pred}_R(y))$ for each $y \in d$.
@@ -27,7 +27,7 @@ The function $F^M$ in part 2 is the function that $M$ gets when it reads part 1 
 
 *Each $x \in A$ is in a closed set.* Let $d_0 = \{x\}$ and $d_{n+1} = \bigcup \{\operatorname{pred}_R(y) : y \in d_n\}$. These sets exist by replacement, union and recursion on $\omega$, and $\operatorname{cl}(x) = \bigcup_{n} d_n$ is closed. It is the least closed set that contains $x$.
 
-*Each $x \in A$ is in the domain of an approximation.* Suppose that this is false for $x$. Let $X$ be the set of the $y \in \operatorname{cl}(x)$ that are in the domain of no approximation. It contains $x$, so it has an $R$-minimal element $y$. Each $z \in \operatorname{pred}_R(y)$ is in $\operatorname{cl}(x)$ and not in $X$, so there is an approximation with $z$ in its domain. Its restriction $s_z$ to $\operatorname{cl}(z)$ is an approximation too, and it is the only one with the domain $\operatorname{cl}(z)$. By replacement and union, $s = \bigcup \{s_z : z \in \operatorname{pred}_R(y)\}$ is a set. The functions $s_z$ agree where two of them are defined, so $s$ is an approximation, and $\operatorname{pred}_R(y) \subseteq \operatorname{dom} s$. We have $y \notin \operatorname{dom} s$, so $s \cup \{(y, G(y, s \restriction \operatorname{pred}_R(y)))\}$ is a function. It is an approximation with $y$ in its domain, and this is a contradiction.
+*Each $x \in A$ is in the domain of an approximation.* Suppose that this is false for $x$. Let $X$ be the set of the $y \in \operatorname{cl}(x)$ that are in the domain of no approximation. It contains $x$, so it has an $R$-minimal element $y$. Each $z \in \operatorname{pred}_R(y)$ is in $\operatorname{cl}(x)$ and not in $X$, so there is an approximation with $z$ in its domain. Its restriction $s_z$ to $\operatorname{cl}(z)$ is an approximation too, and it is the only one with the domain $\operatorname{cl}(z)$. By replacement and union, $s = \bigcup \{s_z : z \in \operatorname{pred}_R(y)\}$ is a set. The functions $s_z$ agree where two of them are defined, so $s$ is an approximation, and $\operatorname{pred}_R(y) \subseteq \operatorname{dom} s$. We have $y \notin \operatorname{dom} s$, since $y$ is in the domain of no approximation. So $s \cup \{(y, G(y, s \restriction \operatorname{pred}_R(y)))\}$ is a function. It is an approximation with $y$ in its domain, and this is a contradiction.
 
 So we can define $F(x) = v$ by the formula
 $$ \exists s\ (s \text{ is an approximation} \wedge x \in \operatorname{dom} s \wedge s(x) = v) . $$ {#eq:absm-recursion-formula}

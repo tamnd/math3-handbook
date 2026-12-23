@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The relativization $\varphi^M$ bounds each quantifier of $\varphi$ by $M$ (@def:absm-relativization). For a set $M$ and one formula it agrees with satisfaction in $(M, \in)$ (@lem:absm-two-readings). For a proper class, "$M$ is a model of ZFC" is a scheme.
+- The relativization $\varphi^M$ bounds each quantifier of $\varphi$ by $M$ (@def:absm-relativization). For a set $M$ and one formula it agrees with satisfaction in $(M, \in)$ (@lem:absm-two-readings). For a proper class, "$M$ is a model of ZFC" is a schema.
 - If a theory $T$ proves that a class $N$ is not empty and satisfies each axiom of $S$, then a contradiction in $S$ gives one in $T$ (@thm:absm-relative-consistency).
 - In a transitive class extensionality and foundation are true. Each other axiom asks if certain sets are in the class (@prop:absm-axiom-tests).
 - For regular uncountable $\kappa$, $H(\kappa)$ is a model of ZFC without the power set axiom (@thm:absm-h-kappa). It is a model of ZFC exactly if $\kappa$ is inaccessible (@prop:absm-h-kappa-power).

@@ -36,7 +36,7 @@ Prove that $H(\omega) = V_\omega$. Which axiom of ZFC is false in this set?
 :::
 
 ::: exercise exr:absm-h-omega-one {level=2}
-Prove that $|H(\omega_1)| = 2^{\aleph_0}$. For the upper bound, code $x \in H(\omega_1)$ by a relation on $\omega$ that is isomorphic to $\in$ on $\{x\} \cup \operatorname{TC}(x)$.
+Prove that $|H(\omega_1)| = 2^{\aleph_0}$. For the upper bound, take a function $f$ from $\omega$ onto $\{x\} \cup \operatorname{TC}(x)$ with $f(0) = x$, and code $x \in H(\omega_1)$ by the relation $\{(m, n) : f(m) \in f(n)\}$ on $\omega$.
 :::
 
 ::: exercise exr:absm-v-omega-one {level=2}
@@ -84,7 +84,7 @@ Show that if there is an inaccessible cardinal, then there is a countable transi
 :::
 
 ::: exercise exr:absm-least-model {level=3}
-Let $\alpha$ be the least ordinal such that $V_\alpha$ is a model of ZFC. Prove that $\operatorname{cf}(\alpha) = \omega$. If the cofinality is larger, build ordinals $\beta_0 < \beta_1 < \cdots$ below $\alpha$ such that $V_\beta \preccurlyeq V_\alpha$ for their supremum $\beta$.
+Suppose that some $V_\alpha$ is a model of ZFC, and let $\alpha$ be the least such ordinal. Prove that $\operatorname{cf}(\alpha) = \omega$. If the cofinality is larger, build ordinals $\beta_0 < \beta_1 < \cdots$ below $\alpha$ such that $V_\beta \preccurlyeq V_\alpha$ for their supremum $\beta$.
 :::
 
 ::: exercise exr:absm-quine-atom {level=4 source=rieger1957}
@@ -96,3 +96,10 @@ We work in ZF and build a world with a set $x = \{x\}$. Let $F$ be the class fun
 4. Prove $\sigma^E$ for infinity. If choice is true, prove it for $E$ in the form for disjoint families.
 5. Conclude: if ZF is consistent, then ZF without foundation is consistent with the sentence $\exists x\, (x = \{x\})$.
 :::
+
+## Talk about it
+
+- Explain to a friend how a countable set can say that the real line is uncountable. Which function does it miss?
+- Which notions of your daily mathematics are absolute, and which are not? Sort ten of them.
+- *Teach it.* Show with $V_4$ why extensionality is true in a transitive set, and why pairing fails.
+- Project: Draw the transitive sets with at most 4 elements, and mark which axioms are true in each of them.

@@ -20,7 +20,7 @@ Let $\Lambda$ be a set of sentences of set theory. A **countable transitive mode
 Let $\varphi_1, \dots, \varphi_n$ be sentences that ZFC proves. Then ZFC proves: there is a countable transitive set $M$ in which $\varphi_1, \dots, \varphi_n$ are true.
 :::
 
-This is again a scheme, with one theorem of ZFC for each finite list. @fig:absm-ctm shows the three steps of the proof.
+This is again a schema, with one theorem of ZFC for each finite list. @fig:absm-ctm shows the three steps of the proof.
 
 ::: figure fig:absm-ctm {fig=f9-absm-ctm width=0.95}
 The three steps. Left: a stage $V_\beta$ in which the list is true. Middle: a countable elementary submodel $N$ of $V_\beta$. It has gaps, so it is not transitive. Right: the collapse closes the gaps and gives the countable transitive set $M$. The dashed lines show where three points of $N$ go.
@@ -107,7 +107,7 @@ Let $M$ be a countable transitive set in which the axioms of ZF hold, or a finit
 
 ## Why not all axioms at one time?
 
-That there is one model for all axioms of ZFC is a single sentence, by Section 1.2. ZFC does not prove it.
+That there is one model for all axioms of ZFC is a single sentence, by Section 1.2. If ZFC is consistent, it does not prove it.
 
 ::: proposition prop:absm-no-model (No proof of a model of ZFC)
 If ZFC is consistent, then ZFC does not prove that there is a set $M$ with a relation $E$ such that $(M, E)$ is a model of ZFC.
@@ -117,7 +117,7 @@ If ZFC is consistent, then ZFC does not prove that there is a set $M$ with a rel
 If a theory has a model, then it is consistent, and ZFC proves this fact. So a proof of the existence of a model of ZFC gives a proof of $\mathrm{Con}(\text{ZFC})$ in ZFC. By Gödel's second theorem (@thm:inc-second), ZFC is then inconsistent. That theorem is stated for theories in the language of arithmetic. It applies to ZFC through the arithmetical sentences that ZFC proves about $\omega$, as in @cor:cum-not-finite.
 :::
 
-A transitive model asks for more than consistency. If ZFC is consistent, it has a model $(M, E)$ by @thm:henk-completeness, but $E$ need not be well-founded. With an inaccessible cardinal there is a countable transitive model of all of ZFC (@exr:absm-inaccessible-ctm).
+A transitive model asks for more than consistency. If ZFC is consistent, it has a model $(M, E)$ by @thm:henk-model-existence, but $E$ need not be well-founded. With an inaccessible cardinal there is a countable transitive model of all of ZFC (@exr:absm-inaccessible-ctm).
 
 ## What "let $M$ be a countable transitive model of ZFC" means
 

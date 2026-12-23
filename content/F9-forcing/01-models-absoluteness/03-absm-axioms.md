@@ -54,7 +54,7 @@ The set $V_4$ has 16 elements, the subsets of $V_3$, and it is transitive.
 - Infinity is false.
 - Choice is false. The set $A = \{\{1\}\}$ is in $V_4$, and its choice function is $\{(\{1\}, 1)\}$. The pair $(\{1\}, 1)$ has rank 4, so it is not even in $V_4$.
 
-Another form of choice asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The two forms are equivalent only if there are enough ordered pairs.
+Another form of choice asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The proof that the two forms are equivalent needs ordered pairs, and $V_4$ has too few of them.
 :::
 
 @fig:absm-axiom-table collects the answers for five sets. The columns of $V_\omega$, $V_{\omega + \omega}$ and $V_\kappa$ are in F3: @thm:zfc-hf-model, @prop:cum-zermelo-model and @thm:cum-inaccessible-model. The column of $H(\omega_1)$ is the next topic.
@@ -105,7 +105,7 @@ Write $H$ for $H(\kappa)$. It is a nonempty transitive set, so we can use @prop:
 *Choice.* Let $A \in H$ be a set of nonempty sets. By choice in $\mathbf{V}$ there is a choice function $f$ for $A$. It is a set of pairs $(X, f(X))$ with $X \in A$ and $f(X) \in X$. Both coordinates are in $H$, so each pair is in $H$ by the step for pairing, used twice. Also $|f| = |A| < \kappa$. So $f \in H$.
 :::
 
-The proof uses that $\kappa$ is regular for replacement and for choice. As $H(\kappa)$ is a set, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
+The proof uses part 3 of the lemma, and so that $\kappa$ is regular, for pairing, replacement and choice. Only replacement needs it, as the next example shows. As $H(\kappa)$ is a set, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
 
 ::: example ex:absm-h-singular (A singular cardinal)
 Let $\kappa = \aleph_\omega$, which has cofinality $\omega$. Parts 1 and 2 of the lemma still hold. The set $\{\omega_n : n \in \omega\}$ is a countable subset of $H(\aleph_\omega)$. Its transitive closure contains each $\omega_n$ as a subset, so it has size $\aleph_\omega$, and the set is not in $H(\aleph_\omega)$. But the function $n \mapsto \omega_n$ can be defined in $H(\aleph_\omega)$, since this set contains each bijection between ordinals below $\aleph_\omega$ and so has the correct cardinals. So replacement is false in $H(\aleph_\omega)$. The other axioms, except perhaps power set, are true. For pairing and choice, count the elements of $\operatorname{TC}(\{a, b\})$ and of $\operatorname{TC}(f)$.
@@ -124,10 +124,10 @@ Let the axiom be true in $H(\kappa)$, and let $\mu < \kappa$ be a cardinal. Then
 
 Conversely, let $\kappa$ be inaccessible, and let $A \in H(\kappa)$. Each subset of $A$ is in $H(\kappa)$, and there are $2^{|A|} < \kappa$ of them. So $\mathcal{P}(A) \in H(\kappa)$ by part 3 of @lem:absm-h-kappa.
 
-It remains to show that $V_\kappa \subseteq H(\kappa)$ for an inaccessible $\kappa$. If $x \in V_\kappa$, then $x \in V_\alpha$ for some $\alpha < \kappa$, and $\operatorname{TC}(x) \subseteq V_\alpha$, since $V_\alpha$ is transitive. In the proof of @thm:cum-inaccessible-model we saw that $|V_\alpha| < \kappa$. So $x \in H(\kappa)$.
+It remains to show that $V_\kappa \subseteq H(\kappa)$ for an inaccessible $\kappa$. If $x \in V_\kappa$, then $x \in V_\alpha$ for some $\alpha < \kappa$, and $\operatorname{TC}(x) \subseteq V_\alpha$, since $V_\alpha$ is transitive. In F3 we saw, just before @thm:cum-inaccessible-model, that $|V_\alpha| < \kappa$. So $x \in H(\kappa)$.
 :::
 
-For singular $\kappa$ the last sentence is false in general. @exr:absm-least-model finds a $\kappa$ of cofinality $\omega$ for which $V_\kappa$ is a model of ZFC.
+For singular $\kappa$ the last sentence can be false. If some stage $V_\alpha$ is a model of ZFC, then the least such $\alpha$ is a cardinal $\kappa$ of cofinality $\omega$ (@exr:absm-least-model), and $H(\kappa) = V_\kappa$, since $|V_\beta| < \kappa$ for each $\beta < \kappa$.
 
 ::: check chk:absm-axioms
 1. Let $M = \{0, 1, 2, \dots\} = \omega$. Which of the axioms of pairing, union and separation are true in $M$?

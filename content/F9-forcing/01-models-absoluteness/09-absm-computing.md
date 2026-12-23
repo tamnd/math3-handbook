@@ -36,7 +36,7 @@ Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$, about on
 ## An evaluator for formulas
 
 ::: algorithm alg:absm-evaluate (Truth of a formula in a finite set)
-Input: a finite transitive set $M$, a formula $\varphi$, and a table $a$ with a value in $M$ for each free variable of $\varphi$. Output: the truth value of $\varphi^M$ at $a$.
+Input: a finite transitive set $M$, a formula $\varphi$ in which no variable is bound twice or is both free and bound, and a table $a$ with a value in $M$ for each free variable of $\varphi$. Output: the truth value of $\varphi^M$ at $a$.
 
 1. If $\varphi$ is $x \in y$ or $x = y$: look up $a(x)$ and $a(y)$, and compare.
 2. If $\varphi$ is $\neg \psi$ or $\psi \wedge \chi$: evaluate the parts and combine the results.
@@ -73,7 +73,9 @@ The line for `ExistsIn` shows @thm:absm-delta-zero at work. If `m` is transitive
 ::: example ex:absm-evaluate (Which of the 16 sets are ordered pairs?)
 We evaluate "$z$ is an ordered pair" for each of the 16 elements of $V_4$. The answer is true for the codes 2, 4, 10 and 12. They are
 $$ (0, 0) = \{1\}, \quad (1, 1) = \{\{1\}\}, \quad (0, 1) = \{1, 2\}, \quad (1, 0) = \{\{1\}, 2\} . $$
-The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The bounded formula of @prop:absm-basic-notions looks at 1251 atomic formulas in the 16 cases together. The formula $\exists x\, \exists y\ (z = (x, y))$, in which $x$ and $y$ run over all of $V_4$, looks at 8850.
+The program does the evaluation twice, in $V_4$ and in the least transitive set that contains $z$, and gets the same answers. The program uses the bounded formula
+$$ \exists u \in z\ \exists x \in u\ \exists v \in z\ \exists y \in v\ \exists p \in z\ \bigl( p = \{x\} \wedge \exists q \in z\ (q = \{x, y\} \wedge z = \{p, q\}) \bigr) . $$
+It looks at 1251 atomic formulas in the 16 cases together. If we replace the first four quantifiers by $\exists x\, \exists y$, where $x$ and $y$ run over all of $V_4$, it looks at 8850.
 :::
 
 ## The axioms in finite sets
