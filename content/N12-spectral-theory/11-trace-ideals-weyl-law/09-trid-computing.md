@@ -18,7 +18,7 @@ b8 := 8 * beta
 return beta - (mu-1)/b8 - 4*(mu-1)*(7*mu-31)/(3*b8*b8*b8)
 ```
 
-Each order loses its top zero, since the last bracket is open above, so the top moves down by about $\pi$. Since $j_{m,1} > m$, orders up to $x$ are needed, and the margin $2\pi(x + 4)$ in step 2 covers the loss. The test checks $j_{0,1}$ and $j_{1,1}$ to $10^{-9}$, and $|J_m| < 10^{-12}$ at the zeros for $m \le 20$. With $\lambda = 9000$ it returns more than $2000$ eigenvalues, with $\lambda_{2000} = \lambda_{2001} = 8161.13$, so a cut at $2000$ splits a double pair. At this $\lambda$ Weyl's law with the term of Ivrii gives $N(\lambda) \approx \lambda/4 - \sqrt\lambda/2 = 1995$.
+Each order loses its top zero, since the last bracket is open above, so the top moves down by a little more than $\pi/2$. Since $j_{m,1} > m$, orders up to $x$ are needed, and the margin $2\pi(x + 4)$ in step 2 covers the loss. The test checks $j_{0,1}$ and $j_{1,1}$ to $10^{-9}$, and $|J_m| < 10^{-12}$ at the zeros for $m \le 20$. With $\lambda = 9000$ it returns more than $2000$ eigenvalues, with $\lambda_{2000} = \lambda_{2001} = 8161.13$, so a cut at $2000$ splits a double pair. At this $\lambda$ Weyl's law with the term of Ivrii gives $N(\lambda) \approx \lambda/4 - \sqrt\lambda/2 = 1995$.
 
 For a planar domain with a smooth boundary, $\operatorname{tr} e^{t\Delta_U} = \frac{A}{4\pi t} - \frac{L}{8\sqrt{\pi t}} + c + o(1)$ with the area $A$ and the length $L$ of the boundary, and $c = \frac16$ for a domain without holes. A least squares fit on a window of times recovers $A$, $L$ and $c$.
 

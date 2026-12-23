@@ -14,7 +14,7 @@ N13 develops complex interpolation, the tool behind @thm:trid-kss, and the inter
 
 ## Other books
 
-Simon [@simon2005], Chapters 1 to 4, treats the Schatten classes, the trace and the operators $f(x) g(-i\nabla)$ in full. Reed and Simon [@reedsimon1978] give Weyl's law in Section XIII.15 and the Birman-Schwinger bound in Section XIII.3. Frank, Laptev and Weidl [@franklaptevweidl2022], Chapters 3 and 4, treat the Berezin-Li-Yau inequality and the Cwikel-Lieb-Rozenblum bound with their sharp constants. Lieb and Loss [@liebloss2001], Chapter 12, use the Birman-Schwinger principle.
+Simon [@simon2005], Chapters 1 to 4, treats the Schatten classes, the trace and the operators $f(x) g(-i\nabla)$ in full. Reed and Simon [@reedsimon1978] give Weyl's law in Section XIII.15 and the Birman-Schwinger bound in Section XIII.3. Frank, Laptev and Weidl [@franklaptevweidl2022], Chapters 3 and 4, treat the Berezin-Li-Yau inequality and the Cwikel-Lieb-Rozenblum bound with explicit constants. Lieb and Loss [@liebloss2001], Chapter 12, use the Birman-Schwinger principle.
 
 ## Mathlib
 

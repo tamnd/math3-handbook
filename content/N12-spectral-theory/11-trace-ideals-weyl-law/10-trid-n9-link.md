@@ -14,4 +14,4 @@ The proof of @thm:trid-weyl-law uses only the Dirichlet side: cubes inside $U$ f
 | upper bound | Neumann cubes | heat kernel domination |
 | remainder | from the boundary cubes | in the trace only |
 
-The table in @ex:psv-count shows the counting functions of the square and the disk, and @sec:trid-computing computes the same eigenvalues from the trace.
+The table in @ex:psv-count shows the counting functions of the square and the disk, and @sec:trid-computing computes the trace from the same eigenvalues.
