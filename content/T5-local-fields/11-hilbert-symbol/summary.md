@@ -18,10 +18,12 @@ title: Summary
 | $\langle a_1, \dots, a_n \rangle$ | the diagonal form $a_1x_1^2 + \dots + a_nx_n^2$ | @sec:lqfm-forms |
 | $d(Q)$ | the discriminant, a class in $K^\times/K^{\times 2}$ | @sec:lqfm-forms |
 | $Q \perp Q'$ | the orthogonal sum | @sec:lqfm-forms |
-| $H$, $H^m$ | the hyperbolic form $xy$, and $m$ copies of it | @sec:lqfm-forms |
-| $(a, b)$, $(a, b)_v$ | the Hilbert symbol, and the symbol in $\mathbb{Q}_v$ | @sec:lqfm-symbol |
+| $H$ | the hyperbolic form $xy$; the form $H^m$ is the orthogonal sum of $m$ copies | @sec:lqfm-forms |
+| $(a, b)$ | the Hilbert symbol of $a, b \in K^\times$ | @sec:lqfm-symbol |
+| $(a, b)_v$ | the Hilbert symbol in $\mathbb{Q}_v$, for a prime $v$ or $v = \infty$ | @sec:lqfm-symbol |
 | $N_a$ | the group of norms from $K(\sqrt a)$ | @sec:lqfm-symbol |
-| $e(u)$, $o(u)$ | the exponents $\frac{u - 1}2$ and $\frac{u^2 - 1}8$ modulo $2$ | @sec:lqfm-formulas |
+| $e(u)$ | the class of $\frac{u - 1}2$ modulo $2$, for $u \in \mathbb{Z}_2^\times$ | @sec:lqfm-formulas |
+| $o(u)$ | the class of $\frac{u^2 - 1}8$ modulo $2$, for $u \in \mathbb{Z}_2^\times$ | @sec:lqfm-formulas |
 | $\varepsilon(Q)$ | the Hasse invariant | @sec:lqfm-hasse |
 | $\mathsf A_{a, b}$ | the quaternion algebra with $i^2 = a$ and $j^2 = b$ | @sec:lqfm-quaternion |
 
