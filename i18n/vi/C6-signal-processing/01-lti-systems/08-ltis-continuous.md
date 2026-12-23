@@ -1,7 +1,7 @@
 ---
 title: "Mạch điện"
 source: content/C6-signal-processing/01-lti-systems/08-ltis-continuous.md
-source_hash: "aa353cd6"
+source_hash: "0d5b0f3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với thời gian liên tục, một tín hiệu là một hàm $f(t)$, và tíc
 (a) Mạch gồm một điện trở và một tụ điện. (b) Đáp ứng của nó khi đầu vào nhảy từ $0$ lên $1$ tại thời điểm $0$, với $RC = 1$ ms, và các giá trị của hệ thức truy hồi @eq:ltis-rc-recursion ở tốc độ $8000$ mẫu mỗi giây. Các chấm nằm trên đường cong.
 :::
 
-::: proposition prop:ltis-rc (Mạch điện như một bộ lọc)
+::: proposition prop:ltis-rc (Mạch điện như một bộ lọc) {lean="none: Mathlib has no existence and uniqueness of bounded solutions of a linear differential equation with a piecewise continuous input, given by an integral against an exponential kernel"}
 Cho $u$ bị chặn và liên tục từng khúc trên $\mathbb{R}$. Trong các hàm $v$ liên tục và bị chặn, có đúng một hàm thỏa mãn @eq:ltis-rc tại mọi điểm mà $u$ liên tục, đó là
 $$ v(t) = \int_0^\infty h(s)\, u(t-s)\, ds, \qquad h(t) = \frac{1}{RC}\, e^{-t/RC} \ \text{ với } t > 0, \quad h(t) = 0 \ \text{ với } t < 0 . $$ {#eq:ltis-rc-response}
 Âm $u(t) = e^{2\pi i \xi t}$ cho $v = \hat h(\xi)\, u$ với
@@ -41,7 +41,7 @@ Vậy đáp ứng tần số là biến đổi Fourier của $h$ trên đường
 
 Bây giờ cho đầu vào không đổi giữa các mẫu, như khi một bộ chuyển đổi biến các số thành điện áp. Ta chỉ nhìn tụ điện tại các thời điểm $nT$.
 
-::: proposition prop:ltis-rc-sampled (Mạch điện là một bộ lọc đệ quy)
+::: proposition prop:ltis-rc-sampled (Mạch điện là một bộ lọc đệ quy) {lean="none: the recursion needs the solution formula of the circuit equation from prop:ltis-rc, which the Lean files do not state"}
 Cho $T > 0$ và $a = e^{-T/RC}$. Cho $v$ là một nghiệm liên tục của @eq:ltis-rc với một đầu vào có $u(t) = x[n]$ trên $[nT, (n+1)T)$. Khi đó với mọi $n$, ta có đẳng thức chính xác
 $$ v((n+1)T) = a\, v(nT) + (1 - a)\, x[n] . $$ {#eq:ltis-rc-recursion}
 :::

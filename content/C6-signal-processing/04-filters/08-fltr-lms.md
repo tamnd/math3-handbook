@@ -29,7 +29,7 @@ The program is `examples/C6/filters/lms.go`. One sample costs $2L + 1$ multiplic
 
 The analysis is clean if the pairs $(x_n, d[n])$ are independent for different $n$. For a real filter this is not true, since $x_n$ and $x_{n+1}$ share $L - 1$ samples. The result still describes small steps well.
 
-::: proposition prop:fltr-lms-mean (The mean of the taps)
+::: proposition prop:fltr-lms-mean (The mean of the taps) {lean="none: the mean of the LMS taps needs the independence of the data from the past taps and the expectation of a recursion of random vectors, which has no short proof from Mathlib"}
 Let the pairs $(x_n, d[n])$, $n \ge 0$, be independent with the same law, with finite second moments. Let $R = \mathbb{E}\, [x_n x_n^{\mathsf T}]$ be positive definite, and put $h^* = R^{-1}\, \mathbb{E}\, [d[n]\, x_n]$. For a fixed start $h_0$ the taps of @eq:fltr-lms satisfy
 $$ \mathbb{E}\, h_n - h^* = (I - \mu R)^n\, (h_0 - h^*) . $$ {#eq:fltr-lms-mean}
 So $\mathbb{E}\, h_n \to h^*$ for every start $h_0$ if and only if $0 < \mu < \frac{2}{\lambda_{\max}}$, where $\lambda_{\max}$ is the largest eigenvalue of $R$.

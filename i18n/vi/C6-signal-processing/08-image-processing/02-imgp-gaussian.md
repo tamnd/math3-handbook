@@ -1,14 +1,14 @@
 ---
 title: "Làm trơn"
 source: content/C6-signal-processing/08-image-processing/02-imgp-gaussian.md
-source_hash: "db347960"
+source_hash: "9a7374e5"
 translator: agent
 reviewed_by: ""
 ---
 
 Một bộ lọc làm trơn nên có các trọng số nào? Ta đòi hỏi hai tính chất. Bộ lọc phải là một tích, để nó chạy nhanh. Và nó không được ưu tiên hướng nào.
 
-::: theorem thm:imgp-gaussian (Tích và phép quay)
+::: theorem thm:imgp-gaussian (Tích và phép quay) {lean="none: the characterization of the Gaussian by product form and rotation invariance needs a functional equation for continuous functions on the plane, which has no short proof from Mathlib"}
 Cho $h \colon \mathbb{R}^2 \to \mathbb{R}$ liên tục và khả tích. Giả sử $h(x, y) = p(x) \, q(y)$ với hai hàm $p, q \colon \mathbb{R} \to \mathbb{R}$, và $h$ không thay đổi qua các phép quay quanh $0$. Khi đó $h = 0$, hoặc có $c \ne 0$ và $a > 0$ sao cho
 $$ h(x, y) = c \, e^{-a(x^2 + y^2)} . $$
 :::
@@ -32,7 +32,7 @@ Trong mặt phẳng, cho $G_s(x) = \frac{1}{2\pi s^2} e^{-|x|^2/(2s^2)}$ với $
 $$ G_{s_1} * G_{s_2} = G_{\sqrt{s_1^2 + s_2^2}} $$ {#eq:imgp-semigroup}
 theo @thm:ftr-convolution và @cor:ftr-injective, trước hết là hầu khắp nơi, rồi ở mọi nơi vì hai vế liên tục. Làm trơn lần lượt với độ rộng $3$ và $4$ chính là làm trơn với độ rộng $5$. Bình phương của các độ rộng cộng lại với nhau, nên $t = \frac12 s^2$ là một đồng hồ tự nhiên.
 
-::: proposition prop:imgp-scale-space (Phép làm trơn giải phương trình truyền nhiệt)
+::: proposition prop:imgp-scale-space (Phép làm trơn giải phương trình truyền nhiệt) {lean="none: the heat equation for the Gaussian smoothing needs differentiation under the integral sign on the plane and the limit as t tends to 0, which Mathlib does not give as a short proof"}
 Cho $f \colon \mathbb{R}^2 \to \mathbb{R}$ bị chặn và liên tục, và cho $u(x, t) = (G_s * f)(x)$ với $s = \sqrt{2t}$ và $t > 0$. Khi đó:
 
 1. $\frac{\partial u}{\partial t} = \Delta u$ với $t > 0$, và $u(x, t) \to f(x)$ khi $t \to 0$ với mọi $x$;

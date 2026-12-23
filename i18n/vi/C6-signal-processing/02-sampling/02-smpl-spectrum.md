@@ -1,7 +1,7 @@
 ---
 title: "Phổ của các mẫu"
 source: content/C6-signal-processing/02-sampling/02-smpl-spectrum.md
-source_hash: "b678311f"
+source_hash: "7598e7e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $f(t) = e^{-\pi t^2}$, hàm này là biến đổi của chính nó. Lấy h
 
 Với một tín hiệu $x$, ta viết $\hat x(\omega) = \sum_n x[n]\, e^{-in\omega}$, một hàm có chu kỳ $2\pi$. Các số $x[n]$ thuộc về các thời điểm $\frac nF$, nên sóng $e^{2\pi i \xi t}$ có các mẫu $e^{in\omega}$ với $\omega = \frac{2\pi \xi}{F}$. Tần số gấp $\xi = \frac F2$ ứng với $\omega = \pi$.
 
-::: theorem thm:smpl-spectrum (Phổ của các mẫu)
+::: theorem thm:smpl-spectrum (Phổ của các mẫu) {lean="none: Mathlib has the Poisson summation formula, but not the version for the samples of f with the given decay of f and its transform, nor the second part for band-limited functions"}
 Cho $F > 0$ và $x[n] = f(\frac nF)$.
 
 1. Cho $f$ liên tục, và giả sử cả $|f(t)|$ và $|\hat f(t)|$ đều không quá $C(1 + |t|)^{-1-\eta}$ với $C, \eta > 0$ nào đó và mọi $t$ thực. Khi đó với mọi $\omega$ thực

@@ -2,7 +2,7 @@
 title: Computing correlations
 ---
 
-Some correlations are exact finite sums: powers of a matrix in @eq:wmx-markov-correlation, waves in @ex:wmx-cat. For Chacon's map a finite word gives all correlations of $B = [0, \frac23)$.
+Some correlations are exact finite sums: powers of a matrix in @eq:wmx-markov-correlation, waves in @ex:wmx-cat. For Chacon's map and each time $n$ a finite word gives the correlation of $B = [0, \frac23)$ exactly.
 
 Let $n \ge 1$ and choose a tower $k$ with $h_k \ge n$. Let $x$ be in the level $i$ of this tower. If $i + n < h_k$, then $T^n x$ is in the level $i + n$. If not, $x$ passes the top once. By @ex:wmx-chacon one half of the level meets no spacer there and comes to the level $i + n - h_k$, and the other half meets one and comes to the place below.
 

@@ -19,7 +19,7 @@ The windows of two orthonormal bases (left) and their transforms (right). The bo
 
 A jump of the window costs an infinite spread of its transform. Could a smoother window do better? The answer is the **Balian-Low theorem**.
 
-::: theorem thm:tfrq-balian-low (Balian and Low)
+::: theorem thm:tfrq-balian-low (Balian and Low) {lean="none: Mathlib has no Balian-Low theorem, which needs the Zak transform and its zeros"}
 Let $g \in L^2(\mathbb{R})$ and $ab = 1$. If the Gabor system of $g$ with the steps $a$, $b$ is an orthonormal basis of $L^2(\mathbb{R})$, then
 $$ \Delta(g) = \infty \quad \text{or} \quad \Delta(\hat g) = \infty . $$ {#eq:tfrq-balian-low}
 :::

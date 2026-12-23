@@ -19,7 +19,7 @@ Rudin, Osher and Fatemi proposed it in 1992, in a form with a constraint [@rudin
 
 Let $D^{\mathsf T}$ be the transpose of the linear map $D \colon \mathbb{R}^{M \times N} \to (\mathbb{R}^2)^{M \times N}$. We call a field $p$ of vectors $p[i,j] \in \mathbb{R}^2$ *admissible* if $|p[i, j]| \le 1$ for all $i, j$.
 
-::: theorem thm:imgp-chambolle (The dual of total variation denoising)
+::: theorem thm:imgp-chambolle (The dual of total variation denoising) {lean="none: the dual of total variation denoising needs convex duality for a problem in finite dimension with the projection onto a product of discs, which Mathlib does not give in this form"}
 Let $f$ be an image and $\lambda > 0$.
 
 1. The problem @eq:imgp-rof has exactly one solution $u^*$. It is $u^* = f - \lambda D^{\mathsf T} p^*$, where $p^*$ is any admissible field with the least value of

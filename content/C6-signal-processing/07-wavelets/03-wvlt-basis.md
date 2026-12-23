@@ -10,7 +10,7 @@ For Haar this gives $g[0] = \frac{1}{\sqrt2}$ and $g[1] = -\frac{1}{\sqrt2}$, so
 $$ m_1(\omega) = \frac{1}{\sqrt2} \sum_l (-1)^{1 - l} \, \overline{h[l]} \, e^{-i(1 - l)\omega} = -e^{-i\omega} \, \overline{m_0(\omega + \pi)} . $$ {#eq:wvlt-m1}
 Where $h$ passes a frequency, $g$ stops it. So $g$ is a high-pass filter.
 
-::: lemma lem:wvlt-unitary (A unitary matrix)
+::: lemma lem:wvlt-unitary (A unitary matrix) {lean="none: the unitary matrix of the two filters needs their responses m_0 and m_1 as functions in L^2 of the circle with the conjugate mirror condition almost everywhere, which the Lean files do not develop"}
 Let $h$ be a conjugate mirror filter. For almost every $\omega$ the matrix
 $$ M(\omega) = \begin{pmatrix} m_0(\omega) & m_0(\omega + \pi) \\ m_1(\omega) & m_1(\omega + \pi) \end{pmatrix} $$ {#eq:wvlt-matrix}
 is unitary. The map that sends a pair $(a, d) \in \ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$ to the sequence
@@ -28,7 +28,7 @@ $$ \tfrac{1}{\sqrt2} \, \big( \hat c(\omega), \ \hat c(\omega + \pi) \big) = \bi
 A unitary matrix keeps the norm of a row, so $\frac12 |\hat c(\omega)|^2 + \frac12 |\hat c(\omega + \pi)|^2 = |\hat a(2\omega)|^2 + |\hat d(2\omega)|^2$. We integrate over $[0, \pi]$ and use Parseval's identity: $\lVert c \rVert^2 = \lVert a \rVert^2 + \lVert d \rVert^2$. So the map extends to an isometry on all pairs, and @eq:wvlt-pair still holds. It is onto: for a given $c$ solve @eq:wvlt-pair with $M(\omega)^{-1} = M(\omega)^*$. The solution at $\omega + \pi$ is the same as at $\omega$, since the two entries on the left of @eq:wvlt-pair and the two columns of $M$ change places. So it consists of functions of $2\omega$, and they are in $L^2$.
 :::
 
-::: theorem thm:wvlt-mallat-meyer (Mallat and Meyer)
+::: theorem thm:wvlt-mallat-meyer (Mallat and Meyer) {lean="none: Mallat and Meyer's theorem needs a multiresolution analysis on L^2 of the line, which Mathlib does not have"}
 Let $(V_j)$ be a multiresolution analysis with the scaling function $\varphi$ and the filter $h$, and let $\psi$ be the function in @eq:wvlt-psi. For each $j$ the functions $\psi_{j, k}$, $k \in \mathbb{Z}$, are an orthonormal basis of $W_j$. All functions $\psi_{j, k}$, $j, k \in \mathbb{Z}$, together are an orthonormal basis of $L^2(\mathbb{R})$.
 :::
 
