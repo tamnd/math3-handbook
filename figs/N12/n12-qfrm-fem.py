@@ -3,7 +3,7 @@
 (a) The mesh of width 1/4 on the L-shape (-1, 1)^2 minus [0, 1] x [-1, 0]: squares cut by the diagonal "/", and the
 33 mesh points inside. (b) The errors lambda_l - lambda_1 for l = 1/8, ..., 1/128 on the L-shape and on the unit
 square, on log-log axes, with lines of slopes 4/3 and 2. The eigenvalues are the output of TestTable in
-examples/N12/forms (FirstEigenvalue with tolerance 1e-10); the exact values are 9.6397238440 (L-shape, from the
+examples/N12/forms (FirstEigenvalue with tolerance 1e-12); the exact values are 9.6397238440 (L-shape, from the
 literature) and 2 pi^2 (square). The program checks the count of mesh points and the observed rates.
 """
 

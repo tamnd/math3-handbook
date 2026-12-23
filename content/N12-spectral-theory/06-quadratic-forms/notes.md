@@ -14,6 +14,6 @@ Chapter 7 adds potentials to $-\Delta$ by form sums. Chapter 9 turns part 1 of @
 
 ## Other books
 
-[@reedsimon1972, Section VIII.6] proves the representation theorem and builds the Friedrichs extension, and [@reedsimon1975, Section X.3] treats form sums. [@kato1966, Chapter VI] is the classical account. [@schmudgen2012, Chapters 10 and 14] treats the Dirichlet and Neumann Laplacians on domains and the theory of Krein, Vishik and Birman. [@teschl2014, Section 2.3] gives a short account aimed at Schrödinger operators.
+[@reedsimon1972, Section VIII.6] proves the representation theorem, and [@reedsimon1975, Section X.3] builds the Friedrichs extension; the KLMN theorem on form sums is Theorem X.17 there. [@kato1966, Chapter VI] is the classical account. [@schmudgen2012, Chapters 10 and 14] treats the Dirichlet and Neumann Laplacians on domains and the theory of Krein, Vishik and Birman. [@teschl2014, Section 2.3] gives a short account aimed at Schrödinger operators.
 
 Mathlib has the theorem of Lax and Milgram for bounded coercive forms (@exr:qfrm-lax-milgram), but no closed unbounded forms and no Friedrichs extension [@mathlib2026].

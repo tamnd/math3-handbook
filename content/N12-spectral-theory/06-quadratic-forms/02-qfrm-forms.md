@@ -6,7 +6,7 @@ title: Sesquilinear forms
 Let $Q$ be a dense subspace of $\mathcal{H}$. A **sesquilinear form** with the **form domain** $Q(q) = Q$ is a map $q : Q \times Q \to \mathbb{C}$ that is antilinear in the first argument and linear in the second. It is symmetric if $q(u, v) = \overline{q(v, u)}$, and it is bounded below by $m \in \mathbb{R}$ if $q(u) \ge m \lVert u \rVert^2$ for all $u \in Q$, where $q(u) = q(u, u)$.
 :::
 
-In this chapter a form is a sesquilinear form that is symmetric and bounded below. A symmetric form is determined by its values $q(u)$, by the polarization identity $q(u, v) = \frac14 \sum_{k=0}^{3} i^k q(i^k u + v)$.
+In this chapter a form is a sesquilinear form that is symmetric and bounded below. Every sesquilinear form is determined by its values $q(u)$, by the polarization identity $q(u, v) = \frac14 \sum_{k=0}^{3} i^k q(i^k u + v)$.
 
 ::: definition def:qfrm-semibounded (Semibounded operator)
 A symmetric operator $S$ is **semibounded**, bounded below by $m$, if $\langle u, S u \rangle \ge m \lVert u \rVert^2$ for all $u \in D(S)$. We then write $S \ge m$. The form of $S$ is $q_S(u, v) = \langle u, S v \rangle$ with $Q(q_S) = D(S)$.
@@ -55,7 +55,7 @@ The values $q(u_n)$ along $u_n \to u$ in $L^2$, and $q(u)$. (a) The closed form 
 :::
 
 ::: example ex:qfrm-point-form (A form that is closable in one space and not in another)
-Elements of $H^1(\mathbb{R})$ are continuous, and by @thm:tdis-sobolev-embedding with $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ with $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$. Let $p(u) = |u(0)|^2$.
+Elements of $H^1(\mathbb{R})$ are continuous, and by @thm:tdis-sobolev-embedding with $s = 1$, $\sup |u|^2 \le C^2 \lVert u \rVert_{H^1}^2$ with $C^2 = \int (1 + |\xi|^2)^{-1} \, d\xi = \pi$, for the norm $\lVert u \rVert_{H^1}^2 = \int (1 + |\xi|^2) |\hat u(\xi)|^2 \, d\xi$ of N8. The form norm $\lVert u' \rVert^2 + \lVert u \rVert^2$ is $\int (1 + 4\pi^2 |\xi|^2) |\hat u|^2$, and for it the same argument gives the constant $\int (1 + 4\pi^2 |\xi|^2)^{-1} \, d\xi = \frac12$, which is sharp, with equality for $e^{-|x|}$. Let $p(u) = |u(0)|^2$.
 
 In $L^2(\mathbb{R})$ with $Q(p) = H^1(\mathbb{R})$, $p$ is not closable: $u_n = e^{-n^2 x^2}$ has $\lVert u_n \rVert^2 = \sqrt{\pi/2} / n \to 0$ and $p(u_n - u_k) = 0$, but $p(u_n) = 1$, so @eq:qfrm-closable fails. In the Hilbert space $H^1(\mathbb{R})$, $p(u) \le \pi \lVert u \rVert_{H^1}^2$, so $p$ is closed.
 :::

@@ -63,6 +63,9 @@ func RobinCount(h float64, n int, sigma float64) int {
 // RobinFEM returns the k-th smallest eigenvalue of K x = lambda M x, an
 // upper bound for the k-th Robin eigenvalue, to the tolerance tol.
 func RobinFEM(h float64, n, k int, tol float64) float64 {
+	// The form q_h is at least -32h^2 - 1 for every h: the bound -32h^2
+	// holds for |h| >= 1/8 and -4|h| > -1/2 for |h| < 1/8 (Section 6.7).
+	// So lo lies below every eigenvalue of K x = lambda M x.
 	// region robinfem
 	lo, hi := -32*h*h-1, 1.0
 	for RobinCount(h, n, hi) < k {
