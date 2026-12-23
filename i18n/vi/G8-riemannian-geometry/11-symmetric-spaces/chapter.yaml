@@ -1,0 +1,9 @@
+title: "Các không gian đối xứng"
+budget: 33
+concepts: [symmetric-space, transvection-symmetric-space, locally-symmetric-space, symmetric-pair, lie-triple-system, duality-symmetric-spaces, affine-invariant-metric, rank-symmetric-space, maximal-flat, riemannian-center-of-mass]
+figures: [g8-rsym-opening, g8-rsym-transvection, g8-rsym-pairs, g8-rsym-duality, g8-rsym-cone, g8-rsym-ellipses, g8-rsym-flats, g8-rsym-table, g8-rsym-mean]
+sources: [cartan1926, hunt1956b, helgason2001, karcher1977, karcher2014, moakher2005, myerssteenrod1939, kobayashinomizu1963, petersen2016, oneill1983, milnor1963, mathlib2026]
+source: content/G8-riemannian-geometry/11-symmetric-spaces/chapter.yaml
+source_hash: "8c9096cf"
+translator: agent
+reviewed_by: ""

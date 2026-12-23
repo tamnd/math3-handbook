@@ -22,7 +22,7 @@ A large matrix can be replaced by a small random sketch of it. The bounds of Cha
 
 ## N46 and G42: convex bodies in high dimension
 
-A random section of a convex body in high dimension is almost a ball. This is Dvoretzky's theorem, and its proof uses the concentration of Chapter 3 or the inequality of Gordon in Chapter 8. N46 is about normed spaces of finite dimension, and G42 is about volume. The milestone of G42 is the solution of Bourgain's slicing problem by Klartag and Lehec in 2024.
+After a suitable linear map, a random section of low dimension of a convex body in high dimension is almost a ball. This is Dvoretzky's theorem, and its proof uses the concentration of Chapter 3 or the inequality of Gordon in Chapter 8. N46 is about normed spaces of finite dimension, and G42 is about volume. The milestone of G42 is the solution of Bourgain's slicing problem by Klartag and Lehec in 2024.
 
 ## P4 Stochastic Processes
 

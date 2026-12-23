@@ -1,7 +1,7 @@
 ---
 title: Tính dạng Jordan
 source: content/A2-advanced-linear-algebra/06-jordan-form/06-jor-computing.md
-source_hash: "576a754c"
+source_hash: "168d396d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trên $\mathbb{Q}$, @alg:jor-structure tính dạng Jordan một cách chính x�
 
 Lấy $A_\varepsilon = \begin{bmatrix} 0 & 1 \\ \varepsilon & 0 \end{bmatrix}$. Với $\varepsilon > 0$ các trị riêng của nó là $\pm \sqrt{\varepsilon}$, phân biệt, nên $A_\varepsilon$ chéo hóa được với dạng Jordan $\operatorname{diag}(\sqrt{\varepsilon}, -\sqrt{\varepsilon})$. Khi $\varepsilon \to 0$, dạng này dần tới ma trận không. Nhưng $A_0 = J_2(0)$ không phải là ma trận không và không đồng dạng với nó. Dạng Jordan của các $A_\varepsilon$ không dần tới dạng Jordan của $A_0$. Các trị riêng cũng di chuyển nhanh: một thay đổi cỡ $\varepsilon$ ở một phần tử làm chúng di chuyển một khoảng $\sqrt{\varepsilon}$, lớn hơn nhiều khi $\varepsilon$ nhỏ. Với một khối lớn hơn, hiệu ứng còn mạnh hơn.
 
-::: proposition prop:jor-perturbation (Một khối Jordan bị nhiễu)
+::: proposition prop:jor-perturbation (Một khối Jordan bị nhiễu) {lean="none: chứng minh là một phép tính đa thức đặc trưng bằng khai triển theo cột thứ nhất, và nó dài"}
 Cho $n \geq 2$, cho $\varepsilon \neq 0$, và cho $E$ là ma trận cỡ $n \times n$ có $1$ ở phần tử $(n, 1)$ và $0$ ở mọi chỗ khác. Khi đó
 $$ \chi_{N_n + \varepsilon E}(x) = x^n - \varepsilon. $$
 Vậy các trị riêng của $N_n + \varepsilon E$ là $n$ căn bậc $n$ phức của $\varepsilon$, và mỗi trị riêng có giá trị tuyệt đối $|\varepsilon|^{1/n}$.

@@ -1,7 +1,7 @@
 ---
 title: Các toán tử giao hoán
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/06-inv-commuting.md
-source_hash: "c1c5013f"
+source_hash: "132f8158"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Nếu $Su = 0$ thì $S(Tu) = T(Su) = T0 = 0$, nên $Tu$ thuộc $\ker S$. Nếu 
 $A = \operatorname{diag}(1, 1, 2)$ có không gian riêng $E$, là mặt phẳng $z = 0$, ứng với trị riêng $1$. Một ma trận $B$ giao hoán với $A$ biến mỗi vectơ $u$ của $E$ thành một vectơ $Bu$ của $E$. Ở đây $B$ quay mặt phẳng một góc $60^\circ$ và kéo giãn trục $z$ theo hệ số $\tfrac{3}{2}$.
 :::
 
-::: proposition prop:inv-common-eigenvector (Một vectơ riêng chung)
+::: proposition prop:inv-common-eigenvector (Một vectơ riêng chung) {lean="none: Mathlib có các không gian riêng suy rộng chung của các toán tử giao hoán, nhưng không có một vectơ riêng chung của hai toán tử giao hoán có đa thức đặc trưng tách"}
 Cho $V \neq \{0\}$ hữu hạn chiều trên $F$, và cho $S$ và $T$ là các toán tử giao hoán trên $V$ có đa thức đặc trưng tách thành các nhân tử bậc nhất trên $F$. Khi đó $S$ và $T$ có một vectơ riêng chung. Trên $\mathbb{C}$ điều này đúng với mọi cặp toán tử giao hoán.
 :::
 
@@ -33,7 +33,7 @@ Cho $V \neq \{0\}$ hữu hạn chiều trên $F$, và cho $S$ và $T$ là các t
 Đa thức đặc trưng của $S$ có một nghiệm $\lambda$ thuộc $F$, nên không gian riêng $E$ của $S$ ứng với $\lambda$ khác $\{0\}$. Theo @prop:inv-commuting-eigenspaces nó bất biến dưới $T$. Theo @cor:inv-charpoly-factors đa thức đặc trưng của $T|_E$ chia hết đa thức đặc trưng của $T$, nên nó tách thành các nhân tử bậc nhất, và $T|_E$ có một vectơ riêng $v$ trong $E$. Khi đó $Tv = \mu v$, và $Sv = \lambda v$ vì $v$ thuộc $E$.
 :::
 
-::: proposition prop:inv-simultaneous-triangular (Tam giác hóa đồng thời)
+::: proposition prop:inv-simultaneous-triangular (Tam giác hóa đồng thời) {lean="none: phát biểu dùng toán tử tam giác hóa được, mà Mathlib không có"}
 Cho $S$ và $T$ là các toán tử giao hoán trên một không gian $V$ với $1 \leq \dim V < \infty$, và cho đa thức đặc trưng của chúng tách thành các nhân tử bậc nhất trên $F$. Khi đó có một cơ sở của $V$ cho cả $S$ và $T$ các ma trận tam giác trên.
 :::
 
@@ -43,7 +43,7 @@ Làm theo chứng minh của @thm:inv-triangularization, với một vectơ riê
 
 Với các toán tử chéo hóa được, ta có thể nói nhiều hơn. Trước hết, phép thu hẹp giữ tính chéo hóa được.
 
-::: lemma lem:inv-restriction-diagonalizable (Thu hẹp của toán tử chéo hóa được)
+::: lemma lem:inv-restriction-diagonalizable (Thu hẹp của toán tử chéo hóa được) {lean="none: Mathlib có thu hẹp của một toán tử nửa đơn, nhưng không có toán tử chéo hóa được theo nghĩa có một cơ sở gồm các vectơ riêng"}
 Cho $T$ chéo hóa được trên một $V$ hữu hạn chiều, và cho $U$ bất biến dưới $T$. Khi đó $T|_U$ chéo hóa được.
 :::
 
@@ -51,7 +51,7 @@ Cho $T$ chéo hóa được trên một $V$ hữu hạn chiều, và cho $U$ b�
 Gọi $\mu_1, \dots, \mu_r$ là các trị riêng phân biệt của $T$, với các không gian riêng $E_1, \dots, E_r$, nên $V = E_1 \oplus \dots \oplus E_r$ theo @ex:inv-eigenspace-sum. Lấy $u$ thuộc $U$ và viết $u = x_1 + \dots + x_r$ với $x_l$ thuộc $E_l$. Cố định $i$, và áp dụng tích của các toán tử $T - \mu_l I$ với mọi $l \neq i$. Tích này biến $x_l$ thành $0$ với $l \neq i$, và biến $x_i$ thành $c_i x_i$, trong đó $c_i$ là tích của các số $\mu_i - \mu_l$ với $l \neq i$. Vậy ảnh của $u$ là $c_i x_i$. Không gian con $U$ bất biến dưới mỗi $T - \mu_l I$ theo @prop:inv-sum-intersection, nên cũng bất biến dưới tích của chúng, và $c_i x_i$ thuộc $U$. Vì $c_i \neq 0$ nên $x_i$ thuộc $U$. Do đó $U = (U \cap E_1) + \dots + (U \cap E_r)$, và tổng này là trực tiếp theo phép thử 2 của @thm:inv-direct-sum-many. Một cơ sở của mỗi $U \cap E_l$ gồm các vectơ riêng, và ghép các cơ sở này lại ta được một cơ sở của $U$ gồm các vectơ riêng của $T|_U$.
 :::
 
-::: theorem thm:inv-simultaneous-diagonal (Chéo hóa đồng thời)
+::: theorem thm:inv-simultaneous-diagonal (Chéo hóa đồng thời) {lean="none: Mathlib không có toán tử chéo hóa được theo nghĩa có một cơ sở gồm các vectơ riêng, nên không có cơ sở vectơ riêng chung của hai toán tử như vậy"}
 Cho $S$ và $T$ là các toán tử chéo hóa được trên một không gian hữu hạn chiều $V$. Có một cơ sở của $V$ gồm các vectơ riêng của cả $S$ và $T$ đúng khi $ST = TS$.
 :::
 

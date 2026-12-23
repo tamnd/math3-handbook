@@ -1,7 +1,7 @@
 ---
 title: Tiền điều kiện
 source: content/C1-numerical-analysis/08-iterative-methods/07-itm-preconditioning.md
-source_hash: "30a40208"
+source_hash: "94ea929d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Ví dụ: với một ma trận có các phần tử đường chéo trải qua 
 
 Ma trận $M^{-1} A$ không đối xứng, nên ta không thể áp dụng trực tiếp phương pháp gradient liên hợp cho nó. Phân tích $M = C C^{\mathsf T}$, chẳng hạn bằng phân tích Cholesky, và dùng ma trận đối xứng $\hat{A} = C^{-1} A C^{-\mathsf T}$ thay vào đó. Nó đồng dạng với $M^{-1} A = C^{-\mathsf T} \bigl( C^{-1} A C^{-\mathsf T} \bigr) C^{\mathsf T}$, nên nó có cùng các trị riêng. Hệ $\hat{A} y = C^{-1} b$ có nghiệm $y = C^{\mathsf T} x^{*}$. Điều hữu ích là không bao giờ cần đến $C$.
 
-::: proposition prop:itm-pcg (Phương pháp gradient liên hợp có tiền điều kiện)
+::: proposition prop:itm-pcg (Phương pháp gradient liên hợp có tiền điều kiện) {lean="none: chứng minh dài: quy nạp trên các bước để so sánh hai lần chạy của phương pháp"}
 Cho $A$ và $M$ đối xứng xác định dương. Bắt đầu từ $x_0 = 0$, $r_0 = b$, $z_0 = M^{-1} r_0$, $p_0 = z_0$, và tính với $k = 0, 1, \dots$
 $$ \begin{gathered} \alpha_k = \frac{r_k^{\mathsf T} z_k}{p_k^{\mathsf T} A p_k} , \quad x_{k + 1} = x_k + \alpha_k p_k , \quad r_{k + 1} = r_k - \alpha_k A p_k , \\[4pt] z_{k + 1} = M^{-1} r_{k + 1} , \quad \beta_k = \frac{r_{k + 1}^{\mathsf T} z_{k + 1}}{r_k^{\mathsf T} z_k} , \quad p_{k + 1} = z_{k + 1} + \beta_k p_k . \end{gathered} $$ {#eq:itm-pcg}
 Với mọi phân tích $M = C C^{\mathsf T}$, các vectơ $C^{\mathsf T} x_k$ là các bước lặp của phương pháp gradient liên hợp cho $\hat{A} y = C^{-1} b$. Vậy, với $\hat{\kappa} = \kappa(M^{-1} A)$,

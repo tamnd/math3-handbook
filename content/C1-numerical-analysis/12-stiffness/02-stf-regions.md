@@ -97,7 +97,7 @@ The regions of absolute stability of explicit Euler, Heun's method, RK3, RK4 and
 
 The scalar regions decide the stability of linear systems with a diagonalizable matrix. Here $\kappa(V) = \lVert V \rVert_2 \lVert V^{-1} \rVert_2$ is the [[condition-number|condition number]] of $V$.
 
-::: proposition prop:stf-linear-system (Stability for a linear system)
+::: proposition prop:stf-linear-system (Stability for a linear system) {lean="none: the proof needs the spectral norm of the matrix V and its condition number, and it is long"}
 Let $J = V \Lambda V^{-1}$ with $\Lambda = \operatorname{diag}(\lambda_1, \dots, \lambda_m)$, and apply a Runge-Kutta method with the step $h$ to $y' = J y$. Then
 $$ \lVert y_n \rVert_2 \le \kappa(V) \, \max_i \lvert R(h \lambda_i) \rvert^{n} \, \lVert y_0 \rVert_2 . $$ {#eq:stf-system-bound}
 In particular, if $h \lambda_i \in \mathcal{S}$ for all $i$, then $\lVert y_n \rVert_2 \le \kappa(V) \lVert y_0 \rVert_2$ for all $n$.

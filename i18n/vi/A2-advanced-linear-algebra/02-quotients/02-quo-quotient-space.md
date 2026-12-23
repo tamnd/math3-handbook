@@ -1,7 +1,7 @@
 ---
 title: Không gian thương
 source: content/A2-advanced-linear-algebra/02-quotients/02-quo-quotient-space.md
-source_hash: "dbe8a320"
+source_hash: "8c65133b"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ for i, col := range w.Pivots {
 }
 ```
 
-::: proposition prop:quo-normal-form (Dạng chuẩn)
+::: proposition prop:quo-normal-form (Dạng chuẩn) {lean="none: dạng chuẩn dùng các cột trụ của một cơ sở của W ở dạng bậc thang rút gọn, mà Mathlib không có"}
 Dạng chuẩn của $v$ thuộc $v + W$ và bằng không ở mỗi cột trụ. Hai vectơ $u$ và $v$ nằm trong cùng một lớp kề khi và chỉ khi dạng chuẩn của chúng bằng nhau.
 :::
 

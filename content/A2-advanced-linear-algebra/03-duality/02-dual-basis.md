@@ -86,7 +86,7 @@ It is natural to think that $\varphi_1$ is fixed by $b_1$. It is not. Keep $b_1 
 
 The space $F^{n \times n}$ has the basis of the matrix units $E_{ij}$, with the entry 1 at the place $(i, j)$ and 0 elsewhere. The dual basis consists of the entry functionals $X \mapsto x_{ij}$, by @thm:dual-basis. So each functional on $F^{n \times n}$ is $f(X) = \sum_{i, j} f(E_{ij}) \, x_{ij}$. The product rule $E_{ij} E_{kl} = \delta_{jk} E_{il}$ then pins down the trace.
 
-::: proposition prop:dual-trace-unique (The trace is the only functional with f(XY) = f(YX))
+::: proposition prop:dual-trace-unique (The trace is the only functional with f(XY) = f(YX)) {lean="none: Mathlib has the trace, but not this property that fixes it up to a scalar; the proof is a computation with the matrix units"}
 Let $f$ be a functional on $F^{n \times n}$ with $f(XY) = f(YX)$ for all matrices $X$ and $Y$. Then $f = c \operatorname{tr}$ for a scalar $c$.
 :::
 

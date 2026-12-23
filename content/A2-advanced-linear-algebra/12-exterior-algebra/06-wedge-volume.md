@@ -4,7 +4,7 @@ title: Volume and the Hodge star
 
 In this section $V$ is a real inner product space of finite dimension $n$, as in A1. The inner product of vectors gives an inner product of $k$-vectors, and then the length of $v_1 \wedge \dots \wedge v_k$ is the $k$-dimensional volume of the box on the $v_i$.
 
-::: proposition prop:wedge-inner (The inner product of $k$-vectors)
+::: proposition prop:wedge-inner (The inner product of $k$-vectors) {lean="none: Mathlib has the bilinear form on exterior powers from a bilinear form, but not the orthonormal basis e_S for an inner product"}
 There is exactly one inner product on $\Lambda^k V$ with
 $$ \langle u_1 \wedge \dots \wedge u_k , \, v_1 \wedge \dots \wedge v_k \rangle = \det \big[ \langle u_i, v_j \rangle \big]_{i, j = 1}^{k} $$ {#eq:wedge-inner}
 for all $u_1, \dots, u_k, v_1, \dots, v_k \in V$. If $e_1, \dots, e_n$ is an orthonormal basis of $V$, then the $e_S$ form an orthonormal basis of $\Lambda^k V$.
@@ -16,7 +16,7 @@ The right side of @eq:wedge-inner is multilinear and alternating in the $u_i$, w
 
 So the norm $|\alpha|$ of a $k$-vector is the length of the list of its coefficients in an orthonormal basis $e_S$.
 
-::: theorem thm:wedge-gram-volume (Volume from a wedge)
+::: theorem thm:wedge-gram-volume (Volume from a wedge) {lean="none: the proof needs the inner product of k-vectors and the Cauchy-Binet formula, which Mathlib does not have"}
 Let $v_1, \dots, v_k \in V$, let $G = [\langle v_i, v_j \rangle]$ be their Gram matrix, and let $A$ be the $n \times k$ matrix of their coordinates in an orthonormal basis. Then
 $$ |v_1 \wedge \dots \wedge v_k|^2 = \det G = \sum_{S} \det(A_S)^2 , $$ {#eq:wedge-gram-volume}
 where $S$ runs over the $k$-element subsets of $\{1, \dots, n\}$. If the $v_i$ are independent, $|v_1 \wedge \dots \wedge v_k|$ is the $k$-dimensional volume of the parallelotope with the edges $v_1, \dots, v_k$. If they are dependent, all three sides are 0.
@@ -48,7 +48,7 @@ By @thm:wedge-basis, $\Lambda^k V$ and $\Lambda^{n - k} V$ have the same dimensi
 $$ e_S \wedge e_{S'} = \varepsilon(S) \, \mathrm{vol} . $$
 By part 4 of @prop:wedge-product-rules, $\varepsilon(S) = (-1)^m$ where $m$ is the number of pairs $s \in S$, $t \in S'$ with $s > t$.
 
-::: proposition prop:wedge-hodge-exists (The Hodge star exists)
+::: proposition prop:wedge-hodge-exists (The Hodge star exists) {lean="none: Mathlib has a Hodge star on exterior powers, but not the identity alpha wedge star beta equals the inner product of alpha and beta times vol"}
 Let $V$ be an oriented real inner product space of dimension $n$ and $0 \le k \le n$. There is exactly one linear map $\star : \Lambda^k V \to \Lambda^{n - k} V$ with
 $$ \alpha \wedge \star \beta = \langle \alpha, \beta \rangle \, \mathrm{vol} \quad \text{for all } \alpha, \beta \in \Lambda^k V . $$ {#eq:wedge-hodge}
 In a positive orthonormal basis it is $\star e_S = \varepsilon(S)\, e_{S'}$.
@@ -58,7 +58,7 @@ In a positive orthonormal basis it is $\star e_S = \varepsilon(S)\, e_{S'}$.
 Define $\star$ on the basis by $\star e_T = \varepsilon(T)\, e_{T'}$. Both sides of @eq:wedge-hodge are bilinear, so it is enough to take $\alpha = e_S$ and $\beta = e_T$. If $S \ne T$, then $S$ meets $T'$, so $e_S \wedge e_{T'} = 0 = \langle e_S, e_T \rangle$. If $S = T$, both sides are $\mathrm{vol}$. For uniqueness, the difference $\gamma$ of two values has $e_S \wedge \gamma = 0$ for all $S$, and this forces each coefficient of $\gamma$ to be 0 (@exr:wedge-hodge-unique).
 :::
 
-::: definition def:wedge-hodge-star (Hodge star)
+::: definition def:wedge-hodge-star (Hodge star) {lean="none: the definition is the map of the statement on the existence of the Hodge star, which needs an identity that Mathlib does not have"}
 The map $\star$ of @prop:wedge-hodge-exists is the **Hodge star** of $V$.
 :::
 

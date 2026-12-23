@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Máy tính lưu một số thực bằng một số cố định các chữ số nhị phân. N1 đã mô tả định dạng `float64` (@def:num-float): một số có dạng $\pm m \cdot 2^{E - 52}$ với một số nguyên $m$ gồm 53 chữ số nhị phân, và giá trị được lưu $\operatorname{fl}(x)$ của một số thực $x$ nằm trong phạm vi là số gần nhất có dạng đó. Ta cần một con số từ định dạng này.
 
-::: definition def:nla-machine-epsilon (Epsilon máy) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
+::: definition def:nla-machine-epsilon (Epsilon máy) {lean="none: mô hình làm tròn là một giả thiết về phần cứng; các chứng minh về tính ổn định ngược nằm trong C3"}
 **Epsilon máy** $\varepsilon_{\mathrm{mach}}$ của một định dạng dấu phẩy động là khoảng cách từ 1 tới số dấu phẩy động lớn hơn kế tiếp. Đơn vị làm tròn là $u = \varepsilon_{\mathrm{mach}} / 2$.
 :::
 
@@ -36,7 +36,7 @@ Mỗi thừa số đều dương, nên tích nằm giữa $(1 - u)^n$ và $(1 + 
 
 Với $n u \le 0.01$, cận này là $\gamma_n \le 1.01 \, nu$. Trong `float64` điều đó đúng tới $n \approx 10^{14}$, nên $\gamma_n$ xấp xỉ $n$ lần $u$.
 
-::: proposition prop:nla-dot (Sai số làm tròn của một tích vô hướng) {lean="none: the rounding model is an assumption about the hardware; the proofs of backward stability are in C3"}
+::: proposition prop:nla-dot (Sai số làm tròn của một tích vô hướng) {lean="none: mô hình làm tròn là một giả thiết về phần cứng; các chứng minh về tính ổn định ngược nằm trong C3"}
 Cho $x, y \in \mathbb{R}^n$ chứa các số dấu phẩy động, và cho $\hat{s}$ là giá trị của $s = \sum_i x_i y_i$ được tính từ trái sang phải theo @eq:nla-model. Khi đó
 $$ \hat{s} = \sum_{i = 1}^{n} x_i y_i (1 + \theta_i) , \quad \lvert \theta_i \rvert \le \gamma_n , \qquad \text{nên} \qquad \lvert \hat{s} - s \rvert \le \gamma_n \sum_{i = 1}^{n} \lvert x_i y_i \rvert . $$ {#eq:nla-dot}
 :::

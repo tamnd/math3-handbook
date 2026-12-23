@@ -4,7 +4,7 @@ title: The generalized eigenspace decomposition
 
 An operator is diagonalizable when its eigenspaces fill the space. In general they do not, but the generalized eigenspaces do, as soon as the characteristic polynomial splits into factors of degree $1$. Over $\mathbb{C}$ it always splits, by the fundamental theorem of algebra.
 
-::: theorem thm:jor-decomposition (The generalized eigenspace decomposition)
+::: theorem thm:jor-decomposition (The generalized eigenspace decomposition) {lean="none: Mathlib has the direct sum of the generalized eigenspaces, but not their dimensions a_i or the characteristic polynomials of the restrictions"}
 Let the characteristic polynomial of $T$ split over $F$:
 $$ \chi_T = (x - \lambda_1)^{a_1} \cdots (x - \lambda_k)^{a_k}, $$
 with distinct $\lambda_1, \dots, \lambda_k$. Then

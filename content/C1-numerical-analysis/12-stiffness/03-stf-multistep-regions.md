@@ -14,7 +14,7 @@ If $z$ lies on the boundary of $\mathcal{S}$, some root of $\rho - z \sigma$ lie
 $$ \Gamma = \Big\{ \frac{\rho(e^{i \theta})}{\sigma(e^{i \theta})} : 0 \le \theta \le 2 \pi \Big\} , $$ {#eq:stf-locus}
 the **boundary locus** of the method. The curve cuts the plane into connected pieces, and on each piece the count of roots inside the disc does not change.
 
-::: proposition prop:stf-boundary-locus (The boundary locus)
+::: proposition prop:stf-boundary-locus (The boundary locus) {lean="none: the proof needs the connected components of the complement of a curve and a count of the roots of a polynomial on each component, and it is long"}
 Let $G$ be a connected component of $\mathbb{C} \setminus \Gamma$, and let $z_\infty = \alpha_k/\beta_k$ when $\beta_k \ne 0$. Then either every point of $G$ other than $z_\infty$ lies in $\mathcal{S}$, or no point of $G$ does. So the boundary of $\mathcal{S}$ is contained in $\Gamma$.
 :::
 

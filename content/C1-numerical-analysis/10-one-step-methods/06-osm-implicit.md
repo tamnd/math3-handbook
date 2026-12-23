@@ -34,7 +34,7 @@ The map $G(z) = y_n + h \theta f(t_{n + 1}, z) + g$ satisfies $\lvert G(z) - G(w
 
 With $\theta = 1$ and $g = 0$ this is the implicit Euler step, and with $\theta = \frac{1}{2}$ and $g = \frac{1}{2} h f(t_n, y_n)$ it is the trapezoidal step.
 
-::: theorem thm:osm-trapezoid-order (Orders of the implicit methods)
+::: theorem thm:osm-trapezoid-order (Orders of the implicit methods) {lean="none: the proof needs Taylor's theorem with a remainder for the solution and the implicit equation of each step, and it is long"}
 Let $f$ satisfy @eq:osm-lipschitz, and let $hL \le \frac{1}{2}$. If the solution has a bounded second derivative, the implicit Euler method has order 1. If it has a bounded third derivative, the trapezoidal method has order 2.
 :::
 

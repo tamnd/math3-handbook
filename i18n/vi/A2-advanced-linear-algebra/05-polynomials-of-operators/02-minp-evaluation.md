@@ -1,7 +1,7 @@
 ---
 title: Thay toán tử vào đa thức
 source: content/A2-advanced-linear-algebra/05-polynomials-of-operators/02-minp-evaluation.md
-source_hash: "db1a361f"
+source_hash: "3896752f"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Ma trận $A = \begin{bmatrix} 2 & 1 \\ 1 & 2 \end{bmatrix}$ có các vectơ ri�
 
 Điều tương tự đúng với một ma trận tam giác. Các phần tử chéo của một tích các ma trận tam giác trên là tích của các phần tử chéo. Vậy nếu $A$ là tam giác trên với đường chéo $\lambda_1, \dots, \lambda_n$ thì $p(A)$ là tam giác trên với đường chéo $p(\lambda_1), \dots, p(\lambda_n)$. Cùng với dạng tam giác của Chương 4 (@thm:inv-triangularization), điều này cho kết quả tiếp theo.
 
-::: proposition prop:minp-spectral-mapping (Trị riêng của p(T))
+::: proposition prop:minp-spectral-mapping (Trị riêng của p(T)) {lean="none: Mathlib có định lý ánh xạ phổ cho đa thức trên một trường đóng đại số, nhưng không có đa thức đặc trưng của p(T)"}
 Cho đa thức đặc trưng của $T$ tách thành các nhân tử bậc nhất, dưới dạng $\chi_T = (x - \lambda_1) \cdots (x - \lambda_n)$. Khi đó đa thức đặc trưng của $p(T)$ là $(x - p(\lambda_1)) \cdots (x - p(\lambda_n))$. Nói riêng, các trị riêng của $p(T)$ là các số $p(\lambda)$ với $\lambda$ là các trị riêng của $T$.
 :::
 

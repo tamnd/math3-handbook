@@ -50,7 +50,7 @@ The cost is $2mn^{2} - \frac{2}{3} n^{3}$ flops, about twice that of the normal 
 
 For a matrix of full rank we use $\kappa_2(A) = \sigma_1 / \sigma_n$, the ratio of the largest and the smallest [[singular-value|singular values]]. For a square matrix this is the [[condition-number|condition number]] in the 2-norm.
 
-::: proposition prop:dls-normal-equations-condition (Condition of the normal equations)
+::: proposition prop:dls-normal-equations-condition (Condition of the normal equations) {lean="none: Mathlib has no singular values of a rectangular matrix, so no condition number kappa_2"}
 If $A$ is $m \times n$ with rank $n$, then $\kappa_2(A^{\mathsf T} A) = \kappa_2(A)^{2}$.
 :::
 

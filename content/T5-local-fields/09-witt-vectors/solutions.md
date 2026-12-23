@@ -65,7 +65,7 @@ $S_0 = 2$ and $S_1 = 0 + 0 - 1 - 1 = 1$, so the sum is $(2, 1)$. It is $1 + 1 = 
 :::
 
 ::: solution exr:lwit-ghost-teichmuller
-$w_n([a]) = a^{p^n}$. For $[a] + [-a]$ the components are $a^{p^n} + (-a)^{p^n}$. This is $0$ for odd $p$. For $p = 2$ it is $0$ for $n = 0$ and $2a^{2^n}$ for $n \geq 1$. For $a = 1$ and $p = 2$ we need $x_0 = 0$ and $x_0^2 + 2x_1 = 2$, so the first components are $(0, 1)$.
+$w_n([a]) = a^{p^n}$. For $[a] + [-a]$ the ghost components are $a^{p^n} + (-a)^{p^n}$. This is $0$ for odd $p$. For $p = 2$ it is $0$ for $n = 0$ and $2a^{2^n}$ for $n \geq 1$. For $a = 1$ and $p = 2$ we need $x_0 = 0$ and $x_0^2 + 2x_1 = 2$, so the first components are $(0, 1)$.
 :::
 
 ::: solution exr:lwit-z-four
@@ -163,7 +163,7 @@ $$ \varphi_{K(y)/K}(l) = m_0 + \frac{l - m_0}p = p\,m_0 . $$
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ |
 | --- | --- | --- | --- | --- | --- |
 | terms of $S_n$ | $2$ | $3$ | $8$ | $40$ | $454$ |
-| largest coefficient | $1$ | $1$ | $2$ | $12$ | $992$ |
+| largest absolute value of a coefficient | $1$ | $1$ | $2$ | $12$ | $992$ |
 | terms on $\mathbb{F}_2$ | $2$ | $3$ | $5$ | $9$ | $17$ |
 
 In $W(\mathbb{F}_2) = \mathbb{Z}_2$ the components are the binary digits. So on $\mathbb{F}_2$ we have $S_n = x_n + y_n + c_n$ with the binary carry $c_0 = 0$, $c_{n + 1} = x_ny_n + c_nx_n + c_ny_n$. If $c_n$ has $r$ terms, then $c_{n + 1}$ has $2r + 1$. So $c_n$ has $2^n - 1$ terms, and $S_n$ has $2^n + 1$.
