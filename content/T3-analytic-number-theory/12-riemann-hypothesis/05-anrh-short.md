@@ -4,7 +4,7 @@ title: Primes in short intervals
 
 How long must an interval after $x$ be, so that we can count its primes? The prime number theorem with an error $O(x e^{-c\sqrt{\log x}})$ needs a length of nearly $x$ (@cor:anpt-short-intervals). Under the Riemann hypothesis a length slightly above $\sqrt x$ is enough: by @thm:anxf-rh-error we have $\psi(x + h) - \psi(x) \sim h$ if $\frac{h}{\sqrt x \log^2 x} \to \infty$.
 
-In 1930 Hoheisel found that a power of $x$ less than 1 can be proved [@hoheisel1930]. His proof combines a zero-free region with a density estimate. There may be zeros off the line, but only a few of them, and none is very close to $\sigma = 1$.
+In 1930 Hoheisel found that a power of $x$ less than 1 can be proved [@hoheisel1930]. There may be zeros off the line, but only a few of them, and none is close to $\sigma = 1$.
 
 ::: theorem thm:anrh-hoheisel (Hoheisel)
 Let $c$ be the constant in Littlewood's region @eq:anex-littlewood, and let $\theta < 1$ be a number with
@@ -30,7 +30,7 @@ because $x^{\eta} = T^{\eta/a} = (\log T)^{c/a}$. The exponent is negative: $6a 
 *Step 4: from $\psi$ to $\pi$.* The prime powers $p^k$ with $k \ge 2$ contribute $O(\sqrt x) = o(h)$ to $\psi(x + h) - \psi(x)$. For the primes in the interval $\log p = \log x + O(1)$. Division by $\log x$ gives the second part.
 :::
 
-The factor $\log\log T$ in Littlewood's region is necessary here. With $\eta = \frac{c}{\log T}$ the power of $x$ in @eq:anrh-hoheisel-balance is only a constant, and it cannot remove $\log^6 T$. Our proofs give no number for $c$, but every admissible $c$ gives a $\theta$ by @eq:anrh-hoheisel-exponent. Hoheisel had $\theta > 1 - \frac{1}{33\,000}$.
+The factor $\log\log T$ in Littlewood's region is necessary here: with $\eta = \frac{c}{\log T}$ the power of $x$ in @eq:anrh-hoheisel-balance is only a constant. Our proofs give no number for $c$, but every admissible $c$ gives a $\theta$ by @eq:anrh-hoheisel-exponent. Hoheisel had $\theta > 1 - \frac{1}{33\,000}$.
 
 If the region is wider, the logarithms do no harm, and only the density counts.
 
@@ -42,11 +42,7 @@ Assume the zero-free region @eq:anzr-vinogradov-korobov of Vinogradov and Korobo
 Choose $a$ with $1 - \theta < a < \frac14$. Steps 1 and 2 do not change. Now $\eta \ge c' (\log T)^{-2/3} (\log\log T)^{-1/3}$ with a constant $c' > 0$, so $x^{-(1 - 4a)\eta}$ is at most $\exp(-c'' (\log T)^{1/3} (\log\log T)^{-1/3})$ with $c'' > 0$. This is smaller than each power of $\frac{1}{\log T}$. For the gaps take $x = p_n$ and $h = p_n^\theta$: the interval contains a prime if $n$ is large.
 :::
 
-The number $\frac34$ is $1 - \frac1A$ with $A = 4$ from Carlson's exponent. In general a bound $N(\sigma, T) = O(T^{A(1 - \sigma)} \log^B T)$ gives every $\theta > 1 - \frac1A$ (@exr:anrh-density-exponent). The density hypothesis would give $\theta > \frac12$, as the Riemann hypothesis does. @fig:anrh-short and the table show the history.
-
-::: figure fig:anrh-short {fig=t3-anrh-short width=0.9}
-The exponents $\theta$ in the asymptotic formula for $\pi(x + x^\theta) - \pi(x)$ and their years. The dashed line at $\frac12$ is what the Riemann hypothesis gives.
-:::
+The number $\frac34$ is $1 - \frac1A$ with $A = 4$ from Carlson's exponent. In general a bound $N(\sigma, T) = O(T^{A(1 - \sigma)} \log^B T)$ gives every $\theta > 1 - \frac1A$ (@exr:anrh-density-exponent). The density hypothesis would give $\theta > \frac12$, as the Riemann hypothesis does.
 
 | Year | $\theta$ larger than | Source | $h = \lfloor x^\theta \rfloor$ | Primes | Quotient |
 | --- | --- | --- | --- | --- | --- |
@@ -56,9 +52,13 @@ The exponents $\theta$ in the asymptotic formula for $\pi(x + x^\theta) - \pi(x)
 | 2026 | $\frac{17}{30}$ | Guth and Maynard [@guthmaynard2026] | 34 145 | 1 854 | 1.0002 |
 |  | $\frac12$ | from the Riemann hypothesis | 10 000 | 551 | 1.0150 |
 
-The last three columns are for $x = 10^8$ and $h$ at the exponent itself. The last one is the number of primes in $(x, x + h]$ times $\frac{\log x}{h}$. The formula works there at all these lengths, also where no proof exists.
+The last three columns are for $x = 10^8$ and $h$ at the exponent itself: the number of primes in $(x, x + h]$, and its product with $\frac{\log x}{h}$. @fig:anrh-short shows the exponents.
 
-If we ask only for one prime instead of an asymptotic formula, sieve methods help. Baker, Harman and Pintz proved in 2001 that there are primes in $[x - x^{0.525}, x]$ for all large $x$ [@bakerharmanpintz2001]. Computed gaps are much smaller: up to $10^6$ the largest one is 114, after the prime $492\,113$.
+::: figure fig:anrh-short {fig=t3-anrh-short width=0.9}
+The exponents $\theta$ of the table and their years. The dashed line at $\frac12$ is what the Riemann hypothesis gives.
+:::
+
+If we ask only for one prime, sieve methods help. Baker, Harman and Pintz proved in 2001 that there are primes in $[x - x^{0.525}, x]$ for all large $x$ [@bakerharmanpintz2001]. Computed gaps are much smaller: up to $10^6$ the largest one is 114, after the prime $492\,113$.
 
 ::: check chk:anrh-short
 1. Where does the proof use a zero-free region, and why is the density estimate not enough?

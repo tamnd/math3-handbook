@@ -2,11 +2,11 @@
 title: Two consequences, and more
 ---
 
-The Riemann hypothesis and its generalization give strong bounds in problems that do not mention zeros. We prove one example in full. The other results of this section are stated with their sources.
+Strong bounds follow from the hypothesis in problems that do not mention zeros. We prove one example in full. The other results are stated with their sources.
 
 ## The least nonresidue
 
-Let $p$ be an odd prime. How large is the least [[quadratic-nonresidue|quadratic nonresidue]] modulo $p$? In the following proof a character that is 1 on all small primes would have to agree with $\zeta$ too long.
+Let $p$ be an odd prime. How large is the least [[quadratic-nonresidue|quadratic nonresidue]] modulo $p$?
 
 ::: theorem thm:anrh-ankeny (Ankeny)
 Let $\chi$ be a character modulo $q$ with $\chi \neq \chi_0$. Suppose that all zeros of $L(s, \chi)$ with $0 < \sigma < 1$ have $\sigma = \frac12$. Then there is a prime $\ell$ with $\ell \nmid q$, $\chi(\ell) \neq 1$ and
@@ -28,7 +28,7 @@ $$ \Big| \sum_\rho W(\rho) y^\rho \Big| = O\Big( \sqrt y \sum_\rho \frac{1}{1 + 
 *Step 3: comparison.* Together $y + o(y) = O(\sqrt y \log q + \log q \log y) = O(\sqrt y \log q)$. So there is an absolute $y_0$ with $\sqrt y = O(\log q)$ for $y \ge y_0$. This means $y = O(\log^2 q)$, and it holds for $y < y_0$ too, because $q \ge 3$. If $y = C \log^2 q$ with a large $C$, there is a contradiction.
 :::
 
-The proof does not give a number for $C$. For that we would need a weight and all the constants above.
+The proof does not compute $C$.
 
 ::: corollary cor:anrh-nonresidue (Least quadratic nonresidue)
 If the generalized Riemann hypothesis holds, then the least quadratic nonresidue modulo an odd prime $p$ is $O(\log^2 p)$.
@@ -38,14 +38,14 @@ If the generalized Riemann hypothesis holds, then the least quadratic nonresidue
 Take $\chi(n) = \big( \frac np \big)$ and $q = p$. The prime $\ell$ of the theorem has $\chi(\ell) = -1$.
 :::
 
-The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$ and the quotient is $0.3413$. The largest $n_p$ in this range is 43, for $p = 366\,791$. Without a hypothesis the best known bounds are powers of $p$. @thm:anls-linnik says only that exceptions to a bound $p^\varepsilon$ are rare.
+The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$, and the quotient is $0.3413$. The largest $n_p$ in this range is 43, for $p = 366\,791$. Without a hypothesis we know only that exceptions to a bound $p^\varepsilon$ are rare (@thm:anls-linnik).
 
-- *Constants.* Ankeny proved his theorem in 1952 [@ankeny1952]. Bach made it explicit in 1990 [@bach1990]: if the generalized Riemann hypothesis holds, every proper subgroup of $(\mathbb{Z}/q\mathbb{Z})^\times$ misses a prime $\ell < 2 \log^2 q$, and one with $\ell \nmid q$ and $\ell < 3 \log^2 q$. Lamzouri, Li and Soundararajan have $n_p < \log^2 p$ for all primes $p \ge 5$ [@lamzourietal2015].
-- *Miller's test.* If an odd number $n$ is composite, the bases $b$ for which $n$ passes the [[miller-rabin-test|Miller-Rabin test]] lie in a proper subgroup modulo $n$, or $n$ is a prime power and fails for a small base. So the generalized Riemann hypothesis implies that a base $b \le C \log^2 n$ proves that $n$ is composite. This gives a test without chance in polynomial time [@miller1976]. The hypothesis is needed for the characters modulo the divisors of $n$, and not only for $\zeta$.
+- *Constants.* Ankeny proved his theorem in 1952 [@ankeny1952]. In 1990 Bach made it explicit under the generalized Riemann hypothesis [@bach1990]: every proper subgroup of $(\mathbb{Z}/q\mathbb{Z})^\times$ misses a prime $\ell < 2 \log^2 q$, and one with $\ell \nmid q$ and $\ell < 3 \log^2 q$. In 2015 Lamzouri, Li and Soundararajan had $n_p < \log^2 p$ for all primes $p \ge 5$ [@lamzourietal2015].
+- *Miller's test.* If $n$ is odd and composite, the bases for which $n$ passes the [[miller-rabin-test|Miller-Rabin test]] lie in a proper subgroup modulo $n$. By Bach's theorem some base $b < 2 \log^2 n$ then proves that $n$ is composite. So the generalized hypothesis for the characters modulo $n$ gives a test without chance in polynomial time [@miller1976].
 
 ## Distances between zeros
 
-How are the zeros on the line distributed? For $\alpha \in \mathbb{R}$ let
+For $\alpha \in \mathbb{R}$ let
 $$ F(\alpha, T) = \Big( \frac{T}{2\pi} \log T \Big)^{-1} \sum_{0 < \gamma, \gamma' \le T} T^{i\alpha(\gamma - \gamma')} \, \frac{4}{4 + (\gamma - \gamma')^2} . $$ {#eq:anrh-pair}
 Montgomery proved in 1973, under the Riemann hypothesis, that for each fixed $\alpha$ with $0 < |\alpha| < 1$
 $$ F(\alpha, T) \to |\alpha| \qquad (T \to \infty) $$
@@ -55,7 +55,7 @@ The same density belongs to the eigenvalues of large random Hermitian matrices. 
 
 ## A constant that would have to be zero
 
-The function $\xi(\frac12 + \frac{iz}{2})$ is a Fourier integral. One can multiply the function inside the integral by $e^{tu^2}$ and get a family $H_t(z)$, with $H_0(z) = \frac18 \xi(\frac12 + \frac{iz}{2})$. There is a real number $\Lambda$, the *de Bruijn-Newman constant*, such that all zeros of $H_t$ are real if and only if $t \ge \Lambda$ [@debruijn1950] [@newman1976]. The Riemann hypothesis is equivalent to $\Lambda \le 0$. Rodgers and Tao proved $\Lambda \ge 0$ in 2020 [@rodgerstao2020], and $\Lambda \le 0.2$ is known [@platttrudgian2021]. So if the hypothesis is true, then $\Lambda = 0$.
+The function $\xi(\frac12 + \frac{iz}{2})$ is a Fourier integral. With a factor $e^{tu^2}$ inside the integral we get a family $H_t(z)$, where $H_0(z) = \frac18 \xi(\frac12 + \frac{iz}{2})$. There is a real number $\Lambda$, the *de Bruijn-Newman constant*, such that all zeros of $H_t$ are real if and only if $t \ge \Lambda$ [@debruijn1950] [@newman1976]. The Riemann hypothesis is equivalent to $\Lambda \le 0$. Rodgers and Tao proved $\Lambda \ge 0$ in 2020 [@rodgerstao2020], and $\Lambda \le 0.2$ is known [@platttrudgian2021].
 
 ::: check chk:anrh-consequences
 1. Why is the least quadratic nonresidue a prime?

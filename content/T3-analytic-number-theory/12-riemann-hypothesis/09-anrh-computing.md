@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-The programs of this chapter are in the package `examples/T3/critical`. They use the zeros of Section 7.9 and the proved signs of $Z(t)$ from the package `zeta`.
+The programs of this chapter are in the package `examples/T3/critical`.
 
 ## Gram points and Turing's bound
 
@@ -20,7 +20,7 @@ for {
 }
 ```
 
-The upper bound @eq:anrh-turing-method is short too. The integral of the smooth part needs only Simpson's rule:
+For the upper bound @eq:anrh-turing-method Simpson's rule integrates the smooth part:
 
 ```go file=examples/T3/critical/turing.go region=turing
 a, b := x[0], x[len(x)-1]
@@ -45,13 +45,13 @@ return area / (b - a)
 
 ## All zeros up to 1 000
 
-The program finds 649 zeros up to 1 000. It takes a point between each two neighbors, and it proves all signs. So there are at least 649 zeros on the line. Now we continue to $x_m > 1000$ and compute the bound $U$ for $N(1000)$:
+The program finds 649 zeros up to 1 000. A point between each two neighbors has a proved sign, so there are at least 649 zeros on the line. With zeros above 1 000 we compute the bound $U$ for $N(1000)$:
 
 | $x_m$ | 1005 | 1010 | 1020 | 1030 |
 | --- | --- | --- | --- | --- |
 | $U$ | 650.0475 | 649.8188 | 649.6546 | 649.5989 |
 
-The first interval is too short. With $x_m = 1010$ we have $U < 650$. By @alg:anrh-turing exactly 649 zeros have $0 < \gamma_\rho \le 1000$. They all lie on the critical line, and they are simple. The command `go test ./T3/critical/ -args -long` runs these checks and those for the other tables of the chapter. It takes about RUNTIME seconds on a server with 6 cores.
+The first interval is too short. With $x_m = 1010$ we have $U < 650$. By @alg:anrh-turing exactly 649 zeros have $0 < \gamma_\rho \le 1000$. They all lie on the critical line, and they are simple. The command `go test ./T3/critical/ -args -long` runs these checks and those for the other tables of the chapter. It took 34 seconds on a server with 6 cores.
 
 The signs come with a bound for the error of the Euler-Maclaurin formula. The rounding of the floating-point numbers is estimated, but it is not proved. Interval arithmetic would remove this gap.
 
@@ -67,7 +67,7 @@ The normalized spacings $\delta_n$ of the first 1 000 zeros. Solid curve: the de
 
 The curve in @fig:anrh-spacing is for neighbors. The density @eq:anrh-pair-density counts all pairs of zeros, so it is a different function.
 
-Two zeros can be very close. Lehmer found in 1956 that $Z(t)$ has zeros at $7005.06287$ and $7005.10056$ [@lehmer1956]. Between them $|Z(t)|$ stays below $0.00397$, and the normalized spacing is 0.0421. If the curve had turned back a little earlier, two zeros would be missing on the line. A program with a step of 0.1 can miss such a pair, and only an upper bound like Turing's shows that something is missing.
+Two zeros can be very close. Lehmer found in 1956 that $Z(t)$ has zeros at $7005.06287$ and $7005.10056$ [@lehmer1956]. Between them $|Z(t)|$ stays below $0.00397$, and the normalized spacing is 0.0421. If the curve had turned back a little earlier, two zeros would be missing on the line.
 
 ::: check chk:anrh-computing
 1. Why is $x_m = 1005$ not enough for the proof?

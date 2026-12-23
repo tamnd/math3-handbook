@@ -2,25 +2,23 @@
 title: Checking zeros up to a height
 ---
 
-A sign change of $Z(t)$ proves that there is a zero on the critical line. So a program can prove that there are *at least* 649 zeros on the line up to the height 1 000. How do we prove that there are no others? By @thm:anxf-riemann-von-mangoldt we must know the integer
+A program finds 649 sign changes of $Z(t)$ up to the height 1 000. How do we prove that there are no other zeros? By @thm:anxf-riemann-von-mangoldt we must know the integer
 $$ N(T) = 1 + \frac{\vartheta(T)}{\pi} + S(T) . $$
-In Section 7.9 we followed the argument of $\zeta$ along a path. Turing found a method that needs only signs of $Z(t)$ [@turing1953]. It uses that the mean of $S(t)$ is small.
+In Section 7.9 we followed the argument of $\zeta$ along a path. Turing found a method that needs only signs of $Z(t)$, because the mean of $S(t)$ is small [@turing1953].
 
 ## Gram points
 
-The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-point|**Gram point**]] $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Since $Z(t) = e^{i\vartheta(t)} \zeta(\frac12 + it)$, we have
-$$ \zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n) . $$
-Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. This is called *Gram's law*, but it is not a law: it first fails at $n = 126$.
+The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-point|**Gram point**]] $g_n$ is the number $t \ge 7$ with $\vartheta(t) = \pi n$. Then $\zeta(\tfrac12 + i g_n) = (-1)^n Z(g_n)$. Gram observed in 1903 that this number is usually positive [@gram1903]. If it is positive at $g_n$ and $g_{n+1}$, there is a zero between them. This rule is called *Gram's law*, but it first fails at $n = 126$.
 
-| $n$ | 0 | 1 | 2 | 125 | 126 | 127 | 128 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| $g_n$ | 17.8456 | 23.1703 | 27.6702 | 280.8024 | 282.4547 | 284.1045 | 285.7517 |
-| $Z(g_n)$ | 2.3402 | $-1.4574$ | 2.8451 | $-7.0032$ | $-0.0276$ | $-1.4283$ | 1.9804 |
+| $n$ | 0 | 1 | 125 | 126 | 127 | 128 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $g_n$ | 17.8456 | 23.1703 | 280.8024 | 282.4547 | 284.1045 | 285.7517 |
+| $Z(g_n)$ | 2.3402 | $-1.4574$ | $-7.0032$ | $-0.0276$ | $-1.4283$ | 1.9804 |
 
-At $g_{126}$ the sign should be positive. @fig:anrh-gram shows what happens: the zero has moved a little beyond the Gram point. Among the Gram points $g_0, \dots, g_{647}$ below 1 000 there are 22 failures.
+At $g_{126}$ the sign should be positive, but the zero has moved a little beyond the Gram point (@fig:anrh-gram). Among the Gram points $g_0, \dots, g_{647}$ below 1 000 there are 22 failures.
 
 ::: figure fig:anrh-gram {fig=t3-anrh-gram width=0.95}
-The function $Z(t)$ with its zeros (circles) and the Gram points $g_{124}$ to $g_{129}$ (vertical dashed lines). Between $g_{125}$ and $g_{126}$ there is no zero, and between $g_{126}$ and $g_{127}$ there are two.
+The function $Z(t)$ with its zeros (circles) and Gram points (vertical dashed lines). There is no zero between $g_{125}$ and $g_{126}$, and there are two between $g_{126}$ and $g_{127}$.
 :::
 
 ## The integral of S(t)
@@ -60,7 +58,7 @@ The upper bound with $x = \frac74$ bounds the sum. The lower bound with $x \le \
 $$ -J(T) \le 2 \cdot 1.506 + 1.218 + \tfrac12 \log \frac{T}{2\pi} + \frac{11}{T^2} < \tfrac12 \log T + 3.37 . $$
 :::
 
-The lower bound in @eq:anrh-turing-digamma with $x = \frac14$ also shows that $\vartheta'(t) > 0$ for $t \ge 7$. Turing's own constants for $168\pi < T_1 < T_2$ were $2.07$ and $0.128$. Lehman corrected the proof and got $1.7$ and $0.114$ [@lehman1970], and Trudgian has $2.067$ and $0.059$ [@trudgian2011].
+The lower bound in @eq:anrh-turing-digamma with $x = \frac14$ also shows that $\vartheta'(t) > 0$ for $t \ge 7$. Turing's own constants, for $T_1 > 168\pi$, were $2.07$ and $0.128$. Lehman corrected the proof and got $1.7$ and $0.114$ [@lehman1970], and Trudgian has $2.067$ and $0.059$ [@trudgian2011].
 
 ## Turing's method
 
@@ -73,7 +71,7 @@ $$ N(x_0) \le \frac{1}{x_m - x_0} \Big( 2 + \tfrac15 \log x_m + \int_{x_0}^{x_m}
 Each interval $(x_{j-1}, x_j)$ contains a zero. So $N(t) \ge N(x_0) + \#\{ j \ge 1 : x_j \le t \}$ on $[x_0, x_m]$, and $\int_{x_0}^{x_m} N(t) \, dt \ge (x_m - x_0) N(x_0) + \sum_j (x_m - x_j)$. On the other hand $N(t) = 1 + \frac{\vartheta(t)}{\pi} + S(t)$. Now use @thm:anrh-turing.
 :::
 
-If zeros up to $x_0$ were missed, then $S(t)$ would be larger by a whole number on a long interval, and its integral would be too large. In this way a few zeros above $x_0$ prove a statement about all zeros below it.
+If the list had missed zeros below $x_0$, then $S(t)$ would be larger by a whole number on a long interval, and its integral would be too large.
 
 ::: algorithm alg:anrh-turing (Proof that a list of zeros is complete)
 **Input:** a height $T \ge 14$, and $K$ disjoint intervals in $(0, T)$ with proved sign changes of $Z$.
@@ -85,7 +83,7 @@ If zeros up to $x_0$ were missed, then $S(t)$ would be larger by a whole number 
 **Output:** "complete" proves that $N(T) = K$, that all zeros with $0 < \gamma_\rho \le T$ lie on the critical line, and that they are simple.
 :::
 
-The output is correct because $K \le N(T) \le U < K + 1$. The largest computation of this kind is by Platt and Trudgian, who used interval arithmetic [@platttrudgian2021]. Their result of 2021 is: *the lowest $12\,363\,153\,437\,138$ zeros, up to the height $3\,000\,175\,332\,800$, have the real part $\frac12$.*
+The output is correct because $K \le N(T) \le U < K + 1$, and $K = N(T)$ leaves only one zero for each interval. Platt and Trudgian used this kind of argument with interval arithmetic [@platttrudgian2021]. Their result of 2021 is: *the lowest $12\,363\,153\,437\,138$ zeros, up to the height $3\,000\,175\,332\,800$, have the real part $\frac12$.*
 
 ::: check chk:anrh-turing
 1. Find $N(g_n)$ if $S(g_n) = 0$.

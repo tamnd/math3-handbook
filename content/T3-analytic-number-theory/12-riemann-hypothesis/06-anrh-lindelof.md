@@ -2,7 +2,7 @@
 title: The Lindelöf hypothesis
 ---
 
-The Riemann hypothesis is about zeros. The next hypothesis is about size. In 1908 Lindelöf asked how fast $\zeta(\frac12 + it)$ can grow [@lindelof1908]. The convexity bound gives the exponent $\frac14$, and @thm:anex-zeta-half gives $\frac16$.
+The next hypothesis is about size. In 1908 Lindelöf asked how fast $\zeta(\frac12 + it)$ can grow [@lindelof1908]. The convexity bound gives the exponent $\frac14$, and @thm:anex-zeta-half gives $\frac16$.
 
 ::: definition def:anrh-lindelof (Lindelöf hypothesis)
 The [[lindelof-hypothesis|**Lindelöf hypothesis**]] says: for every $\varepsilon > 0$ we have $\zeta(\tfrac12 + it) = O_\varepsilon(t^\varepsilon)$ for $t \ge 1$.
@@ -28,7 +28,7 @@ with the principal logarithm. The imaginary part of $l(s)$ is $O(t)$, and that o
 A finite convex function on $\mathbb{R}$ is continuous, so $\mu_\zeta(1) = 0$. If $\mu_\zeta(\sigma_0) < 0$ for some $\sigma_0 < 1$, then the convexity on $[\sigma_0, 3]$ would give a negative value at 2. The values for $\sigma \le 0$ follow from the last formula.
 :::
 
-So the graph of $\mu_\zeta$ lies between the two lines of the hypothesis and any convex upper bound (@fig:anrh-growth). A bound at $\sigma = \frac12$ improves all $\sigma$ between 0 and 1: from $\mu_\zeta(\frac12) \le \frac16$ we get $\mu_\zeta(\sigma) \le \frac{1 - \sigma}{3}$ for $\frac12 \le \sigma \le 1$.
+A bound at $\sigma = \frac12$ improves all $\sigma$ between 0 and 1 (@fig:anrh-growth): from $\mu_\zeta(\frac12) \le \frac16$ we get $\mu_\zeta(\sigma) \le \frac{1 - \sigma}{3}$ for $\frac12 \le \sigma \le 1$.
 
 ::: figure fig:anrh-growth {fig=t3-anrh-growth width=0.85}
 Upper bounds for the growth exponent $\mu_\zeta(\sigma)$. Short dashes: the convexity bound. Long dashes: from the exponent $\frac16$ at $\sigma = \frac12$. Solid: the Lindelöf hypothesis, $\max(0, \frac12 - \sigma)$. The dot at $\sigma = \frac12$ is Bourgain's exponent $\frac{13}{84}$.
@@ -42,9 +42,9 @@ If the Riemann hypothesis is true, then $\mu_\zeta(\sigma) = \max(0, \frac12 - \
 By @lem:anrh-log-zeta we have $\zeta(\sigma + it) = O_{\varepsilon,\sigma}(t^\varepsilon)$ for each $\sigma > \frac12$. So $\mu_\zeta(\sigma) = 0$ for $\sigma > \frac12$, and $\mu_\zeta(\frac12) = 0$ by the continuity. The formula in @prop:anrh-growth-exponent gives the values for $\sigma < \frac12$.
 :::
 
-Is the converse true? Nobody knows. The best exponent that is proved is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Three facts show where the hypothesis stands.
+Nobody knows whether the converse is true. The best exponent that is proved is $\frac{13}{84} = 0.1547\ldots$ [@bourgain2017]. Three facts show where the hypothesis stands.
 
-- *Zeros.* Backlund showed that the Lindelöf hypothesis is equivalent to this statement: for each $\delta > 0$ the number of zeros with $\beta_\rho \ge \frac12 + \delta$ and $T < \gamma_\rho \le T + 1$ is $o(\log T)$ as $T \to \infty$ [@backlund1919]. The Riemann hypothesis says that this number is 0. So the Lindelöf hypothesis allows zeros off the line, but fewer than the trivial bound $O(\log T)$.
+- *Zeros.* Backlund showed that the Lindelöf hypothesis is equivalent to this statement: for each $\delta > 0$ the number of zeros with $\beta_\rho \ge \frac12 + \delta$ and $T < \gamma_\rho \le T + 1$ is $o(\log T)$ as $T \to \infty$ [@backlund1919]. The Riemann hypothesis says that this number is 0, and the trivial bound is $O(\log T)$.
 - *Mean values.* It is also equivalent to $\int_1^T |\zeta(\frac12 + it)|^{2k} \, dt = O_{k,\varepsilon}(T^{1 + \varepsilon})$ for all $k \ge 1$ [@titchmarsh1986, Chapter 13]. For $k = 1$ this is @thm:anls-zeta-mean-square.
 - *Primes.* Ingham proved that $\mu_\zeta(\frac12) \le c$ gives every $\theta > \frac{1 + 4c}{2 + 4c}$ in @eq:anrh-hoheisel [@ingham1937]. The value $c = \frac16$ gives $\frac58$, and $c = 0$ gives $\frac12$.
 
