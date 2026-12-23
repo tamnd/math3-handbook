@@ -1,10 +1,10 @@
 ---
-title: "Link: lattices in semisimple groups"
+title: Lattices in semisimple groups
 ---
 
-This section is a preview of volume G30 on discrete subgroups of Lie groups. The other sections do not use it. It states three theorems without proof.
+This section looks ahead to the general theory of lattices, which is the subject of G30 Lattices and Rigidity. The other sections do not use it. It states three theorems without proof.
 
-## Three theorems about all lattices {#sec:mahl-link-g30-theorems link=G30}
+## Three theorems about all lattices {#sec:mahl-link-g30-theorems}
 
 We proved that some groups are lattices. The converse direction asks what is true for an unknown lattice $\Gamma$ in a semisimple Lie group $G$. The answer is that $\Gamma$ knows much of $G$, and that $\Gamma$ often comes from arithmetic.
 
