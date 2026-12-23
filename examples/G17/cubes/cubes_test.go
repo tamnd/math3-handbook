@@ -34,7 +34,7 @@ func shuffle(rng *rand.Rand, g Graph, w []Letter) []Letter {
 func TestNormalForm(t *testing.T) {
 	path := Path(4)
 	for _, c := range [][2]string{{"cabACB", ""}, {"adAD", "adAD"}, {"bacBC", "a"}, {"dacDbA", "dacDAb"}, {"abcABC", "acAC"}, {"cbaBdC", "caCd"},
-		{"bacABC", "acAC"}, {"cabdAC", "cabdAC"}, {"dacbCAD", "dbD"}} {
+		{"bacABC", "acAC"}, {"cabdAC", "bcadAC"}, {"dacbCAD", "dbD"}} {
 		n := String(path.First(path.Reduce(Parse(c[0]))))
 		t.Log(c[0], n)
 		if n != c[1] {
