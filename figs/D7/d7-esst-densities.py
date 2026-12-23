@@ -26,7 +26,7 @@ ALT = ("Two horizontal lines from 0 to 1. The upper one has dots at 0, 1/2, 2/3,
 def densities(c):
     for y, k, pts in ((1, 2, TOP), (0, 3, LOW)):
         g = float(GAP[k])
-        c.region([(0, y - 0.13), (g, y - 0.13), (g, y + 0.13), (0, y + 0.13)], color="light")
+        c.region([(0, y - 0.13), (g, y - 0.13), (g, y + 0.13), (0, y + 0.13)], color="muted")
         c.segment((0, y), (1, y), color="ink", width=0.8)
         c.segment((1, y - 0.07), (1, y + 0.07), color="ink", width=0.8)
         c.label((1, y - 0.1), "1", pos="below", size="footnotesize")
