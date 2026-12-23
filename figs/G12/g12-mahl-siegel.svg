@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.79pt" height="126.91pt" viewBox="0 0 338.79 126.91">
 <!-- figure g12-mahl-siegel from figs/G12/g12-mahl-siegel.py, function picture; fig:mahl-siegel -->
-<metadata id="m3-figure">{"name": "g12-mahl-siegel", "source": "figs/G12/g12-mahl-siegel.py", "function": "picture", "labels": ["fig:mahl-siegel"], "sha256": "2437ed67ced00acac18cee701c123dd3b23be68c95ca9685817c6b481e6545ce", "alt": "Two pictures of a strip in the upper half-plane. On the left the strip starts at a horizontal line, and two light pieces of it lie below the unit circle. On the right the two images of these pieces lie above the circle."}</metadata>
+<metadata id="m3-figure">{"name": "g12-mahl-siegel", "source": "figs/G12/g12-mahl-siegel.py", "function": "picture", "labels": ["fig:mahl-siegel"], "sha256": "05e6f4a21aeee8f56ea3593460f50043f7b59f7d3afb9faf99a3668498a24312", "alt": "Two pictures of a strip in the upper half-plane. On the left the strip starts at a horizontal line, and two light pieces of it lie below the unit circle. On the right the two images of these pieces lie above the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -92,21 +92,21 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 119.37 -76.76 L 119.37 0 " transform="matrix(0.999, 0, 0, -0.999, -2.299, 2.589)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 45.16 -76.76 L 119.37 -76.76 " transform="matrix(0.999, 0, 0, -0.999, -2.299, 2.589)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="121.51" y="93.302"/>
+<use xlink:href="#glyph-0-0" x="67.697" y="94.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="128.83" y="93.302"/>
+<use xlink:href="#glyph-0-1" x="75.017" y="94.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="138.327" y="89.487"/>
+<use xlink:href="#glyph-1-0" x="84.514" y="90.649"/>
 </g>
-<path fill="none" stroke-width="0.239" stroke="#1f2328" stroke-miterlimit="10" d="M -53.86 78.57 L -51.08 78.57 " transform="matrix(0.999, 0, 0, -0.999, 195.773, 162.662)"/>
+<path fill="none" stroke-width="0.239" stroke="#1f2328" stroke-miterlimit="10" d="M -53.86 78.57 L -51.08 78.57 " transform="matrix(0.999, 0, 0, -0.999, 141.96, 163.824)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="141.953" y="89"/>
+<use xlink:href="#glyph-1-1" x="88.14" y="90.162"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -57.49 71.74 L -51.08 71.74 " transform="matrix(0.999, 0, 0, -0.999, 195.773, 162.662)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -57.49 71.74 L -51.08 71.74 " transform="matrix(0.999, 0, 0, -0.999, 141.96, 163.824)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="140.14" y="97.603"/>
+<use xlink:href="#glyph-1-2" x="86.327" y="98.764"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="75.586" y="39.004"/>
