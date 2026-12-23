@@ -1,0 +1,11 @@
+key: scholze2012
+type: article
+authors: [Peter Scholze]
+title: Perfectoid spaces
+journal: Publications mathématiques de l'IHÉS
+volume: 116
+year: 2012
+pages: 245-313
+doi: 10.1007/s10240-012-0042-x
+open: false
+note: Defines perfectoid fields and spaces and their tilts, and compares the finite extensions of a perfectoid field with those of its tilt.

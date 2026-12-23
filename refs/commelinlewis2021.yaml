@@ -1,0 +1,10 @@
+key: commelinlewis2021
+type: inproceedings
+authors: [Johan Commelin, Robert Y. Lewis]
+title: Formalizing the ring of Witt vectors
+booktitle: "CPP 2021: Proceedings of the 10th ACM SIGPLAN International Conference on Certified Programs and Proofs"
+year: 2021
+pages: 264-277
+doi: 10.1145/3437992.3439919
+open: false
+note: Describes the construction of the ring of Witt vectors in Lean, with the isomorphism between the Witt vectors over F_p and the p-adic integers.
