@@ -1,7 +1,7 @@
 ---
 title: "Công thức đối diện tích"
 source: content/N20-geometric-measure-theory/03-area-coarea/06-arco-coarea.md
-source_hash: "937ec100"
+source_hash: "24a3e578"
 translator: agent
 reviewed_by: ""
 ---

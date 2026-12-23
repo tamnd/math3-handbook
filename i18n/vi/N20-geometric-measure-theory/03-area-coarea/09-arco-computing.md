@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/N20-geometric-measure-theory/03-area-coarea/09-arco-computing.md
-source_hash: "9e1b746c"
+source_hash: "e96bf128"
 translator: agent
 reviewed_by: ""
 ---

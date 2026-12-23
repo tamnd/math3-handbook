@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N20-geometric-measure-theory/03-area-coarea/solutions.md
-source_hash: "fdba644e"
+source_hash: "3e8ce2ce"
 translator: agent
 reviewed_by: ""
 ---
