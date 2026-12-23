@@ -74,7 +74,7 @@ The class of $g_m$ in $U_K^{(m)}/U_K^{(m + 1)} \cong \mathbb{F}_q$ is $\sum_i c_
 **Bijective.** Let $u \in U_K^{(1)}$. There is exactly one choice of digits for $m = 1$ with $ug_1^{-1} \in U_K^{(2)}$, then exactly one for $m = 2$ with $u(g_1g_2)^{-1} \in U_K^{(3)}$, and so on. The product of all $g_m$ is $u$. If two families have the same image, then the same argument shows level by level that their digits are equal. A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
 :::
 
-::: example ex:lcdv-units-f2 (The first factors for $\mathbb{F}_2((t))$)
+::: example ex:lcdv-units-f2 (The first factors in characteristic 2)
 Here $f = 1$, and the generators are $1 + t, 1 + t^3, 1 + t^5, \ldots$ Take $u = 1 + t + t^2$. We have $u/(1 + t) = 1 + t^2/(1 + t) = 1 + t^2 + t^3 + \cdots$ The factor for $m = 2 = 1 \cdot 2$ is $(1 + t)^2 = 1 + t^2$. In the next step we find the factor $1 + t^3$. In fact $u(1 + t) = 1 + t^3$, so $u = (1 + t)^{-1}(1 + t^3)$, and $-1 = 1 + 2 + 4 + \cdots$ in $\mathbb{Z}_2$.
 :::
 
