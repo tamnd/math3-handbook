@@ -2,7 +2,7 @@
 title: The logarithm of the dimension
 ---
 
-By @thm:mci-khinchin the norm of $S = \sum_i \varepsilon_i A_i$ has a mean of at most $\sigma \sqrt{2 \log(2n)}$. It is also at least $\sigma/\sqrt3$ (@exr:mci-lower). So the only open question is the logarithm. It depends on the matrices $A_i$.
+By @thm:mci-khinchin the norm of $S = \sum_i \varepsilon_i A_i$ has a mean of at most $\sigma \sqrt{2 \log(2n)}$. It is also at least $\sigma/\sqrt3$ (@exr:mci-lower). So only the logarithm is open, and it depends on the matrices $A_i$.
 
 ::: example ex:mci-gaussian-diagonal (A diagonal matrix)
 Let $D = \sum_{i \le n} g_i e_i e_i^{\mathsf T}$ with independent $N(0, 1)$ variables $g_i$. Then $\sigma = 1$ and $\lVert D \rVert = \max_i \lvert g_i \rvert$. By @prop:sgv-gaussian-maximum $\mathbb{E} \lVert D \rVert$ divided by $\sqrt{2 \log n}$ has a lower limit of at least $1$, and by @thm:mci-khinchin the limit is $1$. Here the logarithm is needed, with the constant $\sqrt2$.
@@ -12,7 +12,7 @@ Let $D = \sum_{i \le n} g_i e_i e_i^{\mathsf T}$ with independent $N(0, 1)$ vari
 Let $G$ be a symmetric $n \times n$ matrix with independent $N(0, 1)$ entries on and above the diagonal. Then $G = \sum_{i \le j} g_{ij} A_{ij}$, where $A_{ij}$ has the entry $1$ at the places $(i, j)$ and $(j, i)$. The square $A_{ij}^2$ is $e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$ for $i \ne j$, so $\sum A_{ij}^2 = nI$ and $\sigma = \sqrt n$. The bound is $\sqrt{2n \log(2n)}$. But the parts of $G$ above and below the diagonal are matrices with independent entries of mean $0$, some of them $0$. So @thm:rmn-upper gives $\mathbb{E} \lVert G \rVert \le C \sqrt n = C \sigma$, with no logarithm.
 :::
 
-@fig:mci-diagonal shows both matrices. In the diagonal family all $A_i$ commute. Each eigenvalue is an independent chance for a large value. In the full family the matrices share no basis of eigenvectors, and a direction that is good for one of them is of no use to the others.
+@fig:mci-diagonal shows both matrices. In the diagonal family each eigenvalue is an independent chance for a large value. In the full family the matrices $A_{ij}$ share no basis of eigenvectors, and a direction that is good for one of them is of no use to most others.
 
 ::: figure fig:mci-diagonal {fig=p8-mci-diagonal width=0.85}
 The mean of $\lVert S \rVert / \sigma$ against $n$ on a logarithmic axis, from $200$ draws for each point. Dots: the diagonal matrix $D$. Squares: the full matrix $G$. The dashed line is the bound $\sqrt{2 \log(2n)}$.
@@ -20,7 +20,7 @@ The mean of $\lVert S \rVert / \sigma$ against $n$ on a logarithmic axis, from $
 
 A theorem from 2023 measures this effect. Let $S = \sum_i g_i A_i$ with independent $N(0, 1)$ variables, and let $v^2$ be the largest value of $\sum_i (\operatorname{tr} A_i R)^2$ over the matrices $R$ with $\lVert R \rVert_F = 1$. Bandeira, Boedihardjo and van Handel proved that
 $$ \mathbb{E} \lVert S \rVert \le 2\sigma + C v^{1/2} \sigma^{1/2} (\log n)^{3/4} $$ {#eq:mci-free}
-[@bandeira2023]. For $D$ we have $v = \sigma = 1$, and the second term is large. For $G$ we have $v = \sqrt2$ and $\sigma = \sqrt n$, and the second term is of smaller order than $2 \sqrt n$. We do not prove @eq:mci-free. Its proof compares $S$ with an operator on a space of infinite dimension.
+[@bandeira2023]. For $D$ we have $v = \sigma = 1$, and the second term is large. For $G$ we have $v = \sqrt2$ and $\sigma = \sqrt n$, and the second term is of smaller order than $2 \sqrt n$. The proof compares $S$ with an operator on a space of infinite dimension, and we do not give it.
 
 The dimension is also the wrong number when the variance sits in few directions. For a positive semidefinite $V \ne 0$ the number
 $$ r(V) = \frac{\operatorname{tr} V}{\lVert V \rVert} $$ {#eq:mci-effective-rank}
@@ -41,10 +41,10 @@ The function $e^{gx} - 1$ is convex and $0$ at $x = 0$. So on $[0, \sigma^2]$ it
 Put $a = \lambda t > 0$. The first terms of the series give $e^a - a - 1 \ge \frac{a^2}{2} + \frac{a^3}{6} + \frac{a^4}{24} + \frac{a^5}{120}$. This minus $\frac13 a^2 (1 + a)$ is $\frac{a^2}{120} (20 - 20a + 5a^2 + a^3) > 0$, because $20 - 20a + 5a^2 = 5(a - 2)^2 \ge 0$. So $\frac{e^a}{\psi(t)} = 1 + \frac{1 + a}{e^a - a - 1} \le 1 + \frac{3}{a^2}$. From $t \ge \sigma + \frac M3$ we get $t(t - \frac M3) \ge \sigma^2$, that is, $a = t^2/(\sigma^2 + Mt/3) \ge 1$. So the probability is at most $4 r(V) e^{-a + g\sigma^2} = 4 r(V) e^{-a/2}$. The matrices $-X_i$ give the other half.
 :::
 
-For $t$ below $\sigma + \frac M3$ the bound need not hold in this form, but there it would say little. Chapter 11 uses the effective rank for the covariance matrix of a law with few large directions.
+Chapter 11 uses the effective rank for the covariance matrix of a law with few large directions.
 
 ::: check chk:mci-logarithm
 1. Compute $r(V)$ for $V = I$, for a projection of the rank $k$, and for $V = \operatorname{diag}(1, \frac12, \frac14, \frac18)$.
 2. In the full matrix $G$ replace all entries outside the diagonal by $0$. How do $\sigma$ and the order of $\mathbb{E} \lVert G \rVert$ change?
-3. Which $V$ gives the best bound in @eq:mci-intrinsic, if $M$ is $0.1$ and $n$ is large: the matrix $\sum_i \mathbb{E} X_i^2$ or $\sigma^2 I$?
+3. Compare @eq:mci-intrinsic for $V = \sum_i \mathbb{E} X_i^2$ and for $V = \sigma^2 I$ with @eq:mci-bernstein.
 :::

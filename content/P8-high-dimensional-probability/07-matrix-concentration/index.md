@@ -10,7 +10,7 @@ Chapter 1 bounds a sum of independent numbers through the mean of its exponentia
 Images of the unit circle. (a) Under $e^A$, solid, and $e^B$, dashed. (b) Under $e^{A+B}$, solid, and under the symmetric matrix $e^{A/2} e^B e^{A/2}$, dashed. The half-axes of an ellipse are the eigenvalues. Their sum is $4.356$ for the solid ellipse and $4.762$ for the dashed one.
 :::
 
-The trace of $e^{A+B}$ is at most the trace of $e^A e^B$, for all symmetric $A$ and $B$. This inequality and a stronger one of Lieb carry the proofs of Hoeffding and Bernstein over to matrices. The price is a factor $n$, the dimension, in front of the exponential function. The hypotheses ask for no independent entries, only for independent summands. So the bounds apply to random graphs, to samples of columns and to incomplete tables.
+The trace of $e^{A+B}$ is at most the trace of $e^A e^B$, for all symmetric $A$ and $B$. This inequality and a stronger one of Lieb carry the proofs of Hoeffding and Bernstein over to matrices. The price is a factor $n$, the dimension, in front of the exponential function. The entries of one summand may depend on each other. So the bounds apply to random graphs, to samples of columns and to incomplete tables.
 
 ## Goals
 

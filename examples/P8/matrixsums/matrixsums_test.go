@@ -134,6 +134,7 @@ func TestEdgeSums(t *testing.T) {
 
 func TestExpectation(t *testing.T) {
 	near(t, "bound for n = 100", Expectation(1, 1, 100), 5.021, 5e-4)
+	near(t, "bound for n = 10^6", Expectation(1, 1, 1e6), 10.223, 5e-4)
 }
 
 func TestFamilies(t *testing.T) {

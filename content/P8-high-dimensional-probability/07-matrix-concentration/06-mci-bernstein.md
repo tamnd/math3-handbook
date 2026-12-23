@@ -23,7 +23,7 @@ $$ \mathbb{E} \operatorname{tr} e^{\lambda S} \le \operatorname{tr} e^{gV} \le n
 Take $\lambda = t/(\sigma^2 + Mt/3)$ for $t > 0$. Then $1 - \lambda M/3 = \sigma^2/(\sigma^2 + Mt/3)$ and $g \sigma^2 = \lambda t/2$, so @prop:mci-laplace gives the bound $n e^{-\lambda t/2}$, which is @eq:mci-bernstein-one. The matrices $-X_i$ satisfy the same hypotheses, and the union bound gives @eq:mci-bernstein. For $t = 0$ both bounds are at least $1$.
 :::
 
-The variance $\sigma^2$ is now the norm of the sum, not the sum of the norms. In @ex:mci-aw-loss it is $1$ and not $n$.
+Now $\sigma^2$ is the norm of the sum, not the sum of the norms. In @ex:mci-aw-loss it is $1$ and not $n$.
 
 ::: corollary cor:mci-expectation (The mean of the norm) {lean="none: rests on Lieb's concavity theorem"}
 Let $X_1, \ldots, X_N$ be as in @thm:mci-bernstein, where $\sigma = 0$ is allowed. Then

@@ -2,7 +2,7 @@
 title: Lieb's theorem
 ---
 
-To prove @eq:mci-wish we must replace $e^{X_1}$ by its mean, while the other summands stay fixed. Write $Y = e^{X_1}$ and collect the rest in a symmetric matrix $H$. The question is then if $\mathbb{E} \operatorname{tr} e^{H + \log Y} \le \operatorname{tr} e^{H + \log \mathbb{E} Y}$. This is Jensen's inequality for the function $A \mapsto \operatorname{tr} e^{H + \log A}$, so we need that this function is concave. For numbers it is the linear function $e^H A$. For matrices the concavity is a theorem of Elliott Lieb.
+To prove @eq:mci-wish we must replace $e^{X_1}$ by its mean, while the other summands stay fixed. Write $Y = e^{X_1}$ and collect the rest in a symmetric matrix $H$. We want $\mathbb{E} \operatorname{tr} e^{H + \log Y} \le \operatorname{tr} e^{H + \log \mathbb{E} Y}$. This is Jensen's inequality for the function $A \mapsto \operatorname{tr} e^{H + \log A}$, so we need that this function is concave. For numbers it is the linear function $e^H A$. For matrices the concavity is a theorem of Elliott Lieb.
 
 We write the function as a maximum. For positive definite $n \times n$ matrices $A$ and $B$ let
 $$ D(A \Vert B) = \operatorname{tr}\big( A \log A - A \log B - A + B \big) . $$ {#eq:mci-relative-entropy}
@@ -37,7 +37,7 @@ $$ \operatorname{tr} e^{H + \log A} = \max_T \big( \operatorname{tr}(TH) + \oper
 where $T$ runs over the positive definite matrices. The maximum is at $T = e^{H + \log A}$ and at no other $T$.
 :::
 
-This is the variational formula of Chapter 5 (@thm:lsi-variational) for matrices. It follows from $D \ge 0$ in a few lines (@exr:mci-variational).
+This is @thm:lsi-variational for matrices, and it follows from $D \ge 0$ (@exr:mci-variational).
 
 ::: theorem thm:mci-lieb (Lieb's concavity theorem) {lean="none: not in Mathlib"}
 Let $H$ be a symmetric $n \times n$ matrix. The function $f(A) = \operatorname{tr} e^{H + \log A}$ is concave on the positive definite $n \times n$ matrices. For a random positive definite matrix $Y$ with integrable entries

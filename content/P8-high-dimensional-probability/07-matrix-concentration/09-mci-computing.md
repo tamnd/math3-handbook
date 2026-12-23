@@ -26,9 +26,9 @@ Let $n \ge 2$, and let $h_k$ be the sum of the squares outside the diagonal afte
 A rotation keeps the sum of all squares, and in the rows and columns $p$ and $q$ it changes the pairs $(a_{pj}, a_{qj})$ by a rotation, for $j \ne p, q$. So outside the diagonal only the two entries at $(p, q)$ and $(q, p)$ change the sum, and $h_{k+1} = h_k - 2a_{pq}^2$. The largest of the $n(n-1)$ squares is at least their mean, so $a_{pq}^2 \ge h_k/(n(n-1))$. For the second part write the last matrix as $D + E$ with $D$ diagonal. Then $\lVert E \rVert \le \lVert E \rVert_F \le \eta$, and @cor:man-weyl bounds the change of the eigenvalues.
 :::
 
-For $\log A$ the numbers $a_{ii}$ at the end must be positive. This is so if $\eta$ is smaller than $\lambda_{\min}(A)$. The program needs far fewer rotations than the proposition allows. For random $5 \times 5$ matrices and $\eta = 10^{-14} \lVert A \rVert_F$ it needs about $33$ of them, and the bound is $612$. The tests check $e^{\log A} = A$ up to $10^{-12}$, both traces of @ex:mci-two-traces, and @thm:mci-golden-thompson and @thm:mci-lieb for random matrices of the order $5$.
+For $\log A$ the numbers $a_{ii}$ at the end must be positive. This is so if $\eta$ is smaller than $\lambda_{\min}(A)$. For random $5 \times 5$ matrices and $\eta = 10^{-14} \lVert A \rVert_F$ the program needs about $33$ rotations, and the bound is $612$. The tests check $e^{\log A} = A$ up to $10^{-12}$, and @thm:mci-golden-thompson and @thm:mci-lieb for random matrices of the order $5$.
 
-With the eigenvalues we can compare the bound with a simulation for several dimensions. We take the sum of @fig:mci-bernstein with $N = 20n$ summands. Then $\sum_i \mathbb{E} X_i^2 = \frac{2N}{n} I$ and $\sigma^2 = 40$ for each $n$.
+The eigenvalues also give the norm. We take the sum of @fig:mci-bernstein with $N = 20n$ summands. Then $\sum_i \mathbb{E} X_i^2 = \frac{2N}{n} I$ and $\sigma^2 = 40$ for each $n$.
 
 | $n$ | mean of $\lVert S \rVert$ | bound @eq:mci-expectation |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ With the eigenvalues we can compare the bound with a simulation for several dime
 | $20$ | $11.7$ | $18.4$ |
 | $40$ | $12.2$ | $20.2$ |
 
-The bound grows like $\sqrt{\log n}$. The simulated mean grows more slowly, and for large $n$ the number $2\sigma = 12.6$ of @eq:mci-free is a guess for it.
+The bound grows like $\sqrt{\log n}$. The simulated means stay below $2\sigma = 12.6$, the first term of @eq:mci-free.
 
 ::: check chk:mci-computing
 1. Do one step of @alg:mci-function for the matrix with the rows $(2, 1)$ and $(1, 2)$.

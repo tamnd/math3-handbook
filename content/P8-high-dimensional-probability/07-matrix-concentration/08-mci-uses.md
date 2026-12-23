@@ -2,9 +2,9 @@
 title: Three uses
 ---
 
-In each use a matrix that we see is a sum of independent matrices, and its mean is the matrix that we want.
+In each use the matrix that we see is a sum of independent matrices, and its mean is the matrix that we want.
 
-**A random graph.** Let the edges $\{i, j\}$ of a graph on $n$ vertices be independent with the probabilities $p_{ij}$, and let $A$ be the [[adjacency-matrix|adjacency matrix]]. For $G(n, p)$ all $p_{ij}$ are $p$, and the expected degree is $d = (n - 1)p$.
+*A random graph.* Let the edges $\{i, j\}$ of a graph on $n$ vertices be independent with the probabilities $p_{ij}$, and let $A$ be the [[adjacency-matrix|adjacency matrix]]. For $G(n, p)$ all $p_{ij}$ are $p$, and the expected degree is $d = (n - 1)p$.
 
 ::: proposition prop:mci-graph (The adjacency matrix is near its mean) {lean="none: rests on the matrix Bernstein inequality"}
 Let $d > 0$ be the largest expected degree, $d = \max_i \sum_j p_{ij}$, and let $0 < \delta \le 1$. Then
@@ -16,13 +16,13 @@ So if $d \ge \frac{16}{3} \delta^{-2} \log n$, then $\lVert A - \mathbb{E} A \rV
 For $i < j$ let $B_{ij} = e_i e_j^{\mathsf T} + e_j e_i^{\mathsf T}$, and let $a_{ij}$ be the entries of $A$. The matrices $X_{ij} = (a_{ij} - p_{ij}) B_{ij}$ are independent with mean $0$, their sum is $A - \mathbb{E} A$, and $\lVert X_{ij} \rVert \le 1$. Since $B_{ij}^2 = e_i e_i^{\mathsf T} + e_j e_j^{\mathsf T}$, the matrix $\sum_{i<j} \mathbb{E} X_{ij}^2$ is diagonal with the entries $\sum_j p_{ij} (1 - p_{ij}) \le d$. So $\sigma^2 \le d$. For $\sigma = 0$ we have $A = \mathbb{E} A$ almost surely. Otherwise @thm:mci-bernstein with $t = \delta d$ has the exponent $-\frac{\delta^2 d}{2(1 + \delta/3)} \le -\frac38 \delta^2 d$.
 :::
 
-By @prop:sgv-degrees all degrees of $G(n, p)$ are near $d$ under a condition of the same form. Some lower bound on $d$ is needed: for a fixed $d$ and each integer $k$ some vertex has the degree $k$ with a probability that tends to $1$. For such a vertex $i$ we have $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. @fig:mci-graph shows a simulation.
+Some lower bound on $d$ is needed. By @prop:sgv-degrees, for a fixed $d$ and each integer $k$ some vertex $i$ of $G(n, p)$ has the degree $k$ with a probability that tends to $1$. Then $\lVert A \rVert \ge \lvert A e_i \rvert = \sqrt k$, although $\lVert \mathbb{E} A \rVert = d$. @fig:mci-graph shows a simulation.
 
 ::: figure fig:mci-graph {fig=p8-mci-graph width=0.85}
 The mean of $\lVert A - \mathbb{E} A \rVert / d$ for $20$ random graphs $G(400, p)$ each, against the expected degree $d$ on a logarithmic axis: the dots. The solid line is $2/\sqrt d$. The dashed line is the bound @eq:mci-expectation with $\sigma^2 = d$ and $M = 1$, divided by $d$.
 :::
 
-**A sampled product.** Let $B$ be an $m \times K$ matrix with the columns $b_k$ and $C$ a $K \times n$ matrix with the rows $c_k^{\mathsf T}$, both not $0$. Then $BC = \sum_k b_k c_k^{\mathsf T}$. If $K$ is large, we can take a random sample of the $K$ terms. A term with long vectors gets a larger probability,
+*A sampled product.* Let $B$ be an $m \times K$ matrix with the columns $b_k$ and $C$ a $K \times n$ matrix with the rows $c_k^{\mathsf T}$, both not $0$. Then $BC = \sum_k b_k c_k^{\mathsf T}$. For a large $K$ we take a random sample of the $K$ terms, where long vectors get a larger probability,
 $$ p_k = \frac12 \Big( \frac{\lvert b_k \rvert^2}{\lVert B \rVert_F^2} + \frac{\lvert c_k \rvert^2}{\lVert C \rVert_F^2} \Big) . $$ {#eq:mci-sampling}
 
 ::: proposition prop:mci-product (A product from a sample) {lean="none: rests on the matrix Bernstein inequality"}
@@ -36,10 +36,10 @@ $$ \mathbb{E} ZZ^{\mathsf T} = \sum_{p_k > 0} \frac{\lvert c_k \rvert^2}{p_k} b_
 with a norm of at most $2r \lVert B \rVert^2 \lVert C \rVert^2$, and $\mathbb{E} Z^{\mathsf T} Z$ has the same bound. The matrices $X_i = \frac1N (Z_i - BC)$ have $\lVert X_i \rVert \le \frac{2r}{N} \lVert B \rVert \lVert C \rVert$, and $\mathbb{E} X_i X_i^{\mathsf T} \preceq \frac{1}{N^2} \mathbb{E} ZZ^{\mathsf T}$. So $\sigma^2 \le \frac{2r}{N} \lVert B \rVert^2 \lVert C \rVert^2$ in @cor:mci-rectangular.
 :::
 
-So about $r \log(m + n)/\eta^2$ terms, up to a constant, give an error of $\eta \lVert B \rVert \lVert C \rVert$. The number $K$ does not occur.
+So $N \ge C r \log(m + n)/\eta^2$ terms give a mean error of at most $\eta \lVert B \rVert \lVert C \rVert$ for $0 < \eta \le 1$. The number $K$ does not occur.
 
 ::: example ex:mci-columns (A sample of $1{,}000$ columns)
-Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.326 + 0.018 = 0.343$ times $\lVert B \rVert^2$. For the largest possible effective rank $100$ it is $1.81$, and this says nothing, since $P = 0$ has the error $1$.
+Let $B$ have $100$ rows, $C = B^{\mathsf T}$, and let the effective rank of $BB^{\mathsf T}$ be $5$. For $N = 1{,}000$ and $L = \log 200$ the bound is $0.326 + 0.018 = 0.343$ times $\lVert B \rVert^2$.
 :::
 
 ::: figure fig:mci-product {fig=p8-mci-product width=0.85}
@@ -48,7 +48,7 @@ The error $\lVert P - BB^{\mathsf T} \rVert / \lVert B \rVert^2$ against $N$, bo
 
 In @fig:mci-product both curves fall like $N^{-1/2}$ for large $N$, and the bound is larger by a factor between $4$ and $6$.
 
-**A table with missing entries.** Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. This is the sampling model of this section. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[singular-value-decomposition|singular value decomposition]] of $Y$.
+*A table with missing entries.* Let $A$ be an $m \times n$ matrix of the rank $r \ge 1$ with entries $\lvert a_{ij} \rvert \le a$. We see each entry with the probability $q$, independently of the others. Let $Y$ have the entry $a_{ij}/q$ at the seen places and $0$ at the others. Then $\mathbb{E} Y = A$. Let $\hat A$ be the sum of the first $r$ terms in the [[singular-value-decomposition|singular value decomposition]] of $Y$.
 
 ::: proposition prop:mci-completion (A low-rank matrix from some entries) {lean="none: rests on the matrix Bernstein inequality"}
 Let $0 < q \le 1$, $L = \log(m + n)$, and let $n \ge m$. Then
@@ -59,7 +59,7 @@ $$ \mathbb{E} \lVert \hat A - A \rVert_F \le 2 \sqrt{2r} \, a \Big( \sqrt{\frac{
 The matrices $X_{ij} = (y_{ij} - a_{ij}) e_i e_j^{\mathsf T}$ are independent with mean $0$ and the sum $Y - A$. Their norms are at most $a/q$. The mean of $(y_{ij} - a_{ij})^2$ is $a_{ij}^2 (\frac1q - 1) \le a^2/q$, so $\sum X_{ij} X_{ij}^{\mathsf T}$ and $\sum X_{ij}^{\mathsf T} X_{ij}$ have diagonal means with entries of at most $na^2/q$. By @cor:mci-rectangular $\mathbb{E} \lVert Y - A \rVert$ is at most the number $a(\cdots)$ in @eq:mci-completion. By @thm:eckart-young $\hat A$ is a nearest matrix to $Y$ of a rank of at most $r$, so $\lVert \hat A - A \rVert \le \lVert \hat A - Y \rVert + \lVert Y - A \rVert \le 2 \lVert Y - A \rVert$. The rank of $\hat A - A$ is at most $2r$, so its Frobenius norm is at most $\sqrt{2r}$ times its norm.
 :::
 
-For $m = n$ divide by $n$. The error for a typical entry is then at most of the order $a \sqrt{rL/(nq)}$, once $nq \ge L$. So it is small against $a$ when the number $qn^2$ of seen entries is large against $rn \log n$. A matrix of rank $r$ has about $2rn$ free parameters, so this is near the best that one can hope for. The proposition does not find $A$ exactly. For $A = e_1 e_1^{\mathsf T}$ no method can do this from a few entries, and exact results have hypotheses that exclude such a matrix [@candes2009].
+For $m = n$ divide by $n$. For $nq \ge L$ the root of the mean square of the errors of the entries has a mean of at most $Ca \sqrt{rL/(nq)}$. This is small against $a$ when the mean number $qn^2$ of seen entries is large against $rn \log n$. A matrix of rank $r$ has about $2rn$ free parameters. The proposition does not find $A$ exactly. From a few entries no method can find $A = e_1 e_1^{\mathsf T}$, and exact results have hypotheses that exclude such a matrix [@candes2009].
 
 ::: check chk:mci-uses
 1. Which $M$ and $\sigma^2$ does @thm:mci-bernstein have for $G(n, \frac12)$, and what is $\lVert \mathbb{E} A \rVert$?

@@ -7,7 +7,7 @@ Let $A$ and $B$ be symmetric $n \times n$ matrices. Then
 $$ \operatorname{tr} e^{A+B} \le \operatorname{tr}(e^A e^B) . $$ {#eq:mci-golden-thompson}
 :::
 
-This is the **Golden-Thompson inequality**. For commuting $A$ and $B$ it is an equality (@exr:mci-commuting). The proof cuts both exponentials into $q$ equal parts. For large $q$ the parts nearly commute, and $(e^{A/q} e^{B/q})^q$ is close to $e^{A+B}$. So it is enough to sort the $2q$ factors of the product, and to show that sorting makes the trace larger.
+This is the **Golden-Thompson inequality**. For commuting $A$ and $B$ it is an equality (@exr:mci-commuting). The proof cuts both exponentials into $q$ equal parts. For large $q$ the parts nearly commute, and $(e^{A/q} e^{B/q})^q$ is close to $e^{A+B}$. So it is enough to show that the trace does not fall when we sort the $2q$ factors.
 
 ::: lemma lem:mci-sorting (Sorting the factors) {lean="none: not in Mathlib"}
 Let $U$ and $V$ be positive semidefinite $n \times n$ matrices and $q = 2^k$ with $k \ge 0$. Then $\operatorname{tr}\big( (UV)^q \big) \le \operatorname{tr}(U^q V^q)$. Also $\lvert \operatorname{tr} Z^{2q} \rvert \le \operatorname{tr}\big( (ZZ^{\mathsf T})^q \big)$ for every real $n \times n$ matrix $Z$.
@@ -31,7 +31,7 @@ $$ \lVert E^q - (UV)^q \rVert = \Big\lVert \sum_{j=0}^{q-1} E^j (E - UV) (UV)^{q
 The trace is a continuous function of the matrix.
 :::
 
-@fig:mci-golden shows both sides for the matrices of @ex:mci-two-traces. Here $\operatorname{tr}(e^{sA} e^{sB}) = 2 \cosh^2 s$ and $\operatorname{tr} e^{s(A+B)} = 2 \cosh(\sqrt2 s)$. The two series agree up to $s^3$, and the difference begins with $\frac13 s^4$. The two matrices that we multiply for a small $s$ are close to $I$, and matrices close to $I$ nearly commute.
+@fig:mci-golden shows both sides for the matrices of @ex:mci-two-traces. Here $\operatorname{tr}(e^{sA} e^{sB}) = 2 \cosh^2 s$ and $\operatorname{tr} e^{s(A+B)} = 2 \cosh(\sqrt2 s)$. The two series agree up to $s^3$, and the difference begins with $\frac13 s^4$.
 
 ::: figure fig:mci-golden {fig=p8-mci-golden width=0.85}
 The traces of $e^{sA} e^{sB}$, dashed, and $e^{s(A+B)}$, solid, against $s$, for the matrices of @ex:mci-two-traces.
@@ -43,7 +43,7 @@ $$ A = s \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix} , \qquad B, C = \frac s2 
 have the sum $0$, so $\operatorname{tr} e^{A+B+C} = 2$ for every $s$. For $\sinh s = \sqrt2$, that is, $s = 1.146$, the trace of $e^A e^B e^C$ is $0$ (@exr:mci-three).
 :::
 
-So @eq:mci-golden-thompson cannot be used on $N$ summands in one step. It splits off one factor, and the rest stays in one exponential. The next section works in this way.
+So @eq:mci-golden-thompson cannot be used on $N$ summands in one step. It splits off one summand at a time.
 
 ::: check chk:mci-golden-thompson
 1. Is $\operatorname{tr}(e^A e^B)$ always positive for symmetric $A$ and $B$?
