@@ -59,7 +59,7 @@ def octa(a, b, c):
                       width=1.5 if hot else 1.0 if inside else 0.7)
         for p in q.values():
             d.point(p, r=2.0)
-    for d, x1, cap in ((a, 4.0, "(a)"), (b, 3.2, "(b)"), (c, 3.2, "(c)")):
+    for d, x1, cap in ((a, 4.0, "28 edges, $n = 9$"), (b, 3.2, "$4 + 2$ vertices"), (c, 3.2, "$3 + 3$ vertices")):
         d.segment((-0.5, 1.25), (x1, 1.25), color="muted", dash="dashed", width=0.7)
         d.label((-0.5, 1.5), "A", pos="above", size="footnotesize", gap=0.5)
         d.label((-0.5, 1.0), "B", pos="below", size="footnotesize", gap=0.5)

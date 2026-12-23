@@ -44,10 +44,10 @@ def rich(a, b):
         a.segment(POS[u], POS[v], color="ink", width=1.3)
     for i, p in POS.items():
         a.point(p, str(i + 1), pos="above" if i < 4 else "below", r=2.2)
-    a.caption = "(a)"
+    a.caption = "8 vertices, 19 edges"
     b.axes(0.3, 6.7, 0, 10.8, xlabel=r"\text{edges}", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[], origin=(0.3, 0))
     for k, v in COUNT.items():
         for i in range(v):
             b.point((k + (i % 4 - 1.5) * 0.17, 0.5 + i // 4), color="accent" if k >= 5 else "muted", r=1.5)
         b.label((k, 0.6 + math.ceil(v / 4)), str(v), pos="above", size="footnotesize", gap=1.0)
-    b.caption = "(b)"
+    b.caption = "the 70 sets of 4 vertices"

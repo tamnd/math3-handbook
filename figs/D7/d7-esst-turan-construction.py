@@ -46,7 +46,7 @@ ALT = ("Two panels with three round classes at the corners of a triangle, with t
 
 @figure("d7-esst-turan-construction", size=(FULL, 2.6), panels=2, aspect="equal", alt=ALT)
 def construction(a, b):
-    for c, tri, cap in ((a, ONE, "(a)"), (b, TWO, "(b)")):
+    for c, tri, cap in ((a, ONE, "the first type"), (b, TWO, "the second type")):
         for i, (x, y) in enumerate(CENTER):
             c.circle((x, y), 0.72, color="muted", width=0.7)
             c.label((x * 1.62, y * 1.62), f"V_{i}", pos="center", size="footnotesize")

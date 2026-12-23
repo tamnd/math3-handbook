@@ -33,7 +33,7 @@ ALT = ("Two graphs on the corners of a hexagon. Left, the octahedron: all pairs 
 
 @figure("d7-esst-opening", size=(FULL, 2.2), panels=2, aspect="equal", alt=ALT)
 def opening(a, b):
-    for c, edges, miss, cap in ((a, EDGES_A, MISS_A, "(a)"), (b, EDGES_B, MISS_B, "(b)")):
+    for c, edges, miss, cap in ((a, EDGES_A, MISS_A, "12 edges, the octahedron"), (b, EDGES_B, MISS_B, "13 edges, no octahedron")):
         for i, j in miss:
             c.segment(P[i], P[j], color="accent", dash="dashed", width=1.0)
         for i, j in edges:

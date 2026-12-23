@@ -36,7 +36,7 @@ ALT = ("Left, three round classes with the colors 1, 2 and 3 and three vertices 
 
 @figure("d7-esst-blowup", size=(FULL, 2.5), panels=2, aspect="equal", alt=ALT)
 def blowup(a, b):
-    for c, pos, cap in ((a, A, "(a)"), (b, B, "(b)")):
+    for c, pos, cap in ((a, A, "one good triangle"), (b, B, "8 triples, 12 pairs")):
         for i, (x, y) in enumerate(CENTER):
             c.circle((x, y), 0.72, color="muted", width=0.7)
             c.label((x * 1.52, y * 1.52), str(i + 1), pos="center", size="footnotesize")
