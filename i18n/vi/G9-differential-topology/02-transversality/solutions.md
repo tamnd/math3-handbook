@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G9-differential-topology/02-transversality/solutions.md
-source_hash: "3ddaabec"
+source_hash: "7bbf31ec"
 translator: agent
 reviewed_by: ""
 ---
@@ -203,7 +203,7 @@ Chọn các phép nâng $F$ và $G$ gần nhau. Khi đó $F(p_i) = G(q_i)$, vì 
 
 *Bốn điểm.* Ở đây $8 < 9$, nên không có bộ bốn điểm nào.
 
-*Tính compact.* Vì $g$ là một phép dìm, mỗi điểm của $S$ có một lân cận mà trên đó $g$ đơn ánh. Nhờ số Lebesgue, có một $\eta > 0$ sao cho $g(x) = g(y)$ và $x \neq y$ kéo theo khoảng cách giữa $x$ và $y$ ít nhất là $\eta$. Vậy tập $W_k$ các bộ trong $S^{(k)}$ có các giá trị bằng nhau là tập đóng trong $S^k$, và nó compact.
+*Tính compact.* Vì $g$ là một phép dìm, mỗi điểm của $S$ có một lân cận mà trên đó $g$ đơn ánh. Nhờ số Lebesgue, có một $\eta > 0$ sao cho $g(x) = g(y)$ và $x \neq y$ kéo theo khoảng cách giữa $x$ và $y$ ít nhất là $\eta$. Vậy tập $W_k$ các bộ trong $S^{(k)}$ có các giá trị bằng nhau là tập đóng trong tích của $k$ bản sao của $S$, và nó compact.
 
 *Ba điểm.* Số chiều của $S^{(3)}$ là $6$, bằng đối chiều của $\Delta_3$. Vậy $W_3$ là một đa tạp compact có số chiều $0$, tức là một tập hữu hạn.
 

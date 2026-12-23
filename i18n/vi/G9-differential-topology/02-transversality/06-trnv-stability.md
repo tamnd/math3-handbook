@@ -1,7 +1,7 @@
 ---
 title: "Các ánh xạ vẫn tốt sau một thay đổi nhỏ"
 source: content/G9-differential-topology/02-transversality/06-trnv-stability.md
-source_hash: "ca003f28"
+source_hash: "8fc692c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Cho $t_0 \in [0, 1]$. Theo @thm:trnv-preimage-boundary, tập $H_{t_0}^{-1}(Z)$ 
 Vậy số điểm là $l$ với mọi $t \in [0, 1]$ gần $t_0$. Một hàm hằng địa phương trên $[0, 1]$ là hàm hằng.
 :::
 
-Nói riêng, cho $f \pitchfork Z$ và cho $d_1(f, g)$ nhỏ. Lấy phép co rút $\rho$ của @lem:trnv-retraction và hàm bậc thang trơn $h$ của @lem:pou-step. Mọi ánh xạ $\rho \circ (f + h(t)(g - f))$ đều gần $f$, nên chúng hoành với $Z$. Do đó nghịch ảnh của $Z$ qua $f$ và nghịch ảnh của $Z$ qua $g$ có cùng số điểm.
+Nói riêng, cho $M$ và $Z$ như trong hệ quả, cho $f \colon M \to N$ hoành với $Z$, và cho $d_1(f, g)$ nhỏ. Lấy phép co rút $\rho$ của @lem:trnv-retraction và hàm bậc thang trơn $h$ của @lem:pou-step. Mọi ánh xạ $\rho \circ (f + h(t)(g - f))$ đều gần $f$, nên chúng hoành với $Z$. Do đó nghịch ảnh của $Z$ qua $f$ và nghịch ảnh của $Z$ qua $g$ có cùng số điểm.
 
 Nếu $Z$ không đóng thì tập các ánh xạ hoành không nhất thiết mở. Một đường tròn trong $\mathbb{R}^2$ tiếp xúc với trục $x$ tại $(0, 0)$ không gặp $Z = \{ (t, 0) : t > 0 \}$. Nhưng một phép tịnh tiến nhỏ sang phải làm cho nó tiếp xúc với $Z$.
 

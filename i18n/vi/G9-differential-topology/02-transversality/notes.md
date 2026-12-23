@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G9-differential-topology/02-transversality/notes.md
-source_hash: "9f55f3c2"
+source_hash: "ed42a8de"
 translator: agent
 reviewed_by: ""
 ---
