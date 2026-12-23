@@ -4,7 +4,7 @@ title: The fundamental groups of the compact classical groups
 
 The spheres are quotients of $SU(n)$, $Sp(n)$ and $SO(n)$. The exact sequence carries what we know about spheres to the groups, one size after the other.
 
-::: lemma lem:gsub-sphere-maps (Maps of the 2-sphere into spheres)
+::: lemma lem:gsub-sphere-maps (Maps of the 2-sphere into spheres) {lean="none: the proof needs smooth approximation of continuous maps, which Mathlib does not have"}
 Let $m \ge 3$. Each continuous map $S^2 \to S^m$ is homotopic to a constant map.
 :::
 
@@ -12,7 +12,7 @@ Let $m \ge 3$. Each continuous map $S^2 \to S^m$ is homotopic to a constant map.
 The map is homotopic to a smooth map $f$ (@prop:pou-approximation, which G4 states without proof). Since $2 < m$, the image $f(S^2)$ has measure zero in $S^m$, by the easy case @prop:pou-mini-sard of [[sard-theorem|Sard's theorem]]. So some point $q \in S^m$ is not in the image. The space $S^m \setminus \{q\}$ is homeomorphic to $\mathbb{R}^m$ by stereographic projection. In $\mathbb{R}^m$ each map is homotopic to a constant map, by $(x, s) \mapsto (1 - s)f(x)$.
 :::
 
-::: theorem thm:gsub-pi1-classical (Fundamental groups of the compact classical groups)
+::: theorem thm:gsub-pi1-classical (Fundamental groups of the compact classical groups) {lean="none: the proof needs the long exact sequence of a fibration, which Mathlib does not have"}
 1. $SU(n)$ and $Sp(n)$ are [[simply-connected-space|simply connected]] for $n \ge 1$.
 2. $\pi_1(U(n)) \cong \mathbb{Z}$ for $n \ge 1$, and $\det \colon U(n) \to U(1)$ induces an isomorphism of fundamental groups.
 3. $\pi_1(SO(2)) \cong \mathbb{Z}$. For $n \ge 3$, $\pi_1(SO(n)) \cong \mathbb{Z}/2$, and the full turn in one coordinate plane is a loop whose class is not trivial.

@@ -1,7 +1,7 @@
 ---
 title: "Dữ liệu nghiệm"
 source: content/G12-lie-groups/10-compact-classification/05-ccls-root-datum.md
-source_hash: "68be46de"
+source_hash: "5285c0cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thôn
 
 Một đẳng cấu từ $(X, \Phi, X^\vee, \Phi^\vee)$ đến $(X_1, \Phi_1, X_1^\vee, \Phi_1^\vee)$ là một đẳng cấu nhóm $f \colon X^\vee \to X_1^\vee$ có tính chất sau. Cho $f_* \colon X \to X_1$ là ánh xạ với $\langle f_*\lambda, f(y)\rangle = \langle\lambda, y\rangle$. Khi đó $f_*\Phi = \Phi_1$, và $f(\alpha^\vee) = (f_*\alpha)^\vee$ với mọi $\alpha \in \Phi$.
 
-::: proposition prop:ccls-datum-of-group (Dữ liệu nghiệm của một nhóm)
+::: proposition prop:ccls-datum-of-group (Dữ liệu nghiệm của một nhóm) {lean="none: phát biểu dùng các nghiệm của một nhóm Lie compact, mà thư viện này chưa định nghĩa"}
 Cho $G$ và $G_1$ là các nhóm Lie compact liên thông với các xuyến tối đại $T$ và $T_1$.
 
 1. Bộ $(X^*(T), \Phi, X_*(T), \Phi^\vee)$ là một dữ liệu nghiệm.
@@ -35,7 +35,7 @@ Cho $G$ và $G_1$ là các nhóm Lie compact liên thông với các xuyến t�
 
 Ta cần một tính chất của các dữ liệu nghiệm trừu tượng.
 
-::: lemma lem:ccls-datum-space (Các nghiệm trong một dữ liệu nghiệm)
+::: lemma lem:ccls-datum-space (Các nghiệm trong một dữ liệu nghiệm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $(X, \Phi, X^\vee, \Phi^\vee)$ là một dữ liệu nghiệm với $\Phi \ne \emptyset$. Khi đó $\Phi$ là một hệ nghiệm trong không gian sinh thực $E$ của nó, và $\langle\beta, \alpha^\vee\rangle$ là các số nguyên của hệ này. Không gian $V = X^\vee \otimes \mathbb{R}$ là tổng trực tiếp của $V_0 = \{v : \langle\alpha, v\rangle = 0 \text{ với mọi } \alpha \in \Phi\}$ và của không gian $V_1$ sinh bởi $\Phi^\vee$.
 :::
 
@@ -73,7 +73,7 @@ Vậy dữ liệu nghiệm của $Sp(n)$ là đối ngẫu của dữ liệu ngh
 Các dữ liệu nghiệm trong mặt phẳng, với mọi điểm của dàn $\mathbb{Z}^2$. Bên trái: các nghiệm và các đối nghiệm của $SO(5)$. Bên phải: các nghiệm và các đối nghiệm của $Sp(2)$. Các nghiệm của nhóm này là các đối nghiệm của nhóm kia.
 :::
 
-::: proposition prop:ccls-dual-invariants (Tính đối ngẫu đổi chỗ tâm và nhóm cơ bản)
+::: proposition prop:ccls-dual-invariants (Tính đối ngẫu đổi chỗ tâm và nhóm cơ bản) {lean="none: chứng minh cần tâm và nhóm cơ bản tính từ các nghiệm, mà thư viện này chưa phát biểu"}
 Cho $G$ và $G^\vee$ là các nhóm Lie compact liên thông có các dữ liệu nghiệm đối ngẫu với nhau. Khi đó $Z(G^\vee) \cong \operatorname{Hom}(\pi_1(G), U(1))$ và $Z(G) \cong \operatorname{Hom}(\pi_1(G^\vee), U(1))$. Vậy $G$ đơn liên khi và chỉ khi $G^\vee$ có tâm tầm thường.
 :::
 

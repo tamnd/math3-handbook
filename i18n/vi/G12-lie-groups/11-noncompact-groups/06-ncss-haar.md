@@ -1,7 +1,7 @@
 ---
 title: "Độ đo Haar"
 source: content/G12-lie-groups/11-noncompact-groups/06-ncss-haar.md
-source_hash: "bc9cd3de"
+source_hash: "64d3f9f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nhóm $G$ đơn modula (@prop:lhaa-unimodular), nên nó có một độ đo Haa
 
 Cho $dk$ là một độ đo Haar trái của $K$. Cho $da$ và $dH$ là độ đo Lebesgue của $\mathfrak{a}$, được chuyển sang $A$ bằng $\exp$. Cho $dn$ là một độ đo Haar của nhóm lũy linh $N$, nhóm này cũng đơn modula.
 
-::: theorem thm:ncss-haar (Độ đo Haar theo các thừa số)
+::: theorem thm:ncss-haar (Độ đo Haar theo các thừa số) {lean="none: chứng minh cần phân tích Iwasawa, mà thư viện này chưa phát biểu"}
 1. Một độ đo Haar của $G$ được cho bởi
 $$ \int_G f \, d\mu_G = \int_K \int_A \int_N f(kan) \, e^{2\rho(\log a)} \, dn \, da \, dk $$ {#eq:ncss-haar-kan}
 với mọi hàm Borel $f \ge 0$ và với mọi $f$ khả tích.

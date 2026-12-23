@@ -1,14 +1,14 @@
 ---
 title: "Nhóm modula"
 source: content/G12-lie-groups/12-lattices/03-mahl-modular.md
-source_hash: "e8b7f026"
+source_hash: "93280875"
 translator: agent
 reviewed_by: ""
 ---
 
 Cho $G = SL(n, \mathbb{R})$ và $\Gamma = SL(n, \mathbb{Z})$. Mục này mô tả $G/\Gamma$ với $n = 2$ và tính đối thể tích. Trước hết ta cần các tọa độ trên $G$ mà trong đó độ đo Haar đơn giản, và ta lấy chúng cho mọi $n$ cùng một lúc. Cho $K = SO(n)$, cho $A$ là nhóm các ma trận đường chéo $a = \operatorname{diag}(a_1, \dots, a_n)$ với $a_i > 0$ và $\det a = 1$, và cho $N$ là nhóm các ma trận tam giác trên có $1$ trên đường chéo.
 
-::: lemma lem:mahl-kan (Độ đo Haar trong các tọa độ $KAN$)
+::: lemma lem:mahl-kan (Độ đo Haar trong các tọa độ $KAN$) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Mọi $g \in SL(n, \mathbb{R})$ viết được dưới dạng $g = kan$ theo đúng một cách, với $k \in K$, $a \in A$, $n \in N$. Ánh xạ $(k, a, n) \mapsto kan$ là một phép đồng phôi từ $K \times A \times N$ đến $G$. Một độ đo Haar của $G$ là
 $$ d\mu_G(kan) = \rho(a) \, dk \, da \, dn , \qquad \rho(a) = \prod_{i < j} \frac{a_i}{a_j} , $$ {#eq:mahl-kan}
 trong đó $dk$ và $da$ là các độ đo Haar của $K$ và $A$, và $dn = \prod_{i < j} dn_{ij}$.

@@ -1,7 +1,7 @@
 ---
 title: "Tập Siegel"
 source: content/G12-lie-groups/12-lattices/04-mahl-siegel.md
-source_hash: "2225f155"
+source_hash: "6a803c1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Chọn $v_j \in \Lambda$ với $p(v_j) = v_j'$ khi $j \ge 2$. Các phần tử c
 Nếu cơ sở có hướng sai, thay $v_n$ bằng $-v_n$. Khi đó chỉ $k_n$ và dấu của các $n_{in}$ thay đổi. Với đối thể tích $1$, ma trận $g$ có các cột này nằm trong $SL(n, \mathbb{R})$ và trong $\mathfrak{S}$.
 :::
 
-::: corollary cor:mahl-hermite (Cận Hermite)
+::: corollary cor:mahl-hermite (Cận Hermite) {lean="none: chứng minh cần phép rút gọn về một tập Siegel, mà thư viện này chưa phát biểu"}
 Mọi dàn có đối thể tích $1$ trong $\mathbb{R}^n$ có một vectơ khác không với độ dài nhiều nhất là $(4/3)^{(n - 1)/4}$.
 :::
 

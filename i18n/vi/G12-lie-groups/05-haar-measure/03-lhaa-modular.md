@@ -1,7 +1,7 @@
 ---
 title: "Hàm modula"
 source: content/G12-lie-groups/05-haar-measure/03-lhaa-modular.md
-source_hash: "7520d729"
+source_hash: "bf43b111"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ với mọi tập Borel $A$. Nhóm $G$ là một **nhóm đơn modula** nếu $\
 Với hàm chỉ thị của $A$, ta có $1_A(xg^{-1}) = 1_{Ag}(x)$. Vậy với mỗi hàm Borel $f \ge 0$
 $$ \int_G f(xg) \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G f(x) \, d\mu_G(x) . $$ {#eq:lhaa-right-translate}
 
-::: proposition prop:lhaa-modular (Hàm modula và biểu diễn phụ hợp)
+::: proposition prop:lhaa-modular (Hàm modula và biểu diễn phụ hợp) {lean="none: phát biểu dùng biểu diễn phụ hợp của một nhóm Lie, mà Mathlib không có"}
 Cho $G$ là một nhóm Lie.
 
 1. $\Delta_G$ là một đồng cấu trơn, và $\Delta_G(g) = |\det\operatorname{Ad}(g^{-1})|$.

@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/G12-lie-groups/10-compact-classification/06-ccls-theorem.md
-source_hash: "f700d021"
+source_hash: "d57a0c06"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Còn lại hai câu hỏi. Một nhóm compact liên thông có được xác đ
 
 ## Tính duy nhất
 
-::: theorem thm:ccls-uniqueness (Dữ liệu nghiệm xác định nhóm)
+::: theorem thm:ccls-uniqueness (Dữ liệu nghiệm xác định nhóm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $G$ và $G_1$ là các nhóm Lie compact liên thông với các xuyến tối đại $T$ và $T_1$, và cho $f \colon X_*(T) \to X_*(T_1)$ là một đẳng cấu của các dữ liệu nghiệm của chúng.
 
 1. Có một đẳng cấu $\phi \colon G \to G_1$ với $\phi(T) = T_1$ mà đạo hàm của nó trên $i\mathfrak{t}$ là $f$.
@@ -31,7 +31,7 @@ và điều tương tự đúng cho $q_1$. Vì $f$ đưa $X_*(T)$ lên toàn b�
 *Phần 2.* Tự đẳng cấu $\chi = \phi^{-1} \circ \phi'$ của $G$ là ánh xạ đồng nhất trên $T$. Vậy $d\chi$ biến mỗi không gian nghiệm thành chính nó, và $d\chi(E_i) = c_iE_i$ với một $c_i \in \mathbb{C}$. Vì $d\chi$ giao hoán với $\sigma$, ta có $d\chi(F_i) = \bar c_iF_i$. Móc $\alpha_i^\vee$ được giữ cố định, nên $|c_i| = 1$. Các $\alpha_i$ độc lập tuyến tính trên $i\mathfrak{t}$, nên có một $H \in i\mathfrak{t}$ sao cho $e^{i\alpha_i(H)} = c_i$ với mọi $i$. Với $t = \exp(iH)$, các ánh xạ $\operatorname{Ad}(t)$ và $d\chi$ trùng nhau trên $\mathfrak{t}$, trên các $E_i$ và trên các $F_i$. Các phần tử này sinh ra $\mathfrak{g}_{\mathbb{C}}$, nên $\chi(x) = txt^{-1}$.
 :::
 
-::: corollary cor:ccls-isomorphic (Các nhóm đẳng cấu)
+::: corollary cor:ccls-isomorphic (Các nhóm đẳng cấu) {lean="none: chứng minh cần các định lý về tính duy nhất và sự tồn tại cho dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Hai nhóm Lie compact liên thông đẳng cấu với nhau khi và chỉ khi các dữ liệu nghiệm của chúng đẳng cấu với nhau.
 :::
 
@@ -41,7 +41,7 @@ Nếu $\phi \colon G \to G_1$ là một đẳng cấu, thì $\phi(T)$ là một 
 
 Định lý này cũng mô tả các tự đẳng cấu của $G$. Gọi $\operatorname{Inn}(G)$ là nhóm các tự đẳng cấu trong $x \mapsto gxg^{-1}$, và gọi $\operatorname{Aut}(R)$ là nhóm các tự đẳng cấu của dữ liệu nghiệm $R$ của $G$. Nhóm này chứa $W$.
 
-::: corollary cor:ccls-automorphisms (Các tự đẳng cấu ngoài)
+::: corollary cor:ccls-automorphisms (Các tự đẳng cấu ngoài) {lean="none: chứng minh cần định lý về tính duy nhất cho dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông với dữ liệu nghiệm $R$ và một cơ sở nghiệm $B$. Khi đó
 $$ \operatorname{Aut}(G)/\operatorname{Inn}(G) \cong \operatorname{Aut}(R)/W \cong \{ f \in \operatorname{Aut}(R) : f_*(B) = B \} . $$ {#eq:ccls-outer}
 :::
@@ -54,7 +54,7 @@ Với $f \in \operatorname{Aut}(R)$, cho $\phi_f$ là một tự đẳng cấu c
 
 Bước đầu tiên đưa một đại số Lie phức nửa đơn đến một nhóm compact.
 
-::: corollary cor:ccls-compact-group (Một nhóm compact cho mỗi đại số)
+::: corollary cor:ccls-compact-group (Một nhóm compact cho mỗi đại số) {lean="none: chứng minh cần dạng thực compact của một đại số Lie phức, mà thư viện này chưa phát biểu"}
 Cho $L$ là một đại số Lie phức nửa đơn, với $H$, $\mathfrak{u}$ và $\mathfrak{t}$ như trong @thm:ccls-compact-form. Có một nhóm Lie compact đơn liên $G$ có đại số Lie $\mathfrak{u}$, nên $\mathfrak{g}_{\mathbb{C}} \cong L$. Các nghiệm của $G$ đối với xuyến có đại số Lie $\mathfrak{t}$ là các nghiệm của $L$ đối với $H$.
 :::
 
@@ -62,7 +62,7 @@ Cho $L$ là một đại số Lie phức nửa đơn, với $H$, $\mathfrak{u}$ 
 Theo @thm:lhaa-compact-algebra, có một nhóm Lie compact có đại số Lie $\mathfrak{u}$, và đại số này có tâm bằng $0$. Thành phần đơn vị của nhóm đó có một nhóm phủ phổ dụng compact $G$ (@thm:ccls-weyl-finite). Các nghiệm trùng nhau theo @prop:mtor-roots-a9.
 :::
 
-::: theorem thm:ccls-existence (Mỗi dữ liệu nghiệm thuộc về một nhóm)
+::: theorem thm:ccls-existence (Mỗi dữ liệu nghiệm thuộc về một nhóm) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mỗi dữ liệu nghiệm $(X, \Phi, X^\vee, \Phi^\vee)$, có một nhóm Lie compact liên thông có dữ liệu nghiệm đẳng cấu với nó. (Nếu $\Phi$ có một thành phần thuộc kiểu $E_6$, $E_7$, $E_8$ hoặc $F_4$, chứng minh dùng định lý Serre mà A9 phát biểu không kèm chứng minh.)
 :::
 
@@ -78,7 +78,7 @@ Nếu $\Phi = \emptyset$ thì $\Phi^\vee = \emptyset$, và xuyến $iV/2\pi iX^\
 *Nhóm cần tìm.* Đặt $G = \widehat G/\Gamma$. Đây là một nhóm Lie liên thông với đại số Lie $iV_0 \oplus \mathfrak{s}$. Ảnh $T$ của $iV$ đẳng cấu với $iV/2\pi iX^\vee$, nên nó là một xuyến. Nhóm $G$ là tích của $T$ và ảnh của $\widetilde S$, và cả hai đều compact. Vậy $G$ compact, và $T$ là một xuyến tối đại. Với $H \in V$, ta có $\exp(2\pi iH) = e$ trong $G$ khi và chỉ khi $\widehat{\exp}(2\pi iH) \in \Gamma$. Điều này có nghĩa là $H \in X^\vee + \mathbb{Z}\Phi^\vee = X^\vee$. Vậy $X_*(T) = X^\vee$, và $X^*(T) = X$. Các nghiệm của $G$ là các nghiệm của $\widetilde S$, được mở rộng bằng $0$ trên $V_0$. Đây là các phần tử của $\Phi$, và các đối nghiệm là các phần tử của $\Phi^\vee$.
 :::
 
-::: theorem thm:ccls-classification (Phân loại các nhóm Lie compact liên thông)
+::: theorem thm:ccls-classification (Phân loại các nhóm Lie compact liên thông) {lean="none: chứng minh cần các định lý về tính duy nhất và sự tồn tại cho dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Dữ liệu nghiệm cho một song ánh từ các lớp đẳng cấu của các nhóm Lie compact liên thông đến các lớp đẳng cấu của các dữ liệu nghiệm. Cho $G$ có dữ liệu nghiệm $(X, \Phi, X^\vee, \Phi^\vee)$. Khi đó:
 
 1. Số chiều $\dim G$ là hạng của $X$ cộng với $|\Phi|$.
@@ -96,7 +96,7 @@ Có một bước dựa trên một định lý mà cẩm nang này không chứ
 
 Làm ví dụ, ta tìm mọi nhóm compact liên thông với $\mathfrak{s} \cong \mathfrak{su}(2)$. Vậy $\Phi = \{\pm\alpha\}$.
 
-::: proposition prop:ccls-one-root (Một cặp nghiệm)
+::: proposition prop:ccls-one-root (Một cặp nghiệm) {lean="none: chứng minh cần phép phân loại bằng dữ liệu nghiệm, mà thư viện này chưa phát biểu"}
 Cho $k \ge 1$. Một nhóm compact liên thông với đại số Lie $\mathfrak{su}(2) \oplus \mathbb{R}^k$ đẳng cấu với đúng một trong các nhóm
 $$ SU(2) \times U(1)^k , \qquad SO(3) \times U(1)^k , \qquad U(2) \times U(1)^{k - 1} . $$
 :::

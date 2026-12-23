@@ -16,13 +16,13 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $e(u)$ | the strain, the symmetric part of the gradient of a displacement u, as e(u) | @eq:esy-strain |
-| $\sigma(u)$ | the stress of an elastic body with the displacement u, as \sigma(u) | @eq:esy-stress |
+| $\sigma(u)$ | the stress of an elastic body with the displacement $u$ | @eq:esy-stress |
 | $\lambda$ | the first constant of Lamé, the factor of the divergence in the stress | @eq:esy-stress |
 | $\mu$ | the second constant of Lamé, half the factor of the strain in the stress | @eq:esy-stress |
 | $A_{ij}^{\alpha\beta}$ | the coefficients of an elliptic system | @eq:esy-coefficients |
 | $\xi : \eta$ | the sum of the products of the entries of two matrices of the same size | @sec:esy-opening |
 | $\operatorname{sym} \xi$ | the symmetric part of a square matrix | @sec:esy-opening |
-| $p \otimes q$ | the matrix with the entries p^\alpha q_i, for a vector p of R^N and a vector q of R^n, as p \otimes q | @sec:esy-ellipticity |
+| $p \otimes q$ | the matrix with the entries $p^\alpha q_i$, for a vector $p \in \mathbb{R}^N$ and a vector $q \in \mathbb{R}^n$ | @sec:esy-ellipticity |
 | $\omega$ | the direction x/\|x\| of a point x | @sec:esy-counterexample |
 | $E(x, r)$ | the scaled energy r^(2-n) times the integral of \|grad u\|^2 over the ball B_r(x), as E(x, r) | @eq:esy-scaled-energy |
 | $\chi$ | the modulus of continuity of the coefficients, a concave function of the square of the distance | @eq:esy-modulus |

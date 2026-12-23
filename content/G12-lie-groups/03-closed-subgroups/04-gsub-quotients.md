@@ -10,7 +10,7 @@ Let $G = \mathbb{R}$ and $H = \mathbb{Q}$. A nonempty open set $V$ of $\mathbb{R
 
 ## The theorem
 
-::: theorem thm:gsub-quotient (The quotient manifold)
+::: theorem thm:gsub-quotient (The quotient manifold) {lean="none: Mathlib has no smooth structure on the quotient G/H"}
 Let $H$ be a closed subgroup of a Lie group $G$.
 
 1. $G/H$ is a Hausdorff space, and it has exactly one smooth structure for which $\pi \colon G \to G/H$ is a [[submersion|submersion]]. Its dimension is $\dim G - \dim H$.
@@ -44,7 +44,7 @@ A slice for $G = T^2$ and $H = L_{2/3}$. (a) The slice $\exp V$ is the thick seg
 
 ## Quotient groups
 
-::: corollary cor:gsub-quotient-group (Quotient groups and homomorphisms)
+::: corollary cor:gsub-quotient-group (Quotient groups and homomorphisms) {lean="none: the proof needs the smooth structure on the quotient G/H, which Mathlib does not have"}
 Let $G$ be a Lie group and $N$ a closed normal subgroup.
 
 1. $G/N$ is a Lie group. The Lie algebra $\mathfrak{n}$ of $N$ is an ideal of $\mathfrak{g}$, and the Lie algebra of $G/N$ is $\mathfrak{g}/\mathfrak{n}$.

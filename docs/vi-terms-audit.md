@@ -4493,6 +4493,12 @@ Words that need a choice:
 | saddle point; min-max | điểm yên ngựa; min-max |
 | free boundary; obstacle; harmonic measure; analytic capacity; removable | biên tự do; vật cản; độ đo điều hòa; dung lượng giải tích; bỏ được |
 | claim (of a preprint); preprint; stated without proof | tuyên bố; bản thảo; được phát biểu mà không chứng minh, as in D7 |
+| Hausdorff content | dung tích Hausdorff, short dung tích, glossed once with content. Dung lượng is kept for capacity, as in dung lượng giải tích |
+| upper semicontinuous | nửa liên tục trên, next to nửa liên tục dưới |
+| Reuleaux triangle; cap of a disc; width in a direction | tam giác Reuleaux; hình viên phân; bề rộng theo một hướng |
+| corner of a graph; corner of a cube, of a triangle | điểm góc; đỉnh |
+| weak gradient | gradient yếu |
+| slope | độ dốc of a graph or a piecewise linear function; hệ số góc of the line through two data points |
 
 Terms that the plan homes, by chapter:
 

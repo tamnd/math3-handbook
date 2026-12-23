@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N11-elliptic-equations/12-elliptic-systems/summary.md
-source_hash: "28210064"
+source_hash: "a235f34c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,13 +20,13 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $e(u)$ | biến dạng, phần đối xứng của gradient của một độ dời u, viết là e(u) | @eq:esy-strain |
-| $\sigma(u)$ | ứng suất của một vật đàn hồi có độ dời u, viết là \sigma(u) | @eq:esy-stress |
+| $\sigma(u)$ | ứng suất của một vật đàn hồi có độ dời $u$ | @eq:esy-stress |
 | $\lambda$ | hằng số Lamé thứ nhất, hệ số của divergence trong ứng suất | @eq:esy-stress |
 | $\mu$ | hằng số Lamé thứ hai, một nửa hệ số của biến dạng trong ứng suất | @eq:esy-stress |
 | $A_{ij}^{\alpha\beta}$ | các hệ số của một hệ eliptic | @eq:esy-coefficients |
 | $\xi : \eta$ | tổng các tích của các phần tử tương ứng của hai ma trận cùng kích thước | @sec:esy-opening |
 | $\operatorname{sym} \xi$ | phần đối xứng của một ma trận vuông | @sec:esy-opening |
-| $p \otimes q$ | ma trận có các phần tử p^\alpha q_i, với một vectơ p của R^N và một vectơ q của R^n, viết là p \otimes q | @sec:esy-ellipticity |
+| $p \otimes q$ | ma trận có các phần tử $p^\alpha q_i$, với một vectơ $p \in \mathbb{R}^N$ và một vectơ $q \in \mathbb{R}^n$ | @sec:esy-ellipticity |
 | $\omega$ | hướng x/\|x\| của một điểm x | @sec:esy-counterexample |
 | $E(x, r)$ | năng lượng chuẩn hóa, bằng r^(2-n) nhân với tích phân của \|grad u\|^2 trên hình cầu B_r(x), viết là E(x, r) | @eq:esy-scaled-energy |
 | $\chi$ | môđun liên tục của các hệ số, một hàm lõm của bình phương khoảng cách | @eq:esy-modulus |
