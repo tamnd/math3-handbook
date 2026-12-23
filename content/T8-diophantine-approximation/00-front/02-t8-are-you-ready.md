@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from T1 Elementary Number Theory, T2 Algebraic Number Theory, N5 Complex Analysis, A5 Galois Theory and N6 Measure. It has 15 questions. Do them with a pencil and no computer. Most people need about 60 minutes. The answers are at the back of the book, in @sec:t8-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 5, 7 and 8 are needed for Chapter 1, and Questions 1 and 2 for Chapter 2. Questions 4, 12, 14 and 15 are needed for Chapter 3. Questions 6 and 11 are needed for Chapter 5, and Questions 3 and 10 for Chapter 6. Question 9 is needed for Chapter 10, and Question 13 for Chapter 11.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 5, 7 and 8 are needed for Chapter 1, and Questions 1 and 2 for Chapter 2. Questions 4, 12 and 15 are needed for Chapter 3. Questions 6 and 11 are needed for Chapter 5, and Questions 3 and 10 for Chapter 6. Question 9 is needed for Chapter 10, and Questions 13 and 14 for Chapter 11.
 
 ## Fractions and primes
 

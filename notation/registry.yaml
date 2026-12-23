@@ -3047,7 +3047,7 @@ symbols:
       - scope: G7/11-cubic-surfaces
         meaning: 'the rational map from P^1 x P^1 to a smooth cubic surface that two skew lines give'
       - scope: T8
-        meaning: 'an approximation function from the positive integers to [0, \infty)'
+        meaning: 'an approximation function from the positive integers to [0, \infty); in Section 3.7, the function of Chebyshev'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4745,7 +4745,7 @@ symbols:
       - scope: C6
         meaning: the mutual coherence of a dictionary, the largest size of an inner product of two different columns
       - scope: T8
-        meaning: 'the irrationality exponent of a real number \xi, as \mu(\xi)'
+        meaning: 'the irrationality exponent of a real number \xi, as \mu(\xi); in Section 11.5, a measure'
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
