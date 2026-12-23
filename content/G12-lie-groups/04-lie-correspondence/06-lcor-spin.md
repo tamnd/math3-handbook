@@ -2,7 +2,7 @@
 title: Spin groups and groups of low dimension
 ---
 
-By Chapter 3 the group $\pi_1(SO(n))$ has two elements for $n \ge 3$. So the universal covering of $SO(n)$ has two sheets.
+By @thm:gsub-pi1-classical the group $\pi_1(SO(n))$ has two elements for $n \ge 3$. So the universal covering of $SO(n)$ has two sheets.
 
 ::: definition def:lcor-spin (The spin group)
 Let $n \ge 3$. The **spin group** $\mathrm{Spin}(n)$ is the universal covering group of $SO(n)$.
@@ -38,7 +38,7 @@ The coverings of @thm:lcor-low-rank. Each arrow has two sheets, and the two grou
 $$ X = \begin{pmatrix} t & u \\ \bar u & -t \end{pmatrix} , \quad t \in \mathbb{R}, \; u \in \mathbb{H} , \qquad X^2 = (t^2 + |u|^2)I . $$ {#eq:lcor-spin5}
 They form a real space $V$ of dimension $5$, with the norm $|X|^2 = t^2 + |u|^2$. Let $A \in Sp(2)$, so $A^* = A^{-1}$, and let $X' = AXA^*$. Then $(X')^* = X'$, so its diagonal entries are real. For quaternions $a$ and $b$ the real parts of $ab$ and $ba$ are equal, so $\operatorname{Re} \operatorname{tr}(MN) = \operatorname{Re} \operatorname{tr}(NM)$ for quaternionic matrices. Hence $\operatorname{tr} X' = \operatorname{Re} \operatorname{tr}(AXA^{-1}) = \operatorname{Re} \operatorname{tr} X = 0$, and $X' \in V$. From $(X')^2 = AX^2A^{-1} = |X|^2I$ we get $|X'| = |X|$. So $Sp(2)$, which is connected, maps to $SO(5)$.
 
-Let $A$ be in the kernel. Then $AX = XA$ for all $X \in V$. For $t = 1$ and $u = 0$ this makes $A$ diagonal with entries $a$ and $b$. For $t = 0$ it says $au = ub$ for all $u$. With $u = 1$ we get $a = b$, so $a$ commutes with all quaternions and is real. Since $|a| = 1$, the kernel is $\{I, -I\}$. Both dimensions are $10$ (@prop:gliea-classical-dimensions), and $Sp(2)$ is simply connected by Chapter 3.
+Let $A$ be in the kernel. Then $AX = XA$ for all $X \in V$. For $t = 1$ and $u = 0$ this makes $A$ diagonal with entries $a$ and $b$. For $t = 0$ it says $au = ub$ for all $u$. With $u = 1$ we get $a = b$, so $a$ commutes with all quaternions and is real. Since $|a| = 1$, the kernel is $\{I, -I\}$. Both dimensions are $10$ (@prop:gliea-classical-dimensions), and $Sp(2)$ is simply connected by @thm:gsub-pi1-classical.
 
 *Part 4.* Let $E$ be the complex space of the skew-symmetric complex $4 \times 4$ matrices $S$, of dimension $6$. It has the coordinates $s_{ij}$ with $i < j$. For $S \in E$ let $S' \in E$ be the matrix with
 $$ s'_{12} = s_{34} , \; s'_{13} = -s_{24} , \; s'_{14} = s_{23} , \; s'_{23} = s_{14} , \; s'_{24} = -s_{13} , \; s'_{34} = s_{12} . $$ {#eq:lcor-dual}
@@ -50,13 +50,13 @@ Both sides of @eq:lcor-dual-rule are linear in $S$, and the matrices with $\det 
 
 Let $V = \{ S \in E : S' = \bar S \}$. For $S \in V$ the rule gives $(ASA^T)' = \bar A\bar SA^* = \overline{ASA^T}$, so $SU(4)$ maps $V$ to itself. An element of $V$ is given by the three complex numbers $s_{12}, s_{13}, s_{14}$, because $s_{34} = \bar s_{12}$, $s_{24} = -\bar s_{13}$ and $s_{23} = \bar s_{14}$. So $V$ is a real space of dimension $6$. For a unitary matrix $A$ the number $\operatorname{tr}(SS^*)$ does not change under $S \mapsto ASA^T$. On $V$ it is $4(|s_{12}|^2 + |s_{13}|^2 + |s_{14}|^2)$. So $SU(4)$ maps to $SO(6)$.
 
-Let $A$ be in the kernel. Then $ASA^T = S$ for $S \in V$, and so for all $S \in V + iV = E$. For $S = uv^T - vu^T$ the columns of $S$ span the plane of the vectors $u$ and $v$, if these are independent. The columns of $ASA^T = (Au)(Av)^T - (Av)(Au)^T$ span the plane of $Au$ and $Av$. So $A$ maps each plane of $\mathbb{C}^4$ to itself. Each line is the intersection of two planes, so $A$ maps each line to itself, and $A = cI$. From $c^2S = S$ we get $c = \pm 1$. Both dimensions are $15$, and $SU(4)$ is simply connected by Chapter 3.
+Let $A$ be in the kernel. Then $ASA^T = S$ for $S \in V$, and so for all $S \in V + iV = E$. For $S = uv^T - vu^T$ the columns of $S$ span the plane of the vectors $u$ and $v$, if these are independent. The columns of $ASA^T = (Au)(Av)^T - (Av)(Au)^T$ span the plane of $Au$ and $Av$. So $A$ maps each plane of $\mathbb{C}^4$ to itself. Each line is the intersection of two planes, so $A$ maps each line to itself, and $A = cI$. From $c^2S = S$ we get $c = \pm 1$. Both dimensions are $15$, and $SU(4)$ is simply connected by @thm:gsub-pi1-classical.
 
 *Part 5.* Write a complex matrix with $X^* = X$ as
 $$ X = \begin{pmatrix} x_0 + x_3 & x_1 - ix_2 \\ x_1 + ix_2 & x_0 - x_3 \end{pmatrix} , \qquad \det X = x_0^2 - x_1^2 - x_2^2 - x_3^2 . $$ {#eq:lcor-hermitian}
 For $\det A = 1$ we have $(AXA^*)^* = AXA^*$ and $\det(AXA^*) = \det X$. The group $SL(2, \mathbb{C})$ is connected, so it maps to $SO(1, 3)_0$. If $A$ is in the kernel, then $X = I$ gives $AA^* = I$, so $AX = XA$ for all $X$ with $X^* = X$. Each complex $2 \times 2$ matrix is $X_1 + iX_2$ with such $X_1$ and $X_2$. So $A = cI$ with $c^2 = 1$. Both real dimensions are $6$. The group $SL(2, \mathbb{C})$ is simply connected, as in @ex:lcor-integrate.
 
-*Part 6.* Take $x_2 = 0$ in @eq:lcor-hermitian and real $A$. The determinant is then a form with one plus sign and two minus signs. The kernel is $\{I, -I\}$: if $AA^T = I$ and $A$ commutes with all real symmetric matrices, then it commutes with $\operatorname{diag}(1, -1)$, so it is diagonal, and with $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, so it is $cI$. Both dimensions are $3$. By Chapter 3 the fundamental group of $SL(2, \mathbb{R})$ is $\mathbb{Z}$, so this covering is not the universal one.
+*Part 6.* Take $x_2 = 0$ in @eq:lcor-hermitian and real $A$. The determinant is then a form with one plus sign and two minus signs. The kernel is $\{I, -I\}$: if $AA^T = I$ and $A$ commutes with all real symmetric matrices, then it commutes with $\operatorname{diag}(1, -1)$, so it is diagonal, and with $\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$, so it is $cI$. Both dimensions are $3$. By @cor:gsub-components the fundamental group of $SL(2, \mathbb{R})$ is $\mathbb{Z}$, so this covering is not the universal one.
 :::
 
 The theorem gives isomorphisms of Lie algebras:

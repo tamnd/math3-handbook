@@ -65,7 +65,7 @@ Let $g = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \in SL(2, \mathbb{R})$ and
 $$ a + d = (x + z)\cos\theta , \qquad c - b = (x + z)\sin\theta . $$ {#eq:lcor-polar-angle}
 Since $x + z > 0$, the angle $\theta$ of the polar factor is the angle of the vector $(a + d, c - b)$, which is never $0$. A closed path $\gamma$ in $SL(2, \mathbb{R})$ then gives a closed path in the plane without the origin. Let $w(\gamma)$ be the [[winding-number|winding number]] of this path around the origin.
 
-By the polar decomposition of Chapter 3, $[\gamma] \mapsto w(\gamma)$ is the isomorphism $\pi_1(SL(2, \mathbb{R})) \cong \mathbb{Z}$ that takes the path of the turns from $0$ to $2\pi$ to $1$. So two closed paths at $I$ can be deformed into each other in $SL(2, \mathbb{R})$ exactly if they have the same winding number. By @prop:lcor-pi1-abelian
+By @thm:gsub-polar and @cor:gsub-components, $[\gamma] \mapsto w(\gamma)$ is the isomorphism $\pi_1(SL(2, \mathbb{R})) \cong \mathbb{Z}$ that takes the path of the turns from $0$ to $2\pi$ to $1$. So two closed paths at $I$ can be deformed into each other in $SL(2, \mathbb{R})$ exactly if they have the same winding number. By @prop:lcor-pi1-abelian
 $$ w(t \mapsto \gamma(t)\delta(t)) = w(\gamma) + w(\delta) . $$ {#eq:lcor-winding-sum}
 
 ::: algorithm alg:lcor-winding (Winding number of a closed path)

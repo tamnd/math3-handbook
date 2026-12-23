@@ -133,7 +133,7 @@ Let $r \colon \mathbb{R} \to \widetilde G$ be the lift of $\theta \mapsto R(\the
 :::
 
 ::: solution exr:lcor-automorphisms
-*The group $\operatorname{Aut}(\mathfrak{g})$.* It is the set of the $a \in GL(\mathfrak{g})$ with $a[X, Y] = [aX, aY]$ for all $X$ and $Y$, so it is a closed subgroup. By the closed subgroup theorem of Chapter 3 it is a Lie group, and its algebra consists of the $D \in \mathfrak{gl}(\mathfrak{g})$ with $e^{tD} \in \operatorname{Aut}(\mathfrak{g})$ for all $t$. If $D$ is such a map, then the derivative of $e^{tD}[X, Y] = [e^{tD}X, e^{tD}Y]$ at $t = 0$ shows that $D$ is a derivation. Conversely, for a derivation $D$ each $e^{tD}$ is an automorphism, by step 1 of the proof of @lem:lcor-semidirect. So the algebra is $\operatorname{Der}(\mathfrak{g})$.
+*The group $\operatorname{Aut}(\mathfrak{g})$.* It is the set of the $a \in GL(\mathfrak{g})$ with $a[X, Y] = [aX, aY]$ for all $X$ and $Y$, so it is a closed subgroup. By @thm:gsub-closed-subgroup it is a Lie group, and its algebra consists of the $D \in \mathfrak{gl}(\mathfrak{g})$ with $e^{tD} \in \operatorname{Aut}(\mathfrak{g})$ for all $t$. If $D$ is such a map, then the derivative of $e^{tD}[X, Y] = [e^{tD}X, e^{tD}Y]$ at $t = 0$ shows that $D$ is a derivation. Conversely, for a derivation $D$ each $e^{tD}$ is an automorphism, by step 1 of the proof of @lem:lcor-semidirect. So the algebra is $\operatorname{Der}(\mathfrak{g})$.
 
 *The group $\operatorname{Aut}(G)$.* By part 3 of @cor:lcor-equivalence the map $f \mapsto df_e$ is an isomorphism of groups from $\operatorname{Aut}(G)$ to $\operatorname{Aut}(\mathfrak{g})$. We give $\operatorname{Aut}(G)$ the smooth structure for which it is an isomorphism of Lie groups. Then $df_e$ is a smooth function of $f$. Step 3 of the proof of @lem:lcor-semidirect, with $\operatorname{Aut}(G)$ in the place of $H$ and $G$ in the place of $N$, shows that $(f, g) \mapsto f(g)$ is smooth. That step uses only that $a_h$ is a smooth function of $h$ and that $N$ is connected.
 :::
@@ -165,7 +165,7 @@ We use induction on $\dim G$. For dimension $0$ there is nothing to prove. Let $
 
 *Case 1: $\mathfrak{h} \subseteq \mathfrak{n}$.* Then $H$ is a connected Lie subgroup of $N$. By induction it is closed in $N$ and simply connected.
 
-*Case 2: $\mathfrak{h}$ is not in $\mathfrak{n}$.* Choose $y \in \mathfrak{h}$ whose component in $\mathbb{R}$ is $1$, and let $\mathfrak{h}' = \mathfrak{h} \cap \mathfrak{n}$. Then $\mathfrak{h} = \mathfrak{h}' \oplus \mathbb{R}y$, and $\mathfrak{h}'$ is an ideal of $\mathfrak{h}$. Let $H'$ be the connected Lie subgroup of $N$ with the algebra $\mathfrak{h}'$. By induction it is closed in $N$ and simply connected. In particular it is an embedded submanifold, by Chapter 3.
+*Case 2: $\mathfrak{h}$ is not in $\mathfrak{n}$.* Choose $y \in \mathfrak{h}$ whose component in $\mathbb{R}$ is $1$, and let $\mathfrak{h}' = \mathfrak{h} \cap \mathfrak{n}$. Then $\mathfrak{h} = \mathfrak{h}' \oplus \mathbb{R}y$, and $\mathfrak{h}'$ is an ideal of $\mathfrak{h}$. Let $H'$ be the connected Lie subgroup of $N$ with the algebra $\mathfrak{h}'$. By induction it is closed in $N$ and simply connected. In particular it is an embedded submanifold (@prop:gsub-embedded-closed).
 
 The projection $G \to \mathbb{R}$ is a homomorphism, so $\exp ty = (c(t), t)$ with a smooth curve $c$ in $N$. The map
 $$ \Psi \colon N \times \mathbb{R} \to G , \qquad \Psi(n, t) = n \exp ty = (n \, c(t), \, t) $$

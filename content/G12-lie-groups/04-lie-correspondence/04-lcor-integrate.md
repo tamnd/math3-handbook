@@ -35,7 +35,7 @@ Let $\varphi$ integrate to $F$, and $\varphi^{-1}$ to $F' \colon H \to G$. Then 
 ::: example ex:lcor-integrate (Two integrals)
 1\. Let $\lambda \colon \mathfrak{g} \to \mathbb{R}$ be linear and $0$ on all brackets. If $G$ is simply connected, then there is exactly one homomorphism $F \colon G \to \mathbb{R}$ with the differential $\lambda$. The group $SO(2)$ shows that this can fail for other groups: a homomorphism from a compact group to $\mathbb{R}$ has a compact subgroup as its image, and $\{0\}$ is the only one.
 
-2\. By @thm:sltw-classification the algebra $\mathfrak{sl}(2, \mathbb{C})$ has an irreducible representation of each dimension $m + 1 \ge 1$. The group $SL(2, \mathbb{C})$ is simply connected: by Chapter 3 it is diffeomorphic to $SU(2) \times \mathbb{R}^3$. So each of them is the differential of a representation of $SL(2, \mathbb{C})$. Section 4.8 looks at them again.
+2\. By @thm:sltw-classification the algebra $\mathfrak{sl}(2, \mathbb{C})$ has an irreducible representation of each dimension $m + 1 \ge 1$. The group $SL(2, \mathbb{C})$ is simply connected: by @thm:gsub-polar it is diffeomorphic to $SU(2) \times \mathbb{R}^3$. So each of them is the differential of a representation of $SL(2, \mathbb{C})$. Section 4.8 looks at them again.
 :::
 
 ## Groups that are not simply connected
@@ -55,7 +55,7 @@ $$ h^{-1}h' = \varphi(\gamma^{-1}\gamma') , \qquad h(0) = e . $$ {#eq:lcor-devel
 Indeed a homomorphism takes the left velocity of a curve to the left velocity of its image, and $\tilde\gamma$ and $\gamma$ have the same left velocity in $\mathfrak{g}$. By @lem:gexp-left-velocity there is only one solution. So $\varphi$ integrates to $G$ exactly if @eq:lcor-development has a closed solution for each loop in a set of generators of $\pi_1(G, e)$.
 
 ::: example ex:lcor-descend-so3 (Two tests on $SO(3)$)
-By Chapter 3 the group $\pi_1(SO(3))$ has two elements, and the loop $\gamma(t) = R(\mathbf{n}, 2\pi t)$ of one full turn is the generator. Its left velocity is the constant $2\pi\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is the matrix of $v \mapsto \mathbf{n} \times v$. So the solution of @eq:lcor-development is $h(t) = \exp(2\pi t\varphi(\hat{\mathbf{n}}))$, and $\varphi$ integrates to $SO(3)$ exactly if $\exp(2\pi\varphi(\hat{\mathbf{n}})) = e$.
+By @thm:gsub-pi1-classical the group $\pi_1(SO(3))$ has two elements, and the loop $\gamma(t) = R(\mathbf{n}, 2\pi t)$ of one full turn is the generator. Its left velocity is the constant $2\pi\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is the matrix of $v \mapsto \mathbf{n} \times v$. So the solution of @eq:lcor-development is $h(t) = \exp(2\pi t\varphi(\hat{\mathbf{n}}))$, and $\varphi$ integrates to $SO(3)$ exactly if $\exp(2\pi\varphi(\hat{\mathbf{n}})) = e$.
 
 1\. Let $\varphi = (d\rho_1)^{-1}$. By @thm:lgp-su2-so3 it takes $\hat{\mathbf{n}}$ to $\mathbf{n}/2$, and $\exp(\pi\mathbf{n}) = \cos\pi + \sin\pi \, \mathbf{n} = -1$. So $\varphi$ does not integrate. This is @ex:lcor-no-inverse again.
 

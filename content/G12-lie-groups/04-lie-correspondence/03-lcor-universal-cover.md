@@ -74,11 +74,11 @@ By @thm:lcor-universal-cover-group the group $\pi_1(G, e)$ is isomorphic to a su
 So a surface of genus $2$ or a figure eight, whose fundamental groups are not abelian, cannot be a Lie group. The proposition also computes: to multiply classes, multiply the loops.
 
 ::: example ex:lcor-un-cover (The universal covering group of $U(n)$)
-Let $n \ge 1$ and let $p \colon SU(n) \times \mathbb{R} \to U(n)$, $p(A, t) = e^{it}A$. This is a homomorphism, since scalars commute with matrices. Its differential $(X, s) \mapsto X + isI$ is bijective, because $Y \in \mathfrak{u}(n)$ is $\big(Y - \frac1n(\operatorname{tr} Y)I\big) + \frac1n(\operatorname{tr} Y)I$ and $\operatorname{tr} Y \in i\mathbb{R}$. By Chapter 3 the group $SU(n)$ is simply connected, so $SU(n) \times \mathbb{R}$ is simply connected. By @thm:lcor-universal-cover-group it is the universal covering group of $U(n)$.
+Let $n \ge 1$ and let $p \colon SU(n) \times \mathbb{R} \to U(n)$, $p(A, t) = e^{it}A$. This is a homomorphism, since scalars commute with matrices. Its differential $(X, s) \mapsto X + isI$ is bijective, because $Y \in \mathfrak{u}(n)$ is $\big(Y - \frac1n(\operatorname{tr} Y)I\big) + \frac1n(\operatorname{tr} Y)I$ and $\operatorname{tr} Y \in i\mathbb{R}$. The group $SU(n)$ is simply connected (@thm:gsub-pi1-classical), so $SU(n) \times \mathbb{R}$ is simply connected. By @thm:lcor-universal-cover-group it is the universal covering group of $U(n)$.
 
 The kernel consists of the pairs $(e^{-it}I, t)$ with $\det(e^{-it}I) = e^{-int} = 1$, that is $t = 2\pi k/n$ with $k \in \mathbb{Z}$. So
 $$ \ker p = \{ (e^{-2\pi ik/n}I, 2\pi k/n) : k \in \mathbb{Z} \} \cong \mathbb{Z} , $$
-and $\pi_1(U(n)) \cong \mathbb{Z}$, as in Chapter 3. For $n \ge 2$ the generator is not in the factor $\mathbb{R}$.
+and $\pi_1(U(n)) \cong \mathbb{Z}$, as in @thm:gsub-pi1-classical. For $n \ge 2$ the generator is not in the factor $\mathbb{R}$.
 :::
 
 ::: check chk:lcor-universal-cover

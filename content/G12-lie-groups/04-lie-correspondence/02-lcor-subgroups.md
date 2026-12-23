@@ -2,7 +2,7 @@
 title: Subalgebras and connected subgroups
 ---
 
-A Lie subgroup of $G$, as in Chapter 3, is a subgroup $H$ with its own topology and smooth structure, such that $H$ is a Lie group and the inclusion $H \to G$ is an [[immersion|immersion]]. Its Lie algebra is a subalgebra of $\mathfrak{g}$. The dense line on the torus shows why $H$ must have its own topology. In this section we go from the algebra to the group.
+A Lie subgroup of $G$ (@def:gsub-lie-subgroup) is a subgroup $H$ with its own topology and smooth structure, such that $H$ is a Lie group and the inclusion $H \to G$ is an [[immersion|immersion]]. Its Lie algebra is a subalgebra of $\mathfrak{g}$. The dense line on the torus shows why $H$ must have its own topology. In this section we go from the algebra to the group.
 
 Let $\mathfrak{h}$ be a subalgebra of $\mathfrak{g}$ of dimension $k \ge 1$. At each $x \in G$ let
 $$ \mathcal{D}^{\mathfrak{h}}_x = \{ (v^L)_x : v \in \mathfrak{h} \} \subseteq T_xG , $$ {#eq:lcor-distribution}
