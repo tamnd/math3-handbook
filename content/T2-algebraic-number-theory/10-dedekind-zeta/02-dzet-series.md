@@ -14,7 +14,7 @@ with complex coefficients $a_m$ and a complex variable $s$.
 
 We write $\operatorname{Re} s$ for the real part of $s$. The absolute value of $m^{-s}$ is $m^{-\operatorname{Re} s}$. A power series converges in a disc. For a Dirichlet series the disc becomes a half plane, and convergence at one point gives convergence in the whole half plane to its right.
 
-::: proposition prop:dzet-half-plane (Convergence in a half plane)
+::: proposition prop:dzet-half-plane (Convergence in a half plane) {lean="none: convergence from bounds on the signed partial sums is not in Mathlib, whose test for L-series bounds the sums of the absolute values"}
 Let $A(m) = a_1 + \dots + a_m$.
 
 1. Suppose that there are real numbers $C$ and $b \geq 0$ with $\lvert A(m) \rvert \leq Cm^b$ for all $m \geq 1$. Then the series $\sum a_mm^{-s}$ converges for all $s$ with $\operatorname{Re} s > b$. The convergence is uniform on compact subsets of this half plane, and the sum is holomorphic there.

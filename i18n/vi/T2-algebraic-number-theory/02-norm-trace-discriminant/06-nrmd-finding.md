@@ -1,7 +1,7 @@
 ---
 title: "Tìm một cơ sở nguyên"
 source: content/T2-algebraic-number-theory/02-norm-trace-discriminant/06-nrmd-finding.md
-source_hash: "2091a58a"
+source_hash: "e492e5c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo @cor:nrmd-squarefree chỉ những số nguyên tố có bình phương chi
 
 ## Phép thử tại một số nguyên tố
 
-::: proposition prop:nrmd-test (Phép thử tại một số nguyên tố)
+::: proposition prop:nrmd-test (Phép thử tại một số nguyên tố) {lean="none: phép thử cần vành các số nguyên modulo dàn như một nhóm abel hữu hạn, mà Mathlib không đóng gói sẵn"}
 Cho $w_1, \dots, w_n$ là một cơ sở của $K$ gồm các số nguyên của $K$, cho $\Lambda$ là nhóm con mà chúng sinh ra, và cho $p$ là một số nguyên tố. Khi đó $p$ chia hết $[\mathcal{O}_K : \Lambda]$ khi và chỉ khi một trong các số
 $$ z = \frac{c_1w_1 + \dots + c_nw_n}{p} , \qquad 0 \le c_i < p , \quad c_i \in \mathbb{Z} \text{ không phải tất cả bằng } 0 , $$ {#eq:nrmd-test}
 là một số nguyên của $K$.
@@ -26,7 +26,7 @@ Nếu phép thử tìm được $z$, ta có thể mở rộng dàn. Cho $k$ là 
 $$ w_k = pz - c_1w_1 - \dots - c_{k-1}w_{k-1} . $$
 Vậy dàn $\Lambda + \mathbb{Z}z$ có một cơ sở trong đó $z$ thay cho $w_k$. Ma trận của phép đổi này có định thức $1/p$, nên biệt thức được chia cho $p^2$. Điều này cũng giảm công việc: chỉ cần kiểm tra các số $z$ có hệ số khác không cuối cùng bằng $1$, và có $1 + p + \dots + p^{n-1}$ số như vậy.
 
-::: algorithm alg:nrmd-basis (Cơ sở nguyên)
+::: algorithm alg:nrmd-basis (Cơ sở nguyên) {lean="none: thuật toán dựa trên phép thử tại một số nguyên tố, phép thử này cần vành các số nguyên modulo một dàn như một nhóm abel hữu hạn mà Mathlib không đóng gói sẵn"}
 Đầu vào: các lũy thừa $1, a, \dots, a^{n-1}$ của một số nguyên $a$ của $K$ với $K = \mathbb{Q}(a)$ làm danh sách `w`, biệt thức `d` của chúng, và các số nguyên tố $p$ với $p^2 \mid d$. Đầu ra: một cơ sở nguyên của $K$ và $d_K$. Hàm `missing` trả về một số $z$ với $c_k = 1$ như ở trên cùng với vị trí $k$, hoặc không trả về gì.
 
 ```go file=examples/T2/disc/disc.go region=basis
@@ -95,7 +95,7 @@ Không có số nguyên tố nào khác chia hết số này. Vậy chỉ số b
 
 Ta gọi một trường $\mathbb{Q}(\sqrt[3]{m})$ với một số nguyên $m$ không phải là lập phương là một **trường bậc ba thuần túy**. Các ước lập phương của $m$ và dấu của nó không làm thay đổi trường, nên cho $m > 1$ không có ước lập phương. Khi đó $m = hk^2$ với các số nguyên dương $h$ và $k$ nguyên tố cùng nhau và không có ước chính phương: các số nguyên tố của $k$ là những số chia hết $m$ hai lần. Cho $\theta = \sqrt[3]{m}$ và $\theta' = \theta^2/k$. Khi đó $\theta'^3 = h^2k$, nên $\theta'$ cũng là một số nguyên của trường.
 
-::: proposition prop:nrmd-pure-cubic (Cơ sở nguyên của các trường bậc ba thuần túy)
+::: proposition prop:nrmd-pure-cubic (Cơ sở nguyên của các trường bậc ba thuần túy) {lean="none: cơ sở nguyên của các trường bậc ba thuần túy cần xét các trường hợp modulo 9 và biệt thức của x lập phương trừ m, mà Mathlib không có"}
 Cho $m = hk^2 > 1$ không có ước lập phương như ở trên, và $K = \mathbb{Q}(\theta)$ với $\theta = \sqrt[3]{m}$.
 
 1. Nếu $m \not\equiv 1, 8 \pmod 9$, thì $1, \theta, \theta^2/k$ là một cơ sở nguyên, và $d_K = -27h^2k^2$.

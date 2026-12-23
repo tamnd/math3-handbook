@@ -1,7 +1,7 @@
 ---
 title: "Phép hợp thành"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/05-qfld-composition.md
-source_hash: "eb25eba4"
+source_hash: "9aa9ab2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ta có thể nhân các lớp iđêan. Theo @thm:qfld-forms, ta cũng có thể 
 
 Với các iđêan @eq:qfld-standard-ideal của hai dạng, tích lại là một bội của một iđêan như vậy, theo @prop:idfn-quadratic-ideals. Ta chỉ phải tìm các số.
 
-::: proposition prop:qfld-composition (Phép hợp thành các dạng)
+::: proposition prop:qfld-composition (Phép hợp thành các dạng) {lean="none: phép hợp thành các dạng dựa trên các lớp dạng toàn phương nhị phân, mà Mathlib không có"}
 Cho $[a_1, b_1, c_1]$ và $[a_2, b_2, c_2]$ là các dạng có cùng biệt thức cơ bản $d$ với $a_1, a_2 > 0$, và cho $\mathfrak{a}_1, \mathfrak{a}_2$ là các iđêan @eq:qfld-standard-ideal của chúng. Cho $e = \gcd\bigl(a_1, a_2, \frac{b_1 + b_2}{2}\bigr) = ua_1 + va_2 + w\frac{b_1 + b_2}{2}$ với $u, v, w \in \mathbb{Z}$. Khi đó
 $$ \mathfrak{a}_1\mathfrak{a}_2 = e\Bigl(\mathbb{Z}A + \mathbb{Z}\frac{B + \sqrt d}{2}\Bigr), \qquad A = \frac{a_1a_2}{e^2}, \quad B \equiv \frac1e\Bigl(ua_1b_2 + va_2b_1 + w\frac{b_1b_2 + d}{2}\Bigr) \pmod{2A} . $$ {#eq:qfld-composition}
 Vậy tích của hai lớp là lớp của $[A, B, (B^2 - d)/(4A)]$.
@@ -24,7 +24,7 @@ Công thức chứa một đẳng thức cổ. Giả sử $e = 1$. Số $(B + \s
 $$ (a_1x_1^2 + Bx_1y_1 + a_2cy_1^2)(a_2x_2^2 + Bx_2y_2 + a_1cy_2^2) = a_1a_2X^2 + BXY + cY^2 , $$ {#eq:qfld-united}
 trong đó $X = x_1x_2 - cy_1y_2$ và $Y = a_1x_1y_2 + a_2x_2y_1 + By_1y_2$. Với $a_1 = a_2 = 1$ và $B = 0$, đó là đẳng thức cho tích của hai số $x^2 + cy^2$.
 
-::: algorithm alg:qfld-compose (Hợp thành hai lớp)
+::: algorithm alg:qfld-compose (Hợp thành hai lớp) {lean="none: thuật toán thực hiện phép hợp thành các dạng toàn phương nhị phân, mà Mathlib không có"}
 Đầu vào: hai dạng có cùng biệt thức cơ bản, với hệ số thứ nhất dương. Đầu ra: một dạng trong tích của hai lớp, với hệ số thứ nhất dương.
 
 ```go file=examples/T2/quadratic/quadratic.go region=compose

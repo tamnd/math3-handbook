@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên tố chính quy"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/05-cyfd-regular.md
-source_hash: "8702f293"
+source_hash: "4d10c250"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Vậy bước 2 của Lamé đúng với các số mũ $3$ và $5$ khi thêm nh�
 
 Số $2$ có hai nhân tử nguyên tố trong $\mathbb{Z}[\zeta_{23}]$ theo @ex:ramk-zeta23. Bây giờ ta chứng tỏ rằng không nhân tử nào có một phần tử sinh, nên không số nào của vành có chuẩn $2^{11}$.
 
-::: proposition prop:cyfd-twenty-three (Tính phân tích duy nhất không còn)
+::: proposition prop:cyfd-twenty-three (Tính phân tích duy nhất không còn) {lean="none: chứng minh tính tường minh các iđêan trên 2 trong trường các căn bậc 23 của đơn vị, điều mà Mathlib không làm"}
 Trong $\mathbb{Z}[\zeta_{23}]$, hai nguyên tố trên $2$ không phải iđêan chính, và lớp của chúng có cấp $3$. Vậy $\mathbb{Z}[\zeta_{23}]$ không có tính phân tích duy nhất.
 :::
 

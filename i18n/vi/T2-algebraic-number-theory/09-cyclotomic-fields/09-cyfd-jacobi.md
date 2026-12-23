@@ -1,7 +1,7 @@
 ---
 title: "Tổng Jacobi và một đường cong bậc ba"
 source: content/T2-algebraic-number-theory/09-cyclotomic-fields/09-cyfd-jacobi.md
-source_hash: "6b77b682"
+source_hash: "4643d29d"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Cho $p \equiv 1 \pmod 3$, và cho $\chi$ là một đặc trưng cấp $3$. Số
 $$ \chi_0(a) + \chi(a) + \bar\chi(a) . $$ {#eq:cyfd-cube-count}
 Với $a = 0$, số này là $1$. Với $a \neq 0$, nó là $3$ hoặc $0$. Nếu $a$ là một lập phương thì cả ba số hạng là $1$, và có ba căn bậc ba vì $\mathbb{F}_p$ chứa ba căn bậc ba của đơn vị. Nếu $a$ không phải một lập phương thì $\chi(a)$ là $\omega$ hoặc $\omega^2$, và tổng là $1 + \omega + \omega^2 = 0$.
 
-::: theorem thm:cyfd-cubic-count (Các điểm của một đường cong bậc ba)
+::: theorem thm:cyfd-cubic-count (Các điểm của một đường cong bậc ba) {lean="none: phép đếm các điểm modulo p qua cách viết 4p thành A bình phương cộng 27 lần B bình phương là một phép tính dài với các đặc trưng bậc ba mà Mathlib không có"}
 Cho $p \equiv 1 \pmod 3$ là một số nguyên tố. Có các số nguyên $A$ và $B$ với
 $$ 4p = A^2 + 27B^2 \quad \text{và} \quad A \equiv 1 \pmod 3 . $$ {#eq:cyfd-four-p}
 Các điều kiện này xác định duy nhất $A$ và $\lvert B \rvert$. Số các cặp $(x, y) \in \mathbb{F}_p^2$ với $x^3 + y^3 = 1$ là $p - 2 + A$.
@@ -80,7 +80,7 @@ Từ $4p = A^2 + 27B^2$ ta được $\lvert A \rvert < 2\sqrt p$. Vậy số đi
 Số điểm của $x^3 + y^3 = 1$ trừ đi $p - 2$, với các số nguyên tố $p \equiv 1 \pmod 3$ dưới $200$. Số này là $A$. Các đường cong là $\pm2\sqrt p$.
 :::
 
-::: algorithm alg:cyfd-jacobi (Tổng Jacobi và các điểm)
+::: algorithm alg:cyfd-jacobi (Tổng Jacobi và các điểm) {lean="none: đầu ra của thuật toán dựa trên phép đếm điểm qua một tổng Jacobi, mà Mathlib không có"}
 Đầu vào: một số nguyên tố $p \equiv 1 \pmod 3$. Đầu ra: các số nguyên $a, b$ với $J(\chi, \chi) = a + b\omega$ cho đặc trưng có $\chi(h) = \omega$ tại căn nguyên thủy nhỏ nhất $h$. Từ chúng ta được số điểm, $A$ và $B$.
 
 ```go file=examples/T2/cyclotomic/cyclotomic.go region=jacobi
@@ -116,7 +116,7 @@ func CubicCount(p int64) (points, A, B int64) {
 
 Phép đếm có một tính đối xứng, và nó trả lời một câu hỏi từ Chương 4 (@sec:ramk-shapes).
 
-::: corollary cor:cyfd-two-cube (Đặc trưng bậc ba của $2$)
+::: corollary cor:cyfd-two-cube (Đặc trưng bậc ba của $2$) {lean="none: chứng minh dùng phép đếm điểm qua một tổng Jacobi, mà Mathlib không có"}
 Cho $p \equiv 1 \pmod 3$. Khi đó $2$ là một lập phương modulo $p$ khi và chỉ khi $p = c^2 + 27d^2$ với các số nguyên $c$ và $d$.
 :::
 
@@ -131,7 +131,7 @@ Các số nguyên tố đầu tiên như vậy là $31 = 2^2 + 27$, $43 = 4^2 + 
 Số $J = J(\chi, \chi)$ có chuẩn $p$, nên $(J)$ là một trong hai nguyên tố trên $p$. Đó là nguyên tố nào? Đặc trưng quyết định. Với một nguyên tố $\mathfrak{p}$ trên $p$, trường thặng dư $\mathbb{Z}[\omega]/\mathfrak{p}$ là $\mathbb{F}_p$, và $1, \omega, \omega^2$ khác nhau trong đó. Với $a \not\equiv 0$, lũy thừa $a^{(p-1)/3}$ là một căn bậc ba của $1$ trong $\mathbb{F}_p$. Vậy có đúng một đặc trưng với
 $$ \chi(a) \equiv a^{(p-1)/3} \pmod{\mathfrak{p}} \quad \text{với mọi } a \in \mathbb{F}_p . $$ {#eq:cyfd-cubic-symbol}
 
-::: proposition prop:cyfd-jacobi-prime (Nhân tử cho số mũ 3)
+::: proposition prop:cyfd-jacobi-prime (Nhân tử cho số mũ 3) {lean="none: sự phân tích tổng Jacobi trong vành các số nguyên Eisenstein cần sự phân tích của p trong vành đó cùng với một đặc trưng bậc ba, một lập luận dài mà Mathlib không có"}
 Với đặc trưng của @eq:cyfd-cubic-symbol, ta có $(J(\chi, \chi)) = \mathfrak{p}$.
 :::
 

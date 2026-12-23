@@ -30,7 +30,7 @@ For $d > 0$ a form $[a, b, c]$ of discriminant $d$ is *reduced* if
 $$ ac < 0 \quad\text{and}\quad b > \lvert a + c \rvert . $$ {#eq:qfld-reduced-real}
 There are finitely many such forms, because $b^2 + 4\lvert ac \rvert = d$. We translate the condition to the roots $\theta = (b + \sqrt d)/(2a)$ and $\theta' = (b - \sqrt d)/(2a)$ of @eq:qfld-root.
 
-::: lemma lem:qfld-reduced-real (Reduced forms by their roots)
+::: lemma lem:qfld-reduced-real (Reduced forms by their roots) {lean="none: Mathlib does not describe the reduced indefinite forms through their roots, and the proof is a long chain of inequalities"}
 A form $[a, b, c]$ of discriminant $d > 0$ is reduced exactly when $\theta\theta' < 0$ and $\lvert \theta \rvert > 1 > \lvert \theta' \rvert$, and also exactly when $0 < \sqrt d - b < 2\lvert a \rvert < \sqrt d + b$.
 :::
 
@@ -44,7 +44,7 @@ Fix a nonzero fractional ideal $\mathfrak{a}$. We call a basis $(u, v)$ of $\mat
 $$ 0 < u < v, \qquad \lvert u' \rvert > \lvert v' \rvert, \qquad u'v' < 0 . $$ {#eq:qfld-reduced-basis}
 Let $\sigma = \pm 1$ be the sign of $u'$. Then $(u, \sigma v)$ is oriented, because $\sigma(u'v - uv') > 0$. Its form has $\theta = \sigma v/u$, so by the lemma it is reduced. It has $a = \operatorname{N}(u)/\operatorname{N}\mathfrak{a}$ and $c = \operatorname{N}(v)/\operatorname{N}\mathfrak{a}$. Conversely, let $(\alpha, \beta)$ be an oriented basis with a reduced form, and let $\alpha > 0$ after a change of both signs. Then $\theta = \beta/\alpha$ has the sign of $a$, which is the sign of $\alpha'$, so $(\alpha, \lvert \beta \rvert)$ is a reduced basis. So the reduced forms in the class of $\mathfrak{a}$ are the forms of the reduced bases of $\mathfrak{a}$.
 
-::: theorem thm:qfld-cycles (Cycles of reduced forms)
+::: theorem thm:qfld-cycles (Cycles of reduced forms) {lean="none: Mathlib has no theory of the cycles of reduced indefinite forms"}
 Let $d > 0$ be a fundamental discriminant. Every class of forms of discriminant $d$ contains a reduced form. For a reduced form $[a, b, c]$ there is exactly one reduced form $[c, b', c']$ of discriminant $d$ with $b' \equiv -b \pmod{2c}$, its *right neighbor*. The step to the right neighbor permutes the reduced forms of each class in one cycle, and the number of forms in the cycle is even. So the number $h^+(d)$ is finite, and it is the number of the cycles.
 :::
 
@@ -68,7 +68,7 @@ The reduced forms of one class with the neighbor step are a **cycle of reduced f
 $$ \eta = \prod_{j=1}^{n} \frac{b_j + \sqrt d}{2\lvert a_j \rvert} $$ {#eq:qfld-unit-product}
 for the $n$ forms $[a_j, b_j, c_j]$ of any cycle. Also $e_{j+2}/e_{j+1} = k_j + e_j/e_{j+1}$ with the numbers $k_j$ of @eq:qfld-successor. So the periodic sequence $(k_j)$ is the continued fraction of the roots, read backward. This is a second proof that a period of a continued fraction gives a unit, as in @thm:pell-from-cf.
 
-::: algorithm alg:qfld-cycles (Cycles of reduced forms)
+::: algorithm alg:qfld-cycles (Cycles of reduced forms) {lean="none: the algorithm computes the cycles of reduced indefinite forms, which Mathlib does not have"}
 Input: a fundamental discriminant $d > 0$; for the first function also a reduced form. Output: the right neighbor of the form; the list of all cycles, whose length is $h^+(d)$.
 
 ```go file=examples/T2/quadratic/quadratic.go region=cycles
@@ -107,7 +107,7 @@ func Cycles(d int64) [][]Form {
 
 ## Class number and narrow class number
 
-::: proposition prop:qfld-narrow (Class number and narrow class number)
+::: proposition prop:qfld-narrow (Class number and narrow class number) {lean="none: the proof that the narrow class number is the class number or twice it, by the sign of the norm of the fundamental unit, needs the exact sequence of the narrow class group, which Mathlib does not have"}
 Let $d > 0$ be a fundamental discriminant. If $\operatorname{N}(\varepsilon) = -1$, then $h^+(d) = h(d)$. If $\operatorname{N}(\varepsilon) = 1$, then $h^+(d) = 2h(d)$.
 :::
 

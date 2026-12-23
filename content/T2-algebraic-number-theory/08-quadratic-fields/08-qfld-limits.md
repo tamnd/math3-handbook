@@ -6,7 +6,7 @@ For $n = 5$ the primes $x^2 + ny^2$ are given by a congruence. For $n = 14$ the 
 
 ## The same residues
 
-::: proposition prop:qfld-same-residues (Forms of one genus take the same residues)
+::: proposition prop:qfld-same-residues (Forms of one genus take the same residues) {lean="none: the proposition uses the genera of binary quadratic forms, which Mathlib does not have"}
 Let $f$ and $g$ be forms in the same genus, and let $N \geq 1$. For each value $f(x, y)$ there is a value $g(x_1, y_1) \equiv f(x, y) \pmod N$.
 :::
 

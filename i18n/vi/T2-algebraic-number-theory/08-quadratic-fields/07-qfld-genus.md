@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết giống"
 source: content/T2-algebraic-number-theory/08-quadratic-fields/07-qfld-genus.md
-source_hash: "0099b71e"
+source_hash: "2339ca26"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một lớp các dạng nhận nhiều giá trị, và một đồng dư không 
 
 ## Định lý Legendre
 
-::: theorem thm:qfld-legendre (Các điều kiện của Legendre là đủ)
+::: theorem thm:qfld-legendre (Các điều kiện của Legendre là đủ) {lean="none: định lý Legendre về các phương trình toàn phương ba biến cần một lập luận dàn của Minkowski với nhiều đồng dư, mà Mathlib không có"}
 Cho $a$, $b$, $c$ là các số nguyên khác không, không có ước chính phương và đôi một nguyên tố cùng nhau, không cùng dấu cả ba. Giả sử $-bc$ là một bình phương modulo $\lvert a \rvert$, $-ca$ là một bình phương modulo $\lvert b \rvert$, và $-ab$ là một bình phương modulo $\lvert c \rvert$. Khi đó $ax^2 + by^2 + cz^2 = 0$ có một nghiệm nguyên không đồng thời bằng không.
 :::
 
@@ -39,7 +39,7 @@ Vế phải bằng $0$. Nếu $z^2 + ab \neq 0$ thì đây là một nghiệm. N
 
 Cho $d = d_1 \cdots d_t$ là một biệt thức cơ bản cùng với các biệt thức nguyên tố của nó. Bổ đề tiếp theo là lý do của các đồng dư.
 
-::: lemma lem:qfld-norm-character (Chuẩn của các phần tử)
+::: lemma lem:qfld-norm-character (Chuẩn của các phần tử) {lean="none: bổ đề được phát biểu qua các biệt thức nguyên tố, mà Mathlib không có"}
 Cho $\gamma \in \mathcal{O}_K$ có chuẩn $n > 0$ nguyên tố cùng nhau với $d$. Khi đó $\chi_{d_i}(n) = 1$ với mọi $i$.
 :::
 
@@ -53,11 +53,11 @@ Cho $C$ là một lớp hẹp, và cho $n$ là một giá trị như vậy của
 $$ \psi_i(C) = \chi_{d_i}(n), \qquad i = 1, \dots, t . $$ {#eq:qfld-genus-characters}
 Theo @lem:qfld-values, các giá trị $n$ là chuẩn của các iđêan của $\mathcal{O}_K$ trong $C$. Nếu $\mathfrak{a}$ và $\mathfrak{b}$ là hai iđêan như vậy thì $\mathfrak{a}\mathfrak{b}' = (\gamma)$ với $\operatorname{N}(\gamma) = \operatorname{N}\mathfrak{a}\operatorname{N}\mathfrak{b} > 0$. Vậy $\chi_{d_i}(\operatorname{N}\mathfrak{a}) = \chi_{d_i}(\operatorname{N}\mathfrak{b})$ theo bổ đề, và $\psi_i$ được định nghĩa tốt. Nó là một đồng cấu từ $\operatorname{Cl}^+(K)$ vào $\{1, -1\}$. Tích của mọi $\psi_i(C)$ là $\chi_d(\operatorname{N}\mathfrak{a})$. Tích này bằng $1$, vì $\operatorname{N}\mathfrak{a}$ là một tích của các số nguyên tố $p$ phân rã và các bình phương của các số nguyên tố trơ.
 
-::: definition def:qfld-genus (Giống)
+::: definition def:qfld-genus (Giống) {lean="none: các đặc trưng giống tác động trên các lớp dạng toàn phương nhị phân, mà Mathlib không có"}
 Hai lớp dạng có biệt thức $d$ thuộc cùng một giống nếu mọi $\psi_i$ có cùng giá trị trên chúng. Ta gọi **giống của một dạng** là tập các lớp thuộc cùng giống với lớp của nó. Ta gọi **giống chính** là giống của dạng chính, tức là nhóm các lớp với $\psi_i(C) = 1$ với mọi $i$. Một **lớp lưỡng nghĩa** là một lớp hẹp $C$ với $C^2 = 1$.
 :::
 
-::: theorem thm:qfld-genus (Định lý Gauss về các giống)
+::: theorem thm:qfld-genus (Định lý Gauss về các giống) {lean="none: chứng minh dùng các đặc trưng giống của các dạng và định lý Legendre, và Mathlib không có cả hai"}
 Cho $d$ là một biệt thức cơ bản và cho $t$ là số các số nguyên tố chia hết $d$.
 
 1. Giống chính là nhóm các bình phương $C^2$ trong $\operatorname{Cl}^+(K)$.
@@ -87,7 +87,7 @@ Nó có một phần tử thứ hai ngoài $0$. Với $d < 0$ cho $\beta = \sqrt
 
 ## Các số nguyên tố trong một giống
 
-::: corollary cor:qfld-genus-primes (Một đồng dư quyết định điều gì)
+::: corollary cor:qfld-genus-primes (Một đồng dư quyết định điều gì) {lean="none: chứng minh dùng định lý Gauss về các giống, mà Mathlib không có"}
 Cho $p$ là một số nguyên tố không chia hết $d$. Nếu $\chi_d(p) = -1$ thì không dạng nào có biệt thức $d$ nhận giá trị $p$. Nếu $\chi_d(p) = 1$ thì $p$ là một giá trị của một dạng thuộc đúng một giống. Đó là giống với $\psi_i = \chi_{d_i}(p)$ với mọi $i$.
 :::
 
@@ -95,7 +95,7 @@ Cho $p$ là một số nguyên tố không chia hết $d$. Nếu $\chi_d(p) = -1
 Nếu $p$ trơ thì không có iđêan nào có chuẩn $p$. Nếu $p$ phân rã thì $p = \operatorname{N}\mathfrak{p}$, và @lem:qfld-values cho một dạng với giá trị $p$. Với mỗi dạng như vậy, $\psi_i(C) = \chi_{d_i}(p)$ theo định nghĩa.
 :::
 
-::: corollary cor:qfld-five (Các số nguyên tố $x^2 + 5y^2$)
+::: corollary cor:qfld-five (Các số nguyên tố $x^2 + 5y^2$) {lean="none: chứng minh dùng định lý Gauss về các giống, mà Mathlib không có"}
 Cho $p$ là một số nguyên tố không chia hết $20$. Khi đó $p = x^2 + 5y^2$ có nghiệm khi và chỉ khi $p \equiv 1$ hoặc $9 \pmod{20}$, và $p = 2x^2 + 2xy + 3y^2$ có nghiệm khi và chỉ khi $p \equiv 3$ hoặc $7 \pmod{20}$.
 :::
 
