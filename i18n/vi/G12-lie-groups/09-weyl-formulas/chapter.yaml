@@ -1,0 +1,9 @@
+title: "Công thức tích phân Weyl và công thức đặc trưng Weyl"
+budget: 32
+concepts: [weyl-integration-formula, integral-weight-torus, cocharacter-lattice, gelfand-tsetlin-pattern]
+figures: [g12-wint-opening, g12-wint-density, g12-wint-spacing, g12-wint-lattices, g12-wint-alternating, g12-wint-weights, g12-wint-g2, g12-wint-pattern, g12-wint-character]
+sources: [cartan1913, weyl1925, weyl1926, kostant1959, steinberg1961, diaconisshahshahani1994, rains1998, knutsontao1999, broeckertomdieck1985, bump2013, hall2015, knapp2023, mathlib2026]
+source: content/G12-lie-groups/09-weyl-formulas/chapter.yaml
+source_hash: "f87937a0"
+translator: agent
+reviewed_by: ""

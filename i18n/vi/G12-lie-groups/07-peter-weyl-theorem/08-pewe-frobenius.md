@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $H$ là một nhóm con đóng của nhóm compact $G$. Một hàm trên $G/H$ cũng chính là một hàm $f$ trên $G$ với $f(gh) = f(g)$ với mọi $h \in H$. Vậy cho $L^2(G/H)$ là không gian con đóng gồm mọi $f \in L^2(G)$ với $R_hf = f$ với mọi $h \in H$. Với một nhóm Lie, đây là không gian $L^2$ ứng với độ đo bất biến trên $G/H$ có tổng khối lượng $1$ (@eq:lhaa-weil). Các ánh xạ $L_a$ giữ bất biến không gian con này.
 
-Mặt cầu là một ví dụ: $S^2 = SO(3)/SO(2)$, ở đó $SO(2)$ là nhóm các phép xoay quanh trục $z$ (@prop:lgp-sphere-quotient). Những biểu diễn bất khả quy nào của $SO(3)$ xuất hiện trong $L^2(S^2)$? Để trả lời, chỉ cần biết hạn chế của các $V_{2l}$ trên nhóm nhỏ $SO(2)$.
+Mặt cầu là một ví dụ: $S^2 = SO(3)/SO(2)$, ở đó $SO(2)$ là nhóm các phép xoay quanh trục $z$ (@prop:lgp-sphere-quotient). Những biểu diễn bất khả quy nào của $SO(3)$ xuất hiện trong $L^2(S^2)$? Để trả lời, chỉ cần biết thu hẹp của các $V_{2l}$ lên nhóm nhỏ $SO(2)$.
 
 ## Biểu diễn cảm sinh
 
