@@ -32,7 +32,7 @@ ALT = ("Two panels. Left: the complex plane with a dot at -1, a thick segment fr
 
 @figure("n12-krel-riesz", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def riesz(a, b):
-    a.axes(-2, 3.6, -1.2, 1.2, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-1, 1, 3],
+    a.axes(-2, 3.6, -1.8, 1.8, xlabel="\\operatorname{Re} z", ylabel="\\operatorname{Im} z", xticks=[-1, 1, 3],
            yticks=[-1, 1])
     a.circle((-1, 0), 0.5, color="series1")
     a.point((-1, 0), color="series2", r=2.0)
@@ -41,7 +41,7 @@ def riesz(a, b):
             color="series1")
     a.label((2, 0), "[1, 3]", pos="above", size="scriptsize", color="series2")
     b.axes(0, 1, -1.6, 3.6, xlabel="\\beta", ylabel="", xticks=[0.5, 1], yticks=[-1, 1, 2, 3],
-           yticklabels=["-1", "1", "2", "3"])
+           yticklabels=["-1", "1", "2", "3"], halo=("x0.5",))
     b.region([(0, -1.5), (1, -1.5), (1, -0.5), (0, -0.5)], color="series1")
     for j in range(6):
         b.curve(list(zip(BETA.tolist(), EIG[:, j].tolist())), color="series2")

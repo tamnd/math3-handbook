@@ -44,8 +44,8 @@ ALT = ("Two panels. Left: against r from 0 to 10, the curve -1/r rising from -2 
 
 @figure("n12-krel-opening", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def opening(a, b):
-    a.axes(0, 10, -2, 0.5, xlabel="r", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[-2, -1, 0.25],
-           yticklabels=["-2", "-1", "0.25"])
+    a.axes(0, 10, -2, 0.5, xlabel="r", ylabel="", xticks=[2, 4, 6, 8], yticks=[-2, -1],
+           halo=("x2", "x4", "x6", "x8"))
     a.function(lambda r: -1 / r, 0.5, 10, n=300, color="series1")
     a.segment((0, -0.25), (10, -0.25), color="series2", width=0.7, dash="dashed")
     a.function(lambda r: r * r * np.exp(-r) / 2, 0, 10, n=300, color="series3")

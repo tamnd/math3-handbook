@@ -82,13 +82,13 @@ ALT = ("Two panels. Left: four rows of dots, for L = 1, 2, 4 and 8, on the axis 
 @figure("n12-krel-convergence", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def convergence(a, b):
     a.axes(-1.5, 10, 0.4, 4.6, xlabel="\\lambda", ylabel="L", xticks=[-1, 0, 5, 10], yticks=[1, 2, 3, 4],
-           yticklabels=["1", "2", "4", "8"])
+           yticklabels=["1", "2", "4", "8"], origin=(-1.5, 0.4))
     for row, L in enumerate((1, 2, 4, 8), start=1):
         a.segment((-1.5, row), (10, row), color="light", width=0.4)
         for lam in spectrum(L):
             a.point((lam, row), color="series2" if lam < 0 else "series1", r=1.3)
     b.axes(0, 16, -5, 0, xlabel="L", ylabel="\\log_{10} \\text{error}", xticks=[4, 8, 12, 16],
-           yticks=[-4, -2, 0])
+           yticks=[-4, -2, 0], origin=(0, -5))
     pts = [(L, math.log10(v)) for L, v in zip(LS, ERR)]
     b.curve(pts, color="series1", width=0.8)
     for p in pts:

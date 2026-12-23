@@ -50,7 +50,7 @@ def relative(a, b):
     b.function(lambda t: np.log10(np.sqrt(8 / 15)) + t, -2, 1, n=50, color="series2")
     b.label((-1.6, np.log10(np.sqrt(2)) + 1.6), "\\lVert V u \\rVert / \\lVert u \\rVert", pos="right",
             size="scriptsize", color="series1")
-    b.label((0.2, np.log10(np.sqrt(8 / 15)) + 0.2), "\\lVert V u \\rVert / \\lVert \\Delta u \\rVert",
+    b.label((0.5, np.log10(np.sqrt(8 / 15)) + 0.5), "\\lVert V u \\rVert / \\lVert \\Delta u \\rVert",
             pos="below right", size="scriptsize", color="series2")
     a.caption = r"normalized Gaussians"
     b.caption = r"the two ratios, on log scales"

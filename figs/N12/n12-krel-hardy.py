@@ -47,9 +47,8 @@ def hardy(a, b):
     for e, col in ((0.4, "series1"), (0.2, "series2"), (0.1, "series3")):
         a.function(profile(e), 0.01, 1, n=300, color=col)
     a.point((0.1, 1), color="ink", r=1.2)
-    a.label((0.02, profile(0.1)(0.02)), "\\varepsilon = 0.1", pos="right", size="scriptsize", color="series3")
-    a.label((0.5, profile(0.4)(0.5)), "\\varepsilon = 0.4", pos="above right", size="scriptsize",
-            color="series1")
+    for e, col in ((0.4, "series1"), (0.2, "series2"), (0.1, "series3")):
+        a.label((0.06, profile(e)(0.01)), "\\varepsilon = %g" % e, pos="right", size="scriptsize", color=col)
     b.axes(0, 1, 0, 2.4, xlabel="\\varepsilon", ylabel="", xticks=[0.5, 1], yticks=[0.25, 1, 2],
            yticklabels=["\\tfrac14", "1", "2"])
     b.curve(list(zip(EPS.tolist(), RAT.tolist())), color="series1")

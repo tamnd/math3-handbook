@@ -47,6 +47,6 @@ def crossing(a, b):
     b.function(lambda t: math.hypot(t, G), -1, 1, n=200, color="series1")
     b.function(lambda t: -math.hypot(t, G), -1, 1, n=200, color="series2")
     b.segment((0, -G), (0, G), color="ink", width=0.6)
-    b.label((0, 0), "2\\gamma", pos="right", size="scriptsize")
+    b.label((0, 0.15), "2\\gamma", pos="right", size="scriptsize", halo=True)
     a.caption = r"$\gamma = 0$"
     b.caption = r"$\gamma = 0.3$"

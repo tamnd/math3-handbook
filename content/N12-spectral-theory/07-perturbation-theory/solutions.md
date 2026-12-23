@@ -173,7 +173,7 @@ With $60$ functions, the values of $E(\beta)$ on the grid agree with those for $
 :::
 
 ::: solution exr:krel-lean-step
-`Real.le_sqrt` turns $x \le \sqrt{s}$ into $x^2 \le s$ for $x \ge 0$. The two bounds $x \le S$ and $\mu y \le S$, with $S = \sqrt{x^2 + \mu^2 y^2}$, follow by `nlinarith`. Then $a x + b y = a x + \frac{b}{\mu} (\mu y) \le a S + \frac{b}{\mu} S$.
+`Real.le_sqrt` turns $x \le \sqrt{s}$ into $x^2 \le s$ for $x \ge 0$ and $s \ge 0$. The two bounds $x \le S$ and $\mu y \le S$, with $S = \sqrt{x^2 + \mu^2 y^2}$, follow by `nlinarith`. Then $a x + b y = a x + \frac{b}{\mu} (\mu y) \le a S + \frac{b}{\mu} S$.
 
 ```lean
 import Mathlib
@@ -182,14 +182,15 @@ import Mathlib
 theorem relative_step (a b x y μ : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hx : 0 ≤ x)
     (hy : 0 ≤ y) (hμ : 0 < μ) :
     a * x + b * y ≤ (a + b / μ) * Real.sqrt (x ^ 2 + μ ^ 2 * y ^ 2) := by
+  have hs : 0 ≤ x ^ 2 + μ ^ 2 * y ^ 2 := by positivity
   have h1 : x ≤ Real.sqrt (x ^ 2 + μ ^ 2 * y ^ 2) :=
-    (Real.le_sqrt hx).2 (by nlinarith [sq_nonneg (μ * y)])
+    (Real.le_sqrt hx hs).2 (by nlinarith [sq_nonneg (μ * y)])
   have h2 : μ * y ≤ Real.sqrt (x ^ 2 + μ ^ 2 * y ^ 2) :=
-    (Real.le_sqrt (by positivity)).2 (by nlinarith [sq_nonneg x])
-  have h3 : b * y = b / μ * (μ * y) := by
-    field_simp
+    (Real.le_sqrt (mul_nonneg hμ.le hy) hs).2 (by nlinarith [sq_nonneg x])
+  have h3 : b / μ * (μ * y) = b * y := by
+    rw [div_mul_eq_mul_div, mul_comm μ y, ← mul_assoc, mul_div_assoc, div_self hμ.ne', mul_one]
   have hbm : 0 ≤ b / μ := div_nonneg hb hμ.le
-  rw [h3, add_mul]
+  rw [← h3, add_mul]
   nlinarith [mul_le_mul_of_nonneg_left h1 ha, mul_le_mul_of_nonneg_left h2 hbm]
 ```
 

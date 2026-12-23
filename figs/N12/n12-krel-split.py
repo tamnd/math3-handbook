@@ -22,7 +22,7 @@ ALT = ("Two panels. Left: against r from 0 to 4, the curve -1/r, drawn in one co
 
 @figure("n12-krel-split", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def split(a, b):
-    a.axes(0, 4, -4, 0.5, xlabel="r", ylabel="", xticks=[1, 2, 3, 4], yticks=[-4, -2, -1])
+    a.axes(0, 4, -4, 0.5, xlabel="r", ylabel="", xticks=[1, 2, 3], yticks=[-4, -2, -1], halo=("x2", "x3"))
     a.function(lambda r: -1 / r, 0.25, 1, n=200, color="series1")
     a.function(lambda r: -1 / r, 1, 4, n=200, color="series2")
     a.segment((1, -1), (1, 0), color="muted", width=0.4, dash="dashed")

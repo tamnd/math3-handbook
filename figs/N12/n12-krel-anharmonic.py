@@ -91,19 +91,20 @@ ALT = ("Two panels. Left: against beta from 0 to 0.5, the exact ground state ene
 
 @figure("n12-krel-anharmonic", size=(FULL, 2.0), panels=2, aspect="auto", share=False, alt=ALT)
 def anharmonic(a, b):
-    a.axes(0, 0.5, Y0, Y1, xlabel="\\beta", ylabel="", xticks=[0.25, 0.5], yticks=[1, 1.2, 1.4])
+    a.axes(0, 0.5, Y0, Y1, xlabel="\\beta", ylabel="", xticks=[0.25, 0.5], yticks=[1, 1.2, 1.4], origin=(0, Y0))
     cols = ["series2", "series3", "series4", "series5"]
     for order, col in zip(range(1, 5), cols):
         a.curve(cut(order), color=col, width=0.8)
     a.curve(list(zip(BS.tolist(), EB)), color="series1", width=1.4)
     a.label((0.5, EB[-1]), "E(\\beta)", pos="below left", size="scriptsize", color="series1")
     b.axes(0, 12, -14, 0, xlabel="K", ylabel="\\log_{10} \\text{error}", xticks=[2, 4, 6, 8, 10, 12],
-           yticks=[-12, -8, -4, 0])
-    for errs, col, name in ((ERR01, "series1", "\\beta = 0.01"), (ERR1, "series2", "\\beta = 0.1")):
+           yticks=[-12, -8, -4, 0], origin=(0, -14))
+    for errs, col, name, pos in ((ERR01, "series1", "\\beta = 0.01", "right"),
+                                 (ERR1, "series2", "\\beta = 0.1", "above left")):
         pts = [(k, math.log10(v)) for k, v in enumerate(errs)]
         b.curve(pts, color=col, width=0.8)
         for p in pts:
             b.point(p, color=col, r=1.2)
-        b.label(pts[-1], name, pos="above left", size="scriptsize", color=col)
+        b.label(pts[-1], name, pos=pos, size="scriptsize", color=col)
     a.caption = r"$E(\beta)$ and the partial sums"
     b.caption = r"the error of order $K$"
