@@ -24,11 +24,11 @@ Two conditions $p$ and $q$ are **compatible conditions** if there is an $r \in \
 
 We write $\mathbb{P}$ for the triple. Three points need attention.
 
-**The order looks down.** The relation $p \le q$ means that $p$ is stronger: $p$ decides more. A condition with more information allows fewer sets $b$, and this is a reason to call it smaller.
+*The order looks down.* The relation $p \le q$ means that $p$ is stronger: $p$ decides more. A condition with more information allows fewer sets $b$, and this is a reason to call it smaller.
 
-**Two conditions can be equal in strength.** We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. This freedom is useful in later chapters.
+*Two conditions can be equal in strength.* We do not ask that $p \le q$ and $q \le p$ give $p = q$. So $\le$ need not be a partial order in the strict sense, although the name "poset" is usual. This freedom is useful in later chapters.
 
-**Antichains are thinner than you may expect.** In the theory of orders, an [[antichain]] is a set of pairwise incomparable elements. In this volume *antichain* always means pairwise incompatible, and this is more. The conditions $0{\cdot}$ and ${\cdot}1$ are incomparable but compatible, so $\{0{\cdot}, {\cdot}1\}$ is not an antichain.
+*Antichains are thinner than you may expect.* In the theory of orders, an [[antichain]] is a set of pairwise incomparable elements. In this volume *antichain* always means pairwise incompatible, and this is more. The conditions $0{\cdot}$ and ${\cdot}1$ are incomparable but compatible, so $\{0{\cdot}, {\cdot}1\}$ is not an antichain.
 
 ::: example ex:fpos-fn22 (All antichains among nine conditions)
 Let us count the antichains in the poset of @fig:fpos-fn22, with the empty set and the sets of one element included. There is 1 empty antichain, and there are 9 with one element. Now the pairs. Two conditions are incompatible if and only if they have different values at a common place. The pairs of this kind are $\{0{\cdot}, 1{\cdot}\}$ and $\{{\cdot}0, {\cdot}1\}$, 8 pairs of a condition with one value and a condition with two values, and the 6 pairs of conditions with two values. This makes 16. An antichain with three elements is one of four sets such as $\{0{\cdot}, 10, 11\}$, or it is one of the four sets of three conditions with two values. This makes 8. The four conditions with two values form the last antichain. The total is $1 + 9 + 16 + 8 + 1 = 35$.

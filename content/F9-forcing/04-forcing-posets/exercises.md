@@ -56,7 +56,7 @@ Show that $\operatorname{Fn}(\omega, 2)$ and $\operatorname{Fn}(\omega, \omega)$
 :::
 
 ::: exercise exr:fpos-tree-branch {level=2}
-Let $T \in M$ be a set of finite sequences of natural numbers that contains all initial parts of its members. The order is that of @ex:fpos-tree. Suppose that each $s \in T$ has two incompatible extensions in $T$. Let $G$ be generic on $T$ over $M$. Show that $\bigcup G$ is an infinite sequence, that all its finite initial parts are in $T$, and that it is not in $M$.
+Let $T \in M$ be a nonempty set of finite sequences of natural numbers that contains all initial parts of its members. The order is that of @ex:fpos-tree. Suppose that each $s \in T$ has two incompatible extensions in $T$. Let $G$ be generic on $T$ over $M$. Show that $\bigcup G$ is an infinite sequence, that all its finite initial parts are in $T$, and that it is not in $M$.
 :::
 
 ::: exercise exr:fpos-almost-disjoint {level=3}

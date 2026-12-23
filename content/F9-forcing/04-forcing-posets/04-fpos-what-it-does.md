@@ -30,11 +30,11 @@ If $p \in G$, then $p \subseteq g$. Now let $p \in \mathbb{P}$ with $p \subseteq
 
 ## Three objects
 
-**A new real.** For $I = \omega$ and $J = 2$ we get a function $g: \omega \to 2$ that is not in $M$. It meets each demand of $M$. So $\{n : g(n) = 1\}$ is the set $b$ of Section 4.1.
+*A new real.* For $I = \omega$ and $J = 2$ we get a function $g: \omega \to 2$ that is not in $M$. It meets each demand of $M$. So $\{n : g(n) = 1\}$ is the set $b$ of Section 4.1.
 
-**A map from $\omega$ onto a large ordinal.** Let $\lambda \in M$ be an infinite ordinal, and take $\operatorname{Fn}(\omega, \lambda)$. A condition is a finite list of values such as $\{(0, \omega + 1), (3, 7)\}$. Part 2 says that $g$ is a map from $\omega$ *onto* $\lambda$. Let $\lambda$ be uncountable in $M$, for example $\lambda = \omega_1^M$. There is no map from $\omega$ onto $\lambda$ in $M$. But in each transitive model that contains the elements of $M$ and $G$, there is such a map, and $\lambda$ is countable there. So the ordinal that $M$ calls $\omega_1$ is not a cardinal in the larger model. We say that $\operatorname{Fn}(\omega, \lambda)$ *collapses* $\lambda$.
+*A map from $\omega$ onto a large ordinal.* Let $\lambda \in M$ be an infinite ordinal, and take $\operatorname{Fn}(\omega, \lambda)$. A condition is a finite list of values such as $\{(0, \omega + 1), (3, 7)\}$. Part 2 says that $g$ is a map from $\omega$ *onto* $\lambda$. Let $\lambda$ be uncountable in $M$, for example $\lambda = \omega_1^M$. There is no map from $\omega$ onto $\lambda$ in $M$. But in each transitive model that contains the elements of $M$ and $G$, there is such a map, and $\lambda$ is countable there. So the ordinal that $M$ calls $\omega_1$ is not a cardinal in the larger model. We say that $\operatorname{Fn}(\omega, \lambda)$ *collapses* $\lambda$.
 
-**A long list of different reals.** Let $\lambda = \omega_2^M$, the ordinal that $M$ calls $\omega_2$, and take $\operatorname{Fn}(\lambda \times \omega, 2)$. A condition decides finitely many entries in a table of zeros and ones, with a row for each $\alpha < \lambda$ and a column for each $n \in \omega$. The generic function $g: \lambda \times \omega \to 2$ fills the table. The row number $\alpha$ is the real $g_\alpha$ with $g_\alpha(n) = g(\alpha, n)$.
+*A long list of different reals.* Let $\lambda = \omega_2^M$, the ordinal that $M$ calls $\omega_2$, and take $\operatorname{Fn}(\lambda \times \omega, 2)$. A condition decides finitely many entries in a table of zeros and ones, with a row for each $\alpha < \lambda$ and a column for each $n \in \omega$. The generic function $g: \lambda \times \omega \to 2$ fills the table. The row number $\alpha$ is the real $g_\alpha$ with $g_\alpha(n) = g(\alpha, n)$.
 
 Two rows are different. For $\alpha \ne \beta$ consider
 $$ D_{\alpha, \beta} = \{p : p(\alpha, n) \ne p(\beta, n) \text{ for some } n \text{ with } (\alpha, n), (\beta, n) \in \operatorname{dom}(p)\} . $$

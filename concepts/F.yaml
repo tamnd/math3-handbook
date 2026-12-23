@@ -6115,3 +6115,103 @@
     vi: [định nghĩa được di truyền từ số thứ tự]
   home: F9/02-constructible-universe/08-cstr-hod
   prerequisites: [ordinal-definable-set, inner-model]
+# F9 Chapter 4: forcing posets, dense sets and generic filters
+- id: forcing-poset
+  term:
+    en: forcing poset
+    vi: poset forcing
+  forms:
+    en: [forcing posets]
+    vi: [các poset forcing]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [preorder]
+- id: compatible-conditions
+  term:
+    en: compatible conditions
+    vi: các điều kiện tương thích
+  forms:
+    en: [incompatible conditions]
+    vi: [các điều kiện không tương thích]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [forcing-poset]
+- id: dense-subset-of-poset
+  term:
+    en: dense subset of a poset
+    vi: tập con trù mật của poset
+  forms:
+    en: [dense subset of the poset, dense subsets of a poset, open dense set of conditions, predense set]
+    vi: [tập con trù mật của một poset, tập điều kiện mở trù mật, tập tiền trù mật]
+  home: F9/04-forcing-posets/02-fpos-posets
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: generic-filter
+  term:
+    en: generic filter
+    vi: bộ lọc generic
+  forms:
+    en: [generic filters]
+    vi: [các bộ lọc generic]
+  home: F9/04-forcing-posets/03-fpos-generic
+  prerequisites: [dense-subset-of-poset, countable-transitive-model, set-filter]
+- id: rasiowa-sikorski-lemma
+  term:
+    en: Rasiowa-Sikorski lemma
+    vi: bổ đề Rasiowa-Sikorski
+  forms:
+    en: [lemma of Rasiowa and Sikorski]
+    vi: [bổ đề của Rasiowa và Sikorski]
+  home: F9/04-forcing-posets/03-fpos-generic
+  prerequisites: [dense-subset-of-poset, dependent-choice]
+- id: complete-boolean-algebra
+  term:
+    en: complete Boolean algebra
+    vi: đại số Boole đầy đủ
+  forms:
+    en: [complete Boolean algebras]
+    vi: [các đại số Boole đầy đủ]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [boolean-algebra]
+- id: separative-poset
+  term:
+    en: separative poset
+    vi: poset phân tách
+  forms:
+    en: [separative posets]
+    vi: [các poset phân tách]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [forcing-poset, compatible-conditions]
+- id: regular-open-set
+  term:
+    en: regular open set
+    vi: tập mở chính quy
+  forms:
+    en: [regular open sets, regular open]
+    vi: [các tập mở chính quy]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [top-interior]
+- id: boolean-completion
+  term:
+    en: Boolean completion
+    vi: bổ sung đầy đủ Boole
+  forms:
+    en: [completion of a poset, Boolean completions]
+    vi: [bổ sung đầy đủ của một poset]
+  home: F9/04-forcing-posets/06-fpos-completion
+  prerequisites: [complete-boolean-algebra, regular-open-set, dense-subset-of-poset]
+- id: dense-embedding
+  term:
+    en: dense embedding
+    vi: phép nhúng trù mật
+  forms:
+    en: [dense embeddings]
+    vi: [các phép nhúng trù mật]
+  home: F9/04-forcing-posets/07-fpos-embeddings
+  prerequisites: [dense-subset-of-poset]
+- id: weakly-homogeneous-poset
+  term:
+    en: weakly homogeneous poset
+    vi: poset thuần nhất yếu
+  forms:
+    en: [weakly homogeneous posets, weakly homogeneous]
+    vi: [các poset thuần nhất yếu, thuần nhất yếu]
+  home: F9/04-forcing-posets/08-fpos-homogeneous
+  prerequisites: [forcing-poset, compatible-conditions]
