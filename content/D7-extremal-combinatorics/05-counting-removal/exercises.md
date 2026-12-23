@@ -64,8 +64,8 @@ For an odd number $m$ let $\varrho(m)$ be the size of the largest set $A$ of res
 ::: exercise exr:rmvl-edge-test {level=2}
 Let $\mathcal{P}$ be the property that a graph on $n$ vertices has at least $\frac{n^2}{8}$ edges. Let $0 < \varepsilon < \frac{1}{8}$.
 
-1. Use @prop:rmvl-sample to find a test for $\mathcal{P}$ that looks at $q = \lceil 4 / \varepsilon^2 \rceil$ random vertices and gives the right answer with probability at least $\frac{2}{3}$ for graphs in $\mathcal{P}$ and for graphs that are $\varepsilon$-far from $\mathcal{P}$.
-2. Show that no such test has one-sided error, whatever the number $q$ is.
+1. Use @prop:rmvl-sample to find a test for $\mathcal{P}$ that looks at $q = \lceil 5 / \varepsilon^2 \rceil$ random vertices. For $n \ge \frac{1}{\varepsilon}$ it must give the right answer with probability at least $\frac{2}{3}$, both for graphs in $\mathcal{P}$ and for graphs that are $\varepsilon$-far from $\mathcal{P}$.
+2. Show that no test for $\mathcal{P}$ has one-sided error, whatever the number $q$ is.
 :::
 
 ::: exercise exr:rmvl-corner-search {level=2 compute=true}
@@ -88,7 +88,7 @@ Let $G$ be a graph on $n$ vertices such that any two different vertices are adja
 
 ::: exercise exr:rmvl-two-graphs {level=3}
 1. Let $H_1$ and $H_2$ be graphs with $h_1$ and $h_2$ vertices, each with at least one edge, and let $\varepsilon > 0$. Show that there is a $\delta > 0$ such that each graph on $n$ vertices with at most $\delta n^{h_i}$ copies of $H_i$ for $i = 1, 2$ contains neither $H_1$ nor $H_2$ after the deletion of at most $\varepsilon n^2$ edges.
-2. Now take all odd cycles together. Show that for each $\varepsilon > 0$ there are $k$ and $\delta > 0$ such that each graph on $n$ vertices with at most $\delta n^{2j+1}$ copies of $C_{2j+1}$ for $j = 1, \dots, k$ becomes bipartite after the deletion of at most $\varepsilon n^2$ edges. (After part 1 for the short cycles, delete the edges at vertices of small degree. How many neighbors can a vertex have on a shortest odd cycle?)
+2. Now take all odd cycles together. Show that for each $\varepsilon > 0$ there are $k$ and $\delta > 0$ with the following property. If a graph on $n$ vertices has at most $\delta n^{2j+1}$ copies of $C_{2j+1}$ for $j = 1, \dots, k$, then it becomes bipartite after the deletion of at most $\varepsilon n^2$ edges. (After part 1 for the short cycles, delete the edges at vertices of small degree. How many neighbors can a vertex have on a shortest odd cycle?)
 :::
 
 ::: exercise exr:rmvl-seven-four {level=3}
@@ -119,7 +119,7 @@ Let $\Gamma$ be a finite abelian group.
 ::: exercise exr:rmvl-fox {level=4 source=fox2011}
 This exercise proves the bound of Fox for triangles: in @thm:rmvl-triangle-removal one can take $\frac{1}{\delta}$ to be a tower of twos of height at most $C \log \frac{1}{\varepsilon}$, for a constant $C$ and all $\varepsilon \le \frac{1}{4}$.
 
-For sets $A$, $B$ of vertices and $0 < \alpha \le 1$ we say that the pair $(A, B)$ is *$\alpha$-shattered* if there are partitions of $A$ and of $B$ into at most $2^{32/\alpha^2}$ parts each such that the pairs of parts with density less than $\alpha$ cover at least $\frac{1}{8} \lvert A \rvert \lvert B \rvert$ of the pairs of $A \times B$.
+Let $A$, $B$ be sets of vertices and $0 < \alpha \le 1$. Take a partition of $A$ and a partition of $B$, each into at most $2^{32/\alpha^2}$ parts. If the pairs of parts with density less than $\alpha$ cover at least $\frac{1}{8}$ of $A \times B$, then we say that these partitions *shatter* the pair $(A, B)$. The pair is *$\alpha$-shattered* if there are such partitions.
 
 1. *The main lemma.* Let $A$, $B$, $C$ be nonempty sets of vertices, and suppose that at most $\frac{\alpha^3}{2048} \lvert A \rvert \lvert B \rvert \lvert C \rvert$ triples $(a, b, c) \in A \times B \times C$ form triangles. Show that one of the pairs $(B, C)$, $(A, C)$, $(A, B)$ is $\alpha$-shattered, in these steps. Let $B_a = N(a) \cap B$ and $C_a = N(a) \cap C$ for $a \in A$. Call $a$ *thin* if there are at most $\frac{\alpha^3}{256} \lvert B \rvert \lvert C \rvert$ edges between $B_a$ and $C_a$.
    - At least $\frac{7}{8} \lvert A \rvert$ vertices of $A$ are thin.
