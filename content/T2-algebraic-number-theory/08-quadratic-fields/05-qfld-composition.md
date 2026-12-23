@@ -8,7 +8,7 @@ Classes of ideals can be multiplied. By @thm:qfld-forms the classes of forms can
 
 For the ideals @eq:qfld-standard-ideal of two forms the product is again a multiple of such an ideal, by @prop:idfn-quadratic-ideals. We only have to find the numbers.
 
-::: proposition prop:qfld-composition (Composition of forms)
+::: proposition prop:qfld-composition (Composition of forms) {lean="none: the composition of forms rests on the classes of binary quadratic forms, which Mathlib does not have"}
 Let $[a_1, b_1, c_1]$ and $[a_2, b_2, c_2]$ be forms of the same fundamental discriminant $d$ with $a_1, a_2 > 0$, and let $\mathfrak{a}_1, \mathfrak{a}_2$ be their ideals @eq:qfld-standard-ideal. Let $e = \gcd\bigl(a_1, a_2, \frac{b_1 + b_2}{2}\bigr) = ua_1 + va_2 + w\frac{b_1 + b_2}{2}$ with $u, v, w \in \mathbb{Z}$. Then
 $$ \mathfrak{a}_1\mathfrak{a}_2 = e\Bigl(\mathbb{Z}A + \mathbb{Z}\frac{B + \sqrt d}{2}\Bigr), \qquad A = \frac{a_1a_2}{e^2}, \quad B \equiv \frac1e\Bigl(ua_1b_2 + va_2b_1 + w\frac{b_1b_2 + d}{2}\Bigr) \pmod{2A} . $$ {#eq:qfld-composition}
 So the product of the two classes is the class of $[A, B, (B^2 - d)/(4A)]$.
@@ -20,7 +20,7 @@ The formula contains an old identity. Suppose that $e = 1$. The number $(B + \sq
 $$ (a_1x_1^2 + Bx_1y_1 + a_2cy_1^2)(a_2x_2^2 + Bx_2y_2 + a_1cy_2^2) = a_1a_2X^2 + BXY + cY^2 , $$ {#eq:qfld-united}
 where $X = x_1x_2 - cy_1y_2$ and $Y = a_1x_1y_2 + a_2x_2y_1 + By_1y_2$. For $a_1 = a_2 = 1$ and $B = 0$ it is the identity for the product of two numbers $x^2 + cy^2$.
 
-::: algorithm alg:qfld-compose (Composition of two classes)
+::: algorithm alg:qfld-compose (Composition of two classes) {lean="none: the algorithm carries out the composition of binary quadratic forms, which Mathlib does not have"}
 Input: two forms of the same fundamental discriminant, with positive first coefficients. Output: a form in the product of their classes, with positive first coefficient.
 
 ```go file=examples/T2/quadratic/quadratic.go region=compose

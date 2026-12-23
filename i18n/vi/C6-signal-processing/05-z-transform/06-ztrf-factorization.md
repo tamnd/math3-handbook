@@ -1,7 +1,7 @@
 ---
 title: "Phân tích một phổ công suất thành thừa số"
 source: content/C6-signal-processing/05-z-transform/06-ztrf-factorization.md
-source_hash: "17e9b533"
+source_hash: "e17b8497"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ta muốn có một bộ lọc hữu hạn với bình phương độ lợi $R(\
 
 ## Định lý Fejér và Riesz
 
-::: theorem thm:ztrf-fejer-riesz (Định lý Fejér-Riesz)
+::: theorem thm:ztrf-fejer-riesz (Định lý Fejér-Riesz) {lean="none: Mathlib has no Fejer-Riesz theorem for nonnegative trigonometric polynomials"}
 Cho $R(\omega) = \sum_{k=-M}^{M} r_k e^{-ik\omega}$ là một [[trigonometric-polynomial|đa thức lượng giác]] với $R(\omega) \ge 0$ với mọi $\omega$ thực và $r_M \ne 0$.
 
 (a) Có một đa thức $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ theo $\frac1z$, với $h_0 \ne 0$ và $h_M \ne 0$, sao cho $R(\omega) = |H(e^{i\omega})|^2$ với mọi $\omega$.
@@ -66,7 +66,7 @@ Một bộ lọc hữu hạn $H(z) = \sum_{k=0}^{M} h_k z^{-k}$ với $h_0 \ne 0
 
 Theo định lý, mỗi độ lợi của một bộ lọc hữu hạn thuộc về đúng một bộ lọc có pha tối thiểu, sai khác một hằng số có môđun $1$. Nếu không không điểm nào nằm trên đường tròn thì các cực điểm của $\frac1H$ ở bên trong, nên $H$ có một bộ lọc nghịch đảo nhân quả và ổn định. Tiếng vọng $1 + az^{-D}$ có pha tối thiểu khi $|a| \le 1$.
 
-::: proposition prop:ztrf-energy-delay (Năng lượng đến sớm nhất)
+::: proposition prop:ztrf-energy-delay (Năng lượng đến sớm nhất) {lean="none: the partial energies of a minimum-phase filter need the all-pass factors of the zeros outside the disc and their effect on partial sums, which have no short proof from Mathlib"}
 Cho $H$ có pha tối thiểu và có các hệ số $h_0, \dots, h_M$. Cho $g_0, \dots, g_M$ là các hệ số của một bộ lọc có cùng độ lợi, $|\hat g(\omega)| = |\hat h(\omega)|$ với mọi $\omega$. Khi đó
 $$ \sum_{k=0}^{n} |g_k|^2 \le \sum_{k=0}^{n} |h_k|^2 \qquad (0 \le n \le M) , $$ {#eq:ztrf-energy}
 với dấu bằng khi $n = M$. Nói riêng, $|g_0| \le |h_0|$.

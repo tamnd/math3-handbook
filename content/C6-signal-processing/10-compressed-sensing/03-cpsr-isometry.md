@@ -24,7 +24,7 @@ For $s = 2$ they are $\frac23$ and $\frac43$, so $\delta_2 = \frac13$. For $s = 
 
 In the example $\delta_k = (k - 1)\mu$. In general this number is an upper bound.
 
-::: proposition prop:cpsr-coherence (Isometry constants and coherence)
+::: proposition prop:cpsr-coherence (Isometry constants and coherence) {lean="none: the bound on the isometry constant needs the Gershgorin bound for the Gram matrix of the columns on a support, which Mathlib does not give in this form"}
 Let the columns of $A$ have norm $1$, and let $\mu$ be the largest $|\langle a_i, a_j \rangle|$ with $i \ne j$. Then $\delta_k \le (k - 1) \mu$.
 :::
 
@@ -36,7 +36,7 @@ By the Welch bound (@prop:sprs-welch) the coherence is at least of order $\frac{
 
 An isometry keeps the inner products as well as the lengths. A matrix with a small isometry constant nearly keeps the products of sparse vectors.
 
-::: lemma lem:cpsr-disjoint (Products of sparse vectors)
+::: lemma lem:cpsr-disjoint (Products of sparse vectors) {lean="none: the bound for products of sparse vectors needs the polarization identity with the isometry constant on the union of the supports, which has no short proof from Mathlib"}
 Let $u, v \in \mathbb{K}^N$, and suppose that $\operatorname{supp} u \cup \operatorname{supp} v$ has at most $t$ elements. Then
 $$ |\langle Au, Av \rangle - \langle u, v \rangle| \le \delta_t \lVert u \rVert \lVert v \rVert . $$ {#eq:cpsr-products}
 In particular, if $u$ and $v$ have disjoint supports with $r$ and $s$ elements, then $|\langle Au, Av \rangle| \le \delta_{r+s} \lVert u \rVert \lVert v \rVert$.

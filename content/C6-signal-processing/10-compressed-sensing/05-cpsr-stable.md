@@ -8,7 +8,7 @@ Let $y = Ax + e$ with an error $e$ of size $\lVert e \rVert \le \varepsilon$, wh
 $$ \text{minimize } \lVert z \rVert_1 \quad \text{subject to} \quad \lVert Az - y \rVert \le \varepsilon . $$ {#eq:cpsr-noisy}
 For $\varepsilon = 0$ this is basis pursuit. The number $\sigma_k(x)_1$ from @sec:sprs-opening measures how far $x$ is from a $k$-sparse vector: it is the sum of the sizes of all entries except the $k$ largest ones.
 
-::: theorem thm:cpsr-stable-recovery (Stable recovery)
+::: theorem thm:cpsr-stable-recovery (Stable recovery) {lean="none: the stable recovery bound needs the robust null space property with the constants C_0 and C_1 and a block decomposition of the error, which has no short proof from Mathlib"}
 Let $2k \le N$ and $\delta = \delta_{2k} < \sqrt2 - 1$. Let $x \in \mathbb{K}^N$ be any vector, let $\lVert Ax - y \rVert \le \varepsilon$, and let $z$ be a solution of @eq:cpsr-noisy. Then
 $$ \lVert z - x \rVert \le C_0 \frac{\sigma_k(x)_1}{\sqrt k} + C_1 \varepsilon , $$ {#eq:cpsr-stable}
 where, with $\rho = \frac{\sqrt2 \, \delta}{1 - \delta} < 1$,

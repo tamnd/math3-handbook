@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với các iđêan"
 source: content/T2-algebraic-number-theory/03-ideal-factorization/04-idfn-computing.md
-source_hash: "248a7ff5"
+source_hash: "1c339fce"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hai danh sách phần tử sinh có thể cho cùng một iđêan, như $(3, 1 +
 
 Cố định một cơ sở nguyên $\omega_1, \dots, \omega_n$ của $K$ với $\omega_1 = 1$. Có một cơ sở như vậy, vì nhóm $\mathcal{O}_K/\mathbb{Z}$ không có phần tử nào có cấp hữu hạn ngoài $0$. Ta viết các tọa độ của một phần tử theo thứ tự $\omega_n, \dots, \omega_1$, nên tọa độ của $1$ đứng cuối. Khi đó một cơ sở của một iđêan khác không $\mathfrak{a}$ cho một ma trận $n \times n$ gồm các số nguyên, với các hàng ứng với các phần tử của cơ sở. Mọi cơ sở của $\mathfrak{a}$ cho các ma trận mà các hàng sinh ra cùng một nhóm. Theo A6, @thm:pidm-hermite, chúng có chung một [[hermite-normal-form|dạng chuẩn Hermite]].
 
-::: definition def:idfn-hermite (Dạng chuẩn Hermite của iđêan)
+::: definition def:idfn-hermite (Dạng chuẩn Hermite của iđêan) {lean="none: Mathlib không có dạng chuẩn Hermite của các ma trận nguyên"}
 Ta gọi **dạng chuẩn Hermite của iđêan** $\mathfrak{a} \neq 0$ ứng với cơ sở nguyên $1 = \omega_1, \dots, \omega_n$ là dạng chuẩn Hermite của ma trận của một cơ sở của $\mathfrak{a}$ trong các tọa độ $\omega_n, \dots, \omega_1$.
 :::
 
@@ -24,7 +24,7 @@ Iđêan $(2 + \sqrt{-5})$ của $\mathbb{Z}[\sqrt{-5}]$ với hai cơ sở. Bên
 
 Trong một trường bậc hai ta có thể liệt kê mọi ma trận này. Cho $\omega$ là $\sqrt d$ hoặc $(1 + \sqrt d)/2$, sao cho $1, \omega$ là cơ sở nguyên của @ex:nfld-quadratic.
 
-::: proposition prop:idfn-quadratic-ideals (Các iđêan của một trường bậc hai)
+::: proposition prop:idfn-quadratic-ideals (Các iđêan của một trường bậc hai) {lean="none: mô tả các iđêan của một trường bậc hai bằng ba số nguyên cần dạng chuẩn Hermite và một phép tính chuẩn, và Mathlib không có cả hai"}
 Cho $K$ là một trường bậc hai với cơ sở nguyên $1, \omega$. Các iđêan khác không của $\mathcal{O}_K$ là các nhóm
 $$ c\,\bigl(\mathbb{Z}a + \mathbb{Z}(b + \omega)\bigr), \qquad a, c \geq 1, \quad 0 \leq b < a, \quad a \mid \operatorname{N}(b + \omega) , $$ {#eq:idfn-quadratic-ideal}
 mỗi nhóm ứng với đúng một bộ ba $(a, b, c)$. Chuẩn là $ac^2$.
@@ -48,7 +48,7 @@ Ba iđêan của $\mathbb{Z}[\sqrt{-5}]$ như các dàn con, với các chuẩn 
 
 Các phép toán khác là các phép rút gọn hàng. Nếu $\mathfrak{a}$ và $\mathfrak{b}$ có các cơ sở $\alpha_i$ và $\beta_j$, thì $\mathfrak{a} + \mathfrak{b}$ sinh bởi mọi $\alpha_i$ và $\beta_j$, còn $\mathfrak{a}\mathfrak{b}$ sinh bởi $n^2$ tích $\alpha_i\beta_j$. A6, @alg:pidm-hermite, đưa ma trận gồm các hàng này về dạng chuẩn Hermite.
 
-::: algorithm alg:idfn-ideal (Tổng, tích và chuẩn của các iđêan)
+::: algorithm alg:idfn-ideal (Tổng, tích và chuẩn của các iđêan) {lean="none: thuật toán làm việc trên dạng chuẩn Hermite của các iđêan, mà Mathlib không có"}
 Đầu vào: các iđêan khác không $\mathfrak{a}$ và $\mathfrak{b}$ của $\mathcal{O}_K$ ở dạng chuẩn Hermite. Đầu ra: $\mathfrak{a} + \mathfrak{b}$ và $\mathfrak{a}\mathfrak{b}$ ở dạng chuẩn Hermite, và $\operatorname{N}\mathfrak{a}$.
 
 ```go file=examples/T2/ideals/ideals.go region=arithmetic

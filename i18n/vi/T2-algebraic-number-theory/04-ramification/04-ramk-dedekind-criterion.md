@@ -1,7 +1,7 @@
 ---
 title: "Khi chỉ số chia hết cho p"
 source: content/T2-algebraic-number-theory/04-ramification/04-ramk-dedekind-criterion.md
-source_hash: "86e4002e"
+source_hash: "ea34d400"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Ta giữ các ký hiệu: $f(x)$ là đa thức tối tiểu của $a \in \mathc
 $$ f(x) = h_1(x)^{e_1} \cdots h_r(x)^{e_r} + p\,u(x) , $$ {#eq:ramk-criterion-setup}
 trong đó các $h_i(x)$ là monic với hệ số nguyên và các rút gọn $\bar h_i(x)$ của chúng bất khả quy và khác nhau.
 
-::: theorem thm:ramk-criterion (Tiêu chuẩn Dedekind)
+::: theorem thm:ramk-criterion (Tiêu chuẩn Dedekind) {lean="none: Mathlib không có tiêu chuẩn Dedekind ở dạng này, và chứng minh là một phép tính dài với các đa thức trên trường có p phần tử"}
 Số nguyên tố $p$ chia hết chỉ số $[\mathcal{O}_K : \mathbb{Z}[a]]$ khi và chỉ khi với một $i$ nào đó, cả $e_i \geq 2$ lẫn $\bar h_i(x)$ chia hết $\bar u(x)$ trong $\mathbb{F}_p[x]$ đều đúng.
 :::
 
@@ -49,7 +49,7 @@ Cho $a$ là một nghiệm của $x^3 - x^2 - 2x - 8$ và $K = \mathbb{Q}(a)$. T
 $$ x^3 - x^2 - 2x - 8 = x^2(x + 1) + 2(-x^2 - x - 4) , $$
 trong đó $x$ chia hết $x^2 + x$. Vậy ta không thể phân tích $2$ bằng $a$. Ta tính trực tiếp trong $\mathcal{O}_K$.
 
-::: proposition prop:ramk-no-power-basis (Trường bậc ba của Dedekind)
+::: proposition prop:ramk-no-power-basis (Trường bậc ba của Dedekind) {lean="none: trường bậc ba của Dedekind cần các phép tính tường minh về các số nguyên của nó và về sự phân rã của 2, mà Mathlib không có"}
 Cho $K$ là trường ở trên.
 
 1. Số nguyên tố $2$ phân rã hoàn toàn trong $K$.

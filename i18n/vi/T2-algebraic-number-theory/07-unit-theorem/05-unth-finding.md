@@ -1,7 +1,7 @@
 ---
 title: "Tìm các phần tử khả nghịch"
 source: content/T2-algebraic-number-theory/07-unit-theorem/05-unth-finding.md
-source_hash: "608ba02b"
+source_hash: "27c7bdcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $\varepsilon$ có cơ bản không? Cho $\varepsilon_1 > 1$ là phần tử kh�
 
 Cho $K$ là một trường bậc ba có một phép nhúng thực. Ta xem $K$ là một trường con của $\mathbb{R}$. Ký số là $(1, 1)$, nên $r = 1$ và $d_K < 0$. Nếu một phần tử khả nghịch $u > 1$ là nhỏ thì các liên hợp của nó cũng nhỏ, và biệt thức của $\mathbb{Z}[u]$ là nhỏ. Nhưng biệt thức này là một bội của $d_K$.
 
-::: lemma lem:unth-artin (Cận Artin)
+::: lemma lem:unth-artin (Cận Artin) {lean="none: cận Artin cho biệt thức qua một phần tử khả nghịch là một ước lượng thực dài mà Mathlib không có"}
 Cho $K \subset \mathbb{R}$ là một trường bậc ba với $d_K < 0$, và cho $u > 1$ là một phần tử khả nghịch của $K$. Khi đó
 $$ \lvert d_K\rvert < 4u^3 + 24 . $$
 :::
@@ -59,7 +59,7 @@ Với các trường $\mathbb{Q}(\sqrt[3]m)$, bây giờ ta có một phương p
 $$ \frac{\theta(u - 2)}T < c < \frac{\theta(u + 2)}T . $$ {#eq:unth-column}
 Phép tìm kiếm đi qua $c = 1, 2, 3, \dots$ và dừng ở phần tử khả nghịch $u > 1$ đầu tiên mà nó tìm được. Cận Artin chứng minh rằng phần tử khả nghịch này là cơ bản. Trước hết, $\lvert d_K\rvert \geq 108$ với mọi trường này. Thật vậy, $\lvert d_K\rvert$ là $27h^2k^2$ hoặc $3h^2k^2$ với $m = hk^2$. Với $hk \leq 5$, số $m$ là $2, 3, 4, 5, 9$ hoặc $25$, và không số nào trong đó là $\pm1$ modulo $9$. Vậy phần tử khả nghịch cơ bản là $\varepsilon_1 > 21^{1/3} > 2.7$, và hệ số $c$ của nó dương. Nếu $u = \varepsilon_1^k$ với $k \geq 2$ thì $u > 7$ và $\varepsilon_1 \leq \sqrt u$. Với $u > 7$ ta có $\sqrt u + 2 < u - 2$. Theo @eq:unth-column, khi đó hệ số của $\varepsilon_1$ nhỏ hơn hệ số của $u$, nên phép tìm kiếm đã phải dừng ở $\varepsilon_1$.
 
-::: algorithm alg:unth-cubic (Phần tử khả nghịch cơ bản của một trường bậc ba thuần túy)
+::: algorithm alg:unth-cubic (Phần tử khả nghịch cơ bản của một trường bậc ba thuần túy) {lean="none: thuật toán xác nhận phần tử khả nghịch bằng cận Artin, mà Mathlib không có"}
 Đầu vào: một số nguyên $m \geq 2$ không có ước lập phương. Đầu ra: phần tử khả nghịch cơ bản $\varepsilon_1 > 1$ của $\mathbb{Q}(\sqrt[3]m)$. Chương trình dùng các số dấu phẩy động để chọn các ứng viên, và kiểm tra mỗi chuẩn bằng các số nguyên.
 
 ```go file=examples/T2/units/units.go region=cubic

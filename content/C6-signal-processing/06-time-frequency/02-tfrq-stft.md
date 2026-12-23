@@ -12,7 +12,7 @@ Let $f, g \in L^2(\mathbb{R})$ with $\lVert g \rVert = 1$. The **spectrogram** o
 
 N8 worked with a Gaussian window, and proved the inversion only for Schwartz functions (@prop:uncp-stft-inversion). Any window in $L^2(\mathbb{R})$ will do, and we can even rebuild with a second window.
 
-::: theorem thm:tfrq-orthogonality (Energy and inversion with two windows)
+::: theorem thm:tfrq-orthogonality (Energy and inversion with two windows) {lean="none: Mathlib has the Plancherel theorem on L^2, but not the short-time Fourier transform as a map into L^2 of the plane with Fubini for the double integral, which the relations need"}
 Let $f, u, g, h \in L^2(\mathbb{R})$.
 
 1. $V_g f$ and $V_h u$ are in $L^2(\mathbb{R}^2)$, and
@@ -37,7 +37,7 @@ So the spectrogram spreads the energy $\lVert f \rVert^2$ over the plane of time
 
 ## The box of a window
 
-::: proposition prop:tfrq-box (What one value sees)
+::: proposition prop:tfrq-box (What one value sees) {lean="none: the time and frequency spread of one value needs the short-time Fourier transform of the Fourier transform and the spreads Delta of g and its transform, which Mathlib does not have"}
 Let $f, g \in L^2(\mathbb{R})$ with $\lVert g \rVert = 1$, with $\Delta(g)$ and $\Delta(\hat g)$ finite, and with $\mu(g) = \mu(\hat g) = 0$.
 
 1. $V_g f(x, \xi) = e^{-2\pi i x \xi} \, V_{\hat g} \hat f(\xi, -x)$.

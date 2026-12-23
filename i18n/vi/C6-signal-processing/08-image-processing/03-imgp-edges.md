@@ -1,7 +1,7 @@
 ---
 title: "Các cạnh"
 source: content/C6-signal-processing/08-image-processing/03-imgp-edges.md
-source_hash: "3e58a4ca"
+source_hash: "4acb5b38"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Cho ảnh có nhiễu trắng với độ lệch chuẩn $\sigma$. Khi đó mộ
 $$ \int_{\mathbb{R}^2} \Big( \frac{\partial G_s}{\partial x} \Big)^2 dx \, dy = \int_{\mathbb{R}^2} \frac{x^2}{s^4} \, G_s^2 \, dx \, dy = \frac{1}{8\pi s^4} . $$ {#eq:imgp-derivative-noise}
 Vậy nhiễu giảm xuống còn khoảng $\frac{\sigma}{s^2 \sqrt{8\pi}}$. Với $s = 2$ đó là $0.0499 \, \sigma$, còn bộ lọc trên lưới cho $0.0470 \, \sigma$. Độ dốc của một cạnh cũng giảm, nhưng chậm hơn.
 
-::: proposition prop:imgp-edge (Một bước nhảy đã làm trơn)
+::: proposition prop:imgp-edge (Một bước nhảy đã làm trơn) {lean="none: the gradient of a smoothed step needs the convolution of a half plane indicator with the Gaussian and its derivative, which has no short proof from Mathlib"}
 Cho $\nu \in \mathbb{R}^2$ là một vectơ đơn vị, $d \in \mathbb{R}$ và $A > 0$. Cho $f(x) = b + A$ ở nơi $\langle x, \nu \rangle > d$, và $f(x) = b$ ở những nơi khác. Khi đó $u = G_s * f$ có
 $$ \nabla u(x) = \frac{A}{s \sqrt{2\pi}} \, e^{-r^2/(2s^2)} \, \nu , \qquad \Delta u(x) = -\frac{A \, r}{s^3 \sqrt{2\pi}} \, e^{-r^2/(2s^2)} , \qquad r = \langle x, \nu \rangle - d . $$ {#eq:imgp-edge}
 Vậy $|\nabla u|$ lớn nhất đúng trên đường thẳng $r = 0$ của cạnh, gradient hướng ngang qua cạnh về phía sáng, và toán tử Laplace đổi dấu trên đường thẳng này.

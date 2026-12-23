@@ -42,7 +42,7 @@ So the prime factors of a norm from $\mathbb{Z}[\zeta_5]$ are $5$, primes $p \eq
 
 Let $G = (\mathbb{Z}/n\mathbb{Z})^\times$. By the Galois correspondence each subfield $E$ of $\mathbb{Q}(\zeta_n)$ belongs to a subgroup $H$ of $G$, and $\operatorname{Gal}(E/\mathbb{Q}) = G/H$. The splitting of $p \nmid n$ in $E$ is a computation in this quotient.
 
-::: proposition prop:cyfd-subfield (Splitting in a subfield)
+::: proposition prop:cyfd-subfield (Splitting in a subfield) {lean="none: the residue degrees in the subfield fixed by a subgroup need the decomposition group in the cyclotomic field, which Mathlib does not have"}
 Let $E$ be the subfield of $\mathbb{Q}(\zeta_n)$ that is fixed by $H$, and let $p \nmid n$. Then the residue degree of $p$ in $E$ is the smallest $j \geq 1$ with $p^j \in H$, where $p$ stands for its class modulo $n$.
 :::
 
@@ -66,7 +66,7 @@ Let $p$ be odd. The group $(\mathbb{Z}/p\mathbb{Z})^\times$ is cyclic, so $\math
 
 For $d \mid p - 1$ let $H$ be the subgroup of order $f = (p-1)/d$. The Gauss period $\eta = \sum_{h \in H}\zeta_p^h$ generates the subfield of degree $d$, and its conjugates are the sums over the cosets of $H$ (A5, @prop:cycl-periods-fixed). Kummer used them to define his ideal prime factors, for the following reason.
 
-::: proposition prop:cyfd-periods (Periods modulo a prime)
+::: proposition prop:cyfd-periods (Periods modulo a prime) {lean="none: Mathlib does not have the congruence of Kummer for Gauss periods, and the proof is a long computation"}
 Let $\ell \neq p$ be a prime number, let $f$ be its order modulo $p$, and let $\eta$ be a Gauss period of $f$ terms. For each prime $\mathfrak{P}$ of $\mathbb{Q}(\zeta_p)$ over $\ell$ there is an integer $u$ with $\eta \equiv u \pmod{\mathfrak{P}}$.
 :::
 

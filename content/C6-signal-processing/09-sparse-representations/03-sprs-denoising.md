@@ -8,7 +8,7 @@ Let $y = f + \sigma z$, where $f \in \mathbb{R}^N$ is the signal, $\sigma > 0$ a
 
 If we know a level that the noise seldom exceeds, we can set to $0$ what lies below it.
 
-::: proposition prop:sprs-largest-noise (The largest of N normal variables)
+::: proposition prop:sprs-largest-noise (The largest of N normal variables) {lean="none: the bound for the largest of N normal variables needs the Mills ratio bound for the Gaussian tail, which Mathlib does not have"}
 Let $N \ge 2$ and let $w_1, \dots, w_N$ be standard normal variables. Then
 $$ \mathbb{P}\Big( \max_i |w_i| > \sqrt{2 \log N} \Big) \le \frac{1}{\sqrt{\pi \log N}} . $$ {#eq:sprs-largest-noise}
 :::
@@ -23,7 +23,7 @@ By @prop:prox-soft-thresholding this rule minimizes $\frac12 \lVert u - c \rVert
 
 How good can such a rule be? Suppose that an *oracle* tells us which $\theta_i$ have $|\theta_i| > \sigma$. We keep $c_i$ for these indices, with the mean square error $\sigma^2$ for each. We put $0$ for the others, with the error $\theta_i^2$. The total is $\sum_i \min(\theta_i^2, \sigma^2)$. No choice of indices that is made before we see the data gives a smaller mean. Up to an extra term of the order $\sigma^2 \log N$, thresholding is worse only by a factor of about $2 \log N$.
 
-::: theorem thm:sprs-oracle (Donoho and Johnstone)
+::: theorem thm:sprs-oracle (Donoho and Johnstone) {lean="none: Donoho and Johnstone's oracle bound needs the risk of soft thresholding for a normal variable with Gaussian integrals, which Mathlib does not give as a short proof"}
 Let $N \ge 2$, $c_i = \theta_i + \sigma w_i$ with standard normal variables $w_1, \dots, w_N$, and $\lambda = \sigma \sqrt{2 \log N}$. Then
 $$ \mathbb{E} \sum_{i=1}^{N} \big( S_\lambda(c_i) - \theta_i \big)^2 \le (2 \log N + 1) \Big( \sigma^2 + \sum_{i=1}^{N} \min(\theta_i^2, \sigma^2) \Big) . $$ {#eq:sprs-oracle}
 :::

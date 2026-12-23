@@ -1,7 +1,7 @@
 ---
 title: "Giá trị tuyệt đối trên một trường"
 source: content/T2-algebraic-number-theory/11-p-adic-numbers/02-padl-absolute-values.md
-source_hash: "eca9a060"
+source_hash: "27117a7b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Thật vậy, cho $\lvert x \rvert > \lvert y \rvert$. Khi đó $\lvert x \rvert
 Ba tam giác có các đỉnh trong $\mathbb{Q}$ và độ dài các cạnh của chúng theo khoảng cách $5$-adic. Trong mỗi tam giác, hai cạnh dài nhất bằng nhau.
 :::
 
-::: proposition prop:padl-nonarchimedean (Một phép thử trên các số nguyên)
+::: proposition prop:padl-nonarchimedean (Một phép thử trên các số nguyên) {lean="none: Mathlib không có bổ đề rằng một giá trị tuyệt đối bị chặn bởi 1 trên các số nguyên thỏa mãn bất đẳng thức siêu metric, và chứng minh là một ước lượng nhị thức"}
 Một giá trị tuyệt đối trên $F$ là phi Archimedes khi và chỉ khi $\lvert n \rvert \leq 1$ với mọi số nguyên $n$. Ở đây $n$ thay cho phần tử $n \cdot 1$ của $F$.
 :::
 

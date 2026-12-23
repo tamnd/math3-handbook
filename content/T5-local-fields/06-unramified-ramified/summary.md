@@ -7,7 +7,7 @@ title: Summary
 - A finite extension with a separable residue extension has a largest unramified part $L_0$, and $L/L_0$ is totally ramified (@cor:lunr-inertia-field). The union $K^{ur}$ of all unramified extensions has the separable closure of $k$ as its residue field (@thm:lunr-maximal).
 - The totally ramified extensions are the fields $K(\Pi)$ with a root $\Pi$ of an Eisenstein polynomial, and $\mathcal{O}_L = \mathcal{O}_K[\Pi]$ (@thm:lunr-eisenstein).
 - A totally ramified extension whose degree $e$ is not divisible by the characteristic of $k$ is $K(\sqrt[e]{\pi})$ for some uniformizer $\pi$ (@thm:lunr-tame). A tame Galois group over a local field has two generators with $\varphi\tau\varphi^{-1} = \tau^q$ (@prop:lunr-tame-group).
-- If the characteristic of $K$ does not divide $n$, then a local field $K$ has only finitely many extensions of degree $n$ in $\bar K$ (@thm:lunr-finitely-many). Serre's mass formula gives the sum of $q^{-(d(L) - n + 1)}$ over the totally ramified ones: it is $n$ (@thm:lunr-mass).
+- A local field $K$ whose characteristic does not divide $n$ has only finitely many extensions of degree $n$ in $\bar K$ (@thm:lunr-finitely-many). Serre's mass formula gives the sum of $q^{-(d(L) - n + 1)}$ over the totally ramified ones: it is $n$ (@thm:lunr-mass).
 - The field $\mathbb{Q}_p(\zeta_{p^n})$ is totally ramified of degree $p^{n - 1}(p - 1)$, with the uniformizer $1 - \zeta_{p^n}$ (@thm:lunr-cyclotomic). A root of unity of order prime to $p$ generates an unramified extension (@cor:lunr-cyclotomic).
 - With an unramified step and an Eisenstein step we can compute in each finite extension of $\mathbb{Q}_p$ (@alg:lunr-arithmetic). The mass formula shows that a list of fields is complete (@ex:lunr-cubic-three).
 

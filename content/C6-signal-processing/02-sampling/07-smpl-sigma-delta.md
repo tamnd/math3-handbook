@@ -39,7 +39,7 @@ If $0 \le u[n-1] + x[n] \le 2$, we subtract $1$, and if $-2 \le u[n-1] + x[n] < 
 
 Add the differences $x[n] - q[n] = u[n] - u[n-1]$ over a block of $L$ samples. The states cancel in pairs, and the sum has a size of at most $2$. So the mean of the bits differs from the mean of the signal by at most $\frac2L$. A lowpass filter is a smooth mean and does the same. The next theorem uses a kernel as in @prop:smpl-fast-kernel.
 
-::: theorem thm:smpl-sigma-delta (Error of the filtered bits)
+::: theorem thm:smpl-sigma-delta (Error of the filtered bits) {lean="none: the error bound for the filtered bits needs the sampling formula with a smooth kernel and a summation by parts against the bounded state, which has no short proof from Mathlib"}
 Let $g_1$ be a continuously differentiable function on $\mathbb{R}$ such that $g_1$ and $g_1'$ are integrable, $\hat g_1(\xi) = 1$ for $|\xi| \le \frac12$ and $\hat g_1(\xi) = 0$ for $|\xi| \ge \frac32$. Let $f$ be real, continuous and band-limited to $[-\frac W2, \frac W2]$, and let $F = \lambda W$ with $\lambda \ge 2$. Let the samples $x[n] = f(\frac nF)$ satisfy $|x[n]| \le 1$, with bits $q[n]$ and states $u[n]$ for all $n \in \mathbb{Z}$ as in @lem:smpl-sigma-delta-state. Then for every real $t$
 $$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{with } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::

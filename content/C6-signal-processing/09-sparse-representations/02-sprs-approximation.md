@@ -6,7 +6,7 @@ Many signals are smooth except at a few jumps. A row of a picture jumps at the e
 
 A best approximation $f_k$ of $f \in L^2[0,1]$ in an orthonormal basis keeps $k$ coefficients of largest size, as in @sec:sprs-opening. The Haar system is an orthonormal basis of $L^2[0,1]$ (@prop:hilb-haar-complete). Its function $\psi_{j,l}$ has the height $2^{j/2}$ on the left half of the interval $[l 2^{-j}, (l+1) 2^{-j})$ and $-2^{j/2}$ on the right half.
 
-::: proposition prop:sprs-piecewise (Functions with jumps)
+::: proposition prop:sprs-piecewise (Functions with jumps) {lean="none: the best k-term Haar approximation of a function with jumps needs the Haar basis of L^2 of the interval as an orthonormal basis, which Mathlib does not have"}
 Let $f : [0,1) \to \mathbb{R}$ have finitely many jumps, and let $f$ be Lipschitz on each interval between them.
 
 1. There is a constant $C$ such that the best approximation of $f$ by $k$ Haar terms has an error of at most $\frac Ck$ for all $k \ge 1$.

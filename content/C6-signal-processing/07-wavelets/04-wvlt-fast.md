@@ -6,7 +6,7 @@ Let $\varphi$ and $\psi$ be as in @thm:wvlt-mallat-meyer, with the filters $h$ a
 $$ a_j[k] = \langle \varphi_{j, k}, f \rangle , \qquad d_j[k] = \langle \psi_{j, k}, f \rangle . $$ {#eq:wvlt-coefficients}
 The numbers $a_j$ describe $f$ at the scale $j$, and $d_j$ are the details that lead to the scale $j + 1$. To compute them we need no integrals beyond the first scale, and we never need the functions $\varphi$ and $\psi$ themselves.
 
-::: theorem thm:wvlt-fast (Fast wavelet transform)
+::: theorem thm:wvlt-fast (Fast wavelet transform) {lean="none: the fast wavelet transform needs the scaling functions and wavelets of a multiresolution analysis, which Mathlib does not have"}
 For all $j$, $k$, $n \in \mathbb{Z}$,
 $$ a_j[k] = \sum_n \overline{h[n]} \, a_{j + 1}[2k + n] , \qquad d_j[k] = \sum_n \overline{g[n]} \, a_{j + 1}[2k + n] , $$ {#eq:wvlt-down}
 $$ a_{j + 1}[n] = \sum_k h[n - 2k] \, a_j[k] + \sum_k g[n - 2k] \, d_j[k] . $$ {#eq:wvlt-up}
@@ -87,7 +87,7 @@ The algorithm makes sense for sequences, without any functions. A pair of filter
 $$ a[k] = \sum_n \overline{\tilde h[n - 2k]} \, x[n] , \quad d[k] = \sum_n \overline{\tilde g[n - 2k]} \, x[n] , \quad y[n] = \sum_k h[n - 2k] \, a[k] + \sum_k g[n - 2k] \, d[k] . $$ {#eq:wvlt-bank}
 Let $m_0$, $m_1$, $\tilde m_0$, $\tilde m_1$ be the transforms of $h$, $g$, $\tilde h$, $\tilde g$, divided by $\sqrt2$.
 
-::: proposition prop:wvlt-perfect-reconstruction (Perfect reconstruction)
+::: proposition prop:wvlt-perfect-reconstruction (Perfect reconstruction) {lean="none: the conditions for perfect reconstruction need the filter bank with up and down sampling as maps of l^2 and their responses on the circle, which the Lean files do not develop"}
 The bank @eq:wvlt-bank gives $y = x$ for all $x \in \ell^2(\mathbb{Z})$ exactly when, for all $\omega$,
 $$ \begin{aligned} m_0(\omega) \, \overline{\tilde m_0(\omega)} + m_1(\omega) \, \overline{\tilde m_1(\omega)} &= 1 , \\ m_0(\omega) \, \overline{\tilde m_0(\omega + \pi)} + m_1(\omega) \, \overline{\tilde m_1(\omega + \pi)} &= 0 . \end{aligned} $$ {#eq:wvlt-perfect}
 :::

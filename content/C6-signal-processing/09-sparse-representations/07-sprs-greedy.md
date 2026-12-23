@@ -4,7 +4,7 @@ title: Orthogonal matching pursuit
 
 A greedy method builds the support one index at a time. It takes the column that fits best to the unexplained part of $y$, and then uses all chosen columns as well as possible.
 
-::: definition def:sprs-pursuit (Orthogonal matching pursuit)
+::: definition def:sprs-pursuit (Orthogonal matching pursuit) {lean="none: orthogonal matching pursuit is an algorithm with a choice of a column and a least squares solve in each step, which the Lean files do not model"}
 Let $A$ be a dictionary and $y \in \mathbb{K}^m$. **Orthogonal matching pursuit** starts with $S_0 = \emptyset$, $x^{(0)} = 0$ and $r_0 = y$. While $r_{n-1} \ne 0$, step $n$ does the following.
 
 1. Choose an index $j_n$ for which $|\langle a_j, r_{n-1} \rangle|$ is largest, and set $S_n = S_{n-1} \cup \{j_n\}$.
@@ -80,7 +80,7 @@ One step costs about $2mN$ operations for the products with the columns and $4mn
 
 ## When the greedy choice is right
 
-::: theorem thm:sprs-pursuit (Exact recovery by orthogonal matching pursuit)
+::: theorem thm:sprs-pursuit (Exact recovery by orthogonal matching pursuit) {lean="none: the exact recovery by orthogonal matching pursuit needs the algorithm of def:sprs-pursuit, which the Lean files do not model"}
 Let $A$ be a dictionary with coherence $\mu > 0$. Let $y = Ax$ with $k = \lVert x \rVert_0 \ge 1$ and
 $$ k < \frac12 \Big( 1 + \frac1\mu \Big) . $$ {#eq:sprs-pursuit-condition}
 Then orthogonal matching pursuit chooses an index of $\operatorname{supp} x$ in each step, and it stops after exactly $k$ steps with $x^{(k)} = x$.

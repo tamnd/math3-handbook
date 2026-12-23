@@ -1,0 +1,21 @@
+code: P8
+title: High-Dimensional Probability
+slug: high-dimensional-probability
+level: graduate
+year: 5
+budget: 400
+prerequisites: [P3, N7]
+lean_lib: P8
+chapters:
+  - 01-sub-gaussian
+  - 02-random-vectors
+  - 03-concentration
+  - 04-convex-distance
+  - 05-entropy-method
+  - 06-random-matrices
+  - 07-matrix-concentration
+  - 08-gaussian-comparison
+  - 09-vc-dimension
+  - 10-chaining
+  - 11-applications
+  - 12-generic-chaining

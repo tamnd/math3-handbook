@@ -13,7 +13,7 @@ $$ \mathfrak{f} = \{x \in \mathcal{O}_K : x\mathcal{O}_K \subseteq R\} . $$ {#eq
 
 The conductor is an ideal of $\mathcal{O}_K$ and it is contained in $R$, because $1 \in \mathcal{O}_K$. Every ideal of $\mathcal{O}_K$ that is contained in $R$ is contained in $\mathfrak{f}$. So $\mathfrak{f}$ is the largest one. It contains the index $[\mathcal{O}_K : R]$, so it is not $0$. For $R = \mathbb{Z} + m\mathcal{O}_K$ in a quadratic field the conductor is $m\mathcal{O}_K$. The conductor collects the primes at which $R$ and $\mathcal{O}_K$ differ, as the next lemma says.
 
-::: lemma lem:ramk-conductor (Away from the conductor)
+::: lemma lem:ramk-conductor (Away from the conductor) {lean="none: the equivalence for the primes away from the conductor needs a localization argument that Mathlib does not have"}
 Let $R$ be an order in $K$ with index $m = [\mathcal{O}_K : R]$, and let $p$ be a prime. The following are equivalent:
 
 1. $p$ does not divide $m$;
@@ -63,7 +63,7 @@ For fields $K \subseteq L = K(a)$ the same proof works with $\mathcal{O}_K$ in p
 
 ## Quadratic fields
 
-::: proposition prop:ramk-quadratic (Primes in a quadratic field)
+::: proposition prop:ramk-quadratic (Primes in a quadratic field) {lean="none: Mathlib has no computation of the discriminant of a quadratic field and no splitting law in such a field"}
 Let $d \neq 0, 1$ be squarefree, $K = \mathbb{Q}(\sqrt d)$ and $p$ a prime. Then $p$ is ramified in $K$ exactly when $p$ divides $d_K$. If $p$ does not divide $d_K$, then:
 
 1. an odd $p$ splits completely when $d$ is a square modulo $p$, and it is inert when $d$ is not a square modulo $p$;
@@ -106,7 +106,7 @@ The order of $p$ modulo $5$ is $4$ for $p = 2, 3, 7$, it is $1$ for $p = 11$, an
 
 The program needs one test before it can trust the factors, and the next section proves it (@thm:ramk-criterion). It uses the polynomial $u(x)$ of @eq:ramk-remainder.
 
-::: algorithm alg:ramk-factor (The primes over a prime number)
+::: algorithm alg:ramk-factor (The primes over a prime number) {lean="none: Mathlib has no executable factorization of polynomials over the integers modulo p"}
 Input: the minimal polynomial $f(x)$ of an integer $a$ with $K = \mathbb{Q}(a)$, and a prime $p$. Output: the pairs $h_i(x), e_i$ of @thm:ramk-kummer-dedekind, or the answer that $p$ divides the index of $a$.
 
 ```go file=examples/T2/splitting/splitting.go region=factor

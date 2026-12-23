@@ -45,7 +45,7 @@ For $h \in \ell^2$ the partial sums over $\lvert k \rvert \le K$ are a Cauchy se
 
 Let the record be $s + w$, a known signal and white noise. In the output $h * s + h * w$ we want the signal part at the time $0$ to be large compared with the noise.
 
-::: theorem thm:ltis-matched-filter (Matched filter)
+::: theorem thm:ltis-matched-filter (Matched filter) {lean="none: Mathlib has no white noise as a family of random variables with the expectation of a convolution, so the bound and its case of equality have no statement there"}
 Let $s \in \ell^2$ with $s \ne 0$, and let $w$ be white noise with the variance $\sigma^2$. For every $h \in \ell^2$ with $h \ne 0$,
 $$ \frac{\lvert (h * s)[0] \rvert^2}{\mathbb{E}\, \lvert (h * w)[0] \rvert^2} \le \frac{\lVert s \rVert_2^2}{\sigma^2} . $$ {#eq:ltis-matched-bound}
 Equality holds if and only if $h[n] = c\, \overline{s[-n]}$ for all $n$, with a constant $c \ne 0$.

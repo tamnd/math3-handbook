@@ -1,7 +1,7 @@
 ---
 title: "Giữ mẫu và nối mẫu"
 source: content/C6-signal-processing/02-sampling/05-smpl-hold.md
-source_hash: "e8fb70fb"
+source_hash: "f147ca1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Lấy các mẫu $3$, $5$, $4$ tại các thời điểm $0$, $1$, $2$. Đườn
 Cho $x$ là một tín hiệu ở tốc độ $F$. **Khâu giữ bậc không** của $x$ là hàm $Hx$ với $Hx(t) = x[n]$ khi $\frac nF \le t < \frac{n + 1}{F}$. Hàm $Lx$ liên tục, có các giá trị $x[n]$ tại các thời điểm $\frac nF$, và tuyến tính giữa các thời điểm đó.
 :::
 
-::: proposition prop:smpl-hold (Thừa số của khâu giữ và của phép nối)
+::: proposition prop:smpl-hold (Thừa số của khâu giữ và của phép nối) {lean="none: the Fourier transforms of the hold and line signals need the Fourier transform of a box and a triangle in sinc form, which Mathlib does not have"}
 Cho $F > 0$, và cho $x$ là một tín hiệu có $\sum_n |x[n]| < \infty$. Với mọi $\xi$ thực
 $$ \widehat{Hx}(\xi) = \frac1F\, e^{-\pi i \xi/F} \operatorname{sinc}\Big( \frac \xi F \Big)\, \hat x\Big( \frac{2\pi \xi}{F} \Big) \quad \text{và} \quad \widehat{Lx}(\xi) = \frac1F \operatorname{sinc}\Big( \frac \xi F \Big)^2 \hat x\Big( \frac{2\pi \xi}{F} \Big) . $$ {#eq:smpl-hold}
 Nếu $x[n] = f(\frac nF)$ với một hàm thực $f$ có đạo hàm cấp hai liên tục và $|f''| \le M$ thì $|f(t) - Lx(t)| \le \frac{M}{8F^2}$ với mọi $t$.

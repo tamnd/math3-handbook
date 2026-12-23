@@ -1,0 +1,11 @@
+key: carlitz1935
+type: article
+authors: [Leonard Carlitz]
+title: On certain functions connected with polynomials in a Galois field
+journal: Duke Mathematical Journal
+volume: 1
+year: 1935
+pages: 137-168
+doi: 10.1215/S0012-7094-35-00114-4
+open: false
+note: Introduces an analog of the exponential function for polynomials over a finite field, and with it the action of F_q[t] that has his name.
