@@ -1,7 +1,7 @@
 ---
 title: "Vectơ Witt"
 source: content/T5-local-fields/09-witt-vectors/index.md
-source_hash: "c5b8492c"
+source_hash: "650eafcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Sau chương này bạn có thể:
 - cộng và nhân trong $W_n(A)$, và dùng các thành phần ma mà không mắc sai lầm trong đặc số $p$;
 - tính toán với $F$, $V$ và $[a]$, và cho biết khi nào $VF = p$;
 - nhận ra $W(A)$ khi $A$ là một vành hoàn chỉnh, và nâng các ánh xạ lên vành các vectơ Witt;
-- dùng $W(k)$ và một đa thức Eisenstein để mô tả mỗi vành định giá rời rạc đầy đủ có đặc số hỗn hợp và có trường thặng dư hoàn chỉnh;
+- dùng $W(k)$ và một đa thức Eisenstein để mô tả mỗi vành định giá rời rạc đầy đủ có đặc số hỗn hợp và có trường thặng dư $k$ hoàn chỉnh;
 - viết ra các mở rộng cyclic bậc $p^n$ của một trường đặc số $p$.
 
 ## Kiến thức cần có
