@@ -1,7 +1,7 @@
 ---
 title: "Tính ergodic qua các trung bình"
 source: content/N16-ergodic-theory/04-mixing/02-wmx-averages.md
-source_hash: "0cc6f7d0"
+source_hash: "3b1ff046"
 translator: agent
 reviewed_by: ""
 ---

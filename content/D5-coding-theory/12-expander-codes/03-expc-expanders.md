@@ -91,7 +91,7 @@ Upper bounds for the least ratio $|N(S)|/(c|S|)$ among the sets of one size, in 
 
 Small sets can have bad luck, as the pair in $G_{1000}$ shows. For large $n$ and $c \ge 5$ this happens with small probability, even for $\alpha = 3/4$.
 
-::: theorem thm:expc-random (Random graphs are expanders)
+::: theorem thm:expc-random (Random graphs are expanders) {lean="none: a union bound over all sets of positions in a random bipartite graph with limits; the proof is long"}
 Let $c \ge 2$, $\beta > 0$ and $0 < \alpha < 1 - 1/c$. There is a $\gamma \in (0, 1]$ with the following property. Let $m = \lceil \beta n \rceil$, and join each of $n$ positions to $c$ different checks among $m$, uniformly and independently. For $n \to \infty$ the probability that this graph is a $(c, \gamma, \alpha)$ bipartite expander tends to 1.
 :::
 
@@ -112,7 +112,7 @@ The condition $\alpha < 1 - 1/c$ is needed, at least for regular graphs (@exr:ex
 
 The theorem does not give one particular graph, and no fast test of the property @eq:expc-expansion is part of it. Explicit graphs are known. The next statement is a theorem of M. Capalbo, O. Reingold, S. Vadhan and A. Wigderson, which we do not prove.
 
-::: proposition prop:expc-capalbo (Explicit expanders, stated)
+::: proposition prop:expc-capalbo (Explicit expanders, stated) {lean="none: the construction of Capalbo, Reingold, Vadhan and Wigderson is not in Mathlib; the book gives no proof"}
 Let $0 < \varepsilon < 1$ and $0 < \beta \le 1$. There are $c$ and $\gamma > 0$, and an algorithm that builds, for infinitely many $n$, a $(c, \gamma, 1 - \varepsilon)$ bipartite expander with $n$ positions and at most $\beta n$ checks. Its running time is polynomial in $n$.
 :::
 

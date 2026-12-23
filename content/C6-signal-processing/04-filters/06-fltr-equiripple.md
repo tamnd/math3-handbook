@@ -12,13 +12,13 @@ Let $r \ge 1$, and let $X \subset \mathbb{R}$ be compact with at least $r + 1$ p
 $$ e(x) = W(x) \big( f(x) - p(x) \big), \qquad \lVert e \rVert = \max_{x \in X} \lvert e(x) \rvert , \qquad E = \min_p \lVert e \rVert . $$ {#eq:fltr-error}
 The minimum exists by @thm:bap-existence, applied to the continuous functions on $X$ with the norm $\max_X W \lvert g \rvert$. We say that $e$ *alternates* at the points $x_0 < x_1 < \dots < x_r$ of $X$ if $e(x_0), \dots, e(x_r)$ have the size $\lVert e \rVert$ and alternating signs. If $e = 0$ on $X$, every set of $r + 1$ points counts.
 
-::: proposition prop:fltr-lower-bound (Lower bound)
+::: proposition prop:fltr-lower-bound (Lower bound) {lean="none: Mathlib has no de la Vallee Poussin bound for the error of a best polynomial approximation with alternating signs on a compact set"}
 Let $p$ have degree at most $r - 1$, and let $e(x_0), \dots, e(x_r)$ be nonzero with alternating signs at points $x_0 < \dots < x_r$ of $X$. Then $\min_i \lvert e(x_i) \rvert \le E$.
 :::
 
 This extends @prop:bap-de-la-vallee-poussin, and you prove it in @exr:fltr-lower-bound. The points may lie in different intervals of $X$, because a polynomial is defined in the gaps too.
 
-::: theorem thm:fltr-alternation (Alternation theorem on a compact set)
+::: theorem thm:fltr-alternation (Alternation theorem on a compact set) {lean="none: Mathlib has no Chebyshev alternation theorem for best uniform approximation by polynomials on a compact set with a weight"}
 Let $r$, $X$, $f$ and $W$ be as above. A polynomial $p$ of degree at most $r - 1$ has the smallest error $\lVert e \rVert = E$ if and only if $e$ alternates at $r + 1$ points of $X$. There is exactly one such polynomial.
 :::
 

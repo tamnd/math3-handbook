@@ -1,7 +1,7 @@
 ---
 title: "Làm tròn các mẫu"
 source: content/C6-signal-processing/02-sampling/06-smpl-quantization.md
-source_hash: "ea556509"
+source_hash: "20819286"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Cho $D$ là một số ngẫu nhiên có phân phối đều trên $[-\frac\Delt
 
 Trong thực hành, $D$ đến từ một bộ sinh số ngẫu nhiên, và bên nhận chạy cùng bộ sinh đó với cùng hạt giống.
 
-::: theorem thm:smpl-dither (Nhiễu rung làm cho sai số độc lập)
+::: theorem thm:smpl-dither (Nhiễu rung làm cho sai số độc lập) {lean="none: the independence of the error and the input needs a computation with the law of a sum of independent variables and the uniform law modulo the step, which Mathlib does not give as a short proof"}
 Cho $X$ là một biến ngẫu nhiên thực bất kỳ, và cho $D$ và $Y$ như trong @def:smpl-dither. Khi đó sai số $Y - X$ có phân phối đều trên $(-\frac\Delta2, \frac\Delta2]$ và độc lập với $X$.
 
 Điều tương tự đúng cho một danh sách đầu vào có phân phối đồng thời bất kỳ, nếu mỗi đầu vào có nhiễu rung riêng, và các nhiễu rung độc lập với nhau và độc lập với cả danh sách. Khi đó các sai số có phân phối đều, độc lập với nhau và độc lập với cả danh sách.

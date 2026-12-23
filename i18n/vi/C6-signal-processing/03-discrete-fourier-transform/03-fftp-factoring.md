@@ -1,7 +1,7 @@
 ---
 title: "Phân tích độ dài thành thừa số"
 source: content/C6-signal-processing/03-discrete-fourier-transform/03-fftp-factoring.md
-source_hash: "e57abb65"
+source_hash: "a15c2507"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Cũng theo phép đệ quy đó, số phép cộng là $N \sum_i (p_i - 1)$. V�
 
 Một bản ghi thực chứa số số thực bằng nửa một bản ghi phức, và lượng tính toán cũng có thể giảm một nửa.
 
-::: proposition prop:fftp-real (Tín hiệu thực)
+::: proposition prop:fftp-real (Tín hiệu thực) {lean="none: the two half-length transforms for a real signal need the discrete Fourier transform on Fin N with a split into even and odd indices, which Mathlib does not have in this form"}
 Cho $N$ chẵn và $x$ thực. Đặt $z[n] = x[2n] + i\, x[2n+1]$ với $0 \le n < \frac N2$, có biến đổi $Z$ độ dài $\frac N2$, và $Z[\frac N2] = Z[0]$. Với $0 \le k < \frac N2$, cho
 $$ E[k] = \tfrac12 \big( Z[k] + \overline{Z[\tfrac N2 - k]} \big) , \qquad O[k] = \tfrac{1}{2i} \big( Z[k] - \overline{Z[\tfrac N2 - k]} \big) . $$
 Khi đó $X[k] = E[k] + e^{-2\pi i k/N}\, O[k]$ và $X[k + \frac N2] = E[k] - e^{-2\pi i k/N}\, O[k]$.

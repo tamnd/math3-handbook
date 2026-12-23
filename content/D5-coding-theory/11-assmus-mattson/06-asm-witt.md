@@ -4,7 +4,7 @@ title: Witt designs and their groups
 
 Two designs with the same parameters can differ by more than the names of the points. An isomorphism of designs is a bijection between the two sets of points that maps the set of blocks of the first onto that of the second. An automorphism is an isomorphism of a design with itself.
 
-::: theorem thm:asm-witt (Uniqueness of the Witt designs)
+::: theorem thm:asm-witt (Uniqueness of the Witt designs) {lean="none: the uniqueness of the Witt designs is not in Mathlib; the proof is long"}
 Any two Steiner systems $S(5, 8, 24)$ are isomorphic, and so are any two Steiner systems $S(5, 6, 12)$. The same holds for $S(4, 7, 23)$ and for $S(4, 5, 11)$.
 :::
 

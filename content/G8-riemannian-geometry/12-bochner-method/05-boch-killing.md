@@ -17,7 +17,7 @@ $$ \langle \nabla^2_{ii} X, e_j \rangle = -\langle \nabla^2_{ij} X, e_i \rangle 
 Sum over $i$. The left side gives $-\langle \nabla^*\nabla X, e_j \rangle$. The first sum on the right is $-e_j(\operatorname{div} X) = 0$, and the second one is $-\operatorname{Ric}(e_j, X)$. The last formula is @eq:boch-rough.
 :::
 
-On $S^2$ the rotation field $X = \partial_\theta$ has $|X|^2 = \sin^2\varphi = 1 - z^2$. At the pole $X = 0$ and $|\nabla X|^2 = 2$, since $\nabla X$ is the rotation by $90°$ there. And $\frac12 \Delta(1 - z^2) = -|\nabla z|^2 - z \Delta z = 3z^2 - 1 = 2$. So the signs are right.
+On $S^2$ the rotation field $X = \partial_\theta$ has $|X|^2 = \sin^2\varphi = 1 - z^2$. At the pole $X = 0$ and $|\nabla X|^2 = 2$, since $\nabla X$ is the rotation by $90°$ there. And $\frac12 \Delta(1 - z^2) = -|\nabla z|^2 - z \Delta z = 3z^2 - 1$, which is $2$ at the pole. So the signs are right.
 
 ::: proposition prop:boch-killing-number (The number of Killing fields)
 Let $M$ be connected. A Killing field $X$ is determined by $X_p$ and $(\nabla X)_p$ at one point $p$. So the Killing fields of $M$ form a space of dimension at most $n + \frac12 n(n-1) = \frac12 n(n+1)$.
@@ -65,7 +65,7 @@ Flow lines of Killing fields. (a) The sphere has a space of dimension $3$. Here 
 The finite group can be large, and it depends on the metric. A manifold with $\operatorname{Ric} < 0$ can still have many local isometries: $\mathbb{H}^n$ has as many Killing fields as $S^n$. They do not go down to a compact quotient.
 
 ::: check chk:boch-killing
-1. Show that a compact $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
+1. Show that a compact connected $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
 2. Which part of the proof fails for $M = \mathbb{H}^n$?
 3. Can the circle act on $\Sigma_2$ by isometries of some metric, such that not all of its elements act as the identity?
 :::

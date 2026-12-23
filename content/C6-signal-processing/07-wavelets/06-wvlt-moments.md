@@ -11,7 +11,7 @@ $$ \int_{\mathbb{R}} x^m \, \psi(x) \, dx = 0 \qquad \text{for } m = 0, 1, \dots
 
 Then $\psi$ is orthogonal to every polynomial of degree below $p$, and so is every $\psi_{j, k}$. The Haar wavelet has one vanishing moment, since its first moment is $\int x \, \psi(x) \, dx = -\frac14$.
 
-::: proposition prop:wvlt-strang-fix (Moments, zeros and polynomials)
+::: proposition prop:wvlt-strang-fix (Moments, zeros and polynomials) {lean="none: the equivalence of vanishing moments, zeros of m_0 and the reproduction of polynomials needs the Strang-Fix theory on L^2 of the line, which Mathlib does not have"}
 For $p \ge 1$ the following are equivalent.
 
 1. The wavelet $\psi$ has $p$ vanishing moments.
@@ -44,7 +44,7 @@ For $p = 1$ the equation @eq:wvlt-constant-sums says $\sum_k \varphi(x - k) = 1$
 
 By @def:mcont-holder a function is Hölder of order $\alpha \le 1$ if $|f(x) - f(y)| \le K |x - y|^\alpha$. For $\alpha > 1$ let $m$ be the largest integer below $\alpha$. We call $f$ *Hölder of order* $\alpha$ with the constant $K$ if $f$ has $m$ continuous derivatives and $f^{(m)}$ is Hölder of order $\alpha - m$ with the constant $K$. For $\alpha = 2$ this holds if $|f''| \le K$.
 
-::: theorem thm:wvlt-decay (Size of the coefficients)
+::: theorem thm:wvlt-decay (Size of the coefficients) {lean="none: the decay of wavelet coefficients of Holder functions needs the vanishing moments and the decay of the wavelet, with a Taylor bound that has no short proof from Mathlib"}
 Let $\psi$ have $p$ vanishing moments, and let $f$ be Hölder of order $\alpha \le p$ on $\mathbb{R}$ with the constant $K$. Then for all $j$ and $k$
 $$ |\langle \psi_{j, k}, f \rangle| \le C \, 2^{-j(\alpha + 1/2)} , \qquad C = K \int_{\mathbb{R}} |y|^\alpha \, |\psi(y)| \, dy . $$ {#eq:wvlt-decay}
 For given $j$ and $k$ it is enough that $f$ satisfies the condition on the shortest interval that contains $k 2^{-j}$ and the support of $\psi_{j, k}$.

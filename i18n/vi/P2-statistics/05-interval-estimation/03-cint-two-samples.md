@@ -1,7 +1,7 @@
 ---
 title: Hai mẫu
 source: content/P2-statistics/05-interval-estimation/03-cint-two-samples.md
-source_hash: "603f054a"
+source_hash: "7d025b07"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Với dữ liệu của Ana, $s_p^2 = \frac{7 \cdot 3.945 + 9 \cdot 1.753}{16} =
 
 Nếu $\sigma_1 \ne \sigma_2$, phương sai gộp trộn lẫn hai đại lượng khác nhau, và ta mất đại lượng trục chính xác. Đây là bài toán Behrens-Fisher, và không có khoảng chính xác đơn giản nào cho nó. Câu trả lời xấp xỉ tiêu chuẩn là của Welch.
 
-::: proposition prop:cint-welch (Khoảng của Welch)
+::: proposition prop:cint-welch (Khoảng của Welch) {lean="none: the statement says that a law is close to a t law and gives no bound of the error, so it has no exact form"}
 Cho hai mẫu có phân phối chuẩn với các phương sai $\sigma_1^2$ và $\sigma_2^2$. Đặt $W^2 = \frac{S_1^2}{m} + \frac{S_2^2}{n}$ và
 $$ \nu = \frac{W^4}{\frac{(S_1^2/m)^2}{m - 1} + \frac{(S_2^2/n)^2}{n - 1}} . $$
 Phân phối của $\frac{\bar X - \bar Y - (\mu_1 - \mu_2)}{W}$ gần với $t(\nu)$, và $\bar X - \bar Y \pm t_{\nu, \alpha/2} W$ có mức gần với $1 - \alpha$.

@@ -4,7 +4,7 @@ title: Daubechies's filters
 
 Which filters give a wavelet with $p$ vanishing moments? By @prop:wvlt-strang-fix the factor $\big( \frac{1 + e^{-i\omega}}{2} \big)^p$ must divide $m_0$. The rest is a question about one polynomial. Ingrid Daubechies answered it in 1988.
 
-::: theorem thm:wvlt-daubechies (Daubechies)
+::: theorem thm:wvlt-daubechies (Daubechies) {lean="none: Daubechies's theorem needs the Bezout identity for the polynomials of the filter, spectral factorization and the infinite product of Cohen, which Mathlib does not have"}
 Let $p \ge 1$.
 
 1. Let $h$ be a real conjugate mirror filter with finitely many taps and the sum $\sqrt2$, and let $m_0$ have a zero of order at least $p$ at $\pi$. If $h[N_1]$ and $h[N_2]$ are the first and the last nonzero tap, then $N_2 - N_1 + 1 \ge 2p$.

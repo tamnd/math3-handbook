@@ -6,7 +6,7 @@ A transform of length $2^{20}$ takes some $10^8$ operations in floating-point ar
 
 We use the model of C3 (@lem:bks-gamma-rules). Each real operation returns the exact result times $1 + \delta$ with $\lvert \delta \rvert \le u$, where $u$ is the [[unit-roundoff|unit roundoff]], and $\gamma_n = \frac{nu}{1 - nu}$. Nothing overflows or underflows. The twiddle factors are computed too, and we must say how well. We assume that each computed factor $\hat w$ of an exact factor $w$ satisfies $\lvert \hat w - w \rvert \le \mu$. If the real and the imaginary part are the exact ones, correctly rounded, then $\mu = u$ is allowed.
 
-::: theorem thm:fftp-rounding (Error of the radix-2 transform)
+::: theorem thm:fftp-rounding (Error of the radix-2 transform) {lean="none: Mathlib has no model of floating point arithmetic with unit roundoff, so the error bound for the radix-2 transform has no statement there"}
 Let $N = 2^t$, let $2u < 1$, and let $\hat X$ be the result of the radix-2 transform of $x$ in this arithmetic, with twiddle factors in error by at most $\mu$. Let
 $$ \eta = (1 + \mu)(1 + \sqrt2\, \gamma_2)(1 + u) - 1 . $$ {#eq:fftp-eta}
 If $t\eta < 1$, then

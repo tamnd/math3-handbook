@@ -1,7 +1,7 @@
 ---
 title: Điểm ở vô cực
 source: content/N5-complex-analysis/05-laurent/06-laur-infinity.md
-source_hash: "717e20c5"
+source_hash: "8debc0d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Nếu $f(z) = \sum_{n \in \mathbb{Z}} c_n z^n$ là chuỗi Laurent trên $|z| > 
 
 Chuỗi Taylor $f(z) = \sum_{n \ge 0} a_n z^n$ của một hàm nguyên hội tụ trên toàn mặt phẳng (@thm:cif-analytic). Nó cũng là chuỗi Laurent trên $|z| > 0$. Vậy phần chính của $f$ tại $\infty$ là $\sum_{n \ge 1} a_n z^n$, và ba loại cho ngay định lý sau.
 
-::: theorem thm:laur-entire-polynomial (Hàm nguyên ở vô cực)
+::: theorem thm:laur-entire-polynomial (Hàm nguyên ở vô cực) {lean="none: needs the growth of an entire function at infinity from its order at the inverse point; the proof is long"}
 Cho $f$ là hàm nguyên.
 
 1. Điểm $\infty$ là một điểm kỳ dị bỏ được của $f$ khi và chỉ khi $f$ là hằng.
@@ -47,7 +47,7 @@ Phần 1 cùng với @thm:laur-riemann-removable lại là [[liouville-theorem|�
 
 Một hàm $f$ là phân hình trên $\hat{\mathbb{C}}$ khi nó phân hình trên $\mathbb{C}$, chỉnh hình trên một tập $\{ |z| > R \}$ nào đó, và có một điểm kỳ dị bỏ được hoặc một cực điểm tại $\infty$. Một hàm hữu tỉ $P/Q$ thuộc loại này. Các cực điểm của nó trong $\mathbb{C}$ nằm trong số các không điểm của $Q$, và tại $\infty$ nó có một cực điểm cấp $\deg P - \deg Q$ nếu số này dương và một điểm kỳ dị bỏ được trong trường hợp còn lại. Điều ngược lại là kết quả chính của mục.
 
-::: theorem thm:laur-rational (Hàm phân hình trên mặt cầu là hàm hữu tỉ)
+::: theorem thm:laur-rational (Hàm phân hình trên mặt cầu là hàm hữu tỉ) {lean="none: rests on thm:laur-entire-polynomial"}
 Cho $f$ phân hình trên $\hat{\mathbb{C}}$. Khi đó $f$ là một hàm hữu tỉ. Chính xác hơn, cho $a_1, \dots, a_k$ là các cực điểm của $f$ trong $\mathbb{C}$, cho $P_j$ là phần chính của $f$ tại $a_j$, và cho $P_\infty$ là phần chính của $f$ tại $\infty$. Khi đó có một hằng số $c$ với
 $$ f(z) = c + P_\infty(z) + \sum_{j = 1}^{k} P_j(z) . $$ {#eq:laur-rational}
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Một bit là đủ"
 source: content/C6-signal-processing/02-sampling/07-smpl-sigma-delta.md
-source_hash: "f4b258c7"
+source_hash: "fdfac598"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Nếu $0 \le u[n-1] + x[n] \le 2$ thì ta trừ $1$, và nếu $-2 \le u[n-1] + 
 
 Cộng các hiệu $x[n] - q[n] = u[n] - u[n-1]$ trên một khối $L$ mẫu. Các trạng thái triệt tiêu từng cặp, và tổng có độ lớn không quá $2$. Vậy trung bình của các bit sai khác trung bình của tín hiệu không quá $\frac2L$. Một bộ lọc thông thấp là một phép lấy trung bình trơn và làm được đúng như vậy. Định lý tiếp theo dùng một nhân như trong @prop:smpl-fast-kernel.
 
-::: theorem thm:smpl-sigma-delta (Sai số của các bit sau khi lọc)
+::: theorem thm:smpl-sigma-delta (Sai số của các bit sau khi lọc) {lean="none: the error bound for the filtered bits needs the sampling formula with a smooth kernel and a summation by parts against the bounded state, which has no short proof from Mathlib"}
 Cho $g_1$ là một hàm khả vi liên tục trên $\mathbb{R}$ sao cho $g_1$ và $g_1'$ khả tích, $\hat g_1(\xi) = 1$ khi $|\xi| \le \frac12$ và $\hat g_1(\xi) = 0$ khi $|\xi| \ge \frac32$. Cho $f$ thực, liên tục và có băng tần giới hạn trong $[-\frac W2, \frac W2]$, và cho $F = \lambda W$ với $\lambda \ge 2$. Cho các mẫu $x[n] = f(\frac nF)$ thỏa mãn $|x[n]| \le 1$, với các bit $q[n]$ và các trạng thái $u[n]$ cho mọi $n \in \mathbb{Z}$ như trong @lem:smpl-sigma-delta-state. Khi đó với mọi $t$ thực
 $$ \Big| f(t) - \frac1\lambda \sum_n q[n]\, g_1\Big( Wt - \frac n\lambda \Big) \Big| \le \frac C\lambda \quad \text{với } C = \int_{-\infty}^{\infty} |g_1'(s)| \, ds . $$ {#eq:smpl-sigma-delta-error}
 :::

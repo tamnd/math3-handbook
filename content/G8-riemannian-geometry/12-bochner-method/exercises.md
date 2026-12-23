@@ -81,7 +81,7 @@ Bochner's paper is about vector fields and Ricci curvature. Here is a proof for 
 ::: exercise exr:boch-lowest {level=4 source=petersenwink2021}
 Let $M$ be compact and connected, let $1 \le k \le \frac{n}{2}$, and let $\rho_1 \le \rho_2 \le \dots$ be the eigenvalues of $\hat{R}$ at a point, with multiplicity. This is a theorem of Petersen and Wink: if $\rho_1 + \dots + \rho_{n-k} > 0$ at every point, then $b_k(M) = 0$.
 
-1. Let $\Xi \in \Lambda^2 T_pM$ with $|\Xi| = 1$. Show that $|\Xi\omega|^2 \le k|\omega|^2$ for each $k$-form $\omega$. Use a basis in which $\Xi = \sum \mu_j \, e_{2j-1} \wedge e_{2j}$.
+1. Let $\Xi \in \Lambda^2 T_pM$ with $|\Xi| = 1$. Show that $|\Xi\omega|^2 \le k|\omega|^2$ for each $k$-form $\omega$. Use an orthonormal basis in which $\Xi = \sum \mu_j \, e_{2j-1} \wedge e_{2j}$.
 2. Show that $\langle \mathcal{R}(\omega), \omega \rangle \ge k(\rho_1 + \dots + \rho_{n-k}) |\omega|^2$, and prove the theorem.
 3. Check the theorem on $\mathbb{C}P^2$ for $k = 1$ and $k = 2$.
 :::

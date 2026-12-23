@@ -10,7 +10,7 @@ Let $H_n(x) = P\big( \sqrt n (\bar X_n - \mu) \le x \big)$ be the distribution f
 $$ \hat H_n(x) = P^*\big( \sqrt n (\bar X_n^* - \bar X_n) \le x \big) , $$
 a random function, since it depends on the data $X_1, \dots, X_n$. We show that the largest distance between the two functions tends to 0.
 
-::: theorem thm:boot-mean-consistent (The bootstrap of the mean is consistent)
+::: theorem thm:boot-mean-consistent (The bootstrap of the mean is consistent) {lean="none: Mathlib has no theorem of Berry and Esseen"}
 Let $X_1, X_2, \dots$ be i.i.d. with the mean $\mu$, the variance $\sigma^2 > 0$ and $\rho = E|X_1 - \mu|^3 < \infty$. Then, almost surely,
 $$ \sup_{x \in \mathbb{R}} \big| \hat H_n(x) - H_n(x) \big| \to 0 . $$
 :::

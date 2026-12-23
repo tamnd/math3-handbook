@@ -18,7 +18,7 @@ The lattice of a Gabor system with the Gaussian window $g_\sigma$, $\sigma = \fr
 
 For windows with bounded support we can compute the frame operator exactly.
 
-::: theorem thm:tfrq-painless (Windows with short support)
+::: theorem thm:tfrq-painless (Windows with short support) {lean="none: the painless Gabor expansion needs the Fourier series of a function on an interval of length 1/b and Parseval on L^2 of the line, which Mathlib does not combine"}
 Let $a, b > 0$, let $g$ be bounded and measurable, and let $g = 0$ outside an interval of length $\frac1b$. Put $G(t) = \sum_{n \in \mathbb{Z}} |g(t - na)|^2$. Then for all $f \in L^2(\mathbb{R})$
 $$ \sum_{n, m \in \mathbb{Z}} |\langle g_{na, mb}, f \rangle|^2 = \frac1b \int_{\mathbb{R}} G(t) \, |f(t)|^2 \, dt . $$ {#eq:tfrq-painless}
 So the Gabor system is a frame with the bounds $A$, $B$ if and only if $bA \le G \le bB$ almost everywhere. In this case $\Phi^* \Phi$ is the multiplication by $\frac1b G$, and the dual frame is the Gabor system of $\tilde g = b \, \frac gG$ with the same steps.
@@ -42,7 +42,7 @@ $$ G(t) = \cos^2 \pi t + \cos^2 \pi \big( t - \tfrac12 \big) = \cos^2 \pi t + \s
 So the functions $e^{2\pi i m t} g(t - \frac n2)$ form a tight frame with $A = 1$. Each has the squared norm $\int \cos^2 \pi t \, dt = \frac12$. The window is continuous, $\hat g(\xi) = \frac{2 \cos \pi \xi}{\pi (1 - 4\xi^2)}$, and both spreads are finite: $\Delta(g) = 0.1808$ and $\Delta(\hat g) = \frac12$. Their product $0.0904$ is near the bound $\frac{1}{4\pi} = 0.0796$. The price is a surplus: $ab = \frac12$, so there are two atoms for each cell of area $1$.
 :::
 
-::: proposition prop:tfrq-smooth-tight (Smooth tight frames)
+::: proposition prop:tfrq-smooth-tight (Smooth tight frames) {lean="none: the existence of a smooth window with compact support and a tight Gabor frame needs smooth partitions of unity for the sum of squares, which has no short proof from Mathlib"}
 Let $a, b > 0$ with $ab < 1$. There is an infinitely differentiable window $g$ with compact support whose Gabor system with the steps $a$, $b$ is a tight frame.
 :::
 

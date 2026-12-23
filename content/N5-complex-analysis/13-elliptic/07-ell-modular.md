@@ -23,7 +23,7 @@ $$ g \tau = \frac{a \tau + b}{c \tau + d} , \qquad \operatorname{Im} (g\tau) = \
 The formula for the imaginary part follows from $\operatorname{Im} \frac{a\tau + b}{c\tau + d} = \frac{\operatorname{Im}((a\tau + b)(c\bar\tau + d))}{|c\tau + d|^2}$ and $ad - bc = 1$. So $g$ maps $\mathbb{H}$ into itself, and by @thm:conf-mobius-group the action respects products. The matrices $\pm I$ act as the identity. Two elements play a special part:
 $$ T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} , \quad T\tau = \tau + 1 , \qquad S = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} , \quad S\tau = -\frac{1}{\tau} . $$
 
-::: proposition prop:ell-similar-lattices (Similar lattices)
+::: proposition prop:ell-similar-lattices (Similar lattices) {lean="none: needs a change between the bases of two lattices with the sign of the determinant; the proof is long"}
 For $\tau, \tau' \in \mathbb{H}$, the lattices $\Lambda_\tau$ and $\Lambda_{\tau'}$ are similar if and only if $\tau' = g\tau$ for some $g \in \mathrm{SL}_2(\mathbb{Z})$.
 :::
 
@@ -73,7 +73,7 @@ The denominator is not $0$ by @prop:ell-distinct-roots. So $j(c\Lambda) = j(\Lam
 
 Two values follow from symmetry. The square lattice satisfies $i \Lambda_i = \Lambda_i$, so $G_6(i) = i^{-6} G_6(i) = -G_6(i)$, and $g_3 = 0$. So $j(i) = 1728$. For $\rho = e^{2\pi i/3}$, $\rho \Lambda_\rho = \Lambda_\rho$, so $G_4(\rho) = \rho^{-4} G_4(\rho)$ with $\rho^{-4} = \rho^2 \ne 1$, and $g_2 = 0$. So $j(\rho) = 0$.
 
-::: theorem thm:ell-uniformization (Every elliptic curve comes from a lattice)
+::: theorem thm:ell-uniformization (Every elliptic curve comes from a lattice) {lean="none: the surjectivity of the modular function j is not in Mathlib; the proof is long"}
 The function $j$ maps $\mathbb{H}$ onto $\mathbb{C}$, and $j(\tau) = j(\tau')$ if and only if $\tau' = g\tau$ for some $g \in \mathrm{SL}_2(\mathbb{Z})$. For all $g_2, g_3 \in \mathbb{C}$ with $g_2^3 - 27 g_3^2 \ne 0$ there is a lattice with the invariants $g_2$ and $g_3$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Đáp ứng xung"
 source: content/C6-signal-processing/01-lti-systems/02-ltis-impulse.md
-source_hash: "14dd6f54"
+source_hash: "4744a8f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Cột trái: đầu vào $x = (1, 2, -1)$ tại các thời điểm $0, 1, 2$, �
 
 Với một tín hiệu vô hạn, tổng theo $k$ là tổng vô hạn. Ta còn đổi chỗ được $T$ với tổng này không? Trong $\ell^p$ với $p < \infty$ thì được, miễn là $T$ bị chặn, tức là $\lVert Tx \rVert_p \le C \lVert x \rVert_p$ với một hằng số $C$. Số $C$ nhỏ nhất như thế là chuẩn $\lVert T \rVert$.
 
-::: theorem thm:ltis-convolution (Các hệ LTI bị chặn là tích chập)
+::: theorem thm:ltis-convolution (Các hệ LTI bị chặn là tích chập) {lean="none: Mathlib has lp spaces, but not the duality of l^p and l^q with the norm of the impulse response, nor the convergence of the convolution sum for a bounded system on l^p"}
 Cho $1 \le p < \infty$, và cho $T \colon \ell^p \to \ell^p$ tuyến tính, bị chặn và bất biến theo thời gian, với đáp ứng xung $h = T\delta$. Cho $q$ là số mũ liên hợp, $\frac1p + \frac1q = 1$. Khi đó $h \in \ell^p \cap \ell^q$ với $\lVert h \rVert_q \le \lVert T \rVert$. Với mọi $x \in \ell^p$ và mọi $n$, tổng
 $$ (Tx)[n] = \sum_{k \in \mathbb{Z}} x[k]\, h[n-k] $$ {#eq:ltis-convolution-sum}
 hội tụ tuyệt đối và có giá trị này.
@@ -52,7 +52,7 @@ Các tín hiệu hữu hạn không trù mật trong $\ell^\infty$, vì tín hi�
 
 Một [[banach-limit]] $L$ gán cho mỗi dãy số thực bị chặn một số $L(u_1, u_2, \dots)$. Nó tuyến tính, không âm trên các dãy không âm, bằng $1$ trên dãy hằng $1$, và không thay đổi khi ta bỏ số hạng đầu (@def:hahn-banach-limit). Một $L$ như vậy tồn tại, và nó bằng giới hạn của mọi dãy hội tụ (@thm:hahn-banach-limit-exists). Với các dãy số phức, ta áp dụng $L$ cho cả phần thực lẫn phần ảo.
 
-::: proposition prop:ltis-banach-limit (Một hệ có đáp ứng xung bằng 0)
+::: proposition prop:ltis-banach-limit (Một hệ có đáp ứng xung bằng 0) {lean="none: Mathlib has no Banach limits, which need the Hahn-Banach theorem with a shift-invariant functional on l^infinity"}
 Cho $L$ là một giới hạn Banach. Với $x \in \ell^\infty$, cho $Tx$ là tín hiệu hằng có giá trị $L(x[1], x[2], x[3], \dots)$. Khi đó $T \colon \ell^\infty \to \ell^\infty$ tuyến tính, bị chặn với chuẩn $1$, và bất biến theo thời gian. Đáp ứng xung của nó bằng $0$, nhưng $T$ biến tín hiệu hằng $1$ thành chính nó.
 :::
 

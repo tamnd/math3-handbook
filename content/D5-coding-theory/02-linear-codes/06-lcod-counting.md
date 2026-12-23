@@ -8,7 +8,7 @@ If we know how many $[n, k]_q$ codes contain a given word, we can choose a code 
 
 A linear code of length $n$ and dimension $k$ is a subspace, and D2 counted the subspaces. D2 stated the count for the field $\mathbb{F}_p$ with $p$ prime (@thm:qan-subspace-count).
 
-::: theorem thm:lcod-count (The number of linear codes)
+::: theorem thm:lcod-count (The number of linear codes) {lean="none: Mathlib has no Gaussian binomial coefficient and no count of the subspaces of a given dimension"}
 For $0 \le k \le n$, the number of $[n, k]_q$ codes is the Gaussian binomial coefficient
 $$ \binom{n}{k}_q = \frac{(q^n - 1)(q^n - q) \cdots (q^n - q^{k-1})}{(q^k - 1)(q^k - q) \cdots (q^k - q^{k-1})} . $$ {#eq:lcod-count}
 :::
@@ -29,7 +29,7 @@ The number of binary linear codes of length 6 for each dimension $k$.
 
 Take one of the $\binom{n}{k}_q$ codes at random, each with the same probability. This is a [[finite-probability-space|finite probability space]] whose points are codes.
 
-::: proposition prop:lcod-random-contains (A given word in a random code)
+::: proposition prop:lcod-random-contains (A given word in a random code) {lean="none: rests on thm:lcod-count"}
 Let $1 \le k \le n$, and let $C$ be a uniformly random $[n, k]_q$ code. For every nonzero $v \in \mathbb{F}_q^n$,
 $$ \mathbb{P}(v \in C) = \frac{q^k - 1}{q^n - 1} . $$ {#eq:lcod-random-contains}
 :::

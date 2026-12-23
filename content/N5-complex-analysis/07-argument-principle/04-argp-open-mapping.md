@@ -58,7 +58,7 @@ A **univalent function** on an open set $U$ is a holomorphic function $f \colon 
 ::: lean def:argp-univalent
 :::
 
-::: proposition prop:argp-univalent-derivative (The derivative of a univalent function)
+::: proposition prop:argp-univalent-derivative (The derivative of a univalent function) {lean="none: needs the exact number of the preimages near a zero of the derivative; the proof is long"}
 If $f$ is univalent on $U$, then $f'(z) \ne 0$ for all $z \in U$.
 :::
 
@@ -68,7 +68,7 @@ Let $a \in U$. The function $f$ is not constant near $a$, since it is injective.
 
 The real function $x^3$ is injective with $(x^3)' = 0$ at $0$, so the proposition has no real analogue. The converse fails: $(e^z)' \ne 0$, but $e^z$ is univalent only on smaller sets such as the strip $|\operatorname{Im} z| < \pi$.
 
-::: theorem thm:argp-inverse (Inverse of a univalent function)
+::: theorem thm:argp-inverse (Inverse of a univalent function) {lean="none: rests on prop:argp-univalent-derivative"}
 Let $f$ be univalent on an open set $U$. Then $V = f(U)$ is open, and the inverse $f^{-1} \colon V \to U$ is holomorphic with
 $$ (f^{-1})'(w) = \frac{1}{f'(f^{-1}(w))} . $$ {#eq:argp-inverse-derivative}
 :::

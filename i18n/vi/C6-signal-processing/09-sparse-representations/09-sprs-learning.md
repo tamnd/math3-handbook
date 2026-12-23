@@ -1,7 +1,7 @@
 ---
 title: "Học một từ điển từ dữ liệu"
 source: content/C6-signal-processing/09-sparse-representations/09-sprs-learning.md
-source_hash: "3a81b0fb"
+source_hash: "eece2ca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ D = Y X^{\mathsf T} (X X^{\mathsf T})^{-1} . $$ {#eq:sprs-update}
 
 Công thức của bước 2 đến từ hệ phương trình chuẩn. Hàng $i$ của $Y - DX$ chỉ chứa hàng $i$ của $D$, nên bài toán tách thành $m$ bài toán bình phương tối thiểu với ma trận $X^{\mathsf T}$. Nếu $XX^{\mathsf T}$ không khả nghịch, một số cột của $D$ không được xác định, chẳng hạn một cột mà không mã nào dùng. Chương trình giữ giá trị cũ của các cột này và giải để tìm các cột còn lại.
 
-::: proposition prop:sprs-dictionary-learning (Sai số không bao giờ tăng)
+::: proposition prop:sprs-dictionary-learning (Sai số không bao giờ tăng) {lean="none: the method of dictionary learning is an algorithm with sparse coding and a least squares update in each round, which the Lean files do not model"}
 Cho $E_t = \lVert Y - DX \rVert_F$ sau vòng $t$ của phương pháp. Khi đó $E_1 \ge E_2 \ge \dots \ge 0$, nên dãy $E_t$ hội tụ.
 :::
 

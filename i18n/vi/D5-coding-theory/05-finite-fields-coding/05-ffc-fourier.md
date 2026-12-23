@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Fourier trên trường hữu hạn"
 source: content/D5-coding-theory/05-finite-fields-coding/05-ffc-fourier.md
-source_hash: "40031683"
+source_hash: "fca3f5dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Một từ trên $\mathbb{F}_2$ độ dài 15 (trên) và biến đổi của n�
 
 Phép biến đổi còn đo được trọng số. Hãy kéo dài $V$ thành một dãy tuần hoàn với $V_{j+n} = V_j$ với mọi số nguyên $j$. Độ phức tạp tuyến tính của dãy là số $L \ge 0$ nhỏ nhất sao cho có các hằng số $c_1, \dots, c_L \in F$ với $V_j = c_1 V_{j-1} + \dots + c_L V_{j-L}$ với mọi số nguyên $j$.
 
-::: proposition prop:ffc-blahut (Định lý Blahut)
+::: proposition prop:ffc-blahut (Định lý Blahut) {lean="none: needs the theory of the shortest register of a periodic sequence, which the module does not have; the proof is long"}
 Cho $V$ là biến đổi của $v \in F^n$. Trọng số $\operatorname{wt}(v)$ bằng độ phức tạp tuyến tính của dãy tuần hoàn $V$.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.15pt" height="176.53pt" viewBox="0 0 363.15 176.53">
-<!-- figure g8-rsym-mean from figs/G8/g8-rsym-mean.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-rsym-mean", "source": "figs/G8/g8-rsym-mean.py", "function": "picture", "labels": [], "sha256": "f74c83a69caad86d5e087c8bcf59abc655d8209e2488861598af47edffab7ffd", "alt": "Two panels with the same five thin ellipses around one centre. A thick ellipse on the left is small and almost a circle. The one on the right is larger and longer."}</metadata>
+<!-- figure g8-rsym-mean from figs/G8/g8-rsym-mean.py, function picture; fig:rsym-mean -->
+<metadata id="m3-figure">{"name": "g8-rsym-mean", "source": "figs/G8/g8-rsym-mean.py", "function": "picture", "labels": ["fig:rsym-mean"], "sha256": "bdb6f3f4ec8aea140e7047c9086b65680ce960a0274992a66696615058c08aaf", "alt": "Two panels with the same five ellipses in thin lines around one centre. A thick ellipse on the left is smaller and rounder. The one on the right is larger and longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
