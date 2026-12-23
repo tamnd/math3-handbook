@@ -18,7 +18,7 @@ assert int((G <= 1000).sum()) == 649 and int((D1 < 0.5).sum()) == 45
 assert np.allclose([D1.mean(), D1.min(), D1.max()], [0.99841, 0.236315, 2.201381], atol=2e-5)
 W, TOP = 0.1, 2.8
 K, E = np.histogram(D, bins=np.round(np.arange(0, TOP + W / 2, W), 6))
-assert K.sum() == len(D) == 999
+assert K.sum() == len(D) == 999 and K[0] == 0 and K[1] == 3
 U = np.linspace(0, TOP, 200)
 
 
@@ -29,7 +29,7 @@ def wigner(u):
 s = np.linspace(0, 12, 24001)
 assert isclose(wigner(s).sum() * 0.0005, 1, abs_tol=1e-6) and isclose((s * wigner(s)).sum() * 0.0005, 1, abs_tol=1e-6)
 assert isclose(648 * (1 - exp(-0.5)), 255, abs_tol=0.1)
-ALT = ("A histogram of spacings between 0 and 2.8 with bars of width 0.1. There are no bars below 0.2, the highest bars are near 0.9, and "
+ALT = ("A histogram of spacings between 0 and 2.8 with bars of width 0.1. There is no bar below 0.1 and a very low one next to it, the highest bars are between 0.7 and 1, and "
        "few spacings are above 2. The solid curve starts at 0, rises to about 0.94 near 0.9 and falls, close to the tops of the bars. The "
        "dashed curve falls from 1 and does not fit the bars.")
 
