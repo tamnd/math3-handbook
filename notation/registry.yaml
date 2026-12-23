@@ -3849,6 +3849,8 @@ symbols:
         meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the vector by which an isometry g translates the flat factor of a product Y x E^n'
+      - scope: G9/09-h-cobordism-theorem
+        meaning: 'the torsion of an h-cobordism W on V, an element of the Whitehead group, as \tau(W, V)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -15329,3 +15331,8 @@ symbols:
     meaning: the class of the hereditarily ordinal definable sets
     concept: hereditarily-ordinal-definable-set
     volume: F9
+  # G9 Differential Topology, Chapter 9
+  - latex: '\operatorname{Wh}(.)'
+    meaning: 'the Whitehead group of a group \pi, the invertible matrices over the group ring \mathbb{Z}[\pi] up to elementary changes and the units \pm g, as \operatorname{Wh}(\pi)'
+    concept: h-cobordism
+    volume: G9
