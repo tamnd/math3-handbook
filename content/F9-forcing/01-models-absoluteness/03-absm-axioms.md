@@ -2,11 +2,11 @@
 title: The axioms in a transitive class
 ---
 
-To show that a class $M$ is a model of ZFC, we must check each axiom in $M$. For a transitive class each axiom becomes a question about which sets are in $M$. This section gives the list of questions, and it answers them for one important family of sets, the sets $H(\kappa)$.
+For a transitive class each axiom becomes a question about which sets are in the class. This section gives the list of questions, and it answers them for one important family of sets, the sets $H(\kappa)$.
 
 ## What transitivity gives
 
-A class $M$ is transitive if $x \in M$ and $y \in x$ imply $y \in M$ (@def:zrel-transitive for sets). So a transitive class contains all the elements of its elements. The sentence "for each $z \in x$, …" then means the same in $M$ and in $\mathbf{V}$ when $x \in M$: each $z \in x$ is in $M$ already. By this remark the following statements mean the same in a transitive class $M$ as in $\mathbf{V}$, for elements $x, y, z$ of $M$:
+A class $M$ is transitive if $x \in M$ and $y \in x$ imply $y \in M$ (@def:zrel-transitive for sets). So "for each $z \in x$" means the same in $M$ and in $\mathbf{V}$ when $x \in M$: each $z \in x$ is in $M$ already. By this remark the following statements mean the same in a transitive class $M$ as in $\mathbf{V}$, for elements $x, y, z$ of $M$:
 
 - $x \subseteq y$, that is, $\forall z \in x\, (z \in y)$;
 - $x = \emptyset$, that is, $\forall z \in x\, (z \ne z)$;
@@ -41,9 +41,7 @@ If separation is true in $M$ too, then the sets in parts 3 to 5 can be taken exa
 The last sentence of the proposition follows from part 2: $\{a, b\}$ is cut out of $c$, $\bigcup A$ out of $u$, and $\mathcal{P}(A) \cap M$ out of $p$.
 :::
 
-The proof uses foundation in $\mathbf{V}$ twice: for the axiom itself in part 1, and in part 7, where it makes a linear order by $\in$ a well-order. Section 1.6 works without this axiom and needs other arguments at both points.
-
-In parts 5 and 6 the class $M$ occurs twice, and this is where a model can differ from $\mathbf{V}$. For power set, $M$ needs a set that contains the subsets of $A$ *that $M$ has*, and not all subsets. For replacement, the function $x \mapsto y$ is given by a formula that is read in $M$.
+The proof uses foundation in $\mathbf{V}$ twice: for the axiom itself in part 1, and in part 7, where it makes a linear order by $\in$ a well-order. For power set, $M$ needs a set that contains the subsets of $A$ *that $M$ has*, and not all subsets. For replacement, the function $x \mapsto y$ is given by a formula that is read in $M$.
 
 ::: example ex:absm-v4-tests (The axioms in $V_4$)
 The set $V_4$ has 16 elements, the subsets of $V_3$, and it is transitive.
@@ -56,7 +54,7 @@ The set $V_4$ has 16 elements, the subsets of $V_3$, and it is transitive.
 - Infinity is false.
 - Choice is false. The set $A = \{\{1\}\}$ is in $V_4$, and its choice function is $\{(\{1\}, 1)\}$. The pair $(\{1\}, 1)$ has rank 4, so it is not even in $V_4$.
 
-The last answer depends on the form of the axiom of choice. Another form asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The proof that the two forms are equivalent uses ordered pairs, and $V_4$ does not have enough of them.
+The last answer depends on the form of the axiom. Another form of choice asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The two forms are equivalent only if there are enough ordered pairs.
 :::
 
 ::: figure fig:absm-axiom-table {fig=f9-absm-axiom-table width=0.95}
@@ -67,7 +65,7 @@ The axioms of ZFC in five transitive sets. A filled disc means that the axiom is
 
 ## The sets built from fewer than $\kappa$ sets
 
-The stages $V_\alpha$ limit the rank of a set. We can also limit the number of sets that we need to build it. The transitive closure $\operatorname{TC}(x)$ is the set of the elements of $x$, their elements, and so on (@def:cum-transitive-closure).
+The stages $V_\alpha$ limit the rank of a set. We can also limit how many sets we need to build it. The transitive closure $\operatorname{TC}(x)$ is the set of the elements of $x$, their elements, and so on (@def:cum-transitive-closure).
 
 ::: definition def:absm-h-kappa (Hereditary cardinality)
 The **hereditary cardinality** of a set $x$ is the cardinal $|{\operatorname{TC}(x)}|$. For an infinite cardinal $\kappa$, let
@@ -107,15 +105,15 @@ Write $H$ for $H(\kappa)$. It is a nonempty transitive set, so we can use @prop:
 *Choice.* Let $A \in H$ be a set of nonempty sets. By choice in $\mathbf{V}$ there is a choice function $f$ for $A$. It is a set of pairs $(X, f(X))$ with $X \in A$ and $f(X) \in X$. Both coordinates are in $H$, so each pair is in $H$ by the step for pairing, used twice. Also $|f| = |A| < \kappa$. So $f \in H$.
 :::
 
-The proof uses that $\kappa$ is regular for replacement and for choice. It uses choice in $\mathbf{V}$ at two places: for the union bound in the lemma, and for the last step. In the theorem all the axioms are treated in the same way for each formula. So, by the second meaning of Section 1.2, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
+The proof uses that $\kappa$ is regular for replacement and for choice. It uses choice in $\mathbf{V}$ for the union bound in the lemma and for the last step. As $H(\kappa)$ is a set, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
 
 ::: example ex:absm-h-singular (A singular cardinal)
-Let $\kappa = \aleph_\omega$, which has cofinality $\omega$. Parts 1 and 2 of the lemma still hold. The set $\{\omega_n : n \in \omega\}$ is a countable subset of $H(\aleph_\omega)$. Its transitive closure contains each $\omega_n$ as a subset, so it has size $\aleph_\omega$, and the set is not in $H(\aleph_\omega)$. The function $n \mapsto \omega_n$ can be defined in $H(\aleph_\omega)$: a bijection between ordinals below $\aleph_\omega$ is a set of size less than $\aleph_\omega$ of pairs of such ordinals. So $H(\aleph_\omega)$ has it, and has the same infinite cardinals $\omega_0, \omega_1, \dots$ as $\mathbf{V}$. So replacement is false in $H(\aleph_\omega)$. The proof of the theorem still gives the axioms of extensionality, foundation, separation, union and infinity, and a direct count gives pairing and choice.
+Let $\kappa = \aleph_\omega$, which has cofinality $\omega$. Parts 1 and 2 of the lemma still hold. The set $\{\omega_n : n \in \omega\}$ is a countable subset of $H(\aleph_\omega)$. Its transitive closure contains each $\omega_n$ as a subset, so it has size $\aleph_\omega$, and the set is not in $H(\aleph_\omega)$. But the function $n \mapsto \omega_n$ can be defined in $H(\aleph_\omega)$, since this set contains each bijection between ordinals below $\aleph_\omega$ and so has the correct cardinals. So replacement is false in $H(\aleph_\omega)$. The other axioms except power set are true. For pairing and choice, count the elements of $\operatorname{TC}(\{a, b\})$ and of $\operatorname{TC}(f)$.
 :::
 
 ## When the power set axiom is true
 
-In $H(\omega_1)$ the power set axiom is false. Each subset of $\omega$ is hereditarily countable, so $\mathcal{P}(\omega) \subseteq H(\omega_1)$. A set $p \in H(\omega_1)$ with $\mathcal{P}(\omega) \subseteq p$ would be countable, and $\mathcal{P}(\omega)$ is not. The general case is the same count.
+In $H(\omega_1)$ the power set axiom is false. Each subset of $\omega$ is hereditarily countable, so $\mathcal{P}(\omega) \subseteq H(\omega_1)$. A set $p \in H(\omega_1)$ with $\mathcal{P}(\omega) \subseteq p$ would be countable, and $\mathcal{P}(\omega)$ is not.
 
 ::: proposition prop:absm-h-kappa-power (Power set in $H(\kappa)$)
 Let $\kappa$ be a regular uncountable cardinal. The power set axiom is true in $H(\kappa)$ if and only if $\kappa$ is inaccessible. In this case $H(\kappa) = V_\kappa$. So $H(\kappa)$ is a model of ZFC exactly if $\kappa$ is inaccessible.
@@ -129,7 +127,7 @@ Conversely, let $\kappa$ be inaccessible, and let $A \in H(\kappa)$. Each subset
 It remains to show that $V_\kappa \subseteq H(\kappa)$ for an inaccessible $\kappa$. If $x \in V_\kappa$, then $x \in V_\alpha$ for some $\alpha < \kappa$, and $\operatorname{TC}(x) \subseteq V_\alpha$, since $V_\alpha$ is transitive. In the proof of @thm:cum-inaccessible-model we saw that $|V_\alpha| < \kappa$. So $x \in H(\kappa)$.
 :::
 
-The word "regular" cannot be left out of the last sentence of the proposition. If there is an inaccessible cardinal, then there is also a singular $\kappa$ such that $V_\kappa = H(\kappa)$ is a model of ZFC. @exr:absm-least-model finds one of cofinality $\omega$. In such a model no function from $\omega$ onto a cofinal subset of $\kappa$ can be defined, and so replacement does not notice that $\kappa$ is singular.
+For singular $\kappa$ the last sentence is false in general. @exr:absm-least-model finds a $\kappa$ of cofinality $\omega$ for which $V_\kappa$ is a model of ZFC.
 
 ::: check chk:absm-axioms
 1. Let $M = \{0, 1, 2, \dots\} = \omega$. Which of the axioms of pairing, union and separation are true in $M$?

@@ -2,9 +2,7 @@
 title: Countable elementary submodels
 ---
 
-In the last section a countable submodel was a step on the way to a transitive model. It is also a tool of its own. A countable set $X$ that behaves like the whole set $H(\theta)$ gives a small test case for each statement about sets of size $\aleph_1$. Chapters 7, 9 and 10 use this tool often.
-
-## A set that is closed under all definitions
+In the last section a countable submodel was a step on the way to a transitive model. It is also a tool of its own, for statements about sets of size $\aleph_1$.
 
 We take $H(\theta)$ in place of a stage $V_\beta$, for a regular uncountable $\theta$. By @thm:absm-h-kappa it is a model of ZFC without the power set axiom. This holds outright, for all axioms at the same time, and no finite list is needed.
 
@@ -45,33 +43,19 @@ The proof of part 3 uses the axiom of choice, for the $\omega_1$ many choices of
 A countable $X \preccurlyeq H(\omega_3)$ and its collapse $M$. Upper line: the ordinals of $H(\omega_3)$, with the ordinals of $X$ as thick parts and dots. $X$ contains all ordinals below $\delta_X$, and no ordinal from $\delta_X$ up to $\omega_1$. Lower line: the ordinals of $M$. The gaps are closed, $\omega_1$ goes to $\delta_X$, and $\omega_2$ goes to the order type of $X \cap \omega_2$.
 :::
 
-In @fig:absm-collapse the ordinals of $X$ near $\omega_1$ are $\omega_1, \omega_1 + 1, \dots$ and all $\omega_1 + \beta$ with $\beta < \delta_X$. They go to $\delta_X, \delta_X + 1, \dots$ and $\delta_X + \beta$. So the ordinal $\omega_1 + \omega_1 \in X$ goes to $\delta_X + \delta_X$. The model $M$ is a small copy of a large set. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
+In @fig:absm-collapse the ordinals of $X$ near $\omega_1$ are $\omega_1, \omega_1 + 1, \dots$ and all $\omega_1 + \beta$ with $\beta < \delta_X$. They go to $\delta_X, \delta_X + 1, \dots$ and $\delta_X + \beta$. So the ordinal $\omega_1 + \omega_1 \in X$ goes to $\delta_X + \delta_X$. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
 
-## Two uses
+## How the submodels are used
 
-*A club contains the point $\delta_X$.* Let $C \in X$ be a club in $\omega_1$. We show that $\delta_X \in C$. For each $\beta < \delta_X$ we have $\beta \in X$, and $H(\theta)$ satisfies "there is $\gamma \in C$ with $\gamma \ge \beta$". So there is such a $\gamma$ in $X$, and $\beta \le \gamma < \delta_X$. So $C$ is unbounded in $\delta_X$. As $C$ is closed, $\delta_X \in C$. Notice that we proved this with no work on $C$ itself. If $X$ contains countably many clubs $C_0, C_1, \dots$, then $\delta_X$ is in all of them. This gives a new proof that their intersection is not empty (@thm:club-club-filter).
+::: example ex:absm-submodel-club (A club contains $\delta_X$)
+Let $C$ be a club in $\omega_1$, and let $X \preccurlyeq H(\omega_2)$ be countable with $C \in X$. We show that $\delta_X \in C$. For each $\beta < \delta_X$ we have $\beta \in X$, and $H(\omega_2)$ satisfies "there is $\gamma \in C$ with $\gamma \ge \beta$". So there is such a $\gamma$ in $X$, and $\beta \le \gamma < \delta_X$. So $C$ is unbounded in $\delta_X$. As $C$ is closed, $\delta_X \in C$.
 
-*A set of pairs is thinned out.* The next example shows how a proof by a submodel goes. Its general form is the $\Delta$-system lemma of Chapter 6.
-
-::: example ex:absm-submodel-proof (Uncountably many finite sets)
-Let $A$ be an uncountable set of subsets of $\omega_1$ with two elements. We show that there is an uncountable $B \subseteq A$ and a set $r$ with $a \cap b = r$ for all $a \ne b$ in $B$. So the elements of $B$ meet in the same set $r$, with 0 elements or 1 element.
-
-Take a countable $X \preccurlyeq H(\omega_2)$ with $A \in X$, and let $\delta = X \cap \omega_1$. Since $A$ is uncountable and $X$ is countable, there is $a \in A$ with $a \notin X$. Let $r = a \cap \delta$. If both elements of $a$ were below $\delta$, they would be in $X$, and $a$ would be in $X$. So $r$ has at most one element. Also $r \in X$, as it is a finite subset of $X$. For each $\beta < \delta$ the set $a$ shows that this is true in $H(\omega_2)$:
-
-> there is $a' \in A$ with $r \subseteq a'$ and all elements of $a' \setminus r$ above $\beta$, and $a' \ne r$.
-
-The parameters $A$, $r$, $\beta$ are in $X$. So "for each $\beta < \omega_1$ there is such an $a'$" is true in $X$: each $\beta$ in $X \cap \omega_1$ has one in $H(\omega_2)$, and then also in $X$. By elementarity it is true in $H(\omega_2)$ for all $\beta < \omega_1$. Now choose $a_\alpha \in A$ by recursion on $\alpha < \omega_1$. Take $a_\alpha \supseteq r$ with all elements of $a_\alpha \setminus r$ above all elements of the sets $a_\gamma$ with $\gamma < \alpha$. Then $B = \{a_\alpha : \alpha < \omega_1\}$ has the property.
-
-We never chose the set $r$. The one set $a$ outside $X$ showed it to us.
+If $X$ contains countably many clubs $C_0, C_1, \dots$, then $\delta_X$ is in all of them. This gives a new proof that their intersection is not empty (@thm:club-club-filter).
 :::
 
-The method has three steps in each proof. Put the given objects into $X$. Look at one object outside $X$, or at the ordinal $\delta_X$. Then say what $X$ knows about it, and use elementarity to go back to $H(\theta)$.
+The method has three steps. Put the given objects into $X$. Look at one object outside $X$, or at the ordinal $\delta_X$. Then say what $X$ knows about it, and use elementarity to go back to $H(\theta)$. The $\Delta$-system lemma of Chapter 6 has a proof of this kind.
 
-## Which $\theta$?
-
-The set $H(\theta)$ must be so large that it contains the objects of the proof, and that it is right about them. For the statement "$C$ is a club in $\omega_1$", $\theta = \omega_2$ is enough: $C$, $\omega_1$ and all countable ordinals are in $H(\omega_2)$, and the statement is $\Delta_0$ with these parameters. For the statement "$\kappa$ is a cardinal", $H(\kappa^+)$ is enough. All functions between ordinals below $\kappa^+$ are elements of $H(\kappa^+)$. For a statement about $\mathcal{P}(\kappa)$ we need $\theta > 2^\kappa$. A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
-
-One statement is never available: we cannot put $H(\theta)$ into $X$, as $H(\theta) \notin H(\theta)$. For this reason a proof can need two cardinals $\theta < \theta'$ with $H(\theta) \in H(\theta')$.
+The set $H(\theta)$ must be so large that it contains the objects of the proof, and that it is right about them. For clubs in $\omega_1$, $\theta = \omega_2$ is enough. For a statement about $\mathcal{P}(\kappa)$ we need $\theta > 2^\kappa$. A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
 
 ::: check chk:absm-elementary-submodels
 1. Let $X \preccurlyeq H(\omega_2)$ be countable. Is $\delta_X \in X$? Is $\mathcal{P}(\omega) \in X$?

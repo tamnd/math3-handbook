@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-The first section asked what 16 sets know. A program can answer such questions, since a finite transitive set is a finite table. This section gives the sets numbers, evaluates formulas in them, and tests each axiom.
+A program can find out what 16 sets know. This section gives the sets numbers, evaluates formulas in them, and tests each axiom.
 
 ## Sets as numbers
 
@@ -14,7 +14,7 @@ and the codes 0 to 15 are the 16 elements of $V_4$. So $V_4$ has the code $2^{16
 The 16 elements of $V_4$ by their codes, in rows by rank. An arrow goes from $m$ to $n$ if the set with code $m$ is an element of the set with code $n$. There are 32 arrows, and each goes to a higher row.
 :::
 
-The arrows say why each transitive set of codes is easy to find. A set $M$ of codes is transitive if with each point $M$ contains all the points from which an arrow goes to it. In terms of codes, $M$ is itself a number: the bits of $M$ are its elements. The program goes through all numbers below $2^{16}$.
+A set $M$ of codes is transitive if with each point $M$ contains all the points from which an arrow goes to it. $M$ is itself given by a number, and the bits of this number are the elements of $M$. The program goes through all numbers below $2^{16}$.
 
 ```go file=examples/F9/models/models.go region=transitive
 var ts []uint64
@@ -35,8 +35,6 @@ Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$ only 4131
 
 ## An evaluator for formulas
 
-A formula is a tree, as in @fig:absm-relativization. To evaluate it in $M$, the program walks through the tree and keeps a table $a$ with the values of the variables.
-
 ::: algorithm alg:absm-evaluate (Truth of a formula in a finite set)
 Input: a finite transitive set $M$, a formula $\varphi$, and a table $a$ with a value in $M$ for each free variable of $\varphi$. Output: the truth value of $\varphi^M$ at $a$.
 
@@ -49,7 +47,7 @@ Input: a finite transitive set $M$, a formula $\varphi$, and a table $a$ with a 
 5. Stop with the answer false.
 :::
 
-The other connectives and $\forall$ are abbreviations. The algorithm stops, since $M$ is finite and $\psi$ is shorter than $\varphi$. In the program, `m` is the code of $M$.
+The other connectives and $\forall$ are abbreviations. In the program, `m` is the code of $M$.
 
 ```go file=examples/F9/models/models.go region=evaluate
 switch g := f.(type) {
@@ -113,7 +111,7 @@ So for finite sets only separation, union and choice remain interesting. The tab
 | $V_3$ | 15 | $\bullet$ | $\bullet$ | - | - |
 | $V_4$ | 65535 | $\bullet$ | $\bullet$ | - | - |
 
-In $\{0, 1, 2\}$ separation is false, since the subset $\{1\}$ of $2$ is missing. Choice is true there. The only sets of nonempty sets in this $M$ are $0$, and $0$ has the empty choice function. The element $1 = \{0\}$ contains the empty set, and so does $2$. In $\{0, 1, \{1\}\}$ choice is false: the family $\{1\}$ needs the choice function $\{(1, 0)\}$. The columns of the table for all the 4130 nonempty transitive subsets of $V_4$ show the same. Separation is true in 91 of them, and union in 4126.
+In $\{0, 1, 2\}$ separation is false, since the subset $\{1\}$ of $2$ is missing. Choice is true there. The only sets of nonempty sets in this $M$ are $0$, and $0$ has the empty choice function. The element $1 = \{0\}$ contains the empty set, and so does $2$. In $\{0, 1, \{1\}\}$ choice is false: the family $\{1\}$ needs the choice function $\{(1, 0)\}$. Of the 4130 nonempty transitive subsets of $V_4$, separation is true in 91, and union in 4126.
 
 The program tests separation with part 2 of the proposition.
 
@@ -128,7 +126,7 @@ for _, x := range hfset.Members(m) {
 return true // the empty set is in m, since m is transitive
 ```
 
-No finite set is a model of pairing. So the program will never find a model of the axioms that forcing needs. Its use is a different one: it shows on small sets how truth depends on the world in which the quantifiers live. In Chapter 2 the same codes return as the first stages of the constructible hierarchy, and in Chapter 4 as finite posets with their dense sets.
+No finite set is a model of pairing. So the program will never find a model of the axioms that forcing needs. But it shows on small sets how truth depends on the world in which the quantifiers live.
 
 ::: check chk:absm-computing
 1. Which set has the code 9? Is it transitive?

@@ -16,11 +16,11 @@ The stages $V_0$ to $V_4$ as rows of dots. Each row contains the row below it, a
 
 *Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal. A person in $V_4$ can tell the 16 sets apart by looking at their elements.
 
-*Foundation is true in $V_4$.* Each nonempty set among the 16 has an element with which it has no element in common, and this element is in $V_4$.
+*Foundation is true in $V_4$.* Each nonempty set among the 16 has an element that is disjoint from it, and this element is in $V_4$.
 
 *Pairing is false in $V_4$.* The axiom asks for a set $c$ with $a \in c$ and $b \in c$, for any two sets $a$ and $b$. Let us count. There are $16 \cdot 15 / 2 = 120$ pairs $\{a, b\}$ with $a \ne b$, and 16 sets $\{a, a\} = \{a\}$. This makes 136 sets. Which of them are elements of $V_4$? The set $\{a, b\}$ is an element of $V_4$ exactly when $a$ and $b$ are in $V_3$. Since $V_3$ has 4 elements, there are $6 + 4 = 10$ such sets. The other 126 pairs are outside. A person in $V_4$ sees the sets $V_3$ and $\{V_2\}$ and finds no set that contains both.
 
-So the person believes extensionality and foundation, and does not believe pairing. The sentence did not change, but the world did. Pairing is true in $\mathbf{V}$, and it is false in $V_4$, since "there is a set $c$" now means "there is a set $c$ among the 16".
+So pairing is true in $\mathbf{V}$ and false in $V_4$. The sentence is the same, but "there is a set $c$" now means "there is a set $c$ among the 16".
 
 ::: check chk:absm-opening
 1. How many of the pairs $\{a, b\}$ with $a, b \in V_3$ are elements of $V_3$? Count the pairs with $a = b$ too.
@@ -30,19 +30,10 @@ So the person believes extensionality and foundation, and does not believe pairi
 
 ## The large question
 
-The 16 sets are too few for mathematics. Now take a set $M$ that is countable and transitive, and in which many axioms of ZFC are true. Section 1.7 proves that for each finite list of the axioms such a set exists. So $M$ can satisfy all the axioms that a mathematician uses in a whole life. A person who lives in $M$ does algebra and analysis there. The person proves the theorem of Cantor: the real line is not countable.
+The 16 sets are too few for mathematics. Now take a set $M$ that is countable and transitive, and in which many axioms of ZFC are true. Section 1.7 proves that for each finite list of the axioms such a set exists. A person who lives in $M$ does algebra and analysis there, and proves the theorem of Cantor: the real line is not countable.
 
 But $M$ is countable. So it contains only countably many real numbers, and from outside we can write them in one list $r_0, r_1, r_2, \dots$ The person in $M$ claims that no such list exists. Both of us are right. The words "there is no list" mean for the person that no list is an element of $M$. And our list is not in $M$.
 
 What else does $M$ not know? At least one real number is missing in $M$, since we can apply Cantor's diagonal to our list. The set that $M$ calls "the set of all subsets of $\omega$" is not the true one, and the ordinal that $M$ calls $\omega_1$ is countable. But $M$ is not wrong about everything. It has the correct number $\omega$, the correct sum of two ordinals, and the correct answer to the question if a given relation is a well-order.
 
-This chapter finds the line between the two kinds of notions. It is the first tool of the book. In Chapters 4 to 6 we add a new real number to such a set $M$ and get a larger model $M[G]$. Then we must know at each step which statements about the elements of $M$ stay true.
-
-The chapter works with four questions.
-
-1. What does "true in $M$" mean, and what does it prove about consistency? (Section 1.2)
-2. When is an axiom true in a transitive class? (Section 1.3)
-3. Which notions keep their meaning in a transitive model? (Sections 1.4 and 1.5)
-4. Where do models come from? (Sections 1.6 to 1.8)
-
-Section 1.9 gives the questions of this section to a computer.
+This chapter finds the line between the two kinds of notions. In Chapters 4 to 6 we add a new real number to such a set $M$ and get a larger model $M[G]$. Then we must know at each step which statements about the elements of $M$ stay true.
