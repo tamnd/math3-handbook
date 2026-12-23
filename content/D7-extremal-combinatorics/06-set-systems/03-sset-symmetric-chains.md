@@ -85,5 +85,5 @@ The ball must be open. Let all $v_i$ be the same unit vector $u$, with $n = 2m +
 ::: check chk:sset-symmetric-chains
 1. How many symmetric chains does a decomposition for $n = 6$ have, and what are their lengths?
 2. Why does @eq:sset-two-chains put $A_{n-r} \cup \{x\}$ at the end of the first sequence, and not at the end of the second one?
-3. Real numbers $x_1, \dots, x_n$ with $\lvert x_i \rvert \ge 1$ may be negative. For how many choices of signs can $\pm x_1 \pm \dots \pm x_n$ lie in an open interval of length 2?
+3. Real numbers $x_1, \dots, x_n$ with $\lvert x_i \rvert \ge 1$ may be negative. For at most how many choices of signs can $\pm x_1 \pm \dots \pm x_n$ lie in an open interval of length 2?
 :::

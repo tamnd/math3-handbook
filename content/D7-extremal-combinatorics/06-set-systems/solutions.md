@@ -110,7 +110,7 @@ The stars of the $2k$ elements are different, so $2k$ of the families are stars.
 ::: solution exr:sset-any-size
 1. The $2^n$ subsets form $2^{n-1}$ couples of complements. Complements are disjoint, so $\mathcal{F}$ contains at most one set of each couple.
 2. Suppose that neither $A$ nor $B = [n] \setminus A$ is in $\mathcal{F}$. First let both be nonempty. Since $A$ cannot be added, there is a member $C$ with $C \cap A = \emptyset$, so $C \subseteq B$. In the same way there is a member $D \subseteq A$. Then $C \cap D = \emptyset$, a contradiction. Now let $A = \emptyset$ and $B = [n]$. The set $[n]$ meets every nonempty set, so it could be added, a contradiction. So $\mathcal{F}$ contains one set of each couple.
-3. The triangle $12, 13, 23$ has 3 members. A pair $\{x, y\}$ that is not in the triangle has at most one element in $\{1, 2, 3\}$, and it is disjoint from the pair without this element. So no pair can be added. But the star has 4 members. The proof of Part 2 fails because the complement of a 2-set in $[5]$ is not a 2-set.
+3. The triangle $12, 13, 23$ has 3 members. A pair $\{x, y\}$ that is not in the triangle has at most one element in $\{1, 2, 3\}$. So it is disjoint from one of the three pairs of the triangle, and it cannot be added. But the star has 4 members. The proof of Part 2 fails because the complement of a 2-set in $[5]$ is not a 2-set.
 :::
 
 ::: solution exr:sset-two-families
@@ -127,7 +127,7 @@ The stars of the $2k$ elements are different, so $2k$ of the families are stars.
 ::: solution exr:sset-cube-equality
 Take a direction $x \in [n]$. Let $a \ge b$ be the numbers of members of $\mathcal{A}$ on the two sides, without $x$ and with $x$ or the other way around. The proof of @thm:sset-edge-isoperimetry works for each direction, so equality gives $g(b) = 0$. The function $g$ is strictly concave between 0 and $a$, so it is positive between these two points. So $b = 0$ or $b = a$.
 
-If $b = a$, equality also says that there are $b$ edges in the direction $x$. So each vertex on one side has its neighbor on the other side in $\mathcal{A}$.
+If $b = a$, equality also says that there are $b$ edges in the direction $x$. So for each vertex of $\mathcal{A}$ the neighbor in the direction $x$ is also in $\mathcal{A}$.
 
 Let $Z$ be the set of the directions with $b = a$. For $x \notin Z$ all members contain $x$, or no member contains $x$. For $x \in Z$ we can add or remove $x$ in each member and stay in $\mathcal{A}$. Let $B$ be the set of the elements $x \notin Z$ that lie in all members, and let $C = B \cup Z$. Each member $A$ satisfies $B \subseteq A \subseteq C$. From one member we reach all sets between $B$ and $C$ by changes at elements of $Z$.
 :::
