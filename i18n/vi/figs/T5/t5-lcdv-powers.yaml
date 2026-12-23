@@ -1,0 +1,6 @@
+# The labels of figs/T5/t5-lcdv-powers.py in Vietnamese.
+'$v\text{ even}$': '$v\text{ chẵn}$'
+'$v\text{ odd}$': '$v\text{ lẻ}$'
+'$\text{level }1$': '$\text{mức }1$'
+'$\text{level }2$': '$\text{mức }2$'
+'$\text{level} \geq 3$': '$\text{mức} \geq 3$'
