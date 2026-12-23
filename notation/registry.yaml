@@ -2933,6 +2933,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: N12/08-essential-spectrum
+        meaning: the discriminant of a periodic Jacobi operator, the trace of the monodromy over one period, as Delta(E)
       - meaning: the discriminant Delta(f) of a polynomial f
         scope: A5/10-computing-galois-groups
       - meaning: the character space of a commutative Banach algebra A
@@ -5301,6 +5303,8 @@ symbols:
     concept: heawood-number
     volume: D3
     local:
+      - scope: N12/08-essential-spectrum
+        meaning: the p x p matrix of a periodic Jacobi operator at the quasi-momentum theta, as H(theta)
       - scope: N12/07-perturbation-theory
         meaning: the anharmonic oscillator -d^2/dx^2 + x^2 + beta x^4, as H(beta)
       - scope: G8/08-cartan-hadamard-theorem
