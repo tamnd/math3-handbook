@@ -58,6 +58,6 @@ def picture(*cs):
         c.path([(XR[0], YR[0]), (XR[1], YR[0]), (XR[1], YR[1]), (XR[0], YR[1])], closed=True, color="muted", width=0.4)
         c.path(clip(p, d), color="accent", width=4.0 if same_l else 1.3, layer=1)
         c.path(clip(P0, D0), color="ink", width=1.0, layer=2)
-        c.point(tuple(p), color="accent", r=4.2 if same_p else 2.4)
+        c.point(tuple(p), color="accent", r=4.2 if same_p else 3.2)
         c.point(tuple(P0), color="ink", r=2.2)
         c.caption = f"${name}$, dimension ${dim}$"

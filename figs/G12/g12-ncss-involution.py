@@ -49,6 +49,6 @@ def picture(c):
     c.path([(0, 0, -TOP - 0.38), (0, 0, -TOP - 0.75)], color="ink", width=1.2)
     c.point((0, 0, 0), r=2.0)
     c.label((0, 0, TOP + 0.65), r"\mathfrak{k}", pos="right", gap=5)
-    c.label((S, -S, 0), r"\mathfrak{p}", pos="below", gap=5)
+    c.label((S, S, 0), r"\mathfrak{p}", pos="below", gap=9)
     a = math.radians(30)
     c.label((TOP * math.cos(a), TOP * math.sin(a), TOP), r"\kappa = 0", pos="right", gap=6)

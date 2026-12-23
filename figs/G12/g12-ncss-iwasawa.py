@@ -25,7 +25,7 @@ def dist(z, w):
 
 
 X, TOP = 2.2, 3.0
-RADII = (0.35, 0.7, 1.05)
+RADII = (0.5, 0.8, 1.1)
 for r in RADII:
     for t in np.linspace(0, 3, 13):
         z = act(k(t), 1j * math.exp(r))
@@ -58,5 +58,5 @@ def picture(a, b, c):
         c.arrow((0.9, y), (1.15, y), color="accent", width=1.0)
     for x in (a, c):
         x.point((0, 1), color="ink", r=2.0)
-        x.label((0, 1), "i", pos="below", gap=3)
+        x.label((0, 1), "i", pos="right" if x is a else "below", gap=3)
     a.caption, b.caption, c.caption = "$K$", "$A$", "$N$"

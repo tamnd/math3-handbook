@@ -74,7 +74,7 @@ def sector(r, a, b):
     return [(0, 0)] + [(r * math.cos(x), r * math.sin(x)) for x in t]
 
 
-@figure("g12-ncss-restricted", size=(FULL, 2.3), panels=3, ratios=(1.0, 1.15, 1.0), share=False, alt=ALT)
+@figure("g12-ncss-restricted", size=(FULL, 2.6), panels=3, ratios=(1.0, 0.95, 1.15), share=False, alt=ALT)
 def picture(a, b, c):
     a.polygon(sector(1.6, 30, 90), fill=tint("accent", 0.8), color=None, layer=0)
     for v, m in SL3.items():

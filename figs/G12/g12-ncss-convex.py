@@ -81,4 +81,4 @@ def picture(c):
         c.path([(x - e, y - s * e), (x + e, y + s * e)], color="ink", width=1.2, layer=5)
     for p in DOTS:
         c.point(tuple(p), color="ink", r=2.1)
-    c.caption = r"levels $2.4$, $\frac83$, $3.5$, $5$, $8$, $14$"
+    c.text((0, -1), r"levels $2.4$, $\frac83$, $3.5$, $5$, $8$, $14$", pos="below", gap=7)
