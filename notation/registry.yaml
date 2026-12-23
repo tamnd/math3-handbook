@@ -15241,11 +15241,7 @@ symbols:
     concept: forcing-poset
     volume: F9
   - latex: '\operatorname{Fn}(., ., .)'
-    meaning: the functions with fewer than \kappa elements from a part of I to J, as \operatorname{Fn}(I, J, \kappa)
-    concept: forcing-poset
-    volume: F9
-  - latex: '\operatorname{Fn}(., .)'
-    meaning: the finite functions from a part of I to J, as \operatorname{Fn}(I, J)
+    meaning: the functions with fewer than \kappa elements from a part of I to J, as \operatorname{Fn}(I, J, \kappa); \operatorname{Fn}(I, J) has the finite ones
     concept: forcing-poset
     volume: F9
   - latex: 'B^+'

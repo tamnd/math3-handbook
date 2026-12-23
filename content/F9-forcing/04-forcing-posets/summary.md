@@ -18,8 +18,7 @@ title: Summary
 | --- | --- | --- |
 | $\mathbb{P}$ | a forcing poset with the order $\le$ and the largest element $\mathbb{1}$ | @sec:fpos-posets |
 | $p \perp q$ | $p$ and $q$ are incompatible | @sec:fpos-posets |
-| $\operatorname{Fn}(I, J, \kappa)$ | the functions with fewer than $\kappa$ elements from a part of $I$ to $J$ | @sec:fpos-posets |
-| $\operatorname{Fn}(I, J)$ | the finite functions from a part of $I$ to $J$ | @sec:fpos-posets |
+| $\operatorname{Fn}(I, J, \kappa)$ | the functions with fewer than $\kappa$ elements from a part of $I$ to $J$; $\operatorname{Fn}(I, J)$ has the finite ones | @sec:fpos-posets |
 | $\mathord{\downarrow} D$ | the conditions below some element of $D$ | @sec:fpos-posets |
 | $N_p$ | the set of the $x \in 2^\omega$ with $p \subseteq x$ | @sec:fpos-baire |
 | $B^+$ | the nonzero elements of the Boolean algebra $B$ | @sec:fpos-completion |
