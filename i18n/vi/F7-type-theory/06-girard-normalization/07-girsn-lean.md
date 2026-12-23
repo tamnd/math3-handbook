@@ -29,7 +29,7 @@ theorem sn_candidate : Candidate Step Neutral (SN Step) where
   cr3 := fun _ _ k => .intro k
 ```
 
-Giao của @prop:girsn-forall là mệnh đề cho $\forall X.A$ của @def:girsn-interpretation, với `F R` là diễn giải của $A$ khi $X$ được đọc là `R`:
+Giao của @prop:girsn-forall là mục cho $\forall X.A$ của @def:girsn-interpretation, với `F R` là diễn giải của $A$ khi $X$ được đọc là `R`:
 
 ```lean
 def Inter (F : (T → Prop) → T → Prop) : T → Prop :=

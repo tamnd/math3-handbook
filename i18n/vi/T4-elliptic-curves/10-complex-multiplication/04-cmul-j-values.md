@@ -128,7 +128,7 @@ Các nghiệm $\tau_f$ của 13 dạng rút gọn với $h(D) = 1$, trong miền
 :::
 
 ::: figure fig:cmul-j-values {fig=t4-cmul-j-values width=0.85}
-Các giá trị $|j((1 + \sqrt{-d})/2)|$ với bảy số lẻ $d = 7, 11, 19, 27, 43, 67, 163$ có $h(-d) = 1$ (các chấm), trên thang logarit theo $\sqrt d$, cùng với đường cong $e^{\pi\sqrt d}$ (nét liền). Mỗi giá trị j này đều âm. Tỉ số $|j|/e^{\pi\sqrt d}$ vào khoảng $0.83$ với $d = 7$, và khác 1 chưa tới $10^{-14}$ với $d = 163$. Trường hợp $d = 3$, với $j = 0$, bị bỏ qua.
+Các giá trị $|j((1 + \sqrt{-d})/2)|$ với bảy số lẻ $d = 7, 11, 19, 27, 43, 67, 163$ có $h(-d) = 1$ (các chấm), trên thang lôgarit theo $\sqrt d$, cùng với đường cong $e^{\pi\sqrt d}$ (nét liền). Mỗi giá trị j này đều âm. Tỉ số $|j|/e^{\pi\sqrt d}$ vào khoảng $0.83$ với $d = 7$, và khác 1 chưa tới $10^{-14}$ với $d = 163$. Trường hợp $d = 3$, với $j = 0$, bị bỏ qua.
 :::
 
 ::: check chk:cmul-j-values

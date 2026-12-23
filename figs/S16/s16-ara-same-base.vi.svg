@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.55pt" height="108.28pt" viewBox="0 0 333.55 108.28">
 <!-- figure s16-ara-same-base from figs/S16/s16-ara-basics.py, function same_base; fig:ara-same-base -->
-<metadata id="m3-figure">{"name": "s16-ara-same-base", "source": "figs/S16/s16-ara-basics.py", "function": "same_base", "labels": ["fig:ara-same-base"], "sha256": "3493543f680edb07c65bef3eefc33058f883fb65090914c6f4cb4982cdc487cf"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-same-base", "source": "figs/S16/s16-ara-basics.py", "function": "same_base", "labels": ["fig:ara-same-base"], "sha256": "02b9227f5cbe555417e830e48a9b99dabfda2b5e5b31c6e2ea76bba63b89e1dd", "alt": "(a) AB và, ở phía trên, đường thẳng m đi qua P, Q và R; các tam giác ABP, ABQ và ABR có ba màu. (b) Tứ giác ABCD, AB kéo dài đến E, các đoạn nét đứt BD và CE, và AED được tô màu. Nhãn: CE song song với BD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

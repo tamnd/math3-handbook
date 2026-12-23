@@ -1,7 +1,7 @@
 ---
 title: "Phép nổ tại một điểm của mặt phẳng"
 source: content/G7-algebraic-varieties/09-blowing-up/02-blw-point.md
-source_hash: "7dc51772"
+source_hash: "e262ce51"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Phép nổ mặt phẳng thực tại một điểm. Mỗi đường thẳng đi
 
 Các cặp trong $B$ với $q \ne 0$ là đồ thị của ánh xạ $q \mapsto [x(q) : y(q)]$, tức là phép chiếu từ gốc tọa độ. Cách làm này dùng được cho mọi đa tạp.
 
-::: definition def:blw-variety (Phép nổ một đa tạp tại một điểm)
+::: definition def:blw-variety (Phép nổ một đa tạp tại một điểm) {lean="none: Mathlib has no projection from a point and no products of quasi-projective varieties, so the blow-up of a variety at a point has no statement there"}
 Cho $X \subseteq \mathbb{P}^n$ là một đa tạp tựa xạ ảnh, $p \in X$, và gọi $\pi_p$ là phép chiếu từ $p$ (@def:vdim-projection). *Phép nổ $X$ tại $p$* là bao đóng $\widetilde{X}$ của đồ thị
 $$ \{ (q, \pi_p(q)) : q \in X, \ q \ne p \} \subseteq X \times \mathbb{P}^{n - 1} $$
 trong $X \times \mathbb{P}^{n - 1}$, cùng với phép chiếu thứ nhất $\sigma : \widetilde{X} \to X$. Tập $E = \sigma^{-1}(p)$ là *tập ngoại lệ*, và nó là đường cong ngoại lệ nếu nó là một đường cong.
@@ -56,7 +56,7 @@ Nếu $X$ xạ ảnh thì $\widetilde{X}$ xạ ảnh, vì nó là một tập co
 
 Định nghĩa này dùng phép nhúng của $X$. Trên một mặt trơn chỉ có hai hàm là quan trọng, và mọi cách chọn các tham số địa phương đều cho cùng một kết quả.
 
-::: proposition prop:blw-local (Phép nổ tại một điểm trơn của một mặt)
+::: proposition prop:blw-local (Phép nổ tại một điểm trơn của một mặt) {lean="none: Mathlib has no local parameters at a point of a variety as regular functions, so the local form of the blow-up has no statement there"}
 Cho $X$ là một đa tạp tựa xạ ảnh và $p$ là một điểm trơn của $X$ với $\dim_p X = 2$. Cho $s, t$ là các tham số địa phương tại $p$. Khi đó $p$ có một lân cận mở $U$ mà trên đó $s$ và $t$ chính quy, với $p$ là không điểm chung duy nhất của chúng, và có một đẳng cấu trên $U$
 $$ \sigma^{-1}(U) \;\cong\; U_{s, t} = \{ (q, [a : b]) \in U \times \mathbb{P}^1 : s(q)\,b = t(q)\,a \} . $$ {#eq:blw-local}
 Vậy $E$ đẳng cấu với $\mathbb{P}^1$. Mọi điểm của $E$ đều trơn trên $\widetilde{X}$. Tại điểm $(p, [1 : c])$ các hàm $s$ và $t/s - c$ là các tham số địa phương, và $E$ có phương trình $s = 0$ ở đó.
@@ -78,7 +78,7 @@ cho các vectơ cột $w$ có độ dài $2$ và $v$ có độ dài $n$, sai kh�
 
 Vậy gần $E$ phép nổ trông giống như phép nổ mặt phẳng, với $s$ và $t$ thay cho $x$ và $y$. Một đẳng cấu giữa các mặt gần $p$ cho một đẳng cấu giữa các phép nổ gần $E$. Ta gọi một điểm của $E$ là một *hướng* tại $p$.
 
-::: corollary cor:blw-smooth-surface (Có thể lặp lại phép nổ)
+::: corollary cor:blw-smooth-surface (Có thể lặp lại phép nổ) {lean="none: Mathlib has no blow-up of a variety and no smooth projective surfaces, so this corollary has no statement there"}
 Cho $X$ là một mặt xạ ảnh trơn bất khả quy và $p \in X$. Khi đó $\widetilde{X}$ là một mặt xạ ảnh trơn bất khả quy. Nếu mọi điểm của $X$ có một lân cận đẳng cấu với một tập con mở của $\mathbb{A}^2$ thì $\widetilde{X}$ cũng có tính chất này.
 :::
 

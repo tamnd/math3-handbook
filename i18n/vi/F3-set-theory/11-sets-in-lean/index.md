@@ -9,7 +9,7 @@ reviewed_by: ""
 Mỗi chương của tập sách này kết thúc bằng một mục về Lean. Chương này gom các mục đó lại và giải thích nền tảng nằm bên dưới chúng. Lean không được xây dựng trên ZFC. Các đối tượng của nó là các hạng thức, và mỗi hạng thức có một kiểu. Vì vậy các câu hỏi của tập sách này, về tập hợp, về kích thước và về thứ tự tốt, mang bốn dạng khác nhau trong Lean, và @fig:stl-opening cho thấy chúng.
 
 ::: figure fig:stl-opening {fig=f3-stl-opening width=0.95}
-Bốn cách của chương này để nói về kích thước trong Lean. Một `Set α` là một vị từ trên một kiểu. Một `Cardinal` là một kiểu sai khác một tương đương, một `Ordinal` là một thứ tự tốt sai khác một đẳng cấu, và một `ZFSet` là một tiền tập hợp sai khác một đẳng thức mở rộng.
+Bốn cách của chương này để nói về kích thước trong Lean. Một `Set α` là một vị từ trên một kiểu. Một `Cardinal` là một kiểu sai khác một tương đương, một `Ordinal` là một thứ tự tốt sai khác một đẳng cấu, và một `ZFSet` là một tiền tập hợp sai khác một đẳng thức ngoại diên.
 :::
 
 Mục 11.1 giải thích `Set α`, kiểu các vị từ trên một kiểu, và nó khác một tập của ZFC như thế nào. Mục 11.2 và 11.3 dựng các bản số và các số thứ tự như các thương, và chúng gặp các vũ trụ của Lean. Mục 11.4 nói về tiên đề chọn, một tiên đề của Lean. Mục 11.5 dựng `ZFSet`, một mô hình của ZFC bên trong Lean. Mục 11.6 chứng minh lại cột mốc của tập sách này trong Lean, và Mục 11.7 so sánh các lớp của ZFC với các vũ trụ của Lean.

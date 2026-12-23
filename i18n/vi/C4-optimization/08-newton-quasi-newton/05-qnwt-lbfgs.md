@@ -75,7 +75,7 @@ L-BFGS với $m = 30$ lưu $2mn = 600\,000$ số, so với $10^8$ cho ma trận 
 L-BFGS là phương pháp mặc định cho các bài toán trơn cỡ vừa và lớn. Nó chỉ cần $f$ và $\nabla f$, tốn $O(mn)$ mỗi bước, và điều chỉnh bước của nó bằng tìm kiếm theo đường. Phương pháp Nesterov (@alg:nest-agd) cần hằng số $L$ và không có tìm kiếm theo đường. Với L-BFGS chỉ có hội tụ tuyến tính được chứng minh [@liu1989], nhưng trong thực hành nó thường nhanh hơn nhiều (@fig:qnwt-rates). Nó có thể thất bại với $f$ không trơn và với các bài toán có điều kiện xấu.
 
 ::: figure fig:qnwt-rates {fig=c4-qnwt-rates width=0.8}
-Chuẩn $\lVert \nabla f(x_k) \rVert$ theo $k$ trên hàm Rosenbrock từ $(-1.2, 1)$, trên thang logarit. Phương pháp Newton tắt dần đạt $10^{-8}$ sau $21$ bước, BFGS sau $33$ và L-BFGS với $m = 5$ sau $36$. Phương pháp hạ gradient vẫn ở trên $10^{-2}$ cho đến bước $2435$.
+Chuẩn $\lVert \nabla f(x_k) \rVert$ theo $k$ trên hàm Rosenbrock từ $(-1.2, 1)$, trên thang lôgarit. Phương pháp Newton tắt dần đạt $10^{-8}$ sau $21$ bước, BFGS sau $33$ và L-BFGS với $m = 5$ sau $36$. Phương pháp hạ gradient vẫn ở trên $10^{-2}$ cho đến bước $2435$.
 :::
 
 ::: check chk:qnwt-lbfgs

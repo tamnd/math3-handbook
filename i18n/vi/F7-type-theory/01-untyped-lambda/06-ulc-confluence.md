@@ -1,7 +1,7 @@
 ---
 title: Tính hợp lưu
 source: content/F7-type-theory/01-untyped-lambda/06-ulc-confluence.md
-source_hash: "0c9cccc2"
+source_hash: "0f2d45ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Quy tắc 3 cho $(\lambda x.M) N$ giữ lại redex, và quy tắc 4 co nó. M�
 ::: proof
 1. Bằng quy nạp theo kích thước của $M$, với các quy tắc 1, 2 và 3.
 2. Với khẳng định thứ nhất, quy nạp theo bước $M \to_\beta N$. Một bước ở gốc là quy tắc 4 với $M \Rightarrow M$ và $N \Rightarrow N$ từ phần 1. Một bước bên trong một hạng thức là quy tắc 2 hoặc 3, với phần 1 cho phần không thay đổi. Với khẳng định thứ hai, quy nạp theo các quy tắc của $\Rightarrow$. Trong quy tắc 4, giả thiết quy nạp cho $M \twoheadrightarrow_\beta M'$ và $N \twoheadrightarrow_\beta N'$, nên $(\lambda x.M) N \twoheadrightarrow_\beta (\lambda x.M') N' \to_\beta M'[x := N']$. Các quy tắc khác tương tự.
-3. Bằng quy nạp theo các quy tắc của $M \Rightarrow M'$, với bổ đề thế @thm:ulc-substitution-lemma trong trường hợp của quy tắc 4. @exr:ulc-triangle-proof yêu cầu các chi tiết.
+3. Bằng quy nạp theo các quy tắc của $M \Rightarrow M'$, với bổ đề thế (@thm:ulc-substitution-lemma) trong trường hợp của quy tắc 4. @exr:ulc-triangle-proof yêu cầu các chi tiết.
 :::
 
 ::: lean lem:ulc-parallel
@@ -97,7 +97,7 @@ Một kết quả rút gọn song song của một hạng thức là đặc bi�
 
 ::: definition def:ulc-development (Khai triển đầy đủ)
 **Khai triển đầy đủ** $M^*$ của một hạng thức $M$ được định nghĩa bằng đệ quy theo $M$:
-$$ x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \qquad ((\lambda x.M) N)^* = M^*[x := N^*], \qquad (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. $$
+$$ \begin{gathered} x^* = x, \qquad (\lambda x.M)^* = \lambda x.M^*, \\ ((\lambda x.M) N)^* = M^*[x := N^*], \\ (M N)^* = M^* N^* \text{ nếu } M \text{ không phải là một phép } \lambda\text{-trừu tượng hóa}. \end{gathered} $$
 :::
 
 ::: lean def:ulc-development

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.98pt" height="161.15pt" viewBox="0 0 372.98 161.15">
 <!-- figure s8-iro-taxi from figs/S8/s8-iro-rules.py, function fares; fig:iro-taxi -->
-<metadata id="m3-figure">{"name": "s8-iro-taxi", "source": "figs/S8/s8-iro-rules.py", "function": "fares", "labels": ["fig:iro-taxi"], "sha256": "75ce50199826931c3e4b063565228c832bd7201d30dc1d1694e919740008a8b5"}</metadata>
+<metadata id="m3-figure">{"name": "s8-iro-taxi", "source": "figs/S8/s8-iro-rules.py", "function": "fares", "labels": ["fig:iro-taxi"], "sha256": "6b98f89a225e33091b00bfe40b6cbfc6d0de1d5d63b99fc2eae1ed85850cd86b", "alt": "Top: a taxi on a road, with posts at 0 km to 5 km. Below: a table with km 1, 2, 3, 4, 5 and the fare 5, 7, 9, 11, 13 under them. On the right: times 2, then +3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

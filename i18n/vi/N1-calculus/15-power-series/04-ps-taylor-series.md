@@ -27,7 +27,7 @@ Nếu $f$ giải tích tại $a$ thì theo @cor:ps-smooth, với tâm dời về
 2. $f(x) = 1/x$ tại $a = 1$. Ở đây $f^{(n)}(x) = (-1)^n n!/x^{n+1}$, nên $f^{(n)}(1)/n! = (-1)^n$, và chuỗi Taylor là $\sum (-1)^n (x - 1)^n$. Đây là chuỗi hình học theo $1 - x$, có tổng $1/(1 + (x - 1)) = 1/x$ với $|x - 1| < 1$. Vậy $f$ giải tích tại 1, và chuỗi hội tụ đúng trên $(0, 2)$, tức là tới điểm 0, nơi $f$ không xác định.
 :::
 
-Định lý tiếp theo trả lời câu hỏi thứ hai bằng một chặn cho phần dư.
+Định lý tiếp theo trả lời câu hỏi thứ hai bằng một cận cho phần dư.
 
 ::: theorem thm:taylor-series-converges (Sự hội tụ của chuỗi Taylor)
 Cho $f$ có đạo hàm mọi cấp trên $I = (a - r, a + r)$, và giả sử có các hằng số $M$ và $K$ sao cho
@@ -50,7 +50,7 @@ $$ e^x = \sum_{n=0}^\infty \frac{x^n}{n!} , \qquad \sin x = \sum_{n=0}^\infty \f
 Chương 16 đi theo chiều ngược lại và định nghĩa ba hàm này bằng các chuỗi đó.
 :::
 
-Giả thiết này không phải là điều kiện cần: các đạo hàm $n!/(1 - x)^{n+1}$ của $1/(1 - x)$ không có chặn dạng $M K^n$ ở gần 0, nhưng hàm này giải tích tại đó. Ví dụ tiếp theo là một hàm trơn có chuỗi Taylor hội tụ khắp nơi, nhưng không hội tụ về hàm đó.
+Giả thiết này không phải là điều kiện cần: các đạo hàm $n!/(1 - x)^{n+1}$ của $1/(1 - x)$ không có cận dạng $M K^n$ ở gần 0, nhưng hàm này giải tích tại đó. Ví dụ tiếp theo là một hàm trơn có chuỗi Taylor hội tụ khắp nơi, nhưng không hội tụ về hàm đó.
 
 ::: example ex:ps-flat (Một hàm trơn không giải tích)
 Đặt $g(x) = e^{-1/x^2}$ với $x \ne 0$ và $g(0) = 0$. Mục cuối của Chương 9 chứng minh rằng $g$ có đạo hàm mọi cấp trên $\mathbb{R}$ và $g^{(n)}(0) = 0$ với mọi $n$. Vậy chuỗi Taylor của $g$ tại 0 là chuỗi không. Nó hội tụ với mọi $x$, có tổng bằng 0, nhưng $g(x) > 0$ với $x \ne 0$. Chuỗi Taylor chỉ bằng $g$ tại 0, và $g$ không giải tích tại 0. @fig:ps-analytic-smooth so sánh $g$ với $\exp$.

@@ -8,7 +8,7 @@ By @prop:cdiv-bound $l(D)$ is at most $\deg D + 1$ if $\deg D \ge -1$. How much 
 $$ s(D) = \deg D + 1 - l(D) . $$ {#eq:cdiv-defect}
 On $y^2 = h(x)$ with $\deg h = 2m + 1$ and $\operatorname{char} k \ne 2$, @eq:cdiv-hyperelliptic-count gives $s(nO) = m$ for all large $n$. For $m = 1$ and $n = 0, 1, 2, 3$ the values are $0, 1, 1, 1$. Riemann's theorem says that on every curve the defect is bounded, for all divisors at once.
 
-::: lemma lem:cdiv-defect (Three rules)
+::: lemma lem:cdiv-defect (Three rules) {lean="none: the rules for s(D) = deg D + 1 - l(D) need the finiteness of l(D), which Mathlib does not have for the spaces L(D) of the Lean files"}
 1. $s(0) = 0$.
 2. If $D \sim E$, then $s(D) = s(E)$.
 3. If $D \le E$, then $s(D) \le s(E)$.
@@ -18,7 +18,7 @@ On $y^2 = h(x)$ with $\deg h = 2m + 1$ and $\operatorname{char} k \ne 2$, @eq:cd
 Rule 1 is $l(0) = 1$. Equivalent divisors have the same degree and the same $l$. For rule 3 we go from $D$ to $E$ by adding one point at a time. In each step the degree grows by $1$, and $l$ grows by at most $1$ (@lem:cdiv-one-step).
 :::
 
-::: theorem thm:cdiv-riemann (Riemann's theorem)
+::: theorem thm:cdiv-riemann (Riemann's theorem) {lean="none: Mathlib has no finiteness of l(D) and no bound by the degree, which Riemann's theorem needs"}
 Let $C$ be a smooth projective curve.
 
 1. There is a least integer $g \ge 0$ such that $l(D) \ge \deg D + 1 - g$ for every divisor $D$ on $C$.

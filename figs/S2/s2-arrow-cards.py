@@ -20,7 +20,11 @@ def card(c, right, y, n, fill, show=None):
         c.label((left + (k + 0.5) * CW, y + CH / 2), ch, pos="center", size="Large")
 
 
-@figure("s2-arrow-cards", size=(WIDE, 1.35), panels=2, ratios=(1.25, 0.8))
+ALT = ("(a) Three cards in a row, showing 200, 40 and 6. (b) The same three cards laid on top of each other with "
+       "their right edges together, so the digits that show read 2, 4, 6.")
+
+
+@figure("s2-arrow-cards", size=(WIDE, 1.35), panels=2, ratios=(1.25, 0.8), alt=ALT)
 def cards(a, b):
     kid(a)
     kid(b)

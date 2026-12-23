@@ -68,7 +68,7 @@ Cho $V$ là một không gian tích trong đầy đủ trên $\mathbb{R}$ hoặc
 :::
 
 ::: proof
-1. Đặt $\delta = \inf_{k' \in K} \| x - k' \|$, và chọn $k_n \in K$ với $\| x - k_n \| \to \delta$. Trong một không gian tích trong, khai triển cả hai bình phương ở vế trái cho ta luật hình bình hành
+1. Đặt $\delta = \inf_{k' \in K} \| x - k' \|$, và chọn $k_n \in K$ với $\| x - k_n \| \to \delta$. Trong một không gian tích trong, khai triển cả hai bình phương ở vế trái cho ta đẳng thức hình bình hành
 $$ \| u + v \|^2 + \| u - v \|^2 = 2 \| u \|^2 + 2 \| v \|^2 . $$ {#eq:hodg-parallelogram}
 Áp dụng luật này cho $u = x - k_n$ và $v = x - k_m$. Khi đó $u + v = 2 (x - \frac{1}{2}(k_n + k_m))$ với $\frac{1}{2} (k_n + k_m) \in K$, nên $\| u + v \|^2 \ge 4 \delta^2$ và
 $$ \| k_n - k_m \|^2 \le 2 \| x - k_n \|^2 + 2 \| x - k_m \|^2 - 4 \delta^2 \to 0 . $$ {#eq:hodg-minimizing}

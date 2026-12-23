@@ -72,7 +72,7 @@ Một đa tạp là Hausdorff và compact địa phương. Một ánh xạ riên
 
 Tính đơn ánh là cần thiết. Ánh xạ $S^1 \to \mathbb{R}^2$, $e^{it} \mapsto (\sin 2t, \sin t)$, là một phép dìm của một đa tạp compact, nhưng nó không đơn ánh, vì $e^{i0}$ và $e^{i\pi}$ đều đi tới gốc tọa độ. Ánh xạ $(e^{iu}, e^{iv}) \mapsto X(u, v)$ từ $S^1 \times S^1$ vào $\mathbb{R}^3$, với $X$ là mặt xuyến của @eq:sie-upright-torus, là đơn ánh, và nó là một phép dìm vì $\partial X/\partial u$ và $\partial X/\partial v$ độc lập tuyến tính. Theo @thm:sie-proper-embedding, nó là một phép nhúng trơn.
 
-Tính riêng là điều kiện đủ, không phải điều kiện cần. Phép bao hàm khoảng mở $(0, 1)$ vào $\mathbb{R}$ là một phép nhúng trơn, vì $(0, 1)$ có tôpô không gian con. Nó không riêng: nghịch ảnh của $[0, 1]$ là $(0, 1)$, không compact.
+Tính riêng là điều kiện đủ, không phải điều kiện cần. Phép bao hàm khoảng mở $(0, 1)$ vào $\mathbb{R}$ là một phép nhúng trơn, vì $(0, 1)$ có tôpô con. Nó không riêng: nghịch ảnh của $[0, 1]$ là $(0, 1)$, không compact.
 
 ::: check chk:sie-embeddings
 1. $t \mapsto (t, |t|)$ có phải là một phép nhúng trơn từ $\mathbb{R}$ vào $\mathbb{R}^2$ không?

@@ -6,7 +6,7 @@ title: Summary
 - A bound for a matrix is a bound for its transpose (@lem:anls-duality). The proof uses this and the generalized Hilbert inequality (@thm:anls-hilbert).
 - A set that misses $\nu(p)$ classes modulo $p$ has large sums at fractions. This gives the sieve (@thm:anls-sieve), the factor 2 for primes in an interval or a class (@thm:anls-brun-titchmarsh) and Brun's order for twin primes (@cor:anls-twin).
 - Gauss sums move the inequality to the primitive characters (@thm:anls-multiplicative). A maximum over $mn \le u$ costs one logarithm (@thm:anls-bilinear).
-- The mean of $\big|\sum a_n n^{-it}\big|^2$ is $\sum |a_n|^2 (T + O(n))$ (@thm:anls-mean-value). So $\int_0^T |\zeta(\frac12 + it)|^2 \, dt = T \log T + O(T)$ (@thm:anls-zeta-mean-square).
+- The integral of $\big|\sum a_n n^{-it}\big|^2$ over an interval of length $T$ is $\sum |a_n|^2 (T + O(n))$ (@thm:anls-mean-value). So $\int_0^T |\zeta(\frac12 + it)|^2 \, dt = T \log T + O(T)$ (@thm:anls-zeta-mean-square).
 - Only a bounded number of primes up to $N$ have no quadratic nonresidue up to $N^\varepsilon$ (@thm:anls-linnik).
 
 ## Symbols

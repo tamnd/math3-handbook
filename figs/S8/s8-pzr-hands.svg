@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.84pt" height="98.63pt" viewBox="0 0 366.84 98.63">
 <!-- figure s8-pzr-hands from figs/S8/s8-pzr-rules.py, function hands; fig:pzr-hands -->
-<metadata id="m3-figure">{"name": "s8-pzr-hands", "source": "figs/S8/s8-pzr-rules.py", "function": "hands", "labels": ["fig:pzr-hands"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-hands", "source": "figs/S8/s8-pzr-rules.py", "function": "hands", "labels": ["fig:pzr-hands"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Four panels of round counters for people, with a straight line joining every pair. (a) 2 people, 1 line. (b) 3 people in a triangle, 3 lines. (c) 4 people in a diamond, 6 lines including both diagonals. (d) 5 people in a pentagon, 10 lines making a star inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -69,7 +69,7 @@
 <path clip-rule="nonzero" d="M 333 20 L 366.07 20 L 366.07 82 L 333 82 Z M 333 20 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 343 18 L 366.07 18 L 366.07 48 L 343 48 Z M 343 18 "/>
+<path clip-rule="nonzero" d="M 343 19 L 366.07 19 L 366.07 48 L 343 48 Z M 343 19 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 42.29 -5.89 L 42.29 -70.07 " transform="matrix(0.996, 0, 0, -0.996, -10.535, 2.288)"/>

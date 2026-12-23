@@ -73,7 +73,7 @@ Let $f(u) = -\frac{t}{2\pi} \log u$ with $t > 0$. Then $f'(u) = -\frac{t}{2\pi u
 :::
 
 ::: pitfall pit:anex-monotone
-Both hypotheses are needed on the whole interval. If $f'(x) = k$ for an integer $k$, then the terms near $x$ point in the same direction, and they add up. So for $f(x) = \frac{x^2}{2M}$ and $|x| \le M$ the sum has at least the size $c \sqrt M$, although $f'$ is monotone.
+The distance from the integers is needed on the whole interval. If $f'(x) = k$ for an integer $k$, then the terms near $x$ point in the same direction, and they add up. So for $f(x) = \frac{x^2}{2M}$ and $|x| \le \frac M2$ the sum has about the size $\sqrt M$, although $f'$ is monotone.
 :::
 
 ::: check chk:anex-slow

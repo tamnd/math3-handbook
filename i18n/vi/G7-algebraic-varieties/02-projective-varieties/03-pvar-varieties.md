@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp xạ ảnh"
 source: content/G7-algebraic-varieties/02-projective-varieties/03-pvar-varieties.md
-source_hash: "539ff07f"
+source_hash: "be5b3b93"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,14 +56,14 @@ $$ C(X) = \{ 0 \} \cup \{ a \in \mathbb{A}^{n + 1} : a \ne 0 \text{ và } [a] \i
 
 Các nón biến một câu hỏi về $\mathbb{P}^n$ thành một câu hỏi về $\mathbb{A}^{n + 1}$, mà @thm:avar-dictionary có thể trả lời.
 
-::: proposition prop:pvar-cone (Iđêan và nón)
+::: proposition prop:pvar-cone (Iđêan và nón) {lean="none: the cone of V(J) and the ideal of a cone need the homogeneous parts of the elements of a homogeneous ideal, which Mathlib does not connect with zero sets in k^(n + 1)"}
 1. Nếu $J \ne S$ là một iđêan thuần nhất thì $V_{\mathrm{aff}}(J) = C(V(J))$.
 2. Nếu $X$ là một đa tạp xạ ảnh khác rỗng thì $I(X)$ là iđêan của đa tạp afin $C(X)$.
 :::
 
 ::: proof
-1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có số hạng hằng $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
-2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa số hạng hằng của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
+1. Một hằng số khác không trong $J$ cho $J = S$. Vậy mọi phần tử của $J$ có hạng tử tự do $0$, vì $J$ là thuần nhất, và $0 \in V_{\mathrm{aff}}(J)$. Với $a \ne 0$, mọi phần tử của $J$ triệt tiêu tại $a$ khi và chỉ khi mọi dạng trong $J$ triệt tiêu tại đó, nghĩa là $[a] \in V(J)$.
+2. Cho $J$ là iđêan của một tập các dạng xác định $X$. Vì $X \ne \emptyset$, $J \ne S$, và theo phần 1 $C(X)$ là một đa tạp afin. Các đa thức trong $I(X)$ là các đa thức triệt tiêu trên $C(X)$ bỏ đi $0$. Ta phải thấy rằng chúng cũng triệt tiêu tại $0$. Cho $f \in I(X)$. Vì $I(X)$ là thuần nhất, nó chứa hạng tử tự do của $f$. Một hằng số triệt tiêu tại một điểm của $X$ thì bằng $0$, và $X$ có một điểm. Vậy $f(0) = 0$.
 :::
 
 ## Tôpô
@@ -76,7 +76,7 @@ Các tập này thỏa mãn các quy tắc cho các tập đóng. Ta có $V(1) =
 
 Mỗi mảnh $U_i$ bây giờ có hai tôpô: tôpô của một tập con của $\mathbb{P}^n$, và tôpô của $\mathbb{A}^n$ qua $\varphi_i$. Chúng là một.
 
-::: proposition prop:pvar-pieces (Các mảnh là các không gian afin)
+::: proposition prop:pvar-pieces (Các mảnh là các không gian afin) {lean="none: Mathlib has no proof that the standard affine pieces of P^n are open in the Zariski topology and homeomorphic to k^n"}
 Mảnh afin chuẩn $U_i$ là mở trong $\mathbb{P}^n$, và $\varphi_i : U_i \to \mathbb{A}^n$ là một đồng phôi đối với các tôpô Zariski.
 :::
 

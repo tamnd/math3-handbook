@@ -119,7 +119,7 @@ Each number $h\alpha + \frac{j}{10}$ is irrational. By the proof of @thm:anex-al
 ::: solution exr:anex-small-inverses
 For each $n \le N$ there is one class $\bar n$, and we count the $n$ with $\bar n \in \{1, \dots, M\}$ modulo $p$. This indicator function is $\frac1p \sum_{h \bmod p} c_h \, e(\frac{h \bar n}{p})$ with $c_h = \sum_{m \le M} e(-\frac{hm}{p})$. So $c_0 = M$, and $|c_h| \le \frac{p}{2|h|}$ for $1 \le |h| < \frac p2$. The class $h = 0$ gives $\frac{MN}{p}$. By @ex:anex-inverses each other class gives at most $\frac{1}{2|h|} \cdot O(p^{3/4} \log p)$. Add over $h$.
 
-So for $M = N$ and $N$ above a constant times $p^{7/8} \log p$ there are two numbers up to $N$ with the product 1 modulo $p$.
+The same proof works for $mn \equiv b \pmod p$ with $p \nmid b$. So for $M = N$ above a constant times $p^{7/8} \log p$, every such class contains a product of two numbers up to $N$.
 :::
 
 ::: solution exr:anex-zeta-one

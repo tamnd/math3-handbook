@@ -52,7 +52,12 @@ def turn(p, deg):
     return A((p[0] * math.cos(t) - p[1] * math.sin(t), p[0] * math.sin(t) + p[1] * math.cos(t)))
 
 
-@figure("s16-pyt-converse", size=(4.4, 1.7), panels=2)
+ALT_PYT_CONVERSE = ("(a) Triangle ABC, A at the top left, C at the bottom, B at the right; CB is a, CA b, AB c; no "
+                    "angle is marked. (b) Triangle DEF, D at the top, a right angle at F at the bottom left, E at "
+                    "the right; FE is a, FD b, DE c.")
+
+
+@figure("s16-pyt-converse", size=(4.4, 1.7), panels=2, alt=ALT_PYT_CONVERSE)
 def converse(a, b):
     # (a) the triangle ABC, turned so that no side is level
     C = A((0, 0))
@@ -77,7 +82,12 @@ def converse(a, b):
     b.label(mid(D, E), "c", pos="above right")
 
 
-@figure("s16-pyt-acute-obtuse", size=(4.8, 1.8), panels=2)
+ALT_PYT_ACUTE_OBTUSE = ("Triangles ABC, A at the top, B at the right; AB is c, CA b. (a) C at the bottom left; a "
+                        "dashed height y from A to H on CB, right-angle mark; braces mark x on CH and a on CB. (b) "
+                        "H is left of C, on BC extended; dashed AH is y, dashed HC is x, right angle at H; CB is a.")
+
+
+@figure("s16-pyt-acute-obtuse", size=(4.8, 1.8), panels=2, alt=ALT_PYT_ACUTE_OBTUSE)
 def acute_obtuse(a, b):
     # (a) acute angle at C: the foot H on the segment CB
     C, B, Aa = A((0, 0)), A((4, 0)), A((1.3, 2.2))
@@ -118,7 +128,13 @@ def acute_obtuse(a, b):
     b.brace(C, H, "x")
 
 
-@figure("s16-pyt-special", size=(4.4, 2.0), panels=2)
+ALT_PYT_SPECIAL = ("(a) A square with its rising diagonal, the lower triangle shaded; sides s, diagonal s root 2, "
+                   "45 degrees at both ends of it. (b) Shaded right triangle ABC: 60 degrees at B, bottom left, the "
+                   "right angle at C, 30 degrees at A, top. BC is s, AB 2s, AC s root 3. Its dashed mirror image "
+                   "ACD is on the right, CD s.")
+
+
+@figure("s16-pyt-special", size=(4.4, 2.0), panels=2, alt=ALT_PYT_SPECIAL)
 def special(a, b):
     s = 2.0
     P, Q, R, S = A((0, 0)), A((s, 0)), A((s, s)), A((0, s))
@@ -159,7 +175,12 @@ def special(a, b):
     b.label(mid(Aa, C), r"s\sqrt3", pos="right")
 
 
-@figure("s16-pyt-distance", size=(3.0, 2.1))
+ALT_PYT_DISTANCE = ("Axes x and y. P(x1, y1) is at the lower left, R(x2, y1) to its right, Q(x2, y2) straight above "
+                    "R. Right triangle PRQ has a right-angle mark at R; PR is labelled absolute value of x2 minus "
+                    "x1, RQ absolute value of y2 minus y1.")
+
+
+@figure("s16-pyt-distance", size=(3.0, 2.1), alt=ALT_PYT_DISTANCE)
 def distance(c):
     P, Q = A((1, 1)), A((5, 4))
     R = A((Q[0], P[1]))
@@ -174,7 +195,12 @@ def distance(c):
     c.label(mid(R, Q), "|y_2 - y_1|", pos="right")
 
 
-@figure("s16-pyt-box", size=(2.6, 1.9))
+ALT_PYT_BOX = ("A box in perspective, hidden edges dashed. P is the front bottom left corner. The front bottom edge "
+               "is a, the right bottom edge going back b, the front left upright c. R is the back bottom right "
+               "corner, S just above it. Diagonal PR crosses the floor; PS goes through the box.")
+
+
+@figure("s16-pyt-box", size=(2.6, 1.9), alt=ALT_PYT_BOX)
 def box(c):
     la, lb, lc = 3.0, 2.0, 1.5
 

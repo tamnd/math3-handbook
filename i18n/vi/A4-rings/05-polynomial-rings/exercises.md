@@ -113,7 +113,7 @@ Trong điều 43 của *Disquisitiones Arithmeticae*, Gauss chứng minh rằng 
 
 1. So sánh chứng minh của ông với chứng minh của @thm:pring-roots với $R = \mathbb{F}_p$.
 2. Dùng @eq:pring-fermat-product để chứng minh định lý Wilson: $(p - 1)! \equiv -1 \pmod p$.
-3. Chỉ ra rằng chặn này không đúng modulo $8$ và modulo $15$, và cho biết bước nào của chứng minh bị hỏng.
+3. Chỉ ra rằng cận này không đúng modulo $8$ và modulo $15$, và cho biết bước nào của chứng minh bị hỏng.
 :::
 
 ::: exercise exr:pring-content-compute-go {level=2 compute=true}

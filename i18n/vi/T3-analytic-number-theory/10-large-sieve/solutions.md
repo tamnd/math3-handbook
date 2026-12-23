@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T3-analytic-number-theory/10-large-sieve/solutions.md
-source_hash: "06d2fff7"
+source_hash: "8cb440a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -199,7 +199,7 @@ $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(
 Vậy $G = \frac1{2C_2}$ và $L \sim \frac{\log^2 Q}{4C_2}$.
 2. Đặt $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Khi đó $Q^2 = o(x)$ và $\log Q \sim \frac12 \log x$, nên $L \sim \frac{\log^2 x}{16 C_2}$. Số các số nguyên tố sinh đôi không vượt quá
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
-Với $x = 10^6$, giá trị $Q$ tốt nhất cho cận 41868.0, và con số được phỏng đoán là 6917.5. Thương là 6.1. Giới hạn 8 vẫn còn xa, vì $L$ có một số hạng thứ hai cỡ $\log Q$.
+Số hạng đầu đếm các số nguyên tố đến $Q$, nên có thể thay $Q$ bằng $\pi(Q)$. Khi đó, với $x = 10^6$, giá trị $Q$ tốt nhất cho cận 41868.0, và con số được phỏng đoán là 6917.5. Thương là 6.1. Giới hạn 8 vẫn còn xa, vì $L$ có một số hạng thứ hai cỡ $\log Q$.
 :::
 
 ::: solution exr:anls-linnik-note

@@ -195,7 +195,7 @@ $$ \Big( 1 - \frac1p \Big)^2 \Big( 1 + \frac2{p - 2} \Big) = \frac{(p - 1)^2}{p(
 So $G = \frac1{2C_2}$ and $L \sim \frac{\log^2 Q}{4C_2}$.
 2. Let $Q = \lfloor \frac{\sqrt x}{\log x} \rfloor$. Then $Q^2 = o(x)$ and $\log Q \sim \frac12 \log x$, so $L \sim \frac{\log^2 x}{16 C_2}$. The number of twin primes is at most
 $$ Q + \frac{x + Q^2}L = (1 + o(1)) \frac{16 C_2 x}{\log^2 x} = (8 + o(1)) \, \frac{2C_2 x}{\log^2 x} . $$
-For $x = 10^6$ the best $Q$ gives the bound 41868.0, and the conjectured number is 6917.5. The quotient is 6.1. The limit 8 is still far away, because $L$ has a second term of the order $\log Q$.
+The first term counts the primes up to $Q$, so $\pi(Q)$ can stand in place of $Q$. For $x = 10^6$ the best $Q$ then gives the bound 41868.0, and the conjectured number is 6917.5. The quotient is 6.1. The limit 8 is still far away, because $L$ has a second term of the order $\log Q$.
 :::
 
 ::: solution exr:anls-linnik-note

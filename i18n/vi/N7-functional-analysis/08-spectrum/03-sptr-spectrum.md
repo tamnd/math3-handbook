@@ -36,7 +36,7 @@ Chuẩn của $(w - z) R(w)$ nhỏ hơn $1$. Vậy thừa số thứ hai có ngh
 Với phần 3, phần 2 chỉ ra rằng tập giải là tập mở, nên $\sigma(T)$ đóng. Phần 1 chỉ ra rằng nó nằm trong đĩa. Một tập đóng và bị chặn của $\mathbb{C}$ là compact. Với $q = |z - w| \lVert R(w) \rVert < 1$, @eq:sptr-local cho $\lVert R(z) - R(w) \rVert \le \sum_{n \ge 1} q^n \lVert R(w) \rVert = \lVert R(w) \rVert q/(1 - q)$, dần tới $0$ khi $z \to w$.
 :::
 
-Phần 2 cũng cho một chặn dưới của giải thức. Đĩa tâm $w$ bán kính $1/\lVert R(w) \rVert$ không chứa điểm nào của $\sigma(T)$, nên
+Phần 2 cũng cho một cận dưới của giải thức. Đĩa tâm $w$ bán kính $1/\lVert R(w) \rVert$ không chứa điểm nào của $\sigma(T)$, nên
 $$ \lVert R(w) \rVert \ge \frac{1}{\operatorname{dist}(w, \sigma(T))} . $$ {#eq:sptr-distance}
 Chuẩn của giải thức tăng lên ở gần phổ, như @fig:sptr-matrix đã cho thấy với một ma trận.
 
@@ -72,7 +72,7 @@ Trái: các hàm $f_n = \sqrt{n} \, \mathbb{1}_{I_n}$ với $n = 2$, $4$ và $8$
 Mỗi điểm biên của $\sigma(T)$ là một trị riêng xấp xỉ của $T$.
 :::
 
-@exr:sptr-boundary đưa ra chứng minh, với chặn dưới @eq:sptr-distance.
+@exr:sptr-boundary đưa ra chứng minh, với cận dưới @eq:sptr-distance.
 
 ## Các phép dịch và toán tử nhân
 

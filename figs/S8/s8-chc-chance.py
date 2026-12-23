@@ -18,7 +18,11 @@ from mhb.figlib.school import die, kid
 from s8kit_chc import FILL, bag, check, line, spinner
 
 
-@figure("s8-chc-opening", size=(FULL, 1.6))
+ALT_CHC_OPENING = ("Six dice faces in a row, showing 1 to 6 spots. A brace over the first five faces says Ben wins, "
+                   "and a short brace over the last face, the 6, says Kim wins.")
+
+
+@figure("s8-chc-opening", size=(FULL, 1.6), alt=ALT_CHC_OPENING)
 def opening(c):
     kid(c, "normalsize")
     s, step = 0.8, 1.0
@@ -31,7 +35,12 @@ def opening(c):
     check("Ben", Fraction(5, 6), Fraction(5, 6))
 
 
-@figure("s8-chc-line", size=(FULL, 1.5))
+ALT_CHC_LINE = ("A line from impossible at the left end to certain at the right end, with marks for unlikely, even "
+                "chance and likely in between. Five dots are lettered above it: A at impossible, B before unlikely, "
+                "C at even chance, D just after likely and E at certain.")
+
+
+@figure("s8-chc-line", size=(FULL, 1.5), alt=ALT_CHC_LINE)
 def chance_line(c):
     kid(c, "normalsize")
     x0, x1 = 0.0, 8.0
@@ -44,7 +53,12 @@ def chance_line(c):
         c.label((x, 0.12), name, pos="above", size="normalsize", math=False, gap=2.0)
 
 
-@figure("s8-chc-spinners", size=(FULL, 1.9), panels=3)
+ALT_CHC_SPINNERS = ("Three round spinners side by side, each with an arrow from the centre. (a) Cut in half: one "
+                    "half blue, the other red. (b) Cut into 4 quarters: 1 blue and 3 red. (c) Cut into 6 equal "
+                    "slices: 2 blue, 3 red and 1 orange.")
+
+
+@figure("s8-chc-spinners", size=(FULL, 1.9), panels=3, alt=ALT_CHC_SPINNERS)
 def spinners(a, b, cc):
     for cv, cols, cap in ((a, ["blue", "red"], "1 blue in 2"),
                           (b, ["blue", "red", "red", "red"], "1 blue in 4"),
@@ -55,7 +69,11 @@ def spinners(a, b, cc):
     check("c", Fraction(2, 6), Fraction(1, 3))
 
 
-@figure("s8-chc-unequal", size=(2.6, 1.9))
+ALT_CHC_UNEQUAL = ("A spinner with an arrow from the centre pointing into the blue part. The right half is labelled "
+                   "blue, the top left quarter orange and the bottom left quarter red.")
+
+
+@figure("s8-chc-unequal", size=(2.6, 1.9), alt=ALT_CHC_UNEQUAL)
 def unequal(c):
     kid(c, "normalsize")
     sizes = [2, 1, 1]
@@ -63,7 +81,11 @@ def unequal(c):
     spinner(c, sizes, ["blue", "red", "orange"], words=["blue", "red", "orange"], r=1.0, arrow=-30)
 
 
-@figure("s8-chc-bags", size=(4.2, 1.6), panels=2)
+ALT_CHC_BAGS = ("Two bags of round counters side by side. (a) Bag A: one row of 2 red and 3 blue counters. (b) Bag "
+                "B: two rows of 5 counters, the top row 3 red and 2 blue, the bottom row 5 blue.")
+
+
+@figure("s8-chc-bags", size=(4.2, 1.6), panels=2, alt=ALT_CHC_BAGS)
 def bags(a, b):
     ra, rb = Fraction(2, 5), Fraction(3, 10)
     check("A beats B", ra > rb, True)

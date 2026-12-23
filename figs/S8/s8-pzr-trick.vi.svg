@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.13pt" height="111.47pt" viewBox="0 0 374.13 111.47">
 <!-- figure s8-pzr-trick from figs/S8/s8-pzr-rules.py, function trick; fig:pzr-trick -->
-<metadata id="m3-figure">{"name": "s8-pzr-trick", "source": "figs/S8/s8-pzr-rules.py", "function": "trick", "labels": ["fig:pzr-trick"], "sha256": "55cc9f46aba0a7bb8ab1d006f50621b44c613a537539d83ac40096be6f959f33"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pzr-trick", "source": "figs/S8/s8-pzr-rules.py", "function": "trick", "labels": ["fig:pzr-trick"], "sha256": "a8881cb31e3339020c1fc0047589b3ece17b5b55b030b147cfde5691c6048acf", "alt": "Một bảng sáu bước, có hộp n và chấm, cách viết bằng chữ cái, và số 7 của Kim. Nghĩ một số: 1 hộp, n, 7. Cộng 5: 1 hộp, 5 chấm, n + 5, 12. Nhân đôi: 2 hộp, 10 chấm, 2 nhân n + 10, 24. Trừ đi 4: 2 hộp, 6 chấm, 2 nhân n + 6, 20. Chia đôi: 1 hộp, 3 chấm, n + 3, 10. Trừ đi số của cậu: 3 chấm, 3, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

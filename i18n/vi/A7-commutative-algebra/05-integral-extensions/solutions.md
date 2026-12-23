@@ -95,7 +95,7 @@ Với $\varphi = (1 + \sqrt 5)/2$, ta có $\varphi^2 = (3 + \sqrt 5)/2 = \varphi
 :::
 
 ::: solution exr:intx-discriminant
-1. Ta có $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt{-5}) = 0$ và $\operatorname{Tr}(-5) = -10$. Cơ sở đối ngẫu là $1/2$ và $-\sqrt{-5}/10$. Lưới $\mathbb{Z}\tfrac12 + \mathbb{Z}\tfrac{\sqrt{-5}}{10}$ chứa $\mathbb{Z} + \mathbb{Z}\sqrt{-5}$ với chỉ số $2 \cdot 10 = 20 = \lvert -20 \rvert$.
+1. Ta có $\operatorname{Tr}(1) = 2$, $\operatorname{Tr}(\sqrt{-5}) = 0$ và $\operatorname{Tr}(-5) = -10$. Cơ sở đối ngẫu là $1/2$ và $-\sqrt{-5}/10$. Dàn $\mathbb{Z}\tfrac12 + \mathbb{Z}\tfrac{\sqrt{-5}}{10}$ chứa $\mathbb{Z} + \mathbb{Z}\sqrt{-5}$ với chỉ số $2 \cdot 10 = 20 = \lvert -20 \rvert$.
 2. Phép nhân với $\sqrt 2$ có đa thức đặc trưng $(x^2 - 2)^2$ trên $\mathbb{Q}(\sqrt 2, \sqrt 3)$, nên $\operatorname{Tr}(\sqrt 2) = 0$, và tương tự cho $\sqrt 3$ và $\sqrt 6$. Tích của hai vectơ cơ sở khác nhau là một bội hữu tỉ của $\sqrt 2$, $\sqrt 3$ hoặc $\sqrt 6$, có vết $0$. Các bình phương $1, 2, 3, 6$ có các vết $4, 8, 12, 24$. Vậy biệt thức là $4 \cdot 8 \cdot 12 \cdot 24 = 9216$.
 3. Phần tử $y = (\sqrt 2 + \sqrt 6)/2$ có $y^2 = (8 + 4\sqrt 3)/4 = 2 + \sqrt 3$, nên $(y^2 - 2)^2 = 3$ và $y^4 - 4y^2 + 1 = 0$. Trong cơ sở $1, \sqrt 2, \sqrt 3, \sqrt 6$, phần tử $y$ có các tọa độ $0, \tfrac12, 0, \tfrac12$, nên $y \notin \mathbb{Z}[\sqrt 2, \sqrt 3]$.
 :::

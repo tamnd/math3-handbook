@@ -12,7 +12,7 @@ By @prop:tspc-smooth-form the variety $S$ is then smooth of dimension $2$, and $
 
 To find lines on $S$ we cut $S$ with planes. Let $H$ be a plane. We choose coordinates $x, y, z, w$ such that $H$ is $w = 0$. Then $F_H(x, y, z) = F(x, y, z, 0)$ is $0$ or a form of degree $3$ on $H = \mathbb{P}^2$, and $S \cap H$ is its zero set. We call $F_H$ the *section* of $S$ by $H$.
 
-::: proposition prop:cubs-plane-sections (Plane sections)
+::: proposition prop:cubs-plane-sections (Plane sections) {lean="none: Mathlib has no smooth cubic surfaces with their tangent planes and no factorization of plane cubics, so the plane sections have no statement there"}
 Let $S = V(F)$ be a smooth cubic surface and $H$ a plane.
 
 1. $F_H \ne 0$, and $F_H$ has no multiple factor.
@@ -33,7 +33,7 @@ Let $S = V(F)$ be a smooth cubic surface and $H$ a plane.
 
 ## At most three lines
 
-::: proposition prop:cubs-three-lines (Lines through a point)
+::: proposition prop:cubs-three-lines (Lines through a point) {lean="none: Mathlib has no tangent planes of a cubic surface with the lines through a point, so this statement is not there"}
 Let $p$ be a point of a smooth cubic surface $S = V(F)$.
 
 1. All lines through $p$ that lie in $S$ lie in the tangent plane $H = \mathbb{T}_pS$.

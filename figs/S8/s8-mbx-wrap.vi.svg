@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="92.97pt" viewBox="0 0 377.76 92.97">
 <!-- figure s8-mbx-wrap from figs/S8/s8-mbx-solve.py, function wrap; fig:mbx-wrap -->
-<metadata id="m3-figure">{"name": "s8-mbx-wrap", "source": "figs/S8/s8-mbx-solve.py", "function": "wrap", "labels": ["fig:mbx-wrap"], "sha256": "1d505442ec6c18ee9f0bf9890d242c220a55c982eb071c7b762a51186ab90e04"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-wrap", "source": "figs/S8/s8-mbx-solve.py", "function": "wrap", "labels": ["fig:mbx-wrap"], "sha256": "7e22b6bc57c71d80d225d57ff9b7e8af245755adeefeeeb21cc4614fd3819d10", "alt": "Bên trái: ba hình vuông lồng nhau. Hình trong cùng là một ô trống, lớp giữa ghi nhân 3, lớp ngoài ghi +4, bên cạnh ghi = 19. Bên phải: 19, mũi tên trừ 4 (gỡ + 4) tới 15, rồi mũi tên chia 3 (gỡ nhân 3) tới số 5 được tô màu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

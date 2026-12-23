@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Cách làm
 
-Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$. Theo @thm:canf-presentation, ma trận $xI - A$ biểu diễn $F[x]$-môđun $V_A$, trong đó $x$ tác động như $A$. Vậy dạng chuẩn Smith của $xI - A$ trên $F[x]$ cho ta mọi thứ:
+Cho $A$ là một ma trận cỡ $n \times n$ trên một trường $F$. Theo @thm:canf-presentation, ma trận $xI - A$ trình bày $F[x]$-môđun $V_A$, trong đó $x$ tác động như $A$. Vậy dạng chuẩn Smith của $xI - A$ trên $F[x]$ cho ta mọi thứ:
 
 1. các phần tử monic có bậc ít nhất $1$ trên đường chéo của nó là các nhân tử bất biến $d_1 \mid \dots \mid d_s$, và $A$ đồng dạng với $C(d_1) \oplus \dots \oplus C(d_s)$ (@thm:canf-rational);
 2. các lũy thừa nguyên tố $(x - \lambda)^e$ trong phân tích của các $d_i$ là các ước sơ cấp, và khi chúng đều có dạng này, $A$ đồng dạng với tổng của các khối Jordan $J_e(\lambda)$ (@thm:canf-jordan);

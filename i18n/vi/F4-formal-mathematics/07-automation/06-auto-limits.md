@@ -71,7 +71,7 @@ Hint: Additional diagnostic information may be available using the `set_option d
 @fig:auto-timing cho thấy thời gian của bốn tactic trên bốn họ mục tiêu có kích thước $n$ tăng dần, đo trên máy chủ của cuốn sách này. `ring` chứng minh $(a + b + c)^n = (c + b + a)^n$; dạng chuẩn tắc có $(n + 1)(n + 2)/2$ đơn thức, và các hệ số của chúng cũng tăng. `linarith` chứng minh $x_0 < x_n$ từ dãy $x_0 < x_1 < \dots < x_n$, `omega` chứng minh $x_0 + n \le x_n$ từ cùng dãy đó trên `ℤ`, và `grind` lại chứng minh mục tiêu thứ nhất.
 
 ::: figure fig:auto-timing {fig=f4-auto-timing width=0.9}
-Thời gian của bốn tactic trên các mục tiêu kích thước $n$, theo thang logarit, lấy giá trị nhỏ nhất trong ba lần chạy. `ring` khai triển $(a + b + c)^n$, và thời gian của nó tăng khoảng 70 lần từ $n = 2$ đến $n = 16$. Ba tactic còn lại chứng minh một dãy $n$ bất đẳng thức, và thời gian của chúng đều dưới một phần tư giây.
+Thời gian của bốn tactic trên các mục tiêu kích thước $n$, theo thang lôgarit, lấy giá trị nhỏ nhất trong ba lần chạy. `ring` khai triển $(a + b + c)^n$, và thời gian của nó tăng khoảng 70 lần từ $n = 2$ đến $n = 16$. Ba tactic còn lại chứng minh một dãy $n$ bất đẳng thức, và thời gian của chúng đều dưới một phần tư giây.
 :::
 
 Thời gian của `ring` tăng theo kích thước của dạng chuẩn tắc, và tại $n = 16$ nó cần 10 giây. Một chứng minh mất vài giây cho một bước là một lời cảnh báo. Thường thì một bài toán nhỏ hơn sẽ giúp được: ở đây, `congr 1` đưa mục tiêu về $a + b + c = c + b + a$, và `ring` chứng minh điều đó ngay lập tức. Nếu một bước chậm, hãy tìm xem tactic nào chậm, và đưa cho nó một bài toán nhỏ hơn.

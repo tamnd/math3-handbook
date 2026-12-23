@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.22pt" height="96.55pt" viewBox="0 0 361.22 96.55">
 <!-- figure s2-head-nearby-ten from figs/S2/s2-head-nearby-ten.py, function nearby; fig:head-nearby-ten -->
-<metadata id="m3-figure">{"name": "s2-head-nearby-ten", "source": "figs/S2/s2-head-nearby-ten.py", "function": "nearby", "labels": ["fig:head-nearby-ten"], "sha256": "99738659efd598f2597dd5b8caf617b6d7f5bead66e2e043a162c45ec79cacfb"}</metadata>
+<metadata id="m3-figure">{"name": "s2-head-nearby-ten", "source": "figs/S2/s2-head-nearby-ten.py", "function": "nearby", "labels": ["fig:head-nearby-ten"], "sha256": "4a922847030fe38055b877074394b1abaf1e1a671caeb24b2ff6f77362aab7dd", "alt": "Two empty number lines. (a) Marks at 37, 46 and 47: a big hop +10 above the line from 37 to 47, and a small hop −1 below it back to 46. (b) Marks at 32, 33 and 52: a big hop −20 above the line from 52 back to 32, and a small hop +1 below it on to 33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

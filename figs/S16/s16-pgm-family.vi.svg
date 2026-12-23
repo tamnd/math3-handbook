@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.7pt" height="90.96pt" viewBox="0 0 314.7 90.96">
 <!-- figure s16-pgm-family from figs/S16/s16-pgm-quads.py, function family; fig:pgm-family -->
-<metadata id="m3-figure">{"name": "s16-pgm-family", "source": "figs/S16/s16-pgm-quads.py", "function": "family", "labels": ["fig:pgm-family"], "sha256": "7cf2b17c45ea954b1a9cadc7b64f1fac71d63bae5dcd9053ad606236194cb042"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-family", "source": "figs/S16/s16-pgm-quads.py", "function": "family", "labels": ["fig:pgm-family"], "sha256": "92835f75abec1f7bbd382e65e64bdf43668adcb47e3074bc9c32052da780038d", "alt": "Ba hình ABCD có hai đường chéo, A ở dưới bên trái. (a) hình chữ nhật: góc vuông ở các đỉnh, mỗi nửa đường chéo có một gạch. (b) hình thoi: góc vuông tại giao điểm hai đường chéo; các nửa của AC một gạch, của BD hai gạch; hai cung bằng nhau tại A hai bên AC. (c) hình vuông: mỗi nửa đường chéo một gạch, góc vuông tại giao điểm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

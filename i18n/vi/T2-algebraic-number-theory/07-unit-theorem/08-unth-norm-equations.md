@@ -37,7 +37,7 @@ Trong một trường bậc ba, cùng phương pháp đó giải các phương t
 ::: example ex:unth-norm-cubic (Phương trình $x^3 + 2y^3 + 4z^3 - 6xyz = m$)
 Theo @eq:unth-pure-norm, vế trái là chuẩn của $x + y\theta + z\theta^2$ với $\theta = \sqrt[3]2$, và $\mathcal{O}_K = \mathbb{Z}[\theta]$. Các phần tử khả nghịch có chuẩn $1$ là các lũy thừa của $\varepsilon = 1 + \theta + \theta^2$, vì $\operatorname{N}(-1) = -1$. Với $m = 5$, ta phân tích $x^3 - 2$ modulo $5$. Nó có nghiệm đơn $3$ và không có nghiệm nào khác. Vậy có một iđêan có chuẩn $5$. Phần tử $1 + \theta^2$ có chuẩn $1 + 4 = 5$ và sinh ra nó. Vậy mọi nghiệm nguyên được cho bởi
 $$ x + y\theta + z\theta^2 = (1 + \theta^2)\varepsilon^k, \qquad k \in \mathbb{Z} . $$
-Với $m = 7$ không có nghiệm nào. Các lập phương modulo $7$ là $0, 1, -1$, nên $x^3 - 2$ không có nghiệm nào modulo $7$. Khi đó $7$ quán tính, và không có iđêan nào có chuẩn $7$.
+Với $m = 7$ không có nghiệm nào. Các lập phương modulo $7$ là $0, 1, -1$, nên $x^3 - 2$ không có nghiệm nào modulo $7$. Khi đó $7$ trơ, và không có iđêan nào có chuẩn $7$.
 :::
 
 Nếu ta cố định một trong ba ẩn, chẳng hạn $z = 0$, thì câu hỏi thay đổi. Khi đó ta hỏi những lũy thừa nào có hệ số $0$ tại $\theta^2$. Đây là khó khăn của @ex:unth-ranks, phần 4.

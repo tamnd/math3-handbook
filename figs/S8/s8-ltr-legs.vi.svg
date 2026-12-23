@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="53.37pt" viewBox="0 0 376.94 53.37">
 <!-- figure s8-ltr-legs from figs/S8/s8-ltr-letter.py, function legs; fig:ltr-legs -->
-<metadata id="m3-figure">{"name": "s8-ltr-legs", "source": "figs/S8/s8-ltr-letter.py", "function": "legs", "labels": ["fig:ltr-legs"], "sha256": "f0c461aa5b92472e77f012f4bff959fdc86d018a33caae04d9626308babeb916"}</metadata>
+<metadata id="m3-figure">{"name": "s8-ltr-legs", "source": "figs/S8/s8-ltr-letter.py", "function": "legs", "labels": ["fig:ltr-legs"], "sha256": "798c5c870a099ecf10609b5e4804e2d8184612faf7528a8f0057050b9be5255e", "alt": "Các cái bàn vẽ cạnh nhau thành ba nhóm, ghi 1 cái bàn: 4 chân, 2 cái bàn: 8 chân và 3 cái bàn: 12 chân. Mỗi cái bàn là một mặt bàn phẳng trên 4 chân."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

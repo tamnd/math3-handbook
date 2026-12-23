@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong một bữa tiệc, $n$ vị khách gửi mũ ở cửa. Cuối buổi, các chiếc mũ được trả lại theo một thứ tự ngẫu nhiên: mỗi thứ tự trong $n!$ thứ tự đều có cùng khả năng. Trung bình có bao nhiêu vị khách nhận lại đúng mũ của mình? Phân phối của số này không đơn giản: xác suất để không ai nhận đúng mũ của mình liên quan đến các hoán vị không điểm cố định của D1. Nhưng giá trị trung bình bằng 1, với mọi $n$, và chứng minh chỉ cần hai dòng. Nó dùng quy tắc hữu ích nhất của chương này: kỳ vọng của một tổng bằng tổng các kỳ vọng.
+Trong một bữa tiệc, $n$ vị khách gửi mũ ở cửa. Cuối buổi, các chiếc mũ được trả lại theo một thứ tự ngẫu nhiên: mỗi thứ tự trong $n!$ thứ tự đều có cùng khả năng. Trung bình có bao nhiêu vị khách nhận lại đúng mũ của mình? Phân phối của số này không đơn giản: xác suất để không ai nhận đúng mũ của mình liên quan đến các hoán vị không điểm bất động của D1. Nhưng giá trị trung bình bằng 1, với mọi $n$, và chứng minh chỉ cần hai dòng. Nó dùng quy tắc hữu ích nhất của chương này: kỳ vọng của một tổng bằng tổng các kỳ vọng.
 
 ## Tính tuyến tính và tính đơn điệu
 

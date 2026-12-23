@@ -19,7 +19,7 @@ At $x = 1000$ there are $28$ classes without any prime power. At $x = 10^6$ all 
 
 ## Four ranges
 
-There are $\varphi(q)$ classes. If $\varphi(q) > \pi(x) + \sqrt x$, some of them have no prime power up to $x$. So the equal share needs at least $q < x$, and the theorems stop much earlier.
+There are $\varphi(q)$ classes. If $\varphi(q) > \pi(x) + 2 \sqrt x$, some of them have no prime power up to $x$. So the equal share needs at least $q < x$, and the theorems stop much earlier.
 
 @fig:ansg-ranges compares four limits.
 
@@ -32,7 +32,7 @@ There are $\varphi(q)$ classes. If $\varphi(q) > \pi(x) + \sqrt x$, some of them
 How large the modulus $q$ may be, with logarithmic scales for $\log x$ and $\log q$: the line $q = x$ (solid), $q = \sqrt x$ (dashed), $q = e^{\sqrt{\log x}}$ (dash and dot) and $q = \log^2 x$ (dotted).
 :::
 
-For $x = 10^{10}$ the four functions of @fig:ansg-ranges are $10^{10}$, $10^5$, $121$ and $530$. So here $\log^2 x$ is larger than $e^{\sqrt{\log x}}$. The order changes only at $x \approx 10^{32}$. These theorems speak about large $x$.
+For $x = 10^{10}$ the four functions of @fig:ansg-ranges are $10^{10}$, $10^5$, $121$ and $530$. So here $\log^2 x$ is larger than $e^{\sqrt{\log x}}$. For large $x$ the order changes only at $x \approx 10^{32}$.
 
 ## Where the difficulty sits
 

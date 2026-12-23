@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.26pt" height="95.76pt" viewBox="0 0 320.26 95.76">
 <!-- figure s2-est-opening from figs/S2/s2-est-opening.py, function opening; fig:est-opening -->
-<metadata id="m3-figure">{"name": "s2-est-opening", "source": "figs/S2/s2-est-opening.py", "function": "opening", "labels": ["fig:est-opening"], "sha256": "21d82c8721a3a4b8f226e2bcf59ed4b627c268d49f4638f5736aa9b9fcc9446e"}</metadata>
+<metadata id="m3-figure">{"name": "s2-est-opening", "source": "figs/S2/s2-est-opening.py", "function": "opening", "labels": ["fig:est-opening"], "sha256": "f5fe9d969ab1d4b8472479c1b634d51553a3ba669e31c60941444e63637b3739", "alt": "(a) Ben's work: 286 plus 315 in columns, with no carries and 5911 under the line. (b) Lan's estimate: a number line from 0 to 1000 with a tick at each hundred, and two hops of +300, from 0 to 300 and from 300 to a dot at 600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,7 +102,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 305 35 L 319.49 35 L 319.49 55 L 305 55 Z M 305 35 "/>
+<path clip-rule="nonzero" d="M 305 36 L 319.49 36 L 319.49 55 L 305 55 Z M 305 36 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 6.38 -52.98 L 104.18 -52.98 " transform="matrix(0.998, 0, 0, -0.998, -2.279, 1.986)"/>

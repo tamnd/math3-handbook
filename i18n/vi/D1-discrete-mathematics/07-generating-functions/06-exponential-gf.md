@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tích của các hàm sinh thường đếm các cặp đối tượng có tổng các cỡ cho trước. Nhiều đối tượng của Chương 1 tới Chương 5 sống trên một tập nhãn, như $[n]$: hoán vị, hoán vị không điểm cố định, hàm và toàn ánh. Để dựng một đối tượng như vậy từ hai đối tượng nhỏ hơn, ta chia các nhãn thành hai tập và đặt một đối tượng lên mỗi tập. Số cách chia thêm một hệ số nhị thức vào số đếm, và một loại hàm sinh thứ hai hấp thụ hệ số đó.
+Tích của các hàm sinh thường đếm các cặp đối tượng có tổng các cỡ cho trước. Nhiều đối tượng của Chương 1 tới Chương 5 sống trên một tập nhãn, như $[n]$: hoán vị, hoán vị không điểm bất động, hàm và toàn ánh. Để dựng một đối tượng như vậy từ hai đối tượng nhỏ hơn, ta chia các nhãn thành hai tập và đặt một đối tượng lên mỗi tập. Số cách chia thêm một hệ số nhị thức vào số đếm, và một loại hàm sinh thứ hai hấp thụ hệ số đó.
 
 ::: definition def:exponential-generating-function (Hàm sinh mũ)
 **Hàm sinh mũ** của một dãy $(a_n)_{n \ge 0}$ là chuỗi lũy thừa hình thức
@@ -52,12 +52,12 @@ Chuỗi $E(ax)$ là hàm sinh mũ của $a^n$. Theo @prop:gf-binomial-convolutio
 
 Với các số nguyên $j$, công thức cuối cũng có một chứng minh bằng đếm. Một hàm từ $[n]$ tới $[j]$ chia $[n]$ thành $j$ tập có nhãn $f^{-1}(1), \dots, f^{-1}(j)$, với một cấu trúc trên mỗi tập, nên $E(x)^j$ đếm các hàm, và có $j^n$ hàm như vậy theo @thm:count-functions.
 
-## Lại hoán vị không điểm cố định
+## Lại hoán vị không điểm bất động
 
-Một hoán vị $\sigma$ của $[n]$ chia $[n]$ thành hai tập: tập $S$ các điểm cố định của nó, và phần còn lại, trên đó $\sigma$ là một hoán vị không điểm cố định (@def:derangement). Ngược lại, một tập $S$ và một hoán vị không điểm cố định của $[n] \setminus S$ cho một hoán vị của $[n]$ có tập điểm cố định là $S$. @fig:gf-egf-derangements cho thấy phép chia này với một hoán vị của $[7]$.
+Một hoán vị $\sigma$ của $[n]$ chia $[n]$ thành hai tập: tập $S$ các điểm bất động của nó, và phần còn lại, trên đó $\sigma$ là một hoán vị không điểm bất động (@def:derangement). Ngược lại, một tập $S$ và một hoán vị không điểm bất động của $[n] \setminus S$ cho một hoán vị của $[n]$ có tập điểm bất động là $S$. @fig:gf-egf-derangements cho thấy phép chia này với một hoán vị của $[7]$.
 
 ::: figure fig:gf-egf-derangements {fig=d1-egf-derangements width=0.85}
-Một hoán vị của $[7]$ dưới dạng các mũi tên từ hàng trên xuống hàng dưới. Các điểm cố định của nó là 2 và 5, với các mũi tên màu xám. Trên năm số còn lại 1, 3, 4, 6 và 7, hoán vị là một hoán vị không điểm cố định.
+Một hoán vị của $[7]$ dưới dạng các mũi tên từ hàng trên xuống hàng dưới. Các điểm bất động của nó là 2 và 5, với các mũi tên màu xám. Trên năm số còn lại 1, 3, 4, 6 và 7, hoán vị là một hoán vị không điểm bất động.
 :::
 
 Trên một tập $S$ có một cấu trúc “mọi điểm đều cố định”, với hàm sinh mũ $E(x)$. Đặt $\hat{D}(x) = \sum D_n x^n/n!$. Theo @prop:gf-binomial-convolution,

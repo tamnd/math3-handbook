@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.01pt" height="168.89pt" viewBox="0 0 361.01 168.89">
 <!-- figure s8-drw-opening from figs/S8/s8-drw-graphs.py, function opening; fig:drw-opening -->
-<metadata id="m3-figure">{"name": "s8-drw-opening", "source": "figs/S8/s8-drw-graphs.py", "function": "opening", "labels": ["fig:drw-opening"], "sha256": "ef7fb3e43999e1f77127a6ec38947e6201f6f94dac546477e785c2c939f34214"}</metadata>
+<metadata id="m3-figure">{"name": "s8-drw-opening", "source": "figs/S8/s8-drw-graphs.py", "function": "opening", "labels": ["fig:drw-opening"], "sha256": "9968e835de0edbf11b7ce4a3442c44b8d9991b1680210a600b79ee7d23e72714", "alt": "(a) Rows of squares made of sticks, labelled 1 square: 4 sticks, 2 squares: 7 sticks, 3 squares: 10 sticks. (b) A grid with squares 0 to 5 across and sticks 0 to 18 up, in steps of 2. Five dots stand at 4, 7, 10, 13 and 16 above 1 to 5, and a ruler lies along them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -135,7 +135,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 211 17 L 360.02 17 L 360.02 133 L 211 133 Z M 211 17 "/>
+<path clip-rule="nonzero" d="M 211 17 L 360.02 17 L 360.02 132 L 211 132 Z M 211 17 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 201 0.18 L 218 0.18 L 218 17 L 201 17 Z M 201 0.18 "/>

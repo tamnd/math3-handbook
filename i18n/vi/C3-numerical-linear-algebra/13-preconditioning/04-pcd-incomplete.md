@@ -100,7 +100,7 @@ Cho $A$ là ma trận 5 điểm của bài toán mẫu và $c > 0$ cố định.
 Ta phát biểu điều này mà không chứng minh. Chương trình của ta dùng $c = 0$. Trong các lần chạy của ta, trường hợp này cũng cho thấy bậc $h^{-1}$ (@fig:pcd-kappa-h). Theo @prop:cgm-steps, $\kappa = O(h^{-1})$ nghĩa là $O(h^{-1/2})$ bước so với $O(h^{-1})$ bước của IC(0).
 
 ::: figure fig:pcd-kappa-h {fig=c3-pcd-kappa-h width=0.85}
-$\kappa(M^{-1} A)$ theo $1/h$ trên các thang logarit với bài toán mẫu khi không có bộ tiền điều kiện, với IC(0), MIC và SSOR tại $\omega_{\mathrm{opt}}$. Hai đường đầu có độ dốc gần 2, hai đường sau gần 1. Tại $m = 63$, các giá trị là 1659.38, 147.53, 19.58 và 16.20.
+$\kappa(M^{-1} A)$ theo $1/h$ trên các thang lôgarit với bài toán mẫu khi không có bộ tiền điều kiện, với IC(0), MIC và SSOR tại $\omega_{\mathrm{opt}}$. Hai đường đầu có độ dốc gần 2, hai đường sau gần 1. Tại $m = 63$, các giá trị là 1659.38, 147.53, 19.58 và 16.20.
 :::
 
 ## Cholesky không đầy đủ trong C1 {#sec:pcd-link-c1 link=C1}

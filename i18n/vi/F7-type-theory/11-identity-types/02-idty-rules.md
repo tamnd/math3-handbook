@@ -1,7 +1,7 @@
 ---
 title: Kiểu đồng nhất
 source: content/F7-type-theory/11-identity-types/02-idty-rules.md
-source_hash: "75dd1918"
+source_hash: "5fc6401f"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Quy tắc khử nói cách dùng một đường. Động cơ của nó là mộ
 Cho $\Gamma, x : A, y : A, p : \mathrm{Id}_A(x, y) \vdash C : \mathrm{Type}$, và cho $\Gamma, x : A \vdash c : C[x, y, p := x, x, \mathrm{refl}_x]$. Khi đó
 $$ \dfrac{\Gamma \vdash a : A \quad \Gamma \vdash b : A \quad \Gamma \vdash q : \mathrm{Id}_A(a, b)}{\Gamma \vdash \mathrm{J}_C(c, a, b, q) : C[x, y, p := a, b, q]}\ \mathrm{IdE} $$
 với quy tắc tính toán $\mathrm{J}_C(c, a, a, \mathrm{refl}_a) \to c[x := a]$. Viết thành một hằng,
-$$ \mathrm{J} : \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}).\,(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. $$
+$$ \begin{aligned} \mathrm{J} : {} & \Pi A{:}\mathrm{Type}.\,\Pi C{:}(\Pi x\,y{:}A.\,\mathrm{Id}_A(x, y) \to \mathrm{Type}). \\ &(\Pi x{:}A.\,C\,x\,x\,\mathrm{refl}_x) \to \Pi x\,y{:}A.\,\Pi p{:}\mathrm{Id}_A(x, y).\,C\,x\,y\,p. \end{aligned} $$
 :::
 
 ::: lean def:idty-j

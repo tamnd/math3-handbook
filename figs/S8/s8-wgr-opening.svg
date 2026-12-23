@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.9pt" height="123.29pt" viewBox="0 0 341.9 123.29">
 <!-- figure s8-wgr-opening from figs/S8/s8-wgr-pies.py, function opening; fig:wgr-opening -->
-<metadata id="m3-figure">{"name": "s8-wgr-opening", "source": "figs/S8/s8-wgr-pies.py", "function": "opening", "labels": ["fig:wgr-opening"], "sha256": "b7e66040f18b81797d3cd4999fe5cf81cc8b021edce42179580ff14209bb8beb"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-opening", "source": "figs/S8/s8-wgr-pies.py", "function": "opening", "labels": ["fig:wgr-opening"], "sha256": "cef09f13a1c7ba1282d2073ad967d3a22c2f9cc259d38762c36674861450f43e", "alt": "(a) A bar graph of children, scale 0 to 12: walk 12, bus 6, car 4, bike 2. (b) A pie chart of the same: walk fills the right half, bus the bottom left quarter, car a smaller slice above it, and bike the smallest slice at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

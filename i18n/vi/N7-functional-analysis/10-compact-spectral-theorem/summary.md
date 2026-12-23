@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một toán tử tự liên hợp compact có trị riêng $\lVert T \rVert$ hoặc $-\lVert T \rVert$ (@prop:cst-norm-eigenvalue). Do đó nó có một dãy trực chuẩn các vectơ riêng với $T x = \sum_n \mu_n \langle e_n, x \rangle e_n$ và $\mu_n \to 0$ (@thm:cst-spectral). Trên một không gian khả ly, có một hệ đầy đủ các vectơ riêng (@cor:cst-eigenbasis).
+- Một toán tử tự liên hợp compact có trị riêng $\lVert T \rVert$ hoặc $-\lVert T \rVert$ (@prop:cst-norm-eigenvalue). Do đó nó có một dãy trực chuẩn các vectơ riêng với $T x = \sum_n \mu_n \langle e_n, x \rangle e_n$ và $\mu_n \to 0$ (@thm:cst-spectral). Trên một không gian khả li, có một hệ đầy đủ các vectơ riêng (@cor:cst-eigenbasis).
 - Các trị riêng dương là giá trị lớn nhất của các giá trị nhỏ nhất của thương Rayleigh (@prop:cst-rayleigh-bound, @thm:cst-min-max). Các cận Rayleigh-Ritz đến từ một bài toán ma trận trên một không gian con (@alg:cst-rayleigh-ritz).
 - Các hàm tác động lên các trị riêng (@eq:cst-function), và một toán tử dương có một căn bậc hai dương duy nhất (@prop:cst-square-root). Các giá trị kỳ dị $s_n(T)$ là căn bậc hai của các trị riêng của $T^* T$ (@def:cst-singular-values), và chúng cho khai triển Schmidt (@thm:cst-schmidt).
 - Một toán tử Hilbert-Schmidt có $\sum_n \lVert T u_n \rVert^2 < \infty$ (@def:cst-hilbert-schmidt). Nó compact, với $\lVert T \rVert_{\mathrm{HS}}^2 = \sum_n s_n^2$ (@prop:cst-hs-compact). Trên $L^2[0, 1]$, đó là các toán tử tích phân có nhân bình phương khả tích (@thm:cst-hilbert-schmidt-kernel).

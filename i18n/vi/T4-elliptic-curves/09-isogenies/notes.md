@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Hasse chứng minh chặn của ông vào năm 1936 thông qua vành các tự đồng cấu của đường cong [@hasse1936]. Mục 9.4 là phương pháp của ông trong trang phục hiện đại. Deuring phân loại các vành tự đồng cấu vào năm 1941 [@deuring1941].
+Hasse chứng minh cận của ông vào năm 1936 thông qua vành các tự đồng cấu của đường cong [@hasse1936]. Mục 9.4 là phương pháp của ông trong trang phục hiện đại. Deuring phân loại các vành tự đồng cấu vào năm 1941 [@deuring1941].
 
-Weil định nghĩa cặp ghép của ông vào những năm 1940, như một phần trong chứng minh giả thuyết Riemann cho các đường cong trên trường hữu hạn. Thuật toán Miller có từ năm 1986 và được công bố năm 2004 [@miller2004]. Vélu công bố các công thức của ông trong một ghi chú ngắn năm 1971 [@velu1971]. Năm 1966, Tate chứng minh rằng trên $\mathbb{F}_q$, các đẳng giống, sau khi tenxơ với $\mathbb{Z}_\ell$, chính là các ánh xạ giữa các môđun Tate giao hoán với Frobenius [@tate1966]. Vậy hai đường cong trên $\mathbb{F}_q$ đẳng giống với nhau trên $\mathbb{F}_q$ khi và chỉ khi chúng có cùng số điểm, đây là chiều đảo của @exr:isog-isogenous-count.
+Weil định nghĩa cặp ghép của ông vào những năm 1940, như một phần trong chứng minh giả thuyết Riemann cho các đường cong trên trường hữu hạn. Thuật toán Miller có từ năm 1986 và được công bố năm 2004 [@miller2004]. Vélu công bố các công thức của ông trong một ghi chú ngắn năm 1971 [@velu1971]. Năm 1966, Tate chứng minh rằng trên $\mathbb{F}_q$, các đẳng giống, sau khi tensor với $\mathbb{Z}_\ell$, chính là các ánh xạ giữa các môđun Tate giao hoán với Frobenius [@tate1966]. Vậy hai đường cong trên $\mathbb{F}_q$ đẳng giống với nhau trên $\mathbb{F}_q$ khi và chỉ khi chúng có cùng số điểm, đây là chiều đảo của @exr:isog-isogenous-count.
 
 ## Sách khác
 
@@ -18,7 +18,7 @@ Weil định nghĩa cặp ghép của ông vào những năm 1940, như một ph
 
 ## Liên kết
 
-Chương 4 dùng đẳng giống bậc 2 của @prop:mord-two-isogeny cho định lý Mordell yếu (@thm:mord-weak). Chương 6 tạm thừa nhận các sự kiện của @prop:ecff-degree để chứng minh chặn Hasse. Mục 9.4 chứng minh chúng từ các sự kiện được trích dẫn về đẳng giống đối ngẫu và về $c_\phi$. A5, Chương 12, đã định nghĩa tôpô Krull và đặc trưng chia đường tròn được dùng trong @prop:isog-galois-gl2. A6, Chương 1, cho vành tự đồng cấu của một môđun được dùng trong mục cuối.
+Chương 4 dùng đẳng giống bậc 2 của @prop:mord-two-isogeny cho định lý Mordell yếu (@thm:mord-weak). Chương 6 tạm thừa nhận các sự kiện của @prop:ecff-degree để chứng minh cận Hasse. Mục 9.4 chứng minh chúng từ các sự kiện được trích dẫn về đẳng giống đối ngẫu và về $c_\phi$. A5, Chương 12, đã định nghĩa tôpô Krull và đặc trưng chia đường tròn được dùng trong @prop:isog-galois-gl2. A6, Chương 1, cho vành tự đồng cấu của một môđun được dùng trong mục cuối.
 
 ## Đi tiếp từ đây
 

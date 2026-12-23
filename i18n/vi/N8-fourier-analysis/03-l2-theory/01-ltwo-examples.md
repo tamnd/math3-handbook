@@ -22,7 +22,7 @@ Vậy tổng các nghịch đảo bình phương của các số lẻ bằng $\f
 
 ## Năng lượng từ các mẫu
 
-Với $M$ mẫu $f(\theta_j)$, $\theta_j = 2\pi j / M$, năng lượng gần với trung bình của $|f(\theta_j)|^2$, theo quy tắc hình thang. Các hệ số $c_n$ của @eq:fser-trapezoid là biến đổi Fourier rời rạc của các mẫu chia cho $M$. Phép biến đổi bằng $\sqrt{M}$ nhân với một ánh xạ unita (@prop:cip-dft-unitary), nên trung bình của các $|f(\theta_j)|^2$ bằng đúng $\sum_{n=0}^{M-1} |c_n|^2$. Đây là đẳng thức Parseval cho $M$ điểm.
+Với $M$ mẫu $f(\theta_j)$, $\theta_j = 2\pi j / M$, năng lượng gần với trung bình của $|f(\theta_j)|^2$, theo công thức hình thang. Các hệ số $c_n$ của @eq:fser-trapezoid là biến đổi Fourier rời rạc của các mẫu chia cho $M$. Phép biến đổi bằng $\sqrt{M}$ nhân với một ánh xạ unita (@prop:cip-dft-unitary), nên trung bình của các $|f(\theta_j)|^2$ bằng đúng $\sum_{n=0}^{M-1} |c_n|^2$. Đây là đẳng thức Parseval cho $M$ điểm.
 
 ::: algorithm alg:ltwo-energy (Năng lượng từ các mẫu)
 1. đầu vào: một hàm $f$ trên $\mathbb{T}$, số mẫu $M$

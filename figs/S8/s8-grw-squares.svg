@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="106.85pt" viewBox="0 0 377.5 106.85">
 <!-- figure s8-grw-squares from figs/S8/s8-grw-dotpats.py, function squares; fig:grw-squares -->
-<metadata id="m3-figure">{"name": "s8-grw-squares", "source": "figs/S8/s8-grw-dotpats.py", "function": "squares", "labels": ["fig:grw-squares"], "sha256": "03861d813700c575ce78f7bd10ed7450218b53f77782c5020fb2042c090658a2"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-squares", "source": "figs/S8/s8-grw-dotpats.py", "function": "squares", "labels": ["fig:grw-squares"], "sha256": "7c9ec2028afc9df141318b7584f4345b2b236bfb5bdbacb6e757874cb0b287bf", "alt": "Four squares of dots, labelled 1 times 1 = 1, 2 times 2 = 4, 3 times 3 = 9 and 4 times 4 = 16. In each, the dots of the square before are black, and a new row on top and a new column on the right are white. Between the squares are +3, +5 and +7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ $$ \Lambda(n) = \Lambda_{\le U}(n) + \sum_{\substack{d \mid n \\ d \le V}} \mu(d
 :::
 
 ::: proof
-Convolution is commutative and associative (@thm:arf-convolution-group), and $\mu * \mathbf 1 = \delta$, the function with $\delta(1) = 1$ and $\delta(n) = 0$ for $n > 1$. Since $\log = \mathbf 1 * \Lambda_{\le U} + \mathbf 1 * \Lambda_{> U}$, the function $\mu_{\le V} * \log$ is $\mu_{\le V} * \mathbf 1 * \Lambda_{\le U} + \mu_{\le V} * \mathbf 1 * \Lambda_{> U}$. Here $\mu_{\le V} * \mathbf 1 = \delta - \mu_{> V} * \mathbf 1$. So the last term is $\Lambda_{> U} - \mu_{> V} * \mathbf 1 * \Lambda_{> U}$. Solve for $\Lambda_{> U}$ and add $\Lambda_{\le U}$:
+Convolution is commutative and associative (@prop:arf-convolution-rules), and $\mu * \mathbf 1 = \delta$, the function with $\delta(1) = 1$ and $\delta(n) = 0$ for $n > 1$. Since $\log = \mathbf 1 * \Lambda_{\le U} + \mathbf 1 * \Lambda_{> U}$, the function $\mu_{\le V} * \log$ is $\mu_{\le V} * \mathbf 1 * \Lambda_{\le U} + \mu_{\le V} * \mathbf 1 * \Lambda_{> U}$. Here $\mu_{\le V} * \mathbf 1 = \delta - \mu_{> V} * \mathbf 1$. So the last term is $\Lambda_{> U} - \mu_{> V} * \mathbf 1 * \Lambda_{> U}$. Solve for $\Lambda_{> U}$ and add $\Lambda_{\le U}$:
 $$ \Lambda = \Lambda_{\le U} + \mu_{\le V} * \log - \Lambda_{\le U} * \mu_{\le V} * \mathbf 1 + \Lambda_{> U} * (\mu_{> V} * \mathbf 1) . $$
 This is @eq:anex-vaughan. The function $\mu_{> V} * \mathbf 1$ is 0 at every $k \le V$, so in the last sum only $k > V$ occur.
 :::

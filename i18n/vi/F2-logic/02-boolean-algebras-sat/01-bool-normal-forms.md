@@ -35,7 +35,7 @@ Một công thức ở **dạng chuẩn tuyển**, viết tắt DNF, khi nó là
 
 Ví dụ, $(p \vee \neg q) \wedge \neg r$ ở dạng CNF với hai mệnh đề tuyển, và $(p \wedge \neg q) \vee (\neg p \wedge q)$ ở dạng DNF. Một literal đơn lẻ ở cả hai dạng.
 
-Một phép gán chân trị thỏa một mệnh đề tuyển khi nó cho giá trị 1 ít nhất một literal của mệnh đề đó, và nó thỏa một CNF khi nó thỏa từng mệnh đề tuyển. Vậy thứ tự các literal trong một mệnh đề tuyển và các lần lặp lại không quan trọng, và điều tương tự đúng với các mệnh đề tuyển của một CNF. Các chương trình lưu một mệnh đề tuyển dưới dạng một tập literal và một CNF dưới dạng một tập mệnh đề tuyển. Theo cách nhìn này, mệnh đề tuyển rỗng không có literal nào và không phép gán nào thỏa nó, còn CNF không có mệnh đề tuyển nào thì được mọi phép gán thỏa.
+Một phép gán chân trị thỏa một mệnh đề tuyển khi nó cho giá trị 1 ít nhất một literal của mệnh đề tuyển đó, và nó thỏa một CNF khi nó thỏa từng mệnh đề tuyển. Vậy thứ tự các literal trong một mệnh đề tuyển và các lần lặp lại không quan trọng, và điều tương tự đúng với các mệnh đề tuyển của một CNF. Các chương trình lưu một mệnh đề tuyển dưới dạng một tập literal và một CNF dưới dạng một tập mệnh đề tuyển. Theo cách nhìn này, mệnh đề tuyển rỗng không có literal nào và không phép gán nào thỏa nó, còn CNF không có mệnh đề tuyển nào thì được mọi phép gán thỏa.
 
 ## Mọi công thức đều có cả hai dạng chuẩn
 
@@ -122,7 +122,7 @@ Ta khẳng định rằng $C_x$ chứa literal $x_i$ với mọi $i$. Nếu khô
 Phương pháp của `product` cho đúng $2^n$ mệnh đề tuyển với $\varphi_n$, nên cận này là chặt. @fig:bool-cnf-blowup so sánh hai kích thước. CNF là dạng mà các thuật toán thỏa được của @sec:bool-sat và @sec:bool-dpll cần, và @sec:bool-sat chỉ ra cách tránh sự bùng nổ này nếu ta đòi hỏi ít hơn sự tương đương.
 
 ::: figure fig:bool-cnf-blowup {fig=f2-bool-cnf-blowup width=0.5}
-Kích thước của $\varphi_n = (p_1 \wedge q_1) \vee \dots \vee (p_n \wedge q_n)$ so với số mệnh đề tuyển của CNF ngắn nhất của nó, với $n$ từ 1 đến 10, trên thang logarit. Công thức có $2n$ literal, và CNF có $2^n$ mệnh đề tuyển.
+Kích thước của $\varphi_n = (p_1 \wedge q_1) \vee \dots \vee (p_n \wedge q_n)$ so với số mệnh đề tuyển của CNF ngắn nhất của nó, với $n$ từ 1 đến 10, trên thang lôgarit. Công thức có $2n$ literal, và CNF có $2^n$ mệnh đề tuyển.
 :::
 
 ::: check chk:bool-normal-forms

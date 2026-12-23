@@ -1,0 +1,10 @@
+key: sierpinski1906
+type: article
+authors: [Wacław Sierpiński]
+title: O pewnem zagadnieniu z rachunku funkcyj asymptotycznych
+journal: Prace Matematyczno-Fizyczne
+volume: 17
+year: 1906
+pages: 77-118
+open: false
+note: In Polish, zbMATH JFM 37.0236.02. The number of integer points in the disc of radius R is pi R^2 + O(R^(2/3)).

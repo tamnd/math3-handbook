@@ -2336,7 +2336,7 @@
 - id: axiom-of-extensionality
   term:
     en: axiom of extensionality
-    vi: tiên đề mở rộng
+    vi: tiên đề ngoại diên
   home: F3/01-paradoxes-axioms/03-zfc-separation
   prerequisites: [set, element]
   mathlib: ZFSet.ext
@@ -5384,7 +5384,7 @@
 - id: normalization-by-evaluation
   term:
     en: normalization by evaluation
-    vi: chuẩn hóa bằng định giá
+    vi: chuẩn hóa bằng tính giá trị
   home: F7/07-dependent-types/06-dept-checking
   prerequisites: [conversion-rule]
 - id: calculus-of-inductive-constructions

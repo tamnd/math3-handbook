@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.85pt" height="124.56pt" viewBox="0 0 355.85 124.56">
 <!-- figure s3-shr-practice from figs/S3/s3-shr-practice.py, function practice; fig:shr-practice -->
-<metadata id="m3-figure">{"name": "s3-shr-practice", "source": "figs/S3/s3-shr-practice.py", "function": "practice", "labels": ["fig:shr-practice"], "sha256": "638e1672225c150a722273811ad9c5ba43a5b405e45ab4e7eb8271704fbba161"}</metadata>
+<metadata id="m3-figure">{"name": "s3-shr-practice", "source": "figs/S3/s3-shr-practice.py", "function": "practice", "labels": ["fig:shr-practice"], "sha256": "cd14bdec9bd8dce631f8f2ec6f78647306fefe9c93ee34f35596e3ca33901539", "alt": "Four panels in two rows. (a) 5 plates with 3 counters each. (b) 4 pairs of socks in a row. (c) 4 plates with 5 counters each, 3 over 2. (d) An array of counters in a frame, 3 rows of 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

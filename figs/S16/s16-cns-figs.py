@@ -78,7 +78,12 @@ def arc_at(cv, c, r, p, spread=18, **kw):
     cv.arc(c, r, a - spread, a + spread, **kw)
 
 
-@figure("s16-cns-opening", size=(4.6, 1.9), panels=2)
+ALT_CNS_OPENING = ("(a) Angle at A; an arc about A cuts the arms at B and C, small arcs cross at D, dashed AD "
+                   "halves the angle, an arc on each half. Label: bisect: easy. (b) Angle at O marked 60 degrees; "
+                   "two dashed rays end in question marks. Label: trisect: question mark.")
+
+
+@figure("s16-cns-opening", size=(4.6, 1.9), panels=2, alt=ALT_CNS_OPENING)
 def opening(a, b):
     V = A((0.0, 0.0))
     B, C = pol(0, 1.0), pol(70, 1.0)
@@ -112,10 +117,15 @@ def opening(a, b):
     b.caption = "trisect: ?"
 
 
-@figure("s16-cns-two-circles", size=(5.3, 1.55), panels=3)
+ALT_CNS_TWO_CIRCLES = ("Large circle about A, small about B. (a) Apart; dashed AB. Label: d greater than r plus s. "
+                       "(b) Crossing at P and Q. Label: d between the absolute value of r minus s and r plus s. (c) "
+                       "Nested. Label: d less than the absolute value of r minus s.")
+
+
+@figure("s16-cns-two-circles", size=(5.3, 1.55), panels=3, alt=ALT_CNS_TWO_CIRCLES)
 def two_circles(p, q, w):
     r, s = 1.0, 0.6
-    for cv, d, cap in ((p, 1.9, "d > r + s"), (q, 1.2, "|r - s| < d < r + s"), (w, 0.22, "d < r - s")):
+    for cv, d, cap in ((p, 1.9, "d > r + s"), (q, 1.2, "|r - s| < d < r + s"), (w, 0.22, "d < |r - s|")):
         C1, C2 = A((0.0, 0.0)), A((d, 0.0))
         cv.circle(C1, r, color="series1")
         cv.circle(C2, s, color="series2")
@@ -132,7 +142,12 @@ def two_circles(p, q, w):
             assert d > r + s or d < r - s
 
 
-@figure("s16-cns-triangles", size=(4.6, 2.0), panels=2)
+ALT_CNS_TRIANGLES = ("(a) The equilateral triangle ABC; arcs about A and B cross at C. (b) The triangle ABC with BC "
+                     "marked a, CA b and AB c; two arcs cross at A above BC, and two dashed arcs at a faint A' "
+                     "below it.")
+
+
+@figure("s16-cns-triangles", size=(4.6, 2.0), panels=2, alt=ALT_CNS_TRIANGLES)
 def triangles(p, q):
     Pa, Pb = A((0.0, 0.0)), A((1.0, 0.0))
     C = circles_meet(Pa, 1.0, Pb, 1.0)[0]
@@ -164,7 +179,11 @@ def triangles(p, q):
     q.caption = "three sides"
 
 
-@figure("s16-cns-copy-angle", size=(4.6, 1.75), panels=2)
+ALT_CNS_COPY_ANGLE = ("(a) The angle ABC; an arc about B cuts the arms at P and Q; dashed PQ. (b) The ray ED with X "
+                      "on it; arcs about E and X cross at Y; the ray EY and dashed XY.")
+
+
+@figure("s16-cns-copy-angle", size=(4.6, 1.75), panels=2, alt=ALT_CNS_COPY_ANGLE)
 def copy_angle(p, q):
     t, r = 48, 0.9
     B = A((0.0, 0.0))
@@ -196,7 +215,12 @@ def copy_angle(p, q):
     q.caption = "the copy"
 
 
-@figure("s16-cns-bisect", size=(4.6, 2.1), panels=2)
+ALT_CNS_BISECT = ("(a) Segment AB; arcs cross at P above, Q below; PQ is perpendicular to AB at M, one tick on AM "
+                  "and MB. (b) Angle at A; an arc cuts the arms at C and B, dashed CB; small arcs cross at D; ray "
+                  "AD meets CB at M.")
+
+
+@figure("s16-cns-bisect", size=(4.6, 2.1), panels=2, alt=ALT_CNS_BISECT)
 def bisect(p, q):
     Pa, Pb = A((0.0, 0.0)), A((1.0, 0.0))
     P, Q = circles_meet(Pa, 1.0, Pb, 1.0)
@@ -239,7 +263,12 @@ def bisect(p, q):
     q.caption = "an angle"
 
 
-@figure("s16-cns-perp-parallel", size=(4.6, 1.9), panels=2)
+ALT_CNS_PERP_PARALLEL = ("(a) Line l, P above; an arc about P cuts l at A and B, small arcs cross at Q below, PQ is "
+                         "perpendicular to l at F. (b) Lines l and n, n through P; m is perpendicular to l at F and "
+                         "to n at P.")
+
+
+@figure("s16-cns-perp-parallel", size=(4.6, 1.9), panels=2, alt=ALT_CNS_PERP_PARALLEL)
 def perp_parallel(p, q):
     P = A((0.3, 0.8))
     l0, l1 = A((-1.0, 0.0)), A((1.6, 0.0))
@@ -275,7 +304,12 @@ def perp_parallel(p, q):
     q.caption = r"the parallel through $P$"
 
 
-@figure("s16-cns-tangents", size=(3.6, 2.0))
+ALT_CNS_TANGENTS = ("A circle about O at the left, P to the right. The dashed circle on OP, centre M, cuts it at T1 "
+                    "above and T2 below. Right-angle marks at T1 and T2 lie between OT1, OT2 and the lines from P "
+                    "through T1 and T2.")
+
+
+@figure("s16-cns-tangents", size=(3.6, 2.0), alt=ALT_CNS_TANGENTS)
 def tangents(c):
     O, P = A((0.0, 0.0)), A((2.4, 0.0))
     M = (O + P) / 2
@@ -295,7 +329,12 @@ def tangents(c):
     c.point(P, "P", pos="right")
 
 
-@figure("s16-cns-ssa", size=(3.8, 1.9))
+ALT_CNS_SSA = ("A horizontal ray from A and AB, marked 10, at an angle marked 30 degrees. Dashed BF, marked 5, "
+               "meets the ray at F at a right angle. An arc about B cuts the ray at C1 and C2; BC1 and BC2 are "
+               "drawn, BC2 marked 7.")
+
+
+@figure("s16-cns-ssa", size=(3.8, 1.9), alt=ALT_CNS_SSA)
 def ssa(c):
     k = 0.17
     Pa = A((0.0, 0.0))
@@ -322,7 +361,11 @@ def ssa(c):
     c.point(F, "F", pos="below")
 
 
-@figure("s16-cns-divide", size=(3.6, 1.7))
+ALT_CNS_DIVIDE = ("AB along the bottom and a ray from A rising to the right, with A1 to A5 at equal steps. A5B is "
+                  "drawn, and dashed lines from A1 to A4, parallel to A5B, meet AB at B1, B2, B3 and B4.")
+
+
+@figure("s16-cns-divide", size=(3.6, 1.7), alt=ALT_CNS_DIVIDE)
 def divide(c):
     Pa, Pb = A((0.0, 0.0)), A((2.5, 0.0))
     u = pol(32, 0.42)
@@ -341,7 +384,12 @@ def divide(c):
     c.point(Pb, "B", pos="below right")
 
 
-@figure("s16-cns-arithmetic", size=(4.8, 1.95), panels=2)
+ALT_CNS_ARITHMETIC = ("(a) Rays from O through A, B and through C, X; AC and BX drawn. Label: OX equals bc over a. "
+                      "(b) Semicircle on AB; AH marked a, HB 1; HC, marked square root of a, perpendicular to AB; "
+                      "CA, CB drawn.")
+
+
+@figure("s16-cns-arithmetic", size=(4.8, 1.95), panels=2, alt=ALT_CNS_ARITHMETIC)
 def arithmetic(p, q):
     a, b, cc = 0.8, 1.5, 0.7
     O = A((0.0, 0.0))
@@ -382,7 +430,11 @@ def arithmetic(p, q):
     q.caption = r"$HC = \sqrt{a}$"
 
 
-@figure("s16-cns-neusis", size=(3.6, 1.9))
+ALT_CNS_NEUSIS = ("A circle about O; a horizontal line from D at far left passes O to A on the circle. A line from "
+                  "D cuts the circle at C and B. One tick each on DC, CO, OB. Angle at D marked x, angle AOB 3x.")
+
+
+@figure("s16-cns-neusis", size=(3.6, 1.9), alt=ALT_CNS_NEUSIS)
 def neusis(c):
     t = 75.0
     O = A((0.0, 0.0))
@@ -409,7 +461,12 @@ def neusis(c):
     c.point(D, "D", pos="below left")
 
 
-@figure("s16-cns-wrong-trisection", size=(3.4, 1.6))
+ALT_CNS_WRONG_TRISECTION = ("A wide triangle ABC, A at the top, BC at the bottom. D and E split BC into three parts "
+                            "with one tick each, and AD and AE are drawn. The angles at A are marked 30, 60 and 30 "
+                            "degrees, left to right.")
+
+
+@figure("s16-cns-wrong-trisection", size=(3.4, 1.6), alt=ALT_CNS_WRONG_TRISECTION)
 def wrong_trisection(c):
     Pa = A((0.0, 1.0))
     B, C = Pa + pol(210, 2.0), Pa + pol(330, 2.0)

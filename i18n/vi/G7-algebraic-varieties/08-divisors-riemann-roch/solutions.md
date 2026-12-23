@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G7-algebraic-varieties/08-divisors-riemann-roch/solutions.md
-source_hash: "c1ea73c1"
+source_hash: "d391d190"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ $$ r = \Bigl( -\frac{1}{a} , \ -\frac{b}{a^2} \Bigr) . $$
 ::: solution exr:cdiv-genus-two
 1. Ta có $l(K) = 2$ và $\deg K = 2$. Một phần tử khác không của $L(K)$ cho một ước chính tắc hữu hiệu, nên ta có thể giả sử $K \ge 0$. Khi đó $1 \in L(K)$, và có một hàm khác hằng $f \in L(K)$. Ước các cực điểm của nó nhiều nhất là $K$, nên bậc của nó là $1$ hoặc $2$. Bậc $1$ sẽ cho $C \cong \mathbb{P}^1$, là đường cong có giống $0$. Vậy bậc là $2$.
 2. Cho $f_j$ có bậc $2$, và gọi $D_j$ là ước các cực điểm của nó. Khi đó $\deg D_j = 2 = 2g - 2$, và $1, f_j \in L(D_j)$ cho $l(D_j) \ge 2 = g$. Theo @lem:cdiv-canonical-test cả hai $D_j$ đều chính tắc. Vậy $l(D_j) = 2$, các hàm $1, f_j$ là một cơ sở của $L(D_j)$, và $D_1 - D_2 = \operatorname{div} h$ với một $h$ nào đó. Ánh xạ $f \mapsto fh$ là một đẳng cấu $L(D_1) \to L(D_2)$. Vậy $1 = h(c + df_1)$ và $f_2 = h(a + bf_1)$ với $a, b, c, d \in k$. Thương của hai đẳng thức này là điều cần chứng minh.
-3. Theo @thm:cdiv-hurwitz ta có $2 = 2 \cdot (-2) + \sum(e_p - 1)$, và $e_p \le 2$. Vậy có $6$ điểm phân nhánh. Không có hai điểm nào trong số đó nằm trong cùng một thớ, vì tổng các chỉ số trong một thớ là $2$. Vậy có $6$ điểm rẽ nhánh.
+3. Theo @thm:cdiv-hurwitz ta có $2 = 2 \cdot (-2) + \sum(e_p - 1)$, và $e_p \le 2$. Vậy có $6$ điểm phân nhánh. Không có hai điểm nào trong số đó nằm trong cùng một thớ, vì tổng các chỉ số trong một thớ là $2$. Vậy có $6$ điểm phân nhánh.
 :::
 
 ::: solution exr:cdiv-embedding
@@ -186,7 +186,7 @@ Ta nói rằng một ánh xạ tuyến tính có *hạng hữu hạn* nếu ản
 $$ [T_f, T_g] = \pi g(1 - \pi)f - \pi f(1 - \pi)g \qquad \text{trên } A , $$
    và cả hai số hạng đều có hạng hữu hạn.
 
-   *Tính độc lập với $\pi$.* Cho $\pi'$ là một phép chiếu khác và $T'_f = T_f + X_f$, nên $X_f = (\pi' - \pi)f$ trên $A$. Ánh xạ $\pi' - \pi$ bằng $0$ trên $A$, và $(fA + A)/A$ có số chiều hữu hạn. Vậy $X_f$ có hạng hữu hạn. Khi đó $[T'_f, T'_g] - [T_f, T_g] = [X_f, T_g] + [T_f, X_g] + [X_f, X_g]$, và mỗi giao hoán tử với một ánh xạ có hạng hữu hạn đều có vết $0$.
+   *Tính độc lập với $\pi$.* Cho $\pi'$ là một phép chiếu khác và $T'_f = T_f + X_f$, nên $X_f = (\pi' - \pi)f$ trên $A$. Ánh xạ $\pi' - \pi$ bằng $0$ trên $A$, và $(fA + A)/A$ có số chiều hữu hạn. Vậy $X_f$ có hạng hữu hạn. Khi đó $[T'_f, T'_g] - [T_f, T_g] = [X_f, T_g] + [T_f, X_g] + [X_f, X_g]$, và mỗi hoán tử với một ánh xạ có hạng hữu hạn đều có vết $0$.
 
    *Thay đổi hữu hạn.* Cho $\pi' : V \to A'$ và $\rho : A' \to A$ là các phép chiếu, và lấy $\pi = \rho\pi'$ cho $A$. Cho $T'_f$ là ánh xạ ứng với $A'$. Ánh xạ $T_f\rho$ trên $A'$ sai khác $T'_f$ bởi một ánh xạ có hạng hữu hạn: trên $A$ hiệu là $(1 - \rho)\pi'f$, và $1 - \rho$ có hạng hữu hạn trên $A'$. Hạt nhân của $\rho$ có số chiều hữu hạn. Như trước, $\operatorname{Tr}[T'_f, T'_g] = \operatorname{Tr}[T_f\rho, T_g\rho]$. Vì $\rho$ là ánh xạ đồng nhất trên $A$, $[T_f\rho, T_g\rho] = [T_f, T_g]\rho$, và vết của nó là $R_A(f, g)$.
 
@@ -239,7 +239,7 @@ func Counts(p int) map[int]int {
    Với $p = 13$ có $156$ đường bậc ba trơn.
 
    | $n$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ | $13$ | $14$ | $15$ | $16$ | $17$ | $18$ | $19$ | $20$ | $21$ |
-   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+   | ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
    | đường bậc ba | $2$ | $9$ | $8$ | $15$ | $6$ | $20$ | $12$ | $12$ | $12$ | $20$ | $6$ | $15$ | $8$ | $9$ | $2$ |
 
    Mọi $n$ thỏa mãn $\lvert n - 14 \rvert \le 7 < 2\sqrt{13}$.

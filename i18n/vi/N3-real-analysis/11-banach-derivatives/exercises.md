@@ -70,7 +70,7 @@ Cho $f(x) = x + 2 x^2 \sin(1/x)$ với $x \ne 0$, và $f(0) = 0$.
 
 1. Chứng minh rằng $f'(0) = 1$.
 2. Chứng minh rằng $f'(x) < 0$ tại $x = 1/(2\pi n)$ với $n$ lớn, và suy ra rằng $f$ không đơn ánh trên bất kỳ khoảng nào quanh $0$.
-3. Chứng minh rằng $f$ không khả vi chặt tại $0$. Giả thiết nào của @thm:bder-inverse-function không thỏa mãn?
+3. Chứng minh rằng $f$ không khả vi ngặt tại $0$. Giả thiết nào của @thm:bder-inverse-function không thỏa mãn?
 :::
 
 ::: exercise exr:bder-newton-compute {level=2 compute=true}

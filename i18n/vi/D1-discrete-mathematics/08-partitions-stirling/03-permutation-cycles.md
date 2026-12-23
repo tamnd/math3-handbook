@@ -9,7 +9,7 @@ reviewed_by: ""
 Chương 2 đã viết một hoán vị $\sigma$ của $[n]$ thành từ $\sigma(1) \sigma(2) \cdots \sigma(n)$ (@def:permutation). Lấy $\sigma = 4\,7\,1\,3\,8\,6\,2\,5$, một hoán vị của $[8]$, và đi theo các mũi tên $i \to \sigma(i)$. Từ 1 ta đi tới 4, rồi tới 3, rồi quay về 1. Từ 2 ta đi tới 7 và quay về 2. Từ 5 ta đi tới 8 và quay về, còn 6 đi tới chính nó. Vậy $\sigma$ di chuyển các phần tử quanh bốn vòng khép kín, như trong @fig:ptn-cycles. Mục này chứng minh rằng mỗi hoán vị của một tập hữu hạn chia tập đó thành các vòng như vậy, và đếm các hoán vị theo số vòng của chúng.
 
 ::: figure fig:ptn-cycles {fig=d1-permutation-cycles width=0.9}
-Bên trái: hoán vị $\sigma = 4\,7\,1\,3\,8\,6\,2\,5$ của $[8]$, với $\sigma(i)$ ở dưới mỗi $i$. Bên phải: các mũi tên $i \to \sigma(i)$ tạo thành bốn chu trình, $(1\,4\,3)$, $(2\,7)$, $(5\,8)$ và điểm cố định $(6)$.
+Bên trái: hoán vị $\sigma = 4\,7\,1\,3\,8\,6\,2\,5$ của $[8]$, với $\sigma(i)$ ở dưới mỗi $i$. Bên phải: các mũi tên $i \to \sigma(i)$ tạo thành bốn chu trình, $(1\,4\,3)$, $(2\,7)$, $(5\,8)$ và điểm bất động $(6)$.
 :::
 
 ## Chu trình
@@ -17,7 +17,7 @@ Bên trái: hoán vị $\sigma = 4\,7\,1\,3\,8\,6\,2\,5$ của $[8]$, với $\si
 Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$, và viết $\sigma^i$ cho $\sigma$ áp dụng $i$ lần, với $\sigma^0$ là ánh xạ đồng nhất. Cho $a \in A$. Các phần tử $a, \sigma(a), \sigma^2(a), \dots$ đều nằm trong tập hữu hạn $A$, nên có hai phần tử trong số đó bằng nhau, chẳng hạn $\sigma^i(a) = \sigma^j(a)$ với $i < j$. Vì $\sigma$ là đơn ánh, ta có thể giản ước $\sigma$ ở bên trái $i$ lần, và ta được $\sigma^{j-i}(a) = a$. Vậy có một số nguyên nhỏ nhất $\ell \ge 1$ với $\sigma^\ell(a) = a$. Các phần tử $a, \sigma(a), \dots, \sigma^{\ell-1}(a)$ đôi một khác nhau: nếu $\sigma^i(a) = \sigma^j(a)$ với $0 \le i < j < \ell$, cùng phép giản ước đó cho $\sigma^{j-i}(a) = a$ với $0 < j - i < \ell$, trái với cách chọn $\ell$.
 
 ::: definition def:cycle-decomposition (Chu trình và phân tích chu trình)
-Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$, cho $a \in A$, và cho $\ell \ge 1$ là số nguyên nhỏ nhất với $\sigma^\ell(a) = a$. Chu trình của $\sigma$ qua $a$ là danh sách $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$, và $\ell$ là độ dài của nó. Một chu trình độ dài 1 là một điểm cố định của $\sigma$. **Phân tích chu trình** của $\sigma$ là danh sách các chu trình khác nhau của nó, viết cạnh nhau.
+Cho $\sigma$ là một hoán vị của một tập hữu hạn $A$, cho $a \in A$, và cho $\ell \ge 1$ là số nguyên nhỏ nhất với $\sigma^\ell(a) = a$. Chu trình của $\sigma$ qua $a$ là danh sách $(a \; \sigma(a) \; \cdots \; \sigma^{\ell-1}(a))$, và $\ell$ là độ dài của nó. Một chu trình độ dài 1 là một điểm bất động của $\sigma$. **Phân tích chu trình** của $\sigma$ là danh sách các chu trình khác nhau của nó, viết cạnh nhau.
 :::
 
 ::: lean def:cycle-decomposition
@@ -69,7 +69,7 @@ $$ c(n, k) = (n - 1) \, c(n - 1, k) + c(n - 1, k - 1) . $$ {#eq:ptn-first-rule}
 ::: proof
 Sắp xếp các hoán vị của $[n]$ có $k$ chu trình theo chu trình chứa $n$.
 
-Nếu $n$ là một điểm cố định, bỏ chu trình $(n)$ đi. Phần còn lại là một hoán vị của $[n - 1]$ có $k - 1$ chu trình, và mỗi hoán vị như vậy xuất hiện một lần. Điều này cho $c(n - 1, k - 1)$ hoán vị.
+Nếu $n$ là một điểm bất động, bỏ chu trình $(n)$ đi. Phần còn lại là một hoán vị của $[n - 1]$ có $k - 1$ chu trình, và mỗi hoán vị như vậy xuất hiện một lần. Điều này cho $c(n - 1, k - 1)$ hoán vị.
 
 Nếu $n$ nằm trên một chu trình độ dài ít nhất 2, bỏ $n$ khỏi chu trình của nó: phần tử đứng trước $n$ bây giờ đi tới phần tử đứng sau $n$. Kết quả $\tau$ là một hoán vị của $[n - 1]$ có $k$ chu trình. Ngược lại, từ một $\tau$ như vậy, ta được một hoán vị thuộc loại này bằng cách đặt $n$ vào một chu trình ngay sau một $i \in [n - 1]$ nào đó, tức là bằng cách đặt $\sigma(i) = n$ và $\sigma(n) = \tau(i)$. Có $n - 1$ cách chọn $i$, cho $n - 1$ hoán vị khác nhau. Mỗi $\sigma$ thuộc loại này xuất hiện đúng một lần, từ chính $\tau$ của nó với $i$ là phần tử đứng trước $n$. Điều này cho $(n - 1) \, c(n - 1, k)$ hoán vị, và quy tắc cộng cộng hai trường hợp lại.
 :::

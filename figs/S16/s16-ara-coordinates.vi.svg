@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.72pt" height="119.74pt" viewBox="0 0 139.72 119.74">
 <!-- figure s16-ara-coordinates from figs/S16/s16-ara-uses.py, function coordinates; fig:ara-coordinates -->
-<metadata id="m3-figure">{"name": "s16-ara-coordinates", "source": "figs/S16/s16-ara-uses.py", "function": "coordinates", "labels": ["fig:ara-coordinates"], "sha256": "849e989810b8c5090c1452fe5bed843312ad4c4a741c1043403aa359f5aad3b7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-coordinates", "source": "figs/S16/s16-ara-uses.py", "function": "coordinates", "labels": ["fig:ara-coordinates"], "sha256": "2a8e1b784a978dd700782470df695b98c4717522ec576e374ca155f202875412", "alt": "Một hình vuông trên lưới ô đơn vị chứa một ngũ giác có các đỉnh ghi (1, 0) và (5, 1) ở dưới, (6, 4) bên phải, (3, 6) ở trên và (0, 3) bên trái. Các đoạn kẻ từ (5, 1) cắt ra một hình vuông nhỏ ở góc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

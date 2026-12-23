@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-proofs/04-sets/solutions.md
-source_hash: "dc3fc7cc"
+source_hash: "e208f086"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sets-product-compute
-1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ và $B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\}$.
+1. $A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}$ và
+   $$ B \times A = \{(x, 1), (y, 1), (z, 1), (x, 2), (y, 2), (z, 2)\} . $$
 2. $A \times A = \{(1, 1), (1, 2), (2, 1), (2, 2)\}$, và $\lvert A \times B \times A \rvert = 2 \cdot 3 \cdot 2 = 12$.
 3. Một cặp thuộc cả hai tập có thành phần thứ nhất thuộc $A$ và thuộc $B$. Vì $A \cap B = \varnothing$, không có cặp nào như vậy, và giao là $\varnothing$.
 :::

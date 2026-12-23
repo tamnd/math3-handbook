@@ -10,7 +10,11 @@ from s3kit import LIGHT, check, squares
 LONG, WIDE_CM = 4, 3
 
 
-@figure("s3-csq-cm", size=(2.6, 1.9))
+ALT = ("A rectangle cut by lines into 3 rows of 4 equal squares. 4 cm is written under its long side and 3 cm at "
+       "its left side.")
+
+
+@figure("s3-csq-cm", size=(2.6, 1.9), alt=ALT)
 def cm(c):
     kid(c)
     w, h = squares(c, WIDE_CM, LONG, at=(0.0, 0.0), u=1.0, fill=LIGHT)

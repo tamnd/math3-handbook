@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.79pt" height="108.85pt" viewBox="0 0 239.79 108.85">
 <!-- figure s8-fsh-goals from figs/S8/s8-fsh-level.py, function goals; fig:fsh-goals -->
-<metadata id="m3-figure">{"name": "s8-fsh-goals", "source": "figs/S8/s8-fsh-level.py", "function": "goals", "labels": ["fig:fsh-goals"], "sha256": "e5ec21b0140413245455c7b25087c353bea4226e68078eff90864c190f0546ab"}</metadata>
+<metadata id="m3-figure">{"name": "s8-fsh-goals", "source": "figs/S8/s8-fsh-level.py", "function": "goals", "labels": ["fig:fsh-goals"], "sha256": "c64066aa5219bf54a835437c98ae461992427f339e3f2911656349b284de0311", "alt": "Five places on a line, labelled game 1 to game 5, with towers of 2, 0, 3, 1 and 4 cubes and the number over each. Game 2 has only the number 0 and no cubes. A dashed line, labelled mean 2, runs across at the height of 2 cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

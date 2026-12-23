@@ -35,7 +35,7 @@ Bên trong bán kính hội tụ, phép tính dẫn tới @eq:frob-frobenius-rec
 
 Nếu $p$ và $q$ là đa thức thì các chuỗi Frobenius hội tụ với mọi $t$. Với các nghiệm phức $\alpha \pm i \beta$, cùng chứng minh đó áp dụng được với các hệ số phức, và phần thực và phần ảo của $t^{\alpha + i\beta} h(t)$ tạo thành một hệ nghiệm cơ bản.
 
-## Trường hợp có logarit
+## Trường hợp có lôgarit
 
 Nếu $r_1 - r_2 = N$ là một số nguyên thì phần đầu của định lý vẫn cho $y_1$. Phương pháp hạ bậc cho nghiệm thứ hai và dạng của nó.
 
@@ -60,19 +60,19 @@ là một nghiệm thứ hai, độc lập với $y_1$. Vì $t^{r_1 - N} = t^{r_
 Điều này chứng minh dạng trên $(0, \rho)$. Để đạt tới $R$, thế dạng này vào phương trình: nó cho một hệ thức truy hồi cho các $b_k$ với cùng các thừa số $F(r_2 + k)$ như trước, và chuỗi trội trong chứng minh của @thm:frob-frobenius áp dụng được. Ta bỏ qua các chi tiết.
 :::
 
-Trong thực hành, người ta không dùng tích phân. Người ta thế dạng của @prop:frob-log-case vào phương trình và giải tìm $c$ và các $b_k$. Với $N \ge 1$, hệ thức truy hồi từ $r_2$ chạy như trong @eq:frob-frobenius-recurrence cho tới $k = N - 1$. Tại $k = N$, thừa số $F(r_2 + N)$ bằng $0$. Nếu phần còn lại của phương trình ở bước này cũng bằng $0$ thì $b_N$ tự do, $c = 0$, và không có logarit. Ngược lại, $c \ne 0$ được xác định bởi bước này.
+Trong thực hành, người ta không dùng tích phân. Người ta thế dạng của @prop:frob-log-case vào phương trình và giải tìm $c$ và các $b_k$. Với $N \ge 1$, hệ thức truy hồi từ $r_2$ chạy như trong @eq:frob-frobenius-recurrence cho tới $k = N - 1$. Tại $k = N$, thừa số $F(r_2 + N)$ bằng $0$. Nếu phần còn lại của phương trình ở bước này cũng bằng $0$ thì $b_N$ tự do, $c = 0$, và không có lôgarit. Ngược lại, $c \ne 0$ được xác định bởi bước này.
 
-::: example ex:frob-log-needed (Một logarit khi $N = 1$)
+::: example ex:frob-log-needed (Một lôgarit khi $N = 1$)
 Phương trình $t^2 y'' - t y = 0$ có $p = 0$ và $q = -t$, nên $F(r) = r(r - 1)$, với các nghiệm $r_1 = 1$ và $r_2 = 0$. Với $r_1$, hệ thức truy hồi @eq:frob-frobenius-recurrence là $(k + 1) k \, a_k = a_{k-1}$, nên
 $$ y_1(t) = \sum_{k \ge 0} \frac{t^{k+1}}{k! \, (k + 1)!} = t + \frac{t^2}{2} + \frac{t^3}{12} + \cdots . $$
-Với $r_2 = 0$, hệ thức truy hồi là $k(k - 1) b_k = b_{k-1}$, và tại $k = 1$ nó nói rằng $0 = b_0 = 1$. Vậy không có nghiệm nào không chứa logarit. Với $y_2 = c \, y_1 \ln t + \sum_k b_k t^k$, quy tắc tích cho
+Với $r_2 = 0$, hệ thức truy hồi là $k(k - 1) b_k = b_{k-1}$, và tại $k = 1$ nó nói rằng $0 = b_0 = 1$. Vậy không có nghiệm nào không chứa lôgarit. Với $y_2 = c \, y_1 \ln t + \sum_k b_k t^k$, quy tắc tích cho
 $$ t^2 (y_1 \ln t)'' - t (y_1 \ln t) = \ln t \, (t^2 y_1'' - t y_1) + 2t y_1' - y_1 = 2t y_1' - y_1 = t + \cdots , $$
 và hệ số của $t$ trong phương trình cho $y_2$ là $c - b_0 = 0$. Vậy $c = 1$.
 :::
 
 ## Đạo hàm theo số mũ của Frobenius
 
-Với một nghiệm kép của phương trình chỉ số, có một cách thứ hai dẫn tới logarit, đó là cách của [@frobenius1873]. Xem $r$ là một biến. Giải @eq:frob-frobenius-recurrence với $k \ge 1$ và $a_0 = 1$; các $a_k(r)$ là các hàm hữu tỉ của $r$, xác định gần $r_1$. Với $Y(t, r) = t^r \sum_k a_k(r) t^k$, mọi hệ số trừ hệ số đầu tiên đều triệt tiêu, nên
+Với một nghiệm kép của phương trình chỉ số, có một cách thứ hai dẫn tới lôgarit, đó là cách của [@frobenius1873]. Xem $r$ là một biến. Giải @eq:frob-frobenius-recurrence với $k \ge 1$ và $a_0 = 1$; các $a_k(r)$ là các hàm hữu tỉ của $r$, xác định gần $r_1$. Với $Y(t, r) = t^r \sum_k a_k(r) t^k$, mọi hệ số trừ hệ số đầu tiên đều triệt tiêu, nên
 $$ t^2 Y_{tt} + t p Y_t + q Y = F(r) \, t^r . $$
 Tại một nghiệm kép, $F(r) = (r - r_1)^2$. Lấy đạo hàm theo $r$: vế phải trở thành $2(r - r_1) t^r + (r - r_1)^2 t^r \ln t$, biểu thức này bằng không tại $r = r_1$. Các đạo hàm theo $t$ và theo $r$ giao hoán, nên
 $$ \frac{\partial Y}{\partial r}(t, r_1) = y_1(t) \ln t + t^{r_1} \sum_{k \ge 1} a_k'(r_1) \, t^k $$

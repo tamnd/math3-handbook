@@ -44,7 +44,7 @@ Up to $|D| = 10^6$ the class number is $1$ exactly for the nine numbers $D = -3,
 
 Tatuzawa's theorem comes near. If $h(D) = 1$ and $D < -4$, then $L(1, \chi_D) = \frac{\pi}{\sqrt{|D|}}$. By @thm:ansg-tatuzawa with $\varepsilon = \frac14$ this is at least $\frac{1}{64 \cdot 7776} |D|^{-1/4}$, with at most one exception. So $|D| \le (64 \cdot 7776 \, \pi)^4 < 6 \cdot 10^{24}$, and beyond this bound there is at most one $D$ with class number $1$. K. Heegner, A. Baker and H. Stark showed with other methods that it does not exist [@heegner1952; @baker1966; @stark1967].
 
-For all class numbers there is now an effective theorem. D. Goldfeld showed in 1976 that an elliptic curve whose L-function has a zero of order at least $3$ at its central point gives an effective lower bound for all $h(D)$ [@goldfeld1976]. B. Gross and D. Zagier found such a curve [@gross1986].
+For all class numbers there is now an effective theorem. D. Goldfeld showed in 1976 that an elliptic curve whose L-function has a zero of high enough order at its central point gives an effective lower bound for all $h(D)$ [@goldfeld1976]. B. Gross and D. Zagier found a curve that is good enough, with order $3$ [@gross1986].
 
 ::: theorem thm:ansg-goldfeld-gross-zagier (Goldfeld, Gross and Zagier)
 There is a constant $C > 0$, which one can compute, such that for every fundamental discriminant $D < 0$

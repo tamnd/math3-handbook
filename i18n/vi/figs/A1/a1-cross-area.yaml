@@ -1,2 +1,4 @@
 # The labels of figs/A1/a1-cross-area.py in Vietnamese.
 '$\text{area } 3$': '$\text{diện tích } 3$'
+alt:
+  a1-cross-area: Các trục x, y, z. Mũi tên u dọc trục x và mũi tên v trên mặt sàn tạo thành một hình bình hành tô màu ghi diện tích 3. Mũi tên tích có hướng u x v = (0, 0, 3) đi lên dọc trục z, có dấu góc vuông ở chân.

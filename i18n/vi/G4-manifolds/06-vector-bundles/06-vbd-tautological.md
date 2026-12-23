@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một điểm của $\mathbb{R}P^n$ là một đường thẳng qua gốc tọa độ của $\mathbb{R}^{n+1}$. Vậy mỗi điểm của $\mathbb{R}P^n$ mang theo một đường thẳng, đó là chính điểm ấy khi được xem như một không gian con. Các đường thẳng này tạo thành một phân thớ đường thẳng trên $\mathbb{R}P^n$, và dải Möbius là trường hợp đầu tiên của nó.
+Một điểm của $\mathbb{R}P^n$ là một đường thẳng qua gốc tọa độ của $\mathbb{R}^{n+1}$. Vậy mỗi điểm của $\mathbb{R}P^n$ mang theo một đường thẳng, đó là chính điểm ấy khi được xem như một không gian con. Các đường thẳng này tạo thành một phân thớ đường trên $\mathbb{R}P^n$, và dải Möbius là trường hợp đầu tiên của nó.
 
 ::: definition def:vbd-tautological (Phân thớ tự nhiên)
 **Phân thớ tự nhiên** trên $\mathbb{R}P^n$ là
@@ -14,7 +14,7 @@ $$ \gamma^1_n = \{ ([\mathbf{x}], \mathbf{v}) \in \mathbb{R}P^n \times \mathbb{R
 Thớ phía trên $[\mathbf{x}]$ chính là đường thẳng $\mathbb{R}\mathbf{x}$. Tổng quát hơn, phân thớ tự nhiên $\gamma^k(\mathbb{R}^n)$ trên đa tạp Grassmann $\mathrm{Gr}(k, \mathbb{R}^n)$ của @def:smf-grassmannian có thớ $S$ phía trên điểm $S$.
 :::
 
-Phân thớ $\gamma^1_n$ là một phân thớ đường thẳng con của tích $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. Trên bản đồ afin $U_i = \{ x^i \ne 0 \}$ của @eq:smf-affine-chart, lát cắt
+Phân thớ $\gamma^1_n$ là một phân thớ đường con của tích $\mathbb{R}P^n \times \mathbb{R}^{n+1}$. Trên bản đồ afin $U_i = \{ x^i \ne 0 \}$ của @eq:smf-affine-chart, lát cắt
 $$ s_i[\mathbf{x}] = \Big( [\mathbf{x}], \ \frac{\mathbf{x}}{x^i} \Big) $$
 không phụ thuộc vào cách chọn $\mathbf{x}$ trên đường thẳng, và nó sinh ra thớ. Trong bản đồ, $\mathbf{x}/x^i$ là vectơ $\mathbf{v}$ của @thm:smf-projective, có phần tử $1$ tại vị trí $i$ và các tọa độ bản đồ ở các vị trí còn lại, nên $s_i$ trơn. Theo @thm:vbd-frame-trivial, lát cắt này cho tầm thường hóa địa phương $\Phi_i([\mathbf{x}], \mathbf{v}) = ([\mathbf{x}], v^i)$ trên $U_i$, vì $\mathbf{v} = v^i \, \mathbf{x}/x^i$. Từ đó suy ra các hàm chuyển: nếu $\mathbf{v} = c\,\mathbf{x}/x^j$ thì $v^i = c\,x^i/x^j$. Vậy
 $$ g_{ij}[\mathbf{x}] = \frac{x^i}{x^j} , \qquad [\mathbf{x}] \in U_i \cap U_j . $$ {#eq:vbd-tautological-transition}
@@ -47,7 +47,7 @@ Với $n \ge 1$, mỗi lát cắt liên tục của $\gamma^1_n$ đều có mộ
 :::
 
 ::: proof
-Cho $s$ là một lát cắt liên tục, và viết $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ với $\mathbf{x} \in S^n$. Khi đó $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$, với thành phần thứ hai của $s$, nên $\lambda$ là một hàm liên tục trên $S^n$. Hai điểm $\mathbf{x}$ và $-\mathbf{x}$ cho cùng một đường thẳng, nên $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$, và $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$. Nối $\mathbf{x}$ với $-\mathbf{x}$ bằng một đường đi trong $S^n$, tập này liên thông khi $n \ge 1$. Dọc theo đường đi, $\lambda$ đi từ $\lambda(\mathbf{x})$ đến $-\lambda(\mathbf{x})$, nên nó bằng $0$ tại một điểm nào đó, theo định lý giá trị trung gian. Tại điểm đó $s$ bằng không. Theo @thm:vbd-frame-trivial, một phân thớ đường thẳng tầm thường có một lát cắt không có không điểm.
+Cho $s$ là một lát cắt liên tục, và viết $s[\mathbf{x}] = ([\mathbf{x}], \lambda(\mathbf{x})\,\mathbf{x})$ với $\mathbf{x} \in S^n$. Khi đó $\lambda(\mathbf{x}) = \langle s[\mathbf{x}], \mathbf{x} \rangle$, với thành phần thứ hai của $s$, nên $\lambda$ là một hàm liên tục trên $S^n$. Hai điểm $\mathbf{x}$ và $-\mathbf{x}$ cho cùng một đường thẳng, nên $\lambda(-\mathbf{x})(-\mathbf{x}) = \lambda(\mathbf{x})\,\mathbf{x}$, và $\lambda(-\mathbf{x}) = -\lambda(\mathbf{x})$. Nối $\mathbf{x}$ với $-\mathbf{x}$ bằng một đường đi trong $S^n$, tập này liên thông khi $n \ge 1$. Dọc theo đường đi, $\lambda$ đi từ $\lambda(\mathbf{x})$ đến $-\lambda(\mathbf{x})$, nên nó bằng $0$ tại một điểm nào đó, theo định lý giá trị trung gian. Tại điểm đó $s$ bằng không. Theo @thm:vbd-frame-trivial, một phân thớ đường tầm thường có một lát cắt không có không điểm.
 :::
 
 ## Đa tạp Grassmann

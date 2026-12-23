@@ -56,7 +56,7 @@ $$ a = \inf \{ \langle x, T x \rangle : \lVert x \rVert = 1 \} , \qquad b = \sup
 Khi đó $\sigma(T) \subseteq [a, b]$, và cả $a$ lẫn $b$ đều thuộc $\sigma(T)$. Đặc biệt, $\sigma(T)$ gồm các số thực.
 :::
 
-@exr:sptr-self-adjoint đưa ra chứng minh, với chặn dưới $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$.
+@exr:sptr-self-adjoint đưa ra chứng minh, với cận dưới $\lVert (z - T) x \rVert \ge \operatorname{dist}(z, [a, b]) \, \lVert x \rVert$.
 
 Với một ma trận đối xứng $2 \times 2$, các số $a$ và $b$ là hai trị riêng. @fig:sptr-self-adjoint minh họa ma trận có các hàng $(2, 1)$ và $(1, 0)$. Trên vectơ đơn vị $x = (\cos\theta, \sin\theta)$,
 $$ \langle x, T x \rangle = 2 \cos^2\theta + 2 \sin\theta \cos\theta = 1 + \cos 2\theta + \sin 2\theta = 1 + \sqrt2 \, \sin \Big( 2\theta + \frac{\pi}{4} \Big) . $$

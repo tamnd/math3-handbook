@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.54pt" height="119.28pt" viewBox="0 0 374.54 119.28">
 <!-- figure s2-col-which-way from figs/S2/s2-col-which-way.py, function which_way; fig:col-which-way -->
-<metadata id="m3-figure">{"name": "s2-col-which-way", "source": "figs/S2/s2-col-which-way.py", "function": "which_way", "labels": ["fig:col-which-way"], "sha256": "6471a04d6a5f2fc2d8b0569e34a9d7e634a2cd95bea12dcd6fa908491fe7edbb"}</metadata>
+<metadata id="m3-figure">{"name": "s2-col-which-way", "source": "figs/S2/s2-col-which-way.py", "function": "which_way", "labels": ["fig:col-which-way"], "sha256": "b6b6c7c1bdb38eeeabca0ad14be34b917fd2ec28779abf6ed986b872445d0a68", "alt": "Ba phần. (a) Đếm thêm: một tia số ngắn với bước nhảy +2 từ 298 đến 300. (b) Số tròn trăm ở gần: một tia số có các vạch 46, 145 và 146, bước nhảy lớn +100 ở trên từ 46 đến 146, và bước nhảy nhỏ −1 ở dưới lùi về 145. (c) Theo cột: 527 cộng 386, có số 1 nhớ ở trên hàng trăm và hàng chục, dưới gạch ngang là 913."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

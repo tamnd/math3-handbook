@@ -28,9 +28,9 @@ là một độ đo xác suất trên $(\mathbb{R}^2, \mathcal{B}(\mathbb{R}^2))
 :::
 
 ::: proof
-Gọi $\mathcal{G}$ là họ các tập $B \subseteq \mathbb{R}^2$ sao cho $\{(X, Y) \in B\}$ là một biến cố. [[preimage]] của một phần bù là phần bù của tạo ảnh, và tạo ảnh của một hợp đếm được là hợp của các tạo ảnh. Vậy $\mathcal{G}$ là một σ-đại số. Với một hình chữ nhật,
+Gọi $\mathcal{G}$ là họ các tập $B \subseteq \mathbb{R}^2$ sao cho $\{(X, Y) \in B\}$ là một biến cố. [[preimage]] của một phần bù là phần bù của nghịch ảnh, và nghịch ảnh của một hợp đếm được là hợp của các nghịch ảnh. Vậy $\mathcal{G}$ là một σ-đại số. Với một hình chữ nhật,
 $$ \{(X, Y) \in (a, b] \times (c, d]\} = \{a < X \le b\} \cap \{c < Y \le d\} , $$
-là giao của hai biến cố, nên $\mathcal{G}$ chứa mọi hình chữ nhật. Vì $\mathcal{B}(\mathbb{R}^2)$ là σ-đại số nhỏ nhất có tính chất này nên $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. Hàm $\mu_{X,Y}$ là một xác suất: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, và tạo ảnh của các tập rời nhau thì rời nhau, nên tính cộng tính đếm được chuyển từ $\mathbb{P}$ sang $\mu_{X,Y}$.
+là giao của hai biến cố, nên $\mathcal{G}$ chứa mọi hình chữ nhật. Vì $\mathcal{B}(\mathbb{R}^2)$ là σ-đại số nhỏ nhất có tính chất này nên $\mathcal{B}(\mathbb{R}^2) \subseteq \mathcal{G}$. Hàm $\mu_{X,Y}$ là một xác suất: $\mu_{X,Y}(\mathbb{R}^2) = \mathbb{P}(\Omega) = 1$, và nghịch ảnh của các tập rời nhau thì rời nhau, nên tính cộng tính đếm được chuyển từ $\mathbb{P}$ sang $\mu_{X,Y}$.
 :::
 
 ::: lean prop:jd-vector-events

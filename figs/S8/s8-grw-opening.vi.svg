@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.52pt" height="108.78pt" viewBox="0 0 377.52 108.78">
 <!-- figure s8-grw-opening from figs/S8/s8-grw-tiles.py, function opening; fig:grw-opening -->
-<metadata id="m3-figure">{"name": "s8-grw-opening", "source": "figs/S8/s8-grw-tiles.py", "function": "opening", "labels": ["fig:grw-opening"], "sha256": "868cd65c1713b557c2d6f0bbb0f8491b0f015b882ae0a6631defc76c808c736a"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-opening", "source": "figs/S8/s8-grw-tiles.py", "function": "opening", "labels": ["fig:grw-opening"], "sha256": "c7f7e43e3bd0375d3b8432c0117aeca2ffcba03001f23385d14426a9b10c56d3", "alt": "Ba hình chữ thập bằng gạch vuông, ghi bước 1, bước 2 và bước 3. Mỗi hình có một viên gạch ở giữa và bốn nhánh, dài 1, 2 và 3 viên. Bên phải, một khung trống nét đứt có dấu chấm hỏi, ghi bước 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

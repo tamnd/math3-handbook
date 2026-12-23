@@ -60,7 +60,7 @@ Let $(X, \mathcal{A}, \mu)$ be a measure space and let $E, F, E_1, E_2, \dots \i
 Now the rule that limits need, drawn in @fig:salg-continuity. Suppose that length is a measure on a σ-algebra that contains the intervals, as Chapter 3 proves. The intervals $A_n = [0, 1 - 2^{-n})$ increase to $[0, 1)$, and their lengths $\frac12, \frac34, \frac78, \dots$ increase to $1$, the length of the union.
 
 ::: figure fig:salg-continuity {fig=n6-salg-continuity width=0.95}
-Left: the increasing intervals $A_n = [0, 1 - 2^{-n})$ for $n = 1, \dots, 5$, with lengths rising to $1$, the length of their union $[0, 1)$. Right: the decreasing sets $A_n = \{n, n + 1, \dots\}$ of $\mathbb{N}$ for $n = 1, \dots, 4$. Each has counting measure $\infty$, and their intersection is empty.
+(a) The increasing intervals $A_n = [0, 1 - 2^{-n})$ for $n = 1, \dots, 5$, with lengths rising to $1$, the length of their union $[0, 1)$. (b) The decreasing sets $A_n = \{n, n + 1, \dots\}$ of $\mathbb{N}$ for $n = 1, \dots, 4$. Each has counting measure $\infty$, and their intersection is empty.
 :::
 
 ::: theorem thm:salg-continuity (Continuity of measures)
@@ -78,7 +78,7 @@ $$ \mu(A_1) - \mu\left(\bigcap_n A_n\right) = \lim_n \left(\mu(A_1) - \mu(A_n)\r
 Cancel $\mu(A_1)$, which is finite.
 :::
 
-Part 2 needs a set of finite measure. Let $\mu$ be the counting measure on $\mathbb{N}$ and $A_n = \{n, n + 1, \dots\}$, the right panel of @fig:salg-continuity. Each $A_n$ is infinite, so $\mu(A_n) = \infty$ for all $n$. No number lies in every $A_n$, so $\bigcap_n A_n = \emptyset$ has measure $0$, and $0 \ne \lim \infty$. It is enough that some $A_m$ has finite measure, since we can start the sequence at $A_m$.
+Part 2 needs a set of finite measure. Let $\mu$ be the counting measure on $\mathbb{N}$ and $A_n = \{n, n + 1, \dots\}$, as in @fig:salg-continuity (b). Each $A_n$ is infinite, so $\mu(A_n) = \infty$ for all $n$. No number lies in every $A_n$, so $\bigcap_n A_n = \emptyset$ has measure $0$, and $0 \ne \lim \infty$. It is enough that some $A_m$ has finite measure, since we can start the sequence at $A_m$.
 
 The theorem has a converse, useful in Chapter 3: a finitely additive $\mu$ with $\mu(\emptyset) = 0$ that is continuous along increasing sequences is a measure. Indeed for disjoint $E_n$ the finite unions $A_N = E_1 \cup \dots \cup E_N$ increase to $\bigcup_n E_n$, and $\mu(A_N) = \sum_{n \le N} \mu(E_n)$.
 

@@ -43,7 +43,7 @@ $$ x - 1 < \lfloor x \rfloor \le x. $$
 Đặt $n = \lfloor x \rfloor$. Theo định nghĩa, $n \le x$. Số $n + 1$ là một số nguyên lớn hơn $n$, nên nó không thỏa mãn $\le x$, vì $n$ là số lớn nhất như vậy. Vậy $n + 1 > x$, tức là $n > x - 1$.
 :::
 
-Vậy cầu thang nằm giữa các đường thẳng $y = x - 1$ và $y = x$. Hàm phần nguyên xác định với mọi số thực. Tập giá trị của nó là tập mọi số nguyên. Các không điểm của nó là các số $x$ với $0 \le x < 1$: cả một khoảng không điểm. Nó không bao giờ giảm: nếu $a < b$ thì $\lfloor a \rfloor \le \lfloor b \rfloor$. Nhưng nó không đồng biến theo nghĩa chặt, vì nó không đổi trên mỗi bậc.
+Vậy cầu thang nằm giữa các đường thẳng $y = x - 1$ và $y = x$. Hàm phần nguyên xác định với mọi số thực. Tập giá trị của nó là tập mọi số nguyên. Các không điểm của nó là các số $x$ với $0 \le x < 1$: cả một khoảng không điểm. Nó không bao giờ giảm: nếu $a < b$ thì $\lfloor a \rfloor \le \lfloor b \rfloor$. Nhưng nó không đồng biến theo nghĩa ngặt, vì nó không đổi trên mỗi bậc.
 
 ::: pitfall pit:twf-floor-negative (Phần nguyên của một số âm)
 Phần nguyên không phải là “số bị cắt bỏ phần thập phân”. Với $2.7$ hai cách cho cùng kết quả: cả hai đều cho 2. Với $-2.3$, cắt bỏ phần thập phân cho $-2$, nhưng $-2 > -2.3$, nên $-2$ không nằm bên trái $-2.3$. Phần nguyên là $\lfloor -2.3 \rfloor = -3$. Tương tự, $\lfloor -0.5 \rfloor = -1$ trong khi $\lfloor 0.5 \rfloor = 0$. Vậy hàm phần nguyên không chẵn cũng không lẻ.

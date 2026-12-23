@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ctor-link-g3
-1. $\mathbb{C}/\Lambda$ có giống 1, nên $\chi = 2 - 2 \cdot 1 = 0$ theo @prop:ggb-genus-chi. 2. Có. Gradien $(3x^2, 3y^2, -3z^2)$ chỉ triệt tiêu tại $0$, nên đường cong bậc ba không kỳ dị. Tại $[1 : 0 : 1]$ tiếp tuyến là $x = z$, nó cắt đường cong tại nơi $y^3 = 0$, nên điểm đó là một điểm uốn hữu tỉ. Khi đó @thm:glaw-cubic-to-weierstrass cho một phương trình Weierstrass trên $\mathbb{Q}$.
+1. $\mathbb{C}/\Lambda$ có giống 1, nên $\chi = 2 - 2 \cdot 1 = 0$ theo @prop:ggb-genus-chi. 2. Có. Gradient $(3x^2, 3y^2, -3z^2)$ chỉ triệt tiêu tại $0$, nên đường cong bậc ba không kỳ dị. Tại $[1 : 0 : 1]$ tiếp tuyến là $x = z$, nó cắt đường cong tại nơi $y^3 = 0$, nên điểm đó là một điểm uốn hữu tỉ. Khi đó @thm:glaw-cubic-to-weierstrass cho một phương trình Weierstrass trên $\mathbb{Q}$.
 :::
 
 ## Bài tập

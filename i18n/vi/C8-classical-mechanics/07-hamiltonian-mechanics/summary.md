@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Ánh xạ Legendre đưa một vận tốc $v$ tới đối vectơ $p = \partial L/\partial v$ (@def:hmec-legendre-map). Nó là một vi phôi địa phương khi $L$ chính quy, và là một vi phôi $TQ \to T^*Q$ khi $L$ siêu chính quy (@def:hmec-hyperregular). Một hệ tự nhiên có $p = Wv$ và là siêu chính quy (@prop:hmec-natural-legendre).
-- Biến đổi Legendre của một hàm lồi chặt tăng nhanh hơn các hàm tuyến tính có gradient ngược, và biến đổi của nó là hàm ban đầu (@prop:hmec-legendre-involution). Phương pháp Newton cần một khoảng quanh nghiệm để an toàn (@alg:hmec-legendre).
+- Biến đổi Legendre của một hàm lồi ngặt tăng nhanh hơn các hàm tuyến tính có gradient ngược, và biến đổi của nó là hàm ban đầu (@prop:hmec-legendre-involution). Phương pháp Newton cần một khoảng quanh nghiệm để an toàn (@alg:hmec-legendre).
 - Với $H = p \cdot v - L$, các phương trình Lagrange trở thành $q' = \partial H/\partial p$ và $p' = -\partial H/\partial q$ (@thm:hmec-hamilton-equations). Với một hệ tự nhiên $H = T + U$. Hàm $H$ không đổi nếu nó không chứa $t$.
 - Các phương trình nói rằng $i_{X_H}\omega = dH$ với $\omega = -d\lambda$, nên chúng có một dạng trong mọi bản đồ tự nhiên (@prop:hmec-coordinates). Mặt cầu với dạng diện tích của nó cũng là một không gian pha (@prop:hmec-sphere).
 - Các chuyển động giữ nguyên $\omega$ và thể tích của không gian pha, cả khi $H$ phụ thuộc $t$ (@thm:hmec-liouville). Ma sát $-cp$ làm co thể tích theo hệ số $e^{-nct}$ (@prop:hmec-damped).

@@ -19,7 +19,7 @@ Cho $X = \{ p, q, r \}$ với tôpô rời rạc.
 
 1. Hãy mô tả mọi đơn hình kỳ dị $n$ chiều của $X$, và chứng tỏ rằng $C(X)$ là tổng trực tiếp của ba bản sao của phức của một điểm.
 2. Hãy tìm $H_n(X)$ và $\tilde{H}_n(X)$ với mọi $n$.
-3. Hãy tìm $H_0(\mathbb{Q})$, trong đó $\mathbb{Q}$ có tôpô không gian con của $\mathbb{R}$.
+3. Hãy tìm $H_0(\mathbb{Q})$, trong đó $\mathbb{Q}$ có tôpô con của $\mathbb{R}$.
 :::
 
 ::: exercise exr:shom-triangle-boundary {level=1}

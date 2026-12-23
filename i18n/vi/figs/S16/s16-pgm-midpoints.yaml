@@ -1,0 +1,7 @@
+# The alt texts of the figures of figs/S16/s16-pgm-midpoints.py in Vietnamese.
+alt:
+  s16-pgm-midpoint: (a) Tam giác ABC, A ở trên, M trên AB và N trên AC; AM và MB có một gạch, AN và NC có hai gạch; đoạn thẳng MN. (b) MN được kéo dài qua N đến P, MN và NP có ba gạch. Tam giác AMN và NCP được tô màu; có đoạn thẳng CP và đoạn nét đứt MC.
+  s16-pgm-intercepts: Ba đường thẳng song song l1, l2, l3, nằm trên nhau. Đường thẳng t bên trái cắt chúng tại A1, A2, A3, mỗi đoạn có một gạch. Đường thẳng s bên phải cắt chúng tại B1, B2, B3, mỗi đoạn có hai gạch. Đoạn thẳng A1B3 cắt l2 tại X.
+  s16-pgm-divide: Một đoạn thẳng nằm ngang AB. Một tia từ A đi lên bên phải qua P1, P2, P3, mỗi bước có một gạch. Đoạn P3B vẽ liền; các đoạn nét đứt từ P2 và P1, cùng hướng, gặp AB tại Q2 và Q1.
+  s16-pgm-varignon: Một tứ giác lồi ABCD, A ở dưới bên trái, các đỉnh đi ngược chiều kim đồng hồ. Trung điểm P, Q, R, S của AB, BC, CD, DA tạo thành tứ giác PQRS được tô màu. Đường chéo nét đứt AC cắt ngang nó.
+  s16-pgm-exercises: '(a) Tam giác ABC: M trên BC, BM và MC có một gạch; trung tuyến AM có P ở giữa, hai gạch; đường thẳng BP cắt AC tại Q. (b) Hình vuông ABCD với E, F, G, H trên các cạnh, AE, BF, CG, DH có một gạch; EFGH được tô màu. (c) Một tứ giác có hai đường chéo nét đứt và tứ giác PKRL được tô màu.'

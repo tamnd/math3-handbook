@@ -1,7 +1,7 @@
 ---
 title: Tổng trực tiếp và tích trực tiếp
 source: content/A4-rings/08-modules/04-modh-direct-sums.md
-source_hash: "1eb94033"
+source_hash: "2537d068"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Nếu $M = N \oplus K$, viết $m = n + k$ và đặt $p(m) = n$. Ánh xạ này
 :::
 
 Một tổng trực tiếp cũng được cố định bởi các ánh xạ đi vào và đi ra. Một đồng cấu $M \oplus N \to P$ là một cặp đồng cấu $M \to P$ và $N \to P$, và một đồng cấu $P \to M \oplus N$ là một cặp $P \to M$ và $P \to N$. Viết bằng ký hiệu,
-$$ \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \qquad \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . $$
+$$ \begin{gathered} \operatorname{Hom}_R(M \oplus N, P) \cong \operatorname{Hom}_R(M, P) \oplus \operatorname{Hom}_R(N, P), \\ \operatorname{Hom}_R(P, M \oplus N) \cong \operatorname{Hom}_R(P, M) \oplus \operatorname{Hom}_R(P, N) . \end{gathered} $$
 Ánh xạ thứ nhất là $\varphi \mapsto (\varphi\iota_1, \varphi\iota_2)$ và ánh xạ thứ hai là $\psi \mapsto (p_1\psi, p_2\psi)$.
 
 ::: check chk:modh-direct-sums

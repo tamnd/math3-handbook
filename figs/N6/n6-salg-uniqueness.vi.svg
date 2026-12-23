@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.21pt" height="147.93pt" viewBox="0 0 343.21 147.93">
 <!-- figure n6-salg-uniqueness from figs/N6/n6-salg-uniqueness.py, function uniqueness; fig:salg-uniqueness -->
-<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": ["fig:salg-uniqueness"], "sha256": "370e90c97b57b32150f4e31d82d2659ae5ee9bedbc5f3d618c6e2914b7ec0eaf", "alt": "Left: three arrows pointing to the left, ending at x1, x2 and x3, the half-lines. Right: the graph of an increasing function from 0 to 1 with a jump at 0.5; a bracket at the right shows the rise of the graph from a to b, the measure of the interval (a, b]."}</metadata>
+<metadata id="m3-figure">{"name": "n6-salg-uniqueness", "source": "figs/N6/n6-salg-uniqueness.py", "function": "uniqueness", "labels": ["fig:salg-uniqueness"], "sha256": "5b5971ea6570a8f1608e3e6d0eb716bcf144e107a62536a881854604f43a6b51", "alt": "(a) Ba mũi tên chỉ sang trái, xuất phát từ các chấm x1, x2, x3, mũi sau dài hơn mũi trước. (b) Đồ thị của F: nó tăng trơn từ 0, nhảy từ một vòng tròn rỗng lên một chấm đặc ngay bên phải trục đứng, rồi chững lại gần 1. Một dấu ngoặc giữa các độ cao tại a và b ghi mu((a, b]) = F(b) trừ F(a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

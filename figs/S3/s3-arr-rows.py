@@ -31,7 +31,12 @@ def button(c, x, y, r=0.28):
         c.circle((x + s * 0.08, y), 0.04, color=None, fill="ink")
 
 
-@figure("s3-arr-rows", size=(WIDE, 1.5), panels=2)
+ALT = ("(a) an array: 12 stamps in 3 rows of 4, lined up in rows and columns; each stamp is a small coloured square "
+       "in a dashed frame. (b) not an array: 9 round buttons with two holes each, in rows of 4, 2 and 3 from top to "
+       "bottom, all starting at the left.")
+
+
+@figure("s3-arr-rows", size=(WIDE, 1.5), panels=2, alt=ALT)
 def rows(a, b):
     kid(a)
     kid(b)

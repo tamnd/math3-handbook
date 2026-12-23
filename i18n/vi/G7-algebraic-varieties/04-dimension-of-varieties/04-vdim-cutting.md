@@ -1,7 +1,7 @@
 ---
 title: "Cắt bằng một siêu mặt"
 source: content/G7-algebraic-varieties/04-dimension-of-varieties/04-vdim-cutting.md
-source_hash: "1b8e15b7"
+source_hash: "bce11e53"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cắt mặt cầu $x^2 + y^2 + z^2 = 1$ bằng một mặt phẳng, bằng một
 Mặt cầu $x^2 + y^2 + z^2 = 1$ bị cắt bởi các mặt bậc $1$, $2$ và $3$: $z = \tfrac{3}{10}$, $z^2 = \tfrac14$ và $4z^3 - 3z = \tfrac12(4x^3 - 3x)$. Trong một hình thực mặt phẳng $z = 2$ không gặp mặt cầu. Trên $\mathbb{C}$ nó cắt ra từ mặt cầu đường cong $x^2 + y^2 = -3$.
 :::
 
-::: theorem thm:vdim-hypersurface (Cắt bằng một siêu mặt)
+::: theorem thm:vdim-hypersurface (Cắt bằng một siêu mặt) {lean="none: Mathlib has Krull's principal ideal theorem, but not its form for the components of V(f) in an irreducible variety with their dimension r - 1"}
 1. Cho $X$ là một đa tạp tựa xạ ảnh bất khả quy có số chiều $r$ và $f \in \mathcal{O}_X(X)$ với $f \ne 0$. Khi đó mỗi thành phần của $V(f) = \{ p \in X : f(p) = 0 \}$ có số chiều $r - 1$. Nếu $X$ là afin thì $V(f)$ chỉ rỗng khi $f$ là một phần tử khả nghịch của $k[X]$.
 2. Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh bất khả quy có số chiều $r$, và cho $F$ là một dạng có bậc ít nhất $1$ không triệt tiêu trên toàn bộ $X$. Nếu $r \ge 1$ thì $X \cap V(F)$ khác rỗng và có số chiều thuần $r - 1$. Nếu $r = 0$ thì nó rỗng.
 :::
@@ -29,7 +29,7 @@ Mặt cầu $x^2 + y^2 + z^2 = 1$ bị cắt bởi các mặt bậc $1$, $2$ và
 
 Chứng minh của phần 1 cần đến việc mọi xích tối đại gồm các iđêan nguyên tố trong $k[X]$ có cùng độ dài. Định lý iđêan chính nói rằng $W$ *lớn* nhất có thể bên dưới $X$. Chỉ có độ dài bằng nhau của các xích mới biến điều này thành con số $\dim W$.
 
-::: corollary cor:vdim-many-equations (Nhiều phương trình)
+::: corollary cor:vdim-many-equations (Nhiều phương trình) {lean="none: Mathlib has the height bound of Krull, but not its form for the components of V(f_1, ..., f_m) in an irreducible variety"}
 Cho $X$ bất khả quy có số chiều $r$.
 
 1. Nếu $X$ là tựa xạ ảnh và $f_1, \dots, f_m \in \mathcal{O}_X(X)$ thì mọi thành phần của $V(f_1, \dots, f_m) \subseteq X$ có số chiều ít nhất là $r - m$.
@@ -50,7 +50,7 @@ Trong đại số tuyến tính hai không gian con có số chiều $r$ và $s$
 Hai tập con hữu hạn của một đường thẳng, được vẽ như các tập con $X$ và $Y$ của hai trục. Các điểm của $X \times Y$ trên đường chéo thuộc về các điểm của $X \cap Y$.
 :::
 
-::: theorem thm:vdim-intersection (Số chiều của một giao)
+::: theorem thm:vdim-intersection (Số chiều của một giao) {lean="none: Mathlib has no reduction to the diagonal for varieties and no dimension of a product, so the dimension of an intersection has no statement there"}
 Cho $X$ và $Y$ là các tập con đóng bất khả quy của $\mathbb{A}^n$, hoặc của $\mathbb{P}^n$, với $\dim X = r$ và $\dim Y = s$.
 
 1. Mọi thành phần của $X \cap Y$ có số chiều ít nhất là $r + s - n$.

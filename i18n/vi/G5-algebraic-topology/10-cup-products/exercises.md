@@ -148,7 +148,7 @@ Whitney đã định nghĩa tích của các đối xích trên một phức đ�
 :::
 
 ::: exercise exr:cup-hopf1931 {level=4 source=hopf1931}
-Hopf đã định nghĩa bất biến của ông bằng các số móc nối của các tạo ảnh của hai điểm.
+Hopf đã định nghĩa bất biến của ông bằng các số móc nối của các nghịch ảnh của hai điểm.
 
 1. Hãy chứng tỏ rằng $h^{-1}([1 : 0])$ và $h^{-1}([0 : 1])$ là các đường tròn $C_1 = \{ (\lambda, 0) \}$ và $C_2 = \{ (0, \lambda) \}$ trong $S^3$.
 2. Phép chiếu nổi từ $(0, -1) \in \mathbb{C}^2$ gửi $C_2$ bỏ đi điểm đó thành một đường thẳng, và gửi $C_1$ thành một đường tròn. Hãy chứng tỏ rằng đường thẳng cắt một đĩa có biên là đường tròn đó tại một điểm.

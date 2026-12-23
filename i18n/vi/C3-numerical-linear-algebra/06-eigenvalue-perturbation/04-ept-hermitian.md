@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với các ma trận [[self-adjoint-operator|Hermite]], các chặn là sắc. Sắp các trị riêng như trong A2, $\lambda_1(A) \ge \lambda_2(A) \ge \dots \ge \lambda_n(A)$.
+Với các ma trận [[self-adjoint-operator|Hermite]], các cận là sắc. Sắp các trị riêng như trong A2, $\lambda_1(A) \ge \lambda_2(A) \ge \dots \ge \lambda_n(A)$.
 
 ## Định lý Weyl
 
 Định lý Weyl (@cor:man-weyl), một hệ quả của định lý Courant-Fischer (@thm:man-courant-fischer), nói rằng với $A$ và $E$ Hermite,
 $$ \lvert \lambda_k(A + E) - \lambda_k(A) \rvert \le \lVert E \rVert \quad \text{for every } k . $$ {#eq:ept-weyl}
-Đây là chặn Bauer-Fike với $\kappa(V) = 1$, và nó cho biết thêm rằng cách ghép cặp là theo thứ tự đã sắp (@fig:ept-weyl).
+Đây là cận Bauer-Fike với $\kappa(V) = 1$, và nó cho biết thêm rằng cách ghép cặp là theo thứ tự đã sắp (@fig:ept-weyl).
 
 ::: figure fig:ept-weyl {fig=c3-ept-weyl width=0.9}
 Các trị riêng 1, 2.2, 3, 4.5, 6 và 7 của một ma trận đối xứng $A$ (ở trên), và các trị riêng của $A + E$ với một ma trận đối xứng ngẫu nhiên $E$ có $\lVert E \rVert = 0.3$ (ở dưới), trong các khoảng Weyl $\lambda_k(A) \pm 0.3$ (các thanh xám). Độ dịch chuyển lớn nhất là $0.21$. Căn của tổng bình phương các độ dịch chuyển là $0.27$, nhỏ hơn $\lVert E \rVert_F = 0.49$.
@@ -41,11 +41,11 @@ Cùng chứng minh đó, với $\lvert \mu_j - \lambda_i \rvert^{2}$ và hoán v
 
 Nó cũng cho trường hợp Frobenius của định lý Mirsky (@thm:svdc-mirsky). Ma trận $J(A)$ của @prop:svdc-jordan-wielandt có các trị riêng $\pm \sigma_i(A)$ và các số không, và $\lVert J(E) \rVert_F^{2} = 2 \lVert E \rVert_F^{2}$.
 
-## Chặn theo phần dư
+## Cận theo phần dư
 
 Trong thực hành, ta biết một cặp riêng xấp xỉ $(\theta, x)$, với $\lVert x \rVert = 1$, và phần dư của nó $r = A x - \theta x$. Giá trị $\theta$ tốt nhất với một $x$ cho trước là [[rayleigh-quotient|thương Rayleigh]] $\theta = x^{*} A x$, giá trị làm $r$ trực giao với $x$.
 
-::: proposition prop:ept-residual (Chặn theo phần dư)
+::: proposition prop:ept-residual (Cận theo phần dư)
 Cho $A$ chuẩn tắc, $\lVert x \rVert = 1$, $\theta \in \mathbb{C}$ và $r = A x - \theta x$. Khi đó $A$ có một trị riêng $\lambda$ với $\lvert \lambda - \theta \rvert \le \lVert r \rVert$.
 :::
 
@@ -53,7 +53,7 @@ Cho $A$ chuẩn tắc, $\lVert x \rVert = 1$, $\theta \in \mathbb{C}$ và $r = A
 $E = -r x^{*}$ có chuẩn $\lVert r \rVert$ và $(A + E) x = \theta x$. Áp dụng định lý Bauer-Fike với $\kappa(V) = 1$.
 :::
 
-Với một ma trận không chuẩn tắc, ma trận gần đó vẫn tồn tại, nhưng trị riêng của nó có thể nằm xa các trị riêng của $A$ (@exr:ept-nonnormal). Với một ma trận Hermite, chặn được cải thiện thành $\lVert r \rVert^{2}$ chia cho một khoảng cách.
+Với một ma trận không chuẩn tắc, ma trận gần đó vẫn tồn tại, nhưng trị riêng của nó có thể nằm xa các trị riêng của $A$ (@exr:ept-nonnormal). Với một ma trận Hermite, cận được cải thiện thành $\lVert r \rVert^{2}$ chia cho một khoảng cách.
 
 ::: proposition prop:ept-kato-temple (Kato và Temple)
 Cho $A$ Hermite, $\lVert x \rVert = 1$, $\theta = x^{*} A x$ và $r = A x - \theta x$. Cho $\alpha < \theta < \beta$, và cho $\lambda$ là trị riêng duy nhất của $A$ trong khoảng $(\alpha, \beta)$. Khi đó
@@ -64,7 +64,7 @@ $$ \theta - \frac{\lVert r \rVert^{2}}{\beta - \theta} \le \lambda \le \theta + 
 Mỗi trị riêng $\lambda_i$ của $A$ hoặc là $\lambda$, hoặc nhiều nhất là $\alpha$, hoặc ít nhất là $\beta$, nên $(\lambda_i - \lambda)(\lambda_i - \beta) \ge 0$. Vậy $x^{*} (A - \lambda I)(A - \beta I) x \ge 0$. Đây là tích trong của $(A - \lambda I) x = r + (\theta - \lambda) x$ với $(A - \beta I) x = r + (\theta - \beta) x$. Vì $r^{*} x = 0$, nó bằng $\lVert r \rVert^{2} + (\theta - \lambda)(\theta - \beta)$. Vậy $(\theta - \lambda)(\beta - \theta) \le \lVert r \rVert^{2}$, đây là bất đẳng thức bên trái. Bất đẳng thức bên phải suy ra theo cùng cách từ $(A - \lambda I)(A - \alpha I)$.
 :::
 
-Chặn này là sắc: với $A = \operatorname{diag}(1, 3)$ và $x = (\cos \varphi, \sin \varphi)$, vế trái của @eq:ept-kato-temple với $\beta = 3$ đúng bằng 1 (@exr:ept-kato-temple-2x2). Với $\varphi = 0.1$, sai số $\theta - 1 = 0.0199$ là nhỏ so với $\lVert r \rVert = 0.199$, và chặn Kato-Temple nhận ra điều này. Chương 10 dùng chặn theo phần dư cho các giá trị Ritz của nó (@prop:arn-residual).
+Cận này là sắc: với $A = \operatorname{diag}(1, 3)$ và $x = (\cos \varphi, \sin \varphi)$, vế trái của @eq:ept-kato-temple với $\beta = 3$ đúng bằng 1 (@exr:ept-kato-temple-2x2). Với $\varphi = 0.1$, sai số $\theta - 1 = 0.0199$ là nhỏ so với $\lVert r \rVert = 0.199$, và cận Kato-Temple nhận ra điều này. Chương 10 dùng cận theo phần dư cho các giá trị Ritz của nó (@prop:arn-residual).
 
 ::: check chk:ept-hermitian
 1. Cho $A = \operatorname{diag}(1, 2)$ và $E$ có cả bốn phần tử bằng $0.1$. Kiểm tra @eq:ept-weyl và @eq:ept-hw.

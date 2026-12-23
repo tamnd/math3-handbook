@@ -24,7 +24,7 @@ Chứng minh cho thấy nhiều hơn: $x^*$ cực tiểu hóa $\mathcal{L}(\cdot
 
 ## Điều kiện Slater
 
-Chiều ngược lại cần một điều kiện chính quy. Cực tiểu hóa $f(x) = x$ với ràng buộc $g(x) = x^2 \le 0$. Đây là một quy hoạch lồi có tập chấp nhận được là $\{ 0 \}$, nên $x^* = 0$. Nhưng $\nabla g(0) = 0$, và $1 + \lambda \cdot 0 = 0$ vô nghiệm. Tập chấp nhận được quá mỏng: không điểm nào thỏa mãn ràng buộc một cách chặt.
+Chiều ngược lại cần một điều kiện chính quy. Cực tiểu hóa $f(x) = x$ với ràng buộc $g(x) = x^2 \le 0$. Đây là một quy hoạch lồi có tập chấp nhận được là $\{ 0 \}$, nên $x^* = 0$. Nhưng $\nabla g(0) = 0$, và $1 + \lambda \cdot 0 = 0$ vô nghiệm. Tập chấp nhận được quá mỏng: không điểm nào thỏa mãn ràng buộc một cách ngặt.
 
 ::: definition def:kkt-slater (Điều kiện Slater)
 Một quy hoạch lồi thỏa mãn **điều kiện Slater** nếu nó có một **điểm Slater**: một điểm $\bar x$ với $g_i(\bar x) < 0$ với mọi $i$ và $h_j(\bar x) = 0$ với mọi $j$.

@@ -67,7 +67,7 @@ Phần 3 có nghĩa là ta chỉ cần kiểm tra các phần tử sinh. $\mathb
 
 Một tự đẳng cấu của $L$ trên $K$ là một phép K-nhúng của $L$ vào $M$ có ảnh là $L$. Vậy số các phép nhúng chặn trên cấp của nhóm.
 
-::: proposition prop:sepn-aut-equality (Khi nào chặn trên của số tự đẳng cấu đạt được)
+::: proposition prop:sepn-aut-equality (Khi nào cận trên của số tự đẳng cấu đạt được)
 Cho $L/K$ hữu hạn. Khi đó
 $$ \lvert\operatorname{Aut}(L/K)\rvert \leq [L : K]_s \leq [L : K] , $$
 và $\lvert\operatorname{Aut}(L/K)\rvert = [L : K]$ đúng khi $L/K$ chuẩn tắc và tách được.

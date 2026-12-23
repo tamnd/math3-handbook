@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.05pt" height="103.91pt" viewBox="0 0 215.05 103.91">
 <!-- figure s16-cgr-matching from figs/S16/s16-cgr-tests.py, function matching; fig:cgr-matching -->
-<metadata id="m3-figure">{"name": "s16-cgr-matching", "source": "figs/S16/s16-cgr-tests.py", "function": "matching", "labels": ["fig:cgr-matching"], "sha256": "94c152ef3882b5e826dff85c964153910ad8e24ee3925f960540e1a399715d2f"}</metadata>
+<metadata id="m3-figure">{"name": "s16-cgr-matching", "source": "figs/S16/s16-cgr-tests.py", "function": "matching", "labels": ["fig:cgr-matching"], "sha256": "88bf8b4adf787e4f48347dd424f4053592b74c20c35ca5364da76614228535bb", "alt": "Bên trái: ABC, C ở trên; AB một vạch, BC hai vạch, CA ba vạch; một cung tại A, hai cung tại B. Bên phải: P ở trên, R ở dưới bên trái, Q bên phải; RQ một vạch, RP hai vạch, PQ ba vạch; hai cung tại R, một cung tại Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

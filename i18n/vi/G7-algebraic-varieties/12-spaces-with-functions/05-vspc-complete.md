@@ -1,7 +1,7 @@
 ---
 title: "Tính đầy đủ"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/05-vspc-complete.md
-source_hash: "fa75287d"
+source_hash: "00a151d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Định nghĩa của Chương 3 chỉ cần đến các tích, nên nó dùng được cho mọi đa tạp. Một đa tạp $X$ là *đầy đủ* nếu với mọi đa tạp $Y$ phép chiếu $X \times Y \to Y$ gửi các tập đóng thành các tập đóng. Chỉ cần thử với các đa tạp afin $Y$: một tập con của $Y$ là đóng nếu giao của nó với mỗi tập của một phủ mở afin là đóng trong tập đó. Vậy với $X$ tựa xạ ảnh đây là định nghĩa cũ, và các đa tạp xạ ảnh là đầy đủ (@thm:mrat-complete).
 
-::: proposition prop:vspc-complete (Ảnh của các đa tạp đầy đủ)
+::: proposition prop:vspc-complete (Ảnh của các đa tạp đầy đủ) {lean="none: Mathlib has no complete varieties as spaces with functions, so their closed subsets and images have no statement there"}
 Cho $X$ là một đa tạp đầy đủ.
 
 1. Mọi tập con đóng của $X$ là đầy đủ.
@@ -34,7 +34,7 @@ Heisuke Hironaka đã tìm ra các đa tạp trơn đầy đủ có số chiều
 
 Với các đường cong trơn thì không có khác biệt nào cả.
 
-::: proposition prop:vspc-curves (Các đường cong trơn đầy đủ là xạ ảnh)
+::: proposition prop:vspc-curves (Các đường cong trơn đầy đủ là xạ ảnh) {lean="none: Mathlib has no complete varieties as spaces with functions and no smooth projective curves as such varieties, so this statement is not there"}
 Cho $C$ là một đa tạp trơn bất khả quy đầy đủ có số chiều $1$. Khi đó $C$ đẳng cấu với một đường cong xạ ảnh trơn.
 :::
 

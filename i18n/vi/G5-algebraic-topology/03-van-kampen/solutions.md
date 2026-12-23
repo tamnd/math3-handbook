@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:svk-graphs
 1. $9 - 6 + 1 = 4$, nên nhóm là $F_4$.
-2. Không. Mỗi cây cực đại của một đồ thị hữu hạn liên thông có $V - 1$ cạnh, nên có $E - V + 1 = 7 - 5 + 1 = 3$ cạnh nằm ngoài nó, dù ta chọn cây nào.
+2. Không. Mỗi cây tối đại của một đồ thị hữu hạn liên thông có $V - 1$ cạnh, nên có $E - V + 1 = 7 - 5 + 1 = 3$ cạnh nằm ngoài nó, dù ta chọn cây nào.
 3. $4 \cdot 3^2 = 36$. Hành trình đánh vần $a b b^{-1} a$, từ này rút gọn thành $a^2$.
 :::
 
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:svk-surfaces
-1. Không. Đánh số các đỉnh $v_0, \dots, v_6 = v_0$. Các cạnh $a$ dán $v_0$ với $v_4$ và $v_1$ với $v_3$, các cạnh $b$ dán $v_1$ với $v_5$ và $v_2$ với $v_4$, còn các cạnh $c$ dán $v_2$ với $v_0$ và $v_3$ với $v_5$. Vậy có hai lớp, $\{ v_0, v_2, v_4 \}$ và $\{ v_1, v_3, v_5 \}$. Như trong lời cảnh báo, biên sau khi dán là một đồ thị theta. Lấy cạnh $a$ làm một cây cực đại. Khi đó $b$ và $c$ cho một cơ sở của nhóm tự do hạng $2$, và từ trở thành $b c b^{-1} c^{-1}$. Vậy nhóm là $\langle b, c \mid b c b^{-1} c^{-1} \rangle \cong \mathbb{Z}^2$, và abel hóa là $\mathbb{Z}^2$. Hình lục giác là một từ khác cho xuyến.
+1. Không. Đánh số các đỉnh $v_0, \dots, v_6 = v_0$. Các cạnh $a$ dán $v_0$ với $v_4$ và $v_1$ với $v_3$, các cạnh $b$ dán $v_1$ với $v_5$ và $v_2$ với $v_4$, còn các cạnh $c$ dán $v_2$ với $v_0$ và $v_3$ với $v_5$. Vậy có hai lớp, $\{ v_0, v_2, v_4 \}$ và $\{ v_1, v_3, v_5 \}$. Như trong lời cảnh báo, biên sau khi dán là một đồ thị theta. Lấy cạnh $a$ làm một cây tối đại. Khi đó $b$ và $c$ cho một cơ sở của nhóm tự do hạng $2$, và từ trở thành $b c b^{-1} c^{-1}$. Vậy nhóm là $\langle b, c \mid b c b^{-1} c^{-1} \rangle \cong \mathbb{Z}^2$, và abel hóa là $\mathbb{Z}^2$. Hình lục giác là một từ khác cho xuyến.
 2. $N_4$, vì $h - 1 = 3$.
 3. Các điểm của một đoạn của phép co rút có cùng góc của $z$ và của $w$, nên chúng có cùng hình chiếu. Tập $W$ gồm các điểm có hình chiếu không nằm trên $K$.
 :::
@@ -55,7 +55,7 @@ Lấy $p$ làm điểm gốc. Khi đó $\gamma_{e_2} = e_2 \cdot \bar{e}_1$ và 
 :::
 
 ::: solution exr:svk-cube-rank
-Đặt tên các đỉnh bằng các xâu $000, \dots, 111$, với một cạnh giữa hai xâu khác nhau ở đúng một vị trí. Lấy bảy cạnh từ $000$ đến $100$, $010$ và $001$, từ $100$ đến $110$ và $101$, từ $010$ đến $011$, và từ $110$ đến $111$. Chúng tạo thành một cây chứa cả $8$ đỉnh, nên đó là một cây cực đại. Năm cạnh nằm ngoài nó nối $010$ với $110$, $001$ với $101$, $001$ với $011$, $101$ với $111$, và $011$ với $111$. Vậy $\pi_1(X) \cong F_5$, và $E - V + 1 = 12 - 8 + 1 = 5$.
+Đặt tên các đỉnh bằng các xâu $000, \dots, 111$, với một cạnh giữa hai xâu khác nhau ở đúng một vị trí. Lấy bảy cạnh từ $000$ đến $100$, $010$ và $001$, từ $100$ đến $110$ và $101$, từ $010$ đến $011$, và từ $110$ đến $111$. Chúng tạo thành một cây chứa cả $8$ đỉnh, nên đó là một cây tối đại. Năm cạnh nằm ngoài nó nối $010$ với $110$, $001$ với $101$, $001$ với $011$, $101$ với $111$, và $011$ với $111$. Vậy $\pi_1(X) \cong F_5$, và $E - V + 1 = 12 - 8 + 1 = 5$.
 :::
 
 ::: solution exr:svk-lean-commutator

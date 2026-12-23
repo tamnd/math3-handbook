@@ -18,7 +18,7 @@ This is an equivalence relation, since formal changes of coordinates can be comp
 
 Let $\operatorname{char} k \ne 2$, and let $f$ have multiplicity $2$ at the origin. In $y^2 + by + c$ the substitution $y = u - b/2$ removes the linear term, and $-b/2$ is the zero of the derivative. We do the same with coefficients in $k[[x]]$.
 
-::: lemma lem:pcrv-square (Completing the square)
+::: lemma lem:pcrv-square (Completing the square) {lean="none: the solution a of f_y(x, a(x)) = 0 needs the implicit function theorem for formal power series, which Mathlib does not have"}
 Let $\operatorname{char} k \ne 2$, and let $f \in k[x, y]$ have multiplicity $2$ at the origin, with a term $cy^2$, $c \ne 0$. There is exactly one $a \in k[[x]]$ with $a(0) = 0$ and $f_y(x, a(x)) = 0$, where $f_y = \partial f/\partial y$. With this $a$,
 $$ f(x, a(x) + u) = g(x) + e(x, u)\,u^2 , \qquad g(x) = f(x, a(x)) , $$ {#eq:pcrv-square}
 where $g \in k[[x]]$ is $0$ or has order at least $2$, and $e$ is a unit of $k[[x, u]]$.
@@ -30,7 +30,7 @@ The ring $A = k[[x]]$ is a complete local ring with maximal ideal $(x)$ (@prop:a
 Expand the polynomial $f(x, a + u) \in A[u]$ in powers of $u$. The constant term is $g = f(x, a)$ and the coefficient of $u$ is $f_y(x, a) = 0$. So @eq:pcrv-square holds with $e \in A[u]$. All terms of $f$ have degree at least $2$, and $a \in (x)$, so $g \in (x^2)$. Modulo $x$ we have $a = 0$, so $f(0, u) = g(0) + e(0, u)u^2$, and the coefficient of $u^2$ gives $e(0, 0) = c$. So $e$ is a unit.
 :::
 
-::: theorem thm:pcrv-double-points (Double points)
+::: theorem thm:pcrv-double-points (Double points) {lean="none: Mathlib has no formal implicit function theorem and no Weierstrass preparation in two variables, which the normal forms of double points need"}
 Let $\operatorname{char} k \ne 2$, let $f \in k[x, y]$ be nonzero, and let $p$ be a point with $m_p(f) = 2$.
 
 1. If no repeated factor of $f$ vanishes at $p$, then there is exactly one $n \ge 1$ such that $p$ is formally equivalent to the origin on $y^2 = x^{n + 1}$.

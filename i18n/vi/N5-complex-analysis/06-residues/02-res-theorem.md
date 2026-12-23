@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Dạng tổng quát của định lý Cauchy (@thm:cint-general) nói rằng tích phân của một hàm chỉnh hình dọc một chu trình bằng $0$ khi chu trình không quấn quanh điểm nào bên ngoài miền. Nếu hàm có các điểm bất thường cô lập trong miền, mỗi điểm bất thường thêm vào thặng dư của nó, được đếm với chỉ số của chu trình quanh nó.
+Dạng tổng quát của định lý Cauchy (@thm:cint-general) nói rằng tích phân của một hàm chỉnh hình dọc một chu trình bằng $0$ khi chu trình không quấn quanh điểm nào bên ngoài miền. Nếu hàm có các điểm kỳ dị cô lập trong miền, mỗi điểm kỳ dị thêm vào thặng dư của nó, được đếm với chỉ số của chu trình quanh nó.
 
 ## Định lý
 
@@ -18,7 +18,7 @@ $$ \oint_\Gamma f(z) \, dz = 2\pi i \sum_{j=1}^{k} n(\Gamma, a_j) \operatorname{
 ::: proof
 Đặt $P_j(z) = \sum_{n \ge 1} c^{(j)}_{-n} (z - a_j)^{-n}$ là phần chính của $f$ tại $a_j$ (@def:laur-principal-part). Đó là một chuỗi lũy thừa theo $\frac{1}{z - a_j}$, hội tụ với mọi $z \ne a_j$. Vậy $P_j$ chỉnh hình trên $\mathbb{C} \setminus \{a_j\}$, và chuỗi hội tụ đều trên mỗi tập $|z - a_j| \ge \delta$ với $\delta > 0$.
 
-Đặt $g = f - P_1 - \dots - P_k$ trên $U \setminus S$. Gần $a_j$, hiệu $f - P_j$ là phần chuỗi lũy thừa của chuỗi Laurent của $f$, và các $P_i$ khác chỉnh hình tại $a_j$. Vậy $g$ bị chặn gần mỗi $a_j$, và theo định lý Riemann về điểm bất thường bỏ được (@thm:laur-riemann-removable) nó mở rộng thành một hàm chỉnh hình trên $U$. Theo @thm:cint-general, $\oint_\Gamma g \, dz = 0$.
+Đặt $g = f - P_1 - \dots - P_k$ trên $U \setminus S$. Gần $a_j$, hiệu $f - P_j$ là phần chuỗi lũy thừa của chuỗi Laurent của $f$, và các $P_i$ khác chỉnh hình tại $a_j$. Vậy $g$ bị chặn gần mỗi $a_j$, và theo định lý Riemann về điểm kỳ dị bỏ được (@thm:laur-riemann-removable) nó mở rộng thành một hàm chỉnh hình trên $U$. Theo @thm:cint-general, $\oint_\Gamma g \, dz = 0$.
 
 Còn lại việc lấy tích phân mỗi $P_j$. Vết $\Gamma^*$ compact và không chứa $a_j$, nên nó nằm trong một tập $|z - a_j| \ge \delta$. Ta được phép lấy tích phân chuỗi từng số hạng (@prop:cint-uniform-limit). Với $n \ge 2$, hàm $(z - a_j)^{-n}$ có nguyên hàm $\frac{(z - a_j)^{1-n}}{1 - n}$ trên $\mathbb{C} \setminus \{a_j\}$, và tích phân của nó dọc mỗi đường cong đóng bằng $0$ (@thm:cint-primitive-integral). Với $n = 1$, tích phân bằng $2\pi i \, n(\Gamma, a_j)$ theo @def:cint-index. Vậy $\oint_\Gamma P_j \, dz = 2\pi i \, n(\Gamma, a_j) \, c^{(j)}_{-1}$, và tổng theo $j$ là @eq:res-residue-theorem.
 :::

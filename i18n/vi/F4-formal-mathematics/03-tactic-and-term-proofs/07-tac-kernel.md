@@ -190,7 +190,7 @@ theorem F4.funext_use : (fun x : ℕ => 0 + x) = (fun x => x) := by
 'irrational_sqrt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
 
-@fig:tac-axioms đặt các kết quả này vào một bảng. Chứng minh `F4.funext_use` dùng `Quot.sound` qua `funext`, và dùng `propext` qua một bổ đề mà `simp` dùng. Một chứng minh không dùng tiên đề nào là kiến thiết theo nghĩa chặt: nó là một phép tính. Phần lớn Mathlib dùng cả ba, vì Mathlib dùng luật bài trung thoải mái, như F1 đã làm. Danh sách cho biết những chứng minh nào là kiến thiết, và nó cho thấy `sorry` cùng mọi tiên đề khác mà một chứng minh đưa vào. Nó không cho biết mệnh đề có đúng là điều bạn muốn nói hay không.
+@fig:tac-axioms đặt các kết quả này vào một bảng. Chứng minh `F4.funext_use` dùng `Quot.sound` qua `funext`, và dùng `propext` qua một bổ đề mà `simp` dùng. Một chứng minh không dùng tiên đề nào là kiến thiết theo nghĩa chặt chẽ: nó là một phép tính. Phần lớn Mathlib dùng cả ba, vì Mathlib dùng luật bài trung thoải mái, như F1 đã làm. Danh sách cho biết những chứng minh nào là kiến thiết, và nó cho thấy `sorry` cùng mọi tiên đề khác mà một chứng minh đưa vào. Nó không cho biết mệnh đề có đúng là điều bạn muốn nói hay không.
 
 ::: figure fig:tac-axioms {fig=f4-tac-axioms width=1.0}
 Các tiên đề được tám định lý dùng, theo báo cáo của `#print axioms`. Một chấm đặc nghĩa là định lý dùng tiên đề đó. Hai chứng minh không dùng tiên đề nào, và bốn chứng minh dùng cả ba. Hàng cuối, một chứng minh bằng `native_decide`, còn dùng một tiên đề đại diện cho mã đã biên dịch.
