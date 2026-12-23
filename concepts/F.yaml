@@ -6076,7 +6076,7 @@
     vi: vũ trụ xây dựng được
   forms:
     en: [constructible hierarchy, constructible in the sense of Gödel]
-    vi: [phân tầng xây dựng được, xây dựng được theo nghĩa Gödel]
+    vi: [phân cấp xây dựng được, xây dựng được theo nghĩa Gödel]
   home: F9/02-constructible-universe/03-cstr-levels
   prerequisites: [definable-power-set, transfinite-recursion]
 - id: axiom-of-constructibility
