@@ -1,0 +1,12 @@
+key: kloosterman1927
+type: article
+authors: [Hendrik D. Kloosterman]
+title: "On the representation of numbers in the form ax²+by²+cz²+dt²"
+journal: Acta Mathematica
+volume: 49
+number: 3-4
+year: 1926
+pages: 407-464
+doi: 10.1007/BF02564120
+open: false
+note: Introduces the sums that are now called Kloosterman sums and bounds them by a fourth moment. The volume is also dated 1927.
