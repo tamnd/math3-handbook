@@ -2652,3 +2652,84 @@
     vi: [các cuộc đua số nguyên tố]
   home: T3/05-primes-in-progressions/07-anpr-races
   prerequisites: [prime-number-theorem-progressions]
+# T3 Chapter 6 Zero-free regions
+- id: borel-caratheodory-lemma
+  term:
+    en: Borel-Carathéodory lemma
+    vi: bổ đề Borel-Carathéodory
+  forms:
+    en: [lemma of Borel and Carathéodory, inequality of Borel and Carathéodory]
+    vi: [bổ đề của Borel và Carathéodory, bất đẳng thức của Borel và Carathéodory]
+  home: T3/06-zero-free-regions/02-anzr-lemmas
+  prerequisites: [holomorphic-function, maximum-modulus-principle]
+  mathlib: Complex.borelCaratheodory
+- id: zero-free-region
+  term:
+    en: zero-free region
+    vi: miền không chứa không điểm
+  forms:
+    en: [zero-free regions, region without zeros, regions without zeros]
+    vi: [các miền không chứa không điểm]
+  home: T3/06-zero-free-regions/03-anzr-classical
+  prerequisites: [riemann-zeta-function, nontrivial-zero]
+- id: exceptional-zero
+  term:
+    en: exceptional zero
+    vi: không điểm ngoại lệ
+  forms:
+    en: [exceptional zeros, Siegel zero, Siegel zeros]
+    vi: [các không điểm ngoại lệ, không điểm Siegel]
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [zero-free-region, real-dirichlet-character, dirichlet-l-function]
+- id: generalized-riemann-hypothesis
+  term:
+    en: generalized Riemann hypothesis
+    vi: giả thuyết Riemann tổng quát
+  home: T3/06-zero-free-regions/05-anzr-characters
+  prerequisites: [riemann-hypothesis, dirichlet-l-function]
+# T3 Chapter 7 The explicit formula
+- id: perron-formula
+  term:
+    en: Perron's formula
+    vi: công thức Perron
+  forms:
+    en: [Perron formula, formula of Perron]
+    vi: [công thức của Perron]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [dirichlet-series, contour-integral]
+- id: mellin-inversion-holomorphic
+  term:
+    en: Mellin inversion
+    vi: phép nghịch đảo Mellin
+  forms:
+    en: [Mellin inversion formula]
+    vi: [công thức nghịch đảo Mellin]
+  home: T3/07-explicit-formula/02-anxf-perron
+  prerequisites: [perron-formula]
+- id: riemann-von-mangoldt-formula
+  term:
+    en: Riemann-von Mangoldt formula
+    vi: công thức Riemann-von Mangoldt
+  forms:
+    en: [formula of Riemann and von Mangoldt]
+    vi: [công thức của Riemann và von Mangoldt]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [zeta-argument-function, riemann-xi-function]
+- id: zeta-argument-function
+  term:
+    en: argument function
+    vi: hàm acgumen
+  forms:
+    en: [argument function S(T)]
+    vi: [hàm acgumen S(T)]
+  home: T3/07-explicit-formula/03-anxf-counting
+  prerequisites: [riemann-zeta-function, critical-strip]
+- id: riemann-explicit-formula
+  term:
+    en: Riemann's explicit formula
+    vi: công thức tường minh Riemann
+  forms:
+    en: [explicit formula for ψ, explicit formula of Riemann]
+    vi: [công thức tường minh của Riemann]
+  home: T3/07-explicit-formula/05-anxf-explicit
+  prerequisites: [perron-formula, chebyshev-function, riemann-zeta-function]

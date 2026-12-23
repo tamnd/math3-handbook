@@ -1,7 +1,7 @@
 ---
 title: "Đường cong trên mặt phẳng được nổ tại các điểm"
 source: content/G7-algebraic-varieties/09-blowing-up/08-blw-classes.md
-source_hash: "c10f939c"
+source_hash: "ac8c9a83"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $p_1, \dots, p_r$ là các điểm khác nhau của $\mathbb{P}^2$, và gọi $\sigma : S \to \mathbb{P}^2$ là phép nổ tại các điểm này, với các đường cong ngoại lệ $E_1, \dots, E_r$. Một đường cong bất khả quy trên $S$ là một trong các $E_i$ hoặc là biến đổi ngặt của một đường cong phẳng bất khả quy. Ta cho phép có bội như với các đường cong phẳng. Vậy một *đường cong trên $S$* là một tổng hữu hạn các đường cong bất khả quy với các hệ số $\ge 0$, không phải tất cả bằng $0$. Biến đổi ngặt của một dạng $F$ là tổng các biến đổi ngặt của các nhân tử bất khả quy của nó, mỗi nhân tử được lấy đúng số lần nó xuất hiện.
 
-::: definition def:blw-class (Lớp của một đường cong)
+::: definition def:blw-class (Lớp của một đường cong) {lean="none: Mathlib has no strict transforms of plane curves on a blown-up plane, so their classes in Z^(r + 1) have no statement there"}
 Cho $F$ là một đường cong phẳng bậc $d$ với các bội $m_i = m_{p_i}(F)$. **Lớp trên mặt phẳng được nổ** của biến đổi ngặt của nó là $(d; m_1, \dots, m_r) \in \mathbb{Z}^{r + 1}$. Lớp của $E_i$ là $(0; 0, \dots, -1, \dots, 0)$ với $-1$ ở vị trí $i$. Lớp của một tổng các đường cong là tổng các lớp. Với hai lớp ta đặt
 $$ (d; m_1, \dots, m_r) \cdot (d'; m_1', \dots, m_r') = dd' - \sum_{i = 1}^r m_im_i' . $$ {#eq:blw-form}
 *Số tự giao* của một đường cong là giá trị của tích này khi nhân lớp của nó với chính lớp đó.
@@ -21,7 +21,7 @@ $$ (d; m_1, \dots, m_r) + \sum_i m_i(0; 0, \dots, -1, \dots, 0) = (d; 0, \dots, 
 
 Gần mỗi điểm $q$ của $S$ một đường cong $C$ trên $S$ có một phương trình $f$ trong các tọa độ địa phương của một mặt phẳng (@cor:blw-smooth-surface). Với hai đường cong $C$ và $D$ có các phương trình $f$ và $g$ gần $q$, ta đặt $i_q(C, D) = \dim_k \mathcal{O}_{S, q}/(f, g)$, như trong mặt phẳng.
 
-::: theorem thm:blw-classes (Điểm chung và lớp)
+::: theorem thm:blw-classes (Điểm chung và lớp) {lean="none: Mathlib has no curves on a blown-up plane with their intersection numbers, so the formula with the classes has no statement there"}
 Cho $C$ và $D$ là các đường cong trên $S$ không có thành phần chung. Khi đó
 $$ \sum_{q \in S}i_q(C, D) = [C] \cdot [D] , $$ {#eq:blw-classes}
 trong đó $[C]$ và $[D]$ là các lớp. Nói riêng, $[C] \cdot [D] \ge 0$, và tích này bằng $0$ khi và chỉ khi $C$ và $D$ rời nhau.
@@ -42,7 +42,7 @@ $$ \sum_{q \in S}i_q(C, D) = \sum_{p \in \mathbb{P}^2}i_p(F, G) - \sum_i m_im_i'
 
 Đường cong $E_i$ có số tự giao $-1$.
 
-::: corollary cor:blw-negative (Các đường cong không thể di chuyển)
+::: corollary cor:blw-negative (Các đường cong không thể di chuyển) {lean="none: Mathlib has no curves on a blown-up plane with their classes, so this corollary has no statement there"}
 Cho $C$ là một đường cong bất khả quy trên $S$ với $[C] \cdot [C] < 0$. Khi đó $C$ là đường cong duy nhất trên $S$ có lớp $[C]$.
 :::
 

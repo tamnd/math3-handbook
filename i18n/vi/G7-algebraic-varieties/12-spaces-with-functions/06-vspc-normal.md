@@ -1,7 +1,7 @@
 ---
 title: "Phép chuẩn hóa"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/06-vspc-normal.md
-source_hash: "11ea11dc"
+source_hash: "847dc543"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Đường cong có điểm lùi $y^2 = x^3$ có hàm $t = y/x$, không chính quy tại gốc tọa độ. Nhưng $t^2 = x$, nên $t$ thỏa mãn một phương trình với hệ số cao nhất $1$ trên vành của đường cong. Các đa tạp mà trên đó mọi hàm hữu tỉ loại này đều chính quy được gọi là chuẩn tắc.
 
-::: definition def:vspc-normal (Đa tạp chuẩn tắc)
+::: definition def:vspc-normal (Đa tạp chuẩn tắc) {lean="none: Mathlib has no local rings of a variety as a space with functions, so normal varieties have no statement there"}
 Một đa tạp bất khả quy $X$ là một **đa tạp chuẩn tắc** nếu với mỗi $p \in X$ vành địa phương $\mathcal{O}_{X,p}$ là [[integrally-closed-domain|đóng nguyên]] trong trường các thương $k(X)$ của nó.
 :::
 
@@ -24,7 +24,7 @@ Theo @prop:intx-normal-local, một đa tạp afin bất khả quy $X$ là chu�
 
 Cho $A$ là một miền afin với trường các thương $K$. Để là một vành các hàm, bao đóng nguyên của $A$ trong $K$ phải hữu hạn sinh. A7 chứng minh điều này cho các mở rộng tách được (@thm:intx-finite-closure), và bổ đề tiếp theo cung cấp tính tách được.
 
-::: lemma lem:vspc-separable (Một chuẩn hóa Noether tách được)
+::: lemma lem:vspc-separable (Một chuẩn hóa Noether tách được) {lean="none: Mathlib has Noether normalization, but not one with a separable extension of fields of fractions"}
 Cho $A = k[a_1, \dots, a_n]$ là một miền afin với trường các thương $K$. Có các phần tử độc lập đại số $y_1, \dots, y_d \in A$ sao cho $A$ là một đại số hữu hạn trên $k[y_1, \dots, y_d]$ và $K$ là một mở rộng hữu hạn tách được của $k(y_1, \dots, y_d)$.
 :::
 
@@ -38,7 +38,7 @@ Gọi $e$ là bậc của $G$ và $G_e$ là phần có bậc $e$ của nó. Hệ
 Với $c$ này, phần tử $a_n$ nguyên trên $A'$, và nó là một không điểm đơn của $g$. Vậy $A$ hữu hạn trên $A'$, và $K$ hữu hạn và tách được trên trường các thương của $A'$. Theo quy nạp, bổ đề đúng cho $A'$, và các $y_j$ cho $A'$ cũng dùng được cho $A$. Các đại số hữu hạn có thể được hợp thành (@prop:intx-tower), và các mở rộng tách được cũng vậy (A5, @cor:sepn-separable-tower).
 :::
 
-::: proposition prop:vspc-finite (Bao đóng nguyên của một miền afin)
+::: proposition prop:vspc-finite (Bao đóng nguyên của một miền afin) {lean="none: Mathlib has the finiteness of integral closures for separable extensions of Dedekind domains, but not for affine domains over a field in general"}
 Cho $A$ là một miền afin trên $k$ với trường các thương $K$. Bao đóng nguyên $\overline{A}$ của $A$ trong $K$ là một $A$-môđun hữu hạn sinh. Vậy $\overline{A}$ là một miền afin.
 :::
 
@@ -50,7 +50,7 @@ Chọn $P = k[y_1, \dots, y_d]$ như trong @lem:vspc-separable. Vành $P$ là No
 
 Một cấu xạ $\nu : X' \to X$ giữa các đa tạp là *hữu hạn* như trong Chương 4 nếu điều sau đúng. Mỗi điểm của $X$ có một lân cận mở afin $V$ mà $\nu^{-1}(V)$ là afin và vành của nó là một đại số hữu hạn trên $k[V]$. Một cấu xạ là *trội* nếu ảnh của nó là trù mật.
 
-::: theorem thm:vspc-normalization (Phép chuẩn hóa)
+::: theorem thm:vspc-normalization (Phép chuẩn hóa) {lean="none: Mathlib has no normal varieties as spaces with functions and no finite morphisms of them, so the normalization has no statement there"}
 Cho $X$ là một đa tạp bất khả quy. Có một đa tạp chuẩn tắc $\tilde{X}$ và một cấu xạ hữu hạn $\nu : \tilde{X} \to X$, là một đẳng cấu trên một tập con mở khác rỗng của $X$, với tính chất sau. Với mỗi cấu xạ trội $\varphi : Z \to X$ từ một đa tạp chuẩn tắc $Z$ có đúng một cấu xạ $\psi : Z \to \tilde{X}$ với $\varphi = \nu \circ \psi$. Cặp $(\tilde{X}, \nu)$ là duy nhất, sai khác đúng một đẳng cấu trên $X$.
 :::
 
@@ -88,7 +88,7 @@ Chiếc ô Whitney $x^2 = y^2z$ với các điểm thực và mặt phẳng nằ
 
 Một đa tạp chuẩn tắc có thể có các điểm kỳ dị, nhưng không quá nhiều.
 
-::: proposition prop:vspc-codimension-two (Các điểm kỳ dị của một đa tạp chuẩn tắc)
+::: proposition prop:vspc-codimension-two (Các điểm kỳ dị của một đa tạp chuẩn tắc) {lean="none: Mathlib has Serre's criterion only in parts, and no singular locus of a normal variety with its dimension"}
 Cho $X$ là một đa tạp chuẩn tắc có số chiều $n$. Khi đó $\dim \operatorname{Sing} X \le n - 2$ hoặc $\operatorname{Sing} X = \emptyset$. Nói riêng, một đường cong chuẩn tắc là trơn.
 :::
 

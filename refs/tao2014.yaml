@@ -1,0 +1,12 @@
+key: tao2014
+type: book
+authors: [Terence Tao]
+title: "Hilbert's Fifth Problem and Related Topics"
+series: Graduate Studies in Mathematics 153
+publisher: American Mathematical Society
+address: Providence, RI
+year: 2014
+isbn: 978-1-4704-1564-8
+doi: 10.1090/gsm/153
+open: false
+note: A complete proof of the theorem of Gleason and Yamabe on locally compact groups, with the solution of the fifth problem of Hilbert and the use of the theorem for approximate groups.

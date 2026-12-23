@@ -1,14 +1,14 @@
 ---
 title: "Đa tạp afin không cần phương trình"
 source: content/G7-algebraic-varieties/12-spaces-with-functions/03-vspc-affine.md
-source_hash: "14259e69"
+source_hash: "b1ef0033"
 translator: agent
 reviewed_by: ""
 ---
 
 Một tập con đóng của $\mathbb{A}^n$ và ảnh của nó dưới một phép đổi tọa độ là các tập khác nhau, nhưng chúng là cùng một không gian với các hàm. Từ nay về sau, một *đa tạp afin* là một không gian với các hàm đẳng cấu với một tập con đóng của một $\mathbb{A}^n$ nào đó với các hàm chính quy của nó. Vành của nó là $k[X] = \mathcal{O}_X(X)$. Bây giờ ta có thể bắt đầu từ vành.
 
-::: theorem thm:vspc-affine (Các đa tạp afin và vành của chúng)
+::: theorem thm:vspc-affine (Các đa tạp afin và vành của chúng) {lean="none: Mathlib has no affine variety of a reduced affine algebra as a set of points with its coordinate ring, so this theorem has no statement there"}
 Cho $A$ là một [[affine-algebra|đại số afin]] trên $k$ không có phần tử lũy linh nào khác $0$.
 
 1. Có một đa tạp afin $X$ với một đẳng cấu $\alpha : A \to k[X]$ của các $k$-đại số.
@@ -28,7 +28,7 @@ Vậy ta có thể nói “đa tạp afin với vành $A$”. Các điểm của
 
 Một tập con mở của một đa tạp afin là một không gian với các hàm, và nó có thể lại là afin. Với $f \in k[X]$, tập $D(f)$ là afin với vành $k[X]_f$ (@prop:mrat-affine-basis). Có một phép thử cho mọi không gian.
 
-::: proposition prop:vspc-affine-test (Một phép thử cho các không gian afin)
+::: proposition prop:vspc-affine-test (Một phép thử cho các không gian afin) {lean="none: the Lean files define spaces with functions, but Mathlib has no affine variety of an affine algebra with its morphism epsilon, so this test has no statement there"}
 Cho $U$ là một không gian với các hàm sao cho $A = \mathcal{O}_U(U)$ là một đại số afin. Gọi $Y$ là đa tạp afin với vành $A$, và gọi $\varepsilon : U \to Y$ là cấu xạ ứng với ánh xạ đồng nhất $A \to \mathcal{O}_U(U)$ theo @prop:vspc-to-affine. Khi đó $U$ là afin khi và chỉ khi $\varepsilon$ là một đẳng cấu.
 :::
 

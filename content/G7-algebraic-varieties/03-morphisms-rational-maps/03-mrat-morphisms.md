@@ -14,7 +14,7 @@ The identity and compositions of morphisms are morphisms. The inclusion of a sub
 
 If the target is a closed subset of $\mathbb{A}^m$, it is enough to test the coordinates.
 
-::: proposition prop:mrat-to-affine (Maps to an affine variety)
+::: proposition prop:mrat-to-affine (Maps to an affine variety) {lean="none: the Lean files define morphisms of quasi-projective varieties, but Mathlib has no regular functions on them that would give the bijection with homomorphisms of rings"}
 Let $X$ be a quasi-projective variety, let $Y \subseteq \mathbb{A}^m$ be closed, and let $\varphi : X \to Y$ be a map with the coordinates $\varphi_1, \dots, \varphi_m : X \to k$.
 
 1. $\varphi$ is a morphism if and only if all $\varphi_i$ are regular functions on $X$.
@@ -25,7 +25,7 @@ The proof is @exr:mrat-to-affine. For affine $X$ we have $\mathcal{O}_X(X) = k[X
 
 The property "closed in some $\mathbb{A}^n$" depends on the embedding. From now on we call a quasi-projective variety *affine* if it is isomorphic to a closed subset of some $\mathbb{A}^n$. For such $X$ we write $k[X] = \mathcal{O}_X(X)$.
 
-::: proposition prop:mrat-affine-basis (Affine open sets)
+::: proposition prop:mrat-affine-basis (Affine open sets) {lean="none: Mathlib has no affine open subsets of quasi-projective varieties, so the basis of the topology has no statement there"}
 1. Let $X$ be affine and $f \in k[X]$. Then the open set $D(f)$ is affine.
 2. In every quasi-projective variety the affine open sets form a basis of the topology.
 :::
@@ -37,7 +37,7 @@ The property "closed in some $\mathbb{A}^n$" depends on the embedding. From now 
 
 ## Maps given by forms
 
-::: proposition prop:mrat-forms (Morphisms to projective space)
+::: proposition prop:mrat-forms (Morphisms to projective space) {lean="none: Mathlib has no morphisms of quasi-projective varieties given by forms, so the local description of a morphism to P^m has no statement there"}
 Let $X \subseteq \mathbb{P}^n$ be a quasi-projective variety.
 
 1. Let $F_0, \dots, F_m$ be forms of the same degree without a common zero in $X$. Then $p \mapsto [F_0(p) : \dots : F_m(p)]$ is a morphism $X \to \mathbb{P}^m$.
@@ -65,7 +65,7 @@ The map $t \mapsto (t^2, t^3)$ from $\mathbb{A}^1$ to the cuspidal cubic is a bi
 
 The complement of one point in $\mathbb{A}^1$ is affine. In the plane this is false.
 
-::: proposition prop:mrat-punctured (The punctured plane)
+::: proposition prop:mrat-punctured (The punctured plane) {lean="none: the regular functions on the punctured plane need Hartogs-type extension over the ring k[x, y], which Mathlib does not have for varieties"}
 Let $U = \mathbb{A}^2 \setminus \{ (0, 0) \}$. Every regular function on $U$ is the restriction of a polynomial in $k[x, y]$. The variety $U$ is not affine.
 :::
 

@@ -29,7 +29,7 @@ We need two kinds of examples.
 - *Quasi-projective varieties.* Let $X$ be quasi-projective with its regular functions (@def:mrat-regular). Conditions 1 and 2 hold since the definition speaks about neighbourhoods of points. If $f = G/H$ on an open set, then $1/f = H/G$ where $G \ne 0$, and with @lem:mrat-continuous this gives condition 3.
 - *Subsets.* Let $X$ be a space with functions and $Z \subseteq X$ any subset, with the subspace topology. Let $\mathcal{O}_Z(W)$ be the set of the functions on $W$ that are, near each point of $W$, restrictions of regular functions on open sets of $X$. Then $Z$ is a space with functions. A map $T \to Z$ is a morphism exactly when it is a morphism to $X$, since functions on $Z$ are locally restrictions. For open $Z$ we have $\mathcal{O}_Z(W) = \mathcal{O}_X(W)$. This is the structure that we use on every open and every closed subset.
 
-::: proposition prop:vspc-same-morphisms (The old morphisms)
+::: proposition prop:vspc-same-morphisms (The old morphisms) {lean="none: the Lean files define spaces with functions, but Mathlib has no structure of one on a quasi-projective variety to compare the two kinds of morphisms"}
 Let $X$ and $Y$ be quasi-projective varieties and $\varphi : X \to Y$ a map. The following are equivalent.
 
 1. $\varphi$ is a morphism of varieties in the sense of @def:mrat-morphism.
@@ -43,7 +43,7 @@ The proof is @exr:vspc-same-morphisms. In particular a quasi-projective variety 
 
 An affine variety $Y$ in this section is a closed subset of some $\mathbb{A}^n$ with its regular functions. The next proposition extends @prop:mrat-to-affine to all spaces with functions. It is the reason for condition 3.
 
-::: proposition prop:vspc-to-affine (Maps to an affine variety)
+::: proposition prop:vspc-to-affine (Maps to an affine variety) {lean="none: the Lean files define spaces with functions, but Mathlib has no morphisms of them to affine varieties as sets of points, so this bijection has no statement there"}
 Let $X$ be a space with functions and $Y \subseteq \mathbb{A}^n$ an affine variety.
 
 1. A map $\varphi = (\varphi_1, \dots, \varphi_n) : X \to Y$ is a morphism if and only if $\varphi_1, \dots, \varphi_n \in \mathcal{O}_X(X)$.
