@@ -2877,10 +2877,6 @@
 - id: valued-field
   term:
     en: valued field
-    vi: trường định giá
-  forms:
-    en: [valued fields]
-    vi: [các trường định giá]
     vi: trường có giá trị tuyệt đối
   forms:
     en: [valued fields]
@@ -2899,10 +2895,6 @@
 - id: residue-field-valued
   term:
     en: residue field of a valued field
-    vi: trường thặng dư của một trường định giá
-  forms:
-    en: [residue fields of valued fields]
-    vi: [các trường thặng dư của trường định giá]
     vi: trường thặng dư của một trường có giá trị tuyệt đối
   forms:
     en: [residue fields of valued fields]
