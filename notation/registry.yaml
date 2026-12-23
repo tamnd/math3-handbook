@@ -951,6 +951,8 @@ symbols:
     concept: svd
     volume: A1
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'the matrix of the second moments of a random vector X, the mean of X X^T'
       - scope: P2
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
@@ -5579,6 +5581,8 @@ symbols:
     concept: least-squares-solution
     volume: C3
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'a random point of the sphere S^{n-1} with the uniform law'
       - scope: C4/12-nonconvex
         meaning: the exponent theta in [1/2, 1) of the Lojasiewicz inequality
       - scope: C4/09-interior-point
@@ -10838,6 +10842,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: P8/02-random-vectors
+        meaning: 'a standard Gaussian vector in R^n'
       - scope: C8/07-hamiltonian-mechanics
         meaning: the Legendre transform of a convex function f
       - scope: C8/09-hamilton-jacobi

@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-How do we draw a random point of the sphere or of the ball? A point of the cube $[-1, 1]^n$ is easy to draw, and one could reject the points outside the ball. In dimension $3$ the ball has $52$ percent of the volume of the cube. In dimension $10$ it has $0.25$ percent, and in dimension $20$ it has $2.5 \cdot 10^{-8}$ of it. The method fails already there. @lem:rvd-direction gives a method for every dimension, because a Gaussian vector has a uniform direction.
+How do we draw a random point of the sphere or of the ball? A point of the cube $[-1, 1]^n$ is easy to draw, and one could reject the points outside the ball. In dimension $3$ the ball has $52$ percent of the volume of the cube. In dimension $10$ it has $0.25$ percent, and in dimension $20$ it has $2.5 \cdot 10^{-8}$ of it. @lem:rvd-direction gives a method for every dimension, because a Gaussian vector has a uniform direction.
 
 ::: algorithm alg:rvd-sphere (A random point of the sphere and of the ball)
 Input: a dimension $n \ge 1$.
@@ -52,7 +52,7 @@ The function `LengthsAndAngles` draws $2{,}000$ pairs of standard Gaussian vecto
 The means agree with @ex:rvd-gaussian-length up to the sampling error, which is about $0.7 / \sqrt{2{,}000} = 0.016$. The standard deviation of the length stays the same, and the one of the angle falls like $1/\sqrt n$: one radian divided by $\sqrt n$ is $5.73$ degrees for $n = 100$ and $1.81$ degrees for $n = 1{,}000$.
 :::
 
-The table has a consequence for data. In a cloud of independent points in high dimension the nearest neighbour of a point is hardly nearer than the farthest one. For two independent standard Gaussian vectors, $\lvert g - h \rvert$ is $\sqrt2$ times the length of a standard Gaussian vector, so all distances are close to $\sqrt{2n}$. A method that looks for the nearest point needs data with more structure than independent coordinates, for example data near a subspace of small dimension.
+For data this has a consequence. The distance of two independent standard Gaussian vectors is $\sqrt2$ times the length of such a vector, so all distances in a cloud are close to $\sqrt{2n}$. The nearest neighbour of a point is hardly nearer than the farthest one.
 
 ::: check chk:rvd-computing
 1. Why is a uniform point of the cube $[-1, 1]^n$, divided by its length, not uniform on the sphere?

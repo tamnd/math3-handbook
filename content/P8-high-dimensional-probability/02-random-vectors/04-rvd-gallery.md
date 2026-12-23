@@ -2,9 +2,9 @@
 title: A gallery
 ---
 
-Four families of laws return in every later chapter. All of them are isotropic, and three of them have a constant length. They differ in the tails of their projections, which the next section measures.
+Five isotropic laws return in every later chapter. They differ in the tails of their projections, which the next section measures.
 
-The first law is the uniform law on the sphere. Let $\sigma$ be the surface measure of N6 on $S^{n-1}$ (@def:cvar-surface-measure). We write $\sigma_{n-1} = \sigma / \sigma(S^{n-1})$ for the uniform probability measure on the sphere, and $\theta$ for a random point with this law. By @thm:cvar-polar, $\sigma_{n-1}$ is invariant under rotations: $Q\theta$ has the same law as $\theta$ for each orthogonal matrix $Q$. The next lemma gives this law from Gaussian vectors, and with it the facts of this chapter pass from one law to the other.
+The first law is the uniform law on the sphere. Let $\sigma$ be the surface measure of N6 on $S^{n-1}$ (@def:cvar-surface-measure). We write $\sigma_{n-1} = \sigma / \sigma(S^{n-1})$ for the uniform probability measure on the sphere, and $\theta$ for a random point with this law. By @thm:cvar-polar, $\sigma_{n-1}$ is invariant under rotations: $Q\theta$ has the same law as $\theta$ for each orthogonal matrix $Q$. The next lemma gives this law from Gaussian vectors.
 
 ::: lemma lem:rvd-direction (Length and direction of a Gaussian vector) {lean="none: the surface measure is there, the independence is not"}
 The direction $g / \lvert g \rvert$ of a standard Gaussian vector in $\mathbb{R}^n$ is uniform on $S^{n-1}$, and it is independent of the length $\lvert g \rvert$.
@@ -36,20 +36,20 @@ These random vectors in $\mathbb{R}^n$ are isotropic:
 (4) This is (5) with $N = n$ and $A = 1$, because $\sum e_i e_i^{\mathsf T} = I_n$.
 :::
 
-@fig:rvd-gallery shows the five laws in the plane. In dimension $2$ they look alike. In dimension $n$ the sphere has a continuum of points, the cube has $2^n$ points, and the basis has $n$ points.
+@fig:rvd-gallery shows the five laws in the plane. In dimension $n$ the cube has $2^n$ points, and the basis has only $n$.
 
 ::: figure fig:rvd-gallery {fig=p8-rvd-gallery width=1.0 panels=5}
-Five isotropic laws in the plane: (a) the circle of radius $\sqrt2$, (b) the cube of signs, (c) the Gaussian law with two level curves of the density, (d) the basis times $\sqrt2$, (e) three vectors of length $\sqrt2$ with angles of $120$ degrees. The dashed circle in each picture has the radius $\sqrt2$.
+Five isotropic laws in the plane. Each dashed circle has the radius $\sqrt2$. (a) The circle of radius $\sqrt2$. (b) The cube of signs. (c) A Gaussian sample with two level curves of the density. (d) The basis times $\sqrt2$. (e) Three vectors with angles of $120$ degrees.
 :::
 
-In (5) the vectors $u_i$ are usually more than $n$, and then they are not orthogonal. But the identity $\sum u_i u_i^{\mathsf T} = A I_n$, applied to $x$, gives
+If $N > n$ in (5), the $u_i$ are not orthogonal. But the identity $\sum u_i u_i^{\mathsf T} = A I_n$, applied to $x$, gives
 $$ \sum_{i=1}^N \langle x, u_i \rangle \, u_i = A x , \qquad \sum_{i=1}^N \langle x, u_i \rangle^2 = A \lvert x \rvert^2 , $$ {#eq:rvd-frame}
-so the products with the $u_i$ determine $x$, like coordinates in a basis. In signal processing such a family is called a tight frame. Its use is in the surplus of vectors: errors in the products partly cancel, and a lost product can be recovered from the others if $A$ is large enough (@exr:rvd-frame).
+so the products with the $u_i$ determine $x$, like coordinates in a basis. In signal processing such a family is called a tight frame. Its surplus of vectors has a use: errors in the products partly cancel, and a lost product can often be recovered (@exr:rvd-frame).
 
 ::: example ex:rvd-triangle (An equilateral triangle)
 Let $u_k = (\cos \frac{2\pi k}{3}, \sin \frac{2\pi k}{3})$ for $k = 0, 1, 2$, the unit vectors of @fig:rvd-frame. Then
-$$ \sum_{k=0}^{2} u_k u_k^{\mathsf T} = \begin{pmatrix} 1 + \frac14 + \frac14 & 0 - \frac{\sqrt3}{4} + \frac{\sqrt3}{4} \\ 0 - \frac{\sqrt3}{4} + \frac{\sqrt3}{4} & 0 + \frac34 + \frac34 \end{pmatrix} = \frac32 \, I_2 . $$
-Here $N = 3$ and $A = \frac32$, so $\sqrt2 \, u_J$ is isotropic. The trace gives $A$ in general: $n A = \sum \lvert u_i \rvert^2$, which is $N$ for unit vectors.
+$$ \sum_{k=0}^{2} u_k u_k^{\mathsf T} = \begin{pmatrix} 1 + \frac14 + \frac14 & 0 \\ 0 & 0 + \frac34 + \frac34 \end{pmatrix} = \frac32 \, I_2 . $$
+Here $N = 3$ and $A = \frac32$, so $\sqrt2 \, u_J$ is isotropic. In general the trace gives $n A = \sum \lvert u_i \rvert^2$.
 :::
 
 ::: figure fig:rvd-frame {fig=p8-rvd-frame width=0.9 panels=2}

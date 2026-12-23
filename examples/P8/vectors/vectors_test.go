@@ -118,16 +118,19 @@ func TestCutFactor(t *testing.T) {
 }
 
 func TestGreedy(t *testing.T) {
-	for _, c := range []struct{ tries, kept int }{{1000, 108}, {10000, 161}} { // and 214 for 100000
-		kept := Greedy(gen(1), 50, 0.3, c.tries)
+	for _, c := range []struct {
+		eps         float64
+		tries, kept int
+	}{{0.3, 1000, 108}, {0.3, 10000, 161}, {0.1, 10000, 12}} { // and 214 for 0.3 and 100000
+		kept := Greedy(gen(1), 50, c.eps, c.tries)
 		near(t, "size", float64(len(kept)), float64(c.kept), 3)
 		for i, x := range kept {
 			for _, y := range kept[:i] {
-				if math.Abs(Dot(x, y)) >= 0.3 {
-					t.Fatal("two kept vectors have a product of at least 0.3")
+				if math.Abs(Dot(x, y)) >= c.eps {
+					t.Fatal("two kept vectors have a product of at least eps")
 				}
 			}
 		}
-		t.Logf("%d tries: %d vectors", c.tries, len(kept))
+		t.Logf("eps %v, %d tries: %d vectors", c.eps, c.tries, len(kept))
 	}
 }

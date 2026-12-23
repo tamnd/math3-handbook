@@ -2,7 +2,7 @@
 title: Sub-Gaussian vectors
 ---
 
-Isotropy says that all projections of a vector have the same second moment. The next step asks for the same control of their tails.
+Isotropy controls the second moment of each projection. Now we ask for control of the tails.
 
 ::: definition def:rvd-sub-gaussian (Sub-Gaussian vector) {lean="none: the sub-Gaussian norm is not in Mathlib"}
 The sub-Gaussian norm of a random vector $X$ in $\mathbb{R}^n$ is
@@ -10,7 +10,7 @@ $$ \lVert X \rVert_{\psi_2} = \sup_{\lvert x \rvert = 1} \big\lVert \langle X, x
 The vector $X$ is a **sub-Gaussian vector** if this norm is finite.
 :::
 
-By homogeneity $\lVert \langle X, x \rangle \rVert_{\psi_2} \le \lVert X \rVert_{\psi_2} \lvert x \rvert$ for every $x$. Whether the norm is finite is not the interesting question. If each coordinate is sub-Gaussian with a norm of at most $K$, then the triangle inequality (@prop:sgv-norm) and the inequality of Cauchy and Schwarz give
+By homogeneity $\lVert \langle X, x \rangle \rVert_{\psi_2} \le \lVert X \rVert_{\psi_2} \lvert x \rvert$ for every $x$. If each coordinate is sub-Gaussian with a norm of at most $K$, then the triangle inequality (@prop:sgv-norm) and the inequality of Cauchy and Schwarz give
 $$ \big\lVert \langle X, x \rangle \big\rVert_{\psi_2} \le \sum_{i=1}^n \lvert x_i \rvert \, \lVert X_i \rVert_{\psi_2} \le K \sqrt n \qquad (\lvert x \rvert = 1) , $$ {#eq:rvd-crude}
 so every bounded vector is sub-Gaussian. The question is how the norm grows with $n$. For the Gaussian vector it does not grow: $\langle g, x \rangle$ has the law $N(0, 1)$ for each unit vector $x$, so $\lVert g \rVert_{\psi_2} = \sqrt{8/3}$ in every dimension. Independence removes the factor $\sqrt n$ in general.
 
@@ -23,7 +23,7 @@ $$ \max_i \lVert X_i \rVert_{\psi_2} \le \lVert (X_1, \ldots, X_n) \rVert_{\psi_
 The lower bound uses the unit vectors $x = e_i$. For the upper bound let $K$ be the maximum and $\lvert x \rvert = 1$. The variables $x_i X_i$ are independent with the mean $0$, so @prop:sgv-sum gives $\lVert \sum x_i X_i \rVert_{\psi_2}^2 \le \frac{16}{3} \sum x_i^2 \lVert X_i \rVert_{\psi_2}^2 \le \frac{16}{3} K^2$. So $C = 4/\sqrt3$ is enough.
 :::
 
-For the cube of signs $\lVert \varepsilon_i \rVert_{\psi_2} = 1/\sqrt{\log 2}$, so its norm is at most $2.78$. The coordinates of a point of the sphere are not independent, because their squares have the sum $1$. There the Gaussian law helps. If $\lvert g \rvert$ were equal to $\sqrt n$, then $\sqrt n \, g/\lvert g \rvert$ would be $g$. By @thm:rvd-norm the two are close, and one can prove the next theorem in this way, with one bound for the event that $\lvert g \rvert$ is small and one for the rest. The independence of @lem:rvd-direction gives a shorter proof with a better constant: a mean over the length can only increase an exponential moment.
+For the cube of signs $\lVert \varepsilon_i \rVert_{\psi_2} = 1/\sqrt{\log 2}$, so its norm is at most $2.78$. The coordinates of a point of the sphere are not independent, because their squares have the sum $1$. There the Gaussian law helps. By @thm:rvd-norm, $\sqrt n \, g/\lvert g \rvert$ is close to $g$, and one can prove the next theorem in this way. The independence of @lem:rvd-direction gives a shorter proof with a better constant, because a mean over the length can only increase an exponential moment.
 
 ::: theorem thm:rvd-sphere (The sphere is sub-Gaussian) {lean="none: the sub-Gaussian norm is not in Mathlib"}
 Let $\theta$ be uniform on $S^{n-1}$. Then $\lVert \sqrt n \, \theta \rVert_{\psi_2} \le C$. The constant $C = \sqrt{8/3}$, the norm of a standard Gaussian vector, is enough for every $n$. So for every unit vector $x$ and every $t \ge 0$,
@@ -38,9 +38,7 @@ $$ 2 \ge \int_{S^{n-1}} \exp\Big( \frac{n \langle \xi, x \rangle^2}{s^2} \Big) \
 which says $\lVert \langle \sqrt n \, \theta, x \rangle \rVert_{\psi_2} \le s$. Markov's inequality gives @eq:rvd-sphere-tail.
 :::
 
-The constant cannot be smaller for all $n$ at once. The next section shows that $\langle \sqrt n \, \theta, x \rangle$ converges in law to $N(0, 1)$, and the norm of the limit is $\sqrt{8/3}$.
-
-The fourth law of the gallery behaves in another way.
+The constant cannot be smaller for all $n$ at once, because by the next section $\langle \sqrt n \, \theta, x \rangle$ converges in law to $N(0, 1)$. The fourth law of the gallery behaves in another way.
 
 ::: example ex:rvd-basis (A random vector of the basis)
 Let $X = \sqrt n \, e_J$. For $x = e_1$ the variable $\langle X, x \rangle$ is $\sqrt n$ with the probability $\frac1n$ and $0$ otherwise. The mean of $\exp(\langle X, x \rangle^2 / s^2)$ is $1 + \frac1n (e^{n/s^2} - 1)$, and it is $2$ for $e^{n/s^2} = n + 1$. So

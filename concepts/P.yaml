@@ -3767,3 +3767,40 @@
     vi: [định lý nhúng Skorokhod]
   home: P4/13-donsker/06-dnsk-skorokhod
   prerequisites: [brownian-motion, stopping-time]
+
+- id: isotropic-random-vector
+  term:
+    en: isotropic random vector
+    vi: vectơ ngẫu nhiên đẳng hướng
+  forms:
+    en: [isotropic random vectors, isotropic vector, isotropic vectors]
+    vi: [vectơ đẳng hướng]
+  home: P8/02-random-vectors/03-rvd-isotropic
+  prerequisites: [random-vector, covariance-matrix]
+- id: sub-gaussian-vector
+  term:
+    en: sub-Gaussian vector
+    vi: vectơ dưới Gauss
+  forms:
+    en: [sub-Gaussian vectors, sub-Gaussian random vector, sub-Gaussian random vectors]
+    vi: [vectơ ngẫu nhiên dưới Gauss]
+  home: P8/02-random-vectors/05-rvd-sub-gaussian
+  prerequisites: [sub-gaussian-random-variable, isotropic-random-vector]
+- id: poincare-maxwell-borel-theorem
+  term:
+    en: Poincaré-Maxwell-Borel theorem
+    vi: định lý Poincaré-Maxwell-Borel
+  forms:
+    en: [Poincaré-Borel theorem, Maxwell-Poincaré-Borel theorem]
+    vi: []
+  home: P8/02-random-vectors/06-rvd-maxwell
+  prerequisites: [gaussian-random-vector, surface-measure]
+- id: grothendieck-inequality
+  term:
+    en: Grothendieck's inequality
+    vi: bất đẳng thức Grothendieck
+  forms:
+    en: [Grothendieck inequality]
+    vi: []
+  home: P8/02-random-vectors/08-rvd-grothendieck
+  prerequisites: [gaussian-random-vector, semidefinite-program, tensor-product]
