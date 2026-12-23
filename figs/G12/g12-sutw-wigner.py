@@ -54,7 +54,7 @@ def picture(l, r):
         c.axes(0, 180, -1, 1, xlabel="", ylabel="", xticks=[90, 180], xticklabels=["", ""],
                yticks=[-1, -0.5, 0.5, 1], yticklabels=["-1", r"-\frac12", r"\frac12", "1"], over=0.16)
         c.path([(180, 0), (196, 0)], color="ink", width=0.5, arrow="->", layer=1.5)
-        c.label((196, 0), r"\beta", pos="right", gap=2, size="footnotesize")
+        c.label((193, 0), r"\beta", pos="above", gap=3, size="footnotesize")
         for k in range(M + 1):
             main = j == 2 and k == 2
             c.curve(np.stack([np.degrees(B), D[:, j, k]], axis=1), color="accent" if main or (j == 0 and k < 3) else "ink",
