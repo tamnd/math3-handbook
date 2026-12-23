@@ -1,0 +1,12 @@
+key: friezekannan1999
+type: article
+authors: [Alan Frieze, Ravi Kannan]
+title: Quick approximation to matrices and applications
+journal: Combinatorica
+volume: 19
+number: 2
+year: 1999
+pages: 175-220
+doi: 10.1007/s004930050052
+open: false
+note: Approximates a matrix by a sum of few cut matrices, with a small error on all rectangles at the same time, and uses this for fast approximate algorithms on dense graphs.
