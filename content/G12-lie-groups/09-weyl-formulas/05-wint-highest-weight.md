@@ -6,7 +6,7 @@ Which weights are highest weights, and does the highest weight determine the rep
 
 ## The list of the irreducible representations
 
-::: theorem thm:wint-highest-weight (Theorem of the highest weight)
+::: theorem thm:wint-highest-weight (Theorem of the highest weight) {lean="none: the proof needs the Weyl character formula and the Peter-Weyl theorem, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group with a maximal torus $T$, and fix the positive roots. The map that takes $V$ to its highest weight is a bijection from the set $\widehat G$ of the irreducible representations, up to isomorphism, to the set of the dominant weights in $X^*(T)$.
 :::
 

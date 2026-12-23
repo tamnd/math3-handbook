@@ -1,7 +1,7 @@
 ---
 title: "Trung bình trên một nhóm compact"
 source: content/G12-lie-groups/05-haar-measure/06-lhaa-averaging.md
-source_hash: "46b21fc0"
+source_hash: "6bc8b7f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một nhóm compact có một độ đo Haar với tổng khối lượng $1$, v
 
 Cho $V$ là một không gian vectơ thực hoặc phức có số chiều hữu hạn, và cho $\rho \colon G \to GL(V)$ là một đồng cấu liên tục. Theo @thm:gexp-continuous-smooth, nó trơn. Ta gọi nó là một biểu diễn của $G$ trên $V$. Một không gian con $W$ là bất biến nếu $\rho(g)W \subseteq W$ với mọi $g \in G$. Tích phân của một hàm liên tục có giá trị trong $V$ được lấy theo từng tọa độ. Trong trường hợp phức, một tích vô hướng là Hermite.
 
-::: theorem thm:lhaa-averaging (Tích vô hướng bất biến)
+::: theorem thm:lhaa-averaging (Tích vô hướng bất biến) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $\rho$ là một biểu diễn của một nhóm Lie compact $G$ trên $V$. Khi đó có một [[inner-product|tích vô hướng]] trên $V$ với
 $$ \langle \rho(g)v, \rho(g)w \rangle = \langle v, w \rangle \qquad \text{với mọi } g \in G , \; v, w \in V . $$
 :::
@@ -21,7 +21,7 @@ $$ \langle v, w \rangle = \int_G \big( \rho(x)v, \rho(x)w \big) \, dx . $$ {#eq:
 Hàm dưới dấu tích phân liên tục trên tập compact $G$. Tích phân tuyến tính ở cùng các vị trí như $(\ ,\ )$, và với $v \ne 0$, hàm dưới dấu tích phân của $\langle v, v \rangle$ dương tại mọi điểm, nên $\langle v, v \rangle > 0$. Nếu ta thay $v, w$ bằng $\rho(g)v, \rho(g)w$ thì $\rho(x)$ trở thành $\rho(xg)$. Tích phân không đổi, vì $\mu_G$ bất biến phải.
 :::
 
-::: corollary cor:lhaa-complete-reducibility (Tính hoàn toàn khả quy)
+::: corollary cor:lhaa-complete-reducibility (Tính hoàn toàn khả quy) {lean="none: chứng minh cần tích vô hướng bất biến, mà thư viện này chưa phát biểu"}
 Cho $\rho$ là một biểu diễn của một nhóm Lie compact trên $V$. Mỗi không gian con bất biến $W$ có một phần bù bất biến. Vậy $V$ là tổng trực tiếp của các không gian con bất biến bất khả quy, nghĩa là chúng khác $0$ và không chứa không gian con bất biến nào ngoài $0$ và chính chúng.
 :::
 
@@ -31,7 +31,7 @@ Cho $W^\perp$ là phần bù trực giao đối với một tích vô hướng b
 
 Với nhóm $\mathbb{R}$, không compact, điều này sai. Trong biểu diễn $t \mapsto \begin{pmatrix} 1 & t \\ 0 & 1 \end{pmatrix}$, đường thẳng $\mathbb{R}\mathbf{e}_1$ bất biến, và nó không có phần bù bất biến.
 
-::: proposition prop:lhaa-orthogonal (Các nhóm ma trận compact)
+::: proposition prop:lhaa-orthogonal (Các nhóm ma trận compact) {lean="none: chứng minh cần tích vô hướng bất biến, mà thư viện này chưa phát biểu"}
 Cho $K$ là một nhóm con compact của $GL(n, \mathbb{R})$. Khi đó có một $A \in GL(n, \mathbb{R})$ với $AKA^{-1} \subseteq O(n)$. Một nhóm con compact của $GL(n, \mathbb{C})$ liên hợp với một nhóm con của $U(n)$.
 :::
 
@@ -63,7 +63,7 @@ $$ \langle [X, Y], Z \rangle = -\langle Y, [X, Z] \rangle \qquad \text{với m�
 
 Một tích vô hướng như vậy được gọi là bất biến, như trong @def:kill-invariant. Điều kiện nói rằng mỗi $\operatorname{ad} X$ phản đối xứng.
 
-::: theorem thm:lhaa-compact-algebra (Các đại số Lie compact)
+::: theorem thm:lhaa-compact-algebra (Các đại số Lie compact) {lean="none: chứng minh cần ánh xạ mũ của một nhóm Lie, mà Mathlib không có"}
 Cho $\mathfrak{g}$ là một đại số Lie thực có số chiều hữu hạn. Các điều sau tương đương:
 
 1. $\mathfrak{g}$ là một đại số Lie compact.

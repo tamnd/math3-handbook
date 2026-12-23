@@ -6,7 +6,7 @@ The map $\rho \colon SU(2) \to SO(3)$ is a [[covering-map|covering map]] and a h
 
 ## Homomorphisms that are coverings
 
-::: lemma lem:lcor-covering-hom (Homomorphisms with a bijective differential)
+::: lemma lem:lcor-covering-hom (Homomorphisms with a bijective differential) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ and $H$ be connected Lie groups, and let $F \colon G \to H$ be a homomorphism of Lie groups such that $dF_e \colon \mathfrak{g} \to \mathfrak{h}$ is bijective.
 
 1. $F$ is onto, and $\ker F$ is a discrete subgroup of the center of $G$.
@@ -28,7 +28,7 @@ These open sets are disjoint: if $nxw = n'xw'$, then $w^{-1}w' = n(n')^{-1} \in 
 
 Let $G$ be a connected Lie group. As a manifold it is path-connected, locally path-connected and [[semilocally-simply-connected|semilocally simply connected]]. So it has a universal cover $p \colon \widetilde G \to G$ by @thm:covr-universal: a covering map with $\widetilde G$ simply connected.
 
-::: theorem thm:lcor-universal-cover-group (The universal covering group)
+::: theorem thm:lcor-universal-cover-group (The universal covering group) {lean="none: Mathlib has no universal cover of a space"}
 Let $G$ be a connected Lie group, $p \colon \widetilde G \to G$ its universal cover, and $\tilde e$ a point of $\widetilde G$ with $p(\tilde e) = e$.
 
 1. The topological space $\widetilde G$ has exactly one structure of a Lie group with the neutral element $\tilde e$ for which $p$ is a homomorphism and a local diffeomorphism. So $dp_{\tilde e}$ is an isomorphism of Lie algebras.
@@ -63,7 +63,7 @@ With this structure $p$ is a local diffeomorphism. Near each point $\tilde m$ is
 (a) The universal covering $p(t) = e^{it}$ of the circle, with $\mathbb{R}$ drawn as a helix over the circle. The points over $1$ are the kernel $2\pi\mathbb{Z}$. (b) The same kernel on the line. A loop that runs $k$ times around the circle lifts to a path from $0$ to $2\pi k$. After the loops $\gamma$ with $k = 2$ and $\delta$ with $k = -1$ the lift is at $4\pi - 2\pi = 2\pi$.
 :::
 
-::: proposition prop:lcor-pi1-abelian (Fundamental groups of Lie groups)
+::: proposition prop:lcor-pi1-abelian (Fundamental groups of Lie groups) {lean="none: Mathlib has the fundamental group of a space, but not the result that it is abelian for a topological group"}
 Let $G$ be a connected Lie group. Then $\pi_1(G, e)$ is abelian. For two loops $\gamma$ and $\delta$ at $e$, the loop $t \mapsto \gamma(t)\delta(t)$ is in the class $[\gamma][\delta]$.
 :::
 

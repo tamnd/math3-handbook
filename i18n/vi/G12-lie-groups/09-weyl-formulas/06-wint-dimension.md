@@ -1,14 +1,14 @@
 ---
 title: "Công thức số chiều Weyl"
 source: content/G12-lie-groups/09-weyl-formulas/06-wint-dimension.md
-source_hash: "8365a79d"
+source_hash: "3e6a3452"
 translator: agent
 reviewed_by: ""
 ---
 
 Số chiều của $V(\lambda)$ là $\chi_\lambda(e)$. Nhưng tại $e$, thương của công thức đặc trưng là $\frac00$. Vậy ta đi đến $e$ dọc theo một đường cong gồm các phần tử chính quy.
 
-::: corollary cor:wint-dimension (Công thức số chiều Weyl)
+::: corollary cor:wint-dimension (Công thức số chiều Weyl) {lean="none: chứng minh cần công thức đặc trưng Weyl, mà thư viện này chưa phát biểu"}
 Cho $\lambda \in X^*(T)$ trội. Với mỗi tích vô hướng trên $i\mathfrak{t}^*$ mà $W$ giữ nguyên,
 $$ d_{V(\lambda)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho, \alpha)}{(\rho, \alpha)} = \prod_{\alpha \in \Phi^+} \frac{(\lambda + \rho)(\alpha^\vee)}{\rho(\alpha^\vee)} . $$ {#eq:wint-dimension}
 :::

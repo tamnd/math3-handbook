@@ -4,7 +4,7 @@ title: Centralizers and conjugacy classes
 
 Which elements commute with a given torus $S \subseteq G$? They form the centralizer $Z_G(S)$, a closed subgroup. In the next proof a torus and one more element are put together into one maximal torus.
 
-::: theorem thm:mtor-centralizer (Centralizers of tori)
+::: theorem thm:mtor-centralizer (Centralizers of tori) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Let $G$ be a compact connected Lie group, and let $S \subseteq G$ be a torus.
 
 1. If $x \in G$ commutes with each element of $S$, then some maximal torus of $G$ contains $S$ and $x$.
@@ -30,7 +30,7 @@ Let $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, the turn by $180^\circ$ abou
 
 ## Conjugate elements of the torus
 
-::: proposition prop:mtor-conjugate-in-t (Conjugation inside a maximal torus)
+::: proposition prop:mtor-conjugate-in-t (Conjugation inside a maximal torus) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Let $s, t \in T$ be conjugate in $G$. Then there is a $w \in W$ with $t = ws$.
 :::
 
@@ -42,7 +42,7 @@ Put $n = gh^{-1}$. From @eq:mtor-two-tori we get $nTn^{-1} = g(h^{-1}Th)g^{-1} =
 
 The proof works for a set $M \subseteq T$ in the place of $s$: if $gMg^{-1} \subseteq T$, then some $n \in N(T)$ has $nmn^{-1} = gmg^{-1}$ for all $m \in M$. Here $K$ is the identity component of $Z_G(M)$.
 
-::: corollary cor:mtor-classes (The space of the conjugacy classes)
+::: corollary cor:mtor-classes (The space of the conjugacy classes) {lean="none: the proof needs the conjugacy of maximal tori, which this library has not stated yet"}
 Each conjugacy class of $G$ meets $T$ in one orbit of $W$. The map that takes the orbit $Wt$ to the class of $t$ is a homeomorphism from $T/W$ onto the space of the [[conjugacy-class|conjugacy classes]] of $G$.
 :::
 

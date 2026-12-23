@@ -1,7 +1,7 @@
 ---
 title: "Toán tử Laplace và đa tạp cờ"
 source: content/G12-lie-groups/09-weyl-formulas/08-wint-laplacian.md
-source_hash: "fe301643"
+source_hash: "6cbc4a18"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chọn một tích vô hướng trên $\mathfrak{g}$ mà $\operatorname{Ad}(G)$ 
 $$ \Omega f = \sum_{k=1}^d X_k(X_kf) . $$ {#eq:wint-omega}
 Nó không phụ thuộc vào cơ sở, vì ma trận từ một cơ sở trực chuẩn đến một cơ sở trực chuẩn khác là trực giao. Nó là [[laplace-beltrami|toán tử Laplace-Beltrami]] của mêtric: dòng của $X_k$ gồm các phép tịnh tiến phải, và chúng giữ nguyên độ đo Haar, nên $\operatorname{div} X_k = 0$, và chứng minh của @prop:sutw-casimir áp dụng được. Với @eq:mtor-form, tích vô hướng cho các tích vô hướng trên $i\mathfrak{t}$ và trên $i\mathfrak{t}^*$. Trong mục này, ta viết $|\mu|^2 = (\mu, \mu)$.
 
-::: proposition prop:wint-laplacian (Các trị riêng của toán tử Laplace)
+::: proposition prop:wint-laplacian (Các trị riêng của toán tử Laplace) {lean="none: phát biểu dùng toán tử Laplace của một nhóm Lie compact, mà Mathlib không có"}
 Mỗi hệ số ma trận $\varphi$ của $V(\lambda)$ thỏa mãn
 $$ -\Omega\varphi = c_\lambda\varphi , \qquad c_\lambda = |\lambda + \rho|^2 - |\rho|^2 = |\lambda|^2 + 2(\lambda, \rho) . $$ {#eq:wint-casimir}
 Hơn nữa, $c_\lambda > 0$ với $\lambda \ne 0$.
@@ -44,7 +44,7 @@ Với $\lambda \in X^*(T)$, cho $\Gamma(\lambda)$ là không gian các hàm trơ
 $$ f(gt) = e^{-\lambda}(t)f(g) \;\; (t \in T) , \qquad Zf = 0 \;\; (Z \in \mathfrak{g}_{-\alpha}, \; \alpha \in \Phi^+) . $$ {#eq:wint-sections}
 Ở đây $(X + iY)f = Xf + i(Yf)$. Nhóm tác động bởi $(af)(g) = f(a^{-1}g)$.
 
-::: theorem thm:wint-borel-weil (Định lý Borel và Weil)
+::: theorem thm:wint-borel-weil (Định lý Borel và Weil) {lean="none: phát biểu dùng các lát cắt chỉnh hình của các phân thớ đường thẳng trên đa tạp cờ, mà Mathlib không có"}
 Nếu $\lambda$ trội thì $\Gamma(\lambda) \cong V(\lambda)$. Nếu $\lambda$ không trội thì $\Gamma(\lambda) = 0$.
 :::
 

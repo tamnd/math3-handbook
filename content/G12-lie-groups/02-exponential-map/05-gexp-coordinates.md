@@ -4,7 +4,7 @@ title: Coordinates
 
 The exponential map gives charts of $G$ that fit the product. In a basis $E_1, \dots, E_n$ of $\mathfrak{g}$, the numbers $(x_1, \dots, x_n)$ are the **coordinates of the first kind** of $\exp(x_1 E_1 + \dots + x_n E_n)$, and the **coordinates of the second kind** of $\exp(x_1 E_1) \exp(x_2 E_2) \cdots \exp(x_n E_n)$. In general both are coordinates only near $e$.
 
-::: proposition prop:gexp-coordinates (Coordinates of the first and second kind)
+::: proposition prop:gexp-coordinates (Coordinates of the first and second kind) {lean="none: Mathlib has no exponential map of a Lie group"}
 Let $\mathfrak{g} = V_1 \oplus \dots \oplus V_k$ as a vector space. Then the map $\Psi(X_1 + \dots + X_k) = \exp X_1 \exp X_2 \cdots \exp X_k$ with $X_i \in V_i$ is a diffeomorphism from a neighborhood of $0$ onto a neighborhood of $e$. The case $k = 1$ gives coordinates of the first kind, and $k = n$ those of the second kind.
 :::
 
@@ -23,7 +23,7 @@ $$ \exp(xX) \exp(yY) \exp(zZ) = \exp\big( xX + yY + (z + \tfrac{1}{2} xy) Z \big
 
 A map between open sets of $\mathbb{R}^m$ and $\mathbb{R}^n$ is real [[analytic-function|analytic]] if near each point its components are convergent power series in the coordinates. Sums, products and composites of analytic maps are analytic, and so is the local inverse in the inverse function theorem. The map $(X, Y) \mapsto X * Y$ is analytic near $(0, 0)$. To see it, take the norm $|\sum x_i E_i| = K \sum |x_i|$ with $K$ so large that $C = 1$ works for the brackets with all structure constants replaced by their absolute values. Then the proof of @thm:gexp-dynkin also bounds the sum of the absolute values of all monomials in the coordinates of $X$ and $Y$.
 
-::: proposition prop:gexp-analytic (The analytic structure)
+::: proposition prop:gexp-analytic (The analytic structure) {lean="none: the proof needs the Baker, Campbell and Hausdorff formula, which Mathlib does not have"}
 There is a ball $B$ around $0$ in $\mathfrak{g}$ such that the charts $g \exp X \mapsto X$ on the sets $g \exp B$, with $g \in G$, have analytic transition maps. In these charts the product and the inverse of $G$ are analytic, and so is each homomorphism of Lie groups.
 :::
 

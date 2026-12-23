@@ -8,7 +8,7 @@ The sphere is an example: $S^2 = SO(3)/SO(2)$, where $SO(2)$ is the group of the
 
 ## Induced representations
 
-::: definition def:pewe-induced (Induced representation)
+::: definition def:pewe-induced (Induced representation) {lean="none: Mathlib has the L2 space of vector-valued functions, but not the induced representation"}
 Let $E$ be a representation of $H$ on a space of finite dimension with an invariant scalar product. The **induced representation of a compact group** $G$ from $E$ is the space
 $$ \operatorname{Ind}_H^G E = \{ F \in L^2(G; E) : F(gh) = h^{-1}F(g) \text{ for each } h \in H \text{ and almost all } g \} $$ {#eq:pewe-induced}
 with the action $(L_aF)(g) = F(a^{-1}g)$. For the trivial representation $E = \mathbb{C}$ it is $L^2(G/H)$.
@@ -18,7 +18,7 @@ This is a unitary representation on a separable Hilbert space, so @thm:pewe-unit
 
 For a Lie group $G$ the functions in $\operatorname{Ind}_H^G E$ are sections of a [[vector-bundle|vector bundle]]. In $G \times E$ identify $(gh, w)$ with $(g, hw)$ for all $h \in H$, and let $[g, w]$ be the class. The classes over the coset $gH$ are a copy of $E$, because each has exactly one representative with the first entry $g$. By @thm:gsub-bundle $G \to G/H$ is a principal bundle, so these copies form a vector bundle over $G/H$. The function $F$ gives the section $gH \mapsto [g, F(g)]$. It is well defined: $[gh, F(gh)] = [gh, h^{-1}F(g)] = [g, F(g)]$.
 
-::: theorem thm:pewe-frobenius (Frobenius reciprocity)
+::: theorem thm:pewe-frobenius (Frobenius reciprocity) {lean="none: the statement uses induced representations of compact groups, which this library has not defined yet"}
 Let $H$ be a closed subgroup of a compact group $G$, $V$ an irreducible representation of $G$, and $E$ a representation of $H$ of finite dimension. For an $H$-map $\ell \colon V \to E$ let
 $$ (S_\ell v)(g) = \ell(g^{-1}v) . $$ {#eq:pewe-frobenius}
 Then $\ell \mapsto S_\ell$ is a linear bijection from $\operatorname{Hom}_H(V, E)$ to $\operatorname{Hom}_G(V, \operatorname{Ind}_H^G E)$. So $V$ has the multiplicity $\dim\operatorname{Hom}_H(V, E)$ in $\operatorname{Ind}_H^G E$. In particular $V$ occurs in $L^2(G/H)$ exactly $\dim V^H$ times, where $V^H$ is the space of the vectors that $H$ fixes.

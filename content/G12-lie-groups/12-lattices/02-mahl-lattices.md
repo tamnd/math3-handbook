@@ -10,7 +10,7 @@ A discrete subgroup $\Gamma$ of a Lie group $G$ is a **lattice in $G$** if $G/\G
 
 In words, a [[lattice-in-lie-group|lattice in a Lie group]] is a discrete subgroup with a quotient of finite volume.
 
-::: proposition prop:mahl-unimodular (A group with a lattice is unimodular)
+::: proposition prop:mahl-unimodular (A group with a lattice is unimodular) {lean="none: Mathlib has the modular function, but not this result for groups with a lattice"}
 If $G$ has a lattice, then $\Delta_G = 1$.
 :::
 
@@ -22,7 +22,7 @@ So let $G$ be unimodular with a Haar measure $\mu_G$. For a discrete subgroup $\
 $$ \int_G f \, d\mu_G = \int_{G/\Gamma} \Big( \sum_{\gamma \in \Gamma} f(g\gamma) \Big) d\lambda(g\Gamma) . $$ {#eq:mahl-unfold}
 The number $\operatorname{covol}(\Gamma) = \lambda(G/\Gamma) \in (0, \infty]$ is the **covolume of a discrete subgroup** $\Gamma$. It depends on the choice of $\mu_G$. The subgroup $\Gamma$ is a lattice if and only if its covolume is finite.
 
-::: lemma lem:mahl-count (Volume of a set of representatives)
+::: lemma lem:mahl-count (Volume of a set of representatives) {lean="none: the proof is long and is left to a later pass"}
 Let $\Gamma$ be a discrete subgroup of a unimodular Lie group $G$, and let $F \subseteq G$ be a Borel set.
 
 1. $\mu_G(F) = \int_{G/\Gamma} n_F \, d\lambda$, where $n_F(g\Gamma)$ is the number of elements in $g\Gamma \cap F$.

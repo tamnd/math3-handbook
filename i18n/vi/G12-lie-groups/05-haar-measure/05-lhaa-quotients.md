@@ -1,7 +1,7 @@
 ---
 title: "Độ đo trên các thương"
 source: content/G12-lie-groups/05-haar-measure/05-lhaa-quotients.md
-source_hash: "b73cf3f1"
+source_hash: "9b329304"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Với $f \in C_c(G)$, ta lấy tích phân trên lớp kề $gH$:
 $$ f^H(gH) = \int_H f(gh) \, d\mu_H(h) . $$ {#eq:lhaa-fiber}
 Một phần tử khác $gh'$ của lớp kề cho cùng giá trị, vì $\mu_H$ bất biến trái.
 
-::: lemma lem:lhaa-fiber (Tích phân trên các lớp kề)
+::: lemma lem:lhaa-fiber (Tích phân trên các lớp kề) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Ánh xạ $f \mapsto f^H$ là một ánh xạ tuyến tính từ $C_c(G)$ lên $C_c(G/H)$. Mỗi $F \ge 0$ trong $C_c(G/H)$ là $f^H$ với một $f \ge 0$ nào đó.
 :::
 
@@ -28,7 +28,7 @@ Cho $F \in C_c(G/H)$ với giá $L$. Các ảnh qua $\pi$ của các tập mở 
 
 ## Định lý
 
-::: theorem thm:lhaa-quotient-measure (Độ đo bất biến trên các thương)
+::: theorem thm:lhaa-quotient-measure (Độ đo bất biến trên các thương) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Cho $H$ là một nhóm con đóng của một nhóm Lie $G$. Một độ đo Radon $G$-bất biến $\lambda \ne 0$ trên $G/H$ tồn tại khi và chỉ khi
 $$ \Delta_G(h) = \Delta_H(h) \qquad \text{với mọi } h \in H . $$ {#eq:lhaa-quotient-condition}
 Khi đó nó là duy nhất sai khác một hằng số nhân dương. Với một nhân tử thích hợp, với mọi $f \in C_c(G)$ và mọi hàm Borel $f \ge 0$ trên $G$,

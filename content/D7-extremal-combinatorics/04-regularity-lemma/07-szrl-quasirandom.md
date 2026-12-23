@@ -95,7 +95,7 @@ The lower bound $d^4 n^4$ for this density is $6^4 = 1296$.
 
 For general $n$ the same computation gives the eigenvalues $\frac{n-1}{2}$ and $\frac{-1 \pm \sqrt{n}}{2}$. The second kind has the order $\sqrt{n}$, much smaller than the bound $o(n)$ of (e).
 
-::: pitfall pit:szrl-edges-needed (Each property needs the number of edges)
+::: pitfall pit:szrl-edges-needed (The number of edges is part of the theorem)
 The assumption $2 e(G_n) = p n^2 + o(n^2)$ is a part of the theorem. Property (c) with $p = \frac{1}{2}$ is true for graphs with no edge, but they are not quasirandom with the density $\frac{1}{2}$. For graphs with $o(n^2)$ edges the theorem holds with $p = 0$ and says nothing: all five properties are then true for trivial reasons.
 :::
 

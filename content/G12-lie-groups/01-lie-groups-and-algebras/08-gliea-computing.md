@@ -6,7 +6,7 @@ A9 computes with a Lie algebra that is given by a basis (@alg:lalg-structure-con
 
 Let $S_1, \dots, S_r$ be real $n \times n$ matrices, and let $G$ be the group of all $A \in GL(n, \mathbb{R})$ with $A^{\mathsf{T}} S_i A = S_i$ for all $i$. No $S_i$ has to be invertible. $G$ is a closed subgroup, so it is a matrix Lie group (@thm:lgp-closed-subgroup).
 
-::: proposition prop:gliea-null-space (The Lie algebra is a null space)
+::: proposition prop:gliea-null-space (The Lie algebra is a null space) {lean="none: the statement uses the Lie algebra of a matrix group, which this library has not defined yet"}
 The Lie algebra of $G$ is $\mathfrak{g} = \{ X \in M(n, \mathbb{R}) : X^{\mathsf{T}} S_i + S_i X = 0 \text{ for } i = 1, \dots, r \}$.
 :::
 

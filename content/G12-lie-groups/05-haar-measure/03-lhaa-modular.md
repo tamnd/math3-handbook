@@ -13,7 +13,7 @@ for all Borel sets $A$. The group $G$ is a **unimodular group** if $\Delta_G = 1
 For the indicator function of $A$ we have $1_A(xg^{-1}) = 1_{Ag}(x)$. So for each Borel function $f \ge 0$
 $$ \int_G f(xg) \, d\mu_G(x) = \Delta_G(g)^{-1} \int_G f(x) \, d\mu_G(x) . $$ {#eq:lhaa-right-translate}
 
-::: proposition prop:lhaa-modular (The modular function and the adjoint representation)
+::: proposition prop:lhaa-modular (The modular function and the adjoint representation) {lean="none: the statement uses the adjoint representation of a Lie group, which Mathlib does not have"}
 Let $G$ be a Lie group.
 
 1. $\Delta_G$ is a smooth homomorphism, and $\Delta_G(g) = |\det\operatorname{Ad}(g^{-1})|$.

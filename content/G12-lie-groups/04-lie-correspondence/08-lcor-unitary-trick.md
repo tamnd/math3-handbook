@@ -6,7 +6,7 @@ The step from $\mathfrak{sl}(2, \mathbb{R})$ to $\mathfrak{sl}(2, \mathbb{C})$ i
 
 A representation $\Phi \colon SL(n, \mathbb{C}) \to GL(V)$ on a complex space of finite dimension is holomorphic if the entries of $\Phi(g)$ are holomorphic functions of the entries of $g$, in the sense of @def:gliea-complex-lie-group. This holds exactly if $d\Phi_I$ is complex linear: the differential at $g$ is $gZ \mapsto \Phi(g) \, d\Phi_I(Z)$.
 
-::: proposition prop:lcor-unitary-trick (Representations of $SU(n)$ and of $SL(n, \mathbb{C})$)
+::: proposition prop:lcor-unitary-trick (Representations of $SU(n)$ and of $SL(n, \mathbb{C})$) {lean="none: the proof needs the integration of homomorphisms of Lie algebras, which this library has not stated yet"}
 Let $n \ge 2$, and let $V$ be a complex vector space of finite dimension. Restriction and differential give bijections between:
 
 - the holomorphic representations of $SL(n, \mathbb{C})$ on $V$;

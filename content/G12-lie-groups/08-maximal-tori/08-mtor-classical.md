@@ -6,7 +6,7 @@ title: The classical groups and the singular set
 
 We write $\theta_j$ also for the linear function on $i\mathfrak{t}$ that gives the angle number $j$ of the tori in @ex:mtor-classical-tori. So $e^{\theta_j}(t) = e^{i\theta_j}$.
 
-::: proposition prop:mtor-classical (Roots and Weyl groups of the classical groups)
+::: proposition prop:mtor-classical (Roots and Weyl groups of the classical groups) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 Let $n \ge 1$, and let $T$ be as in @ex:mtor-classical-tori. The indices $j, k$ are between $1$ and $n$.
 
 | $G$ | $\dim T$ | Roots, with $j < k$ | $\lvert\Phi\rvert$ | $\lvert W\rvert$ | Center |
@@ -40,7 +40,7 @@ The groups $SO(2n+1)$ and $Sp(n)$ have the same dimension, the same rank and iso
 A **regular element of a compact group** $G$, with $G$ a connected Lie group, is an element that lies in exactly one maximal torus of $G$. The other elements are [singular]{.idx}.
 :::
 
-::: lemma lem:mtor-regular (Regular elements of a torus)
+::: lemma lem:mtor-regular (Regular elements of a torus) {lean="none: the statement uses the roots of a compact Lie group, which this library has not defined yet"}
 For $x \in T$ the following are equivalent: $x$ is regular; $e^\alpha(x) \ne 1$ for all $\alpha \in \Phi$; the identity component of $Z_G(x)$ is $T$.
 :::
 
@@ -52,7 +52,7 @@ Let $K$ be the identity component of $Z_G(x)$. By @cor:gsub-centralizer the Lie 
 The turn by $180^\circ$ about the $z$-axis in $SO(3)$ is regular, because it lies in one maximal torus. Its centralizer has two components (@ex:mtor-centralizer-so3). In general $W$ can have elements $w \ne e$ that keep a regular element $x$ of $T$. But no $w \ne e$ keeps a vector $H \in i\mathfrak{t}$ with $\alpha(H) \ne 0$ for all $\alpha$, by the proof of @thm:mtor-weyl-roots.
 :::
 
-::: proposition prop:mtor-singular-codimension (The singular set has codimension at least 3)
+::: proposition prop:mtor-singular-codimension (The singular set has codimension at least 3) {lean="none: the proof is long and is left to a later pass"}
 Let $G$ be a compact connected Lie group. The set of the singular elements is a finite union of images of compact manifolds of dimension $\dim G - 3$ under smooth maps. So it is closed and has measure $0$. If $G$ is a torus, the set is empty.
 :::
 

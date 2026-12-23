@@ -11,7 +11,7 @@ Let $T$ be a maximal torus of a compact Lie group $G$. The **Weyl group of a max
 Let $w = nT \in W$. As $T$ is abelian, $ntn^{-1}$ depends only on $w$ and not on the choice of $n$. So $W$ acts on $T$ by $wt = ntn^{-1}$, on $\mathfrak{t}$ and $i\mathfrak{t}$ by $wH = \operatorname{Ad}(n)H$, and on the weights by $(w\lambda)(H) = \lambda(w^{-1}H)$. These actions fit together:
 $$ w\exp H = \exp(wH) , \qquad wX_*(T) = X_*(T) , \qquad wX^*(T) = X^*(T) , \qquad e^{w\lambda}(wt) = e^\lambda(t) . $$ {#eq:mtor-weyl-action}
 
-::: proposition prop:mtor-weyl-finite (The Weyl group is finite)
+::: proposition prop:mtor-weyl-finite (The Weyl group is finite) {lean="none: the proof needs the closed subgroup theorem, which this library has not stated yet"}
 Let $T$ be a maximal torus of a compact Lie group $G$. Then the Lie algebra of $N(T)$ is $\mathfrak{t}$, and $W$ is a finite group.
 :::
 

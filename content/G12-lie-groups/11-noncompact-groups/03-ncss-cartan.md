@@ -4,7 +4,7 @@ title: The Cartan decomposition
 
 We fix a Cartan involution $\theta$ with its spaces $\mathfrak{k}$ and $\mathfrak{p}$. Let $K$ be the connected Lie subgroup of $G$ with the Lie algebra $\mathfrak{k}$ (@thm:lcor-subgroup).
 
-::: theorem thm:ncss-cartan (Cartan decomposition of a group)
+::: theorem thm:ncss-cartan (Cartan decomposition of a group) {lean="none: the proof needs the exponential map of a Lie group, which Mathlib does not have"}
 Let $G$ be a connected Lie group whose Lie algebra $\mathfrak{g} \ne 0$ is semisimple.
 
 1. $K$ is closed, it contains the center $Z(G)$, and the map $K \times \mathfrak{p} \to G$, $(k, X) \mapsto k\exp X$, is a diffeomorphism.
@@ -41,7 +41,7 @@ So $G$ is diffeomorphic to $K \times \mathbb{R}^{\dim\mathfrak{p}}$, and all the
 
 A compact group $C$ of matrices keeps the mean of an inner product. This conjugates $C$ into the orthogonal group, but the conjugating matrix need not lie in $G$. We need a mean that stays inside the group.
 
-::: theorem thm:ncss-maximal-compact (Compact subgroups)
+::: theorem thm:ncss-maximal-compact (Compact subgroups) {lean="none: the proof needs the Cartan decomposition of a group, which this library has not stated yet"}
 Let $C$ be a compact subgroup of $G$. There is a $g \in G$ with $g^{-1}Cg \subseteq K$. If $Z(G)$ is finite, then the maximal compact subgroups of $G$ are exactly the groups $gKg^{-1}$.
 :::
 
