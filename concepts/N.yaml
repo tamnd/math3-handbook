@@ -12526,3 +12526,63 @@
   home: N12/05-stone-theorem/07-ston-trotter
   prerequisites: [stone-theorem, self-adjoint-operator]
   mathlib: none
+- id: generic-point-of-measure
+  term:
+    en: generic point of a measure
+    vi: điểm điển hình của một độ đo
+  forms:
+    en: [generic points of a measure]
+    vi: [các điểm điển hình của một độ đo]
+  home: N16/05-invariant-measures/03-uqe-generic
+  prerequisites: [weak-convergence-of-measures, dirac-measure]
+  mathlib: none
+- id: group-rotation
+  term:
+    en: group rotation
+    vi: phép quay của nhóm
+  forms:
+    en: [group rotations]
+    vi: [các phép quay của nhóm]
+  home: N16/05-invariant-measures/04-uqe-groups
+  prerequisites: [topological-group, haar-measure]
+  mathlib: none
+- id: odometer
+  term:
+    en: odometer
+    vi: máy đếm cộng một có nhớ
+  forms:
+    en: [odometers]
+    vi: []
+  home: N16/05-invariant-measures/04-uqe-groups
+  prerequisites: [group-rotation, uniquely-ergodic]
+  mathlib: none
+- id: thue-morse-sequence
+  term:
+    en: Thue-Morse sequence
+    vi: dãy Thue-Morse
+  forms:
+    en: []
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [word]
+  mathlib: none
+- id: substitution-on-words
+  term:
+    en: substitution on words
+    vi: phép thế trên các từ
+  forms:
+    en: [substitutions on words]
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [word, primitive-matrix]
+  mathlib: none
+- id: substitution-system
+  term:
+    en: substitution system
+    vi: hệ động lực của phép thế
+  forms:
+    en: [substitution systems]
+    vi: []
+  home: N16/05-invariant-measures/07-uqe-substitutions
+  prerequisites: [substitution-on-words, minimal-set, uniquely-ergodic]
+  mathlib: none

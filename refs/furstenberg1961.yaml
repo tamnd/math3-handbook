@@ -1,0 +1,11 @@
+key: furstenberg1961
+type: article
+authors: [Harry Furstenberg]
+title: Strict ergodicity and transformation of the torus
+journal: American Journal of Mathematics
+volume: 83
+number: 4
+year: 1961
+doi: 10.2307/2372899
+open: false
+note: The paper on unique ergodicity of skew products on the torus. It has the theorem that ergodic is enough for uniquely ergodic, and a minimal map of the torus with more than one invariant measure.

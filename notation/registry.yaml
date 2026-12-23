@@ -4902,6 +4902,8 @@ symbols:
         meaning: the sum of the Möbius function mu(n) over n at most x
       - scope: G13/08-quasi-coherent-sheaves
         meaning: 'the graded module M with the degrees moved by e, as M(e)'
+      - scope: N16/05-invariant-measures
+        meaning: 'the set M(X, T) of the Borel probability measures on X that T keeps'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -9829,6 +9831,8 @@ symbols:
         meaning: 'a truncation of a complex, as tau^{<= n} C or tau^{>= n} C, that keeps the cohomology on one side of a degree'
       - scope: N12/02-self-adjointness
         meaning: the differential expression -u'' + q u of a Sturm-Liouville operator
+      - scope: N16/05-invariant-measures
+        meaning: 'the odometer in base k, which adds 1 with carries to a sequence of digits'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -11319,6 +11323,8 @@ symbols:
     local:
       - scope: T2/09-cyclotomic-fields
         meaning: the root of unity zeta_p = e^{2 pi i/p} for the odd prime p of the text
+      - scope: N16/05-invariant-measures
+        meaning: 'a substitution on words over a finite set of letters'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -13472,4 +13478,17 @@ symbols:
   - latex: 'w_n'
     meaning: 'the length of the levels of tower n of Chacon''s map'
     concept: chacon-map
+    volume: N16
+  # N16 Ergodic Theory, Chapter 5
+  - latex: 'R_a'
+    meaning: 'the rotation of a compact group by its element a, as R_a(x) = ax'
+    concept: group-rotation
+    volume: N16
+  - latex: 'X_\zeta'
+    meaning: 'the two-sided shift space of a primitive substitution zeta'
+    concept: substitution-system
+    volume: N16
+  - latex: '\lvert w \rvert_u'
+    meaning: 'the number of places at which the word u occurs in the word w'
+    concept: substitution-on-words
     volume: N16
