@@ -9,11 +9,11 @@ reviewed_by: ""
 Trong cả chương, $m$ và $n$ là các số nguyên với $1 \le m \le n$. Một tập là đo được nếu nó là $\mathcal{H}^m$-đo được.
 
 ::: definition def:rcfb-rectifiable (Tập khả trường)
-Một tập đo được $E \subset \mathbb{R}^n$ là một tập $m$-khả trường, gọi gọn là **tập khả trường** (từ này không chỉ nói về độ dài), nếu có một số đếm được các ánh xạ Lipschitz $f_i \colon \mathbb{R}^m \to \mathbb{R}^n$ với
+Một tập đo được $E \subset \mathbb{R}^n$ là một tập $m$-khả trường, gọi gọn là **tập khả trường**, nếu có một số đếm được các ánh xạ Lipschitz $f_i \colon \mathbb{R}^m \to \mathbb{R}^n$ với
 $$ \mathcal{H}^m \Big( E \setminus \bigcup_i f_i(\mathbb{R}^m) \Big) = 0 . $$ {#eq:rcfb-rectifiable}
 :::
 
-Một số sách nói “$m$-khả trường đếm được”. Với $m = 0$, cùng lời văn đó sẽ cho các tập đếm được, và ta bỏ qua trường hợp này. Theo @thm:lipf-kirszbraun, chỉ cần mỗi $f_i$ xác định trên một tập con của $\mathbb{R}^m$.
+Từ “khả trường” không chỉ nói về độ dài. Một số sách nói “$m$-khả trường đếm được”. Với $m = 0$, cùng lời văn đó sẽ cho các tập đếm được, và ta bỏ qua trường hợp này. Theo @thm:lipf-kirszbraun, chỉ cần mỗi $f_i$ xác định trên một tập con của $\mathbb{R}^m$.
 
 Định nghĩa cho phép hai điều mà từ “mặt” không gợi ra. Mọi tập $E$ với $\mathcal{H}^m(E) = 0$ là $m$-khả trường. Và $E$ có thể có độ đo vô hạn: toàn bộ $\mathbb{R}^m$ là $m$-khả trường. Nhưng $f_i$ biến hình cầu $B(0, k)$ thành một tập có độ đo không quá $\operatorname{Lip}(f_i)^m \omega_m k^m$. Vậy một tập khả trường là hợp của một số đếm được các tập có độ đo hữu hạn: độ đo của nó là *σ-hữu hạn*.
 
