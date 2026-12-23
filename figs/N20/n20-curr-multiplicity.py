@@ -24,7 +24,7 @@ def X(s):
 
 xs = X(S)
 lo, hi = X(1 / math.sqrt(3)), X(-1 / math.sqrt(3))
-for c in np.linspace(xs[0] + 0.01, xs[-1] - 0.01, 57):
+for c in np.linspace(xs[0] + 0.01, xs[-1] - 0.01, 56):
     signs = [np.sign(b - a) for a, b in zip(xs, xs[1:]) if (a - c) * (b - c) < 0]
     if min(abs(c - lo), abs(c - hi)) > 0.02:
         assert sum(signs) == 1 and len(signs) == (3 if lo < c < hi else 1)

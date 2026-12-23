@@ -49,9 +49,12 @@ def draw(one, two):
     one.label(UP[20], r"g_\# T", pos="above", color="series2", gap=5)
     one.label((1.2, 0.55), "Q", pos="center")
     two.region(CURVE, color="series1", k=0.88)
-    for k in range(72, 145, 4):
-        two.segment(V, CURVE[k], color="muted", width=0.5)
-    for k in (0, 72):
+    side = np.arctan2(CURVE[:, 0] - V[0], CURVE[:, 1] - V[1])
+    left, right = int(np.argmin(side)), int(np.argmax(side))
+    front = range(left, right + (len(CURVE) if right < left else 0), 4)
+    for k in front[1:]:
+        two.segment(V, CURVE[k % len(CURVE)], color="muted", width=0.5)
+    for k in (left, right):
         two.segment(V, CURVE[k], color="ink", width=0.8)
     two.path(CURVE, closed=True, color="series1", width=1.4)
     tip(two, CURVE, 112, "series1", 1.4)

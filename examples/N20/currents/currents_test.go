@@ -195,3 +195,27 @@ func TestDiscSlices(t *testing.T) {
 		t.Errorf("got %f", s)
 	}
 }
+
+// The ring between squares of the sides 6 and 2: the hole is filled.
+func TestRing(t *testing.T) {
+	b := table(8, 8)
+	for i := 1; i < 7; i++ {
+		for j := 1; j < 7; j++ {
+			if i < 3 || i > 4 || j < 3 || j > 4 {
+				b[i][j] = 1
+			}
+		}
+	}
+	value, got := check(t, BoundaryOf(b), 1)
+	if value != 28 {
+		t.Errorf("got %d, want 28", value)
+	}
+	for i := range got {
+		for j, z := range got[i] {
+			hole := i > 2 && i < 5 && j > 2 && j < 5
+			if hole && z != -1 || !hole && z != 0 {
+				t.Errorf("multiplicity %d at (%d, %d)", z, i, j)
+			}
+		}
+	}
+}

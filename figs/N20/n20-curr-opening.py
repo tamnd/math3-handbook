@@ -33,5 +33,5 @@ def draw(*panels):
             c.circle((x, y), 1 / k, color="series1", width=1.2)
             for a in ((0.6, 0.6 + math.pi) if k < 8 else (0.6,)):
                 p = (x + math.cos(a) / k, y + math.sin(a) / k)
-                q = (x + math.cos(a + 0.12) / k, y + math.sin(a + 0.12) / k)
+                q = (x + math.cos(a + 0.075 * k) / k, y + math.sin(a + 0.075 * k) / k)
                 c.arrow(p, q, color="series1", width=1.2)

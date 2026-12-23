@@ -48,7 +48,7 @@ def draw(one, two):
     one.label(R1, "r_1", pos="left", gap=3)
     one.label(R2, "r_2", pos="right", gap=3)
     two.region([P3, Q3, S[2]], color="series2", k=0.6)
-    two.region([P3, Q3, S[1]], color="accent", k=0.8)
+    two.region([P3, Q3, S[1]], color="series3", k=0.8)
     two.region([P3, Q3, S[0]], color="series1", k=0.8)
     for s in S:
         two.path([P3, s, Q3], color="muted", width=0.8)
