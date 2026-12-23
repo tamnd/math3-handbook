@@ -1,7 +1,7 @@
 ---
 title: "Đường cong chính tắc và đường cong phẳng"
 source: content/G6-riemann-surfaces/08-algebraic-curves/06-acrv-canonical.md
-source_hash: "0b199f0b"
+source_hash: "c79db1cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các phép nhúng cho đến giờ đều phụ thuộc vào một ước. Các 
 
 ## Ánh xạ chính tắc
 
-::: definition def:acrv-canonical-map (Ánh xạ chính tắc)
+::: definition def:acrv-canonical-map (Ánh xạ chính tắc) {lean="none: định nghĩa cần sự kiện hệ tuyến tính chính tắc không có điểm cơ sở, điều này dựa trên định lý Riemann-Roch, và các ánh xạ vào không gian xạ ảnh, và Mathlib không có cả hai"}
 Cho $X$ là một mặt Riemann compact giống $g \geq 2$, và cho $\omega_1, \dots, \omega_g$ là một cơ sở của $\Omega(X)$. **Ánh xạ chính tắc của một mặt Riemann** $X$ là ánh xạ chỉnh hình
 $$ \varphi_K \colon X \to \mathbb{P}^{g - 1} , \qquad \varphi_K(p) = (\omega_1(p) : \dots : \omega_g(p)) , $$ {#eq:acrv-canonical-map}
 trong đó, trong một bản đồ $z$ gần $p$, vi phân $\omega_j = F_j \, dz$ được thay bởi $F_j$. Nếu $\varphi_K$ là một phép nhúng, ảnh của nó là một *đường cong chính tắc*.
@@ -18,7 +18,7 @@ trong đó, trong một bản đồ $z$ gần $p$, vi phân $\omega_j = F_j \, d
 
 Một bản đồ khác nhân mọi $F_j$ với cùng một nhân tử, và theo @prop:rroc-canonical, các $F_j$ không có không điểm chung. Đặt $K = \operatorname{div} \omega$ với một $\omega \in \Omega(X)$ khác không. Khi đó $f \mapsto f \omega$ là một đẳng cấu từ $L(K)$ lên $\Omega(X)$, nên $\varphi_K$ là ánh xạ của hệ $|K|$ theo nghĩa của Mục 5.6. Hệ này không có điểm cơ sở. Một cơ sở khác làm $\varphi_K$ thay đổi bởi một ánh xạ tuyến tính.
 
-::: theorem thm:acrv-canonical (Ánh xạ chính tắc)
+::: theorem thm:acrv-canonical (Ánh xạ chính tắc) {lean="none: chứng minh dùng ánh xạ chính tắc và định lý Riemann-Roch, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g \geq 2$. Ánh xạ chính tắc là một phép nhúng khi và chỉ khi $X$ không siêu eliptic.
 :::
 
@@ -26,7 +26,7 @@ Cho $X$ là một mặt Riemann compact giống $g \geq 2$. Ánh xạ chính t�
 Vì $|K|$ không có điểm cơ sở, $\varphi_K$ là một phép nhúng khi và chỉ khi $l(K - p - q) = g - 2$ với mọi $p, q \in X$ (@prop:acrv-separate). Theo @thm:rroc-riemann-roch, $l(p + q) - l(K - p - q) = 3 - g$. Vậy điều kiện nói rằng $l(p + q) = 1$ với mọi $p, q$. Nếu điều kiện không đúng, có một hàm $f$ không là hằng trong $L(p + q)$. Bậc của nó là $1$ hoặc $2$, và nó không bằng $1$ theo @cor:brc-simple-pole, vì $g \neq 0$. Vậy $X$ siêu eliptic. Ngược lại, nếu $f$ có bậc $2$ và có các cực điểm $p, q$ thì $1, f \in L(p + q)$ và $l(p + q) \geq 2$.
 :::
 
-::: proposition prop:acrv-hyperelliptic-canonical (Trường hợp siêu eliptic)
+::: proposition prop:acrv-hyperelliptic-canonical (Trường hợp siêu eliptic) {lean="none: chứng minh dùng định lý về ánh xạ chính tắc, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Cho $X$ siêu eliptic, có giống $g \geq 2$, và cho $f$ là một hàm bậc $2$ trên $X$. Trong một cơ sở thích hợp của $\Omega(X)$,
 $$ \varphi_K = (1 : f : f^2 : \dots : f^{g - 1}) . $$ {#eq:acrv-hyperelliptic-canonical}
 Vậy $\varphi_K$ là $f$ hợp với phép nhúng $\mathbb{P}^1$ thành đường cong chuẩn tắc hữu tỉ bậc $g - 1$. Mọi hàm bậc $2$ khác trên $X$ đều có dạng $(af + b)/(cf + e)$ với $ae - bc \neq 0$.
@@ -44,7 +44,7 @@ Với $g = 2$, không gian đích là $\mathbb{P}^1$, và $\varphi_K$ là một 
 Ánh xạ chính tắc của $y^2 = - (x^2 - 1)(x^2 - 4)(x^2 - 9)(x^2 - 16)$, có giống $3$, vẽ cho các điểm thực. Phía trên là đường cong thực với bốn ôvan của nó; trục $y$ được nén lại. Phía dưới là ảnh $(1 : x : x^2)$, một đường cônic. Hai điểm có cùng $x$ đi tới cùng một điểm của đường cônic. Các cung đậm là ảnh của các ôvan.
 :::
 
-::: proposition prop:acrv-genus-three (Giống 3)
+::: proposition prop:acrv-genus-three (Giống 3) {lean="none: chứng minh dùng định lý về ánh xạ chính tắc, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $3$ không siêu eliptic. Ánh xạ chính tắc của nó là một ánh xạ song chỉnh hình lên một đường cong phẳng xạ ảnh trơn bậc $4$.
 :::
 
@@ -56,7 +56,7 @@ Theo @thm:acrv-canonical, $\varphi_K \colon X \to \mathbb{P}^2$ là một phép 
 
 Chương 2 đã tìm giống của một đường cong phẳng trơn bằng cách đếm các điểm rẽ nhánh. Ước chính tắc cho một cách nhìn thứ hai. Cho $C$ là một đường cong phẳng xạ ảnh trơn $F = 0$ bậc $d$ với các tọa độ thuần nhất $(x : y : z)$. Cho $L = 0$ là một đường thẳng, với $L$ không bằng $0$ trên toàn bộ $C$. Ước $H$ của nó trên $C$ có tại mỗi điểm hệ số bằng cấp không điểm của $L/L'$, trong đó $L'$ là một dạng tuyến tính khác $0$ tại điểm đó.
 
-::: proposition prop:acrv-plane-genus (Ước chính tắc của một đường cong phẳng)
+::: proposition prop:acrv-plane-genus (Ước chính tắc của một đường cong phẳng) {lean="none: chứng minh dùng các vi phân trên một đường cong phẳng và phép chuẩn hóa của một đường cong phẳng, mà Mathlib không có"}
 Cho $C$ là một đường cong phẳng xạ ảnh trơn bậc $d$, và cho $H$ là ước của một đường thẳng. Khi đó $\deg H = d$, và $(d - 3) H$ là một ước chính tắc. Vậy giống $g$ của $C$ thỏa mãn $2g - 2 = d(d - 3)$, tức là
 $$ g = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:acrv-plane-genus}
 :::
@@ -71,7 +71,7 @@ $$ g = \frac{(d - 1)(d - 2)}{2} . $$ {#eq:acrv-plane-genus}
 
 Đây là **công thức giống cho đường cong phẳng**. Các giá trị với $d = 1, 2, 3, 4, 5, 6$ là $0, 0, 1, 3, 6, 10$.
 
-::: proposition prop:acrv-not-plane (Giống 2 không phẳng)
+::: proposition prop:acrv-not-plane (Giống 2 không phẳng) {lean="none: chứng minh dùng giống của một đường cong phẳng trơn, mà Mathlib không có"}
 Không có mặt Riemann compact giống $2$ nào song chỉnh hình với một đường cong phẳng xạ ảnh trơn.
 :::
 
@@ -89,7 +89,7 @@ Với $f = x^3 y + y^3 + x$, các vi phân chỉnh hình là $P \, dx/f_y$ với
 
 Cho $F$ là một đa thức thuần nhất bất khả quy bậc $d$ theo $x, y, z$, và cho $C$ là tập không điểm của nó trong $\mathbb{P}^2$. Một điểm của $C$ là kỳ dị nếu $\nabla F = 0$ tại đó. Ta giả sử $f(x, y) = F(x, y, 1)$ có bậc dương theo $y$; điều này đúng sau một phép đổi tọa độ tuyến tính. Cho $X$ là mặt compact của $f$ từ @thm:brc-algebraic-function, và đặt $\nu = (x : y : 1) \colon X \to \mathbb{P}^2$. Cặp gồm $X$ và $\nu$ là *phép chuẩn hóa* của $C$.
 
-::: lemma lem:acrv-normalization (Phép chuẩn hóa)
+::: lemma lem:acrv-normalization (Phép chuẩn hóa) {lean="none: chứng minh dùng định lý rằng một mặt Riemann compact là một đường cong đại số, mà Mathlib không có"}
 Ảnh của $\nu$ là $C$, và $\nu$ đơn ánh ngoài một tập hữu hạn. Trên một điểm $q \in C$ không kỳ dị có đúng một điểm của $X$. Ánh xạ $\nu$ biến một lân cận của điểm đó một cách song chỉnh hình lên một lân cận của $q$ trong $C$.
 :::
 
@@ -101,14 +101,14 @@ Gần một điểm $q$ không kỳ dị, $C$ là một mặt Riemann theo @thm:
 
 Trường $\mathcal{M}(X)$ được sinh bởi các thương của các tọa độ, nên theo @thm:acrv-equivalence, các tọa độ khác cho một mặt song chỉnh hình. Bao đóng của một đường cong $y^2 = h(x)$ cho thấy các điểm kỳ dị có thể làm giống giảm xuống dưới $(d - 1)(d - 2)/2$. Để đo phần mất đi, ta so sánh hai vành hàm gần một điểm kỳ dị.
 
-::: definition def:acrv-delta (Số δ của một điểm)
+::: definition def:acrv-delta (Số δ của một điểm) {lean="none: định nghĩa đếm các điểm của phép chuẩn hóa nằm trên một điểm kỳ dị, và Mathlib không có phép chuẩn hóa của một đường cong phẳng như một mặt Riemann"}
 Cho $q \in C$, cho $p_1, \dots, p_r$ là các điểm của $X$ nằm trên $q$, và cho $a, b$ là các tọa độ afin của $\mathbb{P}^2$ có tâm tại $q$. Gọi $\tilde{\mathcal{O}}$ là vành các bộ $r$ phần tử $(h_1, \dots, h_r)$, trong đó $h_i$ là một mầm tại $p_i$ của một hàm chỉnh hình trên $X$. Gọi $\mathcal{O} \subseteq \tilde{\mathcal{O}}$ là vành con gồm các bộ mầm của $H(a, b) \circ \nu$ tại các $p_i$, với mọi chuỗi lũy thừa hội tụ $H$ theo hai biến. Khi đó
 $$ \delta_q = \dim_{\mathbb{C}} \tilde{\mathcal{O}}/\mathcal{O} . $$ {#eq:acrv-delta}
 :::
 
 Tại một điểm không kỳ dị, $a$ hoặc $b$ là một bản đồ tại điểm duy nhất $p_1$, nên $\delta_q = 0$. Một *điểm nút* là một điểm $q$ có hai điểm $p_1, p_2$ của $X$ nằm trên nó, sao cho $\nu$ là một phép dìm tại cả hai điểm và hai tiếp tuyến khác nhau.
 
-::: proposition prop:acrv-nodes (Điểm nút)
+::: proposition prop:acrv-nodes (Điểm nút) {lean="none: chứng minh dùng số delta của một điểm và giống của một đường cong phẳng, mà Mathlib không có"}
 Một điểm nút có $\delta_q = 1$. Nếu mọi điểm kỳ dị của $C$ đều là điểm nút, và có $k$ điểm như vậy, thì $X$ có giống $(d - 1)(d - 2)/2 - k$.
 :::
 

@@ -24,7 +24,7 @@ For example, on $y^2 = x^5 - 1$ we have $L(3 \infty) = L(2 \infty)$ by @eq:divl-
 
 The space $\mathbb{P}^n$ is the set of the lines through $0$ in $\mathbb{C}^{n + 1}$, with homogeneous coordinates $(X_0 : \dots : X_n)$. It is the $\mathbb{C}P^n$ of G5. A map $\varphi \colon X \to \mathbb{P}^n$ is holomorphic if near each point it is $(F_0 : \dots : F_n)$ with holomorphic functions $F_j$ that have no common zero. It is an immersion at $p$ if, for an index $k$ with $F_k(p) \neq 0$, one of the quotients $F_j/F_k$ has a nonzero derivative at $p$ in a chart. A holomorphic map that is injective and an immersion everywhere is an embedding.
 
-::: theorem thm:divl-linear-system-map (The map of a linear system)
+::: theorem thm:divl-linear-system-map (The map of a linear system) {lean="none: Mathlib has no complex manifold structure on projective space"}
 Let $D$ be a divisor on the compact Riemann surface $X$ with $l(D) = n + 1 \geq 1$, and let $f_0, \dots, f_n$ be a basis of $L(D)$.
 
 1. There is exactly one holomorphic map $\varphi_D \colon X \to \mathbb{P}^n$ with $\varphi_D(p) = (f_0(p) : \dots : f_n(p))$ at each point $p$ that is no pole of an $f_j$ and no common zero of the $f_j$.

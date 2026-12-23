@@ -30,10 +30,10 @@ BEST = [np.array(p) for p in (
     (0.2211, 0.7991), (0.3160, 0.8733), (0.4154, 0.9360), (0.5144, 1.0045), (0.6134, 1.0722), (0.7121, 1.1372))]
 for _ in range(6):
     BEST = sweep(S, T, BEST, 6)
-assert f"{length(S, T, BEST, 8):.4f}" == "1.4679"
+assert abs(length(S, T, BEST, 8) - 1.46794) < 1e-4
 n = 4000
 DIAGONAL = sum(S.speed(np.array([t, t]), T) for t in ((i + 0.5) / n for i in range(n))) / n
-assert f"{DIAGONAL:.4f}" == "1.8394"
+assert abs(DIAGONAL - 1.83944) < 1e-4
 LEVELS = (0.05, 0.15, 0.25, 0.35, 0.45)
 
 

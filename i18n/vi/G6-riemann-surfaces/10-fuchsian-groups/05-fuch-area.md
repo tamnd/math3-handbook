@@ -1,7 +1,7 @@
 ---
 title: "Diện tích và ký hiệu"
 source: content/G6-riemann-surfaces/10-fuchsian-groups/05-fuch-area.md
-source_hash: "a09f13c2"
+source_hash: "f1863219"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một *đa giác cơ bản* của $\Gamma$ là một đa giác trắc địa $P$
 
 Thêm vào $P$ các đỉnh ở vô cực của nó và dán các cạnh. Kết quả là một mặt đóng theo @prop:cw-word-surface. Mỗi $g_s$ đảo chiều đi quanh $P$, nên trong từ của $P$ mỗi chữ cái xuất hiện một lần với mỗi số mũ. Vậy theo @thm:cw-classification, mặt đó là $S^2$ hoặc một $M_g$ nào đó, và nó có một giống $g$. Cho $v \in H$ là một đỉnh của $P$ với chu trình $v_1, \dots, v_n$, và cho $m = |\Gamma_v|$. Nếu ta đi quanh $v$ băng qua các cạnh như trong Mục 10.4, ta chỉ gặp các đa giác $hP$ với $h v_k = v$ với một $k$ nào đó. Chúng lấp đầy một đĩa quanh $v$ đúng một lần, nên không có $hP$ nào khác chứa $v$. Với mỗi $k$ có $m$ phần tử $h$ như vậy. Vậy tổng các góc của chu trình là $\frac{2 \pi}{m}$.
 
-::: definition def:fuch-signature (Ký hiệu)
+::: definition def:fuch-signature (Ký hiệu) {lean="none: định nghĩa dùng giống của mặt thương, mà Mathlib không có"}
 Giả sử $\Gamma$ có một đa giác cơ bản $P$. **Ký hiệu của nhóm Fuchs** $\Gamma$ là $(g; m_1, \dots, m_r; s)$, trong đó $g$ là giống của mặt đóng ở trên. Các $m_i$ là các số $|\Gamma_v| \geq 2$ ứng với các chu trình đỉnh trong $H$, và $s$ là số chu trình gồm các đỉnh ở vô cực. Nếu $s = 0$, ta viết $(g; m_1, \dots, m_r)$.
 :::
 
@@ -26,7 +26,7 @@ Các $m_i$ là cấp của các điểm eliptic trong $H/\Gamma$. Nếu $P$ comp
 
 ## Diện tích
 
-::: theorem thm:fuch-area (Diện tích của một nhóm Fuchs)
+::: theorem thm:fuch-area (Diện tích của một nhóm Fuchs) {lean="none: Mathlib không có diện tích hyperbolic của một miền cơ bản"}
 Cho $\Gamma$ là một nhóm Fuchs.
 1. Hai miền cơ bản của $\Gamma$ có biên với diện tích $0$ thì có cùng diện tích. Với một nhóm con có chỉ số hữu hạn $n$ trong $\Gamma$, diện tích này lớn gấp $n$ lần.
 2. Nếu $\Gamma$ có một đa giác cơ bản và ký hiệu $(g; m_1, \dots, m_r; s)$ thì diện tích này là
@@ -44,7 +44,7 @@ và $k - 1 - V = 2g - 2 + s$.
 
 Điều này chứng minh công thức mà Mục 9.7 đã báo trước. Với nhóm modula, $F$ có các góc $0$, $\frac{\pi}{3}$, $\frac{\pi}{3}$ và góc $\pi$ tại $i$. Diện tích của nó là $2 \pi - \frac{5 \pi}{3} = \frac{\pi}{3}$. Các chu trình là $\{ \infty \}$, $\{ i \}$ và $\{ \rho, \rho + 1 \}$, nên $k = 2$, $g = 0$, và ký hiệu là $(0; 2, 3; 1)$. Một nhóm Fuchs không nhất thiết có đa giác cơ bản, chẳng hạn nhóm tầm thường. Siegel đã chứng minh rằng một miền Dirichlet có diện tích hữu hạn thì có hữu hạn cạnh [@siegel1945]. Ta không dùng điều này.
 
-::: proposition prop:fuch-least-area (Diện tích nhỏ nhất)
+::: proposition prop:fuch-least-area (Diện tích nhỏ nhất) {lean="none: chứng minh dùng công thức diện tích của một nhóm Fuchs, vốn cần diện tích hyperbolic mà Mathlib không có"}
 Giả sử $\Gamma$ có một đa giác cơ bản với diện tích $A$. Khi đó $A \geq \frac{\pi}{21}$, với dấu bằng xảy ra đúng khi ký hiệu là $(0; 2, 3, 7)$, và $\Delta(2, 3, 7)$ có ký hiệu này. Nếu $s \geq 1$ thì $A \geq \frac{\pi}{3}$, với dấu bằng xảy ra đúng khi ký hiệu là $(0; 2, 3; 1)$, ký hiệu của nhóm modula.
 :::
 
@@ -58,7 +58,7 @@ Cho $s \geq 1$. Nếu $g \geq 1$ hoặc $s \geq 3$ thì $\frac{A}{2 \pi} \geq 1$
 
 Mục 2.7 đã chứng minh rằng một nhóm hữu hạn các tự đẳng cấu của một mặt Riemann compact có giống $g \geq 2$ có không quá $84(g - 1)$ phần tử. Bây giờ ta chứng tỏ rằng cả nhóm tự đẳng cấu luôn hữu hạn, nên chặn này áp dụng được cho nó.
 
-::: proposition prop:fuch-hurwitz-area (Tự đẳng cấu của một mặt hyperbolic compact)
+::: proposition prop:fuch-hurwitz-area (Tự đẳng cấu của một mặt hyperbolic compact) {lean="none: chứng minh dùng cận Hurwitz và diện tích của một nhóm Fuchs, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact có giống $g \geq 2$. Khi đó $\operatorname{Aut}(X)$ hữu hạn, với nhiều nhất $84(g - 1)$ phần tử.
 :::
 
