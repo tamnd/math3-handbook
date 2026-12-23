@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G17-geometric-group-theory/05-ends-of-groups/summary.md
-source_hash: "21f36ced"
+source_hash: "6a358b29"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,4 +27,4 @@ reviewed_by: ""
 | $m(A)$ | số các lát cắt hẹp cắt nhau với $A$ | @sec:gend-nested |
 | $\mathcal{M}$ | các lát cắt hẹp có $m(A)$ nhỏ nhất | @sec:gend-nested |
 | $T(\mathcal{E})$ | cây cấu trúc của tập $\mathcal{E}$ các lát cắt | @sec:gend-tree |
-| $C \approx D$ | các cạnh $C$ và $D$ chỉ vào cùng một đỉnh | @sec:gend-tree |
+| $C \approx D$ | các mũi tên $C$ và $D$ chỉ vào cùng một đỉnh | @sec:gend-tree |
