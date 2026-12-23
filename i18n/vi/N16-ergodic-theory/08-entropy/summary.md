@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/N16-ergodic-theory/08-entropy/summary.md
-source_hash: "8ff79a7a"
+source_hash: "aa9a2fc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Ta có $h_\mu(T, \xi) = \lim \frac1n H(\xi_0^{n-1}) = H(\xi \mid \xi_1^\infty)$, và $h_\mu(T)$ là cận trên đúng lấy trên các phân hoạch hữu hạn. Các hệ đẳng cấu có cùng entropy.
 - Một phân hoạch sinh đạt được cận trên đúng này. Một phép dịch Bernoulli có entropy $H(p)$, và một phép dịch Markov có entropy $-\sum \pi_i P_{ij} \log P_{ij}$.
 - Ta có $h_\mu(T^k) = k \, h_\mu(T)$, entropy của một tích là tổng các entropy, và mở rộng tự nhiên không thay đổi gì.
-- Với một hệ ergodic, hầu như mọi từ có độ dài $n$ có xác suất gần $e^{-nh}$, và khoảng $e^{nh}$ từ mang gần như toàn bộ khối lượng.
+- Với một hệ ergodic, một từ ngẫu nhiên có độ dài $n$ có xác suất vào khoảng $e^{-nh}$, trừ một biến cố có xác suất nhỏ. Khoảng $e^{nh}$ từ mang gần như toàn bộ khối lượng.
 - Với các ánh xạ giãn của khoảng có độ méo bị chặn, ta có $h_\mu(T) = \int \log \lvert T' \rvert \, d\mu$.
 - Ta có $\frac1n \log R_n \to h$ hầu khắp nơi, nên một dãy cho thấy entropy. Các ước lượng từ các khối không còn đúng khi $n > \frac{\log N}{h}$.
 - Ta có $h(T) = \sup_\mu h_\mu(T)$ với một ánh xạ liên tục của một không gian mêtric compact. Trên một dịch con kiểu hữu hạn bất khả quy, độ đo Parry là độ đo duy nhất đạt được cận trên đúng này.

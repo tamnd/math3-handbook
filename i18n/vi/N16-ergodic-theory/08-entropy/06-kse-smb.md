@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Shannon, McMillan và Breiman"
 source: content/N16-ergodic-theory/08-entropy/06-kse-smb.md
-source_hash: "0fed0482"
+source_hash: "4ad1343e"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ e^{-n(h + \varepsilon)} \le \mu(C) \le e^{-n(h - \varepsilon)} . $$ {#eq:kse-
 2. Nếu $n$ lớn, bất kỳ họ nào gồm không quá $e^{n(h - 2\varepsilon)}$ ô cũng có tổng độ đo nhỏ hơn $2\varepsilon$.
 :::
 
-@exr:kse-typical yêu cầu chứng minh hệ quả này. Gọi $N_n$ là số từ ít nhất có độ dài $n$ với tổng khối lượng $0.99$. Khi đó $\frac1n \log N_n \to h$, và điều này cũng đúng với mỗi khối lượng nằm giữa $0$ và $1$. Vậy khoảng $nh / \log 2$ bit là đủ để đánh số các từ điển hình, và ít bit hơn thì không đủ.
+@exr:kse-typical yêu cầu chứng minh hệ quả này. Gọi $N_n$ là số từ ít nhất có độ dài $n$ với tổng khối lượng không nhỏ hơn $0.99$. Khi đó $\frac1n \log N_n \to h$, và điều này cũng đúng với mỗi khối lượng nằm giữa $0$ và $1$. Vậy khoảng $nh / \log 2$ bit là đủ để đánh số các từ điển hình, và ít bit hơn thì không đủ.
 
 ::: check chk:kse-smb
 1. Với đồng xu $(0.9, 0.1)$, hãy viết $-\frac1n \log \mu(\xi_0^{n-1}(x))$ theo tỉ lệ các chữ số một trong từ $x_0 \dots x_{n-1}$. Luật nào cho giới hạn?

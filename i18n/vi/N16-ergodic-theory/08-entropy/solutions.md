@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N16-ergodic-theory/08-entropy/solutions.md
-source_hash: "3473cb60"
+source_hash: "e32d76af"
 translator: agent
 reviewed_by: ""
 ---

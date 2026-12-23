@@ -52,7 +52,7 @@ $$ e^{-n(h + \varepsilon)} \le \mu(C) \le e^{-n(h - \varepsilon)} . $$ {#eq:kse-
 2. If $n$ is large, any $e^{n(h - 2\varepsilon)}$ cells or fewer have together a measure below $2\varepsilon$.
 :::
 
-@exr:kse-typical asks for the proof. Let $N_n$ be the least number of words of length $n$ with the total mass $0.99$. Then $\frac1n \log N_n \to h$, and the same holds for each mass between $0$ and $1$. So about $nh / \log 2$ bits are enough to number the typical words, and fewer are not enough.
+@exr:kse-typical asks for the proof. Let $N_n$ be the least number of words of length $n$ with a total mass of at least $0.99$. Then $\frac1n \log N_n \to h$, and the same holds for each mass between $0$ and $1$. So about $nh / \log 2$ bits are enough to number the typical words, and fewer are not enough.
 
 ::: check chk:kse-smb
 1. For the coin $(0.9, 0.1)$ write $-\frac1n \log \mu(\xi_0^{n-1}(x))$ with the share of ones in the word $x_0 \dots x_{n-1}$. Which law gives the limit?
