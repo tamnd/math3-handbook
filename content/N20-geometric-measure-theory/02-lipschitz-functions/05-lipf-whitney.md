@@ -73,13 +73,13 @@ with $\rho_K(t) = 0$ if there is no such pair. There is a function $g \in C^1(\m
 This is the **Whitney extension theorem** for one derivative. For maps into $\mathbb{R}^N$ apply it to each coordinate.
 
 ::: proof
-*The condition is necessary.* Let $g$ be as in the theorem, let $K \subseteq F$ be compact, and let $H$ be a closed ball that contains $K$. For $a, b \in K$ we have $g(b)For $a, b \in K$ $g(b) - g(a) - \nabla g(a) \cdot (b - a) = \int_0^1 \big( \nabla g(a + t(b - a)) - \nabla g(a) \big) \cdot (b - a) \, dt$. Since $\nabla g$ is uniformly continuous on $H$, the integral is at most $|b - a|$ times a quantity that tends to $0$ with $|b - a|$.
+*The condition is necessary.* Let $g$ be as in the theorem, let $K \subseteq F$ be compact, and let $H$ be a closed ball that contains $K$. For $a, b \in K$ we have $g(b) - g(a) - \nabla g(a) \cdot (b - a) = \int_0^1 \big( \nabla g(a + t(b - a)) - \nabla g(a) \big) \cdot (b - a) \, dt$. Since $\nabla g$ is uniformly continuous on $H$, the integral is at most $|b - a|$ times a quantity that tends to $0$ with $|b - a|$.
 
 *The construction.* If $F = \mathbb{R}^n$, the condition says that $f$ is differentiable with the continuous gradient $L$, and $g = f$. Otherwise let $U = \mathbb{R}^n \setminus F$, with the cubes $Q \in \mathcal{W}$, the points $p_Q \in F$ and the functions $\varphi_Q$ from above. Let $g = f$ on $F$ and
 $$ g(x) = \sum_{Q \in \mathcal{W}} \varphi_Q(x) \, P_{p_Q}(x) , \qquad x \in U . $$ {#eq:lipf-whitney-extension}
 Then $g$ is smooth on $U$. We must study $g$ near a point $a \in F$. Let $K = F \cap \overline{B}(a, 7)$. Let $\omega(t)$ be the larger of $\rho_K(t)$ and the supremum of $|L(b) - L(c)|$ over $b, c \in K$ with $|b - c| \le t$. The function $\omega$ is nondecreasing, and $\omega(t) \to 0$ for $t \to 0$, since $L$ is uniformly continuous on $K$.
 
-*Step 1: two nearby polynomials.* For $b, c \in K$ and $x \in \mathbb{R}^n$ we have $P_bFor $b, c \in K$ and $x \in \mathbb{R}^n$ $P_b(x) - P_c(x) = \big( f(b) - f(c) - L(c) \cdot (b - c) \big) + \big( L(b) - L(c) \big) \cdot (x - b)$, and therefore
+*Step 1: two nearby polynomials.* For $b, c \in K$ and $x \in \mathbb{R}^n$ we have $P_b(x) - P_c(x) = \big( f(b) - f(c) - L(c) \cdot (b - c) \big) + \big( L(b) - L(c) \big) \cdot (x - b)$, and therefore
 $$ |P_b(x) - P_c(x)| \le \omega(|b - c|) \, \big( |b - c| + |x - b| \big) . $$ {#eq:lipf-whitney-polynomials}
 
 *Step 2: $g$ is differentiable at $a$ with the gradient $L(a)$.* Let $x \in U$ with $|x - a| \le 1$, and let $\varphi_Q(x) \ne 0$. Then $x \in Q^*$, and $|x - p_Q| \le 6 \, d(x, F) \le 6|x - a|$. So $|p_Q - a| \le 7|x - a| \le 7$, and $p_Q \in K$. By @eq:lipf-whitney-polynomials with $b = p_Q$ and $c = a$

@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:lipf-rademacher
 1. Only at $0$. With $F = \{0\}$ it is the function $d$. Each $x \ne 0$ has the only nearest point $0$, and at $0$ the slopes are $1$ in all directions.
-2. The factor $r^{1 - n/p}$ and Morrey's inequality. For $p = n$ the exponent is $0$, and the inequality fails, as @ex:lipf-poles shows.
+2. The factor $r^{1 - n/p}$ and Morrey's inequality. For $p = n \ge 2$ the exponent is $0$, and by @ex:lipf-poles there is no such inequality.
 3. No. By @thm:lipf-rademacher the derivative has a norm of at most $1$. This matrix sends the unit vector $\frac{1}{\sqrt2}(1, 1)$ to $(\sqrt2, 0)$, so its norm is $\sqrt2$.
 :::
 
@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:lipf-linearization
 1. Positive rational numbers. On $E_i$ the speed $|f'(x)|$ lies between $\frac1t T_i$ and $t \, T_i$.
-2. We need $\frac1t + \delta < 1$ and $1 < t - \delta$ to have room: for a rational $T$ near $S$ the quotient of $|Mv|$ and $|Tv|$ is near $1$ but in general not equal to $1$. With equality on one side only the matrix $T = S$ or matrices on one side of it would be allowed, and $S$ need not be rational.
+2. We need $\frac1t + \delta < 1$ and $1 < t - \delta$ to have room: for a rational $T$ near $S$ the quotient of $|Mv|$ and $|Tv|$ is near $1$ but in general not equal to $1$. If one of the two sides had no room, a rational $T$ near $S$ could fail the condition, and $S$ itself need not be rational.
 3. For $m > N$ no matrix with $N$ rows and $m$ columns is injective. So $E = \varnothing$, and the statement is true with empty sets, but it says nothing.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 
 ::: answer chk:lipf-computing
 1. $F^+(x) = f(a) + L|x - a|$ and $F^-(x) = f(a) - L|x - a|$, two cones with the tip at the data point.
-2. For the two points where the quotient is $2$, the program returns at the point with the larger value a number $F^+$ below the given value, and at the other point a number $F^-$ above it. So the results are not extensions.
+2. Take the two points where the quotient is $2$. At the point with the larger value $F^+$ is below the given value, and at the other point $F^-$ is above it. So the results are not extensions.
 3. The data together do not have the constant $L$. If they had it, @lem:lipf-balls would give $\lambda \le 1$, apart from rounding errors.
 :::
 
@@ -65,7 +65,7 @@ title: Solutions
 
 *The square.* We have $\big| |x|^2 - |y|^2 \big| = |(x + y) \cdot (x - y)| \le 2|x - y|$ on the unit ball. For $x = e_1$ and $y = (1 - t) e_1$ the quotient is $2 - t$, and it tends to $2$ for $t \to 0$. So $\operatorname{Lip}(f) = 2$.
 
-*The maximum.* Let $x_k$ be the largest coordinate of $x$. Then $f(x) - f(y) \le x_k - y_k \le |x - y|$, and we can exchange $x$ and $y$. The points $e_1$ and $0$ have the quotient $1$ for $n \ge 1$. For $n = 1$ the function is $x$. So $\operatorname{Lip}(f) = 1$.
+*The maximum.* Let $x_k$ be the largest coordinate of $x$. Then $f(x) - f(y) \le x_k - y_k \le |x - y|$, and we can exchange $x$ and $y$. The points $e_1$ and $0$ have the quotient $1$. So $\operatorname{Lip}(f) = 1$.
 :::
 
 ::: solution exr:lipf-opening-constant
@@ -73,7 +73,7 @@ Put $x = r \cos \theta$ and $y = r \sin \theta$ in @eq:lipf-slopes-gradient. The
 $$ |\nabla g|^2 = 4(1 - u) u^3 + (1 - u)^2 (1 - 2u)^2 = \big( 4u^3 - 4u^4 \big) + \big( 1 - 6u + 13u^2 - 12u^3 + 4u^4 \big) = 1 - 6u + 13u^2 - 8u^3 . $$
 So $1 - |\nabla g|^2 = u \, (6 - 13u + 8u^2)$. The discriminant of the second factor is $169 - 192 < 0$, so the factor is positive. Hence $|\nabla g| \le 1$ away from $0$, with equality only for $u = 0$.
 
-By the mean value theorem $|g(p) - g(q)| \le |p - q|$ if the segment from $p$ to $q$ does not contain $0$. The other pairs are limits of such pairs if $n = 2$, and $g$ is continuous. So $g$ has the constant $1$. It has no smaller constant, because $\partial_y g(1, 0) = 1$. So $\operatorname{Lip}(g) = 1$.
+By the mean value theorem $|g(p) - g(q)| \le |p - q|$ if the segment from $p$ to $q$ does not contain $0$. The other pairs are limits of such pairs, and $g$ is continuous. So $g$ has the constant $1$. It has no smaller constant, because $\partial_y g(1, 0) = 1$. So $\operatorname{Lip}(g) = 1$.
 :::
 
 ::: solution exr:lipf-tent
