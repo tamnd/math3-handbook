@@ -5,7 +5,7 @@ title: Fredholm operators
 Let $A$ be self-adjoint, and let $D_A$ be $D(A)$ with the graph norm $\lVert x \rVert_A = (\lVert x \rVert^2 + \lVert A x \rVert^2)^{1/2}$. It is a Hilbert space by @prop:ubd-closed-graph-norm, and $A - \lambda$ is a bounded operator from $D_A$ to $\mathcal{H}$. Fredholm operators between Banach spaces (@def:fred-operator) then describe the essential spectrum without the spectral theorem.
 
 ::: proposition prop:essp-fredholm (Essential spectrum and Fredholm operators)
-Let $A$ be self-adjoint and $\lambda \in \mathbb{R}$. Then $\lambda \notin \sigma_{ess}(A)$ if and only if $A - \lambda \colon D_A \to \mathcal{H}$ is a Fredholm operator. Its index is then $0$.
+Let $A$ be self-adjoint and $\lambda \in \mathbb{R}$. Then $\lambda \notin \sigma_{ess}(A)$ if and only if $A - \lambda \colon D_A \to \mathcal{H}$ is a Fredholm operator. Its index (@def:fred-index) is then $0$.
 :::
 
 The proof is @exr:essp-fredholm. If $\lambda \in \sigma_d(A)$, the kernel is $\operatorname{ran} E(\{\lambda\})$ and the range is its orthogonal complement. Conversely, a closed range gives a bound $\lVert (A - \lambda) x \rVert \ge \delta \lVert x \rVert$ on the vectors of $D(A)$ orthogonal to the finite-dimensional kernel, and a singular Weyl sequence would violate it. The index is $0$ because $\operatorname{ran}(A - \lambda)^\perp = \ker(A - \lambda)$ for a self-adjoint operator and real $\lambda$.

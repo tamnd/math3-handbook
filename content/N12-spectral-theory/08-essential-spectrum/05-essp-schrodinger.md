@@ -9,7 +9,7 @@ Let $n \le 3$ and $V \in L^2(\mathbb{R}^n) + L^\infty_\varepsilon(\mathbb{R}^n)$
 :::
 
 ::: proof
-*Step 1: the resolvent is smoothing.* Let $f \in L^2$ and $u = (H_0 + \gamma^2)^{-1} f$, so $\hat u = \hat g_\gamma \hat f$. By the Cauchy-Schwarz inequality and Plancherel's theorem, $\lVert \hat u \rVert_1 \le \lVert \hat g_\gamma \rVert_2 \lVert f \rVert$. By @thm:ftr-inversion, $u$ is continuous with $\lVert u \rVert_\infty \le \lVert \hat g_\gamma \rVert_2 \lVert f \rVert$, and for $h \in \mathbb{R}^n$
+*Step 1: the resolvent is smoothing.* Let $f \in L^2$ and $u = (H_0 + \gamma^2)^{-1} f$, so $\hat u = \hat g_\gamma \hat f$. By the Cauchy-Schwarz inequality and Plancherel's theorem, $\lVert \hat u \rVert_1 \le \lVert \hat g_\gamma \rVert_2 \lVert f \rVert$. By @thm:plch-plancherel, $u$ is the inverse transform of $\hat u$, and $\mathcal{F}^{-1} g(x) = (\mathcal{F} g)(-x)$. Since $\hat u \in L^1 \cap L^2$, part 2 of @thm:plch-plancherel gives $u(x) = \int \hat u(\xi) e^{2\pi i x \xi} \, d\xi$ for almost every $x$. So $u$ has a continuous version with $\lVert u \rVert_\infty \le \lVert \hat g_\gamma \rVert_2 \lVert f \rVert$, and for $h \in \mathbb{R}^n$
 $$ \sup_x |u(x + h) - u(x)| \le \int |e^{2\pi i h \xi} - 1| \, \hat g_\gamma |\hat f| \, d\xi \le \omega(h) \lVert f \rVert , \qquad \omega(h) = \lVert (e^{2\pi i h \xi} - 1) \hat g_\gamma \rVert_2 . $$ {#eq:essp-smoothing}
 By dominated convergence, $\omega(h) \to 0$ as $h \to 0$.
 
@@ -30,7 +30,7 @@ Let $n \le 3$ and let $V \in L^2(\mathbb{R}^n) + L^\infty_\varepsilon(\mathbb{R}
 By the lemma, $M_V$ is symmetric with relative bound $0$, so $H$ is self-adjoint on $D(H_0) = H^2(\mathbb{R}^n)$ and bounded below by @thm:krel-kato-rellich. For $n = 3$ this is @thm:krel-kato. By the lemma and part 2 of @thm:essp-weyl, $\sigma_{ess}(H) = \sigma_{ess}(H_0) = [0, \infty)$ (@ex:essp-parts). So every point of $\sigma(H) \cap (-\infty, 0)$ is in $\sigma_d(H)$. By part 3 of @prop:essp-characterization, a limit point of these eigenvalues lies in $[0, \infty)$, and it lies in $(-\infty, 0]$ as a limit of negative numbers. Since $H$ is bounded below, each interval $(-\infty, -\delta]$ with $\delta > 0$ holds only finitely many of them.
 :::
 
-The sech² wells of @sec:essp-opening are bounded and in $L^2(\mathbb{R})$, so their spectrum is $[0, \infty)$ together with finitely many negative eigenvalues.
+The sech² wells of @sec:essp-opening are bounded and in $L^2(\mathbb{R})$, so their spectrum is $[0, \infty)$ together with negative eigenvalues of finite multiplicity, which can accumulate only at $0$. For $-n(n + 1) \operatorname{sech}^2 x$ there are exactly $n$ of them (@exr:essp-sech-family).
 
 ::: example ex:essp-hydrogen (Hydrogen)
 Let $V(x) = -1/|x|$ in $\mathbb{R}^3$. For $R > 0$ let $V_1 = V \chi_{|x| < R}$ and $V_2 = V \chi_{|x| \ge R}$. Then $\lVert V_1 \rVert_2^2 = 4\pi R$ by polar coordinates and $\lVert V_2 \rVert_\infty = 1/R$. So $V \in L^2 + L^\infty_\varepsilon$, and $\sigma_{ess}(-\Delta - 1/|x|) = [0, \infty)$. Chapter 10 finds the negative eigenvalues $-\frac{1}{4k^2}$ for $k \ge 1$, with multiplicity $k^2$. They accumulate at $0$, as the theorem allows (@fig:essp-coulomb).

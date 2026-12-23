@@ -8,7 +8,7 @@ An eigenvector satisfies $(A - \lambda) x = 0$. A point of the spectrum needs on
 Let $A$ be self-adjoint and $\lambda \in \mathbb{R}$. A **Weyl sequence** for $\lambda$ is an orthonormal sequence $(x_n)$ in $D(A)$ with $\lVert (A - \lambda) x_n \rVert \to 0$. A **singular Weyl sequence** for $\lambda$ is a sequence of unit vectors $x_n \in D(A)$ with $x_n \rightharpoonup 0$ and $\lVert (A - \lambda) x_n \rVert \to 0$.
 :::
 
-An orthonormal sequence converges weakly to $0$, since $\sum_n |\langle y, x_n \rangle|^2 \le \lVert y \rVert^2$ by Bessel's inequality. So every Weyl sequence is a singular Weyl sequence. The name "Weyl's criterion" for the next theorem is standard; it is not the criterion for equidistribution of N8.
+An orthonormal sequence converges weakly to $0$, since $\sum_n |\langle y, x_n \rangle|^2 \le \lVert y \rVert^2$ by Bessel's inequality (@prop:hilb-bessel). So every Weyl sequence is a singular Weyl sequence. The name "Weyl's criterion" for the next theorem is standard; it is not the criterion for equidistribution of N8.
 
 ::: theorem thm:essp-weyl-criterion (Weyl's criterion)
 Let $A$ be self-adjoint and $\lambda \in \mathbb{R}$.
@@ -37,9 +37,9 @@ Part 1 says that the spectrum of a self-adjoint operator consists of approximate
 ::: example ex:essp-cutoff-waves (Waves cut off at larger scales)
 Let $H_0 = -\frac{d^2}{dx^2}$ on $H^2(\mathbb{R})$ and $\lambda = k^2$ with $k \ge 0$. Fix a real $\varphi \in C_c^\infty(-1, 1)$ with $\lVert \varphi \rVert = 1$, and let
 $$ u_n(x) = L_n^{-1/2} \varphi \Big( \frac{x - c_n}{L_n} \Big) e^{ikx} , \qquad L_n = 2^n , \quad c_n = 4^n . $$
-Then $\lVert u_n \rVert = 1$, and $u_n$ vanishes outside $(4^n - 2^n, 4^n + 2^n)$. These intervals are disjoint, since $4^{n+1} - 2^{n+1} > 4^n + 2^n$, so $(u_n)$ is orthonormal. With $g_n(x) = \varphi((x - c_n)/L_n)$,
+Then $\lVert u_n \rVert = 1$, and $u_n$ vanishes outside $(4^n - 2^n, 4^n + 2^n)$. These open intervals are disjoint, since $4^{n+1} - 2^{n+1} \ge 4^n + 2^n$, so $(u_n)$ is orthonormal. With $g_n(x) = \varphi((x - c_n)/L_n)$,
 $$ (H_0 - k^2) u_n = -L_n^{-1/2} (g_n'' + 2ik \, g_n') e^{ikx} , \qquad \lVert (H_0 - k^2) u_n \rVert \le \frac{2k \lVert \varphi' \rVert}{L_n} + \frac{\lVert \varphi'' \rVert}{L_n^2} \to 0 , $$
-since $\lVert L_n^{-1/2} g_n' \rVert = L_n^{-1} \lVert \varphi' \rVert$ and $\lVert L_n^{-1/2} g_n'' \rVert = L_n^{-2} \lVert \varphi'' \rVert$. So $(u_n)$ is a Weyl sequence for $k^2$ (@fig:essp-weyl-sequence). This proves again that $\sigma_{ess}(H_0) = [0, \infty)$, without the Fourier transform.
+since $\lVert L_n^{-1/2} g_n' \rVert = L_n^{-1} \lVert \varphi' \rVert$ and $\lVert L_n^{-1/2} g_n'' \rVert = L_n^{-2} \lVert \varphi'' \rVert$. So $(u_n)$ is a Weyl sequence for $k^2$ (@fig:essp-weyl-sequence). So $[0, \infty) \subset \sigma_{ess}(H_0)$. Since $\langle u, H_0 u \rangle = \lVert u' \rVert^2 \ge 0$, also $\sigma(H_0) \subset [0, \infty)$, and this proves again that $\sigma_{ess}(H_0) = [0, \infty)$, without the Fourier transform.
 :::
 
 ::: figure fig:essp-weyl-sequence {fig=n12-essp-weyl-sequence width=0.95}
