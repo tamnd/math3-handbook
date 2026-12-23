@@ -9506,4 +9506,221 @@
     vi: định lý compact hóa Nagata
   home: G13/06-separated-and-proper/08-vlc-curves
   prerequisites: [proper-morphism, open-immersion-schemes]
+- id: sheaf-of-modules
+  term:
+    en: sheaf of modules
+    vi: bó môđun
+  forms:
+    en: [sheaves of modules]
+    vi: [các bó môđun]
+  home: G13/08-quasi-coherent-sheaves/02-qcoh-modules
+  prerequisites: [ringed-space, sheaf]
+  mathlib: SheafOfModules
+- id: sheaf-tensor-product
+  term:
+    en: tensor product of sheaves of modules
+    vi: tích tensor của các bó môđun
+  forms:
+    en: [tensor products of sheaves of modules]
+    vi: [các tích tensor của các bó môđun]
+  home: G13/08-quasi-coherent-sheaves/02-qcoh-modules
+  prerequisites: [sheaf-of-modules, tensor-product-modules, sheafification]
+  mathlib: none
+- id: sheaf-hom
+  term:
+    en: sheaf of homomorphisms
+    vi: bó các đồng cấu
+  forms:
+    en: [sheaves of homomorphisms]
+    vi: [các bó đồng cấu]
+  home: G13/08-quasi-coherent-sheaves/02-qcoh-modules
+  prerequisites: [sheaf-of-modules]
+  mathlib: none
+- id: locally-free-sheaf
+  term:
+    en: locally free sheaf
+    vi: bó tự do địa phương
+  forms:
+    en: [locally free sheaves]
+    vi: [các bó tự do địa phương]
+  home: G13/08-quasi-coherent-sheaves/02-qcoh-modules
+  prerequisites: [sheaf-of-modules, locally-free-module]
+  mathlib: SheafOfModules.IsLocallyFree
+- id: pullback-of-sheaf-of-modules
+  term:
+    en: pullback of a sheaf of modules
+    vi: kéo lùi của một bó môđun
+  forms:
+    en: [pullbacks of sheaves of modules]
+    vi: [các kéo lùi của bó môđun]
+  home: G13/08-quasi-coherent-sheaves/02-qcoh-modules
+  prerequisites: [sheaf-of-modules, sheaf-tensor-product, inverse-image-sheaf]
+  mathlib: SheafOfModules.pullback
+- id: sheaf-of-module-on-spec
+  term:
+    en: sheaf associated with a module
+    vi: bó liên kết với một môđun
+  forms:
+    en: [sheaves associated with modules]
+    vi: [các bó liên kết với môđun]
+  home: G13/08-quasi-coherent-sheaves/03-qcoh-tilde
+  prerequisites: [sheaf-of-modules, scheme]
+  mathlib: AlgebraicGeometry.tilde
+- id: quasi-coherent-sheaf
+  term:
+    en: quasi-coherent sheaf
+    vi: bó tựa mạch lạc
+  forms:
+    en: [quasi-coherent sheaves]
+    vi: [các bó tựa mạch lạc]
+  home: G13/08-quasi-coherent-sheaves/04-qcoh-quasi-coherent
+  prerequisites: [sheaf-of-modules, sheaf-of-module-on-spec]
+  mathlib: SheafOfModules.IsQuasicoherent
+- id: coherent-sheaf
+  term:
+    en: coherent sheaf
+    vi: bó mạch lạc
+  forms:
+    en: [coherent sheaves]
+    vi: [các bó mạch lạc]
+  home: G13/08-quasi-coherent-sheaves/05-qcoh-operations
+  prerequisites: [quasi-coherent-sheaf, noetherian-scheme]
+  mathlib: none
+- id: sheaf-of-ideals
+  term:
+    en: sheaf of ideals
+    vi: bó iđêan
+  forms:
+    en: [sheaves of ideals]
+    vi: [các bó iđêan]
+  home: G13/08-quasi-coherent-sheaves/06-qcoh-ideals
+  prerequisites: [quasi-coherent-sheaf, closed-subscheme]
+  mathlib: AlgebraicGeometry.Scheme.IdealSheafData
+- id: relative-spectrum
+  term:
+    en: relative spectrum
+    vi: phổ tương đối
+  forms:
+    en: [relative spectra]
+    vi: [các phổ tương đối]
+  home: G13/08-quasi-coherent-sheaves/06-qcoh-ideals
+  prerequisites: [quasi-coherent-sheaf, affine-morphism]
+  mathlib: none
+- id: fibre-of-sheaf
+  term:
+    en: fibre of a sheaf of modules
+    vi: thớ thặng dư của một bó môđun
+  forms:
+    en: [fibres of sheaves of modules]
+    vi: [các thớ thặng dư của bó môđun]
+  home: G13/08-quasi-coherent-sheaves/07-qcoh-fibres
+  prerequisites: [sheaf-of-modules, stalk, tensor-product-modules]
+  mathlib: none
+- id: support-of-sheaf
+  term:
+    en: support of a sheaf
+    vi: giá của một bó
+  forms:
+    en: [supports of sheaves]
+    vi: [các giá của bó]
+  home: G13/08-quasi-coherent-sheaves/07-qcoh-fibres
+  prerequisites: [sheaf-of-modules, stalk]
+  mathlib: none
+- id: twisting-sheaf
+  term:
+    en: twisting sheaf
+    vi: bó xoắn Serre
+  forms:
+    en: [twisting sheaves]
+    vi: [các bó xoắn Serre]
+  home: G13/08-quasi-coherent-sheaves/08-qcoh-proj
+  prerequisites: [quasi-coherent-sheaf, projective-space-over-ring, graded-module, locally-free-sheaf]
+  mathlib: none
+- id: globally-generated-sheaf
+  term:
+    en: globally generated sheaf
+    vi: bó sinh bởi các lát cắt toàn cục
+  forms:
+    en: [globally generated sheaves]
+    vi: [các bó sinh bởi lát cắt toàn cục]
+  home: G13/08-quasi-coherent-sheaves/09-qcoh-serre
+  prerequisites: [sheaf-of-modules, twisting-sheaf]
+  mathlib: none
+- id: proj-of-graded-ring
+  term:
+    en: Proj of a graded ring
+    vi: Proj của một vành phân bậc
+  home: G13/07-proj/02-prj-proj
+  prerequisites: [graded-ring, homogeneous-ideal, projective-space-over-ring, scheme]
+  mathlib: AlgebraicGeometry.Proj
+- id: irrelevant-ideal
+  term:
+    en: irrelevant ideal
+    vi: iđêan không liên quan
+  home: G13/07-proj/02-prj-proj
+  prerequisites: [graded-ring, homogeneous-ideal]
+  mathlib: HomogeneousIdeal.irrelevant
+- id: weighted-projective-space
+  term:
+    en: weighted projective space
+    vi: không gian xạ ảnh có trọng số
+  forms:
+    en: [weighted projective space, weighted projective spaces]
+    vi: [không gian xạ ảnh có trọng số, các không gian xạ ảnh có trọng số]
+  home: G13/07-proj/03-prj-examples
+  prerequisites: [proj-of-graded-ring]
+  mathlib: none
+- id: saturation-of-ideal
+  term:
+    en: saturation of a homogeneous ideal
+    vi: phép bão hòa của một iđêan thuần nhất
+  home: G13/07-proj/03-prj-examples
+  prerequisites: [proj-of-graded-ring, closed-subscheme, irrelevant-ideal]
+  mathlib: none
+- id: projective-morphism
+  term:
+    en: projective morphism
+    vi: cấu xạ xạ ảnh
+  forms:
+    en: [projective morphism, projective morphisms]
+    vi: [cấu xạ xạ ảnh, các cấu xạ xạ ảnh]
+  home: G13/07-proj/06-prj-projective
+  prerequisites: [proj-of-graded-ring, closed-immersion-schemes, base-change-of-scheme, proper-morphism]
+  mathlib: none
+- id: blow-up-of-subscheme
+  term:
+    en: blow-up of a closed subscheme
+    vi: phép nổ một lược đồ con đóng
+  forms:
+    en: [blow-up of a closed subscheme, blow-ups of closed subschemes]
+    vi: [phép nổ một lược đồ con đóng, các phép nổ lược đồ con đóng]
+  home: G13/07-proj/07-prj-blow-up
+  prerequisites: [proj-of-graded-ring, rees-algebra, closed-subscheme, blow-up-at-point]
+  mathlib: none
+- id: exceptional-divisor-scheme
+  term:
+    en: exceptional divisor of a blow-up
+    vi: ước ngoại lệ của một phép nổ
+  forms:
+    en: [exceptional divisor of a blow-up, exceptional divisors of blow-ups]
+    vi: [ước ngoại lệ của một phép nổ, các ước ngoại lệ của các phép nổ]
+  home: G13/07-proj/07-prj-blow-up
+  prerequisites: [blow-up-of-subscheme, exceptional-curve]
+  mathlib: none
+- id: quasi-projective-morphism
+  term:
+    en: quasi-projective morphism
+    vi: cấu xạ tựa xạ ảnh
+  forms:
+    en: [quasi-projective morphism, quasi-projective morphisms]
+    vi: [cấu xạ tựa xạ ảnh, các cấu xạ tựa xạ ảnh]
+  home: G13/07-proj/08-prj-chow
+  prerequisites: [projective-morphism, open-immersion-schemes, quasi-compact-morphism]
+  mathlib: none
+- id: chow-lemma
+  term:
+    en: "Chow's lemma"
+    vi: bổ đề Chow
+  home: G13/07-proj/08-prj-chow
+  prerequisites: [projective-morphism, quasi-projective-morphism, proper-morphism]
   mathlib: none

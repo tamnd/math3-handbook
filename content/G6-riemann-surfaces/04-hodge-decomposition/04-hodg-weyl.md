@@ -4,7 +4,7 @@ title: Weyl's lemma
 
 An element $\xi$ of $L^2(X)$ has no values, but it has a pairing $\langle \xi, \varphi \rangle$ with each $\varphi \in A^1_c(X)$. If $\varphi$ is a bump form near a point, the pairing is a weighted average of $\xi$ near this point. We show that for $\xi \in \mathcal{H}(X)$ these averages form a harmonic differential, and that this differential is $\xi$.
 
-::: theorem thm:hodg-weyl (Weyl's lemma)
+::: theorem thm:hodg-weyl (Weyl's lemma) {lean="none: Mathlib has no lemma of Weyl that a weakly harmonic function is smooth"}
 Let $X$ be a Riemann surface, $U \subseteq X$ open, and $\xi \in L^2(X)$ with
 
 $$ \langle \xi, df \rangle = 0 \quad \text{and} \quad \langle \xi, \star df \rangle = 0 \qquad \text{for all } f \in C^\infty_c(U) . $$ {#eq:hodg-weak}
@@ -65,7 +65,7 @@ So $\mathcal{H}(X)$ is the space of the harmonic differentials of finite norm. O
 
 The projections of a smooth form to $E$ and $E^\star$ are also smooth. For this we solve the equation $\Delta u = \kappa$ in a chart, where $\Delta u = u_{xx} + u_{yy}$.
 
-::: lemma lem:hodg-poisson (The logarithmic potential)
+::: lemma lem:hodg-poisson (The logarithmic potential) {lean="none: Mathlib has no theorem on the Laplacian of the logarithmic potential and no identity of Green in the plane"}
 Let $\kappa \colon \mathbb{C} \to \mathbb{C}$ be smooth with compact support. Then
 
 $$ u(z) = \frac{1}{2 \pi} \int_{\mathbb{C}} \log |w| \; \kappa(z + w) \, dA(w) $$ {#eq:hodg-log-potential}
@@ -81,7 +81,7 @@ $$ \Delta u(z) = \int_0^\infty \log s \; (s m'(s))' \, ds = \Big[ s \log s \; m'
 Here $m$ is $0$ for large $s$, and $m'$ is bounded near $0$.
 :::
 
-::: proposition prop:hodg-smooth-parts (The parts of a smooth form)
+::: proposition prop:hodg-smooth-parts (The parts of a smooth form) {lean="none: the proof needs the lemma of Weyl and the square integrable forms on a surface, which Mathlib does not have"}
 Let $\xi \in L^2(X)$ have the parts $e \in E$, $e^\star \in E^\star$ and $h \in \mathcal{H}(X)$. If $\xi$ is a smooth form $\omega$ on an open set $U$, then $e$ and $e^\star$ are smooth on $U$. There $de = 0$, $d \star e^\star = 0$, $d \star e = d \star \omega$ and $d e^\star = d\omega$.
 :::
 

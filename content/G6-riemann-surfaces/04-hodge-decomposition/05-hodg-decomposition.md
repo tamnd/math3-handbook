@@ -6,7 +6,7 @@ By @prop:hodg-smooth-parts the three parts of a smooth form of finite norm in @e
 
 ## Exact forms
 
-::: lemma lem:hodg-exact (Smooth elements of E are exact)
+::: lemma lem:hodg-exact (Smooth elements of E are exact) {lean="none: the proof needs the square integrable forms and the periods of closed forms on a surface, which Mathlib does not have"}
 Let $X$ be a Riemann surface, compact or not, and let $e \in E$ be a smooth form on $X$. Then $e = dF$ for a smooth function $F$ on $X$.
 :::
 
@@ -28,7 +28,7 @@ Let $W$ be a small disc with closure in $S_i \cap S_j$. There the areas of the t
 
 ## The theorem
 
-::: theorem thm:hodg-decomposition (Hodge decomposition)
+::: theorem thm:hodg-decomposition (Hodge decomposition) {lean="none: the proof needs the lemma of Weyl and the square integrable forms on a surface, which Mathlib does not have"}
 Let $X$ be a Riemann surface, and let $\mathcal{H}(X)$ be the space of the harmonic differentials of finite norm on $X$.
 
 1. $L^2(X) = E \oplus E^\star \oplus \mathcal{H}(X)$, with three orthogonal closed subspaces.
@@ -46,7 +46,7 @@ The forms $h$, $df$ and $\star dg$ are unique, and $\| \omega \|^2 = \| h \|^2 +
 
 On a compact surface every smooth form has finite norm, and $C^\infty_c(X)$ is the space of all smooth functions. The splitting @eq:hodg-decomposition of all smooth $1$-forms is then the **Hodge decomposition on a compact surface**.
 
-::: proposition prop:hodg-closed-split (Closed forms)
+::: proposition prop:hodg-closed-split (Closed forms) {lean="none: the proof uses the Hodge decomposition on a surface, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface and $\omega$ a closed $1$-form on $X$. There is exactly one harmonic differential $h$ for which $\omega - h$ is exact. Among all forms $\omega + df$ with $f$ smooth, $h$ has the least norm.
 :::
 
@@ -62,7 +62,7 @@ Compactness is needed for the uniqueness. On the unit disc $\mathbb{D}$ the form
 
 ## The dimension
 
-::: theorem thm:hodg-dimension (Harmonic differentials and genus)
+::: theorem thm:hodg-dimension (Harmonic differentials and genus) {lean="none: the proof needs the Hodge decomposition and the genus of a surface, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$.
 
 1. Each class in $H^1(X; \mathbb{C})$ contains exactly one harmonic differential, and $\dim_{\mathbb{C}} \mathcal{H}(X) = 2g$.
@@ -80,7 +80,7 @@ G4 states de Rham's theorem without proof. We use it for the dimension of $H^1(X
 
 So the topology of $X$ fixes the number of holomorphic differentials. The genus $0$ gives $\Omega(\mathbb{P}^1) = 0$, and a torus has $\Omega = \mathbb{C} \, dz$. The surface $X_{a, b}$ of @ex:hodg-l-shape has a holomorphic differential that is not a multiple of $dz$. On a hyperelliptic surface the $g$ differentials $x^k \, dx/y$, $0 \le k \le g - 1$, are a basis, since they are independent (@prop:sdf-hyperelliptic-differentials). For $y^2 = x^5 - 1$ they are $dx/y$ and $x \, dx/y$.
 
-::: corollary cor:hodg-dbar (When a form is ∂̄f)
+::: corollary cor:hodg-dbar (When a form is ∂̄f) {lean="none: the proof needs the Hodge decomposition and the Dolbeault operators on a surface, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface and $\eta$ a smooth form of type $(0, 1)$ on $X$. Then $\eta = \bar\partial f$ for a smooth function $f$ on $X$ if and only if $\int_X \eta \wedge \omega = 0$ for all $\omega \in \Omega(X)$.
 :::
 

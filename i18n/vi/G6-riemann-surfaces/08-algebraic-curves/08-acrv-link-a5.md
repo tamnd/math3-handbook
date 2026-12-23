@@ -1,7 +1,7 @@
 ---
 title: "Liên kết: bậc siêu việt"
 source: content/G6-riemann-surfaces/08-algebraic-curves/08-acrv-link-a5.md
-source_hash: "ed6432e4"
+source_hash: "fc1f69e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mục này dành cho bạn đọc của A5. Các chương sau không phụ thu�
 
 Những trường nào là trường hàm của các mặt Riemann compact? Theo ngôn ngữ của A5, @thm:acrv-finite-extension nói rằng $\mathcal{M}(X)$ là một mở rộng hữu hạn của $\mathbb{C}(f)$ (@def:fext-finite), và $f$ siêu việt trên $\mathbb{C}$ (@def:fext-algebraic). Vậy $\{ f \}$ là một cơ sở siêu việt của $\mathcal{M}(X)$ trên $\mathbb{C}$ (@def:aclo-basis), và bậc siêu việt bằng $1$. Điều ngược lại cũng đúng.
 
-::: proposition prop:acrv-transcendence (Các trường có bậc siêu việt 1)
+::: proposition prop:acrv-transcendence (Các trường có bậc siêu việt 1) {lean="none: Mathlib không dựng một mặt Riemann compact từ một trường hàm có bậc siêu việt 1"}
 Cho $L/\mathbb{C}$ là một mở rộng trường được sinh bởi hữu hạn phần tử và có bậc siêu việt $1$. Khi đó $L$ đẳng cấu trên $\mathbb{C}$ với $\mathcal{M}(X)$ cho một mặt Riemann compact $X$ nào đó, duy nhất sai khác một ánh xạ song chỉnh hình.
 :::
 

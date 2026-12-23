@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Perron"
 source: content/G6-riemann-surfaces/09-uniformization/03-unfm-perron.md
-source_hash: "0192a413"
+source_hash: "f90f96b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $W$ là một tập con mở liên thông của một mặt Riemann. Một *
 *Bao trên* của họ là hàm $\sup \mathcal{F}$ có giá trị $\sup_{u \in \mathcal{F}} u(x) \in (- \infty, \infty]$ tại $x$.
 :::
 
-::: theorem thm:unfm-perron (Phương pháp Perron)
+::: theorem thm:unfm-perron (Phương pháp Perron) {lean="none: chứng minh cần phép hiệu chỉnh Poisson và nguyên lý Harnack, mà Mathlib không có"}
 Cho $\mathcal{F}$ là một họ Perron trên $W$. Khi đó bao trên $\sup \mathcal{F}$ điều hòa trên $W$, hoặc bằng $\infty$ tại mọi điểm của $W$.
 :::
 
@@ -43,7 +43,7 @@ Chứng minh ngắn vì họ có nhiều phần tử. Dãy thứ hai là cần t
 
 Trước hết ta dùng phương pháp này cho một bài toán biên. Cho $X$ là một mặt Riemann không compact, và cho $D$ là đĩa tọa độ đóng $\{ |z| \leq r \}$ của một bản đồ có ảnh chứa $\{ |z| \leq R \}$, với $R > r$. Ta tìm một hàm điều hòa bằng $1$ trên $\partial D$ và bằng $0$ ở xa. Biên ở xa phải có dáng điệu tốt, nên ta chọn nó một cách cẩn thận.
 
-::: lemma lem:unfm-domains (Các miền có biên tốt)
+::: lemma lem:unfm-domains (Các miền có biên tốt) {lean="none: chứng minh dựng một dãy vét cạn mặt bằng các miền có biên là các đĩa tọa độ, một cách dựng bằng phủ mà Mathlib không có"}
 Cho $X$ là một mặt Riemann không compact và $K \subset X$ là một tập compact. Có một tập mở liên thông $\Omega \supseteq K$ có bao đóng compact và các đĩa tọa độ đóng $B_1, \dots, B_k$ không giao $\Omega$, sao cho $\varnothing \neq \partial \Omega \subseteq \partial B_1 \cup \dots \cup \partial B_k$.
 :::
 
@@ -53,7 +53,7 @@ Phủ $K$ bằng hữu hạn đĩa tọa độ đóng và nối chúng bằng c�
 Bao đóng của nó compact. Vì $X$ liên thông và không compact nên $\Omega \neq X$ có một điểm biên. Cho $x \in \partial \Omega$. Không có điểm nào của $\Omega$ nằm trong tập mở $\operatorname{int} B_i$, nên $x \notin \operatorname{int} B_i$ với mỗi $i$. Vậy $x \notin \partial V$, và $x \in V$. Nếu $x \in O$ thì thành phần liên thông của $O$ chứa $x$ là tập mở và giao $\Omega$, nên nó chính là $\Omega$, điều này sai vì $x \notin \Omega$. Vậy $x \in B_i \setminus \operatorname{int} B_i$ với một $i$ nào đó.
 :::
 
-::: lemma lem:unfm-potential (Thế vị của một đĩa)
+::: lemma lem:unfm-potential (Thế vị của một đĩa) {lean="none: chứng minh dùng phương pháp Perron và dãy vét cạn bằng các miền tốt, mà Mathlib không có"}
 Cho $X$, $D$ và $R$ như trên, và cho $\Omega$ như trong @lem:unfm-domains với một tập compact chứa $\{ |z| \leq R \}$. Có đúng một hàm liên tục $\omega_\Omega$ trên $\bar{\Omega} \setminus \operatorname{int} D$ điều hòa trên $\Omega \setminus D$, bằng $1$ trên $\partial D$ và bằng $0$ trên $\partial \Omega$. Trên $\Omega \setminus D$, các giá trị của nó nằm giữa $0$ và $1$. Nếu $\Omega'$ là một tập thứ hai như vậy và $\Omega \subseteq \Omega'$ thì $\omega_\Omega \leq \omega_{\Omega'}$ trên $\Omega \setminus D$.
 :::
 
@@ -85,7 +85,7 @@ Chứng minh của @thm:unfm-perron và của nguyên lý so sánh không dùng 
 
 Phương pháp này cũng là một thuật toán. Lấy một lưới các hình vuông phủ một miền phẳng bị chặn, với giá trị $0$ tại các điểm ngoài. Với hàm Green có cực điểm tại một điểm lưới $c$, ta muốn một hàm $g$ mà tại mỗi điểm trong khác $c$, giá trị của nó bằng trung bình của bốn điểm lân cận. Quanh một cực điểm dạng $- \log |z|$, thông lượng qua một đường cong đóng bằng $2 \pi$, nên trên lưới, bốn hiệu $g(c) - g(\text{điểm lân cận})$ phải có tổng bằng $2 \pi$. Tức là $g(c)$ bằng trung bình của các điểm lân cận cộng $\frac{\pi}{2}$.
 
-::: algorithm alg:unfm-discrete-perron (Phương pháp Perron rời rạc cho hàm Green)
+::: algorithm alg:unfm-discrete-perron (Phương pháp Perron rời rạc cho hàm Green) {lean="none: chứng minh rằng phép lặp trên lưới hội tụ tới hàm Green cần một nguyên lý cực đại rời rạc, mà Mathlib không có"}
 Đầu vào: một số chẵn $n$, một phép thử cho biết những điểm nào của hình vuông $[-1, 1]^2$ thuộc miền, và một dung sai. Miền chứa $0$. Một điểm lưới là điểm trong nếu nó thuộc miền và không nằm trên cạnh của hình vuông. Đầu ra: các giá trị xấp xỉ của hàm Green với cực điểm $0$ tại các điểm của lưới có bước $2/n$, và số lượt quét.
 
 1. Bắt đầu với giá trị $0$ tại mỗi điểm.
