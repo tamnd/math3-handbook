@@ -27,9 +27,7 @@ $$ M_2 \le M_1^{1 - \lambda} M_3^\lambda , \qquad \lambda = \frac{\log(r_2 / r_1
 :::
 
 ::: proof
-We may suppose that $a = 0$ and that $f$ is not the zero function. Let $p$ and $q > 0$ be integers. The function $z^p f(z)^q$ is holomorphic for $r_1 \le |z| \le r_3$, and it takes its largest modulus on the boundary (@cor:cif-maximum-boundary). On the circle $|z| = r_j$ the largest modulus is $r_j^p M_j^q$. With $\alpha = \frac pq$ this gives
-$$ r_2^\alpha M_2 \le \max( r_1^\alpha M_1 , \, r_3^\alpha M_3 ) . $$
-Both sides are continuous in $\alpha$, so this holds for every real $\alpha$. Choose $\alpha$ with $r_1^\alpha M_1 = r_3^\alpha M_3$. Then $\big( \frac{r_3}{r_1} \big)^\alpha = \frac{M_1}{M_3}$, and $M_2 \le M_1 \big( \frac{r_2}{r_1} \big)^{-\alpha} = M_1 \big( \frac{r_3}{r_1} \big)^{-\alpha\lambda} = M_1^{1 - \lambda} M_3^\lambda$.
+We may suppose that $a = 0$ and that $f$ is not the zero function. Let $p$ and $q > 0$ be integers. The function $z^p f(z)^q$ is holomorphic for $r_1 \le |z| \le r_3$, and it takes its largest modulus on the boundary (@cor:cif-maximum-boundary). On the circle $|z| = r_j$ the largest modulus is $r_j^p M_j^q$. With $\alpha = \frac pq$ this gives $r_2^\alpha M_2 \le \max( r_1^\alpha M_1 , \, r_3^\alpha M_3 )$. Both sides are continuous in $\alpha$, so this holds for every real $\alpha$. Choose $\alpha$ with $r_1^\alpha M_1 = r_3^\alpha M_3$. Then $\big( \frac{r_3}{r_1} \big)^\alpha = \frac{M_1}{M_3}$, and $M_2 \le M_1 \big( \frac{r_2}{r_1} \big)^{-\alpha} = M_1 \big( \frac{r_3}{r_1} \big)^{-\alpha\lambda} = M_1^{1 - \lambda} M_3^\lambda$.
 :::
 
 Under the Riemann hypothesis $\zeta$ has no zero and no pole for $\sigma > \frac12$, $t > 0$. So $\log \zeta(s)$ has a holomorphic branch there (@cor:cint-log-simply-connected). We take the branch with @eq:ands-log-zeta for $\sigma > 1$.
@@ -52,8 +50,6 @@ For $\sigma > 2$ the left side is less than $\frac12$.
 *Step 4: zeta and its inverse.* Take $\delta \le \frac12 (\sigma_0 - \frac12)$. For large $t$ the bound @eq:anrh-log-zeta is less than $\varepsilon \log t$, and so are $\log |\zeta|$ and $-\log |\zeta|$. In a bounded range of $t$ both functions are bounded. For $t < 0$ use $\zeta(\bar s) = \overline{\zeta(s)}$.
 :::
 
-The bound of Step 1 alone gives only some fixed power of $t$ for $\frac1\zeta$.
-
 ## The Möbius function
 
 ::: theorem thm:anrh-mobius (Littlewood)
@@ -69,7 +65,7 @@ $$ M(x) = \frac{1}{2\pi i} \int_{b - ix}^{b + ix} \frac{x^s}{s \, \zeta(s)} \, d
 Under the hypothesis the function inside is holomorphic for $\sigma > \frac12$, since $\frac1\zeta$ has a zero at $s = 1$. Move the path to $\sigma = \frac12 + \varepsilon$. By @lem:anrh-log-zeta $\frac{1}{\zeta(s)} = O_\varepsilon(1 + |t|^\varepsilon)$ on the new path and between the two. The horizontal sides give $O_\varepsilon(x^\varepsilon)$. The new vertical side gives $O_\varepsilon( x^{1/2 + \varepsilon} ( 1 + \int_1^x t^{\varepsilon - 1} dt ) ) = O_\varepsilon(x^{1/2 + 2\varepsilon})$. This is @eq:anrh-mobius with $2\varepsilon$ in place of $\varepsilon$.
 :::
 
-In 1912 Littlewood found the hard direction [@littlewood1912]. No table of $M(x)$ can decide the question. A zero with $\beta_\rho = 0.6$ and a large height would add a wave of the size $x^{0.6}$ with a small factor, visible only for huge $x$.
+In 1912 Littlewood found the hard direction [@littlewood1912].
 
 ## Primes and the least common multiple
 
@@ -94,7 +90,7 @@ We subtract. Then $\theta(x) - x + 2 = E(x) \log x - \int_2^x \frac{E(u)}{u} \, 
 
 Let $\sigma(n)$ be the sum of the divisors of $n$, and let $H_n = \sum_{k \le n} \frac1k$. In 1984 Robin proved that the Riemann hypothesis holds if and only if
 $$ \sigma(n) < e^\gamma \, n \log\log n \qquad \text{for all } n > 5040 $$ {#eq:anrh-robin}
-[@robin1984]. The inequality is strict, and the range matters. Up to $10^6$ it fails for 26 numbers $n \ge 3$, and the last ones are 2520 and 5040.
+[@robin1984]. Up to $10^6$ it fails for 26 numbers $n \ge 3$, and the last ones are 2520 and 5040.
 
 ::: example ex:anrh-robin (The last exception)
 We have $5040 = 2^4 \cdot 3^2 \cdot 5 \cdot 7$ and $\sigma(5040) = 31 \cdot 13 \cdot 6 \cdot 8 = 19344$. The right side of @eq:anrh-robin is only 19237.1.
@@ -108,7 +104,7 @@ and then equality holds only for $n = 1$ [@lagarias2002]. There is no exception 
 
 Mertens conjectured that $|M(x)| < \sqrt x$ for all $x > 1$. By @thm:anrh-mobius this would imply the Riemann hypothesis. But in 1985 Odlyzko and te Riele proved that it is false:
 $$ \limsup_{x \to \infty} \frac{M(x)}{\sqrt x} > 1.06 , \qquad \liminf_{x \to \infty} \frac{M(x)}{\sqrt x} < -1.009 $$ {#eq:anrh-mertens-false}
-[@odlyzkoteriele1985]. Their proof gives no explicit $x$ with $|M(x)| \ge \sqrt x$. For $1000 \le n \le 10^6$ the largest quotient $\frac{|M(n)|}{\sqrt n}$ is only 0.4722. So a table is weak evidence for a statement about all $x$.
+[@odlyzkoteriele1985]. Their proof gives no explicit $x$ with $|M(x)| \ge \sqrt x$.
 
 ::: check chk:anrh-equivalents
 1. Why does $M(x) = O(\sqrt x)$ imply that all zeros on the line are simple? Look at $\frac{1}{s \, \zeta(s)} = \int_1^\infty M(x) x^{-s - 1} dx$ near a zero.

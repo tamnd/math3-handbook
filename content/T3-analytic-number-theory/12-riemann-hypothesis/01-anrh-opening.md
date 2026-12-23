@@ -14,7 +14,7 @@ A simple zero on the line cannot leave the line when we change the function a li
 
 In Chapter 7 we counted the 649 zeros with $0 < \gamma_\rho \le 1000$, and we found 649 sign changes of $Z$. So the hypothesis is true up to the height 1000. The same plan works for every height. In 2021 Platt and Trudgian published the current record: the hypothesis is true for all $|\gamma_\rho| \le 3 \cdot 10^{12}$ [@platttrudgian2021]. Such a computation is a proof for the zeros up to $T$. It could also disprove the hypothesis. But it cannot prove it, because there are infinitely many zeros (@cor:anzf-infinitely-many).
 
-Are the known zeros good evidence? A failure would be likely only where the function $S(T)$ of @def:anxf-argument is large. Up to $T = 1000$ we found $|S(T)| < 1.18$, and $S(T)$ grows so slowly that we have seen only its first values. The conjecture of Mertens in the next section was also true in all tables, and it is false.
+Are the known zeros good evidence? A failure is more likely where the function $S(T)$ of @def:anxf-argument is large. It grows very slowly, so we have seen only its first values. The conjecture of Mertens in the next section was also true in all tables, and it is false.
 
 ## What this chapter proves
 
@@ -36,8 +36,6 @@ The table separates what we prove from what we only state. Each stated result ha
 | Turing's method, with a bound for the integral of $S(t)$ | proved | 12.7 |
 | The least nonresidue modulo $p$ is $O(\log^2 p)$ under the generalized hypothesis (Ankeny) | proved | 12.8 |
 | Bach's constants, Miller's test, pair correlation, the constant of de Bruijn and Newman | stated | 12.8 |
-
-No result in this list comes close to the hypothesis itself.
 
 ::: check chk:anrh-opening
 1. Suppose that $0.6 + 100i$ were a zero. Which other zeros would follow?

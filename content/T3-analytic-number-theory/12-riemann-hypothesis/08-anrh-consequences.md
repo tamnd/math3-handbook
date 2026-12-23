@@ -2,7 +2,7 @@
 title: Two consequences, and more
 ---
 
-Strong bounds follow from the hypothesis in problems that do not mention zeros. We prove one example in full. The other results are stated with their sources.
+The hypothesis gives strong bounds in problems that do not mention zeros. We prove one example, and we state the others with their sources.
 
 ## The least nonresidue
 
@@ -17,13 +17,11 @@ where $C$ is an absolute constant.
 ::: proof
 Let $y \ge 2$, and suppose that $\chi(\ell) = 1$ for all primes $\ell \le y$ with $\ell \nmid q$. Fix a weight $w \ge 0$ of class $C^2$ that is 0 outside $[\frac12, 1]$, with $W(1) = \int w(u) \, du = 1$. We compute the sum $\sum_n \chi(n) \Lambda(n) \, w(\frac ny)$ in two ways.
 
-*Step 1: with primes.* We have $\chi(n) = 1$ for all prime powers $n \le y$ that are prime to $q$. The powers of the primes that divide $q$ contribute $O(\log q \log y)$ as in @eq:anxf-imprimitive. By the prime number theorem the sum is
-$$ \sum_n \Lambda(n) \, w\Big( \frac ny \Big) + O(\log q \log y) = y + o(y) + O(\log q \log y) \qquad (y \to \infty) . $$
+*Step 1: with primes.* We have $\chi(n) = 1$ for all prime powers $n \le y$ that are prime to $q$. The powers of the primes that divide $q$ contribute $O(\log q \log y)$ as in @eq:anxf-imprimitive. So by the prime number theorem the sum is $y + o(y) + O(\log q \log y)$ for $y \to \infty$.
 
 *Step 2: with zeros.* Let $\chi^*$ be the primitive character that induces $\chi$. It has the same zeros for $0 < \sigma < 1$, and replacing $\chi$ by $\chi^*$ costs $O(\log q \log y)$. The Mellin transform of $w(\frac uy)$ is $y^s W(s)$. By @eq:anxf-smooth-perron the sum for $\chi^*$ is
 $$ - \frac{1}{2\pi i} \int_{2 - i\infty}^{2 + i\infty} \frac{L'}{L}(s, \chi^*) \, W(s) \, y^s \, ds . $$
-We move the line to $\sigma = -\frac12$, as in the proof of @thm:anxf-smooth. There is no pole at $1$. The zeros in the strip give $-\sum_\rho W(\rho) y^\rho$, and a possible zero at $0$ gives $O(1)$. On the new line $\frac{L'}{L}(s, \chi^*) = O(\log q(|t| + 2))$ by @eq:anxf-unit-interval-l and @eq:anxf-local-sum-l. Since $W(s) = O(\frac{1}{1 + t^2})$ there and on the critical line, the integral is $O(y^{-1/2} \log q)$. All $\rho$ have the real part $\frac12$, so
-$$ \Big| \sum_\rho W(\rho) y^\rho \Big| = O\Big( \sqrt y \sum_\rho \frac{1}{1 + \gamma_\rho^2} \Big) = O(\sqrt y \log q) . $$
+We move the line to $\sigma = -\frac12$, as in the proof of @thm:anxf-smooth. There is no pole at $1$. The zeros in the strip give $-\sum_\rho W(\rho) y^\rho$, and a possible zero at $0$ gives $O(1)$. On the new line $\frac{L'}{L}(s, \chi^*) = O(\log q(|t| + 2))$ by @eq:anxf-unit-interval-l and @eq:anxf-local-sum-l. Since $W(s) = O(\frac{1}{1 + t^2})$ there and on the critical line, the integral is $O(y^{-1/2} \log q)$. All $\rho$ have the real part $\frac12$, so $\sum_\rho W(\rho) y^\rho = O\big( \sqrt y \sum_\rho \frac{1}{1 + \gamma_\rho^2} \big) = O(\sqrt y \log q)$.
 
 *Step 3: comparison.* Together $y + o(y) = O(\sqrt y \log q + \log q \log y) = O(\sqrt y \log q)$. So there is an absolute $y_0$ with $\sqrt y = O(\log q)$ for $y \ge y_0$. This means $y = O(\log^2 q)$, and it holds for $y < y_0$ too, because $q \ge 3$. If $y = C \log^2 q$ with a large $C$, there is a contradiction.
 :::
@@ -38,7 +36,7 @@ If the generalized Riemann hypothesis holds, then the least quadratic nonresidue
 Take $\chi(n) = \big( \frac np \big)$ and $q = p$. The prime $\ell$ of the theorem has $\chi(\ell) = -1$.
 :::
 
-The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$, and the quotient is $0.3413$. The largest $n_p$ in this range is 43, for $p = 366\,791$. Without a hypothesis we know only that exceptions to a bound $p^\varepsilon$ are rare (@thm:anls-linnik).
+The least nonresidue is always a prime, because a product of residues is a residue. Let $n_p$ be this prime. Among the primes $100 < p \le 10^6$ the quotient $\frac{n_p}{\log^2 p}$ is largest for $p = 479$. There $n_p = 13$, and the quotient is $0.3413$. Without a hypothesis we know only that exceptions to a bound $p^\varepsilon$ are rare (@thm:anls-linnik).
 
 - *Constants.* Ankeny proved his theorem in 1952 [@ankeny1952]. In 1990 Bach made it explicit under the generalized Riemann hypothesis [@bach1990]: every proper subgroup of $(\mathbb{Z}/q\mathbb{Z})^\times$ misses a prime $\ell < 2 \log^2 q$, and one with $\ell \nmid q$ and $\ell < 3 \log^2 q$. In 2015 Lamzouri, Li and Soundararajan had $n_p < \log^2 p$ for all primes $p \ge 5$ [@lamzourietal2015].
 - *Miller's test.* If $n$ is odd and composite, the bases for which $n$ passes the [[miller-rabin-test|Miller-Rabin test]] lie in a proper subgroup modulo $n$. By Bach's theorem some base $b < 2 \log^2 n$ then proves that $n$ is composite. So the generalized hypothesis for the characters modulo $n$ gives a test without chance in polynomial time [@miller1976].
@@ -47,11 +45,9 @@ The least nonresidue is always a prime, because a product of residues is a resid
 
 For $\alpha \in \mathbb{R}$ let
 $$ F(\alpha, T) = \Big( \frac{T}{2\pi} \log T \Big)^{-1} \sum_{0 < \gamma, \gamma' \le T} T^{i\alpha(\gamma - \gamma')} \, \frac{4}{4 + (\gamma - \gamma')^2} . $$ {#eq:anrh-pair}
-Montgomery proved in 1973, under the Riemann hypothesis, that for each fixed $\alpha$ with $0 < |\alpha| < 1$
-$$ F(\alpha, T) \to |\alpha| \qquad (T \to \infty) $$
-[@montgomery1973]. This theorem says something about $\sum r\big( (\gamma - \gamma') \frac{\log T}{2\pi} \big)$ only if the Fourier transform of $r$ is 0 outside $(-1, 1)$. His *conjecture* is a different statement: $F(\alpha, T) \to 1$ for $|\alpha| \ge 1$. It would imply that the differences of the normalized heights have the density
+Montgomery proved in 1973, under the Riemann hypothesis, that for each fixed $\alpha$ with $0 < |\alpha| < 1$ we have $F(\alpha, T) \to |\alpha|$ as $T \to \infty$ [@montgomery1973]. This theorem says something about $\sum r\big( (\gamma - \gamma') \frac{\log T}{2\pi} \big)$ only if the Fourier transform of $r$ is 0 outside $(-1, 1)$. His *conjecture* is a different statement: $F(\alpha, T) \to 1$ for $|\alpha| \ge 1$. It would imply that the differences of the normalized heights have the density
 $$ 1 - \Big( \frac{\sin \pi u}{\pi u} \Big)^2 . $$ {#eq:anrh-pair-density}
-The same density belongs to the eigenvalues of large random Hermitian matrices. Odlyzko's computations agree with it well [@odlyzko1987]. The conjecture is open, even if we assume the Riemann hypothesis.
+The same density belongs to the eigenvalues of large random Hermitian matrices. Odlyzko's computations agree with it well [@odlyzko1987].
 
 ## A constant that would have to be zero
 

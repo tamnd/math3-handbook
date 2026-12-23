@@ -40,8 +40,7 @@ Let $T \ge 2$. All constants are absolute.
 
 *Step 2: Z as a holomorphic function.* For $t > 0$ let
 $$ \Phi(s) = \exp\Big( -\tfrac12 \big( s - \tfrac12 \big) \log \pi - \tfrac12 \log \Gamma\big( \tfrac{1 - s}{2} \big) + \tfrac12 \log \Gamma\big( \tfrac s2 \big) \Big) $$
-with the branch of $\log \Gamma$ in @thm:anzf-stirling. By @eq:anzf-factor-symmetric $\Phi(s)^{-2} = X(s)$, the factor in $\zeta(s) = X(s) \zeta(1 - s)$. On the critical line the two values of $\log\Gamma$ are conjugate, and $\Phi(\frac12 + it) = e^{i\vartheta(t)}$. So
-$$ \int_T^{2T} Z(t) \, dt = \frac1i \int_{\frac12 + iT}^{\frac12 + 2iT} \Phi(s) \zeta(s) \, ds . $$
+with the branch of $\log \Gamma$ in @thm:anzf-stirling. By @eq:anzf-factor-symmetric $\Phi(s)^{-2} = X(s)$, the factor in $\zeta(s) = X(s) \zeta(1 - s)$. On the critical line the two values of $\log\Gamma$ are conjugate, and $\Phi(\frac12 + it) = e^{i\vartheta(t)}$. So $\int_T^{2T} Z(t) \, dt$ is the integral of $\frac1i \Phi(s) \zeta(s)$ from $\frac12 + iT$ to $\frac12 + 2iT$.
 
 *Step 3: the path moves to $\sigma = \frac54$.* By @prop:anzf-factor-size $|\Phi(s)| = O(t^{\frac12(\sigma - \frac12)})$ for $\frac12 \le \sigma \le \frac54$. Together with $\zeta(s) = O_\varepsilon(t^{\frac12(1 - \sigma) + \varepsilon})$ for $\sigma \le 1$ and $O(\log t)$ for $\sigma \ge 1$, the horizontal sides give $O_\varepsilon(T^{\frac38 + \varepsilon})$. Stirling's formula gives on the new line
 $$ \Phi\big( \tfrac54 + it \big) = e^{-\pi i/8} \Big( \frac{t}{2\pi} \Big)^{3/8} e^{\frac{it}{2} \log \frac{t}{2\pi e}} \Big( 1 + O\Big( \frac1t \Big) \Big) . $$ {#eq:anrh-phi}

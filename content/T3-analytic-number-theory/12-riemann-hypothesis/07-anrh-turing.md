@@ -2,9 +2,7 @@
 title: Checking zeros up to a height
 ---
 
-A program finds 649 sign changes of $Z(t)$ up to the height 1 000. How do we prove that there are no other zeros? By @thm:anxf-riemann-von-mangoldt we must know the integer
-$$ N(T) = 1 + \frac{\vartheta(T)}{\pi} + S(T) . $$
-In Section 7.9 we followed the argument of $\zeta$ along a path. Turing found a method that needs only signs of $Z(t)$, because the mean of $S(t)$ is small [@turing1953].
+A program finds 649 sign changes of $Z(t)$ up to the height 1 000. How do we prove that there are no other zeros? By @thm:anxf-riemann-von-mangoldt we must know the integer $N(T) = 1 + \frac{\vartheta(T)}{\pi} + S(T)$. In Section 7.9 we followed the argument of $\zeta$ along a path. Turing found a method that needs only signs of $Z(t)$, because the mean of $S(t)$ is small [@turing1953].
 
 ## Gram points
 
@@ -15,7 +13,7 @@ The function $\vartheta$ is increasing for $t \ge 7$. For $n \ge -1$ the [[gram-
 | $g_n$ | 17.8456 | 23.1703 | 280.8024 | 282.4547 | 284.1045 | 285.7517 |
 | $Z(g_n)$ | 2.3402 | $-1.4574$ | $-7.0032$ | $-0.0276$ | $-1.4283$ | 1.9804 |
 
-At $g_{126}$ the sign should be positive, but the zero has moved a little beyond the Gram point (@fig:anrh-gram). Among the Gram points $g_0, \dots, g_{647}$ below 1 000 there are 22 failures.
+At $g_{126}$ the sign should be positive, but the zero has moved a little beyond the Gram point (@fig:anrh-gram).
 
 ::: figure fig:anrh-gram {fig=t3-anrh-gram width=0.95}
 The function $Z(t)$ with its zeros (circles) and Gram points (vertical dashed lines). There is no zero between $g_{125}$ and $g_{126}$, and there are two between $g_{126}$ and $g_{127}$.

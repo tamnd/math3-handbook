@@ -6,7 +6,7 @@ For $\frac12 \le \sigma \le 1$ and $T > 0$ let $N(\sigma, T)$ be the number of z
 
 ## Littlewood's lemma
 
-The argument principle counts all zeros of a rectangle in the same way. In the next formula a zero counts with its distance from the left side.
+In the next formula each zero counts with its distance from the left side of a rectangle.
 
 Let $f$ be holomorphic on an open set that contains the rectangle $a \le \sigma \le b$, $T_1 \le t \le T_2$, and let $f$ have no zeros on the side $\sigma = b$ and on the two horizontal sides. Choose $\log f$ continuously on the side $\sigma = b$. For each height $t$ without a zero, continue it along the horizontal segment from $b + it$ to the left. This defines $\log f = \log |f| + i \arg f$ on the rectangle, except on the cuts to the left of the zeros (@fig:anrh-littlewood).
 
@@ -89,7 +89,7 @@ The [[density-hypothesis|**density hypothesis**]] says: for every $\varepsilon >
 $$ N(\sigma, T) = O_\varepsilon\big( T^{2(1 - \sigma) + \varepsilon} \big) . $$ {#eq:anrh-density-hypothesis}
 :::
 
-The Riemann hypothesis implies it, since then $N(\sigma, T) = 0$ for $\sigma > \frac12$. For $\sigma \ge \frac56$ it is known, because there Huxley's $A(\sigma)$ is at most 2. For primes in short intervals it is as good as the Riemann hypothesis, as the next section shows.
+The Riemann hypothesis implies it, since then $N(\sigma, T) = 0$ for $\sigma > \frac12$. For $\sigma \ge \frac56$ it is known, because there Huxley's $A(\sigma)$ is at most 2.
 
 ::: check chk:anrh-density
 1. For $f(s) = s - \rho$ with $\rho = 0.8 + 5i$, $a = \frac12$ and $b = 2$, find the left side of @eq:anrh-littlewood on the heights from 0 to 10.

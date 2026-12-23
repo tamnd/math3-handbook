@@ -20,8 +20,7 @@ The error is $O(x^{1 - a} \log^2 x) = o(h)$, because $1 - a < \theta$. Each quot
 
 *Step 2: the density of the zeros.* The zeros with $\beta_\rho \le \frac12$ contribute $O(T \log T \cdot x^{-1/2}) = o(1)$. For the others write $x^{\beta - 1} = x^{-1/2} + \log x \int_{1/2}^\beta x^{u - 1} \, du$. By @eq:anex-littlewood all $\beta_\rho$ are less than $1 - \eta$ with $\eta = c \, \frac{\log\log T}{\log T}$. Hence
 $$ \sum_{|\gamma_\rho| \le T, \ \beta_\rho > 1/2} x^{\beta_\rho - 1} \le 2 N(\tfrac12, T) \, x^{-1/2} + 2 \log x \int_{1/2}^{1 - \eta} N(u, T) \, x^{u - 1} \, du . $$
-The first term is $o(1)$. In the integral use @thm:anrh-density with $4u(1 - u) \le 4(1 - u)$:
-$$ N(u, T) \, x^{u - 1} = O\big( x^{-(1 - 4a)(1 - u)} \log^6 T \big) . $$
+The first term is $o(1)$. In the integral use @thm:anrh-density with $4u(1 - u) \le 4(1 - u)$: we get $N(u, T) \, x^{u - 1} = O( x^{-(1 - 4a)(1 - u)} \log^6 T )$.
 
 *Step 3: the zero-free region.* The second term is therefore
 $$ O\Big( \frac{\log^6 T}{1 - 4a} \, x^{-(1 - 4a)\eta} \Big) = O_a\big( (\log T)^{6 - (1 - 4a) c/a} \big) , $$ {#eq:anrh-hoheisel-balance}
@@ -31,8 +30,6 @@ because $x^{\eta} = T^{\eta/a} = (\log T)^{c/a}$. The exponent is negative: $6a 
 :::
 
 The factor $\log\log T$ in Littlewood's region is necessary here: with $\eta = \frac{c}{\log T}$ the power of $x$ in @eq:anrh-hoheisel-balance is only a constant. Our proofs give no number for $c$, but every admissible $c$ gives a $\theta$ by @eq:anrh-hoheisel-exponent. Hoheisel had $\theta > 1 - \frac{1}{33\,000}$.
-
-If the region is wider, the logarithms do no harm, and only the density counts.
 
 ::: corollary cor:anrh-three-quarters (The exponent 3/4)
 Assume the zero-free region @eq:anzr-vinogradov-korobov of Vinogradov and Korobov, which this volume states without proof. Then @eq:anrh-hoheisel holds for every fixed $\theta$ with $\frac34 < \theta < 1$. In particular, for consecutive primes $p_n < p_{n+1}$ we have $p_{n+1} - p_n = O_\theta(p_n^\theta)$.
@@ -58,7 +55,7 @@ The last three columns are for $x = 10^8$ and $h$ at the exponent itself: the nu
 The exponents $\theta$ of the table and their years. The dashed line at $\frac12$ is what the Riemann hypothesis gives.
 :::
 
-If we ask only for one prime, sieve methods help. Baker, Harman and Pintz proved in 2001 that there are primes in $[x - x^{0.525}, x]$ for all large $x$ [@bakerharmanpintz2001]. Computed gaps are much smaller: up to $10^6$ the largest one is 114, after the prime $492\,113$.
+If we ask only for one prime, sieve methods help. Baker, Harman and Pintz proved in 2001 that there are primes in $[x - x^{0.525}, x]$ for all large $x$ [@bakerharmanpintz2001].
 
 ::: check chk:anrh-short
 1. Where does the proof use a zero-free region, and why is the density estimate not enough?

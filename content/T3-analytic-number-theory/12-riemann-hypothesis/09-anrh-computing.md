@@ -53,7 +53,7 @@ The program finds 649 zeros up to 1 000. A point between each two neighbors has 
 
 The first interval is too short. With $x_m = 1010$ we have $U < 650$. By @alg:anrh-turing exactly 649 zeros have $0 < \gamma_\rho \le 1000$. They all lie on the critical line, and they are simple. The command `go test ./T3/critical/ -args -long` runs these checks and those for the other tables of the chapter. It took 34 seconds on a server with 6 cores.
 
-The signs come with a bound for the error of the Euler-Maclaurin formula. The rounding of the floating-point numbers is estimated, but it is not proved. Interval arithmetic would remove this gap.
+The signs come with a bound for the error of the Euler-Maclaurin formula. The rounding of the floating-point numbers is estimated, but it is not proved.
 
 ## Spacings
 

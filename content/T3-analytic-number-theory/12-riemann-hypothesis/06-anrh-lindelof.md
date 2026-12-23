@@ -13,9 +13,7 @@ $$ \mu_\zeta(\sigma) = \inf \{ A \in \mathbb{R} : \zeta(\sigma + it) = O(t^A) \t
 The Lindelöf hypothesis says that $\mu_\zeta(\frac12) = 0$.
 
 ::: proposition prop:anrh-growth-exponent (The growth exponent)
-The function $\mu_\zeta$ is convex, continuous and never negative. It has the values
-$$ \mu_\zeta(\sigma) = 0 \quad (\sigma \ge 1) , \qquad \mu_\zeta(\sigma) = \tfrac12 - \sigma \quad (\sigma \le 0) , $$
-and $\mu_\zeta(\sigma) = \frac12 - \sigma + \mu_\zeta(1 - \sigma)$ for all $\sigma$.
+The function $\mu_\zeta$ is convex, continuous and never negative. It is $0$ for $\sigma \ge 1$ and $\frac12 - \sigma$ for $\sigma \le 0$. For all $\sigma$ we have $\mu_\zeta(\sigma) = \frac12 - \sigma + \mu_\zeta(1 - \sigma)$.
 :::
 
 ::: proof
