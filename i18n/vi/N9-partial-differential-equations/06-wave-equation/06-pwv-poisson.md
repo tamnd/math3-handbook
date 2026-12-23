@@ -1,7 +1,7 @@
 ---
 title: "Hai chiều"
 source: content/N9-partial-differential-equations/06-wave-equation/06-pwv-poisson.md
-source_hash: "30f02a55"
+source_hash: "ba642576"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một hàm trên $\mathbb{R}^2$ cũng là một hàm trên $\mathbb{R}^3$ không phụ thuộc vào biến thứ ba. Điều đó cũng đúng với các nghiệm của phương trình sóng. Hadamard gọi việc chuyển từ một công thức trong $n + 1$ chiều sang một công thức trong $n$ chiều là **phương pháp hạ chiều** [@hadamard1923]. Ta áp dụng nó cho công thức Kirchhoff. Khi đó mặt cầu $\partial B(x, t)$ trong $\mathbb{R}^3$ nằm phía trên hình tròn $B(x, t)$ trong $\mathbb{R}^2$, như trong @fig:pwv-descent, và một tích phân trên mặt cầu trở thành một tích phân trên hình tròn.
 
-::: theorem thm:pwv-poisson (Công thức Poisson trong hai chiều)
+::: theorem thm:pwv-poisson (Công thức Poisson trong hai chiều) {lean="none: needs Kirchhoff's formula and the method of descent, which Mathlib does not have"}
 Cho $g \in C^3(\mathbb{R}^2)$ và $h \in C^2(\mathbb{R}^2)$. Có đúng một hàm $u$ lớp $C^2$ trên $\mathbb{R}^2 \times [0, \infty)$ với $u_{tt} = \Delta u$, $u(x, 0) = g(x)$ và $u_t(x, 0) = h(x)$. Khi $t > 0$, hàm đó là
 $$ u(x, t) = \frac{1}{2\pi} \frac{\partial}{\partial t} \int_{B(x, t)} \frac{g(y)}{\sqrt{t^2 - |y - x|^2}} \, dy + \frac{1}{2\pi} \int_{B(x, t)} \frac{h(y)}{\sqrt{t^2 - |y - x|^2}} \, dy . $$ {#eq:pwv-poisson}
 Một dạng khác, không có đạo hàm theo $t$, là
@@ -39,7 +39,7 @@ Hình tròn $B(x, t)$ trong mặt phẳng và nửa trên của mặt cầu phí
 
 Hai công thức khác nhau ở một điểm. Trong $\mathbb{R}^3$, tích phân lấy trên một mặt cầu, còn trong $\mathbb{R}^2$, tích phân lấy trên cả hình tròn. **Nguyên lý Huygens** là khẳng định rằng $u(x, t)$ chỉ phụ thuộc vào các giá trị của $g$, $\nabla g$ và $h$ tại những điểm cách $x$ đúng một khoảng $ct$.
 
-::: proposition prop:pwv-huygens (Nguyên lý Huygens và tốc độ hữu hạn)
+::: proposition prop:pwv-huygens (Nguyên lý Huygens và tốc độ hữu hạn) {lean="none: needs Kirchhoff's and Poisson's formulas for the wave equation, which Mathlib does not have"}
 Cho $c = 1$, và cho $u$ là nghiệm lớp $C^2$ ứng với dữ kiện $g$ lớp $C^3$ và $h$ lớp $C^2$.
 
 1. Trong $\mathbb{R}^3$, cho $t > 0$. Nếu $g$ và $h$ bằng $0$ trên một tập mở chứa mặt cầu $\partial B(x, t)$ thì $u(x, t) = 0$. Đặc biệt, nếu $g$ và $h$ bằng $0$ bên ngoài $B(0, a)$ thì $u(x, t) = 0$ khi $t \ge |x| + a$ và khi $0 \le t \le |x| - a$.

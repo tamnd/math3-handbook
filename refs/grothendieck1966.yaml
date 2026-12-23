@@ -1,0 +1,12 @@
+key: grothendieck1966
+type: article
+authors: [Alexander Grothendieck]
+title: "Éléments de géométrie algébrique IV : Étude locale des schémas et des morphismes de schémas, troisième partie"
+journal: Publications Mathématiques de l'IHÉS
+volume: 28
+year: 1966
+pages: 5-255
+doi: 10.1007/BF02684343
+url: https://www.numdam.org/item/PMIHES_1966__28__5_0/
+open: true
+note: In French, written with the collaboration of Jean Dieudonné. Theorem 8.10.5 spreads out properties of morphisms, Theorem 8.12.6 is Zariski's main theorem, and Theorem 13.1.3 is the semicontinuity of the fibre dimension.

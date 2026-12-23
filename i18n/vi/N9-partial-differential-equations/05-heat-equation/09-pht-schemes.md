@@ -1,7 +1,7 @@
 ---
 title: "Tính nghiệm"
 source: content/N9-partial-differential-equations/05-heat-equation/09-pht-schemes.md
-source_hash: "e2e08af9"
+source_hash: "0f702c83"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Bước thời gian trở nên tự do nếu sai phân cấp hai được lấy 
 $$ -\lambda U_{j-1}^{k+1} + (1 + 2\lambda) U_j^{k+1} - \lambda U_{j+1}^{k+1} = U_j^k , \qquad 0 < j < N , $$ {#eq:pht-implicit}
 với $U_0^{k+1} = U_N^{k+1} = 0$. Đây là *lược đồ ẩn*. Giờ đây mỗi bước phải giải $N - 1$ phương trình tuyến tính.
 
-::: proposition prop:pht-implicit (Lược đồ ẩn)
+::: proposition prop:pht-implicit (Lược đồ ẩn) {lean="none: needs the invertibility of the tridiagonal matrix of the implicit scheme and the error bound of the scheme, a long computation not done here"}
 Với mọi $\lambda > 0$, hệ phương trình @eq:pht-implicit có đúng một nghiệm, và các phần 1 và 2 của @prop:pht-explicit đúng cho lược đồ ẩn, với cùng chặn @eq:pht-scheme-error.
 :::
 

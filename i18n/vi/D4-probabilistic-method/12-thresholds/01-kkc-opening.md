@@ -1,7 +1,7 @@
 ---
 title: "Một tính chất xuất hiện ở đâu"
 source: content/D4-probabilistic-method/12-thresholds/01-kkc-opening.md
-source_hash: "0c17cf35"
+source_hash: "c880cea1"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Với một họ tăng không tầm thường, đa thức này bằng $0$ tại 
 
 ::: definition def:kkc-critical (Xác suất tới hạn)
 Cho $\mathcal{F}$ là một họ tăng không tầm thường gồm các tập con của một tập hữu hạn $X$. **Xác suất tới hạn** $p_c(\mathcal{F})$ là số $p \in (0, 1)$ duy nhất có $\mu_p(\mathcal{F}) = 1/2$.
+:::
+
+::: lean def:kkc-critical
 :::
 
 Giá trị $1/2$ là một quy ước. Định lý Bollobás và Thomason (@thm:gnp-bollobas-thomason) đúng cho mọi họ tăng, với cùng chứng minh: $\mu_p(\mathcal{F}) \le (\ln 2)/k$ khi $p \le p_c/\omega$, và $\mu_p(\mathcal{F}) \ge 1 - 2^{-k}$ khi $\omega p_c \le p \le 1$, trong đó $k = \lfloor \omega \rfloor$. Vậy với một dãy các họ tăng không tầm thường, chẳng hạn một tính chất đồ thị tăng cho mỗi $n$, xác suất tới hạn là một hàm ngưỡng theo nghĩa của @def:gnp-threshold. Tìm chỗ một tính chất xuất hiện, sai khác một thừa số hằng, chính là ước lượng $p_c$ sai khác một thừa số hằng.

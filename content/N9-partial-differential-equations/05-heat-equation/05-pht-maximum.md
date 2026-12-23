@@ -21,7 +21,7 @@ The top $U \times \{T\}$ belongs to $U_T$: at the last moment the equation still
 The space-time cylinder $U_T$ over the interval $U = (0, 1)$, with $T = 1$. The parabolic boundary $\Gamma_T$ is the thick line: the bottom and the two sides. The open top, dashed, belongs to $U_T$. At a largest value $P$ inside the cylinder $u_t = 0$, and at a largest value $Q$ on the top $u_t \ge 0$.
 :::
 
-::: theorem thm:pht-maximum (Weak maximum principle)
+::: theorem thm:pht-maximum (Weak maximum principle) {lean="none: Mathlib has no weak maximum principle for the heat equation on a cylinder"}
 Let $U$ be bounded and open, and let $u$ be continuous on $\overline{U_T}$. Suppose that $u_t$, $u_{x_i}$ and $u_{x_i x_j}$ exist and are continuous on $U_T$, where $u_t$ on the top $t = T$ is the derivative from the left. If $u_t \le \Delta u$ on $U_T$, then
 $$ \max_{\overline{U_T}} u = \max_{\Gamma_T} u . $$ {#eq:pht-maximum}
 If $u_t \ge \Delta u$, the same holds with the minimum in place of the maximum.
@@ -35,7 +35,7 @@ Let $\varepsilon > 0$ and $v(x, t) = u(x, t) - \varepsilon t$. Then $v_t - \Delt
 So $v$ takes its maximum on $\Gamma_T$. On $\overline{U_T}$ we get $u \le v + \varepsilon T \le \max_{\Gamma_T} v + \varepsilon T \le \max_{\Gamma_T} u + \varepsilon T$. Let $\varepsilon \to 0$. This gives $\le$ in @eq:pht-maximum, and $\ge$ is clear. For the minimum use $-u$.
 :::
 
-::: corollary cor:pht-uniqueness-bounded (Uniqueness and stability on a bounded set)
+::: corollary cor:pht-uniqueness-bounded (Uniqueness and stability on a bounded set) {lean="none: needs the weak maximum principle for the heat equation, which Mathlib does not have"}
 Let $u_1, u_2$ have the regularity of @thm:pht-maximum. Suppose that $\partial_t u_i = \Delta u_i + f_i$ on $U_T$, and that $u_i = g_i$ on $\Gamma_T$, with $|f_1 - f_2| \le F$.
 
 1. $\displaystyle \max_{\overline{U_T}} |u_1 - u_2| \le \max_{\Gamma_T} |g_1 - g_2| + T F$.

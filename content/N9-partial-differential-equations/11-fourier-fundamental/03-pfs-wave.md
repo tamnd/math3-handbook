@@ -19,7 +19,7 @@ $$ \langle W, \varphi \rangle = \int_0^\infty \int_{\mathbb{R}^n} \varphi(x, t) 
 The kernels $W_1$ in the dimensions $1$, $2$ and $3$, against the distance from the origin. For $n = 1$ the density is $\frac12$. For $n = 2$ it is $\frac{1}{2\pi} = 0.159$ at the origin and infinite at the edge. For $n = 3$ there is no density: the mass $1$ lies on the unit sphere, and the arrow stands for it. All three have the total mass $1$.
 :::
 
-::: theorem thm:pfs-wave (The wave kernels in dimensions one, two and three)
+::: theorem thm:pfs-wave (The wave kernels in dimensions one, two and three) {lean="none: Mathlib has no wave kernels as distributions and no surface measures on spheres with their Fourier transform"}
 Let $n \in \{ 1, 2, 3 \}$.
 
 1. For $t > 0$ the measure $W_t$ has the total mass $t$, and $\int e^{-2\pi i x \cdot \xi} \, dW_t(x) = S_t(\xi)$ for all $\xi \in \mathbb{R}^n$.
@@ -65,7 +65,7 @@ a *retarded potential*. If $f = 0$ for $t < 0$, it is @eq:pwv-retarded. Chapter 
 
 ## No other solution without a past
 
-::: proposition prop:pfs-forward (Uniqueness of the forward solution)
+::: proposition prop:pfs-forward (Uniqueness of the forward solution) {lean="none: needs the uniqueness for the wave equation for distributions, which Mathlib does not have"}
 Let $n \in \{ 1, 2, 3 \}$.
 
 1. If $D \in \mathcal{D}'(\mathbb{R}^n \times \mathbb{R})$ satisfies $\Box D = 0$, and $D = 0$ on the open set $\{ t < 0 \}$, then $D = 0$.

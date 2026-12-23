@@ -1,7 +1,7 @@
 ---
 title: "Số nguyên Gauss"
 source: content/A7-commutative-algebra/05-integral-extensions/06-intx-gaussian.md
-source_hash: "ceb04362"
+source_hash: "376b86e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,9 @@ Theo A4, @prop:ufd-gaussian-mod-p, $\mathbb{Z}[i]/(p) \cong \mathbb{F}_p[x]/(x^2
 Với $p = 2$, ta có $x^2 + 1 = (x - 1)^2$, nên iđêan nguyên tố là $(2, i - 1)$. Vì $(1 + i)^2 = 2i$ và $i - 1 = i(1 + i)$, iđêan này là $(1 + i)$, và $(1 + i)^2 = (2)$. Với $p \equiv 3 \pmod 4$, đa thức $x^2 + 1$ không có nghiệm theo A4, @lem:ufd-minus-one-square, nên nó bất khả quy, và vành thương là một trường có $p^2$ phần tử.
 
 Với $p \equiv 1 \pmod 4$, nghiệm $r$ tồn tại theo A4, @lem:ufd-minus-one-square, và $x^2 + 1 = (x - r)(x + r)$ trên $\mathbb{F}_p$. Hai nghiệm khác nhau, vì $p$ lẻ và $r \not\equiv 0$. Tích $\mathfrak{q}_1 \mathfrak{q}_2$ được sinh bởi $p^2$, $p(i + r)$, $p(i - r)$ và $(i - r)(i + r) = -(1 + r^2)$. Mỗi phần tử này là bội của $p$, vì $p$ chia hết $1 + r^2$. Tích đó cũng chứa $p(i + r) - p(i - r) = 2rp$ và $p^2$. Vì $2r$ và $p$ nguyên tố cùng nhau, $1 = 2ru + pv$ với các số nguyên $u$ và $v$ nào đó, nên $p = u \cdot 2rp + v \cdot p^2$ nằm trong $\mathfrak{q}_1 \mathfrak{q}_2$. Do đó $\mathfrak{q}_1 \mathfrak{q}_2 = (p)$.
+:::
+
+::: lean prop:intx-gaussian-fibres
 :::
 
 Với $p = 5$, lấy $r = 2$. Khi đó $\mathfrak{q}_1 = (5, i - 2) = (2 - i)$, vì $5 = (2 - i)(2 + i)$ và $i - 2 = -(2 - i)$. Tương tự, $\mathfrak{q}_2 = (5, i + 2) = (2 + i)$. A4 đã viết $5 = (2 + i)(2 - i)$ thành một tích các phần tử. Ở đây cùng tích đó là $(5) = \mathfrak{q}_1 \mathfrak{q}_2$, một tích các iđêan, và Chương 10 mở rộng điều này cho các vành mà ở đó iđêan phân tích được nhưng phần tử thì không.

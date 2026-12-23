@@ -6,7 +6,7 @@ Let $X$ be a Riemann surface, compact or not. Write $A^1_c(X)$ for the complex v
 
 ## The completion
 
-::: definition def:hodg-square-integrable (Square integrable 1-forms)
+::: definition def:hodg-square-integrable (Square integrable 1-forms) {lean="none: Mathlib has no space of square integrable 1-forms on a surface"}
 The space $L^2(X)$ is the completion of $A^1_c(X)$ in the metric $\| \omega - \eta \|$ (@def:cmpl-completion). Its elements are the **square integrable 1-forms** on $X$.
 :::
 
@@ -30,7 +30,7 @@ $$ \| \omega \|^2 = \sup_\chi \int_X \chi \; \omega \wedge \star \bar\omega \in 
 
 over all smooth $\chi \colon X \to [0, 1]$ with compact support. For $\omega \in A^1_c(X)$ this is the old norm.
 
-::: lemma lem:hodg-embed (Smooth forms of finite norm)
+::: lemma lem:hodg-embed (Smooth forms of finite norm) {lean="none: the statement uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 Let $\omega$ be a smooth $1$-form on $X$ with $\| \omega \| < \infty$. There is exactly one $\xi \in L^2(X)$ with
 
 $$ \langle \xi, \varphi \rangle = \int_X \omega \wedge \star \bar\varphi \qquad \text{for all } \varphi \in A^1_c(X) . $$ {#eq:hodg-represents}
@@ -84,13 +84,13 @@ Completeness is used once, for the limit of $(k_n)$, the step that Riemann's arg
 
 Write $C^\infty_c(X)$ for the smooth functions $f \colon X \to \mathbb{C}$ with compact support.
 
-::: definition def:hodg-exact-closure (The spaces E and E⋆)
+::: definition def:hodg-exact-closure (The spaces E and E⋆) {lean="none: the definition uses the space of square integrable 1-forms on a surface, which Mathlib does not have"}
 The space $E \subseteq L^2(X)$ is the closure of $\{ df : f \in C^\infty_c(X) \}$, and $E^\star$ is the closure of $\{ \star df : f \in C^\infty_c(X) \}$.
 :::
 
 Both are closed subspaces, and $\star E = E^\star$, $\star E^\star = E$. The next formulas say what it means for a smooth form to be orthogonal to them.
 
-::: proposition prop:hodg-orthogonal (Orthogonality)
+::: proposition prop:hodg-orthogonal (Orthogonality) {lean="none: the statement uses closures of spaces of exact forms among the square integrable 1-forms on a surface, which Mathlib does not have"}
 1. $E$ and $E^\star$ are orthogonal.
 2. Let $\omega$ be a smooth $1$-form on an open set $U \subseteq X$, and let $f \in C^\infty_c(U)$. Then
 $$ \int_U \omega \wedge \star \overline{df} = - \int_U \bar f \, d \star \omega , \qquad \int_U \omega \wedge \star \overline{\star df} = - \int_U \bar f \, d\omega . $$ {#eq:hodg-by-parts}

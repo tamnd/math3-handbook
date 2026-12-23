@@ -1,7 +1,7 @@
 ---
 title: "Thớ"
 source: content/A7-commutative-algebra/07-principal-ideal-theorem/08-kpit-fibres.md
-source_hash: "389da546"
+source_hash: "88ab8352"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ $$ \dim B \le \dim A + \dim B/\mathfrak{m}B . $$ {#eq:kpit-fibre}
 Cho $d = \dim A$ và $e = \dim B/\mathfrak{m}B$, cả hai đều hữu hạn theo @cor:kpit-local-finite. Theo @thm:kpit-converse, phần 2, có $x_1, \dots, x_d \in \mathfrak{m}$ với $\operatorname{rad}(x_1, \dots, x_d) = \mathfrak{m}$. Theo @prop:nart-radical-power, $\mathfrak{m}^r \subseteq (x_1, \dots, x_d)$ với một $r$ nào đó. Tương tự, áp dụng cho vành địa phương $B/\mathfrak{m}B$, có $y_1, \dots, y_e \in \mathfrak{n}$ và $t \ge 1$ với $\mathfrak{n}^t \subseteq \mathfrak{m}B + (y_1, \dots, y_e)$. Cho $K$ là iđêan của $B$ sinh bởi các $\varphi(x_i)$ và các $y_j$. Khi đó
 $$ \mathfrak{n}^{tr} \subseteq (\mathfrak{m}B + (y_1, \dots, y_e))^r \subseteq \mathfrak{m}^r B + (y_1, \dots, y_e) \subseteq K . $$
 Vậy $\mathfrak{n}$ là iđêan nguyên tố duy nhất chứa $K$, và $K$ có $d + e$ phần tử sinh. Theo @thm:kpit-height, $\dim B = \operatorname{ht}(\mathfrak{n}) \le d + e$.
+:::
+
+::: lean prop:kpit-fibre-dimension
 :::
 
 ::: example ex:kpit-blow-up (Một thớ quá lớn)

@@ -1,0 +1,11 @@
+key: selberg1950
+type: article
+authors: [Atle Selberg]
+title: An elementary proof of the prime-number theorem for arithmetic progressions
+journal: Canadian Journal of Mathematics
+volume: 2
+year: 1950
+pages: 66-78
+doi: 10.4153/CJM-1950-007-5
+open: true
+note: Proves the prime number theorem for the primes of one class modulo k without complex analysis. The record of Crossref was read.

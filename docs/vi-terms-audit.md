@@ -3719,9 +3719,44 @@ A10 fixed these words from its plan, before its chapters. The words of A6, F6, G
 | thick subcategory; Verdier quotient; homotopy colimit | phạm trù con dày; thương Verdier; đối giới hạn đồng luân |
 | derived category; K-injective complex; hereditary ring | phạm trù dẫn xuất; phức K-nội xạ; vành di truyền |
 | t-structure; heart; perfect complex | t-cấu trúc; tim của t-cấu trúc; phức hoàn hảo |
-| total derived functor; adapted class; derived Hom | hàm tử dẫn xuất toàn phần; lớp thích hợp với một hàm tử; Hom dẫn xuất |
+| total derived functor; adapted class; derived Hom | hàm tử dẫn xuất toàn phần; lớp tương thích với một hàm tử; Hom dẫn xuất |
 | derived tensor product; projection formula | tích tensor dẫn xuất; công thức chiếu |
-| tilting module, complex; derived equivalence; dg enhancement | môđun, phức tilting; tương đương dẫn xuất; bản nâng dg |
+| tilting module, complex; derived equivalence; dg enhancement | môđun, phức nghiêng; tương đương dẫn xuất; nâng cấp dg |
+| tower; inverse system; transition map; direct limit; directed system | tháp; hệ ngược; ánh xạ chuyển tiếp; giới hạn thuận; hệ định hướng |
+| braid of a composite; cone triangle; periodic complex; exact hexagon | bện của một hợp thành; tam giác nón; phức tuần hoàn; lục giác khớp |
+| $n$-torsion part; suspension; sequence of a triple; rotation | phần $n$-xoắn; phép treo; dãy của một bộ ba; phép xoay |
+| minimal resolution; projective cover; finitistic dimension | giải thức tối tiểu; phủ xạ ảnh; chiều finitistic |
+| skyscraper sheaf; soft sheaf; global section; gluing axiom; associated sheaf | bó chọc trời; bó mềm; lát cắt toàn cục; tiên đề dán; bó hóa của tiền bó |
+| perfect ring; semiprimary ring; monomial algebra | vành hoàn chỉnh; vành nửa nguyên sơ; đại số đơn thức |
+| coeffaceable functor; universal delta functor; divisible group | hàm tử đối xóa được; $\delta$-hàm tử phổ dụng; nhóm chia được |
+| exponential sequence; principal logarithm; irreducible space | dãy mũ; logarit chính; không gian bất khả quy |
+| splitting; splice of two sequences; Ext algebra; pushout; pullback | phép chẻ; dãy ghép; đại số Ext; đối tích thớ; tích thớ |
+| regular sequence; Koszul homology; graded Betti numbers; Hilbert series | dãy chính quy; đồng điều Koszul; các số Betti phân bậc; chuỗi Hilbert |
+| twisted cubic; pivot; depth; finite length; invariant factors | đường bậc ba xoắn; phần tử trụ; độ sâu; độ dài hữu hạn; nhân tử bất biến |
+| direct factor conjecture; monomial conjecture; mixed characteristic | giả thuyết hạng tử trực tiếp; giả thuyết đơn thức; đặc số hỗn hợp |
+| normalized cochain; augmentation ideal; norm element | đối xích chuẩn hóa; iđêan bổ sung; phần tử chuẩn |
+| trivial module; permutation module; principal crossed homomorphism | môđun tầm thường; môđun hoán vị; đồng cấu chéo chính |
+| cocycle condition; carry; central extension; Schur multiplier | điều kiện đối chu trình; số nhớ; mở rộng tâm; nhân tử Schur |
+| periodic cohomology; Fox derivative; wreath product; end of a group | đối đồng điều tuần hoàn; đạo hàm Fox; tích bện; đầu của nhóm |
+| separably closed field; perfect field; tower of fields; height function | trường đóng tách được; trường hoàn chỉnh; tháp các trường; hàm độ cao |
+| formal deformation; rigid algebra; deformation quantization; associator | biến dạng hình thức; đại số cứng; lượng tử hóa biến dạng; hiệu kết hợp |
+| Wedderburn's principal theorem; enveloping algebra | định lý chính của Wedderburn; đại số bao |
+| layer; bigraded object; total degree; bidegree; derived couple | tầng; vật song phân bậc; bậc toàn phần; song bậc; cặp dẫn xuất |
+| limit page; collapse; first quadrant; half plane; low corner; subquotient | trang giới hạn; suy biến; góc phần tư thứ nhất; nửa mặt phẳng; góc thấp; thương con |
+| to live to page $r$; to survive; conditional convergence | sống đến trang $r$; sống sót; hội tụ có điều kiện |
+| fibration; double cover; multiplicative filtration; adapted basis | thớ hóa; phủ hai lá; bộ lọc nhân tính; cơ sở thích hợp |
+| staircase; exhaustive, complete filtration; internal degree | bậc thang; bộ lọc vét cạn, đầy đủ; bậc trong |
+| balance of a bifunctor; dual numbers; Massey product; triple complex | tính cân bằng; các số đối ngẫu; tích Massey; phức ba |
+| hyperhomology; nerve; refinement of a cover; alternating function | siêu đồng điều; thần kinh của phủ; phép làm mịn; hàm thay phiên |
+| third object of a triangle; filling (TR3); split triangle; helix | vật thứ ba của tam giác; cách lấp; tam giác chẻ; đường xoắn ốc |
+| triangulated subcategory; Grothendieck group; Brown representability | phạm trù con tam giác; nhóm Grothendieck; tính biểu diễn được của Brown |
+| stable infinity-category; stable homotopy category; stable model category | $\infty$-phạm trù ổn định; phạm trù đồng luân ổn định; phạm trù mô hình ổn định |
+| truncation triangle; telescope; left, right roof; K-projective complex | tam giác cắt cụt; ống lồng; mái trái, phải; phức K-xạ ảnh |
+| tilted t-structure; torsion pair; perverse sheaf | t-cấu trúc nghiêng; cặp xoắn; bó nghịch |
+| Serre functor; strong generator; line bundle; ample; canonical class | hàm tử Serre; vật sinh mạnh; phân thớ đường thẳng; dồi dào; lớp chính tắc |
+| enhancement; dg category; quasi-equivalence | nâng cấp; phạm trù dg; tựa tương đương |
+| path algebra; matrix unit; indecomposable module; dual complex | đại số đường đi; ma trận đơn vị cơ sở; môđun không phân tích được; phức đối ngẫu |
+| principal block; multiplicity; condensed mathematics; liquid vector space | khối chính; bội; toán học cô đặc; không gian vectơ lỏng |
 
 ### 5.25 Harmonic analysis (N13)
 
@@ -3738,22 +3773,22 @@ N13 fixed these words from its plan, before its chapters. The words of N3, N5, N
 | Riesz-Thorin, Marcinkiewicz, Stein interpolation theorem | định lý nội suy Riesz-Thorin, Marcinkiewicz, Stein |
 | sublinear operator; analytic family of operators | toán tử dưới tuyến tính; họ giải tích các toán tử |
 | decreasing rearrangement; Lorentz space | bản sắp xếp lại giảm; không gian Lorentz |
-| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị cắt cụt; biến đổi Hilbert cực đại |
+| truncated singular integral; maximal Hilbert transform | tích phân kỳ dị bị cắt; biến đổi Hilbert cực đại |
 | periodic conjugate function; discrete Hilbert transform | hàm liên hợp tuần hoàn; biến đổi Hilbert rời rạc |
 | Carleson operator; X theorem, X inequality | toán tử Carleson; định lý X, bất đẳng thức X |
 | Calderón-Zygmund decomposition, kernel, operator | phân tích, nhân, toán tử Calderón-Zygmund; an integral kernel is nhân, as in N8 and N9 |
 | Hörmander's condition; cancellation condition; size condition | điều kiện Hörmander; điều kiện triệt tiêu; điều kiện về độ lớn |
-| method of rotations; Riesz transform; T1 theorem | phương pháp quay; biến đổi Riesz; định lý T1 |
+| method of rotations; Riesz transform; T1 theorem | phương pháp quay; phép biến đổi Riesz; định lý T1 |
 | Rademacher functions; Littlewood-Paley decomposition | các hàm Rademacher; phân tích Littlewood-Paley |
 | square function | hàm bình phương; the school function $x^2$ stays hàm số bậc hai |
 | vector-valued maximal inequality; band-limited function | bất đẳng thức cực đại cho hàm giá trị vectơ; hàm có băng tần giới hạn |
-| lacunary sequence, series; gap | dãy, chuỗi có khoảng hở (lacunary); khoảng hở |
+| lacunary sequence, series; gap | dãy thưa, chuỗi thưa; khoảng hở |
 | sparse family; sparse sequence | họ thưa; dãy thưa, as in N6 and P4 |
 | Lᵖ multiplier; ball multiplier; transference of multipliers | nhân tử Lᵖ; nhân tử hình cầu; phép chuyển các nhân tử |
 | Bessel potential space; Riesz potential | không gian thế vị Bessel; thế vị Riesz |
-| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình tiêu biến (VMO) |
+| oscillation; bounded mean oscillation; vanishing mean oscillation | dao độ; dao độ trung bình bị chặn (BMO); dao độ trung bình triệt tiêu (VMO) |
 | sharp maximal function; good lambda inequality | hàm cực đại sharp (dấu $\sharp$); bất đẳng thức lambda tốt |
-| Carleson measure; paraproduct | độ đo Carleson; paraproduct (explained at the first use as một phần của tích $fg$) |
+| Carleson measure; paraproduct | độ đo Carleson; tích para (một phần của tích $fg$) |
 | commutator with a function | giao hoán tử với một hàm; hoán tử stays for groups |
 | H¹ atom; atomic decomposition; real Hardy space | nguyên tử H¹; phân tích nguyên tử; không gian Hardy thực |
 | grand maximal function; duality of H¹ and BMO; div-curl theorem | hàm cực đại lớn; đối ngẫu giữa H¹ và BMO; định lý div-curl |

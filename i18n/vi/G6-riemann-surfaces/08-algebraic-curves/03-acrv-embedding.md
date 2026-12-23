@@ -1,20 +1,20 @@
 ---
 title: "Phép nhúng bằng các ước có bậc lớn"
 source: content/G6-riemann-surfaces/08-algebraic-curves/03-acrv-embedding.md
-source_hash: "bb963575"
+source_hash: "f31aca42"
 translator: agent
 reviewed_by: ""
 ---
 
 Theo @thm:divl-linear-system-map, một ước $D$ với $l(D) = n + 1 \geq 1$ cho một ánh xạ chỉnh hình $\varphi_D \colon X \to \mathbb{P}^n$. Theo phần 3 của định lý đó, nếu hệ không có điểm cơ sở thì kéo lui của một siêu phẳng là một ước trong $|D|$. Vậy hình học của $\varphi_D$ có thể đọc ra từ các số chiều.
 
-::: definition def:acrv-very-ample (Ước rất dồi dào)
+::: definition def:acrv-very-ample (Ước rất dồi dào) {lean="none: một phép nhúng chỉnh hình vào không gian xạ ảnh cần một cấu trúc đa tạp phức trên không gian xạ ảnh, mà Mathlib không có"}
 Một ước $D$ trên một mặt Riemann compact là một **ước rất dồi dào** nếu $l(D) \geq 1$, $|D|$ không có điểm cơ sở, và $\varphi_D$ là một phép nhúng.
 :::
 
 Không thể bỏ điều kiện về điểm cơ sở. Nếu $p$ là một điểm cơ sở của $|D|$ thì $\varphi_D = \varphi_{D - p}$, nên $\varphi_D$ có thể là một phép nhúng trong khi các siêu phẳng không cắt ra các ước trong $|D|$.
 
-::: proposition prop:acrv-separate (Tách điểm và tách tiếp tuyến)
+::: proposition prop:acrv-separate (Tách điểm và tách tiếp tuyến) {lean="none: chứng minh dùng định lý Riemann-Roch, mà Mathlib không có"}
 Cho $D$ là một ước với $l(D) \geq 1$ trên một mặt Riemann compact $X$. Khi đó $D$ rất dồi dào khi và chỉ khi
 $$ l(D - p - q) = l(D) - 2 \quad \text{với mọi } p, q \in X, \text{ với } p = q \text{ cũng được} . $$ {#eq:acrv-separate}
 :::
@@ -33,7 +33,7 @@ Cho $f_0, \dots, f_n$ là một cơ sở của $L(D)$. Bỏ đi một điểm l�
 Hai điều kiện của @prop:acrv-separate cho một đường cong trong mặt phẳng, với một đường thẳng nét đứt đóng vai siêu phẳng. (a) Một đường thẳng đi qua $\varphi(q)$ và không đi qua $\varphi(p)$ đến từ một hàm trong $L(D - q)$ nằm ngoài $L(D - p - q)$. (b) Một đường thẳng cắt ngang đường cong tại $\varphi(p)$ đến từ một hàm trong $L(D - p)$ nằm ngoài $L(D - 2p)$. Đường chấm chấm là tiếp tuyến.
 :::
 
-::: theorem thm:acrv-very-ample (Các ước có bậc ít nhất 2g + 1)
+::: theorem thm:acrv-very-ample (Các ước có bậc ít nhất 2g + 1) {lean="none: chứng minh dùng định lý Riemann-Roch và các phép nhúng vào không gian xạ ảnh, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $g$, và cho $D$ là một ước với $\deg D \geq 2g + 1$. Khi đó $D$ rất dồi dào, và $\varphi_D$ nhúng $X$ vào $\mathbb{P}^n$ với $n = \deg D - g$. Nói riêng, $X$ có một phép nhúng vào $\mathbb{P}^{g + 1}$.
 :::
 
@@ -45,7 +45,7 @@ Theo @prop:rroc-large-degree, $l(D) = \deg D + 1 - g \geq g + 2$, và @eq:acrv-s
 
 Cận $2g + 1$ là cận tốt nhất chỉ phụ thuộc vào bậc. Cho $g \geq 1$ và $D = K + p + q$, có bậc $2g$. Khi đó $l(D) = g + 1$ và $l(D - p - q) = l(K) = g$ theo @prop:rroc-canonical, nên $D$ không rất dồi dào. Ánh xạ $\varphi_D$ đưa $p$ và $q$ về cùng một điểm, hoặc có đạo hàm $0$ tại $p$ nếu $p = q$.
 
-::: proposition prop:acrv-genus-two-space (Giống 2 trong không gian)
+::: proposition prop:acrv-genus-two-space (Giống 2 trong không gian) {lean="none: chứng minh dùng định lý rằng một ước bậc ít nhất 2g + 1 là rất dồi dào, điều này dựa trên định lý Riemann-Roch mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $2$, và cho $\deg D = 5$. Khi đó $\varphi_D$ nhúng $X$ vào $\mathbb{P}^3$. Ảnh không nằm trong mặt phẳng nào, và mỗi mặt phẳng cắt nó tại $5$ điểm, tính theo các bội của ước @eq:divl-hyperplane-divisor.
 :::
 

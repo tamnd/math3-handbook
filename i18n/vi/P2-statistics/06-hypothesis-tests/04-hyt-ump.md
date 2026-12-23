@@ -1,7 +1,7 @@
 ---
 title: Kiểm định mạnh nhất đều
 source: content/P2-statistics/06-hypothesis-tests/04-hyt-ump.md
-source_hash: "fb778134"
+source_hash: "0af2f16f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Bổ đề Neyman-Pearson so sánh hai phân phối đơn lẻ. Các giả thuy�
 Cho $\phi$ là một kiểm định ở mức $\alpha$ cho $H_0 : \theta \in \Theta_0$. Kiểm định $\phi$ là một **kiểm định mạnh nhất đều** ở mức $\alpha$ khi $E_\theta \phi(X) \ge E_\theta \psi(X)$ với mọi $\theta \in \Theta_1$ và mọi kiểm định $\psi$ ở mức $\alpha$.
 :::
 
+::: lean def:hyt-ump
+:::
+
 Ta viết tắt là kiểm định UMP. Một kiểm định UMP có lực lớn nhất trong các kiểm định ở mức $\alpha$ tại mỗi điểm của giả thuyết đối. Một kiểm định như vậy không nhất thiết tồn tại; khi nó tồn tại, việc chọn kiểm định đã được giải quyết.
 
 ## Tỉ số hợp lý đơn điệu
@@ -20,6 +23,9 @@ Ta viết tắt là kiểm định UMP. Một kiểm định UMP có lực lớn
 Cho $\Theta \subseteq \mathbb R$. Họ $\{f_\theta : \theta \in \Theta\}$ có **tỉ số hợp lý đơn điệu** theo thống kê $T$ khi, với mọi $\theta < \theta'$, có một hàm không giảm $g$ nhận giá trị trong $[0, \infty]$ sao cho
 $$ \frac{f_{\theta'}(x)}{f_\theta(x)} = g\bigl(T(x)\bigr) $$
 với mọi $x$ mà tại đó $f_\theta(x)$ và $f_{\theta'}(x)$ không đồng thời bằng 0.
+:::
+
+::: lean def:hyt-mlr
 :::
 
 Tỉ số này cho biết $\theta'$ giải thích dữ liệu tốt hơn $\theta$ đến mức nào. Trong một họ có tỉ số hợp lý đơn điệu, một $T$ lớn hơn luôn ủng hộ tham số lớn hơn.

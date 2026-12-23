@@ -1,7 +1,7 @@
 ---
 title: "Các tổng bình phương và kiểm định F"
 source: content/P2-statistics/11-analysis-of-variance/02-anova-sums-of-squares.md
-source_hash: "5aed931a"
+source_hash: "e5a64a24"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ Với dữ liệu của một bố trí một nhân tố, các tổng bình phư
 $$ \operatorname{SST} = \sum_{i,j} (Y_{ij} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSB} = \sum_i n_i (\overline{Y}_{i\cdot} - \overline{Y}_{\cdot\cdot})^2 , \qquad \operatorname{SSW} = \sum_{i,j} (Y_{ij} - \overline{Y}_{i\cdot})^2 . $$
 :::
 
+::: lean def:anova-sums-of-squares
+:::
+
 $\operatorname{SSB}$ là **tổng bình phương giữa các nhóm**: nó lớn khi các trung bình nhóm cách xa nhau. $\operatorname{SSW}$ là **tổng bình phương trong nhóm**: nó đo độ phân tán bên trong các nhóm, và $\frac{\operatorname{SSW}}{N - k}$ gộp $k$ phương sai mẫu, với các trọng số $n_i - 1$.
 
 ::: theorem thm:anova-decomposition (Phép phân tích các tổng bình phương)
@@ -25,6 +28,9 @@ Với mọi số $y_{ij}$, $\operatorname{SST} = \operatorname{SSB} + \operatorn
 Viết $y_{ij} - \overline{y}_{\cdot\cdot} = (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) + (y_{ij} - \overline{y}_{i\cdot})$ rồi bình phương:
 $$ \operatorname{SST} = \sum_{i,j}(\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot})^2 + \sum_{i,j}(y_{ij} - \overline{y}_{i\cdot})^2 + 2\sum_i (\overline{y}_{i\cdot} - \overline{y}_{\cdot\cdot}) \sum_j (y_{ij} - \overline{y}_{i\cdot}) . $$
 Tổng thứ nhất là $\operatorname{SSB}$, vì số hạng của nó không phụ thuộc vào $j$. Tổng thứ hai là $\operatorname{SSW}$. Trong số hạng cuối, tổng bên trong bằng $n_i\overline{y}_{i\cdot} - n_i\overline{y}_{i\cdot} = 0$ với mỗi $i$.
+:::
+
+::: lean thm:anova-decomposition
 :::
 
 @fig:anova-decomposition cho thấy cách tách với từng thửa trong hai mươi thửa của Lan. Bình phương của các phần dưới cộng lại bằng $\operatorname{SSB} = 85$, và bình phương của các phần trên cộng lại bằng $\operatorname{SSW} = 48$.
@@ -43,6 +49,9 @@ Vectơ dữ liệu đã quy tâm $\mathbf{y} - \overline{y}_{\cdot\cdot}\mathbf{
 
 ::: definition def:anova-mean-square (Các bình phương trung bình và thống kê F)
 **Bình phương trung bình** giữa các nhóm là $\operatorname{MSB} = \frac{\operatorname{SSB}}{k - 1}$, và bình phương trung bình trong nhóm là $\operatorname{MSW} = \frac{\operatorname{SSW}}{N - k}$. Thống kê $F$ là $F = \frac{\operatorname{MSB}}{\operatorname{MSW}}$.
+:::
+
+::: lean def:anova-mean-square
 :::
 
 Mỗi bình phương trung bình là một tổng bình phương chia cho số bậc tự do của nó. Có $k$ trung bình nhóm, ràng buộc với trung bình chung bởi một hệ thức tuyến tính, nên $\operatorname{SSB}$ có $k - 1$ bậc tự do. Mỗi nhóm gồm $n_i$ độ lệch có tổng bằng 0, nên $\operatorname{SSW}$ có $\sum_i (n_i - 1) = N - k$ bậc tự do. Các bậc tự do cộng lại giống như các tổng: $(k - 1) + (N - k) = N - 1$. **Bảng ANOVA** liệt kê, với mỗi nguồn biến thiên, tổng bình phương, số bậc tự do, bình phương trung bình và thống kê $F$.
@@ -134,6 +143,9 @@ Với $k = 2$, $F = T^2$, trong đó $T$ là thống kê $t$ hai mẫu gộp c�
 Với $k = 2$, $\overline{y}_{\cdot\cdot} = \frac{n_1\overline{y}_{1\cdot} + n_2\overline{y}_{2\cdot}}{n_1 + n_2}$, nên $\overline{y}_{1\cdot} - \overline{y}_{\cdot\cdot} = \frac{n_2}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$ và $\overline{y}_{2\cdot} - \overline{y}_{\cdot\cdot} = -\frac{n_1}{N}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})$. Khi đó
 $$ \operatorname{SSB} = \frac{n_1n_2^2 + n_2n_1^2}{N^2}(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2 = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{\frac{1}{n_1} + \frac{1}{n_2}} . $$
 $\operatorname{MSB} = \operatorname{SSB}$, và $\operatorname{MSW}$ là phương sai gộp $s_p^2$ với $N - 2$ bậc tự do. Vậy $F = \frac{(\overline{y}_{1\cdot} - \overline{y}_{2\cdot})^2}{s_p^2(1/n_1 + 1/n_2)} = T^2$. Nếu $T \sim t(N - 2)$ thì $T^2 \sim F(1, N - 2)$, và $\mathbb{P}(T^2 \ge t^2) = \mathbb{P}(|T| \ge |t|)$.
+:::
+
+::: lean prop:anova-f-two-groups
 :::
 
 ::: check chk:anova-sums-of-squares

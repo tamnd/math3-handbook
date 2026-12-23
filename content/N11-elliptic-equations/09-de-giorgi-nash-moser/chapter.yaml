@@ -1,0 +1,5 @@
+title: The De Giorgi-Nash-Moser theorem
+budget: 41
+concepts: [de-giorgi-iteration, de-giorgi-nash-moser-theorem, oscillation-decay, moser-iteration, weak-harnack-inequality, harnack-inequality-weak, periodic-homogenization, homogenized-coefficient]
+figures: [n11-edg-opening, n11-edg-sharp, n11-edg-sequence, n11-edg-levels, n11-edg-isoperimetric, n11-edg-oscillation, n11-edg-powers, n11-edg-density, n11-edg-homogenization, n11-edg-measured]
+sources: [degiorgi1957, nash1958, moser1960, moser1961, stampacchia1965, littman1963, gruterwidman1982, aronson1967, piccininispagnolo1972, keller1964, armstrong2019, armstrongkempe2026, hilbert1902b, bernstein1904, morrey1938, gilbargtrudinger2001, hanlin2011, giaquinta1983, evans2010, mathlib2026]

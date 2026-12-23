@@ -1,7 +1,7 @@
 ---
 title: "Vi phân điều hòa"
 source: content/G6-riemann-surfaces/04-hodge-decomposition/02-hodg-harmonic.md
-source_hash: "38631ea3"
+source_hash: "080568da"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Như mục này sẽ chỉ ra, một hàm điều hòa trên một mặt compact
 
 ## Định nghĩa
 
-::: definition def:hodg-harmonic-differential (Vi phân điều hòa)
+::: definition def:hodg-harmonic-differential (Vi phân điều hòa) {lean="none: Mathlib không có dạng vi phân trên đa tạp, cũng không có đạo hàm ngoài hay toán tử sao trên chúng"}
 Cho $X$ là một mặt Riemann. Một **vi phân điều hòa** trên $X$ là một $1$-dạng trơn $\omega$ trên $X$ thỏa
 
 $$ d\omega = 0 \qquad \text{và} \qquad d \star \omega = 0 . $$ {#eq:hodg-harmonic}
@@ -22,7 +22,7 @@ $$ P_y = Q_x \qquad \text{và} \qquad P_x = - Q_y . $$ {#eq:hodg-harmonic-chart}
 
 Khi $P$ và $Q$ là thực, đây chính là các phương trình Cauchy-Riemann cho $P - iQ$. Một vi phân điều hòa cũng thỏa $P_{xx} + P_{yy} = - Q_{yx} + Q_{xy} = 0$, và tương tự $Q$ là điều hòa.
 
-::: proposition prop:hodg-harmonic-local (Dạng địa phương)
+::: proposition prop:hodg-harmonic-local (Dạng địa phương) {lean="none: phát biểu dùng các vi phân điều hòa trên một mặt, mà Mathlib không có"}
 Một $1$-dạng trơn $\omega$ trên $X$ là điều hòa khi và chỉ khi mỗi điểm của $X$ có một lân cận $U$ và một hàm điều hòa phức $u$ trên $U$ sao cho $\omega = du$ trên $U$.
 :::
 
@@ -48,7 +48,7 @@ Theo @prop:sdf-star-conformal, $\star$ nhân các dạng kiểu $(1, 0)$ với $
 
 $$ \omega^{1, 0} = \tfrac{1}{2} (\omega + i \star \omega) , \qquad \omega^{0, 1} = \tfrac{1}{2} (\omega - i \star \omega) . $$ {#eq:hodg-parts-star}
 
-::: proposition prop:hodg-harmonic-split (Điều hòa là chỉnh hình cộng phản chỉnh hình)
+::: proposition prop:hodg-harmonic-split (Điều hòa là chỉnh hình cộng phản chỉnh hình) {lean="none: phát biểu dùng các vi phân điều hòa và toán tử sao trên một mặt, mà Mathlib không có"}
 Một $1$-dạng trơn $\omega$ trên $X$ là điều hòa khi và chỉ khi $\omega = \alpha + \bar\beta$ với $\alpha, \beta \in \Omega(X)$. Các dạng $\alpha$ và $\beta$ là duy nhất. Nếu $\omega$ là điều hòa thì $\star \omega$ và $\bar\omega$ cũng vậy.
 :::
 
@@ -60,7 +60,7 @@ Ngược lại, cho $\alpha \in \Omega(X)$. Khi đó $d\alpha = 0$ theo cùng đ
 
 Chẳng hạn, $\mathbb{P}^1$ không có vi phân chỉnh hình nào ngoài $0$ (@prop:sdf-sphere-dz). Vậy nó không có vi phân điều hòa nào ngoài $0$. Mặt $X_{a, b}$ của @ex:hodg-l-shape có các vi phân điều hòa $dz$ và $d\bar z$, do đó có cả $dx$ và $dy$. Ta sẽ thấy rằng không gian các vi phân điều hòa của nó còn thêm hai chiều nữa.
 
-::: proposition prop:hodg-torus (Vi phân điều hòa trên một xuyến)
+::: proposition prop:hodg-torus (Vi phân điều hòa trên một xuyến) {lean="none: Mathlib không có đối đồng điều de Rham và không có dạng vi phân trên đa tạp"}
 Các vi phân điều hòa trên $X = \mathbb{C}/\Lambda$ là các dạng $a \, dx + b \, dy$ với $a, b \in \mathbb{C}$. Mỗi lớp trong $H^1(X; \mathbb{C})$ chứa đúng một dạng như vậy.
 :::
 

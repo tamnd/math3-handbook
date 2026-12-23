@@ -17,6 +17,9 @@ Let $A$ be a Noetherian ring.
 Part 1 is A4, @prop:noeth-quotient, and part 2 is @prop:lclz-noetherian. For part 3, the map $A[x_1, \dots, x_n] \to B$ with $x_i \mapsto b_i$ is onto. The polynomial ring is Noetherian by A4, @cor:noeth-polynomials, so $B$ is Noetherian by part 1. For part 4, every ideal of $A \times A'$ has the form $I \times I'$, since it contains $(1, 0)(a, a') = (a, 0)$ with each of its elements $(a, a')$. A rising chain $I_n \times I'_n$ stops when both chains $I_n$ and $I'_n$ stop.
 :::
 
+::: lean prop:nart-stability
+:::
+
 So $\mathbb{Z}[i]$, $k[x, y]/(xy)$, $\mathbb{Z}[\tfrac12]$ and $\mathbb{Z}[x]_{(2, x)}$ are Noetherian. A subring of a Noetherian ring need not be one (A4, @pit:noeth-subring).
 
 ## Noetherian induction
@@ -25,6 +28,9 @@ The maximal form of the chain condition gives a way of proving statements about 
 
 ::: definition def:nart-noetherian-induction (Noetherian induction)
 Let $A$ be a ring and $P$ a property of ideals of $A$. To prove $P$ for every ideal by **Noetherian induction** is to prove one step: if $P$ holds for every ideal that strictly contains $I$, then it holds for $I$.
+:::
+
+::: lean def:nart-noetherian-induction
 :::
 
 The step includes the case $I = A$, where nothing strictly contains $I$, so $P(A)$ must be proved outright. It is the analogue of strong induction on $\mathbb{N}$, run downwards from the largest ideal. Often the step is stated for proper ideals, and $P(A)$ is checked by hand.
@@ -37,6 +43,9 @@ Let $A$ be a Noetherian ring. If the step of @def:nart-noetherian-induction hold
 Suppose the set $\Sigma$ of the ideals without $P$ is not empty. Since $A$ is Noetherian, $\Sigma$ has a maximal element $I$. Every ideal that strictly contains $I$ lies outside $\Sigma$, so it has $P$. By the step $I$ has $P$, a contradiction.
 :::
 
+::: lean prop:nart-noetherian-induction
+:::
+
 The same argument works for the closed sets of a Noetherian space with minimal elements. That was the existence part of the proof of @thm:prsp-components. @exr:nart-product-primes gives another use: in a Noetherian ring every proper ideal contains a product of primes that contain it.
 
 ## Radicals and their powers
@@ -45,6 +54,9 @@ In a general ring the radical of $I$ can be far from $I$. In a Noetherian ring a
 
 ::: proposition prop:nart-radical-power (A power of the radical)
 Let $A$ be a Noetherian ring and $I$ an ideal. Then $\operatorname{rad}(I)^N \subseteq I$ for some $N \ge 1$. In particular the nilradical $\operatorname{nil}(A)$ is nilpotent.
+:::
+
+::: lean prop:nart-radical-power
 :::
 
 The proof is @exr:nart-radical-power. The ideal $\operatorname{rad}(I)$ has finitely many generators, each has a power in $I$, and a high power of the ideal is a sum of products in which some generator appears often. The case $I = 0$ gives the second claim, since $\operatorname{rad}(0) = \operatorname{nil}(A)$.
