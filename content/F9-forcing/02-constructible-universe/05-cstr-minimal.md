@@ -21,7 +21,7 @@ For each ordinal $\alpha$ we have
 $$ L_\alpha = \bigcup_{\beta < \alpha} \operatorname{Def}(L_\beta) . $$ {#eq:cstr-one-clause}
 For $\alpha = 0$ both sides are empty. For $\alpha = \gamma + 1$ the sets $\operatorname{Def}(L_\beta) = L_{\beta + 1}$ with $\beta \le \gamma$ are subsets of the last one, $L_{\gamma + 1}$. For a limit $\alpha$ the union of the stages $L_{\beta + 1}$ is the union of all stages below $\alpha$. So one rule replaces the three cases of @def:cstr-l.
 
-This is a recursion on $\mathbf{Ord}$ with the relation $\in$. The predecessors of $\alpha$ form the set $\alpha$ itself. The step is $G(\alpha, s) = \bigcup \{\operatorname{Def}(s(\beta)) : \beta \in \alpha\}$ if $s$ is a function with domain $\alpha$, and $G(\alpha, s) = \emptyset$ if not. If $\alpha, s \in M$, then each $\operatorname{Def}(s(\beta))$ is in $M$ and means the same there, by @prop:cstr-def-absolute. By replacement and union in $M$ also $G(\alpha, s) \in M$, and $G$ is absolute for $M$. Now part 2 of @thm:absm-recursion says that $\alpha \mapsto L_\alpha$ is absolute for $M$. By @rem:absm-finite-list and the same remark for @prop:cstr-def-absolute, the proof uses finitely many axioms.
+This is a recursion on $\mathbf{Ord}$ with the relation $\in$. The predecessors of $\alpha$ form the set $\alpha$ itself. The step is given by a formula without parameters: $G(\alpha, s) = \bigcup \{\operatorname{Def}(s(\beta)) : \beta \in \alpha\}$ if $s$ is a function with domain $\alpha$, and $G(\alpha, s) = \emptyset$ if not. If $\alpha, s \in M$, then each $\operatorname{Def}(s(\beta))$ is in $M$ and means the same there, by @prop:cstr-def-absolute. By replacement and union in $M$ also $G(\alpha, s) \in M$, and $G$ is absolute for $M$. Now part 2 of @thm:absm-recursion says that $\alpha \mapsto L_\alpha$ is absolute for $M$. By @rem:absm-finite-list and the same remark for @prop:cstr-def-absolute, the proof uses finitely many axioms.
 :::
 
 The class $\mathbf{L}$ in the sense of $M$ is $\mathbf{L}^M = \bigcup_{\alpha \in M} L_\alpha$. So it depends only on the ordinals of $M$. If $M$ contains all ordinals, then $\mathbf{L}^M = \mathbf{L}$. If $M$ is a set with $M \cap \mathbf{Ord} = \delta$, then $\delta$ is a limit ordinal, and $\mathbf{L}^M = L_\delta$.
@@ -31,7 +31,7 @@ The class $\mathbf{L}$ in the sense of $M$ is $\mathbf{L}^M = \bigcup_{\alpha \i
 2. If $N$ is an inner model, then $\mathbf{L} \subseteq N$ and $\mathbf{L}^N = \mathbf{L}$.
 :::
 
-Part 1 is a theorem of ZF. In part 2, $N$ is given by a formula, so this is a scheme.
+Part 1 is a theorem of ZF. In part 2, $N$ is given by a formula, so this is a schema.
 
 ::: proof
 *Part 1.* By @thm:cstr-zf the axioms of ZF are true in $\mathbf{L}$, and $\mathbf{L}$ is transitive. Let $x \in \mathbf{L}$. There is an ordinal $\alpha$ with $x \in L_\alpha$, and $\alpha \in \mathbf{L}$. By @prop:cstr-l-absolute for $M = \mathbf{L}$ we have $L_\alpha^{\mathbf{L}} = L_\alpha$. So "$x \in L_\alpha$" is true in $\mathbf{L}$. As $x$ was any element of $\mathbf{L}$, the sentence $\forall x\, \exists \alpha\ x \in L_\alpha$ is true in $\mathbf{L}$.

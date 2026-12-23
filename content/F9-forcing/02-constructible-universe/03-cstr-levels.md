@@ -74,6 +74,8 @@ Let $\mathfrak{N} = (\omega, 0, S, +, \cdot, <)$ be the standard model of arithm
 2. Let $\mathrm{Tr} \subseteq \omega$ be the set of the Gödel numbers of the true sentences of arithmetic. Then $\mathrm{Tr} \in L_{\omega + 2}$ and $\mathrm{Tr} \notin L_{\omega + 1}$.
 :::
 
+The proof of part 2 is the hardest one of this section. At a first reading you can skip it. The rest of the chapter uses only the statement.
+
 ::: proof
 *Part 1, from arithmetic to sets.* The set $\omega$ is definable over $V_\omega$, since the ordinals in $V_\omega$ are the natural numbers. The sum is definable by the finite functions of @ex:cstr-stages. For the product take $f(0) = 0$ and $f(i + 1) = f(i) + m$. So in a formula about $\mathfrak{N}$ we can replace each statement $k = m + n$, $k = m \cdot n$, $k = S(m)$ and $m < n$ by a formula about $(V_\omega, \in)$, and bound each quantifier by $\omega$. The new formula defines the same set of numbers over $V_\omega$.
 

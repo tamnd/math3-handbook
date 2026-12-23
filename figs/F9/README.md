@@ -4,7 +4,7 @@ Written by `mhb figs --index --volume F9`; do not edit. Each picture is drawn fr
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
-| <img src="f9-cstr-arithmetic.svg" width="220" alt="f9-cstr-arithmetic"><br>f9-cstr-arithmetic | [f9-cstr-arithmetic.py `arithmetic`](f9-cstr-arithmetic.py#L27) | fig:cstr-arithmetic | [F9-forcing/02-constructible-universe/03-cstr-levels.md:97](../../content/F9-forcing/02-constructible-universe/03-cstr-levels.md#L97) |
+| <img src="f9-cstr-arithmetic.svg" width="220" alt="f9-cstr-arithmetic"><br>f9-cstr-arithmetic | [f9-cstr-arithmetic.py `arithmetic`](f9-cstr-arithmetic.py#L27) | fig:cstr-arithmetic | [F9-forcing/02-constructible-universe/03-cstr-levels.md:99](../../content/F9-forcing/02-constructible-universe/03-cstr-levels.md#L99) |
 | <img src="f9-cstr-def-step.svg" width="220" alt="f9-cstr-def-step"><br>f9-cstr-def-step | [f9-cstr-def-step.py `def_step`](f9-cstr-def-step.py#L20) | fig:cstr-def-step | [F9-forcing/02-constructible-universe/02-cstr-definable.md:18](../../content/F9-forcing/02-constructible-universe/02-cstr-definable.md#L18) |
 | <img src="f9-cstr-hod.svg" width="220" alt="f9-cstr-hod"><br>f9-cstr-hod | [f9-cstr-hod.py `hod`](f9-cstr-hod.py#L19) | fig:cstr-hod | [F9-forcing/02-constructible-universe/08-cstr-hod.md:47](../../content/F9-forcing/02-constructible-universe/08-cstr-hod.md#L47) |
 | <img src="f9-cstr-minimal.svg" width="220" alt="f9-cstr-minimal"><br>f9-cstr-minimal | [f9-cstr-minimal.py `minimal`](f9-cstr-minimal.py#L20) | fig:cstr-minimal | [F9-forcing/02-constructible-universe/05-cstr-minimal.md:44](../../content/F9-forcing/02-constructible-universe/05-cstr-minimal.md#L44) |

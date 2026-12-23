@@ -13,7 +13,7 @@ $$ \operatorname{Def}(A) = \{D(A, \varphi, a) : \varphi \text{ is the code of a 
 Its elements are the subsets of $A$ that are definable over $(A, \in)$ with parameters from $A$.
 :::
 
-This is one definition in ZF, and not a scheme. The formulas in it are codes, that is, sets in $V_\omega$, and the truth in $(A, \in)$ is a relation between sets, as in Section 1.5. The variables of a formula range over $A$, and never over all sets. @fig:cstr-def-step shows one step.
+This is one definition in ZF, and not a schema. The formulas in it are codes, that is, sets in $V_\omega$, and the truth in $(A, \in)$ is a relation between sets, as in Section 1.5. The variables of a formula range over $A$, and never over all sets. @fig:cstr-def-step shows one step.
 
 ::: figure fig:cstr-def-step {fig=f9-cstr-def-step width=0.95}
 One step from $A$ to $\operatorname{Def}(A)$, for $A = V_3$. The formula $x \in y$ with the parameter $y = 2$ picks two elements of $A$. The subset that they form is one element of $\operatorname{Def}(A)$.

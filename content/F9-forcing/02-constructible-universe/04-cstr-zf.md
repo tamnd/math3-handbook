@@ -15,7 +15,7 @@ Let $\theta$ be $\mathbf{Ord}$ or a regular uncountable cardinal, and let $\varp
 $$ \varphi_i^{L_\beta}(\bar{a}) \iff \varphi_i^{L_\theta}(\bar{a}) . $$ {#eq:cstr-reflection}
 :::
 
-For $\theta = \mathbf{Ord}$ this is a scheme of theorems of ZF, one for each list of formulas.
+For $\theta = \mathbf{Ord}$ this is a schema of theorems of ZF, one for each list of formulas.
 
 ::: proof
 We write the formulas with $\neg$, $\wedge$ and $\exists$ only, and we add all their subformulas to the list. For each formula $\exists y\, \psi(y, \bar{x})$ of the list and each $\bar{a} \in L_\theta$, let $w_\psi(\bar{a})$ be the least $\gamma < \theta$ such that some $b \in L_\gamma$ has $\psi^{L_\theta}(b, \bar{a})$. If there is no such $b$, let $w_\psi(\bar{a}) = 0$.
@@ -41,7 +41,7 @@ No choice was made: we took the least ordinal with a witness, and never one witn
 Let $\varphi$ be an axiom of ZF. Then ZF proves $\varphi^{\mathbf{L}}$.
 :::
 
-This is a scheme, one theorem for each axiom. Since $\mathbf{L}$ is transitive and contains all ordinals, it says that $\mathbf{L}$ is an [[inner-model|inner model]].
+This is a schema, one theorem for each axiom. Since $\mathbf{L}$ is transitive and contains all ordinals, it says that $\mathbf{L}$ is an [[inner-model|inner model]].
 
 ::: proof
 $\mathbf{L}$ is transitive and not empty, so @prop:absm-axiom-tests tells us what to show.

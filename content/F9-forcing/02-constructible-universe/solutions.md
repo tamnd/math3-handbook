@@ -56,7 +56,7 @@ title: Solutions
 1. The set of the primes is the only set $x$ with "$x$ is the set of all prime numbers". So it is in $\mathrm{OD}$, by @lem:cstr-od-meaning without parameters. Its elements are natural numbers, so they are in $\mathbf{HOD}$.
 2. Let $x = E(\xi)$ and $y = E(\eta)$. Then $\{x, y\}$ is the only set $z$ with $z = \{E(\xi), E(\eta)\}$, and the same works for the union. The elements of $x$ need not be in $\mathrm{OD}$. The set $\mathbb{R}$ is in $\mathrm{OD}$, and a real number may have no name.
 3. The maxima are 2, 2, 1, 2 and 1. So the order is $(1, 1) < (0, 0, 1) < (2) < (0, 2) < (2, 0)$.
-4. It uses the reflection principle, which is a scheme. One theorem for all formulas would have to say "$\varphi$ is true in $\mathbf{V}$" for a variable $\varphi$, and this cannot be expressed.
+4. It uses the reflection principle, which is a schema. One theorem for all formulas would have to say "$\varphi$ is true in $\mathbf{V}$" for a variable $\varphi$, and this cannot be expressed.
 :::
 
 ::: answer chk:cstr-computing

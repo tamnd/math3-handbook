@@ -14,7 +14,7 @@ $$ \begin{aligned} L_0[A] &= \emptyset, & L_{\alpha + 1}[A] &= \operatorname{Def
 Square brackets mean that $A$ is a question, and round brackets mean that $A$ is an element. The start $L_0(A)$ is the least transitive set that contains $A$. If $A \in \mathbf{L}$, then nothing new comes, and both classes are $\mathbf{L}$.
 
 ::: theorem thm:cstr-l-of-a (What the two classes are the smallest one of)
-Let $A$ be a set. ZF proves the following, as a scheme.
+Let $A$ be a set. ZF proves the following, as a schema.
 
 1. $\mathbf{L}[A]$ is an inner model, $A \cap \mathbf{L}[A] \in \mathbf{L}[A]$, and the axiom of choice is true in $\mathbf{L}[A]$. If $N$ is an inner model with $A \cap N \in N$, then $\mathbf{L}[A] \subseteq N$.
 2. $\mathbf{L}(A)$ is an inner model and $A \in \mathbf{L}(A)$. If $N$ is an inner model with $A \in N$, then $\mathbf{L}(A) \subseteq N$.

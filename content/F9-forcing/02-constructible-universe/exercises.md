@@ -97,3 +97,10 @@ The sentence $\mathbf{V} = \mathbf{HOD}$ need not be true in the model $\mathbf{
 2. Show in ZF that $\mathbf{L} \subseteq \mathbf{HOD}^{\mathbf{HOD}} \subseteq \mathbf{HOD}$, where $\mathbf{HOD}^{\mathbf{HOD}}$ is the class of the sets that $\mathbf{HOD}$ calls hereditarily ordinal definable.
 3. Suppose that $\mathbf{HOD} = \mathbf{L}$. Is $\mathbf{V} = \mathbf{HOD}$ true in $\mathbf{HOD}$?
 :::
+
+## Talk about it
+
+- Explain to a friend why a formula can name each subset of $V_4$, but not each subset of $V_\omega$.
+- Gödel's $\mathbf{L}$ has only the sets that must exist. Is $\mathbf{V} = \mathbf{L}$ a good axiom for all of mathematics? Find one reason for it and one against it.
+- *Teach it.* Take a person who lives in an inner model $N$ and who does the construction of $\mathbf{L}$ there. Explain why this person finds the same class $\mathbf{L}$ as we do.
+- Project: Make a poster of the 16 subsets of $V_3$ with a formula for each. Ask your readers for shorter formulas, and check them by hand or with the program of Section 2.9.
