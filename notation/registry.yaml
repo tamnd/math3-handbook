@@ -5303,6 +5303,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C3
     local:
+      - scope: T5/07-ramification-groups
+        meaning: the homomorphism of G_i/G_{i+1} given by sigma -> sigma(Pi)/Pi, as \theta_i
       - scope: C3/10-arnoldi-lanczos
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
       - meaning: the shift of a path by n steps, as \theta_n
@@ -9208,6 +9210,8 @@ symbols:
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
     local:
+      - scope: T5/07-ramification-groups
+        meaning: the norm on the level m of the units, from U_L^(psi(m))/U_L^(psi(m)+1) to U_K^(m)/U_K^(m+1), as N_m
       - scope: C5/08-mixture-models
         meaning: the soft count N_j of component j, the sum of its responsibilities
       - scope: N11/09-de-giorgi-nash-moser
@@ -12844,3 +12848,23 @@ symbols:
   - latex: 'J_N'
     meaning: the N x N Jacobi matrix of N steps of the Lanczos process
     volume: N12
+  # T5 Local Fields, Chapter 7
+  - latex: 'i_G(.)'
+    meaning: the smallest valuation of sigma(y) - y for y in the valuation ring of L, as i_G(sigma)
+    volume: T5
+  - latex: 'G_u'
+    meaning: the ramification group with the number u in the lower numbering
+    concept: ramification-group
+    volume: T5
+  - latex: 'G^v'
+    meaning: the ramification group with the number v in the upper numbering
+    concept: upper-numbering
+    volume: T5
+  - latex: '\varphi_{L/K}'
+    meaning: the Herbrand function of a finite Galois extension L/K
+    concept: herbrand-function
+    volume: T5
+  - latex: '\psi_{L/K}'
+    meaning: the inverse of the Herbrand function of L/K
+    concept: herbrand-function
+    volume: T5
