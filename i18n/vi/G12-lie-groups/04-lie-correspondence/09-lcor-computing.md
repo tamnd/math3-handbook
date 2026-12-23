@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một máy tính chỉ có một đường tại hữu hạn điểm. Ta nâng nó từng bước, và mỗi bước phải đủ nhỏ. Gói chương trình là `examples/G12/lifting`.
+Máy tính chỉ biết giá trị của một đường tại hữu hạn điểm. Ta nâng nó từng bước, và mỗi bước phải đủ nhỏ. Gói chương trình là `examples/G12/lifting`.
 
 ## Phép nâng của một đường gồm các phép quay
 
@@ -104,7 +104,7 @@ Cho $D = \operatorname{diag}(3, \frac13)$ và $\gamma(t) = R(4\pi t) \, D R(-2\p
 :::
 
 ::: figure fig:lcor-winding {fig=g12-lcor-winding width=1.0}
-(a) Các điểm $\frac12(a + d, c - b)$ với đường đóng của @ex:lcor-winding. Chúng ở ngoài đĩa đơn vị mở, vì $(a + d)^2 + (c - b)^2 = (a - d)^2 + (b + c)^2 + 4$. (b) Góc $\theta$ dọc theo đường, được nâng lên $\mathbb{R}$. Nó đi từ $0$ đến $2\pi$, nên số vòng quấn là $1$, mặc dù ban đầu góc giảm.
+(a) Các điểm $\frac12(a + d, c - b)$ ứng với đường đóng của @ex:lcor-winding. Chúng ở ngoài đĩa đơn vị mở, vì $(a + d)^2 + (c - b)^2 = (a - d)^2 + (b + c)^2 + 4$. (b) Góc $\theta$ dọc theo đường, được nâng lên $\mathbb{R}$. Nó đi từ $0$ đến $2\pi$, nên số vòng quấn là $1$, mặc dù ban đầu góc giảm.
 :::
 
 ::: check chk:lcor-computing

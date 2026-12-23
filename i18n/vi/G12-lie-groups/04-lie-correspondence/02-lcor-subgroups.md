@@ -59,7 +59,7 @@ $$ a \exp X = b \exp Y_0 \exp(-X_0) \exp X = b \exp\big( Y_0 * ((-X_0) * X) \big
 
 Với điều kiện 5, cho $x \ne y$ trong $H$. Vì $G$ là Hausdorff và $\exp$ liên tục, có một $s$ sao cho $x \exp V_s$ và $y \exp V_s$ rời nhau.
 
-*Bước 3: đếm được bản đồ là đủ.* Cho $Q$ là một tập con đếm được trù mật của $V_r$ và cho $E$ là nhóm con mà $\exp Q$ sinh ra. Nó đếm được. Ta chứng minh rằng với mỗi $h \in H$ và mỗi $\varepsilon > 0$ có $d \in E$ và $X \in V_\varepsilon$ với $h = d \exp X$. Khi đó các tập $d \exp V_r$ với $d \in E$ phủ $H$, và đó là điều kiện 4. Phần tử $h$ là một tích của $m$ phần tử $\exp Z_i$ với $Z_i \in V_r$, vì $\exp Z = (\exp(Z/j))^j$ với mỗi số nguyên $j \ge 1$. Ta dùng quy nạp theo $m$. Với $m = 0$, lấy $d = e$ và $X = 0$. Cho $h = h' \exp Z$, ở đó $h' = d' \exp X'$ với $d' \in E$ và $X'$ nhỏ tùy ý ta muốn. Với $q \in Q$ ta có
+*Bước 3: đếm được bản đồ là đủ.* Cho $Q$ là một tập con đếm được trù mật của $V_r$ và cho $E$ là nhóm con mà $\exp Q$ sinh ra. Nó đếm được. Ta chứng minh rằng với mỗi $h \in H$ và mỗi $\varepsilon > 0$ có $d \in E$ và $X \in V_\varepsilon$ với $h = d \exp X$. Khi đó các tập $d \exp V_r$ với $d \in E$ phủ $H$, và đó là điều kiện 4. Phần tử $h$ là một tích của $m$ phần tử $\exp Z_i$ với $Z_i \in V_r$, vì $\exp Z = (\exp(Z/j))^j$ với mỗi số nguyên $j \ge 1$. Ta dùng quy nạp theo $m$. Với $m = 0$, lấy $d = e$ và $X = 0$. Cho $h = h' \exp Z$, ở đó $h' = d' \exp X'$ với $d' \in E$ và $X'$ nhỏ tùy ý. Với $q \in Q$ ta có
 $$ h = d' \exp q \cdot \exp(-q) \exp X' \exp Z = d' \exp q \, \exp\big( (-q) * (X' * Z) \big) . $$
 Khi $X' \to 0$ và $q \to Z$, đối số cuối tiến đến $(-Z) * Z = 0$. Vậy nó nằm trong $V_\varepsilon$ với một cách chọn thích hợp $X'$ và $q$, và $d' \exp q \in E$.
 

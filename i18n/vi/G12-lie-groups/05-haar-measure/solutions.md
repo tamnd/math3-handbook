@@ -89,9 +89,9 @@ Theo @eq:lhaa-angle, xác suất là $(t - \sin t)/\pi$. Vì $\sin t = t - t^3/6
 :::
 
 ::: solution exr:lhaa-line-measure
-Nhóm $M$ tác động bắc cầu lên các đường thẳng, và các đường thẳng với $\varphi$ và $p$ là các điểm của $M/H$, ở đó $H$ là nhóm đóng gồm các phép dời hình ánh xạ một đường thẳng vào chính nó. Độ đo $dp \, d\varphi$ là một độ đo Radon bất biến theo @ex:lhaa-lines. Vậy theo @thm:lhaa-quotient-measure, mọi độ đo khác như vậy là một bội của nó.
+Nhóm $M$ tác động bắc cầu lên các đường thẳng, và các đường thẳng với $\varphi$ và $p$ là các điểm của $M/H$, ở đó $H$ là nhóm đóng gồm các phép dời hình ánh xạ một đường thẳng cố định vào chính nó. Độ đo $dp \, d\varphi$ là một độ đo Radon bất biến theo @ex:lhaa-lines. Vậy theo @thm:lhaa-quotient-measure, mọi độ đo khác như vậy là một bội của nó.
 
-Độ đo $|p| \, dp \, d\varphi$ không bất biến. Các đường thẳng với $|p| \le 1$ có độ đo $\pi$ đối với nó. Một phép tịnh tiến theo $v$ với $0 < |v| \le 1$ ánh xạ chúng đến các đường thẳng với $|p - s| \le 1$, ở đó $s = v_1\cos\varphi + v_2\sin\varphi$. Với $\varphi$ cố định, ta có $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Vậy độ đo sau phép tịnh tiến là $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Độ đo này thuộc về một cách chọn ngẫu nhiên khác: chân đường vuông góc hạ từ $0$ là một điểm phân phối đều của hình tròn.
+Độ đo $|p| \, dp \, d\varphi$ không bất biến. Các đường thẳng với $|p| \le 1$ có độ đo $\pi$ đối với nó. Một phép tịnh tiến theo $v$ với $0 < |v| \le 1$ ánh xạ chúng đến các đường thẳng với $|p - s| \le 1$, ở đó $s = v_1\cos\varphi + v_2\sin\varphi$. Với $\varphi$ cố định, ta có $\int_{s-1}^{s+1} |p| \, dp = 1 + s^2$. Vậy độ đo sau phép tịnh tiến là $\int_0^\pi (1 + s^2) \, d\varphi > \pi$. Độ đo này ứng với một cách chọn ngẫu nhiên khác: chân đường vuông góc hạ từ $0$ là một điểm phân phối đều trong hình tròn.
 :::
 
 ::: solution exr:lhaa-perfect
@@ -125,7 +125,7 @@ Chọn $x_0 \in C$, và cho $p = \int_G gx_0 \, dg \in \mathbb{R}^N$.
 
 *$p$ nằm trong $C$.* Nếu không, cho $c$ là điểm của $C$ gần $p$ nhất, và cho $\ell(x) = \langle x - c, p - c \rangle$. Khi đó $\ell \le 0$ trên $C$ vì $C$ lồi, và $\ell(p) > 0$. Nhưng $\ell(p) = \int_G \ell(gx_0) \, dg \le 0$, mâu thuẫn.
 
-*$p$ cố định.* Cho $h \in G$. Ta mở rộng $x \mapsto hx$ thành một ánh xạ affine. Chọn các điểm độc lập affine $c_0, \dots, c_k$ trong $C$ có cùng bao affine $E$ với $C$, và cho $T$ là ánh xạ affine trên $E$ với $Tc_i = hc_i$. Một điểm $x \in C$ là $\sum_i s_ic_i$ với $\sum_i s_i = 1$. Ta chuyển các số hạng với $s_i < 0$ sang vế của $x$ và chia cho tổng của các số ở một vế. Khi đó hai tổ hợp của các điểm của $C$ với các hệ số $\ge 0$ và có tổng $1$ bằng nhau. Ánh xạ $h$ tôn trọng các tổ hợp như vậy, theo quy nạp trên số điểm. Vậy $hx = \sum_i s_i \, hc_i = Tx$. Bây giờ
+*$p$ cố định.* Cho $h \in G$. Ta mở rộng $x \mapsto hx$ thành một ánh xạ affine. Chọn các điểm độc lập affine $c_0, \dots, c_k$ trong $C$ có cùng bao affine $E$ với $C$, và cho $T$ là ánh xạ affine trên $E$ với $Tc_i = hc_i$. Một điểm $x \in C$ là $\sum_i s_ic_i$ với $\sum_i s_i = 1$. Ta chuyển các số hạng với $s_i < 0$ sang vế của $x$ và chia cho tổng của các số ở một vế. Khi đó hai tổ hợp của các điểm của $C$ với các hệ số $\ge 0$ và có tổng $1$ bằng nhau. Ánh xạ $h$ tôn trọng các tổ hợp như vậy, bằng quy nạp theo số điểm. Vậy $hx = \sum_i s_i \, hc_i = Tx$. Bây giờ
 $$ hp = Tp = \int_G T(gx_0) \, dg = \int_G hgx_0 \, dg = p . $$
 
 *Định lý.* $G$ tác động tuyến tính lên không gian các dạng đối xứng (hoặc Hermite) $B$ trên $V$ bởi $(gB)(v, w) = B(\rho(g)^{-1}v, \rho(g)^{-1}w)$. Cho $B_0$ là một tích vô hướng, và cho $C$ là bao đóng của tập mọi tổng $\sum_i s_i \, g_iB_0$ với $s_i \ge 0$ và $\sum_i s_i = 1$. Nó lồi, và $G$ bảo toàn nó. Quỹ đạo của $B_0$ compact, nên $C$ bị chặn và do đó compact. Cố định một chuẩn trên $V$. Hàm liên tục $(gB_0)(v, v)$ trên tập compact gồm mọi $g \in G$ và $|v| = 1$ có giá trị nhỏ nhất $m > 0$. Vậy $B(v, v) \ge m$ với mọi $B \in C$ và $|v| = 1$. Một điểm bất động trong $C$ là một tích vô hướng bất biến.

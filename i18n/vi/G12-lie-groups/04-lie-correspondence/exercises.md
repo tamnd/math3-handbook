@@ -82,7 +82,7 @@ Cho $D = \operatorname{diag}(3, \frac13)$ và $\gamma_j(t) = R(2\pi jt) \, D R(-
 :::
 
 ::: exercise exr:lcor-lean-kernel {level=2 lean=true}
-Chứng minh trong Lean: một quaternion đơn vị $q$ thỏa mãn $qx\bar q = x$ với mọi quaternion $x$ là $1$ hoặc $-1$.
+Chứng minh trong Lean: một quaternion đơn vị $q$ thỏa mãn $qx\bar q = x$ với mọi quaternion $x$ thì bằng $1$ hoặc $-1$.
 
 ```lean
 import Mathlib.Algebra.Quaternion
