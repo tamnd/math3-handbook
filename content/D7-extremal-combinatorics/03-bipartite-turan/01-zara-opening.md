@@ -17,7 +17,7 @@ The table with 21 ones comes from the seven points and seven lines in @fig:zara-
 In 1951 K. Zarankiewicz asked such a question for blocks with 3 rows and 3 columns. We allow blocks of every size.
 
 ::: definition def:zara-function (Zarankiewicz function)
-Let $m, n, s, t \ge 1$ be whole numbers. A matrix of zeros and ones with $m$ rows and $n$ columns contains an $s$ by $t$ *block of ones* if there are $s$ different rows and $t$ different columns such that all $st$ places where they meet hold a one. The rows and the columns need not be next to each other. The **Zarankiewicz function** $z(m, n; s, t)$ is the largest number of ones in a matrix with $m$ rows and $n$ columns that contains no $s$ by $t$ block of ones.
+Let $m, n, s, t \ge 1$ be whole numbers. Take a matrix of zeros and ones with $m$ rows and $n$ columns. Suppose that there are $s$ different rows and $t$ different columns such that all $st$ places where they meet hold a one. Then the matrix contains an $s$ by $t$ *block of ones*. The rows and the columns need not be next to each other. The **Zarankiewicz function** $z(m, n; s, t)$ is the largest number of ones in a matrix with $m$ rows and $n$ columns that contains no $s$ by $t$ block of ones.
 :::
 
 So $z(7, 7; 2, 2) = 21$. Some authors use the least number that forces a block, which is larger by one if $s \le m$ and $t \le n$. If $s > m$ or $t > n$, then no block is possible, and $z(m, n; s, t) = mn$. If we exchange the rows and the columns, we get $z(m, n; s, t) = z(n, m; t, s)$.

@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-P. Erdős met the first problem of this kind in 1938 [@erdos1938a]. He asked how many whole numbers up to $n$ one can choose such that all products of two of them are different, and for this he bounded the number of edges of a graph without $C_4$. K. Zarankiewicz asked his question about matrices in 1951. T. Kővári, V. T. Sós and P. Turán answered it with the bound of @sec:zara-matrix in 1954 [@kovari1954], and I. Reiman found the case of equality for $s = t = 2$ in 1958 [@reiman1958].
+P. Erdős met the first problem of this kind in 1938 [@erdos1938a]. He asked how many whole numbers up to $n$ one can choose such that all products of two of them are different. For this he bounded the number of edges of a graph without $C_4$. K. Zarankiewicz asked his question about matrices in 1951. T. Kővári, V. T. Sós and P. Turán answered it with the bound of @sec:zara-matrix in 1954 [@kovari1954], and I. Reiman found the case of equality for $s = t = 2$ in 1958 [@reiman1958].
 
 W. G. Brown found the right order for $K_{3,3}$ in 1966, from spheres in a space over a finite field [@brown1966]. Thirty years later J. Kollár, L. Rónyai and T. Szabó defined the norm graphs, which work for every $s$ [@kollar1996], and N. Alon, Rónyai and Szabó improved them in 1999 [@alonronyai1999].
 

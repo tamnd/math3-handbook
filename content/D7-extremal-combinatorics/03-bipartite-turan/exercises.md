@@ -122,7 +122,7 @@ Write a program that builds the norm graph for $p = 5$, and count its triples of
 
 ## Talk about it
 
-1. A friend says: "The bound for the 7 by 7 table comes from a count of pairs, so the best table must be a geometry." Which part of this is right for $n = 7$, and what goes wrong for $n = 8$?
+1. A friend says: "The bound for the 7 by 7 table counts pairs, so the best table must be a geometry." Which part of this is right for $n = 7$, and what goes wrong for $n = 8$?
 2. The norm graph and the graph $W_k(p)$ both use a prime $p$. In each of the two proofs, where do we use that every nonzero number modulo $p$ has an inverse?
 3. The proof of the bound for even cycles looks at the levels from one vertex. Explain with a drawing why short cycles are the difficulty, and how one long cycle with a chord removes it.
 4. Claims about old conjectures now sometimes appear as preprints before a referee has read them. How would you use such a claim in your own work?

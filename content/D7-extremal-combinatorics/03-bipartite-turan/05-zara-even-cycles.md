@@ -15,15 +15,15 @@ A cycle with 6 vertices and a chord. The filled vertices are the part $A$, the h
 :::
 
 ::: lemma lem:zara-ab-paths (Paths between two parts)
-Let $F$ be a cycle with a chord and $v(F)$ vertices. Let $V(F) = A \cup B$ with $A$ and $B$ disjoint and not empty. Then for each length $\ell$ with $1 \le \ell \le v(F) - 1$ there is a path of length $\ell$ in $F$ with one end in $A$ and the other end in $B$, unless $F$ is bipartite with the classes $A$ and $B$.
+Let $F$ be a cycle with a chord and $v(F)$ vertices. Let $V(F) = A \cup B$ with $A$ and $B$ disjoint and not empty. Suppose that $F$ is not bipartite with the classes $A$ and $B$. Then for each length $\ell$ with $1 \le \ell \le v(F) - 1$ there is a path of length $\ell$ in $F$ with one end in $A$ and the other end in $B$.
 :::
 
-The exception is natural: in a bipartite graph a path of even length has both ends in the same class. For the proof we suppose that a length $\ell$ is missing. The paths on the cycle then show that the coloring is periodic. The paths over the chord show that the period is 2.
+We must exclude this case: in a bipartite graph a path of even length has both ends in the same class. For the proof we suppose that a length $\ell$ is missing. The paths on the cycle then show that the coloring is periodic. The paths over the chord show that the period is 2, and then $F$ is bipartite with the classes $A$ and $B$.
 
 ::: proof
 Let $N = v(F)$, and let the cycle be $v_0 v_1 \dots v_{N-1}$, with indices modulo $N$. Let the chord be $v_0 v_r$. We may assume $2 \le r \le N/2$, since we can go around the cycle in the other direction and start at the other end of the chord. Write $\chi(i)$ for the color of $v_i$, which is $A$ or $B$. Suppose that no path of length $\ell$ has ends of different colors.
 
-*The period.* The path $v_i v_{i+1} \dots v_{i + \ell}$ has length $\ell \le N - 1$. So $\chi(i + \ell) = \chi(i)$ for all $i$. Let $m \ge 1$ be the least number with $\chi(i + m) = \chi(i)$ for all $i$. The set of all periods is closed under sums and differences and contains $\ell$ and $N$. So $m$ divides $\ell$ and $N$, and it divides every other period. Since both colors occur, $m \ge 2$. A statement about $\chi(i)$ for $m$ consecutive numbers $i$ is then true for all $i$. We show that $m = 2$ and that $r$ is odd. Then the colors alternate on the cycle and the ends of the chord have different colors. So $F$ is bipartite with the classes $A$ and $B$.
+*The period.* The path $v_i v_{i+1} \dots v_{i + \ell}$ has length $\ell \le N - 1$. So $\chi(i + \ell) = \chi(i)$ for all $i$. Let $m \ge 1$ be the least number with $\chi(i + m) = \chi(i)$ for all $i$. The set of all periods is closed under sums and differences and contains $\ell$ and $N$. So $m$ divides $\ell$ and $N$, and it divides every other period. Since both colors occur, $m \ge 2$. A statement about $\chi(i)$ for $m$ consecutive numbers $i$ is then true for all $i$. We show that $m = 2$ and that $r$ is odd. Then the colors alternate on the cycle and the ends of the chord have different colors. So $F$ is bipartite with the classes $A$ and $B$, against the assumption.
 
 *Four types of paths over the chord.* A path of length $\ell$ that uses the chord has $j$ edges before the chord and $\ell - 1 - j$ edges after it, for some $j$ with $0 \le j \le \ell - 1$. It can leave each end of the chord in two directions. For example, the path $v_{-j} \dots v_{-1} v_0 v_r v_{r+1} \dots v_{r + \ell - 1 - j}$ is of this kind. It is a path if its two pieces do not meet. The ends have the same color, and we may drop $\ell$ from an index since $m$ divides $\ell$. This gives
 

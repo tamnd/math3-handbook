@@ -25,7 +25,7 @@ Let $a = n^{1/(2k-1)}$, and take the random graph $G(n, p)$ with $p = a/n \le 1$
 For $C_4$, $C_6$ and $C_{10}$ this gives the exponents $\frac{4}{3}$, $\frac{6}{5}$ and $\frac{10}{9}$, below the true values $\frac{3}{2}$, $\frac{4}{3}$ and $\frac{6}{5}$. @fig:zara-exponents shows ten graphs whose exponents are known.
 
 ::: figure fig:zara-exponents {fig=d7-zara-exponents width=1}
-The interval from 1 to 2 with the exponents of ten graphs: 1 for the path $P_4$, $\frac{6}{5}$ for $C_{10}$, $\frac{4}{3}$ for $C_6$ and $\theta_{3,3}$, $\frac{3}{2}$ for $C_4$ and $K_{2,3}$, $\frac{5}{3}$ for $K_{3,3}$, $\frac{7}{4}$ for $K_{4,7}$, $\frac{9}{5}$ for $K_{5,25}$, and 2 for $K_3$.
+The interval from 1 to 2 with the exponents of ten graphs. The exponent is 1 for the path $P_4$, $\frac{6}{5}$ for $C_{10}$, $\frac{4}{3}$ for $C_6$ and $\theta_{3,3}$, and $\frac{3}{2}$ for $C_4$ and $K_{2,3}$. It is $\frac{5}{3}$ for $K_{3,3}$, $\frac{7}{4}$ for $K_{4,7}$, $\frac{9}{5}$ for $K_{5,25}$, and 2 for $K_3$.
 :::
 
 The values come from this chapter and the results that it states: $C_{10}$ and $C_6$ from @cor:zara-three-orders, and $\theta_{3,3}$ from @exr:zara-theta and the subgraph $C_6$. The value for $K_{2,3}$ comes from its subgraph $C_4$ and @thm:tur-kst. For $K_{4,7}$ and $K_{5,25}$ it is the stated theorem on norm graphs with $3! + 1 = 7$ and $4! + 1 = 25$.
