@@ -38,7 +38,7 @@ Cho $M$ đầy đủ và liên thông, và cho $q$ là điểm cắt của $p$ d
 :::
 
 ::: exercise exr:svar-quotients {level=2}
-Cho $\Gamma \ne \{1\}$ là một nhóm hữu hạn các phép đẳng cự của $S^n$, $n \ge 2$, trong đó chỉ $1$ có điểm cố định. Chứng minh rằng $\operatorname{diam}(S^n/\Gamma) < \pi$. Vậy $S^n/\Gamma$ không đạt đến cận của @thm:svar-bonnet-myers.
+Cho $\Gamma \ne \{1\}$ là một nhóm hữu hạn các phép đẳng cự của $S^n$, $n \ge 2$, trong đó chỉ $1$ có điểm bất động. Chứng minh rằng $\operatorname{diam}(S^n/\Gamma) < \pi$. Vậy $S^n/\Gamma$ không đạt đến cận của @thm:svar-bonnet-myers.
 :::
 
 ::: exercise exr:svar-two-closed {level=2}
@@ -50,7 +50,7 @@ Cho $M$ đầy đủ và liên thông, $n \ge 2$, $p \in M$, $c > \frac14$ và $
 :::
 
 ::: exercise exr:svar-weinstein {level=3}
-Cho $M$ compact, liên thông và được định hướng, có số chiều chẵn, với độ cong thiết diện dương. Cho $\varphi$ là một phép đẳng cự của $M$ bảo toàn định hướng. Chứng minh rằng $\varphi$ có một điểm cố định (Weinstein). Từ đó suy ra phần 1 của @thm:svar-synge.
+Cho $M$ compact, liên thông và được định hướng, có số chiều chẵn, với độ cong thiết diện dương. Cho $\varphi$ là một phép đẳng cự của $M$ bảo toàn định hướng. Chứng minh rằng $\varphi$ có một điểm bất động (Weinstein). Từ đó suy ra phần 1 của @thm:svar-synge.
 :::
 
 ::: exercise exr:svar-minimal {level=3}

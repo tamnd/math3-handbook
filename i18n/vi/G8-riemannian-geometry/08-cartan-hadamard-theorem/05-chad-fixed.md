@@ -26,7 +26,7 @@ Trừ đi $(1 - t)r^2$, chia cho $t$, rồi cho $t \to 0$.
 Trong @fig:chad-centre, ba điểm của $A$ xác định hình cầu.
 
 ::: figure fig:chad-centre {fig=g8-chad-centre width=1.0}
-(a) Năm điểm của $\mathbb{H}^2$, hình cầu nhỏ nhất chứa chúng, và tâm $c$ của nó. Ba điểm trong số đó nằm trên biên. Đường gấp khúc cho thấy $40$ bước đầu tiên của quy tắc điểm xa nhất trong Mục 8.9. (b) Khoảng cách $d(c_i, c)$ với quy tắc này và cận $r/\sqrt{i}$, trong đó $r = 1.797$. Cả hai trục đều có thang logarit.
+(a) Năm điểm của $\mathbb{H}^2$, hình cầu nhỏ nhất chứa chúng, và tâm $c$ của nó. Ba điểm trong số đó nằm trên biên. Đường gấp khúc cho thấy $40$ bước đầu tiên của quy tắc điểm xa nhất trong Mục 8.9. (b) Khoảng cách $d(c_i, c)$ với quy tắc này và cận $r/\sqrt{i}$, trong đó $r = 1.797$. Cả hai trục đều có thang lôgarit.
 :::
 
 ::: theorem thm:chad-cartan-fixed-point (Định lý điểm bất động của Cartan)

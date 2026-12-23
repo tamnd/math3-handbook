@@ -129,7 +129,7 @@ Vế phải là $\sqrt{1 + r^2} \, (\sqrt{1 + r^2} - r) = \frac{\sqrt{1 + r^2}}{
 :::
 
 ::: solution exr:svar-weinstein
-Giả sử $\varphi$ không có điểm cố định. Hàm $x \mapsto d(x, \varphi(x))$ liên tục trên $M$ compact. Vậy nó có một giá trị nhỏ nhất $\ell > 0$, tại một điểm $p$. Cho $\gamma \colon [0, \ell] \to M$ là một đường trắc địa ngắn nhất có tốc độ đơn vị từ $p$ đến $\varphi(p)$.
+Giả sử $\varphi$ không có điểm bất động. Hàm $x \mapsto d(x, \varphi(x))$ liên tục trên $M$ compact. Vậy nó có một giá trị nhỏ nhất $\ell > 0$, tại một điểm $p$. Cho $\gamma \colon [0, \ell] \to M$ là một đường trắc địa ngắn nhất có tốc độ đơn vị từ $p$ đến $\varphi(p)$.
 
 *Vận tốc.* Ta chứng minh rằng $d\varphi_p \gamma'(0) = \gamma'(\ell)$. Cho $x = \gamma(t)$ với $0 < t < \ell$. Đi dọc theo $\gamma$ từ $x$ đến $\varphi(p)$, rồi dọc theo $\varphi \circ \gamma$ đến $\varphi(x)$. Đường này có độ dài $(\ell - t) + t = \ell$. Vì $d(x, \varphi(x)) \ge \ell$, nó là một đường cong ngắn nhất. Vậy nó không có chỗ gãy tại $\varphi(p)$ (@cor:rgeo-shortest-is-geodesic). Đó là điều cần chứng minh.
 
@@ -137,7 +137,7 @@ Giả sử $\varphi$ không có điểm cố định. Hàm $x \mapsto d(x, \varp
 
 *Các đường cong ngắn hơn.* Đặt $c_s(t) = \exp(sE(t))$ và $x_s = \exp_p(se)$. Khi đó $c_s$ đi từ $x_s$ đến $\exp(s \, d\varphi_p e) = \varphi(x_s)$. Biến phân bậc nhất của độ dài bằng $0$, vì $E \perp \gamma'$, và $Z = 0$. Theo @eq:svar-length, biến phân bậc hai là $-\int_0^\ell K(E, \gamma') \, dt < 0$. Vậy $d(x_s, \varphi(x_s)) < \ell$ với $s \ne 0$ nhỏ. Đây là một mâu thuẫn.
 
-*Định lý Synge.* Cho $M$ compact, liên thông và được định hướng, với $K > 0$ và $n$ chẵn. Phủ phổ dụng $\tilde{M}$ của nó với mêtric của @prop:rmet-covering-metric là compact, như trong chứng minh của @cor:svar-finite-group. Nó được định hướng bởi nâng của định hướng, và nó có $K > 0$. Một phép biến đổi phủ $\tau$ là một phép đẳng cự của $\tilde{M}$. Nó bảo toàn định hướng, vì phép chiếu bảo toàn định hướng và không đổi khi hợp với $\tau$. Vậy $\tau$ có một điểm cố định, và do đó $\tau = 1$. Theo @thm:covr-deck-group, $\pi_1(M)$ tầm thường.
+*Định lý Synge.* Cho $M$ compact, liên thông và được định hướng, với $K > 0$ và $n$ chẵn. Phủ phổ dụng $\tilde{M}$ của nó với mêtric của @prop:rmet-covering-metric là compact, như trong chứng minh của @cor:svar-finite-group. Nó được định hướng bởi nâng của định hướng, và nó có $K > 0$. Một phép biến đổi phủ $\tau$ là một phép đẳng cự của $\tilde{M}$. Nó bảo toàn định hướng, vì phép chiếu bảo toàn định hướng và không đổi khi hợp với $\tau$. Vậy $\tau$ có một điểm bất động, và do đó $\tau = 1$. Theo @thm:covr-deck-group, $\pi_1(M)$ tầm thường.
 :::
 
 ::: solution exr:svar-minimal

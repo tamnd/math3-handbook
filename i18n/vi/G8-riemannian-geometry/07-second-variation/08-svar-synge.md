@@ -80,7 +80,7 @@ Gọi $P \colon T_pM \to T_qM$ là phép vận chuyển song song dọc theo $\g
 :::
 
 ::: example ex:svar-frankel (Các không gian con xạ ảnh)
-Trong $\mathbb{C}P^n$, các không gian con $\mathbb{C}P^a$ và $\mathbb{C}P^b$ là các thành phần liên thông của các tập điểm cố định của các phép đẳng cự, nên chúng hoàn toàn trắc địa (@prop:rgeo-fixed-set). Chúng gặp nhau nếu $a + b \ge n$, như đại số tuyến tính cũng cho thấy. Trong $S^2 \times S^2$ với mêtric tích, $S^2 \times \{x\}$ và $S^2 \times \{y\}$ rời nhau với $x \ne y$, và tổng các số chiều là $4$. Ở đó $K$ có không điểm. Vậy với một mêtric có $K > 0$ trên $S^2 \times S^2$, hai mặt cầu này không thể cùng hoàn toàn trắc địa.
+Trong $\mathbb{C}P^n$, các không gian con $\mathbb{C}P^a$ và $\mathbb{C}P^b$ là các thành phần liên thông của các tập điểm bất động của các phép đẳng cự, nên chúng hoàn toàn trắc địa (@prop:rgeo-fixed-set). Chúng gặp nhau nếu $a + b \ge n$, như đại số tuyến tính cũng cho thấy. Trong $S^2 \times S^2$ với mêtric tích, $S^2 \times \{x\}$ và $S^2 \times \{y\}$ rời nhau với $x \ne y$, và tổng các số chiều là $4$. Ở đó $K$ có không điểm. Vậy với một mêtric có $K > 0$ trên $S^2 \times S^2$, hai mặt cầu này không thể cùng hoàn toàn trắc địa.
 :::
 
 ::: check chk:svar-synge
