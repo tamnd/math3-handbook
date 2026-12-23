@@ -58,15 +58,15 @@ The topics below appear in more than one volume. Their homes are fixed now so th
 
 ## 4. Edges between shelves (generated)
 
-The graph has 594 direct edges: 361 inside a shelf and 233 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
+The graph has 596 direct edges: 362 inside a shelf and 234 across shelves. A row is the shelf of the prerequisite, a column the shelf of the dependent volume.
 
 | From \ to | S | F | A | N | G | T | D | P | C | X |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S | 28 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | F | 0 | 30 | 3 | 1 | 3 | 1 | 2 | 0 | 0 | 2 |
 | A | 0 | 7 | 37 | 3 | 13 | 4 | 5 | 1 | 3 | 6 |
-| N | 0 | 3 | 3 | 73 | 13 | 5 | 2 | 9 | 20 | 3 |
-| G | 0 | 7 | 11 | 13 | 59 | 6 | 2 | 0 | 8 | 12 |
+| N | 0 | 3 | 3 | 73 | 14 | 5 | 2 | 9 | 20 | 3 |
+| G | 0 | 7 | 11 | 13 | 60 | 6 | 2 | 0 | 8 | 12 |
 | T | 0 | 1 | 2 | 0 | 0 | 28 | 0 | 0 | 1 | 5 |
 | D | 0 | 2 | 3 | 0 | 0 | 0 | 33 | 3 | 5 | 2 |
 | P | 0 | 1 | 0 | 5 | 1 | 2 | 5 | 23 | 14 | 0 |
@@ -86,7 +86,7 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 | elementary | S1 (301), S2 (300), S3 (299), S4 (298), S5 (297), S6 (296), S7 (295), S8 (294) |
 | middle | S9 (292), S10 (291), S11 (290), S12 (289), S13 (289), S14 (288) |
 | high | S15 (287), S17 (285), S18 (283), S20 (282), S16 (281), S19 (280), S21 (280), S23 (279) |
-| undergraduate | F1 (275), A1 (261), N1 (261), N3 (238), A2 (231), F3 (224), G1 (221), N2 (200) |
+| undergraduate | F1 (275), A1 (261), N1 (261), N3 (238), A2 (231), F3 (224), G1 (221), N2 (202) |
 | graduate | A10 (55), N11 (42), G8 (31), G13 (28), G14 (26), N13 (22), G11 (20), N12 (20) |
 | research | T12 (6), X1 (6), G23 (4), A12 (3), C16 (3), N21 (3), F25 (2), G21 (2) |
 
