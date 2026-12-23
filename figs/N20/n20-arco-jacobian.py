@@ -17,7 +17,7 @@ assert gram == 9 and minors == [2, 1, -2] and sum(m * m for m in minors) == gram
 assert math.isclose(np.linalg.norm(np.cross(L[:, 0], L[:, 1])), 3)
 ALT = ("Two panels. (a) The unit square with the unit vectors e1 and e2 along two sides. (b) A parallelogram in space, spanned "
        "by the vectors L e1 and L e2 from the origin and marked with the area 3. Under it, on the floor, is its projection, a "
-       "grey rectangle of the area 2. Dashed vertical lines join the corners.")
+       "gray rectangle of the area 2. Dashed vertical lines join the corners.")
 
 
 @figure("n20-arco-jacobian", size=(FULL * 0.95, 2.5), panels=2, share=False, ratios=(2, 3), view=(-112, 24), alt=ALT)

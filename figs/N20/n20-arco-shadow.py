@@ -53,7 +53,7 @@ for d, turn, value in (((0, 0, 1), 0, 1), ((1, 1, 0), 0, 2), ((1, 1, 1), 15, 3))
     assert math.isclose(area(shadow), math.sqrt(value), rel_tol=1e-7)
     assert math.isclose(sum(abs(m[2, a]) for a, _ in FACES) / 2, math.sqrt(value))
     CASES.append((m, shadow))
-ALT = ("Three panels. In each a cube floats over a floor and has a grey shadow under it, with dashed vertical lines from the "
+ALT = ("Three panels. In each a cube floats over a floor and has a gray shadow under it, with dashed vertical lines from the "
        "corners. (a) The cube stands upright, and the shadow is a square. (b) The cube stands on an edge, and the shadow is a "
        "longer rectangle. (c) The cube stands on a corner, and the shadow is a regular hexagon.")
 

@@ -29,7 +29,7 @@ The minors for the rows $\{1, 2\}$, $\{1, 3\}$ and $\{2, 3\}$ are $2$, $1$ and $
 :::
 
 ::: figure fig:arco-jacobian {fig=n20-arco-jacobian width=0.95}
-(a) The unit square. (b) Its image under the map $L$ of @ex:arco-parallelogram, a parallelogram of area $J_L = 3$. The grey parallelogram on the floor is the projection onto the plane of the first two coordinates. It has the area $2$, one of the three minors.
+(a) The unit square. (b) Its image under the map $L$ of @ex:arco-parallelogram, a parallelogram of area $J_L = 3$. The gray parallelogram on the floor is the projection onto the plane of the first two coordinates. It has the area $2$, one of the three minors.
 :::
 
 Four cases occur again and again.
