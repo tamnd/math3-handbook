@@ -217,7 +217,24 @@ with the sum 1024. The two types with 6 families are the stars and the families 
 ::: solution exr:sset-lean-sperner
 In Mathlib the theorem says that the size is at most $\binom{c}{\lfloor c/2 \rfloor}$, where $c$ is the size of the type. For the type `Fin 4` this is $\binom{4}{2} = 6$. For Part 2 we take all sets with two elements. If $A \subseteq B$ and both have two elements, then $A = B$.
 
-LEANCODE
+```lean
+import Mathlib.Combinatorics.SetFamily.LYM
+
+open Finset
+
+theorem four_le (F : Finset (Finset (Fin 4)))
+    (hF : IsAntichain (· ⊆ ·) (F : Set (Finset (Fin 4)))) : #F ≤ 6 := by
+  have h := hF.sperner
+  simp only [Fintype.card_fin] at h
+  exact h.trans (by decide)
+
+theorem four_sharp : ∃ F : Finset (Finset (Fin 4)),
+    IsAntichain (· ⊆ ·) (F : Set (Finset (Fin 4))) ∧ #F = 6 := by
+  refine ⟨powersetCard 2 univ, ?_, by decide⟩
+  intro A hA B hB hne hsub
+  simp only [mem_coe, mem_powersetCard] at hA hB
+  exact hne (eq_of_subset_of_card_le hsub (by rw [hA.2, hB.2]))
+```
 
 The code was checked with Lean 4.36.0 and Mathlib.
 :::
