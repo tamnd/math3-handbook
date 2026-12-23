@@ -33,7 +33,7 @@ For a function $f$ on $X$ we write $X_a$ for the set $\{ f \leq a \}$. If $a$ is
 ::: theorem thm:mrse-regular-interval (No critical value, no change) {lean="none: Mathlib has no deformation of sublevel sets by a flow"}
 Let $f \colon X \to \mathbb{R}$ be smooth and $a < b$. Suppose that $W = f^{-1}([a, b])$ is compact and contains no critical point of $f$.
 
-1. Let $\partial X = \emptyset$, or let $\partial X \cap W$ be a union of components of $\partial X$, and let each of them have one of two properties: $f = a$ on it and $f \geq a$ near it, or $f = b$ on it and $f \leq b$ near it. Then there is a diffeomorphism $\Phi \colon f^{-1}(a) \times [a, b] \to W$ with $\Phi(q, a) = q$ and $f(\Phi(q, t)) = t$, and $X_a$ is a [[deformation-retraction|deformation retract]] of $X_b$.
+1. Let $\partial X = \emptyset$, or let $\partial X \cap W$ be a union of components of $\partial X$. In the second case let each of these components have one of two properties: $f = a$ on it and $f \geq a$ near it, or $f = b$ on it and $f \leq b$ near it. Then there is a diffeomorphism $\Phi \colon f^{-1}(a) \times [a, b] \to W$ with $\Phi(q, a) = q$ and $f(\Phi(q, t)) = t$, and $X_a$ is a [[deformation-retraction|deformation retract]] of $X_b$.
 2. Let $U$ be a neighbourhood of $W$ with $U \cap \partial X = \emptyset$. Then there is a diffeomorphism of $X$ that maps $X_a$ onto $X_b$ and is the identity outside $U$.
 
 If $\xi$ is a gradient-like field for $f$, we can choose $\Phi$ such that the curves $t \mapsto \Phi(q, t)$ run along flow lines of $\xi$.
