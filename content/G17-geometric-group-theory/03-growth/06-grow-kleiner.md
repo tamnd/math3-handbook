@@ -45,7 +45,7 @@ Let $b(n) \leq Cn^d$ for all $n \geq 1$. Then the harmonic Lipschitz functions o
 *Plan.* Let $W$ be a space of such functions with the finite dimension $D$. For $f \in W$ let $Q_R(f) = \sum_{B(R)} f^2$. Cover $B(R)$ by $N$ small balls (@fig:grow-covering). If $f$ has the mean $0$ on each of them, the two lemmas make $Q_R(f)$ much smaller than $Q_{8R}(f)$. These are only $N$ conditions. So if $D$ is much more than $N$, then $Q_{8R}$ is much larger than $Q_R$ in most directions of $W$. But polynomial growth says that $Q_{8R}$ cannot be so large at all scales $R$. Hence $D$ is at most $2N$.
 
 ::: figure fig:grow-covering {fig=g17-grow-covering width=1.0}
-The covering in the proof for $\mathbb{Z}^2$, with $R = 16$ and $r = 2$. (a) Disjoint balls $B(x_i, r)$ with centres in $B(R)$, as many as possible. (b) The balls $B(x_i, 2r)$ cover $B(R)$. A point can lie in several of them, but the number is bounded.
+The covering in the proof for $\mathbb{Z}^2$, with $R = 16$ and $r = 2$. (a) Disjoint balls $B(x_i, r)$ with centres in $B(R)$. No other such ball fits between them. (b) The balls $B(x_i, 2r)$ cover $B(R)$. A point can lie in several of them, but the number is bounded.
 :::
 
 ::: proof
