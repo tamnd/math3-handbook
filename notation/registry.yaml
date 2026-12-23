@@ -1002,6 +1002,8 @@ symbols:
         meaning: the pure point, absolutely continuous and singular continuous spectra, as sigma_pp, sigma_ac, sigma_sc
       - scope: N16/07-spectral-theory
         meaning: 'the spectral measure of a function f on the circle, as \sigma_f'
+      - scope: N12/08-essential-spectrum
+        meaning: the discrete and essential spectra, as sigma_d, sigma_ess
   - latex: '\Sigma'
     meaning: the matrix of the singular values in the SVD
     concept: svd

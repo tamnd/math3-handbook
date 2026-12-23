@@ -80,7 +80,7 @@ With `BoxEigenvalues` of `examples/N12/essential`, compute the four lowest eigen
 :::
 
 ::: exercise exr:essp-lean-compact {level=2 lean=true}
-Prove in Lean with Mathlib that for continuous linear maps $S, T$ on a normed space over $\mathbb{C}$, if $S$ and $T - S$ are compact then $T$ is compact, with `IsCompactOperator.add`. Explain why this is the step "$C - A$ compact" in the proof of @thm:essp-weyl when $A$ and $C$ are bounded.
+Prove in Lean with Mathlib that for continuous linear maps $S$, $T$ on a normed space over $\mathbb{C}$, if $S$ and $T - S$ are compact then $T$ is compact, with `IsCompactOperator.add`. Then show that "$C - A$ is compact" is a transitive relation. By @thm:essp-weyl the essential spectrum is the same for all bounded self-adjoint operators in one class of this relation.
 :::
 
 ## Talk about it
