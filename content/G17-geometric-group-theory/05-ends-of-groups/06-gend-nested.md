@@ -8,7 +8,7 @@ Two narrow cuts can cross each other, as two lines on a sheet of paper do. We wa
 Let $A$ and $B$ be cuts. The four sets $A \cap B$, $A \cap B^*$, $A^* \cap B$ and $A^* \cap B^*$ are the *corners* of $A$ and $B$. The corners $A \cap B$ and $A^* \cap B^*$ are *opposite*, and so are the other two. $A$ and $B$ are **nested cuts** if at least one corner is empty. Otherwise they *cross*.
 :::
 
-So $A$ and $B$ are nested exactly if one of $A \subseteq B$, $A \subseteq B^*$, $A^* \subseteq B$ and $A^* \subseteq B^*$ holds. A finite corner is not enough. The complements have the same four corners.
+So $A$ and $B$ are nested exactly if one of $A \subseteq B$, $A \subseteq B^*$, $A^* \subseteq B$ and $A^* \subseteq B^*$ holds. A finite corner is not enough. The complements have the same four corners. @fig:gend-corners shows the edges between the corners.
 
 ::: figure fig:gend-corners {fig=g17-gend-corners width=0.95}
 Left: two cuts $A$ and $B$ and the edges between their four corners. The edges $1$ to $4$ join neighbouring corners and count once on each side of @eq:gend-corners. The edge $5$ between the corners $A \cap B$ and $A^* \cap B^*$ counts twice on each side. The edge $6$ between the other two corners counts only on the right. Right: the two opposite corners $A \cap B$ and $A^* \cap B^*$ do not cross.

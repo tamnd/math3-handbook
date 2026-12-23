@@ -72,7 +72,7 @@ This is a subset of $\mathcal{M}$. So its cuts are narrow and nested, and $\math
 Suppose that some element maps $A$ to $A^*$. Then $\mathcal{E} = \{ gA : g \in G \}$. Let $T'$ be the tree that we get from $T$ when we put a new vertex in the middle of each edge. The edges of $T'$ are the halves of the edges of $T$. The half that ends at $[C]$ belongs to the cut $C$, so the edges of $T'$ correspond to the cuts in $\mathcal{E}$, and they form one orbit. An element that keeps a half also keeps the whole edge, so the stabilizers are finite. No element exchanges an old vertex and a new one, so there are no inversions. An old vertex is not fixed by $G$, as we saw. If $G$ fixed a new vertex, then it would keep an edge of $T$. But the stabilizer of an edge is finite and $G$ is infinite.
 :::
 
-The last claim matters, since each group acts on a star and fixes its centre. Chapter 6 reads from the action how $G$ is glued from the stabilizers of vertices along the finite stabilizer of an edge. This is the theorem of Stallings.
+The last claim matters, since each group acts on a star and fixes its centre. Chapter 6 reads from the action how $G$ is glued from the stabilizers of vertices along the finite stabilizer of an edge. This is the theorem of Stallings. @fig:gend-nested shows an example.
 
 ::: figure fig:gend-nested {fig=g17-gend-nested width=0.95}
 The group $\mathbb{Z}/2 * \mathbb{Z}/3$. Left: its Cayley graph with the narrow cuts through the $c$-edges. Right: the tree $T'$. Each triangle gives a vertex of valence $3$, and each $c$-edge gives a new vertex of valence $2$.

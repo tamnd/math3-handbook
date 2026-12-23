@@ -22,14 +22,14 @@ If $X \setminus K$ has two infinite components for a finite $K$, then each of th
 Let $X$ be a graph that has a cut, and let $k$ be the least number of edges in $\partial A$ for all cuts $A$ of $X$. A **narrow cut** is a cut $A$ with $|\partial A| = k$.
 :::
 
-If $A$ is narrow, then so is $A^*$, and so is $gA$ for each automorphism $g$ of $X$. The number $k$ depends on the graph and not only on the group.
+If $A$ is narrow, then so is $A^*$, and so is $gA$ for each automorphism $g$ of $X$. The number $k$ depends on the graph and not only on the group. @fig:gend-narrow shows a narrow cut and a wider one.
 
 ::: figure fig:gend-narrow {fig=g17-gend-narrow width=0.9}
 The Cayley graph of $\mathbb{Z}$ with the generators $1$ and $2$. The narrow cut has three edges. The wide cut separates the same two ends, but it has five edges.
 :::
 
 ::: example ex:gend-narrow (Four narrow cuts)
-**The integers.** For the generator $1$ the narrow cuts are the sets $\{ x \geq n \}$ and their complements, with $k = 1$. For the generators $1$ and $2$ the set $A = \{ x \geq n \}$ has the boundary edges from $n - 1$ to $n$, from $n - 2$ to $n$ and from $n - 1$ to $n + 1$. We show that $k = 3$. There are three infinite paths in both directions with no common edge: all integers with steps of $1$, the even numbers and the odd numbers with steps of $2$. Let $A$ be a cut. The graph has two ends, one in $A$ and one in $A^*$, so each of the three paths has an edge in $\partial A$ (@fig:gend-narrow). If $|\partial A| = 3$, then the path with steps of $1$ has exactly one edge in $\partial A$. So $A$ is $\{ x \geq n \}$ or its complement for some $n$, and there are no other narrow cuts.
+**The integers.** For the generator $1$ the narrow cuts are the sets $\{ x \geq n \}$ and their complements, with $k = 1$. For the generators $1$ and $2$ the set $A = \{ x \geq n \}$ has the boundary edges from $n - 1$ to $n$, from $n - 2$ to $n$ and from $n - 1$ to $n + 1$. We show that $k = 3$. There are three infinite paths in both directions with no common edge: all integers with steps of $1$, the even numbers and the odd numbers with steps of $2$. Let $A$ be a cut. The graph has two ends, one in $A$ and one in $A^*$, so each of the three paths has an edge in $\partial A$. If $|\partial A| = 3$, then the path with steps of $1$ has exactly one edge in $\partial A$. So $A$ is $\{ x \geq n \}$ or its complement for some $n$, and there are no other narrow cuts.
 
 **The ladder.** For $\mathbb{Z} \times \mathbb{Z}/2$ with the generators $(1, 0)$ and $(0, 1)$ the Cayley graph is a ladder. The rungs are single edges, since $(0, 1)$ has order $2$. The two rails are paths with no common edge, so $k = 2$, and $\{ (x, i) : x \geq n \}$ is a narrow cut. By @exr:gend-ladder all others are complements of such sets.
 
