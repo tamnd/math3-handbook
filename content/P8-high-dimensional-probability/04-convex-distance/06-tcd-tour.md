@@ -2,11 +2,11 @@
 title: The shortest tour
 ---
 
-A drone must visit $N$ random places in a square town and return to its start. How much does the length of the shortest tour vary from one day to the next? The length grows with $N$, but its fluctuations do not.
+A drone visits $N$ random places in a square town and returns to its start. How much does the length of the shortest tour vary from day to day? The length grows with $N$, but its fluctuations do not.
 
 A tour of the points $x_1, \ldots, x_N$ of $[0, 1]^2$ visits the points in some cyclic order $i_1, i_2, \ldots, i_N, i_1$. Its steps are the distances $\lvert x_{i_{k+1}} - x_{i_k} \rvert$, and its length is their sum. Let $T(x)$ be the least length of a tour. For $N = 1$ it is $0$, and for $N = 2$ it is twice the distance of the points.
 
-Which weights certify that $T(x)$ is large? The convex distance asks for a bound for the sum of the squares of the weights. So we want a tour in which the sum of the squares of the steps is bounded, whatever $N$ is. This is plausible, because $N$ steps of the order $1/\sqrt N$ have a bounded sum of squares.
+Which weights certify that $T(x)$ is large? We need a bound for the sum of their squares, so we want a tour in which the sum of the squares of the steps is bounded for all $N$. This is plausible, because $N$ steps of the order $1/\sqrt N$ have a bounded sum of squares.
 
 ::: lemma lem:tcd-squares (A tour with small steps) {lean="none: a recursion on triangles in the plane, not in Mathlib"}
 All points $x_1, \ldots, x_N \in [0, 1]^2$, with $N \ge 1$, have a tour in which the sum of the squares of the steps is at most $4$.
@@ -33,7 +33,7 @@ Let $J$ be nonempty. Start with a tour of $y$ that has the length $T(y)$. It vis
 Now visit the points of $x$ in the order in which the walk reaches them for the first time, and leave out all other stops. By the triangle inequality this tour of $x$ is not longer than the walk.
 :::
 
-In this proof the weights change with $x$, and no fixed weights would do. If one point moves, the tour can change by a constant. So bounded differences give only a window of the order $\sqrt N$, and this is the order of the length itself.
+In this proof the weights change with $x$. If one point moves, the tour can change by a constant. So bounded differences give only a window of the order $\sqrt N$, and this is the order of the length itself.
 
 ::: proposition prop:tcd-tour-mean (The order of the length) {lean="none: a computation with a nearest neighbor"}
 Every $x \in ([0, 1]^2)^N$ has $T(x) \le 2\sqrt N$. If the $X_i$ are independent and uniform and $N \ge 2$, then $\mathbb{E} \, T(X) \ge \frac12 \sqrt N$.
@@ -42,15 +42,14 @@ Every $x \in ([0, 1]^2)^N$ has $T(x) \le 2\sqrt N$. If the $X_i$ are independent
 The upper bound is @lem:tcd-squares with the Cauchy-Schwarz inequality. For the lower bound compare each step with the distance to the nearest other point (@exr:tcd-tour-mean). @fig:tcd-tour shows both bounds.
 
 ::: figure fig:tcd-tour {fig=p8-tcd-tour width=1.0 panels=2}
-Left: a tour of $200$ random points, found by local search, with the length TOURLEN. Right: the lengths of the tours that the same search finds for $40$ random sets with $N = 25$, $50$, $100$, $200$ and $400$ points (dots), and the bounds $\frac12 \sqrt N$ and $2 \sqrt N$ of @prop:tcd-tour-mean (dashed).
+Left: a tour of $200$ random points, found by local search, with the length $10.77$. Right: the lengths of the tours that the same search finds for $40$ random sets with $N = 25$, $50$, $100$ and $200$ points (dots), and the bounds $\frac12 \sqrt N$ and $2 \sqrt N$ of @prop:tcd-tour-mean (dashed).
 :::
 
-The search changes a tour as long as a small change makes it shorter. So the lengths in @fig:tcd-tour are upper bounds for $T(X)$. In the samples their standard deviation is TOURSD for the five values of $N$, while their median grows from TOURMED1 to TOURMED2.
+The search need not find the shortest tour, so the lengths in @fig:tcd-tour are upper bounds for $T(X)$. In the samples their standard deviation is between $0.24$ and $0.35$ for each $N$, while their median grows from $4.28$ to $11.02$.
 
 Jillian Beardwood, John Halton and John Hammersley proved more about the size. For independent uniform points $T(X)/\sqrt N$ converges to a constant with probability $1$ [@beardwood1959]. No formula for the constant is known.
 
 ::: check chk:tcd-tour
 1. Let $N = 4$ and let the points be the corners of the square. Find $T(x)$ and the sum of the squares of the steps.
 2. Where does the proof of @thm:tcd-tour use that a walk can pass through a point more than once?
-3. For a cube $[0, 1]^3$ and $N$ points, which order does a typical step have? Would the sum of the squares stay bounded?
 :::

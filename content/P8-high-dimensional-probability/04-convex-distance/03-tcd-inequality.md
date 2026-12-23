@@ -2,7 +2,7 @@
 title: Talagrand's inequality
 ---
 
-A set $A$ with a probability of at least $\frac12$ has almost the whole product space within a bounded convex distance. This is true for each product and for each $n$. The theorem says more: it bounds an exponential moment, and it holds for sets of any probability.
+If $\mathbb{P}(A) \ge \frac12$, then nearly all points have a bounded convex distance to $A$, for each product and each $n$. The theorem says more: it bounds an exponential moment, and it holds for sets of any probability.
 
 ::: theorem thm:tcd-talagrand (Talagrand's inequality) {lean="none: not in Mathlib; the induction needs measures on sections"}
 Let $X = (X_1, \ldots, X_n)$ have independent coordinates with values in closed sets $S_i \subseteq \mathbb{R}^d$, and let $A \subseteq S$ be nonempty and compact. Then
@@ -17,7 +17,7 @@ The mean needs a measurable function. For this we take a compact set $A$.
 Let $A \subseteq S$ be nonempty and compact. Then $\{ x \in S : d_T(x, A) \le a \}$ is closed for each $a \ge 0$. In particular, $x \mapsto d_T(x, A)$ is a Borel function.
 :::
 
-A limit can only make coordinates equal, and it cannot make equal coordinates different. So $d_T$ can jump down in a limit, but not up. @exr:tcd-measurable has the steps.
+A limit can only make coordinates equal, and it cannot make equal coordinates different. So $d_T$ can jump down in a limit, but not up. An example is $A = \{0\}$ in $[0, 1]$ with the points $\frac1k \to 0$. @exr:tcd-measurable has the steps.
 
 ## One inequality for numbers
 
@@ -32,7 +32,7 @@ For $r \le e^{-1/2}$ we can take $\lambda = 0$, and for $r \ge e^{-1/2}$ we can 
 The two choices are the places where the left side is least. @exr:tcd-exponent proves the lemma, and @fig:tcd-exponent shows how close the two sides are.
 
 ::: figure fig:tcd-exponent {fig=p8-tcd-exponent width=0.62}
-The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ (solid) and the line $2 - r$ (dashed). For $r \le e^{-1/2} = 0.607$ the least value is $e^{1/4} = 1.284$. The two curves touch at $r = 1$.
+The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ (solid) and the line $2 - r$ (dashed). For $r \le e^{-1/2} = 0.607$ (thin line) the least value is $e^{1/4} = 1.284$. The two curves touch at $r = 1$.
 :::
 
 ## The proof
@@ -40,7 +40,7 @@ The least value of $r^{-\lambda} e^{(1-\lambda)^2/4}$ over $\lambda \in [0, 1]$ 
 The proof is an induction on $n$. Cut the set $A \subseteq S' \times S_{n+1}$ at the last coordinate $\omega$. The section $A_\omega$ can be small. The projection $B$ of $A$ to $S'$ is larger, but it costs one more change, in the last coordinate. We go to $A_\omega$ with the weight $\lambda$ and to $B$ with the weight $1 - \lambda$. @fig:tcd-induction shows the sets.
 
 ::: figure fig:tcd-induction {fig=p8-tcd-induction width=0.72}
-A compact set $A$ (shaded) in a product $S' \times S_{n+1}$, its section $A_\omega$ at the height $\omega$ (thick) and its projection $B$ to $S'$ (thick, on the axis). From $(x, \omega)$ one can move at the height $\omega$ to $A_\omega$, or change the last coordinate and move to a point of $A$ over $B$.
+A compact set $A$ (shaded) in a product $S' \times S_{n+1}$, its section $A_\omega$ at the height $\omega$ (thick) and its projection $B$ to $S'$ (thick, on the axis, under the dashed lines). From $(x, \omega)$ one can move at the height $\omega$ to $A_\omega$, or change the last coordinate and move to a point of $A$ over $B$.
 :::
 
 ::: proof (Proof of @thm:tcd-talagrand)
@@ -83,15 +83,14 @@ Let $\mathbb{P}(A) > 0$, and let $0 < \delta < \mathbb{P}(A)$. The law of $X$ is
 :::
 
 ::: example ex:tcd-half (A set with half of the probability)
-Let $\mathbb{P}(A) = \frac12$, and let $B$ be a Borel set in which $d_T(\cdot, A) \ge t$. Then $\mathbb{P}(B) \le 2e^{-t^2/4}$. This is below $1$ percent for $t \ge 4.61$, for each $n$ and each law of the coordinates. By @eq:tcd-compare we can take the points with $d_H(x, A) \ge t \sqrt n$ as $B$, if they are a Borel set. So the inequality contains a bound for the Hamming distance with a window of the order $\sqrt n$, as in @prop:cms-cube.
+Let $\mathbb{P}(A) = \frac12$, and let $B$ be a Borel set in which $d_T(\cdot, A) \ge t$. Then $\mathbb{P}(B) \le 2e^{-t^2/4}$. This is below $1$ percent for $t \ge 4.61$, for each $n$ and each law of the coordinates. By @eq:tcd-compare we can take the points with $d_H(x, A) \ge t \sqrt n$ as $B$, if they are a Borel set. This is a window of the order $\sqrt n$ for the Hamming distance, as in @prop:cms-cube.
 :::
 
 ::: remark rem:tcd-general (Other products)
-Talagrand proved @eq:tcd-talagrand for arbitrary probability spaces in the place of the closed sets $S_i$, and for each set $A$ of the product [@talagrand1995, Section 4.1]. There $d_T(\cdot, A)$ need not be measurable, and an upper integral takes the place of the mean. For the uses in this chapter closed subsets of $\mathbb{R}^d$ are enough.
+Talagrand proved @eq:tcd-talagrand for arbitrary probability spaces in the place of the closed sets $S_i$, and for each set $A$ of the product [@talagrand1995, Section 4.1]. There $d_T(\cdot, A)$ need not be measurable, and an upper integral takes the place of the mean.
 :::
 
 ::: check chk:tcd-inequality
 1. Where does the proof use that the coordinates are independent?
-2. What does @cor:tcd-borel say for $t = \sqrt n$ and $S = \{0, 1\}^n$ with $A = \{y\}$ and fair bits? Compare with the true value.
-3. Why does the proof not take $\lambda = 1$ for each $\omega$, and why not $\lambda = 0$?
+2. Why does the proof not take $\lambda = 1$ for each $\omega$, and why not $\lambda = 0$?
 :::

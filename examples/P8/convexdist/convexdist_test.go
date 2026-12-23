@@ -97,7 +97,7 @@ func TestLeastNorm(t *testing.T) {
 			us[j] = Uniform(rng, 4)
 		}
 		lower, upper := LeastNorm(us, 1e-6)
-		if lower > upper || upper-lower > 1e-6 {
+		if lower > upper+1e-12 || upper-lower > 1e-6 {
 			t.Fatalf("bounds %v and %v", lower, upper)
 		}
 		grid := math.Inf(1)

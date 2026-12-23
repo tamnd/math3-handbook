@@ -2,9 +2,9 @@
 title: Computing
 ---
 
-The definition of $d_T(x, A)$ is a supremum over all prices. @prop:tcd-hull turns it into a geometric problem: find the point nearest to $0$ in the convex hull $V$ of a finite set $U \subseteq \{0, 1\}^n$. The hull can have many faces, so we do not list them. We keep a point $v = \sum_j w_j u_j$ of the hull with its weights and improve it.
+The definition of $d_T(x, A)$ is a supremum over all prices. @prop:tcd-hull turns it into a geometric problem: find the point nearest to $0$ in the convex hull $V$ of a finite set $U \subseteq \{0, 1\}^n$. We keep a point $v = \sum_j w_j u_j$ of the hull with its weights and improve it.
 
-First we need to know when to stop. Each point of the hull gives an upper bound and a lower bound.
+Each point of the hull gives two bounds, and they tell us when to stop.
 
 ::: proposition prop:tcd-certify (An error bound for each point) {lean="none: it uses the convex distance"}
 Let $U = U(x, A)$ and $V = V(x, A)$, and let $v \in V$ with $v \ne 0$. Then
@@ -85,14 +85,13 @@ func Distance(x []int, a [][]int) float64 {
 }
 ```
 
-*Why it works.* The point $v$ stays in the hull, so the returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. The number $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$ is the $s$ for which $v + s(u_p - u_q)$ is shortest. So each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
+*Why it works.* The returned bounds are right by @prop:tcd-certify. In step 5 we have $\langle v, u_q \rangle \ge \lvert v \rvert^2 > \langle v, u_p \rangle$, because $\lvert v \rvert^2$ is an average of the values $\langle v, u_j \rangle$ with positive weights. The number $\langle v, u_q - u_p \rangle / \lvert u_q - u_p \rvert^2$ is the $s$ for which $v + s(u_p - u_q)$ is shortest. So each step makes $v$ shorter. The points $v$ converge to the nearest point, so the loop ends for each $\tau > 0$ [@mitchell1974].
 
 For @ex:tcd-two-points one step is enough. The start is $v = (0, 0, 1)$, with $u_p = (1, 1, 0)$ and $u_q = v$. Then $s = \min(1, \frac13)$, and the new point is $(\frac13, \frac13, \frac23)$. Both bounds are now $\sqrt{2/3}$.
 
-The tests compare the function with the hand examples and with @eq:tcd-levels. They also compute the left side of @eq:tcd-talagrand for each of the $255$ nonempty subsets of $\{0, 1\}^3$ and three laws of the bits. All values are at most $1$, and the largest value is $1$, for the whole cube.
+The tests also compute the left side of @eq:tcd-talagrand for each of the $255$ nonempty subsets of $\{0, 1\}^3$ and three laws of the bits. All values are at most $1$, and the largest value is $1$, for the whole cube.
 
 ::: check chk:tcd-computing
 1. What does the algorithm return if $x \in A$?
 2. The hull of the patterns $(1, 0, 0)$, $(0, 1, 0)$ and $(0, 0, 1)$ has the nearest point $\frac13 (1, 1, 1)$. Which bounds does @eq:tcd-certify give for $v = (\frac12, \frac12, 0)$?
-3. Why can $\langle v, u_p \rangle$ be used in a lower bound for $d_T(x, A)$ only if no coordinate of $v$ is negative?
 :::

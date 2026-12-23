@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Michel Talagrand published the convex distance and the inequality in 1995, in a long paper on product spaces [@talagrand1995]. The paper has three ways to measure the distance from a point to a set, and many applications to combinatorics and probability: bin packing, increasing subsequences, first passage times, and norms of random sums. A shorter paper from 1996 explains the ideas [@talagrand1996]. The proof in this chapter is his induction.
+Michel Talagrand published the convex distance and the inequality in 1995, in a long paper on product spaces [@talagrand1995]. The applications there include bin packing, increasing subsequences, first passage times, and norms of random sums. A shorter paper from 1996 explains the ideas [@talagrand1996]. The proof in this chapter is his induction.
 
-Before this, bounds of this kind came from martingales. WanSoo Rhee and Talagrand used them in 1987 for bin packing and for the shortest tour [@rheetalagrand1987]. For the tour the bounded differences of @prop:mart-azuma are not enough, because each point can change the length by a constant.
+Before this, bounds of this kind came from martingales. WanSoo Rhee and Talagrand used them in 1987 for bin packing and for the shortest tour [@rheetalagrand1987].
 
-Beardwood, Halton and Hammersley proved the limit theorem for the shortest tour in 1959 [@beardwood1959]. The question about the longest increasing subsequence is from Stanislaw Ulam. Vershik and Kerov [@vershik1977] and Logan and Shepp [@logan1977] found the constant $2$ in 1977, and Jinho Baik, Percy Deift and Kurt Johansson found the limit law in 1999 [@baikdeiftjohansson1999].
+The question about the longest increasing subsequence is from Stanislaw Ulam. Jinho Baik, Percy Deift and Kurt Johansson found the limit law in 1999 [@baikdeiftjohansson1999].
 
 The algorithm of @sec:tcd-computing is due to B. F. Mitchell, V. F. Dem'yanov and V. N. Malozemov [@mitchell1974].
 

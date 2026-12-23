@@ -15,7 +15,7 @@ and $d(x, K) \le \lvert x - z \rvert \le \lvert v \rvert$. Take the minimum over
 :::
 
 ::: figure fig:tcd-convex {fig=p8-tcd-convex width=0.98 panels=2}
-A convex set $K$ in the square and the corner $x = (1, 1)$. Left: the Euclidean distance from $x$ to $K$ is $0.45$. Right: no point of $K$ has a coordinate $1$, so the only pattern is $(1, 1)$, and the convex distance is $\sqrt2$.
+A convex set $K$ in the square and the corner $x = (1, 1)$. Left: the Euclidean distance from $x$ to $K$ (segment) is $0.45$. Right: no point of $K$ has a coordinate $1$, so the only pattern is $(1, 1)$, and the convex distance (arrow) is $\sqrt2$.
 :::
 
 ::: theorem thm:tcd-convex (Convex Lipschitz functions) {lean="none: rests on thm:tcd-talagrand"}
@@ -25,7 +25,7 @@ $$ \mathbb{P}\big( \lvert f(X) - Mf \rvert \ge t \big) \le 4e^{-t^2/4} . $$ {#eq
 
 There is no hypothesis about the laws of the $X_i$. They can be discrete, and they can be different.
 
-The proof applies @cor:tcd-borel to a set where $f$ is small and a set where $f$ is large. The set where $f$ is small is convex. Both tails come from one inequality, with two choices of the level.
+The proof applies @cor:tcd-borel to a set where $f$ is small, which is convex, and a set where $f$ is large. Two choices of the level give the two tails.
 
 ::: proof
 Let $a \in \mathbb{R}$ and $t > 0$. Put $A = \{ x : f(x) \le a \}$ and $D = \{ x : f(x) \ge a + t \}$. We show that
@@ -51,7 +51,7 @@ The norm is a convex function of the $mn$ entries, by the triangle inequality. F
 The bound contains neither $m$ nor $n$. The norm itself grows: each row has the length $\sqrt n$ if the entries are signs, so $\lVert R \rVert \ge \sqrt n$.
 
 ::: example ex:tcd-signs (The matrices of the opening)
-For $m = n = 200$ and random signs, $1{,}000$ runs gave the median $27.79$ and the standard deviation $0.31$. The bound @eq:tcd-matrix-norm is $0.05$ for $t = 8.4$. So it is far from sharp here, but it has the right form: the window does not grow with $n$. @fig:tcd-norms shows four sizes. The bounded differences inequality for $n^2$ entries, with the change $2$ for each, gives a window of the order $n$.
+For $m = n = 200$ and random signs, $1{,}000$ runs gave the median $27.79$ and the standard deviation $0.31$. The bound @eq:tcd-matrix-norm is $0.05$ for $t = 8.4$. So it is far from sharp here, but it has the right form: the window does not grow with $n$. @fig:tcd-norms shows four sizes.
 :::
 
 ## Sums of vectors with random signs
@@ -64,10 +64,9 @@ It is the largest variance of a real variable $\varphi\big( \sum \varepsilon_i v
 Let $\varepsilon_1, \ldots, \varepsilon_n$ be independent random signs, let $\sigma > 0$, and let $M$ be a median of $N = \big\lVert \sum \varepsilon_i v_i \big\rVert$. Then $\mathbb{P}(\lvert N - M \rvert \ge t) \le 4e^{-t^2/(16\sigma^2)}$ for each $t \ge 0$.
 :::
 
-The function $x \mapsto \lVert \sum x_i v_i \rVert$ is convex, and @exr:tcd-banach shows that $\sigma$ is its least Lipschitz constant. The matrix with random signs is an example: $E$ is the space of the matrices, and the $v_i$ are the $mn$ matrices with a single entry $1$. There $\sigma = 1$, while $M \ge \sqrt n$.
+The function $x \mapsto \lVert \sum x_i v_i \rVert$ is convex, and @exr:tcd-banach shows that $\sigma$ is its least Lipschitz constant. For the matrix with random signs the $v_i$ are the $mn$ matrices with a single entry $1$. There $\sigma = 1$, while $M \ge \sqrt n$.
 
 ::: check chk:tcd-convex
 1. Let $f$ be concave and $1$-Lipschitz on $[0, 1]^n$. Does @eq:tcd-convex hold for $f$?
 2. The function $f(x) = d(x, A)$ of @sec:tcd-opening is $1$-Lipschitz. Why does @thm:tcd-convex not apply, and for which set in the place of $A$ does it apply?
-3. For which $t$ is the bound @eq:tcd-convex below $1$?
 :::

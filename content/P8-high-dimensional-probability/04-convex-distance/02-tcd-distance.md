@@ -38,9 +38,7 @@ If $v$ is the nearest point to $0$ and $v \ne 0$, then $\alpha = v/\lvert v \rve
 The minimum over $A$ is the same as the minimum of $\langle \alpha, u \rangle$ over $U(x, A)$, or over $V(x, A)$. The Cauchy-Schwarz inequality gives one direction. For the other one, the hull is on the far side of the hyperplane through $v$ that is orthogonal to $v$. @exr:tcd-hull has the steps.
 
 ::: example ex:tcd-two-points (A point and a set with two points)
-Let $x = (1, 1, 1)$ and $A = \{(0, 0, 1), (1, 1, 0)\}$. The patterns are $(1, 1, 0)$ and $(0, 0, 1)$, so $d_H(x, A) = 1$. A point of the hull is $v = (\lambda, \lambda, 1 - \lambda)$, and $\lvert v \rvert^2 = 2\lambda^2 + (1 - \lambda)^2$ is least for $\lambda = \frac13$. So
-$$ d_T(x, A) = \sqrt{\tfrac23} = 0.816 , \qquad \alpha = \tfrac1{\sqrt6} (1, 1, 2) . $$
-With these prices each of the two points costs $\frac2{\sqrt6} = 0.816$. With equal prices the point $(1, 1, 0)$ would cost only $\frac1{\sqrt3} = 0.577$.
+Let $x = (1, 1, 1)$ and $A = \{(0, 0, 1), (1, 1, 0)\}$. The patterns are $(1, 1, 0)$ and $(0, 0, 1)$, so $d_H(x, A) = 1$. A point of the hull is $v = (\lambda, \lambda, 1 - \lambda)$, and $\lvert v \rvert^2 = 2\lambda^2 + (1 - \lambda)^2$ is least for $\lambda = \frac13$. So $d_T(x, A) = \sqrt{\frac23} = 0.816$ with $\alpha = \frac1{\sqrt6} (1, 1, 2)$. With these prices each of the two points costs $\frac2{\sqrt6} = 0.816$. With equal prices the point $(1, 1, 0)$ would cost only $\frac1{\sqrt3} = 0.577$.
 :::
 
 ::: example ex:tcd-levels (The levels of the cube)
@@ -49,10 +47,9 @@ $$ d_T(x, A) = \frac{j - m}{\sqrt j} . $$ {#eq:tcd-levels}
 Put $\alpha_i = 1/\sqrt j$ on the ones of $x$ and $0$ elsewhere. Each $y \in A$ has at least $j - m$ zeros among these places, so $d_T(x, A)$ is at least the right side. For the other direction, change $j - m$ of the ones of $x$ to $0$. The average of the patterns over all choices is the vector with $\frac{j-m}j$ on the ones of $x$, and its length is the right side. For $m = \frac n2$ this is the distance from $x$ to the convex set $K$ in @eq:tcd-hull-distance, and not the distance to $A$.
 :::
 
-The last example is not an accident. The coordinates of $\mathbb{R}^n$ appear twice here, as the prices and as the places of the cube. @sec:tcd-convex proves that in a cube $d_T(x, A)$ is at least the Euclidean distance from $x$ to the convex hull of $A$.
+The last example is no accident. @sec:tcd-convex proves that in a cube $d_T(x, A)$ is at least the Euclidean distance from $x$ to the convex hull of $A$.
 
 ::: check chk:tcd-distance
 1. Let $x = (0, 0)$ in $\{0, 1\}^2$. Find $d_T(x, A)$ for $A = \{(1, 0)\}$, for $A = \{(1, 1)\}$ and for $A = \{(1, 0), (0, 1)\}$.
-2. Is $d_T(x, \{y\})$ a metric on $S$?
-3. Let $A = \{ y : y_1 = 0 \} \subseteq \{0, 1\}^n$ and $x_1 = 1$. Find $d_T(x, A)$ and the best prices.
+2. Let $A = \{ y : y_1 = 0 \} \subseteq \{0, 1\}^n$ and $x_1 = 1$. Find $d_T(x, A)$ and the best prices.
 :::
