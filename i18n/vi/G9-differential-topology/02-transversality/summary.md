@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G9-differential-topology/02-transversality/summary.md
-source_hash: "fd531c26"
+source_hash: "c177f592"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $f \pitchfork Z$ | ánh xạ f hoành với đa tạp con Z | @sec:trnv-opening |
-| $\partial f$ | hạn chế của f trên biên của miền xác định | @sec:trnv-opening |
-| $\nu_Z$ | phân thớ pháp của Z trong một đa tạp | @sec:trnv-approximation |
-| $D_c\nu_Z$ | các vectơ pháp tuyến có độ dài nhỏ hơn c | @sec:trnv-approximation |
-| $d_r(f, g)$ | khoảng cách của hai ánh xạ cùng các đạo hàm của chúng đến cấp r | @sec:trnv-stability |
-| $J^r(M, N)$ | đa tạp các r-jet của các ánh xạ từ M vào N | @sec:trnv-jets |
-| $j^r f$ | r-jet của f, một ánh xạ từ M vào đa tạp các jet | @sec:trnv-jets |
-| $L_i(M, N)$ | các 1-jet có hạng i | @sec:trnv-generic |
-| $S(f)$ | đường cong gồm các điểm có hạng 1 của một ánh xạ giữa các mặt | @sec:trnv-generic |
+| $f \pitchfork Z$ | ánh xạ $f$ hoành với đa tạp con $Z$ | @sec:trnv-opening |
+| $\partial f$ | hạn chế của $f$ trên biên của miền xác định | @sec:trnv-opening |
+| $\nu_Z$ | phân thớ pháp của $Z$ trong một đa tạp | @sec:trnv-approximation |
+| $D_c\nu_Z$ | các vectơ pháp tuyến có độ dài nhỏ hơn $c$ | @sec:trnv-approximation |
+| $d_r(f, g)$ | khoảng cách của hai ánh xạ cùng các đạo hàm của chúng đến cấp $r$ | @sec:trnv-stability |
+| $J^r(M, N)$ | đa tạp các $r$-jet của các ánh xạ từ $M$ vào $N$ | @sec:trnv-jets |
+| $j^r f$ | $r$-jet của $f$, một ánh xạ từ $M$ vào đa tạp các jet | @sec:trnv-jets |
+| $L_i(M, N)$ | các 1-jet có hạng $i$ | @sec:trnv-generic |
+| $S(f)$ | đường cong gồm các điểm có hạng $1$ của một ánh xạ giữa các mặt | @sec:trnv-generic |

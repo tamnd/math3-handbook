@@ -1,8 +1,13 @@
 key: guthwangzahl2026
-type: preprint
+type: article
 authors: [Larry Guth, Hong Wang, Joshua Zahl]
 title: A streamlined proof of the Kakeya set conjecture in $\mathbb{R}^3$
+journal: Mathematika
+volume: 73
+number: 1
 year: 2026
+pages: e70138
+doi: 10.1112/mtk.70138
 arxiv: "2601.14411"
 open: true
-note: The arXiv record of version 2, read on December 23, 2026, says that the paper is to appear in Mathematika.
+note: A second and shorter proof of the theorem of Wang and Zahl on Kakeya sets in dimension 3.
