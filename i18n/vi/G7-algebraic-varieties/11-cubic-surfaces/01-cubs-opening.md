@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng của mặt bậc ba Fermat"
 source: content/G7-algebraic-varieties/11-cubic-surfaces/01-cubs-opening.md
-source_hash: "d5ca2a24"
+source_hash: "45caf225"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ x + \omega y = z + \omega' w = 0 , \qquad \omega^3 = \omega'^3 = 1 . $$ {#eq:
 Ba cách ghép cặp bốn biến, và chín đường thẳng của mỗi cách. Mỗi ô ứng với đường thẳng có $\omega$ và $\omega'$ đã cho, trong đó $\zeta$ là một căn bậc ba của $1$ khác $1$. Ba ô được đánh dấu là các đường thẳng thực.
 :::
 
-::: proposition prop:cubs-fermat (Các đường thẳng của mặt bậc ba Fermat)
+::: proposition prop:cubs-fermat (Các đường thẳng của mặt bậc ba Fermat) {lean="none: the 27 lines of the Fermat cubic need the solution of the equations of a line in the surface over k with char k not 3, a computation that Mathlib does not give as a short proof"}
 Cho $\operatorname{char} k \ne 3$. Mặt $x^3 + y^3 + z^3 + w^3 = 0$ chứa đúng $27$ đường thẳng: các đường thẳng @eq:cubs-fermat-lines và các đường thẳng của hai cách ghép còn lại.
 :::
 

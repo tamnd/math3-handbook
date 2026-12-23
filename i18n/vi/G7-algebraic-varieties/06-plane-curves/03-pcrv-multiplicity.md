@@ -1,7 +1,7 @@
 ---
 title: "Bội và tiếp tuyến"
 source: content/G7-algebraic-varieties/06-plane-curves/03-pcrv-multiplicity.md
-source_hash: "749745a0"
+source_hash: "8d1bd535"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Gốc tọa độ là một điểm bội ba thường với các tiếp tuyến
 
 ## Tính độc lập với tọa độ
 
-::: proposition prop:pcrv-invariant (Bội và tọa độ)
+::: proposition prop:pcrv-invariant (Bội và tọa độ) {lean="none: the Lean files state the multiplicity in one affine piece, but the independence of the piece and of the coordinates needs the multiplicity under linear changes of variables, which Mathlib does not have"}
 Cho $F \in S$ là một dạng khác không và $p \in \mathbb{P}^2$.
 
 1. Số $m_p(F)$ và các tiếp tuyến tại $p$ cùng với bội của chúng không phụ thuộc vào phần afin được dùng để tính chúng.
@@ -71,7 +71,7 @@ Với phần thứ hai, $w \mapsto F(Aa + Aw)$ là hàm của $F$ tại $T(p) = 
 
 Vành địa phương cho một chứng minh thứ hai rằng bội không phụ thuộc vào tọa độ.
 
-::: proposition prop:pcrv-local-ring (Bội của vành địa phương)
+::: proposition prop:pcrv-local-ring (Bội của vành địa phương) {lean="none: Mathlib has no Hilbert-Samuel multiplicity of a local ring, so the multiplicity e(A) has no statement there"}
 Cho $f \in k[x, y]$ khác không với $f(p) = 0$. Khi đó $m_p(f)$ là bội $e(A)$ của vành địa phương $A = \mathcal{O}_{\mathbb{A}^2, p}/(f)$. Nếu $f$ không có nhân tử bội thì $A$ là vành địa phương của đa tạp $V(f)$ tại $p$.
 :::
 
@@ -81,7 +81,7 @@ Dời $p$ về gốc tọa độ. Theo @prop:mrat-local-ring $\mathcal{O}_{\math
 
 Theo @lem:hsam-lowest-form vành phân bậc liên kết của $A$ là $k[x, y]/(f_m)$. Vậy vành địa phương cũng biết các tiếp tuyến.
 
-::: proposition prop:pcrv-simple (Điểm đơn và điểm trơn)
+::: proposition prop:pcrv-simple (Điểm đơn và điểm trơn) {lean="none: Mathlib has no local ring of a plane curve at a point and no components through a point, so the equivalence of the three conditions has no statement there"}
 Cho $F$ là một đường cong bậc $d$ và $p \in V(F)$. Các điều sau tương đương.
 
 1. $m_p(F) = 1$.

@@ -1,7 +1,7 @@
 ---
 title: "Đường bậc ba xoắn và các điểm ở vị trí tổng quát"
 source: content/G7-algebraic-varieties/02-projective-varieties/07-pvar-twisted-cubic.md
-source_hash: "c3d0473c"
+source_hash: "e8b2c3a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Các điểm thực của đường bậc ba xoắn trong mảnh $x_0 = 1$, là 
 Các điểm của $C$ thỏa mãn ba phương trình bậc $2$:
 $$ Q_1 = x_0x_2 - x_1^2 , \qquad Q_2 = x_0x_3 - x_1x_2 , \qquad Q_3 = x_1x_3 - x_2^2 . $$ {#eq:pvar-three-quadrics}
 
-::: proposition prop:pvar-twisted-cubic (Các phương trình của đường bậc ba xoắn)
+::: proposition prop:pvar-twisted-cubic (Các phương trình của đường bậc ba xoắn) {lean="none: Mathlib has no projective closure, and the ideal of the twisted cubic needs a computation with polynomial ideals that Mathlib does not give"}
 1. $C = V(Q_1, Q_2, Q_3)$, nên $C$ là một đa tạp xạ ảnh.
 2. $C$ là bao đóng xạ ảnh của đường cong afin $\{ (t, t^2, t^3) : t \in k \}$.
 3. $I(C) = (Q_1, Q_2, Q_3)$.
@@ -43,7 +43,7 @@ Một mặt phẳng $c_0x_0 + c_1x_1 + c_2x_2 + c_3x_3 = 0$ gặp $C$ tại nơi
 
 Một đường thẳng trong $\mathbb{P}^3$ được cắt ra bởi hai phương trình. Nhưng không có hai mặt nào trong ba mặt bậc hai của ta là đủ, và @fig:pvar-two-quadrics cho thấy mặt thứ nhất và mặt thứ ba có gì chung.
 
-::: proposition prop:pvar-two-quadrics (Hai trong ba mặt bậc hai)
+::: proposition prop:pvar-two-quadrics (Hai trong ba mặt bậc hai) {lean="none: the zero sets of two of the three quadrics are a computation with points of P^3 that Mathlib does not give as a short proof"}
 $$ V(Q_1, Q_2) = C \cup \{ x_0 = x_1 = 0 \} , \quad V(Q_1, Q_3) = C \cup \{ x_1 = x_2 = 0 \} , \quad V(Q_2, Q_3) = C \cup \{ x_2 = x_3 = 0 \} . $$
 Không đường thẳng nào trong ba đường thẳng này nằm trong $C$.
 :::
@@ -70,7 +70,7 @@ Cho $n \ge 1$. Một tập hữu hạn gồm $m \ge n + 1$ điểm của $\mathb
 
 Trên $\mathbb{P}^1$ điều này nói rằng các điểm là khác nhau. Trong $\mathbb{P}^2$ nó nói rằng không có ba điểm nào trong số chúng nằm trên một đường thẳng. Theo @ex:pvar-planes-cubic một tập bất kỳ gồm ít nhất bốn điểm của đường bậc ba xoắn là ở vị trí tổng quát tuyến tính trong $\mathbb{P}^3$.
 
-::: proposition prop:pvar-frames (Di chuyển các điểm)
+::: proposition prop:pvar-frames (Di chuyển các điểm) {lean="none: Mathlib has no projective maps of P^n, so the unique map that moves n + 2 points in general position has no statement there"}
 Cho $n \ge 1$, và cho $p_0, \dots, p_{n + 1}$ và $q_0, \dots, q_{n + 1}$ là hai danh sách gồm $n + 2$ điểm của $\mathbb{P}^n$ ở vị trí tổng quát tuyến tính. Có đúng một ánh xạ xạ ảnh $T$ với $T(p_i) = q_i$ với mọi $i$.
 :::
 
@@ -86,7 +86,7 @@ Trên $\mathbb{P}^1$ mệnh đề này nói rằng ba điểm khác nhau bất k
 
 Một dạng bậc $2$ theo $x, y, z$ có sáu hệ số, và một điều kiện $Q(p) = 0$ là một phương trình tuyến tính cho chúng. Vậy năm điểm hẳn sẽ xác định một đường conic. Đúng thế, với một ngoại lệ.
 
-::: proposition prop:pvar-five-points (Đường conic đi qua năm điểm)
+::: proposition prop:pvar-five-points (Đường conic đi qua năm điểm) {lean="none: Mathlib has no count of the conditions that five points put on a conic, which needs the linear algebra of the space of quadratic forms in three variables"}
 Cho $p_1, \dots, p_5$ là năm điểm khác nhau của $\mathbb{P}^2$, không có bốn điểm nào trong số chúng nằm trên một đường thẳng. Khi đó có đúng một đường conic đi qua năm điểm: sai khác một thừa số hằng, có đúng một dạng khác không $Q$ bậc $2$ với $Q(p_i) = 0$ với mọi $i$. Nếu không có ba điểm nào trong số các điểm nằm trên một đường thẳng thì $Q$ là bất khả quy.
 :::
 

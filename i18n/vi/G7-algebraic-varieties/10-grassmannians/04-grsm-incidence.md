@@ -1,7 +1,7 @@
 ---
 title: "Đa tạp liên thuộc"
 source: content/G7-algebraic-varieties/10-grassmannians/04-grsm-incidence.md
-source_hash: "8d97b6f4"
+source_hash: "5c0ece93"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một **đa tạp liên thuộc** là một tập con đóng của một tích c
 
 Với $d \ge 1$, gọi $S_d$ là không gian các dạng bậc $d$ trong $S = k[x_0, \dots, x_{n - 1}]$. Các siêu mặt bậc $d$ trong $\mathbb{P}^{n - 1}$ được cho bởi các điểm $[F]$ của không gian xạ ảnh $\mathbb{P}(S_d)$ có số chiều $\binom{n - 1 + d}{d} - 1$. Ta cho phép mọi dạng khác không, kể cả các dạng có nhân tử bội.
 
-::: proposition prop:grsm-incidence (Hai đa tạp liên thuộc)
+::: proposition prop:grsm-incidence (Hai đa tạp liên thuộc) {lean="none: Mathlib has no products of Grassmannians with projective spaces as varieties and no theorem on the dimension of fibres, so these incidence varieties have no statement there"}
 Cho $0 < r < n$ và $d \ge 1$.
 
 1. Tập $\{ (x, W) \in \mathbb{P}^{n - 1} \times \mathrm{Gr}(r, n) : x \in W \}$ là đóng và bất khả quy, có số chiều $r(n - r) + r - 1$.
@@ -42,7 +42,7 @@ Trong phần 2 số $\binom{r - 1 + d}{d}$ là số các điều kiện: đó l�
 
 ## Các đường thẳng cắt một đa tạp
 
-::: proposition prop:grsm-meeting (Các đường thẳng cắt một đa tạp)
+::: proposition prop:grsm-meeting (Các đường thẳng cắt một đa tạp) {lean="none: Mathlib has no Grassmannian as a variety and no theorem on the dimension of fibres, so the variety of lines that meet X has no statement there"}
 Cho $X \subsetneq \mathbb{P}^{n - 1}$ là một đa tạp xạ ảnh bất khả quy có số chiều $m$, với $n \ge 3$. Tập các đường thẳng cắt $X$ là một tập con đóng bất khả quy của $\mathrm{Gr}(2, n)$ có số chiều $m + n - 2$.
 :::
 

@@ -6,7 +6,7 @@ title: Curves on the plane blown up at points
 
 Let $p_1, \dots, p_r$ be different points of $\mathbb{P}^2$, and let $\sigma : S \to \mathbb{P}^2$ be the blow-up at these points, with the exceptional curves $E_1, \dots, E_r$. An irreducible curve on $S$ is one of the $E_i$ or the strict transform of an irreducible plane curve. We allow multiplicities as for plane curves. So a *curve on $S$* is a finite sum of irreducible curves with coefficients $\ge 0$, not all $0$. The strict transform of a form $F$ is the sum of the strict transforms of its irreducible factors, each as often as it occurs.
 
-::: definition def:blw-class (Class of a curve)
+::: definition def:blw-class (Class of a curve) {lean="none: Mathlib has no strict transforms of plane curves on a blown-up plane, so their classes in Z^(r + 1) have no statement there"}
 Let $F$ be a plane curve of degree $d$ with the multiplicities $m_i = m_{p_i}(F)$. The **class on a blown-up plane** of its strict transform is $(d; m_1, \dots, m_r) \in \mathbb{Z}^{r + 1}$. The class of $E_i$ is $(0; 0, \dots, -1, \dots, 0)$ with $-1$ at the place $i$. The class of a sum of curves is the sum of the classes. For two classes we set
 $$ (d; m_1, \dots, m_r) \cdot (d'; m_1', \dots, m_r') = dd' - \sum_{i = 1}^r m_im_i' . $$ {#eq:blw-form}
 The *self-intersection number* of a curve is the value of this product for its class with itself.
@@ -17,7 +17,7 @@ $$ (d; m_1, \dots, m_r) + \sum_i m_i(0; 0, \dots, -1, \dots, 0) = (d; 0, \dots, 
 
 Near each point $q$ of $S$ a curve $C$ on $S$ has an equation $f$ in local coordinates of a plane (@cor:blw-smooth-surface). For two curves $C$ and $D$ with the equations $f$ and $g$ near $q$ we set $i_q(C, D) = \dim_k \mathcal{O}_{S, q}/(f, g)$, as in the plane.
 
-::: theorem thm:blw-classes (Common points and classes)
+::: theorem thm:blw-classes (Common points and classes) {lean="none: Mathlib has no curves on a blown-up plane with their intersection numbers, so the formula with the classes has no statement there"}
 Let $C$ and $D$ be curves on $S$ without common components. Then
 $$ \sum_{q \in S}i_q(C, D) = [C] \cdot [D] , $$ {#eq:blw-classes}
 where $[C]$ and $[D]$ are the classes. In particular $[C] \cdot [D] \ge 0$, and it is $0$ exactly when $C$ and $D$ are disjoint.
@@ -38,7 +38,7 @@ $$ \sum_{q \in S}i_q(C, D) = \sum_{p \in \mathbb{P}^2}i_p(F, G) - \sum_i m_im_i'
 
 The curve $E_i$ has the self-intersection number $-1$.
 
-::: corollary cor:blw-negative (Curves that cannot move)
+::: corollary cor:blw-negative (Curves that cannot move) {lean="none: Mathlib has no curves on a blown-up plane with their classes, so this corollary has no statement there"}
 Let $C$ be an irreducible curve on $S$ with $[C] \cdot [C] < 0$. Then $C$ is the only curve on $S$ with the class $[C]$.
 :::
 

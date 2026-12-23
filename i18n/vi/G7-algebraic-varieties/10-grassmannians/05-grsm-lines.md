@@ -1,7 +1,7 @@
 ---
 title: "Các đường thẳng trên mặt"
 source: content/G7-algebraic-varieties/10-grassmannians/05-grsm-lines.md
-source_hash: "11c45d09"
+source_hash: "b89281a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Ba đường thẳng của mặt $xyz = w^3$ là các cạnh của một tam gi�
 
 ## Mọi mặt bậc ba đều chứa một đường thẳng
 
-::: theorem thm:grsm-lines-surfaces (Các đường thẳng trên mặt)
+::: theorem thm:grsm-lines-surfaces (Các đường thẳng trên mặt) {lean="none: Mathlib has no incidence variety of lines and surfaces and no theorem on the dimension of fibres, so the lines on surfaces have no statement there"}
 Gọi $S_d$ là không gian các dạng bậc $d$ theo bốn biến trên $k$.
 
 1. Với mọi dạng $F \ne 0$ bậc $3$, mặt $V(F) \subset \mathbb{P}^3$ chứa một đường thẳng.

@@ -1,7 +1,7 @@
 ---
 title: "Từ điển"
 source: content/G7-algebraic-varieties/01-affine-varieties/03-avar-dictionary.md
-source_hash: "124d1e79"
+source_hash: "da2147e8"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Cho $Z \neq V(f)$ là một tập con đóng của một đường cong bất kh
 
 A7 gắn với mỗi vành $A$ không gian $\operatorname{Spec} A$ các iđêan nguyên tố của nó. Các điểm đóng của nó là các iđêan tối đại (A7, @sec:prsp-correspondence). Vậy với $A = k[X]$ các điểm đóng là các điểm của $X$. Các tôpô cũng khớp nhau.
 
-::: proposition prop:avar-closed-points (Một đa tạp là các điểm đóng của một phổ)
+::: proposition prop:avar-closed-points (Một đa tạp là các điểm đóng của một phổ) {lean="none: Mathlib has the closed points of PrimeSpectrum, but not the homeomorphism from an affine variety as a set of points onto them"}
 Cho $X$ là một đa tạp afin. Ánh xạ $\mu : X \to \operatorname{Spec} k[X]$, $p \mapsto \mathfrak{m}_p$, là một phép đồng phôi từ $X$ lên không gian con các điểm đóng của $\operatorname{Spec} k[X]$. Ánh xạ $Z \mapsto \mu^{-1}(Z)$ là một song ánh từ các tập con đóng của $\operatorname{Spec} k[X]$ đến các tập con đóng của $X$.
 :::
 

@@ -31,7 +31,7 @@ As a consequence, the closure of $\varphi(X)$ is irreducible when $X$ is irreduc
 
 ## Maps are homomorphisms
 
-::: theorem thm:avar-pullback (Polynomial maps and homomorphisms)
+::: theorem thm:avar-pullback (Polynomial maps and homomorphisms) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the bijection with the homomorphisms of coordinate rings has no statement there"}
 Let $X$ and $Y$ be affine varieties. The map $\varphi \mapsto \varphi^*$ is a bijection from the polynomial maps $X \to Y$ to the homomorphisms of $k$-algebras $k[Y] \to k[X]$. A polynomial map $\varphi$ is an isomorphism exactly when $\varphi^*$ is an isomorphism.
 :::
 
@@ -57,7 +57,7 @@ So isomorphic varieties have isomorphic coordinate rings, for all embeddings in 
 
 A polynomial map $\varphi : X \to Y$ is called dominant if $\varphi(X)$ is dense in $Y$. The projection of the hyperbola to the line is dominant and not surjective.
 
-::: proposition prop:avar-pullback-properties (Injective and surjective pullbacks)
+::: proposition prop:avar-pullback-properties (Injective and surjective pullbacks) {lean="none: Mathlib has no polynomial maps between affine varieties as sets of points, so the closure of the image and closed embeddings have no statement there"}
 Let $\varphi : X \to Y$ be a polynomial map of affine varieties.
 
 1. The closure of $\varphi(X)$ in $Y$ is $V(\ker \varphi^*)$. So $\varphi$ is dominant exactly when $\varphi^*$ is injective.
