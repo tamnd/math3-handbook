@@ -31,7 +31,7 @@ Now $\cosh a = \frac{1 + p^2}{1 - p^2}$ and $\sinh a = \frac{2p}{1 - p^2}$, and 
 :::
 
 ::: example ex:qiso-modular (An action that is not cocompact)
-A matrix with the rows $(a, b)$ and $(c, d)$ in $SL(2, \mathbb{Z})$ acts on $\mathbb{H}^2$ by $\gamma z = \frac{az + b}{cz + d}$. By @eq:qiso-half-plane, $2\cosh d(i, \gamma i) = a^2 + b^2 + c^2 + d^2$. So only finitely many $\gamma$ move $i$ by at most a given $r$, and property 2 of @def:qiso-geometric-action holds. But $\operatorname{Im} \gamma i = \frac{1}{c^2 + d^2} \leq 1$, so the point $ie^r$ has a distance of at least $r$ from the orbit of $i$, for each $r$. Property 3 fails, and @thm:qiso-svarc-milnor says nothing. In fact $SL(2, \mathbb{Z})$ has a free subgroup of finite index (Section 2.8) and is not quasi-isometric to $\mathbb{H}^2$ (@exr:qiso-tree-plane).
+A matrix with the rows $(a, b)$ and $(c, d)$ in $SL(2, \mathbb{Z})$ acts on $\mathbb{H}^2$ by $\gamma z = \frac{az + b}{cz + d}$. By @eq:qiso-half-plane, $2\cosh d(i, \gamma i) = a^2 + b^2 + c^2 + d^2$. So only finitely many $\gamma$ move $i$ by at most a given $r$, and property 2 of @def:qiso-geometric-action holds. But $\operatorname{Im} \gamma i = \frac{1}{c^2 + d^2} \leq 1$, so the point $ie^r$ has a distance of at least $r$ from the orbit of $i$, for each $r$. Property 3 fails, and @thm:qiso-svarc-milnor says nothing. In fact $SL(2, \mathbb{Z})$ has a free subgroup of finite index, as Chapter 6 shows, and is not quasi-isometric to $\mathbb{H}^2$ (@exr:qiso-tree-plane).
 :::
 
 ## The octagon and its motions
@@ -66,7 +66,7 @@ A point $[h, x]$ has one representative if $x$ is an interior point of $P$, two 
 
 How small must $s$ be? By the action of $\hat\Gamma$ this depends only on $x \in P$. For each $x$ take a radius $s_x$ that works. Finitely many discs with the centres $x_i$ and the radii $\frac12 s_{x_i}$ cover the compact set $P$. Let $\epsilon$ be the least of these radii. Then each $\xi \in X$ has an open neighbourhood $V_\xi$ that $\delta$ maps homeomorphically onto the disc of radius $\epsilon$ around $\delta(\xi)$.
 
-$X$ is a Hausdorff space. Let $\xi \neq \eta$. If $\delta(\xi) \neq \delta(\eta)$, take the preimages of disjoint discs. If $\delta(\xi) = \delta(\eta)$ and a point $[h, z]$ lies in $U_s(\xi) \cap U_s(\eta)$, then $\xi = [h, x]$ and $\eta = [h, y]$ with $\rho(h)x = \rho(h)y$. So $x = y$ and $\xi = \eta$, a contradiction.
+$X$ is a Hausdorff space. Let $\xi \neq \eta$. If $\delta(\xi) \neq \delta(\eta)$, take the preimages of disjoint discs. If $\delta(\xi) = \delta(\eta)$ and the open set $U_s(\xi) \cap U_s(\eta)$ is not empty, then it contains a point $[h, z]$ with $z$ in the interior of $P$. So $\xi = [h, x]$ and $\eta = [h, y]$ with $\rho(h)x = \rho(h)y$. So $x = y$ and $\xi = \eta$, a contradiction.
 
 $\delta$ is a covering map. Its image is open. It is closed too: if $p$ is a limit of points of the image, then some $\delta(\eta)$ has a distance less than $\epsilon$ from $p$, so $p \in \delta(V_\eta)$. So $\delta$ is onto. Let $p \in \mathbb{H}^2$, and let $E$ be the disc of radius $\frac{\epsilon}{2}$ around $p$. For $\delta(\xi) = p$ let $V'_\xi$ be the part of $V_\xi$ over $E$. If $\delta(\eta) \in E$, then the segment from $\delta(\eta)$ to $p$ has a lift in $V_\eta$ that starts at $\eta$ and ends at a point $\xi$ over $p$. In a Hausdorff space a local homeomorphism has at most one lift of a segment with a given start. So $\eta \in V'_\xi$, for this $\xi$ and no other. The preimage of $E$ is the disjoint union of the sets $V'_\xi$.
 
@@ -107,6 +107,18 @@ Step 4 compares points up to a small tolerance. This is safe, since two centres 
 :::
 
 ```go file=examples/G17/quasiisometry/constants.go region=best
+
+// BestL returns the least L >= 1 with a/L - c <= b <= La + c for each pair (a, b) with a > 0. It returns +Inf when
+// c = 0 and two different points have the same image.
+func BestL(pairs []Pair, c float64) float64 {
+	l := 1.0
+	for _, p := range pairs {
+		if p.A > 0 {
+			l = math.Max(l, math.Max((p.B-c)/p.A, p.A/(p.B+c)))
+		}
+	}
+	return l
+}
 ```
 
 For the orbit of $0$ and all elements of length at most $4$, the distances $d(0, \gamma 0)$ lie between $3.0571$ and $12.2286$. The upper bound $d(0, \gamma 0) \leq 2r|\gamma|$ is an equality for some elements of each length, so no $C$ allows an $L$ below $2r = 3.0571$ for the whole group (@exr:qiso-orbit-constants).

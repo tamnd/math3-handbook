@@ -52,7 +52,7 @@ The group $\mathbb{Z}$ acts on the plane by $n \cdot (x, y) = (x + n, y)$. Prope
 
 ## The universal cover of a compact space
 
-The main source of geometric actions is topology. The fundamental group acts on the universal cover, and we need a metric there.
+The main source of geometric actions is topology. The fundamental group acts on the universal cover, and we need a metric there. The length of a path $c \colon [0, 1] \to Y$ in a metric space is the supremum of the sums $\sum_i d(c(t_{i-1}), c(t_i))$ for $0 = t_0 < t_1 < \dots < t_n = 1$. It can be infinite.
 
 ::: corollary cor:qiso-universal-cover (Universal covers of compact spaces)
 Let $Y$ be a compact geodesic space with a universal cover $q \colon X \to Y$. Define the length of a path $c$ in $X$ as the length of $q \circ c$, and let $d(x, x')$ be the infimum of the lengths of all paths from $x$ to $x'$. Then
@@ -83,7 +83,7 @@ Let $d = d(x, x')$. For each $n$ take a path from $x$ to $x'$ of length less tha
 A compact connected Riemannian manifold, with its distance, is a compact geodesic space; G8 proves this. So its fundamental group is finitely generated and quasi-isometric to its universal cover. For the flat torus $\mathbb{R}^2/\mathbb{Z}^2$ this is @ex:qiso-plane. The next section does it for the other closed orientable surfaces, and it needs neither this corollary nor G8.
 
 ::: check chk:qiso-svarc-milnor
-1. Which $D$, $S$ and $L$ does the proof of @thm:qiso-svarc-milnor give for $\mathbb{Z}$ on $\mathbb{R}$ and $x_0 = 0$?
+1. Which $D$, $S$ and $L$ does the proof of @thm:qiso-svarc-milnor give for $\mathbb{Z}$ on $\mathbb{R}$ and $x_0 = 0$, with the least $D$?
 2. The circle has the diameter $\pi$ for the arc length. Find the largest $\epsilon$ that works in the proof of @cor:qiso-universal-cover.
 3. Is the infinite cyclic group quasi-isometric to the universal cover of a compact annulus?
 :::
