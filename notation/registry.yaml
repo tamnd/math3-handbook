@@ -274,6 +274,8 @@ symbols:
         meaning: 'the term of degree -n of a projective resolution, as P_n'
       - scope: G13/11-flat-morphisms
         meaning: 'the Hilbert polynomial of a closed subscheme Z of a projective space, as P_Z'
+      - scope: N16/04-mixing
+        meaning: 'the part of a stochastic matrix P with the rows and columns in a set S of states, as P_S'
   - latex: 'D_{.}(.)'
     meaning: the elementary matrix that multiplies row i by a nonzero number c
     concept: elementary-matrix
@@ -497,6 +499,8 @@ symbols:
         meaning: the Minkowski bound of $K$, as M_K
       - scope: N12
         meaning: multiplication by g on its maximal domain
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the largest of the sums S_0 f, ..., S_N f, as M_N'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -2845,6 +2849,8 @@ symbols:
         meaning: the braid group on n strands, the fundamental group of the space of n points in the plane
       - scope: A9
         meaning: the root system of rank n of so(2n + 1)
+      - scope: N16/04-mixing
+        meaning: 'the word of tower n of Chacon''s map, with 0 for a level in the first tower and 1 for a spacer'
   - latex: 'c(., .)'
     meaning: the number of permutations of [n] with k cycles, as c(n, k)
     concept: stirling-first-kind
@@ -2913,6 +2919,8 @@ symbols:
         meaning: 'the line of the points [sa : ta] with a fixed vector a, a common transversal of three lines, as T_a'
       - scope: N16/02-recurrence
         meaning: the induced transformation of T on A, as T_A
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the map x -> bx mod 1 for an integer b >= 2, as T_b'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -5391,6 +5399,8 @@ symbols:
         meaning: 'the test numbers of Schur and Cohn'
       - scope: G8/03-geodesics-exponential-map
         meaning: the geodesic with the velocity v at the time 0, as gamma_v
+      - scope: N16/04-mixing
+        meaning: 'the upper limit of the modulus of the means of the inner products of u_{n+h} and u_n, as \gamma_h'
   - latex: '\kappa_{.}(.)'
     meaning: the relative condition number kappa_f(x) of a function f at x
     concept: relative-condition-number
@@ -5647,6 +5657,8 @@ symbols:
         meaning: the prime element 1 - zeta over p, where zeta is a primitive p-th root of unity
       - scope: N11/12-elliptic-systems
         meaning: the first constant of Lamé, the factor of the divergence in the stress
+      - scope: N16/03-ergodic-theorems
+        meaning: 'the top Lyapunov exponent of a product of matrices along an orbit'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -6537,6 +6549,9 @@ symbols:
     meaning: the icosahedral group, the rotation group of a regular icosahedron or dodecahedron with centre 0
     concept: icosahedral-group
     volume: G2
+    local:
+      - scope: N16
+        meaning: 'the sigma-algebra of the invariant sets of a system'
   # P2 Statistics, Chapter 11
   - latex: '\overline{Y}_{i\cdot}'
     meaning: the mean of the responses in group i
@@ -7845,6 +7860,8 @@ symbols:
         meaning: the largest value of the barrier, the height in the measure estimate
       - scope: T3/06-zero-free-regions
         meaning: 'the bound for log|f(s)/f(s_0)| in the local formula'
+      - scope: N16/04-mixing
+        meaning: 'the integer matrix of a map of the torus'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -8760,6 +8777,8 @@ symbols:
         meaning: 'the power spectral density of a wide-sense stationary sequence x, as S_x'
       - scope: N11/04-l2-regularity
         meaning: the sector with the angle omega and the radius 1, as S_omega
+      - scope: N16
+        meaning: 'the sum of f over the first N points of the orbit of a point, as S_N f'
   - latex: '\lambda_{\max}'
     meaning: the smallest weight of the lasso with the solution 0, ||A^T b||_inf
     concept: lasso
@@ -9915,6 +9934,8 @@ symbols:
         meaning: "a Lie group that acts on the configuration space; also the sum of m_i x_i . x_i'"
       - scope: A10
         meaning: 'an additive functor; in the chapters on the cohomology of groups, a group'
+      - scope: N16/04-mixing
+        meaning: 'the set of the invertible maps of [0, 1) that keep Lebesgue measure'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -10572,6 +10593,8 @@ symbols:
         meaning: 'the taps of the learning filter at the time n'
       - scope: T2/06-class-group
         meaning: the class number of a number field $K$, the order of $\operatorname{Cl}(K)$, as h_K
+      - scope: N16/04-mixing
+        meaning: 'the height of tower n of Chacon''s map, as h_n'
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -13427,3 +13450,26 @@ symbols:
   - latex: 'Z^\ast'
     meaning: the part of a family over C \setminus \{o\}, for a point o of a curve C
     volume: G13
+  # N16 Ergodic Theory, Chapter 3
+  - latex: 'A_N f'
+    meaning: 'the average of f over the first N points of the orbit of a point'
+    concept: birkhoff-average
+    volume: N16
+  - latex: 'H^U'
+    meaning: 'the space of the vectors with Uf = f, for a contraction U of a Hilbert space'
+    concept: mean-ergodic-theorem
+    volume: N16
+  - latex: '\lVert . \rVert_{\mathbb{Z}}'
+    meaning: 'the distance of a real number to the nearest integer'
+    volume: N16
+  - latex: 'M^{(n)}(.)'
+    meaning: 'the product of n matrices along the orbit of a point, each new one from the left'
+    volume: N16
+  - latex: '\log^+ .'
+    meaning: 'the larger one of log t and 0'
+    volume: N16
+  # N16 Ergodic Theory, Chapter 4
+  - latex: 'w_n'
+    meaning: 'the length of the levels of tower n of Chacon''s map'
+    concept: chacon-map
+    volume: N16

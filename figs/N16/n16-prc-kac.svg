@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.86pt" height="213.75pt" viewBox="0 0 302.86 213.75">
-<!-- figure n16-prc-kac from figs/N16/n16-prc-kac.py, function kac; no label -->
-<metadata id="m3-figure">{"name": "n16-prc-kac", "source": "figs/N16/n16-prc-kac.py", "function": "kac", "labels": [], "sha256": "525bebb665b7eea4e86f89f1874e20d8cd95d135a38aa093ba90430f32abe1da", "alt": "Three columns of unit boxes over the interval from 0 to 0.1. A narrow column of 5 floors, a wide column of 13 floors and a wide column of 8 floors. Arrows go up from floor to floor."}</metadata>
+<!-- figure n16-prc-kac from figs/N16/n16-prc-kac.py, function kac; fig:prc-kac -->
+<metadata id="m3-figure">{"name": "n16-prc-kac", "source": "figs/N16/n16-prc-kac.py", "function": "kac", "labels": ["fig:prc-kac"], "sha256": "525bebb665b7eea4e86f89f1874e20d8cd95d135a38aa093ba90430f32abe1da", "alt": "Three columns of unit boxes over the interval from 0 to 0.1. A narrow column of 5 floors, a wide column of 13 floors and a wide column of 8 floors. Arrows go up from floor to floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
