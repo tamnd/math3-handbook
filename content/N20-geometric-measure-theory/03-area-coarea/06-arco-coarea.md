@@ -69,9 +69,9 @@ $$ \mu(A) = \int_C \frac{Jf(G(z))}{Jh(G(z))} \, dz = \int_A \frac{Jf(x)}{Jh(x)} 
 $$ F \colon \mathbb{R}^n \times \mathbb{R}^k \to \mathbb{R}^k , \qquad F(x, w) = f(x) + \varepsilon w . $$ {#eq:arco-new-variables}
 Then $DF \, DF^{\mathsf T} = Df \, Df^{\mathsf T} + \varepsilon^2 I$. The smallest eigenvalue is $\varepsilon^2$, and the others are at most $L^2 + 1$. So $0 < JF \le \varepsilon \, (L^2 + 1)^{(k-1)/2}$ on $A \times B$. Step 1 applies to $F$ on this set. With $S_y = (A \times B) \cap F^{-1}(y)$ and $c = (L^2 + 1)^{(k-1)/2}$
 $$ \int_{\mathbb{R}^k} \mathcal{H}^n(S_y) \, dy = \int_{A \times B} JF \le \varepsilon \, c \, \omega_k \, |A| . $$ {#eq:arco-small-slices}
-Now fix $y$ and use Eilenberg's inequality for $S_y$, the dimension $n$ and the projection $(x, w) \mapsto w$, which has the constant $1$. The slice of $S_y$ over $w \in B$ is $\{ x \in A : f(x) = y - \varepsilon w \} \times \{w\}$. With $\varphi(y) = \mathcal{H}^{n-k}(A \cap f^{-1}(y))$ and $C = \frac{\omega_{n-k} \omega_k}{\omega_n}$ we get
-$$ \int_B \varphi(y - \varepsilon w) \, dw \le C \, \mathcal{H}^n(S_y) $$
-for every $y$. The left side is an ordinary integral, because $\varphi$ is Lebesgue measurable. We integrate over $y$. For each $w$ the integral of $\varphi(y - \varepsilon w)$ over $y$ is $\mu(A)$. So Tonelli's theorem and @eq:arco-small-slices give $\omega_k \, \mu(A) \le C \, \varepsilon \, c \, \omega_k \, |A|$. For $\varepsilon \to 0$ we get $\mu(A) = 0$.
+Now fix $y$ and use Eilenberg's inequality for $S_y$, the dimension $n$ and the projection $(x, w) \mapsto w$, which has the constant $1$. The slice of $S_y$ over $w \in B$ is $\{ x \in A : f(x) = y - \varepsilon w \} \times \{w\}$. With $\varphi(y) = \mathcal{H}^{n-k}(A \cap f^{-1}(y))$ and $c_1 = \frac{\omega_{n-k} \omega_k}{\omega_n}$ we get
+$$ \int_B \varphi(y - \varepsilon w) \, dw \le c_1 \, \mathcal{H}^n(S_y) $$
+for every $y$. The left side is an ordinary integral, because $\varphi$ is Lebesgue measurable. We integrate over $y$. For each $w$ the integral of $\varphi(y - \varepsilon w)$ over $y$ is $\mu(A)$. So Tonelli's theorem and @eq:arco-small-slices give $\omega_k \, \mu(A) \le c_1 \, \varepsilon \, c \, \omega_k \, |A|$. For $\varepsilon \to 0$ we get $\mu(A) = 0$.
 :::
 
 ::: figure fig:arco-coarea {fig=n20-arco-coarea width=0.95}
@@ -83,14 +83,14 @@ Level lines of $u(x, y) = (x^2 - 1)^2 + y^2$. (a) The levels $\frac14$, $1$ and 
 ::: corollary cor:arco-coarea-change (Integration over slices)
 Let $1 \le k \le n$, and let $f \colon \mathbb{R}^n \to \mathbb{R}^k$ be Lipschitz. Let $g \colon \mathbb{R}^n \to [0, \infty]$ be Lebesgue measurable. Then for almost every $y$ the restriction of $g$ to $f^{-1}(y)$ is $\mathcal{H}^{n-k}$-measurable, its integral is a measurable function of $y$, and
 $$ \int_{\mathbb{R}^n} g \, Jf \, dx = \int_{\mathbb{R}^k} \Big( \int_{f^{-1}(y)} g \, d\mathcal{H}^{n-k} \Big) dy . $$ {#eq:arco-coarea-change}
-If $g$ is real and integrable on $\mathbb{R}^n$, then for almost every $y$ the restriction of $g$ to $f^{-1}(y)$ is $\mathcal{H}^{n-k}$-integrable, and the formula holds.
+If $g$ is real and measurable, and $g \, Jf$ is integrable, then for almost every $y$ the restriction of $g$ to $f^{-1}(y)$ is $\mathcal{H}^{n-k}$-integrable, and the formula holds.
 :::
 
 ::: proof
-Write $g = \sum_j c_j 1_{A_j}$ with $c_j > 0$ and measurable $A_j$. By @lem:arco-slices there is one null set such that for all other $y$ and all $j$ the slices of $A_j$ are measurable. Multiply @eq:arco-coarea for $A_j$ by $c_j$, add, and use monotone convergence. If $g$ is integrable, then so is $g \, Jf$, because $Jf$ is bounded by @eq:arco-jacobian-bound. Apply the first part to $g^+$ and $g^-$. Both inner integrals are finite for almost every $y$, and we can subtract.
+Write $g = \sum_j c_j 1_{A_j}$ with $c_j > 0$ and measurable $A_j$. By @lem:arco-slices there is one null set such that for all other $y$ and all $j$ the slices of $A_j$ are measurable. Multiply @eq:arco-coarea for $A_j$ by $c_j$, add, and use monotone convergence. If $g \, Jf$ is integrable, apply the first part to $g^+$ and $g^-$. Both inner integrals are finite for almost every $y$, and we can subtract.
 :::
 
-At the exceptional points $y$ nothing is said. The integral over the slice may not exist, and even for a continuous $g$ a slice can have infinite measure. The second part needs only that $g \, Jf$ is integrable, as the proof shows.
+At the exceptional points $y$ nothing is said. The integral over the slice may not exist, and even for a continuous $g$ a slice can have infinite measure. The second part covers every integrable $g$, because $Jf$ is bounded by @eq:arco-jacobian-bound.
 
 ::: example ex:arco-line-distance (The distance from a line)
 In $\mathbb{R}^3$ let $f(x) = \sqrt{x_1^2 + x_2^2}$, the distance from the $x_3$-axis. It has the constant $1$, and $|Df| = 1$ outside the axis. The level set $f^{-1}(r)$, $r > 0$, is a cylinder of radius $r$. For a function $g \ge 0$ the coarea formula gives

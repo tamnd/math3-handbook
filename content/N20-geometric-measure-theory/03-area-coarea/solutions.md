@@ -162,7 +162,7 @@ Equality holds for $s = 0$. So $\delta = 8h \sqrt{t(1 + q)}$ is $2h \max |Du|$.
 
 *The parametrization.* On the part with $x > 0$ we have $x' = -\frac{q \sin s}{2x}$ and $y' = q \cos s$. The four quarters of the line have equal lengths, and the total is
 $$ 4 \int_0^{s_1} \sqrt{ \frac{t \sin^2 s}{4(1 + q \cos s)} + t \cos^2 s } \; ds , $$
-with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t \ge 1$ the integral is improper at $s_1$, where $x = 0$. The substitution $s = s_1 \sin v$ removes the singularity.
+with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t > 1$ the integral is improper at $s_1$, where $x = 0$. The substitution $s = s_1 \sin v$ removes the singularity.
 
 *Numbers.* On the square $[-\frac72, \frac72]^2$ with $h = \frac1{100}$ and this $\delta$ the program of the chapter gives (rounded)
 
@@ -173,7 +173,7 @@ with $s_1 = \pi$ for $t \le 1$ and $\cos s_1 = -\frac1q$ for $t \ge 1$. For $t \
 | $2$ | $0.176$ | $10.952$ | $10.950$ |
 | $4$ | $0.277$ | $13.353$ | $13.355$ |
 
-The level $t = 1$ is much worse. The line passes through the critical point $0$, where its two loops meet. Below this level the line has two parts, and above it one part. The length has an infinite slope at $t = 1$, so the mean over the levels between $t - \delta$ and $t + \delta$ in @eq:arco-strip differs much from the value at $t$.
+The level $t = 1$ is much worse. The line passes through the critical point $0$, where its two loops meet. Below this level the line has two parts, and above it one part. The length is smaller on both sides of $t = 1$, by about a multiple of $\sqrt{|t - 1|}$: at $t = 0.99$ it is smaller by $0.177$, and at $t = 1.01$ by $0.244$. So the mean over the levels between $t - \delta$ and $t + \delta$ in @eq:arco-strip is too small, by about a multiple of $\sqrt{\delta}$. A finer grid with the same $\delta$ does not help.
 :::
 
 ::: solution exr:arco-eilenberg-ball
@@ -203,7 +203,7 @@ The left side is finite. So the inner integral is an integrable function of $t \
 
 *The example.* For $0 < t < 1$ the set $\{u > t\}$ is the ball of radius $\sqrt{1 - t}$, and $V(t) = \frac{4\pi}{3} (1 - t)^{3/2}$. So $-V'(t) = 2\pi \sqrt{1 - t}$. The level set is a sphere of area $4\pi (1 - t)$, and $|Du| = 2|x| = 2\sqrt{1 - t}$ on it. The quotient is the same. For $t \ge 1$ both sides are $0$.
 
-*A flat part.* If $|\{u = t\}| = m > 0$ for some $t > 0$, then the limit of $V$ from the left at $t$ is $|\{u \ge t\}| = V(t) + m$. So $V$ jumps down by $m$, and it is not absolutely continuous. By @exr:arco-constant $Du = 0$ almost everywhere on such a level set.
+*A flat part.* If $|\{u = t\}| = m > 0$ for some $t > 0$, then the limit of $V$ from the left at $t$ is $|\{u \ge t\}| = V(t) + m$. So $V$ jumps down by $m$, and it is not absolutely continuous. By @exr:lipf-level $Du = 0$ almost everywhere on such a level set.
 :::
 
 ::: solution exr:arco-lean

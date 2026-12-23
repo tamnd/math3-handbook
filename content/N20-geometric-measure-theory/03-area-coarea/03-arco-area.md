@@ -59,14 +59,14 @@ Step 2 says that the set of critical points has a small image: *if $f \colon \ma
 
 ## Maps on open sets
 
-Let $U \subset \mathbb{R}^m$ be open, and let $f \colon U \to \mathbb{R}^N$ be Lipschitz on each compact subset of $U$. Then @eq:arco-area holds for all measurable $A \subset U$. Indeed $U$ is a countable union of open balls $B_j$ with closures in $U$. By @thm:lipf-kirszbraun there are Lipschitz maps $f_j$ on $\mathbb{R}^m$ with $f_j = f$ on $B_j$, and so $Jf_j = Jf$ on $B_j$. Cut $A$ into disjoint measurable sets $A_j \subset B_j$, use the theorem for $f_j$ and $A_j$, and add. All results of this section and of @sec:arco-coarea hold for such maps in the same way. We use this without further mention. Every map of class $C^1$ on an open set is of this kind.
+Let $U \subset \mathbb{R}^m$ be open, and let $f \colon U \to \mathbb{R}^N$ be Lipschitz on each compact subset of $U$. Then @eq:arco-area holds for all measurable $A \subset U$. Indeed $U$ is a countable union of open balls $B_j$ with closures in $U$. By @thm:lipf-kirszbraun there are Lipschitz maps $f_j$ on $\mathbb{R}^m$ with $f_j = f$ on $B_j$, and so $Jf_j = Jf$ on $B_j$. Cut $A$ into disjoint measurable sets $A_j \subset B_j$, use the theorem for $f_j$ and $A_j$, and add. The other results of this section and of @sec:arco-coarea hold for such maps in the same way, with one care. The Jacobian of $f$ on $U$ can be unbounded, so for a function $g$ with both signs we must know that $g \, Jf$ is integrable. The integrability of $g$ is not enough. The estimate in part 1 of @lem:arco-images needs one constant $L$ on all of $A$. We use this without further mention. Every map of class $C^1$ on an open set is of this kind.
 
 ## Change of variables
 
 ::: corollary cor:arco-change (Change of variables)
 Let $1 \le m \le N$, and let $f \colon \mathbb{R}^m \to \mathbb{R}^N$ be Lipschitz. For every Lebesgue measurable function $g \colon \mathbb{R}^m \to [0, \infty]$
 $$ \int_{\mathbb{R}^m} g(x) \, Jf(x) \, dx = \int_{\mathbb{R}^N} \Big( \sum_{x \in f^{-1}(y)} g(x) \Big) d\mathcal{H}^m(y) . $$ {#eq:arco-change}
-If $g$ is real and measurable and $g \, Jf$ is integrable, then the sum converges absolutely for $\mathcal{H}^m$-almost every $y$, and the formula holds. If $f$ is injective on the measurable set $A$, then for every Borel function $h \colon \mathbb{R}^N \to [0, \infty]$
+If $g$ is real and measurable and $g \, Jf$ is integrable, then the sum converges absolutely for $\mathcal{H}^m$-almost every $y$, and the formula holds. If $f$ is injective on the measurable set $A$, then for every function $h \colon \mathbb{R}^N \to [0, \infty]$ such that $h \circ f$ is measurable on $A$, for example for every Borel function,
 $$ \int_A h(f(x)) \, Jf(x) \, dx = \int_{f(A)} h \, d\mathcal{H}^m . $$ {#eq:arco-change-injective}
 :::
 
