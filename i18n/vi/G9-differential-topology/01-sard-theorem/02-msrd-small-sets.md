@@ -1,7 +1,7 @@
 ---
 title: "Tập nhỏ và ánh xạ Cᵏ"
 source: content/G9-differential-topology/01-sard-theorem/02-msrd-small-sets.md
-source_hash: "a23cd711"
+source_hash: "4bd02a60"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ G4 phát biểu sự kiện thứ hai cho các ánh xạ trơn (@prop:pou-mini-s
 
 ## Các lát cắt
 
-::: lemma lem:msrd-slices (Lát cắt theo nhiều biến) {lean="MeasureTheory.Measure.measure_prod_null"}
+::: lemma lem:msrd-slices (Lát cắt theo nhiều biến) {lean="none: một dạng trực tiếp của measure_prod_null trong Mathlib"}
 Cho $r, q \geq 1$, và cho $S \subseteq \mathbb{R}^r \times \mathbb{R}^q$ là hợp đếm được của các tập compact. Giả sử với mỗi $u \in \mathbb{R}^r$ lát cắt $S_u = \{ v : (u, v) \in S \}$ có độ đo không trong $\mathbb{R}^q$. Khi đó $S$ có độ đo không trong $\mathbb{R}^{r+q}$.
 :::
 

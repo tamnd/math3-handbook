@@ -15,7 +15,7 @@ G4 states the second fact for smooth maps (@prop:pou-mini-sard). In charts it fo
 
 ## Slices
 
-::: lemma lem:msrd-slices (Slices in several variables) {lean="MeasureTheory.Measure.measure_prod_null"}
+::: lemma lem:msrd-slices (Slices in several variables) {lean="none: a direct form of measure_prod_null of Mathlib"}
 Let $r, q \geq 1$, and let $S \subseteq \mathbb{R}^r \times \mathbb{R}^q$ be a countable union of compact sets. Suppose that for each $u \in \mathbb{R}^r$ the slice $S_u = \{ v : (u, v) \in S \}$ has measure zero in $\mathbb{R}^q$. Then $S$ has measure zero in $\mathbb{R}^{r+q}$.
 :::
 
