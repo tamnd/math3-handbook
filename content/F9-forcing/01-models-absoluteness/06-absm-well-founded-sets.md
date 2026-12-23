@@ -70,13 +70,7 @@ Apply @thm:absm-relative-consistency. For the first claim, $S$ is ZF, $T$ is ZF 
 
 The proof is a model for Chapters 2 and 3. There the class $\mathbf{L}$ takes the place of $\mathrm{WF}$, and the axiom of choice and GCH take the place of foundation.
 
-::: example ex:absm-wf-twice (The construction, done twice)
-We can do the construction again inside $\mathrm{WF}$. Is $\mathrm{WF}^{\mathrm{WF}}$ smaller? We compute the stages there. If $A \in \mathrm{WF}$, then $\mathcal{P}(A) \in \mathrm{WF}$, and it is the power set of $A$ in $\mathrm{WF}$. $\mathrm{WF}$ has the same ordinals and unions as $\mathbf{V}$. So by induction, $V_\alpha^{\mathrm{WF}} = V_\alpha$ for each $\alpha$, and $\mathrm{WF}^{\mathrm{WF}} = \mathrm{WF}$. The second time gives nothing new.
-
-The same question for $\mathbf{L}$ is the main step of Section 2.5. There the answer needs more work, since the definition of $\mathbf{L}$ must be proved to be absolute.
-:::
-
-What do we lose if we look only at $\mathrm{WF}$? With the axiom of choice, nothing that matters for ordinary mathematics. Each set $A$ has a bijection onto an ordinal, and the ordinal is in $\mathrm{WF}$. So each group, field or graph on $A$ has an isomorphic copy with all its parts in $\mathrm{WF}$. From the next section on we assume foundation again, as F3 does, and then $\mathbf{V} = \mathrm{WF}$.
+From the next section on we assume foundation again, as F3 does, and then $\mathbf{V} = \mathrm{WF}$.
 
 ::: check chk:absm-well-founded-sets
 1. Let $a = \{b\}$ and $b = \{a\}$ with $a \ne b$. Which of the sets $a$, $\{a, 1\}$, $\emptyset$ and $a \cap b$ are in $\mathrm{WF}$?

@@ -6,7 +6,7 @@ Forcing starts from a set $M$ that is countable, transitive and a model of the a
 
 ## Which axiom is hard?
 
-Suppose that we want a countable transitive set in which pairing and infinity are true. This is easy. Start with $M_0 = \omega \cup \{\omega\}$, and let $M_{n+1}$ be $M_n$ with all pairs $\{a, b\}$ of elements of $M_n$ added. Each $M_n$ is countable and transitive. So $M = \bigcup_n M_n$ is countable and transitive, and pairing and infinity are true in it.
+It is easy to make pairing and infinity true in a countable transitive set. Start with $M_0 = \omega \cup \{\omega\}$, and let $M_{n+1}$ be $M_n$ with all pairs $\{a, b\}$ of elements of $M_n$ added. Then $M = \bigcup_n M_n$ is such a set.
 
 The same method seems to fail for the axiom of power set. If we add $\mathcal{P}(\omega)$ and stay transitive, then $M$ gets all subsets of $\omega$ and is uncountable. But the test of Section 1.3 does not ask for $\mathcal{P}(\omega)$. It asks for a set $p \in M$ that contains the subsets of $\omega$ *that are in $M$*. We may leave most subsets out.
 
@@ -38,8 +38,6 @@ We add the axiom of extensionality to the list if it is not there.
 
 In the last two steps truth is satisfaction in a set, and in the first one it is relativization. @lem:absm-two-readings connects the two.
 
-It is often useful that $M$ contains certain given sets.
-
 ::: lemma lem:absm-collapse (What the collapse fixes)
 Let $N$ be a set such that extensionality is true in $(N, \in)$, and let $\pi: N \to M$ be its collapse.
 
@@ -51,7 +49,7 @@ Let $N$ be a set such that extensionality is true in $(N, \in)$, and let $\pi: N
 Part 1 is the recursion of @thm:tfr-mostowski for the relation $\in$. For part 2 we use $\in$-induction. Let $x \in T$ and $\pi(y) = y$ for all $y \in x$. Since $T$ is transitive, $x \subseteq T \subseteq N$, so $x \cap N = x$. By part 1, $\pi(x) = \{\pi(y) : y \in x\} = x$.
 :::
 
-For example, let $N = \{0, 2, \{2\}\}$. Here $1$ is missing, so $\pi(0) = 0$, $\pi(2) = \{\pi(0)\} = 1$ and $\pi(\{2\}) = \{1\}$. If we add $1$ to $N$, then $N$ is transitive and $\pi$ is the identity.
+For example, let $N = \{0, 2, \{2\}\}$. Here $1$ is missing, so $\pi(0) = 0$, $\pi(2) = \{\pi(0)\} = 1$ and $\pi(\{2\}) = \{1\}$.
 
 ::: corollary cor:absm-ctm-parameters (Models with given elements)
 Let $\varphi_1, \dots, \varphi_n$ be sentences that ZFC proves, and let $\psi_1(\bar{x}), \dots, \psi_k(\bar{x})$ be formulas. ZFC proves: for each countable transitive set $T$ there is a countable transitive set $M$ with $T \subseteq M$ and $T \in M$, in which the $\varphi_i$ are true and such that $\psi_j^M(\bar{a}) \iff \psi_j(\bar{a})$ for all $\bar{a} \in T$ and all $j$.
@@ -63,7 +61,7 @@ $$ \psi_j(\bar{a}) \iff \psi_j^{V_\beta}(\bar{a}) \iff \psi_j^N(\bar{a}) \iff \p
 and $\pi(\bar{a}) = \bar{a}$.
 :::
 
-So a countable transitive model can contain any given hereditarily countable set, for example a given real or a given countable ordinal. It cannot contain them all at the same time.
+So a countable transitive model can contain any given real or any given countable ordinal. It cannot contain them all at the same time.
 
 ## Inside and outside
 
@@ -83,7 +81,7 @@ Then $d \ne g(n)$ for each $n$, since $n$ is in exactly one of the two sets. So 
 The same set $P = \mathcal{P}(\omega) \cap M$ from inside and from outside. Left: the person in $M$ sees that each list $h$ in $M$ misses an element of $P$. Right: in $\mathbf{V}$ the bijection $g$, with dashed arrows, reaches all of $P$. The bijection $g$ and the diagonal set $d$ are outside the frame of $M$.
 :::
 
-@fig:absm-two-views shows the two views. This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we build a new set $d$ with more care. A set that differs from all $g(n)$ and has no other property can destroy the axioms when we add it to $M$. For example, it can code a bijection from $\omega$ onto the ordinals of $M$.
+@fig:absm-two-views shows the two views. This effect is known as Skolem's paradox. There is no contradiction: "uncountable" is a $\Pi_1$ notion, and it needs to go only down. In Chapter 4 we build a new set $d$ with more care. An arbitrary set outside $M$ can destroy the axioms when we add it to $M$: it can code a bijection from $\omega$ onto the ordinals of $M$.
 
 ## The ordinals of a model
 
@@ -107,32 +105,29 @@ Let $M$ be a countable transitive set in which the axioms of ZF hold, or a finit
 
 ## Why not all axioms at one time?
 
-Can we have one model for the whole infinite list of the axioms of ZFC? For a set $M$ this is a single sentence, by Section 1.2. ZFC does not prove it.
+That there is one model for all axioms of ZFC is a single sentence, by Section 1.2. ZFC does not prove it.
 
 ::: proposition prop:absm-no-model (No proof of a model of ZFC)
-1. If ZFC is consistent, then ZFC does not prove that there is a set $M$ with a relation $E$ such that $(M, E)$ is a model of ZFC.
-2. Let $T$ be ZFC with the sentence $\mathrm{Con}(\text{ZFC})$. If $T$ is consistent, then $T$ does not prove that there is a transitive set that is a model of ZFC.
+If ZFC is consistent, then ZFC does not prove that there is a set $M$ with a relation $E$ such that $(M, E)$ is a model of ZFC.
 :::
 
 ::: proof
-*Part 1.* If a theory has a model, then it is consistent, and ZFC proves this fact. So a proof of the existence of a model of ZFC gives a proof of $\mathrm{Con}(\text{ZFC})$ in ZFC. By Gödel's second theorem (@thm:inc-second), ZFC is then inconsistent. That theorem is stated for theories in the language of arithmetic. It applies to ZFC through the arithmetical sentences that ZFC proves about $\omega$, as in @cor:cum-not-finite.
-
-*Part 2.* We work in $T$. Suppose that $M$ is a transitive set that is a model of ZFC. The sentence $\mathrm{Con}(\text{ZFC})$ says that no natural number is the code of a proof of a contradiction from ZFC. It is true, since we work in $T$. All its quantifiers are bounded by $\omega$ or $V_\omega$, and by @prop:absm-recursive-notions both sets and the codes of formulas and proofs mean the same in $M$. So $\mathrm{Con}(\text{ZFC})$ is true in $M$, and $M$ is a model of $T$. So if $T$ proves that such an $M$ exists, then $T$ proves that $T$ has a model, and $T$ proves its own consistency. By @thm:inc-second again, $T$ is inconsistent.
+If a theory has a model, then it is consistent, and ZFC proves this fact. So a proof of the existence of a model of ZFC gives a proof of $\mathrm{Con}(\text{ZFC})$ in ZFC. By Gödel's second theorem (@thm:inc-second), ZFC is then inconsistent. That theorem is stated for theories in the language of arithmetic. It applies to ZFC through the arithmetical sentences that ZFC proves about $\omega$, as in @cor:cum-not-finite.
 :::
 
-A model of ZFC exists as soon as ZFC is consistent (@thm:henk-completeness), but its relation $E$ need not be well-founded. With an inaccessible cardinal there is a countable transitive model of all of ZFC (@exr:absm-inaccessible-ctm).
+A transitive model asks for more than consistency. If ZFC is consistent, it has a model $(M, E)$ by @thm:henk-completeness, but $E$ need not be well-founded. With an inaccessible cardinal there is a countable transitive model of all of ZFC (@exr:absm-inaccessible-ctm).
 
 ## What "let $M$ be a countable transitive model of ZFC" means
 
-Books on forcing start their proofs with the words "Let $M$ be a countable transitive model of ZFC", and we do the same from Chapter 4 on. It is not a new axiom. It is a short way to speak, and it stands for this:
+Books on forcing start their proofs with the words "Let $M$ be a countable transitive model of ZFC", and we do the same from Chapter 4 on. It is a short way to speak, and it stands for this:
 
 > We fix a finite list $\Lambda$ of axioms of ZFC. It contains the axioms that the argument uses in $M$, and it is long enough. Let $M$ be a countable transitive model of $\Lambda$. Such an $M$ exists by @thm:absm-ctm.
 
 Each argument is a finite text, so it uses finitely many axioms in $M$, and its proof shows which ones. We do not print the list.
 
-Why is this enough to prove that $\neg$CH is consistent with ZFC? Here is the plan, which Section 5.8 carries out. Suppose that ZFC with $\neg$CH is inconsistent. A proof of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of ZFC, and $\neg$CH. The theory of forcing gives, for these $\sigma_i$, a finite list $\Lambda$ and a proof in ZFC of this statement: each countable transitive model $M$ of $\Lambda$ has an extension $M[G]$ in which $\sigma_1, \dots, \sigma_k$ and $\neg$CH are true. By @thm:absm-ctm, ZFC proves that there is such an $M$. So ZFC proves that there is a set in which $\sigma_1, \dots, \sigma_k, \neg$CH are all true. But these sentences lead to a contradiction, and no set is a model of them. So ZFC is inconsistent.
+This is enough to prove that $\neg$CH is consistent with ZFC. Here is the plan, which Section 5.8 carries out. Suppose that ZFC with $\neg$CH is inconsistent. The proof of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of ZFC, and $\neg$CH. The theory of forcing gives, for these $\sigma_i$, a finite list $\Lambda$ and a proof in ZFC of this statement: each countable transitive model $M$ of $\Lambda$ has an extension $M[G]$ in which $\sigma_1, \dots, \sigma_k$ and $\neg$CH are true. By @thm:absm-ctm, ZFC proves that there is such an $M$. So ZFC proves that there is a set in which $\sigma_1, \dots, \sigma_k, \neg$CH are all true. But no set is a model of sentences that lead to a contradiction. So ZFC is inconsistent.
 
-This is the argument of @thm:absm-relative-consistency, with a new model for each finite part of the theory. No step assumes that a transitive model of all of ZFC exists.
+No step assumes that a transitive model of all of ZFC exists.
 
 ::: check chk:absm-ctm
 1. Which of the three steps in the proof of @thm:absm-ctm needs that extensionality is in the list?

@@ -6,7 +6,7 @@ For a transitive class each axiom becomes a question about which sets are in the
 
 ## What transitivity gives
 
-A class $M$ is transitive if $x \in M$ and $y \in x$ imply $y \in M$ (@def:zrel-transitive for sets). So "for each $z \in x$" means the same in $M$ and in $\mathbf{V}$ when $x \in M$: each $z \in x$ is in $M$ already. By this remark the following statements mean the same in a transitive class $M$ as in $\mathbf{V}$, for elements $x, y, z$ of $M$:
+A class $M$ is transitive if $x \in M$ and $y \in x$ imply $y \in M$ (@def:zrel-transitive for sets). So "for each $z \in x$" means the same in $M$ and in $\mathbf{V}$ when $x \in M$. By this remark the following statements mean the same in a transitive class $M$ as in $\mathbf{V}$, for elements $x, y, z$ of $M$:
 
 - $x \subseteq y$, that is, $\forall z \in x\, (z \in y)$;
 - $x = \emptyset$, that is, $\forall z \in x\, (z \ne z)$;
@@ -32,7 +32,7 @@ If separation is true in $M$ too, then the sets in parts 3 to 5 can be taken exa
 ::: proof
 *Part 1.* Let $x, y \in M$ have the same elements in $M$. All elements of $x$ and $y$ are in $M$, so $x$ and $y$ have the same elements, and $x = y$. For foundation, let $x \in M$ be nonempty. Foundation in $\mathbf{V}$ gives $y \in x$ with $y \cap x = \emptyset$. Then $y \in M$, and no $z \in M$ is in both $y$ and $x$.
 
-*Parts 2 to 6.* Each of these axioms says that for given sets there is a set with a certain property. In each case we relativize the axiom and simplify it. For part 2, the relativized axiom asks for $b \in M$ such that for all $x \in M$: $x \in b$ if and only if $x \in A$ and $\varphi^M(x, \bar{p})$. As $b \subseteq M$ and $A \subseteq M$, the set $b$ is $\{x \in A : \varphi^M(x, \bar{p})\}$. Part 3 has no quantifier except those that range over $M$. For part 4, the relativized axiom asks for $u \in M$ with: for all $y, x \in M$, if $x \in y \in A$ then $x \in u$. Since $M$ is transitive, "$x, y \in M$" follows from $x \in y \in A$. For part 5, the axiom asks for $p \in M$ that contains each $x \in M$ with $x \subseteq A$. Part 6 is the relativized axiom.
+*Parts 2 to 6.* We relativize each axiom and simplify it. For part 2, the relativized axiom asks for $b \in M$ such that for all $x \in M$: $x \in b$ if and only if $x \in A$ and $\varphi^M(x, \bar{p})$. As $b \subseteq M$ and $A \subseteq M$, the set $b$ is $\{x \in A : \varphi^M(x, \bar{p})\}$. Part 3 has no quantifier except those that range over $M$. For part 4, the relativized axiom asks for $u \in M$ with: for all $y, x \in M$, if $x \in y \in A$ then $x \in u$. Since $M$ is transitive, "$x, y \in M$" follows from $x \in y \in A$. For part 5, the axiom asks for $p \in M$ that contains each $x \in M$ with $x \subseteq A$. Part 6 is the relativized axiom.
 
 *Part 7.* Each $n \in \omega$ is in $M$ if $\omega \in M$. The statement "$I$ is inductive" says that some $e \in I$ is empty and that for each $x \in I$ some $y \in I$ equals $x \cup \{x\}$. So it means the same in $M$ and in $\mathbf{V}$, and $\omega$ is inductive in $M$. Conversely, let $I \in M$ be inductive in $M$. Then $I$ is inductive, and $\omega \subseteq I$. The natural numbers are the transitive sets that are linearly ordered by $\in$ and in which each nonempty element, and also the set itself if it is nonempty, is a successor. All quantifiers in this statement range over the elements of the set or over elements of these. So separation in $M$, for the set $I$, gives $\omega \in M$.
 
@@ -41,7 +41,7 @@ If separation is true in $M$ too, then the sets in parts 3 to 5 can be taken exa
 The last sentence of the proposition follows from part 2: $\{a, b\}$ is cut out of $c$, $\bigcup A$ out of $u$, and $\mathcal{P}(A) \cap M$ out of $p$.
 :::
 
-The proof uses foundation in $\mathbf{V}$ twice: for the axiom itself in part 1, and in part 7, where it makes a linear order by $\in$ a well-order. For power set, $M$ needs a set that contains the subsets of $A$ *that $M$ has*, and not all subsets. For replacement, the function $x \mapsto y$ is given by a formula that is read in $M$.
+The proof uses foundation in $\mathbf{V}$ twice: for the axiom itself in part 1, and in part 7, where it makes a linear order by $\in$ a well-order. For power set, $M$ needs only the subsets of $A$ *that $M$ has*.
 
 ::: example ex:absm-v4-tests (The axioms in $V_4$)
 The set $V_4$ has 16 elements, the subsets of $V_3$, and it is transitive.
@@ -54,18 +54,18 @@ The set $V_4$ has 16 elements, the subsets of $V_3$, and it is transitive.
 - Infinity is false.
 - Choice is false. The set $A = \{\{1\}\}$ is in $V_4$, and its choice function is $\{(\{1\}, 1)\}$. The pair $(\{1\}, 1)$ has rank 4, so it is not even in $V_4$.
 
-The last answer depends on the form of the axiom. Another form of choice asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The two forms are equivalent only if there are enough ordered pairs.
-:::
-
-::: figure fig:absm-axiom-table {fig=f9-absm-axiom-table width=0.95}
-The axioms of ZFC in five transitive sets. A filled disc means that the axiom is true in the set, and an empty square means that it is false. In the last column $\kappa$ is an inaccessible cardinal. The column of $V_4$ comes from a program, and the text proves the others.
+Another form of choice asks for a set that meets each member of a family of disjoint nonempty sets in exactly one element. This form is true in $V_4$, since such a set can be found inside $\bigcup A$. The two forms are equivalent only if there are enough ordered pairs.
 :::
 
 @fig:absm-axiom-table collects the answers for five sets. The columns of $V_\omega$, $V_{\omega + \omega}$ and $V_\kappa$ are in F3: @thm:zfc-hf-model, @prop:cum-zermelo-model and @thm:cum-inaccessible-model. The column of $H(\omega_1)$ is the next topic.
 
+::: figure fig:absm-axiom-table {fig=f9-absm-axiom-table width=0.95}
+The axioms of ZFC in five transitive sets. A filled disc means that the axiom is true in the set, and an empty square means that it is false. In the last column $\kappa$ is an inaccessible cardinal.
+:::
+
 ## The sets built from fewer than $\kappa$ sets
 
-The stages $V_\alpha$ limit the rank of a set. We can also limit how many sets we need to build it. The transitive closure $\operatorname{TC}(x)$ is the set of the elements of $x$, their elements, and so on (@def:cum-transitive-closure).
+The stages $V_\alpha$ limit the rank of a set. We can also limit how many sets we need to build it: the transitive closure $\operatorname{TC}(x)$ is the set of the elements of $x$, their elements, and so on (@def:cum-transitive-closure).
 
 ::: definition def:absm-h-kappa (Hereditary cardinality)
 The **hereditary cardinality** of a set $x$ is the cardinal $|{\operatorname{TC}(x)}|$. For an infinite cardinal $\kappa$, let
@@ -105,10 +105,10 @@ Write $H$ for $H(\kappa)$. It is a nonempty transitive set, so we can use @prop:
 *Choice.* Let $A \in H$ be a set of nonempty sets. By choice in $\mathbf{V}$ there is a choice function $f$ for $A$. It is a set of pairs $(X, f(X))$ with $X \in A$ and $f(X) \in X$. Both coordinates are in $H$, so each pair is in $H$ by the step for pairing, used twice. Also $|f| = |A| < \kappa$. So $f \in H$.
 :::
 
-The proof uses that $\kappa$ is regular for replacement and for choice. It uses choice in $\mathbf{V}$ for the union bound in the lemma and for the last step. As $H(\kappa)$ is a set, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
+The proof uses that $\kappa$ is regular for replacement and for choice. As $H(\kappa)$ is a set, ZFC proves the single sentence "$(H(\kappa), \in)$ is a model of ZFC without the power set axiom".
 
 ::: example ex:absm-h-singular (A singular cardinal)
-Let $\kappa = \aleph_\omega$, which has cofinality $\omega$. Parts 1 and 2 of the lemma still hold. The set $\{\omega_n : n \in \omega\}$ is a countable subset of $H(\aleph_\omega)$. Its transitive closure contains each $\omega_n$ as a subset, so it has size $\aleph_\omega$, and the set is not in $H(\aleph_\omega)$. But the function $n \mapsto \omega_n$ can be defined in $H(\aleph_\omega)$, since this set contains each bijection between ordinals below $\aleph_\omega$ and so has the correct cardinals. So replacement is false in $H(\aleph_\omega)$. The other axioms except power set are true. For pairing and choice, count the elements of $\operatorname{TC}(\{a, b\})$ and of $\operatorname{TC}(f)$.
+Let $\kappa = \aleph_\omega$, which has cofinality $\omega$. Parts 1 and 2 of the lemma still hold. The set $\{\omega_n : n \in \omega\}$ is a countable subset of $H(\aleph_\omega)$. Its transitive closure contains each $\omega_n$ as a subset, so it has size $\aleph_\omega$, and the set is not in $H(\aleph_\omega)$. But the function $n \mapsto \omega_n$ can be defined in $H(\aleph_\omega)$, since this set contains each bijection between ordinals below $\aleph_\omega$ and so has the correct cardinals. So replacement is false in $H(\aleph_\omega)$. The other axioms, except perhaps power set, are true. For pairing and choice, count the elements of $\operatorname{TC}(\{a, b\})$ and of $\operatorname{TC}(f)$.
 :::
 
 ## When the power set axiom is true

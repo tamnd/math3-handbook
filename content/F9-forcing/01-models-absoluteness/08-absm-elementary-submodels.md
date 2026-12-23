@@ -4,12 +4,12 @@ title: Countable elementary submodels
 
 In the last section a countable submodel was a step on the way to a transitive model. It is also a tool of its own, for statements about sets of size $\aleph_1$.
 
-We take $H(\theta)$ in place of a stage $V_\beta$, for a regular uncountable $\theta$. By @thm:absm-h-kappa it is a model of ZFC without the power set axiom. This holds outright, for all axioms at the same time, and no finite list is needed.
+We take $H(\theta)$ in place of a stage $V_\beta$, for a regular uncountable $\theta$. By @thm:absm-h-kappa it is a model of ZFC without the power set axiom, for all axioms at the same time.
 
 Let $X \preccurlyeq H(\theta)$, that is, $(X, \in)$ is an elementary substructure of $(H(\theta), \in)$ (@def:lsk-elementary-substructure). We use this property mostly in one form. Let $b \in H(\theta)$ be the only element with $H(\theta) \models \varphi[a_1, \dots, a_n, b]$, where $a_1, \dots, a_n \in X$. Then $b \in X$. Indeed, $H(\theta) \models \exists y\, \varphi[a_1, \dots, a_n]$, so by the test of Tarski and Vaught (@thm:lsk-tarski-vaught) some $b' \in X$ satisfies $\varphi$, and $b' = b$. In words: *what can be defined in $H(\theta)$ from elements of $X$ is in $X$*.
 
 ::: example ex:absm-submodel-elements (What must be in $X$)
-Let $X \preccurlyeq H(\theta)$. The empty set can be defined, so $0 \in X$. The successor of $n$ can be defined from $n$, so $1, 2, 3, \dots \in X$ by induction. The set $\omega$ is the least limit ordinal, so $\omega \in X$. Next come $\omega + 1$, $\omega + \omega$, $\omega^2$, the set of all finite subsets of $\omega$, and the function $n \mapsto n^2$. If $\theta > \omega_1$, then $\omega_1 \in X$: it is the least ordinal with no function from $\omega$ onto it. $H(\theta)$ is right about this, because it contains all functions from $\omega$ onto countable ordinals.
+Let $X \preccurlyeq H(\theta)$. The empty set can be defined, so $0 \in X$. The successor of $n$ can be defined from $n$, so $1, 2, 3, \dots \in X$ by induction. The set $\omega$ is the least limit ordinal, so $\omega \in X$. The set $X$ contains also $\omega + \omega$ and the function $n \mapsto n^2$. If $\theta > \omega_1$, then $\omega_1 \in X$: it is the least ordinal with no function from $\omega$ onto it. $H(\theta)$ is right about this, because it contains all functions from $\omega$ onto countable ordinals.
 
 But if $X$ is countable, then most elements of $\omega_1$ are not in $X$. So $X$ is not transitive: $\omega_1 \in X$ and $\omega_1 \not\subseteq X$.
 :::
@@ -43,19 +43,17 @@ The proof of part 3 uses the axiom of choice, for the $\omega_1$ many choices of
 A countable $X \preccurlyeq H(\omega_3)$ and its collapse $M$. Upper line: the ordinals of $H(\omega_3)$, with the ordinals of $X$ as thick parts and dots. $X$ contains all ordinals below $\delta_X$, and no ordinal from $\delta_X$ up to $\omega_1$. Lower line: the ordinals of $M$. The gaps are closed, $\omega_1$ goes to $\delta_X$, and $\omega_2$ goes to the order type of $X \cap \omega_2$.
 :::
 
-In @fig:absm-collapse the ordinals of $X$ near $\omega_1$ are $\omega_1, \omega_1 + 1, \dots$ and all $\omega_1 + \beta$ with $\beta < \delta_X$. They go to $\delta_X, \delta_X + 1, \dots$ and $\delta_X + \beta$. So the ordinal $\omega_1 + \omega_1 \in X$ goes to $\delta_X + \delta_X$. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
+In @fig:absm-collapse the ordinal $\omega_1 + \beta$ with $\beta < \delta_X$ goes to $\delta_X + \beta$. All that $H(\omega_3)$ says about $\omega_1$ and $\omega_2$, $M$ says about two countable ordinals.
 
 ## How the submodels are used
 
 ::: example ex:absm-submodel-club (A club contains $\delta_X$)
 Let $C$ be a club in $\omega_1$, and let $X \preccurlyeq H(\omega_2)$ be countable with $C \in X$. We show that $\delta_X \in C$. For each $\beta < \delta_X$ we have $\beta \in X$, and $H(\omega_2)$ satisfies "there is $\gamma \in C$ with $\gamma \ge \beta$". So there is such a $\gamma$ in $X$, and $\beta \le \gamma < \delta_X$. So $C$ is unbounded in $\delta_X$. As $C$ is closed, $\delta_X \in C$.
 
-If $X$ contains countably many clubs $C_0, C_1, \dots$, then $\delta_X$ is in all of them. This gives a new proof that their intersection is not empty (@thm:club-club-filter).
+If $X$ contains countably many clubs, then $\delta_X$ is in all of them, so their intersection is not empty.
 :::
 
-The method has three steps. Put the given objects into $X$. Look at one object outside $X$, or at the ordinal $\delta_X$. Then say what $X$ knows about it, and use elementarity to go back to $H(\theta)$. The $\Delta$-system lemma of Chapter 6 has a proof of this kind.
-
-The set $H(\theta)$ must be so large that it contains the objects of the proof, and that it is right about them. For clubs in $\omega_1$, $\theta = \omega_2$ is enough. For a statement about $\mathcal{P}(\kappa)$ we need $\theta > 2^\kappa$. A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
+The set $H(\theta)$ must contain the objects of the proof and be right about them. A text often says "let $\theta$ be large enough". It means that all sets of the proof, and their power sets as far as the proof uses them, are in $H(\theta)$.
 
 ::: check chk:absm-elementary-submodels
 1. Let $X \preccurlyeq H(\omega_2)$ be countable. Is $\delta_X \in X$? Is $\mathcal{P}(\omega) \in X$?

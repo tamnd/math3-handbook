@@ -46,8 +46,6 @@ See @fig:absm-bounded. The truth of $\varphi(b)$ depends only on $b$ and on the 
 
 ## A list of absolute notions
 
-A notion is absolute as soon as one of its definitions is a $\Delta_0$ formula. So the work is to write definitions with bounds.
-
 ::: proposition prop:absm-basic-notions (Basic absolute notions)
 These notions can be defined by $\Delta_0$ formulas in ZF. So they are absolute for each transitive class $M$.
 
@@ -72,10 +70,10 @@ where $u = \{x\}$ and $v = \{x, y\}$ stand for the $\Delta_0$ formulas above. Fo
 :::
 
 ::: example ex:absm-ordered-pair ("Is an ordered pair" in a small set)
-Let $M = \{0, 1, 2, \{1\}, z\}$ with $z = (0, 1) = \{\{0\}, \{0, 1\}\} = \{1, 2\}$. The set $M$ is transitive. The formula "$z$ is an ordered pair" starts with $\exists u \in z$. We take $u = 1$ and $x = 0 \in u$. Then $v = 2$ and $y = 1 \in v$, and $z = (0, 1)$ is true: $u = \{0\}$, $v = \{0, 1\}$, and $z$ has no other elements. The search never used $\{1\}$, and it gives the same answer in each transitive set that contains $z$. The set $M' = \{0, z\}$ is not transitive. In $M'$ no $u \in z$ exists, so $M'$ says that $z$ is empty.
+Let $M = \{0, 1, 2, \{1\}, z\}$ with $z = (0, 1) = \{\{0\}, \{0, 1\}\} = \{1, 2\}$. The set $M$ is transitive. The formula "$z$ is an ordered pair" starts with $\exists u \in z$. We take $u = 1$ and $x = 0 \in u$. Then $v = 2$ and $y = 1 \in v$, and $z = (0, 1)$ is true: $u = \{0\}$, $v = \{0, 1\}$, and $z$ has no other elements. The answer is the same in each transitive set that contains $z$. The set $M' = \{0, z\}$ is not transitive. In $M'$ no $u \in z$ exists, so $M'$ says that $z$ is empty.
 :::
 
-The proposition does not say that $M$ contains the sets that we want. For example, $z = \{x, y\}$ is absolute for the transitive set $\omega$, but $\{1, 2\} \notin \omega$. If pairing, union and separation are true in $M$, then $M$ is closed under $\{x, y\}$, $(x, y)$, $x \cup y$, $\bigcup x$, $x \setminus y$, $\operatorname{dom} f$ and $\operatorname{ran} f$. With replacement in $M$ it is also closed under $x \times y$: first form $\{a\} \times y$ for one $a \in x$, then the set of all these, then its union.
+The proposition does not say that $M$ contains the sets that we want: $\{1, 2\} \notin \omega$. If pairing, union and separation are true in $M$, then $M$ is closed under $\{x, y\}$, $(x, y)$, $x \cup y$, $\bigcup x$, $x \setminus y$, $\operatorname{dom} f$ and $\operatorname{ran} f$. With replacement in $M$ it is also closed under $x \times y$: first form $\{a\} \times y$ for one $a \in x$, then the set of all these, then its union.
 
 ## One quantifier without a bound
 
@@ -102,7 +100,7 @@ Part 2 needs only the finitely many axioms of $T$ that occur in the two proofs. 
 The four classes of formulas and the direction in which truth passes between a transitive class $M$ and $\mathbf{V}$. The $\Delta_0$ formulas are absolute. The $\Sigma_1$ formulas go up, since a witness in $M$ is a witness in $\mathbf{V}$. The $\Pi_1$ formulas go down. The $\Delta_1$ formulas do both, for models of the theory $T$.
 :::
 
-For example, "$x$ is countable" is the $\Sigma_1$ formula $\exists f\ (f \text{ is a one-to-one function from } x \text{ into } \omega)$. To see that this is $\Sigma_1$, we use a second quantifier $\exists w$ with $w = \omega$. If a model $M$ says that $x$ is countable, then $x$ is countable. The converse fails, as we see next. "$R$ is well-founded on $A$" is a $\Pi_1$ formula: each $X$ that is a nonempty subset of $A$ has an $R$-minimal element. Section 1.5 shows that it is also $\Sigma_1$ in ZF.
+For example, "$x$ is countable" is the $\Sigma_1$ formula $\exists f\ (f \text{ is a one-to-one function from } x \text{ into } \omega)$. Here $\omega$ needs a second quantifier $\exists w$ with $w = \omega$. If a model $M$ says that $x$ is countable, then $x$ is countable. The converse fails, as Section 1.7 shows. "$R$ is well-founded on $A$" is a $\Pi_1$ formula: each $X$ that is a nonempty subset of $A$ has an $R$-minimal element. Section 1.5 shows that it is also $\Sigma_1$ in ZF.
 
 ## Notions that change
 
@@ -114,9 +112,7 @@ Let $M$ be the ordinal $\omega + 2 = \{0, 1, 2, \dots, \omega, \omega + 1\}$. It
 3. *"$y$ is the power set of $x$".* The subsets of $2$ are $0$, $1$, $\{1\}$ and $2$. In $M$ there are only $0$, $1$ and $2$. So $M$ says that $3 = \{0, 1, 2\}$ is the power set of $2$. In general $M$ says that $n + 1$ is the power set of $n$.
 :::
 
-All three are $\Pi_1$ notions: "for each function …" and "for each subset …". A small model misses functions and subsets, so it can believe such a statement for lack of a counterexample. In the other direction, a true cardinal is a cardinal in each transitive $M$ that contains it.
-
-The model $\omega + 2$ satisfies few axioms. But a countable transitive model of many axioms of ZFC makes the same three mistakes, as Section 1.7 shows. Forcing changes cardinals and power sets on purpose, and it can do so because these notions are not absolute.
+All three are $\Pi_1$ notions: "for each function …" and "for each subset …". A small model misses functions and subsets, so it can believe such a statement for lack of a counterexample. The model $\omega + 2$ satisfies few axioms. But a countable transitive model of many axioms of ZFC makes the same three mistakes, as Section 1.7 shows. Forcing changes cardinals and power sets on purpose.
 
 ::: pitfall
 "$x$ is finite" looks like "$x$ is countable", but it is absolute for the transitive models of ZF without the power set axiom. If $x \in M$ is finite, then a bijection from some $n \in \omega$ onto $x$ is a finite subset of $M$, and $M$ contains its finite subsets by pairing and union. So "finite" goes down as well as up.

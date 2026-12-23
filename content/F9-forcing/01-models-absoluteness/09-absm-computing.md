@@ -28,7 +28,7 @@ return ts
 ```
 
 ::: example ex:absm-transitive-subsets (Counting transitive sets)
-The transitive subsets of $V_1$, $V_2$, $V_3$ and $V_4$ are 2, 3, 6 and 4131 in number, with the empty set counted. The first three numbers can be checked by hand. For $V_3 = \{0, 1, \{1\}, 2\}$ we use the arrows $0 \to 1$, $1 \to \{1\}$, $0 \to 2$ and $1 \to 2$. The transitive subsets are
+The transitive subsets of $V_1$, $V_2$, $V_3$ and $V_4$ are 2, 3, 6 and 4131 in number, with the empty set counted. For $V_3 = \{0, 1, \{1\}, 2\}$ we use the arrows $0 \to 1$, $1 \to \{1\}$, $0 \to 2$ and $1 \to 2$. The transitive subsets are
 $$ \emptyset, \quad \{0\}, \quad \{0, 1\}, \quad \{0, 1, \{1\}\}, \quad \{0, 1, 2\}, \quad V_3 . $$
 Their codes are 0, 1, 3, 7, 11 and 15. Of the $65536$ subsets of $V_4$ only 4131 are transitive, about one in sixteen.
 :::
@@ -80,7 +80,7 @@ The formula "$x$ is a natural number" is true for the codes 0, 1, 3 and 11, the 
 
 ## The axioms in finite sets
 
-Extensionality, foundation, pairing, union, power set, infinity and choice are single sentences, so the program evaluates them. Separation and replacement have infinitely many cases. For a finite transitive set we can still decide them.
+The program evaluates the axioms that are single sentences. Separation and replacement have infinitely many cases. For a finite transitive set we can still decide them.
 
 ::: proposition prop:absm-finite-models (The axioms in a finite transitive set)
 Let $M$ be a nonempty finite transitive set.
@@ -100,7 +100,7 @@ The disjunction is finite, since $x$ is. In $M$ this says that the elements of $
 *Part 3.* Let $a \in M$ have the largest rank. No element of $M$ contains $a$, since it would have a larger rank. This refutes pairing for $a, a$. It refutes power set for $a$, since the set $p$ of this axiom must contain $a$ itself. An inductive set in $M$ would be infinite. If $M \ne \{0\}$, then an element of $M$ of least rank among the nonempty ones has only the element $0$, so $1 \in M$. The case of replacement for the set $1 = \{0\}$ and the formula $\delta_a(y)$ asks for $B \in M$ with $a \in B$, and it is false. In $M = \{0\}$ there is no $x \in A$ to replace, and replacement is true.
 :::
 
-So for finite sets only separation, union and choice remain interesting. The table shows them for the nonempty transitive subsets of $V_3$, and for $V_4$. The sign $\bullet$ means true, and a dash means false. In all these sets extensionality and foundation are true, and pairing, power set and infinity are false.
+The table shows the other axioms for the nonempty transitive subsets of $V_3$, and for $V_4$. The sign $\bullet$ means true, and a dash means false.
 
 | $M$ | code | separation | union | replacement | choice |
 |---|---|---|---|---|---|
@@ -111,20 +111,7 @@ So for finite sets only separation, union and choice remain interesting. The tab
 | $V_3$ | 15 | $\bullet$ | $\bullet$ | - | - |
 | $V_4$ | 65535 | $\bullet$ | $\bullet$ | - | - |
 
-In $\{0, 1, 2\}$ separation is false, since the subset $\{1\}$ of $2$ is missing. Choice is true there. The only sets of nonempty sets in this $M$ are $0$, and $0$ has the empty choice function. The element $1 = \{0\}$ contains the empty set, and so does $2$. In $\{0, 1, \{1\}\}$ choice is false: the family $\{1\}$ needs the choice function $\{(1, 0)\}$. Of the 4130 nonempty transitive subsets of $V_4$, separation is true in 91, and union in 4126.
-
-The program tests separation with part 2 of the proposition.
-
-```go file=examples/F9/models/models.go region=separation
-for _, x := range hfset.Members(m) {
-    for s := x; s != 0; s = (s - 1) & x { // the nonempty subsets s of x
-        if !hfset.In(s, m) {
-            return false
-        }
-    }
-}
-return true // the empty set is in m, since m is transitive
-```
+In $\{0, 1, 2\}$ separation is false, since the subset $\{1\}$ of $2$ is missing. Choice is true there: the only set of nonempty sets in this $M$ is $0$, which has the empty choice function. In $\{0, 1, \{1\}\}$ choice is false: the family $\{1\}$ needs the choice function $\{(1, 0)\}$. Of the 4130 nonempty transitive subsets of $V_4$, separation is true in 91, and union in 4126.
 
 No finite set is a model of pairing. So the program will never find a model of the axioms that forcing needs. But it shows on small sets how truth depends on the world in which the quantifiers live.
 

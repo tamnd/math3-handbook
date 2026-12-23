@@ -2,7 +2,7 @@
 title: Truth in a class
 ---
 
-What does it mean that a sentence is true in $V_4$, or in a larger class $M$? We read each quantifier as a statement about the elements of $M$ only. This section makes that reading a formal operation on formulas. Then it shows how a class in which some axioms are true turns into a proof of consistency.
+A sentence is true in a class $M$ if it is true when each quantifier speaks only about the elements of $M$. This section makes that reading a formal operation on formulas. Then it shows how a class in which some axioms are true gives a proof of consistency.
 
 ## The quantifiers of a class
 
@@ -53,11 +53,11 @@ $$ \varphi^M(a_1, \dots, a_n) \iff (M, \in) \models \ulcorner \varphi \urcorner 
 We use induction on the length of $\varphi$. For an atomic formula both sides say $a_i \in a_j$ or $a_i = a_j$. The steps for the connectives use the clauses of satisfaction for the connectives. For $\varphi = \exists x\, \psi$, the left side says that some $a \in M$ has $\psi^M(a, a_1, \dots, a_n)$. The right side says that some $a \in M$ has $(M, \in) \models \ulcorner \psi \urcorner [a, a_1, \dots, a_n]$. These agree by the hypothesis for $\psi$.
 :::
 
-This lemma is a scheme too, one theorem for each $\varphi$. So for a set $M$ and one given formula, "true in $M$" has one meaning. For all axioms together the two meanings differ, and this comes back in Section 1.7. There, ZFC proves that each finite list of its axioms has a certain model, and it does not prove that one model works for all of them.
+This lemma is a scheme too, one theorem for each $\varphi$. So for a set $M$ and one given formula, "true in $M$" has one meaning. For all axioms together the two meanings differ, and this comes back in Section 1.7.
 
 ## Consistency from a class
 
-Now let $S$ and $T$ be theories, that is, sets of sentences, in the language of set theory. $T$ is consistent if no contradiction can be derived from it (@def:fnd-consistent-theory). We want to show that $S$ is consistent. We compare $S$ with a theory $T$ that we trust already.
+A theory is a set of sentences, and it is consistent if no contradiction can be derived from it (@def:fnd-consistent-theory). We want to show that a theory $S$ is consistent. We compare it with a theory $T$ that we trust already.
 
 ::: theorem thm:absm-relative-consistency (Relative consistency)
 Let $S$ and $T$ be theories in the language of set theory, and let $N$ be a class given by a formula $\nu(x)$ without parameters. Suppose that $T$ proves $\exists x\, (x \in N)$, and that $T$ proves $\sigma^N$ for each axiom $\sigma$ of $S$. If $S$ is inconsistent, then $T$ is inconsistent.
@@ -80,19 +80,19 @@ We use induction on the derivation and look at its last rule. If $\varphi \in \G
 This proves the claim. Now let $S$ be inconsistent. A derivation of a contradiction uses only finitely many axioms $\sigma_1, \dots, \sigma_k$ of $S$. The claim gives a derivation of the same contradiction $\bot$ from $\sigma_1^N, \dots, \sigma_k^N$ and $\nu(w_1), \dots, \nu(w_m)$. The formulas $\sigma_i^N$ are sentences, so $w_1$ is free only in $\nu(w_1)$. From $\exists x\, \nu(x)$ we get $\bot$ without the assumption $\nu(w_1)$, by the last rule above. We repeat this for $w_2, \dots, w_m$. So $\bot$ has a derivation from $\sigma_1^N, \dots, \sigma_k^N$ and $\exists x\, \nu(x)$. All of these are theorems of $T$, so $T$ is inconsistent.
 :::
 
-The theorem is mostly used in the other direction: if $T$ is consistent, then $S$ is consistent. There is also a short proof by models. If $T$ is consistent, it has a model by the completeness theorem (@thm:henk-completeness), and the elements of it that satisfy $\nu$ form a model of $S$. The proof above gives more: from a contradiction in $S$ we can compute one in $T$.
+The theorem is mostly used in the other direction: if $T$ is consistent, then $S$ is consistent. This also follows from the completeness theorem (@thm:henk-completeness): in a model of $T$, the elements that satisfy $\nu$ form a model of $S$. The proof above gives more. From a contradiction in $S$ we can compute one in $T$.
 
 ::: example ex:absm-infinity-independent (The axiom of infinity cannot be proved)
 Let $T$ be ZFC, and let $S$ be ZFC with the axiom of infinity replaced by its negation. Let $N = V_\omega$. ZFC proves that $V_\omega$ is not empty, and it proves $\sigma^{V_\omega}$ for each axiom $\sigma$ of $S$ (@thm:zfc-hf-model). So if ZFC is consistent, then $S$ is consistent. Thus the other axioms of ZFC do not prove the axiom of infinity, unless ZFC is inconsistent.
 :::
 
-In Section 1.6, $N$ is the class of the well-founded sets, and $S$ adds the axiom of foundation. In Chapter 2, $N$ is the constructible universe $\mathbf{L}$. That class is of the following kind.
+In Chapter 2, $N$ is the constructible universe $\mathbf{L}$. That class is of the following kind.
 
 ::: definition def:absm-inner-model (Inner model)
 An **inner model** is a transitive class $N$ with $\mathbf{Ord} \subseteq N$ such that each axiom of ZF is true in $N$.
 :::
 
-"Each axiom of ZF is true in $N$" is a scheme here, by the first of the two meanings above. The smallest example of the definition is $\mathbf{L}$, as Section 2.5 proves, and the largest one is $\mathbf{V}$. Inner models cannot be used for the negation of CH. If $\mathbf{V} = \mathbf{L}$, then $\mathbf{V}$ is the only inner model, and CH is true in it. For the negation of CH the volume replaces $N$ by an extension of a countable set.
+"Each axiom of ZF is true in $N$" is a scheme here. The smallest inner model is $\mathbf{L}$, as Section 2.5 proves, and the largest one is $\mathbf{V}$. Inner models cannot be used for the negation of CH. If $\mathbf{V} = \mathbf{L}$, then $\mathbf{V}$ is the only inner model, and CH is true in it. For the negation of CH the volume replaces $N$ by an extension of a countable set.
 
 ::: check chk:absm-relativization
 1. Write out $\varphi^M$ for the formula $\varphi$: $\exists y\, \forall z\, (z \in y \leftrightarrow z \subseteq x)$. Write out the sign $\subseteq$ first.

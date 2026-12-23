@@ -2,15 +2,13 @@
 title: Recursion is absolute
 ---
 
-Many notions of set theory are defined by recursion: the rank, the sum of two ordinals, truth in a structure. This section proves that recursion keeps absoluteness, for models of a large part of ZF.
-
-A small case shows the idea. The number $\operatorname{rank}(x)$ is defined from the numbers $\operatorname{rank}(y)$ for $y \in x$. Let $M$ be transitive and $x \in M$. The computation of $\operatorname{rank}(x)$ goes down to the elements of $x$, to their elements, and so on, and it stays in $M$. If $M$ can also write down the whole computation as one set, then $M$ finds the correct value. For $x = \{\{1\}, 2\}$, this set is the function
+Many notions of set theory are defined by recursion: the rank, the sum of two ordinals, truth in a structure. The rank of $x$ is defined from the ranks of the elements of $x$. Let $M$ be transitive and $x \in M$. The computation of $\operatorname{rank}(x)$ goes down to the elements of $x$, to their elements, and so on, and it stays in $M$. If $M$ can also write down the whole computation as one set, then $M$ finds the correct value. For $x = \{\{1\}, 2\}$, this set is the function
 $$ \{(0, 0), \ (1, 1), \ (\{1\}, 2), \ (2, 2)\} $$
 on $\operatorname{TC}(x)$, and $\operatorname{rank}(x) = \max(2, 2) + 1 = 3$.
 
 ## Recursion on a class
 
-F3 proves recursion on the ordinals (@thm:tfr-recursion) and on a set with a well-founded relation (@thm:tfr-recursion-wf). We need both forms at the same time, on a class. Let $A$ be a class and $R$ a class of pairs. For $x \in A$ let $\operatorname{pred}_R(x) = \{y \in A : y \mathrel{R} x\}$. We say that $R$ is *set-like* on $A$ if each $\operatorname{pred}_R(x)$ is a set. We say that $R$ is *well-founded* on $A$ if each nonempty set $X \subseteq A$ has an $R$-minimal element. For example, $\in$ is set-like and well-founded on $\mathbf{V}$, by the axiom of foundation.
+F3 proves recursion on the ordinals (@thm:tfr-recursion) and on a set with a well-founded relation (@thm:tfr-recursion-wf). We need it on a class. Let $A$ be a class and $R$ a class of pairs. For $x \in A$ let $\operatorname{pred}_R(x) = \{y \in A : y \mathrel{R} x\}$. We say that $R$ is *set-like* on $A$ if each $\operatorname{pred}_R(x)$ is a set. We say that $R$ is *well-founded* on $A$ if each nonempty set $X \subseteq A$ has an $R$-minimal element. For example, $\in$ is set-like and well-founded on $\mathbf{V}$, by the axiom of foundation.
 
 ::: theorem thm:absm-recursion (Recursion is absolute)
 Let $R$ be a well-founded and set-like relation on a class $A$, and let $G$ be a class function of two variables on all pairs of sets.
@@ -20,7 +18,7 @@ $$ F(x) = G(x, F \restriction \operatorname{pred}_R(x)) \quad \text{for each } x
 2. Let $M$ be a transitive class in which the axioms of ZF without the power set axiom are true. Suppose that $A$, $R$ and $G$ are absolute for $M$, and that $\operatorname{pred}_R(x) \in M$ for each $x \in A \cap M$. Then $F$ is absolute for $M$: for each $x \in A \cap M$ we have $F(x) \in M$ and $F^M(x) = F(x)$.
 :::
 
-The function $F^M$ in part 2 is the function that $M$ gets when it reads part 1 for itself. That $A$ is absolute for $M$ means that the formula $x \in A$ is, and the same for $R$. That $G$ is absolute means also that $G(x, s) \in M$ for $x, s \in M$, by @def:absm-absolute.
+The function $F^M$ in part 2 is the function that $M$ gets when it reads part 1 for itself. That $G$ is absolute means also that $G(x, s) \in M$ for $x, s \in M$, by @def:absm-absolute.
 
 ::: proof
 *Part 1.* We say that a set $d \subseteq A$ is *closed* if $\operatorname{pred}_R(y) \subseteq d$ for each $y \in d$. An *approximation* is a function $s$ whose domain $d$ is a closed set and which has $s(y) = G(y, s \restriction \operatorname{pred}_R(y))$ for each $y \in d$.
@@ -92,9 +90,9 @@ Now let the statement be true in $M$. We use part 1 of @thm:absm-recursion in $M
 The function $\rho$ is a witness for a statement about all subsets of $A$, also about those that $M$ does not have. So "$R$ is well-founded" is $\Delta_1$ in ZF: it is equivalent to "there is a function from $A$ into an ordinal that is increasing along $R$".
 
 ::: example ex:absm-false-well-founded (A model that is too small)
-Let $R = \{(2n + 2, 2n) : n \in \omega\}$ on $\omega$. Then $2 \mathrel{R} 0$, $4 \mathrel{R} 2$, $6 \mathrel{R} 4$ and so on. The set of the even numbers has no $R$-minimal element, and $R$ is not well-founded.
+Let $R = \{(2n + 2, 2n) : n \in \omega\}$ on $\omega$. The set of the even numbers has no $R$-minimal element, so $R$ is not well-founded.
 
-Let $M$ be the least transitive set that contains $\omega$ and $R$. Its elements are $R$, $\omega$, the natural numbers, and the pairs in $R$ with their elements $\{2n + 2\}$ and $\{2n + 2, 2n\}$. The subsets of $\omega$ among them are $\omega$ itself and finite sets. Each nonempty finite set has an $R$-minimal element, its largest one. The set $\omega$ has the minimal element $1$. So "$R$ is well-founded on $\omega$" is true in $M$. The model $M$ has $R$, and it does not have the set of the even numbers. Separation fails in $M$, and so does the recursion that would give $\rho$.
+Let $M$ be the least transitive set that contains $\omega$ and $R$. The only infinite subset of $\omega$ in $M$ is $\omega$ itself, and $1$ is $R$-minimal in it. In a nonempty finite set the largest element is $R$-minimal. So "$R$ is well-founded on $\omega$" is true in $M$. The model $M$ does not have the set of the even numbers. Separation fails in $M$, and so does the recursion that would give $\rho$.
 :::
 
 The proposition returns in Chapter 11, where well-founded trees carry statements on real numbers from one model to another.

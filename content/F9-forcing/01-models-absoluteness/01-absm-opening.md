@@ -2,17 +2,13 @@
 title: What 16 sets know
 ---
 
-The stage $V_4$ of the cumulative hierarchy has 16 elements. Imagine that these 16 sets are the whole world. Somebody who lives there knows the relation $\in$ between them and nothing else. Which axioms of set theory does this person believe?
+Imagine that the 16 elements of $V_4$ are the whole world. Somebody who lives there knows the relation $\in$ between them and nothing else. Which axioms of set theory does this person believe?
 
 ## A world with 16 sets
 
 Recall the stages: $V_0 = \emptyset$ and $V_{n+1} = \mathcal{P}(V_n)$ (@def:cum-stage). They have 0, 1, 2, 4 and 16 elements for $n = 0, 1, 2, 3, 4$. The elements of $V_3$ are
 $$ 0 = \emptyset, \quad 1 = \{0\}, \quad \{1\}, \quad 2 = \{0, 1\} , $$
-and the elements of $V_4$ are the 16 subsets of $V_3$. @fig:absm-opening shows all of them as dots.
-
-::: figure fig:absm-opening {fig=f9-absm-opening width=0.95}
-The stages $V_0$ to $V_4$ as rows of dots. Each row contains the row below it, and the new sets of a stage are filled. The ring marks the two elements $a = V_3$ and $b = \{V_2\}$ of $V_4$. The pair $\{a, b\}$ is the hollow square above. It has the rank 4, so it lies outside $V_4$.
-:::
+and the elements of $V_4$ are the 16 subsets of $V_3$, the dots of @fig:absm-opening.
 
 *Extensionality is true in $V_4$.* Let two of the 16 sets have the same elements in $V_4$. Each element of an element of $V_4$ is in $V_4$ too. So the two sets have the same elements, and they are equal. A person in $V_4$ can tell the 16 sets apart by looking at their elements.
 
