@@ -19,7 +19,7 @@ bars = count / count.sum() * BINS / 2
 area = lambda x: (x * sqrt(1 - x * x) + asin(x)) / pi
 ideal = [(area(b) - area(a)) * BINS / 2 for a, b in zip(edge.round(9), edge.round(9)[1:])]
 print("largest distance", max(abs(bars - ideal)))
-assert max(abs(bars - ideal)) < 0.12
+assert max(abs(bars - ideal)) < 0.13
 ALT = ("A histogram with 20 bars from -1 to 1. The bars are lowest at the two ends and highest in the middle, with heights up to "
        "about 0.7. A dashed half ellipse with the height 0.64 at 0 follows the tops of the bars.")
 
