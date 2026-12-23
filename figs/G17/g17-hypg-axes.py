@@ -52,7 +52,7 @@ def known(m):
     return bool(np.any(np.abs(a[:, 0, 1] / a[:, 1, 1] - m[0, 1] / m[1, 1]) < 1e-7))
 
 
-layer = ALL
+layer = list(ALL)
 for _ in range(3):
     new = []
     for m in layer:
