@@ -95,7 +95,7 @@ $$ X_0^4 + Y_0^4 - (X_0 + Y_0)^4 = - 4X_0^3Y_0 - 6X_0^2Y_0^2 - 4X_0Y_0^3 , $$
 $$ 2X_1^2 + 2Y_1^2 - 2S_1^2 = - 4X_1Y_1 + 4X_0X_1Y_0 + 4X_0Y_0Y_1 - 2X_0^2Y_0^2 . $$
 We add and divide by $4$:
 $$ S_2 = X_2 + Y_2 - X_1Y_1 + X_0X_1Y_0 + X_0Y_0Y_1 - X_0^3Y_0 - 2X_0^2Y_0^2 - X_0Y_0^3 . $$
-For $X_1 = X_2 = Y_1 = Y_2 = 0$ this is @eq:lwit-s-two-short. For $(1, 1, 1) + (1, 0, 0)$ we get $S_0 = 0$, $S_1 = 1 + 0 - 1 = 0$ and $S_2 = 1 + 1 - 1 - 1 = 0$. This is $7 + 1 = 0$ in $\mathbb{Z}/8$.
+For $X_1 = X_2 = Y_1 = Y_2 = 0$ this is @eq:lwit-s-two-short. For $(1, 1, 1) + (1, 0, 0)$ we get $S_0 = 0$, $S_1 = 1 + 0 - 1 = 0$ and $S_2 = 1 + 1 - 1 - 2 - 1 = -2 = 0$. This is $7 + 1 = 0$ in $\mathbb{Z}/8$.
 :::
 
 ::: solution exr:lwit-p-invertible
@@ -163,7 +163,7 @@ $$ \varphi_{K(y)/K}(l) = m_0 + \frac{l - m_0}p = p\,m_0 . $$
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ |
 | --- | --- | --- | --- | --- | --- |
 | terms of $S_n$ | $2$ | $3$ | $8$ | $40$ | $454$ |
-| largest coefficient | $1$ | $1$ | $2$ | $9$ | $992$ |
+| largest coefficient | $1$ | $1$ | $2$ | $12$ | $992$ |
 | terms on $\mathbb{F}_2$ | $2$ | $3$ | $5$ | $9$ | $17$ |
 
 In $W(\mathbb{F}_2) = \mathbb{Z}_2$ the components are the binary digits. So on $\mathbb{F}_2$ we have $S_n = x_n + y_n + c_n$ with the binary carry $c_0 = 0$, $c_{n + 1} = x_ny_n + c_nx_n + c_ny_n$. If $c_n$ has $r$ terms, then $c_{n + 1}$ has $2r + 1$. So $c_n$ has $2^n - 1$ terms, and $S_n$ has $2^n + 1$.

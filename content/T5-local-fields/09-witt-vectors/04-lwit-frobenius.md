@@ -20,7 +20,7 @@ We have $f_0 = X_0^p + pX_1$, and $f_n \equiv X_n^p \pmod p$ for all $n$.
 :::
 
 ::: proof
-Let $R = \mathbb{Z}[X_0, X_1, \ldots]$ with the homomorphism $\varphi$, $\varphi(X_i) = X_i^p$. For $u_n = w_{n + 1}(X_0, \dots, X_{n + 1})$ the recursion @eq:lwit-recursion gives $u_n \equiv \varphi(u_{n - 1})$ modulo $p^{n + 1}$, so also modulo $p^n$. Hence @lem:lwit-dwork gives the $f_n$.
+Let $R = \mathbb{Z}[X_0, X_1, \ldots]$ with the homomorphism $\varphi$, $\varphi(X_i) = X_i^p$. For $u_n = w_{n + 1}(X_0, \dots, X_{n + 1})$ the recursion @eq:lwit-recursion gives $u_n \equiv \varphi(u_{n - 1})$ modulo $p^{n + 1}$, so also modulo $p^n$. Hence @lem:lwit-dwork gives the $f_n$. As in @thm:lwit-integral only $X_0, \dots, X_{n + 1}$ occur in $f_n$.
 
 By @eq:lwit-recursion, $w_n(f_0, \dots, f_n) = w_{n + 1}(X_0, \dots, X_{n + 1}) \equiv w_n(X_0^p, \dots, X_n^p)$ modulo $p^{n + 1}$. Suppose that $f_i \equiv X_i^p$ modulo $p$ for $i < n$. Then $p^if_i^{p^{n - i}} \equiv p^i(X_i^p)^{p^{n - i}}$ modulo $p^{n + 1}$ for $i < n$ by @lem:lwit-congruence. The remaining terms give $p^nf_n \equiv p^nX_n^p$ modulo $p^{n + 1}$, and so $f_n \equiv X_n^p$ modulo $p$.
 :::

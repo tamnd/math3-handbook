@@ -127,7 +127,7 @@ func values(r *Ring) ([]Vec, func(x Vec) int) {
 	return all, func(x Vec) int { return class[index(x)] }
 }
 
-// TestGhosts compares W_n(F_p) with Z/p^n for all pairs and all p^n <= 243.
+// TestGhosts compares W_n(F_p) with Z/p^n for all pairs, the primes p <= 13 and all p^n <= 243.
 func TestGhosts(t *testing.T) {
 	add, mul := func(a, b int) int { return a + b }, func(a, b int) int { return a * b }
 	for p, last := range map[int]int{2: 7, 3: 5, 5: 3, 7: 2, 11: 2, 13: 2} {

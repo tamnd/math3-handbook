@@ -10,7 +10,7 @@ $$ 14 = -1 - 3 - 9 + 27 , \qquad 5 = -1 - 3 + 9 . $$
 The sum $14 + 5 = 19$ in $\mathbb{Z}_3$. The columns stand for $1, 3, 9, 27$. Left: ordinary digits, with a carry $1$ into the second and into the third column. Right: classes $a_i$ of the Teichmüller digits, where the digit $2$ means $[2] = -1$. The first two columns give $-2 = [1] + 3[2]$ and $-3 = [0] + 3[2]$, so the carries are $2$ and $2$.
 :::
 
-An ordinary carry is a comparison: is the sum of two digits larger than $p - 1$? This question makes no sense in a field like $\mathbb{F}_9$, which has no order. The Teichmüller carry has a better rule. It is a polynomial in the digits with whole coefficients, and the same polynomial serves for all residue fields of characteristic $p$. Witt found the polynomials for all columns at once.
+An ordinary carry is a comparison: is the sum of two digits larger than $p - 1$? This question makes no sense in a field like $\mathbb{F}_9$, which has no order. The Teichmüller carry has a better rule. Its $p$-th power is a polynomial in the digits with whole coefficients, and the same polynomial serves for all perfect residue fields of characteristic $p$. Witt found the polynomials for all columns at once.
 
 The polynomials turn the sequences of elements of a ring $A$ into a new ring $W(A)$. From a perfect field $k$ of characteristic $p$ they make the ring of integers of a field of characteristic $0$ with the residue field $k$. So we obtain $\mathbb{Z}_p$ from $\mathbb{F}_p$ by pure algebra, without a limit of numbers. This finishes the classification that Chapter 4 began for equal characteristic. The same ring gives all cyclic extensions of degree $p^n$ in characteristic $p$, where no roots of unity of order $p$ exist.
 
