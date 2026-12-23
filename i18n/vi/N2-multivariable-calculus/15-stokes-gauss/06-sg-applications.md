@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss và các định luật bảo toàn
 source: content/N2-multivariable-calculus/15-stokes-gauss/06-sg-applications.md
-source_hash: "0ec32043"
+source_hash: "d53218a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ $$ \mathbf{E}(\mathbf{x}) = q \, \frac{\mathbf{x} - \mathbf{p}}{\lVert \mathbf{x
 Một mặt cắt qua một mặt kín $\partial W$, với một điện tích $q_1$ ở bên trong và một điện tích $q_2$ ở bên ngoài, và các đường sức của mỗi điện tích. Mỗi đường sức của $q_1$ cắt $\partial W$ theo hướng ra ngoài. Mỗi đường sức của $q_2$ gặp $\partial W$ thì đi vào $W$ rồi lại đi ra. Đường tròn nét đứt là một mặt cầu nhỏ quanh $q_1$, được dùng trong chứng minh của @prop:sg-gauss-law.
 :::
 
-::: proposition prop:sg-gauss-law (Định luật Gauss)
+::: proposition prop:sg-gauss-law (Định luật Gauss) {lean="none: chứng minh cần định lý Gauss tổng quát, mà thư viện này chưa phát biểu"}
 Cho $W$ là một khối như trong @thm:gauss-general, cho $\mathbf{p}_1, \dots, \mathbf{p}_k$ là các điểm không nằm trên $\partial W$, với các điện tích $q_1, \dots, q_k$, và cho $\mathbf{E}$ là trường của chúng. Khi đó
 $$ \iint_{\partial W} \mathbf{E} \cdot \mathbf{n} \, dS = 4\pi \sum_{\mathbf{p}_i \in W} q_i . $$ {#eq:sg-gauss-law}
 :::

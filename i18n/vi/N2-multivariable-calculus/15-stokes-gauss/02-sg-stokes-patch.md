@@ -1,7 +1,7 @@
 ---
 title: Định lý Stokes cho một mảnh
 source: content/N2-multivariable-calculus/15-stokes-gauss/02-sg-stokes-patch.md
-source_hash: "ef8446f5"
+source_hash: "d0fb4424"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ tọa độ thứ nhất của $\mathbf{c} \times \mathbf{w}$. Hai tọa độ c
 ::: lean lem:sg-curl-antisymmetric
 :::
 
-::: theorem thm:stokes-patch (Định lý Stokes cho một mảnh)
+::: theorem thm:stokes-patch (Định lý Stokes cho một mảnh) {lean="none: chứng minh cần kéo tích phân đường về hình chữ nhật và tính đối xứng của các đạo hàm cấp hai của r, và chứng minh này dài"}
 Cho $R = [a, b] \times [c, d]$, và cho $\mathbf{r}$ là một ánh xạ thuộc lớp $C^2$ từ một tập mở chứa $R$ vào $\mathbb{R}^3$. Cho $\mathbf{F}$ là một trường vectơ thuộc lớp $C^1$ trên một tập mở $U$ chứa $\mathbf{r}(R)$. Khi đó
 $$ \oint_{\mathbf{r}(\partial R)} \mathbf{F} \cdot d\mathbf{r} = \iint_R \operatorname{curl} \mathbf{F}\big( \mathbf{r}(u, v) \big) \cdot \big( \mathbf{r}_u \times \mathbf{r}_v \big) \, du \, dv . $$ {#eq:sg-stokes-patch}
 Nếu $\mathbf{r}$ là một mảnh mặt chính quy trên $R$ với ảnh $S$, vế phải là thông lượng $\iint_S \operatorname{curl} \mathbf{F} \cdot d\mathbf{S}$ của @def:flux-integral.
@@ -70,7 +70,7 @@ Các số hạng chứa $\cos\theta$ và $\sin\theta$ có tích phân bằng 0 t
 Bây giờ ta có thể chứng minh @eq:sg-curl-limit. Cho $\mathbf{n}$ là một vectơ đơn vị, và chọn các vectơ đơn vị $\mathbf{a}$ và $\mathbf{b}$ sao cho $\mathbf{a}$, $\mathbf{b}$, $\mathbf{n}$ trực chuẩn và $\mathbf{a} \times \mathbf{b} = \mathbf{n}$. Hình tròn $D_\rho$ bán kính $\rho$ quanh $\mathbf{p}$ trong mặt phẳng trực giao với $\mathbf{n}$ là ảnh của $[0, \rho] \times [0, 2\pi]$ qua
 $$ \mathbf{r}(s, \theta) = \mathbf{p} + s \cos\theta \, \mathbf{a} + s \sin\theta \, \mathbf{b} . $$
 
-::: proposition prop:sg-curl-circulation (Rot như mật độ lưu số)
+::: proposition prop:sg-curl-circulation (Rot như mật độ lưu số) {lean="none: chứng minh cần định lý Stokes cho một mảnh, mà thư viện này chưa phát biểu"}
 Cho $\mathbf{F}$ thuộc lớp $C^1$ trên một tập mở $U$ chứa điểm $\mathbf{p}$, và cho $\mathbf{n}$, $D_\rho$ và $\mathbf{r}$ như trên. Cho $C_\rho$ là đường tròn biên của $D_\rho$, được chạy bởi $\theta \mapsto \mathbf{r}(\rho, \theta)$. Khi đó @eq:sg-curl-limit đúng.
 :::
 
