@@ -3924,6 +3924,87 @@
     vi: []
   home: P8/03-concentration/05-cms-isoperimetry
   prerequisites: [gaussian-random-vector, borel-set]
+- id: efron-stein-inequality
+  term:
+    en: Efron-Stein inequality
+    vi: bất đẳng thức Efron-Stein
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/01-lsi-opening
+  prerequisites: [variance]
+- id: gaussian-poincare-inequality
+  term:
+    en: Gaussian Poincaré inequality
+    vi: bất đẳng thức Poincaré Gauss
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/02-lsi-poincare
+  prerequisites: [variance, gradient, gaussian-random-vector]
+- id: entropy-functional
+  term:
+    en: entropy functional
+    vi: phiếm hàm entropy
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/03-lsi-entropy
+  prerequisites: [expectation, convex-function]
+- id: pinsker-inequality
+  term:
+    en: Pinsker's inequality
+    vi: bất đẳng thức Pinsker
+  forms:
+    en: [Pinsker inequality]
+    vi: []
+  home: P8/05-entropy-method/04-lsi-relative
+  prerequisites: [relative-entropy, total-variation-distance]
+- id: log-sobolev-inequality
+  term:
+    en: logarithmic Sobolev inequality
+    vi: bất đẳng thức Sobolev lôgarit
+  forms:
+    en: [logarithmic Sobolev inequalities, log-Sobolev inequality, log-Sobolev inequalities]
+    vi: [bất đẳng thức log-Sobolev]
+  home: P8/05-entropy-method/05-lsi-gross
+  prerequisites: [entropy-functional, gradient, gaussian-random-vector]
+- id: herbst-argument
+  term:
+    en: Herbst argument
+    vi: lập luận Herbst
+  forms:
+    en: [Herbst's argument]
+    vi: []
+  home: P8/05-entropy-method/06-lsi-herbst
+  prerequisites: [entropy-functional, moment-generating-function]
+- id: entropy-method
+  term:
+    en: entropy method
+    vi: phương pháp entropy
+  forms:
+    en: []
+    vi: []
+  home: P8/05-entropy-method/06-lsi-herbst
+  prerequisites: [entropy-functional, herbst-argument]
+- id: self-bounding-function
+  term:
+    en: self-bounding function
+    vi: hàm tự chặn
+  forms:
+    en: [self-bounding functions]
+    vi: []
+  home: P8/05-entropy-method/07-lsi-self-bounding
+  prerequisites: [expectation]
+- id: transportation-cost-inequality
+  term:
+    en: transportation cost inequality
+    vi: bất đẳng thức chi phí vận tải
+  forms:
+    en: [transportation cost inequalities]
+    vi: []
+  home: P8/05-entropy-method/08-lsi-transport
+  prerequisites: [coupling, relative-entropy]
 - id: covering-number
   term:
     en: covering number
