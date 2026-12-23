@@ -17,7 +17,7 @@ ALT = ("A tree with the root at the top. Below it are the four classes 1, 2, 3, 
 
 @figure("t5-lcdv-teichmuller", size=(FULL, 2.35), aspect="auto", alt=ALT)
 def plot(c):
-    c.view(-1.5, 25.2, -3.75, 0.6)
+    c.view(-1.5, 27.1, -3.75, 0.6)
     top = (11.6, 0.2)
     nodes = []
     for k, a in enumerate(PATH):
@@ -41,4 +41,4 @@ def plot(c):
         c.label((x, y), str(r), pos="center", size="footnotesize")
     c.label((top[0], top[1] + 0.05), r"\mathbb{Z}_5^\times", pos="above", size="footnotesize")
     for y, m in ((-1.0, 5), (-2.15, 25), (-3.35, 125)):
-        c.label((24.9, y), rf"\text{{mod }}{m}", pos="left", size="scriptsize", color="muted")
+        c.label((26.9, y), rf"\text{{mod }}{m}", pos="left", size="scriptsize", color="muted")

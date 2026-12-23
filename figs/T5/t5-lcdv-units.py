@@ -20,7 +20,7 @@ ALT = ("Three diagrams with a multiplication sign between them. The first is a v
 
 @figure("t5-lcdv-units", size=(FULL, 2.3), aspect="equal", alt=ALT)
 def plot(c):
-    c.view(-1.0, 14.0, -2.75, 2.75)
+    c.view(-1.0, 14.9, -2.75, 2.75)
     c.segment((0, -2.3), (0, 2.3), color="muted", width=0.8)
     for m in range(-2, 3):
         c.point((0, 0.95 * m), color="accent" if m == 0 else "muted", r=3.0 if m == 0 else 1.8)
@@ -49,4 +49,4 @@ def plot(c):
     c.label((x, -2.6), r"\zeta", pos="center", size="footnotesize", color="muted")
     c.label((9.9, -2.6), "a", pos="center", size="footnotesize", color="muted")
     for y, m in ((y1, 5), (y2, 25)):
-        c.label((13.35, y), rf"\text{{mod }}{m}", pos="right", size="scriptsize", color="muted")
+        c.label((13.6, y), rf"\text{{mod }}{m}", pos="right", size="scriptsize", color="muted")
