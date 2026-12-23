@@ -1,7 +1,7 @@
 ---
 title: "Sóng con"
 source: content/C6-signal-processing/07-wavelets/03-wvlt-basis.md
-source_hash: "619ee932"
+source_hash: "b7b55728"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với Haar, ta được $g[0] = \frac{1}{\sqrt2}$ và $g[1] = -\frac{1}{\sqrt2}$
 $$ m_1(\omega) = \frac{1}{\sqrt2} \sum_l (-1)^{1 - l} \, \overline{h[l]} \, e^{-i(1 - l)\omega} = -e^{-i\omega} \, \overline{m_0(\omega + \pi)} . $$ {#eq:wvlt-m1}
 Tần số nào $h$ cho đi qua thì $g$ chặn lại. Vậy $g$ là một bộ lọc thông cao.
 
-::: lemma lem:wvlt-unitary (Một ma trận unita)
+::: lemma lem:wvlt-unitary (Một ma trận unita) {lean="none: the unitary matrix of the two filters needs their responses m_0 and m_1 as functions in L^2 of the circle with the conjugate mirror condition almost everywhere, which the Lean files do not develop"}
 Cho $h$ là một bộ lọc gương liên hợp. Với hầu hết $\omega$, ma trận
 $$ M(\omega) = \begin{pmatrix} m_0(\omega) & m_0(\omega + \pi) \\ m_1(\omega) & m_1(\omega + \pi) \end{pmatrix} $$ {#eq:wvlt-matrix}
 là unita. Ánh xạ đưa một cặp $(a, d) \in \ell^2(\mathbb{Z}) \times \ell^2(\mathbb{Z})$ đến dãy
@@ -32,7 +32,7 @@ $$ \tfrac{1}{\sqrt2} \, \big( \hat c(\omega), \ \hat c(\omega + \pi) \big) = \bi
 Một ma trận unita giữ nguyên chuẩn của một hàng, nên $\frac12 |\hat c(\omega)|^2 + \frac12 |\hat c(\omega + \pi)|^2 = |\hat a(2\omega)|^2 + |\hat d(2\omega)|^2$. Ta lấy tích phân trên $[0, \pi]$ và dùng đẳng thức Parseval: $\lVert c \rVert^2 = \lVert a \rVert^2 + \lVert d \rVert^2$. Vậy ánh xạ mở rộng được thành một phép đẳng cự trên mọi cặp, và @eq:wvlt-pair vẫn đúng. Nó là toàn ánh: với $c$ cho trước, giải @eq:wvlt-pair bằng $M(\omega)^{-1} = M(\omega)^*$. Nghiệm tại $\omega + \pi$ trùng với nghiệm tại $\omega$, vì hai thành phần của vế trái @eq:wvlt-pair và hai cột của $M$ cùng đổi chỗ. Vậy nghiệm gồm các hàm của $2\omega$, và chúng thuộc $L^2$.
 :::
 
-::: theorem thm:wvlt-mallat-meyer (Mallat và Meyer)
+::: theorem thm:wvlt-mallat-meyer (Mallat và Meyer) {lean="none: Mallat and Meyer's theorem needs a multiresolution analysis on L^2 of the line, which Mathlib does not have"}
 Cho $(V_j)$ là một giải tích đa phân giải với hàm tỉ lệ $\varphi$ và bộ lọc $h$, và cho $\psi$ là hàm trong @eq:wvlt-psi. Với mỗi $j$, các hàm $\psi_{j, k}$, $k \in \mathbb{Z}$, là một cơ sở trực chuẩn của $W_j$. Tất cả các hàm $\psi_{j, k}$, $j, k \in \mathbb{Z}$, gộp lại là một cơ sở trực chuẩn của $L^2(\mathbb{R})$.
 :::
 

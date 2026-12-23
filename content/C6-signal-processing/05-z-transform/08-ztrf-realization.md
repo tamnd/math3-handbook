@@ -16,7 +16,7 @@ Indeed $s_k = i\Omega_c \cos(\theta_k - i\mu)$, and $\cos(8\theta_k - 8i\mu) = \
 
 ## Two forms of one filter
 
-::: definition def:ztrf-sections (Direct form, second-order sections)
+::: definition def:ztrf-sections (Direct form, second-order sections) {lean="none: the direct form and the second-order sections are a description of a computation, a cascade of recursions with real coefficients, and not a mathematical statement to state in Lean"}
 The *direct form* of a recursion computes @eq:ztrf-recursion as it stands. A **second-order section** is a recursion with $M \le 2$, $N \le 2$ and real coefficients. A filter in sections sends the signal through several sections, one after the other.
 :::
 
@@ -55,7 +55,7 @@ The poles of the filter of order 8 near $z = 1$, with a part of the unit circle.
 
 ## How far a pole moves
 
-::: proposition prop:ztrf-sensitivity (Motion of a simple root)
+::: proposition prop:ztrf-sensitivity (Motion of a simple root) {lean="none: the motion of a simple root under small changes of the coefficients needs the implicit function theorem for polynomials with a bound in a disc, which Mathlib does not give in this form"}
 Let $P(z) = z^N + c_1 z^{N-1} + \dots + c_N$ have the simple root $p$ and the other roots $p_2, \dots, p_N$. There are $\varepsilon_0 > 0$, $\rho > 0$ and $C$ with the following property. If the coefficients change to $c_k + e_k$ with $\varepsilon = \max_k |e_k| \le \varepsilon_0$, then the new polynomial has exactly one root $\tilde p$ with $|\tilde p - p| < \rho$, and
 $$ \Big|\, \tilde p - p + \frac{\sum_{k=1}^{N} e_k\, p^{N-k}}{\prod_{j=2}^{N} (p - p_j)} \,\Big| \le C \varepsilon^2 . $$ {#eq:ztrf-sensitivity}
 :::

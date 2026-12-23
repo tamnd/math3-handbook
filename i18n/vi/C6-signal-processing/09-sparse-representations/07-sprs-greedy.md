@@ -1,14 +1,14 @@
 ---
 title: "Theo đuổi khớp trực giao"
 source: content/C6-signal-processing/09-sparse-representations/07-sprs-greedy.md
-source_hash: "1901c00d"
+source_hash: "afd6ce6c"
 translator: agent
 reviewed_by: ""
 ---
 
 Một phương pháp tham lam dựng giá bằng cách thêm từng chỉ số một. Nó lấy cột khớp nhất với phần chưa được giải thích của $y$, rồi dùng tất cả các cột đã chọn một cách tốt nhất có thể.
 
-::: definition def:sprs-pursuit (Theo đuổi khớp trực giao)
+::: definition def:sprs-pursuit (Theo đuổi khớp trực giao) {lean="none: orthogonal matching pursuit is an algorithm with a choice of a column and a least squares solve in each step, which the Lean files do not model"}
 Cho $A$ là một từ điển và $y \in \mathbb{K}^m$. **Theo đuổi khớp trực giao** bắt đầu với $S_0 = \emptyset$, $x^{(0)} = 0$ và $r_0 = y$. Trong khi $r_{n-1} \ne 0$, bước $n$ làm như sau.
 
 1. Chọn một chỉ số $j_n$ mà với nó $|\langle a_j, r_{n-1} \rangle|$ lớn nhất, và đặt $S_n = S_{n-1} \cup \{j_n\}$.
@@ -84,7 +84,7 @@ Một bước tốn khoảng $2mN$ phép toán cho các tích vô hướng với
 
 ## Khi nào lựa chọn tham lam là đúng
 
-::: theorem thm:sprs-pursuit (Khôi phục chính xác bằng theo đuổi khớp trực giao)
+::: theorem thm:sprs-pursuit (Khôi phục chính xác bằng theo đuổi khớp trực giao) {lean="none: the exact recovery by orthogonal matching pursuit needs the algorithm of def:sprs-pursuit, which the Lean files do not model"}
 Cho $A$ là một từ điển có độ kết hợp $\mu > 0$. Cho $y = Ax$ với $k = \lVert x \rVert_0 \ge 1$ và
 $$ k < \frac12 \Big( 1 + \frac1\mu \Big) . $$ {#eq:sprs-pursuit-condition}
 Khi đó theo đuổi khớp trực giao chọn một chỉ số của $\operatorname{supp} x$ trong mỗi bước, và nó dừng sau đúng $k$ bước với $x^{(k)} = x$.

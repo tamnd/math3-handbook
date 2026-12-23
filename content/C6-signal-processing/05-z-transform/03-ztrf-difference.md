@@ -26,7 +26,7 @@ Both $A$ and $B$ are polynomials in $w = \frac1z$. We say that $H = B/A$ is in l
 $$ A(z) = \prod_{i=1}^{\ell} \Big( 1 - \frac{p_i}{z} \Big)^{m_i} , \qquad m_1 + \dots + m_\ell = N , $$ {#eq:ztrf-factored}
 with distinct numbers $p_i \ne 0$. We always name a pole by its place $p_i$ in the plane of $z$, not by the zero $\frac{1}{p_i}$ of $A$ in $w$.
 
-::: theorem thm:ztrf-rational (Impulse responses of recursions)
+::: theorem thm:ztrf-rational (Impulse responses of recursions) {lean="none: the impulse responses of a recursion as sums of polynomials times powers of the poles need partial fractions for rational functions, which Mathlib does not have in this form"}
 Let $H = B/A$ be in lowest terms, with $A$ as in @eq:ztrf-factored, and let $h$ be the impulse response of the recursion @eq:ztrf-recursion with a zero past.
 
 (a) There are polynomials $q_1, \dots, q_\ell$, where $q_i$ has exactly the degree $m_i - 1$, such that

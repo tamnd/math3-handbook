@@ -6,7 +6,7 @@ For a prime length @thm:fftp-cooley-tukey has nothing to split. But sometimes th
 $$ 2kn = k^2 + n^2 - (k - n)^2 . $$ {#eq:fftp-square}
 It turns the product $kn$ in the exponent into a difference $k - n$, and a sum over differences is a convolution.
 
-::: theorem thm:fftp-bluestein (Bluestein)
+::: theorem thm:fftp-bluestein (Bluestein) {lean="none: the chirp identity with a circular convolution of length L needs a reindexing of sums modulo L that has no short proof from Mathlib"}
 Let $N \ge 1$ and $c[n] = e^{-\pi i n^2/N}$ for $n \in \mathbb{Z}$. Let $L \ge 2N - 1$, and let $a$ and $b$ be the signals of length $L$ with
 $$ a[n] = x[n]\, c[n] \ (0 \le n < N) , \qquad b[n] = \overline{c[n]} \ (0 \le n < N) , \qquad b[L - n] = \overline{c[n]} \ (0 < n < N) $$
 and all other values $0$. Then

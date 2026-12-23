@@ -1,7 +1,7 @@
 ---
 title: "Các hệ Toeplitz"
 source: content/C6-signal-processing/03-discrete-fourier-transform/06-fftp-toeplitz.md
-source_hash: "98b37010"
+source_hash: "b7ff8c08"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Số này có thể lớn. Năm 1986, Strang đề xuất dùng làm [[precondit
 $$ c_N[n] = \begin{cases} t[n] & \text{nếu } 0 \le n \le \frac N2 , \\ t[N - n] & \text{nếu } \frac N2 < n < N . \end{cases} $$ {#eq:fftp-strang}
 Một **tiền điều kiện tuần hoàn** là một ma trận tuần hoàn $C$ gần $T$ được dùng trong @alg:pcd-pcg. Khi đó mỗi bước tốn hai biến đổi độ dài $L \ge 2N - 1$ cho $T$, hai biến đổi độ dài $N$ cho $C$, và một số phép cộng. Định lý tiếp theo cho biết ma trận của Strang gần đến mức nào.
 
-::: theorem thm:fftp-circulant-preconditioner (Tiền điều kiện của Strang)
+::: theorem thm:fftp-circulant-preconditioner (Tiền điều kiện của Strang) {lean="none: Mathlib has no clustering of the eigenvalues of a product of a Toeplitz matrix and the inverse of a circulant one, nor the Wielandt or Weyl bounds in this form"}
 Cho $t$ thực với $t[-k] = t[k]$, $\sum_k \lvert t[k] \rvert < \infty$ và $\hat t(\omega) > 0$ với mọi $\omega$. Cho $m$ và $M$ là giá trị nhỏ nhất và giá trị lớn nhất của $\hat t$. Cho $0 < \varepsilon \le \frac12$, và chọn $K$ đủ lớn để
 $$ \sum_{\lvert k \rvert > K} \lvert t[k] \rvert \le \varepsilon m . $$ {#eq:fftp-tail}
 Khi đó với mọi $N > 2K$:
