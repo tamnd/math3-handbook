@@ -81,7 +81,7 @@ Since $\rho(g)$ is unitary, the modulus of this number is at most $\| \rho(s) f_
 *Step 3: a limit.* For each $g$ the numbers $F_k(g)$ are bounded by $\sqrt{2|S|} \, |g|$. Let $g_1, g_2, \dots$ be a list of the elements of $G$. Choose a subsequence of the $F_k$ that converges at $g_1$, a subsequence of it that converges at $g_2$, and so on. The diagonal sequence converges at each $g$ to a number $F(g)$. The three facts of Step 2 go to the limit. So $\operatorname{Lip}(F) \leq \sqrt{2|S|}$, $F$ is harmonic, $F(1) = 0$ and $F(s_0) \geq \sqrt2$.
 :::
 
-The function $F$ comes from a limit, and we do not know a formula for it. It need not be a homomorphism. The next section shows that there are few such functions.
+The next section shows that there are few such functions.
 
 ## Harmonic functions on a ball
 
@@ -94,7 +94,7 @@ On a ball we can compute. Choose any values on the sphere of radius $n$. There i
 2. While $\|r\|$ is larger than a given bound, move $f$ in the direction $p$ to the place where $E$ is least, compute the new $r$, and take a new direction $p$ by the rule of the [[conjugate-gradient|conjugate gradients]].
 :::
 
-One round of step 2 needs about $|S| \, b(n - 1)$ operations. Without errors of rounding the method would end after at most $b(n - 1)$ rounds. In practice far fewer are enough.
+One round of step 2 needs about $|S| \, b(n - 1)$ operations.
 
 ```go file=examples/G17/growth/harmonic.go region=harmonic
 // Extend changes f[0], ..., f[m-1] so that f is harmonic at these points.
@@ -128,8 +128,6 @@ func Extend(next [][]int, m int, f []float64, eps float64) {
     }
 }
 ```
-
-If we give the values of $r$ on the sphere of $B(9)$ in $H(\mathbb{Z})$, the program finds $r$ on the whole ball, as it must.
 
 ::: check chk:grow-harmonic
 1. Is $p^2 + q^2$ harmonic on $\mathbb{Z}^2$? Is $p^3 - 3pq^2$?

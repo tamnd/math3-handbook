@@ -38,8 +38,6 @@ The other claims follow from @prop:qiso-inverse and @prop:qiso-first.
 *3.* The projection maps $B_G(n)$ onto $B_Q(n)$, since each word in the images is the image of a word.
 :::
 
-A subgroup of a finitely generated group need not be finitely generated, and then it has no growth function. This will cost us some work in Section 3.4.
-
 ## The rate of growth
 
 ::: proposition prop:grow-rate (Rate of growth)
@@ -88,7 +86,7 @@ The $n$-th root of the right side goes to $\varphi$. So $\omega = \varphi$.
 
 ## Computing the spheres
 
-A program can find $b(n)$ if it can decide when two words are equal. With a normal form for the elements this is easy. The algorithm @alg:wmet-ball keeps the whole ball. For the growth function we need less memory.
+A program can find $b(n)$ if it can decide when two words are equal. The algorithm @alg:wmet-ball keeps the whole ball. For the growth function we need less memory.
 
 ::: algorithm alg:grow-spheres (Sizes of the spheres)
 *Input:* a normal form for the elements of $G$, the product $(g, s) \mapsto gs$ for $s \in S$, and $n$. *Output:* the numbers of elements of length $0, 1, \dots, n$.
@@ -123,7 +121,7 @@ func Spheres[E comparable](one E, gens []E, mul func(g, s E) E, n int) []int {
 }
 ```
 
-With this program we found the first three rows of the table in @sec:grow-opening. For $L_2$ it gives $b(16) = 31762$, with $b(16)^{1/16} = 1.911$ and $b(16)/b(15) = 1.651$. The roots go down to $\varphi$ slowly, because the factor before $\varphi^n$ also has an $n$-th root.
+With this program we found the first three rows of the table in @sec:grow-opening. For $L_2$ it gives $b(16) = 31762$, with $b(16)^{1/16} = 1.911$ and $b(16)/b(15) = 1.651$. The roots go down to $\varphi$ slowly.
 
 ::: check chk:grow-functions
 1. Which of the functions $n^2$, $5n^2 + 1$, $n^2 \log(n + 1)$, $2^n$ and $n^2 2^n$ have the same growth type?

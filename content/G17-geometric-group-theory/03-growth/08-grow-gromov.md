@@ -76,7 +76,7 @@ Let $G$ and $H$ be finitely generated groups that are quasi-isometric. If $H$ is
 $H$ has polynomial growth. By @prop:grow-invariant $b_G \lesssim b_H$, so $G$ has polynomial growth. Use @thm:grow-gromov.
 :::
 
-So an algebraic property is visible from far away. No step of this proof finds a homomorphism between $G$ and $H$. The corollary does not say that $G$ and $H$ are commensurable.
+So an algebraic property is visible from far away. The corollary does not say that $G$ and $H$ are commensurable.
 
 ::: example ex:grow-rigid-plane (Groups that look like $\mathbb{Z}^k$ for small $k$)
 Let $G$ be quasi-isometric to $\mathbb{Z}^k$ with $k \leq 3$. Then $G$ has a nilpotent subgroup $N$ of finite index with $\sum i r_i = k$ by @eq:grow-bass. By @eq:grow-commutators the commutators of generators of $N/\gamma_2$ generate $\gamma_2/\gamma_3$. If $r_1 \leq 1$, then at most one generator has infinite order, and $\gamma_2/\gamma_3$ is finite. So $r_2 \geq 1$ needs $r_1 \geq 2$ and $k \geq 4$. Hence $r_2 = 0$, and again by @eq:grow-commutators all later quotients are finite. So $\gamma_2$ is finite and $r_1 = k$.
