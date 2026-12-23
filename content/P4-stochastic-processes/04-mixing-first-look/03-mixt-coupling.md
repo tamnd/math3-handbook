@@ -19,7 +19,7 @@ A coupling is usually built step by step: a rule moves the pair, and each of the
 
 ## The cycle
 
-::: proposition prop:mixt-cycle (The lazy walk on the cycle)
+::: proposition prop:mixt-cycle (The lazy walk on the cycle) {lean="none: the lower and upper bounds for the cycle need the coupling time of two walks, which is not in Lean yet"}
 Let $n \ge 3$. The lazy walk on $\mathbb{Z}_n$ has $d(t) \le \frac{n^2}{4t}$ for each $t \ge 1$, and so $t_{\mathrm{mix}}(\frac14) \le n^2$. For $n \ge 5$ also $t_{\mathrm{mix}}(\frac14) > \frac{n^2}{64}$.
 :::
 
@@ -51,7 +51,7 @@ The lazy walk on the hypercube $\{0, 1\}^n$ stays with probability $\frac12$ and
 
 The new bit differs from the old one with probability $\frac12$, so each neighbour is reached with probability $\frac{1}{2n}$. The stationary law is uniform on the $2^n$ states.
 
-::: proposition prop:mixt-hypercube (The lazy walk on the hypercube)
+::: proposition prop:mixt-hypercube (The lazy walk on the hypercube) {lean="none: the proof needs a coupling of the walk on the hypercube with the coupon collector time, which is not in Lean yet"}
 For the lazy walk on $\{0, 1\}^n$ and $t \ge 0$,
 $$ d(t) \le n \Big( 1 - \frac1n \Big)^t \le n e^{-t/n} . $$
 So $t_{\mathrm{mix}}(\varepsilon) \le \lceil n \log n + n \log \frac1\varepsilon \rceil$.

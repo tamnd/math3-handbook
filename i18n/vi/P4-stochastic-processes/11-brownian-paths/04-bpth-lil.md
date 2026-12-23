@@ -1,7 +1,7 @@
 ---
 title: Luật lôgarit lặp
 source: content/P4-stochastic-processes/11-brownian-paths/04-bpth-lil.md
-source_hash: "d56e7bc2"
+source_hash: "8318f830"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bây giờ ta cố định điểm xuất phát và cho thời gian tăng. Đặ
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:bpth-psi}
 Tại một thời điểm cố định $t$, xác suất để $B_t$ vượt quá $\psi(t)$ là nhỏ, nhưng quỹ đạo có rất nhiều cơ hội. P3 phát biểu câu trả lời cho tổng các biến i.i.d. mà không chứng minh (@prop:slaw-lil). Ta chứng minh nó cho chuyển động Brown. Trước hết ta cần giá trị lớn nhất trên một khoảng thời gian.
 
-::: lemma lem:bpth-maximal (Bất đẳng thức Lévy cho quỹ đạo)
+::: lemma lem:bpth-maximal (Bất đẳng thức Lévy cho quỹ đạo) {lean="none: chứng minh cần nguyên lý phản xạ hoặc bất đẳng thức Doob trong thời gian liên tục, mà Lean chưa có"}
 Với $T > 0$ và $\lambda > 0$,
 $$ \mathbb{P}\Big( \sup_{0 \le s \le T} B_s \ge \lambda \Big) \le 2 \, \mathbb{P}(B_T \ge \lambda) . $$
 :::
@@ -21,7 +21,7 @@ $$ \mathbb{P}\Big( \sup_{s \le T} B_s \ge \lambda \Big) \le \mathbb{P}\Big( \sup
 và vế phải dần về $2 \, \mathbb{P}(B_T \ge \lambda)$ khi $\mu \uparrow \lambda$.
 :::
 
-::: theorem thm:bpth-lil (Luật lôgarit lặp cho chuyển động Brown)
+::: theorem thm:bpth-lil (Luật lôgarit lặp cho chuyển động Brown) {lean="none: luật lôgarit lặp cho chuyển động Brown có một chứng minh dài mà Lean chưa có"}
 Hầu chắc chắn
 $$ \limsup_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = 1 \qquad \text{và} \qquad \liminf_{t \to \infty} \frac{B_t}{\sqrt{2 t \log \log t}} = -1 . $$
 :::
@@ -40,7 +40,7 @@ Hầu chắc chắn điều này đúng với mọi số nguyên $q \ge 2$, và 
 
 Các thời điểm $q^n$ cách nhau rất xa. Điều này làm cho các số gia $D_n$ gần lớn bằng các giá trị $B_{q^n}$, nên các giá trị này hành xử như những phép thử độc lập. Đến thời điểm $q^n$ đã có $n$ phép thử, và $\log n$ xấp xỉ $\log \log q^n$. Lôgarit kép đến từ đây.
 
-::: corollary cor:bpth-local-lil (Luật tại thời điểm 0)
+::: corollary cor:bpth-local-lil (Luật tại thời điểm 0) {lean="none: chứng minh dựa vào luật lôgarit lặp cho chuyển động Brown, mà Lean chưa có"}
 Cho $s \ge 0$. Hầu chắc chắn
 $$ \limsup_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = 1 \qquad \text{và} \qquad \liminf_{h \downarrow 0} \frac{B_{s+h} - B_s}{\sqrt{2 h \log \log(1/h)}} = -1 . $$
 :::

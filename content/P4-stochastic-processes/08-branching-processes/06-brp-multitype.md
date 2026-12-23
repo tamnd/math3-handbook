@@ -14,7 +14,7 @@ The first generation gives $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$, wh
 
 Two things can go wrong. First, some type may never appear among the descendants of another type. We exclude this by the condition that $M$ is primitive: some power $M^k$ has only positive entries. Second, each individual may have exactly one child, almost surely. Then the line never dies out. We call such a process singular.
 
-::: lemma lem:brp-perron (The largest eigenvalue)
+::: lemma lem:brp-perron (The largest eigenvalue) {lean="none: the Perron-Frobenius theorem is not in Mathlib, which has only the definition Matrix.IsPrimitive"}
 Let $M$ be a primitive matrix with nonnegative entries. There are $\rho > 0$ and a vector $u$ with positive entries such that $Mu = \rho u$. Each eigenvalue $\lambda$ of $M$ has $\lvert \lambda \rvert \le \rho$.
 :::
 
@@ -24,7 +24,7 @@ Write $x \ge y$ if this holds in each entry. Let $\rho$ be the largest number $r
 
 This is a part of the theorem of Perron and Frobenius [@seneta2006, Chapter 1]. The number $\rho$ takes the place of $m$, and $u_i$ is a value for one individual of type $i$. The total value $Z_n \cdot u = \sum_i Z_{n,i} u_i$ grows by the factor $\rho$ on average.
 
-::: proposition prop:brp-multitype (Extinction with several types)
+::: proposition prop:brp-multitype (Extinction with several types) {lean="none: the proof rests on the Perron-Frobenius theorem, which is not in Lean yet"}
 Let $M$ be primitive, and let the process not be singular. If $\rho \le 1$, then $q_i = 1$ for each type $i$. If $\rho > 1$, then $q_i < 1$ for each type $i$.
 :::
 

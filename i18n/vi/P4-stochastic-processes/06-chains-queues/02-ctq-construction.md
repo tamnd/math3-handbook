@@ -1,7 +1,7 @@
 ---
 title: Xích từ các bước nhảy và các đồng hồ
 source: content/P4-stochastic-processes/06-chains-queues/02-ctq-construction.md
-source_hash: "4a5e9f46"
+source_hash: "6a308eaf"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ func Run[S any](rates Rates[S], x S, horizon float64, rng *rand.Rand, visit func
 
 Cho $\mathcal{F}_t$ là $\sigma$-đại số sinh bởi các $X_s$ với $s \le t$.
 
-::: lemma lem:ctq-markov (Tính Markov của xích tối tiểu)
+::: lemma lem:ctq-markov (Tính Markov của xích tối tiểu) {lean="none: Mathlib không có xích Markov thời gian liên tục và không có tính Markov cho chúng"}
 Cho $s \ge 0$ và $x \in S$. Khi biết $\mathcal{F}_s$ và $X_s = x$, quá trình $(X_{s+t})_{t \ge 0}$ là một xích tối tiểu với ma trận Q $Q$ xuất phát từ $x$. Vậy $P_{s+t} = P_s P_t$. Hơn nữa, với $h \ge 0$ và $x, y \in S$,
 $$ P_h(x, x) \ge e^{-q(x) h}, \qquad |P_{t+h}(x, y) - P_t(x, y)| \le 1 - e^{-q(x) h} . $$ {#eq:ctq-continuity}
 :::

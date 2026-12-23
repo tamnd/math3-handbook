@@ -8,7 +8,7 @@ The jump chain decides whether the chain comes back to a state. A stationary law
 
 A state $x$ is recurrent for the minimal chain if the set of times $\{t : X_t = x\}$ is unbounded almost surely under $\mathbb{P}_x$, and transient if this set is bounded almost surely.
 
-::: proposition prop:ctq-recurrence (Recurrence by the jump chain)
+::: proposition prop:ctq-recurrence (Recurrence by the jump chain) {lean="none: the proof rests on recurrence theory for chains and on the Markov property of the minimal chain, which are not in Lean yet"}
 Each state is either recurrent or transient, and it has the same type for the minimal chain and for the jump chain. All states have the same type. For all $x$,
 $$ \int_0^\infty P_t(x, x) \, dt = \frac{1}{q(x)} \sum_{n=0}^{\infty} \Pi^n(x, x) , $$ {#eq:ctq-green}
 and $x$ is recurrent exactly when this is infinite. A recurrent chain does not explode. Moreover $P_t(x, y) > 0$ for all $x, y \in S$ and all $t > 0$.
@@ -26,7 +26,7 @@ An equation $\pi Q = 0$ for a law $\pi$ means that for each $y$ the flow into $y
 $$ \sum_{x \ne y} \pi(x) q(x, y) = \pi(y) q(y) . $$ {#eq:ctq-balance}
 In terms of $\nu(x) = \pi(x) q(x)$ this is $\nu \Pi = \nu$. So $\pi Q = 0$ holds exactly when $\nu$ is an invariant measure of the jump chain. The measure $\nu$ counts jumps, and $\pi$ weighs each visit with its mean length $1/q(x)$.
 
-::: theorem thm:ctq-invariant (Invariant laws and positive recurrence)
+::: theorem thm:ctq-invariant (Invariant laws and positive recurrence) {lean="none: the proof rests on the Markov property of the minimal chain, which is not in Lean yet"}
 Let $Q$ be irreducible and non-explosive. The following are equivalent.
 
 1. Some state is positive recurrent.

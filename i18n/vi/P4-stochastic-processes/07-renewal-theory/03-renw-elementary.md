@@ -1,14 +1,14 @@
 ---
 title: Định lý đổi mới sơ cấp
 source: content/P4-stochastic-processes/07-renewal-theory/03-renw-elementary.md
-source_hash: "4f485d83"
+source_hash: "17ed5812"
 translator: agent
 reviewed_by: ""
 ---
 
 Sự hội tụ hầu chắc chắn của $N_t / t$ tự nó không cho giới hạn của các trung bình $U(t)/t$. Đẳng thức Wald cho giới hạn đó.
 
-::: theorem thm:renw-elementary (Định lý đổi mới sơ cấp)
+::: theorem thm:renw-elementary (Định lý đổi mới sơ cấp) {lean="none: chứng minh kết hợp luật mạnh số lớn với đẳng thức Wald và trường hợp kỳ vọng vô hạn, một lập luận dài mà Lean chưa có"}
 Với mọi quá trình đổi mới, $\dfrac{U(t)}{t} \to \dfrac1\mu$ khi $t \to \infty$. Đây là **định lý đổi mới sơ cấp**, và nó cũng đúng khi $\mu = \infty$.
 :::
 
@@ -28,7 +28,7 @@ Nhiều trung bình khác cũng thỏa mãn một phương trình như vậy. M�
 $$ Z(t) = z(t) + \mathbb{E}\big[Z(t - X) \, \mathbf{1}_{\{X \le t\}}\big] \quad (t \ge 0) . $$ {#eq:renw-equation}
 Ẩn là hàm $Z$. Một hàm trên $[0, \infty)$ là *bị chặn địa phương* nếu nó bị chặn trên mỗi khoảng $[0, t]$.
 
-::: proposition prop:renw-equation (Phương trình đổi mới)
+::: proposition prop:renw-equation (Phương trình đổi mới) {lean="none: tính duy nhất nghiệm của phương trình đổi mới cần các lũy thừa tích chập của phân phối khoảng cách, mà Lean chưa có"}
 Cho $z$ đo được và bị chặn địa phương. Khi đó @eq:renw-equation có đúng một nghiệm đo được, bị chặn địa phương, và nghiệm đó là
 $$ Z(t) = \mathbb{E}\Big[\sum_{n=0}^{N_t} z(t - S_n)\Big] . $$ {#eq:renw-solution}
 :::
@@ -73,7 +73,7 @@ Với các khoảng cách mũ có trung bình $1$, nghiệm là $U(t) = t$. Vớ
 
 Định lý giới hạn trung tâm cho $S_n$ cho một định lý tương tự cho $N_t$, nhờ @eq:renw-inverse.
 
-::: corollary cor:renw-clt-counts (Định lý giới hạn trung tâm cho số lần đổi mới)
+::: corollary cor:renw-clt-counts (Định lý giới hạn trung tâm cho số lần đổi mới) {lean="none: phép chuyển từ định lý giới hạn trung tâm cho các thời điểm đổi mới sang số lần đổi mới là dài và Lean chưa có"}
 Cho $0 < \sigma^2 = \operatorname{Var}(X) < \infty$. Khi đó, khi $t \to \infty$,
 $$ \frac{N_t - t/\mu}{\sqrt{\sigma^2 t / \mu^3}} \to N(0, 1) \quad \text{theo phân phối.} $$
 :::

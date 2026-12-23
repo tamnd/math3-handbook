@@ -6,7 +6,7 @@ P3 saw the stationary law of the M/M/1 queue as fractions of time in a long simu
 
 For a set $A$ of pairs $(x, y)$ with $x \ne y$ let $N_T(A)$ be the number of jumps up to $T$ that go from some $x$ to some $y$ with $(x, y) \in A$. Let $d_{TV}$ be the [[total-variation-distance|total variation distance]].
 
-::: theorem thm:ctq-ergodic (Ergodic theorem in continuous time)
+::: theorem thm:ctq-ergodic (Ergodic theorem in continuous time) {lean="none: the proof rests on the ergodic theorem for Markov chains, which is not in Lean yet"}
 Let $Q$ be irreducible, and let the chain be positive recurrent with the stationary law $\pi$. Then for each initial law $\mu$ the following hold.
 
 1. If $\sum_x \pi(x) |f(x)| < \infty$, then $\frac1T \int_0^T f(X_s) \, ds \to \sum_x \pi(x) f(x)$ almost surely as $T \to \infty$. In particular the fraction of time in $x$ tends to $\pi(x)$.

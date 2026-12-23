@@ -1,14 +1,14 @@
 ---
 title: Sự bùng nổ
 source: content/P4-stochastic-processes/06-chains-queues/03-ctq-explosion.md
-source_hash: "721d6ead"
+source_hash: "1d0cec58"
 translator: agent
 reviewed_by: ""
 ---
 
 Trung bình của thời gian lưu ở $x$ là $1 / q(x)$. Ta so sánh $\zeta$ với tổng của các trung bình này dọc theo xích nhảy, và quy ước $1/0 = \infty$.
 
-::: theorem thm:ctq-explosion (Sự bùng nổ và xích nhảy)
+::: theorem thm:ctq-explosion (Sự bùng nổ và xích nhảy) {lean="none: tiêu chuẩn tổng các nghịch đảo của cường độ nhảy là vô hạn cần biến đổi Laplace của các thời gian lưu, mà Lean chưa có"}
 Đặt $R = \sum_{n=0}^{\infty} 1 / q(Y_n)$. Với mỗi phân phối ban đầu, các biến cố $\{\zeta < \infty\}$ và $\{R < \infty\}$ chỉ khác nhau một tập có độ đo không. Vậy xích bùng nổ với xác suất dương đúng khi $R < \infty$ với xác suất dương.
 :::
 
@@ -22,7 +22,7 @@ $$ \mathbb{E}[e^{-\zeta}] = \prod_{n=0}^{\infty} \Big( 1 + \frac{1}{q(y_n)} \Big
 vì một tích các thừa số $1 + a_n$ với $a_n \ge 0$ không nhỏ hơn $1 + \sum_n a_n$. Vậy $e^{-\zeta} = 0$ hầu chắc chắn.
 :::
 
-::: proposition prop:ctq-nonexplosion (Các điều kiện loại trừ sự bùng nổ)
+::: proposition prop:ctq-nonexplosion (Các điều kiện loại trừ sự bùng nổ) {lean="none: chứng minh dựa vào tiêu chuẩn bùng nổ qua xích nhảy, mà Lean chưa có"}
 Xích xuất phát từ $x$ hầu chắc chắn không bùng nổ trong mỗi trường hợp sau:
 
 1. các tốc độ bị chặn, $\sup_y q(y) < \infty$, nói riêng khi $S$ hữu hạn;
@@ -45,7 +45,7 @@ Tám quỹ đạo mô phỏng của xích sinh thuần túy với các tốc đ�
 
 Số $N_t$ trong quá trình Yule xuất phát từ $1$ có phân phối hình học với trung bình $e^t$ (@exr:ctq-yule-geometric). Các quỹ đạo của nó tăng như $e^t$ nhân với một thừa số ngẫu nhiên.
 
-::: proposition prop:ctq-yule (Sự tăng trưởng của quá trình Yule)
+::: proposition prop:ctq-yule (Sự tăng trưởng của quá trình Yule) {lean="none: phân phối của quá trình Yule cần các phương trình tiến, mà Lean chưa có"}
 Cho $N$ là quá trình Yule tốc độ $1$ xuất phát từ $1$. Khi đó $e^{-t} N_t \to W$ hầu chắc chắn khi $t \to \infty$, trong đó $W \sim \operatorname{Exp}(1)$.
 :::
 

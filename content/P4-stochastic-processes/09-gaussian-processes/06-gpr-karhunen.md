@@ -4,7 +4,7 @@ title: The Karhunen-Loève expansion
 
 A Gaussian vector with the covariance $\Sigma$ has independent coordinates in the basis of the eigenvectors of $\Sigma$ (@thm:spectral-real). A process on $[0, 1]$ has the same property, with functions in the place of vectors and an integral in the place of the matrix product. In this section $L^2$ is the space of square integrable functions on $[0, 1]$.
 
-::: proposition prop:gpr-mercer (Mercer's theorem)
+::: proposition prop:gpr-mercer (Mercer's theorem) {lean="none: Mercer's theorem is not in Mathlib"}
 Let $K$ be a continuous covariance function on $[0, 1]$. Then there are finitely or countably many numbers $\lambda_1 \ge \lambda_2 \ge \cdots > 0$ and continuous functions $e_1, e_2, \ldots$, orthonormal in $L^2$, with
 $$ \int_0^1 K(s, t) \, e_k(t) \, dt = \lambda_k e_k(s) , \qquad K(s, t) = \sum_k \lambda_k e_k(s) e_k(t) , $$ {#eq:gpr-mercer}
 where the series converges absolutely and uniformly on $[0, 1]^2$.
@@ -13,7 +13,7 @@ where the series converges absolutely and uniformly on $[0, 1]^2$.
 This is Mercer's theorem of 1909 [@mercer1909]. We do not prove it here. @exr:gpr-mercer gives the steps, from the spectral theorem for compact self-adjoint operators. With $s = t$ and one more integration, @eq:gpr-mercer gives
 $$ \int_0^1 K(t, t) \, dt = \sum_k \lambda_k . $$ {#eq:gpr-trace}
 
-::: theorem thm:gpr-karhunen-loeve (Karhunen-Loève theorem)
+::: theorem thm:gpr-karhunen-loeve (Karhunen-Loève theorem) {lean="none: the proof rests on Mercer's theorem, which is not in Lean yet"}
 Let $K$ be a continuous covariance function on $[0, 1]$, with $\lambda_k$ and $e_k$ as in @prop:gpr-mercer.
 
 1. Let $(X_t)_{0 \le t \le 1}$ be a centered Gaussian process with the covariance $K$ and with almost surely continuous paths. Then the variables

@@ -1,14 +1,14 @@
 ---
 title: Phép đánh dấu và định lý Campbell
 source: content/P4-stochastic-processes/05-poisson-processes/05-ppp-campbell.md
-source_hash: "ff1b56c8"
+source_hash: "657618fd"
 translator: agent
 reviewed_by: ""
 ---
 
 Một trận động đất có một thời điểm và một độ lớn, và một khoản bồi thường gửi tới công ty bảo hiểm có một thời điểm và một số tiền. Ta gắn cho mỗi điểm $X_i$ một dấu ngẫu nhiên $Y_i$ trong một không gian Ba Lan thứ hai $M$. Phân phối của dấu có thể phụ thuộc vào vị trí của điểm, thông qua một hạch xác suất $K$ từ $S$ tới $M$ (@def:cexp-kernel).
 
-::: theorem thm:ppp-marking (Định lý đánh dấu)
+::: theorem thm:ppp-marking (Định lý đánh dấu) {lean="none: định lý đánh dấu cần phiếm hàm Laplace của một quá trình Poisson, mà Lean chưa có"}
 Cho $N$ là một quá trình điểm Poisson trên $S$ với các điểm $X_i$ và cường độ $\Lambda$. Giả sử rằng, khi biết $\kappa, X_1, X_2, \ldots$, các dấu $Y_1, Y_2, \ldots$ độc lập có điều kiện và $Y_i$ có phân phối $K(X_i, \cdot)$. Khi đó các cặp $(X_i, Y_i)$ tạo thành một quá trình điểm Poisson trên $S \times M$ với cường độ $\hat\Lambda$ cho bởi
 $$ \hat\Lambda(A \times B) = \int_A K(x, B) \, \Lambda(dx) . $$ {#eq:ppp-marked-intensity}
 Nếu $K(x, \cdot) = \nu$ với mỗi $x$ thì $\hat\Lambda = \Lambda \otimes \nu$.

@@ -1,7 +1,7 @@
 ---
 title: Quá trình dừng
 source: content/P4-stochastic-processes/09-gaussian-processes/03-gpr-stationary.md
-source_hash: "fb58d67a"
+source_hash: "5b962aac"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Phần 2 cần giả thiết Gauss. Cho các biến $X_t$, $t \in \mathbb{Z}$, �
 
 Các hàm liên tục $r$ có thể có trên $\mathbb{R}$ được suy ra từ định lý Bochner của P3. Một độ đo $\mu$ trên $\mathbb{R}$ được gọi là đối xứng khi $\mu(-A) = \mu(A)$ với mọi tập Borel $A$.
 
-::: theorem thm:gpr-spectral (Biểu diễn phổ của một hiệp phương sai dừng)
+::: theorem thm:gpr-spectral (Biểu diễn phổ của một hiệp phương sai dừng) {lean="none: định lý Bochner không có trong Mathlib"}
 Cho $r \colon \mathbb{R} \to \mathbb{R}$ liên tục. Khi đó $r$ là hiệp phương sai của một quá trình dừng yếu trên $\mathbb{R}$ khi và chỉ khi có một độ đo Borel đối xứng hữu hạn $\mu$ trên $\mathbb{R}$ với
 $$ r(t) = \int_{\mathbb{R}} \cos(tx) \, \mu(dx) \qquad (t \in \mathbb{R}) . $$ {#eq:gpr-spectral}
 Độ đo $\mu$ là duy nhất, và $\mu(\mathbb{R}) = r(0)$. Nếu thêm vào đó $\int_{\mathbb{R}} |r(t)| \, dt < \infty$, thì $\mu$ có mật độ liên tục bị chặn

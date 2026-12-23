@@ -10,7 +10,7 @@ A recurrent state $x$ is a **null recurrent state** if $m_x = \mathbb{E}_x[\tau_
 
 By @eq:cmc-visit-fraction a null recurrent state is visited infinitely often, but at a rate that tends to $0$. The theorem of this section ties positive recurrence to stationary laws.
 
-::: theorem thm:cmc-positive-recurrence (Stationary laws and positive recurrence)
+::: theorem thm:cmc-positive-recurrence (Stationary laws and positive recurrence) {lean="none: the proof needs recurrence theory and the strong Markov property for chains, which Mathlib does not have"}
 Let $P$ be irreducible. The following are equivalent.
 
 1. Some state is positive recurrent.

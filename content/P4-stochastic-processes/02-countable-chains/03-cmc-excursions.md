@@ -16,7 +16,7 @@ Each excursion starts at $x$ and does not visit $x$ again. It takes its values i
 The reflected walk with $p = 0.4$ from $0$, from numpy seed $3$. (a) The first $120$ steps, with the excursions from $0$ shaded in turn. An excursion of length $1$ is a step from $0$ to $0$. (b) The frequencies of the lengths of the first $20\,000$ excursions of one path (bars), against the law of the length (dots). The two differ by at most $0.01$.
 :::
 
-::: proposition prop:cmc-excursions-iid (Excursions are i.i.d.)
+::: proposition prop:cmc-excursions-iid (Excursions are i.i.d.) {lean="none: the proof needs the strong Markov property for chains, which Mathlib does not have"}
 Let $x$ be a recurrent state. Under $\mathbb{P}_x$ the excursions $E_1, E_2, \ldots$ from $x$ are independent, and they all have the law of $E_1$. In particular the lengths $L_1, L_2, \ldots$ are i.i.d. with the law of $\tau_x^+$.
 :::
 

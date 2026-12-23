@@ -6,7 +6,7 @@ title: The maximum and the arcsine laws
 
 ## The maximum
 
-::: proposition prop:dnsk-maximum (The maximum of a walk)
+::: proposition prop:dnsk-maximum (The maximum of a walk) {lean="none: the proof rests on limits of functionals of the walk and on the law of the maximum of Brownian motion, which are not in Lean yet"}
 Let the steps be i.i.d. with the mean $0$ and the variance $\sigma^2 \in (0, \infty)$. Then $\max_{0 \le k \le n} S_k / (\sigma \sqrt n)$ tends in law to $\lvert B_1 \rvert$. So for each $a \ge 0$
 $$ \mathbb{P}\big(\max_{0 \le k \le n} S_k \le a \sigma \sqrt n\big) \to 2 \Phi(a) - 1 , $$
 where $\Phi$ is the distribution function of $N(0, 1)$.
@@ -42,7 +42,7 @@ The maximum of $\widetilde{W}_n$ in $20000$ simulated walks with the steps $E - 
 
 How long is the walk above $0$? Let $A(x) = \lambda\{t \in [0, 1] : x(t) > 0\}$ as in @ex:dnsk-functionals. For the simple walk we can count. Let $u_{2k} = \binom{2k}{k} 2^{-2k}$ be the probability that the simple walk is at $0$ at the time $2k$.
 
-::: lemma lem:dnsk-simple-walk (Time above zero of the simple walk)
+::: lemma lem:dnsk-simple-walk (Time above zero of the simple walk) {lean="none: the discrete arcsine law needs a long combinatorial proof that is not in Lean yet"}
 Let the steps be $\pm 1$, each with the probability $\frac12$. For $0 \le k \le n$,
 $$ \mathbb{P}\big(A(\widetilde{W}_{2n}) = \tfrac kn\big) = u_{2k} \, u_{2n - 2k} . $$ {#eq:dnsk-discrete-arcsine}
 :::
@@ -57,7 +57,7 @@ $$ b_{k,n} = \frac12 \sum_{r=1}^k f_{2r} \, b_{k-r, n-r} + \frac12 \sum_{r=1}^{n
 A walk that is at $0$ at the time $2k \ge 2$ had a first return, so $\sum_{r=1}^k f_{2r} u_{2k-2r} = u_{2k}$. The same holds for $n - k$. So both terms are $\frac12 u_{2k} u_{2n-2k}$.
 :::
 
-::: proposition prop:dnsk-arcsine (Arcsine laws)
+::: proposition prop:dnsk-arcsine (Arcsine laws) {lean="none: the proof rests on limits of functionals of the walk, which are not in Lean yet"}
 1. The time $A(B)$ that a Brownian motion spends above $0$ up to the time $1$ has the arcsine law.
 2. Let the steps be i.i.d. with the mean $0$ and a variance in $(0, \infty)$. Let $N_n$ be the number of the $k \in \{1, \ldots, n\}$ with $S_k > 0$, and let $L_n$ be the largest $k \in \{1, \ldots, n\}$ with $S_{k-1} S_k \le 0$. Then $A(\widetilde{W}_n)$, $N_n / n$ and $L_n / n$ tend in law to the arcsine law.
 :::

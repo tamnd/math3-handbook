@@ -1,7 +1,7 @@
 ---
 title: Hội tụ về trạng thái cân bằng
 source: content/P4-stochastic-processes/02-countable-chains/07-cmc-convergence.md
-source_hash: "a9dd59d2"
+source_hash: "f041ddce"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Xích tích
 
-::: lemma lem:cmc-product-chain (Xích tích)
+::: lemma lem:cmc-product-chain (Xích tích) {lean="none: chứng minh cần sự kiện tập các thời điểm trở về của một trạng thái không tuần hoàn chứa mọi thời điểm đủ lớn, một lập luận số học dài mà Lean chưa có"}
 Cho $P$ tối giản và không tuần hoàn trên $S$, và đặt
 $$ \tilde P\big((x, y), (x', y')\big) = P(x, x') \, P(y, y') $$
 trên $S \times S$. Khi đó $\tilde P$ tối giản và không tuần hoàn. Nếu $\pi$ là một phân phối dừng của $P$ thì $\pi \otimes \pi$, với $(\pi \otimes \pi)(x, y) = \pi(x) \pi(y)$, là một phân phối dừng của $\tilde P$.
@@ -25,7 +25,7 @@ Dưới $\tilde P$, hai tọa độ là hai xích độc lập với ma trận $
 
 ## Định lý hội tụ
 
-::: theorem thm:cmc-convergence (Hội tụ về trạng thái cân bằng)
+::: theorem thm:cmc-convergence (Hội tụ về trạng thái cân bằng) {lean="none: định lý hội tụ cần lý thuyết hồi quy và phép ghép cặp cho xích, mà Mathlib không có"}
 Cho $P$ tối giản, không tuần hoàn và hồi quy dương, với phân phối dừng $\pi$. Khi đó với mỗi phân phối ban đầu $\mu$,
 $$ d_{TV}(\mu P^n, \pi) \to 0 \quad \text{khi } n \to \infty . $$ {#eq:cmc-convergence}
 Nói riêng, $P^n(x, y) \to \pi(y)$ với mọi $x, y \in S$.
@@ -57,7 +57,7 @@ Vậy xác suất mưa ba ngày sau một ngày mưa là $P^3(1, 1) \approx 0.24
 
 Một xích tuần hoàn không hội tụ, nhưng nó hội tụ dọc theo các bội của chu kỳ của nó. P1 đã chứng tỏ rằng mọi trạng thái của một xích tối giản đều có cùng chu kỳ (@prop:markov-period-class).
 
-::: proposition prop:cmc-cyclic (Các lớp tuần hoàn)
+::: proposition prop:cmc-cyclic (Các lớp tuần hoàn) {lean="none: chứng minh dựa vào sự hội tụ về trạng thái cân bằng của xích Markov, mà Lean chưa có"}
 Cho $P$ tối giản với chu kỳ $d$. Khi đó $S$ là hợp rời của các tập $C_0, \ldots, C_{d-1}$ sao cho $P(y, z) > 0$ chỉ khi $y \in C_r$ và $z \in C_{r+1}$ với một $r$ nào đó, với quy ước $C_d = C_0$. Nếu $P$ hồi quy dương với phân phối dừng $\pi$ thì $\pi(C_r) = 1/d$ với mỗi $r$, và với $y \in C_r$ và $z \in C_s$,
 $$ P^{nd + j}(y, z) \to d \, \pi(z) \quad \text{khi } n \to \infty , $$ {#eq:cmc-cyclic}
 trong đó $j \in \{0, \ldots, d - 1\}$ và $j \equiv s - r$ theo môđun $d$. Với các số dư khác của thời điểm theo môđun $d$, ta có $P^n(y, z) = 0$.

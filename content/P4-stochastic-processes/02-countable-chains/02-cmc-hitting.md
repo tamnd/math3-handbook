@@ -32,7 +32,7 @@ With $T = \tau_x^{(k-1)}$ and $F = \mathbf{1}_{\{\tau_x^+ < \infty\}}$ it gives 
 
 P1 showed that recurrence is a property of a communicating class (@prop:markov-recurrence-class). On an infinite set we need more: a chain from a recurrent state cannot leave its class, and it hits each state of the class.
 
-::: proposition prop:cmc-recurrent-closed (Recurrent classes are closed)
+::: proposition prop:cmc-recurrent-closed (Recurrent classes are closed) {lean="none: Mathlib has no strong Markov property and no recurrence theory for Markov chains"}
 Let $x$ be recurrent, and let $\mathbb{P}_x(\tau_y < \infty) > 0$. Then $\mathbb{P}_y(\tau_x < \infty) = 1$, $\mathbb{P}_x(\tau_y < \infty) = 1$, and $y$ is recurrent. In particular, if $P$ is irreducible and recurrent, then $\mathbb{P}_\mu(\tau_y < \infty) = 1$ for each initial law $\mu$ and each state $y$.
 :::
 
