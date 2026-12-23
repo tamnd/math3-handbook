@@ -54,6 +54,6 @@ def picture(c):
         c.path([-a, a], color="accent", width=1.2)
         c.point(a, color="accent", r=1.8)
         c.point(-a, color="accent", r=1.8)
-        c.label(a, name, pos=math.degrees(math.atan2(a[1], a[0])), gap=14 if name == "u" else 6)
+        c.label(a, name, pos=-60 if name == "u" else math.degrees(math.atan2(a[1], a[0])), gap=6)
     c.point((0, 0), r=1.6)
     c.label((0, 0), "e", pos="below", gap=4)

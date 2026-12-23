@@ -51,6 +51,6 @@ def picture(c):
     c.point((0, 0), r=2.0)
     c.label((0, 0), "e", pos="right", gap=4)
     c.label(top / 2, "T", pos="right", gap=4)
-    c.label(top, r"\pi\mathbf{e}_3", pos="above right", gap=5)
+    c.label(top, r"\pi\mathbf{e}_3", pos="below right", gap=5)
     c.label(eye.page(math.pi * np.eye(3)[0]), r"\pi\mathbf{e}_1", pos="below left", gap=5)
-    c.label(eye.page(math.pi * np.eye(3)[1]), r"\pi\mathbf{e}_2", pos="right", gap=6)
+    c.label(eye.page(math.pi * np.eye(3)[1]), r"\pi\mathbf{e}_2", pos="above left", gap=5)

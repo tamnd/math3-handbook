@@ -69,7 +69,7 @@ def picture(l, r):
     for p in pts:
         l.path([(0, 0), p], color="ink", width=0.6)
     l.point((0, 0), r=1.8)
-    l.label((0, 0), "0", pos="below", gap=7)
+    l.label((0, 0), "0", pos="right", gap=9)
     r.path(tri, closed=True, color="ink", width=0.9, fill=tint("accent", 0.8))
     for p, name, pos in zip(tri, ("I", r"\omega I", r"\omega^2 I"), ("below left", "above", "right")):
         r.point(p, r=1.8)

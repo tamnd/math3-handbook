@@ -29,5 +29,5 @@ def picture(l, r):
         r.path([a, b], color="muted", width=0.5)
     for c, p in ((l, L), (r, R)):
         c.path([(0, 0), (1, 0), (1, 1), (0, 1)], closed=True, color="ink", width=0.8)
-        c.scatter(p, color="accent", r=1.1)
+        c.points(p, color="accent", r=1.1)
     l.caption, r.caption = r"$x = (\sqrt2, \sqrt3)$", r"$x = (\sqrt2, \sqrt2 + \frac12)$"
