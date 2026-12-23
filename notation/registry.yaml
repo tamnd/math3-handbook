@@ -381,6 +381,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the number of families of disjoint balls that the covering theorem of Besicovitch needs in R^n, as N(n)'
       - meaning: the neighbourhood of a vertex v, the set of its neighbours
         scope: D1
       - meaning: the covering number, the least size of an ε-net of A with points of A
@@ -1442,6 +1444,8 @@ symbols:
     concept: modulus
     volume: S23
     local:
+      - scope: N20/01-hausdorff-coverings
+        meaning: 'the total variation of a vector Radon measure, as \lvert \nu \rvert; for a set it is Lebesgue measure and for a vector the length'
       - scope: T5/10-positive-characteristic
         meaning: 'the number q^(deg a) of the elements of A/(a) for a nonzero polynomial a over F_q'
       - scope: T5
@@ -14586,24 +14590,29 @@ symbols:
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
+    concept: spherical-measure
     volume: N20
   - latex: '. \llcorner .'
     meaning: 'the restriction of a measure, a form or a current to a set, as \mu \llcorner A, with (\mu \llcorner A)(B) = \mu(A \cap B)'
     volume: N20
   - latex: '\Theta^{.}(., .)'
     meaning: 'the density of dimension s of a measure at a point, the limit of \mu(B(x, r))/(\omega_s r^s) for r to 0, as \Theta^s(\mu, x)'
+    concept: measure-density
     volume: N20
   - latex: '\Theta^{*.}(., .)'
     meaning: 'the upper density of dimension s of a measure at a point, as \Theta^{*s}(\mu, x)'
+    concept: measure-density
     volume: N20
   - latex: '\Theta_*^{.}(., .)'
     meaning: 'the lower density of dimension s of a measure at a point, as \Theta_*^s(\mu, x)'
+    concept: measure-density
     volume: N20
   - latex: '\eta_{x,r}'
     meaning: 'the map y -> (y - x)/r, which blows up a neighborhood of the point x'
     volume: N20
   - latex: 'D_\mu\nu'
     meaning: 'the derivative of a Radon measure \nu by a Radon measure \mu, the limit of \nu(B(x, r))/\mu(B(x, r)) for r to 0'
+    concept: derivative-of-measure
     volume: N20
   - latex: 'P(.; .)'
     meaning: 'the perimeter of a set E in an open set U, as P(E; U)'
@@ -14637,4 +14646,12 @@ symbols:
     volume: N20
   - latex: '\delta V'
     meaning: 'the first variation of a varifold V, a linear functional on the vector fields with compact support'
+    volume: N20
+  - latex: 'E^s'
+    meaning: 'the Steiner symmetrization of a set E in a fixed direction'
+    concept: steiner-symmetrization
+    volume: N20
+  - latex: 'C_c(U; \mathbb{R}^N)'
+    meaning: 'the continuous maps with compact support from an open set U to R^N'
+    concept: radon-vector-measure
     volume: N20

@@ -13246,3 +13246,73 @@
   home: N12/08-essential-spectrum/08-essp-periodic
   prerequisites: [spectral-band, transfer-matrix]
   mathlib: none
+- id: spherical-measure
+  term:
+    en: spherical Hausdorff measure
+    vi: độ đo Hausdorff cầu
+  forms:
+    en: [spherical measure, spherical Hausdorff measures]
+    vi: [độ đo cầu]
+  home: N20/01-hausdorff-coverings/02-hcov-normalized
+  prerequisites: [hausdorff-measure, unit-ball-volume]
+  mathlib: none
+- id: steiner-symmetrization
+  term:
+    en: Steiner symmetrization
+    vi: phép đối xứng hóa Steiner
+  forms:
+    en: [Steiner symmetrizations]
+    vi: [các phép đối xứng hóa Steiner]
+  home: N20/01-hausdorff-coverings/03-hcov-isodiametric
+  prerequisites: [lebesgue-measure, set-diameter]
+  mathlib: none
+- id: isodiametric-inequality
+  term:
+    en: isodiametric inequality
+    vi: bất đẳng thức đẳng kính
+  forms:
+    en: []
+    vi: []
+  home: N20/01-hausdorff-coverings/03-hcov-isodiametric
+  prerequisites: [steiner-symmetrization, set-diameter, unit-ball-volume]
+  mathlib: none
+- id: derivative-of-measure
+  term:
+    en: derivative of a measure
+    vi: đạo hàm của độ đo
+  forms:
+    en: [derivatives of measures, derivative of the measure]
+    vi: [đạo hàm của một độ đo]
+  home: N20/01-hausdorff-coverings/06-hcov-differentiation
+  prerequisites: [radon-measure, radon-nikodym-derivative]
+  mathlib: Besicovitch.ae_tendsto_rnDeriv
+- id: measure-density
+  term:
+    en: density of a measure
+    vi: mật độ của độ đo
+  forms:
+    en: [densities of a measure, densities of measures, upper density of a measure, lower density of a measure]
+    vi: [mật độ của một độ đo]
+  home: N20/01-hausdorff-coverings/07-hcov-densities
+  prerequisites: [radon-measure, hausdorff-measure, unit-ball-volume]
+  mathlib: none
+- id: radon-vector-measure
+  term:
+    en: vector Radon measure
+    vi: độ đo Radon vectơ
+  forms:
+    en: [vector Radon measures]
+    vi: [các độ đo Radon vectơ]
+  home: N20/01-hausdorff-coverings/08-hcov-vector-measures
+  prerequisites: [radon-measure, total-variation-measure]
+  mathlib: none
+- id: weak-star-convergence-measures
+  term:
+    en: weak-star convergence of measures
+    vi: hội tụ yếu-sao của các độ đo
+  forms:
+    en: []
+    vi: [hội tụ yếu-sao của độ đo]
+  home: N20/01-hausdorff-coverings/08-hcov-vector-measures
+  prerequisites: [radon-vector-measure, weak-star-topology]
+  mathlib: none
