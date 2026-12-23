@@ -6,7 +6,7 @@ title: Summary
 - The local form of the condition is $\nabla R = 0$ (@thm:rsym-parallel-curvature). If $M$ is complete and simply connected, the local form is enough (@thm:rsym-global). The lens space $L(5, 1)$ is only locally symmetric (@ex:rsym-lens).
 - A Lie group with an involution and a compact subgroup $K$ gives a symmetric space $G/K$ (@thm:rsym-pair), and each symmetric space has this form (@prop:rsym-converse).
 - $R(X, Y)Z = -[[X, Y], Z]$ on $\mathfrak{p}$, and the geodesics from $o$ are $\exp(tX)o$ (@thm:rsym-curvature). Lie triple systems are the tangent spaces of totally geodesic submanifolds (@prop:rsym-triple).
-- The compact type has $K \ge 0$ and a finite $\pi_1$, and the noncompact type is a Hadamard manifold (@thm:rsym-types). Duality changes the sign of $K$ (@prop:rsym-dual). A simply connected symmetric space is a product of the three types (@prop:rsym-splitting).
+- The compact type has curvature $\ge 0$ and a finite $\pi_1$, and the noncompact type is a Hadamard manifold (@thm:rsym-types). Duality changes the sign of the curvature (@prop:rsym-dual). A simply connected symmetric space is a product of the three types (@prop:rsym-splitting).
 - In $\mathcal{P}_n$ the distance is $|\log(A^{-1/2}BA^{-1/2})|$, and the geodesic is $A^{1/2}(A^{-1/2}BA^{-1/2})^tA^{1/2}$ (@thm:rsym-spd). The part with determinant $1$ is $\mathrm{SL}(n, \mathbb{R})/\mathrm{SO}(n)$ (@prop:rsym-spd-one).
 - Flats through $o$ are abelian subspaces of $\mathfrak{p}$ (@lem:rsym-flats). All maximal flats are alike, and each geodesic lies in one (@thm:rsym-maximal-flats). For $\mathcal{P}_n^1$ this is the spectral theorem.
 - Each compact subgroup of $\mathrm{SL}(n, \mathbb{R})$ is conjugate to a subgroup of $\mathrm{SO}(n)$ (@cor:rsym-maximal-compact).

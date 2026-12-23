@@ -2,7 +2,7 @@
 title: Curvature by brackets
 ---
 
-In this section $(G, K)$ is a symmetric pair, and $M = G/K$ has a metric that $G$ keeps. We identify $T_oM$ with $\mathfrak{p}$. Each $X \in \mathfrak{g}$ gives the Killing field $X^*$ of $M$ with $X^*_x = \frac{d}{dt}|_{t = 0} \exp(tX)x$. The value $X^*_o$ is the part of $X$ in $\mathfrak{p}$. It is $\pi$-related to the right-invariant field of $X$ on $G$. So these fields reverse the bracket: $[X^*, Y^*] = -[X, Y]^*$ (@exr:lgp-right-invariant). We write $\operatorname{ad} X$ for the map $Z \mapsto [X, Z]$. Then $\mathrm{Ad}(\exp tX) = e^{t \operatorname{ad} X}$, because the derivative of $\mathrm{Ad}(\exp tX)$ at $t = 0$ is $\operatorname{ad} X$.
+In this section $(G, K)$ is a symmetric pair, and $M = G/K$ has a metric that $G$ keeps. We identify $T_oM$ with $\mathfrak{p}$. Each $X \in \mathfrak{g}$ gives the Killing field $X^*$ of $M$ with $X^*_x = \frac{d}{dt}|_{t = 0} \exp(tX)x$. The value $X^*_o$ is the part of $X$ in $\mathfrak{p}$. The field $X^*$ is $\pi$-related to the right-invariant field of $X$ on $G$. So these fields reverse the bracket: $[X^*, Y^*] = -[X, Y]^*$ (@exr:lgp-right-invariant). We write $\operatorname{ad} X$ for the map $Z \mapsto [X, Z]$. Then $\mathrm{Ad}(\exp tX) = e^{t \operatorname{ad} X}$, because the derivative of $\mathrm{Ad}(\exp tX)$ at $t = 0$ is $\operatorname{ad} X$ (@prop:vff-lie-derivative for left-invariant fields).
 
 ::: theorem thm:rsym-curvature (Geodesics and curvature)
 Let $X, Y, Z \in \mathfrak{p}$.
@@ -25,7 +25,7 @@ by the identity of Jacobi. It lies in $\mathfrak{p}$ by @eq:rsym-brackets.
 :::
 
 ::: example ex:rsym-signs (The sign on $S^2$ and $\mathbb{H}^2$)
-Let $E_1, E_2, E_3$ be the basis of $\mathfrak{so}(3)$ with $[E_1, E_2] = E_3$ and its cyclic forms. For the stabilizer of a point, with the Lie algebra $\mathbb{R}E_3$, we have $\mathfrak{p} = \mathbb{R}E_1 + \mathbb{R}E_2$. For the unit sphere $E_1, E_2$ are orthonormal, and $R(E_1, E_2)E_2 = -[E_3, E_2] = E_1$, so $K = 1$. For $\mathbb{H}^2$ let $\mathrm{SL}(2, \mathbb{R})$ act on the upper half plane, with $K = \mathrm{SO}(2)$ and $o = i$. Here $\sigma(g) = (g^{\mathsf{T}})^{-1}$, so $\mathfrak{p}$ consists of the symmetric matrices of trace $0$. Let $X = \frac{1}{2}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and $Y = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. The curve $\exp(tX)i = e^t i$ has speed $1$, and $X, Y$ are orthonormal. We get $[X, Y] = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ and $[[X, Y], Y] = X$. So $R(X, Y)Y = -X$ and $K = -1$.
+Let $E_1, E_2, E_3$ be the basis of $\mathfrak{so}(3)$ with $[E_1, E_2] = E_3$ and its cyclic forms. For the stabilizer of a point, with the Lie algebra $\mathbb{R}E_3$, we have $\mathfrak{p} = \mathbb{R}E_1 + \mathbb{R}E_2$. For the unit sphere $E_1, E_2$ are orthonormal, and $R(E_1, E_2)E_2 = -[E_3, E_2] = E_1$, so $K(E_1, E_2) = 1$. For $\mathbb{H}^2$ let $\mathrm{SL}(2, \mathbb{R})$ act on the upper half plane, with $K = \mathrm{SO}(2)$ and $o = i$. Here $\sigma(g) = (g^{\mathsf{T}})^{-1}$, so $\mathfrak{p}$ consists of the symmetric matrices of trace $0$. Let $X = \frac{1}{2}\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$ and $Y = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. The curve $\exp(tX)i = e^t i$ has speed $1$, and $X, Y$ are orthonormal. We get $[X, Y] = \frac{1}{2}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ and $[[X, Y], Y] = X$. So $R(X, Y)Y = -X$ and $K(X, Y) = -1$.
 :::
 
 ::: example ex:rsym-group-curvature (Groups again)

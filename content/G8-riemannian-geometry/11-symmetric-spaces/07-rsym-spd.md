@@ -2,7 +2,7 @@
 title: The space of positive definite matrices
 ---
 
-Covariance matrices, diffusion tensors and Gram matrices are points of the space $\mathcal{P}_n$ of the positive definite symmetric $n \times n$ matrices. For $V, W \in \operatorname{Sym}(n) = T_A\mathcal{P}_n$ let
+Covariance matrices and Gram matrices with an inverse, and diffusion tensors, are points of the space $\mathcal{P}_n$ of the positive definite symmetric $n \times n$ matrices. For $V, W \in \operatorname{Sym}(n) = T_A\mathcal{P}_n$ let
 $$ \langle V, W \rangle_A = \operatorname{tr} (A^{-1} V A^{-1} W) . $$ {#eq:rsym-spd-metric}
 This is the **affine-invariant metric**, whose norm is in @ex:rsym-inverse. The name comes from the invariance under each change of coordinates of $\mathbb{R}^n$, which acts by $A \mapsto gAg^{\mathsf{T}}$.
 
@@ -24,7 +24,7 @@ $$ \tfrac{d}{dt}\Big|_{t=0} e^{tX} \cdot 1 \cdot (e^{tX})^{\mathsf{T}} = 2X . $$
 
 *Part 3, the curvature.* Let $V = 2X$, $W = 2Y$ and $Z = 2T$. By @eq:rsym-curvature $R(V, W)Z = -2[[X, Y], T] = -\frac{1}{4}[[V, W], Z]$. For orthonormal $V, W$
 $$ K(V, W) = -\tfrac{1}{4}\operatorname{tr}([[V, W], W]V) = -\tfrac{1}{4}\operatorname{tr}([V, W][W, V]) = \tfrac{1}{4}\operatorname{tr}([V, W]^2) . $$
-The matrix $C = [V, W]$ is skew, so $\operatorname{tr}(C^2) = -\operatorname{tr}(CC^{\mathsf{T}}) \le 0$. By homogeneity $K \le 0$ everywhere.
+The matrix $C = [V, W]$ is skew, so $\operatorname{tr}(C^2) = -\operatorname{tr}(CC^{\mathsf{T}}) \le 0$. By homogeneity no sectional curvature is positive.
 
 *Part 2.* By @thm:rsym-curvature and @eq:rsym-two the geodesic from $1$ with the velocity $V = 2X$ is $e^{tX}e^{tX} = e^{tV}$. So $\exp_1(V) = e^V$. By the spectral theorem $V \mapsto e^V$ is a bijection from $\operatorname{Sym}(n)$ onto $\mathcal{P}_n$, with the inverse $\log$. So there is exactly one geodesic from $1$ to $B$, which is $B^t$. It is the shortest, and $d(1, B) = |\log B|$ is the root of the sum of the squares $(\log \lambda_i)^2$ for the eigenvalues of $B$. The isometry given by $g = A^{1/2}$ moves this to $A$. The matrix $A^{-1/2}BA^{-1/2}$ has the eigenvalues of $A^{-1}B$. By @thm:chad-cartan-hadamard $\exp_1$ is a covering. It is injective, so $\mathcal{P}_n$ is simply connected and a Hadamard manifold.
 :::
@@ -32,7 +32,7 @@ The matrix $C = [V, W]$ is skew, so $\operatorname{tr}(C^2) = -\operatorname{tr}
 The number $\frac{1}{4}$ in the curvature comes from the factor $2$ in @eq:rsym-two. @fig:rsym-cone shows the space for $n = 2$.
 
 ::: figure fig:rsym-cone {fig=g8-rsym-cone width=0.85}
-The cone $\mathcal{P}_2$, with the coordinates $x = \frac{1}{2}(a_{11} - a_{22})$, $y = a_{12}$, $z = \frac{1}{2}(a_{11} + a_{22})$, so that $\det A = z^2 - x^2 - y^2$. The surface is $\det A = 1$, up to the distance $1.6$ from the matrix $1$. The curves are geodesics $e^{tV}$ from $1$. For $\operatorname{tr} V = 0$ they stay in the surface. The dashed line is $e^t \cdot 1$. The front of the cone is left out.
+The cone $\mathcal{P}_2$, with the coordinates $x = \frac{1}{2}(a_{11} - a_{22})$, $y = a_{12}$, $z = \frac{1}{2}(a_{11} + a_{22})$, so that $\det A = z^2 - x^2 - y^2$. The surface is $\det A = 1$, up to the distance $1.6$ from the matrix $1$. The curves are geodesics $e^{tV}$ from $1$. For $\operatorname{tr} V = 0$ (blue) they stay in the surface. The dashed line is $e^t \cdot 1$. The front of the cone is left out.
 :::
 
 ## Splitting off the determinant
@@ -47,11 +47,11 @@ Let $n \ge 2$ and $\mathcal{P}_n^1 = \{A \in \mathcal{P}_n : \det A = 1\}$.
 ::: proof
 *Part 1.* The inverse is $B \mapsto (\frac{1}{\sqrt{n}}\log\det B, (\det B)^{-1/n}B)$. The tangent vectors of $\mathcal{P}_n^1$ at $A$ are the $V$ with $\operatorname{tr}(A^{-1}V) = 0$. The derivative of the map takes $(r, V)$ to a vector $V'$ at $A' = e^{t/\sqrt{n}}A$ with $A'^{-1}V' = \frac{r}{\sqrt{n}} + A^{-1}V$. The trace of its square is $r^2 + |V|_A^2$.
 
-*Part 2.* A factor of a product is totally geodesic, closed here, and $s_P$ takes $\mathcal{P}_n^1$ to itself for $\det P = 1$. So $\mathcal{P}_n^1$ is a symmetric space. It is diffeomorphic to $\{V \in \operatorname{Sym}(n) : \operatorname{tr} V = 0\}$ by $\log$, so it is a Hadamard manifold. Each $g \in \mathrm{SL}(n, \mathbb{R})$ is $(gg^{\mathsf{T}})^{1/2}k$ with $k \in \mathrm{SO}(n)$. So this group is connected, and the proof of @thm:rsym-spd gives the pair with $\mathfrak{p} = \{X \in \operatorname{Sym}(n) : \operatorname{tr} X = 0\}$. Since $K \le 0$, $\operatorname{Ric}(X, X) = 0$ holds only if $[X, Y] = 0$ for all $Y \in \mathfrak{p}$. Then $X$ is a multiple of $1$ with trace $0$, so $X = 0$. Hence $\operatorname{Ric} < 0$.
+*Part 2.* A factor of a product is totally geodesic, closed here, and $s_P$ takes $\mathcal{P}_n^1$ to itself for $\det P = 1$. So $\mathcal{P}_n^1$ is a symmetric space. It is diffeomorphic to $\{V \in \operatorname{Sym}(n) : \operatorname{tr} V = 0\}$ by $\log$, so it is a Hadamard manifold. Each $g \in \mathrm{SL}(n, \mathbb{R})$ is $(gg^{\mathsf{T}})^{1/2}k$ with $k \in \mathrm{SO}(n)$. So this group is connected, and the proof of @thm:rsym-spd gives the pair with $\mathfrak{p} = \{X \in \operatorname{Sym}(n) : \operatorname{tr} X = 0\}$. Since no sectional curvature is positive, $\operatorname{Ric}(X, X) = 0$ holds only if $[X, Y] = 0$ for all $Y \in \mathfrak{p}$. Then $X$ is a multiple of $1$ with trace $0$, so $X = 0$. Hence $\operatorname{Ric} < 0$.
 :::
 
 ::: example ex:rsym-spd2 (Two by two)
-In $\mathcal{P}_2^1$ at the point $1$ let $V = \frac{1}{\sqrt{2}}\operatorname{diag}(1, -1)$ and $W = \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. They are orthonormal, since $\operatorname{tr} V^2 = \operatorname{tr} W^2 = 1$. The square of $[V, W] = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ has the trace $-2$. So $K = -\frac{1}{2}$, and $\mathcal{P}_2^1$ is the hyperbolic plane with all lengths multiplied by $\sqrt{2}$.
+In $\mathcal{P}_2^1$ at the point $1$ let $V = \frac{1}{\sqrt{2}}\operatorname{diag}(1, -1)$ and $W = \frac{1}{\sqrt{2}}\begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$. They are orthonormal, since $\operatorname{tr} V^2 = \operatorname{tr} W^2 = 1$. The square of $[V, W] = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ has the trace $-2$. So $K(V, W) = -\frac{1}{2}$, and $\mathcal{P}_2^1$ is the hyperbolic plane with all lengths multiplied by $\sqrt{2}$.
 
 The distances agree. The matrix $g = \operatorname{diag}(e^{1/2}, e^{-1/2})$ moves $i$ to $ei$, by the distance $1$ in $\mathbb{H}^2$. In $\mathcal{P}_2^1$ it moves $1$ to $\operatorname{diag}(e, \frac{1}{e})$, by the distance $\sqrt{1 + 1} = \sqrt{2}$.
 :::

@@ -27,27 +27,27 @@ A symmetric space is of *compact type* if $\operatorname{Ric}$ is positive defin
 ::: theorem thm:rsym-types (The sign of the curvature)
 Let $(G, K)$ be an effective symmetric pair, and let $M = G/K$ have a metric that $G$ keeps.
 
-1. If $M$ is of compact type, then $K \ge 0$, $M$ is compact, and $\pi_1(M)$ is finite.
-2. If $M$ is of noncompact type, then $K \le 0$, and $\exp_o \colon T_oM \to M$ is a diffeomorphism. So $M$ is a Hadamard manifold.
+1. If $M$ is of compact type, then all sectional curvatures are $\ge 0$, $M$ is compact, and $\pi_1(M)$ is finite.
+2. If $M$ is of noncompact type, then all sectional curvatures are $\le 0$, and $\exp_o \colon T_oM \to M$ is a diffeomorphism. So $M$ is a Hadamard manifold.
 
-In both cases the plane of $X, Y \in \mathfrak{p}$ has $K = 0$ exactly if $[X, Y] = 0$.
+In both cases the plane of $X, Y \in \mathfrak{p}$ has curvature $0$ exactly if $[X, Y] = 0$.
 :::
 
 *Plan:* split $\mathfrak{p}$ into parts on which the metric is a multiple of $B$, and show that these parts commute.
 
 ::: proof
-*The sign of $K$.* Let $B(X, Y) = \langle AX, Y \rangle$ on $\mathfrak{p}$ with a symmetric map $A$. By @eq:rsym-ricci the eigenvalues $\lambda_1, \lambda_2, \dots$ of $A$ are all negative for the compact type and all positive for the noncompact type. Let $\mathfrak{p}_i$ be the eigenspaces. For $U \in \mathfrak{k}$ the map $\operatorname{ad} U$ on $\mathfrak{p}$ is skew for the metric and for $B$. So it commutes with $A$ and keeps each $\mathfrak{p}_i$. Let $X \in \mathfrak{p}_i$ and $Y \in \mathfrak{p}_j$ with $i \ne j$, and $U = [X, Y]$. Then $B(U, U) = B(X, [Y, U]) = 0$, because $[Y, U] \in \mathfrak{p}_j$ is orthogonal to $\mathfrak{p}_i$ for $B$. So $U = 0$ by @lem:rsym-killing.
+*The sign of the curvature.* Let $B(X, Y) = \langle AX, Y \rangle$ on $\mathfrak{p}$ with a symmetric map $A$. By @eq:rsym-ricci the eigenvalues $\lambda_1, \lambda_2, \dots$ of $A$ are all negative for the compact type and all positive for the noncompact type. Let $\mathfrak{p}_i$ be the eigenspaces. For $U \in \mathfrak{k}$ the map $\operatorname{ad} U$ on $\mathfrak{p}$ is skew for the metric and for $B$. So it commutes with $A$ and keeps each $\mathfrak{p}_i$. Let $X \in \mathfrak{p}_i$ and $Y \in \mathfrak{p}_j$ with $i \ne j$, and $U = [X, Y]$. Then $B(U, U) = B(X, [Y, U]) = 0$, because $[Y, U] \in \mathfrak{p}_j$ is orthogonal to $\mathfrak{p}_i$ for $B$. So $U = 0$ by @lem:rsym-killing.
 
 Now let $X = \sum X_i$ and $Y = \sum Y_i$ with $X_i, Y_i \in \mathfrak{p}_i$, and $U_i = [X_i, Y_i]$. Then $[X, Y] = \sum U_i$, and $[U_i, Y_j] = 0$ for $i \ne j$ by the identity of Jacobi. So
 $$ \langle R(X, Y)Y, X \rangle = -\sum_i \langle [U_i, Y_i], X_i \rangle = -\sum_i \frac{B([U_i, Y_i], X_i)}{\lambda_i} = \sum_i \frac{B(U_i, U_i)}{\lambda_i} . $$ {#eq:rsym-norm}
-Since $B(U_i, U_i) \le 0$, this is $\ge 0$ for the compact type and $\le 0$ for the noncompact type. It is $0$ only if all $U_i$ are $0$. For $i \ne j$ we have $B(U_i, U_j) = B(X_i, [Y_i, U_j]) = 0$. So $\sum U_i = 0$ also gives $U_i = 0$ for all $i$.
+Since $B(U_i, U_i) \le 0$, this is $\ge 0$ for the compact type and $\le 0$ for the noncompact type. It is $0$ only if all $U_i$ are $0$, and then $[X, Y] = 0$. Conversely, $[X, Y] = 0$ gives curvature $0$ by @eq:rsym-curvature.
 
 *Part 1.* The space is homogeneous, so $\operatorname{Ric} \ge c > 0$ with one constant $c$. By @thm:svar-bonnet-myers $M$ is compact, and by @cor:svar-finite-group $\pi_1(M)$ is finite.
 
 *Part 2.* By @thm:chad-cartan-hadamard $\exp_o$ is a covering. So it is enough that $\exp_o(X) = o$ gives $X = 0$. We have $\exp_o(X) = \exp(X)o$, so $k = \exp X \in K$ and $\sigma(k) = k$. This means $\exp(-X) = \exp(X)$, so $\exp(2X) = e$ and $e^{2\operatorname{ad} X} = 1$. The form $-B(U, \theta V)$ is an inner product on $\mathfrak{g}$, since $B$ is negative on $\mathfrak{k}$ and positive on $\mathfrak{p}$. For it $\operatorname{ad} X$ is symmetric, since @eq:rsym-invariant gives $-B([X, U], \theta V) = B(U, [X, \theta V]) = -B(U, \theta[X, V])$. A symmetric map with $e^{2\operatorname{ad} X} = 1$ is $0$. So $B(X, X) = 0$ and $X = 0$.
 :::
 
-If the metric is $\langle \, , \rangle = \mp B$ on $\mathfrak{p}$, @eq:rsym-norm says that $K = \pm |[X, Y]|^2$ for orthonormal $X, Y$, with the norm of $-B$ on $\mathfrak{k}$.
+If the metric is $\langle \, , \rangle = \mp B$ on $\mathfrak{p}$, @eq:rsym-norm says that $K(X, Y) = \pm |[X, Y]|^2$ for orthonormal $X, Y$, with the norm of $-B$ on $\mathfrak{k}$.
 
 ## The dual pair
 
@@ -59,7 +59,7 @@ Symmetric pairs $(G, K)$ and $(G^*, K^*)$ are *dual* if there is an isomorphism 
 
 ::: proposition prop:rsym-dual (Curvature of the dual)
 Let $(G, K)$ and $(G^*, K^*)$ be dual with $K^*$ connected. Carry the inner product of $\mathfrak{p}$ to $\mathfrak{p}^* = i\mathfrak{p}$ by $X \mapsto iX$. This gives a metric on $G^*/K^*$ that $G^*$ keeps, and
-$$ R^*(iX, iY)iZ = -i \, R(X, Y)Z , \qquad K^*(iX, iY) = -K(X, Y) . $$
+$$ R^*(iX, iY)iZ = -i \, R(X, Y)Z , \qquad \langle R^*(iX, iY)iY, iX \rangle = -\langle R(X, Y)Y, X \rangle . $$
 So duality exchanges the compact and the noncompact type.
 :::
 

@@ -74,7 +74,7 @@ Let $M$ be compact and locally symmetric with $K < 0$ and $\dim M \ge 2$. Show t
 :::
 
 ::: exercise exr:rsym-newton {level=2 compute=true}
-Take ten random positive definite $3 \times 3$ matrices, and compute their centre of mass with steps of Newton. The Hessian of $\frac{1}{2}d(\cdot, A)^2$ at $X$ multiplies the entry $(a, b)$ of $S$ in an eigenbasis of $L = \log(X^{-1/2}AX^{-1/2})$ by $\kappa\coth\kappa$, where $\kappa = \frac{1}{2}|\mu_a - \mu_b|$ for the eigenvalues $\mu_a, \mu_b$ of $L$. Compare the number of steps with @alg:rsym-mean, and check the invariance under $A \mapsto CAC^{\mathsf{T}}$.
+Take ten random positive definite $3 \times 3$ matrices, and compute their centre of mass with steps of Newton. The Hessian of $\frac{1}{2}d(\cdot, A)^2$ at $X$ multiplies the entry $(a, b)$ of $S$ in an eigenbasis of $L = \log(X^{-1/2}AX^{-1/2})$ by $\kappa\coth\kappa$, where $\kappa = \frac{1}{2}|\mu_a - \mu_b|$ for the eigenvalues $\mu_a, \mu_b$ of $L$ (the factor is $1$ for $\kappa = 0$). Compare the number of steps with @alg:rsym-mean, and check the invariance under $A \mapsto CAC^{\mathsf{T}}$.
 :::
 
 ::: exercise exr:rsym-lean {level=2 lean=true}

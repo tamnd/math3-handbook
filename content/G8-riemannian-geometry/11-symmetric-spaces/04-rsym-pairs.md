@@ -12,7 +12,7 @@ Then $(G, K)$ with $\sigma$ is a **symmetric pair**.
 
 Let $\mathfrak{g}$ be the Lie algebra of $G$, and $\theta = d\sigma_e$. Then $\theta^2 = 1$, and $\theta$ keeps the bracket (@thm:lgp-homomorphism). Let
 $$ \mathfrak{k} = \{X \in \mathfrak{g} : \theta X = X\} , \qquad \mathfrak{p} = \{X \in \mathfrak{g} : \theta X = -X\} , \qquad \mathfrak{g} = \mathfrak{k} \oplus \mathfrak{p} . $$
-For $X \in \mathfrak{k}$ we have $\sigma(\exp tX) = \exp(t\theta X) = \exp tX$, so $\exp tX \in (G^\sigma)_0 \subseteq K$. So $\mathfrak{k}$ is the Lie algebra of $K$. The signs of $\theta$ give the table of @fig:rsym-pairs:
+For $X \in \mathfrak{k}$ we have $\sigma(\exp tX) = \exp(t\theta X) = \exp tX$, so $\exp tX \in (G^\sigma)_0 \subseteq K$. On $K$ we have $\sigma = \mathrm{id}$, so $\mathfrak{k}$ is the whole Lie algebra of $K$. The signs of $\theta$ give the table of @fig:rsym-pairs:
 $$ [\mathfrak{k}, \mathfrak{k}] \subseteq \mathfrak{k} , \qquad [\mathfrak{k}, \mathfrak{p}] \subseteq \mathfrak{p} , \qquad [\mathfrak{p}, \mathfrak{p}] \subseteq \mathfrak{k} . $$ {#eq:rsym-brackets}
 Let $\mathrm{Ad}(g) = d(x \mapsto gxg^{-1})_e$. For $k \in K$ we have $\sigma(kgk^{-1}) = k\sigma(g)k^{-1}$, so $\mathrm{Ad}(k)$ commutes with $\theta$ and maps $\mathfrak{p}$ to itself.
 

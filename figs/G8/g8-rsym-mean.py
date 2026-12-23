@@ -36,8 +36,8 @@ AREA2 = math.sqrt(np.linalg.det(ARITH))
 assert abs(AREA - GEO) < 1e-12 and abs(AREA - 0.884) < 5e-4 and abs(AREA2 - 1.327) < 5e-4
 assert abs(C - np.array([[0.966216, 0.265062], [0.265062, 0.880919]])).max() < 1e-6
 print("centre of mass", C.tolist(), "areas / pi", AREA, AREA2)
-ALT = ("Two panels with the same five thin ellipses around one centre. A thick ellipse on the left is small and almost a circle. The "
-       "one on the right is larger and longer.")
+ALT = ("Two panels with the same five ellipses in thin lines around one centre. A thick ellipse on the left is smaller and rounder. "
+       "The one on the right is larger and longer.")
 
 
 @figure("g8-rsym-mean", size=(FULL, 2.5), panels=2, share=True, alt=ALT)

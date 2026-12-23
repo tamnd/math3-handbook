@@ -125,7 +125,7 @@ By @eq:rsym-curvature $R(Y, X)X = -[[Y, X], X] = -(\operatorname{ad} X)^2 Y$. Th
 
 In an eigenbasis $e_1, \dots, e_n$ of $\mathfrak{p}$ the solutions with $j(0) = 0$ are sums of $\sin(\lambda t)e_j$ for the eigenvalue $-\lambda^2$, of $te_j$ for $0$, and of $\sinh(\mu t)e_j$ for $\mu^2 > 0$. Only the first kind has zeros with $t > 0$, at $t = \frac{\pi m}{\lambda}$. The multiplicity of $\gamma(t)$ is the number of the $e_j$ with an eigenvalue $-\lambda^2 < 0$ and $\lambda t \in \pi\mathbb{Z}$.
 
-For $S^n$ the eigenvalue $-1$ has multiplicity $n - 1$, and the conjugate points are at $\pi m$. For $\mathbb{C}P^n$ and $X = X_w$ the last solution gives the eigenvalue $-4$ on $iw$ and $-1$ on the $2n - 2$ directions with $v^*w = 0$. So the multiplicity is $1$ at $\frac{\pi}{2}, \frac{3\pi}{2}, \dots$ and $2n - 1$ at $\pi, 2\pi, \dots$. For the noncompact type $K \le 0$ gives no negative eigenvalue and no conjugate point.
+For $S^n$ the eigenvalue $-1$ has multiplicity $n - 1$, and the conjugate points are at $\pi m$. For $\mathbb{C}P^n$ and $X = X_w$ the last solution gives the eigenvalue $-4$ on $iw$ and $-1$ on the $2n - 2$ directions with $v^*w = 0$. So the multiplicity is $1$ at $\frac{\pi}{2}, \frac{3\pi}{2}, \dots$ and $2n - 1$ at $\pi, 2\pi, \dots$. For the noncompact type the curvature is $\le 0$ gives no negative eigenvalue and no conjugate point.
 :::
 
 ::: solution exr:rsym-polar
@@ -165,13 +165,13 @@ We state the list without a proof. Up to scale $\tilde{M}$ is $\mathbb{H}^n$, or
 :::
 
 ::: solution exr:rsym-newton
-At $X$ let $L_i = \log(X^{-1/2}A_iX^{-1/2}) = U_i\operatorname{diag}(\mu)U_i^{\mathsf{T}}$. Minus the gradient is $S = \sum w_iL_i$. Along the geodesic to $A_i$ the curvature is $-\kappa^2$ times the square of its length in the direction of the entry $(a, b)$, by @exr:rsym-sl3. So the Jacobi fields are multiples of $\sinh$, and this gives the factor $\kappa\coth\kappa$. A step of Newton solves the linear equations $\sum w_iU_i(m_i \circ (U_i^{\mathsf{T}}DU_i))U_i^{\mathsf{T}} = S$ for a symmetric $D$. Here $m_i$ is the matrix of the factors, and $\circ$ is the product entry by entry. Then it replaces $X$ by $X^{1/2}e^DX^{1/2}$.
+At $X$ let $L_i = \log(X^{-1/2}A_iX^{-1/2}) = U_i\operatorname{diag}(\mu)U_i^{\mathsf{T}}$. Minus the gradient is $S = \sum w_iL_i$. Along the geodesic to $A_i$ the curvature in the direction of the entry $(a, b)$, times the square of the length, is $-\kappa^2$, by @exr:rsym-sl3. So the Jacobi fields are multiples of $\sinh$, and this gives the factor $\kappa\coth\kappa$. A step of Newton solves the linear equations $\sum w_iU_i(m_i \circ (U_i^{\mathsf{T}}DU_i))U_i^{\mathsf{T}} = S$ for a symmetric $D$. Here $m_i$ is the matrix of the factors, and $\circ$ is the product entry by entry. Then it replaces $X$ by $X^{1/2}e^DX^{1/2}$.
 
 The function `Newton` in `examples/G8/symmetric` does this. For ten random matrices and the start $A_1$ the lengths of the gradient are as follows.
 
 | Step | $0$ | $1$ | $2$ | $3$ | $4$ |
 | --- | --- | --- | --- | --- | --- |
-| Newton | $3.43$ | $0.399$ | $1.5 \cdot 10^{-3}$ | $2.7 \cdot 10^{-8}$ | $< 10^{-14}$ |
+| Newton | $3.43$ | $0.399$ | $1.5 \cdot 10^{-3}$ | $2.8 \cdot 10^{-8}$ | $< 10^{-14}$ |
 | @alg:rsym-mean | $3.43$ | $0.951$ | $0.549$ | $0.332$ | $0.210$ |
 
 So Newton needs $4$ steps for the error $10^{-12}$, and @alg:rsym-mean needs $68$. The means of the matrices $CA_iC^{\mathsf{T}}$ and $CXC^{\mathsf{T}}$ agree to $10^{-9}$, as part 3 of @prop:rsym-mean says.
