@@ -22,7 +22,7 @@ The primitive prime divisors $p$ of $2^n - 1$ for $2 \leq n \leq 24$, plotted as
 
 ## A proof for $a \geq 3$
 
-We prove the case $b = 1$ and $a \geq 3$ with the cyclotomic polynomials of @def:cheb-cyclotomic. The primitive prime divisors of $a^n - 1$ divide $\Phi_n(a)$: $x^n - 1$ is the product of the $\Phi_k(x)$ for the divisors $k$ of $n$, and for a proper divisor $k$ the number $\Phi_k(a)$ divides $a^k - 1$, which a primitive prime divisor does not divide. By @prop:cheb-cyclotomic-divisors, a prime factor $q$ of $\Phi_n(a)$ with $q \nmid n$ is primitive. The other prime factors are few.
+We prove the case $b = 1$ and $a \geq 3$ with the cyclotomic polynomials of @def:cheb-cyclotomic. The primitive prime divisors of $a^n - 1$ divide $\Phi_n(a)$. Indeed $x^n - 1$ is the product of the $\Phi_k(x)$ for the divisors $k$ of $n$. For a proper divisor $k$ the number $\Phi_k(a)$ divides $a^k - 1$, which a primitive prime divisor does not divide. By @prop:cheb-cyclotomic-divisors, a prime factor $q$ of $\Phi_n(a)$ with $q \nmid n$ is primitive. The other prime factors are few.
 
 ::: proposition prop:oly-zsigmondy-weak (The prime factors of $\Phi_n(a)$ that are not primitive)
 Let $a \geq 2$ and $n \geq 3$, and let $q$ be a prime factor of $\Phi_n(a)$ that is not a primitive prime divisor of $a^n - 1$. Then $q$ is the largest prime factor of $n$, and $q^2 \nmid \Phi_n(a)$. If $a \geq 3$, then $a^n - 1$ has a primitive prime divisor.
