@@ -15,6 +15,11 @@ ALT = ("A tree with the root at the top. Below it are the four classes 1, 2, 3, 
        + "; ".join(", ".join(map(str, PATH[a])) for a in PATH) + ". The last number of each path is modulo 125.")
 
 
+def place(s, i):
+    """The place of the class with the digit s, with more room around the marked digit i."""
+    return 0.85 * s + (0.35 if s == i else 0.7 if s > i else 0.0)
+
+
 @figure("t5-lcdv-teichmuller", size=(FULL, 2.35), aspect="auto", alt=ALT)
 def plot(c):
     c.view(-1.5, 27.1, -3.75, 0.6)
@@ -22,21 +27,21 @@ def plot(c):
     nodes = []
     for k, a in enumerate(PATH):
         x0 = 6.2 * k
-        p1 = (x0 + 2.0, -1.0)
+        p1 = (x0 + 2.05, -1.0)
         i, j = PATH[a][1] // 5, PATH[a][2] // 25
-        p2, p3 = (x0 + i, -2.15), (x0 + j, -3.35)
+        p2, p3 = (x0 + place(i, i), -2.15), (x0 + place(j, j), -3.35)
         for s in range(5):
             if s != i:
-                c.segment(p1, (x0 + s, -2.15), color="muted", width=0.6)
-                c.point((x0 + s, -2.15), color="muted", r=1.5)
+                c.segment(p1, (x0 + place(s, i), -2.15), color="muted", width=0.6)
+                c.point((x0 + place(s, i), -2.15), color="muted", r=1.5)
             if s != j:
-                c.segment(p2, (x0 + s, -3.35), color="muted", width=0.6)
-                c.point((x0 + s, -3.35), color="muted", r=1.5)
+                c.segment(p2, (x0 + place(s, j), -3.35), color="muted", width=0.6)
+                c.point((x0 + place(s, j), -3.35), color="muted", r=1.5)
         for p, q in ((top, p1), (p1, p2), (p2, p3)):
             c.segment(p, q, color="accent", width=1.6)
         nodes += [(p1, PATH[a][0]), (p2, PATH[a][1]), (p3, PATH[a][2])]
     for (x, y), r in nodes:
-        w = 0.42 + 0.2 * len(str(r))
+        w = 0.4 + 0.18 * len(str(r))
         c.rounded_rect(x - w, y - 0.25, x + w, y + 0.25, 0.12, color="accent", width=0.8, fill=tint("accent", 0.78))
         c.label((x, y), str(r), pos="center", size="footnotesize")
     c.label((top[0], top[1] + 0.05), r"\mathbb{Z}_5^\times", pos="above", size="footnotesize")
