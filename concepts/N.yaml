@@ -11691,6 +11691,57 @@
   home: N12/03-bounded-spectral-theorem/06-spbd-types
   prerequisites: [spectral-measure, lebesgue-decomposition, singular-continuous-measure]
   mathlib: none
+# unbounded-spectral-theorem generalizes compact-spectral-theorem (N7) and bounded-spectral-theorem (N12, Chapter 3); the schema has no generalizes field, so both are prerequisites.
+- id: unbounded-spectral-theorem
+  term:
+    en: spectral theorem for unbounded self-adjoint operators
+    vi: định lý phổ cho toán tử tự liên hợp không bị chặn
+  forms:
+    en: [spectral theorem for self-adjoint operators]
+    vi: [định lý phổ cho toán tử tự liên hợp]
+  home: N12/04-unbounded-spectral-theorem/03-spub-theorem
+  prerequisites: [bounded-spectral-theorem, compact-spectral-theorem, self-adjoint-operator, cayley-transform-symmetric, projection-valued-measure, unbounded-operator]
+  mathlib: none
+- id: functional-calculus-self-adjoint
+  term:
+    en: functional calculus of a self-adjoint operator
+    vi: phép tính hàm của toán tử tự liên hợp
+  forms:
+    en: [functional calculus of self-adjoint operators]
+    vi: [phép tính hàm của các toán tử tự liên hợp]
+  home: N12/04-unbounded-spectral-theorem/04-spub-multiplication
+  prerequisites: [unbounded-spectral-theorem, borel-functional-calculus, borel-measurable-function]
+  mathlib: none
+- id: strongly-commuting-operators
+  term:
+    en: strongly commuting operators
+    vi: các toán tử giao hoán mạnh
+  forms:
+    en: [commute strongly, strongly commuting]
+    vi: [giao hoán mạnh]
+  home: N12/04-unbounded-spectral-theorem/05-spub-commuting
+  prerequisites: [unbounded-spectral-theorem, projection-valued-measure]
+  mathlib: none
+- id: joint-spectral-measure
+  term:
+    en: joint spectral measure
+    vi: độ đo phổ đồng thời
+  forms:
+    en: [joint spectral measures, joint projection-valued measure]
+    vi: [các độ đo phổ đồng thời, độ đo giá trị phép chiếu đồng thời]
+  home: N12/04-unbounded-spectral-theorem/05-spub-commuting
+  prerequisites: [strongly-commuting-operators, projection-valued-measure]
+  mathlib: none
+- id: compact-resolvent
+  term:
+    en: compact resolvent
+    vi: giải thức compact
+  forms:
+    en: [compact resolvents]
+    vi: [các giải thức compact]
+  home: N12/04-unbounded-spectral-theorem/07-spub-compact-resolvent
+  prerequisites: [compact-operator, resolvent-set, unbounded-spectral-theorem, compact-spectral-theorem]
+  mathlib: none
 - id: h1-atom
   term:
     en: $H^1$ atom

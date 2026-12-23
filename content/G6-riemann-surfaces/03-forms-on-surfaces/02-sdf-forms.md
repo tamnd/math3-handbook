@@ -17,7 +17,7 @@ Let $w$ be another chart. On the overlap $w$ is a holomorphic function of $z$, w
 $$ dw = w' \, dz , \qquad d\bar{w} = \overline{w'} \, d\bar{z} , \qquad dw \wedge d\bar{w} = |w'|^2 \, dz \wedge d\bar{z} . $$ {#eq:sdf-chart-change}
 So a multiple of $dz$ is a multiple of $dw$, and a multiple of $d\bar{z}$ is a multiple of $d\bar{w}$.
 
-::: definition def:sdf-type (Type of a 1-form)
+::: definition def:sdf-type (Type of a 1-form) {lean="none: Mathlib has no differential forms on a manifold, so it has no forms of type (1, 0) and (0, 1)"}
 A $1$-form $\omega$ on $X$ is a **form of type (1, 0)** if in each chart it is $f \, dz$ with a smooth function $f$. It is a **form of type (0, 1)** if in each chart it is $f \, d\bar{z}$. We also say that $\omega$ has type $(1, 0)$ or $(0, 1)$. By @eq:sdf-chart-change it is enough to check the charts of one atlas.
 :::
 
@@ -34,7 +34,7 @@ The real covector $\alpha = 1.2 \, dx + 0.8 \, dy$ and its two parts, as maps fr
 Let $f$ be a smooth function on $X$. The two parts of $df$ are, in a chart, given by the [[wirtinger-derivatives]] (@def:hol-wirtinger): with $P = f_x$ and $Q = f_y$, @eq:sdf-type-split reads
 $$ df = \frac{\partial f}{\partial z} \, dz + \frac{\partial f}{\partial \bar{z}} \, d\bar{z} . $$ {#eq:sdf-df-split}
 
-::: definition def:sdf-dolbeault (The operators $\partial$ and $\bar{\partial}$)
+::: definition def:sdf-dolbeault (The operators $\partial$ and $\bar{\partial}$) {lean="none: Mathlib has no differential forms on a manifold and no exterior derivative of such forms"}
 For a function $f$ on $X$, $\partial f$ is the part of type $(1, 0)$ of $df$, and $\bar{\partial} f$ is the part of type $(0, 1)$. For a $1$-form $\omega$, put
 $$ \partial \omega = d(\omega^{0,1}) , \qquad \bar{\partial} \omega = d(\omega^{1,0}) . $$ {#eq:sdf-dolbeault}
 The operator $\bar{\partial}$ is the **Dolbeault operator** of $X$.
@@ -44,7 +44,7 @@ So $d = \partial + \bar{\partial}$ on functions and on $1$-forms. In a chart, le
 $$ \partial \bar{\partial} f = \frac{\partial^2 f}{\partial z \, \partial \bar{z}} \, dz \wedge d\bar{z} = - \frac{i}{2} \Big( \frac{\partial^2 f}{\partial x^2} + \frac{\partial^2 f}{\partial y^2} \Big) \, dx \wedge dy , $$ {#eq:sdf-laplace}
 because $4 \, \partial^2 f/\partial z \, \partial \bar{z}$ is the Laplacian $\Delta f = f_{xx} + f_{yy}$. The function $\Delta f$ depends on the chart, but the form $\partial \bar{\partial} f$ does not. So one can speak of harmonic functions on a Riemann surface.
 
-::: proposition prop:sdf-holomorphic-dbar (Holomorphic functions)
+::: proposition prop:sdf-holomorphic-dbar (Holomorphic functions) {lean="none: the statement uses the Dolbeault operators on forms on a surface, which Mathlib does not have"}
 Let $f$ be a smooth function on a Riemann surface $X$. Then $f$ is holomorphic if and only if $\bar{\partial} f = 0$, and in that case $df = \partial f$.
 :::
 

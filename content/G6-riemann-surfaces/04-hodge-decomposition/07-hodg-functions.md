@@ -6,7 +6,7 @@ A meromorphic differential is $df$ for a meromorphic function $f$ when all its p
 
 ## Counting parameters
 
-::: theorem thm:hodg-functions-exist (Existence of meromorphic functions)
+::: theorem thm:hodg-functions-exist (Existence of meromorphic functions) {lean="none: the proof needs differentials with given singularities and the count of harmonic differentials by the genus, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface of genus $g$, let $p_1, \dots, p_k$ be distinct points of $X$, and let $n_1, \dots, n_k \ge 1$. Let $V$ be the space of the meromorphic functions on $X$ that are holomorphic off $p_1, \dots, p_k$ and have at each $p_i$ a pole of order at most $n_i$ or no pole. Then
 
 $$ \dim_{\mathbb{C}} V \ge n_1 + \dots + n_k + 1 - g . $$ {#eq:hodg-riemann-inequality}
@@ -34,7 +34,7 @@ Several results of Chapters 2 and 3, such as @thm:sdf-degree, were stated for co
 
 ## Points and charts
 
-::: proposition prop:hodg-separate (Functions separate points and give charts)
+::: proposition prop:hodg-separate (Functions separate points and give charts) {lean="none: the proof needs differentials with given singularities on a surface, which Mathlib does not have"}
 Let $X$ be a compact Riemann surface.
 
 1. For $p \ne q$ in $X$ there is a meromorphic function $f$ on $X$ with $f(p) \ne f(q)$ in $\mathbb{P}^1$.
@@ -56,7 +56,7 @@ Let $u$ be a smooth real function on $\bar{\mathbb{D}}$, that is, the restrictio
 
 The energy does not change under a biholomorphic change of coordinates, since $\star$ does not. The number $E(u)$ is not to be confused with the space $E$.
 
-::: proposition prop:hodg-dirichlet-principle (Dirichlet's principle in the disc)
+::: proposition prop:hodg-dirichlet-principle (Dirichlet's principle in the disc) {lean="none: the proof needs the formula of Green on the disc, and Mathlib has the divergence theorem only on rectangular boxes"}
 Let $g$ be a smooth real function on the unit circle, and let $u$ be the solution of the Dirichlet problem in $\mathbb{D}$ with the boundary values $g$. If $u$ is smooth on $\bar{\mathbb{D}}$ in the sense of @def:hodg-energy, then for each smooth real $v$ on $\bar{\mathbb{D}}$ with $v = g$ on the circle
 
 $$ E(v) = E(u) + E(v - u) \ge E(u) , $$ {#eq:hodg-dirichlet-principle}
@@ -84,7 +84,7 @@ The energy of functions on the disc with the boundary values $\cos 2 \theta$. (a
 
 The projection theorem is the same principle on a surface: $h$ in @thm:hodg-decomposition is $\omega - df$ of least norm when $\omega$ is closed. On a grid the least energy is attained for an easy reason, since only finitely many numbers are unknown.
 
-::: algorithm alg:hodg-relax (The discrete Dirichlet problem by averaging)
+::: algorithm alg:hodg-relax (The discrete Dirichlet problem by averaging) {lean="none: the proof that the averaging converges needs a discrete maximum principle and a contraction bound, which Mathlib does not have"}
 Input: values at the boundary points of a grid of squares, and a tolerance. Output: a function on the grid whose value at each inner point is close to the mean of its four neighbours.
 
 1. Start with the value $0$ at each inner point.
