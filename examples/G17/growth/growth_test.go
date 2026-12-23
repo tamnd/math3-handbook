@@ -46,7 +46,7 @@ func TestTables(t *testing.T) {
 	t.Log("Grigorchuk", Balls(grig))
 }
 
-// TestHeisenberg has ex:grow-heisenberg-numbers: the balls up to n = 24.
+// TestHeisenberg checks prop:grow-heisenberg: the balls up to n = 24.
 func TestHeisenberg(t *testing.T) {
 	b := Balls(Spheres(Vec{}, Two, Heisenberg, 24))
 	for n := 12; n <= 24; n++ {

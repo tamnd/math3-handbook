@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Švarc in 1955 and Milnor in 1968 studied the growth of fundamental groups, for questions on curvature [@svarc1955; @milnor1968]. In the same year Milnor and Wolf treated solvable groups [@milnor1968b; @wolf1968]. Bass and Guivarc'h found the degree for nilpotent groups [@bass1972; @guivarch1973]. Grigorchuk answered Milnor's question on the growth between in 1983 [@grigorchuk1985; @grigorchuk2014, Section 3]. @lem:grow-kronecker goes back to Kronecker [@kronecker1857].
+Švarc in 1955 and Milnor in 1968 studied the growth of fundamental groups, for questions on volume and curvature [@svarc1955; @milnor1968]. In the same year Milnor and Wolf treated solvable groups [@milnor1968b; @wolf1968]. Bass and Guivarc'h found the degree for nilpotent groups [@bass1972; @guivarch1973]. Grigorchuk answered Milnor's question on the growth between in 1983 [@grigorchuk1985; @grigorchuk2014, Section 3]. @lem:grow-kronecker goes back to Kronecker [@kronecker1857].
 
 Gromov proved his theorem in 1981 [@gromov1981b]. His proof takes a limit of the spaces $(G, \frac1n d)$, as in Section 2.7. Polynomial growth makes this limit a space of finite dimension. A theorem on the group of isometries of such a space then gives the action by matrices that we found with harmonic functions. Van den Dries and Wilkie simplified the construction of the limit with ultrafilters [@vandendrieswilkie1984]. In 2010 Kleiner gave the proof by harmonic functions [@kleiner2010], with ideas of Colding and Minicozzi on harmonic functions on manifolds. Shalom and Tao made it finite [@shalomtao2010].
 

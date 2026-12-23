@@ -149,6 +149,8 @@ Let $s(j)$ be the number of elements of length $j$.
 *The subgroup.* Each part of $\xi$ is a shortest word, so $|v^i| = il$ for $i \geq 1$. So $v$ has infinite order. Let $Z = \langle v \rangle$, and let $m$ be the number of cosets $Zg$, or $m = \infty$. The graph with the cosets as vertices and the edges from $Zg$ to $Zgs$ is connected. So there is a coset for each distance from $Z$ up to the largest one, and at least $\min(m, \lfloor \frac{n}{2} \rfloor + 1)$ cosets have a distance of at most $\frac{n}{2}$. In each of them take an element $g$ with $|g| \leq \frac{n}{2}$. The elements $v^ig$ with $|i| \, l \leq \frac{n}{2}$ are different for different $i$ and cosets, and they lie in $B(n)$. The number of these $i$ is $2 \lfloor \frac{n}{2l} \rfloor + 1 \geq \frac{n}{2l} \geq \frac{n}{4C}$. So
 $$ \frac{n}{4C} \cdot \min \Big( m, \Big\lfloor \frac{n}{2} \Big\rfloor + 1 \Big) \leq b(n) \leq Cn , $$
 and the minimum is at most $4C^2$. Since $\lfloor \frac{n}{2} \rfloor + 1 > \frac{n}{2} \geq 4C^2$, the minimum is $m$. So $m \leq 4C^2$.
+
+*Remark.* The source [@wilkievandendries1984] has a condition on one sphere and another bound for the index.
 :::
 
 ::: solution exr:grow-harmonic-dimension

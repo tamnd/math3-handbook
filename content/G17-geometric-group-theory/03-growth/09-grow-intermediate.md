@@ -86,7 +86,7 @@ Let $\beta(n) = b(n)/K$. Then $\beta(Kn) \geq \beta(n)^2$. Since $\mathfrak{G}$ 
 By @thm:grow-milnor-wolf a group of intermediate growth is not virtually solvable. @fig:grow-grigorchuk compares $\mathfrak{G}$ with two other groups.
 
 ::: figure fig:grow-grigorchuk {fig=g17-grow-grigorchuk width=1.0}
-The numbers $\log_2 b(n)$ for $1 \leq n \leq 16$. (a) Over $\log_2 n$ a power is a line. The dots of $\mathfrak{G}$ and $L_2$ bend upwards. (b) Over $n$ an exponential function is a line. The dots of $L_2$ go to a line with the slope $\log_2 \varphi = 0.694$, and the steps of $\mathfrak{G}$ become smaller.
+The numbers $\log_2 b(n)$ for $1 \leq n \leq 16$. (a) Over $\log_2 n$ a power is a line. The dots of $\mathfrak{G}$ and $L_2$ bend upwards. (b) Over $n$ an exponential function is a line. The dots of $L_2$ go to a line with the slope $\log_2 \varphi = 0.694$, and the steps of $\mathfrak{G}$ become smaller on the whole.
 :::
 
 ## The word problem
@@ -123,7 +123,7 @@ Four results are beyond this chapter, and we state them without proof.
 - *The exponent of $\mathfrak{G}$.* Let $\lambda_0$ be the positive root of $X^3 - X^2 - 2X - 4$. Then $\frac{\log \log b(n)}{\log n}$ converges to $\frac{\log 2}{\log \lambda_0} = 0.7674$ for $n \to \infty$ [@erschlerzheng2020]. Our proof gives a smaller exponent, and @exr:grow-square-root improves it to $\frac12$.
 - *The gap conjecture.* Grigorchuk asks if a group whose growth type is strictly below the one of $e^{\sqrt n}$ always has polynomial growth [@grigorchuk2014]. This is open.
 - *A finite form of Gromov's theorem.* There is a number $C$ with the following property. If one ball satisfies $b(R) \leq R^d$ for some $R > \exp(\exp(Cd^C))$, then $G$ is virtually nilpotent [@shalomtao2010].
-- *Approximate groups.* Breuillard, Green and Tao described the finite sets $E$ in a group for which $E \cdot E$ is covered by a bounded number of translates of $E$. Their result gives a new proof of Gromov's theorem [@breuillardgreentao2012].
+- *Approximate groups.* Breuillard, Green and Tao described the finite sets $E = E^{-1}$ with $1 \in E$ in a group for which $E \cdot E$ is covered by a bounded number of translates of $E$. Their result gives a new proof of Gromov's theorem [@breuillardgreentao2012].
 
 ::: check chk:grow-intermediate
 1. Compute $b(110)$, $a(b(010))$ and the parts of $abab$.

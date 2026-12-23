@@ -8,7 +8,7 @@ Now we join the parts. The theorem has a direction that we know, and one that ta
 A finitely generated group has polynomial growth exactly if it is virtually nilpotent.
 :::
 
-This is **Gromov's polynomial growth theorem** [@gromov1981b]. The proof below follows Kleiner [@kleiner2010]. It has three steps, and @fig:grow-steps shows them.
+This is **Gromov's polynomial growth theorem** [@gromov1981b]. The proof below follows Kleiner [@kleiner2010]. The elementary argument for the matrices in Section 3.7 follows Shalom and Tao [@shalomtao2010]. It has three steps, and @fig:grow-steps shows them.
 
 1. The group acts by orthogonal maps on a space $V$ of finite dimension that is not $0$. Its elements are the harmonic Lipschitz functions, up to constants.
 2. A subgroup of finite index maps onto $\mathbb{Z}$.
@@ -81,7 +81,7 @@ So an algebraic property is visible from far away. The corollary does not say th
 ::: example ex:grow-rigid-plane (Groups that look like $\mathbb{Z}^k$ for small $k$)
 Let $G$ be quasi-isometric to $\mathbb{Z}^k$ with $k \leq 3$. Then $G$ has a nilpotent subgroup $N$ of finite index with $\sum i r_i = k$ by @eq:grow-bass. By @eq:grow-commutators the commutators of generators of $N/\gamma_2$ generate $\gamma_2/\gamma_3$. If $r_1 \leq 1$, then at most one generator has infinite order, and $\gamma_2/\gamma_3$ is finite. So $r_2 \geq 1$ needs $r_1 \geq 2$ and $k \geq 4$. Hence $r_2 = 0$, and again by @eq:grow-commutators all later quotients are finite. So $\gamma_2$ is finite and $r_1 = k$.
 
-The group $N$ acts on the finite group $\gamma_2$ by conjugation, and the kernel $M$ of this action has finite index. The commutators of $M$ are in $\gamma_2$ and commute with $M$, so $[u^m, v] = [u, v]^m = 1$ for $m = |\gamma_2|$ and $u, v \in M$. Then the centre of $M$ contains all $u^m$. So it has finite index, and $G$ is virtually $\mathbb{Z}^k$.
+The group $N$ acts on the finite group $\gamma_2$ by conjugation, and the kernel $M$ of this action has finite index. The commutators of $M$ are in $\gamma_2$ and commute with $M$, so $[u^m, v] = [u, v]^m = 1$ for $m = |\gamma_2|$ and $u, v \in M$. Then the centre of $M$ contains all $u^m$. It also contains the commutators of $M$. So the quotient of $M$ by its centre is abelian and finitely generated, and $u^m = 1$ in it for each $u$. Hence it is finite, and $G$ is virtually $\mathbb{Z}^k$.
 :::
 
 ::: check chk:grow-gromov

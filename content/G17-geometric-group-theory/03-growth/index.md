@@ -15,7 +15,7 @@ The proof is a path through several parts of mathematics. It uses analysis on th
 After this chapter you can:
 
 - compute the first values of a growth function, and find its type for many groups;
-- prove that nilpotent groups have polynomial growth, and that other solvable groups have exponential growth;
+- prove that nilpotent groups have polynomial growth, and that solvable groups that are not virtually nilpotent have exponential growth;
 - construct a harmonic function on a group, and bound the dimension of a space of harmonic functions;
 - prove Gromov's theorem, and say where each hypothesis is used;
 - compute in Grigorchuk's group, whose growth lies between the powers and the exponential functions.

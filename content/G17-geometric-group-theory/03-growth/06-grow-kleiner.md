@@ -34,7 +34,7 @@ $$ \frac{1}{R^2} \sum_{\substack{x, s \\ x, xs \in B(2R + 1)}} \frac12 \big( f(x
 On the left side of @eq:grow-product-rule we keep only the $x \in B(R)$. There $c = c' = 1$, so we get $\sum_{B(R)} |\nabla f|^2$.
 :::
 
-We tested both lemmas in $H(\mathbb{Z})$ with harmonic extensions of random values on the sphere of $B(9)$. The left side of @eq:grow-reverse was never more than $0.028$ of the right side.
+We tested both lemmas in $H(\mathbb{Z})$ with eight harmonic functions on $B(9)$, five of them with random values on the sphere. For these the left side of @eq:grow-reverse was never more than $0.028$ of the right side.
 
 ## The space has finite dimension
 

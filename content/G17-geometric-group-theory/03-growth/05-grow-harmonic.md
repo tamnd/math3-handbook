@@ -85,10 +85,10 @@ The next section shows that there are few such functions.
 
 ## Harmonic functions on a ball
 
-On a ball we can compute. Choose any values on the sphere of radius $n$. There is exactly one function on $B(n)$ with these values that is harmonic at the points of $B(n - 1)$. To see this, let $E(f)$ be the sum of $|f(xs) - f(x)|^2$ over all $x \in B(n - 1)$ and $s \in S$, where an edge inside $B(n - 1)$ counts one half for each direction. $E$ is a quadratic function of the values inside, and it is least where all its partial derivatives are $0$. This is @eq:grow-harmonic. There is a least value, and two solutions have a difference with the values $0$ on the sphere, which is $0$ by @lem:grow-maximum.
+On a ball we can compute. Let $G$ be infinite, and choose any values on the sphere of radius $n$. There is exactly one function on $B(n)$ with these values that is harmonic at the points of $B(n - 1)$. To see this, let $E(f)$ be the sum of $|f(xs) - f(x)|^2$ over all $x \in B(n - 1)$ and $s \in S$, where an edge inside $B(n - 1)$ counts one half for each direction. $E$ is a quadratic function of the values inside, and it is least where all its partial derivatives are $0$. This is @eq:grow-harmonic. There is a least value, and two solutions have a difference with the values $0$ on the sphere, which is $0$ by @lem:grow-maximum.
 
 ::: algorithm alg:grow-harmonic (Harmonic extension)
-*Input:* the elements of $B(n)$ with their neighbours, and values $f(x)$ for $|x| = n$. *Output:* the harmonic function on $B(n)$ with these values.
+*Input:* the elements of $B(n)$ in an infinite group with their neighbours, and values $f(x)$ for $|x| = n$. *Output:* the harmonic function on $B(n)$ with these values.
 
 1. Choose start values for $|x| < n$. Compute $r(x) = \sum_s (f(xs) - f(x))$ for these $x$, and let $p = r$.
 2. While $\|r\|$ is larger than a given bound, move $f$ in the direction $p$ to the place where $E$ is least, and compute the new $r$. Then take a new direction $p$ by the rule of the [[conjugate-gradient|conjugate gradients]].

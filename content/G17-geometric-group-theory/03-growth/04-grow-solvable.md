@@ -83,7 +83,7 @@ a contradiction. So the $2^n$ elements in @eq:grow-strings are different. Their 
 
 Let $H = N \langle t^k \rangle$. It has finite index in $G$. Let $\gamma_{i,j}$ be the preimage of $(\sigma - 1)^j A_i$ in $\gamma_i$. We get the chain
 $$ H \supseteq N = \gamma_{1,0} \supseteq \gamma_{1,1} \supseteq \dots \supseteq \gamma_{1,r_1+1} = \gamma_2 = \gamma_{2,0} \supseteq \gamma_{2,1} \supseteq \dots \supseteq 1 , $$
-and we show that it is a central series (@def:solv-central-series). $H/N$ is abelian. Let $y \in \gamma_{i,j}$. For $g \in N$ we have $[g, y] \in \gamma_{i+1} \subseteq \gamma_{i,j+1}$. The class of $[t^k, y] = \sigma(y) y^{-1}$ in $A_i$ is $(\sigma - 1)$ applied to the class of $y$, so $[t^k, y] \in \gamma_{i,j+1}$. These two facts show that $N$ and $t^k$ normalize $\gamma_{i,j+1}$, and that $y$ is central modulo $\gamma_{i,j+1}$. So $[H, \gamma_{i,j}] \subseteq \gamma_{i,j+1}$, and $H$ is nilpotent.
+and we show that it is a central series (@def:solv-central-series). $H/N$ is abelian. Let $y \in \gamma_{i,j}$. For $g \in N$ we have $[g, y] \in \gamma_{i+1} \subseteq \gamma_{i,j+1}$. The class of $[t^k, y] = \sigma(y) y^{-1}$ in $A_i$ is $(\sigma - 1)$ applied to the class of $y$, so $[t^k, y] \in \gamma_{i,j+1}$. Since $\sigma(A_i) = A_i$, the map $\sigma$ sends the image of $\gamma_{i,j+1}$ in $A_i$ onto itself. These facts show that $N$ and $t^k$ normalize $\gamma_{i,j+1}$, and that $y$ is central modulo $\gamma_{i,j+1}$. So $[H, \gamma_{i,j}] \subseteq \gamma_{i,j+1}$, and $H$ is nilpotent.
 :::
 
 ::: example ex:grow-cat (Three matrices)
