@@ -1,7 +1,7 @@
 ---
 title: "Các tiên đề trong một lớp bắc cầu"
 source: content/F9-forcing/01-models-absoluteness/03-absm-axioms.md
-source_hash: "00955f2f"
+source_hash: "593b9f63"
 translator: agent
 reviewed_by: ""
 ---
@@ -128,7 +128,7 @@ Giả sử tiên đề này đúng trong $H(\kappa)$, và cho $\mu < \kappa$ là
 
 Ngược lại, giả sử $\kappa$ không đạt tới được, và cho $A \in H(\kappa)$. Mỗi tập con của $A$ thuộc $H(\kappa)$, và có $2^{|A|} < \kappa$ tập con như vậy. Vậy $\mathcal{P}(A) \in H(\kappa)$ theo phần 3 của @lem:absm-h-kappa.
 
-Còn phải chỉ ra rằng $V_\kappa \subseteq H(\kappa)$ với một $\kappa$ không đạt tới được. Nếu $x \in V_\kappa$ thì $x \in V_\alpha$ với một $\alpha < \kappa$ nào đó, và $\operatorname{TC}(x) \subseteq V_\alpha$, vì $V_\alpha$ bắc cầu. Trong F3, ngay trước @thm:cum-inaccessible-model, ta đã thấy rằng $|V_\alpha| < \kappa$. Vậy $x \in H(\kappa)$.
+Còn phải chỉ ra rằng $V_\kappa \subseteq H(\kappa)$ với một $\kappa$ không đạt tới được. Nếu $x \in V_\kappa$ thì $x \in V_\alpha$ với một $\alpha < \kappa$ nào đó, và $\operatorname{TC}(x) \subseteq V_\alpha$, vì $V_\alpha$ bắc cầu. Phần lời của F3 ở trước @thm:cum-inaccessible-model chỉ ra rằng $|V_\alpha| < \kappa$. Vậy $x \in H(\kappa)$.
 :::
 
 Với $\kappa$ kỳ dị, câu cuối của mệnh đề có thể sai. Giả sử một tầng $V_\alpha$ nào đó là một mô hình của ZFC. Khi đó $\alpha$ nhỏ nhất như vậy là một bản số $\kappa$ có độ đồng cuối $\omega$ (@exr:absm-least-model). Hơn nữa $H(\kappa) = V_\kappa$, vì $|V_\beta| < \kappa$ với mỗi $\beta < \kappa$.

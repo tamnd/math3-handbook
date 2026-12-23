@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/F9-forcing/01-models-absoluteness/09-absm-computing.md
-source_hash: "95badd05"
+source_hash: "ab0daa7a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mã của chúng là 0, 1, 3, 7, 11 và 15. Trong $65536$ tập con của $V_4$,
 ## Một bộ tính giá trị cho các công thức
 
 ::: algorithm alg:absm-evaluate (Giá trị chân lý của một công thức trong một tập hữu hạn)
-Đầu vào: một tập bắc cầu hữu hạn $M$, một công thức $\varphi$, và một bảng $a$ với một giá trị trong $M$ cho mỗi biến tự do của $\varphi$. Trong công thức này, không biến nào bị ràng buộc hai lần hoặc vừa tự do vừa bị ràng buộc. Đầu ra: giá trị chân lý của $\varphi^M$ tại $a$.
+Đầu vào: một tập bắc cầu hữu hạn $M$, một công thức $\varphi$, và một bảng $a$ với một giá trị trong $M$ cho mỗi biến tự do của $\varphi$. Trong $\varphi$, không biến nào bị ràng buộc hai lần hoặc vừa tự do vừa bị ràng buộc. Đầu ra: giá trị chân lý của $\varphi^M$ tại $a$.
 
 1. Nếu $\varphi$ là $x \in y$ hoặc $x = y$: tra $a(x)$ và $a(y)$ trong bảng, rồi so sánh.
 2. Nếu $\varphi$ là $\neg \psi$ hoặc $\psi \wedge \chi$: tính giá trị của các phần và kết hợp các kết quả.

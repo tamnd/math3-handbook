@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F9-forcing/01-models-absoluteness/solutions.md
-source_hash: "8c46fbe2"
+source_hash: "5d44cb82"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ \exists y\, \Bigl( y \in M \wedge \forall z\, \bigl( z \in M \to ( z \in y \l
 
 ::: answer chk:absm-delta-zero
 1. Công thức “$z = x \cap y$” là $\forall u \in z\ (u \in x \wedge u \in y) \wedge \forall u \in x\ (u \in y \to u \in z)$. Công thức “$x$ là một tập đơn tử” là $\exists y \in x\ \forall u \in x\ (u = y)$.
-2. Phát biểu “có một song ánh $f$ từ $x$ lên $y$” là $\Sigma_1$, vì “$f$ là một song ánh từ $x$ lên $y$” là $\Delta_0$. Vậy nó tuyệt đối đi lên. Nó không tuyệt đối, nên theo @cor:absm-sigma-one, nó không tương đương với một công thức $\Pi_1$ trong ZFC, nếu có một mô hình bắc cầu đếm được của ZFC. Thật vậy, một mô hình bắc cầu đếm được $M$ chứa các tập vô hạn cùng lực lượng trong $\mathbf{V}$ mà không cùng lực lượng trong $M$, như $\omega$ và $\omega_1^M$.
+2. Phát biểu “có một song ánh $f$ từ $x$ lên $y$” là $\Sigma_1$, vì “$f$ là một song ánh từ $x$ lên $y$” là $\Delta_0$. Vậy nó tuyệt đối đi lên. Giả sử có một mô hình bắc cầu đếm được $M$ của ZFC. Khi đó phát biểu này không tuyệt đối đối với $M$, nên theo @cor:absm-sigma-one, nó không tương đương với một công thức $\Pi_1$ trong ZFC. Thật vậy, $M$ chứa các tập vô hạn cùng lực lượng trong $\mathbf{V}$ mà không cùng lực lượng trong $M$, như $\omega$ và $\omega_1^M$.
 3. Có. Phát biểu “$\alpha$ là một bản số” là $\Pi_1$. Nếu một hàm $f \in M$ ánh xạ một phần tử của $\alpha$ lên $\alpha$ thì $f \in N$, và ở đó nó cũng làm như vậy. Vậy phát biểu này đi xuống từ $N$ đến $M$.
 :::
 
