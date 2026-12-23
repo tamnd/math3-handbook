@@ -1,7 +1,7 @@
 ---
 title: "Một biểu diễn trung thành"
 source: content/G12-lie-groups/07-peter-weyl-theorem/05-pewe-faithful.md
-source_hash: "497bfb37"
+source_hash: "36e30e12"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một **biểu diễn trung thành của một nhóm compact** $G$ là một bi�
 
 Hạt nhân của một biểu diễn là một nhóm con chuẩn tắc đóng. Nếu $K_1$ và $K_2$ là các hạt nhân của $V_1$ và $V_2$ thì $K_1 \cap K_2$ là hạt nhân của $V_1 \oplus V_2$. Vậy ta cộng thêm các biểu diễn cho đến khi hạt nhân nhỏ như ta muốn.
 
-::: lemma lem:pewe-small-kernel (Các hạt nhân nhỏ)
+::: lemma lem:pewe-small-kernel (Các hạt nhân nhỏ) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $U$ là một lân cận của $e$ trong một nhóm compact $G$. Khi đó có một biểu diễn của $G$ có hạt nhân nằm trong $U$.
 :::
 
@@ -24,7 +24,7 @@ Ta có thể lấy $U$ mở. Với mỗi $x \in G \setminus U$, có một biểu
 
 Với một nhóm Lie, ta có thể đạt đến hạt nhân $\{e\}$, vì một chuỗi giảm các nhóm con dừng lại.
 
-::: lemma lem:pewe-chain (Các chuỗi giảm)
+::: lemma lem:pewe-chain (Các chuỗi giảm) {lean="none: chứng minh cần định lý nhóm con đóng, mà thư viện này chưa phát biểu"}
 Cho $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$ là các nhóm con đóng của một nhóm Lie compact. Khi đó $H_j = H_{j+1}$ với mọi $j$ đủ lớn.
 :::
 
@@ -32,7 +32,7 @@ Cho $H_1 \supseteq H_2 \supseteq H_3 \supseteq \cdots$ là các nhóm con đóng
 Mỗi $H_j$ là một nhóm Lie compact (@thm:gsub-closed-subgroup). Nó có một số chiều và hữu hạn thành phần liên thông. Các số chiều không tăng, nên chúng không đổi với $j \ge j_0$. Khi đó các đại số Lie của các $H_j$ này bằng nhau theo @eq:gsub-algebra. Các thành phần liên thông của $e$ cũng vậy, vì chúng được sinh bởi các giá trị của ánh xạ mũ (@lem:lgp-generated). Cho $H^\circ$ là thành phần liên thông chung này. Với $j \ge j_0$, các thành phần liên thông của $H_j$ là các lớp kề của $H^\circ$ trong $H_j$, và số các thành phần không tăng. Khi số này không đổi nữa, các nhóm bằng nhau.
 :::
 
-::: corollary cor:pewe-faithful (Các nhóm Lie compact là các nhóm ma trận)
+::: corollary cor:pewe-faithful (Các nhóm Lie compact là các nhóm ma trận) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Mỗi nhóm Lie compact $G$ có một biểu diễn trung thành. Vậy $G$ đẳng cấu với một nhóm con đóng của một $U(n)$ nào đó.
 :::
 
@@ -54,7 +54,7 @@ Chuỗi của @eq:pewe-chain trên xuyến $U(1) \times U(1)$, được vẽ th�
 
 Nếu bỏ từ “Lie” thì hệ quả sai. Trong $\mathbb{Z}_p$, mỗi biểu diễn có một hạt nhân $\ne \{0\}$ (@ex:pewe-p-adic). Trở ngại là $\mathbb{Z}_p$ có các nhóm con không tầm thường trong mỗi lân cận của $0$. Như trong Chương 2, $G$ không có nhóm con nhỏ nếu một lân cận nào đó của $e$ không chứa nhóm con nào ngoài $\{e\}$.
 
-::: corollary cor:pewe-compact-lie (Các nhóm compact không có nhóm con nhỏ)
+::: corollary cor:pewe-compact-lie (Các nhóm compact không có nhóm con nhỏ) {lean="none: chứng minh cần định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm compact không có nhóm con nhỏ. Khi đó, như một nhóm tôpô, $G$ đẳng cấu với một nhóm con đóng của một $U(n)$ nào đó. Vậy $G$ là một nhóm Lie.
 :::
 

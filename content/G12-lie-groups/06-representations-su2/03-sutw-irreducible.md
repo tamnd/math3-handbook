@@ -25,7 +25,7 @@ where $p_{-1} = p_{m+1} = 0$ (@fig:sutw-weights). The sign and the root in @eq:s
 The weights of $V_4$ on a line. $E$ goes two steps up and $F$ goes two steps down. The numbers are the factors of @eq:sutw-ladder.
 :::
 
-::: proposition prop:sutw-scalar-product (The scalar product)
+::: proposition prop:sutw-scalar-product (The scalar product) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 The scalar product on $V_m$ for which $p_0, \dots, p_m$ is an orthonormal basis is invariant under $SU(2)$.
 :::
 
@@ -35,7 +35,7 @@ By @eq:sutw-ladder $H$ is self-adjoint and $E^* = F$. A matrix in $\mathfrak{su}
 
 ## The classification
 
-::: theorem thm:sutw-irreducible (The irreducible representations)
+::: theorem thm:sutw-irreducible (The irreducible representations) {lean="none: the statement uses the representations V_m of SU(2), which this library has not defined yet"}
 1. Each $V_m$ is an irreducible representation of $SU(2)$.
 2. Each irreducible complex representation of $SU(2)$ of finite dimension is isomorphic to exactly one $V_m$.
 3. The representation $V_m$ comes from a representation of $SO(3)$ exactly if $m$ is even. The spaces $V_{2l}$ with $l \ge 0$, of dimension $2l + 1$, are all irreducible complex representations of $SO(3)$ of finite dimension.

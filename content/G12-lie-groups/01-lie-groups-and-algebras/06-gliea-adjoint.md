@@ -6,7 +6,7 @@ A9 has the map $\operatorname{ad} X = [X, \cdot\,]$ of a Lie algebra (@prop:lalg
 
 For $g \in G$ let $C_g(h) = ghg^{-1}$. This is an automorphism of $G$, and it fixes $e$.
 
-::: definition def:gliea-adjoint (Adjoint representation of a Lie group)
+::: definition def:gliea-adjoint (Adjoint representation of a Lie group) {lean="none: Mathlib has the Lie algebra of a Lie group, but not the adjoint representation"}
 The **adjoint representation of a Lie group** $G$ is the map $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$ with $\operatorname{Ad}(g) = d(C_g)_e$.
 :::
 
@@ -20,7 +20,7 @@ Let $R \in SO(3)$ and $\mathbf{w} \in \mathbb{R}^3$. For each $\mathbf{v}$, $R\h
 The adjoint representation of $SO(3)$. (a) The vector $\mathbf{w}$ and a circle on which the turns about $\mathbf{w}$ move points. (b) The same after the rotation $R$ by $70^\circ$ about the vertical axis. The vector is $R\mathbf{w}$, and the turns about it are $R \, e^{t\hat{\mathbf{w}}} R^{-1}$.
 :::
 
-::: theorem thm:gliea-ad (The derivative of Ad is ad)
+::: theorem thm:gliea-ad (The derivative of Ad is ad) {lean="none: Mathlib has no adjoint representation of a Lie group"}
 Let $G$ be a Lie group.
 
 1. $\operatorname{Ad} \colon G \to GL(\mathfrak{g})$ is a homomorphism of Lie groups, and each $\operatorname{Ad}(g)$ is an automorphism of the Lie algebra $\mathfrak{g}$.
@@ -40,7 +40,7 @@ By @prop:vff-lie-derivative at $p = e$, the derivative of the left side at $t = 
 
 For matrices, part 2 is the derivative of $e^{tX}Ye^{-tX}$, which is $XY - YX$. Let $\mathfrak{z}(\mathfrak{g}) = \{ X : [X, Y] = 0 \text{ for all } Y \}$ be the center of $\mathfrak{g}$.
 
-::: corollary cor:gliea-center (Center and Lie algebra)
+::: corollary cor:gliea-center (Center and Lie algebra) {lean="none: the proof needs the adjoint representation of a Lie group, which Mathlib does not have"}
 Let $G$ be a connected Lie group.
 
 1. $\ker \operatorname{Ad} = Z(G)$. So $Z(G)$ is a closed embedded submanifold and a Lie group, with the Lie algebra $\mathfrak{z}(\mathfrak{g})$.

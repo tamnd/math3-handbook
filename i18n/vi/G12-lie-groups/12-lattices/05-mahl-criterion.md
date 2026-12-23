@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chuẩn Mahler"
 source: content/G12-lie-groups/12-lattices/05-mahl-criterion.md
-source_hash: "f3b21779"
+source_hash: "0061341f"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Các dàn $\operatorname{diag}(1/t, t)\mathbb{Z}^2$ với $t = 1$, $1.5$ và $2.
 Tiêu chuẩn này nói về các dàn có đối thể tích cố định. Các dàn $t\mathbb{Z}^n$ với $t \ge 1$ không có vectơ ngắn, nhưng không có tập compact các ma trận nào cho được tất cả các dàn đó. Với các dàn có đối thể tích bất kỳ, ta cần hai cận: $\ell(\Lambda) \ge r$ và một cận trên cho đối thể tích.
 :::
 
-::: corollary cor:mahl-systole (Các dàn tốt nhất tồn tại)
+::: corollary cor:mahl-systole (Các dàn tốt nhất tồn tại) {lean="none: phát biểu dùng độ dài của một vectơ khác không ngắn nhất của một dàn, mà thư viện này chưa định nghĩa"}
 Hàm $\ell$ có một giá trị lớn nhất trên $X_n$, và $1 \le \max\ell \le (4/3)^{(n - 1)/4}$. Với $n = 2$, giá trị lớn nhất là $(4/3)^{1/4} \approx 1.0746$, và chỉ dàn lục giác và các dàn thu được khi xoay nó đạt giá trị này.
 :::
 

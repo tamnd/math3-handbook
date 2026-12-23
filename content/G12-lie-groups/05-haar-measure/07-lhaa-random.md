@@ -8,7 +8,7 @@ A standard normal number has the density $\frac{1}{\sqrt{2\pi}}e^{-x^2/2}$ on $\
 $$ (2\pi)^{-n^2/2} \, e^{-|M|^2/2} , \qquad |M|^2 = \sum_{i,j} m_{ij}^2 . $$ {#eq:lhaa-normal}
 It depends only on the length of $M$ in $\mathbb{R}^{n^2}$. The [[qr-factorization|factorization]] $M = QR$ of an invertible matrix, with $Q \in O(n)$ and $R$ upper triangular with *positive* diagonal, is the result of the [[gram-schmidt|Gram-Schmidt process]] on the columns.
 
-::: proposition prop:lhaa-qr (Gram-Schmidt on normal entries)
+::: proposition prop:lhaa-qr (Gram-Schmidt on normal entries) {lean="none: Mathlib has the Gram-Schmidt process, but not the law of the factor Q of a random matrix"}
 Let $M$ be a random $n \times n$ matrix with independent standard normal entries. Then $M$ is invertible with probability $1$, and the factor $Q$ of $M = QR$ with $R$ upper triangular with positive diagonal has the law $\mu_{O(n)}$.
 :::
 

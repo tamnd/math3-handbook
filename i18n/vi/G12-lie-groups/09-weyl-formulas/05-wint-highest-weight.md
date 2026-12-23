@@ -1,7 +1,7 @@
 ---
 title: "Định lý trọng cao nhất"
 source: content/G12-lie-groups/09-weyl-formulas/05-wint-highest-weight.md
-source_hash: "b3b26a02"
+source_hash: "90d0c645"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Những trọng nào là trọng cao nhất, và trọng cao nhất có xác đ�
 
 ## Danh sách các biểu diễn bất khả quy
 
-::: theorem thm:wint-highest-weight (Định lý trọng cao nhất)
+::: theorem thm:wint-highest-weight (Định lý trọng cao nhất) {lean="none: chứng minh cần công thức đặc trưng Weyl và định lý Peter-Weyl, mà thư viện này chưa phát biểu"}
 Cho $G$ là một nhóm Lie compact liên thông với một xuyến tối đại $T$, và cố định các nghiệm dương. Ánh xạ đưa $V$ đến trọng cao nhất của nó là một song ánh từ tập $\widehat G$ các biểu diễn bất khả quy, sai khác một đẳng cấu, đến tập các trọng trội trong $X^*(T)$.
 :::
 

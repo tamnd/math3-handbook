@@ -4,7 +4,7 @@ title: Computing with brackets
 
 The number of words in Dynkin's series grows fast with the degree. A recursion on the degree needs far fewer brackets.
 
-::: proposition prop:gexp-recursion (A recursion for the parts)
+::: proposition prop:gexp-recursion (A recursion for the parts) {lean="none: the statement uses the parts of the Baker, Campbell and Hausdorff series, which this library has not defined yet"}
 Let $\kappa(z) = \frac{z}{2} \coth \frac{z}{2} = \sum_{p \ge 0} b_{2p} z^{2p} = 1 + \frac{z^2}{12} - \frac{z^4}{720} + \frac{z^6}{30240} - \cdots$. The curve $Z(s) = (sX) * (sY)$ solves, for small $s$,
 $$ Z' = \kappa(\operatorname{ad} Z)(X + Y) + \tfrac{1}{2} [X - Y, Z] , \qquad Z(0) = 0 . $$ {#eq:gexp-ode}
 So $Z_1 = X + Y$, and for $n \ge 1$
@@ -73,7 +73,7 @@ Let $A, B \in \mathfrak{g}$. Suppose that $\exp(tA)$ and $\exp(tB)$ have closed 
 $$ P_h = \exp(hA) \exp(hB) , \qquad S_h = \exp(\tfrac{h}{2} A) \exp(hB) \exp(\tfrac{h}{2} A) $$ {#eq:gexp-splitting}
 in each step. The powers $P_h^n$ tend to $\exp(A + B)$. For matrices this is the [[lie-product-formula|Lie product formula]] (@eq:lgp-lie-product). The next proposition proves it for each Lie group and gives the speed.
 
-::: proposition prop:gexp-splitting (The error of a splitting method)
+::: proposition prop:gexp-splitting (The error of a splitting method) {lean="none: the statement uses the logarithm of a matrix, which Mathlib does not have"}
 For $h = \frac{1}{n}$ and $n \to \infty$,
 $$ \log P_h^n = A + B + \tfrac{h}{2} [A, B] + O(h^2) , \qquad \log S_h^n = A + B - \tfrac{h^2}{24} [A, [A, B]] - \tfrac{h^2}{12} [B, [A, B]] + O(h^4) , $$
 where $\log$ is the vector $n \log P_h$, or $n \log S_h$, whose image under $\exp$ is the power.

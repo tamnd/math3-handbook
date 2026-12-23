@@ -1,7 +1,7 @@
 ---
 title: "Trở lại bước ngẫu nhiên"
 source: content/G12-lie-groups/07-peter-weyl-theorem/09-pewe-random-walk.md
-source_hash: "84a376a4"
+source_hash: "c944e1d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Cho $\mu$ bất biến dưới phép liên hợp, như với một trục ngẫu
 $$ r_V = \frac{1}{d_V}\int_G \chi_V \, d\mu , \qquad |r_V| \le 1 . $$ {#eq:pewe-factor}
 Trung bình của một tích các ma trận độc lập là tích của các trung bình. Vậy trung bình của $g_n \cdots g_1$ trên $V$ là $r_V^n$.
 
-::: theorem thm:pewe-random-walk (Khoảng cách đến độ đo Haar)
+::: theorem thm:pewe-random-walk (Khoảng cách đến độ đo Haar) {lean="none: chứng minh cần công thức Plancherel cho các nhóm compact, mà thư viện này chưa phát biểu"}
 Cho $\mu$ là một độ đo xác suất trên một nhóm compact $G$, bất biến dưới phép liên hợp, và cho $n \ge 1$.
 
 1. Nếu $\displaystyle B_n = \sum_{V \ne 1} d_V^2\,|r_V|^{2n} < \infty$, ở đó tổng chạy trên các $V \in \widehat G$ không tầm thường, thì $\mu_n$ có mật độ

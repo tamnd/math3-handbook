@@ -1,7 +1,7 @@
 ---
 title: "Các biểu diễn V_m"
 source: content/G12-lie-groups/06-representations-su2/03-sutw-irreducible.md
-source_hash: "8e91871d"
+source_hash: "2f7dfb04"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ Hp_j = (m - 2j)p_j , \quad Ep_j = \sqrt{j(m - j + 1)}\,p_{j-1} , \quad Fp_j =
 Các trọng của $V_4$ trên một đường thẳng. $E$ đi lên hai bước và $F$ đi xuống hai bước. Các số là các hệ số của @eq:sutw-ladder.
 :::
 
-::: proposition prop:sutw-scalar-product (Tích vô hướng)
+::: proposition prop:sutw-scalar-product (Tích vô hướng) {lean="none: phát biểu dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 Tích vô hướng trên $V_m$ mà $p_0, \dots, p_m$ là một cơ sở trực chuẩn thì bất biến dưới $SU(2)$.
 :::
 
@@ -39,7 +39,7 @@ Theo @eq:sutw-ladder, $H$ tự liên hợp và $E^* = F$. Một ma trận trong 
 
 ## Phân loại
 
-::: theorem thm:sutw-irreducible (Các biểu diễn bất khả quy)
+::: theorem thm:sutw-irreducible (Các biểu diễn bất khả quy) {lean="none: phát biểu dùng các biểu diễn V_m của SU(2), mà thư viện này chưa định nghĩa"}
 1. Mỗi $V_m$ là một biểu diễn bất khả quy của $SU(2)$.
 2. Mỗi biểu diễn phức bất khả quy của $SU(2)$ có số chiều hữu hạn đẳng cấu với đúng một $V_m$.
 3. Biểu diễn $V_m$ đến từ một biểu diễn của $SO(3)$ đúng khi $m$ chẵn. Các không gian $V_{2l}$ với $l \ge 0$, có số chiều $2l + 1$, là mọi biểu diễn phức bất khả quy của $SO(3)$ có số chiều hữu hạn.
