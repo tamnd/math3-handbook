@@ -6,6 +6,7 @@ package models
 
 import (
 	"fmt"
+	"math/bits"
 
 	"github.com/tamnd/math3-handbook/examples/F3/hfset"
 )
@@ -73,8 +74,8 @@ func Eval(m uint64, f Formula, a []uint64, steps *int) bool {
 // search tries the members of the set with code s, one after the other, as the value of variable v.
 func search(m, s uint64, v int, f Formula, a []uint64, steps *int) bool {
 	// region search
-	for _, x := range hfset.Members(s) {
-		a[v] = x
+	for ; s != 0; s &= s - 1 { // remove the lowest bit of s after each step
+		a[v] = uint64(bits.TrailingZeros64(s))
 		if Eval(m, f, a, steps) {
 			return true
 		}
