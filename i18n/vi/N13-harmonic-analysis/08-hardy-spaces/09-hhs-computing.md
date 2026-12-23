@@ -30,7 +30,7 @@ for _, z := range f.Zeros(cells) {
 return sum + math.Abs(before)
 ```
 
-Số hạng đầu và số hạng cuối là các tích phân đúng trên hai đuôi. Kết quả sai nếu hai lần đổi dấu nằm giữa hai điểm kề nhau, nên ta so sánh các kết quả với $K$ và $2K$. Với $f_N$ chương trình cho các số của Mục 8.1, và với $N \ge 100$ kết quả cách $\frac4\pi (\log N + 1 + \log 2)$ không quá $10^{-4}$.
+Số hạng đầu và số hạng cuối là giá trị chính xác của các tích phân trên hai đuôi. Kết quả sai nếu hai lần đổi dấu nằm giữa hai điểm kề nhau, nên ta so sánh các kết quả với $K$ và $2K$. Với $f_N$, chương trình cho các số của Mục 8.1, và với $N \ge 100$ kết quả cách $\frac4\pi (\log N + 1 + \log 2)$ không quá $10^{-4}$.
 
 ## Các nguyên tử của một bảng
 
@@ -40,8 +40,8 @@ Với một bảng, chứng minh của @lem:hhs-dyadic là một thuật toán h
 Đầu vào: các giá trị của $f$ trên $2^m$ ô bằng nhau của $Q = [0, 1)$, với trung bình $0$.
 
 1. Tính các trung bình $f_R$ trên mọi khoảng nhị phân $R$ như trong @alg:hbm-seminorm. Cho $2^K \ge \max |f|$ và $g_K = f$.
-2. Với $k = K - 1, K - 2, \dots$ tìm các $R$ tối đại sao cho $|f_R| > 2^k$, hoặc $|f_{R'}| > 2^k$ với một nửa $R'$ của $R$. Cho $g_k = f_R$ trên mỗi $R$ như vậy, và $g_k = f$ ở những nơi khác.
-3. Trên mỗi $R$ của bước 2 mảnh $(g_{k+1} - g_k) 1_R$ là $c$ nhân với một nguyên tử, trong đó $c$ là $|R|$ nhân với môđun lớn nhất của mảnh.
+2. Với $k = K - 1, K - 2, \dots$, tìm các $R$ tối đại sao cho $|f_R| > 2^k$, hoặc $|f_{R'}| > 2^k$ với một nửa $R'$ của $R$. Cho $g_k = f_R$ trên mỗi $R$ như vậy, và $g_k = f$ ở những nơi khác.
+3. Trên mỗi $R$ của bước 2, mảnh $(g_{k+1} - g_k) 1_R$ là $c$ nhân với một nguyên tử, trong đó $c$ là $|R|$ nhân với môđun lớn nhất của mảnh.
 4. Dừng khi $g_k = 0$.
 :::
 

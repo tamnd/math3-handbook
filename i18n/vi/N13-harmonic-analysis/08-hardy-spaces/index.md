@@ -14,7 +14,7 @@ Khối $1_{[0, 1]}$ không phải là một hàm như vậy, vì biến đổi c
 Trái: biến đổi của $f = 1_{[0, 1]}$ và của $f_3 = 1_{[0, 1]} - 1_{[3, 4]}$. Phải: giá trị tuyệt đối của chúng với $x > 10$ trên các thang lôgarit, cùng các đường thẳng $\frac{1}{\pi x}$ và $\frac{3}{\pi x^2}$. Tích phân của $f$ là $1$, còn tích phân của $f_3$ là $0$.
 :::
 
-Tích phân bằng $0$ là cần, nhưng chưa đủ. Không gian đúng là không gian Hardy $H^1$. Nó gồm các tổng của những mảnh đơn giản: mỗi mảnh sống trên một hình lập phương, có tích phân $0$, và không lớn hơn mức mà hình lập phương của nó cho phép.
+Tích phân bằng $0$ là điều kiện cần, nhưng chưa đủ. Không gian đúng là không gian Hardy $H^1$. Nó gồm các tổng của những mảnh đơn giản: mỗi mảnh sống trên một hình lập phương, có tích phân $0$, và không lớn hơn mức mà hình lập phương của nó cho phép.
 
 ## Mục tiêu
 

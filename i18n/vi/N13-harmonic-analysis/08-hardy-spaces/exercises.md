@@ -31,7 +31,7 @@ Cho $f(x) = \frac{1}{x \log^2 x}$ với $x > e$, $f = -1$ trên $[0, 1]$, và $f
 :::
 
 ::: exercise exr:hhs-fourier {level=2}
-Chứng minh rằng $\hat f$ liên tục với $\hat f(0) = 0$ cho mọi $f \in H^1(\mathbb{R}^n)$. Với $\xi_0 \ne 0$ tìm $f \in H^1(\mathbb{R}^n)$ có $\hat f(\xi_0) \ne 0$.
+Chứng minh rằng với mọi $f \in H^1(\mathbb{R}^n)$, hàm $\hat f$ liên tục và $\hat f(0) = 0$. Với $\xi_0 \ne 0$, tìm $f \in H^1(\mathbb{R}^n)$ có $\hat f(\xi_0) \ne 0$.
 :::
 
 ::: exercise exr:hhs-two-blocks {level=2}
@@ -77,11 +77,11 @@ Tính $\lVert Hf_N \rVert_1$ với $N = 1, 10, \dots, 10^6$ bằng @alg:hhs-hilb
 :::
 
 ::: exercise exr:hhs-lean {level=2 lean=true}
-Cho $\mu$ là một độ đo, và cho $a_1, \dots, a_m$ khả tích với $\int a_j \, d\mu = 0$ và $\int |a_j| \, d\mu \le 1$. Chứng minh trong Lean rằng $\sum_j c_j a_j$ có tích phân $0$ và có chuẩn trong $L^1$ không quá $\sum_j |c_j|$. Trong Mathlib tích phân của một hàm không khả tích là $0$. Có thể bỏ từ khả tích không?
+Cho $\mu$ là một độ đo, và cho $a_1, \dots, a_m$ khả tích với $\int a_j \, d\mu = 0$ và $\int |a_j| \, d\mu \le 1$. Chứng minh trong Lean rằng $\sum_j c_j a_j$ có tích phân $0$ và có chuẩn trong $L^1$ không quá $\sum_j |c_j|$. Trong Mathlib tích phân của một hàm không khả tích là $0$. Có thể bỏ từ “khả tích” không?
 :::
 
 ## Cùng trao đổi
 
 - Giải thích cho một người bạn vì sao $\lVert f_N \rVert_{H^1}$ tăng như $\log N$ mà không tăng như $N$.
-- Thảo luận: ở đâu trong chương này một cận cho các nguyên tử cho một cận trong $H^1$, và mỗi lần ta dùng thêm tính chất thứ hai nào?
+- Thảo luận: ở đâu trong chương này một cận cho các nguyên tử dẫn tới một cận trong $H^1$, và mỗi lần ta dùng thêm kết quả thứ hai nào?
 - Dự án: lấy một hàng của một ảnh xám, trừ đi trung bình của nó, và tìm các nguyên tử nhị phân của nó bằng @alg:hhs-atoms. Những nguyên tử nào nằm ở mép của các vật thể?

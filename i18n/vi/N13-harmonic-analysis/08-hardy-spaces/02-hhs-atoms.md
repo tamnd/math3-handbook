@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: definition def:hhs-atom (Nguyên tử) {lean="none: Mathlib has no atoms and no Hardy spaces of functions on the space"}
-Một **nguyên tử $H^1$** là một hàm đo được $a$ trên $\mathbb{R}^n$ mà với nó có một hình lập phương $Q$ sao cho
+Một **nguyên tử $H^1$** là một hàm đo được $a$ trên $\mathbb{R}^n$ sao cho có một hình lập phương $Q$ thỏa mãn các điều kiện sau:
 
 1. $a = 0$ ở ngoài $Q$;
 2. $|a| \le \frac{1}{|Q|}$ hầu khắp nơi;
@@ -28,7 +28,7 @@ $$ f = \sum_{j=1}^\infty c_j a_j , \qquad a_j \text{ là nguyên tử} , \quad c
 trong đó chuỗi hội tụ trong $L^1(\mathbb{R}^n)$. Ta gọi @eq:hhs-decomposition là một **phân tích nguyên tử** của $f$. Chuẩn là $\lVert f \rVert_{H^1} = \inf \sum_j |c_j|$, trong đó cận dưới đúng lấy trên mọi phân tích nguyên tử của $f$, hữu hạn hoặc vô hạn.
 :::
 
-Nếu $f$ là thực, ta có thể lấy phần thực của các $c_j a_j$. Mỗi $\operatorname{Re}(c_j a_j)$ là $|c_j|$ nhân với một nguyên tử thực, nên các hàm thực chỉ cần các nguyên tử thực và các $c_j$ thực.
+Nếu $f$ thực, ta có thể lấy phần thực của các $c_j a_j$. Mỗi $\operatorname{Re}(c_j a_j)$ là $|c_j|$ nhân với một nguyên tử thực, nên các hàm thực chỉ cần các nguyên tử thực và các $c_j$ thực.
 
 ::: proposition prop:hhs-complete (Không gian $H^1$ đầy đủ) {lean="none: new; Mathlib has no atomic Hardy space"}
 1. $H^1(\mathbb{R}^n)$ là một không gian Banach, với $\lVert f \rVert_1 \le \lVert f \rVert_{H^1}$ và $\int f \, dx = 0$ với mọi $f \in H^1$.
@@ -43,14 +43,14 @@ Nếu $f$ là thực, ta có thể lấy phần thực của các $c_j a_j$. M�
 *Phần 2.* Phần còn lại $\sum_{j > m} c_j a_j$ là một phân tích nguyên tử, nên chuẩn của nó không quá $\sum_{j > m} |c_j|$.
 :::
 
-::: example ex:hhs-telescoping (Một tổng lồng nhau)
+::: example ex:hhs-telescoping (Một tổng thu gọn)
 Cho $h_j = 2^{-j} \, 1_{[0, 2^j)}$ trên đường thẳng. Khi đó $h_j - h_{j+1}$ là $2^{-j-1}$ trên $[0, 2^j)$ và là $-2^{-j-1}$ trên $[2^j, 2^{j+1})$. Đây là một nguyên tử trên $[0, 2^{j+1})$, và
 $$ 1_{[0, 1)} - 2^{-m} \, 1_{[0, 2^m)} = \sum_{j=0}^{m-1} (h_j - h_{j+1}) $$ {#eq:hhs-telescoping}
-là tổng của $m$ nguyên tử (@fig:hhs-telescoping). Với $N = 2^m - 1$ khối $1_{[N, N+1)}$ là ảnh gương của $1_{[0, 1)}$ trong $[0, 2^m)$. Ta trừ đi ảnh gương của tổng, và khối rộng bị khử. Vậy $\lVert 1_{[0, 1)} - 1_{[N, N+1)} \rVert_{H^1} \le 2m = 2 \log_2 (N + 1)$.
+là tổng của $m$ nguyên tử (@fig:hhs-telescoping). Với $N = 2^m - 1$, khối $1_{[N, N+1)}$ là ảnh gương của $1_{[0, 1)}$ trong $[0, 2^m)$. Ta trừ đi ảnh gương của tổng, và khối rộng bị khử. Vậy $\lVert 1_{[0, 1)} - 1_{[N, N+1)} \rVert_{H^1} \le 2m = 2 \log_2 (N + 1)$.
 :::
 
 ::: figure fig:hhs-telescoping {fig=n13-hhs-telescoping width=0.95}
-Hàm $1_{[0, 1)} - \frac18 1_{[0, 8)}$ (trên cùng bên trái) và ba nguyên tử $h_0 - h_1$, $h_1 - h_2$ và $h_2 - h_3$ mà tổng của chúng là hàm này.
+Hàm $1_{[0, 1)} - \frac18 1_{[0, 8)}$ (góc trên bên trái) và ba nguyên tử $h_0 - h_1$, $h_1 - h_2$ và $h_2 - h_3$ mà tổng của chúng là hàm này.
 :::
 
 ## Các nguyên tử nhị phân
@@ -67,11 +67,11 @@ Với mỗi độ cao $2^k$ ta thay $f$ bằng trung bình của nó trên các 
 ::: proof
 Cho $k \in \mathbb{Z}$. Ta chọn các hình lập phương tối đại $R \in \mathcal{D}(Q)$ có tính chất sau: $|f_R| > 2^k$, hoặc $|f_{R'}| > 2^k$ với một con $R'$ của $R$. Cho $O_k$ là hợp của chúng. Nếu $R \ne Q$ được chọn, cha của $R$ không có tính chất này, nên $|f_R| \le 2^k$. Với $R = Q$ điều này đúng vì $f_Q = 0$. Do đó một hình lập phương được chọn có một con mà trên đó $M_Q f > 2^k$, và
 $$ |O_k| \le 2^n \, |\{ M_Q f > 2^k \}| . $$ {#eq:hhs-open-sets}
-Cho $g_k = f_R$ trên mỗi $R$ được chọn, và $g_k = f$ ở ngoài $O_k$. Tại $x \in Q \setminus O_k$ mọi hình lập phương $R \ni x$ có $|f_R| \le 2^k$. Vậy $|g_k| \le 2^k$ hầu khắp nơi, theo @prop:ldiff-nicely.
+Cho $g_k = f_R$ trên mỗi $R$ được chọn, và $g_k = f$ ở ngoài $O_k$. Tại $x \in Q \setminus O_k$ mọi hình lập phương $R \ni x$ đều có $|f_R| \le 2^k$. Vậy $|g_k| \le 2^k$ hầu khắp nơi, theo @prop:ldiff-nicely.
 
 *Các nguyên tử.* Tính chất với $k + 1$ kéo theo tính chất với $k$. Vậy mỗi hình lập phương được chọn cho $k + 1$ nằm trong một hình lập phương $R$ được chọn cho $k$. Ở ngoài $O_k$ ta có $g_{k+1} = f = g_k$. Trên $R$ cả $g_{k+1}$ và $g_k$ đều có tích phân $\int_R f$, vì ta đã thay $f$ bằng các trung bình trên những hình lập phương ở trong $R$. Vậy $(g_{k+1} - g_k) 1_R$ có tích phân $0$ và có cận $3 \cdot 2^k$, và nó là $3 \cdot 2^k |R|$ nhân với một nguyên tử trên $R$.
 
-*Tổng các hệ số.* Theo @eq:hhs-open-sets nó là
+*Tổng các hệ số.* Theo @eq:hhs-open-sets, tổng này là
 $$ \sum_{k \in \mathbb{Z}} 3 \cdot 2^k |O_k| \le 3 \cdot 2^n \int_Q \sum_{k \, : \, 2^k < M_Q f(x)} 2^k \, dx \le 6 \cdot 2^n \int_Q M_Q f \, dx . $$
 
 *Tổng các nguyên tử.* Chuỗi của tất cả các nguyên tử này hội tụ trong $L^1$, và các tổng riêng theo $k$ của nó là $g_{m+1} - g_{-m}$. Ta có $|g_{-m}| \le 2^{-m}$. Ngoài ra $|O_m| \to 0$ theo @eq:hhs-open-sets, và các tập $O_m$ giảm dần, nên $g_{m+1} \to f$ hầu khắp nơi. Do đó tổng là $f$.
@@ -84,7 +84,7 @@ Cho $1 < q \le \infty$, cho $Q$ là một hình lập phương, và cho $a \in L
 Theo @lem:hhs-dyadic ta chỉ cần chặn tích phân của $M_Q a$, và @exr:hhs-l2-atoms làm điều này. Ta gọi các hàm này là nguyên tử $L^q$. Vậy mỗi $f \in L^q$ có giá compact, với $q > 1$ và $\int f = 0$, đều thuộc $H^1$. Với $q = 1$ điều này sai.
 
 ::: example ex:hhs-not-hardy (Tích phân $0$ là chưa đủ)
-Cho $f(y) = \frac{1}{y \log^2 y}$ trên $(0, \frac12)$, $f = - \frac{1}{\log 2}$ trên $(1, 2)$, và $f = 0$ ở những nơi khác. Vì $\int_0^{1/2} \frac{dy}{y \log^2 y} = \frac{1}{\log 2}$, tích phân của $f$ là $0$. Với $0 < x < \frac12$ phần trên $(0, \frac12)$ cho, như trong @eq:hht-not-integrable,
+Cho $f(y) = \frac{1}{y \log^2 y}$ trên $(0, \frac12)$, $f = - \frac{1}{\log 2}$ trên $(1, 2)$, và $f = 0$ ở những nơi khác. Vì $\int_0^{1/2} \frac{dy}{y \log^2 y} = \frac{1}{\log 2}$, tích phân của $f$ là $0$. Với $0 < x < \frac12$, phần trên $(0, \frac12)$ cho, như trong @eq:hht-not-integrable,
 $$ |Hf(-x)| \ge \frac{1}{2 \pi x \, |\log x|} - \frac{1}{\pi \log 2} \int_1^2 \frac{dy}{x + y} \ge \frac{1}{2 \pi x \, |\log x|} - \frac1\pi . $$
 Vế phải không khả tích ở gần $0$, nên $Hf \notin L^1(\mathbb{R})$. Theo @thm:hhs-singular, $H$ ánh xạ $H^1$ vào $L^1$. Do đó $f \notin H^1$.
 :::
