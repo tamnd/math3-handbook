@@ -1,0 +1,12 @@
+key: edelman1988
+type: article
+authors: [Alan Edelman]
+title: Eigenvalues and condition numbers of random matrices
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 9
+number: 4
+year: 1988
+pages: 543-560
+doi: 10.1137/0609045
+open: false
+note: The exact law and the limit law of the smallest singular value and of the condition number of a square Gaussian matrix.
