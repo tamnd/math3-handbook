@@ -10,7 +10,7 @@ Chapter 3 needs it. There we take a small submodel of a large stage and collapse
 
 By @prop:cstr-l-absolute, finitely many axioms $\Lambda_L$ of ZF without the power set axiom are enough to make the function $\alpha \mapsto L_\alpha$ correct in a transitive class. We fix once and for all the sentence
 $$ \sigma = \text{(the conjunction of a finite list } \Lambda_\sigma) \wedge (\mathbf{V} = \mathbf{L}) . $$ {#eq:cstr-sigma}
-The list $\Lambda_\sigma$ consists of $\Lambda_L$, the axiom of infinity, and the finitely many axioms from which we prove that $\alpha \cup \{\alpha\}$ is an ordinal for each ordinal $\alpha$, so that there is no largest ordinal. All these are axioms of ZF, and none is the power set axiom.
+The list $\Lambda_\sigma$ consists of $\Lambda_L$, the axiom of infinity, and finitely many axioms that prove that there is no largest ordinal. For this they must give the ordinal $\alpha \cup \{\alpha\}$ for each $\alpha$. All these are axioms of ZF, and none is the power set axiom.
 
 The whole rest of this volume uses the same $\sigma$. We do not need to write it out. We need only the three things that it says: the stages are computed correctly, there is no largest ordinal, and each set is in a stage.
 

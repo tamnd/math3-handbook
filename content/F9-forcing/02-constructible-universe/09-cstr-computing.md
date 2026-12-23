@@ -83,7 +83,7 @@ for t, tuple := range ts {
 }
 ```
 
-Each round but the last adds a cell, so there are at most $n^k$ rounds, and each round looks at $k n$ changes for each of the $n^k$ tuples. This is fast for $k = 2$. For $V_4$, with 16 elements, we have 256 pairs. The program finds that $V_4$ falls into 16 blocks. So $|L_5| = 2^{16} = 65536$, and we get the sizes $0, 1, 2, 4, 16, 65536$ of the stages $L_0$ to $L_5$ from the definition of $\mathbf{L}$ alone.
+Each round but the last adds a cell, so there are at most $n^k$ rounds, and each round looks at $k n$ changes for each of the $n^k$ tuples. This is fast for $k = 2$. For $V_4$, with 16 elements, we have 256 pairs. The program finds that $V_4$ falls into 16 blocks. So $|L_5| = 2^{16} = 65536$, and we get the sizes $0, 1, 2, 4, 16, 65536$ of the stages $L_0$ to $L_5$ from the definition of $\mathbf{L}$, with no use of @prop:cstr-def-finite.
 
 ## Sets with twins
 

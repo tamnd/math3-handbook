@@ -6005,3 +6005,58 @@
     vi: [dừng bị chặn]
   home: F5/14-time/03-pnp-feasible
   prerequisites: [halting-problem, time-complexity]
+# F9 Chapter 2: the constructible universe
+- id: definable-power-set
+  term:
+    en: definable power set
+    vi: tập lũy thừa định nghĩa được
+  forms:
+    en: [definable power sets]
+    vi: [các tập lũy thừa định nghĩa được]
+  home: F9/02-constructible-universe/02-cstr-definable
+  prerequisites: [definable-set, zfc]
+- id: constructible-universe
+  term:
+    en: constructible universe
+    vi: vũ trụ xây dựng được
+  forms:
+    en: [constructible hierarchy, constructible in the sense of Gödel]
+    vi: [phân tầng xây dựng được, xây dựng được theo nghĩa Gödel]
+  home: F9/02-constructible-universe/03-cstr-levels
+  prerequisites: [definable-power-set, transfinite-recursion]
+- id: axiom-of-constructibility
+  term:
+    en: axiom of constructibility
+    vi: tiên đề xây dựng được
+  forms:
+    en: [$\mathbf{V} = \mathbf{L}$]
+    vi: [$\mathbf{V} = \mathbf{L}$]
+  home: F9/02-constructible-universe/05-cstr-minimal
+  prerequisites: [constructible-universe, inner-model]
+- id: relative-constructibility
+  term:
+    en: relative constructibility
+    vi: tính xây dựng được tương đối
+  forms:
+    en: [constructible relative to a set]
+    vi: [xây dựng được tương đối với một tập]
+  home: F9/02-constructible-universe/07-cstr-relative
+  prerequisites: [constructible-universe]
+- id: ordinal-definable-set
+  term:
+    en: ordinal definable set
+    vi: tập định nghĩa được từ số thứ tự
+  forms:
+    en: [ordinal definable, ordinal definable sets, definable from ordinals]
+    vi: [định nghĩa được từ số thứ tự, các tập định nghĩa được từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [definable-set, zf-reflection-principle]
+- id: hereditarily-ordinal-definable-set
+  term:
+    en: hereditarily ordinal definable set
+    vi: tập định nghĩa được di truyền từ số thứ tự
+  forms:
+    en: [hereditarily ordinal definable, hereditarily ordinal definable sets]
+    vi: [định nghĩa được di truyền từ số thứ tự]
+  home: F9/02-constructible-universe/08-cstr-hod
+  prerequisites: [ordinal-definable-set, inner-model]

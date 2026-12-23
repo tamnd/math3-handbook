@@ -66,7 +66,7 @@ Let $M$ be a transitive class in which the axioms of ZF without the power set ax
 :::
 
 ::: proof
-Let $A \in M$, and let $S$ be the set of all pairs $(\varphi, a)$ of a code and an assignment as in @def:cstr-def. By part 4 of @prop:absm-recursive-notions, the set of the codes, the set of the assignments and the relation $(A, \in) \models \varphi[a]$ are the same in $M$ and in $\mathbf{V}$, and the two sets are in $M$. The free variables of a code are given by a recursion on codes of the same kind. So $S \in M$, and $M$ reads the definition of $S$ correctly.
+Let $A \in M$, and let $S$ be the set of all pairs $(\varphi, a)$ of a code and an assignment as in @def:cstr-def. We use part 4 of @prop:absm-recursive-notions. The set of the codes and the set of the assignments are in $M$, and they are the same in $M$ and in $\mathbf{V}$. So is the relation $(A, \in) \models \varphi[a]$. The free variables of a code are given by a recursion on codes of the same kind. So $S \in M$, and $M$ reads the definition of $S$ correctly.
 
 For $(\varphi, a) \in S$ the set $D(A, \varphi, a)$ is in $M$ by separation in $M$. The formula in @eq:cstr-d has the same truth value in $M$ and in $\mathbf{V}$ for each $b \in A$. So $M$ computes the same set $D(A, \varphi, a)$. By replacement in $M$, applied to the set $S$, the set
 $$ \{D(A, \varphi, a) : (\varphi, a) \in S\} $$
