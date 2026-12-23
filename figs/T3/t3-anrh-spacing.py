@@ -8,8 +8,7 @@ from math import exp, isclose, pi
 import numpy as np
 
 from _anzf import zeros
-from mhb.figlib import FULL, figure
-from mhb.figlib.style import tint
+from mhb.figlib import FULL, figure, tint
 
 G = zeros(14, 1419.6, 0.02)
 assert len(G) == 1000 and isclose(G[-1], 1419.4225, abs_tol=1e-3), (len(G), G[-1])
