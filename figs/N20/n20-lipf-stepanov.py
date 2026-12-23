@@ -76,6 +76,6 @@ def draw(c):
         c.path([(y, s * y * y / 2) for y in np.linspace(a, b, n)], color="accent", width=1.6)
     c.point((0, 0), color="accent", r=2.0)
     x = -0.86
-    c.label((x, u(x)), "u", pos="above", gap=2)
-    c.label((-x, v(-x)), "v", pos="below", gap=2)
+    c.label((x, u(x)), "u", pos="above left", gap=3)
+    c.label((-x, v(-x)), "v", pos="below right", gap=3)
     c.label((0.86, 0.43), "f", pos="above left", color="accent", gap=2)
