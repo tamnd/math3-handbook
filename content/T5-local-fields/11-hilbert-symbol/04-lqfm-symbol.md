@@ -51,13 +51,13 @@ The map $K^\times \to K^\times/N_a \cong \{1, -1\}$ is a homomorphism. It has th
 If we define a sign by @eq:lqfm-symbol over $\mathbb{Q}$, then it is not multiplicative. For $a = -1$ the equation is $z^2 + x^2 = by^2$. None of the numbers $3$, $7$ and $21$ is a sum of two rational squares, so all three have the sign $-1$. But the product rule would give $(-1)(-1) = 1$ for $21 = 3 \cdot 7$. The set $N_a$ is a group over each field. The index $2$ is special for local fields.
 :::
 
-The group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$. Its dimension is $2$ if $q$ is odd, and $d + 2$ if $K$ is an extension of $\mathbb{Q}_2$ of degree $d$ (@cor:lcdv-square-classes). If we write the values $1$ and $-1$ as $0$ and $1$ in $\mathbb{F}_2$, then the symbol is a symmetric bilinear form on this space, and the theorem says that it is nondegenerate. Linear algebra then gives two facts that we use later.
+The group $K^\times/K^{\times 2}$ is a vector space over $\mathbb{F}_2$. Its dimension is $2$ if $q$ is odd, and $d + 2$ if $K$ is an extension of $\mathbb{Q}_2$ of degree $d$ (@cor:lcdv-square-classes, and @prop:padl-squares for $\mathbb{Q}_p$). If we write the values $1$ and $-1$ as $0$ and $1$ in $\mathbb{F}_2$, then the symbol is a symmetric bilinear form on this space, and the theorem says that it is nondegenerate. Linear algebra then gives two facts that we use later.
 
 ::: corollary cor:lqfm-duality (Prescribed symbols)
 Let $K$ be a local field of characteristic not $2$.
 
 1. Let $a, a' \in K^\times$ be such that $a$, $a'$ and $aa'$ are not squares. Then for all signs $s, s' \in \{1, -1\}$ there is an $x \in K^\times$ with $(a, x) = s$ and $(a', x) = s'$.
-2. If $N_a = N_{a'}$, then $aa'$ is a square. So two different quadratic extensions of $K$ in $\bar K$ have different norm groups. Each subgroup of index $2$ of $K^\times$ that contains $K^{\times 2}$ is the norm group of exactly one quadratic extension.
+2. If $N_a = N_{a'}$, then $aa'$ is a square. So two different quadratic extensions of $K$ in $\bar K$ have different norm groups. Each subgroup of index $2$ of $K^\times$ contains $K^{\times 2}$, and it is the norm group of exactly one quadratic extension.
 :::
 
 ::: proof
@@ -67,7 +67,7 @@ Let $K$ be a local field of characteristic not $2$.
 :::
 
 ::: example ex:lqfm-norm-groups (The seven norm groups of $\mathbb{Q}_2$)
-The classes of $\mathbb{Q}_2^\times$ modulo squares are $1, 3, 5, 7, 2, 6, 10, 14$. In @ex:lrmg-norms-three and @ex:lrmg-norms-two we found $N_3 = \{1, 5, 6, 14\}$ and $N_2 = \{1, 2, 7, 14\}$. The field $\mathbb{Q}_2(\sqrt5)$ is unramified, so by @prop:lunr-norm-units its norms are the numbers with even valuation, $N_5 = \{1, 3, 5, 7\}$. The rest follows from the bilinear form. For example $(6, b) = (2, b)(3, b)$. So $N_6$ contains the classes that are in both of $N_2$ and $N_3$ or in none of them, and this is $\{1, 14, 3, 10\}$.
+The classes of $\mathbb{Q}_2^\times$ modulo squares are $1, 3, 5, 7, 2, 6, 10, 14$. In @ex:lrmg-norms-three and @ex:lrmg-norms-two we found $N_3 = \{1, 5, 6, 14\}$ and $N_2 = \{1, 2, 7, 14\}$. The field $\mathbb{Q}_2(\sqrt5)$ is unramified, so by @prop:lunr-norm-units its norms are the numbers with even valuation, $N_5 = \{1, 3, 5, 7\}$. All three groups also follow from the formula @eq:lqfm-two in the next section. The rest follows from the bilinear form. For example $(6, b) = (2, b)(3, b)$. So $N_6$ contains the classes that are in both of $N_2$ and $N_3$ or in none of them, and this is $\{1, 14, 3, 10\}$.
 
 @fig:lqfm-norms shows all seven groups. It is the plane with seven points and seven lines: a line is a subgroup of order $4$ without the class $1$.
 :::

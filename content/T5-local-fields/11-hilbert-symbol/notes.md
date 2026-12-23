@@ -12,7 +12,7 @@ Witt changed the subject in 1937 [@witt1937]. He replaced the matrices by a vect
 
 ## Where it goes
 
-Chapter 12 puts the places together. It proves the product formula of Hilbert, and the theorem of Hasse and Minkowski: a quadratic form over $\mathbb{Q}$ has a nontrivial zero if it has one over $\mathbb{R}$ and over each $\mathbb{Q}_p$. Over $\mathbb{Q}_p$ there is always a zero from $5 = 2^2 + 1$ variables on. For forms of higher degree this question is hard. Chapter 10 returns to it, and shows a form of degree $4$ in $18$ variables that has no nontrivial zero over $\mathbb{Q}_2$.
+Chapter 12 puts the places together. It proves the product formula of Hilbert, and the theorem of Hasse and Minkowski: a quadratic form over $\mathbb{Q}$ has a nontrivial zero if it has one over $\mathbb{R}$ and over each $\mathbb{Q}_p$. Over $\mathbb{Q}_p$ there is always a zero from $5 = 2^2 + 1$ variables on. For forms of higher degree this question is hard. Chapter 10 treats it, and shows a form of degree $4$ in $18$ variables that has no nontrivial zero over $\mathbb{Q}_2$.
 
 In T6 the symbol becomes a special case of the reciprocity map: $(a, b)$ tells how the automorphism that belongs to $b$ acts on $\sqrt a$. There is such a symbol for $n$th roots if $K$ contains the $n$th roots of unity.
 

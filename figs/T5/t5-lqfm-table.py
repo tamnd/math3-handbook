@@ -41,7 +41,7 @@ assert [a for i, a in enumerate(CLASSES[2]) if TABLES[2][i][i] < 0] == [3, 7, 6,
 
 ALT = ("Three tables of the Hilbert symbol. The table for Q_2 has 8 rows and 8 columns with the classes 1, 3, 5, "
        "7, 2, 6, 10, 14. The tables for Q_3, with 1, -1, 3, -3, and for Q_5, with 1, 2, 5, 10, have 4 rows and 4 "
-       "columns. In each row but the first one half of the boxes are filled.")
+       "columns. The first row is empty, and in each other row half of the boxes are filled.")
 
 
 @figure("t5-lqfm-table", size=(FULL, 2.55), alt=ALT)

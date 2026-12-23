@@ -52,7 +52,7 @@ If $Q(x) = a$, then $(x, 1)$ is a zero of $Q(x) - ay^2$. Let $(x, y)$ be a zero 
 :::
 
 ::: pitfall pit:lqfm-universal (Universal does not mean isotropic)
-The form $x^2 + y^2$ over $\mathbb{F}_3$ takes the values $1 = 1 + 0$ and $2 = 1 + 1$. So it is universal, but it has no zero. Its discriminant is $1$, and $-1$ is not a square in $\mathbb{F}_3$. A second trap is the sign: a form of rank $2$ has a zero for $d = -1$, and not for $d = 1$.
+The form $x^2 + y^2$ over $\mathbb{F}_3$ takes the values $1 = 1 + 0$ and $2 = 1 + 1$. So it is universal, but it has no zero. Its discriminant is $1$, and $-1$ is not a square in $\mathbb{F}_3$. A second trap is the sign: the condition for a zero in rank $2$ is $d = -1$, and not $d = 1$.
 :::
 
 ## Cancellation
@@ -126,7 +126,7 @@ Let $\langle a_1, \dots, a_n \rangle \cong \langle b_1, \dots, b_n \rangle$ over
 ::: proof
 We use induction on $n$. For $n = 1$ we have $b_1 = a_1c^2$, and one step is enough. Let $n \geq 2$.
 
-*Bring $b_1$ to the first place.* The number $b_1$ is represented by the first form. Look at all diagonal forms $\langle c_1, \dots, c_n \rangle$ that we can reach by a chain from $\langle a_1, \dots, a_n \rangle$. Each of them represents $b_1$. Choose one of them, and a sum $b_1 = c_{i_1}x_1^2 + \dots + c_{i_r}x_r^2$ with different indices, such that $r$ is as small as possible. To exchange two entries is a step, so we may take $i_j = j$. Suppose $r \geq 2$. Then $c = c_1x_1^2 + c_2x_2^2$ is not $0$, because otherwise we could leave out these two terms. By @eq:lqfm-two-entries we can replace $c_1, c_2$ by $c, c_1c_2c$. Now $b_1 = c \cdot 1^2 + c_3x_3^2 + \dots + c_rx_r^2$ has only $r - 1$ terms. This contradicts the choice of $r$. So $r = 1$ and $b_1 = c_1x_1^2$. One more step replaces $c_1$ by $b_1$.
+*Bring $b_1$ to the first place.* The number $b_1$ is represented by the first form. Look at all diagonal forms $\langle c_1, \dots, c_n \rangle$ that we can reach by a chain from $\langle a_1, \dots, a_n \rangle$. Each of them represents $b_1$. Choose one of them, and a sum $b_1 = c_{i_1}x_1^2 + \dots + c_{i_r}x_r^2$ with different indices, such that $r$ is as small as possible. To exchange two entries is a step, so we may take $i_j = j$. Suppose $r \geq 2$. Then $c = c_1x_1^2 + c_2x_2^2$ is not $0$. Otherwise we could leave out these two terms, or $b_1 = 0$ for $r = 2$. By @eq:lqfm-two-entries we can replace $c_1, c_2$ by $c, c_1c_2c$. Now $b_1 = c \cdot 1^2 + c_3x_3^2 + \dots + c_rx_r^2$ has only $r - 1$ terms. This contradicts the choice of $r$. So $r = 1$ and $b_1 = c_1x_1^2$. One more step replaces $c_1$ by $b_1$.
 
 *Go on with the rest.* Now we have $\langle b_1, c_2, \dots, c_n \rangle \cong \langle b_1, b_2, \dots, b_n \rangle$. By @thm:lqfm-cancellation $\langle c_2, \dots, c_n \rangle \cong \langle b_2, \dots, b_n \rangle$. The induction hypothesis gives a chain for these forms, and it does not touch $b_1$.
 :::
@@ -136,7 +136,7 @@ We use induction on $n$. For $n = 1$ we have $b_1 = a_1c^2$, and one step is eno
 :::
 
 ::: figure fig:lqfm-chain {fig=t5-lqfm-chain width=0.95}
-A chain of equivalent diagonal forms over $\mathbb{Q}$. Each step changes the two marked entries. Under the arrow is the sum that gives the first new entry. The product of the entries changes by a square only.
+A chain of equivalent diagonal forms over $\mathbb{Q}$. The marked entries are the two that the step before has changed. Under the arrow is the sum that gives the first new entry, up to a square factor. The product of the entries changes by a square only.
 :::
 
 Suppose that an expression in the entries $a_1, \dots, a_n$ does not change in a step of such a chain. Then it depends only on the class of the form. In @sec:lqfm-hasse we use this for a product of symbols.

@@ -28,7 +28,7 @@ Which numbers in $\mathbb{Q}_p^\times$ are a sum of two squares of $\mathbb{Q}_p
 
 ::: exercise exr:lqfm-real {level=2}
 1. Find the symbol $(a, b)$ over $\mathbb{C}$ and over $\mathbb{R}$. Is @thm:lqfm-symbol true for these fields?
-2. Let $Q$ be a real form with $s$ negative entries in a diagonal form. Express $\varepsilon(Q)$ by $s$. For which $n$ do rank, $d$ and $\varepsilon$ decide the class over $\mathbb{R}$?
+2. Let $Q$ be a real form with $s$ negative entries in a diagonal form. We define $\varepsilon(Q)$ by @eq:lqfm-epsilon with the symbol of $\mathbb{R}$. By part 1 the proof of @thm:lqfm-hasse-invariant holds for $\mathbb{R}$ too. Express $\varepsilon(Q)$ by $s$. For which $n$ do rank, $d$ and $\varepsilon$ decide the class over $\mathbb{R}$?
 :::
 
 ::: exercise exr:lqfm-infinitely-many {level=2}

@@ -64,7 +64,7 @@ So the bad places are $3$ and $7$. In T2 the algorithm of Legendre gave the same
 For each $p$ the symbol is a finite table on the square classes. @fig:lqfm-table has it for $p = 2$, $3$ and $5$.
 
 ::: figure fig:lqfm-table {fig=t5-lqfm-table width=1.0}
-The Hilbert symbol on the square classes of $\mathbb{Q}_2$, $\mathbb{Q}_3$ and $\mathbb{Q}_5$. A filled box is the value $-1$ and an empty box is the value $1$. The tables are symmetric. In each row except the first one half of the boxes are filled.
+The Hilbert symbol on the square classes of $\mathbb{Q}_2$, $\mathbb{Q}_3$ and $\mathbb{Q}_5$. A filled box is the value $-1$ and an empty box is the value $1$. The tables are symmetric. The first row is empty, and in each other row half of the boxes are filled.
 :::
 
 ::: example ex:lqfm-table (How to read the table for $\mathbb{Q}_2$)
@@ -82,7 +82,7 @@ In general $(a, a)$ is not $1$. The correct rules are $(a, -a) = 1$ and $(a, a) 
 For $\mathbb{Q}_p$ we do not need the theorem of Chapter 7. The formulas can be found from the squares, and they show that the symbol is multiplicative.
 
 ::: proposition prop:lqfm-direct (A direct proof for $\mathbb{Q}_p$)
-The formula @eq:lqfm-odd for a local field with odd $q$ and the formula @eq:lqfm-two for $\mathbb{Q}_2$ follow from @prop:lqfm-norm, @prop:lqfm-unimodular and the description of the squares. They imply the statement of @thm:lqfm-symbol for these fields.
+The formula @eq:lqfm-odd for a local field with odd $q$ and the formula @eq:lqfm-two for $\mathbb{Q}_2$ follow from @prop:lqfm-norm, @prop:lqfm-unimodular and the description of the squares. For $\mathbb{Q}_p$ this is @prop:padl-squares. They imply the statement of @thm:lqfm-symbol for these fields.
 :::
 
 ::: proof
@@ -101,7 +101,7 @@ The formula @eq:lqfm-odd for a local field with odd $q$ and the formula @eq:lqfm
 *The theorem.* The Legendre symbol is multiplicative, and $e$ and $o$ are additive. So both formulas are multiplicative in $a$ and in $b$. Let $a$ not be a square, with $\alpha \in \{0, 1\}$. For odd $q$ take a unit $\eta$ whose class in $k$ is not a square. Then $(\pi u, \eta) = -1$, and $(u, \pi) = -1$ if $u$ is not a square. For $\mathbb{Q}_2$ we have $(2u, 5) = -1$, $(5, 2) = -1$, and $(u, -1) = -1$ for $u \equiv 3 \pmod 4$.
 :::
 
-So for $\mathbb{Q}_p$ the rest of this chapter needs only Chapter 3 and the squares. For a finite extension of $\mathbb{Q}_2$ there is no formula of this short form. There one computes the symbol from its rules, as in @exr:lqfm-gaussian for the field $\mathbb{Q}_2(i)$.
+So for $\mathbb{Q}_p$ Sections 6 and 7 need only Chapter 3 and the squares. For a finite extension of $\mathbb{Q}_2$ there is no formula of this short form. There one computes the symbol from its rules, as in @exr:lqfm-gaussian for the field $\mathbb{Q}_2(i)$.
 
 ::: check chk:lqfm-formulas
 1. Compute $(2, 5)$, $(6, 10)$ and $(-1, 15)$ over $\mathbb{Q}_2$, $\mathbb{Q}_3$ and $\mathbb{Q}_5$.

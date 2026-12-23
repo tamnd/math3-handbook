@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:lqfm-opening
 1. For example $(1, 3, 1)$, since $1 + 9 = 10 \equiv 3 \pmod 7$. Both $x$ and $y$ are units, so we can correct either of them. If we keep $y = 3$ and $z = 1$, then $x^2 = -6 \equiv 1 \pmod 7$ has a root in $\mathbb{Z}_7$.
 2. Let $(x, y, z)$ be a primitive zero in $\mathbb{Z}_3$. Then $x^2 + y^2 \equiv 0 \pmod 3$, so $3$ divides $x$ and $y$, and $9$ divides $3z^2$. So $3 \mid z$, a contradiction. For $p = 2$ take $y = 2$ and $z = 1$. Then $x^2 = -3 - 4 = -7$ has a solution.
-3. The argument for $p > 3$ in the text works if $p$ does not divide $2 \cdot 15$. So only $2$, $3$ and $5$ can be bad. The prime $3$ is bad, with the same proof as for $3z^2$. The prime $5$ is not bad, because $(1, 2, 0)$ is a smooth zero modulo $5$. Over $\mathbb{R}$ there is a zero. The number of bad places is even, so $2$ is bad.
+3. The argument for $p > 3$ in the text works if $p$ does not divide $2 \cdot 15$. So only $2$, $3$ and $5$ can be bad. The prime $3$ is bad, with the same proof as for $3z^2$. The prime $5$ is not bad, because $-1$ is a square in $\mathbb{Q}_5$, and this gives a zero with $z = 0$. Over $\mathbb{R}$ there is a zero. The number of bad places is even, so $2$ is bad.
 :::
 
 ::: answer chk:lqfm-forms

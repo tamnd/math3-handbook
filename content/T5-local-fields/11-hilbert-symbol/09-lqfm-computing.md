@@ -42,7 +42,7 @@ func Symbol(a, b, p int64) int {
 }
 ```
 
-The second program decides if a form has a zero. It needs only the numbers $d$ and $\varepsilon$.
+The second program decides if a form has a zero. It needs only the rank, $d$ and $\varepsilon$.
 
 ::: algorithm alg:lqfm-isotropic (Does the form have a zero?)
 Input: nonzero whole numbers $a_1, \dots, a_n$ and a prime $p$. Output: yes if $Q = \langle a_1, \dots, a_n \rangle$ has a nontrivial zero over $\mathbb{Q}_p$, and no if not.
@@ -54,7 +54,7 @@ Input: nonzero whole numbers $a_1, \dots, a_n$ and a prime $p$. Output: yes if $
 5. If $n = 4$, return yes exactly for $d \neq 1$ or $\varepsilon = (-1, -1)_p$.
 :::
 
-Step 2 is correct, because $\prod_{i < j}(a_i, a_j)$ is the product of the symbols $(a_1 \cdots a_{j - 1}, a_j)$. It needs $n - 1$ symbols and not $\frac{n(n - 1)}2$. In the program `Class` returns a small number in the square class, so two classes are equal exactly if the numbers are equal.
+Step 2 is correct, because $\prod_{i < j}(a_i, a_j)$ is the product of the symbols $(a_1 \cdots a_{j - 1}, a_j)$. Apart from the first symbol $(1, a_1) = 1$ it needs $n - 1$ symbols and not $\frac{n(n - 1)}2$. In the program `Class` returns a small number in the square class, so two classes are equal exactly if the numbers are equal.
 
 ```go file=examples/T5/hilbert/hilbert.go region=isotropic
 // Invariants returns the class of the discriminant and the Hasse invariant.

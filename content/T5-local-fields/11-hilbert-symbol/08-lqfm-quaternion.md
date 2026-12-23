@@ -4,7 +4,7 @@ title: Quaternion algebras
 
 The one anisotropic form of rank $4$ is the norm of an algebra. We write $\mathsf A_{a, b}$ for the [[quaternion-algebra|quaternion algebra]] of @def:csa-quaternion-algebra, since $(a, b)$ is the symbol in this chapter. It has the basis $1, i, j, ij$ with $i^2 = a$, $j^2 = b$ and $ji = -ij$. By @eq:csa-norm its norm is the quadratic form
 $$ N(x_0 + x_1i + x_2j + x_3ij) = x_0^2 - ax_1^2 - bx_2^2 + abx_3^2 , \qquad N \cong \langle 1, -a, -b, ab \rangle . $$ {#eq:lqfm-quaternion-norm}
-The norm is multiplicative, $N(xy) = N(x)N(y)$. By @prop:csa-quaternion-simple there are two cases. If $N$ is isotropic, then $\mathsf A_{a, b} \cong M_2(K)$, the algebra of matrices. If $N$ is anisotropic, then $\mathsf A_{a, b}$ is a division algebra.
+The norm is multiplicative, $N(xy) = N(x)N(y)$ (@prop:csa-quaternion-norm). By @prop:csa-quaternion-simple there are two cases. If $N$ is isotropic, then $\mathsf A_{a, b} \cong M_2(K)$, the algebra of matrices. If $N$ is anisotropic, then $\mathsf A_{a, b}$ is a division algebra.
 
 A quaternion $x_0 + v$ with $v = x_1i + x_2j + x_3ij$ has the *pure part* $v$. A quaternion is *pure* if $x_0 = 0$. For pure $v$ we have $N(v) = -v^2$.
 
