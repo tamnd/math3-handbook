@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G3-curves-and-surfaces/11-minimal-surfaces/02-msf-examples.md
-source_hash: "0a82300f"
+source_hash: "bd865b32"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mục này tập hợp các mặt cực tiểu cổ điển: mặt phẳng, mặ
 
 ## Mặt phẳng
 
-Một mặt phẳng có $N$ không đổi, nên $dN_p = 0$ và $H = 0$ tại mọi điểm. Một mặt liên thông với $k_1 = k_2 = 0$ ở khắp nơi là một mảnh của một mặt phẳng theo @thm:gmap-umbilical. Vậy mặt phẳng là mặt cực tiểu duy nhất mà mọi điểm của nó đều là [[planar-point|điểm dẹt]].
+Một mặt phẳng có $N$ không đổi, nên $dN_p = 0$ và $H = 0$ tại mọi điểm. Một mặt liên thông với $k_1 = k_2 = 0$ ở khắp nơi là một mảnh của một mặt phẳng theo @thm:gmap-umbilical. Vậy các mảnh mở liên thông của mặt phẳng là những mặt cực tiểu liên thông duy nhất mà mọi điểm đều là [[planar-point|điểm dẹt]].
 
 ## Mặt dây xích
 

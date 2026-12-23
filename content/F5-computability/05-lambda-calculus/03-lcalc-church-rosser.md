@@ -4,7 +4,7 @@ title: "The Church-Rosser theorem"
 
 A term with two redexes can be reduced in two ways. If they could end in two different normal forms, a term would not have one value. This section proves that they cannot.
 
-::: theorem thm:lcalc-church-rosser (Church-Rosser theorem)
+::: theorem thm:lcalc-church-rosser (Church-Rosser theorem) {lean="none: the proof needs parallel reduction, and it is long"}
 If $M \twoheadrightarrow_\beta N_1$ and $M \twoheadrightarrow_\beta N_2$, then there is a term $P$ with $N_1 \twoheadrightarrow_\beta P$ and $N_2 \twoheadrightarrow_\beta P$.
 :::
 
@@ -31,7 +31,7 @@ Left: one β-step on each side does not close the diamond, since the outer step 
 4. *Tiling.* By step 3, two parallel steps from $M$ meet at $M^*$. Given $M = A_0 \Rightarrow A_1 \Rightarrow \dots \Rightarrow A_m = N_1$ and $M = B_0 \Rightarrow \dots \Rightarrow B_n = N_2$, fill the rectangle of @fig:lcalc-diamond with $m n$ diamonds. Its far corner $P$ is reached from $N_1$ and from $N_2$, and step 1 gives the theorem.
 :::
 
-::: theorem thm:lcalc-unique-normal-form (Consequences of confluence)
+::: theorem thm:lcalc-unique-normal-form (Consequences of confluence) {lean="none: the proof needs the Church-Rosser theorem, which this library has not stated yet"}
 1. If $M =_\beta N$, then $M$ and $N$ have a common reduct: $M \twoheadrightarrow_\beta P$ and $N \twoheadrightarrow_\beta P$ for some $P$.
 2. A term has at most one β-normal form, up to α-equivalence.
 3. If $M =_\beta N$ and $N$ is in β-normal form, then $M \twoheadrightarrow_\beta N$.
@@ -51,7 +51,7 @@ Part 4 makes the calculus consistent: $\lambda x y.\, x \ne_\beta \lambda x y.\,
 
 Confluence does not say that every reduction finds the normal form: on $(\lambda x.\, y)\, \Omega$ applicative order never does. One strategy always does.
 
-::: theorem thm:lcalc-standardization (Standardization and normalization)
+::: theorem thm:lcalc-standardization (Standardization and normalization) {lean="none: the proof is long and is left to a later pass"}
 If $M$ has a β-normal form $N$, then normal order reaches $N$ from $M$ in finitely many steps.
 :::
 

@@ -53,7 +53,7 @@ A point $\mathbf{p}$ of $S$ is an **umbilical point**, or an umbilic, when $k_1 
 ::: lean def:gmap-umbilical
 :::
 
-All points of a plane are umbilical with $k = 0$, and all points of a sphere of radius $r$ are umbilical with $k = \pm 1/r$. A cylinder has no umbilics. An ellipsoid with three different axes has exactly four (@exr:gmap-ellipsoid-umbilics), and @fig:gmap-lines-curvature in the next section shows them. The plane and the sphere are the only connected surfaces with no other points.
+All points of a plane are umbilical with $k = 0$, and all points of a sphere of radius $r$ are umbilical with $k = \pm 1/r$. A cylinder has no umbilics. An ellipsoid with three different axes has exactly four (@exr:gmap-ellipsoid-umbilics), and @fig:gmap-lines-curvature in the next section shows them. Connected open pieces of planes and spheres are the only connected surfaces with no other points.
 
 ::: theorem thm:gmap-umbilical (Surfaces of umbilics)
 If all points of a connected regular surface $S$ are umbilical, then $S$ is contained in a plane or in a sphere.

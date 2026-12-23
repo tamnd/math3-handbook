@@ -1,0 +1,12 @@
+key: kesten1993
+type: article
+authors: [Harry Kesten]
+title: On the speed of convergence in first-passage percolation
+journal: The Annals of Applied Probability
+volume: 3
+number: 2
+year: 1993
+pages: 296-338
+doi: 10.1214/aoap/1177005426
+open: true
+note: Bounds the variance of the passage time between two points at the distance n by a constant times n, and gives exponential tails at the scale of the root of n.

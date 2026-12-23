@@ -1,0 +1,13 @@
+# The labels of figs/T5/t5-lhmk-decision.py in Vietnamese.
+'Do all $a_i$ have the same sign?': 'Mọi $a_i$ có cùng dấu không?'
+'yes': 'có'
+'no': 'không'
+'no zero at $v = \infty$': 'vô nghiệm tại $v = \infty$'
+'at each prime': 'tại mỗi số nguyên tố'
+'$-d(Q)$ is a square': '$-d(Q)$ là bình phương'
+'zero exactly if true': 'điều kiện cần và đủ'
+'one place is free': 'miễn kiểm tra một chỗ'
+'$d(Q) \neq 1$ or $\varepsilon_p = (-1, -1)_p$': '$d(Q) \neq 1$ hoặc $\varepsilon_p = (-1, -1)_p$'
+'no condition': 'không có điều kiện'
+'always a zero': 'luôn có nghiệm'
+'check $p = 2$ and the primes $p \mid a_1 \cdots a_n$': 'kiểm tra $p = 2$ và các số nguyên tố $p \mid a_1 \cdots a_n$'

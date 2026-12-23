@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G5-algebraic-topology/04-covering-spaces/solutions.md
-source_hash: "d29bc46d"
+source_hash: "1c3afcc4"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ Cho $x \in X$. Vì $p = p' \circ r$ nên thớ $p^{-1}(x)$ là hợp rời của
 ::: solution exr:covr-warsaw
 1. Cung nối đầu mút $(1, \sin 1)$ của đường cong với đoạn thẳng, nên mỗi điểm nằm trên một đường tới $(0, -1)$, và $Y$ liên thông đường. Cho $(0, y)$ là một điểm của đoạn thẳng. Một đĩa nhỏ quanh nó giao $Y$ theo những mảnh của đường cong không được nối với đoạn thẳng bên trong đĩa. Vậy $Y$ không liên thông đường địa phương tại đó.
 2. Cho $h$ là một vòng trong $Y$. Không có đường nào trong đường cong sin đóng chạy từ đường cong tới đoạn thẳng, nên $h$ đi vào và rời khỏi đường cong chỉ tại $(1, \sin 1)$. Mỗi lần $h$ ghé vào đường cong mà chạm tới $x < \frac12$ thì đi qua một quãng đường ít nhất $\frac12$, nên theo tính liên tục đều chỉ có hữu hạn lần ghé như vậy. Mỗi lần ghé có ảnh compact trong đường cong. Vậy với một $\varepsilon > 0$ nào đó, $h$ nằm trong hợp $A$ của đoạn thẳng, cung và phần của đường cong có $x \ge \varepsilon$. Tập này đồng phôi với một đoạn đóng, nên $h$ đồng luân không trong $A$ và do đó trong $Y$.
-3. Co đoạn thẳng lại thành một điểm $z_0$. Thương là một đường cong đóng đơn, nên ánh xạ thương là một ánh xạ $f \colon Y \to S^1$. Vì $\pi_1(Y)$ tầm thường nên @eq:covr-criterion đúng. Giả sử $f$ có một phép nâng $\tilde{f}$. Nó biến đoạn thẳng liên thông vào thớ rời rạc trên $z_0$, nên nó có một giá trị hằng $c$ ở đó. Cho $\gamma \colon [0, 1) \to Y$ chạy từ $(0, -1)$ dọc theo cung rồi dọc theo đường cong với $x \to 0$. Khi đó $f \circ \gamma$ chạy một vòng quanh đường tròn và tiến tới $z_0$, nên $\tilde{f} \circ \gamma$ tiến tới $c + 1$ hoặc $c - 1$. Nhưng $\gamma$ đến gần mỗi điểm của đoạn thẳng, nơi $\tilde{f}$ gần $c$, mâu thuẫn. Bước chứng minh tính liên tục thất bại, vì một điểm của đoạn thẳng không có lân cận liên thông đường nào.
+3. Co đoạn thẳng lại thành một điểm $z_0$. Thương là một đường cong đóng đơn, nên ánh xạ thương là một ánh xạ $f \colon Y \to S^1$. Vì $\pi_1(Y)$ tầm thường nên @eq:covr-criterion đúng. Giả sử $f$ có một phép nâng $\tilde{f}$. Nó biến đoạn thẳng liên thông vào thớ rời rạc trên $z_0$, nên nó có một giá trị hằng $c$ ở đó. Cho $\gamma \colon [0, 1) \to Y$ chạy từ $(0, -1)$ dọc theo cung rồi dọc theo đường cong với $x \to 0$. Khi đó $f \circ \gamma$ chạy một vòng quanh đường tròn và tiến tới $z_0$, nên $\tilde{f} \circ \gamma$ tiến tới $c + 1$ hoặc $c - 1$. Nhưng $\gamma$ đến gần mỗi điểm của đoạn thẳng, nơi $\tilde{f}$ gần $c$, mâu thuẫn. Bước chứng minh tính liên tục thất bại, vì một điểm của đoạn thẳng không có lân cận nhỏ nào liên thông đường.
 :::
 
 ::: solution exr:covr-orbit-plane

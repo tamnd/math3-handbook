@@ -1,7 +1,7 @@
 ---
 title: Nhiều loại
 source: content/P4-stochastic-processes/08-branching-processes/06-brp-multitype.md
-source_hash: "7c59be47"
+source_hash: "8ee34325"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Thế hệ thứ nhất cho $\mathbb{P}(Z_{n+1} = 0 \mid Z_0 = e_i) = f_i(s)$, t
 
 Có hai điều có thể hỏng. Thứ nhất, có thể có một loại không bao giờ xuất hiện trong con cháu của một loại khác. Ta loại trừ điều này bằng điều kiện $M$ là ma trận nguyên thủy: một lũy thừa $M^k$ nào đó chỉ có các phần tử dương. Thứ hai, mỗi cá thể có thể có đúng một con, hầu chắc chắn. Khi đó dòng không bao giờ tuyệt chủng. Ta gọi một quá trình như vậy là suy biến.
 
-::: lemma lem:brp-perron (Trị riêng lớn nhất)
+::: lemma lem:brp-perron (Trị riêng lớn nhất) {lean="none: định lý Perron-Frobenius không có trong Mathlib, nơi chỉ có định nghĩa Matrix.IsPrimitive"}
 Cho $M$ là một ma trận nguyên thủy với các phần tử không âm. Tồn tại $\rho > 0$ và một vectơ $u$ với các phần tử dương sao cho $Mu = \rho u$. Mọi trị riêng $\lambda$ của $M$ thỏa mãn $\lvert \lambda \rvert \le \rho$.
 :::
 
@@ -28,7 +28,7 @@ Viết $x \ge y$ nếu bất đẳng thức đúng ở từng phần tử. Gọi
 
 Đây là một phần của định lý Perron-Frobenius [@seneta2006, Chapter 1]. Số $\rho$ đóng vai trò của $m$, và $u_i$ là một giá trị cho một cá thể loại $i$. Giá trị tổng $Z_n \cdot u = \sum_i Z_{n,i} u_i$ tăng theo thừa số $\rho$ tính trung bình.
 
-::: proposition prop:brp-multitype (Tuyệt chủng với nhiều loại)
+::: proposition prop:brp-multitype (Tuyệt chủng với nhiều loại) {lean="none: chứng minh dựa vào định lý Perron-Frobenius, mà Lean chưa có"}
 Cho $M$ là ma trận nguyên thủy, và giả sử quá trình không suy biến. Nếu $\rho \le 1$ thì $q_i = 1$ với mọi loại $i$. Nếu $\rho > 1$ thì $q_i < 1$ với mọi loại $i$.
 :::
 

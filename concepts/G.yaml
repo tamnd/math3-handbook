@@ -10678,20 +10678,20 @@
 - id: compact-maximal-torus
   term:
     en: maximal torus of a compact group
-    vi: xuyến cực đại của nhóm compact
+    vi: xuyến tối đại của nhóm compact
   forms:
     en: [maximal tori of a compact group]
-    vi: [các xuyến cực đại của nhóm compact]
+    vi: [các xuyến tối đại của nhóm compact]
   home: G12/08-maximal-tori/02-mtor-tori
   prerequisites: [torus, lie-group]
   mathlib: none
 - id: weyl-group-of-torus
   term:
     en: Weyl group of a maximal torus
-    vi: nhóm Weyl của xuyến cực đại
+    vi: nhóm Weyl của xuyến tối đại
   forms:
     en: [Weyl groups of maximal tori]
-    vi: [các nhóm Weyl của xuyến cực đại]
+    vi: [các nhóm Weyl của xuyến tối đại]
   home: G12/08-maximal-tori/03-mtor-weyl-group
   prerequisites: [compact-maximal-torus, normalizer]
   mathlib: none
@@ -10824,6 +10824,304 @@
   home: G13/12-functor-of-points/07-fop-moduli
   prerequisites: [representable-functor, universal-element]
   mathlib: none
+- id: weyl-integration-formula
+  term:
+    en: Weyl integration formula
+    vi: công thức tích phân Weyl
+  forms:
+    en: []
+    vi: []
+  home: G12/09-weyl-formulas/02-wint-integration
+  prerequisites: [compact-maximal-torus, weyl-group-of-torus]
+  mathlib: none
+- id: cocharacter-lattice
+  term:
+    en: cocharacter lattice
+    vi: dàn đối đặc trưng
+  forms:
+    en: [cocharacter lattices]
+    vi: [các dàn đối đặc trưng]
+  home: G12/09-weyl-formulas/03-wint-weights
+  prerequisites: [compact-maximal-torus]
+  mathlib: none
+- id: integral-weight-torus
+  term:
+    en: analytically integral weight
+    vi: trọng nguyên giải tích
+  forms:
+    en: [analytically integral weights]
+    vi: [các trọng nguyên giải tích]
+  home: G12/09-weyl-formulas/03-wint-weights
+  prerequisites: [cocharacter-lattice]
+  mathlib: none
+- id: gelfand-tsetlin-pattern
+  term:
+    en: Gelfand-Tsetlin pattern
+    vi: mẫu Gelfand-Tsetlin
+  forms:
+    en: [Gelfand-Tsetlin patterns]
+    vi: [các mẫu Gelfand-Tsetlin]
+  home: G12/09-weyl-formulas/07-wint-unitary
+  prerequisites: [integral-weight-torus]
+- id: lattice-in-lie-group
+  term:
+    en: lattice in a Lie group
+    vi: dàn trong nhóm Lie
+  forms:
+    en: [lattices in a Lie group, lattices in Lie groups, lattice in $G$, lattices in $G$]
+    vi: [các dàn trong nhóm Lie]
+  home: G12/12-lattices/02-mahl-lattices
+  prerequisites: [unimodular-group, weil-integration-formula]
+  mathlib: none
+- id: covolume-lie
+  term:
+    en: covolume of a discrete subgroup
+    vi: đối thể tích của nhóm con rời rạc
+  forms:
+    en: [covolumes of discrete subgroups]
+    vi: [các đối thể tích của nhóm con rời rạc]
+  home: G12/12-lattices/02-mahl-lattices
+  prerequisites: [lattice-in-lie-group]
+  mathlib: none
+- id: siegel-set
+  term:
+    en: Siegel set
+    vi: tập Siegel
+  forms:
+    en: [Siegel sets]
+    vi: [các tập Siegel]
+  home: G12/12-lattices/04-mahl-siegel
+  prerequisites: [left-haar-measure]
+  mathlib: none
+- id: space-of-lattices
+  term:
+    en: space of unimodular lattices
+    vi: không gian các dàn đơn modula
+  forms:
+    en: [spaces of unimodular lattices]
+    vi: [các không gian dàn đơn modula]
+  home: G12/12-lattices/05-mahl-criterion
+  prerequisites: [lattice-in-lie-group]
+  mathlib: none
+- id: mahler-criterion
+  term:
+    en: Mahler's compactness criterion
+    vi: tiêu chuẩn compact Mahler
+  forms:
+    en: [criterion of Mahler, Mahler's criterion]
+    vi: [tiêu chuẩn Mahler]
+  home: G12/12-lattices/05-mahl-criterion
+  prerequisites: [space-of-lattices, siegel-set]
+  mathlib: none
+- id: cartan-involution
+  term:
+    en: Cartan involution
+    vi: phép đối hợp Cartan
+  forms:
+    en: [Cartan involutions]
+    vi: [các phép đối hợp Cartan]
+  home: G12/11-noncompact-groups/02-ncss-involution
+  prerequisites: [killing-form]
+  mathlib: none
+- id: cartan-decomposition
+  term:
+    en: Cartan decomposition
+    vi: phân tích Cartan
+  forms:
+    en: [Cartan decompositions]
+    vi: [các phân tích Cartan]
+  home: G12/11-noncompact-groups/03-ncss-cartan
+  prerequisites: [cartan-involution]
+  mathlib: none
+- id: restricted-root
+  term:
+    en: restricted root
+    vi: nghiệm hạn chế
+  forms:
+    en: [restricted roots]
+    vi: [các nghiệm hạn chế]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [cartan-involution, root-system]
+  mathlib: none
+- id: real-rank
+  term:
+    en: real rank
+    vi: hạng thực
+  forms:
+    en: [real ranks]
+    vi: [các hạng thực]
+  home: G12/11-noncompact-groups/04-ncss-restricted
+  prerequisites: [restricted-root]
+  mathlib: none
+- id: iwasawa-decomposition
+  term:
+    en: Iwasawa decomposition
+    vi: phân tích Iwasawa
+  forms:
+    en: [Iwasawa decompositions]
+    vi: [các phân tích Iwasawa]
+  home: G12/11-noncompact-groups/05-ncss-iwasawa
+  prerequisites: [cartan-decomposition, restricted-root]
+  mathlib: none
+- id: real-parabolic-subgroup
+  term:
+    en: standard real parabolic subgroup
+    vi: nhóm con parabolic thực chuẩn
+  forms:
+    en: [standard real parabolic subgroups]
+    vi: [các nhóm con parabolic thực chuẩn]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [iwasawa-decomposition]
+  mathlib: none
+- id: bruhat-decomposition-real
+  term:
+    en: Bruhat decomposition of a real group
+    vi: phân tích Bruhat của một nhóm thực
+  forms:
+    en: [Bruhat decompositions of a real group]
+    vi: [các phân tích Bruhat của một nhóm thực]
+  home: G12/11-noncompact-groups/07-ncss-bruhat
+  prerequisites: [real-parabolic-subgroup]
+  mathlib: none
+- id: compact-real-form
+  term:
+    en: compact real form
+    vi: dạng thực compact
+  forms:
+    en: [compact real forms]
+    vi: [các dạng thực compact]
+  home: G12/10-compact-classification/04-ccls-compact-form
+  prerequisites: [real-form]
+  mathlib: none
+- id: compact-root-datum
+  term:
+    en: root datum of a compact group
+    vi: dữ liệu nghiệm của nhóm compact
+  forms:
+    en: [root data of compact groups]
+    vi: [các dữ liệu nghiệm của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [root-of-compact-group]
+  mathlib: none
+- id: dual-root-datum-compact
+  term:
+    en: dual datum of a compact group
+    vi: dữ liệu nghiệm đối ngẫu của nhóm compact
+  forms:
+    en: [dual data of compact groups]
+    vi: [các dữ liệu nghiệm đối ngẫu của nhóm compact]
+  home: G12/10-compact-classification/05-ccls-root-datum
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: simple-compact-group
+  term:
+    en: simple compact Lie group
+    vi: nhóm Lie compact đơn
+  forms:
+    en: [simple compact Lie groups]
+    vi: [các nhóm Lie compact đơn]
+  home: G12/10-compact-classification/07-ccls-table
+  prerequisites: [compact-root-datum]
+  mathlib: none
+- id: octonions
+  term:
+    en: octonions
+    vi: các số octonion
+  forms:
+    en: [octonion]
+    vi: [số octonion]
+  home: G12/10-compact-classification/08-ccls-g2
+  prerequisites: []
+  mathlib: none
+# G9 Differential Topology, Chapter 1: Sard's theorem.
+- id: flat-decomposition-lemma
+  term:
+    en: Morse's decomposition lemma
+    vi: bổ đề phân tách của Morse
+  home: G9/01-sard-theorem/03-msrd-flat
+  prerequisites: [implicit-function, measure-zero]
+- id: morse-sard-theorem
+  term:
+    en: Morse-Sard theorem
+    vi: định lý Morse-Sard
+  home: G9/01-sard-theorem/04-msrd-theorem
+  prerequisites: [flat-decomposition-lemma, sard-theorem, critical-value-smooth-map]
+- id: closed-whitney-embedding
+  term:
+    en: closed Whitney embedding
+    vi: phép nhúng Whitney đóng
+  forms:
+    en: [closed Whitney embeddings]
+    vi: [các phép nhúng Whitney đóng]
+  home: G9/01-sard-theorem/07-msrd-whitney
+  prerequisites: [whitney-embedding-theorem, exhaustion-function, proper-map]
+# G9 Differential Topology, Chapter 2: transversality.
+- id: whitney-approximation-theorem
+  term:
+    en: Whitney approximation theorem
+    vi: định lý xấp xỉ Whitney
+  home: G9/02-transversality/03-trnv-approximation
+  prerequisites: [smooth-retraction, smooth-partition-of-unity, tubular-neighbourhood]
+- id: transversality-homotopy-theorem
+  term:
+    en: transversality homotopy theorem
+    vi: định lý đồng luân về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transverse-maps, smooth-homotopy, sard-theorem]
+- id: transversality-extension-theorem
+  term:
+    en: transversality extension theorem
+    vi: định lý mở rộng về tính hoành
+  home: G9/02-transversality/04-trnv-theorem
+  prerequisites: [transversality-homotopy-theorem]
+- id: stable-class-of-maps
+  term:
+    en: stable class of maps
+    vi: lớp ánh xạ ổn định
+  forms:
+    en: [stable classes of maps, stable class]
+    vi: [các lớp ánh xạ ổn định, lớp ổn định]
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [smooth-map-of-manifolds]
+- id: strong-c1-topology
+  term:
+    en: strong $C^1$ topology
+    vi: tôpô $C^1$ mạnh
+  home: G9/02-transversality/06-trnv-stability
+  prerequisites: [stable-class-of-maps]
+- id: jet-of-map
+  term:
+    en: jet of a map
+    vi: jet của một ánh xạ
+  forms:
+    en: [jets of maps, jet, jets]
+    vi: [các jet của ánh xạ, jet]
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [smooth-map-of-manifolds]
+- id: jet-transversality-theorem
+  term:
+    en: jet transversality theorem
+    vi: định lý hoành cho jet
+  home: G9/02-transversality/07-trnv-jets
+  prerequisites: [jet-of-map, transverse-maps, sard-theorem]
+- id: fold-point
+  term:
+    en: fold point
+    vi: điểm gấp
+  forms:
+    en: [fold points, fold, folds]
+    vi: [các điểm gấp]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [jet-of-map, critical-point-smooth-map]
+- id: cusp-point
+  term:
+    en: cusp point
+    vi: điểm lùi
+  forms:
+    en: [cusp points]
+    vi: [các điểm lùi]
+  home: G9/02-transversality/08-trnv-generic
+  prerequisites: [fold-point]
 # G17 Geometric Group Theory, Chapter 1: Cayley graphs and the word metric.
 - id: word-length
   term:

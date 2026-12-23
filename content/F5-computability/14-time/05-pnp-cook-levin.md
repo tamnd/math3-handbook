@@ -13,7 +13,7 @@ The *local rule* $f$ gives the symbol of cell $x$ after a step from the symbols 
 3. If $c = (\mathord{-}, a)$ and $r = (p, e)$ with $\delta(p, e) = (b, \mathrm{L}, p')$, then $f = (p', a)$.
 4. In all other cases $f = c$.
 
-::: theorem thm:pnp-bounded-tableau (The bounded tableau)
+::: theorem thm:pnp-bounded-tableau (The bounded tableau) {lean="none: the proof builds the tableau formula of a run, and it is long"}
 Let $u$ be a word, $m \ge 0$ and $T \ge 1$ with $|u| + m \le T + 1$. Let $\varphi$ be the CNF formula with a variable $z_{t, x, \sigma}$ for $0 \le t, x \le T$ and each cell symbol $\sigma$, and with these clauses.
 
 (a) For each $t$ and $x$: the clause $\bigvee_{\sigma} z_{t, x, \sigma}$, and $\neg z_{t, x, \sigma} \vee \neg z_{t, x, \tau}$ for $\sigma \ne \tau$.
@@ -33,7 +33,7 @@ For a word $y$ let $h$ be the number of steps of $M$ on $u y$, with $h = \infty$
 If $h \le T$, set $z_{t, x, \sigma}$ true exactly when cell $x$ of $R_t$ is $\sigma$. Then (a) and (b) hold, (c) by the claim, and (d) since $R_T$ is the halting configuration. Conversely, let an assignment satisfy $\varphi$. By (a) each cell of each row has exactly one symbol, and by (b) row $0$ is $R_0$ for the word $y$ that it holds in the cells $|u|, \dots, |u| + m - 1$. By induction on $t$, row $t$ is $R_t$: its windows have at most one head by the invariant, so (c) forces row $t + 1$ to be $R_{t + 1}$ by the claim. By (d), $R_T$ has a halting symbol. If $h > T$, then $R_T$ is the configuration after $T$ steps, and its head is on a symbol with a row of $\delta$. So $h \le T$.
 :::
 
-::: proposition prop:pnp-tableau-size (Size of the tableau)
+::: proposition prop:pnp-tableau-size (Size of the tableau) {lean="none: the statement uses the tableau formula, which this library has not stated yet"}
 The formula $\varphi$ of @thm:pnp-bounded-tableau has $(T + 1)^2 s$ variables and
 $$ N = (T + 1)^2 \Bigl( 1 + \frac{s(s - 1)}{2} \Bigr) + (T + 1) + T \bigl( 2 g^2 (1 + 2q) + (T - 1) g^3 (1 + 3q) \bigr) + 1 $$ {#eq:pnp-tableau-count}
 clauses, and $N \le (T + 1)^2 \bigl( s^2 + g^3 (1 + 3q) \bigr)$.

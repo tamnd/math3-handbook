@@ -1,14 +1,14 @@
 ---
 title: Tiêu chuẩn đạo hàm cấp hai
 source: content/N2-multivariable-calculus/07-extrema/03-ext-second-test.md
-source_hash: "5d39c91b"
+source_hash: "24b55783"
 translator: agent
 reviewed_by: ""
 ---
 
 Tiêu chuẩn của N1 nói rằng $f'(c) = 0$ và $f''(c) > 0$ cho một cực tiểu địa phương ngặt (@thm:second-derivative-test). Với nhiều biến, ma trận Hesse thay cho $f''(c)$, và loại của nó theo @sec:ext-quadratic thay cho dấu.
 
-::: theorem thm:second-derivative-test-rn (Tiêu chuẩn đạo hàm cấp hai trong $\mathbb{R}^n$)
+::: theorem thm:second-derivative-test-rn (Tiêu chuẩn đạo hàm cấp hai trong $\mathbb{R}^n$) {lean="none: chứng minh cần công thức Taylor cấp hai trong R^n, mà thư viện này chưa phát biểu"}
 Cho $U \subseteq \mathbb{R}^n$ là tập mở, cho $f \colon U \to \mathbb{R}$ thuộc lớp $C^2$, và cho $\mathbf{a} \in U$ là một điểm tới hạn của $f$. Đặt $H = H_f(\mathbf{a})$.
 
 1. Nếu $H$ xác định dương, thì $f$ có cực tiểu địa phương ngặt tại $\mathbf{a}$.
@@ -34,7 +34,7 @@ Vậy $f$ có cực tiểu địa phương ngặt tại $\mathbf{a}$.
 
 Với hai biến, @prop:ext-two-by-two-forms biến định lý thành một tiêu chuẩn dùng một số duy nhất, định thức của ma trận Hesse.
 
-::: proposition prop:two-by-two-test (Tiêu chuẩn đạo hàm cấp hai cho hai biến)
+::: proposition prop:two-by-two-test (Tiêu chuẩn đạo hàm cấp hai cho hai biến) {lean="none: chứng minh cần công thức Taylor cấp hai trong R^n, mà thư viện này chưa phát biểu"}
 Cho $U \subseteq \mathbb{R}^2$ là tập mở, cho $f \colon U \to \mathbb{R}$ thuộc lớp $C^2$, và cho $\mathbf{a} \in U$ là một điểm tới hạn của $f$. Đặt
 $$ D = f_{xx}(\mathbf{a}) \, f_{yy}(\mathbf{a}) - f_{xy}(\mathbf{a})^2 . $$
 

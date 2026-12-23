@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một xuyến cực đại $T$ tác động trên đại số Lie của $G$ bởi $\operatorname{Ad}$. Các trọng của tác động này là các nghiệm. A9 tìm chúng bằng đại số, còn ở đây chúng đến từ nhóm.
+Một xuyến tối đại $T$ tác động trên đại số Lie của $G$ bởi $\operatorname{Ad}$. Các trọng của tác động này là các nghiệm. A9 tìm chúng bằng đại số, còn ở đây chúng đến từ nhóm.
 
 ::: definition def:mtor-roots (Nghiệm)
-Cho $T$ là một xuyến cực đại của một nhóm Lie compact liên thông $G$. Với $\lambda \in X^*(T)$, cho $\mathfrak{g}_\lambda$ là không gian các $Z \in \mathfrak{g}_{\mathbb{C}}$ với $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ với mọi $t \in T$. Một **nghiệm của nhóm Lie compact** $G$ đối với $T$ là một trọng $\alpha \ne 0$ với $\mathfrak{g}_\alpha \ne 0$. Tập các nghiệm là $\Phi$.
+Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$. Với $\lambda \in X^*(T)$, cho $\mathfrak{g}_\lambda$ là không gian các $Z \in \mathfrak{g}_{\mathbb{C}}$ với $\operatorname{Ad}(t)Z = e^\lambda(t)Z$ với mọi $t \in T$. Một **nghiệm của nhóm Lie compact** $G$ đối với $T$ là một trọng $\alpha \ne 0$ với $\mathfrak{g}_\alpha \ne 0$. Tập các nghiệm là $\Phi$.
 :::
 
-Các toán tử $\operatorname{Ad}(t)$ là unita với một tích vô hướng Hermite trên $\mathfrak{g}_{\mathbb{C}}$ (@thm:lhaa-averaging), và chúng giao hoán. Theo @thm:spec-commuting, có một cơ sở gồm các vectơ riêng chung. Với mỗi vectơ đó, trị riêng là một đồng cấu liên tục $T \to U(1)$, nên nó là một $e^\lambda$ nào đó. Không gian ứng với $\lambda = 0$ gồm các $Z$ với $[\mathfrak{t}, Z] = 0$. Phần thực và phần ảo của chúng giao hoán với $\mathfrak{t}$, và $\mathfrak{t}$ là abel cực đại. Vậy không gian này là $\mathfrak{t}_{\mathbb{C}}$, và
+Các toán tử $\operatorname{Ad}(t)$ là unita với một tích vô hướng Hermite trên $\mathfrak{g}_{\mathbb{C}}$ (@thm:lhaa-averaging), và chúng giao hoán. Theo @thm:spec-commuting, có một cơ sở gồm các vectơ riêng chung. Với mỗi vectơ đó, trị riêng là một đồng cấu liên tục $T \to U(1)$, nên nó là một $e^\lambda$ nào đó. Không gian ứng với $\lambda = 0$ gồm các $Z$ với $[\mathfrak{t}, Z] = 0$. Phần thực và phần ảo của chúng giao hoán với $\mathfrak{t}$, và $\mathfrak{t}$ là abel tối đại. Vậy không gian này là $\mathfrak{t}_{\mathbb{C}}$, và
 $$ \mathfrak{g}_{\mathbb{C}} = \mathfrak{t}_{\mathbb{C}} \oplus \bigoplus_{\alpha \in \Phi} \mathfrak{g}_\alpha , \qquad [H, Z] = \alpha(H)Z \;\; \text{với } H \in \mathfrak{t}_{\mathbb{C}} , \; Z \in \mathfrak{g}_\alpha . $$ {#eq:mtor-root-spaces}
 Các nghiệm có giá trị thực trên $i\mathfrak{t}$. Cho $\sigma(X + iY) = X - iY$ với $X, Y \in \mathfrak{g}$. Ánh xạ $\operatorname{Ad}(t)$ giao hoán với $\sigma$, và $\overline{e^\alpha(t)} = e^{-\alpha}(t)$. Vậy $\sigma\mathfrak{g}_\alpha = \mathfrak{g}_{-\alpha}$, và cùng với $\alpha$ thì $-\alpha$ cũng là một nghiệm.
 
@@ -37,7 +37,7 @@ trong đó $\mathfrak{z}$ là tâm của $\mathfrak{g}$, và dạng Killing củ
 Cho $G$ là một nhóm Lie compact liên thông với $\mathfrak{g} = \mathfrak{z} \oplus \mathfrak{s}$ như trong @eq:mtor-split.
 
 1. $G$ là một xuyến khi và chỉ khi $\mathfrak{s} = 0$, và khi và chỉ khi $\Phi$ rỗng.
-2. Cho $\mathfrak{s} \ne 0$. Khi đó $\mathfrak{s}_{\mathbb{C}}$ là nửa đơn, $\mathfrak{t} = \mathfrak{z} \oplus \mathfrak{t}_{\mathfrak{s}}$ với $\mathfrak{t}_{\mathfrak{s}} = \mathfrak{t} \cap \mathfrak{s}$, và $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là một [[toral-subalgebra|đại số con xuyến]] cực đại của $\mathfrak{s}_{\mathbb{C}}$. Mỗi nghiệm của $G$ bằng $0$ trên $\mathfrak{z}$. Phép hạn chế lên $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là một song ánh từ $\Phi$ đến các nghiệm của $\mathfrak{s}_{\mathbb{C}}$ theo nghĩa của @def:rtsp-root, và các không gian nghiệm là như nhau.
+2. Cho $\mathfrak{s} \ne 0$. Khi đó $\mathfrak{s}_{\mathbb{C}}$ là nửa đơn, $\mathfrak{t} = \mathfrak{z} \oplus \mathfrak{t}_{\mathfrak{s}}$ với $\mathfrak{t}_{\mathfrak{s}} = \mathfrak{t} \cap \mathfrak{s}$, và $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là một [[toral-subalgebra|đại số con xuyến]] tối đại của $\mathfrak{s}_{\mathbb{C}}$. Mỗi nghiệm của $G$ bằng $0$ trên $\mathfrak{z}$. Phép hạn chế lên $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là một song ánh từ $\Phi$ đến các nghiệm của $\mathfrak{s}_{\mathbb{C}}$ theo nghĩa của @def:rtsp-root, và các không gian nghiệm là như nhau.
 3. Mỗi $\mathfrak{g}_\alpha$ có số chiều $1$, các nghiệm duy nhất trong $\Phi$ tỉ lệ với $\alpha$ là $\pm\alpha$, và $\dim G = \dim T + |\Phi|$.
 :::
 
@@ -46,7 +46,7 @@ Cho $G$ là một nhóm Lie compact liên thông với $\mathfrak{g} = \mathfrak
 
 *Phần 2.* Dạng Killing của $\mathfrak{s}_{\mathbb{C}}$ là mở rộng song tuyến tính phức của dạng Killing của $\mathfrak{s}$, nên nó không suy biến. Theo @thm:kill-cartan-semisimple, $\mathfrak{s}_{\mathbb{C}}$ là nửa đơn. Đại số con $\mathfrak{t} + \mathfrak{z}$ là abel, nên $\mathfrak{z} \subseteq \mathfrak{t}$. Nếu $H = Z + S \in \mathfrak{t}$ với $Z \in \mathfrak{z}$ và $S \in \mathfrak{s}$ thì $S = H - Z \in \mathfrak{t}$. Vậy $\mathfrak{t} = \mathfrak{z} \oplus \mathfrak{t}_{\mathfrak{s}}$.
 
-Theo @eq:mtor-root-spaces, các phần tử của $\mathfrak{t}_{\mathfrak{s}}$ tác động trên $\mathfrak{s}_{\mathbb{C}}$ bởi các toán tử chéo hóa được, và chúng giao hoán. Vậy $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là đại số con xuyến (@prop:rtsp-commuting-toral). Một đại số con xuyến lớn hơn là abel (@prop:rtsp-toral-abelian), nên nó giao hoán với $\mathfrak{t}_{\mathfrak{s}}$, và cũng giao hoán với $\mathfrak{z}$. Theo @eq:mtor-root-spaces, nó nằm trong $\mathfrak{t}_{\mathbb{C}} \cap \mathfrak{s}_{\mathbb{C}} = (\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$. Vậy đại số này cực đại.
+Theo @eq:mtor-root-spaces, các phần tử của $\mathfrak{t}_{\mathfrak{s}}$ tác động trên $\mathfrak{s}_{\mathbb{C}}$ bởi các toán tử chéo hóa được, và chúng giao hoán. Vậy $(\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$ là đại số con xuyến (@prop:rtsp-commuting-toral). Một đại số con xuyến lớn hơn là abel (@prop:rtsp-toral-abelian), nên nó giao hoán với $\mathfrak{t}_{\mathfrak{s}}$, và cũng giao hoán với $\mathfrak{z}$. Theo @eq:mtor-root-spaces, nó nằm trong $\mathfrak{t}_{\mathbb{C}} \cap \mathfrak{s}_{\mathbb{C}} = (\mathfrak{t}_{\mathfrak{s}})_{\mathbb{C}}$. Vậy đại số này tối đại.
 
 Cho $Z \in \mathfrak{g}_\alpha$ với $\alpha \in \Phi$. Vì $[\mathfrak{z}, Z] = 0$, nghiệm $\alpha$ bằng $0$ trên $\mathfrak{z}$. Vậy nó không bằng $0$ trên $\mathfrak{t}_{\mathfrak{s}}$, và các nghiệm khác nhau có các hạn chế khác nhau. Chọn $H \in \mathfrak{t}$ với $\alpha(H) \ne 0$. Khi đó $Z = \alpha(H)^{-1}[H, Z] \in \mathfrak{s}_{\mathbb{C}}$. Vậy phân tích @eq:mtor-root-spaces, hạn chế lên $\mathfrak{s}_{\mathbb{C}}$, là phân tích của @prop:rtsp-decomposition.
 

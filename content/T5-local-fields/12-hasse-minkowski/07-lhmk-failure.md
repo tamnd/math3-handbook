@@ -17,7 +17,7 @@ We call @eq:lhmk-lind the **equation of Lind and Reichardt**. If $(x, y, z)$ is 
 
 First, $17$ does not divide $y$. In fact if $17 \mid y$, then $17 \mid x$, so $17^2$ divides $17z^4$ and $17 \mid z$, a contradiction. Now let $p$ be an odd prime that divides $y$. Then $x^4 \equiv 17z^4 \pmod p$. If $p \mid z$, then $p \mid x$, and this is not possible. So $17$ is a square modulo $p$. By the reciprocity law $p$ is a square modulo $17$, because $17 \equiv 1 \pmod 4$. The number $2 \equiv 6^2$ is a square modulo $17$ too. So $y$ is a product of squares modulo $17$, and $y \equiv w^2 \pmod{17}$ with $17 \nmid w$. Then @eq:lhmk-lind gives
 $$ 2w^4 \equiv x^4 \pmod{17} . $$
-So $2$ is a fourth power modulo $17$. But the fourth powers modulo $17$ are $1$, $4$, $13$ and $16$. This is a contradiction.
+So $2$ is a fourth power modulo $17$. But the nonzero fourth powers modulo $17$ are $1$, $4$, $13$ and $16$. This is a contradiction.
 
 *Solutions at all places.* At each place we give a solution with one coordinate $0$, or a smooth zero modulo $p$ other than $(0, 0, 0)$. The second kind lifts to $\mathbb{Z}_p$ by @prop:lhen-smooth.
 

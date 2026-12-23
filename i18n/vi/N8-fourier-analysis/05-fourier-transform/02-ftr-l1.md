@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi của một hàm khả tích"
 source: content/N8-fourier-analysis/05-fourier-transform/02-ftr-l1.md
-source_hash: "53569f7f"
+source_hash: "c57bf9be"
 translator: agent
 reviewed_by: ""
 ---

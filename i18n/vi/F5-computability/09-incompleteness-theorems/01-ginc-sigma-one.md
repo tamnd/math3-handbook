@@ -1,7 +1,7 @@
 ---
 title: Các công thức Sigma-một
 source: content/F5-computability/09-incompleteness-theorems/01-ginc-sigma-one.md
-source_hash: "7d891deb"
+source_hash: "f84ce14c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Phủ định của một công thức $\Sigma_1$ tương đương với một c
 Một câu $\Sigma_1$ được kiểm tra bằng một cuộc tìm kiếm. Với $\exists x \, (x \cdot x = \overline{49})$, phần bị chặn $x \cdot x = \overline{49}$ được quyết định với $x = 0, 1, 2, \dots$, và cuộc tìm kiếm dừng tại nhân chứng $7$. Với $\exists x \, (x \cdot x = \overline{50})$, nó không bao giờ dừng.
 :::
 
-::: theorem thm:ginc-sigma-one-complete (Tính $\Sigma_1$-đầy đủ)
+::: theorem thm:ginc-sigma-one-complete (Tính $\Sigma_1$-đầy đủ) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Mọi câu $\Sigma_1$ đúng trong $\mathfrak{N}$ đều chứng minh được trong $\mathsf{Q}$.
 :::
 

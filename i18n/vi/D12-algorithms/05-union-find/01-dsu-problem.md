@@ -1,7 +1,7 @@
 ---
 title: "Bài toán các tập rời nhau"
 source: content/D12-algorithms/05-union-find/01-dsu-problem.md
-source_hash: "429f57ca"
+source_hash: "4351cb1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:dsu-lists (Danh sách với việc đổi nhãn danh sách nhỏ hơn)
+::: proposition prop:dsu-lists (Danh sách với việc đổi nhãn danh sách nhỏ hơn) {lean="none: thư viện này chưa phát biểu các danh sách liên kết với việc đổi nhãn danh sách nhỏ hơn như một chương trình có đếm số bước"}
 Với danh sách liên kết và quy tắc đổi nhãn danh sách ngắn hơn, một dãy $m$ thao tác chứa $n$ thao tác MakeSet tốn $O(m + n \log n)$ bước.
 :::
 

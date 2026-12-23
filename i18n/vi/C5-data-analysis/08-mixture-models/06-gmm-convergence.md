@@ -10,7 +10,7 @@ reviewed_by: ""
 
 C. F. J. Wu đã tìm ra các điều kiện để các giới hạn của EM là điểm tới hạn của $\ell$ [@wu1983].
 
-::: theorem thm:gmm-wu (Định lý hội tụ của Wu) {lean="none: Mathlib has no EM algorithm and no theory of the limit points of the iterates of a point-to-set map, the Zangwill theorem of the proof"}
+::: theorem thm:gmm-wu (Định lý hội tụ của Wu) {lean="none: Mathlib không có thuật toán EM, cũng không có lý thuyết về các điểm giới hạn của dãy lặp của một ánh xạ điểm-tập, tức định lý Zangwill mà chứng minh dùng"}
 Giả sử các tham số chạy trên một tập mở $\Theta \subseteq \mathbb{R}^d$, $f(x, z; \theta)$ khả vi theo $\theta$ với mọi $z$, và $Q(\theta \mid \theta')$ liên tục theo cả hai đối số. Giả thiết rằng với mọi $\theta' \in \Theta$ bước M có một điểm cực đại của $Q(\cdot \mid \theta')$ trong $\Theta$, và tập $\{\theta \in \Theta : \ell(\theta) \ge \ell(\theta_0)\}$ là compact. Khi đó mọi điểm giới hạn $\theta^*$ của một dãy EM $\theta_0, \theta_1, \dots$ là một [[critical-point|điểm tới hạn]] của $\ell$, và $\ell(\theta_t)$ tăng đến $\ell(\theta^*)$.
 :::
 

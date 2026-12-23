@@ -6,24 +6,24 @@ translator: agent
 reviewed_by: ""
 ---
 
-Những phần tử nào giao hoán với một xuyến $S \subseteq G$ cho trước? Chúng tạo thành tâm hóa tử $Z_G(S)$, một nhóm con đóng. Trong chứng minh dưới đây, một xuyến và thêm một phần tử được đặt chung vào một xuyến cực đại.
+Những phần tử nào giao hoán với một xuyến $S \subseteq G$ cho trước? Chúng tạo thành tâm hóa tử $Z_G(S)$, một nhóm con đóng. Trong chứng minh dưới đây, một xuyến và thêm một phần tử được đặt chung vào một xuyến tối đại.
 
 ::: theorem thm:mtor-centralizer (Các tâm hóa tử của các xuyến)
 Cho $G$ là một nhóm Lie compact liên thông, và cho $S \subseteq G$ là một xuyến.
 
-1. Nếu $x \in G$ giao hoán với mỗi phần tử của $S$ thì một xuyến cực đại nào đó của $G$ chứa $S$ và $x$.
-2. $Z_G(S)$ liên thông. Nó là hợp của các xuyến cực đại của $G$ chứa $S$.
-3. Nếu $T$ là một xuyến cực đại thì $Z_G(T) = T$. Vậy chỉ phần tử đơn vị của $W$ giữ cố định mọi phần tử của $T$.
+1. Nếu $x \in G$ giao hoán với mỗi phần tử của $S$ thì một xuyến tối đại nào đó của $G$ chứa $S$ và $x$.
+2. $Z_G(S)$ liên thông. Nó là hợp của các xuyến tối đại của $G$ chứa $S$.
+3. Nếu $T$ là một xuyến tối đại thì $Z_G(T) = T$. Vậy chỉ phần tử đơn vị của $W$ giữ cố định mọi phần tử của $T$.
 :::
 
 ::: proof
 *Phần 1.* Cho $A$ là bao đóng của nhóm mà $S$ và $x$ sinh ra. Nó là một nhóm Lie abel compact, nhưng không nhất thiết liên thông. Thành phần đơn vị $A_0$ của nó là một xuyến, và chứa $S$. Nhóm thương $A/A_0$ hữu hạn, vì các lớp kề của $A_0$ mở. Hợp của các lớp kề $x^kA_0$ là một hợp hữu hạn các tập đóng, nên nó đóng. Nó chứa $S$ và $x$, nên nó là $A$. Do đó $A/A_0$ là nhóm cyclic, và lớp của $x$ sinh ra nó. Cho $m$ là cấp của nó. Vậy $x^m \in A_0$.
 
-Cho $t_0$ là một phần tử sinh tôpô của $A_0$. Phần tử $t_0x^{-m}$ nằm trong xuyến $A_0$. Vì $\exp$ ánh xạ đại số Lie của $A_0$ lên $A_0$, có một $a \in A_0$ với $a^m = t_0x^{-m}$. Đặt $y = xa$. Khi đó $y^m = x^ma^m = t_0$. Cho $B$ là bao đóng của tập các lũy thừa của $y$. Nó chứa các lũy thừa của $t_0$, nên nó chứa $A_0$. Nói riêng $a \in B$, và vì vậy $x = ya^{-1} \in B$. Theo @thm:mtor-conjugacy, phần tử $y$ nằm trong một xuyến cực đại của $G$. Xuyến này đóng, nên nó chứa $B$, và cùng với đó chứa $S$ và $x$.
+Cho $t_0$ là một phần tử sinh tôpô của $A_0$. Phần tử $t_0x^{-m}$ nằm trong xuyến $A_0$. Vì $\exp$ ánh xạ đại số Lie của $A_0$ lên $A_0$, có một $a \in A_0$ với $a^m = t_0x^{-m}$. Đặt $y = xa$. Khi đó $y^m = x^ma^m = t_0$. Cho $B$ là bao đóng của tập các lũy thừa của $y$. Nó chứa các lũy thừa của $t_0$, nên nó chứa $A_0$. Nói riêng $a \in B$, và vì vậy $x = ya^{-1} \in B$. Theo @thm:mtor-conjugacy, phần tử $y$ nằm trong một xuyến tối đại của $G$. Xuyến này đóng, nên nó chứa $B$, và cùng với đó chứa $S$ và $x$.
 
-*Phần 2.* Theo phần 1, mỗi $x \in Z_G(S)$ nằm trong một xuyến cực đại chứa $S$. Một xuyến cực đại chứa $S$ là abel, nên nó nằm trong $Z_G(S)$. Nó liên thông và chứa $e$. Một hợp của các tập liên thông có một điểm chung là liên thông.
+*Phần 2.* Theo phần 1, mỗi $x \in Z_G(S)$ nằm trong một xuyến tối đại chứa $S$. Một xuyến tối đại chứa $S$ là abel, nên nó nằm trong $Z_G(S)$. Nó liên thông và chứa $e$. Một hợp của các tập liên thông có một điểm chung là liên thông.
 
-*Phần 3.* Xuyến cực đại duy nhất chứa $T$ là $T$. Nếu $nT \in W$ giữ cố định mọi phần tử của $T$ thì $n \in Z_G(T) = T$.
+*Phần 3.* Xuyến tối đại duy nhất chứa $T$ là $T$. Nếu $nT \in W$ giữ cố định mọi phần tử của $T$ thì $n \in Z_G(T) = T$.
 :::
 
 Với một phần tử của $G$, tâm hóa tử có thể có nhiều hơn một thành phần.
@@ -34,12 +34,12 @@ Cho $s = \operatorname{diag}(-1, -1, 1) \in SO(3)$, phép xoay góc $180^\circ$ 
 
 ## Các phần tử liên hợp của xuyến
 
-::: proposition prop:mtor-conjugate-in-t (Phép liên hợp trong một xuyến cực đại)
+::: proposition prop:mtor-conjugate-in-t (Phép liên hợp trong một xuyến tối đại)
 Cho $s, t \in T$ liên hợp với nhau trong $G$. Khi đó có một $w \in W$ với $t = ws$.
 :::
 
 ::: proof
-Cho $t = gsg^{-1}$. Xuyến $T$ chứa $s$, nên $T \subseteq Z_G(s)$. Với $u \in T$, phần tử $g^{-1}ug$ giao hoán với $g^{-1}tg = s$. Vậy cũng có $g^{-1}Tg \subseteq Z_G(s)$. Cho $K$ là thành phần đơn vị của $Z_G(s)$. Nó là một nhóm Lie compact liên thông. Cả hai xuyến liên thông, nên cả hai nằm trong $K$. Chúng cực đại trong $G$, nên chúng cực đại trong $K$. Theo @thm:mtor-conjugacy cho nhóm $K$, có một $h \in K$ với
+Cho $t = gsg^{-1}$. Xuyến $T$ chứa $s$, nên $T \subseteq Z_G(s)$. Với $u \in T$, phần tử $g^{-1}ug$ giao hoán với $g^{-1}tg = s$. Vậy cũng có $g^{-1}Tg \subseteq Z_G(s)$. Cho $K$ là thành phần đơn vị của $Z_G(s)$. Nó là một nhóm Lie compact liên thông. Cả hai xuyến liên thông, nên cả hai nằm trong $K$. Chúng tối đại trong $G$, nên chúng tối đại trong $K$. Theo @thm:mtor-conjugacy cho nhóm $K$, có một $h \in K$ với
 $$ h(g^{-1}Tg)h^{-1} = T . $$ {#eq:mtor-two-tori}
 Đặt $n = gh^{-1}$. Từ @eq:mtor-two-tori ta được $nTn^{-1} = g(h^{-1}Th)g^{-1} = g(g^{-1}Tg)g^{-1} = T$, nên $n \in N(T)$. Vì $h$ giao hoán với $s$, ta có $nsn^{-1} = gsg^{-1} = t$.
 :::

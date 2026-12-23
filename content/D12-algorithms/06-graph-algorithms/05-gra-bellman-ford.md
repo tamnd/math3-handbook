@@ -94,7 +94,7 @@ func (g *Digraph) BellmanFord(s int) (dist, parent []int, ok bool) {
 }
 ```
 
-::: theorem thm:gra-bellman-ford (Bellman-Ford algorithm is correct)
+::: theorem thm:gra-bellman-ford (Bellman-Ford algorithm is correct) {lean="none: this library has relaxation, but not the passes of the Bellman-Ford algorithm"}
 Let $G$ have $n$ vertices, $m$ arcs and weights, and let $s$ be a vertex. If no negative cycle is reachable from $s$, then @alg:gra-bellman-ford returns $D(v) = \delta(s, v)$ for every vertex $v$, and the parents give shortest paths. If a negative cycle is reachable from $s$, the algorithm reports it. It takes $O(n(n + m))$ steps.
 :::
 

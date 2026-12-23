@@ -81,7 +81,7 @@ Let $K$ be a local field of characteristic not $2$, let $D$ be its quaternion di
 Let $D \cong \mathsf A_{a, b}$. For a pure quaternion $u$ we have $u^2 = ax_1^2 + bx_2^2 - abx_3^2$. This form of rank $3$ has the discriminant $-1$. By @cor:lqfm-values it represents each class except possibly $-(-1) = 1$. So it represents $c$. The elements $x + yu$ with $x, y \in K$ form a field isomorphic to $K(\sqrt c)$.
 :::
 
-Over $\mathbb{Q}_2$ one algebra of dimension $4$ contains all seven quadratic fields. In T6 the classes of central division algebras over $K$ become a group, the Brauer group. For a local field it is $\mathbb{Q}/\mathbb{Z}$, and $D$ is its only element of order $2$.
+Over $\mathbb{Q}_2$ one algebra of dimension $4$ contains all seven quadratic fields. In T6 the classes of central division algebras over $K$ become a group, the Brauer group. For a local field it is $\mathbb{Q}/\mathbb{Z}$, and the class of $D$ is its only element of order $2$.
 
 ::: check chk:lqfm-quaternion
 1. For which places $v$ of $\mathbb{Q}$ is $\mathsf A_{-1, 3}$ over $\mathbb{Q}_v$ a division algebra?

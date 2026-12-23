@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cổ điển và tập kỳ dị"
 source: content/G12-lie-groups/08-maximal-tori/08-mtor-classical.md
-source_hash: "8b5ba7b4"
+source_hash: "4c228df4"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Các nhóm $SO(2n+1)$ và $Sp(n)$ có cùng số chiều, cùng hạng và các 
 ## Các phần tử chính quy và kỳ dị
 
 ::: definition def:mtor-regular (Phần tử chính quy)
-Cho $G$ là một nhóm Lie compact liên thông. Một **phần tử chính quy của nhóm compact** $G$ là một phần tử nằm trong đúng một xuyến cực đại của $G$. Các phần tử khác là [kỳ dị]{.idx}.
+Cho $G$ là một nhóm Lie compact liên thông. Một **phần tử chính quy của nhóm compact** $G$ là một phần tử nằm trong đúng một xuyến tối đại của $G$. Các phần tử khác là [kỳ dị]{.idx}.
 :::
 
 ::: lemma lem:mtor-regular (Các phần tử chính quy của một xuyến)
@@ -49,11 +49,11 @@ Với $x \in T$, các điều sau tương đương: $x$ chính quy; $e^\alpha(x)
 :::
 
 ::: proof
-Cho $K$ là thành phần đơn vị của $Z_G(x)$. Theo @cor:gsub-centralizer, đại số Lie của $Z_G(x)$ gồm các $X$ với $\operatorname{Ad}(x)X = X$. Theo @eq:mtor-root-spaces, phức hóa của nó là tổng của $\mathfrak{t}_{\mathbb{C}}$ và các $\mathfrak{g}_\alpha$ với $e^\alpha(x) = 1$. Vì $T \subseteq K$, mệnh đề thứ hai và mệnh đề thứ ba tương đương. Một xuyến cực đại của $G$ chứa $x$ nằm trong $K$, và nó là một xuyến cực đại của $K$. Nếu $K = T$ thì chỉ có một xuyến như vậy. Bây giờ cho $x$ chính quy. Mỗi liên hợp $hTh^{-1}$ với $h \in K$ chứa $x$, nên nó là $T$. Theo @thm:mtor-conjugacy, các liên hợp này lấp đầy $K$. Vậy $K = T$.
+Cho $K$ là thành phần đơn vị của $Z_G(x)$. Theo @cor:gsub-centralizer, đại số Lie của $Z_G(x)$ gồm các $X$ với $\operatorname{Ad}(x)X = X$. Theo @eq:mtor-root-spaces, phức hóa của nó là tổng của $\mathfrak{t}_{\mathbb{C}}$ và các $\mathfrak{g}_\alpha$ với $e^\alpha(x) = 1$. Vì $T \subseteq K$, mệnh đề thứ hai và mệnh đề thứ ba tương đương. Một xuyến tối đại của $G$ chứa $x$ nằm trong $K$, và nó là một xuyến tối đại của $K$. Nếu $K = T$ thì chỉ có một xuyến như vậy. Bây giờ cho $x$ chính quy. Mỗi liên hợp $hTh^{-1}$ với $h \in K$ chứa $x$, nên nó là $T$. Theo @thm:mtor-conjugacy, các liên hợp này lấp đầy $K$. Vậy $K = T$.
 :::
 
 ::: pitfall pit:mtor-regular (Chính quy không có nghĩa là tâm hóa tử là $T$)
-Phép xoay góc $180^\circ$ quanh trục $z$ trong $SO(3)$ là chính quy, vì nó chỉ nằm trong một xuyến cực đại. Tâm hóa tử của nó có hai thành phần (@ex:mtor-centralizer-so3). Nói chung $W$ có thể có các phần tử $w \ne e$ giữ cố định một phần tử chính quy $x$ của $T$. Nhưng không $w \ne e$ nào giữ cố định một vectơ $H \in i\mathfrak{t}$ với $\alpha(H) \ne 0$ với mọi $\alpha$, theo chứng minh của @thm:mtor-weyl-roots.
+Phép xoay góc $180^\circ$ quanh trục $z$ trong $SO(3)$ là chính quy, vì nó chỉ nằm trong một xuyến tối đại. Tâm hóa tử của nó có hai thành phần (@ex:mtor-centralizer-so3). Nói chung $W$ có thể có các phần tử $w \ne e$ giữ cố định một phần tử chính quy $x$ của $T$. Nhưng không $w \ne e$ nào giữ cố định một vectơ $H \in i\mathfrak{t}$ với $\alpha(H) \ne 0$ với mọi $\alpha$, theo chứng minh của @thm:mtor-weyl-roots.
 :::
 
 ::: proposition prop:mtor-singular-codimension (Tập kỳ dị có đối chiều ít nhất 3)
@@ -77,10 +77,10 @@ Theo @thm:mtor-conjugacy, mỗi phần tử kỳ dị là $gsg^{-1}$ với $s \i
 :::
 
 ::: figure fig:mtor-singular {fig=g12-mtor-singular width=0.95}
-Bên trái: tập kỳ dị của $SU(2) = S^3$ có hai điểm, là các cực của phần của $S^3$ trong hình. Bên phải: xuyến cực đại của $SU(3)$ với các góc $\theta_1$ và $\theta_2$, được vẽ thành một hình vuông với các cạnh được dán với nhau. Ba đường cong là các phần tử kỳ dị $\theta_1 = \theta_2$, $\theta_2 = \theta_3$ và $\theta_1 = \theta_3$. Chúng gặp nhau tại ba phần tử của tâm.
+Bên trái: tập kỳ dị của $SU(2) = S^3$ có hai điểm, là các cực của phần của $S^3$ trong hình. Bên phải: xuyến tối đại của $SU(3)$ với các góc $\theta_1$ và $\theta_2$, được vẽ thành một hình vuông với các cạnh được dán với nhau. Ba đường cong là các phần tử kỳ dị $\theta_1 = \theta_2$, $\theta_2 = \theta_3$ và $\theta_1 = \theta_3$. Chúng gặp nhau tại ba phần tử của tâm.
 :::
 
-Đối chiều $3$ là quan trọng. Một tập có đối chiều $2$ có thể cản một vòng co về một điểm, như một đường thẳng trong $\mathbb{R}^3$. Một tập có đối chiều $3$ thì không thể. Chương 10 dùng điều này để tìm nhóm cơ bản của $G$.
+Đối chiều $3$ là quan trọng. Một tập có đối chiều $2$ có thể cản một vòng co về một điểm, như một đường thẳng trong $\mathbb{R}^3$. Một tập có đối chiều $3$ thì không thể. Vì vậy tập các phần tử chính quy có cùng nhóm cơ bản với $G$.
 
 ::: check chk:mtor-classical
 1. Phần tử nào trong các phần tử $R(\pi, 0)$ và $R(\pi, \frac\pi2)$ của $SO(5)$ là chính quy?

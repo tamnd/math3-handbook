@@ -1,7 +1,7 @@
 ---
 title: Quá trình điểm Poisson
 source: content/P4-stochastic-processes/05-poisson-processes/03-ppp-poisson.md
-source_hash: "87e1c62e"
+source_hash: "02cdc9cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nếu có một $m_j = \infty$ thì cả hai vế đều vô hạn. Vậy giả 
 
 ## Sự tồn tại và tính duy nhất
 
-::: theorem thm:ppp-existence (Sự tồn tại của các quá trình điểm Poisson)
+::: theorem thm:ppp-existence (Sự tồn tại của các quá trình điểm Poisson) {lean="none: cách dựng như một tổng các quá trình nhị thức hỗn hợp độc lập là dài và Lean chưa có"}
 Cho $\Lambda$ là một độ đo σ-hữu hạn trên các tập Borel của một không gian Ba Lan khác rỗng $S$.
 
 1. Có một quá trình điểm Poisson với cường độ $\Lambda$.
@@ -51,7 +51,7 @@ Theo @lem:ppp-poisson-sum, $N(A) = \sum_j N_{B_j}(A)$ có phân phối $\operato
 
 Bước 1 cũng là một thuật toán. Hàm `PoissonNumber` rút từ phân phối Poisson bằng phương pháp nghịch đảo.
 
-::: algorithm alg:ppp-sample (Lấy mẫu một quá trình điểm Poisson có khối lượng hữu hạn)
+::: algorithm alg:ppp-sample (Lấy mẫu một quá trình điểm Poisson có khối lượng hữu hạn) {lean="none: chứng minh rằng phương pháp đúng dựa vào sự tồn tại của các quá trình điểm Poisson, mà Lean chưa có"}
 ```go file=examples/P4/pointproc/pointproc.go region=sample
 // Sample returns the points of a Poisson point process with an intensity
 // measure of finite total mass m: a Poisson number of independent points,
@@ -76,7 +76,7 @@ Ta mô hình hóa các lần trúng ở London bằng một quá trình Poisson 
 
 ## Khi biết số điểm
 
-::: proposition prop:ppp-conditional (Các điểm khi biết số lượng của chúng)
+::: proposition prop:ppp-conditional (Các điểm khi biết số lượng của chúng) {lean="none: phân phối của các điểm khi biết số lượng của chúng cần cách dựng trong định lý tồn tại, mà Lean chưa có"}
 Cho $N$ là một quá trình điểm Poisson với cường độ $\Lambda$, cho $0 < \Lambda(B) < \infty$ và $n \ge 1$. Khi biết $N(B) = n$, phép thu hẹp $A \mapsto N(A \cap B)$ có phân phối của quá trình gồm $n$ điểm độc lập với phân phối $\Lambda(\cdot \cap B) / \Lambda(B)$.
 :::
 
@@ -96,7 +96,7 @@ Ngược lại, cho $(N_t)$ là một quá trình Poisson cường độ $\lambd
 
 Công thức tiếp theo biến các khẳng định về quá trình Poisson thành những phép tính ngắn.
 
-::: proposition prop:ppp-laplace (Phiếm hàm Laplace của một quá trình Poisson)
+::: proposition prop:ppp-laplace (Phiếm hàm Laplace của một quá trình Poisson) {lean="none: phiếm hàm Laplace cần cách dựng trong định lý tồn tại và các giới hạn đơn điệu, mà Lean chưa có"}
 Một quá trình điểm $N$ là một quá trình điểm Poisson với cường độ σ-hữu hạn $\Lambda$ khi và chỉ khi, với mỗi hàm đo được $f \colon S \to [0, \infty]$,
 $$ \mathbb{E}\Big[\exp\Big(-\int f \, dN\Big)\Big] = \exp\Big(-\int (1 - e^{-f}) \, d\Lambda\Big) . $$ {#eq:ppp-laplace}
 :::

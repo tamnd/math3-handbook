@@ -1,14 +1,14 @@
 ---
 title: Số mũ 1/2 là tối ưu
 source: content/P4-stochastic-processes/10-brownian-construction/05-bmc-sharp.md
-source_hash: "db9dabd4"
+source_hash: "ceba9574"
 translator: agent
 reviewed_by: ""
 ---
 
 Các mômen của các số gia không thể cho bậc $\frac12$ hay lớn hơn. Đây không phải là điểm yếu của phương pháp. Biến phân bậc hai của P3 loại trừ các bậc lớn hơn $\frac12$ trên mỗi khoảng, dù ngắn đến đâu.
 
-::: proposition prop:bmc-not-holder (Không có bậc nào lớn hơn 1/2)
+::: proposition prop:bmc-not-holder (Không có bậc nào lớn hơn 1/2) {lean="none: chứng minh cần các tổng bình phương số gia và một lập luận Borel-Cantelli, một chứng minh dài mà Lean chưa có"}
 Cho $B$ là một chuyển động Brown. Hầu chắc chắn không có khoảng $[a, b]$ nào với $0 \le a < b$ và không có $\gamma > \frac12$ nào sao cho quỹ đạo của $B$ liên tục Hölder bậc $\gamma$ trên $[a, b]$.
 :::
 
@@ -36,7 +36,7 @@ Cho $X_t = \int_0^t B_s \, ds$. Các quỹ đạo của nó có đạo hàm liê
 
 Điều gì xảy ra ở chính bậc $\frac12$? Trong @fig:bmc-holder, thương với $\gamma = 0.5$ vẫn tăng. Bước lớn nhất trong $2^n$ bước độc lập của mức $n$ có cỡ khoảng $2^{-n/2} \sqrt{2 n \ln 2}$, nên $2^{n/2} M_n$ tăng như $\sqrt{n}$. Kết quả tiếp theo biến điều này thành một chứng minh.
 
-::: proposition prop:bmc-half (Bậc 1/2 cũng không được)
+::: proposition prop:bmc-half (Bậc 1/2 cũng không được) {lean="none: chứng minh cần một lập luận theo khối trên các số gia nhị phân, một lập luận dài mà Lean chưa có"}
 Hầu chắc chắn quỹ đạo của $B$ không liên tục Hölder bậc $\frac12$ trên bất kỳ khoảng nào có độ dài dương.
 :::
 

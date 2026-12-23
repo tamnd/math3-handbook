@@ -1,7 +1,7 @@
 ---
 title: Chạy đan xen
 source: content/F5-computability/06-halting-problem/06-halt-dovetail.md
-source_hash: "288e24d2"
+source_hash: "4dadedbe"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Lấy một chương trình $P_e$ và tìm một danh sách các đầu vào mà
 
 Thuật toán không bao giờ dừng; hàm Go `Dovetail` dừng sau một số giai đoạn cho trước. Mỗi giai đoạn tốn hữu hạn bước, nên mọi giai đoạn đều được đạt tới.
 
-::: proposition prop:halt-dovetail (Chạy đan xen liệt kê miền xác định)
+::: proposition prop:halt-dovetail (Chạy đan xen liệt kê miền xác định) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 Với mọi chương trình $P$, @alg:halt-dovetail liệt kê mỗi phần tử của miền xác định của hàm mà $P$ tính đúng một lần, và không liệt kê gì khác. Nếu $P$ dừng trên $x$ sau $t$ bước thì $x$ được liệt kê ở giai đoạn $x + t$.
 :::
 

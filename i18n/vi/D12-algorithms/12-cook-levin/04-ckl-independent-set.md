@@ -1,7 +1,7 @@
 ---
 title: "Tập độc lập, clique và phủ đỉnh"
 source: content/D12-algorithms/12-cook-levin/04-ckl-independent-set.md
-source_hash: "7f9fda8b"
+source_hash: "0e40b210"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ return g, m
 
 Khối ghép làm hai việc cùng lúc. Tam giác cho phép một đỉnh từ mỗi mệnh đề tuyển, và các cạnh giữa các literal đối nhau buộc các lựa chọn khớp nhau. Phép dựng này là từ bài báo năm 1972 của R. M. Karp [@karp1972], trong đó tính thỏa được quy dẫn về CLIQUE với phần bù của đồ thị này.
 
-::: corollary cor:ckl-clique-cover (Clique và phủ đỉnh)
+::: corollary cor:ckl-clique-cover (Clique và phủ đỉnh) {lean="none: chứng minh cần tính NP-đầy đủ của 3-SAT, mà thư viện này chưa phát biểu"}
 CLIQUE và VERTEX-COVER là NP-đầy đủ.
 :::
 

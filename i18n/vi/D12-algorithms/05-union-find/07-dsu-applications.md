@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng"
 source: content/D12-algorithms/05-union-find/07-dsu-applications.md
-source_hash: "37e24ef8"
+source_hash: "8a7518d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ for _, i := range ask[u] {
 }
 ```
 
-::: theorem thm:dsu-lca (Tổ tiên chung thấp nhất ngoại tuyến)
+::: theorem thm:dsu-lca (Tổ tiên chung thấp nhất ngoại tuyến) {lean="none: thư viện này chưa phát biểu thuật toán ngoại tuyến của Tarjan cho tổ tiên chung thấp nhất"}
 @alg:dsu-offline-lca cho tổ tiên chung thấp nhất của mỗi cặp của danh sách. Với một cây $n$ nút và $q$ cặp, nó mất $O((n + q) \, \alpha(n))$ bước.
 :::
 

@@ -14,7 +14,7 @@ is mortal: $B A B B A B = 0$, and no shorter product is $0$ (@fig:rice-mortality
 The products $B$, $B A$, $B A B$, up to $B A B B A B$, one more factor on the right at each step. The rank of the product drops from $2$ to $1$ and then to $0$. Each matrix is drawn as a grid of its entries, with zeros left blank.
 :::
 
-::: theorem thm:rice-mortality (Paterson; stated)
+::: theorem thm:rice-mortality (Paterson; stated) {lean="none: the book states this result without a proof"}
 No algorithm decides, for each finite set of $3 \times 3$ matrices with integer entries, whether it is mortal.
 :::
 

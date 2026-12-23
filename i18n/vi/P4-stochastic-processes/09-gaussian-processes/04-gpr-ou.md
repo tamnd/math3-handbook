@@ -1,7 +1,7 @@
 ---
 title: Quá trình Ornstein-Uhlenbeck
 source: content/P4-stochastic-processes/09-gaussian-processes/04-gpr-ou.md
-source_hash: "1e8a59a1"
+source_hash: "bf89111d"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Ba quỹ đạo mô phỏng của @eq:gpr-ou-step với $\sigma = \lambda = 1$, 
 
 Các hàm mũ là những hàm liên tục duy nhất, ngoài hàm $0$, thỏa mãn $\rho(a + b) = \rho(a) \rho(b)$, và tính chất Markov buộc phương trình này phải đúng. Một quá trình $X$ liên tục theo xác suất khi $\mathbb{P}(|X_{t+h} - X_t| > \varepsilon) \to 0$ khi $h \to 0$, với mỗi $t$ và mỗi $\varepsilon > 0$.
 
-::: proposition prop:gpr-doob (Các quá trình Gauss dừng có tính chất Markov)
+::: proposition prop:gpr-doob (Các quá trình Gauss dừng có tính chất Markov) {lean="none: phương trình hàm cho hàm tương quan cần một lập luận về các nghiệm đo được, mà Lean chưa có"}
 Cho $(X_t)_{t \ge 0}$ là một quá trình Gauss dừng, có tính chất Markov và liên tục theo xác suất. Khi đó có $\sigma \ge 0$ và $\lambda \ge 0$ với $\operatorname{Cov}(X_s, X_t) = \sigma^2 e^{-\lambda |s - t|}$ với mọi $s, t \ge 0$.
 :::
 

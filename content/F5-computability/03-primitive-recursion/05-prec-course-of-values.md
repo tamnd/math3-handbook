@@ -22,7 +22,7 @@ For $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$, the *history* of $h$ at $(x, y
 $$ \overline{h}(x, y) = \operatorname{code}\bigl(h(x, y - 1), h(x, y - 2), \dots, h(x, 0)\bigr), $$
 with $\overline{h}(x, 0) = \operatorname{code}() = 0$. Then $\operatorname{entry}(\overline{h}(x, y), i) = h(x, y - i)$ for $1 \le i \le y$. A definition in which $h(x, y)$ is given from $x$, $y$ and $\overline{h}(x, y)$ is a definition by **course-of-values recursion**. By strong induction on $y$ it defines at most one function, and the proof below shows that it defines one.
 
-::: proposition prop:prec-course-of-values (Course-of-values recursion)
+::: proposition prop:prec-course-of-values (Course-of-values recursion) {lean="none: the proof needs the coding of sequences, which this library has not stated yet"}
 Let $g \colon \mathbb{N}^{k + 2} \to \mathbb{N}$ be primitive recursive, and let $h \colon \mathbb{N}^{k + 1} \to \mathbb{N}$ satisfy
 $$ h(x, y) = g\bigl(x, y, \overline{h}(x, y)\bigr) $$ {#eq:prec-course-of-values}
 for all $x$ and $y$. Then $h$ is primitive recursive. The same holds without $x$, for $g \colon \mathbb{N}^2 \to \mathbb{N}$ and $h \colon \mathbb{N} \to \mathbb{N}$.

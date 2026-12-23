@@ -6,7 +6,7 @@ A machine has a few buttons, and for each button there is one that undoes it. Th
 
 Two examples show what can happen. A counter for steps to the east and to the north has $b(n) = 2n^2 + 2n + 1$, since the order of the steps does not matter. Take a machine with two buttons $a$ and $b$ and the two that undo them, and let two rows of presses give the same state only if undoing makes them equal. It has $b(n) = 2 \cdot 3^n - 1$.
 
-Now you count, and you find $b(n) \le 1000\,n^{20}$ for each $n$. You know nothing else, and no rule of the machine. What can you say about it?
+Now you count, and you find $b(n) \le 1000\,n^{20}$ for each $n \ge 1$. You know nothing else, and no rule of the machine. What can you say about it?
 
 You can say almost everything. The states form a group $G$, and $G$ has a subgroup $N$ of finite index that is nilpotent. So $N$ is built from finitely many abelian groups, each of them in the centre of what is left. This is Gromov's theorem on groups of polynomial growth, the milestone of this book. The count of the states is a rough fact about the size of balls. The theorem turns it into an exact statement of algebra. @fig:g17-chapter-graph shows the eleven chapters of the book in four parts and how they depend on each other.
 
@@ -99,7 +99,7 @@ A quasi-isometry has two constants $L \ge 1$ and $C \ge 0$. $\delta$ is the cons
 
 Part I, Chapters 1 to 3, turns a group into a space. Chapter 1 defines the word metric and studies relations as loops. Chapter 2 says when two spaces have the same shape from far away, and it proves that a group has the shape of each good space on which it acts. Chapter 3 counts the elements of balls and proves the milestone.
 
-Part II, Chapters 4 to 6, is about groups that are like trees. In Chapter 4 the triangles of a group are thin, as in the hyperbolic plane. Chapter 5 counts the ways to go to infinity, and it finds a tree on which a group with many ends acts. Chapter 6 reads the structure of a group from its action on a tree.
+Part II, Chapters 4 to 6, is about groups that are like trees. In Chapter 4 the triangles of a group are slim, as in the hyperbolic plane. Chapter 5 counts the ways to go to infinity, and it finds a tree on which a group with many ends acts. Chapter 6 reads the structure of a group from its action on a tree.
 
 Part III, Chapters 7 and 8, uses analysis on groups. Chapter 7 studies amenable groups, in which some finite sets have a small boundary for their size. Chapter 8 studies property (T), which is at the other end: an infinite group with this property is never amenable. Its finite quotients are expanders.
 

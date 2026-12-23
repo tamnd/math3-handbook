@@ -1,7 +1,7 @@
 ---
 title: Trường bảo toàn
 source: content/N2-multivariable-calculus/12-line-integrals/05-li-conservative.md
-source_hash: "b756833e"
+source_hash: "8ce6ffcf"
 translator: agent
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Một [[convex-set|tập lồi]] là hình sao đối với mỗi điểm của 
 
 Chứng minh của chiều ngược lại lấy đạo hàm một tích phân dọc theo các đoạn thẳng xuất phát từ $\mathbf{c}$ theo điểm cuối, một biến không phải là biến lấy tích phân.
 
-::: lemma lem:li-differentiate-under (Lấy đạo hàm dưới dấu tích phân)
+::: lemma lem:li-differentiate-under (Lấy đạo hàm dưới dấu tích phân) {lean="none: chứng minh cần một cận của đạo hàm riêng gần mỗi điểm, suy ra từ tính liên tục của nó, và chứng minh này dài"}
 Cho $V \subseteq \mathbb{R}^n$ mở và cho $\varphi \colon [0, 1] \times V \to \mathbb{R}$ liên tục. Giả sử đạo hàm riêng $\partial \varphi / \partial x_i$ theo tọa độ thứ $i$ của $\mathbf{x} \in V$ tồn tại và liên tục trên $[0, 1] \times V$. Khi đó $h(\mathbf{x}) = \int_0^1 \varphi(t, \mathbf{x}) \, dt$ có đạo hàm riêng
 $$ \frac{\partial h}{\partial x_i}(\mathbf{x}) = \int_0^1 \frac{\partial \varphi}{\partial x_i}(t, \mathbf{x}) \, dt , $$ {#eq:li-differentiate-under}
 và đây là một hàm liên tục của $\mathbf{x}$ trên $V$.
@@ -125,7 +125,7 @@ $$ \Big| \frac{h(\mathbf{x} + s\mathbf{e}_i) - h(\mathbf{x})}{s} - \int_0^1 \psi
 Điều này chứng minh @eq:li-differentiate-under. Về tính liên tục, $\big| \int_0^1 \psi(t, \mathbf{y}) \, dt - \int_0^1 \psi(t, \mathbf{x}) \, dt \big| \le \varepsilon$ khi $\lVert \mathbf{y} - \mathbf{x} \rVert < \delta$, với cùng cách chọn $\delta$.
 :::
 
-::: theorem thm:poincare-lemma (Trường đóng trên tập hình sao)
+::: theorem thm:poincare-lemma (Trường đóng trên tập hình sao) {lean="none: chứng minh cần phép lấy đạo hàm dưới dấu tích phân, mà thư viện này chưa phát biểu"}
 Cho $U \subseteq \mathbb{R}^n$ mở và hình sao đối với $\mathbf{c}$, và cho $\mathbf{F} \colon U \to \mathbb{R}^n$ là một trường đóng. Khi đó $\mathbf{F}$ bảo toàn, và
 $$ f(\mathbf{x}) = \int_0^1 \mathbf{F}\big( \mathbf{c} + t(\mathbf{x} - \mathbf{c}) \big) \cdot (\mathbf{x} - \mathbf{c}) \, dt $$ {#eq:li-poincare}
 là một hàm thế. Nó là tích phân đường của $\mathbf{F}$ dọc theo đoạn thẳng từ $\mathbf{c}$ đến $\mathbf{x}$.

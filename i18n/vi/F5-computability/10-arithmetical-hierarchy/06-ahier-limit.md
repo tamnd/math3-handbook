@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề giới hạn"
 source: content/F5-computability/10-arithmetical-hierarchy/06-ahier-limit.md
-source_hash: "185be09d"
+source_hash: "4f1674d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một hàm toàn phần $f \colon \mathbb{N} \to \mathbb{N}$ là **tính đượ
 
 Tập dừng là tính được theo giới hạn. Đặt $g(e, s) = 1$ nếu $P_e$ dừng trên $e$ trong vòng $s$ bước, và $g(e, s) = 0$ trong trường hợp ngược lại. Dự đoán đổi nhiều nhất một lần, và giới hạn của nó là $\chi_K(e)$.
 
-::: theorem thm:ahier-limit (Bổ đề giới hạn)
+::: theorem thm:ahier-limit (Bổ đề giới hạn) {lean="none: chứng minh cần nguyên lý sử dụng, mà thư viện này chưa phát biểu"}
 Với một tập $A \subseteq \mathbb{N}$, các điều sau tương đương:
 
 1. $A$ là $\Delta_2$;
@@ -50,7 +50,7 @@ if s > 0 && Length(p, s) > Length(p, s-1) {
 return 0
 ```
 
-::: proposition prop:ahier-expansionary (Các giai đoạn mở rộng)
+::: proposition prop:ahier-expansionary (Các giai đoạn mở rộng) {lean="none: chứng minh dài và được để lại cho một lượt sau"}
 $e \in \mathrm{Tot}$ khi và chỉ khi dự đoán của @alg:ahier-limit bằng $1$ tại vô hạn giai đoạn.
 :::
 

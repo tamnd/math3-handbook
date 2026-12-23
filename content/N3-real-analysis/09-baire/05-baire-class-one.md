@@ -58,7 +58,7 @@ By @thm:baire-continuity-points, applied to $f' \colon I \to \mathbb{R}$, the po
 2. The Dirichlet function $\mathbf{1}_{\mathbb{Q}}$ is continuous at no point (@prop:cont-dirichlet). By @thm:baire-class-one it is not of Baire class one on $\mathbb{R}$. So it is not a pointwise limit of continuous functions, and by @cor:baire-derivative it is not the derivative of a function on $\mathbb{R}$.
 :::
 
-Darboux's theorem gives another property of derivatives: they take all values between two of their values (@prop:darboux). The Dirichlet function fails this test as well. The corollary of this section allows jumps of the derivative at many points, but only at the points of a meagre set.
+Darboux's theorem gives another property of derivatives: they take all values between two of their values (@prop:darboux). The Dirichlet function fails this test as well. The corollary of this section allows the derivative to be discontinuous at many points, but only at the points of a meagre set.
 
 The Dirichlet function is a limit of limits of continuous functions. For each $x$,
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

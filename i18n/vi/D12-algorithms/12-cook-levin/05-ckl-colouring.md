@@ -1,7 +1,7 @@
 ---
 title: "Tô màu với ba màu"
 source: content/D12-algorithms/12-cook-levin/05-ckl-colouring.md
-source_hash: "a9c4e1f4"
+source_hash: "4a0f2cf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Lấy một phép tô màu với ba màu của $T$, $F$ và $B$.
 
 ## Phép quy dẫn
 
-::: theorem thm:ckl-colouring (Tô màu với ba màu là NP-đầy đủ)
+::: theorem thm:ckl-colouring (Tô màu với ba màu là NP-đầy đủ) {lean="none: chứng minh cần tính NP-đầy đủ của 3-SAT, mà thư viện này chưa phát biểu"}
 3-COLOURING là NP-đầy đủ, và $k$-COLOURING cũng vậy với mỗi $k \ge 3$.
 :::
 

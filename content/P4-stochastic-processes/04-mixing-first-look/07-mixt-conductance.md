@@ -78,7 +78,7 @@ $$ \mathcal{E}(f) = \langle (I - P) f, f \rangle_\pi = \frac12 \sum_{x, y} \pi(x
 To see the second form, expand the square. The terms with $f(x)^2$ and with $f(y)^2$ add up to $\langle f, f \rangle_\pi$ each, the latter by stationarity. In the basis of @eq:mixt-eigenbasis we have $\mathcal{E}(f) = \sum_j (1 - \lambda_j) \langle f, f_j \rangle_\pi^2$. So
 $$ \mathcal{E}(f) \ge \gamma \, \langle f, f \rangle_\pi \quad \text{if } \pi(f) = 0 , \qquad \text{with equality for } f = f_2 . $$ {#eq:mixt-gap-minimum}
 
-::: theorem thm:mixt-cheeger (Cheeger inequality for chains)
+::: theorem thm:mixt-cheeger (Cheeger inequality for chains) {lean="none: Cheeger's inequality needs an eigenvector and a long argument over level sets, which are not in Lean yet"}
 Let $P$ be irreducible and reversible. Then
 $$ \frac{\Phi_*^2}{2} \le \gamma \le 2 \Phi_* . $$
 :::

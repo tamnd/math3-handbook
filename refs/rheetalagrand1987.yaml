@@ -1,0 +1,12 @@
+key: rheetalagrand1987
+type: article
+authors: [Wansoo T. Rhee, Michel Talagrand]
+title: Martingale inequalities and NP-complete problems
+journal: Mathematics of Operations Research
+volume: 12
+number: 1
+year: 1987
+pages: 177-181
+doi: 10.1287/moor.12.1.177
+open: false
+note: Uses inequalities for bounded martingale differences to bound the fluctuations of optimal values with random data, such as bin packing and the shortest tour.

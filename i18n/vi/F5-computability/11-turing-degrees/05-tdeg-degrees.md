@@ -1,7 +1,7 @@
 ---
 title: "Các bậc Turing"
 source: content/F5-computability/11-turing-degrees/05-tdeg-degrees.md
-source_hash: "d10292c3"
+source_hash: "dbd27a20"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các chữ in đậm $\mathbf{a}, \mathbf{b}, \dots$ ký hiệu các bậc. Th�
 Các bậc Turing, với $\mathbf{0}$ ở dưới cùng. Bước nhảy đưa mỗi bậc lên cao hơn: $\mathbf{0} < \mathbf{0}' < \mathbf{0}''$. Hình thoi tô đậm chứa các bậc bằng hoặc dưới $\mathbf{0}'$, trong đó có mọi bậc c.e., và hình thoi nét đứt chứa các bậc nằm giữa $\mathbf{0}'$ và $\mathbf{0}''$. Các bậc $\mathbf{a}$ và $\mathbf{b}$ của @thm:tdeg-kleene-post không so sánh được, nằm dưới $\mathbf{0}'$, và phép nối $\mathbf{a} \vee \mathbf{b}$ của chúng nằm trên cả hai.
 :::
 
-::: proposition prop:tdeg-uncountable (Các bậc đếm được, nhiều không đếm được)
+::: proposition prop:tdeg-uncountable (Các bậc đếm được, nhiều không đếm được) {lean="none: thư viện này chưa có cách đánh số các hàm tính được với một lời sấm"}
 Mỗi bậc là một tập đếm được, và chỉ có đếm được bậc nằm dưới một bậc cho trước. Có không đếm được bậc.
 :::
 
@@ -30,7 +30,7 @@ Cố định $A$. Mỗi $B \le_T A$ có $\chi_B = \varphi^A_e$ với một $e$ n
 
 Có phải hai bậc bất kỳ đều so sánh được không? Kleene và Post chỉ ra rằng không, ngay cả dưới $\mathbf{0}'$ [@kleenepost1954]. Ta dựng $A$ và $B$ bằng các xâu hữu hạn gồm các chữ số $0$ và $1$, như trong @prop:ahier-use. Một xâu $\tau'$ *mở rộng* $\tau$ nếu $\tau$ là một đoạn đầu của $\tau'$. Ta viết $\varphi^\tau_e(x) = y$ nếu lần chạy của chương trình có lời sấm $e$ trên $x$ dừng với đầu ra $y$ và chỉ hỏi về các số $z$ nhỏ hơn độ dài $|\tau|$ của $\tau$, với câu trả lời có đúng khi $\tau(z) = 1$.
 
-::: theorem thm:tdeg-kleene-post (Kleene và Post)
+::: theorem thm:tdeg-kleene-post (Kleene và Post) {lean="none: chứng minh là một cách dựng bằng mở rộng hữu hạn, và chứng minh này dài"}
 Có các tập $A, B \le_T \emptyset'$ với $A \not\le_T B$ và $B \not\le_T A$. Vậy $\deg(A)$ và $\deg(B)$ là các bậc không so sánh được nằm dưới $\mathbf{0}'$.
 :::
 

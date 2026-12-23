@@ -88,7 +88,7 @@ func (t *ProbeTable) Delete(k uint64) bool {
 
 The analysis uses a model, as the chaining had simple uniform hashing. Under [uniform hashing]{.idx} the probe sequence of each key is a uniformly random permutation of the slots, independent of the sequences of the other keys. In the simulations of @fig:dst-probes double hashing follows this model, and linear probing does not.
 
-::: theorem thm:dst-open-addressing (Expected probes with open addressing)
+::: theorem thm:dst-open-addressing (Expected probes with open addressing) {lean="none: the statement uses uniform hashing on the probe sequences, which this library has not stated yet"}
 Under uniform hashing, let a table of $m$ slots hold $n$ keys, with $\alpha = n/m < 1$ and no markers. A search for a key that is not in the table makes at most $1/(1 - \alpha)$ probes in expectation, and so does the insertion of a new key.
 :::
 

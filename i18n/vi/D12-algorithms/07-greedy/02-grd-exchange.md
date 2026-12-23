@@ -1,7 +1,7 @@
 ---
 title: "Lập luận trao đổi"
 source: content/D12-algorithms/07-greedy/02-grd-exchange.md
-source_hash: "59c9b9da"
+source_hash: "fd3fdea9"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Bây giờ giảng đường có nhiều phòng, và mọi yêu cầu đều ph�
 5. trả về các phòng
 :::
 
-::: proposition prop:grd-interval-partitioning (Số phòng bằng độ sâu)
+::: proposition prop:grd-interval-partitioning (Số phòng bằng độ sâu) {lean="none: chứng minh theo dõi việc gán phòng tham lam theo thứ tự thời điểm bắt đầu, và chứng minh này dài"}
 @alg:grd-interval-partitioning cho mỗi khoảng một phòng sao cho các khoảng trong mỗi phòng đôi một tương thích. Số phòng bằng độ sâu $d$, là số nhỏ nhất có thể. Thuật toán chạy trong $O(n \log n)$ bước.
 :::
 
@@ -83,7 +83,7 @@ slices.SortStableFunc(order, func(a, b int) int { return jobs[a].D - jobs[b].D }
 
 Chứng minh rằng EDF tối ưu dùng một phương pháp mới. Lấy một lịch tối ưu bất kỳ. Thay đổi nó, từng bước một, thành lịch tham lam. Mỗi bước đổi chỗ hai công việc, và không bước nào làm lịch tệ hơn. Cuối cùng, lịch tham lam tốt bằng lịch tối ưu. Một chứng minh có dạng này là một **lập luận trao đổi**.
 
-::: theorem thm:grd-lateness (Hạn chót sớm nhất trước là tối ưu)
+::: theorem thm:grd-lateness (Hạn chót sớm nhất trước là tối ưu) {lean="none: thư viện này có độ trễ và nghịch thế, nhưng không có lập luận đổi chỗ loại bỏ các nghịch thế"}
 Lịch của @alg:grd-edf có độ trễ lớn nhất nhỏ nhất trong mọi lịch.
 :::
 
@@ -105,7 +105,7 @@ Các công việc $a$, $x$ và $y$ có các thời gian $1, 3, 2$ và các hạn
 
 Bây giờ mỗi công việc có một trọng số $w_j > 0$, và mục tiêu là tổng có trọng số nhỏ nhất $\sum_j w_j C_j$ của các thời điểm kết thúc. Khi mọi trọng số bằng 1, đây là thời gian trung bình một công việc chờ kết quả của nó, và công việc ngắn nhất nên chạy trước. Trong trường hợp tổng quát, tỉ số $p_j / w_j$ quyết định.
 
-::: proposition prop:grd-smith (Quy tắc Smith)
+::: proposition prop:grd-smith (Quy tắc Smith) {lean="none: chứng minh cần một lập luận đổi chỗ trên các lịch có trọng số, mà thư viện này chưa phát biểu"}
 Một lịch có tổng có trọng số $\sum_j w_j C_j$ nhỏ nhất khi và chỉ khi nó chạy các công việc theo thứ tự tăng dần của $p_j / w_j$, với thứ tự bất kỳ giữa các công việc có cùng tỉ số.
 :::
 

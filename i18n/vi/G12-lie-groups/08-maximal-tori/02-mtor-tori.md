@@ -53,30 +53,30 @@ $200$ lũy thừa đầu tiên của $t$ trong xuyến $U(1)^2$, được vẽ t
 
 Nếu $t$ là một phần tử sinh tôpô thì $t^k$ cũng vậy với mỗi $k \ne 0$, vì $1, kx_1, \dots, kx_r$ cũng độc lập. Ta sẽ dùng điều này với $k = 2$.
 
-## Các xuyến cực đại
+## Các xuyến tối đại
 
 Cho $G$ là một nhóm Lie compact. Một xuyến trong $G$ là một nhóm con đóng của $G$ đồng thời là một xuyến.
 
-::: definition def:mtor-maximal-torus (Xuyến cực đại)
-Một **xuyến cực đại của nhóm compact** $G$ là một xuyến $T \subseteq G$ sao cho không xuyến nào trong $G$ chứa $T$, trừ chính $T$.
+::: definition def:mtor-maximal-torus (Xuyến tối đại)
+Một **xuyến tối đại của nhóm compact** $G$ là một xuyến $T \subseteq G$ sao cho không xuyến nào trong $G$ chứa $T$, trừ chính $T$.
 :::
 
-::: proposition prop:mtor-maximal (Các xuyến cực đại và các đại số con abel cực đại)
+::: proposition prop:mtor-maximal (Các xuyến tối đại và các đại số con abel tối đại)
 Cho $G$ là một nhóm Lie compact.
 
-1. Nếu $\mathfrak{a}$ là một đại số con abel cực đại của $\mathfrak{g}$ thì $\exp\mathfrak{a}$ là một xuyến cực đại của $G$ với đại số Lie $\mathfrak{a}$.
-2. Một xuyến $T \subseteq G$ là cực đại khi và chỉ khi $\mathfrak{t}$ là một đại số con abel cực đại của $\mathfrak{g}$.
-3. Mỗi xuyến trong $G$ nằm trong một xuyến cực đại, và mỗi $X \in \mathfrak{g}$ nằm trong đại số Lie của một xuyến cực đại.
+1. Nếu $\mathfrak{a}$ là một đại số con abel tối đại của $\mathfrak{g}$ thì $\exp\mathfrak{a}$ là một xuyến tối đại của $G$ với đại số Lie $\mathfrak{a}$.
+2. Một xuyến $T \subseteq G$ là tối đại khi và chỉ khi $\mathfrak{t}$ là một đại số con abel tối đại của $\mathfrak{g}$.
+3. Mỗi xuyến trong $G$ nằm trong một xuyến tối đại, và mỗi $X \in \mathfrak{g}$ nằm trong đại số Lie của một xuyến tối đại.
 :::
 
 ::: proof
-*Phần 1.* Theo @lem:gexp-commuting, tập $\exp\mathfrak{a}$ là một nhóm con abel, và nó liên thông. Bao đóng $A$ của nó là một nhóm abel compact liên thông, và là một nhóm Lie theo @thm:gsub-closed-subgroup. Vậy $A$ là một xuyến. Đại số Lie của nó là abel và chứa $\mathfrak{a}$. Vì $\mathfrak{a}$ cực đại, hai đại số này bằng nhau. Bây giờ $A = \exp\mathfrak{a}$ theo @thm:gexp-abelian, nên tập $\exp\mathfrak{a}$ vốn đã đóng. Nếu một xuyến $T'$ chứa $A$ thì đại số Lie của nó là abel và chứa $\mathfrak{a}$, nên nó là $\mathfrak{a}$. Do đó $T' = \exp\mathfrak{a} = A$.
+*Phần 1.* Theo @lem:gexp-commuting, tập $\exp\mathfrak{a}$ là một nhóm con abel, và nó liên thông. Bao đóng $A$ của nó là một nhóm abel compact liên thông, và là một nhóm Lie theo @thm:gsub-closed-subgroup. Vậy $A$ là một xuyến. Đại số Lie của nó là abel và chứa $\mathfrak{a}$. Vì $\mathfrak{a}$ tối đại, hai đại số này bằng nhau. Bây giờ $A = \exp\mathfrak{a}$ theo @thm:gexp-abelian, nên tập $\exp\mathfrak{a}$ vốn đã đóng. Nếu một xuyến $T'$ chứa $A$ thì đại số Lie của nó là abel và chứa $\mathfrak{a}$, nên nó là $\mathfrak{a}$. Do đó $T' = \exp\mathfrak{a} = A$.
 
-*Các phần 2 và 3.* Nếu $\mathfrak{t}$ là abel cực đại thì $T = \exp\mathfrak{t}$ là một xuyến cực đại theo phần 1. Cho $T$ là một xuyến bất kỳ trong $G$. Trong các đại số con abel chứa $\mathfrak{t}$, lấy một đại số $\mathfrak{a}$ có số chiều lớn nhất. Nó là abel cực đại, và $T = \exp\mathfrak{t} \subseteq \exp\mathfrak{a}$. Đây là một xuyến cực đại. Nếu chính $T$ cực đại thì $T = \exp\mathfrak{a}$ và $\mathfrak{t} = \mathfrak{a}$. Với $X \in \mathfrak{g}$, dùng đại số con abel $\mathbb{R}X$ thay cho $\mathfrak{t}$.
+*Các phần 2 và 3.* Nếu $\mathfrak{t}$ là abel tối đại thì $T = \exp\mathfrak{t}$ là một xuyến tối đại theo phần 1. Cho $T$ là một xuyến bất kỳ trong $G$. Trong các đại số con abel chứa $\mathfrak{t}$, lấy một đại số $\mathfrak{a}$ có số chiều lớn nhất. Nó là abel tối đại, và $T = \exp\mathfrak{t} \subseteq \exp\mathfrak{a}$. Đây là một xuyến tối đại. Nếu chính $T$ tối đại thì $T = \exp\mathfrak{a}$ và $\mathfrak{t} = \mathfrak{a}$. Với $X \in \mathfrak{g}$, dùng đại số con abel $\mathbb{R}X$ thay cho $\mathfrak{t}$.
 :::
 
 ::: example ex:mtor-classical-tori (Các xuyến của các nhóm cổ điển)
-Các nhóm sau là các xuyến cực đại:
+Các nhóm sau là các xuyến tối đại:
 
 - trong $U(n)$ và $SU(n)$, các ma trận đường chéo;
 - trong $SO(2n)$ và $SO(2n + 1)$, các ma trận $R(\theta_1, \dots, \theta_n)$;
@@ -85,18 +85,18 @@ Các nhóm sau là các xuyến cực đại:
 Theo @prop:mtor-maximal, chỉ cần chứng minh rằng một ma trận $X \in \mathfrak{g}$ giao hoán với $\mathfrak{t}$ thì nằm trong $\mathfrak{t}$. Với $U(n)$ và $SU(n)$, cho $D \in \mathfrak{t}$ có các phần tử khác nhau. Một ma trận giao hoán với $D$ giữ bất biến các không gian riêng của nó, nên là ma trận đường chéo. Với $SO(m)$, cho $D \in \mathfrak{t}$ xoay các mặt phẳng tọa độ với các tốc độ khác nhau $\theta_j > 0$. Khi đó $X$ giữ bất biến các không gian riêng của $D^2$, là các mặt phẳng tọa độ, và với $m$ lẻ còn có trục cuối cùng. Một ma trận phản đối xứng $2 \times 2$ là đạo hàm của $R(\theta)$ nhân với một số, và một ma trận phản đối xứng $1 \times 1$ là $0$. Vậy $X \in \mathfrak{t}$. Với $Sp(n)$, cho $D$ có các phần tử $i\theta_j$ với các $\theta_j > 0$ khác nhau. Phần tử của $X$ ở hàng $p$ và cột $q$ là $a + b\mathbf{j}$ với $a, b \in \mathbb{C}$. Vì $\mathbf{j}i = -i\mathbf{j}$, phương trình $DX = XD$ nói rằng $\theta_pa = \theta_qa$ và $\theta_pb = -\theta_qb$. Vậy $b = 0$, và $a = 0$ với $p \ne q$.
 :::
 
-Móc của $\mathfrak{so}(3)$ là tích có hướng, nên hai phần tử giao hoán khi và chỉ khi chúng song song. Do đó các đại số con abel cực đại là các đường thẳng, và các xuyến cực đại của $SO(3)$ là các nhóm gồm các phép xoay quanh một trục. @fig:mtor-tori cho thấy ba xuyến trong số đó.
+Móc của $\mathfrak{so}(3)$ là tích có hướng, nên hai phần tử giao hoán khi và chỉ khi chúng song song. Do đó các đại số con abel tối đại là các đường thẳng, và các xuyến tối đại của $SO(3)$ là các nhóm gồm các phép xoay quanh một trục. @fig:mtor-tori cho thấy ba xuyến trong số đó.
 
 ::: figure fig:mtor-tori {fig=g12-mtor-tori width=0.75}
-Ba xuyến cực đại của $SO(3)$. Một phép xoay góc $\theta$ quanh vectơ đơn vị $u$ được vẽ là điểm $\theta u$ của một quả cầu bán kính $\pi$. Hai điểm đối nhau của mặt cầu là cùng một phép quay, nên mỗi đường kính là một đường cong kín. Một phép quay $g$ đưa xuyến của trục $u$ đến xuyến của trục $gu$.
+Ba xuyến tối đại của $SO(3)$. Một phép xoay góc $\theta$ quanh vectơ đơn vị $u$ được vẽ là điểm $\theta u$ của một quả cầu bán kính $\pi$. Hai điểm đối nhau của mặt cầu là cùng một phép quay, nên mỗi đường kính là một đường cong kín. Một phép quay $g$ đưa xuyến của trục $u$ đến xuyến của trục $gu$.
 :::
 
 ::: pitfall pit:mtor-four-group (Một nhóm giao hoán có thể không nằm trong xuyến nào)
-Bốn ma trận $\operatorname{diag}(\pm1, \pm1, \pm1)$ với định thức $1$ tạo thành một nhóm con abel của $SO(3)$. Ba ma trận khác $I$ trong số đó là các phép xoay góc $180^\circ$ quanh ba trục tọa độ. Một xuyến cực đại của $SO(3)$ chứa đúng một phép xoay góc $180^\circ$. Vậy không xuyến nào chứa nhóm này, và các định lý dưới đây sai với các nhóm con giao hoán không liên thông.
+Bốn ma trận $\operatorname{diag}(\pm1, \pm1, \pm1)$ với định thức $1$ tạo thành một nhóm con abel của $SO(3)$. Ba ma trận khác $I$ trong số đó là các phép xoay góc $180^\circ$ quanh ba trục tọa độ. Một xuyến tối đại của $SO(3)$ chứa đúng một phép xoay góc $180^\circ$. Vậy không xuyến nào chứa nhóm này, và các định lý dưới đây sai với các nhóm con giao hoán không liên thông.
 :::
 
 ::: check chk:mtor-tori
 1. $(e^i, e^{2i})$ có phải là một phần tử sinh tôpô của $U(1)^2$ không? $e^i$ có phải là một phần tử sinh tôpô của $U(1)$ không?
 2. Tìm $X_*(T)$ và $X^*(T)$ với xuyến đường chéo của $SU(2)$.
-3. Các xuyến cực đại của một nhóm hữu hạn, và của một xuyến, là gì?
+3. Các xuyến tối đại của một nhóm hữu hạn, và của một xuyến, là gì?
 :::

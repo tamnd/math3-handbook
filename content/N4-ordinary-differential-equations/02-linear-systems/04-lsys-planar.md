@@ -92,7 +92,7 @@ The product of the eigenvalues is $D$ and their sum is $T$. If $T^2/4 - D \ge 0$
 The trace-determinant plane. Below the axis $D = 0$ lie the saddles. Above it, the parabola $D = T^2/4$ (accent) separates the nodes (outside) from the foci (inside), and the half-axis $T = 0$, $D > 0$ carries the centers. The left half is stable, the right half unstable. A small portrait sits in each region.
 :::
 
-A point in the open regions of the plane stays in its region when the entries of $A$ change a little, since $T$ and $D$ depend continuously on the entries. So saddles, nodes with distinct eigenvalues and foci keep their type under small changes. A center does not: a small change of $A$ makes $T \ne 0$, and the closed orbits open into spirals. Neither do the star and degenerate nodes on the parabola. Chapter 10 returns to this point, because it decides when a nonlinear system near an equilibrium looks like its linear part.
+A point in the open regions of the plane stays in its region when the entries of $A$ change a little, since $T$ and $D$ depend continuously on the entries. So saddles, nodes with distinct eigenvalues and foci keep their type under small changes. A center does not: a small change of $A$ makes $T \ne 0$, and the closed orbits open into spirals. Neither do the star and degenerate nodes on the parabola. Chapter 9 returns to this point, because it decides when a nonlinear system near an equilibrium looks like its linear part.
 
 ## The degenerate cases
 

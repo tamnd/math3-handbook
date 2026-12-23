@@ -51,7 +51,7 @@ Binary insertion, which finds the place of each new key by binary search (@alg:b
 
 Merging two sorted lists of $n$ keys each is easier than sorting. The merge of D1 (@lem:asy-merge) makes at most $2n - 1$ comparisons, since each comparison outputs one key and the last key needs none. The counting argument gives a weaker lower bound here. The output is fixed by the set of positions that the first list takes in it, so there are $\binom{2n}{n}$ possible outputs. Since $\binom{2n}{n} \le 4^n$, the decision tree only needs height $\log_2 \binom{2n}{n} \le 2n$. The bound $\log_2 \binom{2n}{n}$ is $2n - O(\log n)$, a little less than $2n - 1$. An adversary argument closes the gap. The algorithm asks its questions, and an adversary answers them as the worst input would, without fixing the input in advance.
 
-::: proposition prop:srt-merge-lower-bound (Merging needs 2n − 1 comparisons)
+::: proposition prop:srt-merge-lower-bound (Merging needs 2n − 1 comparisons) {lean="none: the proof is an adversary argument on the comparisons of a merging algorithm, and this library has no model of such algorithms yet"}
 Every comparison method that merges two sorted lists $a_1 < \dots < a_n$ and $b_1 < \dots < b_n$ of distinct keys makes at least $2n - 1$ comparisons on some input.
 :::
 

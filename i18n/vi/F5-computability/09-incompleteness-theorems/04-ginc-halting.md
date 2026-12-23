@@ -1,7 +1,7 @@
 ---
 title: Tính bất toàn từ bài toán dừng
 source: content/F5-computability/09-incompleteness-theorems/04-ginc-halting.md
-source_hash: "2d993b69"
+source_hash: "ea3fb40d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các câu $\kappa(\bar{e})$ với $e \in K$ là định lý của $\mathsf{Q}$. 
 
 Câu $\kappa(\bar{e})$ chứng minh được khi nó đúng, nhưng $\mathsf{Q}$ không nhất thiết bác bỏ nó khi nó sai. Mẹo Rosser sửa chỗ này cho hai tập c.e. rời nhau: so sánh nhân chứng cho tập này với các nhân chứng cho tập kia, và để nhân chứng nhỏ hơn thắng.
 
-::: proposition prop:ginc-rosser (Phép so sánh của Rosser)
+::: proposition prop:ginc-rosser (Phép so sánh của Rosser) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Cho $A, B \subseteq \mathbb{N}$ là hai tập c.e. rời nhau. Có một công thức $\alpha(x)$ sao cho $\mathsf{Q} \vdash \alpha(\bar{e})$ với mọi $e \in A$ và $\mathsf{Q} \vdash \neg \alpha(\bar{e})$ với mọi $e \in B$.
 :::
 
@@ -28,7 +28,7 @@ Cho $e \in A$ với nhân chứng $n$. Vì $e \notin B$, mỗi $\theta_B(\bar{e}
 
 ## Định lý Kleene
 
-::: theorem thm:ginc-undecidable (Kleene)
+::: theorem thm:ginc-undecidable (Kleene) {lean="none: Mathlib không có hệ chứng minh cho logic bậc nhất"}
 Không có tập quyết định được nào gồm các câu của $\mathcal{L}_A$ chứa mọi định lý của $\mathsf{Q}$ mà không chứa câu nào bị $\mathsf{Q}$ bác bỏ. Do đó:
 
 1. không chương trình nào quyết định được các định lý của một lý thuyết phi mâu thuẫn $T \supseteq \mathsf{Q}$ trong $\mathcal{L}_A$;
@@ -74,7 +74,7 @@ return -1, limit
 
 ## Các chân lý của số học
 
-::: proposition prop:ginc-th-n-not-ce (Chân lý không là c.e.)
+::: proposition prop:ginc-th-n-not-ce (Chân lý không là c.e.) {lean="none: chứng minh cần định lý biểu diễn, mà thư viện này chưa phát biểu"}
 Lý thuyết $\operatorname{Th}(\mathfrak{N})$ không là c.e. Mọi lý thuyết phi mâu thuẫn $T \supseteq \mathsf{Q}$ có tập tiên đề c.e. đều để lại một câu đúng $\neg \kappa(\bar{e})$ nào đó không chứng minh được, tức phủ định của một câu $\Sigma_1$.
 :::
 

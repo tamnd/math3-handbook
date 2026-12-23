@@ -120,7 +120,7 @@ For example $x_1 = 3 - \frac{32}6 = -\frac73 \equiv 83 \pmod{2^7}$, and $83^2 + 
 The function `Root` in `examples/T5/hilbert` finds a square root to a given precision. For odd $p$ it uses Newton's method, and for $p = 2$ it finds the digits one after the other. The function `Zero` puts the parts together and returns a zero to the precision $p^n$. For $\langle 1, 1, 1, 1, 1 \rangle$ over $\mathbb{Q}_2$ it needs one square root, as in @ex:lqfm-sums-of-squares.
 
 ::: pitfall pit:lqfm-rational-zero (A zero in $\mathbb{Q}_p$ is not a rational zero)
-The zero $(\sqrt{-23}, 1, 2)$ of $x^2 + 3y^2 + 5z^2$ has whole numbers as approximations: $5075^2 + 3 + 20$ is divisible by $2^{14}$. But the form has no rational zero except $0$, because it is positive on $\mathbb{R}^3$. No finite number of digits can prove that a rational zero exists.
+The zero $(\sqrt{-23}, 1, 2)$ of $x^2 + 3y^2 + 5z^2$ has whole numbers as approximations: $5075^2 + 3 + 20$ is divisible by $2^{14}$. But the form has no rational zero, because it is positive on every nonzero vector of $\mathbb{R}^3$. No finite number of digits can prove that a rational zero exists.
 :::
 
 ::: check chk:lqfm-computing

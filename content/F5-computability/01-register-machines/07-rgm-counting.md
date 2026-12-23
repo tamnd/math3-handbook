@@ -10,7 +10,7 @@ Give each instruction a number:
 $$ \#\mathrm{halt} = 0, \qquad \#\mathrm{inc}(r) = 2r + 1, \qquad \#\mathrm{dec}(r, k) = 2\pi(r, k) + 2. $$
 Every number is the number of exactly one instruction: $0$ is halt, an odd number $2r + 1$ is $\mathrm{inc}(r)$, and an even number $c \ge 2$ is $\mathrm{dec}(\pi_1(\tfrac{c - 2}{2}), \pi_2(\tfrac{c - 2}{2}))$, since $\pi$ is a bijection. The number of the program $I_1, \dots, I_n$ is the code $\operatorname{code}(\# I_1, \dots, \# I_n)$ of @thm:rgm-sequence-coding.
 
-::: proposition prop:rgm-numbering (Numbering of programs)
+::: proposition prop:rgm-numbering (Numbering of programs) {lean="none: the proof needs the sequence coding, which this library has not stated yet"}
 Every natural number $e$ is the number of exactly one program, written $P_e$. The maps $e \mapsto P_e$ and $P \mapsto$ (its number) are given by algorithms.
 :::
 

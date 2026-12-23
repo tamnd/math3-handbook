@@ -6,7 +6,7 @@ This book began with a distance between two points and ended with a theorem abou
 
 ## Compact sets and dense sets of C(K)
 
-The Arzelà-Ascoli theorem (@thm:asc-arzela-ascoli) says which subsets of $C(K)$ are small: a closed set is compact exactly when it is bounded and equicontinuous. A compact set of $C(K)$ has no interior points, since $C(K)$ has infinite dimension. The Stone-Weierstrass theorem says which subalgebras are large: a subalgebra is dense exactly when it separates points and vanishes at no point. Both theorems reduce a question about infinitely many functions to a condition that we check with finitely many points or with one $\delta$ for all functions.
+The Arzelà-Ascoli theorem (@thm:asc-arzela-ascoli) says which subsets of $C(K)$ are small: a closed set is compact exactly when it is bounded and equicontinuous. When $K$ is infinite, a compact set of $C(K)$ has no interior points, since then $C(K)$ has infinite dimension. The Stone-Weierstrass theorem says which subalgebras are large: a subalgebra is dense exactly when it separates points and vanishes at no point. Both theorems reduce a question about infinitely many functions to a condition that we check with finitely many points or with one $\delta$ for all functions.
 
 The two theorems also work together. Peano's theorem (@sec:asc-peano) needed a compact family of approximate solutions. Many proofs in later books approximate a continuous function by a polynomial or a trigonometric polynomial, prove a statement for the approximation by an explicit computation, and pass to the limit with a uniform bound. @prop:sw-moments is the first example of this pattern.
 

@@ -1,7 +1,7 @@
 ---
 title: "Luật lôgarit lặp"
 source: content/P4-stochastic-processes/13-donsker/07-dnsk-lil.md
-source_hash: "7e1fa6d7"
+source_hash: "a60e40f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Nếu ta theo dõi một bước ngẫu nhiên mãi mãi, nó đi xa $0$ đến 
 $$ \psi(t) = \sqrt{2 t \log \log t} , \qquad t > e . $$ {#eq:dnsk-psi}
 Theo @thm:bpth-lil, đây là cỡ đúng cho một chuyển động Brown. Phép nhúng chuyển kết quả này sang các bước ngẫu nhiên. Đó là khẳng định @prop:slaw-lil, đã được phát biểu ở đó mà không có chứng minh.
 
-::: theorem thm:dnsk-hartman-wintner (Luật lôgarit lặp, Hartman và Wintner)
+::: theorem thm:dnsk-hartman-wintner (Luật lôgarit lặp, Hartman và Wintner) {lean="none: chứng minh dựa vào phép nhúng Skorokhod và luật lôgarit lặp cho chuyển động Brown, mà Lean chưa có"}
 Cho $\xi_1, \xi_2, \ldots$ là các biến độc lập cùng phân phối với trung bình $0$ và phương sai $\sigma^2 \in (0, \infty)$, và đặt $S_n = \xi_1 + \cdots + \xi_n$. Khi đó hầu chắc chắn
 $$ \limsup_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = 1 \qquad \text{và} \qquad \liminf_{n \to \infty} \frac{S_n}{\sigma \, \psi(n)} = -1 . $$
 :::

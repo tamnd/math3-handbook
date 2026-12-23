@@ -30,7 +30,7 @@ This theorem is the **Foster-Lyapunov criterion**, and @eq:drift-foster is its d
 
 ## The queue
 
-::: corollary cor:drift-queue (The queue is stable exactly below the load one)
+::: corollary cor:drift-queue (The queue is stable exactly below the load one) {lean="none: the proof needs the positive recurrence part of the Foster criterion, which is not in Lean yet"}
 The queue @eq:drift-queue is positive recurrent for $\rho < 1$, null recurrent for $\rho = 1$ and transient for $\rho > 1$. For $\rho < 1$,
 $$ \mathbb{E}_x[\tau_0] = \frac{x}{1 - \rho} \ (x \ge 0) , \qquad m_0 = \frac{1}{1 - \rho} , \qquad \pi(0) = 1 - \rho . $$ {#eq:drift-queue-empty}
 :::
@@ -63,7 +63,7 @@ Let a chain on $\mathbb{N}$ go from $x \ge 1$ to $x - 1$, and from $0$ to $k \ge
 
 ## The converse
 
-::: proposition prop:drift-foster-converse (A drift function always exists)
+::: proposition prop:drift-foster-converse (A drift function always exists) {lean="none: the proof rests on recurrence theory for chains, which is not in Lean yet"}
 Let $P$ be irreducible and positive recurrent, and let $F \subseteq S$ be finite and nonempty. Then $V(x) = \mathbb{E}_x[\tau_F]$ is finite, and it satisfies @eq:drift-foster with $\varepsilon = 1$, with equality off $F$.
 :::
 

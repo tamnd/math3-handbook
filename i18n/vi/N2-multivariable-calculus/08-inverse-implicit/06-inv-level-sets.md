@@ -1,7 +1,7 @@
 ---
 title: Tập mức và không gian tiếp xúc
 source: content/N2-multivariable-calculus/08-inverse-implicit/06-inv-level-sets.md
-source_hash: "512147a4"
+source_hash: "837f0ccc"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hạng $m$ là hạng lớn nhất có thể của một ma trận cỡ $m \time
 
 Cách nói "giá trị chính quy gần $\mathbf{a}$" được biện minh bởi tính liên tục. Nếu $D\mathbf{F}(\mathbf{a})$ có hạng $m$, thì có $m$ cột của nó tạo thành một ma trận có định thức khác không. Định thức này là một đa thức theo các phần tử của $D\mathbf{F}(\mathbf{x})$ (@thm:det-formula), nên nó là một hàm liên tục của $\mathbf{x}$, và nó vẫn khác không trên một quả cầu quanh $\mathbf{a}$. Vậy mọi điểm gần $\mathbf{a}$ cũng là điểm chính quy.
 
-::: corollary cor:inv-level-set-graph (Tập mức gần các điểm chính quy)
+::: corollary cor:inv-level-set-graph (Tập mức gần các điểm chính quy) {lean="none: phát biểu chọn m trong số n tọa độ và đặt chúng ở cuối, còn thư viện này chỉ phát biểu định lý hàm ẩn với một cách tách tọa độ cho trước"}
 Cho $U \subseteq \mathbb{R}^n$ mở, cho $\mathbf{F} \colon U \to \mathbb{R}^m$ thuộc lớp $C^1$ với $m < n$, và cho $\mathbf{a}$ là một điểm chính quy của $\mathbf{F}$ với $\mathbf{F}(\mathbf{a}) = \mathbf{c}$. Đặt $S = \{\mathbf{x} \in U : \mathbf{F}(\mathbf{x}) = \mathbf{c}\}$. Khi đó có $m$ tọa độ và một tập mở $W$ với $\mathbf{a} \in W$ sao cho các điểm của $S$ trong $W$ tạo thành đồ thị của một ánh xạ thuộc lớp $C^1$. Ánh xạ này cho $m$ tọa độ đó như các hàm của $n - m$ tọa độ còn lại.
 :::
 

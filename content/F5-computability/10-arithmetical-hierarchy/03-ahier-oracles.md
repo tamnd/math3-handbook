@@ -44,7 +44,7 @@ p.Step(&c) // inc, dec and halt as in regm
 
 A halting run asks finitely many questions, and any oracle with the same answers gives the same run. This is the **use principle**. A finite string $\sigma = \sigma(0) \cdots \sigma(m - 1)$ of $0$s and $1$s is a part of $A$, written $\sigma \subseteq A$, if $\sigma(i) = 1 \iff i \in A$ for all $i < m$.
 
-::: proposition prop:ahier-use (Use principle)
+::: proposition prop:ahier-use (Use principle) {lean="none: this library has oracle machines, but not the link between their runs and Mathlib's RecursiveIn"}
 If $\varphi^A_e(x) = y$, then some $\sigma \subseteq A$ has: $\varphi^B_e(x) = y$ for every $B$ with $\sigma \subseteq B$. Moreover, "the run of $e$ on $x$ halts within $t$ steps with output $y$, asking only about numbers below the length of $\sigma$, answered by $\sigma$" is decidable in $e, x, y, t, \sigma$.
 :::
 

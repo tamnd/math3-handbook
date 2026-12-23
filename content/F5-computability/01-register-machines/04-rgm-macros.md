@@ -44,7 +44,7 @@ Expansion is itself an algorithm, one whose output is a program. It replaces eac
 
 The function `ExpandK` of the package carries this out when the count of inputs is given, with `clearBlock`, `copyBlock` and `callBlock` for the blocks of step 3. `Expand` is the case of no inputs beyond the registers named.
 
-::: proposition prop:rgm-macro (Macros)
+::: proposition prop:rgm-macro (Macros) {lean="none: this library has no programs with macros yet"}
 1. For every macro program $M$, the program $\operatorname{Expand}(M)$ of @alg:rgm-expand has the same runs on the registers of $M$. On every input, it halts exactly when $M$ halts, and then the registers that $M$ names hold the same numbers for both.
 2. So every partial function computed by a macro program is computable. In particular, if $f \colon \mathbb{N}^j \rightharpoonup \mathbb{N}$ and $g_1, \dots, g_j \colon \mathbb{N}^k \rightharpoonup \mathbb{N}$ are computable, then so is the composite $x \mapsto f(g_1(x), \dots, g_j(x))$, which is defined at $x$ when all the $g_i(x)$ are defined and $f$ is defined at the tuple of their values.
 :::

@@ -1,0 +1,12 @@
+key: breiman1957
+type: article
+authors: [Leo Breiman]
+title: The individual ergodic theorem of information theory
+journal: The Annals of Mathematical Statistics
+volume: 28
+number: 3
+year: 1957
+pages: 809-811
+doi: 10.1214/aoms/1177706899
+open: true
+note: Proves that the information per symbol converges almost everywhere for an ergodic source with a finite alphabet. A correction is in volume 31 (1960), pages 809 to 810.

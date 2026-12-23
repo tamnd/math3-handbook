@@ -10,7 +10,7 @@ A total function $f \colon \mathbb{N} \to \mathbb{N}$ is **limit computable** if
 
 The halting set is limit computable. Let $g(e, s) = 1$ if $P_e$ halts on $e$ within $s$ steps, and $g(e, s) = 0$ otherwise. The guess changes at most once, and its limit is $\chi_K(e)$.
 
-::: theorem thm:ahier-limit (Limit lemma)
+::: theorem thm:ahier-limit (Limit lemma) {lean="none: the proof needs the use principle, which this library has not stated yet"}
 For a set $A \subseteq \mathbb{N}$ the following are equivalent:
 
 1. $A$ is $\Delta_2$;
@@ -46,7 +46,7 @@ if s > 0 && Length(p, s) > Length(p, s-1) {
 return 0
 ```
 
-::: proposition prop:ahier-expansionary (Expansionary stages)
+::: proposition prop:ahier-expansionary (Expansionary stages) {lean="none: the proof is long and is left to a later pass"}
 $e \in \mathrm{Tot}$ if and only if the guess of @alg:ahier-limit is $1$ at infinitely many stages.
 :::
 

@@ -10,7 +10,7 @@ Let $U_1, \ldots, U_n$ be independent and uniform on $[0, 1]$, with the empirica
 
 The function $F_n$ has jumps, so it is not in $C[0, 1]$. Let $U_{(1)} \le \cdots \le U_{(n)}$ be the points in order, and let $G_n$ be the polygon through $(0, 0)$, the points $(U_{(i)}, \frac{i}{n+1})$ and $(1, 1)$. Almost surely the $U_{(i)}$ are different, and then $\lvert F_n - G_n \rvert \le \frac1n$. So $G_n$ has the same limits.
 
-::: proposition prop:dnsk-empirical (The uniform empirical process)
+::: proposition prop:dnsk-empirical (The uniform empirical process) {lean="none: the proof rests on the Donsker invariance principle, which is not in Lean yet"}
 Let $X$ be a Brownian bridge. Then $\sqrt n (G_n(t) - t)_{0 \le t \le 1} \Rightarrow X$ on $C[0, 1]$. Hence for the Kolmogorov-Smirnov statistic $D_n = \sup_t \lvert F_n(t) - t \rvert$ we have $\sqrt n \, D_n \Rightarrow \max_t \lvert X_t \rvert$.
 :::
 

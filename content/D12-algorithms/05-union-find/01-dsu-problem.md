@@ -45,7 +45,7 @@ l.members[a] = append(l.members[a], l.members[b]...)
 l.members[b] = nil
 ```
 
-::: proposition prop:dsu-lists (Lists with the smaller list relabelled)
+::: proposition prop:dsu-lists (Lists with the smaller list relabelled) {lean="none: this library has not stated the linked lists with the smaller list relabelled as a program with a count of its steps"}
 With linked lists and the rule that the shorter list is relabelled, a sequence of $m$ operations that contains $n$ MakeSet operations costs $O(m + n \log n)$ steps.
 :::
 

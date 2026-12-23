@@ -16,7 +16,7 @@ The first configuration $(1; 0, 1, 0, 0)$ of the program Add of Chapter 1 on the
 
 A step changes one entry or two: the number $\ell$ of the next instruction, and perhaps one register. Changing one entry of a coded sequence is primitive recursive. Let $\operatorname{set}(z, i, a)$ be the code of the sequence $z$ with its $i$-th entry replaced by $a$, for $1 \le i \le \operatorname{lh}(z)$.
 
-::: lemma lem:murec-set (Changing an entry)
+::: lemma lem:murec-set (Changing an entry) {lean="none: the proof needs the prime power coding of configurations, which this library has not stated yet"}
 The function $\operatorname{set}$ is primitive recursive.
 :::
 
@@ -26,7 +26,7 @@ $$ \operatorname{set}(z, i, a) = \mu w \le \operatorname{rep}(v, n) \, [\, \oper
 a bounded minimization of a primitive recursive predicate (@thm:prec-closure, @prop:prec-coding). The search finds the code, since exactly one sequence has these entries and its code is below the bound.
 :::
 
-::: theorem thm:murec-step-primitive (A step is primitive recursive)
+::: theorem thm:murec-step-primitive (A step is primitive recursive) {lean="none: the proof needs the prime power coding of configurations, which this library has not stated yet"}
 For each $k \ge 1$ there are primitive recursive functions $\operatorname{init}_k(e, x)$ and $\operatorname{step}(e, c)$ and a primitive recursive predicate $\operatorname{Halt}(e, c)$ such that, for every program $P_e$ and input $x \in \mathbb{N}^k$:
 
 1. $\operatorname{init}_k(e, x)$ is the code of the first configuration $(1; 0, x_1, \dots, x_k, 0, \dots, 0)$ of the run of $P_e$ on $x$;
@@ -52,7 +52,7 @@ with $\operatorname{rep}$ from the proof of @lem:murec-set.
 
 A halting run $c_0, c_1, \dots, c_t$ is a finite sequence of configurations, so it has a code too: the code of the sequence of the codes of its configurations.
 
-::: definition def:murec-t-predicate (Kleene's T predicate)
+::: definition def:murec-t-predicate (Kleene's T predicate) {lean="none: the definition uses the coding of runs of register machines, which this library has not stated yet"}
 For $k \ge 1$, **Kleene's T predicate** $T_k(e, x, s)$, for $e, s \in \mathbb{N}$ and $x \in \mathbb{N}^k$, holds when
 $$ s = \operatorname{code}(\ulcorner c_0 \urcorner, \ulcorner c_1 \urcorner, \dots, \ulcorner c_t \urcorner), $$
 where $c_0, c_1, \dots, c_t$ is the run of $P_e$ on $x$ and $c_t$ is its first halting configuration. The *output function* is $U(s) = \operatorname{entry}(\operatorname{entry}(s, \operatorname{lh}(s)), 2)$, the content of $R_0$ in the last configuration coded in $s$.
@@ -127,7 +127,7 @@ func U(s *big.Int) int {
 The run of Add on the input $1, 0$: six configurations, from $(1; 0, 1, 0, 0)$ to the halting $(7; 1, 0, 0, 0)$, with the codes $7\,502$, $2\,413$, $3\,318$, $3\,159$, $3\,399$ and $3\,648$. The code $s$ of the run is the code of these six numbers, a number with $210$ digits. $T_2(e, (1, 0), s)$ checks the first code against $\operatorname{init}_2$, each arrow against $\operatorname{step}$, and that only the last configuration halts. $U(s) = 1$ reads $R_0$ in the last code.
 :::
 
-::: theorem thm:murec-normal-form (Kleene normal form)
+::: theorem thm:murec-normal-form (Kleene normal form) {lean="none: the proof needs Kleene's T predicate, which this library has not stated yet"}
 For each $k \ge 1$, the predicate $T_k$ and the function $U$ are primitive recursive, and for every $e$ and every $x \in \mathbb{N}^k$
 $$ \varphi^{(k)}_e(x) \simeq U(\mu s \, [\, T_k(e, x, s) \,]). $$ {#eq:murec-normal-form}
 In particular every computable function is partial recursive.
