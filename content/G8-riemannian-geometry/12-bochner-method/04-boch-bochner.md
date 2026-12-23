@@ -51,7 +51,7 @@ Let $N = \Gamma \backslash \mathbb{R}^3$, where $\mathbb{R}^3$ has the product $
 *No metric with $\operatorname{Ric} \ge 0$.* Suppose that $N$ has one. By @thm:boch-hodge there are two independent harmonic $1$-forms $\alpha$ and $\beta$. By @thm:boch-bochner they are parallel, so they are independent at each point. The star of an oriented manifold commutes with $\nabla$, because the volume form is parallel. So $\star(\alpha \wedge \beta)$ is a parallel $1$-form, and it is harmonic. It is not $0$, and it is orthogonal to $\alpha$ and $\beta$. So $b_1(N) \ge 3$, a contradiction.
 :::
 
-The same argument works for every compact orientable $M$ of dimension $3$: with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$. Here it is important that the forms are parallel.
+The same argument works for every compact connected orientable $M$ of dimension $3$: with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$. Here it is important that the forms are parallel.
 
 ::: check chk:boch-bochner
 1. Has $T^3$ a metric with $\operatorname{Ric} \ge 0$ that is not flat?

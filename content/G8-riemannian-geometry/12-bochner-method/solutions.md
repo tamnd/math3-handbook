@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:boch-bochner
 1. No. $b_1(T^3) = 3 = n$, so by part 3 of @thm:boch-bochner the metric is flat.
-2. No. For a compact orientable $M$ of dimension $3$ with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$.
+2. No. For a compact connected orientable $M$ of dimension $3$ with $\operatorname{Ric} \ge 0$ the number $b_1$ is $0$, $1$ or $3$.
 3. The integral of $\frac12 \Delta|\omega|^2$ is not $0$, and it does not have to exist. For example $x \, dy + y \, dx = d(xy)$ is harmonic and not parallel.
 :::
 

@@ -65,7 +65,7 @@ Flow lines of Killing fields. (a) The sphere has a space of dimension $3$. Here 
 The finite group can be large, and it depends on the metric. A manifold with $\operatorname{Ric} < 0$ can still have many local isometries: $\mathbb{H}^n$ has as many Killing fields as $S^n$. They do not go down to a compact quotient.
 
 ::: check chk:boch-killing
-1. Show that a compact $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
+1. Show that a compact connected $M$ with $\operatorname{Ric} \le 0$ and a Killing field $X \ne 0$ has $\chi(M) = 0$. You may use that a field without zeros gives $\chi(M) = 0$.
 2. Which part of the proof fails for $M = \mathbb{H}^n$?
 3. Can the circle act on $\Sigma_2$ by isometries of some metric, such that not all of its elements act as the identity?
 :::
