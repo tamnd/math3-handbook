@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $\rho \colon SU(2) \to SO(3)$ là phép phủ của @thm:lgp-su2-so3. Ta viết các phần tử của $SU(2)$ thành các quaternion đơn vị $q$, và $\rho(q)$ là phép quay $v \mapsto qv\bar q$ của không gian các quaternion ảo. Vi phân $d\rho_1 \colon \mathfrak{su}(2) \to \mathfrak{so}(3)$ là một đẳng cấu. Vậy ánh xạ ngược
+Cho $\rho \colon SU(2) \to SO(3)$ là phép phủ của @thm:lgp-su2-so3. Ta viết các phần tử của $SU(2)$ thành các quaternion đơn vị $q$, và $\rho(q)$ là phép quay $v \mapsto qv\bar q$ của không gian các quaternion thuần ảo. Vi phân $d\rho_1 \colon \mathfrak{su}(2) \to \mathfrak{so}(3)$ là một đẳng cấu. Vậy ánh xạ ngược
 $$ \varphi = (d\rho_1)^{-1} \colon \mathfrak{so}(3) \to \mathfrak{su}(2) $$
 cũng là một đồng cấu giữa các đại số Lie. Ánh xạ $d\rho_1$ đến từ một đồng cấu giữa các nhóm. $\varphi$ có như vậy không?
 

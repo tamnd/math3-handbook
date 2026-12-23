@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Mỗi đại số con $\mathfrak{h}$ của $\mathfrak{g}$ thuộc về đúng một nhóm con Lie liên thông, là nhóm được sinh bởi $\exp \mathfrak{h}$ (@thm:lcor-subgroup). Một ánh xạ trơn vào $G$ có giá trị trong nhóm con ấy thì trơn vào nó (@lem:lcor-leaf).
+- Mỗi đại số con $\mathfrak{h}$ của $\mathfrak{g}$ thuộc về đúng một nhóm con Lie liên thông, là nhóm được sinh bởi $\exp \mathfrak{h}$ (@thm:lcor-subgroup). Một ánh xạ trơn vào $G$ có giá trị trong nhóm con ấy cũng trơn khi xem như một ánh xạ vào nhóm con ấy (@lem:lcor-leaf).
 - Phủ phổ dụng của một nhóm Lie liên thông là một nhóm Lie. Hạt nhân của phép chiếu rời rạc, nằm trong tâm và đẳng cấu với $\pi_1(G)$ (@thm:lcor-universal-cover-group). Vậy $\pi_1(G)$ giao hoán (@prop:lcor-pi1-abelian).
 - Nếu $G$ đơn liên thì mỗi đồng cấu giữa các đại số tích phân được thành đúng một đồng cấu giữa các nhóm (@thm:lcor-integrate). Với một $G$ liên thông, điều này xảy ra đúng khi tích phân của nó trên $\widetilde G$ tầm thường trên $\pi_1(G)$ (@cor:lcor-descend).
 - Mỗi đại số Lie thực hữu hạn chiều là đại số của một nhóm Lie đơn liên (@thm:lcor-lie-third). Chứng minh đầy đủ khi tâm bằng $0$ và với các đại số giải được, còn trong các trường hợp khác nó dùng định lý Ado.

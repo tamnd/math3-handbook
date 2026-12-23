@@ -25,7 +25,7 @@ Cho $G$ và $H$ là các nhóm Lie liên thông, và cho $F \colon G \to H$ là 
 $$ F^{-1}(yF(W)) = \bigcup_{n \in N} nxW . $$
 Các tập mở này rời nhau: nếu $nxw = n'xw'$ thì $w^{-1}w' = n(n')^{-1} \in N$, nên $w = w'$ và $n = n'$. Và $F$ biến mỗi tập trong số đó vi phôi lên $yF(W)$. Vậy $yF(W)$ được phủ đều.
 
-3\. Cho $n \in N$, và cho $\gamma$ là một đường trong $G$ từ $e$ đến $n$. Khi đó $F \circ \gamma$ là một vòng tại $e$. Vì $H$ đơn liên, nó đồng luân với vòng hằng với các điểm cuối cố định. Vậy phép nâng $\gamma$ của nó kết thúc tại cùng điểm với đường hằng tại $e$ (@cor:covr-path-homotopy). Do đó $n = e$. Vậy $F$ là đơn ánh, toàn ánh và là một vi phôi địa phương, nên nó là một đẳng cấu.
+3\. Cho $n \in N$, và cho $\gamma$ là một đường trong $G$ từ $e$ đến $n$. Khi đó $F \circ \gamma$ là một vòng tại $e$. Vì $H$ đơn liên, nó đồng luân với vòng hằng khi giữ cố định các đầu mút. Vậy phép nâng $\gamma$ của nó kết thúc tại cùng điểm với đường hằng tại $e$ (@cor:covr-path-homotopy). Do đó $n = e$. Vậy $F$ là đơn ánh, toàn ánh và là một vi phôi địa phương, nên nó là một đẳng cấu.
 :::
 
 ## Phủ xem như một nhóm
