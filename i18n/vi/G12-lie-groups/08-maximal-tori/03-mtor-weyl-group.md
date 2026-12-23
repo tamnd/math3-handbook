@@ -9,20 +9,20 @@ reviewed_by: ""
 Phép liên hợp bởi một phần tử $g$ của $G$ đưa một xuyến $T$ đến xuyến $gTg^{-1}$. Với một số $g$, đây lại là $T$. Các $g$ này tạo thành [[normalizer|chuẩn hóa tử]] $N(T) = \{ g \in G : gTg^{-1} = T \}$. Các phần tử của $T$ nằm trong $N(T)$, và phép liên hợp bởi chúng không làm thay đổi gì trên $T$. Phần còn lại là một nhóm hữu hạn, và nó chứa các phép đối xứng của $T$ mà $G$ nhìn thấy được.
 
 ::: definition def:mtor-weyl-group (Nhóm Weyl)
-Cho $T$ là một xuyến cực đại của một nhóm Lie compact $G$. **Nhóm Weyl của xuyến cực đại** $T$ là nhóm thương $W = N(T)/T$.
+Cho $T$ là một xuyến tối đại của một nhóm Lie compact $G$. **Nhóm Weyl của xuyến tối đại** $T$ là nhóm thương $W = N(T)/T$.
 :::
 
 Cho $w = nT \in W$. Vì $T$ là abel, $ntn^{-1}$ chỉ phụ thuộc vào $w$ và không phụ thuộc vào cách chọn $n$. Vậy $W$ tác động trên $T$ bởi $wt = ntn^{-1}$, trên $\mathfrak{t}$ và $i\mathfrak{t}$ bởi $wH = \operatorname{Ad}(n)H$, và trên các trọng bởi $(w\lambda)(H) = \lambda(w^{-1}H)$. Các tác động này khớp với nhau:
 $$ w\exp H = \exp(wH) , \qquad wX_*(T) = X_*(T) , \qquad wX^*(T) = X^*(T) , \qquad e^{w\lambda}(wt) = e^\lambda(t) . $$ {#eq:mtor-weyl-action}
 
 ::: proposition prop:mtor-weyl-finite (Nhóm Weyl hữu hạn)
-Cho $T$ là một xuyến cực đại của một nhóm Lie compact $G$. Khi đó đại số Lie của $N(T)$ là $\mathfrak{t}$, và $W$ là một nhóm hữu hạn.
+Cho $T$ là một xuyến tối đại của một nhóm Lie compact $G$. Khi đó đại số Lie của $N(T)$ là $\mathfrak{t}$, và $W$ là một nhóm hữu hạn.
 :::
 
 ::: proof
 Theo @cor:gsub-centralizer, nhóm $N(T)$ đóng, và đại số Lie của nó gồm các $X \in \mathfrak{g}$ với $[X, \mathfrak{t}] \subseteq \mathfrak{t}$. Cho $X$ là một phần tử như vậy. Theo @thm:lhaa-averaging, có một tích vô hướng trên $\mathfrak{g}$ mà $\operatorname{Ad}(G)$ giữ nguyên, và nó thỏa mãn @eq:lhaa-invariant. Với $H, H' \in \mathfrak{t}$
 $$ \langle [X, H], H' \rangle = -\langle [H, X], H' \rangle = \langle X, [H, H'] \rangle = 0 . $$
-Ta có thể lấy $H' = [X, H]$, là phần tử của $\mathfrak{t}$. Vậy $[X, H] = 0$ với mọi $H \in \mathfrak{t}$, và $\mathfrak{t} + \mathbb{R}X$ là một đại số con abel. Theo @prop:mtor-maximal, $\mathfrak{t}$ là abel cực đại, nên $X \in \mathfrak{t}$.
+Ta có thể lấy $H' = [X, H]$, là phần tử của $\mathfrak{t}$. Vậy $[X, H] = 0$ với mọi $H \in \mathfrak{t}$, và $\mathfrak{t} + \mathbb{R}X$ là một đại số con abel. Theo @prop:mtor-maximal, $\mathfrak{t}$ là abel tối đại, nên $X \in \mathfrak{t}$.
 
 Do đó $T$ là một nhóm con liên thông của $N(T)$ có cùng số chiều, nên $T$ mở trong $N(T)$. Các lớp kề của nó mở, rời nhau, và phủ nhóm compact $N(T)$. Vậy chỉ có hữu hạn lớp kề.
 :::
@@ -51,6 +51,6 @@ Nói chung $W$ không phải là một nhóm con của $G$. Trong $SU(2)$, mỗi
 
 ::: check chk:mtor-weyl-group
 1. $W$ là gì nếu $G$ là một xuyến?
-2. Tìm một xuyến cực đại của $O(2)$ và nhóm Weyl của nó.
+2. Tìm một xuyến tối đại của $O(2)$ và nhóm Weyl của nó.
 3. Hãy nêu một ma trận trong $N(T) \subset SU(3)$ đổi chỗ hai phần tử đường chéo đầu tiên của các phần tử của $T$.
 :::

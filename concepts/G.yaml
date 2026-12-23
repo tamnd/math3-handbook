@@ -10678,20 +10678,20 @@
 - id: compact-maximal-torus
   term:
     en: maximal torus of a compact group
-    vi: xuyến cực đại của nhóm compact
+    vi: xuyến tối đại của nhóm compact
   forms:
     en: [maximal tori of a compact group]
-    vi: [các xuyến cực đại của nhóm compact]
+    vi: [các xuyến tối đại của nhóm compact]
   home: G12/08-maximal-tori/02-mtor-tori
   prerequisites: [torus, lie-group]
   mathlib: none
 - id: weyl-group-of-torus
   term:
     en: Weyl group of a maximal torus
-    vi: nhóm Weyl của xuyến cực đại
+    vi: nhóm Weyl của xuyến tối đại
   forms:
     en: [Weyl groups of maximal tori]
-    vi: [các nhóm Weyl của xuyến cực đại]
+    vi: [các nhóm Weyl của xuyến tối đại]
   home: G12/08-maximal-tori/03-mtor-weyl-group
   prerequisites: [compact-maximal-torus, normalizer]
   mathlib: none
