@@ -1,0 +1,11 @@
+key: gordon1985
+type: article
+authors: [Yehoram Gordon]
+title: Some inequalities for Gaussian processes and applications
+journal: Israel Journal of Mathematics
+volume: 50
+year: 1985
+pages: 265-289
+doi: 10.1007/bf02759761
+open: false
+note: Compares the minimum of maxima of two Gaussian tables and derives Dvoretzky's theorem from it.
