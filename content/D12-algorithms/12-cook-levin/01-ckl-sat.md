@@ -25,7 +25,7 @@ The assignment $x_1 = x_2 = 1$, $x_3 = 0$ satisfies it: $x_1$ is true in $C_1$, 
 
 Every Boolean function of $n$ variables has a CNF formula: take one clause for each assignment where the function is false, with the literals that this assignment makes false. This formula can have $2^n$ clauses. Small formulas still state many conditions, and this is why satisfiability is a useful first problem.
 
-::: proposition prop:ckl-sat-in-np (CNF-SAT is in NP)
+::: proposition prop:ckl-sat-in-np (CNF-SAT is in NP) {lean="none: the proof needs a verifier for CNF formulas as a machine with several stacks, and it is long"}
 CNF-SAT is in NP.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: "Hàng đợi ưu tiên"
 source: content/D12-algorithms/04-data-structures/02-dst-priority-queues.md
-source_hash: "910822df"
+source_hash: "2e0575ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ func (q *Heap) DecreaseKey(v, k int) {
 }
 ```
 
-::: proposition prop:dst-heap-ops (Chi phí của một đống min nhị phân)
+::: proposition prop:dst-heap-ops (Chi phí của một đống min nhị phân) {lean="none: thư viện này chưa phát biểu các thao tác của một đống nhị phân như các chương trình có đếm số bước"}
 Một đống min nhị phân gồm $n$ phần tử làm Min trong $O(1)$ bước, làm Insert và DecreaseKey với nhiều nhất $\lfloor \log_2 n \rfloor$ phép so sánh khóa, và làm ExtractMin với nhiều nhất $2 \lfloor \log_2 n \rfloor$ phép so sánh. Mỗi thao tác giữ đúng thứ tự đống và mảng $\mathrm{pos}$.
 :::
 
@@ -68,7 +68,7 @@ Một **đống nhị thức** gồm $n$ khóa là một danh sách các cây nh
 
 Hai bản sao có thứ tự đống của $B_k$ được nối thành một $B_{k+1}$ với một phép so sánh: gốc có khóa lớn hơn trở thành con trái nhất của gốc kia. Phép hợp của hai đống nhị thức đi qua các bậc $k = 0, 1, 2, \dots$ như trong phép cộng hai số trong cơ số 2. Ở bậc $k$ có từ không tới ba cây: một từ mỗi đống và một lượt nhớ từ bậc $k - 1$. Nếu có hai hoặc ba cây, hai trong số chúng được nối thành một lượt nhớ cho bậc $k + 1$, và cây còn lại, nếu có, ở lại bậc $k$.
 
-::: proposition prop:dst-binomial-union (Hợp của các đống nhị thức)
+::: proposition prop:dst-binomial-union (Hợp của các đống nhị thức) {lean="none: thư viện này chưa có đống nhị thức"}
 Phép hợp của hai đống nhị thức gồm $n_1$ và $n_2$ khóa cho một đống nhị thức gồm $n_1 + n_2$ khóa trong $O(\log(n_1 + n_2))$ bước. Vậy một đống nhị thức làm Insert, Min và ExtractMin trong $O(\log n)$ bước.
 :::
 

@@ -22,7 +22,7 @@ Comparing the neighbours letter by letter takes $O(n^2)$ steps in the worst case
 
 For each position $i$ with $\mathrm{rank}[i] > 0$, let $h(i) = \mathrm{lcp}[\mathrm{rank}[i]]$. This is the lcp of the suffix $s[i:]$ with the suffix directly before it in the sorted order. Put $h(i) = 0$ when $\mathrm{rank}[i] = 0$.
 
-::: theorem thm:str-kasai (The lcp drops by at most one)
+::: theorem thm:str-kasai (The lcp drops by at most one) {lean="none: this library has the lcp array, but not the bound that the lcp drops by at most one along the text"}
 For $0 \le i < n - 1$, $h(i + 1) \ge h(i) - 1$. So @alg:str-kasai below computes the lcp array with at most $3n$ comparisons of letters, in $O(n)$ steps.
 :::
 
@@ -66,7 +66,7 @@ The Go test compares the result with a direct computation on random words.
 
 The lcp array counts the distinct factors of a word. The count by brute force puts all $n(n + 1)/2$ factors into a set.
 
-::: proposition prop:str-distinct-substrings (Distinct substrings)
+::: proposition prop:str-distinct-substrings (Distinct substrings) {lean="none: the proof needs a bijection between the distinct substrings and the prefixes of the suffixes longer than the lcp, and it is long"}
 A word $s$ of length $n$ has exactly $n(n + 1)/2 - \sum_{i} \mathrm{lcp}[i]$ distinct nonempty factors.
 :::
 

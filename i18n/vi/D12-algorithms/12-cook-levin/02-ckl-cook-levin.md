@@ -1,7 +1,7 @@
 ---
 title: "Định lý Cook-Levin"
 source: content/D12-algorithms/12-cook-levin/02-ckl-cook-levin.md
-source_hash: "387ba8af"
+source_hash: "051264e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Với một ô $j$ của hàng $i + 1$, **cửa sổ** là các ô $j - 1$, $j$,
 ::: lean def:ckl-window
 :::
 
-::: lemma lem:ckl-windows (Các cửa sổ xác định hàng tiếp theo)
+::: lemma lem:ckl-windows (Các cửa sổ xác định hàng tiếp theo) {lean="none: chứng minh kiểm tra từng cửa sổ với bước của máy, và chứng minh này dài"}
 Cho hàng $i$ là một cấu hình của $M$ với đầu đọc tại một ô $h \le T - 1$. Một hàng gồm $T + 1$ ký hiệu là cấu hình kế tiếp của hàng $i$ khi và chỉ khi mọi cửa sổ của nó với hàng $i$ đều hợp lệ.
 :::
 
@@ -58,7 +58,7 @@ Trong gói Go, hàm `next` tính $\nu(a, b, c)$ từ các quy tắc của máy, 
 
 ## Định lý
 
-::: theorem thm:ckl-cook-levin (Cook-Levin)
+::: theorem thm:ckl-cook-levin (Cook-Levin) {lean="none: chứng minh cần bổ đề rằng các cửa sổ xác định hàng tiếp theo, mà thư viện này chưa phát biểu"}
 CNF-SAT là NP-đầy đủ.
 :::
 

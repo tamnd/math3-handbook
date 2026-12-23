@@ -65,7 +65,7 @@ func CountInversions(a []int) int {
 }
 ```
 
-::: proposition prop:dac-inversions (Inversions by merge sort)
+::: proposition prop:dac-inversions (Inversions by merge sort) {lean="none: this library has not stated merge sort with a count of the inversions as a program with a count of its steps"}
 @alg:dac-count-inversions returns the number of inversions of its input and sorts it in $O(n \log n)$ steps.
 :::
 

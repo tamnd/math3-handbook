@@ -65,7 +65,7 @@ On the network of @fig:flw-slow the algorithm takes the paths $s, a, t$ and $s, 
 
 Let $d_f(v)$ be the distance from $s$ to $v$ in $N_f$, the least number of arcs of a path, with $d_f(v) = \infty$ if $s$ does not reach $v$. The analysis rests on one lemma.
 
-::: lemma lem:flw-distances (Distances never decrease)
+::: lemma lem:flw-distances (Distances never decrease) {lean="none: the statement uses the shortest augmenting paths of the Edmonds-Karp algorithm, which this library has not stated yet"}
 Let $f'$ be the flow after one augmentation of @alg:flw-edmonds-karp, from the flow $f$. Then $d_{f'}(v) \ge d_f(v)$ for each vertex $v$.
 :::
 
@@ -87,7 +87,7 @@ The distance from $s$ of each vertex in the residual network, before each augmen
 
 An arc $(u, v)$ of a path $P$ is critical if its residual capacity equals $\delta$, the residual capacity of $P$. Each augmenting path has at least one critical arc, and after the augmentation its critical arcs have the residual capacity 0, by @prop:flw-augment. So they leave the residual network.
 
-::: theorem thm:flw-edmonds-karp (Edmonds and Karp)
+::: theorem thm:flw-edmonds-karp (Edmonds and Karp) {lean="none: the proof needs the distances in the residual network, which this library has not stated yet"}
 For any real capacities, @alg:flw-edmonds-karp stops after at most $nm$ augmentations and returns a maximum flow. If each vertex lies on an arc, it runs in $O(nm^2)$ steps.
 :::
 

@@ -8,7 +8,7 @@ An independent set of a graph is a set of vertices with no edge between two of t
 
 Root the tree at a vertex $r$, and for each vertex $v$ let $T_v$ be the subtree of $v$ and its descendants. A best independent set of $T_v$ either contains $v$ or not, and the two cases need different things from the children. Let $\operatorname{in}(v)$ be the largest size of an independent set of $T_v$ that contains $v$, and $\operatorname{out}(v)$ the largest size of one that does not.
 
-::: proposition prop:dyp-tree-independent (Independent sets of a tree)
+::: proposition prop:dyp-tree-independent (Independent sets of a tree) {lean="none: the statement uses rooted trees with their subtrees, which this library has not stated yet"}
 For a vertex $v$ with the children $u_1, \dots, u_k$,
 $$
 \operatorname{in}(v) = 1 + \sum_{t=1}^{k} \operatorname{out}(u_t), \qquad \operatorname{out}(v) = \sum_{t=1}^{k} \max\bigl(\operatorname{in}(u_t), \operatorname{out}(u_t)\bigr),
@@ -47,7 +47,7 @@ In the **travelling salesman problem** the input is $n$ cities $0, 1, \dots, n -
 
 The subproblems of Bellman and of Held and Karp remember the set of cities visited and the city where the path stands now, but not the order of the visits [@bellman1962; @held1962]. For a set $S \subseteq \{1, \dots, n - 1\}$ and a city $j \in S$, let $C(S, j)$ be the least length of a path that starts at 0, visits the cities of $S$ once each, and ends at $j$.
 
-::: theorem thm:dyp-held-karp (The Bellman-Held-Karp algorithm)
+::: theorem thm:dyp-held-karp (The Bellman-Held-Karp algorithm) {lean="none: this library has not stated the travelling salesman problem and its table over the subsets yet"}
 $C(\{j\}, j) = d(0, j)$, and for $|S| \ge 2$ and $j \in S$,
 $$
 C(S, j) = \min_{i \in S \setminus \{j\}} \bigl(C(S \setminus \{j\}, i) + d(i, j)\bigr).

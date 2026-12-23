@@ -94,7 +94,7 @@ for v := range h {
 return c
 ```
 
-::: theorem thm:npc-search-decision (Search reduces to decision for clique)
+::: theorem thm:npc-search-decision (Search reduces to decision for clique) {lean="none: the statement counts the calls to a decision procedure, and this library has no model of such calls yet"}
 @alg:npc-search-clique makes at most $n + 1$ calls of $D$. If $G$ has a clique of $k$ vertices, it returns one. So if CLIQUE is in P, a clique of $k$ vertices can be found in polynomial time.
 :::
 

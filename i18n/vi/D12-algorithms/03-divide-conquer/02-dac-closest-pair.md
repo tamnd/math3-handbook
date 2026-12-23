@@ -1,7 +1,7 @@
 ---
 title: "Cặp điểm gần nhất"
 source: content/D12-algorithms/03-divide-conquer/02-dac-closest-pair.md
-source_hash: "cf3db030"
+source_hash: "159c9c6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Phép tách 24 điểm tại đường nét đứt $x = x_m$, với các khoản
 
 Trong trường hợp xấu nhất, dải chứa cả $n$ điểm, nên việc kiểm tra mọi cặp của nó lại cần $\Theta(n^2)$ bước. Mệnh đề tiếp theo loại bỏ phần lớn các phép kiểm tra này.
 
-::: proposition prop:dac-strip (Bảy điểm trong dải)
+::: proposition prop:dac-strip (Bảy điểm trong dải) {lean="none: chứng minh xếp các điểm vào các hình vuông của dải, và chứng minh này dài"}
 Giả sử các điểm của dải đã được sắp xếp theo $y$, và gọi $p$ là một trong số chúng. Có nhiều nhất bảy điểm đứng sau $p$ theo thứ tự này có $y$ nhỏ hơn $y_p + \delta$.
 :::
 
@@ -89,7 +89,7 @@ func closest(p []Point) float64 {
 }
 ```
 
-::: theorem thm:dac-closest-pair (Cặp điểm gần nhất trong $O(n \log n)$)
+::: theorem thm:dac-closest-pair (Cặp điểm gần nhất trong $O(n \log n)$) {lean="none: chứng minh cần cận cho số điểm trong dải, mà thư viện này chưa phát biểu"}
 @alg:dac-closest-pair, sau một lần sắp xếp theo $x$, trả về khoảng cách nhỏ nhất của $n \ge 2$ điểm trong $O(n \log n)$ bước.
 :::
 

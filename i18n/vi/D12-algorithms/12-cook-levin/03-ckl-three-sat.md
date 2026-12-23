@@ -1,7 +1,7 @@
 ---
 title: "Ba literal trong mỗi mệnh đề tuyển"
 source: content/D12-algorithms/12-cook-levin/03-ckl-three-sat.md
-source_hash: "30f1846b"
+source_hash: "4c558fe0"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Các phép quy dẫn của những mục tiếp theo bắt đầu từ các côn
 ::: lean def:ckl-three-sat
 :::
 
-::: theorem thm:ckl-three-sat (3-SAT là NP-đầy đủ)
+::: theorem thm:ckl-three-sat (3-SAT là NP-đầy đủ) {lean="none: chứng minh cần định lý Cook-Levin, mà thư viện này chưa phát biểu"}
 3-SAT là NP-đầy đủ.
 :::
 
@@ -48,7 +48,7 @@ Cận ba là chặt theo một nghĩa mạnh. Năm 1984 C. A. Tovey chỉ ra r�
 
 Với hai literal trong mỗi mệnh đề tuyển, bài toán thuộc P. 2-SAT là hạn chế của CNF-SAT trên các mệnh đề tuyển có nhiều nhất hai literal.
 
-::: proposition prop:ckl-two-sat (2-SAT thuộc P)
+::: proposition prop:ckl-two-sat (2-SAT thuộc P) {lean="none: chứng minh cần đồ thị kéo theo của một công thức và các thành phần liên thông mạnh của nó, mà thư viện này chưa phát biểu"}
 2-SAT được quyết định trong $O(n + m)$ bước với $n$ biến và $m$ mệnh đề tuyển.
 :::
 

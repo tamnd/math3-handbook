@@ -29,7 +29,7 @@ A comparison sort sorts the suffixes with $O(n \log n)$ comparisons. But a compa
 
 The method of prefix doubling sorts the suffixes by their first $k$ letters, for $k = 1, 2, 4, \dots$, until all suffixes are told apart. Let $r_k(i)$ be the rank of the word $s[i:i+k]$ among the words $s[j:j+k]$, where the rank of the least is 1 and equal words get equal ranks. Here $s[i:i+k]$ means $s[i:]$ when $i + k > n$, a word shorter than $k$. Put $r_k(i) = 0$ for $i \ge n$, which ranks the empty word below all others.
 
-::: theorem thm:str-prefix-doubling (Doubling the length)
+::: theorem thm:str-prefix-doubling (Doubling the length) {lean="none: this library has suffix arrays, but not the ranks of the factors whose length is a power of two"}
 For positions $i$ and $j$ of $s$ and for $k \ge 1$, $s[i:i+2k] < s[j:j+2k]$ exactly when the pair $(r_k(i), r_k(i+k))$ is smaller than $(r_k(j), r_k(j+k))$ in lexicographic order. The words are equal exactly when the pairs are equal.
 :::
 
@@ -126,7 +126,7 @@ for lo < hi { // the first suffix that does not start with p
 }
 ```
 
-::: proposition prop:str-sa-search (The cost of a search)
+::: proposition prop:str-sa-search (The cost of a search) {lean="none: the statement counts the comparisons of a binary search in a suffix array, and this library has not stated this search yet"}
 @alg:str-sa-search finds the $k$ occurrences of $p$ in $s$ with $O(m \log n)$ letter comparisons, and lists them in $O(m \log n + k)$ steps.
 :::
 

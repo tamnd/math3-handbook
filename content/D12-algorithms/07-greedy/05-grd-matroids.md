@@ -28,7 +28,7 @@ The **graphic matroid** $M(G)$ of a graph $G = (V, E)$ has the ground set $E$, a
 ::: lean def:grd-graphic-matroid
 :::
 
-::: proposition prop:grd-graphic-is-matroid (Forests form a matroid)
+::: proposition prop:grd-graphic-is-matroid (Forests form a matroid) {lean="none: the exchange axiom for forests needs a count of the components of a forest, and the proof is long"}
 For each graph $G$, the graphic matroid $M(G)$ is a matroid.
 :::
 
@@ -82,7 +82,7 @@ The Go function `MatroidGreedy` takes the test of independence as a function. Fo
 
 The next theorem says that the exchange axiom is exactly what greedy needs.
 
-::: theorem thm:grd-rado-edmonds (Rado and Edmonds)
+::: theorem thm:grd-rado-edmonds (Rado and Edmonds) {lean="none: this library has matroids, but not the greedy algorithm on a set system with weights"}
 Let $(E, \mathcal{I})$ be an independence system. @alg:grd-matroid-greedy returns an independent set of largest weight for every choice of weights $w \ge 0$ exactly when $(E, \mathcal{I})$ is a matroid.
 :::
 

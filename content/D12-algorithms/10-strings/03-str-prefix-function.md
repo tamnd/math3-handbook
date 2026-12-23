@@ -76,7 +76,7 @@ At the start of the loop for $q$, the variable $k$ holds $\pi(q - 1)$, the longe
 
 The inner loop can run many times for one $q$. For $p = a^{m-1}b$ it runs $m - 2$ times at $q = m$, when the letter b is added after a long run of a. The total over all $q$ is still small.
 
-::: proposition prop:str-prefix-function-linear (The prefix function in linear time)
+::: proposition prop:str-prefix-function-linear (The prefix function in linear time) {lean="none: this library has the prefix function, but not the program that computes it with a count of its steps"}
 @alg:str-prefix-function runs the loop of line 3 at most $m - 1$ times in total. So it computes $\pi$ in $O(m)$ steps.
 :::
 
