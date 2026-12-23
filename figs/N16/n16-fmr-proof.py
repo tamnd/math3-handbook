@@ -16,8 +16,8 @@ BOX = {
     "ergodic": (2.55, 3.4, 2.3, "Ergodic systems are enough", "Chapters 1, 10"),
     "zorn": (8.35, 3.4, 2.1, "6 A maximal", "SZ σ-algebra"),
     "corr": (2.55, 0.8, 2.3, "Correspondence", "Chapter 3"),
-    "furst": (8.35, 0.8, 2.1, "Furstenberg's", "theorem"),
-    "szem": (14.15, 0.8, 2.1, "Szemerédi's", "theorem"),
+    "furst": (8.35, 0.8, 2.1, "Furstenberg's theorem", "multiple recurrence"),
+    "szem": (14.15, 0.8, 2.1, "Szemerédi's theorem", "progressions"),
 }
 H = 0.75
 ARROWS = [("one", "zorn"), ("chain", "zorn"), ("wm", "zorn"), ("compact", "zorn"), ("dich", "zorn"),
