@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại và tính duy nhất
 source: content/N1-calculus/17-differential-equations/06-ode-picard.md
-source_hash: "785b86a8"
+source_hash: "3337c029"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ cũng là một nghiệm: cả hai mảnh đều là nghiệm của phương tr�
 :::
 
 ::: figure fig:ode-non-uniqueness {fig=n1-non-uniqueness width=0.8}
-Các nghiệm của $y' = 3y^{2/3}$ với $y(0) = 0$: hàm không và các hàm $y_c$ với $c = 0, \tfrac12, 1, \tfrac32$, nằm ở 0 cho tới $c$ rồi đi theo $(x - c)^3$. Với $x < 0$ đường cong $x^3$ cũng được vẽ. Qua mỗi điểm của nửa dương trục $x$ có hai nghiệm đi qua, một nghiệm nằm lại trên trục và một nghiệm rời khỏi trục.
+Các nghiệm của $y' = 3y^{2/3}$ với $y(0) = 0$: hàm không và các hàm $y_c$ với $c = 0, \tfrac12, 1, \tfrac32$, nằm ở 0 cho tới $c$ rồi đi theo $(x - c)^3$. Với $x < 0$ đường cong $x^3$ cũng được vẽ. Qua mỗi điểm $(p, 0)$ với $p > 0$ có vô hạn nghiệm đi qua: hàm không, nằm lại trên trục, và mỗi hàm $y_c$ với $c \ge p$, rời khỏi trục tại $c$.
 :::
 
 Vế phải $3y^{2/3}$ liên tục, nhưng gần $y = 0$ nó tăng quá nhanh khi xem như một hàm của $y$: $3y^{2/3}/y = 3y^{-1/3} \to \infty$ khi $y \to 0^+$. Điều kiện sau loại trừ điều này.

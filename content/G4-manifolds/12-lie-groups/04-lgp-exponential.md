@@ -122,7 +122,7 @@ func Exp(a Mat) Mat {
 }
 ```
 
-The tests compare `Exp` of $\hat{\mathbf{w}}$ with @eq:lgp-rodrigues for $200$ random $\mathbf{w}$ with entries in $[-6, 6]$, and find agreement to $10^{-11}$. They check that the results are orthogonal with determinant $1$, so that $\exp$ maps $\mathfrak{so}(3)$ into $SO(3)$. For $500$ random $X \in \mathfrak{sl}(2, \mathbb{R})$ they confirm that no $e^X$ has a trace below $-2$ unless it is $-I$, as @prop:lgp-sl2-not-onto says. They also check $e^{A + B} = e^A e^B$ for two commuting matrices, and its failure for $E$ and $F$, which do not commute.
+The tests compare `Exp` of $\hat{\mathbf{w}}$ with @eq:lgp-rodrigues for $200$ random $\mathbf{w}$ with entries in $[-6, 6]$, and find agreement to $10^{-11}$. They check that the results are orthogonal with determinant $1$, so that $\exp$ maps $\mathfrak{so}(3)$ into $SO(3)$. For $500$ random $X \in \mathfrak{sl}(2, \mathbb{R})$ they confirm that no $e^X$ has a trace of at most $-2$ unless it is $-I$, as @prop:lgp-sl2-not-onto says. They also check $e^{A + B} = e^A e^B$ for two commuting matrices, and its failure for $E$ and $F$, which do not commute.
 
 ::: check chk:lgp-exponential
 1. Compute $\exp$ of $\begin{pmatrix} t & 0 \\ 0 & -t \end{pmatrix}$ and of $\begin{pmatrix} 0 & t \\ 0 & 0 \end{pmatrix}$ in $SL(2, \mathbb{R})$.

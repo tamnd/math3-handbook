@@ -40,7 +40,7 @@ $$ \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle - \lvert \mathbf{x}_{uv} \rv
 The derivative of $\langle \mathbf{x}_{uu}, \mathbf{x}_v \rangle = F_u - \frac12 E_v$ in $v$ is $\langle \mathbf{x}_{uuv}, \mathbf{x}_v \rangle + \langle \mathbf{x}_{uu}, \mathbf{x}_{vv} \rangle = F_{uv} - \frac12 E_{vv}$. The derivative of $\langle \mathbf{x}_{uv}, \mathbf{x}_v \rangle = \frac12 G_u$ in $u$ is $\langle \mathbf{x}_{uvu}, \mathbf{x}_v \rangle + \lvert \mathbf{x}_{uv} \rvert^2 = \frac12 G_{uu}$. Since $\mathbf{x}_{uuv} = \mathbf{x}_{uvu}$ by @thm:schwarz, the difference of the two equations is the claim.
 :::
 
-The result is **Brioschi's formula**. It is long, but it needs nothing but the six functions and the rules for a $3 \times 3$ [[determinant|determinant]]. In orthogonal coordinates it becomes much shorter.
+The result is **Brioschi's formula**. It is long, but it needs nothing but $E$, $F$, $G$, their first and second derivatives and the rules for a $3 \times 3$ [[determinant|determinant]]. In orthogonal coordinates it becomes much shorter.
 
 ::: theorem thm:egr-orthogonal (K in orthogonal coordinates)
 If $F = 0$, then

@@ -1,7 +1,7 @@
 ---
 title: Một bảng các không gian
 source: content/G1-topology/06-countability-separation/05-sax-table.md
-source_hash: "a076bcb1"
+source_hash: "bb880b16"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Phần lớn các ô suy ra từ các kết quả của tập sách. Ta nêu lý
 - Tôpô đối hữu hạn trên $\mathbb{R}$ không thỏa tiên đề đếm được thứ nhất. Cho $B_1, B_2, \dots$ là các lân cận của $x$. Mỗi lân cận chỉ bỏ sót hữu hạn điểm, nên có một $y \ne x$ nằm trong tất cả chúng, và lân cận $\mathbb{R} \setminus \{ y \}$ không chứa $B_n$ nào. Mỗi tập vô hạn là trù mật, và mỗi tập con là compact.
 - Tôpô đối đếm được trên $\mathbb{R}$ không thỏa tiên đề đếm được thứ nhất theo nhận xét sau @thm:sax-sequence-lemma. Nó là một không gian Lindelöf: một tập mở khác rỗng của một phủ bỏ sót đếm được điểm, và thêm đếm được tập nữa là phủ được các điểm đó. Nó không khả li, vì một tập đếm được là đóng. Nó không compact: nếu $x_1, x_2, \dots$ là các điểm khác nhau thì các tập mở $\mathbb{R} \setminus \{ x_n, x_{n+1}, \dots \}$ lớn dần theo $n$ và phủ $\mathbb{R}$, nhưng không có hữu hạn tập nào trong số đó phủ được.
 - Đường thẳng có hai gốc thỏa tiên đề đếm được thứ hai: hai bản sao của một cơ sở đếm được của $\mathbb{R}$, mỗi bản cho một bản sao của đường thẳng, cho một cơ sở đếm được.
-- Với $[0, \omega_1)$ và $[0, \omega_1]$, một tập đếm được có cận trên đúng $\gamma$ đếm được, và tập mở các điểm ở trên $\gamma$ không giao tập đó, nên không không gian nào trong hai không gian này khả li. @exr:sax-well-ordered-1c chứng minh rằng $[0, \omega_1)$ thỏa tiên đề đếm được thứ nhất còn $[0, \omega_1]$ thì không.
+- Với $[0, \omega_1)$ và $[0, \omega_1]$, cho $\gamma < \omega_1$ là cận trên đúng của các số thứ tự đếm được nằm trong một tập đếm được. Tập mở $(\gamma, \omega_1)$ khác rỗng và không giao tập đếm được đó, nên không không gian nào trong hai không gian này khả li. @exr:sax-well-ordered-1c chứng minh rằng $[0, \omega_1)$ thỏa tiên đề đếm được thứ nhất còn $[0, \omega_1]$ thì không.
 - Hình vuông có thứ tự của @ex:tsp-ordered-square có không đếm được tập mở rời nhau $\{ s \} \times (0, 1)$, nên nó không khả li. Nó compact: chứng minh của @exr:tcpt-omega-one-closed vẫn đúng với cận trên nhỏ nhất thay cho phần tử nhỏ nhất. Theo @thm:sax-compact-normal, nó chuẩn tắc.
 
 ::: example ex:sax-table-reading (Đọc bảng)

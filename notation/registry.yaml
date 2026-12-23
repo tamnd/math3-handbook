@@ -2266,6 +2266,8 @@ symbols:
         meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
       - scope: T3/09-exponential-sums
         meaning: the Kloosterman sum, as S(a, b; q)
+      - scope: G9/02-transversality
+        meaning: the curve of the points of rank 1 of a map f between surfaces, as S(f)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -2889,6 +2891,8 @@ symbols:
         meaning: the spectral projection E(Omega) of a Borel set Omega
       - scope: G12/01-lie-groups-and-algebras
         meaning: 'the group of the isometries of R^n, as E(n)'
+      - scope: T3/11-bombieri-vinogradov
+        meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
   - latex: '\delta(.)'
     meaning: the smallest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4710,14 +4714,14 @@ symbols:
     local:
       - scope: D3/08-turan
         meaning: the Turán density of a graph H, the limit of ex(n, H) / binom(n, 2)
-      - scope: D7/02-erdos-stone-simonovits
-        meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
       - scope: P2/07-bayesian-inference
         meaning: the prior density of the parameter theta; pi(theta | x) is the posterior density given the data x
       - meaning: the Lévy-Prokhorov distance of two laws
         scope: P3/05-weak-convergence
       - scope: P4/02-countable-chains
         meaning: the mean of a function under the stationary law
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the Turán density of a k-uniform hypergraph H, the limit of ex(n, H) / binom(n, k)
   - latex: '\theta(.)'
     meaning: Chebyshev's function, the sum of log p over the primes p at most x
     concept: chebyshev-function
@@ -4804,6 +4808,8 @@ symbols:
         meaning: a conjugation, a conjugate linear isometry with C^2 = 1
       - scope: G12/06-representations-su2
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
+      - scope: T3/11-bombieri-vinogradov
+        meaning: 'the product of 1 + 1/(p(p - 1)) over all primes p, 1.9436...'
       - scope: S7/08-around-a-circle
         meaning: the circumference of a circle
       - scope: G9/01-sard-theorem
@@ -5146,10 +5152,10 @@ symbols:
     concept: extremal-number
     volume: D3
     local:
-      - scope: D7/02-erdos-stone-simonovits
-        meaning: the largest number of edges of a k-uniform hypergraph on n vertices with no copy of the hypergraph H
       - scope: F5/03-primitive-recursion
         meaning: the exponent ex(p, x) of a prime p in x, the largest e such that p^e divides x
+      - scope: D7/02-erdos-stone-simonovits
+        meaning: the largest number of edges of a k-uniform hypergraph on n vertices with no copy of the hypergraph H
   - latex: 't_{.}(.)'
     meaning: the number t_r(n) of edges of the Turán graph T_r(n)
     concept: turan-graph
@@ -5830,6 +5836,8 @@ symbols:
         meaning: the volume density det A in geodesic polar coordinates
       - scope: T5/09-witt-vectors
         meaning: Fontaine's map from W(R) to the valuation ring of C_p
+      - scope: T3/11-bombieri-vinogradov
+        meaning: an exponent of $x$, a level of distribution
       - scope: N16/06-continued-fraction-digits
         meaning: 'the number 2 \zeta(3) - \zeta(2) = 0.7592, the factor in the Gauss-Kuzmin theorem'
   - latex: '\Pi'
@@ -14010,6 +14018,11 @@ symbols:
     local:
       - scope: T3/09-exponential-sums
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
+  # T3 Chapter 11 The Bombieri-Vinogradov theorem
+  - latex: 'E^*(. , .)'
+    meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
+    concept: bombieri-vinogradov-theorem
+    volume: T3
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'
     meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w
@@ -14274,6 +14287,24 @@ symbols:
     meaning: 'the octonions, the real algebra of dimension 8 with a multiplicative norm'
     concept: octonions
     volume: G12
+  # G9 Differential Topology, Chapter 2
+  - latex: '\nu_Z'
+    meaning: the normal bundle of a submanifold Z in a manifold
+    volume: G9
+  - latex: 'D_c\nu_Z'
+    meaning: the set of the vectors of length less than c in the normal bundle of a submanifold Z
+    volume: G9
+  - latex: 'd_r(., .)'
+    meaning: the distance of two smooth maps f and g with their derivatives up to the order r, as d_r(f, g)
+    volume: G9
+  - latex: 'J^r(M, N)'
+    meaning: the manifold of the r-jets of smooth maps from M to N
+    concept: jet-of-map
+    volume: G9
+  - latex: 'j^r f'
+    meaning: the r-jet of a smooth map f, as a map from its domain to the manifold of jets
+    concept: jet-of-map
+    volume: G9
   # D7 Extremal Combinatorics, Chapter 2
   - latex: 'K_{.}^{(.)}'
     meaning: 'the complete k-uniform hypergraph on s vertices, as K_s^{(k)}'

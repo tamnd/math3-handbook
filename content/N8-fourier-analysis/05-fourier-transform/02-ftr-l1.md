@@ -2,7 +2,7 @@
 title: The transform of an integrable function
 ---
 
-The coefficients of an integrable function on the circle are bounded by its mean and tend to $0$ (@thm:fser-riemann-lebesgue). The same holds on $\mathbb{R}^n$, with uniform continuity in place of a sequence. We write $\lVert f \rVert_1 = \int_{\mathbb{R}^n} |f|$.
+The coefficients of an integrable function on the circle are bounded by the mean of its absolute value and tend to $0$ (@thm:fser-riemann-lebesgue). The same holds on $\mathbb{R}^n$, with uniform continuity in place of a sequence. We write $\lVert f \rVert_1 = \int_{\mathbb{R}^n} |f|$.
 
 ::: theorem thm:ftr-riemann-lebesgue (The Riemann-Lebesgue lemma)
 Let $f \in L^1(\mathbb{R}^n)$. Then $|\hat f(\xi)| \le \lVert f \rVert_1$ for every $\xi$, the function $\hat f$ is uniformly continuous on $\mathbb{R}^n$, and $\hat f(\xi) \to 0$ as $|\xi| \to \infty$.

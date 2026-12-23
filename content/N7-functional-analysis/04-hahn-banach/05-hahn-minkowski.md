@@ -12,7 +12,7 @@ Let $C$ be a subset of a real vector space $X$. The set $C$ is **absorbing** if 
 
 An absorbing set contains $0$, by the case $x = 0$. Let $C$ be convex and absorbing. If $x \in t C$ and $s \ge t$, then $x/s = (t/s)(x/t) + (1 - t/s) \, 0$ is a convex combination of two points of $C$, so $x \in s C$. Hence the set of the $t > 0$ with $x \in t C$ is an interval that runs to $\infty$. A convex set with $0 \in C$ is balanced exactly when $C = -C$.
 
-In a normed space, each set $C$ that contains a ball $B(0, r)$ is absorbing, since $x \in t C$ for $t > \lVert x \rVert/r$. The unit ball of a norm is convex, absorbing and balanced. A triangle in $\mathbb{R}^2$ with $0$ inside is convex and absorbing, but not balanced. A segment through $0$ in $\mathbb{R}^2$ is convex and balanced, but not absorbing.
+In a normed space, each set $C$ that contains a ball $B(0, r)$ is absorbing, since $x \in t C$ for $t > \lVert x \rVert/r$. The unit ball of a norm is convex, absorbing and balanced. A triangle in $\mathbb{R}^2$ with $0$ inside is convex and absorbing, but not balanced. A segment with the midpoint $0$ in $\mathbb{R}^2$ is convex and balanced, but not absorbing.
 
 ## The Minkowski functional
 
