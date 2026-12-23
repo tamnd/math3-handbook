@@ -33,12 +33,12 @@ def centre(c):
     c.circle((0, 0), SMALL, color="accent", width=1.6)
     c.path([A, B], color="muted", width=0.6)
     c.path([(0, 0), (0, SMALL)], color="accent", width=0.6)
-    c.label((0, 0.62), "1.2", pos="right", color="accent", size="footnotesize")
+    c.label((0, 0.3), "1.2", pos="right", color="accent", size="footnotesize")
     for p, name, pos in ((A, "x", "below"), (B, "x'", "below"), ((0, 0), "m", "below")):
         c.point(p, name, pos=pos, r=1.9)
-    for p, s in ((A, 145), (B, 35)):
+    for p, s, pos in ((A, 145, "above right"), (B, 35, "above left")):
         t = math.radians(s)
         c.path([p, (p[0] + R * math.cos(t), p[1] + R * math.sin(t))], color="muted", width=0.6)
-        c.label((p[0] + 0.55 * R * math.cos(t), p[1] + 0.55 * R * math.sin(t)), "1.5", pos="above",
+        c.label((p[0] + 0.55 * R * math.cos(t), p[1] + 0.55 * R * math.sin(t)), "1.5", pos=pos,
                 size="footnotesize")
     c.label((-0.02, -0.55), "Y", pos="center")
