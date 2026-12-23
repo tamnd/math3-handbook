@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.92pt" height="190.98pt" viewBox="0 0 340.92 190.98">
 <!-- figure d7-szrl-reduced from figs/D7/d7-szrl-reduced.py, function draw; fig:szrl-reduced -->
-<metadata id="m3-figure">{"name": "d7-szrl-reduced", "source": "figs/D7/d7-szrl-reduced.py", "function": "draw", "labels": ["fig:szrl-reduced"], "sha256": "34bb54036d25ff74c50972834b6774a8138ef9f0bd55ddc2e2deb494be19e1e1", "alt": "Left: six circles on a ring, numbered 1 to 6. Seven pairs are joined by wide bands in shades of grey, two pairs by thick dashed lines and six pairs by thin lines, and each circle has a loop outside. Right: six numbered dots at the same places, joined by seven lines, one for each band."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-reduced", "source": "figs/D7/d7-szrl-reduced.py", "function": "draw", "labels": ["fig:szrl-reduced"], "sha256": "cb80e989a501e4132c64fd87c732b6f11fc24211e1379164f259ba3de734a70a", "alt": "Left: six circles on a ring, numbered 1 to 6. Seven pairs are joined by wide bands in shades of gray, two pairs by thick dashed lines and six pairs by thin lines, and each circle has a loop outside. Right: six numbered dots at the same places, joined by seven lines, one for each band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.3pt" height="128.02pt" viewBox="0 0 367.3 128.02">
 <!-- figure d7-szrl-weak from figs/D7/d7-szrl-weak.py, function draw; fig:szrl-weak -->
-<metadata id="m3-figure">{"name": "d7-szrl-weak", "source": "figs/D7/d7-szrl-weak.py", "function": "draw", "labels": ["fig:szrl-weak"], "sha256": "50751c62eb11ac726419ef66c5b7d19ee54f0c6c77161e177cbc15cfc1c92182", "alt": "Left: the matrix of the graph with 60 vertices in the order of its groups, with nine visible blocks. Middle: a square of the same size with even shades of grey in blocks and stripes that follow the nine blocks. Right: a plot with six dots for the steps 0 to 5. The dots fall fast at first and then slowly."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-weak", "source": "figs/D7/d7-szrl-weak.py", "function": "draw", "labels": ["fig:szrl-weak"], "sha256": "9b7178fd58f8570c770ed428197cb31ae9fa73c9805d61e602d51668f6604e5a", "alt": "Left: the matrix of the graph with 60 vertices in the order of its groups, with nine visible blocks. Middle: a square of the same size with even shades of gray in blocks and stripes that follow the nine blocks. Right: a plot with six dots for the steps 0 to 5. The dots fall fast at first and then slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

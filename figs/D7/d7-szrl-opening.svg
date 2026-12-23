@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="197.64pt" viewBox="0 0 377.96 197.64">
 <!-- figure d7-szrl-opening from figs/D7/d7-szrl-opening.py, function draw; fig:szrl-opening -->
-<metadata id="m3-figure">{"name": "d7-szrl-opening", "source": "figs/D7/d7-szrl-opening.py", "function": "draw", "labels": ["fig:szrl-opening"], "sha256": "a912504682cb444349dff90255b29e7a4219cf86c4dc064746e8bf7b0e55c4c8", "alt": "Two square pictures with 60 rows and 60 columns of black and white cells. In the left one the black cells look evenly spread, without a pattern. In the right one two lines across and two lines down cut the square into nine blocks: the first block on the diagonal is nearly black, two corner blocks are nearly white, and the others are grey."}</metadata>
+<metadata id="m3-figure">{"name": "d7-szrl-opening", "source": "figs/D7/d7-szrl-opening.py", "function": "draw", "labels": ["fig:szrl-opening"], "sha256": "c4352be85a8f3742a925f0cf5fb3c1e9337ecf4e0b657aaaf52a3dbea87de00b", "alt": "Two square pictures with 60 rows and 60 columns of black and white cells. In the left one the black cells look evenly spread, without a pattern. In the right one two lines across and two lines down cut the square into nine blocks: the first block on the diagonal is nearly black, two corner blocks are nearly white, and the others are gray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
