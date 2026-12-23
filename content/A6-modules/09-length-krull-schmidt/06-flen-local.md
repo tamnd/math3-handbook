@@ -14,7 +14,7 @@ A ring $R \neq 0$ is a **local ring** when the sum of two non-units of $R$ is a 
 The fractions $a/b$ of $\mathbb{Z}_{(2)}$ with $|a| \leq 6$ and $b \in \{1, 3, 5, 7\}$, at the point $(a, b)$. The non-units, with $a$ even, form the columns in the accent colour. They are closed under addition, and they form the ideal $2\mathbb{Z}_{(2)}$.
 :::
 
-::: proposition prop:flen-local-ideal (The maximal ideal of a local ring)
+::: proposition prop:flen-local-ideal (The maximal ideal of a local ring) {lean="none: Mathlib has the maximal ideal of a local ring only for commutative rings"}
 Let $R$ be a local ring, and $\mathfrak{m}$ the set of its non-units.
 
 1. An element with an inverse on one side is a unit.
@@ -43,7 +43,7 @@ A ring with an idempotent $e \neq 0, 1$ is never local, by the first step of the
 
 ## Endomorphisms of indecomposable modules
 
-::: theorem thm:flen-local-endomorphisms (Local endomorphism rings)
+::: theorem thm:flen-local-endomorphisms (Local endomorphism rings) {lean="none: the proof needs the theory of noncommutative local rings, which Mathlib does not have"}
 Let $M$ have finite length. Then $M$ is indecomposable exactly when $\operatorname{End}_R(M)$ is local. The non-units of $\operatorname{End}_R(M)$ are then the nilpotent endomorphisms.
 :::
 

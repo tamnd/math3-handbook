@@ -1,7 +1,7 @@
 ---
 title: Nhóm Brauer
 source: content/A6-modules/13-central-simple-algebras/05-csa-brauer.md
-source_hash: "95d6f38d"
+source_hash: "b49cd893"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai đại số đơn tâm $A$ và $B$ trên $k$ là **tương đương Brauer v
 
 Cho $A \cong M_r(D)$ và $B \cong M_s(D')$ với các đại số chia $D$ và $D'$. Nếu $M_m(A) \cong M_n(B)$ thì $M_{mr}(D) \cong M_{ns}(D')$, và $D \cong D'$ theo tính duy nhất trong @thm:artw-wedderburn. Ngược lại, nếu $D \cong D'$ thì $M_s(A) \cong M_{rs}(D) \cong M_r(B)$. Vậy $A$ và $B$ tương đương Brauer với nhau đúng khi chúng có các đại số chia đẳng cấu. Điều này cho thấy tương đương Brauer là một quan hệ tương đương, và mỗi lớp chứa đúng một đại số chia, sai khác một đẳng cấu. Chẳng hạn, $[M_n(k)] = [k]$ và $[M_n(\mathbb{H})] = [\mathbb{H}]$.
 
-::: theorem thm:csa-brauer-group (Nhóm Brauer)
+::: theorem thm:csa-brauer-group (Nhóm Brauer) {lean="none: Mathlib chỉ có nhóm Brauer như một tập các lớp mà không có luật nhóm"}
 Các lớp đại số đơn tâm trên $k$ tạo thành một nhóm abel $\operatorname{Br}(k)$ với
 $$ [A][B] = [A \otimes B], \qquad 1 = [k], \qquad [A]^{-1} = [A^{\mathrm{op}}] . $$
 :::
@@ -41,7 +41,7 @@ và tương tự với $B$. Các ánh xạ $(a \otimes b) \otimes c \mapsto a \o
 
 Trong định lý tiếp theo, $D$ không nhất thiết là tâm trên $\mathbb{R}$.
 
-::: theorem thm:csa-frobenius (Định lý Frobenius)
+::: theorem thm:csa-frobenius (Định lý Frobenius) {lean="none: định lý Frobenius về các đại số chia thực không có trong Mathlib"}
 Mỗi đại số chia trên $\mathbb{R}$ đẳng cấu với $\mathbb{R}$, $\mathbb{C}$ hoặc $\mathbb{H}$.
 :::
 

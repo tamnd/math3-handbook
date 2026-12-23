@@ -1,7 +1,7 @@
 ---
 title: Hệ thức truy hồi và phương trình vi phân
 source: content/A6-modules/04-pid-modules-at-work/06-pidm-recurrences.md
-source_hash: "333e5ce2"
+source_hash: "a5a1fbfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Các số hạng của $a_{n+2} = 4a_{n+1} - 4a_n$ với $n = 0, \dots, 8$, chia
 
 Lập luận tương tự cũng dùng được cho các hàm. Cho $C^\infty$ là không gian các hàm trơn $\mathbb{R} \to \mathbb{C}$, một $\mathbb{C}[x]$-môđun với $x \cdot g = g'$ là đạo hàm, mà ta ký hiệu là $D$.
 
-::: proposition prop:pidm-exp-jordan (Nghiệm của $(D - \lambda)^m g = 0$)
+::: proposition prop:pidm-exp-jordan (Nghiệm của $(D - \lambda)^m g = 0$) {lean="none: chứng minh cần dạng chuẩn Jordan, mà Mathlib không có"}
 Với $\lambda \in \mathbb{C}$ và $m \geq 1$,
 $$ \{ g \in C^\infty : (D - \lambda)^m g = 0 \} = \{ p(t)e^{\lambda t} : p \in \mathbb{C}[t], \ \deg p < m \} . $$
 Vậy với đa thức monic $f = \prod (x - \lambda_i)^{m_i}$ có các $\lambda_i$ phân biệt, các nghiệm của $f(D)g = 0$ có cơ sở $t^je^{\lambda_it}$, $0 \leq j < m_i$, và lập thành một không gian có số chiều $\deg f$.

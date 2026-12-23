@@ -65,7 +65,7 @@ Let $A = \bigoplus_i \mathbb{Z}/a_i$ and $B = \bigoplus_j \mathbb{Z}/b_j$. By @p
 $$ \operatorname{Hom}_{\mathbb{Z}}(A, B) \cong \bigoplus_{i, j} \mathbb{Z}/\gcd(a_i, b_j) . $$ {#eq:hadj-hom-groups}
 This is the same list of cyclic groups as for $A \otimes B$ in @eq:tnsm-groups. So $\operatorname{Hom}(A, B) \cong A \otimes B$ for finite abelian groups, with the invariant factors of @alg:tnsm-groups. The isomorphism depends on the chosen decompositions of $A$ and $B$.
 
-::: algorithm alg:hadj-hom-groups (Hom between finite abelian groups)
+::: algorithm alg:hadj-hom-groups (Hom between finite abelian groups) {lean="none: the proof needs the second part of the result on Hom between cyclic groups, which is not in Lean yet"}
 Input: the invariant factors $a_1 \mid \dots \mid a_s$ of $A$, with generators $u_i$, and $b_1 \mid \dots \mid b_t$ of $B$, with generators $w_j$. Output: the invariant factors of $\operatorname{Hom}(A, B)$, and a generator of each cyclic summand of @eq:hadj-hom-groups.
 
 1. for each pair $(i, j)$: $g_{ij} \gets \gcd(a_i, b_j)$

@@ -1,7 +1,7 @@
 ---
 title: Môđun phẳng
 source: content/A6-modules/07-injective-flat/04-injf-flat.md
-source_hash: "c4e39939"
+source_hash: "a4e98378"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Cho $R$ là một vành.
 
 Cho $R$ là một miền nguyên, $N$ là một $R$-môđun, và $rn = 0$ với $r \neq 0$ và $n \neq 0$. Phép nhân với $r$ là đơn ánh trên $R$. Khi lấy tích tensor với $N$, nó trở thành phép nhân với $r$ trên $N$, phép nhân này triệt tiêu $n$. Vậy một môđun phẳng trên một miền nguyên không có xoắn. Điều này giải thích trường hợp $\mathbb{Z}/2$. Để chỉ ra rằng $\mathbb{Q}$ phẳng, ta quy về các môđun con hữu hạn sinh.
 
-::: lemma lem:injf-finite (Tính phẳng từ các mảnh hữu hạn sinh)
+::: lemma lem:injf-finite (Tính phẳng từ các mảnh hữu hạn sinh) {lean="none: chứng minh cần sự kiện mỗi phần tử của một tích tensor đến từ một môđun con hữu hạn sinh, một bổ đề về tính phẳng mà Mathlib không có ở dạng này"}
 Cho $N$ là một $R$-môđun trái sao cho mỗi môđun con hữu hạn sinh của $N$ nằm trong một môđun con phẳng của $N$. Khi đó $N$ phẳng.
 :::
 

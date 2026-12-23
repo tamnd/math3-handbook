@@ -36,7 +36,7 @@ So $J(k[[x]]) = (x)$, since a power series is a unit exactly when its constant t
 
 Let $T_n(k)$ be the ring of upper triangular $n \times n$ matrices over a field $k$, and $N_n$ the strictly upper triangular ones.
 
-::: proposition prop:jrad-triangular (The radical of a triangular ring)
+::: proposition prop:jrad-triangular (The radical of a triangular ring) {lean="none: the proof needs the ring of upper triangular matrices and a count of the entries of the powers of its strictly upper part, a long computation that is not in Lean yet"}
 $J(T_n(k)) = N_n$. The power $N_n^i$ is the set of matrices $a$ with $a_{jl} = 0$ unless $l - j \geq i$, so $N_n^n = 0$ and $\dim_k N_n^i = (n - i)(n - i + 1)/2$.
 :::
 
@@ -56,7 +56,7 @@ The powers of the radical $J$ of $T_4(k)$. The dots in the accent colour are the
 
 Let $k$ be a field of characteristic $p$, and let $C_n = \langle g \rangle$. By @def:lmod-group-algebra, $k[C_n] \cong k[t]/(t^n - 1)$, with $t = g$. Write $n = p^a m$ with $p \nmid m$, and $q = p^a$. Since $(u - 1)^p = u^p - 1$ in characteristic $p$, we get $t^n - 1 = (t^m - 1)^q$.
 
-::: proposition prop:jrad-group-algebra (The radical of a cyclic group algebra)
+::: proposition prop:jrad-group-algebra (The radical of a cyclic group algebra) {lean="none: the proof needs the group algebra of a cyclic group as a quotient of a polynomial ring and a factorization in characteristic p, a long argument that is not in Lean yet"}
 Let $\operatorname{char} k = p$ and $n = qm$ as above, and let $h = t^m - 1$. Then $J(k[C_n]) = (h)$, the power $J^i$ is $(h^i)$, and $J^i/J^{i+1}$ has dimension $m$ for $0 \leq i < q$. So $J^q = 0$ and $J^{q-1} \neq 0$. In particular $J(\mathbb{F}_p[C_p]) = (g - 1)$.
 :::
 

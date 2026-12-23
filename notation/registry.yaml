@@ -429,6 +429,10 @@ symbols:
         meaning: the neighborhood of a vertex v, the set of its neighbors
       - scope: G12/10-compact-classification
         meaning: 'the norm of an octonion x, the sum of the squares of its coordinates'
+      - scope: P8/06-random-matrices
+        meaning: 'the covering number of T for the distance d, with open balls and centres in T, as N(T, d, \varepsilon)'
+      - scope: N12/09-min-max
+        meaning: the eigenvalue counting function of A, as N(lambda, A)
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1015,6 +1019,8 @@ symbols:
         meaning: the covariance matrix of a random vector
       - scope: N11/03-weak-solutions
         meaning: the set of the real numbers mu for which Lu = mu u has a weak solution other than 0
+      - scope: N12/09-min-max
+        meaning: the bottom of the essential spectrum of A
   - latex: '\lVert . \rVert_F'
     meaning: the Frobenius norm of a matrix, the square root of the sum of the squares of its entries
     concept: frobenius-norm
@@ -2327,6 +2333,8 @@ symbols:
         meaning: a Hölder order
       - scope: N9/06-wave-equation
         meaning: the initial value of a radial wave as an even function of the distance from the origin; in Section 6 the height of a point of the upper half sphere
+      - scope: P8/06-random-matrices
+        meaning: 'the least distance of an eigenvalue from the others'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -2894,6 +2902,8 @@ symbols:
         meaning: 'the convex hull of U(x, A), as V(x, A)'
       - scope: G12/09-weyl-formulas
         meaning: 'the irreducible representation of a compact connected Lie group with the highest weight \lambda, as V(\lambda)'
+      - scope: P8/06-random-matrices
+        meaning: 'the number of points in a Hamming ball of radius r, as V(n, r)'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -3465,6 +3475,8 @@ symbols:
         meaning: the Poisson kernel of the half-space, as P(x, y)
       - scope: N9/11-fourier-fundamental
         meaning: the differential operator with the constant coefficients of the polynomial P
+      - scope: P8/06-random-matrices
+        meaning: 'the packing number of T for the distance d, as P(T, d, \varepsilon)'
       - scope: N20
         meaning: 'the perimeter of a set E in R^n, as P(E), or in an open set U, as P(E; U)'
   - latex: 'P^n(.)'
@@ -5333,6 +5345,8 @@ symbols:
         meaning: 'the law of a random walk on a compact group after n steps, as mu_n, or the Haar measure of total mass 1, as mu_G'
       - scope: N16
         meaning: 'the conditional measure of a sigma-algebra at the point x, as \mu_x, and of a factor at its point y, as \mu_y'
+      - scope: N12/09-min-max
+        meaning: the k-th min-max value of A, as mu_k(A)
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -5653,6 +5667,8 @@ symbols:
         meaning: 'the normalizer of a subgroup H in a group G, as N_G(H)'
       - scope: G17/04-hyperbolic-groups
         meaning: 'the set of the points at distance at most r from a set A, as N_r(A)'
+      - scope: N12/09-min-max
+        meaning: the sums of the Dirichlet and of the Neumann counting functions of the boxes, as N_D(lambda) and N_N(lambda)
   # A4 Rings, Chapter 11
   - latex: 'L_{.}(.)'
     meaning: the ideal of the leading coefficients of the polynomials of degree d in an ideal I of R[x], with 0, as L_d(I)
@@ -10548,6 +10564,8 @@ symbols:
         meaning: 'the set of the invertible maps of [0, 1) that keep Lebesgue measure'
       - scope: N16/06-continued-fraction-digits
         meaning: 'the Gauss map of continued fractions, x to the fractional part of 1/x'
+      - scope: P8/06-random-matrices
+        meaning: 'a square matrix of independent N(0, 1) entries'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -13942,6 +13960,9 @@ symbols:
     meaning: the homogenized coefficient of a periodic matrix A
     concept: homogenized-coefficient
     volume: N11
+    local:
+      - scope: P8/06-random-matrices
+        meaning: 'the mean of the random table A of a network'
   # N11 Elliptic Equations, Chapter 10
   - latex: 'A : D^2 u'
     meaning: the sum of the products of the coefficients a_ij and the second derivatives of u

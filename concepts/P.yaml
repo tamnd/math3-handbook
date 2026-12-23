@@ -4005,3 +4005,57 @@
     vi: []
   home: P8/05-entropy-method/08-lsi-transport
   prerequisites: [coupling, relative-entropy]
+- id: covering-number
+  term:
+    en: covering number
+    vi: số phủ
+  forms:
+    en: [covering numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [epsilon-net, metric-space]
+- id: packing-number
+  term:
+    en: packing number
+    vi: số xếp
+  forms:
+    en: [packing numbers]
+    vi: []
+  home: P8/06-random-matrices/02-rmn-covering
+  prerequisites: [metric-space]
+- id: decoupling
+  term:
+    en: decoupling
+    vi: phép tách rời
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [conditional-expectation, convex-function]
+- id: hanson-wright-inequality
+  term:
+    en: Hanson-Wright inequality
+    vi: bất đẳng thức Hanson-Wright
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/05-rmn-chaos
+  prerequisites: [decoupling, sub-gaussian-norm, frobenius-norm, operator-norm]
+- id: davis-kahan-theorem
+  term:
+    en: Davis-Kahan theorem
+    vi: định lý Davis-Kahan
+  forms:
+    en: []
+    vi: []
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [eigenvector, operator-norm]
+- id: stochastic-block-model
+  term:
+    en: stochastic block model
+    vi: mô hình khối ngẫu nhiên
+  forms:
+    en: [block model]
+    vi: [mô hình khối]
+  home: P8/06-random-matrices/06-rmn-communities
+  prerequisites: [independent-random-variables]

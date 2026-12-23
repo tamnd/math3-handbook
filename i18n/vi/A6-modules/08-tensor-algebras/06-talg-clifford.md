@@ -1,7 +1,7 @@
 ---
 title: Đại số Clifford
 source: content/A6-modules/08-tensor-algebras/06-talg-clifford.md
-source_hash: "19fe5197"
+source_hash: "06759ab1"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Với $q = x^2 + y^2$ trên $\mathbb{R}^2$, ta có $e_1^2 = e_2^2 = 1$ và $e_{1
 
 Các tích $e_S$ được gọi là các lưỡi (blade).
 
-::: algorithm alg:talg-clifford (Tích của hai lưỡi)
+::: algorithm alg:talg-clifford (Tích của hai lưỡi) {lean="none: chứng minh cần cơ sở gồm các tích của các phần tử sinh của một đại số Clifford, mà Lean chưa có"}
 Đầu vào: $a_1, \dots, a_n$ và hai tập con $S$, $T$ của $\{1, \dots, n\}$. Đầu ra: $c$ với $e_S e_T = c\, e_{S \triangle T}$ trong đại số Clifford của $\sum_i a_i x_i^2$.
 
 1. $c \gets 1$

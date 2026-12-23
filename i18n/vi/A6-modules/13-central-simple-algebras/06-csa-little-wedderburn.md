@@ -1,7 +1,7 @@
 ---
 title: Định lý nhỏ Wedderburn
 source: content/A6-modules/13-central-simple-algebras/06-csa-little-wedderburn.md
-source_hash: "0ccd289a"
+source_hash: "962c33dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Một đại số chia tâm trên $\mathbb{F}_q$ là một vành chia hữu hạ
 $$ \operatorname{Br}(\mathbb{F}_q) = 0 , $$
 và mọi đại số đơn tâm trên $\mathbb{F}_q$ là một vành ma trận $M_n(\mathbb{F}_q)$. Với $q = p$ lẻ, mỗi $(a, b)_{\mathbb{F}_p}$ là $M_2(\mathbb{F}_p)$. Chuẩn của $x + yi + j$ là $x^2 - ay^2 - b$ theo @eq:csa-norm. Các bình phương $x^2$ với $x \in \mathbb{F}_p$ nhận $(p + 1)/2$ giá trị, và các phần tử $b + ay^2$ cũng vậy. Vì $(p + 1)/2 + (p + 1)/2 > p$, hai tập này giao nhau, và chuẩn có một không điểm. Thuật toán sau biến nó thành các ma trận.
 
-::: algorithm alg:csa-split (Phân rã một đại số quaternion trên một trường nguyên tố)
+::: algorithm alg:csa-split (Phân rã một đại số quaternion trên một trường nguyên tố) {lean="none: phương pháp cần một nghiệm của một phương trình bậc hai trên một trường nguyên tố và các ma trận cụ thể thỏa các hệ thức quaternion, một phép tính dài mà Lean chưa có"}
 Đầu vào: một số nguyên tố lẻ $p$ và $a, b \in \mathbb{F}_p$ với $a, b \neq 0$. Đầu ra: $x, y \in \mathbb{F}_p$ với $x^2 - ay^2 = b$, và các ma trận $I, J \in M_2(\mathbb{F}_p)$ cho một đẳng cấu $(a, b)_{\mathbb{F}_p} \to M_2(\mathbb{F}_p)$ với $i \mapsto I$, $j \mapsto J$.
 
 1. với $x = 0, 1, \dots, p - 1$ và $y = 0, 1, \dots, p - 1$: dừng ở cặp đầu tiên có $x^2 - ay^2 = b$

@@ -1,0 +1,9 @@
+title: Lý thuyết Morse
+budget: 48
+concepts: [nondegenerate-critical-point, index-of-critical-point, morse-lemma, gradient-like-vector-field, sublevel-set-of-morse-function, descending-disc, ascending-disc, reeb-sphere-theorem, morse-inequalities, perfect-morse-function, andreotti-frankel-theorem, discrete-gradient]
+figures: [g9-mrse-opening, g9-mrse-lemma, g9-mrse-tilt, g9-mrse-flow, g9-mrse-reeb, g9-mrse-attach, g9-mrse-cp2, g9-mrse-affine, g9-mrse-discrete]
+sources: [milnor1963, nicolaescu2011, bott1959, forman1998, morse1925, morse1934, reeb1946, reeb1952, thom1949, andreottifrankel1959, smale1960, bott1988, robinswoodsheppard2011, matsumoto2002, hirsch1976, kosinski1993, mathlib2026]
+source: content/G9-differential-topology/06-morse-theory/chapter.yaml
+source_hash: "8efaa73b"
+translator: agent
+reviewed_by: ""

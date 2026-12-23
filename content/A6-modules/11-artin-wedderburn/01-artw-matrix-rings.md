@@ -12,7 +12,7 @@ The three lines through $0$ in $\mathbb{F}_2^2$, and the three left ideals of $M
 
 The reason is that left multiplication acts on rows. Row $i$ of $BA$ is $\sum_k b_{ik} \cdot (\text{row } k \text{ of } A)$, a combination of the rows of $A$ with coefficients on the left. The same holds over each division ring $D$. Write $D^{1 \times n}$ for the row space, a left vector space over $D$, and let $E_{ij}$ be the matrix units.
 
-::: proposition prop:artw-left-ideals (Left ideals and subspaces)
+::: proposition prop:artw-left-ideals (Left ideals and subspaces) {lean="none: the bijection with subspaces needs a row by row argument with matrix units, a long argument that is not in Lean yet"}
 Let $D$ be a division ring and $n \geq 1$. For a left subspace $W$ of $D^{1 \times n}$, let $L_W$ be the set of matrices in $M_n(D)$ whose rows all lie in $W$. Then $W \mapsto L_W$ is a bijection from the left subspaces of $D^{1 \times n}$ to the left ideals of $M_n(D)$, and it keeps inclusions.
 :::
 

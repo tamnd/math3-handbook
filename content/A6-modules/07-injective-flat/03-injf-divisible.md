@@ -34,7 +34,7 @@ The Prüfer group $\mathbb{Z}(2^\infty)$ on the circle $\mathbb{R}/\mathbb{Z}$. 
 
 So $\mathbb{Z}(p^\infty)$ is the union of the chain of cyclic groups $\mathbb{Z}/p \subset \mathbb{Z}/p^2 \subset \cdots$ in @fig:injf-prufer. It is not finitely generated, since a finite set of elements lies in one $H_k$. The proof of part 1 is an algorithm.
 
-::: algorithm alg:injf-prufer (Division in a Prüfer group)
+::: algorithm alg:injf-prufer (Division in a Prüfer group) {lean="none: the proof needs the subgroups of the Prüfer group, which are not in Lean yet"}
 Input: a prime $p$, an element $x = a/p^k$ of $\mathbb{Z}(p^\infty)$, and $n \geq 1$. Output: all $y \in \mathbb{Z}(p^\infty)$ with $ny = x$.
 
 1. write $n = p^j m$ with $p \nmid m$
