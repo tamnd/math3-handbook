@@ -12,12 +12,12 @@ The matrix deviation inequality is from a paper of Christopher Liaw, Abbas Mehra
 
 ## Where it goes
 
-N46 studies convex bodies in high dimension, and there $\gamma_2$ measures how large a random section or projection is. G42 treats convex bodies with the tools of concentration from Chapters 3 and 5. Both need the comparison theorem of this chapter. P15 uses the matrix deviation inequality for designs that are not Gaussian.
+N46 and G42 study convex bodies in high dimension, and their random sections and projections are random matrices on a set. P15 uses the matrix deviation inequality for designs that are not Gaussian.
 
 ## Other books
 
-Talagrand's book is the standard reference for the subject, and its Chapters 2 and 3 contain Sections 12.2 to 12.6 [@talagrand2021]. Vershynin's book states the majorizing measure theorem and shows many of its uses [@vershynin2018, Sections 8.5 to 9.2]. Our proof of the lower bound follows the partition scheme of Talagrand with a simpler count along a branch, and it gives up good constants for this.
+Talagrand's book is the standard reference for the subject, and its Chapters 2 and 3 contain Sections 12.2 to 12.6 [@talagrand2021]. Vershynin's book states the majorizing measure theorem and shows many of its uses [@vershynin2018, Sections 8.5 to 9.2].
 
 ## Lean
 
-Mathlib has Gaussian measures and covering numbers, but no $\gamma_2$, no Slepian inequality and no majorizing measure theorem [@mathlib2026]. @def:gnc-gamma needs only a distance, so it is planned as a new tie together with the counting facts of @exr:gnc-lean-sums. @thm:gnc-partition also has no probability in it, and it would be a good next goal.
+Mathlib has Gaussian measures and covering numbers, but no $\gamma_2$, no Slepian inequality and no majorizing measure theorem [@mathlib2026]. @def:gnc-gamma needs only a distance, so it is planned as a new tie together with the counting facts of @exr:gnc-lean-sums.

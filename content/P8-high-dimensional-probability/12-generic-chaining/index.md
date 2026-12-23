@@ -2,21 +2,20 @@
 title: Generic chaining and the majorizing measure theorem
 ---
 
-Take the points $t_k = e_k/\sqrt{1 + \log k}$, $k \ge 1$, on the coordinate axes of $\ell^2$. The Gaussian process $X_k = \langle g, t_k \rangle$ has a finite supremum: its mean is at most $2.1$. Dudley's inequality gives the bound $\infty$. So chaining, as Chapter 10 does it, can fail for a simple set. What is lost, and can we repair it?
+Take the points $t_k = e_k/\sqrt{1 + \log k}$, $k \ge 1$, on the coordinate axes of $\ell^2$. The Gaussian process $X_k = \langle g, t_k \rangle$ has a finite supremum: its mean is at most $2.1$. Dudley's inequality gives the bound $\infty$. What is lost, and can we repair it?
 
-This chapter gives each point its own chain. The largest sum along one chain replaces the sum of the largest links. The number that comes out is $\gamma_2(T, d)$, and it depends only on the distances of the set $T$. The main theorem says that it is the mean of the supremum of a Gaussian process, up to universal constants. So for Gaussian processes the method cannot be improved by more than a constant factor.
+This chapter gives each point its own chain. The number that comes out is $\gamma_2(T, d)$, and it depends only on the distances of the set $T$. The main theorem says that it is the mean of the supremum of a Gaussian process, up to universal constants.
 
-The theorem has consequences for processes that are not Gaussian. A process with smaller increments than a Gaussian process has a supremum that is not much larger. We use this for a random matrix that acts on any bounded set, and we prove the bound for the sample covariance that Chapter 11 left open.
+The theorem also bounds processes that are not Gaussian. We use this for a random matrix on a bounded set, and we prove the bound for the sample covariance that Chapter 11 left open.
 
 ## Goals
 
 After this chapter you can:
 
-- explain why the entropy integral can be too large, and compute both sums for a given sequence of sets;
+- explain why the entropy integral can be too large;
 - bound a sub-Gaussian process by an admissible sequence of your choice;
-- cut a set into partitions with the growth condition, and follow the cost along one branch;
-- state and prove the majorizing measure theorem;
-- compare a sub-Gaussian process with a Gaussian one, and choose a good Gaussian process for a random matrix;
+- prove the majorizing measure theorem with the growth condition and a sequence of partitions;
+- compare a sub-Gaussian process with a Gaussian one;
 - control the lengths $\lvert Ax \rvert$ for all $x$ in a set at the same time;
 - state what is known for sums of random signs and for random subsets.
 

@@ -2,7 +2,7 @@
 title: Computing
 ---
 
-The exact value of $\gamma_2$ needs a search over all admissible sequences. An upper bound needs only one good sequence. The following method is greedy, like @alg:chn-dudley, but it does not ask for the point that is farthest away. It asks for the point whose sum is largest so far.
+An upper bound for $\gamma_2$ needs only one good sequence. The following method is greedy, like @alg:chn-dudley, but the next centre is the point whose sum is largest so far.
 
 ::: algorithm alg:gnc-partition (Greedy sequence of partitions)
 1. given points $t_1, \ldots, t_V$ with a distance $d$
@@ -20,7 +20,7 @@ The exact value of $\gamma_2$ needs a search over all admissible sequences. An u
 
 The points with the same centre $c(t)$ form a part, and step 8 cuts one part into two. So the parts of each level are cut by the next level. The sets $T_m$ are an admissible sequence and $d(t, T_m) \le d(t, c(t))$. Hence
 $$ \gamma_2(T, d) \le Q , \qquad w(T) \le 5 \, Q $$ {#eq:gnc-computing}
-for $T \subset \mathbb{R}^n$ with $V$ points. We claim no lower bound: nothing in the method guarantees that $Q$ is at most a constant times $\gamma_2(T, d)$. The method of Section 12.4 has this guarantee, but it needs the values $F(H)$ for many subsets $H$. Each new centre costs $V$ distances, so the cost is about $V^2$. The program has steps 6 to 10 in one function.
+for $T \subset \mathbb{R}^n$ with $V$ points. Nothing guarantees that $Q$ is at most a constant times $\gamma_2(T, d)$. The method of Section 12.4 has this guarantee, but it needs $F(H)$ for many subsets $H$. Each new centre costs $V$ distances, so the cost is about $V^2$. The program has steps 6 to 10 in one function.
 
 ```go file=examples/P8/generic/generic.go region=level
 
@@ -51,15 +51,13 @@ func (p *Cut) Level(size int, weight float64) {
 }
 ```
 
-For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first table has the two sums of that section for these sets.
+For the points of Section 12.1 the method finds exactly the sets $T_m$ of @ex:gnc-first-points. The first column of the table stays below $5.8$ for all $n$. The second one has no bound, but it grows only like $\log \log n$.
 
 | $n$ | $\sup_t \sum_m 2^{m/2} d(t, T_m)$ | $\sum_m \sup_t 2^{m/2} d(t, T_m)$ |
 |---|---|---|
 | $10$ | $2.05$ | $2.34$ |
 | $1{,}000$ | $3.83$ | $4.85$ |
 | $100{,}000$ | $4.53$ | $6.19$ |
-
-The first column stays below $5.8$ for all $n$. The second column has no bound, but it grows only like $\log \log n$. A computer does not see this divergence.
 
 The second table has the $200$ Gaussian points in $\mathbb{R}^n$ of Section 10.9 and the first $200$ points of Section 12.1. The means are from $10{,}000$ samples, and for the last row from an integral.
 
@@ -70,10 +68,9 @@ The second table has the $200$ Gaussian points in $\mathbb{R}^n$ of Section 10.9
 | Gaussian points, $n = 20$ | $18.15$ | $28.37$ | $12.46$ |
 | Section 12.1, $200$ points | $2.20$ | $2.87$ | $1.32$ |
 
-For these small sets the entropy sum with its constant $4 \sqrt2$ gives bounds that are as good as $5Q$ or better. The value of $\gamma_2$ is in the theory: it has the right order for every set. For the $50$ random sets of @exr:gnc-computing the ratio $Q/w(T)$ is between $1.2$ and $2.3$.
+For these small sets the entropy sum with its constant $4 \sqrt2$ gives bounds that are as good as $5Q$ or better. For the $50$ random sets of @exr:gnc-computing the ratio $Q/w(T)$ is between $1.2$ and $2.3$.
 
 ::: check chk:gnc-computing
 1. Run @alg:gnc-partition by hand for the points $0, 1, 3$ on the line.
 2. Two of the points can have the distance $0$. Why does the method stop in this case too?
-3. Why is $Q \ge \frac12 \Delta(T)$?
 :::
