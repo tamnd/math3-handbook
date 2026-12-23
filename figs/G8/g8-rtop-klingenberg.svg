@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.42pt" height="161.81pt" viewBox="0 0 372.42 161.81">
 <!-- figure g8-rtop-klingenberg from figs/G8/g8-rtop-klingenberg.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-rtop-klingenberg", "source": "figs/G8/g8-rtop-klingenberg.py", "function": "picture", "labels": [], "sha256": "edb3b420148f25e6033804a86849cae9ce12b9577438ce83a78c0c357722f5da", "alt": "On the left a flat spheroid with its equator and three smaller circles above it. From a point on each circle a curve goes over the pole to the opposite point. On the right four curves with a flat top at t = pi, one below the other."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rtop-klingenberg", "source": "figs/G8/g8-rtop-klingenberg.py", "function": "picture", "labels": [], "sha256": "093bb2efb3207fc1a6da552ad83dc53ae67b6256cbad4bb60d9606ae049efbb6", "alt": "On the left a flat spheroid with its equator and three smaller circles above it. From a point on each circle a curve goes over the pole to the opposite point. On the right four curves with a flat top at t = pi, one below the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -805,10 +805,10 @@
 <path d="M 153.15 22.8 C 153.15 21.97 152.48 21.3 151.66 21.3 C 150.83 21.3 150.16 21.97 150.16 22.8 C 150.16 23.62 150.83 24.29 151.66 24.29 C 152.48 24.29 153.15 23.62 153.15 22.8 Z"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="18.458" y="83.822"/>
+<use xlink:href="#glyph-0-0" x="22.024" y="78.103"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="22.118" y="85.493"/>
+<use xlink:href="#glyph-1-0" x="25.684" y="79.774"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="182.331" y="37.678"/>

@@ -86,7 +86,7 @@ def picture(a, b):
         if s > 0:
             a.point(at(u, m), r=1.5, color=color)
             a.point(at(u, m + math.pi), r=1.5, color=color)
-    a.label(at(latitude(0.2), m), "x_s", pos="below right", size="footnotesize", gap=2)
+    a.label(at(latitude(0.2), m), "x_s", pos="right", size="footnotesize", gap=5)
     a.label(at(latitude(0.2), m + math.pi), "y_s", pos="right", size="footnotesize", gap=4)
     p = Plot(b, (0, 2 * math.pi), (0, 2.75), xlabel="t", W=2.8, H=2.1, xticks=[(math.pi, r"\pi"), (2 * math.pi, r"2\pi")],
              yticks=[(1, "1"), (2, "2"), (HALF, "2.5527")])
