@@ -11856,3 +11856,83 @@
   home: G17/04-hyperbolic-groups/08-hypg-common
   prerequisites: [simplicial-complex, metric-space]
   mathlib: none
+
+# G17 Geometric Group Theory, Chapter 9: CAT(0) spaces and the groups that act on them.
+- id: cat-zero-space
+  term:
+    en: CAT(0) space
+    vi: không gian CAT(0)
+  forms:
+    en: [CAT(0) spaces]
+    vi: [các không gian CAT(0)]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [geodesic-metric-space]
+  mathlib: none
+- id: cn-inequality
+  term:
+    en: CN inequality
+    vi: bất đẳng thức CN
+  forms:
+    en: [CN inequalities]
+    vi: [các bất đẳng thức CN]
+  home: G17/09-cat-zero-spaces/02-catz-definition
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: circumcentre-cat-zero
+  term:
+    en: circumcentre of a bounded set
+    vi: tâm ngoại tiếp của một tập bị chặn
+  home: G17/09-cat-zero-spaces/03-catz-centres
+  prerequisites: [cat-zero-space, complete-metric-space]
+  mathlib: none
+- id: link-condition
+  term:
+    en: link condition
+    vi: điều kiện về link
+  home: G17/09-cat-zero-spaces/04-catz-link
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: translation-length
+  term:
+    en: translation length
+    vi: độ dài tịnh tiến
+  forms:
+    en: [translation lengths]
+    vi: [các độ dài tịnh tiến]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [isometry, metric-space]
+  mathlib: none
+- id: semisimple-isometry
+  term:
+    en: semisimple isometry
+    vi: phép đẳng cự nửa đơn
+  forms:
+    en: [semisimple isometries]
+    vi: [các phép đẳng cự nửa đơn]
+  home: G17/09-cat-zero-spaces/05-catz-isometries
+  prerequisites: [translation-length]
+  mathlib: none
+- id: flat-strip-theorem
+  term:
+    en: flat strip theorem
+    vi: định lý dải phẳng
+  home: G17/09-cat-zero-spaces/06-catz-strips
+  prerequisites: [cat-zero-space]
+  mathlib: none
+- id: flat-torus-theorem
+  term:
+    en: flat torus theorem
+    vi: định lý xuyến phẳng
+  home: G17/09-cat-zero-spaces/07-catz-torus
+  prerequisites: [semisimple-isometry, free-abelian-group]
+  mathlib: none
+- id: cat-zero-group
+  term:
+    en: CAT(0) group
+    vi: nhóm CAT(0)
+  forms:
+    en: [CAT(0) groups]
+    vi: [các nhóm CAT(0)]
+  home: G17/09-cat-zero-spaces/08-catz-groups
+  prerequisites: [cat-zero-space, geometric-action]
+  mathlib: none

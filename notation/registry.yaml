@@ -3633,6 +3633,8 @@ symbols:
         meaning: the constant in the sum of 1/p over a class, as B(q, a)
       - scope: G17
         meaning: 'the ball of radius n about 1 in a group, as B(n)'
+      - scope: G17/09-cat-zero-spaces
+        meaning: 'the closed ball of radius r around a point x of a metric space, as B(x, r)'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -3696,6 +3698,8 @@ symbols:
         meaning: 'the number of the inversions of a permutation w'
       - scope: G17/04-hyperbolic-groups
         meaning: 'the number of letters of a word w'
+      - scope: G17/09-cat-zero-spaces
+        meaning: 'the translation length of an isometry g'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -3729,6 +3733,8 @@ symbols:
         meaning: 'the group delay of a filter at the frequency omega, in samples'
       - scope: G12/12-lattices
         meaning: 'the shape v_2/v_1 of a positively oriented basis of the plane, a point of the upper half-plane, as tau(g)'
+      - scope: G17/09-cat-zero-spaces
+        meaning: 'the vector by which an isometry g translates the flat factor of a product Y x E^n'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -6828,6 +6834,8 @@ symbols:
         meaning: the return time to the set A, as r_A
       - scope: G12/07-peter-weyl-theorem
         meaning: 'the scalar by which one step of a random walk on a compact group acts on the representation V, as r_V'
+      - scope: G17/09-cat-zero-spaces
+        meaning: 'the circumradius of a bounded set Y, as r_Y'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -8308,6 +8316,8 @@ symbols:
         meaning: the rank c_n of the free group C_n of a chain complex, and the constant path c_x at a point x
       - scope: C6/04-filters
         meaning: 'the autocovariance of a wide-sense stationary sequence x, as c_x[k]'
+      - scope: G17/09-cat-zero-spaces
+        meaning: 'the circumcentre of a bounded set Y of a complete CAT(0) space, as c_Y'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -14780,4 +14790,12 @@ symbols:
   - latex: 'P_r(.)'
     meaning: the Rips complex of a metric space Y, whose simplices are the finite sets of diameter at most r, as P_r(Y)
     concept: rips-complex
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 9
+  - latex: '\operatorname{Min}(.)'
+    meaning: 'the set of the points x at which d(x, gx) has its smallest value, for an isometry g, as \operatorname{Min}(g)'
+    concept: translation-length
+    volume: G17
+  - latex: 'E^n'
+    meaning: 'the space \mathbb{R}^n with the usual distance, as a metric space'
     volume: G17

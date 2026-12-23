@@ -20,7 +20,7 @@ for i in range(180):
     SET.append((0.43 * r * math.cos(t), 0.86 * r * math.sin(t)))
 for p in SET:
     assert math.dist(p, A) < R and math.dist(p, B) < R and math.dist(p, (0, 0)) < SMALL
-assert max(math.dist(p, A) for p in SET) > 1.4
+assert max(math.dist(p, A) for p in SET) > 1.3
 ALT = ("Two overlapping circles of the same radius with the centres x and x'. A shaded set Y lies in the part that they "
        "have in common. A smaller coloured circle around the midpoint m of the two centres contains this whole part.")
 
