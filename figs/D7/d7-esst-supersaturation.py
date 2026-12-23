@@ -5,7 +5,6 @@ method: the program counts the edges in each of the 70 sets of 4 vertices and dr
 of its number of edges. It checks the mean 57/14 and that each set with 5 or 6 edges contains a triangle.
 """
 
-import math
 from collections import Counter
 from fractions import Fraction as F
 from itertools import combinations
@@ -45,9 +44,13 @@ def rich(a, b):
     for i, p in POS.items():
         a.point(p, str(i + 1), pos="above" if i < 4 else "below", r=2.2)
     a.caption = "8 vertices, 19 edges"
-    b.axes(0.3, 6.7, 0, 10.8, xlabel=r"\text{edges}", ylabel="", xticks=[1, 2, 3, 4, 5, 6], yticks=[], origin=(0.3, 0))
-    for k, v in COUNT.items():
+    b.segment((0.4, 0), (6.6, 0), color="ink", width=0.8)
+    for k in range(1, 7):
+        v = COUNT[k]
         for i in range(v):
-            b.point((k + (i % 4 - 1.5) * 0.17, 0.5 + i // 4), color="accent" if k >= 5 else "muted", r=1.5)
-        b.label((k, 0.6 + math.ceil(v / 4)), str(v), pos="above", size="footnotesize", gap=1.0)
+            row, width = i // 4, min(4, v - i // 4 * 4)
+            b.point((k + (i % 4 - (width - 1) / 2) * 0.17, 0.6 + row), color="accent" if k >= 5 else "muted", r=1.5)
+        b.label((k, 0.6 + (v - 1) // 4), str(v), pos="above", size="footnotesize", gap=4.0)
+        b.label((k, 0), str(k), pos="below", size="footnotesize")
+    b.text((3.5, -0.9), "number of edges", pos="below", size="footnotesize")
     b.caption = "the 70 sets of 4 vertices"

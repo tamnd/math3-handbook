@@ -5,7 +5,6 @@ program counts the 28 edges, tests all sets of 6 vertices of the join for an oct
 octahedron into 4 + 2 and 3 + 3 vertices that the first side has a 4-cycle and the second a path with 3 vertices.
 """
 
-import math
 from itertools import combinations, permutations
 
 from mhb.figlib import FULL, figure

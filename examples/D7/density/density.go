@@ -45,7 +45,7 @@ func FromLists(n, k int, edges [][]int) Hypergraph {
 
 // Turan returns the construction of Turán on n vertices with classes as equal as possible.
 func Turan(n int) Hypergraph {
-	// region: turan
+	// region turan
 	class := func(v int) int { return v % 3 }
 	h := Hypergraph{N: n, K: 3}
 	for x := 0; x < n; x++ {
@@ -154,7 +154,7 @@ func Ex(m int, h Hypergraph) int {
 	copies := Copies(m, h)
 	total := len(Subsets(m, h.K))
 	best := total // the smallest number of missing edges so far
-	// region: search
+	// region search
 	var search func(gone, kept uint64)
 	search = func(gone, kept uint64) {
 		var copyLeft, taken uint64 // a copy that is not met; the union of disjoint ones
@@ -192,7 +192,7 @@ func Ex(m int, h Hypergraph) int {
 // Average returns the upper bounds U_m, ..., U_last for the extremal numbers of a k-uniform hypergraph, from the
 // value ex for m vertices.
 func Average(ex, m, last, k int) []int {
-	// region: average
+	// region average
 	bound := []int{ex}
 	for n := m + 1; n <= last; n++ {
 		ex = n * ex / (n - k)

@@ -31,7 +31,7 @@ ALT = ("Three falling sequences of points for n from 4 to 30. The quotient for t
 
 @figure("d7-esst-average", size=(FULL, 2.7), aspect="auto", alt=ALT)
 def average(c):
-    c.axes(4, 31, 0, 0.9, xlabel="n", ylabel=r"\operatorname{ex}(n, H) / \binom{n}{2}", xticks=[5, 10, 15, 20, 25, 30],
+    c.axes(4, 31, 0, 0.6, xlabel="n", ylabel=r"\operatorname{ex}(n, H) / \binom{n}{2}", xticks=[5, 10, 15, 20, 25, 30],
            yticks=[0, 0.5, 2 / 3], yticklabels=["0", "1/2", "2/3"], origin=(4, 0))
     for name, (q, lim, col) in DATA.items():
         if lim > 0:

@@ -14150,6 +14150,10 @@ symbols:
   - latex: 'K_{.}^{(.)}'
     meaning: 'the complete k-uniform hypergraph on s vertices, as K_s^{(k)}'
     volume: D7
+  - latex: 'K_{.}(.)'
+    meaning: 'the complete multipartite graph with r + 1 parts of size t, as K_{r+1}(t)'
+    concept: complete-multipartite-graph
+    volume: D7
   - latex: 'K^{(.)}(.)'
     meaning: 'the complete k-partite k-uniform hypergraph with t vertices in each class, as K^{(k)}(t)'
     concept: complete-partite-hypergraph

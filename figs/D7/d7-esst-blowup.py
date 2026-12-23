@@ -39,7 +39,7 @@ def blowup(a, b):
     for c, pos, cap in ((a, A, "one good triangle"), (b, B, "8 triples, 12 pairs")):
         for i, (x, y) in enumerate(CENTER):
             c.circle((x, y), 0.72, color="muted", width=0.7)
-            c.label((x * 1.52, y * 1.52), str(i + 1), pos="center", size="footnotesize")
+            c.label((x * 1.6, y * 1.6), str(i + 1), pos="center", size="footnotesize")
         c.caption = cap
     tri = [A[0, 2], A[1, 1], A[2, 0]]
     a.region(tri, color="accent")
