@@ -11497,40 +11497,40 @@
 - id: ambient-isotopy
   term:
     en: ambient isotopy
-    vi: phép đẳng luân bao quanh
+    vi: phép đẳng luân của không gian bao quanh
   forms:
     en: [ambient isotopies]
-    vi: [các phép đẳng luân bao quanh]
+    vi: [các phép đẳng luân của không gian bao quanh]
   home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
   prerequisites: [isotopy-of-embeddings]
 - id: isotopy-extension-theorem
   term:
     en: isotopy extension theorem
-    vi: định lý mở rộng phép đẳng luân
+    vi: định lý mở rộng đẳng luân
   home: G9/05-tubular-neighbourhoods/03-tubn-isotopy
   prerequisites: [ambient-isotopy, flow-of-vector-field, smooth-partition-of-unity]
 - id: collar-of-boundary
   term:
     en: collar of the boundary
-    vi: cổ áo của biên
+    vi: vành cổ của biên
   forms:
     en: [collars of the boundary]
-    vi: [các cổ áo của biên]
+    vi: [các vành cổ của biên, vành cổ]
   home: G9/05-tubular-neighbourhoods/05-tubn-gluing
   prerequisites: [manifold-with-boundary, flow-of-vector-field]
 - id: gluing-along-boundary
   term:
     en: gluing along the boundary
-    vi: phép dán dọc theo biên
+    vi: phép dán theo biên
   home: G9/05-tubular-neighbourhoods/05-tubn-gluing
   prerequisites: [collar-of-boundary]
 - id: double-of-manifold
   term:
     en: double of a manifold
-    vi: đa tạp kép của một đa tạp có biên
+    vi: đa tạp nhân đôi
   forms:
     en: [doubles of manifolds]
-    vi: [các đa tạp kép]
+    vi: [các đa tạp nhân đôi]
   home: G9/05-tubular-neighbourhoods/05-tubn-gluing
   prerequisites: [gluing-along-boundary]
 - id: disc-theorem-of-palais
@@ -11551,15 +11551,15 @@
 - id: ehresmann-fibration-theorem
   term:
     en: Ehresmann's fibration theorem
-    vi: định lý phân thớ của Ehresmann
+    vi: định lý phân thớ Ehresmann
   home: G9/05-tubular-neighbourhoods/08-tubn-ehresmann
   prerequisites: [submersion, proper-map, flow-of-vector-field]
 - id: reach-of-submanifold
   term:
     en: reach of a submanifold
-    vi: tầm với của một đa tạp con
+    vi: tầm với của đa tạp con
   forms:
     en: [reaches of submanifolds]
-    vi: [tầm với của các đa tạp con]
+    vi: [tầm với của các đa tạp con, tầm với]
   home: G9/05-tubular-neighbourhoods/09-tubn-computing
   prerequisites: [normal-bundle, tubular-neighbourhood]
