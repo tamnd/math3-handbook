@@ -12,7 +12,7 @@ M. Simonovits proved the theorem on critical edges, with the method of the small
 
 ## Where it goes
 
-Chapter 6 studies sequences of dense graphs and their limits. There the counting lemma says that near graphs have nearly the same densities of small subgraphs, and the removal lemma gets a proof without explicit numbers. D8 Additive Combinatorics continues with progressions: it has the proof of Roth's theorem with Fourier analysis, Behrend's sets and longer progressions.
+Chapter 11 studies sequences of dense graphs and their limits. There a counting lemma says that graphs near each other have nearly the same densities of small subgraphs. D8 Additive Combinatorics continues with progressions: it has the proof of Roth's theorem with Fourier analysis, Behrend's sets and longer progressions.
 
 ## Other books
 

@@ -21,9 +21,7 @@ Counting triangles at one vertex $x$ of $X$. The shaded parts of $Y$ and $Z$ are
 ::: proof
 The densities are at most 1, so $2\varepsilon \le 1$. By @lem:szrl-degrees for the pair $(X, Y)$, with the whole set $Y$ as the set of neighbors, fewer than $\varepsilon \lvert X \rvert$ vertices $x \in X$ have fewer than $(d_{XY} - \varepsilon) \lvert Y \rvert$ neighbors in $Y$. The same holds for $Z$. So at least $(1 - 2\varepsilon) \lvert X \rvert$ vertices $x$ have
 $$ \lvert N(x) \cap Y \rvert \ge (d_{XY} - \varepsilon) \lvert Y \rvert \quad \text{and} \quad \lvert N(x) \cap Z \rvert \ge (d_{XZ} - \varepsilon) \lvert Z \rvert . $$
-Let $x$ be such a vertex. The two sets have at least $\varepsilon \lvert Y \rvert$ and $\varepsilon \lvert Z \rvert$ vertices, since the densities are at least $2 \varepsilon$. The pair $(Y, Z)$ is $\varepsilon$-regular, so the density between the two sets is at least $d_{YZ} - \varepsilon$. So the number of the triangles with this $x$ is at least
-$$ (d_{YZ} - \varepsilon) \cdot (d_{XY} - \varepsilon) \lvert Y \rvert \cdot (d_{XZ} - \varepsilon) \lvert Z \rvert . $$
-The sum over all these $x$ is the claim.
+Let $x$ be such a vertex. The two sets have at least $\varepsilon \lvert Y \rvert$ and $\varepsilon \lvert Z \rvert$ vertices, since the densities are at least $2 \varepsilon$. The pair $(Y, Z)$ is $\varepsilon$-regular, so the density between the two sets is at least $d_{YZ} - \varepsilon$. So at least $(d_{YZ} - \varepsilon) \cdot (d_{XY} - \varepsilon) \lvert Y \rvert \cdot (d_{XZ} - \varepsilon) \lvert Z \rvert$ triangles contain this $x$. The sum over all these $x$ is the claim.
 :::
 
 For three densities $\frac{2}{5}$ and $\varepsilon = \frac{1}{20}$ the lemma gives at least $0.9 \cdot 0.35^3 \ge 0.038$ of all triples. A random graph has about $0.4^3 = 0.064$ of them. For a fixed density the bound tends to the number of the random graph as $\varepsilon$ tends to 0.
@@ -53,7 +51,7 @@ for each part. Let $G'$ have the edges of $G$ between parts that are adjacent in
 @fig:rmvl-cleaning shows the three types of edges that are deleted.
 
 ::: figure fig:rmvl-cleaning {fig=d7-rmvl-cleaning width=1}
-Cleaning a graph with a partition into five parts. (a) The edges of the graph, as bands between the parts: gray bands are regular pairs with a good density, dashed bands are pairs that are not regular, and thin lines are regular pairs with a density below $\rho$. The small loops are the edges inside the parts. (b) What is left after the deletion of the last three types. A triangle of the new graph lies over a triangle of bands.
+Cleaning a graph with a partition into five parts. (a) The bands between the parts are the edges of the graph. Gray bands are regular pairs with a good density, dashed bands are pairs that are not regular, and thin lines are regular pairs with a density below $\rho$. The small loops are the edges inside the parts. (b) What is left after the deletion of the last three types. A triangle of the new graph lies over a triangle of bands.
 :::
 
 ## The removal lemma
@@ -65,9 +63,7 @@ For each $\varepsilon > 0$ there is a $\delta > 0$ that depends only on $\vareps
 This is the **triangle removal lemma**. The plan of the proof: clean the graph. If a triangle survives, then its three vertices lie in three parts that are pairwise regular and dense. The counting lemma then gives not one triangle but $\delta n^3$ of them.
 
 ::: proof
-A graph has fewer than $\frac{n^2}{2}$ edges, so we may assume that $\varepsilon \le \frac{1}{2}$. Let $\eta = \frac{\varepsilon}{2} \le \frac{1}{4}$, let $M$ be the number of @lem:rmvl-cleaning for $\eta$, and let
-$$ \delta = \frac{\eta^3}{20 M^3} . $$
-It depends only on $\varepsilon$. Let $G$ be a graph on $n$ vertices with at most $\delta n^3$ triangles.
+A graph has fewer than $\frac{n^2}{2}$ edges, so we may assume that $\varepsilon \le \frac{1}{2}$. Let $\eta = \frac{\varepsilon}{2} \le \frac{1}{4}$, let $M$ be the number of @lem:rmvl-cleaning for $\eta$, and let $\delta = \frac{\eta^3}{20 M^3}$. It depends only on $\varepsilon$. Let $G$ be a graph on $n$ vertices with at most $\delta n^3$ triangles.
 
 If $n < M$, then $\delta n^3 < 1$, so $G$ has no triangle, and nothing must be deleted.
 

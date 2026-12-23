@@ -16,8 +16,6 @@ Let $S$ be a set of triples on $n$ points with the six-point condition. By @lem:
 Let $\delta$ be the number of @thm:rmvl-triangle-removal for $\frac{\varepsilon}{2}$. If $n \ge \frac{1}{\delta}$, then $G$ has $t \le \frac{n^2}{6} \le \delta n^3$ triangles. So at most $\frac{\varepsilon}{2} n^2$ deletions are enough, and $t \le \frac{\varepsilon}{2} n^2$. For $n \ge \frac{1}{\varepsilon}$ also $\frac{n}{4} \le \frac{\varepsilon}{2} n^2$. So $\lvert S \rvert \le \varepsilon n^2$ for $n \ge n_0 = \max\left( \frac{1}{\delta}, \frac{1}{\varepsilon} \right)$.
 :::
 
-The proof used the removal lemma for a graph with a small number of triangles that is as hard as possible: no edge is in two triangles. For such a graph the number of deletions is equal to the number of triangles.
-
 ## The lower bound
 
 How good is the bound $o(n^2)$? Let $r_3(n)$ be the size of the largest subset of $\{1, \dots, n\}$ with no three terms in progression. So $r_3(9) = 5$, for example by the set $\{1, 2, 6, 8, 9\}$. If we cut $\{1, \dots, a + b\}$ into the first $a$ and the last $b$ numbers, we see that

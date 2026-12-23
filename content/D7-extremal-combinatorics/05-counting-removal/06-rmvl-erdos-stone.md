@@ -9,14 +9,12 @@ We may assume that $\varepsilon \le 1$, since no graph has $\frac{n^2}{2}$ edges
 $$ \rho = \frac{\varepsilon}{2} , \qquad \eta = \frac{1}{2 \Delta} \left( \frac{\varepsilon}{4} \right)^{\Delta} \le \frac{\varepsilon}{8} . $$
 Then $\rho - \eta \ge \frac{\varepsilon}{4}$, so $(\rho - \eta)^{\Delta} \ge 2 \Delta \eta$. This is the condition @eq:rmvl-embedding-condition with $d = \rho$ and with $\eta$ for $\varepsilon$.
 
-Let $M$ be the number of @lem:rmvl-cleaning for $\eta$, and let $n \ge n_0 = \lceil 2 M h / (\Delta \eta) \rceil$. Take the partition and the graph $G'$ of this lemma for $\eta$ and $\rho$. The number of deleted edges is at most
-$$ \left( \eta + \frac{\rho}{2} \right) n^2 \le \left( \frac{\varepsilon}{8} + \frac{\varepsilon}{4} \right) n^2 = \frac{3 \varepsilon}{8} \, n^2 . $$
-So $G'$ still has at least $\left( 1 - \frac{1}{r} \right) \frac{n^2}{2} + \frac{\varepsilon}{8} n^2 > t_r(n)$ edges. By Turán's theorem (@thm:tur-turan) $G'$ contains a $K_{r+1}$. Its vertices are in $r + 1$ different parts $U_1, \dots, U_{r+1}$, and all pairs of these parts are $\eta$-regular in $G$ with a density of at least $\rho$. Each part has at least $\frac{n}{2M} \ge \frac{h}{\Delta \eta}$ vertices.
+Let $M$ be the number of @lem:rmvl-cleaning for $\eta$, and let $n \ge n_0 = \lceil 2 M h / (\Delta \eta) \rceil$. Take the partition and the graph $G'$ of this lemma for $\eta$ and $\rho$. At most $\left( \eta + \frac{\rho}{2} \right) n^2 \le \frac{3 \varepsilon}{8} n^2$ edges are deleted. So $G'$ still has at least $\left( 1 - \frac{1}{r} \right) \frac{n^2}{2} + \frac{\varepsilon}{8} n^2 > t_r(n)$ edges. By Turán's theorem (@thm:tur-turan) $G'$ contains a $K_{r+1}$. Its vertices are in $r + 1$ different parts $U_1, \dots, U_{r+1}$, and all pairs of these parts are $\eta$-regular in $G$ with a density of at least $\rho$. Each part has at least $\frac{n}{2M} \ge \frac{h}{\Delta \eta}$ vertices.
 
 Now apply @lem:rmvl-embedding. The $t$ vertices of the class $i$ of $K_{r+1}(t)$ all get the set $U_i$. The lemma gives different vertices that form $K_{r+1}(t)$ in $G$.
 :::
 
-The two proofs use the density in different ways. The first one finds a positive part of all possible cliques and then a pattern among them. The second one finds the places where cliques must be frequent. The first gives far better numbers $n_0$. The second also works for other sparse patterns, for example for a graph $H$ whose number of vertices grows in proportion to $n$ while its degrees stay bounded.
+The two proofs use the density in different ways. The first one finds a positive part of all possible cliques and then a pattern among them. The second one finds the places where cliques must be frequent. The first gives far better numbers $n_0$.
 
 ## Stability for each graph
 

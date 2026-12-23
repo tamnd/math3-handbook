@@ -52,8 +52,6 @@ For each $\varepsilon > 0$ there is an $n_0$ such that for all $n \ge n_0$ every
 Let $A$ be the set of all $(x, y) \in [2n]^2$ with $x - y \in S$. For each $s \in S$ and each $y \in \{1, \dots, n\}$ the point $(s + y, y)$ is in $A$. So $\lvert A \rvert \ge n \lvert S \rvert \ge \varepsilon n^2 = \frac{\varepsilon}{4} (2n)^2$. For large $n$ the set $A$ contains a corner $(x, y)$, $(x + d, y)$, $(x, y + d)$ with $d > 0$, by @thm:rmvl-corners for $\frac{\varepsilon}{4}$. The differences of the coordinates are $x - y$, $x - y + d$ and $x - y - d$. So $S$ contains the progression $x - y - d$, $x - y$, $x - y + d$.
 :::
 
-The corollary holds for every dense set, whatever its structure is. The even numbers contain progressions for a simple reason, and a random set contains many of them. The proof does not ask which case we have.
-
 ::: example ex:rmvl-density-needed (How large must $n$ be?)
 For $\varepsilon = \frac{1}{2}$ the best $n_0$ comes from the values of $r_3(n)$. The table in @sec:rmvl-computing gives $r_3(14) = 8 \ge \frac{14}{2}$, $r_3(16) = 8 = \frac{16}{2}$ and $r_3(n) < \frac{n}{2}$ for $17 \le n \le 24$. Larger $n$ are no exception, since $r_3(n + 8) \le r_3(n) + r_3(8) = r_3(n) + 4$ by @eq:rmvl-subadditive. So $n_0 = 17$. The proof with the regularity lemma gives a number that nobody can write down.
 :::

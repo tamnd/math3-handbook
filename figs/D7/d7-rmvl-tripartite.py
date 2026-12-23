@@ -19,7 +19,8 @@ assert len(V) == 9 and len(S) == 6 and len(E) == 18
 assert sorted(triangles(V, E)) == sorted(tuple(sorted(t)) for t in S)
 
 ALT = ("Three groups of three dots on the sides of a large triangle: X at the left, Y at the right, Z at the bottom, "
-       "each numbered 0, 1, 2. Six shaded triangles have one corner in each group. Each dot is in two of them.")
+       "each numbered 0, 1, 2. Six triangles have one corner in each group, three with solid and three with dashed "
+       "sides. Each dot is in one triangle of each kind. The triangle of the three dots with the number 1 is shaded.")
 
 
 def at(p):
@@ -30,10 +31,10 @@ def at(p):
 
 @figure("d7-rmvl-tripartite", size=(0.62 * FULL, 2.7), alt=ALT)
 def tripartite(c):
+    c.region([at(p) for p in S[2]], color="series1", k=0.8)
     for i, t in enumerate(S):
-        c.region([at(p) for p in t], color="series2" if i % 2 else "series1", k=0.8)
-    for i, t in enumerate(S):
-        c.path([at(p) for p in t], color="series2" if i % 2 else "series1", width=style.CURVE, closed=True)
+        c.path([at(p) for p in t], color="series2" if i % 2 else "series1", width=style.CURVE, closed=True,
+               dash="dashed" if i % 2 else "solid")
     for p in V:
         c.point(at(p), str(p[1]), pos=(150, 30, 270)[p[0]], r=R)
     for i, name in enumerate("XYZ"):

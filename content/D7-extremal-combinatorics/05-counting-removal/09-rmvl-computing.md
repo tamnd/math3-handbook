@@ -48,18 +48,7 @@ for m := 1; m <= n; m++ {
 }
 ```
 
-A set is a word of 64 bits, where the bit $i - 1$ stands for the number $i$. The test in step 3 is a short loop.
-
-```go file=examples/D7/removal/removal.go region=starts
-for d := 1; j+2*d <= 64; d++ {
-    if set>>(j+d-1)&1 == 1 && set>>(j+2*d-1)&1 == 1 {
-        return true
-    }
-}
-return false
-```
-
-The program finds these values. The tests compare the first 20 of them with a search through all subsets.
+A set is a word of 64 bits, where the bit $i - 1$ stands for the number $i$. The function `startsProgression` is the test in step 3. The program finds these values. The tests compare the first 20 of them with a search through all subsets.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -87,26 +76,7 @@ for x := 0; x < m; x++ {
 return t
 ```
 
-The next function looks at all choices of three triples and counts the points that they cover. For the 36 triples of @ex:rmvl-mod-nine these are $\binom{36}{3} = 7140$ choices.
-
-```go file=examples/D7/removal/removal.go region=six
-mask := make([]uint64, len(t))
-for i, p := range t {
-    mask[i] = 1<<p[0] | 1<<p[1] | 1<<p[2]
-}
-for i := range mask {
-    for j := range mask[:i] {
-        for k := range mask[:j] {
-            if bits.OnesCount64(mask[i]|mask[j]|mask[k]) <= 6 {
-                return false
-            }
-        }
-    }
-}
-return true
-```
-
-The table shows the largest sets modulo $m$ and the systems that they give. All of these systems pass the test.
+The function `SixPoints` looks at all choices of three triples and counts the points that they cover. For the 36 triples of @ex:rmvl-mod-nine these are $\binom{36}{3} = 7140$ choices. The table shows the largest sets modulo $m$ and the systems that they give. All of these systems pass the test.
 
 | $m$ | Points $3m$ | A largest set modulo $m$ | Triples | Triples divided by $(3m)^2$ |
 | --- | --- | --- | --- | --- |

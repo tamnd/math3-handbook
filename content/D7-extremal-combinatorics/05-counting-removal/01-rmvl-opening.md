@@ -59,7 +59,7 @@ Let $m = 9$ and $A = \{1, 2, 4, 5\}$. The sums of two different members are $3, 
 @fig:rmvl-tripartite shows the graph of a smaller system.
 
 ::: figure fig:rmvl-tripartite {fig=d7-rmvl-tripartite width=0.62}
-The graph of the system with $m = 3$ and $A = \{0, 1\}$. The three classes $X$, $Y$, $Z$ have the points 0, 1, 2 each. The 6 triples are the shaded triangles, and the graph has 18 edges. Each edge lies in one shaded triangle, and the graph has no other triangle.
+The graph of the system with $m = 3$ and $A = \{0, 1\}$. The three classes $X$, $Y$, $Z$ have the points 0, 1, 2 each. The three triangles with solid sides are the triples with $a = 0$, and the three with dashed sides have $a = 1$. One triple is shaded. Each of the 18 edges lies in one of these 6 triangles, and the graph has no other triangle.
 :::
 
 The number of triples is $m \lvert A \rvert$. So the opening question is tied to a question on numbers: how large can a set $A$ be? If there were sets with $\lvert A \rvert \ge cm$ for a fixed $c > 0$ and all large $m$, then we would get $c m^2$ triples. We shall see that both are impossible, and that the reason is a statement on triangles in graphs.

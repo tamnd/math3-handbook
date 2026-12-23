@@ -40,14 +40,12 @@ func ProgressionFree(n int) []uint64 {
 
 // startsProgression tells if j, j+d, j+2d is a progression with d > 0 whose last two terms are in the set.
 func startsProgression(set uint64, j int) bool {
-	// region: starts
 	for d := 1; j+2*d <= 64; d++ {
 		if set>>(j+d-1)&1 == 1 && set>>(j+2*d-1)&1 == 1 {
 			return true
 		}
 	}
 	return false
-	// endregion
 }
 
 // Members lists the numbers of a set, where the number i is the bit i-1.
@@ -117,7 +115,6 @@ func Triples(m int, set []int) []Triple {
 
 // SixPoints reports whether no 6 points contain 3 of the triples. It looks at all choices of 3 triples.
 func SixPoints(t []Triple) bool {
-	// region: six
 	mask := make([]uint64, len(t))
 	for i, p := range t {
 		mask[i] = 1<<p[0] | 1<<p[1] | 1<<p[2]
@@ -132,7 +129,6 @@ func SixPoints(t []Triple) bool {
 		}
 	}
 	return true
-	// endregion
 }
 
 // OneTriangle reports whether each edge of the graph of the triples on n points is in exactly one triangle.
