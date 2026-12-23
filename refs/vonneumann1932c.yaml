@@ -1,0 +1,12 @@
+key: vonneumann1932c
+type: article
+authors: [John von Neumann]
+title: Über einen Satz von Herrn M. H. Stone
+journal: Annals of Mathematics
+volume: 33
+number: 3
+year: 1932
+pages: 567-573
+doi: 10.2307/1968535
+open: false
+note: In German. Shows that a weakly measurable one-parameter unitary group on a separable Hilbert space is strongly continuous, so that Stone's theorem holds under measurability alone.
