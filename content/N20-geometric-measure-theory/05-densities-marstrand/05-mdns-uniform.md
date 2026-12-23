@@ -59,7 +59,7 @@ We state this theorem and the next two without proof [@kowalskipreiss1987; @dele
 
 Let $\mu$ have a positive finite density of dimension $m$. By @prop:mdns-uniform the tangent measures at almost every point are $m$-uniform. For $m \ge 3$ they need not be flat. And if they are planes, the planes can turn when the radius tends to $0$.
 
-The first theorem is due to Besicovitch, for sets of finite length in the plane [@besicovitch1938]. Marstrand and Mattila extended it.
+The first theorem is due to Besicovitch, for sets of finite length in the plane [@besicovitch1928a; @besicovitch1938]. Marstrand and Mattila extended it.
 
 ::: theorem thm:mdns-marstrand-mattila (Regular sets are rectifiable)
 Let $1 \le m \le n$, and let $E \subset \mathbb{R}^n$ be a Borel set with $\mathcal{H}^m(E) < \infty$. Suppose that $\Theta^m(\mathcal{H}^m \llcorner E, x) = 1$ for $\mathcal{H}^m$-almost every $x \in E$. Then $E$ is $m$-rectifiable.

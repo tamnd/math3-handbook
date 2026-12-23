@@ -51,7 +51,7 @@ Conclude that $\Theta^s(\mu, x) = 0$ for $\mu$-almost every $x$ if $I_s(\mu) < \
 :::
 
 ::: exercise exr:mdns-product-energy {level=2}
-Let $\mu$ and $\nu$ be finite Radon measures on $\mathbb{R}^n$ and $\mathbb{R}^k$, and $s, t > 0$. Show that $I_{s+t}(\mu \times \nu) \le I_s(\mu) \, I_t(\nu)$. Conclude that $\dim_H(A \times B) \ge \dim_H A + \dim_H B$ for compact sets.
+Let $\mu$ and $\nu$ be finite Radon measures on $\mathbb{R}^n$ and $\mathbb{R}^k$, and $s, t > 0$. Show that $I_{s+t}(\mu \times \nu) \le I_s(\mu) \, I_t(\nu)$. Conclude that $\dim_H(A \times B) \ge \dim_H A + \dim_H B$ for nonempty compact sets.
 :::
 
 ::: exercise exr:mdns-infinite-measure {level=2}

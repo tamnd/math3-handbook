@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Besicovitch proved in 1938 that a plane set of finite length with the density $1$ almost everywhere is rectifiable [@besicovitch1938]. Marstrand treated the plane sets of other dimensions in 1954, with the theorem on projections in the same paper [@marstrand1954]. The theorem that a density needs a whole dimension in $\mathbb{R}^n$ is in his paper of 1964 [@marstrand1964]. Preiss introduced tangent measures and proved @thm:mdns-preiss in 1987 [@preiss1987]. The classification of Kowalski and Preiss is of the same year [@kowalskipreiss1987].
+Besicovitch proved in 1928 that a plane set of finite length with the density $1$ almost everywhere is rectifiable [@besicovitch1928a; @besicovitch1938]. Marstrand treated the plane sets of other dimensions in 1954, with the theorem on projections in the same paper [@marstrand1954]. The theorem that a density needs a whole dimension in $\mathbb{R}^n$ is in his paper of 1964 [@marstrand1964]. Preiss introduced tangent measures and proved @thm:mdns-preiss in 1987 [@preiss1987]. The classification of Kowalski and Preiss is of the same year [@kowalskipreiss1987].
 
 Frostman's lemma comes from his work on potentials and capacities of 1935 [@frostman1935]. Kaufman gave the short proof of the projection theorem in 1968 [@kaufman1968].
 

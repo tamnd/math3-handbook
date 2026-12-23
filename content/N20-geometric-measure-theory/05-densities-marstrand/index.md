@@ -2,7 +2,7 @@
 title: "Densities and Marstrand's theorem"
 ---
 
-A small ball around a point of a smooth curve contains almost exactly the length $2r$. A small ball around a point of the Cantor set has no such rule. @fig:mdns-opening shows the mass of the ball divided by $(2r)^s$, where $s$ is the dimension of the set. This number swings between two values for ever. The chapter shows that no set of this dimension has a limit at almost every point.
+A small ball around a point of a smooth curve contains almost exactly the length $2r$. A small ball around a point of the Cantor set has no such rule. @fig:mdns-opening shows the mass of the ball divided by $(2r)^s$, where $s$ is the dimension of the set. This number swings between two values for ever. No set of this dimension with positive finite measure has a limit at almost every point.
 
 ::: figure fig:mdns-opening {fig=n20-mdns-opening width=0.95}
 The quotient $q(0, r) = \nu(\overline{B}(0, r))/(2r)^s$ for the Cantor measure $\nu$ against $\log r$. It runs between $4^{-s}$ and $2^{-s}$ in each period.

@@ -10,4 +10,4 @@ pages: 3559-3632
 doi: 10.1215/00127094-2022-0103
 arxiv: "2106.03338"
 open: true
-note: The first improvement over the older bounds for all parameters.
+note: The lower bound 2s + epsilon for all s in (0, 1) and t in (s, 2].

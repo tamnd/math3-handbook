@@ -32,7 +32,7 @@ Every $(s, t)$-Furstenberg set $E$ satisfies
 $$ \dim_H E \ge \min \Big( s + t, \ \frac{3s + t}{2}, \ s + 1 \Big) . $$ {#eq:mdns-furstenberg}
 :::
 
-Orponen and Shmerkin proved a first improvement over older bounds for all $s \in (0, 1)$ and $t \in (s, 2]$ [@orponenshmerkin2023]. They then proved @eq:mdns-furstenberg for families $\mathcal{L}$ whose Hausdorff and packing dimensions agree, in a paper that appeared in 2026 [@orponenshmerkin2026]. Ren and Wang treated all families [@renwang2023]. Their paper is a preprint of 2023, with a third version of January 2025.
+Orponen and Shmerkin proved $\dim_H E \ge 2s + \varepsilon$ with some $\varepsilon = \varepsilon(s, t) > 0$ for all $s \in (0, 1)$ and $t \in (s, 2]$ [@orponenshmerkin2023]. They then proved @eq:mdns-furstenberg for families $\mathcal{L}$ whose Hausdorff and packing dimensions agree, in a paper that appeared in 2026 [@orponenshmerkin2026]. Ren and Wang treated all families [@renwang2023]. Their paper is a preprint of 2023, with a third version of January 2025.
 
 The case of one line in every direction has $t = 1$, and the bound is $\frac{3s + 1}{2}$. For $s = 1$ the bound is $2$ for every $t \ge 1$. So a plane set that contains a line in every direction has the dimension $2$.
 
@@ -46,7 +46,7 @@ A compact set $K \subset \mathbb{R}^n$ is a Kakeya set if it contains a segment 
 Every Kakeya set in $\mathbb{R}^3$ has the Hausdorff dimension $3$.
 :::
 
-This is the theorem of Wang and Zahl [@wangzahl2025]. The record shows a preprint of February 2025 with one version and no journal. The theorem does not cover $\mathbb{R}^n$ for $n \ge 4$.
+This is the theorem of Wang and Zahl [@wangzahl2025]. It is a preprint of February 2025. A shorter proof by Guth, Wang and Zahl appeared in 2026 [@guthwangzahl2026]. The theorem does not cover $\mathbb{R}^n$ for $n \ge 4$.
 
 ::: check chk:mdns-furstenberg
 1. For which $u$ is the bound of @thm:mdns-sharp-exceptional equal to Kaufman's bound?
