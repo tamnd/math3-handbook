@@ -2632,3 +2632,51 @@
   home: T3/04-characters-l-functions/07-anch-functional
   prerequisites: [gauss-sum-character, primitive-dirichlet-character]
   mathlib: DirichletCharacter.rootNumber
+- id: teichmuller-representative
+  term:
+    en: Teichmüller representative
+    vi: đại diện Teichmüller
+  forms:
+    en: [Teichmüller representatives]
+    vi: [các đại diện Teichmüller]
+  home: T5/04-complete-dvrs/03-lcdv-teichmuller
+  prerequisites: [valuation-ring, uniformizer, perfect-field]
+- id: equal-characteristic
+  term:
+    en: equal characteristic
+    vi: đặc số bằng nhau
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring]
+- id: mixed-characteristic
+  term:
+    en: mixed characteristic
+    vi: đặc số hỗn hợp
+  home: T5/04-complete-dvrs/04-lcdv-equal
+  prerequisites: [valuation-ring, equal-characteristic]
+- id: higher-unit-group
+  term:
+    en: higher unit group
+    vi: nhóm đơn vị bậc cao
+  forms:
+    en: [higher unit groups]
+    vi: [các nhóm đơn vị bậc cao]
+  home: T5/04-complete-dvrs/05-lcdv-filtration
+  prerequisites: [valuation-ring, uniformizer]
+- id: p-adic-logarithm
+  term:
+    en: p-adic logarithm
+    vi: lôgarit p-adic
+  forms:
+    en: [p-adic logarithms]
+    vi: [các lôgarit p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [higher-unit-group, mixed-characteristic]
+- id: p-adic-exponential
+  term:
+    en: p-adic exponential
+    vi: hàm mũ p-adic
+  forms:
+    en: [p-adic exponentials]
+    vi: [các hàm mũ p-adic]
+  home: T5/04-complete-dvrs/06-lcdv-logarithm
+  prerequisites: [p-adic-logarithm]

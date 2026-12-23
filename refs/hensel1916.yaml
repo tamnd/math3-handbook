@@ -1,0 +1,11 @@
+key: hensel1916
+type: article
+authors: [Kurt Hensel]
+title: Die multiplikative Darstellung der algebraischen Zahlen für den Bereich eines beliebigen Primteilers
+journal: Journal für die reine und angewandte Mathematik
+volume: 146
+year: 1916
+pages: 189-215
+doi: 10.1515/crll.1916.146.189
+open: false
+note: In German. Writes the numbers of a finite extension of the p-adic numbers as products of powers of fixed generators.

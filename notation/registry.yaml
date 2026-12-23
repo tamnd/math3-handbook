@@ -1459,6 +1459,8 @@ symbols:
     concept: common-logarithm
     volume: S18
     local:
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic logarithm of a principal unit u of a complete field, the sum of its series, as log u
       - scope: T3/02-zeta-critical-strip
         meaning: the natural logarithm; for a complex z outside the negative axis its principal value
       - scope: T3/04-characters-l-functions
@@ -1804,6 +1806,8 @@ symbols:
     concept: equivalence-class
     volume: F1
     local:
+      - scope: T5/04-complete-dvrs
+        meaning: the Teichmüller representative of an element a of the residue field of a complete field
       - scope: G13/03-schemes-and-gluing
         meaning: the morphism from Spec B to projective n-space of a unimodular vector a over a ring B
   - latex: 'A/{\sim}'
@@ -2480,6 +2484,8 @@ symbols:
     concept: exponential-function
     volume: N1
     local:
+      - scope: T5/04-complete-dvrs
+        meaning: the p-adic exponential, the sum of the series of x^n/n! for x of large valuation
       - scope: G4/12-lie-groups
         meaning: the exponential map of a Lie group, from its Lie algebra to the group
   - latex: '\ln .'
@@ -4849,6 +4855,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: T5/04-complete-dvrs
+        meaning: the group of the m-th roots of 1 in a field K, as mu_m(K)
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
@@ -6502,6 +6510,8 @@ symbols:
     concept: elementary-symmetric-polynomial
     volume: A5
     local:
+      - scope: T5/04-complete-dvrs
+        meaning: the absolute ramification index of a field K with a discrete valuation, the valuation of p, as e_K
       - scope: T4/09-isogenies
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
       - scope: A8
