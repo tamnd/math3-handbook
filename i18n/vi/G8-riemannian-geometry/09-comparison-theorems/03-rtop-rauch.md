@@ -67,7 +67,7 @@ Một điểm $x$ trên một đường cong ngắn nhất giữa hai đầu mú
 
 Với $K \ge k$, cùng lập luận đó cho $|d\Phi(X)| \ge |X|$. Nhưng khi đó ta chỉ được một cận trên của $d$ nếu đường cong ngắn nhất trong mô hình là ảnh của một đường cong trong hình cầu. Định lý Toponogov không có điều kiện nào như vậy.
 
-## Dạng của Berger
+## Biến thể của Berger
 
 Định lý Rauch xét các đường trắc địa xuất phát từ một điểm. Với các đường trắc địa xuất phát song song với nhau, thì trong @lem:rtop-sturm ta cần loại dữ kiện ban đầu còn lại.
 

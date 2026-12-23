@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:rtop-rauch
 1. So sánh với $\tilde{M} = \mathbb{R}^n$, nơi $|\tilde{J}| = t|\tilde{J}'(0)|$ và không có điểm liên hợp nào. Vậy $|J(t)| \ge t|J'(0)|$ với mọi $t$, và $\frac{|J(t)|}{t}$ tăng.
-2. Đa tạp có độ cong lớn hơn, $\tilde{M}$. Cho $\tilde{M} = S^2$ và $M = \mathbb{R}^2$. Khi đó $M$ không có điểm liên hợp nào, nhưng với $t > \pi$, thương $\frac{|J|}{|\tilde{J}|} = \frac{t}{|\sin t|}$ không tăng trên mọi khoảng. Vậy kết luận sai sau điểm liên hợp đầu tiên của $\tilde\gamma$.
+2. Đa tạp có độ cong lớn hơn, $\tilde{M}$. Cho $\tilde{M} = S^2$ và $M = \mathbb{R}^2$. Khi đó $M$ không có điểm liên hợp nào, nhưng với $t > \pi$, có những khoảng mà trên đó thương $\frac{|J|}{|\tilde{J}|} = \frac{t}{|\sin t|}$ không tăng. Vậy kết luận sai sau điểm liên hợp đầu tiên của $\tilde\gamma$.
 3. Ở đây $1 \le K \le 4$, nên các cận là $\frac{\pi}{2}$ và $\pi$. Mọi đường trắc địa có điểm liên hợp đầu tiên tại $\frac{\pi}{2}$ (@ex:jac-cpn), vì mỗi $\gamma'$ nằm trong một mặt phẳng có độ cong $4$. Vậy chỉ cận dưới xảy ra.
 :::
 
