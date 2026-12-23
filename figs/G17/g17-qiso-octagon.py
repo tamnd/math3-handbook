@@ -83,12 +83,15 @@ def octagon(a, b):
     a.path(xy([0j, m]), color="series1", width=1.1)
     a.path(xy([0j, c]), color="series1", width=1.1)
     a.path(xy(half), color="series1", width=1.4)
-    a.angle((0, 0), xy([m])[0], xy([c])[0], r=24)
-    a.angle(xy([c])[0], (0, 0), xy([half[-3]])[0], r=20)
+    a.angle((0, 0), xy([m])[0], xy([c])[0], r=20)
+    # the angle at the corner: an arc from the hypotenuse to the point of the curved leg at the same distance
+    fine = geodesic(c, m, 400)
+    end = min(fine, key=lambda z: abs(abs(z - c) - 0.17))
+    a.arc(xy([c])[0], 0.17, 180 + 22.5, math.degrees(cmath.phase(end - c)) % 360, color="ink", width=0.6)
     a.right_angle(xy([m])[0], (0, 0), xy([half[1]])[0])
     a.label((0.33, 0), "r", pos="below")
     a.label(xy([c * 0.5])[0], "R", pos=112)
-    a.label((0, 0), r"\frac{\pi}{8}", pos=205, size="footnotesize")
+    a.label(xy([0.46 * cmath.exp(1j * math.pi / 16)])[0], r"\frac{\pi}{8}", pos="center", gap=0, size="scriptsize")
     a.point((0, 0), r=1.7)
     for p in (m, c):
         a.point(xy([p])[0], r=1.7)
