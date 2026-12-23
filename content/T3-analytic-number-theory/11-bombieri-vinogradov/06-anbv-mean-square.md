@@ -21,8 +21,7 @@ The primes are spread more evenly than random balls. The quotient grows with $Q$
 ::: theorem thm:anbv-bdh (Barban, Davenport and Halberstam)
 Let $A > 0$. For all $x \ge 3$ and $1 \le Q \le x$
 $$ \sum_{q \le Q} \ \sum_{\substack{a \bmod q \\ \gcd(a, q) = 1}} \Big| \psi(x; q, a) - \frac{x}{\varphi(q)} \Big|^2 = O(Q x \log x) + O_A\Big( \frac{x^2}{(\log x)^A} \Big) . $$ {#eq:anbv-bdh}
-The first constant is absolute. For the second one this proof gives no way to compute it.
-So the sum is $O_A(Q x \log x)$ for $x (\log x)^{-A} \le Q \le x$.
+The first constant is absolute. For the second one this proof gives no way to compute it. So the sum is $O_A(Q x \log x)$ for $x (\log x)^{-A} \le Q \le x$.
 :::
 
 This is the [[barban-davenport-halberstam-theorem|**Barban-Davenport-Halberstam theorem**]].

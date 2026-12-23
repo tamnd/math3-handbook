@@ -23,7 +23,7 @@ def hyperbola(c):
     curve = [(X - 1) / TOP * (TOP * TOP / (X - 1)) ** (i / 120) for i in range(121)]
     root = sqrt(X - 1)
     arc = [LEFT - 0.4 + (root - LEFT + 0.4) * i / 20 for i in range(21)]
-    c.region([(LEFT - 0.4, LEFT - 0.4)] + [(d, (X - 1) / d) for d in arc], k=0.8)
+    c.region([(LEFT - 0.4, LEFT - 0.4)] + [(d, (X - 1) / d) for d in arc], color="series1", k=0.8)
     c.axes(0, TOP, 0, TOP, xlabel="d", ylabel="m", xticks=[10, 20, 30, 40, 50, 60], yticks=[10, 20, 30, 40, 50, 60], origin=(0, 0),
            over=2, zero="0")
     c.curve([(d, (X - 1) / d) for d in curve], color="series1", width=0.9)

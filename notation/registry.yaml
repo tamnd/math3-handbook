@@ -4669,6 +4669,8 @@ symbols:
       - scope: G12/06-representations-su2
         meaning: 'the Casimir element X_1^2 + X_2^2 + X_3^2 of SU(2)'
   # N3 Real Analysis, Chapter 5
+      - scope: T3/11-bombieri-vinogradov
+        meaning: 'the product of 1 + 1/(p(p - 1)) over all primes p, 1.9436...'
   - latex: '\omega_f(.)'
     meaning: the modulus of continuity of a map f, the supremum of d(f(x), f(y)) over the points with d(x, y) at most the step
     concept: modulus-of-continuity
@@ -5658,6 +5660,8 @@ symbols:
         meaning: the volume density det A in geodesic polar coordinates
       - scope: T5/09-witt-vectors
         meaning: Fontaine's map from W(R) to the valuation ring of C_p
+      - scope: T3/11-bombieri-vinogradov
+        meaning: an exponent of $x$, a level of distribution
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -13642,6 +13646,15 @@ symbols:
     local:
       - scope: T3/09-exponential-sums
         meaning: 'the sawtooth function, the fractional part of x minus 1/2'
+  # T3 Chapter 11 The Bombieri-Vinogradov theorem
+  - latex: 'E(. ; . , .)'
+    meaning: 'the error in one class, \psi(y; q, a) minus y/\varphi(q), as E(y; q, a)'
+    concept: bombieri-vinogradov-theorem
+    volume: T3
+  - latex: 'E^*(. , .)'
+    meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
+    concept: bombieri-vinogradov-theorem
+    volume: T3
   # T5 Local Fields, Chapter 5
   - latex: 'D_w'
     meaning: the decomposition group of the place w in a Galois extension, the stabilizer of w

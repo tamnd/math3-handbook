@@ -25,7 +25,7 @@ def reduction(c):
     c.view(-1.2, 16.2, -11.2, 1.5)
     for n in range(1, 13):
         if gcd(n, 12) > 1:
-            c.region([(n - 0.42, 0.45), (n + 0.42, 0.45), (n + 0.42, -10.9), (n - 0.42, -10.9)], k=0.88)
+            c.region([(n - 0.42, 0.45), (n + 0.42, 0.45), (n + 0.42, -10.9), (n - 0.42, -10.9)], color="muted", k=0.75)
         c.label((n, 0.95), str(n), pos="center", size="footnotesize", gap=0)
     c.label((0.2, 0.95), "n", pos="center", size="footnotesize", gap=0)
     for i, (r, _) in enumerate(PRIMITIVE):

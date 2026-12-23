@@ -2976,6 +2976,53 @@
   home: T3/10-large-sieve/06-anls-dirichlet-polynomials
   prerequisites: [dirichlet-series]
 
+# T3 Chapter 11 The Bombieri-Vinogradov theorem
+- id: bombieri-vinogradov-theorem
+  term:
+    en: Bombieri-Vinogradov theorem
+    vi: định lý Bombieri-Vinogradov
+  forms:
+    en: [theorem of Bombieri and Vinogradov]
+    vi: [định lý của Bombieri và Vinogradov]
+  home: T3/11-bombieri-vinogradov/04-anbv-theorem
+  prerequisites: [large-sieve-inequality]
+- id: barban-davenport-halberstam-theorem
+  term:
+    en: Barban-Davenport-Halberstam theorem
+    vi: định lý Barban-Davenport-Halberstam
+  forms:
+    en: ["theorem of Barban, Davenport and Halberstam"]
+    vi: ["định lý của Barban, Davenport và Halberstam"]
+  home: T3/11-bombieri-vinogradov/06-anbv-mean-square
+  prerequisites: [multiplicative-large-sieve]
+- id: titchmarsh-divisor-problem
+  term:
+    en: Titchmarsh divisor problem
+    vi: bài toán ước số Titchmarsh
+  forms:
+    en: [divisor problem of Titchmarsh]
+    vi: [bài toán ước số của Titchmarsh]
+  home: T3/11-bombieri-vinogradov/07-anbv-titchmarsh
+  prerequisites: [bombieri-vinogradov-theorem, brun-titchmarsh-inequality]
+- id: level-of-distribution
+  term:
+    en: level of distribution
+    vi: mức phân bố
+  forms:
+    en: [levels of distribution]
+    vi: [các mức phân bố]
+  home: T3/11-bombieri-vinogradov/08-anbv-level
+  prerequisites: [bombieri-vinogradov-theorem]
+- id: elliott-halberstam-conjecture
+  term:
+    en: Elliott-Halberstam conjecture
+    vi: giả thuyết Elliott-Halberstam
+  forms:
+    en: [conjecture of Elliott and Halberstam]
+    vi: [giả thuyết của Elliott và Halberstam]
+  home: T3/11-bombieri-vinogradov/08-anbv-level
+  prerequisites: [level-of-distribution]
+
 # T5 Local Fields, Chapter 1
 - id: valued-field
   term:

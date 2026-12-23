@@ -41,7 +41,7 @@ Why does it matter whether the level is larger than $\frac12$? Goldston, Pintz a
 - under the Elliott-Halberstam conjecture infinitely many pairs of primes differ by at most 16;
 - without a hypothesis, $\liminf \frac{p_{n + 1} - p_n}{\log p_n} = 0$, where $p_n$ is the $n$th prime.
 
-The theorem of this chapter stands at the edge of the first statement. Zhang went over the edge. He proved a sum like @eq:anbv-level for moduli up to $x^{1/2 + 1/584}$, but only for squarefree $q$ whose primes are all smaller than a small fixed power of $x$, and only for the classes that the sieve needs. He concluded that infinitely many pairs of primes differ by less than $7 \cdot 10^7$ [@zhang2014].
+The theorem of this chapter stands at the edge of the first statement. Zhang went over the edge. He proved a sum like @eq:anbv-level for moduli up to $x^{1/2 + 1/584}$. His sum has only the squarefree $q$ whose primes are all smaller than a small fixed power of $x$, and only the classes that the sieve needs. He concluded that infinitely many pairs of primes differ by less than $7 \cdot 10^7$ [@zhang2014].
 
 Maynard changed the weights of the sieve, and then every level $\theta > 0$ is enough. With the Bombieri-Vinogradov theorem he proved that infinitely many pairs differ by at most 600. Under the Elliott-Halberstam conjecture his bound is 12 [@maynard2015].
 

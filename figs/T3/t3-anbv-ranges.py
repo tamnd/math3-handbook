@@ -17,7 +17,7 @@ def ranges(c):
             (0, LOGS, "series2", r"\text{Siegel, Walfisz}", r"\text{each } \chi"),
             (LOGS, THIRD, "series1", r"\text{mean value}", "U = x^{1/3}"),
             (THIRD, HALF, "series3", r"\text{mean value}", "U = x^{2/3}/r")):
-        c.region([(a, 0), (b, 0), (b, 0.3), (a, 0.3)], k=0.8)
+        c.region([(a, 0), (b, 0), (b, 0.3), (a, 0.3)], color=color, k=0.8)
         c.segment((a, 0), (b, 0), color=color, width=2.0)
         c.label(((a + b) / 2, 1.75), first, pos="center", size="footnotesize", gap=0)
         c.label(((a + b) / 2, 0.85), second, pos="center", size="footnotesize", gap=0)

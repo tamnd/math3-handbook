@@ -10,9 +10,9 @@ PHI, E, _ = errors(primes_with_ones(10 ** 6), TOP)
 assert abs(sum(E[:10]) - 875.5) < 0.1 and abs(sum(E[:100]) - 4612.3) < 0.1
 assert max(q for q in range(1, TOP + 1) if E[q - 1] < 1000 / PHI[q - 1]) == 90
 assert max(E) < HIGH
-ALT = ("Dots for q from 1 to 300. They start between 60 and %d at the left and fall to between %d and %d at the right, with a "
-       "wide spread. Small dashes fall much faster, from above the picture to between 3 and 13, and for q above 90 they all "
-       "lie below the dots." % (max(E[:30]), min(E[-60:]), max(E[-60:])))
+ALT = ("Dots for q from 1 to 300. They lie between %d and %d at the left and fall to between %d and %d at the right, with a "
+       "wide spread. Small dashes fall much faster, from above the picture to between 3 and 16, and for q above 90 they all "
+       "lie below the dots." % (min(E[:30]), max(E[:30]), min(E[-60:]), max(E[-60:])))
 assert 1000 / max(PHI[-60:]) > 3 and 1000 / min(PHI[-60:]) < 16
 print(max(E), E[:12], min(E[-60:]), max(E[-60:]), 1000 / min(PHI[-60:]))
 

@@ -89,7 +89,7 @@ Make the table of Section 11.1 for $x = 10^7$ and $Q = 10, 100, 1000, 3162$. Com
 :::
 
 ::: exercise exr:anbv-lean {level=2 lean=true}
-State and prove the first bound of @lem:anbv-reduction in Lean: for a Dirichlet character $\chi$ modulo $q \ge 1$ the sums $\sum_{n \le N} \Lambda(n) \chi(n)$ and $\sum_{n \le N} \Lambda(n) \chi^*(n)$ differ by at most the sum of $\Lambda(n)$ over the $n \le N$ that are not prime to $q$.
+State and prove the first bound of @lem:anbv-reduction in Lean. Let $\chi$ be a Dirichlet character modulo $q \ge 1$. The sums $\sum_{n \le N} \Lambda(n) \chi(n)$ and $\sum_{n \le N} \Lambda(n) \chi^*(n)$ differ by at most the sum of $\Lambda(n)$ over the $n \le N$ that are not prime to $q$.
 :::
 
 ## Talk about it
