@@ -20,7 +20,7 @@ Let $K$ be a field of characteristic $0$, complete for a discrete valuation, wit
 *Part 3.* Let $\Pi$ be a root of $g(x)$ in an algebraic closure of $K_0$, the field of fractions of $W(k)$. By part 1 of @thm:lunr-eisenstein the field $K = K_0(\Pi)$ is totally ramified of degree $e$ over $K_0$, and its ring of integers is $W(k)[\Pi] \cong W(k)[x]/(g(x))$. It is complete by @thm:lext-extension, and its residue field is $k$. As $p$ is a uniformizer of $K_0$, we have $v_K(p) = e$.
 :::
 
-For $e_K = 1$ part 2 says $\mathcal{O}_K = W(k)$. So there is one field for each $k$, and it depends on $k$ as a functor. @fig:lwit-mixed shows the general case. All ramification of $K$ over $K_0$ is in the upper step, and one polynomial describes it.
+For $e_K = 1$ part 2 says $\mathcal{O}_K = W(k)$. So for each $k$ there is exactly one such field, up to isomorphism, and it depends on $k$ as a functor. @fig:lwit-mixed shows the general case. All ramification of $K$ over $K_0$ is in the upper step, and one polynomial describes it.
 
 ::: figure fig:lwit-mixed {fig=t5-lwit-mixed width=0.85}
 A field $K$ as in @thm:lwit-mixed, the field of fractions $K_0$ of $W(k)$, and $\mathbb{Q}_p$. The middle column has the rings of integers and the right column has the residue fields. The upper step is totally ramified of degree $e_K$. In the lower step $p$ stays a uniformizer and only the residue field grows. Its degree is infinite if $k/\mathbb{F}_p$ is infinite.
@@ -37,7 +37,7 @@ A field $K$ as in @thm:lwit-mixed, the field of fractions $K_0$ of $W(k)$, and $
 :::
 
 ::: remark rem:lwit-mixed-nonperfect (A residue field that is not perfect)
-Let $k = \mathbb{F}_p(s)$, and let $B$ be the completion of the localization of $\mathbb{Z}[s]$ at the prime ideal $(p)$. Then $B$ is a complete discrete valuation ring with the uniformizer $p$ and the residue field $k$. The substitution $s \mapsto s + p$ gives an automorphism of $B$. It is the identity on $k$, but it is not the identity on $B$. So the uniqueness in part 1 of the theorem is lost with $B$ in place of $W(k)$. For each residue field such a ring $B$ exists, and any two are isomorphic, but the isomorphism is not unique [@cohen1946].
+Let $k = \mathbb{F}_p(s)$, and let $B$ be the completion of the localization of $\mathbb{Z}[s]$ at the prime ideal $(p)$. Then $B$ is a complete discrete valuation ring with the uniformizer $p$ and the residue field $k$. The substitution $s \mapsto s + p$ gives an automorphism of $B$. It is the identity on $k$, but it is not the identity on $B$. So the uniqueness in part 1 of the theorem is lost with $B$ in place of $W(k)$. For each residue field such a ring $B$ exists, and any two are isomorphic, but the isomorphism is in general not unique [@cohen1946].
 :::
 
 ::: check chk:lwit-mixed
