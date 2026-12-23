@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/T8-diophantine-approximation/00-front/01-t8-how-to-use.md
-source_hash: "e0e84175"
+source_hash: "ac3093cb"
 translator: agent
 reviewed_by: ""
 ---

@@ -6,7 +6,7 @@ The equation $x^2 - 2y^2 = 1$ has infinitely many solutions in positive integers
 
 Read a solution as a fraction. If $x^3 - 2y^3 = m$ and $y$ is large, then $x/y$ is close to $\sqrt[3]{2}$. The error is about $\frac{\lvert m \rvert}{3\sqrt[3]{4}\,y^3}$, so it is as small as $1/y^3$. This is a strong demand. Each irrational number has infinitely many fractions $p/q$ with an error below $1/q^2$. For $\sqrt[3]{2}$, some of them are $5/4$, $63/50$ and $635/504$. They give $5^3 - 2 \cdot 4^3 = -3$, then $63^3 - 2 \cdot 50^3 = 47$, and then $635^3 - 2 \cdot 504^3 = -253$. These values do not stay small. So the question about an equation is now a question about one number: can $\sqrt[3]{2}$ have infinitely many fractions with an error of the size $1/q^3$?
 
-In 1844 Liouville proved that an algebraic number of degree $n$ has no fractions that are much better than $1/q^n$. For $\sqrt[3]{2}$ this is just too weak to answer the question. In 1909 Thue found the first better exponent, and with it he proved that equations such as $x^3 - 2y^3 = m$ have finitely many solutions. In 1955 Roth found the best exponent. For an algebraic irrational number $\alpha$ and each $\varepsilon > 0$, only finitely many fractions satisfy
+In 1844 Liouville proved that an algebraic number of degree $n$ has no fractions that are much better than $1/q^n$. For $\sqrt[3]{2}$ this is a little too weak to answer the question. In 1909 Thue found the first better exponent, and with it he proved that equations such as $x^3 - 2y^3 = m$ have finitely many solutions. In 1955 Roth found the best exponent. For an algebraic irrational number $\alpha$ and each $\varepsilon > 0$, only finitely many fractions satisfy
 $$ \left| \alpha - \frac{p}{q} \right| < \frac{1}{q^{2 + \varepsilon}} . $$
 This theorem is the milestone of the book.
 
@@ -74,7 +74,7 @@ Chapters 1, 2 and 11 end with a section whose title starts with "Link". It shows
 Proofs are the main content of this book. Many of them have the same four steps, and Section 3.4 names them.
 
 1. Build a function or a polynomial from the numbers in the theorem.
-2. Prove that its value at some point is very small.
+2. Prove that its value at some point is close to 0.
 3. Prove that this value is not zero.
 4. Prove that a value of this kind that is not zero cannot be so small.
 
