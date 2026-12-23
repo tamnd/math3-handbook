@@ -1,0 +1,11 @@
+key: solymosi2003
+type: incollection
+authors: [József Solymosi]
+title: "Note on a generalization of Roth's theorem"
+booktitle: "Discrete and Computational Geometry"
+publisher: Springer
+year: 2003
+pages: 825-827
+doi: 10.1007/978-3-642-55566-4_39
+open: false
+note: "In the series Algorithms and Combinatorics. The proof of the corners theorem from the removal of triangles."
