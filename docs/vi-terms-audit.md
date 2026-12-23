@@ -652,7 +652,7 @@ The G4 back matter (milestone check, its answers and Where to go next) chose the
 | antipodal map, closed unit ball, skew matrices | ánh xạ xuyên tâm đối, quả cầu đơn vị đóng, ma trận phản đối xứng (as G4 Chapters 1 to 12) |
 | homotopy invariant, lift, product rule | bất biến đồng luân, phép nâng, quy tắc tích |
 | handle (Morse theory), cobordism, h-cobordism theorem | quai, cobordism, định lý h-cobordism |
-| maximal torus, roots (of a compact Lie group) | xuyến cực đại, nghiệm |
+| maximal torus, roots (of a compact Lie group) | xuyến tối đại, nghiệm |
 | Hamiltonian flow, local invariant, contact manifold | dòng Hamilton, bất biến địa phương, đa tạp tiếp xúc |
 | space-time, Lorentz metric, rigid body, conserved quantity | không thời gian, mêtric Lorentz, vật rắn, đại lượng bảo toàn |
 | currents (geometric measure theory) | các dòng (current) |
@@ -4100,7 +4100,7 @@ Words that need a choice:
 
 | English | Vietnamese |
 |---|---|
-| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. The back matter of G4 says xuyến cực đại and A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
+| torus (as a group); maximal torus of a compact group | xuyến (the surface stays mặt xuyến); xuyến tối đại của nhóm compact. A9 Chapter 12 says hình xuyến tối đại; G12 says once that it is the same notion |
 | root; weight; coroot; cocharacter | nghiệm; trọng; đối nghiệm; đối đặc trưng. A solution of an equation is nghiệm của phương trình where both occur |
 | lattice; coset of a lattice; covolume; cocompact lattice | dàn; lớp kề của dàn; đối thể tích; dàn đối compact |
 | modular function $\Delta_G$; unimodular group; unimodular lattice | hàm modula; nhóm unimodular; dàn unimodular. The modular group SL(2, ℤ) stays nhóm modula, as in N5 |

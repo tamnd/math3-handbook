@@ -11,7 +11,7 @@ Bây giờ có hai nhóm tác động trên $i\mathfrak{t}$. Một nhóm là $W 
 Các gương $\{ H \in i\mathfrak{t} : \alpha(H) = 0 \}$ cắt $i\mathfrak{t}$ thành các mảnh. Các thành phần liên thông của $\{ H : \alpha(H) \ne 0 \text{ với mọi } \alpha \in \Phi \}$ là các [[weyl-chamber|buồng]] của $i\mathfrak{t}$. Mỗi buồng được cho bởi dấu của các số $\alpha(H)$, nên nó lồi. Nếu $G$ là một xuyến thì không có gương nào, và $i\mathfrak{t}$ là buồng duy nhất.
 
 ::: theorem thm:mtor-weyl-roots (Hai nhóm Weyl trùng nhau)
-Cho $T$ là một xuyến cực đại của một nhóm Lie compact liên thông $G$.
+Cho $T$ là một xuyến tối đại của một nhóm Lie compact liên thông $G$.
 
 1. $W$ được sinh bởi các phép phản xạ $s_\alpha$ với $\alpha \in \Phi$.
 2. Với hai buồng $C$ và $C'$ của $i\mathfrak{t}$ có đúng một $w \in W$ với $wC = C'$. Vậy $|W|$ là số các buồng.

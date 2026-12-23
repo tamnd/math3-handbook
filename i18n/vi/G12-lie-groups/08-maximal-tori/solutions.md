@@ -17,12 +17,12 @@ reviewed_by: ""
 ::: answer chk:mtor-tori
 1. Với $(e^i, e^{2i})$ ta có $x_1 = \frac{1}{2\pi}$ và $x_2 = \frac{2}{2\pi}$. Vậy $2x_1 - x_2 = 0$, và đây không phải là một phần tử sinh. Với $e^i$, số $x_1 = \frac{1}{2\pi}$ vô tỉ, nên đây là một phần tử sinh.
 2. $i\mathfrak{t}$ gồm các $\operatorname{diag}(a, -a)$ với $a$ thực. $X_*(T)$ gồm các ma trận như vậy với $a \in \mathbb{Z}$. $X^*(T)$ gồm các $m\theta_1$ với $m \in \mathbb{Z}$, trong đó $\theta_1$ là hàm $a$.
-3. Trong một nhóm hữu hạn, xuyến duy nhất là $\{e\}$. Trong một xuyến $T$, xuyến cực đại duy nhất là $T$.
+3. Trong một nhóm hữu hạn, xuyến duy nhất là $\{e\}$. Trong một xuyến $T$, xuyến tối đại duy nhất là $T$.
 :::
 
 ::: answer chk:mtor-weyl-group
 1. Khi đó $T = G = N(T)$, nên $W$ tầm thường.
-2. Xuyến cực đại là $T = SO(2)$. Nó là nhóm con chuẩn tắc, nên $N(T) = O(2)$ và $W$ có hai phần tử. Một phép phản xạ tác động trên $T$ bởi $t \mapsto t^{-1}$.
+2. Xuyến tối đại là $T = SO(2)$. Nó là nhóm con chuẩn tắc, nên $N(T) = O(2)$ và $W$ có hai phần tử. Một phép phản xạ tác động trên $T$ bởi $t \mapsto t^{-1}$.
 3. Chẳng hạn $\begin{pmatrix} 0 & 1 & 0 \\ -1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}$, với định thức $1$.
 :::
 
@@ -99,21 +99,21 @@ Cho $y \in SL(2, \mathbb{R})$ với $y^2 = \operatorname{diag}(-2, -\frac12)$. K
 ::: solution exr:mtor-abelian-so3
 Câu trả lời là: các nhóm $T_u$ gồm mọi phép xoay quanh một trục $u$, và các nhóm gồm $I$ và các phép xoay góc $180^\circ$ quanh ba trục vuông góc với nhau.
 
-Cho $A$ là một nhóm con abel cực đại. *Trường hợp 1: một $a \in A$ nào đó có góc khác $0$ và $180^\circ$.* Cho $u$ là trục và $\theta$ là góc của nó, và cho $g \in A$. Vì $g$ giao hoán với $a$, nó giữ bất biến đường thẳng gồm các vectơ mà $a$ giữ cố định, nên $gu = \pm u$. Nếu $gu = -u$ thì $a = gag^{-1}$ là phép xoay góc $\theta$ quanh $-u$. Đây là $a^{-1}$, và $a \ne a^{-1}$. Vậy $gu = u$ và $g \in T_u$. Do đó $A \subseteq T_u$, và $A = T_u$ vì $A$ cực đại.
+Cho $A$ là một nhóm con abel tối đại. *Trường hợp 1: một $a \in A$ nào đó có góc khác $0$ và $180^\circ$.* Cho $u$ là trục và $\theta$ là góc của nó, và cho $g \in A$. Vì $g$ giao hoán với $a$, nó giữ bất biến đường thẳng gồm các vectơ mà $a$ giữ cố định, nên $gu = \pm u$. Nếu $gu = -u$ thì $a = gag^{-1}$ là phép xoay góc $\theta$ quanh $-u$. Đây là $a^{-1}$, và $a \ne a^{-1}$. Vậy $gu = u$ và $g \in T_u$. Do đó $A \subseteq T_u$, và $A = T_u$ vì $A$ tối đại.
 
-*Trường hợp 2: mọi phần tử của $A$ trừ $I$ là các phép xoay góc $180^\circ$.* Nhóm $\{I\}$ không cực đại. Cho $a \in A$ là phép xoay góc $180^\circ$ quanh $u$. Nhóm $\{I, a\}$ nằm trong $T_u$, nên nó không cực đại. Vậy $A$ chứa một phép xoay $b \ne a$ góc $180^\circ$ quanh một trục $v$. Vì $b$ giữ bất biến đường thẳng $\mathbb{R}u$ và $v \ne \pm u$, ta có $bu = -u$, nên $v$ vuông góc với $u$. Trong cơ sở $u, v, u \times v$ ta có $a = \operatorname{diag}(1, -1, -1)$ và $b = \operatorname{diag}(-1, 1, -1)$. Một phép quay giao hoán với $a$ và $b$ giữ bất biến mọi không gian riêng chung, tức là ba trục. Vậy nó là ma trận đường chéo với các phần tử $\pm1$, và $A$ nằm trong nhóm gồm bốn ma trận như vậy với định thức $1$. Nhóm này là abel, nên $A$ bằng nó.
+*Trường hợp 2: mọi phần tử của $A$ trừ $I$ là các phép xoay góc $180^\circ$.* Nhóm $\{I\}$ không tối đại. Cho $a \in A$ là phép xoay góc $180^\circ$ quanh $u$. Nhóm $\{I, a\}$ nằm trong $T_u$, nên nó không tối đại. Vậy $A$ chứa một phép xoay $b \ne a$ góc $180^\circ$ quanh một trục $v$. Vì $b$ giữ bất biến đường thẳng $\mathbb{R}u$ và $v \ne \pm u$, ta có $bu = -u$, nên $v$ vuông góc với $u$. Trong cơ sở $u, v, u \times v$ ta có $a = \operatorname{diag}(1, -1, -1)$ và $b = \operatorname{diag}(-1, 1, -1)$. Một phép quay giao hoán với $a$ và $b$ giữ bất biến mọi không gian riêng chung, tức là ba trục. Vậy nó là ma trận đường chéo với các phần tử $\pm1$, và $A$ nằm trong nhóm gồm bốn ma trận như vậy với định thức $1$. Nhóm này là abel, nên $A$ bằng nó.
 
-Cả hai loại nhóm đều cực đại: với $T_u$ theo lập luận của trường hợp 1, và với nhóm bốn phần tử theo lập luận cuối cùng của trường hợp 2.
+Cả hai loại nhóm đều tối đại: với $T_u$ theo lập luận của trường hợp 1, và với nhóm bốn phần tử theo lập luận cuối cùng của trường hợp 2.
 :::
 
 ::: solution exr:mtor-weyl-even
-Cho $G = SO(2n + 1)$, cho $H = SO(2n)$, và cho $T$ là xuyến cực đại chung. Một phần tử của chuẩn hóa tử của $T$ trong $G$ giữ bất biến đường thẳng gồm các vectơ mà $T$ giữ cố định, tức là trục cuối cùng. Vậy nó là một ma trận khối với $h \in O(2n)$ và một phần tử $\varepsilon = \det h = \pm1$. Nó nằm trong $H$ khi và chỉ khi $\varepsilon = 1$. Với các phần tử của $T$, điều này đúng, nên $\varepsilon$ là một đồng cấu từ nhóm Weyl của $G$ vào $\{\pm1\}$. Nhóm Weyl của $H$ là hạt nhân của nó.
+Cho $G = SO(2n + 1)$, cho $H = SO(2n)$, và cho $T$ là xuyến tối đại chung. Một phần tử của chuẩn hóa tử của $T$ trong $G$ giữ bất biến đường thẳng gồm các vectơ mà $T$ giữ cố định, tức là trục cuối cùng. Vậy nó là một ma trận khối với $h \in O(2n)$ và một phần tử $\varepsilon = \det h = \pm1$. Nó nằm trong $H$ khi và chỉ khi $\varepsilon = 1$. Với các phần tử của $T$, điều này đúng, nên $\varepsilon$ là một đồng cấu từ nhóm Weyl của $G$ vào $\{\pm1\}$. Nhóm Weyl của $H$ là hạt nhân của nó.
 
 Một phép đổi chỗ hai mặt phẳng tọa độ là tích của hai phép đổi chỗ các vectơ cơ sở, nên $\varepsilon = 1$. Phép đổi dấu một góc được thực hiện bởi một phép phản xạ của mặt phẳng của nó, nên $\varepsilon = -1$. Vậy hạt nhân gồm các hoán vị cùng với một số chẵn phép đổi dấu. Cấp của nó là $2^{n-1}n!$.
 :::
 
 ::: solution exr:mtor-trivial-weyl
-Cho $G_0$ là thành phần đơn vị của $G$. Nó là một nhóm Lie compact liên thông, và $T \subseteq G_0$ là một xuyến cực đại của nó. Nhóm Weyl của nó nằm trong $N(T)/T$, nên nó tầm thường. Theo phần 3 của @thm:mtor-weyl-roots, $G_0 = T$. Thành phần đơn vị là một nhóm con chuẩn tắc của $G$. Vậy $G = N(G_0) = N(T) = T$.
+Cho $G_0$ là thành phần đơn vị của $G$. Nó là một nhóm Lie compact liên thông, và $T \subseteq G_0$ là một xuyến tối đại của nó. Nhóm Weyl của nó nằm trong $N(T)/T$, nên nó tầm thường. Theo phần 3 của @thm:mtor-weyl-roots, $G_0 = T$. Thành phần đơn vị là một nhóm con chuẩn tắc của $G$. Vậy $G = N(G_0) = N(T) = T$.
 :::
 
 ::: solution exr:mtor-fixed-points
@@ -127,17 +127,17 @@ Trong $SO(5)$, chúng là các $R(\theta_1, \theta_2)$ với $\theta_j \in \{0, 
 :::
 
 ::: solution exr:mtor-full-rank
-Cho $T'$ là một xuyến cực đại của $H$. Nó là một xuyến trong $G$ có số chiều $\operatorname{rank} G$. Nó nằm trong một xuyến cực đại của $G$ có cùng số chiều, nên nó là một xuyến cực đại của $G$. Theo @cor:mtor-center, $Z(G) \subseteq T' \subseteq H$. Với $G = SU(2)$ và $H = \{I\}$, tâm $\{\pm I\}$ không nằm trong $H$.
+Cho $T'$ là một xuyến tối đại của $H$. Nó là một xuyến trong $G$ có số chiều $\operatorname{rank} G$. Nó nằm trong một xuyến tối đại của $G$ có cùng số chiều, nên nó là một xuyến tối đại của $G$. Theo @cor:mtor-center, $Z(G) \subseteq T' \subseteq H$. Với $G = SU(2)$ và $H = \{I\}$, tâm $\{\pm I\}$ không nằm trong $H$.
 :::
 
 ::: solution exr:mtor-hunt
-*Phần 1.* Cho $T = \exp\mathfrak{t}$ (@prop:mtor-maximal), và cho $H_0 \in \mathfrak{t}$ sao cho $\exp H_0$ là một phần tử sinh tôpô của $T$. Nếu $[H_0, Y] = 0$ thì $\operatorname{Ad}(\exp H_0)Y = Y$. Vậy $\operatorname{Ad}(s)Y = Y$ với mọi $s \in T$, và $Y$ giao hoán với $\mathfrak{t}$. Vì $\mathfrak{t}$ cực đại, $Y \in \mathfrak{t}$.
+*Phần 1.* Cho $T = \exp\mathfrak{t}$ (@prop:mtor-maximal), và cho $H_0 \in \mathfrak{t}$ sao cho $\exp H_0$ là một phần tử sinh tôpô của $T$. Nếu $[H_0, Y] = 0$ thì $\operatorname{Ad}(\exp H_0)Y = Y$. Vậy $\operatorname{Ad}(s)Y = Y$ với mọi $s \in T$, và $Y$ giao hoán với $\mathfrak{t}$. Vì $\mathfrak{t}$ tối đại, $Y \in \mathfrak{t}$.
 
 *Phần 2.* Dùng một tích vô hướng mà $\operatorname{Ad}(G)$ giữ nguyên. Quỹ đạo compact, nên có một điểm gần nhất $X'$. Mọi điểm của quỹ đạo có cùng độ dài, nên $\langle X', H_0 \rangle$ là giá trị lớn nhất của $\langle \cdot, H_0 \rangle$ trên quỹ đạo. Với $Y \in \mathfrak{g}$, hàm $s \mapsto \langle \operatorname{Ad}(\exp sY)X', H_0 \rangle$ có một cực đại tại $s = 0$. Vậy đạo hàm của nó tại đó là $0$:
 $$ 0 = \langle [Y, X'], H_0 \rangle = -\langle [X', Y], H_0 \rangle = \langle Y, [X', H_0] \rangle . $$
 Điều này đúng với mọi $Y$, nên $[X', H_0] = 0$. Theo phần 1, $X' \in \mathfrak{t}$.
 
-*Phần 3.* Cho $H'_0 \in \mathfrak{t}'$ như trong phần 1 với $\mathfrak{t}'$. Theo phần 2, một $g \in G$ nào đó có $\operatorname{Ad}(g)H'_0 \in \mathfrak{t}$. Vậy mỗi phần tử của $\mathfrak{t}$ giao hoán với $\operatorname{Ad}(g)H'_0$. Các phần tử giao hoán với nó tạo thành $\operatorname{Ad}(g)\mathfrak{t}'$. Do đó $\mathfrak{t} \subseteq \operatorname{Ad}(g)\mathfrak{t}'$. Không gian ở bên phải là abel và $\mathfrak{t}$ cực đại, nên chúng bằng nhau. Với $\exp$, ta được điều tương tự cho các xuyến cực đại.
+*Phần 3.* Cho $H'_0 \in \mathfrak{t}'$ như trong phần 1 với $\mathfrak{t}'$. Theo phần 2, một $g \in G$ nào đó có $\operatorname{Ad}(g)H'_0 \in \mathfrak{t}$. Vậy mỗi phần tử của $\mathfrak{t}$ giao hoán với $\operatorname{Ad}(g)H'_0$. Các phần tử giao hoán với nó tạo thành $\operatorname{Ad}(g)\mathfrak{t}'$. Do đó $\mathfrak{t} \subseteq \operatorname{Ad}(g)\mathfrak{t}'$. Không gian ở bên phải là abel và $\mathfrak{t}$ tối đại, nên chúng bằng nhau. Với $\exp$, ta được điều tương tự cho các xuyến tối đại.
 
 Chứng minh này không dùng bậc nào. Nó không chứng minh rằng mỗi phần tử của $G$ nằm trong một xuyến. Để có điều đó, ta còn cần biết rằng $\exp$ là toàn ánh.
 :::
@@ -159,7 +159,7 @@ Vậy mỗi phần tử của $T$ là một hoán tử. Một liên hợp của 
 :::
 
 ::: solution exr:mtor-maximal-rank
-Cho $H$ là một nhóm con như vậy. Một xuyến cực đại của $H$ là một xuyến cực đại của $G$, như trong @exr:mtor-full-rank. Sau một phép liên hợp, nó là xuyến $T$ của @ex:mtor-classical-tori. Đại số Lie phức hóa của $H$ chứa $\mathfrak{t}_{\mathbb{C}}$, và $\operatorname{Ad}(T)$ giữ nó bất biến. Vậy nó là tổng của $\mathfrak{t}_{\mathbb{C}}$ và của các $\mathfrak{g}_\alpha$ với $\alpha$ trong một tập $\Psi \subseteq \Phi$. Nó bất biến dưới $\sigma$, nên $\Psi = -\Psi$. Nếu $\alpha, \beta \in \Psi$ và $\alpha + \beta \in \Phi$ thì $\alpha + \beta \in \Psi$, vì $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] = \mathfrak{g}_{\alpha + \beta}$ (@prop:rtsp-string, @prop:mtor-roots-a9). Nhóm liên thông $H$ được xác định bởi đại số Lie của nó, và do đó bởi $\Psi$.
+Cho $H$ là một nhóm con như vậy. Một xuyến tối đại của $H$ là một xuyến tối đại của $G$, như trong @exr:mtor-full-rank. Sau một phép liên hợp, nó là xuyến $T$ của @ex:mtor-classical-tori. Đại số Lie phức hóa của $H$ chứa $\mathfrak{t}_{\mathbb{C}}$, và $\operatorname{Ad}(T)$ giữ nó bất biến. Vậy nó là tổng của $\mathfrak{t}_{\mathbb{C}}$ và của các $\mathfrak{g}_\alpha$ với $\alpha$ trong một tập $\Psi \subseteq \Phi$. Nó bất biến dưới $\sigma$, nên $\Psi = -\Psi$. Nếu $\alpha, \beta \in \Psi$ và $\alpha + \beta \in \Phi$ thì $\alpha + \beta \in \Psi$, vì $[\mathfrak{g}_\alpha, \mathfrak{g}_\beta] = \mathfrak{g}_{\alpha + \beta}$ (@prop:rtsp-string, @prop:mtor-roots-a9). Nhóm liên thông $H$ được xác định bởi đại số Lie của nó, và do đó bởi $\Psi$.
 
 *$SU(n)$.* Viết $j \sim k$ nếu $j = k$ hoặc $\theta_j - \theta_k \in \Psi$. Theo hai tính chất của $\Psi$, đây là một quan hệ tương đương. Sau một hoán vị các tọa độ, các lớp là các khoảng có độ dài $n_1, \dots, n_m$. Vậy đại số Lie của $H$ gồm các ma trận trong $\mathfrak{su}(n)$ với các khối có các cỡ này. Nhóm $S(U(n_1) \times \dots \times U(n_m))$ các ma trận khối với định thức $1$ có đại số Lie này. Nó liên thông, vì mỗi phần tử của nó liên hợp trong nó với một phần tử của $T$. Vậy $H$ là nhóm này. Với $m = 1$, nó là $SU(n)$, và với $m = n$, nó là $T$.
 
@@ -185,7 +185,7 @@ Cạnh thứ ba $\theta_1 = \pi$ không thuộc loại này. Ở đó $e^{\theta
 :::
 
 ::: solution exr:mtor-lean
-Cho $t = gsg^{-1}$, và cho $C$ là tâm hóa tử của $s$ trong $G$. Vì $P$ là abel và chứa $s$ và $t$, cả $P$ và $g^{-1}Pg$ nằm trong $C$. Chúng là các nhóm con Sylow của $G$, nên chúng là các nhóm con Sylow của $C$. Theo định lý Sylow trong $C$, có một $h \in C$ với $h(g^{-1}Pg)h^{-1} = P$. Đặt $n = gh^{-1}$. Khi đó $nPn^{-1} = P$ và $nsn^{-1} = gsg^{-1} = t$. Trong @prop:mtor-conjugate-in-t, các xuyến cực đại đóng vai trò của các nhóm con Sylow, và @thm:mtor-conjugacy đóng vai trò của định lý Sylow.
+Cho $t = gsg^{-1}$, và cho $C$ là tâm hóa tử của $s$ trong $G$. Vì $P$ là abel và chứa $s$ và $t$, cả $P$ và $g^{-1}Pg$ nằm trong $C$. Chúng là các nhóm con Sylow của $G$, nên chúng là các nhóm con Sylow của $C$. Theo định lý Sylow trong $C$, có một $h \in C$ với $h(g^{-1}Pg)h^{-1} = P$. Đặt $n = gh^{-1}$. Khi đó $nPn^{-1} = P$ và $nsn^{-1} = gsg^{-1} = t$. Trong @prop:mtor-conjugate-in-t, các xuyến tối đại đóng vai trò của các nhóm con Sylow, và @thm:mtor-conjugacy đóng vai trò của định lý Sylow.
 
 Mathlib có kết quả này dưới dạng một bổ đề, với $g^{-1}sg$ thay cho $gsg^{-1}$.
 

@@ -4,7 +4,7 @@ title: The second derivative test
 
 The test of N1 says that $f'(c) = 0$ and $f''(c) > 0$ give a strict local minimum (@thm:second-derivative-test). In several variables the Hessian matrix takes the place of $f''(c)$, and its kind from @sec:ext-quadratic takes the place of the sign.
 
-::: theorem thm:second-derivative-test-rn (The second derivative test in $\mathbb{R}^n$)
+::: theorem thm:second-derivative-test-rn (The second derivative test in $\mathbb{R}^n$) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 Let $U \subseteq \mathbb{R}^n$ be open, let $f \colon U \to \mathbb{R}$ be of class $C^2$, and let $\mathbf{a} \in U$ be a critical point of $f$. Put $H = H_f(\mathbf{a})$.
 
 1. If $H$ is positive definite, then $f$ has a strict local minimum at $\mathbf{a}$.
@@ -30,7 +30,7 @@ The theorem says nothing when $H$ is semidefinite and not definite. Then some ei
 
 In two variables, @prop:ext-two-by-two-forms turns the theorem into a test with one number, the determinant of the Hessian matrix.
 
-::: proposition prop:two-by-two-test (The second derivative test in two variables)
+::: proposition prop:two-by-two-test (The second derivative test in two variables) {lean="none: the proof needs Taylor's formula of order two in R^n, which this library has not stated yet"}
 Let $U \subseteq \mathbb{R}^2$ be open, let $f \colon U \to \mathbb{R}$ be of class $C^2$, and let $\mathbf{a} \in U$ be a critical point of $f$. Put
 $$ D = f_{xx}(\mathbf{a}) \, f_{yy}(\mathbf{a}) - f_{xy}(\mathbf{a})^2 . $$
 

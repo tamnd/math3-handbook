@@ -1,5 +1,5 @@
 ---
-title: "Các xuyến cực đại và nhóm Weyl"
+title: "Các xuyến tối đại và nhóm Weyl"
 source: content/G12-lie-groups/08-maximal-tori/index.md
 source_hash: "6774494f"
 translator: agent
@@ -14,7 +14,7 @@ Phép dịch vòng $Q$ của các tọa độ của $\mathbb{R}^5$. Các vectơ 
 
 Mỗi phép quay của $\mathbb{R}^5$ có dạng như vậy. Vậy hai góc đủ để mô tả nó, sai khác cách chọn các trục. Các phép quay với các mặt phẳng đã cố định tạo thành một xuyến $T$ có số chiều $2$ trong nhóm $SO(5)$ có số chiều $10$. Mỗi phần tử của $SO(5)$ liên hợp với một phần tử của $T$. Và hai phần tử của $T$ liên hợp với nhau khi và chỉ khi một nhóm hữu hạn gồm tám phép đối xứng đưa phần tử này đến phần tử kia.
 
-Chương này chứng minh điều tương tự cho mọi nhóm compact liên thông. Mục 8.2 định nghĩa các xuyến cực đại, và Mục 8.3 định nghĩa nhóm hữu hạn $W$ tác động trên một xuyến như vậy. Mục 8.4 chứng minh rằng các liên hợp của một xuyến cực đại lấp đầy nhóm. Chứng minh đếm số lần một ánh xạ phủ $G$. Sau đó ta tìm các tâm hóa tử và các lớp liên hợp. Các Mục 8.6 và 8.7 đưa vào các nghiệm của A9, và chứng minh rằng $W$ là nhóm sinh bởi các phép phản xạ qua các gương của các nghiệm. Mục 8.8 tính tất cả các đối tượng này cho các nhóm cổ điển, và Mục 8.9 để máy tính tìm xuyến.
+Chương này chứng minh điều tương tự cho mọi nhóm compact liên thông. Mục 8.2 định nghĩa các xuyến tối đại, và Mục 8.3 định nghĩa nhóm hữu hạn $W$ tác động trên một xuyến như vậy. Mục 8.4 chứng minh rằng các liên hợp của một xuyến tối đại lấp đầy nhóm. Chứng minh đếm số lần một ánh xạ phủ $G$. Sau đó ta tìm các tâm hóa tử và các lớp liên hợp. Các Mục 8.6 và 8.7 đưa vào các nghiệm của A9, và chứng minh rằng $W$ là nhóm sinh bởi các phép phản xạ qua các gương của các nghiệm. Mục 8.8 tính tất cả các đối tượng này cho các nhóm cổ điển, và Mục 8.9 để máy tính tìm xuyến.
 
 Chương 9 viết tích phân trên $G$ thành một tích phân trên $T$, và từ đó tìm mọi đặc trưng bất khả quy.
 
@@ -24,10 +24,10 @@ Sau chương này, bạn có thể:
 
 - tìm các mặt phẳng và các góc của một phép quay;
 - quyết định xem một phần tử của một xuyến có sinh ra một nhóm con trù mật hay không;
-- tính nhóm Weyl của một xuyến cực đại, với các nhóm cổ điển thì tính bằng tay;
+- tính nhóm Weyl của một xuyến tối đại, với các nhóm cổ điển thì tính bằng tay;
 - nói khi nào hai phần tử của một nhóm compact liên thông liên hợp với nhau;
 - đọc các nghiệm, các đối nghiệm và tâm của một nhóm compact từ xuyến của nó;
-- tìm một xuyến cực đại và các nghiệm bằng máy tính.
+- tìm một xuyến tối đại và các nghiệm bằng máy tính.
 
 ## Kiến thức cần có
 

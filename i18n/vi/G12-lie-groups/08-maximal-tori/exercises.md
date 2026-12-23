@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:mtor-so4 {level=1}
-Hãy nêu một xuyến cực đại $T$ của $SO(4)$, và với mỗi phần tử của nhóm Weyl của nó, hãy nêu một ma trận trong $N(T)$.
+Hãy nêu một xuyến tối đại $T$ của $SO(4)$, và với mỗi phần tử của nhóm Weyl của nó, hãy nêu một ma trận trong $N(T)$.
 :::
 
 ::: exercise exr:mtor-seven-cycle {level=1}
@@ -31,7 +31,7 @@ Cho $G$ là một nhóm Lie compact liên thông và $k \ge 1$. Chứng minh r�
 :::
 
 ::: exercise exr:mtor-abelian-so3 {level=2}
-Tìm mọi nhóm con abel cực đại của $SO(3)$. Chúng không nhất thiết liên thông.
+Tìm mọi nhóm con abel tối đại của $SO(3)$. Chúng không nhất thiết liên thông.
 :::
 
 ::: exercise exr:mtor-weyl-even {level=2}
@@ -39,7 +39,7 @@ Nhúng $SO(2n)$ vào $SO(2n + 1)$ thành nhóm giữ cố định vectơ cơ s�
 :::
 
 ::: exercise exr:mtor-trivial-weyl {level=2}
-Cho $G$ là một nhóm Lie compact với một xuyến cực đại $T$ sao cho $N(T) = T$. Ta không giả sử rằng $G$ liên thông. Chứng minh rằng $G = T$.
+Cho $G$ là một nhóm Lie compact với một xuyến tối đại $T$ sao cho $N(T) = T$. Ta không giả sử rằng $G$ liên thông. Chứng minh rằng $G = T$.
 :::
 
 ::: exercise exr:mtor-fixed-points {level=2}
@@ -55,7 +55,7 @@ Cho $H$ là một nhóm con đóng liên thông của một nhóm Lie compact li
 :::
 
 ::: exercise exr:mtor-hunt {level=3}
-Cho $\mathfrak{t}$ và $\mathfrak{t}'$ là các đại số con abel cực đại của đại số Lie của một nhóm Lie compact $G$.
+Cho $\mathfrak{t}$ và $\mathfrak{t}'$ là các đại số con abel tối đại của đại số Lie của một nhóm Lie compact $G$.
 
 1. Chứng minh rằng một $H_0 \in \mathfrak{t}$ nào đó chỉ giao hoán với các phần tử của $\mathfrak{t}$.
 2. Cho $X \in \mathfrak{g}$, và cho $X'$ là một điểm của quỹ đạo $\operatorname{Ad}(G)X$ gần $H_0$ nhất. Chứng minh rằng $X' \in \mathfrak{t}$.

@@ -53,24 +53,24 @@ Với phép dịch vòng của @ex:mtor-shift, chương trình trả về $144^\
 
 Với $U \in SU(n)$, một cơ sở trực chuẩn gồm các vectơ riêng cho các góc, nhưng các góc này chỉ được xác định sai khác các bội của $2\pi$ và thứ tự. Lớp của $U$ là một điểm của đơn hình $\theta_1 \ge \dots \ge \theta_n \ge \theta_1 - 2\pi$ với tổng $0$. Đây là @ex:mtor-su3-triangle với $n$ thay cho $3$. Để tìm điểm này, chuyển mọi góc vào $[0, 2\pi)$ và sắp xếp chúng. Tổng của chúng là $2\pi k$ với một số nguyên $k$, vì $\det U = 1$. Sau đó bớt $2\pi$ ở mỗi góc trong $k$ góc lớn nhất và sắp xếp lại. Hàm `Alcove` trong cùng tệp làm việc này.
 
-## Một xuyến cực đại của một đại số Lie
+## Một xuyến tối đại của một đại số Lie
 
-Bây giờ giả sử $G$ chỉ được cho bởi một cơ sở của đại số Lie của nó. Theo @prop:mtor-maximal, mỗi $X \in \mathfrak{g}$ nằm trong một đại số con abel cực đại $\mathfrak{t}$. Theo @eq:mtor-root-spaces, không gian null của $\operatorname{ad} X$ là $\mathfrak{t}$ nếu không nghiệm nào bằng $0$ tại $X$. Gần như mọi phần tử đều có tính chất này.
+Bây giờ giả sử $G$ chỉ được cho bởi một cơ sở của đại số Lie của nó. Theo @prop:mtor-maximal, mỗi $X \in \mathfrak{g}$ nằm trong một đại số con abel tối đại $\mathfrak{t}$. Theo @eq:mtor-root-spaces, không gian null của $\operatorname{ad} X$ là $\mathfrak{t}$ nếu không nghiệm nào bằng $0$ tại $X$. Gần như mọi phần tử đều có tính chất này.
 
 ::: proposition prop:mtor-random (Một phần tử ngẫu nhiên tìm ra xuyến)
-Cho $G$ là một nhóm Lie compact liên thông. Với mọi $X \in \mathfrak{g}$ ở ngoài một tập có độ đo $0$, các điều sau đúng. Không gian null $\mathfrak{t}$ của $\operatorname{ad} X$ là một đại số con abel cực đại, và các nghiệm đối với $\mathfrak{t}$ thỏa mãn $\alpha(X) \ne 0$, và $\alpha(X) \ne \pm\beta(X)$ với $\beta \ne \pm\alpha$.
+Cho $G$ là một nhóm Lie compact liên thông. Với mọi $X \in \mathfrak{g}$ ở ngoài một tập có độ đo $0$, các điều sau đúng. Không gian null $\mathfrak{t}$ của $\operatorname{ad} X$ là một đại số con abel tối đại, và các nghiệm đối với $\mathfrak{t}$ thỏa mãn $\alpha(X) \ne 0$, và $\alpha(X) \ne \pm\beta(X)$ với $\beta \ne \pm\alpha$.
 :::
 
 ::: proof
-Cố định một xuyến cực đại $T_0$ với đại số Lie $\mathfrak{t}_0$. Theo @thm:mtor-conjugacy và @prop:mtor-maximal, mỗi $X$ là $\operatorname{Ad}(g)H$ với $H \in \mathfrak{t}_0$, và khẳng định đúng cho $X$ khi và chỉ khi nó đúng cho $H$. Với $H$, nó chỉ sai trên các siêu phẳng của $\mathfrak{t}_0$ nơi một $\alpha$, $\alpha - \beta$ hoặc $\alpha + \beta$ nào đó bằng $0$. Các hàm tuyến tính này khác $0$, nên có hữu hạn siêu phẳng $A$ có số chiều $\dim T_0 - 1$. Các $X$ xấu nằm trong các ảnh của các ánh xạ trơn $G/T_0 \times A \to \mathfrak{g}$, $(gT_0, H) \mapsto \operatorname{Ad}(g)H$. Không gian ở bên trái có số chiều $\dim G - 1$, nên các ảnh có độ đo $0$ (@prop:pou-mini-sard).
+Cố định một xuyến tối đại $T_0$ với đại số Lie $\mathfrak{t}_0$. Theo @thm:mtor-conjugacy và @prop:mtor-maximal, mỗi $X$ là $\operatorname{Ad}(g)H$ với $H \in \mathfrak{t}_0$, và khẳng định đúng cho $X$ khi và chỉ khi nó đúng cho $H$. Với $H$, nó chỉ sai trên các siêu phẳng của $\mathfrak{t}_0$ nơi một $\alpha$, $\alpha - \beta$ hoặc $\alpha + \beta$ nào đó bằng $0$. Các hàm tuyến tính này khác $0$, nên có hữu hạn siêu phẳng $A$ có số chiều $\dim T_0 - 1$. Các $X$ xấu nằm trong các ảnh của các ánh xạ trơn $G/T_0 \times A \to \mathfrak{g}$, $(gT_0, H) \mapsto \operatorname{Ad}(g)H$. Không gian ở bên trái có số chiều $\dim G - 1$, nên các ảnh có độ đo $0$ (@prop:pou-mini-sard).
 :::
 
 Chọn một tích vô hướng trên $\mathfrak{g}$ mà $\operatorname{Ad}(G)$ giữ nguyên. Khi đó $\operatorname{ad} X$ phản đối xứng, và $(\operatorname{ad} X)^2$ đối xứng. Với $X$ như trong @prop:mtor-random, các không gian riêng của $(\operatorname{ad} X)^2$ là $\mathfrak{t}$ và một mặt phẳng cho mỗi cặp $\pm\alpha$. Nếu $y, z$ là một cơ sở trực chuẩn của mặt phẳng này thì với $H \in \mathfrak{t}$
 $$ [H, y] = a(H)z , \qquad [H, z] = -a(H)y , \qquad [H, y - iz] = ia(H)(y - iz) . $$ {#eq:mtor-real-plane}
 Vậy $y - iz$ sinh ra không gian nghiệm của nghiệm $\alpha$ với $\alpha(H) = ia(H)$, và $\alpha(-iH) = a(H)$.
 
-::: algorithm alg:mtor-maximal-torus (Một xuyến cực đại và các nghiệm của nó)
-Đầu vào: một cơ sở trực chuẩn của $\mathfrak{g}$ với một tích vô hướng bất biến. Đầu ra: một cơ sở trực chuẩn $H_1, \dots, H_r$ của một đại số con abel cực đại $\mathfrak{t}$, và các số $\alpha(-iH_j)$ với mọi nghiệm.
+::: algorithm alg:mtor-maximal-torus (Một xuyến tối đại và các nghiệm của nó)
+Đầu vào: một cơ sở trực chuẩn của $\mathfrak{g}$ với một tích vô hướng bất biến. Đầu ra: một cơ sở trực chuẩn $H_1, \dots, H_r$ của một đại số con abel tối đại $\mathfrak{t}$, và các số $\alpha(-iH_j)$ với mọi nghiệm.
 
 1. Chọn các tọa độ của $X$ là các số ngẫu nhiên độc lập có phân phối chuẩn. Tính ma trận $A$ của $\operatorname{ad} X$ và các vectơ riêng của $A^2$.
 2. Các vectơ riêng với trị riêng $0$ là cơ sở $H_1, \dots, H_r$ của $\mathfrak{t}$.
