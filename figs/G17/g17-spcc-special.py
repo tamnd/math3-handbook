@@ -15,7 +15,7 @@ STAIRS = [(0, 0), (1, 0), (1, 1), (2, 1), (2, 2), (3, 2)]
 ACROSS, UP = (1, 3, 5, 1), (2, 4, 6)                 # the horizontal edge of a column, the upright edge of a row
 SQUARES = [(ACROSS[x], UP[y]) for x, y in STAIRS]
 assert SQUARES == [(1, 2), (3, 2), (3, 4), (5, 4), (5, 6), (1, 6)]
-COLOR = {1: "series1", 2: "series2", 3: "series3", 4: "series4", 5: "series5", 6: "accent"}
+COLOR = {1: "series1", 2: "series2", 3: "series3", 4: "series4", 5: "series5", 6: "ink"}
 W = 1.15                                             # the width of a square, its height is 1
 
 

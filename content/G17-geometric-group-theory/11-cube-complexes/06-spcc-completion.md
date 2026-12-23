@@ -2,7 +2,7 @@
 title: Finite covers by completion
 ---
 
-A finite complex with a local isometry to $S_\Gamma$ is a cover with some parts missing. We add the missing edges without new vertices. This gives finite quotients of $A_\Gamma$ that are made for a given element.
+A finite complex with a local isometry to $S_\Gamma$ is a cover with some parts missing. We add the missing edges without new vertices. This gives finite quotients of $A_\Gamma$ that are made for a given element. An example is in @fig:spcc-completion.
 
 ::: definition def:spcc-separable (Separable subgroup)
 A subgroup $H$ of a group $G$ is a **separable subgroup** if for each $g \in G \setminus H$ there is a subgroup $K$ of finite index in $G$ with $H \leq K$ and $g \notin K$.
@@ -46,7 +46,7 @@ The full image on links was used in the step on squares. Without it the closed a
 To separate $g$ from $H$ we need a complex that contains a path for $g$. We add edges one after another.
 
 ::: lemma lem:spcc-attach (Adding an edge)
-Let $\varphi \colon X \to S_\Gamma$ be a local isometry with $X$ compact, let $q$ be a vertex of $X$ and $z$ a letter, and suppose that no edge with the letter $z$ starts in $q$. Then $X$ is a subcomplex of a compact cube complex $X'$ with a local isometry to $S_\Gamma$ that extends $\varphi$, such that an edge with the letter $z$ starts in $q$, and $X$ is a deformation retract of $X'$.
+Let $\varphi \colon X \to S_\Gamma$ be a local isometry with $X$ compact. Let $q$ be a vertex of $X$ and $z$ a letter such that no edge with the letter $z$ starts in $q$. Then $X$ is a subcomplex of a compact cube complex $X'$ with a local isometry to $S_\Gamma$ that extends $\varphi$. In $X'$ an edge with the letter $z$ starts in $q$, and $X$ is a deformation retract of $X'$.
 :::
 
 ::: proof

@@ -14,7 +14,7 @@ A nonpositively curved cube complex $X$ is a **special cube complex** if it has 
 1. No hyperplane crosses itself.
 2. Each hyperplane has two sides.
 3. No hyperplane osculates itself directly: two different parallel oriented edges never start in the same vertex.
-4. No two hyperplanes cross and osculate: if $H$ and $K$ cross, and $e$, $f$ are oriented edges dual to $H$ and $K$ that start in the same vertex $x$, then $e$ and $f$ are joined in the link of $x$, that is, they are sides of a square with a corner at $x$.
+4. No two hyperplanes cross and osculate. Let $H$ and $K$ cross, and let $e$, $f$ be oriented edges dual to $H$ and $K$ that start in the same vertex $x$. Then $e$ and $f$ are joined in the link of $x$. So they are sides of a square with a corner at $x$.
 :::
 
 This is [@haglundwise2008, Definition 3.2], where the name is A-special. An edge of $H$ may end where a parallel edge starts. This is an *indirect* self-osculation, and it is allowed.

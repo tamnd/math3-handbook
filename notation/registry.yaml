@@ -209,6 +209,9 @@ symbols:
     meaning: A and B are row-equivalent
     concept: row-equivalent
     volume: A1
+    local:
+      - scope: G17/11-cube-complexes
+        meaning: 'swaps of neighbouring letters that commute lead from the word w to the word w'', as w \sim w'''
   - latex: '\operatorname{rref}(.)'
     meaning: the reduced echelon form of a matrix
     concept: reduced-echelon-form
@@ -1001,6 +1004,8 @@ symbols:
     concept: singular-value
     volume: A1
     local:
+      - scope: G17/11-cube-complexes
+        meaning: 'the partial map on the vertices of a cube complex along the edges with the letter x, as \sigma_x'
       - scope: F6/10-monoidal-closed
         meaning: 'the braiding of a braided monoidal category, from $A \otimes B$ to $B \otimes A$'
       - scope: S22
@@ -7068,6 +7073,8 @@ symbols:
     concept: translation
     volume: G2
     local:
+      - scope: G17/11-cube-complexes
+        meaning: 'the permutation of the vertices of a cube complex that closes the arrows of the letter v, as \tau_v'
       - scope: C1/10-one-step-methods
         meaning: the local truncation error of a one-step method at step n
       - scope: C1/11-multistep-methods
@@ -14838,6 +14845,9 @@ symbols:
     meaning: the linking number of two disjoint oriented manifolds K and L in the space of the dimension dim K + dim L + 1
     concept: linking-number
     volume: G9
+    local:
+      - scope: G17/11-cube-complexes
+        meaning: the link of a vertex x of a cube complex, as \operatorname{lk}(x)
   - latex: '\eta_S'
     meaning: a dual form of a submanifold S, a closed form near S whose integral across S is 1
     concept: poincare-dual-form
@@ -15017,6 +15027,22 @@ symbols:
     volume: G17
   - latex: 'E^n'
     meaning: 'the space \mathbb{R}^n with the usual distance, as a metric space'
+    volume: G17
+  # G17 Geometric Group Theory, Chapter 11
+  - latex: '\bar e'
+    meaning: 'the oriented edge e of a cube complex with the other direction'
+    volume: G17
+  - latex: 'A_\Gamma'
+    meaning: 'the right-angled Artin group of a finite graph \Gamma'
+    concept: right-angled-artin-group
+    volume: G17
+  - latex: 'S_\Gamma'
+    meaning: 'the Salvetti complex of a finite graph \Gamma'
+    concept: salvetti-complex
+    volume: G17
+  - latex: 'X_\Gamma'
+    meaning: 'the universal cover of the Salvetti complex of a finite graph \Gamma'
+    concept: salvetti-complex
     volume: G17
   # D7 Extremal Combinatorics, Chapter 3
   - latex: '\mathbb{F}_p[\sqrt d]'

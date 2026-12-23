@@ -92,17 +92,17 @@ def pathologies(a, b, c, d):
         panel.path(box, width=1.1, closed=True, fill=grey)
     for i, n in ((0, 1), (1, 1), (2, 2), (3, 2)):
         arrows(a, box[i], box[(i + 1) % 4], n)
-    a.path([(0, -k), (0, k)], color="accent", width=1.8)
-    a.path([(-k, 0), (k, 0)], color="accent", width=1.8)
+    a.path([(0, -k), (0, k)], color="series1", width=1.8)
+    a.path([(-k, 0), (k, 0)], color="series1", width=1.8)
     arrows(b, box[1], box[2], 1)
     arrows(b, box[3], box[0], 1)
-    b.path([(-k, 0), (k, 0)], color="accent", width=1.8)
+    b.path([(-k, 0), (k, 0)], color="series1", width=1.8)
     # the strip: the squares P Q X W, Q R Y X, R P Z Y
     p, q, r = (0, -0.42), (-0.4, 0.27), (0.4, 0.27)
     w, x, y, z = (-0.55, -1.2), (-1.1, 0.95), (1.1, 0.95), (0.55, -1.2)
     for s in ((p, q, x, w), (q, r, y, x), (r, p, z, y)):
         c.path(list(s), width=1.1, closed=True, fill=grey)
-    c.path([mid(p, w), mid(q, x), mid(r, y), mid(p, z)], color="accent", width=1.8)
+    c.path([mid(p, w), mid(q, x), mid(r, y), mid(p, z)], color="series1", width=1.8)
     for e in ((p, w), (q, x), (r, y), (p, z)):
         c.path([mid(*e, 0.55), mid(*e, 0.88)], width=1.1, arrow="->")
     c.point(p, r=3)

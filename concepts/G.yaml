@@ -11997,3 +11997,84 @@
   home: G17/09-cat-zero-spaces/08-catz-groups
   prerequisites: [cat-zero-space, geometric-action]
   mathlib: none
+# G17 Geometric Group Theory, Chapter 11: Cube complexes and right-angled Artin groups.
+- id: cube-complex
+  term:
+    en: cube complex
+    vi: phức lập phương
+  forms:
+    en: [cube complexes]
+    vi: [các phức lập phương]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [cw-complex]
+  mathlib: none
+- id: flag-complex
+  term:
+    en: flag complex
+    vi: phức cờ
+  forms:
+    en: [flag complexes]
+    vi: [các phức cờ]
+  home: G17/11-cube-complexes/02-spcc-cubes
+  prerequisites: [simplicial-complex]
+  mathlib: none
+- id: hyperplane-cube-complex
+  term:
+    en: hyperplane of a cube complex
+    vi: siêu phẳng của một phức lập phương
+  forms:
+    en: [hyperplanes of a cube complex]
+    vi: [các siêu phẳng của một phức lập phương]
+  home: G17/11-cube-complexes/03-spcc-hyperplanes
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: right-angled-artin-group
+  term:
+    en: right-angled Artin group
+    vi: nhóm Artin vuông góc
+  forms:
+    en: [right-angled Artin groups]
+    vi: [các nhóm Artin vuông góc]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [group-presentation]
+  mathlib: none
+- id: salvetti-complex
+  term:
+    en: Salvetti complex
+    vi: phức Salvetti
+  forms:
+    en: [Salvetti complexes]
+    vi: [các phức Salvetti]
+  home: G17/11-cube-complexes/04-spcc-raag
+  prerequisites: [cube-complex, right-angled-artin-group]
+  mathlib: none
+- id: special-cube-complex
+  term:
+    en: special cube complex
+    vi: phức lập phương đặc biệt
+  forms:
+    en: [special cube complexes]
+    vi: [các phức lập phương đặc biệt]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [hyperplane-cube-complex]
+  mathlib: none
+- id: local-isometry-cube-complex
+  term:
+    en: local isometry of cube complexes
+    vi: phép đẳng cự địa phương giữa các phức lập phương
+  forms:
+    en: [local isometries of cube complexes]
+    vi: [các phép đẳng cự địa phương giữa các phức lập phương]
+  home: G17/11-cube-complexes/05-spcc-special
+  prerequisites: [cube-complex]
+  mathlib: none
+- id: separable-subgroup
+  term:
+    en: separable subgroup
+    vi: nhóm con tách được
+  forms:
+    en: [separable subgroups]
+    vi: [các nhóm con tách được]
+  home: G17/11-cube-complexes/06-spcc-completion
+  prerequisites: [group-index]
+  mathlib: none

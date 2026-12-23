@@ -7,7 +7,7 @@ In a cube each edge has parallel edges. We follow them from cube to cube.
 Two oriented edges are *opposite* in a square if they are opposite sides with the same direction. Two oriented edges $e$ and $e'$ of $X$ are *parallel* if there is a sequence $e = e_0, e_1, \dots, e_k = e'$ in which $e_{i-1}$ and $e_i$ are opposite in a square of $X$. A *midcube* of $[0, 1]^n$ is the set of the points with $x_i = \frac12$ for one $i$. It is a cube of dimension $n - 1$, and it meets the edges in direction $i$ at their midpoints.
 
 ::: definition def:spcc-hyperplane (Hyperplane)
-Let $e$ be an edge of a cube complex $X$. The **hyperplane** dual to $e$ is the union of all midcubes of cubes of $X$ that meet an edge parallel to $e$ or to $\bar e$. Two hyperplanes $H \neq K$ *cross* if some square has one side dual to $H$ and the next side dual to $K$. A hyperplane *crosses itself* if some square has two consecutive sides dual to it. A hyperplane *has two sides* if no oriented edge dual to it is parallel to its reverse.
+Let $e$ be an edge of $X$. The **hyperplane of a cube complex** $X$ that is *dual* to $e$ is the union of all midcubes of cubes of $X$ that meet an edge parallel to $e$ or to $\bar e$. Two hyperplanes $H \neq K$ *cross* if some square has one side dual to $H$ and the next side dual to $K$. A hyperplane *crosses itself* if some square has two consecutive sides dual to it. A hyperplane *has two sides* if no oriented edge dual to it is parallel to its reverse.
 :::
 
 Any two directions of a cube span a square, so the squares see all crossings. A hyperplane is again glued from cubes. An edge path *crosses* $H$ each time it runs through an edge dual to $H$.

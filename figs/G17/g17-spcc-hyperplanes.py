@@ -75,7 +75,7 @@ def hyperplanes(c):
     c.view(-3.35, 2.35, -1.75, 1.75)
     for s in SQUARES:
         c.path(list(s), color="muted", width=0.7, closed=True, fill=tint("muted", 0.9))
-    colors = ["series1", "series2", "series3", "series4", "series5", "accent"]
+    colors = ["series1", "series2", "series3", "series4", "series5", "series3", "series2", "series1"]
     order = {}
     for s in SQUARES:
         centre = (sum(p[0] for p in s) / 4, sum(p[1] for p in s) / 4)
@@ -83,11 +83,11 @@ def hyperplanes(c):
             one, two = frozenset((s[t], s[t + 1])), frozenset((s[t + 2], s[(t + 3) % 4]))
             assert WALL[one] == WALL[two]
             k = order.setdefault(WALL[one], len(order))
-            c.path([mid(one), centre, mid(two)], color=colors[min(k, 5)], width=1.5)
+            c.path([mid(one), centre, mid(two)], color=colors[k], width=1.5, dash="solid" if k < 5 else "dotted")
     c.path(THICK, color="ink", width=2.4)
     shift = [(p[0], p[1] + (0.09 if i >= len(DASHED) - 2 else 0)) for i, p in enumerate(DASHED)]
     c.path(shift, color="ink", width=1.6, dash="dashed")
-    c.path([(mid((Y, END))[0], mid((Y, END))[1] - 0.17), (mid((Y, END))[0], mid((Y, END))[1] + 0.25)], color="accent",
-           width=1.5)
+    c.path([(mid((Y, END))[0], mid((Y, END))[1] - 0.17), (mid((Y, END))[0], mid((Y, END))[1] + 0.25)], color="series1",
+           width=1.5, dash="dotted")
     c.point(THICK[0], "x", pos="right", r=2.4)
     c.point(END, "y", pos="left", r=2.4)

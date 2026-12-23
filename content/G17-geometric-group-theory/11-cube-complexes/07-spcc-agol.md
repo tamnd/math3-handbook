@@ -2,7 +2,7 @@
 title: From hyperbolic groups to 3-manifolds
 ---
 
-How large is the class of groups that are virtually subgroups of a right-angled Artin group? In this section we state theorems without proof. Together they answer questions on $3$-manifolds that had been open for decades. A closed manifold is compact without boundary, and it is *hyperbolic* if it is a quotient $\mathbb{H}^3/G$ by a group $G$ of isometries that acts freely and properly. Then $G = \pi_1(M)$ acts geometrically on $\mathbb{H}^3$ (@cor:qiso-universal-cover). Each triangle of $\mathbb{H}^3$ lies in a plane $\mathbb{H}^2$, so its triangles are as slim as those of $\mathbb{H}^2$, and $G$ is a hyperbolic group.
+How large is the class of groups that are virtually subgroups of a right-angled Artin group? In this section we state theorems without proof (@fig:spcc-chain). Together they answer questions on $3$-manifolds that had been open for decades. A closed manifold is compact without boundary, and it is *hyperbolic* if it is a quotient $\mathbb{H}^3/G$ by a group $G$ of isometries that acts freely and properly. Then $G = \pi_1(M)$ acts geometrically on $\mathbb{H}^3$ (@cor:qiso-universal-cover). Each triangle of $\mathbb{H}^3$ lies in a plane $\mathbb{H}^2$, so its triangles are as slim as those of $\mathbb{H}^2$, and $G$ is a hyperbolic group.
 
 ::: figure fig:spcc-chain {fig=g17-spcc-chain width=1.0}
 The chain of theorems of this section. Each box is a property of the group or of the manifold, and each arrow is a theorem.
