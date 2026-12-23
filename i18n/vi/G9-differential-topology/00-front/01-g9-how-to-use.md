@@ -10,7 +10,7 @@ Hãy vẽ hai đường cong kín trong mặt phẳng, chỉ cắt nhau dưới 
 
 Bây giờ hãy đặt mặt xuyến đứng trên bàn như một bánh xe, và để nước dâng lên quanh nó. Phần nằm dưới nước lúc đầu là một đĩa, rồi là một hình vành khăn, rồi là một mặt xuyến có một lỗ thủng, và cuối cùng là cả mặt xuyến. Hình dạng của nó chỉ thay đổi bốn lần, khi nước đi qua bốn điểm mà tại đó mặt phẳng tiếp xúc nằm ngang. Như vậy một hàm trên một đa tạp cho bạn biết cách dựng đa tạp đó từ các mảnh đơn giản, mỗi mảnh ứng với một điểm tới hạn.
 
-Cuốn sách này nối hai ý tưởng đó lại. Nó cắt một đa tạp thành các mảnh bằng một hàm, và đếm xem các mảnh gặp nhau thế nào. Khi các con số cho phép, hai mảnh triệt tiêu nhau và cả hai có thể bỏ đi. Cột mốc là một định lý của Smale vào khoảng năm 1960. Một đa tạp trơn đóng có số chiều từ 6 trở lên và có kiểu đồng luân của một mặt cầu thì đồng phôi với mặt cầu. @fig:g9-chapter-graph cho thấy mười một chương của cuốn sách và năm cách đọc chúng.
+Cuốn sách này nối hai ý tưởng đó lại. Nó cắt một đa tạp thành các mảnh bằng một hàm, và đếm xem các mảnh gặp nhau thế nào. Khi các con số cho phép, hai mảnh khử nhau và cả hai có thể bỏ đi. Cột mốc là một định lý của Smale vào khoảng năm 1960. Một đa tạp trơn đóng có số chiều từ 6 trở lên và có kiểu đồng luân của một mặt cầu thì đồng phôi với mặt cầu. @fig:g9-chapter-graph cho thấy mười một chương của cuốn sách và năm cách đọc chúng.
 
 ::: figure fig:g9-chapter-graph {fig=g9-front-chapter-graph width=0.95}
 Mười một chương của cuốn sách này, với tên gọi ngắn, trong các dải cho bốn phần. Ở mỗi cột, một hàng có một ô vuông cho mỗi mục của chương, theo thứ tự từ trái sang phải. Một ô được tô là một mục của lộ trình đọc mà cột nêu tên, và một ô trống là một mục mà lộ trình bỏ qua. Không mục nào dùng một mục đứng sau nó, nên hãy đọc mọi lộ trình từ trên xuống dưới.
@@ -22,7 +22,7 @@ G4 Đa tạp đã cho bạn các đối tượng của môn học này, và G5 T
 
 Công cụ thứ nhất là vị trí tổng quát. Hai đường cong trong không gian hầu như không bao giờ gặp nhau, và hai đường cong trong mặt phẳng hầu như không bao giờ chạm nhau mà không cắt nhau. Định lý Sard biến các từ “hầu như không bao giờ” thành một chứng minh. Công cụ thứ hai là phép đếm các giao điểm, modulo 2 hoặc có dấu. Công cụ thứ ba là một hàm có các điểm tới hạn đơn giản, mà Marston Morse nghiên cứu từ năm 1925.
 
-Câu trả lời cũng chứa một điều bất ngờ. Năm 1956 John Milnor tìm ra các đa tạp đồng phôi với mặt cầu 7 chiều mà không vi phôi với nó. Vì vậy từ “đồng phôi” trong cột mốc không thể đổi thành “vi phôi”. Chương cuối có một điều bất ngờ khác: có thể lộn một mặt cầu trong không gian từ trong ra ngoài mà không tạo nếp gấp, nếu cho phép nó đi xuyên qua chính nó.
+Câu trả lời cũng chứa một điều bất ngờ. Năm 1956 John Milnor tìm ra các đa tạp đồng phôi với mặt cầu 7 chiều mà không vi phôi với nó. Vì vậy từ “đồng phôi” trong cột mốc không thể đổi thành “vi phôi”. Chương cuối có một điều bất ngờ khác: có thể lộn một mặt trong của một mặt cầu trong không gian ra ngoài mà không tạo nếp gãy, nếu cho phép nó đi xuyên qua chính nó.
 
 Khi học xong cuốn sách, bạn có thể:
 
@@ -32,11 +32,11 @@ Khi học xong cuốn sách, bạn có thể:
 - chứng minh định lý Poincaré và Hopf về các không điểm của trường vectơ trong mọi số chiều;
 - mang một phép đẳng luân ra đa tạp bao quanh, và dán các đa tạp với một kết quả không phụ thuộc vào các lựa chọn;
 - đọc kiểu đồng luân của một đa tạp từ một hàm Morse;
-- cắt một đa tạp thành các quai, trượt và triệt tiêu các quai, và tính đồng điều từ chúng;
-- quyết định hai đa tạp có đối bờ với nhau hay không trong số chiều thấp, và biến một lớp ánh xạ thành một đa tạp con có khung;
-- theo dõi từng bước trong chứng minh của định lý h-đối bờ, và nói số chiều 6 xuất hiện ở đâu;
+- cắt một đa tạp thành các quai, trượt và khử các quai, và tính đồng điều từ chúng;
+- quyết định trong số chiều thấp hai đa tạp có cobordant hay không, tức là có cùng nhau làm thành biên của một đa tạp compact hay không, và biến một lớp ánh xạ thành một đa tạp con có khung pháp;
+- theo dõi từng bước trong chứng minh của định lý h-cobordism, và nói số chiều 6 xuất hiện ở đâu;
 - dựng các mặt cầu 7 chiều có cấu trúc trơn khác, và chứng minh rằng chúng khác nhau;
-- chứng minh rằng có thể lộn một mặt cầu trong không gian từ trong ra ngoài.
+- chứng minh rằng có thể lộn mặt trong của một mặt cầu trong không gian ra ngoài.
 
 ## Cuốn sách này dành cho ai
 
@@ -81,7 +81,7 @@ Một vài ví dụ trở lại trong nhiều chương. Hãy thử mỗi định
 - Mặt xuyến đứng trên bàn, với độ cao là hàm số. Nó có bốn điểm tới hạn.
 - Mặt phẳng xạ ảnh, nơi một đường thẳng gặp mỗi bản dịch nhỏ của chính nó tại một số lẻ điểm, nếu hai đường hoành với nhau.
 - Mặt phẳng xạ ảnh phức $\mathbb{C}P^2$, nơi hai đường thẳng gặp nhau một lần và luôn với dấu $+1$.
-- Móc nối Hopf, hai đường tròn trong $S^3$ với số móc nối $1$ hoặc $-1$, và ánh xạ Hopf $S^3 \to S^2$, có các thớ là những đường tròn như vậy.
+- Vòng móc Hopf (Hopf link), hai đường tròn trong $S^3$ với số móc nối $1$ hoặc $-1$, và ánh xạ Hopf $S^3 \to S^2$, có các thớ là những đường tròn như vậy.
 - Các không gian thấu kính, là hai khối xuyến đặc được dán theo biên của chúng.
 - Các phân thớ có thớ là mặt cầu $S^3$ trên $S^4$. Một số trong chúng là các mặt cầu 7 chiều với một cấu trúc trơn mới.
 - Ma trận $E_8$, một dạng có hạng 8 với định thức 1, từ đó Chương 10 dựng một mặt cầu khác như vậy.
@@ -94,9 +94,9 @@ $M$, $N$ và $P$ là các đa tạp trơn không có biên, có số chiều $m$
 
 Dấu $f \pitchfork Z$ nói rằng $f$ hoành với $Z$, như trong G4. $I_2(f, Z)$ là số giao modulo 2, và $I(f, Z)$ là số giao có dấu. Với hai đa tạp con, văn bản cũng viết $S \cdot T$. $\deg_2$ và $\deg$ là hai loại bậc, $\operatorname{ind}_p(v)$ là chỉ số của không điểm $p$ của trường vectơ $v$, và $\operatorname{lk}(K, L)$ là một số móc nối. $\nu(Z)$ là phân thớ pháp của $Z$ trong đa tạp bao quanh nó.
 
-Từ Chương 6 trở đi, $f$ thường là một hàm Morse. $\lambda$ luôn là một chỉ số, của một điểm tới hạn hay của một quai, và $c_\lambda$ là số các điểm tới hạn có chỉ số $\lambda$. $\xi$ là một trường kiểu gradient, và $M_a$ là tập các điểm có $f \leq a$. $D^k$ là đĩa đơn vị đóng của $\mathbb{R}^k$, có biên $S^{k-1}$. Một quai có chỉ số $\lambda$ là tích $D^\lambda \times D^{n-\lambda}$. Một đối bờ được viết là $(W; V, V')$, và ở đó $n$ là số chiều của $W$.
+Từ Chương 6 trở đi, $f$ thường là một hàm Morse. $\lambda$ luôn là một chỉ số, của một điểm tới hạn hay của một quai, và $c_\lambda$ là số các điểm tới hạn có chỉ số $\lambda$. $\xi$ là một trường kiểu gradient, và $M_a$ là tập các điểm có $f \leq a$. $D^k$ là đĩa đơn vị đóng của $\mathbb{R}^k$, có biên $S^{k-1}$. Một quai có chỉ số $\lambda$ là tích $D^\lambda \times D^{n-\lambda}$. Một cobordism được viết là $(W; V, V')$, và ở đó $n$ là số chiều của $W$.
 
-$M \mathbin{\#} N$ là tổng liên thông, và $-M$ là $M$ với định hướng ngược lại. $\mathfrak{N}_n$ và $\Omega_n$ là các nhóm đối bờ không có và có định hướng. $\sigma(M)$ là ký số của một đa tạp đóng định hướng có số chiều là một bội của 4. $\Theta_n$ là nhóm các mặt cầu đồng luân $n$ chiều. Trong Chương 11, $J^r(M, N)$ là không gian các jet cấp $r$, và $\mathcal{R}$ là một quan hệ vi phân.
+$M \mathbin{\#} N$ là tổng liên thông, và $-M$ là $M$ với định hướng ngược lại. $\mathfrak{N}_n$ và $\Omega_n$ là các nhóm cobordism không có và có định hướng. $\sigma(M)$ là ký số của một đa tạp đóng định hướng có số chiều là một bội của 4. $\Theta_n$ là nhóm các mặt cầu đồng luân $n$ chiều. Trong Chương 11, $J^r(M, N)$ là không gian các jet cấp $r$, và $\mathcal{R}$ là một quan hệ vi phân.
 
 Hai quy tắc ấn định mọi dấu. Biên của một đa tạp định hướng có vectơ hướng ra ngoài đứng đầu, như trong G4. Một nghịch ảnh $f^{-1}(Z)$ có không gian pháp đứng đầu. Chương 4 in lại cả hai quy tắc cùng một bảng các dấu suy ra từ chúng. Các sách khác chọn những quy tắc khác, nên hãy so sánh các quy tắc trước khi bạn so sánh một dấu. Một tham chiếu như “G4, Mục 4.6” chỉ đến một mục của G4.
 
@@ -108,7 +108,7 @@ Phần II, các Chương 3 và 4, đếm các giao điểm. Chương 3 đếm mo
 
 Phần III, các Chương 5 đến 8, tháo rời các đa tạp. Chương 5 nghiên cứu lân cận của một đa tạp con, và làm cho phép dán và tổng liên thông trở nên chính xác. Chương 6 đọc kiểu đồng luân của một đa tạp từ một hàm. Chương 7 làm dày các ô của Chương 6, và tìm ra một phân loại thứ hai của các mặt đóng. Chương 8 gọi hai đa tạp là bằng nhau khi chúng cùng nhau làm biên của một đa tạp thứ ba, và biến quan hệ này thành các nhóm.
 
-Phần IV, các Chương 9 đến 11, là về các mặt cầu. Chương 9 chứng minh định lý h-đối bờ và cột mốc. Chương 10 dựng các mặt cầu của Milnor và tập hợp các sự kiện đã biết về cấu trúc trơn. Chương 11 đi một con đường khác: nó cho thấy các phép dìm rất mềm dẻo, và một câu hỏi về đạo hàm của chúng quyết định những phép dìm nào có thể biến dạng thành nhau.
+Phần IV, các Chương 9 đến 11, là về các mặt cầu. Chương 9 chứng minh định lý h-cobordism và cột mốc. Chương 10 dựng các mặt cầu của Milnor và tập hợp các sự kiện đã biết về cấu trúc trơn. Chương 11 đi một con đường khác: nó cho thấy các phép dìm rất mềm dẻo, và một câu hỏi về đạo hàm của chúng quyết định những phép dìm nào có thể biến dạng thành nhau.
 
 ## Các lộ trình đọc
 
