@@ -2163,14 +2163,14 @@ symbols:
         meaning: the part of the newborn that reaches the age a, as S(a)
       - scope: D5/11-assmus-mattson
         meaning: a Steiner system, as S(t, k, v)
-      - scope: T3/09-exponential-sums
-        meaning: the Kloosterman sum, as S(a, b; q)
       - scope: A7/13-groebner-bases
         meaning: the S-polynomial of two nonzero polynomials f and g, as S(f, g)
       - scope: A10/05-ext-tor
         meaning: 'the free graded module over a polynomial ring S with its generator in degree a, as S(-a)'
       - scope: T3/07-explicit-formula
         meaning: the argument function of the zeta function, arg zeta(1/2 + iT) divided by pi, as S(T)
+      - scope: T3/09-exponential-sums
+        meaning: the Kloosterman sum, as S(a, b; q)
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -5050,13 +5050,13 @@ symbols:
         meaning: the ramification index of a prime P of L over the prime p = P \cap K of K, as e(P/p)
       - scope: T3/02-zeta-critical-strip
         meaning: the exponential e^{2 pi i x}, as e(x)
-      - scope: T3/09-exponential-sums
-        meaning: the exponential e^{2 pi i x}, as e(x)
       - scope: A10/12-derived-categories
         meaning: 'the class of a complex X whose cohomology is in two degrees, as e(X)'
       - scope: N11/12-elliptic-systems
         meaning: the strain, the symmetric part of the gradient of a displacement u, as e(u)
       - scope: T3/04-characters-l-functions
+        meaning: the exponential e^{2 pi i x}, as e(x)
+      - scope: T3/09-exponential-sums
         meaning: the exponential e^{2 pi i x}, as e(x)
   # F2 Logic, Chapter 3
   - latex: '. \vdash .'
@@ -6291,8 +6291,6 @@ symbols:
     local:
       - scope: A8
         meaning: the Fourier coefficient of a function f on G at a representation rho, the sum of f(g) rho(g), as \hat{f}(\rho)
-      - scope: T3/09-exponential-sums
-        meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
       - scope: N8
         meaning: the n-th Fourier coefficient of f on the circle, as \hat f(n)
       - scope: N8/05-fourier-transform
@@ -6313,6 +6311,8 @@ symbols:
         meaning: the Fourier transform of a function on the plane, as \hat f(\xi), and in Section 8.5 the discrete Fourier transform of an image, as \hat f[k, l]
       - scope: T3/02-zeta-critical-strip
         meaning: the Fourier transform of an integrable function f on the real line, the integral of f(x) e^{-2 pi i x xi} dx
+      - scope: T3/09-exponential-sums
+        meaning: the finite Fourier transform of a function g of period q, the sum of g(n) e(hn/q), as \hat g(h)
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
