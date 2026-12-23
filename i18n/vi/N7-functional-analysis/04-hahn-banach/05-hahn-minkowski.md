@@ -1,7 +1,7 @@
 ---
 title: Phiếm hàm Minkowski
 source: content/N7-functional-analysis/04-hahn-banach/05-hahn-minkowski.md
-source_hash: "cfe848aa"
+source_hash: "6d8ca9a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $C$ là một tập con của một không gian vectơ thực $X$. Tập $C$
 
 Một tập hút chứa $0$, như trường hợp $x = 0$ cho thấy. Cho $C$ lồi và hút. Nếu $x \in t C$ và $s \ge t$, thì $x/s = (t/s)(x/t) + (1 - t/s) \, 0$ là một tổ hợp lồi của hai điểm của $C$, nên $x \in s C$. Do đó tập các $t > 0$ với $x \in t C$ là một khoảng chạy tới $\infty$. Một tập lồi với $0 \in C$ là cân khi và chỉ khi $C = -C$.
 
-Trong một không gian định chuẩn, mỗi tập $C$ chứa một hình cầu $B(0, r)$ là hút, vì $x \in t C$ với $t > \lVert x \rVert/r$. Hình cầu đơn vị của một chuẩn là lồi, hút và cân. Một tam giác trong $\mathbb{R}^2$ chứa $0$ ở bên trong là lồi và hút, nhưng không cân. Một đoạn thẳng qua $0$ trong $\mathbb{R}^2$ là lồi và cân, nhưng không hút.
+Trong một không gian định chuẩn, mỗi tập $C$ chứa một hình cầu $B(0, r)$ là hút, vì $x \in t C$ với $t > \lVert x \rVert/r$. Hình cầu đơn vị của một chuẩn là lồi, hút và cân. Một tam giác trong $\mathbb{R}^2$ chứa $0$ ở bên trong là lồi và hút, nhưng không cân. Một đoạn thẳng có trung điểm $0$ trong $\mathbb{R}^2$ là lồi và cân, nhưng không hút.
 
 ## Phiếm hàm Minkowski
 

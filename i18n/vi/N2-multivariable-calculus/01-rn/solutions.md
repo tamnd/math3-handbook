@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/N2-multivariable-calculus/01-rn/solutions.md
-source_hash: "2453efed"
+source_hash: "db0ada45"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:rn-lines-planes
-1. Hướng là $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$, nên đường thẳng là tập các điểm $(1 + t, 2 - 2t, 3 + t)$. Với mặt phẳng thứ nhất, $(1 + t) + (2 - 2t) + (3 + t) = 6$ với mọi $t$, không bao giờ bằng 3. Vậy đường thẳng không cắt mặt phẳng này: hướng của nó trực giao với vectơ pháp tuyến $(1, 1, 1)$, và đường thẳng nằm song song trong mặt phẳng $x + y + z = 6$. Với mặt phẳng thứ hai, $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$, bằng 3 khi $t = -4$. Vậy đường thẳng cắt nó tại $(-3, 10, -1)$.
+1. Hướng là $(2, 0, 4) - (1, 2, 3) = (1, -2, 1)$, nên đường thẳng là tập các điểm $(1 + t, 2 - 2t, 3 + t)$. Với mặt phẳng thứ nhất, $(1 + t) + (2 - 2t) + (3 + t) = 6$ với mọi $t$, không bao giờ bằng 3. Vậy đường thẳng không cắt mặt phẳng này: hướng của nó trực giao với vectơ pháp tuyến $(1, 1, 1)$, và đường thẳng nằm trong mặt phẳng song song $x + y + z = 6$. Với mặt phẳng thứ hai, $2(1 + t) + (2 - 2t) + (3 + t) = 7 + t$, bằng 3 khi $t = -4$. Vậy đường thẳng cắt nó tại $(-3, 10, -1)$.
 2. Hai hướng trong mặt phẳng là $(0, 1, 1) - (1, 1, 0) = (-1, 0, 1)$ và $(1, 0, 1) - (1, 1, 0) = (0, -1, 1)$. Tích có hướng của chúng là $(1, 1, 1)$, và $(1, 1, 0)$ cho $1 + 1 + 0 = 2$. Vậy mặt phẳng là $x + y + z = 2$, và ba điểm thỏa mãn phương trình này.
 3. Ở đây $\mathbf{a} = (1, -1, 2, -3, 1)$ với $\lVert \mathbf{a} \rVert^2 = 16$. Khoảng cách là $|0 - 8|/4 = 2$, và chân đường vuông góc là $\mathbf{0} + \tfrac{8}{16}\mathbf{a} = (\tfrac12, -\tfrac12, 1, -\tfrac32, \tfrac12)$.
 :::

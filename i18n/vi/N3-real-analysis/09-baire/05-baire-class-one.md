@@ -1,7 +1,7 @@
 ---
 title: Giới hạn từng điểm của các hàm liên tục
 source: content/N3-real-analysis/09-baire/05-baire-class-one.md
-source_hash: "6cc1abcf"
+source_hash: "9cd77572"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Theo @thm:baire-continuity-points, áp dụng cho $f' \colon I \to \mathbb{R}$, 
 2. Hàm Dirichlet $\mathbf{1}_{\mathbb{Q}}$ không liên tục tại điểm nào (@prop:cont-dirichlet). Theo @thm:baire-class-one, nó không thuộc lớp Baire một trên $\mathbb{R}$. Vậy nó không phải là một giới hạn từng điểm của các hàm liên tục, và theo @cor:baire-derivative, nó không phải là đạo hàm của một hàm nào trên $\mathbb{R}$.
 :::
 
-Định lý Darboux cho một tính chất khác của đạo hàm: chúng nhận mọi giá trị nằm giữa hai giá trị của chúng (@prop:darboux). Hàm Dirichlet cũng không qua được phép thử này. Hệ quả của mục này cho phép đạo hàm có bước nhảy tại nhiều điểm, nhưng chỉ tại các điểm của một tập gầy.
+Định lý Darboux cho một tính chất khác của đạo hàm: chúng nhận mọi giá trị nằm giữa hai giá trị của chúng (@prop:darboux). Hàm Dirichlet cũng không qua được phép thử này. Hệ quả của mục này cho phép đạo hàm gián đoạn tại nhiều điểm, nhưng chỉ tại các điểm của một tập gầy.
 
 Hàm Dirichlet là một giới hạn của các giới hạn của các hàm liên tục. Với mỗi $x$,
 $$ \mathbf{1}_{\mathbb{Q}}(x) = \lim_{m \to \infty} \lim_{n \to \infty} \big( \cos(m! \, \pi x) \big)^{2n} . $$

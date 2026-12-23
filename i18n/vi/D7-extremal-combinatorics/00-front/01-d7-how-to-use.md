@@ -65,7 +65,7 @@ Mỗi chương có cùng các phần.
 
 Một vài định lý được phát biểu mà không chứng minh, vì chứng minh của chúng cần các công cụ khác hoặc cần cả một cuốn sách riêng. Các cận dưới của Gowers cho bổ đề chính quy và đường cong của Razborov cho tam giác là hai trong số đó. Văn bản đánh dấu từng định lý như vậy và nói nơi tìm chứng minh của nó, và không chứng minh nào của cuốn sách này dùng chúng.
 
-Tổ hợp cực trị tiến rất nhanh, và một số câu trả lời còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo chưa phản biện được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
+Tổ hợp cực trị tiến rất nhanh, và một số câu trả lời còn mới hơn cuốn sách này. Ở đây, một kết quả mới chỉ có dưới dạng bản thảo chưa được bình duyệt được gọi là một tuyên bố. Văn bản cho ngày tháng và đường liên kết của nó, và nói rằng chưa có người phản biện nào kiểm tra nó. Không định lý nào của cuốn sách này là một tuyên bố như vậy, và không chứng minh nào dùng một tuyên bố như vậy.
 
 ## Cách đọc
 
@@ -115,5 +115,5 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Lộ trình tới D8 Tổ hợp cộng tính: Mục 1.1 đến 1.5 và 2.1 đến 2.4, và Chương 4 và 5. Tiếp theo là Mục 9.1 đến 9.7, 12.1 đến 12.5 và 12.8.
 - Lộ trình tới D23 Hình học liên thuộc và phương pháp đa thức: Chương 3, 8 và 9.
 - Đồ thị dày: Chương 1, 2, 4, 5, 10 và 11.
-- Các hệ tập hợp: Chương 6 đến 9.
+- Các hệ tập: Chương 6 đến 9.
 - Một khóa học một học kỳ gồm hai nửa. Nửa thứ nhất là Mục 1.1 đến 1.5, 2.1 đến 2.4, 3.1 đến 3.4, 4.1 đến 4.4 và 5.1 đến 5.5. Tiếp theo là Mục 6.1 đến 6.7, 8.1 đến 8.5, 9.1, 9.4, 9.5 và 12.1 đến 12.6. Khóa học kết thúc bằng cột mốc và các ứng dụng đầu tiên của nó.

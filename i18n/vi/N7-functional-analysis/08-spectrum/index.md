@@ -1,7 +1,7 @@
 ---
 title: Toán tử liên hợp và phổ của một toán tử bị chặn
 source: content/N7-functional-analysis/08-spectrum/index.md
-source_hash: "5729d704"
+source_hash: "6d659210"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một ma trận vuông $A$ khả nghịch khi và chỉ khi $A x = 0$ chỉ xả
 Phổ của bốn toán tử của Chương 3 trong mặt phẳng phức, với đường tròn đơn vị để làm mốc. Phép dịch phải $S$ trên $\ell^2$: đĩa đơn vị đóng. Toán tử nhân $M$ trên $L^2[0, 1]$: đoạn $[0, 1]$. Toán tử Volterra $V$: điểm $0$. Toán tử $K$ của sợi dây: các điểm $1/(n^2 \pi^2)$ với $n = 1, 2, \ldots$, và giới hạn $0$ của chúng.
 :::
 
-Ba toán tử $S$, $M$ và $V$ không có trị riêng nào, nhưng mỗi toán tử đều có phổ khác rỗng. Phổ của một toán tử bị chặn trên một không gian Banach phức $X \ne \{0\}$ là một tập compact khác rỗng, và môđun lớn nhất của các điểm của nó là giới hạn của $\lVert T^n \rVert^{1/n}$. Trên một không gian Hilbert, toán tử liên hợp $T^*$ cho thêm cấu trúc. Một toán tử tự liên hợp có phổ thực, nằm giữa giá trị nhỏ nhất và giá trị lớn nhất của $\langle x, T x \rangle$ trên mặt cầu đơn vị.
+Ba toán tử $S$, $M$ và $V$ không có trị riêng nào, nhưng mỗi toán tử đều có phổ khác rỗng. Phổ của một toán tử bị chặn trên một không gian Banach phức $X \ne \{0\}$ là một tập compact khác rỗng, và môđun lớn nhất của các điểm của nó là giới hạn của $\lVert T^n \rVert^{1/n}$. Trên một không gian Hilbert, toán tử liên hợp $T^*$ cho thêm cấu trúc. Một toán tử tự liên hợp có phổ thực, nằm giữa cận dưới đúng và cận trên đúng của $\langle x, T x \rangle$ trên mặt cầu đơn vị.
 
 ## Mục tiêu
 

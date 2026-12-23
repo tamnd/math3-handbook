@@ -92,7 +92,7 @@ Step 4 uses $\left(\frac{2}{n}\right)$, step 5 uses @thm:rcp-jacobi-reciprocity,
 ```
 
 ::: example ex:rcp-jacobi-1001
-Compute $\left(\frac{1001}{9907}\right)$, where 9907 is a prime and $1001 = 7 \cdot 11 \cdot 13$. We never use this factorization. Since $1001 \equiv 1 \pmod 4$, flip: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Then $898 = 2 \cdot 449$ and $1001 \equiv 1 \pmod 8$, so this is $\left(\frac{449}{1001}\right)$. The flips continue with $449$, $103$, $37$ and $29$, all $\equiv 1 \pmod 4$, so no sign changes:
+Compute $\left(\frac{1001}{9907}\right)$, where 9907 is a prime and $1001 = 7 \cdot 11 \cdot 13$. We never use this factorization. Since $1001 \equiv 1 \pmod 4$, flip: $\left(\frac{9907}{1001}\right) = \left(\frac{898}{1001}\right)$. Then $898 = 2 \cdot 449$ and $1001 \equiv 1 \pmod 8$, so this is $\left(\frac{449}{1001}\right)$. The next flips exchange $449$ and $1001$, then $103$ and $449$, then $37$ and $103$, then $29$ and $37$. In each pair at least one number is $\equiv 1 \pmod 4$, so no sign changes:
 $$
 \left(\frac{449}{1001}\right) = \left(\frac{103}{449}\right) = \left(\frac{37}{103}\right) = \left(\frac{29}{37}\right) = \left(\frac{8}{29}\right) = \left(\frac{2}{29}\right)^3 = -1,
 $$

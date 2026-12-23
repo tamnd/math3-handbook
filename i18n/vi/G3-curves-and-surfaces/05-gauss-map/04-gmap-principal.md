@@ -1,7 +1,7 @@
 ---
 title: "Các độ cong chính"
 source: content/G3-curves-and-surfaces/05-gauss-map/04-gmap-principal.md
-source_hash: "ecb88886"
+source_hash: "3f8ad42a"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Một điểm $\mathbf{p}$ của $S$ là một **điểm rốn** khi $k_1 = k_2$
 ::: lean def:gmap-umbilical
 :::
 
-Mọi điểm của một mặt phẳng là điểm rốn với $k = 0$, và mọi điểm của một mặt cầu bán kính $r$ là điểm rốn với $k = \pm 1/r$. Một mặt trụ không có điểm rốn nào. Một ellipsoid với ba trục khác nhau có đúng bốn điểm rốn (@exr:gmap-ellipsoid-umbilics), và @fig:gmap-lines-curvature trong mục tiếp theo cho thấy chúng. Mặt phẳng và mặt cầu là những mặt liên thông duy nhất không có điểm nào khác.
+Mọi điểm của một mặt phẳng là điểm rốn với $k = 0$, và mọi điểm của một mặt cầu bán kính $r$ là điểm rốn với $k = \pm 1/r$. Một mặt trụ không có điểm rốn nào. Một ellipsoid với ba trục khác nhau có đúng bốn điểm rốn (@exr:gmap-ellipsoid-umbilics), và @fig:gmap-lines-curvature trong mục tiếp theo cho thấy chúng. Các mảnh mở liên thông của mặt phẳng và mặt cầu là những mặt liên thông duy nhất không có điểm nào khác.
 
 ::: theorem thm:gmap-umbilical (Mặt gồm toàn điểm rốn)
 Nếu mọi điểm của một mặt chính quy liên thông $S$ đều là điểm rốn, thì $S$ nằm trong một mặt phẳng hoặc trong một mặt cầu.
