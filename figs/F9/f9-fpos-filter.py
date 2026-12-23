@@ -1,6 +1,6 @@
 """F9, Chapter 4, fig:fpos-filter. A filter in a small part of a poset, with a common extension of two members."""
 
-from mhb.figlib import FULL, figure, tint
+from mhb.figlib import FULL, figure
 
 POS = {"1": (0, 3), "p": (-1.6, 2), "q": (1.6, 2), "r": (0, 1), "s": (3.2, 1), "u": (-3.2, 1), "t": (0, 0),
        "v": (3.2, 0), "w": (-3.2, 0)}

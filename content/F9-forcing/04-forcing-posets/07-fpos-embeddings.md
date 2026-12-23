@@ -66,6 +66,8 @@ All countable posets in which each condition has two incompatible extensions do 
 Let $\mathbb{P}$ be a countable forcing poset in which each condition has two incompatible extensions. Then there is a dense embedding of the tree $\omega^{<\omega}$ into $\mathbb{P}$.
 :::
 
+This is the hardest proof of the section. You can skip it on a first reading.
+
 ::: proof
 *Step 1.* We claim: for each open dense set $D$ and each $q \in \mathbb{P}$ there is an infinite set $A \subseteq D$ of pairwise incompatible extensions of $q$ such that each extension of $q$ is compatible with some $a \in A$.
 

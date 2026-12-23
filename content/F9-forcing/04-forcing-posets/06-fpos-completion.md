@@ -132,7 +132,7 @@ By (d) and (c), $k(h(b)) = \bigvee \{e(q) : e(q) \le b\} = b$. The roles of $e$ 
 
 *The chain.* In $\{\mathbb{1}, a\}$ with $a < \mathbb{1}$ we get $e(\mathbb{1}) = e(a) = \{\mathbb{1}, a\}$. The completion has the two elements 0 and 1. The map $e$ is not one-to-one.
 
-*Finite binary conditions.* For $\operatorname{Fn}(\omega, 2)$ take $C = \operatorname{RO}(2^\omega)$ and $f(p) = \{x \in 2^\omega : p \subseteq x\}$. These sets are open and closed, so they are regular open, and they form a basis of the topology. The three properties hold, so $\operatorname{RO}(\operatorname{Fn}(\omega, 2)) \cong \operatorname{RO}(2^\omega)$.
+*Finite binary conditions.* For $\operatorname{Fn}(\omega, 2)$ take $C = \operatorname{RO}(2^\omega)$, with the topology of @def:tych-cantor-cube, and $f(p) = \{x \in 2^\omega : p \subseteq x\}$. These sets are open and closed, so they are regular open, and they form a basis of the topology. The three properties hold, so $\operatorname{RO}(\operatorname{Fn}(\omega, 2)) \cong \operatorname{RO}(2^\omega)$.
 :::
 
 ::: pitfall
