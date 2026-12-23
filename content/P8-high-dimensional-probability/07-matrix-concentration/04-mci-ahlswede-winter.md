@@ -23,7 +23,7 @@ $$ \mathbb{P}\Big( \Big\lVert \sum_i \varepsilon_i A_i \Big\rVert \ge t \Big) \l
 This is Hoeffding's inequality with the numbers $\lVert A_i \rVert$ and a factor $n$. But the parameter $\sum_i \lVert A_i \rVert^2$ is often too large.
 
 ::: example ex:mci-aw-loss (A loss of a factor $n$)
-Let $N = n$ and $A_i = e_i e_i^{\mathsf T}$. Then $\sum_i \lVert A_i \rVert^2 = n$, and @eq:mci-aw-signs says something only for $t$ of the order $\sqrt{n \log n}$. The truth is $\lVert \sum_i \varepsilon_i A_i \rVert = 1$. The matrix $\sum_i A_i^2 = I$ has the norm $1$.
+Let $N = n$ and $A_i = e_i e_i^{\mathsf T}$. Then $\sum_i \lVert A_i \rVert^2 = n$, and @eq:mci-aw-signs says something only for $t$ of at least the order $\sqrt{n \log n}$. The truth is $\lVert \sum_i \varepsilon_i A_i \rVert = 1$. The matrix $\sum_i A_i^2 = I$ has the norm $1$.
 :::
 
 In step $k$ of the proof the norm of $\mathbb{E} e^{X_k}$ takes the worst direction for $X_k$. In the example each summand has its own direction, and the proof adds up the worst cases as if they came together. The number $\prod_i \lVert \mathbb{E} e^{X_i} \rVert$ is $\exp\big( \sum_i \lambda_{\max}(\log \mathbb{E} e^{X_i}) \big)$. We want the largest eigenvalue of the sum in place of the sum of the largest eigenvalues:
