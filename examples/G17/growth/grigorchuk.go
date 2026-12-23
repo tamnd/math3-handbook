@@ -1,6 +1,18 @@
 package growth
 
-// region names
+// region word
+
+// IsOne says whether the word w in a, b, c, d is 1 in Grigorchuk's group.
+func IsOne(w string) bool {
+	w = Reduce(w)
+	if len(w) < 2 {
+		return w == ""
+	}
+	odd, w0, w1 := Split(w)
+	return odd == 0 && IsOne(w0) && IsOne(w1)
+}
+
+// endregion
 
 // Name gives equal numbers to two words in a, b, c, d exactly if they are
 // equal in Grigorchuk's group. The words 1, a, b, c, d have the numbers 0
@@ -44,8 +56,6 @@ func Split(w string) (odd int, w0, w1 string) {
 	}
 	return odd, w0, w1
 }
-
-// endregion
 
 // Reduce uses a^2 = b^2 = c^2 = d^2 = bcd = 1 until the letter a and the letters b, c, d take turns.
 func Reduce(w string) string {

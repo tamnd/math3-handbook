@@ -4,6 +4,7 @@ import (
 	"math"
 	"math/rand"
 	"slices"
+	"strings"
 	"testing"
 )
 
@@ -54,7 +55,7 @@ func TestHeisenberg(t *testing.T) {
 		}
 	}
 	for n := 1; n <= 24; n++ {
-		if q := math.Pow(float64(n), 4); float64(b[n]) < q/40000 || float64(b[n]) > 14*q {
+		if q := math.Pow(float64(n), 4); float64(b[n]) < q/40000 || float64(b[n]) > 8*q {
 			t.Error("the bounds of prop:grow-heisenberg", n)
 		}
 	}
@@ -105,6 +106,9 @@ func TestGrigorchuk(t *testing.T) {
 		if got := Order(w, 64, names); got != want {
 			t.Errorf("order of %s: %d, want %d", w, got, want)
 		}
+		if IsOne(w) != (want == 1) || !IsOne(strings.Repeat(w, want)) || want > 1 && IsOne(strings.Repeat(w, want/2)) {
+			t.Error("IsOne", w)
+		}
 	}
 	list := Elements(12, names)
 	length := map[int]int{}
@@ -140,7 +144,7 @@ func TestGrigorchuk(t *testing.T) {
 			}
 			count++
 			slack = max(slack, float64(sum)-0.75*float64(k))
-			if 4*sum > 3*k+29 {
+			if 4*sum > 3*k+27 {
 				t.Error("contraction", w, sum)
 			}
 		}
