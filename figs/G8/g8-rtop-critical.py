@@ -1,7 +1,7 @@
 """G8, Chapter 9, fig:rtop-critical.
 
 The cell [0, 1]^2 of the square torus with p at its corners. (a) The critical points (1/2, 0) and (1/2, 1/2) with their shortest geodesics to p and
-the initial vectors of these. (b) The same for the regular points (1/2, 0.3) and (0.3, 0.2), with a line that has all vectors on one side.
+the initial vectors of these. (b) The same for the regular points (1/2, 0.3) and (0.3, 0.7), with a line that has all vectors on one side.
 The program finds the shortest geodesics among 25 lattice points and checks with 720 directions which points are critical.
 """
 
@@ -26,7 +26,7 @@ def critical(x):
 
 
 A = [np.array([0.5, 0.0]), np.array([0.5, 0.5])]
-B = [np.array([0.5, 0.3]), np.array([0.3, 0.2])]
+B = [np.array([0.5, 0.3]), np.array([0.3, 0.7])]
 assert all(critical(x) for x in A) and not any(critical(x) for x in B)
 assert [len(ways(x)) for x in A + B] == [2, 4, 2, 1]
 ALT = ("Two squares with p at each corner. On the left the middle point has four arrows to the corners, and the middle of the lower side has two "

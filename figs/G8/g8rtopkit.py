@@ -44,7 +44,7 @@ def shoot(axes, p, q, n=100):
         y = path(axes, p, u, t, n)[1]
         e, v = np.asarray(q) - y[:3], y[3:6]
         side_v = frame(axes, y[:3], v)[1]
-        if np.linalg.norm(e) < 1e-11:
+        if abs(e @ side_v) + abs(e @ v) < 1e-10 and np.linalg.norm(e) < 1e-7:
             return t, u
         turn = max(-0.5, min(0.5, float(e @ side_v) / y[6]))
         u = math.cos(turn) * u + math.sin(turn) * frame(axes, p, u)[1]

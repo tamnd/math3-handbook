@@ -43,7 +43,7 @@ The last term is the price for the nearer point. It goes to $0$ with $\delta$.
 :::
 
 ::: figure fig:rtop-support {fig=g8-rtop-support width=1.0}
-(a) The flat cylinder $\mathbb{R}^2/(\mathbb{Z} \times \{0\})$, with $p = (0, 0)$ and the geodesic $c(t) = (t, 0.3)$. At $t_0 = \frac12$ it meets the cut locus of $p$ (dashed), and two shortest geodesics lead to $c(t_0)$. The point $p_1$ is on one of them. (b) The function $y = \frac12 d(p, c(t))^2$ (thick) has a corner at $t_0$. The functions $z$ for $\delta = 0.1$ and $\delta = 0.2$ are smooth, touch $y$ at $t_0$, and are never smaller.
+(a) The flat cylinder $\mathbb{R}^2/(\mathbb{Z} \times \{0\})$, with $p = (0, 0)$ and the geodesic $c(t) = (t, 0.3)$. At $t_0 = \frac12$ it meets the cut locus of $p$ (dashed), and two shortest geodesics lead to $c(t_0)$. The point $p_1$ is on one of them. (b) The function $y = \frac12 d(p, c(t))^2$ (thick) has a corner at $t_0$. Near $t_0$ the functions $z$ for $\delta = 0.1$ and $\delta = 0.2$ are smooth, touch $y$ at $t_0$, and are never smaller.
 :::
 
 At a cut point the corner of $y$ points up, as in the figure. This is why a support from above exists. For $K \le k$ we would need a support from below, and at a cut point there is none.

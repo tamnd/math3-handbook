@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.51pt" height="162.99pt" viewBox="0 0 373.51 162.99">
 <!-- figure g8-rtop-opening from figs/G8/g8-rtop-opening.py, function picture; no label -->
-<metadata id="m3-figure">{"name": "g8-rtop-opening", "source": "figs/G8/g8-rtop-opening.py", "function": "picture", "labels": [], "sha256": "990b921a4a1694b1359b8715f0072344e5eb178aefa3e92fde051c82e13c16de", "alt": "On the left two lines of the same length from one point, and three curves that join their ends: a straight one, one that bends away from the point and one that bends towards it. On the right three rising curves from 0 with one marked point on each at the same angle."}</metadata>
+<metadata id="m3-figure">{"name": "g8-rtop-opening", "source": "figs/G8/g8-rtop-opening.py", "function": "picture", "labels": [], "sha256": "08e838b236130966e5922156781ff119b2845005cd5623692969f7b212c7cf98", "alt": "On the left two lines of the same length from one point, and three curves that join their ends: a straight one, one that bends away from the point and one that bends towards it. On the right three rising curves from 0 with one marked point on each at the same angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

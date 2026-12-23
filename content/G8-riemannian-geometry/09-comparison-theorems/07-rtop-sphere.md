@@ -29,7 +29,7 @@ On $\mathbb{R}^2/\mathbb{Z}^2$ let $p = 0$. A point outside of the cut locus has
 :::
 
 ::: figure fig:rtop-critical {fig=g8-rtop-critical width=1.0}
-The square torus with $p$ at the corners of the cell. The arrows are the vectors of $\Gamma_x$, and the lines are the shortest geodesics to $p$. (a) The point $(\frac12, 0)$ and the middle $(\frac12, \frac12)$ are critical: no half plane holds all arrows in its inside. (b) The point $(\frac12, 0.3)$ on the cut locus and the point $(0.3, 0.2)$ are regular. The dashed line has all arrows on one side.
+The square torus with $p$ at the corners of the cell. The arrows are the vectors of $\Gamma_x$, and the lines are the shortest geodesics to $p$. (a) The point $(\frac12, 0)$ and the middle $(\frac12, \frac12)$ are critical: no half plane holds all arrows in its inside. (b) The point $(\frac12, 0.3)$ on the cut locus and the point $(0.3, 0.7)$ are regular. The dashed line has all arrows on one side.
 :::
 
 ## The theorem of Grove and Shiohama
@@ -67,11 +67,11 @@ So for each $\mu_1 < \mu$ the function $h(t) - \mu_1 t$ is larger at $t$ than at
 
 The time at which $\varphi_\omega$ enters the ball around $q$ depends continuously on $\omega$, because the flow is continuous and $X$ is orthogonal to the boundary of the ball. So $T$ is continuous. Let $S$ be the unit sphere of $T_pM$. Define
 $$ \Psi \colon S \times [0, 1] \to M , \qquad \Psi(\omega, s) = \varphi_\omega(s \, T(\omega)) , \quad \Psi(\omega, 0) = p , \ \Psi(\omega, 1) = q . $$ {#eq:rtop-homeo}
-It is continuous: near $s = 0$ we have $d(p, \Psi(\omega, s)) = s \, T(\omega)$, and near $s = 1$ we have $d(q, \Psi(\omega, s)) = (1 - s) T(\omega)$. It is onto. Two points have the same image only if both have $s = 0$ or both have $s = 1$. The map $(\omega, s) \mapsto (\sin(\pi s) \, \omega, \cos(\pi s))$ from $S \times [0, 1]$ to the unit sphere of $T_pM \times \mathbb{R}$ is onto and glues the same points. So there is a bijection $S^n \to M$ that takes one map to the other. Both maps are continuous from a compact space onto a Hausdorff space, so both are quotient maps. Hence the bijection is continuous in both directions.
+It is continuous: near $s = 0$ we have $d(p, \Psi(\omega, s)) = s \, T(\omega)$, and near $s = 1$ we have $d(q, \Psi(\omega, s)) = (1 - s) T(\omega)$. It is onto. It glues only the points with $s = 0$, and those with $s = 1$. The map $(\omega, s) \mapsto (\sin(\pi s) \, \omega, \cos(\pi s))$ from $S \times [0, 1]$ to the unit sphere of $T_pM \times \mathbb{R}$ is onto and glues the same points. So there is a bijection $S^n \to M$ that takes one map to the other. Both maps are continuous from a compact space onto a Hausdorff space, so both are quotient maps. Hence the bijection is continuous in both directions.
 :::
 
 ::: figure fig:rtop-sphere {fig=g8-rtop-sphere width=1.0}
-The ellipsoid with the half axes $0.7$, $0.75$, $0.9$, where $K \ge 1.0754$. (a) The poles $p$ and $q$ have the distance $2.5188$. The thick lines are flow lines of the field $X = -\operatorname{grad} z$, which satisfies @eq:rtop-field. (b) The distance from $p$ along three of these lines increases.
+The ellipsoid with the half axes $0.7$, $0.75$, $0.9$, where $K \ge 1.0754$. (a) The poles $p$ and $q$ have the distance $2.5231$. The thick lines are flow lines of the field $X = -\operatorname{grad} z$, which satisfies @eq:rtop-field. (b) Along three of these lines the angle between $X$ and the shortest geodesic to $p$ stays above $\frac{\pi}{2}$.
 :::
 
 ::: example ex:rtop-half-pi (The limit $\frac{\pi}{2}$)

@@ -56,7 +56,8 @@ def picture(a, b):
     p.label((1.2, math.sin(1.2)), "K=1", pos="below right", color="series1", gap=5)
     p.label((2.6, R * math.sin(2.6 / R)), r"K=\frac12", pos="above right", color="series2", gap=2)
     q = Plot(b, (0, 3.5), (-3.2, 3.2), xlabel="t", W=3.0, H=2.1, xticks=[(1, "1"), (2, "2"), (3, "3")],
-             yticks=[(-2, "-2"), (2, "2")], origin=(0, 0))
+             yticks=[(-2, "-2"), (0, "0"), (2, "2")])
+    q.path([(0, 0), (3.5, 0)], color="muted", width=0.4, dash="dashed")
     lo, hi = 0.32, math.pi - 0.32
     q.f(lambda t: 1 / math.tan(t), lo, hi, color="series1", width=1.0)
     q.f(lambda t: 1 / (R * math.tan(t / R)), 0.32, 3.45, color="series2", width=1.0)

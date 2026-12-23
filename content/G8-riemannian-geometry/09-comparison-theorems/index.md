@@ -8,7 +8,7 @@ In this chapter $R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{
 (a) Two sides of length $1$ with the angle $60°$, in polar coordinates around the common point. The third side is drawn for the curvatures $1$ (outer curve), $0$ (line) and $-1$ (inner curve). (b) The distance of the ends as a function of the angle, for $k = 1$ (lowest), $0$ and $-1$ (highest). At $60°$ it is $0.86851$, $1$ and $1.11633$.
 :::
 
-This chapter treats manifolds whose curvature is not constant, but has a bound. The theorem of Rauch compares near geodesics. The theorem of Toponogov compares whole triangles for $K \ge k$, also behind cut points, where no Jacobi field helps. From them we get theorems about the whole manifold: a lower bound for the injectivity radius, sphere theorems, and a bound for the number of generators of $\pi_1(M)$.
+This chapter treats manifolds whose curvature is not constant, but has a bound. The theorem of Rauch compares near geodesics. The theorem of Toponogov compares whole triangles for $K \ge k$, also behind cut points, where no Jacobi field helps. They give a lower bound for the injectivity radius, sphere theorems, and a bound for the number of generators of $\pi_1(M)$.
 
 ## Goals
 

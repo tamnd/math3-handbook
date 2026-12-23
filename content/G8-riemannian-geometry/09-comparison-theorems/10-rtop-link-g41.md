@@ -2,7 +2,7 @@
 title: Ricci curvature and smooth spheres
 ---
 
-This section looks ahead to comparison geometry and to the Ricci flow. No later section of the book uses it.
+This section looks ahead to comparison geometry and to the Ricci flow. No later section uses it.
 
 ## Two continuations {#sec:rtop-g41-link}
 
