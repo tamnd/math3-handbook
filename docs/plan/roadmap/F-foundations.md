@@ -241,7 +241,7 @@ level: graduate
 prereqs: [F2, G1]
 pages: 400
 msc: [03E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Some questions that every mathematician can ask, such as the size of the real line, have no answer from the axioms of ZFC. This volume proves that with Cohen's method of forcing, the method that every independence result since 1963 uses, and opens the research fields F16 and F17.

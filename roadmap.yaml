@@ -346,7 +346,7 @@ volumes:
     budget: 400
     prerequisites: [F2, G1]
     msc: ["03E"]
-    status: planned
+    status: writing
   - code: F10
     title: Topos Theory
     slug: topos-theory

@@ -2576,6 +2576,8 @@ symbols:
         meaning: the p-norm of a vector or a signal with p, the max norm with \infty, and the number of nonzero entries with 0
       - scope: C6/01-lti-systems
         meaning: 'the p-norm of a signal, named by its subscript, with the supremum for \infty'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the norm of L^2 for the conditional measure \mu_x, as \lVert f \rVert_x'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -5148,6 +5150,8 @@ symbols:
         meaning: the Mellin transform of a weight w
       - scope: T5/09-witt-vectors
         meaning: the ring of Witt vectors over a ring A, as W(A)
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the van der Waerden number for r colors and progressions of k terms, as W(r, k)'
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -6028,6 +6032,8 @@ symbols:
         meaning: 'the residue at 1 of a product of L-functions'
       - scope: N16/08-entropy
         meaning: 'the eigenvalue of largest absolute value of an integer matrix, or of a matrix of 0s and 1s'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the relatively independent joining of a system with itself over \mathcal{Y}'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -9195,6 +9201,9 @@ symbols:
     meaning: the optimal value of the dual problem, the supremum of q(lambda, nu) over lambda >= 0
     concept: lagrange-dual-problem
     volume: C4
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the upper Banach density of a set E of integers, as d^*(E)'
   - latex: 'p^*(., .)'
     meaning: the optimal value function, the optimal value of the problem with the constraints g_i(x) <= u_i and h_j(x) = v_j, as p^*(u, v)
     concept: optimal-value-function
@@ -10355,6 +10364,9 @@ symbols:
     meaning: the zero set of a Brownian motion
     concept: brownian-zero-set
     volume: P4
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'an invariant σ-algebra that contains \mathcal{Y}, often a compact extension of \mathcal{Y}'
   - latex: '\tau'
     meaning: a stopping time
     volume: P3
@@ -10621,6 +10633,8 @@ symbols:
         meaning: 'the σ-algebra of the Kronecker factor of a system'
       - scope: N16/09-ornstein-theorem
         meaning: 'the σ-algebra in the definition of a Kolmogorov automorphism'
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the σ-algebra of the Kronecker factor of a system'
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -10983,6 +10997,9 @@ symbols:
   - latex: 'r_{.}(.)'
     meaning: the sum of the k-th powers of the primitive n-th roots of unity, as r_n(k)
     volume: A8
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the largest size of a subset of {1, ..., N} with no arithmetic progression of k terms, as r_k(N)'
   - latex: '\mathbb{Z}[\alpha]'
     meaning: the ring of the numbers f(alpha) with f a polynomial with integer coefficients
     concept: algebraic-integer
@@ -14412,6 +14429,9 @@ symbols:
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
     volume: G12
+    local:
+      - scope: N16/11-multiple-recurrence
+        meaning: 'the set of all SZ σ-algebras of a system, ordered by inclusion'
   - latex: 'A'
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
@@ -14583,6 +14603,11 @@ symbols:
     meaning: the radius of the circle through y that touches the tangent space of a submanifold at x
     concept: reach-of-submanifold
     volume: G9
+  # N16 Ergodic Theory, Chapter 11
+  - latex: '\overline{d}(.)'
+    meaning: 'the upper density of a set E of integers, as \overline{d}(E), the upper limit of the share of E in {1, ..., N}'
+    concept: upper-density
+    volume: N16
   # N20 Geometric Measure Theory, the letters of the whole volume
   - latex: '\mathcal{S}^{.}'
     meaning: 'the spherical Hausdorff measure of dimension s, from covers by balls only, as \mathcal{S}^s'
