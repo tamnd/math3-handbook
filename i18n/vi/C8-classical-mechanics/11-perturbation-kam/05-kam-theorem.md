@@ -1,7 +1,7 @@
 ---
 title: "Định lý KAM"
 source: content/C8-classical-mechanics/11-perturbation-kam/05-kam-theorem.md
-source_hash: "5fb04117"
+source_hash: "b814d9ef"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \det\frac{\partial^2H_0}{\partial I^2}(I) \ne 0 \qquad \text{với mọi } I 
 
 Ma trận này là đạo hàm của ánh xạ tần số $\nu = \partial H_0/\partial I$. Vậy theo @thm:inverse-function ánh xạ là một vi phôi địa phương, và gần mỗi vectơ tần số có các vectơ Diophantus thuộc về một xuyến nào đó.
 
-::: theorem thm:kam-kam (Định lý KAM)
+::: theorem thm:kam-kam (Định lý KAM) {lean="none: sách trích dẫn định lý mà không chứng minh, và Mathlib không có nó"}
 Cho $D \subseteq \mathbb{R}^n$ mở, cho $H_0$ giải tích thực trên $D$ và $H_1$ giải tích thực trên $T^n \times D$, và cho $H_0$ thỏa mãn điều kiện @eq:kam-nondegenerate. Cho $D_0 \subset D$ compact, $\tau > n - 1$ và $\gamma > 0$. Khi đó tồn tại một $\varepsilon_0 > 0$ sao cho với $0 < \varepsilon < \varepsilon_0$ các điều sau đúng với $H = H_0 + \varepsilon H_1$.
 
 1. Cho $I_* \in D_0$ có vectơ tần số $\nu_* = \nu(I_*)$ thỏa mãn @eq:kam-diophantine với $\gamma$ và $\tau$. Khi đó $H$ có một xuyến bất biến là một ảnh giải tích của $T^n$. Trong các góc thích hợp $\theta$ trên nó, chuyển động là $\theta' = \nu_*$. Khi $\varepsilon \to 0$ xuyến này dần tới $T^n \times \{I_*\}$.
