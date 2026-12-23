@@ -12586,3 +12586,83 @@
   home: N16/05-invariant-measures/07-uqe-substitutions
   prerequisites: [substitution-on-words, minimal-set, uniquely-ergodic]
   mathlib: none
+- id: gauss-map-continued-fractions
+  term:
+    en: Gauss map of continued fractions
+    vi: phép biến đổi Gauss của liên phân số
+  forms:
+    en: [map of Gauss]
+    vi: [phép biến đổi của Gauss]
+  home: N16/06-continued-fraction-digits/01-gkm-opening
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: gauss-measure
+  term:
+    en: Gauss measure
+    vi: độ đo Gauss
+  forms:
+    en: [measure of Gauss]
+    vi: [độ đo của Gauss]
+  home: N16/06-continued-fraction-digits/03-gkm-gauss-measure
+  prerequisites: [gauss-map-continued-fractions, transfer-operator]
+  mathlib: none
+- id: bounded-distortion
+  term:
+    en: bounded distortion
+    vi: độ méo bị chặn
+  forms:
+    en: [distortion]
+    vi: [độ méo]
+  home: N16/06-continued-fraction-digits/04-gkm-ergodic
+  prerequisites: [measure-preserving-system]
+  mathlib: none
+- id: khinchin-constant
+  term:
+    en: Khinchin's constant
+    vi: hằng số Khinchin
+  forms:
+    en: [constant of Khinchin]
+    vi: [hằng số của Khinchin]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: levy-constant
+  term:
+    en: Lévy's constant
+    vi: hằng số Lévy
+  forms:
+    en: [constant of Lévy]
+    vi: [hằng số của Lévy]
+  home: N16/06-continued-fraction-digits/05-gkm-statistics
+  prerequisites: [gauss-measure, pointwise-ergodic-theorem]
+  mathlib: none
+- id: gauss-kuzmin-theorem
+  term:
+    en: Gauss-Kuzmin theorem
+    vi: định lý Gauss-Kuzmin
+  forms:
+    en: [theorem of Gauss and Kuzmin]
+    vi: [định lý của Gauss và Kuzmin]
+  home: N16/06-continued-fraction-digits/06-gkm-kuzmin
+  prerequisites: [gauss-measure, transfer-operator]
+  mathlib: none
+- id: badly-approximable-number
+  term:
+    en: badly approximable number
+    vi: số xấp xỉ kém
+  forms:
+    en: [badly approximable]
+    vi: [xấp xỉ kém]
+  home: N16/06-continued-fraction-digits/08-gkm-exceptions
+  prerequisites: [gauss-map-continued-fractions]
+  mathlib: none
+- id: khinchin-approximation-theorem
+  term:
+    en: Khinchin's theorem on approximation
+    vi: định lý Khinchin về xấp xỉ
+  forms:
+    en: [theorem of Khinchin on approximation]
+    vi: [định lý của Khinchin về xấp xỉ]
+  home: N16/06-continued-fraction-digits/07-gkm-borel-bernstein
+  prerequisites: [bounded-distortion, levy-constant]
+  mathlib: none

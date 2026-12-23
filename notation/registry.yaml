@@ -175,6 +175,8 @@ symbols:
         meaning: the averages at the scale j, as a_j[k]
       - scope: N11/03-weak-solutions
         meaning: the lower and the upper bound of a uniformly elliptic matrix A, as a_0 and a_1
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the digit n of the continued fraction of x, as a_n'
   - latex: '[A \mid \mathbf{b}]'
     meaning: the augmented matrix of the system Ax = b
     concept: augmented-matrix
@@ -810,6 +812,8 @@ symbols:
         meaning: the cell of a basis of a lattice
       - scope: G7/11-cubic-surfaces
         meaning: 'the part of a cubic form with degree 2 in x, y and degree 1 in z, w, for two skew lines'
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the transfer operator of the Gauss map for densities with respect to the Gauss measure'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1166,6 +1170,8 @@ symbols:
       - scope: N11/12-elliptic-systems
         meaning: the second constant of Lamé, half the factor of the strain in the stress
 
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the Gauss measure, with the density 1/((1 + x) log 2) on [0, 1)'
   # S22 Chapter 5
   - latex: 'z'
     meaning: the z-score of a value
@@ -2708,6 +2714,8 @@ symbols:
         meaning: 'a canonical divisor K_X of a smooth scheme over a field'
       - scope: T5/02-completions
         meaning: the completion of a field K at a place v, as K_v
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'Khinchin''s constant 2.6854, as K_0'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -4519,6 +4527,9 @@ symbols:
     meaning: the n-th convergent of a continued fraction, in lowest terms
     concept: cf-convergent
     volume: T1
+    local:
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the numerator p_n and the denominator q_n of the convergent n of x, with a_0 = 0'
   # T1 Elementary Number Theory, Chapter 8
   - latex: '\mathbb{Z}[\sqrt d]'
     meaning: the ring of the numbers x + y sqrt(d) with integers x and y
@@ -5601,6 +5612,8 @@ symbols:
         meaning: the parameter of the exponential martingale
       - scope: G8/05-jacobi-fields
         meaning: the volume density det A in geodesic polar coordinates
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the number 2 \zeta(3) - \zeta(2) = 0.7592, the factor in the Gauss-Kuzmin theorem'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -5893,10 +5906,15 @@ symbols:
         meaning: the inertia group of a prime P in a Galois extension, as I(P)
       - scope: N13/10-oscillatory-integrals
         meaning: the oscillatory integral with the parameter lambda, as I(lambda)
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the interval of the numbers with the first digits w, as I(w)'
   - latex: 'I_n(.)'
     meaning: the Fisher information of a sample of size n, n times the information of one observation
     concept: fisher-information
     volume: P2
+    local:
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the interval of rank n with the irrational number x in it, as I_n(x)'
   - latex: 'J_n(.)'
     meaning: the observed information of a sample of size n, minus the second derivative of the log-likelihood
     concept: observed-information
@@ -8978,6 +8996,8 @@ symbols:
         meaning: the i-th genus character of the narrow classes of a quadratic field, as \psi_i
       - scope: N11/08-eigenvalue-problems
         meaning: an eigenfunction for the Neumann eigenvalue number k, as \psi_k
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the inverse branch of G^n for the word w of n digits, as \psi_w'
   - latex: '\phi_{.}'
     meaning: the polynomial phi_n = x psi_n^2 - psi_{n+1} psi_{n-1}, the numerator of x(nP)
     concept: division-polynomial
@@ -9611,6 +9631,9 @@ symbols:
   - latex: 'd_n'
     meaning: the distance \sup_x \lvert F_n(x) - \Phi(x) \rvert
     volume: P3
+    local:
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the number of digits of the continued fraction of x that n decimals of x fix, as d_n(x)'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -10001,6 +10024,8 @@ symbols:
         meaning: 'an additive functor; in the chapters on the cohomology of groups, a group'
       - scope: N16/04-mixing
         meaning: 'the set of the invertible maps of [0, 1) that keep Lebesgue measure'
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the Gauss map of continued fractions, x to the fractional part of 1/x'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -11147,6 +11172,8 @@ symbols:
     local:
       - scope: P4/13-donsker
         meaning: 'a random element of C[0, 1]'
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the set of the irrational numbers in (0, 1)'
   - latex: 'h_s'
     meaning: a one-parameter group of maps of the configuration space, with the parameter s
     volume: C8
@@ -12228,6 +12255,8 @@ symbols:
     local:
       - scope: C3/11-gmres
         meaning: the cosine of the Givens rotation G_k
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the Gauss measure of the set of the points with the first digit k'
   - latex: 'Rf'
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
@@ -13404,6 +13433,9 @@ symbols:
     meaning: the map of the natural extension of a system with the map T
     concept: natural-extension
     volume: N16
+    local:
+      - scope: N16/06-continued-fraction-digits
+        meaning: 'the natural extension of the Gauss map on the square, as \widehat{G}, and its invariant measure, as \widehat\mu'
   # G12 Lie Groups, Chapter 1
   - latex: 'Sp(.)'
     meaning: 'the compact symplectic group of the quaternionic unitary n \times n matrices, as Sp(n); with a field, the symplectic group of the alternating form on R^{2n} or C^{2n}, as Sp(2n, R)'
