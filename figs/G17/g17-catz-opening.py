@@ -76,7 +76,7 @@ def opening(a, b, c):
         panel.path(xy([tri[0], m], LOW), color="accent", width=1.8)
         for z, name, pos in ((tri[0], "p", "above"), (tri[1], "x", "below"), (tri[2], "y", "below"), (m, "m", "below")):
             panel.point((z.real, z.imag + LOW), name, pos=pos, r=1.7)
-        panel.label((0, LOW + 0.05), f"{low:.3f}", pos="right", color="accent", size="footnotesize")
+        panel.label((0, LOW - 0.25), f"{low:.3f}", pos="right", color="accent", size="footnotesize")
     # the tree
     legs = [1.1 * cmath.exp(1j * t) for t in TURN]
     for z in legs[1:]:
@@ -93,7 +93,7 @@ def opening(a, b, c):
     b.path(xy(geodesic(DISC[0], MID), k=k), color="accent", width=1.8)
     for z, name, pos in ((DISC[0], "p", "above"), (DISC[1], "x", "below"), (DISC[2], "y", "below"), (MID, "m", "below")):
         b.point((k * z.real, k * z.imag + UP), name, pos=pos, r=1.7)
-    b.label((0, UP + 0.12), f"{MEDIAN:.3f}", pos="right", color="accent", size="footnotesize")
+    b.label((0, k * MID.imag + UP - 0.32), f"{MEDIAN:.3f}", pos="below", color="accent", size="footnotesize")
     # the sphere
     def flat(pts):
         return [(k * q[0], k * q[1] + UP) for q in (CAM.project(p) for p in pts)]
@@ -103,10 +103,10 @@ def opening(a, b, c):
     for u, v in ((P, X), (P, Y), (X, Y)):
         c.path(flat(arc(u, v)), color="ink", width=1.1)
     c.path(flat(arc(P, M)), color="accent", width=1.8)
-    for q, name, pos in ((P, "p", "above"), (X, "x", "below left"), (Y, "y", "below right"), (M, "m", "below")):
+    for q, name, pos in ((P, "p", "above"), (X, "x", "below"), (Y, "y", "below"), (M, "m", "below")):
         c.point(flat([q])[0], name, pos=pos, r=1.7)
-    q = flat([(P + M) / math.sqrt(2)])[0]
-    c.label(q, "1.571", pos="right", color="accent", size="footnotesize")
+    q = flat([M])[0]
+    c.label((q[0], q[1] - 0.32), "1.571", pos="below", color="accent", size="footnotesize")
     a.caption = "a tree"
     b.caption = "the disc model"
     c.caption = "the unit sphere"

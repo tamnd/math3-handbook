@@ -56,8 +56,8 @@ def cn(a, b):
     a.path(xy(geodesic(P, M)), color="accent", width=1.8)
     for z, name, pos in ((P, "p", "right"), (X, "x", "above"), (Y, "y", "above"), (M, "m", "below")):
         a.point((z.real, z.imag), name, pos=pos, r=1.9)
-    z = along(P, M, 0.6)
-    a.label((z.real, z.imag), f"{PM:.2f}", pos="right", color="accent", size="footnotesize")
+    z = along(P, M, 0.8)
+    a.label((z.real, z.imag), f"{PM:.2f}", pos="left", color="accent", size="footnotesize")
     q = PLANE
     b.view(-0.1 * XY, 1.1 * XY, -0.2 * XY, max(1.0 * XY, 1.12 * q["p"].imag))
     b.path(xy([q["p"], q["x"], q["y"]]), color="ink", width=1.1, closed=True)
