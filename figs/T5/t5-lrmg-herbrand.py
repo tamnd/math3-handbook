@@ -40,5 +40,5 @@ def plot(c):
     for u in (1, 3):
         c.point((u, PHI[u]), color="accent")
     c.label((-0.75, -0.35), "1", pos="center", size="footnotesize", gap=0)
-    c.label((1.85, 1.85), r"\frac12", pos="center", size="footnotesize", gap=0)
+    c.label((2.35, 1.2), r"\frac12", pos="center", size="footnotesize", gap=0)
     c.label((4.7, 2.8), r"\frac14", pos="center", size="footnotesize", gap=0)

@@ -44,7 +44,7 @@ def plot(c):
             c.segment((x0 - 0.3, y), (x0 + 4.4, y), color="ink", width=0.7)
             for u in range(5):
                 c.tick((x0 + u, y))
-                off = 0.3 if u in found and k == 0 else 0
+                off = 0.3 if (k, x0, u) in ((0, left, 3), (1, right, 2)) else 0
                 c.label((x0 + u + off, y - 0.55), str(u), pos="center", size="scriptsize",
                         color="ink" if u in found else "muted", gap=0)
             for u in found:
