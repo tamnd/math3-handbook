@@ -128,7 +128,7 @@ Let $T = T_k$ and $Q = \operatorname{Cone}_\omega(T)$. Let $\xi = [x_n]$ and $\e
 :::
 
 ::: solution exr:qiso-volume
-Let $G = \pi_1(M)$ act on $X$ by deck transformations, with a finite generating set $S$. By @cor:qiso-universal-cover the action is geometric. It keeps volumes, since it keeps the metric.
+Let $G = \pi_1(M)$ act on $X$ by deck transformations, with a finite generating set $S$. Let $q \colon X \to M$ be the covering map. It is a local isometry, so it keeps the lengths of paths, and the distance of $X$ is the metric of @cor:qiso-universal-cover. So the action is geometric. It keeps volumes, since deck transformations keep the Riemannian metric.
 
 *First estimate.* Let $\mu$ be the largest $d(x_0, sx_0)$ with $s \in S$. By property 2 there are only finitely many points $gx_0$ near $x_0$, so $r = \frac12 \min \{ d(x_0, gx_0) : g \neq 1 \}$ is positive. (Take $r = 1$ if $G$ is trivial.) The open balls of radius $r$ around the points $gx_0$ are disjoint, and all have the same volume $v > 0$. For $|g| \leq s$ they lie in the ball of radius $\mu s + r$ around $x_0$. So $b(s) \, v \leq V(\mu s + r)$.
 

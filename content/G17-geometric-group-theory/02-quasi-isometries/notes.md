@@ -14,6 +14,6 @@ Chapter 3 studies the growth of balls, and Chapter 4 hyperbolic spaces, where qu
 
 ## Other books
 
-Bridson and Haefliger prove the Švarc-Milnor lemma for length spaces in [@bridsonhaefliger1999, Chapter I.8]. Löh has a slow and careful introduction with many examples in [@loh2017, Chapter 5]. Druţu and Kapovich treat the material of this chapter, asymptotic cones and most of the rigidity results in [@drutukapovich2018, Chapters 8 and 10]. De la Harpe gives many examples of groups and open problems in [@delaharpe2000, Chapter IV].
+Bridson and Haefliger prove the Švarc-Milnor lemma for length spaces in [@bridsonhaefliger1999, Chapter I.8]. Löh has a slow and careful introduction with many examples in [@loh2017, Chapter 5]. Druţu and Kapovich treat the material of this chapter and asymptotic cones in [@drutukapovich2018, Chapters 8 and 10], and many rigidity results in Chapters 16, 20 and 23 to 25. De la Harpe gives many examples of groups and open problems in [@delaharpe2000, Chapter IV].
 
 Mathlib has proper spaces as `ProperSpace` [@mathlib2026]. We found no quasi-isometries and no Švarc-Milnor lemma there.

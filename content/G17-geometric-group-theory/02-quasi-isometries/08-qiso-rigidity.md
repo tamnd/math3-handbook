@@ -7,7 +7,7 @@ How much of a group can we find from its large shape? For some groups the answer
 | $G$ is quasi-isometric to | Then | Sources |
 | --- | --- | --- |
 | $\mathbb{Z}^n$ | $G$ has a subgroup of finite index isomorphic to $\mathbb{Z}^n$ | [@gromov1981b]; [@drutukapovich2018, Chapter 16] |
-| a free group of finite rank | $G$ has a free subgroup of finite index | [@stallings1968]; [@dunwoody1985]; [@drutukapovich2018, Chapter 20] |
+| a free group of finite rank | $G$ has a free subgroup of finite index | [@drutukapovich2018, Chapter 20]; [@stallings1968]; [@dunwoody1985] |
 | $\mathbb{H}^2$ or $\pi_1(M_g)$, $g \geq 2$ | $G$ acts geometrically on $\mathbb{H}^2$ | [@tukia1988]; [@gabai1992]; [@cassonjungreis1994] |
 | $BS(1, n)$, $n \geq 2$ | $G$ has a finite normal subgroup $N$ such that $G/N$ is commensurable to $BS(1, n)$ | [@farbmosher1999] |
 | $SL(2, \mathbb{Z}[i])$ | $G$ has a finite normal subgroup $N$ such that $G/N$ is commensurable to $PSL(2, \mathbb{Z}[i])$ | [@schwartz1995] |

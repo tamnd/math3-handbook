@@ -4,7 +4,7 @@ title: Asymptotic cones
 
 For a metric space $(X, d)$ the space $(X, \frac1n d)$ is $X$ seen from the distance $n$, as in @fig:qiso-opening. We want a limit of these spaces, but the numbers $\frac1n d(x_n, y_n)$ need not converge. An ultrafilter chooses a limit for each bounded sequence.
 
-Let $\omega$ be an [[set-ultrafilter|ultrafilter]] on $\{1, 2, 3, \dots\}$ that contains all sets with finite complement. By @thm:club-ultrafilter-exists there is one. Let $(a_n)$ be a bounded sequence of real numbers. Then there is exactly one $a \in \mathbb{R}$ with $\{ n : |a_n - a| < \epsilon \} \in \omega$ for all $\epsilon > 0$. We write $a = \lim_\omega a_n$. To find $a$, cut an interval that contains all $a_n$ into halves. For one half the set of the $n$ with $a_n$ in this half is in $\omega$. Go on with this half. The intervals shrink to a point $a$. There is only one $a$, since two disjoint sets are not both in $\omega$. The set $\omega$ is closed under finite intersections, so the usual rules hold for sums, multiples and $\leq$. If $a_n$ converges, then $\lim_\omega a_n$ is the usual limit.
+Let $\omega$ be an [[set-ultrafilter|ultrafilter]] on $\{1, 2, 3, \dots\}$ that contains all sets with finite complement. By @thm:club-ultrafilter-exists there is one. Let $(a_n)$ be a bounded sequence of real numbers. Then there is exactly one $a \in \mathbb{R}$ with $\{ n : |a_n - a| < \epsilon \} \in \omega$ for all $\epsilon > 0$. We write $a = \lim_\omega a_n$. To find $a$, cut an interval that contains all $a_n$ into halves. For one half the set of the $n$ with $a_n$ in this half is in $\omega$. Go on with this half. The intervals shrink to a point $a$. There is only one $a$, since two disjoint sets are not both in $\omega$. The set $\omega$ is closed under finite intersections, so the usual rules hold for sums, multiples, absolute values and $\leq$. If $a_n$ converges, then $\lim_\omega a_n$ is the usual limit.
 
 ::: definition def:qiso-asymptotic-cone (Asymptotic cone)
 Let $(X, d)$ be a metric space and $p \in X$. Take all sequences $(x_n)$ in $X$ for which the numbers $\frac1n d(p, x_n)$ are bounded, and let
@@ -23,7 +23,7 @@ If $f$ is a quasi-isometry, then $\hat f$ is a homeomorphism.
 ::: proof
 Divide @eq:qiso-embedding by $n$. We get
 $$ \frac1L \frac{d(x_n, y_n)}{n} - \frac{C}{n} \leq \frac{d(f(x_n), f(y_n))}{n} \leq L \frac{d(x_n, y_n)}{n} + \frac{C}{n} . $$
-With $y_n = p$ this shows that $(f(x_n))$ is one of the sequences for $Y$ and the base point $f(p)$. The limit $\lim_\omega$ gives @eq:qiso-cone-map, since $\frac{C}{n} \to 0$. So $\hat f$ is well defined, continuous and injective, and its inverse on the image is continuous. If $f$ is a quasi-isometry, let $g$ be a quasi-inverse, and let $[y_n] \in \operatorname{Cone}_\omega(Y)$. Then $x_n = g(y_n)$ gives a point of $\operatorname{Cone}_\omega(X)$, and $d(f(x_n), y_n) \leq C$. So $\hat f[x_n] = [y_n]$.
+With $y_n = p$ this shows that $(f(x_n))$ is one of the sequences for $Y$ and the base point $f(p)$. The limit $\lim_\omega$ gives @eq:qiso-cone-map, since $\frac{C}{n} \to 0$. So $\hat f$ is well defined, continuous and injective, and its inverse on the image is continuous. If $f$ is a quasi-isometry, let $g$ be the quasi-inverse of @prop:qiso-inverse, and let $[y_n] \in \operatorname{Cone}_\omega(Y)$. Then $x_n = g(y_n)$ gives a point of $\operatorname{Cone}_\omega(X)$, and $d(f(x_n), y_n) \leq C$. So $\hat f[x_n] = [y_n]$.
 :::
 
 The error $C$ is gone, and only the factor $L$ is left. @fig:qiso-cone shows balls of $\mathbb{Z}^2$ on their way to the cone.

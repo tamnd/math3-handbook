@@ -12,7 +12,7 @@ A **quasi-isometry** with the constants $(L, C)$ is a quasi-isometric embedding 
 :::
 
 ::: example ex:qiso-rounding (Rounding down)
-The map $f \colon \mathbb{R} \to \mathbb{Z}$, $f(x) = \lfloor x \rfloor$, satisfies $|x - y| - 1 < |f(x) - f(y)| < |x - y| + 1$ and is onto. It is a quasi-isometry with $L = 1$ and $C = 1$. The inclusion $\mathbb{Z} \to \mathbb{R}$ has the constants $L = 1$ and $C = \frac12$. In the same way, the inclusion of $G$ in $\operatorname{Cay}(G, S)$ has the constants $(1, \frac12)$. So we may replace a group by its Cayley graph.
+The map $f \colon \mathbb{R} \to \mathbb{Z}$, $f(x) = \lfloor x \rfloor$, satisfies $|x - y| - 1 < |f(x) - f(y)| < |x - y| + 1$ and is onto. It is a quasi-isometry with $L = 1$ and $C = 1$. The inclusion $\mathbb{Z} \to \mathbb{R}$ has the constants $L = 1$ and $C = \frac12$. In the same way, the inclusion of $G$ in $\mathrm{Cay}(G, S)$ has the constants $(1, \frac12)$. So we may replace a group by its Cayley graph.
 :::
 
 ::: example ex:qiso-plane (The group and the plane)

@@ -47,7 +47,7 @@ Let $k \geq 3$. An arc is the image of an injective path. Show that any two poin
 :::
 
 ::: exercise exr:qiso-volume {level=4 source=milnor1968}
-Let $M$ be a compact connected Riemannian manifold with the universal cover $X$, and let $V(s)$ be the volume of a ball of radius $s$ around $x_0 \in X$. Let $b(s)$ be the number of elements of $\pi_1(M)$ with a word length of at most $s$. Show that there is a constant $A$ with
+Let $M$ be a compact connected Riemannian manifold. Let its universal cover $X$ have the Riemannian metric lifted from $M$, and let $V(s)$ be the volume of a ball of radius $s$ around $x_0 \in X$. Let $b(s)$ be the number of elements of $\pi_1(M)$ with a word length of at most $s$. Show that there is a constant $A$ with
 $$ b(s) \leq A \, V(As + A) \quad \text{and} \quad V(s) \leq A \, b(As + A) \qquad \text{for all } s \geq 0 . $$
 You may use that each ball in $X$ has a finite volume.
 :::

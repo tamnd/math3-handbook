@@ -66,7 +66,7 @@ By the action of $\hat\Gamma$, how small $s$ must be depends only on $x \in P$. 
 
 $X$ is a Hausdorff space. Let $\xi \neq \eta$. If $\delta(\xi) \neq \delta(\eta)$, take the preimages of disjoint discs. If $\delta(\xi) = \delta(\eta)$ and the open set $U_s(\xi) \cap U_s(\eta)$ is not empty, then it contains a point $[h, z]$ with $z$ in the interior of $P$. So $\xi = [h, x]$ and $\eta = [h, y]$ with $\rho(h)x = \rho(h)y$. So $x = y$ and $\xi = \eta$, a contradiction.
 
-$\delta$ is a covering map. With each $\delta(\xi)$ the image contains the disc of radius $\epsilon$ around it, so $\delta$ is onto. Let $p \in \mathbb{H}^2$, and let $E$ be the disc of radius $\frac{\epsilon}{2}$ around $p$. For $\delta(\xi) = p$ let $V'_\xi$ be the part of $V_\xi$ over $E$. If $\delta(\eta) \in E$, then the segment from $\delta(\eta)$ to $p$ has a lift in $V_\eta$ that starts at $\eta$ and ends at a point $\xi$ over $p$. In a Hausdorff space a local homeomorphism has at most one lift of a segment with a given start. So $\eta \in V'_\xi$, for this $\xi$ and no other. The preimage of $E$ is the disjoint union of the sets $V'_\xi$.
+$\delta$ is a covering map. With each $\delta(\xi)$ the image contains the disc of radius $\epsilon$ around it, so $\delta$ is onto. Let $p \in \mathbb{H}^2$, and let $E$ be the disc of radius $\frac{\epsilon}{2}$ around $p$. For $\delta(\xi) = p$ let $V'_\xi$ be the part of $V_\xi$ over $E$. If $\delta(\eta) \in E$, then the segment from $\delta(\eta)$ to $p$ has a lift in $V_\eta$ that starts at $\eta$ and ends at a point $\xi$ over $p$. In a Hausdorff space a local homeomorphism has at most one lift of a segment with a given start: the set where two lifts agree is closed and open. So $\eta \in V'_\xi$, for this $\xi$ and no other. The preimage of $E$ is the disjoint union of the sets $V'_\xi$.
 
 $X$ is path-connected, since the $t_k$ generate $\hat\Gamma$, and $\mathbb{H}^2$ is simply connected. So $\delta$ is injective, by the lifting of homotopies (@thm:covr-homotopy-lifting).
 
@@ -100,7 +100,7 @@ Step 4 compares points up to a small tolerance. The numbers of elements of lengt
 ::: algorithm alg:qiso-constants (The best factor for a given error)
 1. input: finitely many pairs $(a, b)$ of distances, $a = d(x, x')$ and $b = d(f(x), f(x'))$, and a number $C \geq 0$
 2. set $L = 1$
-3. for each pair with $a > 0$ replace $L$ by the largest of $L$, $\frac{b - C}{a}$ and $\frac{a}{b + C}$
+3. for each pair with $a > 0$ replace $L$ by the largest of $L$, $\frac{b - C}{a}$ and $\frac{a}{b + C}$; if $b + C = 0$ for such a pair, then no $L$ works: return $\infty$
 4. return $L$
 :::
 

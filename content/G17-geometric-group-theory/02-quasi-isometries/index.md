@@ -24,4 +24,4 @@ After this chapter you can:
 
 From Chapter 1 you need word metrics (@def:wmet-word-metric), geodesic spaces (@def:wmet-geodesic-space), commensurable groups (@def:wmet-commensurable) and Dehn functions (@def:wmet-dehn-function). From A3 you need Cayley graphs and presentations (@def:cos-cayley-graph, @def:pres-presentation), and from G5 covering spaces (@def:covr-covering, @thm:covr-deck-group) and surface groups (@prop:svk-surfaces). Section 2.4 uses the hyperbolic plane of G3 (@def:ccs-hyperbolic-plane), and Section 2.7 ultrafilters (@def:club-ultrafilter).
 
-All metric spaces in this chapter are not empty. $B(x, r)$ is the closed ball of radius $r$ around $x$. A finitely generated group $G$ has a word metric $d(g, h) = |g^{-1}h|$. The Cayley graph $\operatorname{Cay}(G, S)$ has edges of length $1$, and $G$ acts on it from the left by isometries.
+All metric spaces in this chapter are not empty. $B(x, r)$ is the closed ball of radius $r$ around $x$. A finitely generated group $G$ has a word metric $d(g, h) = |g^{-1}h|$. The Cayley graph $\mathrm{Cay}(G, S)$ has edges of length $1$, and $G$ acts on it from the left by isometries.

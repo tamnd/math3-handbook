@@ -81,5 +81,5 @@ A compact connected Riemannian manifold, with its distance, is a compact geodesi
 ::: check chk:qiso-svarc-milnor
 1. Which $D$, $S$ and $L$ does the proof of @thm:qiso-svarc-milnor give for $\mathbb{Z}$ on $\mathbb{R}$ and $x_0 = 0$, with the least $D$?
 2. The circle has the diameter $\pi$ for the arc length. Find the largest $\epsilon$ that works in the proof of @cor:qiso-universal-cover.
-3. Is the infinite cyclic group quasi-isometric to the universal cover of a compact annulus?
+3. Is the infinite cyclic group quasi-isometric to the universal cover of a compact annulus with its length metric?
 :::
