@@ -58,7 +58,12 @@ def names(c, pts):
         c.point(p, n, pos=pos)
 
 
-@figure("s16-ara-median", size=(FULL, 1.55), panels=3)
+ALT_ARA_MEDIAN = ("(a) ABC; M on BC, one tick on each half; AM splits it into two shaded parts. (b) ABC, D on AB, E "
+                  "on AC, ADE shaded, EB dashed. (c) Equilateral ABC; perpendiculars x, y, z from P to BC, CA, AB. "
+                  "Label: x plus y plus z equals h.")
+
+
+@figure("s16-ara-median", size=(FULL, 1.55), panels=3, alt=ALT_ARA_MEDIAN)
 def median(a, b, c):
     Aa, B, C = P(1.1, 2.4), P(0, 0), P(4, 0)
     M = mid(B, C)
@@ -137,7 +142,12 @@ def ear_clip(poly):
     return tris
 
 
-@figure("s16-ara-polygon", size=(4.6, 1.6), panels=2)
+ALT_ARA_POLYGON = ("(a) A convex hexagon A1 to A6, A1 at the bottom left; the diagonals A1A3, A1A4 and A1A5 cut it "
+                   "into 4 shaded triangles. (b) A polygon with 7 vertices and two dents in its top between three "
+                   "peaks; four diagonals cut it into 5 shaded triangles.")
+
+
+@figure("s16-ara-polygon", size=(4.6, 1.6), panels=2, alt=ALT_ARA_POLYGON)
 def polygon(a, b):
     hexa = [P(np.cos(t) * 1.6 + 1.6, np.sin(t) * 1.25 + 1.25) for t in np.linspace(-2.2, 3.6, 6, endpoint=False)]
     assert signed(hexa) > 0
@@ -160,7 +170,12 @@ def polygon(a, b):
     b.caption = "a polygon with dents"
 
 
-@figure("s16-ara-coordinates", size=(2.2, 2.2))
+ALT_ARA_COORDINATES = ("A square on a unit grid holding a pentagon with the vertices labelled (1, 0) and (5, 1) at "
+                       "the bottom, (6, 4) at the right, (3, 6) at the top and (0, 3) at the left. Lines from (5, "
+                       "1) cut off a small corner square.")
+
+
+@figure("s16-ara-coordinates", size=(2.2, 2.2), alt=ALT_ARA_COORDINATES)
 def coordinates(c):
     pent = [P(1, 0), P(5, 1), P(6, 4), P(3, 6), P(0, 3)]
     pieces = [[P(0, 0), P(1, 0), P(0, 3)], [P(1, 0), P(5, 0), P(5, 1)], [P(5, 0), P(6, 0), P(6, 1), P(5, 1)],

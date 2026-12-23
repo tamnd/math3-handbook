@@ -60,7 +60,7 @@ Nguyên lý Hamilton cũng cho một phương pháp số. Cho $L = \frac12 v^2 -
 $$ S_h(q_1, \dots, q_{n-1}) = \sum_{j=0}^{n-1} \Big( \frac{(q_{j+1} - q_j)^2}{2h} - h\,\frac{U(q_j) + U(q_{j+1})}{2} \Big) . $$ {#eq:varp-discrete-action}
 Nó là một hàm của $n - 1$ số, và
 $$ \frac{\partial S_h}{\partial q_j} = -\frac{q_{j+1} - 2q_j + q_{j-1}}{h} - h\,U'(q_j) . $$ {#eq:varp-discrete-gradient}
-Một không điểm của gradien là nghiệm của $(q_{j+1} - 2q_j + q_{j-1})/h^2 = -U'(q_j)$. Đây là phương trình Newton với đạo hàm cấp hai được thay bằng một tỉ sai phân. Ma trận Hesse của $S_h$ là ba đường chéo, với $2/h - hU''(q_j)$ trên đường chéo và $-1/h$ bên cạnh nó. Phương pháp Newton giải một hệ ba đường chéo trong mỗi vòng, bằng phép khử như trong @alg:bvp-tridiagonal.
+Một không điểm của gradient là nghiệm của $(q_{j+1} - 2q_j + q_{j-1})/h^2 = -U'(q_j)$. Đây là phương trình Newton với đạo hàm cấp hai được thay bằng một tỉ sai phân. Ma trận Hesse của $S_h$ là ba đường chéo, với $2/h - hU''(q_j)$ trên đường chéo và $-1/h$ bên cạnh nó. Phương pháp Newton giải một hệ ba đường chéo trong mỗi vòng, bằng phép khử như trong @alg:bvp-tridiagonal.
 
 ::: algorithm alg:varp-discrete-action (Một điểm dừng của tác dụng rời rạc)
 1. đầu vào: $U'$, $U''$, hai đầu $q_a$, $q_b$, thời gian $T > 0$, số bước $n \ge 2$, một sai số cho phép $\varepsilon > 0$

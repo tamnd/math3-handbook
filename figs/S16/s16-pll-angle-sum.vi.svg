@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.99pt" height="104.02pt" viewBox="0 0 198.99 104.02">
 <!-- figure s16-pll-angle-sum from figs/S16/s16-pll-sum.py, function angle_sum; fig:pll-angle-sum -->
-<metadata id="m3-figure">{"name": "s16-pll-angle-sum", "source": "figs/S16/s16-pll-sum.py", "function": "angle_sum", "labels": ["fig:pll-angle-sum"], "sha256": "944a0733e06e4ba725523c44d53448be3a98664cfee2a70025aa7bb631aab441"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pll-angle-sum", "source": "figs/S16/s16-pll-sum.py", "function": "angle_sum", "labels": ["fig:pll-angle-sum"], "sha256": "f04d6ae04dd4ce0e5e7ed456740ed87a3c4e55a320fa9dea06344e0e291725c5", "alt": "Tam giác ABC được tô màu, A ở dưới bên trái, B dưới bên phải, C ở trên. Đường thẳng DE qua C nằm ngang, D ở bên trái. Góc alpha được đánh dấu tại A và ở góc DCA, beta tại B và ở góc ECB, gamma ở góc ACB nằm giữa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -18,7 +18,11 @@ def bracket(c, p, q, tick):
         c.segment(e, (e[0] + tick[0], e[1] + tick[1]), color="ink", width=THIN)
 
 
-@figure("s3-trn-factors", size=(WIDE, 2.0))
+ALT = ("An array of 3 rows of 7 counters in a frame. A bracket along the top has 7 over it, and a bracket down the "
+       "left side has 3 beside it. Under the array: 3 times 7 equals 21.")
+
+
+@figure("s3-trn-factors", size=(WIDE, 2.0), alt=ALT)
 def factors(c):
     kid(c)
     pts = array(c, ROWS, COLS, step=STEP, r=R)

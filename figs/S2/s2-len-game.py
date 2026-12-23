@@ -10,7 +10,11 @@ from s2kit import check, line_with_ticks
 SCALE = 0.42
 
 
-@figure("s2-len-game", size=(WIDE, 1.3))
+ALT = ("A line from 0 to 20 with a tick at each centimetre and the numbers 0, 5, 10, 15 and 20. Coloured dots above "
+       "it mark Lan: 12 and Ben: 16, and a dark dot at 14 has 14 cm below it.")
+
+
+@figure("s2-len-game", size=(WIDE, 1.3), alt=ALT)
 def game(c):
     kid(c)
     check("Lan", 14 - 12, 2)

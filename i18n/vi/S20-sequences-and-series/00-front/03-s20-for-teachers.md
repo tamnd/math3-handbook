@@ -14,7 +14,7 @@ Cuốn sách coi một dãy số là một hàm số trên các số tự nhiên
 
 Các chương 6 đến 9 đưa ra các công cụ của một giáo trình toán rời rạc đầu tiên: ký hiệu $\sum$, các dãy số được định nghĩa bằng truy hồi, và chứng minh quy nạp. Chương 8 là trung tâm của cuốn sách. Trước hết nó cho thấy một mẫu hình trong một bảng số không phải là một chứng minh, rồi cho thấy quy nạp biến một mẫu hình như vậy thành một chứng minh. Chương 9 dùng quy nạp, và một tổng thu gọn, cho tổng các bình phương và tổng các lập phương.
 
-Các chương 10 và 11 gặp cái vô hạn. Chúng định nghĩa tổng của một chuỗi vô hạn qua các tổng riêng của nó, và chứng minh công thức $\frac{a}{1 - r}$ với $|r| < 1$ bằng một chặn tường minh cho phần dư. Giới hạn nói chung có chỗ của nó trong N1 Giải tích, nên cuốn sách này không định nghĩa giới hạn. Nó nói rõ một tổng có nghĩa là gì với chuỗi cấp số nhân và với một vài chuỗi có thể so sánh với chúng.
+Các chương 10 và 11 gặp cái vô hạn. Chúng định nghĩa tổng của một chuỗi vô hạn qua các tổng riêng của nó, và chứng minh công thức $\frac{a}{1 - r}$ với $|r| < 1$ bằng một cận tường minh cho phần dư. Giới hạn nói chung có chỗ của nó trong N1 Giải tích, nên cuốn sách này không định nghĩa giới hạn. Nó nói rõ một tổng có nghĩa là gì với chuỗi cấp số nhân và với một vài chuỗi có thể so sánh với chúng.
 
 ## Bốn khó khăn thường gặp
 

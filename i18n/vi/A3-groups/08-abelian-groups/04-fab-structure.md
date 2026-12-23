@@ -85,7 +85,7 @@ Hàm `Structure` của gói `smith` làm theo các bước này.
 3. Nhóm $\mathbb{Z}/6 \times \mathbb{Z}/10 \times \mathbb{Z}/15$ có ma trận quan hệ $\operatorname{diag}(6, 10, 15)$. Ma trận này là ma trận đường chéo nhưng không ở dạng Smith. Các phần tử của nó có $\gcd$ bằng $1$, các định thức con cấp $2 \times 2$ $60$, $90$ và $150$ của nó có $\gcd$ bằng $30$, và định thức của nó là $900$. Vậy dạng Smith là $\operatorname{diag}(1, 30, 30)$, và nhóm là $\mathbb{Z}/30 \times \mathbb{Z}/30$.
 :::
 
-## Chỉ số của một lưới con
+## Chỉ số của một dàn con
 
 ::: proposition prop:fab-index-det (Chỉ số là định thức)
 Cho $A$ là một ma trận số nguyên $n \times n$. Nếu $\det A \neq 0$, thì $\mathbb{Z}^n / R(A)$ hữu hạn có cấp $|\det A|$. Nếu $\det A = 0$, nó vô hạn.

@@ -3,3 +3,5 @@
 'Step 2': 'Bước 2'
 'used': 'đã dùng'
 'remain': 'còn lại'
+alt:
+  s3-tws-steps: 'Hai đoạn dài bằng nhau, đoạn này ở trên đoạn kia. Bước 1: 3 phần bằng nhau, mỗi phần 6, trên cả đoạn có dấu ngoặc và dấu chấm hỏi. Bước 2: trên cả đoạn ghi 18; đoạn được chia thành một phần 7, dưới ghi đã dùng, và một phần dài hơn có dấu chấm hỏi, dưới ghi còn lại.'

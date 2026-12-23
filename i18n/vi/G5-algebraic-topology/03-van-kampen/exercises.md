@@ -11,11 +11,11 @@ Hãy rút gọn ba từ $a b b^{-1} a^{-1} b a$, $a b a^{-1} a b^{-1} b a^{-1}$ 
 :::
 
 ::: exercise exr:svk-theta {level=1}
-Cho $\Theta$ là đồ thị theta, với hai đỉnh $p$ và $q$ và ba cạnh $e_1$, $e_2$, $e_3$ từ $p$ đến $q$. Hãy lấy cây cực đại $T = e_1$, và viết các vòng $\gamma_{e_2}$ và $\gamma_{e_3}$ của @thm:svk-graph-free thành các đường đi dọc theo các cạnh. Hãy chứng minh rằng $\pi_1(\Theta, p) \cong F_2$. Phần tử nào của nhóm này là lớp của vòng chạy dọc theo $e_2$ và trở về dọc theo $e_3$?
+Cho $\Theta$ là đồ thị theta, với hai đỉnh $p$ và $q$ và ba cạnh $e_1$, $e_2$, $e_3$ từ $p$ đến $q$. Hãy lấy cây tối đại $T = e_1$, và viết các vòng $\gamma_{e_2}$ và $\gamma_{e_3}$ của @thm:svk-graph-free thành các đường đi dọc theo các cạnh. Hãy chứng minh rằng $\pi_1(\Theta, p) \cong F_2$. Phần tử nào của nhóm này là lớp của vòng chạy dọc theo $e_2$ và trở về dọc theo $e_3$?
 :::
 
 ::: exercise exr:svk-cube-rank {level=1}
-Cho $X$ là đồ thị các cạnh của một hình lập phương, với $8$ đỉnh và $12$ cạnh. Hãy tìm một cây cực đại của $X$ và liệt kê các cạnh nằm ngoài nó. Hạng của $\pi_1(X)$ là bao nhiêu? Hãy đối chiếu đáp số với $E - V + 1$.
+Cho $X$ là đồ thị các cạnh của một hình lập phương, với $8$ đỉnh và $12$ cạnh. Hãy tìm một cây tối đại của $X$ và liệt kê các cạnh nằm ngoài nó. Hạng của $\pi_1(X)$ là bao nhiêu? Hãy đối chiếu đáp số với $E - V + 1$.
 :::
 
 ::: exercise exr:svk-lean-commutator {level=1 lean=true}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.01pt" height="162.48pt" viewBox="0 0 360.01 162.48">
 <!-- figure s8-wgr-practice from figs/S8/s8-wgr-graphs.py, function practice; fig:wgr-practice -->
-<metadata id="m3-figure">{"name": "s8-wgr-practice", "source": "figs/S8/s8-wgr-graphs.py", "function": "practice", "labels": ["fig:wgr-practice"], "sha256": "97dc4b70ff056534c4c63b34274de0007212c1339978d40948d96f7b42e23014"}</metadata>
+<metadata id="m3-figure">{"name": "s8-wgr-practice", "source": "figs/S8/s8-wgr-graphs.py", "function": "practice", "labels": ["fig:wgr-practice"], "sha256": "4721408fe9e8e3426c68f9363a1e613620e8dcbaf569c9d094aa27d07085445a", "alt": "(a) Một biểu đồ hình quạt tròn về vật nuôi của 40 bạn, không ghi số: chó chiếm nửa bên phải, mèo chiếm một phần tư phía dưới bên trái, còn cá và thỏ chia đều một phần tư phía trên bên trái thành hai hình quạt. (b) Một biểu đồ cột về chiều cao của ba cái cây tính bằng cm, thang đo từ 90 đến 100: A 92, B 95, C 98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

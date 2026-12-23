@@ -53,7 +53,7 @@ Vậy, sai khác các ánh xạ song chỉnh hình, mặt cầu chỉ có một 
 
 ## Giống 1
 
-Trên một mặt giống $1$, phần 1 của @prop:rroc-large-degree nói rằng $l(D) = \deg D$ khi $\deg D \geq 1$, giống như trên một xuyến. Chừng đó đủ để tìm một phương trình bậc ba, không cần lưới và không cần hàm $\wp$.
+Trên một mặt giống $1$, phần 1 của @prop:rroc-large-degree nói rằng $l(D) = \deg D$ khi $\deg D \geq 1$, giống như trên một xuyến. Chừng đó đủ để tìm một phương trình bậc ba, không cần dàn và không cần hàm $\wp$.
 
 ::: proposition prop:rroc-genus-one-cubic (Giống 1 và các đường bậc ba phẳng) {lean="none: chứng minh dùng định lý Riemann-Roch và ánh xạ của một hệ tuyến tính vào không gian xạ ảnh, mà Mathlib không có"}
 Cho $X$ là một mặt Riemann compact giống $1$ và $p \in X$. Có $x \in L(2p)$ và $y \in L(3p)$ với cực điểm cấp $2$ và $3$ tại $p$, cùng các số $A, B \in \mathbb{C}$ sao cho
@@ -80,7 +80,7 @@ Hàm $y_2 = y_1 + \frac{1}{2}(c x_1 + e)$ khử số hạng thứ hai ở vế t
 @fig:rroc-cubic minh họa ánh xạ này. Chương 7 chứng minh nhiều hơn: mọi mặt compact giống $1$ đều là một xuyến $\mathbb{C}/\Lambda$. Với một xuyến, mệnh đề lại cho phương trình của $\wp$ và $\wp'$, sai khác các thừa số hằng.
 
 ::: figure fig:rroc-cubic {fig=g6-rroc-cubic width=0.95}
-Ánh xạ $\varphi$ của @prop:rroc-genus-one-cubic cho xuyến vuông, với $p = 0$. (a) Hai đường cong đóng trên đó $x$ và $y$ nhận giá trị thực, trong một hình vuông cơ bản. Đường liền đi qua $p$ và vừa là cạnh dưới vừa là cạnh trên. Đường đứt nét nằm ở giữa chiều cao. (b) Ảnh của chúng trong $y^2 = x^3 - x$. Đường liền là nhánh không bị chặn, với $\varphi(p) = (0 : 1 : 0)$ ở vô cùng, còn đường đứt nét là ôvan.
+Ánh xạ $\varphi$ của @prop:rroc-genus-one-cubic cho xuyến vuông, với $p = 0$. (a) Hai đường cong đóng trên đó $x$ và $y$ nhận giá trị thực, trong một hình vuông cơ bản. Đường liền đi qua $p$ và vừa là cạnh dưới vừa là cạnh trên. Đường đứt nét nằm ở giữa chiều cao. (b) Ảnh của chúng trong $y^2 = x^3 - x$. Đường liền là nhánh không bị chặn, với $\varphi(p) = (0 : 1 : 0)$ ở vô cực, còn đường đứt nét là ôvan.
 :::
 
 ## Các đường cong phẳng

@@ -53,7 +53,7 @@ Phần 3. Nếu mọi $U_e$ nằm trong $(p, q]$ thì $G_p$ rỗng và $G_q$ đ�
 
 Hàm $p \mapsto \mathbb{P}_p(Q)$ là một đa thức:
 $$ \mathbb{P}_p(Q) = \sum_{G \in Q} p^{e(G)} (1 - p)^{N - e(G)} . $$ {#eq:gnp-polynomial}
-Với một $Q$ tăng không tầm thường, nó đi từ 0 đến 1 và tăng chặt, nên có đúng một $p^*$ trong $(0, 1)$ có $\mathbb{P}_{p^*}(Q) = 1/2$.
+Với một $Q$ tăng không tầm thường, nó đi từ 0 đến 1 và tăng ngặt, nên có đúng một $p^*$ trong $(0, 1)$ có $\mathbb{P}_{p^*}(Q) = 1/2$.
 
 ## Hàm ngưỡng
 

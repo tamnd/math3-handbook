@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.58pt" height="159.02pt" viewBox="0 0 218.58 159.02">
 <!-- figure s2-graph-practice from figs/S2/s2-graph-practice.py, function practice; fig:pic-practice -->
-<metadata id="m3-figure">{"name": "s2-graph-practice", "source": "figs/S2/s2-graph-practice.py", "function": "practice", "labels": ["fig:pic-practice"], "sha256": "911154d4ab66f19a15ac3a61172a9ad42fbfe18e4e658228bf025e7a92cc81be"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-practice", "source": "figs/S2/s2-graph-practice.py", "function": "practice", "labels": ["fig:pic-practice"], "sha256": "ab08273f356db08fb45296782b8d38cd2c34c14fa09f8c1152cfc05be98638c3", "alt": "A picture graph titled Our stickers, with a row of stars for each child: Lan 4 stars, Ben 5 stars and a half star, Kim 2 stars, and Tom 4 stars and a half star. Under the graph, a key shows one star = 2 stickers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

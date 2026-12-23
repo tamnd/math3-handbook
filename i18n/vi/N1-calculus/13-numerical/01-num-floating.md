@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Gõ `0.1 + 0.2` vào Go, Python hoặc một bảng tính hiện đủ mọi chữ số. Kết quả là `0.30000000000000004`, và phép thử `0.1 + 0.2 == 0.3` cho kết quả sai. Máy tính lưu phần lớn các số thực với một sai số nhỏ, và mỗi phép toán lại thêm một sai số nhỏ khác. Mục này chứng minh một chặn cho các sai số đó, và phần còn lại của chương chỉ cần chặn này.
+Gõ `0.1 + 0.2` vào Go, Python hoặc một bảng tính hiện đủ mọi chữ số. Kết quả là `0.30000000000000004`, và phép thử `0.1 + 0.2 == 0.3` cho kết quả sai. Máy tính lưu phần lớn các số thực với một sai số nhỏ, và mỗi phép toán lại thêm một sai số nhỏ khác. Mục này chứng minh một cận cho các sai số đó, và phần còn lại của chương chỉ cần cận này.
 
 Một chương trình Go lưu một số thực trong kiểu `float64`, đó là định dạng binary64 của chuẩn IEEE 754. Định dạng này có 64 bit: một bit cho dấu, 11 bit cho một lũy thừa của 2, và 52 bit cho các chữ số.
 
@@ -34,7 +34,7 @@ $$ \lvert \operatorname{fl}(x) - x \rvert \le 2^{E - 53} \le 2^{-53} x . $$
 ::: lean prop:num-rounding
 :::
 
-Số $u$ là đơn vị làm tròn của `float64`. Chặn này là tương đối: một số gần $10^{20}$ được lưu với sai số gần $10^{4}$, và một số gần $10^{-20}$ được lưu với sai số gần $10^{-36}$. Cả hai sai số đều xấp xỉ $u$ nhân với số đó.
+Số $u$ là đơn vị làm tròn của `float64`. Cận này là tương đối: một số gần $10^{20}$ được lưu với sai số gần $10^{4}$, và một số gần $10^{-20}$ được lưu với sai số gần $10^{-36}$. Cả hai sai số đều xấp xỉ $u$ nhân với số đó.
 
 ::: remark rem:num-ieee (Mỗi phép toán được làm tròn một lần)
 Chuẩn IEEE 754 đòi hỏi nhiều hơn @prop:num-rounding [@goldberg1991; @higham2002, Chapter 2]. Với hai số dấu phẩy động $x$ và $y$, tổng tính được là $\operatorname{fl}(x + y)$, tức tổng chính xác được làm tròn một lần; điều tương tự đúng cho $x - y$, $xy$, $x/y$ và $\sqrt{x}$. Vậy mỗi phép toán có sai số tương đối không quá $u$, miễn là kết quả nằm trong phạm vi của @prop:num-rounding.

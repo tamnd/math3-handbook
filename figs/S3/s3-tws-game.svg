@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="74.68pt" viewBox="0 0 377.76 74.68">
 <!-- figure s3-tws-game from figs/S3/s3-tws-game.py, function game; fig:tws-game -->
-<metadata id="m3-figure">{"name": "s3-tws-game", "source": "figs/S3/s3-tws-game.py", "function": "game", "labels": ["fig:tws-game"], "sha256": "d7afb83918c2ac595771b91e630430f5457e416cf0546b45e1462c85e3c8a615"}</metadata>
+<metadata id="m3-figure">{"name": "s3-tws-game", "source": "figs/S3/s3-tws-game.py", "function": "game", "labels": ["fig:tws-game"], "sha256": "fdc27ad79fee6a637cd05201a84fe1f5ac94b917329fff197807d9ac2d129a3c", "alt": "From left to right: a pencil with a price tag of 4 over it and the word pencil under it; a rubber with a price tag of 3 and the word rubber; and two dice showing 3 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

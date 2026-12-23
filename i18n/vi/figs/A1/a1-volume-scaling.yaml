@@ -1,3 +1,5 @@
 # The labels of figs/A1/a1-volume-scaling.py in Vietnamese.
 (a)~area $\pi$: (a)~diện tích $\pi$
 (b)~area $2.5\pi$: (b)~diện tích $2.5\pi$
+alt:
+  a1-volume-scaling: (a) Lưới ô vuông, hình tròn đơn vị tô màu tâm ở gốc tọa độ, và một ô vuông đơn vị màu xám ghi 1 ở phần tư trên bên phải. (b) Lưới xiên, một hình elip nghiêng tô màu tâm ở gốc tọa độ, và một hình bình hành xám ghi 2.5.

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Künneth đã tính các số Betti của một tích các đa tạp vào năm 1923 [@kunneth1923] và phần xoắn của nó vào năm 1924 [@kunneth1924], tức dạng đồng điều của @thm:cup-kunneth. Phép nhân trên đối đồng điều chỉ đến sau khi bản thân đối đồng điều ra đời. Alexander định nghĩa nó vào năm 1936 [@alexander1936], với một tích các đối xích mà ông gọi là vành liên thông. Bài báo năm 1938 của Whitney [@whitney1938b] đưa ra công thức @eq:cup-cup với các mặt trước và các mặt sau, tích cap và cái tên tích cup.
 
-Hopf định nghĩa bất biến của ông cho các ánh xạ $S^3 \to S^2$ vào năm 1931 [@hopf1931], như số móc nối của các tạo ảnh của hai điểm. Ông chứng tỏ rằng ánh xạ của ông có bất biến $1$, ánh xạ đầu tiên giữa các mặt cầu khác số chiều mà không đồng luân không. Định nghĩa bằng bình phương cup trong $C_f$ chỉ đến sau tích cup. Borsuk chứng minh định lý về các điểm xuyên tâm đối vào năm 1933 [@borsuk1933], kèm một nhận xét rằng Ulam đã phỏng đoán nó. Stone và Tukey chứng minh định lý bánh mì kẹp thịt cho các độ đo trong mọi số chiều vào năm 1942 [@stonetukey1942].
+Hopf định nghĩa bất biến của ông cho các ánh xạ $S^3 \to S^2$ vào năm 1931 [@hopf1931], như số móc nối của các nghịch ảnh của hai điểm. Ông chứng tỏ rằng ánh xạ của ông có bất biến $1$, ánh xạ đầu tiên giữa các mặt cầu khác số chiều mà không đồng luân không. Định nghĩa bằng bình phương cup trong $C_f$ chỉ đến sau tích cup. Borsuk chứng minh định lý về các điểm xuyên tâm đối vào năm 1933 [@borsuk1933], kèm một nhận xét rằng Ulam đã phỏng đoán nó. Stone và Tukey chứng minh định lý bánh mì kẹp thịt cho các độ đo trong mọi số chiều vào năm 1942 [@stonetukey1942].
 
 ## Đi tiếp từ đây
 

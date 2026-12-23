@@ -23,7 +23,7 @@ $$ \int_a^b f = \lim_{n \to \infty} \int_a^b f_n . $$
 ::: lean thm:leb-dominated-convergence
 :::
 
-Với tích phân Riemann, Chương 7 đổi chỗ giới hạn và tích phân khi hội tụ đều (@prop:nsp-integral-limit). Tích phân Lebesgue chỉ cần hội tụ hầu khắp nơi và một chặn. Chẳng hạn, $\mathbf 1_{S_k}$ giảm tới $\mathbf 1_S$, tất cả bị chặn bởi $1$, và các tích phân $\frac12 + 2^{-k-1}$ tiến tới $\frac12 = \int_0^1 \mathbf 1_S$. Không thể bỏ chặn $g$: các hàm $f_n = n \mathbf 1_{(0, 1/n)}$ tiến tới $0$ tại mỗi điểm của $[0, 1]$, nhưng $\int_0^1 f_n = 1$ với mọi $n$.
+Với tích phân Riemann, Chương 7 đổi chỗ giới hạn và tích phân khi hội tụ đều (@prop:nsp-integral-limit). Tích phân Lebesgue chỉ cần hội tụ hầu khắp nơi và một cận. Chẳng hạn, $\mathbf 1_{S_k}$ giảm tới $\mathbf 1_S$, tất cả bị chặn bởi $1$, và các tích phân $\frac12 + 2^{-k-1}$ tiến tới $\frac12 = \int_0^1 \mathbf 1_S$. Không thể bỏ cận $g$: các hàm $f_n = n \mathbf 1_{(0, 1/n)}$ tiến tới $0$ tại mỗi điểm của $[0, 1]$, nhưng $\int_0^1 f_n = 1$ với mọi $n$.
 
 ## Tính đầy đủ
 

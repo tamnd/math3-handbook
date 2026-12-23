@@ -23,7 +23,7 @@ Cho $f \colon [0, 1] \to [0, 1]$ liên tục, và cho $0 = c_0 < c_1 < \cdots < 
 Vì $f$ đơn điệu trên $J_i$ và biến các đầu mút của nó tới các điểm $c_p$ và $c_q$, ảnh $f(J_i)$ là khoảng giữa $c_p$ và $c_q$, một hợp của các khoảng $J_j$ với $M_{ij} = 1$. Ánh xạ là giãn trên phân hoạch nếu có một $c > 1$ với $|f(x) - f(y)| \ge c\, |x - y|$ mỗi khi $x$ và $y$ nằm trong cùng một $J_i$.
 
 ::: proposition prop:symb-markov-semiconjugacy (Phép mã hóa của một phân hoạch Markov)
-Cho $J_1, \ldots, J_m$ là một phân hoạch Markov của $f$ với ma trận chuyển $M$, trên đó $f$ giãn, và cho $\Sigma_M$ là dịch con của @eq:symb-sigma-a trên các ký hiệu $1, \ldots, m$. Với mỗi $s \in \Sigma_M$ có đúng một điểm $\pi(s)$ với $f^n(\pi(s)) \in J_{s_n}$ với mọi $n \ge 0$. Ánh xạ $\pi \colon \Sigma_M \to [0, 1]$ liên tục và là toàn ánh, và $\pi \circ \sigma = f \circ \pi$. Một điểm $x$ có đúng một tạo ảnh qua $\pi$, trừ khi quỹ đạo của nó gặp một trong các điểm $c_j$.
+Cho $J_1, \ldots, J_m$ là một phân hoạch Markov của $f$ với ma trận chuyển $M$, trên đó $f$ giãn, và cho $\Sigma_M$ là dịch con của @eq:symb-sigma-a trên các ký hiệu $1, \ldots, m$. Với mỗi $s \in \Sigma_M$ có đúng một điểm $\pi(s)$ với $f^n(\pi(s)) \in J_{s_n}$ với mọi $n \ge 0$. Ánh xạ $\pi \colon \Sigma_M \to [0, 1]$ liên tục và là toàn ánh, và $\pi \circ \sigma = f \circ \pi$. Một điểm $x$ có đúng một nghịch ảnh qua $\pi$, trừ khi quỹ đạo của nó gặp một trong các điểm $c_j$.
 :::
 
 ::: proof

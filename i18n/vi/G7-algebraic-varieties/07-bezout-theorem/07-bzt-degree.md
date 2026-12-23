@@ -28,7 +28,7 @@ Ta so sánh $S(X)$ với một vành đa thức. Theo @thm:vdim-projection có c
 
 *Phép đếm.* Cho $\delta$ là số lớn nhất các phần tử thuần nhất của $S(X)$ độc lập tuyến tính trên $T$. Nó ít nhất là $1$, vì $1$ độc lập tuyến tính. Nó nhiều nhất bằng số phần tử sinh. Cho $u_1, \dots, u_\delta$ là các phần tử như thế, có bậc $a_1, \dots, a_\delta$, và cho $N$ là môđun con tự do với cơ sở này. Với mỗi phần tử thuần nhất $v \in S(X)$ có một dạng $q \ne 0$ trong $T$ với $qv \in N$. Ta áp dụng điều này cho hữu hạn phần tử sinh. Vậy một dạng $q \ne 0$ linh hóa $S(X)/N$, và môđun này hữu hạn sinh trên $T/(q)$. Bây giờ $\dim T_m = \binom{m + r}{r}$, và $\dim (T/(q))_m$ với $m$ đủ lớn là một đa thức bậc nhỏ hơn $r$, hoặc là $0$. Do đó
 $$ \dim_k S(X)_m = \sum_{j = 1}^{\delta} \binom{m - a_j + r}{r} + (\text{nhiều nhất một hằng số nhân với } m^{r - 1}) , $$
-và số hạng cao nhất là $\delta m^r/r!$. Với $r = 0$ số hạng cuối là $0$ khi $m$ đủ lớn.
+và hạng tử cao nhất là $\delta m^r/r!$. Với $r = 0$ số hạng cuối là $0$ khi $m$ đủ lớn.
 :::
 
 ::: definition def:bzt-degree (Bậc)
@@ -37,7 +37,7 @@ Cho $X \subseteq \mathbb{P}^n$ là một đa tạp xạ ảnh khác rỗng có s
 
 ::: example ex:bzt-degrees (Một vài bậc)
 1. $\mathbb{P}^n$ có $P(m) = \binom{m + n}{n}$ và bậc $1$.
-2. Cho $F$ là một dạng bậc $d$ không có nhân tử bội, $n \ge 1$, và $X = V(F)$. Theo tính phân tích duy nhất $(F)$ là một iđêan căn, vậy $I(X) = (F)$ (@thm:pvar-nullstellensatz), và $P_X(m) = \binom{m + n}{n} - \binom{m - d + n}{n}$ có số hạng cao nhất $dm^{n - 1}/(n - 1)!$. Vậy $\deg X = d$. Với một đường cong phẳng $P_X(m) = dm - \frac{1}{2}d(d - 3)$.
+2. Cho $F$ là một dạng bậc $d$ không có nhân tử bội, $n \ge 1$, và $X = V(F)$. Theo tính phân tích duy nhất $(F)$ là một iđêan căn, vậy $I(X) = (F)$ (@thm:pvar-nullstellensatz), và $P_X(m) = \binom{m + n}{n} - \binom{m - d + n}{n}$ có hạng tử cao nhất $dm^{n - 1}/(n - 1)!$. Vậy $\deg X = d$. Với một đường cong phẳng $P_X(m) = dm - \frac{1}{2}d(d - 3)$.
 3. Với $s$ điểm và $m$ đủ lớn có một dạng bậc $m$ khác $0$ tại một điểm và bằng $0$ tại các điểm còn lại: lấy một tích của các dạng tuyến tính. Vậy $P_X = s$, và bậc là số các điểm.
 4. Đường bậc ba xoắn $C$ có $P_C(m) = 3m + 1$ và bậc $3$ (@fig:bzt-hilbert).
 :::
@@ -88,7 +88,7 @@ $$ \sum_Z i_Z(X, F) \deg Z = e \cdot \deg X . $$
 ::: proof
 Theo @thm:vdim-hypersurface thiết diện khác rỗng và mọi thành phần của nó có số chiều $r - 1$. Đặt $I = I(X) + (F)$. Vành $S(X)$ là một miền nguyên, và $F$ khác $0$ trong nó. Vậy với mỗi $m$ dãy
 $$ 0 \longrightarrow S(X)_{m - e} \xrightarrow{\ F\ } S(X)_m \longrightarrow (S/I)_m \longrightarrow 0 $$
-là khớp, và $\dim_k(S/I)_m = P_X(m) - P_X(m - e)$ với $m$ đủ lớn. Với $P_X = \frac{\deg X}{r!}m^r + \cdots$ số hạng cao nhất của hiệu là
+là khớp, và $\dim_k(S/I)_m = P_X(m) - P_X(m - e)$ với $m$ đủ lớn. Với $P_X = \frac{\deg X}{r!}m^r + \cdots$ hạng tử cao nhất của hiệu là
 $$ \frac{\deg X}{r!} \cdot re \cdot m^{r - 1} = \frac{e \deg X}{(r - 1)!}\,m^{r - 1} . $$
 Theo phần 3 của @lem:bzt-filtration, cho $I$ và số chiều $r - 1$, hệ số cao nhất là $\frac{1}{(r - 1)!}\sum_Z i_Z(X, F)\deg Z$.
 :::

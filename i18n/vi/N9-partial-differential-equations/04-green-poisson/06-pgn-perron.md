@@ -20,7 +20,7 @@ Việc dựng một hàm điều hòa dưới dạng một cận trên đúng nh
 
 Theo phép so sánh với hằng số $M$, mỗi $v \in S_g$ thỏa mãn $v \le M$. Vậy cận trên đúng là hữu hạn, và $m \le u_g \le M$.
 
-Ba tính chất của họ này làm cho chứng minh chạy được. Nếu $v_1, v_2 \in S_g$ thì $\max(v_1, v_2) \in S_g$. Nếu $v \in S_g$ và $\bar B \subset U$ là một hình cầu đóng thì nâng điều hòa $V$ của $v$ trên $B$ thuộc $S_g$ và $v \le V$. Nâng điều hòa tồn tại theo @thm:pgn-dirichlet-ball, và nó không làm thay đổi $v$ trên $\partial U$. Cuối cùng, một dãy tăng các hàm điều hòa có một chặn trên thì có giới hạn điều hòa (@cor:plp-harnack-principle).
+Ba tính chất của họ này làm cho chứng minh chạy được. Nếu $v_1, v_2 \in S_g$ thì $\max(v_1, v_2) \in S_g$. Nếu $v \in S_g$ và $\bar B \subset U$ là một hình cầu đóng thì nâng điều hòa $V$ của $v$ trên $B$ thuộc $S_g$ và $v \le V$. Nâng điều hòa tồn tại theo @thm:pgn-dirichlet-ball, và nó không làm thay đổi $v$ trên $\partial U$. Cuối cùng, một dãy tăng các hàm điều hòa có một cận trên thì có giới hạn điều hòa (@cor:plp-harnack-principle).
 
 ::: theorem thm:pgn-perron (Nghiệm Perron là điều hòa) {lean="none: needs the Harnack principle and the harmonic lift on balls of R^n, which Mathlib does not have"}
 Cho $U$ là một tập mở bị chặn và cho $g$ liên tục trên $\partial U$. Khi đó $u_g$ điều hòa trên $U$. Nếu bài toán Dirichlet cho $U$ và $g$ có một nghiệm thì $u_g$ chính là nghiệm này trên $U$.

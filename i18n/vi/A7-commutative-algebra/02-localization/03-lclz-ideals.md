@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đồng cấu vành chuyển iđêan theo cả hai chiều. Theo chiều xuôi, một iđêan sinh ra một iđêan của vành đích. Theo chiều ngược, tạo ảnh của một iđêan là một iđêan.
+Một đồng cấu vành chuyển iđêan theo cả hai chiều. Theo chiều xuôi, một iđêan sinh ra một iđêan của vành đích. Theo chiều ngược, nghịch ảnh của một iđêan là một iđêan.
 
 ::: definition def:lclz-extended-contracted (Iđêan mở rộng và iđêan co)
 Cho $\varphi : A \to B$ là một đồng cấu vành. Với một iđêan $I$ của $A$, **iđêan mở rộng** là iđêan $\varphi(I)B$ của $B$ sinh bởi $\varphi(I)$. Với một iđêan $J$ của $B$, **iđêan co** là $\varphi^{-1}(J)$, một iđêan của $A$.

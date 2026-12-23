@@ -4,3 +4,5 @@
 'tens': 'chục'
 'ones': 'đơn vị'
 '(b)~make the biggest number': '(b)~lập số lớn nhất'
+alt:
+  s2-game-biggest: '(a) Gieo ba con xúc xắc: các con xúc xắc ra 2, 5 và 4. (b) Lập số lớn nhất: ba ô có tên trăm, chục và đơn vị chứa các chữ số 5, 4 và 2.'

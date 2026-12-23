@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.77pt" height="109.55pt" viewBox="0 0 186.77 109.55">
 <!-- figure a1-parallelepiped from figs/A1/a1-parallelepiped.py, function parallelepiped; fig:parallelepiped -->
-<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "f42201f5d51edac6a980f0d53b4f7d7dc3d77e7713516e486d64f85f1aeaf476"}</metadata>
+<metadata id="m3-figure">{"name": "a1-parallelepiped", "source": "figs/A1/a1-parallelepiped.py", "function": "parallelepiped", "labels": ["fig:parallelepiped"], "sha256": "632d609a61ec0d72e1156ba066f59afc79d4fa417409122195b60af7f0b20068", "alt": "A slanted box on arrows u, v and w from one corner. The base on u and v is shaded and marked 4. A dashed segment marked 1.5 drops from the tip of w to the base. The hidden edges are dotted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="54.26pt" viewBox="0 0 377.34 54.26">
 <!-- figure s2-count-199-to-200 from figs/S2/s2-count-199-to-200.py, function steps; fig:count-199-to-200 -->
-<metadata id="m3-figure">{"name": "s2-count-199-to-200", "source": "figs/S2/s2-count-199-to-200.py", "function": "steps", "labels": ["fig:count-199-to-200"], "sha256": "1971f32b23234cf5d46ca7d60a6bd93886c145270c7a80d9be28a0d6dec82bbe"}</metadata>
+<metadata id="m3-figure">{"name": "s2-count-199-to-200", "source": "figs/S2/s2-count-199-to-200.py", "function": "steps", "labels": ["fig:count-199-to-200"], "sha256": "3628236653c5abc1c6d9ca5a89a4427b8ca314bbeb22555e6266961936a471c0", "alt": "Three groups of blocks side by side. (a) 199 and one more: 1 flat, 9 rods and 10 small cubes, the last cube white. (b) Ten ones make a ten: 1 flat and 10 rods, the last rod white. (c) Ten tens make a hundred: 2 flats, the second one white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

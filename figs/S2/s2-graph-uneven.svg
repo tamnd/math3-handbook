@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.74pt" height="87.18pt" viewBox="0 0 299.74 87.18">
 <!-- figure s2-graph-uneven from figs/S2/s2-graph-uneven.py, function uneven; fig:pic-uneven -->
-<metadata id="m3-figure">{"name": "s2-graph-uneven", "source": "figs/S2/s2-graph-uneven.py", "function": "uneven", "labels": ["fig:pic-uneven"], "sha256": "d8bdf8fc51b8a7f615fc9c620a2835e0fe9d6b311ff948aea02569f17cfc5eaa"}</metadata>
+<metadata id="m3-figure">{"name": "s2-graph-uneven", "source": "figs/S2/s2-graph-uneven.py", "function": "uneven", "labels": ["fig:pic-uneven"], "sha256": "d04e73bef066a813e2f2f601ad64e054198e7a4fd1e4935f8a17ecc576c751f2", "alt": "Two rows of fruit with no grid. The apple row has 5 apples spread far apart across the whole width. The banana row below has 6 bananas packed close together, and it ends well before the apple row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

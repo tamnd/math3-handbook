@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Biệt thức là một số. Nó nói rằng một nguyên tố trên $p$ có $e > 1$, nhưng không nói đó là nguyên tố nào, và nó không nói gì về một mở rộng $L$ của $K$. Trong mục này ta tìm một iđêan của $\mathcal{O}_L$ mà các nhân tử nguyên tố của nó chính là các nguyên tố rẽ nhánh $\mathfrak{P}$. Với $K = \mathbb{Q}$, chuẩn của nó là $\lvert d_L \rvert$. Ý tưởng là hỏi xem một tập có thể lớn hơn $\mathcal{O}_L$ bao nhiêu khi mọi vết vẫn phải là số nguyên.
+Biệt thức là một số. Nó nói rằng một nguyên tố trên $p$ có $e > 1$, nhưng không nói đó là nguyên tố nào, và nó không nói gì về một mở rộng $L$ của $K$. Trong mục này ta tìm một iđêan của $\mathcal{O}_L$ mà các nhân tử nguyên tố của nó chính là các nguyên tố phân nhánh $\mathfrak{P}$. Với $K = \mathbb{Q}$, chuẩn của nó là $\lvert d_L \rvert$. Ý tưởng là hỏi xem một tập có thể lớn hơn $\mathcal{O}_L$ bao nhiêu khi mọi vết vẫn phải là số nguyên.
 
 ## Đối ngẫu của vành các số nguyên
 
@@ -67,7 +67,7 @@ Trong các ví dụ này, cả hai nguyên tố có $e = 2$ trong trường th�
 ## Số mũ tại một nguyên tố
 
 ::: theorem thm:ramk-different-exponent (Các số mũ của iđêan sai phân)
-Cho $\mathfrak{P}$ là một nguyên tố của $L$ trên nguyên tố $\mathfrak{p}$ của $K$, với chỉ số rẽ nhánh $e$. Khi đó $\mathfrak{P}^{e-1}$ chia hết $\mathfrak{D}_{L/K}$. Số mũ của $\mathfrak{P}$ trong $\mathfrak{D}_{L/K}$ bằng $e - 1$ khi và chỉ khi $e$ không chia hết cho đặc số của $\mathcal{O}_K/\mathfrak{p}$.
+Cho $\mathfrak{P}$ là một nguyên tố của $L$ trên nguyên tố $\mathfrak{p}$ của $K$, với chỉ số phân nhánh $e$. Khi đó $\mathfrak{P}^{e-1}$ chia hết $\mathfrak{D}_{L/K}$. Số mũ của $\mathfrak{P}$ trong $\mathfrak{D}_{L/K}$ bằng $e - 1$ khi và chỉ khi $e$ không chia hết cho đặc số của $\mathcal{O}_K/\mathfrak{p}$.
 :::
 
 ::: proof
@@ -84,7 +84,7 @@ $$ \operatorname{Tr}_{L/K}(x) \bmod \mathfrak{p} = e \cdot \operatorname{Tr}_{\e
 Vì $\mathfrak{q}$ và $\mathfrak{P}$ nguyên tố cùng nhau, $\bar x$ nhận mọi giá trị trong $\ell$. Mở rộng $\ell$ của trường hữu hạn $k$ là tách được, nên $\operatorname{Tr}_{\ell/k}$ không phải là ánh xạ không. Vậy $\operatorname{Tr}_{L/K}(\mathfrak{q}) \subseteq \mathfrak{p}$ đúng khi và chỉ khi $e = 0$ trong $k$. Theo @eq:ramk-trace-criterion, $\mathfrak{P}^e$ chia hết $\mathfrak{D}_{L/K}$ khi và chỉ khi đặc số của $k$ chia hết $e$.
 :::
 
-Với $e = 1$ định lý nói rằng $\mathfrak{P}$ không chia hết $\mathfrak{D}_{L/K}$. Với $e \geq 2$ thì nó chia hết. Vậy *các nhân tử nguyên tố của $\mathfrak{D}_{L/K}$ là các nguyên tố $\mathfrak{P}$ với $e(\mathfrak{P}/\mathfrak{p}) \geq 2$*, và chỉ có hữu hạn nguyên tố của $K$ rẽ nhánh trong $L$. Với $K = \mathbb{Q}$, chuẩn lại cho ta @thm:ramk-discriminant, và còn hơn thế: nếu $p$ không chia hết số $e_i$ nào thì số mũ của $p$ trong $d_K$ là $\sum (e_i - 1)f_i$. Với $p = 503$ trong trường của Dedekind, số này là $1$. Sự rẽ nhánh với $e$ nguyên tố cùng nhau với đặc số được gọi là thuần, và nếu không thì nó là hoang dại. Số nguyên tố $2$ rẽ nhánh hoang dại trong $\mathbb{Q}(\sqrt{-5})$ và rẽ nhánh thuần trong $\mathbb{Q}(\sqrt[3]{2})$.
+Với $e = 1$ định lý nói rằng $\mathfrak{P}$ không chia hết $\mathfrak{D}_{L/K}$. Với $e \geq 2$ thì nó chia hết. Vậy *các nhân tử nguyên tố của $\mathfrak{D}_{L/K}$ là các nguyên tố $\mathfrak{P}$ với $e(\mathfrak{P}/\mathfrak{p}) \geq 2$*, và chỉ có hữu hạn nguyên tố của $K$ phân nhánh trong $L$. Với $K = \mathbb{Q}$, chuẩn lại cho ta @thm:ramk-discriminant, và còn hơn thế: nếu $p$ không chia hết số $e_i$ nào thì số mũ của $p$ trong $d_K$ là $\sum (e_i - 1)f_i$. Với $p = 503$ trong trường của Dedekind, số này là $1$. Sự phân nhánh với $e$ nguyên tố cùng nhau với đặc số được gọi là thuần, và nếu không thì nó là hoang dại. Số nguyên tố $2$ phân nhánh hoang dại trong $\mathbb{Q}(\sqrt{-5})$ và phân nhánh thuần trong $\mathbb{Q}(\sqrt[3]{2})$.
 
 ## Tháp
 
@@ -96,7 +96,7 @@ Vậy $d_K^{[L : K]}$ chia hết $d_L$.
 
 Chứng minh là @exr:ramk-tower. Đây là công thức mà Chương 2 đã báo trước sau @ex:nrmd-i-sqrt5. Với $L = \mathbb{Q}(i, \sqrt5)$ ta có $d_L = 400$, và ba trường con bậc hai cho
 $$ 400 = (-4)^2 \cdot 25 = 5^2 \cdot 16 = (-20)^2 \cdot 1 . $$ {#eq:ramk-400}
-Các thừa số cuối là chuẩn của các iđêan sai phân tương đối. Vậy trên $\mathbb{Q}(\sqrt{-5})$ iđêan sai phân là $(1)$, và không nguyên tố nào của $\mathbb{Q}(\sqrt{-5})$ rẽ nhánh trong $L$.
+Các thừa số cuối là chuẩn của các iđêan sai phân tương đối. Vậy trên $\mathbb{Q}(\sqrt{-5})$ iđêan sai phân là $(1)$, và không nguyên tố nào của $\mathbb{Q}(\sqrt{-5})$ phân nhánh trong $L$.
 
 ::: check chk:ramk-different
 1. Tìm iđêan sai phân của $\mathbb{Q}(\sqrt5)$ từ định nghĩa, và kiểm tra chuẩn của nó.

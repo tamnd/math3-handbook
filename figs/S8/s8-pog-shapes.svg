@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="150.94pt" viewBox="0 0 376.97 150.94">
 <!-- figure s8-pog-shapes from figs/S8/s8-pog-shapes.py, function shapes; fig:pog-shapes -->
-<metadata id="m3-figure">{"name": "s8-pog-shapes", "source": "figs/S8/s8-pog-shapes.py", "function": "shapes", "labels": ["fig:pog-shapes"], "sha256": "5cca7606838404bc33962434355373f3e3268fb9e8be975ba30e7982f71c8d68"}</metadata>
+<metadata id="m3-figure">{"name": "s8-pog-shapes", "source": "figs/S8/s8-pog-shapes.py", "function": "shapes", "labels": ["fig:pog-shapes"], "sha256": "ff956160fc9cac4ca5b1abf2c041569e5c3b93b40da00c3ffea14ea6406df32b", "alt": "Two grids, 0 to 6 across and 0 to 4 up. (a) A shaded rectangle with corners at (1, 1), (5, 1), (5, 3) and (1, 3); its bottom side is marked 4 and its left side 2. (b) Dots at (2, 1), (4, 1) and (4, 3), joined by solid sides. Dashed sides lead to a dashed ring with a question mark, above (2, 1) and level with (4, 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

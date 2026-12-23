@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:laur-classification
-1. $\frac{1 - \cos z}{z^2} = \frac12 - \frac{z^2}{24} + \cdots$ có một điểm bất thường bỏ được với giá trị $\frac12$. $\frac{\cos z}{z^3}$ có một cực điểm. $z \sin \frac1z = \sum_k (-1)^k z^{-2k}/(2k + 1)!$ có một điểm bất thường cốt yếu.
+1. $\frac{1 - \cos z}{z^2} = \frac12 - \frac{z^2}{24} + \cdots$ có một điểm kỳ dị bỏ được với giá trị $\frac12$. $\frac{\cos z}{z^3}$ có một cực điểm. $z \sin \frac1z = \sum_k (-1)^k z^{-2k}/(2k + 1)!$ có một điểm kỳ dị cốt yếu.
 2. $\frac{e^z}{z^2} = \frac{1}{z^2} + \frac1z + \frac12 + \cdots$, nên phần chính là $\frac{1}{z^2} + \frac1z$.
 3. $|z f(z)| \le |z|^{1/2} \to 0$, nên dạng tổng quát của @thm:laur-riemann-removable áp dụng được. Hàm mở rộng liên tục tại $0$, nên $f$ bị chặn gần $0$.
 :::
@@ -39,8 +39,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:laur-infinity
-1. $\frac{z^3 + 1}{z - 2}$ có một cực điểm cấp $2$ tại $\infty$. $\sin z$ có một điểm bất thường cốt yếu ở đó. $e^{1/z}$ có một điểm bất thường bỏ được với giá trị $1$.
-2. Đặt $g(w) = f(1/w)$. Khi đó $|w^3 g(w)| \le 5$ với $0 < |w| \le 1$, nên $w^3 g(w)$ có một điểm bất thường bỏ được tại $0$, và $g$ có một cực điểm cấp không quá $3$ hoặc một điểm bất thường bỏ được ở đó. Theo @thm:laur-entire-polynomial, $f$ là một đa thức bậc không quá $3$.
+1. $\frac{z^3 + 1}{z - 2}$ có một cực điểm cấp $2$ tại $\infty$. $\sin z$ có một điểm kỳ dị cốt yếu ở đó. $e^{1/z}$ có một điểm kỳ dị bỏ được với giá trị $1$.
+2. Đặt $g(w) = f(1/w)$. Khi đó $|w^3 g(w)| \le 5$ với $0 < |w| \le 1$, nên $w^3 g(w)$ có một điểm kỳ dị bỏ được tại $0$, và $g$ có một cực điểm cấp không quá $3$ hoặc một điểm kỳ dị bỏ được ở đó. Theo @thm:laur-entire-polynomial, $f$ là một đa thức bậc không quá $3$.
 3. $\frac{z^3}{z^2 - 1} = z + \frac{z}{z^2 - 1} = z + z^{-1} + z^{-3} + \cdots$ với $|z| > 1$, nên phần chính tại $\infty$ là $z$.
 :::
 
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: solution exr:laur-types
 1. $\frac{z^2 - 1}{z - 1} = z + 1$ với $z \ne 1$: bỏ được, với giá trị $2$. $\frac{\sin z}{z^2} = \frac1z - \frac{z}{6} + \cdots$: một cực điểm đơn.
 2. $z^2 \sin \frac1z = \sum_k (-1)^k z^{1 - 2k}/(2k + 1)!$ và $\cos \frac1z = \sum_k (-1)^k z^{-2k}/(2k)!$ có vô hạn lũy thừa âm: cả hai đều là cốt yếu.
-3. Theo @eq:laur-bernoulli, $\frac{1}{e^z - 1} = \frac1z \cdot \frac{z}{e^z - 1} = \frac1z - \frac12 + \frac{z}{12} - \cdots$. Vậy điểm bất thường là bỏ được, với giá trị $-\frac12$.
+3. Theo @eq:laur-bernoulli, $\frac{1}{e^z - 1} = \frac1z \cdot \frac{z}{e^z - 1} = \frac1z - \frac12 + \frac{z}{12} - \cdots$. Vậy điểm kỳ dị là bỏ được, với giá trị $-\frac12$.
 :::
 
 ::: solution exr:laur-pole-orders
@@ -120,12 +120,12 @@ với $0 < |z| < \pi/2$, nơi cả hai chuỗi đều hội tụ. Số hạng v�
 
 ::: solution exr:laur-cw-proof
 1. Theo @thm:laur-casorati-weierstrass, mỗi $D'(a, 1/n)$ chứa một điểm $z_n$ với $|f(z_n) - w| < 1/n$.
-2. Theo @thm:laur-entire-polynomial, $\infty$ là một điểm bất thường cốt yếu của $f$, nên $g(u) = f(1/u)$ có một điểm bất thường cốt yếu tại $0$. Phần 1 cho $u_n \to 0$ với $g(u_n) \to w$. Đặt $z_n = 1/u_n$.
-3. Nếu $f^2$ bị chặn gần $a$, thì $f$ sẽ bị chặn gần $a$, và $a$ sẽ là bỏ được đối với $f$. Nếu $|f^2| \to \infty$, thì $|f| \to \infty$, và $a$ sẽ là một cực điểm của $f$. Vậy $f^2$ không bị chặn gần $a$ và cũng không dần tới $\infty$, nên điểm bất thường của nó là cốt yếu.
+2. Theo @thm:laur-entire-polynomial, $\infty$ là một điểm kỳ dị cốt yếu của $f$, nên $g(u) = f(1/u)$ có một điểm kỳ dị cốt yếu tại $0$. Phần 1 cho $u_n \to 0$ với $g(u_n) \to w$. Đặt $z_n = 1/u_n$.
+3. Nếu $f^2$ bị chặn gần $a$, thì $f$ sẽ bị chặn gần $a$, và $a$ sẽ là bỏ được đối với $f$. Nếu $|f^2| \to \infty$, thì $|f| \to \infty$, và $a$ sẽ là một cực điểm của $f$. Vậy $f^2$ không bị chặn gần $a$ và cũng không dần tới $\infty$, nên điểm kỳ dị của nó là cốt yếu.
 :::
 
 ::: solution exr:laur-rational-proof
-1. Gần $a_j$, $f = g_j/(z - a_j)^{m_j}$ theo @thm:laur-pole-order, nên $Qf$ có một điểm bất thường bỏ được ở đó và mở rộng thành một hàm nguyên. Tại $\infty$, $f$ bị chặn hoặc có một cực điểm cấp $m$ nào đó, nên $|f(z)| \le C |z|^m$ khi $|z|$ lớn, và $|Q f| \le C' |z|^{m + \deg Q}$. Khi đó $u^{m + \deg Q} (Qf)(1/u)$ bị chặn gần $0$, nên $Qf$ có một cực điểm hoặc một điểm bất thường bỏ được tại $\infty$. Theo @thm:laur-entire-polynomial, $Qf$ là một đa thức, và $f = (Qf)/Q$.
+1. Gần $a_j$, $f = g_j/(z - a_j)^{m_j}$ theo @thm:laur-pole-order, nên $Qf$ có một điểm kỳ dị bỏ được ở đó và mở rộng thành một hàm nguyên. Tại $\infty$, $f$ bị chặn hoặc có một cực điểm cấp $m$ nào đó, nên $|f(z)| \le C |z|^m$ khi $|z|$ lớn, và $|Q f| \le C' |z|^{m + \deg Q}$. Khi đó $u^{m + \deg Q} (Qf)(1/u)$ bị chặn gần $0$, nên $Qf$ có một cực điểm hoặc một điểm kỳ dị bỏ được tại $\infty$. Theo @thm:laur-entire-polynomial, $Qf$ là một đa thức, và $f = (Qf)/Q$.
 2. Viết $f = P/Q$ không có không điểm chung, $p = \deg P$, $q = \deg Q$. Trong $\mathbb{C}$, $f$ có $p$ không điểm và $q$ cực điểm, tính cả cấp, theo định lý cơ bản của đại số (@thm:cif-fta) và @eq:laur-quotient. Với $P^*(u) = u^p P(1/u)$ và $Q^*(u) = u^q Q(1/u)$, các đa thức có giá trị khác không tại $0$, ta có $f(1/u) = u^{q - p} P^*(u)/Q^*(u)$. Vậy tại $\infty$ có một không điểm cấp $q - p$ nếu $q > p$ và một cực điểm cấp $p - q$ nếu $p > q$. Tổng cộng có $\max(p, q)$ không điểm và $\max(p, q)$ cực điểm.
 3. Với $w \in \mathbb{C}$, $f - w$ là hàm hữu tỉ có cùng các cực điểm như $f$, nên nó có $\max(p, q)$ không điểm. Giá trị $\infty$ được nhận tại các cực điểm, $\max(p, q)$ lần.
 :::

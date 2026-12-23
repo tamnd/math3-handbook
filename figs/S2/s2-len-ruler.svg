@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="50.65pt" viewBox="0 0 302.16 50.65">
 <!-- figure s2-len-ruler from figs/S2/s2-len-ruler.py, function read; fig:len-ruler -->
-<metadata id="m3-figure">{"name": "s2-len-ruler", "source": "figs/S2/s2-len-ruler.py", "function": "read", "labels": ["fig:len-ruler"], "sha256": "82da681e746506d9fdf76f5a2d356d2f43ab99b04a7918edb8ad039c442c1a07"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-ruler", "source": "figs/S2/s2-len-ruler.py", "function": "read", "labels": ["fig:len-ruler"], "sha256": "abdc1594514760e39bd77faa595169d3477d38fe0de4a55f3425a89a8f8064ef", "alt": "A pencil lies on a ruler numbered 0 to 10. Its end is at the 0, and a dashed line goes down from its tip to the 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

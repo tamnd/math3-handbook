@@ -49,7 +49,7 @@ $n! \sim \sqrt{2\pi n} \, (n/e)^n$.
 ::: proof
 Với $A(z) = e^z$, $a(r) = b(r) = r$ và $r_n = n$, và @eq:acf-cauchy trở thành
 $$ \frac{1}{n!} = \frac{e^n}{n^n} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{n g(\theta)} \, d\theta , \qquad g(\theta) = e^{i\theta} - 1 - i\theta . $$
-Theo công thức Taylor, $g(\theta) = -\theta^2/2 + E(\theta)$ với $\lvert E(\theta) \rvert \le \lvert \theta \rvert^3 / 6$, và phần thực của $g$ là $\cos\theta - 1 \le -2\theta^2/\pi^2$ với $\lvert \theta \rvert \le \pi$. Tách tích phân tại $\lvert \theta \rvert = \delta = n^{-2/5}$. Với $\lvert \theta \rvert \le \delta$, $n \lvert E(\theta) \rvert \le n^{-1/5}/6$, nên hàm dưới dấu tích phân là $e^{-n\theta^2/2} \bigl(1 + O(n^{-1/5})\bigr)$. Tích phân của $e^{-n\theta^2/2}$ trên $\lvert \theta \rvert \le \delta$ khác $\sqrt{2\pi/n}$ ít hơn $2\sqrt{2\pi/n} \, e^{-n^{1/5}/2}$, theo chặn $e^{-x^2/2}$ cho khối lượng của một phân phối chuẩn tắc vượt quá $x$, ở đây với $x = \delta \sqrt n = n^{1/10}$. Với $\delta \le \lvert \theta \rvert \le \pi$, hàm dưới dấu tích phân nhiều nhất là $e^{-2 n^{1/5}/\pi^2}$, tức là $o(1/\sqrt n)$. Vậy tích phân bằng $\sqrt{2\pi/n} \, (1 + o(1))$, và $1/n! \sim e^n / \bigl(n^n \sqrt{2\pi n}\bigr)$.
+Theo công thức Taylor, $g(\theta) = -\theta^2/2 + E(\theta)$ với $\lvert E(\theta) \rvert \le \lvert \theta \rvert^3 / 6$, và phần thực của $g$ là $\cos\theta - 1 \le -2\theta^2/\pi^2$ với $\lvert \theta \rvert \le \pi$. Tách tích phân tại $\lvert \theta \rvert = \delta = n^{-2/5}$. Với $\lvert \theta \rvert \le \delta$, $n \lvert E(\theta) \rvert \le n^{-1/5}/6$, nên hàm dưới dấu tích phân là $e^{-n\theta^2/2} \bigl(1 + O(n^{-1/5})\bigr)$. Tích phân của $e^{-n\theta^2/2}$ trên $\lvert \theta \rvert \le \delta$ khác $\sqrt{2\pi/n}$ ít hơn $2\sqrt{2\pi/n} \, e^{-n^{1/5}/2}$, theo cận $e^{-x^2/2}$ cho khối lượng của một phân phối chuẩn tắc vượt quá $x$, ở đây với $x = \delta \sqrt n = n^{1/10}$. Với $\delta \le \lvert \theta \rvert \le \pi$, hàm dưới dấu tích phân nhiều nhất là $e^{-2 n^{1/5}/\pi^2}$, tức là $o(1/\sqrt n)$. Vậy tích phân bằng $\sqrt{2\pi/n} \, (1 + o(1))$, và $1/n! \sim e^n / \bigl(n^n \sqrt{2\pi n}\bigr)$.
 :::
 
 ::: lean cor:acf-stirling
@@ -79,10 +79,10 @@ Các [[involution|phép đối hợp]] của $[n]$ có hàm sinh mũ $e^{z + z^2
 3. lặp cho tới khi $\lvert \log a(e^s) - \log n \rvert < 10^{-14}$:
 4. | $s \gets s - \bigl(\log a(e^s) - \log n\bigr) \, a(e^s) / b(e^s)$
 5. $r \gets e^s$
-6. trả về $\log A(r) - n \log r - \tfrac12 \log\bigl(2\pi b(r)\bigr)$, logarit của @eq:acf-saddle-estimate
+6. trả về $\log A(r) - n \log r - \tfrac12 \log\bigl(2\pi b(r)\bigr)$, lôgarit của @eq:acf-saddle-estimate
 :::
 
-Hàm `SaddleLog` trong `examples/D2/asymptotics` chạy thuật toán này. Nó làm việc với logarit, vì $r^n$ tràn số `float64` với các số Bell khi vượt quá $n = 464$:
+Hàm `SaddleLog` trong `examples/D2/asymptotics` chạy thuật toán này. Nó làm việc với lôgarit, vì $r^n$ tràn số `float64` với các số Bell khi vượt quá $n = 464$:
 
 ```go file=examples/D2/asymptotics/saddle.go region=saddle
 s, logn := s0, math.Log(float64(n))

@@ -4,3 +4,5 @@
 'running': 'chạy'
 'tennis': 'quần vợt'
 'Our sports': 'Môn thể thao của chúng mình'
+alt:
+  s3-mile-graph: 'Một biểu đồ cột có tiêu đề Môn thể thao của chúng mình. Thang chia bên trái từ 0 đến 35, bước 5, mỗi vạch có một đường kẻ ngang. Các cột từ trái sang phải: bóng đá dừng ở đường 30, bơi ở 15, chạy ở 20 và quần vợt ở 10.'

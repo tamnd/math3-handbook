@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.71pt" height="100.68pt" viewBox="0 0 179.71 100.68">
 <!-- figure s16-pgm-divide from figs/S16/s16-pgm-midpoints.py, function divide; fig:pgm-divide -->
-<metadata id="m3-figure">{"name": "s16-pgm-divide", "source": "figs/S16/s16-pgm-midpoints.py", "function": "divide", "labels": ["fig:pgm-divide"], "sha256": "e6ccf49178b36e8bf3941ca7b418fa76d07f27cf2ef0e0dacd8e462f38ea54ce"}</metadata>
+<metadata id="m3-figure">{"name": "s16-pgm-divide", "source": "figs/S16/s16-pgm-midpoints.py", "function": "divide", "labels": ["fig:pgm-divide"], "sha256": "f6b2d86853263f140c62f2364ac3b09321db23e447f15bbac94d8f406079f4ac", "alt": "A horizontal segment AB. A ray from A rises to the right through P1, P2, P3, one tick on each step. Segment P3B is solid; dashed segments from P2 and P1, in the same direction, meet AB at Q2 and Q1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

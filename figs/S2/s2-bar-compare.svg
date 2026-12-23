@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="87.62pt" viewBox="0 0 302.15 87.62">
 <!-- figure s2-bar-compare from figs/S2/s2-bar-compare.py, function compare; fig:bar-compare -->
-<metadata id="m3-figure">{"name": "s2-bar-compare", "source": "figs/S2/s2-bar-compare.py", "function": "compare", "labels": ["fig:bar-compare"], "sha256": "9c166436c2e6232d2e4f49b32cb501f39248f795d3c594b4d9190ee05e51cc9d"}</metadata>
+<metadata id="m3-figure">{"name": "s2-bar-compare", "source": "figs/S2/s2-bar-compare.py", "function": "compare", "labels": ["fig:bar-compare"], "sha256": "c30d12733b1d46306486067d1c37fde1010db2db8a22556264a9816f1207c25a", "alt": "Two bars that start at the same place on the left. Lan's bar, on top, is longer and shows 132. Ben's bar, below, shows 87, and after it a dashed box reaches to the end of Lan's bar, with a brace under it and a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

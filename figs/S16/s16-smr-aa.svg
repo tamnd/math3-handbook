@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.12pt" height="104.02pt" viewBox="0 0 210.12 104.02">
 <!-- figure s16-smr-aa from figs/S16/s16-smr-similar.py, function aa; fig:smr-aa -->
-<metadata id="m3-figure">{"name": "s16-smr-aa", "source": "figs/S16/s16-smr-similar.py", "function": "aa", "labels": ["fig:smr-aa"], "sha256": "67dc2a586150a899229d37476cd7a1eb0273f92cf04790b9c531d1049a6c3f32"}</metadata>
+<metadata id="m3-figure">{"name": "s16-smr-aa", "source": "figs/S16/s16-smr-similar.py", "function": "aa", "labels": ["fig:smr-aa"], "sha256": "618cb93e637a478c309ffc948a9985871ddd812c60b489380e4029dbffe9c61a", "alt": "Left: a large triangle ABC, A at the top, B bottom left, C bottom right; B prime on AB and C prime on AC, joined by a dashed segment level with BC. Right: a smaller triangle DEF, the same way round. One tick on AB prime and on DE. Blue arcs at A and D; green arcs at B, B prime and E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

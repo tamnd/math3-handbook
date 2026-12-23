@@ -22,7 +22,7 @@ Sau chương này bạn có thể:
 - dùng thặng dư để quyết định một hàm phân hình với các phần chính cho trước có tồn tại hay không;
 - giải thích từng bước của chứng minh: đối đồng điều thứ nhất $H^1(D)$, bước đi từ $D$ đến $D + p$, đẳng thức $h^1(0) = g$, và đối ngẫu Serre;
 - chứng minh rằng một mặt giống $0$ là $\mathbb{P}^1$, và tìm phương trình bậc ba của một mặt giống $1$;
-- tìm các vi phân chỉnh hình của một đường cong phẳng trơn, và dùng chặn Clifford cho các ước đặc biệt;
+- tìm các vi phân chỉnh hình của một đường cong phẳng trơn, và dùng cận Clifford cho các ước đặc biệt;
 - tìm các khoảng trống và trọng số tại một điểm, bằng tay và bằng gói Go `riemannroch`, và định vị các điểm Weierstrass của các mặt siêu eliptic và của hai đường bậc bốn.
 
 ## Kiến thức cần có

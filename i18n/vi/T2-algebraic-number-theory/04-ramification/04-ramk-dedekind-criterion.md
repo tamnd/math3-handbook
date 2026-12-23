@@ -36,7 +36,7 @@ Trong cả hai trường hợp, một phần tử sinh ra iđêan tối đại c
 :::
 
 ::: example ex:ramk-criterion-pure (Các đa thức bậc ba thuần túy tại 3)
-Cho $f(x) = x^3 - m$ với $m$ không có nhân tử lập phương, $m > 1$. Modulo $3$ nó là $(x - m)^3$, vì $m^3 \equiv m$. Ở đây
+Cho $f(x) = x^3 - m$ với $m$ không có ước lập phương, $m > 1$. Modulo $3$ nó là $(x - m)^3$, vì $m^3 \equiv m$. Ở đây
 $$ x^3 - m = (x - m)^3 + 3u(x) , \qquad u(x) = mx^2 - m^2x + \frac{m^3 - m}{3} , $$
 và $\bar h_1(x) = x - m$ chia hết $\bar u(x)$ khi và chỉ khi $u(m) = (m^3 - m)/3$ chia hết cho $3$. Vậy $3$ chia hết chỉ số của $\sqrt[3]{m}$ khi và chỉ khi $m^3 \equiv m \pmod 9$, tức là khi $m \equiv 0, 1$ hoặc $8 \pmod 9$. Với $m = 2$, chỉ số nguyên tố cùng nhau với $3$. Với $m = 10$ thì không, và chứng minh tạo ra số nguyên còn thiếu $z = (\theta - 10)^2/3$. Nó khác số nguyên $(1 + \theta + \theta^2)/3$ của Chương 2 ở phần tử $33 - 7\theta$ của $\mathbb{Z}[\theta]$.
 :::

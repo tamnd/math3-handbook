@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:lyap-scalar {level=1}
-Với mỗi phương trình, tính $\dot V$ với $V = x^2$. Tìm một khoảng chứa $0$ mà trên đó $V$ là một hàm Lyapunov chặt, và cho biết @thm:lyap-asymptotic và @prop:lyap-sublevel cho ta điều gì.
+Với mỗi phương trình, tính $\dot V$ với $V = x^2$. Tìm một khoảng chứa $0$ mà trên đó $V$ là một hàm Lyapunov ngặt, và cho biết @thm:lyap-asymptotic và @prop:lyap-sublevel cho ta điều gì.
 
 1. $x' = -x^3$.
 2. $x' = -x + x^3$.

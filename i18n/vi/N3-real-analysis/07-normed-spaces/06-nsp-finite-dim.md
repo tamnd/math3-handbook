@@ -32,7 +32,7 @@ Cho $V$ là một không gian định chuẩn hữu hạn chiều.
 ::: proof
 Đặt $\Phi(c) = \sum_k c_k e_k$ với một cơ sở của $V$. Theo @prop:nsp-norms-equivalent, có $a, b > 0$ với $a \lVert c \rVert_1 \le \lVert \Phi(c) \rVert \le b \lVert c \rVert_1$. Vậy $\Phi$ và ánh xạ ngược của nó là các ánh xạ Lipschitz. Chúng gửi dãy Cauchy thành dãy Cauchy, dãy hội tụ thành dãy hội tụ, và tập bị chặn thành tập bị chặn. Phần 1 suy ra từ tính đầy đủ của $\mathbb{R}^n$ (@prop:cmpl-rm-complete). Phần 2 suy ra từ phần 1 và @thm:cmpl-closed-subspace. Với phần 3, cho $T$ tuyến tính. Khi đó
 $$ \lVert Tx \rVert \le \sum_k |c_k| \, \lVert Te_k \rVert \le \Big( \max_k \lVert Te_k \rVert \Big) \lVert x \rVert_1 \le \frac{\max_k \lVert Te_k \rVert}{a} \lVert x \rVert . $$
-Với phần 4, cho $A \subseteq V$ đóng và bị chặn. Tạo ảnh của nó qua $\Phi$ đóng và bị chặn trong $\mathbb{R}^n$, nên nó compact theo @thm:cpt-heine-borel. Ảnh $A$ của nó qua $\Phi$ compact theo @thm:mcont-compact-image. Các tập compact là đóng và bị chặn trong mỗi không gian mêtric, theo @prop:cpt-closed-bounded.
+Với phần 4, cho $A \subseteq V$ đóng và bị chặn. Nghịch ảnh của nó qua $\Phi$ đóng và bị chặn trong $\mathbb{R}^n$, nên nó compact theo @thm:cpt-heine-borel. Ảnh $A$ của nó qua $\Phi$ compact theo @thm:mcont-compact-image. Các tập compact là đóng và bị chặn trong mỗi không gian mêtric, theo @prop:cpt-closed-bounded.
 :::
 
 ::: lean cor:nsp-finite-dim

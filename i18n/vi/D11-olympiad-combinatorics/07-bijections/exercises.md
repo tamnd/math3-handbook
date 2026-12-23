@@ -55,7 +55,7 @@ Quanh một bàn tròn có $2n$ người ngồi, đánh số $1, \dots, 2n$ theo
 :::
 
 ::: exercise exr:bij-surjection-zero {level=2}
-Cho $m, n \ge 1$. Cho $X$ là tập các cặp $(S, h)$, trong đó $S \subseteq [n]$ và $h$ là một ánh xạ từ $[m]$ đến $[n] \setminus S$, với dấu $(-1)^{\lvert S \rvert}$. (a) Chứng minh rằng tổng các dấu bằng $\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m$. (b) Cho $\varphi$ thêm phần tử nhỏ nhất của $[n]$ không phải là giá trị của $h$ vào $S$, hoặc bỏ nó ra khỏi $S$. Chứng minh rằng $\varphi$ là một phép đối hợp đổi dấu, và tìm các điểm cố định của nó. (c) Suy ra rằng tổng bằng 0 khi $m < n$ và bằng $n!$ khi $m = n$.
+Cho $m, n \ge 1$. Cho $X$ là tập các cặp $(S, h)$, trong đó $S \subseteq [n]$ và $h$ là một ánh xạ từ $[m]$ đến $[n] \setminus S$, với dấu $(-1)^{\lvert S \rvert}$. (a) Chứng minh rằng tổng các dấu bằng $\sum_{k=0}^{n} (-1)^k \binom{n}{k} (n - k)^m$. (b) Cho $\varphi$ thêm phần tử nhỏ nhất của $[n]$ không phải là giá trị của $h$ vào $S$, hoặc bỏ nó ra khỏi $S$. Chứng minh rằng $\varphi$ là một phép đối hợp đổi dấu, và tìm các điểm bất động của nó. (c) Suy ra rằng tổng bằng 0 khi $m < n$ và bằng $n!$ khi $m = n$.
 :::
 
 ::: exercise exr:bij-subset-sums-p {level=2}
@@ -79,7 +79,7 @@ Cho $n \ge 1$, và cho $S$ là tập các điểm $(h, k)$ với $h, k \ge 0$ ng
 :::
 
 ::: exercise exr:bij-even-derangements {level=3}
-Gọi $d_n$ là số hoán vị không điểm cố định chẵn của $[n]$ trừ đi số hoán vị không điểm cố định lẻ. (a) Theo dõi dấu của một hoán vị qua chứng minh của @prop:bij-derangement-recurrence, và chứng minh rằng $d_n = -(n - 1)(d_{n-1} + d_{n-2})$ với $n \ge 2$, với $d_0 = 1$ và $d_1 = 0$. (b) Suy ra rằng $d_n = (-1)^{n-1} (n - 1)$ với $n \ge 1$. (c) Kiểm tra $n = 4$ với 9 hoán vị không điểm cố định của $[4]$.
+Gọi $d_n$ là số hoán vị không điểm bất động chẵn của $[n]$ trừ đi số hoán vị không điểm bất động lẻ. (a) Theo dõi dấu của một hoán vị qua chứng minh của @prop:bij-derangement-recurrence, và chứng minh rằng $d_n = -(n - 1)(d_{n-1} + d_{n-2})$ với $n \ge 2$, với $d_0 = 1$ và $d_1 = 0$. (b) Suy ra rằng $d_n = (-1)^{n-1} (n - 1)$ với $n \ge 1$. (c) Kiểm tra $n = 4$ với 9 hoán vị không điểm bất động của $[4]$.
 :::
 
 ::: exercise exr:bij-imo1989-bonferroni {level=3}

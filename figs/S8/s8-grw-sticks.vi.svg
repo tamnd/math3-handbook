@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.26pt" height="53.29pt" viewBox="0 0 377.26 53.29">
 <!-- figure s8-grw-sticks from figs/S8/s8-grw-sticks.py, function sticks; fig:grw-sticks -->
-<metadata id="m3-figure">{"name": "s8-grw-sticks", "source": "figs/S8/s8-grw-sticks.py", "function": "sticks", "labels": ["fig:grw-sticks"], "sha256": "f4c81f1987c7a13b163722ef9882425d79600f897bbb73407db23ff2104016bc"}</metadata>
+<metadata id="m3-figure">{"name": "s8-grw-sticks", "source": "figs/S8/s8-grw-sticks.py", "function": "sticks", "labels": ["fig:grw-sticks"], "sha256": "8c754a5a8d4488869dd93e080fcf03fd650afb643b055813f561222f93fc5e73", "alt": "Bốn hàng hình vuông bằng que diêm đặt cạnh nhau, ghi bước 1 đến bước 4. Bước 1 là 1 hình vuông, bước 2 là 2 hình vuông thành hàng, bước 3 là 3 và bước 4 là 4. Hai hình vuông cạnh nhau dùng chung que ở giữa."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

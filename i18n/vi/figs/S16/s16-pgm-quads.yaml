@@ -6,3 +6,11 @@
 '(c)~square': '(c)~hình vuông'
 '(a)~isosceles trapezoid': '(a)~hình thang cân'
 '(b)~kite': '(b)~hình cánh diều'
+alt:
+  s16-pgm-opening: 'Hai tứ giác ABCD, A ở dưới bên trái, B ở dưới bên phải. Ở mỗi hình, trung điểm P, Q, R, S của AB, BC, CD, DA tạo thành một tứ giác được tô màu. (a) lồi. (b) có chỗ lõm tại D: C ở trên cùng, D nằm bên trong tam giác ABC.'
+  s16-pgm-properties: Hình bình hành ABCD vẽ hai lần, A ở dưới bên trái, B dưới bên phải. (a) Mũi tên đánh dấu các cạnh song song. Đường chéo AC; một cung ở góc BAC và góc DCA, hai cung ở góc CAD và góc ACB. (b) Hai đường chéo cắt nhau tại O; AO và OC có một gạch, BO và OD có hai gạch; tam giác AOB và COD được tô màu.
+  s16-pgm-diagonals: '(a) Một tứ giác lồi ABCD được tô màu, A ở dưới bên trái; hai đường chéo cắt nhau tại O. (b) Một tứ giác ABCD được tô màu, có chỗ lõm tại D: A dưới bên trái, B dưới bên phải, C ở trên, D lõm vào. Đường chéo BD nằm trong hình; đường chéo nét đứt AC nằm ngoài hình, ngang qua chỗ lõm.'
+  s16-pgm-tests: Hai hình bình hành ABCD, A ở dưới bên trái, B dưới bên phải. (a) Hai đường chéo cắt nhau tại O; AO và OC có một gạch, BO và OD có hai gạch; các cung ở góc AOB và góc COD; hai tam giác đó được tô màu. (b) AB và DC mỗi cạnh có một mũi tên và một gạch; đường chéo AC, với các cung ở góc CAB và góc ACD.
+  s16-pgm-crossed: '(a) Hình bình hành ABCD, A ở dưới bên trái: AB và DC có một gạch, AD và BC có hai gạch. (b) Một khung bắt chéo: A bên trái, D trên bên trái, B trên bên phải, C bên phải. Hai thanh dài AB và DC, mỗi thanh một gạch, bắt chéo nhau ở giữa; AD và BC có hai gạch.'
+  s16-pgm-family: 'Ba hình ABCD có hai đường chéo, A ở dưới bên trái. (a) hình chữ nhật: góc vuông ở các đỉnh, mỗi nửa đường chéo có một gạch. (b) hình thoi: góc vuông tại giao điểm hai đường chéo; các nửa của AC một gạch, của BD hai gạch; hai cung bằng nhau tại A hai bên AC. (c) hình vuông: mỗi nửa đường chéo một gạch, góc vuông tại giao điểm.'
+  s16-pgm-false: '(a) hình thang cân ABCD: cạnh dài AB ở dưới, cạnh ngắn DC ở trên, cả hai có mũi tên; AD và BC có một gạch; hai đường chéo AC và BD. (b) hình cánh diều KLMN: K bên trái, L ở trên, M xa bên phải, N ở dưới; KL và KN một gạch, LM và NM hai gạch; hai đường chéo KM và LN vuông góc.'

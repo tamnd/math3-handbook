@@ -20,7 +20,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 3. Tính $\int_{\mathbb{R}^2} e^{-(x^2 + y^2)} \, dx \, dy$ trong tọa độ cực. Suy ra giá trị của $\int_{\mathbb{R}} e^{-x^2} \, dx$ và $\int_{\mathbb{R}} e^{-\pi x^2} \, dx$.
 4. Tìm các chuẩn $\|f\|_1$ và $\|f\|_2$ của $f(x) = e^{-|x|}$ trên $\mathbb{R}$.
 5. Cho $f = g = 1_{[0, 1]}$ trên $\mathbb{R}$. Tính $f * g$ và các chuẩn của nó trong $L^1$ và trong $L^2$. Kiểm tra bất đẳng thức Young $\|f * g\|_p \le \|f\|_1 \|g\|_p$ với $p = 1$ và với $p = 2$.
-6. Chứng minh rằng $\int_{\mathbb{R}} e^{-x^2}\cos(tx) \, dx$ dần tới $\int_{\mathbb{R}} e^{-x^2} \, dx$ khi $t \to 0$. Định lý nào cho phép bạn đưa giới hạn vào trong tích phân, và với chặn nào?
+6. Chứng minh rằng $\int_{\mathbb{R}} e^{-x^2}\cos(tx) \, dx$ dần tới $\int_{\mathbb{R}} e^{-x^2} \, dx$ khi $t \to 0$. Định lý nào cho phép bạn đưa giới hạn vào trong tích phân, và với cận nào?
 7. Cho $f(x, y) = e^{-|x| - |y|}$ trên $\mathbb{R}^2$. Vì sao bạn có thể lấy tích phân $f$ theo thứ tự nào cũng được? Tính $\int_{\mathbb{R}^2} f$.
 8. Gọi $\mu$ là độ đo Haar của nhóm đường tròn $\mathbb{T} = \{z \in \mathbb{C} : |z| = 1\}$ với $\mu(\mathbb{T}) = 1$. Tìm độ đo của cung $\{e^{it} : 0 \le t \le \pi/3\}$.
 

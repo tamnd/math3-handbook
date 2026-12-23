@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="122.36pt" viewBox="0 0 377.37 122.36">
 <!-- figure s2-carry-ten-steps from figs/S2/s2-carry-ten-steps.py, function steps; fig:carry-ten-steps -->
-<metadata id="m3-figure">{"name": "s2-carry-ten-steps", "source": "figs/S2/s2-carry-ten-steps.py", "function": "steps", "labels": ["fig:carry-ten-steps"], "sha256": "052d8608a57a462f0b48036699cc555014ebe1bdd5182461752332ca3163e43b"}</metadata>
+<metadata id="m3-figure">{"name": "s2-carry-ten-steps", "source": "figs/S2/s2-carry-ten-steps.py", "function": "steps", "labels": ["fig:carry-ten-steps"], "sha256": "7a5f3cf84568feb3b48a1457b550370a8ff83ece2b75c7a5309443260e434fe4", "alt": "(a) 6 chục, 13 đơn vị: 6 thanh và 13 khối nhỏ, có một đường nét đứt bao quanh 10 khối nhỏ. (b) 7 chục, 3 đơn vị: 7 thanh, thanh cuối màu trắng, và 3 khối nhỏ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

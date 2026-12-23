@@ -115,13 +115,13 @@ Vậy $(2\lambda - \lambda^2)\frac{r^2}{2t} \le K\lambda r$. Ta chia cho $\lambd
 ::: solution exr:phj-stability
 Đặt $c = \sup |g - g_1|$, và giả sử nó hữu hạn. Khi đó $g \le g_1 + c$. Công thức với $g_1 + c$ cho $v + c$. Theo phần 1 của @exr:phj-lipschitz-slope, mà chứng minh của nó dùng được cho mọi $H$ ở đây, ta có $u \le v + c$. Ta đổi vai trò của $g$ và $g_1$ và được $|u - v| \le c$.
 
-Cho $H$ thuộc lớp $C^2$ và lồi đều. Dữ kiện là các hàm Lipschitz bị chặn $g$ với khoảng cách $\sup |g - g_1|$. Các nghiệm là các hàm Lipschitz bị chặn tại $t = 0$ và có các tính chất 2 và 3 của @thm:phj-unique. Khoảng cách giữa chúng là $\sup |u - v|$ trên $\mathbb{R}^n \times [0, \infty)$, hữu hạn nhờ chặn trên. Với mỗi $g$ có đúng một nghiệm, và nhờ chặn trên, nghiệm phụ thuộc liên tục vào $g$.
+Cho $H$ thuộc lớp $C^2$ và lồi đều. Dữ kiện là các hàm Lipschitz bị chặn $g$ với khoảng cách $\sup |g - g_1|$. Các nghiệm là các hàm Lipschitz bị chặn tại $t = 0$ và có các tính chất 2 và 3 của @thm:phj-unique. Khoảng cách giữa chúng là $\sup |u - v|$ trên $\mathbb{R}^n \times [0, \infty)$, hữu hạn nhờ cận trên. Với mỗi $g$ có đúng một nghiệm, và nhờ cận trên, nghiệm phụ thuộc liên tục vào $g$.
 :::
 
 ::: solution exr:phj-semiconcave-data
 Cho $y$ là một điểm cực tiểu của $u(x, t)$. Với $x + z$, ta dùng $y + z$, và với $x - z$, ta dùng $y - z$. Cả ba vận tốc đều bằng $\frac{x - y}{t}$, nên các số hạng chứa $L$ triệt tiêu nhau:
 $$ u(x + z, t) - 2u(x, t) + u(x - z, t) \le g(y + z) - 2g(y) + g(y - z) \le C|z|^2 . $$
-Không cần một chặn trên nào cho $L$, nên $H$ không cần lồi đều. Trong @prop:phj-semiconcave, cả ba đường đi đều bắt đầu tại cùng một $y$, và tính lồi của $H$ cho chặn trên.
+Không cần một cận trên nào cho $L$, nên $H$ không cần lồi đều. Trong @prop:phj-semiconcave, cả ba đường đi đều bắt đầu tại cùng một $y$, và tính lồi của $H$ cho cận trên.
 :::
 
 ::: solution exr:phj-oscillator

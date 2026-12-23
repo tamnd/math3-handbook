@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.56pt" height="127.33pt" viewBox="0 0 361.56 127.33">
 <!-- figure s3-eqg-skip from figs/S3/s3-eqg-skip.py, function skip; fig:eqg-skip -->
-<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "bd0eb389ec868289100294323f618f538c2f8aa889550c64baaf2fa92084347c"}</metadata>
+<metadata id="m3-figure">{"name": "s3-eqg-skip", "source": "figs/S3/s3-eqg-skip.py", "function": "skip", "labels": ["fig:eqg-skip"], "sha256": "61e79fe866369042f5cefb9872ef3024790426883f7d891e8336be0c58f3e30c", "alt": "(a) 6 plates of 5 counters in 2 rows of 3 plates, with 5, 10, 15 under the top row and 20, 25, 30 under the bottom row. (b) A number line from 0 to 30 with a small tick at each number and 0, 5, 10 and so on up to 30 written; 6 equal hops go from 0 to 30, each from one written number to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

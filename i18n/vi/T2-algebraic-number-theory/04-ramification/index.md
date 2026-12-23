@@ -1,5 +1,5 @@
 ---
-title: "Sự rẽ nhánh và định lý Kummer-Dedekind"
+title: "Sự phân nhánh và định lý Kummer-Dedekind"
 source: content/T2-algebraic-number-theory/04-ramification/index.md
 source_hash: "ca0a9871"
 translator: agent
@@ -18,9 +18,9 @@ Câu hỏi này là về các iđêan. Phương trình đồng dư có nghiệm 
 
 Sau chương này, bạn có thể:
 
-- tìm các nguyên tố của $\mathcal{O}_K$ trên một số nguyên tố $p$ từ các nhân tử của một đa thức modulo $p$, cùng với chỉ số rẽ nhánh và bậc thặng dư của chúng;
+- tìm các nguyên tố của $\mathcal{O}_K$ trên một số nguyên tố $p$ từ các nhân tử của một đa thức modulo $p$, cùng với chỉ số phân nhánh và bậc thặng dư của chúng;
 - dùng tiêu chuẩn Dedekind để quyết định $p$ có chia hết chỉ số của một số nguyên hay không, và chứng tỏ một trường không có cơ sở nguyên lũy thừa;
-- nói những số nguyên tố nào rẽ nhánh trong $K$, từ biệt thức, và chúng rẽ nhánh mạnh đến đâu, từ iđêan sai phân;
+- nói những số nguyên tố nào phân nhánh trong $K$, từ biệt thức, và chúng phân nhánh mạnh đến đâu, từ iđêan sai phân;
 - mô tả tác động của một nhóm Galois trên các nguyên tố trên $p$ bằng nhóm phân rã và nhóm quán tính;
 - tính các phần tử Frobenius trong các trường chia đường tròn và trong trường phân rã của một đa thức bậc ba;
 - chứng minh luật thuận nghịch bậc hai từ tác động của một phần tử Frobenius trên một trường con bậc hai;

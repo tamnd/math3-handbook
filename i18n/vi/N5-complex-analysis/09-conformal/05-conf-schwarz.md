@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nguyên lý môđun cực đại chặn một hàm bên trong một miền bằng các giá trị của nó trên biên. Với các ánh xạ từ đĩa vào chính nó giữ cố định $0$, chặn này có một dạng sắc. Nó có chứng minh ngắn, và có nhiều ứng dụng.
+Nguyên lý môđun cực đại chặn một hàm bên trong một miền bằng các giá trị của nó trên biên. Với các ánh xạ từ đĩa vào chính nó giữ cố định $0$, cận này có một dạng sắc. Nó có chứng minh ngắn, và có nhiều ứng dụng.
 
 ::: theorem thm:conf-schwarz-lemma (Bổ đề Schwarz)
 Cho $f \colon \mathbb{D} \to \mathbb{D}$ chỉnh hình với $f(0) = 0$. Khi đó
@@ -15,7 +15,7 @@ Nếu $|f(z_0)| = |z_0|$ với một $z_0 \ne 0$, hoặc nếu $|f'(0)| = 1$, th
 :::
 
 ::: proof
-Theo @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ trên $\mathbb{D}$, không có số hạng tự do vì $f(0) = 0$. Vậy $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ chỉnh hình trên $\mathbb{D}$, với $g(z) = \frac{f(z)}{z}$ khi $z \ne 0$ và $g(0) = c_1 = f'(0)$. Cho $0 < r < 1$. Trên đường tròn $|z| = r$ ta có $|g(z)| < \frac{1}{r}$, vì $|f| < 1$. Theo @cor:cif-maximum-boundary, cùng chặn đó đúng trên đĩa đóng $|z| \le r$. Cố định $z$ và cho $r \to 1$: khi đó $|g(z)| \le 1$, đó chính là @eq:conf-schwarz.
+Theo @thm:cif-analytic, $f(z) = \sum_{n \ge 1} c_n z^n$ trên $\mathbb{D}$, không có số hạng tự do vì $f(0) = 0$. Vậy $g(z) = \sum_{n \ge 1} c_n z^{n-1}$ chỉnh hình trên $\mathbb{D}$, với $g(z) = \frac{f(z)}{z}$ khi $z \ne 0$ và $g(0) = c_1 = f'(0)$. Cho $0 < r < 1$. Trên đường tròn $|z| = r$ ta có $|g(z)| < \frac{1}{r}$, vì $|f| < 1$. Theo @cor:cif-maximum-boundary, cùng cận đó đúng trên đĩa đóng $|z| \le r$. Cố định $z$ và cho $r \to 1$: khi đó $|g(z)| \le 1$, đó chính là @eq:conf-schwarz.
 
 Nếu $|f(z_0)| = |z_0|$ với $z_0 \ne 0$, hoặc $|f'(0)| = 1$, thì $|g|$ đạt giá trị lớn nhất $1$ tại một điểm của $\mathbb{D}$. Theo nguyên lý môđun cực đại (@thm:cif-maximum-modulus), $g$ là một hằng số có môđun $1$, nên $g = e^{i\theta}$ và $f(z) = e^{i\theta} z$.
 :::

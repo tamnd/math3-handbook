@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-## Chặn cho gradient
+## Cận cho gradient
 
 Một hàm điều hòa là trung bình các giá trị của chính nó. Nếu ta dời hình cầu đi một chút thì trung bình chỉ thay đổi một chút. Điều này chặn các đạo hàm bằng độ lớn của hàm.
 
-::: proposition prop:plp-gradient (Chặn cho các đạo hàm) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
+::: proposition prop:plp-gradient (Cận cho các đạo hàm) {lean="none: needs the mean value property for harmonic functions on balls of R^n, which Mathlib has only in the plane"}
 Cho $u$ điều hòa trên $U$ và cho $\bar B(x, r) \subseteq U$.
 
 1. $\displaystyle |\nabla u(x)| \le \frac{2 \omega_{n-1}}{\omega_n r} \max_{\partial B(x, r)} |u| \le \frac{n}{r} \max_{\partial B(x, r)} |u|$.
@@ -23,18 +23,18 @@ $$ |D^\alpha u(x)| \le \Big( \frac{nk}{r} \Big)^k \max_{\bar B(x, r)} |u| . $$ {
 $$ u(x + he) - u(x) = \frac{1}{\omega_n r^n} \Big( \int_{B' \setminus B} u \, dy - \int_{B \setminus B'} u \, dy \Big) , $$
 vì phần $B \cap B'$ triệt tiêu lẫn nhau. Một đường thẳng song song với $e$ cắt $B$ theo một khoảng, và cắt $B'$ theo cùng khoảng đó dịch đi $h$. Vậy nó cắt $B' \setminus B$ theo một tập có độ dài không quá $h$. Các đường thẳng cắt $B$ tạo thành một hình cầu số chiều $n - 1$, bán kính $r$. Do đó thể tích của $B' \setminus B$ không vượt quá $h \omega_{n-1} r^{n-1}$, và điều tương tự đúng cho $B \setminus B'$. Vì vậy
 $$ \frac{|u(x + he) - u(x)|}{h} \le \frac{2 \omega_{n-1} r^{n-1}}{\omega_n r^n} \, M_h = \frac{2 \omega_{n-1}}{\omega_n r} \, M_h . $$
-Cho $h \to 0$. Do tính liên tục đều, $M_h$ dần tới giá trị lớn nhất của $|u|$ trên $\bar B(x, r)$. Theo phần 2 của @thm:plp-strong-maximum cho $u$ và $-u$, giá trị này là giá trị lớn nhất trên $\partial B(x, r)$. Vậy chặn thứ nhất đúng cho $|e \cdot \nabla u(x)|$. Nếu $\nabla u(x) \ne 0$, ta lấy $e = \nabla u(x)/|\nabla u(x)|$.
+Cho $h \to 0$. Do tính liên tục đều, $M_h$ dần tới giá trị lớn nhất của $|u|$ trên $\bar B(x, r)$. Theo phần 2 của @thm:plp-strong-maximum cho $u$ và $-u$, giá trị này là giá trị lớn nhất trên $\partial B(x, r)$. Vậy cận thứ nhất đúng cho $|e \cdot \nabla u(x)|$. Nếu $\nabla u(x) \ne 0$, ta lấy $e = \nabla u(x)/|\nabla u(x)|$.
 
-Với chặn thứ hai ta cần $2\omega_{n-1} \le n\omega_n$. Hình cầu đơn vị chứa hình nón kép gồm các điểm $(y, t)$ với $y \in \mathbb{R}^{n-1}$ và $|y| < 1 - |t|$. Thể tích của hình nón kép là $\omega_{n-1} \int_{-1}^1 (1 - |t|)^{n-1} \, dt = \frac{2 \omega_{n-1}}{n}$.
+Với cận thứ hai ta cần $2\omega_{n-1} \le n\omega_n$. Hình cầu đơn vị chứa hình nón kép gồm các điểm $(y, t)$ với $y \in \mathbb{R}^{n-1}$ và $|y| < 1 - |t|$. Thể tích của hình nón kép là $\omega_{n-1} \int_{-1}^1 (1 - |t|)^{n-1} \, dt = \frac{2 \omega_{n-1}}{n}$.
 
 *Phần 2.* Ta quy nạp theo $k$. Với $k = 1$, khẳng định suy ra từ phần 1. Cho $k \ge 2$ và viết $D^\alpha u = \partial_i (D^\beta u)$ với $|\beta| = k - 1$. Hàm $D^\beta u$ điều hòa theo @cor:plp-smooth. Đặt $M = \max_{\bar B(x, r)} |u|$. Phần 1 trên hình cầu bán kính $\frac{r}{k}$ cho
 $$ |D^\alpha u(x)| \le \frac{nk}{r} \max_{\bar B(x, r/k)} |D^\beta u| . $$
 Với $y \in \bar B(x, \frac{r}{k})$, hình cầu đóng tâm $y$ bán kính $\frac{(k-1) r}{k}$ nằm trong $\bar B(x, r)$. Theo giả thiết quy nạp trên hình cầu này,
 $$ |D^\beta u(y)| \le \Big( \frac{n(k - 1) k}{(k - 1) r} \Big)^{k-1} M = \Big( \frac{nk}{r} \Big)^{k-1} M . $$
-Tích của hai chặn là @eq:plp-derivative-bound.
+Tích của hai cận là @eq:plp-derivative-bound.
 :::
 
-Hằng số thứ nhất bằng $\frac{4}{\pi} \cdot \frac1r$ trong mặt phẳng và bằng $\frac32 \cdot \frac1r$ trong $\mathbb{R}^3$. @exr:plp-gradient chứng minh chặn $\frac{n}{r}$ bằng định lý divergence.
+Hằng số thứ nhất bằng $\frac{4}{\pi} \cdot \frac1r$ trong mặt phẳng và bằng $\frac32 \cdot \frac1r$ trong $\mathbb{R}^3$. @exr:plp-gradient chứng minh cận $\frac{n}{r}$ bằng định lý divergence.
 
 ::: example ex:plp-gradient-numbers (Một gradient nhiệt độ)
 Trong một vật không có nguồn nhiệt, mọi nhiệt độ đều nằm giữa $0$ và $100$ độ. Gradient có thể lớn đến đâu tại một điểm cách bề mặt $2$ cm? Áp dụng phần 1 cho $u - 50$, một hàm có độ lớn không quá $50$. Với $n = 3$ và mỗi $r < 2$, gradient không vượt quá $\frac{3}{2r} \cdot 50$. Vậy nó không vượt quá $37.5$ độ trên mỗi cm.
@@ -70,7 +70,7 @@ Cho $u$ điều hòa trên toàn bộ $\mathbb{R}^n$.
 Cho $|u| \le M$. Theo @prop:plp-gradient, $|\nabla u(x)| \le \frac{nM}{r}$ với mỗi $r > 0$. Cho $r \to \infty$. Khi đó $\nabla u = 0$, và $u$ là hằng theo @prop:zero-derivative-constant-rn. Phần 2 dùng các đạo hàm cấp $k + 1$ theo cùng cách đó, và @exr:plp-polynomial yêu cầu chứng minh phần này.
 :::
 
-Đa thức $x_1^2 - x_2^2$ cho thấy phần 2 là tốt nhất có thể với $k = 2$. Một chặn ở một phía là đủ cho phần 1 (@exr:plp-positive).
+Đa thức $x_1^2 - x_2^2$ cho thấy phần 2 là tốt nhất có thể với $k = 2$. Một cận ở một phía là đủ cho phần 1 (@exr:plp-positive).
 
 ## Giới hạn
 
@@ -81,7 +81,7 @@ Cho $u_1, u_2, \dots$ điều hòa trên $U$, và cho $u_k \to u$ đều trên m
 ::: proof
 Giới hạn $u$ là một hàm liên tục. Với $\bar B(x, r) \subseteq U$, các hàm hội tụ đều trên mặt cầu, nên $M_{u_k}(x, r) \to M_u(x, r)$. Vì $M_{u_k}(x, r) = u_k(x) \to u(x)$, ta được $u(x) = M_u(x, r)$. Theo @thm:plp-converse, $u$ điều hòa.
 
-Cho $K \subset U$ compact. Chọn $r > 0$ sao cho tập $K_r$ gồm mọi điểm có khoảng cách đến $K$ không quá $r$ nằm trong $U$. Tập này compact. Với $x \in K$ và $|\alpha| = m \ge 1$, chặn @eq:plp-derivative-bound cho hàm điều hòa $u_k - u$ cho
+Cho $K \subset U$ compact. Chọn $r > 0$ sao cho tập $K_r$ gồm mọi điểm có khoảng cách đến $K$ không quá $r$ nằm trong $U$. Tập này compact. Với $x \in K$ và $|\alpha| = m \ge 1$, cận @eq:plp-derivative-bound cho hàm điều hòa $u_k - u$ cho
 $$ |D^\alpha u_k(x) - D^\alpha u(x)| \le \Big( \frac{nm}{r} \Big)^m \max_{K_r} |u_k - u| \longrightarrow 0 . $$
 :::
 

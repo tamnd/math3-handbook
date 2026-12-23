@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.59pt" height="104.85pt" viewBox="0 0 362.59 104.85">
 <!-- figure s16-ara-median from figs/S16/s16-ara-uses.py, function median; fig:ara-median -->
-<metadata id="m3-figure">{"name": "s16-ara-median", "source": "figs/S16/s16-ara-uses.py", "function": "median", "labels": ["fig:ara-median"], "sha256": "849e989810b8c5090c1452fe5bed843312ad4c4a741c1043403aa359f5aad3b7"}</metadata>
+<metadata id="m3-figure">{"name": "s16-ara-median", "source": "figs/S16/s16-ara-uses.py", "function": "median", "labels": ["fig:ara-median"], "sha256": "2a8e1b784a978dd700782470df695b98c4717522ec576e374ca155f202875412", "alt": "(a) ABC; M trên BC, mỗi nửa một vạch; AM chia tam giác thành hai phần tô màu. (b) ABC, D trên AB, E trên AC, ADE tô màu, EB nét đứt. (c) Tam giác đều ABC; các đường vuông góc x, y, z từ P đến BC, CA, AB. Nhãn: x cộng y cộng z bằng h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

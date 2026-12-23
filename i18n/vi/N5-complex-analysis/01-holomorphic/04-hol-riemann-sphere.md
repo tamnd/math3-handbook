@@ -17,7 +17,7 @@ Hàm $1/z$ không xác định tại $0$, và $|1/z|$ tăng không bị chặn k
 ::: lean def:hol-extended-plane
 :::
 
-Ta dùng các quy tắc $z + \infty = \infty$ với $z \in \mathbb{C}$, $z \cdot \infty = \infty$ và $z / 0 = \infty$ với $z \neq 0$, và $z / \infty = 0$ với $z \in \mathbb{C}$. Các biểu thức $\infty + \infty$, $0 \cdot \infty$, $0/0$ và $\infty/\infty$ vẫn không xác định. Chỉ có một điểm $\infty$, không có một điểm $+\infty$ và một điểm $-\infty$: trong mặt phẳng, mọi hướng đều dẫn tới cùng một điểm ở vô cùng.
+Ta dùng các quy tắc $z + \infty = \infty$ với $z \in \mathbb{C}$, $z \cdot \infty = \infty$ và $z / 0 = \infty$ với $z \neq 0$, và $z / \infty = 0$ với $z \in \mathbb{C}$. Các biểu thức $\infty + \infty$, $0 \cdot \infty$, $0/0$ và $\infty/\infty$ vẫn không xác định. Chỉ có một điểm $\infty$, không có một điểm $+\infty$ và một điểm $-\infty$: trong mặt phẳng, mọi hướng đều dẫn tới cùng một điểm ở vô cực.
 
 ## Phép chiếu nổi
 

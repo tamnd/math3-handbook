@@ -17,7 +17,7 @@ Cho $p \colon \tilde{X} \to X$ là một ánh xạ. Một tập mở $U \subsete
 @fig:covr-evenly-covered cho thấy một tập được phủ đều. Một tập con mở của một tập được phủ đều cũng được phủ đều. Ta không đòi hỏi $p$ là toàn ánh, và thớ trên một điểm có thể rỗng. Một ánh xạ phủ là một phép đồng phôi địa phương: mỗi điểm $\tilde{x}$ nằm trong một lá $V$, và $p$ ánh xạ $V$ đồng phôi lên một tập mở. Vậy $p$ là một ánh xạ mở, và các thớ là các không gian con rời rạc của $\tilde{X}$.
 
 ::: figure fig:covr-evenly-covered {fig=g5-covr-evenly-covered width=0.8}
-Một tập được phủ đều. Không gian đáy $X$ nằm ở dưới cùng, với một tập mở $U$. Phía trên nó, $p^{-1}(U)$ là hợp của ba tập mở rời nhau $V_1$, $V_2$ và $V_3$, và các mũi tên cho thấy $p$ ánh xạ mỗi tập đó lên $U$. Điểm $x$ của $U$ có một tạo ảnh trong mỗi lá.
+Một tập được phủ đều. Không gian đáy $X$ nằm ở dưới cùng, với một tập mở $U$. Phía trên nó, $p^{-1}(U)$ là hợp của ba tập mở rời nhau $V_1$, $V_2$ và $V_3$, và các mũi tên cho thấy $p$ ánh xạ mỗi tập đó lên $U$. Điểm $x$ của $U$ có một nghịch ảnh trong mỗi lá.
 :::
 
 ::: lemma lem:covr-sheets-constant (Số lá)
@@ -115,7 +115,7 @@ Với các vòng $f$ và $g$ tại $x_0$, các quy tắc của một tác độn
 ::: example ex:covr-sheets-examples (Lá và nhóm con)
 Với ánh xạ lũy thừa $p_n(z) = z^n$ của @ex:covr-power, $p_n \circ \omega_1 = \omega_n$, nên $(p_n)_*$ ánh xạ phần tử sinh $[\omega_1]$ của $\pi_1(S^1) \cong \mathbb{Z}$ thành $[\omega_n] = n$ (@thm:fgrp-circle). Như thế $H = n \mathbb{Z}$, có chỉ số $n$, và $p_n$ có $n$ lá. Với đường thẳng trên đường tròn, $\mathbb{R}$ co rút được, nên $H = 0$, và thớ $\mathbb{Z}$ song ánh với $\pi_1(S^1)$. Song ánh này là bậc của @def:fgrp-loop-degree.
 
-Với cây trên hình số tám, $\Gamma$ là cây cực đại của chính nó, nên $\pi_1(\Gamma)$ tầm thường theo @thm:svk-graph-free, và $H$ cũng vậy. Tác động gửi đỉnh $1$ tới đỉnh $1 \cdot [w] = w$, nên @prop:covr-sheets cho song ánh giữa $F_2$ và các đỉnh.
+Với cây trên hình số tám, $\Gamma$ là cây tối đại của chính nó, nên $\pi_1(\Gamma)$ tầm thường theo @thm:svk-graph-free, và $H$ cũng vậy. Tác động gửi đỉnh $1$ tới đỉnh $1 \cdot [w] = w$, nên @prop:covr-sheets cho song ánh giữa $F_2$ và các đỉnh.
 :::
 
 Nhóm con $H$ phụ thuộc vào cách chọn $\tilde{x}_0$ trong thớ, nhưng chỉ sai khác một phép liên hợp.

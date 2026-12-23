@@ -14,7 +14,7 @@ Adrien-Marie Legendre đưa ra ký hiệu $\left(\frac{a}{p}\right)$ trong cuố
 
 Alberto Tonelli công bố thuật toán tìm căn bậc hai của mình năm 1891 [@tonelli1891], và Michele Cipolla đưa ra phương pháp của mình năm 1903. Daniel Shanks tìm lại phương pháp của @alg:qres-sqrt và mô tả nó năm 1973 [@shanks1973]. Từ đó nó trở thành phương pháp chuẩn cho môđun nguyên tố.
 
-Phi thặng dư nhỏ nhất có một lịch sử dài của riêng nó. Ivan Vinogradov chứng minh năm 1919 rằng $n_p < p^{c}$ với mỗi $c > 1/(2\sqrt{e})$ và $p$ lớn. David Burgess cải thiện số mũ thành $1/(4\sqrt{e})$ năm 1957 [@burgess1957], với một chặn mới cho tổng của ký hiệu Legendre trên các khoảng ngắn. Eric Bach chứng minh chặn $n_p < 2 (\ln p)^2$ với giả thuyết Riemann tổng quát năm 1990 [@bach1990]. Nhờ nó, thuật toán Tonelli-Shanks trở thành tất định, với giả thiết đó.
+Phi thặng dư nhỏ nhất có một lịch sử dài của riêng nó. Ivan Vinogradov chứng minh năm 1919 rằng $n_p < p^{c}$ với mỗi $c > 1/(2\sqrt{e})$ và $p$ lớn. David Burgess cải thiện số mũ thành $1/(4\sqrt{e})$ năm 1957 [@burgess1957], với một cận mới cho tổng của ký hiệu Legendre trên các khoảng ngắn. Eric Bach chứng minh cận $n_p < 2 (\ln p)^2$ với giả thuyết Riemann tổng quát năm 1990 [@bach1990]. Nhờ nó, thuật toán Tonelli-Shanks trở thành tất định, với giả thiết đó.
 
 ## Đi tiếp từ đây
 

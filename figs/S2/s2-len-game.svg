@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.44pt" height="48.23pt" viewBox="0 0 301.44 48.23">
 <!-- figure s2-len-game from figs/S2/s2-len-game.py, function game; fig:len-game -->
-<metadata id="m3-figure">{"name": "s2-len-game", "source": "figs/S2/s2-len-game.py", "function": "game", "labels": ["fig:len-game"], "sha256": "170623de84f19925652a9d248f691e4210c8b517f0eb93e0f52220cdcd9ed1cd"}</metadata>
+<metadata id="m3-figure">{"name": "s2-len-game", "source": "figs/S2/s2-len-game.py", "function": "game", "labels": ["fig:len-game"], "sha256": "b0b1686fb3021985c2ce6e9b6fc1286a63405b600c6d590fc0ace5fe7e19851b", "alt": "A line from 0 to 20 with a tick at each centimetre and the numbers 0, 5, 10, 15 and 20. Coloured dots above it mark Lan: 12 and Ben: 16, and a dark dot at 14 has 14 cm below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

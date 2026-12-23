@@ -20,7 +20,7 @@ Bộ phân loại là quy tắc tâm gần nhất: nó gán một hàng vào l�
 - Bên trong: trong mỗi phần, chọn $m$ đặc trưng trên 45 hàng huấn luyện của phần đó, và đo quy tắc trên 5 hàng để riêng.
 
 ::: figure fig:msel-pitfall {fig=c5-msel-pitfall width=0.85}
-Tỉ lệ sai kiểm định chéo 10 phần của quy tắc tâm gần nhất trên nhiễu mô phỏng, theo số đặc trưng được giữ $m$ trên một thang logarit. Mỗi điểm là trung bình trên 50 tập dữ liệu, mỗi tập có 50 hàng và 1000 đặc trưng. Khi các đặc trưng được chọn bên trong các phần, ước lượng nằm gần sai số thật 1/2 (chấm chấm). Khi các đặc trưng được chọn một lần trên mọi hàng, nó giảm dần về 0.
+Tỉ lệ sai kiểm định chéo 10 phần của quy tắc tâm gần nhất trên nhiễu mô phỏng, theo số đặc trưng được giữ $m$ trên một thang lôgarit. Mỗi điểm là trung bình trên 50 tập dữ liệu, mỗi tập có 50 hàng và 1000 đặc trưng. Khi các đặc trưng được chọn bên trong các phần, ước lượng nằm gần sai số thật 1/2 (chấm chấm). Khi các đặc trưng được chọn một lần trên mọi hàng, nó giảm dần về 0.
 :::
 
 Khi chọn bên trong các phần, tỉ lệ sai trung bình nằm giữa 0.47 và 0.52 với mọi $m$, đúng như mong đợi. Khi chọn bên ngoài, nó bằng 0.307 với $m = 1$ và 0.010 với $m = 100$. Phân tích thứ hai sẽ báo cáo một bộ phân loại gần như hoàn hảo cho nhiễu thuần túy. Trong 1000 đặc trưng nhiễu, có những đặc trưng tình cờ khác nhau giữa hai lớp của 50 hàng đã cho, và việc chọn tìm ra chúng nhờ chính các hàng mà về sau nó sẽ dự đoán.

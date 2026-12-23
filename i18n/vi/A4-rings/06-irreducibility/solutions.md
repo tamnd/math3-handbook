@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A4-rings/06-irreducibility/solutions.md
-source_hash: "34f54826"
+source_hash: "a0481cef"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Với $c \in \mathbb{F}_p$ ta có $c^p = c$ (@cor:idom-fermat), nên $c^p - c - 
 
 ::: solution exr:irrt-cubics-f3
 Một đa thức bậc ba $x^3 + ax^2 + bx + c$ cần $c \neq 0$, và không có nghiệm tại 1 hay 2. Phép tìm kiếm cho tám đa thức bậc ba
-$$ x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \; x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . $$
+$$ \begin{gathered} x^3 + 2x + 1, \; x^3 + 2x + 2, \; x^3 + x^2 + 2, \; x^3 + x^2 + x + 2, \\ x^3 + x^2 + 2x + 1, \; x^3 + 2x^2 + 1, \; x^3 + 2x^2 + x + 1, \; x^3 + 2x^2 + 2x + 2 . \end{gathered} $$
 Công thức cho $N_3(3) = (27 - 3)/3 = 8$. Theo @prop:irrt-frobenius-product, $x^{27} - x$ là tích của ba đa thức bậc 1, có tích bằng $x^3 - x$, và tám đa thức bậc ba. Các bậc khớp nhau: $3 + 8 \cdot 3 = 27$.
 :::
 

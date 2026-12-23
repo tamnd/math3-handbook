@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một hệ số Fourier là một tích phân của $e^{-in\theta}$, và tích phân này có thể được lấy theo một độ đo thay cho $f(\theta) \, d\theta / 2\pi$. Đường tròn $\mathbb{T}$ là một không gian metric compact, nên mọi độ đo Borel hữu hạn trên nó là một độ đo Radon (@thm:rmk-regular). Một độ đo phức trên $\mathbb{T}$ là $\mu = \nu_1 + i \nu_2$ với $\nu_1, \nu_2$ là các độ đo có dấu (@def:radn-signed) trên các tập Borel, và $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$.
+Một hệ số Fourier là một tích phân của $e^{-in\theta}$, và tích phân này có thể được lấy theo một độ đo thay cho $f(\theta) \, d\theta / 2\pi$. Đường tròn $\mathbb{T}$ là một không gian mêtric compact, nên mọi độ đo Borel hữu hạn trên nó là một độ đo Radon (@thm:rmk-regular). Một độ đo phức trên $\mathbb{T}$ là $\mu = \nu_1 + i \nu_2$ với $\nu_1, \nu_2$ là các độ đo có dấu (@def:radn-signed) trên các tập Borel, và $\int f \, d\mu = \int f \, d\nu_1 + i \int f \, d\nu_2$.
 
 ::: definition def:ltwo-fourier-stieltjes (Hệ số Fourier-Stieltjes) {lean="none: Mathlib has no Fourier-Stieltjes coefficients of complex measures on the circle"}
 Cho $\mu$ là một độ đo phức trên $\mathbb{T}$. Ta gọi các số sau là **các hệ số Fourier-Stieltjes** của nó:

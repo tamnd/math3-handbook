@@ -9,7 +9,12 @@ from s2kit import clock
 from s2time import fives
 
 
-@figure("s2-time-fives", size=(HALF, 2.4))
+ALT = ("A big clock face with the numbers 1 to 12, and outside it the minutes 0 at the 12, then 5, 10, 15 and so on "
+       "up to 55 at the 11. The long hand points to the 4, next to 20 outside, and the short hand is just past the "
+       "3.")
+
+
+@figure("s2-time-fives", size=(HALF, 2.4), alt=ALT)
 def five_minutes(c):
     kid(c)
     clock(c, 3, 20, r=1.3)

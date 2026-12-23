@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.5pt" height="123.53pt" viewBox="0 0 346.5 123.53">
 <!-- figure s8-mbx-box from figs/S8/s8-mbx-boxes.py, function box; fig:mbx-box -->
-<metadata id="m3-figure">{"name": "s8-mbx-box", "source": "figs/S8/s8-mbx-boxes.py", "function": "box", "labels": ["fig:mbx-box"], "sha256": "6d7b2afa402fc5a11a4672df9456d350f4c1f12e1447ab1f8440ef5475e25a18"}</metadata>
+<metadata id="m3-figure">{"name": "s8-mbx-box", "source": "figs/S8/s8-mbx-boxes.py", "function": "box", "labels": ["fig:mbx-box"], "sha256": "770f62657ccf084fc716d1f8e637ff45cea4a179473d8125b17bfd556266f9a7", "alt": "Bốn sơ đồ đoạn thẳng. (a) Ô trống + 7 = 15: một phần ô trống nét đứt và một phần 7, có dấu ngoặc ghi 15 bao cả hai. (b) Ô trống trừ 4 = 9: các phần 9 và 4, có dấu ngoặc ghi ô trống bao cả hai. (c) 4 nhân ô trống = 28: bốn phần ô trống nét đứt bằng nhau dưới dấu ngoặc ghi 28. (d) Ô trống chia 3 = 6: ba phần 6 dưới dấu ngoặc ghi ô trống."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

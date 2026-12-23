@@ -16,7 +16,7 @@ Trong một thời gian dài, các nhà toán học tin rằng một hàm liên 
 
 ## Đi tiếp từ đây
 
-Chương 8 chứng minh định lý giá trị trung bình và rút ra các hệ quả của dấu của $f'$: ở nơi nó dương, $f$ tăng. Chương 9 thêm các đạo hàm cấp cao vào tiếp tuyến và thu được các đa thức Taylor, với các chặn cho sai số. Chương 11 chỉ ra rằng phép lấy tích phân đảo ngược phép lấy đạo hàm. Chương 13 dùng tiếp tuyến để giải phương trình bằng phương pháp Newton, và xử lý các sai số làm tròn của @exr:der-quotient-compute. Chương 16 chứng minh rằng $\exp' = \exp$, $\sin' = \cos$ và $\cos' = -\sin$, rồi @thm:inverse-derivative cho đạo hàm của $\ln$, $\arcsin$ và $\arctan$. Với hàm nhiều biến, đạo hàm tại một điểm là ánh xạ tuyến tính của @prop:linear-approximation, và quy tắc dây chuyền trở thành tích của các ma trận.
+Chương 8 chứng minh định lý giá trị trung bình và rút ra các hệ quả của dấu của $f'$: ở nơi nó dương, $f$ tăng. Chương 9 thêm các đạo hàm cấp cao vào tiếp tuyến và thu được các đa thức Taylor, với các cận cho sai số. Chương 11 chỉ ra rằng phép lấy tích phân đảo ngược phép lấy đạo hàm. Chương 13 dùng tiếp tuyến để giải phương trình bằng phương pháp Newton, và xử lý các sai số làm tròn của @exr:der-quotient-compute. Chương 16 chứng minh rằng $\exp' = \exp$, $\sin' = \cos$ và $\cos' = -\sin$, rồi @thm:inverse-derivative cho đạo hàm của $\ln$, $\arcsin$ và $\arctan$. Với hàm nhiều biến, đạo hàm tại một điểm là ánh xạ tuyến tính của @prop:linear-approximation, và quy tắc dây chuyền trở thành tích của các ma trận.
 
 ## Sách khác
 
