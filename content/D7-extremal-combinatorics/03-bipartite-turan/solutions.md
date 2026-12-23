@@ -167,14 +167,51 @@ Let $G$ have $n$ vertices and at least $30 \, n^{4/3}$ edges, and suppose that i
 ::: solution exr:zara-triples
 The function `Triples` of the package counts them. Of the $\binom{100}{3} = 161\,700$ triples, 44 620 have no common neighbor, 37 832 have one and 79 248 have two. The check: 24 vertices have degree 23 and 76 have degree 24, so there are $24 \binom{23}{3} + 76 \binom{24}{3} = 42\,504 + 153\,824 = 196\,328$ pairs of a vertex and three of its neighbors. This is $37\,832 + 2 \cdot 79\,248$.
 
-@@minus@@
+With $N(A - B) = ab$ no vertex has a loop, so all 100 vertices have the degree 24, and there are 1200 edges in place of 1188. Now 43 300 triples have no common neighbor, 34 400 have one and 84 000 have two. The check is $100 \binom{24}{3} = 202\,400 = 34\,400 + 2 \cdot 84\,000$. Again no triple has three.
 :::
 
 ::: solution exr:zara-lean
 For part 1, write the condition for each of the nine rectangles as $M_{ij} + M_{ij'} + M_{i'j} + M_{i'j'} \le 3$. Each entry is in 4 of the 9 rectangles. So the sum of the nine conditions is $4S \le 27$ for the number $S$ of ones, and $S \le 6$. The tactic `omega` finds this.
 
 ```lean
-@@lean@@
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Data.Matrix.Notation
+import Mathlib.Tactic.NormNum
+
+/-- A matrix of zeros and ones with 3 rows and 3 columns and without a rectangle has at most 6 ones. -/
+example (M : Matrix (Fin 3) (Fin 3) ℕ) (h01 : ∀ i j, M i j ≤ 1)
+    (h : ∀ i i' j j', i < i' → j < j' →
+      ¬ (M i j = 1 ∧ M i j' = 1 ∧ M i' j = 1 ∧ M i' j' = 1)) :
+    ∑ i, ∑ j, M i j ≤ 6 := by
+  have key : ∀ i i' j j', i < i' → j < j' → M i j + M i j' + M i' j + M i' j' ≤ 3 := by
+    intro i i' j j' hi hj
+    have := h i i' j j' hi hj
+    have := h01 i j
+    have := h01 i j'
+    have := h01 i' j
+    have := h01 i' j'
+    omega
+  have a := fun i i' hi => key i i' 0 1 hi (by decide)
+  have b := fun i i' hi => key i i' 0 2 hi (by decide)
+  have c := fun i i' hi => key i i' 1 2 hi (by decide)
+  have := a 0 1 (by decide)
+  have := a 0 2 (by decide)
+  have := a 1 2 (by decide)
+  have := b 0 1 (by decide)
+  have := b 0 2 (by decide)
+  have := b 1 2 (by decide)
+  have := c 0 1 (by decide)
+  have := c 0 2 (by decide)
+  have := c 1 2 (by decide)
+  simp only [Fin.sum_univ_three]
+  omega
+
+/-- Six ones are possible. -/
+example : ∃ M : Matrix (Fin 3) (Fin 3) ℕ, (∀ i j, M i j ≤ 1) ∧
+    (∀ i i' j j', i < i' → j < j' →
+      ¬ (M i j = 1 ∧ M i j' = 1 ∧ M i' j = 1 ∧ M i' j' = 1)) ∧
+    ∑ i, ∑ j, M i j = 6 :=
+  ⟨!![1, 1, 0; 0, 1, 1; 1, 0, 1], by decide, by decide, by decide⟩
 ```
 
 For part 2, there are $\binom{n}{2}^2$ rectangles, and each entry is in $(n - 1)^2$ of them. So $(n - 1)^2 S \le 3 \binom{n}{2}^2$, that is, $S \le \frac{3}{4} n^2$. This is far from the order $n^{3/2}$. For $n = 3$ it gives 6 after rounding, but for $n = 4$ it gives 12, and the truth is 9.

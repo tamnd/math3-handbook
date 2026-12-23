@@ -11,7 +11,7 @@ $$ u(z) = (1, z, z^2, \dots, z^{k-1}) . $$
 A line with the direction $u(z)$ is a set $\{x + t \, u(z) : t \in \mathbb{F}_p\}$ with a point $x$. Each line has $p$ points, and through each point there is one line for each of the $p$ directions. So there are $p^{k-1}$ lines for each direction, and $p^k$ lines altogether. The graph $W_k(p)$ has the points and the lines as its vertices, and a point is adjacent to the lines through it. @fig:zara-wenger shows the lines for $k = 2$ and $p = 3$.
 
 ::: figure fig:zara-wenger {fig=d7-zara-wenger width=1}
-The nine points of $\mathbb{F}_3^2$ and the lines with the directions $(1, 0)$ in (a), $(1, 1)$ in (b) and $(1, 2)$ in (c). Each panel has three lines, drawn with three styles. A line that leaves the square at the right or at the top comes back on the other side. The direction $(0, 1)$ is not used.
+The nine points of $\mathbb{F}_3^2$ and the lines with the directions $(1, 0)$ in (a), $(1, 1)$ in (b) and $(1, 2)$ in (c). Each panel has three lines, drawn with three styles. A line that leaves the square comes back on the opposite side. The direction $(1, 2)$ is the same as $(1, -1)$, since $2 = -1$ modulo 3. The direction $(0, 1)$ is not used.
 :::
 
 ::: theorem thm:zara-wenger (Points and lines without short cycles)

@@ -11,7 +11,7 @@ A graph with large degrees and *without any* cycle of length at most $2k$ is eas
 Let $F$ be a cycle with one *chord*, that is, one more edge between two vertices that are not neighbors on the cycle. Color its vertices with two colors. Which lengths can a path have that starts in one color and ends in the other? @fig:zara-chord shows an example in which all lengths occur.
 
 ::: figure fig:zara-chord {fig=d7-zara-chord width=1}
-A cycle with 6 vertices and a chord. The filled vertices are the part $A$, the hollow ones the part $B$. The five panels show paths of the lengths 1 to 5 with one end in $A$ and one end in $B$. The path of length 4 uses the chord.
+A cycle with 6 vertices and a chord. The filled vertices are the part $A$, the hollow ones the part $B$. The five panels show paths of the lengths 1 to 5 with one end in $A$ and one end in $B$. The colors alternate on the cycle, so the paths of the lengths 2 and 4 need the chord.
 :::
 
 ::: lemma lem:zara-ab-paths (Paths between two parts)
@@ -80,7 +80,7 @@ and the first inequality is strict by the claim, applied to $i$. We divide by $k
 @fig:zara-levels (b) shows the growth of the levels in a graph without short cycles.
 
 ::: figure fig:zara-levels {fig=d7-zara-levels width=1}
-(a) The claim for $k = 4$, $i = 3$ and $j = 1$. The levels $V_1$, $V_2$, $V_3$, $V_4$ go from left to right. The thick path $P$ of length 4 between $V_3$ and $V_4$ joins $a \in A$ to $b \in B$, and the tree joins both to $y$ by paths of length 2. Together they are a cycle of length 8. (b) The sizes of the levels from a vertex in the graph of @sec:zara-wenger with $k = 3$ and $p = 5$, which has no $C_4$ and no $C_6$. The levels 0 to 6 have 1, 5, 20, 80, 100, 40, 4 vertices. The dashed line has the values $5 \cdot 4^{i-1}$: up to level $k = 3$ every walk that does not turn back ends at a new vertex.
+(a) The claim for $k = 4$, $i = 3$ and $j = 1$. The levels $V_1$, $V_2$, $V_3$, $V_4$ go from left to right. The root $x$ is on the left. The thick path $P$ of length 4 between $V_3$ and $V_4$ joins $a \in A$ to $b \in B$, and the tree joins both to $y$ by paths of length 2. Together they are a cycle of length 8. (b) The sizes of the levels from a point in the graph of @sec:zara-wenger with $k = 3$ and $p = 5$, which has no $C_4$ and no $C_6$. The levels 0 to 6 have 1, 5, 20, 80, 100, 40, 4 vertices. The dashed line has the values $5 \cdot 4^{i-1}$: up to level $k = 3$ every walk that does not turn back ends at a new vertex.
 :::
 
 The proof uses a weak lower bound for the degrees, and the constant can be improved. J. Verstraëte uses the same lemma to find cycles of many consecutive even lengths [@verstraete2000]. It is not known whether $\operatorname{ex}(n, C_{2k})$ has the order $n^{1 + 1/k}$ for $k = 4$ or for any $k \ge 6$. For $k = 2, 3, 5$ it has, as the next section shows.
