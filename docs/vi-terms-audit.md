@@ -3871,3 +3871,39 @@ These words were decided before Chapter 1. They hold for the whole volume.
 | connection; connected | một liên thông; đa tạp liên thông |
 | metric; section; identity of Bianchi | mêtric; lát cắt; đồng nhất thức Bianchi |
 | submersion; immersion; embedding | phép ngập; phép dìm; phép nhúng |
+
+### 5.29 Ergodic theory (N16)
+
+These words were decided before Chapter 1. They hold for the whole volume. The words of N6, N10, P3 and P4 stay: độ đo ảnh, độ đo có mật độ, hầu khắp nơi, tập không của độ đo, trung bình Birkhoff, ergodic duy nhất, tập cực tiểu, điểm hồi quy, định lý hồi quy Poincaré, ánh xạ dịch chuyển, tập trụ, phân phối dừng, xích Markov. When a chapter makes a word a registry concept, the registry term rules.
+
+| English | Vietnamese |
+|---|---|
+| to keep, to preserve a measure; measure-preserving map, transformation, system | bảo toàn một độ đo; ánh xạ, phép biến đổi, hệ bảo toàn độ đo |
+| conservative map; conservative, dissipative part | ánh xạ không tiêu tán; phần không tiêu tán, phần tiêu tán. Never "bảo toàn" here: it would read as measure-preserving. The first use gives the English word. N2 and N4 keep trường bảo toàn and hệ bảo toàn for a conserved energy |
+| invariant measure, set, function, density | độ đo, tập, hàm, mật độ bất biến |
+| invertible system; modulo null sets | hệ khả nghịch; sai khác một tập không |
+| standard probability space; standard system | không gian xác suất chuẩn; hệ chuẩn |
+| law (of a random variable, a chain, a return time) | phân phối |
+| toral map; toral endomorphism; cat map | ánh xạ của xuyến; tự đồng cấu của xuyến; ánh xạ con mèo. Write "xuyến" as N10 does, not "hình xuyến" |
+| rotation, translation (of the circle, of the torus) | phép quay, phép tịnh tiến |
+| Bernoulli shift; Markov shift; one-sided, two-sided | phép dịch Bernoulli; phép dịch Markov; một phía, hai phía |
+| transfer operator; Koopman operator | toán tử chuyển; toán tử Koopman |
+| skew product; product system | tích lệch; hệ tích |
+| factor (of a system); factor map; extension | nhân tử; ánh xạ nhân tử; mở rộng |
+| natural extension; history of a point | mở rộng tự nhiên; lịch sử của một điểm |
+| isomorphism of systems | đẳng cấu giữa các hệ |
+| Gauss map of continued fractions; golden map; Boole's map | ánh xạ Gauss của liên phân số; ánh xạ vàng; ánh xạ Boole |
+| baker's map; interval exchange | ánh xạ thợ làm bánh; phép hoán vị các đoạn |
+| ergodic; ergodicity; ergodic theorem | ergodic; tính ergodic; định lý ergodic |
+| mixing, strongly mixing; weakly mixing; mixing of order $k$ | trộn, trộn mạnh; trộn yếu; trộn bậc $k$. The noun is tính trộn |
+| return time to a set; mean return time; first return | thời gian quay lại một tập; thời gian quay lại trung bình; lần quay lại đầu tiên |
+| induced transformation, induced map | phép biến đổi cảm sinh, ánh xạ cảm sinh |
+| Rokhlin tower; base, level, height of a tower | tháp Rokhlin; đáy, tầng, chiều cao của tháp |
+| wandering set; syndetic set | tập lang thang; tập syndetic (the first use explains it: các khoảng hở có độ dài bị chặn) |
+| aperiodic system | hệ không tuần hoàn |
+| multiple recurrence; arithmetic progression | hồi quy bội; cấp số cộng |
+| generic point of a measure | điểm điển hình của một độ đo. "điểm tổng quát" is only the point of a scheme |
+| ergodic decomposition; ergodic component | phân tích ergodic; thành phần ergodic |
+| entropy of a system, of a partition; generating partition | entropy của một hệ, của một phân hoạch; phân hoạch sinh |
+| discrete, continuous spectrum | phổ rời rạc, phổ liên tục |
+| amenable group; Følner sequence | nhóm amenable; dãy Følner |
