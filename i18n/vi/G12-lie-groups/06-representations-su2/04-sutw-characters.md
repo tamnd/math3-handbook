@@ -1,7 +1,7 @@
 ---
 title: "Các đặc trưng của SU(2)"
 source: content/G12-lie-groups/06-representations-su2/04-sutw-characters.md
-source_hash: "6761e06d"
+source_hash: "276e9408"
 translator: agent
 reviewed_by: ""
 ---

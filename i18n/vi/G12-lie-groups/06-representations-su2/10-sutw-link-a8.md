@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm quay hữu hạn"
 source: content/G12-lie-groups/06-representations-su2/10-sutw-link-a8.md
-source_hash: "35e0cdbc"
+source_hash: "4180d33e"
 translator: agent
 reviewed_by: ""
 ---
