@@ -1,7 +1,7 @@
 ---
 title: "Mở rộng phân nhánh hoàn toàn"
 source: content/T5-local-fields/06-unramified-ramified/05-lunr-eisenstein.md
-source_hash: "fd802934"
+source_hash: "4d0146e6"
 translator: agent
 reviewed_by: ""
 ---
